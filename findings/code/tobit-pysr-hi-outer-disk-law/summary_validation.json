@@ -1,0 +1,101 @@
+{
+  "pre_registered_hunt": "symbolic-regression-laws",
+  "primary_law_C11": {
+    "equation_log": "log10(M_HI / L_W1) = -alpha * (NUV - r)_0 + (mu_26_r - 23) / ((NUV - r)_0 + c) + log10(R_50_g / R_50_z)",
+    "equation_flux": "M_HI / L_W1 = (R_50_g / R_50_z) * (F_NUV / F_r)^(2.5*alpha) * (Sigma_r26 / Sigma_23)^(-2.5 / ((NUV - r)_0 + c))",
+    "complexity": 11,
+    "n_structural_params": 2,
+    "n_total_params_with_sigma": 3,
+    "xgass_tobit_mle_params": {
+      "alpha": 0.4121,
+      "se_alpha": 0.0034,
+      "c": 1.4406,
+      "se_c": 0.1767,
+      "sigma_dex": 0.3496,
+      "se_sigma_dex": 0.0109,
+      "flux_exponent_2p5_alpha": 1.0303,
+      "se_flux_exponent": 0.0085
+    }
+  },
+  "xgass_5fold_spatial_cv_N1045": {
+    "N_total": 1045,
+    "N_detections": 727,
+    "N_upper_limits": 318,
+    "models_y_pure": [
+      {"model": "Catinella+18 (NUV-r, SED lgmust)", "k": 4, "oof_nll": 523.69, "oof_bic": 1075.2, "det_rmse": 0.3836, "sigma": 0.3872},
+      {"model": "Linear (NUV-r, mu50)", "k": 4, "oof_nll": 481.20, "oof_bic": 990.2, "det_rmse": 0.3600, "sigma": 0.3662},
+      {"model": "Linear (NUV-r, mu26)", "k": 4, "oof_nll": 459.61, "oof_bic": 947.0, "det_rmse": 0.3471, "sigma": 0.3545},
+      {"model": "Linear (NUV-r, mu26, grad_gz)", "k": 5, "oof_nll": 447.83, "oof_bic": 930.4, "det_rmse": 0.3436, "sigma": 0.3509},
+      {"model": "TobitPySR C=10 (sqrt)", "k": 3, "oof_nll": 444.64, "oof_bic": 910.1, "det_rmse": 0.3436, "sigma": 0.3497},
+      {"model": "TobitPySR C=11 (hyperbolic)", "k": 3, "oof_nll": 444.53, "oof_bic": 909.9, "det_rmse": 0.3438, "sigma": 0.3496}
+    ],
+    "paired_bootstrap_C11_vs_baselines": {
+      "vs_Catinella18": {"delta_oof_nll": -79.17, "ci95": [-99.81, -57.49], "p": 0.0, "delta_bic": -165.3},
+      "vs_Linear_NUVr_mu50": {"delta_oof_nll": -36.67, "ci95": [-50.37, -23.34], "p": 0.0, "delta_bic": -80.3},
+      "vs_Linear_NUVr_mu26": {"delta_oof_nll": -15.08, "ci95": [-24.83, -5.43], "p": 0.0005, "delta_bic": -37.1},
+      "vs_Linear_NUVr_mu26_grad": {"delta_oof_nll": -3.30, "ci95": [-10.05, 3.37], "p": 0.176, "delta_bic": -20.5}
+    },
+    "lgGF_catinella_own_target": {
+      "Catinella18_oof_nll": 509.76,
+      "Catinella18_oof_bic": 1047.3,
+      "Catinella18_det_rmse": 0.3783,
+      "TobitPySR_C11_plus_zp_oof_nll": 449.24,
+      "TobitPySR_C11_plus_zp_oof_bic": 926.3,
+      "TobitPySR_C11_plus_zp_det_rmse": 0.3483,
+      "delta_bic": -121.0
+    }
+  },
+  "zero_shot_external_transfer_frozen_xgass_C11": {
+    "ALFALFA_Indep_NSA_NUV_N10452": {
+      "N": 10452,
+      "rmse_C11": 0.3225,
+      "rmse_Linear_mu50": 0.3407,
+      "rmse_Linear_mu26": 0.3297,
+      "rmse_Linear_mu26_grad": 0.3390,
+      "dRMSE_vs_mu50": [-0.0182, -0.0207, -0.0157, 0.0],
+      "dRMSE_vs_mu26": [-0.0072, -0.0089, -0.0052, 0.0],
+      "dRMSE_vs_mu26_grad": [-0.0165, -0.0180, -0.0149, 0.0]
+    },
+    "FAST_FASHI_DECam_NSA_NUV_N1101": {
+      "N": 1101,
+      "rmse_C11": 0.3892,
+      "rmse_Linear_mu50": 0.3994,
+      "rmse_Linear_mu26": 0.3955,
+      "rmse_Linear_mu26_grad": 0.4123,
+      "dRMSE_vs_mu50": [-0.0102, -0.0171, -0.0028, 0.0035],
+      "dRMSE_vs_mu26": [-0.0062, -0.0109, -0.0014, 0.0045],
+      "dRMSE_vs_mu26_grad": [-0.0231, -0.0277, -0.0186, 0.0]
+    },
+    "Bidirectional_ALFALFA_Spring_to_xGASS_N635": {
+      "N": 635,
+      "rmse_C11": 0.2993,
+      "rmse_Linear_mu50": 0.3244,
+      "rmse_Linear_mu26_grad": 0.3129,
+      "dRMSE_vs_mu50": -0.0251,
+      "dRMSE_vs_mu26_grad": -0.0137,
+      "p": 0.0
+    }
+  },
+  "companion_camera_invariant_optical_law_Outer4": {
+    "equation": "log10(M_HI / L_W1) = -0.0189 - 1.7213*(g-r)_0 + 0.3049*(mu_26_r - 23) + 0.1492*(b/a) - 0.0401*(ln n)^2",
+    "trained_on": "ALFALFA Spring Sky (N=10,692)",
+    "zero_shot_tests": {
+      "ALFALFA_Fall_SGC_N4265": {"rmse_Outer4": 0.2453, "rmse_Zhang09": 0.2564, "rmse_Li22": 0.2489, "dBIC_vs_Zhang09": -361.8, "dBIC_vs_Li22": -123.9, "p_vs_Li22": 0.0},
+      "FAST_FASHI_ALL_N9337": {"rmse_Outer4": 0.2829, "rmse_Zhang09": 0.2936, "rmse_Li22": 0.2854, "dBIC_vs_Zhang09": -674.1, "dBIC_vs_Li22": -166.1, "p_vs_Li22": 0.0},
+      "ASKAP_WALLABY_South_N126": {"rmse_Outer4": 0.2463, "rmse_Zhang09": 0.2518, "rmse_Li22": 0.2479},
+      "xGASS_CleanDet_N639": {"rmse_Outer4": 0.3350, "rmse_Zhang09": 0.3504, "rmse_Li22": 0.3384, "dBIC_vs_Zhang09": -44.3, "dBIC_vs_Li22": -12.6, "p_vs_Li22": 0.018}
+    }
+  },
+  "controls": {
+    "distance_perturbation_plus30pct": {"max_delta_y_pure_dex": 1.46e-6, "max_delta_yhat_dex": 0.0},
+    "xgass_residual_independence": {
+      "vs_M_W1_abs_mag": {"spearman_rho": 0.0063, "p": 0.865},
+      "vs_D26_kpc": {"spearman_rho": -0.0210, "p": 0.571},
+      "vs_redshift_z": {"spearman_rho": 0.0638, "p": 0.0858}
+    },
+    "permutation_null_alfalfa": {"train_rmse": 0.4537, "raw_std": 0.4545, "fall_holdout_r2": -0.09837},
+    "selection_mock_alfalfa_flux_cut": "Linear truth + S21 > 0.72 Jy km/s creates red-end U-shaped residual curvature; exposed ALFALFA-trained tanh(3.5*(g-r)^2) as a Malmquist flux-limit artifact falsified on xGASS.",
+    "selection_mock_xgass_tobit": "Tobit PySR on linear truth (-0.45*NUVr + 0.27*mu26 + 0.25) + xGASS censoring recovers exact linear truth (-0.448*NUVr + 0.259*mu26 + 0.242) with zero spurious nonlinear terms.",
+    "camera_audit_sga_north_vs_south": "Identified -0.14 mag shift in (r-z) and +0.077 dex shift in log10(R50_g/R50_z) between DECam (DEC<32.375) and BASS/MzLS (DEC>32.375) in SGA-2020; restricting optical law to (g,r) removes bias across all 9,337 FAST FASHI galaxies."
+  }
+}
