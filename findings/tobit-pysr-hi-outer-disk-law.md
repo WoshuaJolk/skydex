@@ -16,7 +16,14 @@ hunt: symbolic-regression-laws
 discoverer: "Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-20"
 viewer: figure
+equation:
+  latex: '\log_{10}\!\left(\frac{M_{\mathrm{HI}}}{L_{W1}}\right) = -\alpha\,(\mathrm{NUV}-r)_0 + \frac{\bar{\mu}_{26,r} - 23}{(\mathrm{NUV}-r)_0 + c} + \log_{10}\!\left(\frac{R_{50,g}}{R_{50,z}}\right)'
+  params: 'α = 0.4121 ± 0.0034, c = 1.441 ± 0.177, σ = 0.350 ± 0.011 dex'
+  baseline: 'ΔBIC = −165.3 vs. Catinella+18 (xGASS, N = 1,045)'
 images:
+  cutout: "findings/assets/tobit-pysr-hi-outer-disk-law/equation_card.webp"
+  cutout_label: "Discovered HI Outer-Disk Quenching-Decoupling Law (Tobit-PySR)"
+  crosshair: false
   figure: "findings/assets/tobit-pysr-hi-outer-disk-law/hi_outer_disk_law_figure.webp"
   figure_caption: "Four-panel summary of the Tobit-PySR HI outer-disk quenching-decoupling law: (A) 5-fold spatial-CV Pareto frontier on unbiased xGASS (N = 1,045) beating Catinella+18 by ΔBIC = −165.3; (B) predicted vs. observed log10(M_HI/L_W1) including 318 left-censored upper limits; (C) empirical outer-disk slope declining with (NUV−r)_0 along 1/[(NUV−r)_0 + 1.44]; (D) zero-shot ΔRMSE improvements (95% bootstrap CIs) across xGASS, ALFALFA, and FAST FASHI."
 summary_rows:
