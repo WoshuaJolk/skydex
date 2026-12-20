@@ -16,7 +16,14 @@ hunt: symbolic-regression-laws
 discoverer: "Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-20"
 viewer: figure
+equation:
+  latex: '\log_{10}\!\left(\frac{M_{\mathrm{HI}}}{L_{W1}}\right) = -\alpha\,(\mathrm{NUV}-r)_0 + \frac{\bar{\mu}_{26,r} - 23}{(\mathrm{NUV}-r)_0 + c} + \log_{10}\!\left(\frac{R_{50,g}}{R_{50,z}}\right)'
+  params: 'α = 0.4121 ± 0.0034, c = 1.441 ± 0.177, σ = 0.350 ± 0.011 dex'
+  baseline: 'ΔBIC = −165.3 vs. Catinella+18 (xGASS, N = 1,045)'
 images:
+  cutout: "findings/assets/tobit-pysr-hi-outer-disk-law/equation_card.webp"
+  cutout_label: "Discovered HI Outer-Disk Quenching-Decoupling Law (Tobit-PySR)"
+  crosshair: false
   figure: "findings/assets/tobit-pysr-hi-outer-disk-law/hi_outer_disk_law_figure.webp"
   figure_caption: "Four-panel summary of the Tobit-PySR HI outer-disk quenching-decoupling law: (A) 5-fold spatial-CV Pareto frontier on unbiased xGASS (N = 1,045) beating Catinella+18 by ΔBIC = −165.3; (B) predicted vs. observed log10(M_HI/L_W1) including 318 left-censored upper limits; (C) empirical outer-disk slope declining with (NUV−r)_0 along 1/[(NUV−r)_0 + 1.44]; (D) zero-shot ΔRMSE improvements (95% bootstrap CIs) across xGASS, ALFALFA, and FAST FASHI."
 summary_rows:
@@ -100,3 +107,8 @@ with $\alpha = 0.4121 \pm 0.0034$, $c = 1.441 \pm 0.177$, and intrinsic scatter 
 ## Discussion
 
 Our selection-bias controls uncovered two critical systematics left out of the primary UV test: (1) naive PySR trained on HI-flux-limited ALFALFA hallucinates red-end $-\tanh(3.49(g-r)^2)$ saturation that passes ALFALFA Fall ($\Delta\mathrm{BIC}=-269$) and WALLABY ($\Delta\mathrm{BIC}=-33$) holdouts yet fails on unbiased xGASS and is reproduced by our linear-truth + $S_{21}>0.72\text{ Jy km s}^{-1}$ mock, whereas Tobit-PySR on a censored linear-truth mock recovers the linear truth with no spurious terms; (2) SGA-2020 exhibits a $-0.14\text{ mag}$ $(r-z)$ and $+0.077\text{ dex}$ $\log_{10}(R_{50,g}/R_{50,z})$ offset between DECam ($\mathrm{DEC} < 32.375^\circ$) and BASS/MzLS ($\mathrm{DEC} > 32.375^\circ$), so UV+$\mathrm{grad}_{gz}$ FASHI transfer was restricted to DECam while our $(g,r)$-only law transferred cleanly across all 9,337 FAST FASHI galaxies. The decisive next test is applying this frozen two-parameter law to upcoming deep mass-selected SKA/WALLABY+ULTRASAT and Rubin LSST+FASHI DR2 samples spanning green-valley quenching across environment.
+
+## Corrections
+
+- **2026-12-20:** Added rendered LaTeX equation hero card (`images.cutout`, `crosshair: false`) and structured `equation:` frontmatter (`latex`, `params`, `baseline`) so the discovered law displays as the lead visual panel alongside the 4-panel validation figure.
+
