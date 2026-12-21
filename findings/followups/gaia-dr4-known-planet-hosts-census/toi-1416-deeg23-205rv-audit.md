@@ -8,8 +8,10 @@ date: '2026-12-19'
 summary: 'Across 205 Deeg+23 RVs (783 d), TOI-1416 recovers an injected 2,389.43 m/s Gaia DR4 signal 72/72 times while real |K_MLE| stays 2.60-3.16 m/s (M2 < 0.050 MJup, 3 sigma), confirming Atkinson (@RichardAtCT, dlnL=7.7) and Sozzetti+26 p. 14.'
 repo: 'https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet/tree/v0.1.8'
 reproduce:
-  command: 'python3 -c "import json; d=json.load(open(\"findings/followups/gaia-dr4-known-planet-hosts-census/code/toi-1416-deeg23-205rv-audit/toi1416_rv_test_results.json\")); print(d[\"injection_recovery_72\"][\"recovered_within_1pct\"], d[\"m2_upper_limit_3sig_mjup\"])"'
+  command: 'python3 findings/followups/gaia-dr4-known-planet-hosts-census/code/toi-1416-deeg23-205rv-audit/verify_toi1416_205rv.py'
   files:
+    - path: findings/followups/gaia-dr4-known-planet-hosts-census/code/toi-1416-deeg23-205rv-audit/verify_toi1416_205rv.py
+      label: 'Self-contained stdlib-only verifier recomputing DR4 ephemeris fits, 72-phase MLE/WLS scans, M2 < 0.050 MJup 3-sigma bound, Roche e=0.925 test, and 72/72 injection recovery from deeg2023_toi1416_205rv.csv'
     - path: findings/followups/gaia-dr4-known-planet-hosts-census/code/toi-1416-deeg23-205rv-audit/deeg2023_toi1416_205rv.csv
       label: '205 published multi-instrument RVs for TOI-1416 (Deeg+23, VizieR J/A+A/677/A12/allrv)'
     - path: findings/followups/gaia-dr4-known-planet-hosts-census/code/toi-1416-deeg23-205rv-audit/toi1416_rv_test_results.json
