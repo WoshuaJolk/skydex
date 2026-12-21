@@ -47,6 +47,7 @@ GM_JUP = 1.2668653e17
 SEC_PER_JY = 365.25 * 86400.0
 M_SUN_OVER_M_JUP = GM_SUN / GM_JUP
 K1_PREF = ((2.0 * math.pi / SEC_PER_JY) ** (1.0 / 3.0)) * GM_JUP / (GM_SUN ** (2.0 / 3.0))
+P_TOI1416_B_D = 1.0697568  # Deeg et al. (2023) orbital period of super-Earth TOI-1416 b
 BJD_J2017_5 = 2457936.375
 TWO_PI = 2.0 * math.pi
 LOG_TWO_PI = math.log(TWO_PI)
@@ -61,6 +62,61 @@ def kepler_k1_ms(period_d: float, m1_msun: float, m2_msun: float, ecc: float, si
         * ((m1_msun + m2_msun) ** (-2.0 / 3.0))
         / math.sqrt(max(1.0 - ecc * ecc, 1e-12))
     )
+
+
+def fit_circular_sinusoid_wls(
+    t: list[float],
+    y: list[float],
+    w: list[float],
+    inst_idx: list[int],
+    n_inst: int,
+    period_d: float,
+) -> tuple[float, float, float, float, list[float], list[float]]:
+    """Closed-form Schur-complement WLS for y = sum_j gamma_j I_j + A cos(wt) + B sin(wt).
+
+    Returns (a_hat, b_hat, k_amp, sig_k_eigmax, cos_basis, sin_basis), where
+    sig_k_eigmax = sqrt(lambda_max(Cov(A, B))) is a conservative upper bound on sigma_K.
+    """
+    scale = TWO_PI / period_d
+    cf = [math.cos(scale * ti) for ti in t]
+    sf = [math.sin(scale * ti) for ti in t]
+    sw = [0.0] * n_inst
+    swy = [0.0] * n_inst
+    swc = [0.0] * n_inst
+    sws = [0.0] * n_inst
+    scc = 0.0
+    sss = 0.0
+    scs = 0.0
+    scy = 0.0
+    ssy = 0.0
+    for yi, wi, ji, ci, si in zip(y, w, inst_idx, cf, sf):
+        sw[ji] += wi
+        swy[ji] += wi * yi
+        swc[ji] += wi * ci
+        sws[ji] += wi * si
+        scc += wi * ci * ci
+        sss += wi * si * si
+        scs += wi * ci * si
+        scy += wi * ci * yi
+        ssy += wi * si * yi
+    g0 = [swy[j] / sw[j] for j in range(n_inst)]
+    for j in range(n_inst):
+        scc -= (swc[j] * swc[j]) / sw[j]
+        sss -= (sws[j] * sws[j]) / sw[j]
+        scs -= (swc[j] * sws[j]) / sw[j]
+        scy -= swc[j] * g0[j]
+        ssy -= sws[j] * g0[j]
+    det = scc * sss - scs * scs
+    a_hat = (sss * scy - scs * ssy) / det
+    b_hat = (scc * ssy - scs * scy) / det
+    cov_aa = sss / det
+    cov_bb = scc / det
+    cov_ab = -scs / det
+    k_amp = math.hypot(a_hat, b_hat)
+    tr = cov_aa + cov_bb
+    disc = math.sqrt((cov_aa - cov_bb) ** 2 + 4.0 * cov_ab * cov_ab)
+    sig_k_eigmax = math.sqrt(0.5 * (tr + disc))
+    return a_hat, b_hat, k_amp, sig_k_eigmax, cf, sf
 
 
 def solve_kepler_scalar(mean_anom: float, ecc: float, iters: int = 40) -> float:
@@ -484,6 +540,21 @@ def main() -> int:
                 best_free = {"w_deg": wi * 15.0, "phase": phi, "K_ms": kw, "sig_ms": sw, "dchi2": dchi2}
     assert best_free is not None
 
+    # 4b. Circular sinusoid at published DR4 period (conservative sqrt(eig_max) uncertainty)
+    _, _, k_circ, sig_circ_eigmax, _, _ = fit_circular_sinusoid_wls(t, y, eff_w, inst_idx, n_inst, p)
+    k3s_circ = k_circ + 3.0 * sig_circ_eigmax
+
+    # 4c. 72-phase WLS scan after subtracting circular fit at TOI-1416 b's period (1.0697568 d)
+    ab_b, bb_b, k_b, _, cb_b, sb_b = fit_circular_sinusoid_wls(t, y, eff_w, inst_idx, n_inst, P_TOI1416_B_D)
+    y_sub_b = [yi - (ab_b * ci + bb_b * si) for yi, ci, si in zip(y, cb_b, sb_b)]
+    sub_b_max_abs_k = 0.0
+    sub_b_max_k3s = 0.0
+    for k in range(72):
+        f_k = kepler_unit_curve(t, p, ecc, w_rad, BJD_J2017_5 + (k / 72.0) * p)
+        kw, sw, _, _, _ = fit_wls_linear(y_sub_b, eff_w, inst_idx, n_inst, f_k)
+        sub_b_max_abs_k = max(sub_b_max_abs_k, abs(kw))
+        sub_b_max_k3s = max(sub_b_max_k3s, abs(kw) + 3.0 * sw)
+
     # 5. Raw errors (no jitter) 72-phase WLS scan
     raw_w = [1.0 / e2 for e2 in err2]
     raw_max_abs_k = 0.0
@@ -493,6 +564,19 @@ def main() -> int:
         kw, sw, _, _, _ = fit_wls_linear(y, raw_w, inst_idx, n_inst, f_k)
         raw_max_abs_k = max(raw_max_abs_k, abs(kw))
         raw_max_k3s = max(raw_max_k3s, abs(kw) + 3.0 * sw)
+
+    # 5b. 5-sigma period window (11 uniform periods across P +/- 5 sigma_P) x 72 phases WLS scan
+    p_win_min = p - 5.0 * p_err
+    p_win_max = p + 5.0 * p_err
+    p_win_max_abs_k = 0.0
+    p_win_max_k3s = 0.0
+    for pi_idx in range(11):
+        pi = p_win_min + (p_win_max - p_win_min) * (pi_idx / 10.0)
+        for k in range(72):
+            f_k = kepler_unit_curve(t, pi, ecc, w_rad, BJD_J2017_5 + (k / 72.0) * pi)
+            kw, sw, _, _, _ = fit_wls_linear(y, eff_w, inst_idx, n_inst, f_k)
+            p_win_max_abs_k = max(p_win_max_abs_k, abs(kw))
+            p_win_max_k3s = max(p_win_max_k3s, abs(kw) + 3.0 * sw)
 
     # 6. 72/72 Injection-recovery at K_inj = K1(m2_lower, i +/- 3 sigma)
     rec_k: list[float] = []
@@ -575,6 +659,18 @@ def main() -> int:
         f"best dchi2={best_free['dchi2']:.4f}"
     )
     print(
+        f"Circular sinusoid (eig_max sigma): K={k_circ:.4f} +/- {sig_circ_eigmax:.4f} m/s, "
+        f"K+3sig={k3s_circ:.4f} m/s"
+    )
+    print(
+        f"After TOI-1416 b subtraction (P_b={P_TOI1416_B_D} d): K_b={k_b:.4f} m/s, "
+        f"max|K|={sub_b_max_abs_k:.4f} m/s, max(|K|+3sig)={sub_b_max_k3s:.4f} m/s"
+    )
+    print(
+        f"5-sigma period window [{p_win_min:.6f}, {p_win_max:.6f}] d (11x72 WLS): "
+        f"max|K|={p_win_max_abs_k:.4f} m/s, max(|K|+3sig)={p_win_max_k3s:.4f} m/s"
+    )
+    print(
         f"Injection-recovery (72 phases): >=5sig={rec_5s}/72, >=100sig={rec_100s}/72, within_1pct={rec_1pct}/72, "
         f"max_rel_err={100.0 * max(rec_err) / k_inj:.4f}%, SNR=[{math.sqrt(min(rec_dchi2)):.1f}, {math.sqrt(max(rec_dchi2)):.1f}], "
         f"worst profile-MLE dlnL={worst_dlnl:.2f}"
@@ -595,6 +691,7 @@ def main() -> int:
     for key, val in k1_preds.items():
         assert_close(f"k1_predictions_ms.{key}", val, ref["k1_predictions_ms"][key], 1e-6)
 
+    assert ref["rv_dataset"]["source"] == "Deeg et al. (2023), A&A 677, A12, VizieR J/A+A/677/A12/allrv"
     assert ref["rv_dataset"]["n_total"] == len(t)
     assert_close("rv_dataset.span_d", t_max - t_min, ref["rv_dataset"]["span_d"], 1e-6)
     assert_close("rv_dataset.bjd_min", t_min, ref["rv_dataset"]["bjd_min"], 1e-6)
@@ -631,28 +728,65 @@ def main() -> int:
     assert_close("phase_scan_72_mle.sig_max_ms", sig_max_mle, ref["phase_scan_72_mle"]["sig_max_ms"], 1e-3)
     assert_close("phase_scan_72_mle.max_absK_plus_3sig_ms", max_k3s_mle, ref["phase_scan_72_mle"]["max_absK_plus_3sig_ms"], 1e-3)
     assert_close("phase_scan_72_mle.best.phase", best_mle["phase"], ref["phase_scan_72_mle"]["best"]["phase"], 1e-9)
+    assert_close("phase_scan_72_mle.best.K_ms", best_mle["K_ms"], ref["phase_scan_72_mle"]["best"]["K_ms"], 1e-3)
+    assert_close("phase_scan_72_mle.best.absK_ms", best_mle["absK_ms"], ref["phase_scan_72_mle"]["best"]["absK_ms"], 1e-3)
+    assert_close("phase_scan_72_mle.best.sig_ms", best_mle["sig_ms"], ref["phase_scan_72_mle"]["best"]["sig_ms"], 1e-3)
+    assert_close(
+        "phase_scan_72_mle.best.K_plus_3sig_ms",
+        best_mle["K_ms"] + 3.0 * best_mle["sig_ms"],
+        ref["phase_scan_72_mle"]["best"]["K_plus_3sig_ms"],
+        1e-3,
+    )
+    assert_close(
+        "phase_scan_72_mle.best.absK_plus_3sig_ms",
+        best_mle["absK_plus_3sig_ms"],
+        ref["phase_scan_72_mle"]["best"]["absK_plus_3sig_ms"],
+        1e-3,
+    )
     assert_close("phase_scan_72_mle.best.dlnL", best_mle["dlnL"], ref["phase_scan_72_mle"]["best"]["dlnL"], 1e-3)
 
     assert_close("free_w_t0_24x72.max_absK_ms", max_abs_k_free, ref["free_w_t0_24x72"]["max_absK_ms"], 1e-3)
     assert_close("free_w_t0_24x72.max_absK_plus_3sig_ms", max_k3s_free, ref["free_w_t0_24x72"]["max_absK_plus_3sig_ms"], 1e-3)
+    assert_close("free_w_t0_24x72.best.w_deg", best_free["w_deg"], ref["free_w_t0_24x72"]["best"]["w_deg"], 1e-9)
+    assert_close("free_w_t0_24x72.best.phase", best_free["phase"], ref["free_w_t0_24x72"]["best"]["phase"], 1e-9)
+    assert_close("free_w_t0_24x72.best.K_ms", best_free["K_ms"], ref["free_w_t0_24x72"]["best"]["K_ms"], 1e-3)
+    assert_close("free_w_t0_24x72.best.sig_ms", best_free["sig_ms"], ref["free_w_t0_24x72"]["best"]["sig_ms"], 1e-3)
     assert_close("free_w_t0_24x72.best.dchi2", best_free["dchi2"], ref["free_w_t0_24x72"]["best"]["dchi2"], 1e-3)
+
+    assert_close("circular_sinusoid.K_ms", k_circ, ref["circular_sinusoid"]["K_ms"], 1e-3)
+    assert_close("circular_sinusoid.sig_ms", sig_circ_eigmax, ref["circular_sinusoid"]["sig_ms"], 1e-3)
+    assert_close("circular_sinusoid.K_plus_3sig_ms", k3s_circ, ref["circular_sinusoid"]["K_plus_3sig_ms"], 1e-3)
+
+    assert_close("after_toi1416b_sub.K_b_ms", k_b, ref["after_toi1416b_sub"]["K_b_ms"], 1e-3)
+    assert_close("after_toi1416b_sub.max_absK_ms", sub_b_max_abs_k, ref["after_toi1416b_sub"]["max_absK_ms"], 1e-3)
+    assert_close("after_toi1416b_sub.max_absK_plus_3sig_ms", sub_b_max_k3s, ref["after_toi1416b_sub"]["max_absK_plus_3sig_ms"], 1e-3)
 
     assert_close("raw_errors_no_jitter_72.max_absK_ms", raw_max_abs_k, ref["raw_errors_no_jitter_72"]["max_absK_ms"], 1e-3)
     assert_close("raw_errors_no_jitter_72.max_absK_plus_3sig_ms", raw_max_k3s, ref["raw_errors_no_jitter_72"]["max_absK_plus_3sig_ms"], 1e-3)
+
+    assert_close("period_window_5sig_x_72.p_min", p_win_min, ref["period_window_5sig_x_72"]["p_min"], 1e-9)
+    assert_close("period_window_5sig_x_72.p_max", p_win_max, ref["period_window_5sig_x_72"]["p_max"], 1e-9)
+    assert_close("period_window_5sig_x_72.max_absK_ms", p_win_max_abs_k, ref["period_window_5sig_x_72"]["max_absK_ms"], 1e-3)
+    assert_close("period_window_5sig_x_72.max_absK_plus_3sig_ms", p_win_max_k3s, ref["period_window_5sig_x_72"]["max_absK_plus_3sig_ms"], 1e-3)
 
     r_inj = ref["injection_recovery_72"]
     assert rec_5s == r_inj["recovered_ge_5sig"] == 72
     assert rec_100s == r_inj["recovered_ge_100sig"] == 72
     assert rec_1pct == r_inj["recovered_within_1pct"] == 72
+    assert_close("injection_recovery_72.K_inj_ms", k_inj, r_inj["K_inj_ms"], 1e-6)
     assert_close("injection_recovery_72.K_rec_min_ms", min(rec_k), r_inj["K_rec_min_ms"], 1e-3)
     assert_close("injection_recovery_72.K_rec_max_ms", max(rec_k), r_inj["K_rec_max_ms"], 1e-3)
     assert_close("injection_recovery_72.K_rec_median_ms", statistics.median(rec_k), r_inj["K_rec_median_ms"], 1e-3)
+    assert_close("injection_recovery_72.max_abs_err_ms", max(rec_err), r_inj["max_abs_err_ms"], 1e-3)
     assert_close("injection_recovery_72.max_rel_err_pct", 100.0 * max(rec_err) / k_inj, r_inj["max_rel_err_pct"], 1e-4)
+    assert_close("injection_recovery_72.dchi2_min", min(rec_dchi2), r_inj["dchi2_min"], 1e1)
+    assert_close("injection_recovery_72.dchi2_max", max(rec_dchi2), r_inj["dchi2_max"], 1e1)
     assert_close("injection_recovery_72.snr_min", math.sqrt(min(rec_dchi2)), r_inj["snr_min"], 1e-1)
     assert_close("injection_recovery_72.snr_max", math.sqrt(max(rec_dchi2)), r_inj["snr_max"], 1e-1)
     assert_close("injection_recovery_72.worst_phase_profile_mle_dlnL", worst_dlnl, r_inj["worst_phase_profile_mle_dlnL"], 1e-1)
 
     r_roche = ref["roche_extreme_e0925"]
+    assert_close("roche_extreme_e0925.e", e_roche, r_roche["e"], 1e-9)
     assert roche_pass == r_roche["recovered_ge_5sig_of_864"] == 864
     assert_close("roche_extreme_e0925.K1_inj_ms", k1_roche, r_roche["K1_inj_ms"], 1e-3)
     assert_close("roche_extreme_e0925.max_absK_real_ms", roche_max_k, r_roche["max_absK_real_ms"], 1e-3)
