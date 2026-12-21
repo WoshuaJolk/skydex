@@ -20,9 +20,6 @@ equation:
   params: 'm = log₁₀(M_p/M_⊕), P [days], S [S_⊕] · a = 0.1874 ± 0.0060, b = 0.0518 ± 0.0014'
   baseline: 'Pre-2022 CV ΔBIC = −203.9 vs. Chen & Kipping (2017), −115.7 vs. Weiss+13'
 images:
-  cutout: "findings/assets/pysr-exoplanet-thermal-mr-law/equation_card.webp"
-  cutout_label: "PySR 2-Parameter Close-In Exoplanet Law (zero intercept)"
-  crosshair: false
   figure: "findings/assets/pysr-exoplanet-thermal-mr-law/exo_thermal_mr_figure.webp"
   figure_caption: "2-param PySR law: (A) pre-2022 train Pareto, (B) 380 blind 2022–26 planets, (C) irradiation slope, (D) exact 95% CIs."
 summary_rows:

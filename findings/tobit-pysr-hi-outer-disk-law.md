@@ -20,9 +20,6 @@ equation:
   params: 'α = 0.4121 ± 0.0034, c = 1.441 ± 0.177, σ = 0.350 ± 0.011 dex'
   baseline: 'ΔBIC = −165.3 vs. Catinella+18 (xGASS, N = 1,045)'
 images:
-  cutout: "findings/assets/tobit-pysr-hi-outer-disk-law/equation_card.webp"
-  cutout_label: "Tobit-PySR HI Outer-Disk Law (2 params, zero intercept)"
-  crosshair: false
   figure: "findings/assets/tobit-pysr-hi-outer-disk-law/hi_outer_disk_law_figure.webp"
   figure_caption: "Tobit-PySR HI law: (A) xGASS Pareto front, (B) 1,045 galaxies + 318 upper limits, (C) 5-bin slope check, (D) 3-survey transfer."
 summary_rows:

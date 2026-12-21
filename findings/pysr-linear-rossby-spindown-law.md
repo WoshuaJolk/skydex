@@ -1,7 +1,6 @@
 ---
 id: pysr-linear-rossby-spindown-law
 name: Linear Rossby Spin-Down Relation for Slow-Sequence FGK Stars (0.12–4 Gyr)
-batch_count: 1336
 short_description: Two-parameter PySR Rossby relation beats Barnes (2007, 2010) and Angus+19 on held-out cluster ages (0.12–4 Gyr)
 claim: "Using PySR symbolic regression on 9 benchmark open clusters (6 distinct age epochs, 0.115–4.0 Gyr, N = 521 slow-sequence FGK dwarfs), we find a two-parameter relation linear in Rossby number — Ro ≡ P_rot / τ_c(T_eff) = 0.2592(±0.0022) + (t / Gyr) exp(−τ_c / 17.14 d) (using Cranmer & Saar 2011 τ_c), plus a T⁴ sibling and a three-parameter self-contained zero-τ_c form — that achieves 0.0450 dex 6-fold leave-one-epoch-out RMSE, beating Barnes (2007) by ΔBIC = −889.7, Barnes (2010) by ΔBIC = −318.5, and 6-parameter Angus+ (2019) by ΔBIC = −323.4 (zero-τ_c 3p beats Angus+19 by ΔBIC = −219.0), while trailing Bouma+23's 56-parameter empirical interpolator gyro-interp on interior epochs (0.0471 vs 0.0323 dex) and breaking down beyond ~4 Gyr (uncapped Sun: 31.1 d vs 25.4 d observed)."
 claim_type: new discovery
@@ -21,11 +20,8 @@ equation:
   params: 'Ro₀ = 0.2592 ± 0.0022, τ_* = 17.14 ± 0.12 d · t [Gyr], τ_c(T_eff) [days] from Cranmer & Saar (2011)'
   baseline: '6-ep LOCO ΔBIC = −889.7 vs. Barnes+07, −318.5 vs. Barnes+10, −323.4 vs. Angus+19'
 images:
-  cutout: "findings/assets/pysr-linear-rossby-spindown-law/equation_card.webp"
-  cutout_label: "PySR 2-Parameter Linear Rossby Spin-Down Law (0.12–4 Gyr)"
-  crosshair: false
   figure: "findings/assets/pysr-linear-rossby-spindown-law/rossby_spindown_law_figure.webp"
-  figure_caption: "Four-panel summary of the Linear Rossby Spin-Down Relation: (A) PySR Pareto frontier and 6-fold leave-one-epoch-out CV benchmarks against Skumanich (1972), Barnes (2007, 2010), Angus+19, and Bouma+23's 5-epoch LOCO gyro-interp; (B) headline two-parameter Rossby-Exp isochrones across 0.12–4.0 Gyr with held-out NGC 752 (1.34 Gyr) and NGC 6819 (2.50 Gyr); (C) collapse of Ro = P_rot/τ_c in effective spin-down time t exp(−τ_c/17.14 d) over 0.12–4 Gyr, showing departure beyond ~4 Gyr for the Sun and Hall+21 seismic dwarfs; (D) Praesepe (0.67 Gyr) to NGC 6811 (1.0 Gyr) K-dwarf stalling audit, age-error-propagated q, and [Fe/H] residual sensitivity."
+  figure_caption: "Linear Rossby law: (A) Pareto & 6-epoch LOCO-CV, (B) 0.12–4 Gyr isochrones, (C) Rossby collapse & >4 Gyr limit, (D) stalling & [Fe/H]."
 summary_rows:
   - label: headline law (PySR C=7)
     value: "Ro = P_rot/τ_c = 0.2592 + t·exp(−τ_c/17.14 d)"
