@@ -16,7 +16,14 @@ hunt: symbolic-regression-laws
 discoverer: "Joshua Wolk (@WoshuaJolk)"
 discovered_date: "2026-12-20"
 viewer: figure
+equation:
+  latex: '\mathrm{Ro} \equiv \frac{P_{\mathrm{rot}}}{\tau_c} = \mathrm{Ro}_0 + \left(\frac{t}{\mathrm{Gyr}}\right)\exp\!\left(-\frac{\tau_c}{\tau_*}\right)'
+  params: 'Ro₀ = 0.2592 ± 0.0022, τ_* = 17.14 ± 0.12 d · t [Gyr], τ_c(T_eff) [days] from Cranmer & Saar (2011)'
+  baseline: '6-ep LOCO ΔBIC = −889.7 vs. Barnes+07, −318.5 vs. Barnes+10, −323.4 vs. Angus+19'
 images:
+  cutout: "findings/assets/pysr-linear-rossby-spindown-law/equation_card.webp"
+  cutout_label: "PySR 2-Parameter Linear Rossby Spin-Down Law (0.12–4 Gyr)"
+  crosshair: false
   figure: "findings/assets/pysr-linear-rossby-spindown-law/rossby_spindown_law_figure.webp"
   figure_caption: "Four-panel summary of the Linear Rossby Spin-Down Relation: (A) PySR Pareto frontier and 6-fold leave-one-epoch-out CV benchmarks against Skumanich (1972), Barnes (2007, 2010), Angus+19, and Bouma+23's 5-epoch LOCO gyro-interp; (B) headline two-parameter Rossby-Exp isochrones across 0.12–4.0 Gyr with held-out NGC 752 (1.34 Gyr) and NGC 6819 (2.50 Gyr); (C) collapse of Ro = P_rot/τ_c in effective spin-down time t exp(−τ_c/17.14 d) over 0.12–4 Gyr, showing departure beyond ~4 Gyr for the Sun and Hall+21 seismic dwarfs; (D) Praesepe (0.67 Gyr) to NGC 6811 (1.0 Gyr) K-dwarf stalling audit, age-error-propagated q, and [Fe/H] residual sensitivity."
 summary_rows:
@@ -105,3 +112,7 @@ with $\mathrm{Ro}_0 = 0.2592 \pm 0.0022$ and $\tau_* = 17.14 \pm 0.12\text{ d}$ 
 ## Discussion
 
 Controls pass: $q=2$ mocks recover $q=2.03$ (PySR recovers $\sqrt{t}$), Barnes mocks favor Barnes ($0.034$ vs. $0.077\text{ dex}$), age permutations give $0.218 \pm 0.020\text{ dex}$, linear $\mathrm{Ro}$ beats $q=2$ on Wright+18 ($0.0409$ vs. $0.0603\text{ dex}$) and Noyes+84 ($0.0661$ vs. $0.0762\text{ dex}$), and residuals ignore distance ($p=0.86$) and $A_V$ ($p=0.61$). Limits: (1) with 10% age errors, $q = 1.01 \pm 0.14$ ($6.9\sigma$ vs. $q=2$) and $q(T_{\mathrm{eff}})$ varies $0.50\text{--}1.35$, so linear $\mathrm{Ro}(t)$ is an effective global scaling rather than one torque law; (2) from $0.67$ to $1.0\text{ Gyr}$, it softens K-dwarf slowing vs. Skumanich ($+22\%$) but still overpredicts growth ($+10\text{--}18\%$ vs. $-3\%$ to $+8\%$ across $3800\text{--}5100\text{ K}$, $N=11\text{--}37$/bin); (3) $[\mathrm{Fe/H}]$ residuals ($\rho=+0.89, p=0.001$) weaken without Praesepe/NGC 6811 ($\rho=+0.76, p=0.046$; $T^4$ $\rho=+0.65, p=0.11$); (4) Skumanich wins all-23 NGC 6819 RMSE ($0.066$ vs. $0.082\text{--}0.103\text{ dex}$) due to two $>6160\text{ K}$ stars, and raw-cluster gains are in MedAbs, not RMSE; and (5) beyond ~4 Gyr, the uncapped law overpredicts the Sun ($31.1\text{ d}$ Rossby-Exp / $29.9\text{ d}$ $T^4$ vs. $25.4\text{ d}$) and Hall+21 $>5\text{ Gyr}$ dwarfs ($0.25\text{--}0.28\text{ dex}$).
+
+## Corrections
+
+- 2026-12-20: Added LaTeX `equation:` frontmatter block and 1024×1024 black-on-white `equation_card.webp` preview cutout matching sibling `symbolic-regression-laws` entries.
