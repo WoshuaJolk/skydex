@@ -122,7 +122,7 @@ reproduce:
   command: 'python3 findings/code/gaia-dr4-rv-vet-24-short-period-orbits/verify_archival_ground_rvs.py'
   files:
     - path: findings/code/gaia-dr4-rv-vet-24-short-period-orbits/verify_archival_ground_rvs.py
-      label: 'Archival ground-RV verifier + HARPS-03/15 FWHMDRS and dLW decorrelation'
+      label: 'Reproduces archival ground-RV and activity-decorrelation analyses from bundled hd9540_hires_34.csv and hip14614_harps_35.csv only (full Gaia DR4 census & covariance replay lives in pinned gaia-dr4-rv-vet v0.1.8)'
     - path: findings/code/gaia-dr4-rv-vet-24-short-period-orbits/archival_ground_rv_results.json
       label: 'Derived HD 9540 and HIP 14614 ground-RV and activity-decorrelation metrics'
     - path: findings/code/gaia-dr4-rv-vet-24-short-period-orbits/hd9540_hires_34.csv
@@ -138,7 +138,7 @@ reproduce:
     - path: findings/code/gaia-dr4-rv-vet-24-short-period-orbits/summary.json
       label: 'Census counts and summary statistics (gaia-dr4-rv-vet v0.1.8)'
   repo: 'https://github.com/Kartik24Hulmukh/gaia-dr4-rv-vet/tree/v0.1.8'
-  data_inputs: 'ESA Gaia DR4 TAP (nss_two_body_orbit, nss_masses, all_source_rvs) and CDN RvsEpochParametersSingle Parquet shards (lengths 3-7); VizieR J/ApJS/255/8/table6 (Rosenthal+21) and J/A+A/636/A74/rvbank (Trifonov+20).'
+  data_inputs: 'Scope of reproduce.command: archival ground-RV and activity-decorrelation analyses from bundled hd9540_hires_34.csv and hip14614_harps_35.csv only (requires numpy). Full Gaia DR4 346-orbit census and 24-star 10-dp correlated-covariance forward replay live in the pinned gaia-dr4-rv-vet v0.1.8 release. Sources: ESA Gaia DR4 TAP (nss_two_body_orbit, nss_masses, all_source_rvs) and CDN RvsEpochParametersSingle Parquet shards (lengths 3-7); VizieR J/ApJS/255/8/table6 (Rosenthal+21) and J/A+A/636/A74/rvbank (Trifonov+20).'
 credit:
   observed_by: 'ESA Gaia (DPAC); W. M. Keck Observatory HIRES (California Legacy Survey); ESO HARPS'
   measured_by: 'Gaia Collaboration (DR4); Rosenthal et al. (2021); Trifonov et al. (2020); Kartik Hulmukh (gaia-dr4-rv-vet v0.1.8)'
@@ -185,4 +185,4 @@ Gaia summary selection and epoch checks share the same underlying RVS measuremen
 
 *(AI disclosure: Generative AI coding and writing assistants were used under direct author supervision for script drafting, copy-editing, and automated adversarial auditing; all ESA/VizieR/ESO retrievals, Keplerian fits, and verification scripts ran deterministically on public data, and the author takes full responsibility for this finding.)*
 
-*(Content: CC BY 4.0; code: MIT. Full erratum changelog — incl. removing a misattributed `HD 9540` AAT `10.4 m/s` note belonging to `HD 17051` and `v0.1.5`–`v0.1.8` fixes for `252 / 2,160` length-7 ESA Parquet shards, Danby high-`e` Kepler convergence, SPDX packaging, upfront CORS/503 UI hint, `clearSelectedStar()` stale-chart/receipt reset, exact-bisection test replay, and `HD 9540` `DACE` `CORAVEL`/`PIONIER` metadata — is archived in `gaia-dr4-rv-vet`.)*
+*(Content: CC BY 4.0; code: MIT. Scope: `reproduce.command` runs `verify_archival_ground_rvs.py` to reproduce the archival ground-RV and activity-decorrelation analyses from `hd9540_hires_34.csv` and `hip14614_harps_35.csv`; full Gaia DR4 census and 10-dp covariance forward replay live in pinned `gaia-dr4-rv-vet` `v0.1.8`. Full erratum changelog — incl. removing a misattributed `HD 9540` AAT `10.4 m/s` note belonging to `HD 17051` and `v0.1.5`–`v0.1.8` fixes for `252 / 2,160` length-7 ESA Parquet shards, Danby high-`e` Kepler convergence, SPDX packaging, upfront CORS/503 UI hint, `clearSelectedStar()` stale-chart/receipt reset, exact-bisection test replay, and `HD 9540` `DACE` `CORAVEL`/`PIONIER` metadata — is archived in `gaia-dr4-rv-vet`.)*
