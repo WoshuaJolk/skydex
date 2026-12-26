@@ -68,7 +68,7 @@ viewer_data:
     series:
     - label: WISEA J0616+3327 (SPHEREx, this work)
       style: points
-      color: '#111827'
+      color: '#f59e0b'
       points:
       - [1.0, 152.5, 18.9]
       - [1.1, 316.3, 17.8]
@@ -102,8 +102,8 @@ viewer_data:
       - [4.77, 488.1, 76.1]
       - [4.93, 338.1, 53.3]
     - label: L5 dwarf 2MASS J2137+0808, scaled
-      style: line
-      color: '#0072B2'
+      style: points
+      color: '#38bdf8'
       points:
       - [1.0, 147.7]
       - [1.1, 287.2]
@@ -127,8 +127,8 @@ viewer_data:
       - [4.45, 584.4]
       - [4.93, 388.7]
     - label: M9 dwarf LHS 2065, scaled, maximum dust
-      style: line
-      color: '#D55E00'
+      style: points
+      color: '#94a3b8'
       points:
       - [1.0, 265.3]
       - [1.1, 443.0]
