@@ -49,7 +49,6 @@ viewer_data:
     y_min: -26
     y_max: 56
     legend_pos: top-left
-    highlight_x: 2027.046
     series:
       - label: "Second eclipse, best orbit"
         color: "#7db4f0"
