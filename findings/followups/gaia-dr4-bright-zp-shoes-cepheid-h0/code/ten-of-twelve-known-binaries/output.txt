@@ -1,0 +1,14 @@
+of the 12 stars, 12 are in the 2019 table and 6 in the 2024 table
+name       2019 type  anomaly  2024 status  2024 orbit (d)                          Gaia DR4 orbit (d)
+YZ-CAR     O            2.43   Known       827.20+/-1.21 (V), 830.02+/-0.11 (V+L)  821.3+/-17.1 (Orbital), 824.9+/-15.9 (OrbitalAlternative)
+R-CRU      B            2.20   Known       237.42+/-0.14 (V), 237.62+/-0.03 (V+L)  238.6+/-1.2 (Orbital), 238.6+/-1.0 (OrbitalAlternative)
+V0636-SCO              11.87   -           -                                       1347.1+/-27.1 (Orbital), 1346.9+/-23.1 (OrbitalAlternative)
+AP-PUP     B            6.55   -           -                                       -
+AP-SGR     B            1.90   -           -                                       -
+R-MUS      B            3.26   Known       4446.72+/-19.04 (V+L)                   -
+RV-SCO     B            9.74   Susp        -                                       -
+KN-CEN     B            1.52   Known       -                                       -
+RY-CMA     B            1.23   -           -                                       -
+BN-PUP     -            2.49   -           -                                       -
+VX-PER     -            1.48   -           -                                       -
+T-MON      O            2.55   Known       -                                       -
