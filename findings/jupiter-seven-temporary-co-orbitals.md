@@ -1,7 +1,6 @@
 ---
 id: jupiter-seven-temporary-co-orbitals
 name: "Seven asteroids keeping step with Jupiter"
-batch_count: 7
 short_description: "Seven listed asteroids share Jupiter's path for thousands of years, looping around it as temporary companions"
 claim: "Seven catalogued asteroids (2013 RO195, 2023 OY20, 2023 QT49, 2023 RY21, 2023 TM94, 2024 YW28, 2025 TC71) are currently transient or metastable co-orbitals of Jupiter: in N-body runs all 200 orbit copies of each stay in 1:1 resonance for at least 1,000 years. They add to the 27 listed by Greenstreet et al.; the asteroids themselves were discovered by others."
 claim_type: new discovery
@@ -15,7 +14,7 @@ uat:
 moving: true
 discoverer: "Harvey Yorke (@yorkeccak), with help from Valyu and AI agents"
 discovered_date: "2026-12-26"
-viewer: solar-orbit
+viewer: figure
 images:
   cutout: null
   figure: "findings/assets/jupiter-seven-temporary-co-orbitals/figure.webp"
