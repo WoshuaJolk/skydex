@@ -1,0 +1,23 @@
+analysis,centres,n_centres,outward,sideways_a,inward,sideways_b
+first,"white dwarfs under 10 Myr, under 500 pc",2032,71,39,17,34
+first,"white dwarfs under 10 Myr, 500-770 pc",2368,70,42,42,42
+first,"white dwarfs 10-30 Myr, under 500 pc",3098,64,52,57,62
+first,"white dwarfs 10-30 Myr, 500-770 pc",900,19,20,19,22
+first,"white dwarfs 200-1000 Myr, under 500 pc",25805,263,257,275,276
+first,"ordinary stars, under 500 pc",23037,374,373,357,368
+first,"ordinary stars, 500-770 pc",27515,585,587,570,568
+first,third sample: fainter or farther white dwarfs under 10 Myr,1997,56,54,51,58
+first,"moved centres, under 500 pc",24243,270,230,279,244
+first,"moved centres, 500-770 pc",28371,452,438,457,468
+first,"stars at other distances, under 500 pc",2032,137,158,146,131
+first,"stars at other distances, 500-770 pc",2368,99,90,86,100
+first,"faster stars (1.5-2 km/s), under 500 pc",2032,22,21,22,16
+first,"faster stars (2-3 km/s), under 500 pc",2032,38,46,48,48
+second,"white dwarfs under 10 Myr, under 500 pc",2156,65,30,22,38
+second,"white dwarfs under 10 Myr, 500-770 pc",2466,71,43,51,43
+second,"white dwarfs 10-30 Myr, under 500 pc",2923,46,52,45,49
+second,"white dwarfs 10-30 Myr, 500-770 pc",820,16,17,14,12
+second,"white dwarfs 200-1000 Myr, under 500 pc",18776,136,141,134,137
+second,"white dwarfs 200-1000 Myr, 500-770 pc",17,0,1,0,0
+second,"ordinary stars, under 500 pc",21419,331,304,267,285
+second,"ordinary stars, 500-770 pc",24679,473,458,451,480
