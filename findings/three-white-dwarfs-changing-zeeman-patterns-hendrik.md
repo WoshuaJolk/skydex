@@ -1,0 +1,1028 @@
+---
+id: three-white-dwarfs-changing-zeeman-patterns-hendrik
+name: Three magnetic white dwarfs whose split hydrogen lines change within minutes
+batch_count: 3
+short_description: Single SDSS exposures show the Zeeman pattern change in 16 to 90 minutes, a sign of rotation within hours
+claim: J0914+0544, J0752+1725 and J1034+0327 are known magnetic white dwarfs. Their split hydrogen lines change between single SDSS exposures. In J0914+0544 the clean triplet is smeared out 23 minutes before a clear exposure. In J0752+1725 it dissolves within 90 minutes and is back the next night. In J1034+0327 the mean field rises from 6.5 to 7.4 MG and returns to 6.6 MG within 49 minutes. The stars probably rotate within hours and show us parts of the surface with different fields.
+claim_type: new analysis of known objects
+status: candidate
+kind: magnetic-white-dwarf-spectral-variability
+uat:
+- White dwarf stars
+- Magnetic fields
+- Stellar rotation
+moving: false
+discoverer: Hendrik (@Ginandstocks)
+discovered_date: '2026-12-26'
+viewer: data-plot
+images:
+  cutout: findings/assets/three-white-dwarfs-changing-zeeman-patterns-hendrik/field.webp
+  cutouts:
+  - src: findings/assets/three-white-dwarfs-changing-zeeman-patterns-hendrik/field.webp
+    label: J1034+0327 in the Legacy Surveys, 79 arcsec wide, north up, east left
+  cutout_label: J1034+0327 in the Legacy Surveys, 79 arcsec wide, north up, east left
+  crosshair: true
+  fov_arcsec: 79
+  survey: auto
+coords:
+  ra_deg: 158.6256
+  dec_deg: 3.46
+  epoch_mjd: 55654.15
+identifiers:
+- WD J1034+0327
+- Gaia DR3 3856950175919062144
+- J0914+0544
+- J0752+1725
+summary_rows:
+- label: J0914+0544 (138.6556 +5.7482)
+  value: clean triplet to smeared lines
+  dim: two exposures 23 minutes apart, January 2003
+- label: J0752+1725 (118.1455 +17.4235)
+  value: triplet near 6.3 MG dissolves and returns
+  dim: six exposures over two nights, November 2007
+- label: J1034+0327 (158.6256 +3.4600)
+  value: 6.5, 7.3, 7.4, 6.6 MG
+  dim: four exposures in 49 minutes, April 2011
+viewer_data:
+  export_pill: H-beta in single SDSS exposures
+  plot:
+    mode: line
+    x_label: Wavelength (A)
+    y_label: Flux (continuum = 1, stars shifted by 0.4)
+    series:
+    - label: J0914+0544, clear
+      color: '#7a7f88'
+      style: line
+      points:
+      - - 4566.7
+        - 1.818
+      - - 4574.7
+        - 1.813
+      - - 4582.7
+        - 1.823
+      - - 4590.7
+        - 1.777
+      - - 4598.7
+        - 1.798
+      - - 4606.7
+        - 1.812
+      - - 4614.7
+        - 1.795
+      - - 4622.7
+        - 1.788
+      - - 4630.7
+        - 1.771
+      - - 4638.7
+        - 1.787
+      - - 4646.7
+        - 1.823
+      - - 4654.7
+        - 1.757
+      - - 4662.7
+        - 1.775
+      - - 4670.7
+        - 1.785
+      - - 4678.7
+        - 1.773
+      - - 4686.7
+        - 1.794
+      - - 4694.7
+        - 1.731
+      - - 4702.7
+        - 1.748
+      - - 4710.7
+        - 1.733
+      - - 4718.7
+        - 1.735
+      - - 4726.7
+        - 1.699
+      - - 4734.7
+        - 1.654
+      - - 4742.7
+        - 1.619
+      - - 4750.7
+        - 1.636
+      - - 4758.7
+        - 1.634
+      - - 4766.7
+        - 1.638
+      - - 4774.7
+        - 1.625
+      - - 4782.7
+        - 1.563
+      - - 4790.7
+        - 1.483
+      - - 4798.7
+        - 1.422
+      - - 4806.7
+        - 1.448
+      - - 4814.7
+        - 1.496
+      - - 4822.7
+        - 1.538
+      - - 4830.7
+        - 1.549
+      - - 4838.7
+        - 1.489
+      - - 4846.7
+        - 1.424
+      - - 4854.7
+        - 1.348
+      - - 4862.7
+        - 1.329
+      - - 4870.7
+        - 1.496
+      - - 4878.7
+        - 1.5
+      - - 4886.7
+        - 1.54
+      - - 4894.7
+        - 1.535
+      - - 4902.7
+        - 1.423
+      - - 4910.7
+        - 1.397
+      - - 4918.7
+        - 1.488
+      - - 4926.7
+        - 1.559
+      - - 4934.7
+        - 1.606
+      - - 4942.7
+        - 1.576
+      - - 4950.7
+        - 1.623
+      - - 4958.7
+        - 1.649
+      - - 4966.7
+        - 1.663
+      - - 4974.7
+        - 1.661
+      - - 4982.7
+        - 1.715
+      - - 4990.7
+        - 1.675
+      - - 4998.7
+        - 1.736
+      - - 5006.7
+        - 1.755
+      - - 5014.7
+        - 1.745
+      - - 5022.7
+        - 1.737
+      - - 5030.7
+        - 1.748
+      - - 5038.7
+        - 1.717
+      - - 5046.7
+        - 1.734
+      - - 5054.7
+        - 1.773
+      - - 5062.7
+        - 1.756
+      - - 5070.7
+        - 1.791
+      - - 5078.7
+        - 1.781
+      - - 5086.7
+        - 1.803
+      - - 5094.7
+        - 1.798
+      - - 5102.7
+        - 1.782
+      - - 5110.7
+        - 1.776
+      - - 5118.7
+        - 1.814
+      - - 5126.7
+        - 1.797
+      - - 5134.7
+        - 1.829
+      - - 5142.7
+        - 1.8
+      - - 5150.7
+        - 1.796
+      - - 5158.7
+        - 1.814
+    - label: J0914+0544, 23 min earlier
+      color: '#c98a1b'
+      style: line
+      points:
+      - - 4566.7
+        - 1.83
+      - - 4574.7
+        - 1.789
+      - - 4582.7
+        - 1.812
+      - - 4590.7
+        - 1.807
+      - - 4598.7
+        - 1.814
+      - - 4606.7
+        - 1.794
+      - - 4614.7
+        - 1.79
+      - - 4622.7
+        - 1.787
+      - - 4630.7
+        - 1.773
+      - - 4638.7
+        - 1.765
+      - - 4646.7
+        - 1.754
+      - - 4654.7
+        - 1.786
+      - - 4662.7
+        - 1.744
+      - - 4670.7
+        - 1.764
+      - - 4678.7
+        - 1.75
+      - - 4686.7
+        - 1.723
+      - - 4694.7
+        - 1.684
+      - - 4702.7
+        - 1.727
+      - - 4710.7
+        - 1.661
+      - - 4718.7
+        - 1.687
+      - - 4726.7
+        - 1.629
+      - - 4734.7
+        - 1.59
+      - - 4742.7
+        - 1.613
+      - - 4750.7
+        - 1.594
+      - - 4758.7
+        - 1.612
+      - - 4766.7
+        - 1.625
+      - - 4774.7
+        - 1.585
+      - - 4782.7
+        - 1.594
+      - - 4790.7
+        - 1.584
+      - - 4798.7
+        - 1.544
+      - - 4806.7
+        - 1.538
+      - - 4814.7
+        - 1.569
+      - - 4822.7
+        - 1.52
+      - - 4830.7
+        - 1.498
+      - - 4838.7
+        - 1.446
+      - - 4846.7
+        - 1.429
+      - - 4854.7
+        - 1.418
+      - - 4862.7
+        - 1.478
+      - - 4870.7
+        - 1.558
+      - - 4878.7
+        - 1.621
+      - - 4886.7
+        - 1.641
+      - - 4894.7
+        - 1.673
+      - - 4902.7
+        - 1.576
+      - - 4910.7
+        - 1.529
+      - - 4918.7
+        - 1.472
+      - - 4926.7
+        - 1.485
+      - - 4934.7
+        - 1.512
+      - - 4942.7
+        - 1.564
+      - - 4950.7
+        - 1.607
+      - - 4958.7
+        - 1.562
+      - - 4966.7
+        - 1.636
+      - - 4974.7
+        - 1.664
+      - - 4982.7
+        - 1.705
+      - - 4990.7
+        - 1.696
+      - - 4998.7
+        - 1.688
+      - - 5006.7
+        - 1.694
+      - - 5014.7
+        - 1.728
+      - - 5022.7
+        - 1.739
+      - - 5030.7
+        - 1.749
+      - - 5038.7
+        - 1.78
+      - - 5046.7
+        - 1.735
+      - - 5054.7
+        - 1.76
+      - - 5062.7
+        - 1.768
+      - - 5070.7
+        - 1.808
+      - - 5078.7
+        - 1.792
+      - - 5086.7
+        - 1.76
+      - - 5094.7
+        - 1.803
+      - - 5102.7
+        - 1.774
+      - - 5110.7
+        - 1.784
+      - - 5118.7
+        - 1.804
+      - - 5126.7
+        - 1.829
+      - - 5134.7
+        - 1.771
+      - - 5142.7
+        - 1.841
+      - - 5150.7
+        - 1.807
+      - - 5158.7
+        - 1.792
+    - label: J0752+1725, clear
+      color: '#7a7f88'
+      style: line
+      points:
+      - - 4566.7
+        - 1.392
+      - - 4574.7
+        - 1.386
+      - - 4582.7
+        - 1.433
+      - - 4590.7
+        - 1.392
+      - - 4598.7
+        - 1.421
+      - - 4606.7
+        - 1.354
+      - - 4614.7
+        - 1.418
+      - - 4622.7
+        - 1.428
+      - - 4630.7
+        - 1.373
+      - - 4638.7
+        - 1.392
+      - - 4646.7
+        - 1.366
+      - - 4654.7
+        - 1.425
+      - - 4662.7
+        - 1.352
+      - - 4670.7
+        - 1.397
+      - - 4678.7
+        - 1.336
+      - - 4686.7
+        - 1.35
+      - - 4694.7
+        - 1.365
+      - - 4702.7
+        - 1.362
+      - - 4710.7
+        - 1.302
+      - - 4718.7
+        - 1.355
+      - - 4726.7
+        - 1.348
+      - - 4734.7
+        - 1.331
+      - - 4742.7
+        - 1.382
+      - - 4750.7
+        - 1.372
+      - - 4758.7
+        - 1.268
+      - - 4766.7
+        - 1.232
+      - - 4774.7
+        - 1.059
+      - - 4782.7
+        - 1.102
+      - - 4790.7
+        - 1.13
+      - - 4798.7
+        - 1.256
+      - - 4806.7
+        - 1.327
+      - - 4814.7
+        - 1.338
+      - - 4822.7
+        - 1.246
+      - - 4830.7
+        - 1.251
+      - - 4838.7
+        - 1.139
+      - - 4846.7
+        - 1.131
+      - - 4854.7
+        - 0.976
+      - - 4862.7
+        - 1.082
+      - - 4870.7
+        - 1.277
+      - - 4878.7
+        - 1.245
+      - - 4886.7
+        - 1.351
+      - - 4894.7
+        - 1.289
+      - - 4902.7
+        - 1.27
+      - - 4910.7
+        - 1.061
+      - - 4918.7
+        - 1.042
+      - - 4926.7
+        - 1.174
+      - - 4934.7
+        - 1.221
+      - - 4942.7
+        - 1.32
+      - - 4950.7
+        - 1.311
+      - - 4958.7
+        - 1.355
+      - - 4966.7
+        - 1.333
+      - - 4974.7
+        - 1.369
+      - - 4982.7
+        - 1.315
+      - - 4990.7
+        - 1.329
+      - - 4998.7
+        - 1.304
+      - - 5006.7
+        - 1.396
+      - - 5014.7
+        - 1.34
+      - - 5022.7
+        - 1.353
+      - - 5030.7
+        - 1.397
+      - - 5038.7
+        - 1.366
+      - - 5046.7
+        - 1.366
+      - - 5054.7
+        - 1.389
+      - - 5062.7
+        - 1.36
+      - - 5070.7
+        - 1.382
+      - - 5078.7
+        - 1.359
+      - - 5086.7
+        - 1.372
+      - - 5094.7
+        - 1.416
+      - - 5102.7
+        - 1.408
+      - - 5110.7
+        - 1.409
+      - - 5118.7
+        - 1.424
+      - - 5126.7
+        - 1.382
+      - - 5134.7
+        - 1.381
+      - - 5142.7
+        - 1.371
+      - - 5150.7
+        - 1.428
+      - - 5158.7
+        - 1.384
+    - label: J0752+1725, 90 min later
+      color: '#c8432b'
+      style: line
+      points:
+      - - 4566.7
+        - 1.413
+      - - 4574.7
+        - 1.42
+      - - 4582.7
+        - 1.423
+      - - 4590.7
+        - 1.428
+      - - 4598.7
+        - 1.403
+      - - 4606.7
+        - 1.392
+      - - 4614.7
+        - 1.408
+      - - 4622.7
+        - 1.323
+      - - 4630.7
+        - 1.384
+      - - 4638.7
+        - 1.292
+      - - 4646.7
+        - 1.34
+      - - 4654.7
+        - 1.323
+      - - 4662.7
+        - 1.313
+      - - 4670.7
+        - 1.295
+      - - 4678.7
+        - 1.265
+      - - 4686.7
+        - 1.246
+      - - 4694.7
+        - 1.286
+      - - 4702.7
+        - 1.335
+      - - 4710.7
+        - 1.347
+      - - 4718.7
+        - 1.302
+      - - 4726.7
+        - 1.381
+      - - 4734.7
+        - 1.436
+      - - 4742.7
+        - 1.384
+      - - 4750.7
+        - 1.376
+      - - 4758.7
+        - 1.329
+      - - 4766.7
+        - 1.331
+      - - 4774.7
+        - 1.342
+      - - 4782.7
+        - 1.332
+      - - 4790.7
+        - 1.295
+      - - 4798.7
+        - 1.3
+      - - 4806.7
+        - 1.297
+      - - 4814.7
+        - 1.192
+      - - 4822.7
+        - 1.206
+      - - 4830.7
+        - 1.217
+      - - 4838.7
+        - 1.148
+      - - 4846.7
+        - 1.163
+      - - 4854.7
+        - 1.299
+      - - 4862.7
+        - 1.322
+      - - 4870.7
+        - 1.466
+      - - 4878.7
+        - 1.368
+      - - 4886.7
+        - 1.323
+      - - 4894.7
+        - 1.354
+      - - 4902.7
+        - 1.373
+      - - 4910.7
+        - 1.248
+      - - 4918.7
+        - 1.105
+      - - 4926.7
+        - 1.211
+      - - 4934.7
+        - 1.231
+      - - 4942.7
+        - 1.28
+      - - 4950.7
+        - 1.227
+      - - 4958.7
+        - 1.204
+      - - 4966.7
+        - 1.3
+      - - 4974.7
+        - 1.31
+      - - 4982.7
+        - 1.327
+      - - 4990.7
+        - 1.363
+      - - 4998.7
+        - 1.391
+      - - 5006.7
+        - 1.398
+      - - 5014.7
+        - 1.46
+      - - 5022.7
+        - 1.407
+      - - 5030.7
+        - 1.327
+      - - 5038.7
+        - 1.387
+      - - 5046.7
+        - 1.475
+      - - 5054.7
+        - 1.356
+      - - 5062.7
+        - 1.373
+      - - 5070.7
+        - 1.404
+      - - 5078.7
+        - 1.394
+      - - 5086.7
+        - 1.415
+      - - 5094.7
+        - 1.394
+      - - 5102.7
+        - 1.374
+      - - 5110.7
+        - 1.399
+      - - 5118.7
+        - 1.396
+      - - 5126.7
+        - 1.426
+      - - 5134.7
+        - 1.419
+      - - 5142.7
+        - 1.367
+      - - 5150.7
+        - 1.462
+      - - 5158.7
+        - 1.37
+    - label: J1034+0327, first
+      color: '#7a7f88'
+      style: line
+      points:
+      - - 4566.7
+        - 1.009
+      - - 4574.7
+        - 0.997
+      - - 4582.7
+        - 0.998
+      - - 4590.7
+        - 1.01
+      - - 4598.7
+        - 0.999
+      - - 4606.7
+        - 1.01
+      - - 4614.7
+        - 0.992
+      - - 4622.7
+        - 1.001
+      - - 4630.7
+        - 0.982
+      - - 4638.7
+        - 0.997
+      - - 4646.7
+        - 0.978
+      - - 4654.7
+        - 0.977
+      - - 4662.7
+        - 0.953
+      - - 4670.7
+        - 0.959
+      - - 4678.7
+        - 0.944
+      - - 4686.7
+        - 0.923
+      - - 4694.7
+        - 0.91
+      - - 4702.7
+        - 0.891
+      - - 4710.7
+        - 0.835
+      - - 4718.7
+        - 0.846
+      - - 4726.7
+        - 0.886
+      - - 4734.7
+        - 0.874
+      - - 4742.7
+        - 0.834
+      - - 4750.7
+        - 0.813
+      - - 4758.7
+        - 0.768
+      - - 4766.7
+        - 0.706
+      - - 4774.7
+        - 0.627
+      - - 4782.7
+        - 0.638
+      - - 4790.7
+        - 0.666
+      - - 4798.7
+        - 0.75
+      - - 4806.7
+        - 0.758
+      - - 4814.7
+        - 0.777
+      - - 4822.7
+        - 0.742
+      - - 4830.7
+        - 0.662
+      - - 4838.7
+        - 0.61
+      - - 4846.7
+        - 0.568
+      - - 4854.7
+        - 0.515
+      - - 4862.7
+        - 0.595
+      - - 4870.7
+        - 0.687
+      - - 4878.7
+        - 0.754
+      - - 4886.7
+        - 0.77
+      - - 4894.7
+        - 0.788
+      - - 4902.7
+        - 0.738
+      - - 4910.7
+        - 0.614
+      - - 4918.7
+        - 0.57
+      - - 4926.7
+        - 0.634
+      - - 4934.7
+        - 0.686
+      - - 4942.7
+        - 0.742
+      - - 4950.7
+        - 0.79
+      - - 4958.7
+        - 0.823
+      - - 4966.7
+        - 0.87
+      - - 4974.7
+        - 0.885
+      - - 4982.7
+        - 0.871
+      - - 4990.7
+        - 0.876
+      - - 4998.7
+        - 0.866
+      - - 5006.7
+        - 0.9
+      - - 5014.7
+        - 0.916
+      - - 5022.7
+        - 0.941
+      - - 5030.7
+        - 0.98
+      - - 5038.7
+        - 0.979
+      - - 5046.7
+        - 0.974
+      - - 5054.7
+        - 0.947
+      - - 5062.7
+        - 0.993
+      - - 5070.7
+        - 0.989
+      - - 5078.7
+        - 0.977
+      - - 5086.7
+        - 0.992
+      - - 5094.7
+        - 0.997
+      - - 5102.7
+        - 1.018
+      - - 5110.7
+        - 1.008
+      - - 5118.7
+        - 0.978
+      - - 5126.7
+        - 0.999
+      - - 5134.7
+        - 0.983
+      - - 5142.7
+        - 1.009
+      - - 5150.7
+        - 1.008
+      - - 5158.7
+        - 1.002
+    - label: J1034+0327, 33 min later
+      color: '#3f8f5a'
+      style: line
+      points:
+      - - 4566.7
+        - 0.991
+      - - 4574.7
+        - 1.003
+      - - 4582.7
+        - 1.012
+      - - 4590.7
+        - 1.016
+      - - 4598.7
+        - 1.005
+      - - 4606.7
+        - 1.007
+      - - 4614.7
+        - 1.02
+      - - 4622.7
+        - 0.968
+      - - 4630.7
+        - 0.977
+      - - 4638.7
+        - 0.961
+      - - 4646.7
+        - 0.975
+      - - 4654.7
+        - 0.962
+      - - 4662.7
+        - 0.941
+      - - 4670.7
+        - 0.899
+      - - 4678.7
+        - 0.911
+      - - 4686.7
+        - 0.881
+      - - 4694.7
+        - 0.882
+      - - 4702.7
+        - 0.898
+      - - 4710.7
+        - 0.881
+      - - 4718.7
+        - 0.844
+      - - 4726.7
+        - 0.85
+      - - 4734.7
+        - 0.801
+      - - 4742.7
+        - 0.778
+      - - 4750.7
+        - 0.72
+      - - 4758.7
+        - 0.671
+      - - 4766.7
+        - 0.655
+      - - 4774.7
+        - 0.677
+      - - 4782.7
+        - 0.744
+      - - 4790.7
+        - 0.758
+      - - 4798.7
+        - 0.808
+      - - 4806.7
+        - 0.807
+      - - 4814.7
+        - 0.775
+      - - 4822.7
+        - 0.714
+      - - 4830.7
+        - 0.657
+      - - 4838.7
+        - 0.616
+      - - 4846.7
+        - 0.532
+      - - 4854.7
+        - 0.532
+      - - 4862.7
+        - 0.595
+      - - 4870.7
+        - 0.707
+      - - 4878.7
+        - 0.758
+      - - 4886.7
+        - 0.775
+      - - 4894.7
+        - 0.79
+      - - 4902.7
+        - 0.792
+      - - 4910.7
+        - 0.665
+      - - 4918.7
+        - 0.583
+      - - 4926.7
+        - 0.611
+      - - 4934.7
+        - 0.672
+      - - 4942.7
+        - 0.718
+      - - 4950.7
+        - 0.784
+      - - 4958.7
+        - 0.837
+      - - 4966.7
+        - 0.862
+      - - 4974.7
+        - 0.895
+      - - 4982.7
+        - 0.912
+      - - 4990.7
+        - 0.92
+      - - 4998.7
+        - 0.916
+      - - 5006.7
+        - 0.891
+      - - 5014.7
+        - 0.894
+      - - 5022.7
+        - 0.926
+      - - 5030.7
+        - 0.94
+      - - 5038.7
+        - 0.952
+      - - 5046.7
+        - 0.951
+      - - 5054.7
+        - 0.953
+      - - 5062.7
+        - 0.973
+      - - 5070.7
+        - 0.978
+      - - 5078.7
+        - 0.97
+      - - 5086.7
+        - 1.005
+      - - 5094.7
+        - 1.017
+      - - 5102.7
+        - 0.973
+      - - 5110.7
+        - 1.016
+      - - 5118.7
+        - 0.992
+      - - 5126.7
+        - 0.987
+      - - 5134.7
+        - 0.98
+      - - 5142.7
+        - 1.003
+      - - 5150.7
+        - 1.026
+      - - 5158.7
+        - 1.009
+reproduce:
+  command: python3 findings/code/three-white-dwarfs-changing-zeeman-patterns-hendrik/analyze.py
+  files:
+  - path: findings/code/three-white-dwarfs-changing-zeeman-patterns-hendrik/analyze.py
+    label: Change between exposures and field fits (needs numpy and scipy)
+  - path: findings/code/three-white-dwarfs-changing-zeeman-patterns-hendrik/spectra.csv
+    label: Single SDSS exposures, binned
+  - path: findings/code/three-white-dwarfs-changing-zeeman-patterns-hendrik/README.md
+    label: What each file contains
+  repo: null
+  data_inputs: Full SDSS spectrum files (DR17), which hold every single exposure.
+credit:
+  observed_by: SDSS, Legacy Surveys
+  measured_by: Hendrik (@Ginandstocks) with Claude, from public archive data
+  found_by: Hendrik (@Ginandstocks) with Claude, in a search of 9,007 SDSS spectra of white dwarfs
+data:
+  survey: SDSS
+  release: SDSS DR17
+  usage_rules: public data; derived measurements and small cutouts only
+known_check:
+  date: '2026-12-26'
+  sources:
+  - Skydex main, by position
+  - AAVSO VSX (mirror copy, not up to date)
+  - OpenAlex full text
+  - Amorim et al. 2023
+  - Jewett et al. 2024
+  result: All three are cataloged as magnetic white dwarfs. No earlier report of the changing lines found. SIMBAD could not be queried reliably.
+reported_to: not yet
+---
+
+## Plain-language summary
+A strong magnetic field splits each dark line in the light of a star into three. We looked at three white dwarfs with such fields and compared exposures taken minutes apart. The pattern is not the same from one exposure to the next. The simplest explanation is that the stars spin around within hours, so that we see sides with stronger and weaker fields in turn. Fast, magnetic white dwarfs may be what is left when two stars merge.
+
+## Evidence
+- **Two lines agree.** H-beta and H-alpha change together in all three stars, far above the noise.
+- **Blank regions stay the same.** A part of the spectrum without lines shows no change between the same exposures.
+- **It comes back.** J0752+1725 and J1034+0327 return to their first state.
+- **Neighbors are calm.** Fibers next to the stars show no matching change.
+- **Measured twice.** Two separately written programs give the same result.
+
+## Limits
+- There are only 3 to 6 exposures per star, so no rotation period is measured.
+- ZTF shows no clear period for any of them.
+- For J1034+0327 the field comes from a simple three-line model. It gives a mean over the visible side, not a map.
+
+## Confidence
+- **The lines change:** very high.
+- **Rotation within hours:** likely.
+
+## What would help
+Two to three hours of continuous spectra of each star.
