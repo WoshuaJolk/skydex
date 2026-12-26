@@ -1,0 +1,16 @@
+"""Draws the figure from the attached tables: uv run --with numpy,scipy,matplotlib,pillow python make_figure.py out.webp"""
+import sys; import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from check_moon import *
+BLUE, INK, SOFT, GRID = '#257de0', '#191919', '#5a5a5a', '#e4e4e4'
+plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 11, 'text.color': INK, 'axes.labelcolor': INK, 'xtick.color': SOFT, 'ytick.color': SOFT, 'axes.edgecolor': '#bbbbbb', 'axes.spines.top': False, 'axes.spines.right': False})
+fig, (a1, a2, a3) = plt.subplots(1, 3, figsize=(15, 4.5), facecolor='white', gridspec_kw=dict(left=.052, right=.975, top=.9, bottom=.14, wspace=.24))
+s = np.hypot(G['al_error_mas'], g[3]); x = (moon(p, G['t_tdb'])*al).sum(1)*G['mas_per_km']; c = np.linalg.lstsq(np.column_stack([J, x])/s[:, None], G['al_residual_mas']/s, rcond=None)[0]; r = G['al_residual_mas'] - J @ c[:6]
+a1.axhline(0, color=GRID, lw=1); a1.errorbar(x/1e3, r, yerr=s, fmt='none', ecolor='#c9c9c9', lw=1, zorder=1); a1.scatter(x/1e3, r, s=26, color=BLUE, ec='white', lw=.7, zorder=3); q = np.array([-620, 620]); a1.plot(q/1e3, c[6]*q, color=INK, lw=1.4, zorder=2)
+a1.set_xlim(-.64, .64); a1.set_ylim(-2.4, 2.4); a1.set_xlabel('Moon\'s place along the scan (arcsec)'); a1.set_ylabel('Makemake\'s shift (mas)'); a1.set_title('Makemake moves opposite to its moon', loc='left', fontsize=12)
+F = np.arange(1/100, 1/3, 4e-5); D = np.array([drop(1/f_) for f_ in F]); a2.plot(1/F, D, color=INK, lw=.6); a2.axvline(p[1], color=BLUE, lw=6, alpha=.28, zorder=0); a2.set_xscale('log'); a2.set_xlim(3, 100); a2.set_ylim(0, 56); a2.set_xticks([3, 5, 10, 18, 30, 50, 100], ['3', '5', '10', '18', '30', '50', '100']); a2.minorticks_off(); a2.text(p[1]*1.08, 51.5, 'moon\'s period (Hubble)', fontsize=10.5)
+a2.set_xlabel('Period (days)'); a2.set_ylabel('Fall of chi-squared'); a2.set_title('Other periods do not fit as well', loc='left', fontsize=12)
+m = np.isfinite(G['g_mag_reduced']); u = np.cross(e[0], n[0]); v = moon(p, G['t_tdb'][m]); side = np.cross(u, axes(p[2], p[3])[0]); phi = np.arctan2(v @ side/np.linalg.norm(side), v @ u)/2/np.pi % 1      # 0: moon behind Makemake, 0.5: in front
+y = G['g_mag_reduced'][m]; A = np.column_stack([np.ones(m.sum()), G['phase_angle_deg'][m]]); y = y - A @ np.linalg.lstsq(A, y, rcond=None)[0]; z = np.linspace(0, 1, 200)
+a3.plot(z, -.16*np.cos(2*np.pi*z), color='#8a8a8a', lw=1.6, ls=(0, (5, 3)), label='needed if one bright side made the shift'); a3.scatter(phi, y, s=26, color=BLUE, ec='white', lw=.7, zorder=3, label='Gaia, 65 passes'); a3.set_xlim(0, 1); a3.set_ylim(.28, -.28); a3.set_xticks([0, .25, .5, .75, 1], ['behind', '', 'in front', '', 'behind']); a3.set_yticks([.2, .1, 0, -.1, -.2], ['0.2', '0.1', '0', '−0.1', '−0.2'])
+a3.set_xlabel('Moon\'s place on its orbit, seen from Gaia'); a3.set_ylabel('Makemake\'s brightness (mag)'); a3.set_title('No brightness wave in step with the moon', loc='left', fontsize=12); a3.legend(frameon=False, fontsize=10.5, loc='upper center', ncols=1, handlelength=2.2, borderaxespad=.1)
+k = y.argmax(); a3.text(phi[k], .195, '10 May 2015, see Limits', ha='center', va='center', fontsize=10)
+fig.savefig(sys.argv[1].replace('.webp', '.png'), dpi=110); from PIL import Image; Image.open(sys.argv[1].replace('.webp', '.png')).convert('RGB').save(sys.argv[1], quality=88, method=6)
