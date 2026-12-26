@@ -1,0 +1,4 @@
+Gaia table: period 2.455735 d, depth 16.58 mmag; TESS period 3.961455 d
+control, known transiting planets in that table: period agrees for 54, differs for 111
+TESS period: 6 of 100 points fall in transit, mean dimming 15.5 mmag; each: 16 15 11 13 17 20
+Gaia table period: 7 of 100 points fall in transit, mean dimming 7.7 mmag; each: -1 15 11 13 -2 0 17
