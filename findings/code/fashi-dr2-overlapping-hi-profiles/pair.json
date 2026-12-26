@@ -1,0 +1,7 @@
+{
+  "agc_optical_sep_arcsec": 150.04308,
+  "max_optical_to_aperture_center_arcsec": 113.63417,
+  "min_aperture_radius_arcsec": 282.0,
+  "off_channels": 827,
+  "off_correlation": 0.83875
+}
