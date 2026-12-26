@@ -1,0 +1,4 @@
+season,mean_mjd_utc,ra_deg,dec_deg,err_east_arcsec,err_north_arcsec,signal_to_noise,frames
+2013 Sep-Nov,56574.17323,343.903816,0.706882,0.067,0.07,11.96,17
+2016 Sep,57655.13252,346.558036,1.042585,0.337,0.504,3.1,3
+2018 Sep-Nov,58395.46176,348.030994,1.126471,0.209,0.183,5.37,3
