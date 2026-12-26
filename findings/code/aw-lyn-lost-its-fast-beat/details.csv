@@ -1,0 +1,36 @@
+test,survey,start,end,points,slow_swing,slow_err,fast_swing,fast_err,wrong_99,fast_over_slow,note
+spring,ZTF,2021.24,2021.45,165,0.669,0.056,0.410,0.052,0.230,0.613,"MJD 59303 to 59380, 39 nights"
+shape,ZTF,2021.242,2021.453,166,,,,,,,"MJD 59303 to 59380: rms 0.182, size 0.64 of the later curve; the later curve itself scatters by 0.028"
+shape,ZTF,2021.624,2021.684,74,,,,,,,"MJD 59442 to 59465: rms 0.115, size 0.59 of the later curve; the later curve itself scatters by 0.028"
+shape,ZTF,2021.703,2021.749,17,,,,,,,"MJD 59471 to 59488: rms 0.049, size 0.83 of the later curve; the later curve itself scatters by 0.028"
+shape,ZTF,2021.752,2021.793,50,,,,,,,"MJD 59489 to 59505: rms 0.057, size 0.94 of the later curve; the later curve itself scatters by 0.028"
+shape,ZTF,2021.807,2021.886,94,,,,,,,"MJD 59509 to 59538: rms 0.031, size 0.94 of the later curve; the later curve itself scatters by 0.028"
+shape,ZTF,2021.891,2022.162,36,,,,,,,"MJD 59540 to 59639: rms 0.055, size 1.00 of the later curve; the later curve itself scatters by 0.028"
+step,ATLAS,2026.962,2026.973,23,,,,,,,"MJD 61392 to 61396: rms 102 without an offset, 28 with an offset of 226 microjansky (size 0.92 of the later curve)"
+shape,ATLAS,2021.245,2021.360,30,,,,,,,"MJD 59304 to 59346: rms 160.469, size 0.42 of the later curve; the later curve itself scatters by 46.274"
+shape,ATLAS,2021.755,2021.794,24,,,,,,,"MJD 59491 to 59505: rms 37.303, size 1.00 of the later curve; the later curve itself scatters by 46.274"
+shape,ATLAS,2021.799,2021.889,45,,,,,,,"MJD 59507 to 59540: rms 45.526, size 0.96 of the later curve; the later curve itself scatters by 46.274"
+shape,ATLAS,2021.903,2022.163,217,,,,,,,"MJD 59544 to 59639: rms 42.355, size 1.02 of the later curve; the later curve itself scatters by 46.274"
+strict,ZTF,2021.62,2022.45,385,0.998,0.012,0.017,0.011,0.062,0.017,
+strict,ZTF,2022.62,2023.45,545,1.066,0.003,0.007,0.003,0.011,0.007,
+strict,ZTF,2023.62,2024.45,474,1.068,0.004,0.005,0.004,0.012,0.005,
+strict,ZTF,2024.63,2025.38,209,1.072,0.006,0.010,0.006,0.019,0.009,
+green,ZTF,2018.67,2019.34,158,0.528,0.016,0.429,0.016,0.184,0.812,
+green,ZTF,2019.65,2020.40,219,0.598,0.009,0.483,0.009,0.162,0.808,
+green,ZTF,2020.67,2021.35,420,0.613,0.009,0.425,0.009,0.132,0.693,
+green,ZTF,2021.70,2022.36,115,1.006,0.020,0.049,0.022,0.068,0.049,
+green,ZTF,2022.71,2023.33,175,1.046,0.012,0.066,0.013,0.049,0.063,
+green,ZTF,2023.68,2024.34,185,1.045,0.015,0.050,0.015,0.053,0.048,
+green,ZTF,2024.71,2025.38,93,1.071,0.028,0.071,0.029,0.099,0.066,
+limit,ATLAS,2026.66,2026.97,211,832.984,18.350,70.481,20.233,97.856,0.085,planted 100 microjansky: 0.65 found
+limit,ATLAS,2026.66,2026.97,211,832.984,18.350,70.481,20.233,97.856,0.085,planted 125 microjansky: 0.68 found
+limit,ATLAS,2026.66,2026.97,211,832.984,18.350,70.481,20.233,97.856,0.085,planted 140 microjansky: 0.78 found
+limit,ATLAS,2026.66,2026.97,211,832.984,18.350,70.481,20.233,97.856,0.085,planted 155 microjansky: 0.85 found
+limit,ATLAS,2026.66,2026.96,190,811.754,17.056,30.278,19.675,75.443,0.037,planted 100 microjansky: 0.80 found without the last five nights
+limit,ATLAS,2026.66,2026.96,190,811.754,17.056,30.278,19.675,75.443,0.037,planted 125 microjansky: 1.00 found without the last five nights
+limit,ATLAS,2026.66,2026.96,190,811.754,17.056,30.278,19.675,75.443,0.037,planted 140 microjansky: 1.00 found without the last five nights
+limit,ATLAS,2026.66,2026.96,190,811.754,17.056,30.278,19.675,75.443,0.037,planted 155 microjansky: 1.00 found without the last five nights
+split,ATLAS,2025.65,2025.99,69,974.588,66.382,1121.663,68.439,1132.899,1.151,"Gaia DR4 3086232798760817024, autumn 2025"
+split,ATLAS,2026.00,2026.41,113,219.130,50.159,834.398,51.635,596.007,3.808,"Gaia DR4 3086232798760817024, January to June 2026"
+search,TESS,2022.00,2022.07,1062,31.686,,0.420,,,0.013,strongest elsewhere at 3.16 per day
+search,TESS,2022.98,2023.05,827,31.400,,0.589,,,0.019,strongest elsewhere at 1.74 per day
