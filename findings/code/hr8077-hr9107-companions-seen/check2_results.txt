@@ -1,0 +1,176 @@
+Printed results of the check2_* scripts, 2026-12-26 (AI agents, Claude).
+Files with 0034 and 0035 are HR 9107, 0470 and 0471 are HR 8077; all others are comparison stars. r = 832 nm, b = 562 nm.
+x, y in camera pixels; "angle" is the detector angle, not the position angle on the sky. Each map shows a point and its mirror image, so the side is not decided here.
+Beyond 7 px = 73 mas (HR 9107) and 69 mas (HR 8077). "inside" = strongest point between 4.5 and 7 px.
+
+##### check2_scale.py
+S20210921Z0539r: Gaia N 517.5 E -1328.9 mas (1426.1); peak at (-48.81,+136.77) px -> 9.820 mas/px, turn -178.36
+S20210919Z0427r: Gaia N -490.5 E -538.8 mas (728.7); peak at (+51.36,+53.87) px -> 9.790 mas/px, turn -178.68
+S20210919Z0359r: Gaia N 468.8 E -967.2 mas (1074.8); peak at (-45.10,+99.44) px -> 9.843 mas/px, turn -178.53
+  camera S: 9.823 mas/px, position angle = -178.46 + detector angle; misfits [2.5 3.7 2.6] mas
+    companion (-3.29, 11.9): 121.3 mas at 287.0
+    companion (-3.33, 11.94): 121.8 mas at 287.1
+N20251210A0109r: Gaia N 993.9 E 131.0 mas (1002.5); peak at (-95.34,-9.18) px -> 10.467 mas/px, turn -177.99
+N20251214A0033r: Gaia N 917.4 E -270.7 mas (956.5); peak at (-86.80,+28.70) px -> 10.463 mas/px, turn -178.15
+  camera N: 10.465 mas/px, position angle = -178.06 + detector angle; misfits [1.3 1.4] mas
+    companion (4.92, -6.68): 86.8 mas at 128.3
+    companion (4.91, -6.52): 85.4 mas at 128.9
+
+##### check2_speckle.py
+===== search
+N20251212A0034r HR 9107  kmax 0.34: strongest beyond 7 px: (-4.99,+6.70) px = 87.3 mas, angle 128.2 or +180, ratio 0.0303 (3.80 mag), strength 54.5; next 0.0099 strength 18.7; inside: 0.0338 strength 38.2 at 4.7 px
+N20251212A0034r HR 9107  kmax 0.4: strongest beyond 7 px: (-4.92,+6.68) px = 86.7 mas, angle 127.9 or +180, ratio 0.0336 (3.69 mag), strength 65.2; next 0.0077 strength 16.0; inside: 0.0255 strength 37.4 at 4.7 px
+N20251212A0034r HR 9107  kmax 0.44: strongest beyond 7 px: (-4.89,+6.67) px = 86.4 mas, angle 127.8 or +180, ratio 0.0337 (3.68 mag), strength 66.3; next 0.0096 strength 20.0; inside: 0.0272 strength 41.5 at 4.7 px
+N20251212A0035r HR 9107  kmax 0.34: strongest beyond 7 px: (-4.98,+6.54) px = 85.9 mas, angle 128.8 or +180, ratio 0.0391 (3.52 mag), strength 66.9; next 0.0106 strength 17.8; inside: 0.0322 strength 35.1 at 4.7 px
+N20251212A0035r HR 9107  kmax 0.4: strongest beyond 7 px: (-4.91,+6.52) px = 85.3 mas, angle 128.5 or +180, ratio 0.0409 (3.47 mag), strength 76.7; next 0.0077 strength 14.4; inside: 0.0273 strength 39.1 at 4.7 px
+N20251212A0035r HR 9107  kmax 0.44: strongest beyond 7 px: (-4.87,+6.50) px = 84.8 mas, angle 128.3 or +180, ratio 0.0400 (3.49 mag), strength 76.7; next 0.0091 strength 17.6; inside: 0.0281 strength 42.5 at 4.7 px
+N20251212A0008r HR 8761  kmax 0.4: strongest beyond 7 px: (+6.27,+0.64) px = 65.8 mas, angle 7.4 or +180, ratio 0.0059 (5.57 mag), strength 14.6; next 0.0040 strength 13.0; inside: 0.0144 strength 34.7 at 4.6 px
+N20251212A0016r HR 9028  kmax 0.4: strongest beyond 7 px: (+3.14,+6.82) px = 78.4 mas, angle 66.8 or +180, ratio 0.0049 (5.78 mag), strength 13.5; next 0.0045 strength 12.8; inside: 0.0122 strength 25.3 at 4.6 px
+N20251212A0020r HR 9053  kmax 0.4: strongest beyond 7 px: (-4.05,+6.39) px = 79.1 mas, angle 123.9 or +180, ratio 0.0037 (6.07 mag), strength 13.7; next 0.0031 strength 12.2; inside: 0.0045 strength 15.3 at 6.0 px
+N20251212A0049r HR 0296  kmax 0.4: strongest beyond 7 px: (-3.68,+4.86) px = 63.6 mas, angle 128.7 or +180, ratio 0.0185 (4.33 mag), strength 19.8; next 0.0071 strength 18.6; inside: 0.0241 strength 45.7 at 4.5 px
+N20251212A0078r HR 1119  kmax 0.4: strongest beyond 7 px: (-7.32,+2.36) px = 80.3 mas, angle 163.7 or +180, ratio 0.0050 (5.76 mag), strength 14.7; next 0.0044 strength 14.4; inside: 0.0094 strength 21.9 at 4.6 px
+N20251212A0086r HR 1237  kmax 0.4: strongest beyond 7 px: (-7.67,+2.48) px = 84.3 mas, angle 163.6 or +180, ratio 0.0072 (5.36 mag), strength 16.4; next 0.0058 strength 14.1; inside: 0.0195 strength 34.8 at 4.9 px
+N20251212A0135r HR 1477  kmax 0.4: strongest beyond 7 px: (-0.91,+8.52) px = 89.6 mas, angle 97.6 or +180, ratio 0.0061 (5.53 mag), strength 19.6; next 0.0049 strength 15.3; inside: 0.0109 strength 26.1 at 4.9 px
+S20210921Z0470r HR 8077  kmax 0.34: strongest beyond 7 px: (-3.28,+11.92) px = 121.4 mas, angle 106.8 or +180, ratio 0.0282 (3.87 mag), strength 68.9; next 0.0053 strength 13.0; inside: 0.0056 strength 11.0 at 5.9 px
+S20210921Z0470r HR 8077  kmax 0.4: strongest beyond 7 px: (-3.29,+11.90) px = 121.2 mas, angle 106.9 or +180, ratio 0.0259 (3.97 mag), strength 68.5; next 0.0051 strength 13.5; inside: 0.0052 strength 13.7 at 6.5 px
+S20210921Z0470r HR 8077  kmax 0.44: strongest beyond 7 px: (-3.30,+11.90) px = 121.3 mas, angle 107.0 or +180, ratio 0.0257 (3.98 mag), strength 67.6; next 0.0047 strength 12.3; inside: 0.0057 strength 14.2 at 6.0 px
+S20210921Z0471r HR 8077  kmax 0.34: strongest beyond 7 px: (-3.32,+11.96) px = 121.9 mas, angle 107.0 or +180, ratio 0.0265 (3.94 mag), strength 68.0; next 0.0060 strength 14.7; inside: 0.0072 strength 14.6 at 5.7 px
+S20210921Z0471r HR 8077  kmax 0.4: strongest beyond 7 px: (-3.33,+11.94) px = 121.7 mas, angle 107.0 or +180, ratio 0.0254 (3.99 mag), strength 69.1; next 0.0054 strength 14.6; inside: 0.0093 strength 18.4 at 4.6 px
+S20210921Z0471r HR 8077  kmax 0.44: strongest beyond 7 px: (-3.34,+11.94) px = 121.7 mas, angle 107.1 or +180, ratio 0.0253 (3.99 mag), strength 68.1; next 0.0057 strength 15.0; inside: 0.0086 strength 20.1 at 5.6 px
+S20210921Z0451r HR 7584  kmax 0.4: strongest beyond 7 px: (-6.56,+7.99) px = 101.5 mas, angle 130.9 or +180, ratio 0.0061 (5.54 mag), strength 21.2; next 0.0046 strength 15.7; inside: 0.0078 strength 23.0 at 5.8 px
+S20210921Z0458r HR 7985  kmax 0.4: strongest beyond 7 px: (+6.57,+3.83) px = 74.7 mas, angle 31.7 or +180, ratio 0.0098 (5.02 mag), strength 30.3; next 0.0041 strength 13.1; inside: 0.0112 strength 27.4 at 5.0 px
+S20210921Z0501r HR 8021  kmax 0.4: strongest beyond 7 px: (-7.96,+0.94) px = 78.7 mas, angle 174.8 or +180, ratio 0.0067 (5.43 mag), strength 22.3; next 0.0028 strength 9.9; inside: 0.0071 strength 17.2 at 4.5 px
+S20210921Z0511r HR 7812  kmax 0.4: strongest beyond 7 px: (+5.23,+4.67) px = 68.9 mas, angle 43.2 or +180, ratio 0.0040 (6.01 mag), strength 11.6; next 0.0034 strength 11.0; inside: 0.0062 strength 17.2 at 5.9 px
+S20210921Z0517r HR 8323  kmax 0.4: strongest beyond 7 px: (+6.00,+7.51) px = 94.4 mas, angle 52.9 or +180, ratio 0.0024 (6.56 mag), strength 9.2; next 0.0023 strength 9.1; inside: 0.0116 strength 31.8 at 4.5 px
+===== stability
+N20251212A0034r HR 9107 all frames (-4.92,+6.68) 8.29 px 3.69 mag
+   5 time blocks: length [8.26, 8.23, 8.13, 8.42, 8.46] angle [126.2, 126.0, 125.6, 127.2, 126.8] mag [3.84, 3.64, 3.64, 3.55, 3.91]
+   4 sharpness classes (blurred to sharp), same class of the comparison stars: length [8.07, 8.28, 8.35, 8.43] angle [126.1, 127.2, 126.4, 126.5] mag [3.57, 3.86, 3.62, 3.71]
+   4 sharpness classes (blurred to sharp), all frames of the comparison stars: length [8.09, 8.29, 8.33, 8.42] angle [126.0, 126.8, 126.3, 126.4] mag [3.58, 3.82, 3.57, 3.73]
+   one comparison star at a time: length [8.29, 8.33, 8.31, 8.25, 8.27, 8.3, 8.32] mag [3.68, 3.71, 3.71, 3.68, 3.66, 3.68, 3.69]
+   leave one comparison star out: length [8.3, 8.28, 8.3, 8.31, 8.32, 8.29, 8.29] mag [3.68, 3.68, 3.69, 3.68, 3.71, 3.69, 3.68]
+   12 other frequency ranges: length 8.27 to 8.42 px, mag 3.69 to 3.88
+N20251212A0035r HR 9107 all frames (-4.91,+6.52) 8.17 px 3.47 mag
+   5 time blocks: length [8.17, 8.26, 8.22, 8.19, 8.06] angle [126.2, 126.8, 127.4, 127.0, 127.2] mag [3.59, 3.44, 3.36, 3.43, 3.56]
+   4 sharpness classes (blurred to sharp), same class of the comparison stars: length [8.13, 8.19, 8.21, 8.2] angle [126.2, 127.3, 126.9, 127.5] mag [3.57, 3.48, 3.43, 3.46]
+   4 sharpness classes (blurred to sharp), all frames of the comparison stars: length [8.12, 8.18, 8.2, 8.2] angle [126.3, 127.1, 126.7, 127.6] mag [3.56, 3.44, 3.39, 3.47]
+   one comparison star at a time: length [8.18, 8.2, 8.19, 8.15, 8.17, 8.19, 8.21] mag [3.48, 3.5, 3.5, 3.47, 3.46, 3.47, 3.49]
+   leave one comparison star out: length [8.17, 8.17, 8.17, 8.19, 8.18, 8.16, 8.16] mag [3.47, 3.47, 3.47, 3.48, 3.49, 3.47, 3.47]
+   12 other frequency ranges: length 8.12 to 8.32 px, mag 3.46 to 3.56
+   N20251212A0034r HR 9107  ratio at the place +0.0336; other angles at least 15 deg away -0.0025 +- 0.0038, largest 0.0042
+   N20251212A0035r HR 9107  ratio at the place +0.0406; other angles at least 15 deg away -0.0030 +- 0.0043, largest 0.0075
+   N20251212A0008r HR 8761  ratio at the place -0.0012; other angles at least 15 deg away -0.0001 +- 0.0018, largest 0.0036
+   N20251212A0016r HR 9028  ratio at the place +0.0041; other angles at least 15 deg away -0.0002 +- 0.0024, largest 0.0042
+   N20251212A0020r HR 9053  ratio at the place +0.0028; other angles at least 15 deg away -0.0004 +- 0.0011, largest 0.0015
+   N20251212A0049r HR 0296  ratio at the place -0.0036; other angles at least 15 deg away +0.0005 +- 0.0027, largest 0.0059
+   N20251212A0078r HR 1119  ratio at the place -0.0021; other angles at least 15 deg away +0.0003 +- 0.0025, largest 0.0039
+   N20251212A0086r HR 1237  ratio at the place +0.0009; other angles at least 15 deg away -0.0003 +- 0.0029, largest 0.0069
+   N20251212A0135r HR 1477  ratio at the place -0.0004; other angles at least 15 deg away +0.0000 +- 0.0033, largest 0.0059
+   PLANTED 84: strongest point in the right place 84; length error -0.002 +- 0.058 px, angle error +0.01 +- 0.29 deg, brightness back/in 0.970 +- 0.075
+S20210921Z0470r HR 8077 all frames (-3.29,+11.90) 12.35 px 3.97 mag
+   5 time blocks: length [12.37, 12.26, 12.38, 12.28, 12.4] angle [105.1, 105.5, 105.3, 105.7, 105.6] mag [4.04, 3.88, 3.9, 3.98, 3.91]
+   4 sharpness classes (blurred to sharp), same class of the comparison stars: length [12.39, 12.3, 12.41, 12.25] angle [105.3, 105.9, 105.5, 105.3] mag [3.94, 4.05, 3.94, 3.86]
+   4 sharpness classes (blurred to sharp), all frames of the comparison stars: length [12.39, 12.31, 12.42, 12.27] angle [105.2, 105.8, 105.5, 105.3] mag [3.94, 4.06, 3.94, 3.85]
+   one comparison star at a time: length [12.36, 12.36, 12.32, 12.32, 12.31] mag [3.97, 4.02, 3.94, 3.94, 3.94]
+   leave one comparison star out: length [12.33, 12.34, 12.35, 12.35, 12.35] mag [3.97, 3.95, 3.97, 3.98, 3.97]
+   12 other frequency ranges: length 12.34 to 12.36 px, mag 3.87 to 4.00
+S20210921Z0471r HR 8077 all frames (-3.33,+11.94) 12.40 px 3.99 mag
+   5 time blocks: length [12.46, 12.34, 12.32, 12.43, 12.42] angle [105.2, 105.3, 105.8, 105.5, 105.6] mag [3.94, 3.97, 4.07, 4.05, 3.94]
+   4 sharpness classes (blurred to sharp), same class of the comparison stars: length [12.48, 12.47, 12.38, 12.29] angle [105.9, 105.3, 105.5, 105.6] mag [3.9, 3.95, 4.06, 4.01]
+   4 sharpness classes (blurred to sharp), all frames of the comparison stars: length [12.48, 12.47, 12.37, 12.32] angle [105.9, 105.2, 105.5, 105.6] mag [3.91, 3.95, 4.07, 3.99]
+   one comparison star at a time: length [12.42, 12.41, 12.39, 12.39, 12.37] mag [3.99, 4.04, 3.98, 3.98, 3.98]
+   leave one comparison star out: length [12.39, 12.39, 12.4, 12.4, 12.4] mag [4.0, 3.97, 3.99, 4.0, 3.99]
+   12 other frequency ranges: length 12.39 to 12.42 px, mag 3.93 to 4.02
+   S20210921Z0470r HR 8077  ratio at the place +0.0259; other angles at least 15 deg away -0.0012 +- 0.0010, largest 0.0002
+   S20210921Z0471r HR 8077  ratio at the place +0.0254; other angles at least 15 deg away -0.0012 +- 0.0010, largest 0.0008
+   S20210921Z0451r HR 7584  ratio at the place -0.0011; other angles at least 15 deg away +0.0001 +- 0.0009, largest 0.0013
+   S20210921Z0458r HR 7985  ratio at the place +0.0027; other angles at least 15 deg away -0.0001 +- 0.0015, largest 0.0026
+   S20210921Z0501r HR 8021  ratio at the place -0.0002; other angles at least 15 deg away -0.0000 +- 0.0007, largest 0.0013
+   S20210921Z0511r HR 7812  ratio at the place -0.0004; other angles at least 15 deg away +0.0000 +- 0.0007, largest 0.0019
+   S20210921Z0517r HR 8323  ratio at the place -0.0005; other angles at least 15 deg away -0.0000 +- 0.0009, largest 0.0016
+   PLANTED 60: strongest point in the right place 60; length error +0.000 +- 0.041 px, angle error -0.01 +- 0.18 deg, brightness back/in 0.974 +- 0.045
+===== zenith
+spread inside the 812-852 nm band at 4200 m (0.61 of sea-level air) for tan z = 0.44: 12 mas; at 2700 m (0.73), tan z 0.82: 27 mas
+wavelength that would be shifted 86 mas from 832 nm at tan z 0.44: extremes reached: 400 nm 437 mas (toward the zenith), 1100 nm -53 mas (away)
+camera N: companion +4.7 deg from the zenith line (detector); zenith lines and tan z: {'0008r': (143, 0.89), '0016r': (152, 0.68), '0020r': (146, 0.6), '0049r': (25, 0.52), '0078r': (143, 0.5), '0086r': (101, 0.3), '0135r': (39, 0.12), '0034r': (124, 0.44), '0035r': (123, 0.44)}
+   N20251212A0034r HR 9107  ratio at the same place relative to its own zenith line +0.0335, largest within 15 deg +0.0335
+   N20251212A0035r HR 9107  ratio at the same place relative to its own zenith line +0.0403, largest within 15 deg +0.0403
+   N20251212A0008r HR 8761  ratio at the same place relative to its own zenith line +0.0022, largest within 15 deg +0.0036
+   N20251212A0016r HR 9028  ratio at the same place relative to its own zenith line +0.0027, largest within 15 deg +0.0027
+   N20251212A0020r HR 9053  ratio at the same place relative to its own zenith line -0.0012, largest within 15 deg +0.0023
+   N20251212A0049r HR 0296  ratio at the same place relative to its own zenith line -0.0019, largest within 15 deg +0.0013
+   N20251212A0078r HR 1119  ratio at the same place relative to its own zenith line -0.0034, largest within 15 deg +0.0039
+   N20251212A0086r HR 1237  ratio at the same place relative to its own zenith line -0.0040, largest within 15 deg +0.0015
+   N20251212A0135r HR 1477  ratio at the same place relative to its own zenith line -0.0014, largest within 15 deg +0.0004
+   N20251212A0034r with free atmospheric spread terms for all stars: (-4.87,+6.61) px 85.8 mas, angle 127.9, 3.73 mag; strongest point of the whole map from 4 px: (-5.0,+6.5) 0.0313
+   N20251212A0035r with free atmospheric spread terms for all stars: (-4.90,+6.51) px 85.2 mas, angle 128.5, 3.49 mag; strongest point of the whole map from 4 px: (-5.0,+6.5) 0.0398
+camera S: companion +85.2 deg from the zenith line (detector); zenith lines and tan z: {'0451r': (21, 0.43), '0458r': (35, 0.6), '0501r': (2, 1.06), '0511r': (16, 1.25), '0517r': (2, 0.31), '0470r': (22, 0.82), '0471r': (22, 0.82)}
+   S20210921Z0470r HR 8077  ratio at the same place relative to its own zenith line +0.0258, largest within 15 deg +0.0258
+   S20210921Z0471r HR 8077  ratio at the same place relative to its own zenith line +0.0254, largest within 15 deg +0.0254
+   S20210921Z0451r HR 7584  ratio at the same place relative to its own zenith line -0.0016, largest within 15 deg +0.0023
+   S20210921Z0458r HR 7985  ratio at the same place relative to its own zenith line +0.0005, largest within 15 deg +0.0036
+   S20210921Z0501r HR 8021  ratio at the same place relative to its own zenith line -0.0006, largest within 15 deg +0.0009
+   S20210921Z0511r HR 7812  ratio at the same place relative to its own zenith line +0.0008, largest within 15 deg +0.0008
+   S20210921Z0517r HR 8323  ratio at the same place relative to its own zenith line -0.0005, largest within 15 deg +0.0008
+   S20210921Z0470r with free atmospheric spread terms for all stars: (-3.29,+11.89) px 121.1 mas, angle 107.0, 3.93 mag; strongest point of the whole map from 4 px: (-3.5,+12.0) 0.0258
+   S20210921Z0471r with free atmospheric spread terms for all stars: (-3.32,+11.92) px 121.5 mas, angle 107.1, 3.95 mag; strongest point of the whole map from 4 px: (-3.5,+12.0) 0.0256
+===== blue
+N20251212A0034b k 0.08-0.42 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0118 strength 26.4; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0118 strength 26.4 | held at the red place 0.0096 (other angles -0.0003 +- 0.0021, largest 0.0041); free from there (+4.78,+6.30) 77.8 mas 4.78 mag; at 0.675 of the distance -0.0039 (others +- 0.0050)
+N20251212A0034b k 0.12-0.48 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0107 strength 23.7; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0107 strength 23.7 | held at the red place 0.0093 (other angles -0.0002 +- 0.0018, largest 0.0035); free from there (+4.78,+6.40) 78.6 mas 4.90 mag; at 0.675 of the distance -0.0074 (others +- 0.0045)
+N20251212A0034b k 0.08-0.5 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0116 strength 25.5; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0116 strength 25.5 | held at the red place 0.0094 (other angles -0.0003 +- 0.0016, largest 0.0030); free from there (+4.76,+6.35) 78.1 mas 4.80 mag; at 0.675 of the distance -0.0031 (others +- 0.0046)
+N20251212A0035b k 0.08-0.42 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0120 strength 29.9; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0120 strength 29.9 | held at the red place 0.0115 (other angles -0.0005 +- 0.0014, largest 0.0022); free from there (+5.23,+6.64) 83.2 mas 4.76 mag; at 0.675 of the distance -0.0007 (others +- 0.0051)
+N20251212A0035b k 0.12-0.48 >7.0 px: (+5.5,+7.0) 88 mas ratio 0.0116 strength 28.5; >4.5 px: (+5.5,+7.0) 88 mas ratio 0.0116 strength 28.5 | held at the red place 0.0118 (other angles -0.0004 +- 0.0016, largest 0.0033); free from there (+5.28,+6.75) 84.3 mas 4.76 mag; at 0.675 of the distance -0.0024 (others +- 0.0047)
+N20251212A0035b k 0.08-0.5 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0121 strength 29.7; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0121 strength 29.7 | held at the red place 0.0120 (other angles -0.0005 +- 0.0014, largest 0.0028); free from there (+5.24,+6.70) 83.7 mas 4.72 mag; at 0.675 of the distance +0.0007 (others +- 0.0046)
+both k 0.08-0.42 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0113 strength 30.9; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0113 strength 30.9 | held at the red place 0.0104 (other angles -0.0003 +- 0.0014, largest 0.0026); free from there (+5.08,+6.59) 81.9 mas 4.86 mag; at 0.675 of the distance -0.0021 (others +- 0.0048)
+both k 0.12-0.48 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0106 strength 28.8; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0106 strength 28.8 | held at the red place 0.0106 (other angles -0.0003 +- 0.0012, largest 0.0031); free from there (+5.16,+6.77) 83.8 mas 4.89 mag; at 0.675 of the distance -0.0039 (others +- 0.0043)
+both k 0.08-0.5 >7.0 px: (+5.0,+6.5) 81 mas ratio 0.0112 strength 30.2; >4.5 px: (+5.0,+6.5) 81 mas ratio 0.0112 strength 30.2 | held at the red place 0.0106 (other angles -0.0004 +- 0.0011, largest 0.0029); free from there (+5.11,+6.70) 82.9 mas 4.86 mag; at 0.675 of the distance -0.0008 (others +- 0.0041)
+N20251212A0016b k 0.08-0.42 >7.0 px: (+9.5,+4.0) 101 mas ratio 0.0092 strength 15.7; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0234 strength 27.3 | held at the red place 0.0030 (other angles -0.0005 +- 0.0016, largest 0.0027); free from there (+3.53,+4.70) 57.9 mas 5.30 mag; at 0.675 of the distance +0.0075 (others +- 0.0054)
+N20251212A0016b k 0.12-0.48 >7.0 px: (+4.5,+5.5) 70 mas ratio 0.0092 strength 15.1; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0173 strength 20.5 | held at the red place 0.0045 (other angles -0.0006 +- 0.0019, largest 0.0024); free from there (+3.92,+5.05) 62.9 mas 4.96 mag; at 0.675 of the distance +0.0097 (others +- 0.0055)
+N20251212A0016b k 0.08-0.5 >7.0 px: (+9.0,+4.5) 99 mas ratio 0.0089 strength 14.5; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0200 strength 24.0 | held at the red place 0.0026 (other angles -0.0005 +- 0.0018, largest 0.0023); free from there (+4.61,+5.78) 72.8 mas 5.59 mag; at 0.675 of the distance +0.0066 (others +- 0.0054)
+N20251212A0020b k 0.08-0.42 >7.0 px: (+8.0,+3.5) 86 mas ratio 0.0047 strength 11.7; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0089 strength 15.6 | held at the red place 0.0004 (other angles -0.0001 +- 0.0020, largest 0.0046); free from there (+4.96,+6.90) 83.6 mas 8.24 mag; at 0.675 of the distance +0.0001 (others +- 0.0027)
+N20251212A0020b k 0.12-0.48 >7.0 px: (+8.0,+3.5) 86 mas ratio 0.0047 strength 11.2; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0087 strength 15.1 | held at the red place 0.0015 (other angles -0.0001 +- 0.0020, largest 0.0046); free from there (+4.94,+6.73) 82.2 mas 6.80 mag; at 0.675 of the distance +0.0017 (others +- 0.0022)
+N20251212A0020b k 0.08-0.5 >7.0 px: (+8.0,+3.5) 86 mas ratio 0.0045 strength 10.9; >4.5 px: (+4.5,+1.5) 47 mas ratio 0.0090 strength 16.2 | held at the red place 0.0009 (other angles -0.0001 +- 0.0019, largest 0.0045); free from there (+5.11,+6.85) 84.1 mas 7.50 mag; at 0.675 of the distance +0.0002 (others +- 0.0026)
+N20251212A0090b k 0.08-0.42 >7.0 px: (+15.5,+6.5) 165 mas ratio 0.0045 strength 13.1; >4.5 px: (-5.5,+1.0) 55 mas ratio 0.0062 strength 15.6 | held at the red place -0.0006 (other angles -0.0001 +- 0.0012, largest 0.0023); free from there (+4.60,+6.98) 82.2 mas 7.35 mag; at 0.675 of the distance +0.0014 (others +- 0.0036)
+N20251212A0090b k 0.12-0.48 >7.0 px: (+15.5,+6.5) 165 mas ratio 0.0042 strength 11.9; >4.5 px: (-5.5,+1.5) 56 mas ratio 0.0054 strength 14.1 | held at the red place -0.0004 (other angles +0.0000 +- 0.0011, largest 0.0022); free from there (+4.28,+6.79) 79.0 mas 6.75 mag; at 0.675 of the distance +0.0008 (others +- 0.0032)
+N20251212A0090b k 0.08-0.5 >7.0 px: (+15.5,+6.5) 165 mas ratio 0.0044 strength 12.8; >4.5 px: (-5.5,+1.0) 55 mas ratio 0.0058 strength 15.7 | held at the red place 0.0002 (other angles -0.0002 +- 0.0010, largest 0.0017); free from there (+6.21,+6.37) 87.5 mas 6.74 mag; at 0.675 of the distance +0.0008 (others +- 0.0033)
+S20210921Z0470b k 0.08-0.42 >7.0 px: (-6.5,+4.0) 75 mas ratio 0.0230 strength 20.0; >4.5 px: (-1.0,+4.5) 45 mas ratio 0.0611 strength 42.0
+S20210921Z0470b k 0.12-0.48 >7.0 px: (-6.5,+4.5) 78 mas ratio 0.0212 strength 19.5; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0552 strength 39.9
+S20210921Z0470b k 0.08-0.5 >7.0 px: (-6.5,+4.0) 75 mas ratio 0.0211 strength 19.1; >4.5 px: (-1.0,+4.5) 45 mas ratio 0.0494 strength 36.7
+S20210921Z0471b k 0.08-0.42 >7.0 px: (-6.0,+4.0) 71 mas ratio 0.0207 strength 18.5; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0569 strength 40.6
+S20210921Z0471b k 0.12-0.48 >7.0 px: (-6.5,+4.0) 75 mas ratio 0.0181 strength 17.0; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0531 strength 39.8
+S20210921Z0471b k 0.08-0.5 >7.0 px: (-6.0,+4.0) 71 mas ratio 0.0186 strength 17.4; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0456 strength 36.0
+both k 0.08-0.42 >7.0 px: (-6.0,+4.0) 71 mas ratio 0.0200 strength 19.6; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0514 strength 40.4
+both k 0.12-0.48 >7.0 px: (-6.5,+4.0) 75 mas ratio 0.0178 strength 18.2; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0478 strength 39.7
+both k 0.08-0.5 >7.0 px: (-6.0,+4.0) 71 mas ratio 0.0178 strength 18.3; >4.5 px: (-4.5,+1.5) 47 mas ratio 0.0425 strength 37.0
+S20210921Z0458b k 0.08-0.42 >7.0 px: (-9.0,+6.0) 106 mas ratio 0.0208 strength 20.6; >4.5 px: (-4.0,+2.5) 46 mas ratio 0.0676 strength 49.1
+S20210921Z0458b k 0.12-0.48 >7.0 px: (-9.0,+6.0) 106 mas ratio 0.0181 strength 18.1; >4.5 px: (-4.0,+2.5) 46 mas ratio 0.0531 strength 40.9
+S20210921Z0458b k 0.08-0.5 >7.0 px: (-9.0,+6.0) 106 mas ratio 0.0189 strength 18.8; >4.5 px: (-4.0,+2.5) 46 mas ratio 0.0578 strength 46.6
+S20210921Z0517b k 0.08-0.42 >7.0 px: (+0.0,+12.0) 118 mas ratio 0.0032 strength 9.3; >4.5 px: (+0.5,+4.5) 45 mas ratio 0.0059 strength 12.7
+S20210921Z0517b k 0.12-0.48 >7.0 px: (-15.0,+0.5) 148 mas ratio 0.0025 strength 7.0; >4.5 px: (+5.5,+0.0) 54 mas ratio 0.0049 strength 12.6
+S20210921Z0517b k 0.08-0.5 >7.0 px: (+0.0,+11.5) 113 mas ratio 0.0035 strength 9.9; >4.5 px: (+5.5,+0.0) 54 mas ratio 0.0058 strength 15.1
+
+##### check2_eclipses.py (HR 8077; s = 1: the eclipsing pair is the companion, 0: unrelated, -0.86: around the bright star)
+PDCSAP half-window 2.2 h, baseline order 1: 39 dips [17 22], s = 0.77 +- 0.22, inner period 2.092218 d, scatter 18 s (measuring error 12 s); extra chi2 over best for s=0: 12.1, s=1: 1.1, s=-0.86: 54.7; depths 0.634 0.818 %, FWHM 1.27 1.25 h
+PDCSAP half-window 2.2 h, baseline order 2: 39 dips [17 22], s = 0.75 +- 0.21, inner period 2.092218 d, scatter 17 s (measuring error 12 s); extra chi2 over best for s=0: 12.6, s=1: 1.4, s=-0.86: 58.1; depths 0.659 0.851 %, FWHM 1.29 1.27 h
+PDCSAP half-window 2.2 h, baseline order 3: 39 dips [17 22], s = 0.72 +- 0.21, inner period 2.092220 d, scatter 17 s (measuring error 15 s); extra chi2 over best for s=0: 12.2, s=1: 1.8, s=-0.86: 58.9; depths 0.679 0.863 %, FWHM 1.31 1.27 h
+PDCSAP half-window 3.0 h, baseline order 1: 38 dips [17 21], s = 0.75 +- 0.24, inner period 2.092218 d, scatter 19 s (measuring error 11 s); extra chi2 over best for s=0: 10.2, s=1: 1.1, s=-0.86: 46.8; depths 0.629 0.812 %, FWHM 1.27 1.24 h
+PDCSAP half-window 3.0 h, baseline order 2: 38 dips [17 21], s = 0.73 +- 0.23, inner period 2.092219 d, scatter 19 s (measuring error 11 s); extra chi2 over best for s=0: 9.9, s=1: 1.4, s=-0.86: 47.4; depths 0.639 0.827 %, FWHM 1.27 1.25 h
+PDCSAP half-window 3.0 h, baseline order 3: 38 dips [17 21], s = 0.79 +- 0.21, inner period 2.092217 d, scatter 17 s (measuring error 13 s); extra chi2 over best for s=0: 14.3, s=1: 1.0, s=-0.86: 62.4; depths 0.641 0.827 %, FWHM 1.28 1.25 h
+SAP_FL half-window 2.2 h, baseline order 1: 39 dips [17 22], s = 0.84 +- 0.21, inner period 2.092216 d, scatter 17 s (measuring error 13 s); extra chi2 over best for s=0: 15.5, s=1: 0.6, s=-0.86: 63.9; depths 0.633 0.816 %, FWHM 1.27 1.24 h
+SAP_FL half-window 2.2 h, baseline order 2: 39 dips [17 22], s = 0.85 +- 0.21, inner period 2.092215 d, scatter 17 s (measuring error 12 s); extra chi2 over best for s=0: 16.9, s=1: 0.5, s=-0.86: 68.7; depths 0.658 0.847 %, FWHM 1.29 1.26 h
+SAP_FL half-window 2.2 h, baseline order 3: 39 dips [17 22], s = 0.86 +- 0.21, inner period 2.092216 d, scatter 17 s (measuring error 16 s); extra chi2 over best for s=0: 17.4, s=1: 0.5, s=-0.86: 69.8; depths 0.677 0.858 %, FWHM 1.31 1.27 h
+SAP_FL half-window 3.0 h, baseline order 1: 38 dips [17 21], s = 0.82 +- 0.23, inner period 2.092216 d, scatter 19 s (measuring error 12 s); extra chi2 over best for s=0: 12.6, s=1: 0.6, s=-0.86: 53.0; depths 0.629 0.810 %, FWHM 1.27 1.24 h
+SAP_FL half-window 3.0 h, baseline order 2: 38 dips [17 21], s = 0.81 +- 0.23, inner period 2.092216 d, scatter 18 s (measuring error 11 s); extra chi2 over best for s=0: 13.0, s=1: 0.7, s=-0.86: 55.1; depths 0.637 0.824 %, FWHM 1.28 1.25 h
+SAP_FL half-window 3.0 h, baseline order 3: 38 dips [17 21], s = 0.90 +- 0.20, inner period 2.092214 d, scatter 16 s (measuring error 13 s); extra chi2 over best for s=0: 19.8, s=1: 0.3, s=-0.86: 76.1; depths 0.640 0.825 %, FWHM 1.28 1.25 h
+  sector 55 kind 0: 8 dips, period inside the sector 2.09228 +- 0.00002 d
+  sector 55 kind 1: 9 dips, period inside the sector 2.09226 +- 0.00002 d
+  sector 55 kind None: 17 dips, period inside the sector 2.09227 +- 0.00001 d
+  sector 82 kind 0: 12 dips, period inside the sector 2.09220 +- 0.00002 d
+  sector 82 kind 1: 10 dips, period inside the sector 2.09219 +- 0.00001 d
+  sector 82 kind None: 22 dips, period inside the sector 2.09219 +- 0.00001 d
+  only dip kind 0: s = 0.90 +- 0.30
+  only dip kind 1: s = 0.81 +- 0.27
+  bootstrap over dips and orbit errors: s 2.5/16/50/84/97.5% [0.36 0.57 0.77 0.99 1.21] share of draws below 0: 0.001
+  orbit shifted in time (days), chi2 above the best with s = 1:
+   0:1 40:0 80:0 120:0 160:1 200:2 240:3 280:4 320:6 360:8 400:10 440:13 480:16 520:21 560:26 600:33 640:42 680:53 720:68 760:86 800:107 840:128 880:144 920:151 960:146 1000:134 1040:121 1080:109 1120:100 1160:94 1200:90 1240:85 1280:80 1320:72 1360:63 1400:51 1440:39 1480:27 1520:18 1560:15 1600:16 1640:21 1680:25 1720:24 1760:21 1800:16 1840:11 1880:7 1920:4 1960:2
+  expected line-of-sight speed of the companion in the two sectors (km/s relative to the centre of mass, + = receding, light time grows): [7.53, -4.06] light-time difference between sectors (s): 807
