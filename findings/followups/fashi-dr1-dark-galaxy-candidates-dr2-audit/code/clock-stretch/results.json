@@ -1,0 +1,145 @@
+{
+  "controls": {
+    "30arcsec_100kms": {
+      "ned": 4,
+      "radio": 3,
+      "total": 6
+    },
+    "45arcsec_100kms": {
+      "ned": 7,
+      "radio": 4,
+      "total": 10
+    },
+    "60arcsec_100kms": {
+      "ned": 9,
+      "radio": 5,
+      "total": 11
+    },
+    "60arcsec_25kms": {
+      "ned": 6,
+      "radio": 3,
+      "total": 7
+    },
+    "60arcsec_50kms": {
+      "ned": 9,
+      "radio": 5,
+      "total": 11
+    },
+    "90arcsec_100kms": {
+      "ned": 11,
+      "radio": 5,
+      "total": 12
+    },
+    "eligible_diagonal_per_strip": {
+      "north": 3,
+      "south": 8
+    },
+    "fixed_2000kms": [
+      5,
+      11
+    ],
+    "fixed_east_offsets_radio": {
+      "0.00": 0,
+      "0.25": 0,
+      "0.50": 0,
+      "0.75": 0,
+      "1.00": 0,
+      "1.25": 0,
+      "1.50": 0,
+      "1.75": 0,
+      "10.00": 2,
+      "2.00": 0,
+      "2.25": 1,
+      "2.50": 1,
+      "2.75": 1,
+      "3.00": 1,
+      "3.25": 1,
+      "3.50": 1,
+      "3.75": 1,
+      "4.00": 0,
+      "4.25": 0,
+      "4.50": 0,
+      "4.75": 0,
+      "5.00": 0,
+      "5.25": 1,
+      "5.50": 1,
+      "5.75": 1,
+      "6.00": 1,
+      "6.25": 1,
+      "6.50": 1,
+      "6.75": 1,
+      "7.00": 1,
+      "7.25": 1,
+      "7.50": 1,
+      "7.75": 1,
+      "8.00": 1,
+      "8.25": 1,
+      "8.50": 1,
+      "8.75": 1,
+      "9.00": 2,
+      "9.25": 2,
+      "9.50": 2,
+      "9.75": 2
+    },
+    "no_ra_change_radio": 0,
+    "outside_strips": {
+      "lost": 1500,
+      "radio": 0
+    },
+    "reverse_ra_radio": 0,
+    "shuffle_within_strip": {
+      "radio": {
+        "at_least_observed": 0,
+        "max": 4,
+        "mean": 0.35015,
+        "n_trials": 20000
+      },
+      "total": {
+        "at_least_observed": 0,
+        "max": 5,
+        "mean": 0.63615,
+        "n_trials": 20000
+      }
+    },
+    "velocity_offsets": {
+      "radio": {
+        "at_least_observed": 0,
+        "max": 0,
+        "mean": 0.0,
+        "n_trials": 30
+      },
+      "total": {
+        "at_least_observed": 0,
+        "max": 0,
+        "mean": 0.0,
+        "n_trials": 30
+      }
+    },
+    "within_strip_off_diagonal": 0
+  },
+  "distinct_agc": 12,
+  "east_over_6_arcmin": 9,
+  "median_abs_dv": 14.503,
+  "median_abs_dv_2000": 31.69,
+  "north_prior_rows": 13,
+  "ra_intercept_ols_deg": 0.0037424,
+  "ra_slope_ols": 0.00638545,
+  "ra_slope_theilsen": [
+    0.00491034,
+    0.00633277,
+    0.00761409
+  ],
+  "ra_slope_through_anchor": 0.00666822,
+  "scale": 0.0065895263,
+  "spectral_bootstrap": [
+    0.006579519,
+    0.006607165
+  ],
+  "targets": {
+    "all": 51,
+    "monaci_DGC": 0,
+    "new_north": 12,
+    "new_south": 21,
+    "old": 18
+  }
+}
