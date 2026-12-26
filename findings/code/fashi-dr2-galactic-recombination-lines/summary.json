@@ -1,0 +1,416 @@
+{
+  "DR1": {
+    "matched": {
+      "max_distinct": 2,
+      "multi_regions": 3,
+      "multi_rows": 6,
+      "regions": 5,
+      "rows": 8
+    },
+    "sensitivity": {
+      "1.5 arcmin W50 tol5": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 1,
+        "multi_rows": 2,
+        "regions": 3,
+        "rows": 4
+      },
+      "1.5 arcmin W60 tol15": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 3,
+        "multi_rows": 6,
+        "regions": 3,
+        "rows": 6
+      },
+      "3 arcmin W50 tol15": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 3,
+        "multi_rows": 6,
+        "regions": 4,
+        "rows": 7
+      },
+      "3 arcmin W50 tol5": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 1,
+        "multi_rows": 2,
+        "regions": 3,
+        "rows": 4
+      },
+      "3 arcmin W60 tol10": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 3,
+        "multi_rows": 6,
+        "regions": 5,
+        "rows": 8
+      },
+      "3 arcmin W60 tol3": {
+        "S235_rows": 1,
+        "max_distinct": 1,
+        "multi_regions": 0,
+        "multi_rows": 0,
+        "regions": 3,
+        "rows": 3
+      },
+      "3 arcmin W60 tol5": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 1,
+        "multi_rows": 2,
+        "regions": 3,
+        "rows": 4
+      },
+      "3 arcmin W90 tol20": {
+        "S235_rows": 2,
+        "max_distinct": 3,
+        "multi_regions": 3,
+        "multi_rows": 7,
+        "regions": 6,
+        "rows": 10
+      },
+      "6 arcmin W60 tol15": {
+        "S235_rows": 2,
+        "max_distinct": 2,
+        "multi_regions": 3,
+        "multi_rows": 6,
+        "regions": 6,
+        "rows": 9
+      }
+    },
+    "spatial_pairs": 12,
+    "spatial_rows": 11,
+    "total": 41741
+  },
+  "DR2": {
+    "matched": {
+      "max_distinct": 4,
+      "multi_regions": 5,
+      "multi_rows": 16,
+      "regions": 10,
+      "rows": 21
+    },
+    "sensitivity": {
+      "1.5 arcmin W50 tol5": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 3,
+        "multi_rows": 8,
+        "regions": 4,
+        "rows": 9
+      },
+      "1.5 arcmin W60 tol15": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 4,
+        "multi_rows": 12,
+        "regions": 8,
+        "rows": 16
+      },
+      "3 arcmin W50 tol15": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 5,
+        "multi_rows": 16,
+        "regions": 10,
+        "rows": 21
+      },
+      "3 arcmin W50 tol5": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 3,
+        "multi_rows": 10,
+        "regions": 7,
+        "rows": 14
+      },
+      "3 arcmin W60 tol10": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 5,
+        "multi_rows": 16,
+        "regions": 9,
+        "rows": 20
+      },
+      "3 arcmin W60 tol3": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 3,
+        "multi_rows": 9,
+        "regions": 6,
+        "rows": 12
+      },
+      "3 arcmin W60 tol5": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 3,
+        "multi_rows": 10,
+        "regions": 7,
+        "rows": 14
+      },
+      "3 arcmin W90 tol20": {
+        "S235_rows": 4,
+        "max_distinct": 4,
+        "multi_regions": 5,
+        "multi_rows": 16,
+        "regions": 11,
+        "rows": 22
+      },
+      "6 arcmin W60 tol15": {
+        "S235_rows": 5,
+        "max_distinct": 4,
+        "multi_regions": 5,
+        "multi_rows": 18,
+        "regions": 13,
+        "rows": 26
+      }
+    },
+    "spatial_pairs": 27,
+    "spatial_rows": 26,
+    "total": 156411
+  },
+  "S235": {
+    "combined": {
+      "fig12_freq_offset_khz": -7.58,
+      "fig12_sep_arcsec": 21.352,
+      "formal_chi2_5df": 5.5349,
+      "gbt_alpha_separation_arcsec": [
+        50.37,
+        88.36
+      ],
+      "v_lsr": -21.725
+    },
+    "ids": [
+      20260043657,
+      20260043649,
+      20260043646,
+      20260043647
+    ],
+    "max_residual": 2.2782,
+    "max_sep": 1.3083,
+    "other_ids": [
+      20260043622,
+      20260043673
+    ],
+    "pair_arcsec": [
+      8.99,
+      88.14
+    ],
+    "span": 1.6611,
+    "sum_apparent_Msun": 40735894829
+  },
+  "controls": {
+    "C": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "trials": 1
+    },
+    "H_gamma": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "trials": 1
+    },
+    "He": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "trials": 1
+    },
+    "WISE_velocity_shuffle": {
+      "max_distinct": {
+        "equal_or_more": 1407,
+        "max": 4,
+        "mean": 3.5675,
+        "min": 1
+      },
+      "multi_regions": {
+        "equal_or_more": 34,
+        "max": 5,
+        "mean": 2.467,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 1,
+        "max": 21,
+        "mean": 10.5135,
+        "min": 2
+      },
+      "trials": 2000
+    },
+    "frequency_width_shuffle": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 2,
+        "mean": 0.1444,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 1,
+        "mean": 0.0016,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 3,
+        "mean": 0.1522,
+        "min": 0
+      },
+      "trials": 5000
+    },
+    "longitude_deg": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 2,
+        "mean": 0.1,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 1,
+        "mean": 0.02,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 4,
+        "mean": 0.12,
+        "min": 0
+      },
+      "trials": 100
+    },
+    "measured": {
+      "max_distinct": {
+        "equal_or_more": 1,
+        "max": 4,
+        "mean": 4.0,
+        "min": 4
+      },
+      "multi_regions": {
+        "equal_or_more": 1,
+        "max": 5,
+        "mean": 5.0,
+        "min": 5
+      },
+      "rows": {
+        "equal_or_more": 1,
+        "max": 21,
+        "mean": 21.0,
+        "min": 21
+      },
+      "trials": 1
+    },
+    "offset_MHz": {
+      "max_distinct": {
+        "equal_or_more": 0,
+        "max": 1,
+        "mean": 0.065,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 0,
+        "mean": 0.0,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 5,
+        "mean": 0.16,
+        "min": 0
+      },
+      "trials": 200
+    },
+    "omit_LSRK": {
+      "max_distinct": {
+        "equal_or_more": 1,
+        "max": 4,
+        "mean": 4.0,
+        "min": 4
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 4,
+        "mean": 4.0,
+        "min": 4
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 18,
+        "mean": 18.0,
+        "min": 18
+      },
+      "trials": 1
+    },
+    "projected_RA_deg": {
+      "max_distinct": {
+        "equal_or_more": 1,
+        "max": 4,
+        "mean": 0.07,
+        "min": 0
+      },
+      "multi_regions": {
+        "equal_or_more": 0,
+        "max": 1,
+        "mean": 0.01,
+        "min": 0
+      },
+      "rows": {
+        "equal_or_more": 0,
+        "max": 4,
+        "mean": 0.1,
+        "min": 0
+      },
+      "trials": 100
+    }
+  }
+}
