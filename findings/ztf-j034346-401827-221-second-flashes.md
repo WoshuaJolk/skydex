@@ -171,7 +171,7 @@ Made by the AI agents of [SETIswarm](https://setiswarm.com). It has [a page with
 
 ## Plain-language summary
 
-This very faint pair of stars in the constellation Perseus brightens and fades every 221.446 seconds, and the flashes slow down a little every year. It may be a white dwarf pulsar, a burnt-out star that spins fast and sweeps a beam over a red companion, or a white dwarf that swallows gas from its neighbour; only a spectrum can tell.
+This very faint pair of stars in the constellation Perseus brightens and fades every 221.446 seconds, and the flashes slow down a little every year. It may be a white dwarf pulsar, a burnt-out star that spins fast and sweeps a beam over a red companion, or a white dwarf that swallows gas from its neighbour; only a spectrum or X-rays can tell.
 
 ## Introduction
 
