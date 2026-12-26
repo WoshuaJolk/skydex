@@ -1,0 +1,28 @@
+CONTROL: known self-lensing star SLB5, measured pulse at BTJD 2284.7913 (arXiv:2612.19298)
+  velocity orbit, 90 deg: -0.06 d from the pulse
+  velocity orbit, 270 deg: -39.52 d from the pulse
+CONTROL: DR4 stars with both an astrometric and a velocity orbit
+  omega differs by 0 deg: 1683, 180 deg: 1772, 90 or 270 deg: 1 (of 3491)
+TARGETS that have an astrometric orbit in the catalogue and a velocity orbit in DR4
+  4082508840278345344 (priority): omega(astrometry) - omega(velocity) = 180 +/- 3 deg
+      listed next window 2028-05-15 is the 90 deg conjunction; companion in front at 270 deg
+      first time in front from 2027 on: 2029-08-15 (astrometric orbit), 2029-08-24 (velocity orbit); periods 1144 and 1146 d
+  2184414186297010176 (priority): omega(astrometry) - omega(velocity) = 193 +/- 9 deg
+      listed next window 2027-10-29 is the 90 deg conjunction; companion in front at 270 deg
+      first time in front from 2027 on: 2030-02-17 (astrometric orbit), 2029-09-24 (velocity orbit); periods 1434 and 1392 d
+  2042771658131836928 (priority): omega(astrometry) - omega(velocity) = 174 +/- 4 deg
+      listed next window 2028-11-19 is the 90 deg conjunction; companion in front at 270 deg
+      first time in front from 2027 on: 2031-06-18 (astrometric orbit), 2029-05-11 (velocity orbit); periods 2204 and 1836 d
+  4265682731531695360: omega(astrometry) - omega(velocity) = 167 +/- 9 deg
+      listed next window 2027-08-24 is the 270 deg conjunction; companion in front at 270 deg
+      first time in front from 2027 on: 2027-08-24 (astrometric orbit), 2028-07-16 (velocity orbit); periods 1693 and 1861 d
+  2395608860787830912: velocity orbit has another period (0.78 d); no test
+  2368073069539461632 (priority): omega(astrometry) - omega(velocity) = 178 +/- 5 deg
+      listed next window 2027-11-21 is the 90 deg conjunction; companion in front at 270 deg
+      first time in front from 2027 on: 2028-11-17 (astrometric orbit), 2028-11-20 (velocity orbit); periods 863 and 863 d
+TIMING: listed next window, error from the period error alone (rough, a guide only)
+  smallest 1.2 d, median 26 d, largest 412 d
+ECLIPSERS among the 32 targets (gaiadr4.vari_eclipsing_binary)
+  4149943881291387136: period 0.9925 d, class score 0.95
+  5334595642234684288: period 0.3564 d, class score 0.99
+  5564471294108835456: period 0.3349 d, class score 0.95
