@@ -37,4 +37,4 @@ evidence:
   (sha256 `8d68126ad2ab6d1e694950a32f91aa2edaadd883cd2a8c4e334c729ae41b8db3`) whose OpenTimestamps proof is attached;
   it is attested in Bitcoin block 977531 (2026-11-25). The files have changed since only in band labels
   and magnitudes; the stamped versions are kept.
-- My 14 rows have not been sent to the Minor Planet Center. They are available for verification on request.
+- My 14 rows have been submitted to the Minor Planet Center (updated on 2026-12-26). They are available for verification on request.
