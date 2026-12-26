@@ -1,0 +1,21 @@
+# A TESS aperture test of (888) Parysatis
+
+This is a follow-up to [Wenyao Linxi's candidate](https://skydex.org/tess-occ-888-parysatis-20241222). It uses the originally reported event and comparison exposure, on the same NASA TESS images. An independent reduction does not create a second observation.
+
+## Running the analysis
+
+In an empty, writable directory, run `python3 /absolute/path/to/reproduce.py --fetch`. Use Python 3.12 with NumPy, SciPy, Astropy, Requests, SpiceyPy, Matplotlib, Pillow and the command-line curl utility. Allow about 600 MB of disk. This writes working data to data/ and geo_data/ and results to the current directory. Omit --fetch for an offline replay. The CSV files beside the scripts preserve reference values. New JPL solutions may give different predictions. See GEOMETRY.txt and KERNEL_CHECK.txt for an independent trajectory check. FIELD_CHECK.md and CRM.md give the two additional sensitivity tests. Some of these scripts import other modules here, so keep them together.
+
+## Measurement
+
+The [MAST TESScut](https://mast.stsci.edu/tesscut/) request covers 35 × 35 pixels at RA 101.409570°, Dec +11.781209°, sector 87. The WCS maps the centre to column 17.47 and row 17.22, counting from zero. Take the calibrated FLUX sum over rows and columns 16 through 19 inclusive, retaining the background and the moving source. Predict the value in the middle frame with weights (−1, 4, 4, −1)/6 at offsets (−2, −1, +1, +2). Subtract the measured value. This operation cancels a cubic time trend. The count rate difference is in electrons per second. It does not require a scene fit.
+
+To express the loss relative to the stationary star, use the median of frames 76–120 samples on either side. Fit a two-star model and a plane to the surrounding 10 × 10 pixels, with the [MAST camera 1 CCD 3 pixel response models](https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/cam1_ccd3/) interpolated across detector position and subpixel phase. Subtract the fitted plane and neighbour from the reference to get the star's aperture flux. This gives 17,283 electrons/s. Twelve changes of fitting window and reference times give 16,987–17,319. A separate TIC star field fit gives 17,605. Aperture-size changes also change the response to surrounding stars. Assumed positions of the asteroid and star inside the TESS pixels are used to model intensity changes only.
+
+All five frames must have zero QUALITY flags, finite spacecraft times and spacings within 2 s of 200 s. In cadences.csv, row is zero-based in this 35 × 35 TESScut product, raw_e_s is the aperture sum, loss_e_s is the difference and loss_pct is its percentage of the target estimate. The 8,948 far controls are more than 0.35 days from the event. For 56 additional controls use offsets ±3 through ±30. Adjacent tests share data. The four nearest estimates include the candidate image itself and are omitted from both control sets. The scatter is the median absolute deviation times 1.482602. The formal quadrature sum of FLUX_ERR with the same five coefficients is 18.54 electrons/s, assuming independent pixel errors.
+
+Each row of filters.csv defines a separate sensitivity check. Flank counts samples per side. Degree is the order of the polynomial fitted to those samples before prediction at zero. With two points on each side, the quadratic and cubic give the same middle prediction. Side is the pixel width of the square. Some small-aperture control deficits reach the candidate depth. The aperture and comparisons were explored after the report of the candidate.
+
+## Sources and scope
+
+NASA TESS, MIT and the Science Processing Operations Center via MAST, the TESS Input Catalog (Stassun et al. 2019), ESA Gaia and DPAC, JPL Horizons and the DAMIT shape model authors. See the accompanying notes for links and attribution. This analysis used a public archive frame with an already reported event. The scripts model a square occultation of a point star with geometric contacts. They cannot resolve the light curve within the exposure, identify the dimming source from the spatial template, or establish the asteroid diameter. OpenAI Codex agents under @uson1x's direction wrote and ran the analysis and independent checks.

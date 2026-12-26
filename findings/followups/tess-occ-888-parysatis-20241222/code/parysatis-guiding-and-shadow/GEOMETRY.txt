@@ -1,0 +1,104 @@
+Parysatis at TESS on 2024 December 22
+=====================================
+
+Use Python 3.12 with requests, NumPy, SciPy, Astropy and SpiceyPy.
+Run from the directory containing the two scripts.
+
+    python geometry_inputs.py
+    python geometry.py
+
+The downloader caches public inputs in geo_data/. Live Horizons orbits
+can change. The calculations used JPL solution 76 and Gaia source
+3351221766842135168 in DR3 and DR4, retrieved 2026 December 26.
+
+geometry.csv lists UTC seconds after 18:41:00 for closest approach and
+both contacts. Add 88.86159 s for elapsed time from FFI start. Offsets
+are asteroid minus star, east and north. The preferred MAST+GR row uses
+the catalogue DR4 parallax. It gives 18:41:17.480 UTC, b = 4.85 km and
+9.495 km/s. For a 44.75 km sphere the contacts span 4.60 s. These times
+are predictions. Numerical digits permit cross-checks and do not measure
+the precision of the observation.
+
+Astrometry and checks
+---------------------
+
+OBSERVER interpolates the Horizons 500@-95 astrometric ICRF direction
+and range with one-minute UTC sampling. LT uses Horizons light-time
+corrected vectors relative to TESS. All vector tables use one-minute
+TDB samples and cubic Hermite interpolation. For the geometric tables
+we iterate the asteroid's retarded time at each spacecraft reception
+time. The light-time at closest approach is 638.72 s.
+
+For te_rel we add geocentric Horizons TESS to barycentric DE441 Earth.
+MAST substitutes the definitive TESS SPK TESS_EPH_DEF_2025002_21.bsp.
+The mixed row deliberately subtracts the separately returned barycentric
+TESS vector from the asteroid. This negative control produces a false
+miss due to an origin shift. See KERNEL_CHECK.txt.
+
+We propagate Gaia ICRS positions from the row's TCB reference epoch by
+rectilinear motion using proper motion, radial velocity and parallax,
+then subtract receiver displacement at reception. Common observer
+aberration drops out at alignment. The bias sensitivity row subtracts
+the DR4 tentative_parallax_bias of -0.06637 mas. The change in b is
+0.005 km. The catalogue values remain the baseline.
+
+MAST+GR includes differential light bending by a static Sun to first
+order in GM/c². Let u point to the star, a run from Sun to observer,
+z = a dot u and L be the observer-to-asteroid range. Integrating the
+transverse light-ray curvature along the unperturbed path to L and to
+infinity gives the following star-minus-asteroid displacement at L.
+
+    (2 GM/c²) (a - z u) 2 L / [(|a| + z)(|a| + L + |a + L u|)]
+
+We subtract this from the asteroid-minus-star vector. Solar motion,
+Shapiro delay, planetary deflection and higher orders are omitted.
+Switching this correction off changes b by 0.071 km and t by 0.022 s.
+
+Widths and contacts
+-------------------
+
+At 18:41 UTC Horizons gives rounded 3-sigma axes 12.0 and 1.63 mas
+at 9.921 degrees east toward north. Rotate the ellipse and add Gaia's
+independent five-parameter covariance projected to TESS. The stellar
+Jacobian in mas is [I, -projected_position/AU, years*I]. The model
+gives formal cross-track and timing sigmas of 2.53 km and 0.291 s.
+Gaia alone contributes 0.035 km and 0.0036 s. These estimates omit
+spacecraft ephemeris errors, systematic errors and possible correlations
+between the orbit and catalogue. Comparing SPKs tests sensitivity.
+
+We assume the reported radiometric D = 44.75 ± 0.37 km. For each DAMIT
+convex model take a uniform-density centroid, rotate using spin.txt at
+asteroid interception time (JD TDB), and intersect the linear star
+track with the fixed projected convex hull. The models have no absolute
+size. The volume cases set volume-equivalent diameter D. The area
+cases set projected area to pi*(D/2)^2 at each phase. Neither scaling
+is independently measured. Nominal pole and phase choices are model
+assumptions. phase_min_km and phase_max_km scan rotation every 0.25
+degree at fixed nominal impact and D, independent of the other columns.
+
+The three quantiles are conditional on each nominal pole and phase.
+We draw 20,000 independent Gaussian position and diameter pairs with
+seed 888, preserving the joint along/cross-track covariance. The quoted
+diameter uncertainty excludes possible thermal model systematics.
+geometry_contacts.npz gives the two UTC offsets per draw for the DR4
+MAST+GR baseline, keyed by model and sharing draws across models.
+
+The DR4 ap_xp GSP-Phot radius 32.99 solar and distance 1489.8 pc imply
+a 0.206 mas angular diameter, or 0.191 km at the asteroid. At 800 nm
+the Fresnel length sqrt(wavelength*L/2) is 0.277 km. Both correspond
+to less than 0.03 s at the sky-plane speed. The contact tests use a
+geometric point source and neglect the small spin during the crossing.
+
+Sources
+-------
+
+Gaia, ESA and DPAC. DR4 gaia_source, ap_xp and DR3 gaia_source
+https://gea.esac.esa.int/archive/
+JPL Horizons, target 888 Parysatis and spacecraft -95
+https://ssd.jpl.nasa.gov/horizons/manual.html
+TESS definitive geocentric orbit from MAST
+https://archive.stsci.edu/missions/tess/models/TESS_EPH_DEF_2025002_21.bsp
+Ďurech et al. (2020), A&A 643, A59, via DAMIT (CC BY 4.0)
+https://damit.cuni.cz/projects/damit/asteroid_models/view/5820
+https://damit.cuni.cz/projects/damit/asteroid_models/view/5821
+https://damit.cuni.cz/projects/damit/pages/documentation
