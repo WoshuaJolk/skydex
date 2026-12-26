@@ -1,0 +1,221 @@
+{
+  "catalog": {
+    "rows": {
+      "hip": 4315,
+      "hipn": 1002,
+      "sigg": 319,
+      "glostar": 244,
+      "hzn": 77,
+      "alfazoa": 403,
+      "ezoa": 170,
+      "noir": 262
+    },
+    "wise_regions": 2510,
+    "wise_components": 2728,
+    "narrow_HIPASS_entries": 433,
+    "HIPASS_entries_with_WISE_velocity_pair": 8,
+    "pairs_within_8_arcmin": 12,
+    "pairs_narrow": 1,
+    "selected_pairs": 1,
+    "ra_deg": 289.35,
+    "dec_deg": 11.886944444444444,
+    "separation_arcmin": 2.892290684120792,
+    "radius_arcsec": 298.216,
+    "wise_ra_deg": 289.35429879677423,
+    "wise_dec_deg": 11.934965425149109,
+    "w50": 38.3,
+    "peak_mJy": 106.0,
+    "flux_Jy_kms": 4.5,
+    "Q": 1.0,
+    "narrowband": 1,
+    "NOIRCAT_table": "3",
+    "closest_other_HI_catalog_arcmin": {
+      "hzn": 102.0196352999159,
+      "ezoa": 102.56445440790093,
+      "alfazoa": 64.83698405403865
+    },
+    "lsr_correction": 18.14280401667961,
+    "opt_HI": {
+      "RV50max": 4542.4,
+      "RVmom": 4543.7,
+      "RVsp": 4546.3
+    },
+    "H167_lsr": {
+      "RV50max": 52.96656612198613,
+      "RVmom": 54.24700853497566,
+      "RVsp": 56.80786054407565
+    },
+    "HI_50_MHz": 1399.205252000631,
+    "GLOSTAR": {
+      "velocity": 58.08,
+      "error": 1.59,
+      "fwhm": 22.04,
+      "fwhm_error": 3.74
+    },
+    "SIGGMA": {
+      "velocity": 58.4,
+      "error": 0.2,
+      "fwhm": 22.5,
+      "fwhm_error": 0.4
+    }
+  },
+  "field": {
+    "center_kms": 58.4,
+    "template_fwhm": 28.81405906844782,
+    "peaks": [
+      {
+        "n": 166,
+        "rest_MHz": 1424.7336797517605,
+        "channel_zero_based": 30,
+        "bary_MHz": 1424.5627580939845,
+        "HI_optical": -874.7685888826201,
+        "H_lsr": 54.108138898797606,
+        "raw_mJy": 112.43019998073578,
+        "amplitude": 99.2064881758314,
+        "ols_error": 24.456521301369197,
+        "rms": 28.377081581301194,
+        "three_channel_mean": 64.85662927487526,
+        "closest_is_local_peak": true,
+        "alternating_baseline": 99.40321589123842,
+        "hann_data_and_model": 85.91150326606531
+      },
+      {
+        "n": 167,
+        "rest_MHz": 1399.367801958553,
+        "channel_zero_based": 436,
+        "bary_MHz": 1399.1877534453763,
+        "HI_optical": 4546.260675903915,
+        "H_lsr": 56.71535531372669,
+        "raw_mJy": 124.79019165039062,
+        "amplitude": 103.52780532448033,
+        "ols_error": 18.37268605404173,
+        "rms": 21.167174519757268,
+        "three_channel_mean": 74.78178773721305,
+        "closest_is_local_peak": true,
+        "alternating_baseline": 103.95237892403443,
+        "hann_data_and_model": 100.07303678518284
+      },
+      {
+        "n": 168,
+        "rest_MHz": 1374.600520165856,
+        "channel_zero_based": 832,
+        "bary_MHz": 1374.4377489112655,
+        "HI_optical": 10026.599580376416,
+        "H_lsr": 53.642277346984685,
+        "raw_mJy": 59.02281031012535,
+        "amplitude": 75.29871699800422,
+        "ols_error": 17.15255150704332,
+        "rms": 19.623904433009894,
+        "three_channel_mean": 55.92231542950822,
+        "closest_is_local_peak": true,
+        "alternating_baseline": 76.56696760614616,
+        "hann_data_and_model": 75.06345706883377
+      }
+    ],
+    "on_target_companion_min": 75.29871699800422,
+    "sky_trials": 28,
+    "sky_max_companion_min": 18.03235176088959,
+    "sky_count_at_least_target": 0,
+    "shift_trials": 444,
+    "shift_max_companion_min": 28.629674256598072,
+    "shift_count_at_least_target": 0,
+    "shift_max_at_center": 6.081003026646812,
+    "H166": {
+      "max_east": 0,
+      "max_north": 0,
+      "max_amplitude": 99.2064881758314,
+      "background_median": 0.08886730981331925,
+      "sensitivity_min": 68.11315949502257,
+      "sensitivity_max": 123.46540748133306
+    },
+    "H167": {
+      "max_east": 0,
+      "max_north": 0,
+      "max_amplitude": 103.52780532448033,
+      "background_median": -2.4314918661682783,
+      "sensitivity_min": 87.42255440918117,
+      "sensitivity_max": 128.88498973789666
+    },
+    "H168": {
+      "max_east": 0,
+      "max_north": 8,
+      "max_amplitude": 79.22408842022234,
+      "background_median": -0.13930424594952773,
+      "sensitivity_min": 51.05127081010131,
+      "sensitivity_max": 97.28865485380935
+    },
+    "fixed_beam": {
+      "amplitudes": [
+        116.99342163365327,
+        110.61668716260972,
+        91.62743192447657
+      ],
+      "per_ra_offsets": [
+        103.23858963485905,
+        104.02959863550551,
+        81.10281371305486
+      ]
+    },
+    "H167_minus_neighbors": {
+      "target": 16.27520273756251,
+      "offset_sd": 19.20446722544037
+    },
+    "H167_minus_H168": {
+      "target": 28.229088326476102,
+      "offset_sd": 20.029584435639585
+    }
+  },
+  "alternative_lines": [
+    {
+      "target": 166,
+      "species": "H",
+      "n": 166,
+      "delta_n": 1,
+      "offset": 0.0
+    },
+    {
+      "target": 167,
+      "species": "H",
+      "n": 167,
+      "delta_n": 1,
+      "offset": 0.0
+    },
+    {
+      "target": 167,
+      "species": "He",
+      "n": 344,
+      "delta_n": 9,
+      "offset": -5.097681094110823
+    },
+    {
+      "target": 167,
+      "species": "C",
+      "n": 317,
+      "delta_n": 7,
+      "offset": -20.14051389318332
+    },
+    {
+      "target": 167,
+      "species": "C",
+      "n": 344,
+      "delta_n": 9,
+      "offset": 22.289813905659
+    },
+    {
+      "target": 168,
+      "species": "H",
+      "n": 168,
+      "delta_n": 1,
+      "offset": 0.0
+    }
+  ],
+  "Alves_stack": {
+    "bilinear_mK_at_peak": 74.55789382443511,
+    "x_zero_based": 87,
+    "y_zero_based": 71,
+    "channel_zero_based": 21,
+    "peak_mK": 77.73817330598831,
+    "peak_kms": 53.5554038588,
+    "peak_mJy_at_0_7K_per_Jy": 111.05453329426902
+  }
+}
