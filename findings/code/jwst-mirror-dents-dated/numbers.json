@@ -1,0 +1,162 @@
+{
+ "B3": {
+  "flash_utc_guider": "2025-08-25T23:25:12.784",
+  "flash_dn_s": 89989,
+  "flash_utc_miri": "2025-08-25T23:25:12.780",
+  "miri_minus_guider_s": -0.004,
+  "stretch_from_to_step_between_sigma": [
+   [
+    -600,
+    240,
+    -1.8,
+    1.4,
+    155
+   ],
+   [
+    -240,
+    600,
+    1.4,
+    3.0,
+    139
+   ]
+  ],
+  "quiet_sigma": [
+   6,
+   9
+  ],
+  "strength_before_min_median_max": [
+   -0.05,
+   -0.0,
+   0.02
+  ],
+  "strength_after_min_median_max": [
+   0.96,
+   0.99,
+   1.01
+  ],
+  "last_block_minutes_after": 165,
+  "miri_stretch_from_to_step_between_sigma": [
+   [
+    -600,
+    240,
+    2.2,
+    4.0,
+    47
+   ],
+   [
+    -240,
+    600,
+    2.2,
+    4.0,
+    43
+   ]
+  ],
+  "miri_quiet_sigma": [
+   8,
+   8
+  ],
+  "maps_utc": [
+   "2025-08-25T19:46:41",
+   "2025-08-29T13:13:19"
+  ],
+  "most_changed_segment": "B3",
+  "change_nm_rms": 61.2,
+  "times_usual": 10.6,
+  "change_nm_rms_focus_removed": 56.6,
+  "next_segment": "A3",
+  "next_times_usual": 1.2,
+  "chance_of_such_a_flash_in_the_gap": {
+   "at least as bright": [
+    7,
+    0.064
+   ],
+   "at least 90% as bright": [
+    8,
+    0.073
+   ]
+  },
+  "degrees_from_direction_of_motion": 12.6
+ },
+ "C6": {
+  "flash_utc_guider": "2026-08-02T22:22:01.389",
+  "flash_dn_s": 838502,
+  "flash_utc_miri": "2026-08-02T22:22:01.391",
+  "miri_minus_guider_s": 0.002,
+  "stretch_from_to_step_between_sigma": [
+   [
+    -600,
+    240,
+    -0.8,
+    2.4,
+    367
+   ],
+   [
+    -240,
+    600,
+    -0.8,
+    2.4,
+    336
+   ]
+  ],
+  "quiet_sigma": [
+   8,
+   7
+  ],
+  "strength_before_min_median_max": [
+   -0.01,
+   0.0,
+   0.01
+  ],
+  "strength_after_min_median_max": [
+   0.96,
+   0.98,
+   1.0
+  ],
+  "last_block_minutes_after": 161,
+  "maps_utc": [
+   "2026-07-14T10:06:11",
+   "2026-08-04T01:56:05"
+  ],
+  "most_changed_segment": "C6",
+  "change_nm_rms": 55.3,
+  "times_usual": 9.1,
+  "change_nm_rms_focus_removed": 55.2,
+  "next_segment": "B1",
+  "next_times_usual": 1.8,
+  "chance_of_such_a_flash_in_the_gap": {
+   "at least as bright": [
+    3,
+    0.146
+   ],
+   "at least 90% as bright": [
+    4,
+    0.19
+   ]
+  },
+  "degrees_from_direction_of_motion": 114.5
+ },
+ "A3": {
+  "maps_utc": [
+   "2023-08-23T02:11:41",
+   "2023-08-25T02:20:38"
+  ],
+  "most_changed_segment": "A3",
+  "change_nm_rms": 34.2,
+  "times_usual": 5.9,
+  "change_nm_rms_focus_removed": 29.8,
+  "next_segment": "C3",
+  "next_times_usual": 4.1
+ },
+ "B2": {
+  "maps_utc": [
+   "2025-01-24T05:41:14",
+   "2025-01-28T07:08:15"
+  ],
+  "most_changed_segment": "B2",
+  "change_nm_rms": 87.1,
+  "times_usual": 14.5,
+  "change_nm_rms_focus_removed": 66.5,
+  "next_segment": "C1",
+  "next_times_usual": 1.2
+ }
+}
