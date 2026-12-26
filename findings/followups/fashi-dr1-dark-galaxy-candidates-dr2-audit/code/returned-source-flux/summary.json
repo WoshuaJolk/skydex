@@ -1,0 +1,453 @@
+{
+  "monaci": 68,
+  "sample": 2924,
+  "sky_shifts": {
+    "standard": {
+      "maximum": 1,
+      "mean": 0.08
+    },
+    "strict": {
+      "maximum": 1,
+      "mean": 0.01
+    }
+  },
+  "standard": {
+    "all_sky": 40190,
+    "identical_name": 22995,
+    "positive": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 2,
+        "fit": 5,
+        "n": 53,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 4,
+        "n": 10,
+        "summed": 4
+      },
+      "other": {
+        "both": 26,
+        "both_double": 7,
+        "fit": 31,
+        "n": 2797,
+        "summed": 37
+      }
+    },
+    "returned": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 2,
+        "fit": 5,
+        "n": 53,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 4,
+        "n": 10,
+        "summed": 4
+      },
+      "other": {
+        "both": 26,
+        "both_double": 7,
+        "fit": 31,
+        "n": 2798,
+        "summed": 38
+      }
+    },
+    "same_axes_position": 24824,
+    "same_position": 24826
+  },
+  "strict": {
+    "all_sky": 39131,
+    "identical_name": 22837,
+    "positive": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 1,
+        "fit": 2,
+        "n": 45,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 3,
+        "both_double": 0,
+        "fit": 3,
+        "n": 8,
+        "summed": 3
+      },
+      "other": {
+        "both": 19,
+        "both_double": 2,
+        "fit": 23,
+        "n": 2772,
+        "summed": 30
+      }
+    },
+    "returned": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 1,
+        "fit": 2,
+        "n": 45,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 3,
+        "both_double": 0,
+        "fit": 3,
+        "n": 8,
+        "summed": 3
+      },
+      "other": {
+        "both": 19,
+        "both_double": 2,
+        "fit": 23,
+        "n": 2773,
+        "summed": 31
+      }
+    },
+    "same_axes_position": 24649,
+    "same_position": 24651
+  },
+  "subgroups": {
+    "different_centres": {
+      "blind_D": {
+        "both": 3,
+        "both_double": 2,
+        "fit": 4,
+        "n": 17,
+        "summed": 3
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 3,
+        "summed": 2
+      },
+      "other": {
+        "both": 14,
+        "both_double": 5,
+        "fit": 17,
+        "n": 387,
+        "summed": 17
+      }
+    },
+    "eye_D": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 2,
+        "fit": 5,
+        "n": 53,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 7,
+        "summed": 2
+      },
+      "other": {
+        "both": 4,
+        "both_double": 2,
+        "fit": 5,
+        "n": 53,
+        "summed": 4
+      }
+    },
+    "eye_D_rms_under_070": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 5,
+        "n": 18,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 3,
+        "summed": 2
+      },
+      "other": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 5,
+        "n": 18,
+        "summed": 4
+      }
+    },
+    "rms_under_070": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 5,
+        "n": 18,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 4,
+        "n": 5,
+        "summed": 4
+      },
+      "other": {
+        "both": 17,
+        "both_double": 4,
+        "fit": 21,
+        "n": 895,
+        "summed": 24
+      }
+    },
+    "same_centres": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 0,
+        "fit": 1,
+        "n": 36,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 7,
+        "summed": 2
+      },
+      "other": {
+        "both": 12,
+        "both_double": 2,
+        "fit": 14,
+        "n": 2410,
+        "summed": 20
+      }
+    },
+    "same_centres_axes": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 0,
+        "fit": 1,
+        "n": 36,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 7,
+        "summed": 2
+      },
+      "other": {
+        "both": 12,
+        "both_double": 2,
+        "fit": 14,
+        "n": 2410,
+        "summed": 20
+      }
+    },
+    "same_centres_axes_iou80": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 0,
+        "fit": 1,
+        "n": 32,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 2,
+        "both_double": 0,
+        "fit": 2,
+        "n": 5,
+        "summed": 2
+      },
+      "other": {
+        "both": 12,
+        "both_double": 2,
+        "fit": 14,
+        "n": 2272,
+        "summed": 20
+      }
+    },
+    "same_centres_axes_iou90": {
+      "blind_D": {
+        "both": 1,
+        "both_double": 0,
+        "fit": 1,
+        "n": 22,
+        "summed": 1
+      },
+      "monaci": {
+        "both": 1,
+        "both_double": 0,
+        "fit": 1,
+        "n": 3,
+        "summed": 1
+      },
+      "other": {
+        "both": 11,
+        "both_double": 2,
+        "fit": 13,
+        "n": 1441,
+        "summed": 14
+      }
+    },
+    "snr10to22": {
+      "blind_D": {
+        "both": 0,
+        "both_double": 1,
+        "fit": 0,
+        "n": 23,
+        "summed": 0
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 4,
+        "n": 10,
+        "summed": 4
+      },
+      "other": {
+        "both": 8,
+        "both_double": 3,
+        "fit": 8,
+        "n": 733,
+        "summed": 14
+      }
+    },
+    "unique": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 2,
+        "fit": 4,
+        "n": 45,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 0,
+        "fit": 4,
+        "n": 10,
+        "summed": 4
+      },
+      "other": {
+        "both": 23,
+        "both_double": 6,
+        "fit": 27,
+        "n": 2663,
+        "summed": 34
+      }
+    }
+  },
+  "target_spearman_rms_ratio": {
+    "ratio_bf": 0.78182,
+    "ratio_sum": 0.78182
+  },
+  "thresholds": {
+    "0.33": {
+      "blind_D": 2,
+      "monaci": 1,
+      "other": 11
+    },
+    "0.4": {
+      "blind_D": 3,
+      "monaci": 3,
+      "other": 17
+    },
+    "0.45": {
+      "blind_D": 4,
+      "monaci": 3,
+      "other": 20
+    },
+    "0.5": {
+      "blind_D": 4,
+      "monaci": 4,
+      "other": 26
+    },
+    "0.55": {
+      "blind_D": 6,
+      "monaci": 4,
+      "other": 34
+    },
+    "0.6": {
+      "blind_D": 7,
+      "monaci": 4,
+      "other": 38
+    },
+    "0.66": {
+      "blind_D": 8,
+      "monaci": 4,
+      "other": 55
+    },
+    "0.75": {
+      "blind_D": 9,
+      "monaci": 5,
+      "other": 105
+    },
+    "0.8": {
+      "blind_D": 12,
+      "monaci": 6,
+      "other": 167
+    }
+  },
+  "wide": {
+    "all_sky": 40388,
+    "identical_name": 23004,
+    "positive": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 3,
+        "fit": 5,
+        "n": 54,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 1,
+        "fit": 4,
+        "n": 11,
+        "summed": 4
+      },
+      "other": {
+        "both": 28,
+        "both_double": 8,
+        "fit": 33,
+        "n": 2804,
+        "summed": 39
+      }
+    },
+    "returned": {
+      "blind_D": {
+        "both": 4,
+        "both_double": 3,
+        "fit": 5,
+        "n": 54,
+        "summed": 4
+      },
+      "monaci": {
+        "both": 4,
+        "both_double": 1,
+        "fit": 4,
+        "n": 11,
+        "summed": 4
+      },
+      "other": {
+        "both": 28,
+        "both_double": 8,
+        "fit": 33,
+        "n": 2805,
+        "summed": 40
+      }
+    },
+    "same_axes_position": 24834,
+    "same_position": 24836
+  }
+}
