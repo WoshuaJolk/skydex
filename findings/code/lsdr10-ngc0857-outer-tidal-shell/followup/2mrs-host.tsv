@@ -1,0 +1,72 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:28 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:29	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F199%2F26%2Ftable3&-c=33.15396537650555+-31.944630212617&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.153965-31.944630,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_21990026
+#Name: J/ApJS/199/26
+#Title: The 2MASS Redshift Survey (2MRS) (Huchra+, 2012)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/199/26	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/199/26	    IVOID of underlying data collection
+#INFO	creator=Huchra J.P.	    First author or institution
+#INFO	cites=bibcode:2012ApJS..199...26H	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/199/26	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.21990026	    Dataset identifier that can be used for citation
+#INFO	publication_date=2017-09-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_199_26_table3:
+#Name: J/ApJS/199/26/table3
+#Title: 2MRS catalog
+#Column	_r	(F6.2)	Distance from center (033.15397-31.94463)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	ID	(A16)	2MASS ID from XSC (Cat. VII/233) or 2MASS Large Galaxy Atlas (LGA) databases (Jarrett et al. 2003AJ....125..525J)	[ucd=meta.id;meta.main]
+#Column	A	(A1)	Simbad column added by the CDS	[ucd=meta.ref.url]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	GLON	(F9.5)	Galactic longitude	[ucd=pos.galactic.lon]
+#Column	GLAT	(F9.5)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	Kcmag	(F6.3)	Extinction-corrected 2MASS Ks magnitude (1)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kcmag	(F6.3)	Uncertainty in Kcmag	[ucd=stat.error;phot.mag;em.IR.K]
+#Column	Hcmag	(F6.3)	Extinction-corrected 2MASS H magnitude (1)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hcmag	(F6.3)	Uncertainty in Hcmag	[ucd=stat.error;phot.mag;em.IR.H]
+#Column	Jcmag	(F6.3)	? Extinction-corrected 2MASS J mag. (1)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jcmag	(F6.3)	? Uncertainty in Jcmag	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	Ktmag	(F6.3)	Extinction-corrected total extrapolated Ks mag	[ucd=phot.mag;em.IR.K]
+#Column	e_Ktmag	(F6.3)	Uncertainty in Ktmag	[ucd=stat.error;phot.mag;em.IR.K]
+#Column	Htmag	(F6.3)	Extinction-corrected total extrapolated H mag	[ucd=phot.mag;em.IR.H]
+#Column	e_Htmag	(F6.3)	Uncertainty in Htmag	[ucd=stat.error;phot.mag;em.IR.H]
+#Column	Jtmag	(F6.3)	Extinction-corrected total extrapolated J mag	[ucd=phot.mag;em.IR.J]
+#Column	e_Jtmag	(F6.3)	Uncertainty in Jtmag	[ucd=stat.error;phot.mag;em.IR.J]
+#Column	E(B-V)	(F6.3)	Foreground galactic extinction (2)	[ucd=phot.color.excess]
+#Column	Riso	(F6.3)	Log of K=20 mag/sq arcsec elliptical isophote semimajor axis	[ucd=phys.angSize;src]
+#Column	Rext	(F6.3)	Log of total elliptical aperture semimajor axis	[ucd=phys.angSize;src]
+#Column	b/a	(F6.3)	Axis ratio of the J+H+Ks co-added image at the 3{sigma} isophote	[ucd=phys.angSize;arith.ratio]
+#Column	flags	(A4)	[Z0-6n] 2MASS XSC pipeline photometric confusion flags (3)	[ucd=meta.code.error]
+#Column	type	(a5)	Morphological type, expressed using the ZCAT convention (G1)	[ucd=src.morph.type]
+#Column	r_type	(A2)	Source of morphological type (4)	[ucd=meta.note]
+#Column	cz	(I5)	? Redshift, corrected to solar system barycenter reference frame	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_cz	(I3)	? Uncertainty in cz	[ucd=stat.error]
+#Column	n_cz	(A1)	Code for source of cz (G2)	[ucd=meta.note]
+#Column	r_cz	(A19)	Reference for cz; see table4.dat file	[ucd=meta.ref;pos.frame]
+#Column	CAT	(a28)	Galaxy identification in input redshift catalog	[ucd=meta.id]
+#Column	2MX	(A3)	Display the 2MASX data within 3" (Cat. VII/233)	[ucd=meta.ref.url]
+#Column	SimbadName	(f)	Simbad column added by the CDS	[ucd=meta.id]
+#Column	NED	(A3)	Simbad column added by the CDS	[ucd=meta.ref.url]
+_r	recno	ID	A	RAJ2000	DEJ2000	GLON	GLAT	Kcmag	e_Kcmag	Hcmag	e_Hcmag	Jcmag	e_Jcmag	Ktmag	e_Ktmag	Htmag	e_Htmag	Jtmag	e_Jtmag	E(B-V)	Riso	Rext	b/a	flags	type	r_type	cz	e_cz	n_cz	r_cz	CAT	2MX	SimbadName	NED
+arcsec	 	 	 	deg	deg	deg	deg	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	[arcsec]	[arcsec]	 	 	 	 	km/s	km/s	 	 	 	 	 	
+------	--------	----------------	-	---------	---------	---------	---------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	------	----	-----	--	-----	---	-	-------------------	----------------------------	---	--------------------------	---
+  0.25	    2577	02123698-3156404	 	033.15404	-31.94460	233.07935	-71.72951	 9.632	 0.032	 9.891	 0.026	10.530	 0.017	 9.501	 0.030	 9.762	 0.025	10.366	 0.017	 0.024	 1.461	 1.645	 0.820	0000	 0   	ZC	 3441	 45	6	20096dF...C...0000J	g0212370-315641             	2MX	2MASX J02123698-3156404   	NED
+

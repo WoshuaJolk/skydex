@@ -1,0 +1,95 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:26 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:27	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F155%2Frc3&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_7155
+#Name: VII/155
+#Title: Third Reference Cat. of Bright Galaxies (RC3) (de Vaucouleurs+ 1991)
+#INFO	ivoid=ivo://cds.vizier/vii/155	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/155	    IVOID of underlying data collection
+#INFO	creator=de Vaucouleurs G.	    First author or institution
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/155	    Dataset landing page
+#INFO	publication_date=2002-08-09	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B2000:	eq_FK4 B2000
+#Table	VII_155_rc3:
+#Name: VII/155/rc3
+#Title: The revised RC3 catalog
+#Column	_r	(F5.1)	Distance from center (02 12 47.7-31 57 46)[FK4/B2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	RA2000	(A10)	Right Ascension 2000 (hours)	[ucd=pos.eq.ra;meta.main]
+#Column	DE2000	(A9)	Declination 2000 (degrees)	[ucd=pos.eq.dec;meta.main]
+#Column	GLON	(F6.2)	Galactic longitude	[ucd=pos.galactic.lon]
+#Column	GLAT	(F6.2)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	SGLON	(F6.2)	Supergalactic longitude on RC2 sys.	[ucd=pos.supergalactic.lon]
+#Column	SGLAT	(F6.2)	Supergalactic latitude on RC2 sys.	[ucd=pos.supergalactic.lat]
+#Column	name	(a12)	Name	[ucd=meta.id]
+#Column	altname	(a15)	Alternate name	[ucd=meta.id]
+#Column	desig	(a14)	Other designation	[ucd=meta.id]
+#Column	PGC	(a11)	PGC number	[ucd=meta.id;meta.main]
+#Column	type	(a7)	Type	[ucd=src.morph.type]
+#Column	typesr	(a5)	Source of revised type	[ucd=meta.ref]
+#Column	T	(F4.1)	? T (Hubble stage)	[ucd=src.morph.type]
+#Column	e_T	(F4.1)	? Mean error of T	[ucd=stat.error]
+#Column	lumcl	(F4.1)	? Luminosity class (file "\begin{tex}\vFile{VII/155/./mtypes.tex}{mtypes.tex}\end{tex}")	[ucd=src.class.luminosity]
+#Column	e_lumcl	(F4.1)	? Mean error on luminosity class	[ucd=stat.error]
+#Column	o_lumcl	(I1)	? Num. of luminosity class estimates	[ucd=meta.number]
+#Column	D25	(F5.2)	? Log D25	[ucd=phys.angSize;src]
+#Column	u_D25	(A1)	[?]? indicates Log D25 very uncer.	[ucd=meta.code.error]
+#Column	e_D25	(F5.2)	? Mean error on log D25	[ucd=stat.error]
+#Column	R25	(F5.2)	? Log R25 (isophotal diameter ratio)	[ucd=phys.size;arith.ratio]
+#Column	u_R25	(A1)	[?]? indicates Log R25 very uncertain	[ucd=meta.code.error]
+#Column	e_R25	(F5.2)	? Mean error on log R25	[ucd=stat.error]
+#Column	Do	(F5.2)	? Log Do	[ucd=phys.angSize;src]
+#Column	Ae	(F5.2)	? Log Ae (effective aperture)	[ucd=instr.fov]
+#Column	e_Ae	(F5.2)	? Mean error on log Ae	[ucd=stat.error]
+#Column	PA	(I3)	? Position angle of the major axis	[ucd=pos.posAng]
+#Column	BT	(F5.2)	? BT (total B magnitude)	[ucd=phot.mag;em.opt.B]
+#Column	BT_code	(A1)	? BT code	[ucd=meta.code]
+#Column	e_BT	(F5.2)	? Mean error on BT	[ucd=stat.error]
+#Column	Bmag	(F5.2)	? mB (photographic magnitude)	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F5.2)	? Mean error on Bmag	[ucd=stat.error]
+#Column	BoT	(F5.2)	? BoT	[ucd=phot.mag;em.opt.B]
+#Column	m'25	(F5.2)	? m'25	[ucd=phot.mag.sb]
+#Column	e_m'25	(F5.2)	? Mean error m'25	[ucd=stat.error]
+#Column	m'e	(F5.2)	? m'e	[ucd=phot.mag.sb]
+#Column	e_m'e	(F5.2)	? Mean error m'e	[ucd=stat.error]
+#Column	mFIR	(F5.2)	? mFIR	[ucd=phot.mag;em.IR]
+#Column	m21	(F5.2)	? m21	[ucd=phot.mag;em.radio.750-1500MHz]
+#Column	e_m21	(F4.1)	? Mean error on m21	[ucd=stat.error]
+#Column	B-VT	(F5.2)	? (B-V)T (total (B-V))	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	e_B-VT	(F5.2)	? Mean error on (B-V)T	[ucd=stat.error]
+#Column	B-Ve	(F5.2)	? (B-V)e (mean B-V within Ae)	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	e_B-Ve	(F5.2)	? Mean error on (B-V)e	[ucd=stat.error]
+#Column	B-VoT	(F5.2)	? (B-V)oT	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	U-BT	(F5.2)	? (U-B)T (total (U-B))	[ucd=phot.color;em.opt.U;em.opt.B]
+#Column	e_U-BT	(F5.2)	? Mean error on (U-B)T	[ucd=stat.error]
+#Column	U-Be	(F5.2)	? (U-B)e	[ucd=phot.color;em.opt.U;em.opt.B]
+#Column	e_U-Be	(F5.2)	? Mean error on (U-B)e	[ucd=stat.error]
+#Column	U-BoT	(F5.2)	? (U-B)To	[ucd=phot.color;em.opt.U;em.opt.B]
+#Column	HI	(F5.2)	? HI (neutral hydrogen index)	[ucd=phot.color]
+#Column	Ai	(F5.2)	? Ai (internal B extinction)	[ucd=phys.absorption]
+#Column	A21	(F5.2)	? A21 (HI self absorption)	[ucd=phys.absorption]
+#Column	Ag	(F5.2)	? Ag (galactic extinction in B)	[ucd=phys.absorption]
+#Column	W20	(I3)	? W20	[ucd=spect.line.width]
+#Column	e_W20	(I2)	? Mean error on W20	[ucd=stat.error]
+#Column	W50	(I3)	? W50	[ucd=spect.line.width]
+#Column	e_W50	(I2)	? Mean error of W50	[ucd=stat.error]
+#Column	V21	(I5)	? V21 (heliocentric radial velocity)	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_V21	(I2)	? Mean error on V21	[ucd=stat.error]
+#Column	cz	(I5)	? Vopt= cz	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_cz	(I3)	? Mean error on Vopt	[ucd=stat.error]
+#Column	VGSR	(I5)	? VGSR	[ucd=phys.veloc;pos.heliocentric]
+#Column	V3K	(I5)	? V3K	[ucd=phys.veloc;pos.cmb]

@@ -1,0 +1,95 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:19	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F252%2F18&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_22520018
+#Name: J/ApJS/252/18
+#Title: Low-surface-brightness galaxies from DES Y3 (Tanoglidis+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/252/18	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/252/18	    IVOID of underlying data collection
+#INFO	creator=Tanoglidis D.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..252...18T	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/252/18	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22520018	    Dataset identifier that can be used for citation
+#INFO	publication_date=2022-09-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_252_18_table2:
+#Name: J/ApJS/252/18/table2
+#Title: Characteristics of the most prominent density peaks and their association
+#Column	_r	(F7.3)	Distance from center (033.199000000-31.962600000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Seq	(I2)	[1/82] Peak Number	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F13.9)	[-60/90.4] Peak Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F13.9)	[-62.8/3.2] Peak Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Assoc	(a16)	Best Association Name	[ucd=meta.id.assoc]
+#Column	RAAdeg	(F11.7)	[-58.6/90.5] Association Right Ascension (J2000)	[ucd=pos.eq.ra]
+#Column	DEAdeg	(F10.6)	[-61.5/3.2] Association Declination (J2000)	[ucd=pos.eq.dec]
+#Column	z	(F8.5)	[-0.84/0.1]? Redshift for association (1)	[ucd=src.redshift]
+#Column	Dist	(F6.2)	[18.97/430]? Distance to association (1)	[ucd=pos.angDistance]
+#Column	e_Dist	(F5.2)	[1.3/31]? Uncertainty in Dist (1)	[ucd=stat.error]
+#Column	NLSBG	(I2)	[13/68] Number of LSBGs<0.5deg from peak center	[ucd=meta.number]
+#Column	Qual	(A3)	Association quality (I=very good, II=good, III=not so good)	[ucd=meta.code.qual]
+#Table	J_ApJS_252_18_tabled1:
+#Name: J/ApJS/252/18/tabled1
+#Title: Extended low-surface-brightness galaxy catalog
+#Column	_r	(F7.3)	Distance from center (033.199000-31.962600)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	ID	(I5)	[0/23789] Object sequential identifier	[ucd=meta.id;meta.main]
+#Column	Coadd	(I9)	[61426632/618665124] Coadd object identifier	[ucd=obs.field]
+#Column	RAJ2000	(F10.6)	[0.0048/360] Right Ascension, decimal degrees, SourceExtractor (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	[-68.2/5.4] Declination, decimal degrees, SourceExtractor (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	RAGdeg	(F13.9)	[0.0046/360] Right Ascension, decimal degrees, galfitm (J2000)	[ucd=pos.eq.ra]
+#Column	DEGdeg	(F13.9)	[-68.2/5.4] Declination, decimal degrees, galfitm (J2000)	[ucd=pos.eq.dec]
+#Column	E(B-V)	(F8.5)	[0.002/0.22] Reddening, E(B-V) Schlegel+ (1998ApJ...500..525S)	[ucd=phot.color.excess]
+#Column	ellSE	(F7.4)	[0.0014/0.8] Isophotal ellipticity, SourceExtractor	[ucd=src.ellipticity]
+#Column	ellG	(F7.4)	[2.9e-7/0.85] Isophotal ellipticity, galfitm	[ucd=src.ellipticity]
+#Column	gmagSE	(F7.4)	[15.8/22.8] g-band MAG_AUTO, SourceExtractor	[ucd=phot.mag;em.opt.B]
+#Column	e_gmagSE	(F7.4)	[0.0019/0.2] Uncertainty in gmagSE	[ucd=stat.error]
+#Column	rmagSE	(F7.4)	[15.5/22.5] r-band MAG_AUTO, SourceExtractor	[ucd=phot.mag;em.opt.R]
+#Column	e_rmagSE	(F7.4)	[0.002/0.2] Uncertainty in rmagSE	[ucd=stat.error]
+#Column	imagSE	(F7.4)	[15.35/22.3] i-band MAG_AUTO, SourceExtractor	[ucd=phot.mag;em.opt.I]
+#Column	e_imagSE	(F7.4)	[0.003/0.3] Uncertainty in imagSE	[ucd=stat.error]
+#Column	gRadSE	(F6.3)	[2.5/22] SourceExtractor FLUX_RADIUS g-band	[ucd=phys.angSize;src]
+#Column	rRadSE	(F6.3)	[1.59/21.9] SourceExtractor FLUX_RADIUS r-band	[ucd=phys.angSize;src]
+#Column	uRadSE	(F6.3)	[1/21.7] SourceExtractor FLUX_RADIUS i-band	[ucd=phys.angSize;src]
+#Column	gmagG	(F7.4)	[15.4/22.5] g-band, galfitm	[ucd=phot.mag;em.opt.B]
+#Column	e_gmagG	(F7.4)	[0.002/0.4] Uncertainty in gmagG	[ucd=stat.error;phot.mag]
+#Column	rmagG	(F7.4)	[15.19/22.2] r-band, galfitm	[ucd=phot.mag;em.opt.R]
+#Column	e_rmagG	(F7.4)	[0.002/0.3] Uncertainty in rmagG	[ucd=stat.error;phot.mag]
+#Column	imagG	(F7.4)	[15.1/22.3] i-band, galfitm	[ucd=phot.mag;em.opt.I]
+#Column	e_imagG	(F7.4)	[0.003/0.4] Uncertainty in imagG	[ucd=stat.error;phot.mag]
+#Column	n	(F7.4)	[0.2/5] Sersic index	[ucd=stat.fit.param]
+#Column	e_n	(F7.4)	[0.0015/1.11] Uncertainty in n	[ucd=stat.error]
+#Column	gReff	(F6.3)	[2.5/43.8] Physical effective radius, g-band	[ucd=phys.size.radius]
+#Column	e_gReff	(F6.3)	[0.017/2.9] Uncertainty in gReff	[ucd=stat.error]
+#Column	rReff	(F6.3)	[2/41.1] Physical effective radius, r-band	[ucd=phys.size.radius]
+#Column	e_rReff	(F6.3)	[0.012/2.6] Uncertainty in rReff	[ucd=stat.error]
+#Column	iReff	(F6.3)	[1.26/38.8] Physical effective radius, i-band	[ucd=phys.size.radius]
+#Column	e_iReff	(F6.3)	[0.015/2.7] Uncertainty in iReff	[ucd=stat.error]
+#Column	gchi2	(F8.3)	[0.47/7716] {chi}^2, loc, g-band	[ucd=stat.fit.chi2]
+#Column	rchi2	(F8.3)	[0.33/3346] {chi}^2, loc, r-band	[ucd=stat.fit.chi2]
+#Column	ichi2	(F8.3)	[0.2/2183] {chi}^2, loc, i-band	[ucd=stat.fit.chi2]
+#Column	gmu	(F6.3)	[24.2/27.2] Mean surface brightness, g-band	[ucd=phot.mag.sb;em.opt.B]
+#Column	rmu	(F6.3)	[22.66/26.4] Mean surface brightness, r-band	[ucd=phot.mag.sb;em.opt.R]
+#Column	imu	(F6.3)	[21/26.3] Mean surface brightness, i-band	[ucd=phot.mag.sb;em.opt.I]
+#Column	gmu0	(F6.3)	[15.63/26.3] Central surface brightness, g-band	[ucd=phot.mag.sb;em.opt.B]
+#Column	rmu0	(F6.3)	[13.69/25.72] Central surface brightness, r-band	[ucd=phot.mag.sb;em.opt.R]
+#Column	imu0	(F6.3)	[12.1/25.5] Central surface brightness, i-band	[ucd=phot.mag.sb;em.opt.I]
+#Column	gmuSE	(F6.3)	[23.6/27.1] Mean surface brightness, g-band, SourceExtractor	[ucd=phot.mag.sb;em.opt.B]
+#Column	rmuSE	(F6.3)	[21.74/26.5] Mean surface brightness, r-band, SourceExtractor	[ucd=phot.mag.sb;em.opt.R]
+#Column	imuSE	(F6.3)	[19.4/26.3] Mean surface brightness, i-band, SourceExtractor	[ucd=phot.mag.sb;em.opt.I]
+#Column	DES	(A3)	Display data from the Dark Energy Survey DR2 (II/371) within 1"	[ucd=meta.ref.url]

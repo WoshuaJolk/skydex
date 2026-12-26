@@ -1,0 +1,95 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:19 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:19	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FApJS%2F257%2F60&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_22570060
+#Name: J/ApJS/257/60
+#Title: SMUDGes. II. Expanded survey & Stripe 82 cat. (Zaritsky+, 2021)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/257/60	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/257/60	    IVOID of underlying data collection
+#INFO	creator=Zaritsky D.	    First author or institution
+#INFO	cites=bibcode:2021ApJS..257...60Z	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/257/60	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.22570060	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-09-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_257_60_table4:
+#Name: J/ApJS/257/60/table4
+#Title: The Catalog
+#Column	_r	(F6.2)	Distance from center (033.19900-31.96260)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	SMDG	(A14)	Galaxy Name in SMDG Catalog (HHMMSSs+DDMMSS; J2000)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	[-50/44] Right Ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	[-3.4/3.5] Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Re	(F5.2)	[5.3/30.5] Effective radius (angular)	[ucd=phys.angSize]
+#Column	E_Re	(F5.2)	[0.01/4.85] 1{sigma} upper uncertainty in Re (only absolute value is kept at CDS)	[ucd=stat.error;stat.max]
+#Column	Re-bias	(F5.2)	[-5.13/36] Effective radius measurement bias (corrected Re = Re - Re-bias)	[ucd=arith.factor]
+#Column	e_Re	(F5.2)	[0.03/38.64] 1 sigma lower uncertainty (angular)	[ucd=stat.error]
+#Column	f_Re	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	b/a	(F5.2)	[0.38/0.99] Minor to major axis ratio	[ucd=phys.angSize;arith.ratio]
+#Column	E_b/a	(F5.2)	[0.01/0.13] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	b/a-bias	(F5.2)	[-0.17/0.04] Bias (corrected b/a = b/a - b/a_bias)	[ucd=arith.factor]
+#Column	e_b/a	(F5.2)	[-0.51/-0] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_b/a	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	n	(F5.2)	[0.18/1.98] Sersic index	[ucd=stat.fit.param]
+#Column	E_n	(F5.2)	[-0.07/1.53] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	n-bias	(F5.2)	[-0.52/0.5] Bias (corrected n = n - n_bias)	[ucd=arith.factor]
+#Column	e_n	(F5.2)	[-1.17/0.24] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_n	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	PA	(F6.2)	[-88.17/89.16] Position angle of major axis measured North to East	[ucd=pos.posAng]
+#Column	E_PA	(F5.2)	[0.5/58] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	PA-bias	(F5.2)	[-3.9/52.5] Bias (corrected PA=PA-PA_bias)	[ucd=arith.factor]
+#Column	e_PA	(F7.2)	[-137/-0.41] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_PA	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	mu0g	(F5.2)	[0/27.3] Central surface brightness in g, AB Mag (1)	[ucd=phot.mag.sb;em.opt.B]
+#Column	E_mu0g	(F5.2)	[-0.1/1.31] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	mu0g-bias	(F5.2)	[-0.5/0.64] Bias (corrected mu0g = mu0g - mu0g_bias)	[ucd=arith.factor]
+#Column	e_mu0g	(F5.2)	[-0.51/0.3] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_mu0g	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	mu0r	(F5.2)	[23.36/27.23] Central surface brightness in r, AB Mag (1)	[ucd=phot.mag.sb;em.opt.R]
+#Column	E_mu0r	(F5.2)	[-0.25/1.51] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	mu0r-bias	(F5.2)	[-0.02/0.8] Bias (corrected mu0r = mu0r - mu0r_bias)	[ucd=arith.factor]
+#Column	e_mu0r	(F5.2)	[-0.7/0.52] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_mu0r	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	mu0z	(F5.2)	[0.0/26.49] Central surface brightness in z, AB Mag (1)	[ucd=phot.mag.sb;em.opt.I]
+#Column	E_mu0z	(F5.2)	[-0.3/1.65] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	mu0z-bias	(F5.2)	[-0.5/0.7] Bias (corrected mu0z = mu0z - mu0z_bias)	[ucd=arith.factor]
+#Column	e_mu0z	(F5.2)	[-0.4/4.63] 1 sigma lower uncertainty	[ucd=stat.error]
+#Column	f_mu0z	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	gmag	(F5.2)	[0/22.21] Total apparent g mag, AB Mag (1)	[ucd=phot.mag;em.opt.B]
+#Column	E_gmag	(F5.2)	[-0.8/1.61] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	gmag-bias	(F5.2)	[-0.06/0.9] Bias (corrected m_g = m_g - m_g_bias)	[ucd=arith.factor]
+#Column	e_gmag	(F5.2)	[-0.66/0.5] 1 sigma lower uncertainty	[ucd=stat.error;phot.mag]
+#Column	f_gmag	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	rmag	(F5.2)	[16.9/22] Total apparent r mag, AB Mag (1)	[ucd=phot.mag;em.opt.R]
+#Column	E_rmag	(F5.2)	[-0.53/2] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	rmag-bias	(F5.2)	[-0.06/0.9] Bias (corrected m_r = m_r - m_r_bias)	[ucd=arith.factor]
+#Column	e_rmag	(F5.2)	[-0.35/0.62] 1 sigma lower uncertainty	[ucd=stat.error;phot.mag]
+#Column	f_rmag	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	zmag	(F5.2)	[0/21.2] Total apparent z mag, AB Mag (1)	[ucd=phot.mag;em.opt.I]
+#Column	E_zmag	(F5.2)	[-0.4/1.4] 1 sigma upper uncertainty	[ucd=stat.error;stat.max]
+#Column	zmag-bias	(F5.2)	[-0.5/0.83] Bias (corrected m_z = m_z - m_z_bias)	[ucd=arith.factor]
+#Column	e_zmag	(F5.2)	[-1.91/0.53] 1 sigma lower uncertainty	[ucd=stat.error;phot.mag]
+#Column	f_zmag	(I1)	[0/1] 0 = good; 1 = extrapolated	[ucd=meta.code]
+#Column	SFD	(F5.2)	[0.02/0.06] Optical depth at location from Schlegel et al. maps	[ucd=phys.absorption.opticalDepth]
+#Column	Agmag	(F5.2)	[0.06/0.2] Corresponding extinction in g band	[ucd=phys.absorption;em.opt.B]
+#Column	Armag	(F5.2)	[0.04/0.14] Corresponding extinction in r band	[ucd=phys.absorption;em.opt.R]
+#Column	Azmag	(F5.2)	[0.02/0.08] Corresponding extinction in z band	[ucd=phys.absorption;em.opt.I]
+#Column	comp	(F5.2)	[-0.06/0.73] Fractional completeness	[ucd=meta.note]
+#Column	f_comp	(I1)	[0/2] 0 = good, 1=extrapolated completeness, 2=biases extrapolated	[ucd=meta.code]
+#Column	DES	(I3)	Display data from DES DR2 (II/371) within 1"	[ucd=meta.ref.url]
+#Column	Simbad	(a6)	Simbad column added by the CDS	[ucd=meta.ref.url]

@@ -1,0 +1,62 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:25 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:26	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F34C%2Fcatalog&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_7034
+#Name: VII/34C
+#Title: ESO/Uppsala Survey of the ESO(B) Atlas (Lauberts 1982)
+#INFO	ivoid=ivo://cds.vizier/vii/34c	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/34c	    IVOID of underlying data collection
+#INFO	creator=Lauberts A.	    First author or institution
+#INFO	cites=1982ESO...C......0L	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/34C	    Dataset landing page
+#INFO	publication_date=1998-07-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950:	eq_FK4 B1950
+#Table	VII_34C_catalog:
+#Name: VII/34C/catalog
+#Title: The Catalogue
+#Column	_r	(F3)	Distance from center (02 10 37-32 11.8)[FK4/B1950]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	RA1950	(A8)	Hours RA, equinox 1950	[ucd=pos.eq.ra;meta.main]
+#Column	DE1950	(A8)	Sign Dec, equinox 1950	[ucd=pos.eq.dec;meta.main]
+#Column	ESO	(a10)	ESO/Uppsala descriptive identifier (1)	[ucd=meta.id;meta.main]
+#Column	ID	(a23)	Other identifier (2)	[ucd=meta.id]
+#Column	X	(F6.1)	X plate coordinate (positive toward East)	[ucd=pos.cartesian.x;instr.det]
+#Column	Y	(F6.1)	Y plate coordinate (positive toward North)	[ucd=pos.cartesian.y;instr.det]
+#Column	MajAxis	(F4.1)	? Major axis diameter	[ucd=phys.angSize;src]
+#Column	u_MajAxis	(A1)	[: ] ':' if major axis is uncertain	[ucd=meta.code.error]
+#Column	MinAxis	(F4.1)	? Minor axis diameter	[ucd=phys.angSize;src]
+#Column	u_MinAxis	(A1)	[: ] ':' if minor axis is uncertain	[ucd=meta.code.error]
+#Column	PA	(I3)	? Position angle of major axis from north through east	[ucd=pos.posAng]
+#Column	u_PA	(A1)	[: ] ':' if position angle is uncertain	[ucd=meta.code.error]
+#Column	MType	(I2)	? Morphological type in RC2 system (de Vaucouleurs et al., 1976)	[ucd=src.morph.type]
+#Column	Class	(a27)	Estimated Hubble class	[ucd=src.class]
+#Column	Desc	(a27)	Description	[ucd=meta.note]
+#Column	FlagN	(A1)	[ *] '*' if note exists in file "notes.dat"	[ucd=meta.note]
+#Column	FlagM	(A1)	[ 1] '1' if galaxy listed in MCG	[ucd=meta.note]
+#Column	FlagRC	(A1)	[ 2] '2' if galaxy listed in RC2	[ucd=meta.note]
+#Column	FlagV	(A1)	[ V] 'V' if galaxy listed in Vorontsov-Velyaminov (1959)	[ucd=meta.note]
+#Column	FlagA	(A1)	[ A] 'A' if galaxy listed in Arp (1966)	[ucd=meta.note]
+#Column	Bmag	(F6.2)	? B magnitude in the UBV system	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F5.2)	? Mean error in Bmag	[ucd=stat.error]
+#Column	apBmag	(I2)	? Aperture for Bmag	[ucd=instr.fov]
+#Column	r_Bmag	(A2)	? Reference code for Bmag magnitude (3)	[ucd=meta.ref]
+#Column	B-V	(F5.2)	? B-V color in the UBV system	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	U-B	(F5.2)	? U-B color in the UBV system	[ucd=phot.color;em.opt.U;em.opt.B]
+#Column	r_B-V	(A2)	? Reference to U-B and B-V (3)	[ucd=meta.ref]
+#Column	RV	(I5)	? Radial velocity	[ucd=phys.veloc;pos.heliocentric]
+#Column	e_RV	(I4)	? Radial velocity mean error	[ucd=stat.error]
+#Column	r_RV	(A2)	? Radial velocity reference (3)	[ucd=meta.ref]

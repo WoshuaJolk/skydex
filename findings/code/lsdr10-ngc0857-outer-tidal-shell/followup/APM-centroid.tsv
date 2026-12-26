@@ -1,0 +1,46 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:22 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:22	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F278%2F1025%2Fgalaxy&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_72781025
+#Name: J/MNRAS/278/1025
+#Title: The APM Bright Galaxy Catalogue (Loveday 1996)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/278/1025	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/278/1025	    IVOID of underlying data collection
+#INFO	creator=Loveday J.	    First author or institution
+#INFO	cites=bibcode:1996MNRAS.278.1025L	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=1996	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/278/1025	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.72781025	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-06-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950:	eq_FK4 B1950
+#Table	J_MNRAS_278_1025_galaxy:
+#Name: J/MNRAS/278/1025/galaxy
+#Title: Galaxies in APM-BGC
+#Column	_r	(F6.2)	Distance from center (02 10 36.77-32 11 46.8)[FK4/B1950]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	ID	(A11)	Galaxy name (1)	[ucd=meta.id;meta.main]
+#Column	m_ID	(A1)	[AB] Multiplicty index on ID (2)	[ucd=meta.code.multip]
+#Column	RA1950	(A11)	Right Ascension 1950	[ucd=pos.eq.ra;meta.main]
+#Column	DE1950	(A11)	[17,72] Declination 1950	[ucd=pos.eq.dec;meta.main]
+#Column	Bj	(F5.2)	Bj magnitude	[ucd=phot.mag;em.opt.B]
+#Column	MajDiam	(I3)	Major diameter	[ucd=phys.angSize]
+#Column	MinDiam	(I3)	Minor diameter	[ucd=phys.angSize]
+#Column	PA	(I3)	[0,360[ Position angle (degrees) (3)	[ucd=pos.posAng]
+#Column	MType	(I2)	Morphological type (4)	[ucd=src.morph.type]
+#Column	_RA.icrs	(A11)	Right ascension (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(A11)	Declination (ICRS) (computed by VizieR, not part of the original data)	[ucd=pos.eq.dec]

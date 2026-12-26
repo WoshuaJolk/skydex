@@ -1,0 +1,4 @@
+filename	sha256	url
+ls-dr10-r.fits	007c4af138873ce5b98592807ac2e08219142a1e95f260c5e3222c54ff983ae4	https://www.legacysurvey.org/viewer/fits-cutout?ra=33.15396537650555&dec=-31.944630212617&size=950&layer=ls-dr10&pixscale=0.524&bands=r
+des-dr1-r.fits	22fc187c21ea5aa7e6adcebbd61ccfac43fecf834222ef7586713d4f73ae1495	https://www.legacysurvey.org/viewer/fits-cutout?ra=33.15396537650555&dec=-31.944630212617&size=950&layer=des-dr1&pixscale=0.524&bands=r
+DSS2-Red.fits	fb08f82cc3daf1fe0e9dac964705c8553eeb52aa67906d57842a1f89f25828c6	https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_red&r=33.15396537650555&d=-31.944630212617&e=J2000&h=8.3&w=8.3&f=fits&c=none

@@ -1,0 +1,55 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-26T15:45:26 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-26T15:45:27	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F170%2Fcatalog&-c=33.1990+-31.9626&-c.rs=120&-out.all=1&-out.max=100	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=033.199000-31.962600,rs=120.	
+#Constraint -out.max=100
+
+#RESOURCE=yCat_7170
+#Name: VII/170
+#Title: Catalogue of Southern Peculiar Galaxies and Associations (Arp+, 1987)
+#INFO	ivoid=ivo://cds.vizier/vii/170	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/170	    IVOID of underlying data collection
+#INFO	creator=Arp H.C.	    First author or institution
+#INFO	cites=1987AM....C......0A	    Article or Data origin sources
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/170	    Dataset landing page
+#INFO	publication_date=2023-03-17	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	B1950:	eq_FK4 B1950
+#Table	VII_170_catalog:
+#Name: VII/170/catalog
+#Title: Catalogue of Southern peculiar galaxies and associations
+#Column	_r	(F3)	Distance from center (02 10 37-32 11.8)[FK4/B1950]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	FCflag	(A1)	[*] * indicates that the object is illustrated in Volume II	[ucd=meta.code]
+#Column	AM	(A8)	AM identification (1)	[ucd=meta.id;meta.main]
+#Column	n_AM	(I5)	[]? More detailed AM identification (2)	[ucd=meta.note]
+#Column	RA1950	(A8)	Right ascension 1950	[ucd=pos.eq.ra;meta.main]
+#Column	DE1950	(A8)	Declination 1950	[ucd=pos.eq.dec;meta.main]
+#Column	GLON	(F6.2)	Galactic longitude	[ucd=pos.galactic.lon]
+#Column	GLAT	(F6.2)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	SGL	(F5.1)	Supergalactic longitude	[ucd=pos.supergalactic.lon]
+#Column	SGB	(F5.1)	Supergalacitc latitude	[ucd=pos.earth.lat]
+#Column	n_Diam	(A1)	[SD] Note on Diam (3)	[ucd=meta.note]
+#Column	Diam	(F5.1)	[]? Diameter or Separation (3)	[ucd=phys.angSize]
+#Column	CD1	(I2)	[1-25]? Category (4)	[ucd=meta.note]
+#Column	CD2	(I2)	[1-25]? Category (4)	[ucd=meta.note]
+#Column	CD3	(I2)	[1-25]? Category (4)	[ucd=meta.note]
+#Column	CD4	(I2)	[1-25]? Category (4)	[ucd=meta.note]
+#Column	CD5	(I2)	[1-25]? Category (4)	[ucd=meta.note]
+#Column	ESO/SERC	(I3)	[]? ESO/SERC field number	[ucd=meta.id;obs.field]
+#Column	SERC-J	(I4)	[]? SERC J plate number	[ucd=meta.id;instr.plate]
+#Column	Xpos	(I3)	X position (5)	[ucd=pos.cartesian.x;instr.plate]
+#Column	Ypos	(I3)	Y position (5)	[ucd=pos.cartesian.y;instr.plate]
+#Column	Desc	(a67)	Description (6)	[ucd=meta.note]
+#Column	_RA.icrs	(A10)	Right ascension (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(A9)	Declination (ICRS) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
