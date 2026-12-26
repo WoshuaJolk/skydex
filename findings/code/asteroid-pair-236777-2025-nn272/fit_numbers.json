@@ -1,0 +1,93 @@
+{
+ "positions_of_236777": 441,
+ "left_out": 3,
+ "separation_2015_arcsec": [
+  17.28,
+  17.3,
+  17.27
+ ],
+ "projected_km_2015": [
+  26338,
+  26352,
+  26300
+ ],
+ "separation_2025_arcsec": [
+  149.4,
+  149.4,
+  150.7,
+  150.9,
+  151.1,
+  151.0,
+  150.7
+ ],
+ "projected_km_2025": [
+  161434,
+  161381,
+  161077,
+  161331,
+  160949,
+  160868,
+  160334
+ ],
+ "smallest_true_distance_around_2015": {
+  "year": 2015.4,
+  "km": 25503
+ },
+ "chi2_2025_alone": [
+  18.5,
+  12
+ ],
+ "chi2_with_2015": [
+  20.6,
+  18
+ ],
+ "orbit_difference_m_s": {
+  "best": 2.04,
+  "p5": 1.44,
+  "p50": 2.11,
+  "p95": 2.95
+ },
+ "gap_along_orbit_deg": {
+  "best": -0.0241,
+  "p5": -0.0291,
+  "p95": -0.0191
+ },
+ "date_fits": {
+  "standard (0.10 arcsec for 2025)": {
+   "free_orbit_chi2": 20.6,
+   "degrees_of_freedom": 18,
+   "earlier_passages": {
+    "years": [
+     1650,
+     1926
+    ],
+    "smallest_rise": 16.4,
+    "at_year": 1921.8
+   }
+  },
+  "tight (0.05 arcsec, two outlying points left out)": {
+   "free_orbit_chi2": 14.0,
+   "degrees_of_freedom": 14,
+   "earlier_passages": {
+    "years": [
+     1650,
+     1926
+    ],
+    "smallest_rise": 58.1,
+    "at_year": 1921.8
+   }
+  },
+  "loose (0.15 arcsec)": {
+   "free_orbit_chi2": 9.9,
+   "degrees_of_freedom": 18,
+   "earlier_passages": {
+    "years": [
+     1650,
+     1926
+    ],
+    "smallest_rise": 7.4,
+    "at_year": 1921.8
+   }
+  }
+ }
+}

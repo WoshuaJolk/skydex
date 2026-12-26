@@ -1,0 +1,13 @@
+19 peaks over S/N 5 (over 9) besides the asteroid: real motion 2 (1), reversed 0 (0), wrong order 3 (0)
+   planted at 23.0: 25 of 25 found
+   planted at 23.5: 25 of 25 found
+   planted at 24.0: 25 of 25 found
+21 peaks over S/N 5 (over 9) besides the asteroid: real motion 12 (1), reversed 11 (0), wrong order 16 (0)
+   planted at 23.0: 25 of 25 found
+   planted at 23.5: 24 of 25 found
+   planted at 24.0: 25 of 25 found
+22 peaks over S/N 5 (over 9) besides the asteroid: real motion 5 (3), reversed 0 (0), wrong order 4 (0)
+   planted at 23.0: 25 of 25 found
+   planted at 23.5: 24 of 25 found
+   planted at 24.0: 25 of 25 found
+same place on all three nights, within 3 arcsec: [(-12.93, 11.47, 14.08)]

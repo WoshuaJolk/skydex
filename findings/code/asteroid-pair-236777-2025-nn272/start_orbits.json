@@ -1,0 +1,25 @@
+{
+ "note": "Starting values only, from the Minor Planet Center orbits (read 2026-12-24); both orbits are refitted.",
+ "236777": {
+  "epoch_mjd_tdb": 61200.0,
+  "heliocentric_ecliptic_state_au_au_per_day": [
+   2.06204602381181,
+   1.1272456078756,
+   0.252681945546599,
+   -0.00492075448112065,
+   0.0108655110556888,
+   0.000730566787380979
+  ]
+ },
+ "2025NN272": {
+  "epoch_mjd_tdb": 61000.0,
+  "heliocentric_ecliptic_state_au_au_per_day": [
+   2.00036278696884,
+   -1.2092548735675,
+   0.0186379622854049,
+   0.00555169276427847,
+   0.0106197007159493,
+   0.0014276651205665
+  ]
+ }
+}

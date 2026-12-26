@@ -1,0 +1,43 @@
+{
+ "note": "Numbers that fit_and_dates.py and measure_images.py do not rebuild. Four sets of programs were written separately: analysis 1 (search and first detection), analysis 2 (a critical re-run), analysis 3 (a blind re-measurement; fit_and_dates.py and measure_images.py are a cleaned version of it), analysis 4 (a last check before posting; its orbit part is second_check.py).",
+ "analysis_1": {
+  "images": "9 exposures of 19 and 22 April 2015, measured one by one",
+  "orbit_difference_m_s": {"best": 2.15, "p5": 1.5, "p95": 3.1},
+  "gap_along_orbit_deg": 0.026,
+  "shared_position_years_5_to_95_percent": [1977, 2004],
+  "prediction_test": "position on 22 April written down before the stack was made: pixel (587,2581); found at (587,2580)",
+  "random_partners": "45 made-up partners at the same orbit difference and gap: 15 also share a position with (236777) within the last 120 years, 2 of them with a higher score than 2025 NN272. This used a looser limit (chi-squared below 12.6 for six numbers, with a parting speed of about 1 m/s allowed for) than second_check.py, whose count the entry quotes"
+ },
+ "analysis_2": {
+  "images": "the same 9 exposures",
+  "orbit_difference_m_s": {"best": 2.03, "p5": 1.43, "p95": 2.84},
+  "gap_along_orbit_deg": 0.026,
+  "shared_position_years_5_to_95_percent": [1981, 1999],
+  "nothing_acceptable_between": [1857, 1950]
+ },
+ "analysis_4": {
+  "images": "the same 15 exposures, measured in raw pixels with a sky made from the other four exposures of the night",
+  "partner_minus_asteroid_arcsec_east_north": {"19 April": [-13.04, 11.35], "21 April": [-13.00, 11.37], "22 April": [-12.99, 11.39]},
+  "error_arcsec_per_axis": {"19 April": 0.03, "21 April": 0.07, "22 April": 0.03},
+  "signal_to_noise": {"19 April": 13.9, "21 April": 9.4, "22 April": 14.6},
+  "magnitudes_fainter": {"19 April": "2.80 +- 0.08", "21 April": "2.94 +- 0.12", "22 April": "2.65 +- 0.07"},
+  "orbit_and_dates": "second_check.txt"
+ },
+ "neighbour_count": {
+  "catalogue_orbits": 1603515,
+  "nearest_other_orbits_m_s": {"2014 WB346": 313, "2014 TE113": 452, "(27692) 1981 EC34": 470, "2025 OM548": 478},
+  "other_orbits_within_m_s": {"500": 4, "1000": 64, "1500": 548},
+  "unrelated_pairs_this_close_expected_in_whole_catalogue": "about 1e-6 (analysis 1), below 1e-8 (count above, scaled with the fifth power of the orbit difference and the gap along the orbit), 1e-7 to 3.5e-6 (analysis 4: all pairs of catalogued orbits closer than 40, 30, 20 and 10 m/s, scaled the same way; the closest pairs include real young ones); we quote 1e-6"
+ },
+ "sizes": {
+  "absolute_magnitudes": [16.32, 18.67],
+  "diameters_km": "1.4 to 3.2 and 0.5 to 1.1, for an assumed reflectivity of 25 to 5 percent",
+  "escape_speed_of_236777_m_s": "0.8 to 1.7, for the same reflectivities and a density of 2 g per cubic cm"
+ },
+ "third_year_not_settled": {
+  "DECam, March 2024": "the images are too shallow for the partner (expected signal-to-noise about 3 and 2)",
+  "VST, 11 February 2019": "a spot on the predicted line at signal-to-noise 4.9; 11 of 120 shifted lines have one as good; not used",
+  "VST, 22 February 2019": "only 2 of 5 exposures hold the predicted place of that spot; signal-to-noise 1.2 where about 2.0 was expected; not used"
+ },
+ "gravitational_reach_km": "about 330 to 750 (Hill radius for a diameter of 1.4 to 3.2 km, from H 16.32 and an assumed reflectivity of 5 to 25 percent, density 2 g per cubic cm)"
+}

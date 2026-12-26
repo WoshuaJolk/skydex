@@ -1,0 +1,44 @@
+chi-squared of 2025 NN272: 18.5 for 12 with the 2025 positions alone, 20.6 for 18 with April 2015
+orbit difference 2.04 m/s (5-95% 1.45 to 2.91), gap along the orbit -0.0241 deg (-0.0288 to -0.0191)
+  2015-11-20  rise in chi-squared  9.41  speed 1.74 m/s
+  2013-02-14  rise in chi-squared 21.55  speed 0.48 m/s
+  2008-07-19  rise in chi-squared 10.01  speed 0.59 m/s
+  2003-12-21  rise in chi-squared  4.24  speed 0.83 m/s
+  1999-05-28  rise in chi-squared  1.58  speed 1.05 m/s
+  1994-11-03  rise in chi-squared  0.58  speed 1.26 m/s
+  1990-04-12  rise in chi-squared  0.52  speed 1.43 m/s
+  1985-09-16  rise in chi-squared  1.09  speed 1.56 m/s
+  1981-02-20  rise in chi-squared  2.04  speed 1.67 m/s
+  1976-07-30  rise in chi-squared  3.14  speed 1.77 m/s
+  1972-01-06  rise in chi-squared  4.23  speed 1.87 m/s
+  1967-06-14  rise in chi-squared  5.17  speed 1.95 m/s
+  1962-11-19  rise in chi-squared  6.33  speed 2.02 m/s
+  1958-04-29  rise in chi-squared  7.93  speed 2.11 m/s
+  1953-10-07  rise in chi-squared  9.47  speed 2.18 m/s
+1000 made-up partners: 146 share a position within the 95% limit (rise below 6.0), 29 fit as well as 2025 NN272 (rise below 0.41, linear estimate in steps of half a day)
+7 same-exposure offsets of 2025 with errors of 0.10 arcsec: chi-squared 5.5 for 14, orbit difference 1.59 m/s (5-95% 1.05 to 2.74)
+  2013-02-16  rise in chi-squared  8.42  speed 0.48 m/s
+  2008-07-20  rise in chi-squared  2.91  speed 0.59 m/s
+  2003-12-22  rise in chi-squared  0.66  speed 0.83 m/s
+  1999-05-28  rise in chi-squared  0.10  speed 1.05 m/s
+  1994-11-04  rise in chi-squared  0.41  speed 1.26 m/s
+  1990-04-12  rise in chi-squared  1.17  speed 1.43 m/s
+  1985-09-16  rise in chi-squared  2.17  speed 1.56 m/s
+  1981-02-21  rise in chi-squared  3.37  speed 1.67 m/s
+  1976-07-31  rise in chi-squared  4.59  speed 1.78 m/s
+  1972-01-07  rise in chi-squared  5.68  speed 1.87 m/s
+  1967-06-14  rise in chi-squared  6.57  speed 1.95 m/s
+  1962-11-20  rise in chi-squared  7.64  speed 2.02 m/s
+7 same-exposure offsets of 2025 with errors of 0.05 arcsec: chi-squared 18.5 for 14, orbit difference 1.64 m/s (5-95% 1.27 to 2.18)
+  2013-02-16  rise in chi-squared 34.67  speed 0.48 m/s
+  2008-07-20  rise in chi-squared 12.34  speed 0.59 m/s
+  2003-12-22  rise in chi-squared  3.11  speed 0.83 m/s
+  1999-05-28  rise in chi-squared  0.67  speed 1.05 m/s
+  1994-11-04  rise in chi-squared  1.73  speed 1.26 m/s
+  1990-04-12  rise in chi-squared  4.62  speed 1.43 m/s
+  1985-09-16  rise in chi-squared  8.49  speed 1.56 m/s
+  1981-02-21  rise in chi-squared 13.18  speed 1.67 m/s
+  1976-07-31  rise in chi-squared 17.93  speed 1.78 m/s
+  1972-01-07  rise in chi-squared 22.22  speed 1.87 m/s
+  1967-06-14  rise in chi-squared 25.72  speed 1.95 m/s
+  1962-11-20  rise in chi-squared 29.94  speed 2.02 m/s
