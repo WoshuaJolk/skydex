@@ -1,0 +1,53 @@
+# Files for old-eclipsing-stars-that-stopped
+
+| File | What it is |
+|---|---|
+| `measure.py`, `measure_output.txt` | Recompute the quoted numbers from the tables here (seconds; numpy, scipy, pandas) |
+| `stars.csv` | The 1,781 stars. `depth_listed_mag`: General Catalogue. `deepest_gaia_visit_mag`, `second_deepest_visit_mag`: G below the median, any colour. `gaia_visits_past_quarter`: visits deeper than a quarter of the listed depth, with BP and RP (where measured) fainter too. `second_analysis`: verdict of the blind repeat. `outer_orbit_from`: positions, or the Gaia solution type |
+| `second_analysis.csv` | The blind repeat: its 1,830 stars, verdict and outer orbit |
+| `later_look.csv` | The 35 stars whose verdict rests on ASAS-3 (ended 2009) and that have fewer than two Gaia visits past a quarter of the listed depth. `tess_dip_mag`: dip in the sum of 9 TESS pixels, neighbours' light not removed, so usually too small |
+| `v344_cen_plates.csv` | V344 Cen on Harvard plates (DASCH DR7), times corrected to the Sun. `off`: magnitude minus the median of the plate series |
+| `v344_cen_asas3.csv`, `v344_cen_gaia.csv` | V344 Cen in ASAS-3 (grades A and B; `off`: minus the median of the field) and Gaia DR4 (Gaia's own time scale, about 20 s ahead of TDB) |
+| `v344_cen_tess.csv`, `tess_extract.py` | V344 Cen in TESS sectors 11, 64 and 100, half-hour means. Images and neighbour list are not attached |
+| `rs_crt_check.py`, `rs_crt_check_output.txt`, `rs_crt_plates.csv` | RS Crateris: search for old eclipses at both published periods, with planted ones (a minute; numpy, pandas) |
+| `make_figure.py` | Draws the figure (matplotlib, pillow) |
+
+## How the stars were chosen
+General Catalogue 5.1: type beginning EA or E (not EB or EW), one period of 0.2 to 100 days, main eclipse of at least 0.4 mag, maximum brighter than 15.0. The catalogue gives no naming dates. We estimated them from the order of names within each constellation and the years of the references. The cut leaves 14,930 named variables of all kinds; the catalogue of 1958 had 14,708.
+
+The list is today's catalogue, not what was known in 1960. Stars that faded and were measured again, or never got a period, would be missing, so the true rate may be higher than ours. Stars with eclipses that were always shallower than 0.4 mag are not covered; AY Mus, listed at 0.29 mag, is one that stopped (and came back). 113 of the 1,781 are listed as E, eclipsing without a class, not as Algol type (EA); PU Cen is one.
+
+## Verdicts
+- **Eclipses**: Gaia DR4 (2014-2020) has two visits past half the listed depth, or two past a quarter, or one past half; or ASAS-3, ZTF, ASAS-SN or TESS shows the eclipse. EL Cen has eclipses too short for Gaia to have met one: TESS shows them 0.39 mag deep in 2021 and 2023. 133 verdicts rest on ASAS-3, which ended in 2009. Of these, 98 also have two or more Gaia visits past a quarter. The other 35 were looked at again: 34 eclipse on the listed period in TESS (2018-2025) and CK Vel has one Gaia visit 0.57 mag deep. Closest to the limit are FS Car (0.54 mag in Gaia at 0.02 of an orbit from mid-eclipse, 0.64 in ASAS-3 at mid-eclipse, limit 0.54), GV Car (0.11 to 0.13, limit 0.10) and IV Cen (0.16 to 0.19, limit 0.11). For FI Ori the dip may belong to a star 4 arcsec away.
+- **Stopped**: less than a quarter of the listed depth in Gaia and in other surveys, no neighbour eclipsing with that period, and old eclipses on Harvard plates at the listed star. SS Lac has one lone Gaia visit 0.13 mag faint, without colours; TESS (sectors 16 and 83) shows no eclipse, so we take that visit as a fault.
+- **Eclipses, another star**: the catalogue place or our match was wrong. For CZ Peg we only know that our match is wrong; without it the count is 7 of 1,752.
+- **Never eclipsed**: RS Crt and TY Leo, listed as constant in VSX and without eclipses on plates. Lacy, Torres & Guilbault (2002, IBVS 5301) found that TY Leo is not a binary at all. For RS Crt, S. P. Cook (2023, JAVSO 51, 170; we read the abstract) argues the opposite: eclipses every 0.8272 days, from eight faint Harvard plates of 1929-1948 and four plates of 1964-1971 in the APPLAUSE archive, that then stopped. `rs_crt_check.py` searches all 1,985 usable Harvard plates of 1888-1953 (V344 Cen happens to have the same number): nothing above chance at 0.8272 or at the listed 0.8168 days, while a planted dip of 0.35 mag comes back at twice the strength of chance. On the 1,096 plates of 1929-1948 alone the same holds for a dip of 0.7 mag, the listed depth, but a dip of 0.25 mag can be missed there. If Cook's Harvard minima are that shallow, those plates alone do not rule them out. If Cook is right, the count is 8 of 1,754 (0.46%).
+- **Undecided**: `evidence` gives the chance that Gaia simply missed an eclipse half as deep as listed. The second analysis calls 17 of these 23 still eclipsing, mostly from TESS; we did not repeat that star by star.
+
+Where the two analyses differ: the second counts three more of our eclipsing stars as cases of another star, and V605 Cyg as a false listing. Its listed period of 1 day is not real, but ZTF shows it 0.87 mag fainter (g) for about four days in July 2018 and dips again 2 and 9 times 164 days later, so we count it as eclipsing. Judged by Gaia's G alone, without colours or other surveys, the second analysis would count up to 13 stopped stars (0.7%).
+
+The 95% range counts chance only, not errors in the catalogue.
+
+## Controls
+- SS Lac, QX Cas, SV Gem and V699 Cyg, known before, came back. For SV Gem, Bannuscher (2018, BAV Rundbrief 67, 106) reports an eclipse in ASAS-SN on 29 March 2018 (JD 2458206.736), inside Gaia's years. We read the abstract only, which gives no depth. Gaia's dips are 0.05 mag deep, and TESS in 2021 shows a broad dip of the same size on the listed period, against 1.45 listed. Without SV Gem the count is 6 of 1,753 (0.34%).
+- 30 random stars that Gaia shows eclipsing, measured in ASAS-SN alone: the lowest had 0.45 of its listed depth. Folded on a period 1.4% off, none showed more than 0.13.
+- Of 103 stars that ASAS-SN shows at half depth or more, Gaia calls none stopped.
+- **One control failed as written.** V907 Sco was to come out as eclipsing. It showed no eclipses in Gaia's years and they are back since (Zasche et al. 2023). So the rate describes 2014-2020, not eclipses lost for good. The star is not in this list, because its name came later.
+
+## Slips, corrected
+- Seven stars listed at exactly 0.40 mag had been left out by a rounding error in our code (0.3999... is less than 0.4). Added on 2026-12-26: EL Cen, XX Cru, OP Cyg, WW Nor, V844 Oph, V1177 Sgr, V748 Sco. All seven still eclipse, so the count went from 7 of 1,746 to 7 of 1,753.
+- 36 stars of a second list (observed before 1960, named later) had been left out by an unfinished download. That list is not used here. It has one stopped star, FW Vul (published by Josh Ludan, Skydex fw-vul-fading-eclipses), among 371 settled ones, and V907 Sco.
+- Four stars seemed to stop on the plates after 1950 (CD Aqr, FI Ori, V467 Sco, Z Dra). Their eclipses had only drifted off the listed clock; later surveys show them.
+
+## V344 Cen
+- **One measure for all surveys:** middle value within 0.03 of a period of mid-eclipse, minus the middle value at 0.1 to 0.4 of a period. The errors are chance errors.
+- **Old eclipse.** The star was found by P. P. Bruna (1936, BAN 7, 339; https://hdl.handle.net/1887/5649): 12.2 to 13.0 mag on 1,190 photographic plates, period 1.891912 d, mean epoch 1 January 1926. His mean light curve (his Table 1, turned into magnitudes with his three comparison stars), measured in the way described above, gives 0.67 mag. The present General Catalogue has kept his range, but its period (1.891866 d) and eclipse time (JD 2452715.698, March 2003) are the compilers' own. Harvard plates: 0.43 ± 0.04 mag. This is the middle value over the central 6% of the orbit, so the deepest point is deeper. A period search within 0.12% of the listed period finds it at strength 4.7; twenty shuffled sets reach 1.4 at most. By camera series the depth runs from 0.31 ± 0.05 (am) to 0.73 ± 0.14 (rb), so the true depth is uncertain by about 0.2 mag. Coarse cameras blend neighbours in, which makes an eclipse look shallower. We cannot say whether the depth changed before 1953, because the cameras changed too.
+- **After 1965** there are too few usable plates to tell.
+- **Now.** ASAS-3 0.143 ± 0.014 mag; Gaia 0.137 ± 0.017 in G, 0.134 in BP, 0.137 in RP; TESS 0.150, 0.140 and 0.106 in 2019, 2023 and 2026. The TESS brightness scale is good to about 20%, so a further decline is not shown. The second analysis quotes 0.16 mag for Gaia: the faintest visits against the brighter level, not the middle. The ASAS-SN catalogue of variable stars (Jayasinghe et al. 2018 and later; VizieR II/366) lists 0.14 mag and 1.8923 days, without a remark on the listed 0.8 mag.
+- **Neighbours.** For 237 other stars brighter than G 16.5 within about 160 arcsec (20 or more Gaia visits each) we took the deepest dip at any phase of this period, however shallow. None takes away more than 0.12 of V344 Cen's light; the old eclipse took 0.33. That largest one is a star of G 10.5 at 168 arcsec with a few faint visits and no period of its own. The light curves of these stars are not attached. The brightest star within 35 arcsec in blue light has 0.39 of the light of V344 Cen (Gaia BP). If it vanished altogether, the sum would dip by 0.36 mag.
+- **Third star.** Gaia lists no orbit. It sees a second peak in 64% of its readings, so another star is very close, and we found no single orbit in its positions.
+
+## Outer orbits
+Periods of 50 to 900 days and over five times that of the pair, in `nss_two_body_orbit` or `nss_multiple_orbits`. The window was set after a first look at the table, so the chances printed by `measure.py` are somewhat too small. Two were left out: CP Car's belongs to the wrongly listed star, and the 164 days of V605 Cyg are the eclipsing pair itself. Counting only orbits from positions with significance 5 or more: 5 of 7 against 62 of 1,729 (3.6%). PU Cen (7.6) and V491 Sco (6.4) are weak: they miss the limit used for Gaia DR3, 158/sqrt(period) (Halbwachs et al. 2023). With that limit it is 3 of 7 against 53 of 1,729 (3.1%), chance about 0.001. The blind repeat has 4 of 6 against 70 of 1,812 (3.9%). Among the 100 still-eclipsing stars nearest in brightness and distance to each of the seven, the share predicts 0.3 of 7.
+
+How many of these orbits are real third stars is not known. Boubée (doi:10.5281/zenodo.25597508) timed the eclipses of 32 of the 68 in TESS and accepts 2 (BQ Vul, V664 Cyg); for his whole sample he gives at least 29%.

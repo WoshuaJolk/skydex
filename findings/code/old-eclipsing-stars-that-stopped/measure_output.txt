@@ -1,0 +1,52 @@
+1. THE COUNT
+verdict
+eclipses                  1729
+undecided                   23
+eclipses, another star      17
+stopped                      7
+no usable Gaia data          3
+never eclipsed               2
+stopped 7 of 1753 settled = 0.40% (95% 0.18-0.78%); if all 23 undecided had stopped too: 30 of 1776 = 1.7%
+without CZ Peg (our match was wrong, the real star not found): 7 of 1752 = 0.40%
+second, separate analysis (blind): 6 of 1820 = 0.33% (95% 0.14-0.68%)
+if RS Crt had stopped too, as Cook (2023) says: 8 of 1754 = 0.46%
+without SV Gem among the stopped: 6 of 1753 = 0.34%
+verdicts resting on ASAS-3 (ended 2009): 133; with two or more Gaia visits past a quarter of the listed depth: 98; the other 35 are in later_look.csv: 34 eclipse in TESS, 1 has one deep Gaia visit only
+the undecided stars in the second analysis: {'eclipses': 17, 'not in the second sample': 4, 'false or lost': 1, 'eclipses, another star': 1}
+
+2. THE SEVEN
+     name  period_listed_d  depth_listed_mag  gaia_visits  deepest_gaia_visit_mag  second_deepest_visit_mag  outer_orbit_d outer_orbit_from  outer_orbit_significance
+   QX Cas         6.004710              0.52        103.0                   0.024                     0.016          509.8        positions                      20.0
+   PU Cen         1.145229              1.20        150.0                   0.061                     0.060          145.3        positions                       7.6
+V0344 Cen         1.891866              0.80         98.0                   0.146                     0.145            NaN              NaN                       NaN
+V0699 Cyg         1.551520              1.00        111.0                   0.066                     0.065          206.4        positions                      11.5
+   SV Gem         4.006122              1.45         57.0                   0.047                     0.046            NaN              NaN                       NaN
+   SS Lac        14.416290              0.40        118.0                   0.132                     0.014          679.6        positions                      15.0
+V0491 Sco         3.694300              0.50         58.0                   0.003                     0.003          253.9        positions                       6.4
+
+3. OUTER ORBITS OF 50 TO 900 DAYS IN GAIA DR4
+any kind: stopped 5 of 7, still eclipsing 68 of 1729 (3.9%), Fisher chance 2e-06
+from positions, significance 5 or more: stopped 5 of 7, still eclipsing 62 of 1729 (3.6%), Fisher chance 1e-06
+of those, past the stricter limit used for Gaia DR3 (158/sqrt(period)): stopped 3 of 7 (QX Cas, V0699 Cyg, SS Lac), still eclipsing 53 of 1729 (3.1%), Fisher chance 1e-03
+second analysis: stopped 4 of 6, still eclipsing 70 of 1812 (3.9%)
+100 still-eclipsing stars nearest in brightness and distance to each of the seven: 0.31 expected of 7, 5 seen, chance 2e-06
+
+4. V344 CEN (one measure for every survey: middle value within 0.03 of a period of mid-eclipse minus middle value at 0.1 to 0.4; +- is the chance error)
+clock of the plates before 1953: period 1.891929 d, eclipse at HJD 2424000.156
+period search within 0.12% of the listed 1.891866 d: best 1.891917 d, strength 4.70; 20 shuffled sets: 1.29 on average, 1.43 at most
+Harvard plates 1890-1952: 0.43 +- 0.04 mag (101 plates in eclipse, 1233 outside)
+   1937-1952 alone: 0.45 +- 0.04 (73, 760)
+   camera a   0.66 +- 0.17 (5, 136)
+   camera am  0.31 +- 0.05 (34, 523)
+   camera ax  only 3 plates in eclipse
+   camera b   0.57 +- 0.09 (13, 163)
+   camera bi  only 3 plates in eclipse
+   camera mf  0.37 +- 0.14 (14, 132)
+   camera rb  0.73 +- 0.14 (29, 168)
+ASAS-3 V, 2000-2009:    0.143 +- 0.014 mag (86 in eclipse, 701 outside)
+Gaia DR4 g  2014-2020: 0.137 +- 0.017 mag (7 in eclipse, 53 outside); faintest visit 0.146 below the median
+Gaia DR4 bp 2014-2020: 0.134 +- 0.013 mag (6 in eclipse, 49 outside); faintest visit 0.143 below the median
+Gaia DR4 rp 2014-2020: 0.137 +- 0.012 mag (6 in eclipse, 49 outside); faintest visit 0.142 below the median
+TESS sector 11  (2019.3): 0.150 +- 0.003 mag (60 in eclipse, 600 outside); the brightness scale is good to about 20%
+TESS sector 64  (2023.3): 0.140 +- 0.002 mag (82 in eclipse, 744 outside); the brightness scale is good to about 20%
+TESS sector 100 (2026.1): 0.106 +- 0.002 mag (60 in eclipse, 643 outside); the brightness scale is good to about 20%

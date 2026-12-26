@@ -1,0 +1,6 @@
+all plates 1888-1953 1985 plates
+   within 0.2% of 0.8168 d: strength 6.0, best of 20 shuffled sets 7.2; planted dips: 0.70 mag -> 24.9, 0.35 mag -> 14.3, 0.25 mag -> 10.1
+   within 0.2% of 0.8272 d: strength 5.2, best of 20 shuffled sets 6.9; planted dips: 0.70 mag -> 25.3, 0.35 mag -> 15.5, 0.25 mag -> 11.8
+1929-1948 only 1096 plates
+   within 0.2% of 0.8168 d: strength 5.7, best of 20 shuffled sets 7.3; planted dips: 0.70 mag -> 14.3, 0.35 mag -> 7.7, 0.25 mag -> 5.3
+   within 0.2% of 0.8272 d: strength 6.3, best of 20 shuffled sets 7.7; planted dips: 0.70 mag -> 15.0, 0.35 mag -> 9.0, 0.25 mag -> 6.9
