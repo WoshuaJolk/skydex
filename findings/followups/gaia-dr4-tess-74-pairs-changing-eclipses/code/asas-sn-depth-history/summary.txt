@@ -1,0 +1,44 @@
+74 list testable 66 | TESS history beats constant depth (gain > 9): 54 | same history run backwards: 1 | true better than backwards: 61
+   gain below 9: 19 (3), 20 (-3), 23 (4), 34 (2), 37 (-3), 45 (7), 47 (4), 49 (-2), 50 (3), 52 (-4), 57 (-17), 69 (-5)
+21 list testable 20 | TESS history beats constant depth (gain > 9): 13 | same history run backwards: 1 | true better than backwards: 18
+   gain below 9: P1 (-8), P15 (7), P17 (5), P19 (8), P2 (-6), P21 (-0), P4 (3)
+
+season depth / known TESS depth, by number of eclipse nights
+         seasons  median  below_half  below_fifth
+nights_                                          
+2            492   0.898       0.183        0.102
+3            312   0.968       0.099        0.051
+4            188   1.017       0.021        0.011
+5+           650   1.005       0.011        0.000
+
+after the last TESS season (depth in TESS units)
+ n eclipse  y_last  last  y_post  nights_post  post_s  e_post_s
+54    main  2024.7   4.4 2026.70          5.0    0.43      0.60
+54  second  2024.7   4.3 2026.25          4.0    0.51      0.94
+46    main  2024.6  17.7 2026.26          3.0    8.33      0.77
+46  second  2024.6  14.6 2026.32          3.0    3.07      2.02
+56    main  2024.8   8.4 2026.36          4.0    2.13      0.48
+56  second  2024.8   2.6 2026.37          4.0    2.75      1.39
+51    main  2024.8   3.6 2026.02          4.0   -0.07      0.43
+51  second  2024.8   2.2 2026.08          2.0    1.38      0.16
+21    main  2023.9  12.7 2025.44         14.0    7.48      1.11
+21  second  2023.9  12.5 2025.59         20.0    7.46      0.76
+
+before the first TESS season
+ n eclipse  y_first  first   y_pre  nights_pre  pre_s  e_pre_s
+ 7    main   2019.0   15.3 2016.63         8.0  20.53     2.13
+ 7  second   2019.0   12.2 2016.97         7.0  15.96     1.80
+48    main   2019.6   29.6 2017.21         6.0  42.75     3.11
+48  second   2019.6   20.0 2017.11         9.0  27.31     2.05
+70    main   2019.8    6.6 2017.50        19.0   3.98     0.79
+70  second   2019.8    8.3 2017.82        16.0   5.86     0.90
+ 9    main   2019.0   16.6 2016.98        13.0  10.51     1.07
+ 9  second   2019.0   14.3 2017.29         5.0   7.99     2.31
+43    main   2019.4   13.4 2017.87         8.0  16.77     0.76
+43  second   2019.4   13.0 2017.72        12.0  15.92     0.60
+51    main   2019.8   32.4 2016.94         4.0  14.90     1.63
+51  second   2019.8   19.8 2018.87         2.0   7.81     3.77
+60    main   2019.0   19.9 2017.09         6.0  17.79     0.83
+60  second   2019.0   10.6 2017.11        11.0   8.15     0.46
+17    main   2019.8   22.2 2017.19         5.0  26.08     2.34
+17  second   2019.8   22.2 2017.30         9.0  27.71     1.35

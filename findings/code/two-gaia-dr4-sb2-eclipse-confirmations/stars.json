@@ -1,0 +1,96 @@
+[
+ {
+  "tic": 298165601,
+  "name": "TYC 3863-434-1",
+  "gaia_dr4_source_id": "1607142166203524224",
+  "sectors": [
+   15,
+   22,
+   23,
+   49,
+   50,
+   76,
+   77
+  ],
+  "dr4": {
+   "solution_type": "SB2",
+   "period": 8.144030977019955,
+   "period_error": 0.00020960518,
+   "t_periastron": 0.5837285256067364,
+   "t_periastron_error": 0.012374309,
+   "eccentricity": 0.1557507334861104,
+   "eccentricity_error": 0.009088977,
+   "arg_periastron": 4.844381699136854,
+   "arg_periastron_error": 0.5564282,
+   "semi_amplitude_primary": 60.25396302617921,
+   "semi_amplitude_primary_error": 0.5364787,
+   "semi_amplitude_secondary": 66.25233574618169,
+   "semi_amplitude_secondary_error": 0.5763665,
+   "significance": 112.3138,
+   "gof": 13.650919,
+   "rv_n_obs_primary": 35,
+   "rv_n_good_obs_primary": 35
+  },
+  "dr4_other_solutions": [],
+  "tic_contratio": 0.000897521735,
+  "pixel_sectors": [
+   49,
+   50
+  ],
+  "g_mag_dr3": 10.79,
+  "period_start": 8.144030977019955
+ },
+ {
+  "tic": 358108126,
+  "name": "CD-76 133",
+  "gaia_dr4_source_id": "4639313691912821120",
+  "sectors": [
+   1,
+   2,
+   9,
+   13,
+   27,
+   28,
+   29,
+   39,
+   62,
+   66,
+   67,
+   68,
+   69,
+   89,
+   93,
+   94,
+   95,
+   96,
+   98
+  ],
+  "dr4": {
+   "solution_type": "SB2",
+   "period": 12.329993883703434,
+   "period_error": 0.0005166336,
+   "t_periastron": 1.8944310119763816,
+   "t_periastron_error": 0.021562967,
+   "eccentricity": 0.4404629846516277,
+   "eccentricity_error": 0.010688462,
+   "arg_periastron": 210.21187013311868,
+   "arg_periastron_error": 0.7025427,
+   "semi_amplitude_primary": 68.58874329523894,
+   "semi_amplitude_primary_error": 1.4739449,
+   "semi_amplitude_secondary": 68.97100656517438,
+   "semi_amplitude_secondary_error": 1.2256516,
+   "significance": 46.53413,
+   "gof": 19.67369,
+   "rv_n_obs_primary": 29,
+   "rv_n_good_obs_primary": 29
+  },
+  "dr4_other_solutions": [],
+  "tic_contratio": 0.00169009215,
+  "pixel_sectors": [
+   96,
+   98
+  ],
+  "g_mag_dr3": 10.39,
+  "period_start": 12.329993883703434
+ }
+]

@@ -1,0 +1,4 @@
+positions only   all            negative 200 positive 194   chance of a split this uneven from a fair coin 0.8
+positions only   stricter tier  negative  68 positive  69   chance of a split this uneven from a fair coin 1
+velocities used  all            negative  32 positive   0   chance of a split this uneven from a fair coin 4.7e-10
+velocities used  stricter tier  negative  16 positive   0   chance of a split this uneven from a fair coin 3.1e-05

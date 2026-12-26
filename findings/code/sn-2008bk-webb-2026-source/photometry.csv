@@ -1,0 +1,14 @@
+telescope,filter,date,measured,error,unit,detected,limit_90pct_recovery,note
+Hubble WFC3,F555W,2011-05,24.00,0.05,AB mag,yes,,PSF fit
+Hubble WFC3,F814W,2011-05,24.32,0.06,AB mag,yes,,PSF fit
+Hubble WFC3,F555W,2017-05,24.71,0.06,AB mag,yes,,PSF fit
+Hubble WFC3,F814W,2017-05,24.79,0.08,AB mag,yes,,PSF fit
+Webb NIRCam,F150W,2026-11-04,160,30,nJy,yes,430,both detectors; second reduction 182 +/- 30
+Webb NIRCam,F187N,2026-11-04,897,238,nJy,no,1869,below the threshold set in advance
+Webb NIRCam,F300M,2026-11-04,94,52,nJy,no,604,
+Webb NIRCam,F335M,2026-11-04,125,64,nJy,no,727,
+Webb NIRCam,F360M,2026-11-04,118,54,nJy,no,654,
+Webb MIRI,F770W,2026-11-09,0.47,0.41,uJy,no,2.9,PSF fit; approximate limit
+Webb MIRI,F1000W,2026-11-09,0.60,0.56,uJy,no,3.7,PSF fit; approximate limit
+Webb MIRI,F1130W,2026-11-09,-0.20,2.34,uJy,no,15.9,PSF fit; approximate limit
+Webb MIRI,F2100W,2026-11-09,-1.0,10.7,uJy,no,67,aperture; approximate limit

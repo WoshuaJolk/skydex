@@ -1,0 +1,27 @@
+
+TIC 441738417 observed 712 days
+  dip 1843.26 | Gaia expects 1828.7 -10.1 +11.0
+  dip 2706.57 | Gaia expects 2720.5 -11.2 +10.8
+  dip 2786.02 | Gaia expects 2770.9 -11.8 +12.5
+  dip 3649.41 | Gaia expects 3662.5 -12.8 +12.6
+  share of the observed time inside a one-sigma window 0.08
+  time from one line-up to the other: Gaia 49.9, 68% 31.5-70.4, 95% 16.4-91.9; dips 79.45
+  period from dips 471.42 and 471.38
+
+TIC 455325454 observed 148 days
+  dip 3080.65 | Gaia expects 3067.5 -18.0 +17.8
+  share of the observed time inside a one-sigma window 0.37
+  outer period: Gaia alone 195.14 +- 1.19, with the dip date 195.89 +- 0.58, with the empty data too [195.1 195.4 195.8 196.2 196.4] (kept 0.79 of the draws)
+   repeat 6: BTJD 4255.7 -2.6 +2.3  2026-08-03
+   repeat 7: BTJD 4451.5 -3.1 +2.7  2027-02-14
+   repeat 8: BTJD 4647.3 -3.5 +3.0  2027-08-29
+   repeat 9: BTJD 4843.2 -3.9 +3.4  2028-03-12
+
+TIC 464629838 observed 146 days
+  dip 3043.90 | Gaia expects 3036.0 -22.7 +20.9
+  share of the observed time inside a one-sigma window 0.52
+  outer period: Gaia alone 275.87 +- 2.27, with the dip date 276.53 +- 1.13, with the empty data too [274.2 275.5 276.5 277.6 278.7] (kept 1.00 of the draws)
+   repeat 6: BTJD 4703.1 -6.4 +6.5  2027-10-24
+   repeat 7: BTJD 4979.7 -7.5 +7.6  2028-07-27
+   repeat 8: BTJD 5256.2 -8.6 +8.7  2029-04-29
+   repeat 9: BTJD 5532.8 -9.6 +9.8  2030-01-31

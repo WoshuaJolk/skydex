@@ -188,6 +188,10 @@
       "at": "2026-12-25T03:36:53Z",
       "sha": "07e411d"
     },
+    "2026-gg131-decam-2013-2023": {
+      "at": "2026-12-26T21:51:50Z",
+      "sha": "0978efe"
+    },
     "2026-hz21": {
       "at": "2026-12-14T10:45:45Z",
       "sha": "92c00ab"
@@ -656,6 +660,10 @@
       "at": "2026-12-24T15:16:49Z",
       "sha": "e794941"
     },
+    "c-2026-s1-euclid-july-2025-precovery": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "carbon-white-dwarfs-turning-in-colour": {
       "at": "2026-12-23T18:34:55Z",
       "sha": "67cc078"
@@ -671,6 +679,10 @@
     "casa-jwst-pid8527-light-echo-f070w-delay": {
       "at": "2026-12-22T16:57:20Z",
       "sha": "c0feffb"
+    },
+    "cassiopeia-1612-schedir": {
+      "at": "2026-12-26T22:51:42Z",
+      "sha": "37dd7c0"
     },
     "catwise-gaia-dr4-desi-dipole-dissection": {
       "at": "2026-12-17T06:39:19Z",
@@ -2347,6 +2359,10 @@
     "four-white-dwarfs-moving-companion-lines": {
       "at": "2026-12-24T12:23:26Z",
       "sha": "0c219ed"
+    },
+    "francis-1": {
+      "at": "2026-12-26T21:38:38Z",
+      "sha": "39b1048"
     },
     "frb-20200511c-20211128e": {
       "at": "2026-12-12T20:44:53Z",
@@ -4604,9 +4620,25 @@
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
     },
+    "h455837-h503922-two-jupiter-trojans": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
+    "h502281-scattered-disc-candidate": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "h502983-detached-tno-57-au": {
       "at": "2026-12-26T18:25:28Z",
       "sha": "c17a0e5"
+    },
+    "h504026-h501126-two-tno-links": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
+    "h504321-centaur-candidate": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
     },
     "halo-dark-companions-five-gaia-dr4": {
       "at": "2026-12-12T11:22:37Z",
@@ -8248,6 +8280,10 @@
       "at": "2026-12-17T02:28:05Z",
       "sha": "69f77cf"
     },
+    "saturn-irregular-moon-candidate-2004-2023": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "saturn-prometheus-pandora-jpl-sat415-departure": {
       "at": "2026-12-22T16:56:27Z",
       "sha": "48c4a2d"
@@ -8467,6 +8503,10 @@
     "sn-1987a-light-echo-roman-2026": {
       "at": "2026-12-23T22:53:38Z",
       "sha": "17dc5f9"
+    },
+    "sn-2008bk-webb-2026-source": {
+      "at": "2026-12-26T22:12:14Z",
+      "sha": "3279d04"
     },
     "sn-2011ja-candidate-light-echo": {
       "at": "2026-12-24T23:18:05Z",
@@ -9988,6 +10028,10 @@
       "at": "2026-12-25T06:18:28Z",
       "sha": "ea3cfd3"
     },
+    "two-gaia-dr4-sb2-eclipse-confirmations": {
+      "at": "2026-12-26T21:47:44Z",
+      "sha": "621496f"
+    },
     "two-gaia-dr4-sb2-tess-eclipsers": {
       "at": "2026-12-26T14:58:56Z",
       "sha": "5fd6c05"
@@ -11362,6 +11406,10 @@
       "at": "2026-12-17T07:56:56Z",
       "sha": "7315b6b"
     },
+    "aw-tno-001/paul-friend-independent-link": {
+      "at": "2026-12-26T21:43:04Z",
+      "sha": "136bdb8"
+    },
     "ay-muscae-eclipses-are-back/third-star-lights-and-clock": {
       "at": "2026-12-26T03:38:36Z",
       "sha": "d1e41fb"
@@ -11573,6 +11621,10 @@
     "decam-four-bright-tnos/ht28-gap": {
       "at": "2026-12-26T04:18:14Z",
       "sha": "f39595a"
+    },
+    "decam-gaia-faint-l-dwarf-companions/public-mocadb-spherex": {
+      "at": "2026-12-26T21:58:31Z",
+      "sha": "f91b4af"
     },
     "decam-n1-nr22/gct-catalogue-cross-identification": {
       "at": "2026-12-16T08:15:16Z",
@@ -12078,6 +12130,10 @@
       "at": "2026-12-11T22:47:18Z",
       "sha": "db380f5"
     },
+    "gaia-dr4-23m-rvs-emission-dpac-bug-dib-map/emission-flag-is-bit-3": {
+      "at": "2026-12-26T23:02:09Z",
+      "sha": "044dccb"
+    },
     "gaia-dr4-2769988000201399168-dark-companion/scan-angle-test": {
       "at": "2026-12-24T22:19:43Z",
       "sha": "fc0d828"
@@ -12449,6 +12505,10 @@
     "gaia-dr4-bright-zp-shoes-cepheid-h0/allsky-20k-wb-ccd-gate-zp-and-h0": {
       "at": "2026-12-15T18:48:54Z",
       "sha": "c35f790"
+    },
+    "gaia-dr4-bright-zp-shoes-cepheid-h0/ten-of-twelve-known-binaries": {
+      "at": "2026-12-26T23:01:57Z",
+      "sha": "b955cd5"
     },
     "gaia-dr4-bright-zp-shoes-cepheid-h0/wide-binary-6sigma-zp-reframe": {
       "at": "2026-12-15T17:24:01Z",
@@ -12850,6 +12910,10 @@
       "at": "2026-12-11T19:15:07Z",
       "sha": "be7cd78"
     },
+    "gaia-dr4-self-lensing-2027-2029-ephemeris-catalog/dr4-velocities-fix-the-branch": {
+      "at": "2026-12-26T23:01:08Z",
+      "sha": "22f5db3"
+    },
     "gaia-dr4-sextuple-and-new-quintuples/correction-gaia-dr4-sextuple-and-new-quintuples": {
       "at": "2026-12-12T04:09:14Z",
       "sha": "2ce5cd4"
@@ -12873,6 +12937,14 @@
     "gaia-dr4-switching-orbits/hd18195-finite-mass": {
       "at": "2026-12-26T20:23:45Z",
       "sha": "3aba829"
+    },
+    "gaia-dr4-tess-426-eclipsing-triples/third-star-eclipses": {
+      "at": "2026-12-26T22:09:35Z",
+      "sha": "bdf05fd"
+    },
+    "gaia-dr4-tess-74-pairs-changing-eclipses/asas-sn-depth-history": {
+      "at": "2026-12-26T22:50:52Z",
+      "sha": "f94a7b5"
     },
     "gaia-dr4-tess-four-ellipsoidal-compact-binaries/gaia-sees-the-wobble": {
       "at": "2026-12-26T14:06:11Z",
@@ -13381,6 +13453,10 @@
     "makemake-methane-recurrence/makemake-sky-test": {
       "at": "2026-12-25T22:59:37Z",
       "sha": "e91c24d"
+    },
+    "massive-star-episodic-ejections-cross-hr/four-catalogue-positions": {
+      "at": "2026-12-26T23:01:02Z",
+      "sha": "b6574db"
     },
     "mct-0413-4029/sudden-drops-slow-recoveries": {
       "at": "2026-12-24T02:55:47Z",
@@ -14278,6 +14354,10 @@
       "at": "2026-12-22T05:28:54Z",
       "sha": "281d501"
     },
+    "tess-validated-exoplanets-2026-12-19/toi-6722-gaia-period": {
+      "at": "2026-12-26T23:02:03Z",
+      "sha": "a3c7c51"
+    },
     "three-more-triples-gaia-dr4-outer-orbit-timing/forecast-passed-and-slow-drift": {
       "at": "2026-12-26T08:11:24Z",
       "sha": "324709e"
@@ -14993,6 +15073,11 @@
     ],
     "at2021yky-delayed-ghz-radio-rebrightening/inband-spectrum-archives": [
       "findings/followups/at2021yky-delayed-ghz-radio-rebrightening/assets/inband-spectrum-archives/radio.webp"
+    ],
+    "aw-tno-001/paul-friend-independent-link": [
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-23.webp",
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-27.webp",
+      "findings/followups/aw-tno-001/assets/paul-friend-independent-link/2019-10-31.webp"
     ],
     "bd-11-557/orbit-parallax-and-mass-audit": [
       "findings/followups/bd-11-557/assets/orbit-parallax-and-mass-audit/audit.webp"
@@ -19936,7 +20021,22 @@
     "4089": "/fashi-dr1-dark-galaxy-candidates-dr2-audit#followup-clock-stretch",
     "4090": "/2026-ek137-precovery",
     "4091": "/tic-55093314-01",
-    "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair"
+    "4092": "/hd-245040-red-giant-eclipsing-triple#followup-giant-hides-the-pair",
+    "4093": "/francis-1",
+    "4094": "/c-2026-s1-euclid-july-2025-precovery",
+    "4095": "/two-gaia-dr4-sb2-eclipse-confirmations",
+    "4096": "/2026-gg131-decam-2013-2023",
+    "4097": "/decam-gaia-faint-l-dwarf-companions#followup-public-mocadb-spherex",
+    "4098": "/saturn-irregular-moon-candidate-2004-2023",
+    "4099": "/gaia-dr4-tess-426-eclipsing-triples#followup-third-star-eclipses",
+    "4100": "/sn-2008bk-webb-2026-source",
+    "4101": "/gaia-dr4-tess-74-pairs-changing-eclipses#followup-asas-sn-depth-history",
+    "4102": "/cassiopeia-1612-schedir",
+    "4103": "/gaia-dr4-self-lensing-2027-2029-ephemeris-catalog#followup-dr4-velocities-fix-the-branch",
+    "4104": "/massive-star-episodic-ejections-cross-hr#followup-four-catalogue-positions",
+    "4105": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map#followup-emission-flag-is-bit-3",
+    "4106": "/tess-validated-exoplanets-2026-12-19#followup-toi-6722-gaia-period",
+    "4107": "/gaia-dr4-bright-zp-shoes-cepheid-h0#followup-ten-of-twelve-known-binaries"
   },
   "verifications": {
     "jws059": [
