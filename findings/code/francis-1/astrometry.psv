@@ -1,0 +1,104 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name P. Friend
+# observers
+! name DECam observers
+# measurers
+! name P. Friend
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive. Detections from NSC DR2. The observer
+! line names were not available to us.
+! line Unlisted distant object on a well-measured orbit, in 2:1 resonance with Neptune over 3
+! line million years.
+! line Archival positions from DECam and CFHT, 2015 to 2018. Offered as a single object of
+! line scientific interest.
+! line All positions tied to Gaia DR3 field stars. obsTime = mid-exposure UTC.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+PF26A01|CCD|W84|2015-04-27T05:30:57.314Z|260.379256|-31.784207|0.047|0.047|Gaia3|21.6|0.1|VR
+PF26A01|CCD|W84|2015-04-27T05:32:39.958Z|260.379241|-31.784216|0.043|0.043|Gaia3|21.6|0.1|VR
+# observatory
+! mpcCode W84
+# submitter
+! name P. Friend
+# observers
+! name Parker
+! name Andreu
+# measurers
+! name P. Friend
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images, NOIRLab prop. 2016B-0279 (PI Finkbeiner, DECaPS). Detections from
+! line DECaPS DR1.
+! line Unlisted distant object on a well-measured orbit, in 2:1 resonance with Neptune over 3
+! line million years.
+! line Archival positions from DECam and CFHT, 2015 to 2018. Offered as a single object of
+! line scientific interest.
+! line All positions tied to Gaia DR3 field stars. obsTime = mid-exposure UTC.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+PF26A01|CCD|W84|2017-04-21T09:38:34.840Z|265.703690|-32.265202|0.101|0.101|Gaia3|21.0|0.2|Y
+PF26A01|CCD|W84|2017-04-21T09:39:33.213Z|265.703636|-32.265203|0.053|0.053|Gaia3|21.1|0.1|z
+PF26A01|CCD|W84|2017-04-21T09:40:31.604Z|265.703641|-32.265204|0.036|0.036|Gaia3|21.3|0.1|i
+# observatory
+! mpcCode W84
+# submitter
+! name P. Friend
+# observers
+! name E. F. Schlafly
+! name G. M. Green
+# measurers
+! name P. Friend
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images, NOIRLab prop. 2016B-0279 (PI Finkbeiner, DECaPS). Detections from
+! line DECaPS DR1.
+! line Unlisted distant object on a well-measured orbit, in 2:1 resonance with Neptune over 3
+! line million years.
+! line Archival positions from DECam and CFHT, 2015 to 2018. Offered as a single object of
+! line scientific interest.
+! line All positions tied to Gaia DR3 field stars. obsTime = mid-exposure UTC.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+PF26A01|CCD|W84|2017-04-28T08:49:33.054Z|265.599247|-32.291379|0.031|0.031|Gaia3|21.4|0.1|r
+PF26A01|CCD|W84|2017-04-28T08:51:06.062Z|265.599227|-32.291373|0.028|0.028|Gaia3|21.9|0.1|g
+PF26A01|CCD|W84|2017-04-29T07:38:11.270Z|265.583191|-32.294699|0.065|0.065|Gaia3|21.6|0.1|z
+PF26A01|CCD|W84|2017-04-29T07:39:08.809Z|265.583155|-32.294721|0.036|0.036|Gaia3|21.3|0.1|i
+PF26A01|CCD|W84|2017-04-29T07:40:07.749Z|265.583151|-32.294713|0.037|0.037|Gaia3|21.5|0.1|r
+PF26A01|CCD|W84|2017-04-29T07:41:38.717Z|265.583116|-32.294716|0.029|0.029|Gaia3|22.0|0.1|g
+PF26A01|CCD|W84|2017-04-30T08:38:39.915Z|265.565008|-32.298275|0.028|0.028|Gaia3|21.9|0.1|g
+PF26A01|CCD|W84|2017-04-30T08:40:12.600Z|265.564983|-32.298275|0.033|0.033|Gaia3|21.3|0.1|r
+# observatory
+! mpcCode T14
+# submitter
+! name P. Friend
+# observers
+! name CFHT QSO Team
+# measurers
+! name P. Friend
+# telescope
+! design Reflector
+! aperture 3.58
+! detector CCD
+# comment
+! line Archival CFHT MegaCam images (CADC), run 18BD98 (PI J.-C. Cuillandre). Measured on each
+! line exposure.
+! line Unlisted distant object on a well-measured orbit, in 2:1 resonance with Neptune over 3
+! line million years.
+! line Archival positions from DECam and CFHT, 2015 to 2018. Offered as a single object of
+! line scientific interest.
+! line All positions tied to Gaia DR3 field stars. obsTime = mid-exposure UTC.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+PF26A01|CCD|T14|2018-09-12T06:29:35.004Z|265.547210|-32.315549|0.041|0.041|Gaia3|22.0|0.1|g
+PF26A01|CCD|T14|2018-09-12T06:31:16.803Z|265.547224|-32.315529|0.036|0.036|Gaia3|22.0|0.1|g
+PF26A01|CCD|T14|2018-09-12T06:32:59.230Z|265.547221|-32.315571|0.037|0.037|Gaia3|22.0|0.1|g
+PF26A01|CCD|T14|2018-09-12T06:36:29.597Z|265.547231|-32.315531|0.038|0.038|Gaia3|22.0|0.1|g
