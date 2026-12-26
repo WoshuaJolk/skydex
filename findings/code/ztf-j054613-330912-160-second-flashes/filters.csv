@@ -1,0 +1,20 @@
+survey,filter_number,filter,telescope_or_field,comparison_picture_version,pictures,used
+atlas,0,cyan,telescope 1,3,108,yes
+atlas,1,cyan,telescope 2,1,157,yes
+atlas,2,cyan,telescope 2,2,96,yes
+atlas,3,cyan,telescope 2,3,511,yes
+atlas,4,cyan,telescope 3,3,7,no
+atlas,5,cyan,telescope 4,3,12,no
+atlas,6,orange,telescope 1,1,251,yes
+atlas,7,orange,telescope 1,2,238,yes
+atlas,8,orange,telescope 1,3,990,yes
+atlas,9,orange,telescope 2,1,237,yes
+atlas,10,orange,telescope 2,2,90,yes
+atlas,11,orange,telescope 2,3,996,yes
+atlas,12,orange,telescope 3,3,16,no
+atlas,13,orange,telescope 4,3,73,yes
+ztf,0,g,field 1656,,15,no
+ztf,1,r,field 1656,,52,yes
+ztf,2,g,field 659,,148,yes
+ztf,3,r,field 659,,507,yes
+ztf,4,i,field 659,,39,yes

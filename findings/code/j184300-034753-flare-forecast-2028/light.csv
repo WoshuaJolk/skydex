@@ -1,0 +1,59 @@
+year,telescope,band_um,magnitude,error,kind,note
+2025.70,SPHEREx,3.4,10.66,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2026.28,SPHEREx,3.4,10.62,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2026.69,SPHEREx,3.4,10.68,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2025.70,SPHEREx,4.6,9.44,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2026.28,SPHEREx,4.6,9.46,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2026.69,SPHEREx,4.6,9.55,0.11,measured,SPHEREx colors added up to the WISE band; error is the scatter of 14 comparison stars; one mark of the test was missed
+2004.31,Spitzer,3.6,7.996,0.053,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2005.36,Spitzer,3.6,9.421,0.035,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2014.45,Spitzer,3.6,9.842,0.051,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2004.31,Spitzer,4.5,6.890,0.050,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2014.45,Spitzer,4.5,8.734,0.049,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2014.91,Spitzer,4.5,9.007,0.064,measured,"measured by a helper without names, dates or expectation; error is the scatter of the neighbor stars"
+2010.25,WISE,3.4,10.704,,listed,from the half-yearly star list of unWISE; the same list has the quiet star at 10.62 (3.4) and 9.66 (4.6) in 2018 and 2019
+2010.75,WISE,3.4,10.526,,listed,from the half-yearly star list of unWISE; the same list has the quiet star at 10.62 (3.4) and 9.66 (4.6) in 2018 and 2019
+2014.2545,WISE,3.4,10.166,0.059,measured,middle of the single exposures of one visit
+2014.7516,WISE,3.4,10.373,0.020,measured,middle of the single exposures of one visit
+2015.2470,WISE,3.4,10.480,0.020,measured,middle of the single exposures of one visit
+2015.7390,WISE,3.4,10.566,0.020,measured,middle of the single exposures of one visit
+2016.2480,WISE,3.4,10.627,0.020,measured,middle of the single exposures of one visit
+2016.7203,WISE,3.4,10.692,0.020,measured,middle of the single exposures of one visit
+2017.2478,WISE,3.4,10.714,0.022,measured,middle of the single exposures of one visit
+2017.7072,WISE,3.4,10.695,0.020,measured,middle of the single exposures of one visit
+2018.2471,WISE,3.4,10.675,0.020,measured,middle of the single exposures of one visit
+2018.6973,WISE,3.4,10.687,0.020,measured,middle of the single exposures of one visit
+2019.2513,WISE,3.4,10.662,0.020,measured,middle of the single exposures of one visit
+2019.7008,WISE,3.4,9.426,0.020,measured,middle of the single exposures of one visit
+2020.2487,WISE,3.4,6.34,,corrected,camera burnt out: 5.83 before the correction with NASA's table
+2020.6969,WISE,3.4,7.44,,corrected,camera burnt out: 7.29 before the correction with NASA's table
+2021.2449,WISE,3.4,8.261,0.020,measured,middle of the single exposures of one visit
+2021.6945,WISE,3.4,8.991,0.020,measured,middle of the single exposures of one visit
+2022.2497,WISE,3.4,9.694,0.020,measured,middle of the single exposures of one visit
+2022.6992,WISE,3.4,10.131,0.020,measured,middle of the single exposures of one visit
+2023.2476,WISE,3.4,10.415,0.020,measured,middle of the single exposures of one visit
+2023.6970,WISE,3.4,10.553,0.020,measured,middle of the single exposures of one visit
+2024.2487,WISE,3.4,10.582,0.020,measured,middle of the single exposures of one visit
+2010.25,WISE,4.6,9.655,,listed,from the half-yearly star list of unWISE; the same list has the quiet star at 10.62 (3.4) and 9.66 (4.6) in 2018 and 2019
+2010.75,WISE,4.6,9.494,,listed,from the half-yearly star list of unWISE; the same list has the quiet star at 10.62 (3.4) and 9.66 (4.6) in 2018 and 2019
+2014.2545,WISE,4.6,8.555,0.029,measured,middle of the single exposures of one visit
+2014.7516,WISE,4.6,8.885,0.020,measured,middle of the single exposures of one visit
+2015.2470,WISE,4.6,9.186,0.020,measured,middle of the single exposures of one visit
+2015.7390,WISE,4.6,9.336,0.020,measured,middle of the single exposures of one visit
+2016.2480,WISE,4.6,9.476,0.020,measured,middle of the single exposures of one visit
+2016.7203,WISE,4.6,9.580,0.024,measured,middle of the single exposures of one visit
+2017.2478,WISE,4.6,9.707,0.042,measured,middle of the single exposures of one visit
+2017.7072,WISE,4.6,9.788,0.038,measured,middle of the single exposures of one visit
+2018.2471,WISE,4.6,9.698,0.020,measured,middle of the single exposures of one visit
+2018.6973,WISE,4.6,9.773,0.029,measured,middle of the single exposures of one visit
+2019.2513,WISE,4.6,9.697,0.025,measured,middle of the single exposures of one visit
+2019.7008,WISE,4.6,8.299,0.020,measured,middle of the single exposures of one visit
+2020.2487,WISE,4.6,5.00,,corrected,camera burnt out: 4.46 before the correction with NASA's table
+2020.6969,WISE,4.6,5.51,,corrected,camera burnt out: 5.16 before the correction with NASA's table
+2021.2449,WISE,4.6,6.57,,corrected,camera burnt out: 6.48 before the correction with NASA's table
+2021.6945,WISE,4.6,7.247,0.020,measured,middle of the single exposures of one visit
+2022.2497,WISE,4.6,7.994,0.020,measured,middle of the single exposures of one visit
+2022.6992,WISE,4.6,8.550,0.020,measured,middle of the single exposures of one visit
+2023.2476,WISE,4.6,8.951,0.020,measured,middle of the single exposures of one visit
+2023.6970,WISE,4.6,9.208,0.021,measured,middle of the single exposures of one visit
+2024.2487,WISE,4.6,9.409,0.021,measured,middle of the single exposures of one visit
