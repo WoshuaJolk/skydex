@@ -4,7 +4,7 @@ name: Candidate irregular moon of Saturn (S8632a)
 short_description: A faint possible moon of Saturn, traced backwards round the planet from 2004 to 2023
 claim: Five unlinked Subaru tracklets from 2004 to 2007 fit one retrograde Saturn-centred orbit (a about 17.4 million
   km, e 0.13, i 151 degrees). An orbit from those data alone led to a source in CFHT images on four nights in 2023,
-  about 6 arcsec from the predicted place.
+  about 1 arcsec from the predicted place once the Subaru images were remeasured against Gaia DR3.
 claim_type: link of existing observations with new archival positions
 status: candidate
 kind: Irregular satellite candidate of Saturn
@@ -118,9 +118,11 @@ The five tracklets cover eight nights from December 2004 to March 2007. In CFHT 
 
 | Test | Result |
 |---|---|
-| 2023 place predicted from 2004-07 alone | 6.2 arcsec off, against an expected scatter of 2.4 |
+| 2023 place predicted from the published 2004-07 positions | 6.2 arcsec off, against an expected scatter of 3.2 |
+| 2023 place predicted from 2004-07 images remeasured against Gaia DR3 | 1.1 arcsec off, against an expected scatter of 0.7 |
+| Subaru stacks from 18th and 20th February 2007, in no published tracklet | seen within 0.4 arcsec of the predicted place at the expected brightness, signal-to-noise about 4.5 and 5 |
 | 197 CFHT exposures from 2019-20, not used in the fit | signal-to-noise 8.9, 0.8 arcsec from the fitted orbit |
 
 ## Discussion
 
-The 2023 miss is about two and a half times the formal scatter. Star-catalogue errors in the 2004-07 positions could explain that, but I haven't shown that they do. The CFHT images come from teams that search for Saturn's moons, so they may already know this object without having announced it. Independent measurements of the 2019-20 and 2023 exposures would settle whether the link is right.
+Correction, 26th December 2026: this entry first gave the expected 2023 scatter as 2.4 arcsec. That came from only 12 random draws; 1,200 draws give 3.2. I also remeasured 16 Subaru exposures against Gaia DR3. The published 2006 and 2007 positions were off by 0.5 to 0.8 arcsec, which explains most of the 2023 miss. The January 2007 tracklet couldn't be remeasured because its images aren't in the archive, but its published positions fit. Including five fainter single-exposure detections from February and March 2007 would raise the miss to 1.6 arcsec. The CFHT images come from teams that search for Saturn's moons, so they may already know this object without having announced it. Independent measurements of the 2019-20 and 2023 exposures would settle whether the link is right.
