@@ -1,0 +1,5 @@
+exposure,seconds,SCI_extver,pixels_r4,cosmic_r4,peak_e_r4,pixels_r2,clean_r2,median_e_clean_r2,median_e_clean_r3_to_5
+ieec43acq,390.0,2,48,14,10863.93,11,6,162.21,80.92
+ieec43agq,320.0,2,52,0,161.2,13,11,71.97,62.9
+if8c05hsq,600.0,2,53,0,165.49,13,13,122.32,108.84
+if8c05hwq,600.0,2,50,0,276.69,13,13,152.66,137.98
