@@ -1,0 +1,23 @@
+# Fit A: fit_comb.py (raw UVES frames from extract_uves.py). Fit B: second code by another agent, on the same ESO files, read and smoothed on its own; for the raw UVES frames it used those extracted for fit A.
+# Fit C: third code by an agent that was not given our numbers; it downloaded the files itself and searched B from 1.4 to 2.6 cm-1.
+# Fit D: check_fit.py, a fourth code, written on 2026-12-26 for the last check by an agent that had read the earlier results. All 15 airless ESPRESSO spectra are its reference; for UVES it used the frames extracted for fit A.
+# percent = light in the copies, mean over the range; spacing = divided by laboratory N2 (B = 1.98957 cm-1); even_odd = strength of even against odd lines (N2: 2); T = rotational temperature in K (fit A searched up to 330 K). lo68, hi68, lo95, hi95 = 68 % and 95 % limits.
+# Limits come from redrawing the wavelength pieces (A, B, D) or from leaving out one of 8 wavelength blocks (C: 1 and 2 sigma). Fit B stepped the spacing by 0.0005 and T by 5 K.
+# gain = drop in chi-square at the best spacing (fit D: at the laboratory spacing), next = highest at any other spacing. The four codes estimate the noise differently: compare gains only within one fit.
+fit,data,range_nm,percent,percent_lo68,percent_hi68,percent_lo95,percent_hi95,spacing,spacing_lo95,spacing_hi95,even_odd,even_odd_lo95,even_odd_hi95,T,T_lo68,T_hi68,T_lo95,T_hi95,gain,next
+A,ESPRESSO 2021 + 2024,400-570,0.482,0.418,0.550,0.355,0.633,1.0005,0.9994,1.0015,1.79,1.32,2.48,92,82,107,76,130,265.5,10.1
+A,ESPRESSO 2021-07-21,400-570,0.562,0.480,0.643,0.405,0.750,1.0012,1.0000,1.0026,1.72,1.27,2.29,83,77,92,72,101,191.4,7.7
+A,ESPRESSO 2024-12-04,400-570,0.467,0.408,0.531,0.350,0.602,1.0003,0.9988,1.0016,1.81,1.31,2.78,96,82,115,74,147,166.0,8.7
+A,"UVES January 2005, 29 raw frames",420-570,0.461,0.405,0.522,0.346,0.590,0.9999,0.9986,1.0010,2.32,1.52,5.58,74,63,90,55,105,89.3,6.4
+A,"UVES December 2002, 13 raw frames",420-570,0.408,0.343,0.477,0.269,0.530,1.0012,0.9998,1.0028,3.86,-12.80,19.63,96,77,133,62,330,65.3,4.6
+B,ESPRESSO 2021 + 2024,400-570,0.490,0.432,0.552,0.361,0.609,1.0004,0.9990,1.0015,1.51,1.04,2.08,90,80,100,75,115,439.5,17.5
+B,"UVES January 2005, 29 raw frames",420-570,0.442,0.372,0.516,0.314,0.586,1.0009,0.9995,1.0020,2.11,1.51,4.22,80,70,95,60,110,122.4,12.1
+B,"UVES 2002-03, 15 spectra as reduced by ESO",420-570,0.317,0.272,0.366,0.231,0.411,1.0010,0.9995,1.0025,3.91,2.09,12.11,95,80,115,70,140,170.4,24.5
+C,ESPRESSO 2021-07-21,400-570,0.592,0.475,0.709,0.358,0.826,1.0008,0.9994,1.0021,1.90,1.28,2.52,80,76,84,72,88,402.4,39.0
+C,ESPRESSO 2024-12-04,400-570,0.523,0.436,0.610,0.349,0.697,1.0004,0.9995,1.0013,1.80,0.94,2.66,90,80,100,70,110,646.9,66.7
+D,ESPRESSO 2021 + 2024,400-570,0.498,0.443,0.554,0.401,0.594,1.0008,1.0000,1.0015,1.70,1.26,2.34,89,81,98,72,114,576.7,23.7
+D,ESPRESSO 2021-07-21,400-570,0.593,0.534,0.650,0.466,0.697,1.0011,1.0002,1.0025,1.99,1.40,2.74,83,76,91,70,97,374.3,18.9
+D,ESPRESSO 2024-12-04,400-570,0.484,0.429,0.541,0.388,0.589,1.0007,0.9997,1.0016,1.61,1.11,2.37,90,78,103,68,119,397.2,20.1
+D,"UVES January 2005, 29 raw frames",420-570,0.473,0.412,0.528,0.373,0.588,1.0008,0.9996,1.0016,2.36,1.49,4.87,68,62,75,55,88,149.9,9.1
+D,"UVES 2002-03, 15 spectra as reduced by ESO",420-570,0.327,0.282,0.373,0.246,0.413,1.0011,0.9996,1.0024,5.14,2.33,33.85,86,74,101,65,120,244.4,30.8
+D,"UVES January 2005, the 5 other raw frames",420-570,0.488,0.395,0.572,0.322,0.665,0.9988,0.9964,1.0005,1.99,1.14,5.54,64,54,78,40,93,90.9,9.2

@@ -1,0 +1,10 @@
+# Fit C, ESPRESSO, light in the copies in percent of all light, by night; formal errors; T = 85 K and even/odd = 1.8 held fixed. The rise in the bluest piece is not explained.
+from_nm,to_nm,percent_2024,error_2024,percent_2021,error_2021
+537,570,0.80,0.06,1.08,0.08
+512,537,0.77,0.05,0.80,0.07
+490,512,0.56,0.05,0.70,0.07
+469,490,0.46,0.05,0.60,0.08
+450,469,0.31,0.06,0.27,0.09
+432,450,0.24,0.06,0.20,0.09
+416,432,0.09,0.07,0.20,0.11
+401,416,0.73,0.09,0.46,0.16

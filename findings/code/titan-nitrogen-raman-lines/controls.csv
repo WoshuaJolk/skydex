@@ -1,0 +1,66 @@
+# Copies found where none (or a known gas) should be. percent = light in the copies, formal errors; gain = drop in chi-square at the gas's own spacing.
+# made_by: A = fit_comb.py; A* = the scripts it was made from (same model, not attached); B, C and D as in fits.csv; D* = the draft of check_fit.py (same model, not attached). planted: the value found before planting is taken off, error = scatter of the 10
+test,data,gas,percent,error,gain,made_by
+no air,"Vesta 2018-10-28, ESPRESSO",N2,-0.031,0.038,0.7,A
+no air,"Vesta 2018-11-19 (first), ESPRESSO",N2,0.031,0.041,0.6,A
+no air,"Vesta 2018-11-19 (second), ESPRESSO",N2,0.026,0.030,0.7,A
+no air,"Juno 2018-11-04, ESPRESSO",N2,-0.003,0.022,0.0,A
+no air,"Juno 2018-11-05, ESPRESSO",N2,0.021,0.026,0.7,A
+no air,"Juno 2018-11-06, ESPRESSO",N2,-0.004,0.021,0.0,A
+no air,"Juno 2018-11-07, ESPRESSO",N2,0.013,0.025,0.2,A
+no air,"Juno, four spectra against the other eight airless, ESPRESSO",N2,0.016,0.020,0.6,A
+no air,"Vesta 2018-11-05, ESPRESSO",N2,-0.016,0.033,0.2,A
+no air,"Vesta 2021-03-08, ESPRESSO",N2,0.064,0.044,2.1,A
+no air,"Ceres 2019-04-26, ESPRESSO",N2,-0.081,0.036,4.9,A
+no air,"Ceres 2025-11-08, ESPRESSO",N2,-0.040,0.031,1.7,A
+no air,"Ganymede 2021-10-06, ESPRESSO",N2,-0.009,0.033,0.1,A
+no air,"Juno, four spectra, ESPRESSO",N2,0.041,0.016,7.0,B
+no air,"other airless bodies, ESPRESSO",N2,-0.042,0.016,7.4,B
+no air,"Juno, ESPRESSO",N2,0.009,0.012,0.5,C
+no air,"Vesta 2018, very high resolution, ESPRESSO",N2,-0.005,0.018,-0.1,C
+no air,"Vesta 2018, high resolution, ESPRESSO",N2,-0.011,0.018,-0.3,C
+no air,"Vesta 2021, ESPRESSO",N2,0.040,0.019,4.5,C
+no air,"Ceres, ESPRESSO",N2,-0.054,0.018,-8.8,C
+no air,"Ganymede, ESPRESSO",N2,0.043,0.018,5.7,C
+no air,"Vesta 2011-11-01, UVES 476-570 nm, ESO reduction",N2,0.105,0.065,2.6,A*
+no air,"Vesta 2011-11-03, UVES 476-570 nm, ESO reduction",N2,0.016,0.073,0.0,A*
+no air,"Vesta 2014-03-08, UVES 476-570 nm, ESO reduction",N2,-0.036,0.069,0.3,A*
+no air,"Vesta 2014-05-02, UVES 476-570 nm, ESO reduction",N2,-0.004,0.103,0.0,A*
+no air,"Ceres 2014-05-08, UVES 476-570 nm, ESO reduction",N2,0.022,0.096,0.1,A*
+no air,"Moon 2002-03-22, UVES 476-570 nm, ESO reduction",N2,-0.112,0.106,1.1,A*
+no air (unusable),"Moon 2002-03-21, UVES 476-570 nm, ESO reduction: residuals over 30 times larger than in the others",N2,2.316,1.871,1.5,A*
+other planet,"Saturn 2024-12-04 (same night as Titan), ESPRESSO 430-535 nm",N2,-0.011,0.094,0.0,A*
+Earth's air,"twilight sky 2008-08-11 (first), FEROS",N2,1.259,0.129,95.4,A*
+Earth's air,"twilight sky 2008-08-11 (first), FEROS",O2,0.735,0.096,59.1,A*
+Earth's air,"twilight sky 2008-08-11 (second), FEROS",N2,0.796,0.075,113.4,A*
+Earth's air,"twilight sky 2008-08-11 (second), FEROS",O2,0.429,0.059,52.3,A*
+Earth's air,"twilight sky 2015-06-25, FEROS",N2,2.617,0.080,1068.6,A*
+Earth's air,"twilight sky 2015-06-25, FEROS",O2,1.641,0.063,679.1,A*
+Earth's air,"twilight sky 2015-06-28, FEROS",N2,1.200,0.080,226.9,A*
+Earth's air,"twilight sky 2015-06-28, FEROS",O2,0.737,0.063,137.4,A*
+other gas in Titan,"Titan, ESPRESSO",O2,0.003,0.032,,A
+other gas in Titan,"Titan, ESPRESSO, 410-570 nm",O2,-0.038,0.040,0.9,A*
+other gas in Titan,"Titan, ESPRESSO, O2 at 90 K",O2,-0.040,0.019,4.8,B
+other gas in Titan,"Titan, UVES January 2005",O2,-0.001,0.054,,A
+other gas in Titan,"Titan, ESPRESSO",CO,-0.051,0.030,,A
+other gas in Titan,"Titan, ESPRESSO",CO,-0.049,0.024,4.1,B
+planted 0.1 %,"mean of 10 airless ESPRESSO spectra",N2,0.099,0.001,,A*
+planted 0.3 %,"mean of 10 airless ESPRESSO spectra",N2,0.296,0.002,,A*
+planted 0.5 %,"mean of 10 airless ESPRESSO spectra",N2,0.494,0.003,,A*
+planted 1.0 %,"mean of 10 airless ESPRESSO spectra",N2,0.988,0.006,,A*
+no air,"Juno 2018, resolution 140000, ESPRESSO",N2,0.019,0.013,2.0,D
+no air,"Vesta 2018, resolution 190000, ESPRESSO",N2,0.015,0.020,0.6,D
+no air,"Vesta 2018, resolution 140000, ESPRESSO",N2,0.029,0.019,2.4,D
+no air,"Vesta 2021, resolution 140000, ESPRESSO",N2,0.036,0.023,2.3,D
+no air,"Ceres 2019, resolution 140000, ESPRESSO",N2,-0.099,0.027,13.0,D
+no air,"Ceres 2025, resolution 140000, ESPRESSO",N2,-0.033,0.024,1.9,D
+no air,"Ganymede 2021, resolution 140000, ESPRESSO",N2,-0.007,0.024,0.1,D
+no air,"Vesta 2011-11-01, UVES 476-570 nm, ESO reduction",N2,0.143,0.041,12.1,D*
+no air,"Vesta 2011-11-03, UVES 476-570 nm, ESO reduction",N2,0.007,0.048,0.0,D*
+no air,"Vesta 2014-03-08, UVES 476-570 nm, ESO reduction",N2,0.019,0.040,0.2,D*
+no air,"Vesta 2014-05-02, UVES 476-570 nm, ESO reduction",N2,-0.008,0.072,0.0,D*
+no air,"Ceres 2014-05-08, UVES 476-570 nm, ESO reduction",N2,0.053,0.066,0.6,D*
+no air,"Moon 2002-03-22, UVES 476-570 nm, ESO reduction",N2,0.010,0.056,0.0,D*
+other planet,"Saturn 2024-12-04 (same night as Titan), ESPRESSO 430-535 nm",N2,0.016,0.084,0.0,D*
+other gas in Titan,"Titan, ESPRESSO",O2,-0.003,0.022,,D*
+other gas in Titan,"Titan, ESPRESSO",CO,-0.061,0.022,,D

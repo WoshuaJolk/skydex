@@ -1,0 +1,11 @@
+# light in the copies, percent of all light, with formal errors
+instrument,from_nm,to_nm,percent,error
+ESPRESSO,400,440,0.297,0.062
+ESPRESSO,440,470,0.198,0.063
+ESPRESSO,470,500,0.552,0.065
+ESPRESSO,500,535,0.679,0.066
+ESPRESSO,535,570,0.995,0.107
+UVES January 2005,420,450,0.238,0.101
+UVES January 2005,450,480,0.409,0.078
+UVES January 2005,480,515,0.744,0.114
+UVES January 2005,526,570,0.556,0.195
