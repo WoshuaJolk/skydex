@@ -1,0 +1,9 @@
+source,wavelength_um,flux_uJy,err_uJy,note
+"ZTF g, 2019",0.481,149.2,5,
+"ZTF r, 2019",0.617,298.5,8,
+Pan-STARRS i,0.752,402.6,10,2010-2014
+Pan-STARRS z,0.866,490.3,10,2010-2014
+Pan-STARRS y,0.962,598.7,12,2010-2014
+2MASS J,1.235,645.8,50,"1999, flag C"
+2MASS H,1.662,598.5,70,"1999, flag C"
+2MASS K,2.159,410.3,75,"1999, flag C"
