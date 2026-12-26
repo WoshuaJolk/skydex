@@ -1,0 +1,35 @@
+date,year,survey,band,wavelength_um,mag,err,limit,ra,dec,note
+1951-07-04,1951.51,Palomar plate XE571,r,0.65,19,,fainter than,,,red plate; at least 80% of lone stars still stand out above 5 sigma at this brightness
+1987-07-29,1987.57,Palomar plate XP808,r,0.65,20,,fainter than,,,red plate; same rule
+1990-08-19,1990.63,Palomar plate XP807,r,0.65,20,,fainter than,,,red plate; same rule
+1991-05-21,1991.39,Palomar plate XP735,r,0.65,20,,fainter than,,,red plate; same rule
+1993-07-08,1993.52,Palomar plate XI735,i,0.8,18.5,0.3,,,,"near-infrared plate, 6.0 sigma; compared with lone stars, for r-i as in 2004; without that colour step 18.2"
+1994-07-05,1994.51,Palomar plate XI807,i,0.8,17.8,0.3,,,,"near-infrared plate, 12.1 sigma; same rule; without the colour step 17.8"
+1996-06-14,1996.45,Palomar plate XI808,i,0.8,16.9,0.3,,,,"near-infrared plate, 19.7 sigma; same rule; without the colour step 16.9"
+1999-08-01,1999.58,2MASS,J,1.235,13.245,0.029,,283.241496,7.293282,point source catalogue; quality AAA; no blend flag
+1999-08-01,1999.58,2MASS,H,1.662,12.470,0.026,,283.241496,7.293282,
+1999-08-01,1999.58,2MASS,K,2.159,11.999,0.025,,283.241496,7.293282,
+2004-07-04,2004.51,IGAPS DR1,r,0.624,18.02,0.01,,283.241499,7.293270,star-like (pStar 1.00)
+2004-07-04,2004.51,IGAPS DR1,i,0.774,15.81,0.01,,283.241499,7.293270,
+2004-07-04,2004.51,IGAPS DR1,Halpha,0.657,17.34,0.02,,283.241499,7.293270,
+2004-07-04,2004.51,IPHAS DR2,r,0.624,18.03,0.02,,283.24150,7.29328,same night; other calibration
+2004-07-04,2004.51,IPHAS DR2,i,0.774,15.67,0.01,,283.24150,7.29328,another exposure of the same night; other calibration
+2004-07-04,2004.51,INT single frames,r,0.624,17.98,0.02,,,,"mean of two frames, own measurement"
+2004-07-04,2004.51,INT single frames,i,0.774,15.76,0.02,,,,"mean of two frames, own measurement"
+2006 or 2007,2007.0,AKARI/IRC,S9W,9.0,,,,283.24141,7.29315,0.161 +- 0.023 Jy (four passages; nothing listed at 18 um)
+2008-07-06,2008.51,INT single frames,r,0.624,20.6,,fainter than,,,"two frames together, 5 sigma; the most cautious of five readings"
+2009-08-09,2009.61,INT single frames,r,0.624,21.0,,fainter than,,,"two frames together, 5 sigma; the most cautious of five readings"
+2009-08-09,2009.61,INT single frames,i,0.774,19.7,,fainter than,,,"two frames together, 5 sigma; the most cautious of five readings"
+2010-04,2010.26,AllWISE,W3,11.561,5.249,0.016,,283.241493,7.293258,
+2010-04,2010.26,AllWISE,W4,22.088,4.589,0.025,,283.241493,7.293258,
+2010-06-27,2010.49,UKIDSS GPS DR11,J,1.248,19.0,,fainter than,,,no J at its place; the nearest J sources (18.83 at 1.4 arcsec and 18.65 at 2.7 arcsec) set the limit
+2010-06-27,2010.49,UKIDSS GPS DR11,H,1.631,17.102,0.031,,283.24150,7.29326,
+2010-06-27,2010.49,UKIDSS GPS DR11,K,2.201,13.088,0.002,,283.24150,7.29326,
+2010-04 and 2010-10,2010.5,AllWISE,W1,3.353,9.431,0.023,,283.241493,7.293258,
+2010-04 and 2010-10,2010.5,AllWISE,W2,4.603,7.405,0.020,,283.241493,7.293258,
+2010 to 2014,2012.0,Pan-STARRS1 DR2,i,0.75,21.6,,not listed,,,nothing within 2 arcsec; the nearest object is another star 2.6 arcsec away (i 21.6)
+2012-05-27,2012.40,INT single frames,r,0.624,21.6,,fainter than,,,"one frame, 5 sigma; the most cautious of five readings"
+2013-08-11,2013.61,INT single frames,r,0.624,21.9,,fainter than,,,"two frames together, 5 sigma; the most cautious of five readings"
+2013-08-11,2013.61,INT single frames,i,0.774,20.8,,fainter than,,,"two frames together, 5 sigma; the most cautious of five readings"
+2014 to 2020,2017.0,Gaia DR4,G,0.6,,,not listed,,,no source within 4 arcsec in the table of all sources
+2024-08-30 and 2024-09-25,2024.70,CFHT MegaPrime,g+r+i,0.63,24.1,,fainter than,,,"two frames, 5 sigma each; on the r scale of ordinary field stars"

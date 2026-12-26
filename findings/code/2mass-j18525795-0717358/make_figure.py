@@ -1,0 +1,37 @@
+"""make_figure.py [out.webp]: draws the figure of the page from the tables in this folder (numpy, pandas, matplotlib, pillow). Run measure.py first."""
+import sys, os, json, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from PIL import Image
+INK, SOFT, GRID = '#191919', '#666666', '#e7e7e7'; VIS, RED, NIR, W1, W2 = '#257de0', '#d0342c', '#00b894', '#f2a600', '#b0307a'
+plt.rcParams.update({'font.size': 9.5, 'font.family': 'DejaVu Sans', 'text.color': INK, 'axes.edgecolor': '#c2c2c2', 'axes.labelcolor': INK, 'xtick.color': SOFT, 'ytick.color': SOFT, 'axes.linewidth': .8, 'axes.spines.top': False, 'axes.spines.right': False})
+P, W, S, N, X = pd.read_csv('photometry.csv'), pd.read_csv('wise_temperatures.csv'), pd.read_csv('spherex.csv'), json.load(open('numbers.json')), json.load(open('stamps.json'))
+fig = plt.figure(figsize=(11, 9.6)); st = fig.add_gridspec(1, len(X), left=.01, right=.99, top=.965, bottom=.815, wspace=.05); t = np.linspace(0, 2*np.pi, 90)
+for j, (lab, im) in enumerate(X.items()):
+    a = fig.add_subplot(st[j]); a.imshow(np.array(im), origin='lower', cmap='gray_r', vmin=0, vmax=255); a.set_xticks([]); a.set_yticks([]); a.set_title(lab, fontsize=8.4, pad=4); a.plot(29.5+7*np.cos(t), 29.5+7*np.sin(t), color='#d0342c', lw=1.3); [s.set_visible(True) for s in a.spines.values()]
+    if j == 0: a.plot([45, 55], [53, 53], color=INK, lw=2); a.text(50, 51.5, '5"', fontsize=8.5, ha='center', va='top')
+a = fig.add_axes([.06, .4, .925, .345]); D = dict(ms=8, mec='white', mew=.8, zorder=4)
+def lim(x, y, col, txt='', dx=.4, dy=.75, ha='left', w=.35): a.annotate('', (x, y+1.2), (x, y), arrowprops=dict(arrowstyle='-|>', color=col, lw=1.5)); a.plot([x-w, x+w], [y, y], color=col, lw=1.6); a.text(x+dx, y+dy, txt, fontsize=9, color=INK, va='center', ha=ha)
+v = lambda s, b: P[(P.survey == s) & (P.band == b)].iloc[0].mag; tx = lambda x, y, s, **k: a.text(x, y, s, fontsize=9, color=INK, va='center', **k)
+T = P[P.survey.str.startswith('Palomar') & (P.year > 1985)]; I = P[P.survey == 'INT single frames']; seen = pd.concat([T, I]); seen = seen[seen['limit'].isna()]
+for r in T[T['limit'].notna()].itertuples(): lim(r.year, r.mag, RED, 'red plates 1987,\n1990, 1991: not seen' if r.year > 1991 else '', dy=1.55)
+i = seen[seen.band == 'i'].sort_values('year'); a.plot(i.year, i.mag, ':', color=VIS, lw=1.2, zorder=2); a.errorbar(i.year, i.mag, yerr=i.err, fmt='o', color=VIS, ecolor=VIS, elinewidth=1.4, capsize=2.5, **D); tx(1995.9, 16.55, 'i', ha='right'); tx(2004.95, i.mag.iloc[-1], 'i')
+r = seen[seen.band == 'r'].iloc[0]; a.plot(r.year, r.mag, 'o', color=RED, **D); tx(2004.95, r.mag, 'r')
+for r in I[I['limit'].notna() & (I.year != 2012.4)].itertuples(): lim(r.year, r.mag, RED if r.band == 'r' else VIS, r.band, dx=-.45 if r.band == 'i' else .4, dy=.7, ha='right' if r.band == 'i' else 'left')
+tx(2014.6, 21.6, 'r, i: not seen in 2008, 2009, 2012, 2013'); q = P[P.survey == 'CFHT MegaPrime'].iloc[0]; lim(q.year, q.mag, RED, 'g+r+i 2024: not seen', dx=-.6, dy=.1, ha='right')
+for b, dy in zip('JHK', (.45, .05, -.45)):
+    y0 = v('2MASS', b); y1 = v('UKIDSS GPS DR11', b); a.plot([1999.58, 2010.49], [y0, y1], ':', color=NIR, lw=1.1, zorder=2); a.plot(1999.58, y0, 's', color=NIR, **D); tx(1999.1, y0+dy, b, ha='right')
+    if b == 'J': lim(2010.49, y1, NIR, 'J: not seen', dx=.6, dy=.3)
+    else: a.plot(2010.49, y1, 's', color=NIR, **D); tx(2010.95, y1, b)
+a.plot(W.year, W.w1, '^', color=W1, **D); a.plot(W.year, W.w2, 'D', color=W2, **{**D, 'ms': 6.5}); tx(2018.2, 10.75, '3.4 µm'); tx(2017.2, 7.2, '4.6 µm')
+h = [plt.Line2D([], [], ls='', marker=m, color=c, ms=7.5, mec='white', label=l) for m, c, l in (('o', RED, 'red light (r)'), ('o', VIS, 'far red (i)'), ('s', NIR, 'near infrared (J, H, K)'), ('^', W1, 'WISE 3.4 µm'), ('D', W2, 'WISE 4.6 µm'))]
+a.legend(handles=h, loc='upper left', fontsize=9, frameon=True, facecolor='white', edgecolor='none', bbox_to_anchor=(.01, .99), handletextpad=.2); a.set_ylim(25.9, 6.2); a.set_yticks(range(8, 25, 4)); a.set_xlim(1986, 2025.5); a.set_ylabel('magnitude (fainter downwards)'); a.grid(color=GRID, lw=.7); a.set_axisbelow(True)
+a.set_title('It climbed from 1993 to 2004; by July 2008 it was gone in red light', loc='left', fontsize=10.5, weight='bold')
+b = fig.add_axes([.06, .05, .4, .27]); q = W.iloc[:-1]; b.vlines(q.year, q.T_neighbours_removed, q['T'], color='#b5b5b5', lw=3); b.plot(q.year, q['T'], 'o', color=INK, ms=6, mec='white', label='WISE (grey: neighbours taken away)'); e = W.iloc[-1]; b.annotate('', (e.year, e['T']-45), (e.year, e['T']), arrowprops=dict(arrowstyle='-|>', color=INK, lw=1.4)); b.plot(e.year, e['T'], 'o', mfc='white', mec=INK, ms=6.5, mew=1.4, label='WISE, upper limit')
+for n, (x, o) in enumerate(N['spherex'].items()): f = [t for k, t in o['T'].items() if not k.startswith('4.35')]; lo, hi = min(t-e for t, e in f), max(t+e for t, e in f); b.errorbar(float(x), (lo+hi)/2, yerr=(hi-lo)/2, fmt='s', color=SOFT, ms=5.5, mec='white', elinewidth=1.6, label='SPHEREx, range of the fits' if n == 0 else None)
+b.set_ylim(100, 600); b.set_xlim(2009, 2027.6); b.set_xticks(range(2010, 2027, 4)); b.set_ylabel('colour temperature (K)'); b.grid(color=GRID, lw=.7); b.set_axisbelow(True); b.legend(fontsize=8.8, frameon=False, loc='upper right', handletextpad=.2)
+b.set_title('Its colour temperature fell, with a rebound in 2021 to 2023', loc='left', fontsize=10.5, weight='bold')
+c = fig.add_axes([.555, .05, .43, .27]); star = [(.624, 3080e3*10**(-.4*v('IGAPS DR1', 'r'))), (.774, 2550e3*10**(-.4*I[(I.band == 'i') & I['limit'].isna()].mag.iloc[0]))]+[(l, 1e3*z*10**(-.4*v('2MASS', k))) for l, z, k in ((1.235, 1594, 'J'), (1.662, 1024, 'H'), (2.159, 666.7, 'K'))]
+c.plot(*zip(*star), 'o', color='#8a8a8a', ms=7.5, mec='white'); g10 = [(1.631, 1019, v('UKIDSS GPS DR11', 'H')), (2.201, 631, v('UKIDSS GPS DR11', 'K'))]+[(l, z, v('AllWISE', k)) for l, z, k in ((3.353, 309.54, 'W1'), (4.603, 171.79, 'W2'), (11.561, 31.674, 'W3'), (22.088, 8.363, 'W4'))]
+B = lambda l, T: l**-3./np.expm1(14387.8/l/T); g10 = [(l, 1e3*z*10**(-.4*m)) for l, z, m in g10]; T0 = N['fit_2010']['AK=0 beta=0']['T']; l = np.geomspace(1.45, 28, 200); s = np.exp(np.mean([np.log(y/B(x, T0)) for x, y in g10])); c.plot(l, s*B(l, T0), '-', color=INK, lw=1, alpha=.6); c.plot(*zip(*g10), 'D', color=INK, ms=7, mec='white')
+S['b'] = pd.cut(S.wavelength_um, np.arange(3.8, 5.1, .15)); m = S[(S.mjd > 61000) & (S.mjd < 61200)].groupby('b', observed=True)[['wavelength_um', 'flux_mjy']].mean(); c.plot(m.wavelength_um, m.flux_mjy, 's', color=SOFT, ms=5.5, mec='white')
+c.set_xscale('log'); c.set_yscale('log'); c.set_ylim(.08, 900); c.set_xlim(.55, 32); c.set_xticks([.6, 1, 2, 5, 10, 20]); c.set_xticklabels(['0.6', '1', '2', '5', '10', '20']); c.minorticks_off(); c.set_yticks([.1, 1, 10, 100]); c.set_yticklabels(['0.1', '1', '10', '100']); c.set_xlabel('wavelength (µm)', labelpad=1); c.set_ylabel('light received (mJy)'); c.grid(color=GRID, lw=.7); c.set_axisbelow(True)
+c.text(.62, 22, '2004 (r, i) and\n1999 (J, H, K)', fontsize=9); c.text(5.6, 420, f'2010, with one body\nof {T0} K', fontsize=9, ha='left'); c.text(5.4, 6, 'early 2026', fontsize=9); c.set_title('Starlight, then dust', loc='left', fontsize=10.5, weight='bold')
+out = sys.argv[1] if len(sys.argv) > 1 else 'figure.webp'; fig.savefig('fig_tmp.png', dpi=125, facecolor='white'); Image.open('fig_tmp.png').convert('RGB').save(out, quality=84, method=6); os.remove('fig_tmp.png'); print(out, os.path.getsize(out)//1024, 'KB')
