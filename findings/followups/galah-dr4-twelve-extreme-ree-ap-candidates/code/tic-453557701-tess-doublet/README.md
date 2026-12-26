@@ -1,0 +1,36 @@
+# Reproducing the TIC 453557701 pixel test
+
+Run `python3 run.py` from this directory or use the full script path from another directory. The script downloads public TESS cutouts and detector response models under `tic453557701_run/data/` and writes tables and a plot under `tic453557701_run/results/`. Allow about 1 GB of free space. `--offline` reuses these files, and `--data` and `--out` change the paths. With `--no-plot`, only NumPy, SciPy and Astropy are required. Tested on Python 3.12 with NumPy 2.5.5, SciPy 1.18.1, Astropy 8.0.3, Matplotlib 3.11.2 and Pillow 13.0.0.
+
+## Inputs
+
+- [MAST TESScut](https://mast.stsci.edu/tesscut/) supplied calibrated 11 × 11 full-frame time series. See `fetch.py` for exact coordinates and sectors. `scan.csv` identifies each input by a digest of the TIME, TIMECORR, QUALITY and FLUX arrays in order, as little-endian f8, f4, i4 and f4 with normalized NaNs. File headers can change between requests.
+- [STScI TESS pixel response functions](https://archive.stsci.edu/missions/tess/models/prf_fitsfiles/start_s0004/) give the expected fractional response per pixel for a point source. Interpolate bilinearly among the four surrounding detector grid points and then on the ninefold subpixel grid.
+- `gaia_dr3_cone.csv` is a snapshot of the [ESA Gaia archive](https://gea.esac.esa.int/archive/), including all 51 returned sources. The original query was
+
+```sql
+SELECT source_id,ra,dec,parallax,pmra,pmdec,phot_g_mean_mag,bp_rp,ruwe
+FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),
+CIRCLE('ICRS',154.824419285297,-72.9062346614517,0.016666666666666666))
+ORDER BY phot_g_mean_mag
+```
+
+- `tic_scene.csv` contains TIC v8 positions and T magnitudes from the [MAST catalog service](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html), using Mast.Catalogs.Filtered.Tic.Position within 175 arcsec of the same coordinates for T ≤ 17. The four additional control stars selected from a wider TIC cone lie about 9–18 arcmin away. Their Gaia IDs in `fetch.py` are those in TIC v8.
+
+## Signal extraction
+
+1. Retain finite samples with QUALITY = 0. Reject frame medians beyond six scaled median absolute deviations (MAD). Temporarily subtract a Gaussian smooth of width five retained samples per pixel. Reject any frame exceeding 12 scaled MAD in one pixel or having a median absolute standardized residual ≥ 1.7. Repeat the same filtering on retained data. This smoothing runs in retained sample order, including across gaps. Injection tests below quantify its transfer for the chosen sample masks.
+2. Replace the CCD-center TIMECORR with Earth's geometric light-time correction in the source direction, neglecting the satellite–Earth offset of order one light-second. The main frequencies change by less than 0.00005 cycles/day when using the original header-based times. Gaia DR3 positions are propagated with the available proper motions to 2023.3.
+3. For each sector, estimate the 121 × 121 spatial covariance C of the filtered pixels and add 0.002 times its diagonal. For response vector p, extract the minimum variance linear combination with unit response, using weights proportional to C⁻¹p. The units are e⁻/s on the assumed response scale. A TESS magnitude conversion and a correction for the 200 s exposure are unnecessary for testing recurrence.
+4. For all five excluded stars, scan 45–212 cycles/day at 0.008 cycles/day spacing in each 200 s sector. Estimate the quadrature noise by dividing the running median amplitude in 601 bins by √(2 ln 2). After the recurrent peak was seen in S64/S65, search their joined data with a 0.002 cycles/day grid. Fit a single sinusoid, search the residuals across the same band, and optimize both frequencies and all sine and cosine coefficients together. Each sector has a fixed weight given by the inverse variance of its extracted series. The table `errors.csv` reports linearized cluster-robust errors from 3 h, 6 h and 24 h blocks within this solution.
+5. For an approximate null scan, multiply each 6 h or 24 h block by a random sign. Retain cadence gaps and use the nearest affine cadence grid for the FFT (maximum time error 12.6 s). The maximum amplitude statistic is the modulus of the inverse-variance weighted FFT divided by √(Σw/2). Apply the identical grid and scaling to the real data and to 2,000 draws per test. Repeat on the residual series after subtracting the first fit. These checks are conditional on the selected target, masks, weights and first-peak subtraction. They do not calibrate the entire search.
+
+## Spatial and systematic checks
+
+- At fixed frequencies, let Q be the orthonormalized four-column design of sines and cosines and R the time × pixel residual array. Score each sky location as ‖Qᵀ R C⁻¹p‖²/(pᵀC⁻¹p). This gives the reduction of spatially whitened sum of squares. Compare all Gaia positions in the cone and fit a free location near the target. Assess radial scatter by fitting and subtracting the best common source, multiplying 6 h blocks of residual images by random signs, restoring the model and re-localizing 512 times on a 0.5 arcsec grid. These statistical radii omit response and registration systematics. `individual.csv` tests each peak separately after fitting out the other at every pixel.
+- Independently test a common image registration shift by fitting the TIC scene, a planar background and log-flux offsets for bright stars to the median image. Adopt approximate starting fluxes of 10^((20.44−T)/2.5) e⁻/s, soft-L1 residuals scaled by 20 e⁻/s + 2.5% of pixel flux, and regularize log-flux offsets on a scale of 0.25. Re-score all Gaia positions after applying the resulting shift. Color effects and response errors near the red star limit the interpretation of this test.
+- Null out the bright red star's response, background and response derivatives. In a separate extraction learn eight principal components from each of four simultaneous, nonoverlapping control stamps. Project their joint time basis out of each target pixel. Weight the resulting light with the local response divided by median pixel counts and repeat masking pixels brighter than 9,000 e⁻/s. `checks.csv` lists both fitted amplitudes and a local noise estimate from the median residual amplitude within ±6 cycles/day. Arbitrary motion and principal component templates have arbitrary amplitude units.
+- For each of the two sectors, inject 120 random-phase sinusoids at the target and 120 at the red neighbor, all at random frequencies across the search interval with an exposure-averaged semiamplitude of 1.5 e⁻/s. Recompute the temporal filter and covariance with the same masks. `transfer.csv` gives 5th, 50th and 95th percentiles of the extracted change divided by the injected amplitude. The same response model generates and measures each injection, so this test does not include PRF error.
+- The alias tests refit pairs around 432 ± f cycles/day with free amplitudes. The primary and control-based extractions disagree on the best branch. A shorter cadence is needed to resolve the physical period.
+
+TESS data are from NASA's Transiting Exoplanet Survey Satellite, archived at STScI. Gaia data are from ESA and the Gaia Data Processing and Analysis Consortium. The five precursor targets follow David Jiménez Alba's GALAH study on Skydex.
