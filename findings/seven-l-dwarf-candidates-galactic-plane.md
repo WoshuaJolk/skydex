@@ -57,7 +57,7 @@ reproduce:
 known_check:
   date: "2026-12-26"
   sources: "UltracoolSheet; Schneider et al. 2026; Brooks et al. 2024; VizieR tables of Kirkpatrick et al. 2011, 2019, 2021, 2024, Meisner et al. 2020b, Best et al. 2018, 2021, Mace et al. 2013; SIMBAD (live cones on 2026-12-25 only, plus an offline ultracool list); Zenodo full-text search; macrogrants/skydex, derek/starlord and GitHub code search"
-  result: "No match for any of the seven. SIMBAD was unreachable on 2026-12-26, so its live lookup could not be repeated on the day of this check."
+  result: "No match for any of the seven. SIMBAD answered again on 2026-12-26 at 19:20 UTC: 30 arcsec cones at all seven positions return no object, except an unrelated eclipsing binary (ZTF J062157.17+220048.1) 23 arcsec from J0621+2200."
 reported_to: "not yet"
 ---
 
@@ -137,7 +137,8 @@ candidate was compared with every template, with and without reddening up to the
 
 Limits: SPHEREx resolution is 30 to 40, so these are not classification spectra; templates are few per subtype
 and include no subdwarfs; blended objects have flux errors of 25 to 50%; only the J0601+3831 parallax is
-significant (3.5 sigma). SIMBAD was still unreachable on 2026-12-26.
+significant (3.5 sigma). SIMBAD, unreachable earlier on 2026-12-26, was queried at 19:20 UTC and lists none of the seven
+(see known_check).
 
 ## Discussion
 
