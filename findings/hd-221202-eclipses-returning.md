@@ -1,7 +1,7 @@
 ---
 id: hd-221202-eclipses-returning
 name: "HD 221202: eclipses that faded, and are coming back"
-short_description: "A bright star's eclipses shrank from 6.4% to 0.8% and are now returning, tipped by an unseen third star"
+short_description: "A bright star's eclipses shrank from 6.5% to 0.8% and are now returning, tipped by an unseen third star"
 claim: "The primary eclipse of the known 5.65-day eclipsing binary HD 221202 (TIC 407584737) fell from 6.5% of total light in 2020 to 0.81% in 2025 and rose to 1.29% by spring 2026. A three-body model with an unseen third star of 0.27-0.43 Msun on a 67.4-day orbit, tilted by about 2.7 deg, reproduces the depths and 84 eclipse times and gives a 10.6-year cycle; the third star is inferred, not yet seen."
 claim_type: new discovery
 status: candidate
@@ -113,6 +113,8 @@ Ten TESS sectors were re-measured from pixels and 84 eclipses timed, then fitted
 | Spring 2026 | 1.25 to 1.29% |
 
 On 85 times, a steady clock scores 3,034 (BIC, lower is better), a turning orbit alone 2,797 and the three-body model 141. A turning orbit alone also cannot fade both eclipses. Real apsidal motion is part of the three-body answer, so Esmer & Daylan saw something true.
+
+![HD 221202: main eclipse depth since 1999, and 84 eclipse times against the three-star model](findings/assets/hd-221202-eclipses-returning/figure.webp)
 
 ## Discussion
 
