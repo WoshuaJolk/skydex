@@ -1,0 +1,7 @@
+{
+ "body": "2026 FZ35",
+ "p": 5,
+ "q": 2,
+ "positions": "../../../../code/2026-fz35-precovery/2026_FZ35_nbody_residuals.csv",
+ "summary": "../../../../code/2026-fz35-precovery/summary.json"
+}

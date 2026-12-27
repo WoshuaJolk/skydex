@@ -1,0 +1,7 @@
+{
+ "body": "2025 NE552",
+ "p": 7,
+ "q": 3,
+ "positions": "../../../../code/2025-ne552-precovery/2025_NE552_nbody_residuals.csv",
+ "summary": "../../../../code/2025-ne552-precovery/summary.json"
+}
