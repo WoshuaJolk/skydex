@@ -1,4 +1,4 @@
-"""Fit one Saturn-centred orbit to the 2019, 2020 and 2023 positions, then leave each year out in turn.
+"""Fit one Saturn-centred orbit to the 2004 to 2023 positions, then leave each season out in turn.
 
 Usage: python3 moon_fit.py positions.csv
 Needs numpy, scipy, astropy, jplephem and skyfield-data (which carries JPL DE421).
@@ -38,7 +38,7 @@ def earth(t):
     return body(3, t) + K[3, 399].compute(np.asarray(t, float))[:3] / AU
 
 
-_g = np.arange(2458300.0, 2460300.0)
+_g = np.arange(2453300.0, 2460300.0)
 _s = body(6, _g)
 SUN = CubicSpline(_g, (body(10, _g) - _s).T)
 JUP = CubicSpline(_g, (body(5, _g) - _s).T)
@@ -115,8 +115,8 @@ def main():
     print("%d positions, chi2 %.1f for %d degrees of freedom" % (len(R), 2 * s.cost, 2 * len(R) - 6))
     print("osculating at JD %.2f TDB: a %.3f million km, e %.4f, i %.2f deg (ecliptic)" % ((T0,) + elements(s.x)))
     show(R, dx, dy)
-    for y in ("2019", "2020", "2023"):
-        keep, test = Data([r for r in R if r["date_utc"][:4] != y]), Data([r for r in R if r["date_utc"][:4] == y])
+    for y, Y in (("2004 to 2007", ("2004", "2006", "2007")), ("2019", ("2019",)), ("2020", ("2020",)), ("2023", ("2023",))):
+        keep, test = Data([r for r in R if r["date_utc"][:4] not in Y]), Data([r for r in R if r["date_utc"][:4] in Y])
         h = fit(keep, s.x, T0)
         dx, dy = residuals(h.x, test, T0)
         print("fit without %s: chi2 %.1f; measured minus predicted for %s:" % (y, 2 * h.cost, y))

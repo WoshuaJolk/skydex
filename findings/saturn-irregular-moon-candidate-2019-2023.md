@@ -1,11 +1,11 @@
 ---
 id: saturn-irregular-moon-candidate-2019-2023
-name: Possible new moon of Saturn, seen in 2019, 2020 and 2023
-short_description: A faint dot circling Saturn backwards, found by adding up public telescope pictures from three different
-  years
-claim: Added-up CFHT images show an unlisted object of about magnitude 26.5 on 12 nights in 2019, 2020 and 2023. One Saturn-centred
-  orbit fits every measured position, with a 17.95 million km, e 0.100 and i 165.7 degrees, so it is probably an irregular
-  moon that has not been announced.
+name: Possible new moon of Saturn, seen from 2004 to 2023
+short_description: A faint dot circling Saturn backwards, found by adding up public telescope pictures from two telescopes
+  over nearly 19 years
+claim: Added-up images from CFHT and Subaru show an unlisted object of about magnitude 26.5 on 17 nights between December
+  2004 and September 2023. One Saturn-centred orbit fits every measured position, with a 17.95 million km, e 0.100 and i
+  165.7 degrees, so it is probably an irregular moon that has not been announced.
 claim_type: archival candidate
 status: candidate
 kind: Irregular satellite of Saturn
@@ -19,6 +19,8 @@ discovered_date: '2026-12-27'
 viewer: data-plot
 images:
   cutouts:
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2004-2007.webp
+    label: Subaru · Dec 2004 to Feb 2007 · 35 exposures
   - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2019-07-01.webp
     label: CFHT · 1st Jul 2019 · 44 exposures
   - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2019-07-02.webp
@@ -27,8 +29,6 @@ images:
     label: CFHT · 23rd to 27th Aug 2019 · 141 exposures
   - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2020-06-28.webp
     label: CFHT · 28th Jun 2020 · 44 exposures
-  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2020-07-20.webp
-    label: CFHT · 20th Jul 2020 · 46 exposures
   - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-08-15.webp
     label: CFHT · 15th Aug 2023 · 44 exposures
   - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-08-21.webp
@@ -49,8 +49,8 @@ summary_rows:
   value: a 17.95 million km · e 0.100 · i 165.7°
   dim: period about 898 days, retrograde
 - label: seen
-  value: 12 nights in three years
-  dim: 1st July 2019 to 18th September 2023
+  value: 17 nights over nearly 19 years
+  dim: 12th December 2004 to 18th September 2023, two telescopes
 - label: brightness
   value: about magnitude 26.5
   dim: roughly 2 to 3 km across if as dark as similar moons
@@ -63,56 +63,70 @@ viewer_data:
     x_label: East residual (arcsec)
     y_label: North residual (arcsec)
     series:
+    - label: 2004 to 2007 Subaru stacks
+      color: '#be185d'
+      points:
+      - - 0
+        - 0.12
+      - - -0.06
+        - -0.02
+      - - 0.04
+        - -0.05
+      - - 0.05
+        - 0.06
+      - - 0.09
+        - -0.18
     - label: 2019 CFHT stacks
       color: '#d97706'
       points:
       - - -0.07
-        - 0.25
+        - 0.27
       - - -0.01
-        - 0.07
+        - 0.09
       - - 0.12
-        - -0.03
+        - -0.02
       - - -0.15
         - -0.36
     - label: 2020 CFHT stacks
       color: '#0f766e'
       points:
-      - - -0.02
-        - -0.13
-      - - -0.03
-        - 0.05
-      - - -0.02
-        - 0.24
-      - - -0.22
-        - -0.13
+      - - 0
+        - -0.14
+      - - -0.01
+        - 0.04
+      - - 0
+        - 0.23
+      - - -0.2
+        - -0.14
     - label: 2023 CFHT stacks
       color: '#1d4ed8'
       points:
-      - - -0.03
+      - - -0.02
         - -0.17
-      - - 0.08
+      - - 0.09
         - 0.19
-      - - -0.08
-        - 0.15
-      - - 0.05
-        - 0.03
+      - - -0.07
+        - 0.16
+      - - 0.06
+        - 0.04
 reproduce:
   command: python3 findings/code/saturn-irregular-moon-candidate-2019-2023/moon_fit.py findings/code/saturn-irregular-moon-candidate-2019-2023/positions.csv
   files:
   - path: findings/code/saturn-irregular-moon-candidate-2019-2023/moon_fit.py
-    label: Saturn-centred fit, then each year left out in turn
+    label: Saturn-centred fit, then each season left out in turn
   - path: findings/code/saturn-irregular-moon-candidate-2019-2023/positions.csv
     label: Every position used, with errors, exposures and signal-to-noise
-  data_inputs: CFHT MegaCam images from the Canadian Astronomy Data Centre; Gaia DR3; JPL DE421
+  data_inputs: CFHT MegaCam and Subaru Suprime-Cam images from the Canadian Astronomy Data Centre; Gaia DR3; JPL DE421
 credit:
   observed_by: CFHT MegaCam programmes led by M. Alexandersen, E. Ashton and J.-M. Petit in 2019-20; the CFHT Saturn moon
-    teams in 2023
+    teams in 2023; Subaru Suprime-Cam observers in 2004-07 (station 568)
   measured_by: Paul Friend, with analysis by Claude (Anthropic)
   found_by: Paul Friend, with analysis by Claude (Anthropic), in a stacked search of public images
 data:
-  survey: CFHT MegaCam
+  survey: CFHT MegaCam; Subaru Suprime-Cam
   release: public images from CADC
-  usage_rules: Public archive data. Credit the original observers, CFHT and the Canadian Astronomy Data Centre.
+  usage_rules: Public archive data. Credit the original observers, CFHT, the Subaru Telescope and the Canadian Astronomy
+    Data Centre.
 known_check:
   date: '2026-12-27'
   sources:
@@ -129,7 +143,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-This looks like a small moon of Saturn that isn't on the official list. It's too faint to see in any single picture. It shows up when dozens of pictures from one night are lined up on Saturn's motion and added together. I first found it in pictures from 2023, then in 2020, then in 2019 at the place the orbit predicted.
+This looks like a small moon of Saturn that isn't on the official list. It's too faint to see in any single picture. It shows up when dozens of pictures from one night are lined up on Saturn's motion and added together. I first found it in pictures from 2023, then in 2020, then in 2019 at the place the orbit predicted. It's also in pictures from another telescope, Subaru, taken between 2004 and 2007.
 
 ## Introduction
 
@@ -141,38 +155,48 @@ I calibrated about 45 exposures from each night against Gaia DR3, removed the st
 
 To see how often chance would give the same answer, I repeated the 2019 search at 300 deliberately wrong positions, and added fake moons of the same brightness.
 
+Last, I used the orbit from 2019 to 2023 to look in Subaru Suprime-Cam pictures from December 2004 to February 2007. I added up 35 exposures from ten nights along the predicted path, and repeated that at 1,000 wrong positions.
+
 ## Results
 
-| Night (UTC) | Exposures | Signal-to-noise | Miss from the fitted orbit, east and north (arcsec) |
-|---|---|---|---|
-| 1st July 2019 | 44 | 5.0 | -0.07, +0.25 |
-| 2nd July 2019 | 44 | 5.4 | -0.01, +0.07 |
-| 26th August 2019 | 52 | 2.5 | +0.12, -0.03 |
-| 27th August 2019 | 44 | 3.2 | -0.15, -0.36 |
-| 27th June 2020 | 44 | 3.9 | -0.02, -0.13 |
-| 28th June 2020 | 44 | 8.1 | -0.03, +0.05 |
-| 20th July 2020 | 46 | 4.1 | -0.02, +0.24 |
-| 16th August 2020 | 29 | 2.7 | -0.22, -0.13 |
-| 15th August 2023 | 44 | 9.9 | -0.03, -0.17 |
-| 21st August 2023 | 44 | 6.5 | +0.08, +0.19 |
-| 15th September 2023 | 45 | 6.7 | -0.08, +0.15 |
-| 18th September 2023 | 45 | 7.3 | +0.05, +0.03 |
+| Night (UTC) | Telescope | Exposures | Signal-to-noise | Miss from the fitted orbit, east and north (arcsec) |
+|---|---|---|---|---|
+| 12th December 2004 | Subaru | 6 | 3.2 | +0.00, +0.12 |
+| 13th December 2004 | Subaru | 3 | 2.7 | -0.06, -0.02 |
+| 5th January 2006 | Subaru | 3 | 3.4 | +0.04, -0.05 |
+| 1st February 2006 | Subaru | 3 | 4.2 | +0.05, +0.06 |
+| 20th February 2007 | Subaru | 5 | 3.3 | +0.09, -0.18 |
+| 1st July 2019 | CFHT | 44 | 5.0 | -0.07, +0.27 |
+| 2nd July 2019 | CFHT | 44 | 5.4 | -0.01, +0.09 |
+| 26th August 2019 | CFHT | 52 | 2.5 | +0.12, -0.02 |
+| 27th August 2019 | CFHT | 44 | 3.2 | -0.15, -0.36 |
+| 27th June 2020 | CFHT | 44 | 3.9 | +0.00, -0.14 |
+| 28th June 2020 | CFHT | 44 | 8.1 | -0.01, +0.04 |
+| 20th July 2020 | CFHT | 46 | 4.1 | +0.00, +0.23 |
+| 16th August 2020 | CFHT | 29 | 2.7 | -0.20, -0.14 |
+| 15th August 2023 | CFHT | 44 | 9.9 | -0.02, -0.17 |
+| 21st August 2023 | CFHT | 44 | 6.5 | +0.09, +0.19 |
+| 15th September 2023 | CFHT | 45 | 6.7 | -0.07, +0.16 |
+| 18th September 2023 | CFHT | 45 | 7.3 | +0.06, +0.04 |
 
-- **Whole fit:** chi-squared 10.8 for 18 degrees of freedom, using 12 positions.
+- **Whole fit:** chi-squared 11.9 for 28 degrees of freedom, using 17 positions.
 - **2019 as a test:** the orbit from 2020 and 2023 alone missed the 2019 places by 12 to 19 arcsec, against an expected error of about 11 to 18.
 - **2019 nights together:** signal-to-noise 8.0. The best of 300 wrong positions reached 5.4.
+- **2004 to 2007 as a test:** the orbit from 2019 to 2023 alone predicts the Subaru places to within 0.2 arcsec. All 35 exposures together give signal-to-noise 8.4. The best of 1,000 wrong positions reached 4.1.
 - **Blind test:** a mistake in my set-up left 2nd July 2019 out of the first 2019 search. After fixing it, and before looking at that night, I used the other nights to fix the exact spot. The object was there, within one 0.37 arcsec pixel, at signal-to-noise 5.6. None of 2,847 random spots on that night reached it.
 
 ## Discussion
 
 The object goes round Saturn backwards at a distance shared by many of Saturn's small outer moons, so nothing about the orbit is unusual.
 
-Several nights are weak on their own. 26th August 2019 and 16th August 2020 are below signal-to-noise 3, and I included them only because the orbit says where to look. On 29th August and 3rd September 2019 the spot was hidden by brighter stars. On 24th and 25th October 2019 there were only 14 and 19 exposures, which gave signal-to-noise of about 0 and 1 where roughly 2 was expected.
+Several nights are weak on their own. 26th August 2019 and 16th August 2020 are below signal-to-noise 3, and I included them only because the orbit says where to look. Five of the ten Subaru nights were too weak to measure on their own, so they aren't in the table or the fit. On 29th August and 3rd September 2019 the spot was hidden by brighter stars. On 24th and 25th October 2019 there were only 14 and 19 exposures, which gave signal-to-noise of about 0 and 1 where roughly 2 was expected.
 
-The teams that took these pictures may already know about this object. A mailing list post in April 2025 mentioned ten candidate moons fainter than magnitude 26 that had been submitted but not announced. I can't see that list, so I can't rule out that this is one of them. If it is, the discovery is theirs.
+The teams that took the CFHT pictures may already know about this object. A mailing list post in April 2025 mentioned ten candidate moons fainter than magnitude 26 that had been submitted but not announced. I can't see that list, so I can't rule out that this is one of them. If it is, the discovery is theirs.
 
-This hasn't been reported to the Minor Planet Center yet. Its guidance for archive pictures asks for positions from single exposures, and this object can't be seen in one. Other moons of Saturn found by adding exposures together have been announced, though, so the next step is to ask the Center how it would like this one reported.
+No positions have been submitted to the Minor Planet Center yet. Its guidance for archive pictures asks for positions from single exposures, and this object can't be seen in one. Other moons of Saturn found by adding exposures together have been announced, though, so on 27th December 2026 I asked the Center how it would like this one reported.
+
+The object is about twice as bright in the Subaru stacks as in the CFHT ones. Saturn was closer in 2004 to 2007, which explains a factor of about 1.5. I haven't explained the rest, though the uncertainty is large.
 
 ## Acknowledgements
 
-Thank you to the observing teams at CFHT, and to the Canadian Astronomy Data Centre for keeping the images public.
+Thank you to the observing teams at CFHT and the Subaru Telescope, and to the Canadian Astronomy Data Centre for keeping the images public.
