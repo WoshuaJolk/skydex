@@ -1,0 +1,5 @@
+night,expected_sn,measured_sn,orbit_used,note
+2015-06-20,8.3,8.8,fit without June 2015,night was used in the original link
+2015-06-21,3.2,3.0,fit without June 2015,night was used in the original link
+2015-06-23,4.3,4.9,fit without June 2015,night was used in the original link
+2018-05-11,7.8,7.9,fit to 2015-2016 only,night chosen in advance and never used in the link
