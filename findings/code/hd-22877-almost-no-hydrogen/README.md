@@ -17,4 +17,73 @@
 
 **Taken from our study, not recalculated here:** the test of the rule on known stars (45 of 49 recognized, none of 181 others), the 107 ordinary carbon stars, the judge without names, the expected wrong ones for each kind of star, the search for falls in old light.
 
+## Details that didn't fit on the page
+
+None of the numbers from here on is recalculated by `numbers.py`. They come from our study.
+
+**How the lines were measured.** The missing light is the light below a straight line between two pieces of spectrum beside the line, at the star's own speed, in tenths of a nanometer. A carbon mark counted if HD 22877 lay above all 12 ordinary stars and above twice their middle value on all three nights.
+
+| Line, nanometers | Measured from, to | Beside it |
+|---|---|---|
+| hydrogen 656.28 | 1.0 to each side | 653.5 to 655.0, 657.6 to 659.1 |
+| hydrogen 486.13 | 1.0 to each side | 484.0 to 485.0, 487.3 to 488.3 |
+| carbon 505.22 | 504.77 to 505.67 | 504.0 to 504.6, 505.8 to 506.4 |
+| carbon 538.03 | 537.58 to 538.48 | 537.2 to 537.5, 538.6 to 538.9 |
+| carbon, six lines near 711 | 711.0 to 712.1 | 709.9 to 710.9, 712.5 to 713.3 |
+| carbon 833.51 | 833.06 to 833.96 | 832.3 to 832.9, 834.1 to 834.7 |
+
+- A fifth carbon line at 658.76 was seen first and is therefore only told: 0.27, 0.25 and 0.25 against at most 0.21 in ordinary stars.
+- With the reader's windows hydrogen at 434 and 410 nanometers is weaker than in all 12 ordinary stars, too. At 486 the wider window gives 1.83 to 1.88 against 1.72 to 4.11, though the picture shows no dip at the line itself.
+- Carbon bands: the two bands of NSV 11154 let through 0.26 and 0.38 of the light, those of HD 22877 0.80 and 0.87, those of ordinary stars 0.96 to 1.00 and 0.91 to 1.00. Lines of magnesium lie at the same place.
+- CH band at 430 nanometers: single lines, but not the broad band of the ordinary stars. We had fixed no measure for it, so this is only told.
+
+**The list and the rule.**
+- The table is a neural network's (Palicio et al. 2026, arXiv:2612.03724). Its authors recommend ESA's main table instead. We used it because its error is the signpost: in the half of the known stars with which we built the rule, 18 of 36 soot stars and 7 of 16 dustless sisters have a metal value above 0.8, and none of 183 others.
+- By our limits only one of the 12 could be a DY Persei star, J17585400-2936008.
+- The judge without names was less certain about four finds, among them J18015465-2814338 and J19114080+1620417.
+- The 107 ordinary carbon stars: the closest scores -8.6, a star passes above 0, and the six cooler finds have 27.6.
+- A second way of judging, by a reader: it compares each spectrum with 453 known stars, without our rule. 97 of 106 stars almost without hydrogen landed among their own kind, and 1 of 347 others. The 12 finds score 1.56 to 3.95 (1 means equally close to both kinds), ordinary carbon stars up to 1.46. With the 107 carbon stars added the six cooler finds score 1.57 to 2.92 and the warm carbon stars at most 0.54. The same spectra, no mark set beforehand.
+- Broad wings of the calcium lines: all six cooler finds have them (0.08 to 0.17), none of the 88 warm carbon stars does (at most 0.04). The 19 others reach 0.08, and ordinary stars rich in hydrogen can have broad wings, too. Looked up afterwards, no mark.
+- J18153336-2135032, J18192465-2001477 and J19114080+1620417 are redder than nine of ten of the warm carbon stars.
+
+**How many are wrong, how many are missing.**
+- 17 in 100 is 1.4 of the eight finds that no list explained: the six and the two close doubles. Half of it comes from the listed spotted star alone. Without it 12 in 100, with OGLE's red giant 19 in 100.
+- The second carbon test hides one weakness: a deep band leaves little light and so a large error. All three ordinary carbon stars in it lie far above the limit, but their errors were too large to count.
+- About 7 in 100 calls of "carbon" by the second carbon test would be wrong, at most 22.
+- If the finds are of the known kind, the catalog lacks about 18 such stars (8 to 38) bright enough for a good Gaia spectrum. With the listed carbon stars 25 (12 to 49). This way finds about 4 in 10 of them.
+
+**Close doubles, "can't tell".** J17585400-2936008: Gaia sees two stars 0.6 arcseconds apart, so the spectrum can hold light of both. It has warm dust, and in Gaia's light it fell from 12.1 to 13.2. J18363760-1456027: its light jumps between 13.02 and 13.21 with nothing in between, as it does when a second star stands very close.
+
+**Dust.** K minus W3 (the brightness at 2.2 against 12 micrometers) is 2.18 for HD 22877 and at most 1.86 for 31 known sisters without dust. J18192465-2001477 has 3.30, J17585400-2936008 3.39, J18105610-3014256 1.35. HD 22877 was seen by IRAS (0.30 jansky at 12 micrometers), MSX (0.94 near 8), AKARI (0.57 at 9, 0.26 at 18) and WISE. More on the change:
+- AKARI against WISE gives 1.38 times, and none of 541 steady stars is as far off. That is a hint only: a hump of light near 8 micrometers that never changed can make it.
+- Among the 40 known soot stars the middle of 1996 against 2006 lies at 1.12, and six stand as high as HD 22877. Among steady stars with as much dust the chance is 4.5 in 100, over our limit of 1.
+- Steady spectra of odd shape reach 1.09 to 1.27 in our sums, we see 1.57. If 1.25 of that were shape, 1.2 in 100 steady stars would be as far off, outside the limit.
+- Two neighbors within 60 arcseconds give under 1% of the light. The Pleiades with their clouds are 1.5 degrees away, and 3 of 11 stars within 6 degrees disagree between MSX and AKARI.
+- A reader counted again from the lists: 884 steady stars, 1.57 times, two as far off.
+- Two mistakes on the way, both with the filter curves: we first took the filters for boxes, then multiplied AKARI's curve by the wavelength twice. The measured values never changed.
+
+**Speeds.**
+- The 12 speeds were taken on 11 visits over 4.6 years. The two of 2018 lie 3 km/s above the others. The scatter is 3.2 times what the errors allow, 4.2 for a usual soot star. It changes its light a little every 19 to 26 days.
+- "Double" also has to beat any rhythm of 10 to 50 days. The nights of LAMOST differ by 5 and 0 km/s.
+- By the rule alone a partner like the known ones would hide in 2.5 of 100 cases, as quiet as the star really is in 0.1. A partner lighter than about 0.1 Suns with rounds below 1,000 days, or lighter than about 0.3 Suns with eleven years, could stay hidden.
+- Three known doubles were called quiet. We didn't look into them. The planted orbits were added to finished speeds, so they don't show that Gaia reads a real shift in so odd a spectrum.
+- DY Centauri, a hydrogen-poor star, had a partner reported in 2012 (arXiv:1210.4199). Spectra of 2020 didn't confirm it (arXiv:2002.03931).
+- Gaia's third release: middle speed -40.7 km/s, range 3 km/s, no partner marked.
+
+**Which lists could have the twelve stars.**
+
+| List | Reaches the places? | Worth of its silence |
+|---|---|---|
+| Known soot stars and sisters (Tisserand et al. 2022 and November 2026, Crawford et al. 2022) | whole sky | collections of what was found, not searches of every star |
+| Carbon stars (III/227), VSX, GCVS, Skiff's spectral types | whole sky | the same. Of 137 bright warm carbon stars only 7 stand in III/227 |
+| Helium stars, hot subdwarfs, stripped double stars | whole sky | the same |
+| Gaia's labels | whole sky | none that we know of for missing hydrogen. Its labels by spectrum (third release) call HD 22877 and the two CD stars F, J18192465-2001477 a carbon star. Its labels for changing stars know soot stars (type RCB, 153 stars picked by eye, Rimoldini et al. 2023, arXiv:2211.17238), but steady sisters are not what they look for |
+| OGLE | the center and two thirds of the disk of the Milky Way and the Magellanic Clouds (Udalski et al. 2015, arXiv:1504.05966). HD 22877 is 24 degrees off the disk | lists J18015465-2814338 as a small red giant, says nothing about HD 22877 |
+| ESO's archive | only what somebody pointed at | no spectrograph at Paranal or La Silla was pointed at one of the 12 |
+| Spitzer's source list | only pointed pictures | nothing at HD 22877, which says nothing |
+| OpenAlex, 33 forms of the names | papers by title and abstract | none |
+| SIMBAD, GALAH's spectra, one paper of November 2026 (aa62934-26, perhaps the printed form of arXiv:2610.37404, which names none of the twelve) | | not asked or closed to programs |
+
+**The list of 1972** (bibcode 1972POAN....2...59S): seven of its 3,143 stars are labeled "Ge" in some form, among them CD-55 7274, CD-51 11237 and J19444060-3454422, a known sister without dust. We looked after the finds were known, so the overlap has no chance number.
+
 **Credits.** This work uses data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC). LAMOST (Guoshoujing Telescope) is operated by the National Astronomical Observatories, Chinese Academy of Sciences. Also used: 2MASS, WISE, ASAS, APPLAUSE, VizieR and VSX. The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text, tables and chart CC BY 4.0, program Apache 2.0.
