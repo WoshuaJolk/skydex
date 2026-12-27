@@ -2,11 +2,10 @@
 id: gaia-false-quasar-redshift-luminous-stars
 name: 'Four luminous stars in nearby galaxies that Gaia had given false quasar redshifts'
 short_description: False quasar redshifts in Gaia led to luminous stars in four galaxies, three with strong hydrogen light, one brightening
-claim: 'Four luminous stars in nearby galaxies stand in Gaia DR3''s list of quasar candidates with a false redshift near 4.36, most likely from hydrogen light read as that of a quasar. Public spectra show strong hydrogen emission from the stars in NGC 253, NGC 300 and NGC 5023; their nitrogen and doubly ionised oxygen lines are together too weak for an ordinary nebula. The one in NGC 1313, listed as a likely young star cluster in 2004, brightened by about 0.8 mag from 2003 to 2016 in Hubble images; we found no reduced spectrum of it. They are candidates for luminous blue variables, B[e] supergiants, yellow hypergiants or, in NGC 300, a cool Wolf-Rayet star. Three were already massive-star candidates from their colours. The one in NGC 300 was also published as a variable star in 2004, among a few stars discussed as possible luminous blue variables or yellow hypergiants, and was a target of an ESO programme on such stars in 2013.'
-claim_type: 'candidate: new reading of catalogued sources (novelty provisional, SIMBAD was offline on 2026-12-26)'
-kind: luminous emission-line star candidates
+claim: 'Four luminous stars in nearby galaxies stand in Gaia DR3''s list of quasar candidates with a false redshift near 4.36. Josh Ludan had shown before us why Gaia gives such values to luminous stars with strong hydrogen light. Public spectra show strong hydrogen emission (Hα 11 to 17 times the starlight) from the stars in NGC 253, NGC 300 and NGC 5023; their nitrogen and doubly ionised oxygen lines are together too weak for an ordinary nebula. The one in NGC 1313, listed as a likely young star cluster in 2004, brightened by about 0.8 mag from 2003 to 2016 in Hubble images; we found no reduced spectrum of it. Which kind of luminous star they are is open, and a small cluster around each is not excluded. Three were already massive-star candidates from their colours. The one in NGC 300 was also published as a variable star in 2004, among a few stars discussed as possible luminous blue variables or yellow hypergiants, and was a target of an ESO programme on such stars in 2013.'
+claim_type: 'measurement: hydrogen emission of three catalogued sources and brightening of a fourth, in public data (novelty provisional, SIMBAD was offline on 2026-12-26)'
+kind: luminous stars in nearby galaxies, three with strong hydrogen emission
 uat:
-- Luminous blue variable stars
 - Massive stars
 - Emission line stars
 - Quasars
@@ -127,3 +126,6 @@ From infrared colours alone, Maravelias et al. (2026) had sorted the star in NGC
 - The star in NGC 5023 shows no swings so far: in Gaia DR4 its yearly median stayed within 0.03 mag from 2014 to 2019. A luminous blue variable can rest that long, but this is no evidence for one.
 - We found no reduced spectrum of the star in NGC 1313. That it shines in hydrogen is inferred from Gaia's false redshift. That it belongs to the galaxy is inferred from its place, its colours and Gaia, which measures no parallax (0.05 ± 0.11 mas) and hardly any motion (0.14 mas per year). Its two Hubble filters differ, which adds about 0.1 mag of doubt.
 - Absolute magnitudes use distances from Karachentsev et al. (2013), without dust.
+
+## Corrections
+- 2026-12-27: The claim now states only what was measured and leaves the kind of star open; the tag for luminous blue variables is gone. It also names Josh Ludan, who explained such false redshifts first. The measurements are unchanged.

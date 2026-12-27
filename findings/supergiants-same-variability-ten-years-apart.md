@@ -2,7 +2,7 @@
 id: supergiants-same-variability-ten-years-apart
 name: 'Magellanic red supergiants that varied strongly in Gaia (2014-2020) also tended to vary strongly in 2000-2009'
 short_description: Magellanic red supergiants that vary strongly in Gaia also tended to vary strongly ten years earlier
-claim: 'Red supergiants of the Magellanic Clouds that varied strongly in Gaia DR4 (2014 to 2020) also tended to vary strongly in V in ASAS-3 (2000 to 2009). Among 117 stars the rank correlation between the two scatters is 0.71 ± 0.06, and 0.62 ± 0.07 at fixed brightness, colour and Cloud. Of 45 stars that faded by 0.5 mag or more in Gaia, 20 had faded by 0.7 mag or more in V in the earlier years, against 10 of 72 matched stars with Gaia fades under 0.35 mag. This looks like lasting overall variability. It is not evidence that single great dimmings, like that of Betelgeuse, repeat. We looked up 20 stars that Skydex entries list for fades in Gaia and that ASAS-3 measured well enough: ten had an earlier V fade of 0.7 mag or more and ten did not.'
+claim: 'Red supergiants of the Magellanic Clouds that varied strongly in Gaia DR4 (2014 to 2020) also tended to vary strongly in V in ASAS-3 (2000 to 2009). Among 117 stars the rank correlation between the two scatters is 0.71 ± 0.06, and 0.62 ± 0.07 at fixed brightness, colour and Cloud (0.41 to 0.60 in four wider apertures, which take in more light of neighbours). Of 45 stars that faded by 0.5 mag or more in Gaia, 20 had faded by 0.7 mag or more in V in the earlier years, against 10 of 72 matched stars with Gaia fades under 0.35 mag. This looks like lasting overall variability. It is not evidence that single great dimmings, like that of Betelgeuse, repeat. We looked up 20 stars that Skydex entries list for fades in Gaia and that ASAS-3 measured well enough: ten had an earlier V fade of 0.7 mag or more and ten did not. That such stars vary strongly was known (Szczygiel et al. 2010, Yang and Jiang 2011); the question comes from a Skydex entry by Joshua Wolk.'
 claim_type: measurement
 kind: long-term variability of red supergiants
 hunt: episodic-mass-ejections-massive-stars
@@ -116,5 +116,9 @@ ASAS-3 is a sky survey with small telescopes in Chile; we use its measurements i
 - Before this test we compared 24 stars on old Harvard plates and found no difference: 18 fades of 0.6 mag or more in 102 star-years for 11 stars with known fades, 17 in 123 for 13 comparison stars. The sample is too small to exclude one (ratio of rates 1.3, 95% range about 0.5 to 3).
 - Among the faders alone the two scatters are not clearly linked (0.23, p = 0.13); among the comparison stars alone they are (0.75).
 - [W60] B90, described as a more massive Betelgeuse by Munoz-Sanchez et al. (2024), is a comparison star here (Gaia fade 0.34 mag): the three dimmings of about 1 mag that they found, with minima in 1999, 2011 and 2022, fall outside both periods. [W60] A80 and [W60] C2 are missing from our star list.
-- Stars with Gaia fades of 0.35 to 0.5 mag were left out. ASAS-3 pixels are about 15 arcsec wide, so neighbours can dilute fades.
+- Stars with Gaia fades of 0.35 to 0.5 mag were left out. ASAS-3 pixels are about 15 arcsec wide, so neighbours can dilute fades. The page uses the smallest of five apertures; in the wider ones the correlation at fixed brightness, colour and Cloud is 0.60, 0.57, 0.49 and 0.41, not 0.62.
 - PMMR 116 and HV 1004 are known semiregular variables (455 days; 555 or 750 days). These minima may be ordinary deep cycles.
+
+## Corrections
+
+- 2026-12-27: The claim now names earlier work and the entry from which the question comes, and the claim and limits give the correlation in the wider apertures (before only in the README). The measurements are unchanged.

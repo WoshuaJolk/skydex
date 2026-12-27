@@ -5,7 +5,7 @@ title: The gas of J123905-022950 and most of the gas of J130810+044441 lies on g
 kind: correction
 author: Haden Wasserbaech (@spartanhaden)
 date: '2026-12-27'
-summary: WALLABY's own gas maps show J123905-022950 as two patches, one on each of two galaxies, and J130810+044441 peaking on a third. The listed positions fall between the patches. All three galaxies have DESI and SDSS velocities within 60 km/s of the gas.
+summary: WALLABY's own gas maps show J123905-022950 as two patches, one on each of two galaxies, and J130810+044441 peaking on a third; all three move with the gas to within 50 km/s. WALLABY's catalogue had already called the first a galaxy pair, Perron-Cormier et al. (2025) the second.
 reproduce:
   command: cd findings/followups/tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies/code/gas-lies-on-galaxies/ && python3 check.py
   files:
@@ -56,3 +56,6 @@ Two of the three objects are not starless clouds.
 The WALLABY team marked J123905-022950 "Close galaxy pair" in its catalogue (comment by T. Westmeier). Perron-Cormier et al. (2025, AJ 169, 114) name J130810+044441 as a pair of galaxies found as one source. FASHI DR1 matches the first to CGCG 014-089 (as PGC 042308), and ALFALFA matches the second to its galaxy (AGC 232839). New here are the measurements above and the link to this entry. We found no earlier correction in Skydex, GitHub, ADS, arXiv or Zenodo (26 and 27 December 2026); SIMBAD was offline.
 
 Measured by Haden Wasserbaech, working with Claude AI agents. Data: WALLABY (Koribalski et al. 2020; Westmeier et al. 2022; Murugeshan et al. 2024), observed with ASKAP, which CSIRO runs on Wajarri Yamaji land; maps from the Canadian Astronomy Data Centre, operated by the National Research Council of Canada with the support of the Canadian Space Agency. DESI DR1 (DESI Collaboration 2026, AJ 171, 285; CC BY 4.0); SDSS; Legacy Surveys / D. Lang (Perimeter Institute); Astro Data Lab and SPARCL at NSF NOIRLab; NED; FASHI (Zhang et al. 2024); ALFALFA (Haynes et al. 2018).
+
+## Corrections
+- 2026-12-27: The summary now says who had already called the two objects galaxy pairs. Before, this stood only under "Already known". The measurements are unchanged.
