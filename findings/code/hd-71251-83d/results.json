@@ -1,0 +1,296 @@
+{
+ "spectra": {
+  "all": 163,
+  "of_another_star": 0,
+  "too_noisy": 1,
+  "nights": 152,
+  "nights_per_state": [
+   30,
+   23,
+   99
+  ],
+  "first": 2451964.66,
+  "last": 2460676.75,
+  "median_error_ms": 5.2
+ },
+ "blind_search": {
+  "strongest": [
+   [
+    83.13,
+    0.647
+   ],
+   [
+    107.6,
+    0.267
+   ],
+   [
+    67.73,
+    0.265
+   ]
+  ],
+  "shuffled_median_and_largest": [
+   0.127,
+   0.209
+  ],
+  "second": [
+   [
+    4426.85,
+    0.44
+   ],
+   [
+    1814.51,
+    0.194
+   ]
+  ],
+  "second_shuffled_largest": 0.214,
+  "second_shuffled_as_strong": 0,
+  "third": [
+   [
+    27.19,
+    0.189
+   ],
+   [
+    6.53,
+    0.133
+   ],
+   [
+    31.44,
+    0.126
+   ]
+  ],
+  "third_shuffled_largest": 0.186,
+  "third_shuffled_as_strong": 0,
+  "after_removing_the_long_signal": {
+   "real": 0.721,
+   "year_alias_67_75": 0.311,
+   "year_alias_107_71": 0.277,
+   "month_alias_21_79": 0.024,
+   "month_alias_45_78": 0.025
+  }
+ },
+ "bic": {
+  "none": 1177.2,
+  "one": 1038.5,
+  "trend": 1032.2,
+  "two": 958.6
+ },
+ "inner_planet": {
+  "period_d": [
+   83.182,
+   0.028
+  ],
+  "half_size_ms": [
+   29.4,
+   1.5
+  ],
+  "eccentricity": [
+   0.11,
+   0.05
+  ],
+  "eccentricity_below_95": 0.19,
+  "least_mass_jupiter": [
+   0.58,
+   0.04
+  ],
+  "distance_au": [
+   0.359,
+   0.008
+  ],
+  "light_earth": 3.5,
+  "in_front_of_star_bjd": [
+   2457537.39,
+   1.16
+  ]
+ },
+ "long_signal": {
+  "period_d": [
+   4230,
+   4127,
+   4344
+  ],
+  "half_size_ms": [
+   19.4,
+   1.8
+  ],
+  "least_mass_jupiter": [
+   1.43,
+   0.14
+  ],
+  "distance_au": [
+   4.9,
+   0.1
+  ]
+ },
+ "noise_ms": [
+  16.0,
+  8.6,
+  9.5
+ ],
+ "states": [
+  {
+   "nights": 30,
+   "years": "2001.2-2007.2",
+   "size_ms": [
+    27.6,
+    4.9
+   ],
+   "early_days": -1.5,
+   "error_days": 2.3
+  },
+  {
+   "nights": 23,
+   "years": "2008.8-2014.3",
+   "size_ms": [
+    30.3,
+    3.4
+   ],
+   "early_days": 0.6,
+   "error_days": 1.5
+  },
+  {
+   "nights": 99,
+   "years": "2015.1-2025.0",
+   "size_ms": [
+    28.7,
+    1.5
+   ],
+   "early_days": -0.0,
+   "error_days": 0.7
+  }
+ ],
+ "quarters": [
+  {
+   "nights": 38,
+   "years": "2001.2-2011.2",
+   "size_ms": [
+    27.6,
+    3.6
+   ],
+   "early_days": -2.4,
+   "error_days": 1.7
+  },
+  {
+   "nights": 38,
+   "years": "2013.0-2019.9",
+   "size_ms": [
+    32.7,
+    2.4
+   ],
+   "early_days": 2.5,
+   "error_days": 1.0
+  },
+  {
+   "nights": 38,
+   "years": "2019.9-2021.2",
+   "size_ms": [
+    29.3,
+    2.5
+   ],
+   "early_days": -1.3,
+   "error_days": 1.1
+  },
+  {
+   "nights": 38,
+   "years": "2021.2-2025.0",
+   "size_ms": [
+    26.5,
+    2.4
+   ],
+   "early_days": -0.6,
+   "error_days": 1.2
+  }
+ ],
+ "scatter_ms": {
+  "raw": 26.4,
+  "without_the_83_days": 23.7,
+  "without_both": 11.7
+ },
+ "line_shape": {
+  "width": {
+   "share_at_83_days": 0.027,
+   "share_at_long_signal": 0.069,
+   "strongest": [
+    23.58,
+    0.162
+   ],
+   "correlation_with_speed": 0.04
+  },
+  "contrast": {
+   "share_at_83_days": 0.035,
+   "share_at_long_signal": 0.091,
+   "strongest": [
+    29.39,
+    0.158
+   ],
+   "correlation_with_speed": -0.06
+  },
+  "bisector": {
+   "share_at_83_days": 0.014,
+   "share_at_long_signal": 0.027,
+   "strongest": [
+    6.51,
+    0.11
+   ],
+   "correlation_with_speed": -0.04
+  }
+ },
+ "gaia": {
+  "visits": 59,
+  "scatter_microarcsec": 45,
+  "misfit_without_wobble": 54.0,
+  "misfit_least_mass": 53.8,
+  "misfit_best": 52.1,
+  "largest_mass_jupiter_3_sigma": 5.3,
+  "long_signal": {
+   "least_wobble_microarcsec": 168,
+   "misfit": 47.1
+  }
+ },
+ "tess": {
+  "expected_btjd": [
+   3698.33,
+   1.56
+  ],
+  "window_btjd": [
+   3693.66,
+   3703.01
+  ],
+  "half_hours_with_data": 440,
+  "half_hours_possible": 449,
+  "share_tested": 0.969,
+  "deepest_5_hour_dip_ppm": 893,
+  "depth_of_a_planet_of_jupiters_size_ppm": 15328,
+  "chance_to_pass_in_front": 0.011,
+  "largest_change_of_the_star_percent": 1.8
+ },
+ "turning_points": {
+  "recedes_fastest_bjd": [
+   [
+    2461429.6,
+    1.7
+   ],
+   [
+    2461512.8,
+    1.7
+   ],
+   [
+    2461596.0,
+    1.7
+   ]
+  ],
+  "approaches_fastest_bjd": [
+   [
+    2461467.5,
+    2.0
+   ],
+   [
+    2461550.5,
+    2.0
+   ],
+   [
+    2461633.8,
+    2.0
+   ]
+  ]
+ }
+}
