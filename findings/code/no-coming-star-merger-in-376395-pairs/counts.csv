@@ -1,0 +1,4 @@
+group,pairs_searched,too_little_light,quick_look_shrinking,quick_look_growing,passed_shrinking,passed_growing,even_change_shrinking,even_change_growing
+light since 2001,244634,8756,394,350,1,0,15,9
+light only since 2010,131761,33079,318,294,2,1,32,23
+listed later,249310,235429,40,42,0,0,2,3

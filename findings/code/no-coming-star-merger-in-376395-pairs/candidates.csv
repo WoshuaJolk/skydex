@@ -1,0 +1,50 @@
+pair,I_magnitude,period_days,answer,shrink_days_per_year,error,growth_days_per_year2,error_growth,growth_by_theory,growth_by_V1309_way,years_left_straight_line,years_left_V1309_formula,extra_scatter_orbits,seasons,first,last,why
+139622,15.33,2.81743,not on V1309 Scorpii's way,-8.09e-07,8.39e-07,-1.47e-07,4.14e-07,-,-,nan,nan,0.0039,23,2001.5,2024.5,shrinks too slowly in 2013
+154749,17.54,0.93219,not on V1309 Scorpii's way,6.51e-06,1.56e-07,-1.15e-06,8.11e-08,9.16e-08,1.68e-07,nan,77,0.0058,22,2002.5,2024.5,growth too small
+169991,17.10,1.17573,not on V1309 Scorpii's way,1.20e-05,3.45e-07,-4.14e-07,1.79e-07,2.00e-07,3.73e-07,nan,64,0.0082,22,2002.5,2024.5,growth too small
+218355,18.30,0.44234,cannot tell,4.73e-06,7.92e-08,2.24e-07,4.62e-08,1.13e-07,1.51e-07,42,63,0.0107,20,2004.5,2024.5,seasons cannot be joined safely: steady 0.37; best merger year 2075: 0.66; mirror 2100: 0.28
+272254,15.56,0.85355,cannot tell,5.91e-06,1.48e-07,-1.34e-07,6.53e-08,8.51e-08,1.52e-07,nan,78,0.0112,24,1997.5,2024.5,seasons cannot be joined safely: steady 0.80; best merger year 2100: 0.92; mirror 2100: 0.66
+288979,18.10,0.36995,cannot tell,3.11e-06,8.05e-08,7.13e-08,3.52e-08,6.72e-08,8.79e-08,nan,71,0.0256,24,1999.4,2024.5,seasons cannot be joined safely: steady 0.31; best merger year 2075: 0.47; mirror 2100: 0.31
+299145,16.42,1.25250,not on V1309 Scorpii's way,1.64e-05,1.58e-07,3.12e-07,8.03e-08,3.18e-07,5.81e-07,105,57,0.0030,22,2002.5,2024.5,growth too small
+339765,18.75,0.37777,cannot tell,8.06e-06,2.10e-07,-1.16e-06,1.28e-07,3.23e-07,3.64e-07,nan,44,0.0500,22,2002.5,2024.5,seasons cannot be joined safely: steady 0.40; best merger year 2100: 0.41; mirror 2100: 0.25
+344477,16.22,1.03211,not on V1309 Scorpii's way,1.16e-05,2.68e-07,-5.90e-07,1.39e-07,2.15e-07,3.78e-07,nan,61,0.0084,22,2002.5,2024.5,growth too small
+347999,18.60,0.36537,cannot tell,1.51e-06,7.22e-08,-2.45e-07,3.83e-08,2.06e-08,3.01e-08,nan,100,0.0177,21,2002.5,2024.5,seasons cannot be joined safely: steady 0.35; best merger year 2100: 0.53; mirror 2100: 0.32
+052921,16.43,1.31901,cannot tell,-,-,-,-,-,-,nan,nan,nan,,nan,nan,fewer than 10 seasons
+069847,17.92,0.66668,not on V1309 Scorpii's way,3.55e-06,1.02e-07,-2.07e-07,8.62e-08,4.66e-08,8.00e-08,nan,89,0.0059,11,2002.5,2024.5,growth too small
+088600,18.41,0.50906,not on V1309 Scorpii's way,3.55e-06,6.69e-08,-1.25e-07,3.49e-08,6.10e-08,9.15e-08,nan,78,0.0079,21,2002.5,2024.5,growth too small
+119460,17.13,0.39438,cannot tell,1.59e-06,6.96e-08,-4.77e-08,3.72e-08,2.06e-08,3.11e-08,nan,102,0.0151,21,2002.5,2024.5,seasons cannot be joined safely: steady 0.40; best merger year 2100: 0.78; mirror 2100: 0.29
+122763,17.27,0.90235,cannot tell,-,-,-,-,-,-,nan,nan,nan,,nan,nan,fewer than 10 seasons
+130708,17.42,0.36681,not on V1309 Scorpii's way,1.47e-06,3.83e-08,-3.11e-07,2.01e-08,1.96e-08,2.89e-08,nan,102,0.0092,22,2002.5,2024.5,shrinks too slowly in 2013
+149279,17.70,0.31472,not on V1309 Scorpii's way,8.04e-07,2.80e-08,-1.28e-07,1.44e-08,8.31e-09,1.26e-08,nan,128,0.0091,22,2002.5,2024.5,shrinks too slowly in 2013
+151250,17.18,0.97177,not on V1309 Scorpii's way,3.68e-06,1.25e-07,-1.22e-06,6.44e-08,3.39e-08,6.99e-08,nan,105,0.0039,22,2002.5,2024.5,shrinks too slowly in 2013
+161150,17.45,0.87340,not on V1309 Scorpii's way,5.76e-06,9.91e-08,6.51e-07,5.14e-08,7.98e-08,1.45e-07,18,80,0.0033,22,2002.5,2024.5,growth too large
+168049,17.66,0.50649,cannot tell,3.17e-06,6.58e-08,-5.95e-08,2.73e-08,5.09e-08,7.77e-08,nan,82,0.0138,27,1997.4,2024.5,seasons cannot be joined safely: steady 0.56; best merger year 2100: 0.70; mirror 2075: 0.48
+170070,16.48,1.40184,not on V1309 Scorpii's way,3.54e-06,1.18e-07,-1.21e-06,4.92e-08,2.21e-08,5.50e-08,nan,129,0.0033,27,1997.5,2024.5,shrinks too slowly in 2013
+172659,18.22,0.62620,not on V1309 Scorpii's way,1.78e-06,4.41e-08,-5.95e-07,1.86e-08,1.57e-08,2.93e-08,nan,121,0.0057,27,1997.5,2024.5,shrinks too slowly in 2013
+175354,17.34,0.84012,cannot tell,5.31e-06,2.21e-07,-6.31e-07,1.21e-07,7.23e-08,1.30e-07,nan,81,0.0105,20,2002.5,2024.5,seasons cannot be joined safely: steady 0.62; best merger year 2100: 0.85; mirror 2100: 0.53
+176377,16.82,1.24585,cannot tell,9.36e-06,3.37e-07,-9.25e-07,1.42e-07,1.25e-07,2.51e-07,nan,75,0.0120,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.78; best merger year 2100: 0.81; mirror 2100: 0.71
+186358,18.19,0.44107,cannot tell,2.93e-06,7.38e-08,5.64e-08,3.07e-08,5.13e-08,7.39e-08,nan,79,0.0205,27,1997.5,2024.5,seasons cannot be joined safely: steady 0.32; best merger year 2100: 0.43; mirror 2100: 0.27
+190636,17.82,0.30521,cannot tell,9.79e-07,7.21e-08,-2.05e-07,3.74e-08,1.19e-08,1.71e-08,nan,114,0.0263,22,2002.5,2024.5,seasons cannot be joined safely: steady 0.51; best merger year 2100: 0.69; mirror 2100: 0.48
+192939,18.14,0.53190,not on V1309 Scorpii's way,2.93e-06,4.68e-08,-1.98e-07,1.94e-08,4.25e-08,6.73e-08,nan,87,0.0086,27,1997.4,2024.5,growth too small
+195664,18.71,0.43688,not on V1309 Scorpii's way,3.41e-06,2.39e-08,-1.08e-07,9.79e-09,6.65e-08,9.30e-08,nan,73,0.0051,26,1997.5,2024.5,growth too small
+212252,18.40,0.41322,cannot tell,3.81e-06,4.30e-08,-7.99e-08,1.78e-08,8.47e-08,1.13e-07,nan,67,0.0127,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.41; best merger year 2075: 0.62; mirror 2100: 0.34
+218785,18.12,0.35344,cannot tell,1.35e-06,8.07e-08,-1.82e-07,4.19e-08,1.76e-08,2.59e-08,nan,105,0.0219,22,2002.5,2024.5,seasons cannot be joined safely: steady 0.43; best merger year 2100: 0.70; mirror 2100: 0.41
+218952,16.68,0.92757,not on V1309 Scorpii's way,6.06e-06,1.69e-07,-1.24e-06,1.04e-07,8.17e-08,1.51e-07,nan,80,0.0046,19,2005.6,2024.5,growth too small
+220028,16.70,0.92076,not on V1309 Scorpii's way,4.27e-06,1.61e-07,-4.77e-07,8.39e-08,4.59e-08,8.98e-08,nan,95,0.0063,22,2002.5,2024.5,growth too small
+224851,18.50,0.37232,cannot tell,2.96e-06,8.71e-08,1.28e-07,3.66e-08,6.15e-08,8.14e-08,46,73,0.0341,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.35; best merger year 2100: 0.38; mirror 2100: 0.35
+231595,17.42,0.59037,not on V1309 Scorpii's way,2.89e-06,3.16e-08,-1.03e-07,1.61e-08,3.74e-08,6.26e-08,nan,92,0.0023,22,2002.5,2024.5,growth too small
+238356,17.28,0.29264,cannot tell,1.63e-06,3.80e-08,-3.40e-08,1.60e-08,2.91e-08,3.76e-08,nan,87,0.0245,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.47; best merger year 2100: 0.71; mirror 2100: 0.42
+241388,17.05,0.84789,cannot tell,5.05e-06,1.77e-07,1.48e-07,1.04e-07,6.59e-08,1.20e-07,nan,84,0.0064,20,2004.5,2024.5,
+243151,18.39,0.40360,cannot tell,2.93e-06,8.72e-08,-2.27e-07,4.56e-08,5.60e-08,7.72e-08,nan,76,0.0180,22,2002.5,2024.5,seasons cannot be joined safely: steady 0.57; best merger year 2100: 0.69; mirror 2100: 0.43
+256434,18.12,0.45770,not on V1309 Scorpii's way,3.28e-06,6.43e-08,-4.94e-08,4.06e-08,5.95e-08,8.58e-08,nan,76,0.0096,17,2002.5,2024.5,growth too small
+260102,17.87,0.75242,not on V1309 Scorpii's way,4.75e-06,3.05e-08,-2.01e-07,1.85e-08,6.72e-08,1.17e-07,nan,81,0.0011,20,2004.5,2024.5,growth too small
+264774,17.86,0.47291,cannot tell,2.05e-06,1.78e-07,4.66e-08,7.47e-08,2.64e-08,4.18e-08,nan,98,0.0441,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.40; best merger year 2100: 0.56; mirror 2100: 0.38
+273301,17.60,0.44754,not on V1309 Scorpii's way,3.11e-06,4.71e-08,-5.00e-07,2.75e-08,5.57e-08,8.02e-08,nan,78,0.0055,20,2004.5,2024.5,growth too small
+287793,17.09,0.53190,not on V1309 Scorpii's way,3.57e-06,4.30e-08,-2.85e-07,2.55e-08,5.90e-08,9.04e-08,nan,79,0.0035,20,2004.5,2024.5,growth too small
+288727,17.39,0.53382,not on V1309 Scorpii's way,3.05e-06,4.54e-08,-9.25e-08,2.67e-08,4.51e-08,7.12e-08,nan,86,0.0041,20,2004.5,2024.5,growth too small
+289109,17.07,0.45655,cannot tell,2.41e-06,1.01e-07,1.53e-07,4.23e-08,3.57e-08,5.41e-08,32,89,0.0268,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.68; best merger year 2100: 0.86; mirror 2075: 0.55
+293210,17.92,0.45501,cannot tell,3.54e-06,9.65e-08,-2.23e-07,5.63e-08,6.80e-08,9.65e-08,nan,73,0.0124,20,2004.5,2024.5,seasons cannot be joined safely: steady 0.52; best merger year 2100: 0.67; mirror 2075: 0.35
+314826,17.65,0.79902,not on V1309 Scorpii's way,4.91e-06,1.90e-07,-7.34e-07,1.02e-07,6.67e-08,1.19e-07,nan,83,0.0098,21,2002.5,2024.5,growth too small
+319624,17.07,0.60787,cannot tell,3.17e-06,8.69e-08,-5.95e-08,3.63e-08,4.24e-08,7.08e-08,nan,90,0.0128,26,1997.5,2024.5,seasons cannot be joined safely: steady 0.53; best merger year 2100: 0.84; mirror 2100: 0.43
+320382,17.36,0.38835,cannot tell,2.95e-06,6.88e-08,1.69e-07,3.76e-08,5.88e-08,7.95e-08,35,74,0.0154,20,2002.5,2024.5,seasons cannot be joined safely: steady 0.35; best merger year 2100: 0.71; mirror 2100: 0.29
+351804,16.70,0.38541,not on V1309 Scorpii's way,7.53e-07,1.80e-08,-3.89e-07,9.79e-09,6.08e-09,1.03e-08,nan,146,0.0039,20,2002.5,2024.5,shrinks too slowly in 2013
