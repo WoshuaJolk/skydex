@@ -17,7 +17,42 @@ The numbers on plans, second tries and strange things in the entry belong to the
 
 **More examples of failed tests.** A search for bright lines during the transits of planets raised 12 alarms on hours without a transit, where 6 were allowed. A test with 117 real star flares asked for 88, but only 75 were strong enough to pass at all, so the mark itself was out of reach. A rehearsal would have shown that. For a lamp in the dark craters of the Moon, the pictures could not be laid over each other in any of 28 practice pieces.
 
-**Questions that others asked first.** The entry counts a question if somebody had published nearly the same search before our first plan for it was fixed, by what our own studies say about earlier work. That makes seven: exact ratios of planet periods (S-0008) and number sequences in them (S-0009), both by Craig R. Walton, 19 December 2026; laser lines in Gaia's single spectra (S-0025), Cameron Buccellato, 12 December; stars too faint beside a mate (S-0085), GoodBadBitcoin, 17 December; completely hidden stars (S-0203, S-0216 and S-0294, counted once), Troy and green-notes, 13 December; stars too faint for their spectrum (S-0302), DreamScale123, 7 and 8 December; enclosed partners of double stars (S-0342), Xulei Sun, 22 December. "At least", because we may have missed others. Our overview of 25 December said "at least four" (S-0009, S-0025, S-0085, S-0302), the first version of this entry five (without S-0008 and S-0009). Close, but not counted: Ricardo Pinho had checked 642 asteroids with a listed push for hardware (13 December). Our S-0275 and S-0308 asked mostly others.
+**Questions that others asked first.** The entry counts a search if somebody had published nearly the same question before our first plan for it was fixed, even with other data. That makes 30 of the 97: 28 that match an entry in [seti-tools](https://github.com/CharlesCNorton/seti-tools) by Charles C. Norton (table below), and S-0009 and S-0110. As questions they are 25, because S-0006 and S-0067 (transits that last too long), S-0230 and S-0238 (solar cells), S-0203, S-0216 and S-0294 (completely hidden stars) and S-0275 and S-0308 (empty shells) count once each.
+
+By what our own studies say about earlier work: exact ratios of planet periods (S-0008) and number sequences in them (S-0009), both by Craig R. Walton, 19 December 2026; distant worlds that shine by their own light (S-0110), Eldadi and Loeb, May 2026 (arXiv:2605.17098), known to us before our plan; laser lines in Gaia's single spectra (S-0025), Cameron Buccellato, 12 December; stars too faint beside a mate (S-0085), GoodBadBitcoin, 17 December; completely hidden stars (S-0203, S-0216 and S-0294), Troy and green-notes, 13 December; stars too faint for their spectrum (S-0302), DreamScale123, 7 and 8 December; enclosed partners of double stars (S-0342), Xulei Sun, 22 December. "At least", because we may have missed others. Our overview of 25 December said "at least four" (S-0009, S-0025, S-0085, S-0302), the first version of this entry five (without S-0008 and S-0009), the second seven. Ricardo Pinho had checked 642 asteroids with a listed push for hardware (13 December), before our S-0275 and S-0308, which looked mostly at other asteroids.
+
+seti-tools was public on GitHub from 17 October 2026, and we use its state of 29 October. We compared its list `LEDGER.md` with ours by hand and ran none of its programs. "Match" means the same kind of sign at the same kind of object. None of the entries below claims a sign of technology. Neighboring questions are not counted, for example its "Transit shapes" (rejected signals of Kepler and TESS) beside our S-0336 (known planets), or "Compact radio sources that move like neighbours" beside our S-0035. The closest one we left out is S-0084, bright stars of about 1900 that are gone, beside "Vanished POSS I stars" and "Hipparcos stars Gaia cannot find": its photographs are about 50 years older than those of Palomar. Whoever counts it gets 31. Its "Silhouettes on the Sun", the idea of our S-0280, stands on its list of plans only.
+
+| Our study | Entry in seti-tools |
+|---|---|
+| S-0001 | Self-luminous asteroids |
+| S-0003 | Hipparcos stars Gaia cannot find |
+| S-0005 | Burst dispersions on shared values; Burst dispersions on a ladder |
+| S-0006 | Transits longer than the star allows |
+| S-0008 | Exact commensurability; Planets in exact resonance |
+| S-0018 | Flares firing together across the sky |
+| S-0022 | Radio sources that switched off |
+| S-0025 | Laser lines, Gaia RVS; the same for HARPS, ESPRESSO, UVES, FEROS and other archives |
+| S-0067 | Transits longer than the star allows |
+| S-0069 | RR Lyrae on one clock; Cepheids on one clock |
+| S-0073 | Dimming with mid-infrared brightening |
+| S-0085 | Stars dimmed grey on thin-disc orbits |
+| S-0092 | Narrowband millimetre lines |
+| S-0104 | Bodies hotter than sunlight allows |
+| S-0122 | Coherent hyperbolic meteor streams |
+| S-0141 | Glitches firing together |
+| S-0165 | Something at rest in the universe's frame |
+| S-0203 | Fully enclosed stars |
+| S-0216 | Fully enclosed stars |
+| S-0230 | A silicon photovoltaic edge (theirs is about silicon, which our data can't show) |
+| S-0238 | A silicon photovoltaic edge (theirs is about silicon, which our data can't show) |
+| S-0275 | Area-to-mass ratios; Launch provenance of light bodies |
+| S-0294 | Fully enclosed stars |
+| S-0298 | Przybylski's star half-lives |
+| S-0302 | Missing bolometric flux; Missing bolometric flux, dwarfs; Stars dimmer in the infrared than their spectra allow |
+| S-0303 | Area-to-mass ratios; Asteroids pushed harder than sunlight allows |
+| S-0308 | Area-to-mass ratios; Launch provenance of light bodies |
+| S-0342 | Dark companions |
 
 **Plans that came late.** Of the 23 studies whose plan reached the register less than ten minutes before the result, four were entered after their test runs: S-0203, S-0237, S-0240 and S-0294. S-0054 and S-0171 have no plan in the register.
 
