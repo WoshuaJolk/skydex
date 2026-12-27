@@ -2,7 +2,7 @@
 id: aw-lyn-lost-its-fast-beat
 name: 'AW Lyn: an RR Lyrae star that lost its fast beat in 2021'
 short_description: An old star with two beats lost the fast one between June and October 2021; it had not returned by spring 2026
-claim: 'The two-beat RR Lyrae star AW Lyn lost its fast beat (0.3449 days) between June and October 2021. In ZTF data (green and red joined, on the green scale) the swing of that beat fell from 0.43-0.46 mag to under 0.05 mag, at or near the noise, while the slow beat (0.4644 days) grew from 0.55-0.62 to 1.0-1.1 mag and its period became 0.09% longer. ATLAS and TESS each show the loss as well, and in ATLAS the fast beat was still missing in spring 2026. Two more stars, Gaia DR4 4072585576067484288 and CSS J211253.2+071036, made the same change in ZTF. It is not shown that the losses are permanent.'
+claim: 'The two-beat RR Lyrae star AW Lyn lost its fast beat (0.3449 days) between June and October 2021. In ZTF data (green and red joined, on the green scale) the swing of that beat fell from 0.43-0.46 mag to under 0.05 mag, at or near the noise, while the slow beat (0.4644 days) grew from 0.55-0.62 to 1.0-1.1 mag and its period became 0.09% longer. ATLAS and TESS each show the loss as well, and in ATLAS the fast beat was still missing in spring 2026. Two more stars, Gaia DR4 4072585576067484288 and CSS J211253.2+071036, made the same change in ZTF. It is not shown that the losses are permanent. Other RR Lyrae stars that gained, lost or exchanged beats are known (Drake et al. 2014, Soszynski et al. 2014, Poleski 2014).'
 claim_type: new behaviour of known stars
 kind: RR Lyrae star that changed from two beats to one
 uat:
@@ -121,3 +121,6 @@ RR Lyrae stars are old stars that swell and shrink once or more a day. AW Lyn di
 The first two stars have the ordinary period ratio (0.743), the third an unusual one (0.726). Other stars that gained, lost or exchanged beats: Drake et al. 2014, Soszynski et al. 2014a, 2014b, Poleski 2014, Kains et al. 2015, Khruslov et al. 2017 and Khruslov 2026; Josh Ludan describes related stars on Skydex, such as [VY Octantis](https://skydex.org/vy-octantis-changes-its-beat).
 
 The lead can also change and change back: in Gaia DR4 3086232798760817024 (114.6031, -0.5525) the fast beat led until 2022 and the slow one in early 2025 (ZTF and ATLAS); in 2026 the fast one led again (ATLAS). There the fast beat grew weaker but did not vanish (0.18 mag in ZTF in 2024/25).
+
+## Corrections
+- 2026-12-27: The claim now names earlier reports of other RR Lyrae stars that changed their beats. The measurements are unchanged.

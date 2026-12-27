@@ -1,10 +1,10 @@
 ---
 id: j2309-0004-heavy-companion
-name: 'EPIC 246429212: the unseen partner of a stripped star weighs at least about 0.6 Suns'
-short_description: 'Orbit settled at 11.7 hours: the dark partner of this stripped star weighs at least about 0.6 Suns'
-claim: 'EPIC 246429212 (SDSS J230911.41-000434.0) is a stripped star, an extremely low-mass white dwarf or a star about to become one ((pre-)ELM), with an unseen partner found by Mösenlechner et al. (2022). Its orbit takes 11.735 hours. The star swings at K = 200 ± 10 km/s and the mass function is 0.41 ± 0.06 solar masses. The 2022 paper gave 122 to 138 km/s and 0.05 to 0.10 solar masses, for trial periods of 6.0 and 8.6 hours. If the visible star weighs 0.15 to 0.25 solar masses, the smallest possible partner mass lies between 0.56 and 0.81. The partner must be a compact star; a white dwarf is enough.'
+name: 'EPIC 246429212: a stripped star and its unseen partner circle each other in 11.735 hours'
+short_description: 'Orbit settled at 11.7 hours: this stripped star swings at about 200 km/s, more than its first trial orbits gave'
+claim: 'EPIC 246429212 (SDSS J230911.41-000434.0) is a stripped star, an extremely low-mass white dwarf or a star about to become one ((pre-)ELM), with an unseen partner found by Mösenlechner et al. (2022). Its orbit takes 11.735 hours. The star swings at K = 200 ± 10 km/s and the mass function is 0.41 ± 0.06 solar masses. The 2022 paper gave 122 to 138 km/s and 0.05 to 0.10 solar masses, for trial periods of 6.0 and 8.6 hours. If the visible star weighs 0.15 to 0.25 solar masses, the smallest possible partner mass lies between 0.56 and 0.81. With that swing the partner is a compact star; a white dwarf is enough. The SOAR velocities published in 2022 give a smaller swing on this orbit (162 ± 6 km/s, smallest partner 0.4 to 0.5 solar masses), which we cannot explain.'
 claim_type: new measurement (settles an orbit left open in 2022)
-kind: close binary, stripped star with a compact partner
+kind: close binary, stripped star with an unseen partner
 uat:
 - Spectroscopic binary stars
 - Ellipsoidal variable stars
@@ -33,13 +33,13 @@ summary_rows:
   dim: K2 and ZTF light with SDSS velocities
 - label: Velocity swing K
   value: 200 ± 10 km/s
-  dim: seven SDSS exposures, 2000 to 2024
+  dim: seven SDSS exposures, 2000 to 2024; the SOAR velocities published in 2022 give 162 ± 6 on this orbit
 - label: Mass function
   value: 0.41 ± 0.06 solar masses
   dim: published for trial periods, 0.05 and 0.10
 - label: Smallest partner mass
   value: 0.56 to 0.81 solar masses
-  dim: for a visible star of 0.15 to 0.25
+  dim: for a visible star of 0.15 to 0.25 and our K; 0.4 to 0.5 with the SOAR velocities published in 2022
 reproduce:
   command: 'cd findings/code/j2309-0004-heavy-companion/ && uv run --with numpy,scipy python orbit.py'
   files:
@@ -82,7 +82,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-This small, hot star is probably the core of a larger star that lost its outer layers. An unseen partner swings it around. The pair was found in 2022, but its orbit was left open. Public spectra settle it: one orbit takes 11.7 hours. The partner must then be at least twice as heavy as the earlier trial orbits required.
+This small, hot star is probably the core of a larger star that lost its outer layers. An unseen partner swings it around. The pair was found in 2022, but its orbit was left open. Public spectra settle it: one orbit takes 11.7 hours. With the speeds we measure, the partner must be at least twice as heavy as the earlier trial orbits required. The speeds published in 2022 give a lighter partner on this orbit, which we cannot explain.
 
 ## Introduction
 Mösenlechner et al. (2022) found brightness waves at 4.0908 and 2.0460 per day in K2 data of this (pre-)ELM star: an extremely low-mass white dwarf, or a star about to become one. They explained them by an unseen partner stretching the star. Their SOAR velocities allowed many periods; they gave two trial orbits, near 6.0 and 8.6 hours.
@@ -111,3 +111,6 @@ A stretched star shows two humps per orbit, so the orbit is the slower wave. We 
 - The SOAR velocities do not fit our orbit well. With our period and phase they give a smaller K, 162 ± 6 km/s as published (figure) and 151 ± 17 in our own quick reduction; the smallest partner would then be 0.35 to 0.5 solar masses. With the phase left free, the published ones give 189 ± 9, but run about 27 minutes late. We cannot explain this. We left them out: they never cover the moment when the star recedes fastest, and a K of 162 cannot produce the 391 km/s we measure between two SDSS exposures.
 - The tilt is unknown, so the true mass is open. A neutron star is not excluded.
 - ZTF also shows a wave near 383 seconds that Gaia DR4 does not. We claim nothing about it.
+
+## Corrections
+- 2026-12-27: The title and short description now give the measured orbit instead of a smallest mass for the partner. The claim now says that the SOAR velocities published in 2022 give a smaller swing and a lighter partner; before, only the Discussion said so. The measurements are unchanged.

@@ -1,11 +1,11 @@
 ---
 parent: tic-158631654-gaia-dr4-2102510053312028928-triple
 id: qlp-sectors-83-85-105
-title: 'QLP times in sectors 83, 85 and 105: which camera chips are wrong, and a repair'
+title: 'Times in the TESS QLP light curves of sector 105 are wrong by up to 496 s; a repair, also for sectors 83 and 85'
 kind: follow-up
 author: Haden Wasserbaech (@spartanhaden)
 date: '2026-12-27'
-summary: In the second orbit of sector 83, 13 of 15 chips have wrong times (up to 25 s); in the second orbit of sector 85, all chips of cameras 2 and 4 (88 to 169 s). Sector 105, version 1, is wrong on all 16 chips, by up to 496 s. A script repairs all three.
+summary: 'Sector 105 (version 1, downloaded in November 2026) has wrong times on all 16 chips. Faults in 83 and 85 were known; with the chips we add, 13 of 15 are wrong in the second orbit of 83 (up to 25 s), cameras 2 and 4 in that of 85 (88 to 169 s). A script repairs all three.'
 reproduce:
   command: 'cd findings/followups/tic-158631654-gaia-dr4-2102510053312028928-triple/code/qlp-sectors-83-85-105/ && uv run --with numpy,astropy python check.py'
   files:
@@ -41,7 +41,7 @@ evidence:
 ---
 
 ## Plain-language summary
-The Quick-Look Pipeline (QLP) at MIT makes light curves from TESS images. In a few sectors its times are wrong, for some stars by minutes. We checked three of these sectors chip by chip, to show which stars are affected, and give a script that repairs the times.
+The Quick-Look Pipeline (QLP) at MIT makes light curves from TESS images. In a few sectors its times are wrong, for some stars by minutes. We checked three of these sectors chip by chip, to show which stars are affected, and give a script that repairs the times. The faults of sectors 83 and 85 were known before; sector 105 is new here.
 
 ## Introduction
 The faults of sectors 83 and 85 were known. Shporer and Drori listed one star in sector 85 in October 2026, in the files of their AutoTTV code (github.com/shporer/autottv). Project Aletheia reported both sectors on 21 December (projectaletheia.org/findings/out-f-nasa-mast-tess-qlp-clock-2026-12-21) and says that the MAST archive confirmed them. Ada Folio and Andre N. treated V0361 Cas in sector 85. Andrew Roberts (doi:10.5281/zenodo.25626603, now version 6, doi:10.5281/zenodo.25668010) showed that the fault depends on the chip. The tables of Avi Agola's follow-up to this entry also contain the shifts. We add the chips missing from Roberts' table, and sector 105.
@@ -62,3 +62,6 @@ Chip 1-1 in sector 83 is open: our 16 files end before the second orbit. The scr
 
 ## Discussion
 MAST lists sectors 99 to 104 as wrong; on 27 December 2026 its QLP page did not mention sector 105. We downloaded those files in November 2026 and could not check whether they have been replaced since. According to Project Aletheia, sectors 83 and 85 will be updated, so the script accepts version 1 files only. We checked 1 to 16 stars on a chip, not every star.
+
+## Corrections
+- 2026-12-27: Title and summary now put sector 105 first. The summary also says that the faults of sectors 83 and 85 were known before us, and that we add chips. The measurements are unchanged.
