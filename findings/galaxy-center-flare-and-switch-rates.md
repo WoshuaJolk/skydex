@@ -260,7 +260,7 @@ A star that comes too close is torn apart, and dust around the black hole then g
 | **Infrared flares** | 6 of 204,720 | **2.0** | 0.7 to 4.3 |
 | **Hump at H beta came or went** | 13 of 48,560 | **4.1** | 2.1 to 7.8 |
 
-**Flares, beside others' counts:** ours is lower than all we know of, but not by a clear margin. Per 100,000 galaxies a year [Masterson et al. (2024)](https://arxiv.org/abs/2401.01403) give 4.7 ± 1.2, [Necker et al. (2025)](https://arxiv.org/abs/2407.01039) 3.7 (2.0 to 6.3), Jiang et al. (2021, as quoted by Masterson) 5.4 with weaker flares and centers active before, and [H. Liu et al. (2026)](https://arxiv.org/abs/2605.29616) about 3 for galaxies with many new stars.
+**Flares, beside others' counts:** ours is lower than every full count we know of, but not by a clear margin; the 12 clearest cases of Masterson et al. alone give 2.0 ± 0.3, which they call a lower limit. Per 100,000 galaxies a year [Masterson et al. (2024)](https://arxiv.org/abs/2401.01403) give 4.7 ± 1.2, [Necker et al. (2025)](https://arxiv.org/abs/2407.01039) 3.7 (2.0 to 6.3), Jiang et al. (2021, as quoted by Masterson) 5.4 with weaker flares and centers active before, and [H. Liu et al. (2026)](https://arxiv.org/abs/2605.29616) about 3 for galaxies with many new stars.
 
 **The line changes come almost only where a black hole is known to feed:** we saw 7 in 562 centers listed with broad lines (one in 80), 4 in 1,518 with sharp lines only (one in 380), and 2 in 46,476 others (one in 23,000). These counts are raw, and we compared them only after the result was known. [Temple et al. (2023)](https://arxiv.org/abs/2211.04478) found 0.7 to 6.2 in 100 within 10 to 25 years among active centers seen in X-rays.
 
