@@ -1,12 +1,11 @@
 ---
 parent: gaia-periodic-fields
 id: five-period-comparisons
-title: Five published period comparisons tested across four Gaia time blocks
+title: 5 Gaia variables with cycles from 21.92 to 93.47 min
 kind: follow-up
 author: Xinghang Yu (@bestdo77)
 date: '2026-12-27'
-summary: All five cycles improve on a constant in all four time blocks. A 71.57-minute signal illustrates how a better
-  fit at twice the period can fail to predict new points.
+summary: The 21.92-minute source varies by 0.201 mag peak to peak. The binary CGMW 4-1723 shows a more complex waveform at 93.47 minutes.
 images:
   figure: findings/followups/gaia-periodic-fields/assets/five-period-comparisons/folds.webp
   figure_caption: Gaia G at the listed periods and twice those periods, coloured by time block.
@@ -14,6 +13,8 @@ images:
 reproduce:
   command: python3 findings/followups/gaia-periodic-fields/code/five-period-comparisons/verify.py
   files:
+  - path: findings/followups/gaia-periodic-fields/code/five-period-comparisons/periods.json
+    label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/followups/gaia-periodic-fields/code/five-period-comparisons/catalog.csv
     label: Source list and prediction tests
   - path: findings/followups/gaia-periodic-fields/code/five-period-comparisons/verify.py
@@ -21,10 +22,12 @@ reproduce:
   - path: findings/followups/gaia-periodic-fields/code/five-period-comparisons/visits1.csv
     label: Derived Gaia G photometry 1
 evidence:
-- label: Time blocks
-  value: All five improve in four of four
-- label: 71.57-minute cycle
-  value: No pooled advantage at twice the period
+- label: Gaia DR4 1906064017330814720
+  value: 0.201 mag peak to peak at 21.92 min
+- label: CGMW 4-1723
+  value: 93.47 min, 22.2% lower error with a harmonic
+- label: Gaia DR4 5931797611893946880
+  value: 71.57 min predicts as well as 143.14 min
 ---
 ## Findings
 This adds working light curves and block-level tests for five rows of our comparison table. All five predict each block better than a constant at the adopted period. They have different prior records.
@@ -43,3 +46,17 @@ The table also gives the fractional reduction in full-sample squared residuals f
 The files contain Gaia times in days from JD 2455197.5 and median-normalized brightness in millimagnitudes, positive toward brighter flux. We use positive finite fluxes and errors, propagate errors to magnitudes and weight by inverse variance. The Python script uses NumPy. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4). Xinghang Yu, Tianjin University.
 
 In the figure, colour distinguishes time blocks. The curve is a fit to all visits. The display trims the vertical range for clarity. The tests use every listed visit.
+
+## Gaia DR4 periods by source
+
+[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/gaia-periodic-fields/code/five-period-comparisons/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
+
+The longer fold tests whether successive cycles differ. It does not establish an orbital period.
+
+|Source|P (min)|P (s)|Peak to peak (mmag)|2P (min)|
+|---|---:|---:|---:|---:|
+|Gaia DR4 1906064017330814720|21.9226563911|1315.359383466|200.56|43.8453127822|
+|Gaia DR4 6689831375098568448|67.7073307707|4062.439846242|102.61|135.4146615414|
+|Gaia DR4 5931797611893946880|71.5696673827|4294.180042962|48.97|143.1393347654|
+|Gaia DR4 5369167895531930368|92.5263484155|5551.58090493|101.01|185.052696831|
+|Gaia DR4 4048647245087934336|93.473829755|5608.4297853|96.07|186.94765951|

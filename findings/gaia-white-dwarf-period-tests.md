@@ -1,7 +1,7 @@
 ---
 id: gaia-white-dwarf-period-tests
-name: A 68.84-second signal in a white dwarf candidate
-short_description: Five candidate periods are under ten minutes. Could rapid rotation or pulsation explain the fastest signal?
+name: 32 white dwarf candidates with cycles from 68.84 s to 165.85 min
+short_description: Five signals under ten minutes stand out. The fastest could trace rapid rotation or pulsation.
 claim: Gaia DR4 4525742661987823104 shows a 68.84-second brightness signal in 166 observations spanning 5.3 years.
   At this period, the fitted phases in the two halves differ by just 0.013 cycles.
 claim_type: candidate sample
@@ -49,15 +49,15 @@ identifiers:
 - Gaia DR4 4352755462498433792
 - Gaia DR4 3982007636324256000
 summary_rows:
-- label: Gaia 4525742661987823104
-  value: 68.84 seconds
-  dim: 166 Gaia G visits
-- label: Gaia 4036160744401288064
-  value: 127.52 minutes
-  dim: 0.287 mag fitted peak to peak
-- label: 32 fields
-  value: 23 candidate periods
-  dim: 9 uncertain signals
+- label: Fastest cycle
+  value: 68.84 s
+  dim: 43 mmag over 5.3 years
+- label: Rapid variability
+  value: 5 periods below 10 min
+  dim: Among 23 candidate periods
+- label: Large amplitude
+  value: 0.287 mag peak to peak
+  dim: 127.52 min in Gaia G
 viewer: figure
 images:
   fov_arcsec: 45
@@ -67,6 +67,8 @@ images:
 reproduce:
   command: python3 findings/code/gaia-white-dwarf-period-tests/verify.py
   files:
+  - path: findings/code/gaia-white-dwarf-period-tests/periods.json
+    label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/code/gaia-white-dwarf-period-tests/catalog.csv
     label: Positions, trial periods and caveats
   - path: findings/code/gaia-white-dwarf-period-tests/photometry.csv
@@ -110,3 +112,49 @@ We separately list 5 comparison stars with earlier reports or close search peaks
 We compared identifiers against SkyDex entries, available catalogue cross-matches and selected Zenodo tables. Some stars have earlier variability flags, comparison measurements or automated Gaia frequencies. This report provides measured folds and split tests. It does not assign priority for each period. See the catalogue notes for overlaps and ambiguous sources. Comparison samples include [a Gaia brightening search](https://skydex.org/gaia-dr4-white-dwarf-brightenings) and [a search around bright stars](https://skydex.org/gaia-dr4-white-dwarfs-beside-brighter-stars). Approximate positions are rounded field coordinates. Use the full Gaia IDs for pointing.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4).
+
+## Gaia DR4 periods by source
+
+[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The JSON index also gives the powers in both halves. The digits reproduce the folds. They do not specify the period uncertainties.
+
+### 23 candidate periods
+
+|Source|P (min)|P (s)|Peak to peak (mmag)|
+|---|---:|---:|---:|
+|Gaia DR4 4525742661987823104|1.1473656516|68.841939096|42.87|
+|Gaia DR4 5416053300420647168|4.067873|244.07238|45.75|
+|Gaia DR4 30012303751796864|4.247901|254.87406|41.02|
+|Gaia DR4 1454622616185847936|4.9812|298.872|45.18|
+|Gaia DR4 2900871042577041024|5.972949|358.37694|91.68|
+|Gaia DR4 2961179873835777408|10.662388|639.74328|53.58|
+|Gaia DR4 5567253088589205376|40.493212|2429.59272|51.33|
+|Gaia DR4 5063894054052370304|47.497308|2849.83848|24.29|
+|Gaia DR4 5383092999836049792|73.113105|4386.7863|197.0|
+|Gaia DR4 3463462765662848128|74.485784|4469.14704|280.91|
+|Gaia DR4 6069879852679725184|82.225256|4933.51536|210.95|
+|Gaia DR4 4282126718181109760|82.779594|4966.77564|182.55|
+|Gaia DR4 6714043441481231616|83.19061|4991.4366|237.58|
+|Gaia DR4 5249326655725529472|89.327778|5359.66668|187.16|
+|Gaia DR4 6664286073559655808|102.034366|6122.06196|173.26|
+|Gaia DR4 3369022928816971648|110.959152|6657.54912|159.48|
+|Gaia DR4 4036160744401288064|127.515263|7650.91578|286.93|
+|Gaia DR4 6094781969981944704|141.45595|8487.357|225.08|
+|Gaia DR4 2737376171788093696|141.55608|8493.3648|183.22|
+|Gaia DR4 5414298655954106752|144.283898|8657.03388|217.93|
+|Gaia DR4 6262958969300897152|153.369221|9202.15326|195.8|
+|Gaia DR4 6006949197290663424|163.380206|9802.81236|293.86|
+|Gaia DR4 5404892780674570880|165.854137|9951.24822|196.05|
+
+### 9 exploratory periods
+
+|Source|P (min)|P (s)|Peak to peak (mmag)|
+|---|---:|---:|---:|
+|Gaia DR4 5230049983503598080|1.56378806|93.8272836|41.42|
+|Gaia DR4 6034560618616672896|2.1297685918|127.786115508|459.48|
+|Gaia DR4 2369424060091391104|4.7696970293|286.181821758|52.17|
+|Gaia DR4 4390681746002706176|4.8695747728|292.174486368|22.84|
+|Gaia DR4 4656842239431980800|13.2683550149|796.101300894|297.18|
+|Gaia DR4 4657117151811846656|13.2818578864|796.911473184|577.8|
+|Gaia DR4 1967172369638700928|26.5585332152|1593.511992912|99.53|
+|Gaia DR4 4352755462498433792|100.468829|6028.12974|299.11|
+|Gaia DR4 3982007636324256000|150.12631|9007.5786|57.23|

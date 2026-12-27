@@ -1,11 +1,8 @@
 ---
 id: gaia-four-block-periods
-name: Short-period tests in 129 Gaia fields
-short_description: At fixed periods, a sinusoid predicts all four time blocks better than a constant in 116 of 129
-  fields.
-claim: We tested whether short cycles recur over several years in 129 Gaia fields. For 116, a sinusoid fitted at a
-  fixed period improved predictions in every time block. The remaining 13 show why a strong folded light curve can
-  be misleading.
+name: 129 Gaia variable candidates with cycles from 44.09 s to 169.64 min
+short_description: In 116 sources the cycle predicts brightness across four time intervals. Two may have alternating cycles.
+claim: At the selected periods, 116 of 129 Gaia DR4 light curves show a recurring modulation across four time intervals. In Gaia DR4 4262578367819550848, a 79.92-minute waveform predicts the brightness better than identical 39.96-minute cycles.
 claim_type: candidate sample
 kind: periodic variability screen
 uat:
@@ -148,15 +145,15 @@ identifiers:
 - Gaia DR4 3117403609810566144
 - Gaia DR4 6418346522389501056
 summary_rows:
-- label: Fields tested
-  value: '129'
-  dim: 9,460 Gaia G visits
-- label: Improved in every block
-  value: '116'
-  dim: At the selected period
+- label: Recurring signals
+  value: 116 of 129
+  dim: All four time intervals
+- label: Shortest trials
+  value: 4 below 2 min
+  dim: Competing periods in all four
 - label: Alternating cycles
-  value: 2 fields
-  dim: Both need host checks
+  value: 39.96 or 79.92 min
+  dim: 27% lower error at twice the period
 viewer: figure
 images:
   figure: findings/assets/gaia-four-block-periods/folds.webp
@@ -165,6 +162,8 @@ images:
 reproduce:
   command: python3 findings/code/gaia-four-block-periods/verify.py
   files:
+  - path: findings/code/gaia-four-block-periods/periods.json
+    label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/code/gaia-four-block-periods/catalog.csv
     label: Source list and prediction tests
   - path: findings/code/gaia-four-block-periods/verify.py
@@ -187,7 +186,7 @@ known_check:
 reported_to: not yet
 ---
 ## Plain-language summary
-We tested whether short cycles recur over several years in 129 Gaia fields. For 116, a sinusoid fitted at a fixed period improved predictions in every time block. The remaining 13 show why a strong folded light curve can be misleading.
+We found 116 sources whose brightness follows a repeating pattern in all four parts of the Gaia observations. In two fields, successive cycles may differ. Such differences can help distinguish a single repeating pulse from a double wave in a binary.
 
 ## Results
 Gaia DR4 5847332613245053568 shows a 53.972-minute modulation with a fitted peak-to-peak amplitude of 153 millimagnitudes. The sinusoid reduces the pooled prediction error by 93%. Gaia DR4 6760267941108718208 gives a similar gain at 51.869 minutes.
@@ -196,14 +195,149 @@ Of 129 fields, 68 pass all four block comparisons and have no additional flags i
 
 Only two fields improve in all four blocks when we allow successive cycles to differ. Gaia DR4 4262578367819550848 is the stronger lead. A 79.916-minute waveform reduces prediction error by 27% relative to repeating a 39.958-minute waveform. The improvement persists with equal weights in the full series. This field has a host attribution concern. For Gaia DR4 4690504921814411008 the gain depends strongly on weighting. Neither case establishes an orbital period.
 
-## Scope
-These are selected trials from a wider search. The visit files include difficult cases and the 13 that failed at least one comparison. The flag column is a guide to follow-up. An empty flag does not establish an isolated source, a physical class or an independent detection. We have no calibrated catalogue-wide false-positive rate.
-
 ## Methods
-We ordered Gaia DR4 G visits by time and split them into four nearly equal blocks. At a fixed period P, we fitted three blocks and predicted the fourth. We repeated this for each block. We compare a constant, a sinusoid at f = 1/P, a model adding 2f, and one further adding f/2 and 3f/2. Each gain is one minus the ratio of pooled weighted prediction errors relative to the preceding model. A positive gain means better predictions. The periods were selected with the full series, so this tests waveform stability conditional on that choice.
+We divided the 9,460 Gaia DR4 G visits into four chronological blocks per source. For each block we fitted the other three and predicted the held-out visits. At f = 1/P we compared a constant, a sinusoid, a model adding 2f, then one adding f/2 and 3f/2. Gain is one minus the ratio of pooled weighted squared errors to the preceding model.
 
-The table also gives the fractional reduction in full-sample squared residuals for the last step, the minimum after deleting any one visit, and the value with equal weights. The last column counts how often 5,000 random sign flips of the two-harmonic residuals matched or exceeded the observed reduction after refitting. These tests assume independent symmetric errors. They do not account for the initial period search, multiple targets or correlated noise.
+We used the full series to select P. These checks measure waveform consistency at that choice. For the final step we also report full-series gains, the smallest gain after dropping any one visit, equal-weight gains and exceedances in 5,000 residual sign flips. This assumes independent symmetric errors and does not correct for searching many periods or sources.
 
-The files contain Gaia times in days from JD 2455197.5 and median-normalized brightness in millimagnitudes, positive toward brighter flux. We use positive finite fluxes and errors, propagate errors to magnitudes and weight by inverse variance. The Python script uses NumPy. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4). Xinghang Yu, Tianjin University.
+Visit times are days from JD 2455197.5. Positive millimagnitudes indicate brighter flux relative to the median. We used positive finite fluxes and errors, propagated errors to magnitudes and weighted by inverse variance. The figure trims the vertical range. All listed visits enter the fits. An unflagged fit does not establish the host or its physical type.
 
-In the figure, colour distinguishes time blocks. The curve is a fit to all visits. The display trims the vertical range for clarity. The tests use every listed visit.
+Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4).
+
+## Gaia DR4 periods by source
+
+[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
+
+The last column counts the intervals in which the periodic fit improves on a constant. Flags mark competing periods (A), possible blending (B), rounded positions (R), sub-two-minute trials (S) and weaker consistency (W).
+
+|Source|P (min)|P (s)|Peak to peak (mmag)|Blocks|Flags|
+|---|---:|---:|---:|---:|---|
+|Gaia DR4 4037064856462741504|0.7348827992|44.092967952|254.2|4/4|AS|
+|Gaia DR4 5953037638261067136|0.9005576676|54.033460056|1221.84|4/4|ABS|
+|Gaia DR4 4655076939170975488|1.6913174855|101.47904913|516.35|4/4|ABS|
+|Gaia DR4 6672602886886855680|1.7421931849|104.531591094|4.84|4/4|AS|
+|Gaia DR4 4658063350225810688|2.0914856974|125.489141844|193.91|4/4|B|
+|Gaia DR4 4658178764566609536|2.1411425348|128.468552088|442.77|4/4|B|
+|Gaia DR4 4658442613055942400|2.1820083897|130.920503382|373.85|3/4|BW|
+|Gaia DR4 4685933221229238016|2.2188487968|133.130927808|257.42|4/4|B|
+|Gaia DR4 4123361882003970048|2.2498114749|134.988688494|124.28|4/4|B|
+|Gaia DR4 4658706598853489536|2.2553020087|135.318120522|123.15|4/4|B|
+|Gaia DR4 4042300280082950144|2.2650448493|135.902690958|187.18|4/4|B|
+|Gaia DR4 4657112410195193088|2.2693493549|136.160961294|143.0|4/4|B|
+|Gaia DR4 4652175435426194816|2.3187705151|139.126230906|355.62|4/4|B|
+|Gaia DR4 4685827736769099648|2.3661104721|141.966628326|452.42|4/4|B|
+|Gaia DR4 5917012483354627968|2.4187611203|145.125667218|195.7|4/4|-|
+|Gaia DR4 5913283317842299776|2.7504557828|165.027346968|130.06|4/4|B|
+|Gaia DR4 5958260490316853888|2.8034002782|168.204016692|246.62|4/4|-|
+|Gaia DR4 6736771038334673792|2.8762703787|172.576222722|30.87|4/4|-|
+|Gaia DR4 6734288547247195136|3.0565436255|183.39261753|112.28|4/4|-|
+|Gaia DR4 5956975710959534464|3.2452091355|194.71254813|103.36|4/4|B|
+|Gaia DR4 4654537529917370496|3.3288133489|199.728800934|258.67|3/4|BW|
+|Gaia DR4 4661334019371740672|3.3374779082|200.248674492|318.49|4/4|B|
+|Gaia DR4 4688876652477444736|3.3379026303|200.274157818|305.71|4/4|B|
+|Gaia DR4 6624871467921328896|3.3935367089|203.612202534|77.13|4/4|-|
+|Gaia DR4 4657815380261837440|3.4344894136|206.069364816|560.89|3/4|BW|
+|Gaia DR4 4658173267054492416|3.5267445939|211.604675634|272.0|4/4|B|
+|Gaia DR4 4690839830459415680|3.5337455854|212.024735124|383.43|4/4|-|
+|Gaia DR4 4657662440780071424|3.5370613286|212.223679716|688.04|3/4|BW|
+|Gaia DR4 3364766788023882112|3.569154435|214.1492661|37.4|4/4|-|
+|Gaia DR4 4689005084914145408|3.6564799158|219.388794948|148.81|4/4|B|
+|Gaia DR4 4690504921814411008|3.672871123|220.37226738|331.71|3/4|BW|
+|Gaia DR4 4072408584712409472|3.8044873005|228.26923803|46.56|4/4|-|
+|Gaia DR4 6250902583784275968|3.914921633|234.89529798|25.91|4/4|-|
+|Gaia DR4 4044679073286332416|3.9867505092|239.205030552|23.71|4/4|B|
+|Gaia DR4 4040542921077866368|4.0860713949|245.164283694|136.9|2/4|BW|
+|Gaia DR4 4685950985209486592|4.2524126216|255.144757296|291.48|4/4|B|
+|Gaia DR4 4049554449739625984|4.6074933224|276.449599344|69.59|4/4|-|
+|Gaia DR4 4685693905599221632|4.6237266747|277.423600482|326.53|4/4|B|
+|Gaia DR4 6759379157753999872|4.628611113|277.71666678|36.82|4/4|-|
+|Gaia DR4 4658230544860727552|4.6408099624|278.448597744|206.03|4/4|B|
+|Gaia DR4 6725160401690158848|4.7986758044|287.920548264|91.88|4/4|-|
+|Gaia DR4 4651781702840144384|5.0816538614|304.899231684|164.9|4/4|B|
+|Gaia DR4 4685922367836458752|5.3123966666|318.743799996|214.95|4/4|B|
+|Gaia DR4 4658415778103020032|5.6143684701|336.862108206|474.96|3/4|BW|
+|Gaia DR4 4657910488130708864|5.6255704958|337.534229748|283.49|4/4|B|
+|Gaia DR4 4656171988316566656|5.9323808865|355.94285319|435.7|4/4|B|
+|Gaia DR4 4652107605057415168|5.9347809115|356.08685469|346.6|3/4|BW|
+|Gaia DR4 4652145950409881984|5.9524210031|357.145260186|224.76|4/4|B|
+|Gaia DR4 4045943722094982272|6.2135059506|372.810357036|176.99|4/4|B|
+|Gaia DR4 5635274139220072576|6.5527645056|393.165870336|164.0|3/4|BW|
+|Gaia DR4 4655139203310971904|6.6300978034|397.805868204|549.85|3/4|BW|
+|Gaia DR4 4658027242508023040|7.5918658127|455.511948762|198.3|4/4|B|
+|Gaia DR4 6234483026890543232|7.6348901682|458.093410092|78.15|3/4|W|
+|Gaia DR4 4656988203924953472|7.6353960987|458.123765922|518.01|4/4|B|
+|Gaia DR4 4657201818445561728|8.1741437724|490.448626344|476.57|3/4|BW|
+|Gaia DR4 382653071788116224|9.0049193029|540.295158174|25.36|4/4|-|
+|Gaia DR4 4355858219883933952|9.915234303|594.91405818|139.57|4/4|-|
+|Gaia DR4 5429601109041606144|10.22689|613.6134|136.96|4/4|-|
+|Gaia DR4 4103649803175021696|11.0114664605|660.68798763|51.73|4/4|B|
+|Gaia DR4 4655164698261830400|11.7810097157|706.860582942|348.92|4/4|B|
+|Gaia DR4 4685937653618780800|13.2265645351|793.593872106|469.11|4/4|B|
+|Gaia DR4 5255663660934374528|16.563264719|993.79588314|301.12|4/4|-|
+|Gaia DR4 3371260293243464576|20.2405327244|1214.431963464|19.68|4/4|-|
+|Gaia DR4 5249737671224715904|21.996613677|1319.79682062|11.92|4/4|-|
+|Gaia DR4 5599668585458443520|22.332184558|1339.93107348|141.51|4/4|-|
+|Gaia DR4 5751661843066024576|24.3498657271|1460.991943626|39.33|4/4|-|
+|Gaia DR4 1734821132912898304|24.8720640659|1492.323843954|37.05|4/4|-|
+|Gaia DR4 5432182551883325696|28.8473106413|1730.838638478|82.59|4/4|-|
+|Gaia DR4 6704716937189970944|28.9888519419|1739.331116514|49.87|4/4|-|
+|Gaia DR4 5254302877901706112|35.7947867457|2147.687204742|22.87|4/4|-|
+|Gaia DR4 4262578367819550848|39.9581841594|2397.491049564|53.93|4/4|B|
+|Gaia DR4 5875760318933055360|40.3573249055|2421.43949433|105.36|4/4|-|
+|Gaia DR4 2929097262720997120|43.7802493926|2626.814963556|11.67|4/4|-|
+|Gaia DR4 5620614591211452928|44.7891270385|2687.34762231|9.96|3/4|W|
+|Gaia DR4 5492852126034170112|45.8410441669|2750.462650014|142.07|4/4|-|
+|Gaia DR4 2127743261053587968|46.46837|2788.1022|158.95|4/4|-|
+|Gaia DR4 3132863494912245504|46.8120509946|2808.723059676|86.85|4/4|-|
+|Gaia DR4 6761056806341137408|48.5079835519|2910.479013114|145.82|4/4|B|
+|Gaia DR4 2039861594456870272|49.3581150589|2961.486903534|140.29|4/4|B|
+|Gaia DR4 6735956845663493632|49.4550888097|2967.305328582|163.85|4/4|B|
+|Gaia DR4 5345010727414825856|49.969240578|2998.15443468|144.99|4/4|B|
+|Gaia DR4 4471103870452905344|50.036228227|3002.17369362|149.03|4/4|-|
+|Gaia DR4 5916127990645599104|50.2629974027|3015.779844162|142.67|4/4|-|
+|Gaia DR4 5370752905961549312|50.2650281967|3015.901691802|128.24|4/4|-|
+|Gaia DR4 4482406059712465152|51.0549219222|3063.295315332|124.19|4/4|-|
+|Gaia DR4 6343657797020054656|51.0744918338|3064.469510028|164.76|4/4|-|
+|Gaia DR4 5607596064297848960|51.488388|3089.30328|22.14|4/4|-|
+|Gaia DR4 5794575330928411392|51.5623638367|3093.741830202|261.4|4/4|-|
+|Gaia DR4 6760267941108718208|51.8691040015|3112.14624009|155.68|4/4|-|
+|Gaia DR4 2185116533707110144|52.1934340314|3131.606041884|245.95|4/4|-|
+|Gaia DR4 6736228115800032000|52.2772490719|3136.634944314|180.35|4/4|B|
+|Gaia DR4 4468715525036656640|52.3181738043|3139.090428258|198.41|4/4|-|
+|Gaia DR4 5830778709790296960|52.352492939|3141.14957634|201.91|4/4|-|
+|Gaia DR4 4037946183760085120|52.4011603778|3144.069622668|152.28|4/4|-|
+|Gaia DR4 6069433588408418048|52.5143079759|3150.858478554|184.86|4/4|B|
+|Gaia DR4 5616121054687535616|52.6556537002|3159.339222012|314.3|4/4|-|
+|Gaia DR4 5821390808934478848|52.726645878|3163.59875268|127.34|4/4|-|
+|Gaia DR4 269257821978277248|53.4133450998|3204.800705988|151.7|4/4|-|
+|Gaia DR4 5577909177327808384|53.7056973178|3222.341839068|234.68|4/4|-|
+|Gaia DR4 5842921028999099776|53.9348692075|3236.09215245|152.78|4/4|-|
+|Gaia DR4 5847332613245053568|53.9719246047|3238.315476282|152.54|4/4|-|
+|Gaia DR4 5949019674850908032|54.2155941841|3252.935651046|157.04|4/4|-|
+|Gaia DR4 5319742094780790912|54.2906980462|3257.441882772|225.95|4/4|-|
+|Gaia DR4 4485367319409960960|54.4629800347|3267.778802082|173.36|4/4|B|
+|Gaia DR4 2051694366788256896|54.673607231|3280.41643386|168.63|4/4|-|
+|Gaia DR4 5344099232273077760|54.6938162876|3281.628977256|198.5|4/4|-|
+|Gaia DR4 5906572964033828608|55.1421522544|3308.529135264|114.09|4/4|B|
+|Gaia DR4 3040936763687300352|55.142271791|3308.53630746|133.61|4/4|-|
+|Gaia DR4 4187997738181636480|55.2084032329|3312.504193974|243.08|4/4|-|
+|Gaia DR4 5250312161736311680|55.574935711|3334.49614266|107.76|4/4|-|
+|Gaia DR4 1844934228843660544|55.8478573006|3350.871438036|223.96|4/4|-|
+|Gaia DR4 1991928178879112960|55.8478978331|3350.873869986|165.19|4/4|B|
+|Gaia DR4 4036226478843484032|56.4151311059|3384.907866354|186.67|4/4|-|
+|Gaia DR4 1996531971501992192|56.7979727893|3407.878367358|136.08|4/4|-|
+|Gaia DR4 4037549844186382592|56.857909086|3411.47454516|145.69|4/4|B|
+|Gaia DR4 6084387423274039552|56.9266642144|3415.599852864|153.77|4/4|-|
+|Gaia DR4 6725364051878887936|57.3577548084|3441.465288504|142.32|4/4|-|
+|Gaia DR4 2036190737439284096|57.5901911085|3455.41146651|237.71|4/4|-|
+|Gaia DR4 6070310174046733312|58.6735778581|3520.414671486|138.72|4/4|-|
+|Gaia DR4 6070318862758432640|59.0702084896|3544.212509376|162.98|4/4|-|
+|Gaia DR4 861011995046220544|60.849448|3650.96688|20.76|4/4|-|
+|Gaia DR4 3861548333546022912|63.82574|3829.5444|68.88|4/4|-|
+|Gaia DR4 2325139094684089600|68.280093|4096.80558|110.28|4/4|-|
+|Gaia DR4 3059693023309271296|88.028632|5281.71792|90.46|4/4|-|
+|Gaia DR4 3117403609810566144|88.777292|5326.63752|11.39|4/4|-|
+|Gaia DR4 1736613779246875776|104.9480332|6296.881992|211.42|4/4|R|
+|Gaia DR4 6418346522389501056|107.724421|6463.46526|58.39|4/4|-|
+|Gaia DR4 6647329405235079040|145.5203591|8731.221546|278.06|4/4|R|
+|Gaia DR4 5917356080744438784|169.6359222|10178.155332|313.6|4/4|R|

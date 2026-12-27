@@ -1,12 +1,11 @@
 ---
 parent: nine-white-dwarfs-minute-periods-hendrik
 id: five-white-dwarf-waveforms
-title: Do alternating cycles improve predictions for five white dwarfs?
+title: 5 white dwarf candidates with cycles from 4.41 to 51.96 min
 kind: follow-up
 author: Xinghang Yu (@bestdo77)
 date: '2026-12-27'
-summary: For J1219-5344 a harmonic cuts prediction error by 47%. For J0846-4547 alternating cycles help in all four
-  blocks, but the gain depends on weighting.
+summary: J1219-5344 has a distinctly non-sinusoidal 15.12-minute waveform. In J0846-4547, successive 4.41-minute cycles may differ in brightness.
 images:
   figure: findings/followups/nine-white-dwarfs-minute-periods-hendrik/assets/five-white-dwarf-waveforms/folds.webp
   figure_caption: Three Gaia G folds at P and twice P, coloured by time block.
@@ -14,6 +13,8 @@ images:
 reproduce:
   command: python3 findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/verify.py
   files:
+  - path: findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/periods.json
+    label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/catalog.csv
     label: Source list and prediction tests
   - path: findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/verify.py
@@ -22,9 +23,11 @@ reproduce:
     label: Derived Gaia G photometry 1
 evidence:
 - label: J1219-5344
-  value: 47.4% lower error with the harmonic
+  value: 15.12 min, 47.4% lower error with a harmonic
 - label: J0846-4547
-  value: 17.7% lower error allowing alternating cycles
+  value: 4.41 or 8.82 min, sensitive to weighting
+- label: J2359-3516
+  value: 0.290 mag peak to peak at 51.96 min
 ---
 ## Findings
 I reanalysed five of the nine objects reported by Hendrik using Gaia G. This is a test of the waveform using the same survey.
@@ -43,3 +46,17 @@ The table also gives the fractional reduction in full-sample squared residuals f
 The files contain Gaia times in days from JD 2455197.5 and median-normalized brightness in millimagnitudes, positive toward brighter flux. We use positive finite fluxes and errors, propagate errors to magnitudes and weight by inverse variance. The Python script uses NumPy. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4). Xinghang Yu, Tianjin University.
 
 In the figure, colour distinguishes time blocks. The curve is a fit to all visits. The display trims the vertical range for clarity. The tests use every listed visit.
+
+## Gaia DR4 periods by source
+
+[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/nine-white-dwarfs-minute-periods-hendrik/code/five-white-dwarf-waveforms/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
+
+The longer fold tests whether successive cycles differ. It does not establish an orbital period.
+
+|Source|P (min)|P (s)|Peak to peak (mmag)|2P (min)|
+|---|---:|---:|---:|---:|
+|Gaia DR4 5329953843389830656|4.4124365554|264.746193324|95.23|8.8248731108|
+|Gaia DR4 4968502108854445568|4.413957551|264.83745306|50.07|8.827915102|
+|Gaia DR4 6077086013230609152|15.1176401492|907.058408952|32.72|30.2352802984|
+|Gaia DR4 5035191303009834368|22.4139685698|1344.838114188|45.72|44.8279371396|
+|Gaia DR4 2312625110467381504|51.963026754|3117.78160524|289.63|103.926053508|
