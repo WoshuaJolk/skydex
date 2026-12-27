@@ -1,0 +1,572 @@
+{
+ "stars": {
+  "Aldebaran": {
+   "kept": 3,
+   "epoch": 2019.184,
+   "ra_deg": 68.98052037,
+   "dec_deg": 16.50829682,
+   "err_mas": [
+    2.8,
+    2.5
+   ],
+   "rms_mas": 1.7,
+   "leave_one_out_mas": 1.3,
+   "published_error_mas": [
+    782,
+    820
+   ],
+   "published_minus_new_mas": [
+    290.0,
+    -473.0
+   ],
+   "published_off_mas": 555,
+   "published_minus_usno_mas": [
+    291,
+    -480
+   ],
+   "new_minus_usno_mas": [
+    0.6,
+    -7.9
+   ],
+   "usno_error_mas": [
+    1.6,
+    1.5
+   ],
+   "usno_flag": 3,
+   "new_with_usno_motion_minus_new": [
+    0.3,
+    0.0
+   ],
+   "broken_kept_miss_mas": 280,
+   "visits_used_by_esa": 5
+  },
+  "Alnilam": {
+   "kept": 5,
+   "epoch": 2018.974,
+   "ra_deg": 84.05339588,
+   "dec_deg": -1.20192454,
+   "err_mas": [
+    2.4,
+    2.2
+   ],
+   "rms_mas": 1.7,
+   "leave_one_out_mas": 0.9,
+   "published_error_mas": [
+    654,
+    749
+   ],
+   "published_minus_new_mas": [
+    -38.0,
+    -509.0
+   ],
+   "published_off_mas": 510,
+   "published_minus_usno_mas": [
+    -55,
+    -504
+   ],
+   "new_minus_usno_mas": [
+    -17.9,
+    4.9
+   ],
+   "usno_error_mas": [
+    4.7,
+    4.4
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    0.9,
+    0.1
+   ],
+   "broken_kept_miss_mas": 93,
+   "visits_used_by_esa": 6
+  },
+  "Antares": {
+   "kept": 4,
+   "epoch": 2019.062,
+   "ra_deg": 247.35184466,
+   "dec_deg": -26.43211871,
+   "err_mas": [
+    2.5,
+    2.0
+   ],
+   "rms_mas": 2.6,
+   "leave_one_out_mas": 2.7,
+   "published_error_mas": [
+    951,
+    948
+   ],
+   "published_minus_new_mas": [
+    191.0,
+    -158.0
+   ],
+   "published_off_mas": 248,
+   "published_minus_usno_mas": [
+    159,
+    -160
+   ],
+   "new_minus_usno_mas": [
+    -34.3,
+    -3.3
+   ],
+   "usno_error_mas": [
+    9.2,
+    8.4
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    0.8,
+    -0.4
+   ],
+   "broken_kept_miss_mas": 224,
+   "visits_used_by_esa": 5
+  },
+  "Bellatrix": {
+   "kept": 3,
+   "epoch": 2019.135,
+   "ra_deg": 81.28272291,
+   "dec_deg": 6.34963843,
+   "err_mas": [
+    11.0,
+    11.6
+   ],
+   "rms_mas": 13.1,
+   "leave_one_out_mas": 9.2,
+   "published_error_mas": [
+    717,
+    711
+   ],
+   "published_minus_new_mas": [
+    326.0,
+    -287.0
+   ],
+   "published_off_mas": 434,
+   "published_minus_usno_mas": [
+    332,
+    -292
+   ],
+   "new_minus_usno_mas": [
+    6.7,
+    -6.1
+   ],
+   "usno_error_mas": [
+    2.6,
+    2.3
+   ],
+   "usno_flag": 3,
+   "new_with_usno_motion_minus_new": [
+    -0.1,
+    -0.0
+   ],
+   "broken_kept_miss_mas": 135,
+   "visits_used_by_esa": 6
+  },
+  "Betelgeuse": {
+   "kept": 3,
+   "epoch": 2019.355,
+   "ra_deg": 88.79306745,
+   "dec_deg": 7.40711253,
+   "err_mas": [
+    9.4,
+    8.1
+   ],
+   "rms_mas": 10.0,
+   "leave_one_out_mas": 7.4,
+   "published_error_mas": [
+    733,
+    485
+   ],
+   "published_minus_new_mas": [
+    932.0,
+    -369.0
+   ],
+   "published_off_mas": 1003,
+   "published_minus_usno_mas": [
+    924,
+    -373
+   ],
+   "new_minus_usno_mas": [
+    -3.7,
+    -1.5
+   ],
+   "usno_error_mas": [
+    1.5,
+    1.2
+   ],
+   "usno_flag": 3,
+   "new_with_usno_motion_minus_new": [
+    0.1,
+    0.2
+   ],
+   "broken_kept_miss_mas": 284,
+   "visits_used_by_esa": 6
+  },
+  "Capella": {
+   "kept": 5,
+   "epoch": 2019.215,
+   "ra_deg": 79.17292142,
+   "dec_deg": 45.9957192,
+   "err_mas": [
+    4.7,
+    4.7
+   ],
+   "rms_mas": 2.0,
+   "leave_one_out_mas": 2.9,
+   "published_error_mas": [
+    925,
+    382
+   ],
+   "published_minus_new_mas": [
+    15.0,
+    -536.0
+   ],
+   "published_off_mas": 536,
+   "published_minus_usno_mas": [
+    9,
+    -537
+   ],
+   "new_minus_usno_mas": [
+    -8.9,
+    -3.1
+   ],
+   "usno_error_mas": [
+    1.8,
+    1.7
+   ],
+   "usno_flag": 1,
+   "new_with_usno_motion_minus_new": [
+    -0.7,
+    -0.4
+   ],
+   "broken_kept_miss_mas": 559,
+   "visits_used_by_esa": 6
+  },
+  "Castor": {
+   "kept": 7,
+   "epoch": 2019.05,
+   "ra_deg": 113.64826214,
+   "dec_deg": 31.88755971,
+   "err_mas": [
+    5.0,
+    2.5
+   ],
+   "rms_mas": 0.8,
+   "leave_one_out_mas": 0.6,
+   "published_error_mas": [
+    949,
+    165
+   ],
+   "published_minus_new_mas": [
+    306.0,
+    12.0
+   ],
+   "published_off_mas": 306,
+   "published_minus_usno_mas": [
+    289,
+    50
+   ],
+   "new_minus_usno_mas": [
+    -13.9,
+    34.1
+   ],
+   "usno_error_mas": [
+    3.2,
+    2.6
+   ],
+   "usno_flag": 1,
+   "new_with_usno_motion_minus_new": [
+    -26.5,
+    12.9
+   ],
+   "broken_kept_miss_mas": 0,
+   "visits_used_by_esa": 7
+  },
+  "Elnath": {
+   "kept": 5,
+   "epoch": 2019.206,
+   "ra_deg": 81.5731157,
+   "dec_deg": 28.6065268,
+   "err_mas": [
+    2.6,
+    2.2
+   ],
+   "rms_mas": 3.7,
+   "leave_one_out_mas": 2.7,
+   "published_error_mas": [
+    881,
+    638
+   ],
+   "published_minus_new_mas": [
+    53.0,
+    -453.0
+   ],
+   "published_off_mas": 456,
+   "published_minus_usno_mas": [
+    53,
+    -451
+   ],
+   "new_minus_usno_mas": [
+    -1.4,
+    1.5
+   ],
+   "usno_error_mas": [
+    2.1,
+    1.7
+   ],
+   "usno_flag": 1,
+   "new_with_usno_motion_minus_new": [
+    -0.0,
+    0.1
+   ],
+   "broken_kept_miss_mas": 178,
+   "visits_used_by_esa": 6
+  },
+  "Lambda Velorum": {
+   "kept": 14,
+   "epoch": 2019.205,
+   "ra_deg": 136.99882127,
+   "dec_deg": -43.43251909,
+   "err_mas": [
+    1.3,
+    1.0
+   ],
+   "rms_mas": 2.6,
+   "leave_one_out_mas": 0.8,
+   "published_error_mas": [
+    16,
+    15
+   ],
+   "published_minus_new_mas": [
+    318.0,
+    -124.0
+   ],
+   "published_off_mas": 341,
+   "published_minus_usno_mas": [
+    301,
+    -124
+   ],
+   "new_minus_usno_mas": [
+    -19.3,
+    -0.2
+   ],
+   "usno_error_mas": [
+    4.5,
+    4.5
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    -0.1,
+    0.1
+   ],
+   "broken_kept_miss_mas": 74,
+   "visits_used_by_esa": 16
+  },
+  "Rigel": {
+   "kept": 4,
+   "epoch": 2018.899,
+   "ra_deg": 78.63447104,
+   "dec_deg": -8.20164583,
+   "err_mas": [
+    2.2,
+    2.5
+   ],
+   "rms_mas": 1.2,
+   "leave_one_out_mas": 2.6,
+   "published_error_mas": [
+    519,
+    867
+   ],
+   "published_minus_new_mas": [
+    499.0,
+    -334.0
+   ],
+   "published_off_mas": 600,
+   "published_minus_usno_mas": [
+    459,
+    -344
+   ],
+   "new_minus_usno_mas": [
+    -41.7,
+    -8.5
+   ],
+   "usno_error_mas": [
+    4.5,
+    4.2
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    0.6,
+    0.2
+   ],
+   "broken_kept_miss_mas": 255,
+   "visits_used_by_esa": 5
+  },
+  "Sargas": {
+   "kept": 6,
+   "epoch": 2019.114,
+   "ra_deg": 264.32972254,
+   "dec_deg": -42.99781774,
+   "err_mas": [
+    2.1,
+    1.7
+   ],
+   "rms_mas": 2.1,
+   "leave_one_out_mas": 1.3,
+   "published_error_mas": [
+    799,
+    246
+   ],
+   "published_minus_new_mas": [
+    -1613.0,
+    491.0
+   ],
+   "published_off_mas": 1686,
+   "published_minus_usno_mas": [
+    -1654,
+    486
+   ],
+   "new_minus_usno_mas": [
+    -39.8,
+    -11.0
+   ],
+   "usno_error_mas": [
+    7.0,
+    6.4
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    -0.2,
+    0.6
+   ],
+   "broken_kept_miss_mas": 0,
+   "visits_used_by_esa": 6
+  },
+  "Shaula": {
+   "kept": 9,
+   "epoch": 2019.091,
+   "ra_deg": 263.40215597,
+   "dec_deg": -37.10397812,
+   "err_mas": [
+    2.8,
+    2.3
+   ],
+   "rms_mas": 4.6,
+   "leave_one_out_mas": 2.5,
+   "published_error_mas": [
+    84,
+    32
+   ],
+   "published_minus_new_mas": [
+    -248.0,
+    79.0
+   ],
+   "published_off_mas": 261,
+   "published_minus_usno_mas": [
+    -252,
+    76
+   ],
+   "new_minus_usno_mas": [
+    -11.4,
+    -4.6
+   ],
+   "usno_error_mas": [
+    7.0,
+    6.4
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    0.2,
+    0.2
+   ],
+   "broken_kept_miss_mas": 0,
+   "visits_used_by_esa": 9
+  },
+  "Spica": {
+   "kept": 8,
+   "epoch": 2018.896,
+   "ra_deg": 201.29802065,
+   "dec_deg": -11.16147827,
+   "err_mas": [
+    3.4,
+    3.1
+   ],
+   "rms_mas": 6.4,
+   "leave_one_out_mas": 3.2,
+   "published_error_mas": [
+    40,
+    15
+   ],
+   "published_minus_new_mas": [
+    -137.0,
+    59.0
+   ],
+   "published_off_mas": 149,
+   "published_minus_usno_mas": [
+    -158,
+    58
+   ],
+   "new_minus_usno_mas": [
+    -22.3,
+    -1.7
+   ],
+   "usno_error_mas": [
+    5.6,
+    5.3
+   ],
+   "usno_flag": 2,
+   "new_with_usno_motion_minus_new": [
+    0.6,
+    -0.2
+   ],
+   "broken_kept_miss_mas": 0,
+   "visits_used_by_esa": 8
+  }
+ },
+ "lambda_velorum": {
+  "all visits ESA used": {
+   "n": 16,
+   "rms": 52.88770509190212,
+   "x": [
+    6.36697555086123,
+    -2.2195836382600476,
+    12.946119804696501,
+    -188.29639025282867,
+    74.55946969514221
+   ],
+   "e": [
+    54.28101542871441,
+    51.014834382358224,
+    26.33388276912261,
+    32.363498281436506,
+    28.12120212045374
+   ]
+  },
+  "without the broken ones": {
+   "n": 14,
+   "rms": 2.33692654613908,
+   "x": [
+    -314.1607475796321,
+    121.18135318822375,
+    3.522849911256018,
+    -25.72065425755727,
+    14.569269391986499
+   ],
+   "e": [
+    4.925651180860911,
+    2.79653431774143,
+    1.1704611388501605,
+    2.608994136094538,
+    1.4803328659612018
+   ]
+  }
+ },
+ "betelgeuse_minus_alma": {
+  "new": [
+   -18.55730653666616,
+   6.012706821720343
+  ],
+  "published": [
+   911.8117114582378,
+   -365.65684728389004
+  ]
+ }
+}
