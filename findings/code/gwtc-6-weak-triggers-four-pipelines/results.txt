@@ -1,0 +1,233 @@
+== check_numbers.py
+Triggers seen by two or more pipelines
+  O4a: 104 of 1316 = 7.9%
+  O4b: 122 of 1725 = 7.1%
+  O4c: 150 of 1322 = 11.3%
+  O4a+O4b share 7.4%: that would give 98 in O4c
+Best k of 1,322: share of simulated weak signals scoring at least as high (real mergers expected if 29 / 43 are in the list)
+  highest p_astro                  best 3:  2.2% (0.6 / 0.9)   best 6:  2.7% (0.8 / 1.1)   best 13:  5.3% (1.5 / 2.3)   best 40: 14.5% (4.2 / 6.2)   best 132: 41.2% (11.9 / 17.7)
+  sum of p_astro                   best 3:  1.6% (0.5 / 0.7)   best 6:  3.4% (1.0 / 1.5)   best 13:  9.9% (2.9 / 4.2)   best 40: 18.7% (5.4 / 8.0)   best 132: 42.4% (12.3 / 18.2)
+  sum of log(1/FAR)                best 3:  2.4% (0.7 / 1.0)   best 6:  6.2% (1.8 / 2.7)   best 13:  9.0% (2.6 / 3.9)   best 40: 19.9% (5.8 / 8.6)   best 132: 45.3% (13.1 / 19.5)
+  random forest                    best 3:  2.4% (0.7 / 1.0)   best 6:  4.4% (1.3 / 1.9)   best 13:  9.8% (2.8 / 4.2)   best 40: 30.2% (8.8 / 13.0)   best 132: 58.7% (17.0 / 25.2)
+  boosted trees                    best 3:  4.4% (1.3 / 1.9)   best 6:  5.4% (1.6 / 2.3)   best 13: 12.0% (3.5 / 5.2)   best 40: 32.6% (9.4 / 14.0)   best 132: 56.7% (16.4 / 24.4)
+  logistic model                   best 3:  4.0% (1.2 / 1.7)   best 6:  6.6% (1.9 / 2.9)   best 13:  9.8% (2.8 / 4.2)   best 40: 29.6% (8.6 / 12.7)   best 132: 54.9% (15.9 / 23.6)
+  second code, trained on O4c      best 3:  6.0% (1.8 / 2.6)   best 6:  7.6% (2.2 / 3.3)   best 13: 13.8% (4.0 / 5.9)   best 40: 34.1% (9.9 / 14.7)   best 132: 61.6% (17.9 / 26.5)
+  second code, trained on O4a+O4b  best 3:  8.1% (2.4 / 3.5)   best 6:  9.4% (2.7 / 4.1)   best 13: 15.8% (4.6 / 6.8)   best 40: 34.1% (9.9 / 14.7)   best 132: 62.2% (18.0 / 26.7)
+Chance of each of the best 6 if 29 are real, by scoring: 0.21, 0.26, 0.32, 0.37, 0.46
+O4c triggers among the best 13 in all eight scorings, with their place in each
+  GW250813_063746 S250813ak  pipelines 3, highest p_astro 0.4, places [1, 4, 2, 3, 2, 2, 2, 4]
+  GW250726_141553 S250726cb  pipelines 3, highest p_astro 0.149, places [8, 1, 9, 6, 5, 8, 5, 8]
+  GW251014_102243 S251014cd  pipelines 2, highest p_astro 0.299, places [2, 5, 4, 8, 11, 7, 8, 5]
+  GW251011_213636 S251011cy  pipelines 3, highest p_astro 0.425, places [12, 6, 3, 9, 3, 6, 12, 3]
+  GW251017_063031 S251017at  pipelines 2, highest p_astro 0.249, places [6, 13, 12, 1, 7, 3, 9, 7]
+  GW251011_094556 S251011ax  pipelines 4, highest p_astro 0.422, places [18, 9, 1, 2, 1, 1, 1, 1]   (not in all eight)
+Chirp masses (detector frame, solar masses; GstLAL, MBTA, PyCBC) and lowest false-alarm rate per year
+  GW250813_063746 ['44.7', '49.0', '47.2'] 17
+  GW250726_141553 ['41.2', '28.1', '51.2'] 82
+  GW251014_102243 ['50.7', '-', '51.2'] 28
+  GW251011_213636 ['36.3', '25.7', '38.7'] 16
+  GW251017_063031 ['57.5', '-', '62.6'] 35
+  GW251011_094556 ['46.3', '49.0', '47.2'] 16
+GW251011_094556 among all 4363 triggers of O4a+O4b+O4c: ['1', '1', '1']
+The planned model (calibrated on O4a+O4b): triggers with a chance of one half or more in both of its versions
+  if 43 are real: 15
+  if 29 are real: 0
+Outside test: 36 O4a events judged from strain by Williams and Williams (arXiv:2611.16985). AUC: 1 = perfect order, 0.5 = chance
+  29 pass, 7 noise or glitch
+  planned model, trees                   0.70
+  planned model, logistic                0.64
+  highest p_astro                        0.71
+  lowest false-alarm rate                0.72
+  random forest (repeat, not planned)    0.64
+  boosted trees (repeat, not planned)    0.67
+  logistic model (repeat, not planned)   0.63
+
+== combine.py
+GstLAL network SNR: sum over detectors
+O4a 1316 triggers, by number of pipelines {1: 1212, 2: 82, 3: 20, 4: 2} ; two or more: 0.079
+O4b 1725 triggers, by number of pipelines {1: 1603, 2: 105, 3: 15, 4: 2} ; two or more: 0.071
+O4c 1322 triggers, by number of pipelines {1: 1172, 2: 119, 3: 27, 4: 4} ; two or more: 0.113
+
+O4c alone: share of simulated weak signals in the best 13 (top 1%), 90% range over resampled 10-day blocks; best 40; best 132
+  forest             0.098 (0.056-0.182)  0.302  0.587   expected real among 13 if 29 real: 2.8
+  boosted            0.120 (0.075-0.164)  0.326  0.567   expected real among 13 if 29 real: 3.5
+  logistic           0.098 (0.073-0.156)  0.296  0.549   expected real among 13 if 29 real: 2.8
+  mean of 3          0.119 (0.072-0.174)  0.280  0.578   expected real among 13 if 29 real: 3.4
+  highest p_astro    0.053 (0.035-0.067)  0.145  0.412   expected real among 13 if 29 real: 1.5
+  sum of p_astro     0.099 (0.046-0.127)  0.187  0.424   expected real among 13 if 29 real: 2.9
+  sum of log(1/FAR)  0.090 (0.064-0.134)  0.199  0.453   expected real among 13 if 29 real: 2.6
+  forest divided by highest p_astro (90% range): best 13: 1.84 (1.27-3.60); best 40: 2.08 (1.51-2.42); best 132: 1.43 (1.34-1.57)
+  boosted divided by highest p_astro (90% range): best 13: 2.25 (1.37-3.61); best 40: 2.24 (1.59-2.62); best 132: 1.38 (1.30-1.54)
+  logistic divided by highest p_astro (90% range): best 13: 1.84 (1.32-3.24); best 40: 2.04 (1.48-2.40); best 132: 1.33 (1.23-1.51)
+  mean of 3 divided by highest p_astro (90% range): best 13: 2.23 (1.34-3.51); best 40: 1.93 (1.59-2.43); best 132: 1.40 (1.32-1.57)
+  sum of log(1/FAR) divided by highest p_astro (90% range): best 13: 1.69 (1.26-2.71); best 40: 1.37 (1.07-1.64); best 132: 1.10 (1.05-1.19)
+  forest divided by sum of p_astro (90% range): best 13: 0.99 (0.66-2.28); best 40: 1.62 (1.28-2.00); best 132: 1.39 (1.28-1.45)
+  boosted divided by sum of p_astro (90% range): best 13: 1.21 (0.90-2.16); best 40: 1.74 (1.35-2.12); best 132: 1.34 (1.24-1.43)
+  logistic divided by sum of p_astro (90% range): best 13: 0.99 (0.82-1.90); best 40: 1.58 (1.25-1.89); best 132: 1.30 (1.18-1.40)
+  mean of 3 divided by sum of p_astro (90% range): best 13: 1.20 (0.83-2.12); best 40: 1.50 (1.38-2.04); best 132: 1.36 (1.25-1.45)
+  sum of log(1/FAR) divided by sum of p_astro (90% range): best 13: 0.91 (0.78-1.49); best 40: 1.07 (0.91-1.29); best 132: 1.07 (1.00-1.10)
+  forest divided by sum of log(1/FAR) (90% range): best 13: 1.09 (0.63-1.99); best 40: 1.52 (1.20-1.85); best 132: 1.30 (1.23-1.38)
+  boosted divided by sum of log(1/FAR) (90% range): best 13: 1.33 (0.87-1.89); best 40: 1.63 (1.23-1.90); best 132: 1.25 (1.19-1.37)
+  logistic divided by sum of log(1/FAR) (90% range): best 13: 1.09 (0.86-1.64); best 40: 1.49 (1.15-1.73); best 132: 1.21 (1.14-1.34)
+  mean of 3 divided by sum of log(1/FAR) (90% range): best 13: 1.32 (0.83-1.84); best 40: 1.41 (1.25-1.83); best 132: 1.28 (1.21-1.39)
+
+Leak test, 260 clear events, AUC: {'forest': 0.61, 'boosted': 0.65, 'logistic': 0.58, 'mean of 3': 0.63}
+
+All 4363 triggers of O4a+O4b+O4c together (LVK counts: 29, 32, 29 real)
+  forest | O4c among the best 44: [('GW251011_094556', 1), ('GW250813_063746', 5), ('GW251017_063031', 8), ('GW251020_222531', 10), ('GW250728_060508', 12), ('GW251011_213636', 15), ('GW251014_102243', 17), ('GW250726_141553', 18), ('GW250308_213206', 20), ('GW251025_201546', 21), ('GW250214_125255', 22), ('GW250824_232448', 24), ('GW250801_162728', 25), ('GW250309_065637', 28), ('GW251020_150425', 32), ('GW250808_104013', 33), ('GW250810_074929', 36), ('GW250401_080613', 37), ('GW251112_164620', 41), ('GW250222_182347', 42)]
+     expected real O4c mergers among the best k O4c triggers (chance each): 1: 0.4 (0.38), 3: 1.3 (0.42), 5: 1.6 (0.32), 6: 1.8 (0.30), 7: 1.9 (0.27), 8: 2.3 (0.29), 10: 2.7 (0.27), 13: 3.2 (0.25), 20: 4.8 (0.24)
+  boosted | O4c among the best 44: [('GW251011_094556', 1), ('GW250813_063746', 4), ('GW250728_060508', 9), ('GW250401_080613', 10), ('GW250726_141553', 12), ('GW250309_065637', 13), ('GW250810_074929', 15), ('GW251014_102243', 16), ('GW251017_063031', 17), ('GW251020_222531', 18), ('GW250214_125255', 19), ('GW251011_213636', 20), ('GW250308_213206', 21), ('GW250702_141702', 26), ('GW250806_043212', 27), ('GW250306_073643', 35), ('GW250818_093520', 36), ('GW250208_091312', 37)]
+     expected real O4c mergers among the best k O4c triggers (chance each): 1: 0.1 (0.06), 3: 1.2 (0.40), 5: 2.1 (0.42), 6: 2.1 (0.35), 7: 2.5 (0.35), 8: 2.5 (0.31), 10: 2.7 (0.27), 13: 2.9 (0.22), 20: 6.3 (0.32)
+  logistic | O4c among the best 44: [('GW251011_094556', 1), ('GW250728_060508', 4), ('GW251011_213636', 8), ('GW250813_063746', 9), ('GW251014_102243', 10), ('GW250313_233537', 13), ('GW251017_063031', 16), ('GW250726_141553', 17), ('GW251020_222531', 18), ('GW250214_125255', 20), ('GW250806_043212', 21), ('GW250822_140804', 27), ('GW250614_150714', 28), ('GW250824_232448', 32), ('GW251025_201546', 34), ('GW250720_133144', 37), ('GW250801_162728', 38), ('GW250818_010212', 41), ('GW250308_213206', 42), ('GW250815_041708', 44)]
+     expected real O4c mergers among the best k O4c triggers (chance each): 1: 0.0 (0.00), 3: 1.2 (0.40), 5: 1.4 (0.27), 6: 1.6 (0.27), 7: 2.3 (0.32), 8: 2.3 (0.28), 10: 2.6 (0.26), 13: 3.4 (0.26), 20: 4.7 (0.23)
+  mean of 3 | O4c among the best 44: [('GW251011_094556', 1), ('GW250728_060508', 6), ('GW250813_063746', 7), ('GW251011_213636', 10), ('GW251014_102243', 12), ('GW251017_063031', 13), ('GW251020_222531', 14), ('GW250726_141553', 15), ('GW250214_125255', 18), ('GW250308_213206', 22), ('GW250313_233537', 26), ('GW250309_065637', 27), ('GW250401_080613', 29), ('GW251025_201546', 31), ('GW250824_232448', 33), ('GW250810_074929', 34), ('GW250806_043212', 37), ('GW250614_150714', 38), ('GW250801_162728', 40), ('GW250822_140804', 41)]
+     expected real O4c mergers among the best k O4c triggers (chance each): 1: 0.0 (0.00), 3: 0.9 (0.29), 5: 1.5 (0.29), 6: 1.8 (0.30), 7: 2.0 (0.28), 8: 2.0 (0.25), 10: 3.4 (0.34), 13: 3.8 (0.29), 20: 5.1 (0.25)
+
+== combine.py, with 'raw' (GstLAL network SNR as listed; not used)
+GstLAL network SNR: as listed
+O4a 1316 triggers, by number of pipelines {1: 1212, 2: 82, 3: 20, 4: 2} ; two or more: 0.079
+O4b 1725 triggers, by number of pipelines {1: 1603, 2: 105, 3: 15, 4: 2} ; two or more: 0.071
+O4c 1322 triggers, by number of pipelines {1: 1172, 2: 119, 3: 27, 4: 4} ; two or more: 0.113
+
+O4c alone: share of simulated weak signals in the best 13 (top 1%), 90% range over resampled 10-day blocks; best 40; best 132
+  forest             0.129 (0.103-0.213)  0.319  0.609   expected real among 13 if 29 real: 3.7
+  boosted            0.156 (0.119-0.231)  0.350  0.586   expected real among 13 if 29 real: 4.5
+  logistic           0.140 (0.101-0.180)  0.299  0.557   expected real among 13 if 29 real: 4.0
+  mean of 3          0.169 (0.137-0.237)  0.322  0.607   expected real among 13 if 29 real: 4.9
+  highest p_astro    0.053 (0.035-0.067)  0.145  0.412   expected real among 13 if 29 real: 1.5
+  sum of p_astro     0.099 (0.046-0.127)  0.187  0.424   expected real among 13 if 29 real: 2.9
+  sum of log(1/FAR)  0.090 (0.064-0.134)  0.199  0.453   expected real among 13 if 29 real: 2.6
+  best 13, forest divided by highest p_astro: 2.42 (90% 1.92-4.18)
+
+== gstlal_snr_check.py
+O4a cwb     table      n=   347  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a cwb     injections n= 46922  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a gstlal  table      n=   456  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a gstlal  injections n= 85282  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a mbta    table      n=   576  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a mbta    injections n= 46938  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a pycbc   table      n=   477  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4a pycbc   injections n= 86814  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b cwb     table      n=   321  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b cwb     injections n= 41780  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b gstlal  table      n=   688  network / root-sum-square: median 1.0298, 5th to 95th percentile 1.0000 to 1.0904
+O4b gstlal  injections n= 89272  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b mbta    table      n=   682  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b mbta    injections n= 56227  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b pycbc   table      n=   654  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4b pycbc   injections n= 90200  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c cwb     table      n=   288  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c cwb     injections n= 39831  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c gstlal  table      n=   568  network / root-sum-square: median 1.0279, 5th to 95th percentile 1.0000 to 1.0856
+O4c gstlal  injections n= 77936  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c mbta    table      n=   484  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c mbta    injections n= 49949  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c pycbc   table      n=   485  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+O4c pycbc   injections n= 78515  network / root-sum-square: median 1.0000, 5th to 95th percentile 1.0000 to 1.0000
+
+== stability.py base
+Order of the six: GW250813_063746, GW250726_141553, GW251014_102243, GW251011_213636, GW251017_063031, GW251011_094556
+PyCBC p_astro stand-in against the listed value, 400 O4c triggers: correlation of the logits 0.64
+highest p_astro, stand-in on both sides: best 13 3.6%, best 40 13.5%
+  as in the entry            forest           best 13:  9.8%  best 40: 30.2%   places of the six: [1, 8, 2, 12, 6, 18]
+  as in the entry            boosted          best 13: 12.0%  best 40: 32.6%   places of the six: [4, 1, 5, 6, 13, 9]
+  as in the entry            logistic         best 13:  9.8%  best 40: 29.6%   places of the six: [2, 9, 4, 3, 12, 1]
+  as in the entry            mean of 3        best 13: 11.9%  best 40: 28.0%   places of the six: [2, 5, 3, 4, 8, 1]
+  one shuffle, number 1      forest           best 13:  8.1%  best 40: 28.9%   places of the six: [1, 13, 4, 20, 6, 17]
+  one shuffle, number 1      boosted          best 13: 12.5%  best 40: 32.1%   places of the six: [4, 2, 6, 9, 17, 7]
+  one shuffle, number 1      logistic         best 13:  9.2%  best 40: 29.3%   places of the six: [2, 9, 6, 3, 10, 1]
+  one shuffle, number 1      mean of 3        best 13:  9.2%  best 40: 28.3%   places of the six: [2, 5, 3, 6, 7, 1]
+  one shuffle, number 2      forest           best 13: 10.7%  best 40: 28.7%   places of the six: [1, 8, 2, 4, 7, 20]
+  one shuffle, number 2      boosted          best 13: 10.9%  best 40: 30.9%   places of the six: [4, 2, 5, 3, 13, 12]
+  one shuffle, number 2      logistic         best 13: 10.3%  best 40: 29.2%   places of the six: [3, 10, 4, 2, 12, 1]
+  one shuffle, number 2      mean of 3        best 13: 12.4%  best 40: 29.7%   places of the six: [1, 5, 3, 4, 8, 2]
+  one shuffle, number 3      forest           best 13: 10.9%  best 40: 28.2%   places of the six: [1, 10, 2, 29, 4, 6]
+  one shuffle, number 3      boosted          best 13: 12.0%  best 40: 33.8%   places of the six: [2, 1, 8, 6, 13, 4]
+  one shuffle, number 3      logistic         best 13: 11.2%  best 40: 30.0%   places of the six: [2, 8, 4, 3, 11, 1]
+  one shuffle, number 3      mean of 3        best 13: 10.7%  best 40: 31.6%   places of the six: [1, 4, 3, 5, 8, 2]
+  one shuffle, number 4      forest           best 13:  6.6%  best 40: 29.2%   places of the six: [1, 5, 2, 3, 7, 10]
+  one shuffle, number 4      boosted          best 13:  9.9%  best 40: 31.0%   places of the six: [5, 2, 4, 3, 18, 8]
+  one shuffle, number 4      logistic         best 13:  9.7%  best 40: 30.5%   places of the six: [2, 11, 5, 3, 9, 1]
+  one shuffle, number 4      mean of 3        best 13:  9.4%  best 40: 28.3%   places of the six: [2, 6, 3, 5, 9, 1]
+  one shuffle, number 5      forest           best 13:  9.3%  best 40: 32.5%   places of the six: [1, 7, 3, 24, 4, 20]
+  one shuffle, number 5      boosted          best 13: 10.3%  best 40: 32.7%   places of the six: [4, 2, 9, 7, 5, 12]
+  one shuffle, number 5      logistic         best 13: 10.2%  best 40: 28.4%   places of the six: [2, 11, 3, 4, 9, 1]
+  one shuffle, number 5      mean of 3        best 13:  9.3%  best 40: 31.4%   places of the six: [1, 6, 3, 9, 5, 2]
+  one shuffle, number 6      forest           best 13:  9.4%  best 40: 31.6%   places of the six: [1, 12, 2, 19, 4, 14]
+  one shuffle, number 6      boosted          best 13: 10.9%  best 40: 33.8%   places of the six: [5, 2, 3, 12, 8, 6]
+  one shuffle, number 6      logistic         best 13: 10.5%  best 40: 29.0%   places of the six: [2, 10, 3, 4, 9, 1]
+  one shuffle, number 6      mean of 3        best 13:  9.5%  best 40: 31.3%   places of the six: [2, 6, 3, 5, 4, 1]
+
+== stability.py mix
+  power law only             forest           best 13: 12.6%  best 40: 27.4%   places of the six: [3, 12, 7, 19, 16, 34]
+  power law only             boosted          best 13: 12.2%  best 40: 28.0%   places of the six: [12, 2, 15, 18, 26, 4]
+  power law only             logistic         best 13:  9.1%  best 40: 26.4%   places of the six: [3, 18, 6, 8, 16, 1]
+  power law only             mean of 3        best 13: 10.1%  best 40: 31.8%   places of the six: [2, 12, 6, 10, 15, 1]
+  power law only             highest p_astro  best 13:  5.7%  best 40: 14.0%   places of the six: [20, 114, 41, 13, 59, 16]
+  power law only             sum log(1/FAR)   best 13:  8.1%  best 40: 18.8%   places of the six: [19, 18, 24, 5, 36, 1]
+  more at 10 solar masses    forest           best 13:  9.4%  best 40: 28.6%   places of the six: [1, 7, 2, 13, 10, 18]
+  more at 10 solar masses    boosted          best 13: 10.6%  best 40: 32.4%   places of the six: [3, 1, 5, 6, 17, 8]
+  more at 10 solar masses    logistic         best 13: 10.1%  best 40: 29.5%   places of the six: [2, 10, 5, 3, 11, 1]
+  more at 10 solar masses    mean of 3        best 13: 12.9%  best 40: 30.4%   places of the six: [2, 5, 3, 4, 10, 1]
+  more at 10 solar masses    highest p_astro  best 13:  5.3%  best 40: 14.5%   places of the six: [20, 114, 41, 13, 59, 16]
+  more at 10 solar masses    sum log(1/FAR)   best 13:  9.0%  best 40: 19.9%   places of the six: [19, 18, 24, 5, 36, 1]
+  twice the peak at 34       forest           best 13: 11.7%  best 40: 33.4%   places of the six: [1, 4, 2, 9, 5, 16]
+  twice the peak at 34       boosted          best 13: 11.6%  best 40: 34.0%   places of the six: [5, 1, 7, 3, 11, 8]
+  twice the peak at 34       logistic         best 13: 12.5%  best 40: 30.9%   places of the six: [3, 8, 4, 2, 10, 1]
+  twice the peak at 34       mean of 3        best 13: 11.6%  best 40: 33.3%   places of the six: [2, 5, 3, 4, 8, 1]
+  twice the peak at 34       highest p_astro  best 13:  5.3%  best 40: 14.6%   places of the six: [20, 114, 41, 13, 59, 16]
+  twice the peak at 34       sum log(1/FAR)   best 13:  9.2%  best 40: 20.2%   places of the six: [19, 18, 24, 5, 36, 1]
+  heavy                      forest           best 13: 12.9%  best 40: 32.6%   places of the six: [1, 6, 2, 9, 4, 14]
+  heavy                      boosted          best 13: 11.2%  best 40: 36.3%   places of the six: [7, 1, 9, 4, 12, 8]
+  heavy                      logistic         best 13: 12.9%  best 40: 33.2%   places of the six: [5, 9, 4, 2, 10, 1]
+  heavy                      mean of 3        best 13: 11.6%  best 40: 34.9%   places of the six: [2, 5, 3, 4, 7, 1]
+  heavy                      highest p_astro  best 13:  5.3%  best 40: 14.6%   places of the six: [20, 114, 41, 13, 59, 16]
+  heavy                      sum log(1/FAR)   best 13:  9.3%  best 40: 20.2%   places of the six: [19, 18, 24, 5, 36, 1]
+  equal thirds               forest           best 13: 16.7%  best 40: 36.6%   places of the six: [2, 4, 1, 8, 6, 14]
+  equal thirds               boosted          best 13: 14.7%  best 40: 40.4%   places of the six: [9, 1, 6, 3, 11, 7]
+  equal thirds               logistic         best 13: 12.2%  best 40: 34.5%   places of the six: [5, 9, 4, 3, 11, 1]
+  equal thirds               mean of 3        best 13: 12.5%  best 40: 38.8%   places of the six: [3, 5, 1, 4, 7, 2]
+  equal thirds               highest p_astro  best 13:  5.2%  best 40: 14.7%   places of the six: [20, 114, 41, 13, 59, 16]
+  equal thirds               sum log(1/FAR)   best 13:  9.4%  best 40: 20.3%   places of the six: [19, 18, 24, 5, 36, 1]
+
+== stability.py outside
+forest: AUC 0.64, one-sided permutation p 0.143
+boosted: AUC 0.67, one-sided permutation p 0.076
+logistic: AUC 0.63, one-sided permutation p 0.153
+
+== stability.py balance (2026-12-27)
+MBTA triggers with a second LIGO SNR below 3.5, O4c list: 14.7%
+  MBTA triggers with a second LIGO SNR below 3.5, weak simulated signals: 0.8%
+  without H1/L1 balance      forest           best 13:  8.5%  best 40: 26.2%   places of the six: [1, 4, 2, 8, 12, 17]
+  without H1/L1 balance      boosted          best 13: 10.8%  best 40: 32.1%   places of the six: [6, 1, 3, 4, 8, 12]
+  without H1/L1 balance      logistic         best 13:  9.8%  best 40: 29.6%   places of the six: [2, 9, 4, 3, 12, 1]
+  without H1/L1 balance      mean of 3        best 13: 10.5%  best 40: 27.4%   places of the six: [1, 5, 3, 4, 8, 2]
+
+== transfer_test.py (2026-12-27)
+inputs: spin, mass ratio, chirp mass, balance; 259 clear real events
+  above the level that 30% of the list exceeds: clear real 69% (90% range 64 to 74), clear simulated 71%, weak simulated 75%; real / simulated 0.97
+  above the level that 10% of the list exceeds: clear real 34% (90% range 29 to 39), clear simulated 38%, weak simulated 40%; real / simulated 0.91
+  above the level that 3% of the list exceeds: clear real 10% (90% range 7 to 13), clear simulated 13%, weak simulated 14%; real / simulated 0.75
+inputs: spin, mass ratio, balance; 259 clear real events
+  above the level that 30% of the list exceeds: clear real 45% (90% range 39 to 50), clear simulated 48%, weak simulated 53%; real / simulated 0.94
+  above the level that 10% of the list exceeds: clear real 12% (90% range 9 to 15), clear simulated 14%, weak simulated 17%; real / simulated 0.88
+  above the level that 3% of the list exceeds: clear real 5% (90% range 3 to 7), clear simulated 5%, weak simulated 6%; real / simulated 1.01
+inputs: spin, mass ratio, chirp mass; 259 clear real events
+  above the level that 30% of the list exceeds: clear real 69% (90% range 65 to 74), clear simulated 73%, weak simulated 75%; real / simulated 0.96
+  above the level that 10% of the list exceeds: clear real 27% (90% range 22 to 31), clear simulated 30%, weak simulated 36%; real / simulated 0.87
+  above the level that 3% of the list exceeds: clear real 6% (90% range 4 to 9), clear simulated 7%, weak simulated 12%; real / simulated 0.89
+inputs: spin, mass ratio; 259 clear real events
+  above the level that 30% of the list exceeds: clear real 53% (90% range 47 to 58), clear simulated 51%, weak simulated 50%; real / simulated 1.03
+  above the level that 10% of the list exceeds: clear real 13% (90% range 10 to 17), clear simulated 17%, weak simulated 18%; real / simulated 0.76
+  above the level that 3% of the list exceeds: clear real 4% (90% range 2 to 6), clear simulated 5%, weak simulated 6%; real / simulated 0.85
+
+== fresh_check.py (2026-12-27)
+1322 triggers, 19592 simulated weak signals
+  highest p_astro                              best 13:  4.8% (3 to 6)   best 40: 15.3% (12 to 20)   real among 13 if 29 are real: 1.4
+  sum of log(1/FAR)                            best 13:  9.2% (7 to 13)   best 40: 20.1% (16 to 25)   real among 13 if 29 are real: 2.7
+  trees: FAR, SNR, chirp mass                  best 13:  7.3% (4 to 13)   best 40: 25.1% (18 to 32)   real among 13 if 29 are real: 2.1
+  linear: FAR, SNR, chirp mass                 best 13:  9.0% (7 to 13)   best 40: 21.3% (17 to 29)   real among 13 if 29 are real: 2.6
+  trees: and spin, mass ratio                  best 13:  7.2% (4 to 15)   best 40: 30.5% (25 to 38)   real among 13 if 29 are real: 2.1
+  linear: and spin, mass ratio                 best 13: 10.2% (7 to 15)   best 40: 25.6% (20 to 36)   real among 13 if 29 are real: 2.9
+  trees: and H1/L1 balance, cWB mass           best 13: 20.9% (13 to 29)   best 40: 39.2% (31 to 48)   real among 13 if 29 are real: 6.1
+  linear: and H1/L1 balance, cWB mass          best 13: 18.1% (11 to 24)   best 40: 33.1% (29 to 46)   real among 13 if 29 are real: 5.2
