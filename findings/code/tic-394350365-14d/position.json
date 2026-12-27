@@ -1,0 +1,40 @@
+{
+ "dips": 14,
+ "mean_depth_of_the_pair_ppm": 738,
+ "star_B_from_A_arcsec": [
+  2.8,
+  2.0
+ ],
+ "difference_image": {
+  "east_north_arcsec": [
+   1.6,
+   -0.9
+  ],
+  "error": [
+   1.4,
+   1.4
+  ],
+  "misfit": {
+   "best": 618.1,
+   "star_A": 619.7,
+   "star_B": 623.0,
+   "next_star_28_arcsec": 703.2,
+   "next_star_33_arcsec": 720.1
+  }
+ },
+ "photocentre": {
+  "east_north_arcsec": [
+   1.9,
+   1.0
+  ],
+  "error": [
+   1.1,
+   1.2
+  ],
+  "misfit": {
+   "star_A": 5.4,
+   "star_B": 0.5
+  }
+ },
+ "note": "places are given from the common centre of light of the pair; star A lies at -0.4, -0.3 and star B at 2.4, 1.7"
+}
