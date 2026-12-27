@@ -63,6 +63,37 @@ viewer_data:
     M0: 32.01382
     n: 0.003501536
     epoch: 2456779.761852
+  dots:
+  - {x: -40.46, y: -8.47, z: -0.93}
+  - {x: -29.52, y: -25.52, z: -0.72}
+  - {x: -30.91, y: -26.71, z: 0.62}
+  - {x: -33.66, y: -28.89, z: 0.32}
+  - {x: -36.45, y: -29.14, z: -0.58}
+  - {x: -31.93, y: -27.37, z: 0.71}
+  - {x: -30.97, y: -26.38, z: 2.09}
+  - {x: -27.99, y: -22.34, z: 1.15}
+  - {x: -32.57, y: -28.3, z: 1.82}
+  - {x: -26.81, y: -22.03, z: 0.79}
+  - {x: -34.61, y: -27.8, z: 1.32}
+  - {x: -34.67, y: -23.24, z: -1.48}
+  - {x: -31.09, y: -19.14, z: -2.67}
+  - {x: -28.96, y: -19.84, z: -0.67}
+  - {x: -35.8, y: -24.52, z: -1.29}
+  - {x: -38.03, y: -26.3, z: -2.8}
+  - {x: -27.75, y: -32.69, z: 1.59}
+  - {x: -29.52, y: -28.06, z: 1.8}
+  - {x: -31.31, y: -22.44, z: -0.73}
+  - {x: -41.06, y: -28.71, z: -0.67}
+  - {x: -27.1, y: -28.1, z: 2.12}
+  - {x: -31.37, y: -28.45, z: -0.85}
+  - {x: -30.57, y: 29.96, z: -0.24}
+  - {x: -31.33, y: 29.89, z: 0.32}
+  - {x: -30.6, y: 29.34, z: -0.67}
+  - {x: -29.51, y: 28.75, z: -0.3}
+  - {x: -27.57, y: 26.15, z: -0.21}
+  - {x: -35.04, y: 33.1, z: -0.01}
+  - {x: -34.58, y: 33.86, z: -0.55}
+  - {x: -30.45, y: 29.5, z: 0.42}
   obs_jd:
   - 2456777.724295
   - 2456777.760265
@@ -141,6 +172,8 @@ Median magnitudes of the 22 objects run from 22.9 to 24.1. SLLTNN2 has the wides
 
 I compared the positions and orbital planes with the published lists named above and found no compatible identification. As a check, two objects already published by Cerati matched the planes listed there within 0.0012°. Among the first 21 orbits, the closest plane is 0.028° away (SLLTNN4 and GCT0591), and its perihelion points elsewhere. For SLLTNE3, no listed orbit matches. The first 11 single-season objects could be compared only through positions. For the eight from 2022, I also compared the orbital planes where no positions are published; for SLLTNW6 that check is not conclusive.
 
+In the 3D view, red is the lead object, SLLTNS18, with the years of its observations. Amber marks five orbits in resonance with Neptune (SLLTNR16, SLLTNN2, SLLTNN5, SLLTNN27 and SLLTNN29), and grey-blue the other 16. Each dot shows where an object was when it was first photographed, so the groups of dots mark the parts of the sky that I searched. There are 30 dots: for the other 11 objects the distance is not known.
+
 The images show the lead object, SLLTNS18, on 30 April 2014. The three exposures cover the same patch of sky: the stars stay in place and the object shifts by 5.2 arcsec in 1.7 hours.
 
 ## Discussion
@@ -156,5 +189,5 @@ Search software, measurements and text were produced with the AI assistant Claud
 
 ## Corrections
 
-- **2026-12-27:** nine objects added, for a total of 41: SLLTNE3 and SLLTNW0 to SLLTNW7. The rows of the first 32 did not change.
+- **2026-12-27:** nine objects added, for a total of 41: SLLTNE3 and SLLTNW0 to SLLTNW7. The rows of the first 32 did not change. New colours and dots in the 3D view.
 - **2026-12-27:** close-up images replaced with wider ones that show the motion. No measurement changed.
