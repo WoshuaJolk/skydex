@@ -1,3 +1,8 @@
+# Seven Gaia light curves
+Run python timing.py to reproduce sample.csv checks. Run python folds.py preview.webp to render the seven phase curves. The original check.py, catalog.csv and plot.py cover only the first two published stars. For the 92.53 min source the G values are relative flux in percent. All other G series use mmag with brighter points positive. Time is JD TCB minus 2455197.5 in days.
+
+The period is held fixed. Power is one minus the weighted residual sum of squares divided by the constant-model sum. Fit weights are inverse variance. amp_pp is twice the sinusoid semiamplitude. dphase is the difference in fitted phase of maximum between chronological halves in cycles. The model uses the same first epoch for both halves. trim2 drops the two most extreme departures from the median. loo omits each visit in turn. p2 is the nominal F-test tail probability for adding the first harmonic. p_alt adds half and three-halves frequencies. These are conditional diagnostics, without corrections for period searches, correlated errors or multiple targets.
+
 # Reproduction notes
 
 Run python check.py in this directory to repeat the numerical tests. Run python -B plot.py preview.webp to regenerate the plate. Dependencies are Python 3, NumPy, SciPy, Astropy, Matplotlib and Pillow. No network is needed. Catalog letters identify files. Read Gaia IDs as text. Coordinates are in degrees. Trial frequencies are in cycles per day.
