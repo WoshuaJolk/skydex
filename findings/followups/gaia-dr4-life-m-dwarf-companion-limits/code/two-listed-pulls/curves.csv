@@ -1,0 +1,267 @@
+curve,x,y
+"limit, two noise values",63,124.8
+"limit, two noise values",100,87.5
+"limit, two noise values",160,55.6
+"limit, two noise values",250,39.4
+"limit, two noise values",365,51
+"limit, two noise values",460,28.8
+"limit, two noise values",560,24.1
+"limit, two noise values",620,22.6
+"limit, two noise values",680,21.2
+"limit, two noise values",750,18.9
+"limit, two noise values",850,19.1
+"limit, two noise values",1000,16.4
+"limit, two noise values",1150,15.6
+"limit, two noise values",1300,14.4
+"limit, two noise values",1500,13.1
+"limit, two noise values",1700,13.8
+"limit, two noise values",2000,14.9
+"limit, two noise values",2300,15.7
+"limit, two noise values",2700,19.4
+"limit, two noise values",3200,22
+"limit, early visits with their own noise",63,130.7
+"limit, early visits with their own noise",100,83.5
+"limit, early visits with their own noise",160,55.6
+"limit, early visits with their own noise",250,41.3
+"limit, early visits with their own noise",365,46.4
+"limit, early visits with their own noise",460,28.8
+"limit, early visits with their own noise",560,24.1
+"limit, early visits with their own noise",620,22.5
+"limit, early visits with their own noise",680,21.2
+"limit, early visits with their own noise",750,20.8
+"limit, early visits with their own noise",850,19.1
+"limit, early visits with their own noise",1000,16.4
+"limit, early visits with their own noise",1150,14.9
+"limit, early visits with their own noise",1300,13.7
+"limit, early visits with their own noise",1500,13.1
+"limit, early visits with their own noise",1700,14.5
+"limit, early visits with their own noise",2000,15.6
+"limit, early visits with their own noise",2300,17.1
+"limit, early visits with their own noise",2700,21.4
+"limit, early visits with their own noise",3200,23
+"six visits left out, DENIS J1048-3956",2015.03,0.196715
+"six visits left out, DENIS J1048-3956",2015.1,0.011109
+"six visits left out, DENIS J1048-3956",2015.17,0.00831339
+"six visits left out, DENIS J1048-3956",2015.23,0.00707087
+"six visits left out, DENIS J1048-3956",2015.27,0.00608455
+"six visits left out, DENIS J1048-3956",2015.34,0.00762102
+"six visits left out, DENIS J1048-3956",2015.41,0.0062749
+"six visits left out, DENIS J1048-3956",2015.51,0.00379856
+"six visits left out, DENIS J1048-3956",2015.61,0.00466096
+"six visits left out, DENIS J1048-3956",2015.71,0.00144769
+"six visits left out, DENIS J1048-3956",2015.82,0.00214888
+"six visits left out, DENIS J1048-3956",2015.89,0.00145681
+"six visits left out, DENIS J1048-3956",2015.99,0.00192163
+"six visits left out, DENIS J1048-3956",2016.03,0.00257854
+"six visits left out, DENIS J1048-3956",2016.06,0.00206682
+"six visits left out, DENIS J1048-3956",2016.1,0.00330014
+"six visits left out, DENIS J1048-3956",2016.12,0.00338246
+"six visits left out, DENIS J1048-3956",2016.15,0.00441662
+"six visits left out, DENIS J1048-3956",2016.15,0.00445668
+"six visits left out, DENIS J1048-3956",2016.16,0.00420371
+"six visits left out, DENIS J1048-3956",2016.17,0.00530488
+"six visits left out, DENIS J1048-3956",2016.21,0.0060276
+"six visits left out, DENIS J1048-3956",2016.25,0.00661611
+"six visits left out, DENIS J1048-3956",2016.3,0.00675766
+"six visits left out, DENIS J1048-3956",2016.36,0.00678164
+"six visits left out, DENIS J1048-3956",2016.43,0.0072997
+"six visits left out, DENIS J1048-3956",2016.53,0.00737434
+"six visits left out, DENIS J1048-3956",2016.59,0.00507858
+"six visits left out, DENIS J1048-3956",2016.65,0.00495583
+"six visits left out, DENIS J1048-3956",2016.7,0.00293173
+"six visits left out, DENIS J1048-3956",2016.75,0.00299398
+"six visits left out, DENIS J1048-3956",2016.78,0.00279627
+"six visits left out, DENIS J1048-3956",2016.78,0.00278522
+"six visits left out, DENIS J1048-3956",2016.78,0.00338939
+"six visits left out, DENIS J1048-3956",2016.78,0.00324574
+"six visits left out, DENIS J1048-3956",2016.78,0.00514516
+"six visits left out, DENIS J1048-3956",2016.78,0.00475097
+"six visits left out, DENIS J1048-3956",2016.78,0.00484158
+"six visits left out, DENIS J1048-3956",2016.78,0.00468278
+"six visits left out, DENIS J1048-3956",2016.78,0.00490977
+"six visits left out, DENIS J1048-3956",2016.78,0.00278362
+"six visits left out, DENIS J1048-3956",2016.78,0.00277691
+"six visits left out, DENIS J1048-3956",2016.78,0.00280891
+"six visits left out, DENIS J1048-3956",2016.78,0.00293144
+"six visits left out, DENIS J1048-3956",2016.8,0.00146944
+"six visits left out, DENIS J1048-3956",2016.84,0.00096531
+"six visits left out, DENIS J1048-3956",2016.87,0.00259768
+"six visits left out, DENIS J1048-3956",2016.91,0.00335462
+"six visits left out, DENIS J1048-3956",2017.01,0.00400279
+"six visits left out, DENIS J1048-3956",2017.11,0.00373649
+"six visits left out, DENIS J1048-3956",2017.23,0.00630167
+"six visits left out, DENIS J1048-3956",2017.34,0.00999754
+"six visits left out, DENIS J1048-3956",2017.45,0.00535137
+"six visits left out, DENIS J1048-3956",2017.56,0.00573583
+"six visits left out, DENIS J1048-3956",2017.61,0.00247803
+"six visits left out, DENIS J1048-3956",2017.65,0.00195573
+"six visits left out, DENIS J1048-3956",2017.66,0.00347125
+"six visits left out, DENIS J1048-3956",2017.69,0.00172444
+"six visits left out, DENIS J1048-3956",2017.71,0.00151206
+"six visits left out, DENIS J1048-3956",2017.73,0.00200233
+"six visits left out, DENIS J1048-3956",2017.76,0.00450648
+"six visits left out, DENIS J1048-3956",2017.79,0.00633786
+"six visits left out, DENIS J1048-3956",2017.83,0.00267437
+"six visits left out, DENIS J1048-3956",2017.86,0.00552931
+"six visits left out, DENIS J1048-3956",2017.91,0.00926438
+"six visits left out, DENIS J1048-3956",2017.96,0.00599663
+"six visits left out, DENIS J1048-3956",2018.05,0.0034935
+"six visits left out, DENIS J1048-3956",2018.17,0.00315879
+"six visits left out, DENIS J1048-3956",2018.26,0.002095
+"six visits left out, DENIS J1048-3956",2018.35,0.00181554
+"six visits left out, DENIS J1048-3956",2018.45,0.00154385
+"six visits left out, DENIS J1048-3956",2018.55,0.0012466
+"six visits left out, DENIS J1048-3956",2018.6,0.00198935
+"six visits left out, DENIS J1048-3956",2018.63,0.00193252
+"six visits left out, DENIS J1048-3956",2018.66,0.00368759
+"six visits left out, DENIS J1048-3956",2018.68,0.00345494
+"six visits left out, DENIS J1048-3956",2018.68,0.00342114
+"six visits left out, DENIS J1048-3956",2018.68,0.0036909
+"six visits left out, DENIS J1048-3956",2018.69,0.00279563
+"six visits left out, DENIS J1048-3956",2018.69,0.00255467
+"six visits left out, DENIS J1048-3956",2018.69,0.00284266
+"six visits left out, DENIS J1048-3956",2018.69,0.00245242
+"six visits left out, DENIS J1048-3956",2018.69,0.00251947
+"six visits left out, DENIS J1048-3956",2018.69,0.00234639
+"six visits left out, DENIS J1048-3956",2018.71,0.00346038
+"six visits left out, DENIS J1048-3956",2018.74,0.00450176
+"six visits left out, DENIS J1048-3956",2018.77,0.00506089
+"six visits left out, DENIS J1048-3956",2018.82,0.00553714
+"six visits left out, DENIS J1048-3956",2018.87,0.00649247
+"six visits left out, DENIS J1048-3956",2018.94,0.00587442
+"six visits left out, DENIS J1048-3956",2018.99,0.00498363
+"six visits left out, DENIS J1048-3956",2019.06,0.0030965
+"six visits left out, DENIS J1048-3956",2019.13,0.0028969
+"six visits left out, DENIS J1048-3956",2019.18,0.00242688
+"six visits left out, DENIS J1048-3956",2019.22,0.00221691
+"six visits left out, DENIS J1048-3956",2019.25,0.00276059
+"six visits left out, DENIS J1048-3956",2019.28,0.00260833
+"six visits left out, DENIS J1048-3956",2019.28,0.00313563
+"six visits left out, DENIS J1048-3956",2019.29,0.00291312
+"six visits left out, DENIS J1048-3956",2019.29,0.00323194
+"six visits left out, DENIS J1048-3956",2019.32,0.00311824
+"six visits left out, DENIS J1048-3956",2019.35,0.00203673
+"six visits left out, DENIS J1048-3956",2019.39,0.00185206
+"six visits left out, DENIS J1048-3956",2019.42,0.00203141
+"six visits left out, DENIS J1048-3956",2019.46,0.00311847
+"six visits left out, DENIS J1048-3956",2019.52,0.0025167
+"six visits left out, DENIS J1048-3956",2019.55,0.00206444
+"six visits left out, DENIS J1048-3956",2019.61,0.00249498
+"six visits left out, DENIS J1048-3956",2019.65,0.00328367
+"six visits left out, DENIS J1048-3956",2019.69,0.00342441
+"six visits left out, DENIS J1048-3956",2019.73,0.00196584
+"six visits left out, DENIS J1048-3956",2019.76,0.00242274
+"six visits left out, DENIS J1048-3956",2019.79,0.00303975
+"six visits left out, DENIS J1048-3956",2019.79,0.00116225
+"six visits left out, DENIS J1048-3956",2019.8,0.00115866
+"six visits left out, DENIS J1048-3956",2019.81,0.000216737
+"six visits left out, DENIS J1048-3956",2019.81,0.000890085
+"six visits left out, DENIS J1048-3956",2019.84,0.00264156
+"six visits left out, DENIS J1048-3956",2019.86,0.00118195
+"six visits left out, DENIS J1048-3956",2019.9,0.012367
+"six visits left out, LP 666-9",2015.01,3.27821e-09
+"six visits left out, LP 666-9",2015.11,5.10975e-08
+"six visits left out, LP 666-9",2015.26,3.6217e-11
+"six visits left out, LP 666-9",2015.39,7.11126e-10
+"six visits left out, LP 666-9",2015.53,1.05451e-09
+"six visits left out, LP 666-9",2015.6,5.50125e-10
+"six visits left out, LP 666-9",2015.67,1.16366e-09
+"six visits left out, LP 666-9",2015.73,5.58948e-10
+"six visits left out, LP 666-9",2015.73,5.50635e-10
+"six visits left out, LP 666-9",2015.73,6.02241e-10
+"six visits left out, LP 666-9",2015.77,5.18173e-10
+"six visits left out, LP 666-9",2015.81,7.01219e-10
+"six visits left out, LP 666-9",2015.85,7.52374e-10
+"six visits left out, LP 666-9",2015.89,1.108e-09
+"six visits left out, LP 666-9",2015.93,8.4558e-10
+"six visits left out, LP 666-9",2015.97,1.20413e-09
+"six visits left out, LP 666-9",2016.01,1.29311e-09
+"six visits left out, LP 666-9",2016.06,7.36654e-10
+"six visits left out, LP 666-9",2016.1,3.12341e-10
+"six visits left out, LP 666-9",2016.14,1.94491e-10
+"six visits left out, LP 666-9",2016.18,2.76538e-10
+"six visits left out, LP 666-9",2016.21,1.56583e-10
+"six visits left out, LP 666-9",2016.25,2.59942e-10
+"six visits left out, LP 666-9",2016.29,1.00384e-09
+"six visits left out, LP 666-9",2016.33,2.6276e-09
+"six visits left out, LP 666-9",2016.38,2.62731e-09
+"six visits left out, LP 666-9",2016.46,2.1353e-09
+"six visits left out, LP 666-9",2016.55,4.73523e-09
+"six visits left out, LP 666-9",2016.61,2.6626e-09
+"six visits left out, LP 666-9",2016.67,1.52766e-09
+"six visits left out, LP 666-9",2016.79,1.29206e-09
+"six visits left out, LP 666-9",2016.92,1.12901e-09
+"six visits left out, LP 666-9",2017,1.4916e-09
+"six visits left out, LP 666-9",2017.08,1.07603e-09
+"six visits left out, LP 666-9",2017.16,1.36713e-09
+"six visits left out, LP 666-9",2017.32,3.54656e-09
+"six visits left out, LP 666-9",2017.41,1.55604e-08
+"six visits left out, LP 666-9",2017.51,1.76864e-08
+"six visits left out, LP 666-9",2017.61,2.18201e-08
+"six visits left out, LP 666-9",2017.73,3.70221e-08
+"six visits left out, LP 666-9",2017.83,1.68992e-07
+"six visits left out, LP 666-9",2017.91,1.74649e-08
+"six visits left out, LP 666-9",2017.99,3.13408e-09
+"six visits left out, LP 666-9",2018.07,3.06566e-09
+"six visits left out, LP 666-9",2018.17,5.96059e-10
+"six visits left out, LP 666-9",2018.25,9.86844e-10
+"six visits left out, LP 666-9",2018.4,5.80259e-09
+"six visits left out, LP 666-9",2018.5,2.32893e-09
+"six visits left out, LP 666-9",2018.6,4.35935e-09
+"six visits left out, LP 666-9",2018.71,3.59571e-10
+"six visits left out, LP 666-9",2018.8,5.49719e-09
+"six visits left out, LP 666-9",2018.96,1.02063e-06
+"six visits left out, LP 666-9",2019.06,6.97952e-07
+"six visits left out, LP 666-9",2019.22,2.36958e-07
+"six visits left out, LP 666-9",2019.38,8.75456e-07
+"six visits left out, LP 666-9",2019.54,5.12716e-06
+"six visits left out, LP 666-9",2019.7,8.83822e-07
+"six visits left out, LP 666-9",2019.8,3.25221e-10
+"orbit fit, LP 666-9",1000,54.1006
+"orbit fit, LP 666-9",1100,36.689
+"orbit fit, LP 666-9",1200,55.4007
+"orbit fit, LP 666-9",1300,86.8313
+"orbit fit, LP 666-9",1400,100.211
+"orbit fit, LP 666-9",1425,107.617
+"orbit fit, LP 666-9",1450,130.539
+"orbit fit, LP 666-9",1475,136.469
+"orbit fit, LP 666-9",1500,138.084
+"orbit fit, LP 666-9",1525,138.864
+"orbit fit, LP 666-9",1550,139.213
+"orbit fit, LP 666-9",1575,143.112
+"orbit fit, LP 666-9",1600,148.654
+"orbit fit, LP 666-9",1625,153.707
+"orbit fit, LP 666-9",1650,157.126
+"orbit fit, LP 666-9",1675,159.13
+"orbit fit, LP 666-9",1700,160.209
+"orbit fit, LP 666-9",1725,160.893
+"orbit fit, LP 666-9",1750,161.246
+"orbit fit, LP 666-9",1775,161.475
+"orbit fit, LP 666-9",1800,161.648
+"orbit fit, LP 666-9",1825,161.761
+"orbit fit, LP 666-9",1850,161.842
+"orbit fit, LP 666-9",1875,161.916
+"orbit fit, LP 666-9",1900,161.961
+"orbit fit, LP 666-9",1925,161.989
+"orbit fit, LP 666-9",1950,162.043
+"orbit fit, LP 666-9",1975,162.08
+"orbit fit, LP 666-9",2000,162.09
+"orbit fit, LP 666-9",2257.68,162.17
+"orbit fit, LP 666-9",2548.55,162.141
+"orbit fit, LP 666-9",2876.9,162.073
+"orbit fit, LP 666-9",3247.55,162.012
+"orbit fit, LP 666-9",3665.96,161.972
+"orbit fit, LP 666-9",4138.28,161.914
+"orbit fit, LP 666-9",4671.44,161.878
+"orbit fit, LP 666-9",5273.3,161.849
+"orbit fit, LP 666-9",5952.7,161.827
+"orbit fit, LP 666-9",6719.64,161.796
+"orbit fit, LP 666-9",7585.38,161.77
+"orbit fit, LP 666-9",8562.66,161.754
+"orbit fit, LP 666-9",9665.86,161.708
+"orbit fit, LP 666-9",10911.2,161.717
+"orbit fit, LP 666-9",12317,161.696
+"orbit fit, LP 666-9",13903.9,161.712
+"orbit fit, LP 666-9",15695.2,161.668
+"orbit fit, LP 666-9",17717.3,161.663
+"orbit fit, LP 666-9",20000,161.621
