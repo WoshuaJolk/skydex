@@ -1,0 +1,56 @@
+{
+  "title": "1 possible hot subdwarf pulsator with a 369.75-second cycle",
+  "report": "https://skydex.org/dreams-01870706",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "01870706": {
+      "designation": "DREAMS 01870706",
+      "candidate_type": "Possible hot subdwarf pulsator",
+      "evidence": "The two bands agree to within a millisecond. A nearby extraction retains most of the signal.",
+      "report": "https://skydex.org/dreams-01870706",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4181",
+      "version_merged_utc": "2026-12-27T05:43:50Z",
+      "source": "DREAMS r",
+      "period_min": "6.1624588333",
+      "period_s": "369.74753",
+      "frequency_cpd": "233.6729605752",
+      "details": {
+        "ra_deg": 268.60094012,
+        "dec_deg": -29.28007442,
+        "measurements": [
+          {
+            "label": "DREAMS r",
+            "value": "369.74753 s",
+            "dim": "154 measurements over 104.8 days"
+          },
+          {
+            "label": "DREAMS z",
+            "value": "369.74848 s",
+            "dim": "880 measurements over 104.8 days"
+          },
+          {
+            "label": "Apparent peak to peak",
+            "value": "0.0387 mag in r, 0.0214 mag in z",
+            "dim": "Using the reference flux at extraction 1217"
+          },
+          {
+            "label": "Nearby extraction",
+            "value": "80.3% in r and 86.7% in z",
+            "dim": "Count amplitude at position 11257 relative to 1217"
+          }
+        ]
+      },
+      "other_folds": [
+        {
+          "role": "DREAMS z",
+          "period_s": "369.74848",
+          "period_min": "6.1624746667"
+        }
+      ]
+    }
+  }
+}

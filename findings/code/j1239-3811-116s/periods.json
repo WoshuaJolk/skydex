@@ -1,0 +1,106 @@
+{
+  "title": "1 hot subdwarf pulsator candidate with a 115.67-second cycle",
+  "report": "https://skydex.org/j1239-3811-116s",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "6153492553711905152": {
+      "designation": "Gaia DR4 6153492553711905152",
+      "candidate_type": "Rapid hot subdwarf pulsator candidate",
+      "evidence": "The swing is 78 mmag. The two halves of 80 Gaia visits agree within 0.00002 s.",
+      "report": "https://skydex.org/j1239-3811-116s",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4169",
+      "version_merged_utc": "2026-12-27T05:04:38Z",
+      "source": "Gaia G",
+      "period_min": "1.92789332463",
+      "period_s": "115.673599478",
+      "frequency_cpd": "746.9292940658",
+      "details": {
+        "ra_deg": 189.89159546,
+        "dec_deg": -38.19996404,
+        "identifiers": [
+          "Gaia DR4 6153492553711905152",
+          "TIC 998349419"
+        ],
+        "measurements": [
+          {
+            "label": "Photometric period",
+            "value": "115.6736 s",
+            "dim": "Gaia G, 80 visits over 1,964 days"
+          },
+          {
+            "label": "Peak-to-peak amplitude",
+            "value": "0.078 mag",
+            "dim": "Fitted sinusoid in Gaia G"
+          },
+          {
+            "label": "First and second halves",
+            "value": "115.67360 and 115.67361 s",
+            "dim": "Local fits to 40 visits each"
+          },
+          {
+            "label": "Within-visit signal",
+            "value": "115.67360 s",
+            "dim": "699 CCD readings from those same visits"
+          },
+          {
+            "label": "Gaia colour",
+            "value": "BP − RP = −0.40 mag",
+            "dim": "G = 19.14 mag"
+          }
+        ],
+        "prior_work": "Culpan et al. listed the star as a hot subdwarf candidate. We found no earlier independent determination of the 115.67-second period. Our preliminary catalogue and search details are linked in the README.",
+        "fit": {
+          "G": {
+            "period_s": 115.67359947756373,
+            "power": 0.6974874964412621,
+            "pp1_mmag": 78.35201974662591,
+            "phase1": 0.9239441376488267,
+            "N": 80,
+            "span_d": 1964.1134456336001,
+            "day1": -2104.5398372822,
+            "day2": -140.4263916486,
+            "alternatives": [
+              {
+                "period_s": 451.73791189901044,
+                "power": 0.3847722775875304,
+                "pp1_mmag": 66.01162713940411,
+                "phase1": 0.45182076873273785
+              }
+            ],
+            "halves": [
+              {
+                "period_s": 115.67359920605554,
+                "power": 0.675876091155889,
+                "pp1_mmag": 71.77433193899488,
+                "phase1": 0.9326842344449515
+              },
+              {
+                "period_s": 115.67361060263151,
+                "power": 0.7452213576500817,
+                "pp1_mmag": 84.55294763166955,
+                "phase1": 0.9608639173102161
+              }
+            ],
+            "local_jack_s": 5.0719796972231545e-06
+          },
+          "AF": {
+            "n": 699,
+            "n_transits": 80,
+            "period_s": 115.67360381752157,
+            "power": 0.09953568292610959
+          }
+        }
+      },
+      "other_folds": [
+        {
+          "role": "within the same Gaia visits",
+          "period_s": "115.673603818"
+        }
+      ]
+    }
+  }
+}

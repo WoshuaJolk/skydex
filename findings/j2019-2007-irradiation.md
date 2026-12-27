@@ -1,7 +1,7 @@
 ---
 id: j2019-2007-irradiation
-name: White dwarf binary candidate Gaia DR4 1816584798991898496 with a 115.11-minute cycle
-short_description: The red and green light peak together. The amplitude in red is 2.20 times that in green.
+name: 1 white dwarf binary candidate with a 115.11-minute cycle
+short_description: J2019+2007 varies twice as much in red as in green. A hot white dwarf may be heating a cool companion.
 claim: Gaia and ZTF show a 115.11-minute cycle in Gaia DR4 1816584798991898496. The strong red modulation suggests
   a white dwarf heating a cooler companion. A catalogue mass estimate of 0.24 ± 0.16 M☉ raises the possibility of
   an extremely low-mass white dwarf.
@@ -41,6 +41,8 @@ summary_rows:
 reproduce:
   command: python3 findings/code/j2019-2007-irradiation/check.py
   files:
+  - path: findings/code/j2019-2007-irradiation/periods.json
+    label: Source IDs, exact folds, evidence and report history
   - path: findings/code/j2019-2007-irradiation/input.json
     label: Trial frequency and time origin
   - path: findings/code/j2019-2007-irradiation/ztf.csv
@@ -86,6 +88,11 @@ images:
 ## Plain-language summary
 This star reaches maximum brightness in red and green light at almost the same time every 115 minutes. The change in red light is more than twice as large in magnitudes. One explanation is that we see the heated side of a cool companion as it orbits a white dwarf.
 
+## Candidate periods
+|Source|P (min)|P (s)|Candidate type|Evidence and limits|
+|---|---:|---:|---|---|
+|Gaia DR4 1816584798991898496|115.1147022|6906.882132|Possible irradiated binary|ZTF measures 0.500 mag in r and 0.227 mag in g. Both colours peak together.|
+
 ## Methods
 We measured the cycle in 131 Gaia visits and searched the two ZTF filters separately for periods from 60 to 180 minutes. We then fitted a sinusoid in each filter at the Gaia period, with a common time origin and a separate offset for each ZTF object ID.
 
@@ -100,3 +107,6 @@ The six faintest green measurements cluster between phases 0.87 and 0.97. After 
 The strong red modulation favours testing irradiation. A neighbour 3 arcseconds away could dilute the two bands differently. High-speed photometry around minimum light could test for an eclipse, and radial velocities could establish the orbital period.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4) and [ZTF at Palomar via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html).
+
+## Measurements and credit
+[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/j2019-2007-irradiation/periods.json). The digits reproduce the folds. Report history [#4170](https://github.com/macrogrants/skydex/pull/4170).

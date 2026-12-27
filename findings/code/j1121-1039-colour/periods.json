@@ -1,0 +1,59 @@
+{
+  "title": "1 magnetic white dwarf with a 117.41-minute colour cycle",
+  "report": "https://skydex.org/j1121-1039-colour",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "3915674026806527616": {
+      "designation": "Gaia DR4 3915674026806527616",
+      "candidate_type": "Magnetic white dwarf",
+      "evidence": "The red peak leads green by 0.423 cycle. ZTF recorded 886 measurements in three colours.",
+      "report": "https://skydex.org/j1121-1039-colour",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4171",
+      "version_merged_utc": "2026-12-27T05:05:36Z",
+      "source": "Gaia G",
+      "period_min": "117.4054584",
+      "period_s": "7044.327504",
+      "frequency_cpd": "12.2651878339",
+      "details": {
+        "ra_deg": 170.4530525118577,
+        "dec_deg": 10.659471178260869,
+        "identifiers": [
+          "Gaia DR4 3915674026806527616",
+          "SDSS J112148.80+103934.2"
+        ],
+        "measurements": [
+          {
+            "label": "Gaia period",
+            "value": "117.40546 min",
+            "dim": "84 visits"
+          },
+          {
+            "label": "ZTF measurements",
+            "value": "886",
+            "dim": "338 g, 421 r and 127 i"
+          },
+          {
+            "label": "Red minus green maximum",
+            "value": "−0.423 cycle",
+            "dim": "Four time intervals range from −0.468 to −0.402"
+          },
+          {
+            "label": "Peak-to-peak variation",
+            "value": "0.066, 0.127 and 0.136 mag",
+            "dim": "Sinusoidal fits in g, r and i"
+          },
+          {
+            "label": "Prediction error",
+            "value": "35.3% lower",
+            "dim": "Separate fits outperform a shared curve in all eight held-out years"
+          }
+        ],
+        "prior_work": "C012 lists 117.406375 minutes but the candidate failed its selection cuts. Here Gaia independently recovers the period and the ZTF colours show a persistent phase offset."
+      }
+    }
+  }
+}

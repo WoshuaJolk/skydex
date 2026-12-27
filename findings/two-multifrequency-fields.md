@@ -1,10 +1,8 @@
 ---
 id: two-multifrequency-fields
-name: Two possible multimode pulsators
-short_description: Two pulsator candidates at 21–23 and 51–61 min
-claim: Does DREAMS 56071821 pulsate at three frequencies, or does a neighbour just 0.72 arcseconds away contribute
-  one of them? Adding a 57.93-minute cycle to the 50.68- and 61.08-minute fit cuts prediction error on omitted
-  nights by 35.6% in z and 20.8% in r.
+name: 2 multimode pulsator candidates with periods of 20.87–61.08 min
+short_description: One star shows two close cycles in Gaia and ZTF. Three cycles help explain the changing light near DREAMS 56071821.
+claim: A second cycle improves predictions in Gaia and both ZTF colours for Gaia DR4 1302427052735398784. Near DREAMS 56071821 a third cycle improves predictions on nine nights in each colour.
 claim_type: candidate sample
 kind: multifrequency variable candidates
 uat:
@@ -40,6 +38,8 @@ images:
 reproduce:
   command: python3 findings/code/two-multifrequency-fields/check.py
   files:
+  - path: findings/code/two-multifrequency-fields/periods.json
+    label: Source IDs, exact folds, evidence and report history
   - path: findings/code/two-multifrequency-fields/a_Gaia.csv
     label: A / Gaia G photometry
   - path: findings/code/two-multifrequency-fields/a_r.csv
@@ -86,6 +86,15 @@ Gaia DR4 1302427052735398784 varies on two timescales just 1.67 minutes apart. I
 ## Introduction
 An extra peak can come from pulsation, uneven sampling or light from another star. We compared two selected fields with different observing cadences.
 
+## Candidate periods
+|Source|P (min)|P (s)|Candidate type|Evidence and limits|
+|---|---:|---:|---|---|
+|Gaia DR4 1302427052735398784|20.869550397|1252.1730238192|Two-frequency pulsator candidate|The second cycle improves predictions in Gaia and both ZTF colours.|
+|Gaia DR4 1302427052735398784|22.539216123|1352.35296738|Additional cycle|Tested alongside the main cycle.|
+|Gaia DR4 4056114166076610816|50.6810039942|3040.8602396525|Possible three-frequency pulsator|DREAMS 56071821 shows all three signals. The 61 min period has rival solutions and a neighbour lies 0.72 arcsec away.|
+|Gaia DR4 4056114166076610816|61.0848097171|3665.08858303|Additional cycle|One of several nearby peaks.|
+|Gaia DR4 4056114166076610816|57.9308567948|3475.85140769|Additional cycle|Tested alongside the main cycle.|
+
 ## Methods
 For Gaia DR4 1302427052735398784 we added a 22.54-minute term to a 20.87-minute fit. For DREAMS 56071821 we added 57.93 minutes to a fit with 50.68 and 61.08 minutes. We fixed frequencies selected from the full series, removed a weighted offset from each year or night, and fitted the sine and cosine coefficients using the other groups.
 
@@ -98,3 +107,6 @@ For DREAMS the third term reduced the error by 35.6% in z and 20.8% in r. It hel
 The comparison depends on the selected frequencies. An earlier test that estimated frequencies from only the first six nights gave worse later z predictions with the third term. Competing aliases around 61 minutes and a neighbour 0.72 arcseconds away leave the number of independent modes uncertain. Spatially resolved photometry could establish which star carries each period.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html), [DREAMS DR1](https://doi.org/10.3847/1538-4365/ae8fd4).
+
+## Measurements and credit
+[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/two-multifrequency-fields/periods.json). The digits reproduce the folds. Report history [#4179](https://github.com/macrogrants/skydex/pull/4179).

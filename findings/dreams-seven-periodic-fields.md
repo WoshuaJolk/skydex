@@ -1,7 +1,7 @@
 ---
 id: dreams-seven-periodic-fields
-name: Seven short-period variables in the DREAMS bulge fields
-short_description: Two filters recover an 8.15-minute signal. Another source brightens sharply every 54.8 minutes.
+name: 7 short-period variable candidates in DREAMS, 8.15–96.31 min
+short_description: One field pulses every 489 seconds in two colours. Another brightens sharply and fades slowly over 55 minutes.
 claim: We find recurring brightness changes in seven crowded fields toward the Galactic centre. At DREAMS 05199176
   the strongest peaks in z and r agree within 0.002 seconds near 488.72 seconds. Several fields show competing
   periods or nearby stars that could contribute light.
@@ -43,6 +43,8 @@ images:
 reproduce:
   command: python3 findings/code/dreams-seven-periodic-fields/verify.py
   files:
+  - path: findings/code/dreams-seven-periodic-fields/periods.json
+    label: Source IDs, exact folds, evidence and report history
   - path: findings/code/dreams-seven-periodic-fields/catalog.csv
     label: Positions, trial periods and caveats
   - path: findings/code/dreams-seven-periodic-fields/photometry.csv
@@ -64,6 +66,17 @@ reported_to: not yet
 ## Plain-language summary
 We find recurring brightness changes in seven crowded fields toward the Galactic centre. At DREAMS 05199176 the strongest peaks in z and r agree within 0.002 seconds near 488.72 seconds. Several fields show competing periods or nearby stars that could contribute light.
 
+## Candidate periods
+|Source|P (min)|P (s)|Candidate type|Evidence and limits|
+|---|---:|---:|---|---|
+|DREAMS 05199176|8.145307154|488.71842924|Rapid pulsator candidate|The r and z peaks agree within 0.002 s. The source is unresolved.|
+|DREAMS 50727416|8.886197005833333|533.17182034999998|Rapid variable|The strongest r signal is at 466.23 s. Another z peak lies near 529.85 s.|
+|DREAMS 23611913|54.80377135|3288.226281|Asymmetric pulsator candidate|Both colours show a rapid rise and a slower decline. A neighbour 0.73 arcsec away shares the signal.|
+|DREAMS 6255511|30.45105138|1827.0630828|Low-amplitude variable|Both colours show a weak half-hour variation. Reddening complicates classification.|
+|DREAMS 19544033|47.93672352494707|2876.2034114968242|Two timescales|A slower change accompanies the 47.94 min signal. Additional trial at 976.059431174 min.|
+|DREAMS 8668095|88.85285412027345|5331.171247216407|Possible second cycle|The preferred peak changes in later observations. Additional trial at 80.654601709 min.|
+|DREAMS 47081944|96.31404800586445|5778.842880351867|Possible second cycle|A nearby star may contribute the shorter signal. Additional trial at 73.766674982 min.|
+
 ## Methods
 We searched DREAMS DR1 difference photometry for rapid variability. The catalogue gives a trial fold for each field. We fit a constant plus a sine and cosine using inverse variance weights. The script recomputes the fractional reduction in weighted squared residuals, including a split by time. Times are days relative to MJD 60856, with approximate barycentric corrections for the two shortest periods. Brightness is signed so a positive change means more light, in instrumental counts. The plot centres each band and divides by its 90th percentile absolute deviation, clipping the displayed range. The table retains the points.
 
@@ -76,3 +89,6 @@ Both filters show the asymmetric 54.80-minute profile at 23611913 and a much sma
 The 488.72-second modulation could arise from a rapid pulsator. The colours alone do not establish a hot subdwarf or a blue large-amplitude pulsator. Phase-resolved difference images could identify the variable within each field. The two bands share observing conditions. We selected the sample after inspecting period searches and have no calibrated sample-wide false-positive rate.
 
 Xinghang Yu, Tianjin University. Data from [DREAMS DR1, Westlake University](https://nadc.china-vo.org/article/20261022100030).
+
+## Measurements and credit
+[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/dreams-seven-periodic-fields/periods.json). The digits reproduce the folds. Report history [#4255](https://github.com/macrogrants/skydex/pull/4255).

@@ -1,8 +1,7 @@
 ---
 id: two-periodic-white-dwarfs
-name: 8 Periodically Variable White Dwarf Candidates
-short_description: One white dwarf candidate varies every 149 seconds. Another shows alternating peaks over 4.48
-  hours.
+name: 8 white dwarf candidates with cycles from 148.52 s to 4.48 h
+short_description: One star shows alternating peaks over 4.48 hours. Another varies by 0.21 mag in less than three minutes.
 claim: Among eight white dwarf candidates, Gaia DR4 5377345337161802880 shows alternating cycles. A 268.53-minute
   double wave predicts the Gaia measurements better than a repeating 134.27-minute pattern. The shortest cycle in
   the sample lasts 148.52 seconds.
@@ -47,6 +46,8 @@ images:
 reproduce:
   command: python3 findings/code/two-periodic-white-dwarfs/timing.py
   files:
+  - path: findings/code/two-periodic-white-dwarfs/periods.json
+    label: Source IDs, exact folds, evidence and report history
   - path: findings/code/two-periodic-white-dwarfs/a_Gaia.csv
     label: A / Gaia G photometry
   - path: findings/code/two-periodic-white-dwarfs/a_xp.csv
@@ -115,24 +116,24 @@ A star that brightens every 149 seconds could be pulsating or showing us a brigh
 ## Introduction
 We examine eight white dwarf candidates with Gaia G brightness cycles from 148.52 seconds to 4.48 hours. Pulsations, rotation and binary motion can produce similar brightness variations, so the photometric period alone cannot identify the mechanism.
 
+## Candidate periods
+|Source|P (min)|P (s)|Candidate type|Evidence and limits|
+|---|---:|---:|---|---|
+|Gaia DR4 4657141581548166912|2.4753467312|148.520803872|Rapid white dwarf variable|The fitted swing is 211 mmag. It stays near 190 mmag after removing two extreme visits.|
+|Gaia DR4 6264769727512483200|3.9297325966|235.783955796|Rapid white dwarf variable|A 64 mmag signal remains after removing two outliers. The fit depends on the weights.|
+|Gaia DR4 5538789588702951936|6.0688395481|364.130372886|Pulsation or rotation|Gaia measures a 64 mmag swing in 91 visits. Other independent frequencies would favour pulsation.|
+|Gaia DR4 1738153542203255936|7.1643517422|429.861104532|Possible ZZ Ceti pulsator|GALEX J205905.3+081923 is a DA white dwarf. The 430 s cycle spans 78 mmag.|
+|Gaia DR4 5289797720233463168|15.617794501035833|937.06767006214998|Possible rotating white dwarf|In 17 of 19 TESS sectors the star is brighter on the expected side of the cycle.|
+|Gaia DR4 5580763956190149632|36.2117807541|2172.706845246|Rotation or binary modulation|The 134 mmag wave peaks within 0.009 cycle in the two halves of the Gaia data.|
+|Gaia DR4 941019809772577792|92.5323442|5551.940652|Rotation or binary modulation|Combining ZTF colours recovers the 26.7% Gaia cycle. The filters alone favour different periods.|
+|Gaia DR4 5377345337161802880|134.26642945079934|8055.9857670479604|Double-wave white dwarf candidate|Successive peaks differ. The 268.53 min waveform also leads the combined TESS search.|
+
+For Gaia DR4 5377345337161802880, the full double wave lasts 268.5328589016 min. The table lists the interval between consecutive peaks.
+
 ## Methods
 We fit a sinusoid and a constant to each Gaia G series at its selected period with inverse-variance weights. We split each series in time and compare the fitted phase of maximum light using one reference epoch per star. We also compare the 15.62-minute signal with TESS observations and the 92.53-minute signal with ZTF photometry. For the double wave we compare fixed-period harmonic fits using 42 time blocks, leaving out one block at a time. Five candidates have Gaia data alone.
 
 ## Results
-
-**Gaia DR4 4657141581548166912** · 2.47535 min · 55 visits · 210.63 mmag peak to peak. The shortest cycle lasts 148.52 s. Removing the two most extreme visits leaves a fitted amplitude near 0.19 mag. Pulsation and rapid rotation are possible, and the white dwarf identification is tentative.
-
-**Gaia DR4 6264769727512483200** · 3.92973 min · 57 visits · 64.00 mmag peak to peak. The 3.93-minute fit depends on the weights. One excursion reaches 1.23 mag with a 0.66 mag uncertainty. Removing the two largest excursions leaves a 64 mmag signal. Its origin remains open.
-
-**Gaia DR4 5538789588702951936** · 6.06884 min · 91 visits · 64.12 mmag peak to peak. The 6.07-minute variation could arise from pulsation or a rotating surface feature. Independent frequencies would favour pulsation.
-
-**Gaia DR4 1738153542203255936** · 7.16435 min · 65 visits · 78.30 mmag peak to peak. The DA identification of GALEX J205905.3+081923 makes the 430 s cycle a candidate for a ZZ Ceti pulsation. A temperature measurement and a mode spectrum would test that interpretation.
-
-**Gaia DR4 5289797720233463168** · 15.61779 min · 95 visits · 122.70 mmag peak to peak. A rotating magnetic spot could explain the 15.62-minute signal. In 17 of 19 TESS sectors the component at the predicted Gaia phase is positive. This fixed-frequency test does not establish magnetism.
-
-**Gaia DR4 5580763956190149632** · 36.21178 min · 93 visits · 133.95 mmag peak to peak. The 36.21-minute signal has the highest weighted sinusoidal power in the sample. The fitted phases of maximum light differ by 0.009 cycle between the two halves of the Gaia series. Polarimetry and radial velocities could distinguish rotation from binary modulation.
-
-**Gaia DR4 941019809772577792** · 92.53234 min · 49 visits · 26.69 % peak to peak. A joint search of 96 ZTF g and 104 r measurements recovers 92.53234 minutes. Separate searches favour 98.87 and 73.50 minutes. Rotation and orbital modulation both remain plausible.
 
 **Gaia DR4 5377345337161802880** · 101 visits · 268.53 min double wave. [A public Skydex table by @joce](https://github.com/macrogrants/skydex/blob/092d0a6641c720d4d02cfed6a7700f3ee168337b/findings/followups/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess/code/fainter-batch-g18-19/tess_test_all_134.csv#L59) already lists 134.26653 min, with none of four TESS sectors passing that analysis. Alternating cycles in Gaia suggest twice this period. The four-harmonic fit spans 0.098 mag peak to peak. Relative to a constant, the double wave reduces held-out weighted squared error by 90.2%, compared with 53.9% for two harmonics and 48.7% for four harmonics at 134.27 min. The periods were selected using the full Gaia series.
 
@@ -144,3 +145,6 @@ For the double wave, resolved photometry could test the alternating peaks. Its 4
 The 36.21-minute signal is a useful test for rotational modulation. Repeating circular polarisation would support a magnetic interpretation. A periodic velocity shift would motivate a binary model. For the shortest cycles, fast continuous photometry could resolve additional pulsation modes and sampling aliases.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [TESS via MAST](https://archive.stsci.edu/missions-and-data/tess).
+
+## Measurements and credit
+[Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/two-periodic-white-dwarfs/periods.json). The digits reproduce the folds. Report history [#4180](https://github.com/macrogrants/skydex/pull/4180), [#4240](https://github.com/macrogrants/skydex/pull/4240), [#4246](https://github.com/macrogrants/skydex/pull/4246).
