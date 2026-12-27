@@ -1,10 +1,10 @@
 ---
 id: 71-tau-companion-orbit
-name: '71 Tau: a 17-year orbit weighs the hidden companion of a bright Hyades star'
-short_description: Its orbit leads to a faint source Hubble saw in 1999, probably too heavy for one normal star if 71 Tau A is single
-claim: 'Gaia DR4 single-visit positions and velocities, ground-based velocities and Hipparcos fix the orbit of 71 Tau (HIP 20713) at about 16.8 years (15.8 to 17.1 across four separate fits to the same data). Without using Hubble, the orbit puts the companion where an ultraviolet source stood in Hubble frames of February 1999. If the bright star is a single star of 1.8 to 2.4 Suns, the companion weighs about 1.5 Suns (1.2 to 1.9) with the Hipparcos data of 1991, and about 1.2 (0.9 to 1.6) without them. It gives at most about 4% of the light, probably less than one normal star of its weight would. This confirms and sharpens the 16-year solution of V. Mathur (Zenodo 25361192), who had already matched it to the Hubble source. A close pair of faint stars, proposed by Simon & Ayres (2000), fits; the pair itself has not been seen.'
+name: '71 Tau: a full orbit of about 17 years for its faint companion, confirming V. Mathur''s 16-year solution'
+short_description: Gaia, Hipparcos and ground-based velocities give a 17-year orbit that fits the place of Hubble's 1999 source
+claim: 'Gaia DR4 single-visit positions and velocities, ground-based velocities and Hipparcos fix the orbit of 71 Tau (HIP 20713) at about 16.8 years (15.8 to 17.1 across four separate fits to the same data). Without using Hubble, the orbit puts the companion where an ultraviolet source stood in Hubble frames of February 1999. If the bright star is a single star of 1.8 to 2.4 Suns, the companion weighs about 1.5 Suns (1.2 to 1.9) with the Hipparcos data of 1991, and about 1.2 (0.9 to 1.6) without them. It gives at most about 4% of the light. With the weight of the bright star left free, that is enough light for one normal star of the companion''s weight in 1 to 4% of the fits that use Hubble and Hipparcos, and in about 30% of those that use Hubble without Hipparcos. This confirms and sharpens the 16-year solution of V. Mathur (Zenodo 25361192), who had already matched it to the Hubble source. What the companion is stays open: a close pair of faint stars, proposed by Simon & Ayres (2000), fits but has not been seen.'
 claim_type: confirmation of a published 16-year solution, with a full orbit and a range for the companion weight
-kind: binary star in the Hyades with a faint, heavy companion
+kind: binary star in the Hyades with a faint companion
 uat:
 - Astrometric binary stars
 - Open star clusters
@@ -105,7 +105,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-71 Tau is a naked-eye star in the Hyades. An orbit published in 1965 implied a dark companion of at least about four Suns. That orbit is wrong. The real companion takes about 17 years, and Hubble most likely saw its ultraviolet glow in 1999. If the bright star is a single star of about two Suns, the companion is probably too heavy for its light to be one normal star.
+71 Tau is a naked-eye star in the Hyades. An orbit published in 1965 implied a dark companion of at least about four Suns. That orbit is wrong. The real companion takes about 17 years, and Hubble most likely saw its ultraviolet glow in 1999. If the bright star is a single star of about two Suns, the companion weighs about 1.2 to 1.5 Suns. It gives very little light, perhaps too little for one normal star of that weight. How heavy it comes out depends much on a single position measured by Hipparcos in 1991.
 
 ## Introduction
 By 1974 Abt & Levy no longer counted 71 Tau as a spectroscopic binary, according to Simon & Ayres. Varun Mathur showed on 2026-12-17 that modern data exclude the 1965 orbit, and that a 16-year orbit puts the companion where Simon & Ayres (2000) found an ultraviolet source. We repeat his test with a full orbit and error ranges.
@@ -123,7 +123,7 @@ We fitted 76 Gaia positions, 37 Gaia and 17 TRES velocities, and Hipparcos. AI a
 |---|---|---|
 | bright star is one star of 1.8 to 2.4 Suns | about 1.5 (1.2 to 1.9) | about 1.2 (0.9 to 1.6) |
 | weight of the bright star left free | about 1.5 (1.0 to 2.1) | about 1.1 (0.8 to 1.8) |
-| share of the last row in which one normal star is bright enough | 1% to 4% | about 30% |
+| share of the fits in the last row with enough light for one normal star | 1% to 4% | about 30% |
 
 ## Ruled out
 
@@ -143,3 +143,6 @@ In August 1980 the Moon's edge seemed to reveal a star 3.6 magnitudes fainter, 8
 Limits: 71 Tau may itself be a close pair of similar stars, an idea of Simon & Ayres because it is too bright. It may then weigh 2.6 to 3.4 Suns and the companion 1.7 to 2.3 (1.2 to 1.8 without Hipparcos). The light limit rests on a simple model of Gaia's blended images, and 71 Tau still scatters by about 0.5 mas about our orbit, partly because Gaia's two telescopes disagree by about 0.9 mas when the companion is 90 to 120 mas away. A separate image width for each telescope gives much the same weights (about 1.6 Suns with Hipparcos, 1.2 without) and light limit (about 3%).
 
 **Test:** in January 2027 the companion should stand 160 to 270 mas away at position angle 61° to 73° (without Hipparcos: 120 to 265 mas at 41° to 78°). One sharp image would check this.
+
+## Corrections
+- 2026-12-27: Title and short description now lead with the orbit, and the title names the solution that it confirms. That the companion is probably too heavy for one normal star is no longer a headline: without Hipparcos, about 30% of the fits allow one, and the claim now says so. The measurements are unchanged.

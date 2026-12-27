@@ -1,11 +1,11 @@
 ---
 id: ogle-eclipsing-cataclysmic-candidates
-name: '25 eclipsing stars that probably orbit in half the listed time: candidate cataclysmic variables in the OGLE Milky Way list'
+name: '25 OGLE eclipsing stars probably orbit in half the listed time; a second set of data backs this for 18'
 batch_count: 25
-short_description: 25 eclipsing stars probably orbit in half the listed time; candidate white dwarfs drawing gas off a companion
-claim: 'Candidates: 25 stars that OGLE''s 2026 Milky Way list files as non-contact eclipsing pairs look like eclipsing cataclysmic variables with orbits of 2.80 to 7.50 hours, half of what OGLE lists. On the listed periods the two eclipses together would hide more than 100% of the light in OGLE-IV (24 of 25 at 3 sigma). A second brightness scale (Gaia DR4, OGLE V or OGLE-III) confirms that at 3 sigma for 18 of them; for the other 7 it does not decide. In Gaia the sum is 107 to 173% in the 14 stars with both eclipses caught (10 of them above 100% at 3 sigma), and 56 to 97% in 51 ordinary pairs measured the same way. Short period, blue colour and flicker were part of the selection. One Gaia DR4 table already lists the same period for six, though its table of eclipsing binaries gives the doubled period for four of those. OGLE-GD-ECL-249461 is already on Skydex as a 12.04-hour eclipsing binary. No spectrum confirms the class.'
-claim_type: 'candidate: new class and probable half periods for catalogued stars'
-kind: eclipsing cataclysmic variable candidates
+short_description: On the listed periods the two eclipses would hide more than all the light; true periods are probably 2.8 to 7.5 hours
+claim: '25 stars that OGLE''s 2026 Milky Way list files as non-contact eclipsing pairs probably have orbits of 2.80 to 7.50 hours, half of what OGLE lists. On the listed periods the two eclipses together would hide more than 100% of the light in OGLE-IV (24 of 25 at 3 sigma). A second brightness scale (Gaia DR4, OGLE V or OGLE-III) confirms that at 3 sigma for 18 of them; for the other 7 it does not decide. In Gaia the sum is 107 to 173% in the 14 stars with both eclipses caught (10 of them above 100% at 3 sigma), and 56 to 97% in 51 ordinary pairs measured the same way. One Gaia DR4 table already lists the same period for six, though its table of eclipsing binaries gives the doubled period for four of those. OGLE-GD-ECL-249461 is already on Skydex as a 12.04-hour eclipsing binary. The stars were chosen partly for short period, blue colour and flicker, the signs of cataclysmic variables, so these do not count as evidence for that class, and no spectrum confirms it.'
+claim_type: 'measurement: probable half periods for catalogued stars'
+kind: eclipsing stars with halved periods
 uat:
 - Cataclysmic variable stars
 - Eclipsing binary stars
@@ -19,7 +19,7 @@ images:
   fov_arcsec: 36
   survey: auto
   figure: findings/assets/ogle-eclipsing-cataclysmic-candidates/figure.webp
-  figure_caption: 'Top: Gaia light folded on the period OGLE lists, for a candidate, the old nova BT Mon and an ordinary pair; one dot per visit, 1 = the light just beside the eclipse, grey where more than half is gone. Bottom left: light lost in the two eclipses together; bars show one standard error. Bottom right: scatter outside eclipse, which was partly used to choose the stars.'
+  figure_caption: 'Top: Gaia light folded on the period OGLE lists, for one of the 25 ("candidate"), the old nova BT Mon and an ordinary pair; one dot per visit, 1 = the light just beside the eclipse, grey where more than half is gone. Bottom left: light lost in the two eclipses together; bars show one standard error. Bottom right: scatter outside eclipse, which was partly used to choose the stars.'
 coords:
   ra_deg: 224.928333
   dec_deg: -63.473028
@@ -144,7 +144,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Two round stars that take turns hiding each other cannot lose more than all their light in the two eclipses together. On the periods listed for them, 25 stars would. Probably one eclipse was counted twice and the orbit takes half the time. Most of them also flicker, as white dwarfs do when they pull gas off a companion.
+Two round stars that take turns hiding each other cannot lose more than all their light in the two eclipses together. On the periods listed for them, 25 stars would. Probably one eclipse was counted twice and the orbit takes half the time. Most of them also flicker, as white dwarfs do when they pull gas off a companion, but no spectrum shows yet what they are.
 
 ## Introduction
 OGLE's 2026 list holds 1.28 million eclipsing pairs in the Milky Way. Its authors warn that some periods may be half or twice the true one, and name 25 eclipsing cataclysmic variables, none of ours among them. In 2015 the OGLE team had already picked ten probable nova-like systems from its bulge eclipsing pairs, by their deep eclipses without outbursts (Soszynski et al. 2015, arXiv:1503.02080), again none of ours. Two Skydex entries used the light sum before: `gaia-2018134493102158336-deep-recurrence` (anonymous) and `ogle-five-survey-binary-period-errors-desi-cgm` (Brian Jordan).
@@ -168,3 +168,6 @@ The filter also returned BT Mon and [PK2008] J073418.56-170626.5 with their publ
 Outside eclipse Gaia shows 5 to 23% flicker in the 21 stars it can measure (the 19% of OGLE-GD-ECL-294726, which has two bright neighbours, is doubtful), against at most 4% in ordinary pairs; but the stars were picked partly for flicker. None brightened by a full magnitude in OGLE-IV, which fits steady "nova-like" systems, but 14 have under 250 points. Only four of the 25 have usable H-alpha photometry in VPHAS+ DR2: 005593, 371539 and 059106 are bright in H-alpha for their colour (371539 against only 10 field stars, 059106 against only 7 and beside a brighter star), 011103 is not. The filters were exposed at different moments, typically within 40 to 50 minutes (Drew et al. 2014), so flicker or an eclipse could mimic this.
 
 **Limits.** No spectrum confirms the class. A hot subdwarf or a detached white dwarf with a cool companion can also show one deep eclipse per orbit; the flicker argues against that. The second scale does not decide for OGLE-BLG-ECL-390807, 413066, 547195, 657869 and OGLE-GD-ECL-204008, 294726, 371539. Nine of the 14 Gaia sums have an eclipse resting on one visit, and for OGLE-GD-ECL-373929 the whole second-scale test is one Gaia visit. In OGLE-IV, OGLE-GD-ECL-161416 is above 100% by only 1.7 sigma. Thirteen stars have a brighter neighbour within 4 arcsec, seven of them within 2.4. OGLE-GD-ECL-011103, 088184, 232172, 249461 and 340210 were first noticed partly in Gaia's table, so there Gaia is no independent test.
+
+## Corrections
+- 2026-12-27: Title, short description and claim now lead with the probable half periods, which rest on measured eclipse depths. Cataclysmic variables are named only as a class that no spectrum confirms. The measurements are unchanged.
