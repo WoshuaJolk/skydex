@@ -133,7 +133,9 @@ The repeats were done by two AI agents of the same model, each with its own prog
 
 ## Earlier work
 
-That the dust follows is known: [Sheng et al. 2017](https://arxiv.org/abs/1707.02686) for ten changing centers, [Yang et al. 2018](https://arxiv.org/abs/1711.08122) for 15 of 21, [Lyu et al. 2022](https://arxiv.org/abs/2202.02718) for a study of 68. [Guo et al. 2025](https://arxiv.org/abs/2408.00402), the DESI team, show WISE light for some of their 561 cases. Two of the 31 changes were published before, SDSS J093209.95+040319.8 by [Zeltyn et al. 2024](https://arxiv.org/abs/2401.01933) and SDSS J125148.92+520026.8 in [Hendrik's entry](https://skydex.org/galaxy-nuclei-changing-hendrik). The other 29 stood in no list we checked, which says little.
+That the dust follows is known: [Sheng et al. 2017](https://arxiv.org/abs/1707.02686) for ten changing centers, [Yang et al. 2018](https://arxiv.org/abs/1711.08122) for 15 of 21, [Lyu et al. 2022](https://arxiv.org/abs/2202.02718) for a study of 68. [Guo et al. 2025](https://arxiv.org/abs/2408.00402), the DESI team, show WISE light for some of their 561 cases. Four of the 31 changes were published before our count: SDSS J093209.95+040319.8 by [Zeltyn et al. 2024](https://arxiv.org/abs/2401.01933), SDSS J125148.92+520026.8 in [Hendrik's entry](https://skydex.org/galaxy-nuclei-changing-hendrik), and SDSS J040226.72-062902.5 and SDSS J110414.74+020930.1 by [Jordan 2026](https://doi.org/10.5281/zenodo.25663960), posted 16 hours before it. The other 27 stood in no list we checked, which says little. (These are not the 27 that WISE measured.)
+
+Jordan's new spectra of the two are from early 2024, two years after ours. By Jordan's measurement the broad lines had changed the same way, in SDSS J110414.74+020930.1 clearly only at H alpha. The old spectra are the same ones as ours, so this checks only the new state. Still it helps, because both are among the 11 that don't stand out by themselves.
 
 ## What would settle it
 
@@ -145,4 +147,5 @@ Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
+- 2026-12-27: Four of the 31 changes had been published before our count, not two. Jordan had listed two of them 16 hours earlier.
 - 2026-12-27: The 31 of 3,276 are quasars whose line fell below half and was no longer clearly seen, or the reverse. The first version left out that the weak line was no longer clearly seen.

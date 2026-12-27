@@ -392,7 +392,7 @@ Warm dust farther out takes up the light of the center and glows in the infrared
 - **The second program finds more rises than falls,** 42 against 24; ours finds 43 and 45. In the middle its humps are about 8 in 100 brighter in the new spectra, a small shift between the telescopes.
 - **Light lost beside the opening.** The telescopes look through openings of different size (3 to 1.5 arcseconds), and the calm gas reaches farther out than the fast gas. So our yardstick can be off, by our estimate 10 to 20 in 100. Sulfur against oxygen can't show this, because both come from calm gas. A change counts only if it is twofold with and without the yardstick.
 - **Only the dust is an independent witness,** and in 8 of the 80 it went the other way.
-- **Some are missing:** quasars that went out, and those known before to have changed. With the known ones our program gives 6.9 in 100.
+- **Some are missing:** quasars that went out, and 18 from published lists of changing ones, which we had taken out beforehand. With these put back our program gives 6.8 in 100.
 - No single quasar in the list is sure. All programs come from AI models of the same kind. No astronomer has checked this.
 
 ## Earlier work
@@ -409,6 +409,7 @@ Such changes are well known. We found nobody who counts every twofold change, up
 
 - [Wang and Shi 2023](https://arxiv.org/abs/2308.13185): how strongly 2,856 quasars flicker in infrared and visible light, no clear link; no direction, no lines.
 - Dust that followed, in 10 to 68 changing centers: [Sheng et al. 2017](https://arxiv.org/abs/1707.02686), [Yang et al. 2018](https://arxiv.org/abs/1711.08122), [Lyu et al. 2022](https://arxiv.org/abs/2202.02718).
+- **At least six of our 88 stand in other people's lists of changing centers.** We learned that only after this page was online. Three are in [G. Chen et al. 2026](https://arxiv.org/abs/2605.24429): J132242.48-022521.9, J122951.48+335920.1 and J132935.42+221610.4, the first two among their 12 that changed more than once. Three are in [Jordan 2026](https://doi.org/10.5281/zenodo.25663960), posted the day before this page: J120014.08-004638.7 and J144841.35+021233.2, weaker there as in ours, and J141630.82+013708.1. In that one the hump had more than doubled by June 2021, and in Jordan's spectrum of April 2024 it is weaker than in 2001. So it seems to have risen and fallen again. All six stay in the count, because they came in by the same rule as the others.
 
 We read Dabbieri, Wang and Shi and WISE-VAULT in full, of Guo and Temple the parts on method and shares. The README has the rest.
 
@@ -417,3 +418,8 @@ We read Dabbieri, Wang and Shi and WISE-VAULT in full, of Guo and Temple the par
 **Credit.** SDSS, BOSS and DESI (SPARCL, NOIRLab's Astro Data Lab); WISE and NEOWISE (NASA, IRSA at IPAC).
 
 Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: With the published quasars put back the share is 6.8 in 100, not 6.9. We had given them too much weight.
+- 2026-12-27: At least six of the 88 stand in lists by G. Chen et al. and by Jordan, posted before this page.
