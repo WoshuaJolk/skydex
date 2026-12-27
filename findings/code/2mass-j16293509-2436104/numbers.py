@@ -1,7 +1,6 @@
 """Recalculates the brightness numbers of the entry from light.csv. Python 3, nothing to install."""
 import csv
 import pathlib
-import statistics
 
 HERE = pathlib.Path(__file__).parent
 rows = list(csv.DictReader(open(HERE / "light.csv", encoding="utf-8")))
@@ -9,7 +8,9 @@ NAMES = {"1": "19 March 2004, first visit", "2": "19 March 2004, second visit", 
 
 
 def middle(data, column, visits):
-    return statistics.median(float(r[column]) for r in data if r["visit"] in visits)
+    # Not Python's module "statistics": that loads a module called "numbers" and would find this file.
+    x = sorted(float(r[column]) for r in data if r["visit"] in visits)
+    return (x[(len(x) - 1) // 2] + x[len(x) // 2]) / 2
 
 
 def ratios(data, column):
