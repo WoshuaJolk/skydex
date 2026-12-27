@@ -1,0 +1,103 @@
+series,phase,shift_microarcsec,error
+east,0.067,-26.5,16.5
+north,0.067,31.8,14.7
+east,0.176,-54.4,15.6
+north,0.176,-12.6,16.5
+east,0.270,-50.2,13.9
+north,0.270,-40.4,13.9
+east,0.347,-45.3,8.0
+north,0.347,-68.0,10.6
+east,0.447,-32.5,12.8
+north,0.447,-64.4,17.4
+east,0.535,5.6,11.5
+north,0.535,-45.7,13.0
+east,0.659,43.3,7.8
+north,0.659,-44.5,11.5
+east,0.743,65.9,16.8
+north,0.743,-8.6,13.3
+east,0.850,57.5,9.5
+north,0.850,19.5,10.1
+east,0.969,8.1,10.3
+north,0.969,36.7,11.8
+model east,0.000,1.0,
+model east,0.025,-10.7,
+model east,0.050,-21.8,
+model east,0.075,-31.9,
+model east,0.100,-40.5,
+model east,0.125,-47.4,
+model east,0.150,-52.6,
+model east,0.175,-56.0,
+model east,0.200,-57.8,
+model east,0.225,-58.1,
+model east,0.250,-57.0,
+model east,0.275,-54.7,
+model east,0.300,-51.3,
+model east,0.325,-47.1,
+model east,0.350,-42.0,
+model east,0.375,-36.3,
+model east,0.400,-30.0,
+model east,0.425,-23.3,
+model east,0.450,-16.2,
+model east,0.475,-9.0,
+model east,0.500,-1.6,
+model east,0.525,5.8,
+model east,0.550,13.1,
+model east,0.575,20.2,
+model east,0.600,27.1,
+model east,0.625,33.5,
+model east,0.650,39.5,
+model east,0.675,44.8,
+model east,0.700,49.4,
+model east,0.725,53.1,
+model east,0.750,55.8,
+model east,0.775,57.3,
+model east,0.800,57.4,
+model east,0.825,56.0,
+model east,0.850,53.0,
+model east,0.875,48.3,
+model east,0.900,41.7,
+model east,0.925,33.4,
+model east,0.950,23.6,
+model east,0.975,12.7,
+model east,1.000,1.0,
+model north,0.000,42.1,
+model north,0.025,38.1,
+model north,0.050,32.1,
+model north,0.075,24.5,
+model north,0.100,15.8,
+model north,0.125,6.4,
+model north,0.150,-3.3,
+model north,0.175,-12.8,
+model north,0.200,-22.0,
+model north,0.225,-30.6,
+model north,0.250,-38.5,
+model north,0.275,-45.5,
+model north,0.300,-51.7,
+model north,0.325,-57.0,
+model north,0.350,-61.3,
+model north,0.375,-64.6,
+model north,0.400,-67.0,
+model north,0.425,-68.4,
+model north,0.450,-68.9,
+model north,0.475,-68.4,
+model north,0.500,-67.1,
+model north,0.525,-64.8,
+model north,0.550,-61.6,
+model north,0.575,-57.7,
+model north,0.600,-52.9,
+model north,0.625,-47.3,
+model north,0.650,-41.1,
+model north,0.675,-34.2,
+model north,0.700,-26.8,
+model north,0.725,-18.8,
+model north,0.750,-10.5,
+model north,0.775,-2.0,
+model north,0.800,6.6,
+model north,0.825,15.0,
+model north,0.850,22.9,
+model north,0.875,30.1,
+model north,0.900,36.1,
+model north,0.925,40.7,
+model north,0.950,43.4,
+model north,0.975,43.9,
+model north,1.000,42.1,

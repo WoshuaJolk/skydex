@@ -1,0 +1,27 @@
+{
+ "name": "TIC 276154967",
+ "gaia_dr4_source_id": "2054142055774191360",
+ "inner_orbit": {
+  "period_d": [
+   11.460492,
+   0.000985
+  ],
+  "eccentricity": [
+   0.229039,
+   0.03257
+  ],
+  "periastron_d": [
+   2.858305,
+   0.234604
+  ]
+ },
+ "inner_orbit_source": "Gaia DR4 nss_two_body_orbit, solution type SB1; periastron in days after 2017.5; [value, error]",
+ "masses_sun": [
+  0.91,
+  0.33
+ ],
+ "luminosity_sun": 0.49,
+ "times": "days after 2017.5 (JD 2457936.875)",
+ "g_mag": 12.23,
+ "radius_sun": 0.85
+}
