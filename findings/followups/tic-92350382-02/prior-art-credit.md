@@ -5,7 +5,7 @@ title: "Prior-art credit: earlier GitHub candidate listings (eumemic, AClaybrook
 kind: follow-up
 author: "Saurabh Prakash (@lightninGod100)"
 date: "2026-12-24"
-summary: "Automated GitHub prior-art screening added to our pipeline identified two earlier public GitHub listings of the same 7.3667 d signal on TIC 92350382 (eumemic/exoplanets since 2026-10-08; AClaybrook/tess-planet-candidates since 2026-12-12) that were not covered by our 2026-12-21 novelty check."
+summary: "GitHub screening found two earlier public listings of the same 7.3667 d signal on TIC 92350382: eumemic/exoplanets (since 2026-10-08) and AClaybrook/tess-planet-candidates (since 2026-12-12). Our 2026-12-21 novelty check missed both."
 evidence:
   - label: "eumemic/exoplanets prior listing"
     value: "Listed since 2026-10-08 (initially tier B, currently tier C) at the same 7.3667 d period"
