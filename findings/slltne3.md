@@ -17,7 +17,7 @@ coords:
   dec_deg: -16.685300
   epoch_mjd: 57137.304180
 identifiers:
-  - "SLLTNE3"
+  - "SLLTNE3 (MPC trkSub)"
 images:
   fov_arcsec: 30
   scale_label: '30" across, north up, east left. Same patch of sky in every image'
@@ -45,7 +45,7 @@ summary_rows:
     value: "17 positions on 9 nights, 2015 to 2018"
     dim: "3 oppositions · magnitude about 24.0"
   - label: MPC
-    value: "not submitted yet"
+    value: "submitted, no designation yet"
     dim: "27 December 2026"
 viewer_data:
   export_pill: "SLLTNE3 · Kuiper belt · archival DECam"
@@ -102,7 +102,7 @@ known_check:
     - "Skydex positions and orbits, including the GCT survey"
     - "Published lists of Cerati and Giorgi"
   result: "No match found."
-reported_to: "Not yet reported to the MPC."
+reported_to: "MPC, 27 December 2026, submission 2026-12-27T14:58:46.978_0000CSUR. Receipt only, no designation yet."
 ---
 
 ## Plain-language summary
@@ -134,5 +134,9 @@ This search tries many combinations, so a chance link is possible. I made three 
 - **My own test was narrowly missed.** I had asked for a Bayes factor above 200 on nights never used before. The 2018 night gave 198. A second random draw of the comparison positions gave about 1,070, so the number itself is uncertain. I count the test as not passed, and SLLTNE3 stays a candidate.
 - **What could be wrong:** the object is probably real, but one or more of the faint 2015 positions could belong to something else. The test with one night left out makes this unlikely.
 - **Next test:** images from another year, with at least three exposures in one night.
+
+## Corrections
+
+- 2026-12-27: added the submission to the Minor Planet Center. Positions and orbit are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.
