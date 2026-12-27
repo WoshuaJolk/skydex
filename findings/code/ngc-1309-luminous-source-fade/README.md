@@ -87,3 +87,6 @@ Star lists of 167 galaxies were compared; 149 had candidates, which were checked
 
 ## Distance
 If the source belongs to NGC 1309, which rests on its position only: Distance modulus 32.54 +- 0.06 (Cepheids, Riess et al. 2022). Dust of the Milky Way 0.12 mag in V; no dust in NGC 1309 assumed.
+
+## ATLAS (added 27 December 2026)
+`atlas_nights.csv` holds ATLAS forced photometry on difference images at the place of the source, joined by night; `atlas_check.py` prints how deep it goes and whether any night stands out. The difference images are made against a template from the ATLAS survey itself, so only changes show, and the host galaxy could leave small residuals. No blank place in the galaxy was measured for comparison.

@@ -73,6 +73,10 @@ reproduce:
     label: Measurement 4, compares ground-based images with Hubble
   - path: findings/code/ngc-1309-luminous-source-fade/ground_frames.csv
     label: List of the ground-based images
+  - path: findings/code/ngc-1309-luminous-source-fade/atlas_check.py
+    label: Looks for an outburst in ATLAS (added 27 December 2026)
+  - path: findings/code/ngc-1309-luminous-source-fade/atlas_nights.csv
+    label: ATLAS brightness of this place, night by night, 2019 to 2026
   - path: findings/code/ngc-1309-luminous-source-fade/make_figure.py
     label: Draws the figure
   - path: findings/code/ngc-1309-luminous-source-fade/stamps.json
@@ -82,13 +86,13 @@ reproduce:
   repo: null
   data_inputs: Public archive images, listed under data. Raw images are not attached.
 credit:
-  observed_by: NASA/ESA Hubble Space Telescope; CFHT MegaCam; DECam; ZTF; NEOWISE
+  observed_by: NASA/ESA Hubble Space Telescope; CFHT MegaCam; DECam; ZTF; NEOWISE; ATLAS
   measured_by: Haden Wasserbaech, working with Claude AI agents
   found_by: Haden Wasserbaech, working with Claude AI agents
 data:
-  survey: Hubble ACS and WFC3; CFHT MegaCam; DECam; NEOWISE; ZTF
+  survey: Hubble ACS and WFC3; CFHT MegaCam; DECam; NEOWISE; ZTF; ATLAS
   release: Hubble programmes 10497, 10711, 10802, 11570, 12880, 12913, 13360, 13757, 15205, 16741 and 17907 (2005 to 2025), pipeline images of single visits; CFHT programmes 05BT01 and 21BC05; DECam programmes 2012B-0001, 2022B-297190, 2023A-881453, 2023B-735801 and 2023B-184194; NEOWISE single exposures up to January 2024; ZTF alerts and nights of observation; Hubble Source Catalog version 3; Hubble Catalog of Variables
-  usage_rules: 'Public data. Based on observations made with the NASA/ESA Hubble Space Telescope, obtained from the archive at the Space Telescope Science Institute, operated by AURA under NASA contract NAS 5-26555, and through the Canadian Astronomy Data Centre. The images of October 2025 come from programme 17907 (M. Schwab), those of 2016 and 2019 from 13757 and 15205 (S. Jha), those of 2005 and 2010 mostly from 10497 and 11570 (A. Riess). Hubble Source Catalog: Whitmore et al. 2016. Hubble Catalog of Variables: Bonanos et al. 2019, through VizieR (CDS). CFHT: MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, through the Canadian Astronomy Data Centre; the images of 5 August 2021 come from programme 21BC05 (K. Spekkens). DECam: Dark Energy Camera, Cerro Tololo Inter-American Observatory, through the NSF NOIRLab Astro Data Archive; the images of 2022 and 2023, which help to date the fade, come from programmes 2022B-297190, 2023A-881453 and 2023B-735801 (Palmese and Wang), those of 2014 to 2018 from 2012B-0001 (Dark Energy Survey, Frieman), the blue images of late 2025 from 2023B-184194 (Dey and Schlegel). Field stars for the ground-based images: Pan-STARRS1 (Chambers et al. 2016) and Gaia (ESA, DPAC). NEOWISE: Mainzer et al. 2014, via the NASA/IPAC Infrared Science Archive. ZTF: Bellm et al. 2019, Masci et al. 2019; alerts through ALeRCE (Förster et al. 2021), nights through the SNAD light-curve server.'
+  usage_rules: 'Public data. Based on observations made with the NASA/ESA Hubble Space Telescope, obtained from the archive at the Space Telescope Science Institute, operated by AURA under NASA contract NAS 5-26555, and through the Canadian Astronomy Data Centre. The images of October 2025 come from programme 17907 (M. Schwab), those of 2016 and 2019 from 13757 and 15205 (S. Jha), those of 2005 and 2010 mostly from 10497 and 11570 (A. Riess). Hubble Source Catalog: Whitmore et al. 2016. Hubble Catalog of Variables: Bonanos et al. 2019, through VizieR (CDS). CFHT: MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, through the Canadian Astronomy Data Centre; the images of 5 August 2021 come from programme 21BC05 (K. Spekkens). DECam: Dark Energy Camera, Cerro Tololo Inter-American Observatory, through the NSF NOIRLab Astro Data Archive; the images of 2022 and 2023, which help to date the fade, come from programmes 2022B-297190, 2023A-881453 and 2023B-735801 (Palmese and Wang), those of 2014 to 2018 from 2012B-0001 (Dark Energy Survey, Frieman), the blue images of late 2025 from 2023B-184194 (Dey and Schlegel). Field stars for the ground-based images: Pan-STARRS1 (Chambers et al. 2016) and Gaia (ESA, DPAC). NEOWISE: Mainzer et al. 2014, via the NASA/IPAC Infrared Science Archive. ZTF: Bellm et al. 2019, Masci et al. 2019; alerts through ALeRCE (Förster et al. 2021), nights through the SNAD light-curve server. ATLAS: Tonry et al. 2018, Smith et al. 2020, Heinze et al. 2018, Shingles et al. 2021.'
 known_check:
   date: '2026-12-26'
   sources:
@@ -145,5 +149,9 @@ These values are from the fourth measurement; the other three give 3.8 to 4.3 fo
 - **Not decided:** end of a luminous-blue-variable eruption with new dust, survivor behind dust, merger, failed supernova, or a red companion that brightened later.
 - **No spectrum.** Only its position ties it to NGC 1309. A background quasar is not excluded, though its light fell towards 1.6 micron, as in a star.
 - **Dates are coarse.** We have no usable r image between August 2021 and December 2022, and the DECam archive lists no i or z image after October 2023.
-- **An outburst could have been missed.** ZTF has almost no data from 22 November 2021 to 14 August 2022 and misses anything fainter than about absolute magnitude -12. ATLAS was not checked. DECam images from 18 October to 19 December 2025 show that its blue light had not come back.
+- **An outburst could have been missed.** ZTF has almost no data from 22 November 2021 to 14 August 2022 and misses anything fainter than about absolute magnitude -12. ATLAS, checked after posting, shows nothing on 49 nights in that gap, but reaches only absolute magnitude -12.5 to -13 a night and has one night between 20 February and 13 July 2022. DECam images from 18 October to 19 December 2025 show that its blue light had not come back.
 - **Infrared.** NEOWISE shows nothing new to January 2024, but would miss a star of under a million Suns behind warm dust.
+
+## Corrections
+
+- 2026-12-27: Added a check of ATLAS forced photometry (January 2019 to December 2026), which the page had listed as not checked. No night stands out by more than 3.2 sigma. The measurements and the claim are unchanged.
