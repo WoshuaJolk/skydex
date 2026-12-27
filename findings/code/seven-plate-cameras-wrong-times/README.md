@@ -4,8 +4,8 @@
 
 **One table per camera** (KON060, SON050, UPS100, BAL080, SON014B, MYK012, SIM012A), 24,531 plates together:
 - `plate`: the plate's number in the Wide-Field Plate Database, without the camera's name.
-- `recorded`: begin of the exposure in Universal Time as the database lists it, read on 27 December 2026.
-- `corrected`: the begin as we work it out by the rule of the camera. It is not measured on the plate.
+- `recorded`: time of the exposure in Universal Time as the database lists it (its copy says start), read on 27 December 2026.
+- `corrected`: the begin as we work it out by the rule of the camera, for SON014B very probably the middle of the exposure. It is not measured on the plate.
 - `status`: **C**, checked (the hunt's word is "confirmed"), only if a second record of this very plate agrees (3,242). **X**: a second record of this plate disagrees with our time (8). **P**, provisional: no second record (21,281).
 - `warning`: "date doubtful" (37 plates with a wrong-looking date), "a day later?" or "a day earlier?" (25 plates that fit between their neighbors by number only after that; in both cases only the hour is repaired), "marked uncertain" (15, by the database itself), "still impossible" (70: by daylight or too low even at the corrected time; not worked out for Konkoly).
 - `object`, only for Mykolaiv: Venus, or another planet (Saturn or Jupiter), because Venus has its own rule.
@@ -21,7 +21,7 @@
 | SIM012A, Simeiz | local hours from noon, longitude 34.0 degrees east | an asteroid that Simeiz measured on the plate, within 5 minutes (27) | a quarter of an hour is open |
 
 **What stands behind single points**
-- The corrected times of SON014B follow its twin camera A. Whether A lists the start or the middle of the exposure is still open.
+- The corrected times of SON014B follow its twin camera A. A very probably lists the middle of the exposure, so these times are very probably middles, too. The list gives no exposures for B; A's were mostly 30 minutes.
 - 197 plates of SON050 hold several exposures, each with its own logbook line. We used the line whose hours, read as star time, give the listed moment. 13 plates of 22 to 30 August 1990 really carry star time; they are right as listed and not in the table.
 - **The formula.** Hours *s* of the evening *E*, minus the longitude, minus Greenwich's star time at 0 hours of day *E*, minus 2 minutes (half of its daily gain); a result before noon belongs to the next date. Star hours were not turned into clock hours. Used once on Sonneberg's clock hours and twice on Kvistaberg's star time, it gives the listed times within 2 seconds (all 7,249 and 3,189 of 3,192 plates).
 - The 37 doubtful dates: 15 come from the search for dates out of order. Four are one night at Kvistaberg listed in 1995, also in the observatory's own list: three of the plates carry the name of comet Hyakutake, which was found in January 1996 and stood in the field of two of them on 23 March 1996; the third (003059) is listed at 4 hours of right ascension instead of 14, probably a slip. 18 lie over 150 days from the six plates nearest by number, or over 20 days from the plates just before and after, which belong together. Smaller slips may still hide.
@@ -36,7 +36,7 @@
 
 **still_impossible.csv**: the 917 entries of all 93 cameras that are impossible as listed and that our corrected times don't explain. Heights of Sun and field in degrees, in the middle of the exposure at the listed time. `in_our_tables`: 1 if the plate has a corrected time that is impossible, too.
 
-**cameras_checked.csv**: all 93 cameras that we checked for impossible hours. `impossible_entries` leaves out bright bodies that one may photograph at dusk. "No camera-wide error seen" doesn't mean that each plate is right, and the test misses many clocks that are off by an hour or less. A first check on a tenth of the years suggests that 23 Sonneberg cameras list the middle of the exposure instead of its start, mostly 15 to 30 minutes off; the full test is running.
+**cameras_checked.csv**: all 93 cameras that we checked for impossible hours. `impossible_entries` leaves out bright bodies that one may photograph at dusk. "No camera-wide error seen" doesn't mean that each plate is right, and the test misses many clocks that are off by an hour or less. Found later: 37 of the 93 cameras seem to list the middle of the exposure, and perhaps only the copy's word "start" is wrong. JEN060 is very probably an hour late. The [follow-up](https://skydex.org/seven-plate-cameras-wrong-times#followup-listed-time-is-often-the-middle) has a table of all 93 cameras with rule and certainty.
 
 **Not counted by the program:** the shares of possible plates, the tests with asteroids, comets, planets and the twin camera, the blind repeat, and the tests of the single dates.
 

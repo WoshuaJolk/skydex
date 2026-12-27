@@ -63,7 +63,7 @@ reproduce:
   - path: findings/code/seven-plate-cameras-wrong-times/BAL080.csv
     label: Baldone 80 cm
   - path: findings/code/seven-plate-cameras-wrong-times/SON014B.csv
-    label: Sonneberg 14 cm (B), times after its twin camera A; start or middle of the exposure still open
+    label: Sonneberg 14 cm (B), times after its twin camera A, very probably the middle of the exposure
   - path: findings/code/seven-plate-cameras-wrong-times/MYK012.csv
     label: Mykolaiv 12 cm, planets only
   - path: findings/code/seven-plate-cameras-wrong-times/SIM012A.csv
@@ -117,11 +117,11 @@ Against it: we found the mix-ups after the search that we had planned, and that 
 
 For 7,832 plates the date changes, too. By luck 313 are off by less than a quarter of an hour.
 
-The corrected times of Sonneberg's 14 cm camera B follow its twin camera A. Whether A lists the start or the middle of the exposure is still open.
+The corrected times of Sonneberg's 14 cm camera B follow its twin camera A. A very probably lists the middle of the exposure, so these times are very probably middles, too. The list gives no exposures for B; A's were mostly 30 minutes, so B's plates probably began about a quarter of an hour earlier.
 
 **At Kvistaberg the place is off, too,** by about half a degree, in the south by up to four. The centers of the fields were moved from the coordinates of 1950 to those of 2000 twice, like the hours, and south of the equator the minutes were added instead of subtracted. Doing this again gives the listed center within 3 arcminutes for all 3,205 plates whose center of 1950 we know. The file `UPS100_places.csv` holds corrected centers.
 
-In the rest of the list only 2.4 in 1,000 entries are impossible (340,110 plates with an hour). But this test misses small clock errors: with mistakes planted in whole years of a camera it found about 8 of 10 clocks that were two hours off, between 1 in 20 and 1 in 2 that were one hour off, and we didn't test smaller shifts. A first check on a tenth of the years suggests that 23 Sonneberg cameras list the middle of the exposure instead of its start, mostly 15 to 30 minutes off; the full test is running.
+In the rest of the list only 2.4 in 1,000 entries are impossible (340,110 plates with an hour). But this test misses small clock errors: with mistakes planted in whole years of a camera it found about 8 of 10 clocks that were two hours off, between 1 in 20 and 1 in 2 that were one hour off, and we didn't test smaller shifts. Found later: 37 of the 93 cameras seem to list the middle of the exposure, and perhaps only the copy's word "start" is wrong. Jena's 60 cm camera is very probably an hour late ([follow-up](https://skydex.org/seven-plate-cameras-wrong-times#followup-listed-time-is-often-the-middle)).
 
 **What stays unexplained:** 917 of the 10,071 impossible entries, 553 from 53 other cameras, 176 from Baldone, 133 from Konkoly, 55 from the other five.
 
@@ -210,3 +210,4 @@ Made with AI agents. No journal has reviewed it.
 ## Corrections
 
 - 2026-12-27: We had called the rest of the list good. Our test can't show that.
+- 2026-12-27: The corrected times of Sonneberg's 14 cm camera B are very probably the middle of the exposure. We had left that open, and the README called them the start.
