@@ -1,0 +1,10 @@
+filter,year,star_over_neighbour
+CFHT r,2005.8,0.86
+CFHT r,2014.4,0.87
+CFHT r,2022.1,0.88
+CFHT i,2022.2,0.99
+CFHT i,2022.95,0.92
+Euclid VIS,2024.8,0.3
+CFHT r,2025.16,0.11
+Euclid Y,2024.8,0.81
+Euclid H,2024.8,2.13
