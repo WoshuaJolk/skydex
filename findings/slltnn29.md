@@ -2,8 +2,8 @@
 id: slltnn29
 name: SLLTNN29
 short_description: "An icy body that keeps step with Neptune as Pluto does, two turns for every three"
-claim: "SLLTNN29 is a trans-Neptunian object candidate with a barycentric semi-major axis of 39.41 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 3:2 resonance with Neptune for 10 million years."
-claim_type: new discovery
+claim: "SLLTNN29 is a trans-Neptunian object candidate first published by Huang et al. as C002 (ZHTNO02), with a barycentric semi-major axis of 39.41 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 3:2 resonance with Neptune for 10 million years."
+claim_type: independent detection and resonance test
 status: candidate
 kind: trans-neptunian-object
 uat:
@@ -18,6 +18,7 @@ coords:
   epoch_mjd: 56771.284710
 identifiers:
   - "SLLTNN29 (MPC trkSub)"
+  - "C002 / ZHTNO02 (Huang et al.)"
 images:
   fov_arcsec: 30
   scale_label: '30" across, north up, east left. Same patch of sky in every image'
@@ -92,7 +93,7 @@ reproduce:
 credit:
   observed_by: "Observers of the public DECam programmes"
   measured_by: "Simonluca Landi, with Claude Code (Anthropic)"
-  found_by: "Simonluca Landi (@simonlucalandi)"
+  found_by: "Zesen Huang and the OpenRSI Astronomy team (C002, first). Found independently by Simonluca Landi (@simonlucalandi)"
 data:
   survey: "DECam archival images"
   release: "Public archive images"
@@ -103,7 +104,8 @@ known_check:
     - "MPCORB and the MPC Isolated Tracklet File"
     - "Skydex positions and orbits, including the 559 objects of the GCT survey"
     - "Published lists of Cerati and Giorgi"
-  result: "No match found."
+    - "Huang et al., https://huggingface.co/datasets/huangzs/decam-tno-candidates"
+  result: "Same object as C002 (ZHTNO02) of Huang et al., who say they reported it to the MPC on 19 November 2026 and published it before this page."
 reported_to: "MPC, 25 to 27 December 2026. Receipts only, no designation yet."
 ---
 
@@ -113,7 +115,7 @@ SLLTNN29 is an icy body on a Pluto-like orbit. It goes around the Sun twice whil
 
 ## Introduction
 
-I found SLLTNN29 in old public images from the Dark Energy Camera in Chile. It is one of the [32 candidates](https://skydex.org/decam-archive-32-tnos-landi) in my list. This page adds its motion in the images and its relation to Neptune.
+I found SLLTNN29 in old public images from the Dark Energy Camera in Chile, but I was not the first. Zesen Huang and the OpenRSI Astronomy team had already published it as C002 (ZHTNO02) in their [DECam candidate catalogue](https://huggingface.co/datasets/huangzs/decam-tno-candidates). Credit for the find goes to them. My orbit agrees with their predicted positions for August 2023 to 0.34 arcsec. I found it in the search behind my [list of candidates](https://skydex.org/decam-archive-32-tnos-landi). This page adds its motion in the images and its relation to Neptune.
 
 ## Methods
 
@@ -134,5 +136,9 @@ Objects in this resonance are called plutinos.
 - **Still a candidate:** the Minor Planet Center has the positions but has not given a designation.
 - **Limits of the test:** 10 orbits sample the uncertainty of the fit but not possible systematic errors in the positions. Ten million years is short compared with the age of the Solar System, so this does not show that the resonance is ancient.
 - **Next test:** new positions in 2027 would extend the 7.1-year record.
+
+## Corrections
+
+- **2026-12-27:** this page first said that no match had been found. The catalogue of Huang et al., released earlier, contains the same object. Credit and claim corrected; measurements unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
