@@ -1,9 +1,9 @@
 ---
 id: warm-dust-switches-hendrik
-name: Eight stars whose warm dust appeared or vanished, among them two hot stars that do not look young
-batch_count: 8
-short_description: Infrared excess of eight stars switched on or off between 2015 and 2023, in six of them within about half a year
-claim: 'In eight stars the W1-W2 color in NEOWISE shows warm dust appearing or vanishing. In six the change took about half a year: dust appeared in three (2017, 2023) and vanished in three (2017 and 2018), and in one of those it came back from 2023. In two hot stars the dust built up over three to four years from late 2015 and has declined since. These six are probably young stars, the two hot ones show no sign of youth.'
+name: Ten stars whose warm dust appeared or vanished, among them two hot stars that do not look young
+batch_count: 10
+short_description: Infrared excess of ten stars switched on or off between 2014 and 2023, in eight of them within about half a year
+claim: 'In ten stars the W1-W2 color in NEOWISE shows warm dust appearing or vanishing. In eight the change took between half a year and one year: dust appeared in three (2017, 2023) and vanished in five (2014 to 2018), and in two of those it came back, from 2020 and 2023. In two hot stars the dust built up over three to four years from late 2015 and has declined since. Seven of these eight are probably young stars. J232745+605706 and the two hot ones show no sign of youth.'
 claim_type: new discovery
 status: candidate
 kind: variable-infrared-excess
@@ -40,6 +40,8 @@ identifiers:
 - Gaia DR4 5527180429547795328
 - Gaia DR4 2026834894231095040
 - Gaia DR4 466808248676648704
+- Gaia DR4 2010623213745484544
+- Gaia DR4 2015378086145277696
 summary_rows:
 - label: Dust built up slowly
   value: J195415 and J031121, from 2015 and 2016
@@ -48,13 +50,13 @@ summary_rows:
   value: J064725, J060711 (2017), J081949 (2023)
   dim: in about half a year
 - label: Dust vanished
-  value: J111317, J075312 (2017), J230046 (2018)
-  dim: 'J230046: back from 2023'
+  value: J231632 (2014), J232745 (2016), J111317, J075312 (2017), J230046 (2018)
+  dim: J231632 back from 2020, J230046 from 2023
 - label: Color change
   value: 0.4 to 0.7 mag in W1-W2
   dim: within one or two half-year visits
 - label: Visible light
-  value: changes in the same period in seven stars
+  value: changes in the same period in most of the stars
   dim: no Gaia data yet for J081949
 viewer_data:
   export_pill: NEOWISE and Gaia DR4
@@ -416,6 +418,102 @@ viewer_data:
         - 0.189
       - - 2024.09
         - 0.239
+    - label: J231632+585525
+      color: '#7a5c2e'
+      style: line
+      points:
+      - - 2014.039
+        - 0.583
+      - - 2014.555
+        - 0.458
+      - - 2015.033
+        - 0.09
+      - - 2015.547
+        - -0.003
+      - - 2016.019
+        - 0.012
+      - - 2016.545
+        - -0.004
+      - - 2017.004
+        - 0.048
+      - - 2017.548
+        - -0.008
+      - - 2017.998
+        - 0.038
+      - - 2018.546
+        - 0.048
+      - - 2018.986
+        - 0.042
+      - - 2019.543
+        - 0.139
+      - - 2019.983
+        - 0.214
+      - - 2020.548
+        - 0.479
+      - - 2020.987
+        - 0.577
+      - - 2021.545
+        - 0.582
+      - - 2021.985
+        - 0.707
+      - - 2022.545
+        - 0.539
+      - - 2022.994
+        - 0.565
+      - - 2023.547
+        - 0.604
+      - - 2023.987
+        - 0.58
+      - - 2024.544
+        - 0.585
+    - label: J232745+605706
+      color: '#4a6f9a'
+      style: line
+      points:
+      - - 2014.049
+        - 0.55
+      - - 2014.568
+        - 0.575
+      - - 2015.043
+        - 0.585
+      - - 2015.558
+        - 0.541
+      - - 2016.032
+        - 0.436
+      - - 2016.556
+        - -0.072
+      - - 2017.017
+        - -0.026
+      - - 2017.56
+        - -0.037
+      - - 2018.008
+        - -0.004
+      - - 2018.557
+        - -0.082
+      - - 2018.996
+        - -0.073
+      - - 2019.558
+        - -0.05
+      - - 2019.995
+        - -0.002
+      - - 2020.559
+        - -0.004
+      - - 2020.998
+        - 0.017
+      - - 2021.557
+        - -0.078
+      - - 2021.995
+        - 0.01
+      - - 2022.561
+        - -0.078
+      - - 2022.997
+        - -0.053
+      - - 2023.559
+        - -0.048
+      - - 2023.997
+        - 0.012
+      - - 2024.556
+        - -0.091
 reproduce:
   command: python3 findings/code/warm-dust-switches-hendrik/analyze.py
   files:
@@ -454,7 +552,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Warm dust close to a star glows in the infrared. In six of these stars that glow switched on or off within months. Three gained dust, three lost it, and one of those got it back about five years later. In two more stars, both hotter than the Sun, dust built up over several years and is now fading. That is what debris from a large collision could look like, but this is not proven.
+Warm dust close to a star glows in the infrared. In eight of these stars that glow switched on or off within about a year. Three gained dust, five lost it, and two of those got it back about five years later. In two more stars, both hotter than the Sun, dust built up over several years and is now fading. That is what debris from a large collision could look like, but this is not proven.
 
 ## Objects
 | Star | Gaia DR4 | RA | Dec |
@@ -467,9 +565,12 @@ Warm dust close to a star glows in the infrared. In six of these stars that glow
 | J081949-420020 | 5527180429547795328 | 124.95519 | -42.00551 |
 | J195415+254857 | 2026834894231095040 | 298.56315 | +25.81588 |
 | J031121+631205 | 466808248676648704 | 47.83637 | +63.20148 |
+| J231632+585525 | 2010623213745484544 | 349.13215 | +58.92370 |
+| J232745+605706 | 2015378086145277696 | 351.93813 | +60.95164 |
 
 ## Evidence
 - **Quiet for years before.** All stars that gained dust had a flat color since 2014. J230046+624724 lost its dust and got it back from 2023.
+- **Gone and back.** J231632+585525 lost its dust in 2014, showed a bare star for more than four years and has had dust again since 2020. It is about 434 parsecs away and probably belongs to a group about 11 million years old.
 - **Slow rise in two hot stars.** J195415+254857 and J031121+631205 changed smoothly over ten years. J031121+631205 dimmed by about 0.2 mag in visible light when the dust appeared. Older IGAPS photometry shows no H-alpha emission, so a gas disk of a Be star is unlikely.
 - **Not the satellite.** Of 404 neighbor stars of similar color around four of the young stars, only one changed by more than 0.4 mag between the same visits.
 - **Visible light changes too.** J230046+624724 and J075312-441334 had frequent short dips that stopped when the dust vanished. J064725-164616 began to dip when the dust appeared.
@@ -483,15 +584,17 @@ Output of the script:
 - J081949-420020: W1-W2 0.08 until 2022-11, 0.50 from 2023-04; W2 11.93 to 11.12; Gaia G before 15.46 to 15.74, after no data
 - J195415+254857: W1-W2 -0.07 at first (4 visits from 2014-05), peak 0.61 in 2017-10, 0.33 in the last 4 visits; W2 12.80 to 11.74
 - J031121+631205: W1-W2 0.03 at first (4 visits from 2014-02), peak 0.54 in 2020-02, 0.21 in the last 4 visits; W2 13.45 to 12.60
+- J231632+585525: W1-W2 0.58 in 2014-01, 0.04 from 2015 to 2018, 0.58 in the last 4 visits; W2 10.51, 11.89, 10.58
+- J232745+605706: W1-W2 0.55 until 2016-01, -0.05 from 2016-07; W2 11.52 to 12.94; Gaia G before 16.57 to 16.64, after 16.63 to 16.75
 - J111317-583545 on unWISE coadds: W2 flux after/before 0.40, W1 0.49 (upper limits, the aperture also holds light of a brighter neighbor)
 
 ## Limits
-- Five of the eight changes fall between mid-2017 and mid-2018. Injected jumps are recovered equally well from 2017 to 2021, so the search does not prefer that year. Chance is the most likely reason.
+- Five of the ten changes fall between mid-2017 and mid-2018. Injected jumps are recovered equally well from 2017 to 2021, so the search does not prefer that year. Chance is the most likely reason.
 - J111317-583545 has a brighter neighbor 10 arcsec away that adds light on the coadds. The single exposures show the same change.
 - J195415+254857 became about 0.1 mag brighter in visible light, which dust alone does not explain.
 - J031121+631205 is a close pair of stars, so single Gaia values scatter.
-- A ninth star from the same search, the red dwarf J070648-505750, is left out because P. Singh already described it on 22 December 2026 (https://zenodo.org/records/25543987).
-- No spectra were taken. That six of the stars are young is inferred from their position, color and variability.
+- Another star from the same search, the red dwarf J070648-505750, is left out because P. Singh already described it on 22 December 2026 (https://zenodo.org/records/25543987).
+- No spectra were taken. That seven of the stars are young is inferred from their position, color and variability.
 
 ## Confidence
 - **Infrared changes are real:** very high.
