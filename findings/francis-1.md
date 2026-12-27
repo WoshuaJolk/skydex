@@ -55,8 +55,8 @@ data:
 known_check:
   date: '2026-12-26'
   sources: [MPC Distant list, MPChecker, MPC Isolated Tracklet File, SkyBoT, Skydex, OrbitSift/GCT list, Huang et al. DECam candidates]
-  result: No match. The nearest orbital planes (2011 UE411, 2014 DL143, GCT0662) belong to objects elsewhere on their orbits.
-reported_to: not yet
+  result: No match. The nearest orbital planes (2011 UE411, 2014 DL143, GCT0662) belong to objects elsewhere on their orbits. The MPC flagged our positions as near-duplicates on 2026-12-27 without naming the source, so an earlier report by someone else is possible.
+reported_to: "Minor Planet Center, 2026-12-26, submission ID 2026-12-26T21:36:55.706_0000CSIh: 17 of the 19 positions (the two of August 2016 were not sent), accepted for processing. MPC WAMO 2026-12-27: all 17 flagged near-duplicate (source not named). No designation."
 reproduce:
   command: python3 findings/code/francis-1/fit.py
   data_inputs: astrometry.csv holds every position used. Source rows are public in decaps_dr1.meas and nsc_dr2.meas at NOIRLab Astro Data Lab, and CFHT exposures 2301765 to 2301768 at CADC.
@@ -85,3 +85,5 @@ The four 2017 nights led to one uncatalogued source in CFHT images from Septembe
 
 ## Discussion
 We have inspected the 2017 and 2018 images, but not those from 2015 and 2016, which the image service did not return. Those two nights rest on published catalogue measurements. In 2015 only two consecutive exposures show the object. The size assumes a reflectivity of 0.04 to 0.15. A new image in the 2027 season, or archival DECam images from 2021 to 2024 near the predicted path, would be the decisive test.
+
+**MPC near-duplicate flag.** On 2026-12-27 the MPC's WAMO service showed all 17 submitted positions as near-duplicates, meaning the MPC already holds nearly identical ones. It does not say whose. We had sent the same 17 positions 19 minutes earlier in a file that was refused for its comment lines (submission ID 2026-12-26T21:17:47.482_0000CSIM, which WAMO does not find), so the match may be with our own first file. It may also be with somebody else's report. Until the MPC clarifies this, priority for Francis-1 is open.
