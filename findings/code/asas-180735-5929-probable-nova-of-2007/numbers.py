@@ -9,13 +9,25 @@ import csv
 import datetime as dt
 import math
 import os
-import statistics as st
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 T0, T0_ERR = 2457862.71868, 0.00058          # middle of an eclipse, BJD (TCB), Gaia and TESS together
 P, P_ERR = 0.144849117, 0.000000031          # days
 RA, DEC = 271.897292, -59.489194
+
+
+def mean(x):
+    return sum(x) / len(x)
+
+
+def median(x):
+    x, n = sorted(x), len(x)
+    return (x[(n - 1) // 2] + x[n // 2]) / 2
+
+
+def scatter(x):
+    return math.sqrt(mean([(v - mean(x)) ** 2 for v in x]))
 
 
 def read(name):
@@ -33,7 +45,7 @@ def spread(points, freq):
     bins = [[] for _ in range(10)]
     for t, m in points:
         bins[int((t - T0) * freq % 1 * 10) % 10].append(m)
-    return sum((m - st.fmean(b)) ** 2 for b in bins if b for m in b)
+    return sum((m - mean(b)) ** 2 for b in bins if b for m in b)
 
 
 def tcb_minus_utc(jd):
@@ -71,14 +83,14 @@ gaia = read("gaia_passes.csv")
 a = [(float(r["bjd_tcb"]), float(r["G"])) for r in gaia if r["star"] == "A"]
 b = [float(r["G"]) for r in gaia if r["star"] == "B"]
 print(f"period: {P * 24:.5f} hours")
-print(f"Gaia passes: {len(a)} of star A, {len(b)} of star B; scatter of B {st.pstdev(b):.3f} mag")
+print(f"Gaia passes: {len(a)} of star A, {len(b)} of star B; scatter of B {scatter(b):.3f} mag")
 best = min((spread(a, f / 20000), f / 20000) for f in range(130000, 146001))
 print(f"steadiest fold of Gaia's passes between 6.5 and 7.3 rounds a day: {best[1]:.4f}, that is {24 / best[1]:.4f} hours")
 low = sorted(a, key=lambda x: -x[1])[:12]
 print(f"the 12 faintest passes all lie within {max(abs(phase(t)) for t, _ in low):.2f} of a round from mid-eclipse")
 core = [m for t, m in a if abs(phase(t)) < 0.05]
 out = [m for t, m in a if abs(phase(t)) > 0.15]
-print(f"middle brightness: {st.median(out):.1f} outside, {st.median(core):.1f} within 0.05 of mid-eclipse ({len(core)} passes)")
+print(f"middle brightness: {median(out):.1f} outside, {median(core):.1f} within 0.05 of mid-eclipse ({len(core)} passes)")
 
 asas = read("asas3.csv")
 seen = [(float(r["hjd"]), float(r["V"])) for r in asas if r["V"]]
