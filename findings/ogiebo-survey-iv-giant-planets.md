@@ -3,7 +3,7 @@ id: ogiebo-survey-iv-giant-planets
 name: Ogiebo-60 (TIC 341873250)
 batch_count: 25
 short_description: 25 more possible giant planets, with years of one to seven days, around faint stars that TESS watched
-claim: 25 transiting giant planet candidates with periods of 1.12 to 6.72 days around faint TESS stars (Tmag 13.5 to 15.1), from a search of 8,604,331 TGLC light curves in 18 camera fields for periods of 0.45 to 10 days and a second look at 42 earlier fields. 18 are solid and 7 are weak. By our own cautious estimate about 4 of the 25 are false.
+claim: 25 transiting giant planet candidates with periods of 1.12 to 6.72 days around faint TESS stars (Tmag 13.5 to 15.1), from a search of 8,604,331 TGLC light curves in 18 camera fields for periods of 0.45 to 10 days and a second look at 42 earlier fields. 18 are solid and 7 are weak. By our own cautious estimate about 5 of the 25 are false.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidates
@@ -65,7 +65,7 @@ summary_rows:
   value: 25 candidates · 0.99 to 1.72 R♃ · 1.12 to 6.72 d
   dim: 18 solid, 7 weak · Tmag 13.5 to 15.1 · 409 to 1,635 pc
 - label: expected false
-  value: about 4 of 25 (cautious rates)
+  value: about 5 of 25 (cautious rates)
   dim: odds from Gaia, TESS and ZTF data with assumed rates; nobody outside the project has checked the method
 - label: already reported
   value: 36 more finds left out of this batch
@@ -191,7 +191,8 @@ A box search of TGLC light curves from 18 northern camera fields (sectors 14 to 
 25 unreported candidates remain, with radii of 0.99 to 1.72 Jupiters and periods of 1.12 to 6.72 days. The lead object, Ogiebo-60, is a 1.27 Jupiter-radius companion on a 2.37-day orbit. Tides on its star and stacked Gaia spectra limit it to about 20 Jupiter masses (3σ). For Ogiebo-61, three public DESI velocities set about the same limit, if the orbit is round. Ogiebo-57 has the shortest year, 27.0 hours. The full table is in [candidates.csv](findings/code/ogiebo-survey-iv-giant-planets/candidates.csv).
 
 ## Discussion
-These are candidates. No professional astronomer has reviewed them, none has a measured mass, and we expect about four of the 25 to be false, perhaps more. For the seven weak ones, a pair of eclipsing stars hidden in the light could also explain the dip. Two or three spectra per star, taken at opposite points of the orbit, would expose a star or a brown dwarf. In a test on 100 listed planets and candidates the search found 78, and 53 passed the cuts on the light curves, so the list is far from complete. The method, all tests and the signals we set aside are in the [paper](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates).
+These are candidates. No professional astronomer has reviewed them, none has a measured mass, and we expect about five of the 25 to be false, perhaps more. For the seven weak ones, a pair of eclipsing stars hidden in the light could also explain the dip. Two or three spectra per star, taken at opposite points of the orbit, would expose a star or a brown dwarf. In a test on 100 listed planets and candidates the search found 78, and 53 passed the cuts on the light curves, so the list is far from complete. The method, all tests and the signals we set aside are in the [paper](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates).
 
 ## Corrections
+- 2026-12-26: the planet odds are worked out again with the final companion masses, corrected for an offset of the Gaia spectra. Before, they had used rougher masses from an earlier step. Most of them are lower than before. The number that we expect to be false rises from about four to about five. Ogiebo-79 (TIC 325056068) is 1.38 ± 0.08 instead of 1.32 ± 0.10 Jupiter radii, and its depth, duration and mass limit change with it, because the fit had used one bad TESS sector. No candidate was added or dropped.
 - 2026-12-25: first posted.
