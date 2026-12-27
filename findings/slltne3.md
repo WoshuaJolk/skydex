@@ -111,7 +111,7 @@ SLLTNE3 is a faint icy body in the Kuiper belt, beyond Neptune. It is about 42 t
 
 ## Introduction
 
-I searched one field near the ecliptic that the Dark Energy Camera in Chile observed all night on 25 and 26 April 2016. SLLTNE3 is separate from my [list of 32 candidates](https://skydex.org/decam-archive-32-tnos-landi).
+I searched one field near the ecliptic that the Dark Energy Camera in Chile observed all night on 25 and 26 April 2016. SLLTNE3 is also listed in my [main catalogue](https://skydex.org/decam-archive-32-tnos-landi), which holds all my candidates. It is the same object, not a second one.
 
 ## Methods
 
@@ -137,6 +137,7 @@ This search tries many combinations, so a chance link is possible. I made three 
 
 ## Corrections
 
+- 2026-12-27: added the link to the main catalogue.
 - 2026-12-27: added the submission to the Minor Planet Center. Positions and orbit are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.

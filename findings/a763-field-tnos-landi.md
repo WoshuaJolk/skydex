@@ -50,7 +50,7 @@ summary_rows:
     value: "magnitude 24.1 to 24.8 (r)"
     dim: "seen only by adding several exposures"
   - label: MPC
-    value: "not submitted yet"
+    value: "submitted, no designation yet"
     dim: "27 December 2026"
 viewer_data:
   export_pill: "SLLTNW0 · nominal orbit, not determined · archival DECam"
@@ -95,7 +95,7 @@ known_check:
     - "Published lists of Cerati and Giorgi"
     - "MPCORB copy of 24 December 2026; Skydex as of 27 December 2026"
   result: "No match found. For 119 GCT objects without published positions, only the orbital planes were compared. That comparison is not conclusive for SLLTNW6, whose plane is poorly known."
-reported_to: "Not yet reported to the MPC."
+reported_to: "MPC, 27 December 2026, submission 2026-12-27T18:39:40.421_0000CSX3 (59 positions). Receipt only, no designation yet."
 ---
 
 ## Plain-language summary
@@ -104,7 +104,7 @@ These eight faint icy bodies lie beyond Neptune, about 40 to 50 times farther fr
 
 ## Introduction
 
-Too faint to stand out in one exposure, objects like these appear when many exposures are added along their motion. I searched one field near the ecliptic, around the galaxy cluster Abell 763.
+Too faint to stand out in one exposure, objects like these appear when many exposures are added along their motion. I searched one field near the ecliptic, around the galaxy cluster Abell 763. These eight objects are also listed in my [main catalogue](https://skydex.org/decam-archive-32-tnos-landi), which holds all my candidates. They are the same objects, not new ones.
 
 ## Methods
 
@@ -135,6 +135,10 @@ One of the nine groups is not listed, because its positions do not fit one orbit
 - **Orbits:** 37 days are enough for the distance, but not for the shape or size of the orbit. The orbit in the 3D view is only one of many that fit.
 - **What could be wrong:** the objects are faint, and a few nightly measurements have a signal-to-noise of only 3 to 4. The signal-to-noise values are scores, not exact probabilities. SLLTNW3 and SLLTNW7 are the least secure. On the first night SLLTNW0 passed in front of a very faint galaxy, whose light I subtracted.
 - **Not done yet:** a stricter statistical test that I had planned for confirming each object. Until then they remain candidates.
-- **Next step:** find them in images from other years. The same field was also observed in May 2022.
+- **Next step:** find them in images from other years. I also searched images of this field from May 2022, but they are too shallow to show objects this faint, so they say nothing either way.
+
+## Corrections
+
+- 2026-12-27: added the submission to the Minor Planet Center (59 positions: some nights are split in two halves there), the May 2022 search and the link to the main catalogue. Positions are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.
