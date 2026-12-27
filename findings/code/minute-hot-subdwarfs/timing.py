@@ -1,4 +1,4 @@
-"""Recompute trials for the 16-object table. Run with Python, NumPy and SciPy."""
+"""Recompute trials for the 17-object table. Run with Python, NumPy and SciPy."""
 from pathlib import Path
 import csv
 import numpy as np
