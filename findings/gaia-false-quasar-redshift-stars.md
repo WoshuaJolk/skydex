@@ -1,10 +1,10 @@
 ---
 id: gaia-false-quasar-redshift-stars
-name: 'Five eclipsing stars, perhaps accreting, and a known one, found by false quasar redshifts in Gaia'
-short_description: False Gaia quasar redshifts led to six stars (one known) eclipsed every 2.8 to 3.7 hours, perhaps feeding on a companion
-claim: 'Six stars in Gaia''s list of quasar candidates, found through two false redshifts (near 4.36 and 1.345, the values that misread hydrogen light gives), are eclipsed every 2.77 to 3.72 hours. Gaia and TESS give the same periods separately, and the TESS eclipses, run back in time, land on those Gaia saw years before. The stars flicker by 0.06 to 0.10 mag and are far bluer than normal stars of their luminosity. We propose that they are accreting stars (cataclysmic variable candidates). One, J0718-2025, was already published as eclipsing and accreting, with the same period (van Roestel 2026, ZTF); for the other five we found no such report. We found no spectrum of the six beyond Gaia''s own coarse ones. Gaia DR4 already lists the periods of five.'
-claim_type: 'candidate: new class for five catalogued stars, one of them with a new period; the sixth was already published (novelty provisional)'
-kind: eclipsing cataclysmic variable candidates
+name: '69% of 946 stars with false Gaia quasar redshifts are listed cataclysmic variables; we timed eclipses in six others'
+short_description: Most stars at two false Gaia quasar redshifts are listed cataclysmic variables; we timed eclipses in six others
+claim: 'In DR3 or DR4, Gaia lists 946 stars (G under 19.5, absolute G over 4, parallax over 5 sigma) as quasar candidates at one of two false redshifts, near 4.36 and 1.345, the values that misread hydrogen light gives. Of these, 69% are listed in VSX as cataclysmic variables, against 8% of 335 at redshifts just beside. Josh Ludan had explained the false redshifts and counted that 428 of 1,006 known cataclysmic variables sit in the quasar table of DR3 and 583 in that of DR4. We searched 48 of the others, blue and strongly variable ones, and timed eclipses in six, every 2.77 to 3.72 hours; more eclipsing stars among the 946 were already known. Gaia and TESS give the same periods separately, and the TESS eclipses, run back in time, land on those Gaia saw years before. These six flicker by 0.06 to 0.10 mag and are far bluer than normal stars of their luminosity. One, J0718-2025, was already published as eclipsing and accreting, with the same period (van Roestel 2026, ZTF). For the other five we found no such report, and whether they accrete is open: we found no spectrum beyond Gaia''s own coarse ones. Gaia DR4 already lists the periods of five of the six.'
+claim_type: 'measurement: share of known cataclysmic variables at two false redshifts, and eclipses of six catalogued stars (one with a new period, one already published; novelty provisional)'
+kind: eclipsing stars with false quasar redshifts
 uat:
 - Cataclysmic variable stars
 - Eclipsing binary stars
@@ -102,18 +102,18 @@ known_check:
   - AAVSO VSX, 26 December; ESO archive, raw and reduced, 26 December; SDSS DR20 spectra
   - Zenodo by Gaia number, records of December 2026 that mention Gaia DR4, to 24 December
   - arXiv, 26 December, papers of December 2026 on cataclysmic variables and on eclipsing stars in Gaia DR4
-  result: 'Known before: J0718-2025 as ZTFJ0718-2025, eclipsing and accreting, period 0.1153718 day (van Roestel 2026, doi:10.5281/zenodo.15007293); periods of five of the six in Gaia DR4, which classes them as eclipsing binaries; all six as large-amplitude variables (Mowlavi et al. 2021, A&A 648, A44); J0811-3021 and J2144-5015 as hot subdwarf candidates (Culpan et al. 2022, A&A 662, A40); J2144-5015 in the list of RR Lyrae candidates of the Dark Energy Survey, with other periods and not accepted as one (Stringer et al. 2019, AJ 158, 16); Hα light of J1435-4910 and J1813-3800 (HELIX, Malhotra et al. 2026, A&A 714, A90; the second as a possible Be star), J0811-3021 (S-PLUS, Gutiérrez-Soto et al. 2025, A&A 695, A104) and J1740-5512 (Gaia DR4). We found no report of the other five as accreting stars, or of the 3.6809 h period of J2144-5015. SIMBAD lists J0811-3021 and J2144-5015 as plain stars with one reference each, and not the other four. Not checked: the Transient Name Server.'
+  result: 'Known before: J0718-2025 as ZTFJ0718-2025, eclipsing and accreting, period 0.1153718 day (van Roestel 2026, doi:10.5281/zenodo.15007293); periods of five of the six in Gaia DR4, which classes them as eclipsing binaries; all six as large-amplitude variables (Mowlavi et al. 2021, A&A 648, A44); J0811-3021 and J2144-5015 as hot subdwarf candidates (Culpan et al. 2022, A&A 662, A40); J2144-5015 in the list of RR Lyrae candidates of the Dark Energy Survey, with other periods and not accepted as one (Stringer et al. 2019, AJ 158, 16); Hα light of J1435-4910 and J1813-3800 (HELIX, Malhotra et al. 2026, A&A 714, A90; the second as a possible Be star), J0811-3021 (S-PLUS, Gutiérrez-Soto et al. 2025, A&A 695, A104) and J1740-5512 (Gaia DR4). We found no report of the other five as accreting stars, or of the 3.6809 h period of J2144-5015. SIMBAD lists J0811-3021 and J2144-5015 as plain stars with one reference each, and not the other four. For the share of cataclysmic variables at the two redshifts we made no full search of the literature; the only earlier count we know is that by Josh Ludan. Not checked: the Transient Name Server.'
 reported_to: not yet
 ---
 
 ## Plain-language summary
-Glowing hydrogen in a star can pass for light from a distant quasar, and Gaia then gives one of two false redshifts. We used these to pick out six pairs that eclipse every three hours or so, one of them already known. Each is perhaps a white dwarf pulling gas from a small companion.
+Glowing hydrogen in a star can pass for light from a distant quasar, and Gaia then gives one of two false redshifts. Of 946 stars with such a redshift, 69% are listed as cataclysmic variables, pairs in which a white dwarf pulls gas from a companion. Among the others we found six pairs that eclipse every three hours or so, one of them already known. Whether gas flows in the other five too is open.
 
 ## Introduction
 Josh Ludan showed that Gaia gives luminous blue variables these redshifts, and why ([M94](https://skydex.org/m94-massive-star-listed-as-quasar)), and that many cataclysmic variables sit in its quasar tables ([M83, NGC 4449](https://skydex.org/m83-ngc-4449-stars-listed-as-quasars)).
 
 ## Methods
-As Ludan explained, Hα read as Lyman alpha would mean a redshift near 4.40 (Gaia gives about 4.36), read as ionised magnesium near 1.345. We also asked for a parallax over 5 sigma, since real quasars lie at 1.345. Of 946 such stars (G under 19.5, absolute G over 4), 69% are listed in VSX as cataclysmic variables (one in eleven of these with an uncertain type), against 8% at redshifts just beside. We searched 48 others, strongly variable and blue (Gaia colour BP-RP under 0.95; smaller is bluer), for eclipses. Four published periods came back: two by Raymond Flanagan, one by [Brian Jordan](https://skydex.org/tess-200s-wd-planet-cbls-mega-survey) and that of J0718-2025 below; five of Flanagan's were missed.
+As Ludan explained, Hα read as Lyman alpha would mean a redshift near 4.40 (Gaia gives about 4.36), read as ionised magnesium near 1.345. We also asked for a parallax over 5 sigma, since real quasars lie at 1.345. Of 946 such stars (G under 19.5, absolute G over 4), 69% are listed in VSX as cataclysmic variables (one in eleven of these with an uncertain type), against 8% at redshifts just beside. We searched 48 others, strongly variable and blue (Gaia colour BP-RP under 0.95; smaller is bluer), for eclipses. Four published periods came back: two by Raymond Flanagan, one by [Brian Jordan](https://skydex.org/tess-200s-wd-planet-cbls-mega-survey) and that of J0718-2025 below; five of Flanagan's were missed. Of the 293 stars not listed as cataclysmic variables, VSX has seven others as eclipsing stars.
 
 ## Results
 | Star | Gaia DR4 | RA, Dec (deg) | G, absolute | BP-RP | Period (h) | Mid-eclipse (BJD, TDB) | Eclipse (mag) | Flicker (mag) |
@@ -127,11 +127,11 @@ As Ludan explained, Hα read as Lyman alpha would mean a redshift near 4.40 (Gai
 
 Periods are good to the last digit, eclipse times to about 0.001 day, flicker to 0.02 mag. Flicker is the scatter between visits under 2.2 hours apart, with smooth changes over the orbit removed; a steady eclipsing star gives 0.02. J2144-5015 also changed level by about 1 mag over the years, J0811-3021 and J1740-5512 by 0.4 mag.
 
-Each is bluer than all of about 1,000 nearby stars of similar luminosity. With the periods, the flicker and, in five, hydrogen light, this suggests accretion, perhaps nova-like variables. J0718-2025 and J0811-3021 lie in the gap between 2 and 3 hours, where fewer cataclysmic variables are known.
+Each is bluer than all of about 1,000 nearby stars of similar luminosity. With the periods, the flicker and, in five, hydrogen light, this suggests accretion, perhaps nova-like variables, but only a spectrum can show it. J0718-2025 and J0811-3021 lie in the gap between 2 and 3 hours, where fewer cataclysmic variables are known.
 
 J0718-2025 is not new: Jan van Roestel's [ZTF catalogue of eclipsing white dwarfs](https://janvanroestel.github.io/eclipsingWD-explorer/) (Zenodo 15007293, April 2026) has it as ZTFJ0718-2025, eclipsing and accreting, with a period of 2.768923 h. His eclipse time, run forward 24,975 cycles, agrees with ours to about a minute.
 
-Gaia DR4 classes all but J2144-5015 as eclipsing binaries and lists their periods. Hα light was already catalogued for four (HELIX, S-PLUS, Gaia). The other two had only DR3's false redshift (DR4 gives another, 1.04). In DR4's stacked per-visit spectra J2144-5015 shows extra light at Hα (3 to 4 sigma; one of 30 quiet comparison stars has as much), the weakest hydrogen evidence of the five new candidates. J0718-2025 shows no clear excess.
+Gaia DR4 classes all but J2144-5015 as eclipsing binaries and lists their periods. Hα light was already catalogued for four (HELIX, S-PLUS, Gaia). The other two had only DR3's false redshift (DR4 gives another, 1.04). In DR4's stacked per-visit spectra J2144-5015 shows extra light at Hα (3 to 4 sigma; one of 30 quiet comparison stars has as much), the weakest hydrogen evidence of the five that were not published before. J0718-2025 shows no clear excess.
 
 ## Ruled out
 | Explanation | Evidence against it |
@@ -142,5 +142,9 @@ Gaia DR4 classes all but J2144-5015 as eclipsing binaries and lists their period
 | Quasars | parallaxes of 5.4 to 13 sigma |
 
 ## Limits
-- Beyond Gaia's own coarse spectra we found none of the six, in SDSS DR20 or the ESO archive; accretion is our inference. A hot subdwarf or white dwarf beside a red dwarf, without accretion, is not excluded; the flicker, and no sign of a heated side in TESS, speak against it.
+- Beyond Gaia's own coarse spectra we found none of the six, in SDSS DR20 or the ESO archive; accretion in the five is one reading, not a result. A hot subdwarf or white dwarf beside a red dwarf, without accretion, is not excluded; the flicker, and no sign of a heated side in TESS, speak against it.
 - None has a catalogued X-ray source (eRASS1, ROSAT) within 9 arcsec; at 1.3 to 2.1 kpc this does not exclude accretion.
+
+## Corrections
+
+- 2026-12-27: Title and claim now lead with the measured share of known cataclysmic variables, 69% against 8%, which stood only in the table and the methods. They no longer call the six stars perhaps accreting or cataclysmic variable candidates: whether the five not published before accrete is open. The measurements are unchanged.

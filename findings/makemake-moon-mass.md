@@ -1,9 +1,9 @@
 ---
 id: makemake-moon-mass
-name: "Gaia DR4 sees Makemake swing opposite to its moon: if that is the moon's pull, the moon holds about 0.17 per cent of the pair's mass"
-short_description: Gaia sees the dwarf planet Makemake swing 40 km to each side, opposite to its moon, a hint at the moon's mass
-claim: "In Gaia DR4 the light of the dwarf planet Makemake moves opposite to its moon S/2015 (136472) 1, by 0.0017 ± 0.0002 of their distance, in step with the moon's 18.043-day orbit from public Hubble images. If this is Makemake's motion around the common centre of mass, the moon has a mass of (5.2 ± 0.6) x 10^18 kg. It then reflects only about 3 to 5 per cent of the light for densities of 1 to 2 g/cm3, as Parker et al. (2016) had proposed."
-claim_type: 'measurement: mass of a known moon, under a stated assumption'
+name: "Gaia DR4 sees the light of Makemake swing 40 km to each side every 18 days, opposite to its moon"
+short_description: Gaia sees the light of the dwarf planet Makemake swing 40 km to each side, in step with its moon's 18-day orbit
+claim: "In Gaia DR4 the light of the dwarf planet Makemake moves opposite to its moon S/2015 (136472) 1, by 0.0017 ± 0.0002 of their distance (40 km), in step with the moon's 18.043-day orbit from public Hubble images. If this is Makemake's motion around the common centre of mass, the moon has a mass of (5.2 ± 0.6) x 10^18 kg and, for densities of 1 to 2 g/cm3, reflects only about 3 to 5 per cent of the light. Parker et al. (2016) had proposed so dark a moon. The mass may be too high: for the moon of Eris the same kind of fit gives more than ALMA measured. Wentao Li (Skydex) published the orbit and the mass of the pair from the same Hubble visits before us."
+claim_type: 'measurement: shift of Makemake''s light in step with its moon, and the mass of the moon under a stated assumption'
 kind: moon of a dwarf planet
 uat:
 - Dwarf planets
@@ -30,12 +30,12 @@ identifiers:
 - S/2015 (136472) 1
 - Gaia DR4 -4283602576
 summary_rows:
-- label: Moon's share of the mass
-  value: 0.0017 ± 0.0002
-  dim: if the shift is the motion around the centre of mass; Gaia DR4, orbit held fixed
+- label: Shift of Makemake's light
+  value: 0.0017 ± 0.0002 of the distance to the moon
+  dim: 40 km to each side, away from the moon; Gaia DR4, orbit held fixed
 - label: Mass of the moon
   value: (5.2 ± 0.6) x 10^18 kg
-  dim: same assumption
+  dim: if the shift is the motion around the centre of mass; may be too high (see Eris under Limits)
 - label: Moon's diameter and albedo
   value: 215 to 171 km, 0.03 to 0.05
   dim: for assumed densities of 1 to 2 g/cm3
@@ -85,7 +85,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-A moon tugs its planet back and forth. Gaia sees the dwarf planet Makemake swing by about 40 km to each side, opposite to its moon. If the moon's pull is the cause, the size of the swing gives the moon's mass. For so faint a moon that mass is large, so its surface is probably about as dark as charcoal. The moon's discoverers had suspected this. One warning: for the dwarf planet Eris the same method gives more than radio images do (see Limits).
+A moon tugs its planet back and forth. Gaia sees the light of the dwarf planet Makemake swing by about 40 km to each side, opposite to its moon. If the moon's pull is the cause, the size of the swing gives the moon's mass. For so faint a moon that mass is large, so its surface would be about as dark as charcoal. The moon's discoverers had suspected this. One warning: for the dwarf planet Eris the same method gives more than radio images do (see Limits).
 
 ## Introduction
 Parker et al. (2016) found the moon, more than 1,000 times fainter than Makemake, and proposed that it is dark: at an albedo of 4 per cent it would be 175 km across and, if as dense as Makemake, hold up to about 0.2 per cent of the mass. Its orbit and the mass of the pair are known from Hubble, most recently from Wentao Li's Skydex entry makemake-mk2-orbit. We found no measured mass for the moon alone.
@@ -111,3 +111,6 @@ Parker et al. (2016) found the moon, more than 1,000 times fainter than Makemake
 - **A warning from Eris.** The same kind of fit gives 0.014 for Eris and its moon, more than ALMA measured: 0.005 ± 0.0035, which its authors report only as an upper limit (0.015 at 3 sigma; Brown & Butler 2023). So the method may give too large a mass. Eris turns in step with its moon (Szakáts et al. 2023; Bernstein et al. 2023), so bright ground may add to the shift there; Makemake's published spins are much faster than its moon's orbit.
 - One pass (10 May 2015) is 0.14 mag fainter in G, but not in BP or RP. We cannot explain it: by the orbit the moon passed beside the disc, and in front of it would dim the light by only about 0.03 mag. The result does not depend on this pass.
 - How dark the moon is depends on its unknown density: at 3 g/cm3 it would reflect 7 per cent. We used our own brightness ratio (7.6 mag) and, as Parker et al. did, a Makemake 1,430 km across that reflects 82 per cent of the light. With their ratio of 7.8 mag the moon reflects a fifth less.
+
+## Corrections
+- 2026-12-27: Title and short description now state the measured swing of the light, not the mass that follows if the moon causes it. The claim now carries the warning from Eris and names Wentao Li's earlier orbit. The measurements are unchanged.
