@@ -102,7 +102,7 @@ reproduce:
 - **One light is now marked as doubtful** in the table of the entry: 334.25429, -34.11614, called type II. If it belongs to the galaxy beside it, it was as bright as a normal type Ia, and the kind may well be wrong. Or that galaxy lies behind it.
 
 ## Limits
-- This check is coarser than the tests on known lights in the entry (up to about 3 and 7 wrong in 100). It is another way of asking and doesn't replace them.
+- This check is coarser than the tests on known lights in the entry (up to 5 wrong in 100 for type Ia and 7 for core collapse). It is another way of asking and doesn't replace them.
 - **Core collapse alone stays open.** With 13 such lights up to 53 in 100 could be wrong.
 - The limit of 21 was worked out after the result. By the plan it was 17, but the known supernovae behind that number weren't at the same distances as these lights.
 - If many kinds were wrong and hard to tell apart, the limit would hold in at least 9 of 10 cases, not in 95 of 100.
