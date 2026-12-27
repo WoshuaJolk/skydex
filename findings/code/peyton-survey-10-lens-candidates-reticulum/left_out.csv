@@ -1,0 +1,43 @@
+ra_deg,dec_deg,redshift,log_stellar_mass,expected_ring_radius_arcsec,arc_distance_arcsec,last_look,why_no_number
+53.824052,-62.434977,0.82,10.69,0.32,1.18,2,"A red double spot, perhaps a pair of neighbors. More than three times as far out as expected"
+53.974021,-63.060901,0.93,10.74,0.30,1.51,3,"A long galaxy seen from the edge with a blue image on each side, both of the same color. The ring would have to be more than four times as wide as expected"
+54.086687,-63.719789,0.41,10.80,0.58,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+54.111280,-63.653236,0.98,11.44,0.73,0.48,2,"Three knots of nearly the same color as the galaxy, no arc"
+54.335922,-62.524811,1.03,10.95,0.35,1.03,,"Straight, or not measurably bent around the galaxy"
+54.361955,-62.085718,0.96,11.54,0.86,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+54.975019,-60.583629,0.55,10.74,0.46,1.24,,"Straight, or not measurably bent around the galaxy"
+54.980990,-60.773556,0.87,11.17,0.58,0.98,,Not turned along a ring around the galaxy
+55.219390,-62.024180,0.49,10.52,0.37,0.92,,"Part of the galaxy itself, or too faint to judge"
+55.272232,-62.067930,0.64,10.98,0.59,1.54,,"Straight, or not measurably bent around the galaxy"
+55.421755,-62.704772,1.24,11.19,0.36,1.27,2,A thick blue spot that is not turned along a ring
+55.462404,-63.733497,0.68,11.00,0.58,0.80,,"Part of the galaxy itself, or too faint to judge"
+55.656164,-60.882146,0.96,11.65,1.00,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+55.748486,-62.203425,0.52,10.66,0.43,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+55.777836,-61.016671,1.06,10.91,0.33,1.44,3,A blue arc with two knots. The ring would have to be more than four times as wide as expected
+55.868628,-59.596168,0.55,11.09,0.74,0.78,2,"Two short arcs close to the center, probably spiral arms or a ring"
+55.883113,-59.045023,1.25,11.19,0.36,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+55.950655,-61.905647,0.53,10.57,0.38,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+56.063881,-59.306487,1.23,11.44,0.52,1.18,1,A wide red arc that looks like an arm of the galaxy itself
+56.103183,-63.727290,0.42,11.08,0.84,1.61,,"Straight, or not measurably bent around the galaxy"
+56.107044,-63.444310,0.67,10.68,0.38,1.14,,"Straight, or not measurably bent around the galaxy"
+56.120307,-61.053621,0.47,10.88,0.61,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+56.182403,-59.057991,0.87,11.21,0.62,0.92,,"Part of the galaxy itself, or too faint to judge"
+56.207730,-58.849970,0.56,10.44,0.31,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+56.377501,-61.789836,0.87,10.99,0.46,1.44,,"Part of the galaxy itself, or too faint to judge"
+56.418832,-61.925301,0.51,10.78,0.51,1.55,,Not turned along a ring around the galaxy
+56.506523,-60.615092,0.70,10.94,0.52,0.83,2,"A faint blue streak, and an arc that looks like part of the disk"
+56.564147,-59.129246,0.72,10.70,0.37,1.04,,"Part of the galaxy itself, or too faint to judge"
+56.598370,-59.832321,0.91,10.95,0.41,1.39,,Not turned along a ring around the galaxy
+56.863320,-59.680708,0.95,11.30,0.63,1.26,,Not turned along a ring around the galaxy
+57.513733,-58.039229,0.52,10.70,0.45,1.20,,"Straight, or not measurably bent around the galaxy"
+57.565588,-59.320439,0.70,11.15,0.69,1.17,,"Straight, or not measurably bent around the galaxy"
+57.725174,-57.998538,0.55,10.43,0.31,1.23,2,A short blue arc above a long galaxy. Four times as far out as expected
+58.089110,-58.577174,0.72,10.56,0.31,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+58.105646,-58.188621,0.30,10.84,0.68,1.65,,Not turned along a ring around the galaxy
+58.307677,-58.183341,1.10,11.44,0.63,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+58.364937,-58.428820,0.87,10.69,0.30,1.23,,Not turned along a ring around the galaxy
+58.560540,-57.793010,0.33,10.54,0.44,1.57,,"Straight, or not measurably bent around the galaxy"
+58.980929,-58.959077,0.71,10.90,0.48,1.25,2,"A blue and red streak joined to the galaxy, probably a tidal tail"
+59.216642,-57.871885,1.04,11.31,0.57,,,"Part of the galaxy itself, a neighbor, or too faint to judge"
+59.390431,-57.578759,1.18,11.01,0.31,1.77,3,"Two blue images of one color on opposite sides of a pair of galaxies, 1.8 arcseconds out. The ring would have to be nearly six times as wide as the stars of the galaxy let us expect"
+59.990770,-57.958202,1.16,11.09,0.35,1.28,2,"A blue spot in a row of small spots, probably neighbors. More than three times as far out as expected"
