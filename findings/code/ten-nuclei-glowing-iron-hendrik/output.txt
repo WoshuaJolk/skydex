@@ -1,0 +1,71 @@
+===== tde-j1700
+W2 4.6um: 0.94 to 1.11 before 2021.6, brightest 1.81 +- 0.04 at 2022.60
+W1 3.4um: 0.98 to 1.05 before 2021.6, brightest 1.5 +- 0.02 at 2022.60
+g: 0.8 to 1.03 before 2021.6, brightest 2.79 +- 0.18 at 2021.72
+He II 4686: 37.6 +- 8.9 (4.2 sigma)
+Hbeta: 53.4 +- 7.0 (7.6 sigma)
+[O III] 5007: 13.8 +- 5.7 (2.4 sigma)
+[Fe XIV] 5303: 21.8 +- 3.1 (7.0 sigma)
+[Fe VII] 6087: -0.7 +- 3.0 (-0.2 sigma)
+[Fe X] 6375: 44.6 +- 2.9 (15.4 sigma)
+Halpha: 217.2 +- 5.7 (38.1 sigma)
+[S II] 6716,6731: 1.5 +- 2.6 (0.6 sigma)
+[Fe X] / [O III]: 3.2, at least 1.8 if [O III] is 2 sigma higher
+===== coronal-nine
+J0853+7429 [O III] 5007: equivalent width 13.60 +- 0.34 A (39.6 sigma)
+J0853+7429 [Fe VII] 5721: equivalent width 1.25 +- 0.23 A (5.5 sigma)
+J0853+7429 [Fe VII] 6087: equivalent width 0.71 +- 0.21 A (3.4 sigma)
+J0853+7429 [Fe X] 6375: equivalent width 1.15 +- 0.18 A (6.3 sigma)
+J0853+7429 [Fe XI] 7892: equivalent width 0.51 +- 0.18 A (2.9 sigma)
+J0853+7429 WISE 4.6 micron: peak 2.9 times the quiet level in 2021.8
+J0905-0156 [O III] 5007: not covered
+J0905-0156 [Fe VII] 5721: equivalent width 1.79 +- 0.35 A (5.1 sigma)
+J0905-0156 [Fe VII] 6087: equivalent width 1.72 +- 0.31 A (5.5 sigma)
+J0905-0156 [Fe X] 6375: equivalent width 1.00 +- 0.31 A (3.2 sigma)
+J0905-0156 [Fe XI] 7892: equivalent width 0.19 +- 0.23 A (0.8 sigma)
+J0905-0156 WISE 4.6 micron: peak 5.0 times the quiet level in 2017.9
+J1348+0249 [O III] 5007: equivalent width 3.24 +- 0.34 A (9.5 sigma)
+J1348+0249 [Fe VII] 5721: equivalent width 0.81 +- 0.24 A (3.4 sigma)
+J1348+0249 [Fe VII] 6087: equivalent width 1.07 +- 0.21 A (5.0 sigma)
+J1348+0249 [Fe X] 6375: equivalent width 0.98 +- 0.21 A (4.8 sigma)
+J1348+0249 [Fe XI] 7892: equivalent width 0.47 +- 0.15 A (3.2 sigma)
+J1348+0249 WISE 4.6 micron: peak 3.3 times the quiet level in 2022.0
+J1447+4358 [O III] 5007: equivalent width 1.56 +- 0.68 A (2.3 sigma)
+J1447+4358 [Fe VII] 5721: equivalent width -0.01 +- 0.43 A (-0.0 sigma)
+J1447+4358 [Fe VII] 6087: equivalent width -0.87 +- 0.44 A (-2.0 sigma)
+J1447+4358 [Fe X] 6375: equivalent width 4.39 +- 0.56 A (7.9 sigma)
+J1447+4358 [Fe XI] 7892: equivalent width 9.89 +- 3.04 A (3.3 sigma)
+J1447+4358 WISE 4.6 micron: peak 1.9 times the quiet level in 2022.5
+J1536+3151 [O III] 5007: equivalent width 8.76 +- 0.56 A (15.5 sigma)
+J1536+3151 [Fe VII] 5721: equivalent width 1.84 +- 0.38 A (4.8 sigma)
+J1536+3151 [Fe VII] 6087: equivalent width 2.19 +- 0.29 A (7.5 sigma)
+J1536+3151 [Fe X] 6375: equivalent width 0.14 +- 0.30 A (0.5 sigma)
+J1536+3151 [Fe XI] 7892: equivalent width 0.16 +- 0.23 A (0.7 sigma)
+J1536+3151 WISE 4.6 micron: peak 4.1 times the quiet level in 2019.5
+J1638+4137 [O III] 5007: equivalent width 24.84 +- 0.93 A (26.6 sigma)
+J1638+4137 [Fe VII] 5721: equivalent width 4.49 +- 1.08 A (4.2 sigma)
+J1638+4137 [Fe VII] 6087: equivalent width 1.81 +- 0.58 A (3.1 sigma)
+J1638+4137 [Fe X] 6375: equivalent width 5.04 +- 0.57 A (8.9 sigma)
+J1638+4137 [Fe XI] 7892: not covered
+J1638+4137 WISE 4.6 micron: peak 5.1 times the quiet level in 2023.1
+J1654+1933 [O III] 5007: equivalent width 6.61 +- 0.97 A (6.8 sigma)
+J1654+1933 [Fe VII] 5721: equivalent width 3.78 +- 0.82 A (4.6 sigma)
+J1654+1933 [Fe VII] 6087: equivalent width 2.97 +- 0.61 A (4.9 sigma)
+J1654+1933 [Fe X] 6375: equivalent width 4.86 +- 0.88 A (5.5 sigma)
+J1654+1933 [Fe XI] 7892: equivalent width 30.49 +- 6.49 A (4.7 sigma)
+J1654+1933 WISE 4.6 micron: peak 2.1 times the quiet level in 2021.6
+J2242+1243 [O III] 5007: equivalent width 36.38 +- 0.75 A (48.4 sigma)
+J2242+1243 [Fe VII] 5721: equivalent width 0.58 +- 0.45 A (1.3 sigma)
+J2242+1243 [Fe VII] 6087: equivalent width 0.46 +- 0.38 A (1.2 sigma)
+J2242+1243 [Fe X] 6375: equivalent width 5.08 +- 0.45 A (11.3 sigma)
+J2242+1243 [Fe XI] 7892: equivalent width 2.63 +- 0.34 A (7.8 sigma)
+J2242+1243 WISE 4.6 micron: peak 1.9 times the quiet level in 2022.4
+J2250+0909 [O III] 5007: equivalent width 2.81 +- 1.02 A (2.8 sigma)
+J2250+0909 [Fe VII] 5721: equivalent width 1.11 +- 0.58 A (1.9 sigma)
+J2250+0909 [Fe VII] 6087: equivalent width 3.92 +- 1.28 A (3.1 sigma)
+J2250+0909 [Fe X] 6375: equivalent width 5.47 +- 1.06 A (5.2 sigma)
+J2250+0909 [Fe XI] 7892: equivalent width 1.42 +- 1.18 A (1.2 sigma)
+J2250+0909 WISE 4.6 micron: peak 6.9 times the quiet level in 2021.9
+J2242+1243 SDSS 2001 [O III] 5007 flux 227 +- 13, [Fe X] 6375 flux 1 +- 8
+J2242+1243 SDSS 2002 [O III] 5007 flux 245 +- 6, [Fe X] 6375 flux 6 +- 3
+J2242+1243 DESI [O III] 5007 flux 247 +- 5, [Fe X] 6375 flux 28 +- 3
