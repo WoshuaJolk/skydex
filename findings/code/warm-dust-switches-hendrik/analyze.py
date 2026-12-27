@@ -9,8 +9,11 @@ day = lambda m: (date(1858, 11, 17) + timedelta(days=int(float(m)))).isoformat()
 S = defaultdict(list); G = defaultdict(list)
 for r in R("neowise.csv"): S[r["star"]].append((float(r["mjd"]), float(r["w1"]) - float(r["w2"]), float(r["w2"])))
 for r in R("gaia.csv"): G[r["star"]].append((float(r["mjd"]), float(r["g_mag"])))
+SLOW = ("J195415+254857", "J031121+631205")
 for s, v in S.items():
     v.sort()
+    if s in SLOW:
+        k = max(range(len(v)), key=lambda i: v[i][1]); print(f"{s}: W1-W2 {median(c for t, c, w in v[:4]):.2f} at first (4 visits from {day(v[0][0])}), peak {v[k][1]:.2f} in {day(v[k][0])}, {median(c for t, c, w in v[-4:]):.2f} in the last 4 visits; W2 {median(w for t, c, w in v[:4]):.2f} to {min(w for t, c, w in v):.2f}"); continue
     if s == "J111317-583545": print(f"{s}: W1-W2 {median(c for t, c, w in v):.2f} until {day(v[-1][0])}, too faint for NEOWISE single exposures afterwards"); continue
     f = lambda k: sum((c - mean(x[1] for x in p)) ** 2 for p in (v[:k], v[k:]) for t, c, w in p)
     k = min(range(2, len(v) - 1), key=f); a, b = v[:k], v[k:]
