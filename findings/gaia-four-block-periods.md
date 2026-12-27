@@ -172,6 +172,18 @@ reproduce:
     label: ZTF heliocentric dates and magnitudes, part 1
   - path: findings/code/gaia-four-block-periods/ztf_epochs_2.csv
     label: ZTF heliocentric dates and magnitudes, part 2
+  - path: findings/code/gaia-four-block-periods/ztf_epochs_3.csv
+    label: ZTF heliocentric dates and magnitudes, part 3
+  - path: findings/code/gaia-four-block-periods/ztf_epochs_4.csv
+    label: ZTF heliocentric dates and magnitudes, part 4
+  - path: findings/code/gaia-four-block-periods/local_periods.py
+    label: Refit the three light curves separately and resample observing dates
+  - path: findings/code/gaia-four-block-periods/local_periods.csv
+    label: Gaia and ZTF periods with local sensitivity to the observing dates
+  - path: findings/code/gaia-four-block-periods/second_wave.py
+    label: Search for another wave after subtracting the main variation
+  - path: findings/code/gaia-four-block-periods/second_wave.csv
+    label: Strongest remaining peaks and their stability for all 14 fields
   - path: findings/code/gaia-four-block-periods/ztf_repeat.py
     label: Check amplitudes, daily aliases and shifts in phase
   - path: findings/code/gaia-four-block-periods/ztf_search.py
@@ -206,16 +218,28 @@ reported_to: not yet
 ## Plain-language summary
 Two stars in different parts of the sky brighten and fade almost exactly once every 56 minutes. The first has a sharper wave and a larger swing in green. These stars offer a way to ask whether the same kind of pulsation can produce different wave shapes at nearly the same period.
 
-[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/ztf_folds.webp). We searched 14,339 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 15 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4269).
+[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/ztf_folds.webp). We searched 27,482 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 25 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4269).
 
 ## Results
 Gaia DR4 1844934228843660544 and 1991928178879112960 each show a 55.85-minute cycle in Gaia and in both ZTF colours. Adding a second harmonic to describe the shape reduces the Gaia prediction error by 31% for the first and 8% for the second. The second field may contain blended light. The similar periods alone do not imply any physical connection.
 
-In 7 of the 15 fields we could check, the strongest peaks in both ZTF colours fall within one frequency resolution element of the Gaia value. Across the sample, 116 of 129 sources follow a repeating wave in all four intervals. Of these, 68 have no other flags. The 44.09-second trial is one of four under two minutes with competing peaks.
+In 14 of the 25 fields we could check, the strongest peaks in both ZTF colours fall within one frequency resolution element of the Gaia value. Across the sample, 116 of 129 sources follow a repeating wave in all four intervals. Of these, 68 have no other flags. The 44.09-second trial is one of four under two minutes with competing peaks.
 
-In two fields, successive cycles may differ. For Gaia DR4 4262578367819550848, a 79.916-minute wave predicts the data 27% better by squared error than identical 39.958-minute cycles. Blending remains possible. For Gaia DR4 4690504921814411008 the gain depends on the weights. Neither establishes an orbit.
+One field shows a second rhythm. Gaia DR4 3371260293243464576 varies every 20.2405 minutes. After subtracting the main wave and its first harmonic, the strongest remaining period is 19.25412 minutes in Gaia, 19.25414 in green and 19.25413 in red. The second wave fits both halves of each series, with peak times differing by at most 0.031 cycles between halves. The [VSX record](https://www.aavso.org/vsx/index.php?view=detail.top&oid=3141448) already flags the star as a possible pulsator. Two pulsations in one star could explain these observations, although the light may come from more than one star.
+
+How close is the agreement? In nine of these 14 fields, the ranges from resampling the observing dates overlap across all three light curves. One example is Gaia DR4 2185116533707110144. Its 52.1934-minute cycle has a fitted swing of 0.296 mag in green and 0.227 mag in red across 1,514 ZTF measurements.
+
+The broad match can hide a small but repeatable offset. For Gaia DR4 4468715525036656640 the Gaia fit gives 52.31821 minutes. Green and red give 52.31865 and 52.31863 minutes. The Gaia range is separate from both ZTF ranges. Gaia DR4 5751661843066024576 and 4485367319409960960 also show offsets. The data leave open whether sampling, blending or a change in the star is responsible.
+
+Outside those 14 fields, Gaia DR4 3040936763687300352 deserves a fresh timing check. Both ground-based searches pick out about 55.1448 minutes. The original Gaia fold of 55.14227 minutes loses the wave in both ZTF colours. The table retains the Gaia value so the discrepancy can be checked.
+
+In two fields, successive cycles may differ. For Gaia DR4 4262578367819550848, a 79.916-minute wave predicts the data 27% better by squared error than identical 39.958-minute cycles. The strongest ZTF peaks differ, at 39.958 minutes in green and 479.56 minutes in red. Blending remains possible. For Gaia DR4 4690504921814411008 the gain depends on the weights. Neither establishes an orbit.
 
 ## Methods
+We searched the [remaining variations](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/second_wave.csv) from 3 to 100 cycles per day in each of the 14 fields. Only one field had matching strongest residual peaks in all three series within one inverse span for every pair. We used the shorter span in each pair.
+
+For fields where both ZTF colours recover the Gaia frequency within one inverse observing span, we fitted each light curve separately. We included a second harmonic to follow the wave shape and resampled observing dates 400 times to check how the periods depend on the dates used. The [local fits](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/local_periods.csv) test the chosen peaks only.
+
 We split 9,460 Gaia visits into four time intervals per source. We fitted three intervals and predicted the fourth in turn. We compared a constant, a sine wave, a fit adding the second harmonic and a fit allowing successive cycles to differ. Gains measure the reduction in pooled weighted squared error. We used the full series to choose each period.
 
 The tables include individual intervals, equal weights, removal of one visit at a time and 5,000 random sign changes of residuals. These checks assume symmetric, independent errors and do not correct for the period search. Positive millimagnitudes mean brighter. Times are days from JD 2455197.5.

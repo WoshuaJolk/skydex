@@ -2136,7 +2136,48 @@
       "exceedances": 679,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "333113300127872",
+          "separation_arcsec": 0.1162,
+          "n": 324,
+          "nights": 297,
+          "fit_at_gaia_period": {
+            "power": 0.163387,
+            "daily_alias_max": 0.158851,
+            "pp_mmag": 68.187,
+            "phase_shift_cycles": 0.02577,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "11.011467668",
+          "peak_power": 0.164162,
+          "offset_in_resolution_units": -0.0394
+        },
+        "zr": {
+          "oid": "333213300182062",
+          "separation_arcsec": 0.0451,
+          "n": 780,
+          "nights": 296,
+          "fit_at_gaia_period": {
+            "power": 0.05106,
+            "daily_alias_max": 0.049919,
+            "pp_mmag": 47.792,
+            "phase_shift_cycles": -0.00479,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "10.934317232",
+          "peak_power": 0.056077,
+          "offset_in_resolution_units": 2499.2871
+        }
+      }
     },
     "4655164698261830400": {
       "designation": "Gaia DR4 4655164698261830400",
@@ -2482,7 +2523,48 @@
       "exceedances": 515,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "491109400009111",
+          "separation_arcsec": 0.0922,
+          "n": 467,
+          "nights": 461,
+          "fit_at_gaia_period": {
+            "power": 0.231,
+            "daily_alias_max": 0.227299,
+            "pp_mmag": 37.959,
+            "phase_shift_cycles": -0.08282,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "24.872037841",
+          "peak_power": 0.249721,
+          "offset_in_resolution_units": 0.1672
+        },
+        "zr": {
+          "oid": "491209400015345",
+          "separation_arcsec": 0.0647,
+          "n": 719,
+          "nights": 499,
+          "fit_at_gaia_period": {
+            "power": 0.203731,
+            "daily_alias_max": 0.170035,
+            "pp_mmag": 31.803,
+            "phase_shift_cycles": -0.06147,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "24.872043464",
+          "peak_power": 0.214972,
+          "offset_in_resolution_units": 0.1315
+        }
+      }
     },
     "5432182551883325696": {
       "designation": "Gaia DR4 5432182551883325696",
@@ -2614,7 +2696,48 @@
       "exceedances": 16,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "436113400045432",
+          "separation_arcsec": 0.1787,
+          "n": 344,
+          "nights": 332,
+          "fit_at_gaia_period": {
+            "power": 0.293602,
+            "daily_alias_max": 0.260804,
+            "pp_mmag": 62.147,
+            "phase_shift_cycles": 0.00243,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "39.958187281",
+          "peak_power": 0.293702,
+          "offset_in_resolution_units": -0.0078
+        },
+        "zr": {
+          "oid": "436213400184665",
+          "separation_arcsec": 0.1293,
+          "n": 674,
+          "nights": 350,
+          "fit_at_gaia_period": {
+            "power": 0.04545,
+            "daily_alias_max": 0.060954,
+            "pp_mmag": 58.13,
+            "phase_shift_cycles": -0.06363,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "479.564221245",
+          "peak_power": 0.156717,
+          "offset_in_resolution_units": -89710.5325
+        }
+      }
     },
     "5875760318933055360": {
       "designation": "Gaia DR4 5875760318933055360",
@@ -2779,7 +2902,48 @@
       "exceedances": 263,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "766108400006310",
+          "separation_arcsec": 0.0446,
+          "n": 967,
+          "nights": 675,
+          "fit_at_gaia_period": {
+            "power": 0.151965,
+            "daily_alias_max": 0.123216,
+            "pp_mmag": 148.631,
+            "phase_shift_cycles": 0.03826,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "46.468397754",
+          "peak_power": 0.153423,
+          "offset_in_resolution_units": -0.0508
+        },
+        "zr": {
+          "oid": "766208400009585",
+          "separation_arcsec": 0.0494,
+          "n": 1234,
+          "nights": 674,
+          "fit_at_gaia_period": {
+            "power": 0.121852,
+            "daily_alias_max": 0.108164,
+            "pp_mmag": 131.066,
+            "phase_shift_cycles": 0.01067,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "46.468360121",
+          "peak_power": 0.122025,
+          "offset_in_resolution_units": 0.018
+        }
+      }
     },
     "3132863494912245504": {
       "designation": "Gaia DR4 3132863494912245504",
@@ -2899,7 +3063,48 @@
       "exceedances": 1088,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "685103200011384",
+          "separation_arcsec": 0.0923,
+          "n": 603,
+          "nights": 567,
+          "fit_at_gaia_period": {
+            "power": 0.546956,
+            "daily_alias_max": 0.398125,
+            "pp_mmag": 182.913,
+            "phase_shift_cycles": 0.0275,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "49.358144921",
+          "peak_power": 0.550684,
+          "offset_in_resolution_units": -0.0484
+        },
+        "zr": {
+          "oid": "685203200014631",
+          "separation_arcsec": 0.0671,
+          "n": 1057,
+          "nights": 616,
+          "fit_at_gaia_period": {
+            "power": 0.393444,
+            "daily_alias_max": 0.314159,
+            "pp_mmag": 125.011,
+            "phase_shift_cycles": 0.01465,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "49.358101383",
+          "peak_power": 0.394097,
+          "offset_in_resolution_units": 0.0222
+        }
+      }
     },
     "6735956845663493632": {
       "designation": "Gaia DR4 6735956845663493632",
@@ -3097,7 +3302,48 @@
       "exceedances": 4997,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "537102100042963",
+          "separation_arcsec": 0.0714,
+          "n": 530,
+          "nights": 513,
+          "fit_at_gaia_period": {
+            "power": 0.395103,
+            "daily_alias_max": 0.386674,
+            "pp_mmag": 168.268,
+            "phase_shift_cycles": -0.03561,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "51.054865846",
+          "peak_power": 0.405624,
+          "offset_in_resolution_units": 0.0857
+        },
+        "zr": {
+          "oid": "537202100058408",
+          "separation_arcsec": 0.0449,
+          "n": 1142,
+          "nights": 635,
+          "fit_at_gaia_period": {
+            "power": 0.217564,
+            "daily_alias_max": 0.152603,
+            "pp_mmag": 110.019,
+            "phase_shift_cycles": -0.03867,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "51.054852885",
+          "peak_power": 0.225253,
+          "offset_in_resolution_units": 0.105
+        }
+      }
     },
     "6343657797020054656": {
       "designation": "Gaia DR4 6343657797020054656",
@@ -3262,7 +3508,48 @@
       "exceedances": 2836,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "800106100018629",
+          "separation_arcsec": 0.1029,
+          "n": 650,
+          "nights": 568,
+          "fit_at_gaia_period": {
+            "power": 0.277304,
+            "daily_alias_max": 0.182652,
+            "pp_mmag": 296.401,
+            "phase_shift_cycles": 0.01391,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "52.1934444",
+          "peak_power": 0.277521,
+          "offset_in_resolution_units": -0.0151
+        },
+        "zr": {
+          "oid": "800206100028057",
+          "separation_arcsec": 0.0837,
+          "n": 864,
+          "nights": 618,
+          "fit_at_gaia_period": {
+            "power": 0.348917,
+            "daily_alias_max": 0.234,
+            "pp_mmag": 227.17,
+            "phase_shift_cycles": 0.02835,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "52.193465703",
+          "peak_power": 0.351409,
+          "offset_in_resolution_units": -0.0461
+        }
+      }
     },
     "6736228115800032000": {
       "designation": "Gaia DR4 6736228115800032000",
@@ -3567,7 +3854,48 @@
       "exceedances": 1270,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "780114400006334",
+          "separation_arcsec": 0.0722,
+          "n": 414,
+          "nights": 398,
+          "fit_at_gaia_period": {
+            "power": 0.470933,
+            "daily_alias_max": 0.380151,
+            "pp_mmag": 174.317,
+            "phase_shift_cycles": 0.02696,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "53.41337318",
+          "peak_power": 0.4734,
+          "offset_in_resolution_units": -0.0391
+        },
+        "zr": {
+          "oid": "780214400011909",
+          "separation_arcsec": 0.0537,
+          "n": 761,
+          "nights": 445,
+          "fit_at_gaia_period": {
+            "power": 0.480572,
+            "daily_alias_max": 0.292968,
+            "pp_mmag": 132.926,
+            "phase_shift_cycles": 0.02439,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "53.413384437",
+          "peak_power": 0.484923,
+          "offset_in_resolution_units": -0.0546
+        }
+      }
     },
     "5577909177327808384": {
       "designation": "Gaia DR4 5577909177327808384",
@@ -3979,7 +4307,48 @@
       "exceedances": 4846,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "361111300006285",
+          "separation_arcsec": 0.0668,
+          "n": 234,
+          "nights": 231,
+          "fit_at_gaia_period": {
+            "power": 0.000432,
+            "daily_alias_max": 0.007009,
+            "pp_mmag": 5.4,
+            "phase_shift_cycles": 0.4287,
+            "exceedances_10000": 9594.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "55.144714185",
+          "peak_power": 0.398728,
+          "offset_in_resolution_units": -3.1972
+        },
+        "zr": {
+          "oid": "361211300009082",
+          "separation_arcsec": 0.0446,
+          "n": 211,
+          "nights": 206,
+          "fit_at_gaia_period": {
+            "power": 0.001456,
+            "daily_alias_max": 0.012042,
+            "pp_mmag": 6.667,
+            "phase_shift_cycles": -0.37034,
+            "exceedances_10000": 8520.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "55.144823542",
+          "peak_power": 0.373832,
+          "offset_in_resolution_units": -3.3235
+        }
+      }
     },
     "4187997738181636480": {
       "designation": "Gaia DR4 4187997738181636480",
@@ -4391,7 +4760,48 @@
       "exceedances": 2491,
       "entry_version": "https://github.com/macrogrants/skydex/pull/4269",
       "report": "https://skydex.org/gaia-four-block-periods",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "638105200000601",
+          "separation_arcsec": 0.1111,
+          "n": 411,
+          "nights": 403,
+          "fit_at_gaia_period": {
+            "power": 0.519338,
+            "daily_alias_max": 0.438597,
+            "pp_mmag": 268.498,
+            "phase_shift_cycles": -0.07632,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "57.590032235",
+          "peak_power": 0.58303,
+          "offset_in_resolution_units": 0.1908
+        },
+        "zr": {
+          "oid": "638205200051113",
+          "separation_arcsec": 0.0924,
+          "n": 757,
+          "nights": 445,
+          "fit_at_gaia_period": {
+            "power": 0.521802,
+            "daily_alias_max": 0.378191,
+            "pp_mmag": 196.421,
+            "phase_shift_cycles": -0.04579,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "57.590134586",
+          "peak_power": 0.532056,
+          "offset_in_resolution_units": 0.0676
+        }
+      }
     },
     "6070310174046733312": {
       "designation": "Gaia DR4 6070310174046733312",
