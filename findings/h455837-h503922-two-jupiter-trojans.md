@@ -43,8 +43,8 @@ reproduce:
   - {path: findings/code/h455837-h503922-two-jupiter-trojans/orbits.csv, label: Fitted orbits and tracklet names}
   data_inputs: https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz
 credit: {observed_by: 'Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP) and the original observing teams at
-    the Subaru Telescope, Maunakea', measured_by: Original observers and measurers of the Minor Planet Center tracklets
-    (station T09)., found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
+    the Subaru Telescope, Maunakea', measured_by: 'COIAS volunteers (Come On! Impacting ASteroids, a citizen science project), who found and measured
+    these tracklets in Subaru images and reported them to the Minor Planet Center (station T09)', found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
     others had measured and reported'}
 data: {survey: MPC Isolated Tracklet File; Subaru Hyper Suprime-Cam, release: ITF downloaded 26th December 2026; HSC-SSP
     PDR3 single exposures, usage_rules: 'Based on data collected at the Subaru Telescope and retrieved from the
@@ -86,3 +86,11 @@ Both show at the recorded places on all four nights. The faintest night, 21st Fe
 ## Discussion
 
 Each arc is 26 days in one season. That fixes the present orbit well, but I haven't tested whether either stays locked to Jupiter over the long term. About 45 other groups look like Trojans, and were left out because their arcs are too short. A second season would confirm these two.
+
+## Acknowledgements
+
+Every tracklet used here was found and measured by volunteers of COIAS (Come On! Impacting ASteroids), who look for moving objects in Subaru images by eye and report them to the Minor Planet Center. This entry only links their work. Thank you to all of them.
+
+## Corrections
+
+2026-12-27 · Added credit to the COIAS volunteers, which was missing when this was first posted. No measurements or orbits changed.

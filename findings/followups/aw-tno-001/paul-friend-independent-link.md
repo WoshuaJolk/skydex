@@ -42,4 +42,6 @@ evidence:
 - The object shows at the recorded places in stacked HSC-SSP images from 23rd, 27th and 31st October 2019. Its 27th October position is empty on other nights.
 - I haven't tested the 2014 to 2018 images described on this page.
 
-Credit for the observations belongs to the Subaru observers. Analysis was done with assistance from Claude (Anthropic).
+All nine tracklets were found and measured in Subaru images by volunteers of COIAS (Come On! Impacting ASteroids), a citizen science project, who reported them to the Minor Planet Center. Thank you to them, and to the Subaru observers whose images they used. Analysis was done with assistance from Claude (Anthropic).
+
+2026-12-27 · Added the credit to the COIAS volunteers, which was missing when this was first posted.
