@@ -1,0 +1,11 @@
+check,mass_lo,mass_hi,arcsec_from,arcsec_to,hosts,seen,ordinary_hosts,ordinary_seen
+unrelated stars,0,0.8,1.5,4,3328,337,61371,6319
+unrelated stars,0,0.8,4.0,10,3328,2254,61371,39649
+unrelated stars,0.85,1.2,1.5,4,272,38,5284,670
+unrelated stars,0.85,1.2,4.0,10,272,305,5284,4130
+unrelated stars,1.2,2.5,1.5,4,359,54,7115,1012
+unrelated stars,1.2,2.5,4.0,10,359,333,7115,6443
+unrelated stars,0.85,2.5,1.5,4,631,92,12399,1682
+unrelated stars,0.85,2.5,4.0,10,631,638,12399,10573
+"third stars, orbits with a hidden ordinary pair",0.85,2.5,1.5,,4545,295,36360,1909
+"third stars, one half of the ordinary binaries against the other",,,1.5,,39741,2242,34991,2003
