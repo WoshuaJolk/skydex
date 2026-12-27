@@ -1,11 +1,9 @@
 ---
 id: gaia-white-dwarf-period-tests
-name: A 68.84-second signal and longer cycles in 32 white dwarf candidates
-short_description: Gaia records a repeating signal in both halves of 166 visits. Could rapid rotation or pulsation
-  explain it?
-claim: We identify 23 candidate periods and nine more uncertain trials in 32 white dwarf candidate fields. Gaia
-  DR4 4525742661987823104 shows a 68.84-second signal. Its phase changes by only 0.013 cycles between the two
-  halves at the fitted frequency.
+name: A 68.84-second signal in a white dwarf candidate
+short_description: Five candidate periods are under ten minutes. Could rapid rotation or pulsation explain the fastest signal?
+claim: Gaia DR4 4525742661987823104 shows a 68.84-second brightness signal in 166 observations spanning 5.3 years.
+  At this period, the fitted phases in the two halves differ by just 0.013 cycles.
 claim_type: candidate sample
 kind: period tests in white dwarf candidates
 uat:
@@ -57,9 +55,9 @@ summary_rows:
 - label: Gaia 4036160744401288064
   value: 127.52 minutes
   dim: 0.287 mag fitted peak to peak
-- label: Sample
-  value: 23 candidates
-  dim: 9 exploratory folds
+- label: 32 fields
+  value: 23 candidate periods
+  dim: 9 uncertain signals
 viewer: figure
 images:
   fov_arcsec: 45
@@ -90,10 +88,14 @@ known_check:
 reported_to: not yet
 ---
 ## Plain-language summary
-We identify 23 candidate periods and nine more uncertain trials in 32 white dwarf candidate fields. Gaia DR4 4525742661987823104 shows a 68.84-second signal. Its phase changes by only 0.013 cycles between the two halves at the fitted frequency.
+Gaia recorded a possible 68.84-second cycle in the brightness of the white dwarf candidate Gaia DR4 4525742661987823104. If the signal comes from the white dwarf itself, the star could be spinning rapidly or pulsating.
+
+We searched 32 fields containing white dwarf candidates. In 23 fields, the brightness changes lined up at the same trial period in the first and second halves of the observations and passed our other checks. Five of these candidate periods are shorter than ten minutes. We show the remaining nine fields separately because the signal was less consistent, another period competed with it, or the light may have come from a nearby star.
 
 ## Results
-The shortest candidate has a fitted peak-to-peak amplitude of 43 millimagnitudes. Its 68.84-second fold accounts for 55% of the weighted variance. Such a short period deserves a test with sub-minute integrations. The sparse Gaia cadence leaves cycle-count ambiguities. We cannot infer a spin or pulsation period from this fit alone.
+The five shortest candidate periods are 68.84 seconds, 4.07 minutes, 4.25 minutes, 4.98 minutes and 5.97 minutes. For the shortest, we split 166 Gaia G observations spanning 5.3 years into two sets of 83. At the fitted period, the peaks in the two sets differ by 0.013 cycles, or about 0.9 seconds.
+
+The 68.84-second fit has a peak-to-peak amplitude of 43 millimagnitudes and accounts for 55% of the weighted variance. The gaps between Gaia visits leave the number of intervening cycles uncertain. A continuous light curve with exposures of a few seconds could test whether the signal repeats from one cycle to the next.
 
 At the longer end, Gaia DR4 4036160744401288064 shows a 127.52-minute modulation in both time halves. Heating of a companion and geometric effects in a binary could produce long cycles. Test the orbital interpretation with velocities or alternating minima. Some white dwarf classifications are photometric. In crowded fields the source of the light may be a neighbour.
 
