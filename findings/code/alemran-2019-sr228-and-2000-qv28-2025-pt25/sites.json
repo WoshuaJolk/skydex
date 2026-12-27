@@ -1,0 +1,307 @@
+{
+ "010": {
+  "longitude": "6.92124",
+  "rhocosphi": "0.723655",
+  "rhosinphi": "0.688135"
+ },
+ "095": {
+  "longitude": "34.0160",
+  "rhocosphi": "0.71172",
+  "rhosinphi": "0.70024"
+ },
+ "106": {
+  "longitude": "14.0711",
+  "rhocosphi": "0.69662",
+  "rhosinphi": "0.71519"
+ },
+ "152": {
+  "longitude": "25.5633",
+  "rhocosphi": "0.57036",
+  "rhosinphi": "0.81868"
+ },
+ "291": {
+  "longitude": "248.40005",
+  "rhocosphi": "0.849476",
+  "rhosinphi": "0.526475"
+ },
+ "327": {
+  "longitude": "117.5750",
+  "rhocosphi": "0.76278",
+  "rhosinphi": "0.64470"
+ },
+ "333": {
+  "longitude": "249.5236",
+  "rhocosphi": "0.84936",
+  "rhosinphi": "0.52642"
+ },
+ "428": {
+  "longitude": "153.3970",
+  "rhocosphi": "0.88271",
+  "rhosinphi": "-0.46837"
+ },
+ "461": {
+  "longitude": "19.89367",
+  "rhocosphi": "0.671543",
+  "rhosinphi": "0.738689"
+ },
+ "595": {
+  "longitude": "13.52578",
+  "rhocosphi": "0.696925",
+  "rhosinphi": "0.714749"
+ },
+ "596": {
+  "longitude": "12.6183",
+  "rhocosphi": "0.74446",
+  "rhosinphi": "0.66545"
+ },
+ "599": {
+  "longitude": "13.55764",
+  "rhocosphi": "0.739311",
+  "rhosinphi": "0.671604"
+ },
+ "608": {
+  "longitude": "203.7420",
+  "rhocosphi": "0.93623",
+  "rhosinphi": "0.35156"
+ },
+ "621": {
+  "longitude": "7.48503",
+  "rhocosphi": "0.629461",
+  "rhosinphi": "0.774501"
+ },
+ "644": {
+  "longitude": "243.14022",
+  "rhocosphi": "0.836325",
+  "rhosinphi": "0.546877"
+ },
+ "645": {
+  "longitude": "254.17942",
+  "rhocosphi": "0.841945",
+  "rhosinphi": "0.538563"
+ },
+ "683": {
+  "longitude": "248.9182",
+  "rhocosphi": "0.84751",
+  "rhosinphi": "0.52922"
+ },
+ "691": {
+  "longitude": "248.39962",
+  "rhocosphi": "0.849471",
+  "rhosinphi": "0.526482"
+ },
+ "699": {
+  "longitude": "248.46331",
+  "rhocosphi": "0.819380",
+  "rhosinphi": "0.571930"
+ },
+ "703": {
+  "longitude": "249.26736",
+  "rhocosphi": "0.845311",
+  "rhosinphi": "0.533211"
+ },
+ "704": {
+  "longitude": "253.34093",
+  "rhocosphi": "0.831869",
+  "rhosinphi": "0.553542"
+ },
+ "926": {
+  "longitude": "249.1209",
+  "rhocosphi": "0.85394",
+  "rhosinphi": "0.51902"
+ },
+ "A77": {
+  "longitude": "5.64693",
+  "rhocosphi": "0.720583",
+  "rhosinphi": "0.691196"
+ },
+ "C41": {
+  "longitude": "42.66126",
+  "rhocosphi": "0.723857",
+  "rhosinphi": "0.688105"
+ },
+ "C51": {
+  "longitude": null,
+  "rhocosphi": null,
+  "rhosinphi": null
+ },
+ "C57": {
+  "longitude": null,
+  "rhocosphi": null,
+  "rhosinphi": null
+ },
+ "D29": {
+  "longitude": "118.4639",
+  "rhocosphi": "0.84204",
+  "rhosinphi": "0.53767"
+ },
+ "E12": {
+  "longitude": "149.0642",
+  "rhocosphi": "0.85563",
+  "rhosinphi": "-0.51621"
+ },
+ "F51": {
+  "longitude": "203.74409",
+  "rhocosphi": "0.936241",
+  "rhosinphi": "0.351543"
+ },
+ "F52": {
+  "longitude": "203.74409",
+  "rhocosphi": "0.936239",
+  "rhosinphi": "0.351545"
+ },
+ "F84": {
+  "longitude": "210.3842",
+  "rhocosphi": "0.95330",
+  "rhosinphi": "-0.30100"
+ },
+ "G45": {
+  "longitude": "253.63564",
+  "rhocosphi": "0.832748",
+  "rhosinphi": "0.552480"
+ },
+ "G96": {
+  "longitude": "249.21128",
+  "rhocosphi": "0.845107",
+  "rhosinphi": "0.533611"
+ },
+ "H15": {
+  "longitude": "254.47156",
+  "rhocosphi": "0.840711",
+  "rhosinphi": "0.540308"
+ },
+ "H23": {
+  "longitude": "273.49858",
+  "rhocosphi": "0.862319",
+  "rhosinphi": "0.504671"
+ },
+ "I41": {
+  "longitude": "243.14022",
+  "rhocosphi": "0.836322",
+  "rhosinphi": "0.546875"
+ },
+ "J04": {
+  "longitude": "343.488177",
+  "rhocosphi": "0.881471",
+  "rhosinphi": "0.471466"
+ },
+ "J43": {
+  "longitude": "352.13354",
+  "rhocosphi": "0.856441",
+  "rhosinphi": "0.515339"
+ },
+ "J75": {
+  "longitude": "357.43471",
+  "rhocosphi": "0.789388",
+  "rhosinphi": "0.612222"
+ },
+ "K19": {
+  "longitude": "5.64731",
+  "rhocosphi": "0.720582",
+  "rhosinphi": "0.691187"
+ },
+ "K95": {
+  "longitude": "20.81106",
+  "rhocosphi": "0.845555",
+  "rhosinphi": "-0.532613"
+ },
+ "L69": {
+  "longitude": "28.2142",
+  "rhocosphi": "0.90084",
+  "rhosinphi": "-0.43323"
+ },
+ "M22": {
+  "longitude": "20.81033",
+  "rhocosphi": "0.845561",
+  "rhosinphi": "-0.532616"
+ },
+ "N86": {
+  "longitude": "87.17852",
+  "rhocosphi": "0.727070",
+  "rhosinphi": "0.684719"
+ },
+ "O18": {
+  "longitude": "93.89522",
+  "rhocosphi": "0.782966",
+  "rhosinphi": "0.621021"
+ },
+ "P07": {
+  "longitude": "114.08987",
+  "rhocosphi": "0.928304",
+  "rhosinphi": "-0.370597"
+ },
+ "Q60": {
+  "longitude": "149.06900",
+  "rhocosphi": "0.855626",
+  "rhosinphi": "-0.516198"
+ },
+ "R17": {
+  "longitude": "343.48969",
+  "rhocosphi": "0.881484",
+  "rhosinphi": "0.471430"
+ },
+ "R43": {
+  "longitude": "353.37281",
+  "rhocosphi": "0.786772",
+  "rhosinphi": "0.615322"
+ },
+ "T05": {
+  "longitude": "203.74299",
+  "rhocosphi": "0.936236",
+  "rhosinphi": "0.351547"
+ },
+ "T08": {
+  "longitude": "204.42395",
+  "rhocosphi": "0.943290",
+  "rhosinphi": "0.332467"
+ },
+ "T09": {
+  "longitude": "204.52396",
+  "rhocosphi": "0.941711",
+  "rhosinphi": "0.337239"
+ },
+ "V00": {
+  "longitude": "248.39981",
+  "rhocosphi": "0.849456",
+  "rhosinphi": "0.526492"
+ },
+ "W68": {
+  "longitude": "289.23502",
+  "rhocosphi": "0.862845",
+  "rhosinphi": "-0.504269"
+ },
+ "W84": {
+  "longitude": "289.19358",
+  "rhocosphi": "0.865572",
+  "rhosinphi": "-0.499793"
+ },
+ "W91": {
+  "longitude": "289.60257",
+  "rhocosphi": "0.910007",
+  "rhosinphi": "-0.414148"
+ },
+ "W94": {
+  "longitude": "291.82019",
+  "rhocosphi": "0.921646",
+  "rhosinphi": "-0.387713"
+ },
+ "W98": {
+  "longitude": "291.82030",
+  "rhocosphi": "0.921639",
+  "rhosinphi": "-0.387712"
+ },
+ "X05": {
+  "longitude": "289.25058",
+  "rhocosphi": "0.864981",
+  "rhosinphi": "-0.500958"
+ },
+ "Y00": {
+  "longitude": "315.21504",
+  "rhocosphi": "0.935906",
+  "rhosinphi": "-0.351562"
+ },
+ "Z22": {
+  "longitude": "343.4894",
+  "rhocosphi": "0.88148",
+  "rhosinphi": "0.47143"
+ }
+}
