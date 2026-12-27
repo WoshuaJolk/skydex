@@ -1,11 +1,11 @@
 ---
 id: ogle-delta-scuti-timing-orbits
-name: '591 pulsating stars toward the Galactic bulge whose beat runs early and late, as if each circled a companion'
+name: 'The beat of 591 pulsating stars toward the Galactic bulge runs early and late in cycles of 50 to 997 days'
 batch_count: 591
-short_description: The beat of 591 OGLE delta Scuti stars runs early and late every 50 to 1,000 days, as an orbit would cause
-claim: 'In OGLE-IV, the beat of 591 of 9,901 delta Scuti stars toward the Galactic bulge runs early and late by 13 to 464 seconds, repeating every 50 to 997 days, as expected if each star circles a companion. About 5% may be false alarms. Checks not used in the search show the same delays: OGLE-III in 129 of the 130 stars it can test one by one, a second pulsation of the same star, within the errors, in 54 of 54, and Gaia DR4 0.96 ± 0.03 of the size for 466 stars together. The orbits are inferred from timing alone.'
-claim_type: new candidate
-kind: pulsating stars with companions found by timing
+short_description: 591 of 9,901 delta Scuti stars show delays of 13 to 464 seconds in OGLE-IV; Gaia shows them for 466 stars together
+claim: 'In OGLE-IV, the beat of 591 of 9,901 delta Scuti stars toward the Galactic bulge runs early and late by 13 to 464 seconds, repeating every 50 to 997 days, as expected if each star circles a companion. About 5% may be false alarms. Checks not used in the search show the same delays: OGLE-III in 129 of the 130 stars it can test one by one, a second pulsation of the same star, within the errors, in 54 of 54, and Gaia DR4 0.96 ± 0.03 of the size for 466 stars together. The orbits are inferred from timing alone. The stars are from the OGLE catalogue, and finding companions from the timing of pulsations is a standard method (Murphy et al. 2018).'
+claim_type: 'measurement: timing of known pulsating stars'
+kind: pulsating stars with a repeating timing delay
 uat:
 - Delta Scuti variable stars
 - SX Phoenicis variable stars
@@ -51,7 +51,7 @@ summary_rows:
   dim: 466 stars together; 0.97 ± 0.06 for 101 stars with periods near one year
 - label: Largest delay, OGLE-BLG-DSCT-03829 (I 14.0)
   value: about 710 days, orbit of 492 to 499 light-seconds
-  dim: 'along the line of sight; partner of at least 1.0 to 1.5 Suns if the pulsating star has 1 to 2 (assumed)'
+  dim: 'if it is an orbit; along the line of sight; partner of at least 1.0 to 1.5 Suns if the pulsating star has 1 to 2 (assumed)'
 reproduce:
   command: 'cd findings/code/ogle-delta-scuti-timing-orbits/ && uv run --no-project --with numpy,scipy,astropy python check.py && uv run --no-project --with numpy,scipy,astropy python timing.py OGLE-BLG-DSCT-03829'
   files:
@@ -133,3 +133,6 @@ We searched the 9,901 OGLE-IV delta Scuti stars with at least 150 points for a r
 
 ## Discussion
 Murphy et al. (2018) found 341 such binaries with Kepler, so many were expected here. Velocities averaged over a whole beat would test each orbit. The clearest case, OGLE-BLG-DSCT-03829, should move by about 16 km/s to each side.
+
+## Corrections
+- 2026-12-27: The title and short description now state only the measured delays; companions are named in the claim as the expected cause, inferred from timing alone. The claim now names the OGLE catalogue and earlier work on the method. The measurements are unchanged.

@@ -5,7 +5,7 @@ title: Public SDSS-V spectra of J2239+6655 show calcium absorption (Ca II H and 
 kind: follow-up
 author: "Haden Wasserbaech (@spartanhaden)"
 date: 2026-12-09
-summary: "Two public SDSS-V spectra of J2239+6655 (Gaia DR4 2212797391765189760), from 2022 and 2024, both show Ca II K at about 5 Å (7.3σ and 8.4σ) and no H-beta. It is a metal-polluted white dwarf, as SDSS's automated classifier already lists it."
+summary: "Two public SDSS-V spectra of the white dwarf J2239+6655 (Gaia DR4 2212797391765189760) show Ca II K at about 5 Å in 2022 (7.3σ) and 2024 (8.4σ), and no H-beta. SDSS software lists it as metal-polluted, at low probability. Whether the calcium is in the star or around it is open."
 evidence:
   - label: Data checked
     value: "SDSS-V BOSS: DR19 MJD 59897 and DR20 MJD 60615, single 900 s exposures, S/N about 5 per pixel"
@@ -19,7 +19,7 @@ evidence:
 
 ## Findings
 
-The parent entry names spectroscopy as the top follow-up for its four white dwarfs and found no spectra in SPARCL (DESI, SDSS DR17). SDSS-V, which that search did not cover, has three public spectra of J2239+6655. SDSS's automated SnowWhite classifier already labels the star DBZ at low probability. This follow-up measures the calcium lines and connects them to the star's 2015 fade.
+The parent entry names spectroscopy as the top follow-up for its four white dwarfs and found no spectra in SPARCL (DESI, SDSS DR17). SDSS-V, which that search did not cover, has three public spectra of J2239+6655. SDSS's automated SnowWhite classifier already labels the star DBZ at low probability. This follow-up measures the calcium lines and asks what they can say about the star's 2015 fade.
 
 | Line (vacuum) | Nov 2022, MJD 59897 | Nov 2024, MJD 60615 |
 | --- | ---: | ---: |
@@ -56,3 +56,6 @@ python3 findings/followups/gaia-dr4-5266565932888683904/code/j2239-calcium/measu
 Known-object check, 2026-12-09: SIMBAD (CfA mirror), a 3-arcsec VizieR cone over all catalogues, AAVSO VSX, the SDSS valis API, arXiv, and this repository and its pull requests. No paper or catalogue was found that reports the Ca II lines themselves or connects them to the dimming. NASA ADS full text and the Montreal White Dwarf Database could not be searched.
 
 The analysis was done with Claude AI agents. The "second analysis" and the contamination checks are separate agent runs using different methods on the same spectra, not another group's work.
+
+## Corrections
+- 2026-12-27: The summary said flatly that the star is a metal-polluted white dwarf. It now says that SDSS software lists it so, at low probability, and that the calcium may be in the star or in gas around it. The measurements are unchanged.

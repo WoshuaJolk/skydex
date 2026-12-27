@@ -1,10 +1,10 @@
 ---
 id: hr8077-hr9107-companions-seen
-name: 'HR 8077 (4 Equ) and HR 9107: two hidden companions seen, one of them most likely a pair of eclipsing stars'
-short_description: Hidden companions of about 1.2 Suns beside two bright stars, seen by Gemini; one is probably a pair of small stars
-claim: 'In public Gemini speckle frames, one night per star, a faint second star stands where the known orbits put the unseen companions of HR 8077 (121.4 ± 1.0 mas away, 3.9 ± 0.1 mag fainter at 832 nm) and HR 9107 (86 to 87 mas, 3.3 to 3.9 mag fainter). They weigh 1.14 to 1.22 and 1.1 to 1.3 Suns and they shine, so neither is a lone white dwarf. The 2.092-day eclipses of HR 8077, already catalogued by IJspeert et al. (2024), come early and late as its companion moves on the 5.4-year orbit (3 to 4 sigma in two analyses), so that companion is most likely a pair of small stars. For HR 9107 a pair of small stars, or one small star with an ordinary white dwarf, both fit.'
-claim_type: identification of the companions in two known binary stars
-kind: triple stars
+name: 'HR 8077 (4 Equ) and HR 9107: Gemini images show light where the orbits put their hidden companions'
+short_description: Faint light beside two bright stars in Gemini images, where the known orbits put companions of about 1.2 Suns
+claim: 'In public Gemini speckle frames, one night per star, a faint second star stands where the known orbits put the unseen companions of HR 8077 (121.4 ± 1.0 mas away, 3.9 ± 0.1 mag fainter at 832 nm) and HR 9107 (86 to 87 mas, 3.3 to 3.9 mag fainter). They weigh 1.14 to 1.22 and 1.1 to 1.3 Suns. Both are too bright for a lone white dwarf of that mass and too faint for a single normal star of that mass. The 2.092-day eclipse cycle of HR 8077, already catalogued by IJspeert et al. (2024), was 6.5 ± 1.6 seconds longer in 2022 than in 2024 (3 to 4 sigma in two analyses; our written plan had asked for more than 4); 7.0 is expected if the companion is itself the eclipsing pair. Willmarth et al. (2016) and earlier authors had argued that this companion is a pair of small stars. For HR 9107 a pair of small stars, or one small star with an ordinary white dwarf, both fit.'
+claim_type: 'measurement: place and brightness of the companions of two known binary stars'
+kind: companions of two known binary stars
 uat:
 - Multiple stars
 - Eclipsing binary stars
@@ -117,7 +117,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Two stars at the edge of naked-eye sight each swing around an unseen companion of about 1.2 Suns. Public Gemini images show a faint light beside both, where the orbits put the companion. At HR 8077 it is most likely two small stars that eclipse each other.
+Two stars at the edge of naked-eye sight each swing around an unseen companion of about 1.2 Suns. Public Gemini images show a faint light beside both, where the orbits put the companion. At HR 8077 it may be two small stars that eclipse each other: the timing of the eclipses fits that, at 3 to 4 sigma.
 
 ## Introduction
 Willmarth et al. (2016) and earlier authors argued that HR 8077's companion is a pair of small stars. For HR 9107, Kiefer et al. (2019) named a dead star or a pair as possible. Mathur (2026) left a massive white dwarf open for both. We found no report that either had been seen.
@@ -150,3 +150,6 @@ For HR 8077, two stars of about 0.58 Suns match the mass, the light and the leng
 Limits: one night per star. HR 9107's companion lies only 5° from the line to the zenith, where the air smears starlight; it stays when that smear is fitted. Within about 50 mas of the star, leftovers are as strong as the companion at both wavelengths, and which side of the star it is on is firm in only two of the four analyses. The eclipse timing rests on two TESS sectors, was planned after a first look at the periods, and reaches 3 to 4 sigma where our written plan asked for more than 4.
 
 Next test: in July 2027 the companions should stand about 140 mas away at 294° (HR 8077) and 102 mas at 112° (HR 9107).
+
+## Corrections
+- 2026-12-27: Title, short description and claim now state what was measured and no longer call one companion most likely a pair of eclipsing stars; that remains the best explanation. The claim also names the authors who had argued for it and says that the timing falls short of the 4 sigma we had planned. The measurements are unchanged.
