@@ -179,7 +179,7 @@ Three white dwarf pulsars are known: AR Scorpii, J1912-4410 and J2306+2440. On 2
 
 ## Methods
 
-Among 448 faint stars that look like the three and have no published type, 94 change within 40 seconds in Gaia's data. We search the best twelve with enough pictures for a clock in ATLAS and ZTF. By 26 December eight were done, and two had one: this star and Waleed's. A second agent found this clock in the raw light with its own program. Two steady neighbour stars show nothing at it, and clocks a turn a day beside it are clearly weaker in each survey.
+Among 448 faint stars that look like the three and have no published type, 94 change within 40 seconds in Gaia's data. We search the best twelve with enough pictures for a clock in ATLAS and ZTF. By 26 December ten were done, and two had one: this star and Waleed's. A second agent found this clock in the raw light with its own program. Two steady neighbour stars show nothing at it, and clocks a turn a day beside it are clearly weaker in each survey.
 
 **The blind repeat.** A helper got eleven nameless light curves. It found this clock with the right slowing, gave none to the four without one, and named three of four strong test clocks. By our plan that counts as "repeated". The word is worth less than it looks: the helper took the orbit three times too long. With the right one, its own rule says **"cannot tell"**, because the flashes are tied to the orbit. It then says the same about J2306+2440, a known white dwarf pulsar, so the rule was too strict.
 
