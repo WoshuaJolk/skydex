@@ -25,7 +25,7 @@ images:
   scale_label: '36" across, north up, east left. Same brightness scale in both images'
   cutouts:
   - src: findings/assets/gct0065-two-candidate-periods/2021_1.webp
-    label: "2021-06-06 · 01:41 UTC · DECam VR · mag 22.55"
+    label: "2021-06-06 · 01:41 UTC · DECam VR · mag 22.55. The two small dots to the right are cosmic rays"
     crosshair: [0.380, 0.527]
   - src: findings/assets/gct0065-two-candidate-periods/2021_2.webp
     label: "2021-06-06 · 04:40 UTC · DECam VR · mag 22.89, fainter"
@@ -109,4 +109,10 @@ Two tests used artificial data with the same dates:
 - **Shape:** an elongated body, surface patches or a close pair could all cause this variation. These data cannot tell them apart.
 - **Next test:** six or more hours of continuous imaging on one night, with a 2 to 4 m telescope, repeated on the next night.
 
+The first 2021 image also shows two small dots to the right of GCT0065. They are cosmic-ray hits on the detector: in the raw image they cover one to three pixels, while stars and GCT0065 are spread over about three pixels in width. They look round only because the published image is smoothed. They are more than 50 pixels away and do not affect the brightness of GCT0065.
+
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Corrections
+
+- 2026-12-27: added a note on two cosmic-ray hits in the first 2021 image. No measurement changed.
