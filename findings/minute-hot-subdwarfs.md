@@ -3,8 +3,9 @@ id: minute-hot-subdwarfs
 name: 16 Rapidly Pulsating Hot Compact Stars
 short_description: Possible sdBV stars, high-gravity BLAPs (HG-BLAPs) and other blue pulsators with cycles of 2.5
   to 50.9 minutes.
-claim: We present 16 candidates from Gaia and DREAMS. Thirteen vary on timescales shorter than ten minutes. ZTF
-  recovers four of the newly added signals.
+claim: We find that 13 of 16 candidates in Gaia and DREAMS vary in less than ten minutes. For four of the six stars
+  we checked with ZTF, the g and r bands independently recover the same cycle. The shortest of these four cycles
+  lasts 171.01 seconds.
 claim_type: candidate sample
 kind: candidate hot compact pulsators and comparison variables
 uat:
@@ -49,8 +50,8 @@ images:
   fov_arcsec: 45
   survey: auto
   figure: findings/assets/minute-hot-subdwarfs/figure.webp
-  figure_caption: Original three candidates. Folded light curves at left and Gaia mean spectra at right. See sample.csv
-    for all 16 targets.
+  figure_caption: Light curves (left) and Gaia mean spectra (right) for the 359.85, 191.18 and 443.49 second targets.
+    The sample table lists all 16 stars.
 reproduce:
   command: python3 findings/code/minute-hot-subdwarfs/timing.py
   files:
@@ -146,22 +147,23 @@ known_check:
   sources:
   - Skydex public index and selected finding texts
   - Existing project catalogue and literature crossmatches
-  - SkyDex repository search for each of the 13 additional Gaia IDs
-  result: No exact ID matches for the additions in the indexed repository files. Earlier classifications are retained.
-    This check is not exhaustive for aliases or literature supplements. No discovery priority is claimed.
+  - Skydex repository search for the 13 Gaia IDs outside catalog.csv
+  result: The repository search found no exact matches for those 13 IDs at the time of the check. We retain prior
+    classifications. This check does not cover all aliases or literature supplements. We make no claim of discovery
+    priority.
 reported_to: not yet
 ---
 ## Plain-language summary
 The sample includes possible pulsating B-type hot subdwarfs (sdBV stars), high-gravity blue large-amplitude pulsators (HG-BLAPs) and other blue pulsators. Both ZTF filters recover a 171-second cycle in one star. In a possible white dwarf, alternating cycles suggest a 13.41-minute waveform.
 
 ## Sample
-The first three targets retain their original measurements. The 359.85 s and 191.18 s stars appear in [Culpan et al.](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A%2BA/662/A40) and [Geier et al.](https://ui.adsabs.harvard.edu/abs/2019A%26A...621A..38G/abstract), respectively. DREAMS 51262858 gives 443.486 s in z and 443.488 s in r. We added 13 candidates, including three longer-period comparisons. Each classification below is a working hypothesis.
+The sample spans 151.54 seconds to 50.87 minutes. We compare 13 sources with cycles under ten minutes with three longer-period variables. The 359.85 s and 191.18 s stars appear in the hot subdwarf catalogues of [Culpan et al.](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A%2BA/662/A40) and [Geier et al.](https://ui.adsabs.harvard.edu/abs/2019A%26A...621A..38G/abstract), respectively. DREAMS 51262858 shows a 443.486 s cycle in z and 443.488 s in r. We treat each proposed classification as a hypothesis.
 
 ## Methods
-The original searches covered 144 to 720 cycles per day. For the additions we fitted each Gaia G trial period to the full time series and its halves. Independent ZTF searches for four additions covered 8 to 720 cycles per day. We compared separate g and r searches with their combined series. A peak within one inverse ZTF baseline of the Gaia frequency counts as agreement.
+For the three stars shown in the figure we searched 144 to 720 cycles per day. For the other 13 we fitted the selected period to the full Gaia G series and to each half separately. We checked six stars with ZTF. The searches covered 144 to 720 cycles per day for the 191.18 s and 359.85 s stars and 8 to 720 cycles per day for the other four. For the latter four, we also searched the combined g and r data and required agreement within one inverse ZTF time baseline of the Gaia frequency.
 
 ## Results
-Both filters recover the 171.01 s and 23.32827 min signals. For the 415.97 s target only g and the combined series agree. For the 358.19 s star only the combined series agrees.
+Separate ZTF g and r searches recover cycles of 171.01 s, 191.18 s, 359.85 s and 23.32827 min. The 415.97 s cycle appears in g and in the combined data. Only the combined search recovers the 358.19 s cycle.
 
 | Gaia ID | Cycle | Candidate type | Evidence and limits |
 | --- | --- | --- | --- |
@@ -178,13 +180,13 @@ Both filters recover the 171.01 s and 23.32827 min signals. For the 415.97 s tar
 | 5903670081544013696 | 402.41 s | Possible variable white dwarf | A prior white dwarf candidate. Alternation persists in both halves. Test the 13.4137 min waveform. |
 | 4314929037039141376 | 415.97 s | Rapid pulsator of uncertain type | ZTF g and the joint search agree. The r peak differs. A neighbour lies within 3.43 arcsec. |
 | 4056182649281976448 | 443.49 s | Possible hot subdwarf pulsator | DREAMS z and r give 443.486 and 443.488 s. The Gaia match is positional. |
-| 4071830241600359296 | 10.19479 min | Possible hot subdwarf pulsator | Existing hot subdwarf candidate with BP-RP = -0.200. The period lies just beyond the original search. |
+| 4071830241600359296 | 10.19479 min | Possible hot subdwarf pulsator | Existing hot subdwarf candidate with BP-RP = -0.200. Its period lies just beyond the ten-minute cutoff. |
 | 1344104178424549632 | 23.32826 min | Blue pulsator candidate | ZTF g and r recover 23.32827 min. A delta Scuti star remains possible. |
 | 4089996441434895360 | 50.87218 min | Possible sdB g-mode pulsator | Gaia SDB score 0.993. A longer g mode or binary modulation could explain the cycle. |
 
 ## Discussion
 Gaia DR4 5903670081544013696 shows alternating cycles at 6.70686 min. Adding terms at half and three halves of the trial frequency improves a two-harmonic fit in both halves of the data. A 13.41371 min fold deserves testing. This does not establish an orbital period.
 
-Two earlier reports offer comparisons outside the 16 targets. [Gaia 2062595376051254016](https://skydex.org/gaia-2062595376051254016-waveform) shows a large asymmetric 494.59 s cycle and is a high-gravity BLAP candidate. [Gaia 6153492553711905152](https://skydex.org/j1239-3811-116s) shows a 115.67 s cycle consistent with rapid hot subdwarf pulsation. [Kupfer et al.](https://doi.org/10.3847/2041-8213/ab263c) found overlapping atmospheric properties. Phase-resolved spectroscopy could test for the large radial motions expected in high-gravity BLAPs.
+Two stars outside the sample illustrate the possible overlap between these classes. [Gaia 2062595376051254016](https://skydex.org/gaia-2062595376051254016-waveform) shows a large asymmetric 494.59 s cycle and is a high-gravity BLAP candidate. [Gaia 6153492553711905152](https://skydex.org/j1239-3811-116s) shows a 115.67 s cycle consistent with rapid hot subdwarf pulsation. [Kupfer et al.](https://doi.org/10.3847/2041-8213/ab263c) found overlapping atmospheric properties. Phase-resolved spectroscopy could test for the large radial motions expected in high-gravity BLAPs.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [DREAMS DR1](https://doi.org/10.3847/1538-4365/ae8fd4).
