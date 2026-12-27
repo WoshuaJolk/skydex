@@ -1,8 +1,8 @@
 ---
 id: gaia-four-block-periods
 name: 129 Gaia variable candidates with cycles from 44.09 s to 169.64 min
-short_description: In 116 sources the cycle predicts brightness across four time intervals. Two may have alternating cycles.
-claim: At the selected periods, 116 of 129 Gaia DR4 light curves show a recurring modulation across four time intervals. In Gaia DR4 4262578367819550848, a 79.92-minute waveform predicts the brightness better than identical 39.96-minute cycles.
+short_description: Two stars brighten every 55.85 minutes. Both vary more in green than in red, but their waves have different shapes.
+claim: Gaia DR4 1844934228843660544 and 1991928178879112960 show nearly identical 55.85-minute periods. In each field the same cycle leads separate searches of green and red ZTF data.
 claim_type: candidate sample
 kind: periodic variability screen
 uat:
@@ -145,15 +145,15 @@ identifiers:
 - Gaia DR4 3117403609810566144
 - Gaia DR4 6418346522389501056
 summary_rows:
-- label: Recurring signals
-  value: 116 of 129
-  dim: All four time intervals
-- label: Shortest trials
-  value: 4 below 2 min
-  dim: Competing periods in all four
-- label: Alternating cycles
-  value: 39.96 or 79.92 min
-  dim: 27% lower error at twice the period
+- label: Two separate fields
+  value: 55.85 min each
+  dim: 3,521 ZTF measurements
+- label: Gaia DR4 1844934228843660544
+  value: 0.320 mag in green
+  dim: 0.200 mag in red
+- label: Gaia DR4 1991928178879112960
+  value: 0.218 mag in green
+  dim: 0.163 mag in red
 viewer: figure
 images:
   figure: findings/assets/gaia-four-block-periods/folds.webp
@@ -162,6 +162,24 @@ images:
 reproduce:
   command: python3 findings/code/gaia-four-block-periods/verify.py
   files:
+  - path: findings/code/gaia-four-block-periods/ztf_peaks.csv
+    label: Strongest period from each separate ZTF search
+  - path: findings/code/gaia-four-block-periods/ztf_results.csv
+    label: Brightness swings and phase changes at the Gaia period
+  - path: findings/code/gaia-four-block-periods/ztf_targets.csv
+    label: ZTF object IDs and positions relative to Gaia
+  - path: findings/code/gaia-four-block-periods/ztf_epochs_1.csv
+    label: ZTF heliocentric dates and magnitudes, part 1
+  - path: findings/code/gaia-four-block-periods/ztf_epochs_2.csv
+    label: ZTF heliocentric dates and magnitudes, part 2
+  - path: findings/code/gaia-four-block-periods/ztf_repeat.py
+    label: Check amplitudes, daily aliases and shifts in phase
+  - path: findings/code/gaia-four-block-periods/ztf_search.py
+    label: Find the strongest peak in each ZTF light curve
+  - path: findings/code/gaia-four-block-periods/ztf_plot.py
+    label: Plot the three bands side by side
+  - path: findings/code/gaia-four-block-periods/ztf_notes.md
+    label: Measurements, selection and reproduction instructions
   - path: findings/code/gaia-four-block-periods/periods.json
     label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/code/gaia-four-block-periods/catalog.csv
@@ -186,27 +204,27 @@ known_check:
 reported_to: not yet
 ---
 ## Plain-language summary
-We found 116 sources whose brightness follows a repeating pattern in all four parts of the Gaia observations. In two fields, successive cycles may differ. Such differences can help distinguish a single repeating pulse from a double wave in a binary.
+Two stars in different parts of the sky brighten and fade almost exactly once every 56 minutes. The first has a sharper wave and a larger swing in green. These stars offer a way to ask whether the same kind of pulsation can produce different wave shapes at nearly the same period.
+
+[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/ztf_folds.webp). We searched 14,339 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 15 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4269).
 
 ## Results
-Gaia DR4 5847332613245053568 shows a 53.972-minute modulation with a fitted peak-to-peak amplitude of 153 millimagnitudes. The sinusoid reduces the pooled prediction error by 93%. Gaia DR4 6760267941108718208 gives a similar gain at 51.869 minutes.
+Gaia DR4 1844934228843660544 and 1991928178879112960 each show a 55.85-minute cycle in Gaia and in both ZTF colours. Adding a second harmonic to describe the shape reduces the Gaia prediction error by 31% for the first and 8% for the second. The second field may contain blended light. The similar periods alone do not imply any physical connection.
 
-Of 129 fields, 68 pass all four block comparisons and have no additional flags in the supplied table. Another 48 pass all four but have a reason for caution. We flag prior crowding or attribution concerns, competing peaks, sub-two-minute trials and rounded coordinates. A weaker-consistency flag marks any failed block, a half-series phase difference above 0.10 cycles or full-series sinusoidal power below 0.5.
+In 7 of the 15 fields we could check, the strongest peaks in both ZTF colours fall within one frequency resolution element of the Gaia value. Across the sample, 116 of 129 sources follow a repeating wave in all four intervals. Of these, 68 have no other flags. The 44.09-second trial is one of four under two minutes with competing peaks.
 
-Only two fields improve in all four blocks when we allow successive cycles to differ. Gaia DR4 4262578367819550848 is the stronger lead. A 79.916-minute waveform reduces prediction error by 27% relative to repeating a 39.958-minute waveform. The improvement persists with equal weights in the full series. This field has a host attribution concern. For Gaia DR4 4690504921814411008 the gain depends strongly on weighting. Neither case establishes an orbital period.
+In two fields, successive cycles may differ. For Gaia DR4 4262578367819550848, a 79.916-minute wave predicts the data 27% better by squared error than identical 39.958-minute cycles. Blending remains possible. For Gaia DR4 4690504921814411008 the gain depends on the weights. Neither establishes an orbit.
 
 ## Methods
-We divided the 9,460 Gaia DR4 G visits into four chronological blocks per source. For each block we fitted the other three and predicted the held-out visits. At f = 1/P we compared a constant, a sinusoid, a model adding 2f, then one adding f/2 and 3f/2. Gain is one minus the ratio of pooled weighted squared errors to the preceding model.
+We split 9,460 Gaia visits into four time intervals per source. We fitted three intervals and predicted the fourth in turn. We compared a constant, a sine wave, a fit adding the second harmonic and a fit allowing successive cycles to differ. Gains measure the reduction in pooled weighted squared error. We used the full series to choose each period.
 
-We used the full series to select P. These checks measure waveform consistency at that choice. For the final step we also report full-series gains, the smallest gain after dropping any one visit, equal-weight gains and exceedances in 5,000 residual sign flips. This assumes independent symmetric errors and does not correct for searching many periods or sources.
-
-Visit times are days from JD 2455197.5. Positive millimagnitudes indicate brighter flux relative to the median. We used positive finite fluxes and errors, propagated errors to magnitudes and weighted by inverse variance. The figure trims the vertical range. All listed visits enter the fits. An unflagged fit does not establish the host or its physical type.
+The tables include individual intervals, equal weights, removal of one visit at a time and 5,000 random sign changes of residuals. These checks assume symmetric, independent errors and do not correct for the period search. Positive millimagnitudes mean brighter. Times are days from JD 2455197.5.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4).
 
 ## Gaia DR4 periods by source
 
-[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The index includes prediction gains at P, with a harmonic and at twice P. The digits reproduce the folds. They do not specify the period uncertainties.
+Full Gaia IDs and periods follow. Digits reproduce the folds. See the CSV for flags and comparison measurements.
 
 The last column counts the intervals in which the periodic fit improves on a constant. Flags mark competing periods (A), possible blending (B), rounded positions (R), sub-two-minute trials (S) and weaker consistency (W).
 
