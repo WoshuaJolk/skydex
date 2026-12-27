@@ -1,0 +1,39 @@
+line_nm,maker,star,night_or_which,missing_light_tenths_of_nm
+486,hydrogen,HD 22877,2014-12-26,0.62
+486,hydrogen,HD 22877,2016-09-30,0.51
+486,hydrogen,HD 22877,2016-11-10,0.57
+486,hydrogen,12 ordinary stars,lowest,1.59
+486,hydrogen,12 ordinary stars,highest,3.83
+486,hydrogen,known soot star,NSV 11154,0.03
+505.22,carbon atoms,HD 22877,2014-12-26,1.05
+505.22,carbon atoms,HD 22877,2016-09-30,0.98
+505.22,carbon atoms,HD 22877,2016-11-10,1.05
+505.22,carbon atoms,12 ordinary stars,lowest,-0.02
+505.22,carbon atoms,12 ordinary stars,highest,0.36
+505.22,carbon atoms,known soot star,NSV 11154,-0.11
+538.03,carbon atoms,HD 22877,2014-12-26,0.83
+538.03,carbon atoms,HD 22877,2016-09-30,0.76
+538.03,carbon atoms,HD 22877,2016-11-10,0.71
+538.03,carbon atoms,12 ordinary stars,lowest,-0.01
+538.03,carbon atoms,12 ordinary stars,highest,0.29
+538.03,carbon atoms,known soot star,NSV 11154,0.42
+656,hydrogen,HD 22877,2014-12-26,-0.24
+656,hydrogen,HD 22877,2016-09-30,-0.13
+656,hydrogen,HD 22877,2016-11-10,-0.21
+656,hydrogen,12 ordinary stars,lowest,1.84
+656,hydrogen,12 ordinary stars,highest,3.52
+656,hydrogen,known soot star,first of three,0.35
+656,hydrogen,known soot star,second of three,0.05
+656,hydrogen,known soot star,third of three,-0.68
+711,carbon atoms,HD 22877,2014-12-26,1.90
+711,carbon atoms,HD 22877,2016-09-30,1.81
+711,carbon atoms,HD 22877,2016-11-10,1.86
+711,carbon atoms,12 ordinary stars,lowest,-0.02
+711,carbon atoms,12 ordinary stars,highest,0.19
+711,carbon atoms,known soot star,NSV 11154,1.38
+833.51,carbon atoms,HD 22877,2014-12-26,0.59
+833.51,carbon atoms,HD 22877,2016-09-30,0.67
+833.51,carbon atoms,HD 22877,2016-11-10,0.60
+833.51,carbon atoms,12 ordinary stars,lowest,-0.08
+833.51,carbon atoms,12 ordinary stars,highest,0.30
+833.51,carbon atoms,known soot star,NSV 11154,0.76
