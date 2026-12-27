@@ -1,0 +1,17 @@
+what,who,cases,searched,value,unit,low_95,high_95,note
+"infrared flares, main count",this entry,6,"204,720 galaxies (list HECATE), flares from 2021 to 2024",2.0,"per 100,000 galaxies and year",0.7,4.3,"may be up to 1.4 times higher (about 2.8), see the planting test"
+"infrared flares, only centers without a listed sign of activity",this entry,4,the same,1.2,"per 100,000 galaxies and year",0.3,3.1,soft: old spectra show signs of activity in 3 of the 4
+"infrared flares, bright already in 2021 and at five visits or more",this entry,3,the same,2.3,"per 100,000 galaxies and year",0.4,6.8,
+"infrared flares, main count and six too early to call",this entry,12,the same,2.7,"per 100,000 galaxies and year",1.3,4.7,
+"infrared flares, 12 best cases",Masterson and others 2024 (arXiv:2401.01403),12,"flares of 2014 to 2018, within about 200 megaparsecs",2.0,"per 100,000 galaxies and year",,,"plus or minus 0.3 (their error), a lower limit"
+"infrared flares, all cases",Masterson and others 2024 (arXiv:2401.01403),18,the same,4.7,"per 100,000 galaxies and year",,,plus or minus 1.2 (their error)
+"infrared flares, bright galaxies near us",Necker and others 2025 (arXiv:2407.01039),,,3.7,"per 100,000 galaxies and year",2.0,6.3,range as they give it
+infrared flares (MIRONG),"Jiang and others 2021, as quoted by Masterson and others 2024",,,5.4,"per 100,000 galaxies and year",,,also weaker flares and centers that were active before
+"infrared flares, galaxies that make many new stars",H. Liu and others 2026 (arXiv:2605.29616),,,3,"per 100,000 galaxies and year",,,"about 3, estimated from the flares of MIRONG"
+"broad H beta line came or went, seen",this entry,13,"48,560 centers with two spectra of the same spot, middle distance 18.3 years",13,centers,,,"11 on, 2 off"
+"broad H beta line came or went, true number",this entry,13,the same,36,centers,19,68,"divided by the share of known cases that the search finds, 20 of 55"
+broad H beta line came or went,this entry,13,the same,4.1,"per 100,000 centers and year",2.1,7.8,"one center in about 1,400 within 18 years (720 to 2,600)"
+seen among centers listed as active with broad lines,this entry,7,562,1.2,in 100 centers,0.5,2.6,"one in 80 (39 to 200), not corrected for missed cases, compared only after the result was known"
+"seen among centers listed as active, sharp lines only",this entry,4,1518,0.26,in 100 centers,0.07,0.68,"one in 380 (150 to 1,400), as above"
+seen among centers not in the list,this entry,2,46476,0.0043,in 100 centers,0.0005,0.016,"one in 23,000 (6,000 to 190,000), as above"
+active centers seen by the X-ray telescope Swift that changed,Temple and others 2023 (arXiv:2211.04478),21,412,0.7 to 6.2,in 100 centers within 10 to 25 years,,,another kind of sample and another rule

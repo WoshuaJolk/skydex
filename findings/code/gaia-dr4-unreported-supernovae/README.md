@@ -19,7 +19,7 @@ One row per supernova: first the 123 by brightness, then the four hidden ones.
 | `supernova_in_gaia_table_of_2022` | whether Gaia's release of June 2022 already had it in its class "supernova" |
 | `hidden_by` | the four: the other light, its distance on the sky, when it was seen |
 | `in_fazal_catalog`, `in_fazal_clean_list` | whether the Gaia number stands in `catalog.csv` or `clean_list_compact.csv` of `gaia-dr4-unlisted-transients` (Ashar Ahmed Fazal, 11 December 2026) |
-| `doubt` | five rows: what makes the kind or the redshift less sure |
+| `doubt` | six rows: what makes the kind or the redshift less sure |
 
 ## Where the other numbers come from
 

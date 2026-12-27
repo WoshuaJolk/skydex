@@ -1,0 +1,23 @@
+galaxy,who,novae_a_year,low,high,range_percent,what_is_counted,rests_on,origin
+Milky Way,this count (main program),24,18,32,95,all novae,"113 + 48 + 33 + 19 eruptions in four lists",nova_rate_four_lists
+Milky Way,this count (main program),24,21,28,68,all novae,"113 + 48 + 33 + 19 eruptions in four lists",nova_rate_four_lists
+Milky Way,"this count, without the shortcut (computed by a reader, after the result)",23,17,30,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,"this count, without the shortcut and with a measured map of the dust (after the result)",24,19,31,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,second program by an agent that did not get the result,22,17,28,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,"this count, all limits half as wide again",26,18,38,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,"this count, with only the 34 newer novae for the fading in the infrared (after the result)",26,19,35,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,"this count, with 1.3 to 1.7 times the usual dust everywhere",28,22,37,95,all novae,the same lists,nova_rate_four_lists
+Milky Way,"this count, without both infrared searches",32,20,55,95,all novae,two of the four lists,nova_rate_four_lists
+Milky Way,Kawash and others 2021,40,30,,perhaps as few as 30,all novae,"three surveys, OGLE among them",nova_rate_four_lists
+Milky Way,Kawash and others 2022,26,21,31,68,all novae,"visible light, ASAS-SN and Gaia",nova_rate_four_lists
+Milky Way,De and others 2021,44,35,63,68,all novae,"near infrared, Palomar Gattini-IR",nova_rate_four_lists
+Milky Way,Zuckerman and others 2023,48,40,51,68,all novae,"mid infrared, NEOWISE",nova_rate_four_lists
+Milky Way,Shafter 2017,50,27,81,68,all novae,bright novae near us,nova_rate_four_lists
+Milky Way,"Özdönmez and others 2018",67,50,88,68,novae in the flat part of the Milky Way only,novae near us,nova_rate_four_lists
+Andromeda,this count (planned),33,24,46,95,novae that reach magnitude 19,"78 hits in 4.71 years, 6.4 of them probably something else",novae_in_andromeda
+Andromeda,this count (stricter),28,20,39,95,novae that reach magnitude 19,61 lights that two judges called nova-like,novae_in_andromeda
+Andromeda,Rector and others 2022,40,,48,upper limit,all novae,pictures of Andromeda,novae_in_andromeda
+Andromeda,Darnley and others 2006,65,,,,all novae,pictures of Andromeda,novae_in_andromeda
+Andromeda,Chen and others 2016,97,,,,all novae,a computer model,novae_in_andromeda
+Andromeda,Soraisam and others 2016,106,,,,all novae,"earlier counts, with fast novae added",novae_in_andromeda
+Andromeda,Kemp and others 2022,36,,,,all novae,a computer model,novae_in_andromeda

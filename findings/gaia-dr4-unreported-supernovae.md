@@ -269,9 +269,9 @@ Type Ia are burnt-out stars that explode, core collapses are massive stars at th
 
 ## Discussion
 
-A kind from these coarse spectra is less certain than one from a large telescope: by the test on known lights up to about 3 in 100 could be wrong, by the one on copies as faint as ours up to about 7. Two of the 20 lights called type II may be flares in the middle of a galaxy; the table marks them. Both programs use the same model supernovae. Somebody may have seen one of these lights and kept it to themselves. For 317 more lights the spectra can't tell; most of those were probably supernovae, too. No astronomer has checked this, and all our programs and readers are the same AI model.
+A kind from these coarse spectra is less certain than one from a large telescope: by the test on known lights up to about 3 in 100 could be wrong, by the one on copies as faint as ours up to about 7. Two of the 20 lights called type II may be flares in the middle of a galaxy; the table marks them. A third may be of the other kind: its spectra give redshift 0.030, the galaxy beside it has 0.067. Both programs use the same model supernovae. Somebody may have seen one of these lights and kept it to themselves. For 317 more lights the spectra can't tell; most of those were probably supernovae, too. No astronomer has checked this, and all our programs and readers are the same AI model.
 
-The lights are gone, but their galaxies are not: a spectrum of the galaxy beside a light would check our distance. Teams that kept their pictures of 2014 to 2017 may still find the rise of some.
+The lights are gone, but their galaxies are not: a spectrum of the galaxy beside a light would check our distance. For 40 of our 123, other teams had already measured one, and for 39 it fits: [the follow-up](https://skydex.org/gaia-dr4-unreported-supernovae#followup-distances-of-their-galaxies). Teams that kept their pictures of 2014 to 2017 may still find the rise of some.
 
 Related entry: [three supernova names that each hide a second explosion](https://skydex.org/three-hidden-second-supernovae), by Danielius Stasiulis.
 
@@ -280,3 +280,4 @@ Related entry: [three supernova names that each hide a second explosion](https:/
 ## Corrections
 
 - 2026-12-27: One sentence in Results made more exact. "In no list but Gaia's own" is now "in no list, not even among Gaia's own alerts". No number changed.
+- 2026-12-27: One light called type II (334.25429, -34.11614) now has a mark in the table's column `doubt`: the galaxy 9.5 arcseconds beside it is more than twice as far away as its spectra say, so its kind may well be wrong. A sentence on it is new in the Discussion, and a link to the follow-up on the galaxies. No other number changed.

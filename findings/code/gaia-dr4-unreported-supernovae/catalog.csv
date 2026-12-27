@@ -57,7 +57,7 @@ gaia_dr4_source_id,ra_deg,dec_deg,group,first_seen,day_of_brightest,brightest_G,
 6795241383057801088,310.88811,-29.72326,in no list we checked,2014-10-20,,17.89,core collapse,,0.0084,0.0017,yes,,no,"yes, marked as a real short-lived light",
 1506289530865081344,211.96528,46.92806,in no list we checked,2015-07-08,,17.91,Ia,Ia,0.0586,0.0032,yes,,no,no,
 394175713131968768,5.50213,49.12961,in no list we checked,2016-05-07,,17.92,core collapse,Ib/c,0.0183,0.0032,yes,,no,no,
-6599809788288348288,334.25429,-34.11614,in no list we checked,2015-11-01,,17.93,core collapse,II,0.0303,0.0013,yes,,no,no,
+6599809788288348288,334.25429,-34.11614,in no list we checked,2015-11-01,,17.93,core collapse,II,0.0303,0.0013,yes,,no,no,the kind may well be wrong: the galaxy 9.5 arcseconds beside it has redshift 0.067
 4776935748431106944,72.06257,-54.69377,in no list we checked,2016-09-26,,17.93,Ia,Ia,0.0375,0.0031,yes,,no,no,
 6786715117059387392,322.33425,-28.86323,in no list we checked,2014-10-21,,17.96,Ia,Ia,0.0556,0.003,yes,,no,no,
 787407349497912320,175.03162,48.62092,in no list we checked,2014-12-10,,18.01,Ia,Ia,0.0511,0.0032,yes,,no,"yes, not measured there",
