@@ -554,7 +554,7 @@ reproduce:
   repo: null
   data_inputs: Gaia DR4 epoch photometry (ESA CDN), ZTF light curves (IRSA), DESI DR1 spectra.
 credit:
-  observed_by: ESA Gaia/DPAC, DECam and ZTF teams
+  observed_by: ESA Gaia/DPAC and ZTF teams
   measured_by: Hendrik (@Ginandstocks) with Claude, from public archival data
   found_by: Hendrik (@Ginandstocks) with Claude
 data:
