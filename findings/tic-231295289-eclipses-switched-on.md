@@ -2,7 +2,7 @@
 id: tic-231295289-eclipses-switched-on
 name: "TIC 231295289, a star whose eclipses switched on"
 short_description: "Star with no eclipses in 2018 or 2020 now dims every 17 days, by about 40% in June 2026"
-claim: "TESS shows no eclipses in TIC 231295289 (G = 14.0) in 2018 or 2020 (under 1% at any timing), then eclipses every 17.07 days that deepened from 10% in September 2025 to 39.5% in June 2026. Gaia DR4 velocities from 2014 to 2019 already show the same 17.08-day orbit. It is a candidate compact triple whose third star is tilting the pair's orbit into view; no three-body model has been fitted."
+claim: "TESS shows no eclipses in TIC 231295289 (G = 14.0) in 2018 or 2020 (under 1% at any timing), then eclipses every 17.07 days that deepened from 10% in September 2025 to 39.5% in June 2026. Gaia DR4 velocities from 2014 to 2019 already show the same 17.08-day orbit. It is a candidate compact triple: a third star tilting the pair's orbit is the likely cause, but no three-body model has been fitted."
 claim_type: new discovery
 kind: eclipsing binary whose eclipses switched on (candidate compact triple)
 uat:
@@ -56,7 +56,7 @@ viewer_data:
     legend_pos: top-left
     series:
       - label: "No eclipse: deepest 3-hour dip at any timing"
-        color: "#191919"
+        color: "#16a34a"
         style: points
         points: [[2018.757, 0.51], [2018.834, 0.93], [2020.765, 0.28]]
       - label: "Main eclipse"
