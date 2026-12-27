@@ -1,0 +1,112 @@
+eruption,date,telescope,light,brightness
+Norma 2020,years before,VISTA,near infrared,a faint star of 16.5
+Norma 2020,2020-02-26 and 27,WISE,4.6 um,"nothing listed, 13 good pictures; a star of 12.1 beside it"
+Norma 2020,2020-08-08,WISE,4.6 um,8.05
+Norma 2020,2021-02-25,WISE,4.6 um,7.40
+Norma 2020,2021-03-30,SkyMapper,far red,17.1
+Norma 2020,2024-02,WISE,4.6 um,11.32
+Norma 2020,2018 to early 2020,MeerKAT,1.28 GHz,"0.04 +- 0.06 mJy, nothing"
+Norma 2020,2019-05,ASKAP (RACS),0.89 GHz,"1.3 +- 0.8 mJy, nothing sure"
+Norma 2020,2021-01-30 to 03-01,ASKAP (RACS),1.37 GHz,"2.0 +- 0.7 mJy, nothing sure"
+Norma 2020,2022-01-25,ASKAP (RACS),1.66 GHz,8.5 +- 0.7 mJy
+Norma 2020,2022-04-10,ASKAP (RACS),0.89 GHz,8.9 +- 0.9 mJy
+Norma 2020,2022-11 to 2026-07,ASKAP,"radio, 60 days, 105 pictures",falls smoothly from 5.4 to about 1 mJy
+Norma 2020,2023-12-31,ASKAP (RACS),0.94 GHz,2.4 +- 0.6 mJy
+Norma 2020,2025-08 to summer 2026,SPHEREx,line at 4.528 um,6.2 +- 0.5 mJy on all three visits
+Norma 2020,2025-08 to summer 2026,SPHEREx,line at 3.934 um,2.4 +- 0.4 mJy
+Norma 2020,2025-08 to summer 2026,SPHEREx,line at 3.66 um,"1.8 +- 0.4 mJy, a hint"
+Norma 2020,2025-08 to summer 2026,SPHEREx,line at 3.03 um,"1.5 +- 0.4 mJy, a hint"
+Serpens 2009,2004,Spitzer,4.5 um,nothing
+Serpens 2009,2007-04,UKIDSS,near infrared,no star
+Serpens 2009,2009-06-28,Pan-STARRS1,r,nothing down to 20.2
+Serpens 2009,2009-09-19,Pan-STARRS1,i,15.7 on two pictures
+Serpens 2009,2009-10-10 and 11,XMM-Newton,"X-rays, 4.5 to 10 keV",a hard source; a red star 0.8 arcseconds away explains it as well
+Serpens 2009,2010-03-24,WISE,4.6 um,6.2
+Serpens 2009,2010-06 and 07,Pan-STARRS1,i,fainter than 21.1
+Serpens 2009,2010-09-23,WISE,4.6 um,10.5 to 10.7
+Serpens 2009,2014 to 2024,WISE,4.6 um,nothing
+Serpens 2009,2022-08,Webb,"2.0, 3.35 and 4.4 um","two stars 0.12 arcseconds apart: 19.6, 18.6, 18.4 and 21.3, 19.7, 19.8"
+Sagittarius 2014,2010-04 to 2014-07,VISTA,2.1 um,"nothing on 45 pictures added together, down to 16.7"
+Sagittarius 2014,2014-08-10,VISTA,2.1 um,nothing
+Sagittarius 2014,2014-09-16,VISTA,2.1 um,"9.7, overexposed"
+Sagittarius 2014,2014-09-27,VISTA,2.1 um,"9.6, overexposed"
+Sagittarius 2014,2015-03,WISE,4.6 um,2.7 magnitudes (12 times) fainter than in September 2014
+Sagittarius 2014,2015-07-21,VISTA,2.1 um,15.30 +- 0.05
+Sagittarius 2014,2015-08-31,VISTA,2.1 um,16.02 +- 0.13
+Sagittarius 2014,2015-09-03,VISTA,2.1 um,15.88 +- 0.12
+Sagittarius 2014,2015-09-04,VISTA,2.1 um,15.73 +- 0.12
+Sagittarius 2014,2015-09-07,VISTA,2.1 um,"15.59 +- 0.11, blurred picture"
+Sagittarius 2014,2015-09-08,VISTA,2.1 um,15.91 +- 0.09
+Sagittarius 2014,2015-09-23,VISTA,2.1 um,16.13 +- 0.11
+Sagittarius 2014,2015-09,WISE,4.6 um,about 65 times fainter than in September 2014
+Sagittarius 2014,2016 to 2024,VISTA and WISE,2.1 and 4.6 um,not seen; in 2018 down to 16.1 at 2.1 um
+Scorpius 2016,2010 and 2015-08,VISTA,2.1 um,"nothing, at least 1,200 times fainter than in July 2016"
+Scorpius 2016,2016-03,WISE,4.6 um,nothing compared with a year before
+Scorpius 2016,2016-07-09,VISTA,2.1 um,"7.9 +- 0.3, overexposed"
+Scorpius 2016,2016-07-26,VISTA,2.1 um,"8.2, overexposed"
+Scorpius 2016,2016-08-11,4-meter telescope in Chile (DECam),0.93 and 1.0 um,a faint light of 20.9 and 19.5 that missed the mark
+Scorpius 2016,2016-09,WISE,4.6 um,"6.3, overexposed"
+Scorpius 2016,2016-09,WISE,3.4 um,"7.3, overexposed"
+Scorpius 2016,2017-03,WISE,4.6 um,10.8
+Scorpius 2016,2017-04,4-meter telescope in Chile (DECam),0.8 to 1.0 um,nothing down to 19.3 to 20.8
+Scorpius 2016,summer 2017,VISTA,2.1 um,"at least 1,100 times fainter; perhaps a trace in June"
+Scorpius 2016,2017-09,WISE,4.6 um,at least 430 times fainter than a year before
+Scorpius 2016,2018 and 2019; to 2024-03,VISTA; WISE,2.1 um; 4.6 um,nothing
+Scorpius 2016,2025-05-10,4-meter telescope in Chile (NEWFIRM),2.1 um,nothing down to 16.5
+Ara 2010,2001-01 to 2009-11-03,ASAS-3,V,"nothing on 613 nights, down to 13.7"
+Ara 2010,1999,older infrared survey,2.2 um,nothing down to 15.4
+Ara 2010,2010-03-12,WISE,4.6 um,7.66
+Ara 2010,2010-09-08,WISE,4.6 um,10.13
+Ara 2010,2014-03,WISE,4.6 um,fainter than 14.4
+Ara 2010,2014-07,VISTA,1.25 um,"faint blue star, about 19.2"
+Ara 2010,2014 to 2024-03,WISE,4.6 um,nothing on 21 visits
+Ara 2010,"2014, 2015, 2016",Gaia,G,"faint blue star: 19.70, 19.89, 20.08"
+Ara 2010,"2017, 2018, 2019",Gaia,G,"faint blue star: 20.15, 20.21, 20.35; 0.115 +- 0.015 fainter every year"
+Scutum 2014,2009-06 to 2013-09-10,Pan-STARRS1,visible,"nothing on 35 nights, down to 21 to 22 on the best"
+Scutum 2014,2006 and 2011,UKIDSS,near infrared,"nothing, neighbors down to 17.8 are listed"
+Scutum 2014,2014-04-01,WISE,4.6 um,6.8
+Scutum 2014,2014-04-17,Pan-STARRS1,y,about 12.5
+Scutum 2014,2014-07-03,Pan-STARRS1,g,19.4
+Scutum 2014,2014-07-07,SkyMapper,i and r,14.4 and 15.62 (r was 15.70 twelve days before)
+Scutum 2014,2014-09-16,Gaia,G,15.8
+Scutum 2014,2015 to 2016,Gaia,G,"17.3 after 358 days, 16.9 after 384, 17.1 after 536"
+Scutum 2014,2019-09,Gaia,G,20.8
+Scutum 2014,2020-07,ZTF,i,19.9
+Sagittarius 2016,2010 to 2015-09,VISTA,2.1 um,"nothing, at least 16 times fainter than in July 2016"
+Sagittarius 2016,2016-03-16 and 17,WISE,4.6 um,"6.3 or brighter, overexposed"
+Sagittarius 2016,2016-07-11,VISTA,2.1 um,13.0
+Sagittarius 2016,2016-07-20,VISTA,2.1 um,13.2
+Sagittarius 2016,2016-07-25,VISTA,1.6 um,15.2 to 15.5
+Sagittarius 2016,2016-07-25,VISTA,1.25 um,17.4 to 17.7
+Sagittarius 2016,2016-09-05,VISTA,1.6 um,2.5 to 3 times fainter than in July
+Sagittarius 2016,2016-09,WISE,4.6 um,10.8
+Sagittarius 2016,2017-03,WISE,4.6 um,"not seen, limit 12.0; the second reading has a probable 12.87 +- 0.19"
+Sagittarius 2016,2017-06 to 2024,VISTA and WISE,2.1 and 4.6 um,nothing
+Ara 2020,2004 to 2009,Spitzer,4.5 um,nothing listed down to 13.5
+Ara 2020,2010-05 to 2019-09,VISTA,2.1 um,"nothing on 11 dates, down to 15.2 to 17.3"
+Ara 2020,2014-03 to 2020-03,WISE,4.6 um,nothing on 13 visits
+Ara 2020,2020-08-16,WISE,4.6 um,"6.7, slightly overexposed"
+Ara 2020,2020-08-16,WISE,3.4 um,"7.9, slightly overexposed"
+Ara 2020,2021-03,WISE,4.6 um,"at least 70 times fainter, perhaps a faint rest"
+Ara 2020,2021-08 to 2024-03,WISE,4.6 um,nothing on 6 visits
+Sagittarius 2021,2004 to 2009,Spitzer,4.5 um,nothing listed down to 13.0
+Sagittarius 2021,2010-04 to 2019-09,VISTA,2.1 um,a faint steady star of 16.6 to 16.7
+Sagittarius 2021,2014-03 to 2020-09,WISE,4.6 um,nothing on 14 visits
+Sagittarius 2021,"2021-03-18, 22 and 26",ATLAS,orange,"nothing down to 19.4, 20.0 and 19.9"
+Sagittarius 2021,2021-03-20,WISE,4.6 um,"3.3 +- 0.3, overexposed, from the edge of its image"
+Sagittarius 2021,2021-04-27 to 09-21,ZTF,red and green,"no alert, down to about 20"
+Sagittarius 2021,2021-08-31,WISE,4.6 um,7.9
+Sagittarius 2021,2022-03,WISE,4.6 um,10.8
+Sagittarius 2021,2022-08 to 2024-03,WISE,4.6 um,not seen on 4 visits; in August 2022 perhaps a rest near 12.3
+Sagittarius 2021,2024-04-19 and 24,4-meter telescope in Chile (DECam),red,"nothing more than before, down to 22.5 and 21.75"
+Scorpius 2010,1998 to 2006,"2MASS, GLIMPSE, MIPSGAL",infrared,nothing in three surveys
+Scorpius 2010,2007-05 and 06,CFHT,very deep red,no fresh nova; one wrapped in dust could have been missed
+Scorpius 2010,2010-03-14 and 15,WISE,"3.4, 4.6, 12 and 22 um","7.17, 5.63, 5.16, 4.89"
+Scorpius 2010,2010-05-21,VISTA,1.25 and 1.6 um,16.86 and 12.81; too bright to measure at 2.1 um
+Scorpius 2010,2010-08-10,VISTA,1.25 and 1.6 um,15.8 and 11.98; too bright to measure at 2.1 um
+Scorpius 2010,2010-09-10 and 11,WISE,3.4 and 4.6 um,7.08 and 5.88; at 12 um 1.5 times brighter than in March
+Scorpius 2010,2011-07-25,VISTA,2.1 um,"15.26, at least 130 times fainter than on 2010-08-10"
+Scorpius 2010,2011-09-12,VISTA,2.1 um,"15.82, at least 200 times fainter"
+Scorpius 2010,2014 to 2016,WISE,4.6 um,"nothing on 76 added pictures, fainter than 11.35"
+Scorpius 2010,2015-09-15,VISTA,2.1 um,nothing left
+Scorpius 2010,2021 to 2024,WISE,4.6 um,"nothing on 95 added pictures, fainter than 11.35"
