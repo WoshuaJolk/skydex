@@ -1,0 +1,110 @@
+id,our_field,kind,ra0,dec0,east,north,answer,sure,east_arcsec,north_arcsec,note
+K001,G008,dwarf,190.8,1.4,15.0,20.4,G,3,17.6,22.9,blue loose patch
+K002,G072,sky,70.3,6.5,,,U,1,-47.6,40.5,small bluish lumpy group; may be far galaxies
+K003,H006,sky,69.5,5.9,,,E,3,,,
+K004,S006,dwarf,147.1,2.2,-0.4,0.1,G,3,-0.4,0.7,small blue lumpy patch
+K005,S007,dwarf,154.3,4.4,8.2,-47.6,G,3,8.5,-47.9,blue oval patch
+K006,G026,dwarf,186.1,-8.3,0.3,-1.8,G,3,1.1,-1.8,blue lumpy patch
+K007,G044,dwarf,248.5,3.6,-2.1,26.0,G,3,-2.1,26.4,fuzzy patch with stars in front
+K008,G069,dwarf,169.6,25.1,30.9,4.7,G,3,31.3,4.6,blue fuzzy patch; picture has gaps
+K009,G116,dwarf,179.6,49.0,0.5,1.0,G,3,1.1,1.1,faint blue patch
+K010,G076,dwarf,160.6,53.5,-7.5,-3.8,G,3,-6.3,-3.5,blue patch
+K011,G046,sky,167.9,59.8,,,E,2,,,
+K012,G130,dwarf,218.6,60.9,14.3,19.3,G,3,15.5,17.3,blue lumpy patch
+K013,G123,dwarf,171.8,51.1,10.4,-15.9,G,3,9.9,-16.2,blue flat patch
+K014,S003,dwarf,125.7,57.4,-1.6,19.2,G,3,-2.1,18.7,faint blue patch
+K015,G097,sky,41.0,18.7,,,G,2,35.6,-8.1,round bluish galaxy with a core
+K016,G082,dwarf,193.0,14.3,-0.1,0.2,G,2,0.0,0.4,small blue elongated patch
+K017,G010,dwarf,178.8,46.3,-3.5,-17.8,G,3,-1.1,-16.9,faint blue patch
+K018,G039,dwarf,26.4,16.4,15.6,-22.5,G,3,14.4,-21.1,long blue galaxy
+K019,S013,dwarf,173.7,60.2,-0.1,0.1,G,3,0.0,0.4,small round blue patch
+K020,S012,dwarf,169.0,58.3,-14.2,-11.4,G,3,-14.4,-10.9,elongated bluish galaxy
+K021,G060,dwarf,201.6,45.0,0.0,0.0,G,2,0.0,0.4,small blue patch
+K022,G036,dwarf,17.3,1.9,11.0,-6.3,G,3,14.4,-5.3,faint blue patch beside a yellow galaxy
+K023,G089,sky,162.0,13.1,,,G,2,-44.0,73.3,small bluish oval near the edge of the circle
+K024,S002,dwarf,44.9,-2.1,-0.3,0.4,G,3,0.0,0.4,round blue patch
+K025,S011,dwarf,165.5,16.6,0.2,-0.5,G,3,1.1,-0.7,blue elongated patch
+K026,H043,sky,170.8,12.9,,,U,1,59.5,6.3,narrow bent galaxy; probably far; nothing loose and blue
+K027,G095,dwarf,163.2,28.8,3.7,7.5,G,3,3.2,8.1,blue elongated patch
+K028,G127,dwarf,188.4,-7.9,20.2,-20.7,G,3,21.5,-20.1,blue lumpy patch
+K029,S016,dwarf,190.2,-1.6,29.6,6.5,G,3,29.6,6.7,small blue oval patch
+K030,H032,sky,40.6,-6.9,,,E,3,,,
+K031,G055,dwarf,167.4,60.1,-20.0,22.6,G,3,-19.7,24.7,long blue patch
+K032,G032,dwarf,168.3,61.6,2.9,-41.0,G,3,1.4,-40.2,blue patch
+K033,G098,dwarf,180.0,55.9,-39.1,35.3,G,2,-38.7,34.5,large very faint greenish cloud; could also be nebula or stray light
+K034,G139,dwarf,212.2,-8.0,22.6,2.7,G,3,22.2,0.4,large blue lumpy galaxy
+K035,G128,dwarf,40.1,-6.9,44.9,13.6,G,3,45.8,15.9,blue lumpy patch
+K036,G065,dwarf,237.4,9.4,13.6,-14.3,G,3,14.1,-16.6,faint blue patch behind stars
+K037,G133,sky,234.7,13.6,,,E,3,,,
+K038,S009,dwarf,159.9,12.8,-33.7,-18.8,G,2,-33.8,-18.7,small blue oval
+K039,S019,dwarf,224.9,35.4,-0.3,0.1,G,3,-0.4,0.4,faint blue elongated patch
+K040,G023,dwarf,37.5,-5.5,0.4,-0.4,G,3,0.4,0.7,large blue galaxy
+K041,G051,dwarf,197.4,-10.0,5.9,-18.5,G,3,8.1,-21.1,long blue patch
+K042,G054,dwarf,168.9,52.1,2.6,-13.3,G,3,1.8,-12.0,blue patch
+K043,G019,dwarf,176.1,29.8,61.1,3.1,G,3,61.3,3.2,small blue elongated patch
+K044,S014,dwarf,184.9,36.0,16.3,-17.7,G,3,14.4,-17.3,long bluish patch
+K045,G134,dwarf,241.2,9.1,12.3,-14.5,G,3,12.7,-14.1,faint blue patch
+K046,G075,dwarf,41.4,-7.1,11.8,-43.2,G,3,10.9,-43.3,blue patch; small galaxies in front or behind
+K047,G094,dwarf,178.1,51.4,-19.6,-3.6,G,2,-19.7,-3.5,small blue elongated patch
+K048,G062,dwarf,43.9,-6.7,8.8,-5.8,G,3,9.5,-6.0,blue patch
+K049,G033,sky,163.6,28.8,,,E,3,,,
+K050,H025,sky,178.7,45.7,,,G,2,36.6,-32.4,bluish-white oval with a core; about 14 arcsec
+K051,G006,sky,179.7,56.0,,,G,3,14.4,-17.6,blue patch with a bright middle
+K052,G038,dwarf,257.7,55.9,-0.3,0.4,G,3,0.0,0.4,blue oval patch
+K053,H041,sky,184.7,45.9,,,G,3,27.5,59.2,large bluish-white galaxy
+K054,G050,dwarf,175.1,48.3,-7.4,10.1,G,3,-10.9,10.2,faint blue patch; second one to the west; bright star outside
+K055,G114,dwarf,69.9,6.2,15.4,-10.1,G,3,14.8,-9.5,blue patch
+K056,G029,sky,171.6,12.7,,,E,2,,,only small far galaxies
+K057,G043,dwarf,171.1,12.7,1.3,-19.3,G,3,5.3,-13.0,very faint wide patch
+K058,G115,dwarf,178.3,48.2,-10.7,0.3,G,3,-10.6,0.4,faint blue patch
+K059,G027,dwarf,19.9,10.6,-3.2,-10.3,G,3,-3.5,-12.3,blue lumpy patch with faint tail
+K060,G102,dwarf,55.6,-10.9,23.0,15.7,G,3,22.9,14.1,blue oval patch
+K061,H037,sky,18.5,2.2,,,G,2,-1.1,7.0,blue irregular hook; also a round blue galaxy north and a spiral southwest
+K062,G101,sky,186.1,10.1,,,E,2,,,
+K063,S018,dwarf,223.2,-6.4,25.1,-45.7,G,3,24.0,-45.8,blue lumpy patch beside a star
+K064,G059,dwarf,179.8,32.2,1.9,2.8,G,3,5.3,6.3,faint wide patch
+K065,G070,dwarf,185.9,9.5,24.2,-1.6,G,3,23.6,-1.8,blue patch
+K066,G109,dwarf,42.9,-7.1,0.1,0.4,G,2,-0.4,0.7,small blue patch
+K067,S022,dwarf,327.5,3.0,-2.0,-14.1,G,3,-1.1,-13.7,large blue galaxy
+K068,G025,dwarf,41.9,-4.0,24.4,20.1,G,3,24.3,20.4,blue lumpy patch
+K069,G135,dwarf,192.5,-10.7,21.2,-47.7,G,3,21.8,-48.3,large long blue galaxy
+K070,G005,dwarf,205.5,42.1,-1.6,7.9,G,3,-2.1,8.1,very faint blue patch
+K071,G132,dwarf,352.8,31.6,-26.7,32.2,G,2,-26.4,32.1,bright smooth galaxy; bluish-white with a halo
+K072,H042,sky,201.3,45.3,,,U,1,60.9,14.1,narrow bluish-grey galaxy beside a yellow one
+K073,G118,dwarf,235.1,13.9,12.8,-8.4,G,3,12.7,-8.5,small blue patch
+K074,G141,dwarf,111.2,56.0,0.1,0.3,G,2,0.4,0.4,small bluish oval
+K075,G074,sky,42.4,-3.7,,,E,3,,,
+K076,H003,sky,192.7,-10.2,,,E,3,,,
+K077,S005,dwarf,142.4,52.7,0.2,-0.1,G,2,0.4,0.4,small blue oval; a second narrow one just southwest
+K078,G083,dwarf,18.0,2.5,-7.0,11.1,G,3,-6.3,11.6,faint blue patch
+K079,G017,dwarf,179.2,41.4,-6.1,19.8,G,3,-6.0,19.0,blue patch
+K080,S008,dwarf,155.5,30.4,19.6,-16.0,G,3,19.7,-15.5,small blue patch with faint surroundings
+K081,G087,dwarf,148.1,14.5,0.2,-0.6,G,3,0.4,-0.7,small blue patch beside a star
+K082,S001,dwarf,36.0,-2.1,-0.4,0.4,G,3,-0.4,0.4,blue oval patch
+K083,S015,dwarf,186.9,2.8,-3.0,35.7,G,3,-3.2,35.9,blue elongated patch
+K084,G034,dwarf,186.9,6.7,-0.2,0.4,G,3,0.0,0.4,blue patch
+K085,S017,dwarf,191.0,5.2,-7.4,-33.4,G,3,-7.0,-33.1,blue patch; bright middle
+K086,H027,sky,151.3,55.0,,,E,3,,,
+K087,G067,dwarf,151.2,54.7,0.8,-10.4,G,3,1.1,-10.2,small faint blue patch; a larger blue one just outside the circle to the west
+K088,G106,sky,205.2,42.4,,,E,3,,,
+K089,G104,dwarf,41.2,18.3,17.9,7.4,G,3,19.7,8.1,blue patch with bright knots
+K090,G064,dwarf,198.7,38.9,0.1,-0.2,G,3,0.4,0.0,small faint blue patch
+K091,G119,dwarf,187.8,-12.3,23.9,-27.4,G,3,21.5,-26.1,large faint blue lumpy patch
+K092,S004,dwarf,139.8,3.4,-0.1,-0.1,G,2,0.0,0.0,small blue elongated patch
+K093,G020,dwarf,40.2,10.3,5.4,-8.7,G,2,5.3,-8.5,small blue patch; faint clouds all over the picture
+K094,S020,dwarf,234.5,14.0,23.8,12.5,G,3,24.3,13.4,blue elongated patch; a second one northeast
+K095,G086,sky,74.9,6.6,,,E,3,,,
+K096,G125,dwarf,198.8,-9.7,13.4,-38.2,G,3,12.7,-40.2,blue lumpy patch
+K097,S021,dwarf,255.6,62.9,-0.3,18.5,G,3,0.7,18.7,blue flat patch
+K098,G042,dwarf,163.4,18.6,-34.0,-21.8,G,3,-34.2,-21.8,blue elongated galaxy
+K099,G131,dwarf,358.9,22.2,18.9,-66.8,G,3,19.7,-65.2,large blue patch
+K100,G040,dwarf,163.6,38.1,-0.2,0.1,G,3,-0.4,0.4,blue patch
+K101,G022,dwarf,75.4,6.3,18.1,0.4,G,3,18.7,0.4,bluish oval beside a star
+K102,S010,dwarf,162.5,40.8,-13.3,-30.8,G,3,-13.0,-30.3,bluish oval patch
+K103,G085,sky,199.4,-9.6,,,U,2,11.3,1.8,two large yellow galaxies touching; nothing blue
+K104,G071,dwarf,162.9,55.9,-4.3,21.4,G,3,-4.2,21.1,blue patch
+K105,G052,sky,179.6,54.4,,,U,1,-65.5,21.5,small narrow bluish galaxy; probably far
+K106,G053,dwarf,194.1,-0.5,1.8,0.3,G,3,6.3,-0.7,large faint blue patch
+K107,G122,dwarf,151.5,50.0,-3.9,-44.3,G,3,-3.9,-44.0,blue elongated patch
+K108,G024,sky,45.3,-2.4,,,E,3,,,
+K109,G031,dwarf,179.1,41.5,-5.9,23.7,G,3,-6.3,23.2,long blue galaxy

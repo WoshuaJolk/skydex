@@ -1,0 +1,36 @@
+id,kind,ra,dec,mass,distance,answer,sure,note
+H001,known,251.1584,4.4316,,,G,3,smooth blue oval between two stars
+H003,sky,192.72773,-10.23035,,,E,3,
+H005,known,40.4974,13.6812,,,G,3,blue lumpy with outer glow
+H006,sky,69.46746,5.86735,,,E,3,
+H007,known,139.1005,58.5728,,,G,3,blue irregular beside two stars
+H009,planted,26.33081,16.74311,217702.0,9.8,E,2,
+H012,planted,187.392,-11.88918,623706.0,10.7,G,3,very faint diffuse patch; seen in the middle panel
+H013,planted,170.13703,14.01302,1126366.0,15.1,G,2,faint blue diffuse patch beside a star; also a large yellowish edge-on galaxy at +50 -13
+H016,known,197.1682,-8.8076,,,G,3,large smooth yellowish-gray galaxy
+H017,planted,22.03721,21.06809,214154.0,13.4,E,2,
+H019,planted,42.80762,-6.53914,283695.0,15.9,E,2,tiny faint blue smudge at -68 -1
+H024,known,149.9528,55.8866,,,G,3,loose blue streak beside a bright star
+H025,sky,178.68255,45.6869,,,G,2,blue spiral about 14 arcsec wide
+H026,planted,235.20213,14.1838,473547.0,12.1,G,2,small lumpy blue patch; also a yellowish spindle at +17 +20
+H027,sky,151.26542,55.04948,,,E,2,
+H028,known,154.2706,4.4159,,,G,3,blue oval with soft outer glow
+H029,sky,43.52983,32.58348,,,N,3,no picture
+H030,known,211.7831,-4.8791,,,G,3,loose blue lumpy patch
+H031,known,208.0104,38.4569,,,G,3,loose blue patch with a knot at its upper end
+H032,sky,40.64338,-6.87809,,,E,2,
+H034,planted,41.5667,-6.68939,500702.0,16.3,U,2,very faint wide smudge in the middle panel; also a small bluish ring galaxy at -20 -75
+H036,planted,219.2758,60.32327,317231.0,6.3,U,1,very faint wide smudge below a bright star; could be its glow
+H037,sky,18.5373,2.23919,,,G,3,blue irregular bent patch; also two small spirals
+H038,known,189.9018,-7.4387,,,G,3,wide soft blue oval
+H039,known,258.1587,42.5808,,,G,2,thin blue disk with a pink spot
+H041,sky,184.65641,45.89332,,,G,3,large soft bluish-green oval with wide glow
+H042,sky,201.32883,45.3153,,,G,1,narrow bluish spindle about 11 arcsec; also a yellowish spindle at +45 +36
+H043,sky,170.81547,12.9359,,,U,1,bent spindle with reddish middle and bluish ends; also a small yellowish spiral at +22 +27
+H044,planted,203.66407,33.66518,2435664.0,16.8,G,3,very faint loose blue patch
+H045,known,174.1316,2.9695,,,G,3,loose blue oval
+H046,known,216.5336,6.1828,,,G,3,blue lumpy oval
+H047,planted,194.26897,-1.10403,1580315.0,11.6,G,3,very faint wide blue patch
+H048,known,124.2344,59.3717,,,G,3,loose blue streak with wide faint glow
+H049,known,179.0665,51.2921,,,G,3,soft blue patch with faint glow
+H050,known,162.5437,40.8142,,,G,3,blue oval with soft edge
