@@ -1,0 +1,18 @@
+number,partner,distance_apart_arcsec,direction_deg,chance_pairs_as_good,kind,partner_kind,motion_east,motion_north,motion_error,partner_motion_east,partner_motion_north,partner_motion_error,magnitude_vis,partner_magnitude,partner_magnitude_band,color_vis_minus_h,partner_color,partner_color_is,partner_parallax_mas,partner_parallax_error,distance_parsec,speed_across_km_s,distance_apart_au,absolute_magnitude_vis,listed_before,listed_link
+Peyton-4512,Peyton-4511,6.61,285,0.0000,white dwarf candidate,white dwarf candidate,40.4,104.1,3.3,41.4,107.1,3.39,21.41,21.36,VIS,0.15,0.07,VIS - H,,,,,,,,
+Peyton-4370,Gaia DR4 4673439612260650880,3.50,203,0.0000,white dwarf candidate,white dwarf,19.8,-87.3,3.1,18.0,-91.4,0.06,21.10,18.49,Gaia G,0.06,0.21,BP - RP,6.13,0.08,163,72,572,15.0,"Craig Vander Galien, December 15, 2026",https://skydex.org/euclid-gaia-wide-white-dwarf-pairs
+Peyton-4406,Gaia DR4 4680823962417365504,11.99,109,0.0000,white dwarf candidate,red star,52.2,27.0,3.5,51.0,27.7,0.04,23.74,18.08,Gaia G,-0.04,2.65,BP - RP,2.01,0.06,498,137,5975,15.2,,
+Peyton-4444,Peyton-4443,5.68,285,0.0037,red star,red star,35.1,-2.0,1.9,36.6,-0.5,1.98,21.85,21.74,VIS,2.43,2.23,VIS - H,,,,,,,,
+Peyton-4296,Gaia DR4 4674605399528891904,4.04,196,0.0075,red star,red star,28.1,18.5,1.7,27.6,18.3,0.04,21.94,18.04,Gaia G,2.53,2.23,BP - RP,1.63,0.06,612,96,2472,13.0,,
+Peyton-4484,Gaia DR4 4681175260678247552,8.20,207,0.0175,star of unclear kind,star,27.5,26.2,1.9,29.6,28.0,0.02,21.48,16.31,Gaia G,0.80,0.68,BP - RP,0.42,0.02,2403,464,19711,9.6,,
+Peyton-4282,Peyton-4281,10.73,351,0.0200,red star,red star,33.4,19.9,2.0,23.7,14.7,4.04,21.19,25.47,VIS,1.01,2.36,VIS - H,,,,,,,,
+Peyton-4246,Gaia DR4 4674265036256367616,6.96,149,0.0225,red star,red star,21.0,24.3,1.9,20.8,25.1,0.03,22.45,17.48,Gaia G,1.98,1.62,BP - RP,1.15,0.05,873,135,6079,12.7,,
+Peyton-4495,Gaia DR4 4682729244269865984,5.23,173,0.0275,red star,red star,20.9,26.1,2.1,19.3,27.1,0.13,23.12,19.71,Gaia G,3.23,2.77,BP - RP,2.44,0.20,409,64,2139,15.1,,
+Peyton-4434,Gaia DR4 4681273701328243968,2.26,289,0.0325,red star,red star,26.8,-6.0,1.8,23.3,-5.5,0.47,21.98,20.84,Gaia G,1.02,1.97,BP - RP,-0.65,0.77,,,,,,
+Peyton-4461,Peyton-4462,7.23,96,0.0338,red star,white dwarf candidate,19.7,26.6,1.7,30.1,29.2,3.71,22.10,24.36,VIS,1.40,0.12,VIS - H,,,,,,,,
+Peyton-4367,Gaia DR4 4680490604235752576,7.32,147,0.0575,red star,red star,12.0,31.9,1.7,9.5,29.9,0.04,22.06,18.21,Gaia G,2.41,2.31,BP - RP,2.02,0.07,495,74,3620,13.6,,
+Peyton-4340,Gaia DR4 4673458402742429568,2.91,274,0.0575,red star,red star,11.6,19.1,1.6,9.9,16.7,0.05,21.18,18.49,Gaia G,2.19,2.77,BP - RP,1.17,0.08,852,78,2477,11.5,,
+Peyton-4498,Gaia DR4 4682757144377584896,4.70,20,0.0675,red star,red star,9.9,20.4,1.6,8.6,20.3,0.23,21.48,20.40,Gaia G,1.56,2.73,BP - RP,1.41,0.36,,,,,,
+Peyton-4326,Gaia DR4 4680887566589172736,10.18,289,0.0925,white dwarf candidate,red star,25.5,20.4,3.4,22.3,18.7,0.01,24.17,15.92,Gaia G,0.19,1.72,BP - RP,2.40,0.02,416,58,4238,16.1,,
+Peyton-4485,Gaia DR4 4682716398023759616,6.35,56,0.1150,red star,red star,15.7,-25.2,1.9,15.1,-22.0,0.23,22.74,20.29,Gaia G,2.01,2.96,BP - RP,0.60,0.35,,,,,,
+Peyton-4458,Gaia DR4 4680954529422840704,8.12,175,0.1250,red star,red star,1.6,-37.6,3.6,8.0,-27.3,0.05,24.18,18.24,Gaia G,3.71,2.20,BP - RP,1.57,0.07,637,86,5171,15.2,,
