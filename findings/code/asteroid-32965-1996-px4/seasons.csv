@@ -1,0 +1,6 @@
+season,points,twenty_day_means,days_between_first_and_last_mean,scatter_of_means,expected_from_errors,range_of_means,scatter_of_points
+2020,27,5,120,0.011,0.072,0.025,0.06
+2021-22,28,3,58,0.018,0.05,0.042,0.057
+2023,54,5,73,0.018,0.044,0.052,0.082
+2024,32,3,42,0.012,0.035,0.014,0.102
+2025-26,64,9,177,0.028,0.063,0.091,0.077

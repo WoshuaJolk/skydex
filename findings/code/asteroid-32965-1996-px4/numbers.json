@@ -1,0 +1,54 @@
+{
+ "2019 minus 2015, smallest and largest value": [
+  -0.521,
+  -0.585
+ ],
+ "2019 minus 2023, smallest and largest value": [
+  -0.359,
+  -0.597
+ ],
+ "2023 minus 2015, smallest and largest value": [
+  0.127,
+  0.077
+ ],
+ "2024 minus 2020, smallest and largest value": [
+  0.252,
+  0.11
+ ],
+ "DECam g, 2023 minus 2015": 0.052,
+ "DECam g, error of that": 0.017,
+ "DECam r, 2023 minus 2015": 0.037,
+ "DECam r, error of that": 0.015,
+ "phase curve, G fitted to ZTF": 0.07,
+ "ZTF wave at 129.29 h, full turn, bottom to top (mag)": 0.009,
+ "ZTF wave at 129.29 h, half turn, bottom to top (mag)": 0.025,
+ "same at 400 random periods, median and 95%": [
+  0.018,
+  0.033
+ ],
+ "swing the published shape would give in 2020 (mag)": 1.73,
+ "swing the published shape would give in 2021-22 (mag)": 0.23,
+ "swing the published shape would give in 2023 (mag)": 0.41,
+ "swing the published shape would give in 2024 (mag)": 1.74,
+ "swing the published shape would give in 2025-26 (mag)": 0.23,
+ "trail width, asteroid and stars (arcsec)": [
+  0.709,
+  0.701
+ ],
+ "share of the light beyond 0.75 arcsec from the trail, asteroid and stars": [
+  0.17,
+  0.158
+ ],
+ "share of the light that is extra in 2019, for 0.47 mag": 0.35,
+ "halo with the extra light would show if its sigma were above (arcsec)": 0.13,
+ "the same in km (1.53 au)": 140,
+ "Gaia controls: pairs, median change, robust scatter (mag)": [
+  5864,
+  0.007,
+  0.061
+ ],
+ "largest change of the average brightness for 3 degrees of direction, axes 1:0.8:0.6, 1:0.5:0.25 (mag)": [
+  0.023,
+  0.063
+ ]
+}

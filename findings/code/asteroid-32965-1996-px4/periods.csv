@@ -1,0 +1,26 @@
+analysis,model,period_range_d,best_period_d,misfit,misfit_if_not_turning,best_misfit_in_this_analysis,note
+A,one fixed axis; ellipsoid-like body,2-3.3,2.0,571,918,248,exactly 2.0 d: once-a-night alias of slow change
+A,one fixed axis; ellipsoid-like body,3.3-10,4.0,729,918,248,
+A,one fixed axis; ellipsoid-like body,10-60,33.6,762,918,248,
+A,one fixed axis; ellipsoid-like body,60-420,412.7,484,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,647.6,361,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,963.2,287,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,1236.8,333,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,1960.0,294,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,2970.9,288,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,3353.7,248,918,248,
+A,one fixed axis; ellipsoid-like body,above 420,7380.0,262,918,248,
+B,one fixed axis; ellipsoid,60-420,325,558,931,232,
+B,one fixed axis; ellipsoid,above 420,3809,303,931,232,
+B,tumbling (free motion of a solid ellipsoid),60-200,79,481,931,232,longest of the two periods 1919 d
+B,tumbling (free motion of a solid ellipsoid),200-420,416,382,931,232,
+B,tumbling (free motion of a solid ellipsoid),above 420,653,308,931,232,
+B,tumbling (free motion of a solid ellipsoid),above 420,966,279,931,232,
+B,tumbling (free motion of a solid ellipsoid),above 420,1274,270,931,232,
+B,tumbling (free motion of a solid ellipsoid),above 420,3392,232,931,232,
+C,one fixed axis; any convex body,below 400,324.9,908,,414,
+C,one fixed axis; any convex body,above 400,419.9,657,,414,
+C,one fixed axis; any convex body,above 400,638.0,562,,414,misses the Gaia points (83 for 27 points)
+C,one fixed axis; any convex body,above 400,926.7,487,,414,
+C,one fixed axis; any convex body,above 400,1892.9,452,,414,
+C,one fixed axis; any convex body,above 400,3437.9,414,,414,
