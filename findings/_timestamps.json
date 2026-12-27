@@ -4620,6 +4620,10 @@
       "at": "2026-12-25T12:20:01Z",
       "sha": "06d1f12"
     },
+    "h310801-h360032-subaru-tno": {
+      "at": "2026-12-26T23:27:58Z",
+      "sha": "00c8a96"
+    },
     "h455837-h503922-two-jupiter-trojans": {
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
@@ -9648,6 +9652,10 @@
       "at": "2026-12-24T09:59:51Z",
       "sha": "f9c3c49"
     },
+    "tic-432012467-changing-dips": {
+      "at": "2026-12-26T23:45:41Z",
+      "sha": "6de35a3"
+    },
     "tic-435680606-vultur-confirmation": {
       "at": "2026-12-11T03:34:51Z",
       "sha": "84efbf7"
@@ -10723,6 +10731,10 @@
     "wasp-121b-tres-1b-period-change-clock-errors": {
       "at": "2026-12-22T04:04:35Z",
       "sha": "395306a"
+    },
+    "wasp-166-15d": {
+      "at": "2026-12-26T23:26:44Z",
+      "sha": "2d34d00"
     },
     "wasp-80b-wasp-17b-hats-6b-period-change-claims": {
       "at": "2026-12-24T07:58:44Z",
@@ -12925,6 +12937,10 @@
     "gaia-dr4-sextuple-and-new-quintuples/reply-wallner-bd-17-5510": {
       "at": "2026-12-11T21:52:48Z",
       "sha": "aa5d9ee"
+    },
+    "gaia-dr4-six-hierarchical-eclipsing-triples/clocks-with-asas-sn": {
+      "at": "2026-12-26T23:21:45Z",
+      "sha": "5564ec9"
     },
     "gaia-dr4-solar-acceleration-systematics/degree-ten-acceleration-and-redshift": {
       "at": "2026-12-16T18:27:36Z",
@@ -20036,7 +20052,11 @@
     "4104": "/massive-star-episodic-ejections-cross-hr#followup-four-catalogue-positions",
     "4105": "/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map#followup-emission-flag-is-bit-3",
     "4106": "/tess-validated-exoplanets-2026-12-19#followup-toi-6722-gaia-period",
-    "4107": "/gaia-dr4-bright-zp-shoes-cepheid-h0#followup-ten-of-twelve-known-binaries"
+    "4107": "/gaia-dr4-bright-zp-shoes-cepheid-h0#followup-ten-of-twelve-known-binaries",
+    "4108": "/gaia-dr4-six-hierarchical-eclipsing-triples#followup-clocks-with-asas-sn",
+    "4109": "/wasp-166-15d",
+    "4110": "/h310801-h360032-subaru-tno",
+    "4111": "/tic-432012467-changing-dips"
   },
   "verifications": {
     "jws059": [

@@ -1,0 +1,36 @@
+
+## 569333962747278336 ASAS-SN readings 12 outside TESS years 5
+  line   chi2: TESS fit 212 | ASAS-SN inside 19 | ASAS-SN outside (forecast) 16 | all refitted 248
+  quad   chi2: TESS fit 211 | ASAS-SN inside 19 | ASAS-SN outside (forecast) 15 | all refitted 245
+  cubic  chi2: TESS fit 199 | ASAS-SN inside 18 | ASAS-SN outside (forecast) 87 | all refitted 245
+  orbit  chi2 48 / 24  P 408 e 0.30 T 2921 amp 460 s | P 68% 397-408 95% 397-431 e95 0.00-0.80 amp95 361-634 | TESS only: P 95% 397-443 best 408 chi2 21
+
+## 5310112679343233792 ASAS-SN readings 29 outside TESS years 10
+  line   chi2: TESS fit 1779 | ASAS-SN inside 84 | ASAS-SN outside (forecast) 26 | all refitted 1890
+  quad   chi2: TESS fit 1731 | ASAS-SN inside 89 | ASAS-SN outside (forecast) 35 | all refitted 1852
+  cubic  chi2: TESS fit 41 | ASAS-SN inside 175 | ASAS-SN outside (forecast) 3140 | all refitted 1219
+  orbit  chi2 50 / 39  P 1281 e 0.45 T 3287 amp 602 s | P 68% 1246-1281 95% 1212-1318 e95 0.15-0.80 amp95 512-988 | TESS only: P 95% 419-1742 best 1146 chi2 12
+
+## 5289872044643453312 ASAS-SN readings 11 outside TESS years 3
+  line   chi2: TESS fit 8837 | ASAS-SN inside 23 | ASAS-SN outside (forecast) 14 | all refitted 8875
+  quad   chi2: TESS fit 2049 | ASAS-SN inside 22 | ASAS-SN outside (forecast) 6 | all refitted 2077
+  cubic  chi2: TESS fit 157 | ASAS-SN inside 15 | ASAS-SN outside (forecast) 12 | all refitted 185
+  orbit  chi2 83 / 51  P 9303 e 0.45 T 2700 amp 3116 s | P 68% 3702-10403 95% 3131-11000 e95 0.15-0.45 amp95 856-4266 | TESS only: P 95% 3131-11000 best 9303 chi2 65
+
+## 5242718595136922368 ASAS-SN readings 26 outside TESS years 9
+  line   chi2: TESS fit 3217 | ASAS-SN inside 53 | ASAS-SN outside (forecast) 70 | all refitted 3338
+  quad   chi2: TESS fit 1079 | ASAS-SN inside 38 | ASAS-SN outside (forecast) 115 | all refitted 1223
+  cubic  chi2: TESS fit 19 | ASAS-SN inside 21 | ASAS-SN outside (forecast) 1059 | all refitted 682
+  orbit  chi2 47 / 32  P 2575 e 0.45 T 4417 amp 1097 s | P 68% 2435-2800 95% 2240-3807 e95 0.15-0.80 amp95 939-1839 | TESS only: P 95% 1647-11000 best 2118 chi2 18
+
+## 5515988225810384384 ASAS-SN readings 29 outside TESS years 10
+  line   chi2: TESS fit 3954 | ASAS-SN inside 201 | ASAS-SN outside (forecast) 70 | all refitted 4224
+  quad   chi2: TESS fit 207 | ASAS-SN inside 77 | ASAS-SN outside (forecast) 949 | all refitted 1088
+  cubic  chi2: TESS fit 22 | ASAS-SN inside 106 | ASAS-SN outside (forecast) 1004 | all refitted 899
+  orbit  chi2 74 / 37  P 2060 e 0.45 T 2700 amp 877 s | P 68% 2060-2118 95% 2003-2178 e95 0.30-0.80 amp95 717-1166 | TESS only: P 95% 539-11000 best 2800 chi2 6
+
+## 5238115829002223744 ASAS-SN readings 28 outside TESS years 16
+  line   chi2: TESS fit 1291 | ASAS-SN inside 16 | ASAS-SN outside (forecast) 283 | all refitted 1586
+  quad   chi2: TESS fit 1 | ASAS-SN inside 14 | ASAS-SN outside (forecast) 56 | all refitted 60
+  cubic  chi2: TESS fit 0 | ASAS-SN inside 14 | ASAS-SN outside (forecast) 365 | all refitted 46
+  orbit  chi2 34 / 27  P 3501 e 0.30 T 4451 amp 1285 s | P 68% 3311-11000 95% 3045-11000 e95 0.00-0.70 amp95 1071-12184 | TESS only: P 95% 300-11000 best 510 chi2 0

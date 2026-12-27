@@ -1,0 +1,17 @@
+A. pair orbit (s), line orbit (s), third star, pair, total (suns)
+[[357.39 424.17   1.72   1.99   3.83]
+ [394.94 484.51   2.14   2.57   4.77]
+ [431.79 545.05   2.65   3.35   6.03]
+ [468.39 609.29   3.25   4.34   7.51]
+ [504.64 666.81   3.81   5.2    8.77]]
+Gaia nss_masses 1.33+2.46 predict: pair orbit 294 s, third star 545 s | share of draws with pair orbit below that: 0.0000
+SB1 shape: amplitude -437 +- 36, chi2 20.4
+Orbital shape: amplitude 377 +- 34, chi2 42.6
+B. effective draws 5181
+pair behind the third star BTJD 5579 [5520 5635] 95% 5461 5689 2030-03-18
+pair in front of the third star BTJD 4807 [4763 4853] 95% 4725 4903 2028-02-05
+5310112679343233792 TESS chi2 13/18 ASAS-SN 36/29 [(1887, 761, 233)]
+5289872044643453312 TESS chi2 66/48 ASAS-SN 18/11 [(2979, -1543, 543)]
+5242718595136922368 TESS chi2 19/14 ASAS-SN 28/26 [(4362, 4221, 1621)]
+5515988225810384384 TESS chi2 8/16 ASAS-SN 65/29 [(774, 3382, 1067), (3723, -350, 134), (4055, 542, 176)]
+5238115829002223744 TESS chi2 4/6 ASAS-SN 34/28 []

@@ -1,0 +1,13 @@
+{
+ "period_d": "15.16141 +- 0.00004",
+ "mid_time_bjd_tdb": "2461102.4874 +- 0.0027",
+ "rp_over_rstar": "0.023261 +- 0.0017",
+ "radius_earth": "3.0947 +- 0.27",
+ "impact": "0.95093 +- 0.0097",
+ "inclination_deg": "87.579 +- 0.15",
+ "duration_h": "1.9475 +- 0.1",
+ "a_over_rstar": "22.506 +- 1.2",
+ "centre_depth_ppm": "428",
+ "chi2_gain": "74",
+ "chain_agreement": "1.002"
+}
