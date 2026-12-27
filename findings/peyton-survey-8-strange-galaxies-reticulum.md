@@ -935,7 +935,7 @@ reproduce:
     label: Cuts the galaxies out of Euclid's mosaics on the grid of Roman's
   - path: findings/code/peyton-survey-8-strange-galaxies-reticulum/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/deaf872d55afbce8b760d8f87d67ac466b850a0e/data_release_8
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_8
   data_inputs: 'Public archives: Roman Wide Field Instrument commissioning mosaics and source catalogs at the Space Telescope Science Institute (MAST); Euclid Data Release 1 mosaics and catalogs through the NASA/IPAC Infrared Science Archive; NED; stars from Gaia'
 credit:
   observed_by: Nancy Grace Roman Space Telescope (NASA), Wide Field Instrument, commissioning program 1023, served by the Space Telescope Science Institute; Euclid (ESA, Euclid Consortium), VIS
@@ -946,16 +946,16 @@ data:
   release: 'Roman: first public data, December 7, 2026. Euclid: Data Release 1'
   usage_rules: 'Roman: public archive data; please acknowledge NASA and the Space Telescope Science Institute. The color pictures contain Euclid data, which are free for noncommercial use with the credit "Data from ESA Euclid/Euclid Consortium/NASA/DR1-2026" (CC BY-NC 3.0 IGO)'
 known_check:
-  date: '2026-12-26'
+  date: '2026-12-27'
   sources:
   - NED, and catalogs on VizieR, among them lists of interacting, merging, peculiar and ring galaxies
-  - Two collections of known and suspected gravitational lenses with 52,592 and 32,838 entries (the second is lenscat)
-  - The lists of Lines (2026) and of Euclid's lens team with all its grades (ECLIPSE A)
+  - lenscat, a collection of 32,838 known and suspected gravitational lenses
+  - The lists of Lines (2026) and of Euclid's lens team with all its grades (ECLIPSE A, 26,662 entries, 201 of them in this field)
   - 23,765 remarks of volunteers in the forum of Space Warps, up to December 25
-  - All Skydex findings as of 2026-12-25, and our own earlier finds
-  - 'Not checked: SIMBAD, which did not answer, and the new lists of possible lenses by Li et al. (2026) and Ma et al. (2026), whose tables were not open to us'
-  result: 'None of the 923 is on any of these lists as a strange galaxy, a merger or a lens. NED has an entry within 4 arcseconds for 559 of them, nearly always without a word on the shape. Euclid''s own shape catalog predicts for 110 of the brighter ones that most volunteers would vote for a merger or a disturbance. Peyton-3533, Peyton-3698 and Peyton-4083 stand on the list of possible active nuclei that @pmcao, Anna Cao and Alex Cao searched for a second quasar (roman-commissioning-close-quasar-pair-search-null). Six weaker shapes of the same field, to which we gave no number, had been listed as possible lenses by others: Rojas et al. (2022), Stein et al. (2022), Storfer et al. (2024), Euclid''s lens team (2026), Lines (2026), and schuldt and assodicuori in the forum of Space Warps.'
-reported_to: alphaXiv, 2026-12-27 (paper, not peer reviewed)
+  - All Skydex findings and their tables as of 2026-12-27, and our own earlier finds
+  - 'Not checked: SIMBAD, which did not answer on December 26 and 27, and the new lists of possible lenses by Li et al. (2026) and Ma et al. (2026), whose tables were not open to us'
+  result: 'None of the 923 is on any of these lists as a strange galaxy, a merger or a lens. NED has an entry within 4 arcseconds for 559 of them, nearly always without a word on the shape. Euclid''s own shape catalog predicts for 110 of the brighter ones that most volunteers would vote for a merger or a disturbance. Peyton-3533, Peyton-3698, Peyton-3727 and Peyton-4083 stand on the list of possible active nuclei that @pmcao, Anna Cao and Alex Cao searched for a second quasar (roman-commissioning-close-quasar-pair-search-null). Six weaker shapes of the same field, to which we gave no number, had been listed as possible lenses by others: Rojas et al. (2022), Stein et al. (2022), Storfer et al. (2024), Euclid''s lens team (2026), Lines (2026), and schuldt and assodicuori in the forum of Space Warps.'
+reported_to: alphaXiv, 2026-12-27, version 2 of the same day (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -975,3 +975,4 @@ A strange shape is no proof of an encounter, because galaxies at different dista
 
 ## Corrections
 - 2026-12-27: first posted.
+- 2026-12-27: the list of what we compared with had named a collection of 52,592 lenses. That was the wrong file, a list of stars magnified by other stars, and it said nothing about galaxies. lenscat, the lens lists on VizieR, the one of Lines (2026) and the one of Euclid's lens team had been compared from the start. The finds were compared once more with Skydex, as it stood on this day, which has none of the shapes. A piece of Peyton-3727 is on the list of possible active nuclei, too. No find and no measurement changed.

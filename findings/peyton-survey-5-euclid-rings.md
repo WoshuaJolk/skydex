@@ -71,7 +71,7 @@ summary_rows:
   value: ring bluer than the core in 714 of 757 (94%)
   dim: by 0.4 mag in IE - H at the median
 - label: spectra
-  value: 67 redshifts from spectra, 14 of them read from Euclid's own
+  value: 68 redshifts from spectra, 14 of them read from Euclid's own
   dim: Peyton-1477 shows the broad lines of an active nucleus
 - label: possible lenses
   value: 13, of which Peyton-1323, 1349, 1350, 1533, 1812, 1815, 1834 and 1963 are on no list of lenses that we could read
@@ -925,14 +925,14 @@ reproduce:
   - path: findings/code/peyton-survey-5-euclid-rings/second_look.csv
     label: The second look at 1,133 pictures, controls included
   - path: findings/code/peyton-survey-5-euclid-rings/redshifts_from_spectra.csv
-    label: The 67 redshifts from spectra, with the lines read in Euclid's own
+    label: The 68 redshifts from spectra, with the lines read in Euclid's own
   - path: findings/code/peyton-survey-5-euclid-rings/camera_ghosts.csv
     label: 32 rings that are reflections of bright stars inside the telescope, with the star that made each
   - path: findings/code/peyton-survey-5-euclid-rings/speclib.py
     label: The search for lines in Euclid's spectra
   - path: findings/code/peyton-survey-5-euclid-rings/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/91f9f906c80a1294e5eaf218547c985372fc1523/data_release_5
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_5
   data_inputs: 'Public archives: Euclid Data Release 1 mosaics, shape scores, merged catalog and photometric redshifts at the NASA/IPAC Infrared Science Archive (also on Amazon S3, bucket nasa-irsa-euclid-dr1), and spectra from ESA''s Euclid archive; redshifts from NED and DESI Data Release 1'
 credit:
   observed_by: Euclid (ESA and the Euclid Consortium), Data Release 1, served by the NASA/IPAC Infrared Science Archive and by ESA
@@ -952,9 +952,10 @@ known_check:
   - 1,375 records posted on Zenodo in December 2026
   - Nine public projects on GitHub that search new survey data
   - 23,765 remarks in the forum of Space Warps, whose volunteers look for lenses in Euclid's pictures
-  - 'Not checked: SIMBAD (it did not answer), five catalogs on VizieR (four are missing in the copy that we could read, one gives no positions), and the lens lists of Li et al. (2026) and Ma et al. (2026)'
-  result: 809 of the 853 are on no list of rings that we could read. The other 44 were listed or noted first by Jacquart et al. (2026), volunteers of Space Warps, Buta (1995 and 2017), Faundez-Abans and de Oliveira-Abans (1998) and others, and on Skydex by green-notes (Peyton-1255); the best-known one is VII Zw 466 (Peyton-1867). J. West-Roberts also reported Peyton-1509 on Skydex. NED knows 781 of the galaxies under some name; for most of them what is new is the shape.
-reported_to: alphaXiv, 2026-12-26, version 2 of the same day (paper, not peer reviewed)
+  - SIMBAD, within 5 arcseconds of every find (December 26, 2026, through its copy at Harvard)
+  - 'Not checked: five catalogs on VizieR (four are missing in the copy that we could read, one gives no positions), and the lens lists of Li et al. (2026) and Ma et al. (2026)'
+  result: 809 of the 853 are on no list of rings that we could read. The other 44 were listed or noted first by Jacquart et al. (2026), volunteers of Space Warps, Buta (1995 and 2017), Faundez-Abans and de Oliveira-Abans (1998) and others, and on Skydex by green-notes (Peyton-1255); the best-known one is VII Zw 466 (Peyton-1867). J. West-Roberts also reported Peyton-1509 on Skydex. NED knows 784 of the galaxies under some name; for most of them what is new is the shape.
+reported_to: alphaXiv, 2026-12-26, version 3 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -975,3 +976,4 @@ The neighbors fit the old idea that collisions make rings with a displaced core,
 ## Corrections
 - 2026-12-26: first posted.
 - 2026-12-26: compared with the list of Simon (2026), too; none of the 853 is on it. The entry says more exactly which catalogs could not be read. No ring and no number changed.
+- 2026-12-27: the redshift of Peyton-1377 is marked as one from a spectrum (Fleenor et al. 2006), so 68 and not 67 come from one. Peyton-1409, 1460 and 1776 have a name in NED, which our program had missed, so NED knows 784 and not 781. SIMBAD has answered now and names nobody who had one of them first and is not credited here. No ring and no size changed.

@@ -3,7 +3,7 @@ id: peyton-survey-4-euclid-bent-galaxies
 name: Peyton-1051 (EUCL J062016.44-435936.3)
 batch_count: 504
 short_description: A question mark made of galaxies, and 503 more galaxies bent into hooks, loops, bows and S shapes
-claim: '504 candidate interacting or disturbed galaxies in Euclid DR1, alone, in pairs or in small groups, picked by an AI model for their bent light: hooks, S shapes, corners, loops, bows, fans and chains. The shapes are 56 kpc long at the median, at a median redshift of 0.28 (mostly photometric), and 36 are longer than 100 kpc. 480 of the 504 are on no list of interacting or peculiar galaxies that we could find; the other 24 are credited in the catalog.'
+claim: '504 candidate interacting or disturbed galaxies in Euclid DR1, alone, in pairs or in small groups, picked by an AI model for their bent light: hooks, S shapes, corners, loops, bows, fans and chains. The shapes are 56 kpc long at the median, at a median redshift of 0.28 (mostly photometric), and 35 are 100 kpc long or longer. 480 of the 504 are on no list of interacting or peculiar galaxies that we could find; the other 24 are credited in the catalog.'
 claim_type: new discovery
 status: candidate
 kind: interacting-galaxies
@@ -73,7 +73,7 @@ summary_rows:
   value: 24 of the 504
   dim: credited one by one in the catalog, columns listed_before and listed_by
 - label: paper
-  value: alphaXiv 2612.peyton-survey-4-euclid-bent-galaxies, version 5
+  value: alphaXiv 2612.peyton-survey-4-euclid-bent-galaxies, version 6
   dim: not peer reviewed · written by Claude, an AI model
 viewer_data:
   export_pill: 504 galaxies · Euclid DR1
@@ -468,7 +468,7 @@ viewer_data:
       - [0.53, 65.0]
       - [0.0706, 75.0]
       - [0.5386, 71.0]
-      - [0.11, 65.0]
+      - [0.159, 88.0]
       - [0.1194, 28.0]
       - [0.1191, 50.0]
       - [0.1481, 64.0]
@@ -580,7 +580,7 @@ reproduce:
     label: Colors, pictures and the rule that settles the shape
   - path: findings/code/peyton-survey-4-euclid-bent-galaxies/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/91f9f906c80a1294e5eaf218547c985372fc1523/data_release_4
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_4
   data_inputs: 'Public archive: Euclid Data Release 1 mosaics, shape scores, merged catalog and photometric redshifts at the NASA/IPAC Infrared Science Archive (also on Amazon S3, bucket nasa-irsa-euclid-dr1); other redshifts from NED and DESI Data Release 1'
 credit:
   observed_by: Euclid (ESA and the Euclid Consortium), Data Release 1, served by the NASA/IPAC Infrared Science Archive
@@ -599,9 +599,10 @@ known_check:
   - Two collections of known and suspected gravitational lenses with 29,246 and 32,838 entries
   - All Skydex findings up to 2026-12-24
   - The forum of Space Warps, whose volunteers look for lenses in Euclid's pictures
-  - 'Not checked: SIMBAD (it did not answer), 11 catalogs on VizieR (eight are missing in the copies that we could read, three give no positions), and the tables of Guerrette et al. (2026), Li et al. (2026) and Ma et al. (2026), which we could not open'
+  - SIMBAD, within 5 arcseconds of every find (December 26, 2026, through its copy at Harvard)
+  - 'Not checked: 11 catalogs on VizieR (eight are missing in the copies that we could read, three give no positions), and the tables of Guerrette et al. (2026), Li et al. (2026) and Ma et al. (2026), which we could not open'
   result: 480 of the 504 are on no list of interacting, peculiar or otherwise special galaxies that we could read. Most of these are in older catalogs under a plain name; as far as we could check, nobody had noted their shape. The other 24 are credited in the catalog, for example ESO 202-IG 045 (Peyton-906), VII Zw 574 (Peyton-1111), Peyton-838 (Derek Gathright, December 23, 2026) and Peyton-665, 770 and 1114 (volunteers of Space Warps). A blue arc that we found in the same round, Peyton-757, is left out of this batch because Jacobs et al. (2019) and Ma et al. (2026) had listed it first.
-reported_to: alphaXiv, 2026-12-24, version 5 on 2026-12-26 (paper, not peer reviewed)
+reported_to: alphaXiv, 2026-12-24, version 6 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -624,3 +625,4 @@ A bent shape is no proof of an encounter: gas from outside or a lopsided spiral 
 - 2026-12-25: credit added for four galaxies that others had noted first (Peyton-665, 770 and 1114 in the forum of Space Warps, Peyton-838 by Derek Gathright), so 24 and not 20 are credited; ten redshifts from spectra or from SPHEREx, and exact lengths for 22 galaxies. The largest change is Peyton-1072, from 108 to 139 kpc.
 - 2026-12-26: redshifts from Euclid's own spectra for eleven galaxies (Peyton-648, 655, 676, 691, 696, 790, 795, 830, 849, 886 and 985), with the lengths that follow. The largest change is Peyton-849, from 139 to 71 kpc.
 - 2026-12-26: we had said that we found no list of the strangely shaped galaxies in this release. Simon (2026) has one, of 236 odd objects; none of our finds is on it. We had also named the cluster lenses of Ma et al. (2026) among the lists that we compared with. Our records do not show how, so that is gone. The entry says more exactly which catalogs could not be read. No galaxy and no number changed by this.
+- 2026-12-27: Peyton-1057 is IRAS 09244+7405, a known active galaxy, and its redshift comes from a spectrum: 0.159 (Mickaelian 2004) and not 0.11. So it is 88 kpc long and not 65. Peyton-790, 939 and 1057 have a name in NED, which our program had missed. The entry had said that 36 shapes are longer than 100 kpc; in our table 35 are 100 kpc long or longer. SIMBAD has answered now and names nobody who had one of them first and is not credited here. No shape changed.

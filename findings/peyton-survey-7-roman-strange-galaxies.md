@@ -3,7 +3,7 @@ id: peyton-survey-7-roman-strange-galaxies
 name: Peyton-3285 (Roman J222825.74-082938.3)
 batch_count: 1302
 short_description: Three bright spots and two curved tails draw a giant S, and 1,301 more strangely shaped galaxies seen by Roman
-claim: '1,302 candidate interacting or disturbed galaxies, alone, in pairs or in small groups, in the first public pictures of the Roman Space Telescope: hooks, corners, S shapes, tails, bows, chains, loops, rings, fans and shells. A neural network ranked 365,375 galaxies in commissioning mosaics, an AI model looked at the best 3,266, and a galaxy stayed only if two separate looks called its shape strange and a third did not take that back. The shapes are 5.4 arcsec or 40 kpc long at the median, at a median redshift of 0.74, nearly always photometric. 37 had been listed or noted by others, and the catalog credits each. Peyton-2686 may be a gravitational lens that is on none of the lists that we compared.'
+claim: '1,302 candidate interacting or disturbed galaxies, alone, in pairs or in small groups, in the first public pictures of the Roman Space Telescope: hooks, corners, S shapes, tails, bows, chains, loops, rings, fans and shells. A neural network ranked 365,375 galaxies in commissioning mosaics, an AI model looked at the best 3,266, and a galaxy stayed only if two separate looks called its shape strange and a third did not take that back. The shapes are 5.4 arcsec or 40 kpc long at the median, at a median redshift of 0.74, nearly always photometric. 40 had been listed or noted by others, and the catalog credits each. Peyton-2686 may be a gravitational lens that is on none of the lists that we compared.'
 claim_type: new discovery
 status: candidate
 kind: interacting-galaxies
@@ -77,7 +77,7 @@ summary_rows:
   value: Peyton-2841, a ring 3.3" long around a point as sharp as a star, G = 20.7 in Gaia
   dim: an active nucleus, or a star of our galaxy in front
 - label: already listed
-  value: 37 of the 1,302
+  value: 40 of the 1,302
   dim: credited one by one in the catalog, columns listed_before and listed_by
 - label: paper
   value: alphaXiv 2612.peyton-survey-7-roman-strange-galaxies
@@ -900,7 +900,7 @@ reproduce:
     label: Cuts the galaxies out of the Roman mosaics
   - path: findings/code/peyton-survey-7-roman-strange-galaxies/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/ad5af0d05a06da4ae580895b519e18c2fc7bf85b/data_release_7
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_7
   data_inputs: 'Public archives: Roman Wide Field Instrument commissioning mosaics and source catalogs at the Space Telescope Science Institute (MAST); redshifts from Legacy Surveys Data Release 9 (Zhou et al. 2021), DESI Data Release 1, SDSS and NED; stars from Gaia'
 credit:
   observed_by: Nancy Grace Roman Space Telescope (NASA), Wide Field Instrument, commissioning programs; served by the Space Telescope Science Institute
@@ -914,13 +914,14 @@ known_check:
   date: '2026-12-26'
   sources:
   - NED, and 56 catalogs on VizieR, among them lists of interacting, merging, peculiar and ring galaxies, of galaxy groups and of tidal tails
-  - Two collections of known and suspected gravitational lenses with 52,592 and 32,838 entries (the second is lenscat)
+  - lenscat, a collection of 32,838 known and suspected gravitational lenses
+  - The list of Euclid's lens team with all its grades, 29,246 entries (ECLIPSE A and the list from 2025), checked on December 27
   - 'Possible lenses in the same Roman pictures: Lines (2026) and Nagam & Kelly (2026)'
-  - 'The forum of Galaxy Zoo: Roman, whose volunteers sort the galaxies of one of these fields'
+  - 'The forums of Galaxy Zoo: Roman, whose volunteers sort the galaxies of one of these fields, and of Space Warps'
   - All Skydex findings as of 2026-12-26, and our own earlier finds
   - 'Not checked: SIMBAD, five catalogs on VizieR that gave no data, those merging pairs of @pmcao et al. on Skydex whose positions we could not read, and the part of the JHMW ring atlas (Jacquart et al. 2026) outside Euclid DR1'
-  result: '1,265 of the 1,302 are on no list of strange galaxies, mergers or possible lenses that we could read. The other 37 were listed or noted first by Zwicky (1971), Hwang & Chang (2009), McConnachie et al. (2009), Shi et al. (2024), the Euclid lens team (Xu et al. 2026), Lines (2026), Nagam & Kelly (2026), volunteers of Galaxy Zoo: Roman, and on Skydex by @pmcao, Anna Cao and Alex Cao (Peyton-2976) and Andrew Montague (Peyton-3132). NED has an entry within 4 arcseconds for 825 of the galaxies, mostly without a word on the shape.'
-reported_to: alphaXiv, 2026-12-26 (paper, not peer reviewed)
+  result: '1,262 of the 1,302 are on no list of strange galaxies, mergers or possible lenses that we could read. The other 40 were listed or noted first by Zwicky (1971), Hwang & Chang (2009), McConnachie et al. (2009), Shi et al. (2024), the Euclid lens team (Xu et al. 2026), Lines (2026), Nagam & Kelly (2026), volunteers of Galaxy Zoo: Roman and Space Warps (nilium and graham_d for Peyton-3026), and on Skydex by @pmcao, Anna Cao and Alex Cao (Peyton-2111, 2764, 2904 and 2976) and Andrew Montague (Peyton-3132). NED has an entry within 4 arcseconds for 825 of the galaxies, mostly without a word on the shape.'
+reported_to: alphaXiv, 2026-12-26, version 2 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -940,3 +941,4 @@ A strange shape is no proof of an encounter, because galaxies at different dista
 
 ## Corrections
 - 2026-12-26: first posted.
+- 2026-12-27: credit added for four galaxies. @pmcao, Anna Cao and Alex Cao had described the shapes of Peyton-2111, 2764 and 2904 on Skydex on 2026-12-12, and nilium and graham_d had noted Peyton-3026 as a possible lens in the forum of Space Warps in 2024. So 40 and not 37 were listed or noted before. We had also named a collection of 52,592 lenses among the lists that we compared with. That was the wrong file, a list of microlensing events; lenscat and the lens lists on VizieR were compared, and now the list of Euclid's lens team as well, which has only Peyton-3026 of our finds. The table tells of two bright spots in the middle of Peyton-2444. No shape and no length changed.
