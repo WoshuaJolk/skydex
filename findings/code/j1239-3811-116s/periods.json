@@ -100,7 +100,23 @@
           "role": "within the same Gaia visits",
           "period_s": "115.673603818"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "6153492553711905152",
+        "trial_min": "1.92789332463",
+        "ls_frequency_cpd": 8.717418,
+        "ls_min": 165.186526561,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 18.835392,
+        "hybrid_min": 76.451820063,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.134853,
+        "phot_g_scanangle_sig24": 1.8713185,
+        "astro_scanangle_sig35": 1.7803458,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.24113798
+      }
     }
   }
 }

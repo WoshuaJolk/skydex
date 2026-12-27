@@ -58,6 +58,22 @@
           }
         ],
         "prior_work": "Gentile Fusillo et al. listed a white dwarf candidate at this position. Here we measure how the 115-minute variation changes with colour."
+      },
+      "gaia_dr4_check": {
+        "source_id": "1816584798991898496",
+        "trial_min": "115.1147022",
+        "ls_frequency_cpd": 12.509195,
+        "ls_min": 115.11532117,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 12.509263,
+        "hybrid_min": 115.114695406,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 19.778582,
+        "phot_g_scanangle_sig24": 2.2474723,
+        "astro_scanangle_sig35": 1.7294179,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.095753655
       }
     }
   }

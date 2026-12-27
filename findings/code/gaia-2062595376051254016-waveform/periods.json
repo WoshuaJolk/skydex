@@ -151,6 +151,25 @@
             ]
           }
         }
+      },
+      "joint_period_s": 494.5904792,
+      "fitted_G_max_BJD_TDB": 2459000.00285534,
+      "timing_assumption": "ZTF HJD in UTC, approximate barycentric correction",
+      "gaia_dr4_check": {
+        "source_id": "2062595376051254016",
+        "trial_min": "8.24317465997",
+        "ls_frequency_cpd": 0.5369484,
+        "ls_min": 2681.821940432,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.5370034,
+        "hybrid_min": 2681.547267671,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.587074,
+        "phot_g_scanangle_sig24": 1.6794147,
+        "astro_scanangle_sig35": 2.6160698,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.11519196
       }
     }
   }

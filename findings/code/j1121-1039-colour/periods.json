@@ -53,6 +53,22 @@
           }
         ],
         "prior_work": "C012 lists 117.406375 minutes but the candidate failed its selection cuts. Here Gaia independently recovers the period and the ZTF colours show a persistent phase offset."
+      },
+      "gaia_dr4_check": {
+        "source_id": "3915674026806527616",
+        "trial_min": "117.4054584",
+        "ls_frequency_cpd": 0.28262192,
+        "ls_min": 5095.146193897,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.28260192,
+        "hybrid_min": 5095.50678212,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 18.103764,
+        "phot_g_scanangle_sig24": null,
+        "astro_scanangle_sig35": 2.8335276,
+        "scan_flag": "missing",
+        "phot_g_corr_ipd": 0.020085154
       }
     }
   }

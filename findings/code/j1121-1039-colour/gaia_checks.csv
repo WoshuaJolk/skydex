@@ -1,0 +1,2 @@
+source_id,trial_min,ls_frequency_cpd,ls_min,ls_match,hybrid_frequency_cpd,hybrid_min,hybrid_match,gaia_match,G_mag,phot_g_scanangle_sig24,astro_scanangle_sig35,scan_flag,phot_g_corr_ipd
+3915674026806527616,117.4054584,0.28262192,5095.146193897,different,0.28260192,5095.50678212,different,different,18.103764,,2.8335276,missing,0.020085154

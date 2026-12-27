@@ -23,7 +23,7 @@ def run(d):
    out['dim_phases']=((t[np.argsort(v)[:6]]*f)%1).tolist()
    out['omit_six_dim_pp']=float(2*np.hypot(*coeff[-2:]))
    out['omit_six_dim_phase']=float(np.arctan2(coeff[-1],coeff[-2])/(2*np.pi)%1)
-  if not start and omit==-1:
+  if not start:
    de=-y-z@np.linalg.lstsq(z/e[:,None],-y/e,rcond=None)[0]
    ls=LombScargle(t,de,e);freq=np.arange(8.,24.,1/(np.ptp(t)*10))
    pow=ls.power(freq,method='fast',assume_regular_frequency=True)

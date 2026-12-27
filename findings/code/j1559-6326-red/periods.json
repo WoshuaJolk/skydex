@@ -64,7 +64,23 @@
           "role": "TESS sector 66",
           "period_min": "88.008"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "5826156706494075520",
+        "trial_min": "88.003498402",
+        "ls_frequency_cpd": 16.362953,
+        "ls_min": 88.003675131,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 16.362988,
+        "hybrid_min": 88.003486894,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 19.36005,
+        "phot_g_scanangle_sig24": 3.469544,
+        "astro_scanangle_sig35": 2.0334132,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.010822895
+      }
     }
   }
 }
