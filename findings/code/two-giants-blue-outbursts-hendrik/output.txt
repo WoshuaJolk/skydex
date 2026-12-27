@@ -1,0 +1,34 @@
+===== giant-blue-outburst
+BP: 15.62 before (scatter 0.022, 145 points), 14.62 at the peak in 2019.85, 2.51 times brighter
+G: 15.03 before (scatter 0.019, 157 points), 14.26 at the peak in 2019.85, 2.04 times brighter
+RP: 14.27 before (scatter 0.021, 141 points), 13.68 at the peak in 2019.85, 1.73 times brighter
+Outburst in G: 2019.11 15.02, 2019.11 15.02, 2019.11 15.03, 2019.11 15.03, 2019.11 15.03, 2019.26 15.05, 2019.26 15.05, 2019.34 14.96, 2019.53 14.67, 2019.53 14.65, 2019.58 14.65, 2019.58 14.66, 2019.58 14.65, 2019.58 14.66, 2019.58 14.66, 2019.58 14.66, 2019.62 14.60, 2019.62 14.59, 2019.62 14.59, 2019.62 14.59, 2019.62 14.58, 2019.62 14.58, 2019.78 14.44, 2019.78 14.45, 2019.85 14.26, 2019.93 14.48, 2020.03 14.69, 2020.03 14.69
+extra light in 2019.53: BP-RP 0.50 (star 1.35)
+extra light in 2019.58: BP-RP 0.51 (star 1.35)
+extra light in 2019.58: BP-RP 0.45 (star 1.35)
+extra light in 2019.58: BP-RP 0.45 (star 1.35)
+extra light in 2019.58: BP-RP 0.48 (star 1.35)
+extra light in 2019.58: BP-RP 0.51 (star 1.35)
+extra light in 2019.62: BP-RP 0.56 (star 1.35)
+extra light in 2019.62: BP-RP 0.56 (star 1.35)
+extra light in 2019.62: BP-RP 0.48 (star 1.35)
+extra light in 2019.62: BP-RP 0.55 (star 1.35)
+extra light in 2019.62: BP-RP 0.54 (star 1.35)
+extra light in 2019.62: BP-RP 0.80 (star 1.35)
+extra light in 2019.78: BP-RP 0.60 (star 1.35)
+extra light in 2019.85: BP-RP 0.56 (star 1.35)
+extra light in 2020.03: BP-RP 0.77 (star 1.35)
+extra light in 2020.03: BP-RP 0.75 (star 1.35)
+SkyMapper u: 2014.21:0.76+-0.09 2014.99:1.00+-0.05 2015.07:0.82+-0.05 2015.90:1.23+-0.26 2018.00:0.90+-0.29 2018.01:0.80+-0.02 2019.04:1.02+-0.06 2019.87:4.41+-0.13 2019.94:3.12+-0.13 2019.94:3.28+-0.17 2021.13:1.06+-0.05 2021.13:0.92+-0.09
+SkyMapper g: 2014.26:1.12+-0.13 2014.99:0.95+-0.18 2015.90:1.00+-0.13 2016.22:1.07+-0.15 2018.01:1.12+-0.13 2018.12:1.00+-0.05 2019.13:0.96+-0.08 2019.87:2.38+-0.07 2019.94:1.82+-0.13 2021.15:0.98+-0.14
+SkyMapper z: 2014.26:0.92+-0.15 2014.99:0.95+-0.15 2015.90:0.93+-0.06 2016.22:0.99+-0.10 2016.84:1.01+-0.09 2018.12:1.08+-0.18 2019.13:0.88+-0.05 2019.13:0.94+-0.11 2019.29:0.91+-0.14 2019.87:1.64+-0.20 2019.94:1.36+-0.09 2021.15:0.94+-0.08
+===== symbiotic-outburst
+Gaia g: 14.96 before September 2018, 14.58 in October 2018, 13.03 in early 2019, 13.46 in late 2019
+Gaia bp: 17.84 before September 2018, 16.55 in October 2018, 14.35 in early 2019, 14.53 in late 2019
+Gaia rp: 13.29 before September 2018, 13.08 in October 2018, 11.80 in early 2019, 12.23 in late 2019
+SkyMapper u (April 2019 = 1): before 0.01 (5 images); after: 2019.26: 1.00, 2020.50: 1.03
+SkyMapper v (April 2019 = 1): before 0.01 (5 images); after: 2019.26: 1.00, 2020.50: 1.22
+SkyMapper g (before = 1): before 0.97 (17 images); after: 2019.26: 37.37
+SkyMapper r (before = 1): before 1.00 (18 images); after: 2019.26: 23.57
+SkyMapper i (before = 1): before 1.00 (20 images); after: 2019.26: 5.61, 2020.67: 4.91, 2021.56: 1.64, 2021.57: 1.66
+SkyMapper z (before = 1): before 1.02 (21 images); after: 2019.26: 2.27, 2021.57: 1.15
