@@ -1,0 +1,31 @@
+name,list,redshift,euclid_IE,euclid_sep_arcsec,ground_sep_arcsec,ground_to_euclid_source_arcsec,ground_type,ground_r_mag,survey,picture_check,in_ground_catalogue,gaia_star_at_place,supernova_brightest_mag,supernova_abs_mag,note
+2016bij,main,0.07,22.29,0.31,0.35,0.04,REX,22.31,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.4,-19.1,
+2016eif,main,0.07,21.84,0.34,0.35,0.05,SER,21.5,Legacy Surveys DR10,galaxy in the catalogue,yes,,18.4,-19.1,
+2016itl,main,0.043,,,,,,,Legacy Surveys DR10,nothing,,yes,17.9,-18.5,
+2017hef,main,0.07,25.86,0.3,0.02,0.28,REX,25.48,Legacy Surveys DR10,possible host,supernova light,,18.0,-19.5,"ground entry is supernova light (g 24.3; r 25.5; z 22.8), not the Euclid source"
+2017iyk,main,0.07,,,4.26,,REX,24.24,Legacy Surveys DR10,nothing,,,17.8,-19.7,
+2018fnc,main,0.08,21.51,3.21,3.07,0.26,EXP,21.3,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.64,-19.2,
+2018imq,main,0.066,22.53,0.98,0.39,0.61,REX,21.17,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.5,-18.9,ground r is mostly supernova light; the host is seen in g (23.3) and z (23.1)
+2018jjf,main,0.077,21.03,1.05,1.06,0.01,SER,20.96,Legacy Surveys DR10,galaxy in the catalogue,yes,,18.8,-18.9,
+2019mdw,main,0.08,22.37,0.43,0.33,0.1,EXP,22.37,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.8,-19.0,
+2020acqv,main,0.08,,,1.03,,DEV,21.39,Legacy Surveys DR9,galaxy seen in the picture,yes,,19.0,-18.8,match judged by eye
+2020adrp,main,0.06,,,6.81,,SER,20.47,Legacy Surveys DR10,galaxy seen in the picture,yes,,18.7,-18.4,match judged by eye
+2020kfb,main,0.072,21.06,0.17,0.2,0.04,EXP,21.09,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.5,-19.1,
+2021aaga,main,0.04,,,,,,,Legacy Surveys DR10,nothing,,,17.4,-18.8,
+2021htw,main,0.08,,,0.38,,PSF,22.05,Legacy Surveys DR10,galaxy seen in the picture,yes,,18.0,-19.8,match judged by eye
+2021kcu,main,0.053,21.01,0.74,0.71,0.06,EXP,20.92,Legacy Surveys DR9,galaxy in the catalogue,yes,,18.03,-18.8,
+2021ydu,main,0.074,,,3.51,,EXP,21.36,Legacy Surveys DR10,galaxy seen in the picture,yes,,19.3,-18.3,match judged by eye
+2022sqy,main,0.06,22.7,0.6,0.57,0.03,REX,22.52,Legacy Surveys DR10,galaxy in the catalogue,yes,,18.5,-18.6,
+2022ucm,main,0.08,21.01,0.39,0.37,0.02,REX,21.01,Legacy Surveys DR10,galaxy in the catalogue,yes,,18.7,-19.1,
+2023grm,main,0.027,,,,,,,Legacy Surveys DR9,nothing,,,16.6,-18.8,
+2023upt,main,0.06,22.9,0.36,0.36,0.03,EXP,22.85,Legacy Surveys DR10,galaxy in the catalogue,yes,,18.19,-19.0,
+iPTF14jem,second,0.03,,,,,,,Legacy Surveys DR10,nothing,,,,,
+2023uqu,second,0.04,21.36,1.92,2.12,0.23,EXP,21.41,Legacy Surveys DR9,galaxy in the catalogue,yes,,,,
+ASASSN-15ou,second,0.048,25.38,0.37,3.09,3.21,PSF,24.71,Legacy Surveys DR10,doubtful source,no,yes,,,
+SMT J03253351-5344190,second,0.059,22.31,0.65,0.54,0.13,DEV,22.31,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
+AT2019qam,second,0.06,21.23,0.68,0.66,0.04,SER,21.3,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
+OGLE-2013-SN-126,second,0.06,22.47,1.01,1.06,0.09,EXP,22.32,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
+CSS151120:044526-190158,second,0.073,21.44,1.6,1.69,0.11,EXP,21.91,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
+CSS130419:125840+654716,second,0.08,,,,,,,Legacy Surveys DR9,nothing,,,,,
+LSQ13dbx,second,0.08,23.41,0.51,0.58,0.14,REX,23.52,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
+2026ahzx,second,0.08,22.17,2.05,2.07,0.03,EXP,22.31,Legacy Surveys DR10,galaxy in the catalogue,yes,,,,
