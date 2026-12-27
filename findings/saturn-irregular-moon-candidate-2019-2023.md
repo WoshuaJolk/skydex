@@ -1,8 +1,8 @@
 ---
 id: saturn-irregular-moon-candidate-2019-2023
 name: Possible new moon of Saturn, seen from 2004 to 2023
-short_description: A faint dot circling Saturn backwards, found by adding up public telescope pictures from two telescopes
-  over nearly 19 years
+short_description: A faint dot circling Saturn backwards, found by adding up public pictures from two telescopes over nearly
+  19 years
 claim: Added-up images from CFHT and Subaru show an unlisted object of about magnitude 26.5 on 17 nights between December
   2004 and September 2023. One Saturn-centred orbit fits every measured position, with a 17.95 million km, e 0.100 and i
   165.7 degrees, so it is probably an irregular moon that has not been announced.
