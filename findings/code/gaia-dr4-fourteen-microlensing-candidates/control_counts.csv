@@ -1,0 +1,13 @@
+control,search,stars_tried,passed,note
+"ordinary stars, one for each listed star, median G within 0.75 mag of it (added 2026-12-27)",same search (strict cuts) on G alone,25762,0,"95% limit: 3.7. 6,453 of them are fainter than G 19.3. All sixteen listed stars that pass also pass on G alone"
+"ordinary neighbour stars, median G 15 to 20.5",same search (strict cuts) on G alone,2999,1,"Poisson 95% range: 0.025 to 5.6. The one star, 4064897309774270336, has two humps in 2017"
+listed stars upside down,same search (strict cuts),26016,0,"none in the less strict groups either"
+"random events of Gaia's own table",same search (strict cuts),200,16,"35 pass without the colour, height and fit-quality cuts"
+OGLE events Gaia saw but did not list,same search (strict cuts),122,0,"1 passes without the colour, height and fit-quality cuts"
+"OGLE (55), KMTNet (51) and MOA (2) events of 2015 to 2019 among the stars read, within 1 arcsec",same search (strict cuts),108,0,"12 reach the weakest grade; listed in published_events.csv"
+copies of 103 of these events planted in ordinary stars (added 2026-12-27),same search (strict cuts) on G alone,403,10,"about 2.6 per 106 events"
+ordinary neighbour stars,simpler one-hump filter,1203361,63,"15 of the 63 peak between 7 and 16 August 2017, all within 27 degrees of the Galactic centre"
+ordinary neighbour stars upside down,simpler one-hump filter,1203361,12,""
+listed stars,simpler one-hump filter,25907,121,"keeps nine of the fourteen candidates; rejects 2035137375254582400, 5337108026250594688, 5960661445686645504, 4323342293823804288 and 4532055950370810752"
+listed stars upside down,simpler one-hump filter,25907,2,""
+"stars within 1 arcmin of 5864420505757053184 with Ks 16 to 17 (added 2026-12-27)",height of its lens curve in Ks on the same nights,80,0,"none rises as much as the star (0.27); largest 0.19 +- 0.06, scatter 0.05"
