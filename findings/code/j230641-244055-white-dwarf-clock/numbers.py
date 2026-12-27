@@ -85,4 +85,4 @@ other = 1 / (F - 1 / 86164.0905)
 print(f"6. One flash fewer per turn of the Earth: {other:.4f} s. Published {published} +- 0.03 s, ours is {(published - 1 / F) / 0.03:.1f} of these errors away")
 
 page, page_error = -3.91, 0.33
-print(f"7. Our first page, visible light only: {page} +- {page_error}; the paper's {D * 1e17:.2f} lies {abs(page - D * 1e17) / page_error:.1f} of its errors away")
+print(f"7. Visible light only, first fit: {page} +- {page_error}; the common clock's {D * 1e17:.2f} lies {abs(page - D * 1e17) / page_error:.1f} of its errors away")
