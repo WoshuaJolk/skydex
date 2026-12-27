@@ -308,11 +308,11 @@ The distances come from the list HECATE and are good to a few percent at best.
 | Flares: a second agent measured 68 galaxies without names or our values | light in the same ones | Passed: all 17 with new light, none of the 51 others |
 | The same, place | at most 1.5 arcseconds from the center | **Missed** by two galaxies (1.9 and 1.8). They don't count |
 | The same, brightness | at most 0.30 magnitudes from ours | **Missed** by one (0.32), which is among the six too early to call |
-| Flares: 15,245 other galaxies, judged by 2020 | at most 2 that no list of flares has | Passed, just: 2. One is a real, known flare, one too early to call. Up to 40 false ones in the whole list stay possible |
+| Flares: 15,245 other galaxies, judged by 2020 | at most 2 that no list of flares has | Passed, just: two galaxies, as many as allowed. One is a real, known flare, the other too early to call. Up to 40 false ones in the whole list stay possible |
 | Flares: known ones that must be found | 9 to 15 of 16 | 9, the fewest allowed. 12.6 were foretold, so the true rate may be about 2.8 |
 | Flares: does the rate fit that of 2014 to 2018? | 1 to 13 cases | Fits, which says little with so wide a mark |
 | Changes: known ones, found in any class | 44 of 55 | Passed: 45. Only 20 count as a full change in both measurements |
-| Changes: 9,526 pairs of old spectra within two years | no change, and no hump of missing light, which can't exist | **Missed:** no change, but two such humps at one galaxy, from faulty data. We repaired the rule once, before the sample was opened. In the sample it found no such hump |
+| Changes: 9,526 pairs of old spectra within two years | no change, and no hump of missing light, which can't exist | **Missed at first:** no change, but two such humps where none was allowed, both at one galaxy and from one faulty spectrum of 29 December 2002. We repaired the rule once, before the sample was opened. After that there was none, neither here nor in the sample |
 | Changes, repaired rule: 5,917 pairs outside the sample | at most one false change | Passed: one change, probably a supernova of 2008 |
 | Changes: a second agent measured 87 nameless pairs by its own rule | only what it confirms counts | **Only 13 of our 21 stayed.** Of 21 ordinary galaxies none was called changed |
 | Changes: a third way, without model stars | none set | All 13 are there |
