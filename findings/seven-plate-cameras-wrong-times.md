@@ -46,7 +46,7 @@ summary_rows:
   dim: "381,782 of them with an hour; no picture was looked at"
 - label: The rest of the list
   value: "2.4 in 1,000 impossible"
-  dim: "340,110 plates with an hour"
+  dim: "340,110 plates with an hour; the test misses many clocks that are off by an hour or less"
 reproduce:
   command: python3 findings/code/seven-plate-cameras-wrong-times/numbers.py
   files:
@@ -63,7 +63,7 @@ reproduce:
   - path: findings/code/seven-plate-cameras-wrong-times/BAL080.csv
     label: Baldone 80 cm
   - path: findings/code/seven-plate-cameras-wrong-times/SON014B.csv
-    label: Sonneberg 14 cm (B)
+    label: Sonneberg 14 cm (B), times after its twin camera A; start or middle of the exposure still open
   - path: findings/code/seven-plate-cameras-wrong-times/MYK012.csv
     label: Mykolaiv 12 cm, planets only
   - path: findings/code/seven-plate-cameras-wrong-times/SIM012A.csv
@@ -75,7 +75,7 @@ reproduce:
   - path: findings/code/seven-plate-cameras-wrong-times/single_dates.csv
     label: 142 single plates for which one slip in the date fits
   - path: findings/code/seven-plate-cameras-wrong-times/cameras_checked.csv
-    label: All 93 cameras checked, so that nobody repeats them
+    label: All 93 cameras checked for impossible hours; the test misses many clocks that are off by an hour or less
   repo: null
   data_inputs: "Wide-Field Plate Database at the GAVO Data Center (dc.g-vo.org, wfpdb.main), read on 27 December 2026"
 credit:
@@ -117,9 +117,11 @@ Against it: we found the mix-ups after the search that we had planned, and that 
 
 For 7,832 plates the date changes, too. By luck 313 are off by less than a quarter of an hour.
 
+The corrected times of Sonneberg's 14 cm camera B follow its twin camera A. Whether A lists the start or the middle of the exposure is still open.
+
 **At Kvistaberg the place is off, too,** by about half a degree, in the south by up to four. The centers of the fields were moved from the coordinates of 1950 to those of 2000 twice, like the hours, and south of the equator the minutes were added instead of subtracted. Doing this again gives the listed center within 3 arcminutes for all 3,205 plates whose center of 1950 we know. The file `UPS100_places.csv` holds corrected centers.
 
-**The rest of the list is good.** Among the other 340,110 plates with an hour, 2.4 in 1,000 are impossible.
+In the rest of the list only 2.4 in 1,000 entries are impossible (340,110 plates with an hour). But this test misses small clock errors: with mistakes planted in whole years of a camera it found about 8 of 10 clocks that were two hours off, between 1 in 20 and 1 in 2 that were one hour off, and we didn't test smaller shifts. A first check on a tenth of the years suggests that 23 Sonneberg cameras list the middle of the exposure instead of its start, mostly 15 to 30 minutes off; the full test is running.
 
 **What stays unexplained:** 917 of the 10,071 impossible entries, 553 from 53 other cameras, 176 from Baldone, 133 from Konkoly, 55 from the other five.
 
@@ -168,7 +170,7 @@ The plan was read twice by an AI agent who wasn't involved, and frozen before th
 | Blind: Kvistaberg, Simeiz, Sonneberg 50 cm | 90 of 100 plates | Passed: 97.9, 100 and 99.6 of 100, against our tables of that time |
 | Blind: Mykolaiv, Saturn and Jupiter | 90 of 100 plates | **Missed:** 79 |
 | Blind: Sonneberg 14 cm, Konkoly, Baldone | none | Found again without a hint |
-| Blind: three good cameras | "right as listed" | Passed: no false alarm |
+| Blind: three cameras without a known error | "right as listed" | Passed: no false alarm |
 | Planned search: share of impossible entries | 1.7 to 15 in 1,000 | **Missed:** 26, because of these cameras |
 | Planned search: dates that one slip explains | 0.8 to 7 in 1,000 | **Missed:** 0.4 |
 | The same: false hits | at most 10 in 100 | Passed barely: 9.9. **Missed** for quieter cameras, which get no dates |
@@ -204,3 +206,7 @@ The plan was read twice by an AI agent who wasn't involved, and frozen before th
 [Wide-Field Plate Database](https://dc.g-vo.org/tableinfo/wfpdb.main), Institute of Astronomy, Sofia: M. Tsvetkov, K. Tsvetkova and colleagues. [Kvistaberg's plate archive](https://www.astro.uu.se/history/schmidtarchive/schmidtarchive_info.html), Uppsala. [Minor Planet Center](https://www.minorplanetcenter.net/). Kiso Observatory and Landessternwarte Heidelberg: their own plate lists.
 
 Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: We had called the rest of the list good. Our test can't show that.
