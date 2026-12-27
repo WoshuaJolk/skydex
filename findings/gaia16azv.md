@@ -1,11 +1,11 @@
 ---
 id: gaia16azv
-name: 'Gaia16azv: an untyped 2016 alert in the galaxy UGCA 127 was very probably a supernova'
-short_description: A faint red flash of 2016 was very probably a slowly rising supernova, hidden behind dust
-claim: "Gaia16azv = AT 2016exz, an alert of August 2016 with no type in the lists we searched, was very probably a supernova behind about 4 to 7 magnitudes of dust (A_V). It is projected on the outer disc of UGCA 127, 8.5 to 10 Mpc away. In the first week Gaia's per-visit spectra show calcium absorption shifted to the blue by several thousand km/s (3,000 to 9,000, depending on the model). Of 167 Gaia alerts with enough visits that are typed as supernovae, novae, cataclysmic variables or tidal disruptions, SN 2018hna, a hydrogen-rich (type II) supernova that rose slowly like SN 1987A, matches the light curve best by far, and its Gaia spectra behind dust fit too. A SkyMapper image of 31 October 2016 also shows the source. The light curve favours a supernova like SN 2018hna, but hydrogen is not seen securely and the first-week spectra fit type Ic supernovae as well, so the type stays open."
-claim_type: archival classification of a known transient
+name: 'Gaia16azv, a faint red source that appeared in 2016, shows calcium gas moving at thousands of km/s'
+short_description: Gaia's spectra of this faint red source show calcium gas coming toward us at 3,000 to 9,000 km/s; its type is open
+claim: "In the first week of Gaia16azv = AT 2016exz, an alert of August 2016 with no type in the lists we searched, Gaia's per-visit spectra show calcium absorption shifted to the blue by several thousand km/s (3,000 to 9,000, depending on the model). The source is projected on the outer disc of UGCA 127, 8.5 to 10 Mpc away. Of 167 Gaia alerts with enough visits that are typed as supernovae, novae, cataclysmic variables or tidal disruptions, SN 2018hna, a hydrogen-rich (type II) supernova that rose slowly like SN 1987A, matches the light curve best by far, and its Gaia spectra fit too when dimmed by 4.75 magnitudes of dust (A_V). A SkyMapper image of 31 October 2016 also shows the source. Hydrogen is not seen securely, and the first-week spectra fit type Ic supernovae as well, so the type stays open."
+claim_type: 'measurement: archival spectra and light curve of a known transient, type open'
 status: candidate
-kind: probable supernova, type open
+kind: untyped transient with fast calcium gas
 uat:
 - Supernovae
 - Core-collapse supernovae
@@ -94,7 +94,7 @@ reproduce:
 credit:
   observed_by: ESA Gaia (DPAC and the Gaia Photometric Science Alerts team, who found the event); SkyMapper; NASA WISE and NEOWISE; Pan-STARRS1; DECam
   measured_by: Haden Wasserbaech, working with Claude AI agents
-  found_by: Gaia Photometric Science Alerts (triggered on 2 August 2016, published on 12 August; discovery report by A. Delgado et al.). Identified as a probable supernova by Haden Wasserbaech, working with Claude AI agents.
+  found_by: Gaia Photometric Science Alerts (triggered on 2 August 2016, published on 12 August; discovery report by A. Delgado et al.). The fast calcium gas was found, and the event compared with supernovae, by Haden Wasserbaech, working with Claude AI agents.
 data:
   survey: Gaia DR4; SkyMapper; WISE; Pan-STARRS1; DECam
   release: Gaia DR4 epoch photometry, per-visit BP/RP spectra and science alerts; SkyMapper DR4 images; unWISE Time-Domain Catalog (2010 to 2020); Pan-STARRS1 DR1 picture and catalogue; NOIRLab Source Catalog DR2
@@ -113,10 +113,10 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-In August 2016 the Gaia satellite reported a faint red source in the outskirts of the galaxy UGCA 127, about 30 million light-years away. We found no type for it and no paper on it. Gaia's small spectra, public since December 2026, show calcium gas rushing toward us at thousands of kilometres per second: very probably an exploded star, dimmed by dust.
+In August 2016 the Gaia satellite reported a faint red source in the outskirts of the galaxy UGCA 127, about 30 million light-years away. We found no type for it and no paper on it. Gaia's small spectra, public since December 2026, show calcium gas rushing toward us at thousands of kilometres per second. Of what we tested, an exploded star dimmed by dust fits best, but its type is open.
 
 ## Method
-We compared Gaia's brightness and spectra from 12 visits (days 0 to 255) with typed Gaia alerts and supernova templates, dimmed by dust. Two more AI agents repeated the work with their own code, one without knowing our result. Both find a slowly rising supernova behind dust.
+We compared Gaia's brightness and spectra from 12 visits (days 0 to 255) with typed Gaia alerts and supernova templates, dimmed by dust. Two more AI agents repeated the work with their own code, one without knowing our result. Both found that a slowly rising supernova behind dust fits best.
 
 ## Results
 **Calcium.** The five spectra of the first week together lose 0.29 ± 0.04 of the light on the blue side of the calcium lines near 855 nm. The calcium glow stays to day 255.
@@ -147,3 +147,6 @@ We compared Gaia's brightness and spectra from 12 visits (days 0 to 255) with ty
 
 ## Earlier work
 SN 2018hna: Singh et al. (arXiv:1908.07807). Red novae: Blagorodnova et al. (arXiv:2102.05662), Pastorello et al. (arXiv:1906.00811). Templates: Vincenzi et al. (arXiv:1908.05228). Dust in our Galaxy: Schlegel et al. 1998, Schlafly and Finkbeiner 2011.
+
+## Corrections
+- 2026-12-27: The title, short description and claim now lead with the measured calcium gas; before, they called the event very probably a supernova. A supernova behind dust still fits best of what we tested; the text says so, and the claim now gives only the match with other Gaia alerts. The measurements are unchanged.

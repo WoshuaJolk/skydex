@@ -1,8 +1,8 @@
 ---
 id: tess-chime-fast-radio-bursts-no-light
 name: 'No convincing visible flash with fast radio bursts that went off while TESS was watching'
-short_description: 'TESS was exposing during 373 CHIME radio bursts: at most about 1 in 20 came with a flash of magnitude 15.5'
-claim: 'For 373 fast radio bursts of the second CHIME/FRB catalogue (November 2018 to January 2023) we searched the TESS full-frame picture that was being exposed when the burst arrived, over the part of the CHIME position map that we could read. In the largest search, star-like flashes are about as common there as in pictures without a burst (6 against 4.5 expected). Three separately written searches, of 315 to 357 of these bursts each, limit the share of bursts with a flash of TESS magnitude 15.5 or brighter, averaged over that one picture (200 seconds to 30 minutes), to between 2.5% and 4.4% (95% confidence), or 6.4% with our most pessimistic reading of the maps. The limits do not cover flashes shorter than a few seconds or light that goes on into the next pictures. Tingay & Yang (2019) made the first such TESS search, for FRB 181228; Tingay (2022) searched TESS pictures for repeated flares of FRB 20180916B.'
+short_description: 'At most about 1 in 20 of 373 radio bursts had light of magnitude 15.5 or brighter, averaged over one TESS picture'
+claim: 'For 373 fast radio bursts of the second CHIME/FRB catalogue (November 2018 to January 2023) we searched the TESS full-frame picture that was being exposed when the burst arrived, over the part of the CHIME position map that we could read. In the largest search, star-like flashes are about as common there as in pictures without a burst (6 against 4.5 expected). Three separately written searches, of 315 to 357 of these bursts each, limit the share of bursts with a flash of TESS magnitude 15.5 or brighter, averaged over that one picture (200 seconds to 30 minutes), to between 2.5% and 4.4% (95% confidence), or 6.4% with our most pessimistic reading of the maps. The limits do not cover flashes shorter than a few seconds or light that goes on into the next pictures. Tingay & Yang (2019) made the first such TESS search, for FRB 181228; Tingay (2022) searched TESS pictures for repeated flares of FRB 20180916B. Chen et al. (2020) and Chasovnikov et al. (2025) set far stricter limits on the average light-to-radio energy, without matching pictures to single bursts.'
 claim_type: null-result
 kind: archival-survey
 uat:
@@ -22,7 +22,7 @@ identifiers:
 - CHIME/FRB Catalog 2
 - TESS full-frame images, sectors 5 to 60
 summary_rows:
-- label: Bursts with a flash of magnitude 15.5 or brighter
+- label: Bursts with light averaging magnitude 15.5 or brighter
   value: at most 2.5 to 4.4%
   dim: three searches, 95%; 6.4% with the most pessimistic map reading
 - label: Star-like flashes
@@ -87,7 +87,7 @@ Fast radio bursts are millisecond flashes of radio waves, mostly from distant ga
 Tingay & Yang (2019) searched TESS pictures for FRB 181228 and foresaw using TESS with CHIME. Tingay (2022) looked in TESS pictures for repeated flares, of about 1,000 seconds or longer, from the repeating source FRB 20180916B. Larger telescopes go far deeper on single sources (Hiramatsu et al. 2023; Kilpatrick et al. 2024). For bursts as a population, Chen et al. (2020, best from Gaia) and Chasovnikov et al. (2025, twenty years of MASTER telescope pictures) combined wide-field surveys with average burst rates, without matching pictures to single bursts. Their limits on the ratio of light to radio energy are far stricter than ours.
 
 ## Results
-Flashes of about TESS magnitude 15.5 or brighter:
+Flashes of about TESS magnitude 15.5 or brighter, averaged over the picture (200 seconds to 30 minutes):
 
 | Search | Bursts | Flashes with the burst | Expected by chance | Share with a flash (95%) |
 |---|---|---|---|---|
@@ -115,3 +115,6 @@ At the exactly known places of 14 sources (36 bursts, 11 of them not among the 3
 
 ## Catalogue positions
 The position listed in the catalogue covers only one patch of the map, as the CHIME/FRB paper warns: 35 of the 119 bursts lie 0.9 to 3.3 degrees from it.
+
+## Corrections
+- 2026-12-27: The short description now says that magnitude 15.5 is an average over the picture; a short flash would have to be much brighter. The claim now names the far stricter limits of Chen et al. (2020) and Chasovnikov et al. (2025), which the page named only further down. The measurements are unchanged.

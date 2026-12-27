@@ -1,10 +1,10 @@
 ---
 id: gaia-afterglow-190205
-name: 'A light that Gaia saw fade within hours on 5 February 2019, probably the afterglow of a gamma-ray burst'
-short_description: Gaia probably caught the afterglow of a 2019 gamma-ray burst for which we found no published position
-claim: 'Candidate: Gaia DR4 1893517047765503872, a point of light that faded from G 18.4 to 20.5 within 6 hours on 2019-02-05 at a place blank to r about 24.3, is probably the optical afterglow of the gamma-ray burst that Konus-Wind and INTEGRAL recorded at 06:55:23 UT that day, 1.07 hours before Gaia first saw the light. Mars Odyssey counts show a weak signal (about 4 sigma, searched for with the shape of the burst) within about 1 s of the arrival time that the Gaia position demands, out of a possible range of 777 s either way. We found no published position for this burst. There is no spectrum, distance or X-ray detection.'
-claim_type: 'candidate: optical afterglow of a gamma-ray burst, found in archive data (no prior report found as of 2026-12-26)'
-kind: gamma-ray burst afterglow
+name: 'A light that faded by 2.2 magnitudes in six hours, first seen by Gaia an hour after a gamma-ray burst'
+short_description: A light first seen 64 minutes after a gamma-ray burst in February 2019, where deep images show nothing to r 24.3
+claim: 'On 2019-02-05 Gaia DR4 1893517047765503872, a point of light at a place blank to r about 24.3, faded from G 18.36 to 20.51 in 6 hours. Gaia first saw it 1.07 hours after a gamma-ray burst that Konus-Wind and INTEGRAL had recorded at 06:55:23 UT. Mars Odyssey counts show a weak signal (about 4 sigma, searched for with the shape of the burst) within about 1 s of the arrival time that the Gaia position demands, out of a possible range of 777 s either way. The chance that an unrelated burst fits this well is 1 in 2,400 to 4,500 for the four fading sources we checked; this does not count that we picked this source by hand. Whether the light belongs to the burst is open: a single power law counted from the burst does not fit the fade, and a rare giant flare of an unseen red dwarf is not excluded. We found no published position for this burst. There is no spectrum, distance or X-ray detection.'
+claim_type: 'measurement: fast fading light found in archive data (no prior report found as of 2026-12-26)'
+kind: fast fading transient
 uat:
 - Gamma-ray bursts
 - Transient sources
@@ -88,10 +88,10 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-On 5 February 2019 the Gaia satellite recorded a point of light that faded by 2.2 magnitudes in six hours, where deep images show nothing. Sixty-four minutes before Gaia first saw it, other spacecraft had recorded a gamma-ray burst from an unknown direction. A spacecraft orbiting Mars recorded a weak signal at the moment when a burst from this point should have reached it. The light is probably the burst's afterglow.
+On 5 February 2019 the Gaia satellite recorded a point of light that faded by 2.2 magnitudes in six hours, where deep images show nothing. Sixty-four minutes before Gaia first saw it, other spacecraft had recorded a gamma-ray burst from an unknown direction. A spacecraft orbiting Mars recorded a weak signal at the moment when a burst from this point should have reached it. The light may be the burst's afterglow, but this is not proven: a rare giant flare of a red dwarf too faint to see is not ruled out.
 
 ## Introduction
-Gaia was expected to record fewer than ten such afterglows in five years ([Japelj and Gomboc 2011](https://arxiv.org/abs/1107.2858)). Mars Odyssey has long timed bursts ([Hurley et al. 2006](https://arxiv.org/abs/astro-ph/0508379)).
+Gaia was expected to record fewer than ten afterglows of gamma-ray bursts in five years ([Japelj and Gomboc 2011](https://arxiv.org/abs/1107.2858)). Mars Odyssey has long timed bursts ([Hurley et al. 2006](https://arxiv.org/abs/astro-ph/0508379)).
 
 ## Methods
 Before opening the Mars data we computed the arrival time that the Gaia position demands, then searched for the Konus-Wind burst shape at every possible delay. A second analysis, not told the result, found the same delay.
@@ -119,3 +119,6 @@ Before opening the Mars data we computed the arrival time that the Gaia position
 - Unrelated peaks are as high: one of 5.8 sigma on a control day, and a few on 5 February at times that no direction of the burst allows. We chose two time windows before opening the data: 0.02% of other windows that day are as high as the 16 s one, but 3% are as high as the 24 s one. What counts is the match in both time and strength.
 - We picked this source by hand, then found the burst; the chance above leaves that choice out. Our wider search found no excess of fading sources or of such pairs.
 - No host is certain: a galaxy of r 22.5 lies 2.6 arcsec away, as at 2 to 7% of random places.
+
+## Corrections
+- 2026-12-27: Title, short description and claim no longer call the light probably the afterglow of the burst; whether the two belong together is left open. The claim now gives the chance of an unrelated burst and says that a single power law from the burst does not fit the fade. The measurements are unchanged.

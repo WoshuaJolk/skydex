@@ -1,13 +1,12 @@
 ---
 id: cool-waves-on-schedule
-name: 'Seven cool white dwarfs that brighten and fade every 3 to 71 minutes, on schedule in surveys not used to find them'
-short_description: Seven cool white dwarfs vary every 3 to 71 minutes; surveys not used to find the waves show them on schedule
-claim: 'Candidate periods for seven cool white dwarfs (about 7,000 to 8,850 K by catalogue estimates), out of twelve tested. Period, moment and shape were fixed with Gaia DR4 and, for six stars, ZTF green and red light. Survey data that did not help to find the waves (ATLAS, DECam, TESS, Pan-STARRS and ZTF i band), taken together, match the whole light curve predicted for each star, in period, moment and shape: at 3.9 to 4.3 sigma for WDJ0134-3946 (699.707 s) and at 4.8 to 8.2 sigma for each of the others. For WDJ0744+6004 this needs the full cycle of two unequal waves; its 677.94 s wave alone reaches 2.9 sigma. Which survey shows which star differs. None of 2,000 random schedules per star does as well. In four stars the full cycle is probably twice the wave. Fast rotation is the likely cause but is not shown. For five of the seven, a public table by Bustabad Alonso (2026) already holds the full cycle or a one-day copy of the wave, without marking the star as variable.'
-claim_type: 'candidate: periods of catalogued stars (no earlier claim found as of 2026-12-26)'
-kind: periodic cool white dwarfs, probable fast rotators
+name: 'Three cool white dwarfs that vary every 3 to 41 minutes, on schedule in surveys not used to find them'
+short_description: Surveys not used in the search show the waves of three cool white dwarfs on time, and of four more less clearly
+claim: 'Periods of seven cool white dwarfs (about 7,000 to 8,850 K by catalogue estimates), out of twelve tested: three firm, four candidates. Period, moment and shape were fixed with Gaia DR4 and, for six stars, ZTF green and red light, and then tested in survey data that did not help to find the waves (ATLAS, DECam, TESS, Pan-STARRS and ZTF i band). WDJ1957-2504 (200.196 s), WDJ0840-1428 (1303.116 s) and WDJ0529+0131 (2477.049 s) are firm: one survey alone shows each wave on time at 4 sigma or more, and all those data together at 5.4 to 8.2 sigma. WDJ0529+0131 returns at about 0.6 of the predicted size, and by the letter of our plan one of two analyses rejects it. WDJ0138+0614 (4245.13 s), WDJ0917+1942 (3091.84 s), WDJ0134-3946 (699.707 s) and WDJ0744+6004 (677.94 s) match at 3.9 to 5.7 sigma in all those data together. They stay candidates, because this needs a test or a data cut that was chosen after some results were seen. For WDJ0744+6004 the match needs the full cycle of two unequal waves; its 677.94 s wave alone reaches 2.9 sigma. For each star, none of 2,000 random schedules matches the whole light curve as well. In four stars the full cycle is probably twice the wave. The cause is open. For five of the seven, a public table by Bustabad Alonso (2026) already holds the full cycle or a one-day copy of the wave, without marking the star as variable.'
+claim_type: 'measurement: periods of catalogued stars (no earlier claim found as of 2026-12-26)'
+kind: periodic cool white dwarfs
 uat:
 - White dwarf stars
-- Stellar rotation
 - Periodic variable stars
 moving: false
 discoverer: Haden Wasserbaech (@spartanhaden)
@@ -44,11 +43,13 @@ summary_rows:
   value: 200.196 s, J1957-2504
 - label: Longest wave
   value: 4245.13 s (70.8 min), J0138+0614
+  dim: a candidate; longest firm one 2477.05 s (41.3 min), J0529+0131
 - label: Full cycles
   value: 400 s (6.7 min) to 8,490 s (141.5 min)
   dim: twice the wave in four stars, open in one
-- label: Stars claimed
-  value: 7 of 12 tested
+- label: Stars
+  value: 3 firm, 4 candidates
+  dim: of 12 tested
 - label: Match in unused data
   value: 3.9 to 8.2 sigma, star by star
   dim: whole light curve, all surveys together, two analyses with separate code
@@ -118,13 +119,13 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Seven burnt-out stars brighten and fade every 3 to 71 minutes. Gaia, with help from ZTF for six of them, told us when each should be bright. Other surveys, taken together, show the light on time.
+Seven burnt-out stars brighten and fade every 3 to 71 minutes. Gaia, with help from ZTF for six of them, told us when each should be bright. Other surveys show the light on time, clearly for three stars and less clearly for four. Why they vary is open.
 
 ## Methods
 Gaia and, for all but J0134-3946, ZTF (green, red) fixed period, moment and shape. Only the size was then fitted in the data that did not help to find the waves. Sigma says how far a match stands above chance. Our plan, written before we saw any DECam or TESS result, tested the main wave in ATLAS, DECam and TESS, one survey at a time. Pooling, the whole curve, Pan-STARRS and ZTF i band were added after some results were seen.
 
 ## Results
-We claim seven of twelve stars tested; four were weaker (README). J0719+7141, already published (Burdge & Householder 2026), returns too, at 4.7 and 4.3 sigma. Positions: `stars.csv`.
+Of twelve stars tested, three are firm: J1957-2504, J0840-1428 and J0529+0131. One survey alone shows each of them on time; J0529+0131 returns at about 0.6 of the predicted size, and by the letter of the plan one of our two analyses rejects it (see Limits). J0138+0614, J0917+1942, J0134-3946 and J0744+6004 are candidates, because they need a test or a data cut that was chosen after some results were seen (see Limits). Four others were weaker still (README). J0719+7141, already published (Burdge & Householder 2026), returns too, at 4.7 and 4.3 sigma. Positions: `stars.csv`.
 
 | Star | G | Temperature (K), mass (Sun = 1) | Wave (s) | Full cycle (s) | Size, middle to top (%) | Match of the whole light curve in all unused data (sigma, two analyses) | Carried by (sigma alone) | Spectrum |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,13 +151,16 @@ One wave is one rise and fall of the light. In four stars alternate waves differ
 | J0134-3946 is a quasar (NED; Iovino et al. 1996) | Gaia DR4 parallax 5.4±0.2 mas |
 
 ## Discussion
-Hydrogen white dwarfs of ordinary mass pulsate at 10,400 to 12,400 K (Córsico et al. 2019). These look cooler, so spin is likelier; close pairs are not excluded. J0917+1942 may belong to the magnetic white dwarfs with hydrogen emission, known near 8,000 K (Reding et al. 2023).
+Hydrogen white dwarfs of ordinary mass pulsate at 10,400 to 12,400 K (Córsico et al. 2019). These look cooler, so fast spin is the likelier cause, but we have not shown it, and close pairs are not excluded. J0917+1942 may belong to the magnetic white dwarfs with hydrogen emission, known near 8,000 K (Reding et al. 2023).
 
 Limits:
-- The plan's rule (one survey alone, chance below 1 in 1,000) is passed by J1957-2504, J0840-1428, J0529+0131 and J0138+0614; by J0917+1942 and J0134-3946 only in our first analysis; by J0744+6004 in neither. The 677.94-second wave of J0744+6004 alone reaches only 2.9 sigma in all unused data (1 of 2,000 random schedules as good); the 4.8 to 5.0 sigma come from its full cycle of two unequal waves.
+- The plan's rule (one survey alone, chance below 1 in 1,000) is passed by J1957-2504, J0840-1428, J0529+0131 and, only after the data cut described below, J0138+0614; by J0917+1942 and J0134-3946 only in our first analysis; by J0744+6004 in neither. The 677.94-second wave of J0744+6004 alone reaches only 2.9 sigma in all unused data (1 of 2,000 random schedules as good); the 4.8 to 5.0 sigma come from its full cycle of two unequal waves.
 - J0134-3946 is weak too: ATLAS match known before the plan, no ZTF data, 2.5 sigma without DECam. It is probably also among the unlisted Gaia candidates of Burdge & Householder.
 - J0138+0614: we dropped one TESS sector (star on the unlit detector edge) after seeing that it hides the match. Without TESS: 3.5 sigma, 1 of 2,000 random schedules as good.
 - We had no ATLAS data for J0840-1428, J0917+1942 and J0138+0614.
 - The waves return at about 0.7 of the predicted size (README).
 - J0529+0131 returns at about half size in ATLAS and DECam. By the letter of the plan, our first analysis rejects it. We keep it because ATLAS and TESS each show the wave at 4 sigma or more.
 - Temperatures and masses assume hydrogen atmospheres.
+
+## Corrections
+- 2026-12-27: The title said seven stars; it now counts the three firm ones. The other four are called candidates, because their match needs a test or a data cut that was chosen after some results were seen. J0529+0131 stays among the firm ones because ATLAS and TESS each show its wave at 4 sigma or more, although by the letter of the plan one of our two analyses rejects it; the claim now says so. Fast rotation is no longer named as the likely cause in the claim, the type or the tags. The measurements are unchanged.
