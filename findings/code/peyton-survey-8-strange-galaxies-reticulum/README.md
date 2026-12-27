@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 8: strange galaxies in Reticulum, seen by Roman and Euclid
 
-Version 1.0, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.1, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 923 galaxies, alone, in pairs or in small groups, whose light has a strange shape (hooks, S shapes, corners, tails, chains, loops, bows, fans and rings): Peyton-3303 to Peyton-4225. All lie in one field of 6.07 square degrees in the constellation Reticulum. NASA's Nancy Grace Roman Space Telescope photographed it in near-infrared light on November 11, 2026, while it was being tested, and ESA's space telescope Euclid has pictures of it in visible light. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** AI models by Anthropic did the search: Claude Opus 5.6 designed and ran it, wrote the programs and drafted the paper, and copies of Claude Sonnet 5.6 and Claude Opus 5.6 judged the pictures. A galaxy is on the list only if two separate looks both found its shape strange, a third look said yes, a fourth gave it a grade of 3 or 4 against fixed examples, and Euclid shows its faint outer light as well. Three arcs that missed this bar were added because they look like gravitational lenses, and four finds served as the examples in the fourth look. Jason Peyton started the survey and set its goals.
 
@@ -13,7 +13,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey VIII: 923 hooks, S shapes, tails and other strange galaxies seen by both Roman and Euclid in Reticulum, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-8-strange-galaxies-reticulum
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 8, version 1.0.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 8, version 1.1.
 
 ## What is in here
 
@@ -100,3 +100,8 @@ Pictures and measurements were made from public mosaics of the Nancy Grace Roman
 - Shapes that consist of two pieces can be two strangers in one line of sight. About a third of the shapes with two estimates were not true neighbors. We took out those whose estimates disagree, but about 67 of the 442 that agree do so by accident. Corners do no better in this test than any two galaxies so close together.
 - Nearly all distances are estimates from colors. Lengths in kiloparsecs, masses and neighbors depend on them.
 - Two new lists of possible lenses from Euclid's pictures (Li et al. 2026, Ma et al. 2026) could not be compared.
+
+## Changes
+
+- Version 1.1, December 27, 2026, with version 2 of the paper. The first version of the paper named a collection of 52,592 entries among the lists of lenses. It holds stars whose light was bent by another star, and no galaxies. The real lists of lenses had been compared for the first version as well. In `strange_galaxies.csv` the note on Peyton-3727 says that a piece of it stands in a list of possible active nuclei. No find and no measurement changed.
+- Version 1.0, December 27, 2026: first version.
