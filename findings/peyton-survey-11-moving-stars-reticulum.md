@@ -2,17 +2,15 @@
 id: peyton-survey-11-moving-stars-reticulum
 name: Peyton-4257 (Roman J033619.16-633623.2)
 batch_count: 271
-short_description: 'Half an arcsecond a year: a cool white dwarf candidate, and 270 more faint stars that moved between Euclid 2024 and Roman 2026'
+short_description: 'Half an arcsecond a year: a cool white dwarf candidate, and 270 more faint stars that moved (Euclid to Roman)'
 claim: 271 faint stars that move across the sky in one field of 6.07 square degrees in Reticulum, from positions of Euclid (2024) and Roman (2026), each confirmed at a third date in the Dark Energy Survey (about 2016). 255 move by at least 40 mas/yr, 16 slower ones belong to 17 common-motion pairs. None has a motion in Gaia DR3 or DR4. For 169 the NOIRLab Source Catalog DR2 already has a good motion, for the other 102 we know of none. By color and reduced proper motion 50 are white dwarf candidates. The fastest, Peyton-4257 (VIS 21.3, 497 mas/yr), lacks infrared light as very cool white dwarfs do. No spectra.
 claim_type: new discovery
 status: candidate
 kind: proper-motion-catalog
 uat:
 - Proper motions
-- High proper motion stars
 - White dwarf stars
 - M dwarf stars
-- Common proper motion stars
 moving: false
 discoverer: Jason Peyton (@ogiebo-survey), with Claude (Anthropic)
 discovered_date: '2026-12-27'
