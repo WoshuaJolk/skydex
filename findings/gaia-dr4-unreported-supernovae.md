@@ -265,7 +265,7 @@ At first we had compared places but not days. So we looked again at 180 doubtful
 
 Type Ia are burnt-out stars that explode, core collapses are massive stars at the end of their lives. The brightest, a type Ia of September 2015 in Puppis, reached magnitude 15.0, enough for a good amateur telescope.
 
-**The share.** Of 100 supernovae that Gaia recognized from July 2014 to January 2020, down to magnitude 19, about 20 (17 to 23) were in no list but Gaia's own by the end of 2020. In 2014 and 2015 it was 53, from 2017 on 3. With the hidden ones it is 20 to 21. The gap closed mostly because Gaia itself began to send out alerts all the time in 2016.
+**The share.** Of 100 supernovae that Gaia recognized from July 2014 to January 2020, down to magnitude 19, about 20 (17 to 23) stood in no list by the end of 2020, not even among Gaia's own alerts. In 2014 and 2015 it was 53, from 2017 on 3. With the hidden ones it is 20 to 21. The gap closed mostly because Gaia itself began to send out alerts all the time in 2016.
 
 ## Discussion
 
