@@ -1,0 +1,293 @@
+group,alert,days,M_G
+candidate,Gaia18dmt,100,-19.85
+candidate,Gaia18dmt,200,-19.39
+candidate,Gaia18dmt,300,-18.83
+candidate,Gaia18abx,100,-19.78
+candidate,Gaia18abx,200,-19.36
+candidate,Gaia18abx,300,-18.87
+candidate,Gaia18abx,400,-18.53
+candidate,Gaia16cbt,100,-19.71
+candidate,Gaia16cbt,200,-19.32
+candidate,Gaia16cbt,300,-19.3
+candidate,Gaia16cbt,400,-19.01
+candidate,Gaia18dcw,100,-19.46
+candidate,Gaia18dcw,200,-19.29
+candidate,Gaia18dcw,300,-18.94
+candidate,Gaia18dcw,400,-18.66
+candidate,Gaia18ahk,100,-19.25
+candidate,Gaia18ahk,200,-19.15
+candidate,Gaia18ahk,300,-18.61
+candidate,Gaia18ahk,400,-18.35
+candidate,Gaia18ahk,600,-17.11
+candidate,Gaia17bon,200,-19.05
+candidate,Gaia18aqd,100,-19.36
+candidate,Gaia18aqd,200,-18.91
+candidate,Gaia18aqd,300,-18.42
+candidate,Gaia17bus,100,-19.18
+candidate,Gaia17bus,200,-18.87
+candidate,Gaia16bbb,100,-19.04
+candidate,Gaia16bbb,200,-18.83
+candidate,Gaia16bbb,300,-18.52
+candidate,Gaia16bbb,400,-18.2
+candidate,Gaia16bbb,600,-17.54
+candidate,Gaia18aix,100,-18.7
+candidate,Gaia18aix,200,-18.73
+candidate,Gaia18aix,400,-17.25
+candidate,Gaia17ame,100,-18.97
+candidate,Gaia17ame,200,-18.7
+candidate,Gaia17ame,300,-18.07
+candidate,Gaia17ame,400,-17.51
+candidate,Gaia17ame,600,-16.92
+candidate,Gaia17atz,100,-19.06
+candidate,Gaia17atz,200,-18.57
+candidate,Gaia17atz,300,-18.17
+candidate,Gaia17amr,100,-18.8
+candidate,Gaia17amr,200,-18.56
+candidate,Gaia17amr,300,-17.54
+candidate,Gaia17dgg,200,-18.42
+candidate,Gaia17dgg,300,-17.95
+candidate,Gaia17dgg,400,-17.86
+candidate,Gaia19ahi,100,-18.64
+candidate,Gaia19ahi,200,-18.42
+candidate,Gaia19ahi,300,-17.79
+candidate,Gaia16bbo,100,-18.72
+candidate,Gaia16bbo,200,-18.4
+candidate,Gaia16bbo,300,-17.81
+candidate,Gaia16bbo,400,-17.11
+candidate,Gaia16bbo,600,-15.77
+candidate,Gaia16bud,100,-18.79
+candidate,Gaia16bud,200,-18.29
+candidate,Gaia16bud,300,-17.26
+candidate,Gaia18afr,100,-18.55
+candidate,Gaia18afr,200,-18.26
+candidate,Gaia18afr,300,-17.16
+candidate,Gaia16apx,200,-18.17
+candidate,Gaia17cec,200,-18.16
+candidate,Gaia17cec,300,-17.0
+candidate,Gaia17cko,100,-19.38
+candidate,Gaia17cko,200,-18.16
+candidate,Gaia17cko,300,-17.48
+candidate,Gaia17cmr,200,-17.83
+candidate,Gaia17cmr,400,-17.23
+candidate,Gaia17cmr,600,-16.59
+candidate,Gaia16biw,100,-18.75
+candidate,Gaia16biw,200,-18.1
+candidate,Gaia17cam,100,-18.3
+candidate,Gaia17cam,200,-18.09
+candidate,Gaia17cam,300,-17.73
+candidate,Gaia17cam,400,-17.12
+candidate,Gaia17cam,600,-16.24
+candidate,Gaia17ajt,100,-18.87
+candidate,Gaia17ajt,200,-18.03
+candidate,Gaia17ajt,300,-17.73
+candidate,Gaia18bbv,200,-18.01
+candidate,Gaia18bbv,300,-17.35
+candidate,Gaia18bbv,400,-17.12
+candidate,Gaia17cgq,100,-18.94
+candidate,Gaia17cgq,200,-17.99
+candidate,Gaia17cgq,300,-17.32
+candidate,Gaia19bnl,100,-18.34
+candidate,Gaia19bnl,200,-17.96
+candidate,Gaia16bzq,100,-19.1
+candidate,Gaia16bzq,200,-17.96
+candidate,Gaia17azd,100,-18.3
+candidate,Gaia17azd,200,-17.94
+candidate,Gaia17azd,300,-17.05
+candidate,Gaia17azd,400,-16.62
+candidate,Gaia18dsp,100,-18.92
+candidate,Gaia18dsp,200,-17.93
+candidate,Gaia18dsp,400,-16.5
+candidate,Gaia19amc,100,-18.13
+candidate,Gaia19amc,200,-17.92
+candidate,Gaia19amc,300,-17.42
+candidate,Gaia19ctb,100,-18.27
+candidate,Gaia19ctb,200,-17.79
+candidate,Gaia19atx,100,-18.24
+candidate,Gaia19atx,200,-17.74
+candidate,Gaia18add,100,-18.03
+candidate,Gaia18add,200,-17.61
+candidate,Gaia18add,300,-16.79
+candidate,Gaia16aux,100,-17.87
+candidate,Gaia16aux,200,-17.52
+candidate,Gaia16aux,300,-16.53
+candidate,Gaia16aux,400,-15.36
+candidate,Gaia17akx,200,-17.43
+candidate,Gaia17akx,400,-16.2
+candidate,Gaia16aiz,100,-18.07
+candidate,Gaia16aiz,200,-17.38
+candidate,Gaia16aiz,300,-17.22
+candidate,Gaia16aiz,400,-16.83
+candidate,Gaia16aiz,600,-16.13
+candidate,Gaia17bzm,100,-18.14
+candidate,Gaia17bzm,200,-17.28
+candidate,Gaia17bzm,300,-16.82
+candidate,Gaia17bzm,400,-16.23
+candidate,Gaia17cfw,100,-17.24
+candidate,Gaia17cfw,200,-17.21
+candidate,Gaia17cfw,300,-16.5
+candidate,Gaia17cfw,400,-15.87
+candidate,Gaia17cfw,600,-15.86
+candidate,Gaia19cgz,100,-17.57
+candidate,Gaia19cgz,200,-17.18
+candidate,Gaia16ahg,100,-17.14
+candidate,Gaia16ahg,200,-17.11
+candidate,Gaia16ahg,300,-16.4
+candidate,Gaia16ahg,400,-15.15
+candidate,Gaia18bac,100,-18.22
+candidate,Gaia18bac,200,-17.07
+candidate,Gaia17bqj,100,-17.22
+candidate,Gaia17bqj,200,-16.96
+candidate,Gaia15adm,100,-17.38
+candidate,Gaia15adm,200,-16.94
+candidate,Gaia15adm,300,-15.74
+candidate,Gaia15adm,600,-15.82
+candidate,Gaia18ddl,200,-16.94
+candidate,Gaia18ddl,300,-16.73
+candidate,Gaia18ddl,400,-16.81
+candidate,Gaia16bcx,100,-18.49
+candidate,Gaia16bcx,300,-17.45
+type II,Gaia18dia,100,-17.83
+type II,Gaia18dia,200,-16.1
+type II,Gaia18dia,300,-13.99
+type II,Gaia18adx,100,-16.25
+type II,Gaia18adx,200,-14.89
+type II,Gaia17axu,100,-15.65
+type II,Gaia17axu,200,-14.61
+type II,Gaia17axu,300,-13.64
+type II,Gaia17axu,400,-11.81
+type II,Gaia17axu,600,-9.56
+type II,Gaia19ciw,100,-14.86
+type II,Gaia19ciw,200,-14.2
+type II,Gaia18cur,100,-15.25
+type II,Gaia18cur,200,-14.14
+type II,Gaia18cur,300,-13.02
+type II,Gaia18cur,400,-12.74
+type II,Gaia16cdn,200,-14.14
+type II,Gaia18dff,100,-14.62
+type II,Gaia18dff,200,-13.88
+type II,Gaia18dff,300,-12.79
+type II,Gaia18dff,400,-11.83
+type II,Gaia18cir,100,-15.22
+type II,Gaia18cir,200,-13.85
+type II,Gaia15acz,200,-13.66
+type II,Gaia18axx,100,-14.27
+type II,Gaia18axx,200,-13.63
+type II,Gaia18axx,300,-12.86
+type II,Gaia18bkf,100,-14.62
+type II,Gaia18bkf,200,-13.42
+type II,Gaia18bkf,300,-12.85
+type II,Gaia17bxi,100,-13.53
+type II,Gaia17bxi,200,-13.23
+type II,Gaia17acz,100,-14.5
+type II,Gaia17acz,200,-13.19
+type II,Gaia17acz,300,-12.3
+type II,Gaia18afw,100,-13.28
+type II,Gaia18afw,200,-12.81
+type II,Gaia18afw,300,-11.55
+type II,Gaia16aoq,200,-12.63
+type II,Gaia18ahv,100,-13.4
+type II,Gaia16bmw,100,-13.49
+type II,Gaia19aiw,100,-15.23
+type II,Gaia18bkh,100,-14.47
+type II,Gaia17daj,100,-14.8
+type II,Gaia18bvk,100,-15.92
+type II,Gaia18apd,100,-18.61
+type II,Gaia18apd,200,-18.3
+type II,Gaia18apd,300,-18.04
+type II,Gaia18apd,400,-17.91
+type II,Gaia18apd,600,-17.86
+interacting,Gaia18bog,200,-16.42
+interacting,Gaia18bog,300,-15.82
+interacting,Gaia18cee,100,-17.54
+interacting,Gaia18cee,200,-16.36
+interacting,Gaia19aid,100,-17.64
+interacting,Gaia19aid,200,-16.21
+interacting,Gaia15aev,100,-17.03
+interacting,Gaia15aev,200,-15.97
+interacting,Gaia15aev,300,-15.05
+interacting,Gaia15aev,400,-13.71
+interacting,Gaia19aup,100,-17.0
+interacting,Gaia19aup,200,-15.71
+interacting,Gaia19cag,100,-16.37
+interacting,Gaia19cag,200,-15.57
+interacting,Gaia18anr,100,-15.83
+interacting,Gaia18anr,200,-12.24
+interacting,Gaia18anr,300,-11.4
+interacting,Gaia18anr,400,-10.57
+interacting,Gaia18anr,600,-9.35
+interacting,Gaia19dgz,100,-18.55
+interacting,Gaia16bxg,200,-19.62
+interacting,Gaia16bxg,300,-18.86
+interacting,Gaia16bxg,400,-18.23
+interacting,Gaia16buy,100,-19.65
+interacting,Gaia16buy,200,-19.55
+interacting,Gaia16buy,300,-19.36
+interacting,Gaia16buy,400,-19.14
+interacting,Gaia16buy,600,-17.46
+interacting,Gaia17cyk,100,-19.92
+interacting,Gaia17cyk,200,-19.54
+interacting,Gaia17cyk,300,-19.07
+interacting,Gaia17cyk,400,-18.41
+interacting,Gaia17cyk,600,-17.06
+interacting,Gaia18awc,100,-20.07
+interacting,Gaia18awc,200,-19.29
+interacting,Gaia18awc,400,-17.66
+interacting,Gaia18awc,600,-16.2
+interacting,Gaia18bpl,100,-19.18
+interacting,Gaia18bpl,200,-19.2
+interacting,Gaia18bpl,300,-18.61
+interacting,Gaia18bpl,400,-16.8
+interacting,Gaia18azt,100,-19.54
+interacting,Gaia18azt,200,-19.02
+interacting,Gaia18azt,300,-17.93
+interacting,Gaia18azt,400,-17.42
+interacting,Gaia19aky,100,-19.41
+interacting,Gaia19aky,200,-18.99
+interacting,Gaia19aky,300,-17.78
+interacting,Gaia19aim,100,-19.53
+interacting,Gaia19aim,200,-18.97
+interacting,Gaia19aim,300,-18.68
+interacting,Gaia19aim,400,-18.07
+interacting,Gaia17cha,100,-20.02
+interacting,Gaia17cha,200,-18.87
+interacting,Gaia17cha,300,-17.96
+interacting,Gaia17cha,400,-16.96
+interacting,Gaia16ate,100,-18.74
+interacting,Gaia16ate,200,-18.84
+interacting,Gaia16ate,300,-18.48
+interacting,Gaia16ate,400,-18.12
+interacting,Gaia16ate,600,-16.51
+interacting,Gaia19buh,100,-18.93
+interacting,Gaia19buh,200,-18.68
+interacting,Gaia17boz,100,-19.2
+interacting,Gaia17boz,200,-18.59
+interacting,Gaia17boz,300,-17.16
+interacting,Gaia16bug,100,-18.84
+interacting,Gaia16bug,200,-18.43
+interacting,Gaia16bug,300,-16.57
+interacting,Gaia17blw,100,-19.31
+interacting,Gaia17blw,200,-18.32
+interacting,Gaia17blw,300,-17.47
+interacting,Gaia19asm,100,-18.08
+interacting,Gaia19asm,200,-18.21
+interacting,Gaia19asm,300,-17.43
+interacting,Gaia17bro,100,-19.68
+interacting,Gaia17bro,200,-17.73
+interacting,Gaia17ccy,100,-18.12
+interacting,Gaia17ccy,200,-17.54
+interacting,Gaia17ccy,300,-16.96
+interacting,Gaia17ccy,400,-16.23
+interacting,Gaia17ccy,600,-14.86
+interacting,Gaia18cyy,200,-17.34
+interacting,Gaia19ajw,100,-17.89
+interacting,Gaia19ajw,200,-17.16
+interacting,Gaia19ajw,300,-16.74
+interacting,Gaia17cji,200,-16.76
+interacting,Gaia17cji,300,-16.45
+interacting,Gaia17cji,400,-16.25
+interacting,Gaia17cji,600,-15.34
+interacting,Gaia17dgr,200,-16.68
+interacting,Gaia18dii,100,-16.92
+interacting,Gaia18dii,200,-16.55
+interacting,Gaia18dii,300,-15.83
+interacting,Gaia18dii,400,-15.4
