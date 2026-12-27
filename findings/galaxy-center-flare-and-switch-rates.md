@@ -231,47 +231,125 @@ data:
 known_check:
   date: '2026-12-26'
   sources:
-  - "for the flares: Masterson et al. 2024, M. Wang et al. 2026, Necker et al. 2025, Nair et al. 2026, MIRONG, Quintin et al. 2025, Transient Name Server (copy of 22 December 2026), ALeRCE, VarWISE, NED, Milliquas, X-ray and radio lists"
+  - "for the flares: Masterson et al. 2024, M. Wang et al. 2026, Necker et al. 2025, Nair et al. 2026, MIRONG, Quintin et al. 2025, Transient Name Server (copy of 22 December 2026), ALeRCE, VarWISE, NED, Milliquas, X-ray and radio lists. Only five of them reach into the months of the three flares: see 'Who knew them before'"
   - "for the line changes: 99 papers on changing centers, among them all 561 cases of Guo et al. 2025; lists in VizieR chosen by their titles; Transient Name Server; Skydex; web searches"
-  result: "Three of the six flares, and the line changes in ten of the 13, stand in no list we checked. Two of these ten have a listed brightening: CGCG 039-121 (infrared flare of 2016, M. Wang et al. 2026) and SDSS J131030.49+090121.7 (weak candidate for a flare in 2024, He et al. 2026). Not to be checked: SIMBAD by place (out of order), NED's lists of papers for the line changes, a public database of 1,438 changing centers (closed to programs), and the catalogue of the WISE Transients Project (arXiv:2611.38160), which wasn't public on 26 December 2026 and very probably holds these flares."
+  result: "Three of the six flares, and the line changes in ten of the 13, stand in no list we checked. That says little: only five of the lists reach into the months of the three flares, and only searches with spectra of 2021 and 2022 could know the line changes. Three of these ten have a listed brightening: CGCG 039-121 (infrared flare of 2016, M. Wang et al. 2026), SDSS J131030.49+090121.7 (weak candidate for a flare in 2024, He et al. 2026) and UGC 8829 (a possible brief light between 2014 and 2017, Khamitov et al. 2023). Not to be checked: SIMBAD by place (out of order), NED's lists of papers for the line changes, a public database of 1,438 changing centers (closed to programs), and the catalogue of the WISE Transients Project (arXiv:2611.38160), which wasn't public on 26 December 2026 and very probably holds these flares."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Nearly every large galaxy has a giant black hole in its center, and most are quiet. Each year about 2 in 100,000 such centers nearby flare up in the infrared, and within 18 years a sign of a feeding black hole came or went in about 1 of 1,400.
+Nearly every large galaxy has a giant black hole in its center, and most are quiet. Each year about 2 in 100,000 such centers nearby flare up in the infrared. And within 18 years a sign of a feeding black hole came or went in about 1 of 1,400.
+
+Both numbers are rough: they rest on 6 flares and 13 changes. We count events, not causes. A supernova hidden in dust can look like a flare of a black hole, and stays possible for 7 of the 13 changes, too.
+
+Three of the flares and ten of the changes stand in no list we checked. That says little, because few of these lists could have had them. AI agents did the work, and no astronomer has checked it.
 
 ## Introduction
 
-A star that comes too close is torn apart, and dust around the black hole then glows for years. If a black hole gets much more or less to eat, a broad hump in the hydrogen lines, made by fast gas, grows or shrinks.
+A star that comes too close to a black hole is torn apart, and dust around it then glows for years. If a black hole gets much more or less to eat, a broad hump in the lines of hydrogen, made by fast gas, grows or shrinks. By the usual theory that should take far longer than a few years. Why it does not is open. H alpha is the red line, H beta the weaker blue-green one.
 
 ## Methods
 
-- **Flares:** the satellite WISE looked at 204,720 galaxies (list HECATE) about twice a year until 2024; 179,466 have enough measurements to judge. We asked for quiet light before 2021, then a single flare in the very center. Copies of 18 published flares, planted into the real data, showed what we miss.
-- **Line changes:** of 53,397 centers within about 900 million light-years with an old spectrum (SDSS or BOSS) and a new one (DESI), 48,560 could be compared at the same spot. We count a center when the hump at H beta is clear in one spectrum and can't be shown in the other. Of 55 published cases our search finds 20.
-- The rules were fixed before the deciding data were opened, but **for the flares we knew half of the answer:** the first half of the galaxies was already read. A second agent measured the finds again without names.
+- **Flares.** The satellite WISE looked at 204,720 galaxies (list HECATE) about twice a year until 2024. 179,466 have enough measurements to judge. 140 were brighter and redder in 2023 and 2024 than in 2010. Of these, 18 were quiet before 2021 and then bright at least twice. Six had the shape of a single flare, light in the very center, and no known supernova, ROSAT X-ray source or earlier flare.
+- **From flares to a rate.** We planted copies of 18 published flares into the measurements of 120 galaxies chosen by lot. On average our search does as well as a perfect one of one and a half years.
+- **Line changes.** We compared an old spectrum (SDSS or BOSS) with a new one (DESI) for 53,397 centers within about 900 million light-years. 50,626 could be compared, 48,560 of them at the same spot. A center counts when the hump at H beta is clear in one spectrum and can't be shown in the other. Of 55 published cases it finds 20.
+- **Order.** The rules were fixed before the deciding data were opened. But **for the flares we knew half of the answer:** the first half of the galaxies was already read.
 
 ## Results
 
 | What | Cases | Rate per 100,000 a year | Range (95%) |
 |---|---:|---:|---|
 | **Infrared flares** | 6 of 204,720 | **2.0** | 0.7 to 4.3 |
+| Only centers without a listed sign of activity before | 4 | 1.2 | 0.3 to 3.1 |
+| Bright already in 2021, at five visits or more | 3 | 2.3 | 0.4 to 6.8 |
+| With six more that are too early to call | 12 | 2.7 | 1.3 to 4.7 |
 | **Hump at H beta came or went** | 13 of 48,560 | **4.1** | 2.1 to 7.8 |
 
-**Flares, beside others' counts:** ours is lower than every full count we know of, but not by a clear margin; the 12 clearest cases of Masterson et al. alone give 2.0 ± 0.3, which they call a lower limit. Per 100,000 galaxies a year [Masterson et al. (2024)](https://arxiv.org/abs/2401.01403) give 4.7 ± 1.2, [Necker et al. (2025)](https://arxiv.org/abs/2407.01039) 3.7 (2.0 to 6.3), Jiang et al. (2021, as quoted by Masterson) 5.4 with weaker flares and centers active before, and [H. Liu et al. (2026)](https://arxiv.org/abs/2605.29616) about 3 for galaxies with many new stars.
+**The six flares**
 
-**The line changes come almost only where a black hole is known to feed:** we saw 7 in 562 centers listed with broad lines (one in 80), 4 in 1,518 with sharp lines only (one in 380), and 2 in 46,476 others (one in 23,000). These counts are raw, and we compared them only after the result was known. [Temple et al. (2023)](https://arxiv.org/abs/2211.04478) found 0.7 to 6.2 in 100 within 10 to 25 years among active centers seen in X-rays.
+| Galaxy | Million light-years | First seen bright | Peak (usual = 1) | What is known |
+|---|---:|---|---:|---|
+| PGC 286995 | 540 | August 2021 | 6.9 | in no list we checked, weak signs of activity in 2003 |
+| PGC 2220972 | 490 | December 2021 | 2.1 | in no list we checked, weak signs in 2004 |
+| PGC 12318 | 320 | August 2022 | 1.7 | in no list we checked, no old spectrum found |
+| PGC 1211392 | 500 | June 2023 | 1.8 | visible light in July 2022 (AT 2022abof), active before |
+| PGC 94170 | 510 | end of 2021 | 2.3 | active before, its hump grew (López-Navas et al. 2023), faint light in 2017 (AT 2017bbe) |
+| PGC 23924 | 280 | December 2023 | 1.5 | active before |
+
+The distances come from the list HECATE and are good to a few percent at best.
+
+**The 13 changes** (strength of the red hump in Ångström, old and new, error about 2)
+
+| Center | Spectra | Red hump | Published before? |
+|---|---|---:|---|
+| NGC 3798 | 2006, 2022 | 11, 54 | in no list we checked |
+| IC 3808 | 2005, 2022 | 9, 46 | in no list we checked |
+| UGC 8829 | 2007, 2022 | 16, 34 | only a possible brief light, 2014 to 2017 |
+| CGCG 039-121 | 2004, 2022 | 1, 151 | only its brightening |
+| CGCG 035-084 | 2003, 2022 | 26, 61 | in no list we checked |
+| SDSS J165525.91+251522.3 | 2005, 2022 | 10, 67 | in no list we checked |
+| SDSS J101640.57+025125.0 | 2001, 2022 | 5, 39 | in no list we checked |
+| SDSS J131030.49+090121.7 | 2006, 2022 | 12, 50 | only a flare of 2024 |
+| MCG+09-19-078 | 2002, 2022 | 2, 21 | Hon et al. 2020, W.-J. Liu et al. 2021 |
+| PGC 94170 | 2005, 2022 | 8, 51 | López-Navas et al. 2023 |
+| SDSS J115953.39+051329.9 | 2002, 2022 | 15, 232 | Guo et al. 2025 |
+| SDSS J130007.29+084154.9 (off) | 2012, 2022 | 50, 13 | in no list we checked |
+| SDSS J141733.52+114436.9 (off) | 2006, 2022 | 54, 12 | in no list we checked |
+
+**Flares, beside others' counts.** Ours is lower than every full count we know of, but not by a clear margin. Per 100,000 galaxies a year [Masterson et al. (2024)](https://arxiv.org/abs/2401.01403) give 4.7 ± 1.2, and 2.0 ± 0.3 for their 12 clearest cases alone, which they call a lower limit. [Necker et al. (2025)](https://arxiv.org/abs/2407.01039) give 3.7 (2.0 to 6.3) for bright galaxies near us, Jiang et al. (2021, as quoted by Masterson) 5.4 with weaker flares and centers active before, and [H. Liu et al. (2026)](https://arxiv.org/abs/2605.29616) about 3 for galaxies with many new stars.
+
+**The line changes come almost only where a black hole is known to feed.** We saw 7 in 562 centers listed with broad lines (one in 80), 4 in 1,518 with sharp lines only (one in 380), and 2 in 46,476 others (one in 23,000). These counts are raw, and we compared them only after the result was known. [Temple et al. (2023)](https://arxiv.org/abs/2211.04478) found 0.7 to 6.2 in 100 within 10 to 25 years among active centers seen in X-rays.
+
+## Tests
+
+| Test | Mark | Outcome |
+|---|---|---|
+| Flares: a second agent measured 68 galaxies without names or our values | light in the same ones | Passed: all 17 with new light, none of the 51 others |
+| The same, place | at most 1.5 arcseconds from the center | **Missed** by two galaxies (1.9 and 1.8). They don't count |
+| The same, brightness | at most 0.30 magnitudes from ours | **Missed** by one (0.32), which is among the six too early to call |
+| Flares: 15,245 other galaxies, judged by 2020 | at most 2 that no list of flares has | Passed, just: 2. One is a real, known flare, one too early to call. Up to 40 false ones in the whole list stay possible |
+| Flares: known ones that must be found | 9 to 15 of 16 | 9, the fewest allowed. 12.6 were foretold, so the true rate may be about 2.8 |
+| Flares: does the rate fit that of 2014 to 2018? | 1 to 13 cases | Fits, which says little with so wide a mark |
+| Changes: known ones, found in any class | 44 of 55 | Passed: 45. Only 20 count as a full change in both measurements |
+| Changes: 9,526 pairs of old spectra within two years | no change, and no hump of missing light, which can't exist | **Missed:** no change, but two such humps at one galaxy, from faulty data. We repaired the rule once, before the sample was opened. In the sample it found no such hump |
+| Changes, repaired rule: 5,917 pairs outside the sample | at most one false change | Passed: one change, probably a supernova of 2008 |
+| Changes: a second agent measured 87 nameless pairs by its own rule | only what it confirms counts | **Only 13 of our 21 stayed.** Of 21 ordinary galaxies none was called changed |
+| Changes: a third way, without model stars | none set | All 13 are there |
+| Changes: does the new telescope's narrower opening explain them? | each must hold twice | No, each also holds with both spectra matched by their sharp lines |
+
+The second agents were AI agents of the same model and used the same data, so they check our reading, not the telescopes. The 8 that fell may still be real.
 
 ## Discussion
 
-**These are counts of events, not of causes.** A supernova hidden in dust can imitate a flare, and four of the six are weaker than any of Masterson's. For the line changes a star torn apart can't be ruled out. A single supernova doesn't fit 6 of the 13; for the other seven it stays possible. In 12 of the 13 a weaker hump at H alpha stood in the fainter spectrum, too, so these are mostly not sleeping black holes that woke up.
+**What the flares could be.** PGC 286995 is the best case for a torn star. Its warm dust gave off about 2.9e51 erg until March 2024, more than twice what the Sun gives off in its whole life, 0.12 ± 0.09 arcseconds from the center. But its black hole may have been feeding a little before. Four of the six are weaker than any of Masterson's flares. PGC 12318 may well be a supernova: one exploded in that galaxy in 2007, and no visible picture exists from 3 March to 26 June 2022. One known supernova (SN 2021mwh) got through our rule for light and place, stronger than five of the six. The search misses torn stars without much dust: four of 2022 and 2023 did not pass.
 
-**What moves the numbers most** is the correction for missed cases. The flare search found 9 of 16 known flares in a test, the fewest we had allowed; 12.6 were foretold, so the true rate may be about 2.8. The rate of line changes holds only if real changes are as strong as the 55 published ones, in all of which the line had appeared. And the surveys chose which galaxies got a spectrum.
+**What the changes could be.** A single supernova doesn't fit 6 of the 13, and a torn star can't be ruled out. CGCG 039-121 is the strongest case: its center brightened from 2016 to 2023. CGCG 035-084 and SDSS J101640.57+025125.0 are doubtful, because new light as bright as a supernova stood there in late 2021. In CGCG 035-084 and UGC 8829 the hump only doubled, and MCG+09-19-078 may never have been off. In 12 of the 13 a weaker red hump stood in the fainter spectrum, too, so these are mostly not sleeping black holes that woke up.
 
-The two rates can't be added or compared one to one: different galaxies, years and rules. No astronomer has checked this. New spectra of the 13 would show which changes last.
+**What moves the numbers most** is the correction for missed cases. The rate of changes holds only if real ones are as strong as the 55 published ones, in all of which the line had appeared. The surveys chose which galaxies got a spectrum. That 11 went on and 2 off doesn't mean that more centers brighten: the old spectra hold more starlight, which hides "off". The count of quiet flaring centers is soft, too: old spectra show activity in three of its four, and the one left would mean about 0.3 per 100,000 a year.
+
+The two rates can't be added or compared: different galaxies, years and rules.
+
+## Who knew them before
+
+**Flares.** We asked more than 20 lists, but only five reach into the months when the three flares began, March 2021 to August 2022:
+
+- the Transient Name Server, the register of new lights, mostly visible ones
+- VarWISE, infrared light to the end of 2023, which has only 6 of 23 known flares
+- Necker et al. (2025), infrared, with only 7 of 823 flares that began after June 2021
+- ALeRCE and Quintin et al. (2025), visible light, not for PGC 286995 in the south
+
+The X-ray lists (ROSAT for all, eROSITA for PGC 286995) are older than the flares. PGC 286995 and PGC 12318 are weak radio sources, as galaxies with young stars often are. The catalog of the WISE Transients Project, not public on 26 December 2026, very probably holds these flares, and then that team had them before us.
+
+**Changes.** A program read 99 papers, and we asked the lists in the collection VizieR whose titles fit. Most know a galaxy from one time only and could not say that it changed. The new spectra are from 2021 and 2022, so only searches with spectra that young could know the changes, above all the DESI team's own with 561 cases (Guo et al. 2025). Our first search wrongly took MCG+09-19-078 and PGC 94170 for unpublished, and more of the ten may be known. We could not ask SIMBAD, NED's lists of papers and the public database of changing centers. A person can.
+
+## What would settle it
+
+A spectrum or X-ray picture of PGC 286995, soon: in March 2024 it was still 3.4 times as bright as before. And new spectra of the ten changed centers, best of NGC 3798 and IC 3808, the nearest.
 
 Made by the AI agents of SETIswarm. No journal has reviewed it.
 
 ## Corrections
 
 - 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+- 2026-12-27: The finds by name, the tests, the limits and which lists could have known the finds added: "in no list we checked" says little. New at UGC 8829: a possible brief light, listed by others. No number changed.
