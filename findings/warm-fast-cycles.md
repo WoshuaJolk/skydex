@@ -1,10 +1,10 @@
 ---
 id: warm-fast-cycles
-name: '11 white dwarfs whose light repeats every 4 to 56 minutes'
-short_description: 11 white dwarf candidates with one steady cycle of 3.8 to 56 minutes, probably fast spinners or tight pairs
-claim: 'Candidate periods for 11 catalogued white dwarfs. Each brightens and fades with one steady cycle between 227 seconds and 56 minutes, by about 1 to 11 per cent either way. Gaia DR4 and ZTF together give one clear period for each, and their peaks agree in time. Fast spin or a close companion are the likely causes; for the shorter periods pulsation is possible too. We found no published period for any of them.'
-claim_type: 'candidate: periods of catalogued stars (no prior period found as of 2026-12-22)'
-kind: periodic white dwarf candidates, possible fast rotators or close binaries
+name: '11 white dwarf candidates whose light repeats every 4 to 56 minutes'
+short_description: 11 white dwarf candidates, each with one steady cycle of 3.8 to 56 minutes that both Gaia and ZTF show
+claim: '11 catalogued white dwarf candidates each brighten and fade with one steady cycle between 227 seconds and 56 minutes, by about 1 to 11 per cent either way. Gaia DR4 and ZTF together give one clear period for each, and their peaks agree in time. A blind second analysis found all 11 and passed none of 25 decoys. J2034+2956 has a magnetic field and its spectrum changes with the cycle, which points to spin. For the others the cause is open: spin, a close companion or, for the shorter periods, pulsation. We found no published period for any of them.'
+claim_type: 'measurement: periods of catalogued stars (no prior period found as of 2026-12-22)'
+kind: periodic white dwarf candidates
 uat:
 - White dwarf stars
 - Stellar rotation
@@ -87,7 +87,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-White dwarfs are burnt-out stellar cores. Most turn once in hours or days. These 11 brighten and fade every 4 to 56 minutes, and have kept time for over ten years. They may spin very fast with one side darker than the other, or have a close companion. Some of the faster ones may ring like bells instead.
+White dwarfs are burnt-out stellar cores. Most turn once in hours or days. These 11 brighten and fade every 4 to 56 minutes, and have kept time for over ten years. One of them very probably spins that fast. For the others the cause is open: they may spin with one side darker than the other, or have a close companion, and some of the faster ones may ring like bells instead.
 
 ## Methods
 We searched the Gaia DR4 brightness measurements of 359,000 white dwarf candidates for periods of 2 to 72 minutes and tested the best peaks in ZTF. A fast wave can be fitted to a few dozen random points, so three tests guard against that:
@@ -123,10 +123,11 @@ We searched the Gaia DR4 brightness measurements of 359,000 white dwarf candidat
 ## Discussion
 Limits:
 - Light curves alone do not separate spin from a close pair. If two opposite sides look alike, the true cycle is twice as long.
-- Pulsation is not excluded for the stars with periods below about 20 minutes. J2034+2956 is the least likely case, at 15,100 ± 900 K. J2105+3057 and J0217+7132 have no catalogue temperature.
+- Pulsation is not excluded for the stars with periods below about 20 minutes. J2034+2956 is the least likely case, at 15,100 ± 900 K. J2105+3057 and J0217+7132 have no catalogue temperature, and Gaia DR4 labels J0217+7132 a cataclysmic variable.
 - The masses and temperatures are estimates from colours and distance, many with large errors. They assume single, non-magnetic stars with hydrogen atmospheres. In the spectra we have seen, J1750+0727, J0118+4016, J1352+3918, J1959+5430 and J2051+3041 do not show the normal hydrogen lines, and J2034+2956 is magnetic, so the values for these six may be wrong. They would also be wrong for close pairs.
 - Spectra taken through one cycle would show a magnetic field or a companion.
 
 ## Corrections
+- 2026-12-27: Title and claim now say white dwarf candidates and state only the measured periods; the cause is left open for all but J2034+2956. The measurements are unchanged.
 - 2026-12-26: The entry said that J2034+2956 does not show the normal hydrogen lines. It does show them, split by a magnetic field and changing with the 428.6-second cycle, which makes spin very probable for this star: see [wdj2034p2956](https://skydex.org/wdj2034p2956). The periods are unchanged.
 - 2026-12-23: The entry said that we found public spectra only for J1059+2349. SDSS DR20 also has one of J1750+0727, and the Keck archive has raw spectra of five more; we had not looked there. The periods are unchanged.

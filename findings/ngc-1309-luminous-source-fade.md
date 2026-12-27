@@ -1,11 +1,10 @@
 ---
 id: ngc-1309-luminous-source-fade
-name: 'NGC 1309: a luminous yellow source brightened for years, then faded and turned red'
-short_description: Luminous yellow source seen in the galaxy NGC 1309 brightened from 2005 to 2021, then lost most of its visible light
-claim: 'Candidate: a point-like source at the place of the galaxy NGC 1309 (about 32 Mpc; RA 50.527596, Dec -15.410719) with the colour of a yellow supergiant brightened unevenly by 1.2 mag in F555W between 2005 and February 2019, and was brighter still on 5 August 2021 (r about 22.4 AB). By 16 December 2022 most of its r light was gone (at least about 60%, 2 sigma), while in z it was still seen in October 2023: it had turned red. In October 2025 Hubble sees a faint, very red point at the same place within about 0.005 arcsec: 1.85 mag fainter in F814W than in February 2019, at least 3.2 mag fainter in F555W and at least 3.1 in F435W. The Hubble Catalog of Variables lists it as a variable candidate from images up to 2016; we found no report of the later rise, the fade or a transient. When it faded at the red end is not known. The cause is unknown, we have no spectrum, and nothing shows that a star has died.'
-claim_type: 'candidate: fading of a luminous source already listed as variable (no report of the fade found as of 2026-12-26)'
-status: candidate
-kind: fading luminous source, cause unknown
+name: 'NGC 1309: a yellow point source brightened by 1.2 mag, then faded by over 3 mag in green light and turned red'
+short_description: Yellow point source seen in the galaxy NGC 1309 brightened from 2005 to 2021, then lost most of its visible light
+claim: 'A point-like source at the place of the galaxy NGC 1309 (about 32 Mpc; RA 50.527596, Dec -15.410719) with the colour of a yellow supergiant brightened unevenly by 1.2 mag in F555W between 2005 and February 2019, and was brighter still on 5 August 2021 (r about 22.4 AB). By 16 December 2022 most of its r light was gone (at least about 60%, 2 sigma), while in z it was still seen in October 2023: it had turned red. In October 2025 Hubble sees a faint, very red point at the same place within about 0.005 arcsec: 1.85 mag fainter in F814W than in February 2019, at least 3.2 mag fainter in F555W and at least 3.1 in F435W. The Hubble Catalog of Variables lists it as a variable candidate from images up to 2016; we found no report of the later rise, the fade or a transient. When it faded at the red end is not known. The cause is unknown, we have no spectrum, and nothing shows that a star has died.'
+claim_type: 'measurement: fading of a point source already listed as variable (no report of the fade found as of 2026-12-26)'
+kind: fading point source, cause unknown
 uat:
 - Massive stars
 - Variable stars
@@ -106,8 +105,9 @@ known_check:
   - NED, 14 arcsec around the source (nothing)
   - Transient lists of rochesterastronomy.org for 2019 to 2025 (nothing within 4 arcmin) and Gaia alerts (nothing within 1 degree)
   - ZTF alerts through ALeRCE (none within 11 arcsec)
+  - A public copy of the list of the Transient Name Server, 30 March 2026 (starhash, arXiv:2603.29584), read on 27 December (nothing within 23 arcmin; the copy has few objects from before 2016, and SN 2012Z in this galaxy is not in it)
   - Hubble Source Catalog version 3
-  result: 'Listed as a variable candidate in F814W in the Hubble Catalog of Variables (same MatchID, 56917819, images up to 2016; automatic class 1, not checked by an expert there). We found no report of the later rise, the fade or a transient at its place. A table of tests in a Skydex follow-up by Will DePue (25 December, on NGC 3621) has two on NGC 1309 without naming a star or position; as we read them, their numbers do not fit this source. Not checked: the Transient Name Server (no account), SIMBAD (offline), ATLAS, all of Zenodo, and all of VizieR at once (the reply was cut off twice).'
+  result: 'Listed as a variable candidate in F814W in the Hubble Catalog of Variables (same MatchID, 56917819, images up to 2016; automatic class 1, not checked by an expert there). We found no report of the later rise, the fade or a transient at its place. A table of tests in a Skydex follow-up by Will DePue (25 December, on NGC 3621) has two on NGC 1309 without naming a star or position; as we read them, their numbers do not fit this source. Not checked: the Transient Name Server itself (no account; the copy covers mainly 2016 to March 2026), SIMBAD (offline), all of Zenodo, and all of VizieR at once (the reply was cut off twice).'
 reported_to: not yet
 ---
 
@@ -155,3 +155,4 @@ These values are from the fourth measurement; the other three give 3.8 to 4.3 fo
 ## Corrections
 
 - 2026-12-27: Added a check of ATLAS forced photometry (January 2019 to December 2026), which the page had listed as not checked. No night stands out by more than 3.2 sigma. The measurements and the claim are unchanged.
+- 2026-12-27: The title, short description, claim and kind now state only what was measured. The word "luminous" is gone from them, because no spectrum shows the distance. The label "candidate" is gone too, because the fade is measured; what the source is stays unknown. Added a check of a public copy of the Transient Name Server's list, which covers mainly 2016 to March 2026. The measurements are unchanged.

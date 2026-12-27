@@ -1,8 +1,8 @@
 ---
 id: fast-white-dwarf-speeds
-name: 'White dwarfs of 0.75 to 1.05 solar masses that vary within 3 hours move about as fast as quiet ones: no clear sign of old merged pairs'
-short_description: 'Heavy white dwarfs that vary within 3 hours move about as fast as quiet ones: no clear sign of old merged pairs'
-claim: 'White dwarfs of about 0.75 to 1.05 solar masses whose brightness rises and falls within 3 hours, probably because they spin, are not clearly faster across the sky than quiet white dwarfs of the same mass, temperature and distance (52 stars; mean speed rank 0.51 ± 0.04, where 0.5 means no difference; 0.57 ± 0.05 for the 42 hydrogen stars against quiet hydrogen stars). A white dwarf made when two old white dwarfs merged would be faster, because older stars move faster. If such mergers happen as late as Cheng et al. (2020) calculate, not all of the 52 are merged pairs. The largest share that fits is 0.3 to 0.4 in a fit to all speeds and directions, but 0.7 to 0.9 from the speed ranks alone. If stars of a given age move 10% slower than we assume, the fit gives 0.5 to 0.6. If they move 20% slower, or if nearly all mergers happen within 3 billion years of birth, the speeds set no useful limit.'
+name: '52 white dwarfs of 0.75 to 1.05 solar masses that vary within 3 hours move about as fast as matched quiet ones'
+short_description: 'Heavy white dwarfs that vary within 3 hours move about as fast as matched quiet ones (mean speed rank 0.51 ± 0.04)'
+claim: '52 white dwarfs of about 0.75 to 1.05 solar masses whose brightness rises and falls within 3 hours are not clearly faster across the sky than quiet white dwarfs of the same mass, temperature and distance: their mean speed rank is 0.51 ± 0.04, where 0.5 means no difference (0.57 ± 0.05 for the 42 hydrogen stars against quiet hydrogen stars). White dwarfs made when two old ones merged should be faster, because older stars move faster, but how many of the 52 are merged pairs is not decided: that depends on when pairs merge and on how fast stars of a given age move. The upper mass limit was set after the planned sample (0.75 to 1.35 solar masses) had looked slower than quiet stars (0.40 ± 0.04), which a fresh sample did not confirm (0.55 ± 0.05). Moss et al. (2025) looked at the speeds of 15 heavy, magnetic, fast-spinning white dwarfs before us and concluded that speeds cannot pick out merged ones.'
 claim_type: null-result
 kind: speeds of fast periodic white dwarfs
 uat:
@@ -36,8 +36,8 @@ summary_rows:
   value: 27.1 km/s, matched quiet stars 27.6
   dim: simulated, all old merged pairs, 33 to 38 (merger times of Cheng et al. 2020)
 - label: Largest share of old merged pairs
-  value: 0.3 to 0.6
-  dim: fit to speeds and directions, merger times of Cheng et al. 2020, speed law right to 10%; 0.7 or more from the speed ranks alone; no useful limit if the law is 20% too fast or nearly all pairs merge within 3 billion years
+  value: not decided
+  dim: 0.3 to 0.6 in a fit to speeds and directions, merger times of Cheng et al. 2020, speed law right to 10%; 0.7 or more from the speed ranks alone; no useful limit if the law is 20% too fast or nearly all pairs merge within 3 billion years
 reproduce:
   command: 'cd findings/code/fast-white-dwarf-speeds/ && uv run --with numpy python check_speeds.py'
   files:
@@ -83,7 +83,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Some heavy white dwarfs spin in minutes, perhaps because each formed when two older ones merged. Such a star would look young but move fast, as old stars do. The fast spinners of 0.75 to 1.05 solar masses move about as fast as quiet white dwarfs of the same kind, so probably not all are old merged pairs.
+Some heavy white dwarfs change in brightness every few minutes or hours, probably because they spin fast. Perhaps each formed when two older ones merged; such a star would look young but move fast, as old stars do. The 52 stars here move about as fast as quiet white dwarfs of the same kind. Their speeds do not decide how many of them are merged pairs.
 
 ## Introduction
 Moss et al. (2025) looked at 15 magnetic white dwarfs above 0.9 solar masses with periods below 6 hours, of which only 4 move faster than 50 km/s. They still call the 15 "extremely likely merger products" and conclude that speeds cannot pick out merged stars in such a sample. That holds star by star, but a group can be compared with matched quiet stars and with simulated merged pairs.
@@ -121,3 +121,6 @@ Limits:
 - Masses come from Gaia colours. Sixteen stars are lighter than the range of Cheng et al. (below 0.8).
 - The speed ranks alone say less than the fit. With the merger times of Cheng et al. they allow up to 0.7 for all and 0.8 for hydrogen stars (fitted law: 0.8 and 0.9), and 0.3 to 0.4 matches them best; the fit prefers none. With the law 10% lower they do not exclude that all hydrogen stars are merged pairs, nor, with 1/t merger times, that all 52 are (5 to 15% of runs).
 - In simulated samples the fit usually gives about 0.27 when there are no merged pairs and about 0.6 when their share is 0.3.
+
+## Corrections
+- 2026-12-27: Title, short description and claim now state only the measured comparison of speeds. Claim and summary no longer say that probably not all of the 52 are merged pairs, because that depends on when pairs merge and on the assumed speeds. The largest share of merged pairs is called not decided, because it runs from 0.3 to no limit at all, depending on the assumptions; the numbers stay in the results. The claim now says that the upper mass limit was set after the planned sample had been seen, and names Moss et al. (2025). The measurements are unchanged.
