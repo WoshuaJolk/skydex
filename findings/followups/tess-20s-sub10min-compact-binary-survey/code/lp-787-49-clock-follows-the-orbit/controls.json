@@ -1,0 +1,28 @@
+{
+ "star, same coarse search": [
+  237.3,
+  41.0
+ ],
+ "star, same coarse fit at the orbit of Gaia": 32.9,
+ "1000 steady clocks, orbit of Gaia: gain median, 99%, largest": [
+  0.0,
+  6.2,
+  7.3
+ ],
+ "300 clocks with 52 s: mean and scatter of the delay found": [
+  51.9,
+  3.1
+ ],
+ "100 steady clocks, any orbit from 60 to 1000 d: gain median, 90%, largest": [
+  5.1,
+  10.8,
+  19.2
+ ],
+ "of these, best period within 3 d of 237.77": 2,
+ "40 clocks with 52 s, any orbit: right period within 3 d": 38,
+ "their gains: smallest, median, largest": [
+  18.6,
+  46.4,
+  70.9
+ ]
+}

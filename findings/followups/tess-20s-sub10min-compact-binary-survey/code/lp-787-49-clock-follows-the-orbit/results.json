@@ -1,0 +1,377 @@
+{
+ "gaia_transits_used": 112,
+ "gaia_extra_scatter_ppt": 3.72,
+ "ztf_points_used": 232,
+ "fixed orbit, all": {
+  "delay_s": 48.0,
+  "f": 558.819,
+  "gain": 187.7,
+  "steady": 154.9,
+  "orbit_gain": 32.9,
+  "best_opposite_sign": -12.0
+ },
+ "fixed orbit, TESS+Gaia": {
+  "delay_s": 48.0,
+  "f": 558.819,
+  "gain": 178.5,
+  "steady": 154.7,
+  "orbit_gain": 23.8,
+  "best_opposite_sign": -13.9
+ },
+ "fixed orbit, TESS": {
+  "delay_s": 50.0,
+  "f": 558.81624,
+  "gain": 134.2,
+  "steady": 119.3,
+  "orbit_gain": 14.9,
+  "best_opposite_sign": -8.9
+ },
+ "fixed orbit, Gaia": {
+  "delay_s": 60.0,
+  "f": 558.819,
+  "gain": 56.3,
+  "steady": 36.4,
+  "orbit_gain": 19.9,
+  "best_opposite_sign": 0.5
+ },
+ "fixed orbit, TESS+ZTF": {
+  "delay_s": 44.0,
+  "f": 558.819,
+  "gain": 137.4,
+  "steady": 119.3,
+  "orbit_gain": 18.1,
+  "best_opposite_sign": -9.0
+ },
+ "fixed orbit, Gaia+ZTF": {
+  "delay_s": 60.0,
+  "f": 558.819,
+  "gain": 65.9,
+  "steady": 36.5,
+  "orbit_gain": 29.5,
+  "best_opposite_sign": 3.6
+ },
+ "fixed orbit, all but sector 99": {
+  "delay_s": 60.0,
+  "f": 558.81898,
+  "gain": 186.7,
+  "steady": 145.0,
+  "orbit_gain": 41.7,
+  "best_opposite_sign": 2.4
+ },
+ "fixed orbit, all but sector 62": {
+  "delay_s": 48.0,
+  "f": 558.819,
+  "gain": 135.9,
+  "steady": 107.0,
+  "orbit_gain": 28.9,
+  "best_opposite_sign": -14.8
+ },
+ "fixed orbit, all but sector 89": {
+  "delay_s": 50.0,
+  "f": 558.819,
+  "gain": 132.4,
+  "steady": 99.9,
+  "orbit_gain": 32.5,
+  "best_opposite_sign": -8.3
+ },
+ "delay, all": [
+  48.4,
+  51.7,
+  55.0
+ ],
+ "f_per_day": 558.819002,
+ "f_error": 1e-05,
+ "clock_s": 154.611779,
+ "node_shift_d": [
+  -7.5,
+  -5.5,
+  -3.5
+ ],
+ "delay, TESS+Gaia": [
+  47.3,
+  50.8,
+  53.7
+ ],
+ "delay, TESS+ZTF": [
+  43.2,
+  48.0,
+  52.4
+ ],
+ "delay, Gaia+ZTF": [
+  53.7,
+  58.6,
+  63.1
+ ],
+ "delay, all but sector 99": [
+  54.3,
+  58.2,
+  62.0
+ ],
+ "free period and node": {
+  "period_d": [
+   236.75,
+   237.14,
+   237.56
+  ],
+  "delay_s": [
+   51.6,
+   55.3,
+   59.3
+  ],
+  "node_shift_d": [
+   -8.6,
+   -5.4,
+   -2.2
+  ]
+ },
+ "Gaia period, free node": {
+  "delay_s": [
+   49.4,
+   52.8,
+   56.1
+  ],
+  "node_shift_d": [
+   -11.3,
+   -8.9,
+   -6.4
+  ]
+ },
+ "search, best period": [
+  236.2,
+  40.5
+ ],
+ "search, next best": [
+  119.0,
+  17.8
+ ],
+ "drift, no orbit": -0.0,
+ "drift with the orbit": {
+  "best": 2.999999999990315e-08,
+  "three_sigma": [
+   -5.000000000009608e-08,
+   7.999999999990267e-08
+  ]
+ },
+ "5.15-minute pair": {
+  "expected_drift": 4.3362425673979505e-06,
+  "chirp_mass_limit": 0.024
+ },
+ "drift scan, best gain further out": -32.2,
+ "wave, Gaia": [
+  4.6,
+  0.6
+ ],
+ "wave, TESS": [
+  4.02,
+  0.35
+ ],
+ "wave, ZTF": [
+  4.11,
+  1.29
+ ],
+ "arrival times": [
+  [
+   "S8",
+   0.658,
+   -34.6,
+   12.3,
+   -42.4
+  ],
+  [
+   "S35",
+   0.7643,
+   -58.7,
+   9.8,
+   -50.4
+  ],
+  [
+   "S62",
+   0.8533,
+   -38.8,
+   3.6,
+   -40.4
+  ],
+  [
+   "S89",
+   0.925,
+   -18.1,
+   3.5,
+   -23.0
+  ],
+  [
+   "S99",
+   0.3104,
+   39.1,
+   6.3,
+   46.9
+  ],
+  [
+   "Gaia 1",
+   0.0432,
+   18.0,
+   12.6,
+   13.2
+  ],
+  [
+   "Gaia 2",
+   0.1632,
+   46.7,
+   13.9,
+   43.8
+  ],
+  [
+   "Gaia 3",
+   0.359,
+   40.0,
+   14.5,
+   38.0
+  ],
+  [
+   "Gaia 4",
+   0.6213,
+   -45.5,
+   9.7,
+   -33.3
+  ],
+  [
+   "Gaia 5",
+   0.7753,
+   -56.0,
+   5.8,
+   -50.3
+  ],
+  [
+   "Gaia 6",
+   0.9808,
+   -6.2,
+   5.7,
+   -5.7
+  ],
+  [
+   "ZTF 1",
+   0.3314,
+   37.9,
+   36.7,
+   33.5
+  ],
+  [
+   "ZTF 2",
+   0.7471,
+   -10.7,
+   16.4,
+   -28.3
+  ]
+ ],
+ "309.2 s, TESS": [
+  0.1,
+  0.3
+ ],
+ "309.2 s, Gaia": [
+  1.17,
+  0.6
+ ],
+ "expected, centre of light": [
+  23.9,
+  26.4,
+  28.9
+ ],
+ "expected, DA": [
+  48.8,
+  56.2,
+  63.9
+ ],
+ "expected, DC": [
+  77.3,
+  86.1,
+  95.1
+ ],
+ "expected, other masses": [
+  [
+   49.2,
+   97.6
+  ],
+  [
+   55.4,
+   87.6
+  ]
+ ],
+ "odds DA to DC, nominal": 896.2,
+ "odds DA to DC, 60 +- 6 s": 21.2,
+ "orbit of the clock (au)": [
+  0.284,
+  0.318,
+  0.357
+ ],
+ "if on the DA: DC mass": [
+  0.48,
+  0.56,
+  0.66
+ ],
+ "if on the DC: DA mass": [
+  0.37,
+  0.44,
+  0.53
+ ],
+ "speed of the DA": 4.7,
+ "if on the DA: share of the DC": [
+  0.14,
+  0.18,
+  0.22
+ ],
+ "share of a third": [
+  0.98,
+  77.22,
+  75.34
+ ],
+ "H-alpha core, LP 787-49": [
+  -0.008,
+  0.005,
+  104.0
+ ],
+ "H-alpha core, WD 2115-560": [
+  0.153,
+  0.002,
+  2.0
+ ],
+ "H-alpha core, WDJ0916-6311": [
+  0.109,
+  0.005,
+  66.0
+ ],
+ "H-alpha core, WDJ0134+0315": [
+  0.168,
+  0.009,
+  6.0
+ ],
+ "H-alpha core, WDJ2216-3546": [
+  0.2,
+  0.01,
+  52.0
+ ],
+ "H-alpha core, WDJ0209-0140": [
+  0.119,
+  0.007,
+  -2.0
+ ],
+ "H-alpha core, WD 1544-377": [
+  0.137,
+  0.002,
+  26.0
+ ],
+ "H-alpha core, WDJ0002-5229": [
+  0.246,
+  0.012,
+  36.0
+ ],
+ "partner share near H-alpha": [
+  0.26,
+  0.41
+ ],
+ "clock runs latest": 2461522.4,
+ "clock runs earliest": 2461403.5,
+ "ephemeris": {
+  "max_bjd_tdb": 2461403.500029,
+  "node_bjd_tdb": 2457897.5,
+  "orbit_d": 237.69
+ }
+}
