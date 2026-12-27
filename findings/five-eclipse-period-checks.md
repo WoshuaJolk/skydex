@@ -2,7 +2,7 @@
 id: five-eclipse-period-checks
 name: Shallow dips halfway between deep eclipses
 short_description: Two of five Gaia eclipse candidates have catalog periods twice the spacing between deep dips.
-claim: In five selected Gaia DR4 eclipse candidates, the G light curve dims by 0.056 to 0.097 mag relative to its flanks near phase 0.5 at the published hybrid frequency.
+claim: At the Gaia hybrid frequencies, five selected systems show midpoint contrasts of 0.056 to 0.097 mag in G. The evidence for a shallow dip is strongest in J2203 and J1339.
 claim_type: recovery
 kind: eclipse morphology and period comparison
 uat:
@@ -28,7 +28,7 @@ summary_rows:
     dim: ZTF catalog gives 156.375 min
   - label: J0731-3149
     value: 117.036 min
-    dim: TESS sectors 61 and 88 recover the signal
+    dim: TESS sectors 61 and 88 recover the ~117 min period
   - label: J1339-6818
     value: 191.397 min
     dim: Gaia eclipse model gives 382.795 min
@@ -75,7 +75,7 @@ reported_to: not yet
 ---
 ## Plain-language summary
 
-Five stars show a deep dip, brighten, and briefly fade again when they are near their brightest. The smaller dip could help distinguish one orbit from two repetitions of a light curve.
+We looked for a shallow dip halfway between deep eclipses in five systems. J2203 and J1339 show the clearest evidence. For the other three, the choice of folding period or light from nearby stars complicates the comparison.
 
 ## Introduction
 
@@ -101,4 +101,10 @@ J2203 shows a similar contrast of 0.079 mag in each of ZTF g and r. For J0731, s
 
 ## Discussion
 
+I give the most weight to J2203 and J1339. In J0731 and J1801, small changes in folding frequency can change the midpoint contrast. J1613 lies in a crowded field. For J0731 the TESS peaks support the roughly 117-minute spacing alone. They do not independently establish the shallow dip. Fixed-phase TESS checks for J1801 and J1613 were inconclusive.
+
 The profiles resemble the irradiated binaries in [Wang et al. (2023), Fig. 5](https://doi.org/10.1093/mnras/stad2120). Sparse sampling, broad modulation and blended light, especially for J1613, limit the interpretation. These selected profiles establish neither a hot subdwarf classification nor a revised orbit. A full radial velocity curve spanning twice the deep-dip spacing would test the alternatives.
+
+## Corrections
+
+2026-12-28 — I distinguished the five systems by the strength of the midpoint evidence and clarified the scope of the J0731 TESS recovery. All tabulated contrasts remain conditional on the adopted frequencies and windows.
