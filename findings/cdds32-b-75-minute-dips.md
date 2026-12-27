@@ -1,10 +1,10 @@
 ---
 id: cdds32-b-75-minute-dips
-name: A 75-minute eclipse-like signal in the hot subdwarf CDDS32-B
-short_description: I found a hot subdwarf that dims every 75 minutes in Gaia and ZTF. Could a companion be blocking its light?
-claim: I found recurring dips in CDDS32-B at 75.01446 minutes in Gaia G. Independent searches of ZTF g and r recover 75.01421 and 75.01432 minutes.
-claim_type: periodic variability in a known star
-kind: eclipsing binary candidate
+name: Gaia and ZTF recover the 75-minute half-orbit signal of CDDS32-B
+short_description: Two similar eclipses per 2.5-hour orbit explain the 75-minute dips in this known double hot subdwarf.
+claim: Independent Gaia G and ZTF g and r searches recover dips every 75.014 minutes in CDDS32-B, half the known orbital period. I report a recovery of the signal.
+claim_type: recovery
+kind: known eclipsing double hot subdwarf
 uat:
 - Periodic variable stars
 moving: false
@@ -18,6 +18,7 @@ identifiers:
 - Gaia DR3 3619552318263484416
 - SDSS J135713.14-065913.7
 - CDDS32-B
+- EPIC 212749730
 summary_rows:
 - label: Gaia G
   value: 75.01446 min
@@ -56,16 +57,19 @@ known_check:
   - AAVSO VSX via VizieR
   - Chen et al. 2020 ZTF catalogue
   - SkyDex
-  result: Baxter et al. identified the sdO star. I found no matching 75-minute report in the sources checked. The SIMBAD query failed, so priority remains open.
+  - Braker 2019, University of Leicester PhD thesis, chapter 9
+  - Finch et al. 2019, ASP Conference Series 519, section 3
+  - Reindl et al. 2026, introduction
+  result: SDSS J135713.14-065913.7 is a known eclipsing pair of hot subdwarfs. The earlier K2 work already identified the half-period signal.
 reported_to: not yet
 ---
 ## Plain-language summary
 
-I found that the hot subdwarf CDDS32-B fades by about a quarter of its light every 75 minutes. The dip appears in Gaia observations from space and in two colours measured from the ground. Could a companion be passing in front of this hot star?
+The two hot stars in CDDS32-B eclipse each other once each during a roughly 150-minute orbit. The eclipses have similar depths, so the light curve repeats about every 75 minutes. Gaia and both ZTF filters recover this pattern.
 
 ## Introduction
 
-[Baxter et al. (2014)](https://academic.oup.com/mnras/article/440/4/3184/1105658) identified SDSS J135713.14−065913.7 as an O-type hot subdwarf, CDDS32-B. They concluded that the nearby white dwarf CDDS32-A likely lies much closer to us. The question here is whether B itself has a close companion.
+[Baxter et al. (2014)](https://academic.oup.com/mnras/article/440/4/3184/1105658) identified SDSS J135713.14−065913.7 as an O-type hot subdwarf, CDDS32-B. They concluded that the nearby white dwarf CDDS32-A likely lies much closer to us. [Braker (2019), chapter 9](https://hdl.handle.net/2381/44849), identified the 75.01-minute periodogram peak on p. 210 and reported a 0.104206 ± 0.000015 day orbit on p. 212. [Finch et al. (2019), section 3](https://aspbooks.org/publications/519/231.pdf) detected both stars spectroscopically and described the 2.5-hour orbit. [Reindl et al. (2026)](https://arxiv.org/abs/2603.22247) also identify this system as a known double hot subdwarf.
 
 ## Methods
 
@@ -79,6 +83,10 @@ At that period, the median dimming near minimum was 0.33 mag in Gaia and 0.31 ma
 
 ## Discussion
 
-The repeated dip makes CDDS32-B an eclipsing binary candidate. A 75-minute brightness cycle could also arise from two similar eclipses per longer orbit. Rapid continuous photometry could resolve ingress and egress, while radial velocities could establish the orbital period.
+Doubling the combined ZTF spacing gives 150.02854 minutes, consistent with the known orbit. This comparison uses the recurrence times measured separately in each survey. The plotted phase alignment cannot establish absolute eclipse times across surveys.
 
 Xinghang Yu, Tianjin University. Data from ESA Gaia and DPAC and from ZTF via NASA IPAC IRSA. I used AI assistance for code and editing.
+
+## Corrections
+
+2026-12-28 — I missed the prior work under the SDSS and K2 identifiers. I withdraw the suggestion that the binary status or the 75-minute signal was unknown. Braker (2019) and Finch et al. (2019) take precedence. This entry reports an independent Gaia and ZTF recovery. The data and measured periods are unchanged.
