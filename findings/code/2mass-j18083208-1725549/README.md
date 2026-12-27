@@ -42,7 +42,7 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 - WISE in March and September 2010: 3.39 and 3.48 at 12 micrometers. Can't tell, the camera itself shifts by up to 0.25.
 - A deep-red plate of 1980 lists nothing there, which says nothing: half of the equally red stars that are as bright as ours was in 2006 are missing, too.
 - Pictures that don't help: CTIO of 19 October 2005 ends 5 arcminutes beside the star, against its archive's outline. ESO of 9 September 2007 and Pan-STARRS of 2009 are in green and red light, where the star is far too faint. The Japanese archive (SMOKA) and Gemini's weren't asked.
-- Two public pictures could help, and we haven't opened them yet. Both are by the telescope UKIRT: UWISH2 of 14 August 2010 near 2.1 micrometers and UWIFE of 26 July 2012 near 1.6. They can't date the start of the flare, because WISE saw the star bright in March 2010 already.
+- Two public pictures by the telescope UKIRT are measured now, in the follow-up of 27 December 2026: UWISH2 of 14 August 2010 near 2.1 micrometers and UWIFE of 26 July 2012 near 1.6. They can't date the start of the flare, because WISE saw the star bright in March 2010 already.
 - An echo of the flare on gas clouds would be too faint for the VVVX pictures, unless the star stands in a dense cloud. We worked that out and searched no pictures.
 
 **Which lists could have the star or its flare.**
