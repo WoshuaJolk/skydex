@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-white-dwarfs-round-orbits
 name: 'Round orbits of 16-100 days: about half of the unseen partners of 0.45-0.8 Suns give no detectable light'
-short_description: 'About half of unseen 0.45-0.8 Sun partners on round 16-100 day Gaia orbits give no light, more around small stars'
-claim: 'Single-lined, well-measured Gaia DR4 velocity orbits of Sun-like stars (G brighter than 13.5) with an unseen partner whose smallest possible mass is 0.45-0.8 Suns: on round orbits (eccentricity below 0.05) of 16-100 days, about half of the partners give no detectable light: 51, 55 and 60% in three analyses of the light and 56% from positions alone, each +- 4 to 6%. The simplest explanation is a white dwarf, but we have no spectrum of any partner, and an automatic count of eclipses in TESS data, with its rule fixed in advance, did not show the shortage on round orbits that white dwarfs should cause: 0.97 +- 0.17 of the rate on stretched orbits. The shares given here predict about 0.75, so that count neither supports nor excludes them. On stretched orbits (above 0.15) the share is about 1% (smallest masses below 0.75 Suns). On round orbits it falls with the size of the star, from 72-81% below 1.05 solar radii to 19-47% above 1.2. Planted pairs showed that a comparison that ignores the size of the star makes a large part of such a fall by itself; all shares here are corrected for that. The fall that remains is too large for chance in all four measures; its cause is open. We list 180 candidates at 12-100 days.'
+short_description: 'About half of the unseen partners on round 16-100 day Gaia orbits give no detectable light; on stretched orbits about 1%'
+claim: 'In well-measured Gaia DR4 velocity orbits of Sun-like stars (G brighter than 13.5) with an unseen partner whose smallest possible mass is 0.45-0.8 Suns, about half of the partners on round orbits (eccentricity below 0.05) of 16-100 days give no detectable light: 51, 55 and 60% in three analyses of the light and 56% from positions alone, each +- 4 to 6%. On stretched orbits (above 0.15) it is about 1% (smallest masses below 0.75 Suns). On round orbits the share falls with the size of the star, from 72-81% below 1.05 solar radii to 19-47% above 1.2, after a correction tested with planted pairs. Shahaf et al. (2026) and Wilson Ching Wai Fung had reported dark partners on nearly round orbits; we add the share at 16-100 days. What the partners are is open: we have no spectrum of any, and an eclipse count in TESS data, with its rule fixed in advance, did not show the shortage on round orbits expected for white dwarfs (0.97 +- 0.17 of the rate on stretched orbits; our shares predict about 0.75, so the count neither supports nor excludes them; we worked out that prediction after the count). We list 180 stars with such partners, at 12-100 days; 5 to 9 are probably wrong.'
 claim_type: population measurement
 kind: dark-companion-candidate
 uat:
@@ -106,7 +106,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Many Sun-like stars circle something unseen. A small ordinary star would add some red light. A white dwarf, the Earth-sized remains of a dead star, adds almost none. We looked at partners of about half a Sun or more. On round orbits of 16-100 days, about half of them add none. On stretched orbits almost all of them shine.
+Many Sun-like stars circle something unseen. A small ordinary star would add some red light. A white dwarf, the Earth-sized remains of a dead star, adds almost none. We looked at partners of about half a Sun or more. On round orbits of 16-100 days, about half of them add none that we can detect. On stretched orbits almost all of them shine.
 
 White dwarfs are the simplest explanation, but we have no spectrum of one. They should also make eclipses rarer on round orbits, and our automatic count of eclipses did not show that (first point under Limits).
 
@@ -148,3 +148,6 @@ Partners without light, corrected (16-100 days, smallest possible partner mass 0
 - This is a share of the orbits Gaia published, not of all stars. It depends on the type of orbit: 41 to 51% from velocities alone, 56 to 70% with positions.
 - For the least precise orbits used (velocity amplitude 10-20 times its error) two of the analyses show no clear fall with star size.
 - All analyses share the same data. Other choices in the correction move the shares by up to 5 points.
+
+## Corrections
+- 2026-12-27: Short description and claim rewritten and shortened: they state the measured share of partners without detectable light, leave open what the partners are, and name the earlier reports by Shahaf et al. (2026) and Wilson Ching Wai Fung. The measurements are unchanged.
