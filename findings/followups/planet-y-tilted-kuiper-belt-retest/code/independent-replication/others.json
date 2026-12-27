@@ -1,0 +1,54 @@
+{
+ "entry's shares, our orbits and program": {
+  "objects": 250,
+  "not_resonant": 168.2,
+  "incl": 5.6,
+  "node": 229,
+  "tilt": 6.6,
+  "flat_2dlogL": 8.65,
+  "flat_chance": 0.00847,
+  "printed_2dlogL": 36.92,
+  "printed_as_far": 0,
+  "swaps": 30000
+ },
+ "our shares": {
+  "objects": 190,
+  "not_resonant": 142.5,
+  "incl": 5.6,
+  "node": 250,
+  "tilt": 6.9,
+  "flat_2dlogL": 6.42,
+  "flat_chance": 0.03607,
+  "printed_2dlogL": 35.62,
+  "printed_as_far": 0,
+  "swaps": 30000
+ },
+ "entry's shares, same objects": {
+  "objects": 190,
+  "not_resonant": 123.6,
+  "incl": 5.0,
+  "node": 231,
+  "tilt": 6.0,
+  "flat_2dlogL": 5.13,
+  "flat_chance": 0.05679,
+  "printed_2dlogL": 24.33,
+  "printed_as_far": 0,
+  "swaps": 10000
+ },
+ "our shares, MPC error matrices only": {
+  "objects": 180,
+  "not_resonant": 134.1,
+  "incl": 5.7,
+  "node": 242,
+  "tilt": 6.9,
+  "flat_2dlogL": 6.96,
+  "flat_chance": 0.0301,
+  "printed_2dlogL": 31.39,
+  "printed_as_far": 0,
+  "swaps": 10000
+ },
+ "control, our shares": {
+  "belts drawn flat: printed plane rejected": 0.932,
+  "belts drawn printed: printed plane rejected": 0.004
+ }
+}

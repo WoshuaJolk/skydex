@@ -1,0 +1,154 @@
+{
+ "moved_deg_median_max": [
+  23.1,
+  58.7
+ ],
+ "delay_yr_median": 11.4,
+ "80-400": {
+  "2025 May 5": {
+   "N": 46.0,
+   "strength_refitted": 2.6163,
+   "strength_held": 2.7254,
+   "p_refitted": 0.0326,
+   "p_held": 0.0244,
+   "incl": 12.9456,
+   "node": 116.4328,
+   "gamma": 14.8537,
+   "tilt": 11.3702
+  },
+  "discovery": {
+   "N": 46.0,
+   "strength_refitted": 1.2161,
+   "strength_held": 1.2246,
+   "p_refitted": 0.4774,
+   "p_held": 0.4725,
+   "incl": 6.9848,
+   "node": 106.9021,
+   "gamma": 12.0546,
+   "tilt": 5.3848
+  }
+ },
+ "80-200": {
+  "2025 May 5": {
+   "N": 33.0,
+   "strength_refitted": 2.3866,
+   "strength_held": 2.5062,
+   "p_refitted": 0.058,
+   "p_held": 0.0433,
+   "incl": 13.2678,
+   "node": 114.1678,
+   "gamma": 14.2559,
+   "tilt": 11.682
+  },
+  "discovery": {
+   "N": 33.0,
+   "strength_refitted": 0.9569,
+   "strength_held": 0.963,
+   "p_refitted": 0.6326,
+   "p_held": 0.629,
+   "incl": 6.3406,
+   "node": 101.9557,
+   "gamma": 12.0521,
+   "tilt": 4.7489
+  }
+ },
+ "200-400": {
+  "2025 May 5": {
+   "N": 13.0,
+   "strength_refitted": 1.0283,
+   "strength_held": 1.0483,
+   "p_refitted": 0.5893,
+   "p_held": 0.5772,
+   "incl": 11.878,
+   "node": 121.1313,
+   "gamma": 16.7968,
+   "tilt": 10.3337
+  },
+  "discovery": {
+   "N": 13.0,
+   "strength_refitted": 0.8703,
+   "strength_held": 0.8818,
+   "p_refitted": 0.6848,
+   "p_held": 0.6779,
+   "incl": 10.0612,
+   "node": 113.2415,
+   "gamma": 12.2599,
+   "tilt": 8.4725
+  }
+ },
+ "other_discovery_dates_min_max": {
+  "strength_refitted": [
+   1.212,
+   1.308
+  ],
+  "p_refitted": [
+   0.425,
+   0.48
+  ],
+  "tilt": [
+   5.357,
+   5.798
+  ]
+ },
+ "leave_one_out": {
+  "discovery": [
+   0.92,
+   1.61
+  ],
+  "2025 May 5": [
+   2.18,
+   2.86
+  ]
+ },
+ "printed plane (15, 120) at discovery places: 2dlogL, p": [
+  4.55,
+  0.103
+ ],
+ "strength_by_years_after_discovery": {
+  "0": 1.22,
+  "1": 1.3,
+  "3": 1.46,
+  "5": 1.63,
+  "10": 2.04,
+  "15": 2.43
+ },
+ "simulation": {
+  "no tilt, orbits mirrored at random": {
+   "trials": 4000.0,
+   "share_2025_at_least_as_strong": 0.1115,
+   "share_discovery_at_most_as_strong": 0.5138,
+   "share_discovery_at_least_2p62": 0.0312,
+   "false_tilt_deg_2025": 4.979,
+   "false_tilt_node_2025": 113.8269,
+   "false_tilt_deg_discovery": 0.2432
+  },
+  "no tilt, exp(12 cos i)": {
+   "trials": 4000.0,
+   "share_2025_at_least_as_strong": 0.1153,
+   "share_discovery_at_most_as_strong": 0.5108,
+   "share_discovery_at_least_2p62": 0.0425,
+   "false_tilt_deg_2025": 4.9315,
+   "false_tilt_node_2025": 111.3867,
+   "false_tilt_deg_discovery": 0.0452
+  },
+  "no tilt, sin i Rayleigh 18 deg": {
+   "trials": 4000.0,
+   "share_2025_at_least_as_strong": 0.1,
+   "share_discovery_at_most_as_strong": 0.5098,
+   "share_discovery_at_least_2p62": 0.0352,
+   "false_tilt_deg_2025": 4.8186,
+   "false_tilt_node_2025": 111.6956,
+   "false_tilt_deg_discovery": 0.011
+  },
+  "tilted as printed in the paper (15, 120), gamma 12": {
+   "trials": 4000.0,
+   "share_2025_at_least_as_strong": 0.919,
+   "share_discovery_at_most_as_strong": 0.012
+  },
+  "tilted as printed in the paper (15, 120), gamma 14.85": {
+   "trials": 4000.0,
+   "share_2025_at_least_as_strong": 0.9635,
+   "share_discovery_at_most_as_strong": 0.005
+  }
+ }
+}
