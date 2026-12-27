@@ -40,6 +40,7 @@ if __name__ == '__main__':
     print("level from DESI's red camera alone (7340-7385 and 7502-7520 angstrom; the red and infrared cameras are joined at 7520-7620)"); RED = ((7340., 7385.), (7502., 7520.)); f = []
     for k in SIX: x = excess(*S[k, 'DESI'], side=RED); f.append(excess(*S[k, 'DESI'], win=(7470., 7500.), side=RED)); print('WDJ%s DESI                %4.1f +- %.1f (%.1f)' % (k, 100*x[0], 100*x[1], x[0]/x[1]))
     m = mean([a[0] for a in f], [a[1] for a in f]); print('six stars together, 7470-7500: %.1f +- %.1f per cent (%.1f sigma)' % (100*m[0], 100*m[1], m[0]/m[1]))
+    for k in ('0220', '1738', '1704'): x = excess(*S[k, 'DESI'], side=RED); print('WDJ%s DESI                %4.1f +- %.1f (%.1f)' % (k, 100*x[0], 100*x[1], x[0]/x[1]))
     for k, x in ((k, excess(*M[k], side=RED)) for k in M): print('WDJ%s %-19s %4.1f +- %.1f (%.1f)' % (*k, 100*x[0], 100*x[1], x[0]/x[1]))
     print('\n2. Other telescope (SDSS)'); R = []
     for k in ('0731', '1320', '1651', '0413'):

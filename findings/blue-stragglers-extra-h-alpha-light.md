@@ -1,10 +1,10 @@
 ---
 id: blue-stragglers-extra-h-alpha-light
-name: '112 candidate blue stragglers with extra hydrogen light in their DESI spectra'
-short_description: 112 candidate blue stragglers show extra hydrogen light; about half of those tested vary like close pairs
-claim: 'Candidate: among 15,182 DESI DR1 stars listed with the temperature, gravity and metallicity of metal-poor blue stragglers, 112 have more light in the core of H-alpha than their other lines predict. Eight of them were already published as H-alpha emission stars from LAMOST spectra (all in Zhang et al. 2022, two of them only as candidates; some in earlier lists); for the other 104 we found no earlier report. A second, separately written method could measure 108 of the 112 and scores 104 above 5 sigma. The light of a cool companion alone can cause this: by the tests of both methods it does not explain all of the extra light in 54 of the 108; in 15 neither method rules it out. Of 98 stars with enough ZTF data, 54 repeat in brightness, against 15 of 207 similar stars without the extra light, and most of the 54 change more in red than in green. So many are probably close pairs with a cool, stretched star. The light that a companion does not explain may come from gas around the hot star or from an active companion; neither is proven.'
-claim_type: 'candidate: list from a search of public spectra (8 of the 112 were already published as H-alpha emission stars or candidates; no earlier report found for the other 104 as of 2026-12-27; SIMBAD was offline)'
-kind: candidate blue stragglers with extra H-alpha light, many of them probable close pairs
+name: '112 DESI stars with extra H-alpha light: 54 of 98 tested vary on a steady cycle, against 15 of 207 similar stars'
+short_description: DESI stars with extra H-alpha light vary on a steady cycle far more often (54 of 98) than similar stars (15 of 207)
+claim: 'Among 15,182 DESI DR1 stars listed with the temperature, gravity and metallicity of metal-poor blue stragglers, 112 have more light in the core of H-alpha than their other lines predict. Eight of them were already published as H-alpha emission stars from LAMOST spectra (all in Zhang et al. 2022, two of them only as candidates; some in earlier lists); for the other 104 we found no earlier report. A second, separately written method could measure 108 of the 112 and scores 104 above 5 sigma. The light of a cool companion alone can cause this: by the tests of both methods it does not explain all of the extra light in 54 of the 108; in 15 neither method rules it out. Of 98 stars with enough ZTF data, 54 repeat in brightness, with cycles of 4.8 hours to 5.1 days (3 hours to 20 days were searched), against 15 of 207 similar stars without the extra light, and most of the 54 change more in red than in green. No orbit was measured here, and what makes the extra light is open.'
+claim_type: 'measurement: list from a search of public spectra (8 of the 112 were already published as H-alpha emission stars or candidates; no earlier report found for the other 104 as of 2026-12-27; SIMBAD was offline)'
+kind: stars with extra H-alpha light
 batch_count: 112
 uat:
 - Blue straggler stars
@@ -86,7 +86,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Blue stragglers look too hot and blue for their age. In DESI spectra, 112 candidates are brighter in one hydrogen line, H-alpha, than their other lines predict; eight were already listed for it. About half of those we could test vary in a steady cycle, mostly the way a cool, stretched companion would cause. The companion's own light may explain the line in half of them.
+Blue stragglers look too hot and blue for their age. Of 15,182 stars that look like them in the DESI tables, 112 are brighter in one hydrogen line, H-alpha, than their other lines predict; eight were already listed for it. About half of those we could test vary on a steady cycle, against 7 in 100 similar stars, and mostly the way a cool, stretched companion would cause. A companion's own light may explain the line in half of them.
 
 ## Methods
 DESI stars listed at 6,800 to 9,500 K with high gravity and [Fe/H] below -1. Each star's other lines predict its H-alpha line (method 1). Six bad spectra were removed by eye. A star passes the companion test if the added light of a cool star could not by itself explain the extra light. The test is not perfect: of the made-up companions that method 2 flagged, up to about 1 in 7 also passed its companion test (6 of 25 in one small set).
@@ -105,7 +105,7 @@ Share with extra light, without Gaia DR3 variables (horizontal-branch stars are 
 
 Method 2 finds clearly more among blue stragglers only with the "galaxies" added, and not significantly among stars that move like the halo (0.72%, chance 0.08).
 
-- **ZTF cycles:** 54 of 98 repeat, against 15 of 207 similar stars; 52 of the 54 change over 10% more in red than in green. The orbit is probably twice the cycle: 1 to 5 days for 46.
+- **ZTF cycles** (3 hours to 20 days searched): 54 of 98 repeat, against 15 of 207 similar stars; 52 of the 54 change over 10% more in red than in green. The orbit is probably twice the cycle: 1 to 5 days for 46. A second search, on 69 stars that method 2 flagged (28 of them on this list) and its own comparison stars, finds a cycle in 35 of 64 against 37 of 140; 18 of those 37 are pulsators faster than 0.1 day, which the first search does not cover.
 - **Gaia DR4** calls 100 of the 112 variable, against 92 of the 207, and shows our cycle in 21 of the 22 stars tested.
 - **Infrared:** 62 of 75 are over 0.25 magnitudes too bright, against 1,218 of 12,291 other blue stragglers.
 
@@ -128,3 +128,6 @@ Cycles and infrared are signs of companions, not of gas: stars that pass both co
 
 ## Earlier work
 Eight of the 112 are on LAMOST lists of H-alpha emission stars: all in Zhang et al. (2022, ApJS 259, 38), two of them only as candidates (Gaia DR3 3432018141858485248 and 4014634819245531008), some already in Hou et al. (2016), Skoda et al. (2020), Anusha et al. (2021) or Shridharan et al. (2021). For one of them, Gaia DR3 3809137431748826240, Hou et al. already quote SIMBAD's class "blue straggler". Zhuang et al. (2025, arXiv:2504.10818) found 23 eclipsing pairs with gas discs. Carney et al. (2005, arXiv:astro-ph/0412110) found signs of past mass transfer in metal-poor field blue stragglers, in wider pairs.
+
+## Corrections
+- 2026-12-27: Title, short description, claim and kind now state only what was measured. They no longer call the 112 stars candidate blue stragglers or probable close pairs; what makes the extra light is left open. Added: the range of cycles searched, and a second search with a smaller contrast (35 of 64 against 37 of 140), which only the attached README had given. The measurements are unchanged.

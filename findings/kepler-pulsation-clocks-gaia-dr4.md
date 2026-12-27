@@ -2,7 +2,7 @@
 id: kepler-pulsation-clocks-gaia-dr4
 name: 'Kepler''s pulsation clocks check Gaia DR4: 180 of 227 orbits have the same period'
 short_description: Orbits timed from the beat of pulsating stars match Gaia DR4 for 180 of 227 stars and test its distances
-claim: 'Of 227 Kepler stars with both an orbit timed from their pulsations (Murphy et al. 2018) and an astrometric orbit in Gaia DR4, 180 have the same period within 5%. Orbit sizes of stars with light partners (33 to 131 stars, depending on the method) say that raw DR4 parallaxes are too small by 0.055 to 0.071 milliarcseconds, close to Gaia''s own correction of 0.054; periods below 500 days alone give about 0.11, which we cannot explain. Among Kepler stars with light partners, those in nearly round orbits move about twice as fast across the sky, relative to a circular path around the Galaxy, as those in stretched orbits (medians 38 and 19 km/s), a pattern that Dholakia et al. (2025) had already plotted and described for the same sample.'
+claim: 'Of 227 Kepler stars with both an orbit timed from their pulsations (Murphy et al. 2018) and an astrometric orbit in Gaia DR4, 180 have the same period within 5%. Orbit sizes of stars with light partners (33 to 131 stars, depending on the method) say that raw DR4 parallaxes are too small by 0.055 to 0.071 milliarcseconds, close to Gaia''s own correction of 0.054; periods below 500 days alone give about 0.11, which we cannot explain. Others found a similar overall offset by other methods, among them Deng et al. (2026) and Wentao Li (Skydex). Among Kepler stars with light partners, those in nearly round orbits move about twice as fast across the sky, relative to a circular path around the Galaxy, as those in stretched orbits (medians 38 and 19 km/s), a pattern that Dholakia et al. (2025) had already plotted and described for the same sample.'
 claim_type: confirmation
 kind: binary stars timed by their pulsations
 uat:
@@ -105,3 +105,6 @@ A separate AI agent repeated both measurements with its own code and agrees (REA
 
 ## Discussion
 Dholakia et al. (2025) proposed Gaia DR4 for these stars, Murphy (2025, arXiv:2411.06683) expected many joint orbits from pulsation timing and Gaia DR4, and Fabo Feng (GitHub) had listed targets. Neither result is new in kind. The speeds follow Dholakia et al. (2025) and Fung (Skydex); the offset agrees with standard candles (Deng et al. 2026) and giant binaries (Wentao Li, Skydex).
+
+## Corrections
+- 2026-12-27: The claim now names others who found a similar parallax offset; the page named them only further down. The measurements are unchanged.
