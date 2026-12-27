@@ -1,11 +1,11 @@
 ---
 parent: planet-y-tilted-kuiper-belt-retest
 id: independent-replication
-title: "A separate analysis agrees: the tilt of the 46 objects fades, and other objects rule out the published plane"
+title: "190 Kuiper belt objects, sorted with a second program, also rule out the published tilted plane"
 kind: follow-up
 author: Haden Wasserbaech (@spartanhaden)
 date: '2026-12-27'
-summary: "Repeats both tests of the entry with separate programs. The 46 objects: strength 2.6 with places of May 2025, 1.2 (48% by chance) where found. The 250 others rule out the published plane, and so do 190 of them sorted for resonance by us. Whether the belt is flat stays open."
+summary: "A check of the entry. New: our own sorting of 190 of its 250 objects for resonance with Neptune also rules out the published plane. The tilt of the 46 objects fades here too, as Ilpo Väätäinen was first to publish. Whether the belt is flat stays open."
 evidence:
 - label: Data checked
   value: The 46 objects and the entry's 250 others; Minor Planet Center orbits of 2026-12-23
@@ -43,7 +43,7 @@ reproduce:
 ---
 
 ## Findings
-Wentao Li, Samir Mohammad and Mithil Salunkhe found that the reported tilt of 46 distant objects fades when each is placed where it was found, and that 250 other objects rule out the published plane. We repeated both tests with our own programs and agree.
+Wentao Li, Samir Mohammad and Mithil Salunkhe found that the reported tilt of 46 distant objects fades when each is placed where it was found, and that 250 other objects rule out the published plane. Ilpo Väätäinen had published the fading for the 46 in October 2026. We repeated both tests with our own programs and agree. New here is a second sorting for resonance: 190 of the 250 objects, sorted with a different program, also rule the published plane out.
 
 | | This check | The entry |
 |---|---|---|
@@ -77,3 +77,6 @@ The last two rows are the new part. On 24 December (UTC), before the entry appea
 - The 46 alone do not exclude the published plane (2 Δ ln L 4.55, 10% by chance).
 
 Measured by Haden Wasserbaech, working with Claude AI agents. Data: Minor Planet Center; JPL DE440 (Park et al. 2021); for our sorting of ten objects, orbits from Skydex entries by Nikhil Vinay Sharma (eight), by Joshua Wolk, Will DePue and Luke Farritor (2022 TW58) and by J. Cody (2026 DB67). The entry's sorting, used here for the 250 objects, was made with SBDynT (Spencer et al. 2026, AJ 171, 336; Volk and Malhotra 2025, arXiv:2405.05185). Method and sample: Siraj, Chyba and Tremaine 2025 (MNRAS 543, L27, arXiv:2508.14156).
+
+## Corrections
+- 2026-12-27: Title and summary now lead with the new part, our second sorting for resonance, and name Ilpo Väätäinen as the first to publish the fading of the 46. The numbers are unchanged.

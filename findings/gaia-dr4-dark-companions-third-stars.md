@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-dark-companions-third-stars
-name: 'Low-mass dark companions in Gaia DR4 have extra distant third stars'
+name: 'Stars with a low-mass dark companion in Gaia DR4 have a distant third star more often than ordinary pairs do'
 short_description: 'Stars with a dark partner below 0.8 Suns have a distant third star 1.5-1.6 times as often as ordinary pairs, in two sets'
-claim: 'In two separate sets of Gaia DR4 orbits with a dark companion below 0.8 solar masses (GAMS catalogue), 300 and 205 have a distant third star (1.5 arcsec to 20,000 au), against 196 and 125 expected from matched ordinary binaries: ratios 1.53 (1.36-1.72) and 1.63 (1.42-1.87). The surplus lies beyond 1,000 au (ratios 1.79 and 1.86); closer in, the counts agree with ordinary binaries. For companions of 0.85-2.5 solar masses the sets disagree: 9 seen against 30 expected in the strict set, but 25 against 27 in the looser one, where we had predicted a shortage.'
+claim: 'In two separate sets of Gaia DR4 orbits with a dark companion below 0.8 solar masses (GAMS catalogue), 300 and 205 have a distant third star (1.5 arcsec to 20,000 au), against 196 and 125 expected from matched ordinary binaries: ratios 1.53 (1.36-1.72) and 1.63 (1.42-1.87). The surplus lies beyond 1,000 au (ratios 1.79 and 1.86); closer in, the counts agree with ordinary binaries. For companions of 0.85-2.5 solar masses the sets disagree: 9 seen against 30 expected in the strict set, but 25 against 27 in the looser one, where we had predicted a shortage. Hallakoun et al. (2024) counted third stars beside Gaia orbits with white dwarfs before us (44 of 314), without a comparison sample.'
 claim_type: population comparison
 kind: distant third stars beside dark companions in Gaia orbits
 uat:
@@ -116,3 +116,6 @@ Why there is a surplus is open, and it need not mean that anything happened to t
 - About half of the ordinary binaries of the looser set also serve the strict set. All pass the GAMS quality flag, but 1,640 of the 2,775 looser orbits below 0.8 solar masses fail it; the ratio is about the same for those (1.66) and the rest (1.59).
 - Below 0.8 solar masses, pairs with a dark companion move faster across the sky than their ordinary binaries (median about 50 against 39 km/s), and their visible stars are lighter (0.52 against 0.59 solar masses strict, 0.55 against 0.61 looser). Allowing for both leaves ratios of about 1.5-1.65 (strict) and 1.6-2.0 (looser), depending on the method (not in `verify.py`).
 - Our limits for a third star, the same for both groups, are narrow: we recover 10 of the 14 that Hallakoun et al. 2024 list within 20,000 au of orbits in our sets.
+
+## Corrections
+- 2026-12-27: The claim now names the earlier count by Hallakoun et al. (2024), which the page named only further down. The title now says what the stars are compared with. The measurements are unchanged.
