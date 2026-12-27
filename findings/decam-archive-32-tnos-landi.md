@@ -2,7 +2,7 @@
 id: decam-archive-32-tnos-landi
 name: "Landi survey (lead: SLLTNS18)"
 batch_count: 41
-short_description: "Forty-one candidate icy worlds beyond Neptune, found in old public telescope images"
+short_description: "Landi survey: candidate Kuiper belt objects found in archival telescope images"
 claim: "Forty-one trans-Neptunian object candidates measured in public archival images (609 positions: 603 from DECam and 6 from Subaru HSC). Orbits are fitted for 22 of them, seen in 2 to 6 oppositions between 2013 and 2024. The other 19 were seen in one season only, over 2 to 37 days, and have no determined orbit."
 claim_type: new discovery
 status: candidate
