@@ -1,0 +1,94 @@
+camera,plates,plates_judged,impossible_entries,result
+AAO390,2424,2345,6,no camera-wide error seen
+ASI040,18410,17895,13,no camera-wide error seen
+ASI067,15178,14724,37,no camera-wide error seen
+BAL080,21360,21290,572,corrected here
+BEL016A,1928,1355,9,no camera-wide error seen
+BUC016,180,179,4,more than 2 in 100 impossible; cause not found
+BUC038,10550,10497,34,no camera-wide error seen
+BYU053L,541,0,0,not judged: no hours or too few
+BYU053M,21,0,0,not judged: no hours or too few
+BYU100M,14,0,0,not judged: no hours or too few
+BYU102A,2255,0,0,not judged: no hours or too few
+CLU020,1123,1123,7,no camera-wide error seen
+CLU050,4745,4742,3,no camera-wide error seen
+CRI017A,570,567,26,more than 2 in 100 impossible; cause not found
+CRI017B,49,49,5,not judged: no hours or too few
+CRI040A,222,222,8,more than 2 in 100 impossible; cause not found
+CRI040B,508,498,27,more than 2 in 100 impossible; cause not found
+ESO040,111,111,0,no camera-wide error seen
+ESO100,8055,7706,11,no camera-wide error seen
+GUA010A,438,358,0,no camera-wide error seen
+GUA010B,277,208,1,no camera-wide error seen
+GUA011A,35,34,0,not judged: no hours or too few
+GUA011B,55,37,0,not judged: no hours or too few
+GUA012A,2035,1826,37,more than 2 in 100 impossible; cause not found
+GUA012B,2127,1853,32,no camera-wide error seen
+GUA015,162,150,1,no camera-wide error seen
+GUA040A,8485,8484,32,no camera-wide error seen
+GUA040B,649,649,2,no camera-wide error seen
+GUA040C,4276,4271,11,no camera-wide error seen
+GUA040D,1834,1833,5,no camera-wide error seen
+GUA040E,3653,3591,22,no camera-wide error seen
+GUA070A,569,0,0,not judged: no hours or too few
+HEI040A,4264,0,0,not judged: no hours or too few
+HEI040B,4537,0,0,not judged: no hours or too few
+HLW076,113,113,0,no camera-wide error seen
+JEN060,1257,1130,3,no camera-wide error seen
+KIS105,6728,6570,8,no camera-wide error seen
+KIT400,4144,0,0,not judged: no hours or too few
+KON060,12707,12654,268,corrected here
+MMO019,7139,4028,9,no camera-wide error seen
+MYK012,7438,7438,604,corrected here
+PUL034,74,39,24,not judged: no hours or too few
+QUI021A,66,66,0,no camera-wide error seen
+QUI021B,48,46,0,not judged: no hours or too few
+ROB033,660,0,0,not judged: no hours or too few
+ROE040P,827,487,1,no camera-wide error seen
+ROM060,1548,1388,6,no camera-wide error seen
+ROZ200,1984,1702,54,more than 2 in 100 impossible; cause not found
+SID124,14383,14383,18,no camera-wide error seen
+SIM012A,887,774,756,corrected here
+SON000A,48,48,1,not judged: no hours or too few
+SON000B,204,203,2,no camera-wide error seen
+SON005,2569,2557,0,no camera-wide error seen
+SON006D,12066,12015,4,no camera-wide error seen
+SON006E,12161,12101,4,no camera-wide error seen
+SON006F,12158,12102,0,no camera-wide error seen
+SON006G,11055,11006,3,no camera-wide error seen
+SON006H,10839,10804,6,no camera-wide error seen
+SON006I,8687,8650,0,no camera-wide error seen
+SON006J,8680,8643,0,no camera-wide error seen
+SON006K,7914,7878,0,no camera-wide error seen
+SON006L,8299,8268,1,no camera-wide error seen
+SON006M,8311,8280,0,no camera-wide error seen
+SON006N,8312,8281,0,no camera-wide error seen
+SON006O,8431,8402,1,no camera-wide error seen
+SON007A,8972,8943,0,no camera-wide error seen
+SON007B,8965,8936,0,no camera-wide error seen
+SON007C,925,924,1,no camera-wide error seen
+SON007D,942,941,1,no camera-wide error seen
+SON007E,906,905,1,no camera-wide error seen
+SON007F,890,889,1,no camera-wide error seen
+SON008A,299,287,0,no camera-wide error seen
+SON008B,193,190,0,no camera-wide error seen
+SON009,682,672,0,no camera-wide error seen
+SON010,7080,6640,24,no camera-wide error seen
+SON014A,5249,5176,6,no camera-wide error seen
+SON014B,1733,1728,1212,corrected here
+SON014C,11167,11055,10,no camera-wide error seen
+SON014D,6240,6099,0,no camera-wide error seen
+SON014E,1325,1315,1,no camera-wide error seen
+SON017,7968,7595,1,no camera-wide error seen
+SON030,5311,5128,0,no camera-wide error seen
+SON040A,1658,1594,0,no camera-wide error seen
+SON040B,6855,6784,3,no camera-wide error seen
+SON040C,10719,10582,4,no camera-wide error seen
+SON050,7249,7249,4308,corrected here
+TOK016,865,683,5,no camera-wide error seen
+TOK020,1576,1368,7,no camera-wide error seen
+TUR034,640,0,0,not judged: no hours or too few
+TUR050A,5893,0,0,not judged: no hours or too few
+UPS100,3206,3193,1798,corrected here
+ZVN021,2683,2683,2,no camera-wide error seen
+ZVN040A,3577,3570,8,no camera-wide error seen
