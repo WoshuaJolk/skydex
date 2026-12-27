@@ -1,0 +1,25 @@
+name,group,fall,before,spitzer,lists,check_as_planned,check_first_correction,check_full_correction
+V555 Nor,confirmed nova,fail,no,can't be told,no,not like most novae,not like most novae,not like most novae
+Gaia21dwe (AT 2021wkq),confirmed nova,pass,no,nothing there,no,acts like a nova,acts like a nova,acts like a nova
+V1662 Sco,confirmed nova,pass,can't be told,nothing there,no,acts like a nova,acts like a nova,can't tell
+V1717 Sco,confirmed nova,pass,can't be told,can't be told,no,acts like a nova,can't tell,can't tell
+V3661 Oph,confirmed nova,pass,can't be told,can't be told,no,acts like a nova,acts like a nova,can't tell
+V3662 Oph,confirmed nova,pass,can't be told,can't be told,no,acts like a nova,can't tell,can't tell
+Gaia18cew (AT 2018fcz),confirmed nova,fail,can't be told,can't be told,no,not like most novae,not like most novae,not like most novae
+ZTF23aagmerr,confirmed nova,can't be told,can't be told,nothing there,no,acts like a nova,can't tell,can't tell
+V6568 Sgr,confirmed nova,pass,no,can't be told,no,acts like a nova,acts like a nova,acts like a nova
+V5853 Sgr,confirmed nova,pass,no,nothing there,no,acts like a nova,acts like a nova,acts like a nova
+AT 2024dar,confirmed nova,can't be told,yes,there,no,not like most novae,not like most novae,not like most novae
+V5857 Sgr,confirmed nova,pass,no,can't be told,no,acts like a nova,acts like a nova,acts like a nova
+Gaia22doh (AT 2022sie),other listed eruption,pass,no,nothing there,no,,,
+OGLE GD1154.02.17955,other listed eruption,pass,no,there,no,,,
+WTP 18aagupf,other listed eruption,pass,no,nothing there,no,,,
+Gaia21axf (AT 2021djk),other listed eruption,can't be told,no,can't be told,no,,,
+Gaia17ajx (AT 2017axc),other listed eruption,pass,can't be told,nothing there,no,,,
+AT 2021bxk,other listed eruption,pass,can't be told,can't be told,no,,,
+WTP 20aabiyl,other listed eruption,pass,yes,can't be told,no,,,
+Gaia17ckr (AT 2017gzj),other listed eruption,pass,no,nothing there,no,,,
+WTP 15aalgvq,other listed eruption,pass,can't be told,nothing there,no,,,
+WTP 17aacewn,other listed eruption,pass,can't be told,nothing there,no,,,
+WTP 15aalqal,other listed eruption,can't be told,can't be told,can't be told,no,,,
+V5933 Sgr (OGLE-2015-NOVA-02),other listed eruption,fail,no,there,no,,,
