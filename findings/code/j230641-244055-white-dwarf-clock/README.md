@@ -36,7 +36,7 @@ All values in 1e-17 Hz per second.
 | The error counts | nights drawn anew, plus an allowance for the choice of the model | scatter between whole days |
 | ZTF, 1,876 exposures | -3.76 ± 0.42 | -3.93 ± 0.26 |
 | ATLAS, 4,901 exposures | -4.06 ± 0.53 | -3.93 ± 0.30 |
-| Both | -3.91 ± 0.33 | -3.88 ± 0.21, with whole seasons drawn anew -4.53 to -3.34 (95%) |
+| Both | -3.90 ± 0.33 | -3.88 ± 0.21, with whole seasons drawn anew -4.53 to -3.34 (95%) |
 
 A group holds exposures with the same color, field or telescope, and set of reference pictures. On 27 December 2026 we fitted this light once more with a new program, to see which choice matters:
 
@@ -47,7 +47,7 @@ A group holds exposures with the same color, field or telescope, and set of refe
 | 3.4939461 h | one for each survey | -3.74 | -3.97 | -3.85 |
 | 3.4939461 h | one for each group | -3.93 | -3.93 | -3.88 |
 
-So ZTF's value depends on the curves, ATLAS's on both choices, and the value for both surveys hardly on either. The small differences to the first fit (0.01 to 0.02) come from the way the waves are fitted. With the better period alone, the first fit's own program gives -3.84 for both.
+So ZTF's value depends on the curves, ATLAS's on both choices, and the value for both surveys hardly on either. The small differences to the first fit (at most 0.02) come from the way the waves are fitted. With the better period alone, the first fit's own program gives -3.84 for both.
 
 ## Smaller tests and nuances that the page leaves out
 
