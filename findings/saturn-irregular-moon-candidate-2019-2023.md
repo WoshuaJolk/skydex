@@ -1,0 +1,178 @@
+---
+id: saturn-irregular-moon-candidate-2019-2023
+name: Possible new moon of Saturn, seen in 2019, 2020 and 2023
+short_description: A faint dot circling Saturn backwards, found by adding up public telescope pictures from three different
+  years
+claim: Added-up CFHT images show an unlisted object of about magnitude 26.5 on 12 nights in 2019, 2020 and 2023. One Saturn-centred
+  orbit fits every measured position, with a 17.95 million km, e 0.100 and i 165.7 degrees, so it is probably an irregular
+  moon that has not been announced.
+claim_type: archival candidate
+status: candidate
+kind: Irregular satellite of Saturn
+uat:
+- Saturnian satellites
+- Irregular satellites
+- Astrometry
+moving: true
+discoverer: Paul Friend (@paulamihc)
+discovered_date: '2026-12-27'
+viewer: data-plot
+images:
+  cutouts:
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2019-07-01.webp
+    label: CFHT · 1st Jul 2019 · 44 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2019-07-02.webp
+    label: CFHT · 2nd Jul 2019 · 44 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2019-08.webp
+    label: CFHT · 23rd to 27th Aug 2019 · 141 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2020-06-28.webp
+    label: CFHT · 28th Jun 2020 · 44 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2020-07-20.webp
+    label: CFHT · 20th Jul 2020 · 46 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-08-15.webp
+    label: CFHT · 15th Aug 2023 · 44 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-08-21.webp
+    label: CFHT · 21st Aug 2023 · 44 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-09-15.webp
+    label: CFHT · 15th Sep 2023 · 45 exposures
+  - src: findings/assets/saturn-irregular-moon-candidate-2019-2023/2023-09-18.webp
+    label: CFHT · 18th Sep 2023 · 45 exposures
+  crosshair: false
+  fov_arcsec: 26
+  scale_label: 26 arcsec across · N up, E left · ring marks the fitted orbit
+coords:
+  ra_deg: 336.60707
+  dec_deg: -11.87207
+  epoch_mjd: 60171.5106
+summary_rows:
+- label: orbit round Saturn
+  value: a 17.95 million km · e 0.100 · i 165.7°
+  dim: period about 898 days, retrograde
+- label: seen
+  value: 12 nights in three years
+  dim: 1st July 2019 to 18th September 2023
+- label: brightness
+  value: about magnitude 26.5
+  dim: roughly 2 to 3 km across if as dark as similar moons
+- label: blind test
+  value: signal-to-noise 5.6 on 2nd July 2019
+  dim: at the pixel fixed by the other nights; none of 2,847 random spots reached it
+viewer_data:
+  plot:
+    mode: scatter
+    x_label: East residual (arcsec)
+    y_label: North residual (arcsec)
+    series:
+    - label: 2019 CFHT stacks
+      color: '#d97706'
+      points:
+      - - -0.07
+        - 0.25
+      - - -0.01
+        - 0.07
+      - - 0.12
+        - -0.03
+      - - -0.15
+        - -0.36
+    - label: 2020 CFHT stacks
+      color: '#0f766e'
+      points:
+      - - -0.02
+        - -0.13
+      - - -0.03
+        - 0.05
+      - - -0.02
+        - 0.24
+      - - -0.22
+        - -0.13
+    - label: 2023 CFHT stacks
+      color: '#1d4ed8'
+      points:
+      - - -0.03
+        - -0.17
+      - - 0.08
+        - 0.19
+      - - -0.08
+        - 0.15
+      - - 0.05
+        - 0.03
+reproduce:
+  command: python3 findings/code/saturn-irregular-moon-candidate-2019-2023/moon_fit.py findings/code/saturn-irregular-moon-candidate-2019-2023/positions.csv
+  files:
+  - path: findings/code/saturn-irregular-moon-candidate-2019-2023/moon_fit.py
+    label: Saturn-centred fit, then each year left out in turn
+  - path: findings/code/saturn-irregular-moon-candidate-2019-2023/positions.csv
+    label: Every position used, with errors, exposures and signal-to-noise
+  data_inputs: CFHT MegaCam images from the Canadian Astronomy Data Centre; Gaia DR3; JPL DE421
+credit:
+  observed_by: CFHT MegaCam programmes led by M. Alexandersen, E. Ashton and J.-M. Petit in 2019-20; the CFHT Saturn moon
+    teams in 2023
+  measured_by: Paul Friend, with analysis by Claude (Anthropic)
+  found_by: Paul Friend, with analysis by Claude (Anthropic), in a stacked search of public images
+data:
+  survey: CFHT MegaCam
+  release: public images from CADC
+  usage_rules: Public archive data. Credit the original observers, CFHT and the Canadian Astronomy Data Centre.
+known_check:
+  date: '2026-12-27'
+  sources:
+  - Minor Planet Center ephemerides for all 268 listed irregular moons of Saturn, on 2nd July 2019, 28th June 2020 and 15th
+    September 2023
+  - MPC Isolated Tracklet File, along the whole path from 2004 (27th December 2026)
+  - Skydex repository, by position (27th December 2026)
+  - Jovian Moon Hunt repository, github.com/thunkii/jovian-moon-hunt, by position (27th December 2026)
+  - Saturn candidates S-1567BD and S-D9FEAB, by orbit
+  - Minor Planet Mailing List archive, Saturn moon threads (27th December 2026)
+  result: No match. The nearest listed moon on any of the three dates was over 490 arcsec away.
+reported_to: not yet
+---
+
+## Plain-language summary
+
+This looks like a small moon of Saturn that isn't on the official list. It's too faint to see in any single picture. It shows up when dozens of pictures from one night are lined up on Saturn's motion and added together. I first found it in pictures from 2023, then in 2020, then in 2019 at the place the orbit predicted.
+
+## Introduction
+
+Teams using the Canada-France-Hawaii Telescope (CFHT) photographed the sky around Saturn on many nights between 2019 and 2023, and found most of Saturn's known moons that way. The pictures are public. I searched them again for anything faint moving with Saturn that isn't listed.
+
+## Methods
+
+I calibrated about 45 exposures from each night against Gaia DR3, removed the stars, and added the exposures together along Saturn's motion and a grid of small extra drifts. I linked the leftover dots from four nights in August and September 2023 with Saturn-centred orbits. I then used that orbit to look in 2020, and the 2020 and 2023 orbit to look in nine nights from 2019.
+
+To see how often chance would give the same answer, I repeated the 2019 search at 300 deliberately wrong positions, and added fake moons of the same brightness.
+
+## Results
+
+| Night (UTC) | Exposures | Signal-to-noise | Miss from the fitted orbit, east and north (arcsec) |
+|---|---|---|---|
+| 1st July 2019 | 44 | 5.0 | -0.07, +0.25 |
+| 2nd July 2019 | 44 | 5.4 | -0.01, +0.07 |
+| 26th August 2019 | 52 | 2.5 | +0.12, -0.03 |
+| 27th August 2019 | 44 | 3.2 | -0.15, -0.36 |
+| 27th June 2020 | 44 | 3.9 | -0.02, -0.13 |
+| 28th June 2020 | 44 | 8.1 | -0.03, +0.05 |
+| 20th July 2020 | 46 | 4.1 | -0.02, +0.24 |
+| 16th August 2020 | 29 | 2.7 | -0.22, -0.13 |
+| 15th August 2023 | 44 | 9.9 | -0.03, -0.17 |
+| 21st August 2023 | 44 | 6.5 | +0.08, +0.19 |
+| 15th September 2023 | 45 | 6.7 | -0.08, +0.15 |
+| 18th September 2023 | 45 | 7.3 | +0.05, +0.03 |
+
+- **Whole fit:** chi-squared 10.8 for 18 degrees of freedom, using 12 positions.
+- **2019 as a test:** the orbit from 2020 and 2023 alone missed the 2019 places by 12 to 19 arcsec, against an expected error of about 11 to 18.
+- **2019 nights together:** signal-to-noise 8.0. The best of 300 wrong positions reached 5.4.
+- **Blind test:** a mistake in my set-up left 2nd July 2019 out of the first 2019 search. After fixing it, and before looking at that night, I used the other nights to fix the exact spot. The object was there, within one 0.37 arcsec pixel, at signal-to-noise 5.6. None of 2,847 random spots on that night reached it.
+
+## Discussion
+
+The object goes round Saturn backwards at a distance shared by many of Saturn's small outer moons, so nothing about the orbit is unusual.
+
+Several nights are weak on their own. 26th August 2019 and 16th August 2020 are below signal-to-noise 3, and I included them only because the orbit says where to look. On 29th August and 3rd September 2019 the spot was hidden by brighter stars. On 24th and 25th October 2019 there were only 14 and 19 exposures, which gave signal-to-noise of about 0 and 1 where roughly 2 was expected.
+
+The teams that took these pictures may already know about this object. A mailing list post in April 2025 mentioned ten candidate moons fainter than magnitude 26 that had been submitted but not announced. I can't see that list, so I can't rule out that this is one of them. If it is, the discovery is theirs.
+
+This hasn't been reported to the Minor Planet Center yet. Its guidance for archive pictures asks for positions from single exposures, and this object can't be seen in one. Other moons of Saturn found by adding exposures together have been announced, though, so the next step is to ask the Center how it would like this one reported.
+
+## Acknowledgements
+
+Thank you to the observing teams at CFHT, and to the Canadian Astronomy Data Centre for keeping the images public.
