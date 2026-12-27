@@ -1,0 +1,43 @@
+===== repeating-tde
+4.6 um before mid-2019: 0.90 to 1.08 times the quiet level (11 visits)
+4.6 um maximum 2019.5 to 2022.5: 3.57 +- 0.08 at 2020.18
+4.6 um maximum 2022.5 to 2025: 4.81 +- 0.07 at 2022.75
+4.6 um just before the second flare: 1.57
+ZTF MJD 58600 to 59000: zg +39.2 +- 1.0 microJy at MJD 58718 (39 sigma)
+ZTF MJD 59650 to 60100: zr +52.5 +- 2.4 microJy at MJD 59808 (22 sigma)
+ZTF MJD 60550 to 60900: zg +18.7 +- 1.6 microJy at MJD 60755 (12 sigma)
+ZTF between the flares (MJD 59300 to 59600): -1.9 +- 0.6 microJy
+Next flare if the spacing stays 900 to 1050 days after MJD 60690: MJD 61590 to 61740
+===== repeating-nucleus-2020xwf
+r band, quiet, 2018 to June 2020: 2.3 +- 0.4 microjansky (96 images)
+r band, first outburst, October to December 2020: 34.6 +- 1.8 microjansky (12 images)
+r band, late 2021 to mid 2022: 9.8 +- 0.7 microjansky (25 images)
+r band, second outburst, December 2022 to January 2023: 38.2 +- 1.6 microjansky (9 images)
+r band, spring 2023: 15.0 +- 1.1 microjansky (13 images)
+r band, third outburst, December 2023 to January 2024: 24.5 +- 2.4 microjansky (9 images)
+r band, winter 2024/25: 4.2 +- 1.0 microjansky (24 images)
+r band, October to November 2025: 11.2 +- 1.3 microjansky (9 images)
+r band, January 2026: 24.8 +- 1.3 microjansky (6 images)
+g band, quiet, 2018 to June 2020: -1.4 +- 0.4 microjansky (91 images)
+g band, first outburst, October to December 2020: 37.9 +- 2.8 microjansky (12 images)
+g band, late 2021 to mid 2022: 3.4 +- 1.0 microjansky (25 images)
+g band, second outburst, December 2022 to January 2023: 34.2 +- 1.9 microjansky (9 images)
+g band, spring 2023: 12.4 +- 1.5 microjansky (12 images)
+g band, third outburst, December 2023 to January 2024: 25.1 +- 1.4 microjansky (9 images)
+g band, winter 2024/25: -2.2 +- 0.6 microjansky (34 images)
+g band, October to November 2025: 3.5 +- 1.2 microjansky (8 images)
+g band, January 2026: 20.2 +- 2.3 microjansky (3 images)
+W1: 599 microjansky until mid 2020 (scatter 25), highest 870 +- 16 in 2023.3, factor 1.45
+W2: 505 microjansky until mid 2020 (scatter 16), highest 834 +- 16 in 2023.3, factor 1.65
+===== double-outburst-2023nqt
+Before, April to 13 July 2023: 7.8 +- 0.4 microjansky (46 images)
+First outburst, 22 July to 5 August: 56.5 +- 1.5 microjansky (6 images)
+Fading, 26 August to 8 September: 22.1 +- 2.3 microjansky (5 images)
+28 September to 17 October: 29.7 +- 2.6 microjansky (5 images)
+19 October to 3 November: 43.5 +- 4.2 microjansky (6 images)
+Second outburst, 17 December: 273.9 +- 23.1 microjansky (2 images)
+28 December 2023: 217.3 +- 5.6 microjansky (1 images)
+18 to 30 March 2024: 4.2 +- 1.8 microjansky (4 images)
+First outburst, 22 July to 5 August: absolute magnitude -16.7 (r band, no extinction correction)
+Second outburst, 17 December: absolute magnitude -18.6 (r band, no extinction correction)
+Second outburst over first: factor 5.5 above the earlier level

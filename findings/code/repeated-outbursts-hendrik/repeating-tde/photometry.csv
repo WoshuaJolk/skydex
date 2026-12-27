@@ -1,0 +1,170 @@
+object,year,band,value,err,limit,unit,source
+J065257.8+564141.6,2014.232,W2 4.6um,1.05,0.06,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2014.757,W2 4.6um,1.03,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2015.216,W2 4.6um,0.99,0.05,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2015.748,W2 4.6um,0.98,0.08,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2016.199,W2 4.6um,0.93,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2016.752,W2 4.6um,0.9,0.06,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2017.197,W2 4.6um,1.08,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2017.75,W2 4.6um,1.05,0.06,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2018.181,W2 4.6um,1.0,0.04,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2018.751,W2 4.6um,1.03,0.04,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2019.178,W2 4.6um,0.99,0.08,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2019.752,W2 4.6um,2.94,0.08,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2020.183,W2 4.6um,3.57,0.08,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2020.749,W2 4.6um,2.82,0.1,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2021.18,W2 4.6um,2.06,0.05,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2021.754,W2 4.6um,1.73,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2022.178,W2 4.6um,1.57,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2022.751,W2 4.6um,4.81,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2023.182,W2 4.6um,4.12,0.07,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2023.749,W2 4.6um,3.03,0.06,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2024.179,W2 4.6um,2.6,0.08,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2014.232,W1 3.4um,1.05,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2014.757,W1 3.4um,1.0,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2015.216,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2015.748,W1 3.4um,1.03,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2016.199,W1 3.4um,0.98,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2016.752,W1 3.4um,0.97,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2017.197,W1 3.4um,1.05,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2017.75,W1 3.4um,1.03,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2018.181,W1 3.4um,0.97,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2018.751,W1 3.4um,0.99,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2019.178,W1 3.4um,1.0,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2019.752,W1 3.4um,2.36,0.04,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2020.183,W1 3.4um,2.25,0.05,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2020.749,W1 3.4um,1.64,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2021.18,W1 3.4um,1.39,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2021.754,W1 3.4um,1.2,0.02,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2022.178,W1 3.4um,1.16,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2022.751,W1 3.4um,3.32,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2023.182,W1 3.4um,2.47,0.04,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2023.749,W1 3.4um,1.69,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2024.179,W1 3.4um,1.52,0.03,0,flux relative to quiet level,NEOWISE
+J065257.8+564141.6,2018.313,g,-2.1,4.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.655,g,-1.8,2.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.707,g,-2.0,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.786,g,-5.1,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.865,g,-2.7,1.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.954,g,0.7,3.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.13,g,-2.2,6.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.21,g,-4.8,1.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.289,g,-0.8,1.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.64,g,39.2,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.694,g,36.3,1.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.789,g,35.0,2.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.854,g,21.2,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.96,g,19.1,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.025,g,10.8,3.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.108,g,7.6,1.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.168,g,10.2,3.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.29,g,4.2,2.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.329,g,9.1,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.677,g,4.8,2.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.772,g,-0.8,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.85,g,0.0,1.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.94,g,1.8,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.018,g,0.3,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.112,g,0.0,1.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.156,g,4.4,2.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.264,g,-3.9,1.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.693,g,-1.7,1.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.757,g,-0.7,2.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.843,g,-1.6,1.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.895,g,-7.3,4.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.146,g,1.4,4.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.264,g,0.8,2.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.309,g,-0.0,5.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.389,g,43.2,5.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.741,g,35.2,2.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.813,g,21.6,4.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.894,g,20.4,3.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.088,g,15.5,1.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.287,g,6.9,2.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.75,g,-2.2,3.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.812,g,-0.3,3.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.863,g,1.1,1.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.957,g,3.0,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.05,g,0.5,2.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.133,g,-2.9,1.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.232,g,4.8,4.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.309,g,0.3,3.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.714,g,6.5,4.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.795,g,4.7,2.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.871,g,11.5,3.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.958,g,11.8,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.038,g,15.2,6.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.144,g,6.3,2.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.218,g,18.7,1.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.271,g,13.1,3.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.777,g,2.6,3.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.293,r,0.9,6.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.648,r,-7.4,2.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.707,r,-5.7,1.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.786,r,3.2,4.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.875,r,0.2,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2018.938,r,2.0,2.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.054,r,-1.6,2.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.125,r,0.9,4.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.21,r,1.6,4.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.289,r,-7.2,3.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.392,r,-1.1,7.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.644,r,39.8,2.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.699,r,38.9,3.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.787,r,34.7,6.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.864,r,15.8,4.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2019.955,r,16.8,3.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.032,r,15.6,3.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.107,r,8.5,1.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.168,r,8.3,6.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.275,r,4.6,2.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.362,r,0.3,6.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.615,r,-0.5,2.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.682,r,3.0,4.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.769,r,2.8,1.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.848,r,0.7,1.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2020.941,r,4.2,1.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.018,r,-0.3,2.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.111,r,2.0,1.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.16,r,2.3,2.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.261,r,2.2,2.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.374,r,2.0,5.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.4,r,-3.4,3.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.619,r,-3.1,2.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.686,r,-1.2,1.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.762,r,4.2,3.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.84,r,3.1,2.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2021.895,r,-7.3,2.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.146,r,-2.5,5.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.266,r,1.7,6.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.32,r,18.1,8.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.391,r,29.7,3.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.611,r,45.2,4.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.625,r,52.5,2.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.747,r,38.9,4.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.811,r,19.9,3.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.895,r,14.8,3.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2022.982,r,11.3,5.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.073,r,7.1,3.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.144,r,-2.2,3.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.289,r,7.8,1.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.389,r,-1.6,1.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.622,r,1.8,1.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.75,r,1.6,3.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.812,r,-0.4,4.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.863,r,-4.3,8.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2023.964,r,-2.1,4.0,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.055,r,15.6,8.6,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.126,r,-1.1,4.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.223,r,-5.1,5.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.406,r,1.8,4.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.709,r,3.6,3.5,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.799,r,13.4,4.3,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.88,r,9.7,3.4,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2024.955,r,10.8,2.8,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.126,r,7.8,6.1,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.209,r,17.1,5.9,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.283,r,3.9,6.7,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.337,r,16.3,2.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.713,r,6.7,5.2,0,microJy above quiet level,ZTF
+J065257.8+564141.6,2025.774,r,3.6,4.4,0,microJy above quiet level,ZTF
