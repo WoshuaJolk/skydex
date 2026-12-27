@@ -1,0 +1,8 @@
+star,table,gaia_source,ogle_period_d,gaia_solution_type,gaia_period_d,period_error,significance,eccentricity,eccentricity_error,inclination_deg,inclination_error,semi_major_axis_mas,semi_major_axis_error,parallax_mas,parallax_error,periastron_days_from_2017.5,periastron_error,argument_of_periastron_deg,argument_error
+OGLE-BLG-ECL-114214,list,DR4 4068572732249948288,6.0092034,Orbital,427.90,4.7,10.7,0.475,0.11,87.7,4.3,0.2879,0.027,0.7633,0.026,25.9,19.4,314.1,16.8
+OGLE-BLG-ECL-315905,list,DR4 4063267966596737280,7.5075879,Orbital,838.15,19.3,9.1,0.162,0.21,91.0,4.6,0.4437,0.049,0.6562,0.033,362.4,129.3,89.5,55.0
+OGLE-BLG-ECL-563694,list,DR4 4062797036413836800,10.1797193,OrbitalPoorlyConstrained,2056.22,649.0,3.7,0.680,0.08,116.6,4.7,1.1092,0.301,0.4653,0.026,375.9,30.5,105.5,5.4
+OGLE-BLG-ECL-151492,likely,DR4 4056155676938476800,1.1958677,EclipsingBinary,1.1958695,,0.0,0.00,,77.6,7.2,,,,,,,,
+OGLE-GD-ECL-046713,list,DR4 3045196757071182976,0.8111159,EclipsingBinary,0.8111181,,0.0,0.00,,70.5,1.9,,,,,,,,
+OGLE-GD-ECL-092760,list,DR4 5526501476811829120,1.1140297,EclipsingBinary,1.1140172,,0.0,0.00,,75.6,1.7,,,,,,,,
+OGLE-GD-ECL-277604,list,DR4 5868341158059602432,2.6758828,EclipsingBinary,2.6758904,,0.0,0.00,,78.9,0.3,,,,,,,,

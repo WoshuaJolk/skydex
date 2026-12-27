@@ -1,0 +1,24 @@
+star,ra_deg,dec_deg,catalogue_period_d,reason
+OGLE-BLG-ECL-025424,262.91617,-29.45911,10.945931,not settled: the change is too weak in our second test
+OGLE-BLG-ECL-032430,263.50333,-26.93147,10.637113,the period in the catalogue is wrong; the true one is about 15.9556 days and the eclipses are constant
+OGLE-BLG-ECL-046139,264.31604,-28.59506,6.648108,the period in the catalogue is wrong; the true one is about 9.9719 days and the eclipses are constant
+OGLE-BLG-ECL-057628,264.92371,-35.25281,1.223495,not settled: the change is too weak in our second test
+OGLE-BLG-ECL-063134,265.20075,-27.20733,6.306468,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-BLG-ECL-109831,266.96188,-34.82636,18.230658,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-BLG-ECL-139035,267.87525,-29.67958,1.515203,TESS fits a constant depth better
+OGLE-BLG-ECL-171402,268.56637,-29.94444,17.286212,the period in the catalogue is wrong; the true one is about 25.934 days and the eclipses are constant
+OGLE-BLG-ECL-171877,268.57596,-29.9705,23.337523,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-BLG-ECL-176188,268.66962,-31.90311,25.256624,not settled: four times the catalogue period does about as well
+OGLE-BLG-ECL-194285,269.05437,-32.96681,3.324372,the period in the catalogue is wrong; the true one is about 9.9733 days and the eclipses are constant
+OGLE-BLG-ECL-202109,269.22054,-20.76758,10.48302,change not supported by the data
+OGLE-BLG-ECL-228724,269.79088,-28.35331,8.670151,not settled: the change is too weak in our second test
+OGLE-BLG-ECL-246514,270.18887,-28.07092,57.496068,the period in the catalogue is wrong; the true one is about 114.99 days and the eclipses are constant
+OGLE-BLG-ECL-274423,270.82992,-28.58875,3.491134,the period in the catalogue is wrong; the true one is about 6.98223 days and the eclipses are constant
+OGLE-BLG-ECL-279929,270.95508,-28.04631,0.968241,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-BLG-ECL-284849,271.06867,-27.62761,101.727996,no change of depth once the uneven coverage is allowed for
+OGLE-BLG-ECL-308431,271.61833,-28.07708,12.243823,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-BLG-ECL-327367,272.11904,-31.93722,7.318102,not settled: the change is too weak in our second test
+OGLE-BLG-ECL-454195,256.82292,-37.60631,7.415855,change not supported by the data
+OGLE-BLG-ECL-530771,265.96312,-26.76267,1.957262,no change of depth once the uneven coverage is allowed for
+OGLE-BLG-ECL-568154,270.27279,-28.03322,47.152928,not settled: in our second test a pair with constant eclipses and a slightly different period fits as well or better
+OGLE-GD-ECL-160573,157.73492,-58.69683,1.679997,TESS fits a constant depth better
