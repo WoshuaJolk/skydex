@@ -423,7 +423,7 @@ reproduce:
     - path: findings/code/harvard-plate-dates-and-times/uncorrected_batches.csv
       label: Five more problem batches without a correction for each plate
     - path: findings/code/harvard-plate-dates-and-times/fa_comparison.csv
-      label: Our corrections for 1,362 FA plates beside those already on Skydex
+      label: Our corrections for 1,223 FA plates beside those already on Skydex, and 139 withdrawn
     - path: findings/code/harvard-plate-dates-and-times/reproduce.py
       label: Recomputes the counts and checks quoted here
     - path: findings/code/harvard-plate-dates-and-times/plates.csv
@@ -476,6 +476,10 @@ Of 1,728 plates moved by 20 hours or more, 805 fit the order of their neighbours
 ## Discussion
 Most batches were sampled: we read the jackets of only 413 of these plates, so some plates inside a "confirmed" batch may be exceptions. In the two batches where we read every jacket, a single shift for the whole batch had been wrong. For 120 plates the hour is in doubt or was never recorded.
 
-For the FA series, our separate corrections agree within 4 minutes with [Coughlin's](https://skydex.org/harvard-fa-plate-times-1949-1954) for 1,037 of 1,051 shared plates and differ by exactly one day for 14. We also list 311 FA plates that page does not correct, 16 of which it lists as fine; none are counted here.
+For the FA series, our separate corrections agree within 4 minutes with [Coughlin's](https://skydex.org/harvard-fa-plate-times-1949-1954) for 1,049 of 1,051 shared plates. We also list 172 FA plates that page does not correct. Of our 1,223 FA plates, 1,085 start within 3 minutes of a companion camera when corrected, against 45 as recorded. None are counted here.
 
 This is not a full census, because many plates have too few stars to test. Reading every jacket in the listed batches would settle most of what remains.
+
+## Corrections
+- 2026-12-27: Fixed the FA comparison table; the 2,933 plates counted here are the same. We withdrew our corrections for 139 FA plates, most between fa12117 and fa13290, because 104 of them match a companion camera's time as recorded. We moved 17 FA plates by one day, which now agrees with Coughlin's dates for 13 of the 14 listed on that page (not fa13430). Seven FA plates are marked doubtful.
+- 2026-12-27: Plate ai44377 now has an hour (06:02 UT on 6 May 1954), from the hourly run of its neighbours.
