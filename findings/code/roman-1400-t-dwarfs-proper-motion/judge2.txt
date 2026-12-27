@@ -1,0 +1,12 @@
+1|yes|yes|moved|-0.2,0.25|
+2|no|yes|not moved|0.0,0.1|red mark empty; star at blue in both
+3|no|yes|not moved|0.0,0.0|red mark empty
+4|yes|yes|moved|-0.4,0.0|neighbour offset 0.1-0.15 same direction; shift is larger
+5|yes|yes|cannot tell|0.18,0.13|leans moved; blob between marks, shift under claim
+6|yes|yes|moved|0.32,0.13|low confidence: OLD faint, extended up-left
+7|no|yes|not moved|-0.07,0.05|red mark empty
+8|yes|no|not moved|0.0,0.05|faint extension of the blob near blue
+9|yes|yes|moved|0.27,0.18|
+10|yes|yes|moved|0.4,0.43|
+11|no|yes|not moved|-0.05,0.05|red mark empty
+12|yes|yes|moved|-0.27,0.07|no reference object; small shift

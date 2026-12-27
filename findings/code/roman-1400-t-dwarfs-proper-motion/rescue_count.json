@@ -1,0 +1,71 @@
+{
+ "point_sources": 110307,
+ "not_searched": 11472,
+ "not_searched_now_found": 8351,
+ "movers": 3068,
+ "movers_not_searched": 204,
+ "loss_by_tile_J_under_over_22": [
+  [
+   0.2957,
+   0.2075
+  ],
+  [
+   0.021,
+   0.1088
+  ],
+  [
+   0.0092,
+   0.0299
+  ]
+ ],
+ "loss_counts": [
+  [
+   [
+    139,
+    470
+   ],
+   [
+    11,
+    53
+   ]
+  ],
+  [
+   [
+    21,
+    999
+   ],
+   [
+    16,
+    147
+   ]
+  ],
+  [
+   [
+    11,
+    1198
+   ],
+   [
+    6,
+    201
+   ]
+  ]
+ ],
+ "scope": {
+  "total": 342,
+  "never_searched": 220,
+  "equal_shift_rule": 122,
+  "with_photometry": 328
+ },
+ "searched_movers_failing_only_rule_e_at_the_wrong_place": 6,
+ "searched_movers_passing_rule_e_only_at_the_wrong_place": 8,
+ "compact_galaxies": {
+  "evaluation_cells": 42046,
+  "pass_uncorrected": 38,
+  "pass_date_corrected": 38
+ },
+ "shift_arcsec_5_50_95": [
+  0.047,
+  0.144,
+  0.277
+ ]
+}

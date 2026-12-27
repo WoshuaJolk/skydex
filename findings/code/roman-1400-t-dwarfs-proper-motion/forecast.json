@@ -1,0 +1,250 @@
+{
+ "J_eso_minus_F129_of_ordinary_stars": 0.11,
+ "J_minus_F129_AB_of_T4_T9": [
+  -0.51,
+  -0.52,
+  -0.54,
+  -0.55,
+  -0.58,
+  -0.58
+ ],
+ "before (A4)": {
+  "total": 16.6,
+  "density_error": 1.3,
+  "by_tile_w_c_e": [
+   3.69,
+   5.95,
+   6.95
+  ],
+  "survive": 0.249,
+  "by_type": {
+   "T4": 1.9,
+   "T5": 5.1,
+   "T6": 4.9,
+   "T7": 2.8,
+   "T8": 1.8,
+   "T9": 0.1
+  }
+ },
+ "1 J detection": {
+  "total": 17.8,
+  "density_error": 1.4,
+  "by_tile_w_c_e": [
+   3.81,
+   6.31,
+   7.64
+  ],
+  "survive": 0.267,
+  "by_type": {
+   "T4": 1.9,
+   "T5": 5.4,
+   "T6": 5.2,
+   "T7": 3.0,
+   "T8": 2.1,
+   "T9": 0.1
+  }
+ },
+ "2 velocities": {
+  "total": 20.7,
+  "density_error": 1.7,
+  "by_tile_w_c_e": [
+   4.68,
+   7.55,
+   8.43
+  ],
+  "survive": 0.312,
+  "by_type": {
+   "T4": 2.5,
+   "T5": 6.5,
+   "T6": 6.2,
+   "T7": 3.4,
+   "T8": 1.9,
+   "T9": 0.1
+  }
+ },
+ "3 thick disc (A6)": {
+  "total": 24.7,
+  "density_error": 2.1,
+  "by_tile_w_c_e": [
+   5.98,
+   8.81,
+   9.89
+  ],
+  "survive": 0.333,
+  "by_type": {
+   "T4": 3.2,
+   "T5": 8.1,
+   "T6": 7.4,
+   "T7": 3.7,
+   "T8": 2.1,
+   "T9": 0.1
+  }
+ },
+ "4 band dates (A7)": {
+  "total": 19.1,
+  "density_error": 1.6,
+  "by_tile_w_c_e": [
+   5.01,
+   7.37,
+   6.7
+  ],
+  "survive": 0.257,
+  "by_type": {
+   "T4": 2.6,
+   "T5": 6.6,
+   "T6": 5.7,
+   "T7": 2.8,
+   "T8": 1.4,
+   "T9": 0.0
+  }
+ },
+ "5 look-up loss = corrected (A8)": {
+  "total": 17.3,
+  "density_error": 1.5,
+  "by_tile_w_c_e": [
+   4.0,
+   6.59,
+   6.73
+  ],
+  "survive": 0.231,
+  "by_type": {
+   "T4": 2.3,
+   "T5": 5.9,
+   "T6": 5.1,
+   "T7": 2.5,
+   "T8": 1.4,
+   "T9": 0.0
+  }
+ },
+ "height 200 pc": {
+  "total": 13.0,
+  "density_error": 1.1,
+  "by_tile_w_c_e": [
+   3.07,
+   4.95,
+   4.96
+  ],
+  "survive": 0.242,
+  "by_type": {
+   "T4": 1.8,
+   "T5": 4.5,
+   "T6": 3.8,
+   "T7": 1.9,
+   "T8": 0.9,
+   "T9": 0.0
+  }
+ },
+ "height 400 pc": {
+  "total": 20.4,
+  "density_error": 1.8,
+  "by_tile_w_c_e": [
+   4.53,
+   7.8,
+   8.02
+  ],
+  "survive": 0.217,
+  "by_type": {
+   "T4": 2.8,
+   "T5": 7.2,
+   "T6": 6.3,
+   "T7": 2.7,
+   "T8": 1.3,
+   "T9": 0.0
+  }
+ },
+ "Best+2021 densities": {
+  "total": 12.4,
+  "density_error": 1.2,
+  "by_tile_w_c_e": [
+   2.85,
+   4.78,
+   4.82
+  ],
+  "survive": 0.23,
+  "by_type": {
+   "T4": 1.8,
+   "T5": 4.5,
+   "T6": 3.4,
+   "T7": 2.2,
+   "T8": 0.5,
+   "T9": 0.0
+  }
+ },
+ "6 both losses repaired (A8)": {
+  "total": 23.6,
+  "density_error": 2.0,
+  "by_tile_w_c_e": [
+   6.01,
+   8.39,
+   9.15
+  ],
+  "survive": 0.318,
+  "by_type": {
+   "T4": 3.1,
+   "T5": 8.0,
+   "T6": 7.0,
+   "T7": 3.5,
+   "T8": 1.9,
+   "T9": 0.1
+  }
+ },
+ "6 height 200 pc": {
+  "total": 19.2,
+  "density_error": 1.6,
+  "by_tile_w_c_e": [
+   5.06,
+   6.68,
+   7.41
+  ],
+  "survive": 0.357,
+  "by_type": {
+   "T4": 2.4,
+   "T5": 6.2,
+   "T6": 5.6,
+   "T7": 3.0,
+   "T8": 1.8,
+   "T9": 0.1
+  }
+ },
+ "6 height 400 pc": {
+  "total": 28.1,
+  "density_error": 2.4,
+  "by_tile_w_c_e": [
+   7.09,
+   10.13,
+   10.86
+  ],
+  "survive": 0.299,
+  "by_type": {
+   "T4": 3.7,
+   "T5": 9.4,
+   "T6": 8.4,
+   "T7": 4.2,
+   "T8": 2.4,
+   "T9": 0.1
+  }
+ },
+ "6 Best+2021 densities": {
+  "total": 17.5,
+  "density_error": 1.6,
+  "by_tile_w_c_e": [
+   4.4,
+   6.2,
+   6.87
+  ],
+  "survive": 0.321,
+  "by_type": {
+   "T4": 2.4,
+   "T5": 6.2,
+   "T6": 4.7,
+   "T7": 3.2,
+   "T8": 0.8,
+   "T9": 0.1
+  }
+ },
+ "chance_of_26_or_more": {
+  "counting_only": 0.03,
+  "with_density_error": 0.039
+ },
+ "chance_of_14_or_more_east": 0.009
+}

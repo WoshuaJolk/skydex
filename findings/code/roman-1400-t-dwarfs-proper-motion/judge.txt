@@ -1,0 +1,52 @@
+1|yes|yes|moved|-0.50,-0.63|OLD slightly below blue mark
+2|yes|yes|moved|-0.03,0.22|low confidence; small shift, OLD 0.15 off blue
+3|yes|yes|moved|-0.45,0.17|brighter neighbour at (1.6,-0.4)
+4|yes|yes|moved|-0.60,0.50|
+5|yes|yes|moved|0.33,0.13|low confidence: OLD faint, elongated to upper left
+6|yes|yes|moved|-0.52,0.00|
+7|yes|yes|moved|-0.68,-0.05|
+8|yes|yes|moved|-0.60,-0.07|
+9|yes|yes|moved|0.13,0.50|
+10|yes|yes|moved|0.70,0.33|bright galaxy at bottom edge
+11|yes|yes|moved|0.25,0.60|
+12|yes|yes|moved|-0.17,0.43|NEW faint, slightly wide in x
+13|yes|yes|moved|0.22,0.37|
+14|yes|yes|moved|-0.43,0.70|neighbour (2.4,1.35) shifts about 0.15
+15|yes|yes|moved|0.13,0.67|
+16|yes|yes|moved|-0.35,0.22|
+17|yes|yes|moved|-0.23,0.20|small shift
+18|yes|yes|moved|0.05,0.38|faint in both
+19|yes|yes|moved|-0.65,0.22|
+20|yes|yes|moved|0.45,0.60|OLD very faint
+21|yes|yes|moved|-0.55,0.50|
+22|no|yes|not moved|0.00,0.00|red mark empty
+23|yes|no|not moved|-0.05,0.00|star at red in both
+24|yes|no|not moved|0.00,0.05|OLD faint extension toward blue mark
+25|yes|yes|moved|0.28,0.20|OLD slightly elongated
+26|yes|no|cannot tell|none|OLD is pure noise, no source visible
+27|yes|yes|moved|-0.12,0.28|OLD 0.1 short of blue mark
+28|no|yes|not moved|-0.05,0.05|red mark empty
+29|yes|yes|moved|0.17,0.13|low confidence: shift about half of claimed
+30|yes|yes|moved|-0.20,0.27|
+31|yes|yes|moved|0.20,0.90|edge neighbour offset 0.2 in y; artefact at (1.8,-1.1)
+32|yes|yes|moved|-0.43,0.25|
+33|yes|no|not moved|-0.05,0.05|star at red in both
+34|yes|yes|moved|-0.40,0.12|
+35|no|yes|not moved|-0.02,0.03|red mark empty
+36|yes|no|not moved|-0.07,0.08|star at red in both
+37|no|yes|not moved|-0.03,0.05|red mark empty
+38|yes|yes|moved|-0.05,0.30|
+39|yes|yes|moved|-0.40,0.00|galaxy offset 0.1 the same way
+40|yes|yes|moved|-0.25,-0.25|
+41|yes|no|not moved|-0.07,0.07|star at red in both
+42|no|yes|not moved|0.02,-0.05|red mark empty
+43|yes|yes|moved|-0.27,0.07|small shift
+44|yes|yes|moved|-0.65,0.30|
+45|no|no|not moved|0.00,0.00|extended or elongated in NEW, likely galaxy
+46|yes|yes|moved|0.32,-0.12|
+47|yes|yes|moved|0.08,0.77|
+48|yes|yes|moved|-0.53,0.08|
+49|yes|no|not moved|0.03,0.00|star at red in both
+50|yes|yes|moved|-0.75,-0.18|
+51|no|yes|not moved|0.00,0.10|red mark empty
+52|yes|yes|moved|-0.07,0.40|

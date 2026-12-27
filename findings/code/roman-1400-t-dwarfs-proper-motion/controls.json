@@ -1,0 +1,28 @@
+{
+ "shellqs_T2": {
+  "separation_arcsec": 0.28,
+  "J_eso": 20.84,
+  "offset_J": [
+   0.618,
+   -0.37
+  ],
+  "moved": true,
+  "F087_F129": 2.24,
+  "F106_F129": 0.51,
+  "F129_F146": 0.13,
+  "F129_F213": 0.66,
+  "passes_cuts": false
+ },
+ "direction": {
+  "along": 21,
+  "against": 5,
+  "mean_offset": [
+   0.146,
+   -0.28
+  ],
+  "lag_direction": [
+   0.65,
+   -0.76
+  ]
+ }
+}

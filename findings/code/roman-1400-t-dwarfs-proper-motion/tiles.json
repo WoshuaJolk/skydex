@@ -1,0 +1,26 @@
+{
+ "years": [
+  10.7,
+  14.2,
+  16.5
+ ],
+ "share": [
+  0.295,
+  0.348,
+  0.358
+ ],
+ "expected_T4plus": [
+  3.67,
+  6.01,
+  6.96
+ ],
+ "expected_total": 16.65,
+ "star_leak": 0.0164,
+ "found": [
+  6,
+  6,
+  14
+ ],
+ "found_total": 26,
+ "poisson_p_at_least_found": 0.0202
+}
