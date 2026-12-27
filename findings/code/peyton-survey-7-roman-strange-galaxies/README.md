@@ -1,10 +1,10 @@
 # Peyton Survey, Data Release 7: strange galaxies in Roman's first public pictures
 
-Version 1.0, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.1, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 1,302 galaxies, alone, in pairs or in small groups, whose light has a strange shape (hooks, corners, S shapes, tails, bows, chains, loops, rings, fans and shells): Peyton-2001 to Peyton-3302. All were found in the first public pictures of NASA's Nancy Grace Roman Space Telescope, which it took while it was being tested. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. A galaxy is on the list only if two separate looks both found its shape strange and a third, stricter look at a larger picture did not take that back. For 956 the third look was sure (`clear`), for 346 it was not (`doubtful`). Jason Peyton started the survey and set its goals.
 
-**Others had 37 of the 1,302 first.** The columns `listed_before`, `listed_by`, `listed_date` and `listed_link` in `tables/strange_galaxies.csv` say who and when. Please cite them, not us, for those galaxies. More may be known: we could not read every list, and new ones from these pictures appear every week.
+**Others had 40 of the 1,302 first.** The columns `listed_before`, `listed_by`, `listed_date` and `listed_link` in `tables/strange_galaxies.csv` say who and when. Please cite them, not us, for those galaxies. More may be known: we could not read every list, and new ones from these pictures appear every week.
 
 Data Release 6 belongs to the survey's search in radio pictures, which has numbers of its own.
 
@@ -13,7 +13,7 @@ Data Release 6 belongs to the survey's search in radio pictures, which has numbe
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey VII: 1,302 hooks, corners, S shapes and other strange galaxies in the first public pictures of the Roman Space Telescope, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 7, version 1.0.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 7, version 1.1.
 
 ## What is in here
 
@@ -83,3 +83,8 @@ All pictures, and the measurements made from them, come from public mosaics of t
 - Some finds are two galaxies on the same line of sight, above all among the corners and chains.
 - Most redshifts are estimates from colors.
 - Light trails of stars made some false shapes. We found and removed those that we could see; a few may be left.
+
+## Changes
+
+- Version 1.1, December 27, 2026, with version 2 of the paper. Credit for four finds: @pmcao, Anna Cao and Alex Cao had described the shapes of Peyton-2111, 2764 and 2904 on Skydex on December 12, and nilium and graham_d had noted Peyton-3026 as a possible lens in the forum of Space Warps in 2024. The note on Peyton-2444 tells of the two bright spots in its middle. The first version of the paper named a collection of lenses with 52,592 entries; that was the wrong file, a list of microlensing events. The list of the real lenses and candidates by Euclid's lens team, 29,246 entries, has only Peyton-3026 among our finds. No shape, no length and no redshift changed.
+- Version 1.0, December 26, 2026: first version.
