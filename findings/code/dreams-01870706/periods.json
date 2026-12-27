@@ -1,5 +1,5 @@
 {
-  "title": "1 possible hot subdwarf pulsator with a 369.75-second cycle",
+  "title": "1 rapid pulsator candidate with a 369.75-second signal at two DREAMS positions",
   "report": "https://skydex.org/dreams-01870706",
   "author": "Xinghang Yu (@bestdo77)",
   "object_count": 1,
@@ -9,7 +9,7 @@
     "01870706": {
       "designation": "DREAMS 01870706",
       "candidate_type": "Possible hot subdwarf pulsator",
-      "evidence": "The two bands agree to within a millisecond. A nearby extraction retains most of the signal.",
+      "evidence": "Shared exposures at DREAMS 01870706 and 01870236. No significant phase lag. The variable is unresolved.",
       "report": "https://skydex.org/dreams-01870706",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4181",
@@ -38,11 +38,34 @@
             "dim": "Using the reference flux at extraction 1217"
           },
           {
-            "label": "Nearby extraction",
-            "value": "80.3% in r and 86.7% in z",
-            "dim": "Count amplitude at position 11257 relative to 1217"
+            "label": "Peak time at 01870236 relative to 01870706",
+            "value": "-2.02 s in r, -0.99 s in z",
+            "dim": "Both 95% intervals include zero. The two positions share exposures."
           }
-        ]
+        ],
+        "second_extraction": {
+          "designation": "DREAMS 01870236",
+          "tile_star": 11257,
+          "apparent_separation_arcsec": 0.46,
+          "local_period_s": {
+            "r": 369.74754,
+            "z": 369.74742
+          },
+          "interpretation": "Same signal on shared images. No independent variable assigned."
+        },
+        "paired_peak_time_01870236_minus_01870706_s": {
+          "method": "Common frequency with nightly offsets, 20000 paired night bootstrap draws. Estimate, 2.5th and 97.5th percentiles.",
+          "r": [
+            -2.02,
+            -6.23,
+            1.67
+          ],
+          "z": [
+            -0.99,
+            -6.28,
+            3.47
+          ]
+        }
       },
       "other_folds": [
         {
