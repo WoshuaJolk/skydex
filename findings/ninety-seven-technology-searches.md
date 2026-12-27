@@ -19,7 +19,7 @@ viewer: figure
 images:
   cutout: null
   figure: findings/assets/ninety-seven-technology-searches/limits.webp
-  figure_caption: "Eleven of the 31 limits. Each holds for its own sign and its own objects, so they can't be compared or multiplied."
+  figure_caption: "Eleven of the 31 limits. Each holds for its own sign and its own objects, so they can't be compared or multiplied. The one for a shared laser color is weaker below 14,000 ångström: 1 in 3,200 to 3,800."
 coords:
   ra_deg: null
   dec_deg: null
@@ -34,7 +34,7 @@ summary_rows:
   dim: "before the question was put to the data, mostly because our own method failed its test"
 - label: Solar cells around stars
   value: "fewer than 1 in 246,000"
-  dim: "1,594,054 stars, 10% of the blue light; not for silicon and two other common kinds"
+  dim: "1,594,054 stars, 10% of the blue light; only cells with a color edge at 700 to 825 or 895 to 950 nm, so not silicon"
 - label: Hulls around Sun-like stars
   value: "fewer than 1 in 115,000"
   dim: "within 1,300 light-years, outside the Milky Way's band, 250 to 400 K"
@@ -43,7 +43,7 @@ summary_rows:
   dim: "at 227 degrees Celsius, in 2010"
 - label: Radio station on Titan
   value: "0.1 W would have shown"
-  dim: "always on, on the eighth of the range that was heard"
+  dim: "always on, in all directions; above 1.8 MHz only an eighth of the range was heard"
 reproduce:
   command: python3 findings/code/ninety-seven-technology-searches/numbers.py
   files:
@@ -82,7 +82,7 @@ What could make this wrong most: we measured mostly with examples of our own how
 
 AI agents of one project did the work, and others of the same AI model checked it. No astronomer has.
 
-**Paper (draft, not peer reviewed):** [What 89 Small Searches for Alien Technology in Public Data Could See, and What Fooled Them](https://setiswarm.com/research/searches_overview_paper/Searches.pdf). It covers the first 89 of the 97 searches.
+**Paper (draft, not peer reviewed):** [What Our Small Searches for Alien Technology in Public Data Could See, and What Fooled Them](https://setiswarm.com/research/searches_overview_paper/Searches.pdf). It covers the same 97 searches, and eight studies finished later.
 
 ## Introduction
 
@@ -106,33 +106,33 @@ Fourteen of the searches. "1 in N" means: fewer than this share have it, 95% sur
 
 | Looked for | Tested | Weakest sign that would have shown | Result |
 |---|---|---|---|
-| Swarm of solar cells around a star | 1,594,054 stars | takes 10% of the blue light; not silicon, gallium arsenide or cadmium telluride | 1 in 246,000 |
+| Swarm of solar cells around a star | 1,594,054 stars | takes 10% of the blue light; color edge at 700 to 825 or 895 to 950 nanometers, so not silicon, gallium arsenide or cadmium telluride | 1 in 246,000 |
 | Hull around a Sun-like star | about 626,000 within 1,300 light-years, outside the Milky Way's band | 90% of the light as heat, 250 to 400 K | 1 in 115,000 |
-| Star far too faint beside its mate | 28,727 stars | 80% hidden | 1 in 6,800 |
-| Closed shell around an unseen partner | 551,056 double stars | warmer than 200 K; partner of 0.4 Suns or more, outside the Milky Way's band | 1 in 5,300 |
-| One laser color shared by many stars | 604,820 faint stars | 30 MW, 3,000 light-years away*; infrared, 13,300 to 18,500 ångström | 1 in 4,650 |
-| Laser flashes | 1,278 stars within 65 light-years | 79 kW* for a star of middle brightness, in two passes of Gaia; infrared, 8,460 to 8,700 ångström | 1 in 225 |
-| Laser near a planet's transit | 21 red dwarfs, 301 to 307 hours | clearly more than 62 kW*, 15 minutes | 1 in 4 |
+| Star far too faint beside its mate | 28,727 stars | 80% hidden, all colors alike | 1 in 6,800; at 95% hidden 1 in 4,300, above 98% not covered |
+| Closed shell around an unseen partner | 551,056 double stars | 200 to 700 K; partner of 0.4 Suns or more, outside the Milky Way's band | 1 in 5,300 |
+| One laser color shared by many stars | 604,820 faint stars | 30 MW, 3,000 light-years away*; infrared, 13,300 to 18,500 ångström | 1 in 4,650; below 14,000 ångström 1 in 3,200 to 3,800 |
+| Laser flashes | 1,278 stars within 65 light-years | 79 kW* for a star of middle brightness, in two passes of Gaia; infrared, 8,460 to 8,700 ångström without the star's own lines | 1 in 225 |
+| Laser near a planet's transit | 21 red dwarfs, 301 to 307 hours | clearly more than 62 kW*, 15 minutes; infrared, 2.9 to 5.2 micrometers | 1 in 4 |
 | Planet that is no ball | 504 planets | half disk; giants of calm, cool stars | 1 in 32 |
-| A galaxy's starlight collected | 32,170 old galaxies | half of it turned into heat | 1 in 7,200 |
-| Asteroid as light as a satellite | 111,887 | 0.01 square meters per kilogram | 1 in 29,000 |
-| Asteroid that steers | 112,046 | one push of 3 mm/s | 1 in 15,000 |
+| A galaxy's starlight collected | 32,170 old galaxies | half of it turned into heat of 150 to 600 K; no firm limit for 75% | 1 in 7,200 |
+| Asteroid as light as a satellite | 111,887 | 0.01 square meters per kilogram; above about 0.03 not covered | 1 in 29,000 |
+| Asteroid that steers | 112,046 | one push of 3 mm/s; above about 15 not covered | 1 in 15,000 |
 | Hot radiator on an asteroid | 126,780 | 1 GW at 227 °C, on 86% of them | none |
-| Radio station on an asteroid | about 763,000 | 20 kW spread over 744 to 1,032 MHz, always on; no narrow tones | none |
-| Radio station on Titan | 106 flybys | 0.1 W, always on, an eighth of the range | none |
+| Radio station on an asteroid | about 763,000 | 20 kW in all directions, spread over 744 to 1,032 MHz, always on; no narrow tones | none |
+| Radio station on Titan | 106 flybys | 0.1 W in all directions, always on; 1.2 to 16 MHz, above 1.8 only an eighth of it | none |
 
-*Behind a 10-meter mirror aimed at us.
+*Behind a 10-meter mirror aimed at us. The 79 kW are for a perfect beam; the other two are for light spread evenly over the beam, where a perfect beam would need about 3.6 times less.
 
 ## What each group could see, and what not
 
 | Where | Nothing found / can't tell | Would have shown, besides the table above | Not seen, or can't tell |
 |---|---|---|---|
-| Sun, Moon, Mars, space around Earth | 9 / 8 | An open reactor of about 2.4 kW of heat on 99% of the Moon in 1999. A steady tone of 0.07 to 0.21 watts from the ground of Mars on eight flyovers (15 to 25 MHz, the receiver's noise is a guess) | A beat that fits evenly into a day. Can't tell: lamps in the Moon's dark craters, unknown mirrors, warm things in Mars's polar night, objects parked behind the Earth |
-| Asteroids, comets, meteors | 15 / 5 | A hollow ball with 6 cm of steel (1 in 20,000). Leaves or three kinds of solar cells that give half of an asteroid's light | Small things on a large rock, slow steady pushes, silicon cells in Gaia's colors. Can't tell: walls of about 18 cm, bodies as smooth as a machine, streams of meteors from outside |
-| Giant planets and their moons | 2 / 6 | Only Titan's radio station | Seven eighths of the radio range above 1.8 MHz. Can't tell: unseen bodies at Jupiter, icy moons of Saturn |
-| Stars and planets | 22 / 11 | A star that stands still against the glow of the Big Bang (1 in 8.6 million) | Silicon cells, hulls below about 230 or above 450 K. Can't tell: red dwarfs hidden next door, flashes of seconds |
+| Sun, Moon, Mars, space around Earth | 9 / 8 | An open reactor of about 2.4 kW of heat on 99% of the Moon in 1999. A steady tone of 0.07 to 0.21 watts from the ground of a tenth of Mars on eight flyovers (15 to 25 MHz, the receiver's noise is a guess) | A beat that fits evenly into a day. Can't tell: lamps in the Moon's dark craters, unknown mirrors, warm things in Mars's polar night, objects parked behind the Earth |
+| Asteroids, comets, meteors | 15 / 5 | A hollow ball with 6 cm of steel (1 in 20,000). Leaves or three kinds of solar cells that give half of an asteroid's light | Small things on a large rock, slow steady pushes, silicon cells in Gaia's colors, many rocks covered almost completely with leaves. Can't tell: walls of about 18 cm, bodies as smooth as a machine, streams of meteors from outside |
+| Giant planets and their moons | 2 / 6 | Only Titan's radio station | Seven eighths of the radio range from 1.8 to 16 MHz, and all above it. Can't tell: unseen bodies at Jupiter, icy moons of Saturn |
+| Stars and planets | 22 / 11 | A star that stands still against the glow of the Big Bang (1 in 8.6 million) | Silicon cells, hulls below about 230 or above 450 K or with an ordinary star beside them. Can't tell: red dwarfs hidden next door, flashes of seconds |
 | Radio, gamma rays, gravitational waves | 12 / 2 | A southern radio source that became five times fainter (1 in 13,000) | A single sender among the tones that Breakthrough Listen threw out. Can't tell: a nameless gamma-ray source that switched once |
-| Galaxies, very old matter | 3 / 2 | A stardust grain with an element sorted by weight, changed twofold or more (1 in 372) | Young or dusty galaxies, weak sorting. Can't tell: reactor waste in stardust, a color with its exact octave |
+| Galaxies, very old matter | 3 / 2 | A stardust grain with an element sorted by weight, its light atoms enriched twofold or more (1 in 372) | Young or dusty galaxies, weak sorting, heavy atoms enriched. Can't tell: reactor waste in stardust, a color with its exact octave |
 
 ## Why a third can't tell
 
@@ -198,3 +198,4 @@ Made with AI agents. No journal has reviewed it.
 ## Corrections
 
 - 2026-12-27: Others came first in at least 30 of the 97 searches, not in only seven questions.
+- 2026-12-27: Three limits were written too wide: shells around unseen partners are covered from 200 to 700 K and not hotter, lasers near a transit only from 2.9 to 5.2 micrometers, and the 1 in 4,650 for a shared laser color holds only above 14,000 ångström (below it 1 in 3,200 to 3,800). Other rows of the two tables now also say where their limits end, and the note below the first one says that the powers of the three lasers were not counted for the same kind of beam.

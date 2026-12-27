@@ -15,3 +15,4 @@ S = {x['study']: x for x in s}
 for x in t:
     a, b = x['fewer_than_1_in_95pct'], S[x['study']]['fewer than 1 in (95%)']; assert a == b, x['study']; assert S[x['study']]['outcome'] == 'nothing found'
     print('%s  %-55s %12s  %s' % (x['study'], x['looked_for'], format(int(x['tested']), ','), 'fewer than 1 in ' + format(int(a), ',') if a else 'none'))
+    print('        weakest sign: %s\n        not covered: %s' % (x['weakest_sign'], x['not_covered']))
