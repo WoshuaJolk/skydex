@@ -143,7 +143,7 @@ reproduce:
 A small red star 259 light-years away dims a little every 76 days, as if a planet about 1.4 times as wide as Earth passed in front of it. The planet would get about a quarter of the light that Earth gets, less than Mars, which puts it in the outer part of the zone where water could stay liquid under a thick enough air.
 
 ## Introduction
-The NASA Exoplanet Archive lists only five transiting planets of up to 1.6 Earth radii that get half of Earth's light or less. K2 watched this star in 2015 and twice in 2018, which makes a year of 76 days measurable. A closer candidate, Marion-4 b, came out of our first search. The volunteer Dolorous_Edd had noted the dip of May 2015 in the [Planet Hunters forum](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ici/#57fb7066d55a0c7bbb000a2b) in October 2016, long before K2 came back to the star.
+In its table with one set of values for each planet, the NASA Exoplanet Archive lists only five transiting planets of up to 1.6 Earth radii that get half of Earth's light or less. For a few more, such as Kepler-1229 b, it depends on the study. K2 watched this star in 2015 and twice in 2018, which makes a year of 76 days measurable. A closer candidate, Marion-4 b, came out of our first search. The volunteer Dolorous_Edd had noted the dip of May 2015 in the [Planet Hunters forum](https://talk.planethunters.org/boards/BPH0000007/discussions/DPH0001ici/#57fb7066d55a0c7bbb000a2b) in October 2016, long before K2 came back to the star.
 
 ## Methods
 We searched the EVEREST light of all three visits together and measured each dip again in the raw pixels and in K2SFF. Light turned upside down and shuffled light showed how often noise passes in a search of 7,784 stars. A second checker with its own code judged a blind list with 27 false signals, five known planets and three known candidates. It turned down all 27, most of them easy cases that only one version of the light shows, passed all eight and passed Marion-4 c.
@@ -166,3 +166,4 @@ The thrusters fired in the middle of the third dip of Marion-4 c (June 16, 2018)
 ## Corrections
 - 2026-12-24: first posted.
 - 2026-12-25: credit to the volunteer Dolorous_Edd, who noted the first dip of Marion-4 c in October 2016. We no longer count c as new. Three of the eight known signals in the blind test are candidates and not planets. We took SIMBAD off the list of sources, because it had been down since December 20.
+- 2026-12-26: the introduction now says that for a few more known planets it depends on the study whether they are that small and get so little light.
