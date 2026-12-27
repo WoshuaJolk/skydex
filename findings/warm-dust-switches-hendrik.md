@@ -56,8 +56,8 @@ summary_rows:
   value: 0.4 to 0.7 mag in W1-W2
   dim: within one or two half-year visits
 - label: Visible light
-  value: changes at the same time in seven stars
-  dim: two of them stopped dipping
+  value: changes in the same period in eight stars
+  dim: no Gaia data yet for J081949
 viewer_data:
   export_pill: NEOWISE and Gaia DR4
   plot:
@@ -524,7 +524,7 @@ Warm dust close to a star glows in the infrared. In seven of these stars that gl
 
 Output of the script:
 - J070648-505750: W1-W2 0.15 until 2019-04, 0.64 from 2019-11; W2 12.13 to 10.95; Gaia G before 15.96 to 16.09, after 15.85 to 15.97
-- J111317-583545: W1-W2 0.01 until 2024-06, too faint for NEOWISE single exposures afterwards
+- J111317-583545: W1-W2 0.57 until 2017-06, -0.01 from 2018-01; W2 11.62 to 13.09; Gaia G before 15.33 to 15.45, after 15.41 to 15.57
 - J230046+624724: W1-W2 0.71 until 2017-07, 0.14 from 2018-01; W2 11.65 to 12.76; Gaia G before 18.32 to 20.41, after 18.15 to 18.73
 - J075312-441334: W1-W2 0.57 until 2017-04, 0.17 from 2017-11; W2 12.24 to 13.18; Gaia G before 17.59 to 18.58, after 17.50 to 17.63
 - J064725-164616: W1-W2 0.00 until 2016-12, 0.45 from 2017-12; W2 14.15 to 13.48; Gaia G before 17.69 to 17.88, after 17.87 to 19.97
@@ -536,7 +536,7 @@ Output of the script:
 
 ## Limits
 - Five of the nine changes fall between mid-2017 and mid-2018. Injected jumps are recovered equally well from 2017 to 2021, so the search does not prefer that year. Chance is the most likely reason.
-- J111317-583545 became too faint for single exposures. Its fading is measured on unWISE coadds, where a brighter neighbor adds light.
+- J111317-583545 has a brighter neighbor 10 arcsec away that adds light on the coadds. The single exposures show the same change.
 - J195415+254857 became about 0.1 mag brighter in visible light, which dust alone does not explain.
 - J031121+631205 is a close pair of stars, so single Gaia values scatter.
 - No spectra were taken. That six of the stars are young is inferred from their position, color and variability.

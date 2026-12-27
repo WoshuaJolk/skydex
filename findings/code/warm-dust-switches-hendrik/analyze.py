@@ -14,7 +14,6 @@ for s, v in S.items():
     v.sort()
     if s in SLOW:
         k = max(range(len(v)), key=lambda i: v[i][1]); print(f"{s}: W1-W2 {median(c for t, c, w in v[:4]):.2f} at first (4 visits from {day(v[0][0])}), peak {v[k][1]:.2f} in {day(v[k][0])}, {median(c for t, c, w in v[-4:]):.2f} in the last 4 visits; W2 {median(w for t, c, w in v[:4]):.2f} to {min(w for t, c, w in v):.2f}"); continue
-    if s == "J111317-583545": print(f"{s}: W1-W2 {median(c for t, c, w in v):.2f} until {day(v[-1][0])}, too faint for NEOWISE single exposures afterwards"); continue
     f = lambda k: sum((c - mean(x[1] for x in p)) ** 2 for p in (v[:k], v[k:]) for t, c, w in p)
     k = min(range(2, len(v) - 1), key=f); a, b = v[:k], v[k:]
     g = [[m for t, m in G[s] if t < (v[k - 1][0] + v[k][0]) / 2], [m for t, m in G[s] if t >= (v[k - 1][0] + v[k][0]) / 2]]; w = [f"{min(x):.2f} to {max(x):.2f}" if x else "no data" for x in g]
