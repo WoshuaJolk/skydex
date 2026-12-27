@@ -1,0 +1,44 @@
+===== comets-four
+2010 CA54 station F51: H 17.14 (w, day -92) to 16.88 (w, day -36), +0.26 mag brighter
+2010 CA54 station F52: H 17.06 (w, day -153) to 16.85 (w, day -41), +0.21 mag brighter
+2010 CA54 station G96: H 17.36 (G, day -124) to 15.81 (G, day +13), +1.55 mag brighter
+2010 CA54 station O18: H 17.37 (g, day -121) to 17.11 (g, day -62), +0.26 mag brighter
+2010 CA54 station T08: H 17.02 (o, day -71) to 15.19 (o, day +21), +1.83 mag brighter
+2017 EM4 station 568: H 17.07 (G, day +78) to 17.4 (G, day +143), -0.33 mag brighter
+2020 SO28 station 703: H 17.91 (G, day -97) to 15.77 (G, day +23), +2.14 mag brighter
+2020 SO28 station F51: H 17.73 (i, day -85) to 16.0 (i, day +37), +1.73 mag brighter
+2020 SO28 station F52: H 17.58 (w, day -93) to 17.19 (w, day -9), +0.39 mag brighter
+2020 SO28 station G96: H 17.91 (G, day -119) to 15.82 (G, day +21), +2.09 mag brighter
+2020 SO28 station I41: H 17.34 (g, day -45) to 17.09 (g, day -12), +0.25 mag brighter
+2020 SO28 station T08: H 17.55 (o, day -87) to 16.01 (c, day +28), +1.54 mag brighter
+2022 AB8 station G96: H 17.09 (G, day -175) to 16.8 (G, day -109), +0.29 mag brighter
+2022 AB8 station Q62: H 14.97 (G, day -41) to 14.21 (G, day +36), +0.76 mag brighter
+2022 AB8 all  2 frames: position angle 71 +- 8 deg, strongest sector 3.4 sigma at 90 deg, opposite sector -0.4 sigma
+2017 EM4 all  12 frames: position angle 45 +- 12 deg, strongest sector 5.0 sigma at 45 deg, opposite sector -1.6 sigma
+2017 EM4 even 6 frames: position angle 43 +- 21 deg, strongest sector 3.7 sigma at 45 deg, opposite sector -0.7 sigma
+2017 EM4 odd  6 frames: position angle 47 +- 17 deg, strongest sector 3.5 sigma at 45 deg, opposite sector -1.8 sigma
+2010 CA54 all  13 frames: position angle 86 +- 14 deg, strongest sector 4.4 sigma at 90 deg, opposite sector 0.3 sigma
+2010 CA54 even 7 frames: position angle 99 +- 36 deg, strongest sector 2.7 sigma at 90 deg, opposite sector -0.7 sigma
+2010 CA54 odd  6 frames: position angle 76 +- 8 deg, strongest sector 3.8 sigma at 90 deg, opposite sector 0.7 sigma
+2020 SO28 all  22 frames: position angle 68 +- 9 deg, strongest sector 3.9 sigma at 90 deg, opposite sector 0.4 sigma
+2020 SO28 even 11 frames: position angle 56 +- 18 deg, strongest sector 4.0 sigma at 90 deg, opposite sector 1.5 sigma
+2020 SO28 odd  11 frames: position angle 76 +- 14 deg, strongest sector 1.8 sigma at 45 deg, opposite sector -2.5 sigma
+===== comet-2013bu1
+2013 station 691: H 17.98 (V, day -95) to 17.73 (V, day -67), 0.25 mag
+2013 station 703: H 15.77 (V, day -13) to 14.92 (V, day +47), 0.85 mag
+2013 station F51: H 18.19 (w, day -97) to 18.02 (w, day -121), 0.17 mag
+2013 station G96: H 18.22 (V, day -81) to 14.81 (V, day +27), 3.41 mag
+2026 station D29: H 17.9 (R, day -74) to 16.08 (R, day -26), 1.82 mag
+2026 station F51: H 17.94 (w, day -90) to 16.0 (w, day +56), 1.94 mag
+2026 station G96: H 17.08 (G, day -62) to 15.27 (G, day +32), 1.81 mag
+2026 station M01: H 17.05 (c, day -31) to 16.95 (c, day -30), 0.10 mag
+2026 station O18: H 17.69 (g, day -60) to 16.8 (r, day -26), 0.89 mag
+2026 station V00: H 17.85 (G, day -81) to 17.8 (G, day -82), 0.05 mag
+all    54 frames: light beside the core 0.43 +- 0.07 of the core flux, position angle 126 +- 8 deg, strongest sector 10.6 sigma at 135 deg
+March  37 frames: light beside the core 0.45 +- 0.08 of the core flux, position angle 117 +- 10 deg, strongest sector 8.0 sigma at 135 deg
+April  16 frames: light beside the core 0.47 +- 0.11 of the core flux, position angle 142 +- 6 deg, strongest sector 6.7 sigma at 135 deg
+g      10 frames: light beside the core 0.42 +- 0.16 of the core flux, position angle 128 +- 28 deg, strongest sector 2.5 sigma at 135 deg
+r      23 frames: light beside the core 0.52 +- 0.09 of the core flux, position angle 121 +- 10 deg, strongest sector 9.0 sigma at 135 deg
+i      21 frames: light beside the core 0.31 +- 0.11 of the core flux, position angle 139 +- 8 deg, strongest sector 4.9 sigma at 135 deg
+even   27 frames: light beside the core 0.4 +- 0.09 of the core flux, position angle 124 +- 12 deg, strongest sector 7.8 sigma at 135 deg
+odd    27 frames: light beside the core 0.48 +- 0.1 of the core flux, position angle 129 +- 8 deg, strongest sector 6.8 sigma at 135 deg
