@@ -120,7 +120,7 @@ known_check:
   date: "2026-12-24"
   sources: ["arXiv", "Zenodo", "Skydex", "web search", "ESA list of known DR4 issues"]
   result: "No time-resolved test of the column with stars that change colour was found. Closest: Jiménez Alba (2026, 52 Cepheids) and Decin et al. (2026, arXiv:2612.08306, Appendix H, 598 AGB stars), both without time resolution, and Ghavami (2026, 10.5281/zenodo.25138178, red dwarfs, three time spans)."
-reported_to: "Preprint on Zenodo (10.5281/zenodo.25604704), 2026-12-24. Gaia helpdesk: not yet."
+reported_to: "Preprint on Zenodo (10.5281/zenodo.25604704), 2026-12-24. Gaia helpdesk, 2026-12-27."
 ---
 
 ## Plain-language summary
