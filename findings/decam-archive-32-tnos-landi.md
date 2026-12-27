@@ -21,21 +21,21 @@ identifiers:
   - "SLLTN + internal number (MPC trkSub; full list in catalog.csv and objects_group_B.csv)"
   - "doi:10.5281/zenodo.25679173"
 images:
-  fov_arcsec: 16.2
-  scale_label: '16.2" across, north up, east left'
+  fov_arcsec: 30
+  scale_label: '30" across, north up, east left. SLLTNS18 moved 5.2" in 1.7 hours'
   cutouts:
-  - src: findings/assets/decam-archive-32-tnos-landi/2014-04-30_VR.webp
-    label: "SLLTNS18 · DECam VR · 2014-04-30 · 3 exposures"
+  - src: findings/assets/decam-archive-32-tnos-landi/motion_rgb.webp
+    label: "05:22 (red), 06:14 (green) and 07:05 UTC (blue) overlaid: stars stay white, SLLTNS18 moves"
     crosshair: false
-  - src: findings/assets/decam-archive-32-tnos-landi/2014-05-04_VR.webp
-    label: "SLLTNS18 · DECam VR · 2014-05-04 · 3 exposures"
-    crosshair: false
-  - src: findings/assets/decam-archive-32-tnos-landi/2014-05-27_r.webp
-    label: "SLLTNS18 · DECam r · 2014-05-27 · 6 exposures"
-    crosshair: false
-  - src: findings/assets/decam-archive-32-tnos-landi/2018-04-13_VR.webp
-    label: "SLLTNS18 · DECam VR · 2018-04-13 · 2 exposures"
-    crosshair: false
+  - src: findings/assets/decam-archive-32-tnos-landi/motion1.webp
+    label: "2014-04-30 · 05:22 UTC · DECam VR"
+    crosshair: [0.416, 0.524]
+  - src: findings/assets/decam-archive-32-tnos-landi/motion2.webp
+    label: "2014-04-30 · 06:14 UTC · DECam VR"
+    crosshair: [0.500, 0.500]
+  - src: findings/assets/decam-archive-32-tnos-landi/motion3.webp
+    label: "2014-04-30 · 07:05 UTC · DECam VR"
+    crosshair: [0.583, 0.476]
 summary_rows:
   - label: objects
     value: "32: 21 with orbits, 11 seen in one season only"
@@ -138,6 +138,8 @@ Median magnitudes of the 21 objects run from 22.9 to 24.1. SLLTNN2 has the wides
 
 I compared the positions and orbital planes with the published lists named above and found no compatible identification. As a check, two objects already published by Cerati matched his listed orbital planes within 0.0012°. The closest plane to one of these 21 is 0.028° away (SLLTNN4 and GCT0591), and its perihelion points elsewhere. The 11 single-season objects could be compared only through positions.
 
+The images show the lead object, SLLTNS18, on 30 April 2014. The three exposures cover the same patch of sky: the stars stay in place and the object shifts by 5.2 arcsec in 1.7 hours.
+
 ## Discussion
 
 - **Candidates only:** the MPC has not accepted or designated any of them. I have not measured the false-discovery rate of the whole list.
@@ -148,3 +150,7 @@ I compared the positions and orbital planes with the published lists named above
 - **Next test:** new detections at the predicted positions, in images not used here. The state vectors and covariances for this are on [Zenodo](https://doi.org/10.5281/zenodo.25679173).
 
 Search software, measurements and text were produced with the AI assistant Claude Code (Anthropic).
+
+## Corrections
+
+- **2026-12-27:** close-up images replaced with wider ones that show the motion. No measurement changed.
