@@ -2,7 +2,7 @@
 id: unnamed-infrared-line-5-658-microns
 name: "The infrared line at 5.658 µm that nobody can name for sure"
 short_description: "A nameless infrared line shines in nebulae of two galaxies. Germanium is our best guess for its maker, not proven."
-claim: "An emission line at 5.658 µm, printed without a name for the Orion Bar (Van De Putte et al. 2024) and listed as He II in NGC 6302 (Matsuura et al. 2025), also stands in public JWST/MIRI spectra of the planetary nebulae IC 418 (62 times the noise), NGC 6720, NGC 6644, NGC 7027 and SMP LMC 058 in the Large Magellanic Cloud. Its maker is not known for sure. [Ge II] at 5.65817 µm is our best guess, a candidate only: it has no second line there to check, and in NGC 7027 it would need at least 7 to 17 times the Sun's Ge/Ar, if both lines come from the same gas."
+claim: "An emission line at 5.658 µm, printed without a name for the Orion Bar (Van De Putte et al. 2024) and listed as He II in NGC 6302 (Matsuura et al. 2025), also stands in public JWST/MIRI spectra of the planetary nebulae IC 418 (62 times the noise), NGC 6720, NGC 6644, NGC 7027 and SMP LMC 058 in the Large Magellanic Cloud. Its maker is not known for sure. [Ge II] at 5.65817 µm is our best guess, a candidate only: it has no second line there to check, and in NGC 7027 it would need 4 to 21 times the Sun's Ge/Ar for likely collision strengths (4 to 16) at the published densities (1.9e4 to 1.9e5 per cm3), if both lines come from the same gas."
 claim_type: link of existing observations
 kind: unidentified-emission-line
 uat:
@@ -37,12 +37,12 @@ summary_rows:
   dim: "4 km/s from germanium's place"
 - label: Where else
   value: "Ring Nebula, NGC 6644, NGC 7027, SMP LMC 058, Orion Bar"
-  dim: "weakly in Tc 1; in NGC 6302 listed as helium by others"
+  dim: "weakly in Tc 1 and near the Milky Way's center; in NGC 6302 listed as helium by others"
 - label: Helium instead?
   value: "at most 1% in IC 418"
   dim: "in NGC 6302 about a third"
 - label: Against germanium
-  value: "7 to 17 times the Sun's share needed in NGC 7027, or more"
+  value: "4 to 21 times the Sun's share needed in NGC 7027"
   dim: "against argon, if both shine from the same gas"
 - label: Not known
   value: "what makes the line"
@@ -300,9 +300,9 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-An infrared line at 5.658 micrometers shines in shells of gas around dying stars, in our galaxy and a neighboring one, and nobody can say for sure what makes it. The line is real: it moves with the gas, and helpers found it in spectra without names. Others printed it before us. Our best guess is germanium, a rare element that some stars make shortly before they die, but that name is only a candidate.
+An infrared line at 5.658 micrometers shines in shells of gas around dying stars, in our galaxy and a neighboring one, and weakly in some ordinary gas, too. Nobody can say for sure what makes it. The line is real: it moves with the gas, and helpers found it in spectra without names. Others printed it before us. Our best guess is germanium, a rare element that some stars make shortly before they die, but that name is only a candidate.
 
-What speaks against it most: one line can't prove an element. And in the nebula NGC 7027 germanium would have to be at least 7 to 17 times as common as in the Sun, compared with argon, if both shine from the same gas.
+What speaks against it most: one line can't prove an element. And in the nebula NGC 7027 germanium would have to be 4 to 21 times as common as in the Sun, compared with argon, if both shine from the same gas. Another team found only about half the Sun's share there, though not firmly.
 
 ## Results
 
@@ -318,6 +318,8 @@ Each kind of atom shines at its own wavelengths, called lines. This one stands i
 | Tc 1 (counts for little: a helper missed it) | 5 | +6 km/s | 3% | 0.095 |
 
 "Off" is the difference in wavelength, written as a speed, good to about 10 km/s. The nebulae move at −94 to +270 km/s, and the line goes along. In the Orion Bar, a glowing edge of the Orion Nebula, it lies 6 ± 4 km/s off and follows iron, which behaves like germanium.
+
+**In ordinary gas the line is weak.** Ordinary gas means gas that no dying star has thrown off. Near the Milky Way's center it stands at 5 times its error, just at our mark. Compared with argon's line at 6.985 micrometers it is about five times weaker there than in IC 418 (0.0014 ± 0.0003 against 0.0069), and it may come from cooler gas beside argon's. In HST10, a disk in the Orion Nebula, we don't see it, and around the young star IRAS 16071-5142 we can't tell. This says nothing new about the maker. We didn't look for papers that list the line in these three places.
 
 In the graph, the bump at 5.581, beside the words "helium's sister line", is another line. The one at 5.596 is probably an afterglow in the camera, as in Orion.
 
@@ -338,6 +340,7 @@ Finished public spectra of one camera, MIRI on the Webb telescope.
 | Orion Bar | 1288 | by the first plan |
 | IC 418, Ring Nebula, NGC 6644, Tc 1 | 8387, 1558, 7965, 4706 | after that plan had ended |
 | NGC 7027, SMP LMC 058 | 4489 and 1523, 1049 | in two later studies |
+| Gas near the Milky Way's center, HST10, IRAS 16071-5142 | 3166, 4332, 8887 | in a later study with its own plan |
 | NGC 6543, NGC 6302 | 1047, 1742 | left out above: 4 times the noise, our mark is 5 |
 
 At first we read only the 32 spectra where iron stands out clearly, and so missed NGC 7027 and SMP LMC 058. A run over all 69 found them.
@@ -349,7 +352,7 @@ At first we read only the 32 spectra where iron stands out clearly, and so misse
 - **The strength.** Divided by hydrogen's line at 5.7115 micrometers, measured the same way. The choice of method shifts it by up to about 16 percent.
 - **Helium.** Its line lies only 6 km/s from germanium's, and germanium's place is known to 4, so the wavelength can't decide. But helium's sister line at 5.583 micrometers would be about 30 times as strong. The sister's strength plus twice the noise, times 0.058, is the most that helium can give. The star of IC 418, at about 33,500 degrees, is also too cool to make this light with helium.
 - **Afterglow.** A bright line can leave a glow in the detector that looks like another line and fades within minutes. That explains five of Orion's 18 nameless lines (5.240, 5.596, 5.628, 7.878 and 10.385) and probably a sixth (6.366), but not ours.
-- **Other atoms.** A later count took 257 kinds of atoms and their "forbidden" lines, which thin gas makes when electrons strike its atoms. Eight fit the wavelength. In IC 418 germanium needs at least 0.45 times the Sun's share, the next one 1,200 times.
+- **Other atoms.** A later count took 257 kinds of atoms and their "forbidden" lines, which thin gas makes when electrons strike its atoms. Eight fit the wavelength. In IC 418 germanium needs at least 0.45 times the Sun's share, the next one 1,200 times. In NGC 7027, where germanium is in trouble, the next one needs 32,000 times.
 
 The attached `numbers.py` has a simpler fit and gets 55 times the noise for IC 418, 11 for SMP LMC 058.
 
@@ -380,9 +383,10 @@ The plan for the Orion Bar was frozen on 24 December 2026, before we read any da
 
 ## What speaks against it
 
-- **It would have to be very common in NGC 7027.** The line shines there with argon at the edge of the hot gas. If both come from the same gas, germanium must be at least 7 to 17 times as common as in the Sun, compared with argon (IC 418: 0.5 to 1.2, Ring Nebula: 1.2 to 3.2). Compared with hydrogen it is 0.7 to 1.1, but hydrogen shines from all of the hot gas. Sterling and others (2016) found about half the Sun's share there, not firmly. In four other nebulae the paper of 2002 estimates at least 3 to 10 times the Sun's share.
+- **It would have to be very common in NGC 7027.** The line shines there with argon at the edge of the hot gas. If both come from the same gas, germanium must be 4 to 21 times as common as in the Sun, compared with argon (IC 418: 0.5 to 1.2, Ring Nebula: 1.2 to 3.2). Compared with hydrogen it is 0.7 to 1.1, but hydrogen shines from all of the hot gas. Sterling and others (2016) found about half the Sun's share there, 0.15 to 1.5 with its error, and not firmly. In four other nebulae the paper of 2002 estimates at least 3 to 10 times the Sun's share.
+- **A missing number is only a weak excuse.** Nobody has published how easily electrons excite this line, its excitation number. But gas as dense as that of NGC 7027 limits how strong the line can get. Where argon shines, the measures of 2005 give 19,000 to 190,000 electrons in a cubic centimeter ([Zhang and others](https://arxiv.org/abs/astro-ph/0507155)). Even in the thinnest gas germanium needs at least 3.6 times the Sun's share for every likely number (4 to 16), at 48,000 electrons 4.5 times. To get down to 1.5, the most the share of 2016 allows, the number would have to be above 60 and the gas that thin. So either the two lines don't shine from the same gas, or the share of 2016 is wrong, or the line isn't germanium's.
 - **The true share is probably larger still.** Light that makes this form of argon also takes a second electron from germanium. Only at the outer edge does germanium quickly get one back from hydrogen ([Sterling and Stancil 2011](https://arxiv.org/abs/1108.3838)), so that both can shine side by side.
-- **All our amounts rest on a guess.** Nobody has published how easily electrons excite this line.
+- **In thin gas our amounts rest on a guess** of that number. This holds for IC 418 and the Ring Nebula.
 - **Iron and nickel shine elsewhere in NGC 7027,** though they need nearly the same light. In Orion the line does follow iron. This contradiction is open. One explanation is known for iron: in NGC 7027 it marks shocks ([Moraga Baez and others](https://arxiv.org/abs/2210.01859)).
 - **The second setting shows less of the line in Orion,** unexplained: an invented line put into both came back equally strong. Measured against iron, the difference is only 1.6 times its error. In IC 418 our method is off by about a third: for hydrogen's line, second setting against first, our single pictures give 1.26 ± 0.06 and Webb's finished spectra 0.92 ± 0.05.
 - **Iron was a bad guide.** It let us expect 0.1 to 0.5 times the noise in the nebulae, and we found 5 to 62. Against iron the line is 19 to 96 times stronger there than in Orion. Perhaps most of the iron sits in dust. We haven't tested that.
@@ -392,7 +396,8 @@ The plan for the Orion Bar was frozen on 24 December 2026, before we read any da
 
 ## What would settle it
 
-- **How easily electrons excite germanium,** measured or calculated. It would show whether the line is too strong.
+- **Do the line and argon shine from the same gas in NGC 7027?** If they do, the line is very probably too strong for the share of germanium found there in 2016.
+- **How easily electrons excite germanium,** measured or calculated. It would give the amounts in thin gas, as in IC 418 and the Ring Nebula. For NGC 7027 it helps less, because the density counts there, too.
 - **All these tests again,** planned from the start, in fresh nebulae. Germanium in this form has no second line in Webb's range that could help.
 
 **Sources.** Sterling et al. 2016: [arXiv:1602.03188](https://arxiv.org/abs/1602.03188).
@@ -401,5 +406,6 @@ Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
+- 2026-12-27: In NGC 7027 germanium needs 4 to 21 times the Sun's share, not 7 to 17, and the unknown excitation number is only a weak excuse.
 - 2026-12-27: Williams and others (2003) had listed germanium in the gas of IC 418 before us.
 - 2026-12-27: One announced test, that no other element however rare has a line here, was missed.

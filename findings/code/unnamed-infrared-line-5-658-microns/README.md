@@ -64,11 +64,22 @@ How well the map of our line agrees with the maps of known lines, in two visits 
 | IC 418 | 0.11 | 0.5 to 1.2 |
 | Ring Nebula, position 1 | 0.55 | 1.2 to 2.9 |
 | Ring Nebula, position 2 | 0.41 | 1.3 to 3.2 |
-| NGC 7027 | 0.7 to 1.1 | 7 to 17 |
+| NGC 7027 | 0.7 to 1.1 | 4 to 21 |
 | Orion Bar | about 0.06 | not worked out |
 
-- All of it rests on a guess of how easily electrons excite this line: 6 against hydrogen, 4 to 10 against argon.
-- The count of 257 kinds of atoms gives smaller least shares, 0.45 for IC 418 and 5 for NGC 7027, because it grants every atom the best case.
+- Nobody has published how easily electrons excite this line. Astronomers give that as a number, the collision strength. The entry calls it the excitation number. We guess 6 against hydrogen and 4 to 10 against argon. In thin gas, as in IC 418 and the Ring Nebula, the amounts rest on this guess.
+- Gas as dense as that of NGC 7027 limits how strong the line can get, however large that number is. `numbers.py` takes 19,000 to 186,000 electrons in a cubic centimeter (Zhang and others 2005, arXiv:astro-ph/0507155, Table 5), 8,000 to 16,000 degrees, 4 to 16 for germanium and 2.2 to 3.8 for argon. That gives 3.6 to 20.8 times the Sun's share.
+- Why 4 to 16? Three atoms with the same outer electrons have published numbers: 4.9 (bromine), 7.7 (selenium), 12.3 (krypton). 16 is the highest plus its error of 30 percent. Sources: bromine, Madonna and others 2018, ApJ 861, L8. Selenium, K. Butler 2005, private communication, in the public data of the program PyNeb. Krypton, Sterling and others 2017, ApJ 840, 80.
+- The density counts, too:
+
+| Electrons in a cubic centimeter | Least share, numbers up to 16 | Least share, any number at all |
+|---|---|---|
+| 19,000 | 3.6 | 0.8 |
+| 48,000 | 4.5 | 1.9 |
+| 186,000 | 7.9 | 5.8 |
+
+- We can't choose one density. Iron and silicon that have lost two electrons live in argon's gas, and so does oxygen that has lost one. Oxygen gives 48,000, silicon 35,000. Iron alone gives 19,000, 32,000 and 186,000, from three pairs of its lines, so the thinnest value rests on one pair.
+- The count of 257 kinds of atoms gives 0.45 for IC 418 and 5 for NGC 7027. It treats all atoms alike, with 10 for germanium and one density for each nebula. The other elements that fit the wavelength need at least 1,200 times the Sun's share in IC 418 (praseodymium) and 32,000 times in NGC 7027 (samarium that has lost three electrons).
 - Argon that has lost one electron lives where light has 15.8 to 27.6 electronvolts, germanium that has lost one between 7.9 and 15.9. So the true share is larger than the numbers against argon. By how much, we haven't worked out.
 - If the line of NGC 7027 came from the cool shell instead, that would need a very large amount of warm gas.
 

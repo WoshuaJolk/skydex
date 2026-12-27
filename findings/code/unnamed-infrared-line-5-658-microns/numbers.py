@@ -99,7 +99,25 @@ def shine(place, upper, lower, strength, kelvin, electrons):
 
 SUN = 10 ** (3.65 - 6.40)      # germanium atoms for one argon atom
 print("4. Germanium against argon, the Sun = 1, if both shine from the same gas and all germanium and argon there have lost one electron:")
-for name, ratio, gas, page in (("IC 418", 4.30e-5 / 6.35e-3, ((1.0e4, 1e3), (1.0e4, 1e4)), "0.5 to 1.2"),
-                               ("NGC 7027", 9.05e-4 / 1.00e-2, ((1.0e4, 1e4), (1.2e4, 5e4), (1.4e4, 1e5)), "7 to 17")):
-    need = [ratio / (shine(GERMANIUM, 4, 2, guess, t, n) / shine(6.98527, 2, 4, 2.9, t, n)) / SUN for t, n in gas for guess in (4, 6, 10)]
-    print(f"   {name}: {min(need):.1f} to {max(need):.1f} [{page}]. How easily electrons excite germanium is a guess (4, 6 or 10)")
+
+
+def needed(ratios, numbers, argon, kelvin, electrons):
+    """Smallest and largest share of germanium. numbers: how easily electrons excite germanium's line, argon: the same for argon's line."""
+    need = [r / (shine(GERMANIUM, 4, 2, k, t, n) / shine(6.98527, 2, 4, a, t, n)) / SUN
+            for r in ratios for k in numbers for a in argon for t in kelvin for n in electrons]
+    return min(need), max(need)
+
+
+low, high = needed([4.30e-5 / 6.35e-3], (4, 6, 10), [2.9], [1.0e4], (1e3, 1e4))
+print(f"   IC 418, thin gas: {low:.1f} to {high:.1f} [0.5 to 1.2]. How easily electrons excite germanium is a guess here (4, 6 or 10)")
+VISITS = (9.05e-4 / 1.00e-2, 9.15e-4 / 1.02e-2)    # the line against argon's in NGC 7027, 2023 and 2022
+ARGON, WARM = (2.2, 2.9, 3.8), (8e3, 1.2e4, 1.6e4)
+LIKELY, ANY = (4, 6, 10, 16), [1e9]                # bromine has 4.9, selenium 7.7, krypton 12.3, with 30 percent on top 16
+THIN, OXYGEN, DENSE = 10 ** 4.27, 10 ** 4.68, 10 ** 5.27    # electrons in a cubic centimeter, Zhang and others 2005, Table 5
+low, high = needed(VISITS, LIKELY, ARGON, WARM, (THIN, OXYGEN, DENSE))
+print(f"   NGC 7027, 19,000 to 186,000 electrons in a cubic centimeter, numbers from 4 to 16: {low:.1f} to {high:.1f} [3.6 to 20.8]")
+for words, dense, page in (("19,000", THIN, "3.6 and 0.8"), ("48,000", OXYGEN, "4.5 and 1.9"), ("186,000", DENSE, "7.9 and 5.8")):
+    likely, least = (needed(VISITS, k, ARGON, WARM, [dense])[0] for k in (LIKELY, ANY))
+    print(f"   at {words} electrons at least {likely:.1f} for numbers up to 16 and {least:.1f} for any number [{page}]")
+number = next(k for k in range(1, 1000) if needed(VISITS, [k], ARGON, WARM, [THIN])[0] <= 1.5)
+print(f"   to get down to 1.5 in the thinnest gas the number has to be {number} or more [above 60]")
