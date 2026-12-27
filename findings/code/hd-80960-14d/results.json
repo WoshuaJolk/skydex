@@ -1,0 +1,107 @@
+{
+ "blind_period_d": 14.3191,
+ "blind_sigma": 9.3,
+ "upside_down_sigma": 5.7,
+ "radius_earth": [
+  2.254,
+  2.101,
+  2.412
+ ],
+ "radius_ratio": [
+  0.02009,
+  0.01905,
+  0.02108
+ ],
+ "duration_h": [
+  4.217,
+  4.005,
+  4.421
+ ],
+ "impact": [
+  0.3128,
+  0.1135,
+  0.4948
+ ],
+ "a_over_rstar": [
+  24.89,
+  23.42,
+  26.2
+ ],
+ "distance_au": [
+  0.1192,
+  0.1122,
+  0.1255
+ ],
+ "light_earth": [
+  78.8,
+  71.11,
+  88.99
+ ],
+ "period_d": [
+  14.31929,
+  7e-05
+ ],
+ "mid_time_bjd_tdb": [
+  2459817.0094,
+  0.0043
+ ],
+ "chain_agreement": 1.004,
+ "chi2_gain": 121,
+ "centre_depth_ppm": 463,
+ "next_mid_times_bjd_tdb": [
+  [
+   2461406.4501,
+   0.0092
+  ],
+  [
+   2461420.7693,
+   0.0093
+  ],
+  [
+   2461435.0886,
+   0.0093
+  ],
+  [
+   2461449.4079,
+   0.0094
+  ],
+  [
+   2461463.7272,
+   0.0095
+  ]
+ ],
+ "mean_depth_ppm": [
+  411,
+  39
+ ],
+ "crossings": 8,
+ "odd_ppm": [
+  385,
+  66
+ ],
+ "even_ppm": [
+  425,
+  49
+ ],
+ "depth_half_orbit_later_ppm": [
+  -36,
+  42
+ ],
+ "depth_quarter_orbit_later_ppm": [
+  20,
+  41
+ ],
+ "depth_three_quarters_orbit_later_ppm": [
+  0,
+  56
+ ],
+ "place_misfit_the_star": 20,
+ "place_misfit_G_13.5_star": 177,
+ "place_misfit_G_16.5_star": 229,
+ "place_arcsec": [
+  -2.0,
+  1.0,
+  0.8,
+  1.0
+ ]
+}
