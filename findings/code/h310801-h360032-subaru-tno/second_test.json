@@ -1,0 +1,133 @@
+{
+ "written_utc": "2026-12-26T23:33:19.439Z",
+ "sha256_of_frozen_original_2": "aa60c76aba70dc5ce00c46146869500278a58830cfa8a267ae8f3851b78a8169",
+ "note": "CFHT nights were searched with a third frozen prediction from the joint orbit. Entries marked corrected were redone after the first result was seen.",
+ "results": [
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2017-03-22 and 23",
+   "filter": "VR",
+   "snr": 9.31,
+   "highest_control": 3.03,
+   "limit_5_sigma_mag": 25.03,
+   "passed": true
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2021-05-07 to 13",
+   "filter": "VR",
+   "snr": 6.64,
+   "highest_control": 3.39,
+   "limit_5_sigma_mag": 24.6,
+   "passed": true
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2021-05-13, corrected",
+   "filter": "VR",
+   "snr": 6.45,
+   "highest_control": 3.2,
+   "limit_5_sigma_mag": 24.95,
+   "passed": true
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2021-05-09 and 10, corrected",
+   "filter": "VR",
+   "snr": 4.26,
+   "highest_control": 3.5,
+   "limit_5_sigma_mag": 23.67,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2017-05-13",
+   "filter": "r",
+   "snr": 3.11,
+   "highest_control": 2.37,
+   "limit_5_sigma_mag": 22.47,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2018-05-12",
+   "filter": "r",
+   "snr": 2.4,
+   "highest_control": 2.2,
+   "limit_5_sigma_mag": 23.11,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2020-02-15",
+   "filter": "i",
+   "snr": 1.2,
+   "highest_control": 18.64,
+   "limit_5_sigma_mag": 23.2,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2020-03-03",
+   "filter": "i",
+   "snr": 2.07,
+   "highest_control": 4.47,
+   "limit_5_sigma_mag": 22.79,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2020-03-14",
+   "filter": "i",
+   "snr": 3.28,
+   "highest_control": 90.6,
+   "limit_5_sigma_mag": 23.71,
+   "passed": false
+  },
+  {
+   "telescope": "Blanco DECam",
+   "nights": "2022-04-22",
+   "filter": "i",
+   "snr": 5.39,
+   "highest_control": 6.7,
+   "limit_5_sigma_mag": 23.59,
+   "passed": false
+  },
+  {
+   "telescope": "VST OmegaCAM",
+   "nights": "2016-02-18",
+   "filter": "i",
+   "snr": 3.44,
+   "highest_control": 7.73,
+   "limit_5_sigma_mag": 23.0,
+   "passed": false
+  },
+  {
+   "telescope": "VST OmegaCAM",
+   "nights": "2018-05-05",
+   "filter": "r",
+   "snr": 2.83,
+   "highest_control": 25.54,
+   "limit_5_sigma_mag": 24.37,
+   "passed": false
+  },
+  {
+   "telescope": "CFHT MegaCam",
+   "nights": "2017-01-29",
+   "filter": "gri",
+   "snr": 4.21,
+   "highest_control": 3.49,
+   "limit_5_sigma_mag": 24.54,
+   "passed": false
+  },
+  {
+   "telescope": "CFHT MegaCam",
+   "nights": "2023-07-14",
+   "filter": "gri",
+   "snr": 3.15,
+   "highest_control": 6.61,
+   "limit_5_sigma_mag": 23.66,
+   "passed": false
+  }
+ ]
+}
