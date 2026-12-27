@@ -1,4 +1,6 @@
-# 47 untyped Gaia alerts with a late H-alpha bump: tables and scripts
+# Untyped Gaia alerts with a late H-alpha bump: tables and scripts
+
+The tables hold 47 alerts. The 34 of grade A are the ones in the title and claim of the entry; the 13 of grade B are leads. The files and the text below call all of them candidates.
 
 `python3 check_numbers.py` recomputes the counts in the entry (standard library only). `uv run --with numpy python line_fit.py` finds the bump again in the attached spectra with its position left free. `uv run --with numpy,pandas,matplotlib,pillow python make_figure.py OUTPUT.webp` draws the figure.
 

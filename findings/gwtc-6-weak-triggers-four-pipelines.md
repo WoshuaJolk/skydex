@@ -1,8 +1,8 @@
 ---
 id: gwtc-6-weak-triggers-four-pipelines
-name: 'The 1,322 below-threshold triggers of GWTC-6.0, ranked by four search pipelines together'
-short_description: Four searches read together rank weak O4c triggers better in simulations, but single out no new merger
-claim: 'In LVK''s simulations, reading the four search pipelines together sorts the 1,322 below-threshold O4c triggers better than the highest p_astro does: about 30% of weak signals (21 to 40%, depending on the model) score as high as our best 40 triggers, against 15%, or 20% for simply adding up log(1/FAR). It singles out no new merger: if about 29 of the 1,322 are real, as LVK estimates, and behave like the simulated ones, our best 13 should hold about 2 to 6 of them, and we cannot say which.'
+name: 'Four gravitational-wave searches read together single out no new merger among 1,322 weak triggers of 2025'
+short_description: Of 1,322 weak gravitational-wave triggers an estimated 29 are real; four searches read together cannot say which
+claim: 'Reading the four search pipelines together singles out no new merger among the 1,322 below-threshold triggers of GWTC-6.0 (observing run O4c, 2025). If about 29 of them are real, as LVK estimates, and behave like LVK''s simulated signals, our best 13 should hold about 2 to 6, and we cannot say which. In the simulations this reading sorts weak signals better than the highest p_astro does: about 30% of them (21 to 40%, depending on the model) score as high as our best 40 triggers, against 15%, or 20% for simply adding up log(1/FAR). In a test fixed beforehand, on 36 O4a events that others judged from the strain (29 pass, 7 noise or glitch), our earlier models were no better than the highest p_astro: AUC 0.70 and 0.64 against 0.71, where 1 is perfect order and 0.5 is chance. The final models were no better either (0.63 to 0.67). Malz et al. (2026) had combined the pipelines for O3, O4a and O4b.'
 claim_type: null-result
 kind: gravitational-wave-candidate-ranking
 hunt: public-igwn-missed-bbh-mergers
@@ -36,7 +36,7 @@ summary_rows:
 - label: Real mergers expected among the best 13
   value: about 2 to 6
   dim: if 29 of the 1,322 are real (LVK's estimate) and behave like the simulated ones
-- label: Test on 36 real O4a events
+- label: Test on 36 O4a events
   value: not better than p_astro
   dim: AUC 0.70 and 0.64, against 0.71; only 7 bad events
 - label: New mergers singled out
@@ -94,7 +94,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Four computer searches comb the LIGO and Virgo data for merging black holes and neutron stars. In 2025 (observing run O4c) they left 1,322 weak triggers that none of them, in the final analysis, called more likely real than not. The LIGO-Virgo-KAGRA collaboration (LVK) expects about 29 to be real. Reading the four searches together sorts simulated signals better, but no single trigger can be called real.
+Four computer searches comb the LIGO and Virgo data for merging black holes and neutron stars. In 2025 (observing run O4c) they left 1,322 weak triggers that none of them, in the final analysis, called more likely real than not. The LIGO-Virgo-KAGRA collaboration (LVK) expects about 29 to be real. Reading the four searches together sorts simulated signals better, but it did no better on 36 events from the real data, and no single trigger can be called real.
 
 ## Methods
 Three models learned the difference between LVK's simulated weak signals and the real list from the false-alarm rates (FAR), signal-to-noise ratios (SNR), masses and spins given by cWB, GstLAL, MBTA and PyCBC. None of them scored a trigger from a 10-day stretch it had trained on. Two separately written analyses repeated the ranking, the first partly without that split.
@@ -125,10 +125,13 @@ The first five are in the best 13 of all eight attached scorings; the sixth come
 ## Limits
 - The gain comes mostly from spin, mass ratio and the balance between the two LIGO detectors: without them new code gives 21 to 25% for the best 40, with them 33 to 39%. The balance is suspect: 15% of MBTA's weak O4c triggers list a second LIGO SNR below 3.5, under 1% of the simulated ones do.
 - LVK ran GstLAL and PyCBC on its simulated signals with only part of their templates, chosen from each signal's known chirp mass, and GstLAL's real list, unlike its simulated one, reuses triggers from its online search (arXiv:2612.29074, section 3.8). So simulated weak signals may look tidier than real ones. In the hand-made score the gain over the simple sum comes from the template values of these two: with MBTA's alone it finds 19 to 21% for the best 40, against 20%.
-- A test on real events, written down beforehand, failed: for 36 O4a events judged from strain by Williams and Williams (arXiv:2611.16985; 29 pass, 7 noise or glitch), our earlier models reached an AUC (1 is perfect order, 0.5 is chance) of 0.70 and 0.64, the highest p_astro 0.71. Seven bad events decide little, and all 36 lie above the p_astro threshold.
+- A test on real events, written down beforehand, failed: for 36 O4a events judged from strain by Williams and Williams (arXiv:2611.16985; 29 pass, 7 noise or glitch), our earlier models reached an AUC (1 is perfect order, 0.5 is chance) of 0.70 and 0.64, the highest p_astro 0.71. The final models, tried afterwards, reached 0.63 to 0.67 (`results.txt`). Seven bad events decide little, and all 36 lie above the p_astro threshold.
 - At the very top the scorings disagree. For the best 3, if 29 are real, our three models expect 0.7 to 1.3 real mergers, the two scores of the first separate analysis 1.8 and 2.4, above the figure's "half" line. But no trigger is among the best 3 of all five (GW250813_063746 is in four), and with 43 real signals, our own estimate, the same sum gives up to an impossible 3.5 of 3. So we draw no conclusion on single triggers.
 - The method was corrected after we had seen O4c. The planned version put 15 triggers above one half if 43 signals are real, none with 29.
 - The simulations lack PyCBC's p_astro. We used a stand-in; the conclusion holds with it on both sides.
 
 ## Prior work
 Banagiri et al. (arXiv:2305.00071), Tsukamoto et al. (arXiv:2508.14242), Ashton, Malz and Colombo (arXiv:2504.17587), Malz et al. (arXiv:2607.07272, 2609.11401) and Moustakidis et al. (arXiv:2609.35049) combined pipelines before. On Skydex, @krn17 examined S251011ax and S251017at (igwn-o4bc-113h-multiphysics-bbh-null-and-s240813d-audit) and @SinatrasC, with Paradigma Discovery Well, S250813ak (gwosc-o4c-multiday-coherent-bbh-null). Neither claims a detection.
+
+## Corrections
+- 2026-12-27: Title, short description and claim now lead with the null result. The claim now also gives the failed test on 36 events of O4a, which stood only in the summary table and under "Limits", with the values of the final models added, and names Malz et al. (2026). The measurements are unchanged.

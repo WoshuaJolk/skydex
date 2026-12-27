@@ -2,7 +2,7 @@
 id: tglc-times-are-for-the-chip-centre
 name: 'TGLC light curves from TESS carry the time of the chip centre, up to a minute off for the star'
 short_description: Most TGLC light curves from TESS have times wrong by 5 to 60 seconds; a short script repairs them
-claim: 'The times in TGLC light curves on MAST (TESS sectors 1 to 55) carry the light-travel correction for the centre of the camera chip, not for the star. In 968 light curves compared with TESS-SPOC, single exposures are off by -60 to +59 s, and half of the curves by more than 20 s on average. The geometry alone predicts the error; removing it leaves at most 0.17 s in 2.76 million exposures.'
+claim: 'The times in TGLC light curves on MAST (TESS sectors 1 to 55) carry the light-travel correction for the centre of the camera chip, not for the star. In 968 light curves compared with TESS-SPOC, single exposures are off by -60 to +59 s, and half of the curves by more than 20 s on average. The geometry alone predicts the error; removing it leaves at most 0.17 s in 2.76 million exposures. The cause was known: the times of the TESS images hold for the middle of the chip (Bouma et al. 2019, Kostov et al. 2020), and the TGLC authors warn of it for their code. New are the size for TGLC and the repair.'
 claim_type: archival audit
 kind: light curve timing audit
 uat:
@@ -112,3 +112,6 @@ TESS-SPOC light curves are corrected star by star. We compared 968 TGLC light cu
 For finding planets this hardly matters: the exposures last 10 to 30 minutes. It matters when eclipses or transits are timed to better than a minute over many sectors, because the error jumps between sectors and can look like a real shift. We did not check which published results used TGLC times.
 
 By default the current TGLC code (v0.8.1) reads the same image times, so light curves made with it should have the same error. For the alternative TICA images it already corrects the time for each star. We read both in the code and tested neither. The authors have not been contacted.
+
+## Corrections
+- 2026-12-27: The claim now says that the cause was known before and what this page adds. The measurements are unchanged.
