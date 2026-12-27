@@ -1,0 +1,483 @@
+{
+ "orbit": {
+  "n_obs": 36,
+  "chi2": 58.40382395786817,
+  "dof": 66,
+  "p_value": 0.7355665674231159,
+  "rms_1d": 0.10109671428810757,
+  "max_resid": 0.4022874509050598,
+  "epoch_jd": 2460340.879105758,
+  "state_eq_au": [
+   -18.164244458906666,
+   -25.676874162782397,
+   -22.376477935488225
+  ],
+  "vel_eq_au_day": [
+   0.0024181369059072333,
+   -0.00037711113594995004,
+   -0.001264995014714742
+  ],
+  "bary": {
+   "a": 38.16935377245122,
+   "e": 0.05693074935237806,
+   "q": 35.99634385988955,
+   "Q": 40.342363685012884,
+   "i": 27.806827484771862,
+   "node": 29.03981164510393,
+   "peri": 319.56182415902305,
+   "M0": 261.7707521599979,
+   "n": 0.004182363219256222,
+   "period_yr": 235.66252659013125
+  },
+  "bary_sigma": {
+   "a": 0.0009179457762453092,
+   "e": 1.1825411450642841e-05,
+   "q": 0.0011457515834198456,
+   "Q": 0.0008614034074022593,
+   "i": 3.736182252300171e-05,
+   "node": 3.314070432526504e-05,
+   "peri": 0.017913937506377087,
+   "M0": 0.018028460158190325,
+   "n": 1.508744793035238e-07,
+   "period_yr": 0.008501271730450706
+  },
+  "helio": {
+   "a": 38.029357961436325,
+   "e": 0.05890602437118096,
+   "q": 35.78919967453959,
+   "Q": 40.26951624833306,
+   "i": 27.873058929583188,
+   "node": 29.14003367024658,
+   "peri": 322.7068938099111,
+   "M0": 258.677506274892,
+   "n": 0.004202672844099219,
+   "period_yr": 234.52367574873915
+  },
+  "helio_sigma": {
+   "a": 0.0009106976504083538,
+   "e": 1.2101962244182195e-05,
+   "q": 0.0011671530182428762,
+   "Q": 0.0008208590207306476,
+   "i": 3.7560611442096356e-05,
+   "node": 3.3239975705265976e-05,
+   "peri": 0.017082720276293963,
+   "M0": 0.017246942165112474,
+   "n": 1.5096373103966145e-07,
+   "period_yr": 0.008424285240797885
+  }
+ },
+ "orbit_from_mpc_positions": {
+  "n_obs": 22,
+  "chi2": 35.38386049938726,
+  "dof": 38,
+  "p_value": 0.5910539504444108,
+  "rms_1d": 0.06987833681644867,
+  "max_resid": 0.2511120540269357,
+  "epoch_jd": 2460340.879105758,
+  "state_eq_au": [
+   -18.163275853154516,
+   -25.67540653171076,
+   -22.3752147733413
+  ],
+  "vel_eq_au_day": [
+   0.002418042832006657,
+   -0.00037702483814976444,
+   -0.0012648789308855905
+  ],
+  "bary": {
+   "a": 38.161121722027474,
+   "e": 0.05699568875661417,
+   "q": 35.98610230575553,
+   "Q": 40.33614113829942,
+   "i": 27.806997958825846,
+   "node": 29.039965988105678,
+   "peri": 319.7156790786051,
+   "M0": 261.62025323840174,
+   "n": 0.0041837166103538105,
+   "period_yr": 235.5862920849707
+  },
+  "bary_sigma": {
+   "a": 0.009275123193136973,
+   "e": 8.504839630046056e-05,
+   "q": 0.011962783621609139,
+   "Q": 0.006617764168083815,
+   "i": 0.00019630175248590406,
+   "node": 0.0001751419882661875,
+   "peri": 0.16956837495168572,
+   "M0": 0.1645368917601737,
+   "n": 1.5253006675564289e-06,
+   "period_yr": 0.08588932368622136
+  },
+  "helio": {
+   "a": 38.02119255607097,
+   "e": 0.058979205714105226,
+   "q": 35.77873281881086,
+   "Q": 40.263652293331084,
+   "i": 27.87323364238945,
+   "node": 29.140193104668295,
+   "peri": 322.85151054060236,
+   "M0": 258.53624712292907,
+   "n": 0.004204026761512066,
+   "period_yr": 234.448146807956
+  },
+  "helio_sigma": {
+   "a": 0.009199115238826591,
+   "e": 9.393832449588189e-05,
+   "q": 0.012203650009260898,
+   "Q": 0.006224443422748777,
+   "i": 0.00020084509254329985,
+   "node": 0.00018058009791992345,
+   "peri": 0.1587241383905047,
+   "M0": 0.1536994706204301,
+   "n": 1.525739624663245e-06,
+   "period_yr": 0.08508592875663121
+  }
+ },
+ "season_left_out": [
+  {
+   "season": 2014,
+   "positions": 14,
+   "mean_miss_arcsec": 0.07,
+   "predicted_error_1sigma_arcsec": 0.07
+  },
+  {
+   "season": 2015,
+   "positions": 9,
+   "mean_miss_arcsec": 0.04,
+   "predicted_error_1sigma_arcsec": 0.02
+  },
+  {
+   "season": 2017,
+   "positions": 4,
+   "mean_miss_arcsec": 0.06,
+   "predicted_error_1sigma_arcsec": 0.05
+  },
+  {
+   "season": 2018,
+   "positions": 2,
+   "mean_miss_arcsec": 0.13,
+   "predicted_error_1sigma_arcsec": 0.06
+  },
+  {
+   "season": 2021,
+   "positions": 2,
+   "mean_miss_arcsec": 0.1,
+   "predicted_error_1sigma_arcsec": 0.04
+  },
+  {
+   "season": 2023,
+   "positions": 1,
+   "mean_miss_arcsec": 0.27,
+   "predicted_error_1sigma_arcsec": 0.11
+  },
+  {
+   "season": 2024,
+   "positions": 4,
+   "mean_miss_arcsec": 0.12,
+   "predicted_error_1sigma_arcsec": 0.1
+  }
+ ],
+ "prediction_test_april_2017": {
+  "rule_written": "2026-12-27, before the images of April 2017 were downloaded",
+  "orbit_from": "April and May 2014 and May 2015",
+  "artificial_objects": 300,
+  "artificial_objects_found": 264,
+  "moved_searches": 1500,
+  "moved_searches_as_strong": 0,
+  "moved_searches_passing": 1,
+  "score": 30.7,
+  "score_needed": 15.4,
+  "images_covering_the_place": 4,
+  "images_showing_it": 4
+ },
+ "prediction_tests_2018_to_2025": {
+  "2018": {
+   "orbit_from": "2014, 2015 and 2017",
+   "score": 12.2,
+   "score_needed": 4.2,
+   "moved_searches": 1500,
+   "moved_searches_as_strong": 0,
+   "artificial_objects": 300,
+   "artificial_objects_found": 298,
+   "passed": true,
+   "note": "found in both clean images"
+  },
+  "2021": {
+   "orbit_from": "2014, 2015 and 2017",
+   "score": 4.8,
+   "score_needed": 7.8,
+   "moved_searches": 1500,
+   "moved_searches_as_strong": 63,
+   "artificial_objects": 300,
+   "artificial_objects_found": 237,
+   "passed": false,
+   "note": "failed: expected brightness about 0.5 mag too high"
+  },
+  "2024": {
+   "orbit_from": "2014, 2015 and 2017",
+   "score": 14.1,
+   "score_needed": 19.6,
+   "moved_searches": 1500,
+   "moved_searches_as_strong": 45,
+   "artificial_objects": 300,
+   "artificial_objects_found": 289,
+   "passed": false,
+   "note": "failed: expected brightness about 0.5 mag too high"
+  },
+  "2025": {
+   "orbit_from": "2014, 2015 and 2017",
+   "score": 33.4,
+   "score_needed": 27.7,
+   "moved_searches": 1500,
+   "moved_searches_as_strong": 0,
+   "artificial_objects": 300,
+   "artificial_objects_found": 235,
+   "passed": false,
+   "note": "rejected: the score is a galaxy and the glare of a star"
+  }
+ },
+ "brightness": {
+  "nights": [
+   {
+    "date": "2014-04-28",
+    "band": "VR",
+    "positions": 5,
+    "mag": 22.32,
+    "error": 0.03,
+    "H_band": 6.37
+   },
+   {
+    "date": "2014-04-29",
+    "band": "VR",
+    "positions": 4,
+    "mag": 22.34,
+    "error": 0.04,
+    "H_band": 6.39
+   },
+   {
+    "date": "2014-05-02",
+    "band": "VR",
+    "positions": 5,
+    "mag": 22.34,
+    "error": 0.03,
+    "H_band": 6.4
+   },
+   {
+    "date": "2015-05-19",
+    "band": "VR",
+    "positions": 5,
+    "mag": 22.29,
+    "error": 0.08,
+    "H_band": 6.34
+   },
+   {
+    "date": "2015-05-20",
+    "band": "VR",
+    "positions": 4,
+    "mag": 22.46,
+    "error": 0.13,
+    "H_band": 6.51
+   },
+   {
+    "date": "2017-04-06",
+    "band": "z",
+    "positions": 1,
+    "mag": 22.34,
+    "error": 0.23,
+    "H_band": 6.34
+   },
+   {
+    "date": "2017-04-07",
+    "band": "g",
+    "positions": 1,
+    "mag": 22.99,
+    "error": 0.17,
+    "H_band": 6.99
+   },
+   {
+    "date": "2017-04-07",
+    "band": "r",
+    "positions": 1,
+    "mag": 22.24,
+    "error": 0.09,
+    "H_band": 6.24
+   },
+   {
+    "date": "2017-04-07",
+    "band": "z",
+    "positions": 1,
+    "mag": 22.22,
+    "error": 0.17,
+    "H_band": 6.22
+   },
+   {
+    "date": "2018-05-22",
+    "band": "g",
+    "positions": 1,
+    "mag": 22.83,
+    "error": 0.16,
+    "H_band": 6.9
+   },
+   {
+    "date": "2018-07-25",
+    "band": "z",
+    "positions": 1,
+    "mag": 22.35,
+    "error": 0.24,
+    "H_band": 6.28
+   },
+   {
+    "date": "2021-03-15",
+    "band": "i",
+    "positions": 1,
+    "mag": 22.46,
+    "error": 0.31,
+    "H_band": 6.41
+   },
+   {
+    "date": "2021-03-23",
+    "band": "i",
+    "positions": 1,
+    "mag": 22.38,
+    "error": 0.11,
+    "H_band": 6.36
+   },
+   {
+    "date": "2023-07-15",
+    "band": "r",
+    "positions": 1,
+    "mag": 22.78,
+    "error": 0.11,
+    "H_band": 6.77
+   },
+   {
+    "date": "2024-01-28",
+    "band": "i",
+    "positions": 1,
+    "mag": 22.81,
+    "error": 0.33,
+    "H_band": 6.74
+   },
+   {
+    "date": "2024-01-28",
+    "band": "z",
+    "positions": 1,
+    "mag": 22.69,
+    "error": 0.33,
+    "H_band": 6.62
+   },
+   {
+    "date": "2024-01-31",
+    "band": "i",
+    "positions": 1,
+    "mag": 22.17,
+    "error": 0.14,
+    "H_band": 6.1
+   },
+   {
+    "date": "2024-01-31",
+    "band": "z",
+    "positions": 1,
+    "mag": 22.53,
+    "error": 0.2,
+    "H_band": 6.46
+   }
+  ],
+  "H_by_band": {
+   "VR": 6.39,
+   "g": 6.94,
+   "i": 6.3,
+   "r": 6.45,
+   "z": 6.34
+  },
+  "g_minus_r": 0.75,
+  "g_minus_r_error": 0.19,
+  "H_V_2017": 6.54,
+  "diameter_km_by_albedo": {
+   "0.2": 147,
+   "0.1": 207,
+   "0.04": 328
+  },
+  "r_au": [
+   39.12,
+   38.59
+  ]
+ },
+ "dynamics": {
+  "test_orbits": 41,
+  "pluto_in_3_2": 1.0,
+  "pluto_amplitude": 82.0,
+  "a_start": [
+   38.1676,
+   38.1716
+  ],
+  "largest_change_in_a": 0.194,
+  "e": [
+   0.0287,
+   0.0841
+  ],
+  "q": [
+   34.95,
+   37.06
+  ],
+  "i": [
+   24.82,
+   29.02
+  ],
+  "orbits_in_a_resonance": 0,
+  "resonances": [],
+  "most_time_in_10_7_percent": 0
+ },
+ "gaia_star_test": {
+  "stars": 2076,
+  "scatter_arcsec": {
+   "east": 0.0088,
+   "north": 0.009
+  },
+  "faint": {
+   "n": 74,
+   "scatter": {
+    "east": 0.0266,
+    "north": 0.0219
+   },
+   "expected": 0.0095
+  },
+  "mean": {
+   "east": 0.0001,
+   "north": -0.0001
+  }
+ },
+ "known_objects": {
+  "checked": "2026-12-27",
+  "files": {
+   "mpc_orbits": "26 December 2026",
+   "mpc_unlinked": "27 December 2026",
+   "skydex": "27 December 2026"
+  },
+  "objects_with_orbits": 1586774,
+  "skydex_objects": 1310,
+  "elements": {
+   "r": 38.593,
+   "a": 38.029,
+   "e": 0.059,
+   "q": 35.788,
+   "i": 27.873,
+   "node": 29.14
+  },
+  "known": [],
+  "unlinked_on_path": {},
+  "skydex_on_path": {},
+  "skydex_look_alikes": [],
+  "giorgi_same_orbit": 0,
+  "nearest_unlinked": {
+   "name": "N181577@W84",
+   "arcmin": 4.5,
+   "looked_at": 126562
+  },
+  "nearest_skydex": {
+   "name": "2025 MY349",
+   "arcmin": 86.3,
+   "looked_at": 12172
+  }
+ }
+}
