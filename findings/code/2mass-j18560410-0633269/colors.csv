@@ -1,0 +1,11 @@
+band,wavelength_micron,when,normal_magnitude,normal_from,faint_magnitude,magnitudes_lost,error
+Pan-STARRS i,0.75,2010-06,17.37,"OGLE mean of 2018 and 2019, moved to the Pan-STARRS scale",,2.46,0.36
+Pan-STARRS z,0.87,2010-09,,Pan-STARRS from April 2013 on,,2.97,0.37
+Pan-STARRS y,0.96,2010-09,,Pan-STARRS from April 2013 on,,3.16,0.30
+UKIDSS J,1.24,2010-06-27,10.39,"2MASS, August 1999",14.27,3.88,0.36
+UKIDSS H,1.66,2010-06-27,8.70,"2MASS, August 1999",12.65,3.95,0.32
+UKIDSS K,2.16,2010-06-27,7.91,"2MASS, August 1999",11.68,3.77,0.29
+WISE W1,3.4,2010-04,7.49,"NEOWISE, middle of 2015 to 2024",10.68,3.19,0.16
+WISE W1,3.4,2010-10,7.49,"NEOWISE, middle of 2015 to 2024",10.41,2.92,0.16
+WISE W2,4.6,2010-04,7.36,"NEOWISE, middle of 2015 to 2024",9.81,2.45,0.16
+WISE W2,4.6,2010-10,7.36,"NEOWISE, middle of 2015 to 2024",9.62,2.26,0.16
