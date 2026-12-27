@@ -48,6 +48,22 @@
         "dr3_bp_rp": "-0.3460636",
         "dr3_parallax_mas": "0.3071893236467756",
         "dr3_parallax_err_mas": "0.116900675"
+      },
+      "gaia_dr4_check": {
+        "source_id": "6706456261495527808",
+        "trial_min": "2.525626706",
+        "ls_frequency_cpd": 2.2976272,
+        "ls_min": 626.733527528,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 2.2974823,
+        "hybrid_min": 626.773055009,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.67626,
+        "phot_g_scanangle_sig24": 2.4444666,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.008283392
       }
     },
     "6370256018385020928": {
@@ -92,6 +108,22 @@
         "dr3_bp_rp": "-0.36977196",
         "dr3_parallax_mas": "0.4886774492522624",
         "dr3_parallax_err_mas": "0.053129636"
+      },
+      "gaia_dr4_check": {
+        "source_id": "6370256018385020928",
+        "trial_min": "2.699509728",
+        "ls_frequency_cpd": 6.253932,
+        "ls_min": 230.255141885,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 6.253947,
+        "hybrid_min": 230.254589622,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.815435,
+        "phot_g_scanangle_sig24": 1.4522755,
+        "astro_scanangle_sig35": 1.5370209,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "4304756591620092032": {
@@ -136,6 +168,22 @@
         "dr3_bp_rp": "",
         "dr3_parallax_mas": "",
         "dr3_parallax_err_mas": ""
+      },
+      "gaia_dr4_check": {
+        "source_id": "4304756591620092032",
+        "trial_min": "2.850191035",
+        "ls_frequency_cpd": 18.938086,
+        "ls_min": 76.037251072,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 21.434465,
+        "hybrid_min": 67.181522842,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 18.522135,
+        "phot_g_scanangle_sig24": 3.0208678,
+        "astro_scanangle_sig35": 1.5622482,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.1672907
       }
     },
     "1820086640443029376": {
@@ -180,12 +228,28 @@
         "dr3_bp_rp": "-0.11741638",
         "dr3_parallax_mas": "0.3354602251157414",
         "dr3_parallax_err_mas": "0.06663218"
+      },
+      "gaia_dr4_check": {
+        "source_id": "1820086640443029376",
+        "trial_min": "3.186280729",
+        "ls_frequency_cpd": 7.61805,
+        "ls_min": 189.024750428,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 7.61804,
+        "hybrid_min": 189.024998556,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.993912,
+        "phot_g_scanangle_sig24": 3.1465573,
+        "astro_scanangle_sig35": 2.266978,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.27344173
       }
     },
     "6043305648771400832": {
       "designation": "Gaia DR4 6043305648771400832",
-      "candidate_type": "Possible sdBV, test alternating cycles",
-      "evidence": "Blue colour and a 343 s cycle. The alternating signal weakens with equal weights.",
+      "candidate_type": "Possible sdBV",
+      "evidence": "The alternating component at twice the 343 s period loses support with equal weights (p = 0.53).",
       "report": "https://skydex.org/minute-hot-subdwarfs",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4204",
@@ -199,8 +263,8 @@
         "dreams_id": "",
         "sample": "extension",
         "range_group": "rapid",
-        "hypothesis": "Possible sdBV, test alternating cycles",
-        "evidence": "Blue colour and a 343 s cycle. The alternating signal weakens with equal weights.",
+        "hypothesis": "Possible sdBV",
+        "evidence": "The alternating component at twice the 343 s period loses support with equal weights (p = 0.53).",
         "ra_deg": "242.3151408315434",
         "dec_deg": "-26.78209993201431",
         "period_s": "343.305362814",
@@ -224,6 +288,22 @@
         "dr3_bp_rp": "-0.09743309",
         "dr3_parallax_mas": "0.3938057501733273",
         "dr3_parallax_err_mas": "0.122328624"
+      },
+      "gaia_dr4_check": {
+        "source_id": "6043305648771400832",
+        "trial_min": "5.721756047",
+        "ls_frequency_cpd": 7.784708,
+        "ls_min": 184.978036427,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 7.784713,
+        "hybrid_min": 184.977917619,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.839804,
+        "phot_g_scanangle_sig24": 2.0362692,
+        "astro_scanangle_sig35": 2.1200812,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "1827675508377473152": {
@@ -268,6 +348,22 @@
         "dr3_bp_rp": "0.3003912",
         "dr3_parallax_mas": "0.9201869616589562",
         "dr3_parallax_err_mas": "0.029725503"
+      },
+      "gaia_dr4_check": {
+        "source_id": "1827675508377473152",
+        "trial_min": "5.969843935",
+        "ls_frequency_cpd": 13.463118,
+        "ls_min": 106.958878322,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 14.608357,
+        "hybrid_min": 98.573713663,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 15.4728565,
+        "phot_g_scanangle_sig24": 1.6250372,
+        "astro_scanangle_sig35": 2.3256614,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "1826971683506174208": {
@@ -312,6 +408,22 @@
         "dr3_bp_rp": "0.1934948",
         "dr3_parallax_mas": "0.4675093338855505",
         "dr3_parallax_err_mas": "0.057961088"
+      },
+      "gaia_dr4_check": {
+        "source_id": "1826971683506174208",
+        "trial_min": "5.997455825",
+        "ls_frequency_cpd": 15.734766,
+        "ls_min": 91.517090245,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 15.734821,
+        "hybrid_min": 91.516770353,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.693207,
+        "phot_g_scanangle_sig24": 2.083874,
+        "astro_scanangle_sig35": 1.8029804,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.056289535
       }
     },
     "5847091682759534976": {
@@ -356,6 +468,22 @@
         "dr3_bp_rp": "0.0778141",
         "dr3_parallax_mas": "0.4086890562254438",
         "dr3_parallax_err_mas": "0.06677663"
+      },
+      "gaia_dr4_check": {
+        "source_id": "5847091682759534976",
+        "trial_min": "6.049095222",
+        "ls_frequency_cpd": 5.3398247,
+        "ls_min": 269.671774057,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 5.339905,
+        "hybrid_min": 269.667718808,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.366968,
+        "phot_g_scanangle_sig24": 1.4791291,
+        "astro_scanangle_sig35": 1.6864197,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.0057595205
       }
     },
     "6060696147467058304": {
@@ -400,6 +528,22 @@
         "dr3_bp_rp": "0.045419693",
         "dr3_parallax_mas": "0.11550678435037613",
         "dr3_parallax_err_mas": "0.1361106"
+      },
+      "gaia_dr4_check": {
+        "source_id": "6060696147467058304",
+        "trial_min": "6.319456838",
+        "ls_frequency_cpd": 16.004696,
+        "ls_min": 89.973592751,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 16.004616,
+        "hybrid_min": 89.974042489,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 18.14673,
+        "phot_g_scanangle_sig24": 6.6931977,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "4113172875241718656": {
@@ -444,6 +588,22 @@
         "dr3_bp_rp": "-0.121147156",
         "dr3_parallax_mas": "0.8016033800841736",
         "dr3_parallax_err_mas": "0.035276182"
+      },
+      "gaia_dr4_check": {
+        "source_id": "4113172875241718656",
+        "trial_min": "6.355675471",
+        "ls_frequency_cpd": 0.12264703,
+        "ls_min": 11741.009953523,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 10.158029,
+        "hybrid_min": 141.759784305,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 15.140649,
+        "phot_g_scanangle_sig24": 2.4901228,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.26698565
       }
     },
     "5903670081544013696": {
@@ -494,7 +654,23 @@
           "role": "alternating cycles",
           "period_min": "13.41371314"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "5903670081544013696",
+        "trial_min": "6.70685657",
+        "ls_frequency_cpd": 13.102739,
+        "ls_min": 109.900685651,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 13.102735,
+        "hybrid_min": 109.900719201,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.893082,
+        "phot_g_scanangle_sig24": 1.8479794,
+        "astro_scanangle_sig35": 2.540488,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.12725046
+      }
     },
     "4314929037039141376": {
       "designation": "Gaia DR4 4314929037039141376",
@@ -538,6 +714,22 @@
         "dr3_bp_rp": "0.27299118",
         "dr3_parallax_mas": "0.18634956869950525",
         "dr3_parallax_err_mas": "0.1146003"
+      },
+      "gaia_dr4_check": {
+        "source_id": "4314929037039141376",
+        "trial_min": "6.932875425",
+        "ls_frequency_cpd": 19.786839,
+        "ls_min": 72.775646479,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 8.207252,
+        "hybrid_min": 175.454585774,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.858496,
+        "phot_g_scanangle_sig24": 1.2101687,
+        "astro_scanangle_sig35": 1.8853331,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "4056182649281976448": {
@@ -582,11 +774,27 @@
         "dr3_bp_rp": "",
         "dr3_parallax_mas": "",
         "dr3_parallax_err_mas": ""
+      },
+      "gaia_dr4_check": {
+        "source_id": "4056182649281976448",
+        "trial_min": "7.391436852",
+        "ls_frequency_cpd": 4.994038,
+        "ls_min": 288.343821172,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 3.7927163,
+        "hybrid_min": 379.675115695,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.53928,
+        "phot_g_scanangle_sig24": 1.6571355,
+        "astro_scanangle_sig35": 2.8503394,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "4387807588246871296": {
       "designation": "Gaia DR4 4387807588246871296",
-      "candidate_type": "Possible sdBV or high-gravity BLAP",
+      "candidate_type": "Exploratory sdBV or high-gravity BLAP candidate",
       "evidence": "Gaia G and ZTF g agree. ZTF r favours 124.25 s. The two Gaia halves favour different peaks.",
       "report": "https://skydex.org/minute-hot-subdwarfs",
       "author": "Xinghang Yu (@bestdo77)",
@@ -601,8 +809,8 @@
         "dreams_id": "",
         "sample": "extension",
         "range_group": "rapid",
-        "hypothesis": "Possible sdBV or high-gravity BLAP",
-        "evidence": "Culpan hot subdwarf candidate. Gaia G and ZTF g recover 506.65 s. The ZTF r peak and the separate Gaia half-series peaks differ.",
+        "hypothesis": "Exploratory sdBV or high-gravity BLAP candidate",
+        "evidence": "Gaia G and ZTF g agree. ZTF r favours 124.25 s. The two Gaia halves favour different peaks.",
         "ra_deg": "258.0270620433",
         "dec_deg": "2.3377898038",
         "period_s": "506.650293806",
@@ -626,6 +834,22 @@
         "dr3_bp_rp": "",
         "dr3_parallax_mas": "",
         "dr3_parallax_err_mas": ""
+      },
+      "gaia_dr4_check": {
+        "source_id": "4387807588246871296",
+        "trial_min": "8.4441715634",
+        "ls_frequency_cpd": 7.312541,
+        "ls_min": 196.921972814,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 6.2872014,
+        "hybrid_min": 229.036722126,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.10788,
+        "phot_g_scanangle_sig24": 1.3788685,
+        "astro_scanangle_sig35": 1.5637459,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.016580904
       }
     },
     "4071830241600359296": {
@@ -670,12 +894,28 @@
         "dr3_bp_rp": "-0.20004082",
         "dr3_parallax_mas": "0.25070361782348866",
         "dr3_parallax_err_mas": "0.1408658"
+      },
+      "gaia_dr4_check": {
+        "source_id": "4071830241600359296",
+        "trial_min": "10.194789353",
+        "ls_frequency_cpd": 6.6218433,
+        "ls_min": 217.462107568,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 6.6216984,
+        "hybrid_min": 217.466866205,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 17.917805,
+        "phot_g_scanangle_sig24": 1.4242289,
+        "astro_scanangle_sig35": 2.194898,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "1344104178424549632": {
       "designation": "Gaia DR4 1344104178424549632",
-      "candidate_type": "Blue pulsator candidate",
-      "evidence": "ZTF g and r recover 23.32827 min. A delta Scuti star remains possible.",
+      "candidate_type": "Possible delta Scuti or SX Phoenicis star",
+      "evidence": "Both ZTF filters recover 23.32827 min. Gaia gives the delta Scuti or SX Phoenicis class a score of 0.848.",
       "report": "https://skydex.org/minute-hot-subdwarfs",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4204",
@@ -689,8 +929,8 @@
         "dreams_id": "",
         "sample": "extension",
         "range_group": "longer",
-        "hypothesis": "Blue pulsator candidate",
-        "evidence": "ZTF g and r recover 23.32827 min. A delta Scuti star remains possible.",
+        "hypothesis": "Possible delta Scuti or SX Phoenicis star",
+        "evidence": "Both ZTF filters recover 23.32827 min. Gaia gives the delta Scuti or SX Phoenicis class a score of 0.848.",
         "ra_deg": "263.8665662084659",
         "dec_deg": "40.3671684657152",
         "period_s": "1399.695690798",
@@ -714,6 +954,22 @@
         "dr3_bp_rp": "0.22741508",
         "dr3_parallax_mas": "0.19149952786780206",
         "dr3_parallax_err_mas": "0.037257902"
+      },
+      "gaia_dr4_check": {
+        "source_id": "1344104178424549632",
+        "trial_min": "23.328261513",
+        "ls_frequency_cpd": 5.8567233,
+        "ls_min": 245.871270715,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 5.856728,
+        "hybrid_min": 245.871073405,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.413256,
+        "phot_g_scanangle_sig24": 2.009632,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.028620198
       }
     },
     "4089996441434895360": {
@@ -758,6 +1014,22 @@
         "dr3_bp_rp": "0.03335762",
         "dr3_parallax_mas": "0.5613055393582412",
         "dr3_parallax_err_mas": "0.061887026"
+      },
+      "gaia_dr4_check": {
+        "source_id": "4089996441434895360",
+        "trial_min": "50.872183629",
+        "ls_frequency_cpd": 0.3361499,
+        "ls_min": 4283.803148536,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.3361849,
+        "hybrid_min": 4283.357164465,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 16.414434,
+        "phot_g_scanangle_sig24": 2.1310475,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.12620643
       }
     }
   }

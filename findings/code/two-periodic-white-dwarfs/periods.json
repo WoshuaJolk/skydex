@@ -1,15 +1,15 @@
 {
-  "title": "8 white dwarf candidates with cycles from 148.52 s to 4.48 h",
+  "title": "6 white dwarf candidates including a 36.21-minute, 0.134 mag wave",
   "report": "https://skydex.org/two-periodic-white-dwarfs",
   "author": "Xinghang Yu (@bestdo77)",
-  "object_count": 8,
+  "object_count": 6,
   "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
   "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
   "sources": {
     "4657141581548166912": {
       "designation": "Gaia DR4 4657141581548166912",
-      "candidate_type": "Rapid white dwarf variable",
-      "evidence": "The fitted swing is 211 mmag. It stays near 190 mmag after removing two extreme visits.",
+      "candidate_type": "Exploratory rapid variable",
+      "evidence": "The 211 mmag fit uses 55 Gaia visits. Independent recovery is needed.",
       "report": "https://skydex.org/two-periodic-white-dwarfs",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4240",
@@ -43,6 +43,22 @@
         "power_equal": "0.55527415",
         "power_trim2": "0.6529181",
         "amp_trim2": "194.18983"
+      },
+      "gaia_dr4_check": {
+        "source_id": "4657141581548166912",
+        "trial_min": "2.4753467312",
+        "ls_frequency_cpd": 0.032369416,
+        "ls_min": 44486.437444531,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 3.343447,
+        "hybrid_min": 430.69323366,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 20.121454,
+        "phot_g_scanangle_sig24": 1.9894974,
+        "astro_scanangle_sig35": 4.8446097,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.10036199
       }
     },
     "6264769727512483200": {
@@ -82,6 +98,22 @@
         "power_equal": "0.0054396965",
         "power_trim2": "0.60853278",
         "amp_trim2": "64.238914"
+      },
+      "gaia_dr4_check": {
+        "source_id": "6264769727512483200",
+        "trial_min": "3.9297325966",
+        "ls_frequency_cpd": null,
+        "ls_min": null,
+        "ls_match": "missing",
+        "hybrid_frequency_cpd": null,
+        "hybrid_min": null,
+        "hybrid_match": "missing",
+        "gaia_match": "missing",
+        "G_mag": 20.267782,
+        "phot_g_scanangle_sig24": null,
+        "astro_scanangle_sig35": 3.116463,
+        "scan_flag": "missing",
+        "phot_g_corr_ipd": null
       }
     },
     "5538789588702951936": {
@@ -121,6 +153,22 @@
         "power_equal": "0.45178107",
         "power_trim2": "0.65848662",
         "amp_trim2": "63.889212"
+      },
+      "gaia_dr4_check": {
+        "source_id": "5538789588702951936",
+        "trial_min": "6.0688395481",
+        "ls_frequency_cpd": 21.1947,
+        "ls_min": 67.94151368,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 4.8892946,
+        "hybrid_min": 294.521013318,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 18.348566,
+        "phot_g_scanangle_sig24": 2.7486575,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "1738153542203255936": {
@@ -160,6 +208,22 @@
         "power_equal": "0.49217753",
         "power_trim2": "0.62237831",
         "amp_trim2": "75.740236"
+      },
+      "gaia_dr4_check": {
+        "source_id": "1738153542203255936",
+        "trial_min": "7.1643517422",
+        "ls_frequency_cpd": 11.668887,
+        "ls_min": 123.405085678,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 11.668897,
+        "hybrid_min": 123.404979922,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 18.443836,
+        "phot_g_scanangle_sig24": 3.7848494,
+        "astro_scanangle_sig35": 3.065103,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
       }
     },
     "5289797720233463168": {
@@ -199,6 +263,22 @@
         "power_equal": "0.76373547",
         "power_trim2": "0.83644935",
         "amp_trim2": "121.45373"
+      },
+      "gaia_dr4_check": {
+        "source_id": "5289797720233463168",
+        "trial_min": "15.617794501035833",
+        "ls_frequency_cpd": 15.77119,
+        "ls_min": 91.305728991,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 15.771174,
+        "hybrid_min": 91.305821621,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.509119,
+        "phot_g_scanangle_sig24": 3.186723,
+        "astro_scanangle_sig35": 2.3835018,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.03206474
       }
     },
     "5580763956190149632": {
@@ -238,8 +318,26 @@
         "power_equal": "0.78146059",
         "power_trim2": "0.84123202",
         "amp_trim2": "131.42049"
+      },
+      "gaia_dr4_check": {
+        "source_id": "5580763956190149632",
+        "trial_min": "36.2117807541",
+        "ls_frequency_cpd": 0.49876577,
+        "ls_min": 2887.126756914,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.49883577,
+        "hybrid_min": 2886.721615814,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.50296,
+        "phot_g_scanangle_sig24": 1.5620494,
+        "astro_scanangle_sig35": 2.6165943,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.041826636
       }
-    },
+    }
+  },
+  "excluded_comparisons": {
     "941019809772577792": {
       "designation": "Gaia DR4 941019809772577792",
       "candidate_type": "Rotation or binary modulation",
@@ -277,12 +375,29 @@
         "power_equal": "0.78807762",
         "power_trim2": "0.80619009",
         "amp_trim2": "26.074818"
-      }
+      },
+      "gaia_dr4_check": {
+        "source_id": "941019809772577792",
+        "trial_min": "92.5323442",
+        "ls_frequency_cpd": 15.562129,
+        "ls_min": 92.532326393,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 15.562099,
+        "hybrid_min": 92.532504773,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 20.458933,
+        "phot_g_scanangle_sig24": 1.8481328,
+        "astro_scanangle_sig35": 2.2348852,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": null
+      },
+      "role": "prior period, excluded from target list"
     },
     "5377345337161802880": {
       "designation": "Gaia DR4 5377345337161802880",
-      "candidate_type": "Double-wave white dwarf candidate",
-      "evidence": "Successive peaks differ. The 268.53 min waveform also leads the combined TESS search.",
+      "candidate_type": "Possible alternating cycles",
+      "evidence": "Gaia suggests alternating peaks. The 268.53 min peak in combined TESS data is sensitive to data selection.",
       "report": "https://skydex.org/two-periodic-white-dwarfs",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4246",
@@ -322,7 +437,24 @@
           "role": "double wave",
           "period_min": "268.53285890159868"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "5377345337161802880",
+        "trial_min": "134.26642945079934",
+        "ls_frequency_cpd": 10.72494,
+        "ls_min": 134.266485407,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 10.724945,
+        "hybrid_min": 134.266422811,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 18.336864,
+        "phot_g_scanangle_sig24": 2.2382448,
+        "astro_scanangle_sig35": null,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.1242919
+      },
+      "role": "prior period, excluded from target list"
     }
   }
 }

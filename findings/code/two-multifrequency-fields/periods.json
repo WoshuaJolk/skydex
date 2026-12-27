@@ -38,7 +38,23 @@
           "period_min": "22.539216123",
           "period_s": "1352.35296738"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "1302427052735398784",
+        "trial_min": "20.869550397",
+        "ls_frequency_cpd": 1.0588776,
+        "ls_min": 1359.93055288,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 1.0588326,
+        "hybrid_min": 1359.988349433,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 15.333353,
+        "phot_g_scanangle_sig24": 3.7224936,
+        "astro_scanangle_sig35": 2.5713646,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.14939319
+      }
     },
     "4056114166076610816": {
       "designation": "Gaia DR4 4056114166076610816",
@@ -78,7 +94,23 @@
           "period_min": "57.9308567948",
           "period_s": "3475.85140769"
         }
-      ]
+      ],
+      "gaia_dr4_check": {
+        "source_id": "4056114166076610816",
+        "trial_min": "50.6810039942",
+        "ls_frequency_cpd": 0.15714659,
+        "ls_min": 9163.418690791,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.15717159,
+        "hybrid_min": 9161.961140687,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.309736,
+        "phot_g_scanangle_sig24": 14.83936,
+        "astro_scanangle_sig35": 29.482756,
+        "scan_flag": "alert",
+        "phot_g_corr_ipd": -0.78688526
+      }
     }
   }
 }
