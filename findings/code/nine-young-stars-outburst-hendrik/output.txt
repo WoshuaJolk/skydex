@@ -1,0 +1,52 @@
+===== young-stars-six
+WISEA J002642.38+652259.8: NEOWISE 4.6 micron median 2.9 mJy, last 4.6 mJy in 2024.0; SPHEREx 55.7 +- 1.3 mJy in 2025.6 (n=20) and 21.1 +- 0.4 mJy in 2026.0 (n=18); peak over median 19
+WISEA J002642.38+652259.8: control stars, second over first SPHEREx visit: 0.94, 0.98, 0.96, 0.99, 1.00, 1.00
+WISEA J091601.45-411859.8: NEOWISE 4.6 micron median 0.9 mJy, last 6.6 mJy in 2024.4; SPHEREx 11.2 +- 0.9 mJy in 2025.4 (n=21) and 12.0 +- 0.9 mJy in 2025.9 (n=24); peak over median 13
+WISEA J091601.45-411859.8: control stars, second over first SPHEREx visit: 1.01, 1.70
+2MASS J06033751+3013466: NEOWISE 4.6 micron median 24.7 mJy, last 32.4 mJy in 2024.2; SPHEREx 275.0 +- 6.8 mJy in 2025.7 (n=18) and 217.9 +- 5.1 mJy in 2026.2 (n=18); peak over median 11
+2MASS J06033751+3013466: control stars, second over first SPHEREx visit: 1.02, 1.00, 0.69, 0.97, 1.10, 0.97
+SPICY 10777: NEOWISE 4.6 micron median 4.4 mJy, last 10.8 mJy in 2024.5; SPHEREx 50.7 +- 1.4 mJy in 2025.5 (n=25) and 70.6 +- 1.5 mJy in 2026.1 (n=31); peak over median 16
+SPICY 10777: control stars, second over first SPHEREx visit: 1.00, 1.00, 1.06, 1.01, 1.01
+SPICY 40811: NEOWISE 4.6 micron median 5.4 mJy, last 22.2 mJy in 2024.2; SPHEREx 116.3 +- 4.6 mJy in 2025.6 (n=18) and 94.8 +- 3.6 mJy in 2026.2 (n=19); peak over median 21
+SPICY 40811: control stars, second over first SPHEREx visit: 0.98, 0.96, 1.02, 1.02, 0.96, 1.02
+SPICY 110767: NEOWISE 4.6 micron median 18.2 mJy, last 13.7 mJy in 2024.4; SPHEREx 60.8 +- 1.7 mJy in 2025.4 (n=19) and 146.4 +- 3.3 mJy in 2025.8 (n=21); peak over median 8
+SPICY 110767: control stars, second over first SPHEREx visit: 1.12, 1.01, 1.03, 1.03, 0.99, 1.01
+===== hops233-outburst
+NEOWISE 4.6 micron, 2014 to 2022: 18 visits, 0.45 to 0.61 mJy, mean 0.53
+NEOWISE 4.6 micron, 2023.1: 1.28 mJy (n=14)
+NEOWISE 4.6 micron, 2023.7: 2.06 mJy (n=12)
+NEOWISE 4.6 micron, 2024.1: 2.52 mJy (n=12)
+SPHEREx 1.6 to 1.8 micron, target: 1.83 +- 0.10 mJy in September and October 2025 (n=6), 11.86 +- 0.46 mJy in March 2026 (n=7), ratio 6.48
+SPHEREx 2.05 to 2.3 micron, target: 4.51 +- 0.38 mJy in September and October 2025 (n=6), 17.34 +- 1.04 mJy in March 2026 (n=3), ratio 3.84
+SPHEREx 4.3 to 4.9 micron, target: 4.24 +- 0.12 mJy in September and October 2025 (n=20), 12.49 +- 0.34 mJy in March 2026 (n=18), ratio 2.95
+SPHEREx 4.3 to 4.9 micron, bright_neighbor: 521.97 +- 5.01 mJy in September and October 2025 (n=12), 542.50 +- 7.54 mJy in March 2026 (n=11), ratio 1.04
+SPHEREx 1.6 to 1.8 micron, control_1: 6.19 +- 0.30 mJy in September and October 2025 (n=6), 5.95 +- 0.21 mJy in March 2026 (n=7), ratio 0.96
+SPHEREx 2.05 to 2.3 micron, control_1: 6.70 +- 0.15 mJy in September and October 2025 (n=6), 7.38 +- 0.30 mJy in March 2026 (n=5), ratio 1.10
+SPHEREx 4.3 to 4.9 micron, control_1: 3.22 +- 0.07 mJy in September and October 2025 (n=16), 3.25 +- 0.08 mJy in March 2026 (n=19), ratio 1.01
+SPHEREx 1.6 to 1.8 micron, control_2: 8.23 +- 0.28 mJy in September and October 2025 (n=7), 8.26 +- 0.36 mJy in March 2026 (n=7), ratio 1.00
+SPHEREx 2.05 to 2.3 micron, control_2: 6.26 +- 0.21 mJy in September and October 2025 (n=6), 6.41 +- 0.23 mJy in March 2026 (n=5), ratio 1.02
+SPHEREx 4.3 to 4.9 micron, control_2: 2.03 +- 0.07 mJy in September and October 2025 (n=20), 2.08 +- 0.07 mJy in March 2026 (n=19), ratio 1.03
+March 2026 against the 2014 to 2022 mean at 4.6 micron: factor 24
+===== young-star-outburst
+NEOWISE 4.6 micron: 4.8 mJy in 2014 to 2016 (n=54), 29.0 mJy in July 2024 (n=17), ratio 6.0
+SPHEREx 4.3 to 4.9 micron, target: 337 +- 4 mJy in July and August 2025 (n=23), 160 +- 2 mJy in February 2026 (n=32); NEOWISE 2014 to 2016 4.8 mJy, ratios 70 and 33
+SPHEREx 4.3 to 4.9 micron, control_1: 363 +- 7 mJy in July and August 2025 (n=18), 355 +- 6 mJy in February 2026 (n=33); AllWISE 2010 376 mJy
+SPHEREx 4.3 to 4.9 micron, control_2: 105 +- 2 mJy in July and August 2025 (n=21), 105 +- 2 mJy in February 2026 (n=34); AllWISE 2010 120 mJy
+SPHEREx 4.3 to 4.9 micron, control_3: 86 +- 2 mJy in July and August 2025 (n=22), 83 +- 2 mJy in February 2026 (n=33); AllWISE 2010 92 mJy
+SPHEREx 2.05 to 2.3 micron, February 2026: 141 mJy (n=7), VVV Ks = 13.84 is 1.95 mJy, ratio 72
+===== new-infrared-source
+target, 1.9-2.4 um: autumn 2025 3.14 mJy (13), March 2026 3.83 mJy (11), autumn 2026 5.02 mJy (13)
+target, 3.3-3.9 um: autumn 2025 1.84 mJy (8), March 2026 2.16 mJy (9), autumn 2026 8.88 mJy (9)
+target, 4.3-4.9 um: autumn 2025 1.52 mJy (26), March 2026 2.09 mJy (20), autumn 2026 12.98 mJy (20)
+comparison1, 1.9-2.4 um: autumn 2025 27.99 mJy (13), March 2026 27.77 mJy (11), autumn 2026 27.26 mJy (13)
+comparison1, 3.3-3.9 um: autumn 2025 10.45 mJy (8), March 2026 10.81 mJy (9), autumn 2026 10.98 mJy (8)
+comparison1, 4.3-4.9 um: autumn 2025 7.08 mJy (27), March 2026 7.65 mJy (20), autumn 2026 7.52 mJy (19)
+comparison2, 1.9-2.4 um: autumn 2025 4.96 mJy (13), March 2026 4.53 mJy (10), autumn 2026 4.41 mJy (12)
+comparison2, 3.3-3.9 um: autumn 2025 7.29 mJy (8), March 2026 6.98 mJy (9), autumn 2026 6.08 mJy (7)
+comparison2, 4.3-4.9 um: autumn 2025 6.96 mJy (27), March 2026 6.33 mJy (19), autumn 2026 6.65 mJy (20)
+comparison3, 1.9-2.4 um: autumn 2025 11.51 mJy (12), March 2026 11.88 mJy (11), autumn 2026 12.29 mJy (12)
+comparison3, 3.3-3.9 um: autumn 2025 4.38 mJy (8), March 2026 4.73 mJy (9), autumn 2026 4.53 mJy (9)
+comparison3, 4.3-4.9 um: autumn 2025 2.87 mJy (26), March 2026 2.94 mJy (18), autumn 2026 2.96 mJy (20)
+rise at 3.6 um: 7.0 mJy, earlier source 0.080 mJy, so about 89 times brighter
+rise at 4.5 um: 11.5 mJy, earlier source 0.197 mJy, so about 59 times brighter
+NEOWISE W2 at this position, blended with neighbors: yearly medians 1.14 to 1.25 mJy, 2014 to 2024
