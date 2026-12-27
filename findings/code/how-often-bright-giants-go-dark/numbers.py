@@ -1,6 +1,6 @@
 """Recalculates the rates of the entry. Python 3, nothing to install, a few seconds.
 
-Counted from stars.csv: the stars that went dark. Taken from our page (count.txt there): the number of giants watched and the shares of planted dimmings that came back. The ranges use the page's own method with random draws, so the last digits differ a little."""
+Counted from stars.csv: the stars that went dark. Taken from our study: the number of giants watched and the shares of planted dimmings that came back. The ranges use the study's own method with random draws, so the last digits differ a little."""
 import csv
 import pathlib
 import random

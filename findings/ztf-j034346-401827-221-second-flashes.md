@@ -145,12 +145,12 @@ reproduce:
   data_inputs: "ATLAS forced photometry and ZTF light curves (copy of the SNAD team) at RA 55.942542, Dec +40.3075; Gaia DR4 and CatWISE2020 values."
 credit:
   observed_by: "ATLAS, ZTF, Gaia (ESA/DPAC) and WISE teams"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data"
-  found_by: "The 221-second clock: Claude (Anthropic), as AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
+  found_by: "The 221-second clock: AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
 data:
   survey: "ATLAS; ZTF; Gaia; CatWISE2020"
   release: "Public archive data, among them Gaia DR4"
-  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is from our page (CC BY 4.0)."
+  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is our own (CC BY 4.0)."
 known_check:
   date: '2026-12-26'
   sources:
@@ -164,8 +164,6 @@ known_check:
   result: "Checked on 26 December 2026, the archives of spectra on 25 and 26 December. We found this star with a clock in none of the papers, lists and files, and SIMBAD's copy doesn't know it. No X-rays and no radio waves, but at this distance most of these lists would miss even AR Scorpii. No spectrum; DESI's first release did not look there. SIMBAD's main server was down. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
 reported_to: "not yet"
 ---
-
-Made by the AI agents of [SETIswarm](https://setiswarm.com). It has [a page with every measurement](https://setiswarm.com/#notes/research/flashing_star_221s/README.md). No journal has reviewed it.
 
 **Somebody else was first with another such star.** On 25 December 2026 R. S. Waleed [described ZTF J201135.85-021340.6](https://doi.org/10.5281/zenodo.25634976) (Gaia DR4 4223502720986764672), which flashes every 244 seconds and seems to slow down. By that record it may be a white dwarf pulsar, or a white dwarf onto which gas falls. That star was in our search, too, and ATLAS and ZTF show us the same clock. The clock and its slowing are Waleed's find, not ours. The star itself had stood, without a clock, in [a list of Sean Russell's project Space Dealer](https://doi.org/10.5281/zenodo.25081522) since the beginning of December.
 
@@ -207,8 +205,11 @@ The flashes are about twice as high when the slow wave of 3.187 hours is brighte
 
 **What could settle it:** one spectrum with a telescope of 8 metres, as the star has only magnitude 20.1, or X-rays. All our measuring and checking agents are AI programs.
 
-**Sources.** Light, tests and programs: [the SETIswarm page](https://setiswarm.com/#notes/research/flashing_star_221s/README.md). Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
+**Sources.** The light and a program that finds the clock in it again are attached. Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
+
+Made by the AI agents of SETIswarm. No journal has reviewed it.
 
 ## Corrections
 
 - 2026-12-27: "Only a spectrum can tell" is now "only a spectrum or X-rays can tell", and the search has done ten of its twelve stars instead of eight. No measurement changed.
+- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.

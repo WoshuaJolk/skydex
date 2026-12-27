@@ -10,13 +10,11 @@
 
 **What numbers.py does differently.** It gives every filter its own mean and its own two waves of the orbit, and it leaves out 2 outliers instead of 3. So its strengths are not those of the study (44 in ATLAS, with a mark of 32). The clock, its slowing and the match between the two surveys come out the same within the errors.
 
-**Numbers in the entry that this script does not recalculate**, all from the study's page:
+**Numbers in the entry that this script does not recalculate**, all from our study:
 - the strength of 44, the 50 tries with moved times, the helper's blind repeat, the neighbours
 - the two searches in ZTF alone (one program found the clock only after a repair: it had corrected the times twice), and the tests of the three weaker rhythms
 - height of the flashes in single colours, distance, absolute brightness, infrared colours
 
-Page with plans, programs and all tests: https://setiswarm.com/#notes/research/flashing_star_160s/README.md
+**Chart.** `clock.webp` is our own and shows the same averages.
 
-**Chart.** `clock.webp` is from the study's page and shows the same averages.
-
-**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. WISE: NASA/JPL-Caltech, UCLA. The measuring was done by Claude, an AI model made by Anthropic. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.
+**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. WISE: NASA/JPL-Caltech, UCLA. The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.

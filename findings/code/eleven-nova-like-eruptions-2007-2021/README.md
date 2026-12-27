@@ -4,7 +4,7 @@
 
 ## eruptions.csv
 
-One row per eruption, the strongest word first. Every value is copied from the page of that eruption (column `page`) or from the public files beside it.
+One row per eruption, the strongest word first. Every value is copied from our study of that eruption.
 
 | Column | Meaning |
 |---|---|
@@ -12,25 +12,24 @@ One row per eruption, the strongest word first. Every value is copied from the p
 | `ra_deg`, `dec_deg`, `place_in_words` | place (J2000), in degrees and in hours, minutes, seconds |
 | `brightness_when_first_seen`, `brightest_value_we_have` | magnitude (larger = fainter) and the color of light. The colors differ, so rows can't be compared directly. "Overexposed" values are rough, 0.2 to 0.5 magnitudes |
 | `change` | how much it rose or faded |
-| `our_word` | our verdict, in the words of the page |
+| `our_word` | our verdict |
 | `what_speaks_against_or_is_missing` | the main weak points. "No spectrum" means: none that we know of |
 | `already_listed_before_us` | who had the source in a catalogue before, and as what |
 | `checked_on` | when the lists were asked |
-| `page`, `paper` | the page with all measurements, and the draft paper if there is one |
 
-The row for Pavo follows the newer paper (version 2, 24 December 2026). That eruption has an entry of its own, `asas-180735-5929-probable-nova-of-2007`.
+The row for Pavo follows the newer version of our draft paper (version 2, 24 December 2026). That eruption has an entry of its own, `asas-180735-5929-probable-nova-of-2007`.
 
 ## norma_2020_wise.csv
 
-The eight visits of the WISE satellite shown in the graph: middle magnitude and scatter of the good exposures at 3.4 and 4.6 microns. From `tables/wise-history.csv` of the page [norma_2020](https://setiswarm.com/#notes/research/norma_2020/README.md). The error bars in the graph are this scatter. In February 2020, half a year before the first of them, WISE listed nothing at the place.
+The eight visits of the WISE satellite shown in the graph: middle magnitude and scatter of the good exposures at 3.4 and 4.6 microns. The error bars in the graph are this scatter. In February 2020, half a year before the first of them, WISE listed nothing at the place.
 
 ## The figure
 
-`argon-line.webp` is the figure of the same page, only converted. We drew it from our own measurements of public SPHEREx pictures. Its numbers are in `tables/object-light.csv` there.
+`argon-line.webp` is our own. We drew it from our measurements of public SPHEREx pictures. Its numbers are not attached.
 
 ## Not recalculated here
 
-The strength of the line, the comparison with 1,011 ordinary places and 30 known novae, the radio light and every "at least" in the table. The data and programs are on the pages.
+The strength of the line, the comparison with 1,011 ordinary places and 30 known novae, the radio light and every "at least" in the table. Their data and programs are not attached.
 
 ## Credits
 

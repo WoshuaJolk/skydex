@@ -8,17 +8,17 @@
 
 | File | What is in it |
 |---|---|
-| `gaia_passes.csv` | Gaia DR4, every pass from 2014 to 2019: star (`A` is the eclipsing one, `B` its neighbour, Gaia DR4 6647379746552422400), time (BJD, TCB), G magnitude, error. From `data/gaia_brightness.csv` of the first study |
-| `asas3.csv` | ASAS-3, all 768 pictures from 2001 to 2009: time (HJD), V magnitude in the smallest aperture, grade, field. An empty magnitude means that the picture exists and no star was measured there. From `data/asas_star.csv` of the first study |
+| `gaia_passes.csv` | Gaia DR4, every pass from 2014 to 2019: star (`A` is the eclipsing one, `B` its neighbour, Gaia DR4 6647379746552422400), time (BJD, TCB), G magnitude, error. From our first study |
+| `asas3.csv` | ASAS-3, all 768 pictures from 2001 to 2009: time (HJD), V magnitude in the smallest aperture, grade, field. An empty magnitude means that the picture exists and no star was measured there. From our first study |
 
 ## Not recalculated here
 
-The place of the light against the 70 control stars, the ultraviolet and infrared places, TESS, the limits before the eruption and the comparison with other explanations. All of that is in the [release of the paper](https://setiswarm.com/research/nova_2007_paper/version_2/README.md), with one command that checks it.
+The place of the light against the 70 control stars, the ultraviolet and infrared places, TESS, the limits before the eruption and the comparison with other explanations. All of that comes from our study and is not attached.
 
 ## Pictures
 
-- `nuv-2008.webp`, `nuv-2010.webp`: NASA's GALEX, near ultraviolet, 1 May 2008 and 30 August 2010, through MAST. Made from the cutouts on [the page about the two stars](https://setiswarm.com/#notes/research/nova_2007/notes/uv/README.md): 41 by 41 pixels of 1.5 arcseconds, enlarged, both on the same scale of brightness. On the first one every star is stretched, because the place lay near the edge of the picture. The exposures differ (124 and 1,648 seconds), so the first one is grainier.
-- `light-curve.webp`: Figure 1 of the paper, only converted.
+- `nuv-2008.webp`, `nuv-2010.webp`: NASA's GALEX, near ultraviolet, 1 May 2008 and 30 August 2010, through MAST. Cutouts of 41 by 41 pixels of 1.5 arcseconds, enlarged, both on the same scale of brightness. On the first one every star is stretched, because the place lay near the edge of the picture. The exposures differ (124 and 1,648 seconds), so the first one is grainier.
+- `light-curve.webp`: our own figure.
 
 ## Credits
 

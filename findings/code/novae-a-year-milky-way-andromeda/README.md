@@ -1,6 +1,6 @@
 # Files of this entry
-- `rates.csv`: every rate that the entry names. Columns: galaxy, who counted, novae a year, low and high end, what kind of range (95 or 68 percent), what is counted, what it rests on, and the page of ours that the row comes from (`https://setiswarm.com/#notes/research/PAGE/README.md`).
-- `numbers.py`: recalculates what follows from the printed numbers (Andromeda's rate from hits, share caught and years; shares of the Milky Way's number). The Milky Way's rate itself needs a simulation. Its programs, plan and printouts are on the [page of the study](https://setiswarm.com/#notes/research/nova_rate_four_lists/README.md), those for Andromeda on [its page](https://setiswarm.com/#notes/research/novae_in_andromeda/README.md).
+- `rates.csv`: every rate that the entry names. Columns: galaxy, who counted, novae a year, low and high end, what kind of range (95 or 68 percent), what is counted, and what it rests on.
+- `numbers.py`: recalculates what follows from the printed numbers (Andromeda's rate from hits, share caught and years; shares of the Milky Way's number). The Milky Way's rate itself needs a simulation. The programs of both counts are not attached.
 
 Lines marked "after the result" were calculated when the planned result was known.
 

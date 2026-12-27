@@ -1,5 +1,5 @@
 """Recomputes the counts, rates and ranges quoted in the entry from the tables beside this file. Python 3 only, under a second.
-Taken from our pages and not recomputed: how long the flare search would have to run to see the same with nothing missed (1.48 years, from planted flares),
+Taken from our studies and not recomputed: how long the flare search would have to run to see the same with nothing missed (1.48 years, from planted flares),
 the known cases that the switch search finds (20 of 55), the ranges that include the errors of these two, and all rates of others."""
 import csv, math, os
 D = os.path.dirname(os.path.abspath(__file__)); T = lambda n: list(csv.DictReader(open(os.path.join(D, n))))

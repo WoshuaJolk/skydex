@@ -5,8 +5,8 @@ import pathlib
 import random
 
 HERE = pathlib.Path(__file__).parent
-CLOCK, ORBIT_HOURS = 160.4226, 3.62      # as on the study's page
-ORBIT = 3.61926 * 3600                   # the same with more digits, from the study's table of lines
+CLOCK, ORBIT_HOURS = 160.4226, 3.62      # from our study
+ORBIT = 3.61926 * 3600                   # the same with more digits, from our study
 RATIO = math.log(10) / 2.5               # magnitudes into shares of the light
 
 

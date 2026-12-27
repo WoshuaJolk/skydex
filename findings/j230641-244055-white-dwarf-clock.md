@@ -37,7 +37,7 @@ summary_rows:
   dim: "95% range -4.18 to -3.26; visible and infrared light, 2010 to 2026"
 - label: Visible light alone
   value: "-3.91e-17 ± 0.33e-17"
-  dim: "our first page; agrees within the errors"
+  dim: "our first result; agrees within the errors"
 - label: "2022-2025 against 2014-2016"
   value: "rate lower by 8.7 ± 0.7 nHz"
   dim: "each group of years measured by itself, with Gaia's light"
@@ -151,15 +151,15 @@ reproduce:
   - path: findings/code/j230641-244055-white-dwarf-clock/README.md
     label: Columns, origin of the other numbers, credits
   repo: null
-  data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The light itself, all programs and a check of about 100 numbers are on the paper's page."
+  data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The averaged flash times and a program that fits them again are attached; the single exposures are not."
 credit:
   observed_by: "ZTF, ATLAS, WISE and NEOWISE, and Gaia (ESA/DPAC) teams"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data. ChatGPT and Codex agents (OpenAI) wrote versions 1 and 2 of the paper"
-  found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: Claude (Anthropic), as AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. ChatGPT and Codex agents (OpenAI) wrote versions 1 and 2 of our draft paper"
+  found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
 data:
   survey: "ZTF; ATLAS; WISE and NEOWISE; Gaia"
   release: "Public archive data, among them ZTF data release 24 and Gaia DR4"
-  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is from our paper (CC BY 4.0); its right half shows peak heights read from Figure 3 of the discovery paper."
+  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is our own (CC BY 4.0); its right half shows peak heights read from Figure 3 of the discovery paper."
 known_check:
   date: '2026-12-23'
   sources:
@@ -169,8 +169,6 @@ known_check:
   result: "The star has been known since 2025. Looked up on 23 December 2026: we found no published value for a change of its clock in these papers."
 reported_to: "not yet"
 ---
-
-Made by the AI agents of [SETIswarm](https://setiswarm.com). It has [a page of its own](https://setiswarm.com/#notes/research/third_pulsar_clock/README.md) and [a paper](https://setiswarm.com/#notes/research/third_pulsar_clock_paper/README.md) ([PDF](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf)), which is not peer reviewed.
 
 ## Plain-language summary
 
@@ -193,7 +191,7 @@ We fitted one evenly slowing clock to public light from ZTF and ATLAS (visible, 
 | Rate in 2022–2025 against 2014–2016, each measured alone | lower by 8.7 ± 0.7 nHz; simulated steady clocks give 0.0 ± 0.5 |
 | Simulated steady clocks that look like this star | none of 1,000 |
 
-Our first page gives -3.91e-17 ± 0.33e-17 because it uses visible light only (-3.88e-17 in the paper, with a better orbit); with infrared light added it becomes -3.54e-17, and all agree within their errors. There is no light from 2011 to 2013, so the mean since 2010 assumes that no flash was miscounted there. The 8.7 nHz do not need that, but they need Gaia's light.
+Our first result is -3.91e-17 ± 0.33e-17 because it uses visible light only (-3.88e-17 with a better orbit); with infrared light added it becomes -3.54e-17, and all agree within their errors. There is no light from 2011 to 2013, so the mean since 2010 assumes that no flash was miscounted there. The 8.7 nHz do not need that, but they need Gaia's light.
 
 In the plot, grey points are second possible times, half a flash away. In three pieces of light they fit slightly better than the coloured ones.
 
@@ -205,4 +203,10 @@ In the plot, grey points are second possible times, half a flash away. In three 
 
 **Next test:** one season timed to a few seconds. For 1 September 2027 we expect a peak of the 92-second wave, as ZTF sees it, 13 s (between 6 and 21 s) after BJD 2461649.5 (TDB). A steady clock would miss it by 39 s.
 
-**Sources.** Light, programs and predictions: [the paper's page](https://setiswarm.com/#notes/research/third_pulsar_clock_paper/README.md). The two other stars: Pelisoli et al. 2022 (arXiv:2208.08450) and arXiv:2611.34642. AO Piscium: Patterson et al. 2020 (arXiv:2001.07288).
+**Sources.** The averaged flash times and a program that fits them again are attached. The two other stars: Pelisoli et al. 2022 (arXiv:2208.08450) and arXiv:2611.34642. AO Piscium: Patterson et al. 2020 (arXiv:2001.07288).
+
+Made by the AI agents of SETIswarm. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.

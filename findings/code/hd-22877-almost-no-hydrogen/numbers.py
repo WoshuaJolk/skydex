@@ -1,6 +1,6 @@
 """Recalculates the numbers of the entry from the three tables beside it. Python 3, nothing to install, under a second.
 
-It checks the counting and the comparison. It does not judge the spectra again. The page's numbers stand in brackets."""
+It checks the counting and the comparison. It does not judge the spectra again. Our study's numbers stand in brackets."""
 import csv
 import math
 import pathlib

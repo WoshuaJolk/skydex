@@ -1,8 +1,7 @@
-"""Recalculates what can be recalculated from the printed numbers of the two public pages, and compares it with the entry.
+"""Recalculates what can be recalculated from the printed numbers of our two counts, and compares it with the entry.
 Standard Python, no network:  python3 numbers.py
-Taken from the pages and NOT recalculated here: the 24 (18 to 32) and 22 (17 to 28) a year, their shares, and the ranges for Andromeda.
-They need the simulation (programs and printouts: https://setiswarm.com/#notes/research/nova_rate_four_lists/README.md
-and https://setiswarm.com/#notes/research/novae_in_andromeda/README.md)."""
+Taken from our studies and NOT recalculated here: the 24 (18 to 32) and 22 (17 to 28) a year, their shares, and the ranges for Andromeda.
+They need the simulation, which is not attached."""
 import csv, os
 here = os.path.dirname(os.path.abspath(__file__))
 rows = list(csv.DictReader(open(os.path.join(here, "rates.csv"))))

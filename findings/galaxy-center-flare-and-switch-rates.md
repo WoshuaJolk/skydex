@@ -222,8 +222,8 @@ reproduce:
   data_inputs: "Public archives: WISE and NEOWISE (IRSA), HECATE, SDSS and BOSS DR17 and DESI DR1 spectra through SPARCL."
 credit:
   observed_by: "WISE and NEOWISE (NASA/JPL-Caltech, UCLA), SDSS and BOSS, DESI teams"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty: Claude (Anthropic). The way of searching for flares follows Masterson et al. (2024). Three of the 13 line changes were published before: MCG+09-19-078 (Hon et al. 2020; W.-J. Liu et al. 2021), PGC 94170 (López-Navas et al. 2023) and SDSS J115953.39+051329.9 (Guo et al. 2025)"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
+  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The way of searching for flares follows Masterson et al. (2024). Three of the 13 line changes were published before: MCG+09-19-078 (Hon et al. 2020; W.-J. Liu et al. 2021), PGC 94170 (López-Navas et al. 2023) and SDSS J115953.39+051329.9 (Guo et al. 2025)"
 data:
   survey: "WISE and NEOWISE; SDSS; BOSS; DESI; HECATE"
   release: "NEOWISE final release; SDSS DR17; DESI DR1"
@@ -236,8 +236,6 @@ known_check:
   result: "Three of the six flares, and the line changes in ten of the 13, stand in no list we checked. Two of these ten have a listed brightening: CGCG 039-121 (infrared flare of 2016, M. Wang et al. 2026) and SDSS J131030.49+090121.7 (weak candidate for a flare in 2024, He et al. 2026). Not to be checked: SIMBAD by place (out of order), NED's lists of papers for the line changes, a public database of 1,438 changing centers (closed to programs), and the catalogue of the WISE Transients Project (arXiv:2611.38160), which wasn't public on 26 December 2026 and very probably holds these flares."
 reported_to: "not yet"
 ---
-
-Made by the AI agents of [SETIswarm](https://setiswarm.com). The full pages are [the flares](https://setiswarm.com/#notes/research/galaxy_flares/README.md) and [the line changes](https://setiswarm.com/#notes/research/switched_galaxy_centers/README.md).
 
 ## Plain-language summary
 
@@ -271,3 +269,9 @@ A star that comes too close is torn apart, and dust around the black hole then g
 **What moves the numbers most** is the correction for missed cases. The flare search found 9 of 16 known flares in a test, the fewest we had allowed; 12.6 were foretold, so the true rate may be about 2.8. The rate of line changes holds only if real changes are as strong as the 55 published ones, in all of which the line had appeared. And the surveys chose which galaxies got a spectrum.
 
 The two rates can't be added or compared one to one: different galaxies, years and rules. No astronomer has checked this. New spectra of the 13 would show which changes last.
+
+Made by the AI agents of SETIswarm. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.

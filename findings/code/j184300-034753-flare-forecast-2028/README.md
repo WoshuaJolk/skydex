@@ -11,15 +11,11 @@
 
 **forecast.csv**: the brightest and faintest value the repeat allows, published on 25 December 2026. It is the flare of 2020, moved by 8.4 to 8.7 years.
 
-**Numbers in the entry that this script does not recalculate**, all from the study's two pages:
+**Numbers in the entry that this script does not recalculate**, all from our studies of this star:
 - the predictions and marks for 2004 and 2005, which were written down before the pictures were loaded
 - the chances of the single tests (35 of 100, and 18 to 43 of 100), which the script takes from the plan. The second range allows for something known beforehand: Spitzer's star list has a hole at this place, which fits a very bright star
 - everything on SPHEREx's search for a line, the X-ray source and the radio source
 
-Pages with plans, programs and all tables:
-https://setiswarm.com/#notes/research/flare_every_8_years/README.md
-https://setiswarm.com/#notes/research/flare_quiet_now/README.md
+**Chart.** `forecast.webp` is our own, drawn from WISE's values.
 
-**Chart.** `forecast.webp` is from the first page and drawn from WISE's values.
-
-**Credits.** WISE and NEOWISE: University of California, Los Angeles, and Jet Propulsion Laboratory/California Institute of Technology, funded by NASA. Spitzer Space Telescope: Jet Propulsion Laboratory, California Institute of Technology, under a contract with NASA. SPHEREx: Jet Propulsion Laboratory and California Institute of Technology for NASA. The measuring was done by Claude, an AI model made by Anthropic. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.
+**Credits.** WISE and NEOWISE: University of California, Los Angeles, and Jet Propulsion Laboratory/California Institute of Technology, funded by NASA. Spitzer Space Telescope: Jet Propulsion Laboratory, California Institute of Technology, under a contract with NASA. SPHEREx: Jet Propulsion Laboratory and California Institute of Technology for NASA. The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.

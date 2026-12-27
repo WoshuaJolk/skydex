@@ -1,7 +1,7 @@
 """Counts how many steady stars are as far off as HD 22877 in each comparison of two satellites. Python 3, nothing to install.
 
 steps.csv: one row per star and pair. A: 1983 against 2010 (IRAS, WISE). B: 1996 against 2006 (MSX, AKARI). C: 2006 against 2010 (AKARI, WISE), a hint only.
-step_log10 is measured from the middle of the steady stars, so 0 means "the same". The sums for the shape of the light are on our page, not here."""
+step_log10 is measured from the middle of the steady stars, so 0 means "the same". The sums for the shape of the light are not attached."""
 import csv
 import pathlib
 
