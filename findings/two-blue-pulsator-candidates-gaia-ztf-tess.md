@@ -31,8 +31,8 @@ summary_rows:
   value: 38.423 and 38.439 min
   dim: Both favour the middle period. Sector 50 does not recover it.
 - label: A   Pulse timing
-  value: About 2 ms shorter per year
-  dim: Apparent change from separate fits to ZTF g and r over 2018–2025.
+  value: Early, then late, then early
+  dim: Both ZTF bands show shifts relative to a fixed 55.18165-minute cycle.
 - label: B   Stronger cycle since 2021
   value: 38.44 min
   dim: It exceeds the 36.77-minute signal in both filters in all five later seasons.
@@ -141,9 +141,9 @@ Both g and r recover 40.824 minutes after fitting the two stronger cycles. Only 
 | 2021 | +57 ± 7 | +38 ± 11 |
 | 2025 | −102 ± 9 | −94 ± 17 |
 
-The apparent fractional period change is −6.47 × 10⁻⁷ per year in g and −6.06 × 10⁻⁷ in r, about 2 milliseconds of shortening per year. Omitting any one year preserves the sign. Motion around a companion, a changing pulse shape or shared timing errors could mimic this trend.
+Relative to the fixed template, pulses arrived early in 2018, late in 2021 and early again in 2025. A quadratic fit gives an apparent shortening of about 2 ms per year. That coefficient depends on the assumed model. These timing offsets alone do not establish a steady intrinsic period change. A light-travel-time explanation would predict a common delay across harmonics and radial velocities consistent with the time derivative of that delay. Changes in pulse shape and timing systematics also merit checks.
 
-**B · Which cycle dominates?** In 2018 the shorter cycle led by 13.0 ± 2.7 millimagnitudes in g and 12.5 ± 2.0 in r, comparing semi-amplitudes. In 2021 the longer cycle led by 17.1 ± 3.0 and 8.7 ± 2.7 respectively. The last r season has only 26 points. Unresolved beating could mimic changes in pulsation amplitude.
+**B · Which cycle dominates?** In 2018 the shorter cycle led by 13.0 ± 2.7 millimagnitudes in g and 12.5 ± 2.0 in r, comparing semi-amplitudes. In 2021 the longer cycle led by 17.1 ± 3.0 and 8.7 ± 2.7 respectively. The last r season has only 26 points. We fitted the three resolved cycles together each season. The amplitude reversal concerns the 36.77- and 38.44-minute components. Additional unresolved frequencies very close to either component could produce slow beating that mimics intrinsic amplitude changes.
 
 ## Methods and prior records
 
@@ -152,3 +152,7 @@ We used floating-mean Lomb–Scargle searches from 1 to 100 cycles per day for G
 **28 December 2026 update.** For A, each year has a free shift, scale and baseline against a five-harmonic template per filter. A separate quadratic phase fit to all individual measurements gives the apparent drift. For B, we fitted three fixed periods together each year. Formal errors omit template uncertainty and shared systematics.
 
 Run `python3 findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/seasons.py` to reproduce the seasonal table and figure. The original period searches and observations are unchanged.
+
+## Corrections
+
+2026-12-28 — I replaced the implied steady period decrease in A with the measured pattern of timing offsets. For B, I clarified that slow beating would require additional close frequencies. The period measurements are unchanged.
