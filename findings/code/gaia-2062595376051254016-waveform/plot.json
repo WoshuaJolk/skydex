@@ -1,0 +1,7 @@
+{
+  "target": "Gaia DR4 2062595376051254016",
+  "frequency_cpd": 174.689978,
+  "label": "8.24 min  ·  HG-BLAP candidate",
+  "unit": "mmag",
+  "note": "Each panel shows two cycles. Gaia and ZTF use separate phase origins."
+}
