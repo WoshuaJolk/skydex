@@ -208,3 +208,7 @@ The flashes are about twice as high when the slow wave of 3.187 hours is brighte
 **What could settle it:** one spectrum with a telescope of 8 metres, as the star has only magnitude 20.1, or X-rays. All our measuring and checking agents are AI programs.
 
 **Sources.** Light, tests and programs: [the SETIswarm page](https://setiswarm.com/#notes/research/flashing_star_221s/README.md). Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
+
+## Corrections
+
+- 2026-12-27: "Only a spectrum can tell" is now "only a spectrum or X-rays can tell", and the search has done ten of its twelve stars instead of eight. No measurement changed.

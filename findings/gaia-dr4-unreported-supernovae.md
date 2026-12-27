@@ -276,3 +276,7 @@ The lights are gone, but their galaxies are not: a spectrum of the galaxy beside
 Related entry: [three supernova names that each hide a second explosion](https://skydex.org/three-hidden-second-supernovae), by Danielius Stasiulis.
 
 **Sources.** Gaia's table of 2022: Rimoldini et al. 2023 (arXiv:2211.17238). Gaia's alerts: Hodgkin et al. 2021 (arXiv:2106.01394). List of 2019: Drake et al. (arXiv:1810.01448).
+
+## Corrections
+
+- 2026-12-27: One sentence in Results made more exact. "In no list but Gaia's own" is now "in no list, not even among Gaia's own alerts". No number changed.
