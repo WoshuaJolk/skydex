@@ -1,0 +1,29 @@
+1. Distance and motion, Gaia DR4 (2017.5)
+   star      parallax 12.726 +- 0.050 mas, motion 71.66, 53.57 mas/yr
+   companion parallax 13.31 +- 0.77 mas, motion 73.04 +- 0.39, 51.91 +- 0.42 mas/yr
+   distance of the star 78.6 pc = 256 light-years
+   parallaxes differ by 0.8 sigma
+   separation 135.0 arcsec, position angle 204.4 deg, 10606 au on the sky
+   motions differ by 2.16 +- 0.41 mas/yr = 0.80 +- 0.15 km/s
+   escape speed at that separation, star of 3.03 Suns: 0.71 km/s
+   star's average motion 1991 to 2017 (Hipparcos to Gaia): 68.10, 50.81 mas/yr; against that the companion differs by 1.9 km/s
+   Gaia DR3 entry: parallax none, motion none
+2. Older surveys, on their own
+   2MASS           2000.73: motion to 2017.5 is 79, 52 +- 6 mas/yr; 1.2 sigma from the star's motion, 16 sigma from standing still
+   UKIDSS LAS DR9  2010.83: motion to 2017.5 is 79, 30 +- 12 mas/yr; 2.0 sigma from the star's motion, 7 sigma from standing still
+   Pan-STARRS1     2012.88: motion to 2017.5 is 71, 57 +- 6 mas/yr; 0.5 sigma from the star's motion, 14 sigma from standing still
+3. Chance of an unrelated star
+   other stars within 6 deg with the same distance (3 sigma): 1 inside +-11 mas/yr, 0 as close in motion as the companion
+   95% upper limit on the number expected inside 135 arcsec: 1.2e-04
+4. What it is
+   absolute G 16.06, J 11.42 +- 0.08, K 10.23 +- 0.10; UKIDSS K 10.37
+   colours: G-J 4.64, J-K 1.19, i-z 1.23, z-y 0.87
+   if 0.3 billion years old: 0.057 to 0.066 Suns = 59 to 69 Jupiters
+   if 0.4 billion years old: 0.064 to 0.074 Suns = 67 to 77 Jupiters
+   if 0.5 billion years old: 0.068 to 0.079 Suns = 71 to 83 Jupiters
+   if 0.625 billion years old: 0.072 to 0.082 Suns = 75 to 86 Jupiters
+   if 0.8 billion years old: 0.075 to 0.085 Suns = 79 to 89 Jupiters
+   if 1 billion years old: 0.078 to 0.086 Suns = 82 to 90 Jupiters
+   (the hydrogen-burning limit is about 0.072 to 0.075 Suns, or 75 to 79 Jupiters)
+5. The wider search
+   companions in none of the lists checked: 60; unlikely to be chance: 37; of those, first distance in Gaia DR4: 9
