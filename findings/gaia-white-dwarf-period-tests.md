@@ -1,8 +1,8 @@
 ---
 id: gaia-white-dwarf-period-tests
 name: 32 white dwarf candidates with cycles from 68.84 s to 165.85 min
-short_description: A white dwarf candidate varies every 255 seconds in Gaia and both ZTF colours. A faster Gaia signal remains elusive.
-claim: Gaia DR4 30012303751796864 varies every 254.874 seconds. Separate searches in ZTF g and r recover this cycle with peak-to-peak amplitudes near 0.04 mag. The 68.84-second Gaia signal in a different candidate is absent from our ZTF searches.
+short_description: A 299-second cycle stands out in both ZTF colours. We also recover the 255-second pulse of a known white dwarf.
+claim: Gaia DR4 1454622616185847936 varies every 298.872 seconds. Separate searches of 1,421 ZTF measurements recover this cycle in green and red. Gaia DR4 30012303751796864 recovers a known ZZ Ceti period.
 claim_type: candidate sample
 kind: period tests in white dwarf candidates
 uat:
@@ -51,9 +51,9 @@ summary_rows:
 - label: Gaia DR4 30012303751796864
   value: 254.874 s
   dim: 66 Gaia and 887 ZTF visits
-- label: Brightness swing
-  value: 41, 40 and 38 mmag
-  dim: Gaia G, ZTF g and ZTF r
+- label: Gaia DR4 1454622616185847936
+  value: 298.872 s
+  dim: 133 Gaia and 1,421 ZTF visits
 - label: Gaia DR4 4525742661987823104
   value: 68.84 s in Gaia
   dim: No matching peak in 802 ZTF visits
@@ -74,6 +74,12 @@ reproduce:
     label: ZTF object IDs and positions relative to Gaia
   - path: findings/code/gaia-white-dwarf-period-tests/ztf_epochs_1.csv
     label: ZTF heliocentric dates and magnitudes, part 1
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_epochs_2.csv
+    label: ZTF heliocentric dates and magnitudes, part 2
+  - path: findings/code/gaia-white-dwarf-period-tests/local_periods.py
+    label: Refit the three light curves separately and resample observing dates
+  - path: findings/code/gaia-white-dwarf-period-tests/local_periods.csv
+    label: Gaia and ZTF periods with local sensitivity to the observing dates
   - path: findings/code/gaia-white-dwarf-period-tests/ztf_repeat.py
     label: Check amplitudes, daily aliases and shifts in phase
   - path: findings/code/gaia-white-dwarf-period-tests/ztf_search.py
@@ -102,23 +108,28 @@ known_check:
   sources:
   - SkyDex
   - Project cross-matches and published catalogues
-  result: We excluded identified duplicate period reports. Some objects enter earlier target lists or Gaia automated
-    results. Completeness of prior-period checks varies by source.
+  result: The sample includes one known ZZ Ceti recovery, TIC 640201450 (Romero et al. 2024). Other objects may have earlier records.
 reported_to: not yet
 ---
 ## Plain-language summary
-A white dwarf candidate brightens and fades every four minutes and fifteen seconds. Gaia DR4 30012303751796864 shows almost the same swing in three colours. Both ground-based searches picked out this cycle without using the Gaia period to choose the peak. Pulsation and rotation are two possible explanations.
+Two white dwarf candidates brighten and fade in under five minutes. The faster one is a known pulsator with almost the same swing in green and red light. The slower one shows a larger swing in green. Fast observations in both colours at once could test whether pulsations or rotating surface features drive these changes.
 
 Gaia recorded a possible 68.84-second cycle in the brightness of the white dwarf candidate Gaia DR4 4525742661987823104. If the signal comes from the white dwarf itself, the star could be spinning rapidly or pulsating.
 
-We searched 32 fields containing white dwarf candidates. In 23 fields, the brightness changes lined up at the same trial period in the first and second halves of the observations and passed our other checks. Five of these candidate periods are shorter than ten minutes. We show the remaining nine fields separately because the signal was less consistent, another period competed with it, or the light may have come from a nearby star.
+We searched 32 fields containing white dwarf candidates. In 23 fields, the brightness changes lined up at the same trial period in the first and second halves of the observations and passed our other checks. Of these 23, one is a known pulsator and 22 remain candidates. Five cycles are shorter than ten minutes. We show the remaining nine fields separately because the signal was less consistent, another period competed with it, or the light may have come from a nearby star.
 
-[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-white-dwarf-period-tests/ztf_folds.webp). We searched 5,568 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 8 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4257).
+[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-white-dwarf-period-tests/ztf_folds.webp). We searched 7,424 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 10 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4257).
 
 ## Results
-Gaia gives 4.247901 min for Gaia DR4 30012303751796864. In separate searches, 423 green and 464 red ZTF measurements give 4.247901431 and 4.247901223 min. The brightness swings are 0.041 mag in Gaia G, 0.040 mag in g and 0.038 mag in r. The star was a comparison object in a previous brightening search.
+Gaia gives 4.247901 min for Gaia DR4 30012303751796864. In separate searches, 423 green and 464 red ZTF measurements give 4.247901431 and 4.247901223 min. The brightness swings are 0.041 mag in Gaia G, 0.040 mag in g and 0.038 mag in r. This is the known ZZ Ceti star TIC 640201450. [Romero et al. (2024), Tables 1 and 3](https://arxiv.org/pdf/2407.07260) report 254.87 seconds from TESS. We count it as an independent recovery.
 
-The five shortest of the 23 candidate periods are 68.84 seconds, 4.07 minutes, 4.25 minutes, 4.98 minutes and 5.97 minutes. For the shortest, we split 166 Gaia G observations spanning 5.3 years into two sets of 83. At the fitted period, the peaks in the two sets differ by 0.013 cycles, or about 0.9 seconds.
+For Gaia DR4 1454622616185847936, the strongest peaks in 721 green and 700 red measurements give 4.981199980 and 4.981198468 min. At the Gaia period of 298.872 seconds, the fitted swings are 0.047 and 0.031 mag. The green peak is much stronger than the red one.
+
+The [Gaia EDR3 white dwarf catalogue](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/508/3877/maincat) lists the two stars as WDJ032109.02+141056.37 and WDJ140241.54+321719.02. Its hydrogen atmosphere models give about 12,000 and 13,000 K respectively. The catalogue identifies the candidates. Our comparison tests their periods.
+
+For Gaia DR4 4352755462498433792 the green peak is near 100.47 minutes, while the red search favours 478.68 minutes. We keep this case exploratory.
+
+The five shortest of the 23 consistent periods are 68.84 seconds, 4.07 minutes, 4.25 minutes, 4.98 minutes and 5.97 minutes. For the shortest, we split 166 Gaia G observations spanning 5.3 years into two sets of 83. At the fitted period, the peaks in the two sets differ by 0.013 cycles, or about 0.9 seconds.
 
 The 68.84-second fit has a peak-to-peak amplitude of 43 millimagnitudes and accounts for 55% of the weighted variance. The gaps between Gaia visits leave the number of intervening cycles uncertain. A continuous light curve with exposures of a few seconds could test whether the signal repeats from one cycle to the next.
 
@@ -132,7 +143,7 @@ We inspected a heterogeneous shortlist from searches of Gaia DR4 G photometry. A
 We label a fold exploratory if either half has power below 0.20, the fitted phases differ by more than 0.10 cycles, or earlier checks raised a substantial peak, stability or host concern. These thresholds describe a retrospective screen. The same observations selected the frequencies. The halves test consistency, not independent detection. We have no calibrated survey-wide false-positive rate. The precision in the table allows reproduction of each fold.
 
 ## Prior records
-We separately list 5 comparison stars with earlier reports or close search peaks. The comparison table links the sources. These checks are excluded from the sample counts and the plotted folds.
+Outside these 32 fields we list 5 additional comparison stars with earlier reports or close search peaks. The comparison table links the sources. These checks are excluded from the sample counts and the plotted folds.
 
 We compared identifiers against SkyDex entries, available catalogue cross-matches and selected Zenodo tables. Some stars have earlier variability flags, comparison measurements or automated Gaia frequencies. This report provides measured folds and split tests. It does not assign priority for each period. See the catalogue notes for overlaps and ambiguous sources. Comparison samples include [a Gaia brightening search](https://skydex.org/gaia-dr4-white-dwarf-brightenings) and [a search around bright stars](https://skydex.org/gaia-dr4-white-dwarfs-beside-brighter-stars). Approximate positions are rounded field coordinates. Use the full Gaia IDs for pointing.
 
@@ -142,13 +153,13 @@ Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmo
 
 Full Gaia IDs and periods follow. Digits reproduce the folds. See the CSV for flags and comparison measurements.
 
-### 23 candidate periods
+### 22 candidate periods and one known recovery
 
 |Source|P (min)|P (s)|Peak to peak (mmag)|
 |---|---:|---:|---:|
 |Gaia DR4 4525742661987823104|1.1473656516|68.841939096|42.87|
 |Gaia DR4 5416053300420647168|4.067873|244.07238|45.75|
-|Gaia DR4 30012303751796864|4.247901|254.87406|41.02|
+|Gaia DR4 30012303751796864 (known ZZ Ceti)|4.247901|254.87406|41.02|
 |Gaia DR4 1454622616185847936|4.9812|298.872|45.18|
 |Gaia DR4 2900871042577041024|5.972949|358.37694|91.68|
 |Gaia DR4 2961179873835777408|10.662388|639.74328|53.58|

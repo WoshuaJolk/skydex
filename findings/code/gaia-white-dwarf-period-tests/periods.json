@@ -127,8 +127,8 @@
       "last": 0.68342,
       "phase_shift": 0.0023,
       "pp_mmag": 41.02,
-      "assessment": "candidate",
-      "note": "SkyDex brightening survey control. Period interpretation open.",
+      "assessment": "known recovery",
+      "note": "Known ZZ Ceti TIC 640201450. Romero et al. 2024 Tables 1 and 3 give 254.87 s. https://arxiv.org/abs/2407.07260 Independent recovery. SkyDex brightening survey control.",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4257",
       "report": "https://skydex.org/gaia-white-dwarf-period-tests",
       "ztf": {
@@ -194,7 +194,48 @@
       "note": "",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4257",
       "report": "https://skydex.org/gaia-white-dwarf-period-tests",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "675107300004636",
+          "separation_arcsec": 0.0629,
+          "n": 721,
+          "nights": 531,
+          "fit_at_gaia_period": {
+            "power": 0.198125,
+            "daily_alias_max": 0.154855,
+            "pp_mmag": 47.23,
+            "phase_shift_cycles": -0.00864,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "4.98119998",
+          "peak_power": 0.198127,
+          "offset_in_resolution_units": 0.0031
+        },
+        "zr": {
+          "oid": "675207300001005",
+          "separation_arcsec": 0.0366,
+          "n": 700,
+          "nights": 437,
+          "fit_at_gaia_period": {
+            "power": 0.070292,
+            "daily_alias_max": 0.056244,
+            "pp_mmag": 31.304,
+            "phase_shift_cycles": -0.0867,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "4.981198468",
+          "peak_power": 0.078724,
+          "offset_in_resolution_units": 0.2349
+        }
+      }
     },
     "2900871042577041024": {
       "designation": "Gaia DR4 2900871042577041024",
@@ -994,7 +1035,48 @@
       "note": "Earlier split prediction unstable.",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4257",
       "report": "https://skydex.org/gaia-white-dwarf-period-tests",
-      "ztf": {}
+      "ztf": {
+        "zg": {
+          "oid": "380116100008180",
+          "separation_arcsec": 0.1906,
+          "n": 180,
+          "nights": 177,
+          "fit_at_gaia_period": {
+            "power": 0.20576,
+            "daily_alias_max": 0.199955,
+            "pp_mmag": 270.605,
+            "phase_shift_cycles": 0.11201,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "100.469145885",
+          "peak_power": 0.213867,
+          "offset_in_resolution_units": -0.1214
+        },
+        "zr": {
+          "oid": "380216100011940",
+          "separation_arcsec": 0.131,
+          "n": 255,
+          "nights": 127,
+          "fit_at_gaia_period": {
+            "power": 0.151837,
+            "daily_alias_max": 0.127871,
+            "pp_mmag": 226.388,
+            "phase_shift_cycles": -0.03129,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "478.681261578",
+          "peak_power": 0.232011,
+          "offset_in_resolution_units": -30459.8979
+        }
+      }
     },
     "3982007636324256000": {
       "designation": "Gaia DR4 3982007636324256000",
