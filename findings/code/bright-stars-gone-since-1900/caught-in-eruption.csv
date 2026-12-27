@@ -1,0 +1,31 @@
+name,vsx_type,date_year,plate_B,gaia_BP_today,vsx_max,vsx_min,offset_arcsec,ac2000_number,passes_filter,word,already_noted_by
+LMC V2728,NL:,1892.093,12.89,13.9,13.500,14.600,0.17,4426035,no,about as bright today,
+CK Eri,UGZ/IW,1892.772,12.77,15.6,13.400,16.900,1.26,3997255,no,bright on the plate,
+TW Vir,UGSS,1894.276,11.82,17.1,11.500,17.500,0.63,2219735,yes,bright on the plate,
+V1137 Ara,UG,1894.532,12.74,16.6,16.200,22.000,1.29,4339969,no,star cluster NGC 6397,
+V0844 Her,UGSU,1894.719,12.81,17.6,12.300,18.000,0.24,1474686,yes,bright on the plate,
+PX And,NL/VY+E,1895.758,13.08,14.9,14.400,18.000,0.32,858100,no,about as bright today,
+SS Aur,UGSS,1897.014,11.96,14.7,10.300,16.800,0.7,1591228,yes,bright on the plate,
+V0590 Cas,UG,1898.008,13.22,17.7,12.900,17.800,0.92,1959996,yes,bright on the plate,
+V0643 Sco,UGZ,1898.498,12.87,13.8,13.000,14.200,0.21,3842614,no,about as bright today,
+U Gem,UGSS+E,1899.155,9.58,14.4,8.200,14.900,0.32,702429,yes,bright on the plate,
+GSC 07733-02485,UG,1900.294,13.03,14.6,12.800,15.600,0.77,3663968,no,about as bright today,
+GSC 08227-00723,CV,1900.409,12.99,14.0,13.200,14.600,0.52,3678364,no,about as bright today,
+NSV 3326,UGSU:,1903.035,13.11,17.8,13.100,18.300,0.16,3535276,yes,bright on the plate,
+DM Gem,NA/DQ:,1903.289,10.30,17.2,4.800,17.400,0.13,916046,yes,bright on the plate,Turner 1903
+ASASSN-14eg,UGSU,1903.916,12.94,18.7,13.900,18.800,0.73,3474532,yes,bright on the plate,
+BF Ara,UGSU,1904.644,13.11,18.2,14.000,18.700,0.41,3854577,yes,bright on the plate,Kato and others 2003
+MGAB-V202,NL/VY:,1905.167,13.11,14.1,13.800,17.200,0.67,3576440,no,about as bright today,
+SY Cap,UGSU,1905.574,12.63,18.3,12.900,19.000,0.04,2574996,yes,bright on the plate,
+ASASSN-V J064516.98-153505.8,NL,1906.126,12.83,14.2,13.800,14.500,0.17,2368384,no,about as bright today,
+UZ Ser,UGZ/IW,1906.532,12.74,15.1,12.200,17.200,0.54,2523081,no,bright on the plate,
+KR Aur,NL/VY,1907.048,12.92,18.9,12.700,19.500,0.06,907901,yes,bright on the plate,
+CW Mon,UGSS+E,1909.083,12.58,16.5,11.900,17.200,0.51,48063,yes,bright on the plate,Kato and others 2003
+PU CMa,UGSU,1911.016,12.26,15.3,11.300,16.100,0.93,2916623,yes,bright on the plate,
+KU Cas,UGSS,1911.973,13.14,19.1,12.500,19.400,0.36,1729305,no,bright on the plate,
+V1223 Sgr,UG/DQ+VY,1913.658,12.65,13.1,11.200,16.800,0.12,3110642,no,about as bright today,
+RX J0643.9-2052,UGWZ:|N,1917.126,12.85,,11.400,19.000,0.01,2654611,no,"place in VSX comes from this catalog, no star identified today",Greaves 2000
+ASASSN-V J002334.02+065647.6,NL,1917.800,12.94,13.9,13.850,14.150,0.42,202222,no,about as bright today,
+HM Leo,UG,1920.212,12.53,17.0,12.900,17.000,0.15,306459,yes,bright on the plate,
+GSC 08944-02101,NL,1924.331,12.57,13.5,13.300,14.000,0.38,4078200,no,about as bright today,
+WX Hyi,UGSU,1925.859,12.74,14.8,9.600,15.900,0.38,3998110,no,bright on the plate,
