@@ -1,9 +1,8 @@
 ---
 id: gaia-white-dwarf-period-tests
 name: 32 white dwarf candidates with cycles from 68.84 s to 165.85 min
-short_description: Five signals under ten minutes stand out. The fastest could trace rapid rotation or pulsation.
-claim: Gaia DR4 4525742661987823104 shows a 68.84-second brightness signal in 166 observations spanning 5.3 years.
-  At this period, the fitted phases in the two halves differ by just 0.013 cycles.
+short_description: A white dwarf candidate varies every 255 seconds in Gaia and both ZTF colours. A faster Gaia signal remains elusive.
+claim: Gaia DR4 30012303751796864 varies every 254.874 seconds. Separate searches in ZTF g and r recover this cycle with peak-to-peak amplitudes near 0.04 mag. The 68.84-second Gaia signal in a different candidate is absent from our ZTF searches.
 claim_type: candidate sample
 kind: period tests in white dwarf candidates
 uat:
@@ -49,15 +48,15 @@ identifiers:
 - Gaia DR4 4352755462498433792
 - Gaia DR4 3982007636324256000
 summary_rows:
-- label: Fastest cycle
-  value: 68.84 s
-  dim: 43 mmag over 5.3 years
-- label: Rapid variability
-  value: 5 periods below 10 min
-  dim: Among 23 candidate periods
-- label: Large amplitude
-  value: 0.287 mag peak to peak
-  dim: 127.52 min in Gaia G
+- label: Gaia DR4 30012303751796864
+  value: 254.874 s
+  dim: 66 Gaia and 887 ZTF visits
+- label: Brightness swing
+  value: 41, 40 and 38 mmag
+  dim: Gaia G, ZTF g and ZTF r
+- label: Gaia DR4 4525742661987823104
+  value: 68.84 s in Gaia
+  dim: No matching peak in 802 ZTF visits
 viewer: figure
 images:
   fov_arcsec: 45
@@ -67,6 +66,24 @@ images:
 reproduce:
   command: python3 findings/code/gaia-white-dwarf-period-tests/verify.py
   files:
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_peaks.csv
+    label: Strongest period from each separate ZTF search
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_results.csv
+    label: Brightness swings and phase changes at the Gaia period
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_targets.csv
+    label: ZTF object IDs and positions relative to Gaia
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_epochs_1.csv
+    label: ZTF heliocentric dates and magnitudes, part 1
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_repeat.py
+    label: Check amplitudes, daily aliases and shifts in phase
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_search.py
+    label: Find the strongest peak in each ZTF light curve
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_plot.py
+    label: Plot the three bands side by side
+  - path: findings/code/gaia-white-dwarf-period-tests/ztf_notes.md
+    label: Measurements, selection and reproduction instructions
+  - path: findings/code/gaia-white-dwarf-period-tests/exposure_check.py
+    label: Sensitivity of 30-second exposures to the 68.84 s signal
   - path: findings/code/gaia-white-dwarf-period-tests/periods.json
     label: Gaia DR4 source IDs, periods in seconds and minutes, amplitudes and fit statistics
   - path: findings/code/gaia-white-dwarf-period-tests/catalog.csv
@@ -90,14 +107,22 @@ known_check:
 reported_to: not yet
 ---
 ## Plain-language summary
+A white dwarf candidate brightens and fades every four minutes and fifteen seconds. Gaia DR4 30012303751796864 shows almost the same swing in three colours. Both ground-based searches picked out this cycle without using the Gaia period to choose the peak. Pulsation and rotation are two possible explanations.
+
 Gaia recorded a possible 68.84-second cycle in the brightness of the white dwarf candidate Gaia DR4 4525742661987823104. If the signal comes from the white dwarf itself, the star could be spinning rapidly or pulsating.
 
 We searched 32 fields containing white dwarf candidates. In 23 fields, the brightness changes lined up at the same trial period in the first and second halves of the observations and passed our other checks. Five of these candidate periods are shorter than ten minutes. We show the remaining nine fields separately because the signal was less consistent, another period competed with it, or the light may have come from a nearby star.
 
+[Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-white-dwarf-period-tests/ztf_folds.webp). We searched 5,568 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 8 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4257).
+
 ## Results
-The five shortest candidate periods are 68.84 seconds, 4.07 minutes, 4.25 minutes, 4.98 minutes and 5.97 minutes. For the shortest, we split 166 Gaia G observations spanning 5.3 years into two sets of 83. At the fitted period, the peaks in the two sets differ by 0.013 cycles, or about 0.9 seconds.
+Gaia gives 4.247901 min for Gaia DR4 30012303751796864. In separate searches, 423 green and 464 red ZTF measurements give 4.247901431 and 4.247901223 min. The brightness swings are 0.041 mag in Gaia G, 0.040 mag in g and 0.038 mag in r. The star was a comparison object in a previous brightening search.
+
+The five shortest of the 23 candidate periods are 68.84 seconds, 4.07 minutes, 4.25 minutes, 4.98 minutes and 5.97 minutes. For the shortest, we split 166 Gaia G observations spanning 5.3 years into two sets of 83. At the fitted period, the peaks in the two sets differ by 0.013 cycles, or about 0.9 seconds.
 
 The 68.84-second fit has a peak-to-peak amplitude of 43 millimagnitudes and accounts for 55% of the weighted variance. The gaps between Gaia visits leave the number of intervening cycles uncertain. A continuous light curve with exposures of a few seconds could test whether the signal repeats from one cycle to the next.
+
+For the 68.84-second source, a 30-second exposure would reduce a steady 43 mmag sine wave to about 31 mmag. At that period we measure just 2.3 and 4.5 mmag in ZTF g and r. In a simulation with the same sampling, a steady wave of that size would be easy to see. A different amplitude between colours or observing seasons, a frequency error or a sampling artefact could explain the discrepancy.
 
 At the longer end, Gaia DR4 4036160744401288064 shows a 127.52-minute modulation in both time halves. Heating of a companion and geometric effects in a binary could produce long cycles. Test the orbital interpretation with velocities or alternating minima. Some white dwarf classifications are photometric. In crowded fields the source of the light may be a neighbour.
 
@@ -115,7 +140,7 @@ Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmo
 
 ## Gaia DR4 periods by source
 
-[Period index (JSON)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/periods.json) and [full measurements (CSV)](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-white-dwarf-period-tests/catalog.csv) include positions, visit counts, time spans, fitted amplitudes and phase shifts. The JSON index also gives the powers in both halves. The digits reproduce the folds. They do not specify the period uncertainties.
+Full Gaia IDs and periods follow. Digits reproduce the folds. See the CSV for flags and comparison measurements.
 
 ### 23 candidate periods
 
