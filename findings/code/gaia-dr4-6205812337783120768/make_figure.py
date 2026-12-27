@@ -1,0 +1,30 @@
+"""Draws figure.webp from the tables in this folder. usage: python make_figure.py OUT.webp   (needs numpy, matplotlib, pillow; run check_numbers.py first)"""
+import os, sys, csv, json, numpy as np, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+H = os.path.dirname(os.path.abspath(__file__)); read = lambda f: list(csv.DictReader(open(os.path.join(H, f)))); N = json.load(open(os.path.join(H, 'numbers.json'))); P, T0 = N['P_d'], N['T0']
+off = lambda b: (((np.asarray(b, float)-T0)/P+.5) % 1-.5)*P*1440; yr = lambda b: 2000+(np.asarray(b, float)-2451545)/365.25
+INK, MUTED, GRID = '#191919', '#666666', '#e4e4e4'; K = {'Gaia': ('#257de0', 'o'), 'Pan-STARRS': ('#f47230', 's'), 'SkyMapper': ('#00b894', '^'), 'DECam': (INK, 'D')}
+plt.rcParams.update({'font.size': 10, 'font.family': 'DejaVu Sans', 'axes.edgecolor': '#b5b5b5', 'axes.labelcolor': MUTED, 'xtick.color': MUTED, 'ytick.color': MUTED, 'axes.spines.top': False, 'axes.spines.right': False, 'text.color': INK})
+R = [('Gaia', 'G', float(r['bjd_tdb']), float(r['g_mag']), None) for r in read('gaia.csv')] + [('Pan-STARRS', r['band'], float(r['bjd_tdb']), float(r['mag']), None) for r in read('panstarrs.csv')]
+for r in read('images.csv'): R.append((r['telescope'], r['band'], float(r['bjd_tdb']), float(r['mag']) if r['mag'] else None, float(r['limit_3sigma'])))
+fig = plt.figure(figsize=(10, 7.9)); g = fig.add_gridspec(2, 2, height_ratios=[1.05, 1], hspace=.3, wspace=.2, left=.07, right=.985, top=.955, bottom=.075); A, B, C = fig.add_subplot(g[0, :]), fig.add_subplot(g[1, 0]), fig.add_subplot(g[1, 1])
+for a in (A, B, C): a.grid(color=GRID, lw=.7); a.set_axisbelow(True)
+A.axvspan(2015.0, 2018.39, color='#f1f1f1', zorder=0, lw=0); A.text(2016.7, 17.35, 'low state', ha='center', va='center', color=MUTED)
+for t, (c, m) in K.items():
+    q = [r for r in R if r[0] == t]; far = [r for r in q if r[3] and abs(off(r[2])) > 21]; ecl = [r for r in q if r[3] and abs(off(r[2])) <= 21]; no = [r for r in q if not r[3] and r[4] > 19.5]
+    A.scatter([yr(r[2]) for r in far], [r[3] for r in far], s=34, marker=m, color=c, ec='white', lw=.6, zorder=3, label=t); A.scatter([yr(r[2]) for r in ecl], [r[3] for r in ecl], s=30, marker=m, fc='white', ec=c, lw=1.3, zorder=2)
+    for r in no: A.annotate('', (yr(r[2]), r[4]+.28), (yr(r[2]), r[4]), arrowprops=dict(arrowstyle='-|>', color=c, lw=1.1, mutation_scale=8), zorder=2)
+for s, y in ((11, 2019.36), (38, 2021.36), (65, 2023.38)): A.plot([y, y], [16.72, 16.98], color='#8a4fd0', lw=5, solid_capstyle='butt'); A.text(y+.09, 16.86, f'TESS {int(y)}', va='center', color=MUTED, fontsize=9)
+A.set(xlim=(2012, 2024.6), ylim=(23.9, 16.6), ylabel='Magnitude (fainter downwards)', xticks=range(2012, 2025)); A.set_title('Brightness since 2012, all filters together', loc='left', fontsize=11, fontweight='bold')
+A.scatter([], [], s=30, marker='o', fc='white', ec=MUTED, lw=1.3, label='within 21 min of mid-eclipse'); A.plot([], [], color=MUTED, marker=r'$\downarrow$', ls='', ms=8, label='not seen (limit)'); A.legend(loc='lower left', bbox_to_anchor=(.68, .02), frameon=True, facecolor='white', edgecolor='none', fontsize=9, labelcolor=MUTED, handletextpad=.3)
+a = np.genfromtxt(os.path.join(H, 'tess.csv'), delimiter=',', names=True); e = np.linspace(-P*720, P*720, 49); lab = {11: '2019', 38: '2021', 65: '2023'}
+for i, s in enumerate((11, 38, 65)):
+    k = a['sector'] == s; x = off(a['bjd_tdb'][k]); f = a['flux_e_per_s'][k]; b = np.digitize(x, e)-1; n = np.array([(b == j).sum() for j in range(48)]); y = np.array([f[b == j].mean() if (b == j).any() else np.nan for j in range(48)]); er = np.array([f[b == j].std()/np.sqrt(max(1, (b == j).sum())) for j in range(48)]); y -= f[np.abs(x) > 25].mean(); o = -7*i
+    B.errorbar((e[1:]+e[:-1])/2, y+o, er, fmt='o-', ms=3.6, lw=1.4, color='#257de0', ecolor='#9dc8f7'); B.axhline(o, color='#b5b5b5', lw=.8, zorder=1); B.text(-94, o+1.9, f'TESS {lab[s]}', color=INK, fontsize=9.5)
+B.set(xlim=(-96.3, 96.3), ylim=(-26, 4.2), xlabel='Minutes from mid-eclipse (one orbit = 192.43 min)', ylabel='Light, electrons per second (shifted)', xticks=[-80, -40, 0, 40, 80]); B.set_title('The same eclipse in three TESS sectors', loc='left', fontsize=11, fontweight='bold')
+skyi = np.median([r[3] for r in R if r[1] == 'i' and r[2] > 2458560 and r[3] and abs(off(r[2])) > 21])   # normal i since 2019
+G = [r for r in R if r[0] == 'Gaia' and r[2] > 2458560]; C.scatter(off([r[2] for r in G]), [r[3]-N['gaia_normal_G'] for r in G], s=34, marker='o', color=K['Gaia'][0], ec='white', lw=.6, zorder=3, label='Gaia, 2019-20')
+q = [r for r in R if r[0] == 'Pan-STARRS' and r[1] == 'r' and r[2] < 2456063]; C.scatter(off([r[2] for r in q]), [r[3]-17.785 for r in q], s=40, marker='s', color=K['Pan-STARRS'][0], ec='white', lw=.6, zorder=4, label='Pan-STARRS r, 2012-05-15')
+q = [r for r in R if r[0] == 'SkyMapper' and r[1] == 'i' and 2458890 < r[2] < 2458900]; C.scatter(off([r[2] for r in q]), [r[3]-skyi for r in q], s=48, marker='^', color=K['SkyMapper'][0], ec='white', lw=.6, zorder=4, label='SkyMapper i, 2020-02-19')
+q = [r for r in R if r[0] == 'DECam' and r[1] == 'g' and 2457904 < r[2] < 2457905 and not r[3]][0]; x = float(off(q[2])); C.annotate('', (x, 2.16), (x, 1.8), arrowprops=dict(arrowstyle='-|>', color=INK, lw=1.5, mutation_scale=11)); C.plot([x-1.2, x+1.2], [1.8, 1.8], color=INK, lw=1.5); C.plot([], [], color=INK, marker=r'$\downarrow$', ls='', ms=9, label='DECam g, 2017-05-31 (low state):\nat least 1.8 mag below an hour earlier')
+C.set(xlim=(-40, 40), ylim=(4.05, -.55), xlabel='Minutes from the mid-eclipse predicted by TESS', ylabel='Magnitudes below normal'); C.set_title('Other telescopes at the predicted times', loc='left', fontsize=11, fontweight='bold'); C.legend(loc='lower center', frameon=False, fontsize=9, labelcolor=MUTED, ncol=1, handletextpad=.3, borderaxespad=.1); print('normal i', skyi)
+fig.savefig(sys.argv[1] + '.png', dpi=150); from PIL import Image; Image.open(sys.argv[1] + '.png').convert('RGB').save(sys.argv[1], 'WEBP', quality=86, method=6); os.remove(sys.argv[1] + '.png'); print(os.path.getsize(sys.argv[1]))
