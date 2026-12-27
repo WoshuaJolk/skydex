@@ -1,0 +1,14 @@
+{
+  "second_orbit_dop853": {
+    "n_checked": 326,
+    "n_repeated_within_1p32": 326,
+    "n_within_0p10_arcsec": 323,
+    "median_diff_arcsec": 0.002672244809366592,
+    "p95_diff_arcsec": 0.03457758528431352
+  },
+  "second_flux_median_mad": {
+    "n_primary_evaluated": 254,
+    "n_confirmed_second_code": 236,
+    "agreement_pct": 92.91
+  }
+}
