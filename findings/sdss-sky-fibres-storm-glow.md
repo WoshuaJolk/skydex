@@ -2,7 +2,7 @@
 id: sdss-sky-fibres-storm-glow
 name: "Magnetic storms show up in the blank-sky fibres of SDSS: nitrogen glow over New Mexico and Chile"
 short_description: "SDSS's blank-sky fibres recorded the violet nitrogen glow of magnetic storms over New Mexico and Chile"
-claim: "On 31 of 39 storm nights (Dst at or below -100 nT; counted per site: 32 dates in 28 storms, 2000 to 2025), the 3914 angstrom band of ionised nitrogen in SDSS sky spectra from Apache Point and Las Campanas is brighter than on 99% of calm nights at the same site and period. For the 4278 angstrom band it is 23 of 39. With the storm index moved to other dates, 1.6% of storm nights pass on average (3914). The glow is a known effect; we found no earlier report of it from the sky fibres of a survey. Its brightness is uncertain by about a factor of two."
+claim: "On 31 of 39 storm nights (Dst at or below -100 nT; counted per site: 32 dates in 28 storms, 2000 to 2025), the 3914 angstrom band of ionised nitrogen in SDSS sky spectra from Apache Point and Las Campanas is brighter than on 99% of calm nights at the same site and period. For the 4278 angstrom band it is 23 of 39. With the storm index moved to other dates, 1.6% of storm nights pass on average (3914). The glow is a known effect (Meriwether & Walker 1980, Tinsley et al. 1984) and had been seen in telescope spectra of the October 2003 storms (Sharpee et al. 2008); we found no earlier report of it from the sky fibres of a survey. Its brightness is uncertain by about a factor of two."
 claim_type: archival record of a known effect
 kind: storm-time glow of the upper air (low-latitude aurora)
 uat:
@@ -118,3 +118,6 @@ Nights are counted per site: the 39 storm nights are 32 dates in 28 storms. Seve
 - On 8 November 2004, the night of Patat's spectra, SDSS recorded the 3914 Å band over Apache Point too (21 rayleigh). His bands were therefore probably storm glow, not lightning. Against this: the green oxygen line was not bright, and his comparison night three days later, with Dst still near -100 nT, showed no bands. We have not looked at his spectra.
 - Brightness is uncertain by about a factor of two: hydroxyl airglow, which should look similar everywhere, differs that much between the four rows. Very roughly, 4278 Å gains 1 to 3 rayleigh per 100 nT; Meriwether & Walker measured 0.4 to 0.5 over Arecibo.
 - An earlier test, with rules fixed on 2021-2025 data, put 18 of 26 storm nights of 2000-2020 above its limit at 4278 Å, but failed by its own rules: it narrowly missed its demands on slope, shifted dates and a third band. A test on DESI spectra (Kitt Peak), with a rule fixed beforehand, failed too; it had no exposure in unlit sky at Dst ≤ -100 nT.
+
+## Corrections
+- 2026-12-27: The claim now names the earlier work on this glow, which so far stood only in the introduction. Nothing else is changed.

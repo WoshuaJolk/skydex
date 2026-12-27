@@ -1,10 +1,10 @@
 ---
 id: at-2016aqe-luminous-nuclear-flare
-name: 'AT 2016aqe: an unclassified 2016 flare in the centre of a red galaxy, about as luminous as ASASSN-15lh if the photometric distance is right'
-short_description: A flare reported in 2016, with no type that we could find, may be a star torn apart by a giant black hole
-claim: 'Candidate: AT 2016aqe (LSQ16tf), reported by La Silla-QUEST in February 2016 and with no type that we could find, was a single smooth flare in the centre of a red galaxy. Gaia DR4 shows it rise about 20-fold to G 18.0 in under three months, fall to half in about 150 days and end by June 2017. Its light was hot, 22,000 to 36,000 K in February 2016 and 14,000 to 26,000 K in August. At the photometric redshift of the galaxy, 0.34 to 0.42, it reached an absolute magnitude of -22.9 to -23.4, about the same as ASASSN-15lh. A star torn apart by the central black hole would fit; an outburst of an active nucleus or a superluminous supernova is not excluded. We found no classifying spectrum and no spectroscopic redshift.'
-claim_type: 'archival candidate: nature and light curve of a known, unclassified transient (the detection is not ours)'
-kind: nuclear transient candidate (possible tidal disruption event)
+name: 'AT 2016aqe: Gaia DR4 shows the rise and fall of a hot flare of 2016 in the centre of a red galaxy'
+short_description: A flare reported in 2016 made a red galaxy's centre about 20 times brighter, stayed hot for months, ended by mid-2017
+claim: 'AT 2016aqe (LSQ16tf), reported by La Silla-QUEST in February 2016, was a single smooth flare in the centre of a red galaxy. Gaia DR4 shows the centre brighten about 20-fold to G 18.0 in under three months; the added light fell to half in about 150 days and was gone by June 2017. It was hot, 22,000 to 36,000 K in February 2016 and 14,000 to 26,000 K in August. At the photometric redshift of the galaxy, 0.34 to 0.42, it reached an absolute magnitude of -22.9 to -23.4, about the same as ASASSN-15lh. We found no type, no classifying spectrum and no spectroscopic redshift, so its cause is open.'
+claim_type: 'measurement: light curve and temperature of a known transient (the detection is not ours)'
+kind: nuclear transient, cause open
 uat:
 - Tidal disruption
 - Transient sources
@@ -86,7 +86,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-In February 2016 the La Silla-QUEST survey [reported](https://ui.adsabs.harvard.edu/abs/2016TNSTR.151....1B) a new light in the sky, AT 2016aqe. We found no sign that anyone worked out what it was. Gaia DR4 now shows the whole event: the centre of a distant red galaxy became about 20 times brighter in under three months, stayed hot for half a year, and was back to normal by June 2017. If the galaxy is as far away as its colours suggest, the flare was about as luminous as ASASSN-15lh, among the most luminous known. It may have been a star torn apart by a giant black hole, but we found no spectrum that could prove it.
+In February 2016 the La Silla-QUEST survey [reported](https://ui.adsabs.harvard.edu/abs/2016TNSTR.151....1B) a new light in the sky, AT 2016aqe. We found no sign that anyone worked out what it was. Gaia DR4 now shows the whole event: the centre of a distant red galaxy became about 20 times brighter in under three months, stayed hot for half a year, and was back to normal by June 2017. If the galaxy is as far away as its colours suggest, the flare was about as luminous as ASASSN-15lh, among the most luminous known. What caused it is open: a star torn apart by a giant black hole, an outburst of an active galactic nucleus and a very luminous supernova are all possible, and we found no spectrum that could decide.
 
 ## Introduction
 ASASSN-15lh was announced as [the most luminous supernova](https://arxiv.org/abs/1507.03010); others argued that it was [a star torn apart by a spinning black hole](https://arxiv.org/abs/1609.02927), and its nature is [still debated](https://ui.adsabs.harvard.edu/abs/2020MNRAS.498.3730M). It sat in the centre of a massive galaxy with few young stars.
@@ -114,3 +114,6 @@ We subtracted the quiet level from Gaia's 52 passes and fitted the rest with bla
 - We found no spectrum. A type could be recorded where we did not look: the flare's own Transient Name Server page, WISeREP or a telegram.
 - The redshift is photometric: 0.367 (95%: 0.340 to 0.395), while two galaxies beside it have 0.41 and 0.42. The luminosity depends on it.
 - Gaia's spectra show no clear broad hydrogen line but are too coarse to rule one out.
+
+## Corrections
+- 2026-12-27: Title, short description and claim now state only what was measured. They no longer name a star torn apart by a black hole; that stays in the text as one of three open causes. The comparison with ASASSN-15lh is out of the title and stays in the claim. The measurements are unchanged.

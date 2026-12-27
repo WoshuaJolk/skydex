@@ -1,8 +1,8 @@
-# J1946+2708 and 41 more close pairs: what each file is, and details left out of the page
+# J1946+2708 and the list of close pairs: what each file is, and details left out of the page
 
 | file | content |
 |---|---|
-| `pairs.csv` | the 42 pairs, nearest first |
+| `pairs.csv` | the 42 pairs, nearest first; `doubtful` marks the nine that the title does not count |
 | `check_list.py` | prints every count quoted for the list, from the tables here |
 | `queries.adql` | the archive queries |
 | `select_pairs.py` | makes the list from the archive answers, step by step, and writes `all_pairs.csv` |
@@ -42,7 +42,7 @@ The spectral types from Gaia spectra of Vincent et al. 2024, Jiménez-Esteban et
 
 **Light of two read as one.** The Montreal White Dwarf Database gives a mass, worked out for a single star, for nine of the pairs. Seven of the nine are only 0.37 to 0.48 suns, as expected when two stars are taken for one; the other two are 0.80 and 0.82. It lists CSO 20 (793334408657430272) as DQA, carbon and hydrogen lines in one spectrum, which a DQ and a DA star together would also give. An ADS full-text search by four of its names (CSO 20, KUV 09471+3252, KUV 0947+325, WD 0947+325) together with "white dwarf" returned nothing; that is weak evidence, since names in tables are often missed.
 
-**Marked pairs.** In six pairs the sum of both G magnitudes is 0.33 to 0.52 mag brighter than BP and RP allow. The likely reason is that each G holds some light of the neighbour. Their total light is still that of more than one white dwarf. One of the six, 4816850803659294464, is also the pair whose bend points 37 degrees off. For 6405737430413681792 and 2140742026816727936 Gaia fitted a separate curved path to each star, and the two do not fit two white dwarfs pulling on each other: poor solutions or a third body. The second star of 2140742026816727936 also has a pseudocolour (1.33 +- 0.04) between those of white dwarfs and red dwarfs, although the light of both fits two white dwarfs. 3331804460212395136 is the weakest entry: no relative motion fitted, only 10 visits of its second star, 1.4 degrees from the Galactic plane, and not called a white dwarf in SIMBAD or the Montreal table. 5308293503017277312 has a 360-day orbit of low significance in Gaia; it is in Russell's list of white dwarf orbits (Zenodo 25089048) as a single star with an orbit.
+**Marked pairs** (`doubtful` = yes, nine in all). In six pairs the sum of both G magnitudes is 0.33 to 0.52 mag brighter than BP and RP allow. The likely reason is that each G holds some light of the neighbour. Their total light is still that of more than one white dwarf. One of the six, 4816850803659294464, is also the pair whose bend points 37 degrees off. For 6405737430413681792 and 2140742026816727936 Gaia fitted a separate curved path to each star, and the two do not fit two white dwarfs pulling on each other: poor solutions or a third body. The second star of 2140742026816727936 also has a pseudocolour (1.33 +- 0.04) between those of white dwarfs and red dwarfs, although the light of both fits two white dwarfs. 3331804460212395136 is the weakest entry: no relative motion fitted, only 10 visits of its second star, 1.4 degrees from the Galactic plane, and not called a white dwarf in SIMBAD or the Montreal table. Not counted as doubtful: 5308293503017277312, which has a 360-day orbit of low significance in Gaia; it is in Russell's list of white dwarf orbits (Zenodo 25089048) as a single star with an orbit.
 
 ## The nearest pair
 **Distance.** Gaia's joint solution gives 27.67 +- 0.07 mas. The separate solutions of the two stars run from 27.5 to 28.0 mas (less certain variants from 26.4 to 29.6), and our own fits give 27.55 +- 0.10 and 27.90 +- 0.12. The page therefore says "about 36 parsecs".
