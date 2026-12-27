@@ -1,0 +1,7 @@
+{
+  "target": "Gaia DR4 6153492553711905152",
+  "frequency_cpd": 746.9292940672976,
+  "label": "115.67 s  ·  hot subdwarf candidate",
+  "unit": "mmag",
+  "note": "The 699 detector readings trace the rise and fall of the light during the 80 Gaia visits."
+}
