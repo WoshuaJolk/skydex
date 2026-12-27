@@ -1,23 +1,24 @@
 ---
 id: nsc-dr2-fast-star-motions
-name: "The NOIRLab Source Catalog DR2 loses track of many fast stars"
+name: "NOIRLab Source Catalog DR2 loses many fast stars"
 batch_count: null
-short_description: "Look up a very fast star in this catalogue and its motion is wrong or missing three times in four; a tool recovers most"
+short_description: "Catalogue look-ups fail for three in four very fast stars; most can be recovered"
 claim: "In an audit of 1,592 isolated Gaia DR3 stars (G 15–20.7), the NOIRLab Source Catalog DR2 entry nearest to a star faster than 0.5 arcsec/yr has a wrong or missing motion in 406 of 527 cases (77%), against 3% for matched slow stars; at 0.1–0.2 arcsec/yr the excess is 13 points (95% interval 8–20). Relinking the single sightings recovers 469 of the 555 stars that no entry gets right (85%)."
 claim_type: archival audit
-kind: catalog-audit
+kind: proper-motion-catalog-audit
 uat:
+  - Stellar kinematics
   - Proper motions
   - Catalogs
   - Astrometry
 moving: false
-discoverer: "Patrick Manev (@patrickmanev); AI-assisted analysis"
+discoverer: "Patrick Manev (@patrickmanev)"
 discovered_date: "2026-12-27"
 viewer: figure
 images:
   cutout: null
   figure: "findings/assets/nsc-dr2-fast-star-motions/figure.webp"
-  figure_caption: "Left: 38 sightings of one sample star along its true Gaia path, split into five catalogue entries. Right: raw share of stars with a wrong or missing catalogue motion versus speed; the table below gives the excess over the slow stars. Red: entry nearest the star at 2016.0. Blue: no entry of the star is right. Grey: colour-matched slow stars (line) and stars at 0.02–0.1 arcsec/yr (diamonds). Dashed: predicted from visit dates and position errors. Bars: 95% intervals."
+  figure_caption: "Left: 38 sightings of one star, filed as five objects. Right: raw share of stars with a wrong or missing motion. Bars: 95% intervals."
 coords:
   ra_deg: null
   dec_deg: null
@@ -27,18 +28,18 @@ identifiers:
   - "nsc_dr2.object"
   - "nsc_dr2.meas"
 summary_rows:
-  - label: "Nearest entry wrong, above slow stars"
+  - label: "Nearest entry wrong"
     value: "+13 points at 0.1–0.2 arcsec/yr"
-    dim: "95% interval 8–20; +73 (66–79) above 0.5 arcsec/yr"
-  - label: "No entry right, above slow stars"
+    dim: "over slow stars, 95% interval 8–20; +73 (66–79) above 0.5 arcsec/yr"
+  - label: "No entry right"
     value: "+7 points at 0.1–0.2 arcsec/yr"
-    dim: "95% interval 2–12; +48 (42–55) above 0.5 arcsec/yr"
-  - label: "Outcome predicted from visit dates and position errors"
+    dim: "over slow stars, 95% interval 2–12; +48 (42–55) above 0.5 arcsec/yr"
+  - label: "Predicted correctly"
     value: "849 of 987 (86%)"
-    dim: "stars above 0.3 arcsec/yr with 6 or more sightings; a plain guess scores 62%"
-  - label: "Lost stars recovered by relinking"
-    value: "469 of 555 (85%)"
-    dim: "23 others get a wrong motion that looks usable; the warning caught 15 of 24 in a fresh test"
+    dim: "from visit dates and position errors, above 0.3 arcsec/yr with 6 or more sightings; a plain guess scores 62%"
+  - label: "Recovered"
+    value: "469 of 555 lost stars (85%)"
+    dim: "by relinking; 23 others get a wrong motion that looks usable; the warning caught 15 of 24 in a fresh test"
 viewer_data: {}
 reproduce:
   command: "python3 findings/code/nsc-dr2-fast-star-motions/reproduce_table.py"

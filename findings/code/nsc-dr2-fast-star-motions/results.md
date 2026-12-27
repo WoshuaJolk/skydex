@@ -63,6 +63,9 @@ The tool warns when the fitted path misses the expected position by more than 0.
 
 The first row uses the same stars with new starts, so only the second row is fully independent. The warning needs an input position good to a few hundredths of an arcsecond.
 
+## The figure
+Left: 38 sightings of one sample star along its true Gaia path, split into five catalogue entries. Right: raw share of stars with a wrong or missing catalogue motion against speed; the main table gives the excess over the slow stars. Red: entry nearest the star at 2016.0. Blue: no entry of the star is right. Grey: colour-matched slow stars (line) and stars at 0.02-0.1 arcsec/yr (diamonds). Dashed: predicted from visit dates and position errors. Bars: 95 % intervals.
+
 ## The corrections (`corrections.csv`)
 One row for each of the 824 stars above 0.1 arcsec/yr whose nearest entry is wrong. That entry lists no motion for 169, one above 10 arcsec/yr for 200 and a believable one for 455 (half of these are off by more than 270 mas/yr). 743 of the stars are spread over two or more entries, 2,349 in all.
 
