@@ -2,7 +2,7 @@
 id: j1828-unequal-eclipses
 name: A blue eclipsing binary candidate with a possible 13.56-hour orbit
 short_description: J1828+3236 fades every 6.78 hours. In 2,077 ZTF observations, alternate dips look deeper in both filters.
-claim: At twice the 6.780804-hour Gaia DR4 hybrid timescale of 4592199446865014912, alternating minima differ by 0.056 mag in ZTF g and 0.070 mag in r within matched phase windows.
+claim: J1828 shows a 6.78-hour signal. At twice that period, the two windows differ by 0.056 mag in ZTF g and 0.070 mag in r. Uneven sampling leaves a 13.56-hour orbit unconfirmed.
 claim_type: recovery
 kind: alternating eclipse depths in a Gaia variable
 uat:
@@ -23,7 +23,7 @@ summary_rows:
     dim: ZTF g and r independently recover the Gaia timescale
   - label: Alternating dips
     value: 0.056 and 0.070 mag
-    dim: Difference between successive minima in g and r
+    dim: Median differences between phase windows in g and r
   - label: Possible orbit
     value: 13.5616 hours
     dim: Two dips per cycle
@@ -85,4 +85,10 @@ A brighter star lies 3.28 arcseconds away. At the Gaia frequency its ZTF powers 
 
 ## Discussion
 
+Within each filter, no observing day (integer HJD) samples both minimum windows at the adopted half-width of 0.04 cycle. In r, the median observing dates of the two windows differ by about 633 days. Long-term changes could therefore mimic part of the apparent depth difference.
+
 Allowing just the two dip depths to differ improves the fit in both colors. A more flexible model that lets the whole waveform change between dips loses its advantage after accounting for the extra parameters. The strongest measured period remains 6.78 hours. Spectra covering both dips could test whether the radial velocity returns to its starting value only after 13.56 hours.
+
+## Corrections
+
+2026-12-28 — I clarified that different nights sample the two minimum windows and that the red observations have uneven date coverage. The 13.56-hour orbit remains a possibility.
