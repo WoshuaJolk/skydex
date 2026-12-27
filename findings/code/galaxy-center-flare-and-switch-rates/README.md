@@ -25,7 +25,7 @@
 | Transient Name Server (copy of 22 December 2026) | new lights, nearly all seen in visible light, whole sky | yes, if the flare had shown in visible light |
 | ALeRCE | visible light of the Zwicky Transient Facility | the two northern ones |
 | Quintin 2025 | 19 overlooked visible flares from the same telescope | the two northern ones |
-| WISE Transients Project | 50 million infrared alerts | very probably all three. Not public on 26 December 2026 |
+| WISE Transients Project | 50 million infrared alerts | very probably all three. We couldn't get it yet (27 December 2026) |
 
 Other lists tell only what was known of the galaxies before. X-rays: ROSAT covers all three, eROSITA's public half only PGC 286995 (in 2020), both before the flares, and XMM-Newton and Chandra see only where they were pointed. None names the three. Radio: PGC 12318 (NVSS, VLASS) and PGC 286995 (RACS) are weak sources. At PGC 2220972 there is nothing above 0.4 millijansky in VLASS pictures of 2019, 2021 and 2024, and nothing in FIRST and LoTSS DR2.
 

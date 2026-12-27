@@ -1,0 +1,533 @@
+number,group,name,line,w2_allwise,old_spectrum,new_spectrum,beside_number,change_at_4.6_um,change_toward_line,repeat_1,repeat_2,visits_before,visits_after
+0,"steady, beside published, second half",,"steady, set beside one that fell",12.125,2007-03-15,2022-01-10,215,-0.378,0.317,0.311,0.317,2,2
+1,"steady, beside our 31",,"steady, set beside one that fell",13.245,2005-02-14,2022-04-22,343,-0.113,0.047,0.047,0.049,2,3
+2,"steady, beside our 31",,"steady, set beside one that fell",13.011,2013-10-03,2021-09-24,189,-0.173,0.111,0.132,0.112,2,2
+3,"steady, beside our 31",,"steady, set beside one that fell",12.85,2006-04-27,2021-05-15,343,-0.171,0.110,0.106,0.114,2,3
+4,"steady, beside our 31",,"steady, set beside one that rose",12.691,2003-03-12,2022-01-02,358,-0.220,-0.159,-0.145,-0.150,2,2
+5,nearer,SDSS J082341.90+200836.9,fell,13.443,2004-12-20,2021-11-17,,-0.283,0.218,0.189,0.225,2,2
+6,"steady, beside our 31",,"steady, set beside one that fell",13.01,2011-04-27,2021-05-22,189,-0.002,-0.060,-0.073,-0.065,2,2
+7,"steady, beside published, second half",,"steady, set beside one that rose",12.646,2002-12-10,2021-10-22,107,-0.259,-0.198,-0.224,-0.199,2,2
+8,"steady, beside published, first half",,"steady, set beside one that fell",12.589,2002-01-12,2022-03-24,209,-0.222,0.161,0.158,0.160,2,2
+9,"steady, beside our 31",,"steady, set beside one that fell",13.014,2001-03-25,2022-02-06,422,-0.399,0.337,0.305,0.337,2,2
+10,"steady, beside published, first half",,"steady, set beside one that rose",14.204,2006-05-22,2022-06-01,364,0.072,0.105,0.092,0.104,2,2
+11,"steady, beside our 31",,"steady, set beside one that fell",13.805,2001-02-17,2022-01-26,498,0.080,-0.113,-0.142,-0.126,1,2
+12,our 31,SDSS J125148.92+520026.8,fell,12.218,2002-04-17,2022-03-17,,-0.711,0.649,0.652,0.650,2,2
+13,"steady, beside our 31",,"steady, set beside one that fell",13.596,2001-12-11,2022-01-22,498,-0.261,0.195,0.177,0.199,2,2
+14,"steady, beside our 31",,"steady, set beside one that fell",14.132,2004-02-20,2022-03-18,31,-0.053,0.020,0.014,0.025,2,2
+15,nearer,SDSS J111639.15+040427.5,fell,12.977,2002-02-21,2022-05-17,,-0.794,0.733,0.719,0.719,2,2
+16,"steady, beside published, first half",,"steady, set beside one that rose",13.383,2016-07-05,2021-10-25,251,-0.099,-0.033,-0.041,-0.034,2,3
+17,"steady, beside nearer",,"steady, set beside one that fell",13.619,2005-05-09,2021-04-28,482,-0.012,-0.054,-0.061,-0.049,2,3
+18,"steady, beside published, first half",,"steady, set beside one that fell",12.596,2000-11-29,2021-11-03,372,-0.413,0.352,0.348,0.348,3,2
+19,"steady, beside our 31",,"steady, set beside one that rose",14.497,2001-10-22,2021-10-01,278,0.126,0.159,0.089,0.144,3,2
+20,"steady, beside our 31",,"steady, set beside one that fell",13.122,2003-12-26,2021-12-20,422,0.234,-0.299,-0.287,-0.297,2,2
+21,"published, second half",,fell,14.419,2002-11-28,2021-12-20,,-0.488,0.455,0.320,0.522,2,2
+22,"steady, beside published, first half",,"steady, set beside one that fell",12.1,2007-03-11,2022-01-10,501,0.125,-0.186,-0.174,-0.186,2,2
+23,not counted,SDSS J013826.87+002956.6,fell,14.036,2009-12-18,2022-01-14,,,,,,,
+24,"steady, beside published, first half",,"steady, set beside one that rose",13.914,2008-04-30,2021-05-22,258,-0.475,-0.442,-0.440,-0.446,2,2
+25,"steady, beside our 31",,"steady, set beside one that fell",14.12,2001-03-26,2021-06-04,253,0.055,-0.088,0.024,-0.068,3,3
+26,"steady, beside published, second half",,"steady, set beside one that fell",12.445,2002-01-08,2022-04-08,145,-0.072,0.011,-0.022,0.012,2,2
+27,"steady, beside nearer",,"steady, set beside one that fell",12.812,2002-02-11,2022-05-10,132,0.051,-0.112,-0.111,-0.120,2,2
+28,"steady, beside our 31",,"steady, set beside one that rose",13.63,2010-11-26,2021-10-06,144,-0.078,-0.012,0.000,-0.009,2,2
+29,"steady, beside our 31",,"steady, set beside one that rose",13.801,2003-05-05,2021-05-02,208,-0.407,-0.374,-0.366,-0.362,2,3
+30,"steady, beside our 31",,"steady, set beside one that fell",13.918,2001-03-26,2022-05-07,423,0.036,-0.069,-0.081,-0.064,2,2
+31,our 31,SDSS J120644.91+532658.5,fell,13.807,2002-04-06,2022-02-19,,-0.319,0.286,0.311,0.289,2,2
+32,"steady, beside published, second half",,"steady, set beside one that fell",13.405,2001-08-24,2021-10-30,510,-0.114,0.048,0.064,0.080,2,3
+33,"published, second half",,fell,12.245,2010-06-17,2021-05-07,,-0.601,0.539,0.527,0.544,3,2
+34,"steady, beside published, second half",,"steady, set beside one that fell",13.386,2006-05-30,2022-05-09,326,-0.066,-0.000,-0.014,-0.011,2,2
+35,"steady, beside our 31",,"steady, set beside one that fell",12.842,2001-10-17,2021-10-02,36,-0.073,0.011,0.017,0.010,2,2
+36,our 31,SDSS J141144.22+052615.0,fell,13.027,2001-05-26,2022-03-30,,-0.148,0.083,0.111,0.086,3,2
+37,"steady, beside nearer",,"steady, set beside one that rose",12.668,2003-04-22,2021-06-20,116,0.170,0.232,0.266,0.263,3,2
+38,"steady, beside our 31",,"steady, set beside one that fell",13.369,2002-11-03,2022-02-18,221,-0.027,-0.038,-0.033,-0.038,2,2
+39,"steady, beside our 31",,"steady, set beside one that rose",13.193,2010-12-04,2021-10-16,233,0.434,0.500,0.493,0.492,3,1
+40,"steady, beside published, second half",,"steady, set beside one that fell",14.372,2016-10-10,2021-09-28,507,0.337,-0.370,-0.371,-0.360,3,2
+41,"steady, beside published, first half",,"steady, set beside one that rose",12.972,2014-10-17,2021-12-09,269,0.733,0.794,0.798,0.789,2,3
+42,"steady, beside published, first half",,"steady, set beside one that fell",12.94,2002-03-09,2021-04-10,356,-0.232,0.171,0.166,0.170,2,3
+43,nearer,SDSS J081259.97+064711.0,rose,14.239,2004-03-19,2021-10-18,,0.651,0.684,0.697,0.682,2,3
+44,"steady, beside our 31",,"steady, set beside one that fell",14.183,2002-02-20,2021-02-23,253,-0.027,-0.006,0.011,-0.009,2,3
+45,"published, first half",,fell,13.857,2003-11-20,2022-03-07,,-0.562,0.529,0.544,0.532,2,3
+46,"steady, beside published, first half",,"steady, set beside one that fell",11.462,2007-04-17,2022-04-26,433,-0.110,0.049,0.041,0.049,2,2
+47,not counted,SDSS J091843.82+013056.6,rose,14.429,2001-01-19,2022-02-08,,0.385,0.418,0.456,0.413,2,2
+48,"steady, beside published, first half",,"steady, set beside one that fell",12.558,2003-11-20,2022-03-10,306,-0.328,0.267,0.263,0.269,2,3
+49,"published, first half",,fell,13.316,2001-05-28,2021-05-06,,-0.637,0.572,0.570,0.565,2,2
+50,"steady, beside nearer",,"steady, set beside one that fell",13.297,2000-02-07,2021-12-20,437,-0.150,0.085,0.094,0.084,2,2
+51,"steady, beside published, first half",,"steady, set beside one that fell",11.51,2002-04-12,2022-02-14,433,0.128,-0.190,-0.188,-0.191,2,2
+52,"steady, beside published, first half",,"steady, set beside one that fell",12.5,2000-09-06,2021-10-07,479,-0.184,0.122,0.134,0.109,2,2
+53,"steady, beside our 31",,"steady, set beside one that rose",13.281,2006-03-05,2022-04-10,144,-0.023,0.043,0.060,0.046,2,2
+54,"steady, beside nearer",,"steady, set beside one that fell",13.655,2003-04-09,2022-03-19,296,-0.122,0.057,0.061,0.060,2,2
+55,"steady, beside published, second half",,"steady, set beside one that fell",12.589,2004-04-17,2021-05-12,220,0.001,-0.062,-0.069,-0.049,2,3
+56,"steady, beside nearer",,"steady, set beside one that fell",13.018,2002-02-20,2022-04-22,379,-0.002,-0.064,-0.061,-0.063,2,3
+57,"steady, beside published, second half",,"steady, set beside one that fell",14.149,2003-07-04,2022-03-23,157,-0.005,-0.028,0.016,-0.022,2,2
+58,"steady, beside nearer",,"steady, set beside one that fell",13.384,2001-09-21,2021-09-29,61,-0.016,-0.050,-0.019,-0.049,2,3
+59,"steady, beside nearer",,"steady, set beside one that fell",13.519,2004-05-22,2022-02-19,296,0.085,-0.150,-0.163,-0.144,3,2
+60,"steady, beside published, first half",,"steady, set beside one that fell",12.244,2001-02-19,2021-10-23,493,-0.017,-0.044,-0.018,-0.046,2,3
+61,nearer,SDSS J121437.67+002835.1,fell,13.592,2001-04-01,2022-03-22,,-0.034,-0.031,-0.032,-0.013,1,1
+62,"published, second half",,rose,13.9,2000-11-23,2021-10-15,,-0.059,-0.026,-0.012,-0.017,3,2
+63,"steady, beside published, second half",,"steady, set beside one that fell",11.737,2004-03-18,2021-05-23,367,0.072,-0.133,,-0.133,0,1
+64,"published, second half",,rose,13.737,2001-02-15,2022-02-08,,0.533,0.566,0.578,0.560,2,2
+65,"steady, beside published, first half",,"steady, set beside one that rose",12.834,2008-04-05,2022-05-27,322,-0.459,-0.397,-0.407,-0.397,2,2
+66,"steady, beside our 31",,"steady, set beside one that rose",12.919,2001-05-20,2022-03-05,358,-0.800,-0.739,-0.709,-0.762,3,2
+67,"steady, beside our 31",,"steady, set beside one that fell",14.027,2006-02-23,2022-03-03,277,-0.255,0.222,0.166,0.226,2,3
+68,our 31,SDSS J091142.88+382038.2,fell,13.588,2003-03-09,2022-01-08,,-0.779,0.714,0.614,0.725,2,2
+69,our 31,SDSS J093209.95+040319.8,fell,13.505,2001-12-21,2022-04-05,,-1.165,1.000,0.968,1.103,2,3
+70,"steady, beside published, second half",,"steady, set beside one that rose",14.014,2001-10-25,2021-11-21,219,0.405,0.438,0.487,0.435,2,2
+71,"steady, beside our 31",,"steady, set beside one that fell",13.596,2004-04-24,2022-05-17,174,-0.036,-0.029,-0.064,-0.027,3,2
+72,nearer,SDSS J141630.92+311910.9,rose,13.924,2006-03-01,2022-01-27,,0.729,0.761,0.738,0.751,2,2
+73,"steady, beside our 31",,"steady, set beside one that fell",14.398,2002-05-07,2021-04-07,498,0.058,-0.091,-0.162,-0.105,2,2
+74,"steady, beside published, second half",,"steady, set beside one that fell",12.451,2003-05-22,2022-05-10,88,-0.447,0.385,0.377,0.384,2,2
+75,"steady, beside published, first half",,"steady, set beside one that fell",12.415,2012-12-07,2021-11-02,141,-0.389,0.327,0.330,0.327,2,2
+76,"steady, beside our 31",,"steady, set beside one that fell",13.075,2003-03-26,2022-02-24,36,0.042,-0.108,-0.112,-0.124,2,2
+77,"steady, beside published, first half",,"steady, set beside one that rose",13.911,2010-10-08,2021-10-03,258,-0.267,-0.234,-0.239,-0.239,3,2
+78,not counted,SDSS J131609.06+045646.3,rose,13.335,2002-04-12,2022-05-25,,0.114,0.179,0.174,0.190,2,3
+79,"steady, beside published, first half",,"steady, set beside one that fell",13.48,2003-05-02,2021-12-06,45,-0.220,0.155,0.209,0.154,2,2
+80,"steady, beside our 31",,"steady, set beside one that fell",14.307,2001-09-16,2022-01-27,181,-0.126,0.093,0.004,0.136,2,2
+81,"published, second half",,fell,13.276,2002-02-14,2022-01-15,,-0.665,0.599,0.629,0.559,1,2
+82,"steady, beside published, first half",,"steady, set beside one that rose",14.097,2010-09-12,2021-06-10,258,0.029,0.062,0.058,0.064,2,2
+83,"steady, beside published, first half",,"steady, set beside one that fell",13.591,2003-04-07,2022-04-15,167,-0.083,0.018,-0.002,0.019,2,2
+84,our 31,SDSS J110414.74+020930.1,fell,14.028,2002-04-02,2022-04-08,,-0.210,0.177,0.208,0.182,2,2
+85,"steady, beside published, first half",,"steady, set beside one that fell",14.203,2018-10-10,2021-11-04,411,-0.331,0.298,0.173,0.302,3,2
+86,"steady, beside published, first half",,"steady, set beside one that rose",13.046,2008-02-09,2021-05-11,260,-0.178,-0.113,-0.129,-0.113,2,3
+87,"steady, beside nearer",,"steady, set beside one that fell",13.023,2005-12-10,2022-02-22,132,-0.329,0.263,0.296,0.259,2,2
+88,"published, second half",,fell,12.57,2006-03-05,2022-04-22,,-1.400,1.000,1.341,1.334,2,3
+89,nearer,SDSS J105439.31+475144.2,fell,12.008,2003-01-04,2022-03-18,,-0.208,0.146,0.122,0.118,2,2
+90,"steady, beside nearer",,"steady, set beside one that fell",13.274,2003-05-22,2021-04-17,482,0.358,-0.423,-0.412,-0.422,2,2
+91,"steady, beside our 31",,"steady, set beside one that rose",13.676,2006-02-23,2022-02-03,144,0.092,0.157,0.169,0.147,2,2
+92,"steady, beside our 31",,"steady, set beside one that fell",13.836,2002-02-15,2022-02-18,181,-0.184,0.151,0.130,0.166,2,2
+93,"steady, beside published, second half",,"steady, set beside one that fell",11.661,2003-04-24,2022-03-22,349,0.088,-0.150,-0.144,-0.149,3,2
+94,"steady, beside our 31",,"steady, set beside one that fell",12.729,2004-02-20,2022-02-20,237,0.541,-0.603,-0.606,-0.602,2,2
+95,not counted,SDSS J160339.42+142047.7,fell,12.968,2008-04-12,2022-06-08,,-0.357,0.296,0.297,0.295,2,2
+96,"steady, beside published, second half",,"steady, set beside one that fell",12.7,2002-04-14,2021-05-10,145,0.003,-0.064,-0.052,-0.064,3,2
+97,"steady, beside published, first half",,"steady, set beside one that fell",12.735,2001-04-01,2022-02-03,457,0.261,-0.322,-0.328,-0.321,2,2
+98,"steady, beside nearer",,"steady, set beside one that fell",12.727,2001-12-11,2022-02-18,236,0.040,-0.101,-0.087,-0.096,2,2
+99,"steady, beside published, first half",,"steady, set beside one that fell",12.754,2002-03-04,2022-04-07,412,-0.174,0.113,0.108,0.113,2,3
+100,"steady, beside nearer",,"steady, set beside one that fell",13.842,2000-11-29,2022-01-21,296,0.047,-0.080,-0.106,-0.076,2,2
+101,"steady, beside our 31",,"steady, set beside one that fell",11.494,2000-05-31,2021-10-16,318,-0.061,-0.000,-0.002,-0.000,3,2
+102,"steady, beside our 31",,"steady, set beside one that fell",12.847,2003-10-20,2021-11-01,36,0.226,-0.287,-0.269,-0.287,2,2
+103,"steady, beside published, second half",,"steady, set beside one that fell",13.569,2000-02-10,2022-03-08,157,-0.141,0.076,0.061,0.073,2,2
+104,"steady, beside our 31",,"steady, set beside one that fell",13.753,2003-08-24,2022-05-14,277,-0.107,0.074,0.099,0.080,3,2
+105,"steady, beside our 31",,"steady, set beside one that fell",13.911,2003-01-02,2021-10-21,508,-0.094,0.061,0.104,0.073,2,3
+106,"steady, beside our 31",,"steady, set beside one that fell",13.239,2004-04-09,2022-01-24,69,-0.205,0.140,0.149,0.140,2,2
+107,"published, second half",,rose,12.949,2003-01-13,2022-01-22,,-0.712,-0.650,-0.660,-0.657,2,2
+108,nearer,SDSS J132943.60+315336.7,rose,12.322,2005-04-08,2022-04-21,,0.130,0.192,0.193,0.192,2,2
+109,"steady, beside our 31",,"steady, set beside one that fell",13.91,2005-04-09,2022-04-15,508,0.014,-0.047,-0.043,-0.041,3,2
+110,"steady, beside our 31",,"steady, set beside one that fell",13.147,2005-03-13,2022-01-26,221,0.150,-0.216,-0.205,-0.214,2,2
+111,"steady, beside our 31",,"steady, set beside one that fell",12.869,2002-04-11,2022-02-19,422,-0.290,0.228,0.232,0.229,2,2
+112,"steady, beside our 31",,"steady, set beside one that fell",13.476,2003-04-08,2022-02-28,68,0.279,-0.345,-0.330,-0.343,2,2
+113,not counted,SDSS J155750.27+324138.1,fell,13.969,2003-07-05,2021-05-24,,-0.169,0.136,0.125,0.141,2,2
+114,our 31,SDSS J093948.87-000010.2,rose,13.576,2001-04-28,2022-02-19,,0.385,0.451,0.441,0.456,2,2
+115,"published, first half",,fell,14.256,2010-04-03,2022-02-03,,-0.380,0.347,0.370,0.342,2,2
+116,nearer,SDSS J165126.13+202259.5,rose,12.477,2004-06-13,2021-06-28,,-0.180,-0.118,-0.112,-0.115,2,2
+117,"steady, beside nearer",,"steady, set beside one that rose",13.507,2002-10-31,2022-02-18,190,0.183,0.248,0.244,0.249,2,3
+118,"steady, beside published, first half",,"steady, set beside one that rose",13.837,2014-01-02,2021-11-12,432,-0.034,-0.001,0.028,-0.014,3,2
+119,"steady, beside our 31",,"steady, set beside one that rose",13.027,2006-05-30,2021-06-14,208,-0.277,-0.211,-0.216,-0.212,3,3
+120,"steady, beside published, second half",,"steady, set beside one that rose",12.335,2006-11-16,2021-11-03,472,-0.145,-0.084,-0.099,-0.084,2,3
+121,"steady, beside our 31",,"steady, set beside one that fell",13.872,2003-01-31,2022-04-25,508,0.026,-0.059,-0.014,-0.054,2,3
+122,"steady, beside our 31",,"steady, set beside one that fell",13.503,2002-01-23,2021-12-09,36,-0.406,0.341,0.333,0.350,2,2
+123,"steady, beside published, first half",,"steady, set beside one that fell",12.869,2000-09-02,2021-09-29,49,-0.550,0.489,0.422,0.489,1,2
+124,not counted,SDSS J130020.48+321551.0,fell,14.433,2006-03-25,2022-02-22,,-0.100,0.067,-0.010,0.025,2,2
+125,"steady, beside published, first half",,"steady, set beside one that fell",12.673,2005-05-05,2022-04-14,501,0.208,-0.270,-0.276,-0.270,2,2
+126,"steady, beside our 31",,"steady, set beside one that fell",13.289,2006-06-02,2022-03-24,237,0.218,-0.284,-0.305,-0.274,2,2
+127,"steady, beside published, second half",,"steady, set beside one that fell",14.342,2002-04-06,2022-03-18,21,-0.037,0.004,-0.000,0.033,2,2
+128,"steady, beside our 31",,"steady, set beside one that fell",13.744,2003-04-05,2021-03-11,253,-0.149,0.116,0.070,0.131,2,2
+129,"steady, beside our 31",,"steady, set beside one that fell",12.222,2014-09-02,2021-11-05,189,0.057,-0.118,-0.135,-0.118,2,3
+130,"steady, beside published, first half",,"steady, set beside one that fell",13.772,2006-04-26,2022-02-22,401,-0.013,-0.020,-0.021,-0.015,2,2
+131,"steady, beside nearer",,"steady, set beside one that rose",13.456,2002-04-06,2022-02-06,190,-0.030,0.036,0.040,0.037,2,2
+132,nearer,SDSS J161601.79+323229.5,fell,12.822,2004-05-21,2022-05-23,,-0.168,0.106,0.116,0.107,2,2
+133,"steady, beside published, second half",,"steady, set beside one that rose",12.077,2007-02-08,2022-01-10,472,0.005,0.066,0.075,0.066,2,2
+134,"steady, beside our 31",,"steady, set beside one that fell",13.972,2005-04-14,2022-01-26,277,0.153,-0.186,-0.167,-0.147,2,2
+135,"steady, beside published, first half",,"steady, set beside one that fell",13.522,2012-05-01,2021-05-22,477,-0.148,0.082,0.040,0.082,3,2
+136,"steady, beside our 31",,"steady, set beside one that fell",12.839,2001-03-25,2022-02-15,422,0.249,-0.310,-0.307,-0.313,3,2
+137,"steady, beside our 31",,"steady, set beside one that fell",13.999,2000-10-04,2021-12-21,423,0.282,-0.315,-0.277,-0.311,2,2
+138,"steady, beside published, first half",,"steady, set beside one that fell",12.711,2007-05-23,2022-04-02,324,-0.012,-0.050,-0.051,-0.050,2,2
+139,"steady, beside our 31",,"steady, set beside one that fell",14.366,2001-09-16,2022-02-13,423,0.140,-0.173,-0.096,-0.157,3,2
+140,our 31,SDSS J135114.13-021504.1,fell,13.716,2002-06-05,2021-06-01,,-0.509,0.476,0.419,0.425,3,3
+141,"published, first half",,fell,12.771,2010-11-01,2021-09-27,,-0.210,0.149,0.143,0.139,2,2
+142,"published, first half",,rose,11.639,2005-04-01,2022-01-26,,-0.080,-0.018,-0.024,-0.017,2,2
+143,"steady, beside nearer",,"steady, set beside one that rose",14.255,2003-04-09,2022-03-18,328,-0.200,-0.167,-0.120,-0.171,2,2
+144,our 31,SDSS J142824.98+212103.9,rose,13.28,2008-03-27,2022-01-27,,0.556,0.622,0.632,0.622,3,2
+145,"published, second half",,fell,12.532,2002-07-11,2021-10-02,,-0.816,0.754,0.760,0.761,2,3
+146,not counted,SDSS J094311.43+022215.4,rose,14.394,2001-04-27,2022-03-24,,0.484,0.517,0.492,0.512,2,3
+147,"steady, beside published, first half",,"steady, set beside one that fell",12.26,2000-05-30,2022-01-15,429,0.132,-0.194,-0.198,-0.203,3,2
+148,"steady, beside our 31",,"steady, set beside one that fell",12.813,2011-03-10,2022-02-27,189,-0.029,-0.032,-0.035,-0.031,2,2
+149,"steady, beside nearer",,"steady, set beside one that fell",13.19,2006-03-01,2022-04-18,184,0.000,-0.066,-0.073,-0.070,2,2
+150,"steady, beside nearer",,"steady, set beside one that rose",14.114,2001-10-20,2022-01-27,190,-0.499,-0.466,-0.417,-0.465,3,2
+151,nearer,SDSS J102143.30+011428.4,rose,12.441,2001-02-01,2021-12-27,,0.216,0.277,0.279,0.277,2,2
+152,"steady, beside our 31",,"steady, set beside one that fell",12.518,2004-05-22,2022-05-30,12,0.103,-0.165,-0.155,-0.164,2,3
+153,"steady, beside published, second half",,"steady, set beside one that fell",13.467,2015-09-12,2022-01-26,245,-0.045,-0.021,-0.048,-0.016,3,2
+154,"steady, beside published, second half",,"steady, set beside one that fell",13.466,2005-12-05,2021-10-20,263,-0.096,0.030,0.062,0.029,2,3
+155,"steady, beside nearer",,"steady, set beside one that fell",12.855,2002-03-06,2022-02-19,380,-0.004,-0.057,-0.044,-0.052,2,2
+156,"steady, beside published, first half",,"steady, set beside one that rose",14.216,2007-05-11,2022-03-22,364,-0.176,-0.143,-0.110,-0.150,3,2
+157,"published, second half",,fell,14.03,2001-01-20,2021-11-18,,-0.276,0.243,0.273,0.263,2,2
+158,nearer,SDSS J120130.37+011138.6,rose,12.347,2000-04-29,2022-02-11,,0.230,0.291,0.288,0.291,2,2
+159,"steady, beside our 31",,"steady, set beside one that rose",13.883,2002-03-20,2022-03-18,114,-0.145,-0.112,-0.121,-0.105,2,2
+160,"steady, beside published, first half",,"steady, set beside one that fell",12.071,2001-11-25,2021-11-04,429,-0.170,0.108,0.103,0.109,2,3
+161,"steady, beside published, first half",,"steady, set beside one that rose",12.024,2005-04-15,2022-05-17,142,0.074,0.136,0.130,0.135,2,2
+162,"steady, beside nearer",,"steady, set beside one that rose",14.142,2005-05-08,2022-05-09,328,-0.187,-0.154,-0.125,-0.160,3,2
+163,"steady, beside our 31",,"steady, set beside one that rose",12.951,2000-10-03,2021-10-10,358,-0.075,-0.013,-0.012,-0.015,3,2
+164,"steady, beside published, second half",,"steady, set beside one that rose",13.889,2020-03-22,2021-10-25,512,-0.424,-0.391,-0.336,-0.397,2,3
+165,"steady, beside published, second half",,"steady, set beside one that fell",13.16,2003-04-05,2022-01-06,220,-0.597,0.531,0.489,0.526,2,2
+166,"steady, beside published, second half",,"steady, set beside one that rose",13.819,2003-05-08,2022-04-28,214,-0.333,-0.300,-0.304,-0.307,2,2
+167,"published, first half",,fell,14.024,2002-02-11,2022-03-15,,-0.845,0.812,0.689,0.814,2,3
+168,"steady, beside our 31",,"steady, set beside one that fell",12.879,2005-11-08,2022-01-22,237,-0.153,0.092,0.071,0.093,2,2
+169,"steady, beside our 31",,"steady, set beside one that rose",13.155,2001-04-01,2022-01-22,114,-0.331,-0.265,-0.248,-0.265,2,2
+170,"steady, beside nearer",,"steady, set beside one that fell",14.091,2002-01-20,2021-11-01,296,,,,,,
+171,"steady, beside nearer",,"steady, set beside one that fell",13.172,2001-01-20,2021-11-18,61,0.352,-0.417,-0.406,-0.396,2,2
+172,"steady, beside published, second half",,"steady, set beside one that fell",11.39,2005-05-13,2021-05-15,367,-0.393,0.332,0.333,0.332,2,3
+173,"steady, beside our 31",,"steady, set beside one that fell",12.836,2001-12-20,2021-11-03,36,-0.014,-0.047,-0.065,-0.046,2,3
+174,our 31,SDSS J141153.99+445303.5,fell,13.558,2004-04-20,2022-05-11,,-0.317,0.252,0.236,0.254,2,3
+175,"steady, beside our 31",,"steady, set beside one that rose",13.743,2003-04-05,2022-04-25,524,-0.571,-0.538,-0.522,-0.545,2,3
+176,"steady, beside our 31",,"steady, set beside one that fell",13.989,2003-05-23,2021-05-08,140,0.154,-0.187,-0.176,-0.182,3,2
+177,"steady, beside nearer",,"steady, set beside one that fell",12.954,2002-06-10,2021-09-27,229,-0.200,0.138,0.138,0.133,2,3
+178,"steady, beside published, first half",,"steady, set beside one that rose",13.655,2016-01-12,2021-12-21,288,-0.384,-0.318,-0.293,-0.316,3,3
+179,"published, second half",,fell,13.433,2002-09-14,2021-09-29,,-0.660,0.595,0.501,0.597,2,2
+180,"steady, beside nearer",,"steady, set beside one that fell",13.495,2008-03-04,2022-05-17,463,-0.100,0.034,0.025,0.037,3,2
+181,our 31,SDSS J103458.60-004553.9,fell,14.273,2001-02-17,2022-01-15,,-0.876,0.843,0.772,0.843,2,2
+182,not counted,SDSS J140123.18+113949.6,fell,13.866,2006-03-05,2021-06-13,,-0.085,0.052,0.030,0.055,3,3
+183,"steady, beside nearer",,"steady, set beside one that fell",13.689,2003-04-27,2021-04-19,482,-0.071,0.006,-0.011,0.005,2,2
+184,nearer,SDSS J110216.26+405350.0,fell,12.895,2003-12-21,2022-02-20,,-0.316,0.254,0.270,0.243,2,2
+185,"steady, beside nearer",,"steady, set beside one that rose",14.045,2003-07-03,2022-05-23,328,-0.380,-0.347,-0.353,-0.354,3,2
+186,"steady, beside our 31",,"steady, set beside one that fell",14.023,2001-08-24,2022-05-15,84,-0.010,-0.023,-0.005,-0.025,2,2
+187,"steady, beside published, first half",,"steady, set beside one that rose",13.406,2013-03-14,2021-10-24,432,-0.270,-0.205,-0.245,-0.204,2,2
+188,"steady, beside our 31",,"steady, set beside one that fell",13.513,2007-03-14,2022-03-23,174,-0.132,0.066,0.043,0.067,3,2
+189,our 31,SDSS J012648.80+082755.2,fell,12.603,2011-11-19,2021-10-16,,-0.388,0.327,0.311,0.328,2,2
+190,nearer,SDSS J012649.89-001503.8,rose,13.905,2001-10-26,2021-09-28,,0.093,0.126,0.146,0.108,3,2
+191,"steady, beside nearer",,"steady, set beside one that rose",14.068,2004-03-20,2021-11-11,328,0.454,0.487,0.466,0.497,2,2
+192,"steady, beside nearer",,"steady, set beside one that rose",14.089,2003-11-30,2022-04-03,328,-0.000,0.033,0.013,0.032,2,3
+193,"steady, beside our 31",,"steady, set beside one that fell",13.41,2000-03-06,2022-01-31,69,-0.263,0.198,0.213,0.180,3,2
+194,"steady, beside published, second half",,"steady, set beside one that fell",13.428,2004-03-16,2022-03-19,310,-0.193,0.127,0.119,0.125,2,2
+195,"steady, beside published, second half",,"steady, set beside one that fell",11.726,2002-01-22,2022-04-24,349,0.188,-0.250,-0.260,-0.247,2,2
+196,not counted,SDSS J090610.03-004553.4,rose,13.674,2001-01-20,2022-01-26,,0.439,0.504,0.470,0.514,2,2
+197,"steady, beside our 31",,"steady, set beside one that fell",12.748,2002-04-11,2022-03-23,237,-0.165,0.104,0.070,0.105,3,2
+198,"steady, beside our 31",,"steady, set beside one that rose",14.109,2003-04-05,2021-12-04,278,0.145,0.178,0.202,0.173,2,2
+199,"steady, beside published, second half",,"steady, set beside one that rose",13.689,2000-05-07,2022-02-05,62,-0.038,0.028,-0.003,0.042,3,2
+200,"steady, beside our 31",,"steady, set beside one that rose",14.281,2005-04-05,2021-05-22,278,-0.854,-0.821,-0.597,-0.818,3,3
+201,"steady, beside published, first half",,"steady, set beside one that rose",11.798,2007-03-08,2022-01-10,142,0.023,0.085,0.083,0.084,2,2
+202,"steady, beside published, second half",,"steady, set beside one that fell",14.098,2013-03-12,2022-01-22,507,-0.042,0.009,0.064,0.015,2,2
+203,"steady, beside published, first half",,"steady, set beside one that fell",12.871,2004-02-17,2021-11-19,528,0.002,-0.063,-0.051,-0.063,2,2
+204,"steady, beside our 31",,"steady, set beside one that rose",14.0,2005-04-01,2021-05-22,278,0.232,0.265,0.197,0.259,2,3
+205,"steady, beside published, second half",,"steady, set beside one that fell",12.266,2003-05-06,2022-03-03,145,-0.135,0.073,0.064,0.074,2,2
+206,"steady, beside published, first half",,"steady, set beside one that rose",13.453,2018-06-18,2021-12-05,251,-0.117,-0.051,-0.060,-0.049,2,2
+207,"steady, beside published, second half",,"steady, set beside one that fell",12.651,2006-05-30,2021-06-05,259,0.101,-0.163,-0.150,-0.162,2,3
+208,our 31,SDSS J105808.71+335302.9,rose,13.381,2005-03-13,2021-02-17,,0.148,0.214,0.231,0.213,2,2
+209,"published, first half",,fell,12.789,2002-03-18,2022-03-13,,-0.405,0.343,0.359,0.347,2,2
+210,"steady, beside nearer",,"steady, set beside one that rose",13.981,2003-05-31,2021-10-04,190,-0.408,-0.375,-0.356,-0.379,2,2
+211,"steady, beside our 31",,"steady, set beside one that fell",12.65,2000-05-25,2022-01-15,12,-0.221,0.160,0.164,0.140,3,2
+212,"steady, beside nearer",,"steady, set beside one that fell",14.149,2005-04-13,2022-01-26,296,-0.274,0.241,0.173,0.243,2,2
+213,"steady, beside our 31",,"steady, set beside one that fell",13.212,2002-04-11,2022-04-18,69,-0.093,0.028,0.033,0.027,2,3
+214,"published, second half",,rose,13.879,2003-01-02,2022-02-19,,0.330,0.363,0.355,0.358,2,2
+215,"published, second half",,fell,12.2,2005-05-11,2022-04-06,,-0.478,0.417,0.411,0.424,2,2
+216,"published, second half",,fell,13.299,2002-01-07,2022-01-22,,-0.351,0.285,0.284,0.266,2,2
+217,"steady, beside our 31",,"steady, set beside one that fell",14.446,2001-02-25,2022-03-03,181,-0.259,0.226,0.198,0.220,2,2
+218,"steady, beside our 31",,"steady, set beside one that fell",12.538,2004-06-18,2022-02-19,12,0.314,-0.376,-0.378,-0.375,3,2
+219,"published, second half",,rose,14.247,2003-05-02,2022-06-08,,0.135,0.168,0.128,0.153,2,2
+220,"published, second half",,fell,12.854,2004-06-21,2021-07-09,,-0.573,0.511,0.497,0.508,2,3
+221,our 31,SDSS J143926.22+500910.7,fell,13.525,2003-04-04,2022-02-22,,-0.567,0.501,0.435,0.504,2,2
+222,"steady, beside our 31",,"steady, set beside one that rose",12.905,2005-04-28,2022-03-18,144,-0.051,0.010,0.001,0.010,3,2
+223,"steady, beside published, second half",,"steady, set beside one that fell",13.057,2002-01-21,2022-01-07,179,-0.065,-0.001,0.047,-0.000,2,2
+224,"steady, beside nearer",,"steady, set beside one that fell",11.575,2003-01-31,2022-03-22,89,0.189,-0.250,-0.244,-0.251,2,3
+225,"steady, beside our 31",,"steady, set beside one that fell",13.846,2002-02-11,2022-03-15,221,-0.017,-0.016,-0.026,-0.010,2,3
+226,"steady, beside nearer",,"steady, set beside one that fell",13.578,2002-04-06,2021-03-25,229,-0.108,0.042,0.019,0.042,2,2
+227,"steady, beside published, first half",,"steady, set beside one that rose",14.149,2011-12-15,2021-12-02,288,0.116,0.149,0.135,0.146,3,3
+228,"steady, beside published, first half",,"steady, set beside one that rose",12.944,2013-04-17,2022-05-13,432,0.002,0.064,0.061,0.058,2,3
+229,nearer,SDSS J230906.08-010716.6,fell,13.295,2000-09-24,2021-09-27,,-0.279,0.214,0.202,0.214,2,2
+230,"steady, beside our 31",,"steady, set beside one that fell",13.559,2003-05-22,2021-05-05,140,-0.106,0.041,0.027,0.042,2,2
+231,"steady, beside published, first half",,"steady, set beside one that rose",13.678,2008-03-14,2022-05-24,322,-0.003,0.063,0.040,0.066,2,2
+232,"steady, beside published, first half",,"steady, set beside one that rose",14.293,2008-02-10,2022-03-22,364,-0.061,-0.028,-0.051,-0.027,2,2
+233,our 31,SDSS J125556.37+252711.5,rose,13.624,2008-02-09,2021-05-08,,0.558,0.623,0.621,0.629,2,3
+234,"steady, beside published, second half",,"steady, set beside one that fell",13.976,2013-04-17,2022-03-17,507,-0.101,0.068,0.042,0.074,2,2
+235,"published, second half",,fell,12.408,2003-06-24,2022-04-28,,-1.353,1.000,1.276,1.293,3,2
+236,nearer,SDSS J132224.66-031207.9,fell,13.078,2000-05-26,2022-03-08,,-0.168,0.103,0.118,0.094,3,2
+237,our 31,SDSS J143150.72+463843.7,fell,12.79,2005-04-04,2022-06-08,,-0.372,0.310,0.318,0.308,2,3
+238,"steady, beside our 31",,"steady, set beside one that fell",13.38,2005-04-04,2022-05-13,68,-0.302,0.237,0.254,0.237,2,3
+239,"steady, beside published, first half",,"steady, set beside one that fell",12.951,2004-08-21,2022-05-10,306,0.226,-0.287,-0.282,-0.287,2,2
+240,"steady, beside our 31",,"steady, set beside one that rose",13.509,2007-02-25,2021-02-22,208,0.206,0.272,0.255,0.271,2,2
+241,"steady, beside our 31",,"steady, set beside one that fell",13.642,2006-05-17,2022-05-17,343,-0.499,0.434,0.456,0.435,3,2
+242,"steady, beside published, second half",,"steady, set beside one that fell",13.116,2002-05-13,2022-01-22,81,-0.236,0.171,0.164,0.174,2,2
+243,"steady, beside nearer",,"steady, set beside one that fell",12.817,2000-09-06,2022-01-03,380,-0.064,0.002,-0.001,-0.001,2,1
+244,"steady, beside our 31",,"steady, set beside one that rose",13.467,2003-07-02,2022-04-17,358,-0.309,-0.243,-0.224,-0.243,2,2
+245,"published, second half",,fell,13.507,2015-12-03,2021-12-20,,-0.549,0.483,0.440,0.485,2,2
+246,"steady, beside published, second half",,"steady, set beside one that fell",12.224,2005-05-14,2022-05-10,88,0.159,-0.221,-0.225,-0.221,3,2
+247,"steady, beside published, first half",,"steady, set beside one that fell",12.861,2003-01-29,2022-01-07,457,-0.290,0.229,0.243,0.228,2,2
+248,nearer,SDSS J234310.02+003251.4,rose,12.705,2000-11-25,2021-12-21,,0.169,0.230,0.265,0.230,1,2
+249,"steady, beside published, second half",,"steady, set beside one that fell",13.92,2007-04-17,2021-06-16,263,0.006,-0.039,-0.026,-0.050,2,3
+250,"steady, beside our 31",,"steady, set beside one that rose",13.766,2001-09-11,2021-12-17,524,-0.023,0.010,-0.026,-0.009,2,2
+251,"published, first half",,rose,13.207,2015-09-17,2021-12-20,,0.461,0.526,0.504,0.514,2,2
+252,"steady, beside our 31",,"steady, set beside one that rose",14.325,2005-03-01,2022-02-18,524,0.117,0.150,0.151,0.147,2,2
+253,our 31,SDSS J112602.63+504314.3,fell,13.82,2002-04-01,2021-03-28,,-0.668,0.635,0.559,0.639,2,3
+254,"steady, beside published, second half",,"steady, set beside one that fell",13.13,2015-12-01,2021-10-16,245,-0.275,0.209,0.166,0.211,2,2
+255,"steady, beside nearer",,"steady, set beside one that rose",14.005,2002-09-07,2021-10-10,190,-0.220,-0.187,-0.177,-0.211,2,2
+256,"steady, beside published, first half",,"steady, set beside one that fell",13.016,2010-06-10,2021-06-27,477,-0.048,-0.017,-0.006,-0.017,2,3
+257,"steady, beside published, first half",,"steady, set beside one that rose",13.695,2003-03-25,2021-12-01,260,0.046,0.079,0.096,0.072,2,2
+258,"published, first half",,rose,14.258,2011-05-01,2021-04-25,,0.055,0.088,0.114,0.065,3,2
+259,"published, second half",,fell,12.999,2006-02-20,2021-06-11,,-0.248,0.187,0.182,0.187,2,2
+260,"published, first half",,rose,13.287,2006-03-06,2021-10-22,,0.299,0.364,0.349,0.364,2,3
+261,"steady, beside our 31",,"steady, set beside one that fell",13.313,2002-05-11,2022-03-14,277,-0.037,-0.029,-0.058,-0.039,2,2
+262,"steady, beside published, first half",,"steady, set beside one that fell",12.542,2005-07-15,2021-06-11,356,-0.240,0.178,0.173,0.181,2,2
+263,"published, second half",,fell,13.546,2004-05-19,2021-06-13,,-0.885,0.819,0.846,0.820,3,3
+264,"steady, beside nearer",,"steady, set beside one that fell",13.358,2003-06-01,2021-04-25,482,-0.439,0.373,0.358,0.374,2,2
+265,"steady, beside our 31",,"steady, set beside one that fell",14.186,2004-10-09,2021-12-16,140,-0.802,0.769,0.697,0.765,2,2
+266,"steady, beside published, second half",,"steady, set beside one that fell",12.159,2006-01-27,2022-04-29,491,-0.261,0.199,0.200,0.200,2,2
+267,"steady, beside our 31",,"steady, set beside one that fell",14.136,2007-05-07,2022-04-20,508,0.006,-0.039,-0.031,-0.035,2,2
+268,"steady, beside our 31",,"steady, set beside one that rose",13.443,2004-06-11,2021-06-18,208,0.169,0.234,0.269,0.227,2,2
+269,"published, first half",,rose,12.833,2016-12-01,2021-09-29,,0.681,0.742,0.754,0.734,2,2
+270,"steady, beside published, second half",,"steady, set beside one that fell",13.531,2004-05-24,2021-06-21,179,-0.056,-0.010,-0.002,-0.011,3,3
+271,"steady, beside published, first half",,"steady, set beside one that fell",12.475,2003-04-21,2022-04-24,209,0.047,-0.108,-0.090,-0.113,1,3
+272,"steady, beside our 31",,"steady, set beside one that fell",13.865,2005-04-03,2022-03-28,174,-0.009,-0.024,-0.019,-0.020,2,3
+273,"published, first half",,rose,14.004,2014-03-11,2022-03-19,,0.221,0.254,0.252,0.250,2,2
+274,"steady, beside our 31",,"steady, set beside one that fell",13.401,2002-05-16,2022-02-16,31,-0.146,0.081,0.090,0.088,2,2
+275,"steady, beside published, second half",,"steady, set beside one that rose",13.719,2000-09-30,2021-12-08,64,0.127,0.160,0.084,0.159,3,2
+276,"steady, beside published, second half",,"steady, set beside one that fell",12.145,2003-01-05,2022-03-19,235,-0.579,0.518,0.524,0.512,2,2
+277,our 31,SDSS J103433.14+341236.4,fell,13.539,2005-03-07,2022-02-20,,-0.590,0.525,0.517,0.524,2,2
+278,our 31,SDSS J140335.50+461329.9,rose,14.425,2003-03-25,2021-06-19,,0.626,0.659,0.606,0.656,2,2
+279,"steady, beside our 31",,"steady, set beside one that rose",13.327,2003-03-12,2022-02-27,114,0.028,0.094,0.088,0.093,2,2
+280,"steady, beside published, second half",,"steady, set beside one that rose",14.194,2002-10-31,2021-11-30,64,-0.154,-0.121,-0.152,-0.126,2,2
+281,"steady, beside published, first half",,"steady, set beside one that fell",14.082,2017-05-23,2021-04-20,411,-0.177,0.144,0.140,0.151,3,2
+282,"steady, beside published, second half",,"steady, set beside one that fell",12.202,2006-05-01,2022-01-13,491,-0.305,0.244,0.255,0.244,2,2
+283,"steady, beside published, second half",,"steady, set beside one that fell",13.714,2003-01-13,2022-02-19,81,-0.163,0.130,0.193,0.136,2,2
+284,"steady, beside published, second half",,"steady, set beside one that fell",12.831,2003-06-01,2022-01-24,326,-0.152,0.090,0.095,0.091,2,2
+285,"steady, beside published, second half",,"steady, set beside one that rose",13.803,2005-04-05,2022-05-13,214,-0.039,-0.006,-0.014,-0.012,3,3
+286,"steady, beside published, first half",,"steady, set beside one that fell",14.397,2011-03-10,2021-11-01,115,-0.033,-0.000,-0.009,0.005,2,2
+287,"steady, beside published, second half",,"steady, set beside one that rose",13.721,2015-12-09,2021-10-02,512,0.056,0.089,0.038,0.079,3,2
+288,"published, first half",,rose,14.135,2014-03-01,2022-02-19,,-0.064,-0.031,-0.040,-0.021,2,2
+289,"steady, beside published, second half",,"steady, set beside one that fell",13.55,2002-04-10,2022-05-23,157,-0.058,-0.007,-0.038,-0.018,3,3
+290,"steady, beside published, first half",,"steady, set beside one that fell",12.681,2000-04-28,2022-01-28,372,-0.129,0.067,0.077,0.065,3,2
+291,"steady, beside our 31",,"steady, set beside one that fell",11.433,2002-06-02,2022-02-07,318,0.453,-0.515,-0.520,-0.517,3,1
+292,"steady, beside our 31",,"steady, set beside one that rose",13.686,2008-02-09,2021-05-09,233,0.031,0.097,0.058,0.091,2,3
+293,"steady, beside our 31",,"steady, set beside one that rose",13.964,2001-10-24,2021-11-10,278,,,,,,
+294,"steady, beside our 31",,"steady, set beside one that rose",13.948,2004-05-21,2022-04-10,524,0.083,0.116,0.113,0.112,2,2
+295,"steady, beside our 31",,"steady, set beside one that fell",13.444,2003-05-05,2021-04-17,140,0.000,-0.066,-0.086,-0.060,2,2
+296,nearer,SDSS J135733.99-030201.6,fell,13.744,2003-03-23,2022-02-08,,-0.115,0.082,0.087,0.109,3,2
+297,"steady, beside nearer",,"steady, set beside one that fell",13.443,2003-05-30,2022-06-12,61,-0.125,0.060,0.051,0.060,2,2
+298,"steady, beside our 31",,"steady, set beside one that fell",13.298,2004-02-20,2022-05-01,277,-0.199,0.133,0.132,0.134,2,3
+299,"steady, beside nearer",,"steady, set beside one that rose",12.725,2001-02-12,2022-05-11,248,0.070,0.132,0.119,0.131,2,2
+300,"steady, beside nearer",,"steady, set beside one that fell",13.631,2003-04-09,2022-02-19,409,0.849,-0.914,-0.941,-0.913,2,2
+301,"steady, beside published, first half",,"steady, set beside one that rose",13.137,2005-04-07,2022-04-16,260,0.007,0.073,0.069,0.073,2,3
+302,"steady, beside published, first half",,"steady, set beside one that rose",14.115,2000-09-25,2021-10-10,371,-0.405,-0.372,-0.359,-0.397,2,2
+303,"steady, beside our 31",,"steady, set beside one that fell",13.942,2002-05-11,2022-03-08,84,-0.247,0.214,0.194,0.230,2,2
+304,"steady, beside nearer",,"steady, set beside one that rose",14.22,2003-01-11,2022-03-08,190,-0.078,-0.045,-0.059,-0.040,2,3
+305,"steady, beside published, second half",,"steady, set beside one that rose",13.86,2018-11-05,2022-01-05,512,-0.284,-0.251,-0.188,-0.251,3,2
+306,"published, first half",,fell,12.955,2005-04-07,2022-04-27,,-0.412,0.351,0.332,0.350,2,3
+307,"steady, beside our 31",,"steady, set beside one that fell",14.25,2001-11-19,2021-10-24,181,0.305,-0.338,-0.403,-0.335,2,2
+308,"steady, beside our 31",,"steady, set beside one that fell",13.937,2006-02-26,2022-05-13,174,0.213,-0.246,-0.239,-0.245,2,2
+309,"steady, beside our 31",,"steady, set beside one that rose",13.31,2005-05-12,2021-06-06,208,-0.100,-0.034,-0.003,-0.015,2,3
+310,"published, second half",,fell,13.441,2005-01-16,2022-01-21,,-0.477,0.411,0.397,0.407,2,2
+311,"steady, beside nearer",,"steady, set beside one that fell",13.262,2008-02-09,2022-05-19,463,-0.017,-0.048,-0.047,-0.049,3,3
+312,"steady, beside published, first half",,"steady, set beside one that fell",12.931,2002-04-12,2022-03-18,324,-0.444,0.382,0.352,0.378,2,3
+313,"steady, beside our 31",,"steady, set beside one that rose",13.189,2001-10-19,2021-11-21,358,-0.733,-0.668,-0.615,-0.670,2,2
+314,not counted,SDSS J085550.64+271824.1,rose,12.315,2004-12-09,2021-11-03,,0.032,0.093,0.086,0.093,2,2
+315,"steady, beside our 31",,"steady, set beside one that rose",13.758,2004-01-30,2021-11-20,524,-0.454,-0.421,-0.424,-0.424,2,2
+316,"steady, beside our 31",,"steady, set beside one that fell",13.937,2003-03-11,2021-11-04,84,-0.157,0.124,0.111,0.130,2,2
+317,nearer,SDSS J111612.01+004708.5,fell,13.521,2001-03-16,2022-04-08,,0.047,-0.112,-0.049,-0.235,2,1
+318,our 31,SDSS J113043.11+104329.5,fell,11.739,2003-05-22,2022-05-01,,-1.239,1.000,1.195,1.180,2,2
+319,"steady, beside published, second half",,"steady, set beside one that fell",13.934,2005-06-12,2022-06-14,21,0.014,-0.047,-0.095,-0.055,3,3
+320,"steady, beside published, first half",,"steady, set beside one that fell",13.259,2003-05-06,2022-05-14,528,0.090,-0.155,-0.181,-0.158,3,2
+321,"steady, beside our 31",,"steady, set beside one that fell",12.178,2001-05-28,2022-04-18,318,0.277,-0.339,-0.342,-0.339,2,2
+322,"published, first half",,rose,13.267,2011-01-11,2022-01-23,,0.463,0.529,0.556,0.528,2,2
+323,not counted,SDSS J085850.52+491438.4,fell,13.591,2001-12-11,2021-10-23,,-0.475,0.410,0.409,0.407,2,3
+324,"published, first half",,fell,12.945,2005-03-04,2022-04-15,,-0.593,0.531,0.524,0.532,2,2
+325,"steady, beside our 31",,"steady, set beside one that fell",13.669,2002-09-07,2021-10-05,253,0.283,-0.349,-0.389,-0.351,2,2
+326,"published, second half",,fell,13.236,2004-02-20,2022-01-21,,-0.539,0.474,0.500,0.474,2,2
+327,"steady, beside our 31",,"steady, set beside one that fell",13.04,2006-01-28,2022-03-04,422,0.115,-0.181,-0.190,-0.183,2,2
+328,nearer,SDSS J093344.47+054830.8,rose,14.448,2003-01-05,2022-04-05,,-0.049,-0.016,-0.066,-0.020,2,3
+329,"steady, beside nearer",,"steady, set beside one that rose",12.203,2005-12-22,2021-10-22,108,0.166,0.227,0.212,0.227,2,3
+330,"steady, beside published, first half",,"steady, set beside one that rose",13.676,2014-09-28,2021-11-04,251,-0.378,-0.312,-0.329,-0.312,2,3
+331,"steady, beside published, second half",,"steady, set beside one that rose",14.192,2001-03-26,2021-12-19,64,-0.034,-0.001,0.013,0.002,2,2
+332,"steady, beside nearer",,"steady, set beside one that fell",13.746,2002-05-11,2022-05-11,61,-0.123,0.091,0.051,0.102,2,2
+333,"steady, beside published, second half",,"steady, set beside one that fell",11.345,2004-04-24,2022-05-30,349,0.027,-0.088,-0.098,-0.087,3,3
+334,"steady, beside our 31",,"steady, set beside one that fell",14.077,2003-01-02,2021-12-20,423,-0.106,0.073,0.052,0.072,2,2
+335,"steady, beside published, first half",,"steady, set beside one that rose",13.085,2008-05-05,2022-05-08,322,0.023,0.089,0.091,0.088,2,2
+336,"steady, beside published, second half",,"steady, set beside one that fell",12.545,2008-04-11,2021-07-07,491,-0.197,0.136,0.134,0.136,2,3
+337,"steady, beside published, first half",,"steady, set beside one that fell",14.239,2018-11-08,2021-11-30,411,-0.218,0.185,0.167,0.205,2,3
+338,"steady, beside published, first half",,"steady, set beside one that fell",13.187,2000-03-10,2022-02-06,457,-0.369,0.303,0.295,0.324,3,2
+339,"steady, beside our 31",,"steady, set beside one that fell",13.743,2002-05-19,2022-03-18,31,0.105,-0.138,-0.130,-0.132,2,2
+340,"steady, beside our 31",,"steady, set beside one that fell",14.223,2003-03-27,2022-02-19,508,-0.033,-0.000,-0.085,-0.001,2,2
+341,"steady, beside published, second half",,"steady, set beside one that fell",13.673,2001-08-22,2021-10-30,216,-0.030,-0.036,-0.053,-0.048,2,3
+342,"steady, beside published, second half",,"steady, set beside one that fell",13.7,2004-03-24,2022-06-08,310,0.173,-0.206,-0.185,-0.195,2,2
+343,our 31,SDSS J105202.53+100021.3,fell,13.153,2008-02-02,2021-12-01,,-0.813,0.748,0.741,0.753,2,3
+344,"steady, beside published, second half",,"steady, set beside one that fell",12.968,2003-03-09,2021-12-09,259,-0.010,-0.051,-0.053,-0.051,2,2
+345,"steady, beside our 31",,"steady, set beside one that fell",13.857,2001-10-26,2021-12-20,498,0.008,-0.041,-0.002,-0.000,2,2
+346,"steady, beside published, second half",,"steady, set beside one that fell",13.495,2015-10-16,2021-11-05,245,-0.501,0.435,0.437,0.439,3,2
+347,"steady, beside published, second half",,"steady, set beside one that fell",14.306,2005-04-15,2021-06-13,21,0.091,-0.124,-0.113,-0.124,2,2
+348,"steady, beside our 31",,"steady, set beside one that rose",13.59,2006-02-26,2021-07-06,233,-0.119,-0.054,-0.036,-0.054,2,3
+349,"published, second half",,fell,11.333,2004-04-22,2022-01-24,,-0.274,0.212,0.216,0.213,2,2
+350,"steady, beside our 31",,"steady, set beside one that fell",12.963,2005-03-31,2022-04-28,343,-0.260,0.199,0.184,0.199,2,3
+351,"steady, beside published, first half",,"steady, set beside one that fell",12.419,2003-01-03,2022-05-07,493,-0.548,0.486,0.479,0.483,2,3
+352,"steady, beside published, first half",,"steady, set beside one that fell",12.388,2004-02-27,2022-01-24,479,-1.159,1.000,1.095,1.099,2,2
+353,"steady, beside nearer",,"steady, set beside one that fell",13.129,2003-01-06,2021-11-13,61,-0.012,-0.053,-0.060,-0.052,2,2
+354,"steady, beside our 31",,"steady, set beside one that fell",12.893,2006-05-19,2021-06-05,343,-0.003,-0.058,-0.060,-0.058,2,2
+355,"steady, beside our 31",,"steady, set beside one that fell",13.847,2006-04-28,2022-03-15,174,0.119,-0.152,-0.166,-0.147,2,2
+356,"published, first half",,fell,13.036,2003-05-27,2021-06-19,,-0.465,0.399,0.380,0.400,2,2
+357,"steady, beside nearer",,"steady, set beside one that fell",12.024,2002-04-12,2022-04-01,89,-0.059,-0.002,-0.012,-0.005,2,2
+358,our 31,SDSS J040226.72-062902.5,rose,13.182,2000-12-24,2022-01-26,,0.196,0.262,0.277,0.263,2,2
+359,"steady, beside our 31",,"steady, set beside one that fell",14.21,2004-03-26,2021-06-10,253,-0.194,0.161,0.100,0.183,2,3
+360,"steady, beside published, second half",,"steady, set beside one that fell",12.053,2003-04-28,2022-04-06,235,-0.074,0.012,0.002,0.012,2,3
+361,"steady, beside published, first half",,"steady, set beside one that rose",14.061,2012-03-27,2022-01-26,273,0.036,0.069,0.116,0.066,2,2
+362,"steady, beside published, second half",,"steady, set beside one that rose",12.514,2018-11-15,2021-10-14,529,0.302,0.363,0.366,0.362,3,2
+363,"steady, beside our 31",,"steady, set beside one that fell",11.815,2003-05-06,2022-05-13,318,-0.005,-0.056,-0.053,-0.055,3,2
+364,"published, first half",,rose,13.799,2005-04-07,2022-03-28,,1.481,1.000,1.520,1.509,2,2
+365,not counted,SDSS J150439.80+000903.6,fell,13.712,2000-03-11,2022-02-10,,-0.400,0.367,0.409,0.389,2,2
+366,not counted,SDSS J094335.62-004322.0,fell,13.085,2000-02-28,2022-03-12,,-0.819,0.754,0.742,0.754,2,2
+367,"published, second half",,fell,11.66,2003-06-02,2021-06-21,,-1.014,0.952,0.957,0.951,2,2
+368,"steady, beside published, first half",,"steady, set beside one that fell",13.549,2003-03-27,2022-02-19,401,-0.354,0.288,0.235,0.287,2,2
+369,"steady, beside published, first half",,"steady, set beside one that fell",13.037,2002-04-11,2022-01-26,479,-0.063,-0.003,0.008,-0.002,2,2
+370,"steady, beside nearer",,"steady, set beside one that rose",14.374,2005-04-09,2022-02-20,328,-0.039,-0.006,-0.017,-0.034,2,2
+371,"published, first half",,rose,14.06,2000-02-28,2022-01-15,,0.446,0.479,0.492,0.482,2,1
+372,"published, first half",,fell,12.974,2002-03-04,2022-05-10,,-0.553,0.492,0.490,0.494,2,2
+373,"steady, beside published, first half",,"steady, set beside one that rose",14.238,2000-09-05,2021-09-24,371,0.009,0.042,0.000,0.036,2,2
+374,"steady, beside published, second half",,"steady, set beside one that fell",13.437,2004-04-20,2022-04-03,326,0.007,-0.073,-0.076,-0.072,2,2
+375,"steady, beside nearer",,"steady, set beside one that rose",12.737,2002-12-28,2022-02-03,151,-0.248,-0.187,-0.195,-0.187,2,2
+376,"steady, beside published, second half",,"steady, set beside one that fell",11.797,2004-02-28,2022-01-24,215,-0.121,0.060,0.058,0.059,2,2
+377,not counted,SDSS J145836.45+011939.1,fell,12.794,2001-04-30,2022-03-07,,-0.886,0.825,0.839,0.835,2,2
+378,"steady, beside published, first half",,"steady, set beside one that fell",12.759,2001-09-24,2021-06-19,356,0.094,-0.156,-0.146,-0.155,2,2
+379,nearer,SDSS J104320.70+300522.3,fell,12.939,2005-01-13,2022-02-22,,-0.449,0.388,0.380,0.402,2,2
+380,nearer,SDSS J101906.49-002123.4,fell,13.244,2000-12-01,2022-01-26,,-0.266,0.201,0.182,0.209,2,2
+381,"steady, beside our 31",,"steady, set beside one that fell",13.414,2005-05-11,2022-05-09,68,-0.277,0.211,0.216,0.212,3,2
+382,"steady, beside our 31",,"steady, set beside one that fell",13.731,2003-05-22,2021-04-02,140,0.088,-0.121,-0.083,-0.116,2,3
+383,"steady, beside our 31",,"steady, set beside one that fell",13.46,2000-08-27,2021-10-10,221,-0.240,0.175,0.114,0.170,2,2
+384,not counted,SDSS J022505.36+000540.6,rose,13.324,2000-11-28,2022-01-21,,-0.299,-0.234,-0.252,-0.254,3,2
+385,"steady, beside our 31",,"steady, set beside one that fell",12.684,2004-03-17,2022-01-05,237,-0.013,-0.048,-0.046,-0.049,2,2
+386,"steady, beside published, second half",,"steady, set beside one that rose",12.798,2018-11-09,2021-11-06,529,-0.218,-0.157,-0.165,-0.157,3,2
+387,not counted,SDSS J151605.12+410224.6,fell,14.371,2003-04-07,2022-05-14,,-0.381,0.348,0.356,0.351,3,2
+388,"steady, beside published, second half",,"steady, set beside one that fell",12.146,2005-03-07,2021-05-16,367,-0.363,0.302,0.283,0.302,2,2
+389,"steady, beside published, second half",,"steady, set beside one that rose",14.142,2004-03-20,2021-12-02,219,-0.019,0.014,-0.018,0.010,3,3
+390,"steady, beside published, second half",,"steady, set beside one that fell",13.237,2005-05-08,2021-06-11,510,-0.051,-0.015,-0.015,-0.014,2,2
+391,"steady, beside our 31",,"steady, set beside one that fell",13.289,2005-07-04,2022-04-03,68,0.210,-0.276,-0.243,-0.272,3,2
+392,"steady, beside our 31",,"steady, set beside one that rose",13.422,2000-02-10,2022-03-08,358,0.070,0.136,0.138,0.123,2,2
+393,"steady, beside published, second half",,"steady, set beside one that rose",12.605,2018-10-28,2021-10-09,529,-0.253,-0.191,-0.213,-0.190,2,3
+394,"steady, beside published, first half",,"steady, set beside one that fell",12.16,2005-12-10,2022-03-04,433,-0.449,0.387,0.382,0.389,2,2
+395,"steady, beside our 31",,"steady, set beside one that rose",14.003,2010-03-23,2021-10-24,233,0.257,0.290,0.275,0.285,2,2
+396,"steady, beside our 31",,"steady, set beside one that fell",13.647,2006-01-27,2022-04-03,343,-0.221,0.155,0.186,0.157,2,2
+397,"steady, beside published, first half",,"steady, set beside one that fell",14.327,2006-04-20,2022-02-22,45,-0.187,0.154,0.178,0.191,2,2
+398,"steady, beside our 31",,"steady, set beside one that rose",13.868,2005-04-04,2022-02-19,524,0.212,0.245,0.198,0.241,2,2
+399,"steady, beside our 31",,"steady, set beside one that fell",13.655,2000-09-24,2021-12-21,68,0.020,-0.085,-0.084,-0.076,2,3
+400,"steady, beside published, first half",,"steady, set beside one that fell",13.537,2000-05-25,2022-03-13,167,0.187,-0.253,-0.255,-0.289,2,2
+401,"published, first half",,fell,13.561,2005-04-14,2022-03-22,,0.230,-0.295,-0.288,-0.292,2,2
+402,"steady, beside published, first half",,"steady, set beside one that fell",13.119,2001-09-24,2021-10-29,49,0.215,-0.281,-0.302,-0.276,2,2
+403,"steady, beside published, first half",,"steady, set beside one that fell",13.561,2005-04-14,2022-02-20,45,-0.193,0.128,0.141,0.129,2,2
+404,"steady, beside our 31",,"steady, set beside one that fell",14.293,2003-03-27,2022-05-12,31,-0.303,0.270,0.277,0.287,2,3
+405,"steady, beside nearer",,"steady, set beside one that fell",13.665,2000-12-24,2022-01-09,61,-0.044,-0.022,-0.012,-0.003,2,3
+406,"steady, beside published, first half",,"steady, set beside one that fell",12.626,2002-04-09,2022-05-07,412,-0.137,0.075,0.065,0.075,2,3
+407,"steady, beside our 31",,"steady, set beside one that fell",13.294,2002-05-16,2021-06-29,68,-0.059,-0.007,-0.018,-0.013,2,3
+408,"steady, beside published, second half",,"steady, set beside one that rose",13.723,2000-09-29,2021-09-28,62,-0.110,-0.077,-0.094,-0.083,3,2
+409,nearer,SDSS J090028.53+060842.5,fell,13.606,2003-02-04,2022-03-22,,-0.454,0.389,0.355,0.385,2,3
+410,"steady, beside published, first half",,"steady, set beside one that fell",12.495,2005-12-10,2022-04-27,324,-0.109,0.047,0.053,0.046,2,3
+411,"published, first half",,fell,14.041,2016-09-23,2021-06-13,,-0.661,0.628,0.576,0.638,2,2
+412,"published, first half",,fell,12.84,2002-10-31,2022-01-23,,-0.594,0.533,0.512,0.528,2,2
+413,"steady, beside published, second half",,"steady, set beside one that fell",12.661,2006-02-28,2021-11-30,220,0.091,-0.152,-0.151,-0.150,2,2
+414,"steady, beside published, first half",,"steady, set beside one that fell",12.588,2003-01-06,2021-11-18,528,0.054,-0.115,-0.116,-0.121,2,2
+415,"steady, beside our 31",,"steady, set beside one that fell",13.193,2000-05-31,2021-10-16,36,0.152,-0.217,-0.237,-0.218,3,2
+416,"steady, beside published, first half",,"steady, set beside one that rose",13.638,2015-09-17,2021-10-27,288,0.200,0.265,0.288,0.260,2,2
+417,"steady, beside published, first half",,"steady, set beside one that fell",12.328,2001-12-23,2021-11-15,493,-0.371,0.310,0.293,0.308,2,3
+418,"steady, beside published, first half",,"steady, set beside one that fell",13.261,2007-03-21,2022-04-10,306,-0.046,-0.020,-0.045,-0.018,3,2
+419,"steady, beside published, second half",,"steady, set beside one that rose",14.275,2004-05-18,2022-01-24,219,0.028,0.061,0.001,0.056,3,2
+420,"steady, beside nearer",,"steady, set beside one that fell",14.123,2004-02-19,2022-03-19,296,-0.105,0.072,-0.013,0.074,2,2
+421,"steady, beside our 31",,"steady, set beside one that fell",14.333,2001-03-26,2022-01-28,423,0.040,-0.073,-0.032,-0.078,3,2
+422,our 31,SDSS J145301.70+422127.7,fell,13.224,2003-04-05,2022-06-08,,-0.916,0.850,0.838,0.842,3,3
+423,our 31,SDSS J112023.83+003921.1,fell,14.404,2000-03-09,2022-02-03,,-0.858,0.825,,0.831,2,1
+424,"steady, beside published, first half",,"steady, set beside one that rose",11.537,2003-12-22,2022-02-19,142,-0.377,-0.316,-0.307,-0.316,2,2
+425,"steady, beside our 31",,"steady, set beside one that rose",13.498,2006-11-17,2021-10-12,233,-0.317,-0.252,-0.237,-0.253,2,3
+426,"steady, beside nearer",,"steady, set beside one that fell",12.771,2005-12-05,2021-10-20,379,-0.055,-0.007,0.009,0.089,0,3
+427,"steady, beside published, second half",,"steady, set beside one that fell",12.653,2004-03-27,2022-04-22,88,-0.127,0.066,0.070,0.061,2,2
+428,"steady, beside published, second half",,"steady, set beside one that fell",13.285,2001-11-22,2021-10-17,510,-0.094,0.029,0.028,0.028,2,2
+429,"published, first half",,fell,12.324,2001-03-24,2022-02-06,,-0.302,0.241,0.225,0.241,2,2
+430,"steady, beside published, first half",,"steady, set beside one that rose",14.264,2001-03-31,2022-05-01,371,-0.293,-0.261,-0.213,-0.293,2,3
+431,"steady, beside published, first half",,"steady, set beside one that fell",12.398,2005-05-03,2022-05-11,412,-0.171,0.110,0.114,0.110,2,2
+432,"published, first half",,rose,13.339,2011-06-07,2022-04-03,,0.782,0.848,0.834,0.848,2,2
+433,"published, first half",,fell,11.877,2005-04-12,2022-04-26,,-0.946,0.885,0.894,0.886,2,2
+434,"steady, beside published, second half",,"steady, set beside one that rose",12.604,2001-11-21,2021-11-11,107,-0.136,-0.074,-0.081,-0.074,2,3
+435,"steady, beside published, second half",,"steady, set beside one that rose",12.267,2006-03-21,2022-06-08,472,-0.299,-0.237,-0.239,-0.239,3,3
+436,"steady, beside nearer",,"steady, set beside one that rose",14.3,2002-04-14,2021-06-13,43,-0.041,-0.008,-0.024,-0.020,3,3
+437,nearer,SDSS J210622.99+105606.5,fell,13.619,2002-09-03,2021-10-21,,-0.081,0.015,0.012,0.013,2,3
+438,nearer,SDSS J141237.44+074425.2,fell,14.469,2006-02-27,2022-05-10,,0.072,-0.105,-0.100,-0.101,3,2
+439,"steady, beside our 31",,"steady, set beside one that fell",13.675,2000-09-04,2021-09-28,140,0.092,-0.158,-0.150,-0.144,2,2
+440,"steady, beside published, first half",,"steady, set beside one that fell",12.685,2001-01-04,2022-01-26,209,0.179,-0.240,-0.205,-0.240,2,2
+441,"steady, beside our 31",,"steady, set beside one that fell",13.601,2004-08-10,2022-05-13,221,0.102,-0.168,-0.186,-0.167,2,2
+442,"steady, beside our 31",,"steady, set beside one that fell",11.869,2001-11-19,2022-03-27,12,-0.263,0.202,0.199,0.198,2,3
+443,"steady, beside our 31",,"steady, set beside one that fell",13.911,2003-06-24,2022-03-18,181,0.060,-0.093,-0.083,-0.079,2,2
+444,"steady, beside our 31",,"steady, set beside one that fell",14.168,2004-06-18,2022-04-02,31,-0.041,0.008,-0.006,0.012,2,2
+445,not counted,SDSS J122929.83+621655.5,fell,13.486,2002-04-06,2021-04-15,,0.120,-0.185,-0.195,-0.181,2,3
+446,"steady, beside nearer",,"steady, set beside one that rose",12.211,2007-04-22,2022-01-26,108,-0.740,-0.679,-0.700,-0.680,2,1
+447,"steady, beside published, second half",,"steady, set beside one that fell",12.828,2001-12-09,2021-11-09,216,-0.112,0.050,0.065,0.054,2,3
+448,"steady, beside our 31",,"steady, set beside one that rose",13.838,2002-04-02,2022-04-09,114,-0.991,-0.958,-0.891,-0.975,2,3
+449,"steady, beside our 31",,"steady, set beside one that fell",12.19,2010-02-19,2021-06-07,189,-0.145,0.083,0.080,0.101,2,3
+450,"steady, beside our 31",,"steady, set beside one that fell",12.118,2000-05-09,2022-03-08,12,0.115,-0.177,-0.167,-0.174,2,2
+451,"steady, beside published, first half",,"steady, set beside one that rose",13.781,2016-10-11,2021-11-26,273,-0.353,-0.320,-0.277,-0.328,3,2
+452,"steady, beside published, first half",,"steady, set beside one that fell",13.424,2012-10-14,2022-02-02,477,-0.143,0.077,0.053,0.074,3,2
+453,"steady, beside published, first half",,"steady, set beside one that fell",13.94,2012-03-04,2022-05-17,115,-0.079,0.046,0.061,0.075,3,2
+454,"steady, beside published, first half",,"steady, set beside one that fell",13.381,2008-04-14,2022-06-04,401,,,,,,
+455,"steady, beside our 31",,"steady, set beside one that fell",14.472,2004-04-17,2022-05-13,84,0.521,-0.554,-0.474,-0.543,3,3
+456,"steady, beside published, second half",,"steady, set beside one that fell",12.702,2003-03-27,2021-06-21,259,0.199,-0.260,-0.262,-0.250,2,2
+457,"published, first half",,fell,13.165,2001-12-09,2022-03-08,,-0.481,0.416,0.404,0.415,2,2
+458,"steady, beside nearer",,"steady, set beside one that fell",11.778,2002-09-07,2021-10-03,89,-0.163,0.101,0.102,0.103,2,2
+459,"steady, beside nearer",,"steady, set beside one that fell",13.841,2004-06-15,2022-05-09,437,-0.089,0.056,0.050,0.061,3,2
+460,"steady, beside our 31",,"steady, set beside one that fell",13.407,2000-04-28,2022-03-30,69,0.180,-0.245,-0.257,-0.240,3,2
+461,"steady, beside published, first half",,"steady, set beside one that fell",13.596,2002-03-04,2022-05-11,167,-0.312,0.246,0.216,0.248,2,2
+462,"steady, beside published, first half",,"steady, set beside one that fell",12.203,2002-03-06,2021-11-18,429,-0.042,-0.020,-0.038,-0.020,2,2
+463,nearer,SDSS J143207.06+470034.9,fell,13.519,2005-04-01,2022-05-13,,-0.252,0.187,0.177,0.184,2,3
+464,"steady, beside our 31",,"steady, set beside one that fell",12.778,2004-03-20,2022-01-05,237,-0.005,-0.056,-0.054,-0.058,2,2
+465,"steady, beside our 31",,"steady, set beside one that fell",13.193,2002-01-22,2022-05-01,69,-0.415,0.350,0.327,0.345,2,2
+466,"steady, beside published, second half",,"steady, set beside one that fell",13.783,2002-01-12,2022-03-05,179,0.044,-0.077,-0.135,-0.070,2,2
+467,"steady, beside published, second half",,"steady, set beside one that rose",13.63,2001-03-26,2022-03-14,62,0.338,0.403,0.431,0.400,2,2
+468,not counted,SDSS J123153.19+611858.2,fell,13.526,2002-05-07,2021-04-27,,-0.706,0.640,0.620,0.659,2,3
+469,"steady, beside published, second half",,"steady, set beside one that fell",12.163,2002-04-12,2022-02-19,235,-0.363,0.301,0.304,0.301,2,2
+470,"steady, beside our 31",,"steady, set beside one that fell",13.9,2002-03-20,2021-06-22,498,-0.135,0.102,0.120,0.106,3,3
+471,"steady, beside published, second half",,"steady, set beside one that fell",12.972,2002-02-14,2022-03-17,216,-0.015,-0.046,-0.062,-0.046,2,3
+472,"published, second half",,rose,12.293,2008-03-28,2022-03-23,,0.277,0.338,0.327,0.336,2,2
+473,"steady, beside our 31",,"steady, set beside one that rose",13.629,2007-05-19,2021-06-29,208,0.216,0.282,0.247,0.282,2,3
+474,"steady, beside nearer",,"steady, set beside one that fell",13.9,2001-04-18,2022-02-11,317,0.162,-0.195,-0.186,-0.230,2,2
+475,"steady, beside our 31",,"steady, set beside one that rose",13.421,2006-02-20,2022-02-22,144,-0.138,-0.073,-0.059,-0.081,2,2
+476,"steady, beside published, second half",,"steady, set beside one that fell",12.359,2003-03-05,2022-05-15,215,-0.032,-0.030,-0.024,-0.026,3,3
+477,"published, first half",,fell,13.413,2010-10-31,2021-10-03,,-0.406,0.340,0.329,0.360,2,2
+478,"steady, beside our 31",,"steady, set beside one that rose",13.257,2005-06-10,2021-11-28,144,-0.071,-0.005,0.018,-0.006,3,2
+479,"published, first half",,fell,12.851,2001-12-10,2022-03-19,,0.015,-0.076,-0.083,-0.083,2,3
+480,"steady, beside our 31",,"steady, set beside one that rose",13.088,2001-01-01,2022-02-03,114,-0.247,-0.181,-0.208,-0.180,2,2
+481,"steady, beside our 31",,"steady, set beside one that fell",13.49,2001-05-28,2022-05-11,31,-0.279,0.214,0.205,0.225,2,2
+482,nearer,SDSS J144353.23+473952.3,fell,13.722,2005-04-04,2021-05-22,,-1.121,1.000,1.010,1.093,2,3
+483,"steady, beside published, first half",,"steady, set beside one that fell",13.175,2013-03-11,2021-10-24,141,-0.313,0.247,0.235,0.247,2,2
+484,"steady, beside our 31",,"steady, set beside one that fell",12.642,2014-10-16,2021-11-05,189,0.041,-0.103,-0.112,-0.102,2,2
+485,"steady, beside our 31",,"steady, set beside one that rose",13.359,2006-05-30,2021-05-22,233,0.075,0.140,0.122,0.136,3,2
+486,"steady, beside published, first half",,"steady, set beside one that fell",14.238,2011-07-08,2022-02-18,115,0.115,-0.148,-0.160,-0.140,3,2
+487,"steady, beside our 31",,"steady, set beside one that fell",13.073,2002-04-16,2022-05-06,69,-0.013,-0.052,-0.064,-0.071,2,2
+488,"steady, beside our 31",,"steady, set beside one that fell",13.953,2003-03-11,2022-02-22,181,0.149,-0.182,-0.141,-0.178,2,3
+489,"steady, beside nearer",,"steady, set beside one that fell",14.012,2007-05-19,2021-07-06,482,0.152,-0.185,-0.137,-0.180,2,3
+490,"steady, beside published, first half",,"steady, set beside one that rose",14.203,2014-01-01,2022-04-18,273,0.066,0.099,0.122,0.095,2,3
+491,"published, second half",,fell,12.279,2007-04-17,2022-01-03,,-0.916,0.854,0.828,0.852,2,2
+492,"steady, beside published, first half",,"steady, set beside one that fell",13.103,2001-09-25,2022-06-06,372,-0.014,-0.052,-0.020,-0.050,2,2
+493,"published, first half",,fell,12.639,2001-03-20,2022-01-21,,-0.920,0.858,0.839,0.859,2,2
+494,"steady, beside published, first half",,"steady, set beside one that fell",12.493,2007-12-30,2021-10-30,141,0.294,-0.356,-0.341,-0.355,2,2
+495,not counted,SDSS J161717.73+210226.0,fell,13.476,2005-07-15,2022-05-13,,-0.397,0.332,0.338,0.328,2,2
+496,"steady, beside our 31",,"steady, set beside one that fell",14.084,2005-05-03,2022-03-10,508,-0.001,-0.032,-0.038,-0.040,2,2
+497,"steady, beside our 31",,"steady, set beside one that fell",13.582,2002-01-22,2022-02-18,84,-0.169,0.104,0.091,0.105,2,2
+498,our 31,SDSS J170046.94+622056.3,fell,14.012,2000-05-28,2021-10-16,,-0.308,0.275,0.267,0.284,3,2
+499,"steady, beside nearer",,"steady, set beside one that fell",13.388,2003-05-07,2021-06-19,482,-0.434,0.369,0.359,0.367,3,3
+500,"steady, beside our 31",,"steady, set beside one that fell",13.586,2001-08-19,2021-09-24,221,-0.055,-0.010,-0.035,-0.044,2,2
+501,"published, first half",,fell,12.523,2006-05-31,2022-05-18,,-0.151,0.089,0.101,0.093,2,2
+502,"steady, beside our 31",,"steady, set beside one that rose",13.358,2004-02-18,2022-03-19,114,0.181,0.246,0.262,0.253,2,2
+503,"steady, beside our 31",,"steady, set beside one that rose",13.961,2004-06-19,2021-06-20,278,0.225,0.258,0.239,0.254,2,2
+504,"steady, beside published, first half",,"steady, set beside one that fell",12.136,2004-02-28,2022-04-25,501,0.075,-0.136,-0.129,-0.137,2,3
+505,"steady, beside published, second half",,"steady, set beside one that fell",13.737,2003-01-24,2022-03-06,81,-0.012,-0.021,-0.007,-0.018,2,3
+506,"steady, beside nearer",,"steady, set beside one that fell",12.555,2003-04-30,2022-02-19,15,-0.040,-0.021,-0.044,-0.021,2,2
+507,"published, second half",,fell,13.905,2016-01-03,2022-01-22,,-0.249,0.216,0.185,0.221,2,2
+508,our 31,SDSS J134216.08+320635.6,fell,14.325,2005-05-13,2022-02-22,,-0.162,0.129,0.173,0.142,2,2
+509,"steady, beside our 31",,"steady, set beside one that fell",13.209,2004-11-09,2022-01-21,277,-0.058,-0.008,0.001,-0.008,2,2
+510,"published, second half",,fell,13.327,2003-09-03,2021-05-24,,-0.344,0.279,0.265,0.280,2,2
+511,"steady, beside published, second half",,"steady, set beside one that fell",13.752,2003-04-05,2022-06-08,310,-0.043,0.010,0.034,0.016,3,3
+512,"published, second half",,rose,14.157,2018-09-30,2021-06-21,,0.328,0.361,0.346,0.359,2,2
+513,"steady, beside our 31",,"steady, set beside one that fell",13.726,2000-03-11,2022-02-10,84,-0.083,0.050,0.057,0.087,2,2
+514,"steady, beside nearer",,"steady, set beside one that fell",13.699,2001-04-18,2021-07-08,437,0.522,-0.555,-0.556,-0.555,2,3
+515,"steady, beside our 31",,"steady, set beside one that fell",12.529,2002-05-04,2022-03-16,12,-0.367,0.306,0.294,0.302,2,2
+516,"steady, beside our 31",,"steady, set beside one that fell",13.215,2004-03-20,2022-02-20,422,-0.277,0.211,0.261,0.213,2,2
+517,"steady, beside published, first half",,"steady, set beside one that fell",12.923,2003-07-02,2021-06-20,49,-0.215,0.153,0.143,0.152,2,2
+518,"steady, beside our 31",,"steady, set beside one that fell",12.133,2003-07-03,2022-04-03,318,0.076,-0.137,-0.135,-0.136,3,2
+519,"steady, beside nearer",,"steady, set beside one that rose",13.987,2008-05-03,2022-06-13,72,0.059,0.092,0.086,0.088,2,2
+520,"steady, beside published, second half",,"steady, set beside one that fell",13.849,2002-04-11,2021-12-09,263,-0.109,0.076,0.085,0.088,2,3
+521,"steady, beside published, second half",,"steady, set beside one that rose",12.815,2003-11-22,2021-10-02,107,-0.054,0.007,-0.001,0.010,2,2
+522,"steady, beside published, second half",,"steady, set beside one that rose",13.757,2002-06-01,2022-05-23,214,0.451,0.484,0.474,0.477,2,3
+523,"steady, beside our 31",,"steady, set beside one that fell",14.447,2000-02-04,2022-03-31,423,-0.100,0.067,0.045,0.093,2,2
+524,our 31,SDSS J114513.87+041709.2,rose,14.168,2002-04-09,2022-05-06,,0.321,0.354,0.332,0.349,2,3
+525,"steady, beside our 31",,"steady, set beside one that fell",11.609,2002-07-13,2022-06-08,318,0.189,-0.251,-0.245,-0.251,2,2
+526,"steady, beside our 31",,"steady, set beside one that fell",13.394,2000-08-27,2021-10-02,253,-0.220,0.155,0.137,0.158,2,2
+527,"steady, beside our 31",,"steady, set beside one that fell",13.424,2001-04-29,2022-03-05,174,-0.187,0.121,0.116,0.120,3,2
+528,"published, first half",,fell,13.016,2004-04-17,2022-04-22,,-0.545,0.479,0.449,0.479,2,3
+529,"published, second half",,rose,12.588,2015-12-05,2021-10-16,,0.850,0.911,0.916,0.909,2,2
+530,not counted,SDSS J145635.59+000733.6,fell,13.207,2000-05-02,2022-02-12,,-0.350,0.285,0.261,0.264,2,2
+531,"steady, beside our 31",,"steady, set beside one that fell",14.347,2002-06-03,2021-05-15,498,-0.088,0.055,0.078,0.059,2,2
