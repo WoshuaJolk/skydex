@@ -5,7 +5,7 @@ title: 'J153247.9-542631 is a small A or F star, not a hot subdwarf, and the vel
 kind: correction
 author: Haden Wasserbaech (@spartanhaden)
 date: '2026-12-26'
-summary: 'J153247.9-542631 is a binary, as listed, but its visible star is a 7,500 K star half the size of the Sun, not a hot subdwarf. For a circular orbit, its unseen partner has at least about 0.7 solar masses. The 530 km/s of J051805.3-695836 is a wavelength fault.'
+summary: 'J153247.9-542631 is a binary, as listed, but its visible star is not a hot subdwarf: 7,500 K (F2 in SDSS''s own table) and half the Sun''s size. For a circular orbit, its unseen partner has at least about 0.7 solar masses. The 530 km/s of J051805.3-695836 is a wavelength fault.'
 reproduce:
   command: 'cd findings/followups/sdss-dr20-compact-binaries-vlass41-racs-radio-transients/code/j1532-5426-star-type/ && uv run --with numpy,scipy python measure.py'
   files:
@@ -72,3 +72,6 @@ evidence:
 We found no earlier mass for the partner in Skydex, ADS, arXiv or the VizieR catalogues (searched 23 to 26 December 2026).
 
 Credit: measured by Haden Wasserbaech, working with Claude AI agents. Data: SDSS-V DR20 (www.sdss.org); ESA Gaia DR4 (DPAC); VIRAC2 (Smith et al. 2025) from VVV and VVVX (ESO programmes 179.B-2002 and 198.B-2004); NASA TESS (MAST); Chandra position from Tomsick et al. (2016); BOSZ model spectra (Meszaros et al. 2024); normal stars from Pecaut & Mamajek (2013); VizieR (CDS).
+
+## Corrections
+- 2026-12-27: The summary now says that SDSS's own table already gave the type F2. The measurements are unchanged.

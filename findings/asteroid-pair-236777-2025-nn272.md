@@ -1,9 +1,9 @@
 ---
 id: asteroid-pair-236777-2025-nn272
 name: 'Asteroid (236777) 2007 PL10 has a faint partner on almost the same orbit, 2025 NN272'
-short_description: Asteroid with a faint partner on nearly the same path; the two may have parted only decades ago
-claim: 'Candidate asteroid pair: the main-belt asteroid (236777) 2007 PL10 and the 2 to 3 magnitudes fainter 2025 NN272 are two bodies on orbits that differ by about 2 m/s (5-95% range 1.4 to 3.1). They moved together 17.3 arcsec apart (26,000 km on the sky) in archive DECam images of 19, 21 and 22 April 2015, and were 149 to 151 arcsec apart (161,000 km) in July 2025. If they come from one body and have not lapped each other since, they parted at one of the moments, one per 4.6-year orbit, when both could be at the same place. Which one is uncertain: with 0.10 arcsec errors on all 2025 positions the best fits are 1985, 1990, 1994 and 1999, and 1967 to 2003 is not excluded; with only the seven positions taken in the same exposures as (236777), 1999 is best.'
-claim_type: candidate asteroid pair, with archive images of the partner
+short_description: 'Two asteroids on nearly the same orbit: 17 arcsec from each other in April 2015, 150 arcsec in July 2025'
+claim: 'The main-belt asteroid (236777) 2007 PL10 and the 2 to 3 magnitudes fainter 2025 NN272 are two bodies on orbits that differ by about 2 m/s (5-95% range 1.4 to 3.1). They moved together 17.3 arcsec apart (26,000 km on the sky) in archive DECam images of 19, 21 and 22 April 2015, and were 149 to 151 arcsec apart (161,000 km) in July 2025. If they come from one body and have not lapped each other since, they parted at one of the moments, one per 4.6-year orbit, when both could be at the same place. Which one is open: 1967 to 2003 is allowed with our standard errors, 1935 to 2008 with larger ones.'
+claim_type: 'measurement: two asteroids on nearly the same orbit, with archive images of the fainter one'
 kind: asteroid pair
 uat:
 - Asteroids
@@ -112,7 +112,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Asteroid (236777) has a faint partner, 2025 NN272, on almost the same path around the Sun. Rubin Observatory discovered it in July 2025, when the two were 161,000 km apart on the sky. In images from April 2015 we found them only 26,000 km apart. If they were once one body, they may have come apart only decades ago.
+Asteroid (236777) has a faint partner, 2025 NN272, on almost the same path around the Sun. Rubin Observatory discovered it in July 2025, when the two were 161,000 km apart on the sky. In images from April 2015 we found them only 26,000 km apart. They may once have been one body that came apart only decades ago, but that is not proven.
 
 ## Introduction
 Some pairs of asteroids were once one body (Pravec et al. 2019). In the pair described in 2022 as the youngest known, (458271) 2010 UM26 and 2010 RN221, the orbits meet around March 2003 at 0.03 m/s or less; a parting as early as the 1960s is possible (Vokrouhlický et al. 2022, A&A 664, L17).
@@ -138,3 +138,6 @@ A common origin is likely, not proven; it rests on how alike the orbits are. Tha
 The best dates need a parting at 1.05 to 1.56 m/s, about the escape speed of (236777) and far faster than in the 2010 UM26 pair. A slower one would favour later dates (0.83 m/s in 2003); 1967 needs 1.95.
 
 The partner has positions from two years only, so the dates depend on the errors assumed for 2025: 0.10 arcsec is our standard; 0.05, with two outlying positions left out, leaves 1990 to 2003, with 1999 best; 0.15 allows 1935 to 2008. The dates also depend on which 2025 positions are trusted: with only the seven taken in the same exposures as (236777), as offsets from it with 0.10 arcsec errors, 1999 is best, 1972 to 2008 is allowed, and the orbits differ by 1.6 m/s (1.1 to 2.7). Images of 2019 and 2024 did not settle a third year.
+
+## Corrections
+- 2026-12-27: The short description no longer says that the two may have parted only decades ago, and the claim no longer lists the best-fitting years, which stay in the Results. That the two were once one body is likely, not proven; when they parted is open. The measurements are unchanged.
