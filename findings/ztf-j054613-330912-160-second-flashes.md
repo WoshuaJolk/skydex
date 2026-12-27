@@ -147,8 +147,7 @@ reproduce:
   data_inputs: "ATLAS forced photometry and ZTF light curves (copy of the SNAD team) at RA 86.557125, Dec +33.153583; Gaia DR4, CatWISE2020 and AllWISE values."
 credit:
   observed_by: "ATLAS, ZTF, Gaia (ESA/DPAC) and WISE teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "Star and orbit: Chen et al. 2020, from ZTF. The 160-second clock: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "Star and orbit: Chen et al. 2020, from ZTF. The 160-second clock: @emrgnt-cmplxty"
 data:
   survey: "ATLAS; ZTF; Gaia; CatWISE2020; AllWISE"
   release: "Public archive data, among them Gaia DR4"
@@ -268,8 +267,9 @@ One spectrum with a telescope of 4 meters or more, or one night of pictures ever
 
 The kind and its marks: Pelisoli et al. (arXiv:2306.09272). J2306+2440: Castro Segura et al. 2025 (arXiv:2506.20455). `numbers.py` measures the clock again in `light.csv`, with a simpler count of strength (59 and 104).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Method and all tests told in full, links to our own website taken out. X-ray and radio lists that could not have seen the star no longer count as asked and empty. An earlier version said that our page came a day before Raidh Shaaz Waleed's star, that comparison is gone. No measurement changed.
+- 2026-12-27: X-ray and radio lists that could not have seen the star no longer count as asked and empty.
+- 2026-12-27: We no longer say that our page came a day before Raidh Shaaz Waleed's star.

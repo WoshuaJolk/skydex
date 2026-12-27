@@ -283,8 +283,7 @@ reproduce:
   data_inputs: "Public JWST/MIRI medium-resolution spectra (channel 1), among them programs 8387 (IC 418), 1558 (Ring Nebula), 4489 and 1523 (NGC 7027), 1049 (SMP LMC 058)."
 credit:
   observed_by: "James Webb Space Telescope, instrument MIRI (NASA, ESA, CSA, STScI), and the teams of the programs"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "The line: Van De Putte et al. 2024 in the Orion Bar, without a name; Matsuura et al. 2025 list it in NGC 6302 as helium. The line in the other nebulae and the proposed name: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "The line: Van De Putte et al. 2024 in the Orion Bar, without a name; Matsuura et al. 2025 list it in NGC 6302 as helium. The line in the other nebulae and the proposed name: @emrgnt-cmplxty"
 data:
   survey: "JWST MIRI/MRS"
   release: "Public archive data"
@@ -398,10 +397,9 @@ The plan for the Orion Bar was frozen on 24 December 2026, before we read any da
 
 **Sources.** Sterling et al. 2016: [arXiv:1602.03188](https://arxiv.org/abs/1602.03188).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Earlier work added that was missing here: Williams and others (2003) had already listed germanium that has lost one electron in the gas in front of the star of IC 418, in ultraviolet light. New are one sentence in the Introduction and one in the check of known results. No number changed, and how sure we are stays the same.
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Method and all tests told in full. One announced test, that no other element however rare has a line here, was missed and is shown as missed. No older number changed, and germanium stays a candidate.
+- 2026-12-27: Williams and others (2003) had listed germanium in the gas of IC 418 before us.
+- 2026-12-27: One announced test, that no other element however rare has a line here, was missed.

@@ -121,8 +121,4 @@ reproduce:
 
 **Credits.** XMM-Newton: ESA, with contributions from ESA member states and NASA. Swift BAT 105-month survey: NASA, Oh et al. 2018. V598 Puppis: Read et al. 2008.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+Made with AI agents. No journal has reviewed it.

@@ -461,4 +461,4 @@ Petz and Kochanek found the stars in pictures of ASAS-SN ([2025a](https://arxiv.
 
 **Credit.** Light curves: Gaia (ESA, DPAC). Infrared light: NEOWISE (NASA/JPL-Caltech).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.

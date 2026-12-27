@@ -199,4 +199,4 @@ We found nobody who had done this test (web, OpenAlex, Skydex, [seti-tools](http
 
 **Credit.** Data: ESA's space telescope Gaia, Data Release 4, processed by the Gaia consortium DPAC.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.

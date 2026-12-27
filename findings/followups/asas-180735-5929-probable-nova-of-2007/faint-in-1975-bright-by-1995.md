@@ -120,4 +120,4 @@ We looked on the web on 27 December 2026 and found no earlier note that this sta
 
 **Credits.** SuperCOSMOS Science Archive (Wide Field Astronomy Unit, Edinburgh; plates of the UK Schmidt and ESO Schmidt telescopes). Gaia: ESA. USNO-B1.0: Monet et al. 2003, through VizieR.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.

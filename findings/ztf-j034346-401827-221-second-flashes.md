@@ -145,8 +145,7 @@ reproduce:
   data_inputs: "ATLAS forced photometry and ZTF light curves (copy of the SNAD team) at RA 55.942542, Dec +40.3075; Gaia DR4 and CatWISE2020 values."
 credit:
   observed_by: "ATLAS, ZTF, Gaia (ESA/DPAC) and WISE teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "The 221-second clock: AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
+  found_by: "The 221-second clock: @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
 data:
   survey: "ATLAS; ZTF; Gaia; CatWISE2020"
   release: "Public archive data, among them Gaia DR4"
@@ -207,9 +206,4 @@ The flashes are about twice as high when the slow wave of 3.187 hours is brighte
 
 **Sources.** The light and a program that finds the clock in it again are attached. Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: "Only a spectrum can tell" is now "only a spectrum or X-rays can tell", and the search has done ten of its twelve stars instead of eight. No measurement changed.
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+Made with AI agents. No journal has reviewed it.

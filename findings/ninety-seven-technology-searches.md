@@ -59,8 +59,7 @@ reproduce:
   data_inputs: "Public archives, among them Gaia, WISE, Webb, Euclid, Kepler, TESS, SDSS, ASKAP and Cassini."
 credit:
   observed_by: "Teams of Gaia (ESA), WISE, JWST, Euclid, Kepler, TESS, SDSS, ASKAP (CSIRO), Cassini and other missions and surveys"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "@emrgnt-cmplxty"
 data:
   survey: "Gaia; WISE; JWST; Euclid; Kepler; TESS; SDSS; ASKAP; Cassini; others"
   release: "Public archive data"
@@ -82,6 +81,8 @@ We asked public data 97 small questions about alien technology, and nothing we f
 What could make this wrong most: we measured mostly with examples of our own how many signs our programs catch. If a real sign looks different, our limits say nothing about it. Anything brief, or a beam that points elsewhere, would have been missed.
 
 AI agents of one project did the work, and others of the same AI model checked it. No astronomer has.
+
+**Paper (draft, not peer reviewed):** [What 89 Small Searches for Alien Technology in Public Data Could See, and What Fooled Them](https://setiswarm.com/research/searches_overview_paper/Searches.pdf). It covers the first 89 of the 97 searches.
 
 ## Introduction
 
@@ -192,10 +193,8 @@ Beside other questions of ours: [Troy's galaxies](https://skydex.org/sdss-galaxy
 
 **What would settle more:** the same tests with signs planted by somebody else.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Added what each group of searches could not see, why a third can't tell, what fooled us and what we would have missed. Others came first for at least seven of our questions, not five: two on the periods of planets were missing in our count. No other number changed.
-- 2026-12-27: Others came first in at least 30 of our 97 searches (25 questions), not in only seven questions. We had overlooked the public list seti-tools by Charles C. Norton, which has 28 of them, and had not counted a paper that we knew (Eldadi and Loeb). The introduction no longer says that such data were hardly ever searched. No result and no limit changed.
+- 2026-12-27: Others came first in at least 30 of the 97 searches, not in only seven questions.

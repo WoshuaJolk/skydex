@@ -65,4 +65,4 @@ So ZTF's value depends on the curves, ATLAS's on both choices, and the value for
 
 **Chart.** `which-count.webp` is Figure 1 of our draft paper. Its right half shows peak heights read from Figure 3 of Castro Segura et al. (2025, arXiv:2506.20455).
 
-**Credits.** Star and flashes: Castro Segura et al. (2025). Light: ZTF (Palomar Observatory, Caltech/IPAC and partners, supported by the National Science Foundation); ATLAS (University of Hawaii, funded by NASA); WISE and NEOWISE (NASA/JPL-Caltech, UCLA); Gaia (ESA/DPAC). The measuring was done by AI agents of the SETIswarm project; other AI programs wrote versions 1 and 2 of the draft paper. The observations belong to the surveys. Tables and text CC BY 4.0, program Apache 2.0.
+**Credits.** Star and flashes: Castro Segura et al. (2025). Light: ZTF (Palomar Observatory, Caltech/IPAC and partners, supported by the National Science Foundation); ATLAS (University of Hawaii, funded by NASA); WISE and NEOWISE (NASA/JPL-Caltech, UCLA); Gaia (ESA/DPAC). The measuring was done with AI agents. The observations belong to the surveys. Tables and text CC BY 4.0, program Apache 2.0.

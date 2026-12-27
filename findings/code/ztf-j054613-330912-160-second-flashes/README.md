@@ -18,4 +18,4 @@
 
 **Chart.** `clock.webp` shows the averages of `clock.csv`.
 
-**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. WISE: NASA/JPL-Caltech, UCLA. The measuring was done by AI agents of SETIswarm. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.
+**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. WISE: NASA/JPL-Caltech, UCLA. The measuring was done with AI agents. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.

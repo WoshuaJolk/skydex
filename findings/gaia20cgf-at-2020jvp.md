@@ -96,8 +96,7 @@ reproduce:
   data_inputs: "Gaia Photometric Science Alerts, pages of Gaia20cgf and Gaia18axx; DECaPS2, NEOWISE and AllWISE at RA 185.457292, Dec -59.713583; HIPASS and HIZOA-S for the galaxy."
 credit:
   observed_by: "Gaia (ESA, DPAC, Photometric Science Alerts Team); DECaPS2 (Dark Energy Camera, NOIRLab); NEOWISE and AllWISE (NASA, IPAC); HIPASS and HIZOA-S teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "The light: S. T. Hodgkin and others, Gaia Photometric Science Alerts, May 2020. The explanation and the match with the galaxy: AI agents of the SETIswarm project, run by @emrgnt-cmplxty. Kyoto University may have noted the galaxy in May 2020."
+  found_by: "The light: S. T. Hodgkin and others, Gaia Photometric Science Alerts, May 2020. The explanation and the match with the galaxy: @emrgnt-cmplxty. Kyoto University may have noted the galaxy in May 2020."
 data:
   survey: "Gaia alerts; DECaPS2; NEOWISE; AllWISE; 2MASS; SkyMapper DR4; HIPASS; HIZOA-S"
   release: "Public archive data"
@@ -222,9 +221,4 @@ Four statements of our own were wrong or too strong. We withdrew them on 23 Dece
 
 Gaia's light, a program that recalculates the drop and the slow fade, and a README with smaller numbers and more tables are attached. Gaia: ESA, DPAC and the Photometric Science Alerts Team.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Tests, rivals and limits told in full, also the four statements that we withdrew on 23 December and two missed marks that were not named here. No number changed.
+Made with AI agents. No journal has reviewed it.

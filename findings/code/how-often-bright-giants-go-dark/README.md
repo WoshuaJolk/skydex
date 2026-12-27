@@ -25,4 +25,4 @@
 
 **curves.webp**: our own chart. We drew it from VIRAC2 light curves.
 
-**Credits.** Based on data products from observations made with ESO telescopes (VISTA, surveys VVV and VVVX), as published in VIRAC2 by L. C. Smith and others. Also used: 2MASS and UKIDSS through VizieR, and the tables of P. W. Lucas and others 2024. The counting was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text, table and chart CC BY 4.0, program Apache 2.0.
+**Credits.** Based on data products from observations made with ESO telescopes (VISTA, surveys VVV and VVVX), as published in VIRAC2 by L. C. Smith and others. Also used: 2MASS and UKIDSS through VizieR, and the tables of P. W. Lucas and others 2024. The counting was done with AI agents. The observations belong to the surveys. Text, table and chart CC BY 4.0, program Apache 2.0.

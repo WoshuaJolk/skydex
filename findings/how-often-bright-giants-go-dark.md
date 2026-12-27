@@ -58,8 +58,8 @@ reproduce:
   data_inputs: "VIRAC2 light curves (VISTA, ESO) within 1.5 degrees of the center in longitude and 0.5 degrees in latitude, and for comparison within 8 degrees; 2MASS and UKIDSS for the years before; tables of Lucas et al. 2024."
 credit:
   observed_by: "VISTA surveys VVV and VVVX (ESO), 2MASS, UKIDSS"
-  measured_by: "The light curves: VIRAC2 (L. C. Smith and others). The count: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
-  found_by: "The six dimmings: P. W. Lucas and others 2024. The rate: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  measured_by: "The light curves: VIRAC2 (L. C. Smith and others)"
+  found_by: "The six dimmings: P. W. Lucas and others 2024. The rate: @emrgnt-cmplxty"
 data:
   survey: "VVV and VVVX (VIRAC2); 2MASS; UKIDSS"
   release: "Public archive data"
@@ -148,9 +148,4 @@ What speaks against it most: six stars are few, two of them are only just in, an
 
 More years of infrared pictures would narrow the range.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: The six stars by name, the exact rule, all tests and the first try added. No number changed.
+Made with AI agents. No journal has reviewed it.

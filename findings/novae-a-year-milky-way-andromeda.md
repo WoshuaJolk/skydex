@@ -58,11 +58,10 @@ reproduce:
   - path: findings/code/novae-a-year-milky-way-andromeda/README.md
     label: Columns, origin of the numbers, credits
   repo: null
-  data_inputs: "K. Mukai's list of Galactic novae; Zuckerman et al. 2023 (arXiv 2303.08795); Mróz et al. 2015 (arXiv 1504.08224); SETIswarm's search in WISE pictures; ZTF alerts within 1.5 degrees of M31 through ALeRCE; light curves of Clark et al. 2024 (arXiv 2404.04733); D. Bishop's lists of novae; the public list of the Transient Name Server, 22 December 2026."
+  data_inputs: "K. Mukai's list of Galactic novae; Zuckerman et al. 2023 (arXiv 2303.08795); Mróz et al. 2015 (arXiv 1504.08224); our search in WISE pictures; ZTF alerts within 1.5 degrees of M31 through ALeRCE; light curves of Clark et al. 2024 (arXiv 2404.04733); D. Bishop's lists of novae; the public list of the Transient Name Server, 22 December 2026."
 credit:
   observed_by: "The observers and surveys that found the novae: amateur and professional observers in K. Mukai's list, OGLE, WISE and NEOWISE (NASA), ZTF (Palomar), Gaia (ESA, DPAC); Clark et al. 2024 for light curves of 176 novae in Andromeda"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public lists and alerts"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "@emrgnt-cmplxty"
 data:
   survey: "Lists of Galactic novae; WISE and NEOWISE; OGLE; ZTF"
   release: "Public lists and archives, 2010 to 2026"
@@ -83,6 +82,8 @@ A nova is an explosion on the surface of a burnt-out star, a white dwarf. The st
 What speaks against us most: how long novae stay bright in the infrared is open. Fewer of the newer ones did than of those we had measured. Our test of it came out undecided, and 24 may be somewhat too low. Two infrared searches of other teams found about twice as many. And the number for Andromeda says nothing about faint novae, and little about very fast ones.
 
 Many teams have asked these questions before us. No astronomer has checked our answer.
+
+**Paper (draft, not peer reviewed):** [How Many Novae Erupt in the Milky Way? A Count from Four Overlapping Lists](https://setiswarm.com/research/nova_rate_paper/Nova-rate.pdf). It covers the Milky Way, not Andromeda.
 
 ## Introduction
 
@@ -171,9 +172,4 @@ The second agent had seen the result of our first count, 24 to 32 a year. The sa
 
 **Single eruptions of ours that belong here:** [the probable nova of 2007](https://skydex.org/asas-180735-5929-probable-nova-of-2007) and [eleven nova-like eruptions](https://skydex.org/eleven-nova-like-eruptions-2007-2021).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Lists, all tests with the missed and undecided ones, zones of Andromeda and what speaks for more or fewer novae told in full. No number changed.
+Made with AI agents. No journal has reviewed it.

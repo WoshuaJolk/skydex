@@ -134,8 +134,8 @@ We found nobody who had asked this about regions of our galaxy (27 December 2026
 
 **Credit.** ESA's Gaia and its consortium DPAC; dust maps by Vergely, Lallement and Cox 2022 and Edenhofer et al. 2024; 2MASS.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Added that in Scorpius alone the errors are too large to show that the lack is gone. With and without the dust map its yellow and orange stars differ by only 1.5 times the error. No number changed.
+- 2026-12-27: In Scorpius alone the errors are too large to show that the lack is gone.

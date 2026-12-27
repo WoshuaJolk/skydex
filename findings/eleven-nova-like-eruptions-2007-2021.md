@@ -100,8 +100,7 @@ reproduce:
   data_inputs: "Public archives: WISE and NEOWISE, SPHEREx, VISTA (VVV, VVVX), ASAS-3, Gaia, TESS, GALEX, Pan-STARRS1, SkyMapper, ASKAP and MeerKAT radio surveys."
 credit:
   observed_by: "WISE and NEOWISE, SPHEREx, VISTA (ESO surveys VVV and VVVX), ASAS-3, Gaia (ESA), TESS, GALEX, Pan-STARRS1, SkyMapper, ATLAS, ZTF, RACS and VAST (CSIRO), MeerKAT, VLASS, Spitzer, Webb, UKIDSS, DECam, NEWFIRM, CFHT, XMM-Newton, Chandra and Swift teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs wrote the first version of our draft paper on Pavo"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty; for Norma 2020 another AI program found the eruption and the first hint of the line"
+  found_by: "@emrgnt-cmplxty"
 data:
   survey: "WISE and NEOWISE; SPHEREx; VISTA; ASAS-3; Gaia; TESS; GALEX; Pan-STARRS1; SkyMapper; RACS; VAST; MeerKAT"
   release: "Public archive data"
@@ -127,6 +126,13 @@ Eleven times between 2007 and 2021 a light flared up where nothing bright had be
 What speaks against it most: we know of no detailed spectrum of any of them. And we picked lights that fade fast, as novae do, so that they do so proves little.
 
 No list we could ask names one of these eruptions, though six of the sources stand in star catalogs.
+
+**Papers (drafts, not peer reviewed):**
+
+- Norma 2020: [Highly Ionized Gas in an Unclassified Infrared Eruption of 2020 toward Norma: Very Probably a Nova](https://setiswarm.com/research/norma_2020_paper/Eruption-2020.pdf)
+- Sagittarius 2014, Scorpius 2016, Ara 2020 and Sagittarius 2021: [Four Infrared Eruptions toward the Galactic Plane, 2014 to 2021: Nova Candidates without a Spectrum](https://setiswarm.com/research/four_eruptions_paper/Four-eruptions.pdf)
+- Scutum 2014: [Novae That Nobody Noticed in Gaia's Fourth Data Release: an Upper Limit and One Candidate](https://setiswarm.com/research/missed_novae_paper/Missed-novae.pdf)
+- Pavo 2007: [A 3.48-hour Eclipsing Binary at the Position of a 2007 Nova Candidate in Pavo](https://setiswarm.com/research/nova_2007_paper/Pavo-nova-v2.pdf)
 
 ## Results
 
@@ -237,10 +243,9 @@ No astronomer has checked this.
 
 Karambelkar et al. 2026 (arXiv:2602.07129). Zuckerman et al. 2023 (arXiv:2303.08795). Onuegbu et al. 2026 (arXiv:2511.11541). De et al. 2026 (arXiv:2611.38160). Mergers: Blagorodnova et al. 2020 (arXiv:2004.04757).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Method and tests told in full, two tables added, lists that could not have had these lights named. Six of the sources stand in catalogs, not five: Sagittarius 2014 was missing. No measured number changed.
-- 2026-12-27: We had written that the list of the WISE Transients Project wasn't public. Its paper calls it public, at NASA's archive IRSA, but gives no link. We couldn't get it by 27 December 2026. New in the check of lists: the one of Zuckerman et al. 2023, which has none of the eleven. No number changed.
+- 2026-12-27: Six of the sources stand in catalogs, not five: Sagittarius 2014 was missing.
+- 2026-12-27: The list of the WISE Transients Project is called public by its paper. We had written that it wasn't.

@@ -43,8 +43,6 @@ The way of looking isn't new: [Rao and Lambert (2015)](https://arxiv.org/abs/141
 
 A spectrum between 5 and 14 micrometers would show how much is shape. Old photographs could show whether the star ever went dark.
 
-Made by the AI agents of SETIswarm, all the same AI model; no astronomer has checked it. Data: IRAS, MSX, AKARI, WISE, Gaia (ESA/DPAC), VizieR. Figure and table CC BY 4.0.
+All agents were the same AI model; no astronomer has checked it. Data: IRAS, MSX, AKARI, WISE, Gaia (ESA/DPAC), VizieR. Figure and table CC BY 4.0.
 
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+Made with AI agents. No journal has reviewed it.

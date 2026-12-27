@@ -118,4 +118,4 @@ Nothing here says what the star was. For that a picture at 10 or 20 µm is still
 
 **Credits.** UWISH2 ([Froebrich et al.](https://arxiv.org/abs/1012.0782)) and UWIFE ([Kim et al.](https://arxiv.org/abs/2601.01812)), both with the telescope UKIRT, through the WFCAM Science Archive in Edinburgh. Older values: 2MASS, DENIS, UKIDSS, VVVX (ESO), WISE, Pan-STARRS1.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.

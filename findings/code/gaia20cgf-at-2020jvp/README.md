@@ -58,4 +58,4 @@ Five of the 40 young stars also had a level part, a drop and later points, but t
 
 **Chart.** `light-curve.webp` is our own. It shows single measurements, the table nightly means, and it ends at day 300.
 
-**Credits.** We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). Gaia20cgf was found by S. T. Hodgkin and others for the Gaia Alerts team (Transient Name Server report 70607, 13 May 2020). The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.
+**Credits.** We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). Gaia20cgf was found by S. T. Hodgkin and others for the Gaia Alerts team (Transient Name Server report 70607, 13 May 2020). The measuring was done with AI agents. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.

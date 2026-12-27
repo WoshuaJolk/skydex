@@ -99,4 +99,4 @@ More on the causes on the page: 18 of the 21 known giants that dim behind their 
 
 **Papers read for the comparison:** Tylenda et al. 2013 (arXiv:1304.1694), Steinmetz et al. 2025 (arXiv:2502.18365), Kamiński and Blagorodnova 2026 (arXiv:2605.17005), Forés-Toribio and Kochanek 2026 (arXiv:2604.05019), Evans et al. 2020 (arXiv:2002.00907), De et al. 2024 (arXiv:2410.14778), Beasor et al. 2026 (arXiv:2601.05317), Gandhi et al. 2012 (arXiv:1204.5745), Clayton 2012 (arXiv:1206.3448), Zijlstra 2006 (astro-ph/0605097), Jiménez-Esteban et al. 2021 (arXiv:2105.05122), Lucas et al. 2024 (arXiv:2401.14471), Kang et al. 2026 (arXiv:2511.22071).
 
-The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys.
+The measuring was done with AI agents. The observations belong to the surveys.

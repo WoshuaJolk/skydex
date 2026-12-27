@@ -48,4 +48,4 @@ We asked within 30 arcseconds (PMN: 90). The nearest source lies 109 to 117 arcs
 
 **Pictures.** `march-2004.webp` and `august-2004.webp` are cut from a figure of our own, made from Spitzer's single images at 24 micrometers. North is up, east is left, 200 arcseconds wide, same brightness scale in both, and everything above 8 megajanskys per steradian looks the same. The circle has a radius of 16 arcseconds. `light.webp` is our own chart.
 
-**Credits.** Spitzer and WISE: NASA, through the NASA/IPAC Infrared Science Archive. The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.
+**Credits.** Spitzer and WISE: NASA, through the NASA/IPAC Infrared Science Archive. The measuring was done with AI agents. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.

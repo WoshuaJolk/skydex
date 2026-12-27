@@ -141,8 +141,8 @@ A new spectrum of each quasar. It shows the line itself.
 
 **Credits.** WISE and NEOWISE: NASA, JPL-Caltech, UCLA, through NASA/IPAC IRSA. Spectra: SDSS and BOSS, DESI, through SPARCL at NOIRLab's Astro Data Lab.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: The summary had said only that the line fell below half or rose from there. It now also says that the line was no longer clearly seen in its weaker state, as the text already did. Lines that halve or double but stay clear are more common: 6.2 and 4.7 in 100 by two programs, among those of the same quasars whose line is clear. The shares belong to different selections and must not be added: see our [follow-up on 1,430 quasars](https://skydex.org/galaxy-center-flare-and-switch-rates#followup-about-5-in-100-quasars-halved-or-doubled-a-line). No number changed.
+- 2026-12-27: The 31 of 3,276 are quasars whose line fell below half and was no longer clearly seen, or the reverse. The first version left out that the weak line was no longer clearly seen.

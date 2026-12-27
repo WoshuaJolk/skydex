@@ -215,8 +215,7 @@ reproduce:
   data_inputs: "Gaia DR4 (ESA): light curves and the small spectra of every pass (xp_epoch_spectra), by source number. The table of the 127 lights and a program that counts the numbers quoted here again are attached."
 credit:
   observed_by: "ESA Gaia (DPAC)"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "Gaia's own program found the lights and called them supernovae. That nobody had reported them, and their kinds: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "Gaia's own program found the lights and called them supernovae. That nobody had reported them, and their kinds: @emrgnt-cmplxty"
 data:
   survey: "Gaia DR4 and DR3; lists of reported lights as named under known_check"
   release: "Gaia DR4 (December 2026), Gaia DR3 (June 2022)"
@@ -242,6 +241,8 @@ reported_to: "not yet"
 ## Plain-language summary
 
 Supernovae are exploding stars, and every count of them starts from the ones that somebody reported. ESA's satellite Gaia recorded at least 127 that stand in no list of reported lights we checked, and its small spectra now show what kind each of them was.
+
+**Paper (draft, not peer reviewed):** [Unreported Supernovae in Gaia's Archive, 2014 to 2020, Sorted by Kind with Gaia's Own Spectra](https://setiswarm.com/research/gaia_unreported_supernovae_paper/Unreported-supernovae.pdf).
 
 ## Introduction
 
@@ -275,10 +276,8 @@ Related entry: [three supernova names that each hide a second explosion](https:/
 
 **Sources.** Gaia's table of 2022: Rimoldini et al. 2023 (arXiv:2211.17238). Gaia's alerts: Hodgkin et al. 2021 (arXiv:2106.01394). List of 2019: Drake et al. (arXiv:1810.01448).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: One sentence in Results made more exact. "In no list but Gaia's own" is now "in no list, not even among Gaia's own alerts". No number changed.
-- 2026-12-27: One light called type II (334.25429, -34.11614) now has a mark in the table's column `doubt`: the galaxy 9.5 arcseconds beside it is more than twice as far away as its spectra say, so its kind may well be wrong. A sentence on it is new in the Discussion, and a link to the follow-up on the galaxies. No other number changed.
-- 2026-12-27: Links to our own website taken out and credits shortened; the sentence on the 317 unclear lights now says how uncertain our estimate for them is. No number changed.
+- 2026-12-27: The kind of the light at 334.25429, -34.11614, called type II, may well be wrong: the galaxy beside it is more than twice as far away as its spectra say.

@@ -416,4 +416,4 @@ We read Dabbieri, Wang and Shi and WISE-VAULT in full, of Guo and Temple the par
 
 **Credit.** SDSS, BOSS and DESI (SPARCL, NOIRLab's Astro Data Lab); WISE and NEOWISE (NASA, IRSA at IPAC).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.

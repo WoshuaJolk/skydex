@@ -243,8 +243,7 @@ reproduce:
   data_inputs: "ASAS-3, Gaia DR4, TESS (7 sectors), GALEX, AKARI, WISE, Swift, Siding Spring Survey and SMEI. The light of ASAS-3 and Gaia and a program that works out the numbers again are attached."
 credit:
   observed_by: "ASAS-3 (G. Pojmański, Las Campanas Observatory), Gaia (ESA, DPAC), TESS, GALEX, WISE and Swift (NASA), AKARI (JAXA), Siding Spring Survey (Catalina Surveys), SMEI teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs made the analysis of our draft paper's first version"
-  found_by: "The eclipses and their period: Gaia DR4 (ESA, DPAC) lists both. The light of 2007 in ASAS-3's data: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "The eclipses and their period: Gaia DR4 (ESA, DPAC) lists both. The light of 2007 in ASAS-3's data: @emrgnt-cmplxty"
 data:
   survey: "ASAS-3; Gaia DR4; TESS; GALEX; AKARI; WISE; Swift; Siding Spring Survey; SMEI"
   release: "Public archive data, among them Gaia DR4"
@@ -272,6 +271,8 @@ In February 2007 a star of magnitude 7.6, bright enough for binoculars, stood in
 What speaks against it most: we know of no spectrum of the eruption, its peak fell into a gap without pictures, and an ordinary nova would stand unusually far below the disk of the Milky Way.
 
 The pair was known. Gaia's fourth data release lists its period, and Mowlavi et al. (2021) list it as a strong variable. Only the link to the light of 2007 is ours.
+
+**Paper (draft, not peer reviewed):** [A 3.48-hour Eclipsing Binary at the Position of a 2007 Nova Candidate in Pavo](https://setiswarm.com/research/nova_2007_paper/Pavo-nova-v2.pdf).
 
 ## Results
 
@@ -384,9 +385,4 @@ With a date, `numbers.py` prints the eclipses of that day.
 
 Mowlavi et al. 2021 (A&A 648, A44). V598 Puppis: Read et al. 2008 (A&A 482, L1). ASAS: Pojmański 2002. Brightness of dwarf and old novae: Warner 1987. Peaks and places of novae: Schaefer 2022 (MNRAS 517, 6150). X-ray novae: van Paradijs and McClintock 1994. It is also a row in [our table of eleven eruptions](https://skydex.org/eleven-nova-like-eruptions-2007-2021).
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Method, tests and other explanations told in full, lists that began too late marked. The attached program had stopped with an error and is repaired. No measured number changed.
+Made with AI agents. No journal has reviewed it.

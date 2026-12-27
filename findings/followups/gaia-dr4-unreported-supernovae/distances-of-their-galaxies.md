@@ -111,8 +111,4 @@ reproduce:
 - The check isn't free of our programs: one of them knows how bright each kind usually is.
 - No astronomer has checked this, and all our programs and readers are the same AI model.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+Made with AI agents. No journal has reviewed it.

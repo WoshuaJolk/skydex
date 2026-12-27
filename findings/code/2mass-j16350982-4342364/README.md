@@ -69,4 +69,4 @@ The lists of nebulae and those of Tisserand et al. were asked again on 27 Decemb
 
 **Papers read for the comparison:** Clayton et al. 1999 (astro-ph/9903419) and 2011 (arXiv:1110.3235), De Marco et al. 2002 (astro-ph/0203136), Miszalski et al. 2011 (arXiv:1101.4959), Kato et al. 2001 (astro-ph/0112304), Ohnaka and Jara Bravo 2022 (arXiv:2212.07448), Evans et al. 2020 (arXiv:2002.00907), Jeffery and Schönberner 2006 (astro-ph/0608542), Adams et al. 2017 (arXiv:1609.01283), De et al. 2026 (arXiv:2410.14778), Kenworthy et al. 2023 (arXiv:2310.08360).
 
-The measuring was done by AI agents of the SETIswarm project. The observations belong to the surveys.
+The measuring was done with AI agents. The observations belong to the surveys.

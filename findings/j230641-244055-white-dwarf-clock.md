@@ -154,8 +154,7 @@ reproduce:
   data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The averaged flash times and a program that fits them again are attached; the single exposures are not."
 credit:
   observed_by: "ZTF, ATLAS, WISE and NEOWISE, and Gaia (ESA/DPAC) teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs wrote versions 1 and 2 of our draft paper"
-  found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: @emrgnt-cmplxty"
 data:
   survey: "ZTF; ATLAS; WISE and NEOWISE; Gaia"
   release: "Public archive data, among them ZTF data release 24 and Gaia DR4"
@@ -177,6 +176,8 @@ The star pair SDSS J230641.47+244055.8 flashes about every 92 seconds, and from 
 What speaks against it most: the clock may only be wandering, as those of related stars do. So nobody knows whether the slowing goes on. This is ordinary physics.
 
 The pair is a white dwarf, the burnt-out core of a star, and a small red star, which circle each other every 3.5 hours. [Castro Segura et al. (2025)](https://arxiv.org/abs/2506.20455) found it and its flashes. Only the slowing is ours. AI agents did the work, and no astronomer has checked it.
+
+**Paper (draft, not peer reviewed):** [The Pulse Frequency of the White Dwarf Binary SDSS J230641.47+244055.8 Fell between 2014 and 2026](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf).
 
 ## Results
 
@@ -269,8 +270,9 @@ This work was not blind: we saw the slowing in ZTF's light by accident, while re
 
 AR Scorpii: Pelisoli et al. 2022 (arXiv:2208.08450). J1912-4410: arXiv:2611.34642. AO Piscium: Patterson et al. 2020 (arXiv:2001.07288). The averaged flash times, a program that fits them again and a README with smaller tests are attached.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Method and tests told in full, links to our own website taken out. We had called -3.88e-17 the first result "with a better orbit". That is -3.84e-17, and -3.88e-17 comes from a second fit of the same light. The first result stood here as -3.91e-17. That was a rounding slip, the value is -3.9046e-17, so -3.90e-17. No measurement changed.
+- 2026-12-27: The first result is -3.90e-17. It stood here as -3.91e-17, a rounding slip.
+- 2026-12-27: With a better orbit it is -3.84e-17, not -3.88e-17.

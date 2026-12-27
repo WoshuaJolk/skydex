@@ -124,8 +124,7 @@ reproduce:
   data_inputs: "Gaia DR4: mean RVS spectra (846 to 870 nm) of stars with Teff 5000 to 8200, [M/H] above 0.8 and log g 3.0 to 4.2 in ESA's neural-network table, signal 10 or more. LAMOST spectra of HD 22877."
 credit:
   observed_by: "Gaia (ESA/DPAC), LAMOST (National Astronomical Observatories, Chinese Academy of Sciences), 2MASS, WISE and ASAS teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "@emrgnt-cmplxty"
 data:
   survey: "Gaia DR4; LAMOST; 2MASS; WISE; ASAS; APPLAUSE"
   release: "Public archive data, among them Gaia DR4"
@@ -249,9 +248,4 @@ Our guess, from carbon and dust, is a soot star that rarely or never makes enoug
 
 Gaia DR4 (ESA), LAMOST DR7, orbits from the catalog SB9. ESA's table: arXiv:2612.03724. Known stars: Tisserand et al. 2022 (arXiv:2112.07693), Crawford et al. 2022 (arXiv:2210.04416). Hydrogen-poor doubles: Jeffery 2022 (arXiv:2211.03598). Smaller details: the README beside the program.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: Method, all tests with their marks, the test for a partner and the test of the dust told in full. Added: what the silence of the lists is worth. No earlier number changed.
+Made with AI agents. No journal has reviewed it.

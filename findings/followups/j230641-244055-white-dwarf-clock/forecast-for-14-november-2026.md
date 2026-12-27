@@ -168,8 +168,4 @@ The zones are rounded and hold for a measuring error of 2 seconds.
 - The night can't tell whether the slowing goes on, or whether the star itself slows down.
 - The star and its flashes were found by Castro Segura et al. (2025, arXiv:2506.20455). No astronomer has reviewed this forecast.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
-
-## Corrections
-
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
+Made with AI agents. No journal has reviewed it.

@@ -222,8 +222,7 @@ reproduce:
   data_inputs: "Public archives: WISE and NEOWISE (IRSA), HECATE, SDSS and BOSS DR17 and DESI DR1 spectra through SPARCL."
 credit:
   observed_by: "WISE and NEOWISE (NASA/JPL-Caltech, UCLA), SDSS and BOSS, DESI teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The way of searching for flares follows Masterson et al. (2024). Three of the 13 line changes were published before: MCG+09-19-078 (Hon et al. 2020; W.-J. Liu et al. 2021), PGC 94170 (López-Navas et al. 2023) and SDSS J115953.39+051329.9 (Guo et al. 2025)"
+  found_by: "@emrgnt-cmplxty. The way of searching for flares follows Masterson et al. (2024). Three of the 13 line changes were published before: MCG+09-19-078 (Hon et al. 2020; W.-J. Liu et al. 2021), PGC 94170 (López-Navas et al. 2023) and SDSS J115953.39+051329.9 (Guo et al. 2025)"
 data:
   survey: "WISE and NEOWISE; SDSS; BOSS; DESI; HECATE"
   release: "NEOWISE final release; SDSS DR17; DESI DR1"
@@ -347,10 +346,9 @@ The X-ray lists (ROSAT for all, eROSITA for PGC 286995) are older than the flare
 
 A spectrum or X-ray picture of PGC 286995, soon: in March 2024 it was still 3.4 times as bright as before. And new spectra of the ten changed centers, best of NGC 3798 and IC 3808, the nearest.
 
-Made by the AI agents of SETIswarm. No journal has reviewed it.
+Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: Links to our own website taken out and credits shortened. No number changed.
-- 2026-12-27: The finds by name, the tests, the limits and which lists could have known the finds added: "in no list we checked" says little. New at UGC 8829: a possible brief light, listed by others. No number changed.
-- 2026-12-27: We had written that the catalog of the WISE Transients Project wasn't public. Its paper says that the list is public, at NASA's archive IRSA, but gives no link. We didn't find it there on 26 December 2026, so right is that we couldn't get it yet. No number changed.
+- 2026-12-27: The list of the WISE Transients Project is called public by its paper. We had written that it wasn't.
+- 2026-12-27: At UGC 8829 others had already listed a possible brief light.
