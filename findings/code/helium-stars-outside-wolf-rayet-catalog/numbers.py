@@ -59,4 +59,4 @@ print("nebulae that pass the rule: 7 of 167 = %.1f in 100 (%.1f to %.1f)" % ((10
 steps = [(26, 484, 18, 38), (61, 584, 20, 26)]
 g = random.Random(1)
 draws = sorted(sum(n * g.betavariate(k + 0.5, n - k + 0.5) / g.betavariate(c + 0.5, m - c + 0.5) for k, n, c, m in steps) for _ in range(40000))
-print("unknown ones in our list brighter than 11: %.0f, range about %.0f to %.0f" % (sum(k * m / c for k, n, c, m in steps), draws[1000], draws[39000]))
+print("Wolf-Rayet stars in our list that the catalog lacks, brighter than 11: %.0f, range about %.0f to %.0f" % (sum(k * m / c for k, n, c, m in steps), draws[1000], draws[39000]))
