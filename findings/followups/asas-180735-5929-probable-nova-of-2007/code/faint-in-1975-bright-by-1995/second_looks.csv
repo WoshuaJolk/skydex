@@ -1,0 +1,7 @@
+date,plate,who,star_listed,neighbor_listed,star_minus_neighbor_in_gaia,color_term,fainter_before_blue_correction,fainter
+1975-08-29,blue,blind repeat,,,,,1.41,1.35
+1985-05-27,red,blind repeat,,,,,1.14,1.08
+1995-08-26,red,blind repeat,,,,,0.15,0.05
+1975-06-14,blue,USNO-B1.0,18.76,18.61,-1.16,0.40,,
+1985-05-27,red,USNO-B1.0,18.80,18.76,-0.30,0.49,,
+1990-06-22,red,USNO-B1.0,19.87,19.89,-0.30,0.55,,
