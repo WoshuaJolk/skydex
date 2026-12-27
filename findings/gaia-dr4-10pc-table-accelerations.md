@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-10pc-table-accelerations
-name: "Accelerations of six nearby stars in a Gaia DR4 table match missing or wrong velocities"
-short_description: ESA's archive table still lists accelerations for six nearby stars that match a missing or wrong velocity
-claim: "On 2026-12-26, ESA's archive copy of Gaia DR4's table of stars within 10 parsecs (gaiadr4.nearest_stars_dynamics) still listed accelerations for six stars that match a missing or wrong line-of-sight velocity. Five are white dwarfs fitted with zero velocity (signal-to-noise 4.1 to 11.3). Published spectra support this for Wolf 489 and CD-32 5613; LAWD 37, van Maanen 2 and HL 4 are consistent with missing velocities of about +24, -13 and +62 km/s. The red dwarf L 788-34 (signal-to-noise 43.6) was fitted with -1,486 km/s, a thousand times its HARPS velocity of -1.48 km/s. The table's authors had already corrected L 788-34, Wolf 489 and CD-32 5613 in their Zenodo copy of 2026-12-11."
+name: "As a group, 13 white dwarfs fitted with zero velocity in a Gaia DR4 table have accelerations along their motion"
+short_description: ESA's table has 13 white dwarfs fitted with zero velocity; as a group, their accelerations lie along their motion
+claim: "On 2026-12-26, ESA's archive copy of Gaia DR4's table of stars within 10 parsecs (gaiadr4.nearest_stars_dynamics) held 13 single white dwarfs fitted with zero line-of-sight velocity. As a group, their accelerations lie along their motion on the sky (chi-square 327 for 13 stars) and not across it (13.3), as a missing velocity would make them. Five of the stars supply about 300 of the 327 and have a signal-to-noise of 4.1 to 11.3: published spectra support a missing velocity for Wolf 489 and CD-32 5613; LAWD 37, van Maanen 2 and HL 4 are consistent with missing velocities of about +24, -13 and +62 km/s. The red dwarf L 788-34 (signal-to-noise 43.6) was fitted with -1,486 km/s, a thousand times its HARPS velocity of -1.48 km/s. The table's authors had already corrected L 788-34 and four of the 13 (Wolf 489, CD-32 5613, LAWD 26 and LAWD 96) in their Zenodo copy of 2026-12-11; for the other nine the chi-square is 119 along the motion and 11.5 across."
 claim_type: catalogue audit
 kind: perspective effect in catalogue accelerations of nearby stars
 uat:
@@ -29,7 +29,7 @@ identifiers:
 summary_rows:
 - label: 13 single white dwarfs without a velocity
   value: chi-square 327 along the motion, 13.3 across
-  dim: with the RA-Dec error correlation; without it 273 and 14.5
+  dim: with the RA-Dec error correlation; without it 273 and 14.5. The nine that the authors did not correct give 119 and 11.5
 - label: Four of them, using published spectra
   value: chi-square along the motion falls from 208 to 9.5
   dim: line velocity minus gravitational redshift; without Wolf 489, 45 to 4.0; table errors only
@@ -64,7 +64,7 @@ reproduce:
 credit:
   observed_by: ESA Gaia (DPAC); ESA Hipparcos; ESO VLT (UVES, X-shooter, ESPRESSO); HARPS velocities of L 788-34 as plotted by the table's authors
   measured_by: Haden Wasserbaech, working with Claude AI agents
-  found_by: "Haden Wasserbaech, working with Claude AI agents. The table and its geometric velocities are the work of Gaia Collaboration, Kervella et al. 2026, who corrected the velocities of L 788-34, Wolf 489 and CD-32 5613 before us in their Zenodo copy. The same effect in other DR4 tables was shown before, van Maanen 2 included: in two Skydex entries, eggr-199-orbit-interpretation (anonymous; it credits AS-047 by Sean Russell, doi:10.5281/zenodo.25082097, with noticing the alignment with the proper motion) and van-maanen-2-dr4-orbit-perspective-artefact (@lbillings-pixel with Claude), and for five white dwarfs in a preprint by Arhan Canli (Quantavane, 2026-12-23, doi:10.5281/zenodo.25579263). The planets of L 788-34 (GJ 4274) were found by Charpentier et al. 2026."
+  found_by: "Haden Wasserbaech, working with Claude AI agents. The table and its geometric velocities are the work of Gaia Collaboration, Kervella et al. 2026, who corrected the velocities of L 788-34, Wolf 489, CD-32 5613, LAWD 26 and LAWD 96 before us in their Zenodo copy. The same effect in other DR4 tables was shown before, van Maanen 2 included: in two Skydex entries, eggr-199-orbit-interpretation (anonymous; it credits AS-047 by Sean Russell, doi:10.5281/zenodo.25082097, with noticing the alignment with the proper motion) and van-maanen-2-dr4-orbit-perspective-artefact (@lbillings-pixel with Claude), and for five white dwarfs in a preprint by Arhan Canli (Quantavane, 2026-12-23, doi:10.5281/zenodo.25579263). The planets of L 788-34 (GJ 4274) were found by Charpentier et al. 2026."
 data:
   survey: Gaia DR4; ESO archive
   release: 'Gaia DR4 nearest_stars_dynamics (ESA archive, read 2026-12-23, whole table read again 2026-12-26) and its Zenodo copy of 2026-12-11; Gaia DR4 all_source_rvs and epoch astrometry; SPY line velocities (Napiwotzki et al. 2020); UVES, X-shooter and ESPRESSO spectra'
@@ -77,15 +77,15 @@ known_check:
   - ADS full text, arXiv, Zenodo and GitHub code for the table's name; ADS for all six stars, Zenodo for four and arXiv abstracts for three of them (2026-12-26)
   - "Arhan Canli's preprint 'False companions of nearby white dwarfs in Gaia DR4 from invalid radial velocities' (doi:10.5281/zenodo.25579263)"
   - Skydex entries and pull requests for the six stars and the table's name (2026-12-26)
-  result: "Three of the six stars were corrected first by the table's authors, whose plots of the old fits are named 'bad_rv' (L 788-34) and 'old_rv' (Wolf 489, CD-32 5613). We found nobody who points out the other three, or that ESA's archive still has the old values. ESA's page of known issues lists one fault of this table, in the Galactic coordinates and velocities of its `lin` rows. AS-047's files on Zenodo do not mention these six stars or the table. Not checked: SIMBAD (offline), the calcium-line velocities of Aannestad et al. 1993 (AJ 105, 1033; paper not opened), and AS-012 on slopdealer.com, a white dwarf census which we did not open. The authors were not asked."
+  result: "Three of the six stars in the results table were corrected first by the table's authors, whose plots of the old fits are named 'bad_rv' (L 788-34) and 'old_rv' (Wolf 489, CD-32 5613). We found nobody who points out the other three, or that ESA's archive still has the old values. ESA's page of known issues lists one fault of this table, in the Galactic coordinates and velocities of its `lin` rows. AS-047's files on Zenodo do not mention these six stars or the table. Not checked: SIMBAD (offline), the calcium-line velocities of Aannestad et al. 1993 (AJ 105, 1033; paper not opened), and AS-012 on slopdealer.com, a white dwarf census which we did not open. The authors were not asked."
 reported_to: not yet
 ---
 
 ## Plain-language summary
-A Gaia DR4 table lists how stars within 10 parsecs speed up or slow down on the sky, which can betray an unseen companion. But any star also seems to speed up as it approaches and to slow as it recedes. For six stars the listed acceleration matches that effect: their line-of-sight velocity was missing (five white dwarfs) or wrong (a red dwarf). The table's authors corrected three of the six before us, in their Zenodo copy of 11 December. On 26 December ESA's archive still had the old values, and ESA's page of known DR4 issues did not mention them.
+A Gaia DR4 table lists how stars within 10 parsecs speed up or slow down on the sky, which can betray an unseen companion. But any star also seems to speed up as it approaches and to slow as it recedes. In ESA's copy of the table, 13 white dwarfs had no line-of-sight velocity. As a group, their listed accelerations lie along their motion, as this effect predicts; five of the 13 give most of the signal. A red dwarf had a wrong velocity, and its acceleration matches that. Others showed the same effect in other DR4 tables before us: two Skydex entries for EGGR 199 and van Maanen 2, then Arhan Canli for five white dwarfs (see the credits). The table's authors corrected four of the 13 and the red dwarf before us, in their Zenodo copy of 11 December. On 26 December ESA's archive still had the old values, and ESA's page of known DR4 issues did not mention them.
 
 ## Results
-In the archive copy, 13 single white dwarfs have no velocity and were fitted with zero. Their accelerations lie along the motion (chi-square 327 for 13 stars), not across it (13.3). Five have a signal-to-noise (S/N) above 4. Speeds in km/s, redshift taken off:
+In the archive copy, 13 single white dwarfs have no velocity and were fitted with zero. Their accelerations lie along the motion (chi-square 327 for 13 stars), not across it (13.3). Nine of them have no velocity in the authors' Zenodo copy either; they give 119 and 11.5. Five of the 13 have a signal-to-noise (S/N) above 4. Speeds in km/s, redshift taken off:
 
 | Star | Velocity, archive | S/N, archive | S/N, Zenodo | Speed implied | Other measurement |
 |---|---|---|---|---|---|
@@ -118,3 +118,6 @@ In the archive copy, 13 single white dwarfs have no velocity and were fitted wit
 - HL 4 is the weakest case: it rests on Gaia's positions alone. Public ESO spectra show its calcium lines, but we have not measured them carefully. A text search finds HL 4 in the calcium-line paper of Aannestad et al. (1993), which we could not open.
 - For van Maanen 2, published calcium-line velocities run from +15 to +54 km/s before the redshift of 39 is taken off (quoted by Lindegren & Dravins 2021); pressure in the star probably shifts its lines. We did not use them.
 - The effect is textbook. The table's paper (Gaia Collaboration, Kervella et al. 2026) warns that a velocity set to zero can imitate a planet on a long orbit, but did not expect this in its own results (Sect. 5.6). Others showed the effect before us for white dwarfs in other DR4 tables (see the credits).
+
+## Corrections
+- 2026-12-27: Title and claim now lead with the test on all 13 white dwarfs as a group instead of six stars; five of the 13 give most of the signal. The claim also says that the table's authors had corrected four of the 13, not only two, and gives the result for the other nine. The measurements are unchanged.

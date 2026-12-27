@@ -1,7 +1,7 @@
 ---
 id: desi-sky-zodiacal-dust-motion
-name: "Blank-sky spectra from DESI show dust circling the Sun in the Earth's direction"
-short_description: Sky spectra that the DESI survey subtracts carry the Doppler shift of dust orbiting the Sun
+name: "DESI's sky spectra confirm that dust between the planets circles the Sun in the same direction as the Earth"
+short_description: Sunlight scattered by this dust shifts by 17 to 22 km/s between evening and morning sky; dust at rest would give 56
 claim: "Solar absorption lines in 3,753 dark DESI sky spectra are shifted to the red on the evening side of the sky and to the blue on the morning side. Within 10 degrees of the planets' plane, 90 to 120 degrees from the Sun, evening minus morning is 17 to 22 km/s. Dust at rest would show 56, and stars about 46 to 56. The smaller shift means dust orbiting in the same direction as the Earth, as found before with the WHAM instrument, whose speeds, averaged by us, give 24 km/s (Reynolds et al. 2004)."
 claim_type: confirmation with a new data set
 kind: Doppler shift of the zodiacal light
@@ -127,3 +127,6 @@ At 30–45° above or below the plane the shift is still 8–13 km/s (90–140°
 - Some starlight is mixed in. Near the plane our fits give 4 to 17% of the light that carries solar lines; without it, the dust alone would show 11 to 19 km/s at 90–120°. For this reason we make no claim about how thick the dust cloud is.
 - In our simulation, DESI's own wavelength calibration removes 4 to 16% of such a shift. We did not correct for it.
 - We chose the final averaging method after seeing that parts of the spectrum disagreed; `analyse.py` prints all 15 versions.
+
+## Corrections
+- 2026-12-27: The title now says that this confirms a known motion, and the short description gives the measured shift. The measurements are unchanged.

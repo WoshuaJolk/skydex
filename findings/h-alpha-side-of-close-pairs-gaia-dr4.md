@@ -1,8 +1,8 @@
 ---
 id: h-alpha-side-of-close-pairs-gaia-dr4
-name: 'H-alpha in close pairs of stars: the side with the stronger line for 112 pairs in Gaia DR4'
+name: 'H-alpha in close pairs of stars: the side with the stronger line for 111 pairs in Gaia DR4'
 short_description: Gaia's own spectra show which side of over 100 very close star pairs has more hydrogen glow for its brightness
-claim: "In 112 of 251 selected close star pairs with H-alpha emission, most of them 40 to 146 mas apart, the H-alpha feature in Gaia DR4's per-visit red spectra moves with the scan angle along the line joining the two stars. This shows on which side the star with more H-alpha light for its brightness lies. We kept only pairs in which three separately written analyses of the same spectra find the same side; 99 of the 112 are above 3 sigma in both re-measurements. In the 84 pairs listed 0.6 mag or more apart, the stronger line is on the star listed as brighter (not certain for one of them, V1016 Cyg). Seven pairs point to the star listed as fainter. Their stars are close in brightness, so that order is not certain; the best case is Gaia DR4 5864320033538103808 ([SLN74] 949). The other star may have a weaker line."
+claim: "In 112 of 251 close star pairs with H-alpha emission, selected from the list of Marquart (2026), the H-alpha feature in Gaia DR4's per-visit red spectra moves with the scan angle along the line joining the two stars. Most of the 112 are 40 to 146 mas apart. For 111 this shows on which side the star with more H-alpha light for its brightness lies; for V1016 Cyg it is not certain. We kept only pairs in which three separately written analyses of the same spectra find the same side; 99 of the 112 are above 3 sigma in both re-measurements. In all 84 pairs listed 0.6 mag or more apart, the stronger line is on the star listed as brighter (not certain for one of them, V1016 Cyg). Seven pairs point to the star listed as fainter. Their stars are close in brightness, so that order is not certain; the best case is Gaia DR4 5864320033538103808 ([SLN74] 949). The other star may have a weaker line."
 claim_type: measurement of known close pairs in public data
 kind: close pairs of stars with H-alpha emission
 uat:
@@ -24,8 +24,8 @@ identifiers:
 - Gaia DR4 511918290185716992
 summary_rows:
 - label: Pairs with a measured side
-  value: 112 of 251 selected, most 40-146 mas apart
-  dim: 7 are listed at 35-38 mas, where the separation is uncertain
+  value: 111 of 251 selected, most 40-146 mas apart
+  dim: a 112th, V1016 Cyg, is not certain; 7 are listed at 35-38 mas, where the separation is uncertain
 - label: Shift along the pair above 4 sigma
   value: 159 of 251 with emission, 6 of 234 without
   dim: first analysis; the 112 also pass a size limit
@@ -96,7 +96,7 @@ reported_to: not yet
 Two stars very close together look like one point to Gaia. In some pairs a star glows in a red line of hydrogen, H-alpha. Gaia scans each pair in many directions, and its prism spreads the light along the scan. The line then shifts slightly toward the star that has more of this glow for its brightness. For 111 pairs this shows on which side that star lies; for one more it is not certain.
 
 ## Results
-We selected 251 pairs with H-alpha emission from Marquart (2026) and compared the place of the line with the rest of the red spectrum on each visit. 114 pairs pass 4 sigma and a size limit (see the README). We took out two that later analyses did not confirm: HD 87643 (shift across the pair) and Hen 3-1121 (no shift).
+We selected 251 pairs with H-alpha emission from Marquart (2026) and compared the place of the line with the rest of the red spectrum on each visit. 114 pairs pass 4 sigma and a size limit (see the README). We took out two that later analyses did not confirm: HD 87643 (shift across the pair) and Hen 3-1121 (no shift). That leaves 112.
 
 "Stronger" means relative to each star's own light. In all 84 pairs listed 0.6 mag or more apart, the stronger line is on the star listed as brighter (V1016 Cyg is not certain, see Limits). Seven pairs point to the star listed as fainter. There both stars may emit; in [SLN74] 949 they may give about equal H-alpha light.
 
@@ -128,3 +128,6 @@ The direction is where the star with the stronger line lies as seen from the oth
 - In wide pairs, equal lines on both stars also give a small shift, mostly toward the brighter star. We simulated this for all 112, with the pair's own joint spectrum on both stars. In 106 it explains less than a quarter of the measured shift in all three analyses, and in five more up to 0.56 of it in one analysis. For V1016 Cyg it is 0.7 to 2 times the measured shift, so its side is not certain. Its listed companion is also not the one Hubble saw (Brocksopp et al. 2002).
 - Five of the 112 are red (BP-RP above 1.7); molecular bands can imitate a line.
 - Companions beyond about 0.3 arcsec are out of reach.
+
+## Corrections
+- 2026-12-27: The title counted 112 pairs. It now says 111, because the side is not certain for one of them, V1016 Cyg. The claim now says that the pairs come from the list of Marquart (2026). The measurements are unchanged.

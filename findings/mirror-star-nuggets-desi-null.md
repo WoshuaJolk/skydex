@@ -1,8 +1,8 @@
 ---
 id: mirror-star-nuggets-desi-null
 name: "No thin mirror-star nuggets found among 27,673 stars with DESI spectra"
-short_description: "Searched spectra of 27,673 stars for the predicted glow of dark-matter stars: none found, with upper limits"
-claim: "Null result: a search of 27,673 Gaia stars with DESI DR1 spectra (parallax above 5 sigma, BP-RP -0.1 to 1.15, well below the main sequence) found none with the spectrum published for thin mirror-star nuggets; the 79 stars that passed the search rules each have an ordinary explanation. Planted model spectra came back in 85% of cases at signal-to-noise 5-8 and 93% at 8-12, averaged over 64 models. For models of absolute magnitude 10 to 11 the 95% upper limit is 1.4e-8 to 2.1e-7 per cubic parsec, depending on the model, if they are spread evenly in space and look exactly like the published spectra."
+short_description: "Searched spectra of 27,673 stars for the predicted glow of dark-matter stars: none matches the published models"
+claim: "Null result: a search of 27,673 Gaia stars with DESI DR1 spectra (parallax above 5 sigma, BP-RP -0.1 to 1.15, well below the main sequence) found none with the spectrum published for thin mirror-star nuggets; the 79 stars that passed the search rules each have an ordinary explanation. Planted model spectra came back in 85% of cases at signal-to-noise 5-8 and 93% at 8-12, averaged over 64 models. For models of absolute magnitude 10 to 11 the 95% upper limit is 1.4e-8 to 2.1e-7 per cubic parsec, depending on the model, if they are spread evenly in space and look exactly like the published spectra. Real nuggets may look different: in gas as dense as in most of the models we expect the brightness step at 8206 Å, which the search uses, to move. A rough test then finds only 37 to 58% of planted signals, so for them the limits are weaker. Howe et al. (2022) had searched Gaia photometry for such objects before."
 claim_type: null-result
 kind: 'null search: mirror stars'
 uat:
@@ -85,7 +85,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Mirror stars are hypothetical stars made of dark matter. Curtin and Setford (2020) pointed out that ordinary gas could collect in their centres and glow. Armstrong et al. (2024) computed the spectrum of such a "nugget" when its gas is thin, and proposed searching for it. We found none among 27,673 stars.
+Mirror stars are hypothetical stars made of dark matter. Curtin and Setford (2020) pointed out that ordinary gas could collect in their centres and glow. Armstrong et al. (2024) computed the spectrum of such a "nugget" when its gas is thin, and proposed searching for it. None of 27,673 stars shows such a spectrum. Real nuggets may look different from the published models; our limits for those are weaker.
 
 ## Method
 Thin nuggets show hydrogen emission and are brighter just short of 8206 Å than just beyond; ordinary stars are not. We fitted 127 published models to DESI DR1 spectra of stars well below the main sequence, mostly white dwarfs. We planted the 64 different models brighter than absolute magnitude 15 in the noise of 993 featureless white dwarfs: 85% came back at signal-to-noise 5-8 and 93% at 8-12.
@@ -132,3 +132,6 @@ Thick nuggets (Cabral et al. 2026) would look like normal stars that are far too
 - One of two search rules was added after a first planting run, before any star was scored. The tests that rule out the 79 stars were set after we knew them. The recipe for the limits changed three times.
 - Two other calculations differ from the table by at most 30% for the even density and 49% for the disc.
 - A blind repeat by another AI agent, for objects with at least 20% nebular light, also left no star.
+
+## Corrections
+- 2026-12-27: Short description, claim and summary now say that the search and its limits hold for the published model spectra, and that they are weaker for real nuggets if these look different. The claim also names the earlier search by Howe et al. (2022). The measurements are unchanged.
