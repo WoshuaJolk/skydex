@@ -1,0 +1,31 @@
+===== euclid-fast-blue
+Before: -0.04 +- 0.02 microjansky, 11.2 days earlier; rise of at least 5.9 mag
+2024-09-07: 12.1 days after the first detection, 2.25 +- 0.02 mag fainter
+2024-09-14: 19.0 days after the first detection, 3.17 +- 0.04 mag fainter
+2024-09-27: 32.2 days after the first detection, 4.55 +- 0.09 mag fainter
+2024-08-26: flux density rises with frequency to the power 1.56 +- 0.04
+2024-09-07: flux density rises with frequency to the power 1.09 +- 0.11
+===== euclid-nuclear-rise
+VIS before October 2024: mean -0.000, scatter 0.031 microjansky (6 visits)
+2024-12-22: VIS 0.97 +- 0.02 microjansky (23.9 mag), VIS - H = -1.24 +- 0.29 mag
+2025-01-01: VIS 2.50 +- 0.05 microjansky (22.9 mag), VIS - H = -0.95 +- 0.09 mag
+2025-01-14: VIS 5.72 +- 0.12 microjansky (22.0 mag), VIS - H = -1.27 +- 0.06 mag
+2025-01-22: VIS 7.51 +- 0.15 microjansky (21.7 mag), VIS - H = -1.24 +- 0.05 mag
+MJD 60656 to 60666: flux doubled every 5.8 days
+MJD 60666 to 60676: flux doubled every 7.1 days
+MJD 60676 to 60689: flux doubled every 11.1 days
+MJD 60689 to 60697: flux doubled every 19.4 days
+Total rise from 12 December to 22 January: factor 27 in 41 days
+===== euclid-long-transient
+2024-08-03: VIS 1.26 +- 0.03 microjansky (23.6 mag), VIS - H = -0.98 +- 0.19 mag
+2024-08-22: VIS 2.44 +- 0.05 microjansky (22.9 mag), VIS - H = -0.59 +- 0.09 mag
+2024-11-29: VIS 2.55 +- 0.05 microjansky (22.9 mag), VIS - H = 0.57 +- 0.04 mag
+2025-05-11: VIS 0.76 +- 0.03 microjansky (24.2 mag), VIS - H = 1.31 +- 0.06 mag
+Decline in VIS from 29 November to 11 May: 1.32 mag in 163 days
+===== euclid-new-source
+DES r below 0.27 uJy (3 sigma), Euclid VIS 53.6 uJy: at least 198 times brighter, 5.7 mag
+line at 15176 +- 10 A, height 9.1 sigma, FWHM 193 A = 3812 km/s, observed equivalent width 65 A
+if H-alpha: z = 1.312
+if H-beta: z = 2.121
+if Paschen-beta: z = 0.184
+if He I 10833: z = 0.401
