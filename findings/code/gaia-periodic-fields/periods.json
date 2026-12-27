@@ -1,0 +1,1011 @@
+{
+  "title": "24 Gaia variable candidates with cycles from 1.69 to 178.59 min",
+  "report": "https://skydex.org/gaia-periodic-fields",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 24,
+  "sample": "short-period variable candidates",
+  "units": "Gaia G periods in minutes and seconds, frequency in cycles/day, peak-to-peak amplitude in mmag. Retained digits reproduce the folds. Empty ZTF entries indicate no qualifying measurements analysed here.",
+  "sources": {
+    "4037614371800103936": {
+      "designation": "Gaia DR4 4037614371800103936",
+      "source_id": "4037614371800103936",
+      "period_min": "5.468459",
+      "period_s": "328.10754",
+      "frequency_cpd": "263.3282977892",
+      "candidate_type": "Rapid pulsator candidate",
+      "evidence": "38.1 mmag. Sahoo catalogue source.",
+      "measurement": {
+        "id": "4037614371800103936",
+        "ra_deg": "272.77108624",
+        "dec_deg": "-37.34725859",
+        "position": "catalogue",
+        "period_min": "5.468459",
+        "n": "89",
+        "span_days": "1830.91",
+        "power": "0.69988",
+        "first": "0.68582",
+        "last": "0.8348",
+        "phase_shift": "0.0134",
+        "pp_mmag": "38.1",
+        "assessment": "candidate",
+        "note": "Sahoo et al. 2020 sample. Check previous TESS tests."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "4514116288619507072": {
+      "designation": "Gaia DR4 4514116288619507072",
+      "source_id": "4514116288619507072",
+      "period_min": "5.907995",
+      "period_s": "354.4797",
+      "frequency_cpd": "243.7375116262",
+      "candidate_type": "Rapid variable",
+      "evidence": "16.89 mmag. A small but persistent swing.",
+      "measurement": {
+        "id": "4514116288619507072",
+        "ra_deg": "284.34476385",
+        "dec_deg": "17.12969445",
+        "position": "catalogue",
+        "period_min": "5.907995",
+        "n": "111",
+        "span_days": "1894.63",
+        "power": "0.65663",
+        "first": "0.67597",
+        "last": "0.65254",
+        "phase_shift": "0.0092",
+        "pp_mmag": "16.89",
+        "assessment": "candidate",
+        "note": ""
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zr": {
+          "oid": "1585210200082706",
+          "separation_arcsec": 0.0655,
+          "n": 67,
+          "nights": 43,
+          "fit_at_gaia_period": {
+            "power": 0.178253,
+            "daily_alias_max": 0.130076,
+            "pp_mmag": 33.89,
+            "phase_shift_cycles": -0.02965,
+            "exceedances_10000": 73.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "301.398654399",
+          "peak_power": 0.430798,
+          "offset_in_resolution_units": -587377.8165
+        }
+      }
+    },
+    "5233544063963121664": {
+      "designation": "Gaia DR4 5233544063963121664",
+      "source_id": "5233544063963121664",
+      "period_min": "6.060632",
+      "period_s": "363.63792",
+      "frequency_cpd": "237.5989830764",
+      "candidate_type": "Rapid variable",
+      "evidence": "44.48 mmag. Both Gaia halves support the cycle.",
+      "measurement": {
+        "id": "5233544063963121664",
+        "ra_deg": "174.68394708",
+        "dec_deg": "-71.0097472",
+        "position": "catalogue",
+        "period_min": "6.060632",
+        "n": "83",
+        "span_days": "1956.14",
+        "power": "0.77997",
+        "first": "0.84487",
+        "last": "0.75475",
+        "phase_shift": "-0.0185",
+        "pp_mmag": "44.48",
+        "assessment": "candidate",
+        "note": ""
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5407274838253246720": {
+      "designation": "Gaia DR4 5407274838253246720",
+      "source_id": "5407274838253246720",
+      "period_min": "6.295222",
+      "period_s": "377.71332",
+      "frequency_cpd": "228.7449116171",
+      "candidate_type": "Rapid pulsator candidate",
+      "evidence": "74.82 mmag. Sahoo catalogue source. A prior TESS search tested another period.",
+      "measurement": {
+        "id": "5407274838253246720",
+        "ra_deg": "152.65904555",
+        "dec_deg": "-48.19647501",
+        "position": "catalogue",
+        "period_min": "6.295222",
+        "n": "111",
+        "span_days": "1980.09",
+        "power": "0.87042",
+        "first": "0.85597",
+        "last": "0.88285",
+        "phase_shift": "0.0133",
+        "pp_mmag": "74.82",
+        "assessment": "candidate",
+        "note": "Sahoo et al. 2020 sample. SkyDex TESS test at a different period."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "1812911060058831232": {
+      "designation": "Gaia DR4 1812911060058831232",
+      "source_id": "1812911060058831232",
+      "period_min": "6.330596",
+      "period_s": "379.83576",
+      "frequency_cpd": "227.4667345697",
+      "candidate_type": "Rapid variable",
+      "evidence": "16.59 mmag. A low-amplitude signal.",
+      "measurement": {
+        "id": "1812911060058831232",
+        "ra_deg": "312.49665533",
+        "dec_deg": "17.94490233",
+        "position": "catalogue",
+        "period_min": "6.330596",
+        "n": "85",
+        "span_days": "1862.44",
+        "power": "0.71249",
+        "first": "0.717",
+        "last": "0.71461",
+        "phase_shift": "-0.0019",
+        "pp_mmag": "16.59",
+        "assessment": "candidate",
+        "note": ""
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zr": {
+          "oid": "1589214300007822",
+          "separation_arcsec": 0.0627,
+          "n": 79,
+          "nights": 58,
+          "fit_at_gaia_period": {
+            "power": 0.132169,
+            "daily_alias_max": 0.22213,
+            "pp_mmag": 15.181,
+            "phase_shift_cycles": -0.11056,
+            "exceedances_10000": 64.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "5.824404688",
+          "peak_power": 0.307367,
+          "offset_in_resolution_units": 48238.2682
+        }
+      }
+    },
+    "5958201078029655040": {
+      "designation": "Gaia DR4 5958201078029655040",
+      "source_id": "5958201078029655040",
+      "period_min": "9.1491974585",
+      "period_s": "548.95184751",
+      "frequency_cpd": "157.3908538461",
+      "candidate_type": "Large-amplitude rapid variable",
+      "evidence": "96.27 mmag. Colour alone leaves the temperature open.",
+      "measurement": {
+        "id": "5958201078029655040",
+        "ra_deg": "266.97505982",
+        "dec_deg": "-39.59124357",
+        "position": "catalogue",
+        "period_min": "9.1491974585",
+        "n": "45",
+        "span_days": "1799.11",
+        "power": "0.69322",
+        "first": "0.71793",
+        "last": "0.70053",
+        "phase_shift": "0.01",
+        "pp_mmag": "96.27",
+        "assessment": "candidate",
+        "note": "Colour does not establish hot pulsation."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "2335510753509244032": {
+      "designation": "Gaia DR4 2335510753509244032",
+      "source_id": "2335510753509244032",
+      "period_min": "36.4591251714",
+      "period_s": "2187.547510284",
+      "frequency_cpd": "39.4962850378",
+      "candidate_type": "Possible blue pulsator",
+      "evidence": "116.31 mmag. A smooth wave. ZTF favours other peaks.",
+      "measurement": {
+        "id": "2335510753509244032",
+        "ra_deg": "2.18566435",
+        "dec_deg": "-25.69521742",
+        "position": "catalogue",
+        "period_min": "36.4591251714",
+        "n": "78",
+        "span_days": "1970.18",
+        "power": "0.80431",
+        "first": "0.78826",
+        "last": "0.83131",
+        "phase_shift": "-0.0104",
+        "pp_mmag": "116.31",
+        "assessment": "candidate",
+        "note": "Smooth waveform. ZTF peaks differ."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5950346716672669952": {
+      "designation": "Gaia DR4 5950346716672669952",
+      "source_id": "5950346716672669952",
+      "period_min": "40.828316",
+      "period_s": "2449.69896",
+      "frequency_cpd": "35.2696398255",
+      "candidate_type": "Short-period variable",
+      "evidence": "103.97 mmag. The swing exceeds a tenth of a magnitude.",
+      "measurement": {
+        "id": "5950346716672669952",
+        "ra_deg": "261.2432018",
+        "dec_deg": "-47.2541066",
+        "position": "catalogue",
+        "period_min": "40.828316",
+        "n": "55",
+        "span_days": "1830.58",
+        "power": "0.91332",
+        "first": "0.91277",
+        "last": "0.92932",
+        "phase_shift": "-0.0335",
+        "pp_mmag": "103.97",
+        "assessment": "candidate",
+        "note": ""
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5915632424431760512": {
+      "designation": "Gaia DR4 5915632424431760512",
+      "source_id": "5915632424431760512",
+      "period_min": "51.5649669115",
+      "period_s": "3093.89801469",
+      "frequency_cpd": "27.925936663",
+      "candidate_type": "Pulsation or binary modulation",
+      "evidence": "84.67 mmag. Both mechanisms can give a smooth wave.",
+      "measurement": {
+        "id": "5915632424431760512",
+        "ra_deg": "260.93218188",
+        "dec_deg": "-59.34022602",
+        "position": "catalogue",
+        "period_min": "51.5649669115",
+        "n": "88",
+        "span_days": "1870.46",
+        "power": "0.66296",
+        "first": "0.53628",
+        "last": "0.78397",
+        "phase_shift": "-0.0055",
+        "pp_mmag": "84.67",
+        "assessment": "candidate",
+        "note": "Possible binary or pulsator."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5672964779343677056": {
+      "designation": "Gaia DR4 5672964779343677056",
+      "source_id": "5672964779343677056",
+      "period_min": "52.6055868951",
+      "period_s": "3156.335213706",
+      "frequency_cpd": "27.3735183845",
+      "candidate_type": "Large-amplitude variable",
+      "evidence": "256.57 mmag. Rotation and accretion are possible.",
+      "measurement": {
+        "id": "5672964779343677056",
+        "ra_deg": "153.50968178",
+        "dec_deg": "-17.24934647",
+        "position": "catalogue",
+        "period_min": "52.6055868951",
+        "n": "69",
+        "span_days": "1903.81",
+        "power": "0.88647",
+        "first": "0.88629",
+        "last": "0.88983",
+        "phase_shift": "-0.0143",
+        "pp_mmag": "256.57",
+        "assessment": "candidate",
+        "note": "Accretion and rotation remain alternatives."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "316108200000662",
+          "separation_arcsec": 0.1615,
+          "n": 92,
+          "nights": 90,
+          "fit_at_gaia_period": {
+            "power": 0.035178,
+            "daily_alias_max": 0.06743,
+            "pp_mmag": 94.841,
+            "phase_shift_cycles": -0.27367,
+            "exceedances_10000": 2548.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "17.725825418",
+          "peak_power": 0.354823,
+          "offset_in_resolution_units": 127910.1504
+        },
+        "zr": {
+          "oid": "315205100013724",
+          "separation_arcsec": 0.1278,
+          "n": 62,
+          "nights": 58,
+          "fit_at_gaia_period": {
+            "power": 0.20506,
+            "daily_alias_max": 0.269976,
+            "pp_mmag": 263.741,
+            "phase_shift_cycles": 0.05324,
+            "exceedances_10000": 17.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "3.418200691",
+          "peak_power": 0.441678,
+          "offset_in_resolution_units": 1011964.3449
+        }
+      }
+    },
+    "5711519184637739648": {
+      "designation": "Gaia DR4 5711519184637739648",
+      "source_id": "5711519184637739648",
+      "period_min": "53.9339153054",
+      "period_s": "3236.034918324",
+      "frequency_cpd": "26.6993410704",
+      "candidate_type": "Three-colour variable",
+      "evidence": "59.65 mmag. ZTF r independently recovers this cycle.",
+      "measurement": {
+        "id": "5711519184637739648",
+        "ra_deg": "118.72706388",
+        "dec_deg": "-21.8779873",
+        "position": "catalogue",
+        "period_min": "53.9339153054",
+        "n": "120",
+        "span_days": "1860.12",
+        "power": "0.78778",
+        "first": "0.80886",
+        "last": "0.76166",
+        "phase_shift": "-0.0013",
+        "pp_mmag": "59.65",
+        "assessment": "candidate",
+        "note": "ZTF g and r peaks near 53.934 min. Previously flagged variable."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "261115400015226",
+          "separation_arcsec": 0.1465,
+          "n": 159,
+          "nights": 154,
+          "fit_at_gaia_period": {
+            "power": 0.198074,
+            "daily_alias_max": 0.201523,
+            "pp_mmag": 86.979,
+            "phase_shift_cycles": -0.01778,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "51.981597343",
+          "peak_power": 0.206843,
+          "offset_in_resolution_units": 2574.123
+        },
+        "zr": {
+          "oid": "261215400017789",
+          "separation_arcsec": 0.1035,
+          "n": 493,
+          "nights": 148,
+          "fit_at_gaia_period": {
+            "power": 0.127911,
+            "daily_alias_max": 0.126458,
+            "pp_mmag": 66.673,
+            "phase_shift_cycles": -0.00142,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "53.933942341",
+          "peak_power": 0.12836,
+          "offset_in_resolution_units": -0.0342
+        }
+      }
+    },
+    "5915465191299488000": {
+      "designation": "Gaia DR4 5915465191299488000",
+      "source_id": "5915465191299488000",
+      "period_min": "56.5043053721",
+      "period_s": "3390.258322326",
+      "frequency_cpd": "25.4847836907",
+      "candidate_type": "Possible blue pulsator",
+      "evidence": "114.06 mmag. The smooth wave resembles pulsation.",
+      "measurement": {
+        "id": "5915465191299488000",
+        "ra_deg": "253.59217489",
+        "dec_deg": "-57.83194521",
+        "position": "catalogue",
+        "period_min": "56.5043053721",
+        "n": "65",
+        "span_days": "1869.78",
+        "power": "0.91739",
+        "first": "0.92514",
+        "last": "0.91456",
+        "phase_shift": "-0.0086",
+        "pp_mmag": "114.06",
+        "assessment": "candidate",
+        "note": "Smooth waveform. A BLAP classification is unconfirmed."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "2414702734902984704": {
+      "designation": "Gaia DR4 2414702734902984704",
+      "source_id": "2414702734902984704",
+      "period_min": "70.174837",
+      "period_s": "4210.49022",
+      "frequency_cpd": "20.5201759143",
+      "candidate_type": "Short-period variable",
+      "evidence": "190.24 mmag. The Gaia classifier lists a similar frequency.",
+      "measurement": {
+        "id": "2414702734902984704",
+        "ra_deg": "2.39078904",
+        "dec_deg": "-16.71235567",
+        "position": "catalogue",
+        "period_min": "70.174837",
+        "n": "68",
+        "span_days": "1964.94",
+        "power": "0.81568",
+        "first": "0.86444",
+        "last": "0.79211",
+        "phase_shift": "-0.0232",
+        "pp_mmag": "190.24",
+        "assessment": "candidate",
+        "note": "Similar frequency in Gaia automated features."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "294110300013913",
+          "separation_arcsec": 0.139,
+          "n": 124,
+          "nights": 111,
+          "fit_at_gaia_period": {
+            "power": 0.243336,
+            "daily_alias_max": 0.246451,
+            "pp_mmag": 202.79,
+            "phase_shift_cycles": -0.11582,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "73.779906987",
+          "peak_power": 0.291792,
+          "offset_in_resolution_units": -2669.855
+        },
+        "zr": {
+          "oid": "294210300015329",
+          "separation_arcsec": 0.1113,
+          "n": 112,
+          "nights": 95,
+          "fit_at_gaia_period": {
+            "power": 0.166302,
+            "daily_alias_max": 0.140003,
+            "pp_mmag": 150.282,
+            "phase_shift_cycles": -0.05434,
+            "exceedances_10000": 4.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "4.726974467",
+          "peak_power": 0.232947,
+          "offset_in_resolution_units": 758548.7407
+        }
+      }
+    },
+    "5534971500217752704": {
+      "designation": "Gaia DR4 5534971500217752704",
+      "source_id": "5534971500217752704",
+      "period_min": "79.552281",
+      "period_s": "4773.13686",
+      "frequency_cpd": "18.10130372",
+      "candidate_type": "Short-period variable",
+      "evidence": "163.09 mmag. The Gaia classifier lists a similar frequency.",
+      "measurement": {
+        "id": "5534971500217752704",
+        "ra_deg": "114.9219008",
+        "dec_deg": "-44.21077894",
+        "position": "catalogue",
+        "period_min": "79.552281",
+        "n": "75",
+        "span_days": "1862.8",
+        "power": "0.84402",
+        "first": "0.85439",
+        "last": "0.83767",
+        "phase_shift": "0.0054",
+        "pp_mmag": "163.09",
+        "assessment": "candidate",
+        "note": "Similar frequency in Gaia automated features."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5302837898077348608": {
+      "designation": "Gaia DR4 5302837898077348608",
+      "source_id": "5302837898077348608",
+      "period_min": "94.5934098932",
+      "period_s": "5675.604593592",
+      "frequency_cpd": "15.2230477961",
+      "candidate_type": "Short-period variable",
+      "evidence": "125.04 mmag. The cycle lasts over an hour.",
+      "measurement": {
+        "id": "5302837898077348608",
+        "ra_deg": "129.53138748",
+        "dec_deg": "-58.4059404",
+        "position": "catalogue",
+        "period_min": "94.5934098932",
+        "n": "94",
+        "span_days": "1951.03",
+        "power": "0.91087",
+        "first": "0.89675",
+        "last": "0.92473",
+        "phase_shift": "-0.0066",
+        "pp_mmag": "125.04",
+        "assessment": "candidate",
+        "note": ""
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5840566841476999936": {
+      "designation": "Gaia DR4 5840566841476999936",
+      "source_id": "5840566841476999936",
+      "period_min": "110.737588",
+      "period_s": "6644.25528",
+      "frequency_cpd": "13.0037146917",
+      "candidate_type": "Possible binary",
+      "evidence": "64.64 mmag. Sahoo catalogue source.",
+      "measurement": {
+        "id": "5840566841476999936",
+        "ra_deg": "199.0368491",
+        "dec_deg": "-71.47760856",
+        "position": "catalogue",
+        "period_min": "110.737588",
+        "n": "100",
+        "span_days": "1952.88",
+        "power": "0.94319",
+        "first": "0.92019",
+        "last": "0.95773",
+        "phase_shift": "-0.0056",
+        "pp_mmag": "64.64",
+        "assessment": "candidate",
+        "note": "Sahoo et al. 2020 sample. Binary interpretation uncertain."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "2397905186527558400": {
+      "designation": "Gaia DR4 2397905186527558400",
+      "source_id": "2397905186527558400",
+      "period_min": "178.590243",
+      "period_s": "10715.41458",
+      "frequency_cpd": "8.06315046",
+      "candidate_type": "Low-amplitude variable",
+      "evidence": "29.12 mmag. The Gaia classifier lists a similar frequency.",
+      "measurement": {
+        "id": "2397905186527558400",
+        "ra_deg": "342.32905869",
+        "dec_deg": "-21.12250211",
+        "position": "catalogue",
+        "period_min": "178.590243",
+        "n": "58",
+        "span_days": "1876.71",
+        "power": "0.82685",
+        "first": "0.84502",
+        "last": "0.83916",
+        "phase_shift": "-0.0073",
+        "pp_mmag": "29.12",
+        "assessment": "candidate",
+        "note": "Similar frequency in Gaia automated features."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "291113100003000",
+          "separation_arcsec": 0.2475,
+          "n": 243,
+          "nights": 238,
+          "fit_at_gaia_period": {
+            "power": 0.033449,
+            "daily_alias_max": 0.035318,
+            "pp_mmag": 15.776,
+            "phase_shift_cycles": -0.12564,
+            "exceedances_10000": 181.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "3.177627234",
+          "peak_power": 0.112836,
+          "offset_in_resolution_units": 1186548.6089
+        },
+        "zr": {
+          "oid": "291213100003958",
+          "separation_arcsec": 0.2462,
+          "n": 236,
+          "nights": 226,
+          "fit_at_gaia_period": {
+            "power": 0.20147,
+            "daily_alias_max": 0.201875,
+            "pp_mmag": 38.863,
+            "phase_shift_cycles": -0.07378,
+            "exceedances_10000": 0.0
+          },
+          "search_range_cpd": [
+            3,
+            500
+          ],
+          "peak_period_min": "203.951929173",
+          "peak_power": 0.229448,
+          "offset_in_resolution_units": -2682.8986
+        }
+      }
+    },
+    "339722739065278720": {
+      "designation": "Gaia DR4 339722739065278720",
+      "source_id": "339722739065278720",
+      "period_min": "1.691095",
+      "period_s": "101.4657",
+      "frequency_cpd": "851.5192818854",
+      "candidate_type": "Known dwarf nova",
+      "evidence": "1112.35 mmag. MGAB-V256. Weak in the second half.",
+      "measurement": {
+        "id": "339722739065278720",
+        "ra_deg": "36.81630769",
+        "dec_deg": "43.62769731",
+        "position": "catalogue",
+        "period_min": "1.691095",
+        "n": "92",
+        "span_days": "1954.1",
+        "power": "0.62289",
+        "first": "0.58033",
+        "last": "0.16908",
+        "phase_shift": "0.0808",
+        "pp_mmag": "1112.35",
+        "assessment": "exploratory",
+        "note": "Known dwarf nova MGAB-V256. Weak second half. Exploratory only. Check host or contamination."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "698115100011630",
+          "separation_arcsec": 0.1217,
+          "n": 545,
+          "nights": 484,
+          "fit_at_gaia_period": {
+            "power": 0.017876,
+            "daily_alias_max": 0.033512,
+            "pp_mmag": 119.125,
+            "phase_shift_cycles": -0.2751,
+            "exceedances_10000": 1527.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "1.423254076",
+          "peak_power": 0.138726,
+          "offset_in_resolution_units": 442620.5975
+        },
+        "zr": {
+          "oid": "698215100011041",
+          "separation_arcsec": 0.1458,
+          "n": 822,
+          "nights": 589,
+          "fit_at_gaia_period": {
+            "power": 0.000879,
+            "daily_alias_max": 0.003882,
+            "pp_mmag": 27.06,
+            "phase_shift_cycles": -0.44595,
+            "exceedances_10000": 8860.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "287.985407947",
+          "peak_power": 0.168691,
+          "offset_in_resolution_units": -2268559.1981
+        }
+      }
+    },
+    "1292888067809406720": {
+      "designation": "Gaia DR4 1292888067809406720",
+      "source_id": "1292888067809406720",
+      "period_min": "1.838284955",
+      "period_s": "110.2970973",
+      "frequency_cpd": "783.338837694",
+      "candidate_type": "Rapid signal in PG 1442+342",
+      "evidence": "9.77 mmag. The shortest cycles need independent checks.",
+      "measurement": {
+        "id": "1292888067809406720",
+        "ra_deg": "221.24486179",
+        "dec_deg": "34.05251721",
+        "position": "catalogue",
+        "period_min": "1.838284955",
+        "n": "141",
+        "span_days": "1931.91",
+        "power": "0.4054",
+        "first": "0.46782",
+        "last": "0.34808",
+        "phase_shift": "0.0241",
+        "pp_mmag": "9.77",
+        "assessment": "exploratory",
+        "note": "PG 1442+342. Short-period trial only. Prior split, peak or significance check inconclusive."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "676110400001100",
+          "separation_arcsec": 0.1441,
+          "n": 1045,
+          "nights": 555,
+          "fit_at_gaia_period": {
+            "power": 0.000556,
+            "daily_alias_max": 0.004881,
+            "pp_mmag": 1.038,
+            "phase_shift_cycles": -0.47653,
+            "exceedances_10000": 6835.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "478.249996998",
+          "peak_power": 0.105348,
+          "offset_in_resolution_units": -2123116.7416
+        },
+        "zr": {
+          "oid": "676210400002114",
+          "separation_arcsec": 0.1116,
+          "n": 959,
+          "nights": 523,
+          "fit_at_gaia_period": {
+            "power": 0.000337,
+            "daily_alias_max": 0.007242,
+            "pp_mmag": 0.697,
+            "phase_shift_cycles": 0.49679,
+            "exceedances_10000": 8532.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "2.547958741",
+          "peak_power": 0.034681,
+          "offset_in_resolution_units": -594501.3272
+        }
+      }
+    },
+    "4077240663477110912": {
+      "designation": "Gaia DR4 4077240663477110912",
+      "source_id": "4077240663477110912",
+      "period_min": "2.7339197964",
+      "period_s": "164.035187784",
+      "frequency_cpd": "526.7162562326",
+      "candidate_type": "Unresolved rapid variable",
+      "evidence": "19.38 mmag. A nearby star may contribute.",
+      "measurement": {
+        "id": "4077240663477110912",
+        "ra_deg": "275.92721265",
+        "dec_deg": "-24.79113847",
+        "position": "catalogue",
+        "period_min": "2.7339197964",
+        "n": "51",
+        "span_days": "1856.71",
+        "power": "0.69295",
+        "first": "0.76256",
+        "last": "0.61432",
+        "phase_shift": "-0.0117",
+        "pp_mmag": "19.38",
+        "assessment": "exploratory",
+        "note": "Check host or contamination. Prior split, peak or significance check inconclusive."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {
+        "zg": {
+          "oid": "283108200028193",
+          "separation_arcsec": 0.1173,
+          "n": 176,
+          "nights": 169,
+          "fit_at_gaia_period": {
+            "power": 0.024634,
+            "daily_alias_max": 0.024871,
+            "pp_mmag": 13.823,
+            "phase_shift_cycles": 0.1562,
+            "exceedances_10000": 1162.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "2.758673375",
+          "peak_power": 0.172124,
+          "offset_in_resolution_units": -12598.5143
+        },
+        "zr": {
+          "oid": "283208200031393",
+          "separation_arcsec": 0.0813,
+          "n": 244,
+          "nights": 62,
+          "fit_at_gaia_period": {
+            "power": 0.000466,
+            "daily_alias_max": 0.006698,
+            "pp_mmag": 1.966,
+            "phase_shift_cycles": -0.33666,
+            "exceedances_10000": 9437.0
+          },
+          "search_range_cpd": [
+            3,
+            1500
+          ],
+          "peak_period_min": "387.364866406",
+          "peak_power": 0.172931,
+          "offset_in_resolution_units": -1371765.9652
+        }
+      }
+    },
+    "6029047083286438272": {
+      "designation": "Gaia DR4 6029047083286438272",
+      "source_id": "6029047083286438272",
+      "period_min": "3.8000627358",
+      "period_s": "228.003764148",
+      "frequency_cpd": "378.9411123227",
+      "candidate_type": "Unresolved rapid variable",
+      "evidence": "351.22 mmag. A nearby star may contribute.",
+      "measurement": {
+        "id": "6029047083286438272",
+        "ra_deg": "256.72651332",
+        "dec_deg": "-29.52271232",
+        "position": "catalogue",
+        "period_min": "3.8000627358",
+        "n": "44",
+        "span_days": "1858.02",
+        "power": "0.68752",
+        "first": "0.51233",
+        "last": "0.72445",
+        "phase_shift": "0.037",
+        "pp_mmag": "351.22",
+        "assessment": "exploratory",
+        "note": "Check host or contamination. Prior split, peak or significance check inconclusive."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "4042449680461948800": {
+      "designation": "Gaia DR4 4042449680461948800",
+      "source_id": "4042449680461948800",
+      "period_min": "4.8737081795",
+      "period_s": "292.42249077",
+      "frequency_cpd": "295.4629097526",
+      "candidate_type": "Rapid signal",
+      "evidence": "122.23 mmag. The fit is less consistent.",
+      "measurement": {
+        "id": "4042449680461948800",
+        "ra_deg": "270.65211",
+        "dec_deg": "-33.53866",
+        "position": "catalogue",
+        "period_min": "4.8737081795",
+        "n": "50",
+        "span_days": "1825.4",
+        "power": "0.69021",
+        "first": "0.59019",
+        "last": "0.81202",
+        "phase_shift": "-0.0604",
+        "pp_mmag": "122.23",
+        "assessment": "exploratory",
+        "note": "Check host or contamination. Prior split, peak or significance check inconclusive."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "5936070112227113344": {
+      "designation": "Gaia DR4 5936070112227113344",
+      "source_id": "5936070112227113344",
+      "period_min": "5.766005",
+      "period_s": "345.9603",
+      "frequency_cpd": "249.7396377561",
+      "candidate_type": "Two period choices",
+      "evidence": "44.91 mmag. Gaia also lists 23.24708 min.",
+      "measurement": {
+        "id": "5936070112227113344",
+        "ra_deg": "253.64817593",
+        "dec_deg": "-52.94705753",
+        "position": "catalogue",
+        "period_min": "5.766005",
+        "n": "78",
+        "span_days": "1867.78",
+        "power": "0.62074",
+        "first": "0.81343",
+        "last": "0.3813",
+        "phase_shift": "-0.0269",
+        "pp_mmag": "44.91",
+        "assessment": "exploratory",
+        "note": "Gaia short-timescale period 23.24708 min also needs testing."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    },
+    "4036324369853456256": {
+      "designation": "Gaia DR4 4036324369853456256",
+      "source_id": "4036324369853456256",
+      "period_min": "7.6766668239",
+      "period_s": "460.600009434",
+      "frequency_cpd": "187.5814117029",
+      "candidate_type": "Competing periods",
+      "evidence": "422.08 mmag. A 2.72636 min peak competes.",
+      "measurement": {
+        "id": "4036324369853456256",
+        "ra_deg": "271.43407",
+        "dec_deg": "-37.60846",
+        "position": "catalogue",
+        "period_min": "7.6766668239",
+        "n": "44",
+        "span_days": "1663.53",
+        "power": "0.63907",
+        "first": "0.68792",
+        "last": "0.58936",
+        "phase_shift": "0.0129",
+        "pp_mmag": "422.08",
+        "assessment": "exploratory",
+        "note": "Competing peak at 2.72636 min. Poor global significance. Check host or contamination."
+      },
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4256",
+      "report": "https://skydex.org/gaia-periodic-fields",
+      "ztf": {}
+    }
+  }
+}
