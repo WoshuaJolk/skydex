@@ -6,6 +6,8 @@
 - `decam_measurements.csv`: DECam g, r and i measurements of the star (`star` = 0) and 69 others within 90 arcsec, from NOIRLab Source Catalog DR2: magnitude in its fixed aperture `aper2`, and position against the catalogue in milliarcseconds.
 - `decam_stars.csv`: positions and magnitudes of those stars.
 - `eros.csv`: EROS-2 R and B (VizieR II/390, star lm0620k5230, 0.6 arcsec away; Afonso et al. 2026).
+- `check_atlas.py`: looks for a second rise in ATLAS and gives the limit. Run `uv run --with numpy,pandas python check_atlas.py` (seconds).
+- `atlas_nightly.csv`: ATLAS forced photometry on difference images, averaged by night, band (o orange, c cyan) and telescope: flux against the ATLAS reference image in microjansky, its error, number of exposures.
 - `make_figure.py`: draws the figure.
 
 ## The star
@@ -27,6 +29,13 @@ A second analysis, by an AI agent that was not given these numbers (it knew that
 
 ## EROS-2
 The shape and height of the simplest lens are tried every 10 days where 6 or more nights lie within 60 days: 150 dates in R and 179 in B, all excluded at 5 sigma. Not tested in either band, for lack of nights: 1997.3 to 1997.7, 1998.3 to 1998.8 and 1999.2 to 1999.5.
+
+## ATLAS, 2022 to 2026
+3,116 exposures of 30 s at the place of the star, 21 January 2022 to 26 December 2026, from the telescopes in South Africa and Chile. Exposures with an error of 60 microjansky or more or a poor fit (chi/N of 3 or more) are left out, and so are single exposures more than 4 errors from the median of their night; 2,944 are left, on 680 nights.
+
+The star's usual light is 91 microjansky in c and 139 in o, taken from its DECam magnitudes (c halfway between g and r, o halfway between r and i). A rise like that of 2019 (0.171 mag) would add 15 and 24. Averages over 60 days scatter by 2.1 (c) and 2.4 (o), no more than their errors, so the star was steady.
+
+`check_atlas.py` tries the shape of the simplest lens and that of the pointed bump every 10 days, 180 peak dates from 22 January 2022 to 17 December 2026, with a free zero level for each band and telescope and all errors multiplied by 1.15. The best height is never above 0.17 (lens) or 0.18 (bump) of that of 2019, both within 1.6 errors of zero. A rise as high as in 2019 is excluded at every date, by 7.3 and 6.5 sigma at the worst one (June 2022, few nights) and by 13 and 12 usually. At 3 sigma the highest rise allowed is 0.09 and 0.10 mag at the worst date and usually 0.05. A change so slow that it lasts for years would be missed, because the zero level is free.
 
 ## Control
 8,845 ordinary stars toward the Magellanic Clouds went through the same search; none passes. Of 267 stars there with a lens probability from Gaia, this one passes. It misses the strictest grade only because that asks for 0.3 mag.
