@@ -1,0 +1,27 @@
+{
+ "name": "TYC 3997-1056-1",
+ "gaia_dr4_source_id": "2013517334513395072",
+ "inner_orbit": {
+  "period_d": [
+   23.92937,
+   0.002146
+  ],
+  "eccentricity": [
+   0.635314,
+   0.010271
+  ],
+  "periastron_d": [
+   -3.672597,
+   0.046221
+  ]
+ },
+ "inner_orbit_source": "Gaia DR4 nss_two_body_orbit, solution type AstroSpectroSB1; periastron in days after 2017.5; [value, error]",
+ "masses_sun": [
+  0.69,
+  0.47
+ ],
+ "luminosity_sun": 0.166,
+ "times": "days after 2017.5 (JD 2457936.875)",
+ "g_mag": 10.67,
+ "radius_sun": 0.81
+}
