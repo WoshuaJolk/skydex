@@ -392,7 +392,7 @@ Warm dust farther out takes up the light of the center and glows in the infrared
 - **The second program finds more rises than falls,** 42 against 24; ours finds 43 and 45. In the middle its humps are about 8 in 100 brighter in the new spectra, a small shift between the telescopes.
 - **Light lost beside the opening.** The telescopes look through openings of different size (3 to 1.5 arcseconds), and the calm gas reaches farther out than the fast gas. So our yardstick can be off, by our estimate 10 to 20 in 100. Sulfur against oxygen can't show this, because both come from calm gas. A change counts only if it is twofold with and without the yardstick.
 - **Only the dust is an independent witness,** and in 8 of the 80 it went the other way.
-- **Some are missing:** quasars that went out, and 18 from published lists of changing ones, which we had taken out beforehand. With these put back our program gives 6.8 in 100.
+- **Some are missing:** quasars that went out, and 18 from the list of Guo et al. 2025, which we had taken out beforehand. With these put back our program gives 6.8 in 100.
 - No single quasar in the list is sure. All programs come from AI models of the same kind. No astronomer has checked this.
 
 ## Earlier work
@@ -409,7 +409,23 @@ Such changes are well known. We found nobody who counts every twofold change, up
 
 - [Wang and Shi 2023](https://arxiv.org/abs/2308.13185): how strongly 2,856 quasars flicker in infrared and visible light, no clear link; no direction, no lines.
 - Dust that followed, in 10 to 68 changing centers: [Sheng et al. 2017](https://arxiv.org/abs/1707.02686), [Yang et al. 2018](https://arxiv.org/abs/1711.08122), [Lyu et al. 2022](https://arxiv.org/abs/2202.02718).
-- **At least six of our 88 stand in other people's lists of changing centers.** We learned that only after this page was online. Three are in [G. Chen et al. 2026](https://arxiv.org/abs/2605.24429): J132242.48-022521.9, J122951.48+335920.1 and J132935.42+221610.4, the first two among their 12 that changed more than once. Three are in [Jordan 2026](https://doi.org/10.5281/zenodo.25663960), posted the day before this page: J120014.08-004638.7 and J144841.35+021233.2, weaker there as in ours, and J141630.82+013708.1. In that one the hump had more than doubled by June 2021, and in Jordan's spectrum of April 2024 it is weaker than in 2001. So it seems to have risen and fallen again. All six stay in the count, because they came in by the same rule as the others.
+
+**At least 14 of our 88 stand in other people's lists of changing centers.** We compared them with the older lists only after this page was online. That was our mistake.
+
+| List | Which of our 88 stand there, and which way they changed |
+|---|---|
+| [MacLeod et al. 2019](https://arxiv.org/abs/1810.00087) | J074511.98+380911.3, weaker |
+| [Graham et al. 2020](https://arxiv.org/abs/1905.02262) | J095536.70+103752.4, stronger. J144202.82+433708.7, weaker. J130749.62+350140.3, a little stronger |
+| [Green et al. 2022](https://arxiv.org/abs/2201.09123) | J021359.79+004226.8 and J135415.54+515925.8, weaker |
+| [Guo et al. 2024](https://arxiv.org/abs/2307.08289) | J153920.83+020857.2, weaker, as a candidate, from the same two spectra as ours |
+| [Dong et al. 2025](https://arxiv.org/abs/2408.07335) | J083826.50+371906.7, stronger. Also J095536.70+103752.4, stronger, and J021359.79+004226.8, weaker |
+| [G. Chen et al. 2026](https://arxiv.org/abs/2605.24429) | J132242.48-022521.9, J122951.48+335920.1 and J132935.42+221610.4, weaker. The first two are among their 12 that changed more than once |
+| [Jordan 2026](https://doi.org/10.5281/zenodo.25663960), posted the day before this page | J120014.08-004638.7, J144841.35+021233.2 and J141630.82+013708.1, weaker |
+
+- **Twelve went the same way as in ours.** But by the numbers of G. Chen et al. the hydrogen light of J122951.48+335920.1 was nearly back in the DESI spectrum that we used, too. By ours the hump was still just below half.
+- **Two went the other way, at another time.** J141630.82+013708.1 had more than doubled its hump by June 2021, and in Jordan's spectrum of April 2024 it is weaker than in 2001. J130749.62+350140.3 was a little stronger in 2017 than in 2006, and less than half as strong in our spectrum of 2022. So such centers seem to go up and down.
+- [Zeltyn et al. 2024](https://arxiv.org/abs/2401.01933) list J135415.54+515925.8, too, and J074511.98+380911.3 as extremely variable. [Lu and Wang 2025](https://arxiv.org/abs/2510.06753) saw a helium line fade in J144202.82+433708.7.
+- **All 14 stay in the count,** because they came in by the same rule as the others. There may be more: a quasar that others show only in a picture is easily missed.
 
 We read Dabbieri, Wang and Shi and WISE-VAULT in full, of Guo and Temple the parts on method and shares. The README has the rest.
 
@@ -422,4 +438,4 @@ Made with AI agents. No journal has reviewed it.
 ## Corrections
 
 - 2026-12-27: With the published quasars put back the share is 6.8 in 100, not 6.9. We had given them too much weight.
-- 2026-12-27: At least six of the 88 stand in lists by G. Chen et al. and by Jordan, posted before this page.
+- 2026-12-27: At least 14 of the 88 stand in other people's lists, all older than this page.

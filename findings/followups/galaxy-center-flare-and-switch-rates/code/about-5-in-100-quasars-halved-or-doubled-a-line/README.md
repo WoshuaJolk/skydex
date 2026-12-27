@@ -38,9 +38,33 @@ The graph shows all 80 quasars that halved or doubled the line and have a value 
 - **More earlier work.** [Rumbaugh et al. 2018](https://arxiv.org/abs/1706.07875): in visible light about 10 in 100 quasars changed 2.5 times or more within 15 years, an estimated 30 to 50 with those missed.
 - **Guo et al. 2025.** In 924 of 49,633 pairs (1.9 in 100) at least one broad line, of hydrogen or magnesium, had changed by at least 2.5 times. Of these, 561 also passed their check of the brightness scale (1.1 in 100), and only these they count. At 2.5 times, for H beta alone, we have 2.8 and 1.6. That is no real comparison: they threw out pairs whose oxygen line differs by more than 20 in 100, while we correct the scale, and their quasars are brighter and reach farther, and such ones change less often.
 - **Temple et al. 2023.** Of all 749 at least 8 changed their type within 13 years (1.1 in 100). Of the 412 with enough spectra it was at most 21 within some 10 to 25 years (5.1 in 100). With the play of chance they give 0.7 to 6.2 in 100.
-- **In other people's lists.** In `quasars.csv` the six are the numbers 434, 1987 and 2042 (G. Chen et al. 2026, arXiv 2605.24429, names from the picture files in doi 10.5281/zenodo.21827419) and 365, 2006 and 2813 (Jordan 2026, doi 10.5281/zenodo.25663960).
-- **With the published ones put back.** They come from a longer list, 3,855 pairs instead of 3,344, so each counts 0.867: (88 + 12 x 0.867) of (1,430 + 18 x 0.867) = 6.8 in 100.
+- **In other people's lists.** The table below names the 14. Their places agree with the lists to 2 arcseconds or better; Graham et al. give rounded ones. Later on 27 December 2026 we compared the 88 with about 100 papers and 40 lists by place or full name.
+- **Seen, but not counted among the 14.** MacLeod et al. looked at number 1931 (J121517.19+551235.5) again in 2016: weaker, but they don't call it changed. Number 2042 was a candidate there without a second spectrum.
+- **With the published ones put back.** This means the 18 from the list of Guo et al. 2025, taken out beforehand; the 14 were never out. They come from a longer list, 3,855 pairs instead of 3,344, so each counts 0.867: (88 + 12 x 0.867) of (1,430 + 18 x 0.867) = 6.8 in 100.
 - **How far we read it.** Dabbieri et al., Wang and Shi and WISE-VAULT in full, of Guo et al., Temple et al. and Zeltyn et al. the parts on method and shares, of Runco et al. and Rumbaugh et al. only the summary. We also asked Skydex and Foundation-0's public repository and searched the web seven times on 27 December 2026, and asked Zenodo later that day. SIMBAD was out of order.
+
+## The 14 in other people's lists
+
+`number` is the one in `quasars.csv`. The years are those of the spectra compared.
+
+| Number | Name | Ours | Others |
+|---|---|---|---|
+| 365 | J120014.08-004638.7 | weaker, 2000 to 2021 | [Jordan 2026](https://doi.org/10.5281/zenodo.25663960): weaker, 2000 to 2024 |
+| 426 | J083826.50+371906.7 | stronger, 2002 to 2021 | [Dong et al. 2025](https://arxiv.org/abs/2408.07335): stronger, 2002 to 2020 |
+| 434 | J132242.48-022521.9 | weaker, 2000 to 2022 | [G. Chen et al. 2026](https://arxiv.org/abs/2605.24429): weaker, 2000 to January 2022, partly up again in March 2022 |
+| 487 | J074511.98+380911.3 | weaker, 2000 to 2021 | [MacLeod et al. 2019](https://arxiv.org/abs/1810.00087): weaker, 2000 to 2017. [Zeltyn et al. 2024](https://arxiv.org/abs/2401.01933): extremely variable |
+| 1171 | J095536.70+103752.4 | stronger, 2003 to 2022 | [Graham et al. 2020](https://arxiv.org/abs/1905.02262): stronger, 2003 against 2015 and 2017. Dong et al. 2025: stronger, 2003 to 2020. [Russell 2026](https://doi.org/10.5281/zenodo.24955429): a candidate, picked by its light |
+| 1935 | J021359.79+004226.8 | weaker, 2000 to 2021 | [Green et al. 2022](https://arxiv.org/abs/2201.09123): weaker, 2000 to 2017. Dong et al. 2025: weaker, 2000 to 2016 |
+| 1987 | J122951.48+335920.1 | weaker, 2006 to 2021 | G. Chen et al. 2026: weaker, 2006 to 2015, by their numbers nearly back in 2021 |
+| 2006 | J144841.35+021233.2 | weaker, 2001 to 2022 | Jordan 2026: weaker, 2001 to 2023 |
+| 2042 | J132935.42+221610.4 | weaker, 2007 to 2022 | G. Chen et al. 2026: weaker, 2007 to 2013 |
+| 2278 | J135415.54+515925.8 | weaker, 2002 to 2022 | Green et al. 2022: weaker, 2002 to 2016. Also in Zeltyn et al. 2024 |
+| 2354 | J144202.82+433708.7 | weaker, 2003 to 2022 | Graham et al. 2020: weaker, 2003 to 2017. [Lu and Wang 2025](https://arxiv.org/abs/2510.06753): a helium line weaker, 2003 to 2018 |
+| 2518 | J153920.83+020857.2 | weaker, 2008 to 2021 | [Guo et al. 2024](https://arxiv.org/abs/2307.08289), Table 6, candidates: weaker, from the same two spectra |
+| 2788 | J130749.62+350140.3 | weaker, 2006 to 2022 | Graham et al. 2020: a little stronger, 2006 to 2017 |
+| 2813 | J141630.82+013708.1 | stronger, 2001 to 2021 | Jordan 2026: weaker, 2001 to 2024 |
+
+The names from G. Chen et al. are those of the picture files in doi [10.5281/zenodo.21827419](https://doi.org/10.5281/zenodo.21827419) and of the table J/A+A/714/A157 at VizieR.
 
 Spectra: Sloan Digital Sky Survey (SDSS, BOSS, Data Release 17) and DESI Data Release 1, through SPARCL at NOIRLab's Astro Data Lab. Infrared light: WISE and NEOWISE single exposures from the NASA/IPAC Infrared Science Archive (IRSA). WISE is a project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute of Technology, funded by NASA.
 
