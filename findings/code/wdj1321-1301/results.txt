@@ -1,14 +1,14 @@
 $ python fit_field.py
-SDSS search 5-150 MG: best 60.3 MG, removes 3777 of chi-square 6022; 184 stretched or mirrored copies remove at most 1771 (median 1063)
-VLT  search 5-150 MG: best 60.3 MG, removes 10238 of chi-square 15526; 184 stretched or mirrored copies remove at most 5770 (median 2824)
+SDSS search 5-150 MG: best 60.3 MG, removes 3764 of chi-square 6022; 184 stretched or mirrored copies remove at most 1770 (median 1062)
+VLT  search 5-150 MG: best 60.9 MG, removes 10247 of chi-square 15526; 184 stretched or mirrored copies remove at most 5742 (median 2833)
 
-SDSS symmetric, one shift field 60.58 +- 0.06 MG, spread 1.7 MG, shift +299 +- 10 km/s; chi-square 722 for 904 points
-SDSS wing to the red      field 60.60 +- 0.06 MG, spread 1.7 MG, shift +71 +- 22 km/s, wing 279 +- 36 km/s; chi-square 711 for 904 points
-VLT  symmetric, one shift field 60.98 +- 0.04 MG, spread 1.9 MG, shift +299 +- 6 km/s; chi-square 6600 for 1040 points
-VLT  wing to the red      field 60.96 +- 0.04 MG, spread 1.8 MG, shift +57 +- 7 km/s, wing 349 +- 16 km/s; chi-square 5843 for 1040 points
+SDSS symmetric, one shift field 60.60 +- 0.06 MG, spread 1.7 MG, shift +358 +- 10 km/s; chi-square 728 for 904 points
+SDSS wing to the red      field 60.62 +- 0.06 MG, spread 1.7 MG, shift +136 +- 23 km/s, wing 267 +- 37 km/s; chi-square 718 for 904 points
+VLT  symmetric, one shift field 60.99 +- 0.04 MG, spread 1.9 MG, shift +360 +- 6 km/s; chi-square 6628 for 1040 points
+VLT  wing to the red      field 60.97 +- 0.04 MG, spread 1.8 MG, shift +118 +- 7 km/s, wing 343 +- 16 km/s; chi-square 5942 for 1040 points
 
-VLT  H-beta  line, computed limit 5120.4 A (5118.6 A at 55 MG, 5120.1 at 65): half of peak height reached at 5121.33 +- 0.05 and 5124.50 +- 0.08 A, mean place 5123.3 +- 0.1 A, peak 23 %
-VLT  H-alpha line, computed limit 7089.8 A (7087.8 A at 55 MG, 7087.4 at 65): half of peak height reached at 7090.16 +- 0.05 and 7102.26 +- 0.16 A, mean place 7097.0 +- 0.1 A, peak 32 %
+VLT  H-beta  line, computed limit 5119.6 A (5117.9 A at 55 MG, 5119.2 at 65): half of peak height reached at 5121.33 +- 0.05 and 5124.50 +- 0.08 A, mean place 5123.3 +- 0.1 A, peak 23 %
+VLT  H-alpha line, computed limit 7088.3 A (7086.4 A at 55 MG, 7085.7 at 65): half of peak height reached at 7090.16 +- 0.05 and 7102.26 +- 0.16 A, mean place 7097.0 +- 0.1 A, peak 32 %
 
 $ python check_cycle.py search
 Light cycle at 149.601 min; phase 0 is BMJD 59000
@@ -37,47 +37,47 @@ Search Gaia G + ZTF g + ZTF r 0.1 to 720 cycles a day: best 149.6003 min (gain 6
 
 $ python check_lines.py
 1. Lines at 61 million gauss (strength; movement in A per million gauss; * = marked in black in the figure)
-   4023.6 A  strength 0.07    -6.4 *
-   4036.1 A  strength 0.05    -6.0 *
-   4190.1 A  strength 0.06    -7.8 *
-   4295.1 A  strength 0.11   -11.0 *
-   4295.1 A  strength 0.11   -11.0 *
-   4451.6 A  strength 0.06    -8.8 *
-   4520.2 A  strength 0.21   -11.1 *
-   4545.0 A  strength 0.13    -6.7 *
-   4642.7 A  strength 0.08    -5.1 *
-   4842.4 A  strength 0.10    -4.6 *
-   4987.2 A  strength 0.20   -25.1 
-   5051.1 A  strength 0.60   -23.9 
-   5120.4 A  strength 0.02    +0.1 *
-   5166.0 A  strength 1.67   -22.1 
-   5255.2 A  strength 0.81   -20.5 
-   5453.0 A  strength 0.14   -16.0 
-   5740.6 A  strength 0.06   -20.1 
-   6262.7 A  strength 0.68    -8.1 *
-   6262.7 A  strength 0.68    -8.1 *
-   6316.8 A  strength 0.48    -5.9 *
-   6366.6 A  strength 0.86    -5.6 *
-   6964.5 A  strength 0.14    -3.6 *
-   7089.7 A  strength 0.43    -0.2 *
-   7318.1 A  strength 1.18    +5.7 *
-   7498.4 A  strength 0.57   +10.8 *
+   4023.2 A  strength 0.07    -6.4 *
+   4035.7 A  strength 0.05    -6.0 *
+   4189.0 A  strength 0.06    -7.8 *
+   4294.4 A  strength 0.11   -11.0 *
+   4294.4 A  strength 0.11   -11.0 *
+   4450.4 A  strength 0.06    -8.8 *
+   4518.8 A  strength 0.21   -11.1 *
+   4544.6 A  strength 0.13    -6.8 *
+   4642.3 A  strength 0.08    -5.1 *
+   4841.3 A  strength 0.10    -4.6 *
+   4986.3 A  strength 0.20   -25.1 
+   5050.3 A  strength 0.60   -23.9 
+   5119.6 A  strength 0.02    +0.0 *
+   5165.3 A  strength 1.67   -22.1 
+   5254.7 A  strength 0.81   -20.5 
+   5452.9 A  strength 0.14   -16.0 
+   5739.3 A  strength 0.06   -20.1 
+   6262.1 A  strength 0.69    -8.1 *
+   6262.1 A  strength 0.69    -8.1 *
+   6316.4 A  strength 0.48    -5.9 *
+   6366.2 A  strength 0.86    -5.6 *
+   6962.7 A  strength 0.14    -3.7 *
+   7088.1 A  strength 0.43    -0.3 *
+   7316.8 A  strength 1.18    +5.7 *
+   7497.3 A  strength 0.57   +10.8 *
 
 2. Reddest place between 5 and 150 million gauss
-  H-beta  5120.4 A, at 61.9 million gauss
-  H-alpha 7089.8 A, at 59.7 million gauss
+  H-beta  5119.6 A, at 61.7 million gauss
+  H-alpha 7088.3 A, at 59.5 million gauss
 
 3. Peaks minus computed places (A)
-  4653 computed 4642.7:  SDSS +7.5,  VLT +7.4
-  4851 computed 4842.4:  SDSS +8.2,  VLT +7.5
-  5124 computed 5120.4:  SDSS +3.1,  VLT +3.1
-  6273 computed 6262.7:  SDSS +6.8,  VLT +4.3
-  6321 computed 6316.8:  SDSS +7.8,  VLT +6.1
-  6372 computed 6366.6:  SDSS +6.7,  VLT no data
-  6971 computed 6964.5:  SDSS +7.2,  VLT +6.0
-  7096 computed 7089.7:  SDSS +6.9,  VLT +6.5
-  7325 computed 7318.1:  SDSS +6.8,  VLT +8.8
-  7499 computed 7498.4:  SDSS +2.4,  VLT +6.8
+  4653 computed 4642.3:  SDSS +7.8,  VLT +7.7
+  4851 computed 4841.3:  SDSS +9.2,  VLT +8.5
+  5124 computed 5119.6:  SDSS +3.9,  VLT +3.9
+  6273 computed 6262.1:  SDSS +7.3,  VLT +4.9
+  6321 computed 6316.4:  SDSS +8.2,  VLT +6.5
+  6372 computed 6366.2:  SDSS +7.1,  VLT no data
+  6971 computed 6962.7:  SDSS +9.0,  VLT +7.8
+  7096 computed 7088.1:  SDSS +8.5,  VLT +8.0
+  7325 computed 7316.8:  SDSS +8.1,  VLT +10.1
+  7499 computed 7497.3:  SDSS +3.4,  VLT +7.8
 
 4. Broad excess, 4,920 to 5,310 A without the narrow peak at 5,124 (mean height; area; area per unit of computed strength)
   SDSS smooth curve of degree 2: 2.1 %, 7.5 A, 2.3 A
