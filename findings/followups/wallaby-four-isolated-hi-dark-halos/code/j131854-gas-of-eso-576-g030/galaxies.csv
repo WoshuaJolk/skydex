@@ -1,0 +1,2 @@
+cloud,listed_ra,listed_dec,gas_cz_km_s,gas_w50_km_s,distance_mpc,isolation_in_entry_kpc,galaxy,galaxy_ra,galaxy_dec,galaxy_cz_km_s,redshift_from,r_mag,note
+J131854-183512,199.72329,-18.59368,2441.4,107.3,34.9,298,ESO 576-G030,199.746175,-18.58795,2581,"Ogando et al. 2008, through NED (+- 23)",,"6dFGS (Jones et al. 2009) cz 2537 +- 45; gas of the whole galaxy cz 2528 (WALLABY J131859-183522)"
