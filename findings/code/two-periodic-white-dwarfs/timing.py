@@ -1,4 +1,4 @@
-"""Fixed-period checks on the seven Gaia series. Requires Python, NumPy and SciPy."""
+"""Fixed-period checks on the eight Gaia series. Requires Python, NumPy and SciPy."""
 from pathlib import Path
 import csv
 import numpy as np
@@ -36,6 +36,8 @@ def measure(arr,period):
     return dict(n=len(t),**{k:float('%.8g'%v) for k,v in allpts.items()})
 
 if __name__=='__main__':
+    from double5377 import compare
+    compare()
     root=Path(__file__).resolve().parent
     for row in csv.DictReader((root/'sample.csv').open(encoding='utf8')):
         d=np.loadtxt(root/row['file'],delimiter=',',skiprows=1)
