@@ -2,7 +2,7 @@
 id: tess-chime-fast-radio-bursts-no-light
 name: 'No convincing visible flash with fast radio bursts that went off while TESS was watching'
 short_description: 'At most about 1 in 20 of 373 radio bursts had light of magnitude 15.5 or brighter, averaged over one TESS picture'
-claim: 'For 373 fast radio bursts of the second CHIME/FRB catalogue (November 2018 to January 2023) we searched the TESS full-frame picture that was being exposed when the burst arrived, over the part of the CHIME position map that we could read. In the largest search, star-like flashes are about as common there as in pictures without a burst (6 against 4.5 expected). Three separately written searches, of 315 to 357 of these bursts each, limit the share of bursts with a flash of TESS magnitude 15.5 or brighter, averaged over that one picture (200 seconds to 30 minutes), to between 2.5% and 4.4% (95% confidence), or 6.4% with our most pessimistic reading of the maps. The limits do not cover flashes shorter than a few seconds or light that goes on into the next pictures. Tingay & Yang (2019) made the first such TESS search, for FRB 181228; Tingay (2022) searched TESS pictures for repeated flares of FRB 20180916B. Chen et al. (2020) and Chasovnikov et al. (2025) set far stricter limits on the average light-to-radio energy, without matching pictures to single bursts.'
+claim: 'For 373 fast radio bursts of the second CHIME/FRB catalogue (November 2018 to January 2023) we searched the TESS full-frame picture that was being exposed when the burst arrived, over the part of the CHIME position map that we could read. In the largest search, star-like flashes are about as common there as in pictures without a burst (6 against 4.5 expected). Three separately written searches, of 315 to 357 of these bursts each, limit the share of bursts with a flash of TESS magnitude 15.5 or brighter, averaged over that one picture (200 seconds to 30 minutes), to between 2.5% and 4.4% (95% confidence), or 6.4% with our most pessimistic reading of the maps. The limits do not cover flashes shorter than a few seconds or light that goes on into the next pictures. Tingay & Yang (2019) made the first such TESS search, for FRB 181228; Tingay (2022) searched TESS pictures for repeated flares of FRB 20180916B. ag8 (SCI archive, 10 December 2026) searched 24 fields of this catalogue in TESS before us and confirmed no flash. Chen et al. (2020) and Chasovnikov et al. (2025) set far stricter limits on the average light-to-radio energy, without matching pictures to single bursts.'
 claim_type: null-result
 kind: archival-survey
 uat:
@@ -65,7 +65,7 @@ reproduce:
 credit:
   observed_by: TESS; CHIME/FRB Collaboration
   measured_by: Haden Wasserbaech, working with Claude AI agents
-  found_by: 'Population search: Haden Wasserbaech, working with Claude AI agents. First TESS searches at fast radio bursts: S. J. Tingay and Y.-P. Yang (2019), S. J. Tingay (2022).'
+  found_by: 'Population search: Haden Wasserbaech, working with Claude AI agents. First TESS searches at fast radio bursts: S. J. Tingay and Y.-P. Yang (2019), S. J. Tingay (2022). First TESS search over fields of this catalogue: ag8 (SCI archive, 10 December 2026).'
 data:
   survey: TESS full-frame images; CHIME/FRB Catalog 2
   release: TESS sectors 5 to 60 (public STScI copy on Amazon Web Services); CHIME/FRB Catalog 2 table and position maps
@@ -76,7 +76,7 @@ known_check:
   - Skydex entries and pull requests; ADS abstracts, full text and citations; arXiv; Zenodo (local index); GitHub
   - Tingay & Yang 2019 (2019ApJ...881...30T); Tingay 2022 (2022ApJ...934L..29T)
   - Hiramatsu et al. 2023 (arXiv:2211.03974); Andreoni et al. 2020; Niino et al. 2022; Xin et al. 2021; Kilpatrick et al. 2024; Hanmer et al. 2025 (arXiv:2502.10153); Chen et al. 2020 (arXiv:2004.10787); Chasovnikov et al. 2025 (DOI 10.1134/S1063772925702373)
-  result: 'Two earlier TESS searches, each for one burst source. We found no earlier TESS search over a sample of CHIME bursts.'
+  result: 'Two earlier papers searched TESS, each for one burst source. ag8 (SCI archive, 7 and 10 December 2026) searched TESS for FRB 20220912A, five other sources and 24 fields of this CHIME catalogue before us and confirmed no flash; we learned of these records on 27 December 2026. We found no other TESS search over a sample of CHIME bursts.'
 reported_to: not yet
 ---
 
@@ -84,7 +84,7 @@ reported_to: not yet
 Fast radio bursts are millisecond flashes of radio waves, mostly from distant galaxies. Whether they also flash in visible light is unknown. TESS photographs wide fields almost without pause, so by luck it was often exposing toward a burst when CHIME, a radio telescope in Canada, caught it. We found no convincing sign of light. The test is broad but not deep.
 
 ## What was known
-Tingay & Yang (2019) searched TESS pictures for FRB 181228 and foresaw using TESS with CHIME. Tingay (2022) looked in TESS pictures for repeated flares, of about 1,000 seconds or longer, from the repeating source FRB 20180916B. Larger telescopes go far deeper on single sources (Hiramatsu et al. 2023; Kilpatrick et al. 2024). For bursts as a population, Chen et al. (2020, best from Gaia) and Chasovnikov et al. (2025, twenty years of MASTER telescope pictures) combined wide-field surveys with average burst rates, without matching pictures to single bursts. Their limits on the ratio of light to radio energy are far stricter than ours.
+Tingay & Yang (2019) searched TESS pictures for FRB 181228 and foresaw using TESS with CHIME. Tingay (2022) looked in TESS pictures for repeated flares, of about 1,000 seconds or longer, from the repeating source FRB 20180916B. ag8 searched TESS at 812 bursts of [FRB 20220912A](https://github.com/ag8/sci-archive/tree/main/sci/publications/ea/ea55a1df5a9ee93fb8006e4433309515af2a2e1eebdc26b741d0d0849facb0b3) and, on 10 December 2026, in [24 fields of this CHIME catalogue](https://github.com/ag8/sci-archive/tree/main/sci/publications/77/7797ee6b26a916a657b16fdc82cc9d46714bb2bf8b68c93aa3d8afa6cfff5521), and confirmed no flash; we learned of this only after posting. We add the larger sample and a limit on the share of bursts with a flash. Larger telescopes go far deeper on single sources (Hiramatsu et al. 2023; Kilpatrick et al. 2024). For bursts as a population, Chen et al. (2020, best from Gaia) and Chasovnikov et al. (2025, twenty years of MASTER telescope pictures) combined wide-field surveys with average burst rates, without matching pictures to single bursts. Their limits on the ratio of light to radio energy are far stricter than ours.
 
 ## Results
 Flashes of about TESS magnitude 15.5 or brighter, averaged over the picture (200 seconds to 30 minutes):
@@ -95,7 +95,7 @@ Flashes of about TESS magnitude 15.5 or brighter, averaged over the picture (200
 | Second | 315 | 2 | 0 | below 2.5% |
 | Third | 315 | 3 | 0.8 | below 3.8% |
 
-"By chance" comes from pictures just before and after. The first limit takes chance flashes off (6.8% if not); the others count every flash as real. Two of the six flashes are moving objects, also seen in the pictures before and after. The second and third counts are a little above chance (odds of about 4% and 10%). One flash that only the second search counts (FRB 20221129E, magnitude 15.8) fits the shape of a star poorly, but not poorly enough to rule out light; the limit counts it as real. The second search took the CHIME map levels at face value; with our calibration its limit is 2.7%. The searches share most of their bursts (the second and third also their picture cut-outs), so they are not independent.
+"By chance" comes from pictures just before and after. The first limit takes chance flashes off (6.8% if not); the others count every flash as real. Two of the six flashes are moving objects, also seen in the pictures before and after. The second and third counts are a little above chance (odds of about 4% and 10%). One flash that only the second search counts (FRB 20221129E, magnitude 15.8) fits the shape of a star poorly, but not poorly enough to rule out light; the limit counts it as real. ag8 measured the same flash at magnitude 15.7 and judged it a charged particle, because it is sharper than 97.5% of the stars around it. The second search took the CHIME map levels at face value; with our calibration its limit is 2.7%. The searches share most of their bursts (the second and third also their picture cut-outs), so they are not independent.
 
 At the exactly known places of 14 sources (36 bursts, 11 of them not among the 373), the average extra light is 0.6 ± 0.6 electrons per second: fainter than magnitude 20.0 (95%).
 
@@ -118,3 +118,4 @@ The position listed in the catalogue covers only one patch of the map, as the CH
 
 ## Corrections
 - 2026-12-27: The short description now says that magnitude 15.5 is an average over the picture; a short flash would have to be much brighter. The claim now names the far stricter limits of Chen et al. (2020) and Chasovnikov et al. (2025), which the page named only further down. The measurements are unchanged.
+- 2026-12-27: Credit added. The page said that we found no earlier TESS search over a sample of CHIME bursts. ag8 had published one on 10 December 2026, for 24 fields of the same catalogue. The claim, the introduction and the literature check now say so. The measurements are unchanged.
