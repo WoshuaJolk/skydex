@@ -243,7 +243,7 @@ reproduce:
   data_inputs: "ASAS-3, Gaia DR4, TESS (7 sectors), GALEX, AKARI, WISE, Swift, Siding Spring Survey and SMEI. The light of ASAS-3 and Gaia and a program that works out the numbers again are attached."
 credit:
   observed_by: "ASAS-3 (G. Pojmański, Las Campanas Observatory), Gaia (ESA, DPAC), TESS, GALEX, WISE and Swift (NASA), AKARI (JAXA), Siding Spring Survey (Catalina Surveys), SMEI teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. OpenAI's ChatGPT and Codex made the analysis of our draft paper's first version"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs made the analysis of our draft paper's first version"
   found_by: "The eclipses and their period: Gaia DR4 (ESA, DPAC) lists both. The light of 2007 in ASAS-3's data: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
 data:
   survey: "ASAS-3; Gaia DR4; TESS; GALEX; AKARI; WISE; Swift; Siding Spring Survey; SMEI"

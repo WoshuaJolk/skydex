@@ -100,8 +100,8 @@ reproduce:
   data_inputs: "Public archives: WISE and NEOWISE, SPHEREx, VISTA (VVV, VVVX), ASAS-3, Gaia, TESS, GALEX, Pan-STARRS1, SkyMapper, ASKAP and MeerKAT radio surveys."
 credit:
   observed_by: "WISE and NEOWISE, SPHEREx, VISTA (ESO surveys VVV and VVVX), ASAS-3, Gaia (ESA), TESS, GALEX, Pan-STARRS1, SkyMapper, ATLAS, ZTF, RACS and VAST (CSIRO), MeerKAT, VLASS, Spitzer, Webb, UKIDSS, DECam, NEWFIRM, CFHT, XMM-Newton, Chandra and Swift teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. OpenAI's ChatGPT and Codex wrote the first version of our draft paper on Pavo"
-  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty; for Norma 2020 ChatGPT (OpenAI) found the eruption and the first hint of the line"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs wrote the first version of our draft paper on Pavo"
+  found_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty; for Norma 2020 another AI program found the eruption and the first hint of the line"
 data:
   survey: "WISE and NEOWISE; SPHEREx; VISTA; ASAS-3; Gaia; TESS; GALEX; Pan-STARRS1; SkyMapper; RACS; VAST; MeerKAT"
   release: "Public archive data"
@@ -216,7 +216,7 @@ An AI agent of the same model measured every eruption a second time, at least in
 
 ## What speaks against it
 
-- **Norma would be an unusual nova.** Its radio light came late, has the wrong color for a thick cloud and, unless it is nearer than about 7,500 light-years, is stronger than in 13 comparable novae. The line hardly fades. The eruption and the first hint of the line were found with ChatGPT, and we knew them.
+- **Norma would be an unusual nova.** Its radio light came late, has the wrong color for a thick cloud and, unless it is nearer than about 7,500 light-years, is stronger than in 13 comparable novae. The line hardly fades. The eruption and the first hint of the line were found with another AI program, and we knew them.
 - **Two merged stars** are not excluded for Ara 2010, Scutum, Sagittarius 2016 and Scorpius 2010. Only three to seven known mergers could be compared.
 - **Scorpius 2010** kept its brightness for half a year, which 1 of 40 novae did. We can't explain that.
 - **A young star** is not excluded for Scorpius 2016, nor a dying star that flares up once more for Scutum.

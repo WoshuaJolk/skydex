@@ -154,7 +154,7 @@ reproduce:
   data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The averaged flash times and a program that fits them again are attached; the single exposures are not."
 credit:
   observed_by: "ZTF, ATLAS, WISE and NEOWISE, and Gaia (ESA/DPAC) teams"
-  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. ChatGPT and Codex agents (OpenAI) wrote versions 1 and 2 of our draft paper"
+  measured_by: "AI agents of the SETIswarm project, run by @emrgnt-cmplxty, from public data. Other AI programs wrote versions 1 and 2 of our draft paper"
   found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
 data:
   survey: "ZTF; ATLAS; WISE and NEOWISE; Gaia"
