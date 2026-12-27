@@ -1,0 +1,49 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+! institution University of Illinois Urbana-Champaign
+# observers
+! name D. James
+! name A. Drlica-Wagner
+# measurers
+! name W. Li
+! name S. Mohammad
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive, proposal 2019A-0305.
+! line Positions on Gaia DR3, obsTime mid-exposure (UTC), magnitudes tied to Pan-STARRS DR2.
+! line Equal credit: Wentao Li, Samir Mohammad, Mithil Salunkhe.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2025 MZ348|CCD|W84|2021-07-27T06:22:11.8Z|293.497424|-26.478098|0.08|0.08|Gaia3|22.22|0.14|Pz|PS1_DR2|DECam expnum 1020451; S/N 7.7
+2025 MZ348|CCD|W84|2021-07-27T06:26:11.1Z|293.497378|-26.478101|0.08|0.08|Gaia3|22.08|0.15|Pz|PS1_DR2|DECam expnum 1020453; S/N 7.6
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+! institution University of Illinois Urbana-Champaign
+# observers
+! name D. Schlegel
+! name S. Tolley
+# measurers
+! name W. Li
+! name S. Mohammad
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images, NOIRLab Astro Data Archive, proposal 2014B-0404.
+! line Positions on Gaia DR3, obsTime mid-exposure (UTC), magnitudes tied to Pan-STARRS DR2.
+! line Equal credit: Wentao Li, Samir Mohammad, Mithil Salunkhe.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2025 MZ348|CCD|W84|2023-06-16T06:49:48.7Z|295.844613|-26.367674|0.05|0.05|Gaia3|22.63|0.08|Pr|PS1_DR2|DECam expnum 1214762; S/N 14.0
+2025 MZ348|CCD|W84|2023-06-16T06:51:31.3Z|295.844589|-26.367698|0.05|0.05|Gaia3|22.64|0.09|Pr|PS1_DR2|DECam expnum 1214763; S/N 13.5
