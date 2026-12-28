@@ -1,0 +1,66 @@
+name,type,mpc,camera,counted,nights,deepest,place,seen-11,seen-11.5,seen-13,twice-11,twice-11.5,twice-13,listed-11,listed-11.5,listed-13,verdict
+2011aq,II,22.9,Pan-STARRS,yes,3,18.85,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nothing
+2011co,IIP,31.3,Pan-STARRS,yes,1,21.49,public list,0.0,0.33,1.0,0.0,0.0,0.0,0.0,0.33,1.0,nothing
+2012au,Ib,16.4,Pan-STARRS,yes,1,18.81,public list,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,nothing
+2012aw,IIP,8.5,Pan-STARRS,yes,1,21.19,public list,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,nothing
+2012cw,Ic,13.8,Pan-STARRS,yes,3,21.45,public list,1.0,1.0,1.0,0.71,0.71,0.71,1.0,1.0,1.0,nothing
+2013ai,II,34.6,Pan-STARRS,yes,2,20.49,public list,0.0,0.0,0.86,0.0,0.0,0.0,0.0,0.0,0.86,nothing
+2013aq,IIP,36.9,Pan-STARRS,yes,1,20.90,public list,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,nothing
+2013bu,II,15.0,Pan-STARRS,yes,1,19.90,public list,0.14,0.64,1.0,0.0,0.0,0.0,0.14,0.64,1.0,nothing
+2013dk,Ic,20.5,Pan-STARRS,yes,1,19.79,public list,0.0,0.0,0.85,0.0,0.0,0.0,0.0,0.0,0.85,nothing
+2014bc,IIP,7.1,Pan-STARRS,yes,0,,public list,0,0,0,0,0,0,0,0,0,not measured
+2014bi,IIP,8.5,Pan-STARRS,yes,2,21.26,public list,1.0,1.0,1.0,0.64,0.64,0.64,1.0,1.0,1.0,nothing
+2016C,IIP,16.6,DECam,yes,1,22.19,public list,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,nothing
+2016bfv,II,39.4,DECam,yes,3,23.51,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2016hgm,II,33.7,DECam,yes,3,23.59,DECam,1.0,1.0,1.0,0.0,0.5,1.0,1.0,1.0,1.0,nothing
+2017byz,II,52.7,DECam,yes,1,21.97,public list,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,nothing
+2017diz,II,38.9,DECam,yes,2,21.19,public list,0.11,0.11,0.78,0.0,0.0,0.0,0.11,0.11,0.78,nothing
+2017fem,IIP,60.0,DECam,yes,3,20.53,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,nothing
+2017jbj,II,57.8,DECam,yes,3,23.43,public list,1.0,1.0,1.0,0.07,0.79,1.0,1.0,1.0,1.0,nothing
+2018lcd,II,30.0,DECam,yes,3,23.68,ZTF,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2019dxd,II,53.5,DECam,yes,6,23.17,public list,0.86,1.0,1.0,0.0,0.0,1.0,0.86,1.0,1.0,nothing
+2019mhm,IIP,45.3,DECam,yes,2,22.87,public list,0.86,0.93,1.0,0.0,0.0,1.0,0.86,0.93,1.0,nothing
+2019rn,IIb,55.7,DECam,yes,3,21.44,ZTF,0.0,0.0,0.93,0.0,0.0,0.0,0.0,0.0,0.93,nothing
+2019yc,IIb,62.1,DECam,yes,3,23.79,ZTF,0.86,1.0,1.0,0.0,0.0,0.86,0.86,1.0,1.0,nothing
+2020mjm,II,22.0,DECam,yes,1,23.10,ZTF,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,nothing
+2021acvl,Ic,37.5,DECam,yes,1,21.89,ZTF,0.0,0.57,1.0,0.0,0.0,0.0,0.0,0.57,1.0,nothing
+2021bge,II,58.2,DECam,yes,1,21.90,public list,0.0,0.07,1.0,0.0,0.0,0.0,0.0,0.07,1.0,nothing
+2021koj,II,61.3,DECam,yes,1,22.57,DECam,0.14,0.14,1.0,0.0,0.0,0.0,0.14,0.14,1.0,nothing
+2021kos,Ib,23.4,DECam,yes,2,22.98,ZTF,1.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,1.0,nothing
+2021ltk,II,58.4,DECam,yes,1,22.65,DECam,0.07,0.21,1.0,0.0,0.0,0.0,0.07,0.21,1.0,nothing
+2021mwj,II,27.4,DECam,yes,3,23.03,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2021qcs,II,48.2,DECam,yes,3,23.05,ZTF,0.86,1.0,1.0,0.0,0.0,0.86,0.86,1.0,1.0,nothing
+2021qwq,II,47.0,DECam,yes,2,22.09,public list,0.14,0.36,1.0,0.0,0.0,1.0,0.14,0.36,1.0,nothing
+2022pv,II,48.4,DECam,yes,1,21.12,public list,0.0,0.0,0.88,0.0,0.0,0.0,0,0,0,nothing
+2022ydv,Ic-BL,62.0,DECam,no,1,22.73,public list,0.0,0.14,1.0,0.0,0.0,0.0,0.0,0.14,1.0,nothing
+2023enr,II,35.0,DECam,yes,2,19.66,public list,0.09,0.09,0.27,0.0,0.0,0.0,0.09,0.09,0.27,nothing
+2023kmk,II,42.8,DECam,yes,5,22.60,DECam,0.64,1.0,1.0,0.0,0.93,1.0,0.43,1.0,1.0,nothing
+2023yzv,II,48.3,DECam,yes,1,20.48,ZTF,0.0,0.0,0.18,0.0,0.0,0.0,0.0,0.0,0.18,nothing
+2024dym,II,60.0,DECam,yes,1,18.23,ZTF,0.07,0.07,0.07,0.0,0.0,0.0,0.07,0.07,0.07,nothing
+2024gfc,II,51.4,DECam,yes,6,22.80,DECam,0.57,1.0,1.0,0.0,0.0,0.0,0,0,0,nothing
+2024phz,II,20.2,DECam,yes,3,22.91,public list,1.0,1.0,1.0,1.0,1.0,1.0,0,0,0,nothing
+2024qc,II,51.4,DECam,yes,1,18.77,public list,0.08,0.08,0.08,0.0,0.0,0.0,0.08,0.08,0.08,nothing
+2025bxe,II,59.8,DECam,yes,1,21.98,public list,0.0,0.0,1.0,0.0,0.0,0.0,0,0,0,nothing
+2025fhl,II,25.7,DECam,yes,2,23.17,ZTF,0.86,1.0,1.0,0.64,0.64,0.64,0,0,0,candidate
+2025tam,II,34.1,DECam,yes,1,22.76,public list,1.0,1.0,1.0,0.0,0.0,0.0,0,0,0,nothing
+2025vzq,Ic,32.2,DECam,yes,1,20.89,ZTF,0.07,0.07,1.0,0.0,0.0,0.0,0,0,0,nothing
+PSN J01232438+0925545,Ib/c,32.9,Pan-STARRS,yes,1,20.61,public list,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,nothing
+PSN J13375721-1754272,IIP,16.6,Pan-STARRS,yes,1,20.61,public list,0.4,1.0,1.0,0.0,0.0,0.0,0.4,1.0,1.0,nothing
+2021qqu,II,8.6,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2023mut,IIb,9.4,ATLAS,yes,24,20.05,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2023hlf,II,9.9,ATLAS,yes,19,19.15,public list,0.0,0.44,1.0,0.0,0.44,1.0,0.0,0.44,1.0,nothing
+2025pht,IIP,10.0,ATLAS,yes,44,20.51,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2023dbc,Ic,10.8,ATLAS,yes,12,20.97,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2022jzc,II,11.5,ATLAS,yes,34,21.38,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2026kid,II,11.7,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2024abfo,II,12.3,ATLAS,yes,26,20.87,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2025mvn,II,12.7,ATLAS,yes,80,21.13,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2021acna,II,13.1,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2026fov,II,14.1,ATLAS,yes,33,21.52,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2018aoq,II,14.1,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2024iss,IIb,14.3,ATLAS,yes,64,21.20,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2026dix,IIb,14.3,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2024abfl,II,14.8,ATLAS,yes,0,,public list,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,not opened: too few nights
+2022pru,II,15.4,ATLAS,yes,42,21.41,public list,0.88,1.0,1.0,0.88,1.0,1.0,0.88,1.0,1.0,nothing
+2026ayt,II,15.4,ATLAS,yes,43,21.24,public list,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,nothing
+2026kie,Ic,16.1,ATLAS,yes,31,20.73,public list,0.33,1.0,1.0,0.33,1.0,1.0,0.33,1.0,1.0,nothing

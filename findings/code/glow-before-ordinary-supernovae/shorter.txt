@@ -1,0 +1,22 @@
+46 supernovae of the Dark Energy Camera and Pan-STARRS, 18 of ATLAS (12 can be measured)
+days before the find on which the ATLAS halves begin: [134, 136, 147, 170]
+glow as in the study
+  -11   cases: two cameras 19.8, ATLAS one half 11.1, both halves 10.2 | together 30.9, at most 14.5 in 100 (without the candidate 9.3) | with both halves only 30.0, at most 14.9
+  -11.5 cases: two cameras 23.7, ATLAS one half 11.9, both halves 11.4 | together 35.6, at most 12.7 in 100 (without the candidate 8.1) | with both halves only 35.1, at most 12.8
+  -13   cases: two cameras 38.9, ATLAS one half 12.0, both halves 12.0 | together 50.9, at most 9.0 in 100 (without the candidate 5.7) | with both halves only 50.9, at most 9.0
+glow from day -130 on
+  -11   cases: two cameras 19.8, ATLAS one half 10.8, both halves 8.1 | together 30.6, at most 14.7 in 100 (without the candidate 9.4) | with both halves only 27.9, at most 16.0
+  -11.5 cases: two cameras 23.7, ATLAS one half 11.9, both halves 9.5 | together 35.6, at most 12.7 in 100 (without the candidate 8.1) | with both halves only 33.2, at most 13.6
+  -13   cases: two cameras 38.9, ATLAS one half 12.0, both halves 11.4 | together 50.9, at most 9.0 in 100 (without the candidate 5.7) | with both halves only 50.3, at most 9.1
+glow from day -110 on
+  -11   cases: two cameras 17.0, ATLAS one half 10.8, both halves 2.6 | together 27.7, at most 16.1 in 100 (without the candidate 10.3) | with both halves only 19.5, at most 22.3
+  -11.5 cases: two cameras 20.8, ATLAS one half 11.8, both halves 2.8 | together 32.6, at most 13.8 in 100 (without the candidate 8.8) | with both halves only 23.6, at most 18.7
+  -13   cases: two cameras 33.8, ATLAS one half 12.0, both halves 3.4 | together 45.8, at most 10.0 in 100 (without the candidate 6.3) | with both halves only 37.2, at most 12.2
+glow from day -90 on
+  -11   cases: two cameras 13.8, ATLAS one half 9.9, both halves 0.8 | together 23.7, at most 18.7 in 100 (without the candidate 12.0) | with both halves only 14.7, at most 29.0
+  -11.5 cases: two cameras 17.4, ATLAS one half 10.9, both halves 1.3 | together 28.3, at most 15.8 in 100 (without the candidate 10.1) | with both halves only 18.7, at most 23.1
+  -13   cases: two cameras 27.7, ATLAS one half 11.6, both halves 1.7 | together 39.3, at most 11.5 in 100 (without the candidate 7.3) | with both halves only 29.4, at most 15.2
+glow from day -75 on
+  -11   cases: two cameras 9.8, ATLAS one half 8.4, both halves 0.0 | together 18.3, at most 23.8 in 100 (without the candidate 15.3) | with both halves only 9.8, at most 41.0
+  -11.5 cases: two cameras 12.6, ATLAS one half 9.4, both halves 0.2 | together 22.1, at most 19.9 in 100 (without the candidate 12.8) | with both halves only 12.8, at most 32.4
+  -13   cases: two cameras 23.8, ATLAS one half 10.6, both halves 0.1 | together 34.4, at most 13.1 in 100 (without the candidate 8.4) | with both halves only 23.9, at most 18.4
