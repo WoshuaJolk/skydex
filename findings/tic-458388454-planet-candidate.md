@@ -2,10 +2,10 @@
 id: tic-458388454-planet-candidate
 name: TIC 458388454
 short_description: A possible giant planet on a three-day orbit around a faint orange star
-claim: A 3.1% dip every 3.05772 days on the K dwarf TIC 458388454 (Tmag 13.6), seen in all three TESS sectors that
-  cover it (2020 to 2023) and in ZTF, fits a companion of about 1.2 Jupiter radii. Gaia DR4 spectra limit its mass
-  to below about 43 Jupiters (3 sigma).
-claim_type: new discovery
+claim: The 3.1% dip every 3.05772 days on the K dwarf TIC 458388454 (Tmag 13.6), listed as an eclipsing binary by
+  Kostov et al. (2025), fits a companion of about 1.2 Jupiter radii. Gaia DR4 spectra limit its mass to below about
+  43 Jupiters (3 sigma), so it isn't a star.
+claim_type: measurement
 status: candidate
 kind: exoplanet-transit-candidate
 uat: [Hot Jupiters, Transit photometry, Exoplanet detection methods]
@@ -92,7 +92,7 @@ credit: {observed_by: NASA TESS; Zwicky Transient Facility; ESA Gaia, measured_b
 data: {survey: NASA TESS, release: 'Full-frame images, sectors 20, 47, 60; ZTF DR23; Gaia DR4', usage_rules: Public
     archive data}
 known_check:
-  date: '2026-12-27'
+  date: '2026-12-28'
   sources:
   - ExoFOP (TESS objects of interest and community candidates)
   - NASA Exoplanet Archive
@@ -101,13 +101,16 @@ known_check:
   - Skydex findings and pull requests, by TIC number
   - Ogiebo Survey, every file in its repository
   - Planet Hunters TESS forum, by TIC number
-  result: No match on any of these. The live VSX site was down on the day, so entries added there after 18th October 2026 would be missed. SIMBAD wasn't checked.
+  - TESS Ten Thousand Catalog of eclipsing binaries (Kostov et al. 2025, ApJS 279, 50), table 3, through VizieR, checked 28th December 2026
+  result: Listed in table 3 of the TESS Ten Thousand Catalog (Kostov et al. 2025) as a new eclipsing binary, period 3.057709 days, depth 2.8%, no second eclipse. No match on the others. The live VSX site was down, so entries added there after 18th October 2026 would be missed. SIMBAD wasn't checked.
 reported_to: Nowhere else
 ---
 
 ## Plain-language summary
 
 A faint orange star about 890 light years away dims by 3% for about two hours every three days. Something about 1.2 times as wide as Jupiter seems to be passing in front of it. Gaia's measurements show it's too light to be a star. It may be a giant planet, or a brown dwarf, which is an object between a planet and a star.
+
+The dips themselves were found first by Kostov and colleagues, who listed this star in 2025 as a pair of stars eclipsing each other. What we add is the weight limit, which says the companion isn't a star.
 
 ## Methods
 
@@ -120,3 +123,9 @@ The dip appears in all three sectors, with a combined strength of about 94 sigma
 ## Discussion
 
 This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf of up to about 43 Jupiters is still possible. A few precise velocity measurements at opposite points of the orbit would settle it. The size depends on the catalogue's size for the star.
+
+Kostov et al. (2025, ApJS 279, 50) list the star among 7,936 new eclipsing binaries, with the same period and no second eclipse. Their catalogue doesn't give a mass. The Gaia DR4 spectra don't allow a stellar companion on this orbit.
+
+## Corrections
+
+- 28th December 2026: the first version of this page said the star wasn't on any list we had checked, and called it a new discovery. It was already in the TESS Ten Thousand Catalog of eclipsing binaries (Kostov et al. 2025), which we hadn't checked. Credit for finding the dips belongs to them. The claim, the summary and the list of checks have been changed. The measurements haven't.
