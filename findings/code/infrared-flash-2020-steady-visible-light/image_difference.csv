@@ -1,0 +1,4 @@
+band,event_visit,quiet_visits,event_frames,quiet_frames,added_flux_over_quiet,offset_east_arcsec,offset_north_arcsec,err_east,err_north,rms_radius_quiet_arcsec,rms_radius_difference_arcsec
+W2,2020.85,2018.85+2019.85+2022.85,6,10,3.55,0.08,-0.09,0.02,0.03,3.96,3.91
+W1,2020.85,2018.85+2019.85+2022.85,8,21,1.24,0.02,-0.04,0.04,0.02,3.78,3.82
+W2,2021.40,2019.41+2020.41+2023.41,5,16,0.98,0.02,0.07,0.07,0.05,3.93,4.00

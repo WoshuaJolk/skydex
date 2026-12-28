@@ -190,6 +190,8 @@ reproduce:
       label: Gaia DR4 epoch photometry (G, BP, RP), 2014.6 to 2020.0
     - path: findings/code/infrared-flash-2020-steady-visible-light/spherex.csv
       label: SPHEREx fluxes 0.75 to 5 micron, 2025-2026, our own fits to Level 2 cutouts
+    - path: findings/code/infrared-flash-2020-steady-visible-light/image_difference.csv
+      label: Position and size of the added light in differenced NEOWISE images, per visit
     - path: findings/code/infrared-flash-2020-steady-visible-light/comparison_stars.csv
       label: Photocentre shift and 4.6 micron change of 76 comparison stars at the peak visit
     - path: findings/code/infrared-flash-2020-steady-visible-light/visits.py
@@ -239,5 +241,9 @@ The colours (G = 13.37, BP−RP = 1.26, J−K = 0.36) and E(B−V) = 0.71 from W
 - **What it could be:** dust made or lit up quickly and seen from the side, intercepting about 3 % of the light of an A or F star, or more of a fainter one. A dust-forming outburst should dim the star if the dust crosses our line of sight; none is seen.
 - **A second episode?** The SPHEREx decline suggests another, weaker event after mid-2024. A comparison between two instruments can be off by several percent, so this is tentative.
 - **ZTF alerts:** ALeRCE lists 11 alerts at the position (ZTF18acitwwv) between 2018 and 2025: isolated images 0.1 to 0.2 mag off in either direction with low real-bogus scores, as bright stars often give. One, in g on 27 December 2020, seven weeks after the peak visit, is 0.07 mag brighter. A visible brightening of a few percent after the flash is possible; a dimming is not seen.
-- **Unrelated source:** a transient within about 0.06 arcsec of the star would look the same. Gaia has no other source within 3 arcsec.
+- **Unrelated source:** a transient within about 0.1 arcsec of the star would look the same. Differences of the NEOWISE images (peak visit minus quiet visits of the same season) show a point source like the star, 0.08 ± 0.02 arcsec east and 0.09 ± 0.03 arcsec south of it at 4.6 micron and 0.02 and 0.04 arcsec at 3.4 micron; the comparison stars' catalogue positions shift by 0.05 arcsec south at that visit. Gaia's nearest other sources are at 3.2 (G = 20.1), 4.8, 7.2 and 10.9 arcsec, and the brightest other CatWISE source within 20 arcsec is W2 = 12.5 at 19 arcsec; none could supply the added 19 mJy.
 - **Decisive test:** a spectrum to settle the type of star, and continued 4.6 micron monitoring with SPHEREx.
+
+## Corrections
+- 2026-12-27: first posted; same day, the ZTF alerts at the position and the possible 2 % visible brightening added.
+- 2026-12-28: image differencing and the list of neighbouring sources added. No measured number changed.
