@@ -1,0 +1,934 @@
+stsci_id,plate_label,region,palomar_mlp,palomar_red_plate_number,catalogue_ids_agree,pointing_separation_deg,match_basis,archive_timestamp,decimal_clock_same_date,palomar_catalogue_start_ut,catalogue_minus_archive_days,catalogue_minus_decimal_clock_seconds,catalogue_minus_literal_clock_seconds,paired_red_corrected_date,paired_red_date_evidence,original_blue_log_date_ut,original_blue_log_evidence,catalogue_hour_angle_error_minutes,decimal_hour_angle_error_minutes,status
+07HI,O438,XO486,487,438,True,0.6836,unique pointing,1951-11-28T13:03,1951-11-28T13:01:48,1951-11-29T13:02:00,1,12,-60.0,1951-11-29,asteroids,,,102.78,102.58,catalogue comparison
+0DEY,O568,XO002,3,568,True,0.2703,unique pointing,1952-08-21T11:03,1952-08-21T11:01:48,1952-08-22T11:02:00,1,12,-60.0,1952-08-22,Palomar log,,,,,catalogue comparison
+0E2D,O550,XO071,72,550,True,0.0192,unique pointing,1952-08-18T04:93,1952-08-18T04:55:48,1952-08-19T04:56:00,1,12,,1952-08-19,Palomar log,,,92.39,92.19,catalogue comparison
+0FEF,O685,XO037,38,685,True,0.3936,unique pointing,1953-03-07T07:33,1953-03-07T07:19:48,1953-03-07T07:20:00,0,12,-780.0,1953-03-07,Palomar log,,,23.84,23.63,catalogue comparison
+0FEG,O714,XO038,39,714,True,0.3145,unique pointing,1953-04-12T06:35,1953-04-12T06:21:00,1953-04-12T06:21:00,0,0,-840.0,1953-04-12,Palomar log,,,56.42,56.42,catalogue comparison
+0FEH,O1411,XO039,40,1411,True,0.2987,unique pointing,1955-04-24T06:58,1955-04-24T06:34:48,1955-04-25T06:35:00,1,12,-1380.0,1955-04-25,Palomar log,,,51.49,51.29,catalogue comparison
+0FEI,O1341,XO040,41,1341,True,0.2622,unique pointing,1955-03-03T11:60,1955-03-03T11:36:00,1955-03-04T11:36:00,1,0,,1955-03-04,Palomar log,,,112.07,112.07,catalogue comparison
+0FEJ,O1442,XO041,42,1442,True,0.2061,unique pointing,1955-05-22T09:23,1955-05-22T09:13:48,1955-05-23T09:14:00,1,12,-540.0,1955-05-23,Palomar log,,,325.82,325.62,catalogue comparison
+0FEK,O662,XO062,63,662,True,0.4759,unique pointing,1953-02-08T09:32,1953-02-08T09:19:12,1953-02-08T09:19:00,0,-12,-780.0,1953-02-08,Palomar log,,,26.61,26.81,catalogue comparison
+0FEL,O977,XO063,64,977,True,0.4069,unique pointing,1954-02-09T10:62,1954-02-09T10:37:12,1954-02-10T10:37:00,1,-12,,1954-02-10,Palomar log,,,94.74,94.94,catalogue comparison
+0FEM,O674,XO064,65,674,True,0.3753,unique pointing,1953-02-14T10:03,1953-02-14T10:01:48,1953-02-14T10:02:00,0,12,-60.0,1953-02-14,Palomar log,,,-43.58,-43.78,catalogue comparison
+0FEN,O717,XO065,66,717,True,0.3017,unique pointing,1953-04-13T07:65,1953-04-13T07:39:00,1953-04-13T07:39:00,0,0,,1953-04-13,Palomar log,,,24.81,24.81,catalogue comparison
+0FEO,O1428,XO066,67,1428,True,0.3536,unique pointing,1955-05-18T05:72,1955-05-18T05:43:12,1955-05-19T05:43:00,1,-12,,1955-05-19,Palomar log,,,-29.6,-29.4,catalogue comparison
+0FEP,O962,XO092,93,962,True,0.5009,unique pointing,1954-01-05T11:55,1954-01-05T11:33:00,1954-01-05T11:33:00,0,0,-1320.0,1954-01-05,label,,,41.28,41.28,catalogue comparison
+0FEQ,O712,XO093,94,712,True,0.4508,unique pointing,1953-03-18T07:00,1953-03-18T07:00:00,1953-03-18T07:00:00,0,0,0.0,1953-03-18,Palomar log,,,-22.02,-22.02,catalogue comparison
+0FER,O723,XO094,95,723,True,0.4544,unique pointing,1953-04-15T06:32,1953-04-15T06:19:12,1953-04-15T06:19:00,0,-12,-780.0,1953-04-15,Palomar log,,,28.98,29.18,catalogue comparison
+0FET,O1427,XO095,96,1427,True,0.374,unique pointing,1955-05-18T04:50,1955-05-18T04:30:00,1955-05-19T04:30:00,1,0,-1200.0,1955-05-19,Palomar log,,,-11.5,-11.5,catalogue comparison
+0FEU,O704,XO096,97,704,True,0.2863,unique pointing,1953-03-14T09:62,1953-03-14T09:37:12,1953-03-14T09:37:00,0,-12,,1953-03-14,Palomar log,,,1.63,1.83,catalogue comparison
+0FEV,O705,XO097,98,705,True,0.3034,unique pointing,1953-03-15T10:58,1953-03-15T10:34:48,1953-03-15T10:35:00,0,12,-1380.0,1953-03-15,Palomar log,,,38.36,38.16,catalogue comparison
+0FEW,O1369,XO224,225,1369,True,0.304,unique pointing,1955-03-24T10:35,1955-03-24T10:21:00,1955-03-25T10:21:00,1,0,-840.0,1955-03-25,Palomar log,,,-163.24,-163.24,catalogue comparison
+0FF0,O693,XO018,19,693,True,0.3591,unique pointing,1953-03-09T06:23,1953-03-09T06:13:48,1953-03-09T06:14:00,0,12,-540.0,1953-03-09,Palomar log,,,,,catalogue comparison
+0FF1,O1326,XO019,20,1326,True,0.3345,unique pointing,1955-01-25T11:67,1955-01-25T11:40:12,1955-01-26T11:40:00,1,-12,,1955-01-26,Palomar log,,,,,catalogue comparison
+0FF2,O1339,XO020,21,1339,True,0.2628,unique pointing,1955-02-28T11:22,1955-02-28T11:13:12,1955-03-01T11:13:00,1,-12,-540.0,1955-03-01,Palomar log,,,,,catalogue comparison
+0FF3,O1374,XO021,22,1374,True,0.2709,unique pointing,1955-03-30T09:85,1955-03-30T09:51:00,1955-03-31T09:51:00,1,0,,1955-03-31,Palomar log,,,,,catalogue comparison
+0FF4,O768,XO022,23,768,True,0.1658,unique pointing,1953-07-11T05:88,1953-07-11T05:52:48,1953-07-11T05:53:00,0,12,,1953-07-11,Palomar log,,,,,catalogue comparison
+0FFU,O712,XO093,94,712,True,0.4642,unique pointing,1953-03-18T07:00,1953-03-18T07:00:00,1953-03-18T07:00:00,0,0,0.0,1953-03-18,Palomar log,,,-22.02,-22.02,catalogue comparison
+0FFV,O723,XO094,95,723,True,0.4696,unique pointing,1953-04-15T06:32,1953-04-15T06:19:12,1953-04-15T06:19:00,0,-12,-780.0,1953-04-15,Palomar log,,,28.98,29.18,catalogue comparison
+0FFW,O1427,XO095,96,1427,True,0.4102,unique pointing,1955-05-18T04:50,1955-05-18T04:30:00,1955-05-19T04:30:00,1,0,-1200.0,1955-05-19,Palomar log,,,-11.5,-11.5,catalogue comparison
+0FFY,O597,XO081,82,597,True,0.5033,unique pointing,1952-09-15T08:88,1952-09-15T08:52:48,1952-09-16T08:53:00,1,12,,1952-09-16,label,,,-185.45,-185.65,catalogue comparison
+A0JG,O1379,XO319,320,1379,True,0.5816,unique pointing,1955-04-11T05:22,1955-04-11T05:13:12,1955-04-12T05:13:00,1,-12,-540.0,1955-04-12,Palomar log,,,-126.87,-126.67,catalogue comparison
+A1Y6,O648,XO258,259,648,True,0.6597,unique pointing,1953-01-10T08:70,1953-01-10T08:42:00,1953-01-10T08:42:00,0,0,,1953-01-10,asteroids,,,-35.26,-35.26,catalogue comparison
+A1Y8,OS90,XO922,923,S 90,False,0.6591,unique pointing,1958-04-18T10:80,1958-04-18T10:48:00,1958-04-19T10:48:00,1,0,,,,,,-124.15,-124.15,catalogue comparison
+A2AR,OS91,XO923,924,S 91,False,0.7148,unique pointing,1958-07-11T06:58,1958-07-11T06:34:48,1958-07-12T06:35:00,1,12,-1380.0,,,,,-21.64,-21.84,catalogue comparison
+A2AS,O175,XO866,867,174,False,0.6518,unique pointing,1950-07-13T07:17,1950-07-13T07:10:12,1950-07-14T07:10:00,1,-12,-420.0,,,,,116.29,116.49,catalogue comparison
+A2AT,O326,XO867,868,325,False,0.641,unique pointing,1951-08-25T03:85,1951-08-25T03:51:00,1951-08-26T03:51:00,1,0,,,,,,2.36,2.36,catalogue comparison
+A2MK,OS18,XO881,882,S 18,False,0.5671,unique pointing,1954-11-24T04:52,1954-11-24T04:31:12,1954-11-25T04:31:00,1,-12,-1260.0,,,,,107.05,107.25,catalogue comparison
+A2TT,O64,XO321,322,64,True,0.6326,unique pointing,1950-04-10T08:92,1950-04-10T08:55:12,1950-04-11T08:55:00,1,-12,,1950-04-11,Palomar log,,,205.91,206.11,catalogue comparison
+A2TU,O1393,XO322,323,1393,True,0.545,unique pointing,1955-04-15T06:00,1955-04-15T06:00:00,1955-04-16T06:00:00,1,0,0.0,1955-04-16,Palomar log,,,-155.57,-155.57,catalogue comparison
+A2TV,OS21,XO883,884,S 21,False,0.6023,unique pointing,1955-12-08T03:78,1955-12-08T03:46:48,1955-12-09T03:47:00,1,12,,,,,,24.39,24.19,catalogue comparison
+A2TW,OS23,XO884,885,S 23,False,0.554,unique pointing,1955-12-10T03:35,1955-12-10T03:21:00,1955-12-11T03:21:00,1,0,-840.0,,unresolved,,,-61.05,-61.05,catalogue comparison
+A2TX,O570,XO001,1,570,True,0.2397,polar plate label,1952-08-22T05:20,1952-08-22T05:12:00,1952-08-23T05:12:00,1,0,-480.0,1952-08-23,Palomar log,1952-08-23,"Caltech log vol. 1, PDF p. 234; plate label and north pole",,,blue date supported by original observing log
+A2TY,O567,XO1001,2,567,True,0.2584,polar plate label,1952-08-21T09:50,1952-08-21T09:30:00,1952-08-22T09:30:00,1,0,-1200.0,,,1952-08-22,"Caltech log vol. 1, PDF p. 234; plate label and north pole",,,blue date supported by original observing log
+A2TZ,O1277,XO003,4,1277,True,0.2996,unique pointing,1954-11-22T07:02,1954-11-22T07:01:12,1954-11-23T07:01:00,1,-12,-60.0,1954-11-23,Palomar log,,,,,catalogue comparison
+A2U0,O1328,XO004,5,1328,True,0.3042,unique pointing,1955-01-28T07:00,1955-01-28T07:00:00,1955-01-29T07:00:00,1,0,0.0,1955-01-29,Palomar log,,,,,catalogue comparison
+A2U1,O692,XO005,6,692,True,0.337,unique pointing,1953-03-09T04:95,1953-03-09T04:57:00,1953-03-09T04:57:00,0,0,,1953-03-09,Palomar log,,,,,catalogue comparison
+A2U2,O727,XO006,7,727,True,0.3337,unique pointing,1953-04-16T05:05,1953-04-16T05:03:00,1953-04-16T05:03:00,0,0,-120.0,1953-04-16,Palomar log,,,,,catalogue comparison
+A31B,O130,XO181,182,130,True,0.2112,unique pointing,1950-05-20T10:07,1950-05-20T10:04:12,1950-05-21T10:04:00,1,-12,-180.0,1950-05-21,Palomar log,,,-0.03,0.17,catalogue comparison
+A31C,O770,XO182,183,770,True,0.2599,unique pointing,1953-07-11T08:35,1953-07-11T08:21:00,1953-07-11T08:21:00,0,0,-840.0,1953-07-11,Palomar log,,,128.8,128.8,catalogue comparison
+A31D,O814,XO183,184,814,True,0.2017,unique pointing,1953-09-08T04:42,1953-09-08T04:25:12,1953-09-08T04:25:00,0,-12,-1020.0,1953-09-08,Palomar log,,,52.69,52.89,catalogue comparison
+A31E,O283,XO184,185,283,True,0.1865,unique pointing,1951-07-10T09:15,1951-07-10T09:09:00,1951-07-11T09:09:00,1,0,-360.0,1951-07-11,Palomar log,,,84.64,84.64,catalogue comparison
+A31F,O1099,XO185,186,1099,True,0.312,unique pointing,1954-06-27T10:17,1954-06-27T10:10:12,1954-06-28T10:10:00,1,-12,-420.0,1954-06-28,Palomar log,,,38.49,38.69,catalogue comparison
+A31G,O533,XO186,187,533,True,0.2459,unique pointing,1952-07-19T09:48,1952-07-19T09:28:48,1952-07-20T09:29:00,1,12,-1140.0,1952-07-20,Palomar log,,,64.76,64.56,catalogue comparison
+A31H,O589,XO187,188,589,True,0.3638,unique pointing,1952-09-14T03:77,1952-09-14T03:46:12,1952-09-15T03:46:00,1,-12,,1952-09-15,Palomar log,,,-241.72,-241.52,catalogue comparison
+A31I,O599,XO188,189,599,True,0.3972,unique pointing,1952-09-16T04:63,1952-09-16T04:37:48,1952-09-17T04:38:00,1,12,,1952-09-17,label,,,-189.97,-190.17,catalogue comparison
+A31J,O590,XO189,190,590,True,0.4775,unique pointing,1952-09-14T04:98,1952-09-14T04:58:48,1952-09-15T04:59:00,1,12,,1952-09-15,Palomar log,,,-232.15,-232.35,catalogue comparison
+A31K,O1162,XO190,191,1162,True,0.4284,unique pointing,1954-08-01T10:38,1954-08-01T10:22:48,1954-08-02T10:23:00,1,12,-900.0,1954-08-02,Palomar log,,,-2.96,-3.17,catalogue comparison
+A31L,O1100,XO100,101,1100,True,0.1481,unique pointing,1954-06-28T05:58,1954-06-28T05:34:48,1954-06-29T05:35:00,1,12,-1380.0,1954-06-29,Palomar log,,,10.0,9.8,catalogue comparison
+A31M,O731,XO263,264,731,True,0.5991,unique pointing,1953-05-07T04:73,1953-05-07T04:43:48,1953-05-07T04:44:00,0,12,,1953-05-07,Palomar log,,,131.12,130.92,catalogue comparison
+A31N,O1599,XO266,267,1599,True,0.5766,unique pointing,1956-05-07T04:83,1956-05-07T04:49:48,1956-05-08T04:50:00,1,12,,1956-05-08,label,,,-13.27,-13.47,catalogue comparison
+A31O,O105,XO267,268,105,True,0.5171,unique pointing,1950-05-13T06:55,1950-05-13T06:33:00,1950-05-14T06:33:00,1,0,-1320.0,1950-05-14,Palomar log,,,182.67,182.67,catalogue comparison
+A31P,O1454,XO302,303,1454,True,0.6483,unique pointing,1955-10-22T10:98,1955-10-22T10:58:48,1955-10-23T10:59:00,1,12,,1955-10-23,Palomar log,,,98.89,98.69,catalogue comparison
+A31Q,O678,XO309,310,678,True,0.6269,unique pointing,1953-02-15T05:20,1953-02-15T05:12:00,1953-02-15T05:12:00,0,0,-480.0,1953-02-15,Palomar log,,,-47.78,-47.78,catalogue comparison
+A31R,O1357,XO317,318,1357,True,0.6335,unique pointing,1955-03-22T06:95,1955-03-22T06:57:00,1955-03-23T06:57:00,1,0,,1955-03-23,Palomar log,,,28.29,28.29,catalogue comparison
+A31S,O99,XO318,319,99,True,0.6006,unique pointing,1950-05-05T05:25,1950-05-05T05:15:00,1950-05-06T05:15:00,1,0,-600.0,1950-05-06,asteroids,,,120.45,120.45,catalogue comparison
+A31T,O23,XO363,364,23,True,0.6768,unique pointing,1949-11-25T08:73,1949-11-25T08:43:48,1949-11-25T08:44:00,0,12,,1949-11-25,label,,,-166.32,-166.52,catalogue comparison
+A31U,O427,XO418,419,427,True,0.6428,unique pointing,1951-11-27T07:50,1951-11-27T07:30:00,1951-11-28T07:30:00,1,0,-1200.0,1951-11-28,Palomar log,,,-187.42,-187.42,catalogue comparison
+A31V,O1534,XO476,477,1534,True,0.6131,unique pointing,1955-12-17T06:55,1955-12-17T06:33:00,1955-12-18T06:33:00,1,0,-1320.0,1955-12-18,asteroids,,,-47.36,-47.36,catalogue comparison
+A31W,O415,XO478,479,415,True,0.6598,unique pointing,1951-11-04T09:43,1951-11-04T09:25:48,1951-11-05T09:26:00,1,12,-1020.0,1951-11-05,Palomar log,,,-135.57,-135.77,catalogue comparison
+A31X,O1429,XO562,563,1429,True,0.6194,unique pointing,1955-05-18T07:03,1955-05-18T07:01:48,1955-05-19T07:02:00,1,12,-60.0,1955-05-19,Palomar log,,,-36.81,-37.02,catalogue comparison
+A31Y,O166,XO570,571,166,True,0.6021,unique pointing,1950-07-10T08:25,1950-07-10T08:15:00,1950-07-11T08:15:00,1,0,-600.0,1950-07-11,Palomar log,,,147.59,147.59,catalogue comparison
+A31Z,O1613,XO621,622,1613,True,0.5878,unique pointing,1957-04-28T09:93,1957-04-28T09:55:48,1957-04-28T09:56:00,0,12,,1957-04-28,asteroids,,,200.1,199.9,catalogue comparison
+A320,O1452,XO651,652,1452,True,0.6108,unique pointing,1955-10-22T06:83,1955-10-22T06:49:48,1955-10-23T06:50:00,1,12,,1955-10-23,Palomar log,,,-213.51,-213.71,catalogue comparison
+A321,O1183,XO709,710,1183,True,0.6219,unique pointing,1954-08-26T10:80,1954-08-26T10:48:00,1954-08-27T10:48:00,1,0,,1954-08-27,Palomar log,,,-87.55,-87.55,catalogue comparison
+A322,O1521,XO724,725,1520,False,0.5852,unique pointing,1955-12-14T10:95,1955-12-14T10:57:00,1955-12-15T10:57:00,1,0,,1955-12-15,block rule,,,124.41,124.41,catalogue comparison
+A323,O1040,XO861,862,1039,False,0.6508,unique pointing,1954-04-08T10:48,1954-04-08T10:28:48,1954-04-09T10:29:00,1,12,-1140.0,,,,,18.62,18.42,catalogue comparison
+A324,O1026,XO862,863,1025,False,0.7213,unique pointing,1954-04-01T11:70,1954-04-01T11:42:00,1954-04-02T11:42:00,1,0,,,,,,57.16,57.16,catalogue comparison
+A33L,O971,XO122,123,971,True,0.5259,unique pointing,1954-01-27T06:60,1954-01-27T06:36:00,1954-01-28T06:36:00,1,0,,1954-01-28,label,,,20.82,20.82,catalogue comparison
+A33M,O743,XO225,226,743,True,0.2398,unique pointing,1953-05-19T08:65,1953-05-19T08:39:00,1953-05-19T08:39:00,0,0,,1953-05-19,Palomar log,,,10.33,10.33,catalogue comparison
+A33N,O1342,XO259,260,1342,True,0.6329,unique pointing,1955-03-12T04:60,1955-03-12T04:36:00,1955-03-13T04:36:00,1,0,,1955-03-13,Palomar log,,,-99.25,-99.25,catalogue comparison
+A33O,O925,XO260,261,925,True,0.6388,unique pointing,1953-12-10T11:87,1953-12-10T11:52:12,1953-12-10T11:52:00,0,-12,,1953-12-10,label,,,-11.65,-11.45,catalogue comparison
+A33P,O1345,XO261,262,1345,True,0.6333,unique pointing,1955-03-13T06:35,1955-03-13T06:21:00,1955-03-14T06:21:00,1,0,-840.0,1955-03-14,Palomar log,,,8.26,8.26,catalogue comparison
+A33Q,O695,XO264,265,695,True,0.5821,unique pointing,1953-03-09T08:57,1953-03-09T08:34:12,1953-03-09T08:34:00,0,-12,-1380.0,1953-03-09,Palomar log,,,72.32,72.52,catalogue comparison
+A33R,O109,XO265,266,109,True,0.6409,unique pointing,1950-05-14T04:42,1950-05-14T04:25:12,1950-05-15T04:25:00,1,-12,-1020.0,1950-05-15,Palomar log,,,43.92,44.12,catalogue comparison
+A33S,O110,XO268,269,110,True,0.5677,unique pointing,1950-05-14T05:67,1950-05-14T05:40:12,1950-05-15T05:40:00,1,-12,,1950-05-15,Palomar log,,,26.66,26.86,catalogue comparison
+A33T,O116,XO269,270,116,True,0.499,unique pointing,1950-05-15T07:17,1950-05-15T07:10:12,1950-05-16T07:10:00,1,-12,-420.0,1950-05-16,Palomar log,,,160.01,160.21,catalogue comparison
+A33U,O106,XO270,271,106,True,0.4693,unique pointing,1950-05-13T07:12,1950-05-13T07:07:12,1950-05-14T07:07:00,1,-12,-300.0,1950-05-14,Palomar log,,,82.35,82.55,catalogue comparison
+A33V,O127,XO271,272,127,True,0.4562,unique pointing,1950-05-20T06:33,1950-05-20T06:19:48,1950-05-21T06:20:00,1,12,-780.0,1950-05-21,Palomar log,,,-12.08,-12.28,catalogue comparison
+A33W,O107,XO273,274,107,True,0.4383,unique pointing,1950-05-13T08:38,1950-05-13T08:22:48,1950-05-14T08:23:00,1,12,-900.0,1950-05-14,Palomar log,,,67.91,67.71,catalogue comparison
+A33X,O1093,XO275,276,1093,True,0.3244,unique pointing,1954-06-26T06:78,1954-06-26T06:46:48,1954-06-27T06:47:00,1,12,,1954-06-27,Palomar log,,,110.48,110.28,catalogue comparison
+A33Y,O1069,XO276,277,1069,True,0.38,unique pointing,1954-05-26T08:70,1954-05-26T08:42:00,1954-05-27T08:42:00,1,0,,1954-05-27,Palomar log,,,40.61,40.61,catalogue comparison
+A33Z,O413,XO296,297,413,True,0.5712,unique pointing,1951-11-04T06:75,1951-11-04T06:45:00,1951-11-05T06:45:00,1,0,,1951-11-05,asteroids,,,5.91,5.91,catalogue comparison
+A340,O1365,XO313,314,1365,True,0.675,unique pointing,1955-03-24T05:97,1955-03-24T05:58:12,1955-03-25T05:58:00,1,-12,,1955-03-25,Palomar log,,,132.57,132.77,catalogue comparison
+A341,O466,XO314,315,466,True,0.6029,unique pointing,1952-01-30T07:58,1952-01-30T07:34:48,1952-01-31T07:35:00,1,12,-1380.0,1952-01-31,asteroids,,,-145.1,-145.3,catalogue comparison
+A342,O1398,XO320,321,1398,True,0.6252,unique pointing,1955-04-17T06:83,1955-04-17T06:49:48,1955-04-18T06:50:00,1,12,,1955-04-18,Palomar log,,,63.2,63.0,catalogue comparison
+A343,O131,XO323,324,131,True,0.5988,unique pointing,1950-06-05T05:13,1950-06-05T05:07:48,1950-06-06T05:08:00,1,12,-300.0,1950-06-06,Palomar log,,,92.32,92.12,catalogue comparison
+A344,O86,XO324,325,86,True,0.4795,unique pointing,1950-04-18T07:72,1950-04-18T07:43:12,1950-04-19T07:43:00,1,-12,,1950-04-19,Palomar log,,,-26.37,-26.16,catalogue comparison
+A345,O70,XO325,326,70,True,0.4714,unique pointing,1950-04-12T08:53,1950-04-12T08:31:48,1950-04-13T08:32:00,1,12,-1260.0,1950-04-13,Palomar log,,,-27.74,-27.94,catalogue comparison
+A346,O1092,XO327,328,1092,True,0.448,unique pointing,1954-06-26T05:50,1954-06-26T05:30:00,1954-06-27T05:30:00,1,0,-1200.0,1954-06-27,Palomar log,,,94.73,94.73,catalogue comparison
+A347,O121,XO328,329,121,True,0.4526,unique pointing,1950-05-18T07:85,1950-05-18T07:51:00,1950-05-19T07:51:00,1,0,,1950-05-19,Palomar log,,,19.35,19.35,catalogue comparison
+A349,O1119,XO384,385,1119,True,0.5156,unique pointing,1954-07-02T05:37,1954-07-02T05:22:12,1954-07-03T05:22:00,1,-12,-900.0,1954-07-03,Palomar log,,,74.23,74.43,catalogue comparison
+A34A,O843,XO402,403,843,True,0.5314,unique pointing,1953-10-08T07:33,1953-10-08T07:19:48,1953-10-08T07:20:00,0,12,-780.0,1953-10-08,Palomar log,,,141.33,141.13,catalogue comparison
+A34B,O1501,XO415,416,1501,True,0.6939,unique pointing,1955-12-10T08:08,1955-12-10T08:04:48,1955-12-11T08:05:00,1,12,-180.0,1955-12-11,asteroids,,,129.1,128.9,catalogue comparison
+A34C,O1406,XO433,434,1406,True,0.6403,unique pointing,1955-04-23T04:18,1955-04-23T04:10:48,1955-04-24T04:11:00,1,12,-420.0,1955-04-24,Palomar log,,,-143.7,-143.9,catalogue comparison
+A34D,O54,XO441,442,54,True,0.5898,unique pointing,1950-03-16T09:62,1950-03-16T09:37:12,1950-03-17T09:37:00,1,-12,,1950-03-17,Palomar log,,,-171.27,-171.07,catalogue comparison
+A34E,O83,XO444,445,83,True,0.5648,unique pointing,1950-04-17T10:50,1950-04-17T10:30:00,1950-04-18T10:30:00,1,0,-1200.0,1950-04-18,Palomar log,,,44.15,44.15,catalogue comparison
+A34F,O1422,XO502,503,1422,True,0.5219,unique pointing,1955-05-15T06:68,1955-05-15T06:40:48,1955-05-16T06:41:00,1,12,,1955-05-16,Palomar log,,,-101.17,-101.37,catalogue comparison
+A34G,O1201,XO527,528,1201,True,0.4742,unique pointing,1954-09-05T10:23,1954-09-05T10:13:48,1954-09-06T10:14:00,1,12,-540.0,1954-09-06,Palomar log,,,18.47,18.27,catalogue comparison
+A34H,O796,XO583,584,796,True,0.7463,unique pointing,1953-08-16T10:73,1953-08-16T10:43:48,1953-08-16T10:44:00,0,12,,1953-08-16,Palomar log,,,106.81,106.61,catalogue comparison
+A34I,O417,XO421,422,417,True,0.6634,unique pointing,1951-11-07T10:57,1951-11-07T10:34:12,1951-11-08T10:34:00,1,-12,-1380.0,1951-11-08,Palomar log,,,-119.76,-119.56,catalogue comparison
+A34J,O641,XO422,423,641,True,0.6747,unique pointing,1953-01-09T06:45,1953-01-09T06:27:00,1953-01-09T06:27:00,0,0,-1080.0,1953-01-09,label,,,-168.99,-168.99,catalogue comparison
+A34K,O1507,XO423,424,1507,True,0.6591,unique pointing,1955-12-11T10:77,1955-12-11T10:46:12,1955-12-12T10:46:00,1,-12,,1955-12-12,Palomar log,,,76.5,76.7,catalogue comparison
+A34L,O236,XO424,425,236,True,0.7336,unique pointing,1951-02-03T06:82,1951-02-03T06:49:12,1951-02-04T06:49:00,1,-12,,1951-02-04,asteroids,,,-19.42,-19.22,catalogue comparison
+A34M,O1311,XO425,426,1311,True,0.6606,unique pointing,1954-12-21T09:90,1954-12-21T09:54:00,1954-12-22T09:54:00,1,0,,1954-12-22,Palomar log,,,-43.18,-43.18,catalogue comparison
+A34N,O62,XO426,427,62,True,0.7083,unique pointing,1950-03-21T05:05,1950-03-21T05:03:00,1950-03-22T05:03:00,1,0,-120.0,1950-03-22,Palomar log,,,37.74,37.74,catalogue comparison
+A34O,O57,XO427,428,57,True,0.6391,unique pointing,1950-03-20T05:30,1950-03-20T05:18:00,1950-03-21T05:18:00,1,0,-720.0,1950-03-21,Palomar log,,,11.87,11.87,catalogue comparison
+A34P,O1509,XO428,429,1509,True,0.6443,unique pointing,1955-12-11T12:82,1955-12-11T12:49:12,1955-12-12T12:49:00,1,-12,,1955-12-12,Palomar log,,,83.05,83.25,catalogue comparison
+A34Q,O1356,XO429,430,1356,True,0.7328,unique pointing,1955-03-22T05:75,1955-03-22T05:45:00,1955-03-23T05:45:00,1,0,,1955-03-23,Palomar log,,,-16.87,-16.87,catalogue comparison
+A34R,O58,XO430,431,58,True,0.7024,unique pointing,1950-03-20T07:60,1950-03-20T07:36:00,1950-03-21T07:36:00,1,0,,1950-03-21,Palomar log,,,144.45,144.45,catalogue comparison
+A368,O1271,XO826,827,1270,False,0.4516,unique pointing,1954-11-19T03:48,1954-11-19T03:28:48,1954-11-20T03:29:00,1,12,-1140.0,1954-11-20,block rule,,,-107.75,-107.95,catalogue comparison
+A369,O1199,XO827,828,1198,False,0.5969,unique pointing,1954-09-04T10:52,1954-09-04T10:31:12,1954-09-05T09:31:00,1,-3612,-4860.0,,,1954-09-05,"Caltech log vol. 2, PDF p. 88; blue plate observing night",26.69,87.05,blue date supported by original observing log
+A3AA,O1340,XO007,8,1340,True,0.2144,unique pointing,1955-02-28T12:47,1955-02-28T12:28:12,1955-03-01T12:28:00,1,-12,-1140.0,1955-03-01,Palomar log,,,,,catalogue comparison
+A3AB,O1363,XO008,9,1363,True,0.2715,unique pointing,1955-03-23T10:90,1955-03-23T10:54:00,1955-03-24T10:54:00,1,0,,1955-03-24,Palomar log,,,,,catalogue comparison
+A3AC,O775,XO009,10,775,True,0.2285,unique pointing,1953-08-11T05:10,1953-08-11T05:06:00,1953-08-11T05:06:00,0,0,-240.0,1953-08-11,Palomar log,,,,,catalogue comparison
+A3AD,O802,XO010,11,802,True,0.2831,unique pointing,1953-09-03T05:70,1953-09-03T05:42:00,1953-09-03T05:42:00,0,0,,1953-09-03,Palomar log,,,,,catalogue comparison
+A3AE,O1216,XO011,12,1216,True,0.3047,unique pointing,1954-09-22T06:65,1954-09-22T06:39:00,1954-09-23T06:39:00,1,0,,1954-09-23,Palomar log,,,,,catalogue comparison
+A3AF,O1213,XO012,13,1213,True,0.314,unique pointing,1954-09-21T07:17,1954-09-21T07:10:12,1954-09-22T07:10:00,1,-12,-420.0,1954-09-22,Palomar log,,,,,catalogue comparison
+A3AG,O1214,XO013,14,1214,True,0.3111,unique pointing,1954-09-21T08:43,1954-09-21T08:25:48,1954-09-22T08:26:00,1,12,-1020.0,1954-09-22,Palomar log,,,,,catalogue comparison
+A3AH,O1226,XO014,15,1226,True,0.3655,unique pointing,1954-09-26T11:47,1954-09-26T11:28:12,1954-09-27T11:28:00,1,-12,-1140.0,1954-09-27,Palomar log,,,,,catalogue comparison
+A3AI,O1322,XO015,16,1322,True,0.4241,unique pointing,1955-01-14T06:47,1955-01-14T06:28:12,1955-01-15T06:28:00,1,-12,-1140.0,1955-01-15,Palomar log,,,,,catalogue comparison
+A3AJ,O1256,XO016,17,1256,True,0.3704,unique pointing,1954-10-06T11:23,1954-10-06T11:13:48,1954-10-07T11:14:00,1,12,-540.0,1954-10-07,Palomar log,,,,,catalogue comparison
+A3AK,O1295,XO017,18,1295,True,0.3448,unique pointing,1954-11-26T10:70,1954-11-26T10:42:00,1954-11-27T10:42:00,1,0,,1954-11-27,Palomar log,,,,,catalogue comparison
+A3AL,O1433,XO023,24,1433,True,0.2027,unique pointing,1955-05-19T08:72,1955-05-19T08:43:12,1955-05-20T08:43:00,1,-12,,1955-05-20,Palomar log,,,,,catalogue comparison
+A3AM,O776,XO024,25,776,True,0.138,unique pointing,1953-08-11T06:22,1953-08-11T06:13:12,1953-08-11T06:13:00,0,-12,-540.0,1953-08-11,Palomar log,,,,,catalogue comparison
+A3AN,O832,XO025,26,832,True,0.2206,unique pointing,1953-10-01T03:73,1953-10-01T03:43:48,1953-10-01T03:44:00,0,12,,1953-10-01,Palomar log,,,,,catalogue comparison
+A3AO,O1232,XO026,27,1232,True,0.1101,unique pointing,1954-09-30T04:43,1954-09-30T04:25:48,1954-10-01T04:26:00,1,12,-1020.0,1954-10-01,Palomar log,,,,,catalogue comparison
+A3AP,O1210,XO027,28,1210,True,0.2307,unique pointing,1954-09-20T07:65,1954-09-20T07:39:00,1954-09-21T07:39:00,1,0,,1954-09-21,Palomar log,,,,,catalogue comparison
+A3AQ,O1217,XO028,29,1217,True,0.2884,unique pointing,1954-09-22T07:02,1954-09-22T07:01:12,1954-09-23T07:01:00,1,-12,-60.0,1954-09-23,Palomar log,,,-90.09,-89.89,catalogue comparison
+A3AR,O1218,XO029,30,1218,True,0.3424,unique pointing,1954-09-22T08:30,1954-09-22T08:18:00,1954-09-23T08:18:00,1,0,-720.0,1954-09-23,Palomar log,,,-75.86,-75.86,catalogue comparison
+A3AS,O1230,XO030,31,1230,True,0.3915,unique pointing,1954-09-27T10:42,1954-09-27T10:25:12,1954-09-28T10:25:00,1,-12,-1020.0,1954-09-28,Palomar log,,,78.35,78.55,catalogue comparison
+A3AT,O865,XO031,32,865,True,0.4549,unique pointing,1953-10-14T11:03,1953-10-14T11:01:48,1953-10-14T11:02:00,0,12,-60.0,1953-10-14,Palomar log,,,141.01,140.8,catalogue comparison
+A3AU,O866,XO032,33,866,True,0.459,unique pointing,1953-10-14T11:28,1953-10-14T11:16:48,1953-10-14T12:17:00,0,3612,2940.0,1953-10-14,Palomar log,1953-10-14,"Caltech log vol. 2, PDF p. 22; blue plate observing night",93.44,33.08,blue date supported by original observing log
+A3AV,O975,XO033,34,975,True,0.4031,unique pointing,1954-02-05T04:08,1954-02-05T04:04:48,1954-02-06T04:05:00,1,12,-180.0,1954-02-06,Palomar log,,,-61.97,-62.17,catalogue comparison
+A3AW,O665,XO034,35,665,True,0.4733,unique pointing,1953-02-11T06:05,1953-02-11T06:03:00,1953-02-11T06:03:00,0,0,-120.0,1953-02-11,Palomar log,,,80.42,80.42,catalogue comparison
+A3AX,O680,XO035,36,680,True,0.3548,unique pointing,1953-02-18T06:08,1953-02-18T06:04:48,1953-02-18T06:05:00,0,12,-180.0,1953-02-18,Palomar log,,,5.69,5.49,catalogue comparison
+A3AY,O1325,XO036,37,1325,True,0.3119,unique pointing,1955-01-25T10:50,1955-01-25T10:30:00,1955-01-26T10:30:00,1,0,-1200.0,1955-01-26,Palomar log,,,218.08,218.08,catalogue comparison
+A3AZ,O752,XO042,43,752,True,0.1777,unique pointing,1953-06-14T06:22,1953-06-14T06:13:12,1953-06-14T06:13:00,0,-12,-540.0,1953-06-14,Palomar log,,,6.03,6.24,catalogue comparison
+A3B0,O756,XO043,44,756,True,0.119,unique pointing,1953-06-15T07:00,1953-06-15T07:00:00,1953-06-15T07:00:00,0,0,0.0,1953-06-15,Palomar log,,,-26.16,-26.16,catalogue comparison
+A3B1,O801,XO044,45,801,True,0.0987,unique pointing,1953-09-03T04:48,1953-09-03T04:28:48,1953-09-03T04:29:00,0,12,-1140.0,1953-09-03,Palomar log,,,166.3,166.1,catalogue comparison
+A3B2,O1149,XO045,46,1149,True,0.1707,unique pointing,1954-07-28T06:95,1954-07-28T06:57:00,1954-07-29T06:57:00,1,0,,1954-07-29,Palomar log,,,41.52,41.52,catalogue comparison
+A3B3,O809,XO046,47,809,True,0.2315,unique pointing,1953-09-06T05:53,1953-09-06T05:31:48,1953-09-06T05:32:00,0,12,-1260.0,1953-09-06,Palomar log,,,42.0,41.8,catalogue comparison
+A3B4,O772,XO047,48,772,True,0.3135,unique pointing,1953-07-11T10:38,1953-07-11T10:22:48,1953-07-11T10:23:00,0,12,-900.0,1953-07-11,Palomar log,,,37.89,37.69,catalogue comparison
+A3B5,O559,XO048,49,559,True,0.269,unique pointing,1952-08-19T08:63,1952-08-19T08:37:48,1952-08-20T08:38:00,1,12,,1952-08-20,Palomar log,,,5.47,5.27,catalogue comparison
+A3B6,O560,XO049,50,560,True,0.306,unique pointing,1952-08-19T09:87,1952-08-19T09:52:12,1952-08-20T09:52:00,1,-12,,1952-08-20,Palomar log,,,12.53,12.73,catalogue comparison
+A3B7,O555,XO050,51,555,True,0.3416,unique pointing,1952-08-18T11:12,1952-08-18T11:07:12,1952-08-19T11:07:00,1,-12,-300.0,1952-08-19,Palomar log,,,131.62,131.82,catalogue comparison
+A3B8,O1234,XO051,52,1234,True,0.3674,unique pointing,1954-09-30T09:58,1954-09-30T09:34:48,1954-10-01T09:35:00,1,12,-1380.0,1954-10-01,Palomar log,,,174.84,174.64,catalogue comparison
+A3B9,O878,XO052,53,878,True,0.4301,unique pointing,1953-10-31T07:88,1953-10-31T07:52:48,1953-10-31T07:53:00,0,12,,1953-10-31,label,,,102.73,102.53,catalogue comparison
+A3BA,O1241,XO053,54,1241,True,0.4665,unique pointing,1954-10-02T09:88,1954-10-02T09:52:48,1954-10-03T09:53:00,1,12,,1954-10-03,Palomar log,,,14.74,14.54,catalogue comparison
+A3BB,O973,XO054,55,973,True,0.4573,unique pointing,1954-01-30T03:28,1954-01-30T03:16:48,1954-01-31T03:17:00,1,12,-660.0,1954-01-31,label,,,64.12,63.92,catalogue comparison
+A3BC,O1303,XO055,56,1303,True,0.3986,unique pointing,1954-12-20T06:67,1954-12-20T06:40:12,1954-12-21T06:40:00,1,-12,,1954-12-21,Palomar log,,,40.56,40.76,catalogue comparison
+A3BD,O1246,XO056,57,1246,True,0.4099,unique pointing,1954-10-03T11:05,1954-10-03T11:03:00,1954-10-04T11:03:00,1,0,-120.0,1954-10-04,Palomar log,,,-151.62,-151.62,catalogue comparison
+A3BE,O677,XO057,58,677,True,0.4483,unique pointing,1953-02-15T04:15,1953-02-15T04:09:00,1953-02-15T04:09:00,0,0,-360.0,1953-02-15,Palomar log,,,-25.54,-25.54,catalogue comparison
+A3BF,O686,XO058,59,686,True,0.5028,unique pointing,1953-03-08T04:10,1953-03-08T04:06:00,1953-03-08T04:06:00,0,0,-240.0,1953-03-08,Palomar log,,,30.31,30.31,catalogue comparison
+A3BG,O1330,XO059,60,1330,True,0.4262,unique pointing,1955-01-28T09:88,1955-01-28T09:52:48,1955-01-29T09:53:00,1,12,,1955-01-29,Palomar log,,,319.99,319.78,catalogue comparison
+A3BH,O1286,XO060,61,1286,True,0.4737,unique pointing,1954-11-23T12:17,1954-11-23T12:10:12,1954-11-24T12:10:00,1,-12,-420.0,1954-11-24,Palomar log,,,-29.13,-28.93,catalogue comparison
+A3BI,O708,XO061,62,708,True,0.4676,unique pointing,1953-03-16T06:45,1953-03-16T06:27:00,1953-03-16T06:27:00,0,0,-1080.0,1953-03-16,Palomar log,,,63.21,63.21,catalogue comparison
+A3BJ,O1575,XO067,68,1575,True,0.1777,unique pointing,1956-03-14T11:82,1956-03-14T11:49:12,1956-03-15T11:49:00,1,-12,,1956-03-15,Palomar log,,,96.07,96.27,catalogue comparison
+A3BL,O1410,XO069,70,1410,True,0.1409,unique pointing,1955-04-23T10:28,1955-04-23T10:16:48,1955-04-24T10:17:00,1,12,-660.0,1955-04-24,Palomar log,,,15.67,15.47,catalogue comparison
+A3BM,O745,XO070,71,745,True,0.074,unique pointing,1953-06-09T09:43,1953-06-09T09:25:48,1953-06-09T09:26:00,0,12,-1020.0,1953-06-09,Palomar log,,,176.1,175.9,catalogue comparison
+A3BN,O1090,XO072,73,1090,True,0.0782,unique pointing,1954-06-06T09:50,1954-06-06T09:30:00,1954-06-07T09:30:00,1,0,-1200.0,1954-06-07,Palomar log,,,-41.71,-41.71,catalogue comparison
+A3BO,O777,XO073,74,777,True,0.2395,unique pointing,1953-08-11T07:50,1953-08-11T07:30:00,1953-08-11T07:30:00,0,0,-1200.0,1953-08-11,Palomar log,,,127.83,127.83,catalogue comparison
+A3BP,O546,XO074,75,546,True,0.2304,unique pointing,1952-08-17T05:35,1952-08-17T05:21:00,1952-08-18T05:21:00,1,0,-840.0,1952-08-18,Palomar log,,,-179.67,-179.67,catalogue comparison
+A3BQ,O1165,XO075,76,1165,True,0.2194,unique pointing,1954-08-05T07:45,1954-08-05T07:27:00,1954-08-06T07:27:00,1,0,-1080.0,1954-08-06,Palomar log,,,-131.41,-131.41,catalogue comparison
+A3BR,O553,XO076,77,553,True,0.3067,unique pointing,1952-08-18T08:63,1952-08-18T08:37:48,1952-08-19T08:38:00,1,12,,1952-08-19,Palomar log,,,10.9,10.7,catalogue comparison
+A3BS,O548,XO077,78,548,True,0.3206,unique pointing,1952-08-17T07:83,1952-08-17T07:49:48,1952-08-18T07:50:00,1,12,,1952-08-18,Palomar log,,,-198.11,-198.31,catalogue comparison
+A3BT,O1233,XO078,79,1233,True,0.3951,unique pointing,1954-09-30T06:92,1954-09-30T06:55:12,1954-10-01T06:55:00,1,-12,,1954-10-01,Palomar log,,,-44.46,-44.26,catalogue comparison
+A3BU,O596,XO079,80,596,True,0.4806,unique pointing,1952-09-15T07:47,1952-09-15T07:28:12,1952-09-16T03:28:00,1,-14412,-15540.0,1952-09-16,label,1952-09-16,"Caltech log vol. 1, PDF p. 241; blue plate observing night",-417.01,-176.15,blue date supported by original observing log
+A3BV,O1240,XO080,81,1240,True,0.4866,unique pointing,1954-10-02T07:93,1954-10-02T07:55:48,1954-10-03T07:56:00,1,12,,1954-10-03,Palomar log,,,-79.88,-80.08,catalogue comparison
+A3BW,O968,XO082,83,968,True,0.4423,unique pointing,1954-01-27T03:35,1954-01-27T03:21:00,1954-01-28T03:21:00,1,0,-840.0,1954-01-28,label,,,114.52,114.52,catalogue comparison
+A3BX,O957,XO083,84,957,True,0.5139,unique pointing,1954-01-05T05:22,1954-01-05T05:13:12,1954-01-05T05:13:00,0,-12,-540.0,1954-01-05,label,,,68.67,68.87,catalogue comparison
+A3BY,O663,XO084,85,663,True,0.5559,unique pointing,1953-02-11T03:82,1953-02-11T03:49:12,1953-02-11T03:49:00,0,-12,,1953-02-11,Palomar log,,,105.95,106.15,catalogue comparison
+A3BZ,O993,XO085,86,993,True,0.5001,unique pointing,1954-03-02T03:78,1954-03-02T03:46:48,1954-03-03T03:47:00,1,12,,1954-03-03,Palomar log,,,168.61,168.41,catalogue comparison
+A3C0,O959,XO086,87,959,True,0.538,unique pointing,1954-01-05T07:42,1954-01-05T07:25:12,1954-01-05T07:25:00,0,-12,-1020.0,1954-01-05,label,,,63.45,63.65,catalogue comparison
+A3C1,O1264,XO087,88,1264,True,0.5614,unique pointing,1954-11-02T11:32,1954-11-02T11:19:12,1954-11-03T11:19:00,1,-12,-780.0,1954-11-03,Palomar log,,,-49.17,-48.97,catalogue comparison
+A3C2,O1291,XO088,89,1291,True,0.539,unique pointing,1954-11-24T10:88,1954-11-24T10:52:48,1954-11-25T10:53:00,1,12,,1954-11-25,Palomar log,,,-15.37,-15.57,catalogue comparison
+A3C3,O960,XO089,90,960,True,0.5503,unique pointing,1954-01-05T09:38,1954-01-05T09:22:48,1954-01-05T09:23:00,0,12,-900.0,1954-01-05,label,,,41.37,41.17,catalogue comparison
+A3C4,O1296,XO090,91,1296,True,0.5525,unique pointing,1954-11-26T11:87,1954-11-26T11:52:12,1954-11-27T11:52:00,1,-12,,1954-11-27,Palomar log,,,-56.51,-56.3,catalogue comparison
+A3C5,O703,XO091,92,703,True,0.4999,unique pointing,1953-03-14T05:78,1953-03-14T05:46:48,1953-03-14T05:47:00,0,12,,1953-03-14,Palomar log,,,-27.2,-27.41,catalogue comparison
+A3C6,O1425,XO098,99,1425,True,0.2531,unique pointing,1955-03-16T10:93,1955-03-16T10:55:48,1955-03-17T06:56:00,1,-14388,,1955-05-17,label,1955-05-17,"Caltech log vol. 2, PDF p. 136; catalogue month contradicted",-235.6,4.86,catalogue match or date contradicted by original observing log
+A3C7,O755,XO099,100,755,True,0.2114,unique pointing,1953-06-15T05:75,1953-06-15T05:45:00,1953-06-15T05:45:00,0,0,,1953-06-15,Palomar log,,,8.42,8.42,catalogue comparison
+A3C8,O1414,XO101,102,1414,True,0.1671,unique pointing,1955-04-27T10:45,1955-04-27T10:27:00,1955-04-28T10:27:00,1,0,-1080.0,1955-04-28,Palomar log,,,16.62,16.62,catalogue comparison
+A3C9,O1148,XO102,103,1148,True,0.0843,unique pointing,1954-07-28T05:67,1954-07-28T05:40:12,1954-07-29T05:40:00,1,-12,,1954-07-29,Palomar log,,,80.64,80.84,catalogue comparison
+A3CA,O512,XO103,104,512,True,0.0528,unique pointing,1952-05-26T09:15,1952-05-26T09:09:00,1952-05-27T09:09:00,1,0,-360.0,1952-05-27,Palomar log,,,-80.28,-80.28,catalogue comparison
+A3CB,O830,XO104,105,830,True,0.0723,unique pointing,1953-09-30T03:78,1953-09-30T03:46:48,1953-09-30T03:47:00,0,12,,1953-09-30,Palomar log,,,177.59,177.38,catalogue comparison
+A3CC,O545,XO105,106,545,True,0.1581,unique pointing,1952-08-12T05:55,1952-08-12T05:33:00,1952-08-13T05:33:00,1,0,-1320.0,1952-08-13,Palomar log,,,-75.63,-75.63,catalogue comparison
+A3CD,O593,XO106,107,593,True,0.185,unique pointing,1952-09-15T03:42,1952-09-15T03:25:12,1952-09-16T03:25:00,1,-12,-1020.0,1952-09-16,label,,,-152.32,-152.12,catalogue comparison
+A3CE,O540,XO107,108,540,True,0.2767,unique pointing,1952-07-22T08:63,1952-07-22T08:37:48,1952-07-23T08:38:00,1,12,,1952-07-23,Palomar log,,,-47.8,-48.0,catalogue comparison
+A3CF,O594,XO108,109,594,True,0.3094,unique pointing,1952-09-15T04:63,1952-09-15T04:37:48,1952-09-16T04:38:00,1,12,,1952-09-16,label,,,-184.18,-184.38,catalogue comparison
+A3CG,O874,XO109,110,874,True,0.3227,unique pointing,1953-10-31T03:18,1953-10-31T03:10:48,1953-10-31T03:11:00,0,12,-420.0,1953-10-31,Palomar log,,,-95.59,-95.79,catalogue comparison
+A3CH,O1173,XO110,111,1173,True,0.3638,unique pointing,1954-08-07T09:92,1954-08-07T09:55:12,1954-08-08T09:55:00,1,-12,,1954-08-08,Palomar log,,,-39.39,-39.19,catalogue comparison
+A3CI,O636,XO111,112,636,True,0.4094,unique pointing,1952-12-13T02:37,1952-12-13T02:22:12,1952-12-14T02:22:00,1,-12,-900.0,1952-12-14,label,,,0.45,0.65,catalogue comparison
+A3CJ,O1237,XO112,113,1237,True,0.5026,unique pointing,1954-10-01T07:35,1954-10-01T07:21:00,1954-10-02T07:21:00,1,0,-840.0,1954-10-02,Palomar log,,,-56.95,-56.95,catalogue comparison
+A3CK,O945,XO113,114,945,True,0.516,unique pointing,1954-01-03T02:88,1954-01-03T02:52:48,1954-01-04T02:53:00,1,12,,1954-01-04,label,,,72.39,72.19,catalogue comparison
+A3CL,O1245,XO114,115,1245,True,0.497,unique pointing,1954-10-03T09:78,1954-10-03T09:46:48,1954-10-04T09:47:00,1,12,,1954-10-04,Palomar log,,,98.42,98.22,catalogue comparison
+A3CM,O1617,XO115,116,1617,True,0.5048,unique pointing,1957-12-19T03:15,1957-12-19T03:09:00,1957-12-20T03:09:00,1,0,-360.0,1957-12-20,Palomar log,,,-166.41,-166.41,catalogue comparison
+A3CN,O1231,XO116,117,1231,True,0.5091,unique pointing,1954-09-27T11:72,1954-09-27T11:43:12,1954-09-28T11:43:00,1,-12,,1954-09-28,Palomar log,,,130.36,130.57,catalogue comparison
+A3CO,O1236,XO117,118,1236,True,0.536,unique pointing,1954-09-30T12:12,1954-09-30T12:07:12,1954-10-01T12:07:00,1,-12,-300.0,1954-10-01,Palomar log,,,124.96,125.16,catalogue comparison
+A3CP,O846,XO118,119,846,True,0.5843,unique pointing,1953-10-08T12:02,1953-10-08T12:01:12,1953-10-08T09:01:00,0,-10812,-10860.0,1953-10-08,Palomar log,1953-10-08,"Caltech log vol. 2, PDF p. 21; blue plate observing night",-86.26,94.43,blue date supported by original observing log
+A3CQ,O1309,XO119,120,1309,True,0.6171,unique pointing,1954-12-21T06:68,1954-12-21T06:40:48,1954-12-22T06:41:00,1,12,,1954-12-22,Palomar log,,,-35.03,-35.23,catalogue comparison
+A3CR,O664,XO120,121,664,True,0.5569,unique pointing,1953-02-11T04:93,1953-02-11T04:55:48,1953-02-11T04:56:00,0,12,,1953-02-11,Palomar log,,,84.59,84.38,catalogue comparison
+A3CS,O984,XO121,122,984,True,0.5641,unique pointing,1954-02-24T04:83,1954-02-24T04:49:48,1954-02-25T04:50:00,1,12,,1954-02-25,Palomar log,,,104.86,104.66,catalogue comparison
+A3CT,O985,XO123,124,985,True,0.5886,unique pointing,1954-02-24T05:92,1954-02-24T05:55:12,1954-02-25T05:55:00,1,-12,,1954-02-25,Palomar log,,,83.31,83.51,catalogue comparison
+A3CU,O679,XO124,125,679,True,0.5602,unique pointing,1953-02-15T06:25,1953-02-15T06:15:00,1953-02-15T06:15:00,0,0,-600.0,1953-02-15,Palomar log,,,-27.84,-27.84,catalogue comparison
+A3CV,O982,XO125,126,982,True,0.5833,unique pointing,1954-02-23T06:13,1954-02-23T06:07:48,1954-02-24T06:08:00,1,12,-300.0,1954-02-24,Palomar log,,,-49.02,-49.22,catalogue comparison
+A3CW,O681,XO126,127,681,True,0.5298,unique pointing,1953-02-18T07:20,1953-02-18T07:12:00,1953-02-18T07:12:00,0,0,-480.0,1953-02-18,Palomar log,,,-41.23,-41.23,catalogue comparison
+A3CX,O1331,XO127,128,1331,True,0.5663,unique pointing,1955-01-28T11:13,1955-01-28T11:07:48,1955-01-29T11:08:00,1,12,-300.0,1955-01-29,Palomar log,,,195.09,194.89,catalogue comparison
+A3CY,O673,XO128,129,673,True,0.4609,unique pointing,1955-02-13T08:97,1955-02-13T08:58:12,1955-02-14T08:58:00,1,-12,,1953-02-14,label,,,-11.78,-11.58,paired red date disagrees with blue catalogue
+A3CZ,O59,XO129,130,59,True,0.5405,unique pointing,1950-03-20T08:08,1950-03-20T08:04:48,1950-03-21T08:05:00,1,12,-180.0,1950-03-21,Palomar log,,,82.53,82.33,catalogue comparison
+A3D0,O1389,XO130,131,1389,True,0.4337,unique pointing,1955-04-14T06:03,1955-04-14T06:01:48,1955-04-15T06:02:00,1,12,-60.0,1955-04-15,Palomar log,,,-43.76,-43.96,catalogue comparison
+A3D1,O729,XO131,132,729,True,0.4676,unique pointing,1953-04-16T07:57,1953-04-16T07:34:12,1953-04-16T07:34:00,0,-12,-1380.0,1953-04-16,Palomar log,,,76.81,77.01,catalogue comparison
+A3D2,O675,XO132,133,675,True,0.3782,unique pointing,1953-02-14T11:08,1953-02-14T11:04:48,1953-02-14T11:05:00,0,12,-180.0,1953-02-14,Palomar log,,,-55.64,-55.84,catalogue comparison
+A3D3,O1409,XO133,134,1409,True,0.3115,unique pointing,1955-04-23T06:65,1955-04-23T06:39:00,1955-04-24T06:39:00,1,0,,1955-04-24,Palomar log,,,-123.86,-123.86,catalogue comparison
+A3D4,O715,XO134,135,715,True,0.2931,unique pointing,1953-04-12T09:27,1953-04-12T09:16:12,1953-04-12T09:16:00,0,-12,-660.0,1953-04-12,Palomar log,,,24.62,24.82,catalogue comparison
+A3D5,O1096,XO135,136,1096,True,0.2464,unique pointing,1954-06-27T05:82,1954-06-27T05:49:12,1954-06-28T05:49:00,1,-12,,1954-06-28,Palomar log,,,140.03,140.23,catalogue comparison
+A3D6,O1413,XO136,137,1413,True,0.1784,unique pointing,1955-04-27T09:22,1955-04-27T09:13:12,1955-04-28T09:13:00,1,-12,-540.0,1955-04-28,Palomar log,,,-9.58,-9.38,catalogue comparison
+A3D7,O1101,XO137,138,1101,True,0.1992,unique pointing,1954-06-28T06:85,1954-06-28T06:51:00,1954-06-29T06:51:00,1,0,,1954-06-29,Palomar log,,,120.67,120.67,catalogue comparison
+A3D8,O765,XO138,139,765,True,0.145,unique pointing,1953-07-10T07:45,1953-07-10T07:27:00,1953-07-10T07:27:00,0,0,-1080.0,1953-07-10,Palomar log,,,206.23,206.23,catalogue comparison
+A3D9,O1102,XO139,140,1102,True,0.1622,unique pointing,1954-06-28T08:08,1954-06-28T08:04:48,1954-06-29T08:05:00,1,12,-180.0,1954-06-29,Palomar log,,,117.09,116.89,catalogue comparison
+A3DA,O789,XO140,141,789,True,0.1223,unique pointing,1953-08-15T05:82,1953-08-15T05:49:12,1953-08-15T05:49:00,0,-12,,1953-08-15,Palomar log,,,141.98,142.18,catalogue comparison
+A3DB,O542,XO141,142,542,True,0.1732,unique pointing,1952-07-27T06:88,1952-07-27T06:52:48,1952-07-28T06:53:00,1,12,,1952-07-28,Palomar log,,,54.04,53.84,catalogue comparison
+A3DC,O774,XO142,143,774,True,0.1215,unique pointing,1953-08-10T08:10,1953-08-10T08:06:00,1953-08-10T08:06:00,0,0,-240.0,1953-08-10,Palomar log,,,225.36,225.36,catalogue comparison
+A3DD,O543,XO143,144,543,True,0.2081,unique pointing,1952-07-30T09:08,1952-07-30T09:04:48,1952-07-31T09:05:00,1,12,-180.0,1952-07-31,Palomar log,,,189.81,189.61,catalogue comparison
+A3DE,O598,XO144,145,598,True,0.3153,unique pointing,1952-09-16T03:42,1952-09-16T03:25:12,1952-09-17T03:25:00,1,-12,-1020.0,1952-09-17,label,,,-191.19,-190.99,catalogue comparison
+A3DF,O1496,XO145,146,1496,True,0.3057,unique pointing,1955-12-08T02:85,1955-12-08T02:51:00,1955-12-09T02:51:00,1,0,,1955-12-09,Palomar log,,,312.74,312.74,catalogue comparison
+A3DG,O588,XO146,147,588,True,0.3781,unique pointing,1952-09-12T05:07,1952-09-12T05:04:12,1952-09-13T05:04:00,1,-12,-180.0,1952-09-13,Palomar log,,,-177.46,-177.26,catalogue comparison
+A3DH,O872,XO147,148,872,True,0.3413,unique pointing,1953-10-29T04:45,1953-10-29T04:27:00,1953-10-29T04:27:00,0,0,-1080.0,1953-10-29,Palomar log,,,32.41,32.41,catalogue comparison
+A3DI,O595,XO148,149,595,True,0.4257,unique pointing,1952-09-15T06:07,1952-09-15T06:04:12,1952-09-16T06:04:00,1,-12,-180.0,1952-09-16,label,,,-187.41,-187.21,catalogue comparison
+A3DJ,O839,XO149,150,839,True,0.5354,unique pointing,1953-10-02T08:37,1953-10-02T08:22:12,1953-10-02T08:22:00,0,-12,-900.0,1953-10-02,Palomar log,,,144.64,144.84,catalogue comparison
+A3DK,O1224,XO150,151,1224,True,0.6111,unique pointing,1954-09-26T08:97,1954-09-26T08:58:12,1954-09-27T08:58:00,1,-12,,1954-09-27,Palomar log,,,106.72,106.92,catalogue comparison
+A3DL,O863,XO151,152,863,True,0.5788,unique pointing,1953-10-14T08:13,1953-10-14T08:07:48,1953-10-14T08:08:00,0,12,-300.0,1953-10-14,Palomar log,,,74.23,74.03,catalogue comparison
+A3DM,O861,XO152,153,861,True,0.5455,unique pointing,1953-10-13T09:85,1953-10-13T09:51:00,1953-10-13T09:51:00,0,0,,1953-10-13,Palomar log,,,204.27,204.27,catalogue comparison
+A3DN,O907,XO153,154,907,True,0.5781,unique pointing,1953-11-30T05:95,1953-11-30T05:57:00,1953-11-30T05:57:00,0,0,,1953-11-30,Palomar log,,,44.56,44.56,catalogue comparison
+A3DO,O845,XO154,155,845,True,0.5688,unique pointing,1953-10-08T10:75,1953-10-08T10:45:00,1953-10-08T10:45:00,0,0,,1953-10-08,Palomar log,,,136.12,136.12,catalogue comparison
+A3DP,O1249,XO155,156,1249,True,0.6056,unique pointing,1954-10-04T10:32,1954-10-04T10:19:12,1954-10-05T10:19:00,1,-12,-780.0,1954-10-05,Palomar log,,,-10.97,-10.77,catalogue comparison
+A3DQ,O1253,XO156,157,1253,True,0.5856,unique pointing,1954-10-05T10:20,1954-10-05T10:12:00,1954-10-06T10:12:00,1,0,-480.0,1954-10-06,Palomar log,,,-85.26,-85.26,catalogue comparison
+A3DR,O848,XO157,158,848,True,0.614,unique pointing,1953-10-09T11:88,1953-10-09T11:52:48,1953-10-09T11:53:00,0,12,,1953-10-09,Palomar log,,,75.68,75.48,catalogue comparison
+A3DS,O224,XO158,159,224,True,0.5987,unique pointing,1950-12-08T07:42,1950-12-08T07:25:12,1950-12-09T07:25:00,1,-12,-1020.0,1950-12-09,Palomar log,,,-51.75,-51.55,catalogue comparison
+A3DT,O637,XO159,160,637,True,0.591,unique pointing,1952-12-21T07:02,1952-12-21T07:01:12,1952-12-22T07:01:00,1,-12,-60.0,1952-12-22,label,,,-61.54,-61.34,catalogue comparison
+A3DU,O225,XO160,161,225,True,0.6703,unique pointing,1950-12-08T09:00,1950-12-08T09:00:00,1950-12-09T09:00:00,1,0,0.0,1950-12-09,Palomar log,,,2.49,2.49,catalogue comparison
+A3DV,O691,XO161,162,691,True,0.6456,unique pointing,1953-03-09T03:75,1953-03-09T03:45:00,1953-03-09T03:45:00,0,0,,1953-03-09,Palomar log,,,17.53,17.53,catalogue comparison
+A3DW,O670,XO162,163,670,True,0.6663,unique pointing,1953-02-14T05:37,1953-02-14T05:22:12,1953-02-14T05:22:00,0,-12,-900.0,1953-02-14,Palomar log,,,-38.73,-38.53,catalogue comparison
+A3DX,O1317,XO163,164,1317,True,0.5323,unique pointing,1954-12-29T10:48,1954-12-29T10:28:48,1954-12-30T10:29:00,1,12,-1140.0,1954-12-30,Palomar log,,,143.94,143.74,catalogue comparison
+A3DY,O671,XO164,165,671,True,0.6105,unique pointing,1953-02-14T06:43,1953-02-14T06:25:48,1953-02-14T06:26:00,0,12,-1020.0,1953-02-14,Palomar log,,,-45.22,-45.42,catalogue comparison
+A3DZ,O1004,XO165,166,1004,True,0.6354,unique pointing,1954-03-06T06:10,1954-03-06T06:06:00,1954-03-07T06:06:00,1,0,-240.0,1954-03-07,Palomar log,,,10.81,10.81,catalogue comparison
+A3E0,O672,XO166,167,672,True,0.594,unique pointing,1953-02-14T07:90,1953-02-14T07:54:00,1953-02-14T07:54:00,0,0,,1953-02-14,Palomar log,,,-3.48,-3.48,catalogue comparison
+A3E1,O1348,XO167,168,1348,True,0.5732,unique pointing,1955-03-18T06:72,1955-03-18T06:43:12,1955-03-19T06:43:00,1,-12,,1955-03-19,Palomar log,,,42.84,43.04,catalogue comparison
+A3E2,O709,XO168,169,709,True,0.5245,unique pointing,1953-03-16T07:53,1953-03-16T07:31:48,1953-03-16T07:32:00,0,12,-1260.0,1953-03-16,Palomar log,,,54.35,54.15,catalogue comparison
+A3E3,O700,XO169,170,700,True,0.4973,unique pointing,1953-03-10T09:55,1953-03-10T09:33:00,1953-03-10T09:33:00,0,0,-1320.0,1953-03-10,Palomar log,,,182.36,182.36,catalogue comparison
+A3E4,O1338,XO170,171,1338,True,0.5511,unique pointing,1955-02-28T09:98,1955-02-28T09:58:48,1955-03-01T09:59:00,1,12,,1955-03-01,Palomar log,,,92.41,92.2,catalogue comparison
+A3E5,O1408,XO171,172,1408,True,0.4785,unique pointing,1955-04-23T05:42,1955-04-23T05:25:12,1955-04-24T05:25:00,1,-12,-1020.0,1955-04-24,Palomar log,,,-99.13,-98.93,catalogue comparison
+A3E6,O1350,XO172,173,1350,True,0.4663,unique pointing,1955-03-18T09:97,1955-03-18T09:58:12,1955-03-19T09:58:00,1,-12,,1955-03-19,Palomar log,,,97.02,97.22,catalogue comparison
+A3E7,O1593,XO173,174,1593,True,0.3523,unique pointing,1956-04-07T10:25,1956-04-07T10:15:00,1956-04-08T10:15:00,1,0,-600.0,1956-04-08,Palomar log,,,228.22,228.22,catalogue comparison
+A3E8,O120,XO174,175,120,True,0.4233,unique pointing,1950-05-18T07:35,1950-05-18T07:21:00,1950-05-19T07:21:00,1,0,-840.0,1950-05-19,Palomar log,,,131.52,131.52,catalogue comparison
+A3E9,O1368,XO175,176,1368,True,0.4637,unique pointing,1955-03-24T09:13,1955-03-24T09:07:48,1955-03-25T08:08:00,1,-3588,-3900.0,1955-03-25,Palomar log,1955-03-25,"Caltech log vol. 2, PDF p. 125; blue plate observing night",-218.91,-158.95,blue date supported by original observing log
+A3EA,O706,XO176,177,706,True,0.3811,unique pointing,1953-03-15T11:73,1953-03-15T11:43:48,1953-03-15T11:44:00,0,12,,1953-03-15,Palomar log,,,12.58,12.38,catalogue comparison
+A3EB,O1404,XO177,178,1404,True,0.2782,unique pointing,1955-04-19T10:42,1955-04-19T10:25:12,1955-04-20T10:25:00,1,-12,-1020.0,1955-04-20,Palomar log,,,66.61,66.81,catalogue comparison
+A3EC,O1375,XO178,179,1375,True,0.2336,unique pointing,1955-03-30T11:08,1955-03-30T11:04:48,1955-03-31T11:05:00,1,12,-180.0,1955-03-31,Palomar log,,,-77.97,-78.17,catalogue comparison
+A3ED,O1370,XO179,180,1370,True,0.2167,unique pointing,1955-03-24T11:55,1955-03-24T11:33:00,1955-03-25T11:33:00,1,0,-1320.0,1955-03-25,Palomar log,,,-137.43,-137.43,catalogue comparison
+A3EE,O769,XO180,181,769,True,0.1646,unique pointing,1953-07-11T07:15,1953-07-11T07:09:00,1953-07-11T07:09:00,0,0,-360.0,1953-07-11,Palomar log,,,120.62,120.62,catalogue comparison
+A3EF,O368,XO191,192,368,True,0.4445,unique pointing,1951-09-09T07:75,1951-09-09T07:45:00,1951-09-10T07:45:00,1,0,,1951-09-10,Palomar log,,,-83.01,-83.01,catalogue comparison
+A3EG,O1243,XO192,193,1243,True,0.5415,unique pointing,1954-10-03T05:77,1954-10-03T05:46:12,1954-10-04T05:46:00,1,-12,,1954-10-04,Palomar log,,,-154.82,-154.62,catalogue comparison
+A3EH,O851,XO193,194,851,True,0.5667,unique pointing,1953-10-10T08:27,1953-10-10T08:16:12,1953-10-10T08:16:00,0,-12,-660.0,1953-10-10,Palomar log,,,135.95,136.15,catalogue comparison
+A3EI,O627,XO194,195,627,True,0.5894,unique pointing,1952-10-21T06:33,1952-10-21T06:19:48,1952-10-22T06:20:00,1,12,-780.0,1952-10-22,label,,,-60.35,-60.56,catalogue comparison
+A3EJ,O824,XO195,196,824,True,0.5192,unique pointing,1953-09-16T10:63,1953-09-16T10:37:48,1953-09-16T10:38:00,0,12,,1953-09-16,Palomar log,,,110.23,110.03,catalogue comparison
+A3EK,O931,XO196,197,931,True,0.6223,unique pointing,1953-12-31T04:42,1953-12-31T04:25:12,1953-12-31T04:25:00,0,-12,-1020.0,1953-12-31,label,,,137.89,138.09,catalogue comparison
+A3EL,O449,XO197,198,449,True,0.6134,unique pointing,1951-12-21T03:92,1951-12-21T03:55:12,1951-12-22T03:55:00,1,-12,,1951-12-22,Palomar log,,,-57.92,-57.72,catalogue comparison
+A3EM,O1618,XO198,199,1618,True,0.5996,unique pointing,1957-12-19T05:35,1957-12-19T05:21:00,1957-12-20T05:21:00,1,0,-840.0,1957-12-20,Palomar log,,,42.43,42.43,catalogue comparison
+A3EN,O643,XO199,200,643,True,0.6089,unique pointing,1953-01-10T03:28,1953-01-10T03:16:48,1953-01-10T03:17:00,0,12,-660.0,1953-01-10,Palomar log,,,-99.47,-99.67,catalogue comparison
+A3EO,O651,XO200,201,651,True,0.6418,unique pointing,1953-01-12T03:28,1953-01-12T03:16:48,1953-01-12T03:17:00,0,12,-660.0,1953-01-12,Palomar log,,,-143.7,-143.9,catalogue comparison
+A3EP,O644,XO201,202,644,True,0.6265,unique pointing,1953-01-10T04:35,1953-01-10T04:21:00,1953-01-10T04:21:00,0,0,-840.0,1953-01-10,Palomar log,,,-91.52,-91.52,catalogue comparison
+A3EQ,O668,XO202,203,668,True,0.6544,unique pointing,1953-02-14T03:17,1953-02-14T03:10:12,1953-02-14T03:10:00,0,-12,-420.0,1953-02-14,Palomar log,,,-17.81,-17.61,catalogue comparison
+A3ER,O645,XO203,204,645,True,0.6191,unique pointing,1953-01-10T05:45,1953-01-10T05:27:00,1953-01-10T05:27:00,0,0,-1080.0,,,,,-79.44,-79.44,catalogue comparison
+A3ES,O669,XO204,205,669,True,0.6589,unique pointing,1953-02-14T04:30,1953-02-14T04:18:00,1953-02-14T04:18:00,0,0,-720.0,1953-02-14,Palomar log,,,-1.67,-1.67,catalogue comparison
+A3ET,O696,XO205,206,696,True,0.6203,unique pointing,1953-03-10T04:20,1953-03-10T04:12:00,1953-03-10T04:12:00,0,0,-480.0,1953-03-10,asteroids,,,115.98,115.98,catalogue comparison
+A3EU,O988,XO206,207,988,True,0.6357,unique pointing,1954-02-25T04:88,1954-02-25T04:52:48,1954-02-26T04:53:00,1,12,,1954-02-26,Palomar log,,,40.88,40.68,catalogue comparison
+A3EV,O701,XO207,208,701,True,0.6002,unique pointing,1953-03-14T03:50,1953-03-14T03:30:00,1953-03-14T03:30:00,0,0,-1200.0,1953-03-14,Palomar log,,,-57.21,-57.21,catalogue comparison
+A3EW,O1329,XO208,209,1329,True,0.6229,unique pointing,1955-01-28T08:15,1955-01-28T08:09:00,1955-01-29T08:09:00,1,0,-360.0,1955-01-29,Palomar log,,,92.27,92.27,catalogue comparison
+A3EX,O707,XO209,210,707,True,0.619,unique pointing,1953-03-16T04:52,1953-03-16T04:31:12,1953-03-16T04:31:00,0,-12,-1260.0,1953-03-16,Palomar log,,,-38.91,-38.71,catalogue comparison
+A3EY,O721,XO210,211,721,True,0.655,unique pointing,1953-04-15T03:95,1953-04-15T03:57:00,1953-04-15T03:57:00,0,0,,1953-04-15,Palomar log,,,70.44,70.44,catalogue comparison
+A3EZ,O661,XO211,212,661,True,0.6688,unique pointing,1953-02-08T07:87,1953-02-08T07:52:12,1953-02-08T07:52:00,0,-12,,1953-02-08,Palomar log,,,-38.93,-38.73,catalogue comparison
+A3F0,O711,XO212,213,711,True,0.6019,unique pointing,1953-03-17T06:10,1953-03-17T06:06:00,1953-03-17T06:06:00,0,0,-240.0,1953-03-17,Palomar log,,,-19.16,-19.16,catalogue comparison
+A3F1,O690,XO213,214,690,True,0.6522,unique pointing,1953-03-08T08:43,1953-03-08T08:25:48,1953-03-08T08:26:00,0,12,-1020.0,1953-03-08,Palomar log,,,130.98,130.77,catalogue comparison
+A3F2,O1349,XO214,215,1349,True,0.5539,unique pointing,1955-03-18T07:97,1955-03-18T07:58:12,1955-03-19T07:58:00,1,-12,,1955-03-19,Palomar log,,,98.57,98.77,catalogue comparison
+A3F3,O719,XO215,216,719,True,0.6037,unique pointing,1953-04-14T06:08,1953-04-14T06:04:48,1953-04-14T06:05:00,0,12,-180.0,1953-04-14,Palomar log,,,20.95,20.75,catalogue comparison
+A3F4,O1367,XO216,217,1367,True,0.4961,unique pointing,1955-03-24T08:40,1955-03-24T08:24:00,1955-03-25T08:24:00,1,0,-960.0,1955-03-25,Palomar log,,,78.78,78.78,catalogue comparison
+A3F5,O115,XO217,218,115,True,0.5852,unique pointing,1952-08-22T05:53,1952-08-22T05:31:48,1950-05-16T05:55:00,-829,1392,120.0,1950-05-16,label,1950-05-16,"Caltech log vol. 1, PDF p. 62; blue plate observing night",74.49,51.23,blue date supported by original observing log
+A3F6,O133,XO218,219,133,True,0.5155,unique pointing,1950-06-07T05:12,1950-06-07T05:07:12,1950-06-08T05:07:00,1,-12,-300.0,1950-06-08,Palomar log,,,158.25,158.45,catalogue comparison
+A3F7,O154,XO219,220,154,True,0.4864,unique pointing,1950-06-18T06:52,1950-06-18T06:31:12,1950-06-19T06:31:00,1,-12,-1260.0,1950-06-19,Palomar log,,,354.1,354.3,catalogue comparison
+A3F8,O1386,XO220,221,1386,True,0.438,unique pointing,1955-04-13T07:10,1955-04-13T07:06:00,1955-04-14T07:06:00,1,0,-240.0,1955-04-14,Palomar log,,,-157.69,-157.69,catalogue comparison
+A3F9,O145,XO221,222,145,True,0.427,unique pointing,1950-06-14T06:23,1950-06-14T06:13:48,1950-06-15T06:14:00,1,12,-540.0,1950-06-15,Palomar log,,,168.7,168.5,catalogue comparison
+A3FA,O1371,XO222,223,1371,True,0.3762,unique pointing,1955-03-26T10:00,1955-03-26T10:00:00,1955-03-27T10:00:00,1,0,0.0,1955-03-27,Palomar log,,,-74.75,-74.75,catalogue comparison
+A3FB,O1376,XO223,224,1376,True,0.3714,unique pointing,1955-03-31T10:92,1955-03-31T10:55:12,1955-04-01T10:55:00,1,-12,,1955-04-01,Palomar log,,,20.3,20.5,catalogue comparison
+A3FC,O1135,XO226,227,1135,True,0.2794,unique pointing,1954-07-07T07:80,1954-07-07T07:48:00,1954-07-08T07:48:00,1,0,,1954-07-08,Palomar log,,,240.43,240.43,catalogue comparison
+A3FD,O753,XO227,228,753,True,0.0444,unique pointing,1953-06-14T07:52,1953-06-14T07:31:12,1953-06-14T07:31:00,0,-12,-1260.0,1953-06-14,Palomar log,,,-39.23,-39.03,catalogue comparison
+A3FE,O324,XO228,229,324,True,0.2886,unique pointing,1951-08-24T03:95,1951-08-24T03:57:00,1951-08-25T03:57:00,1,0,,1951-08-25,Palomar log,,,34.03,34.03,catalogue comparison
+A3FF,O1445,XO229,230,1445,True,0.363,unique pointing,1955-07-22T05:40,1955-07-22T05:24:00,1955-07-23T05:24:00,1,0,-960.0,1955-07-23,Palomar log,,,-112.71,-112.71,catalogue comparison
+A3FG,O340,XO230,231,340,True,0.2538,unique pointing,1951-09-02T03:75,1951-09-02T03:45:00,1951-09-03T03:45:00,1,0,,1951-09-03,Palomar log,,,-39.59,-39.59,catalogue comparison
+A3FH,O281,XO231,232,281,True,0.3,unique pointing,1951-07-09T08:78,1951-07-09T08:46:48,1951-07-10T08:47:00,1,12,,1951-07-10,Palomar log,,,72.33,72.13,catalogue comparison
+A3FI,O1145,XO232,233,1145,True,0.2852,unique pointing,1954-07-27T07:60,1954-07-27T07:36:00,1954-07-28T07:36:00,1,0,,1954-07-28,Palomar log,,,14.05,14.05,catalogue comparison
+A3FJ,O754,XO233,234,754,True,0.2748,unique pointing,1953-06-14T09:47,1953-06-14T09:28:12,1953-06-14T09:28:00,0,-12,-1140.0,1953-06-14,Palomar log,,,-166.26,-166.06,catalogue comparison
+A3FK,O1133,XO234,235,1133,True,0.3204,unique pointing,1954-07-05T08:95,1954-07-05T08:57:00,1954-07-06T08:57:00,1,0,,1954-07-06,Palomar log,,,-117.75,-117.75,catalogue comparison
+A3FL,O806,XO235,236,806,True,0.3677,unique pointing,1953-09-05T06:62,1953-09-05T06:37:12,1953-09-05T06:37:00,0,-12,,1953-09-05,Palomar log,,,24.12,24.32,catalogue comparison
+A3FM,O580,XO236,237,580,True,0.5197,unique pointing,1952-08-26T06:40,1952-08-26T06:24:00,1952-08-27T06:24:00,1,0,-960.0,1952-08-27,Palomar log,,,-131.66,-131.66,catalogue comparison
+A3FN,O537,XO237,238,537,True,0.4988,unique pointing,1952-07-20T09:33,1952-07-20T09:19:48,1952-07-21T09:20:00,1,12,-780.0,1952-07-21,Palomar log,,,-131.29,-131.49,catalogue comparison
+A3FO,O876,XO238,239,876,True,0.5078,unique pointing,1953-10-31T05:57,1953-10-31T05:34:12,1953-10-31T05:34:00,0,-12,-1380.0,1953-10-31,Palomar log,,,157.05,157.25,catalogue comparison
+A3FP,O554,XO239,240,554,True,0.5154,unique pointing,1952-08-18T09:87,1952-08-18T09:52:12,1952-08-19T09:52:00,1,-12,,1952-08-19,Palomar log,,,40.65,40.85,catalogue comparison
+A3FQ,O1247,XO240,241,1247,True,0.5797,unique pointing,1954-10-04T06:78,1954-10-04T06:46:48,1954-10-05T06:47:00,1,12,,1954-10-05,Palomar log,,,-23.71,-23.92,catalogue comparison
+A3FR,O398,XO241,242,398,True,0.5708,unique pointing,1951-10-03T06:68,1951-10-03T06:40:48,1951-10-04T06:41:00,1,12,,1951-10-04,Palomar log,,,-101.92,-102.12,catalogue comparison
+A3FS,O406,XO242,243,406,True,0.566,unique pointing,1951-11-02T05:52,1951-11-02T05:31:12,1951-11-03T05:31:00,1,-12,-1260.0,1951-11-03,Palomar log,,,-62.03,-61.83,catalogue comparison
+A3FT,O1189,XO243,244,1189,True,0.6257,unique pointing,1954-08-30T11:75,1954-08-30T11:45:00,1954-08-31T11:45:00,1,0,,1954-08-31,Palomar log,,,128.56,128.56,catalogue comparison
+A3FU,O1225,XO244,245,1225,True,0.5743,unique pointing,1954-09-26T10:22,1954-09-26T10:13:12,1954-09-27T10:13:00,1,-12,-540.0,1954-09-27,Palomar log,,,100.61,100.81,catalogue comparison
+A3FV,O407,XO245,246,407,True,0.5753,unique pointing,1951-11-02T06:75,1951-11-02T06:45:00,1951-11-03T06:45:00,1,0,,1951-11-03,Palomar log,,,-82.35,-82.35,catalogue comparison
+A3FW,O1307,XO246,247,1307,True,0.6059,unique pointing,1954-12-21T04:37,1954-12-21T04:22:12,1954-12-22T04:22:00,1,-12,-900.0,1954-12-22,Palomar log,,,-37.62,-37.42,catalogue comparison
+A3FX,O1333,XO247,248,1333,True,0.6588,unique pointing,1955-02-12T03:63,1955-02-12T03:37:48,1955-02-13T03:38:00,1,12,,1955-02-13,Palomar log,,,236.08,235.88,catalogue comparison
+A3FY,O1302,XO248,249,1302,True,0.6586,unique pointing,1954-12-20T05:53,1954-12-20T05:31:48,1954-12-21T05:32:00,1,12,-1260.0,1954-12-21,Palomar log,,,-17.62,-17.82,catalogue comparison
+A3FZ,O1458,XO249,250,1458,True,0.638,unique pointing,1955-10-23T10:40,1955-10-23T10:24:00,1955-10-24T10:24:00,1,0,-960.0,1955-10-24,Palomar log,,,52.47,52.47,catalogue comparison
+A3G0,O1469,XO250,251,1469,True,0.6662,unique pointing,1955-11-10T09:48,1955-11-10T09:28:48,1955-11-11T09:29:00,1,12,-1140.0,1955-11-11,Palomar log,,,27.22,27.02,catalogue comparison
+A3G1,O1315,XO251,252,1315,True,0.6119,unique pointing,1954-12-29T07:25,1954-12-29T07:15:00,1954-12-30T07:15:00,1,0,-600.0,1954-12-30,Palomar log,,,90.96,90.96,catalogue comparison
+A3G2,O1290,XO252,253,1290,True,0.6623,unique pointing,1954-11-24T09:75,1954-11-24T09:45:00,1954-11-25T09:45:00,1,0,,1954-11-25,Palomar log,,,59.35,59.35,catalogue comparison
+A3G3,O942,XO253,254,942,True,0.7112,unique pointing,1954-01-03T07:58,1954-01-03T07:34:48,1954-01-03T07:35:00,0,12,-1380.0,1954-01-03,label,,,52.69,52.49,catalogue comparison
+A3G4,O1268,XO254,255,1268,True,0.6884,unique pointing,1954-11-03T11:30,1954-11-03T11:18:00,1954-11-04T11:18:00,1,0,-720.0,1954-11-04,Palomar log,,,-31.18,-31.18,catalogue comparison
+A3G5,O889,XO255,256,889,True,0.6345,unique pointing,1953-11-11T12:15,1953-11-11T12:09:00,1953-11-11T12:09:00,0,0,-360.0,1953-11-11,label,,,72.55,72.55,catalogue comparison
+A3G6,O1336,XO256,257,1336,True,0.6576,unique pointing,1955-02-12T06:35,1955-02-12T06:21:00,1955-02-13T06:21:00,1,0,-840.0,1955-02-13,Palomar log,,,58.31,58.31,catalogue comparison
+A3G7,O989,XO257,258,989,True,0.6119,unique pointing,1954-02-25T05:93,1954-02-25T05:55:48,1954-02-26T05:56:00,1,12,,1954-02-26,Palomar log,,,56.53,56.33,catalogue comparison
+A3G8,O1032,XO262,263,1032,True,0.6551,unique pointing,1954-04-03T05:62,1954-04-03T05:37:12,1954-04-04T05:37:00,1,-12,,1954-04-04,Palomar log,,,31.06,31.26,catalogue comparison
+A3G9,O1610,XO272,273,1610,True,0.4888,unique pointing,1956-06-02T07:43,1956-06-02T07:25:48,1956-06-03T07:26:00,1,12,-1020.0,1956-06-03,label,,,169.64,169.44,catalogue comparison
+A3GA,O71,XO274,275,71,True,0.4004,unique pointing,1950-04-12T11:25,1950-04-12T11:15:00,1950-04-13T11:15:00,1,0,-600.0,1950-04-13,Palomar log,,,112.28,112.28,catalogue comparison
+A3GB,O1132,XO277,278,1132,True,0.3801,unique pointing,1954-07-05T08:10,1954-07-05T08:06:00,1954-07-06T08:06:00,1,0,-240.0,1954-07-06,Palomar log,,,228.26,228.26,catalogue comparison
+A3GC,O277,XO278,279,277,True,0.3145,unique pointing,1951-07-08T07:65,1951-07-08T07:39:00,1951-07-09T07:39:00,1,0,,1951-07-09,Palomar log,,,139.97,139.97,catalogue comparison
+A3GD,O197,XO279,280,197,True,0.2297,unique pointing,1950-08-08T07:03,1950-08-08T07:01:48,1950-08-09T07:02:00,1,12,-60.0,1950-08-09,Palomar log,,,256.06,255.86,catalogue comparison
+A3GE,O148,XO280,281,148,True,0.3241,unique pointing,1950-06-14T09:22,1950-06-14T09:13:12,1950-06-15T09:13:00,1,-12,-540.0,1950-06-15,Palomar log,,,29.56,29.76,catalogue comparison
+A3GF,O1434,XO281,282,1434,True,0.3246,unique pointing,1955-05-19T09:95,1955-05-19T09:57:00,1955-05-20T09:57:00,1,0,,1955-05-20,Palomar log,,,-145.72,-145.72,catalogue comparison
+A3GG,O530,XO282,283,530,True,0.389,unique pointing,1952-07-16T08:33,1952-07-16T08:19:48,1952-07-17T08:20:00,1,12,-780.0,1952-07-17,Palomar log,,,66.48,66.28,catalogue comparison
+A3GH,O200,XO283,284,200,True,0.361,unique pointing,1950-08-09T07:88,1950-08-09T07:52:48,1950-08-10T07:53:00,1,12,,1950-08-10,Palomar log,,,141.93,141.73,catalogue comparison
+A3GI,O288,XO284,285,288,True,0.3926,unique pointing,1951-07-12T09:25,1951-07-12T09:15:00,1951-07-13T09:15:00,1,0,-600.0,1951-07-13,Palomar log,,,26.69,26.69,catalogue comparison
+A3GJ,O279,XO285,286,279,True,0.4484,unique pointing,1951-07-08T10:43,1951-07-08T10:25:48,1951-07-09T10:26:00,1,12,-1020.0,1951-07-09,Palomar log,,,80.96,80.76,catalogue comparison
+A3GK,O269,XO286,287,269,True,0.3053,unique pointing,1951-07-05T10:77,1951-07-05T10:46:12,1951-07-06T10:46:00,1,-12,,1951-07-06,Palomar log,,,43.02,43.22,catalogue comparison
+A3GL,O815,XO287,288,815,True,0.5063,unique pointing,1953-09-08T05:95,1953-09-08T05:57:00,1953-09-08T05:57:00,0,0,,1953-09-08,Palomar log,,,-85.51,-85.51,catalogue comparison
+A3GM,O778,XO288,289,778,True,0.4355,unique pointing,1953-08-11T09:83,1953-08-11T09:49:48,1953-08-11T09:50:00,0,12,,1953-08-11,Palomar log,,,104.55,104.35,catalogue comparison
+A3GN,O838,XO289,290,838,True,0.5745,unique pointing,1953-10-02T07:20,1953-10-02T07:12:00,1953-10-02T07:12:00,0,0,-480.0,1953-10-02,Palomar log,,,141.95,141.95,catalogue comparison
+A3GO,O873,XO290,291,873,True,0.5586,unique pointing,1953-10-29T05:62,1953-10-29T05:37:12,1953-10-29T05:37:00,0,-12,,1953-10-29,Palomar log,,,106.96,107.16,catalogue comparison
+A3GP,O405,XO291,292,405,True,0.5834,unique pointing,1951-11-02T03:50,1951-11-02T03:30:00,1951-11-03T03:30:00,1,0,-1200.0,1951-11-03,Palomar log,,,-167.9,-167.9,catalogue comparison
+A3GQ,O1257,XO292,293,1257,True,0.6039,unique pointing,1954-10-30T03:88,1954-10-30T03:52:48,1954-10-31T03:53:00,1,12,,1954-10-31,Palomar log,,,-167.67,-167.87,catalogue comparison
+A3GR,O1244,XO293,294,1244,True,0.5651,unique pointing,1954-10-03T07:02,1954-10-03T07:01:12,1954-10-04T07:01:00,1,-12,-60.0,1954-10-04,Palomar log,,,-55.74,-55.53,catalogue comparison
+A3GS,O601,XO294,295,601,True,0.6971,unique pointing,1952-09-16T07:25,1952-09-16T07:15:00,1952-09-17T07:15:00,1,0,-600.0,1952-09-17,label,,,-209.98,-209.98,catalogue comparison
+A3GU,O1248,XO297,298,1248,True,0.7087,unique pointing,1954-10-04T08:03,1954-10-04T08:01:48,1954-10-05T08:02:00,1,12,-60.0,1954-10-05,Palomar log,,,-135.18,-135.38,catalogue comparison
+A3GV,O1301,XO298,299,1301,True,0.6581,unique pointing,1954-12-20T04:32,1954-12-20T04:19:12,1954-12-21T04:19:00,1,-12,-780.0,1954-12-21,asteroids,,,-27.29,-27.09,catalogue comparison
+A3GW,O847,XO299,300,847,True,0.6154,unique pointing,1953-10-09T10:62,1953-10-09T10:37:12,1953-10-09T10:37:00,0,-12,,1953-10-09,Palomar log,,,106.79,106.99,catalogue comparison
+A3GX,O1457,XO300,301,1457,True,0.6457,unique pointing,1955-10-23T09:27,1955-10-23T09:16:12,1955-10-24T09:16:00,1,-12,-660.0,1955-10-24,Palomar log,,,4.68,4.88,catalogue comparison
+A3GY,O1468,XO301,302,1468,True,0.6926,unique pointing,1955-11-10T08:35,1955-11-10T08:21:00,1955-11-11T08:21:00,1,0,-840.0,1955-11-11,asteroids,,,-15.59,-15.59,catalogue comparison
+A3GZ,O1314,XO303,304,1314,True,0.6706,unique pointing,1954-12-29T06:08,1954-12-29T06:04:48,1954-12-30T06:05:00,1,12,-180.0,1954-12-30,Palomar log,,,-4.92,-5.12,catalogue comparison
+A3H0,O1455,XO304,305,1455,True,0.6724,unique pointing,1955-10-22T12:15,1955-10-22T12:09:00,1955-10-23T12:09:00,1,0,-360.0,1955-10-23,Palomar log,,,135.03,135.03,catalogue comparison
+A3H1,O1459,XO305,306,1459,True,0.6689,unique pointing,1955-10-23T11:55,1955-10-23T11:33:00,1955-10-24T11:33:00,1,0,-1320.0,1955-10-24,Palomar log,,,18.86,18.86,catalogue comparison
+A3H2,O411,XO306,307,411,True,0.6307,unique pointing,1951-11-03T10:37,1951-11-03T10:22:12,1951-11-04T10:22:00,1,-12,-900.0,1951-11-04,Palomar log,,,-88.09,-87.89,catalogue comparison
+A3H3,O920,XO307,308,920,True,0.6721,unique pointing,1953-12-07T10:65,1953-12-07T10:39:00,1953-12-07T10:39:00,0,0,,1953-12-07,Palomar log,,,157.09,157.09,catalogue comparison
+A3H4,O1337,XO308,309,1337,True,0.697,unique pointing,1955-02-23T05:20,1955-02-23T05:12:00,1955-02-24T05:12:00,1,0,-480.0,1955-02-24,Palomar log,,,70.74,70.74,catalogue comparison
+A3H5,O1344,XO310,311,1344,True,0.6449,unique pointing,1955-03-13T05:13,1955-03-13T05:07:48,1955-03-14T05:08:00,1,12,-300.0,1955-03-14,Palomar log,,,100.78,100.58,catalogue comparison
+A3H6,O1351,XO311,312,1351,True,0.7126,unique pointing,1955-03-21T04:00,1955-03-21T04:00:00,1955-03-22T04:00:00,1,0,0.0,1955-03-22,Palomar log,,,-24.78,-24.78,catalogue comparison
+A3H7,O924,XO312,313,924,True,0.7024,unique pointing,1953-12-10T10:70,1953-12-10T10:42:00,1953-12-10T10:42:00,0,0,,1953-12-10,label,,,-72.79,-72.79,catalogue comparison
+A3H8,O1396,XO315,316,1396,True,0.6743,unique pointing,1955-04-17T04:42,1955-04-17T04:25:12,1955-04-18T04:25:00,1,-12,-1020.0,1955-04-18,Palomar log,,,31.14,31.34,catalogue comparison
+A3H9,O1387,XO316,317,1387,True,0.612,unique pointing,1955-04-14T03:65,1955-04-14T03:39:00,1955-04-15T03:39:00,1,0,,1955-04-15,Palomar log,,,-135.7,-135.7,catalogue comparison
+A3HA,O1390,XO326,327,1390,True,0.5429,unique pointing,1955-04-14T07:53,1955-04-14T07:31:48,1955-04-15T07:32:00,1,12,-1260.0,1955-04-15,Palomar log,,,-186.76,-186.96,catalogue comparison
+A3HB,O1097,XO330,331,1097,True,0.4089,unique pointing,1954-06-27T07:07,1954-06-27T07:04:12,1954-06-28T07:04:00,1,-12,-180.0,1954-06-28,Palomar log,,,136.2,136.4,catalogue comparison
+A3HC,O129,XO331,332,129,True,0.4336,unique pointing,1950-05-20T08:80,1950-05-20T08:48:00,1950-05-21T08:48:00,1,0,,1950-05-21,Palomar log,,,-5.44,-5.44,catalogue comparison
+A3HD,O152,XO332,333,152,True,0.4213,unique pointing,1950-06-17T08:83,1950-06-17T08:49:48,1950-06-18T08:50:00,1,12,,1950-06-18,Palomar log,,,165.97,165.77,catalogue comparison
+A3HE,O532,XO333,334,532,True,0.386,unique pointing,1952-07-18T07:23,1952-07-18T07:13:48,1952-07-19T07:14:00,1,12,-540.0,1952-07-19,Palomar log,,,170.0,169.8,catalogue comparison
+A3HF,O282,XO334,335,282,True,0.3419,unique pointing,1951-07-10T06:73,1951-07-10T06:43:48,1951-07-11T06:44:00,1,12,,1951-07-11,Palomar log,,,-11.6,-11.8,catalogue comparison
+A3HG,O267,XO335,336,267,True,0.4092,unique pointing,1951-07-05T07:15,1951-07-05T07:09:00,1951-07-06T07:09:00,1,0,-360.0,1951-07-06,Palomar log,,,-53.31,-53.31,catalogue comparison
+A3HH,O153,XO336,337,153,True,0.422,unique pointing,1950-06-17T09:35,1950-06-17T09:21:00,1950-06-18T09:21:00,1,0,-840.0,1950-06-18,Palomar log,,,20.06,20.06,catalogue comparison
+A3HI,O275,XO337,338,275,True,0.404,unique pointing,1951-07-07T09:38,1951-07-07T09:22:48,1951-07-08T09:23:00,1,12,-900.0,1951-07-08,Palomar log,,,127.91,127.71,catalogue comparison
+A3HJ,O771,XO338,339,771,True,0.4449,unique pointing,1953-07-11T10:00,1953-07-11T10:00:00,1953-07-11T10:00:00,0,0,0.0,1953-07-11,Palomar log,,,176.81,176.81,catalogue comparison
+A3HK,O332,XO339,340,332,True,0.466,unique pointing,1951-08-31T05:85,1951-08-31T05:51:00,1951-09-01T05:51:00,1,0,,1951-09-01,Palomar log,,,32.02,32.02,catalogue comparison
+A3HL,O757,XO340,341,757,True,0.4737,unique pointing,1953-06-15T09:43,1953-06-15T09:25:48,1953-06-15T09:26:00,0,12,-1020.0,1953-06-15,Palomar log,,,-199.94,-200.14,catalogue comparison
+A3HM,O803,XO341,342,803,True,0.5372,unique pointing,1953-09-03T06:88,1953-09-03T06:52:48,1953-09-03T06:53:00,0,12,,1953-09-03,Palomar log,,,70.93,70.73,catalogue comparison
+A3HN,O1212,XO342,343,1212,True,0.4826,unique pointing,1954-09-21T06:40,1954-09-21T06:24:00,1954-09-22T06:24:00,1,0,-960.0,1954-09-22,Palomar log,,,108.7,108.7,catalogue comparison
+A3HO,O383,XO343,344,383,True,0.482,unique pointing,1951-09-25T05:78,1951-09-25T05:46:48,1951-09-26T05:47:00,1,12,,1951-09-26,Palomar log,,,12.18,11.98,catalogue comparison
+A3HP,O1174,XO344,345,1174,True,0.5901,unique pointing,1954-08-08T08:37,1954-08-08T08:22:12,1954-08-09T08:22:00,1,-12,-900.0,1954-08-09,Palomar log,,,-106.7,-106.5,catalogue comparison
+A3HQ,O1184,XO345,346,1184,True,0.4639,unique pointing,1954-08-28T09:25,1954-08-28T09:15:00,1954-08-29T09:15:00,1,0,-600.0,1954-08-29,Palomar log,,,106.18,106.18,catalogue comparison
+A3HR,O914,XO346,347,914,True,0.5607,unique pointing,1953-12-07T03:13,1953-12-07T03:07:48,1953-12-07T03:08:00,0,12,-300.0,1953-12-07,label,,,108.24,108.04,catalogue comparison
+A3HS,O606,XO347,348,606,True,0.5553,unique pointing,1952-09-17T06:78,1952-09-17T06:46:48,1952-09-18T06:47:00,1,12,,1952-09-18,label,,,-130.44,-130.65,catalogue comparison
+A3HT,O205,XO348,349,205,True,0.5999,unique pointing,1950-08-11T10:08,1950-08-11T10:04:48,1950-08-12T10:05:00,1,12,-180.0,1950-08-12,Palomar log,,,-52.18,-52.38,catalogue comparison
+A3HU,O1188,XO349,350,1188,True,0.6089,unique pointing,1954-08-30T10:50,1954-08-30T10:30:00,1954-08-31T10:30:00,1,0,-1200.0,1954-08-31,Palomar log,,,94.82,94.82,catalogue comparison
+A3HV,O857,XO350,351,857,True,0.5624,unique pointing,1953-10-12T06:77,1953-10-12T06:46:12,1953-10-12T06:46:00,0,-12,,1953-10-12,asteroids,,,-72.35,-72.15,catalogue comparison
+A3HW,O1229,XO351,352,1229,True,0.6698,unique pointing,1954-09-27T09:17,1954-09-27T09:10:12,1954-09-28T09:10:00,1,-12,-420.0,1954-09-28,Palomar log,,,50.78,50.98,catalogue comparison
+A3HX,O896,XO352,353,896,True,0.6261,unique pointing,1953-11-13T06:72,1953-11-13T06:43:12,1953-11-13T06:43:00,0,-12,,1953-11-13,label,,,68.59,68.79,catalogue comparison
+A3HY,O858,XO353,354,858,True,0.6284,unique pointing,1953-10-12T09:55,1953-10-12T09:33:00,1953-10-12T09:33:00,0,0,-1320.0,1953-10-12,Palomar log,,,104.79,104.79,catalogue comparison
+A3HZ,O222,XO354,355,222,True,0.701,unique pointing,1950-12-08T04:72,1950-12-08T04:43:12,1950-12-09T04:43:00,1,-12,,1950-12-09,Palomar log,,,-73.51,-73.31,catalogue comparison
+A3I0,O1276,XO355,356,1276,True,0.6609,unique pointing,1954-11-22T05:87,1954-11-22T05:52:12,1954-11-23T05:52:00,1,-12,,1954-11-23,asteroids,,,-113.34,-113.14,catalogue comparison
+A3I1,O441,XO356,357,441,True,0.7193,unique pointing,1951-11-29T06:30,1951-11-29T06:18:00,1951-11-30T06:18:00,1,0,-720.0,1951-11-30,label,,,-60.8,-60.8,catalogue comparison
+A3I2,O31,XO357,358,31,True,0.6675,unique pointing,1949-12-21T04:07,1949-12-21T04:04:12,1949-12-22T04:04:00,1,-12,-180.0,1949-12-22,Palomar log,,,-203.84,-203.64,catalogue comparison
+A3I3,O228,XO358,359,228,True,0.6885,unique pointing,1950-12-10T05:93,1950-12-10T05:55:48,1950-12-11T05:56:00,1,12,,1950-12-11,asteroids,,,-119.64,-119.84,catalogue comparison
+A3I4,O1461,XO359,360,1461,True,0.7153,unique pointing,1955-10-24T10:28,1955-10-24T10:16:48,1955-10-25T10:17:00,1,12,-660.0,1955-10-25,Palomar log,,,-21.13,-21.33,catalogue comparison
+A3I5,O454,XO360,361,454,True,0.6769,unique pointing,1951-12-26T07:40,1951-12-26T07:24:00,1951-12-27T07:24:00,1,0,-960.0,1951-12-27,asteroids,,,76.66,76.66,catalogue comparison
+A3I6,O416,XO361,362,416,True,0.6377,unique pointing,1951-11-07T09:33,1951-11-07T09:19:48,1951-11-08T09:20:00,1,12,-780.0,1951-11-08,Palomar log,,,-129.24,-129.44,catalogue comparison
+A3I7,O1278,XO362,363,1278,True,0.739,unique pointing,1954-11-22T09:13,1954-11-22T09:07:48,1954-11-23T09:08:00,1,12,-300.0,1954-11-23,Palomar log,,,-85.04,-85.24,catalogue comparison
+A3I8,O1590,XO364,365,1590,True,0.687,unique pointing,1956-04-07T04:15,1956-04-07T04:09:00,1956-04-08T04:09:00,1,0,-360.0,1956-04-08,Palomar log,,,290.32,290.32,catalogue comparison
+A3I9,O1310,XO365,366,1310,True,0.6905,unique pointing,1954-12-21T08:77,1954-12-21T08:46:12,1954-12-22T08:46:00,1,-12,,1954-12-22,Palomar log,,,-56.72,-56.52,catalogue comparison
+A3IA,O226,XO366,367,226,True,0.6565,unique pointing,1950-12-08T11:53,1950-12-08T11:31:48,1950-12-09T11:32:00,1,12,-1260.0,1950-12-09,Palomar log,,,122.41,122.21,catalogue comparison
+A3IB,O1364,XO367,368,1364,True,0.7227,unique pointing,1955-03-24T04:28,1955-03-24T04:16:48,1955-03-25T04:17:00,1,12,-660.0,1955-03-25,Palomar log,,,33.32,33.12,catalogue comparison
+A3IC,O1355,XO368,369,1355,True,0.6822,unique pointing,1955-03-22T04:55,1955-03-22T04:33:00,1955-03-23T04:33:00,1,0,-1320.0,1955-03-23,Palomar log,,,-1.45,-1.45,catalogue comparison
+A3ID,O237,XO369,370,237,True,0.6766,unique pointing,1951-02-03T08:08,1951-02-03T08:04:48,1951-02-04T08:05:00,1,12,-180.0,1951-02-04,asteroids,,,1.72,1.52,catalogue comparison
+A3IE,O25,XO370,371,25,True,0.6657,unique pointing,1949-11-25T11:67,1949-11-25T11:40:12,1949-11-25T11:40:00,0,-12,,1949-11-25,Palomar log,,,-176.31,-176.11,catalogue comparison
+A3IF,O1352,XO371,372,1352,True,0.6855,unique pointing,1955-03-21T05:23,1955-03-21T05:13:48,1955-03-22T05:14:00,1,12,-540.0,1955-03-22,Palomar log,,,-83.05,-83.25,catalogue comparison
+A3IG,O1380,XO372,373,1380,True,0.6766,unique pointing,1955-04-12T03:98,1955-04-12T03:58:48,1955-04-13T03:59:00,1,12,,1955-04-13,Palomar log,,,-111.42,-111.62,catalogue comparison
+A3IH,O1366,XO373,374,1366,True,0.6283,unique pointing,1955-03-24T07:18,1955-03-24T07:10:48,1955-03-25T07:11:00,1,12,-420.0,1955-03-25,Palomar log,,,72.3,72.1,catalogue comparison
+A3II,O1353,XO374,375,1353,True,0.6848,unique pointing,1955-03-21T07:12,1955-03-21T07:07:12,1955-03-22T07:07:00,1,-12,-300.0,1955-03-22,asteroids,,,-11.42,-11.22,catalogue comparison
+A3IJ,O103,XO375,376,103,True,0.7118,unique pointing,1950-05-09T04:55,1950-05-09T04:33:00,1950-05-10T04:33:00,1,0,-1320.0,1950-05-10,Palomar log,,,16.28,16.28,catalogue comparison
+A3IK,O135,XO376,377,135,True,0.6233,unique pointing,1950-06-09T05:70,1950-06-09T05:42:00,1950-06-10T05:42:00,1,0,,1950-06-10,Palomar log,,,346.77,346.77,catalogue comparison
+A3IL,O1435,XO377,378,1435,True,0.5892,unique pointing,1955-05-21T05:15,1955-05-21T05:09:00,1955-05-22T05:09:00,1,0,-360.0,1955-05-22,Palomar log,,,77.05,77.05,catalogue comparison
+A3IM,O1581,XO378,379,1581,True,0.5598,unique pointing,1956-03-17T07:53,1956-03-17T07:31:48,1956-03-18T07:32:00,1,12,-1260.0,1956-03-18,Palomar log,,,-193.74,-193.94,catalogue comparison
+A3IN,O125,XO379,380,125,True,0.6029,unique pointing,1950-05-19T06:65,1950-05-19T06:39:00,1950-05-20T06:39:00,1,0,,1950-05-20,Palomar log,,,140.45,140.45,catalogue comparison
+A3IO,O68,XO380,381,68,True,0.5453,unique pointing,1950-04-11T08:03,1950-04-11T08:01:48,1950-04-12T08:02:00,1,12,-60.0,1950-04-12,Palomar log,,,-43.96,-44.16,catalogue comparison
+A3IP,O61,XO381,382,61,True,0.4973,unique pointing,1950-03-20T11:02,1950-03-20T11:01:12,1950-03-21T11:01:00,1,-12,-60.0,1950-03-21,Palomar log,,,89.81,90.01,catalogue comparison
+A3IQ,O102,XO382,383,102,True,0.5521,unique pointing,1950-05-08T07:17,1950-05-08T07:10:12,1950-05-09T07:10:00,1,-12,-420.0,1950-05-09,Palomar log,,,-39.59,-39.39,catalogue comparison
+A3IR,O87,XO383,384,87,True,0.524,unique pointing,1950-04-18T09:98,1950-04-18T09:58:48,1950-04-19T09:59:00,1,12,,1950-04-19,Palomar log,,,90.12,89.92,catalogue comparison
+A3IS,O113,XO385,386,113,True,0.4746,unique pointing,1950-05-14T09:22,1950-05-14T09:13:12,1950-05-15T09:13:00,1,-12,-540.0,1950-05-15,Palomar log,,,99.62,99.82,catalogue comparison
+A3IT,O1438,XO386,387,1438,True,0.4279,unique pointing,1955-05-21T07:85,1955-05-21T07:51:00,1955-05-22T07:51:00,1,0,,1955-05-22,Palomar log,,,-63.79,-63.79,catalogue comparison
+A3IU,O1377,XO387,388,1377,True,0.442,unique pointing,1955-03-31T11:25,1955-03-31T11:15:00,1955-04-01T11:15:00,1,0,-600.0,1955-04-01,Palomar log,,,-109.27,-109.27,catalogue comparison
+A3IV,O263,XO388,389,263,True,0.4519,unique pointing,1951-07-04T05:92,1951-07-04T05:55:12,1951-07-05T06:55:00,1,3588,,1951-07-05,Palomar log,1951-07-05,"Caltech log vol. 1, PDF p. 153; blue plate observing night",7.45,-52.52,blue date supported by original observing log
+A3IW,O260,XO389,390,260,True,0.4171,unique pointing,1951-06-27T06:17,1951-06-27T06:10:12,1951-06-28T06:10:00,1,-12,-420.0,1951-06-28,label,,,-130.26,-130.06,catalogue comparison
+A3IX,O1089,XO390,391,1089,True,0.5008,unique pointing,1954-06-02T10:35,1954-06-02T10:21:00,1954-06-03T10:21:00,1,0,-840.0,1954-06-03,Palomar log,,,124.97,124.97,catalogue comparison
+A3IY,O284,XO391,392,284,True,0.4079,unique pointing,1951-07-11T07:18,1951-07-11T07:10:48,1951-07-12T07:11:00,1,12,-420.0,1951-07-12,Palomar log,,,-1.91,-2.11,catalogue comparison
+A3IZ,O149,XO392,393,149,True,0.4337,unique pointing,1950-06-15T10:37,1950-06-15T10:22:12,1950-06-16T10:22:00,1,-12,-900.0,1950-06-16,Palomar log,,,125.06,125.26,catalogue comparison
+A3J0,O185,XO393,394,185,True,0.4655,unique pointing,1950-07-16T08:67,1950-07-16T08:40:12,1950-07-17T08:40:00,1,-12,,1950-07-17,Palomar log,,,112.96,113.17,catalogue comparison
+A3J1,O289,XO394,395,289,True,0.4647,unique pointing,1951-07-13T10:25,1951-07-13T10:15:00,1951-07-14T09:15:00,1,-3600,-4200.0,1951-07-14,Palomar log,1951-07-14,"Caltech log vol. 1, PDF p. 155; blue plate observing night",166.21,226.38,blue date supported by original observing log
+A3J2,O1608,XO395,396,1608,True,0.4638,unique pointing,1956-05-10T10:33,1956-05-10T10:19:48,1956-05-11T10:20:00,1,12,-780.0,1956-05-11,Palomar log,,,-313.84,-314.04,catalogue comparison
+A3J3,O1103,XO396,397,1103,True,0.4891,unique pointing,1954-06-28T10:08,1954-06-28T10:04:48,1954-06-29T10:05:00,1,12,-180.0,1954-06-29,Palomar log,,,-13.79,-14.0,catalogue comparison
+A3J4,O290,XO397,398,290,True,0.5786,unique pointing,1951-07-13T10:50,1951-07-13T10:30:00,1951-07-14T10:30:00,1,0,-1200.0,1951-07-14,Palomar log,,,100.23,100.23,catalogue comparison
+A3J5,O286,XO398,399,286,True,0.492,unique pointing,1951-07-11T09:87,1951-07-11T09:52:12,1951-07-12T09:52:00,1,-12,,1951-07-12,Palomar log,,,-43.87,-43.67,catalogue comparison
+A3J6,O204,XO399,400,204,True,0.5627,unique pointing,1950-08-11T09:73,1950-08-11T09:43:48,1950-08-12T09:44:00,1,12,,1950-08-12,Palomar log,,,134.23,134.03,catalogue comparison
+A3J7,O817,XO400,401,817,True,0.5754,unique pointing,1953-09-15T08:05,1953-09-15T08:03:00,1953-09-15T08:03:00,0,0,-120.0,1953-09-15,Palomar log,,,148.98,148.98,catalogue comparison
+A3J8,O1175,XO401,402,1175,True,0.5621,unique pointing,1954-08-08T09:60,1954-08-08T09:36:00,1954-08-09T09:36:00,1,0,,1954-08-09,Palomar log,,,-9.71,-9.71,catalogue comparison
+A3J9,O779,XO403,404,779,True,0.6613,unique pointing,1953-08-11T11:02,1953-08-11T11:01:12,1953-08-11T11:01:00,0,-12,-60.0,1953-08-11,Palomar log,,,73.16,73.36,catalogue comparison
+A3JA,O1195,XO404,405,1195,True,0.6284,unique pointing,1954-09-03T09:02,1954-09-03T09:01:12,1954-09-04T09:01:00,1,-12,-60.0,1954-09-04,Palomar log,,,0.45,0.65,catalogue comparison
+A3JB,O903,XO405,406,903,True,0.6737,unique pointing,1953-11-29T04:38,1953-11-29T04:22:48,1953-11-29T04:23:00,0,12,-900.0,1953-11-29,label,,,74.64,74.44,catalogue comparison
+A3JC,O930,XO406,407,930,True,0.6459,unique pointing,1953-12-31T03:07,1953-12-31T03:04:12,1953-12-31T03:04:00,0,-12,-180.0,1953-12-31,label,,,120.52,120.72,catalogue comparison
+A3JD,O1251,XO407,408,1251,True,0.6033,unique pointing,1954-10-05T07:82,1954-10-05T07:49:12,1954-10-06T07:49:00,1,-12,,1954-10-06,asteroids,,,-41.79,-41.58,catalogue comparison
+A3JE,O1275,XO408,409,1275,True,0.7271,unique pointing,1954-11-22T04:73,1954-11-22T04:43:48,1954-11-23T04:44:00,1,12,,1954-11-23,Palomar log,,,-77.11,-77.31,catalogue comparison
+A3JF,O1202,XO409,410,1202,True,0.6188,unique pointing,1954-09-05T11:47,1954-09-05T11:28:12,1954-09-06T11:28:00,1,-12,-1140.0,1954-09-06,Palomar log,,,70.39,70.59,catalogue comparison
+A3JG,O443,XO410,411,443,True,0.7523,unique pointing,1951-11-30T04:10,1951-11-30T04:06:00,1951-12-01T04:06:00,1,0,-240.0,1951-12-01,Palomar log,,,-188.91,-188.91,catalogue comparison
+A3JH,O425,XO411,412,425,True,0.6526,unique pointing,1951-11-27T04:88,1951-11-27T04:52:48,1951-11-28T04:53:00,1,12,,1951-11-28,asteroids,,,-165.64,-165.84,catalogue comparison
+A3JI,O1460,XO412,413,1460,True,0.6194,unique pointing,1955-10-24T09:13,1955-10-24T09:07:48,1955-10-25T09:08:00,1,12,-300.0,1955-10-25,Palomar log,,,29.09,28.88,catalogue comparison
+A3JJ,O444,XO413,414,444,True,0.7053,unique pointing,1951-11-30T05:57,1951-11-30T05:34:12,1951-12-01T05:34:00,1,-12,-1380.0,1951-12-01,Palomar log,,,-155.8,-155.6,catalogue comparison
+A3JK,O223,XO414,415,223,True,0.7133,unique pointing,1950-12-08T05:10,1950-12-08T05:06:00,1950-12-09T05:06:00,1,0,-240.0,1950-12-09,asteroids,,,-195.41,-195.41,catalogue comparison
+A3JL,O1481,XO416,417,1481,True,0.6353,unique pointing,1955-11-18T07:77,1955-11-18T07:46:12,1955-11-19T07:46:00,1,-12,,1955-11-19,Palomar log,,,-129.71,-129.51,catalogue comparison
+A3JM,O639,XO417,418,639,True,0.6729,unique pointing,1953-01-09T04:27,1953-01-09T04:16:12,1953-01-09T04:16:00,0,-12,-660.0,1953-01-09,label,,,-191.38,-191.18,catalogue comparison
+A3JN,O1494,XO419,420,1494,True,0.6966,unique pointing,1955-11-23T11:18,1955-11-23T11:10:48,1955-11-24T11:11:00,1,12,-420.0,1955-11-24,Palomar log,,,176.53,176.33,catalogue comparison
+A3JO,O1470,XO420,421,1470,True,0.6574,unique pointing,1955-11-10T10:68,1955-11-10T10:40:48,1955-11-11T10:41:00,1,12,,1955-11-11,Palomar log,,,-33.8,-34.0,catalogue comparison
+A3JP,O463,XO431,432,463,True,0.6664,unique pointing,1952-01-29T09:42,1952-01-29T09:25:12,1952-01-30T09:25:00,1,-12,-1020.0,1952-01-30,Palomar log,,,-83.24,-83.04,catalogue comparison
+A3JQ,O51,XO432,433,51,True,0.7163,unique pointing,1950-03-16T05:45,1950-03-16T05:27:00,1950-03-17T05:27:00,1,0,-1080.0,1950-03-17,asteroids,,,-241.56,-241.56,catalogue comparison
+A3JR,O89,XO434,435,89,True,0.6515,unique pointing,1950-04-19T06:32,1950-04-19T06:19:12,1950-04-20T06:19:00,1,-12,-780.0,1950-04-20,asteroids,,,35.78,35.98,catalogue comparison
+A3JS,O1576,XO435,436,1576,True,0.584,unique pointing,1956-03-15T06:83,1956-03-15T06:49:48,1956-03-16T06:50:00,1,12,,1956-03-16,Palomar log,,,-221.9,-222.1,catalogue comparison
+A3JT,O1572,XO436,437,1572,True,0.5605,unique pointing,1956-03-14T08:67,1956-03-14T08:40:12,1956-03-15T08:40:00,1,-12,,1956-03-15,Palomar log,,,-57.48,-57.28,catalogue comparison
+A3JU,O80,XO437,438,80,True,0.5741,unique pointing,1950-04-17T07:50,1950-04-17T07:30:00,1950-04-18T07:30:00,1,0,-1200.0,1950-04-18,asteroids,,,19.29,19.29,catalogue comparison
+A3JV,O1019,XO438,439,1019,True,0.6784,unique pointing,1954-03-31T09:90,1954-03-31T09:54:00,1954-04-01T09:54:00,1,0,,1954-04-01,Palomar log,,,124.85,124.85,catalogue comparison
+A3JW,O81,XO439,440,81,True,0.606,unique pointing,1950-04-17T07:88,1950-04-17T07:52:48,1950-04-18T07:53:00,1,12,,1950-04-18,Palomar log,,,-30.53,-30.73,catalogue comparison
+A3JX,O1417,XO440,441,1417,True,0.5965,unique pointing,1955-05-11T05:70,1955-05-11T05:42:00,1955-05-12T05:42:00,1,0,,1955-05-12,Palomar log,,,-155.02,-155.02,catalogue comparison
+A3JY,O91,XO442,443,91,True,0.6011,unique pointing,1950-04-19T09:10,1950-04-19T09:06:00,1950-04-20T09:06:00,1,0,-240.0,1950-04-20,Palomar log,,,-12.28,-12.28,catalogue comparison
+A3JZ,O82,XO443,444,82,True,0.5944,unique pointing,1950-04-17T10:12,1950-04-17T10:07:12,1950-04-18T10:07:00,1,-12,-300.0,1950-04-18,Palomar log,,,46.05,46.25,catalogue comparison
+A3K0,O55,XO445,446,55,True,0.5798,unique pointing,1950-03-16T10:97,1950-03-16T10:58:12,1950-03-17T10:58:00,1,-12,,1950-03-17,Palomar log,,,-199.9,-199.7,catalogue comparison
+A3K1,O122,XO446,447,122,True,0.5283,unique pointing,1950-05-18T09:18,1950-05-18T09:10:48,1950-05-19T09:11:00,1,12,-420.0,1950-05-19,Palomar log,,,34.24,34.04,catalogue comparison
+A3K2,O1127,XO447,448,1127,True,0.5371,unique pointing,1954-07-04T06:68,1954-07-04T06:40:48,1954-07-05T06:41:00,1,12,,1954-07-05,Palomar log,,,55.27,55.07,catalogue comparison
+A3K3,O274,XO448,449,274,True,0.5711,unique pointing,1951-07-07T08:07,1951-07-07T08:04:12,1951-07-08T08:04:00,1,-12,-180.0,1951-07-08,Palomar log,,,195.2,195.4,catalogue comparison
+A3K4,O529,XO449,450,529,True,0.4589,unique pointing,1952-07-16T07:15,1952-07-16T07:09:00,1952-07-17T07:09:00,1,0,-360.0,1952-07-17,Palomar log,,,114.58,114.58,catalogue comparison
+A3K5,O808,XO450,451,808,True,0.4582,unique pointing,1953-09-06T04:35,1953-09-06T04:21:00,1953-09-06T04:21:00,0,0,-840.0,1953-09-06,Palomar log,,,130.22,130.22,catalogue comparison
+A3K6,O287,XO451,452,287,True,0.4682,unique pointing,1951-07-12T08:73,1951-07-12T08:43:48,1951-07-13T08:44:00,1,12,,1951-07-13,Palomar log,,,177.05,176.85,catalogue comparison
+A3K7,O793,XO452,453,793,True,0.5242,unique pointing,1953-08-16T06:22,1953-08-16T06:13:12,1953-08-16T06:13:00,0,-12,-540.0,1953-08-16,Palomar log,,,92.7,92.9,catalogue comparison
+A3K8,O190,XO453,454,190,True,0.5306,unique pointing,1950-07-17T08:83,1950-07-17T08:49:48,1950-07-18T08:50:00,1,12,,1950-07-18,Palomar log,,,128.7,128.5,catalogue comparison
+A3K9,O372,XO454,455,372,True,0.5158,unique pointing,1951-09-20T04:42,1951-09-20T04:25:12,1951-09-21T04:25:00,1,-12,-1020.0,1951-09-21,Palomar log,,,61.26,61.46,catalogue comparison
+A3KA,O276,XO455,456,276,True,0.583,unique pointing,1951-07-07T10:67,1951-07-07T10:40:12,1951-07-08T10:40:00,1,-12,,1951-07-08,Palomar log,,,172.56,172.76,catalogue comparison
+A3KB,O831,XO456,457,831,True,0.5012,unique pointing,1953-10-01T04:93,1953-10-01T04:55:48,1953-10-01T04:56:00,0,12,,1953-10-01,Palomar log,,,109.7,109.5,catalogue comparison
+A3KC,O1141,XO457,458,1141,True,0.5951,unique pointing,1954-07-09T08:78,1954-07-09T08:46:48,1954-07-10T08:47:00,1,12,,1954-07-10,Palomar log,,,-132.91,-133.11,catalogue comparison
+A3KD,O375,XO458,459,375,True,0.5653,unique pointing,1951-09-22T04:67,1951-09-22T04:40:12,1951-09-23T04:40:00,1,-12,,1951-09-23,Palomar log,,,-87.0,-86.8,catalogue comparison
+A3KE,O187,XO459,460,187,True,0.5743,unique pointing,1950-07-16T11:22,1950-07-16T11:13:12,1950-07-17T11:13:00,1,-12,-540.0,1950-07-17,Palomar log,,,118.85,119.05,catalogue comparison
+A3KF,O842,XO460,461,842,True,0.5651,unique pointing,1953-10-08T06:15,1953-10-08T06:09:00,1953-10-08T06:09:00,0,0,-360.0,1953-10-08,Palomar log,,,118.26,118.26,catalogue comparison
+A3KG,O1161,XO461,462,1161,True,0.638,unique pointing,1954-08-01T09:13,1954-08-01T09:07:48,1954-08-02T09:08:00,1,12,-300.0,1954-08-02,Palomar log,,,-101.42,-101.62,catalogue comparison
+A3KH,O320,XO462,463,320,True,0.6172,unique pointing,1951-08-12T08:88,1951-08-12T08:52:48,1951-08-13T08:53:00,1,12,,1951-08-13,Palomar log,,,-95.24,-95.44,catalogue comparison
+A3KI,O1182,XO463,464,1182,True,0.5871,unique pointing,1954-08-26T10:50,1954-08-26T10:30:00,1954-08-27T10:30:00,1,0,-1200.0,1954-08-27,Palomar log,,,163.24,163.24,catalogue comparison
+A3KJ,O10,XO464,465,9,False,0.6644,unique pointing,1949-11-19T03:07,1949-11-19T03:04:12,1949-11-19T03:04:00,0,-12,-180.0,1949-11-19,Palomar log,,,-110.06,-109.86,catalogue comparison
+A3KK,O823,XO465,466,823,True,0.6886,unique pointing,1953-09-16T09:43,1953-09-16T09:25:48,1953-09-16T09:26:00,0,12,-1020.0,1953-09-16,asteroids,,,98.75,98.55,catalogue comparison
+A3KL,O1274,XO466,467,1274,True,0.7993,unique pointing,1954-11-22T03:58,1954-11-22T03:34:48,1954-11-23T03:35:00,1,12,-1380.0,1954-11-23,asteroids,,,-119.12,-119.32,catalogue comparison
+A3KM,O635,XO467,468,635,True,0.7017,unique pointing,1952-12-10T02:37,1952-12-10T02:22:12,1952-12-11T02:22:00,1,-12,-900.0,1952-12-11,label,,,-167.49,-167.29,catalogue comparison
+A3KN,O15,XO468,469,14,False,0.5923,unique pointing,1949-11-21T04:48,1949-11-21T04:28:48,1949-11-21T04:29:00,0,12,-1140.0,1949-11-21,Palomar log,,,-116.13,-116.33,catalogue comparison
+A3KO,O209,XO469,470,209,True,0.7203,unique pointing,1950-08-13T10:07,1950-08-13T10:04:12,1950-08-14T10:04:00,1,-12,-180.0,1950-08-14,Palomar log,,,-277.31,-277.11,catalogue comparison
+A3KP,O1300,XO470,471,1300,True,0.6572,unique pointing,1954-12-20T03:20,1954-12-20T03:12:00,1954-12-21T03:12:00,1,0,-480.0,1954-12-21,Palomar log,,,-136.97,-136.97,catalogue comparison
+A3KQ,O16,XO471,472,15,False,0.6062,unique pointing,1949-11-21T05:75,1949-11-21T05:45:00,1949-11-21T05:45:00,0,0,,1949-11-21,asteroids,,,-108.03,-108.03,catalogue comparison
+A3KR,O12,XO472,473,11,False,0.6365,unique pointing,1949-11-19T06:10,1949-11-19T06:06:00,1949-11-19T06:06:00,0,0,-240.0,1949-11-19,asteroids,,,-129.9,-129.9,catalogue comparison
+A3KS,O940,XO473,474,940,True,0.6587,unique pointing,1954-01-03T05:37,1954-01-03T05:22:12,1954-01-03T05:22:00,0,-12,-900.0,1954-01-03,label,,,84.49,84.69,catalogue comparison
+A3KT,O854,XO474,475,854,True,0.626,unique pointing,1953-10-10T11:90,1953-10-10T11:54:00,1953-10-10T11:54:00,0,0,,1953-10-10,Palomar log,,,152.43,152.43,catalogue comparison
+A3KU,O1504,XO475,476,1504,True,0.7073,unique pointing,1955-12-11T06:85,1955-12-11T06:51:00,1955-12-12T06:51:00,1,0,,1955-12-12,Palomar log,,,-10.96,-10.96,catalogue comparison
+A3KV,O1267,XO477,478,1267,True,0.6422,unique pointing,1954-11-03T10:17,1954-11-03T10:10:12,1954-11-04T10:10:00,1,-12,-420.0,1954-11-04,Palomar log,,,-5.3,-5.1,catalogue comparison
+A3KW,O1502,XO479,480,1502,True,0.6585,unique pointing,1955-12-10T09:12,1955-12-10T09:07:12,1955-12-11T09:07:00,1,-12,-300.0,1955-12-11,asteroids,,,62.47,62.67,catalogue comparison
+A3KX,O445,XO480,481,445,True,0.6461,unique pointing,1951-11-30T08:70,1951-11-30T08:42:00,1951-12-01T08:42:00,1,0,,1951-12-01,asteroids,,,-115.15,-115.15,catalogue comparison
+A3KY,O428,XO481,482,428,True,0.7128,unique pointing,1951-11-27T08:78,1951-11-27T08:46:48,1951-11-28T08:47:00,1,12,,1951-11-28,Palomar log,,,-176.96,-177.16,catalogue comparison
+A3KZ,O1354,XO482,483,1354,True,0.6339,unique pointing,1955-03-22T03:33,1955-03-22T03:19:48,1955-03-23T03:20:00,1,12,-780.0,1955-03-23,Palomar log,,,28.62,28.42,catalogue comparison
+A3L0,O1003,XO483,484,1003,True,0.6902,unique pointing,1954-03-06T04:95,1954-03-06T04:57:00,1954-03-07T04:57:00,1,0,,1954-03-07,Palomar log,,,50.77,50.77,catalogue comparison
+A3L1,O247,XO484,485,247,True,0.6471,unique pointing,1951-03-27T03:62,1951-03-27T03:37:12,1951-03-28T03:37:00,1,-12,,1951-03-28,Palomar log,,,7.29,7.49,catalogue comparison
+A3L2,O456,XO485,486,456,True,0.6537,unique pointing,1951-12-26T10:55,1951-12-26T10:33:00,1951-12-27T10:33:00,1,0,-1320.0,1951-12-27,Palomar log,,,72.74,72.74,catalogue comparison
+A3L3,O1508,XO487,488,1508,True,0.6891,unique pointing,1955-12-11T11:80,1955-12-11T11:48:00,1955-12-12T11:48:00,1,0,,1955-12-12,Palomar log,,,9.0,9.0,catalogue comparison
+A3L4,O990,XO488,489,990,True,0.677,unique pointing,1954-02-25T07:77,1954-02-25T07:46:12,1954-02-26T07:46:00,1,-12,,1954-02-26,asteroids,,,78.92,79.12,catalogue comparison
+A3L5,O74,XO489,490,74,True,0.6866,unique pointing,1950-04-16T04:02,1950-04-16T04:01:12,1950-04-17T04:01:00,1,-12,-60.0,1950-04-17,Palomar log,,,-29.66,-29.46,catalogue comparison
+A3L6,O238,XO490,491,238,True,0.6718,unique pointing,1951-02-03T09:38,1951-02-03T09:22:48,1951-02-04T09:23:00,1,12,-900.0,1951-02-04,Palomar log,,,1.4,1.2,catalogue comparison
+A3L7,O976,XO491,492,976,True,0.6983,unique pointing,1954-02-09T09:40,1954-02-09T09:24:00,1954-02-10T09:24:00,1,0,-960.0,1954-02-10,Palomar log,,,6.21,6.21,catalogue comparison
+A3L8,O66,XO492,493,66,True,0.7402,unique pointing,1950-04-11T05:33,1950-04-11T05:19:48,1950-04-12T05:20:00,1,12,-780.0,1950-04-12,Palomar log,,,-49.99,-50.19,catalogue comparison
+A3L9,O468,XO493,494,468,True,0.6737,unique pointing,1952-01-30T10:43,1952-01-30T10:25:48,1952-01-31T10:26:00,1,12,-1020.0,1952-01-31,Palomar log,,,-47.97,-48.17,catalogue comparison
+A3LA,O1385,XO494,495,1385,True,0.677,unique pointing,1955-04-13T05:88,1955-04-13T05:52:48,1955-04-14T05:53:00,1,12,,1955-04-14,Palomar log,,,-66.74,-66.94,catalogue comparison
+A3LB,O1563,XO495,496,1563,True,0.5602,unique pointing,1956-03-10T08:75,1956-03-10T08:45:00,1956-03-11T08:45:00,1,0,,1956-03-11,Palomar log,,,-30.32,-30.32,catalogue comparison
+A3LC,O41,XO496,497,41,True,0.6542,unique pointing,1950-02-16T09:35,1950-02-16T09:21:00,1950-02-17T09:21:00,1,0,-840.0,1950-02-17,label,,,-184.08,-184.08,catalogue comparison
+A3LD,O1420,XO497,498,1420,True,0.6192,unique pointing,1955-05-15T04:25,1955-05-15T04:15:00,1955-05-16T04:15:00,1,0,-600.0,1955-05-16,Palomar log,,,-154.75,-154.75,catalogue comparison
+A3LE,O1079,XO498,499,1079,True,0.6051,unique pointing,1954-03-31T08:50,1954-03-31T08:30:00,1954-06-01T04:30:00,62,-14400,-15600.0,1954-06-01,label,1954-06-01,"Caltech log vol. 2, PDF p. 69; blue plate observing night",-43.79,196.87,blue date supported by original observing log
+A3LF,O1051,XO499,500,1051,True,0.6737,unique pointing,1954-05-03T07:27,1954-05-03T07:16:12,1954-05-04T07:16:00,1,-12,-660.0,1954-05-04,Palomar log,,,20.46,20.66,catalogue comparison
+A3LG,O65,XO500,501,65,True,0.6402,unique pointing,1950-04-10T09:28,1950-04-10T09:16:48,1950-04-11T09:17:00,1,12,-660.0,1950-04-11,Palomar log,,,34.03,33.83,catalogue comparison
+A3LH,O1087,XO501,502,1087,True,0.5975,unique pointing,1954-06-02T07:15,1954-06-02T07:09:00,1954-06-03T07:09:00,1,0,-360.0,1954-06-03,Palomar log,,,146.8,146.8,catalogue comparison
+A3LJ,O168,XO504,505,168,True,0.5414,unique pointing,1950-07-11T05:65,1950-07-11T05:39:00,1950-07-12T05:39:00,1,0,,1950-07-12,Palomar log,,,130.27,130.27,catalogue comparison
+A3LK,O1372,XO505,506,1372,True,0.6326,unique pointing,1955-03-26T11:22,1955-03-26T11:13:12,1955-03-27T11:13:00,1,-12,-540.0,1955-03-27,Palomar log,,,-93.38,-93.18,catalogue comparison
+A3LL,O251,XO506,507,251,True,0.5008,unique pointing,1951-04-07T10:13,1951-04-07T10:07:48,1951-04-08T10:08:00,1,12,-300.0,1951-04-08,Palomar log,,,-177.49,-177.69,catalogue comparison
+A3LM,O505,XO507,508,505,True,0.5638,unique pointing,1952-05-24T08:10,1952-05-24T08:06:00,1952-05-25T08:06:00,1,0,-240.0,1952-05-25,Palomar log,,,-93.47,-93.47,catalogue comparison
+A3LN,O1580,XO508,509,1580,True,0.5073,unique pointing,1956-03-15T11:72,1956-03-15T11:43:12,1956-03-16T11:43:00,1,-12,,1956-03-16,Palomar log,,,-257.72,-257.51,catalogue comparison
+A3LO,O123,XO509,510,123,True,0.5484,unique pointing,1950-05-18T10:43,1950-05-18T10:25:48,1950-05-19T10:26:00,1,12,-1020.0,1950-05-19,Palomar log,,,39.24,39.04,catalogue comparison
+A3LP,O184,XO510,511,184,True,0.5095,unique pointing,1950-07-16T06:33,1950-07-16T06:19:48,1950-07-17T06:20:00,1,12,-780.0,1950-07-17,Palomar log,,,-35.82,-36.02,catalogue comparison
+A3LQ,O544,XO511,512,544,True,0.5642,unique pointing,1952-08-12T04:25,1952-08-12T04:15:00,1952-08-13T04:15:00,1,0,-600.0,1952-08-13,Palomar log,,,-117.71,-117.71,catalogue comparison
+A3LR,O506,XO512,513,506,True,0.5649,unique pointing,1952-05-24T09:72,1952-05-24T09:43:12,1952-05-25T09:43:00,1,-12,,1952-05-25,Palomar log,,,-139.22,-139.02,catalogue comparison
+A3LS,O782,XO513,514,782,True,0.5392,unique pointing,1953-08-13T07:02,1953-08-13T07:01:12,1953-08-13T07:01:00,0,-12,-60.0,1953-08-13,Palomar log,,,116.77,116.97,catalogue comparison
+A3LT,O325,XO514,515,325,True,0.5674,unique pointing,1951-08-24T05:28,1951-08-24T05:16:48,1951-08-25T05:17:00,1,12,-660.0,1951-08-25,Palomar log,,,-48.25,-48.45,catalogue comparison
+A3LU,O812,XO515,516,812,True,0.5214,unique pointing,1953-09-07T05:43,1953-09-07T05:25:48,1953-09-07T05:26:00,0,12,-1020.0,1953-09-07,Palomar log,,,28.41,28.21,catalogue comparison
+A3LV,O558,XO516,517,558,True,0.6085,unique pointing,1952-08-19T07:40,1952-08-19T07:24:00,1952-08-20T07:24:00,1,0,-960.0,1952-08-20,Palomar log,,,76.31,76.31,catalogue comparison
+A3LW,O298,XO517,518,298,True,0.6499,unique pointing,1951-07-30T08:72,1951-07-30T08:43:12,1951-07-31T08:43:00,1,-12,,1951-07-31,Palomar log,,,22.67,22.87,catalogue comparison
+A3LX,O799,XO518,519,799,True,0.6102,unique pointing,1953-08-19T08:33,1953-08-19T08:19:48,1953-08-19T08:20:00,0,12,-780.0,1953-08-19,Palomar log,,,82.49,82.29,catalogue comparison
+A3LY,O1137,XO519,520,1137,True,0.5853,unique pointing,1954-07-07T10:30,1954-07-07T10:18:00,1954-07-08T10:18:00,1,0,-720.0,1954-07-08,Palomar log,,,-61.78,-61.78,catalogue comparison
+A3LZ,O875,XO520,521,875,True,0.6959,unique pointing,1953-10-31T04:35,1953-10-31T04:21:00,1953-10-31T04:21:00,0,0,-840.0,1953-10-31,Palomar log,,,82.57,82.57,catalogue comparison
+A3M0,O800,XO521,522,800,True,0.6873,unique pointing,1953-08-19T10:23,1953-08-19T10:13:48,1953-08-19T10:14:00,0,12,-540.0,1953-08-19,asteroids,,,166.69,166.49,catalogue comparison
+A3M1,O313,XO522,523,313,True,0.6182,unique pointing,1951-08-07T08:43,1951-08-07T08:25:48,1951-08-08T08:26:00,1,12,-1020.0,1951-08-08,Palomar log,,,-188.09,-188.29,catalogue comparison
+A3M2,O318,XO523,524,318,True,0.6073,unique pointing,1951-08-10T08:93,1951-08-10T08:55:48,1951-08-11T08:56:00,1,12,,1951-08-11,Palomar log,,,-152.2,-152.4,catalogue comparison
+A3M3,O1465,XO524,525,1465,True,0.6758,unique pointing,1955-11-10T03:20,1955-11-10T03:12:00,1955-11-11T03:12:00,1,0,-480.0,1955-11-11,Palomar log,,,-165.35,-165.35,catalogue comparison
+A3M4,O915,XO525,526,915,True,0.7235,unique pointing,1953-12-07T04:30,1953-12-07T04:18:00,1953-12-07T04:18:00,0,0,-720.0,1953-12-07,label,,,127.22,127.22,catalogue comparison
+A3M5,O877,XO526,527,877,True,0.6829,unique pointing,1953-10-31T06:72,1953-10-31T06:43:12,1953-10-31T06:43:00,0,-12,,1953-10-31,asteroids,,,78.72,78.92,catalogue comparison
+A3M6,O21,XO528,529,21,True,0.6462,unique pointing,1949-11-23T05:38,1949-11-23T05:22:48,1949-11-23T05:23:00,0,12,-900.0,1949-11-23,Palomar log,,,3.81,3.61,catalogue comparison
+A3M7,O1282,XO529,530,1282,True,0.6797,unique pointing,1954-11-23T06:13,1954-11-23T06:07:48,1954-11-24T06:08:00,1,12,-300.0,1954-11-24,Palomar log,,,51.22,51.02,catalogue comparison
+A3M8,O1306,XO530,531,1306,True,0.6929,unique pointing,1954-12-21T03:22,1954-12-21T03:13:12,1954-12-22T03:13:00,1,-12,-540.0,1954-12-22,Palomar log,,,-126.9,-126.69,catalogue comparison
+A3M9,O1320,XO531,532,1320,True,0.6996,unique pointing,1955-01-14T04:12,1955-01-14T04:07:12,1955-01-15T04:07:00,1,-12,-300.0,1955-01-15,Palomar log,,,123.86,124.06,catalogue comparison
+A3MA,O1471,XO532,533,1471,True,0.6691,unique pointing,1955-11-15T07:43,1955-11-15T07:25:48,1955-11-16T07:26:00,1,12,-1020.0,1955-11-16,asteroids,,,-1.11,-1.31,catalogue comparison
+A3MB,O1499,XO533,534,1499,True,0.7152,unique pointing,1955-12-10T05:17,1955-12-10T05:10:12,1955-12-11T05:10:00,1,-12,-420.0,1955-12-11,Palomar log,,,-124.95,-124.75,catalogue comparison
+A3MC,O1308,XO534,535,1308,True,0.6411,unique pointing,1954-12-21T05:53,1954-12-21T05:31:48,1954-12-22T05:32:00,1,12,-1260.0,1954-12-22,Palomar log,,,-39.56,-39.76,catalogue comparison
+A3MD,O887,XO535,536,887,True,0.6555,unique pointing,1953-11-11T09:50,1953-11-11T09:30:00,1953-11-11T09:30:00,0,0,-1200.0,1953-11-11,label,,,68.4,68.4,catalogue comparison
+A3ME,O974,XO536,537,974,True,0.6811,unique pointing,1954-01-30T04:38,1954-01-30T04:22:48,1954-01-31T04:23:00,1,12,-900.0,1954-01-31,asteroids,,,42.89,42.69,catalogue comparison
+A3MF,O1270,XO537,538,1270,True,0.7843,unique pointing,1954-11-05T11:62,1954-11-05T11:37:12,1954-11-06T11:37:00,1,-12,,1954-11-06,Palomar log,,,185.06,185.26,catalogue comparison
+A3MG,O1493,XO538,539,1493,True,0.6515,unique pointing,1955-11-23T10:13,1955-11-23T10:07:48,1955-11-24T10:08:00,1,12,-300.0,1955-11-24,Palomar log,,,98.81,98.61,catalogue comparison
+A3MH,O229,XO539,540,229,True,0.6561,unique pointing,1950-12-10T06:32,1950-12-10T06:19:12,1950-12-11T06:19:00,1,-12,-780.0,1950-12-11,asteroids,,,-271.94,-271.74,catalogue comparison
+A3MI,O923,XO540,541,923,True,0.6591,unique pointing,1953-12-10T09:20,1953-12-10T09:12:00,1953-12-10T09:12:00,0,0,-480.0,1953-12-10,label,,,20.67,20.67,catalogue comparison
+A3MJ,O929,XO541,542,929,True,0.6604,unique pointing,1953-12-29T07:97,1953-12-29T07:58:12,1953-12-29T07:58:00,0,-12,,1953-12-29,Palomar log,,,-25.63,-25.43,catalogue comparison
+A3MK,O999,XO542,543,999,True,0.4914,unique pointing,1954-03-05T05:20,1954-03-05T05:12:00,1954-03-06T05:12:00,1,0,-480.0,1954-03-06,Palomar log,,,122.09,122.09,catalogue comparison
+A3ML,O1527,XO543,544,1527,True,0.6483,unique pointing,1955-12-15T08:38,1955-12-15T08:22:48,1955-12-16T08:23:00,1,12,-900.0,1955-12-16,Palomar log,,,-177.71,-177.91,catalogue comparison
+A3MM,O27,XO544,545,27,True,0.6892,unique pointing,1949-11-30T10:30,1949-11-30T10:18:00,1949-11-30T10:18:00,0,0,-720.0,1949-11-30,Palomar log,,,-117.79,-117.79,catalogue comparison
+A3MN,O642,XO545,546,642,True,0.6731,unique pointing,1953-01-09T07:53,1953-01-09T07:31:48,1953-01-09T07:32:00,0,12,-1260.0,1953-01-09,Palomar log,,,-181.34,-181.54,catalogue comparison
+A3MO,O1358,XO546,547,1358,True,0.6592,unique pointing,1955-03-23T04:65,1955-03-23T04:39:00,1955-03-24T04:39:00,1,0,,1955-03-24,asteroids,,,3.04,3.04,catalogue comparison
+A3MP,O28,XO547,548,28,True,0.6971,unique pointing,1949-11-30T11:63,1949-11-30T11:37:48,1949-11-30T11:38:00,0,12,,1949-11-30,Palomar log,,,-101.45,-101.65,catalogue comparison
+A3MQ,O233,XO548,549,233,True,0.6569,unique pointing,1951-01-03T09:72,1951-01-03T09:43:12,1951-01-04T09:43:00,1,-12,,1951-01-04,Palomar log,,,-105.71,-105.51,catalogue comparison
+A3MR,O1359,XO549,550,1359,True,0.6332,unique pointing,1955-03-23T05:83,1955-03-23T05:49:48,1955-03-24T05:50:00,1,12,,1955-03-24,Palomar log,,,2.29,2.09,catalogue comparison
+A3MS,O1399,XO550,551,1399,True,0.6377,unique pointing,1955-04-19T03:77,1955-04-19T03:46:12,1955-04-20T03:46:00,1,-12,,1955-04-20,Palomar log,,,-81.57,-81.37,catalogue comparison
+A3MT,O722,XO551,552,722,True,0.6952,unique pointing,1953-04-15T05:15,1953-04-15T05:09:00,1953-04-15T05:09:00,0,0,-360.0,1953-04-15,asteroids,,,0.87,0.87,catalogue comparison
+A3MU,O1392,XO552,553,1392,True,0.7387,unique pointing,1955-04-15T04:80,1955-04-15T04:48:00,1955-04-16T04:48:00,1,0,,1955-04-16,Palomar log,,,-85.12,-85.12,catalogue comparison
+A3MV,O495,XO553,554,495,True,0.6181,unique pointing,1952-04-18T05:98,1952-04-18T05:58:48,1952-04-19T05:59:00,1,12,,1952-04-19,Palomar log,,,38.78,38.58,catalogue comparison
+A3MW,O1611,XO554,555,1611,True,0.5924,unique pointing,1957-04-28T06:53,1957-04-28T06:31:48,1957-04-28T06:32:00,0,12,-1260.0,1957-04-28,label,,,126.54,126.34,catalogue comparison
+A3MX,O1560,XO555,556,1560,True,0.7345,unique pointing,1956-03-09T08:78,1956-03-09T08:46:48,1956-03-10T08:47:00,1,12,,1956-03-10,asteroids,,,-35.3,-35.5,catalogue comparison
+A3MY,O104,XO556,557,104,True,0.6893,unique pointing,1950-05-09T05:77,1950-05-09T05:46:12,1950-05-10T05:46:00,1,-12,,1950-05-10,Palomar log,,,30.58,30.78,catalogue comparison
+A3MZ,O1561,XO557,558,1561,True,0.6378,unique pointing,1956-03-09T09:83,1956-03-09T09:49:48,1956-03-10T09:50:00,1,12,,1956-03-10,Palomar log,,,-5.08,-5.28,catalogue comparison
+A3N0,O90,XO558,559,90,True,0.6477,unique pointing,1950-04-19T08:67,1950-04-19T08:40:12,1950-04-20T08:40:00,1,-12,,1950-04-20,asteroids,,,126.23,126.43,catalogue comparison
+A3N1,O96,XO559,560,96,True,0.6455,unique pointing,1950-04-21T07:62,1950-04-21T07:37:12,1950-04-22T07:37:00,1,-12,,1950-04-22,asteroids,,,-32.02,-31.82,catalogue comparison
+A3N2,O1418,XO560,561,1418,True,0.5802,unique pointing,1955-05-13T05:20,1955-05-13T05:12:00,1955-05-14T05:12:00,1,0,-480.0,1955-05-14,Palomar log,,,-200.5,-200.5,catalogue comparison
+A3N3,O1421,XO561,562,1421,True,0.6876,unique pointing,1955-05-15T05:47,1955-05-15T05:28:12,1955-05-16T05:28:00,1,-12,-1140.0,1955-05-16,asteroids,,,-200.55,-200.35,catalogue comparison
+A3N4,O1082,XO563,564,1082,True,0.5814,unique pointing,1954-06-01T06:05,1954-06-01T06:03:00,1954-06-02T06:03:00,1,0,-120.0,1954-06-02,asteroids,,,-89.46,-89.46,catalogue comparison
+A3N5,O1067,XO564,565,1067,True,0.652,unique pointing,1954-05-24T07:07,1954-05-24T07:04:12,1954-05-25T07:04:00,1,-12,-180.0,1954-05-25,Palomar log,,,-77.82,-77.61,catalogue comparison
+A3N6,O88,XO565,566,88,True,0.6612,unique pointing,1950-04-18T10:38,1950-04-18T10:22:48,1950-04-19T10:23:00,1,12,-900.0,1950-04-19,Palomar log,,,-11.31,-11.51,catalogue comparison
+A3N7,O1056,XO566,567,1056,True,0.6198,unique pointing,1954-05-05T10:08,1954-05-05T10:04:48,1954-05-06T10:05:00,1,12,-180.0,1954-05-06,Palomar log,,,38.81,38.61,catalogue comparison
+A3N8,O169,XO567,568,169,True,0.5807,unique pointing,1950-07-11T06:08,1950-07-11T06:04:48,1950-07-12T06:05:00,1,12,-180.0,1950-07-12,Palomar log,,,38.18,37.98,catalogue comparison
+A3N9,O780,XO568,569,780,True,0.5487,unique pointing,1953-08-12T04:97,1953-08-12T04:58:12,1953-08-12T04:58:00,0,-12,,1953-08-12,Palomar log,,,102.29,102.49,catalogue comparison
+A3NA,O164,XO569,570,164,True,0.5976,unique pointing,1950-07-09T07:67,1950-07-09T07:40:12,1950-07-10T07:40:00,1,-12,,1950-07-10,Palomar log,,,116.57,116.77,catalogue comparison
+A3NB,O264,XO571,572,264,True,0.5693,unique pointing,1951-07-04T06:40,1951-07-04T06:24:00,1951-07-05T06:24:00,1,0,-960.0,1951-07-05,Palomar log,,,-173.36,-173.36,catalogue comparison
+A3NC,O202,XO572,573,202,True,0.6476,unique pointing,1950-08-11T05:88,1950-08-11T05:52:48,1950-08-12T05:53:00,1,12,,1950-08-12,Palomar log,,,18.38,18.18,catalogue comparison
+A3ND,O171,XO573,574,171,True,0.6193,unique pointing,1950-07-11T08:70,1950-07-11T08:42:00,1950-07-12T08:42:00,1,0,,1950-07-12,Palomar log,,,64.61,64.61,catalogue comparison
+A3NE,O805,XO574,575,805,True,0.6203,unique pointing,1953-09-05T05:47,1953-09-05T05:28:12,1953-09-05T05:28:00,0,-12,-1140.0,1953-09-05,Palomar log,,,63.0,63.2,catalogue comparison
+A3NF,O315,XO575,576,315,True,0.6208,unique pointing,1951-08-09T06:27,1951-08-09T06:16:12,1951-08-10T06:16:00,1,-12,-660.0,1951-08-10,Palomar log,,,-97.44,-97.24,catalogue comparison
+A3NG,O836,XO576,577,836,True,0.6506,unique pointing,1953-10-02T04:85,1953-10-02T04:51:00,1953-10-02T04:51:00,0,0,,1953-10-02,Palomar log,,,106.3,106.3,catalogue comparison
+A3NH,O552,XO577,578,552,True,0.613,unique pointing,1952-08-18T07:40,1952-08-18T07:24:00,1952-08-19T07:24:00,1,0,-960.0,1952-08-19,Palomar log,,,19.1,19.1,catalogue comparison
+A3NI,O860,XO578,579,860,True,0.634,unique pointing,1953-10-13T04:95,1953-10-13T04:57:00,1953-10-13T04:57:00,0,0,,1953-10-13,Palomar log,,,108.65,108.65,catalogue comparison
+A3NJ,O795,XO579,580,795,True,0.618,unique pointing,1953-08-16T09:25,1953-08-16T09:15:00,1953-08-16T09:15:00,0,0,-600.0,1953-08-16,Palomar log,,,120.67,120.67,catalogue comparison
+A3NK,O1157,XO580,581,1157,True,0.6751,unique pointing,1954-07-30T09:25,1954-07-30T09:15:00,1954-07-31T09:15:00,1,0,-600.0,1954-07-31,Palomar log,,,-55.4,-55.4,catalogue comparison
+A3NL,O821,XO581,582,821,True,0.7118,unique pointing,1953-09-16T06:97,1953-09-16T06:58:12,1953-09-16T06:58:00,0,-12,,1953-09-16,asteroids,,,-5.54,-5.34,catalogue comparison
+A3NM,O316,XO582,583,316,True,0.6764,unique pointing,1951-08-09T09:35,1951-08-09T09:21:00,1951-08-10T09:21:00,1,0,-840.0,1951-08-10,Palomar log,,,-63.07,-63.07,catalogue comparison
+A3NN,O319,XO584,585,319,True,0.6904,unique pointing,1951-08-10T10:15,1951-08-10T10:09:00,1951-08-11T10:09:00,1,0,-360.0,1951-08-11,Palomar log,,,-55.05,-55.05,catalogue comparison
+A3NO,O591,XO585,586,591,True,0.7372,unique pointing,1952-09-14T06:38,1952-09-14T06:22:48,1952-09-15T06:23:00,1,12,-900.0,1952-09-15,asteroids,,,-273.69,-273.89,catalogue comparison
+A3NP,O1196,XO586,587,1196,True,0.6103,unique pointing,1954-09-03T10:23,1954-09-03T10:13:48,1954-09-04T10:14:00,1,12,-540.0,1954-09-04,Palomar log,,,50.67,50.46,catalogue comparison
+A3NQ,O1259,XO587,588,1259,True,0.6275,unique pointing,1954-10-30T07:28,1954-10-30T07:16:48,1954-10-31T07:17:00,1,12,-660.0,1954-10-31,asteroids,,,96.91,96.71,catalogue comparison
+A3NR,O362,XO588,589,362,True,0.676,unique pointing,1951-09-07T09:27,1951-09-07T09:16:12,1951-09-08T09:16:00,1,-12,-660.0,1951-09-08,Palomar log,,,-131.82,-131.62,catalogue comparison
+A3NS,O852,XO589,590,852,True,0.7469,unique pointing,1953-10-10T09:48,1953-10-10T09:28:48,1953-10-10T09:29:00,0,12,-1140.0,1953-10-10,asteroids,,,102.41,102.21,catalogue comparison
+A3NT,O1283,XO590,591,1283,True,0.7215,unique pointing,1954-11-23T07:25,1954-11-23T07:15:00,1954-11-24T07:15:00,1,0,-600.0,1954-11-24,Palomar log,,,137.51,137.51,catalogue comparison
+A3NU,O1453,XO591,592,1453,True,0.6548,unique pointing,1955-10-22T08:98,1955-10-22T08:58:48,1955-10-23T08:59:00,1,12,,1955-10-23,asteroids,,,44.69,44.49,catalogue comparison
+A3NV,O363,XO592,593,363,True,0.7116,unique pointing,1951-09-07T10:65,1951-09-07T10:39:00,1951-09-08T10:39:00,1,0,,1951-09-08,Palomar log,,,-157.59,-157.59,catalogue comparison
+A3NW,O932,XO593,594,932,True,0.6624,unique pointing,1953-12-31T05:65,1953-12-31T05:39:00,1953-12-31T05:39:00,0,0,,1953-12-31,label,,,97.08,97.08,catalogue comparison
+A3NX,O232,XO594,595,232,True,0.6767,unique pointing,1951-01-03T04:98,1951-01-03T04:58:48,1951-01-04T04:59:00,1,12,,1951-01-04,Palomar log,,,-3.34,-3.54,catalogue comparison
+A3NY,O1524,XO595,596,1524,True,0.6033,unique pointing,1955-12-15T05:23,1955-12-15T05:13:48,1955-12-16T05:14:00,1,12,-540.0,1955-12-16,Palomar log,,,-173.02,-173.22,catalogue comparison
+A3NZ,O969,XO596,597,969,True,0.6665,unique pointing,1954-01-27T04:42,1954-01-27T04:25:12,1954-01-28T04:25:00,1,-12,-1020.0,1954-01-28,label,,,24.27,24.47,catalogue comparison
+A3O0,O909,XO597,598,909,True,0.5932,unique pointing,1953-11-30T08:20,1953-11-30T08:12:00,1953-11-30T08:12:00,0,0,-480.0,1953-11-30,label,,,-33.71,-33.71,catalogue comparison
+A3O1,O435,XO598,599,435,True,0.5883,unique pointing,1951-11-28T09:15,1951-11-28T09:09:00,1951-11-29T09:09:00,1,0,-360.0,1951-11-29,Palomar log,,,20.47,20.47,catalogue comparison
+A3O2,O1487,XO599,600,1487,True,0.6314,unique pointing,1955-11-19T08:80,1955-11-19T08:48:00,1955-11-20T08:48:00,1,0,,1955-11-20,Palomar log,,,-139.95,-139.95,catalogue comparison
+A3O3,O1483,XO600,601,1483,True,0.6151,unique pointing,1955-11-18T10:25,1955-11-18T10:15:00,1955-11-19T10:15:00,1,0,-600.0,1955-11-19,Palomar log,,,-21.65,-21.65,catalogue comparison
+A3O4,O1346,XO601,602,1346,True,0.6784,unique pointing,1955-03-18T04:18,1955-03-18T04:10:48,1955-03-19T04:11:00,1,12,-420.0,1955-03-19,Palomar log,,,147.42,147.22,catalogue comparison
+A3O5,O1491,XO602,603,1491,True,0.6101,unique pointing,1955-11-22T11:18,1955-11-22T11:10:48,1955-11-23T11:11:00,1,12,-420.0,1955-11-23,Palomar log,,,26.27,26.07,catalogue comparison
+A3O6,O933,XO603,604,933,True,0.6474,unique pointing,1953-01-01T08:43,1953-01-01T08:25:48,1954-01-01T08:26:00,365,12,-1020.0,1954-01-01,label,1954-01-01,"Caltech log vol. 2, PDF p. 40; blue plate observing night",-41.51,-41.71,blue date supported by original observing log
+A3O7,O1298,XO604,605,1298,True,0.5983,unique pointing,1954-12-04T11:52,1954-12-04T11:31:12,1954-12-05T11:31:00,1,-12,-1260.0,1954-12-05,Palomar log,,,66.61,66.81,catalogue comparison
+A3O8,O1305,XO605,606,1305,True,0.6427,unique pointing,1954-12-20T10:12,1954-12-20T10:07:12,1954-12-21T10:07:00,1,-12,-300.0,1954-12-21,Palomar log,,,-23.55,-23.35,catalogue comparison
+A3O9,O469,XO606,607,469,True,0.5919,unique pointing,1952-01-31T08:50,1952-01-31T08:30:00,1952-02-01T08:30:00,1,0,-1200.0,1952-02-01,Palomar log,,,62.71,62.71,catalogue comparison
+A3OA,O430,XO607,608,430,True,0.6956,unique pointing,1951-11-27T11:33,1951-11-27T11:19:48,1951-11-28T11:20:00,1,12,-780.0,1951-11-28,Palomar log,,,-157.1,-157.3,catalogue comparison
+A3OB,O1318,XO608,609,1318,True,0.6028,unique pointing,1954-12-29T11:63,1954-12-29T11:37:48,1954-12-30T11:38:00,1,12,,1954-12-30,Palomar log,,,86.18,85.98,catalogue comparison
+A3OC,O470,XO609,610,470,True,0.6625,unique pointing,1952-01-31T09:90,1952-01-31T09:54:00,1952-02-01T09:54:00,1,0,,1952-02-01,asteroids,,,86.92,86.92,catalogue comparison
+A3OD,O467,XO610,611,467,True,0.6348,unique pointing,1952-01-30T08:97,1952-01-30T08:58:12,1952-01-31T08:58:00,1,-12,,1952-01-31,Palomar log,,,-81.17,-80.97,catalogue comparison
+A3OE,O1397,XO611,612,1397,True,0.7051,unique pointing,1955-04-17T05:63,1955-04-17T05:37:48,1955-04-18T05:38:00,1,12,,1955-04-18,Palomar log,,,78.95,78.75,catalogue comparison
+A3OF,O1400,XO612,613,1400,True,0.6848,unique pointing,1955-04-19T04:98,1955-04-19T04:58:48,1955-04-20T04:59:00,1,12,,1955-04-20,Palomar log,,,-31.29,-31.49,catalogue comparison
+A3OG,O471,XO613,614,471,True,0.6771,unique pointing,1952-01-31T11:27,1952-01-31T11:16:12,1952-02-01T11:16:00,1,-12,-660.0,1952-02-01,Palomar log,,,60.15,60.35,catalogue comparison
+A3OH,O1401,XO614,615,1401,True,0.6356,unique pointing,1955-04-19T06:18,1955-04-19T06:10:48,1955-04-20T06:11:00,1,12,-420.0,1955-04-20,Palomar log,,,16.91,16.71,catalogue comparison
+A3OI,O1405,XO615,616,1405,True,0.6355,unique pointing,1955-04-20T05:87,1955-04-20T05:52:12,1955-04-21T05:52:00,1,-12,,1955-04-21,Palomar log,,,-61.2,-61.0,catalogue comparison
+A3OJ,O1578,XO616,617,1578,True,0.7129,unique pointing,1956-03-15T10:45,1956-03-15T10:27:00,1956-03-16T10:27:00,1,0,-1080.0,1956-03-16,asteroids,,,164.61,164.61,catalogue comparison
+A3OK,O1595,XO617,618,1595,True,0.574,unique pointing,1956-04-08T09:48,1956-04-08T09:28:48,1956-04-09T06:29:00,1,-10788,-11940.0,1956-04-09,label,1956-04-09,"Caltech log vol. 2, PDF p. 165; blue plate observing night",-0.37,179.92,blue date supported by original observing log
+A3OL,O465,XO618,619,465,True,0.6837,unique pointing,1952-01-29T12:22,1952-01-29T12:13:12,1952-01-30T12:13:00,1,-12,-540.0,1952-01-30,Palomar log,,,-81.55,-81.35,catalogue comparison
+A3OM,O1424,XO619,620,1424,True,0.7129,unique pointing,1955-05-16T04:43,1955-05-16T04:25:48,1955-05-17T04:26:00,1,12,-1020.0,1955-05-17,Palomar log,,,-220.94,-221.14,catalogue comparison
+A3ON,O1440,XO620,621,1440,True,0.6484,unique pointing,1955-05-22T05:87,1955-05-22T05:52:12,1955-05-23T05:52:00,1,-12,,1955-05-23,Palomar log,,,-49.04,-48.84,catalogue comparison
+A3OO,O1402,XO622,623,1402,True,0.6272,unique pointing,1955-04-19T07:98,1955-04-19T07:58:48,1955-04-20T07:59:00,1,12,,1955-04-20,asteroids,,,-149.79,-149.99,catalogue comparison
+A3OP,O151,XO623,624,151,True,0.6179,unique pointing,1950-06-17T06:42,1950-06-17T06:25:12,1950-06-18T06:25:00,1,-12,-1020.0,1950-06-18,Palomar log,,,80.38,80.58,catalogue comparison
+A3OQ,O761,XO624,625,761,True,0.6129,unique pointing,1953-07-09T06:73,1953-07-09T06:43:48,1953-07-09T06:44:00,0,12,,1953-07-09,Palomar log,,,238.32,238.12,catalogue comparison
+A3OR,O143,XO625,626,143,True,0.6262,unique pointing,1950-06-12T07:90,1950-06-12T07:54:00,1950-06-13T07:54:00,1,0,,1950-06-13,Palomar log,,,122.93,122.93,catalogue comparison
+A3OS,O155,XO626,627,155,True,0.619,unique pointing,1950-06-18T06:98,1950-06-18T06:58:48,1950-06-19T06:59:00,1,12,,1950-06-19,asteroids,,,12.43,12.23,catalogue comparison
+A3OT,O1154,XO627,628,1154,True,0.63,unique pointing,1954-07-30T05:85,1954-07-30T05:51:00,1954-07-31T05:51:00,1,0,,1954-07-31,Palomar log,,,158.94,158.94,catalogue comparison
+A3OU,O1144,XO628,629,1144,True,0.6624,unique pointing,1954-07-27T06:35,1954-07-27T06:21:00,1954-07-28T06:21:00,1,0,-840.0,1954-07-28,Palomar log,,,147.21,147.21,catalogue comparison
+A3OV,O773,XO629,630,773,True,0.6441,unique pointing,1953-07-12T08:03,1953-07-12T08:01:48,1953-07-12T08:02:00,0,12,-60.0,1953-07-12,Palomar log,,,178.36,178.16,catalogue comparison
+A3OW,O1084,XO630,631,1084,True,0.6288,unique pointing,1954-06-01T08:82,1954-06-01T08:49:12,1954-06-02T08:49:00,1,-12,,1954-06-02,Palomar log,,,-93.15,-92.95,catalogue comparison
+A3OX,O193,XO631,632,193,True,0.6197,unique pointing,1950-07-18T06:92,1950-07-18T06:55:12,1950-07-19T06:55:00,1,-12,,1950-07-19,Palomar log,,,0.7,0.9,catalogue comparison
+A3OY,O323,XO632,633,323,True,0.5964,unique pointing,1951-08-23T04:90,1951-08-23T04:54:00,1951-08-24T04:54:00,1,0,,1951-08-24,Palomar log,,,-7.64,-7.64,catalogue comparison
+A3OZ,O167,XO633,634,167,True,0.6864,unique pointing,1950-07-10T08:73,1950-07-10T08:43:48,1950-07-11T08:44:00,1,12,,1950-07-11,Palomar log,,,60.47,60.27,catalogue comparison
+A3P0,O297,XO634,635,297,True,0.6824,unique pointing,1951-07-30T07:43,1951-07-30T07:25:48,1951-07-31T07:26:00,1,12,-1020.0,1951-07-31,Palomar log,,,11.14,10.94,catalogue comparison
+A3P1,O794,XO635,636,794,True,0.615,unique pointing,1953-08-16T07:37,1953-08-16T07:22:12,1953-08-16T07:22:00,0,-12,-900.0,1953-08-16,Palomar log,,,86.24,86.44,catalogue comparison
+A3P2,O305,XO636,637,305,True,0.7031,unique pointing,1951-08-05T07:62,1951-08-05T07:37:12,1951-08-06T07:37:00,1,-12,,1951-08-06,asteroids,,,-15.18,-14.98,catalogue comparison
+A3P3,O575,XO637,638,575,True,0.6798,unique pointing,1952-08-23T06:48,1952-08-23T06:28:48,1952-08-24T06:29:00,1,12,-1140.0,1952-08-24,asteroids,,,-41.39,-41.59,catalogue comparison
+A3P4,O1130,XO638,639,1130,True,0.6674,unique pointing,1954-07-04T10:28,1954-07-04T10:16:48,1954-07-05T10:17:00,1,12,-660.0,1954-07-05,Palomar log,,,-40.82,-41.02,catalogue comparison
+A3P5,O1146,XO639,640,1146,True,0.6568,unique pointing,1954-07-27T09:10,1954-07-27T09:06:00,1954-07-28T09:06:00,1,0,-240.0,1954-07-28,Palomar log,,,-49.34,-49.34,catalogue comparison
+A3P6,O364,XO640,641,364,True,0.7113,unique pointing,1951-09-08T06:67,1951-09-08T06:40:12,1951-09-09T06:40:00,1,-12,,1951-09-09,Palomar log,,,-53.27,-53.07,catalogue comparison
+A3P7,O905,XO641,642,905,True,0.6763,unique pointing,1953-11-30T02:88,1953-11-30T02:52:48,1953-11-30T02:53:00,0,12,,1953-11-30,label,,,94.44,94.24,catalogue comparison
+A3P8,O834,XO642,643,834,True,0.5777,unique pointing,1953-10-01T07:30,1953-10-01T07:18:00,1953-10-01T07:18:00,0,0,-720.0,1953-10-01,asteroids,,,105.59,105.59,catalogue comparison
+A3P9,O431,XO643,644,431,True,0.7154,unique pointing,1951-11-28T03:92,1951-11-28T03:55:12,1951-11-29T03:55:00,1,-12,,1951-11-29,Palomar log,,,110.61,110.81,catalogue comparison
+A3PA,O1198,XO644,645,1198,True,0.6868,unique pointing,1954-09-04T09:17,1954-09-04T09:10:12,1954-09-05T09:10:00,1,-12,-420.0,1954-09-05,Palomar log,,,26.43,26.63,catalogue comparison
+A3PB,O314,XO645,646,314,True,0.6982,unique pointing,1951-08-07T09:65,1951-08-07T09:39:00,1951-08-08T09:39:00,1,0,,1951-08-08,Palomar log,,,-186.93,-186.93,catalogue comparison
+A3PC,O1206,XO646,647,1206,True,0.6614,unique pointing,1954-09-07T09:82,1954-09-07T09:49:12,1954-09-08T09:49:00,1,-12,,1954-09-08,Palomar log,,,32.42,32.62,catalogue comparison
+A3PD,O1272,XO647,648,1272,True,0.7432,unique pointing,1954-11-19T04:60,1954-11-19T04:36:00,1954-11-20T04:36:00,1,0,,1954-11-20,Palomar log,,,-68.61,-68.61,catalogue comparison
+A3PE,O916,XO648,649,916,True,0.6709,unique pointing,1953-12-07T05:45,1953-12-07T05:27:00,1953-12-07T05:27:00,0,0,-1080.0,1953-12-07,Palomar log,,,122.54,122.54,catalogue comparison
+A3PF,O1281,XO649,650,1281,True,0.6584,unique pointing,1954-11-23T04:15,1954-11-23T04:09:00,1954-11-24T04:09:00,1,0,-360.0,1954-11-24,Palomar log,,,-186.87,-186.87,catalogue comparison
+A3PG,O1292,XO650,651,1292,True,0.6206,unique pointing,1954-11-26T06:22,1954-11-26T06:13:12,1954-11-27T06:13:00,1,-12,-540.0,1954-11-27,Palomar log,,,38.3,38.5,catalogue comparison
+A3PH,O1456,XO652,653,1456,True,0.6249,unique pointing,1955-10-23T08:15,1955-10-23T08:09:00,1955-10-24T08:09:00,1,0,-360.0,1955-10-24,Palomar log,,,-95.34,-95.34,catalogue comparison
+A3PI,O1485,XO653,654,1485,True,0.5977,unique pointing,1955-11-19T06:40,1955-11-19T06:24:00,1955-11-20T06:24:00,1,0,-960.0,1955-11-20,Palomar log,,,-141.17,-141.17,catalogue comparison
+A3PJ,O1518,XO654,655,1518,True,0.5801,unique pointing,1955-12-14T07:00,1955-12-14T07:00:00,1955-12-15T07:00:00,1,0,0.0,1955-12-15,Palomar log,,,80.52,80.52,catalogue comparison
+A3PK,O918,XO655,656,918,True,0.6899,unique pointing,1953-12-07T07:73,1953-12-07T07:43:48,1953-12-07T07:44:00,0,12,,1953-12-07,Palomar log,,,61.01,60.81,catalogue comparison
+A3PL,O1519,XO656,657,1519,True,0.5503,unique pointing,1955-12-14T08:07,1955-12-14T08:04:12,1955-12-15T08:04:00,1,-12,-180.0,1955-12-15,Palomar log,,,112.7,112.9,catalogue comparison
+A3PM,O1526,XO657,658,1526,True,0.5558,unique pointing,1955-12-15T07:30,1955-12-15T07:18:00,1955-12-16T07:18:00,1,0,-720.0,1955-12-16,Palomar log,,,-19.47,-19.47,catalogue comparison
+A3PN,O1477,XO658,659,1477,True,0.5971,unique pointing,1955-11-17T10:37,1955-11-17T10:22:12,1955-11-18T10:22:00,1,-12,-900.0,1955-11-18,Palomar log,,,80.64,80.84,catalogue comparison
+A3PO,O928,XO659,660,928,True,0.5758,unique pointing,1953-12-29T06:75,1953-12-29T06:45:00,1953-12-29T06:45:00,0,0,,1953-12-29,Palomar log,,,-74.38,-74.38,catalogue comparison
+A3PP,O943,XO660,661,943,True,0.6228,unique pointing,1954-01-03T08:65,1954-01-03T08:39:00,1954-01-03T08:39:00,0,0,,1954-01-03,Palomar log,,,144.63,144.63,catalogue comparison
+A3PQ,O653,XO661,662,653,True,0.5261,unique pointing,1953-01-17T06:42,1953-01-17T06:25:12,1953-01-17T06:25:00,0,-12,-1020.0,1953-01-17,Palomar log,,,-59.59,-59.39,catalogue comparison
+A3PR,O1488,XO662,663,1488,True,0.6149,unique pointing,1955-11-19T11:38,1955-11-19T11:22:48,1955-11-20T11:23:00,1,12,-900.0,1955-11-20,Palomar log,,,26.68,26.48,catalogue comparison
+A3PS,O1495,XO663,664,1495,True,0.6137,unique pointing,1955-11-23T12:22,1955-11-23T12:13:12,1955-11-24T12:13:00,1,-12,-540.0,1955-11-24,Palomar log,,,110.6,110.8,catalogue comparison
+A3PT,O702,XO664,665,702,True,0.5926,unique pointing,1953-03-14T04:65,1953-03-14T04:39:00,1953-03-14T04:39:00,0,0,,1953-03-14,Palomar log,,,24.89,24.89,catalogue comparison
+A3PU,O1015,XO665,666,1015,True,0.6381,unique pointing,1954-03-27T04:03,1954-03-27T04:01:48,1954-03-28T04:02:00,1,12,-60.0,1954-03-28,Palomar log,,,11.02,10.82,catalogue comparison
+A3PV,O934,XO666,667,934,True,0.6143,unique pointing,1953-01-01T09:57,1953-01-01T09:34:12,1954-01-01T09:34:00,365,-12,-1380.0,1954-01-01,Palomar log,1954-01-01,"Caltech log vol. 2, PDF p. 40; blue plate observing night",-49.15,-48.95,blue date supported by original observing log
+A3PW,O922,XO667,668,922,True,0.6326,unique pointing,1953-12-07T12:88,1953-12-07T12:52:48,1953-12-07T12:53:00,0,12,,1953-12-07,Palomar log,,,104.81,104.61,catalogue comparison
+A3PX,O649,XO668,669,649,True,0.6662,unique pointing,1953-01-10T09:82,1953-01-10T09:49:12,1953-01-10T09:49:00,0,-12,,1953-01-10,Palomar log,,,-41.71,-41.51,catalogue comparison
+A3PY,O1530,XO669,670,1530,True,0.5672,unique pointing,1955-12-15T12:95,1955-12-15T12:57:00,1955-12-16T12:57:00,1,0,,1955-12-16,Palomar log,,,84.34,84.34,catalogue comparison
+A3PZ,O694,XO670,671,694,True,0.7307,unique pointing,1953-03-09T07:42,1953-03-09T07:25:12,1953-03-09T07:25:00,0,-12,-1020.0,,,,,30.53,30.73,catalogue comparison
+A3Q0,O991,XO671,672,991,True,0.6756,unique pointing,1954-02-25T08:78,1954-02-25T08:46:48,1954-02-26T08:47:00,1,12,,1954-02-26,Palomar log,,,58.4,58.2,catalogue comparison
+A3Q1,O1018,XO672,673,1018,True,0.7045,unique pointing,1954-03-27T07:40,1954-03-27T07:24:00,1954-03-28T07:24:00,1,0,-960.0,1954-03-28,Palomar log,,,80.44,80.44,catalogue comparison
+A3Q2,O1006,XO673,674,1006,True,0.68,unique pointing,1954-03-06T08:38,1954-03-06T08:22:48,1954-03-07T08:23:00,1,12,-900.0,1954-03-07,Palomar log,,,-15.23,-15.43,catalogue comparison
+A3Q3,O1023,XO674,675,1023,True,0.6938,unique pointing,1954-04-01T07:45,1954-04-01T07:27:00,1954-04-02T07:27:00,1,0,-1080.0,1954-04-02,Palomar log,,,29.11,29.11,catalogue comparison
+A3Q4,O1066,XO675,676,1066,True,0.6408,unique pointing,1954-05-24T05:02,1954-05-24T05:01:12,1954-05-25T05:01:00,1,-12,-60.0,1954-05-25,Palomar log,,,106.63,106.83,catalogue comparison
+A3Q5,O1600,XO676,677,1600,True,0.6448,unique pointing,1956-05-07T05:88,1956-05-07T05:52:48,1956-05-08T05:53:00,1,12,,1956-05-08,Palomar log,,,33.77,33.57,catalogue comparison
+A3Q6,O1077,XO677,678,1077,True,0.708,unique pointing,1954-05-30T05:30,1954-05-30T05:18:00,1954-05-31T05:18:00,1,0,-720.0,1954-05-31,Palomar log,,,91.28,91.28,catalogue comparison
+A3Q7,O500,XO678,679,500,True,0.5923,unique pointing,1952-05-23T04:82,1952-05-23T04:49:12,1952-05-24T04:49:00,1,-12,,1952-05-24,Palomar log,,,-65.5,-65.3,catalogue comparison
+A3Q8,O1616,XO679,680,1616,True,0.6232,unique pointing,1957-04-30T08:33,1957-04-30T08:19:48,1957-04-30T08:20:00,0,12,-780.0,1957-04-30,Palomar log,,,118.61,118.41,catalogue comparison
+A3Q9,O1062,XO680,681,1062,True,0.6373,unique pointing,1954-05-22T05:83,1954-05-22T05:49:48,1954-05-23T05:50:00,1,12,,1954-05-23,Palomar log,,,-50.22,-50.42,catalogue comparison
+A3QA,O751,XO681,682,751,True,0.6516,unique pointing,1953-06-14T05:07,1953-06-14T05:04:12,1953-06-14T05:04:00,0,-12,-180.0,1953-06-14,Palomar log,,,-15.67,-15.47,catalogue comparison
+A3QB,O1431,XO682,683,1431,True,0.6749,unique pointing,1955-05-19T06:35,1955-05-19T06:21:00,1955-05-20T06:21:00,1,0,-840.0,1955-05-20,Palomar log,,,-110.97,-110.97,catalogue comparison
+A3QC,O1078,XO683,684,1078,True,0.6718,unique pointing,1954-05-30T07:97,1954-05-30T07:58:12,1954-05-31T07:58:00,1,-12,,1954-05-31,Palomar log,,,119.6,119.81,catalogue comparison
+A3QD,O764,XO684,685,764,True,0.6465,unique pointing,1953-07-10T06:23,1953-07-10T06:13:48,1953-07-10T06:14:00,0,12,-540.0,1953-07-10,Palomar log,,,185.0,184.8,catalogue comparison
+A3QE,O1043,XO685,686,1043,True,0.6556,unique pointing,1954-04-10T11:68,1954-04-10T11:40:48,1954-04-11T11:41:00,1,12,,1954-04-11,Palomar log,,,81.09,80.89,catalogue comparison
+A3QF,O1083,XO686,687,1083,True,0.6717,unique pointing,1954-06-01T07:22,1954-06-01T07:13:12,1954-06-02T07:13:00,1,-12,-540.0,1954-06-02,Palomar log,,,-93.65,-93.45,catalogue comparison
+A3QG,O266,XO687,688,266,True,0.6502,unique pointing,1951-07-05T05:97,1951-07-05T05:58:12,1951-07-06T05:58:00,1,-12,,1951-07-06,Palomar log,,,-30.93,-30.73,catalogue comparison
+A3QH,O1116,XO688,689,1116,True,0.6476,unique pointing,1954-07-01T07:72,1954-07-01T07:43:12,1954-07-02T07:43:00,1,-12,,1954-07-02,Palomar log,,,106.71,106.91,catalogue comparison
+A3QI,O156,XO689,690,156,True,0.6974,unique pointing,1950-06-18T09:18,1950-06-18T09:10:48,1950-06-19T09:11:00,1,12,-420.0,1950-06-19,Palomar log,,,132.59,132.39,catalogue comparison
+A3QJ,O300,XO690,691,300,True,0.6557,unique pointing,1951-08-04T06:65,1951-08-04T06:39:00,1951-08-05T06:39:00,1,0,,1951-08-05,Palomar log,,,149.51,149.51,catalogue comparison
+A3QL,O327,XO692,693,327,True,0.653,unique pointing,1951-08-25T06:28,1951-08-25T06:16:48,1951-08-26T06:17:00,1,12,-660.0,1951-08-26,Palomar log,,,174.26,174.06,catalogue comparison
+A3QM,O835,XO693,694,835,True,0.6258,unique pointing,1953-10-02T03:68,1953-10-02T03:40:48,1953-10-02T03:41:00,0,12,,1953-10-02,Palomar log,,,109.74,109.54,catalogue comparison
+A3QN,O268,XO694,695,268,True,0.5856,unique pointing,1951-07-05T08:43,1951-07-05T08:25:48,1951-07-06T08:26:00,1,12,-1020.0,1951-07-06,Palomar log,,,-65.5,-65.7,catalogue comparison
+A3QO,O309,XO695,696,309,True,0.6915,unique pointing,1951-08-06T06:65,1951-08-06T06:39:00,1951-08-07T06:39:00,1,0,,1951-08-07,Palomar log,,,-70.56,-70.56,catalogue comparison
+A3QP,O797,XO696,697,797,True,0.6368,unique pointing,1953-08-18T07:50,1953-08-18T07:30:00,1953-08-18T07:30:00,0,0,-1200.0,1953-08-18,Palomar log,,,69.0,69.0,catalogue comparison
+A3QQ,O810,XO697,698,810,True,0.6765,unique pointing,1953-09-06T06:73,1953-09-06T06:43:48,1953-09-06T06:44:00,0,12,,1953-09-06,Palomar log,,,78.8,78.6,catalogue comparison
+A3QR,O1126,XO698,699,1126,True,0.5954,unique pointing,1954-07-03T10:22,1954-07-03T10:13:12,1954-07-04T10:13:00,1,-12,-540.0,1954-07-04,Palomar log,,,-56.89,-56.69,catalogue comparison
+A3QS,O312,XO699,700,312,True,0.6123,unique pointing,1951-08-07T07:23,1951-08-07T07:13:48,1951-08-08T07:14:00,1,12,-540.0,1951-08-08,Palomar log,,,-189.45,-189.66,catalogue comparison
+A3QT,O1142,XO700,701,1142,True,0.7386,unique pointing,1954-07-09T09:98,1954-07-09T09:58:48,1954-07-10T09:59:00,1,12,,1954-07-10,Palomar log,,,-133.23,-133.43,catalogue comparison
+A3QU,O811,XO701,702,811,True,0.6998,unique pointing,1953-09-06T07:87,1953-09-06T07:52:12,1953-09-06T07:52:00,0,-12,,1953-09-06,Palomar log,,,23.07,23.27,catalogue comparison
+A3QV,O306,XO702,703,306,True,0.6974,unique pointing,1951-08-05T09:97,1951-08-05T09:58:12,1951-08-06T09:58:00,1,-12,,1951-08-06,Palomar log,,,-18.82,-18.62,catalogue comparison
+A3QW,O1147,XO703,704,1147,True,0.7233,unique pointing,1954-07-27T10:38,1954-07-27T10:22:48,1954-07-28T10:23:00,1,12,-900.0,1954-07-28,Palomar log,,,-87.14,-87.34,catalogue comparison
+A3QX,O1193,XO704,705,1193,True,0.6597,unique pointing,1954-09-02T09:62,1954-09-02T09:37:12,1954-09-03T09:37:00,1,-12,,1954-09-03,Palomar log,,,64.64,64.84,catalogue comparison
+A3QY,O1203,XO705,706,1203,True,0.6158,unique pointing,1954-09-06T09:17,1954-09-06T09:10:12,1954-09-07T09:10:00,1,-12,-420.0,1954-09-07,Palomar log,,,-5.63,-5.43,catalogue comparison
+A3QZ,O1204,XO706,707,1204,True,0.6684,unique pointing,1954-09-06T10:35,1954-09-06T10:21:00,1954-09-07T10:21:00,1,0,-840.0,1954-09-07,Palomar log,,,88.61,88.61,catalogue comparison
+A3R0,O439,XO707,708,439,True,0.647,unique pointing,1951-11-29T03:25,1951-11-29T03:15:00,1951-11-30T03:15:00,1,0,-600.0,1951-11-30,Palomar log,,,-152.4,-152.4,catalogue comparison
+A3R1,O1207,XO708,709,1207,True,0.591,unique pointing,1954-09-07T11:03,1954-09-07T11:01:48,1954-09-08T11:02:00,1,12,-60.0,1954-09-08,Palomar log,,,82.75,82.55,catalogue comparison
+A3R2,O886,XO710,711,886,True,0.5511,unique pointing,1953-11-11T07:68,1953-11-11T07:40:48,1953-11-11T07:41:00,0,12,,1953-11-11,Palomar log,,,90.56,90.36,catalogue comparison
+A3R3,O1467,XO711,712,1467,True,0.6143,unique pointing,1955-11-10T06:08,1955-11-10T06:04:48,1955-11-11T06:05:00,1,12,-180.0,1955-11-11,Palomar log,,,-153.59,-153.79,catalogue comparison
+A3R4,O917,XO712,713,917,True,0.6185,unique pointing,1953-12-07T06:58,1953-12-07T06:34:48,1953-12-07T06:35:00,0,12,-1380.0,1953-12-07,Palomar log,,,66.96,66.76,catalogue comparison
+A3R5,O1480,XO713,714,1480,True,0.57,unique pointing,1955-11-18T06:48,1955-11-18T06:28:48,1955-11-19T06:29:00,1,12,-1140.0,1955-11-19,Palomar log,,,-137.9,-138.1,catalogue comparison
+A3R6,O912,XO714,715,912,True,0.5355,unique pointing,1953-12-06T07:32,1953-12-06T07:19:12,1953-12-06T07:19:00,0,-12,-780.0,1953-12-06,Palomar log,,,52.2,52.4,catalogue comparison
+A3R7,O941,XO715,716,941,True,0.5737,unique pointing,1954-01-03T06:48,1954-01-03T06:28:48,1954-01-03T06:29:00,0,12,-1140.0,1954-01-03,Palomar log,,,124.46,124.26,catalogue comparison
+A3R8,O898,XO716,717,898,True,0.6282,unique pointing,1953-11-13T09:90,1953-11-13T09:54:00,1953-11-13T09:54:00,0,0,,1953-11-13,Palomar log,,,84.98,84.98,catalogue comparison
+A3R9,O1520,XO717,718,1520,True,0.5861,unique pointing,1955-12-14T09:10,1955-12-14T09:06:00,1955-12-15T09:06:00,1,0,-240.0,1955-12-15,Palomar log,,,188.1,188.1,catalogue comparison
+A3RA,O1334,XO718,719,1334,True,0.5525,unique pointing,1955-02-12T04:85,1955-02-12T04:51:00,1955-02-13T04:51:00,1,0,,1955-02-13,Palomar log,,,104.91,104.91,catalogue comparison
+A3RB,O899,XO719,720,899,True,0.5775,unique pointing,1953-11-13T11:32,1953-11-13T11:19:12,1953-11-13T11:19:00,0,-12,-780.0,1953-11-13,Palomar log,,,111.23,111.43,catalogue comparison
+A3RC,O1506,XO720,721,1506,True,0.5361,unique pointing,1955-12-11T09:73,1955-12-11T09:43:48,1955-12-12T09:44:00,1,12,,1955-12-12,Palomar log,,,98.41,98.21,catalogue comparison
+A3RD,O436,XO721,722,436,True,0.5175,unique pointing,1951-11-28T10:52,1951-11-28T10:31:12,1951-11-29T10:31:00,1,-12,-1260.0,1951-11-29,Palomar log,,,42.15,42.35,catalogue comparison
+A3RF,O1619,XO723,724,1618,False,0.5719,unique pointing,1958-12-10T09:82,1958-12-10T09:49:12,1958-12-11T09:49:00,1,-12,,,unresolved,,,14.53,14.73,published asteroid benchmark
+A3RG,O1484,XO725,726,1483,False,0.5286,unique pointing,1955-11-18T11:43,1955-11-18T11:25:48,1955-11-19T11:26:00,1,12,-1020.0,1955-11-19,block rule,,,-70.07,-70.27,catalogue comparison
+A3RH,O986,XO726,727,985,False,0.5667,unique pointing,1954-02-24T06:97,1954-02-24T06:58:12,1954-02-25T06:58:00,1,-12,,1954-02-25,block rule,,,120.48,120.68,catalogue comparison
+A3RI,O1528,XO727,728,1527,False,0.6384,unique pointing,1955-12-15T10:08,1955-12-15T10:04:48,1955-12-16T10:05:00,1,12,-180.0,1955-12-16,block rule,,,-116.88,-117.08,catalogue comparison
+A3RJ,O1016,XO728,729,1015,False,0.6392,unique pointing,1954-03-27T05:17,1954-03-27T05:10:12,1954-03-28T05:10:00,1,-12,-420.0,1954-03-28,block rule,,,52.32,52.52,catalogue comparison
+A3RK,O1536,XO729,730,1535,False,0.5919,unique pointing,1955-12-17T11:02,1955-12-17T11:01:12,1955-12-18T11:01:00,1,-12,-60.0,1955-12-18,block rule,,,-83.92,-83.72,catalogue comparison
+A3RL,O935,XO730,731,934,False,0.693,unique pointing,1953-01-01T11:53,1953-01-01T11:31:48,1954-01-01T11:32:00,365,12,-1260.0,1954-01-01,serial neighbours,1954-01-01,"Caltech log vol. 2, PDF p. 40; blue plate observing night",43.22,43.02,blue date supported by original observing log
+A3RM,O1537,XO731,732,1536,False,0.6235,unique pointing,1955-12-17T12:03,1955-12-17T12:01:48,1955-12-18T12:02:00,1,12,-60.0,1955-12-18,block rule,,,-57.84,-58.04,catalogue comparison
+A3RN,O1022,XO732,733,1021,False,0.6347,unique pointing,1954-04-01T06:30,1954-04-01T06:18:00,1954-04-02T06:18:00,1,0,-720.0,1954-04-02,block rule,,,35.07,35.07,catalogue comparison
+A3RO,O1029,XO733,734,1028,False,0.7339,unique pointing,1954-04-02T06:65,1954-04-02T06:39:00,1954-04-03T06:39:00,1,0,,1954-04-03,block rule,,,37.02,37.02,catalogue comparison
+A3RP,O1562,XO734,735,1561,False,0.6475,unique pointing,1956-03-10T06:62,1956-03-10T06:37:12,1956-03-11T06:37:00,1,-12,,1956-03-11,block rule,,,-191.7,-191.5,catalogue comparison
+A3RQ,O1033,XO735,736,1032,False,0.5514,unique pointing,1954-04-03T07:48,1954-04-03T07:28:48,1954-04-04T07:29:00,1,12,-1140.0,1954-04-04,block rule,,,48.98,48.78,catalogue comparison
+A3RR,O1063,XO736,737,1062,False,0.6875,unique pointing,1954-05-23T04:95,1954-05-23T04:57:00,1954-05-24T04:57:00,1,0,,1954-05-24,block rule,,,90.66,90.66,catalogue comparison
+A3RS,O1591,XO737,738,1590,False,0.6155,unique pointing,1956-04-07T06:63,1956-04-07T06:37:48,1956-04-08T06:38:00,1,12,,1956-04-08,block rule,,,-113.44,-113.64,catalogue comparison
+A3RT,O1061,XO738,739,1060,False,0.6293,unique pointing,1954-05-22T05:45,1954-05-22T05:27:00,1954-05-23T05:27:00,1,0,-1080.0,1954-05-23,block rule,,,46.7,46.7,catalogue comparison
+A3RU,O1601,XO739,740,1600,False,0.6588,unique pointing,1956-05-07T06:87,1956-05-07T06:52:12,1956-05-08T06:52:00,1,-12,,1956-05-08,block rule,,,55.78,55.98,catalogue comparison
+A3RV,O1036,XO740,741,1035,False,0.7478,unique pointing,1954-04-07T09:47,1954-04-07T09:28:12,1954-04-08T09:28:00,1,-12,-1140.0,1954-04-08,block rule,,,78.86,79.06,catalogue comparison
+A3RW,O1394,XO741,742,1393,False,0.7164,unique pointing,1955-04-15T07:20,1955-04-15T07:12:00,1955-04-16T07:12:00,1,0,-480.0,1955-04-16,block rule,,,-180.98,-180.98,catalogue comparison
+A3RX,O1025,XO742,743,1024,False,0.6681,unique pointing,1954-04-01T10:58,1954-04-01T10:34:48,1954-04-02T10:35:00,1,12,-1380.0,1954-04-02,block rule,,,69.3,69.1,catalogue comparison
+A3RY,O1437,XO743,744,1436,False,0.6782,unique pointing,1955-05-21T06:67,1955-05-21T06:40:12,1955-05-22T06:40:00,1,-12,,1955-05-22,block rule,,,-57.21,-57.01,catalogue comparison
+A3RZ,O1071,XO744,745,1070,False,0.7156,unique pointing,1954-05-27T06:25,1954-05-27T06:15:00,1954-05-28T06:15:00,1,0,-600.0,1954-05-28,block rule,,,-105.67,-105.67,catalogue comparison
+A3S0,O1038,XO745,746,1037,False,0.6901,unique pointing,1954-04-07T11:67,1954-04-07T11:40:12,1954-04-08T11:40:00,1,-12,,1954-04-08,block rule,,,103.04,103.24,catalogue comparison
+A3S1,O1041,XO746,747,1040,False,0.6726,unique pointing,1954-04-08T11:58,1954-04-08T11:34:48,1954-04-09T11:35:00,1,12,-1380.0,1954-04-09,block rule,,,52.97,52.77,catalogue comparison
+A3S2,O137,XO747,748,136,False,0.7354,unique pointing,1950-06-10T07:45,1950-06-10T07:27:00,1950-06-11T07:27:00,1,0,-1080.0,1950-06-11,block rule,,,4.53,4.53,catalogue comparison
+A3S3,O1115,XO748,749,1114,False,0.6355,unique pointing,1954-07-01T06:52,1954-07-01T06:31:12,1954-07-02T06:31:00,1,-12,-1260.0,1954-07-02,block rule,,,10.3,10.5,catalogue comparison
+A3S4,O1098,XO749,750,1097,False,0.6573,unique pointing,1954-06-27T08:30,1954-06-27T08:18:00,1954-06-28T08:18:00,1,0,-720.0,1954-06-28,block rule,,,144.8,144.8,catalogue comparison
+A3S5,O503,XO750,751,502,False,0.6644,unique pointing,1952-05-23T09:43,1952-05-23T09:25:48,1952-05-24T09:26:00,1,12,-1020.0,1952-05-24,block rule,,,-39.08,-39.28,catalogue comparison
+A3S6,O296,XO751,752,295,False,0.6541,unique pointing,1951-07-30T06:13,1951-07-30T06:07:48,1951-07-31T06:08:00,1,12,-300.0,1951-07-31,block rule,,,46.42,46.22,catalogue comparison
+A3S7,O308,XO752,753,307,False,0.6694,unique pointing,1951-08-06T05:55,1951-08-06T05:33:00,1951-08-07T05:33:00,1,0,-1320.0,1951-08-07,block rule,,,-16.99,-16.99,catalogue comparison
+A3S8,O331,XO753,754,330,False,0.6679,unique pointing,1951-08-31T04:60,1951-08-31T04:36:00,1951-09-01T04:36:00,1,0,,1951-09-01,block rule,,,18.43,18.43,catalogue comparison
+A3S9,O294,XO754,755,293,False,0.6625,unique pointing,1951-07-29T06:87,1951-07-29T06:52:12,1951-07-30T06:52:00,1,-12,,1951-07-30,block rule,,,-16.28,-16.08,catalogue comparison
+A3SA,O373,XO755,756,372,False,0.6647,unique pointing,1951-09-21T03:33,1951-09-21T03:19:48,1951-09-22T03:20:00,1,12,-780.0,1951-09-22,block rule,,,-64.95,-65.15,catalogue comparison
+A3SB,O855,XO756,757,854,False,0.6475,unique pointing,1953-10-11T03:75,1953-10-11T03:45:00,1953-10-11T03:45:00,0,0,,1953-10-11,block rule,,,91.08,91.08,catalogue comparison
+A3SC,O791,XO757,758,790,False,0.6381,unique pointing,1953-08-15T08:13,1953-08-15T08:07:48,1953-08-15T08:08:00,0,12,-300.0,1953-08-15,block rule,,,121.11,120.91,catalogue comparison
+A3SD,O813,XO758,759,812,False,0.7068,unique pointing,1953-09-07T06:57,1953-09-07T06:34:12,1953-09-07T06:34:00,0,-12,-1380.0,1953-09-07,block rule,,,66.56,66.76,catalogue comparison
+A3SE,O1123,XO759,760,1122,False,0.6765,unique pointing,1954-07-02T10:17,1954-07-02T10:10:12,1954-07-03T10:10:00,1,-12,-420.0,1954-07-03,block rule,,,-70.96,-70.76,catalogue comparison
+A3SF,O833,XO760,761,832,False,0.5288,unique pointing,1953-10-01T06:12,1953-10-01T06:07:12,1953-10-01T06:07:00,0,-12,-300.0,1953-10-01,block rule,,,105.46,105.66,catalogue comparison
+A3SG,O1180,XO761,762,1179,False,0.6717,unique pointing,1954-08-26T06:60,1954-08-26T06:36:00,1954-08-27T06:36:00,1,0,,1954-08-27,block rule,,,-161.64,-161.64,catalogue comparison
+A3SH,O826,XO762,763,825,False,0.7425,unique pointing,1953-09-17T07:78,1953-09-17T07:46:48,1953-09-17T07:47:00,0,12,,1953-09-17,block rule,,,100.36,100.16,catalogue comparison
+A3SI,O1152,XO763,764,1151,False,0.6896,unique pointing,1954-07-28T10:23,1954-07-28T10:13:48,1954-07-29T10:14:00,1,12,-540.0,1954-07-29,block rule,,,-49.28,-49.48,catalogue comparison
+A3SJ,O788,XO764,765,787,False,0.6515,unique pointing,1953-08-14T10:77,1953-08-14T10:46:12,1953-08-14T10:46:00,0,-12,,1953-08-14,block rule,,,94.88,95.08,catalogue comparison
+A3SK,O365,XO765,766,364,False,0.6334,unique pointing,1951-09-08T07:98,1951-09-08T07:58:48,1951-09-09T07:59:00,1,12,,1951-09-09,block rule,,,-87.05,-87.25,catalogue comparison
+A3SL,O884,XO766,767,883,False,0.6545,unique pointing,1953-11-11T05:38,1953-11-11T05:22:48,1953-11-11T05:23:00,0,12,-900.0,1953-11-11,block rule,,,53.0,52.8,catalogue comparison
+A3SM,O906,XO767,768,905,False,0.6461,unique pointing,1953-11-30T04:75,1953-11-30T04:45:00,1953-11-30T04:45:00,0,0,,1953-11-30,block rule,,,79.87,79.87,catalogue comparison
+A3SN,O1194,XO768,769,1193,False,0.6552,unique pointing,1954-09-02T10:83,1954-09-02T10:49:48,1954-09-03T10:50:00,1,12,,1954-09-03,block rule,,,67.04,66.84,catalogue comparison
+A3SO,O349,XO769,770,348,False,0.5461,unique pointing,1951-09-03T09:90,1951-09-03T09:54:00,1951-09-04T09:54:00,1,0,,1951-09-04,block rule,,,-86.18,-86.18,catalogue comparison
+A3SP,O891,XO770,771,890,False,0.5797,unique pointing,1953-11-12T07:47,1953-11-12T07:28:12,1953-11-12T07:28:00,0,-12,-1140.0,1953-11-12,block rule,,,120.55,120.75,catalogue comparison
+A3SQ,O440,XO771,772,439,False,0.5426,unique pointing,1951-11-29T04:82,1951-11-29T04:49:12,1951-11-30T04:49:00,1,-12,,1951-11-30,block rule,,,-107.9,-107.7,catalogue comparison
+A3SR,O911,XO772,773,910,False,0.6233,unique pointing,1953-12-06T06:13,1953-12-06T06:07:48,1953-12-06T06:08:00,0,12,-300.0,1953-12-06,block rule,,,53.07,52.87,catalogue comparison
+A3SS,O947,XO773,774,946,False,0.5835,unique pointing,1954-01-03T04:98,1954-01-03T04:58:48,1954-01-04T04:59:00,1,12,,1954-01-03,block rule,1954-01-04,"Caltech log vol. 2, PDF p. 41; blue plate observing night",95.27,95.07,blue date supported by original observing log
+A3ST,O1475,XO774,775,1474,False,0.5517,unique pointing,1955-11-17T06:73,1955-11-17T06:43:48,1955-11-18T06:44:00,1,12,,1955-11-18,block rule,,,-115.64,-115.84,catalogue comparison
+A3SU,O1517,XO775,776,1516,False,0.4632,unique pointing,1955-12-14T05:10,1955-12-14T05:06:00,1955-12-15T05:06:00,1,0,-240.0,1955-12-15,block rule,,,-147.39,-147.39,catalogue comparison
+A3SV,O1476,XO776,777,1475,False,0.5023,unique pointing,1955-11-17T07:92,1955-11-17T07:55:12,1955-11-18T07:55:00,1,-12,,1955-11-18,block rule,,,-68.34,-68.14,catalogue comparison
+A3SW,O1323,XO777,778,1322,False,0.5064,unique pointing,1955-01-25T05:27,1955-01-25T05:16:12,1955-01-26T05:16:00,1,-12,-660.0,1955-01-26,block rule,,,110.23,110.43,catalogue comparison
+A3SX,O1473,XO778,779,1472,False,0.5216,unique pointing,1955-11-15T10:12,1955-11-15T10:07:12,1955-11-16T10:07:00,1,-12,-300.0,1955-11-16,block rule,,,84.18,84.38,catalogue comparison
+A3SY,O1482,XO779,780,1481,False,0.5196,unique pointing,1955-11-18T08:98,1955-11-18T08:58:48,1955-11-19T08:59:00,1,12,,1955-11-19,block rule,,,-75.19,-75.39,catalogue comparison
+A3SZ,O894,XO780,781,893,False,0.4339,unique pointing,1953-11-12T11:32,1953-11-12T11:19:12,1953-11-12T10:19:00,0,-3612,-4380.0,1953-11-12,block rule,1953-11-12,"Caltech log vol. 2, PDF p. 28; blue plate observing night",44.36,104.72,blue date supported by original observing log
+A3T0,O1324,XO781,782,1323,False,0.5486,unique pointing,1955-01-25T06:38,1955-01-25T06:22:48,1955-01-26T06:23:00,1,12,-900.0,1955-01-26,block rule,,,52.45,52.25,catalogue comparison
+A3T1,O1343,XO782,783,1342,False,0.4939,unique pointing,1955-03-13T03:93,1955-03-13T03:55:48,1955-03-14T03:56:00,1,12,,1955-03-14,block rule,,,79.33,79.13,catalogue comparison
+A3T2,O647,XO783,784,646,False,0.5128,unique pointing,1953-01-10T07:62,1953-01-10T07:37:12,1953-01-10T07:37:00,0,-12,,1953-01-10,block rule,,,-17.54,-17.34,catalogue comparison
+A3T3,O683,XO784,785,682,False,0.4676,unique pointing,1953-03-07T05:18,1953-03-07T05:10:48,1953-03-07T05:11:00,0,12,-420.0,1953-03-07,block rule,,,82.82,82.61,catalogue comparison
+A3T4,O1010,XO785,786,1009,False,0.5193,unique pointing,1954-03-26T04:22,1954-03-26T04:13:12,1954-03-27T04:13:00,1,-12,-540.0,1954-03-27,block rule,,,74.52,74.72,catalogue comparison
+A3T5,O1492,XO786,787,1491,False,0.5778,unique pointing,1955-11-22T12:22,1955-11-22T12:13:12,1955-11-23T12:13:00,1,-12,-540.0,1955-11-23,block rule,,,6.99,7.19,catalogue comparison
+A3T6,O1011,XO787,788,1010,False,0.5686,unique pointing,1954-11-26T13:33,1954-11-26T13:19:48,1954-11-27T05:20:00,1,-28788,-29580.0,1954-03-27,serial neighbours,1954-03-27,"Caltech log vol. 2, PDF p. 57; catalogue date contradicted",-361.45,119.67,catalogue match or date contradicted by original observing log
+A3T7,O1535,XO788,789,1534,False,0.5167,unique pointing,1955-12-17T10:00,1955-12-17T10:00:00,1955-12-18T10:00:00,1,0,0.0,1955-12-18,block rule,,,-157.91,-157.91,catalogue comparison
+A3T8,O1021,XO789,790,1020,False,0.5723,unique pointing,1954-04-01T05:17,1954-04-01T05:10:12,1954-04-02T05:10:00,1,-12,-420.0,1954-04-02,block rule,,,44.15,44.35,catalogue comparison
+A3T9,O689,XO790,791,688,False,0.6042,unique pointing,1953-03-08T07:35,1953-03-08T07:21:00,1953-03-08T07:21:00,0,0,-840.0,1953-03-08,block rule,,,62.81,62.81,catalogue comparison
+A3TA,O1047,XO791,792,1046,False,0.6707,unique pointing,1954-04-22T04:57,1954-04-22T04:34:12,1954-04-23T04:34:00,1,-12,-1380.0,1954-04-23,block rule,,,40.71,40.91,catalogue comparison
+A3TB,O1012,XO792,793,1011,False,0.6652,unique pointing,1954-03-26T06:45,1954-03-26T06:27:00,1954-03-27T06:27:00,1,0,-1080.0,1954-03-27,block rule,,,6.49,6.49,catalogue comparison
+A3TC,O1558,XO793,794,1557,False,0.6925,unique pointing,1956-03-09T06:30,1956-03-09T06:18:00,1956-03-10T06:18:00,1,0,-720.0,1956-03-10,block rule,,,-189.6,-189.6,catalogue comparison
+A3TD,O1013,XO794,795,1012,False,0.6536,unique pointing,1954-03-26T07:57,1954-03-26T07:34:12,1954-03-27T07:34:00,1,-12,-1380.0,1954-03-27,block rule,,,45.52,45.72,catalogue comparison
+A3TE,O1030,XO795,796,1029,False,0.698,unique pointing,1954-04-02T07:77,1954-04-02T07:46:12,1954-04-03T07:46:00,1,-12,,1954-04-03,block rule,,,70.08,70.29,catalogue comparison
+A3TF,O1007,XO796,797,1006,False,0.6895,unique pointing,1954-03-06T10:32,1954-03-06T10:19:12,1954-03-07T10:19:00,1,-12,-780.0,1954-03-07,block rule,,,120.97,121.17,catalogue comparison
+A3TG,O1592,XO797,798,1591,False,0.6652,unique pointing,1956-04-07T07:68,1956-04-07T07:40:48,1956-04-08T07:41:00,1,12,,1956-04-08,block rule,,,12.67,12.47,catalogue comparison
+A3TH,O737,XO798,799,736,False,0.6723,unique pointing,1953-05-11T06:78,1953-05-11T06:46:48,1953-05-11T06:47:00,0,12,,1953-05-11,block rule,,,114.48,114.28,catalogue comparison
+A3TI,O1024,XO799,800,1023,False,0.7019,unique pointing,1954-04-01T09:47,1954-04-01T09:28:12,1954-04-02T09:28:00,1,-12,-1140.0,1954-04-02,block rule,,,79.12,79.32,catalogue comparison
+A3TJ,O1439,XO800,801,1438,False,0.6283,unique pointing,1955-05-22T04:70,1955-05-22T04:42:00,1955-05-23T04:42:00,1,0,,1955-05-23,block rule,,,-141.59,-141.59,catalogue comparison
+A3TK,O1597,XO801,802,1596,False,0.6453,unique pointing,1956-04-08T10:32,1956-04-08T10:19:12,1956-04-09T10:19:00,1,-12,-780.0,1956-04-09,block rule,,,144.78,144.98,catalogue comparison
+A3TL,O1009,XO802,803,1008,False,0.7134,unique pointing,1954-03-06T12:52,1954-03-06T12:31:12,1954-03-07T12:31:00,1,-12,-1260.0,1954-03-07,block rule,,,96.93,97.13,catalogue comparison
+A3TM,O741,XO803,804,740,False,0.6558,unique pointing,1953-05-18T07:17,1953-05-18T07:10:12,1953-05-18T07:10:00,0,-12,-420.0,1953-05-18,block rule,,,-25.14,-24.94,catalogue comparison
+A3TN,O1602,XO804,805,1601,False,0.5976,unique pointing,1956-05-07T07:12,1956-05-07T07:07:12,1956-05-08T07:07:00,1,-12,-300.0,1956-05-08,block rule,,,-155.57,-155.36,catalogue comparison
+A3TO,O146,XO805,806,145,False,0.6398,unique pointing,1950-06-14T06:62,1950-06-14T06:37:12,1950-06-15T06:37:00,1,-12,,1950-06-15,block rule,,,32.0,32.2,catalogue comparison
+A3TP,O1109,XO806,807,1108,False,0.6729,unique pointing,1954-06-30T05:65,1954-06-30T05:39:00,1954-07-01T05:39:00,1,0,,1954-07-01,block rule,,,-6.99,-6.99,catalogue comparison
+A3TQ,O1072,XO807,808,1071,False,0.6591,unique pointing,1954-05-27T07:43,1954-05-27T07:25:48,1954-05-28T07:26:00,1,12,-1020.0,1954-05-28,block rule,,,-108.76,-108.96,catalogue comparison
+A3TR,O1160,XO808,809,1159,False,0.6444,unique pointing,1954-08-01T05:07,1954-08-01T05:04:12,1954-08-02T05:04:00,1,-12,-180.0,1954-08-02,block rule,,,79.05,79.25,catalogue comparison
+A3TS,O159,XO809,810,158,False,0.6696,unique pointing,1950-06-19T07:77,1950-06-19T07:46:12,1950-06-20T07:46:00,1,-12,,1950-06-20,block rule,,,15.82,16.02,catalogue comparison
+A3TT,O1106,XO810,811,1105,False,0.8067,unique pointing,1954-06-29T08:02,1954-06-29T08:01:12,1954-06-30T08:01:00,1,-12,-60.0,1954-06-30,block rule,,,77.41,77.61,catalogue comparison
+A3TU,O569,XO811,812,568,False,0.6181,unique pointing,1952-08-22T03:93,1952-08-22T03:55:48,1952-08-23T03:56:00,1,12,,1952-08-23,block rule,,,-31.47,-31.67,catalogue comparison
+A3TV,O1111,XO812,813,1110,False,0.6812,unique pointing,1954-06-30T08:07,1954-06-30T08:04:12,1954-07-01T08:04:00,1,-12,-180.0,1954-07-01,block rule,,,-4.61,-4.41,catalogue comparison
+A3TW,O157,XO813,814,156,False,0.6867,unique pointing,1950-06-18T09:55,1950-06-18T09:33:00,1950-06-19T09:33:00,1,0,-1320.0,1950-06-19,block rule,,,32.2,32.2,catalogue comparison
+A3TX,O163,XO814,815,162,False,0.6627,unique pointing,1950-06-20T10:55,1950-06-20T10:33:00,1950-06-21T10:33:00,1,0,-1320.0,1950-06-21,block rule,,,120.3,120.3,catalogue comparison
+A3TY,O790,XO815,816,789,False,0.6273,unique pointing,1953-08-15T06:98,1953-08-15T06:58:48,1953-08-15T06:59:00,0,12,,1953-08-15,block rule,,,78.67,78.47,catalogue comparison
+A3TZ,O1122,XO816,817,1121,False,0.6642,unique pointing,1954-07-02T08:98,1954-07-02T08:58:48,1954-07-03T08:59:00,1,12,,1954-07-03,block rule,,,-69.45,-69.66,catalogue comparison
+A3U0,O1150,XO817,818,1149,False,0.6781,unique pointing,1954-07-28T08:18,1954-07-28T08:10:48,1954-07-29T08:11:00,1,12,-420.0,1954-07-29,block rule,,,-9.03,-9.23,catalogue comparison
+A3U1,O1156,XO818,819,1155,False,0.6617,unique pointing,1954-07-30T07:38,1954-07-30T07:22:48,1954-07-31T07:23:00,1,12,-900.0,,,,,-137.23,-137.43,catalogue comparison
+A3U2,O1163,XO819,820,1162,False,0.6644,unique pointing,1954-08-03T07:12,1954-08-03T07:07:12,1954-08-04T07:07:00,1,-12,-300.0,,,,,-185.45,-185.25,catalogue comparison
+A3U3,O1448,XO820,821,1447,False,0.673,unique pointing,1955-07-23T10:25,1955-07-23T10:15:00,1955-07-24T10:15:00,1,0,-600.0,,,,,54.81,54.81,catalogue comparison
+A3U4,O1171,XO821,822,1170,False,0.6858,unique pointing,1954-08-07T07:50,1954-08-07T07:30:00,1954-08-08T07:30:00,1,0,-1200.0,,,,,-203.5,-203.5,catalogue comparison
+A3U5,O1190,XO822,823,1189,False,0.6309,unique pointing,1954-09-01T08:62,1954-09-01T08:37:12,1954-09-02T08:37:00,1,-12,,,,,,80.32,80.52,catalogue comparison
+A3U6,O1228,XO823,824,1227,False,0.6824,unique pointing,1954-09-27T07:23,1954-09-27T07:13:48,1954-09-28T07:14:00,1,12,-540.0,,,,,65.68,65.48,catalogue comparison
+A3U7,O334,XO824,825,333,False,0.6588,unique pointing,1951-08-31T08:58,1951-08-31T08:34:48,1951-09-01T08:35:00,1,12,-1380.0,,,,,-29.56,-29.76,catalogue comparison
+A3U8,O577,XO825,826,576,False,0.664,unique pointing,1952-08-23T09:10,1952-08-23T09:06:00,1952-08-24T09:06:00,1,0,-240.0,,,,,-70.95,-70.95,catalogue comparison
+A3U9,O366,XO828,829,365,False,0.5906,unique pointing,1951-09-08T09:32,1951-09-08T09:19:12,1951-09-09T09:19:00,1,-12,-780.0,,,,,-79.57,-79.37,catalogue comparison
+A3UA,O1185,XO829,830,1184,False,0.5714,unique pointing,1954-08-28T10:70,1954-08-28T10:42:00,1954-08-29T10:42:00,1,0,,,,,,-49.55,-49.55,catalogue comparison
+A3UB,O1287,XO830,831,1286,False,0.5362,unique pointing,1954-11-24T05:58,1954-11-24T05:34:48,1954-11-25T05:35:00,1,12,-1380.0,,,,,-23.37,-23.57,catalogue comparison
+A3UC,O367,XO831,832,366,False,0.515,unique pointing,1951-09-08T10:65,1951-09-08T10:39:00,1951-09-09T10:39:00,1,0,,,,,,-75.13,-75.13,catalogue comparison
+A3UD,O897,XO832,833,896,False,0.4992,unique pointing,1953-11-13T07:87,1953-11-13T07:52:12,1953-11-13T07:52:00,0,-12,,,,,,54.78,54.98,catalogue comparison
+A3UE,O908,XO833,834,907,False,0.4663,unique pointing,1953-11-30T07:10,1953-11-30T07:06:00,1953-11-30T07:06:00,0,0,-240.0,,,,,44.73,44.73,catalogue comparison
+A3UF,O1472,XO834,835,1471,False,0.4842,unique pointing,1955-11-15T08:75,1955-11-15T08:45:00,1955-11-16T08:45:00,1,0,,,,,,76.94,76.94,catalogue comparison
+A3UG,O948,XO835,836,947,False,0.5126,unique pointing,1954-01-03T06:02,1954-01-03T06:01:12,1954-01-04T06:01:00,1,-12,-60.0,,,,,86.64,86.84,catalogue comparison
+A3UH,O893,XO836,837,892,False,0.4924,unique pointing,1953-11-12T10:18,1953-11-12T10:10:48,1953-11-12T10:11:00,0,12,-420.0,,,,,118.38,118.18,catalogue comparison
+A3UI,O1462,XO837,838,1461,False,0.4057,unique pointing,1955-10-24T11:42,1955-10-24T11:25:12,1955-10-25T11:25:00,1,-12,-1020.0,,,,,68.73,68.93,catalogue comparison
+A3UJ,O888,XO838,839,887,False,0.516,unique pointing,1953-11-11T11:00,1953-11-11T11:00:00,1953-11-11T11:00:00,0,0,0.0,,,,,104.59,104.59,catalogue comparison
+A3UK,O655,XO839,840,654,False,0.2643,unique pointing,1953-01-20T06:08,1953-01-20T06:04:48,1953-01-20T06:05:00,0,12,-180.0,,,,,15.75,15.55,catalogue comparison
+A3UL,O419,XO840,841,418,False,0.4922,unique pointing,1951-11-08T10:33,1951-11-08T10:19:48,1951-11-09T10:20:00,1,12,-780.0,,,,,-99.42,-99.62,catalogue comparison
+A3UM,O1335,XO841,842,1334,False,0.4154,unique pointing,1955-02-12T06:03,1955-02-12T06:01:48,1955-02-13T06:02:00,1,12,-60.0,,,,,90.42,90.22,catalogue comparison
+A3UN,O656,XO842,843,655,False,0.4351,unique pointing,1953-01-20T07:07,1953-01-20T07:04:12,1953-01-20T07:04:00,0,-12,-180.0,,,,,-23.13,-22.93,catalogue comparison
+A3UO,O420,XO843,844,419,False,0.4081,unique pointing,1951-11-08T11:50,1951-11-08T11:30:00,1951-11-09T11:30:00,1,0,-1200.0,,,,,-114.31,-114.31,catalogue comparison
+A3UP,O921,XO844,845,920,False,0.4306,unique pointing,1953-12-07T11:78,1953-12-07T11:46:48,1953-12-07T11:47:00,0,12,,,,,,91.13,90.93,catalogue comparison
+A3UQ,O1280,XO845,846,1279,False,0.5662,unique pointing,1954-11-22T11:40,1954-11-22T11:24:00,1954-11-23T11:24:00,1,0,-960.0,,,,,-119.14,-119.14,catalogue comparison
+A3UR,O1529,XO846,847,1528,False,0.5436,unique pointing,1955-12-15T11:95,1955-12-15T11:57:00,1955-12-16T11:57:00,1,0,,,,,,74.61,74.61,catalogue comparison
+A3US,O1383,XO847,848,1382,False,0.5316,unique pointing,1955-04-13T04:40,1955-04-13T04:24:00,1955-04-14T04:24:00,1,0,-960.0,,,,,54.45,54.45,catalogue comparison
+A3UT,O1391,XO848,849,1390,False,0.5302,unique pointing,1955-04-15T04:48,1955-04-15T04:28:48,1955-04-16T04:29:00,1,12,-1140.0,,,,,28.24,28.04,catalogue comparison
+A3UU,O1523,XO849,850,1522,False,0.6016,unique pointing,1955-12-14T12:97,1955-12-14T12:58:12,1955-12-15T12:58:00,1,-12,,,,,,32.62,32.82,catalogue comparison
+A3UV,O1017,XO850,851,1016,False,0.5776,unique pointing,1954-03-27T06:28,1954-03-27T06:16:48,1954-03-28T06:17:00,1,12,-660.0,,,,,-7.55,-7.75,catalogue comparison
+A3UW,O1388,XO851,852,1387,False,0.592,unique pointing,1955-04-14T04:85,1955-04-14T04:51:00,1955-04-15T04:51:00,1,0,,,,,,-92.85,-92.85,catalogue comparison
+A3UX,O1360,XO852,853,1359,False,0.629,unique pointing,1955-03-23T07:05,1955-03-23T07:03:00,1955-03-24T07:03:00,1,0,-120.0,,,,,-53.33,-53.33,catalogue comparison
+A3UY,O978,XO853,854,977,False,0.6329,unique pointing,1954-02-10T09:83,1954-02-10T09:49:48,1954-02-11T09:50:00,1,12,,,,,,-91.65,-91.85,catalogue comparison
+A3UZ,O979,XO854,855,978,False,0.6695,unique pointing,1954-02-10T10:85,1954-02-10T10:51:00,1954-02-11T10:51:00,1,0,,,,,,-21.56,-21.56,catalogue comparison
+A3V0,O1361,XO855,856,1360,False,0.6541,unique pointing,1955-03-23T08:52,1955-03-23T08:31:12,1955-03-24T08:31:00,1,-12,-1260.0,,,,,-33.34,-33.14,catalogue comparison
+A3V1,O1039,XO856,857,1038,False,0.7332,unique pointing,1954-04-08T09:38,1954-04-08T09:22:48,1954-04-09T09:23:00,1,12,-900.0,,,,,146.76,146.56,catalogue comparison
+A3V2,O980,XO857,858,979,False,0.6457,unique pointing,1954-02-10T11:88,1954-02-10T11:52:48,1954-02-11T11:53:00,1,12,,,,,,-53.64,-53.84,catalogue comparison
+A3V3,O1064,XO858,859,1063,False,0.7355,unique pointing,1954-05-23T06:22,1954-05-23T06:13:12,1954-05-24T06:13:00,1,-12,-540.0,,,,,11.5,11.7,catalogue comparison
+A3V4,O1362,XO859,860,1361,False,0.6065,unique pointing,1955-03-23T09:70,1955-03-23T09:42:00,1955-03-24T09:42:00,1,0,,,,,,-99.43,-99.43,catalogue comparison
+A3V5,O1395,XO860,861,1394,False,0.6682,unique pointing,1955-04-15T08:40,1955-04-15T08:24:00,1955-04-16T08:24:00,1,0,-960.0,,,,,-127.03,-127.03,catalogue comparison
+A3V6,O1105,XO863,864,1104,False,0.6475,unique pointing,1954-06-29T06:78,1954-06-29T06:46:48,1954-06-30T06:47:00,1,12,,,,,,111.22,111.02,catalogue comparison
+A3V7,1607,XO864,865,191,False,0.6735,unique pointing,1956-05-10T10:97,1956-05-10T10:58:12,1950-07-19T06:28:00,-2122,-16212,,,,1956-05-11,"Caltech log vol. 2, PDF p. 167; repeat pointing, O-1607",175.92,446.86,catalogue match or date contradicted by original observing log
+A3V8,O172,XO865,866,171,False,0.5927,unique pointing,1950-07-12T06:90,1950-07-12T06:54:00,1950-07-13T06:54:00,1,0,,,,,,128.32,128.32,catalogue comparison
+A3V9,O173,XO868,869,172,False,0.6254,unique pointing,1950-07-12T07:27,1950-07-12T07:16:12,1950-07-13T07:16:00,1,-12,-660.0,,,,,16.4,16.6,catalogue comparison
+A3VA,O1155,XO869,870,1154,False,0.668,unique pointing,1954-07-30T07:05,1954-07-30T07:03:00,1954-07-31T07:03:00,1,0,-120.0,,,,,79.47,79.47,catalogue comparison
+A3VB,O160,XO870,871,159,False,0.7639,unique pointing,1950-06-19T10:55,1950-06-19T10:33:00,1950-06-20T10:33:00,1,0,-1320.0,,,,,125.29,125.29,catalogue comparison
+A3VC,O1107,XO871,872,1106,False,0.6891,unique pointing,1954-06-29T08:85,1954-06-29T08:51:00,1954-06-30T08:51:00,1,0,,,,,,-51.39,-51.39,catalogue comparison
+A3VD,O1112,XO872,873,1111,False,0.6861,unique pointing,1954-06-30T08:97,1954-06-30T08:58:12,1954-07-01T08:58:00,1,-12,,,,,,-81.39,-81.19,catalogue comparison
+A3VE,O1211,XO873,874,1210,False,0.7037,unique pointing,1954-09-21T05:15,1954-09-21T05:09:00,1954-09-22T05:09:00,1,0,-360.0,,,,,62.3,62.3,catalogue comparison
+A3VF,O1108,XO874,875,1107,False,0.6055,unique pointing,1954-06-29T10:05,1954-06-29T10:03:00,1954-06-30T10:03:00,1,0,-120.0,,,,,-62.04,-62.04,catalogue comparison
+A3VG,O194,XO875,876,193,False,0.6918,unique pointing,1950-07-19T10:65,1950-07-19T10:39:00,1950-07-20T10:39:00,1,0,,,,,,114.87,114.87,catalogue comparison
+A3VH,O1151,XO876,877,1150,False,0.668,unique pointing,1954-07-28T09:05,1954-07-28T09:03:00,1954-07-29T09:03:00,1,0,-120.0,1954-07-28,Palomar log,1954-07-29,"Caltech log vol. 2, PDF p. 80; blue plate observing night",-58.72,-58.72,blue date supported by original observing log
+A3VI,O1172,XO877,878,1171,False,0.6352,unique pointing,1954-08-07T08:70,1954-08-07T08:42:00,1954-08-08T08:42:00,1,0,,,,,,-73.27,-73.27,catalogue comparison
+A3VJ,O1181,XO878,879,1180,False,0.6603,unique pointing,1954-08-26T07:80,1954-08-26T07:48:00,1954-08-27T07:48:00,1,0,,,,,,-83.44,-83.44,catalogue comparison
+A3VK,O1167,XO879,880,1166,False,0.5894,unique pointing,1954-08-05T09:83,1954-08-05T09:49:48,1954-08-06T09:50:00,1,12,,,,,,-55.82,-56.02,catalogue comparison
+A3VL,O1158,XO880,881,1157,False,0.592,unique pointing,1954-07-30T10:45,1954-07-30T10:27:00,1954-07-31T10:27:00,1,0,-1080.0,,,,,-81.29,-81.29,catalogue comparison
+A3VM,OQ19,XO882,883,S 19,False,0.5699,unique pointing,1954-11-26T04:52,1954-11-26T04:31:12,1954-11-27T04:31:00,1,-12,-1260.0,,,,,71.05,71.25,catalogue comparison
+A3VN,OQ25,XO886,887,S 25,False,0.4801,unique pointing,1955-12-11T03:72,1955-12-11T03:43:12,1955-12-12T03:43:00,1,-12,,,,,,-115.49,-115.29,catalogue comparison
+A3VO,OQ28,XO887,888,S 28,False,0.4731,unique pointing,1955-12-14T04:18,1955-12-14T04:10:48,1955-12-15T04:11:00,1,12,-420.0,,,,,-87.51,-87.71,catalogue comparison
+A3VP,OQ29,XO888,889,S 29,False,0.4821,unique pointing,1955-12-15T04:32,1955-12-15T04:19:12,1955-12-16T04:19:00,1,-12,-780.0,,,,,-115.47,-115.27,catalogue comparison
+A3VQ,OQ30,XO889,890,S 30,False,0.4123,unique pointing,1955-12-16T04:72,1955-12-16T04:43:12,1955-12-17T04:43:00,1,-12,,,,,,-111.37,-111.17,catalogue comparison
+A3VR,OQ31,XO890,891,S 31,False,0.3212,unique pointing,1955-12-17T05:53,1955-12-17T05:31:48,1955-12-18T05:32:00,1,12,-1260.0,,,,,-56.24,-56.44,catalogue comparison
+A3VS,OQ73,XO891,892,S 73,False,0.4361,unique pointing,1957-12-21T05:12,1957-12-21T05:07:12,1957-12-21T05:07:00,0,-12,-300.0,,,,,-131.41,-131.21,catalogue comparison
+A3VT,OQ72,XO892,893,S 72,False,0.3699,unique pointing,1957-12-19T06:47,1957-12-19T06:28:12,1957-12-20T06:28:00,1,-12,-1140.0,,,,,-29.08,-28.88,catalogue comparison
+A3VU,OQ74,XO893,894,S 74,False,0.3849,unique pointing,1957-12-21T06:03,1957-12-21T06:01:48,1957-12-21T06:02:00,0,12,-60.0,,,,,-124.18,-124.38,catalogue comparison
+A3VV,OQ75,XO894,895,S 75,False,0.4111,unique pointing,1957-12-21T06:97,1957-12-21T06:58:12,1957-12-21T06:58:00,0,-12,,,,,,-65.01,-64.81,catalogue comparison
+A3VW,OQ51,XO895,896,S 51,False,0.3559,unique pointing,1956-03-09T03:75,1956-03-09T03:45:00,1956-03-10T03:45:00,1,0,,,,,,122.84,122.84,catalogue comparison
+A3VX,OQ54,XO896,897,S 54,False,0.3347,unique pointing,1956-03-10T03:73,1956-03-10T03:43:48,1956-03-11T03:44:00,1,12,,,,,,76.78,76.57,catalogue comparison
+A3VY,OQ77,XO897,898,S 77,False,0.3595,unique pointing,1958-02-16T06:00,1958-02-16T06:00:00,1958-02-17T06:00:00,1,0,0.0,,,,,120.48,120.48,catalogue comparison
+A3VZ,OQ55,XO898,899,S 55,False,0.3834,unique pointing,1956-03-10T04:57,1956-03-10T04:34:12,1956-03-11T04:34:00,1,-12,-1380.0,,,,,72.86,73.06,catalogue comparison
+A3W0,OQ62,XO899,900,S 62,False,0.3403,unique pointing,1956-03-13T04:78,1956-03-13T04:46:48,1956-03-14T04:47:00,1,12,,,,,,71.68,71.48,catalogue comparison
+A3W1,OQ52,XO900,901,S 52,False,0.423,unique pointing,1956-03-09T05:13,1956-03-09T05:07:48,1956-03-10T05:08:00,1,12,-300.0,,,,,29.9,29.7,catalogue comparison
+A3W2,OQ56,XO901,902,S 56,False,0.4255,unique pointing,1956-03-10T05:48,1956-03-10T05:28:48,1956-03-11T05:29:00,1,12,-1140.0,,,,,26.85,26.65,catalogue comparison
+A3W3,OQ53,XO902,903,S 53,False,0.4546,unique pointing,1956-03-09T06:08,1956-03-09T06:04:48,1956-03-10T06:05:00,1,12,-180.0,,,,,39.92,39.72,catalogue comparison
+A3W4,OQ57,XO903,904,S 57,False,0.4754,unique pointing,1956-03-10T06:40,1956-03-10T06:24:00,1956-03-11T06:24:00,1,0,-960.0,,,,,32.83,32.83,catalogue comparison
+A3W5,OQ59,XO904,905,S 59,False,0.4924,unique pointing,1956-03-12T05:38,1956-03-12T05:22:48,1956-03-13T05:23:00,1,12,-900.0,,,,,-125.53,-125.74,catalogue comparison
+A3W6,OQ64,XO905,906,S 64,False,0.4935,unique pointing,1956-03-13T06:05,1956-03-13T06:03:00,1956-03-14T06:03:00,1,0,-120.0,,,,,-89.58,-89.58,catalogue comparison
+A3W7,OQ78,XO906,907,S 78,False,0.4994,unique pointing,1958-02-21T09:80,1958-02-21T09:48:00,1958-02-22T09:48:00,1,0,,,,,,147.16,147.16,catalogue comparison
+A3W8,OQ68,XO907,908,S 68,False,0.6111,unique pointing,1957-04-30T05:55,1957-04-30T05:33:00,1957-04-30T05:33:00,0,0,-1320.0,,,,,114.47,114.47,catalogue comparison
+A3W9,OQ81,XO908,909,S 81,False,0.6493,unique pointing,1958-04-14T05:88,1958-04-14T05:52:48,1958-04-15T05:53:00,1,12,,,,,,-17.69,-17.89,catalogue comparison
+A3WA,OQ79,XO909,910,S 79,False,0.5884,unique pointing,1958-02-21T10:82,1958-02-21T10:49:12,1958-02-22T10:49:00,1,-12,,,,,,113.01,113.21,catalogue comparison
+A3WB,OQ69,XO910,911,S 69,False,0.5288,unique pointing,1957-04-30T06:75,1957-04-30T06:45:00,1957-04-30T06:45:00,0,0,,,,,,102.35,102.35,catalogue comparison
+A3WC,OQ82,XO911,912,S 82,False,0.6178,unique pointing,1958-04-14T08:30,1958-04-14T08:18:00,1958-04-15T08:18:00,1,0,-720.0,,,,,116.37,116.37,catalogue comparison
+A3WD,OQ80,XO912,913,S 80,False,0.668,unique pointing,1958-02-21T11:93,1958-02-21T11:55:48,1958-02-22T11:56:00,1,12,,,,,,90.86,90.66,catalogue comparison
+A3WE,OQ89,XO913,914,S 89,False,0.6502,unique pointing,1958-04-18T07:05,1958-04-18T07:03:00,1958-04-19T07:03:00,1,0,-120.0,,,,,-106.26,-106.26,catalogue comparison
+A3WF,OQ86,XO914,915,S 86,False,0.6868,unique pointing,1958-04-17T08:27,1958-04-17T08:16:12,1958-04-18T08:16:00,1,-12,-660.0,,,,,-20.1,-19.9,catalogue comparison
+A3WG,OQ84,XO915,916,S 84,False,0.6776,unique pointing,1958-04-16T08:93,1958-04-16T08:55:48,1958-04-17T08:56:00,1,12,,,,,,-0.02,-0.22,catalogue comparison
+A3WH,OQ66,XO916,917,S 66,False,0.668,unique pointing,1957-04-29T09:42,1957-04-29T09:25:12,1957-04-29T09:25:00,0,-12,-1020.0,,,,,102.26,102.46,catalogue comparison
+A3WI,OQ70,XO917,918,S 70,False,0.6415,unique pointing,1957-04-30T09:75,1957-04-30T09:45:00,1957-04-30T09:45:00,0,0,,,,,,98.17,98.17,catalogue comparison
+A3WJ,OQ87,XO918,919,S 87,False,0.735,unique pointing,1958-04-17T10:23,1958-04-17T10:13:48,1958-04-18T10:14:00,1,12,-540.0,,,,,6.92,6.72,catalogue comparison
+A3WK,OQ67,XO919,920,S 67,False,0.6275,unique pointing,1957-04-29T10:67,1957-04-29T10:40:12,1957-04-29T10:40:00,0,-12,,,,,,96.28,96.48,catalogue comparison
+A3WL,OQ65,XO920,921,S 65,False,0.6105,unique pointing,1957-04-28T10:98,1957-04-28T10:58:48,1957-04-28T10:59:00,0,12,,,,,,74.36,74.16,catalogue comparison
+A3WM,OQ88,XO921,922,S 88,False,0.6642,unique pointing,1958-04-17T10:50,1958-04-17T10:30:00,1958-04-18T10:30:00,1,0,-1200.0,,,,,-116.1,-116.1,catalogue comparison
+A3WN,OS3,XO924,925,S  3,False,0.6685,unique pointing,1954-08-28T04:63,1954-08-28T04:37:48,1954-08-29T04:38:00,1,12,,,,,,69.17,68.97,catalogue comparison
+A3WO,OS9,XO925,926,S  9,False,0.6443,unique pointing,1954-09-21T03:97,1954-09-21T03:58:12,1954-09-22T03:58:00,1,-12,,,,,,126.72,126.92,catalogue comparison
+A3WP,OS92,XO926,927,S 92,False,0.6384,unique pointing,1958-07-11T07:83,1958-07-11T07:49:48,1958-07-12T07:50:00,1,12,,,,,,-27.37,-27.57,catalogue comparison
+A3WQ,OQ02,XO927,928,S  2,False,0.6312,unique pointing,1954-08-26T05:60,1954-08-26T05:36:00,1954-08-27T05:36:00,1,0,,,,,,14.56,14.56,catalogue comparison
+A3WR,OQ06,XO928,929,S  6,False,0.6217,unique pointing,1954-08-29T05:25,1954-08-29T05:15:00,1954-08-30T05:15:00,1,0,-600.0,,,,,-55.6,-55.6,catalogue comparison
+A3WS,OQ10,XO929,930,S 10,False,0.6435,unique pointing,1954-09-24T04:95,1954-09-24T04:57:00,1954-09-25T04:57:00,1,0,,,,,,60.93,60.93,catalogue comparison
+A3WT,OQ05,XO930,931,S  5,False,0.6391,unique pointing,1954-08-28T06:63,1954-08-28T06:37:48,1954-08-29T06:38:00,1,12,,,,,,-1.16,-1.36,catalogue comparison
+A3WU,OQ08,XO931,932,S  8,False,0.6865,unique pointing,1954-09-03T06:65,1954-09-03T06:39:00,1954-09-04T06:39:00,1,0,,,,,,-8.42,-8.42,catalogue comparison
+A3WV,OQ14,XO932,933,S 14,False,0.6607,unique pointing,1954-10-01T06:03,1954-10-01T06:01:48,1954-10-02T06:02:00,1,12,-60.0,,,,,90.95,90.75,catalogue comparison
+A3WW,OQ12,XO933,934,S 12,False,0.6674,unique pointing,1954-09-27T05:98,1954-09-27T05:58:48,1954-09-28T05:59:00,1,12,,,,,,1.27,1.07,catalogue comparison
+A3WX,OQ16,XO934,935,S 16,False,0.5628,unique pointing,1954-10-02T05:30,1954-10-02T05:18:00,1954-10-03T05:18:00,1,0,-720.0,,,,,-93.04,-93.04,catalogue comparison
+A3WY,OQ15,XO935,936,S 15,False,0.6598,unique pointing,1954-10-01T07:03,1954-10-01T07:01:48,1954-10-02T07:02:00,1,12,-60.0,,,,,55.43,55.23,catalogue comparison
+A3WZ,OS17,XO936,937,S 17,False,0.5652,unique pointing,1954-10-02T06:30,1954-10-02T06:18:00,1954-10-03T06:18:00,1,0,-720.0,,,,,-75.64,-75.64,catalogue comparison
