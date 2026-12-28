@@ -1,0 +1,27 @@
+{
+ "note": "Facts entered by hand from public archives and searches; everything else in the documents comes from the other files.",
+ "star": {"source": "Gaia DR4 gaia_source and nss_two_body_orbit, 2MASS and AllWISE", "ra_deg": 326.0872892543172, "dec_deg": 42.194684208478456, "g": 14.638, "bp": 16.373, "rp": 13.375, "ks": 10.664, "ruwe_dr3": 2.12, "gaia_rv_epochs": 49, "gaia_rv_valid": 0},
+ "ctoi": {"source": "ExoFOP-TESS CTOI list, read 2026-12-29", "period_d": 1.6489, "added": "2021-09-01"},
+ "kunimoto": {"source": "Kunimoto et al. (2025), VizieR J/AJ/170/280", "period_d": 1.64921088, "false_positive_probability": 0.9816},
+ "prsa": {"source": "Prsa et al. (2022), VizieR J/ApJS/258/16", "period_d": 3.2975355, "period_err_d": 0.00081238796},
+ "skinner": {"source": "Skinner et al. (2018), AJ, 156, 45", "period_d": 3.30, "q": 0.947, "q_err": 0.037},
+ "kounkel": {"source": "Kounkel et al. (2021), VizieR J/AJ/162/184", "period_d": 3.299, "q": 0.939, "q_err": 0.036},
+ "canli": {"source": "Canli (2026-12-24), GitHub arhancanli/quantavane-astronomy-records, all_265_stars.csv", "period_d": 227.33, "visits": 12},
+ "prior_art": [
+  ["Gaia DR4 binary-star table", "**The outer orbit is published here** (OrbitalAlternative, 227.33 d). No word on an inner pair"],
+  ["Deshpande et al. (2013); Skinner et al. (2018); Kounkel et al. (2021)", "**The inner pair is known as a double-lined binary from APOGEE spectra.** Skinner: 3.30 d, mass ratio 0.947 ± 0.037. Kounkel: 3.299 d, 0.939 ± 0.036, two components. No third star mentioned in the rows we read"],
+  ["Prša et al. (2022), TESS eclipsing binaries", "**The inner pair is known as an eclipsing binary**, 3.29754 d"],
+  ["ExoFOP-TESS", "CTOI-190885165.01, planet candidate at 1.6489 d, added 2021-09-01. No TOI"],
+  ["Kunimoto et al. (2025), planet search", "Half the true period again, 1.64921 d, with a false-positive probability of 0.98"],
+  ["Canli (24 December 2026), GitHub quantavane-astronomy-records, table all_265_stars.csv", "**The nearest earlier work.** One row holds Gaia's 227.33 d orbit, the 12 APOGEE visits, the mark \"double\" for double lines and the verdict that the velocities contradict a dark companion. Neither the row nor the paper names an inner period, eclipses or a triple for this star"],
+  ["Skydex main, commit 86fd63c5 (2026-12-28 20:55 UTC), all files, by TIC, Gaia, 2MASS and LSPM names; pull requests and issues", "Only a row in the table of Li (2026, entry gaia-dr4-substellar-orbits-velocity-test): Gaia's 227.3 d orbit, tested against velocities of single visits. No inner pair, no triple"],
+  ["Zenodo, files inside the catalogues of triples: Boubée 25597508; Roberts 25704329, 25668010, 25623996 and 25600783; 25579030", "No row for this star"],
+  ["Pate, Zenodo 25662858 (version 1.4.0)", "**Could not be checked: under embargo until 2030-12-17.** The public description says that TESS eclipse times were compared with the Gaia DR4 orbits of 3,155 eclipsing binaries and follow them in 207 stars, which are not named there. This star could be among them"],
+  ["DataCite and Zenodo by four names; arXiv metadata and OpenAlex by TIC number", "No record. Skinner et al. (2018) turns up by its 2MASS name"],
+  ["VizieR (CfA mirror): Borkovits et al. (2016) and Czavalinga et al. (2023), triples from Kepler and TESS", "No match by position"],
+  ["Text tables of arXiv papers on TESS triples by Mitnyan, Borkovits, Rappaport, Powell and co-workers", "No match by name. Files kept outside arXiv were not read"],
+  ["GitHub code search by TIC, Gaia and 2MASS names", "Lists of targets, a machine-learning training list with the type \"EA\", the fit log of Skinner, and the table of Canli. No triple"],
+  ["SIMBAD (CfA mirror)", "**No answer**: every query by name and position timed out on 2026-12-28 and 2026-12-29. The Strasbourg server was down"],
+  ["Not checked", "SIMBAD, the files of Pate, ADS full text, the full external table of El-Badry et al. (2018), whose models start at 4200 K, above this star's temperature"]
+ ]
+}

@@ -1,0 +1,177 @@
+---
+id: tic-190885165-triple
+name: "TIC 190885165"
+short_description: "Two red dwarfs eclipse every {{LINE.period_d|.1f}} days; a third star of about {{par('mc')['median']|.2f}} suns seems to circle them every {{par('po')['median']|.0f}} days"
+claim: "Candidate compact hierarchical triple: the two M dwarfs of TIC 190885165, a known {{LINE.period_d|.4f}} d eclipsing and double-lined binary, drift together in APOGEE velocities with the size and phase of the {{gaia.period|.0f}} d orbit that Gaia DR4 published for this star (once the velocities settle its 180° astrometric node ambiguity), which points to a third star of about {{par('mc')['median']|.2f}} solar masses. A three-body fit, conditional on Gaia's summary orbit and not converged (R-hat up to {{max(PRO.kept.max_rhat, RET.kept.max_rhat)|.1f}}), gives provisional masses of {{par('ma')['median']|.3f}}, {{par('mb')['median']|.3f}} and {{par('mc')['median']|.3f}}, a starting outer period of {{q('po',2)}} d and an eccentricity of {{q('ecc',3)}}."
+claim_type: link
+status: candidate
+kind: "hierarchical triple star (velocities, eclipses and astrometry)"
+uat:
+  - "Trinary stars"
+  - "Eclipsing binary stars"
+  - "Spectroscopic binary stars"
+  - "Astrometric binary stars"
+  - "M dwarf stars"
+moving: false
+
+discoverer: "Saurabh Prakash (@lightninGod100)"
+discovered_date: "2026-12-28"
+
+viewer: data-plot
+
+images:
+  cutout: null
+  cutout_label: null
+  fov_arcsec: 60
+  survey: auto
+  blink_surveys: ["dss2", "ps1"]
+  scale_label: null
+  figure: findings/assets/tic-190885165-triple/velocities.webp
+  figure_caption: "Top left: velocities of the two stars. Top right: their mean velocity against Gaia's orbit. Bottom: provisional forecast for 2027."
+
+coords:
+  ra_deg: {{X.star.ra_deg|.7f}}
+  dec_deg: {{X.star.dec_deg|.7f}}
+  epoch_mjd: 57936.375
+
+identifiers:
+  - "TIC 190885165"
+  - "Gaia DR4 1972599455956632448"
+  - "Gaia DR3 1972599455956632448"
+  - "2MASS J21442066+4211363"
+  - "LSPM J2144+4211"
+  - "WISEA J214420.84+421139.2"
+
+summary_rows:
+  - label: status
+    value: "Known binary, known outer orbit; the velocities link the two"
+    dim: "candidate; the three-body chain has not converged"
+  - label: inner pair
+    value: "{{LINE.period_d|.4f}} d · {{par('ma')['median']|.3f}} + {{par('mb')['median']|.3f}} M☉"
+    dim: "{{TT.SPOC.n}} TESS eclipses 2019 to 2024 · {{V.n}} pairs of APOGEE velocities"
+  - label: outer orbit
+    value: "{{q('po',2)}} d · e = {{q('ecc',3)}}"
+    dim: "provisional; rests on Gaia DR4: {{gaia.period|.2f}} ± {{gaia.period_error|.2f}} d, e = {{gaia.eccentricity|.3f}} ± {{gaia.eccentricity_error|.3f}}"
+  - label: third star
+    value: "{{q('mc',3)}} M☉, provisional"
+    dim: "{{q('mc',3,'prograde')}} if the orbits turn the same way, {{q('mc',3,'retrograde')}} if opposite; no light of it seen"
+  - label: velocities
+    value: "Scatter {{V.rms_without|.2f}} → {{V.rms_with|.2f}} km/s"
+    dim: "pair alone → with Gaia's orbit; {{100*V.phases_as_good|.0f}}% of random outer phases would do as well"
+  - label: convergence
+    value: "Not reached: R-hat {{PRO.kept.max_rhat|.2f}} and {{RET.kept.max_rhat|.2f}}"
+    dim: "{{PRO.kept.min_steps_per_tau|.1f}} and {{RET.kept.min_steps_per_tau|.1f}} autocorrelation times; the usual limits are 1.05 and 50"
+  - label: planet candidate
+    value: "CTOI-190885165.01 is this binary"
+    dim: "its {{X.ctoi.period_d|.4f}} d is half the orbit; two nearly equal eclipses were taken for one"
+  - label: next test
+    value: "Pair's velocity highest around {{HIGH.date}}, lowest around {{LOW.date}}"
+    dim: "{{HIGH.velocity.median|.1f}} and {{LOW.velocity.median|.1f}} km/s, provisional"
+
+viewer_data:
+  export_pill: "Triple star candidate · {{LINE.period_d|.2f}} d eclipsing pair on a {{gaia.period|.0f}} d orbit · APOGEE + TESS + Gaia DR4"
+  plot:
+    mode: scatter
+    title: "TIC 190885165: mean velocity of the eclipsing pair, 2011 to 2012"
+    x_label: "Time (JD − 2457000)"
+    y_label: "Mean velocity of the pair (km/s)"
+    series:
+{{plot()}}
+
+reproduce:
+  command: "python3 findings/code/tic-190885165-triple/verify_190885165.py"
+  files:
+    - path: findings/code/tic-190885165-triple/verify_190885165.py
+      label: "Compares the printed numbers with the tables and recomputes the main results"
+    - path: findings/code/tic-190885165-triple/tic190885165_notes.md
+      label: "Full tables: data, model, convergence, posterior, tests, stability, forecast, prior-art search"
+    - path: findings/code/tic-190885165-triple/tic190885165_run.py
+      label: "The three-body fit, runs on its own (command and versions: notes file, section 11)"
+    - path: findings/code/tic-190885165-triple/tic190885165_events.csv
+      label: "Eclipse times and depths"
+    - path: findings/code/tic-190885165-triple/tic190885165_rv.csv
+      label: "APOGEE velocities of both stars (Kounkel et al. 2021)"
+    - path: findings/code/tic-190885165-triple/tic190885165_draws_prograde.csv
+      label: "Draws from the unconverged chain, prograde mode"
+    - path: findings/code/tic-190885165-triple/tic190885165_draws_retrograde.csv
+      label: "Draws from the unconverged chain, retrograde mode"
+    - path: findings/code/tic-190885165-triple/tic190885165_diagnostics.json
+      label: "R-hat and autocorrelation times of both modes"
+    - path: findings/code/tic-190885165-triple/tic190885165_forecast_velocities.csv
+      label: "Forecast of the pair's velocity, every day of 2027"
+    - path: findings/code/tic-190885165-triple/tic190885165_forecast_eclipses.csv
+      label: "Forecast of every eclipse in 2027"
+    - path: findings/code/tic-190885165-triple/tic190885165_package_checks.py
+      label: "Tests made after the fit: velocities, timing, astrometry, stability, forecast"
+  data_inputs: "TESS light curves, Sectors {{', '.join(map(str, SECTORS[:-1]))}} and {{SECTORS[-1]}} (MAST); APOGEE velocities (SDSS DR17, through Kounkel et al. 2021 and Skinner et al. 2018); Gaia DR4 epoch astrometry and binary-star table (ESA Gaia Archive)"
+
+credit:
+  observed_by: "NASA TESS; SDSS APOGEE; ESA Gaia"
+  measured_by: "Outer orbit: Gaia DPAC. Velocities: Kounkel et al. (2021), Skinner et al. (2018). Eclipse times and three-body fit: Saurabh Prakash (@lightninGod100)"
+  found_by: "Double-lined binary: Deshpande et al. (2013), Skinner et al. (2018). Eclipsing binary: Prša et al. (2022). Outer orbit: Gaia DR4 (December 2026). Link between them: Saurabh Prakash (@lightninGod100)"
+
+data:
+  survey: "TESS; APOGEE; Gaia"
+  release: "TESS Sectors {{', '.join(map(str, SECTORS))}}; SDSS DR17; Gaia DR4"
+  usage_rules: "Public MAST, SDSS and ESA Gaia Archive data"
+
+known_check:
+  date: "2026-12-29"
+  sources:
+    - "Skydex main branch (commit 86fd63c5), pull requests and issues"
+    - "Zenodo and DataCite, including the catalogues of Boubée and Roberts; arXiv; OpenAlex; GitHub"
+    - "Gaia DR4 binary-star table, ExoFOP-TESS, VizieR (CfA mirror)"
+  result: "No earlier triple analysis found. Known before: the double-lined binary (Deshpande 2013, Skinner 2018, Kounkel 2021), the eclipses (Prša 2022), the outer orbit (Gaia DR4). Nearest earlier work: a table of Canli (24 December 2026, GitHub) that holds Gaia's orbit and the mark for double lines in one row, without naming a triple. Not checked: SIMBAD (no answer), Pate (Zenodo 25662858, under embargo), which tests eclipse times against Gaia DR4 orbits and might include this star, and ADS full text. Details: notes file, section 1."
+
+reported_to: "not yet"
+---
+
+## Plain-language summary
+Two small red stars circle each other every {{LINE.period_d|.1f}} days and cover each other twice per lap. Gaia saw the light of this pair swing around on the sky every {{gaia.period|.0f}} days, as if something else pulled on it. Older spectra show the same: both stars drift together by the amount and with the timing of Gaia's orbit, once the velocities settle which half of the sky-plane orbit moves toward us (the standard 180° astrometric ambiguity). The likely cause is a third, very faint star of about a tenth of the Sun's mass. We have not seen its light.
+
+## What was known
+**Neither orbit is our discovery.** APOGEE spectra showed two sets of lines (Deshpande et al. 2013; Skinner et al. 2018, {{X.skinner.period_d|.2f}} d; Kounkel et al. 2021). Prša et al. (2022) list the eclipses from TESS ({{X.prsa.period_d|.5f}} d). Gaia DR4 published the outer orbit ({{gaia.period|.2f}} ± {{gaia.period_error|.2f}} d).
+
+**The nearest earlier work** is a table by Canli (24 December 2026, GitHub). It marks the star as double-lined and says that its velocities contradict a dark companion on Gaia's orbit. It names no triple. We found no earlier triple analysis.
+
+**CTOI-190885165.01 is not a planet.** This candidate has a period of {{X.ctoi.period_d|.4f}} d, half the orbit. Its transits are the two eclipses in turn: the spectra show two stars of similar mass, and their velocities repeat every {{LINE.period_d|.4f}} d.
+
+## Methods
+**Velocities.** {{V.n}} APOGEE pairs, first fitted with circles and Gaia's orbit with a free signed amplitude.
+
+**Three-body fit.** REBOUND integrates three stars and is compared with {{TT.SPOC.n}} eclipse times, the velocities and Gaia's published period, eccentricity, inclination, phase and orbit size. The inner orbit starts as a circle; the outer argument of periastron of star C is fixed at 248.50° (matching the velocities' resolution of the 180° astrometric ambiguity). Gaia's single measurements were not refitted.
+
+**The chain has not converged.** Half of the 48 walkers started with both orbits turning the same way (prograde), half with opposite senses (retrograde). R-hat is {{PRO.kept.max_rhat|.2f}} and {{RET.kept.max_rhat|.2f}} (limit 1.05), the length {{PRO.kept.min_steps_per_tau|.1f}} and {{RET.kept.min_steps_per_tau|.1f}} autocorrelation times (limit 50). All intervals below are provisional and conditional on the model.
+
+## Results
+| | Prograde | Retrograde | Both, equal weight |
+|---|---|---|---|
+| Star A (M☉) | {{q('ma',3,'prograde')}} | {{q('ma',3,'retrograde')}} | {{q('ma',3)}} |
+| Star B (M☉) | {{q('mb',3,'prograde')}} | {{q('mb',3,'retrograde')}} | {{q('mb',3)}} |
+| Star C (M☉) | {{q('mc',3,'prograde')}} | {{q('mc',3,'retrograde')}} | {{q('mc',3)}} |
+| Outer period, starting value (d) | {{q('po',2,'prograde')}} | {{q('po',2,'retrograde')}} | {{q('po',2)}} |
+| Eccentricity | {{q('ecc',3,'prograde')}} | {{q('ecc',3,'retrograde')}} | {{q('ecc',3)}} |
+
+![Velocities of the pair and forecast](assets/tic-190885165-triple/velocities.webp)
+
+**The pair matches Gaia's orbit in size and phase.** Fitting Gaia's orbit with a free signed amplitude cuts the velocity scatter from {{V.rms_without|.2f}} to {{V.rms_with|.2f}} km/s and gives {{V.K_pair|.2f}} ± {{V.K_pair_err|.2f}} km/s — close in size to the {{V.K_pair_from_gaia|.2f}} km/s expected for a dark third body, with the negative sign settling Gaia's 180° astrometric node ambiguity (assigning 248.50° to star C rather than the light centre).
+
+**A simple estimate agrees.** Without the three-body fit, star C has {{R.third_star_without_fit.from_light_centre_if_dark|.3f}} M☉ (Gaia, if dark) or {{R.third_star_without_fit.from_velocities|.3f}} M☉ (velocities), above the hydrogen-burning limit of about 0.075 M☉.
+
+![Folded eclipses and eclipse times](assets/tic-190885165-triple/eclipses.webp)
+
+**The eclipse times do not show the third star by themselves.** Gaia's orbit lowers their scatter only from {{TT.SPOC.rms_without|.2f}} to {{TT.SPOC.rms_with|.2f}} min.
+
+![The chain and what it gives](assets/tic-190885165-triple/chain.webp)
+
+**Stable in our test.** {{S.draws}} draws, followed for {{S.years|,}} years as point masses, all stay bound with hardly changing sizes.
+
+## Limits
+- **The intervals may be too narrow.** The range of star C's mass was still growing at the end of the chain.
+- **The outer period needs care.** The fitted value is that of the first moment; the integrated orbit repeats every {{PC.mean_period_d.median|.2f}} d on average. The fit compared the first with Gaia's average period. A rough correction gives an average of {{rng(RW.mean_period_d,2)}} d, leaves star C at {{RW.mc.median|.3f}} M☉ and moves the dates below by about {{HIGH2.shift_d|.0f}} days.
+- **Few velocity dates.** Two seasons carry the test; {{100*V.phases_as_good|.0f}}% of random outer phases would fit as well.
+- **The tilt between the orbits is not measured.** The chain only searched near 0° and 180°. {{tilt_text_short}}
+- Eclipse visibility rests on an assumed sum of radii. Spots and blended lines are not modelled.
+
+## Next test
+The pair as a whole should move from {{rng(HIGH.velocity,1)}} km/s around {{HIGH.date}} ({{days(HIGH)}} d) to {{rng(LOW.velocity,1)}} km/s around {{LOW.date}} ({{days(LOW)}} d). With the corrected period the dates are {{HIGH2.date}} and {{LOW2.date}}. **A few spectra near these dates would test the triple.** Eclipse times would need about {{FC.half_width68_min[1]|.1f}} min precision: the predicted wave is only {{FC.wiggle_min|.1f}} min high. Daily and eclipse forecasts are in the files.
