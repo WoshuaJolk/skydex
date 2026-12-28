@@ -1,0 +1,55 @@
+{
+ "note": "Facts entered by hand from public archives and searches; everything else in the documents comes from the other files.",
+ "fold_amplitude_min": 8.25,
+ "chance_margin": 4,
+ "run_minutes": 24,
+ "star": {
+  "source": "Gaia DR4 gaia_source, 2MASS and AllWISE, queried 2026-12-28",
+  "ra_deg": 14.461082929,
+  "dec_deg": -6.032707783,
+  "pm_ra_mas_yr": -30.734,
+  "pm_dec_mas_yr": -25.367,
+  "g": 14.5056,
+  "bp": 15.6186,
+  "rp": 13.4239,
+  "ks": 11.170,
+  "w1": 11.024,
+  "ruwe_dr3": 1.67,
+  "gaia_rotation_period_d": 30.25
+ },
+ "pinsonneault": {
+  "source": "Pinsonneault, Matt, Stassun, Li and Amard (2026-12-18), Zenodo 25397634, Tab1.csv",
+  "rows": 112661,
+  "rotation_period_d": 1.884824,
+  "orbit_period_d": 1317.11,
+  "ecc": 0.5589
+ },
+ "gaia_masses": {
+  "source": "Gaia DR4 nss_masses",
+  "m1": 0.633, "m1_lo": 0.507, "m1_hi": 0.666,
+  "m2_lo": 0.319, "m2_hi": 0.682
+ },
+ "archive_search": {
+  "date": "2026-12-28",
+  "skydex_commit": "9891d55b",
+  "table": [
+   ["Gaia DR4 binary-star tables", "**The outer orbit is published here.** Orbital, 1317.11 d, and OrbitalAlternative, 1317.19 d. No eclipsing-binary entry and no word on an inner pair"],
+   ["Pinsonneault et al. (2026), Zenodo 25397634, Tab1.csv", "**Lists both periods for this star**: 1.8848 d as a rotation period measured with TESS, next to Gaia's orbit of 1317.11 d, e 0.5589. The record gives a table of 112,661 stars and a list of its columns. It says nothing of eclipses, an inner binary, a triple or eclipse timing for this star. We found no paper that goes with it"],
+   ["Skydex main, commit 9891d55b (12:53 UTC), all findings, by TIC, Gaia, 2MASS, UCAC4 and WISE names", "No mention. The same search finds our earlier entry TIC 262605715. No match among pull requests and issues either"],
+   ["SIMBAD (CfA mirror), by position, 72″ around the star", "No object. Searches by name failed: the server timed out"],
+   ["AAVSO VSX", "Listed as a rotating variable, without a period. Not as an eclipsing binary"],
+   ["Gaia DR4 variability", "Solar-like variable, rotation period 30.25 d"],
+   ["Gaia DR3", "RUWE 1.67 and an acceleration solution: a companion was already suspected from the star's motion"],
+   ["ExoFOP-TESS", "No TOI, no community candidate, no observations or files"],
+   ["VizieR (CfA mirror), by position", "83 tables, none of them a list of eclipsing binaries or triples"],
+   ["DataCite, OpenAlex and arXiv metadata by five names", "Nothing"],
+   ["Zenodo, by name", "Nothing on this star (one unrelated record happens to have the number 24185359)"],
+   ["Zenodo, files inside the catalogues of triples and eclipse timing: Boubée 25597508 and 25456684; Roberts 25704329, 25668010 and 25623996; Kadlec 25662272; Stasiulis 25652004; Dufoing 25507298; 25149326, 25307447, 25244484, 24946743 and 24817706", "No mention. One archive of 25149326 was too large to be read"],
+   ["Zenodo, files inside about 260 recent records on Gaia DR4, TESS and binaries", "Only 25397634, above. Files over 40 MB were not read"],
+   ["Pate, Zenodo 25662858 (version 1.4.0)", "**Could not be checked: under embargo until 2030-12-17.** The public description says that TESS eclipse times were compared with the Gaia DR4 orbits of 3,155 eclipsing binaries and follow them in 207 stars, which are not named there. This star could be among them"],
+   ["arXiv full texts, 120 papers on triples, eclipse timing and Gaia DR4 binaries", "All read by machine, no mention"],
+   ["GitHub code search by Gaia and 2MASS names, and 273 public projects", "Nothing"],
+   ["Not checked", "The files of Pate (embargo), ADS full text, SIMBAD by name, tables that the VizieR mirror does not serve"]
+  ]
+ }
+}

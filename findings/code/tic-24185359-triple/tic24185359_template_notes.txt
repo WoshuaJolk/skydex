@@ -1,0 +1,131 @@
+# TIC 24185359: full tables
+
+Companion to `findings/tic-24185359-triple.md`. `verify_24185359.py` compares the printed numbers with the tables in this folder and recomputes the main ones.
+
+Author: Saurabh Prakash, Independent Researcher (@lightninGod100). Date: 2026-12-28.
+
+**In short.** The {{P_IN|.4f}} d eclipses run early and late as expected if the eclipsing pair is the fainter member of the {{gaia.period|,.1f}} d orbit that Gaia DR4 published for this star. The joint fit gives a pair of {{pm('m_a_msun',3)}} and {{pm('m_b_msun',3)}} M☉ and a single star of {{pm('m1_msun',3)}} M☉. The masses assume three normal dwarfs.
+
+Names used here: **star 1** is the single star. **Stars a and b** are the pair; a is hidden at even eclipse numbers, b at odd ones.
+
+## 1. Prior art, checked {{X.archive_search.date}}
+
+{{t_prior()}}
+
+What was known, and by whom:
+- **The outer orbit** is Gaia DR4's: {{gaia.period|,.2f}} ± {{gaia.period_error|.2f}} d, e = {{gaia.eccentricity|.4f}} ± {{gaia.eccentricity_error|.4f}}, inclination {{gaia.inclination|.2f}} ± {{gaia.inclination_error|.2f}}°, light-centre orbit {{gaia.semi_major_axis|.3f}} ± {{gaia.semi_major_axis_error|.3f}} mas, significance {{gaia.significance|.1f}} (OrbitalAlternative). Its Orbital solution has {{nss.period['Orbital']|,.2f}} ± {{nss.period_error['Orbital']|.2f}} d and e = {{nss.eccentricity['Orbital']|.4f}} ± {{nss.eccentricity_error['Orbital']|.4f}}.
+- **The short period** was in print as a rotation period: {{X.pinsonneault.rotation_period_d|.4f}} d in Pinsonneault et al. (2026, Zenodo 25397634), in the same row as Gaia's orbit. It lies {{light_ratio_period|.2f}}% below our eclipse period, so it probably comes from the eclipses. Gaia's own rotation period is {{X.star.gaia_rotation_period_d|.2f}} d.
+- **Masses:** Gaia DR4 gives {{X.gaia_masses.m1|.3f}} M☉ ({{X.gaia_masses.m1_lo|.3f}} to {{X.gaia_masses.m1_hi|.3f}}) for the brighter star and {{X.gaia_masses.m2_lo|.3f}} to {{X.gaia_masses.m2_hi|.3f}} M☉ for its companion, taken as one body.
+
+What we add, as far as we could check: the short period as an eclipsing pair, the eclipse times that tie it to Gaia's orbit, the joint fit and the forecast. We found no earlier triple or eclipse-timing analysis. That is not proof that none exists: the files of Pate's survey, which makes the same kind of test, are under embargo.
+
+## 2. Data
+
+{{t_sectors()}}
+
+- {{T.n_eclipses}} eclipses, combined into {{T.n}} mean times: even and odd eclipses apart, two to four time slices per sector, {{ROWS.n.min()}} to {{ROWS.n.max()}} eclipses in each mean time. The fit adds {{fit.TIME_FLOOR|.2f}} min to each error in quadrature.
+- Gaia: {{K.astrometry.n}} transits of epoch astrometry, from {{day(transits.btjd.min())}} to {{day(transits.btjd.max())}}.
+- The star: G {{X.star.g|.2f}}, BP {{X.star.bp|.2f}}, RP {{X.star.rp|.2f}}, Ks {{X.star.ks|.3f}}, W1 {{X.star.w1|.3f}}; proper motion {{X.star.pm_ra_mas_yr|.2f}} and {{format(X.star.pm_dec_mas_yr, '.2f').replace('-', '−')}} mas/yr; RUWE {{X.star.ruwe_dr3|.2f}} in Gaia DR3.
+- Offsets of the lost light come from difference images (one TESS pixel is 21″). They are at most {{max(K.offsets_arcsec.values())|.1f}}″; the mean of the four sectors is {{mean_offset|.1f}}″ from our star. A hidden unrelated pair within that distance cannot be ruled out by images alone, but its eclipses would have no reason to follow Gaia's orbit.
+- No other eclipse at half the period: a search at {{T.eclipse_spacing_d|.4f}} d spacing gives {{K.half_period.depth_ppm|.0f}} ± {{K.half_period.scatter_ppm|.0f}} parts per million halfway between the dips. Even and odd dips differ in depth (section 8), so we take the orbit to be {{P_IN|.4f}} d with two eclipses, not {{T.eclipse_spacing_d|.4f}} d with one.
+
+## 3. Model and assumptions
+- **Times:** a constant period, plus the light-travel delay, plus the direct pull of star 1 on the pair (quadrupole order).
+- **Astrometry:** position, motion, parallax and the orbit of the light centre. How far the light centre moves depends on the masses and on the pair's share of the G light, which the model computes from the masses.
+- **Eclipses:** two limb-darkened spheres on a circular orbit, fitted to four folded profiles.
+- **Light:** Ks from Mann et al. (2019), colours from Pecaut & Mamajek (2013). Allowed scatter: {{fit.BRIGHTNESS_SCATTER|.2f}} mag in all bands, {{fit.COLOUR_SCATTER|.2f}} mag more in the optical, {{100*fit.RADIUS_SCATTER|.0f}}% in the radii.
+- **Assumed:** all three stars are normal dwarfs; the inner orbit is a circle; its inclination does not change. The third-light share is therefore a model result, not a measurement.
+- {{D.n_dim}} sampled parameters. The ephemeris and Gaia's position and motion are solved analytically.
+- **Data used twice.** The folded profiles were corrected with an earlier light-travel orbit (semi-amplitude {{X.fold_amplitude_min|.2f}} min) before the fit. The errors of the profiles are multiplied by 1.2. The effect of a slightly different correction on the masses was not tested.
+
+## 4. Convergence
+
+`converged: {{str(D.converged).lower()}}`, by the limits of the script: split R-hat below {{D.limits.max_rhat}} and at least {{D.limits.min_steps_per_tau}} autocorrelation times.
+
+{{t_convergence()}}
+
+- {{D.n_walkers}} walkers, {{sampler_steps|,d}} steps, every tenth stored; {{D.discard}} stored steps dropped, {{D.n_steps}} kept. That is {{D.n_steps/D.max_tau_int|.0f}} of the longest autocorrelation times.
+- The largest R-hat, {{D.max_rhat|.4f}}, meets our limit but not the stricter target of 1.01 used in much recent work.
+- The full chain is not included. `tic24185359_chain_moments.csv` (means and variances of each half walker) and `tic24185359_chain_autocorrelation.csv` let you rebuild this table.
+
+## 5. Posterior
+
+{{t_posterior()}}
+
+- Best point: χ² {{G.chi2_at_best|.1f}} for the {{T.n}} times and {{K.astrometry.chi2_best_joint|.1f}} for the {{K.astrometry.n}} transits. Without any orbit the transits give {{K.astrometry.chi2_no_orbit|,.0f}}.
+- **Masses of a and b:** their sum is known better than either one. In {{100*G.share_b_heavier|.0f}}% of the draws star b is the heavier. The mass ratio runs into its prior limit (q ≤ 1.15) in {{100*G.q_at_limit_share|.0f}}% of the draws.
+- **The direct pull of star 1 is not detected.** Leaving it out at the best point changes χ² of the times only from {{G.chi2_at_best|.2f}} to {{G.ltt_only_chi2_at_best|.2f}}.
+
+## 6. What do the eclipse times show?
+
+**With Gaia's orbit held fixed**, only the size and sign of the delay are fitted.
+- χ² falls from {{T.chi2_constant|.1f}} (constant period) to {{T.chi2_gaia_orbit|.1f}} for {{T.n}} times. A steadily changing period gives {{T.chi2_quadratic|.1f}}.
+- The size is {{abs(T.amplitude)|.2f}} ± {{T.amplitude_err|.2f}} min. Gaia's astrometry alone cannot tell which node is ascending, so the sign is not predicted; the eclipse times choose it. That the light centre follows the single star comes from the masses and magnitudes (table below).
+- Gaia's orbit and the four magnitudes alone predict {{rng(K.predicted_amplitude,1)}} min (95%: {{K.predicted_amplitude.lo95|.1f}} to {{K.predicted_amplitude.hi95|.1f}}), without any eclipse time. This is a rough estimate from about {{K.predicted_amplitude.effective_samples|.0f}} effective samples.
+- Even and odd eclipses shift together: they differ by {{T.odd_minus_even_min[0]|.2f}} ± {{T.odd_minus_even_min[1]|.2f}} min once the orbit is removed.
+- Each sector left out in turn:
+
+{{t_drop()}}
+
+**How strong is this?**
+- **There are only four dates.** After a constant period is fitted, they leave two independent numbers. If each sector gets its own free offset, Gaia's orbit improves χ² by only {{T.gain_with_free_sector_offsets|.1f}}: all the evidence lies between the sectors, none within them.
+- **Chance rate.** We drew {{K.chance.n|,d}} random orbits with Gaia's period, eccentricity from 0 to 0.8 and random orientation and phase. {{100*K.chance.as_good|.1f}}% fit the times at least as well as Gaia's orbit, {{100*K.chance.within_4|.0f}}% come within Δχ² = {{X.chance_margin}}, and **{{100*K.chance.within_4_and_amplitude_7p5_to_10p3|.1f}}% do so with an amplitude between 7.5 and 10.3 minutes**, about what the predicted size allows.
+- **The times do not find the period.** For periods from 300 to 5000 d, {{K.periods.within_4}} of {{K.periods.n}} trial values fit within Δχ² = {{X.chance_margin}} of Gaia's orbit. The outer period and eccentricity come from Gaia; our joint fit barely changes them.
+
+**Other explanations.** We asked how well normal dwarfs can match the four magnitudes, the size of the light centre's orbit and the size of the delay together:
+
+{{t_explanations()}}
+
+So one normal dwarf as companion does not work, and neither does a pair that outshines star 1. The test assumes normal dwarfs; it says nothing about white dwarfs or other unusual stars.
+
+## 7. Other surveys
+{{S.points}} points from WISE, ZTF, PTF and ASAS-SN, compared with the eclipse shape from TESS at the depths of the best joint fit. 2% of the points may be outliers.
+
+{{t_surveys()}}
+
+- Together they prefer Gaia's orbit over a constant period by **Δχ² = {{S.orbit_over_constant|.1f}}**, over the orbit with the opposite sign by {{S.orbit_over_reversed|.1f}}, and eclipses over none by {{S.eclipses_over_none|.1f}}.
+- With the amplitude free they give {{S.best_amplitude|.0f}} min (68%: {{S.amplitude_68[0]|.1f}} to {{S.amplitude_68[1]|.0f}}; 95%: {{S.amplitude_95[0]|.0f}} to {{S.amplitude_95[1]|.0f}}, the end of the scan). This is higher than the TESS value but agrees at the 95% level.
+- **Support, not proof.** Most of the gain comes from a few points in WISE and ZTF. ASAS-SN sees no eclipse at all; it is too noisy. Gaia's own photometry has only {{S.by_survey['Gaia-G'].in_eclipse}} points in eclipse, deeper than the model, and is left out of the sums.
+
+## 8. Eclipse depths change, and the fit does not explain it
+
+{{t_depths()}}
+
+- One depth for even and one for odd eclipses gives χ² = {{H.constant.chi2|.0f}} for {{T.n}} values; a common trend of {{H.trend.values_pct[2]|.3f}} ± {{H.trend.errors_pct[2]|.3f}} percentage points per year still gives {{H.trend.chi2|.0f}}. The depths scatter more than their errors.
+- Even eclipses are deeper by {{H.constant.even_minus_odd_pct|.2f}} ± {{H.constant.even_minus_odd_err_pct|.2f}} percentage points on average, with formal errors. Because of the scatter, do not lean on that number alone.
+- The fit keeps the inclination fixed and uses profiles averaged over sectors. Spots, imperfect correction for scattered light, or a slowly turning orbit could all change the depths. We have not tested which. The masses and radii of the pair could be affected.
+
+## 9. Tilt and stability
+- The eclipses do not tell the sense of the inner orbit. Geometry alone (inner inclination near {{com.i_in_deg.median|.0f}}° or its mirror image, outer {{com.i_out_deg.median|.0f}}°) limits the tilt between the orbits to **{{G.smallest_tilt_deg|.1f}}° to {{G.largest_tilt_deg|.1f}}°**, with a 95% lower limit of {{G.smallest_tilt_lo95_deg|.1f}}°. So the two orbits do not lie in one plane. Within that range the tilt is not measured.
+- The run's summary file prints a tilt of {{com.mutual_inc_deg.median|.0f}}° with a 95% range of {{com.mutual_inc_deg.lo95|.0f}} to {{com.mutual_inc_deg.hi95|.0f}}°. **Do not use it:** it covers one sense of rotation only, and the median reflects the prior, not the data.
+- The outer orbit is {{G.size_ratio.median|.0f}} times wider than the inner one, {{G.mardling_aarseth_ratio|.1f}} times the limit of Mardling & Aarseth (2001) for stability (smallest among the draws: {{G.mardling_aarseth_ratio_min|.1f}}). We made no direct integration. At tilts near a right angle the third star could stretch the inner orbit; whether tides prevent that was not tested.
+
+## 10. Forecast
+Star 1 is closest to the pair at BJD {{2457000+F.periastron_btjd.median|.1f}} ({{tp_error(1)}} d), {{F.periastron_utc[:10]}}. Against a constant period the eclipses are earliest around {{F.from_utc}} and then slip later by {{rng(F.change_min,1)}} min until {{F.to_utc}}.
+
+{{t_forecasts()}}
+
+- `tic24185359_forecast.csv` has every eclipse from December 2026 to March 2028, then every fiftieth.
+- UTC and BJD are both barycentric; an observer on Earth sees the eclipse up to 8 minutes earlier or later. Add the offset to the constant-period time.
+- "Constant period" is the straight line through all TESS times: BJD {{EPHEMERIS_T0|.5f}} + {{LINE_SPACING|.8f}} d × cycle. Four dates on a long orbit tilt that line a little: once the delay is removed, the spacing is {{T.eclipse_spacing_d|.8f}} d.
+- **The run's own forecast has error bars that are too small.** It left out the uncertainty of the ephemeris, so its ranges are too narrow by factors of {{F.run_errors_too_small_by['2000']|.1f}}, {{F.run_errors_too_small_by['2600']|.1f}} and {{F.run_errors_too_small_by['3200']|.1f}} at cycles {{2000}}, {{2600}} and {{3200}}. The table above includes it. The run's version is kept as `tic24185359_forecast_of_run.csv` for comparison only.
+
+**Spectra** would settle the masses: stars a and b should move at about {{com.K_in_kms.median|.0f}} km/s on average over {{P_IN|.2f}} days, star 1 at {{pm('K1_out_kms',1)}} km/s over the outer orbit. Gaia's velocities were not used: of {{K.gaia_velocities.epochs}} epochs {{K.gaia_velocities.valid}} are valid, with a median signal-to-noise of {{K.gaia_velocities.median_snr|.1f}} over all epochs and typical errors of {{K.gaia_velocities.median_error_valid|.0f}} km/s; those valid points scatter by tens of km/s in both directions and fit neither a constant velocity nor the predicted outer orbit well, consistent with noise at this signal-to-noise.
+
+## 11. Running the fit again, limits of this package
+`tic24185359_fit_triple.py` runs on its own. It reads `tess_times.json`, `gaia_transits.csv`, `fold.csv` and `dwarf_sequence.csv` from its own folder, from a subfolder `inputs`, or from the folder given with `--inputs`, with or without the prefix `tic24185359_`. The published run used:
+
+`{{run_command}}`
+
+- Pinned packages of the run: `emcee==3.1.6`, `h5py==3.12.1`. It also needs numpy, scipy and pandas, whose versions in the run were not recorded. The checks here ran with Python 3.12, numpy 2.0.2, scipy 1.18.1 and pandas 2.3.3.
+- Results go to `fit_output`, or to the folder given with `--outputs`. The run took about {{X.run_minutes}} minutes. Starting it again with the same folder continues an unfinished run.
+- The model, start values and sampler are those of the published run. A private job runner started that run; its few helper functions are now inside the script.
+- **Not included:** the programs that extracted the light curves, measured the eclipse times and depths, and made the difference images; their results are in the tables. Also not included: the full chain. The two draw files hold the {{len(draws_n)}} draws behind the posterior table.
+
+Limitations in short:
+1. Four dates carry the timing evidence; about {{100*K.chance.within_4_and_amplitude_7p5_to_10p3|.0f}}% of random orbits would match about as well.
+2. The masses rest on three normal dwarfs and on a light share that the model computes, not on spectra.
+3. The changing eclipse depths are not explained.
+4. No direct integration of the orbits, and no test of tides.
+5. R-hat of {{D.max_rhat|.3f}} is above the stricter target of 1.01.
+6. The prior-art search has gaps, listed at the end of the table in section 1. The most relevant is the embargoed survey of Pate.

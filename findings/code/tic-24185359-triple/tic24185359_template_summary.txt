@@ -1,0 +1,185 @@
+---
+id: tic-24185359-triple
+name: "TIC 24185359"
+short_description: "Two red dwarfs eclipse every {{P_IN|.2f}} days; a brighter star on a {{com.P_out_d.median/365.25|.1f}}-year orbit makes them run early and late"
+claim: "Candidate hierarchical triple: the {{P_IN|.4f}} d eclipses of TIC 24185359 in four TESS sectors (2020 to 2025) run early and late as expected if the eclipsing pair is the fainter member of the {{gaia.period|,.0f}} d orbit that Gaia DR4 published for this star. A joint fit, which assumes three normal dwarfs, gives a pair of {{com.m_a_msun.median|.2f}} and {{com.m_b_msun.median|.2f}} solar masses around a single star of {{com.m1_msun.median|.3f}}, with an outer period of {{pm('P_out_d',1)}} d and eccentricity {{pm('ecc_out',3)}}."
+claim_type: link
+status: candidate
+kind: "hierarchical triple star (eclipse timing and astrometry)"
+uat:
+  - "Trinary stars"
+  - "Eclipsing binary stars"
+  - "Eclipsing binary minima timing method"
+  - "M dwarf stars"
+moving: false
+
+discoverer: "Saurabh Prakash (@lightninGod100)"
+discovered_date: "2026-12-28"
+
+viewer: data-plot
+
+images:
+  cutout: null
+  cutout_label: null
+  fov_arcsec: 60
+  survey: auto
+  blink_surveys: ["dss2", "ps1"]
+  scale_label: null
+  figure: findings/assets/tic-24185359-triple/etv_fit.webp
+  figure_caption: "Top: eclipse times against a constant period, with the joint fit and the forecast. Middle: each sector enlarged. Bottom: what the fit leaves over."
+
+coords:
+  ra_deg: {{X.star.ra_deg|.7f}}
+  dec_deg: {{format(X.star.dec_deg, '.7f')}}
+  epoch_mjd: 57936.375
+
+identifiers:
+  - "TIC 24185359"
+  - "Gaia DR4 2524486363891919616"
+  - "Gaia DR3 2524486363891919616"
+  - "2MASS J00575068-0601571"
+  - "UCAC4 420-001184"
+  - "WISE J005750.66-060157.5"
+
+summary_rows:
+  - label: status
+    value: "Known outer orbit; the eclipses fit it as the inner pair of a triple"
+    dim: "no spectra that separate the stars yet; masses rest on relations for normal dwarfs"
+  - label: inner pair
+    value: "{{P_IN|.4f}} d · {{com.m_a_msun.median|.2f}} + {{com.m_b_msun.median|.2f}} M☉"
+    dim: "{{T.n_eclipses}} eclipses combined into {{T.n}} times · {{len(SECTORS)}} TESS sectors, 2020 to 2025"
+  - label: outer orbit
+    value: "{{pm('P_out_d',1)}} d · e = {{pm('ecc_out',3)}}"
+    dim: "joint fit; Gaia DR4 alone {{gaia.period|.1f}} ± {{gaia.period_error|.1f}} d (e = {{gaia.eccentricity|.3f}} ± {{gaia.eccentricity_error|.3f}})"
+  - label: single star
+    value: "{{pm('m1_msun',3)}} M☉, about {{100-100*com.light_pair_G.median|.0f}}% of the light"
+    dim: "distance {{1000/com.parallax_mas.median|.1f}} pc"
+  - label: tilt between orbits
+    value: "At least {{G.smallest_tilt_deg|.0f}}°, otherwise not measured"
+    dim: "the two orbits do not lie in one plane"
+  - label: timing
+    value: "χ² {{T.chi2_constant|.0f}} → {{com.chi2_times.median|.0f}} for {{T.n}} times"
+    dim: "constant period → joint fit; about {{100*K.chance.within_4_and_amplitude_7p5_to_10p3|.0f}}% of random orbits would match about as well"
+  - label: next test
+    value: "Single star closest around {{F.periastron_utc[:10]}} ({{tp_error(0)}} d)"
+    dim: "eclipse offset from a constant period: {{off(F.from_cycle)}} min in June 2027, {{off(2900)}} min in March 2028"
+  - label: earlier work
+    value: "Gaia DR4 · Pinsonneault et al. 2026 (Zenodo 25397634)"
+    dim: "outer orbit; both periods in one table, the short one as a rotation period"
+
+viewer_data:
+  export_pill: "Triple star · {{P_IN|.2f}} d eclipsing pair on a {{com.P_out_d.median|,.0f}} d orbit · TESS + Gaia DR4"
+  plot:
+    mode: scatter
+    title: "TIC 24185359: eclipse times against a constant period, 2020 to 2025"
+    x_label: "Time (BJD TDB − 2457000)"
+    y_label: "Eclipse late by (minutes)"
+    y_ref: 0
+    series:
+{{plot()}}
+
+reproduce:
+  command: "python3 findings/code/tic-24185359-triple/verify_24185359.py"
+  files:
+    - path: findings/code/tic-24185359-triple/verify_24185359.py
+      label: "Compares the printed numbers with the tables and recomputes the main results (numpy, scipy, pandas, PyYAML, Pillow)"
+    - path: findings/code/tic-24185359-triple/tic24185359_notes.md
+      label: "Full tables: data, posterior, convergence, timing tests, other surveys, forecast, prior-art search"
+    - path: findings/code/tic-24185359-triple/tic24185359_fit_triple.py
+      label: "The joint fit, runs on its own (command and versions: notes file, section 11)"
+    - path: findings/code/tic-24185359-triple/tic24185359_tess_times.json
+      label: "Eclipse times, errors and depths"
+    - path: findings/code/tic-24185359-triple/tic24185359_gaia_transits.csv
+      label: "Gaia DR4 epoch astrometry, one row per transit"
+    - path: findings/code/tic-24185359-triple/tic24185359_archival_points.csv
+      label: "WISE, ZTF, PTF, ASAS-SN and Gaia photometry"
+    - path: findings/code/tic-24185359-triple/tic24185359_posterior.json
+      label: "Posterior medians and ranges, best point"
+    - path: findings/code/tic-24185359-triple/tic24185359_posterior_draws_1.csv
+      label: "Posterior draws, first half"
+    - path: findings/code/tic-24185359-triple/tic24185359_diagnostics.json
+      label: "Convergence of the chain"
+    - path: findings/code/tic-24185359-triple/tic24185359_forecast.csv
+      label: "Forecast of every eclipse from December 2026 to March 2028"
+    - path: findings/code/tic-24185359-triple/tic24185359_package_checks.py
+      label: "Checks made after the fit: timing tests, chance rate, other surveys, other explanations, tilt, depths"
+  data_inputs: "TESS full-frame images, Sectors 30, 43, 70 and 97 (MAST); Gaia DR4 epoch astrometry and binary-star table (ESA Gaia Archive); 2MASS, AllWISE, NEOWISE, ZTF, PTF and ASAS-SN"
+
+credit:
+  observed_by: "NASA TESS; ESA Gaia; WISE, ZTF, PTF and ASAS-SN"
+  measured_by: "Saurabh Prakash (@lightninGod100); outer orbit first by Gaia DPAC"
+  found_by: "Outer orbit: Gaia DR4 (published December 2026). Short period, listed as a rotation period: Pinsonneault et al. (2026). Eclipse timing, joint fit and forecast: Saurabh Prakash (@lightninGod100)"
+
+data:
+  survey: "TESS; Gaia"
+  release: "TESS Sectors 30, 43, 70, 97; Gaia DR4"
+  usage_rules: "Public MAST and ESA Gaia Archive data"
+
+known_check:
+  date: "2026-12-28"
+  sources:
+    - "Skydex main branch (commit 9891d55b), pull requests and issues"
+    - "SIMBAD (CfA mirror), by position"
+    - "Zenodo and DataCite, including the catalogues of Boubée, Roberts, Kadlec, Stasiulis and Dufoing; arXiv; OpenAlex"
+    - "Gaia DR3 and DR4 binary-star and variability tables"
+    - "VSX, VizieR (CfA mirror), ExoFOP-TESS, GitHub"
+  result: "No earlier triple or eclipse-timing analysis found. The outer orbit is Gaia DR4's. Pinsonneault et al. (2026, Zenodo 25397634) list {{X.pinsonneault.rotation_period_d|.4f}} d as a rotation period next to Gaia's orbit, with no mention of eclipses, an inner binary or timing. Not checked: Pate (Zenodo 25662858, under embargo), which tests eclipse times against Gaia DR4 orbits and might include this star; ADS full text; SIMBAD by name. Details: notes file, section 1."
+
+reported_to: "not yet"
+---
+
+## Plain-language summary
+Two small red stars circle each other every {{P_IN|.2f}} days and cover each other twice per lap. The covers should come like clockwork, but over the years they run up to about ten minutes early or late. The likely reason: the pair swings around a brighter third star every {{com.P_out_d.median/365.25|.1f}} years, so its light has sometimes a shorter and sometimes a longer way to us. Gaia had already seen that long orbit as a wobble on the sky. We add the pair, and with it estimates of all three masses.
+
+## What was known
+**The long orbit is Gaia's discovery, not ours.** Gaia DR4 published {{gaia.period|,.1f}} ± {{gaia.period_error|.1f}} d and e = {{gaia.eccentricity|.3f}} ± {{gaia.eccentricity_error|.3f}}.
+
+**The short period was in print too.** Pinsonneault et al. (2026, Zenodo 25397634) list {{X.pinsonneault.rotation_period_d|.4f}} d for this star, as a rotation period, in the same row as Gaia's orbit. They mention no eclipses, inner binary or timing. We found no earlier triple or eclipse-timing analysis.
+
+## Methods
+**Clocks.** We combined {{T.n_eclipses}} eclipses from {{len(SECTORS)}} TESS sectors into {{T.n}} mean times.
+
+**Model.** One fit describes the times, {{K.astrometry.n}} Gaia transits, the eclipse shapes and four magnitudes. It assumes three normal dwarfs and a circular inner orbit. The chain passed our limits (R-hat {{D.max_rhat|.3f}}, limit {{D.limits.max_rhat}}; length {{D.n_steps/D.max_tau_int|.0f}} autocorrelation times), which are looser than the stricter target of 1.01. Ranges are medians with 68% limits.
+
+## Results
+| | Joint fit | Gaia DR4 alone |
+|---|---|---|
+| Outer period (d) | {{pm('P_out_d',1)}} | {{gaia.period|.1f}} ± {{gaia.period_error|.1f}} |
+| Eccentricity | {{pm('ecc_out',3)}} | {{gaia.eccentricity|.3f}} ± {{gaia.eccentricity_error|.3f}} |
+| Outer inclination (°) | {{pm('i_out_deg',1)}} | {{gaia.inclination|.1f}} ± {{gaia.inclination_error|.1f}} |
+| Single star (M☉) | {{pm('m1_msun',3)}} | n/a |
+| Pair, star a and star b (M☉) | {{pm('m_a_msun',3)}}, {{pm('m_b_msun',3)}} | n/a |
+
+![Eclipse times against a constant period, with the joint fit](assets/tic-24185359-triple/etv_fit.webp)
+
+**The eclipses shift with the shape and size Gaia's orbit predicts** (Gaia's sky orbit does not predict the sign, which the eclipse times select). A constant period gives χ² = {{T.chi2_constant|.0f}} for {{T.n}} times. With Gaia's orbit held fixed and only the size and sign of the delay free, it is {{T.chi2_gaia_orbit|.1f}}. The size, {{abs(T.amplitude)|.1f}} ± {{T.amplitude_err|.1f}} minutes, agrees with what Gaia's orbit and the star's brightness predict without any eclipse ({{rng(K.predicted_amplitude,1)}}).
+
+**Four dates are not many.** About {{100*K.chance.within_4_and_amplitude_7p5_to_10p3|.0f}}% of random orbits with Gaia's period would match the times and the expected size about as well. The period comes from Gaia, not from the eclipses.
+
+**Older surveys agree.** Points from WISE, ZTF, PTF and ASAS-SN prefer Gaia's orbit to a constant period by Δχ² = {{S.orbit_over_constant|.1f}}: support, not proof.
+
+![Gaia's orbit of the light centre, and what the fit gives](assets/tic-24185359-triple/gaia_orbit.webp)
+
+**The right star eclipses.** The lost light lies within {{max(K.offsets_arcsec.values())|.1f}}″ of our star in every sector.
+
+![Folded eclipses, and their depths by sector](assets/tic-24185359-triple/phase_fold.webp)
+
+## Limits
+- **Masses are model results.** Nothing shows the pair's light directly; its {{100*com.light_pair_G.median|.0f}}% share of the G light follows from the masses. Unusual stars or spots would shift them.
+- **The two masses in the pair are poorly separated.** In {{100*G.share_b_heavier|.0f}}% of the draws star b is the heavier one.
+- **The eclipse depths change between sectors** (even ones: {{H.by_sector['43'][0][0]|.2f}} to {{H.by_sector['97'][0][0]|.2f}}%), and the fit does not explain it. Spots or a slowly tipping orbit could.
+- The tilt between the orbits is at least {{G.smallest_tilt_deg|.0f}}°. We did not test long-term stability by integration.
+- No spectrum separates the stars. Gaia's velocities are too faint to help (typical signal-to-noise {{K.gaia_velocities.median_snr|.1f}}).
+
+## Next test
+The single star is closest around {{F.periastron_utc[:10]}} ({{tp_error(0)}} d). From {{F.from_utc}} to {{F.to_utc}} the eclipses should slip by {{rng(F.change_min,1)}} minutes against a constant period. **A few {{100*com.depth_T_even.median|.0f}}% dips timed to 1 to 2 minutes would test this.** Spectra should show the two faint stars moving at about {{com.K_in_kms.median|.0f}} km/s.
+
+| Cycle | UTC, about | Eclipse | Constant period, BJD (TDB) | Offset (min) |
+|---|---|---|---|---|
+{{fc_line(2426)}}
+{{fc_line(2613)}}
+{{fc_line(2720)}}
+{{fc_line(2800)}}
+{{fc_line(2900)}}
+
+Add the offset to the constant-period time. Times are barycentric (on Earth: up to 8 minutes different). All eclipses: forecast file.

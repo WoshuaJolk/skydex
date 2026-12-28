@@ -1,0 +1,67 @@
+start points [(111.8, 0.9), (111.7, -2.18), (111.7, 0.91), (111.6, -2.14), (111.6, 0.94), (111.6, -2.14), (111.5, 0.99), (111.5, -2.1)] 24 s
+step 10 25 s accepted 0.32
+step 2010 96 s accepted 0.13
+step 4010 165 s accepted 0.13
+step 6010 233 s accepted 0.14
+step 8010 301 s accepted 0.13
+step 10010 370 s accepted 0.13
+step 12010 439 s accepted 0.13
+step 14010 507 s accepted 0.13
+step 16010 574 s accepted 0.13
+step 18010 642 s accepted 0.13
+step 20010 710 s accepted 0.13
+step 22010 781 s accepted 0.13
+step 24010 851 s accepted 0.13
+step 26010 919 s accepted 0.13
+step 28010 988 s accepted 0.13
+step 30010 1058 s accepted 0.13
+step 32010 1127 s accepted 0.13
+step 34010 1197 s accepted 0.13
+step 36010 1269 s accepted 0.13
+step 38010 1338 s accepted 0.13
+converged True max R-hat 1.0251032386172796 max tau (saved steps) 36.57857979999739
+P_out_d                1318.1795 -2.6104 +2.5288
+ecc_out                0.5563 -0.0143 +0.0137
+omega_binary_deg       297.2809 -0.9225 +0.9914
+T_peri_btjd            668.2575 -3.3785 +3.3920
+i_out_deg              125.2752 -0.5403 +0.5711
+node_deg               5.1870 -0.6515 +0.6597
+parallax_mas           5.4415 -0.0177 +0.0171
+m1_msun                0.5660 -0.0120 +0.0124
+m_pair_msun            0.5956 -0.0358 +0.0338
+m_a_msun               0.3204 -0.0271 +0.0257
+m_b_msun               0.2774 -0.0395 +0.0312
+m_total_msun           1.1623 -0.0375 +0.0336
+a_out_au               2.4738 -0.0267 +0.0239
+a_phot_mas             4.4788 -0.0765 +0.0776
+R_a_rsun               0.3410 -0.0339 +0.0269
+R_b_rsun               0.2957 -0.0472 +0.0394
+a_in_rsun              5.4045 -0.1104 +0.1003
+i_in_deg               85.9309 -0.2791 +0.4028
+impact_over_Rsum       0.6048 -0.0411 +0.0261
+mutual_inc_deg         87.9191 -41.1582 +46.3425
+ltt_K_min              8.1831 -0.2081 +0.2141
+ltt_semi_range_min     7.9104 -0.1953 +0.2105
+dyn_semi_range_min     0.1848 -0.0654 +0.0722
+light_pair_G           0.1800 -0.0219 +0.0198
+light_pair_T           0.2156 -0.0225 +0.0194
+light_pair_Ks          0.2815 -0.0230 +0.0175
+light_pair_W1          0.2894 -0.0227 +0.0169
+depth_g                0.0106 -0.0012 +0.0013
+depth_r                0.0160 -0.0012 +0.0012
+depth_G                0.0239 -0.0008 +0.0008
+depth_T_even           0.0302 -0.0011 +0.0011
+depth_T_odd            0.0275 -0.0010 +0.0010
+depth_W1               0.0394 -0.0018 +0.0021
+K1_out_kms             10.2820 -0.4355 +0.3924
+K_in_kms               72.4947 -1.4808 +1.3456
+P_in_d                 1.8858 -0.0000 +0.0000
+P_in_fit_offset_min    0.3463 -0.7703 +0.6973
+chi2_times             11.9359 -0.4789 +0.9849
+chi2_astrometry        91.9302 -6.6538 +4.9610
+chi2_eclipses          122.0194 -1.5249 +2.7684
+chi2_mags              1.7328 -0.9749 +1.9933
+app_Ks                 11.1596 -0.0296 +0.0311
+app_G                  14.4476 -0.0669 +0.0680
+app_RP                 13.4456 -0.0539 +0.0543
+app_W1                 11.0268 -0.0292 +0.0302
