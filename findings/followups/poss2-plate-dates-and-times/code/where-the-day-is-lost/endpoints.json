@@ -1,0 +1,1537 @@
+{
+ "SF00956": {
+  "candidates": 11,
+  "exposure_min": 60.0,
+  "ref_ut": "1986-11-27T10:51:56",
+  "series": "placeholder",
+  "trails": [
+   [
+    "117 Lomia",
+    -10.7,
+    67.3
+   ],
+   [
+    "4358 Lynn",
+    5.3,
+    63.3
+   ],
+   [
+    "9796 Robotti",
+    -279.2,
+    -249.2
+   ]
+  ]
+ },
+ "SF01116": {
+  "candidates": 10,
+  "exposure_min": 70.0,
+  "ref_ut": "1987-04-01T03:48:24",
+  "series": "placeholder",
+  "trails": [
+   [
+    "3895 Earhart",
+    -1.5,
+    70.0
+   ],
+   [
+    "560 Delila",
+    -6.5,
+    77.0
+   ],
+   [
+    "493 Griseldis",
+    1.0,
+    72.5
+   ],
+   [
+    "2912 Lapalma",
+    -0.5,
+    79.5
+   ],
+   [
+    "2768 Gorky",
+    -1.0,
+    74.5
+   ],
+   [
+    "1948 Kampala",
+    -3.5,
+    69.5
+   ],
+   [
+    "2792 Ponomarev",
+    -1.5,
+    69.5
+   ],
+   [
+    "47223",
+    -1.5,
+    72.5
+   ],
+   [
+    "3592 Nedbal",
+    0.5,
+    70.5
+   ]
+  ]
+ },
+ "SF01181": {
+  "candidates": 8,
+  "exposure_min": 70.0,
+  "ref_ut": "1987-04-27T03:46:09",
+  "series": "placeholder",
+  "trails": [
+   [
+    "182 Elsa",
+    -9.0,
+    79.5
+   ],
+   [
+    "1680 Per Brahe",
+    -2.0,
+    70.0
+   ],
+   [
+    "1125 China",
+    -0.5,
+    66.0
+   ],
+   [
+    "4302 Markeev",
+    -1.5,
+    69.5
+   ],
+   [
+    "2243 Lonnrot",
+    2.0,
+    71.5
+   ],
+   [
+    "4403 Kuniharu",
+    -2.0,
+    68.0
+   ]
+  ]
+ },
+ "SF02090": {
+  "candidates": 9,
+  "exposure_min": 90.0,
+  "ref_ut": "1988-08-19T10:05",
+  "series": "late",
+  "trails": [
+   [
+    "470 Kilia",
+    -7.5,
+    98.0
+   ],
+   [
+    "2819 Ensor",
+    1.0,
+    91.5
+   ],
+   [
+    "1225 Ariane",
+    4.5,
+    97.5
+   ],
+   [
+    "3054 Strugatskia",
+    4.5,
+    103.0
+   ],
+   [
+    "3295 Murakami",
+    0.0,
+    92.0
+   ],
+   [
+    "2125 Karl-Ontjes",
+    5.5,
+    93.5
+   ],
+   [
+    "802 Epyaxa",
+    2.5,
+    89.0
+   ],
+   [
+    "14497",
+    2.0,
+    90.5
+   ],
+   [
+    "24560",
+    3.5,
+    92.0
+   ]
+  ]
+ },
+ "SF02243": {
+  "candidates": 8,
+  "exposure_min": 80.0,
+  "ref_ut": "1988-12-11T04:48",
+  "series": "clock",
+  "trails": [
+   [
+    "397 Vienna",
+    -3.5,
+    82.5
+   ],
+   [
+    "432 Pythia",
+    -1.5,
+    82.5
+   ],
+   [
+    "2068 Dangreen",
+    -1.5,
+    79.5
+   ],
+   [
+    "2660 Wasserman",
+    -0.5,
+    80.0
+   ],
+   [
+    "4044 Erikhog",
+    -1.0,
+    81.0
+   ],
+   [
+    "7568",
+    -2.0,
+    80.0
+   ]
+  ]
+ },
+ "SF02252": {
+  "candidates": 8,
+  "exposure_min": 80.0,
+  "ref_ut": "1988-12-13T04:40",
+  "series": "clock",
+  "trails": [
+   [
+    "1844 Susilva",
+    11.5,
+    91.0
+   ],
+   [
+    "1776 Kuiper",
+    12.5,
+    89.5
+   ],
+   [
+    "4115 Peternorton",
+    9.5,
+    90.5
+   ]
+  ]
+ },
+ "SF02361": {
+  "candidates": 8,
+  "exposure_min": 80.0,
+  "ref_ut": "1989-04-04T05:17",
+  "series": "clock",
+  "trails": [
+   [
+    "442 Eichsfeldia",
+    -3.0,
+    81.0
+   ],
+   [
+    "18710",
+    -1.5,
+    79.5
+   ],
+   [
+    "6140 Kubokawa",
+    -5.0,
+    35.0
+   ]
+  ]
+ },
+ "SF02382": {
+  "candidates": 8,
+  "exposure_min": 70.0,
+  "ref_ut": "1989-04-09T08:04",
+  "series": "clock",
+  "trails": [
+   [
+    "1069 Planckia",
+    -3.0,
+    70.0
+   ],
+   [
+    "10551 Goteborg",
+    -0.5,
+    70.0
+   ],
+   [
+    "6552 Higginson",
+    -1.5,
+    69.5
+   ],
+   [
+    "11555",
+    -1.0,
+    67.5
+   ]
+  ]
+ },
+ "SF02385": {
+  "candidates": 8,
+  "exposure_min": 85.0,
+  "ref_ut": "1989-04-10T07:20",
+  "series": "clock",
+  "trails": [
+   [
+    "850 Altona",
+    -2.5,
+    85.5
+   ],
+   [
+    "20021 Kevinkell",
+    -1.5,
+    84.0
+   ]
+  ]
+ },
+ "SF02866": {
+  "candidates": 3,
+  "exposure_min": 70.0,
+  "ref_ut": "1989-10-29T09:15",
+  "series": "clock",
+  "trails": [
+   [
+    "709 Fringilla",
+    28.0,
+    110.5
+   ]
+  ]
+ },
+ "SF02904": {
+  "candidates": 8,
+  "exposure_min": 70.0,
+  "ref_ut": "1989-11-07T08:00",
+  "series": "clock",
+  "trails": [
+   [
+    "1283 Komsomolia",
+    0.0,
+    70.5
+   ],
+   [
+    "1767 Lampland",
+    1.0,
+    69.0
+   ],
+   [
+    "4575 Broman",
+    -0.5,
+    69.5
+   ]
+  ]
+ },
+ "SF02933": {
+  "candidates": 8,
+  "exposure_min": 75.0,
+  "ref_ut": "1989-11-19T04:12",
+  "series": "clock",
+  "trails": []
+ },
+ "SF02936": {
+  "candidates": 5,
+  "exposure_min": 72.0,
+  "ref_ut": "1989-11-22T02:41:51",
+  "series": "placeholder",
+  "trails": [
+   [
+    "7353 Kazuya",
+    1.8,
+    70.8
+   ],
+   [
+    "18153",
+    1.8,
+    69.8
+   ],
+   [
+    "19646",
+    1.8,
+    70.3
+   ],
+   [
+    "31497",
+    4.3,
+    71.8
+   ],
+   [
+    "66201",
+    0.8,
+    66.8
+   ]
+  ]
+ },
+ "SF03068": {
+  "candidates": 3,
+  "exposure_min": 75.0,
+  "ref_ut": "1990-01-30T10:46",
+  "series": "late",
+  "trails": [
+   [
+    "164 Eva",
+    -2.0,
+    75.0
+   ],
+   [
+    "4834 Thoas",
+    -0.5,
+    76.0
+   ]
+  ]
+ },
+ "SF03582": {
+  "candidates": 8,
+  "exposure_min": 85.0,
+  "ref_ut": "1990-09-25T09:52",
+  "series": "clock",
+  "trails": [
+   [
+    "14 Irene",
+    -8.0,
+    92.0
+   ],
+   [
+    "1902 Shaposhnikov",
+    -4.0,
+    87.5
+   ],
+   [
+    "5683 Bifukumonin",
+    -20.0,
+    71.5
+   ],
+   [
+    "4700 Carusi",
+    -7.0,
+    83.0
+   ],
+   [
+    "3096 Bezruc",
+    -0.5,
+    83.0
+   ],
+   [
+    "6290",
+    -3.5,
+    82.0
+   ],
+   [
+    "7012 Hobbes",
+    -3.0,
+    81.5
+   ],
+   [
+    "19190 Morihiroshi",
+    -2.5,
+    81.0
+   ]
+  ]
+ },
+ "SF03701": {
+  "candidates": 8,
+  "exposure_min": 85.0,
+  "ref_ut": "1990-11-18T10:27",
+  "series": "clock",
+  "trails": []
+ },
+ "SF03732": {
+  "candidates": 8,
+  "exposure_min": 90.0,
+  "ref_ut": "1990-12-17T10:33",
+  "series": "clock",
+  "trails": []
+ },
+ "SF03739": {
+  "candidates": 8,
+  "exposure_min": 100.0,
+  "ref_ut": "1990-12-19T02:25",
+  "series": "clock",
+  "trails": [
+   [
+    "972 Cohnia",
+    1.0,
+    103.0
+   ],
+   [
+    "1936 Lugano",
+    -0.5,
+    101.0
+   ]
+  ]
+ },
+ "SF03803": {
+  "candidates": 8,
+  "exposure_min": 75.0,
+  "ref_ut": "1991-02-07T06:38",
+  "series": "clock",
+  "trails": [
+   [
+    "3883 Verbano",
+    -2.0,
+    74.0
+   ],
+   [
+    "17469",
+    -1.5,
+    74.0
+   ],
+   [
+    "5471 Tunguska",
+    -1.5,
+    74.0
+   ]
+  ]
+ },
+ "SF04090": {
+  "candidates": 3,
+  "exposure_min": 80.0,
+  "ref_ut": "1991-07-17T08:13",
+  "series": "clock",
+  "trails": []
+ },
+ "SF04219": {
+  "candidates": 10,
+  "exposure_min": 90.0,
+  "ref_ut": "1991-09-13T10:37",
+  "series": "late",
+  "trails": [
+   [
+    "829 Academia",
+    -3.0,
+    90.5
+   ],
+   [
+    "1700 Zvezdara",
+    2.0,
+    94.0
+   ],
+   [
+    "10711 Pskov",
+    0.5,
+    90.0
+   ],
+   [
+    "2685 Masursky",
+    -3.0,
+    92.0
+   ],
+   [
+    "11734",
+    -0.5,
+    94.0
+   ]
+  ]
+ },
+ "SF05582": {
+  "candidates": 4,
+  "exposure_min": 55.0,
+  "ref_ut": "1993-11-21T09:54",
+  "series": "clock",
+  "trails": [
+   [
+    "10007 Malytheatre",
+    0.0,
+    56.5
+   ]
+  ]
+ },
+ "SF05757": {
+  "candidates": 7,
+  "exposure_min": 55.0,
+  "ref_ut": "1994-05-04T08:17:59",
+  "series": "placeholder",
+  "trails": [
+   [
+    "5959 Shaklan",
+    2.0,
+    56.5
+   ]
+  ]
+ },
+ "SF05765": {
+  "candidates": 8,
+  "exposure_min": 72.0,
+  "ref_ut": "1994-05-13T08:12",
+  "series": "clock",
+  "trails": [
+   [
+    "1575 Winifred",
+    -19.5,
+    51.0
+   ],
+   [
+    "1330 Spiridonia",
+    -20.0,
+    51.5
+   ],
+   [
+    "30401",
+    -20.5,
+    51.0
+   ]
+  ]
+ },
+ "SF06339": {
+  "candidates": 10,
+  "exposure_min": 95.0,
+  "ref_ut": "1995-08-02T09:32",
+  "series": "late",
+  "trails": [
+   [
+    "998 Bodea",
+    0.5,
+    95.0
+   ],
+   [
+    "88161",
+    2.0,
+    96.0
+   ]
+  ]
+ },
+ "SF07095": {
+  "candidates": 10,
+  "exposure_min": 70.0,
+  "ref_ut": "1996-10-17T08:40:07",
+  "series": "placeholder",
+  "trails": [
+   [
+    "55 Pandora",
+    -11.0,
+    85.0
+   ],
+   [
+    "422 Berolina",
+    -0.5,
+    76.5
+   ],
+   [
+    "327 Columbia",
+    -4.0,
+    74.5
+   ],
+   [
+    "3508 Pasternak",
+    8.5,
+    65.0
+   ],
+   [
+    "11872",
+    4.5,
+    67.5
+   ]
+  ]
+ },
+ "SF07793": {
+  "candidates": 6,
+  "exposure_min": 45.0,
+  "ref_ut": "1999-03-14T04:08",
+  "series": "late",
+  "trails": []
+ },
+ "SJ00380": {
+  "candidates": 10,
+  "exposure_min": 75.0,
+  "ref_ut": "1986-03-05T09:17:20",
+  "series": "placeholder",
+  "trails": [
+   [
+    "751 Faina",
+    1.3,
+    77.3
+   ],
+   [
+    "11200",
+    7.3,
+    78.3
+   ],
+   [
+    "23976",
+    2.3,
+    73.8
+   ],
+   [
+    "31546",
+    1.8,
+    74.3
+   ],
+   [
+    "3476 Dongguan",
+    4.3,
+    74.8
+   ],
+   [
+    "31776",
+    1.8,
+    75.8
+   ],
+   [
+    "31202",
+    2.8,
+    74.3
+   ]
+  ]
+ },
+ "SJ01392": {
+  "candidates": 3,
+  "exposure_min": 70.0,
+  "ref_ut": "1987-08-26T06:15",
+  "series": "clock",
+  "trails": []
+ },
+ "SJ02183": {
+  "candidates": 5,
+  "exposure_min": 50.0,
+  "ref_ut": "1988-10-08T05:45",
+  "series": "clock",
+  "trails": [
+   [
+    "143105",
+    -1.5,
+    43.5
+   ]
+  ]
+ },
+ "SJ02674": {
+  "candidates": 8,
+  "exposure_min": 60.0,
+  "ref_ut": "1989-09-02T10:35",
+  "series": "clock",
+  "trails": [
+   [
+    "115 Thyra",
+    -0.5,
+    63.5
+   ],
+   [
+    "804 Hispania",
+    -1.5,
+    62.5
+   ],
+   [
+    "2414 Vibeke",
+    1.0,
+    60.0
+   ],
+   [
+    "14362",
+    0.5,
+    61.0
+   ],
+   [
+    "44506",
+    0.5,
+    60.5
+   ],
+   [
+    "54906",
+    2.5,
+    61.0
+   ]
+  ]
+ },
+ "SJ03115": {
+  "candidates": 9,
+  "exposure_min": 55.0,
+  "ref_ut": "1990-03-19T06:10:39",
+  "series": "placeholder",
+  "trails": [
+   [
+    "907 Rhoda",
+    0.8,
+    58.2
+   ],
+   [
+    "4489 Dracius",
+    -1.2,
+    54.2
+   ],
+   [
+    "5264 Telephus",
+    -1.2,
+    51.8
+   ]
+  ]
+ },
+ "SJ03434": {
+  "candidates": 5,
+  "exposure_min": 80.0,
+  "ref_ut": "1990-08-01T10:03",
+  "series": "late",
+  "trails": [
+   [
+    "983 Gunila",
+    -4.5,
+    81.0
+   ],
+   [
+    "51761",
+    -1.0,
+    79.0
+   ]
+  ]
+ },
+ "SJ03466": {
+  "candidates": 5,
+  "exposure_min": 60.0,
+  "ref_ut": "1990-08-17T06:12",
+  "series": "clock",
+  "trails": [
+   [
+    "8843",
+    -3.0,
+    67.0
+   ]
+  ]
+ },
+ "SJ04237": {
+  "candidates": 10,
+  "exposure_min": 60.0,
+  "ref_ut": "1991-09-16T10:30",
+  "series": "late",
+  "trails": [
+   [
+    "829 Academia",
+    -3.5,
+    65.0
+   ],
+   [
+    "1700 Zvezdara",
+    -1.0,
+    64.5
+   ],
+   [
+    "1325 Inanda",
+    -3.0,
+    62.5
+   ],
+   [
+    "10711 Pskov",
+    -1.0,
+    60.5
+   ],
+   [
+    "9051",
+    1.0,
+    63.5
+   ],
+   [
+    "159927",
+    0.0,
+    60.0
+   ],
+   [
+    "27525 Vartovka",
+    -0.5,
+    58.5
+   ],
+   [
+    "24725",
+    1.0,
+    63.0
+   ]
+  ]
+ },
+ "SJ04759": {
+  "candidates": 10,
+  "exposure_min": 60.0,
+  "ref_ut": "1992-08-27T10:18",
+  "series": "late",
+  "trails": [
+   [
+    "290 Bruna",
+    1.5,
+    61.5
+   ],
+   [
+    "2501 Lohja",
+    -6.0,
+    58.5
+   ],
+   [
+    "2303 Retsina",
+    -3.0,
+    63.5
+   ],
+   [
+    "5360 Rozhdestvenskij",
+    1.5,
+    60.0
+   ],
+   [
+    "32854 Sekitakayuki",
+    6.5,
+    64.5
+   ],
+   [
+    "8616 Fogelquist",
+    0.5,
+    62.5
+   ],
+   [
+    "11657 Antonhajduk",
+    4.5,
+    65.5
+   ],
+   [
+    "8446 Tazieff",
+    4.5,
+    65.0
+   ]
+  ]
+ },
+ "SJ05520": {
+  "candidates": 17,
+  "exposure_min": 45.0,
+  "ref_ut": "1993-10-19T10:12",
+  "series": "late",
+  "trails": [
+   [
+    "1126 Otero",
+    0.5,
+    47.0
+   ],
+   [
+    "11623 Kagekatu",
+    0.5,
+    44.5
+   ]
+  ]
+ },
+ "SJ05537": {
+  "candidates": 8,
+  "exposure_min": 40.0,
+  "ref_ut": "1993-10-23T10:45",
+  "series": "clock",
+  "trails": [
+   [
+    "344 Desiderata",
+    -4.0,
+    45.5
+   ],
+   [
+    "2179 Platzeck",
+    0.0,
+    49.0
+   ],
+   [
+    "49627",
+    0.5,
+    41.0
+   ]
+  ]
+ },
+ "SJ05630": {
+  "candidates": 8,
+  "exposure_min": 40.0,
+  "ref_ut": "1994-01-04T06:06",
+  "series": "clock",
+  "trails": [
+   [
+    "791 Ani",
+    -8.0,
+    33.5
+   ],
+   [
+    "4532 Copland",
+    -7.5,
+    32.0
+   ],
+   [
+    "4932 Texstapa",
+    -7.0,
+    32.0
+   ]
+  ]
+ },
+ "SJ05647": {
+  "candidates": 7,
+  "exposure_min": 60.0,
+  "ref_ut": "1994-01-11T08:07",
+  "series": "clock",
+  "trails": [
+   [
+    "815 Coppelia",
+    -17.5,
+    46.0
+   ]
+  ]
+ },
+ "SJ06170": {
+  "candidates": 5,
+  "exposure_min": 80.0,
+  "ref_ut": "1995-03-27T06:49",
+  "series": "clock",
+  "trails": []
+ },
+ "SJ06332": {
+  "candidates": 8,
+  "exposure_min": 55.0,
+  "ref_ut": "1995-08-01T06:26",
+  "series": "clock",
+  "trails": [
+   [
+    "2920 Automedon",
+    -0.5,
+    54.0
+   ]
+  ]
+ },
+ "SJ06643": {
+  "candidates": 7,
+  "exposure_min": 45.0,
+  "ref_ut": "1996-01-14T02:29",
+  "series": "clock",
+  "trails": [
+   [
+    "4159 Freeman",
+    12.5,
+    61.0
+   ],
+   [
+    "1940 Whipple",
+    14.0,
+    63.5
+   ],
+   [
+    "5262 Brucegoldberg",
+    22.0,
+    62.0
+   ],
+   [
+    "6821 Ranevskaya",
+    15.0,
+    62.5
+   ],
+   [
+    "12429",
+    16.5,
+    59.5
+   ]
+  ]
+ },
+ "SJ06644": {
+  "candidates": 8,
+  "exposure_min": 40.0,
+  "ref_ut": "1996-01-14T03:46",
+  "series": "clock",
+  "trails": [
+   [
+    "664 Judith",
+    14.5,
+    56.0
+   ],
+   [
+    "6136 Gryphon",
+    14.5,
+    56.5
+   ],
+   [
+    "4402 Tsunemori",
+    15.5,
+    57.0
+   ],
+   [
+    "4800 Veveri",
+    15.0,
+    56.5
+   ]
+  ]
+ },
+ "SJ06657": {
+  "candidates": 8,
+  "exposure_min": 45.0,
+  "ref_ut": "1996-02-14T05:27",
+  "series": "clock",
+  "trails": [
+   [
+    "1021 Flammario",
+    -14.0,
+    39.0
+   ],
+   [
+    "560 Delila",
+    -14.5,
+    36.5
+   ],
+   [
+    "1523 Pieksamaki",
+    -11.0,
+    35.5
+   ],
+   [
+    "5080 Oja",
+    -9.5,
+    35.0
+   ],
+   [
+    "1892 Lucienne",
+    -10.0,
+    35.5
+   ],
+   [
+    "4381 Uenohara",
+    -10.0,
+    35.5
+   ],
+   [
+    "5181 SURF",
+    -12.0,
+    34.0
+   ]
+  ]
+ },
+ "SJ06675": {
+  "candidates": 5,
+  "exposure_min": 55.0,
+  "ref_ut": "1996-03-16T09:42",
+  "series": "clock",
+  "trails": [
+   [
+    "53056",
+    0.0,
+    60.5
+   ],
+   [
+    "123558",
+    0.5,
+    58.0
+   ]
+  ]
+ },
+ "SJ07254": {
+  "candidates": 10,
+  "exposure_min": 40.0,
+  "ref_ut": "1997-03-06T04:53:07",
+  "series": "placeholder",
+  "trails": [
+   [
+    "166 Rhodope",
+    -0.7,
+    42.3
+   ],
+   [
+    "1903 Adzhimushkaj",
+    -0.2,
+    41.3
+   ],
+   [
+    "662 Newtonia",
+    0.8,
+    40.3
+   ],
+   [
+    "1689 Floris-Jan",
+    -0.2,
+    40.3
+   ],
+   [
+    "4570 Runcorn",
+    -1.7,
+    39.8
+   ],
+   [
+    "4403 Kuniharu",
+    0.8,
+    41.3
+   ],
+   [
+    "1953 Rupertwildt",
+    0.3,
+    41.3
+   ],
+   [
+    "2884 Reddish",
+    0.3,
+    41.8
+   ]
+  ]
+ },
+ "SJ07546": {
+  "candidates": 8,
+  "exposure_min": 45.0,
+  "ref_ut": "1997-11-06T09:38",
+  "series": "clock",
+  "trails": [
+   [
+    "2509 Chukotka",
+    -19.0,
+    33.0
+   ]
+  ]
+ },
+ "SJ07548": {
+  "candidates": 10,
+  "exposure_min": 40.0,
+  "ref_ut": "1997-11-06T11:47:59",
+  "series": "placeholder",
+  "trails": [
+   [
+    "207 Hedda",
+    -1.0,
+    41.5
+   ],
+   [
+    "567 Eleutheria",
+    -1.5,
+    44.5
+   ],
+   [
+    "2245 Hekatostos",
+    0.0,
+    40.5
+   ],
+   [
+    "5074 Goetzoertel",
+    -2.5,
+    38.5
+   ],
+   [
+    "2996 Bowman",
+    0.5,
+    41.5
+   ]
+  ]
+ },
+ "SN02305": {
+  "candidates": 4,
+  "exposure_min": 85.0,
+  "ref_ut": "1989-02-17T07:00",
+  "series": "clock",
+  "trails": [
+   [
+    "635 Vundtia",
+    -14.5,
+    68.0
+   ],
+   [
+    "1590 Tsiolkovskaja",
+    -15.5,
+    67.0
+   ]
+  ]
+ },
+ "SN04332": {
+  "candidates": 3,
+  "exposure_min": 100.0,
+  "ref_ut": "1991-11-02T08:09",
+  "series": "clock",
+  "trails": []
+ },
+ "SN05286": {
+  "candidates": 1,
+  "exposure_min": 70.0,
+  "ref_ut": "1993-07-12T08:28",
+  "series": "clock",
+  "trails": []
+ },
+ "SN05294": {
+  "candidates": 5,
+  "exposure_min": 75.0,
+  "ref_ut": "1993-07-14T07:47",
+  "series": "clock",
+  "trails": []
+ },
+ "SN05964": {
+  "candidates": 8,
+  "exposure_min": 70.0,
+  "ref_ut": "1994-08-31T08:16",
+  "series": "clock",
+  "trails": [
+   [
+    "168 Sibylla",
+    -3.0,
+    72.5
+   ],
+   [
+    "1906 Naef",
+    0.0,
+    70.0
+   ],
+   [
+    "6074 Bechtereva",
+    -3.0,
+    69.5
+   ],
+   [
+    "3655 Eupraksia",
+    -1.5,
+    70.5
+   ],
+   [
+    "11004 Stenmark",
+    -2.0,
+    72.0
+   ]
+  ]
+ },
+ "SN06401": {
+  "candidates": 8,
+  "exposure_min": 95.0,
+  "ref_ut": "1995-08-30T06:31",
+  "series": "clock",
+  "trails": [
+   [
+    "583 Klotilde",
+    0.0,
+    83.0
+   ],
+   [
+    "1437 Diomedes",
+    0.5,
+    82.5
+   ]
+  ]
+ },
+ "SN06473": {
+  "candidates": 8,
+  "exposure_min": 95.0,
+  "ref_ut": "1995-09-28T07:16",
+  "series": "clock",
+  "trails": [
+   [
+    "1297 Quadea",
+    -1.5,
+    94.0
+   ]
+  ]
+ },
+ "SN06546": {
+  "candidates": 8,
+  "exposure_min": 70.0,
+  "ref_ut": "1995-10-27T02:35",
+  "series": "clock",
+  "trails": [
+   [
+    "43 Ariadne",
+    -8.0,
+    75.0
+   ],
+   [
+    "882 Swetlana",
+    -1.5,
+    71.0
+   ],
+   [
+    "467 Laura",
+    -1.5,
+    67.5
+   ],
+   [
+    "12787 Abetadashi",
+    -9.0,
+    61.5
+   ]
+  ]
+ },
+ "SN06647": {
+  "candidates": 8,
+  "exposure_min": 95.0,
+  "ref_ut": "1996-01-14T07:43",
+  "series": "clock",
+  "trails": [
+   [
+    "5598 Carlmurray",
+    -1.0,
+    94.0
+   ],
+   [
+    "1039 Sonneberga",
+    -0.5,
+    93.5
+   ]
+  ]
+ },
+ "SN06749": {
+  "candidates": 5,
+  "exposure_min": 100.0,
+  "ref_ut": "1996-04-21T04:23",
+  "series": "late",
+  "trails": [
+   [
+    "533 Sara",
+    -0.5,
+    99.5
+   ],
+   [
+    "2371 Dimitrov",
+    4.5,
+    95.0
+   ]
+  ]
+ },
+ "SN07026": {
+  "candidates": 9,
+  "exposure_min": 70.0,
+  "ref_ut": "1996-09-12T08:56",
+  "series": "late",
+  "trails": [
+   [
+    "151 Abundantia",
+    1.0,
+    78.0
+   ],
+   [
+    "518 Halawe",
+    -1.5,
+    71.5
+   ],
+   [
+    "1542 Schalen",
+    -0.5,
+    72.5
+   ]
+  ]
+ },
+ "SN07066": {
+  "candidates": 8,
+  "exposure_min": 75.0,
+  "ref_ut": "1996-10-08T08:55",
+  "series": "clock",
+  "trails": []
+ },
+ "SN07545": {
+  "candidates": 8,
+  "exposure_min": 75.0,
+  "ref_ut": "1997-11-06T07:55",
+  "series": "clock",
+  "trails": []
+ },
+ "SN07809": {
+  "candidates": 8,
+  "exposure_min": 80.0,
+  "ref_ut": "1999-04-04T07:45",
+  "series": "clock",
+  "trails": []
+ },
+ "SN07951": {
+  "candidates": 6,
+  "exposure_min": 75.0,
+  "ref_ut": "2000-05-03T04:43:20",
+  "series": "placeholder",
+  "trails": [
+   [
+    "1140 Crimea",
+    2.1,
+    70.6
+   ],
+   [
+    "1041 Asta",
+    2.6,
+    75.1
+   ]
+  ]
+ },
+ "SN07952": {
+  "candidates": 2,
+  "exposure_min": 67.0,
+  "ref_ut": "2000-05-04T04:21:41",
+  "series": "placeholder",
+  "trails": []
+ },
+ "SN07953": {
+  "candidates": 11,
+  "exposure_min": 75.0,
+  "ref_ut": "2000-05-05T04:37:00",
+  "series": "placeholder",
+  "trails": [
+   [
+    "842 Kerstin",
+    -3.2,
+    68.8
+   ],
+   [
+    "4635 Rimbaud",
+    1.3,
+    73.8
+   ],
+   [
+    "19288 Egami",
+    108.8,
+    149.3
+   ],
+   [
+    "28456",
+    0.8,
+    73.3
+   ]
+  ]
+ },
+ "SN07956": {
+  "candidates": 7,
+  "exposure_min": 60.0,
+  "ref_ut": "2000-05-23T04:26:17",
+  "series": "placeholder",
+  "trails": []
+ },
+ "SN07959": {
+  "candidates": 9,
+  "exposure_min": 75.0,
+  "ref_ut": "2000-06-01T04:31:35",
+  "series": "placeholder",
+  "trails": [
+   [
+    "783 Nora",
+    2.0,
+    74.5
+   ]
+  ]
+ },
+ "SN07960": {
+  "candidates": 8,
+  "exposure_min": 60.0,
+  "ref_ut": "2000-06-02T04:29:14",
+  "series": "placeholder",
+  "trails": [
+   [
+    "67 Asia",
+    -2.5,
+    62.5
+   ],
+   [
+    "126 Velleda",
+    2.0,
+    60.0
+   ],
+   [
+    "1261 Legia",
+    0.0,
+    56.5
+   ]
+  ]
+ },
+ "SN07961": {
+  "candidates": 7,
+  "exposure_min": 65.0,
+  "ref_ut": "2000-06-03T04:27:29",
+  "series": "placeholder",
+  "trails": [
+   [
+    "152 Atala",
+    2.8,
+    67.3
+   ],
+   [
+    "1171 Rusthawelia",
+    0.3,
+    66.3
+   ],
+   [
+    "1275 Cimbria",
+    -2.7,
+    67.3
+   ]
+  ]
+ }
+}

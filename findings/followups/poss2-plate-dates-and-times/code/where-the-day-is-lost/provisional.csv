@@ -1,0 +1,6 @@
+plate,plate_id,region,survey,archive,retrieved_utc_date,dss_raw,parent_start_ut,parent_status,alternative_ut,status,reason
+SF06163,A1CK,XP215,POSSII-F,STScI DSS,2026-12-28,1995-03-26T04:90:00,1995-03-27T04:54,provisional: hour angle disagrees,1995-03-28T04:54,"provisional, excluded",Plate order and hour angle only. The night remains uncertain.
+SJ05647,A13O,XJ313,POSSII-J,STScI DSS,2026-12-28,1994-01-11T08:12:00,1994-01-11T08:07,day from epoch only,1994-01-11T07:51,"provisional, excluded",Only one trail survived the signal screen.
+SJ07546,A2N7,XJ425,POSSII-J,STScI DSS,2026-12-28,1997-11-06T09:63:00,1997-11-06T09:38,day from epoch only,1997-11-06T09:22,"provisional, excluded",Only one trail survived the signal screen.
+SN02305,A426,XI856,POSSII-N,STScI DSS,2026-12-28,1989-02-17T07:00:00,1989-02-17T07:00,day from epoch only,1989-02-17T06:45,"provisional, excluded",Only two trails survived the signal screen.
+SN05286,A0PG,XI886,POSSII-N,STScI DSS,2026-12-28,1993-07-12T08:47:00,1993-07-12T08:28,day from epoch only,1993-07-12T08:58,"provisional, excluded",Possible overlap with SN05285. No qualifying set of trails.
