@@ -30,7 +30,7 @@ def load():
         for s, x in pd.read_csv(f).groupby("transit_id"):
             g = (x.flux.notna() & (x.flux_error > 0) & x.wavelength.between(847, 869)).values
             if s in v.index and g.sum() > 400 and np.isfinite(v.obs_time_rv[s]):
-                t = v.obs_time_rv[s] + v.obs_time_bary_corr[s] / 8.64e13 - 1802.5
+                t = v.obs_time_rv[s] - 1802.5
                 visits.append((t, x.wavelength.values[g], x.flux.values[g], x.flux_error.values[g]))
     tpl = {}
     for f in glob.glob(os.path.join(HERE, "data/templates/*.csv")):
