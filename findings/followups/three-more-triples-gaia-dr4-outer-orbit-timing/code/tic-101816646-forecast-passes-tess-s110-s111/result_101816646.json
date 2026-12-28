@@ -1,0 +1,34 @@
+{
+ "90": {
+  "n": 20,
+  "mean_O_minus_model": 0.36,
+  "mean_O_minus_linear": 3.4,
+  "stat_err": 0.18,
+  "forecast_sd": 1.42,
+  "third_minus_none": 3.04
+ },
+ "99": {
+  "n": 14,
+  "mean_O_minus_model": -0.11,
+  "mean_O_minus_linear": 0.12,
+  "stat_err": 0.24,
+  "forecast_sd": 1.6,
+  "third_minus_none": 0.24
+ },
+ "110": {
+  "n": 19,
+  "mean_O_minus_model": -1.21,
+  "mean_O_minus_linear": 10.87,
+  "stat_err": 0.17,
+  "forecast_sd": 2.47,
+  "third_minus_none": 12.08
+ },
+ "111": {
+  "n": 14,
+  "mean_O_minus_model": -2.61,
+  "mean_O_minus_linear": 10.52,
+  "stat_err": 0.2,
+  "forecast_sd": 2.47,
+  "third_minus_none": 13.13
+ }
+}
