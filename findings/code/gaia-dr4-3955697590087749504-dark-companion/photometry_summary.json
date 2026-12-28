@@ -1,0 +1,101 @@
+{
+  "gaia_epoch_photometry_status": "unavailable:The read operation timed out",
+  "sandf_2011_ebv": {
+    "mean": 0.0194,
+    "std": 0.0006,
+    "a_g_est": 0.0511
+  },
+  "ps1_mean": {
+    "g": 20.8785,
+    "r": 19.6599,
+    "i": 18.2949,
+    "z": 17.6706,
+    "y": 17.3492
+  },
+  "ps1_epoch_photometry_steadiness": {
+    "1": {
+      "n": 11,
+      "med": 20.8732,
+      "mad_sig": 0.0845
+    },
+    "2": {
+      "n": 9,
+      "med": 19.6711,
+      "mad_sig": 0.0373
+    },
+    "3": {
+      "n": 12,
+      "med": 18.2917,
+      "mad_sig": 0.0228
+    },
+    "4": {
+      "n": 10,
+      "med": 17.6563,
+      "mad_sig": 0.0353
+    },
+    "5": {
+      "n": 18,
+      "med": 17.3427,
+      "mad_sig": 0.0439
+    }
+  },
+  "sdss_phot": {
+    "objID": "1237667735047307480",
+    "umag": "23.460",
+    "e_umag": "0.417",
+    "gmag": "21.092",
+    "e_gmag": "0.036",
+    "rmag": "19.691",
+    "e_rmag": "0.020",
+    "imag": "18.299",
+    "e_imag": "0.009",
+    "zmag": "17.515",
+    "e_zmag": "0.015",
+    "rMJD": "53439.3745"
+  },
+  "twomass": {
+    "2MASS": "12355148+2221251",
+    "Jmag": "16.087",
+    "e_Jmag": "0.090",
+    "Hmag": "15.514",
+    "e_Hmag": "0.124",
+    "Kmag": "15.278",
+    "e_Kmag": "0.134"
+  },
+  "catwise": {
+    "Name": "J123551.41+222125.2",
+    "W1mproPM": "15.021",
+    "e_W1mproPM": "0.017",
+    "W2mproPM": "14.973",
+    "e_W2mproPM": "0.029"
+  },
+  "galex_uv": {
+    "detected": false,
+    "note": "No GALEX AIS FUV/NUV source within 8 arcsec (NUV > ~20.5)"
+  },
+  "gaia_catalog": {
+    "l_deg": 265.5415,
+    "b_deg": 84.0614,
+    "g_mag": 19.0505,
+    "bp_rp": 2.7137,
+    "ruwe": 1.6263,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.1187,
+    "single_star_parallax_mas": 0.7058,
+    "single_star_parallax_err_mas": 0.327,
+    "pm_mas_yr": 66.8488,
+    "pmra_mas_yr": -66.549,
+    "pmdec_mas_yr": 6.3246,
+    "astrometric_excess_noise_mas": 2.9096,
+    "spurious_signal_log10_fap_post_scan": -11.8371,
+    "spurious_signal_scanangle_sig35": 3.8719,
+    "phot_g_n_obs": 586,
+    "phot_g_flux_scatter_mag": 0.0457,
+    "tap_source": "live",
+    "sdss_ctrl_rms_mas": 14.87,
+    "ps1_ctrl_rms_mas": 20.04,
+    "ztf_ctrl_rms_mas": 64.59,
+    "raw_transits_total": 73,
+    "excluded_transits": 11
+  }
+}
