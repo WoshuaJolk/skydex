@@ -1,0 +1,37 @@
+1. LIGHT IN THE FIBER, against a picture of 601 x 601 pixels of 0.02 arcsec
+  ring 0.0 offset 0.0  picture 0.57072  formula 0.57051  ratio 0.9996
+  ring 0.0 offset 0.3  picture 0.52295  formula 0.52270  ratio 0.9995
+  ring 0.0 offset 0.8  picture 0.30178  formula 0.30156  ratio 0.9992
+  ring 0.0 offset 1.5  picture 0.05644  formula 0.05636  ratio 0.9985
+  ring 0.0 offset 2.5  picture 0.00114  formula 0.00114  ratio 0.9976
+  ring 0.5 offset 0.0  picture 2.15595  formula 2.15337  ratio 0.9988
+  ring 0.5 offset 0.3  picture 1.17811  formula 1.17722  ratio 0.9992
+  ring 0.5 offset 0.8  picture 0.23538  formula 0.23516  ratio 0.9991
+  ring 0.5 offset 1.5  picture 0.01616  formula 0.01614  ratio 0.9984
+  ring 0.5 offset 2.5  picture 0.00018  formula 0.00018  ratio 0.9981
+  ring 1.0 offset 0.0  picture 1.74033  formula 1.73725  ratio 0.9982
+  ring 1.0 offset 0.3  picture 1.06967  formula 1.06845  ratio 0.9989
+  ring 1.0 offset 0.8  picture 0.27657  formula 0.27601  ratio 0.9980
+  ring 1.0 offset 1.5  picture 0.01340  formula 0.01337  ratio 0.9979
+  ring 1.0 offset 2.5  picture 0.00012  formula 0.00012  ratio 0.9992
+  ring 1.6 offset 0.0  picture 0.47127  formula 0.46960  ratio 0.9965
+  ring 1.6 offset 0.3  picture 0.38063  formula 0.37996  ratio 0.9982
+  ring 1.6 offset 0.8  picture 0.28730  formula 0.28703  ratio 0.9991
+  ring 1.6 offset 1.5  picture 0.07804  formula 0.07631  ratio 0.9779
+  ring 1.6 offset 2.5  picture 0.00096  formula 0.00096  ratio 0.9944
+
+2. INVENTED SKY: far galaxies thrown at random, seen through lens and fiber. Of those with the observed brightness,
+   which share really lies inside the ring? Beside it what four readings of the formula say.
+  ring 0.5: counted 0.57421 +- 0.00275 of 32272 | repaired 0.56695 (+2.6 counting errors) | extra 1/f 0.296 | ratio 0.154 | ratio and extra 1/f 0.029
+  ring 1.0: counted 0.99872 +- 0.00021 of 28128 | repaired 0.99847 (+1.2 counting errors) | extra 1/f 0.991 | ratio 0.687 | ratio and extra 1/f 0.369
+  ring 0.3: counted 0.39116 +- 0.00733 of 4433 | repaired 0.38610 (+0.7 counting errors) | extra 1/f 0.224 | ratio 0.081 | ratio and extra 1/f 0.023
+  ring 1.3: counted 0.99968 +- 0.00009 of 37629 | repaired 0.99973 (-0.5 counting errors) | extra 1/f 0.998 | ratio 0.375 | ratio and extra 1/f 0.169
+  ring 0.7: counted 0.99334 +- 0.00235 of 1202 | repaired 0.99604 (-1.2 counting errors) | extra 1/f 0.984 | ratio 0.852 | ratio and extra 1/f 0.659
+  Mark in the plan: "The right recipe has to give this share within its counting error [...] for at least four settings."
+  Within one counting error: 2 of 5. NOT MET to the letter.
+  Done afterward: ring 0.5 five more times with new random numbers, all together: counted 0.56663 +- 0.00123 of 161834 | repaired 0.56695 (-0.3 counting errors)
+
+3. BOLTON AND OTHERS 2004 expected 19 lenses among 49 pairs. The same readings with their inputs:
+  blur 1.2: repaired 16.9 | extra 1/f 5.4 | ratio 5.4 | ratio and extra 1/f 0.7
+  blur 1.5: repaired 16.1 | extra 1/f 5.1 | ratio 6.3 | ratio and extra 1/f 0.9
+  blur 1.8: repaired 15.1 | extra 1/f 4.8 | ratio 6.5 | ratio and extra 1/f 1.1

@@ -1,0 +1,30 @@
+LISTED: sum 2165.1, above 0.9: 1311
+REBUILT (square picture 3.05 arcsec, last row repeated in the blur, no fiber, light with lens / light without at the same offset, extra 1/f):
+  correlation 0.9983  median difference -0.0010  half of the 16-84% range 0.0068
+  within 0.01: 77.1%  within 0.05: 96.4%  sum 2138  above 0.9: 1259
+
+SUMS OF THE CHANCES of all 4,110 candidates. They say what a formula gives, not how many lenses are real.
+     sum     aperture        f                      extra 1/f
+    2138     square 3.05     ratio at same offset   yes
+    2527     square 3.05     ratio at same offset   no
+    2294     square 3.05     share of total light   yes
+    2668     square 3.05     share of total light   no
+    2146     fiber 1.5       ratio at same offset   yes
+    2620     fiber 1.5       ratio at same offset   no
+    3373     fiber 1.5       share of total light   yes
+    3566     fiber 1.5       share of total light   no
+    3446     fiber 1.5       share of total light   no, line strength corrected: REPAIRED
+With fiber, ratio and extra 1/f: correlation with the list 0.82, moved by more than 0.1: 2164
+Repaired against listed: moved by more than 0.1: 2678; from below to above 0.5: 1485; the other way: 0
+Rank correlation of listed and repaired: 0.976; from the chances rounded to four digits, as in candidates.csv: 0.965
+Each galaxy once (4089): listed 2154, repaired 3428
+Repaired, with the older curve of Bolton 2004: 2716
+
+ring, arcsec    candidates  listed  repaired  repaired with the older curve
+0.00 to 0.30       433     0.02    0.23      0.07
+0.30 to 0.50       773     0.11    0.65      0.29
+0.50 to 0.75       830     0.32    0.93      0.61
+0.75 to 1.00       746     0.71    1.00      0.88
+1.00 to 1.50      1017     0.98    1.00      0.98
+1.50 to 5.00       311     0.89    1.00      1.00
+0.30 to 0.75      1603     0.22    0.80      0.46
