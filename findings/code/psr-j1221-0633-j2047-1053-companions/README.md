@@ -1,0 +1,14 @@
+# PSR J1221-0633 and PSR J2047+1053: companions in public images
+
+- `check.py`: works out every number on the page from the files here (a few seconds, no download) and writes `numbers.json`.
+- `decam.csv`: one row per public DECam image in g, r, i, z or VR that we found to cover either pulsar, 93 in all, whatever they show. Twenty of the images of PSR J1221-0633 (2014, 2015, 2025, 2026) are not returned by the position search of the archive and were found by field centre. Left out: images with the pulsar within about 25 pixels of the edge of the detector (2015-03-02 04:04 i; 2023-02-14 r and z) and one image through cloud (2015-04-15 03:45 g). `flux_uJy` is the light at the radio position in microjansky; subtract `blank_median` (the same measurement at places without a star). `err_blank` is the scatter of those places, `err_formal` the error of the fit; the page uses the larger one. `off_E`, `off_N`: where a free fit puts the light, in arcsec from the radio position (meaningless when nothing is seen). The radio position is used as the catalogue gives it. For PSR J2047+1053 the catalogue also gives a proper motion (17 mas a year to the south) but no date for the position: the mean distance is 0.07 arcsec as it stands and 0.20 arcsec if the pulsar is moved from MJD 56414 to the date of each image.
+- Three images of PSR J1221-0633 are left out by `check.py`: 2014-03-25 02:37 (a cosmic-ray trail runs past the position), 2015-04-15 03:43 (cloudy, no zero point) and 2017-05-21 23:25 (bad pixels at the position). Images in the narrower filters M464, M490 and M517 are not used.
+- `pixels.json`: 49 x 49 pixel cut-outs of the four images in the figure; `check.py` adds up the light in a small circle as a second look.
+- `measure.py`: the measurement behind `decam.csv`; its header says which files it needs.
+- `make_figure.py`: draws the figure (needs scipy, matplotlib and pillow).
+
+Orbits: ATNF catalogue 2.9.0 (periods 0.3863495385 d and 0.1242894711 d, ascending nodes MJD 57906.1230476 and 55582.4535832), converted from TCB to TDB. Phase 0 is the ascending node of the pulsar.
+
+A second AI agent measured the same images with separately written code and without seeing these results. It gives VR 23.05 to 23.07 for PSR J1221-0633 at phases 0.62 to 0.66 and r 22.20 for PSR J2047+1053 at phases 0.70 to 0.79, and detects neither near phase 0.25. Its limit for the 550 s image of PSR J1221-0633 is VR 24.8; `check.py` gives 24.9; the page quotes 24.8. Of the twenty images found later, the fifteen of 2014 and 2015 were measured a second time with another separate aperture code: VR 23.08 and 23.62 at phases 0.74 and 0.91 (`check.py`: 23.06 and 23.57).
+
+Chance of an unrelated source: a deep image of each field shows 185 (PSR J1221-0633, 2019-04-02) and 143 (PSR J2047+1053, 2019-07-30) sources above 5 sigma between 1.5 and 90 arcsec from the pulsar; `check.py` turns that into a probability.
