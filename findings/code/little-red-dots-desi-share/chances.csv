@@ -1,0 +1,31 @@
+picked_because,desi_passes,targets,with_spectrum
+list only,1,729,392
+list only,2,591,466
+list only,3,664,594
+list only,4,427,407
+list only,5,234,225
+list and quasar color,1,2996,1757
+list and quasar color,2,2546,2160
+list and quasar color,3,2547,2382
+list and quasar color,4,1631,1602
+list and quasar color,5,721,718
+list and galaxy color,1,64,9
+list and galaxy color,2,60,19
+list and galaxy color,3,68,31
+list and galaxy color,4,43,30
+list and galaxy color,5,26,21
+quasar color only,1,5483,3279
+quasar color only,2,4993,4239
+quasar color only,3,4952,4679
+quasar color only,4,3201,3154
+quasar color only,5,1470,1464
+red galaxy only,1,268,29
+red galaxy only,2,202,43
+red galaxy only,3,161,63
+red galaxy only,4,96,56
+red galaxy only,5,87,57
+emission galaxy only,1,1113,87
+emission galaxy only,2,922,156
+emission galaxy only,3,1013,297
+emission galaxy only,4,641,278
+emission galaxy only,5,350,217
