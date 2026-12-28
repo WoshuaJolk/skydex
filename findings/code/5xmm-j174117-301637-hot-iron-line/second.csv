@@ -1,0 +1,9 @@
+set,source,word,strength_eV,lower_eV,upper_eV,worse_without_line,remark
+set1,WR 147,line there,881,677,1121,46.2,6.40 line 228 eV; 6.97 line 0 eV; goodness 0.36
+set2,IGR J16207-5129,weaker than 300 eV,8,-62,97,0.0,6.40 line 87 eV; 6.97 line 27 eV; goodness 0.77; other views -41 and -14 eV
+set3,WR 140,can't tell,247,145,369,8.2,6.40 line 0 eV; 6.97 line 0 eV; goodness 0.55; other views 246 and 354 eV
+set4,WR 48a,line there,329,199,487,9.6,6.40 line 0 eV; 6.97 line 0 eV; goodness 0.98
+set5,WR 121a,line there,1422,1133,1774,87.9,6.40 line 41 eV; 6.97 line 14 eV; goodness 0.28; odd bins at 6.475
+set6,5XMM J174117.0-301637,line there,1151,910,1442,73.5,6.40 line 155 eV; 6.97 line 162 eV; goodness 0.44
+set7,"WR 25, 2019",line there,546,376,754,20.0,6.40 line 0 eV; 6.97 line 205 eV; goodness 0.23; odd bins at 3.375
+set8,IGR J19140+0951,weaker than 300 eV,-16,-77,64,0.0,6.40 line 10 eV; 6.97 line 56 eV; goodness 0.14; other views -22 and -45 eV

@@ -1,0 +1,10 @@
+what,ra_2000,dec_2000,error_arcsec,note
+"5XMM, all days together",265.321116,-30.277164,0.42,"5XMM J174117.0-301637, as listed"
+"4XMM, all days together",265.321305,-30.277002,0.61,"4XMM J174117.1-301637 (DR13), as listed; no shift found in this catalog"
+"XMM, 29 September 2018",265.32141,-30.277428,1.6,observation 0823030101
+"XMM, 18 March 2021",265.321301,-30.27681,0.52,observation 0886010601
+"XMM, 24 March 2021",265.322001,-30.276473,1.1,observation 0886010701
+Chandra 2.2,265.32102,-30.27701,about 2.3 by 2.0,2CXO J174117.0-301637
+star G358.3644+00.0980,265.321395,-30.276702,,place in the survey VVV
+star to the north-east,265.321987,-30.27635,,magnitude 14.1 at 2.2 micrometers
+star to the south-west,265.320239,-30.27713,,magnitude 12.7 at 2.2 micrometers

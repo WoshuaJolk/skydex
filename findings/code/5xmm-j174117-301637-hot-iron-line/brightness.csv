@@ -1,0 +1,7 @@
+date,telescope,observation,energy_keV,counted,background,net,net_error,expected_at_the_brightness_of_18_March_2021,share,low_95,high_95,word,second_share,second_low_95,second_high_95,note
+2008-10-04,Suzaku,503021010,4.5 to 7.2,256,109,143,18,324,0.46,0.27,0.73,fainter,0.44,0.26,0.71,net after the middle of 300 empty circles
+2009-02-26,Suzaku,503077010,4.5 to 7.2,300,117,176,21,327,0.56,0.34,0.89,can't tell,0.57,0.35,0.90,net after the middle of 300 empty circles
+2009-08-05,Chandra,9976,2 to 7,12,2.55,9.45,,45.0,0.23,0.09,0.49,fainter,0.16,0.05,0.38,"13 arcseconds inside the rim of a chip; Chandra Source Catalog 2.2: 0 particles, upper end 7.4 (1 error)"
+2021-03-18,XMM-Newton,0886010601,2 to 7,,,,,,1.00,0.84,1.16,,,,,"the reference, 2.40e-13 erg per second and square centimeter"
+2021-03-24,XMM-Newton,0886010701,2 to 7,,,,,,1.11,0.68,1.55,,,,,2.67e-13 erg per second and square centimeter
+2022-09-14,Chandra,24106,2 to 7,4,0.48,3.52,,18.2,0.24,0.06,0.62,none planned,0.29,0.08,0.73,"Chandra Source Catalog 2.2: 5.2 particles, marginal"

@@ -1,0 +1,13 @@
+source,kind,observations,net_counts_5_to_8.5_keV,eV_6.40,eV_6.68,low_1_error,high_1_error,low_2_errors,high_2_errors,eV_6.97,worse_without_6.68
+5XMM J174117.0-301637,this source,0886010601 0886010701,194,134,1069,840,1344,650,1679,138,68.3
+"WR 25, 2000",Wolf-Rayet pair with colliding winds,0112580701,206,26,1188,952,1465,750,1789,20,68.9
+"WR 25, 2019",Wolf-Rayet pair with colliding winds,0845030201,805,-6,616,528,711,448,816,91,90.8
+WR 121a,Wolf-Rayet pair with colliding winds,0203850101,1559,14,935,861,1014,791,1098,-17,423.1
+WR 147,Wolf-Rayet pair with colliding winds,0200740101,408,167,921,776,1093,648,1289,-168,90.8
+WR 125,Wolf-Rayet pair with colliding winds,0794581101 0853980101,417,30,413,300,545,202,701,10,21.0
+WR 48a,Wolf-Rayet pair with colliding winds,0510980101,10290,19,388,368,408,348,429,3,673.3
+WR 140,Wolf-Rayet pair with colliding winds,0790850201,13101,-5,292,279,306,265,320,-22,838.6
+IGR J19140+0951,compact star fed by the wind of a hot star,0761690301,3076,21,-3,-19,15,-34,33,3,0.0
+IGR J16207-5129,compact star fed by the wind of a hot star,0402920201,22466,27,-15,-22,-9,-28,-2,-7,5.3
+IGR J16393-4643,compact star fed by the wind of a hot star,0604520201,7120,24,14,-2,30,-18,47,-16,0.7
+IGR J16318-4848,compact star fed by the wind of a hot star,0201000301,2044,2033,34,5,68,-22,104,294,1.4
