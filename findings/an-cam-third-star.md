@@ -1,8 +1,8 @@
 ---
 id: an-cam-third-star
-name: "AN Cam: an unseen third star is moving the clock"
+name: "AN Cam’s shifting eclipse times suggest a third star"
 short_description: "This pair of stars will not keep time. A hidden third star would explain it, with a test on 17 January 2027"
-claim: "TESS eclipse times of the 21-day eccentric eclipsing binary AN Cam (HD 24906) miss even the best steady ephemeris by up to about 12 min, many times their errors. A candidate third star of 0.56-0.72 Msun on a 14-22 yr orbit fits them, matches a 5 km/s change in the pair's systemic velocity since about 1980, and predicted an unused late-2024 primary eclipse to about 20 s."
+claim: "AN Cam’s eclipses miss steady clocks by up to 12 minutes, and estimates of the pair’s velocity differ by about 5 km/s. Twelve selected fits give a candidate third star of 0.56 to 0.72 solar masses with a period of 14 to 22 years."
 claim_type: new discovery
 status: candidate
 kind: candidate triple star from eclipse timing
@@ -19,7 +19,7 @@ images:
   fov_arcsec: 180
   survey: auto
   figure: "findings/assets/an-cam-third-star/figure.webp"
-  figure_caption: "Eclipse times against a steady clock, five best three-star orbits, and the 17 January 2027 test."
+  figure_caption: "Minutes late against a fixed reference clock. We fitted the five three-star models before measuring the two circled eclipses."
 coords:
   ra_deg: 61.49032
   dec_deg: 76.88665
@@ -27,23 +27,23 @@ identifiers: ["AN Cam", "HD 24906", "TIC 103098373", "Gaia DR4 55150689353234854
 summary_rows:
   - label: Off any steady clock
     value: "by up to about 12 min"
-    dim: "Each eclipse type against its own best steady clock, TESS 2019 to 2024; timing errors under a minute"
-  - label: Third star
+    dim: "Quoted errors are under a minute. Measuring the same eclipse another way can shift it by more."
+  - label: "Possible third star"
     value: "0.56 to 0.72 Msun, 14 to 22 yr"
-    dim: "Twelve tilted orbits fit; an ordinary dwarf or a white dwarf would do"
-  - label: Blind prediction
-    value: "1,084 s late predicted, 1,066 s seen"
-    dim: "Late 2024 main eclipse; a steady clock said 213 s"
-  - label: Test, 17 Jan 2027
-    value: "17:11 UTC, or 17:28 without a third star"
-    dim: "Middle of the second eclipse; V = 9.7, a small telescope will do"
+    dim: "Twelve selected fits. Other orbits and companions are possible."
+  - label: "Forecast before sector 86"
+    value: "1,084 s predicted, 1,066 ± 40 s seen"
+    dim: "A steady clock gave 213 s. We corrected the measured time after a first look."
+  - label: "17 January 2027"
+    value: "17:11 UTC for the triple model, 17:28 for a steady clock"
+    dim: "Middle of the second eclipse. Watch both sides to time it."
 viewer_data:
-  export_pill: "AN Cam: an unseen third star is moving the clock"
+  export_pill: "AN Cam’s shifting eclipse times suggest a third star"
   plot:
     mode: timeseries
     title: "How late each eclipse arrives"
     x_label: "Year"
-    y_label: "Minutes late against a steady clock"
+    y_label: "Minutes late against a fixed reference clock"
     x_min: 2019.6
     x_max: 2027.6
     y_min: -26
@@ -66,11 +66,11 @@ viewer_data:
         color: "#f47230"
         style: points
         points: [[2019.93, -0.995, 0.25], [2020.39, 0.567, 0.25], [2020.448, 0.762, 0.25], [2020.505, 1.152, 0.25], [2022.402, -7.357, 0.25], [2022.46, -7.142, 0.25], [2022.92, -2.601, 0.25], [2023.955, 10.863, 0.25], [2024.415, 15.165, 0.5], [2024.932, 17.77, 0.667]]
-      - label: "17 Jan 2027 if there is a third star"
+      - label: "17 Jan 2027, triple model"
         color: "#1baf7a"
         style: points
         points: [[2027.046, 28.968, 2.267]]
-      - label: "17 Jan 2027 if there is not"
+      - label: "17 Jan 2027, steady clock"
         color: "#8a8f98"
         style: points
         points: [[2027.046, 45.684]]
@@ -89,7 +89,7 @@ reproduce:
 credit:
   observed_by: "NASA TESS; ESA Gaia; M. Imbert (1987, velocities)"
   measured_by: "Harvey Yorke, with AI agents; literature search with Valyu"
-  found_by: "Old eclipse times do not fit: J. Southworth 2021. Third star: Harvey Yorke"
+  found_by: "Strohmeier & Knigge (1960) discovered the eclipses. Southworth (2021) noted earlier timing discrepancies. Harvey Yorke proposes a third star to explain them."
 data:
   survey: "TESS; Gaia"
   release: "TESS sectors 19, 25, 26, 52, 53, 59, 73, 79, 86; Gaia DR4"
@@ -97,17 +97,17 @@ data:
 known_check:
   date: "2026-12-26"
   sources: ["arXiv", "Valyu", "Zenodo", "OpenAlex", "GitHub", "Gaia DR4", "Skydex"]
-  result: "Known eclipsing binary. Southworth 2021 (arXiv:2103.03644) found that older eclipse times do not fit a constant period; Yucel & Bakis 2022 (arXiv:2208.06196) studied one TESS sector. No earlier third-star claim found. Not every paper citing Southworth was checked, and SIMBAD was offline."
+  result: "Known eclipsing binary. Southworth 2021 (arXiv:2103.03644) found that older eclipse times do not fit a constant period, and thought measuring errors in such long eclipses the more plausible cause; Yucel & Bakis 2022 (arXiv:2208.06196) studied one TESS sector. No earlier third-star claim found. Not every paper citing Southworth was checked, and SIMBAD was offline."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Two Sun-like stars eclipse each other every 21 days, but not on time: the eclipses come up to twelve minutes early or late. A third star that nobody has seen, tugging on the pair, would explain it, and an eclipse on 17 January 2027 will show whether it is there.
+Two Sun-like stars eclipse each other every 21 days, up to twelve minutes early or late. A third star tugging on the pair could explain it. We can test that model on 17 January 2027.
 
 ## Introduction
 
-Southworth (2021) measured this pair precisely and noticed that older eclipse times would not fit a steady clock. TESS has now watched for five years, long enough to see the clock itself change.
+Southworth (2021) measured this pair precisely and found that older eclipse times would not fit a steady clock. The paper thought measuring errors more likely than a real change. TESS has now watched for five years, long enough to see the clock itself change.
 
 ## Methods
 
@@ -115,12 +115,14 @@ We timed 22 eclipses in eight TESS sectors, fitted three-body orbits, and wrote 
 
 ## Results
 
-No steady clock fits either type of eclipse, and the gap between them changes. The best three-star orbits said the late 2024 main eclipse would come 1,084 s late, against 213 s for a steady clock; it came 1,066 s late. The late 2024 second eclipse fits both ideas about equally well, so it does not decide. The pair's own velocity went from -38.0 km/s around 1980 to -43.1 km/s in Gaia DR4, as an outer orbit would do.
+Neither eclipse keeps steady time, and the gap between them changes. Our best three-star forecast put the late 2024 main eclipse 1,084 seconds late, against 213 for a steady clock. We measured 1,066 seconds, about 20 seconds from the forecast in this reduction. The second eclipse fits both about equally well. The pair’s estimated velocity was about −38.0 km/s around 1980 and −43.1 km/s in Gaia DR4. An outer orbit could explain the difference, though the Gaia fit is imperfect.
 
 ![AN Cam: how late each eclipse arrives, and the test on 17 January 2027](findings/assets/an-cam-third-star/figure.webp)
 
 ## Discussion
 
-The third star's mass and orbit come from a single set of fits, and four-star arrangements were not tested. A 32-second time correction was applied to sector 86 after a first look; the uncorrected time also beat the steady clock. **The decisive test is the second eclipse on 17 January 2027:** its middle should fall at 17:11 UTC (17:10 to 17:14) with a third star, or 17:28 without. The 7 February eclipse gives a second chance, 17:10 against 17:27. The star is up from northern Europe, where the end of the eclipse falls after dark.
+The mass depends on the model. We did not test four-star systems. We corrected the sector 86 time by 32 seconds after a first look. Even without that change the main eclipse favours the triple model. For 17 January the selected fits give 17:10 to 17:14 UTC, against about 17:28 for a steady clock. On 7 February the best forecasts are 17:10 and 17:27 UTC. Neither test alone can identify a third star. In northern Europe twilight may hide part of the eclipse.
 
 ## Corrections
+
+27 December 2026. Corrected the forecast labels to compare two models. Distinguished the fixed clock in the plot from the fitted clocks and explained the range of possible orbits.
