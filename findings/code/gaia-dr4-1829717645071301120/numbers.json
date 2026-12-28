@@ -1,0 +1,235 @@
+{
+ "shift_star": {
+  "sigma": 31.6,
+  "scatter_one": 9.57,
+  "scatter_shift": 2.55,
+  "visits": 100
+ },
+ "shift_shuffled_max": 5.6,
+ "shift_at_floor": {
+  "G_from": 20.1,
+  "G_to": 20.4,
+  "visits": 10.0,
+  "G_median": 20.1593,
+  "east_mas": -36.7,
+  "east_err": 1.5,
+  "north_mas": -54.6,
+  "north_err": 1.9,
+  "size_mas": 65.8,
+  "direction_deg": 214.0
+ },
+ "floor_visits": {
+  "n": 10,
+  "first": 2017.92,
+  "last": 2019.77,
+  "scan_angles": [
+   14,
+   19,
+   20,
+   21,
+   23,
+   42,
+   47,
+   94,
+   103,
+   104
+  ]
+ },
+ "shift_n36": {
+  "sigma": 0.5,
+  "scatter_one": 0.34,
+  "scatter_shift": 0.39,
+  "visits": 97
+ },
+ "shift_n41": {
+  "sigma": 0.5,
+  "scatter_one": 0.0,
+  "scatter_shift": 0.0,
+  "visits": 95
+ },
+ "gaia_range": [
+  17.011400000000002,
+  20.2863
+ ],
+ "one_source_chi2": 4650,
+ "two_source": {
+  "chi2": [
+   74.0,
+   230.0
+  ],
+  "separation_mas": [
+   90.9,
+   132.2
+  ],
+  "direction_deg": [
+   213.1,
+   215.1
+  ],
+  "blue_G": [
+   20.45,
+   20.85
+  ],
+  "share_of_floor": [
+   0.57,
+   0.83
+  ],
+  "red_parallax_mas": [
+   0.22,
+   0.74
+  ],
+  "error": [
+   0.22,
+   0.24
+  ]
+ },
+ "floor": {
+  "nights": 39,
+  "r": 20.27,
+  "g": 20.26,
+  "g_r": -0.03
+ },
+ "bright_colour": 1.08,
+ "floor_g_by_season": {
+  "2018": [
+   18,
+   27.5,
+   0.7
+  ],
+  "2019": [
+   7,
+   28.6,
+   0.8
+  ],
+  "2020": [
+   5,
+   32.1,
+   1.3
+  ],
+  "2022": [
+   3,
+   28.8,
+   1.7
+  ],
+  "2023": [
+   2,
+   28.0,
+   2.0
+  ],
+  "2025": [
+   4,
+   28.7,
+   1.5
+  ]
+ },
+ "neighbours": {
+  "n36_g": [
+   20.83,
+   20.93,
+   20.88,
+   20.89,
+   20.92,
+   20.89,
+   20.95,
+   20.94
+  ],
+  "n36_r": [
+   19.88,
+   19.87,
+   19.94,
+   19.91,
+   19.94,
+   19.9,
+   19.9,
+   19.91
+  ],
+  "n41_g": [
+   19.96,
+   19.93,
+   19.96,
+   19.98,
+   19.97,
+   19.97,
+   19.97,
+   19.97
+  ],
+  "n41_r": [
+   19.06,
+   19.08,
+   19.09,
+   19.09,
+   19.08,
+   19.08,
+   19.09,
+   19.1
+  ]
+ },
+ "period_g": {
+  "nights": 325,
+  "best": 8.5199,
+  "error": 0.0015,
+  "power": 0.31,
+  "best_anywhere": 8.517,
+  "aliases": {
+   "0.53": 0.232,
+   "1.13": 0.266,
+   "0.89": 0.265,
+   "0.47": 0.224
+  },
+  "shuffled_max": 0.109,
+  "halves": [
+   8.51,
+   8.52
+  ],
+  "amplitude": 0.57
+ },
+ "period_r": {
+  "nights": 530,
+  "best": 8.5198,
+  "error": 0.0026,
+  "power": 0.174,
+  "best_anywhere": 8.517,
+  "aliases": {
+   "0.53": 0.13,
+   "1.13": 0.124,
+   "0.89": 0.145,
+   "0.47": 0.154
+  },
+  "shuffled_max": 0.064,
+  "halves": [
+   8.51,
+   8.52
+  ],
+  "amplitude": 0.42
+ },
+ "neighbour_power_n36_g": 0.006,
+ "neighbour_power_n36_r": 0.006,
+ "neighbour_power_n41_g": 0.003,
+ "neighbour_power_n41_r": 0.017,
+ "infrared": {
+  "half_years": 13,
+  "correlation": -0.84,
+  "strongest_circular_shift": -0.38,
+  "W2_faint": 12.34,
+  "n_faint": 6,
+  "W2_bright": 13.1,
+  "n_bright": 4
+ },
+ "break_60551": [
+  0.99,
+  0.03
+ ],
+ "break_60557": [
+  1.02,
+  0.04
+ ],
+ "break_scattered": [
+  2.23,
+  2.08,
+  1.92
+ ],
+ "halpha_absorption_A": [
+  0.63,
+  0.46
+ ],
+ "blackbody_no_dust_K": 13200.0
+}
