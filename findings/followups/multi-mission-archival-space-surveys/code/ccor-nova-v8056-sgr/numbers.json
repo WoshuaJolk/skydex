@@ -1,0 +1,125 @@
+{
+ "trend_first": [
+  0.012,
+  0.004
+ ],
+ "trend_second": [
+  0.016,
+  0.006
+ ],
+ "trend_with_26_first": 0.018,
+ "trend_with_26_second": 0.016,
+ "trend_comparison_scatter": 0.005,
+ "median_first": 8.57,
+ "range_first": [
+  8.38,
+  8.73
+ ],
+ "median_second": 8.57,
+ "range_second": [
+  8.33,
+  8.79
+ ],
+ "offset_ccor1_2026": [
+  0.3,
+  0.5
+ ],
+ "offset_ccor2_2026": [
+  -0.1,
+  -0.7
+ ],
+ "changed": [
+  [
+   "V8056 Sgr",
+   "nova",
+   true
+  ],
+  [
+   "V1280 Sgr",
+   "Mira",
+   true
+  ],
+  [
+   "V4120 Sgr",
+   "Mira",
+   true
+  ],
+  [
+   "S Oph",
+   "Mira",
+   true
+  ],
+  [
+   "X Sco",
+   "Mira",
+   true
+  ],
+  [
+   "R Sco",
+   "Mira",
+   false
+  ],
+  [
+   "V1577 Sgr",
+   "Mira",
+   false
+  ],
+  [
+   "V1203 Oph",
+   "Mira",
+   false
+  ]
+ ],
+ "planted_8_9.5": [
+  583,
+  579,
+  543
+ ],
+ "planted_10_10": [
+  154,
+  152,
+  135
+ ],
+ "planted_10.5_10.5": [
+  142,
+  140,
+  132
+ ],
+ "planted_11_11": [
+  138,
+  118,
+  115
+ ],
+ "novae_CCOR-1_8_10": [
+  458,
+  497
+ ],
+ "novae_CCOR-1_10_10.5": [
+  126,
+  142
+ ],
+ "novae_CCOR-1_10.5_11": [
+  118,
+  156
+ ],
+ "novae_CCOR-1_11_11.5": [
+  42,
+  148
+ ],
+ "novae_CCOR-2_8_10": [
+  403,
+  445
+ ],
+ "novae_CCOR-2_10_10.5": [
+  129,
+  144
+ ],
+ "novae_CCOR-2_10.5_11": [
+  99,
+  127
+ ],
+ "novae_CCOR-2_11_11.5": [
+  68,
+  162
+ ]
+}
