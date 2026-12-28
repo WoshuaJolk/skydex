@@ -1,0 +1,2595 @@
+{
+  "tic_id": 22131853,
+  "converged": true,
+  "data": {
+    "eclipses": 137,
+    "gaia_transits": 83,
+    "sector_depths": 12
+  },
+  "branch_weights": {
+    "prograde_low": 0.251492672210044,
+    "prograde_high": 0.25227292983436883,
+    "retrograde_low": 0.24890032361314957,
+    "retrograde_high": 0.2473340743425163
+  },
+  "prograde_probability": 0.5037656020444128,
+  "opposite_node_worse_by_ln_posterior": {
+    "prograde_low": 14.6,
+    "prograde_high": 169.5,
+    "retrograde_low": 14.5,
+    "retrograde_high": 173.9
+  },
+  "node_twin": "node_out_deg + 180 deg with the light fraction light_fraction_3_g_of_node_twin gives the same times and astrometry and is not sampled; tilt, masses and forecasts are nearly those of both, but a prior on the third star's G light would weigh the two differently. opposite_node_worse_by_ln_posterior is about another solution: node and omega + 180 deg.",
+  "ln_evidence": {
+    "prograde_low": {
+      "value": 1087.073289650234,
+      "half_difference": 0.0006351854270860713
+    },
+    "prograde_high": {
+      "value": 1087.0763873537894,
+      "half_difference": 0.016242741064502297
+    },
+    "retrograde_low": {
+      "value": 1087.0629283070066,
+      "half_difference": 0.01374789332930959
+    },
+    "retrograde_high": {
+      "value": 1087.0566157479493,
+      "half_difference": 0.00727843728964217
+    }
+  },
+  "not_fitted": "Gaia epoch RVs (inputs/gaia_epoch_rv.csv): single-template velocities of blended spectra at SNR ~4 per transit. Compare k_a_kms and k_b_kms with follow-up spectra.",
+  "assumptions": "circular inner orbit; third star on the main sequence for the Ks light; spots can also change depths",
+  "combined": {
+    "period_out_d": {
+      "median": 1447.29146784,
+      "minus": 2.79138817191,
+      "plus": 2.80175137351,
+      "low95": 1441.70062863,
+      "high95": 1452.89181194
+    },
+    "ecc_out": {
+      "median": 0.760235,
+      "minus": 0.0195274,
+      "plus": 0.0205016,
+      "low95": 0.724387,
+      "high95": 0.803491
+    },
+    "omega_binary_deg": {
+      "median": 353.591,
+      "minus": 1.6565,
+      "plus": 1.6272,
+      "low95": 350.267,
+      "high95": 356.738
+    },
+    "t_peri_btjd": {
+      "median": 1631.12863942,
+      "minus": 4.13400001241,
+      "plus": 3.76807338595,
+      "low95": 1622.60619824,
+      "high95": 1638.46596873
+    },
+    "inc_out_deg": {
+      "median": 96.4749,
+      "minus": 0.71137,
+      "plus": 0.702045,
+      "low95": 95.087,
+      "high95": 97.9393
+    },
+    "node_out_deg": {
+      "median": 290.472,
+      "minus": 0.509875,
+      "plus": 0.502946,
+      "low95": 289.484,
+      "high95": 291.418
+    },
+    "parallax_mas": {
+      "median": 9.87629,
+      "minus": 0.0208593,
+      "plus": 0.0210385,
+      "low95": 9.83657,
+      "high95": 9.91929
+    },
+    "m_a_msun": {
+      "median": 0.49341,
+      "minus": 0.054906,
+      "plus": 0.030956,
+      "low95": 0.343396,
+      "high95": 0.543219
+    },
+    "m_b_msun": {
+      "median": 0.302522,
+      "minus": 0.0793486,
+      "plus": 0.0980207,
+      "low95": 0.17566,
+      "high95": 0.479816
+    },
+    "m_ab_msun": {
+      "median": 0.794881,
+      "minus": 0.0565163,
+      "plus": 0.0475288,
+      "low95": 0.698405,
+      "high95": 0.87606
+    },
+    "m3_msun": {
+      "median": 0.18459,
+      "minus": 0.0261579,
+      "plus": 0.0571799,
+      "low95": 0.145765,
+      "high95": 0.273252
+    },
+    "mass_function_msun": {
+      "median": 0.00608544,
+      "minus": 0.00176317,
+      "plus": 0.00701568,
+      "low95": 0.00361907,
+      "high95": 0.0184714
+    },
+    "a_in_au": {
+      "median": 0.0264093,
+      "minus": 0.000641354,
+      "plus": 0.000516214,
+      "low95": 0.0252945,
+      "high95": 0.0272794
+    },
+    "a_out_au": {
+      "median": 2.49787,
+      "minus": 0.057067,
+      "plus": 0.0467563,
+      "low95": 2.3884,
+      "high95": 2.58042
+    },
+    "r_a_rsun": {
+      "median": 0.490165,
+      "minus": 0.058168,
+      "plus": 0.0451108,
+      "low95": 0.342247,
+      "high95": 0.578267
+    },
+    "r_b_rsun": {
+      "median": 0.308648,
+      "minus": 0.0778087,
+      "plus": 0.097286,
+      "low95": 0.18699,
+      "high95": 0.488068
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.718701,
+      "minus": 0.0229303,
+      "plus": 0.0376196,
+      "low95": 0.685129,
+      "high95": 0.802176
+    },
+    "light_fraction_3_g": {
+      "median": 0.0605607,
+      "minus": 0.0194101,
+      "plus": 0.0526009,
+      "low95": 0.0319856,
+      "high95": 0.139885
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.312066,
+      "minus": 0.0219227,
+      "plus": 0.0482657,
+      "low95": 0.279283,
+      "high95": 0.389123
+    },
+    "abs_g_mag_3": {
+      "median": 11.9,
+      "minus": 0.679051,
+      "plus": 0.417946,
+      "low95": 10.9896,
+      "high95": 12.5872
+    },
+    "a_photocentre_mas": {
+      "median": 3.05016,
+      "minus": 0.0372946,
+      "plus": 0.0398321,
+      "low95": 2.9801,
+      "high95": 3.13355
+    },
+    "inc_in_deg": {
+      "median": 84.8678,
+      "minus": 1.2456,
+      "plus": 11.5061,
+      "low95": 83.0977,
+      "high95": 96.8727
+    },
+    "dnode_deg": {
+      "median": -0.107324,
+      "minus": 96.8982,
+      "plus": 96.9037,
+      "low95": -178.626,
+      "high95": 178.362
+    },
+    "mutual_inclination_deg": {
+      "median": 90.512,
+      "minus": 77.2572,
+      "plus": 76.2825,
+      "low95": 2.13438,
+      "high95": 178.358
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -7.90872e-05,
+      "minus": 0.00644575,
+      "plus": 0.00633625,
+      "low95": -0.0131255,
+      "high95": 0.0126002
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -0.000340581,
+      "minus": 0.0256438,
+      "plus": 0.0252369,
+      "low95": -0.0522356,
+      "high95": 0.050321
+    },
+    "impact_rate_per_yr": {
+      "median": -6.46597e-06,
+      "minus": 0.00136398,
+      "plus": 0.00127877,
+      "low95": -0.00272981,
+      "high95": 0.00255766
+    },
+    "ltt_amplitude_s": {
+      "median": 228.02,
+      "minus": 24.4721,
+      "plus": 66.4443,
+      "low95": 191.843,
+      "high95": 330.783
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 301.934,
+      "minus": 36.5679,
+      "plus": 80.0436,
+      "low95": 247.857,
+      "high95": 408.831
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 85.5396,
+      "minus": 14.5726,
+      "plus": 21.4639,
+      "low95": 60.5081,
+      "high95": 139.861
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 5.40857,
+      "minus": 0.728888,
+      "plus": 1.53694,
+      "low95": 4.32809,
+      "high95": 8.20317
+    },
+    "k_a_kms": {
+      "median": 61.804,
+      "minus": 13.9601,
+      "plus": 17.0608,
+      "low95": 38.9114,
+      "high95": 95.56
+    },
+    "k_b_kms": {
+      "median": 100.763,
+      "minus": 14.1144,
+      "plus": 10.5429,
+      "low95": 68.6949,
+      "high95": 117.609
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0923924,
+      "minus": 0.00931786,
+      "plus": 0.00971471,
+      "low95": 0.0752473,
+      "high95": 0.113572
+    },
+    "jitter_time_s": {
+      "median": 3.76619,
+      "minus": 2.35896,
+      "plus": 6.26115,
+      "low95": 0.925899,
+      "high95": 18.795
+    },
+    "jitter_depth_rel": {
+      "median": 0.00552399,
+      "minus": 0.00275464,
+      "plus": 0.00663367,
+      "low95": 0.00212424,
+      "high95": 0.0250313
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77099,
+      "minus": 0.000254309270531,
+      "plus": 0.000341767910868,
+      "low95": 2459856.77057,
+      "high95": 2459856.77151
+    },
+    "period_in_d": {
+      "median": 1.75825785789,
+      "minus": 7.66299850241e-07,
+      "plus": 2.1564306576e-06,
+      "low95": 1.75825666413,
+      "high95": 1.75826039454
+    },
+    "secondary_offset_d": {
+      "median": 0.000122567507619,
+      "minus": 0.000100684037023,
+      "plus": 9.83916097477e-05,
+      "low95": -7.93721712006e-05,
+      "high95": 0.000313743072847
+    },
+    "mutual_inclination_histogram": {
+      "0-10": 0.0988,
+      "10-20": 0.1465,
+      "20-30": 0.0053,
+      "30-40": 0.0008,
+      "50-60": 0.0003,
+      "60-70": 0.0008,
+      "70-80": 0.021,
+      "80-90": 0.2122,
+      "90-100": 0.2288,
+      "100-110": 0.0205,
+      "110-120": 0.001,
+      "120-130": 0.0008,
+      "130-140": 0.0003,
+      "140-150": 0.0005,
+      "150-160": 0.01,
+      "160-170": 0.1457,
+      "170-180": 0.107
+    }
+  },
+  "prograde": {
+    "period_out_d": {
+      "median": 1447.22281282,
+      "minus": 2.81328960696,
+      "plus": 2.87587110396,
+      "low95": 1441.6715046,
+      "high95": 1452.82248823
+    },
+    "ecc_out": {
+      "median": 0.760198,
+      "minus": 0.0185856,
+      "plus": 0.0202966,
+      "low95": 0.723321,
+      "high95": 0.803686
+    },
+    "omega_binary_deg": {
+      "median": 353.543,
+      "minus": 1.66426,
+      "plus": 1.67682,
+      "low95": 350.166,
+      "high95": 356.82
+    },
+    "t_peri_btjd": {
+      "median": 1630.99661944,
+      "minus": 4.16635006939,
+      "plus": 3.87405859999,
+      "low95": 1622.60617203,
+      "high95": 1638.59234566
+    },
+    "inc_out_deg": {
+      "median": 96.4765,
+      "minus": 0.689447,
+      "plus": 0.701118,
+      "low95": 95.1084,
+      "high95": 97.9408
+    },
+    "node_out_deg": {
+      "median": 290.452,
+      "minus": 0.484002,
+      "plus": 0.489487,
+      "low95": 289.489,
+      "high95": 291.387
+    },
+    "parallax_mas": {
+      "median": 9.87715,
+      "minus": 0.0211945,
+      "plus": 0.0210398,
+      "low95": 9.83542,
+      "high95": 9.91999
+    },
+    "m_a_msun": {
+      "median": 0.493006,
+      "minus": 0.0553073,
+      "plus": 0.0303408,
+      "low95": 0.342439,
+      "high95": 0.542379
+    },
+    "m_b_msun": {
+      "median": 0.304346,
+      "minus": 0.0811729,
+      "plus": 0.0982446,
+      "low95": 0.175677,
+      "high95": 0.485187
+    },
+    "m_ab_msun": {
+      "median": 0.795012,
+      "minus": 0.0570355,
+      "plus": 0.0468368,
+      "low95": 0.696254,
+      "high95": 0.875211
+    },
+    "m3_msun": {
+      "median": 0.190834,
+      "minus": 0.0311489,
+      "plus": 0.0510536,
+      "low95": 0.147175,
+      "high95": 0.274538
+    },
+    "mass_function_msun": {
+      "median": 0.00725794,
+      "minus": 0.00289896,
+      "plus": 0.00601307,
+      "low95": 0.00365065,
+      "high95": 0.0184968
+    },
+    "a_in_au": {
+      "median": 0.0264108,
+      "minus": 0.00064732,
+      "plus": 0.000508784,
+      "low95": 0.0252685,
+      "high95": 0.0272706
+    },
+    "a_out_au": {
+      "median": 2.49869,
+      "minus": 0.0555623,
+      "plus": 0.0469602,
+      "low95": 2.3884,
+      "high95": 2.582
+    },
+    "r_a_rsun": {
+      "median": 0.489404,
+      "minus": 0.0596577,
+      "plus": 0.0452511,
+      "low95": 0.340169,
+      "high95": 0.57702
+    },
+    "r_b_rsun": {
+      "median": 0.311997,
+      "minus": 0.0810582,
+      "plus": 0.0950882,
+      "low95": 0.186026,
+      "high95": 0.490367
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.719189,
+      "minus": 0.0230636,
+      "plus": 0.0381575,
+      "low95": 0.685568,
+      "high95": 0.803223
+    },
+    "light_fraction_3_g": {
+      "median": 0.0733448,
+      "minus": 0.0317096,
+      "plus": 0.0404816,
+      "low95": 0.0327532,
+      "high95": 0.139811
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.319,
+      "minus": 0.0286076,
+      "plus": 0.0422607,
+      "low95": 0.279824,
+      "high95": 0.38889
+    },
+    "abs_g_mag_3": {
+      "median": 11.6962,
+      "minus": 0.48231,
+      "plus": 0.609649,
+      "low95": 10.9927,
+      "high95": 12.5672
+    },
+    "a_photocentre_mas": {
+      "median": 3.04954,
+      "minus": 0.0366115,
+      "plus": 0.0387632,
+      "low95": 2.97891,
+      "high95": 3.13291
+    },
+    "inc_in_deg": {
+      "median": 84.7188,
+      "minus": 1.12764,
+      "plus": 11.6452,
+      "low95": 83.1391,
+      "high95": 96.8922
+    },
+    "dnode_deg": {
+      "median": -0.247097,
+      "minus": 84.7095,
+      "plus": 85.0714,
+      "low95": -89.2292,
+      "high95": 89.3923
+    },
+    "mutual_inclination_deg": {
+      "median": 73.1066,
+      "minus": 65.9742,
+      "plus": 14.5921,
+      "low95": 1.12087,
+      "high95": 89.6301
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -0.000135882,
+      "minus": 0.00643915,
+      "plus": 0.0064613,
+      "low95": -0.0131546,
+      "high95": 0.013187
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -0.00054478,
+      "minus": 0.0255707,
+      "plus": 0.0256911,
+      "low95": -0.05209,
+      "high95": 0.0524111
+    },
+    "impact_rate_per_yr": {
+      "median": -4.6784e-06,
+      "minus": 0.00133485,
+      "plus": 0.00129309,
+      "low95": -0.00271867,
+      "high95": 0.00268506
+    },
+    "ltt_amplitude_s": {
+      "median": 241.63,
+      "minus": 37.4969,
+      "plus": 54.1009,
+      "low95": 192.38,
+      "high95": 330.895
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 330.575,
+      "minus": 64.0634,
+      "plus": 52.0877,
+      "low95": 250.296,
+      "high95": 409.235
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 85.9676,
+      "minus": 14.408,
+      "plus": 21.3227,
+      "low95": 59.6995,
+      "high95": 138.692
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 5.52167,
+      "minus": 0.82003,
+      "plus": 1.4608,
+      "low95": 4.35245,
+      "high95": 8.19029
+    },
+    "k_a_kms": {
+      "median": 62.1684,
+      "minus": 14.2493,
+      "plus": 16.9312,
+      "low95": 38.8521,
+      "high95": 96.4921
+    },
+    "k_b_kms": {
+      "median": 100.724,
+      "minus": 14.2599,
+      "plus": 10.5782,
+      "low95": 68.0182,
+      "high95": 117.75
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0917564,
+      "minus": 0.00901784,
+      "plus": 0.0104323,
+      "low95": 0.0750763,
+      "high95": 0.114041
+    },
+    "jitter_time_s": {
+      "median": 3.68698,
+      "minus": 2.30742,
+      "plus": 6.09575,
+      "low95": 0.928304,
+      "high95": 18.819
+    },
+    "jitter_depth_rel": {
+      "median": 0.00538863,
+      "minus": 0.002649,
+      "plus": 0.00660512,
+      "low95": 0.0021079,
+      "high95": 0.0248856
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77102,
+      "minus": 0.000289881136268,
+      "plus": 0.000303583685309,
+      "low95": 2459856.77057,
+      "high95": 2459856.77151
+    },
+    "period_in_d": {
+      "median": 1.75825933142,
+      "minus": 2.22523871329e-06,
+      "plus": 6.94900186504e-07,
+      "low95": 1.75825668211,
+      "high95": 1.75826039859
+    },
+    "secondary_offset_d": {
+      "median": 0.000118130821023,
+      "minus": 9.74062878463e-05,
+      "plus": 0.000101896931479,
+      "low95": -7.42938196633e-05,
+      "high95": 0.000315065032756
+    },
+    "mutual_inclination_histogram": {
+      "0-10": 0.1965,
+      "10-20": 0.28,
+      "20-30": 0.0112,
+      "30-40": 0.0022,
+      "40-50": 0.0005,
+      "50-60": 0.0008,
+      "60-70": 0.0037,
+      "70-80": 0.0435,
+      "80-90": 0.4615
+    }
+  },
+  "retrograde": {
+    "period_out_d": {
+      "median": 1447.28536244,
+      "minus": 2.77394023017,
+      "plus": 2.80495153183,
+      "low95": 1441.75601088,
+      "high95": 1452.95092534
+    },
+    "ecc_out": {
+      "median": 0.759777,
+      "minus": 0.01929,
+      "plus": 0.0203621,
+      "low95": 0.72236,
+      "high95": 0.80163
+    },
+    "omega_binary_deg": {
+      "median": 353.584,
+      "minus": 1.63568,
+      "plus": 1.62411,
+      "low95": 350.286,
+      "high95": 356.726
+    },
+    "t_peri_btjd": {
+      "median": 1631.03085714,
+      "minus": 4.13453924414,
+      "plus": 3.80327781525,
+      "low95": 1622.25383232,
+      "high95": 1638.29377236
+    },
+    "inc_out_deg": {
+      "median": 96.4855,
+      "minus": 0.708813,
+      "plus": 0.710565,
+      "low95": 95.0925,
+      "high95": 97.9392
+    },
+    "node_out_deg": {
+      "median": 290.468,
+      "minus": 0.490969,
+      "plus": 0.500418,
+      "low95": 289.49,
+      "high95": 291.431
+    },
+    "parallax_mas": {
+      "median": 9.87581,
+      "minus": 0.0209044,
+      "plus": 0.0210577,
+      "low95": 9.83432,
+      "high95": 9.91823
+    },
+    "m_a_msun": {
+      "median": 0.493055,
+      "minus": 0.0579514,
+      "plus": 0.031187,
+      "low95": 0.35326,
+      "high95": 0.543201
+    },
+    "m_b_msun": {
+      "median": 0.302755,
+      "minus": 0.0798472,
+      "plus": 0.101116,
+      "low95": 0.177001,
+      "high95": 0.47576
+    },
+    "m_ab_msun": {
+      "median": 0.795504,
+      "minus": 0.0553686,
+      "plus": 0.0475529,
+      "low95": 0.698764,
+      "high95": 0.877171
+    },
+    "m3_msun": {
+      "median": 0.191155,
+      "minus": 0.0321465,
+      "plus": 0.0494567,
+      "low95": 0.146319,
+      "high95": 0.270552
+    },
+    "mass_function_msun": {
+      "median": 0.00713467,
+      "minus": 0.00279729,
+      "plus": 0.00591709,
+      "low95": 0.00359941,
+      "high95": 0.0179411
+    },
+    "a_in_au": {
+      "median": 0.0264162,
+      "minus": 0.000627669,
+      "plus": 0.000516209,
+      "low95": 0.0252988,
+      "high95": 0.0272909
+    },
+    "a_out_au": {
+      "median": 2.49957,
+      "minus": 0.0573876,
+      "plus": 0.0464226,
+      "low95": 2.39255,
+      "high95": 2.58332
+    },
+    "r_a_rsun": {
+      "median": 0.488601,
+      "minus": 0.0576306,
+      "plus": 0.0455128,
+      "low95": 0.351124,
+      "high95": 0.5772
+    },
+    "r_b_rsun": {
+      "median": 0.310256,
+      "minus": 0.0790553,
+      "plus": 0.0992179,
+      "low95": 0.187533,
+      "high95": 0.486064
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.719227,
+      "minus": 0.0230003,
+      "plus": 0.0385654,
+      "low95": 0.684797,
+      "high95": 0.797815
+    },
+    "light_fraction_3_g": {
+      "median": 0.0722651,
+      "minus": 0.031019,
+      "plus": 0.0402829,
+      "low95": 0.0316522,
+      "high95": 0.136939
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.316843,
+      "minus": 0.0265202,
+      "plus": 0.042407,
+      "low95": 0.278906,
+      "high95": 0.385393
+    },
+    "abs_g_mag_3": {
+      "median": 11.7119,
+      "minus": 0.487039,
+      "plus": 0.603506,
+      "low95": 11.0156,
+      "high95": 12.6027
+    },
+    "a_photocentre_mas": {
+      "median": 3.04889,
+      "minus": 0.0360614,
+      "plus": 0.0398531,
+      "low95": 2.97845,
+      "high95": 3.1299
+    },
+    "inc_in_deg": {
+      "median": 95.1688,
+      "minus": 11.5304,
+      "plus": 1.21791,
+      "low95": 83.0927,
+      "high95": 96.8988
+    },
+    "dnode_deg": {
+      "median": 89.6015,
+      "minus": 262.866,
+      "plus": 83.5278,
+      "low95": -179.166,
+      "high95": 179.336
+    },
+    "mutual_inclination_deg": {
+      "median": 106.75,
+      "minus": 14.4482,
+      "plus": 66.2116,
+      "low95": 90.3675,
+      "high95": 178.847
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -0.000145135,
+      "minus": 0.00637494,
+      "plus": 0.00656641,
+      "low95": -0.013459,
+      "high95": 0.0132345
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -0.000585589,
+      "minus": 0.0253749,
+      "plus": 0.0261488,
+      "low95": -0.0534573,
+      "high95": 0.0528151
+    },
+    "impact_rate_per_yr": {
+      "median": -1.31817e-05,
+      "minus": 0.00138911,
+      "plus": 0.00129913,
+      "low95": -0.00282808,
+      "high95": 0.00257276
+    },
+    "ltt_amplitude_s": {
+      "median": 240.608,
+      "minus": 36.8653,
+      "plus": 53.4488,
+      "low95": 191.494,
+      "high95": 326.899
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 327.535,
+      "minus": 61.588,
+      "plus": 54.0547,
+      "low95": 247.851,
+      "high95": 407.054
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 85.4883,
+      "minus": 14.8623,
+      "plus": 20.2219,
+      "low95": 58.948,
+      "high95": 134.461
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 5.50216,
+      "minus": 0.813677,
+      "plus": 1.40606,
+      "low95": 4.30998,
+      "high95": 8.04931
+    },
+    "k_a_kms": {
+      "median": 61.9676,
+      "minus": 14.423,
+      "plus": 17.4513,
+      "low95": 39.2011,
+      "high95": 94.2265
+    },
+    "k_b_kms": {
+      "median": 100.636,
+      "minus": 14.6162,
+      "plus": 10.6634,
+      "low95": 70.1652,
+      "high95": 117.545
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0922335,
+      "minus": 0.00945317,
+      "plus": 0.00958343,
+      "low95": 0.0750123,
+      "high95": 0.113124
+    },
+    "jitter_time_s": {
+      "median": 3.7679,
+      "minus": 2.35997,
+      "plus": 6.27763,
+      "low95": 0.926337,
+      "high95": 18.0648
+    },
+    "jitter_depth_rel": {
+      "median": 0.00566912,
+      "minus": 0.00288074,
+      "plus": 0.00684034,
+      "low95": 0.00211534,
+      "high95": 0.0248781
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77102,
+      "minus": 0.000281996559352,
+      "plus": 0.000320014543831,
+      "low95": 2459856.77059,
+      "high95": 2459856.77152
+    },
+    "period_in_d": {
+      "median": 1.75825929442,
+      "minus": 2.18836065491e-06,
+      "plus": 7.08204026756e-07,
+      "low95": 1.75825666017,
+      "high95": 1.75826038616
+    },
+    "secondary_offset_d": {
+      "median": 0.000121868522585,
+      "minus": 0.00010212401643,
+      "plus": 9.65932229171e-05,
+      "low95": -7.53152512107e-05,
+      "high95": 0.00031673617324
+    },
+    "mutual_inclination_histogram": {
+      "90-100": 0.4552,
+      "100-110": 0.0485,
+      "110-120": 0.002,
+      "120-130": 0.001,
+      "130-140": 0.0005,
+      "140-150": 0.002,
+      "150-160": 0.021,
+      "160-170": 0.2745,
+      "170-180": 0.1953
+    }
+  },
+  "prograde_low": {
+    "period_out_d": {
+      "median": 1447.27040351,
+      "minus": 2.88153858089,
+      "plus": 2.84948100351,
+      "low95": 1441.52843666,
+      "high95": 1452.63622469
+    },
+    "ecc_out": {
+      "median": 0.759032,
+      "minus": 0.0187072,
+      "plus": 0.0206845,
+      "low95": 0.722018,
+      "high95": 0.802769
+    },
+    "omega_binary_deg": {
+      "median": 353.606,
+      "minus": 1.68744,
+      "plus": 1.63886,
+      "low95": 350.132,
+      "high95": 356.85
+    },
+    "t_peri_btjd": {
+      "median": 1631.12563588,
+      "minus": 4.24552770163,
+      "plus": 3.78351615008,
+      "low95": 1622.28350283,
+      "high95": 1638.43395491
+    },
+    "inc_out_deg": {
+      "median": 96.496,
+      "minus": 0.708438,
+      "plus": 0.67831,
+      "low95": 95.0529,
+      "high95": 97.9336
+    },
+    "node_out_deg": {
+      "median": 290.457,
+      "minus": 0.472099,
+      "plus": 0.503077,
+      "low95": 289.494,
+      "high95": 291.417
+    },
+    "parallax_mas": {
+      "median": 9.8764,
+      "minus": 0.0208748,
+      "plus": 0.0211491,
+      "low95": 9.83459,
+      "high95": 9.92011
+    },
+    "m_a_msun": {
+      "median": 0.497862,
+      "minus": 0.0563755,
+      "plus": 0.0306019,
+      "low95": 0.346731,
+      "high95": 0.547227
+    },
+    "m_b_msun": {
+      "median": 0.314893,
+      "minus": 0.0868993,
+      "plus": 0.0982693,
+      "low95": 0.176944,
+      "high95": 0.488065
+    },
+    "m_ab_msun": {
+      "median": 0.810741,
+      "minus": 0.0590881,
+      "plus": 0.0430101,
+      "low95": 0.708932,
+      "high95": 0.883102
+    },
+    "m3_msun": {
+      "median": 0.164714,
+      "minus": 0.0111592,
+      "plus": 0.011099,
+      "low95": 0.143056,
+      "high95": 0.186074
+    },
+    "mass_function_msun": {
+      "median": 0.00465245,
+      "minus": 0.000644662,
+      "plus": 0.000707031,
+      "low95": 0.00346173,
+      "high95": 0.0061279
+    },
+    "a_in_au": {
+      "median": 0.0265838,
+      "minus": 0.000662182,
+      "plus": 0.000462017,
+      "low95": 0.0254209,
+      "high95": 0.0273523
+    },
+    "a_out_au": {
+      "median": 2.48376,
+      "minus": 0.0584587,
+      "plus": 0.0411198,
+      "low95": 2.38012,
+      "high95": 2.553
+    },
+    "r_a_rsun": {
+      "median": 0.493499,
+      "minus": 0.0588112,
+      "plus": 0.046729,
+      "low95": 0.351964,
+      "high95": 0.586126
+    },
+    "r_b_rsun": {
+      "median": 0.32179,
+      "minus": 0.0840391,
+      "plus": 0.0952391,
+      "low95": 0.18666,
+      "high95": 0.495768
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.720921,
+      "minus": 0.0263369,
+      "plus": 0.037818,
+      "low95": 0.684229,
+      "high95": 0.801403
+    },
+    "light_fraction_3_g": {
+      "median": 0.0451014,
+      "minus": 0.00788289,
+      "plus": 0.00808569,
+      "low95": 0.0292779,
+      "high95": 0.0608897
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.294418,
+      "minus": 0.00936755,
+      "plus": 0.009523,
+      "low95": 0.276979,
+      "high95": 0.313784
+    },
+    "abs_g_mag_3": {
+      "median": 12.2194,
+      "minus": 0.179249,
+      "plus": 0.208586,
+      "low95": 11.8934,
+      "high95": 12.6854
+    },
+    "a_photocentre_mas": {
+      "median": 3.04813,
+      "minus": 0.0364717,
+      "plus": 0.039697,
+      "low95": 2.97744,
+      "high95": 3.12942
+    },
+    "inc_in_deg": {
+      "median": 84.7901,
+      "minus": 1.30315,
+      "plus": 11.7142,
+      "low95": 83.0526,
+      "high95": 96.9877
+    },
+    "dnode_deg": {
+      "median": -0.07083,
+      "minus": 7.20278,
+      "plus": 6.95678,
+      "low95": -15.3309,
+      "high95": 15.2387
+    },
+    "mutual_inclination_deg": {
+      "median": 12.3316,
+      "minus": 9.28577,
+      "plus": 2.81695,
+      "low95": 0.765809,
+      "high95": 21.0741
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -5.94908e-05,
+      "minus": 0.00625065,
+      "plus": 0.00614578,
+      "low95": -0.0127992,
+      "high95": 0.0127689
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -0.000293116,
+      "minus": 0.0249066,
+      "plus": 0.0244574,
+      "low95": -0.0510186,
+      "high95": 0.050778
+    },
+    "impact_rate_per_yr": {
+      "median": -5.37402e-05,
+      "minus": 0.00125669,
+      "plus": 0.00125437,
+      "low95": -0.00260941,
+      "high95": 0.00257139
+    },
+    "ltt_amplitude_s": {
+      "median": 208.555,
+      "minus": 10.0714,
+      "plus": 10.0858,
+      "low95": 188.949,
+      "high95": 228.636
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 273.207,
+      "minus": 14.5084,
+      "plus": 14.5858,
+      "low95": 244.431,
+      "high95": 300.856
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 79.1922,
+      "minus": 11.8564,
+      "plus": 14.5238,
+      "low95": 57.1348,
+      "high95": 113.701
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 4.8425,
+      "minus": 0.324427,
+      "plus": 0.343262,
+      "low95": 4.22557,
+      "high95": 5.53658
+    },
+    "k_a_kms": {
+      "median": 63.3105,
+      "minus": 15.0459,
+      "plus": 16.8065,
+      "low95": 38.8517,
+      "high95": 96.0004
+    },
+    "k_b_kms": {
+      "median": 100.335,
+      "minus": 14.2278,
+      "plus": 11.3603,
+      "low95": 68.9218,
+      "high95": 118.243
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0919378,
+      "minus": 0.00937334,
+      "plus": 0.0105668,
+      "low95": 0.0749411,
+      "high95": 0.1137
+    },
+    "jitter_time_s": {
+      "median": 3.76111,
+      "minus": 2.36971,
+      "plus": 6.22365,
+      "low95": 0.929303,
+      "high95": 18.0945
+    },
+    "jitter_depth_rel": {
+      "median": 0.00531227,
+      "minus": 0.00252469,
+      "plus": 0.00676522,
+      "low95": 0.00211499,
+      "high95": 0.0252823
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.7708,
+      "minus": 0.000126933213323,
+      "plus": 0.000120889395475,
+      "low95": 2459856.77054,
+      "high95": 2459856.77103
+    },
+    "period_in_d": {
+      "median": 1.75825726377,
+      "minus": 3.41133483461e-07,
+      "plus": 3.26647598525e-07,
+      "low95": 1.75825653993,
+      "high95": 1.75825791113
+    },
+    "secondary_offset_d": {
+      "median": 0.000116257550309,
+      "minus": 0.000100014204617,
+      "plus": 0.00010013270303,
+      "low95": -7.37373345312e-05,
+      "high95": 0.000315079929207
+    },
+    "mutual_inclination_histogram": {
+      "0-10": 0.4065,
+      "10-20": 0.561,
+      "20-30": 0.0272,
+      "30-40": 0.0045,
+      "40-50": 0.0008
+    }
+  },
+  "prograde_high": {
+    "period_out_d": {
+      "median": 1447.12610509,
+      "minus": 2.72170286146,
+      "plus": 2.79297011006,
+      "low95": 1441.73573804,
+      "high95": 1452.61927162
+    },
+    "ecc_out": {
+      "median": 0.760629,
+      "minus": 0.0193771,
+      "plus": 0.0213079,
+      "low95": 0.723579,
+      "high95": 0.804621
+    },
+    "omega_binary_deg": {
+      "median": 353.539,
+      "minus": 1.63545,
+      "plus": 1.70808,
+      "low95": 350.288,
+      "high95": 356.82
+    },
+    "t_peri_btjd": {
+      "median": 1630.99700401,
+      "minus": 4.17301855273,
+      "plus": 3.8832930647,
+      "low95": 1622.73672387,
+      "high95": 1638.57682959
+    },
+    "inc_out_deg": {
+      "median": 96.4963,
+      "minus": 0.681617,
+      "plus": 0.716114,
+      "low95": 95.1103,
+      "high95": 97.9139
+    },
+    "node_out_deg": {
+      "median": 290.458,
+      "minus": 0.505234,
+      "plus": 0.487876,
+      "low95": 289.483,
+      "high95": 291.414
+    },
+    "parallax_mas": {
+      "median": 9.8776,
+      "minus": 0.0208851,
+      "plus": 0.0201034,
+      "low95": 9.83618,
+      "high95": 9.9189
+    },
+    "m_a_msun": {
+      "median": 0.486858,
+      "minus": 0.0561848,
+      "plus": 0.0308781,
+      "low95": 0.337849,
+      "high95": 0.537119
+    },
+    "m_b_msun": {
+      "median": 0.300038,
+      "minus": 0.0815745,
+      "plus": 0.097079,
+      "low95": 0.172878,
+      "high95": 0.470509
+    },
+    "m_ab_msun": {
+      "median": 0.781861,
+      "minus": 0.0518729,
+      "plus": 0.046836,
+      "low95": 0.691998,
+      "high95": 0.859251
+    },
+    "m3_msun": {
+      "median": 0.231005,
+      "minus": 0.021241,
+      "plus": 0.0245144,
+      "low95": 0.190858,
+      "high95": 0.287989
+    },
+    "mass_function_msun": {
+      "median": 0.0117956,
+      "minus": 0.0025177,
+      "plus": 0.00337254,
+      "low95": 0.00740007,
+      "high95": 0.0208945
+    },
+    "a_in_au": {
+      "median": 0.0262643,
+      "minus": 0.000594181,
+      "plus": 0.000514303,
+      "low95": 0.0252169,
+      "high95": 0.0271038
+    },
+    "a_out_au": {
+      "median": 2.5177,
+      "minus": 0.0540218,
+      "plus": 0.0433262,
+      "low95": 2.42055,
+      "high95": 2.59078
+    },
+    "r_a_rsun": {
+      "median": 0.482627,
+      "minus": 0.0586995,
+      "plus": 0.0462978,
+      "low95": 0.334868,
+      "high95": 0.569729
+    },
+    "r_b_rsun": {
+      "median": 0.305683,
+      "minus": 0.0776189,
+      "plus": 0.0955037,
+      "low95": 0.18611,
+      "high95": 0.483395
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.719334,
+      "minus": 0.0221776,
+      "plus": 0.0379514,
+      "low95": 0.687269,
+      "high95": 0.802152
+    },
+    "light_fraction_3_g": {
+      "median": 0.105214,
+      "minus": 0.0164259,
+      "plus": 0.0189181,
+      "low95": 0.0748449,
+      "high95": 0.149209
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.350704,
+      "minus": 0.0176543,
+      "plus": 0.0215426,
+      "low95": 0.317843,
+      "high95": 0.400209
+    },
+    "abs_g_mag_3": {
+      "median": 11.2997,
+      "minus": 0.1804,
+      "plus": 0.184576,
+      "low95": 10.9191,
+      "high95": 11.6709
+    },
+    "a_photocentre_mas": {
+      "median": 3.05098,
+      "minus": 0.0373893,
+      "plus": 0.0399299,
+      "low95": 2.98087,
+      "high95": 3.1389
+    },
+    "inc_in_deg": {
+      "median": 84.8178,
+      "minus": 1.11043,
+      "plus": 11.4212,
+      "low95": 83.2525,
+      "high95": 96.7208
+    },
+    "dnode_deg": {
+      "median": 59.4714,
+      "minus": 147.16,
+      "plus": 28.2715,
+      "low95": -90.099,
+      "high95": 89.9432
+    },
+    "mutual_inclination_deg": {
+      "median": 86.351,
+      "minus": 4.44256,
+      "plus": 2.58296,
+      "low95": 75.007,
+      "high95": 89.8095
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": 7.17032e-06,
+      "minus": 0.00657013,
+      "plus": 0.00669749,
+      "low95": -0.0138186,
+      "high95": 0.0134633
+    },
+    "inc_in_change_over_data_deg": {
+      "median": 7.56297e-05,
+      "minus": 0.0261012,
+      "plus": 0.0266598,
+      "low95": -0.0548741,
+      "high95": 0.0536129
+    },
+    "impact_rate_per_yr": {
+      "median": -3.90148e-05,
+      "minus": 0.00134395,
+      "plus": 0.00136647,
+      "low95": -0.00281602,
+      "high95": 0.0027699
+    },
+    "ltt_amplitude_s": {
+      "median": 284.458,
+      "minus": 22.0407,
+      "plus": 24.8524,
+      "low95": 243.579,
+      "high95": 343.775
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 372.042,
+      "minus": 20.1241,
+      "plus": 21.9246,
+      "low95": 332.232,
+      "high95": 418.488
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 94.2454,
+      "minus": 16.4756,
+      "plus": 22.7508,
+      "low95": 63.7719,
+      "high95": 153.659
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 6.59573,
+      "minus": 0.683708,
+      "plus": 0.838784,
+      "low95": 5.3704,
+      "high95": 8.70232
+    },
+    "k_a_kms": {
+      "median": 61.5914,
+      "minus": 14.2974,
+      "plus": 16.9768,
+      "low95": 38.7595,
+      "high95": 94.8431
+    },
+    "k_b_kms": {
+      "median": 100.583,
+      "minus": 14.5784,
+      "plus": 10.5122,
+      "low95": 68.6883,
+      "high95": 117.504
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0919003,
+      "minus": 0.00889215,
+      "plus": 0.00987538,
+      "low95": 0.0753378,
+      "high95": 0.11316
+    },
+    "jitter_time_s": {
+      "median": 3.55017,
+      "minus": 2.17748,
+      "plus": 6.00767,
+      "low95": 0.92984,
+      "high95": 18.4264
+    },
+    "jitter_depth_rel": {
+      "median": 0.00549108,
+      "minus": 0.00276613,
+      "plus": 0.00661601,
+      "low95": 0.00211161,
+      "high95": 0.0251086
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77126,
+      "minus": 0.000138077884912,
+      "plus": 0.000149727333337,
+      "low95": 2459856.77099,
+      "high95": 2459856.77157
+    },
+    "period_in_d": {
+      "median": 1.75825990162,
+      "minus": 2.76403599564e-07,
+      "plus": 2.84039071374e-07,
+      "low95": 1.75825936393,
+      "high95": 1.75826053159
+    },
+    "secondary_offset_d": {
+      "median": 0.000119060499459,
+      "minus": 9.929018551e-05,
+      "plus": 0.000102419162374,
+      "low95": -8.49959497602e-05,
+      "high95": 0.000310946587571
+    },
+    "mutual_inclination_histogram": {
+      "40-50": 0.0003,
+      "50-60": 0.001,
+      "60-70": 0.0067,
+      "70-80": 0.087,
+      "80-90": 0.905
+    }
+  },
+  "retrograde_low": {
+    "period_out_d": {
+      "median": 1447.32323188,
+      "minus": 2.84960166451,
+      "plus": 2.74755267917,
+      "low95": 1441.62181708,
+      "high95": 1452.89955092
+    },
+    "ecc_out": {
+      "median": 0.75983,
+      "minus": 0.0191047,
+      "plus": 0.0206614,
+      "low95": 0.722199,
+      "high95": 0.803369
+    },
+    "omega_binary_deg": {
+      "median": 353.595,
+      "minus": 1.68075,
+      "plus": 1.6024,
+      "low95": 350.119,
+      "high95": 356.746
+    },
+    "t_peri_btjd": {
+      "median": 1631.02923105,
+      "minus": 4.07762267678,
+      "plus": 3.86816511137,
+      "low95": 1622.30516929,
+      "high95": 1638.35022514
+    },
+    "inc_out_deg": {
+      "median": 96.4985,
+      "minus": 0.713333,
+      "plus": 0.683076,
+      "low95": 95.078,
+      "high95": 97.9471
+    },
+    "node_out_deg": {
+      "median": 290.463,
+      "minus": 0.478462,
+      "plus": 0.480493,
+      "low95": 289.479,
+      "high95": 291.423
+    },
+    "parallax_mas": {
+      "median": 9.87681,
+      "minus": 0.02085,
+      "plus": 0.0203886,
+      "low95": 9.83451,
+      "high95": 9.91831
+    },
+    "m_a_msun": {
+      "median": 0.500395,
+      "minus": 0.0563514,
+      "plus": 0.0286781,
+      "low95": 0.361172,
+      "high95": 0.5471
+    },
+    "m_b_msun": {
+      "median": 0.308688,
+      "minus": 0.0832733,
+      "plus": 0.100077,
+      "low95": 0.176604,
+      "high95": 0.482794
+    },
+    "m_ab_msun": {
+      "median": 0.807968,
+      "minus": 0.0579411,
+      "plus": 0.0442936,
+      "low95": 0.70944,
+      "high95": 0.882574
+    },
+    "m3_msun": {
+      "median": 0.164127,
+      "minus": 0.0112554,
+      "plus": 0.0111232,
+      "low95": 0.142367,
+      "high95": 0.186052
+    },
+    "mass_function_msun": {
+      "median": 0.00464021,
+      "minus": 0.000660885,
+      "plus": 0.000714249,
+      "low95": 0.00342391,
+      "high95": 0.00610644
+    },
+    "a_in_au": {
+      "median": 0.0265535,
+      "minus": 0.000650543,
+      "plus": 0.000476623,
+      "low95": 0.025427,
+      "high95": 0.0273468
+    },
+    "a_out_au": {
+      "median": 2.48084,
+      "minus": 0.0564787,
+      "plus": 0.0429627,
+      "low95": 2.38014,
+      "high95": 2.55156
+    },
+    "r_a_rsun": {
+      "median": 0.496186,
+      "minus": 0.05685,
+      "plus": 0.046645,
+      "low95": 0.357002,
+      "high95": 0.585757
+    },
+    "r_b_rsun": {
+      "median": 0.31419,
+      "minus": 0.0798099,
+      "plus": 0.100509,
+      "low95": 0.189293,
+      "high95": 0.494392
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.71798,
+      "minus": 0.0235278,
+      "plus": 0.0391507,
+      "low95": 0.683713,
+      "high95": 0.799135
+    },
+    "light_fraction_3_g": {
+      "median": 0.0450656,
+      "minus": 0.00821217,
+      "plus": 0.00796175,
+      "low95": 0.0292013,
+      "high95": 0.0612689
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.294637,
+      "minus": 0.00952049,
+      "plus": 0.00969315,
+      "low95": 0.275942,
+      "high95": 0.313685
+    },
+    "abs_g_mag_3": {
+      "median": 12.2202,
+      "minus": 0.177162,
+      "plus": 0.21911,
+      "low95": 11.8878,
+      "high95": 12.6923
+    },
+    "a_photocentre_mas": {
+      "median": 3.04814,
+      "minus": 0.0338471,
+      "plus": 0.040462,
+      "low95": 2.98043,
+      "high95": 3.13255
+    },
+    "inc_in_deg": {
+      "median": 95.2352,
+      "minus": 11.7261,
+      "plus": 1.25656,
+      "low95": 82.9721,
+      "high95": 96.9677
+    },
+    "dnode_deg": {
+      "median": 146.356,
+      "minus": 323.57,
+      "plus": 30.6973,
+      "low95": -179.54,
+      "high95": 179.578
+    },
+    "mutual_inclination_deg": {
+      "median": 167.58,
+      "minus": 2.96397,
+      "plus": 9.33177,
+      "low95": 157.899,
+      "high95": 179.205
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -1.03274e-05,
+      "minus": 0.00645833,
+      "plus": 0.00622542,
+      "low95": -0.0137259,
+      "high95": 0.0129363
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -7.61084e-05,
+      "minus": 0.0257015,
+      "plus": 0.0247544,
+      "low95": -0.054707,
+      "high95": 0.0514107
+    },
+    "impact_rate_per_yr": {
+      "median": -4.81195e-05,
+      "minus": 0.00127404,
+      "plus": 0.00131124,
+      "low95": -0.00269842,
+      "high95": 0.00267251
+    },
+    "ltt_amplitude_s": {
+      "median": 208.423,
+      "minus": 10.4152,
+      "plus": 10.2607,
+      "low95": 188.306,
+      "high95": 228.388
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 272.628,
+      "minus": 14.2206,
+      "plus": 14.0504,
+      "low95": 243.117,
+      "high95": 301.227
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 79.3774,
+      "minus": 11.9984,
+      "plus": 15.0881,
+      "low95": 57.0268,
+      "high95": 114.573
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 4.838,
+      "minus": 0.324284,
+      "plus": 0.345705,
+      "low95": 4.2279,
+      "high95": 5.55801
+    },
+    "k_a_kms": {
+      "median": 62.3017,
+      "minus": 14.2873,
+      "plus": 17.2691,
+      "low95": 38.7497,
+      "high95": 94.7066
+    },
+    "k_b_kms": {
+      "median": 101.148,
+      "minus": 14.6336,
+      "plus": 10.4475,
+      "low95": 71.2352,
+      "high95": 118.216
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0919076,
+      "minus": 0.00933506,
+      "plus": 0.0101083,
+      "low95": 0.0743601,
+      "high95": 0.112497
+    },
+    "jitter_time_s": {
+      "median": 3.61578,
+      "minus": 2.22644,
+      "plus": 6.40626,
+      "low95": 0.924985,
+      "high95": 18.2585
+    },
+    "jitter_depth_rel": {
+      "median": 0.00550123,
+      "minus": 0.00273717,
+      "plus": 0.00685579,
+      "low95": 0.00211332,
+      "high95": 0.0236608
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77079,
+      "minus": 0.000127564184368,
+      "plus": 0.000120166689157,
+      "low95": 2459856.77053,
+      "high95": 2459856.77103
+    },
+    "period_in_d": {
+      "median": 1.75825727349,
+      "minus": 3.50682562988e-07,
+      "plus": 3.29352247475e-07,
+      "low95": 1.75825655029,
+      "high95": 1.75825791384
+    },
+    "secondary_offset_d": {
+      "median": 0.000118624601768,
+      "minus": 9.93203942403e-05,
+      "plus": 0.000102666407699,
+      "low95": -7.89930145325e-05,
+      "high95": 0.000314816010467
+    },
+    "mutual_inclination_histogram": {
+      "130-140": 0.0003,
+      "140-150": 0.0035,
+      "150-160": 0.0395,
+      "160-170": 0.5585,
+      "170-180": 0.3982
+    }
+  },
+  "retrograde_high": {
+    "period_out_d": {
+      "median": 1447.1410752,
+      "minus": 2.72050781248,
+      "plus": 2.85458492817,
+      "low95": 1441.80415746,
+      "high95": 1452.96244142
+    },
+    "ecc_out": {
+      "median": 0.759318,
+      "minus": 0.0187289,
+      "plus": 0.020499,
+      "low95": 0.722655,
+      "high95": 0.800554
+    },
+    "omega_binary_deg": {
+      "median": 353.585,
+      "minus": 1.65225,
+      "plus": 1.59479,
+      "low95": 350.11,
+      "high95": 356.662
+    },
+    "t_peri_btjd": {
+      "median": 1630.95894746,
+      "minus": 4.15883820812,
+      "plus": 3.74755177947,
+      "low95": 1622.25383232,
+      "high95": 1638.333733
+    },
+    "inc_out_deg": {
+      "median": 96.4941,
+      "minus": 0.699451,
+      "plus": 0.710572,
+      "low95": 95.1052,
+      "high95": 97.9275
+    },
+    "node_out_deg": {
+      "median": 290.465,
+      "minus": 0.479124,
+      "plus": 0.497839,
+      "low95": 289.498,
+      "high95": 291.414
+    },
+    "parallax_mas": {
+      "median": 9.87609,
+      "minus": 0.0209762,
+      "plus": 0.0213931,
+      "low95": 9.83513,
+      "high95": 9.91861
+    },
+    "m_a_msun": {
+      "median": 0.487734,
+      "minus": 0.0574729,
+      "plus": 0.0308664,
+      "low95": 0.346798,
+      "high95": 0.537848
+    },
+    "m_b_msun": {
+      "median": 0.298742,
+      "minus": 0.0816043,
+      "plus": 0.0984673,
+      "low95": 0.175055,
+      "high95": 0.465611
+    },
+    "m_ab_msun": {
+      "median": 0.784129,
+      "minus": 0.053348,
+      "plus": 0.0447455,
+      "low95": 0.692928,
+      "high95": 0.861052
+    },
+    "m3_msun": {
+      "median": 0.229803,
+      "minus": 0.0209463,
+      "plus": 0.0238846,
+      "low95": 0.191752,
+      "high95": 0.281354
+    },
+    "mass_function_msun": {
+      "median": 0.0115493,
+      "minus": 0.00236844,
+      "plus": 0.00342433,
+      "low95": 0.00738271,
+      "high95": 0.0196207
+    },
+    "a_in_au": {
+      "median": 0.0262897,
+      "minus": 0.000610261,
+      "plus": 0.000490844,
+      "low95": 0.0252282,
+      "high95": 0.0271227
+    },
+    "a_out_au": {
+      "median": 2.51847,
+      "minus": 0.054291,
+      "plus": 0.0409452,
+      "low95": 2.41961,
+      "high95": 2.59228
+    },
+    "r_a_rsun": {
+      "median": 0.482812,
+      "minus": 0.0577139,
+      "plus": 0.044921,
+      "low95": 0.348536,
+      "high95": 0.565918
+    },
+    "r_b_rsun": {
+      "median": 0.305846,
+      "minus": 0.0791261,
+      "plus": 0.0969879,
+      "low95": 0.183533,
+      "high95": 0.480728
+    },
+    "surface_brightness_ratio_b_a": {
+      "median": 0.719516,
+      "minus": 0.0221611,
+      "plus": 0.038258,
+      "low95": 0.687361,
+      "high95": 0.797226
+    },
+    "light_fraction_3_g": {
+      "median": 0.103757,
+      "minus": 0.0152002,
+      "plus": 0.0195165,
+      "low95": 0.0746592,
+      "high95": 0.144328
+    },
+    "light_fraction_3_g_of_node_twin": {
+      "median": 0.349486,
+      "minus": 0.0172261,
+      "plus": 0.0214163,
+      "low95": 0.316663,
+      "high95": 0.395026
+    },
+    "abs_g_mag_3": {
+      "median": 11.3157,
+      "minus": 0.187336,
+      "plus": 0.172066,
+      "low95": 10.9549,
+      "high95": 11.6757
+    },
+    "a_photocentre_mas": {
+      "median": 3.04772,
+      "minus": 0.0360658,
+      "plus": 0.0415026,
+      "low95": 2.97535,
+      "high95": 3.13166
+    },
+    "inc_in_deg": {
+      "median": 94.839,
+      "minus": 11.121,
+      "plus": 1.43684,
+      "low95": 83.2306,
+      "high95": 96.7636
+    },
+    "dnode_deg": {
+      "median": 89.6242,
+      "minus": 185.302,
+      "plus": 6.04488,
+      "low95": -102.783,
+      "high95": 102.176
+    },
+    "mutual_inclination_deg": {
+      "median": 93.6793,
+      "minus": 2.50328,
+      "plus": 4.52265,
+      "low95": 90.175,
+      "high95": 104.893
+    },
+    "inc_in_rate_deg_per_yr": {
+      "median": -0.000276086,
+      "minus": 0.00634995,
+      "plus": 0.00701951,
+      "low95": -0.0132913,
+      "high95": 0.0137519
+    },
+    "inc_in_change_over_data_deg": {
+      "median": -0.00102694,
+      "minus": 0.025298,
+      "plus": 0.0279187,
+      "low95": -0.0528373,
+      "high95": 0.0547873
+    },
+    "impact_rate_per_yr": {
+      "median": 2.73906e-05,
+      "minus": 0.00147835,
+      "plus": 0.0012927,
+      "low95": -0.00286167,
+      "high95": 0.00262072
+    },
+    "ltt_amplitude_s": {
+      "median": 282.409,
+      "minus": 20.809,
+      "plus": 25.514,
+      "low95": 243.182,
+      "high95": 336.874
+    },
+    "ltt_peak_to_peak_s": {
+      "median": 371.194,
+      "minus": 19.8347,
+      "plus": 21.7752,
+      "low95": 331.584,
+      "high95": 414.142
+    },
+    "third_body_delay_peak_to_peak_s": {
+      "median": 92.4617,
+      "minus": 15.7624,
+      "plus": 22.4955,
+      "low95": 63.979,
+      "high95": 144.497
+    },
+    "rv_semi_amplitude_outer_kms": {
+      "median": 6.52225,
+      "minus": 0.631621,
+      "plus": 0.863161,
+      "low95": 5.36771,
+      "high95": 8.40037
+    },
+    "k_a_kms": {
+      "median": 61.6317,
+      "minus": 14.7072,
+      "plus": 17.4218,
+      "low95": 38.9519,
+      "high95": 93.8087
+    },
+    "k_b_kms": {
+      "median": 100.281,
+      "minus": 14.5662,
+      "plus": 11.0152,
+      "low95": 70.0262,
+      "high95": 117.31
+    },
+    "jitter_gaia_mas": {
+      "median": 0.0919679,
+      "minus": 0.00901824,
+      "plus": 0.0100225,
+      "low95": 0.0748133,
+      "high95": 0.113685
+    },
+    "jitter_time_s": {
+      "median": 3.75102,
+      "minus": 2.36664,
+      "plus": 6.17404,
+      "low95": 0.919404,
+      "high95": 17.6995
+    },
+    "jitter_depth_rel": {
+      "median": 0.00561823,
+      "minus": 0.00284603,
+      "plus": 0.00658084,
+      "low95": 0.0021135,
+      "high95": 0.0253365
+    },
+    "t0_bjd_tdb": {
+      "median": 2459856.77127,
+      "minus": 0.000143607147038,
+      "plus": 0.000146058853716,
+      "low95": 2459856.77098,
+      "high95": 2459856.77156
+    },
+    "period_in_d": {
+      "median": 1.75825987258,
+      "minus": 2.54552244172e-07,
+      "plus": 2.97564701102e-07,
+      "low95": 1.75825936788,
+      "high95": 1.7582605132
+    },
+    "secondary_offset_d": {
+      "median": 0.000123913506917,
+      "minus": 0.000105173649118,
+      "plus": 9.73246996056e-05,
+      "low95": -7.9544365611e-05,
+      "high95": 0.00031599134962
+    },
+    "mutual_inclination_histogram": {
+      "90-100": 0.9032,
+      "100-110": 0.0897,
+      "110-120": 0.0047,
+      "120-130": 0.0018,
+      "130-140": 0.0005
+    }
+  },
+  "best_fit": {
+    "prograde_low": {
+      "ln_posterior": 1133.2450089489723,
+      "chi2_times": 118.92347328743294,
+      "chi2_gaia": 78.43610978695718,
+      "chi2_depths": 12.111440404782918,
+      "parameters": {
+        "ln_p_out": 7.276402095544774,
+        "secosw": 0.8575279222627088,
+        "sesinw": -0.10653509181664125,
+        "t_peri": 1629.0915546097956,
+        "cos_i_out": -0.11480944494267306,
+        "node_out": -1.214767408688533,
+        "ln_m_ab": -0.20745496810956565,
+        "ln_q_ab": 0.4309086868151079,
+        "ln_m3": -1.826338021954735,
+        "g_fraction_3": 0.04122259872291199,
+        "parallax": 9.880100533540483,
+        "ln_jit_gaia": -2.433301958118696,
+        "ln_jit_time": -10.284169751712987,
+        "cos_i_in": -0.1105573332041454,
+        "dnode": -0.014027055822125767,
+        "ln_r_a": -0.6994222393029201,
+        "ln_r_b": -1.1264376174869883,
+        "ln_sb_ratio": -0.32596996405383805,
+        "ln_jit_depth": -5.1169900733038896
+      },
+      "derived": {
+        "period_out_d": 1445.776889040742,
+        "ecc_out": 0.7467038632485785,
+        "omega_binary_deg": 352.9181373868947,
+        "t_peri_btjd": 1629.0915546097956,
+        "inc_out_deg": 96.5926342508048,
+        "node_out_deg": 290.39895439210346,
+        "parallax_mas": 9.880100533540483,
+        "m_a_msun": 0.49253945403242555,
+        "m_b_msun": 0.32011038207509096,
+        "m_ab_msun": 0.8126498361075165,
+        "m3_msun": 0.16100207563229274,
+        "mass_function_msun": 0.004315619029474286,
+        "a_in_au": 0.026604673052383593,
+        "a_out_au": 2.4801035149783193,
+        "r_a_rsun": 0.49687229416058226,
+        "r_b_rsun": 0.3241860766201478,
+        "surface_brightness_ratio_b_a": 0.7218268678590594,
+        "light_fraction_3_g": 0.04122259872291199,
+        "light_fraction_3_g_of_node_twin": 0.2894953379257198,
+        "abs_g_mag_3": 12.317823401655014,
+        "a_photocentre_mas": 3.041796891627011,
+        "inc_in_deg": 96.34744437315422,
+        "dnode_deg": -0.8036910976022114,
+        "mutual_inclination_deg": 0.8353650005986147,
+        "inc_in_rate_deg_per_yr": -0.0006494036875512063,
+        "inc_in_change_over_data_deg": -0.0025837164143638347,
+        "impact_rate_per_yr": -0.000129699682390727,
+        "ltt_amplitude_s": 203.2923209345105,
+        "ltt_peak_to_peak_s": 273.01849862727187,
+        "third_body_delay_peak_to_peak_s": 74.78784610154351,
+        "rv_semi_amplitude_outer_kms": 4.608744097920027,
+        "k_a_kms": 64.44535849773784,
+        "k_b_kms": 99.15917591811746,
+        "jitter_gaia_mas": 0.08774661805008072,
+        "jitter_time_s": 2.9522665668332597,
+        "jitter_depth_rel": 0.00599403738339853
+      },
+      "depths": [
+        {
+          "sector": 26,
+          "secondary": false,
+          "observed": 0.052799827751233215,
+          "model": 0.05485828773839163
+        },
+        {
+          "sector": 26,
+          "secondary": true,
+          "observed": 0.039476694304880926,
+          "model": 0.041967707230658124
+        },
+        {
+          "sector": 40,
+          "secondary": false,
+          "observed": 0.05584300994581324,
+          "model": 0.05486229803898351
+        },
+        {
+          "sector": 40,
+          "secondary": true,
+          "observed": 0.04374476171655074,
+          "model": 0.041970692092996524
+        },
+        {
+          "sector": 52,
+          "secondary": false,
+          "observed": 0.05531476021159936,
+          "model": 0.05486601098101986
+        },
+        {
+          "sector": 52,
+          "secondary": true,
+          "observed": 0.041839746500976105,
+          "model": 0.041973431135450545
+        },
+        {
+          "sector": 53,
+          "secondary": false,
+          "observed": 0.05565002219027696,
+          "model": 0.054866353960268135
+        },
+        {
+          "sector": 53,
+          "secondary": true,
+          "observed": 0.04173021347727219,
+          "model": 0.04197374132004363
+        },
+        {
+          "sector": 79,
+          "secondary": false,
+          "observed": 0.053524417189367936,
+          "model": 0.054978074271500386
+        },
+        {
+          "sector": 79,
+          "secondary": true,
+          "observed": 0.04089107312397076,
+          "model": 0.04205774290533658
+        },
+        {
+          "sector": 80,
+          "secondary": false,
+          "observed": 0.056097111643627955,
+          "model": 0.054978416382503
+        },
+        {
+          "sector": 80,
+          "secondary": true,
+          "observed": 0.04307562736201603,
+          "model": 0.04205799924909749
+        }
+      ]
+    },
+    "prograde_high": {
+      "ln_posterior": 1133.2564360719534,
+      "chi2_times": 116.65354946817406,
+      "chi2_gaia": 85.57503943297661,
+      "chi2_depths": 13.005283668260157,
+      "parameters": {
+        "ln_p_out": 7.277533819090435,
+        "secosw": 0.8725734045485813,
+        "sesinw": -0.10280239620545528,
+        "t_peri": 1631.0716921230696,
+        "cos_i_out": -0.11283910845810131,
+        "node_out": -1.217681162574922,
+        "ln_m_ab": -0.2504637287058421,
+        "ln_q_ab": 0.4568938805314186,
+        "ln_m3": -1.3920069179477175,
+        "g_fraction_3": 0.11956138006967199,
+        "parallax": 9.881346081277995,
+        "ln_jit_gaia": -2.497725395319395,
+        "ln_jit_time": -9.410534920283984,
+        "cos_i_in": -0.10388827261637551,
+        "dnode": 1.5507864648725016,
+        "ln_r_a": -0.7571742885071009,
+        "ln_r_b": -1.183675465995393,
+        "ln_sb_ratio": -0.32478285179485256,
+        "ln_jit_depth": -5.238463392055131
+      },
+      "derived": {
+        "period_out_d": 1447.414035011425,
+        "ecc_out": 0.7719526789910857,
+        "omega_binary_deg": 353.2806620216335,
+        "t_peri_btjd": 1631.0716921230696,
+        "inc_out_deg": 96.47900377069128,
+        "node_out_deg": 290.2320085918735,
+        "parallax_mas": 9.881346081277995,
+        "m_a_msun": 0.47662077987179136,
+        "m_b_msun": 0.3018189346457681,
+        "m_ab_msun": 0.7784397145175594,
+        "m3_msun": 0.24857593219982874,
+        "mass_function_msun": 0.014284836121202212,
+        "a_in_au": 0.026225982700750668,
+        "a_out_au": 2.526515237403742,
+        "r_a_rsun": 0.4689897862427048,
+        "r_b_rsun": 0.30615141902775894,
+        "surface_brightness_ratio_b_a": 0.7226842661961087,
+        "light_fraction_3_g": 0.11956138006967199,
+        "light_fraction_3_g_of_node_twin": 0.364512904473787,
+        "abs_g_mag_3": 11.161958252402917,
+        "a_photocentre_mas": 3.0576528958215223,
+        "inc_in_deg": 95.96311897772625,
+        "dnode_deg": 88.85351936320723,
+        "mutual_inclination_deg": 88.1951238118845,
+        "inc_in_rate_deg_per_yr": 0.0024400886964627056,
+        "inc_in_change_over_data_deg": 0.009755057604181161,
+        "impact_rate_per_yr": 0.0005093241522195476,
+        "ltt_amplitude_s": 303.1977885345325,
+        "ltt_peak_to_peak_s": 389.3435397376098,
+        "third_body_delay_peak_to_peak_s": 109.45398150529412,
+        "rv_semi_amplitude_outer_kms": 7.184251454610434,
+        "k_a_kms": 62.57557461813291,
+        "k_b_kms": 98.81692548687872,
+        "jitter_gaia_mas": 0.08227192205383806,
+        "jitter_time_s": 7.072457638076717,
+        "jitter_depth_rel": 0.005308407513228284
+      },
+      "depths": [
+        {
+          "sector": 26,
+          "secondary": false,
+          "observed": 0.052799827751233215,
+          "model": 0.054582370008131854
+        },
+        {
+          "sector": 26,
+          "secondary": true,
+          "observed": 0.039476694304880926,
+          "model": 0.041729449098770764
+        },
+        {
+          "sector": 40,
+          "secondary": false,
+          "observed": 0.05584300994581324,
+          "model": 0.05456361253218595
+        },
+        {
+          "sector": 40,
+          "secondary": true,
+          "observed": 0.04374476171655074,
+          "model": 0.04171560591140191
+        },
+        {
+          "sector": 52,
+          "secondary": false,
+          "observed": 0.05531476021159936,
+          "model": 0.05456050172877343
+        },
+        {
+          "sector": 52,
+          "secondary": true,
+          "observed": 0.041839746500976105,
+          "model": 0.041713237790946614
+        },
+        {
+          "sector": 53,
+          "secondary": false,
+          "observed": 0.05565002219027696,
+          "model": 0.05456096948429604
+        },
+        {
+          "sector": 53,
+          "secondary": true,
+          "observed": 0.04173021347727219,
+          "model": 0.041713649993955416
+        },
+        {
+          "sector": 79,
+          "secondary": false,
+          "observed": 0.053524417189367936,
+          "model": 0.05414438013755251
+        },
+        {
+          "sector": 79,
+          "secondary": true,
+          "observed": 0.04089107312397076,
+          "model": 0.04140101516625706
+        },
+        {
+          "sector": 80,
+          "secondary": false,
+          "observed": 0.056097111643627955,
+          "model": 0.05414213341297002
+        },
+        {
+          "sector": 80,
+          "secondary": true,
+          "observed": 0.04307562736201603,
+          "model": 0.041399334620266535
+        }
+      ]
+    },
+    "retrograde_low": {
+      "ln_posterior": 1133.3012257130724,
+      "chi2_times": 119.08781780487007,
+      "chi2_gaia": 78.97794757096281,
+      "chi2_depths": 12.706673935251684,
+      "parameters": {
+        "ln_p_out": 7.276334184396696,
+        "secosw": 0.8768384668943979,
+        "sesinw": -0.08878064123813101,
+        "t_peri": 1632.441033046444,
+        "cos_i_out": -0.12169950436837099,
+        "node_out": -1.2177093492975548,
+        "ln_m_ab": -0.2368190667805273,
+        "ln_q_ab": 0.6644500037975924,
+        "ln_m3": -1.7922773866001804,
+        "g_fraction_3": 0.04746597403915333,
+        "parallax": 9.870092434359412,
+        "ln_jit_gaia": -2.4397325919361625,
+        "ln_jit_time": -10.275862986880739,
+        "cos_i_in": -0.10454098383518438,
+        "dnode": 3.159622250494732,
+        "ln_r_a": -0.6548223332836405,
+        "ln_r_b": -1.309682382736541,
+        "ln_sb_ratio": -0.35273928570577645,
+        "ln_jit_depth": -5.5680329504724355
+      },
+      "derived": {
+        "period_out_d": 1445.6787080061745,
+        "ecc_out": 0.7767276992843719,
+        "omega_binary_deg": 354.2184567737176,
+        "t_peri_btjd": 1632.441033046444,
+        "inc_out_deg": 96.99019596437753,
+        "node_out_deg": 290.23039361162836,
+        "parallax_mas": 9.870092434359412,
+        "m_a_msun": 0.5210331074734101,
+        "m_b_msun": 0.2681009481933922,
+        "m_ab_msun": 0.7891340556668024,
+        "m3_msun": 0.16658036945398758,
+        "mass_function_msun": 0.0049487403100167806,
+        "a_in_au": 0.026345535927755532,
+        "a_out_au": 2.4646672007799175,
+        "r_a_rsun": 0.5195343583513469,
+        "r_b_rsun": 0.26990576950388473,
+        "surface_brightness_ratio_b_a": 0.7027603891741943,
+        "light_fraction_3_g": 0.04746597403915333,
+        "light_fraction_3_g_of_node_twin": 0.30113265558377816,
+        "abs_g_mag_3": 12.162505106076285,
+        "a_photocentre_mas": 3.085410388086221,
+        "inc_in_deg": 96.00072132765968,
+        "dnode_deg": -178.96698019102485,
+        "mutual_inclination_deg": 166.96825390848394,
+        "inc_in_rate_deg_per_yr": 0.0010090166293755716,
+        "inc_in_change_over_data_deg": 0.003924688468671889,
+        "impact_rate_per_yr": 0.0001909781720015661,
+        "ltt_amplitude_s": 212.7739716137912,
+        "ltt_peak_to_peak_s": 270.0851977126496,
+        "third_body_delay_peak_to_peak_s": 90.86754448201012,
+        "rv_semi_amplitude_outer_kms": 5.0945482174080405,
+        "k_a_kms": 55.077765702730986,
+        "k_b_kms": 107.0393059411553,
+        "jitter_gaia_mas": 0.08718416209309962,
+        "jitter_time_s": 2.97689249019944,
+        "jitter_depth_rel": 0.0038179832130779685
+      },
+      "depths": [
+        {
+          "sector": 26,
+          "secondary": false,
+          "observed": 0.052799827751233215,
+          "model": 0.05483510653397804
+        },
+        {
+          "sector": 26,
+          "secondary": true,
+          "observed": 0.039476694304880926,
+          "model": 0.041883678882634286
+        },
+        {
+          "sector": 40,
+          "secondary": false,
+          "observed": 0.05584300994581324,
+          "model": 0.054844716843601135
+        },
+        {
+          "sector": 40,
+          "secondary": true,
+          "observed": 0.04374476171655074,
+          "model": 0.041890601598987616
+        },
+        {
+          "sector": 52,
+          "secondary": false,
+          "observed": 0.05531476021159936,
+          "model": 0.05483340048154898
+        },
+        {
+          "sector": 52,
+          "secondary": true,
+          "observed": 0.041839746500976105,
+          "model": 0.041882502760511094
+        },
+        {
+          "sector": 53,
+          "secondary": false,
+          "observed": 0.05565002219027696,
+          "model": 0.0548312169078465
+        },
+        {
+          "sector": 53,
+          "secondary": true,
+          "observed": 0.04173021347727219,
+          "model": 0.04188057454076151
+        },
+        {
+          "sector": 79,
+          "secondary": false,
+          "observed": 0.053524417189367936,
+          "model": 0.054661200400834685
+        },
+        {
+          "sector": 79,
+          "secondary": true,
+          "observed": 0.04089107312397076,
+          "model": 0.04175478778150876
+        },
+        {
+          "sector": 80,
+          "secondary": false,
+          "observed": 0.056097111643627955,
+          "model": 0.05466287366075923
+        },
+        {
+          "sector": 80,
+          "secondary": true,
+          "observed": 0.04307562736201603,
+          "model": 0.04175602213256956
+        }
+      ]
+    },
+    "retrograde_high": {
+      "ln_posterior": 1133.5534302463705,
+      "chi2_times": 118.47765904346954,
+      "chi2_gaia": 85.5769712181123,
+      "chi2_depths": 13.541312411557557,
+      "parameters": {
+        "ln_p_out": 7.276692394590175,
+        "secosw": 0.8697591574702767,
+        "sesinw": -0.08817156750541251,
+        "t_peri": 1631.5063247656446,
+        "cos_i_out": -0.11539826102636291,
+        "node_out": -1.2164186754517334,
+        "ln_m_ab": -0.20896684031161153,
+        "ln_q_ab": 0.29250792303910905,
+        "ln_m3": -1.398739871041386,
+        "g_fraction_3": 0.11207753462775166,
+        "parallax": 9.873078724749135,
+        "ln_jit_gaia": -2.502694502439797,
+        "ln_jit_time": -9.948843813937982,
+        "cos_i_in": 0.11040698080909517,
+        "dnode": 1.6120522030728301,
+        "ln_r_a": -0.7628934333142525,
+        "ln_r_b": -1.0299147328343128,
+        "ln_sb_ratio": -0.2996615511241462,
+        "ln_jit_depth": -5.50813489046407
+      },
+      "derived": {
+        "period_out_d": 1446.1966576177547,
+        "ecc_out": 0.764255217319767,
+        "omega_binary_deg": 354.2114332634832,
+        "t_peri_btjd": 1631.5063247656446,
+        "inc_out_deg": 96.62659666022446,
+        "node_out_deg": 290.3043437757218,
+        "parallax_mas": 9.873078724749135,
+        "m_a_msun": 0.4646284348747161,
+        "m_b_msun": 0.346793706827965,
+        "m_ab_msun": 0.811422141702681,
+        "m3_msun": 0.24690790378798222,
+        "mass_function_msun": 0.01317132158752629,
+        "a_in_au": 0.0265912688083738,
+        "a_out_au": 2.5505058636107334,
+        "r_a_rsun": 0.4663152211447599,
+        "r_b_rsun": 0.35703740283865026,
+        "surface_brightness_ratio_b_a": 0.7410689922099968,
+        "light_fraction_3_g": 0.11207753462775166,
+        "light_fraction_3_g_of_node_twin": 0.3545215283772313,
+        "abs_g_mag_3": 11.230321576769333,
+        "a_photocentre_mas": 3.052532946634492,
+        "inc_in_deg": 83.66122324676594,
+        "dnode_deg": 92.36378759083948,
+        "mutual_inclination_deg": 93.06443270286474,
+        "inc_in_rate_deg_per_yr": -0.0038259335873113906,
+        "inc_in_change_over_data_deg": -0.01513725676136346,
+        "impact_rate_per_yr": 0.0008137813817738257,
+        "ltt_amplitude_s": 294.9400677404512,
+        "ltt_peak_to_peak_s": 383.1264573370268,
+        "third_body_delay_peak_to_peak_s": 99.48747814009113,
+        "rv_semi_amplitude_outer_kms": 6.894320897880725,
+        "k_a_kms": 69.88888746961237,
+        "k_b_kms": 93.63596789906516,
+        "jitter_gaia_mas": 0.08186411811001677,
+        "jitter_time_s": 4.128438056363256,
+        "jitter_depth_rel": 0.004053660858525805
+      },
+      "depths": [
+        {
+          "sector": 26,
+          "secondary": false,
+          "observed": 0.052799827751233215,
+          "model": 0.05487434209282279
+        },
+        {
+          "sector": 26,
+          "secondary": true,
+          "observed": 0.039476694304880926,
+          "model": 0.04217330237851674
+        },
+        {
+          "sector": 40,
+          "secondary": false,
+          "observed": 0.05584300994581324,
+          "model": 0.054870061975282616
+        },
+        {
+          "sector": 40,
+          "secondary": true,
+          "observed": 0.04374476171655074,
+          "model": 0.04216998876231105
+        },
+        {
+          "sector": 52,
+          "secondary": false,
+          "observed": 0.05531476021159936,
+          "model": 0.05484936659089625
+        },
+        {
+          "sector": 52,
+          "secondary": true,
+          "observed": 0.041839746500976105,
+          "model": 0.04215465658266734
+        },
+        {
+          "sector": 53,
+          "secondary": false,
+          "observed": 0.05565002219027696,
+          "model": 0.05484645461821687
+        },
+        {
+          "sector": 53,
+          "secondary": true,
+          "observed": 0.04173021347727219,
+          "model": 0.042152007604975346
+        },
+        {
+          "sector": 79,
+          "secondary": false,
+          "observed": 0.053524417189367936,
+          "model": 0.05418272330647981
+        },
+        {
+          "sector": 79,
+          "secondary": true,
+          "observed": 0.04089107312397076,
+          "model": 0.041647318635958074
+        },
+        {
+          "sector": 80,
+          "secondary": false,
+          "observed": 0.056097111643627955,
+          "model": 0.0541830189316677
+        },
+        {
+          "sector": 80,
+          "secondary": true,
+          "observed": 0.04307562736201603,
+          "model": 0.04164754284850352
+        }
+      ]
+    }
+  }
+}

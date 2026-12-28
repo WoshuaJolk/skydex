@@ -1,0 +1,184 @@
+# TIC 22131853: full tables
+
+Companion to `findings/tic-22131853-triple.md`. `verify_22131853.py` compares the printed numbers with the tables in this folder and recomputes the main ones.
+
+Author: Saurabh Prakash, Independent Researcher (@lightninGod100). Date: 2026-12-28.
+
+**The eclipse times support the eclipsing pair being one member of Gaia's {{nss.period['Orbital']|,.0f}} d orbit.** Headline masses, branch weights, and forecasts are conditional on the sampled side of the 180° photocentre node twin.
+
+The third star has {{group(low,3)}} M☉ if the orbits are nearly aligned (low tilt) or {{group(high,3)}} M☉ if they are nearly at right angles (high tilt). Both together give {{pm('m3_msun',3)}} M☉.
+
+Star A is hidden at the primary (deeper) eclipses, star B at the secondary ones. Star A is the bigger and brighter star.
+
+## 1. Prior art, checked {{X.archive_search.date}}
+
+{{t_prior()}}
+
+What was known, and by whom:
+- **The eclipsing pair**: Hartman et al. (2011), {{X.hartman.period_d|.7f}} d; also in VSX.
+- **The idea of timing it**: Pribulla et al. (2012) put it on their list of eclipsing pairs to be searched for companions.
+- **The outer orbit**: Gaia DR4, from the motion of the star's light on the sky: {{out0.period_d|.2f}} ± {{out0.period_error_d|.2f}} d, e = {{out0.ecc|.3f}} ± {{out0.ecc_error|.3f}}, inclination {{out0.inc_deg|.1f}} ± {{out0.inc_error_deg|.1f}}°, significance {{nss.significance['Orbital']|.1f}}. This detection is Gaia's, not ours.
+
+What we claim: the eclipse times support the eclipsing pair being one member of Gaia's {{nss.period['Orbital']|,.0f}} d orbit. We add the joint three-body fit with its forecasts. Headline masses, branch weights, and forecasts are conditional on the sampled side of the 180° photocentre node twin.
+
+We found no earlier link between the two orbits in the places above. That is not proof that none exists: the files of Pate's survey, which makes the same kind of test, are under embargo.
+
+## 2. Data
+
+{{t_sectors()}}
+
+- {{K.times.n}} eclipses, {{int((~ecl.secondary).sum())}} primary and {{int(ecl.secondary.sum())}} secondary. Median timing error {{K.times.median_error_s|.1f}} s. All light curves are TESS-SPOC (PDCSAP, corrected for the light of neighbours). The sectors span {{K.outer_orbits_covered_by_tess|.2f}} outer orbits, in four short visits.
+- Eclipse shapes were averaged over each exposure (30 minutes in Sector 26, 10 minutes in Sectors 40, 52 and 53, 200 s later).
+- Gaia: {{n_transits}} transits of epoch astrometry. Gaia times were converted from TCB to TDB.
+- The star: G {{X.star.g|.2f}}, BP {{X.star.bp|.2f}}, RP {{X.star.rp|.2f}}, Ks {{C.ks_mag|.3f}} ± {{C.ks_mag_error|.3f}}, proper motion {{X.star.pm_ra_mas_yr|.2f}} and {{X.star.pm_dec_mas_yr|.2f}} mas/yr, RUWE {{X.star.ruwe_dr3|.2f}} (DR3) and {{X.star.ruwe_dr4|.2f}} (DR4). ROSAT saw X-rays here, and Gaia flags spot-like variability, so the stars are active.
+
+## 3. Model and assumptions
+- Times: a constant period, plus light-travel delay, plus the third star's direct pull on the pair (quadrupole order), plus the turning of the pair's orbit. Compared with a direct REBOUND integration, the closed form is off by at most {{nbody.max_time_difference_s.min()|.2f}} to {{nbody.max_time_difference_s.max()|.2f}} s in {{len(nbody)}} checks.
+- Astrometry: position, motion, parallax and the orbit of the light centre.
+- Depths: two limb-darkened spheres whose orbit tips as the third star demands. We allow {{100*FIT.SECTOR_DEPTH_ERROR|.0f}}% error per sector.
+- Masses: 2MASS Ks with the relation of Mann et al. (2019), scatter {{FIT.KS_MODEL_ERROR|.2f}} mag. Radii follow Schweitzer et al. (2019) within {{100*FIT.RADIUS_SCATTER|.0f}}%.
+- **Assumed:** a circular inner orbit; a third star on the main sequence, for its Ks light; depth changes caused by geometry. Spots can also change depths.
+- The secondary eclipses come {{abs(K.secondary_offset_s)|.0f}} s {{'before' if K.secondary_offset_s < 0 else 'after'}} the midpoint between primaries. For an eccentric inner orbit that would mean e cos ω = {{K.inner_ecosw|.4f}}, so the assumption of a circle holds in that direction; e sin ω is not measured.
+- {{D.branches.prograde_low.n_dim}} sampled parameters. The pair's period, epoch and secondary offset, and Gaia's position and motion, are solved analytically.
+
+## 4. Convergence
+
+`converged: {{str(D.converged).lower()}}`, by the limits set before the run: split R-hat below {{D.limits.max_rhat}} and at least {{D.limits.min_steps_per_tau}} autocorrelation times.
+
+{{t_convergence()}}
+
+- {{D.branches.prograde_low.n_walkers}} walkers; one stored step is {{D.thin}} sampler steps. Each chain ran until it passed: {{min(d['n_steps']+d['discard'] for d in D.branches.values())}} to {{max(d['n_steps']+d['discard'] for d in D.branches.values())}} stored steps per branch.
+- **Barely passed.** The smallest length, {{D.min_steps_per_tau|.2f}} autocorrelation times, is just above the limit of {{D.limits.min_steps_per_tau}}, because sampling stopped once the limits were met. The largest R-hat, {{D.max_rhat|.4f}}, meets our limit but not the stricter target of 1.01 used in much recent work.
+- **Acceptance rate.** `diagnostics.json` prints values near {{min(K.acceptance.in_diagnostics.values())|.4f}} to {{max(K.acceptance.in_diagnostics.values())|.4f}}. That is a counting error in the script: it counts accepted moves on stored steps only and divides by all steps. The true rates are {{D.thin}} times higher, as in the table. The chains are not affected.
+- **Rounding.** The job wrote the pair's epoch in its table of draws to only 0.001 d. `tic22131853_posterior_draws.csv` therefore holds epochs, periods and offsets recomputed at full precision from each draw. The summary and forecast files never used the rounded values.
+
+## 5. Four families of solutions
+Each combines a sense of rotation (prograde: same as the outer orbit) with the angle between the two nodes (low: under 45° from in-line; high: over). No sampler crosses between them, so each has its own chain, and the evidences give the weights.
+
+{{t_branches()}}
+
+- Prograde in total: {{100*P.prograde_probability|.1f}}%. The sense of rotation is not determined.
+- Low families in total: {{100*K.low_tilt_weight|.1f}}%. **The data do not prefer aligned orbits over nearly perpendicular ones, or the reverse.**
+- Never quote one combined tilt. The run's summary file prints a median of {{com.mutual_inclination_deg.median|.1f}}° for all draws together; it has no physical meaning.
+- The "opposite node" row tests node and argument of periastron both turned by 180°. It fits far worse. It is not the node twin of section 8.
+
+## 6. Posterior: medians and 68% ranges
+
+{{t_posterior()}}
+
+- **The third star's mass has two separate peaks**: {{group(low,3)}} M☉ in the low families and {{group(high,3)}} M☉ in the high ones. The overall value, {{pm('m3_msun',3)}} M☉ (95%: {{com.m3_msun.low95|.3f}} to {{com.m3_msun.high95|.3f}}), has its median between the peaks. Quote it only with this note.
+- The two masses of the pair are poorly separated: their sum is known much better than either one.
+- Ephemeris in the three-body model: primary eclipses at BJD(TDB) {{com.t0_bjd_tdb.median|.5f}} + {{com.period_in_d.median|.8f}} d × n, before delays.
+- The outer orbit is {{com.a_out_au.median/com.a_in_au.median|.0f}} times wider than the inner one.
+
+## 7. What do the eclipse times show?
+
+**With Gaia's orbit held fixed.** Period, eccentricity, periastron time and argument of periastron are Gaia's; only the size and sign of the delay are fitted.
+- χ² falls from {{held.chi2_constant_period|.1f}} (constant period) to {{held.chi2_with_orbit|.1f}} for {{K.times.n}} times, with one more parameter. The best joint solutions, with measured errors only, give {{min(v['full']['chi2'] for v in K.times.best_points.values())|.1f}} to {{max(v['full']['chi2'] for v in K.times.best_points.values())|.1f}}. The scatter falls from {{K.times.rms_straight_line_min|.2f}} to {{K.times.best_points.prograde_low.full.rms_min|.2f}} minutes rms.
+- The fitted amplitude is {{abs(held.amplitude_s)|.0f}} ± {{held.amplitude_err_s|.0f}} s. Its sign says that the pair's argument of periastron is Gaia's {{out0.omega_deg|.1f}}° plus 180°. Gaia did not predict that sign: astrometry cannot tell this orbit from one with both the argument and the node turned by 180°, and the times strongly prefer this one. The light centre alone would give {{held.photocentre_amplitude_s|.0f}} s, a lower limit for the pair on the sampled side of section 8, because the third star's own light pulls the light centre back. The joint fit, which adds the third star's direct pull, has a light-travel semi-amplitude of {{pm('ltt_amplitude_s',0)}} s.
+- Each sector left out in turn:
+
+{{t_drop()}}
+
+**How strong is this?**
+- **All the evidence is in the differences between six sector averages.** If each sector gets its own free offset, Gaia's orbit improves χ² by only {{held.free_sector_offsets.gain|.3f}}. We see no drift within any sector, and expect none that we could measure.
+- {{100*held.phases_as_good_fraction|.1f}}% of {{held.phases_tried}} evenly spaced phases of Gaia's orbit fit the times as well as the true phase does. The times need a delay of plausible size; the match in phase alone is modest evidence.
+- None of our times lie near closest approach. The last one, around {{day(com.t_peri_btjd.median+com.period_out_d.median)}}, fell between the sectors used.
+- Primaries and secondaries shift together: r = {{K.times.primary_secondary_correlation|.3f}} for {{len(SECTORS)}} sector means.
+
+**Do the times alone find the orbit? No.** Light-travel orbits only, no Gaia value used, periods from 150 to 4000 d, eccentricity from 0 to 0.9. The last column asks how well each orbit predicts Gaia's transits, with only its size and direction on the sky (and the star's position, motion and parallax) free.
+
+{{t_aliases()}}
+
+- Several periods fit the times about equally well. The best one, {{alias[0].period_d|.0f}} d, fits slightly better than Gaia's orbit (Δχ² = {{held.chi2_with_orbit-alias[0].chi2_times|.1f}} for {{n_extra}} extra parameters). None of them fits Gaia: the joint fit gives χ² = {{best.prograde_low.chi2_gaia|.0f}} for Gaia's transits, no orbit at all {{K.times_alone.chi2_gaia_no_orbit|.0f}}. The table and the no-orbit value include an extra error of {{K.times_alone.gaia_jitter_mas|.3f}} mas.
+- The outer period and eccentricity therefore come from Gaia. Our joint fit barely changes them.
+- Without the third star's direct pull, at the same parameters, χ² of the times rises to between {{min(v['light_travel_only_same_parameters']['chi2'] for v in K.times.best_points.values())|.0f}} and {{max(v['light_travel_only_same_parameters']['chi2'] for v in K.times.best_points.values())|.0f}}. That does not prove the effect: Gaia's orbit with light travel only and a free size fits as well ({{held.chi2_with_orbit|.1f}}).
+
+## 8. The node twin: a second solution we did not sample
+Turning the outer node by 180° and changing the third star's share of the G light from f to 2 × m3/m(total) − f gives exactly the same times and the same sky motion. We sampled only the side where the light centre moves with the pair. So:
+- **the outer node is known only modulo 180°**, {{pm('node_out_deg',1)}}° or that plus 180°;
+- **the third star's light is not unique**: {{pm('light_fraction_3_g',3)}} of the G light on the sampled side, {{pm('light_fraction_3_g_of_node_twin',3)}} on the other. The posterior for the twin was never sampled.
+
+At unchanged parameters the depths notice the extra light: their χ² goes from {{K.node_twin.unchanged_parameters.chi2_depths[0]|.1f}} to {{K.node_twin.unchanged_parameters.chi2_depths[1]|.0f}}. After refitting the best point (a search, not a sampling), the twin does equally well:
+
+{{t_twin()}}
+
+Can brightness decide? Not for certain. The sampled side needs a third star of absolute G {{K.node_twin.abs_g_mag_3.sampled|.1f}}, the twin {{K.node_twin.abs_g_mag_3.twin|.1f}}. On the main sequence of Pecaut & Mamajek (2013) that means about {{K.node_twin.main_sequence_mass_for_that_g_msun.sampled|.2f}} and {{K.node_twin.main_sequence_mass_for_that_g_msun.twin|.2f}} M☉. The orbit gives {{pm('m3_msun',3)}} M☉ (95%: up to {{com.m3_msun.high95|.2f}}), so a normal single star fits the sampled side better. This argument is not part of the fit. Resolved spectra or images would settle it.
+
+## 9. Eclipse depths
+Weighted means per sector, with random errors only:
+
+{{t_depths()}}
+
+- No trend: {{K.depths.primary.slope_pct_per_yr|.3f}} ± {{K.depths.primary.slope_err_pct_per_yr|.3f}} percentage points per year for the primary and {{K.depths.secondary.slope_pct_per_yr|.3f}} ± {{K.depths.secondary.slope_err_pct_per_yr|.3f}} for the secondary.
+- The stars are active. Spots can change depths between sectors and could hide or imitate a small change caused by geometry.
+
+## 10. Gaia's velocities, not fitted
+- {{len(rv)}} epochs, {{K.gaia_velocities.with_value}} with a value, {{K.gaia_velocities.valid}} flagged valid; median signal-to-noise {{K.gaia_velocities.median_snr|.1f}}. Gaia fits a single star's spectrum to three blended ones, so the values are not the velocity of any one star. That is why they are left out.
+- Folded on the pair's period, with {{K.gaia_velocities.added_error_kms|.0f}} km/s added to the errors, the valid ones show {{K.gaia_velocities.sine_amplitude_kms|.0f}} ± {{K.gaia_velocities.sine_amplitude_err_kms|.0f}} km/s in the sense of star A, the brighter star. χ² falls only from {{K.gaia_velocities.chi2_constant|.0f}} to {{K.gaia_velocities.chi2_sine|.0f}}. This agrees in direction, nothing more.
+- Predictions for spectra that separate the stars: {{pm('k_a_kms',1)}} km/s for star A, {{pm('k_b_kms',1)}} km/s for star B, and {{pm('rv_semi_amplitude_outer_kms',1)}} km/s for the pair's centre over the outer orbit. Measuring the first two would fix the mass ratio.
+
+## 11. Stability
+
+{{t_stability()}}
+
+- {{len(runs)}} draws, {{S.years|,.0f}} years each, REBOUND (WHFast), three point masses. "Stable" means that both orbits stay bound and keep their size within 10%.
+- **This is not proof that the high-tilt solutions can exist.** At tilts near 90° the third star pumps up the eccentricity of the inner orbit (Kozai-Lidov cycles). In {{int(hi_runs.stars_touch_without_tides.sum())}} of {{len(hi_runs)}} such runs it peaks at {{hi_runs.max_ecc_in.min()|.3f}} or more, and the two stars would touch: their closest approach is {{hi_runs.closest_approach_over_radius_sum.min()|.2g}} to {{hi_runs.closest_approach_over_radius_sum.max()|.3f}} times the sum of their radii. The runs continue only because they treat the stars as points.
+- Tides and relativity are left out. In so close a pair they are expected to hold such growth back, and might let these solutions survive. We have not tested that, so we neither exclude the high-tilt families nor call them safe.
+- In the {{len(lo_runs)}} low-tilt runs the inner eccentricity stays below {{math.ceil(100*lo_runs.max_ecc_in.max())/100|.2f}}, and the stars never come closer than {{math.floor(100*lo_runs.closest_approach_over_radius_sum.min())/100|.2f}} times the sum of their radii.
+- {{S.years|,.0f}} years is about {{S.years*365.25/com.period_out_d.median|,.0f}} outer orbits, a test of short-term stability only.
+
+## 12. Forecasts
+Next closest approach of the third star: BJD {{2457000+F.periastron_btjd.median|.1f}} (+{{F.periastron_btjd.plus|.1f}}/−{{F.periastron_btjd.minus|.1f}} d), {{F.periastron_utc[:10]}}. From {{abs(F.window_days_from_periastron[0])}} days before to {{F.window_days_from_periastron[1]}} days after, the eclipses shift by an amount that depends on the tilt:
+
+| | Low tilt | High tilt |
+|---|---|---|
+| Shift within the window (min) | {{rng(swing['low'],2)}} | {{rng(swing['high'],2)}} |
+| Offset near {{ft(1452).utc_barycentric[:10]}} (min) | {{rng(ft(1452).low_offset_min,2)}} | {{rng(ft(1452).high_offset_min,2)}} |
+| Closest approach, BJD − 2457000 | {{rng(FT['periastron_btjd']['low'],1)}} | {{rng(FT['periastron_btjd']['high'],1)}} |
+
+- **2027 eclipse observations can help settle the mutual tilt.** From June 2027 on, the two forecasts are about 2σ apart (at most {{max(abs(e['gap_sigma']) for e in FT['eclipses'])|.1f}}σ), counting only the spread of each forecast. One tilt group would then fit clearly worse, but this alone would not be proof.
+- Both forecasts are conditional on the sampled side of the node twin. The single median over both groups ({{F.offset_swing_in_window_min.median|.2f}} minutes, in the forecast file of the run) lies between them and should not be used.
+
+Every tenth of the {{len(F.eclipses)}} forecast eclipses (all, by tilt group, are in `tic22131853_package_checks.json`, and for both groups together in `tic22131853_forecasts.json`):
+
+{{t_forecasts()}}
+
+- UTC and BJD are both barycentric; an observer on Earth sees the eclipse up to 8 minutes earlier or later.
+- The offsets are to be added to the constant-period time. The last column divides the distance between the two medians by their combined 68% ranges.
+- "Constant period" is the straight line through all TESS times: BJD {{F.linear_ephemeris.bjd_tdb_primary|.6f}} + {{F.linear_ephemeris.period_d|.8f}} d × (cycle − {{F.linear_ephemeris.cycle_of_that_eclipse}}).
+
+Predicted depth relative to the last TESS sectors (no change expected):
+
+{{t_yearly()}}
+
+**Where to look for the third star.** The run itself made no forecast of sky positions. We derived these from its posterior draws: the third star as seen from the pair, angle counted from north through east. The node twin puts it on the opposite side, so one resolved image would decide between the two.
+
+{{t_sky()}}
+
+## 13. The right star
+Position of the lost light in TESS difference images, relative to our star:
+
+{{t_centroids()}}
+
+- The errors are formal; the scatter between sectors is larger. The offsets are {{K.difference_images.smallest_offset_arcsec|.1f}} to {{K.difference_images.largest_offset_arcsec|.1f}}″ per sector (one TESS pixel is 21″) and average to {{K.difference_images.mean_offset_arcsec|.1f}} ± {{K.difference_images.error_arcsec|.1f}}″.
+- The two bright neighbours, G {{near_by.phot_g_mean_mag[near_by.sep_arcsec.between(38,40)].iloc[0]|.2f}} at {{near_by.sep_arcsec[near_by.sep_arcsec.between(38,40)].iloc[0]|.1f}}″ and G {{near_by.phot_g_mean_mag[near_by.sep_arcsec.between(41,42)].iloc[0]|.2f}} at {{near_by.sep_arcsec[near_by.sep_arcsec.between(41,42)].iloc[0]|.1f}}″, are never closer than {{K.difference_images.closest_to_g12p6_star_arcsec|.0f}} and {{K.difference_images.closest_to_g14p6_star_arcsec|.0f}}″ to the lost light. The brightest star nearby, G {{near_by.phot_g_mean_mag.min()|.1f}}, is {{near_by.sep_arcsec[near_by.phot_g_mean_mag.idxmin()]|.0f}}″ away.
+- The nearest neighbour, G {{near_by.phot_g_mean_mag[1]|.1f}} at {{near_by.sep_arcsec[1]|.0f}}″, gives only {{100*near_by.rp_flux_relative[1]|.1f}}% of our star's light, too little for dips of {{K.depths.primary.mean_pct|.1f}} and {{K.depths.secondary.mean_pct|.1f}}%.
+- An unrelated pair hidden within Gaia's resolution cannot be ruled out by images alone. But its eclipse times would then have no reason to follow Gaia's orbit.
+
+## 14. Running the fit again, limits of this package
+`tic22131853_fit_triple.py` runs on its own. It reads eclipses.csv, gaia_epoch_astrometry.csv and config.json from its own folder, from a subfolder `inputs`, or from the folder given with `--inputs`, with or without the prefix `tic22131853_`. The published run used:
+
+`{{run_command}}`
+
+- Do not leave out `--thin {{D.thin}}`: the default is `--thin 20`. Results go to `fit_output`, or to the folder given with `--outputs`. The run took {{run_minutes|.0f}} minutes on {{workers}} processes.
+- Pinned packages of the run: `emcee==3.1.6`, `h5py==3.12.1`, `rebound==4.4.7`. It also needs numpy, scipy, pandas and numba, whose versions were not pinned. The checks here ran with Python 3.12, numpy 2.0.2, scipy 1.18.1, pandas 2.3.3 and numba 0.68.1.
+- The model and the sampler are those of the published run. A private job runner started that run; its few helper functions (folders, chain file, convergence test) are now inside the script.
+- **Not included:** the programs that measured the eclipse times and depths and made the difference images; their results are in the tables. Also not included: the full chains. This folder has every fourth of {{len(key)}} posterior draws and the key values of all.
+
+Limitations in short:
+1. The twin of section 8 was not sampled, although it fits as well as the sampled side. All headline masses, branch weights and forecasts are conditional on the sampled side.
+2. The timing result is support, not a detection of the orbit: {{100*held.phases_as_good_fraction|.0f}}% of phases fit as well.
+3. The high-tilt families hold {{100-100*K.low_tilt_weight|.0f}}% of the weight, but no run includes tides. If tides cannot save them, the third star's mass is the low value, {{group(low,3)}} M☉.
+4. R-hat of {{D.max_rhat|.3f}} is above 1.01, and one chain is only just long enough.
+5. The prior-art search has gaps, listed at the end of the table in section 1. The most relevant is the embargoed survey of Pate.

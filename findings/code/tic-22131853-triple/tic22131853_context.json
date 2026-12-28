@@ -1,0 +1,49 @@
+{
+ "note": "Facts entered by hand from public archives and searches; everything else in the documents comes from the other files.",
+ "star": {
+  "source": "Gaia DR4 gaia_source, queried 2026-12-28; 2MASS",
+  "ra_deg": 269.7470382,
+  "dec_deg": 35.9207157,
+  "pm_ra_mas_yr": -21.49,
+  "pm_dec_mas_yr": 126.15,
+  "g": 13.8819,
+  "bp": 15.2602,
+  "rp": 12.6826,
+  "ruwe_dr4": 7.56,
+  "ruwe_dr3": 6.25
+ },
+ "hartman": {
+  "source": "Hartman et al. (2011), table of eclipsing binaries, HAT-196-0006238",
+  "period_d": 1.7583431
+ },
+ "archive_search": {
+  "date": "2026-12-28",
+  "skydex_commit": "20c2df4c",
+  "table": [
+   ["Skydex main, commit 20c2df4c (08:24 UTC), all text files, by TIC, Gaia, 2MASS and HAT names", "No mention. The same search finds our earlier entry TIC 262605715"],
+   ["Skydex pull requests and issues", "No match"],
+   ["Hartman et al. (2011), HATNet, AJ 141, 166", "Discovery of the eclipsing pair: HAT-196-0006238, 1.7583431 d"],
+   ["Pribulla et al. (2012), DWARF project, AN 333, 754", "Lists the pair as a target for eclipse timing in search of companions. We found no published result for it"],
+   ["SIMBAD (CfA mirror)", "Listed as 1RXS J175859.8+355519, type EB? (possible eclipsing binary), spectral type dM4.0, with two references: Hartman et al. (2011) and Hejazi et al. (2022), next row"],
+   ["Hejazi et al. (2022), 2022ApJ...927..122H", "Chemical abundances of M dwarfs. No claim that the star is a triple"],
+   ["AAVSO VSX (VizieR copy at CfA)", "Eclipsing binary, 1.7583431 d"],
+   ["ATLAS variable stars, Heinze et al. (2018)", "Irregular variable at this position, best period 1.756944 d"],
+   ["Gaia DR4 binary-star table", "Orbital and OrbitalAlternative, 1447.06 and 1447.07 d. No eclipsing-binary entry"],
+   ["Gaia DR3", "RUWE 6.25; no orbit, no acceleration solution, no eclipsing-binary entry"],
+   ["VizieR at CfA, by position", "Not in Prša et al. (2022), Czavalinga et al. (2023), Borkovits et al. (2016), Kostov et al. (2022, 2024, 2025), IJspeert et al. (2021), ASAS-SN, ZTF, MSC, WDS, SB9 or El-Badry et al. (2021). A known star was found as a control in Prša et al."],
+   ["Villanova TESS eclipsing binaries", "Unclear: the live page showed an empty template for this star, then stopped answering"],
+   ["ExoFOP-TESS", "No TOI, no community candidate, no observations"],
+   ["DataCite and Zenodo by seven names", "Nothing on this star. TIC 262605715 is found as a control"],
+   ["Zenodo, files inside seven records on eclipse timing of Gaia DR4 orbits: 25149326, 25307447, 25244484, 24972171, 24946743, 24817706, 25597508", "No mention, including the 520 candidates and 1839 tested systems of 25149326. Two files could not be downloaded"],
+   ["Zenodo, files inside other recent records on triples and Gaia DR4", "Incomplete: 24 of 335 records fully read, no mention"],
+   ["Zenodo catalogues of triples, eclipse timing and star pairs: Boubée 25597508; Roberts 25704329, 25668010 and 25623996; Kadlec 25662272; Stasiulis 25652004; Dufoing 25507298", "No match"],
+   ["Pate, Zenodo 25662858 (version 1.4.0, 2026-12-26)", "Not checked: all five versions are under embargo. The public description says that TESS eclipse times were compared with the Gaia DR4 orbits of 3,155 eclipsing binaries and follow them in 207 stars, which are not named there. This star could be among them"],
+   ["arXiv metadata by all names", "Nothing"],
+   ["arXiv full texts, 195 papers on triples, eclipse timing and Gaia DR4 binaries", "194 read by machine, no mention; 2610.28575 could not be opened"],
+   ["OpenAlex by name", "Only Pribulla et al. (2012). By TIC and Gaia names, through the Skydex checker: nothing"],
+   ["GitHub code search and nine public Gaia DR4 or eclipsing-binary projects", "No listing as a triple. Antimatter543/oddball-worlds lists the known pair (1.7583 d); CemreMetin/tess-planet-hunter lists half its period (0.87932 d) and flags it as a binary"],
+   ["Web search", "Nothing on this star"],
+   ["Not checked", "The files of Pate (Zenodo 25662858, embargo), CDS VizieR (down), ADS full text, and tables the VizieR copy does not serve: J/A+A/674/A16, J/MNRAS/526/2830, J/A+A/695/A209, and the lists of Rappaport et al. (2022, 2023), Mitnyan et al. (2024), Kristiansen et al. (2022) and Powell et al. (2021). The Planet Hunters lists of M dwarf eclipsing binaries were not searched as such"]
+  ]
+ }
+}

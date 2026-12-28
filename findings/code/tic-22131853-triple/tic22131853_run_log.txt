@@ -1,0 +1,84 @@
+--- run 2f09611bb4a44908a7d8cc6dc20fe46a on ec019670d062, 2026-12-28T05:38:45.176+00:00
+TIC 22131853: 137 eclipses, 83 Gaia transits, 12 sector depths; 8 workers
+[prograde_low] 0 of at most 6000 stored steps (each 100 steps) in chain.h5
+  best ln(posterior) 1134.5; 8 starts within 10 of it; the opposite node is worse by 14.6
+[prograde_low] step 500/6000: max R-hat 1.137, 23 autocorrelation times, best ln(posterior) 1134.2, 0.60 s per stored step
+[prograde_low] step 1000/6000: max R-hat 1.081, 32 autocorrelation times, best ln(posterior) 1134.2, 0.60 s per stored step
+[prograde_low] step 1500/6000: max R-hat 1.042, 40 autocorrelation times, best ln(posterior) 1134.2, 0.60 s per stored step
+[prograde_low] step 2000/6000: max R-hat 1.033, 52 autocorrelation times, best ln(posterior) 1134.2, 0.59 s per stored step
+[prograde_high] 0 of at most 6000 stored steps (each 100 steps) in chain.h5
+  best ln(posterior) 1134.7; 8 starts within 10 of it; the opposite node is worse by 169.5
+[prograde_high] step 500/6000: max R-hat 1.150, 17 autocorrelation times, best ln(posterior) 1134.7, 0.50 s per stored step
+[prograde_high] step 1000/6000: max R-hat 1.061, 25 autocorrelation times, best ln(posterior) 1134.7, 0.52 s per stored step
+[prograde_high] step 1500/6000: max R-hat 1.048, 32 autocorrelation times, best ln(posterior) 1134.7, 0.52 s per stored step
+[prograde_high] step 2000/6000: max R-hat 1.044, 35 autocorrelation times, best ln(posterior) 1134.7, 0.52 s per stored step
+[prograde_high] step 2500/6000: max R-hat 1.042, 39 autocorrelation times, best ln(posterior) 1134.7, 0.51 s per stored step
+[prograde_high] step 3000/6000: max R-hat 1.038, 43 autocorrelation times, best ln(posterior) 1134.7, 0.51 s per stored step
+[prograde_high] step 3500/6000: max R-hat 1.040, 49 autocorrelation times, best ln(posterior) 1134.7, 0.51 s per stored step
+[prograde_high] step 4000/6000: max R-hat 1.039, 56 autocorrelation times, best ln(posterior) 1134.7, 0.52 s per stored step
+[retrograde_low] 0 of at most 6000 stored steps (each 100 steps) in chain.h5
+  best ln(posterior) 1134.5; 8 starts within 10 of it; the opposite node is worse by 14.5
+[retrograde_low] step 500/6000: max R-hat 1.121, 22 autocorrelation times, best ln(posterior) 1133.5, 0.60 s per stored step
+[retrograde_low] step 1000/6000: max R-hat 1.053, 32 autocorrelation times, best ln(posterior) 1133.5, 0.61 s per stored step
+[retrograde_low] step 1500/6000: max R-hat 1.035, 43 autocorrelation times, best ln(posterior) 1133.5, 0.62 s per stored step
+[retrograde_low] step 2000/6000: max R-hat 1.024, 54 autocorrelation times, best ln(posterior) 1133.5, 0.62 s per stored step
+[retrograde_high] 0 of at most 6000 stored steps (each 100 steps) in chain.h5
+  best ln(posterior) 1134.7; 8 starts within 10 of it; the opposite node is worse by 173.9
+[retrograde_high] step 500/6000: max R-hat 1.143, 16 autocorrelation times, best ln(posterior) 1134.7, 0.55 s per stored step
+[retrograde_high] step 1000/6000: max R-hat 1.105, 21 autocorrelation times, best ln(posterior) 1134.7, 0.54 s per stored step
+[retrograde_high] step 1500/6000: max R-hat 1.074, 26 autocorrelation times, best ln(posterior) 1134.7, 0.53 s per stored step
+[retrograde_high] step 2000/6000: max R-hat 1.044, 35 autocorrelation times, best ln(posterior) 1134.7, 0.52 s per stored step
+[retrograde_high] step 2500/6000: max R-hat 1.047, 45 autocorrelation times, best ln(posterior) 1134.7, 0.51 s per stored step
+[retrograde_high] step 3000/6000: max R-hat 1.038, 47 autocorrelation times, best ln(posterior) 1134.7, 0.50 s per stored step
+[retrograde_high] step 3500/6000: max R-hat 1.043, 50 autocorrelation times, best ln(posterior) 1134.7, 0.50 s per stored step
+ln(evidence): {'prograde_low': (1087.073289650234, 0.0006351854270860713), 'prograde_high': (1087.0763873537894, 0.016242741064502297), 'retrograde_low': (1087.0629283070066, 0.01374789332930959), 'retrograde_high': (1087.0566157479493, 0.00727843728964217)}; weights {'prograde_low': np.float64(0.251), 'prograde_high': np.float64(0.252), 'retrograde_low': np.float64(0.249), 'retrograde_high': np.float64(0.247)}
+[stability] 48 of 48 integrations of 5000 years to do
+[stability] prograde_low 4: stable=True, tilt 14.9 deg, max e_in 0.000, energy error 1.6e-09, 14 s
+[stability] prograde_low 7: stable=True, tilt 14.0 deg, max e_in 0.025, energy error 7.9e-10, 14 s
+[stability] prograde_low 3: stable=True, tilt 1.0 deg, max e_in 0.006, energy error 9.4e-11, 14 s
+[stability] prograde_low 1: stable=True, tilt 1.1 deg, max e_in 0.014, energy error 1.9e-08, 14 s
+[stability] prograde_low 0: stable=True, tilt 0.8 deg, max e_in 0.012, energy error 3.9e-08, 14 s
+[stability] prograde_low 6: stable=True, tilt 5.2 deg, max e_in 0.014, energy error 2.4e-09, 14 s
+[stability] prograde_low 2: stable=True, tilt 15.3 deg, max e_in 0.007, energy error 2.1e-09, 14 s
+[stability] prograde_low 5: stable=True, tilt 2.5 deg, max e_in 0.029, energy error 4.7e-12, 14 s
+[stability] prograde_low 8: stable=True, tilt 13.8 deg, max e_in 0.003, energy error 1.5e-09, 14 s
+[stability] prograde_low 9: stable=True, tilt 4.8 deg, max e_in 0.009, energy error 1.3e-09, 14 s
+[stability] prograde_low 11: stable=True, tilt 13.3 deg, max e_in 0.007, energy error 7.7e-10, 14 s
+[stability] prograde_low 10: stable=True, tilt 3.1 deg, max e_in 0.026, energy error 2.4e-07, 14 s
+[stability] prograde_high 0: stable=True, tilt 88.2 deg, max e_in 0.992, energy error 2.0e-05, 14 s
+[stability] prograde_high 3: stable=True, tilt 85.9 deg, max e_in 0.985, energy error 6.2e-05, 14 s
+[stability] prograde_high 1: stable=True, tilt 89.5 deg, max e_in 0.994, energy error 2.0e-05, 14 s
+[stability] prograde_high 2: stable=True, tilt 89.3 deg, max e_in 0.994, energy error 2.6e-05, 14 s
+[stability] prograde_high 4: stable=True, tilt 87.7 deg, max e_in 0.990, energy error 2.7e-05, 14 s
+[stability] prograde_high 5: stable=True, tilt 83.4 deg, max e_in 0.974, energy error 3.1e-06, 14 s
+[stability] prograde_high 6: stable=True, tilt 83.3 deg, max e_in 0.974, energy error 5.9e-05, 15 s
+[stability] prograde_high 9: stable=True, tilt 89.4 deg, max e_in 0.994, energy error 4.0e-05, 14 s
+[stability] prograde_high 7: stable=True, tilt 83.8 deg, max e_in 0.981, energy error 1.0e-04, 15 s
+[stability] prograde_high 8: stable=True, tilt 86.3 deg, max e_in 0.988, energy error 4.7e-06, 15 s
+[stability] prograde_high 10: stable=True, tilt 84.7 deg, max e_in 0.987, energy error 3.9e-05, 15 s
+[stability] prograde_high 11: stable=True, tilt 82.1 deg, max e_in 0.961, energy error 2.4e-05, 15 s
+[stability] retrograde_low 0: stable=True, tilt 167.0 deg, max e_in 0.014, energy error 3.4e-09, 14 s
+[stability] retrograde_low 1: stable=True, tilt 167.3 deg, max e_in 0.010, energy error 2.5e-09, 14 s
+[stability] retrograde_low 4: stable=True, tilt 161.7 deg, max e_in 0.005, energy error 1.9e-09, 14 s
+[stability] retrograde_low 3: stable=True, tilt 165.7 deg, max e_in 0.015, energy error 1.9e-09, 14 s
+[stability] retrograde_low 2: stable=True, tilt 161.3 deg, max e_in 0.011, energy error 1.6e-09, 14 s
+[stability] retrograde_low 7: stable=True, tilt 178.6 deg, max e_in 0.004, energy error 1.2e-09, 14 s
+[stability] retrograde_low 5: stable=True, tilt 167.8 deg, max e_in 0.022, energy error 2.7e-09, 14 s
+[stability] retrograde_low 6: stable=True, tilt 179.0 deg, max e_in 0.015, energy error 2.1e-09, 14 s
+[stability] retrograde_low 8: stable=True, tilt 164.4 deg, max e_in 0.004, energy error 2.4e-09, 14 s
+[stability] retrograde_low 11: stable=True, tilt 167.0 deg, max e_in 0.004, energy error 2.3e-09, 14 s
+[stability] retrograde_low 9: stable=True, tilt 165.7 deg, max e_in 0.007, energy error 1.1e-09, 14 s
+[stability] retrograde_low 10: stable=True, tilt 158.1 deg, max e_in 0.004, energy error 2.9e-08, 14 s
+[stability] retrograde_high 0: stable=True, tilt 93.1 deg, max e_in 1.000, energy error 4.4e-06, 14 s
+[stability] retrograde_high 1: stable=True, tilt 90.6 deg, max e_in 0.996, energy error 3.6e-06, 14 s
+[stability] retrograde_high 2: stable=True, tilt 90.3 deg, max e_in 0.997, energy error 6.2e-06, 14 s
+[stability] retrograde_high 3: stable=True, tilt 111.3 deg, max e_in 0.929, energy error 4.1e-07, 15 s
+[stability] retrograde_high 4: stable=True, tilt 91.8 deg, max e_in 0.998, energy error 1.4e-05, 14 s
+[stability] retrograde_high 5: stable=True, tilt 93.4 deg, max e_in 1.000, energy error 2.3e-07, 14 s
+[stability] retrograde_high 6: stable=True, tilt 92.4 deg, max e_in 0.999, energy error 2.5e-05, 14 s
+[stability] retrograde_high 7: stable=True, tilt 103.8 deg, max e_in 0.974, energy error 2.1e-05, 14 s
+[stability] retrograde_high 8: stable=True, tilt 90.2 deg, max e_in 0.996, energy error 1.3e-06, 14 s
+[stability] retrograde_high 9: stable=True, tilt 90.4 deg, max e_in 0.995, energy error 6.4e-06, 14 s
+[stability] retrograde_high 10: stable=True, tilt 94.2 deg, max e_in 1.000, energy error 7.8e-06, 14 s
+[stability] retrograde_high 11: stable=True, tilt 90.3 deg, max e_in 0.996, energy error 2.6e-06, 14 s
+Finished in 106.2 min; converged: True
