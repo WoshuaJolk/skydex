@@ -1,0 +1,65 @@
+{
+ "2022 LQ7": {
+  "jupiter_massless": {
+   "clones": 200,
+   "quasi_now": 200,
+   "swings_through_jupiter_in_2950yr": [
+    1,
+    1,
+    1
+   ]
+  },
+  "clones_10x_errors": {
+   "clones": 200,
+   "quasi_now": 200,
+   "swings_through_jupiter_in_2950yr": [
+    27,
+    27,
+    27
+   ],
+   "years_back": [
+    3377,
+    4318,
+    10000
+   ],
+   "years_ahead": [
+    9884,
+    9918,
+    9976
+   ],
+   "range_deg_nominal_1500yr": [
+    -52,
+    55
+   ]
+  },
+  "clones": {
+   "clones": 200,
+   "quasi_now": 200,
+   "swings_through_jupiter_in_2950yr": [
+    27,
+    27,
+    27
+   ],
+   "years_back": [
+    4055,
+    5478,
+    10000
+   ],
+   "years_ahead": [
+    9975,
+    9975,
+    9976
+   ],
+   "range_deg_nominal_1500yr": [
+    -52,
+    55
+   ]
+  },
+  "ias15": {
+   "quasi_now": true,
+   "years_back": 2972,
+   "years_ahead": 2970,
+   "nearest_to_jupiter_au": 1.63
+  }
+ }
+}
