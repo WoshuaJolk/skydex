@@ -153,15 +153,15 @@ reproduce:
 credit:
   observed_by: "WISE/NEOWISE, Gaia, ZTF, 2MASS, SPHEREx"
   measured_by: "Matthew Adkisson"
-  found_by: "Matthew Adkisson. Comparable searches: T. Lehmann (Skydex five-stars-temporary-infrared-glows), Hendrik (Skydex warm-dust-switches-hendrik), YourKey (gaia-dr4-anomalies), Paz et al. 2026 (VarWISE)"
+  found_by: "Matthew Adkisson. Comparable searches: the SCI hub note \"A blind NEOWISE search (2014-2024) finds 4 candidate mid-IR brightenings on FGK dwarfs\" (GitHub ag8/sci-archive, 5 December 2026), L. Flink (Zenodo 10.5281/zenodo.25549878, 23 December 2026), T. Lehmann (Skydex five-stars-temporary-infrared-glows), Hendrik (Skydex warm-dust-switches-hendrik), YourKey (gaia-dr4-anomalies), Paz et al. 2026 (VarWISE). None of them lists this star."
 data:
   survey: "NEOWISE-R, AllWISE, Gaia, ZTF, SPHEREx"
   release: "NEOWISE-R 2024 final, Gaia DR4, SPHEREx DR1 and QR3"
   usage_rules: "Public data"
 known_check:
   date: "2026-12-27"
-  sources: ["VarWISE", "VSX (VizieR copy)", "GCVS", "Gaia DR3 variables", "Gaia DR4 variables", "ASAS-SN variables", "ATLAS variables", "ZTF periodic variables", "Gaia Science Alerts", "Wilson et al. 2023", "Skydex", "GitHub (gaia-dr4-anomalies, gaia-dr4-fading-stars)"]
-  result: "No earlier report of this infrared event found. The star is not in VarWISE, VSX, GCVS, the Gaia DR3, ASAS-SN, ATLAS or ZTF variable-star lists, or the Gaia Science Alerts. Gaia DR4 lists it as a sun-like rotational variable with a 4.07 day period. We could not reach SIMBAD or the VSX web site from our network and did not query TNS or ADS, so other reports may exist."
+  sources: ["GitHub code search", "Zenodo", "OpenAlex", "ALeRCE", "VarWISE", "VSX", "GCVS", "Gaia DR3 variables", "Gaia DR4 variables", "ASAS-SN variables", "ATLAS variables", "ZTF periodic variables", "Gaia Science Alerts", "Wilson et al. 2023", "Skydex", "GitHub (gaia-dr4-anomalies, gaia-dr4-fading-stars)"]
+  result: "No earlier report of this infrared event found. The star is not in VarWISE, VSX, GCVS, the Gaia DR3, ASAS-SN, ATLAS or ZTF variable-star lists, or the Gaia Science Alerts. Gaia DR4 lists it as a sun-like rotational variable with a 4.07 day period. The Gaia identifiers and the WISE name return nothing else in GitHub code search, Zenodo or OpenAlex (checked 27 December, after posting). ALeRCE has one ZTF alert at the position, a single brighter image in 2022. SIMBAD was unreachable and we did not query TNS or ADS, so other reports may exist."
 reported_to: "not yet"
 ---
 
@@ -190,4 +190,5 @@ The added light has a colour temperature near 620 K in the first three visits; f
 - **Bright neighbour:** a star of W2 = 0.9 lies 5.8 arcmin away and half the exposures carry a halo flag at 3.4 micron. The 245 comparison stars at the same distance changed by a median 0.016 mag and at most 0.15 mag against 0.39 mag here, and flagged and unflagged exposures agree.
 - **Background source:** the centroid limits an unrelated variable source to within about 0.15 arcsec; Gaia has no other source within 8 arcsec. We did not difference the images.
 - **Age unknown:** the 4.07 day rotation suggests a star younger than a few hundred million years or a close binary, while its 44 km/s motion relative to the local standard of rest is more typical of an older star. Wilson et al. (2023) list an age near 10^8.1 yr. There is no spectrum in LAMOST, APOGEE, DESI, RAVE or GALAH.
+- **Activity:** a ZTF alert (ZTF20aavmutd) shows the star about 0.6 mag brighter in r in one image on 19 July 2022 and normal otherwise. If real it is probably a stellar flare, which fits an active star; it comes six years after the infrared event and lasts too briefly to explain it.
 - **Decisive test:** a spectrum for lithium, activity and radial-velocity changes would settle youth and binarity.
