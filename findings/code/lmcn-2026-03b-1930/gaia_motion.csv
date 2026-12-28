@@ -1,0 +1,4 @@
+item,pm_ra_masyr,error,pm_dec_masyr,error,parallax_mas,error
+"LMCN 2026-03b, Gaia DR3",1.462,0.345,1.304,0.278,0.086,0.209
+"LMCN 2026-03b, Gaia DR4",1.505,0.098,0.573,0.098,0.050,0.152
+"median of 4,787 LMC stars within 0.5 deg, Gaia DR4 (second columns: their scatter)",1.560,0.106,0.433,0.141,,
