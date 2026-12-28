@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode I41
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Schmidt
+! aperture 1.2
+! detector CCD
+# comment
+! line Archival astrometry from public ZTF difference images, not my own observations
+! line Each row is an independent shift-and-stack of one July-June season; exp is total
+! line obsTime is one mid-exposure epoch in the season; ra, dec are the place at that epoch
+! line V is from g, r, i images with an assumed colour
+! line Not detectable in single exposures; also stacked in TESS sectors 19, 60, 73
+trkSub |mode|stn |obsTime                 |ra        |dec      |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO01 |CCD |I41 |2018-12-24T07:17:35Z    |  85.14127|+42.08547|1.0  |1.0   |Gaia1 |22.1 |0.3   |V   |5460  |K    |stack of 182 images, 88 nights, S/N 16.0
+TTNO01 |CCD |I41 |2019-11-25T08:30:30Z    |  87.55349|+43.15503|1.0  |1.0   |Gaia1 |22.2 |0.3   |V   |5340  |K    |stack of 178 images, 87 nights, S/N 15.1; NOT COUNTED as a detection (pilot season)
+TTNO01 |CCD |I41 |2021-03-01T03:43:24Z    |  86.97033|+44.33524|1.0  |1.0   |Gaia1 |21.9 |0.3   |V   |9810  |K    |stack of 327 images, 118 nights, S/N 19.9
+TTNO01 |CCD |I41 |2021-09-14T11:11:01Z    |  91.78102|+44.74803|1.0  |1.0   |Gaia1 |21.9 |0.3   |V   |2910  |K    |stack of 97 images, 38 nights, S/N 15.5
+TTNO01 |CCD |I41 |2022-10-28T09:44:37Z    |  93.65299|+46.43852|1.0  |1.0   |Gaia1 |21.8 |0.3   |V   |3720  |K    |stack of 124 images, 65 nights, S/N 17.3
+TTNO01 |CCD |I41 |2023-10-21T10:45:15Z    |  95.84928|+47.51299|1.0  |1.0   |Gaia1 |21.8 |0.3   |V   |5010  |K    |stack of 167 images, 77 nights, S/N 20.7
+TTNO01 |CCD |I41 |2024-12-19T09:52:05Z    |  96.71969|+49.32103|1.0  |1.0   |Gaia1 |21.8 |0.3   |V   |3840  |K    |stack of 128 images, 71 nights, S/N 15.2
+TTNO01 |CCD |I41 |2025-11-20T10:11:22Z    | 100.08552|+50.22727|1.0  |1.0   |Gaia1 |21.6 |0.3   |V   |2160  |K    |stack of 72 images, 45 nights, S/N 15.0; NOT COUNTED as a detection (search box moved after first run)

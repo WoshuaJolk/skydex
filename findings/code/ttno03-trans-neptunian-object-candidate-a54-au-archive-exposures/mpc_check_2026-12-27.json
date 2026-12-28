@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-27",
+ "predicted_radec": [
+  138.062,
+  40.2676
+ ],
+ "mpcorb_orbits": 1604111,
+ "distant_within_1deg": [],
+ "same_plane": [
+  {
+   "name": "2022 QB265 | arc 2022-2023 | nobs 27",
+   "a": 27.5137634,
+   "e": 0.8426654,
+   "i": 26.70802,
+   "node": 2.60848,
+   "sep_deg": 15.86
+  }
+ ],
+ "itf_lines_in_box": 393901,
+ "itf_within_120arcsec": [],
+ "itf_nearest_arcsec": 215.0
+}
