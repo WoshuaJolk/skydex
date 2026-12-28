@@ -1,0 +1,24 @@
+"""Draws the figure from the tables in this folder:  uv run --with numpy,pandas,matplotlib,pillow python make_figure.py figure.webp"""
+import numpy as np, pandas as pd, os, sys, io, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from PIL import Image
+H = os.path.dirname(os.path.abspath(__file__)) + '/'; sys.path.insert(0, H); from wave import nights, basis, average
+R = lambda f: pd.read_csv(H + f); yr = lambda m: 2000 + (np.asarray(m) - 51544.5)/365.25; mag = lambda f: 23.9 - 2.5*np.log10(f)
+INK, MUTE, GRID = '#191919', '#666666', '#e4e4e4'; BLUE, GREEN, ORANGE, GREY = '#257de0', '#00b894', '#f47230', '#a9a8a2'
+plt.rcParams.update({'font.size': 12.5, 'axes.edgecolor': '#c3c2b7', 'axes.labelcolor': MUTE, 'xtick.color': MUTE, 'ytick.color': MUTE, 'axes.spines.top': False, 'axes.spines.right': False, 'text.color': INK, 'font.family': 'DejaVu Sans'})
+fig = plt.figure(figsize=(10, 9.6)); G = fig.add_gridspec(2, 2, height_ratios=[2.5, 1.1], width_ratios=[1.12, 1]); a, b, w = fig.add_subplot(G[0, :]), fig.add_subplot(G[1, 0]), fig.add_subplot(G[1, 1]); fig.patch.set_facecolor('white')
+g, p, z, u = R('gaia_visits.csv'), R('panstarrs.csv'), R('ztf_images.csv'), R('unwise_periods.csv').set_index('period'); d = z.rename(columns={'star_ujy': 'ujy', 'star_err_ujy': 'ujy_err'})
+s = g[g.who == 'star']; q = z[(z.band == 'r') & z.neighbour_ujy.notna()]; a.plot(yr(q.mjd), mag(q.neighbour_ujy), 'o', ms=2.2, c=GREY, mew=0, alpha=.7); a.plot(yr(s.jd - 2400000.5), s.G, 'o', ms=5, c=BLUE, mew=0)
+for f, c in (('r', ORANGE), ('g', GREEN)):
+    q = p[p.band == f]; a.plot(yr(q.mjd), q.mag, 's', ms=5.5, c=c, mec='white', mew=.5); q = z[z.band == f]; a.plot(yr(q.mjd), mag(q.star_ujy.where(q.star_ujy > 0)), 'o', ms=2.6, c=c, mew=0, alpha=.38); y = yr(q.mjd).astype(int)
+    for t in range(2018, 2027): k = q[y == t]; a.plot(np.median(yr(k.mjd)), average(k.star_ujy, k.star_err_ujy)[0], 'D', ms=9, c=c, mec='white', mew=1.4, zorder=5)
+a.set_ylim(21.3, 17.7); a.set_xlim(2009.9, 2027.1); a.set_xticks(range(2010, 2027, 2)); a.set_ylabel('magnitude (fainter downwards)')
+for x, y, t, c in ((2010.3, 18.06, 'steady star 14 arcsec away, r', GREY), (2014.6, 18.55, 'Gaia G', BLUE), (2010.3, 18.55, 'red light (r)', ORANGE), (2010.3, 19.25, 'green light (g)', GREEN)): a.plot(x, y, 'o', ms=8, c=c, mew=0); a.text(x + .2, y, t, va='center')
+a.text(2010.1, 20.65, 'squares: Pan-STARRS\nsmall dots: ZTF, one per picture\ndiamonds: ZTF, mean of a year', color=MUTE, va='center', fontsize=11.5)
+e = u.field_scatter_percent['2021-24']; b.axhline(0, c='#c3c2b7', lw=1); b.fill_between([2014, 2025], -e, e, color='#eeede8', lw=0); b.plot([2014.2, 2018.65], [0, 0], c=INK, lw=4, solid_capstyle='butt')
+for k, x, h in (('2019', 2019.4, .3), ('2020', 2020.4, .3), ('2021-24', 2022.7, 1.55)): b.errorbar(x, u.star_change_percent[k], yerr=u.field_scatter_percent[k], xerr=h, fmt='D', ms=8, c=INK, mec='white', mew=1.2, lw=1.8)
+b.set_title('3.4 micron (WISE), against 2014-18', fontsize=12.5, loc='left'); b.text(2014.1, e + 1, 'grey: scatter of 66 similar stars', color=MUTE, fontsize=11); b.plot([2020.1, 2024.25], [-3, -3], c=INK, lw=1.6, ls=(0, (2, 1.5))); b.text(2021.2, -3.6, 'ordinary dust', fontsize=11, va='top'); b.set_ylim(-40, 17); b.set_xlim(2013.9, 2025.1); b.set_xticks(range(2014, 2026, 2)); b.set_ylabel('change (%)', labelpad=2)
+for (lo, hi), P, up, l in (((0, 59215), 17.61, .13, '2018-20'), ((59215, 60310), 17.45, -.13, '2021-23')):
+    t, m, er, f = nights(d, lo, hi); A = basis(t, f)/er[:, None]; r = m - A@np.linalg.lstsq(A, m/er, rcond=None)[0]*er; ph = (t - 59500)/P; X = np.c_[np.cos(2*np.pi*ph), np.sin(2*np.pi*ph)]; c = np.linalg.lstsq(X/er[:, None], r/er, rcond=None)[0]; ph = (ph - np.arctan2(c[1], c[0])/2/np.pi) % 1; n = np.floor(ph*10); x = np.linspace(0, 2, 200); w.plot(x, up + np.hypot(*c)*np.cos(2*np.pi*x), c=GREY, lw=1.5)
+    y = np.array([np.average(r[n == i], weights=er[n == i]**-2) for i in range(10)]); v = np.array([(er[n == i]**-2).sum()**-.5 for i in range(10)]); X = np.r_[np.arange(10), np.arange(10, 20)]/10 + .05; w.errorbar(X, np.r_[y, y] + up, np.r_[v, v], fmt='o', ms=6, c=INK, mec='white', mew=.8, lw=1.4); w.text(2.05, up, f'{l}\n{P} d', fontsize=11, va='center')
+w.set_title('the wave: mean of the nights by phase', fontsize=12.5, loc='left'); w.set_ylim(.24, -.24); w.set_xlim(0, 2.02); w.set_xticks([0, .5, 1, 1.5, 2]); w.set_xlabel('cycles'); w.set_yticks([.23, .13, .03, -.03, -.13, -.23]); w.set_yticklabels(['+0.1', '0', '-0.1', '+0.1', '0', '-0.1']); w.set_ylabel('magnitudes', labelpad=0)
+for x in (a, b, w): x.grid(axis='y', c=GRID, lw=.8); x.set_axisbelow(True)
+plt.tight_layout(); B = io.BytesIO(); fig.savefig(B, dpi=140, facecolor='white'); Image.open(B).convert('RGB').save(sys.argv[1] if len(sys.argv) > 1 else 'figure.webp', quality=82, method=6)
