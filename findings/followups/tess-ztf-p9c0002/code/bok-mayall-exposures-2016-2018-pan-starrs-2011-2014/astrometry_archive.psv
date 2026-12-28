@@ -1,0 +1,72 @@
+# version=2022
+# observatory
+! mpcCode F51
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+# comment
+! line Archival astrometry from public Pan-STARRS 1 images, not my own observations
+! line Each row is a shift-and-stack along the orbit; exp is the total
+! line obsTime is the mid-exposure time of one image near the middle of the stack
+! line Magnitudes combine all filters, assuming the colour of a moderately red object
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO02 |CCD |F51 |2011-12-09T13:38:22.1Z  | 102.324382|+52.789637|0.20 |0.20  |Gaia3 |22.58|0.30  |Pr  |416   |K    |stack of 12 images, 6 nights, 2011.9-2012.1, S/N 10.6
+TTNO02 |CCD |F51 |2013-02-06T09:24:09.1Z  | 103.550843|+52.426908|0.20 |0.20  |Gaia3 |22.76|0.30  |Pr  |859   |K    |stack of 22 images, 10 nights, 2012.8-2013.2, S/N 11.2
+TTNO02 |CCD |F51 |2014-03-27T08:35:06.3Z  | 106.218204|+51.423360|0.20 |0.20  |Gaia3 |22.57|0.30  |Pr  |1291  |K    |stack of 27 images, 9 nights, 2013.9-2015.1, S/N 15.6
+# observatory
+! mpcCode V00
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 2.3
+! detector CCD
+# comment
+! line Archival astrometry from public Kitt Peak 2.3-m Bok, 90Prime images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|exp   |notes|remarks
+TTNO02 |CCD |V00 |2016-03-04T03:26:53.4Z  | 113.092991|+50.659026|0.08 |0.08  |Gaia3 |250   |     |single exposure, g filter, S/N 13.6
+TTNO02 |CCD |V00 |2017-02-01T07:40:13.4Z  | 117.239396|+50.173836|0.08 |0.08  |Gaia3 |99    |     |single exposure, g filter, S/N 13.0
+TTNO02 |CCD |V00 |2017-03-21T04:16:48.4Z  | 115.979214|+49.792084|0.07 |0.07  |Gaia3 |109   |     |single exposure, r filter, S/N 14.4
+TTNO02 |CCD |V00 |2017-04-21T03:14:08.2Z  | 116.010228|+49.323300|0.08 |0.08  |Gaia3 |226   |     |single exposure, r filter, S/N 12.5
+TTNO02 |CCD |V00 |2017-04-23T03:35:55.4Z  | 116.037730|+49.290267|0.07 |0.07  |Gaia3 |151   |     |single exposure, r filter, S/N 14.3
+TTNO02 |CCD |V00 |2018-01-18T05:12:34.8Z  | 120.863945|+49.370131|0.07 |0.07  |Gaia3 |87    |     |single exposure, r filter, S/N 18.5
+# observatory
+! mpcCode 695
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival astrometry from public Kitt Peak 4-m, Mosaic-3 images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|exp   |notes|remarks
+TTNO02 |CCD |695 |2016-02-16T04:46:18.1Z  | 113.546155|+50.809946|0.06 |0.06  |Gaia3 |80    |     |single exposure, z filter, S/N 21.3
+TTNO02 |CCD |695 |2016-04-01T02:43:29.1Z  | 112.789863|+50.286090|0.10 |0.10  |Gaia3 |80    |     |single exposure, z filter, S/N 9.1
+TTNO02 |CCD |695 |2017-03-11T08:06:10.6Z  | 116.122997|+49.913972|0.07 |0.07  |Gaia3 |205   |     |single exposure, z filter, S/N 14.7
+# observatory
+! mpcCode T14
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival astrometry from public CFHT 3.6-m, MegaCam images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|exp   |notes|remarks
+TTNO02 |CCD |T14 |2017-12-26T12:02:07.2Z  | 121.716424|+49.220348|0.05 |0.05  |Gaia3 |140   |     |single exposure, r filter, S/N 64.7

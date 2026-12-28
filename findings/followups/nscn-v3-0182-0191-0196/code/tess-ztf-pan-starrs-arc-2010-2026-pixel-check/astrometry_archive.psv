@@ -1,0 +1,66 @@
+# version=2022
+# observatory
+! mpcCode F51
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+# comment
+! line Archival astrometry from public Pan-STARRS 1 images, not my own observations
+! line Each row is a shift-and-stack along the orbit; exp is the total
+! line obsTime is the mid-exposure time of one image near the middle of the stack
+! line Magnitudes combine all filters, assuming the colour of a moderately red object
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO06 |CCD |F51 |2010-10-15T07:06:17.1Z  |   6.287710|+19.873161|0.20 |0.20  |Gaia3 |22.71|0.30  |Pr  |698   |K    |stack of 20 images, 8 nights, 2010.7-2011.0, S/N 12.2
+TTNO06 |CCD |F51 |2011-09-09T09:37:32.6Z  |   8.297149|+20.214651|0.20 |0.20  |Gaia3 |23.11|0.30  |Pr  |687   |K    |stack of 18 images, 9 nights, 2011.5-2012.0, S/N 8.8
+TTNO06 |CCD |F51 |2012-11-01T10:17:25.0Z  |   8.700019|+19.795313|0.21 |0.21  |Gaia3 |22.47|0.30  |Pr  |150   |K    |stack of 4 images, 2 nights, 2012.8-2013.0, S/N 7.6
+TTNO06 |CCD |F51 |2014-07-05T14:55:39.2Z  |  12.883361|+20.276400|0.20 |0.20  |Gaia3 |22.83|0.30  |Pr  |1416  |K    |stack of 28 images, 15 nights, 2013.5-2014.9, S/N 11.2
+# observatory
+! mpcCode T14
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival astrometry from public CFHT 3.6-m, MegaCam images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+! line Magnitudes are calibrated against Pan-STARRS stars in the listed band
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO06 |CCD |T14 |2016-10-22T11:37:39.1Z  |  14.397165|+19.982638|0.10 |0.10  |Gaia3 |21.90|0.22  |Pr  |40    |     |single exposure, gri filter, S/N 12.1
+TTNO06 |CCD |T14 |2016-10-22T11:39:08.8Z  |  14.397134|+19.982657|0.11 |0.11  |Gaia3 |21.96|0.23  |Pr  |40    |     |single exposure, gri filter, S/N 10.4
+TTNO06 |CCD |T14 |2016-10-22T11:40:38.2Z  |  14.397144|+19.982639|0.10 |0.10  |Gaia3 |21.94|0.22  |Pr  |40    |     |single exposure, gri filter, S/N 12.0
+TTNO06 |CCD |T14 |2018-01-16T05:26:54.4Z  |  15.133041|+19.252187|0.26 |0.26  |Gaia3 |22.36|0.23  |Pr  |300   |     |single exposure, gri filter, S/N 10.0
+TTNO06 |CCD |T14 |2018-01-16T05:32:35.8Z  |  15.133114|+19.252187|0.27 |0.27  |Gaia3 |22.36|0.23  |Pr  |300   |     |single exposure, gri filter, S/N 9.6
+# observatory
+! mpcCode W84
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival astrometry from public Cerro Tololo 4.0-m, DECam images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+! line Magnitudes are calibrated against Pan-STARRS stars in the listed band
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO06 |CCD |W84 |2014-08-11T10:03:52.7Z  |  12.785270|+20.385566|0.18 |0.18  |Gaia3 |21.80|0.22  |Pz  |127   |     |single exposure, z filter, S/N 5.5
+TTNO06 |CCD |W84 |2016-08-12T08:43:33.4Z  |  15.539215|+20.389025|0.09 |0.09  |Gaia3 |22.79|0.14  |Pg  |131   |     |single exposure, g filter, S/N 10.9
+TTNO06 |CCD |W84 |2017-07-22T09:33:54.0Z  |  17.028868|+20.339628|0.07 |0.07  |Gaia3 |22.16|0.12  |Pr  |79    |     |single exposure, r filter, S/N 15.6
+TTNO06 |CCD |W84 |2018-07-25T09:23:38.1Z  |  18.421410|+20.321060|0.19 |0.19  |Gaia3 |21.52|0.22  |Pz  |181   |     |single exposure, z filter, S/N 5.7
+TTNO06 |CCD |W84 |2018-07-25T10:12:09.8Z  |  18.421402|+20.321136|0.10 |0.10  |Gaia3 |22.84|0.14  |Pg  |200   |     |single exposure, g filter, S/N 11.2
+TTNO06 |CCD |W84 |2018-09-02T07:54:16.4Z  |  18.119477|+20.310785|0.09 |0.09  |Gaia3 |21.69|0.15  |Pz  |80    |     |single exposure, z filter, S/N 9.2
+TTNO06 |CCD |W84 |2018-09-03T07:06:09.6Z  |  18.106035|+20.307342|0.08 |0.08  |Gaia3 |21.63|0.14  |Pz  |80    |     |single exposure, z filter, S/N 11.9
+TTNO06 |CCD |W84 |2018-10-17T06:02:02.4Z  |  17.329875|+20.010282|0.10 |0.10  |Gaia3 |21.44|0.15  |Pz  |83    |     |single exposure, z filter, S/N 9.7
+TTNO06 |CCD |W84 |2023-10-25T03:49:10.4Z  |  24.431665|+19.675876|0.09 |0.09  |Gaia3 |22.18|0.15  |Pi  |90    |     |single exposure, i filter, S/N 10.1
+TTNO06 |CCD |W84 |2024-12-09T00:45:48.0Z  |  25.151185|+19.164279|0.08 |0.08  |Gaia3 |22.13|0.14  |Pi  |90    |     |single exposure, i filter, S/N 11.4
