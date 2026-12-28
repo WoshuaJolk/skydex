@@ -1,0 +1,11 @@
+half length in arcseconds, middle: from above 32, 40-75 35, edge-on 42
+EDGE-ON MINUS FROM ABOVE (dex)
+  listed            60 over 12: +0.122 (+0.090 to +0.154; 515 and 835) | radio over 12: +0.155 (+0.116 to +0.192; 410 and 685) | IRAS 12 over WISE 12: +0.130 (+0.092 to +0.174; 251 and 352) | 60 over 22: +0.066 (+0.048 to +0.083; 515 and 835)
+  rescaling undone  60 over 12: +0.023 (-0.009 to +0.055; 515 and 835) | radio over 12: +0.056 (+0.012 to +0.089; 410 and 685) | IRAS 12 over WISE 12: +0.018 (-0.004 to +0.050; 251 and 352) | 60 over 22: +0.012 (-0.006 to +0.033; 515 and 835)
+BY LENGTH, all tilts: middle of 60 over 12 against the shortest group
+  listed            +0.000 +0.001 +0.002 +0.102 +0.297 (half lengths 10-25, 25-40, 40-60, 60-90, 90-150 arcseconds) | scatter of 60 over 12: 0.184
+  rescaling undone  +0.000 -0.062 -0.154 -0.212 -0.259 (half lengths 10-25, 25-40, 40-60, 60-90, 90-150 arcseconds) | scatter of 60 over 12: 0.193
+AT THE SAME K, DISTANCE AND TYPE, edge-on minus from above
+  listed            12 micrometers, middle: -0.139 (-0.193 to -0.087) | radio minus 12: +0.116 (+0.029 to +0.185) | 60 minus 12: +0.046 (-0.005 to +0.099)
+  rescaling undone  12 micrometers, middle: -0.067 (-0.108 to -0.020) | radio minus 12: +0.003 (-0.070 to +0.080) | 60 minus 12: -0.040 (-0.098 to +0.016)
+half length at the same K, distance and type: edge-on +0.134 dex (+0.117 to +0.154) longer; middle 43 against 32 arcseconds

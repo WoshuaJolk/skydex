@@ -1,0 +1,127 @@
+What the programs of the second repeat printed, 28 December 2026. Plus: the list is too bright; minus: light is missing.
+
+######## 1. the list against z0MGS, by length and at the same length
+spirals 4114
+12 micrometers as listed against half length under 30:
+    0-25: +4% (+2 to +7, n 445)
+    25-30: -4% (-5 to -1, n 483)
+    30-40: -14% (-15 to -12, n 970)
+    40-55: -26% (-27 to -25, n 1008)
+    55-75: -42% (-43 to -41, n 622)
+    75-110: -60% (-61 to -59, n 385)
+    110-999: -85% (-86 to -82, n 195)
+12, formula undone against half length under 30:
+    0-25: -1% (-3 to +0, n 445)
+    25-30: +2% (-0 to +5, n 483)
+    30-40: +2% (+1 to +4, n 970)
+    40-55: +5% (+3 to +7, n 1008)
+    55-75: +5% (+4 to +8, n 622)
+    75-110: +8% (+6 to +10, n 385)
+    110-999: +1% (-3 to +5, n 195)
+12, undone with .0167 against half length under 30:
+    0-25: -1% (-3 to +0, n 445)
+    25-30: +2% (-0 to +5, n 483)
+    30-40: +3% (+2 to +5, n 970)
+    40-55: +7% (+5 to +8, n 1008)
+    55-75: +8% (+6 to +10, n 622)
+    75-110: +13% (+10 to +15, n 385)
+    110-999: +12% (+7 to +15, n 195)
+22 as listed against half length under 30:
+    0-25: +1% (-1 to +3, n 418)
+    25-30: -1% (-2 to +0, n 465)
+    30-40: -8% (-10 to -7, n 941)
+    40-55: -18% (-19 to -17, n 984)
+    55-75: -32% (-33 to -30, n 612)
+    75-110: -49% (-50 to -47, n 383)
+    110-999: -77% (-79 to -72, n 194)
+22, formula undone against half length under 30:
+    0-25: -4% (-5 to -1, n 418)
+    25-30: +3% (+1 to +5, n 465)
+    30-40: +5% (+3 to +7, n 941)
+    40-55: +8% (+7 to +9, n 984)
+    55-75: +12% (+10 to +14, n 612)
+    75-110: +19% (+17 to +22, n 383)
+    110-999: +21% (+17 to +24, n 194)
+older list (Lang 2016), the reference against half length under 30:
+    0-25: -1% (-8 to +3, n 187)
+    25-30: +4% (-2 to +7, n 202)
+    30-40: -2% (-6 to +2, n 402)
+    40-55: -16% (-20 to -14, n 422)
+    55-75: -45% (-53 to -35, n 240)
+    75-110: -84% (-88 to -78, n 150)
+    110-999: -91% (-93 to -88, n 74)
+gap at equal length against z0MGS, listed: edge-on 1250, from above 635: +1.4% +- 1.5
+   formula undone: edge-on 1250, from above 635: +1.2% +- 1.5
+   at equal length and K: edge-on 1250, from above 635: +8.2% +- 1.7
+   without any matching: edge-on 1250, from above 635: -15.0% +- 2.1 | undone edge-on 1250, from above 635: +1.8% +- 1.3
+slope of the listed value: -0.0064 dex an arcsecond, the formula makes -0.0064
+spirals 4114
+listed / z0MGS
+   20- 25 edge-on n  27 mid 172 above  76: edge-on against above -6%; median half length 23 / 23; median K 11.0 / 11.2
+   25- 30 edge-on n  98 mid 288 above  86: edge-on against above -8%; median half length 27 / 27; median K 11.2 / 11.0
+   30- 35 edge-on n 141 mid 279 above  75: edge-on against above -7%; median half length 33 / 32; median K 11.1 / 10.6
+   35- 40 edge-on n 138 mid 262 above  66: edge-on against above -6%; median half length 37 / 37; median K 11.1 / 10.5
+   40- 50 edge-on n 259 mid 384 above 110: edge-on against above -7%; median half length 45 / 44; median K 10.8 / 10.0
+   50- 60 edge-on n 177 mid 224 above  50: edge-on against above -4%; median half length 54 / 55; median K 10.3 / 9.5
+   60- 75 edge-on n 167 mid 197 above  61: edge-on against above +3%; median half length 67 / 66; median K 10.1 / 9.4
+   75- 95 edge-on n 115 mid 126 above  29: edge-on against above +3%; median half length 85 / 81; median K 9.5 / 9.0
+   95-130 edge-on n  76 mid  97 above  19: edge-on against above +10%; median half length 106 / 107; median K 9.1 / 8.3
+older list / z0MGS
+   20- 25 edge-on n  10 mid  67 above  34: edge-on against above -1%; median half length 23 / 23; median K 11.4 / 11.2
+   25- 30 edge-on n  37 mid 125 above  36: edge-on against above +19%; median half length 28 / 27; median K 11.2 / 11.0
+   30- 35 edge-on n  62 mid 111 above  23: edge-on against above +35%; median half length 32 / 32; median K 10.9 / 10.8
+   35- 40 edge-on n  62 mid 125 above  19: edge-on against above +37%; median half length 37 / 37; median K 11.0 / 10.5
+   40- 50 edge-on n 105 mid 173 above  47: edge-on against above +158%; median half length 45 / 45; median K 10.7 / 9.8
+   50- 60 edge-on n  75 mid  75 above  21: edge-on against above +173%; median half length 54 / 55; median K 10.3 / 9.3
+   60- 75 edge-on n  64 mid  80 above  22: edge-on against above +665%; median half length 66 / 66; median K 9.9 / 9.4
+   75- 95 edge-on n  42 mid  53 above  13: edge-on against above +236%; median half length 86 / 79; median K 9.5 / 9.3
+   95-130 edge-on n  32 mid  33 above   8: edge-on against above +81%; median half length 108 / 107; median K 9.1 / 8.6
+edge-on against above at equal length: -1.7%
+edge-on against above at equal length and K: +8.2%
+edge-on against above at equal length, K, distance, type: +8.5%
+
+######## 2. at the same length, by ranges of length (after the comparison)
+spirals 4114
+edge-on against above at equal length 20 to 60 | 12: -6.7% +- 1.6 | 22: +6.9% +- 2.0
+edge-on against above at equal length 60 to 130 | 12: +4.0% +- 3.9 | 22: +13.8% +- 3.9
+edge-on against above at equal length 20 to 130 | 12: -4.3% +- 1.5 | 22: +8.4% +- 1.7
+
+######## 3. what is held equal changes the sign (after the comparison)
+spirals 4114
+half length 20 to 60
+   equal nothing                    listed -9.7% +- 1.4 (840/463) | formula undone -3.6% +- 1.4 (840/463) | 22 listed +4.2% +- 1.6 (803/447)
+   equal length                     listed -4.3% +- 1.4 (840/463) | formula undone -4.3% +- 1.4 (840/463) | 22 listed +9.7% +- 1.5 (803/447)
+   equal K                          listed -8.9% +- 1.5 (840/463) | formula undone +0.8% +- 1.2 (840/463) | 22 listed +4.9% +- 1.8 (803/447)
+   equal K, distance, type          listed -9.2% +- 1.5 (840/463) | formula undone +1.0% +- 1.3 (840/463) | 22 listed +4.3% +- 1.8 (803/447)
+   equal length and K               listed +4.7% +- 1.3 (840/463) | formula undone +4.7% +- 1.4 (840/463) | 22 listed +17.3% +- 1.6 (803/447)
+   equal length, K, distance, type  listed +5.2% +- 1.4 (840/463) | formula undone +5.2% +- 1.3 (840/463) | 22 listed +17.8% +- 1.6 (803/447)
+half length 60 to 130
+   equal nothing                    listed +6.4% +- 4.3 (358/109) | formula undone +9.1% +- 3.1 (358/109) | 22 listed +13.2% +- 4.5 (357/107)
+   equal length                     listed +8.9% +- 3.0 (358/109) | formula undone +8.9% +- 3.2 (358/109) | 22 listed +15.9% +- 3.9 (357/107)
+   equal K                          listed +4.4% +- 4.6 (358/109) | formula undone +17.4% +- 3.2 (358/109) | 22 listed +11.6% +- 4.8 (357/107)
+   equal K, distance, type          listed -1.6% +- 4.1 (358/109) | formula undone +14.9% +- 3.0 (358/109) | 22 listed +6.7% +- 4.2 (357/107)
+   equal length and K               listed +22.7% +- 3.6 (358/109) | formula undone +22.7% +- 3.6 (358/109) | 22 listed +27.2% +- 3.7 (357/107)
+   equal length, K, distance, type  listed +20.7% +- 3.6 (358/109) | formula undone +20.7% +- 3.5 (358/109) | 22 listed +25.3% +- 4.1 (357/107)
+up to 130
+   equal nothing                    listed -14.5% +- 1.7 (1205/620) | formula undone -0.5% +- 1.2 (1205/620) | 22 listed -0.7% +- 1.9 (1166/600)
+   equal length                     listed -1.7% +- 1.2 (1205/620) | formula undone -1.7% +- 1.2 (1205/620) | 22 listed +11.0% +- 1.4 (1166/600)
+   equal K                          listed -17.1% +- 1.4 (1205/620) | formula undone +0.6% +- 0.9 (1205/620) | 22 listed -3.2% +- 1.6 (1166/600)
+   equal K, distance, type          listed -17.1% +- 1.3 (1205/620) | formula undone +0.6% +- 1.0 (1205/620) | 22 listed -3.6% +- 1.4 (1166/600)
+   equal length and K               listed +8.1% +- 1.2 (1205/620) | formula undone +8.1% +- 1.2 (1205/620) | 22 listed +19.6% +- 1.6 (1166/600)
+   equal length, K, distance, type  listed +8.4% +- 1.3 (1205/620) | formula undone +8.4% +- 1.2 (1205/620) | 22 listed +19.6% +- 1.4 (1166/600)
+
+######## 4. listed minus original magnitude, 14 galaxies: half length, then at 3.4, 12 and 22 micrometers
+   11.46   -0.5117  -0.9601  -0.7809
+   18.06   -0.5018  -0.8497  -0.6902
+   23.64   -0.4934  -0.7564  -0.6136
+   26.46   -0.4891  -0.7092  -0.5749
+   33.96   -0.4778  -0.5838  -0.4718
+   41.88   -0.4659  -0.4513  -0.3630
+   45.42   -0.4605  -0.3921  -0.3144
+   58.45   -0.4409  -0.1742  -0.1354
+   69.54   -0.4241   0.0113   0.0169
+   88.92   -0.3949   0.3355   0.2831
+  114.30   -0.3566   0.7600   0.6318
+  128.58   -0.3351   0.9989   0.8280
+  207.06   -0.2167   2.3116   1.9060
+  247.80   -0.1553   2.9930   2.4657
