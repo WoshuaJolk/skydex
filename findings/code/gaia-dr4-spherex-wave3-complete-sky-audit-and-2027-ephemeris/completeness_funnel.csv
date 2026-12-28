@@ -1,0 +1,11 @@
+stage,description,count
+all_m2_ge_1p40,gaiadr4.nss_masses m2 >= 1.40 Msun (Orbital / AstroSpectroSB1),24876
+m1_le_1p25,+ m1 <= 1.25 Msun,5839
+ms_MG_gt_3p2,+ M_G > 3.2 (main-sequence cut),2917
+fluxratio_lt_0p05_or_null,+ fluxratio IS NULL OR fluxratio < 0.05,530
+clean_gof_lt_5p0_sky_total,+ nss_two_body_orbit.gof < 5.0 (100% sky total),487
+wave3_unscanned_harvested,Wave 3 unscanned DR4-only harvest (119 strict + 32 early-F + 276 mid-FR),427
+wave3_strict_novel_finalists,Strictly novel finalists after DR3/Skydex/arXiv/bh_two_body_orbit dedup,14
+wave3_dark_confirmed_epoch_tested,SPHEREx DR1 DARK_CONFIRMED tested with live 7-gate EPOCH_ASTROMETRY,6
+wave3_new_gold_survivors,New Wave 3 7-gate GOLD survivors (25% LOTO gate locked),0
+wave3_silver_watchlist,"Wave 3 SILVER Watchlist (LOTO 27.44%-27.72%, 10.94x & 19.13x controls)",2

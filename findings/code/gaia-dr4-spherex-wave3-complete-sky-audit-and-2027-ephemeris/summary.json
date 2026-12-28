@@ -1,0 +1,68 @@
+{
+  "bundle_id": "gaia-dr4-spherex-wave3-complete-sky-audit-and-2027-ephemeris",
+  "sky_completeness_pct": 100.0,
+  "clean_sky_total": 487,
+  "wave3_unscanned_harvested": 427,
+  "wave3_novel_finalists": 14,
+  "early_f_sed_unconstrained_count": 4,
+  "photometric_spherex_m1_ceiling_msun": 1.15,
+  "wave3_dark_confirmed_epoch_tested": 6,
+  "new_wave3_gold_count": 0,
+  "silver_watchlist_count": 2,
+  "archival_rv_archives_queried": 20,
+  "archival_rv_hits_5arcsec": 0,
+  "silver_watchlist": {
+    "5486406346493956096": {
+      "loto_max_dm2_frac": 0.27723988104197395,
+      "ctrl_ratio": 10.94,
+      "n_controls": 15,
+      "max_abs_resid_sigma": 2.4,
+      "diagnosed_loto_cause": "PARALLAX_ORBIT_SCAN_LEVERAGE (fold #2 t=[-786.2,-624.1]d, plx_fit=1.265 vs cat=1.286 mas (1.6% shift), e_drop=0.091, max |z|=2.2 sigma)"
+    },
+    "441882251351598336": {
+      "loto_max_dm2_frac": 0.2743942755325162,
+      "ctrl_ratio": 19.13,
+      "n_controls": 15,
+      "max_abs_resid_sigma": 2.16,
+      "diagnosed_loto_cause": "PARALLAX_ORBIT_SCAN_LEVERAGE (fold #4 t=[-384.5,-259.2]d, plx_fit=0.952 vs cat=1.045 mas (8.9% shift), e_drop=0.173, max |z|=1.5 sigma)"
+    }
+  },
+  "ephemeris_2027_targets": {
+    "2244790053399892608": {
+      "wave": "Wave 2C GOLD #1",
+      "m1_msun": 0.922,
+      "m2_med_msun": 1.954,
+      "P_med_d": 67.4271,
+      "K1_med_kms": 35.53,
+      "span_2027_kms": 65.17,
+      "n_quadratures_2027": 11
+    },
+    "5400670862165771008": {
+      "wave": "Wave 2C GOLD #2",
+      "m1_msun": 0.759,
+      "m2_med_msun": 1.797,
+      "P_med_d": 423.1001,
+      "K1_med_kms": 24.24,
+      "span_2027_kms": 45.71,
+      "n_quadratures_2027": 2
+    },
+    "5923703183421288064": {
+      "wave": "Wave 1 GOLD",
+      "m1_msun": 0.8071,
+      "m2_med_msun": 1.225,
+      "P_med_d": 1435.7159,
+      "K1_med_kms": 4.03,
+      "span_2027_kms": 4.52,
+      "n_quadratures_2027": 0
+    },
+    "6012744383779376640": {
+      "wave": "Wave 1 (Stahl 2026 indep.)",
+      "m1_msun": 0.6339,
+      "m2_med_msun": 1.225,
+      "P_med_d": 344.8933,
+      "K1_med_kms": 20.63,
+      "span_2027_kms": 41.22,
+      "n_quadratures_2027": 2
+    }
+  }
+}
