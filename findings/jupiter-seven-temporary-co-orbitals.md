@@ -1,8 +1,8 @@
 ---
 id: jupiter-seven-temporary-co-orbitals
 name: "Seven asteroids keeping step with Jupiter"
-short_description: "Seven listed asteroids share Jupiter's path for thousands of years, looping around it as temporary companions"
-claim: "Seven catalogued asteroids (2013 RO195, 2023 OY20, 2023 QT49, 2023 RY21, 2023 TM94, 2024 YW28, 2025 TC71) are currently transient or metastable co-orbitals of Jupiter: in N-body runs all 200 orbit copies of each stay in 1:1 resonance for at least 1,000 years. They add to the 27 listed by Greenstreet et al.; the asteroids themselves were discovered by others."
+short_description: "Seven known asteroids orbit the Sun in step with Jupiter for at least 1,000 years in simulations."
+claim: "Seven known asteroids (2013 RO195, 2023 OY20, 2023 QT49, 2023 RY21, 2023 TM94, 2024 YW28 and 2025 TC71) appear to share Jupiter’s 1:1 resonance for a time. All 200 trial orbits for each stay in step for at least 1,000 years in our simulations."
 claim_type: new discovery
 status: candidate
 kind: transient co-orbital asteroids of Jupiter
@@ -18,24 +18,24 @@ viewer: figure
 images:
   cutout: null
   figure: "findings/assets/jupiter-seven-temporary-co-orbitals/figure.webp"
-  figure_caption: "The next 1,000 years of each asteroid, turning with Jupiter (orange). The Sun is in the middle."
+  figure_caption: "Simulated paths over about 1,000 years, looking down on the Sun and turning with Jupiter (orange)."
 coords:
   ra_deg: null
   dec_deg: null
 identifiers: ["2013 RO195", "2023 OY20", "2023 QT49", "2023 RY21", "2023 TM94", "2024 YW28", "2025 TC71"]
 summary_rows:
-  - label: Held by Jupiter
+  - label: "Simulated 1:1 resonance"
     value: "200 of 200 copies, each"
     dim: "For at least 1,000 years"
-  - label: Longest stay
+  - label: "Longest estimated median stay"
     value: "2023 RY21, about 500,000 yr"
-    dim: "Median of 20 copies, good to about a factor of two"
-  - label: First to leave
+    dim: "A longer run with 20 copies. Of these, 18 left within a million years."
+  - label: "Shortest median time left"
     value: "2023 TM94, about 1,800 yr"
     dim: "5% of copies gone by 1,300 yr"
-  - label: Newest arrival
+  - label: "Latest arrival in the model"
     value: "2023 OY20"
-    dim: "Joined Jupiter about 470 years ago"
+    dim: "Entered the resonance about 470 years ago in simulations."
   - label: Orbits
     value: "12 to 13 years of data each"
     dim: "Four extended with images from 2010 to 2013"
@@ -53,14 +53,14 @@ reproduce:
   command: "python3 findings/code/jupiter-seven-temporary-co-orbitals/integrate.py"
   files:
     - path: findings/code/jupiter-seven-temporary-co-orbitals/integrate.py
-      label: "1,000-year run, with a no-Jupiter control"
+      label: "Runs one orbit per asteroid for about 1,000 years. Run again with --nojupiter for the control. The catalogue gives the 200-copy results."
     - path: findings/code/jupiter-seven-temporary-co-orbitals/catalog.csv
       label: "Orbits, stay times and type for all seven"
   data_inputs: "Minor Planet Center astrometry; JPL orbits; public Pan-STARRS1 and DECam images"
 credit:
   observed_by: "The surveys and observers listed at the Minor Planet Center for each asteroid; Pan-STARRS1; DECam"
   measured_by: "Harvey Yorke, with AI agents; literature search with Valyu"
-  found_by: "The asteroids: their discovery surveys. Their co-orbital motion: Harvey Yorke"
+  found_by: "The discovery surveys found the asteroids. Harvey Yorke reports these seven candidate co-orbitals."
 data:
   survey: "Minor Planet Center; Pan-STARRS1; DECam"
   release: "MPC orbit database, December 2026"
@@ -68,40 +68,42 @@ data:
 known_check:
   date: "2026-12-26"
   sources: ["Greenstreet et al. (arXiv:2309.06609)", "Pan & Gallardo (arXiv:2410.20015)", "Di Ruzza et al. (arXiv:2209.05219)", "MNRAS 2023 (stad2697, stad3603)", "arXiv", "Valyu", "GitHub", "Skydex"]
-  result: "None of the seven found named as a co-orbital. MNRAS stad2697 counts 22 compound cases without naming them, and 2013 RO195 could be one; the other six were designated too late. One Zenodo list was not opened."
+  result: "We found no earlier named identification of these seven as Jupiter co-orbitals. Ding, Qi & Qiao (2023, stad2697) counted 22 mixed cases without naming them. These could include 2013 RO195. The other six were designated later. Our search of supplementary lists was incomplete."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Some asteroids travel round the Sun in step with Jupiter for thousands of years before drifting away. We found seven more of them hiding in plain sight in the public catalogue, some looping around Jupiter from afar and one that arrived only about 470 years ago.
+Seven known asteroids keep pace with Jupiter in our simulations. Look down on the Sun and turn with Jupiter, and some seem to loop around it. They still orbit the Sun.
 
 ## Introduction
 
-Jupiter is famous for its Trojans, which stay for billions of years. Greenstreet, Gladman & Juric listed 27 temporary companions among orbits known in August 2022, and thousands of new orbits have appeared since.
+Many of Jupiter’s Trojans can stay in step for billions of years. Greenstreet, Gladman & Jurić listed 27 temporary companions from orbits known in August 2022. None of our seven appears by name on that list.
 
 ## Methods
 
-We followed 14,935 asteroids near Jupiter's distance, then ran 200 copies of each candidate drawn from its orbit errors. A second analysis with separate code started again from the raw positions; its rule was tested first on 27 known companions (26 passed) and 40 ordinary asteroids (all refused). Without Jupiter's pull, the hold is lost in every case.
+We followed 14,935 asteroids and tried 200 orbits per candidate within the measurement errors. A separate analysis refitted the original positions. Its rule picked out all 27 known companions and rejected 36 of 40 ordinary asteroids. Adding an angle check before testing our candidates gave 26 of 27 and 40 of 40 on the same controls. Without Jupiter’s pull all seven best-fit orbits gained or lost a full lap within 1,000 years.
 
 ## Results
 
-| Asteroid | Motion now | Leaves after (median) |
+| Asteroid | Simulated motion | Median time left in resonance |
 |---|---|---|
 | 2023 RY21 | quasi-satellite | over 20,000 yr |
 | 2024 YW28 | wide quasi-satellite | over 20,000 yr |
 | 2023 QT49 | trailing side, then quasi-satellite | over 20,000 yr |
 | 2023 OY20 | trailing side | 5,600 yr |
-| 2013 RO195 | very wide quasi-satellite | 5,000 yr |
+| 2013 RO195 | wide compound quasi-satellite | 5,000 yr |
 | 2025 TC71 | quasi-satellite | 2,200 yr |
 | 2023 TM94 | wide quasi-satellite | 1,800 yr |
 
-Positions predicted in advance led us to four of them in archival images from 2010 to 2013, stretching every orbit to at least 12 years.
+Images from 2010 to 2013 extended the records for 2023 QT49, 2023 TM94, 2024 YW28 and 2025 TC71. Our fits now cover at least 12 years for each of the seven.
 
-![The next 1,000 years of each asteroid, turning with Jupiter (orange)](findings/assets/jupiter-seven-temporary-co-orbitals/figure.webp)
+![Simulated paths over about 1,000 years, looking down on the Sun and turning with Jupiter (orange)](findings/assets/jupiter-seven-temporary-co-orbitals/figure.webp)
 
 ## Discussion
 
-These are more members of a known kind, and about this many were to be expected. The dividing line between types depends on the rule used, and stays beyond 2,000 years are good only to about a factor of two. A specialist's own integration, with their own classification, is the check that matters most.
+How we classify each orbit and when we think it will leave depend on the rule and the starting orbit. For 2013 RO195 the middle 90% of our trials give about 3,700 to 17,300 years. An independent calculation would help.
 
 ## Corrections
+
+27 December 2026. Clarified the rotating view, the script and its checks, and the limits on departure times and credit for earlier work.
