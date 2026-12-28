@@ -1,0 +1,333 @@
+{
+ "asteroids": 335,
+ "shortest_wobble_h": 7.016,
+ "all": {
+  "asteroids": 335,
+  "matches": 110,
+  "half": 25,
+  "one": 76,
+  "two": 9,
+  "chance_other_asteroids": 26.0,
+  "chance_swapped": 27.1,
+  "chance_swapped_similar_wobble": 36.1,
+  "chance_by_ratio": {
+   "half": [
+    5.6,
+    7.1,
+    9.6
+   ],
+   "one": [
+    10.0,
+    10.9,
+    19.6
+   ],
+   "two": [
+    10.4,
+    9.1,
+    6.9
+   ]
+  },
+  "most_in_10000_swaps": 59,
+  "excess_percent": [
+   25.1,
+   24.8,
+   22.1
+  ],
+  "counting_error_percent": 2.6
+ },
+ "spin_7h_or_slower": {
+  "asteroids": 217,
+  "matches": 107,
+  "half": 25,
+  "one": 76,
+  "two": 6,
+  "chance_other_asteroids": 22.1,
+  "chance_swapped": 25.6,
+  "chance_swapped_similar_wobble": 34.7,
+  "chance_by_ratio": {
+   "half": [
+    5.8,
+    7.6,
+    9.3
+   ],
+   "one": [
+    10.5,
+    11.6,
+    20.9
+   ],
+   "two": [
+    5.8,
+    6.4,
+    4.5
+   ]
+  },
+  "most_in_10000_swaps": 54,
+  "excess_percent": [
+   39.1,
+   37.5,
+   33.3
+  ],
+  "counting_error_percent": 3.4
+ },
+ "spin_faster_than_7h": {
+  "asteroids": 118,
+  "matches": 3,
+  "half": 0,
+  "one": 0,
+  "two": 3,
+  "chance_other_asteroids": 6.6,
+  "chance_swapped": 2.3,
+  "chance_swapped_similar_wobble": 3.1,
+  "chance_by_ratio": {
+   "half": [
+    1.4,
+    0.0,
+    0.0
+   ],
+   "one": [
+    2.2,
+    0.0,
+    0.0
+   ],
+   "two": [
+    3.0,
+    2.2,
+    3.1
+   ]
+  },
+  "most_in_10000_swaps": 11,
+  "excess_percent": [
+   -3.1,
+   0.6,
+   -0.1
+  ],
+  "counting_error_percent": 1.4
+ },
+ "below_10_km": {
+  "asteroids": 119,
+  "matches": 8,
+  "half": 1,
+  "one": 5,
+  "two": 2,
+  "chance_other_asteroids": 6.5,
+  "chance_swapped": 5.6,
+  "chance_swapped_similar_wobble": 6.5,
+  "chance_by_ratio": {
+   "half": [
+    1.3,
+    1.0,
+    1.4
+   ],
+   "one": [
+    2.1,
+    1.8,
+    2.6
+   ],
+   "two": [
+    3.2,
+    2.7,
+    2.5
+   ]
+  },
+  "most_in_10000_swaps": 16,
+  "excess_percent": [
+   1.2,
+   2.0,
+   1.2
+  ],
+  "counting_error_percent": 2.3
+ },
+ "10_to_30_km": {
+  "asteroids": 110,
+  "matches": 37,
+  "half": 7,
+  "one": 28,
+  "two": 2,
+  "chance_other_asteroids": 7.9,
+  "chance_swapped": 8.1,
+  "chance_swapped_similar_wobble": 10.7,
+  "chance_by_ratio": {
+   "half": [
+    1.6,
+    2.1,
+    2.9
+   ],
+   "one": [
+    2.7,
+    2.9,
+    5.9
+   ],
+   "two": [
+    3.6,
+    3.1,
+    1.8
+   ]
+  },
+  "most_in_10000_swaps": 22,
+  "excess_percent": [
+   26.5,
+   26.3,
+   23.9
+  ],
+  "counting_error_percent": 4.5
+ },
+ "above_30_km": {
+  "asteroids": 106,
+  "matches": 65,
+  "half": 17,
+  "one": 43,
+  "two": 5,
+  "chance_other_asteroids": 11.6,
+  "chance_swapped": 13.4,
+  "chance_swapped_similar_wobble": 21.4,
+  "chance_by_ratio": {
+   "half": [
+    2.7,
+    3.9,
+    6.1
+   ],
+   "one": [
+    5.2,
+    6.3,
+    12.5
+   ],
+   "two": [
+    3.6,
+    3.2,
+    2.7
+   ]
+  },
+  "most_in_10000_swaps": 38,
+  "excess_percent": [
+   50.4,
+   48.7,
+   41.2
+  ],
+  "counting_error_percent": 4.7
+ },
+ "best_spins_only": {
+  "asteroids": 181,
+  "matches": 75,
+  "half": 18,
+  "one": 54,
+  "two": 3,
+  "chance_other_asteroids": 16.0,
+  "chance_swapped": 17.0,
+  "chance_swapped_similar_wobble": 25.4,
+  "chance_by_ratio": {
+   "half": [
+    3.8,
+    4.3,
+    6.1
+   ],
+   "one": [
+    6.6,
+    7.8,
+    15.8
+   ],
+   "two": [
+    5.6,
+    4.9,
+    3.5
+   ]
+  },
+  "most_in_10000_swaps": 47,
+  "excess_percent": [
+   32.6,
+   32.1,
+   27.4
+  ],
+  "counting_error_percent": 3.7
+ },
+ "made_up_ratios": {
+  "0.7": [
+   0,
+   11.2
+  ],
+  "0.8": [
+   5,
+   12.9
+  ],
+  "1.35": [
+   10,
+   11.3
+  ],
+  "1.5": [
+   12,
+   10.9
+  ]
+ },
+ "other_windows_match_of": {
+  "half or one": [
+   29,
+   69
+  ],
+  "no match": [
+   10,
+   66
+  ]
+ },
+ "known_pairs": [
+  11,
+  [
+   "(720) Bohlinia two"
+  ]
+ ],
+ "injection": {
+  "trials_each": 2000,
+  "half_spin_asteroids": {
+   "asteroids": 25,
+   "my_search_returns_published_period": 20,
+   "sine_found_at_spin_percent": 79.18,
+   "sine_found_at_half_percent": 0.43,
+   "sine_worst_percent": 4.45,
+   "orbit_found_at_spin_percent": 76.83,
+   "orbit_found_at_half_percent": 0.31,
+   "orbit_worst_percent": 4.4,
+   "false_half_cases_if_all_wobbled_at_the_spin": 0.1
+  },
+  "spin_asteroids": {
+   "asteroids": 76,
+   "my_search_returns_published_period": 73,
+   "sine_found_at_spin_percent": 83.48,
+   "sine_found_at_half_percent": 0.23,
+   "sine_worst_percent": 9.55,
+   "orbit_found_at_spin_percent": 82.33,
+   "orbit_found_at_half_percent": 0.21,
+   "orbit_worst_percent": 8.2,
+   "false_half_cases_if_all_wobbled_at_the_spin": 0.2
+  },
+  "all": {
+   "asteroids": 335,
+   "my_search_returns_published_period": 277,
+   "sine_found_at_spin_percent": 46.46,
+   "sine_found_at_half_percent": 0.44,
+   "sine_worst_percent": 52.25,
+   "orbit_found_at_spin_percent": 45.7,
+   "orbit_found_at_half_percent": 0.33,
+   "orbit_worst_percent": 21.5,
+   "false_half_cases_if_all_wobbled_at_the_spin": 1.6
+  }
+ },
+ "brightness_slope_half": {
+  "mean_mas_per_mag": -0.27,
+  "error": 0.54,
+  "positive": 12,
+  "of": 25,
+  "slope_needed_median": 5.6
+ },
+ "brightness_slope_one": {
+  "mean_mas_per_mag": 0.21,
+  "error": 0.27,
+  "positive": 36,
+  "of": 76,
+  "slope_needed_median": 5.9
+ },
+ "run_length": {
+  "half_spin_asteroids_shortest_run_in_spins": 1.18,
+  "menzel_run_h": 48.0,
+  "menzel_trials": 2000,
+  "menzel_63h_sine_found_near_half": 0,
+  "menzel_63h_orbit_found_near_half": 1
+ }
+}
