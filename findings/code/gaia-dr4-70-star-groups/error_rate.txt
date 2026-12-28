@@ -1,0 +1,8 @@
+places without a crowd: 1645; 5% of them score above z = 2.71
+groups of the entry: 70, of these 69 above that limit; crowds that passed all other tests, these included: 140
+careful reading (well-known clusters, thinned: 147): 67% of them score above the limit
+    share of real clusters among all crowds before the color test: 84% (78 to 88)
+    wrong among the groups of the entry: 2.6% (1.7 to 4.0), that is 1.8 of 70
+kind reading (older listed clusters of like score: 54): 50% of them score above the limit
+    share of real clusters among all crowds before the color test: 100% (90 to 100)
+    wrong among the groups of the entry: 0.0% (0.0 to 2.1), that is 0.0 of 70

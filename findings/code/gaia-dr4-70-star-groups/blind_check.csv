@@ -1,0 +1,98 @@
+# Copyright (c) 2026 Mars Projects LLC. Blind check of 28 December 2026: an AI of another maker (Gemini) judged 96 places from Gaia DR4 with its own programs, without knowing which were which. Chance crowds: the strongest of 25 motions at 2,000 places in a field without a listed cluster. probability: that it is a real cluster, in percent, a judgment
+place,kind,name,ra_deg,dec_deg,pmra,pmdec,stars_found,stars_expected,verdict,probability
+W01,listed cluster,CCATS_2068,95.7872,9.7481,0.676,-0.163,27,2.06,real,99
+W02,listed cluster,CCATS_693,295.4529,28.1986,-3.21,-5.798,66,14.33,real,99
+W03,group of this entry,Magvas 79,311.0148,43.5189,-2.179,-3.579,14,0.74,real,97
+W04,group of this entry,Magvas 44,115.7985,-38.0786,-1.253,1.844,9,0.34,real,96
+W05,group of this entry,Magvas 54,166.3354,-63.8988,-4.338,1.693,38,14.2,real,86
+W06,listed cluster,CCATS_2982,132.4301,-51.7796,-1.839,2.344,74,4.63,real,99
+W07,listed cluster,CCATS_2904,131.3994,-45.98,-3.216,3.803,32,2.5,real,99
+W08,group of this entry,Magvas 67,138.8667,-53.3378,-2.392,2.363,9,0.34,real,95
+W09,listed cluster,CCATS_740,301.2636,28.4775,-3.49,-5.28,19,0.74,real,99
+W10,group of this entry,Magvas 29,131.5169,-46.2603,-2.861,3.668,16,0.49,real,99
+W11,group of this entry,Magvas 25,312.4478,43.461,-3.007,-3.568,13,0.23,real,99
+W12,listed cluster,CCATS_2286,102.9869,-11.4651,-0.385,0.941,33,2.1,real,99
+W13,group of this entry,Magvas 65,129.7627,-42.9345,-3.116,3.693,16,2.19,real,93
+W14,group of this entry,Magvas 68,95.9514,7.7179,-0.311,-0.717,21,2.89,real,94
+W15,group of this entry,Magvas 48,325.1688,56.0714,-3.229,-1.935,16,1.03,real,99
+W16,listed cluster,CCATS_2865,129.2001,-44.7181,-1.952,2.747,37,2.97,real,99
+W17,group of this entry,Magvas 62,332.5067,61.9729,-2.882,-1.969,11,0.54,real,98
+W18,group of this entry,Magvas 30,310.7934,46.3565,-2.967,-3.856,18,1.02,real,99
+W19,group of this entry,Magvas 59,123.1941,-44.7346,-1.584,2.288,17,0.84,real,99
+W20,group of this entry,Magvas 41,121.1152,-43.0584,-1.283,1.909,14,1.47,real,98
+W21,group of this entry,Magvas 47,11.2237,61.1351,-1.363,-0.365,15,2.12,real,90
+W22,group of this entry,Magvas 36,112.6478,-19.0208,-1.035,1.713,16,0.73,real,99
+W23,chance crowd,,49.9465,67.7398,0.346,0.499,3,0.35,false,1
+W24,group of this entry,Magvas 46,254.3281,-40.8621,-1.926,-3.427,34,7.59,real,96
+W25,group of this entry,Magvas 40,219.9964,-59.0057,-7.437,-3.162,29,4.06,real,99
+W26,group of this entry,Magvas 89,316.1004,45.9981,-2.038,-2.652,15,1.38,real,97
+W27,group of this entry,Magvas 81,139.1486,-55.104,-2.211,2.502,17,2.66,real,94
+W28,group of this entry,Magvas 38,117.6386,-36.6941,-1.103,1.915,12,0.94,real,92
+W29,group of this entry,Magvas 32,312.5055,48.1548,-3.329,-5.043,21,2.43,real,99
+W30,group of this entry,Magvas 73,121.2813,-35.9495,-1.286,1.727,10,0.35,real,97
+W31,group of this entry,Magvas 63,349.7648,61.6625,-3.38,-1.946,31,7.15,real,94
+W32,group of this entry,Magvas 61,354.5041,68.4061,-2.07,-0.092,9,0.4,real,86
+W33,chance crowd,,115.1179,-28.8704,-0.813,1.399,130,90.74,false,2
+W34,chance crowd,,150.9997,-60.3675,-5.751,2.515,4,1.38,false,1
+W35,group of this entry,Magvas 22,312.6085,42.1395,-3.338,-4.047,14,0.69,real,99
+W36,group of this entry,Magvas 35,220.5875,-58.7698,-5.476,-2.683,13,0.93,real,98
+W37,group of this entry,Magvas 80,133.7433,-54.5474,-2.712,2.989,12,1.21,real,97
+W38,group of this entry,Magvas 86,156.7412,-60.791,-3.438,2.048,15,1.47,real,98
+W39,chance crowd,,74.1449,36.0698,0.144,-0.919,4,0.46,false,3
+W40,group of this entry,Magvas 45,321.5837,48.7259,-2.354,-2.681,11,0.35,real,97
+W41,group of this entry,Magvas 50,335.8929,59.242,-2.447,-1.772,12,0.26,real,99
+W42,group of this entry,Magvas 27,274.2008,-17.5352,-1.661,-4.662,21,1.61,real,99
+W43,group of this entry,Magvas 39,339.2669,59.8398,-3.575,-1.757,12,0.33,real,99
+W44,group of this entry,Magvas 37,114.1769,-24.2746,-0.962,1.948,21,2.12,real,99
+W45,group of this entry,Magvas 23,27.3777,61.5033,-1.093,-0.865,17,1.79,real,98
+W46,group of this entry,Magvas 64,330.4549,56.4485,-2.76,-2.535,18,3.27,real,80
+W47,group of this entry,Magvas 57,119.2444,-41.5083,-1.209,1.753,13,0.36,real,97
+W48,group of this entry,Magvas 84,351.8943,62.6689,-2.299,-0.209,20,1.95,real,96
+W49,group of this entry,Magvas 31,292.8214,21.4244,-2.048,-4.247,22,2.06,real,99
+W50,listed cluster,CCATS_1158,327.6255,52.8856,-2.997,-2.463,32,3.02,real,99
+W51,chance crowd,,111.6703,-6.4515,-1.714,0.558,3,0.6,false,1
+W52,group of this entry,Magvas 85,117.1467,-33.681,-1.182,2.505,13,0.42,real,99
+W53,group of this entry,Magvas 75,8.4089,66.8229,-1.59,-0.523,19,1.69,real,99
+W54,group of this entry,Magvas 55,3.1398,62.3763,-1.54,-0.603,30,5.28,real,99
+W55,group of this entry,Magvas 78,336.4724,57.5982,-2.481,-1.832,13,0.45,real,98
+W56,group of this entry,Magvas 58,353.245,58.4136,-2.156,-0.75,15,1.16,real,94
+W57,group left out of this entry,,,,,,8,0.71,unsure,64
+W58,chance crowd,,358.1047,61.2205,-1.522,-1.116,8,0.64,real,91
+W59,chance crowd,,37.4993,57.1467,0.046,-1.184,3,1.0,false,1
+W60,group of this entry,Magvas 66,257.7695,-42.2997,-1.626,-3.699,22,5.21,real,82
+W61,group of this entry,Magvas 26,308.4674,44.7992,-3.462,-4.754,21,1.9,real,97
+W62,group of this entry,Magvas 71,123.2677,-41.4498,-1.959,2.759,9,0.36,real,85
+W63,group of this entry,Magvas 56,115.3561,-34.0084,-1.092,1.458,12,0.63,real,98
+W64,group of this entry,Magvas 83,118.0813,-30.6787,-0.985,2.399,19,3.3,real,92
+W65,chance crowd,,40.6858,58.3894,-1.027,-0.94,5,0.31,false,9
+W66,group of this entry,Magvas 69,347.3748,61.3434,-2.691,-1.338,18,1.78,real,80
+W67,chance crowd,,30.6862,62.085,-1.452,0.373,148,117.72,false,2
+W68,group of this entry,Magvas 90,104.3194,-15.5207,-0.374,0.665,22,4.8,real,89
+W69,group of this entry,Magvas 60,340.0018,62.2769,-1.92,-1.114,16,1.28,real,94
+W70,group of this entry,Magvas 49,292.8704,20.8896,-1.995,-5.008,17,2.09,real,97
+W71,group of this entry,Magvas 74,314.9314,48.1822,-2.687,-3.198,13,0.7,real,98
+W72,chance crowd,,73.6719,39.6453,1.012,-0.787,22,14.36,false,1
+W73,group of this entry,Magvas 34,330.4913,58.2075,-3.626,-2.857,19,1.9,real,98
+W74,group of this entry,Magvas 87,331.8107,61.7529,-2.255,-1.61,18,3.19,real,80
+W75,group of this entry,Magvas 88,115.4097,-25.2413,-2.388,3.351,10,0.78,real,80
+W76,chance crowd,,134.6738,-38.6994,-4.109,4.146,8,1.72,false,5
+W77,group of this entry,Magvas 70,110.308,-23.8848,-0.573,1.227,10,0.43,real,88
+W78,group of this entry,Magvas 72,155.6175,-60.3541,-5.623,2.96,12,1.2,real,80
+W79,group of this entry,Magvas 91,219.4769,-59.549,-5.989,-4.044,12,1.74,real,92
+W80,listed cluster,CCATS_741,299.2702,29.5608,-2.902,-4.659,45,6.13,real,99
+W81,group of this entry,Magvas 51,318.4305,52.9846,-2.794,-3.214,14,0.64,real,97
+W82,listed cluster,CCATS_2860,128.8327,-44.7376,-1.9,3.443,26,0.67,real,99
+W83,group of this entry,Magvas 76,109.0933,-26.9729,-0.94,1.501,10,0.84,real,80
+W84,group of this entry,Magvas 53,354.016,62.7839,-3.358,-1.446,10,0.2,real,96
+W85,listed cluster,CCATS_781,300.2247,31.079,-3.143,-5.503,83,22.43,real,99
+W86,chance crowd,,292.9181,30.2194,-2.166,-5.369,12,6.93,false,1
+W87,group of this entry,Magvas 24,129.6829,-48.1104,-1.665,2.365,17,0.74,real,99
+W88,group of this entry,Magvas 52,289.5649,13.7999,-2.224,-5.042,22,2.53,real,99
+W89,group of this entry,Magvas 28,255.3169,-41.9204,-2.054,-3.832,13,0.54,real,98
+W90,listed cluster,CCATS_1073,317.7337,50.3219,-3.222,-3.767,24,0.85,real,99
+W91,group of this entry,Magvas 43,243.9005,-49.9406,-3.528,-4.13,10,0.22,real,98
+W92,group left out of this entry,,,,,,14,2.71,unsure,59
+W93,group of this entry,Magvas 77,127.7379,-49.2868,-1.36,1.737,7,0.2,real,88
+W94,group of this entry,Magvas 82,317.7262,49.063,-3.067,-3.445,9,0.94,real,80
+W95,group of this entry,Magvas 33,262.963,-33.259,-1.343,-2.926,20,1.37,real,99
+W96,group of this entry,Magvas 42,120.7219,-42.4844,-1.228,2.258,20,2.04,real,98

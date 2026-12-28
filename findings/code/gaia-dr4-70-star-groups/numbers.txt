@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Mars Projects LLC.
+Numbers of the entry "70 candidate star clusters in Gaia DR4" that recount.py and error_rate.py do not give.
+
+SKY: 3542 of 10678 square degrees within 15 degrees of the plane, 33%.
+FIRST PROGRAM: 581 crowds of one motion that no list held; the 20 strongest are not in this entry.
+SECOND PROGRAM, blind, on the 561 others: finds 529 again (score 30 or more; in shuffled skies 1.0 of them would be hit by luck); at its strict limit (57) 220, where a shuffled sky gives 0.8 crowds in the same fields (mean of eight skies).
+   all 70 groups reach the strict limit in the blind run: scores 57 to 107.
+PLACES: no other place in the field scores as high, in any of the 70 fields (second program, 1779 to 2000 places tried).
+THIRD PROGRAM: counted 75 groups against 3,000 other places each; 73 passed with no other place as strong, 2 did not and are not in this entry.
+HALVES: place and motion from the brighter half of the stars, score from the fainter half alone, and the reverse: largest chance of either half 0.092, of both together 0.00007.
+CHANCE: 4 shuffled skies through both programs: the first gives 13 crowds in free sky, 1 of them passes all tests of this entry except the witness.
+REAL CLUSTERS LOST: of 300 well-known clusters thinned to the size and richness of the crowds, 33% pass all tests.
+WITNESS: colors 69 groups, agreeing speeds 2 groups (1 have both).
+SPEEDS: 6 groups have two or more stars with a speed: chance of the agreement S6-014 2 stars 0.99, S6-023 3 stars 0.07, S6-031 2 stars 0.99, S6-064 2 stars 0.02, S6-067 2 stars 0.03, S6-073 2 stars 0.10.
+STARS: 1516 likely members (probability 0.5 or more); 0 of them stand in any of the 1,548,239 member rows of CCATS 26.1.0.
+ASTROLINK: 179 of these stars are in its list of 42,274,805 stars; 2 in a structure of fewer than 5,000 stars, the others in structures of 8,244 stars and more.
+LISTS: no entry of like motion and distance within three of its half radii, and none without a motion within 3 arcmin, for any of the 70.
+VIZIER: 15 tables answered within 6 arcmin of each of the 70.
+EARLIER ENTRIES: the nearest of the 24 groups in our two earlier entries is 31 arcmin away (S6-033 and S4-07 of the nineteen); no star is in both.
+EYES, blind: of 28 of these groups, drawn at random, 26 convinced, 2 were doubtful, 0 did not; of 15 known clusters thinned alike 14 convinced; of 15 chance crowds 0.
+STARS NO PROGRAM USED (fainter than G 20.7, or without a motion), inner half of the circles, all groups together: 1292; at eight places beside each group 1184 on average; extra +108 +- 73, 1.5 sigma.
+EARLIER LISTS OF OURS: 47 of the 70 stood on one: 41 on that of 16 December (Claude), 20 on that of 27 December (Codex), 14 on both.
+RANGES: 10 to 70 stars, 0.4 to 37.5 expected, circles of 0.6 to 2.4 arcmin; nearest group 2.2 kpc or more away (1 sigma), farthest over 9.5 kpc (2 sigma, S6-070); 0 groups are farther than 10 kpc at 2 sigma.
