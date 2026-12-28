@@ -1,0 +1,26 @@
+run,variant,stars,delayed_fraction,fraction_error,delay_gyr,delay_error,delay_sigma
+"first, as fixed in advance","standard, 250 pc",1863,0.0,0.6,0.0,11.0,0.0
+"first, as fixed in advance",100 pc,125,0.47084,0.09722,8.993,1.379,7.276
+"first, as fixed in advance",150 pc,446,0.17939,0.02805,8.812,0.569,8.005
+"first, as fixed in advance",RUWE below 1.15,1859,0.0,0.00746,5.319,5.5,0.0
+"first, as fixed in advance",latitude above 20 deg,1098,0.0,0.01077,4.373,5.5,0.0
+"first, as fixed in advance",oxygen-neon cores,1501,0.0,0.6,0.0,11.0,0.0
+"first, as fixed in advance",helium atmospheres,1260,0.0,0.00744,5.018,5.5,0.0
+"first, as fixed in advance",binaries kept,1866,0.0,0.6,0.0,11.0,0.0
+"first, as fixed in advance",no dust correction,1789,0.0,0.6,4.494,5.5,0.0
+"first, as fixed in advance",double dust correction,1984,0.0,0.6,3.766,5.5,0.0
+"first, as fixed in advance",no parallax correction,1766,0.0,0.6,1.999,5.5,0.0
+"first, as fixed in advance","150 pc, strict cuts",260,0.23957,0.04192,8.796,0.649,7.441
+"second, with matched faint limit","standard, 250 pc",1499,0.07728,0.01422,8.187,0.482,6.317
+"second, with matched faint limit","250 pc, G below 20.0",1294,0.10604,0.0164,8.204,0.386,7.58
+"second, with matched faint limit",150 pc,437,0.19814,0.02998,8.821,0.562,8.448
+"second, with matched faint limit",100 pc,125,0.47084,0.09722,8.993,1.379,7.276
+"second, with matched faint limit",RUWE below 1.15,1495,0.07808,0.0143,8.187,0.483,6.359
+"second, with matched faint limit",latitude above 20 deg,862,0.12046,0.02356,8.338,0.667,6.376
+"second, with matched faint limit",oxygen-neon cores,1333,0.0,0.6,0.0,11.0,0.0
+"second, with matched faint limit",helium atmospheres,1034,0.05691,0.01209,8.532,0.435,5.811
+"second, with matched faint limit",binaries kept,1502,0.07733,0.01418,8.185,0.478,6.331
+"second, with matched faint limit",no dust correction,1444,0.07884,0.01676,7.438,0.64,5.506
+"second, with matched faint limit",double dust correction,1569,0.09378,0.0137,8.368,0.436,7.623
+"second, with matched faint limit",no parallax correction,1422,0.08378,0.01463,8.379,0.465,6.424
+"second, with matched faint limit","150 pc, strict cuts",254,0.26851,0.04545,8.805,0.639,7.898
