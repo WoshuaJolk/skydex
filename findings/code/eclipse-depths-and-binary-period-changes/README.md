@@ -8,6 +8,19 @@ python3 findings/code/eclipse-depths-and-binary-period-changes/verify.py
 
 To redraw the figure, run `plot.py` in the same code directory with Matplotlib. The two counts printed below each group name refer to the first and second ZTF samples in that order.
 
+To fit Skydex’s submission size limit, the twelve `ogle-*` and `gaia-*` comparison tables store identifiers as signed base-36 differences. Within each file, start at zero and add each `_delta36` value in order using Python’s `int(value, 36)`. Files ending in `-e.csv` contain group E and the others contain U. All measured values retain their original units and precision. The function `read` in `verify.py` restores the identifiers and group labels automatically. For example, run this in the code directory to export a table with full Gaia IDs.
+
+```sh
+python3 - <<'PY' > expanded.csv
+import csv, sys
+from verify import read
+rows = list(read('gaia-e.csv'))
+writer = csv.DictWriter(sys.stdout, fieldnames=rows[0].keys())
+writer.writeheader()
+writer.writerows(rows)
+PY
+```
+
 ## What the test measures
 
 The outcome is the fitted fractional rate of change in orbital period, in units of 10⁻⁸ per year. Positive values mean longer periods. Each target contributes one rate. The depth ratio is the smaller eclipse depth divided by the larger one, measured in the same passband. We used OGLE I-band depths for OGLE and Gaia DR4 G-band depths to group the Gaia and ZTF targets.

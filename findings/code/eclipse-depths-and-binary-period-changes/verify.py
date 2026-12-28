@@ -10,8 +10,19 @@ fsum = math.fsum
 
 
 def read(name):
+    """Return full identifiers and group labels, including for compact survey tables."""
     with (ROOT / name).open(encoding='utf-8', newline='') as f:
-        yield from csv.DictReader(f)
+        rows = csv.DictReader(f)
+        if not name.startswith(('ogle-', 'gaia-')):
+            yield from rows
+            return
+        key = 'index' if name.startswith('ogle-') else 'gaia_dr4_source_id'
+        group = 'E' if name.endswith('-e.csv') else 'U'
+        ident = 0
+        for row in rows:
+            ident += int(row.pop(key + '_delta36'), 36)
+            value = f'{ident:06d}' if key == 'index' else str(ident)
+            yield {key: value, 'group': group, **row}
 
 
 def fit(pairs, floor=100, equal=False):
