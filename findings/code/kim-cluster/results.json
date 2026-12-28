@@ -1,0 +1,324 @@
+{
+  "name": "Kim (GDR4 J0433+5513)",
+  "coordinates": {
+    "ra_deg": 68.280391,
+    "dec_deg": 55.215342,
+    "l_deg": 151.064099,
+    "b_deg": 4.955507
+  },
+  "astrophysical_parameters": {
+    "n_hdbscan": 29,
+    "n_core_r1p5_G21": 19,
+    "r50_arcmin": 1.25,
+    "pmra_mas_yr": 0.345,
+    "pmdec_mas_yr": -0.336,
+    "sig_v_2d_kms": 1.19,
+    "plx_corr_mas": 0.2365,
+    "plx_err_mas": 0.0053,
+    "plx_chi2_red": 0.79,
+    "distance_kpc": 4.23,
+    "distance_err_kpc": 0.09,
+    "rv_supergiants_kms": [
+      -11.713,
+      -12.499
+    ],
+    "rv_wmean_kms": -12.02,
+    "rv_diff_sigma": 1.29,
+    "supergiant_2mass_ks": [
+      9.24,
+      9.249
+    ],
+    "supergiant_2mass_jk": [
+      0.797,
+      0.807
+    ],
+    "ebv_sf2011": 1.044,
+    "med_ag_gspphot": 2.17,
+    "approx_age_myr": "150-250 (twin M_Ks=-4.1 yellow supergiants + blue B/A turnoff)"
+  },
+  "killer_tests": {
+    "kinematic_and_parallax_coherence": {
+      "HDBSCAN_ALL": {
+        "n": 29,
+        "pmra": 0.3468,
+        "pmra_c2r": 8.37,
+        "pmra_si": 0.036,
+        "pmdec": -0.3356,
+        "pmdec_c2r": 12.15,
+        "pmdec_si": 0.058,
+        "plx_c": 0.2369,
+        "plx_e": 0.0051,
+        "plx_c2r": 0.76,
+        "plx_si": 0.0,
+        "sig_v_2d_kms": 1.37
+      },
+      "CORE_r1p5_dPM0p25": {
+        "n": 19,
+        "pmra": 0.345,
+        "pmra_c2r": 11.44,
+        "pmra_si": 0.032,
+        "pmdec": -0.336,
+        "pmdec_c2r": 12.84,
+        "pmdec_si": 0.05,
+        "plx_c": 0.2365,
+        "plx_e": 0.0053,
+        "plx_c2r": 0.79,
+        "plx_si": 0.0,
+        "sig_v_2d_kms": 1.19
+      },
+      "BRIGHT_G18": {
+        "n": 13,
+        "pmra": 0.3467,
+        "pmra_c2r": 18.84,
+        "pmra_si": 0.04,
+        "pmdec": -0.3343,
+        "pmdec_c2r": 26.94,
+        "pmdec_si": 0.062,
+        "plx_c": 0.2364,
+        "plx_e": 0.0052,
+        "plx_c2r": 1.12,
+        "plx_si": 0.0,
+        "sig_v_2d_kms": 1.48
+      }
+    },
+    "dust_window_and_pm_ring_test": {
+      "irsa_dust": {
+        "center_sf": 1.0437,
+        "center_sfd": 1.2136,
+        "ring12_sf": [
+          0.959,
+          0.9243,
+          1.0925,
+          0.9584
+        ]
+      },
+      "radial_profile": [
+        {
+          "r1": 0.0,
+          "r2": 0.75,
+          "area": 1.77,
+          "n_clpm": 11,
+          "dens_clpm": 6.2247,
+          "n_nonpm": 5,
+          "dens_nonpm": 2.829,
+          "nonpm_bprp": 2.606
+        },
+        {
+          "r1": 0.75,
+          "r2": 1.5,
+          "area": 5.3,
+          "n_clpm": 7,
+          "dens_clpm": 1.3204,
+          "n_nonpm": 15,
+          "dens_nonpm": 2.829,
+          "nonpm_bprp": 2.188
+        },
+        {
+          "r1": 1.5,
+          "r2": 2.5,
+          "area": 12.57,
+          "n_clpm": 5,
+          "dens_clpm": 0.3979,
+          "n_nonpm": 34,
+          "dens_nonpm": 2.706,
+          "nonpm_bprp": 2.152
+        },
+        {
+          "r1": 2.5,
+          "r2": 4.0,
+          "area": 30.63,
+          "n_clpm": 7,
+          "dens_clpm": 0.2285,
+          "n_nonpm": 97,
+          "dens_nonpm": 3.167,
+          "nonpm_bprp": 2.382
+        },
+        {
+          "r1": 4.0,
+          "r2": 6.0,
+          "area": 62.83,
+          "n_clpm": 17,
+          "dens_clpm": 0.2706,
+          "n_nonpm": 168,
+          "dens_nonpm": 2.674,
+          "nonpm_bprp": 2.422
+        },
+        {
+          "r1": 6.0,
+          "r2": 10.0,
+          "area": 201.06,
+          "n_clpm": 45,
+          "dens_clpm": 0.2238,
+          "n_nonpm": 638,
+          "dens_nonpm": 3.173,
+          "nonpm_bprp": 2.306
+        },
+        {
+          "r1": 10.0,
+          "r2": 16.0,
+          "area": 490.09,
+          "n_clpm": 155,
+          "dens_clpm": 0.3163,
+          "n_nonpm": 1683,
+          "dens_nonpm": 3.434,
+          "nonpm_bprp": 2.12
+        }
+      ],
+      "pm_ring_controls_8_offset": [
+        {
+          "label": "TARGET",
+          "n_in": 21,
+          "exp_dustcorr": 2.88,
+          "z": 10.54
+        },
+        {
+          "label": "E",
+          "n_in": 5,
+          "exp_dustcorr": 1.97,
+          "z": 2.13
+        },
+        {
+          "label": "W",
+          "n_in": 3,
+          "exp_dustcorr": 1.48,
+          "z": 1.23
+        },
+        {
+          "label": "N",
+          "n_in": 2,
+          "exp_dustcorr": 2.0,
+          "z": 0.0
+        },
+        {
+          "label": "S",
+          "n_in": 1,
+          "exp_dustcorr": 1.66,
+          "z": -0.51
+        },
+        {
+          "label": "NE",
+          "n_in": 2,
+          "exp_dustcorr": 2.57,
+          "z": -0.35
+        },
+        {
+          "label": "SW",
+          "n_in": 2,
+          "exp_dustcorr": 1.38,
+          "z": 0.53
+        },
+        {
+          "label": "SE",
+          "n_in": 2,
+          "exp_dustcorr": 2.05,
+          "z": -0.03
+        },
+        {
+          "label": "NW",
+          "n_in": 4,
+          "exp_dustcorr": 1.64,
+          "z": 1.83
+        }
+      ]
+    },
+    "independent_nulls_200x": {
+      "r_test_am": 2.498,
+      "n_obs": 21,
+      "vel_shuffle": {
+        "mean": 4.58,
+        "std": 2.11,
+        "max": 11,
+        "z": 7.8
+      },
+      "shift_aper": {
+        "mean": 2.97,
+        "std": 3.07,
+        "max": 11,
+        "z": 5.87
+      }
+    },
+    "core_cmd_and_nir_2mass": {
+      "why_wave2_cmd_p_was_0p183": "Two G=12.5-12.7 red supergiants + differential extinction (A_G=1.8-2.7 behind PGCC G151.08+4.92) + outer halo stars broadened the 3-knot fit across all 29 stars.",
+      "core_ms_r1p5_n": 16,
+      "core_ms_w_mag": 0.057,
+      "core_ms_p_vs_bg": 0.002,
+      "core_ms_p_vs_kin_bg": 0.002,
+      "core_ms_blue_shift_bprp_mag": -0.578,
+      "tmass_core_n": 10,
+      "tmass_blue_shift_jk_mag": -0.329,
+      "ps1_r1p0_excess_i14_22p8": 24.42,
+      "ps1_r1p0_sigma": 3.59
+    },
+    "ps1_morphology_and_deep_counts": {
+      "n_matched": 21,
+      "med_psf_kron": -0.0838,
+      "n_gt_0p15": 0,
+      "r_core_am": 2.0,
+      "counts": {
+        "i_14_18": {
+          "n_in": 22,
+          "exp": 23.67,
+          "excess": -1.67,
+          "sigma": -0.33
+        },
+        "i_18_20": {
+          "n_in": 83,
+          "exp": 62.27,
+          "excess": 20.73,
+          "sigma": 2.54
+        },
+        "i_20_21.5": {
+          "n_in": 94,
+          "exp": 77.6,
+          "excess": 16.4,
+          "sigma": 1.8
+        },
+        "i_21.5_22.8": {
+          "n_in": 24,
+          "exp": 18.73,
+          "excess": 5.27,
+          "sigma": 1.18
+        },
+        "i_20_22.8": {
+          "n_in": 118,
+          "exp": 96.33,
+          "excess": 21.67,
+          "sigma": 2.14
+        },
+        "i_14_22.8": {
+          "n_in": 223,
+          "exp": 182.27,
+          "excess": 40.73,
+          "sigma": 2.92
+        }
+      }
+    },
+    "novelty_audit": {
+      "known_clusters_28180_nearest_am": 31.8,
+      "raw_ccats2026_nearest_am": 35.6,
+      "raw_ucc2026_nearest_am": 33.5,
+      "raw_he2026_within_30am": 0,
+      "bica19_he22_qin23_within_20am": 0,
+      "wise_hii_v3_within_30am": 0,
+      "foreground_dust_cloud": "PGCC G151.08+4.92 (2.3' away)"
+    }
+  },
+  "ap_rvs_check": [
+    {
+      "source_id": 277032404276362624,
+      "teff_gspspec_calib": 5288.2695,
+      "logg_gspspec_calib": 2.410016,
+      "mh_gspspec_calib": -0.1362717,
+      "alphafe_gspspec_calib": 0.0056769755,
+      "flags_gspspec": 39999999900999999999999999999999999999999999
+    },
+    {
+      "source_id": 277032404276365440,
+      "teff_gspspec_calib": 5418.1543,
+      "logg_gspspec_calib": 2.5587847,
+      "mh_gspspec_calib": 0.034783892,
+      "alphafe_gspspec_calib": -0.064580314,
+      "flags_gspspec": 39999999999999999999999999999999999999999999
+    }
+  ]
+}
