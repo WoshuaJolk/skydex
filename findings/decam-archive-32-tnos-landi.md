@@ -1,9 +1,9 @@
 ---
 id: decam-archive-32-tnos-landi
 name: "Landi survey (lead: SLLTNN26)"
-batch_count: 41
+batch_count: 45
 short_description: "Landi survey: candidate Kuiper belt objects found in archival telescope images"
-claim: "Forty-one trans-Neptunian object candidates measured in public archival images (590 positions: 512 from DECam, 30 from CFHT MegaCam and 48 from Subaru HSC). Orbits are fitted for 18 of them, seen in 2 to 6 oppositions between 2013 and 2024. The other 23 have no determined orbit: 22 were seen in one season only, over 2 to 51 days, and one on four nights in two seasons. Five more objects in the tables had already been published by Huang et al. and are not counted."
+claim: "Forty-five trans-Neptunian object candidates measured in public archival images (623 positions: 512 from DECam, 30 from CFHT MegaCam and 81 from Subaru HSC). Orbits are fitted for 18 of them, seen in 2 to 6 oppositions between 2013 and 2024. The other 27 have no determined orbit: 26 were seen in one season only, over 2 to 51 days, and one on four nights in two seasons. Five more objects in the tables had already been published by Huang et al. and are not counted."
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -21,7 +21,7 @@ identifiers:
   - "SLLTN + internal number (MPC trkSub; full list in catalog.csv and objects_group_B.csv)"
   - "SLLTNE3"
   - "SLLTNW0 to SLLTNW7"
-  - "SLLTNU1 to SLLTNU5"
+  - "SLLTNU1 to SLLTNU6 and SLLTNU8 to SLLTNU10"
   - "doi:10.5281/zenodo.25679173 (first 32 objects)"
 images:
   fov_arcsec: 30
@@ -41,8 +41,8 @@ images:
     crosshair: [0.578, 0.477]
 summary_rows:
   - label: objects
-    value: "41: 18 with orbits, 23 without"
-    dim: "590 positions · 6 to 24 nights for each object with an orbit"
+    value: "45: 18 with orbits, 27 without"
+    dim: "623 positions · 6 to 24 nights for each object with an orbit"
   - label: arcs
     value: "1.0 to 10.7 years, median 3.0"
     dim: "for the 18 objects with orbits"
@@ -50,10 +50,10 @@ summary_rows:
     value: "SLLTNN26: a 45.08 au, e 0.118, i 7.16°"
     dim: "42 positions on 24 nights, 2013 to 2016 · mag 24.0"
   - label: MPC
-    value: "36 of 41 submitted, 25 to 27 December 2026"
-    dim: "receipts only, no designation yet · SLLTNU1 to SLLTNU5 not sent"
+    value: "36 of 45 submitted, 25 to 27 December 2026"
+    dim: "receipts only, no designation yet · SLLTNU1 to SLLTNU6 and SLLTNU8 to SLLTNU10 not sent"
 viewer_data:
-  export_pill: "41 TNO candidates · archival images · 18 with orbits"
+  export_pill: "45 TNO candidates · archival images · 18 with orbits"
   orbits_file: findings/code/decam-archive-32-tnos-landi/orbits.json
   el:
     a: 45.15243
@@ -96,6 +96,10 @@ viewer_data:
   - {x: 17.1814, y: 44.4422, z: 0.543}
   - {x: 15.6268, y: 40.5073, z: 0.6459}
   - {x: 14.4407, y: 40.3449, z: 1.3806}
+  - {x: 15.11, y: 40.0821, z: 1.8616}
+  - {x: 11.9068, y: 36.6537, z: 1.3549}
+  - {x: 13.4105, y: 39.9492, z: 1.1261}
+  - {x: 13.2091, y: 34.9103, z: 1.4567}
   obs_jd:
   - 2456359.041567
   - 2456359.098628
@@ -145,21 +149,21 @@ reproduce:
     - path: findings/code/decam-archive-32-tnos-landi/catalog.csv
       label: "23 objects with orbits: barycentric elements, uncertainties and state vectors. The column earlier_report marks the five published first by Huang et al."
     - path: findings/code/decam-archive-32-tnos-landi/objects_group_B.csv
-      label: "23 objects without a determined orbit"
+      label: "27 objects without a determined orbit"
     - path: findings/code/decam-archive-32-tnos-landi/positions.csv
-      label: "684 positions (94 of them belong to those five) with errors, magnitudes and MPC submission IDs"
+      label: "717 positions (94 of them belong to those five) with errors, magnitudes and MPC submission IDs"
     - path: findings/code/decam-archive-32-tnos-landi/leave_one_year_out.csv
       label: "Test of the first 21 orbits and SLLTNN26, leaving out one year at a time"
     - path: findings/code/decam-archive-32-tnos-landi/orbits.json
       label: "Heliocentric elements, for the 3D view only"
   repo: null
-  data_inputs: "Public DECam images from the NOIRLab Astro Data Archive, Subaru HSC images from SMOKA for SLLTNA2 and SLLTNU1 to SLLTNU5, CFHT MegaCam images from CADC for SLLTNN26, SLLTNN1 and SLLTNU1, and Gaia and Pan-STARRS1 stars. Dataset of the first 32 objects, with covariances: https://doi.org/10.5281/zenodo.25679173"
+  data_inputs: "Public DECam images from the NOIRLab Astro Data Archive, Subaru HSC images from SMOKA for SLLTNA2 and SLLTNU1 to SLLTNU6 and SLLTNU8 to SLLTNU10, CFHT MegaCam images from CADC for SLLTNN26, SLLTNN1 and SLLTNU1, and Gaia and Pan-STARRS1 stars. Dataset of the first 32 objects, with covariances: https://doi.org/10.5281/zenodo.25679173"
 credit:
-  observed_by: "The observers and investigators of the public DECam programmes (17 listed in the Zenodo record for the first 32 objects; 2015A-0610, 2016A-0189, 2016A-0302 and 2018A-0393 for SLLTNE3; 2019A-0308 for SLLTNW0 to SLLTNW7), of the archival Subaru HSC images (programme o15321 for SLLTNU1 to SLLTNU5), and of the CFHT images of SLLTNN26 and SLLTNN1 (runs 13AP05, 13AP06, 13BP05, 14AP05 and 16AP05, PI Brett Gladman) and of SLLTNU1 (run 14BH07)"
+  observed_by: "The observers and investigators of the public DECam programmes (17 listed in the Zenodo record for the first 32 objects; 2015A-0610, 2016A-0189, 2016A-0302 and 2018A-0393 for SLLTNE3; 2019A-0308 for SLLTNW0 to SLLTNW7), of the archival Subaru HSC images (programme o15321 for SLLTNU1 to SLLTNU6 and SLLTNU8 to SLLTNU10), and of the CFHT images of SLLTNN26 and SLLTNN1 (runs 13AP05, 13AP06, 13BP05, 14AP05 and 16AP05, PI Brett Gladman) and of SLLTNU1 (run 14BH07)"
   measured_by: "Simonluca Landi, with Claude Code (Anthropic)"
   found_by: "Simonluca Landi, with Claude Code (Anthropic)"
 data:
-  survey: "DECam archival images (NOIRLab), with Subaru HSC for six objects and CFHT MegaCam for three"
+  survey: "DECam archival images (NOIRLab), with Subaru HSC for ten objects and CFHT MegaCam for three"
   release: "Public archive images, 2013 to 2024"
   usage_rules: "Public data. Positions and tables: CC BY 4.0"
 known_check:
@@ -171,17 +175,17 @@ known_check:
     - "Skydex tables with readable positions or orbits"
     - "Huang et al., DECam distant-body candidates, https://huggingface.co/datasets/huangzs/decam-tno-candidates (release of 4 December 2026)"
     - "OSSOS full data release, arXiv:1805.11740 (SLLTNN26 and SLLTNN1)"
-  result: "Five objects match entries of Huang et al., published before this page: SLLTNN29 (C002), SLLTNP2 (C814), SLLTNP9 (C001), SLLTNS18 (C684) and SLLTNY32 (C762). No compatible identification found for the other 41. Earlier reports could have been missed, above all for the 23 objects without orbits. A few entries of Huang et al. give no positions or orbit and could not be compared."
+  result: "Five objects match entries of Huang et al., published before this page: SLLTNN29 (C002), SLLTNP2 (C814), SLLTNP9 (C001), SLLTNS18 (C684) and SLLTNY32 (C762). No compatible identification found for the other 45. Earlier reports could have been missed, above all for the 27 objects without orbits. A few entries of Huang et al. give no positions or orbit and could not be compared."
 reported_to: "Minor Planet Center, 25 to 27 December 2026 (submission IDs in positions.csv). Receipts only, no designation yet. Positions without an ID have not been sent"
 ---
 
 ## Plain-language summary
 
-Forty-one faint points that moved slowly across old public telescope images are probably icy bodies beyond Neptune. For 18 of them, images from different years are linked by a single orbit.
+Forty-five faint points that moved slowly across old public telescope images are probably icy bodies beyond Neptune. For 18 of them, images from different years are linked by a single orbit.
 
 ## Introduction
 
-Archival images taken for other purposes still hold Kuiper belt objects that nobody has reported. This page lists all the candidates of my search, and I update it when I find new ones. The first 32 objects I listed came from DECam fields near the ecliptic, mostly from 2014 to 2016. Two more DECam fields gave nine others: one from April 2016 ([SLLTNE3](https://skydex.org/slltne3)) and one from early 2022 ([SLLTNW0 to SLLTNW7](https://skydex.org/a763-field-tnos-landi)). The newest five, SLLTNU1 to SLLTNU5, come from Subaru images of Taurus. The pages of SLLTNE3 and SLLTNW0 to SLLTNW7 explain their search and tests. They describe the same objects, so they should not be counted twice.
+Archival images taken for other purposes still hold Kuiper belt objects that nobody has reported. This page lists all the candidates of my search, and I update it when I find new ones. The first 32 objects I listed came from DECam fields near the ecliptic, mostly from 2014 to 2016. Two more DECam fields gave nine others: one from April 2016 ([SLLTNE3](https://skydex.org/slltne3)) and one from early 2022 ([SLLTNW0 to SLLTNW7](https://skydex.org/a763-field-tnos-landi)). The newest nine, SLLTNU1 to SLLTNU6 and SLLTNU8 to SLLTNU10, come from Subaru images of Taurus. The pages of SLLTNE3 and SLLTNW0 to SLLTNW7 explain their search and tests. They describe the same objects, so they should not be counted twice.
 
 Five of the objects I listed were not new. Zesen Huang and the OpenRSI Astronomy team had already published them in their [DECam candidate catalogue](https://huggingface.co/datasets/huangzs/decam-tno-candidates), first released on 25 November 2026, which I had not checked. Credit for them goes to that team, and I no longer count them here.
 
@@ -191,7 +195,7 @@ This section describes the search for the first 32 objects. I subtracted the fix
 
 SLLTNN26 and SLLTNN1 were extended later, with CFHT MegaCam images that I had not used before. For SLLTNN26 I first fitted 2014 and one night of 2015, then measured the light at the positions this orbit predicted for 2013 and 2016, where the uncertainty was 0.2 to 0.6 arcsec. I repeated the measurement at 1,000 shifted positions.
 
-SLLTNU1 to SLLTNU5 were found in three Subaru HSC fields, each photographed three times a night on 16, 17 and 18 November 2015 (z, i and r filters). I made a list of the sources in every exposure, removed those seen in the same place on different nights, and joined the rest into slow, nearly straight tracks. Three checks followed: the same search on shifted nights, the motion inside each single night compared with nearby stars of similar brightness, and a fit with no assumption about distance.
+These nine objects were found in three Subaru HSC fields, each photographed three times a night on 16, 17 and 18 November 2015 (z, i and r filters). I made a list of the sources in every exposure, removed those seen in the same place on different nights, and joined the rest into slow, nearly straight tracks. Three checks followed: the same search on shifted nights, the motion inside each single night compared with nearby stars of similar brightness, and a fit with no assumption about distance. A second search started from the sources that move inside a single night. It gave back most of the first five and added SLLTNU6, SLLTNU8, SLLTNU9 and SLLTNU10, which the first search had missed. With its final cuts, chosen after looking at the data, 9 tracks pass, counting objects already found. Shifted nights gave 5 in 40 trials per field, or about 0.1 by chance. A tenth object is held back until more images are checked.
 
 ## Results
 
@@ -201,7 +205,7 @@ SLLTNU1 to SLLTNU5 were found in three Subaru HSC fields, each photographed thre
 | One season, 2 to 11 days | 9 | 92 | Slow motion typical of the Kuiper belt, orbit not determined |
 | One season, 36 or 37 days | 8 | 59 | Distance 38 to 48 au, orbit not determined |
 | One season, 51 days (SLLTNN1) | 1 | 22 | A single orbit fits, but its size is still uncertain |
-| One season, 3 nights in a row (SLLTNU2 to SLLTNU5) | 4 | 33 | Distance about 42 to 47 au, orbit not determined |
+| One season, 3 nights in a row (SLLTNU2 to SLLTNU6, SLLTNU8 to SLLTNU10) | 8 | 66 | Distance about 35 to 47 au, orbit not determined |
 | Two seasons, 4 nights (SLLTNU1) | 1 | 12 | Distance 41 to 42 au, size and shape of the orbit still uncertain |
 
 Five other objects were published first by Huang et al. My orbits agree with their positions to 0.2 to 0.35 arcsec (median for each object). For SLLTNN29 only their predicted positions were available:
@@ -220,20 +224,20 @@ Median magnitudes of the 18 objects run from 22.9 to 24.1. SLLTNN2 has the wides
 
 **SLLTNN1** was found in all five CFHT images that cover it, from 4 April to 25 May 2014. I have not found it in 2015.
 
-**SLLTNU1 to SLLTNU5** have magnitudes from 22.9 to 24.4 in r. Each appears in 7 to 9 of the 9 exposures, and nothing is visible at its position on the other two nights. Each also moves inside the single nights, at 5 to 22 times the measurement error and at the speed found between the nights. All the closed orbits around the Sun that fit the three nights place them more than 38 au from Earth. Likely inclinations are about 2° for SLLTNU2, 3° for SLLTNU4, 5° for SLLTNU3 and 16° for SLLTNU5. The search also recovered two known objects, 2014 UQ224 and 2003 UN284.
+**The nine Taurus objects** have magnitudes from 22.4 to 24.4 in r. Each appears in 7 to 9 of the 9 exposures, and no steady source is seen at its position on the other two nights. Each also moves inside the single nights, at about the speed found between the nights. Combining the nights, the motion is 5 to 25 times its formal error, a figure somewhat inflated because the second search selects on motion. In a grid of distances from 0.3 to 90 au, the closed orbits that fit lie between 34 and 64 au from Earth. Likely inclinations, which depend on the assumed orbits, are about 2° for SLLTNU2 and SLLTNU9, 3° for SLLTNU4 and SLLTNU6, 5° for SLLTNU3, 16° for SLLTNU5, and near 26° for SLLTNU8 and SLLTNU10. The search also recovered two known objects, 2014 UQ224 and 2003 UN284.
 
 For SLLTNU1 the 2015 track predicted a narrow strip of sky for 18 November 2014, a year earlier. In three CFHT images of that night, the strip holds one faint source with no counterpart in 2015. It has r 22.8, against 22.9 for SLLTNU1. All 12 positions fit one orbit (chi-square 19 for 24 measurements). Nearly circular orbits with a near 45 au and i 1.65° fit well, but so do longer ones, up to about 70 au.
 
-I compared the positions and orbital planes with the published lists named above and found no compatible identification for the 41 objects. As a check, two objects already published by Cerati matched the planes listed there within 0.0012°. Among the first 21 orbits, the closest plane in those lists is 0.028° away (SLLTNN4 and GCT0591), and its perihelion points elsewhere. For SLLTNE3, no listed orbit matches. The CFHT images come from the Outer Solar System Origins Survey (OSSOS), so I also checked its full release, including its uncharacterised detections: neither SLLTNN26 nor SLLTNN1 is there. SLLTNN26 is close to the faint limit of that field (r 24.1). Among the 9,689 distant objects in the MPC catalogue, none comes within 9 arcmin of either on the three dates I tested. The first 9 single-season objects could be compared only through positions. For the eight from 2022, I also compared the orbital planes where no positions are published; for SLLTNW6 that check is not conclusive. For SLLTNU1 to SLLTNU5, I also refitted the orbits of the unnumbered objects near the field. Only 2000 YW1, observed for two days in 2000, could formally be linked to one of them (SLLTNU3), but its orbit is too uncertain to say.
+I compared the positions and orbital planes with the published lists named above and found no compatible identification for the 45 objects. As a check, two objects already published by Cerati matched the planes listed there within 0.0012°. Among the first 21 orbits, the closest plane in those lists is 0.028° away (SLLTNN4 and GCT0591), and its perihelion points elsewhere. For SLLTNE3, no listed orbit matches. The CFHT images come from the Outer Solar System Origins Survey (OSSOS), so I also checked its full release, including its uncharacterised detections: neither SLLTNN26 nor SLLTNN1 is there. SLLTNN26 is close to the faint limit of that field (r 24.1). Among the 9,689 distant objects in the MPC catalogue, none comes within 9 arcmin of either on the three dates I tested. The first 9 single-season objects could be compared only through positions. For the eight from 2022, I also compared the orbital planes where no positions are published; for SLLTNW6 that check is not conclusive. For the nine Taurus objects, I also refitted the orbits of the unnumbered objects near the field. Only 2000 YW1, observed for two days in 2000, could formally be linked to one of them (SLLTNU3), but its orbit is too uncertain to say.
 
-In the 3D view, red is the lead object, SLLTNN26, with the years of its observations. Amber marks four orbits in resonance with Neptune (SLLTNR16, SLLTNN2, SLLTNN5 and SLLTNN27), and grey-blue the other 13. Each dot shows where an object was when it was first photographed, so the groups of dots mark the parts of the sky that I searched. There are 31 dots: for the other 10 objects the distance is not known.
+In the 3D view, red is the lead object, SLLTNN26, with the years of its observations. Amber marks four orbits in resonance with Neptune (SLLTNR16, SLLTNN2, SLLTNN5 and SLLTNN27), and grey-blue the other 13. Each dot shows where an object was when it was first photographed, so the groups of dots mark the parts of the sky that I searched. There are 35 dots: for the other 10 objects the distance is not known.
 
 The images show SLLTNN26 on 30 April 2014. The three exposures cover the same patch of sky: the stars stay in place and the object shifts by 4.9 arcsec in 1.7 hours.
 
 ## Discussion
 
 - **Candidates only:** the MPC has not accepted or designated any of them. I have not measured the false-discovery rate of the whole list.
-- **Weakest cases:** the 22 single-season objects, then SLLTNN13 and SLLTNS12, which have only two oppositions. SLLTNE3 narrowly missed a confirmation test that I had set beforehand. SLLTNU3 lies beside a very bright star in one of its three nights, and SLLTNU4 is faint in the first. SLLTNU4 was too faint for CFHT images of 7 December 2015, which neither confirm nor exclude it.
+- **Weakest cases:** the 26 single-season objects, then SLLTNN13 and SLLTNS12, which have only two oppositions. SLLTNE3 narrowly missed a confirmation test that I had set beforehand. SLLTNU3 lies beside a very bright star in one of its three nights, and SLLTNU4 is faint in the first. SLLTNU4 was too faint for CFHT images of 7 December 2015, which neither confirm nor exclude it.
 - **SLLTNU1 in 2014:** the match rests on one night. The motion inside that night is too short to measure well.
 - **Orbits to treat with caution:** with one year left out, the orbit misses that year by 14.6 arcsec for SLLTNQ31 (2016) and by 0.18 arcsec for SLLTNQ32 (2014). This is 2.5 and 3 times the expected error.
 - **Possible earlier reports:** Cerati withholds the positions of about 110 objects.
@@ -244,6 +248,7 @@ Search software, measurements and text were produced with the AI assistant Claud
 
 ## Corrections
 
+- **2026-12-28:** four more objects added from the same Subaru images, SLLTNU6 and SLLTNU8 to SLLTNU10, for a total of 45.
 - **2026-12-28:** five objects added, SLLTNU1 to SLLTNU5, for a total of 41. MPC submission IDs added for the 30 newer positions of SLLTNN26 and SLLTNN1. The other rows did not change.
 - **2026-12-27:** five objects are no longer counted, because Huang et al. had published them first: SLLTNN29, SLLTNP2, SLLTNP9, SLLTNS18 and SLLTNY32. The earlier version of this page said that no match had been found, but that catalogue had not been searched. The total goes from 41 to 36, and the lead object is now SLLTNN26 instead of SLLTNS18.
 - **2026-12-27:** SLLTNN26 now has an orbit (42 positions instead of 17), and SLLTNN1 has 22 positions over 51 days instead of 17 over 11. The positions already listed did not change.
