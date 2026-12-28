@@ -1,6 +1,7 @@
 event,type,sector,date,btjd,depth_percent,scatter_percent,points_in_middle
 A0,main eclipse,47,20 Jan 2022,2600.1195,12.87,0.091,3
 A1,main eclipse,56,20 Sep 2022,2843.4426,12.91,0.098,3
+A3,main eclipse,74,20 Jan 2024,3330.08892,11.96,0.176,3
 A4,main eclipse,83,19 Sep 2024,3573.412,12.82,0.129,3
 B0,second eclipse,16,12 Sep 2019,1739.3829,1.06,0.096,1
 B5,second eclipse,60,11 Jan 2023,2955.9985,1.05,0.131,4
