@@ -166,8 +166,13 @@ Only one moving object from this Roman program had been published before: J02254
 
 No candidate matches an orbit in the Minor Planet Center's public files of 26 December 2026, compared offline (mpc_check/README.md). Its isolated tracklets since January 2024 show no match either, but almost all of them are too bright to tell; older ones, many of them fainter, were not tested, and MPChecker itself was not used. Not checked: other published Skydex objects with too few data for an orbit.
 
+## Follow-up by others
+R1400-S059, the farthest candidate, was first published here on 25 December 2026. Joshua Wolk (@WoshuaJolk) found it independently in Roman's public catalogues and confirmed it on 28 December ([98au-object](https://skydex.org/98au-object)): later Roman exposures, up to 27 December, show it where our 16 detections predict. The longer arc of 4.4 days gives 98.5 au from the Sun (likely 97-101), inside our 93-113 au; 16 of its 23 detections are the ones used here, so this is not an independent measurement. There is still no orbit.
+
+Wentao Li (@VictorLiwentao) reports longer arcs, all provisional, for R1400-S084 (909 days), R1400-S107 (338 days) and 2025 VG39 (12 years); see the follow-ups of this page. The counts, distances and tests on this page are unchanged and use our data only.
+
 ## What would settle it
-Roman images of the field weeks later, or deep images from a large telescope for the 6 candidates brighter than AB 24.5. Nothing was sent to the Minor Planet Center.
+Roman images of the field weeks later, or deep images from a large telescope for the 6 candidates brighter than AB 24.5. We have sent nothing to the Minor Planet Center; @WoshuaJolk reported R1400-S059 to it on 28 December (pending review).
 
 ## Reproduce
 findings/code/roman-1400-xmm-lss-tnos/prereg.md holds the plan (commit 0b493f1df198d1a7c8a8485786afe943b2ba6207) and all changes; the search field was opened after commit 7efea6146276733d3031ac25206f5beb95c5aa78.

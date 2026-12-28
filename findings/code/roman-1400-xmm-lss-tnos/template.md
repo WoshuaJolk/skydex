@@ -10,7 +10,7 @@ kind: Solar System moving-object candidate
 moving: true
 discoverer: '@lbillings-pixel with Claude (Anthropic)'
 discovered_date: '{today}'
-viewer: figure
+viewer: data-plot
 images:
   figure: findings/assets/roman-1400-xmm-lss-tnos/figure.webp
   figure_caption: 'Top: {ex_id}, a candidate of typical brightness, in three exposures, and its first place at the time of the third (4 arcsec wide, detector orientation). Bottom: places and distances of all candidates'
@@ -65,6 +65,22 @@ reproduce:
     label: Brightness of the missed objects measured in the unused images
   - path: findings/code/roman-1400-xmm-lss-tnos/prereg.md
     label: Plan written before the search, with all later changes
+viewer_data:
+  # graph drawn from findings/code/roman-1400-xmm-lss-tnos/objects.csv
+  plot:
+    mode: "scatter"
+    x_label: "Distance from the Sun (au)"
+    y_label: "Median brightness (AB mag)"
+    invert_y: true
+    series:
+    - label: "New candidates"
+      color: "#1d4ed8"
+      style: "points"
+      points: [[16.43, 24.985], [20.5, 26.341], [21.89, 26.3595], [22.92, 26.48], [23.25, 26.3505], [29.16, 26.38], [31.44, 25.506], [31.92, 25.634], [32.91, 26.367], [33.24, 25.6525], [33.24, 26.39], [33.75, 25.665], [34.26, 26.396], [34.6, 26.218], [34.61, 25.4745], [34.78, 24.192], [35.12, 26.243], [35.3, 24.0865], [35.31, 26.4385], [35.85, 26.107], [35.85, 25.982], [36.01, 24.7], [36.2, 25.366], [36.2, 25.746], [36.56, 25.915], [36.76, 24.738], [36.94, 26.466], [36.94, 26.346], [36.94, 26.304], [37.31, 26.2005], [37.32, 25.415], [37.32, 26.435], [37.32, 24.8035], [37.49, 25.721], [37.49, 26.073], [37.5, 25.871], [37.5, 26.219], [37.5, 25.8375], [37.5, 26.1035], [37.5, 25.587], [37.69, 26.598], [37.69, 25.5835], [37.69, 26.324], [37.69, 25.927], [37.69, 26.118], [37.88, 26.211], [37.88, 26.109], [37.88, 26.473], [38.06, 25.605], [38.25, 25.85], [38.25, 24.933], [38.26, 26.121], [38.44, 26.268], [38.64, 26.39], [38.65, 26.445], [38.65, 24.371], [38.65, 25.228], [38.66, 26.4315], [38.66, 26.027], [38.84, 26.3925], [38.96, 26.65], [39.04, 23.9575], [39.04, 26.489], [39.04, 25.812], [39.04, 25.016], [39.04, 25.5605], [39.04, 25.788], [39.43, 25.083], [39.63, 26.332], [39.64, 24.839], [39.82, 25.561], [40.03, 25.9775], [40.03, 26.2985], [40.03, 26.4215], [40.04, 26.47], [40.43, 26.16], [40.44, 25.681], [40.44, 26.183], [40.44, 26.231], [40.64, 26.347], [40.64, 24.393], [40.85, 25.205], [40.85, 26.016], [40.85, 26.2555], [41.05, 25.294], [41.25, 25.439], [41.25, 25.878], [41.25, 24.712], [41.25, 25.5095], [41.26, 26.411], [41.26, 26.276], [41.46, 26.233], [41.47, 26.3055], [41.47, 26.195], [41.66, 26.02], [41.67, 25.5885], [41.67, 26.0435], [41.88, 26.2295], [42.1, 26.551], [42.31, 25.455], [42.51, 26.137], [42.52, 26.301], [42.73, 25.5395], [43.16, 25.16], [43.17, 26.458], [43.38, 25.8445], [43.83, 25.723], [43.84, 25.824], [44.04, 26.277], [44.27, 26.043], [44.27, 26.099], [44.49, 26.6035], [44.71, 25.513], [44.93, 25.991], [45.17, 25.1555], [45.17, 26.6095], [45.39, 25.3455], [45.62, 25.523], [45.62, 26.236], [45.62, 25.834], [45.85, 26.0835], [46.01, 26.4935], [46.31, 26.3645], [46.54, 24.991], [46.54, 25.8305], [46.79, 26.3455], [47.02, 25.943], [47.02, 26.745], [47.02, 25.994], [47.02, 25.334], [47.25, 26.2], [47.74, 26.12], [48.08, 26.857], [48.21, 26.1155], [48.22, 25.855], [48.23, 26.5225], [49.2, 25.0905], [49.46, 26.0005], [49.46, 26.2695], [49.7, 26.3805], [49.95, 24.553], [49.95, 26.17], [49.95, 25.817], [49.95, 25.241], [50.44, 25.479], [50.45, 26.7165], [50.7, 26.3515], [50.71, 26.0375], [51.22, 26.389], [51.22, 24.225], [51.23, 26.09], [51.74, 26.403], [51.74, 25.913], [54.42, 26.386], [55.79, 26.4285], [56.08, 26.4635], [56.93, 26.5205], [58.36, 25.273], [60.16, 25.705], [60.77, 26.121], [63.92, 25.96], [71.39, 26.357], [90.42, 25.506], [102.0, 26.1425]]
+    - label: "Known objects"
+      color: "#c83232"
+      style: "points"
+      points: [[34.95, 23.067], [37.5, 22.742], [39.62, 23.669], [40.43, 22.507], [40.85, 23.3415], [40.85, 24.8835]]
 ---
 
 ## Result
@@ -138,8 +154,13 @@ As a control, the {fc_n} faintest objects that the catalogues did show were meas
 
 {prior}
 
+## Follow-up by others
+R1400-S059, the farthest candidate, was first published here on 25 December 2026. Joshua Wolk (@WoshuaJolk) found it independently in Roman's public catalogues and confirmed it on 28 December ([98au-object](https://skydex.org/98au-object)): later Roman exposures, up to 27 December, show it where our 16 detections predict. The longer arc of 4.4 days gives 98.5 au from the Sun (likely 97-101), inside our 93-113 au; 16 of its 23 detections are the ones used here, so this is not an independent measurement. There is still no orbit.
+
+Wentao Li (@VictorLiwentao) reports longer arcs, all provisional, for R1400-S084 (909 days), R1400-S107 (338 days) and 2025 VG39 (12 years); see the follow-ups of this page. The counts, distances and tests on this page are unchanged and use our data only.
+
 ## What would settle it
-Roman images of the field weeks later, or deep images from a large telescope for the {n24} candidates brighter than AB 24.5. Nothing was sent to the Minor Planet Center.
+Roman images of the field weeks later, or deep images from a large telescope for the {n24} candidates brighter than AB 24.5. We have sent nothing to the Minor Planet Center; @WoshuaJolk reported R1400-S059 to it on 28 December (pending review).
 
 ## Reproduce
 findings/code/roman-1400-xmm-lss-tnos/prereg.md holds the plan (commit {c_plan}) and all changes; the search field was opened after commit {c_open}.
