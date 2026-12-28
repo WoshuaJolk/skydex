@@ -33,7 +33,7 @@ images:
     label: "2021-08-10 · around 04:54 UTC · 44 exposures of 120 s, DECam VR, stars removed"
     crosshair: [0.666, 0.517]
   - src: findings/assets/slltnz3/field.webp
-    label: "The same patch of sky with its stars, all 134 exposures combined"
+    label: "Where it passed · the same patch with its stars. Circles mark the three positions (UTC). The object itself is too faint to see here"
     crosshair: false
 summary_rows:
   - label: orbit
