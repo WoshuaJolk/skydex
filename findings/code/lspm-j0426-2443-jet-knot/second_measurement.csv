@@ -1,0 +1,9 @@
+image,year,used,centre_east_arcsec,centre_north_arcsec,brightest_east_arcsec,brightest_north_arcsec,ellipse_east_arcsec,ellipse_north_arcsec
+"Palomar plate, red",1950.94,yes,12.19,8.23,12.11,8.32,12.59,8.59
+"Palomar plate, blue",1989.99,yes,27.14,17.44,27.16,17.64,27.20,17.25
+"Palomar plate, red",1994.78,yes,28.31,17.91,29.28,17.54,28.58,18.05
+"SDSS r",2002.93,yes,31.31,18.96,32.80,19.52,31.75,19.55
+"SDSS i",2002.93,no,31.73,19.98,32.73,19.69,32.29,19.82
+"DECam VR, 2019-12-23",2019.98,yes,38.09,23.39,40.23,24.14,37.67,22.84
+"DECam VR, 2020-11-23, first",2020.90,yes,39.66,23.10,41.03,23.97,37.88,21.98
+"DECam VR, 2020-11-23, second",2020.90,yes,38.29,23.26,40.52,24.15,37.08,22.49

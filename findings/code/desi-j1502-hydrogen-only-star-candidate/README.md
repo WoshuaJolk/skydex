@@ -54,6 +54,10 @@ For J1222+4525: [Al/H] < -3.7, [Si/H] < -3.8, [Ti/H] < -3.5, [Cr/H] < -3.9, [Mn/
 - Better physics: with three-dimensional, non-equilibrium models iron rises by about 0.6 (J1502+3505, J1222+4525), 0.5 (J0838+7241) and 0.25 (J0443-0735). The published stars below 1/100,000 shift in the same way, so compare like with like.
 - J1222+4525, calcium K: the star's own line overlaps gas at -21 and -39 km/s. Fits with one to three gas clouds give [Ca/H] from -5.5 to -5.0. A cloud at the star's own speed cannot be excluded, so the entry gives the 3 sigma limit for the case that all absorption near -51 km/s is the star's.
 
+## Limits for every element (`keck_element_limits.csv`)
+
+Values are [X/H] on the Asplund et al. (2021) scale, A(Li) for lithium, for 6,400 K and gravity 4.1. Limits are 3 sigma and come from a fit of the line shapes of all strong lines of one element at once. The shifts come from published tables or routines at the temperature and gravity of the star; an empty cell means that no shift was worked out.
+
 ## The eight published stars below 1/100,000 of the Sun's iron
 
 SMSS J0313-6708, SMSS J1605-1443, HE 1327-2326, HE 0107-5240, SDSS J0023+0307, SDSS J0815+4729, SDSS J1035+0641 and DESI 1917 (values or limits below [Fe/H] = -5.0 in one-dimensional LTE).

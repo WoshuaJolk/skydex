@@ -1,0 +1,9 @@
+clouds,group,where,slice_skies,groups,per_100_slice_skies,error
+simulated universes,44 clouds and +121%,whole sky,500,36,7.2,1.04
+simulated universes,44 clouds and +121%,where DESI's map covers half of it or more,500,25,9.76,1.78
+simulated universes,also 742 Mpc long,whole sky,500,4,0.8,0.37
+simulated universes,also 742 Mpc long,where DESI's map covers half of it or more,500,4,1.56,0.73
+chance alone,44 clouds and +121%,whole sky,500,34,6.8,1.35
+chance alone,44 clouds and +121%,where DESI's map covers half of it or more,500,26,10.15,1.99
+chance alone,also 742 Mpc long,whole sky,500,2,0.4,0.28
+chance alone,also 742 Mpc long,where DESI's map covers half of it or more,500,2,0.78,0.54

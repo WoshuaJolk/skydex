@@ -1,0 +1,11 @@
+all       n 686  cos -1.9 +- 0.4  sin 1.1 +- 0.5 min
+main      n 340  cos -1.5 +- 0.5  sin 1.1 +- 0.6 min
+second    n 346  cos -2.3 +- 0.5  sin 1.1 +- 0.7 min
+bC        n  78  cos -1.6 +- 1.5  sin -0.8 +- 3.8 min
+bG        n 175  cos -2.4 +- 0.8  sin 1.9 +- 1.1 min
+bg        n  73  cos -1.7 +- 1.1  sin 2.4 +- 1.1 min
+bk        n 146  cos -1.4 +- 0.7  sin 0.2 +- 0.9 min
+bo        n  63  cos 1.9 +- 3.4  sin 6.6 +- 4.8 min
+bs        n 113  cos -3.5 +- 1.5  sin 2.6 +- 2.3 min
+early     n 343  cos -1.9 +- 0.4  sin 1.1 +- 0.5 min
+late      n 343  cos -1.8 +- 0.7  sin -0.1 +- 1.0 min

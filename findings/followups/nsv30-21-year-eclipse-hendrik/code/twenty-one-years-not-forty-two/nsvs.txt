@@ -1,0 +1,5 @@
+calibration stars 134
+NSVS minus Gaia G = 0.13 +0.01*(BP-RP), scatter 0.14
+NSV 30 normal: G 11.20, BP-RP 2.38 -> NSVS 11.36 +- 0.14; catalogue 11.71 = 0.35 fainter = 2.5 sigma | stars as faint for their Gaia brightness: 1 of 134
+in eclipse G 12.89 (11.88 to 14.13), BP-RP 4.58
+largest change in G in any one year outside the eclipse: 0.43 | NSVS amplitude 2.17

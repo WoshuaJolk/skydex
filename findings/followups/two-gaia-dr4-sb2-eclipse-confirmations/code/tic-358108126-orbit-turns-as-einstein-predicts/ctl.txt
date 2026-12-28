@@ -1,0 +1,6 @@
+aperture 2.6: 18 sector gaps, slope -0.208+-0.047 min/yr, chi2 12.5 with slope, 32.1 without; shuffled dates as steep: 1 of 20000; resampled +-0.037; one sector left out -0.221 to -0.185
+   even pairs: 16 sectors -0.207+-0.063
+   odd pairs: 14 sectors -0.178+-0.074
+aperture 1.6: 18 sector gaps, slope -0.272+-0.040 min/yr, chi2 21.5 with slope, 68.4 without; shuffled dates as steep: 0 of 20000; resampled +-0.044; one sector left out -0.294 to -0.246
+   even pairs: 16 sectors -0.290+-0.053
+   odd pairs: 15 sectors -0.201+-0.063

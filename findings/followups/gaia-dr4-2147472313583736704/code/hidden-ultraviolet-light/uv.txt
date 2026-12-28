@@ -1,0 +1,46 @@
+giants with NUV 285 dwarfs 450 median errors 0.04999823 0.0131487544
+giants near the colour 270 fit of NUV-G: 9.52 + 6.2 dcol +0.73 dmh, scatter 0.10 | target 9.01, expected for its colour and metals 9.52, target minus expected -0.51 | 5, 16, 50, 84, 95% of residuals: [-0.55 -0.13 -0.    0.09  0.16]
+dwarfs: M_NUV = 10.75 -15.6 (M-0.95) +24.3 (M-0.95)^2 +0.38 [M/H], scatter 0.60 n 449 mass range 0.80046034 1.1478113
+target absolute NUV: deep image 9.69, short image 9.34 (Sun 10.16 in the tables of Willmer 2018)
+[M/H] 0.25
+   one normal star total 0.80: share of all measured light 0.02; chance that giant + stars are as faint as measured 0.940
+   one normal star total 0.90: share of all measured light 0.16; chance that giant + stars are as faint as measured 0.823
+   one normal star total 1.00: share of all measured light 0.67; chance that giant + stars are as faint as measured 0.156
+   one normal star total 1.05: share of all measured light 1.17; chance that giant + stars are as faint as measured 0.031
+   one normal star total 1.10: share of all measured light 1.82; chance that giant + stars are as faint as measured 0.005
+   two equal stars total 1.60: share of all measured light 0.05; chance that giant + stars are as faint as measured 0.934
+   two equal stars total 1.73: share of all measured light 0.19; chance that giant + stars are as faint as measured 0.812
+   two equal stars total 1.80: share of all measured light 0.34; chance that giant + stars are as faint as measured 0.508
+   two equal stars total 1.90: share of all measured light 0.74; chance that giant + stars are as faint as measured 0.076
+   two equal stars total 1.95: share of all measured light 1.05; chance that giant + stars are as faint as measured 0.016
+   two equal stars total 2.00: share of all measured light 1.45; chance that giant + stars are as faint as measured 0.002
+   two equal stars total 2.10: share of all measured light 2.51; chance that giant + stars are as faint as measured 0.000
+   two equal stars total 2.20: share of all measured light 3.90; chance that giant + stars are as faint as measured 0.000
+[M/H] 0.00
+   one normal star total 0.80: share of all measured light 0.03; chance that giant + stars are as faint as measured 0.940
+   one normal star total 0.90: share of all measured light 0.17; chance that giant + stars are as faint as measured 0.799
+   one normal star total 1.00: share of all measured light 0.74; chance that giant + stars are as faint as measured 0.127
+   one normal star total 1.05: share of all measured light 1.28; chance that giant + stars are as faint as measured 0.022
+   one normal star total 1.10: share of all measured light 1.99; chance that giant + stars are as faint as measured 0.004
+   two equal stars total 1.60: share of all measured light 0.06; chance that giant + stars are as faint as measured 0.933
+   two equal stars total 1.73: share of all measured light 0.21; chance that giant + stars are as faint as measured 0.783
+   two equal stars total 1.80: share of all measured light 0.37; chance that giant + stars are as faint as measured 0.447
+   two equal stars total 1.90: share of all measured light 0.81; chance that giant + stars are as faint as measured 0.054
+   two equal stars total 1.95: share of all measured light 1.15; chance that giant + stars are as faint as measured 0.010
+   two equal stars total 2.00: share of all measured light 1.58; chance that giant + stars are as faint as measured 0.001
+   two equal stars total 2.10: share of all measured light 2.74; chance that giant + stars are as faint as measured 0.000
+   two equal stars total 2.20: share of all measured light 4.27; chance that giant + stars are as faint as measured 0.000
+[M/H] -0.30
+   one normal star total 0.80: share of all measured light 0.03; chance that giant + stars are as faint as measured 0.939
+   one normal star total 0.90: share of all measured light 0.19; chance that giant + stars are as faint as measured 0.764
+   one normal star total 1.00: share of all measured light 0.82; chance that giant + stars are as faint as measured 0.096
+   one normal star total 1.05: share of all measured light 1.42; chance that giant + stars are as faint as measured 0.014
+   one normal star total 1.10: share of all measured light 2.21; chance that giant + stars are as faint as measured 0.002
+   two equal stars total 1.60: share of all measured light 0.06; chance that giant + stars are as faint as measured 0.931
+   two equal stars total 1.73: share of all measured light 0.23; chance that giant + stars are as faint as measured 0.739
+   two equal stars total 1.80: share of all measured light 0.42; chance that giant + stars are as faint as measured 0.374
+   two equal stars total 1.90: share of all measured light 0.90; chance that giant + stars are as faint as measured 0.033
+   two equal stars total 1.95: share of all measured light 1.28; chance that giant + stars are as faint as measured 0.005
+   two equal stars total 2.00: share of all measured light 1.76; chance that giant + stars are as faint as measured 0.001
+   two equal stars total 2.10: share of all measured light 3.05; chance that giant + stars are as faint as measured 0.000
+   two equal stars total 2.20: share of all measured light 4.74; chance that giant + stars are as faint as measured 0.000

@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 1
 
-Version 1.2, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.3, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 67 finds (Peyton-1 to Peyton-67) and 30 Voyager pictures (Peyton-P1 to Peyton-P30). **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
 
@@ -9,7 +9,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey: an unseen lens at least as heavy as the Sun, a dusty star with dips since 2001, and other oddities in public space data, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 1, version 1.2.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 1, version 1.3.
 
 ## What is in here
 
@@ -75,11 +75,12 @@ Our own part, the lists, fits, text, figures and programs, is under the license 
 
 ## Known limits
 
-- SIMBAD, which has given only limited access since a security incident in December 2026, and MOA's list of alerts could not be read, and one list from ZTF only in part. More of the finds may be known.
+- MOA's list of alerts could not be read, and one list from ZTF only in part. More of the finds may be known. SIMBAD answered on December 26, 2026, through its copy at Harvard. Asked within 5 arcseconds of every find, it names nobody who had one of them first and is not credited here.
 - Seven of the 28 lensing candidates rest on a single rise and its color, because the data cannot tell a lens from another shape: Peyton-10, 12, 19, 21, 25, 27 and 28.
 - The 30 galaxies were chosen by eye. Their descriptions are impressions.
 
 ## Changes
 
+- Version 1.3, December 27, 2026, with version 4 of the paper. In `peyton_catalog.csv`, Peyton-10 is called the brightest of the lensing events and no longer the brightest star of the list, Peyton-35 dimmed for about 25 days and not three weeks, the note on Peyton-4 names the infrared visit that does not fit the lens model, that on Peyton-23 says that its result comes from one fit, and Peyton-41 and 53 name the stray light in their pictures. The paper says that OGLE no longer gives a period for Peyton-32. No find, no grade and no measurement changed.
 - Version 1.2, December 26, 2026, with version 3 of the paper. Peyton-36 stands in a second list of Yuriy Kochenin, of 5,229 stars, and not in the first one. `telescope_ratios.csv` has two new columns, `gain_over_model` and `gain_error`, which show how the light of neighbors was allowed for in the grades of Peyton-8, 26 and 27. The note on Peyton-29 says that it may be an outburst. The infrared rise of Peyton-2 is no longer called new, because a table of Yuriy Kochenin’s project has it, too. New program: `code/second_check/mass_by_telescope.py`. No find, no grade and no fit changed.
 - Version 1.1, December 25, 2026, with version 2 of the paper. Peyton-2: version 1.0 had set aside real low nights of ASAS-SN as bad data and therefore gave the wrong order for 2019, called the years after 2020 quiet and expected the next dip in the middle of January. The dips measured by TESS and ASAS-SN, and another forecast, are in now. Credit for earlier reports that version 1.0 missed: Alan Shortz (Oddsky), Marino Kühne, Yuriy Kochenin, Carson Olafson, two volunteers of Planet Hunters TESS, R. Xu, the OGLE survey, Medford et al. and the project Exploring the Universe. The grades follow one rule: Peyton-15, 17 and 25 are `strong` now, Peyton-16, 23 and 29 `fair`. ASAS-SN also saw Peyton-19. New: light of Peyton-32 from OGLE, the light of Peyton-2 from TESS, and three tables.

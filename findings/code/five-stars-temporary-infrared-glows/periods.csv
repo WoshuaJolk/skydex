@@ -1,0 +1,6 @@
+star,exposures_neowise_and_2010,glow_chi2,best_wave_period_d,best_wave_chi2,scaled_BIC_wave_minus_glow,shortest_repeat_not_excluded_yr,note
+J1922,477,789,174.84,749,-18,9.7,"wave fits NEOWISE as well as one glow (half-year sampling); SPHEREx 2026 (29 pictures) rules it out: chi2 +38 against a flat level, +13 with free level. Next wave 190.84 d: +111 and +5"
+J1323,352,547,40.15,1676,726,9.5,"glow without own level afterwards"
+J2000,290,356,32.94,436,69,9.6,"glow with own level afterwards (-6 %); without it 32.94 d and 40.19 d waves fit about as well"
+J1648,350,589,32.87,880,182,12.8,"glow without own level afterwards"
+J0843,280,438,51.68,511,51,7.7,"glow with own level afterwards"

@@ -5,7 +5,7 @@ title: Testing the predicted return of HSC 44261340 with Gemini and Spitzer
 kind: follow-up
 author: Will DePue (@0hq)
 date: '2026-12-25'
-summary: A 2.7× red recovery is the upper edge of one expanding dust model. Gemini saw much less infrared growth than a large red rise would require for some dust types. No new Hubble red image has tested the rise directly.
+summary: A 2.7-fold red recovery is the upper edge of one expanding dust model. An echo can match Hubble and Webb in a special geometry, but leaves an extra Spitzer signal unexplained. We cannot identify its source.
 images:
   figure: findings/followups/ngc-3621-hsc-44261340-fade/assets/recovery-and-infrared-astrometry/f02.webp
   figure_caption: Spitzer measurements and simulated changes at the original Hubble position and its northern neighbor.
@@ -19,8 +19,36 @@ evidence:
 - label: Siding Spring
   value: 1.91″ mismatch for a simple flash
 reproduce:
-  command: python3 findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/check.py && python3 findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/hidden.py
+  command: python3 findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/check.py && python3 findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/hidden.py && python3 findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo.py
   files:
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo.md
+    label: Can old starlight explain what is left?
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo.py
+    label: Check the echo and companion examples with Python 3
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-nativecolor.csv
+    label: Spitzer detector color measurements
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-null.csv
+    label: Spitzer color controls and neighboring response
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-optic.csv
+    label: Hubble point and core measurements
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-implants.csv
+    label: Simulated Hubble profiles
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-miri.csv
+    label: Webb profile tests
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-joint.csv
+    label: Delayed light and early photometry
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-series.csv
+    label: Predicted light from delayed illumination
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-mixed.csv
+    label: Hot companion and variable neighbor examples
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-mixlight.csv
+    label: Residuals at 19 Spitzer visits
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-finalbound.csv
+    label: Sensitivity to dust type and illumination
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-taper.csv
+    label: Thermal outburst tests
+  - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo-drift.csv
+    label: Dust drift and confinement estimates
   - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/hidden.md
     label: Can a luminous star stay hidden? Energy limits and alternatives
   - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/flux.csv
@@ -75,7 +103,7 @@ reproduce:
     label: Additional Gemini nights and periodic models
   - path: findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/archives.json
     label: Hubble and Siding Spring searches and extraction checks
-  data_inputs: HST F814W on 2003-02-03 and 2023-12-28, VLT Ks in January 2004 and 2013, Gemini South J and H on 2026-02-06/07, additional Ks from 2024–25 and Ks on 2026-01-17 and 2026-02-07, IRSA Spitzer IRAC 2004 and 2014–19, JWST 2024 at ICRS 169.553735, −32.828286 deg. The February 2009 Siding Spring detections are catalog entries only.
+  data_inputs: HST F814W on 2003-02-03 and 2023-12-28, VLT Ks in January 2004 and 2013, Gemini South J and H on 2026-02-06/07, additional Ks from 2024–25 and Ks on 2026-01-17 and 2026-02-07, IRSA Spitzer IRAC 2004 and 2014–19, JWST 2024 at ICRS 169.553735, −32.828286 deg. The February 2009 Siding Spring detections are catalog entries only. The echo test uses reductions of the Hubble, Webb and Spitzer images and model comparisons described in echo.md.
 ---
 
 ## Findings
@@ -92,8 +120,14 @@ Four red images from February 2008 favor a source already faint, challenging the
 
 **Could an unchanged star still be hidden?** A complete dust shell would absorb the star’s light and radiate it as heat. Our [energy test](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/hidden.md) allows about 60,000 Suns against roughly 65,000 in one early fit. The gap disappears if we measure the Gemini J and H allowances from zero instead of the slightly negative readings after background subtraction. Even a fully covered survivor remains plausible.
 
+**Could we be seeing old light?** A star that stopped shining years ago could still be lighting up dust far behind it. We found [one arrangement of dust](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/echo.md) that reproduces both the faint red point Hubble saw and the infrared glow Webb measured. It predicts almost no extra light in a separate Spitzer color measurement. We measured +3.39 microjanskys across the unresolved scene. A hot companion heating dust and a separate variable star could reproduce all three signals. We have yet to identify either star.
+
+A new image that separates the sources at 3–5 microns could tell us where the extra light originates. [A comparison with a known merger](https://skydex.org/ngc-3621-hsc-44261340-fade#followup-more-fading-does-not-show-a-collapse) shows why simply seeing the dust fade would leave several possibilities open.
+
 [Full analysis and figures](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/report.md) · [87 initial tests](https://github.com/macrogrants/skydex/blob/main/findings/followups/ngc-3621-hsc-44261340-fade/code/recovery-and-infrared-astrometry/initial-tests.csv) · [Wider survey](https://skydex.org/hst-f814w-faders-infrared-219)
 
 ## Corrections
 
 2026-12-25 · Added the test of a complete dust shell, sensitivity to the infrared background and comparison of heating histories.
+
+2026-12-27 · Added the delayed-light and companion tests, Spitzer colors and comparison positions. The direct Hubble recovery test is still open.

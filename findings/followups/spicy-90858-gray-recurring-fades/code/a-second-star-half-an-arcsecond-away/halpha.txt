@@ -1,0 +1,7 @@
+field stars 16 scatter of H-alpha minus r: 0.104 mag after colour term 0.028
+our star: 0.063 mag against the middle of the field, 0.060 after colour term (minus = extra H-alpha); r-i against field 0.00
+means extra H-alpha width of about -6 A (filter about 107 A wide)
+field G 15-17: n 10 scatter 0.026 [ 0.01  0.01  0.02 -0.03 -0.02  0.04 -0.02 -0.04  0.03 -0.02]
+field G 17-18: n 3 scatter 0.013 [0.02 0.04 0.01]
+field G 18-19: n 1 scatter 0.000 [0.05]
+our star in r, July 2017 against June 2018: 1.14 mag brighter field scatter 0.010

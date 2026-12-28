@@ -1546,8 +1546,12 @@ def main() -> int:
     report = "\n".join(md_lines)
     print(report)
     if args.summary:
+        summary_report = report
+        if len(summary_report.encode("utf-8")) > 900000:
+            note = "\n\n> Summary truncated to fit GitHub limit. Full report is in the job log."
+            summary_report = summary_report.encode("utf-8")[: 900000 - len(note.encode("utf-8"))].decode("utf-8", errors="ignore") + note
         with open(args.summary, "a", encoding="utf-8") as f:
-            f.write(report + "\n")
+            f.write(summary_report + "\n")
     return 1 if hard_errors else 0
 
 

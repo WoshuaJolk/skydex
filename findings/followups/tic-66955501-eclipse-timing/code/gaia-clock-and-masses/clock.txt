@@ -1,0 +1,18 @@
+== 355971237 velocity star path a1 sin i = 13.5 light minutes
+g harmonics 4 n 112 chi2/dof 19.9 | delay size -23.6 +- 7.8 min | relative chi2: none +9, reversed +33
+g harmonics 6 n 112 chi2/dof 7.0 | delay size -16.0 +- 3.3 min | relative chi2: none +24, reversed +92
+g harmonics 8 n 112 chi2/dof 2.1 | delay size -14.2 +- 1.6 min | relative chi2: none +80, reversed +309
+rp harmonics 6 n 97 chi2/dof 6.6 | delay size -13.9 +- 4.6 min | relative chi2: none +9, reversed +37
+bp harmonics 6 n 99 chi2/dof 9.2 | delay size -16.4 +- 4.1 min | relative chi2: none +16, reversed +61
+== 66955501 velocity star path a1 sin i = 16.4 light minutes
+g harmonics 4 n 75 chi2/dof 3.9 | delay size -11.4 +- 4.0 min | relative chi2: none +7, reversed +26
+g harmonics 6 n 75 chi2/dof 1.4 | delay size -14.0 +- 2.3 min | relative chi2: none +30, reversed +99
+g harmonics 8 n 75 chi2/dof 1.4 | delay size -13.8 +- 2.5 min | relative chi2: none +25, reversed +84
+rp harmonics 6 n 65 chi2/dof 1.9 | delay size -12.5 +- 5.0 min | relative chi2: none +4, reversed +11
+bp harmonics 6 n 74 chi2/dof 1.9 | delay size -9.8 +- 3.2 min | relative chi2: none +9, reversed +33
+== 83624200 velocity star path a1 sin i = 15.6 light minutes
+g harmonics 4 n 111 chi2/dof 2.2 | delay size -10.5 +- 0.5 min | relative chi2: none +407, reversed +1485
+g harmonics 6 n 111 chi2/dof 0.8 | delay size -10.8 +- 0.3 min | relative chi2: none +1033, reversed +3776
+g harmonics 8 n 111 chi2/dof 0.8 | delay size -10.7 +- 0.3 min | relative chi2: none +1118, reversed +4117
+rp harmonics 6 n 98 chi2/dof 6.2 | delay size -10.5 +- 1.1 min | relative chi2: none +72, reversed +267
+bp harmonics 6 n 103 chi2/dof 2.2 | delay size -11.2 +- 1.1 min | relative chi2: none +96, reversed +338

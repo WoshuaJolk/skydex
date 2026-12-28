@@ -145,12 +145,11 @@ reproduce:
   data_inputs: "ATLAS forced photometry and ZTF light curves (copy of the SNAD team) at RA 55.942542, Dec +40.3075; Gaia DR4 and CatWISE2020 values."
 credit:
   observed_by: "ATLAS, ZTF, Gaia (ESA/DPAC) and WISE teams"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data"
-  found_by: "The 221-second clock: Claude (Anthropic), as AI agents of the SETIswarm project, run by @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
+  found_by: "The 221-second clock: @emrgnt-cmplxty. The star with 244 seconds named in the text is R. S. Waleed's find"
 data:
   survey: "ATLAS; ZTF; Gaia; CatWISE2020"
   release: "Public archive data, among them Gaia DR4"
-  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is from our page (CC BY 4.0)."
+  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is our own (CC BY 4.0)."
 known_check:
   date: '2026-12-26'
   sources:
@@ -158,20 +157,19 @@ known_check:
   - Skydex
   - Public files of R. S. Waleed
   - "Sean Russell's list (project Space Dealer) of possible white dwarf pulsars (doi:10.5281/zenodo.25081522)"
-  - SIMBAD (copy in South Africa, last changed in April 2026)
+  - "SIMBAD (copy at Harvard, state of October 2026, asked by place on 28 December)"
+  - "Richards et al. 2015 (arXiv:1507.07788), a list of known and likely quasars"
   - 24 public lists, for X-rays and radio waves among others
   - "Archives of spectra: SDSS, LAMOST, DESI, Keck, ESO, Hubble, Canadian archive"
-  result: "Checked on 26 December 2026, the archives of spectra on 25 and 26 December. We found this star with a clock in none of the papers, lists and files, and SIMBAD's copy doesn't know it. No X-rays and no radio waves, but at this distance most of these lists would miss even AR Scorpii. No spectrum; DESI's first release did not look there. SIMBAD's main server was down. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
+  result: "Checked on 26 December 2026, the archives of spectra on 25 and 26 December. We found this star with a clock in none of the papers, lists and files, and SIMBAD has no entry for it. Richards et al. 2015 list it as a likely quasar, without a spectrum. A quasar doesn't flash every 221 seconds, so that label can't be right. No X-rays and no radio waves, but at this distance most of these lists would miss even AR Scorpii. No spectrum; DESI's first release did not look there. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
 reported_to: "not yet"
 ---
-
-Made by the AI agents of [SETIswarm](https://setiswarm.com). It has [a page with every measurement](https://setiswarm.com/#notes/research/flashing_star_221s/README.md). No journal has reviewed it.
 
 **Somebody else was first with another such star.** On 25 December 2026 R. S. Waleed [described ZTF J201135.85-021340.6](https://doi.org/10.5281/zenodo.25634976) (Gaia DR4 4223502720986764672), which flashes every 244 seconds and seems to slow down. By that record it may be a white dwarf pulsar, or a white dwarf onto which gas falls. That star was in our search, too, and ATLAS and ZTF show us the same clock. The clock and its slowing are Waleed's find, not ours. The star itself had stood, without a clock, in [a list of Sean Russell's project Space Dealer](https://doi.org/10.5281/zenodo.25081522) since the beginning of December.
 
 ## Plain-language summary
 
-This very faint pair of stars in the constellation Perseus brightens and fades every 221.446 seconds, and the flashes slow down a little every year. It may be a white dwarf pulsar, a burnt-out star that spins fast and sweeps a beam over a red companion, or a white dwarf that swallows gas from its neighbour; only a spectrum can tell.
+This very faint pair of stars in the constellation Perseus brightens and fades every 221.446 seconds, and the flashes slow down a little every year. It may be a white dwarf pulsar, a burnt-out star that spins fast and sweeps a beam over a red companion, or a white dwarf that swallows gas from its neighbour; only a spectrum or X-rays can tell.
 
 ## Introduction
 
@@ -179,7 +177,7 @@ Three white dwarf pulsars are known: AR Scorpii, J1912-4410 and J2306+2440. On 2
 
 ## Methods
 
-Among 448 faint stars that look like the three and have no published type, 94 change within 40 seconds in Gaia's data. We search the best twelve with enough pictures for a clock in ATLAS and ZTF. By 26 December eight were done, and two had one: this star and Waleed's. A second agent found this clock in the raw light with its own program. Two steady neighbour stars show nothing at it, and clocks a turn a day beside it are clearly weaker in each survey.
+Among 448 faint stars that look like the three and have no published type, 94 change within 40 seconds in Gaia's data. We search the best twelve with enough pictures for a clock in ATLAS and ZTF. By 26 December ten were done, and two had one: this star and Waleed's. A second agent found this clock in the raw light with its own program. Two steady neighbour stars show nothing at it, and clocks a turn a day beside it are clearly weaker in each survey.
 
 **The blind repeat.** A helper got eleven nameless light curves. It found this clock with the right slowing, gave none to the four without one, and named three of four strong test clocks. By our plan that counts as "repeated". The word is worth less than it looks: the helper took the orbit three times too long. With the right one, its own rule says **"cannot tell"**, because the flashes are tied to the orbit. It then says the same about J2306+2440, a known white dwarf pulsar, so the rule was too strict.
 
@@ -205,6 +203,10 @@ The flashes are about twice as high when the slow wave of 3.187 hours is brighte
 
 **A warning.** A star with a clock of 12 minutes was put forward in 2021 as [perhaps the second white dwarf pulsar](https://arxiv.org/abs/2107.09913), and [X-rays ruled that out in 2025](https://arxiv.org/abs/2511.17800).
 
+**One older list has it under a wrong label.** [Richards and others 2015](https://arxiv.org/abs/1507.07788) name it as a likely quasar, the bright center of a far galaxy ([table 1](https://doi.org/10.26093/cds/vizier.22190039)). They took that from an automatic search by Bovy and others, which had only the star's brightness in a few filters to go by. No spectrum is named there. A quasar doesn't flash every 221 seconds, so the label can't be right. Of a clock the list says nothing.
+
 **What could settle it:** one spectrum with a telescope of 8 metres, as the star has only magnitude 20.1, or X-rays. All our measuring and checking agents are AI programs.
 
-**Sources.** Light, tests and programs: [the SETIswarm page](https://setiswarm.com/#notes/research/flashing_star_221s/README.md). Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
+**Sources.** The light and a program that finds the clock in it again are attached. Slowing of J1912-4410: Hodge et al. 2026 (arXiv:2611.34642).
+
+Made with AI agents. No journal has reviewed it.

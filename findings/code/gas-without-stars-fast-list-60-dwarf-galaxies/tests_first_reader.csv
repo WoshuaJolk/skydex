@@ -1,0 +1,61 @@
+id,kind,ra,dec,planted_stars_suns,planted_distance_Mpc,planted_east,planted_north,answer,sure,east_arcsec,north_arcsec,note
+G001,sky_planted,163.88039,37.71631,325263.0,25.3,3.0,-55.8,E,2,,,
+G002,sky_planted,167.17487,61.53038,229777.0,20.1,18.1,29.4,E,2,,,small inclined spiral with yellow center at lower right looks far
+G004,sky_planted,55.85325,24.83809,388437.0,16.2,29.7,35.6,N,3,,,no file
+G006,sky,179.65943,55.97982,,,,,G,3,14.0,-18.0,blue galaxy with uneven outer light
+G007,dwarf_with_speed,139.7605,3.3948,,,,,G,2,0.0,0.0,small blue elongated patch
+G009,empty_for_Nazarova,181.2554,43.2367,,,,,E,2,,,
+G012,empty_for_Nazarova,190.8458,32.7225,,,,,E,2,,,small spiral looks far
+G013,dwarf_seen_by_eye,145.7536,55.4253,,,,,G,3,2.0,-14.0,blue lumpy
+G015,sky_planted,17.24283,2.33832,268912.0,13.4,32.4,13.9,E,2,,,tiny spiral at right looks far
+G018,dwarf_with_speed,234.4661,14.0263,,,,,G,3,25.0,13.0,blue elongated; a second smaller blue one at upper left
+G021,dwarf_seen_by_eye,106.3956,46.6219,,,,,G,3,32.0,-10.0,blue smooth patch
+G024,sky,45.25606,-2.43055,,,,,E,2,,,
+G028,dwarf_with_speed,190.1847,-1.6004,,,,,G,3,30.0,6.0,blue lumpy
+G029,sky,171.63833,12.73602,,,,,E,2,,,
+G033,sky,163.61228,28.7967,,,,,E,2,,,
+G035,sky_planted,188.80632,-7.5094,1570002.0,10.0,18.9,49.3,G,3,18.0,50.0,very faint loose patch; a blue edge-on galaxy lies just at the rim at lower right
+G045,sky_planted,169.71513,14.73331,1109810.0,15.1,52.4,-11.9,G,2,52.0,-11.0,very faint patch seen mainly in the middle panel
+G046,sky,167.88833,59.76806,,,,,E,2,,,
+G047,sky_planted,40.30214,-6.55823,172716.0,14.4,-23.9,38.2,E,2,,,only small round spots
+G048,dwarf_with_speed,142.3991,52.7191,,,,,G,2,0.0,0.0,small blue; a second thin blue one just below right
+G052,sky,179.59128,54.41422,,,,,E,1,,,small slim galaxy at right looks far
+G058,sky_planted,18.2131,2.02259,515087.0,5.2,-15.9,-24.9,G,3,-17.0,-24.0,very faint wide patch; a small blue one at the lower rim
+G063,dwarf_with_speed,190.9923,5.2224,,,,,G,3,-7.0,-33.0,blue with loose outer light
+G068,empty_for_Nazarova,185.0019,46.4965,,,,,E,2,,,
+G072,sky,70.27205,6.47133,,,,,E,2,,,
+G073,dwarf_with_speed,184.862,35.9659,,,,,G,3,14.0,-18.0,loose blue
+G074,sky,42.42403,-3.70766,,,,,E,2,,,
+G077,sky_planted,353.09861,32.04444,160766.0,17.8,-26.8,31.8,E,1,,,bright star with a long streak hides part of the circle
+G080,sky_planted,161.00918,53.05299,389357.0,14.4,-0.1,-34.6,U,1,71.0,23.0,small blue-white galaxy about 9 arcsec; the yellow-centered spiral looks far
+G081,sky_planted,184.76161,46.71632,104557.0,6.6,0.3,-25.9,E,2,,,
+G084,known_cloud,192.9734,40.2997,,,,,E,2,,,dark line is a flaw
+G085,sky,199.40436,-9.63039,,,,,U,1,12.0,3.0,pair of yellow galaxies that touch; large but not blue
+G086,sky,74.9396,6.58964,,,,,E,2,,,
+G088,sky_planted,209.20301,6.0248,1093457.0,3.2,-20.2,19.4,G,3,-18.0,23.0,very faint and wide
+G089,sky,162.02728,13.05883,,,,,G,1,-44.0,74.0,small smooth blue-gray patch at the rim
+G090,empty_for_Nazarova,188.7654,-3.813,,,,,U,1,5.0,-84.0,small blue lumpy spot about 8 arcsec at the rim
+G091,dwarf_with_speed,125.7133,57.374,,,,,G,3,-1.0,19.0,loose blue-gray
+G092,dwarf_seen_by_eye,100.4525,54.4595,,,,,G,3,18.0,-2.0,blue patch
+G093,empty_for_Nazarova,192.599,41.5295,,,,,E,2,,,small gray galaxy looks far
+G096,dwarf_seen_by_eye,221.2916,53.2197,,,,,G,3,0.0,-11.0,loose blue lumpy
+G097,sky,40.95844,18.71605,,,,,U,2,36.0,-8.0,round blue galaxy with bright center about 14 arcsec
+G099,dwarf_seen_by_eye,214.0274,47.2365,,,,,G,3,22.0,-3.0,loose blue
+G100,sky_planted,111.98054,55.61417,232840.0,22.1,36.4,-32.7,E,2,,,
+G101,sky,186.05563,10.12252,,,,,E,2,,,
+G103,sky_planted,179.5227,31.78396,701983.0,7.4,-1.2,-9.1,G,2,0.0,-8.0,very faint round patch; also a blue-white slim galaxy near the rim at east -65 north 56
+G105,dwarf_seen_by_eye,162.1276,58.2579,,,,,G,3,-30.0,-26.0,loose blue with wide faint outer light
+G106,sky,205.20472,42.41693,,,,,E,2,,,
+G107,known_cloud,207.8895,0.6479,,,,,E,2,,,
+G110,empty_for_Nazarova,182.3359,43.9523,,,,,U,1,79.0,14.0,smooth pale blue-white galaxy about 18 arcsec at the rim
+G111,dwarf_seen_by_eye,57.7222,-2.3284,,,,,G,3,10.0,-2.0,blue lumpy
+G112,sky_planted,192.31914,14.29819,1394989.0,11.7,28.7,-45.9,G,3,29.0,-45.0,very faint loose patch
+G113,dwarf_with_speed,165.5138,16.5679,,,,,G,3,0.0,-1.0,blue with faint outer light
+G117,dwarf_with_speed,224.9004,35.3517,,,,,G,3,0.0,0.0,blue elongated beside a star
+G124,dwarf_seen_by_eye,193.5426,52.8697,,,,,G,3,8.0,0.0,loose blue
+G126,dwarf_seen_by_eye,121.3478,55.1408,,,,,G,2,-17.0,30.0,blue-gray patch about 16 arcsec
+G133,sky,234.67006,13.6446,,,,,E,2,,,
+G136,empty_for_Nazarova,133.2722,33.594,,,,,E,2,,,
+G137,empty_for_Nazarova,202.9409,40.8994,,,,,E,2,,,
+G138,dwarf_seen_by_eye,181.8789,39.2916,,,,,G,3,19.0,70.0,loose blue
+G140,dwarf_with_speed,223.1803,-6.4279,,,,,G,3,24.0,-45.0,loose blue lumpy beside a star

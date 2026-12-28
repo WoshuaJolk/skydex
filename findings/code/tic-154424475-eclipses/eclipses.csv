@@ -1,0 +1,6 @@
+event,type,sector,date,btjd,depth_percent,scatter_percent,points_in_middle
+E0,eclipse,56,11 Sep 2022,2833.533,25.78,0.159,3
+E1,eclipse,57,26 Oct 2022,2878.6278,24.93,0.139,3
+E12,eclipse,76,05 Mar 2024,3374.66508,26.61,0.238,3
+E13,eclipse,77,19 Apr 2024,3419.75942,24.6,0.212,4
+E17,eclipse,84,16 Oct 2024,3600.1367,24.53,0.166,4

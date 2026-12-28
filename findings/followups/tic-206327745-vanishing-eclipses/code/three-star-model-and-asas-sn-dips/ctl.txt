@@ -1,0 +1,4 @@
+target visits 1774 gain at the right time 31.7 (3 visits deeper than 2%) wrong times: median -28.5, 99% 4.9, highest 12.9 June 2023: -10.6%
+neighbour 1 visits 1784 gain at the right time -37.3 (3 visits deeper than 2%)  June 2023: -0.5%
+neighbour 2 visits 1758 gain at the right time -27.2 (3 visits deeper than 2%)  June 2023: -1.0%
+neighbour 3 visits 1739 gain at the right time -21.8 (3 visits deeper than 2%)  June 2023: 2.3%

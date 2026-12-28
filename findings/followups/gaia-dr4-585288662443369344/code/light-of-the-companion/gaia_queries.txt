@@ -1,0 +1,15 @@
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+from concurrent.futures import ThreadPoolExecutor as T
+w='(1874164131285937408,3082412751767070720,3138415654972991488,345412574298262656,4798783250633738496,4858371279004216192,585288662443369344)'
+J=[('nss.csv',f'select * from gaiadr4.nss_two_body_orbit where source_id in {w}'),('mass.csv',f'select * from gaiadr4.nss_masses where source_id in {w}'),('src.csv',f'select * from gaiadr4.gaia_source where source_id in {w}'),
+('tm.csv',f'select b.source_id,t.j_m,t.h_m,t.ks_m from gaiadr3.tmass_psc_xsc_best_neighbour b join gaiadr1.tmass_original_valid t on t.designation=b.original_ext_source_id where b.source_id in {w}'),
+('ap3.csv',f'select source_id,teff_gspphot,logg_gspphot,mh_gspphot,azero_gspphot,mass_flame,lum_flame,radius_flame,teff_gspspec,logg_gspspec,mh_gspspec from gaiadr3.astrophysical_parameters where source_id in {w}'),
+('syn.csv',f'select source_id,u_sdss_mag,g_sdss_mag,r_sdss_mag,i_sdss_mag,u_sdss_flag from gaiadr3.synthetic_photometry_gspc where source_id in {w}')]
+with T(6) as p:list(p.map(lambda x:q(x[1],out=x[0],n=2,wait=60),J))
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+from concurrent.futures import ThreadPoolExecutor as T
+C="n.source_id,n.parallax,n.parallax_error as epar,n.period,n.eccentricity as e,n.eccentricity_error as ee,n.inclination as inc,n.inclination_error as einc,n.semi_major_axis as a0,n.semi_major_axis_error as ea0,n.semi_amplitude_primary as k,n.semi_amplitude_primary_error as ek,n.significance as sig,n.gof,g.tentative_parallax_bias as pb,g.phot_g_mean_mag as gm,g.bp_rp,g.logg,g.teff,g.ag,m.m1,m.m2,m.fluxratio as fr,m.fluxratio_lower as frl,m.fluxratio_upper as fru"
+J=[(f'as{k}.csv',f"select {C} from gaiadr4.nss_two_body_orbit n join gaiadr4.gaia_source g on g.source_id=n.source_id left join gaiadr4.nss_masses m on m.source_id=n.source_id where n.solution_type='AstroSpectroSB1' and n.parallax between {a} and {b} and g.bp_rp between 0.45 and 1.0 and n.semi_major_axis_error<0.04*n.semi_major_axis and n.semi_amplitude_primary_error<0.08*n.semi_amplitude_primary") for k,(a,b) in enumerate(((.6,1.2),(1.2,1.7),(1.7,2.4),(2.4,3.5),(3.5,5)))]
+with T(5) as p:list(p.map(lambda x:q(x[1],out=x[0],n=1,wait=95),J))

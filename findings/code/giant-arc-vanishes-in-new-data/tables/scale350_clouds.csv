@@ -1,0 +1,5 @@
+sample,clouds,expected,at_270,at_200,at_350,share_270,share_200,share_350,best_of_three
+"published lists, new quasars (round two)",644,664.8,0.35,0.11,1.44,0.3407,0.4311,0.0912,0.166
+"never published, all DESI quasars",302,349.0,1.64,1.11,0.07,0.0788,0.1682,0.4289,0.1422
+nearer slice,638,604.2,,,-0.68,0.5491,0.6153,0.7305,0.7269
+farther slice,668,666.4,,,-0.26,0.5639,0.7129,0.5631,0.7369

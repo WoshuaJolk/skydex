@@ -1,0 +1,4 @@
+Fixed before looking at the star TYC 616-898-1 (2026-12-28):
+- The search runs over speeds -200..200 km/s from the visible star and six kinds of companion star (3400-5200 K).
+- Detection = a peak higher than the peak of every control star, treated the same way.
+- Limit = the light share at which 95% of fake companions added to the control stars stand above that level.

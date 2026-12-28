@@ -1,0 +1,5 @@
+real data                          best chi2 11.2
+proper-motion change turned 90     best chi2 57.1
+turned 180                         best chi2 23.3
+turned 270                         best chi2 54.7
+dip times swapped between epochs   best chi2 193.4

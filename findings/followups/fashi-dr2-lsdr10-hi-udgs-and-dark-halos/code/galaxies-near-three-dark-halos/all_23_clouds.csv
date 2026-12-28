@@ -1,0 +1,24 @@
+cloud,skydex_entry,survey,ra_deg,dec_deg,cz_km_s,w50_km_s,search_radius_arcsec,redshifts_in_the_area,result,note
+J123905-022950,tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies,WALLABY,189.774604,-2.497272,6949.0,195.4,60,yes,galaxy at the velocity,"two galaxies, each with its own gas patch in the WALLABY map; WALLABY comment: Close galaxy pair"
+J130810+044441,tyche-2026-wallaby-lsdr10-isolated-hi-dark-galaxies,WALLABY,197.043351,4.744826,5849.7,109.2,60,yes,galaxy at the velocity,gas peaks on the galaxy; a weaker second patch 80 arcsec SW has no obvious galaxy; ALFALFA lists the galaxy as the counterpart (AGC 232839)
+J020836.23-103006.0,fashi-dr2-lsdr10-hi-udgs-and-dark-halos,FASHI DR2,32.15095,-10.50168,5670.26,142.31,87,yes,blue galaxy without redshift,candidate only
+J103555.24-091617.6,fashi-dr2-lsdr10-hi-udgs-and-dark-halos,FASHI DR2,158.98016,-9.27156,2210.32,97.96,87,yes,blue galaxy without redshift,candidate only
+J095135.74-051842.3,fashi-dr2-lsdr10-hi-udgs-and-dark-halos,FASHI DR2,147.89891,-5.31176,11327.31,138.3,87,yes,galaxy at the velocity,two galaxies in the beam
+J163400.61+085138.2,fashi-dr2-lsdr10-hi-udgs-and-dark-halos,FASHI DR2,248.50253,8.8606,9481.39,37.04,87,yes,galaxy at the velocity,"one galaxy in the beam, a brighter one 115 arcsec away on the other side"
+J021718.17+093239.2,fashi-dr2-lsdr10-hi-udgs-and-dark-halos,FASHI DR2,34.3257,9.54423,4277.86,173.33,87,yes,galaxy at the velocity,"one galaxy, 26 arcsec away; the line is wider than expected from it"
+J132506-212109,wallaby-four-isolated-hi-dark-halos,WALLABY,201.27847,-21.35335,8175.8,177.4,60,no,not testable,no DESI or SDSS redshifts there
+J131854-183512,wallaby-four-isolated-hi-dark-halos,WALLABY,199.72329,-18.59368,2441.4,107.3,60,no,part of a galaxy,western side of the gas of ESO 576-G030 (WALLABY J131859-183522)
+J133916-205049,wallaby-four-isolated-hi-dark-halos,WALLABY,204.81711,-20.84706,22389.7,171.5,60,no,not testable,no DESI or SDSS redshifts there
+J133823-233440,wallaby-four-isolated-hi-dark-halos,WALLABY,204.59893,-23.57689,25267.6,105.7,60,no,not testable,no DESI or SDSS redshifts there
+J164748.02+551335.5,fashi-wallaby-twelve-hi-dark-and-almost-dark,FASHI DR1,251.9501,55.2265,8904.14,68.7,87,no,not testable,"blue galaxy 50 arcsec north without redshift; FASHI DR2 lists the source 37 arcsec from the DR1 position, towards it"
+J081001.00+625346.0,fashi-wallaby-twelve-hi-dark-and-almost-dark,FASHI DR1,122.5042,62.8961,6858.04,75.1,87,no,not testable,galaxy of r 17.7 at 92 arcsec without redshift; not in FASHI DR2
+J070804.80+320731.3,fashi-wallaby-twelve-hi-dark-and-almost-dark,FASHI DR1,107.02,32.1254,12969.08,158.1,87,no,not testable,no redshifts in the field; not in FASHI DR2
+J064142.22+485510.7,fashi-wallaby-twelve-hi-dark-and-almost-dark,FASHI DR1,100.4259,48.9196,21354.11,127.2,87,no,not testable,no redshifts in the field
+J142003.09+523043.2,hi-dark-apertif-fashi-wallaby-census,FASHI DR1,215.0129,52.512,4365.5,23.0,87,yes,no galaxy found,no galaxy brighter than r = 20 at the velocity in the beam; not in FASHI DR2
+J095256.90-044647.7,hi-dark-apertif-fashi-wallaby-census,FASHI DR1,148.2371,-4.7799,4857.8,52.5,87,yes,not testable,galaxy of r 18.4 at 80 arcsec without redshift; not in FASHI DR2
+AGC 198513,alfalfa-lsdr10-hi-udgs-and-dark-halos,ALFALFA,148.90668,24.78833,6532.0,19.0,87,yes,not testable,galaxy of r 19.6 at 36 arcsec without redshift; not in FASHI DR2
+AGC 208312,alfalfa-lsdr10-hi-udgs-and-dark-halos,ALFALFA,155.16499,8.15167,5336.0,32.0,87,yes,no galaxy found,no galaxy brighter than r = 20 in the beam; not in FASHI DR2
+AGC 219134,alfalfa-lsdr10-hi-udgs-and-dark-halos,ALFALFA,174.05542,20.00083,6640.0,298.0,87,yes,not testable,"two galaxies without redshift; already flagged as part of a gas stream (Wentao Li, Skydex)"
+AGC 228065,alfalfa-lsdr10-hi-udgs-and-dark-halos,ALFALFA,192.06126,7.34306,5445.0,45.0,87,yes,no galaxy found,the two galaxies brighter than r = 20 are far behind; one of r 20.2 at 70 arcsec has no redshift; not in FASHI DR2
+AGC 219809,alfalfa-lsdr10-hi-udgs-and-dark-halos,ALFALFA,167.30167,30.26056,9686.0,30.0,87,yes,no galaxy found,no galaxy brighter than r = 20 in the beam; one of r 20.15 at 68 arcsec has no redshift; not in FASHI DR2
+J134401-240935,wallaby-dr2-lsdr10-south-hi-udgs-and-dark-audit,WALLABY,206.004681,-24.159771,8883.6,80.28,60,no,not testable,no DESI or SDSS redshifts there

@@ -1,0 +1,16 @@
+{
+ "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=88.72440491&dec=-62.54768561&sector=63&y=13&x=13&units=px",
+ "member": "tess-s0063-4-2_88.724405_-62.547686_13x13_astrocut.fits",
+ "sha256": "aca7cadfaa2668445bf7cc249c063ab81de73b8f0bb94ae0238a827ad738c0ae",
+ "flux_sha256": "84c28e80ea566855fed6aad99318c56b670838d7fadc18170eafe253a625556f",
+ "n": 11190,
+ "start": 3014.364429977153,
+ "stop": 3040.8968252874547,
+ "camera": 4,
+ "ccd": 2,
+ "x0": 801,
+ "y0": 1969,
+ "sector": 63,
+ "x": 6.942664545725771,
+ "y": 6.821681402790055
+}

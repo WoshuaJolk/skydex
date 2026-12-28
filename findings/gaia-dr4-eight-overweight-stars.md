@@ -1,10 +1,10 @@
 ---
 id: gaia-dr4-eight-overweight-stars
-name: 'Eight close double stars within 131 parsecs in which one star seems too heavy to be a single normal star'
-short_description: In eight close pairs one star seems too heavy to be one normal star; one is a known double, seven are candidates
-claim: 'Seven candidates and one known case: in eight close pairs within 131 parsecs (stars 12 to 32 au apart as seen on the sky), the path of one star curves more in Gaia DR4 than a single normal star beside it could cause, even if that star gave all the visible light of the pair. In infrared light the excess is weaker, 2.6 to 4.1 sigma. The simplest reading is that the heavy star is itself two bodies. Two ordinary stars in its place are enough within 2.5 sigma in all eight; no dark companion is shown. One of the eight, HD 29125 A, was already known as two stars: Jenkins et al. (2011) saw two sets of lines in its spectrum, which we learned only after weighing it. Inside the other seven we found no extra body listed; they are the candidates. CD-27 1462 and HD 30289 already have a known third star farther out, so there the extra body would be the fourth. Gaia DR4 itself lists these pulls and the masses they imply; only for CD-27 1462 did we find somebody who had set them against the light.'
-claim_type: new candidate
-kind: candidate hidden companions inside close pairs
+name: 'Eight close double stars where one star pulls harder than a normal star of its brightness would'
+short_description: Eight stars within 131 parsecs each pull harder than one normal star as bright as the whole pair; one is a known double
+claim: 'In eight close pairs within 131 parsecs (stars 12 to 32 au apart as seen on the sky), the path of one star curves more in Gaia DR4 than a single normal star beside it could cause, even if that star gave all the visible light of the pair. The excess is 3.5 to 6.4 sigma in visible light and 2.6 to 4.1 sigma in infrared light. Two ordinary stars in its place are enough within 2.5 sigma in all eight; no dark companion is shown. One of the eight, HD 29125 A, was already known as two stars: Jenkins et al. (2011) saw two sets of lines in its spectrum, which we learned only after weighing it. Inside the other seven we found no extra body listed. The same rule also picked six known close pairs and one outlier that Babusiaux et al. (2026) had published. CD-27 1462 and HD 30289 have a known third star farther out. Gaia DR4 itself lists these pulls and the masses they imply; only for CD-27 1462 did we find somebody who had set them against the light.'
+claim_type: 'measurement: least masses in close pairs against their light'
+kind: close pairs with one star too heavy for its light
 uat:
 - Trinary stars
 - Astrometric binary stars
@@ -39,7 +39,7 @@ identifiers:
 - Gaia DR4 4538286917125625216
 - Gaia DR4 1288443395137652864
 summary_rows:
-- label: Stars that seem too heavy to be one normal star
+- label: Stars that pull harder than one normal star
   value: 7, plus 8 already in the literature
   dim: more than 3 sigma above one star with all the visible light
 - label: Least masses
@@ -98,13 +98,15 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-When two stars circle each other, each bends the other's path; the heavier the star, the sharper the bend it causes. In eight close pairs one star seems to pull harder than a single normal star could, even if it gave all the visible light of the pair. The simplest reading: this star is really two bodies. For one of the eight, HD 29125, an older spectrum had already shown two stars; the other seven are candidates.
+When two stars circle each other, each bends the other's path; the heavier the star, the sharper the bend it causes. In eight close pairs one star pulls harder than a single normal star could, even if it gave all the visible light of the pair. For one of the eight, HD 29125, an older spectrum had already shown why: it is two stars. Hidden second bodies would also explain the other seven, but that is not shown.
 
 ## Methods
 We compared pull and light for 1,563 pairs within 250 parsecs in Gaia DR4's table of resolved pairs, then measured the odd ones again from single visits. A star passes if its least mass is more than 3 sigma above one normal (main-sequence) star with all the pair's visible light, and its partner is not too heavy. A second, separate program, working from the same Gaia visits, gave the same eight masses within 0.07 Suns.
 
+To see how often chance does this, we turned the bends in Gaia's table by 90, 180 and 270 degrees, before the fits to single visits. Then 0, 0 and 3 stars pass a strict cut that 21 real ones pass (0, 2 and 4 if we add the pairs that Gaia's team had already set apart). The cut leaves out pairs wider than 60 au. We set that limit after seeing that false bends are common there: without it, 21, 0 and 24 pass against 29 real ones.
+
 ## Results
-Fifteen stars pass. Six are known close pairs (listed in SB9). HD 29125 A is a known double too: Jenkins et al. (2011, as HIP 21329) saw two sets of lines in its spectrum, which we learned only after weighing it. In their public spectrum the sets stand 12 km/s apart, and the second is far too strong to come from the faint partner. RX J1216.2+5053 Aa is an outlier published by Babusiaux et al. (2026), still unexplained. The other seven are candidates. In Suns, with HD 29125 A:
+Fifteen stars pass. Six are known close pairs (listed in SB9). HD 29125 A is a known double too: Jenkins et al. (2011, as HIP 21329) saw two sets of lines in its spectrum, which we learned only after weighing it. In their public spectrum the sets stand 12 km/s apart, and the second is far too strong to come from the faint partner. RX J1216.2+5053 Aa is an outlier published by Babusiaux et al. (2026), still unexplained. For the other seven we found no extra body listed. Here they are with HD 29125 A, masses in Suns:
 
 | Star | Parsecs | Least mass | Gaia's table | One normal star | Two equal ones |
 | --- | --- | --- | --- | --- | --- |
@@ -131,10 +133,13 @@ Older positions, used with Gaia's place and motion but not the bends, need at le
 | Wrong distance | the partner would be too heavy as well |
 
 ## Limits
-- For the seven candidates the kind of extra body is open: a white dwarf is not ruled out, and we have no spectrum that settles any case. For most of the eight, two ordinary stars are enough only if the pair lies nearly flat against the sky.
+- Why the other seven are so heavy is open: a second ordinary star or a white dwarf beside them could do it, and we have no spectrum that settles any case. For most of the eight, two ordinary stars are enough only if the pair lies nearly flat against the sky.
 - Gaia DR4 1288443395137652864 is the weakest: other fits give 0.94 to 1.17, and 0.94 is only 2 sigma above one star in infrared light.
 - HD 29125 A rests on 42 visits of its faint partner (the others have 67 or more). With the second program's larger error, 0.21, its excess is about 3 sigma in visible light and 2.5 in infrared. The older positions and the double lines support it.
-- Six of the seven candidates rest on Gaia alone; only BD+70 720 has a check from other telescopes.
+- Six of the other seven rest on Gaia alone; only BD+70 720 has a check from other telescopes.
 - Our first searches missed the paper on HD 29125 A. Most papers on these stars are still unread, so another of the seven may be a known double too.
 - Gaia DR4 lists a weak 7.39-day orbit (4.2 sigma) for the brighter star of CD-27 1462; we do not see it.
 - Parts of the rule were set after seeing data, so this is no census.
+
+## Corrections
+- 2026-12-27: The title, short description and claim now state only what was measured; that the heavy stars are two bodies is left open, except for HD 29125 A. The test for chance, until now only in the README, is on the page. The measurements are unchanged.

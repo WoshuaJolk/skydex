@@ -1,0 +1,4 @@
+ASAS-3 alone, 202667 periods from 2 to 40 d
+best period 3.8894 d, S/N 32.0
+best unrelated period: S/N 22.2
+ten shuffled copies: best S/N [14.9 15.7 15.8 17.2 15.1 15.6 15.7 15.2 15.6 14.8]

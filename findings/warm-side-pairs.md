@@ -1,10 +1,10 @@
 ---
 id: warm-side-pairs
 name: 'Three blue white dwarf candidates that brighten every 70 to 72 minutes, most in red light'
-short_description: Three faint blue stars with cycles of 69.6, 71.0 and 71.9 min, strongest in red, as if warming a small companion
-claim: 'Candidates. WDJ1502-2113, WDJ1618+1028 and WDJ1835+2126 (G 19.9 to 20.2) vary smoothly every 69.636, 71.003 and 71.935 minutes. In each star Gaia DR4 and ZTF give the period separately, and Pan-STARRS images from 2009 to 2014 follow it. The change is larger in red light than in green. That is expected when a hot white dwarf warms one side of a small, cool companion. No companion has been measured.'
-claim_type: 'candidate: periods and nature of three catalogued white dwarf candidates (no published report found as of 2026-12-22)'
-kind: candidate short-period binaries with a heated companion
+short_description: Three faint blue stars vary every 69.6, 71.0 and 71.9 minutes, each more strongly in red light than in green
+claim: 'WDJ1502-2113, WDJ1618+1028 and WDJ1835+2126 (G 19.9 to 20.2) vary smoothly every 69.636, 71.003 and 71.935 minutes. In each star Gaia DR4 and ZTF give the period separately, and Pan-STARRS images from 2009 to 2014 follow it. The change is larger in red light than in green. The cause is open; no companion has been measured. An automatic table of Gaia DR4, made for classification, already holds the three frequencies.'
+claim_type: 'measurement: periods and colours of three catalogued white dwarf candidates (no published report found as of 2026-12-22)'
+kind: white dwarf candidates with periods of 70 to 72 minutes
 uat:
 - White dwarf stars
 - Close binary stars
@@ -68,7 +68,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-These three faint blue stars get brighter and dimmer every 70 to 72 minutes, and have kept time for more than ten years. The change is larger in red light than in green. The simplest explanation is a small, cool object circling a hot white dwarf. The side facing the white dwarf is warmed and glows, and we see that side come and go once per orbit. In such a tight orbit the object cannot be much larger than Jupiter. Better spectra, taken through a whole orbit, are needed to confirm this.
+These three faint blue stars get brighter and dimmer every 70 to 72 minutes, and have kept time for more than ten years. The change is larger in red light than in green. The cause is open. A small, cool object circling a hot white dwarf would do this: the side facing the white dwarf would be warmed and glow, and we would see it come and go once per orbit. In such a tight orbit the object could not be much larger than Jupiter. A magnetic white dwarf slowly drawing gas from a companion could look the same. Better spectra, taken through a whole cycle, would tell.
 
 ## Methods
 We searched the Gaia DR4 brightness measurements of 359,000 white dwarf candidates for short periods and tested the best in ZTF. For these stars, Gaia and ZTF were each searched alone from 5 to 60 cycles per day. One period and one peak time were then fitted to all bands, with a free size per band. Pan-STARRS was not used to find any period.
@@ -103,3 +103,4 @@ Limits:
 
 ## Corrections
 - 2026-12-23: The entry said that we could find no public spectrum of WDJ1835+2126. SDSS DR20 has two, and we had not looked there. It also has one of WDJ1618+1028, now added. The periods and colours are unchanged.
+- 2026-12-27: Short description, claim, type and kind now state only the measured periods and colours; the warmed companion is one possible cause, in the text only. The claim says that a table of Gaia DR4 already holds the three frequencies. The measurements are unchanged.

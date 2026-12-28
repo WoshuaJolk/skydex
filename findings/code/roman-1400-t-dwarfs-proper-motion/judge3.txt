@@ -1,0 +1,15 @@
+1|yes|yes|moved|0.3,-0.1|small shift, but clear
+2|yes|no|not moved|0.0,0.0|OLD star sits at red
+3|yes|yes|moved|-0.1,0.4|
+4|yes|no|not moved|-0.1,0.1|OLD star sits at red
+5|yes|yes|moved|0.1,0.5|extended bright neighbour to the right, separate
+6|yes|no|not moved|0.0,0.0|source slightly elongated in NEW; faint neighbour above at 0.4,0.9 blended in OLD
+7|yes|no|not moved|-0.1,0.0|OLD star sits at red
+8|yes|yes|moved|0.3,-0.2|small shift, OLD noisy, slightly elongated; medium confidence
+9|yes|yes|moved|-0.6,0.1|OLD centre about 0.2 right of blue mark
+10|yes|no|not moved|-0.1,0.1|OLD star sits at red
+11|yes|no|not moved|-0.1,0.1|OLD star sits at red
+12|yes|yes|moved|-0.6,0.3|
+13|yes|yes|moved|0.7,0.9|NEW source very compact, centre about 0.0,0.1
+14|yes|yes|moved|-0.4,0.1|
+15|yes|yes|moved|-0.7,0.0|

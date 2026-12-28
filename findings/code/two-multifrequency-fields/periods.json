@@ -1,0 +1,116 @@
+{
+  "title": "2 multimode pulsator candidates with periods of 20.87–61.08 min",
+  "report": "https://skydex.org/two-multifrequency-fields",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 2,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "1302427052735398784": {
+      "designation": "Gaia DR4 1302427052735398784",
+      "candidate_type": "Two-frequency pulsator candidate",
+      "evidence": "The second cycle improves predictions in Gaia and both ZTF colours.",
+      "report": "https://skydex.org/two-multifrequency-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4179",
+      "version_merged_utc": "2026-12-27T05:42:16Z",
+      "source": "G",
+      "period_min": "20.869550397",
+      "period_s": "1252.1730238192",
+      "frequency_cpd": "69.000049",
+      "details": {
+        "key": "a",
+        "gaia": "Gaia DR4 1302427052735398784",
+        "dreams": "",
+        "ra_deg": "245.78134301",
+        "dec_deg": "24.50748497",
+        "primary": "G",
+        "unit": "mmag",
+        "trial_cpd": "69.000049",
+        "period_s": "1252.1730238192",
+        "additional_cpd": "63.888646",
+        "ztf_oids": "633108400003630|633208400007923"
+      },
+      "other_folds": [
+        {
+          "role": "additional trial",
+          "frequency_cpd": "63.888646",
+          "period_min": "22.539216123",
+          "period_s": "1352.35296738"
+        }
+      ],
+      "gaia_dr4_check": {
+        "source_id": "1302427052735398784",
+        "trial_min": "20.869550397",
+        "ls_frequency_cpd": 1.0588776,
+        "ls_min": 1359.93055288,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 1.0588326,
+        "hybrid_min": 1359.988349433,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 15.333353,
+        "phot_g_scanangle_sig24": 3.7224936,
+        "astro_scanangle_sig35": 2.5713646,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.14939319
+      }
+    },
+    "4056114166076610816": {
+      "designation": "Gaia DR4 4056114166076610816",
+      "candidate_type": "Possible three-frequency pulsator",
+      "evidence": "DREAMS 56071821 shows all three signals. The 61 min period has rival solutions and a neighbour lies 0.72 arcsec away.",
+      "report": "https://skydex.org/two-multifrequency-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4179",
+      "version_merged_utc": "2026-12-27T05:42:16Z",
+      "source": "z",
+      "period_min": "50.6810039942",
+      "period_s": "3040.8602396525",
+      "frequency_cpd": "28.4130125",
+      "details": {
+        "key": "b",
+        "gaia": "Gaia DR4 4056114166076610816",
+        "dreams": "DREAMS 56071821",
+        "ra_deg": "268.74836454",
+        "dec_deg": "-30.64662103",
+        "primary": "z",
+        "unit": "counts",
+        "trial_cpd": "28.4130125",
+        "period_s": "3040.8602396525",
+        "additional_cpd": "23.5737822|24.8572191",
+        "ztf_oids": ""
+      },
+      "other_folds": [
+        {
+          "role": "additional trial",
+          "frequency_cpd": "23.5737822",
+          "period_min": "61.0848097171",
+          "period_s": "3665.08858303"
+        },
+        {
+          "role": "additional trial",
+          "frequency_cpd": "24.8572191",
+          "period_min": "57.9308567948",
+          "period_s": "3475.85140769"
+        }
+      ],
+      "gaia_dr4_check": {
+        "source_id": "4056114166076610816",
+        "trial_min": "50.6810039942",
+        "ls_frequency_cpd": 0.15714659,
+        "ls_min": 9163.418690791,
+        "ls_match": "different",
+        "hybrid_frequency_cpd": 0.15717159,
+        "hybrid_min": 9161.961140687,
+        "hybrid_match": "different",
+        "gaia_match": "different",
+        "G_mag": 19.309736,
+        "phot_g_scanangle_sig24": 14.83936,
+        "astro_scanangle_sig35": 29.482756,
+        "scan_flag": "alert",
+        "phot_g_corr_ipd": -0.78688526
+      }
+    }
+  }
+}

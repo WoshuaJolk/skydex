@@ -1,0 +1,14 @@
+sector 3 cycle 0 expected 1384.794: depth 0.435%; other times: middle 0.000%, scatter 0.055%, this deep in 0 of 176
+    middle 1384.8042 +- 0.0058, 0.25 h from the clock, depth 0.49 +- 0.07%, length 4.5 h
+      sky place -4,0: 0.070%      sky place 4,0: 0.010%      sky place 0,4: 0.098%      sky place 0,-4: 0.079%
+sector 30 cycle 23 expected 2126.022: depth 0.523%; other times: middle 0.001%, scatter 0.071%, this deep in 3 of 210
+    middle 2126.0214 +- 0.0040, -0.02 h from the clock, depth 0.54 +- 0.06%, length 4.4 h
+      sky place -4,0: -0.051%      sky place 4,0: 0.092%      sky place 0,4: -0.096%      sky place 0,-4: 0.016%
+sector 104 cycle 87 expected 4188.571: depth 0.489%; other times: middle 0.002%, scatter 0.066%, this deep in 1 of 194
+    middle 4188.5692 +- 0.0036, -0.05 h from the clock, depth 0.48 +- 0.05%, length 5.0 h
+      sky place -4,0: 0.037%      sky place 4,0: 0.039%      sky place 0,4: 0.053%      sky place 0,-4: 0.069%
+sector 107 cycle 90 expected 4285.253: depth 0.443%; other times: middle -0.003%, scatter 0.065%, this deep in 0 of 199
+    middle 4285.2600 +- 0.0050, 0.16 h from the clock, depth 0.44 +- 0.06%, length 4.7 h
+      sky place -4,0: -0.045%      sky place 4,0: 0.062%      sky place 0,4: -0.022%      sky place 0,-4: 0.029%
+velocities 53, scatter 5.9; circular K -1.39 +- 1.06 km/s; 3 sigma limit 3.2 km/s = 0.053 Suns
+   e up to 0.4: worst 4.1 km/s = 0.062 Suns; e 0.6: 6.8 = 0.093

@@ -1,0 +1,18 @@
+103 neighbours; star G 13.31 colour 0.95
+  G   e: a neighbour like the star would show -3 mas; slope -18
+  G   n: a neighbour like the star would show -11 mas; slope 105
+  col e: a neighbour like the star would show -5 mas; slope 45
+  col n: a neighbour like the star would show 6 mas; slope -51
+  gx  e: a neighbour like the star would show -5 mas; slope -0
+  gx  n: a neighbour like the star would show 9 mas; slope 0
+  gy  e: a neighbour like the star would show -5 mas; slope 0
+  gy  n: a neighbour like the star would show 9 mas; slope -0
+most similar neighbours 16 offsets [133, 208, 44, 123, 85, 417, 57, 310, 371, 141, 364, 55, 153, 69, 207, 186]
+series a plates nearer to the 8 Msun orbit than to 1.4: 28 of 29
+m2 6.0: speed in January 2027 = Gaia DR4 mean + 16.5 = 46 km/s if it still rises
+m2 7.0: speed in January 2027 = Gaia DR4 mean + 17.0 = 46 km/s if it still rises
+m2 8.0: speed in January 2027 = Gaia DR4 mean + 16.5 = 46 km/s if it still rises
+m2 9.5: speed in January 2027 = Gaia DR4 mean + 14.1 = 43 km/s if it still rises
+m2 11.5: speed in January 2027 = Gaia DR4 mean + 20.8 = 50 km/s if it still rises
+m2 14.0: speed in January 2027 = Gaia DR4 mean + 16.5 = 46 km/s if it still rises
+[[np.float64(1902.3), 1200, 136], [np.float64(1924.4), 1024, 206], [np.float64(1933.1), 863, 102]] [[np.float64(1901.0), 1280, 391], [np.float64(1941.6), 827, 329], [np.float64(1924.1), 1162, 613], [np.float64(1943.2), 850, 286]]

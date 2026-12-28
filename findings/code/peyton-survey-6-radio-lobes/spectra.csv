@@ -1,0 +1,9 @@
+find,part,frequency_MHz,survey,light_mJy,error_mJy
+Peyton-R66,all,144,LoTSS DR3,844,84
+Peyton-R66,all,200,GLEAM,505,48
+Peyton-R66,all,888,RACS,32.5,4.5
+Peyton-R66,all,1400,NVSS,13.2,4.6
+Peyton-R65,all,144,LoTSS DR3,550,55
+Peyton-R65,all,200,GLEAM,197,44
+Peyton-R65,all,888,RACS,15.6,4.3
+Peyton-R65,all,1400,NVSS,6.0,4.0

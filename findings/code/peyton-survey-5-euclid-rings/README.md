@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 5: more ring galaxies in Euclid's first data release
 
-Version 1.1, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.2, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 853 more galaxies that look like a ring or a closed loop, Peyton-1148 to Peyton-2000, found in a second search through the pictures of Euclid Data Release 1. The first 575, called the first list below, are in Data Release 2 of this survey (Peyton-68 to Peyton-642). **Every ring is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time, mixed with rings of the first list: both call 667 rings clear, and 186 are doubtful. A test shows that two clear votes point to a ring that is really in the picture, but not whether it is a ring galaxy or an ordinary disk with a ring in it. Jason Peyton started the survey and set its goals.
 
@@ -9,7 +9,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey V: 853 more ring-shaped galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 5, version 1.1.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 5, version 1.2.
 
 ## What is in here
 
@@ -40,7 +40,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 | `second_look` | `clear` or `doubtful`, what the second look said |
 | `possible_lens` | `yes` (13 rings) if it is on the lens team's list (ECLIPSE) with the grade C, the lowest for a possible lens, or on an earlier list of possible lenses, or looked like a lens to the model or to a volunteer of Space Warps; `graded as not a lens` (9) if it is on the lens team's list with the grade X; `no` for the others. `note` says more |
 | `partner` | The second ring, in 11 systems |
-| `redshift`, `redshift_low`, `redshift_high`, `redshift_kind` | Redshift, its source, and the 68% range of Euclid's estimate from colors. 717 are that estimate, 67 come from spectra (33 in NED, 20 from DESI Data Release 1, 14 that we read from Euclid's own spectra) and 33 are other values in NED. The range is always Euclid's |
+| `redshift`, `redshift_low`, `redshift_high`, `redshift_kind` | Redshift, its source, and the 68% range of Euclid's estimate from colors. 717 are that estimate, 68 come from spectra (34 in NED, 20 from DESI Data Release 1, 14 that we read from Euclid's own spectra) and 32 are other values in NED. For Peyton-1377 NED does not name the method, but the value is that of a spectrum by Fleenor et al. (2006, AJ, 131, 1280). The range is always Euclid's |
 | `ring_half_axis_kpc` | Long half-axis in kiloparsecs, for a flat universe with a Hubble constant of 67.7 km/s/Mpc and a matter density of 0.31 |
 | `log_stellar_mass` | Euclid's estimate of the mass in stars, logarithm of solar masses. It goes with Euclid's own redshift, also where we list a better one |
 | `mag_I_E`, `mag_Y`, `mag_J`, `mag_H` | Brightness of the catalog entry, AB magnitudes |
@@ -52,7 +52,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 
 **`ring_partners.csv`**, 11 rows. The systems of Table 2 of the paper, in which both galaxies look like rings.
 
-**`redshifts_from_spectra.csv`**, 67 rows. For each ring with a redshift from a spectrum: the value in the main table and its source, Euclid's estimate from colors, the value from Euclid's own spectrum with the lines that we found (signal to noise in brackets), and the match in DESI.
+**`redshifts_from_spectra.csv`**, 68 rows. For each ring with a redshift from a spectrum: the value in the main table and its source, Euclid's estimate from colors, the value from Euclid's own spectrum with the lines that we found (signal to noise in brackets), and the match in DESI.
 
 **`first_look.csv`**, 4,120 rows. The first look of Section 2: the 4,000 best pictures that nobody had looked at, 70 rings of the first list and 50 pictures passed over in the first search, with the words of the two copies of the model that saw them. `place_in_ranking` is the place among all 155,910 pictures, `place_among_new_pictures` that among the 4,000. `number` is set for the 853 rings of this release.
 
@@ -100,9 +100,10 @@ Pictures and measurements were made from Euclid Data Release 1, as served by the
 - The core is right only as far as the model could see: 71 cores were changed after looking.
 - The list is far from complete. The last 500 pictures that we looked at held almost as many new rings as the second 500, though fewer clear ones.
 - Most distances are estimates from colors. Sizes in kiloparsecs, masses and neighbors depend on them.
-- SIMBAD could not be reached, and VizieR only through its copy at Harvard. Of 61 catalogs that we asked for, 56 could be compared. Four are missing there, and one gives no positions. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+- SIMBAD answered on December 26, 2026, through its copy at Harvard. Asked within 5 arcseconds of every find, it names nobody who had one of them first and is not credited here. VizieR could be reached only through its copy at Harvard. Of 61 catalogs that we asked for, 56 could be compared. Four are missing there, and one gives no positions. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
 
 ## Changes
 
+- Version 1.2, December 27, 2026, with version 3 of the paper. The redshift of Peyton-1377 is marked as one from a spectrum. Peyton-1409, 1460 and 1776 have a name in NED, which our program had missed. SIMBAD has answered. No ring was added, taken out or measured again.
 - Version 1.1, December 26, 2026, with version 2 of the paper. The finds were compared with the 236 odd objects of Simon (2026, doi:10.5281/zenodo.24531470), too, 48 of them rings, and none is within an arcminute of one. The paper and this page say more exactly which catalogs could not be read. The tables are unchanged.
 - Version 1.0, December 26, 2026: first version.

@@ -1,0 +1,7 @@
+sources,three_redshifts_within,ring_from,ring_to,n_sources,galaxies_per_87_arcsec_circle
+all sources,1200,170,300,114126,0.0175
+all sources,1200,300,450,114126,0.0123
+all sources,1200,450,600,114126,0.0093
+own position,600,170,300,73129,0.0217
+own position,600,300,450,73129,0.0148
+own position,600,450,600,73129,0.0106

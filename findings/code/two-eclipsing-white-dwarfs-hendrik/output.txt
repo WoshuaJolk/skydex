@@ -1,0 +1,17 @@
+===== eclipsing-wd-rubin
+best period 105.77 minutes, score 47.9 (482 measurements, 214286 trial periods)
+24 tests with randomly shifted nights: median score 28.5, highest 38.4
+0 to 35 seconds from mid-eclipse: relative flux 0.02 +- 0.04 (n=9)
+35 to 65 seconds from mid-eclipse: relative flux 0.34 +- 0.08 (n=3)
+65 to 95 seconds from mid-eclipse: relative flux 0.82 +- 0.07 (n=5)
+95 to 300 seconds from mid-eclipse: relative flux 1.06 +- 0.03 (n=28)
+===== eclipsing-cv-81min
+Rubin: 1696 measurements, 75 below 35 percent; best period 0.0563272 days = 81.111 minutes, score 232 (258286 trial periods from 65 to 173 minutes)
+Same search with randomly shifted nights: best score 59
+Faint points fall into 30 different orbits; 7 faint points lie outside the eclipse
+g band, within 60 seconds of mid-eclipse: median 0.11 of normal, lowest 0.05 (n=8)
+r band, within 60 seconds of mid-eclipse: median 0.18 of normal, lowest 0.16 (n=3)
+i band, within 60 seconds of mid-eclipse: median 0.20 of normal, lowest 0.08 (n=19)
+z band, within 60 seconds of mid-eclipse: median 0.20 of normal, lowest 0.13 (n=6)
+ZTF 2018 to 2025: 4 of 460 detections within 90 seconds of predicted mid-eclipse, 17 expected by chance
+DESI H-alpha: peaks at 6545 and 6574 angstrom, 1315 km/s apart, 2.0 and 1.8 times the continuum

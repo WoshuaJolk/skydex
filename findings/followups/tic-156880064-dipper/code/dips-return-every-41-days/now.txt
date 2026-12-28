@@ -1,0 +1,16 @@
+ZTF18abnnyzk 756
+ZTF18abnnyzm 861
+ZTF18abnnyzn 647
+ZTF18abnnyzo 833
+ZTF18abobule 547
+ZTF18abqcuhq 365
+ZTF18abskpxk 391
+ZTF18abudunp 572
+2023 r nights worked 56 inside the predicted dips 14 with alert of our star 12 | all alerts 18
+2024 r nights worked 64 inside the predicted dips 18 with alert of our star 15 | all alerts 22
+2025 r nights worked 72 inside the predicted dips 21 with alert of our star 16 | all alerts 20
+2026 r nights worked 117 inside the predicted dips 36 with alert of our star 0 | all alerts 0
+2026 r nights inside predicted dips [61120, 61121, 61122, 61124, 61126, 61127, 61129, 61161, 61162, 61171, 61172, 61204, 61205, 61206, 61207, 61208, 61209, 61210, 61211, 61212, 61244, 61247, 61248, 61254, 61284, 61285, 61287, 61293, 61295, 61327, 61328, 61329, 61330, 61367, 61368, 61369]
+from 14 Oct 2025 to the end of 2025: r nights worked [60965, 60967, 60969, 60975, 60980, 60988, 60990, 61009] inside [60965]
+2026 alerts in r with less light than normal, of the 8 stars: 268; fainter than 18.5: 158; faintest 20.3
+r alerts of our star: magnitudes 18.2 to 19.8

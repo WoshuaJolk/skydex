@@ -1,0 +1,6 @@
+2026-12-27T11:04:13Z
+Use the full r model from the 2024 and 2025 seasons for the public JWST 10678 exposures of field GC_102. No tuning to Webb light. Try the four covered NIRCam A4 images in F212N first. Allow for the 2025 pre-season fits with large standardized residuals, correlated errors, chip distortion and the field registration uncertainty. Scan a fixed +/-4.2 arcsec east by +/-1.25 arcsec north box at the predicted motion. Primary statistic measures moving vs stationary point-source response after removing a common sky using the same 4 images. Rank against the brightest peak in translated boxes. Compare reversed motion and consistency in time. Inspect F480M long channel at the selected position. Save competing maxima, background scene and masked data. If the source is unsupported, retain results as a non-recovery. The first plan's nominal path has motion of [0.08446917239093585, 0.19283880306346646] arcseconds.
+f14a8ef2900b5244533615edffdc142b71c4cdf223d3c2bcdec6339aafbbbe98  state.npz
+a18ab44ccdcd8e105e9a4d51d3a7fda2d2b7ef4dc6d3a7c311725456ab51e25b  webb.csv
+c32c78d33490c168711ea5f8e9b81d47ff9f55fecb8b8a053b65eab0e4fb388d  astrometry.csv
+1ca0b377e675c8843e111dc35215e3a432837a35765bc007a602929c54e853a1  variants.csv

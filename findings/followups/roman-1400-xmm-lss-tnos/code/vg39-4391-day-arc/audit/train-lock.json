@@ -1,0 +1,109 @@
+{
+ "stamp": "11:31:49",
+ "idx": 7,
+ "label": "offset-1.2",
+ "mode": -1.2,
+ "predictions": "252e4cc81f7046152868f4a46b6380e614ac07ce5e7178967aacceb2f70feef7",
+ "queue": "d455e002daaaa47914059933cff862a1b567ff513ce9b4d601b23444afd92a18",
+ "snapshot": [
+  {
+   "step": "train",
+   "tile": "c4d_171222_030650-15",
+   "metasha": "af94e18da85481ff46ba944c269bdae2d7f52fd9ba9f7f2d2de2cc9b3222da47",
+   "psfsha": "1b1afbdb96b4217c6e5094e29ce808e7c83a6629bdb738c701f0a3096eed10c5",
+   "apsha": "59c4033a941d6f264d4299689e05edc03dc4fcca37a438cd6cf949eddeb08c80"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_181115_052832-51",
+   "metasha": "cc68ab8a1d307e1653e07af03318c153aac2c11fe57166d85c06b9048940feff",
+   "psfsha": "bed222816ffa051eb5e07057e41b40af3b46539aa83a11308f4467c71103135f",
+   "apsha": "208f07c71c150ad994015fb3a2705ca1499eebcb73258e297217a0331be380be"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_170925_063139-31",
+   "metasha": "a5e90f5581e7c35a97f2ebe0827d5423a60f22970c1f6e63732d0dc4341dca43",
+   "psfsha": "6d79357bc32a51928af4f74319b376f1bf12ffed4a91eaaad2afc65f80c560f4",
+   "apsha": "fe0ccf8604c684e51137d5c118f2b136df2c5c5e865203ce6877ebe8b75857d3"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_160930_071313-27",
+   "metasha": "7f254bb7cdc99378bbb0e781006f6d1b0478be383174344bf08484261ac96d8c",
+   "psfsha": "9a34e2ae40ef5c3d15b13f4c1638ffb6c8fc71d000811809c1af2a17f601c10f",
+   "apsha": "1819fe053b1367d3a24008beea0b16b05b8d35c39fc343f5826b487c92181fc7"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_161002_052338-60",
+   "metasha": "e535c5414575aeba92822d9ab0b6fa19c791141c234ad1ac794fd13cf69277c2",
+   "psfsha": "b812a42761e23b645c6975bac099bb1efb61a2bb0ed6ff4b954ae6ef4e88de5f",
+   "apsha": "ba22e8ac2624a388a5de2b79ca59c4034cfde64f59ccb4dc90a7df792caa04fe"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_171224_024811-15",
+   "metasha": "bc2a7cfe0dfd520c2d8dc3416ae4ed88dd649478da86de9e6db44829dfa0bcd0",
+   "psfsha": "ba1a3a07446703301729f80e32859ff8c2806de6f439cdc7c0e82a86dd69de74",
+   "apsha": "c937814808ab5dff987786b9c96093805ccc17cf539b4fdf7edf257938cd7837"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_171207_014327-21",
+   "metasha": "be31589ff702b68cc4bdc46e2f1df608eba6c977a41c2e5e9cb204364dfebce4",
+   "psfsha": "f88e509213f67a7a3407f2fbdf9cb61ff093de06b2347a7fee4a3f16350e72fd",
+   "apsha": "f28dee86e55ad899ec50c4b3490acd35c9b7605179dc0dba547f5acdc3e6c560"
+  },
+  {
+   "step": "train",
+   "tile": "c4d_171109_044850-41",
+   "metasha": "8b67b6acfd9e39ca08b91f67b105e55ad8217e8a3e1f34ceec40de6c837887a2",
+   "psfsha": "4012af916fe12b04002b3294b2d2a828e5392b470be2f72bb51c627a417e683f",
+   "apsha": "149816413a5ea194e77ce263a57306a20edafed48da6e1fa52a7ca29c2fb94d8"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_150112_013211-32",
+   "metasha": "0718c12270def06deed960b90069076fd33a24acba056f1756b6721fc53a2989",
+   "psfsha": "0d47eaa883051c68b669ffa69fe43c4d623bf92f3a88e1c4b5117229070f4761",
+   "apsha": "83d2eaa616aaa2b536b101a459a4fe0cb14e39cdefcc20fd17d90359cff060bc"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_150824_093502-24",
+   "metasha": "b767e17c4dc200adc1833280b5e889ad7ad26328989ac18c1bc73fa95c03b26a",
+   "psfsha": "1cbe0e5bcd27c1630fa5571ea4c84ac62c37027ad5ae3884e8ffce30c597196f",
+   "apsha": "a0024afe8a461f16b3bd136894db2ae250256cecbf9409e15193c7dce63bc516"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_151201_030904-1",
+   "metasha": "8cd295c896923bf3dbcf1c41a070ca48133011c4eb6ab780ae4e51b630201682",
+   "psfsha": "7d0e1361538e68d685cadc0eecdcc9b66ce77045515c22e83a81ec5d5fd309ee",
+   "apsha": "355b5c8d02f3c0b12878adc6df9205ee324351b489cf4ab34d996543877bf424"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_150818_081536-28",
+   "metasha": "e44899fc4c737c5603c2cc1b06f57e36de5d4638a039dc7f3c4c7617fa5b870c",
+   "psfsha": "05b8b35015778bd684e9ea89bf09944c4d65deb095910187382000dba64158bc",
+   "apsha": "a74bf39e2b2e9a21218c82d953dc411e1f953cd556eb548cad96ae3e729899a0"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_141217_033519-12",
+   "metasha": "dba8a197c1003b9207cdff223026e6d9a484a596542dd3d47110a4b18bb31270",
+   "psfsha": "11abf5d436a93113adca9dcd30013b4f527c3e951e98e456daeafc80db3c11ab",
+   "apsha": "f3e80546f07c4c137ed2fac182e47b52cda5826b9d2cf64abd5755864640be6d"
+  },
+  {
+   "step": "check",
+   "tile": "c4d_150823_093829-35",
+   "metasha": "7e8aaff8eb02d276266b7ae865a3bc970cd85867abcdccd6affa5fcee22e36e2",
+   "psfsha": "509201fe7b4d8d317ebbf9a825738c030973ed1baff7d498911bee09dd29eda0",
+   "apsha": "dd2431b06751652c196a6e9431602960238bada3b05d0619e6d4b2b6d1d63d09"
+  }
+ ],
+ "script": "991559f8eb7f2468a09c62b6151a084615c0ebaaab4b5947740c394c9fff1f29"
+}

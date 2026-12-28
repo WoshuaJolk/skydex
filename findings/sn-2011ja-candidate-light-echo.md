@@ -24,7 +24,7 @@ images:
   fov_arcsec: 2.31
   scale_label: 2.3″ field
   figure: findings/assets/sn-2011ja-candidate-light-echo/figure.webp
-  figure_caption: Two F555W visits, their difference and the radial profiles. NASA/ESA Hubble programmes 16239 and 17506.
+  figure_caption: Two F555W visits, their difference and the radial profiles. The small spot inside the 2022 ring is mostly cosmic rays. NASA/ESA Hubble programmes 16239 and 17506.
 coords:
   ra_deg: 196.296167
   dec_deg: -49.52425
@@ -86,7 +86,7 @@ A faint optical ring around the position of the supernova SN 2011ja (13h05m11.08
 
 We aligned the individual WFC3 exposures on field stars, masked bad and cosmic-ray pixels, and fitted the ring around the centre measured in the first F555W visit. All four pairings of a 2022 with a 2023 exposure show outward motion (22 to 40 mas across methods). The pairings share exposures and are not independent. Matching the image sharpness of the two visits kept the shift (26 mas with sources masked), despite a 143° change in telescope orientation.
 
-**About the figure.** North is up, east is left. Crosses mark the supernova position measured in early images. The upper panels share one scale and brightness range, after subtracting 12 steady compact sources, matching image sharpness and removing a local background. Brighter stars and a compact spot seen only in 2022 remain. In the difference, blue is fading and orange is brightening; the dashed circle is the fitted 2022 ring. The curves show the median excess brightness around the fitted 2022 centre. The table uses fits to the original pixels.
+**About the figure.** North is up, east is left. Crosses mark the supernova position measured in early images. The upper panels share one scale and brightness range, after subtracting 12 steady compact sources, matching image sharpness and removing a local background. Brighter stars and a compact spot seen only in 2022 remain. The spot is mostly cosmic rays and should be ignored (see Corrections). In the difference, blue is fading and orange is brightening; the dashed circle is the fitted 2022 ring. The curves show the median excess brightness around the fitted 2022 centre. The table uses fits to the original pixels.
 
 ## What it means and what is uncertain
 
@@ -105,6 +105,10 @@ We found no earlier report of this resolved ring in the public papers we could r
 NASA/ESA Hubble programmes 16239 (Ryan Foley and team) and 17506 (Wynn Jacobson-Galán and team); NASA/ESA/CSA Webb programme 2666 (Ori Fox, Tamás Szalai and team); ESO NTT programmes 184.D-1151 and 184.D-1152 (Stefano Benetti and team); ESA Gaia DR3; AAVSO observers.
 
 The fitted radii are in the attached table.
+
+## Corrections
+
+**27 December 2026:** We had described the compact spot inside the 2022 ring without a warning. [@uson1x showed](https://skydex.org/sn-2011ja-candidate-light-echo#followup-rim-vs-cosmic-rays) that it is mostly left over from cosmic rays. We checked the two native exposures of 15 August 2022: within 0.158″ of the spot, 17 of 48 pixels carry a cosmic-ray flag in the first (`ieec43acq`) and none in the second (`ieec43agq`). In the follow-up, the separate signal at the rim persists under a wider mask. We have not measured the rim again. The radii and the claim are unchanged.
 
 ## AI disclosure
 

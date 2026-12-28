@@ -1,0 +1,7 @@
+visits not marked reordered: [  17.48 1103.38] phases [0.667 0.069]
+as listed                    chi2 20540 of 38  K 95.4+-0.6 86.5+-0.6 e 0.512+-0.005 gamma -13.7 shift 420+-2 min  masses 0.761 0.839
+as listed, no swapped two    chi2 109 of 34  K 87.5+-0.4 79.9+-0.4 e 0.006+-0.004 gamma -13.8 shift 13+-9 min  masses 0.939 1.027
+those two swapped            chi2 144 of 38  K 87.5+-0.4 80.3+-0.4 e 0.003+-0.004 gamma -13.7 shift -5+-8 min  masses 0.948 1.032
+swapped, extra error 1.5     chi2 57 of 38  K 87.1+-0.6 80.4+-0.6 e 0.002+-0.006 gamma -13.6 shift 0+-12 min  masses 0.946 1.024
+  17.41 phase 0.649  +1.3 +1.2  17.48 phase 0.667  +2.9 +1.4  40.48 phase 0.352  -1.0 -2.1  617.06 phase 0.864  -0.7 -1.1  767.76 phase 0.112  -1.4 +3.2  816.87 phase 0.252  -0.9 -1.0  918.46 phase 0.362  +1.6 +2.0  918.64 phase 0.406  -1.9 -3.2  999.08 phase 0.289  +5.6 +0.8  1010.91 phase 0.212  -2.7 -2.4  1099.38 phase 0.079  -0.8 -2.8  1099.45 phase 0.097  -1.5 +0.0  1099.63 phase 0.141  -3.9 +1.9  1103.38 phase 0.069  +3.2 -3.7  1103.71 phase 0.149  -0.9 -1.8  1143.19 phase 0.907  -3.6 -1.8  1189.84 phase 0.439  +2.1 +2.1  1285.93 phase 0.188  +2.0 +1.4  1286.00 phase 0.206  -0.3 +3.3  1301.75 phase 0.100  +0.6 +1.4  1486.75 phase 0.826  +1.3 -0.2  1518.66 phase 0.713  +5.8 +0.2
+sign of star 1 minus star 2 against the orbit: all agree after the swap: True

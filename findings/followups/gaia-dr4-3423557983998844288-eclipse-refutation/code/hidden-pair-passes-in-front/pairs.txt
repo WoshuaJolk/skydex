@@ -1,0 +1,7 @@
+sky orbit 1.234 +- 0.044 au, from speeds 1.36 +- 0.18 au, absolute G 3.43
+one dark body                    best chi2 0.5 at 1.00 Suns; 90% range 0.92 to 1.10
+one normal star                  best chi2 54.5 at 0.78 Suns; 90% range 0.72 to 0.78
+red dwarf 0.38 + white dwarf     best chi2 0.4 at 0.64 Suns; 90% range 0.54 to 0.74
+red dwarf 0.38 + normal star     best chi2 0.6 at 0.68 Suns; 90% range 0.56 to 0.80
+two equal normal stars           best chi2 0.2 at 0.54 Suns; 90% range 0.48 to 0.80
+light of a red dwarf of 0.38: 0.0025, of normal stars of 0.6, 0.7, 0.8, 0.9: [0.016 0.044 0.092 0.172]

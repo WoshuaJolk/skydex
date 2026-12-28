@@ -1,0 +1,31 @@
+HATS-32 b          true K   0.12  found   -5.2 +-  2.4  (off by  -2.2 sigma)  best  -5.0 gamma    8 strength 1.11 gain  459 visits 29  HD69830 blur 0
+NGTS-15 b          true K   0.11  found    1.7 +-  2.7  (off by   0.6 sigma)  best   2.0 gamma   35 strength 1.04 gain  605 visits 56  HD69830 blur 0
+Kepler-491 b       true K   0.00  found    1.6 +-  1.6  (off by   1.0 sigma)  best   1.5 gamma  -60 strength 0.95 gain 1277 visits 47  HD32147 blur 0
+TIC 183374187 b    true K   0.07  found   -8.0 +-  3.1  (off by  -2.6 sigma)  best  -8.5 gamma   99 strength 1.02 gain  415 visits 51  HD69830 blur 0
+HATS-44 b          true K   0.09  found   -0.8 +-  1.5  (off by  -0.6 sigma)  best   0.0 gamma   45 strength 1.16 gain 1940 visits 63  HD192310 blur 0
+TOI-3278 b         true K   0.04  found    0.8 +-  1.4  (off by   0.5 sigma)  best   0.0 gamma   32 strength 1.09 gain 1828 visits 71  HD69830 blur 0
+Kepler-44 b        true K   0.12  found   -3.5 +-  2.8  (off by  -1.3 sigma)  best  -3.5 gamma  -35 strength 1.19 gain  387 visits 43  HD69830 blur 0
+NGTS-17 b          true K   0.09  found   -3.4 +-  3.0  (off by  -1.2 sigma)  best  -3.0 gamma   37 strength 1.14 gain  719 visits 49  HD69830 blur 8
+K2-281 b           true K   0.00  found    5.7 +-  2.8  (off by   2.0 sigma)  best   5.5 gamma   19 strength 1.07 gain  403 visits 32  HD32147 blur 0
+NGTS-26 b          true K   0.04  found  -24.2 +-  9.2  (off by  -2.6 sigma)  best -22.5 gamma  -21 strength 1.13 gain  168 visits 26  HD192310 blur 8
+K2-371 b           true K   0.00  found   -7.3 +-  4.3  (off by  -1.7 sigma)  best  -7.0 gamma   -1 strength 1.11 gain  332 visits 23  HD189733 blur 0
+Kepler-424 b       true K   0.14  found    4.8 +-  2.9  (off by   1.6 sigma)  best   4.5 gamma  -28 strength 0.96 gain  534 visits 36  HD192310 blur 0
+Kepler-975 c       true K   0.00  found    4.2 +-  2.1  (off by   2.0 sigma)  best   4.0 gamma  -12 strength 1.04 gain  935 visits 48  HD32147 blur 0
+Kepler-423 b       true K   0.10  found   -1.9 +-  3.3  (off by  -0.6 sigma)  best  -1.0 gamma   -1 strength 1.09 gain  513 visits 42  HD69830 blur 0
+Kepler-77 b        true K   0.06  found   -3.7 +-  2.0  (off by  -1.9 sigma)  best  -4.0 gamma  -24 strength 1.09 gain 1279 visits 49  HD69830 blur 0
+Kepler-426 b       true K   0.05  found   -5.3 +-  3.8  (off by  -1.4 sigma)  best  -5.0 gamma  -82 strength 1.12 gain  293 visits 43  HD192310 blur 0
+K2-127 b           true K   0.00  found   -5.8 +-  2.5  (off by  -2.3 sigma)  best  -5.5 gamma  -52 strength 1.14 gain  491 visits 44  HD32147 blur 0
+HATS-47 b          true K   0.06  found   -1.2 +-  2.4  (off by  -0.5 sigma)  best  -1.5 gamma    4 strength 1.14 gain  706 visits 39  HD189733 blur 0
+NGTS-18 b          true K   0.06  found   -0.1 +-  2.8  (off by  -0.1 sigma)  best   0.0 gamma    3 strength 1.04 gain  540 visits 41  HD69830 blur 0
+HATS-8 b           true K   0.02  found   -2.2 +-  2.3  (off by  -1.0 sigma)  best  -2.5 gamma   17 strength 1.08 gain  588 visits 42  HD69830 blur 0
+NGTS-16 b          true K   0.07  found    0.5 +-  2.4  (off by   0.2 sigma)  best   1.0 gamma   30 strength 1.08 gain  804 visits 53  HD69830 blur 8
+NGTS-25 b          true K   0.10  found    3.1 +-  2.3  (off by   1.3 sigma)  best   3.0 gamma  -23 strength 0.89 gain  897 visits 47  HD219134 blur 8
+Kepler-425 b       true K   0.03  found    1.4 +-  2.5  (off by   0.5 sigma)  best   1.5 gamma  -49 strength 1.13 gain  478 visits 38  HD32147 blur 0
+HATS550-016        true K  17.70  found   20.5 +-  3.7  (off by   0.8 sigma)  best  20.5 gamma   11 strength 0.73 gain 1007 visits 55  HD69830 blur 20
+HATS551-019        true K  18.40  found   18.9 +-  0.7  (off by   0.7 sigma)  best  19.0 gamma   18 strength 0.81 gain 12927 visits 58  HD69830 blur 10
+HATS551-021        true K  16.30  found   13.9 +-  1.4  (off by  -1.8 sigma)  best  14.0 gamma   14 strength 0.80 gain 2928 visits 55  HD69830 blur 10
+HATS553-001        true K  20.90  found   21.3 +-  1.1  (off by   0.4 sigma)  best  21.5 gamma   13 strength 0.95 gain 5805 visits 83  HD69830 blur 10
+TIC 405406938      true K    nan  found    9.5 +-  5.3  (off by   nan sigma)  best   9.0 gamma    0 strength 1.07 gain  330 visits 29  HD189733 blur 8
+TIC 55093314       true K    nan  found   -3.4 +-  2.8  (off by   nan sigma)  best  -3.0 gamma    2 strength 0.86 gain  491 visits 43  HD189733 blur 0
+TIC 339908175      true K    nan  found   -2.3 +-  2.8  (off by   nan sigma)  best  -2.5 gamma  -33 strength 1.13 gain  655 visits 53  HD189733 blur 0
+planet hosts: 23, rms of (found-true)/error 1.50, largest 2.6, median error 2.5

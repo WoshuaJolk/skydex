@@ -1,0 +1,56 @@
+object,year,band,value,err,limit,unit,source
+DESI J170056.1+340315,2014.164,W2 4.6um,0.98,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2014.653,W2 4.6um,1.11,0.05,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2015.154,W2 4.6um,1.06,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2015.64,W2 4.6um,1.05,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2016.153,W2 4.6um,1.01,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2016.627,W2 4.6um,0.98,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2017.157,W2 4.6um,0.99,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2017.614,W2 4.6um,1.08,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2018.154,W2 4.6um,1.03,0.07,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2018.6,W2 4.6um,1.06,0.05,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2019.154,W2 4.6um,1.0,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2019.601,W2 4.6um,1.0,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2020.156,W2 4.6um,0.94,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2020.603,W2 4.6um,1.09,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2021.154,W2 4.6um,1.03,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2021.599,W2 4.6um,1.05,0.05,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2022.158,W2 4.6um,1.6,0.05,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2022.601,W2 4.6um,1.81,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2023.155,W2 4.6um,1.71,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2023.601,W2 4.6um,1.47,0.06,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2024.154,W2 4.6um,1.5,0.04,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2014.164,W1 3.4um,1.04,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2014.653,W1 3.4um,1.05,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2015.154,W1 3.4um,1.0,0.01,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2015.64,W1 3.4um,1.04,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2016.153,W1 3.4um,1.03,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2016.627,W1 3.4um,0.98,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2017.157,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2017.614,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2018.154,W1 3.4um,1.0,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2018.6,W1 3.4um,0.99,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2019.154,W1 3.4um,1.01,0.01,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2019.601,W1 3.4um,1.0,0.01,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2020.156,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2020.603,W1 3.4um,0.98,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2021.154,W1 3.4um,1.01,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2021.599,W1 3.4um,1.03,0.03,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2022.158,W1 3.4um,1.45,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2022.601,W1 3.4um,1.5,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2023.155,W1 3.4um,1.31,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2023.601,W1 3.4um,1.21,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2024.154,W1 3.4um,1.14,0.02,0,flux relative to quiet level,NEOWISE
+DESI J170056.1+340315,2018.383,g,1.01,0.07,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2018.465,g,0.95,0.09,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2019.272,g,1.03,0.11,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2019.632,g,0.97,0.14,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2021.416,g,0.92,0.11,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2021.506,g,0.8,0.08,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2021.643,g,2.02,0.15,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2021.716,g,2.79,0.18,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2022.384,g,1.29,0.06,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2022.494,g,1.19,0.09,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2022.605,g,1.13,0.13,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2023.493,g,1.19,0.09,0,flux relative to quiet level,ZTF
+DESI J170056.1+340315,2024.422,g,0.97,0.1,0,flux relative to quiet level,ZTF

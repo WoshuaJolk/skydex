@@ -1,0 +1,78 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name L. Allen
+! name D. Herrera
+! name D. James
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2013B-0536, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HO17|CCD|W84|2014-04-23T04:00:02.62Z|211.3029975|-5.6101373|0.058|0.052|Gaia3|23.28|0.11|Vj|Gaia3|c4d_140423_040113 N6 filter VR S/N 9.2
+|2026 HO17|CCD|W84|2014-04-23T04:04:44.05Z|211.3029422|-5.6101152|0.059|0.056|Gaia3|23.20|0.11|Vj|Gaia3|c4d_140423_040557 N6 filter VR S/N 9.3
+|2026 HO17|CCD|W84|2014-04-23T04:09:22.38Z|211.3028900|-5.6100745|0.073|0.066|Gaia3|23.44|0.14|Vj|Gaia3|c4d_140423_041034 N6 filter VR S/N 7.5
+|2026 HO17|CCD|W84|2014-04-23T04:14:03.93Z|211.3028270|-5.6100580|0.060|0.057|Gaia3|23.30|0.12|Vj|Gaia3|c4d_140423_041518 N6 filter VR S/N 8.8
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name L. Allen
+! name D. Herrera
+! name D. James
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2013B-0536, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HO17|CCD|W84|2014-04-24T04:27:34.99Z|211.2824395|-5.6023928|0.056|0.052|Gaia3|23.44|0.12|Vj|Gaia3|c4d_140424_042848 N6 filter VR S/N 9.1
+|2026 HO17|CCD|W84|2014-04-24T04:32:15.10Z|211.2823821|-5.6023888|0.050|0.045|Gaia3|23.33|0.10|Vj|Gaia3|c4d_140424_043328 N6 filter VR S/N 9.6
+|2026 HO17|CCD|W84|2014-04-24T04:36:47.62Z|211.2823288|-5.6023715|0.056|0.054|Gaia3|23.51|0.12|Vj|Gaia3|c4d_140424_043759 N6 filter VR S/N 8.0
+|2026 HO17|CCD|W84|2014-04-24T04:41:23.99Z|211.2822368|-5.6023251|0.067|0.061|Gaia3|23.43|0.13|Vj|Gaia3|c4d_140424_044237 N6 filter VR S/N 8.3
+|2026 HO17|CCD|W84|2014-04-24T04:46:02.52Z|211.2821846|-5.6023098|0.054|0.049|Gaia3|23.33|0.11|Vj|Gaia3|c4d_140424_044714 N6 filter VR S/N 9.4
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name L. Allen
+! name D. Herrera
+! name D. James
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2013B-0536, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HO17|CCD|W84|2014-04-25T04:27:16.85Z|211.2622823|-5.5948606|0.053|0.051|Gaia3|23.25|0.11|Vj|Gaia3|c4d_140425_042830 N6 filter VR S/N 9.6
+|2026 HO17|CCD|W84|2014-04-25T04:31:50.88Z|211.2622030|-5.5947949|0.059|0.053|Gaia3|23.29|0.12|Vj|Gaia3|c4d_140425_043304 N6 filter VR S/N 9.3
+|2026 HO17|CCD|W84|2014-04-25T04:36:28.99Z|211.2621226|-5.5947899|0.069|0.062|Gaia3|23.27|0.13|Vj|Gaia3|c4d_140425_043742 N6 filter VR S/N 8.5
+|2026 HO17|CCD|W84|2014-04-25T04:41:11.02Z|211.2620810|-5.5947856|0.077|0.070|Gaia3|23.60|0.15|Vj|Gaia3|c4d_140425_044222 N6 filter VR S/N 7.1
+|2026 HO17|CCD|W84|2014-04-25T04:45:48.68Z|211.2620189|-5.5947603|0.062|0.058|Gaia3|23.37|0.13|Vj|Gaia3|c4d_140425_044701 N6 filter VR S/N 8.6

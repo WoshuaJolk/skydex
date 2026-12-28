@@ -1,0 +1,16 @@
+k 0.6 light of 2nd 0.05 lower fall: path 2020 0.689, 2026 0.741 (1 = no eclipse), end about 2056; path in 1945 0.331, mean speed 1945-2020 0.0048 per year, now 0.0086
+k 0.6 light of 2nd 0.05 upper fall: path 2020 0.689, 2026 0.776 (1 = no eclipse), end about 2042; path in 1945 0.331, mean speed 1945-2020 0.0048 per year, now 0.0145
+k 0.6 light of 2nd 0.20 lower fall: path 2020 0.663, 2026 0.720 (1 = no eclipse), end about 2056; path in 1945 0.224, mean speed 1945-2020 0.0059 per year, now 0.0095
+k 0.6 light of 2nd 0.20 upper fall: path 2020 0.663, 2026 0.756 (1 = no eclipse), end about 2042; path in 1945 0.224, mean speed 1945-2020 0.0059 per year, now 0.0156
+k 0.8 light of 2nd 0.05 lower fall: path 2020 0.741, 2026 0.785 (1 = no eclipse), end about 2056; path in 1945 0.466, mean speed 1945-2020 0.0037 per year, now 0.0072
+k 0.8 light of 2nd 0.05 upper fall: path 2020 0.741, 2026 0.813 (1 = no eclipse), end about 2042; path in 1945 0.466, mean speed 1945-2020 0.0037 per year, now 0.0120
+k 0.8 light of 2nd 0.20 lower fall: path 2020 0.718, 2026 0.766 (1 = no eclipse), end about 2055; path in 1945 0.417, mean speed 1945-2020 0.0040 per year, now 0.0081
+k 0.8 light of 2nd 0.20 upper fall: path 2020 0.718, 2026 0.796 (1 = no eclipse), end about 2042; path in 1945 0.417, mean speed 1945-2020 0.0040 per year, now 0.0131
+k 1.0 light of 2nd 0.05 lower fall: path 2020 0.776, 2026 0.813 (1 = no eclipse), end about 2057; path in 1945 0.541, mean speed 1945-2020 0.0031 per year, now 0.0061
+k 1.0 light of 2nd 0.05 upper fall: path 2020 0.776, 2026 0.838 (1 = no eclipse), end about 2042; path in 1945 0.541, mean speed 1945-2020 0.0031 per year, now 0.0103
+k 1.0 light of 2nd 0.20 lower fall: path 2020 0.756, 2026 0.796 (1 = no eclipse), end about 2057; path in 1945 0.499, mean speed 1945-2020 0.0034 per year, now 0.0067
+k 1.0 light of 2nd 0.20 upper fall: path 2020 0.756, 2026 0.823 (1 = no eclipse), end about 2042; path in 1945 0.499, mean speed 1945-2020 0.0034 per year, now 0.0111
+k 1.3 light of 2nd 0.05 lower fall: path 2020 0.811, 2026 0.843 (1 = no eclipse), end about 2056; path in 1945 0.616, mean speed 1945-2020 0.0026 per year, now 0.0053
+k 1.3 light of 2nd 0.05 upper fall: path 2020 0.811, 2026 0.863 (1 = no eclipse), end about 2042; path in 1945 0.616, mean speed 1945-2020 0.0026 per year, now 0.0086
+k 1.3 light of 2nd 0.20 lower fall: path 2020 0.796, 2026 0.830 (1 = no eclipse), end about 2057; path in 1945 0.583, mean speed 1945-2020 0.0028 per year, now 0.0056
+k 1.3 light of 2nd 0.20 upper fall: path 2020 0.796, 2026 0.851 (1 = no eclipse), end about 2042; path in 1945 0.583, mean speed 1945-2020 0.0028 per year, now 0.0092

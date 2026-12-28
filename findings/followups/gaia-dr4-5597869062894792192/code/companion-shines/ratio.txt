@@ -1,0 +1,8 @@
+5597869062894792192 tilt 61.1, giant orbit from speeds 2.149 +- 0.046 au bias -0.06455738857102207
+  raw parallax     parallax 0.226, sky/speeds 0.971 +- 0.041 | M1 1.5: M2 2.70, light 0.019 (-0.008 to 0.046); M1 2.5: M2 3.38, light 0.017 (-0.007 to 0.041); M1 3.0: M2 3.68, light 0.016 (-0.007 to 0.039)
+  offset -0.03     parallax 0.256, sky/speeds 0.857 +- 0.033 | M1 1.5: M2 2.70, light 0.101 (0.075 to 0.128); M1 2.5: M2 3.38, light 0.090 (0.066 to 0.113); M1 3.0: M2 3.68, light 0.086 (0.063 to 0.108)
+  Gaia DR4 offset  parallax 0.291, sky/speeds 0.755 +- 0.027 | M1 1.5: M2 2.70, light 0.187 (0.161 to 0.213); M1 2.5: M2 3.38, light 0.164 (0.141 to 0.187); M1 3.0: M2 3.68, light 0.156 (0.135 to 0.178)
+1979834822280900224 tilt 137.0, giant orbit from speeds 2.261 +- 0.070 au bias -0.056833839659974836
+  raw parallax     parallax 0.330, sky/speeds 0.935 +- 0.034 | M1 1.5: M2 2.52, light 0.043 (0.020 to 0.066); M1 2.5: M2 3.17, light 0.038 (0.017 to 0.059); M1 3.0: M2 3.46, light 0.036 (0.017 to 0.056)
+  offset -0.03     parallax 0.360, sky/speeds 0.857 +- 0.030 | M1 1.5: M2 2.52, light 0.098 (0.074 to 0.124); M1 2.5: M2 3.17, light 0.087 (0.066 to 0.109); M1 3.0: M2 3.46, light 0.083 (0.063 to 0.104)
+  Gaia DR4 offset  parallax 0.387, sky/speeds 0.797 +- 0.028 | M1 1.5: M2 2.52, light 0.145 (0.120 to 0.172); M1 2.5: M2 3.17, light 0.128 (0.106 to 0.151); M1 3.0: M2 3.46, light 0.122 (0.101 to 0.143)

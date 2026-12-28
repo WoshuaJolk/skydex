@@ -1,0 +1,7 @@
+track,answer,what,middle_ra,middle_dec,end1_ra,end1_dec,end2_ra,end2_dec,noticed_ra,noticed_dec,pmra,pmdec,distance_kpc_of_the_grid,strength,extra_stars,beside_over_middle,share_in_4_degrees,shape,strength_without_known_streams,color_sigma,stars_with_a_speed_in_desi_dr1
+1,fits a known one,Gaia-11,251.2,66.5,230.6,76.4,259.6,55.5,250.7,69.4,-6.20,4.59,10.0,16.7,60,0.011,0.36,thin,0.0,1.7,3
+2,fits a known one,Fjorm (tail of M68),268.8,66.6,297.3,64.9,242.4,63.0,275.6,66.4,4.32,0.75,7.9,13.1,24,-0.037,0.46,thin,0.0,-0.1,0
+3,open,perhaps a piece of the outer disk,265.8,67.1,226.4,73.4,284.6,55.7,264.4,66.4,0.67,-2.44,7.9,11.2,88,,,cannot be judged,11.5,-1.1,6
+4,open,"crosses the stream LMS-1, but moves differently",214.5,26.8,205.8,14.9,225.2,38.1,213.8,27.3,-1.05,-0.19,15.8,9.1,45,-0.022,0.34,thin,5.6,2.4,4
+5,no track,stars around the star cluster M92,266.6,48.3,276.6,53.2,258.4,42.7,266.8,48.1,-6.24,-0.35,7.9,20.2,87,0.062,1.02,short,6.4,3.4,20
+6,fits a known one,C-24,143.4,35.7,141.0,26.9,146.5,44.4,143.4,35.7,0.70,-0.54,10.0,10.4,47,-0.134,0.77,short,0.0,10.2,7

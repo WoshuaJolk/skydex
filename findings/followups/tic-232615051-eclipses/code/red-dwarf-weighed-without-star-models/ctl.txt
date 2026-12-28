@@ -1,0 +1,17 @@
+single eclipses, minutes late:
+  S16 second +1.32 +- 5.60
+  S47 main -0.07 +- 0.17
+  S56 main +0.14 +- 0.31
+  S60 second -2.73 +- 5.16
+  S74 main +0.23 +- 0.38
+  S83 main -0.13 +- 0.28
+fakes made with e sin w .18: found [np.float64(0.14), np.float64(0.14), np.float64(0.14), np.float64(0.14), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.18), np.float64(0.22), np.float64(0.22), np.float64(0.22), np.float64(0.22), np.float64(0.22), np.float64(0.26)] size ratio 0.3560+-0.0015 (true 0.3552) R2 0.3267+-0.0013 (true 0.3260) M2 0.324+-0.032 (true 0.332) M1 1.047+-0.117 (true 1.058)
+main eclipses: P 243.32301+-0.00005 T0 2600.11962+-0.00011 chi2 1.0 of 2
+  next main 2027-05-21 04:51 UTC +- 0.5 min
+  next main 2028-01-19 12:37 UTC +- 0.6 min
+  next main 2028-09-18 20:23 UTC +- 0.7 min
+  next main 2029-05-20 04:06 UTC +- 0.7 min
+  next main 2030-01-18 11:53 UTC +- 0.8 min
+  next main 2030-09-18 19:38 UTC +- 0.9 min
+orbit of the main star 0.203 au = 0.79 mas
+surface ratio -> blackbody temperature [(0.098, 3247), (0.105, 3287), (0.114, 3337), (0.125, 3393), (0.141, 3470), (0.163, 3568), (0.191, 3681)]

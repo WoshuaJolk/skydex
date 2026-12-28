@@ -1,0 +1,10 @@
+"""Recompute the numbers quoted in the entry from positions.csv and orbit.json. Standard Python only: python3 recompute.py"""
+import csv, json, math, os
+d = os.path.dirname(os.path.abspath(__file__)); R = list(csv.DictReader(open(os.path.join(d, 'positions.csv')))); O = json.load(open(os.path.join(d, 'orbit.json'))); E = [r for r in R if r['station'] == 'E12']; L = [r for r in R if r['station'] == '699']
+t = [float(r['mjd_utc']) for r in E]; nights = sorted({int(x + .5) for x in t}); rms = math.sqrt(sum(float(r['res_east_arcsec']) ** 2 + float(r['res_north_arcsec']) ** 2 for r in E) / (2 * len(E)))
+print('Siding Spring: %d positions on %d nights, %s to %s, arc %.1f days; with LONEOS %.1f days' % (len(E), len(nights), E[0]['date_utc'][:10], E[-1]['date_utc'][:10], max(t) - min(t), float(L[-1]['mjd_utc']) - min(t)))
+print('rms of the Siding Spring positions about the orbit: %.2f arcsec per coordinate; largest %.2f' % (rms, max(max(abs(float(r['res_east_arcsec'])), abs(float(r['res_north_arcsec']))) for r in E)))
+for r in L: print('LONEOS %s: S/N %s, error %s arcsec, observed minus orbit %s %s arcsec (this position is in the fit)' % (r['date_utc'][:10], r['snr'], r['err_arcsec'], r['res_east_arcsec'], r['res_north_arcsec']))
+k, s = O['elements'], O['sigma']; print('q %.3f +- %.3f au, e %.4f +- %.4f (%.2f sigma from 1), tilt %.3f +- %.3f deg, node %.3f, argument of perihelion %.2f' % (k['q_au'], s['q_au'], k['e'], s['e'], (1 - k['e']) / s['e'], k['i_deg'], s['i_deg'], k['node_deg'], k['peri_deg']))
+print('perihelion JD %.1f TDB +- %.1f days; distance from the Sun when seen %.2f to %.2f au; magnitudes %s to %s' % (k['tp_jd_tdb'], s['tp_days'], min(float(r['dist_sun_au']) for r in R), max(float(r['dist_sun_au']) for r in R), min(r['mag'] for r in E if r['mag']), max(r['mag'] for r in E if r['mag'])))
+if k['e'] < 1: print('if bound at the nominal e: a = %.0f au, period about %.1f million years; at e minus 1 sigma a = %.0f au; e plus 1 sigma is unbound' % (k['q_au'] / (1 - k['e']), (k['q_au'] / (1 - k['e'])) ** 1.5 / 1e6, k['q_au'] / (1 - k['e'] + s['e'])))

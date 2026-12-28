@@ -1,0 +1,22 @@
+76yr stars 145 steady 127 126
+56945.7 W1 +0.014(4) W2 +0.001(6) | neighbours scatter 0.008, as faint 2 of 127
+57128.1 W1 +0.006(3) W2 -0.001(4) | neighbours scatter 0.006, as faint 19 of 127
+57304.7 W1 +0.192(9) W2 +0.187(4) | neighbours scatter 0.010, as faint 0 of 127
+57492.4 W1 -0.004(5) W2 +0.003(8) | neighbours scatter 0.010, as faint 76 of 126
+57663.7 W1 -0.001(6) W2 -0.007(7) | neighbours scatter 0.008, as faint 69 of 127
+57856.4 W1 -0.011(4) W2 +0.000(5) | neighbours scatter 0.006, as faint 116 of 127
+58025.7 W1 +0.002(4) W2 -0.006(5) | neighbours scatter 0.006, as faint 44 of 126
+58223.6 W1 +0.000(5) W2 -0.007(5) | neighbours scatter 0.007, as faint 66 of 127
+58387.6 W1 +0.001(5) W2 -0.003(5) | neighbours scatter 0.007, as faint 57 of 125
+58587.6 W1 +0.001(7) W2 -0.001(8) | neighbours scatter 0.006, as faint 62 of 125
+58751.9 W1 +0.001(6) W2 -0.002(8) | neighbours scatter 0.007, as faint 58 of 126
+58953.4 W1 -0.004(4) W2 -0.005(9) | neighbours scatter 0.006, as faint 102 of 127
+59115.7 W1 +0.011(7) W2 +0.001(3) | neighbours scatter 0.009, as faint 13 of 112
+59118.3 W1 +0.005(3) W2 +0.000(5) | neighbours scatter 0.007, as faint 39 of 127
+59319.0 W1 -0.003(4) W2 -0.004(3) | neighbours scatter 0.006, as faint 96 of 127
+59483.1 W1 -0.003(2) W2 -0.002(6) | neighbours scatter 0.007, as faint 93 of 127
+59683.3 W1 -0.007(9) W2 +0.001(6) | neighbours scatter 0.007, as faint 114 of 126
+59847.4 W1 +0.003(3) W2 -0.002(5) | neighbours scatter 0.006, as faint 45 of 126
+60049.6 W1 +0.194(5) W2 +0.212(6) | neighbours scatter 0.005, as faint 0 of 127
+60214.5 W1 +0.005(7) W2 -0.014(5) | neighbours scatter 0.007, as faint 27 of 126
+60414.4 W1 -0.011(10) W2 -0.006(6) | neighbours scatter 0.007, as faint 116 of 126

@@ -39,7 +39,7 @@ images:
   blink_surveys: []
   scale_label: null
   figure: findings/assets/peyton-survey-1-roman-galaxies/all-30-galaxies.webp
-  figure_caption: Peyton-38 to 67, north up, fields 8 to 24 arcseconds wide. The straight lines in 52 and 67 are stray light.
+  figure_caption: Peyton-38 to 67, north up, fields 8 to 24 arcseconds wide. The straight lines in 41, 52, 53 and 67 are stray light.
 coords:
   ra_deg: 50.5175
   dec_deg: -37.6986
@@ -105,7 +105,7 @@ reproduce:
     label: Draws the color pictures
   - path: findings/code/peyton-survey-1-roman-galaxies/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/adc0fb9b85f80476d8d125e8396e89f34cba4526/data_release_1
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_1
   data_inputs: 'Public archive: mosaics and source catalogs of Roman programs 1060 and 1061 at the Space Telescope Science Institute'
 credit:
   observed_by: Nancy Grace Roman Space Telescope (NASA, STScI, Caltech/IPAC), programs 1060 and 1061
@@ -119,13 +119,13 @@ known_check:
   date: '2026-12-24'
   sources:
   - NED
-  - Lens candidates in Roman pictures (Lines et al. 2026) and in Euclid Data Release 1 (Euclid Collaboration 2026)
+  - Lens candidates in Roman pictures (Lines 2026) and in Euclid Data Release 1 (Euclid Collaboration 2026)
   - All Skydex findings up to 2026-12-24
   - 2,847 Zenodo records on such topics, 1,018 of them with their files
   - The full text of 48 recent papers
-  - 'Not checked: SIMBAD, which we could not read'
+  - SIMBAD, within 5 arcseconds of every find (December 26, 2026, through its copy at Harvard)
   result: None of the 30 came up as an odd galaxy. 26 are in NED under a plain name.
-reported_to: alphaXiv, 2026-12-24 (paper, not peer reviewed)
+reported_to: alphaXiv, 2026-12-24, version 4 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -147,3 +147,4 @@ The choice is a matter of taste and no measurement. We don't know the distances,
 - 2026-12-24: first posted.
 - 2026-12-25: a topic that the thesaurus does not have was replaced, and the link leads to the newest data. No find changed.
 - 2026-12-26: the links to the tables work now; nothing else changed.
+- 2026-12-27: the pictures of Peyton-41 and Peyton-53 have stray light of two stars in them, and the table names it. None of the arms and tails is such a line. SIMBAD has answered now and names nobody who had one of them first and is not credited here. No find changed.

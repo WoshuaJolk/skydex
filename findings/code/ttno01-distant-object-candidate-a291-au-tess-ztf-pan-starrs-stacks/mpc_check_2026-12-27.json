@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-27",
+ "predicted_radec": [
+  101.6065,
+  51.742
+ ],
+ "mpcorb_orbits": 1604111,
+ "distant_within_1deg": [],
+ "same_plane": [],
+ "itf_lines_in_box": 393901,
+ "itf_within_120arcsec": [],
+ "itf_nearest_arcsec": 1098.0
+}

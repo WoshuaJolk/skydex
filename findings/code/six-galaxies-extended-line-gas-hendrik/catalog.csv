@@ -1,0 +1,7 @@
+name,ra_deg,dec_deg,line_filter,redshift,g,e_g,r,e_r,i,e_i,z,e_z,length_arcsec,note
+J033004.7-163848,52.519779,-16.646673,r,~0.32,11.74,0.13,33.12,0.27,30.19,0.27,48.83,0.6,13.8,gas on both sides of the nucleus of the radio galaxy PKS 0327-16
+J014237.2-195935,25.655146,-19.993026,i,~0.5,3.49,0.11,6.56,0.19,14.14,0.31,10.94,0.53,11.1,thin filament north and south of the galaxy
+J205242.7-264551,313.178097,-26.764053,i,~0.65,7.12,0.13,13.92,0.26,43.37,0.45,14.9,0.72,8.9,separate bright cloud 2.5 arcsec from the nucleus
+J000648.9-214713,1.703901,-21.786832,r,~0.34,9.45,0.15,25.39,0.22,13.07,0.25,33.77,0.35,9.6,gas extending to the northeast
+J100307.6-033201,150.7815,-3.5337,r,~0.31,8.51,0.1,24.13,0.18,19.71,0.27,27.38,0.55,8.0,elongated gas across the galaxy
+J042847.2+002533,67.196835,0.425843,r,0.349 (DESI),5.25,0.11,14.83,0.17,6.53,0.28,17.49,0.28,6.3,"cloud 4 arcsec south, DESI spectrum"

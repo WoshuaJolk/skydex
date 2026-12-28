@@ -1,0 +1,4 @@
+22 visits, right order                       visits 22 K 80.3 87.5 e 0.003 w 68 goodness 7 masses 1.032 0.948
+22 visits as listed, worst dropped           visits 21 K 77.3 85.0 e 0.141 w 156 goodness 65 masses 0.910 0.828
++10 blended, one velocity for both           visits 32 K 78.6 85.6 e 0.052 w 175 goodness 39 masses 0.965 0.886
++10 blended, worst dropped                   visits 31 K 79.0 86.1 e 0.044 w 177 goodness 35 masses 0.980 0.900

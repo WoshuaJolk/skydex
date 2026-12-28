@@ -1,0 +1,18 @@
+record,listed,hour_listed,corrected,status,what_the_museum_would_need
+Getty 84.XC.729.481_L,1859-05-12,none in title,1859-05-11 evening,provisional,Picture is from the evening before its card says: either a slip on the 1860s card or a different negative. Needs the negative or observing book.
+"Science Museum listing, 1858-02-27",1858-02-27,1.50 a.m.,1858-02-28 01:50,confirmed,"Change to 1858-02-28 01:50, or keep the card date and add ""hours from noon"". The card back of the same pair prints the hour from noon, and its printed age fits only that reading."
+"Science Museum listing, 1859-09-11",1859-09-11,11.20 a.m.,1859-09-11 23:20,confirmed,Change a.m. to p.m. The card back prints 11h 20m.
+"Science Museum listing, 1860-10-03",1860-10-03,12.10 a.m.,1860-10-04 00:10,confirmed,"Change to 1860-10-04 00:10, or keep the card date and add ""hours from noon"". The card back of the same pair prints the hour from noon, and its printed age fits only that reading."
+"Science Museum listing, 1857-12-07",1857-12-07,3.20 a.m.,1857-12-08 03:20,confirmed,"Change to 1857-12-08 03:20, or keep the card date and add ""hours from noon"". The card back of the same pair prints the hour from noon, and its printed age fits only that reading."
+"Science Museum listing, 1862-09-15",1862-09-15,3.50 a.m.,1862-09-16 03:50,confirmed,"Change to 1862-09-16 03:50, or keep the card date and add ""hours from noon"". The card back of the same pair prints the hour from noon, and its printed age fits only that reading."
+"Getty 84.XC.729.479, date field (separate from its title)",1860-09-11,,1859-09-11,confirmed,Correct the year in the date field to match its own title.
+"Rutherfurd, ETH Ans 02775-018 (title on Wikimedia Commons)",1865-03-08,,1865-03-06,confirmed,Read the lettering on the print itself. ETH own record not opened; the slip may be only on Commons.
+"Rutherfurd, NGA 2006.133.115, inscription as copied out","""March 6, 1895""",,1865-03-06,confirmed,Copying slip in the inscription field; date field is right.
+"Rutherfurd, NGA 2018.21.1 right (Weil card)",1860,,1865-03-06,provisional,Compare with a print lettered March 6. 1865 and with the publisher address.
+"Rutherfurd, NGA 2018.21.1 left (Weil card)",1860,,1871-03-01,provisional,As above; the card would then be from 1871 or later.
+"Joseph Bates card, NGA 2018.21.3 left",1860,,1864-11-13,provisional,"Compare with NGA 2018.21.2, which is lettered with both dates."
+"Joseph Bates card, NGA 2018.21.3 right",1860,,1864-09-15,provisional,"Compare with NGA 2018.21.2, which is lettered with both dates."
+"John Soule card, NGA 2018.21.4 left",1863,,1864-09-15,provisional,As above.
+"Bierstadt card, NGA 2018.21.5 left",1860,,1871-06-02,provisional,"Compare with Met 1982.1182.291. The card credits Henry Draper, the Met card Rutherfurd: one of the credits is probably wrong."
+"Whipple, Library of Congress 2009632011",March 1851 (its blog: 14 March),,1851-04-09,provisional,"Say where ""March 1851"" comes from; an inscription or plate log would settle it."
+"H. Draper, Smithsonian NMAH 1842577",1873-07-11,1.30 a.m.,"17 July 1873 (45 % lit) if ""11"" is a misread ""17""; or 11 July 1860 or 1879",provisional,Re-read the handwritten label.

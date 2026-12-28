@@ -1,0 +1,10 @@
+half light on the fall: 2019-04-29 +- 7 d; on the rise between 2023-11-06 and 2024-03-20
+middle of the eclipse: between 2021-08-02 and 2021-10-08 (MJD 59428 to 59496) time between the half-light points 4.52 to 4.89 yr
+centre of the dip 59476.4 +- 0.2 (2021-09-19), 5 nights, lowest 0.26
+peaks measured on 2021-09-09 and 2021-10-01, middle 2021-09-20
+ZTF catalogue (with neighbour), light: [(59466.15, 332, 0.75), (59466.17, 333, 0.76), (59473.15, 332, 0.65), (59474.21, 333, 0.4), (59478.19, 333, 0.39), (59478.19, 332, 0.39), (59480.17, 333, 0.66), (59480.17, 332, 0.6), (59487.13, 332, 0.85), (59488.17, 333, 0.82), (59489.15, 332, 0.57), (59491.15, 332, 0.51)]
+fastest change 0.29 +- 0.07 of normal light per day -> star crosses its own width in at most about 4.4 days (4/pi / rate); eclipse length / that = 407 star widths
+2020, method A : r light 0.104+-0.015 (20), i light 0.150+-0.016 (8); fade r 2.45+-0.15 mag, i 2.06+-0.12 mag, ratio 1.19+-0.10
+2020, method one : r light 0.068+-0.015 (20), i light 0.116+-0.016 (8); fade r 2.92+-0.23 mag, i 2.34+-0.15 mag, ratio 1.25+-0.13
+normal dust r/i: Rv 3.1 1.35, Rv 5.5 1.25
+20 neighbours on the 10 nights of the bright middle: lowest 0.43, highest 1.49; 18 of them stay between 0.8 and 1.2; typical range 0.91 to 1.06

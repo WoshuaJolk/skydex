@@ -1,0 +1,11 @@
+dc/c2014.fits 76 shift [-0.25  0.03] seeing px 4.021212
+dc/c2017.fits 76 shift [-0.   -0.04] seeing px 3.57223
+dc/c2019.fits 76 shift [0.04 0.06] seeing px 3.799015
+dc/c2024.fits 76 shift [0.   0.06] seeing px 4.690895
+dc/c2025.fits 76 shift [0.01 0.01] seeing px 4.223356
+2014 field stars 170, spread 0.011 | giant / giant in 2017: 0.7266 | 2.5 arcsec neighbour etc: [(2.5, 0.038), (4.5, 0.077), (5.9, 0.026)]
+2017 field stars 170, spread 0.000 | giant / giant in 2017: 1.0000 | 2.5 arcsec neighbour etc: [(2.5, 0.038), (4.5, 0.077), (5.9, 0.027)]
+2019 field stars 170, spread 0.013 | giant / giant in 2017: 0.6010 | 2.5 arcsec neighbour etc: [(2.5, 0.04), (4.5, 0.075), (5.9, 0.027)]
+2024 field stars 139, spread 0.012 | giant / giant in 2017: 0.0558 | 2.5 arcsec neighbour etc: [(2.5, 0.032), (4.5, 0.077), (5.9, 0.027)]
+2025 field stars 144, spread 0.024 | giant / giant in 2017: 0.0732 | 2.5 arcsec neighbour etc: [(2.5, 0.032), (4.5, 0.076), (5.9, 0.029)]
+against the middle of 2014, 2017 and 2019 (0.727): {'2014': 1.0, '2017': 1.376, '2019': 0.827, '2024': 0.077, '2025': 0.101} | against the faintest and brightest of the three: {'2024': (0.056, 0.093), '2025': (0.073, 0.122)}

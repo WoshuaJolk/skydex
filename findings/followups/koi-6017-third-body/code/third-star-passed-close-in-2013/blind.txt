@@ -1,0 +1,43 @@
+APOGEE: steady pair 148, with free trend 30, trend 1.77 +- 0.16 km/s/yr
+P 2698 e 0.61 dchi2 6.7 | predicted trend 1.38, APOGEE chi2 with it 39 (no free trend)
+P 2908 e 0.61 dchi2 5.3 | predicted trend 1.84, APOGEE chi2 with it 36 (no free trend)
+P 3134 e 0.61 dchi2 4.2 | predicted trend 2.24, APOGEE chi2 with it 46 (no free trend)
+P 3377 e 0.61 dchi2 5.4 | predicted trend 2.59, APOGEE chi2 with it 65 (no free trend)
+P 4227 e 0.55 dchi2 8.5 | predicted trend 3.53, APOGEE chi2 with it 156 (no free trend)
+P 4556 e 0.52 dchi2 3.6 | predicted trend 3.31, APOGEE chi2 with it 124 (no free trend)
+P 4910 e 0.52 dchi2 1.7 | predicted trend 3.07, APOGEE chi2 with it 96 (no free trend)
+P 5292 e 0.53 dchi2 0.9 | predicted trend 2.90, APOGEE chi2 with it 79 (no free trend)
+P 5703 e 0.54 dchi2 0.6 | predicted trend 2.77, APOGEE chi2 with it 69 (no free trend)
+P 6146 e 0.55 dchi2 0.4 | predicted trend 2.68, APOGEE chi2 with it 62 (no free trend)
+P 6624 e 0.57 dchi2 0.3 | predicted trend 2.63, APOGEE chi2 with it 58 (no free trend)
+P 7138 e 0.59 dchi2 0.2 | predicted trend 2.58, APOGEE chi2 with it 56 (no free trend)
+P 7693 e 0.60 dchi2 0.2 | predicted trend 2.55, APOGEE chi2 with it 54 (no free trend)
+P 8291 e 0.62 dchi2 0.1 | predicted trend 2.53, APOGEE chi2 with it 53 (no free trend)
+P 8935 e 0.63 dchi2 0.1 | predicted trend 2.51, APOGEE chi2 with it 51 (no free trend)
+P 9630 e 0.65 dchi2 0.1 | predicted trend 2.50, APOGEE chi2 with it 51 (no free trend)
+P 10378 e 0.66 dchi2 0.1 | predicted trend 2.50, APOGEE chi2 with it 50 (no free trend)
+P 11185 e 0.68 dchi2 0.0 | predicted trend 2.49, APOGEE chi2 with it 50 (no free trend)
+P 12054 e 0.69 dchi2 0.0 | predicted trend 2.48, APOGEE chi2 with it 49 (no free trend)
+P 12990 e 0.71 dchi2 0.0 | predicted trend 2.48, APOGEE chi2 with it 49 (no free trend)
+P 14000 e 0.72 dchi2 0.0 | predicted trend 2.47, APOGEE chi2 with it 49 (no free trend)
+Kepler parabola -> -1.33 km/s/yr, at APOGEE chi2 393
+
+sky from timing+speeds: P, shape fixed, only the size and tilt free
+P 2698 e 0.59 Tp 2105 d 7.4 | w 230 a sin i 0.61 au K 3.1 f(m) 0.004 | sky chi2 63.2 plx 0.806 a 0.401 mas = 0.50 au inc 50
+P 2908 e 0.61 Tp 2309 d 5.4 | w 229 a sin i 0.66 au K 3.1 f(m) 0.005 | sky chi2 63.3 plx 0.807 a 0.452 mas = 0.56 au inc 27
+P 3134 e 0.62 Tp 2528 d 4.9 | w 227 a sin i 0.72 au K 3.2 f(m) 0.005 | sky chi2 63.4 plx 0.807 a 0.602 mas = 0.75 au inc 36
+P 3377 e 0.63 Tp -613 d 7.6 | w 225 a sin i 0.77 au K 3.2 f(m) 0.005 | sky chi2 63.4 plx 0.807 a 0.829 mas = 1.03 au inc 50
+P 5292 e 0.49 Tp -353 d 6.8 | w 195 a sin i 1.54 au K 3.6 f(m) 0.017 | sky chi2 63.6 plx 0.808 a 1.228 mas = 1.52 au inc 73
+P 5703 e 0.50 Tp 5334 d 4.1 | w 192 a sin i 1.64 au K 3.6 f(m) 0.018 | sky chi2 63.6 plx 0.808 a 1.415 mas = 1.75 au inc 74
+P 6146 e 0.52 Tp 5764 d 2.6 | w 190 a sin i 1.74 au K 3.6 f(m) 0.019 | sky chi2 63.7 plx 0.808 a 1.621 mas = 2.01 au inc 74
+P 6624 e 0.54 Tp 6232 d 1.8 | w 189 a sin i 1.87 au K 3.6 f(m) 0.020 | sky chi2 63.7 plx 0.808 a 1.847 mas = 2.29 au inc 75
+P 7138 e 0.55 Tp -398 d 1.2 | w 188 a sin i 2.00 au K 3.7 f(m) 0.021 | sky chi2 63.7 plx 0.808 a 2.092 mas = 2.59 au inc 75
+P 7693 e 0.57 Tp -405 d 0.9 | w 187 a sin i 2.13 au K 3.7 f(m) 0.022 | sky chi2 63.7 plx 0.808 a 2.360 mas = 2.92 au inc 76
+P 8291 e 0.59 Tp -408 d 0.6 | w 187 a sin i 2.29 au K 3.7 f(m) 0.023 | sky chi2 63.8 plx 0.808 a 2.637 mas = 3.27 au inc 76
+P 8935 e 0.61 Tp -412 d 0.5 | w 186 a sin i 2.45 au K 3.7 f(m) 0.024 | sky chi2 63.8 plx 0.808 a 2.945 mas = 3.65 au inc 77
+P 9630 e 0.62 Tp -416 d 0.3 | w 186 a sin i 2.61 au K 3.8 f(m) 0.026 | sky chi2 63.8 plx 0.808 a 3.273 mas = 4.05 au inc 77
+P 10378 e 0.64 Tp -417 d 0.2 | w 185 a sin i 2.79 au K 3.8 f(m) 0.027 | sky chi2 63.8 plx 0.808 a 3.612 mas = 4.47 au inc 78
+P 11185 e 0.65 Tp -419 d 0.2 | w 185 a sin i 2.99 au K 3.8 f(m) 0.028 | sky chi2 63.9 plx 0.808 a 3.976 mas = 4.92 au inc 78
+P 12054 e 0.67 Tp -420 d 0.1 | w 185 a sin i 3.19 au K 3.9 f(m) 0.030 | sky chi2 63.9 plx 0.808 a 4.365 mas = 5.41 au inc 78
+P 12990 e 0.68 Tp -422 d 0.0 | w 185 a sin i 3.40 au K 3.9 f(m) 0.031 | sky chi2 63.9 plx 0.808 a 4.782 mas = 5.92 au inc 79
+P 14000 e 0.70 Tp -424 d 0.0 | w 184 a sin i 3.62 au K 3.9 f(m) 0.032 | sky chi2 63.9 plx 0.808 a 5.226 mas = 6.47 au inc 79

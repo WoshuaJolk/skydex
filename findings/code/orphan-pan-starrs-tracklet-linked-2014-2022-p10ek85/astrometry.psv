@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Adkisson
+# observers
+! name Archival exposures; observers as recorded by each archive
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival measurement: Blanco 4-m + DECam; public images from the NOIRLab Astro Data Archive (InstCal products).
+! line Times are UTC mid-exposure. Positions: trail-matched centroid, cubic plate solution on Gaia DR3 stars (proper motions applied).
+! line Uncertainties are 1-sigma, from the centroid S/N and the plate solution.
+! line Same object as isolated tracklet P10eK85 (F51) in the MPC ITF: its positions fit this orbit to 0.3 arcsec.
+trkSub  |mode|stn |obsTime                |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|exp  |notes|remarks
+IH18A05 | CCD|W84 |2017-03-28T06:16:42.0Z |201.6213565|+25.1763990|0.114|0.110 |Gaia3 |     |      |    |       |0.918 |42   |ZF   |Found by forced search at the predicted position. Image c4d_170328_061750_ooi_r_vx_S26
+IH18A05 | CCD|W84 |2017-03-29T05:59:18.7Z |201.3426725|+25.2121766|0.122|0.116 |Gaia3 |22.5 |0.18  |Sr  |UNK    |0.861 |47   |ZF   |Image c4d_170329_060033_ooi_r_vx
+IH18A05 | CCD|W84 |2018-09-16T08:14:44.5Z |  3.2333496|-55.3650639|0.065|0.063 |Gaia3 |21.7 |0.11  |Sg  |UNK    |1.325 |90   |Z    |Image c4d_180916_081359_ooi_g_v1
+IH18A05 | CCD|W84 |2018-09-19T06:39:15.8Z |  1.9145494|-54.9357811|0.064|0.060 |Gaia3 |20.9 |0.12  |Sz  |UNK    |1.189 |90   |Z    |Image c4d_180919_063830_ooi_z_v1
+IH18A05 | CCD|W84 |2018-10-28T04:46:25.1Z |351.5248492|-42.4700298|0.064|0.085 |Gaia3 |21.5 |0.13  |Si  |UNK    |1.143 |90   |Z    |Image c4d_181028_044540_ooi_i_v1
+IH18A05 | CCD|W84 |2022-08-06T02:28:08.5Z |302.2127854|-72.4690533|0.109|0.108 |Gaia3 |     |      |    |       |1.685 |90   |ZI   |Galaxy under the object removed with a deep reference image before measuring. Image c4d_220806_022723_ooi_i_v1

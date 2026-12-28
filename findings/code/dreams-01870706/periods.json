@@ -1,0 +1,79 @@
+{
+  "title": "1 rapid pulsator candidate with a 369.75-second signal at two DREAMS positions",
+  "report": "https://skydex.org/dreams-01870706",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "01870706": {
+      "designation": "DREAMS 01870706",
+      "candidate_type": "Possible hot subdwarf pulsator",
+      "evidence": "Shared exposures at DREAMS 01870706 and 01870236. No significant phase lag. The variable is unresolved.",
+      "report": "https://skydex.org/dreams-01870706",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4181",
+      "version_merged_utc": "2026-12-27T05:43:50Z",
+      "source": "DREAMS r",
+      "period_min": "6.1624588333",
+      "period_s": "369.74753",
+      "frequency_cpd": "233.6729605752",
+      "details": {
+        "ra_deg": 268.60094012,
+        "dec_deg": -29.28007442,
+        "measurements": [
+          {
+            "label": "DREAMS r",
+            "value": "369.74753 s",
+            "dim": "154 measurements over 104.8 days"
+          },
+          {
+            "label": "DREAMS z",
+            "value": "369.74848 s",
+            "dim": "880 measurements over 104.8 days"
+          },
+          {
+            "label": "Apparent peak to peak",
+            "value": "0.0387 mag in r, 0.0214 mag in z",
+            "dim": "Using the reference flux at extraction 1217"
+          },
+          {
+            "label": "Peak time at 01870236 relative to 01870706",
+            "value": "-2.02 s in r, -0.99 s in z",
+            "dim": "Both 95% intervals include zero. The two positions share exposures."
+          }
+        ],
+        "second_extraction": {
+          "designation": "DREAMS 01870236",
+          "tile_star": 11257,
+          "apparent_separation_arcsec": 0.46,
+          "local_period_s": {
+            "r": 369.74754,
+            "z": 369.74742
+          },
+          "interpretation": "Same signal on shared images. No independent variable assigned."
+        },
+        "paired_peak_time_01870236_minus_01870706_s": {
+          "method": "Common frequency with nightly offsets, 20000 paired night bootstrap draws. Estimate, 2.5th and 97.5th percentiles.",
+          "r": [
+            -2.02,
+            -6.23,
+            1.67
+          ],
+          "z": [
+            -0.99,
+            -6.28,
+            3.47
+          ]
+        }
+      },
+      "other_folds": [
+        {
+          "role": "DREAMS z",
+          "period_s": "369.74848",
+          "period_min": "6.1624746667"
+        }
+      ]
+    }
+  }
+}

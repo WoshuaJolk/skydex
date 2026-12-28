@@ -1,0 +1,2 @@
+faintest line 5: finds per galaxy, relative to no lens: 0 km/s 1.00, 100 km/s 1.40, 150 km/s 1.86, 200 km/s 2.33, 250 km/s 2.58, 300 km/s 2.23, 350 km/s 1.07, 400 km/s 0.15
+faintest line 8: finds per galaxy, relative to no lens: 0 km/s 1.00, 100 km/s 1.82, 150 km/s 3.00, 200 km/s 4.39, 250 km/s 5.07, 300 km/s 3.84, 350 km/s 1.09, 400 km/s 0.04

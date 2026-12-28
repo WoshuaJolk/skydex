@@ -1,0 +1,15 @@
+== 355971237: delay size -14.2 min; gain over no delay 80
+   same orbit at 19 wrong dates, gain with pair opposite to star: 71 57 37 14 0 0 0 0 0 0 0 0 0 0 0 2 26 62 81
+   orbit of 66955501: gain 69
+   orbit of 83624200: gain 7
+   planted delays (min): 0 -> 0.4 +- 1.2; -8 -> -9.0 +- 1.9; -16 -> -15.8 +- 1.9
+== 66955501: delay size -14.0 min; gain over no delay 30
+   same orbit at 19 wrong dates, gain with pair opposite to star: 27 19 9 3 0 0 0 0 0 0 0 0 0 0 0 0 2 10 22
+   orbit of 355971237: gain 8
+   orbit of 83624200: gain 5
+   planted delays (min): 0 -> 0.3 +- 3.3; -8 -> -8.1 +- 1.9; -16 -> -16.5 +- 1.7
+== 83624200: delay size -10.8 min; gain over no delay 960
+   same orbit at 19 wrong dates, gain with pair opposite to star: 879 624 331 94 0 0 0 0 0 0 0 0 0 0 0 48 204 502 816
+   orbit of 355971237: gain 0
+   orbit of 66955501: gain 21
+   planted delays (min): 0 -> 0.0 +- 0.3; -8 -> -8.0 +- 0.2; -16 -> -15.9 +- 0.3

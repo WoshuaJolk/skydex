@@ -11,7 +11,7 @@ uat:
 - Trans-Neptunian objects
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank), with ChatGPT (OpenAI) and Claude (Anthropic)
+discoverer: Frank Liao (@AMongolNamedFrank)
 discovered_date: '2026-12-16'
 viewer: solar-orbit
 coords:

@@ -1,0 +1,11 @@
+group,frames,offsets,scaled_sum,as_high,weakest,weakest_as_high
+September 18,2,516,1.749,64,1.129,14
+October 20,2,952,4.137,11,1.681,16
+October 23,2,952,6.764,0,4.695,0
+October 20 and 23,4,952,7.708,6,1.681,0
+All usable 2022 DECam,6,516,7.303,25,1.129,0
+ZTF October 4,2,952,1.318,117,0.84,35
+March 18 and 19,2,952,56.82,2,39.161,0
+April 16 early,2,706,13.589,11,2.159,4
+April 16 and 17 late,2,952,5.135,18,2.77,0
+All 2024 DECam except blended,6,706,43.615,5,2.159,0

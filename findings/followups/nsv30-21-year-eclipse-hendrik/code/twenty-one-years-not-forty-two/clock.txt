@@ -1,0 +1,26 @@
+modern eclipse: half of the g light gone 2018.53, back 2020.92, length 2.39 yr
+plates 876 normal 13.74
+best periods (years, log-likelihood below the best): [(np.float64(21.28), np.float64(0.0)), (np.float64(42.54), np.float64(1.5)), (np.float64(28.36), np.float64(112.9)), (np.float64(42.96), np.float64(156.1)), (np.float64(54.72), np.float64(222.8)), (np.float64(43.38), np.float64(223.1))]
+near 21.25: 21.280 +- 0.000, logL 27.8
+near 42.50: 42.547 +- 0.009, logL 26.3
+plates that tell 21 from 42 years (sum +2.2 for 21):
+   1912.92 ac13526 missing limit 14.5, comparison stars 90%: +2.2
+   1988.94 dnb6468 13.7 limit 14.9, comparison stars 100%: +0.0
+   1988.92 dnb6449 14.3 limit 14.7, comparison stars 100%: +0.0
+   1988.92 dnb6441 13.7 limit 14.6, comparison stars 95%: +0.0
+   1988.87 dnb6428 13.7 limit 13.9, comparison stars 62%: +0.0
+   1988.86 dnb6415 13.8 limit 14.5, comparison stars 90%: +0.0
+   1988.84 dnb6398 14.0 limit 14.6, comparison stars 95%: +0.0
+   1988.84 dnb6395 13.7 limit 14.3, comparison stars 95%: +0.0
+   1988.78 dnb6370 13.9 limit 14.7, comparison stars 100%: +0.0
+   1988.77 dnb6363 13.8 limit 14.5, comparison stars 90%: +0.0
+   1988.77 dnb6362 13.9 limit 14.9, comparison stars 100%: +0.0
+   1988.77 dnb6361 13.8 limit 14.5, comparison stars 86%: +0.0
+  eclipse half gone 1890.85, half back 1893.24
+  eclipse half gone 1912.13, half back 1914.52
+  eclipse half gone 1933.41, half back 1935.80
+  eclipse half gone 1954.69, half back 1957.08
+  eclipse half gone 1975.97, half back 1978.36
+  eclipse half gone 1997.25, half back 1999.64
+  eclipse half gone 2018.53, half back 2020.92
+  eclipse half gone 2039.81, half back 2042.20

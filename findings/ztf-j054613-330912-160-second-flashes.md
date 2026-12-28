@@ -2,7 +2,7 @@
 id: ztf-j054613-330912-160-second-flashes
 name: "ZTF J054613.71+330912.9: flashes every 160 seconds, perhaps the fourth white dwarf pulsar"
 short_description: "A faint star pair in Auriga flashes every 160 seconds. It may be the fourth of a rare kind; a spectrum is missing."
-claim: "Candidate. ZTF J054613.71+330912.9, listed since 2020 as a spotted star (RS CVn) with an orbit of 3.62 hours, flashes every 160.42 s in both ATLAS and ZTF, with one strong and one weak flash per turn. It is perhaps the fourth white dwarf pulsar. That is not shown: no spectrum is known, and a white dwarf that swallows gas from its neighbour (an intermediate polar) can have such a clock too."
+claim: "Candidate. ZTF J054613.71+330912.9, listed since 2020 as a spotted star (RS CVn) with an orbit of 3.62 hours, flashes every 160.42 s in both ATLAS and ZTF, with one strong and one weak flash per turn. It is perhaps the fourth white dwarf pulsar. That is not shown: no spectrum is known, and a white dwarf that swallows gas from its neighbor (an intermediate polar) can have such a clock too."
 claim_type: archival candidate
 kind: white-dwarf-pulsar-candidate
 uat:
@@ -20,7 +20,7 @@ images:
   fov_arcsec: 60
   scale_label: '60" across'
   figure: findings/assets/ztf-j054613-330912-160-second-flashes/clock.webp
-  figure_caption: "The light laid over itself at 160.42 seconds. In both surveys one strong flash is followed by a weak one."
+  figure_caption: "The light laid over itself at 160.42 seconds. In both surveys one strong flash is followed by a weak one. The blur of the 30-second exposures is not taken out here, so the swing is a little smaller than in the text."
 coords:
   ra_deg: 86.557125
   dec_deg: 33.153583
@@ -34,7 +34,7 @@ summary_rows:
   dim: "in two surveys, 2015 to 2026"
 - label: Height of the flashes
   value: "15 to 23%"
-  dim: "the four colours with enough pictures"
+  dim: "the four colors with enough pictures"
 - label: Orbit of the pair
   value: "3.62 hours"
   dim: "in a list of 2020; the three known have 3.49 to 4.03"
@@ -46,6 +46,7 @@ summary_rows:
   dim: "the three known: 9.7 to 10.4"
 - label: Distance
   value: "about 2,500 light-years (1,900 to 3,500)"
+  dim: "the three known: 380 to 2,600"
 - label: Missing
   value: "a spectrum"
   dim: "none in the archives we could ask"
@@ -133,7 +134,7 @@ reproduce:
   command: python3 findings/code/ztf-j054613-330912-160-second-flashes/numbers.py
   files:
   - path: findings/code/ztf-j054613-330912-160-second-flashes/numbers.py
-    label: Finds the clock and its slowing in the light again, compares both surveys and 300 random clocks
+    label: Measures the clock and its slowing in the light again, compares both surveys and 300 random clocks
   - path: findings/code/ztf-j054613-330912-160-second-flashes/light.csv
     label: 4,543 brightness measurements of ATLAS and ZTF
   - path: findings/code/ztf-j054613-330912-160-second-flashes/filters.csv
@@ -146,62 +147,129 @@ reproduce:
   data_inputs: "ATLAS forced photometry and ZTF light curves (copy of the SNAD team) at RA 86.557125, Dec +33.153583; Gaia DR4, CatWISE2020 and AllWISE values."
 credit:
   observed_by: "ATLAS, ZTF, Gaia (ESA/DPAC) and WISE teams"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data"
-  found_by: "Star and orbit: Chen et al. 2020, from ZTF. The 160-second clock: Claude (Anthropic), as AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "Star and orbit: Chen et al. 2020, from ZTF. The 160-second clock: @emrgnt-cmplxty"
 data:
   survey: "ATLAS; ZTF; Gaia; CatWISE2020; AllWISE"
   release: "Public archive data, among them Gaia DR4"
-  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is from our page (CC BY 4.0)."
+  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is our own (CC BY 4.0)."
 known_check:
   date: '2026-12-24'
   sources:
   - SIMBAD (copy in South Africa, last changed in April 2026)
   - Papers and lists that name the star
   - "Pelisoli et al. 2025 (arXiv:2505.04693): 56 candidates for this kind"
-  - 25 public lists, for X-rays and radio waves
-  - "Archives of spectra: SDSS, LAMOST, DESI, Keck, Hubble, ESO, Canadian archive"
+  - "25 public lists (stars, spectra, infrared, ultraviolet, X-rays, radio). X-ray and radio surveys that covered this place: ROSAT (2RXS), VLASS, NVSS, RACS-mid"
+  - "Asked, but they say nothing here: eROSITA's first list, RACS-low and LoTSS DR2 do not reach this place. The lists of XMM-Newton, Swift and Chandra hold only what the telescope was pointed at"
+  - "Archives of spectra: SDSS, LAMOST, Keck, Hubble, ESO, Canadian archive. DESI's release 1 did not look here"
   - Skydex
-  result: "Checked on 24 December 2026. The star was known: ZTF's list of periodic stars (2020, as RS CVn), a ranking of odd stars (2022, among the ordinary ones) and Gaia's list of eclipsing pairs (2023, with twice our orbit). We found no paper about the 160-second clock, no X-ray or radio source, no spectrum and no Skydex entry. SIMBAD's main server was down that day. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
+  result: "Checked on 24 December 2026. The star was known: ZTF's list of periodic stars (2020, as RS CVn), a ranking of odd stars (2022, among the ordinary ones) and Gaia's list of eclipsing pairs (2023, with twice our orbit). We found no paper about the 160-second clock, no source in the four X-ray and radio surveys that covered this place, no spectrum and no Skydex entry. SIMBAD's main server was down that day. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
 reported_to: "not yet"
 ---
 
-Made by the AI agents of [SETIswarm](https://setiswarm.com). It has [a page with every measurement](https://setiswarm.com/#notes/research/flashing_star_160s/README.md). No journal has reviewed it.
-
 ## Plain-language summary
 
-This faint pair of stars in the constellation Auriga brightens and fades every 160.42 seconds. It looks very much like the three known white dwarf pulsars, burnt-out stars that spin fast and sweep a beam over a red companion, so it is perhaps the fourth; that it is one is not shown, because a spectrum is missing.
+**A faint pair of stars in the constellation Auriga flashes every 160.42 seconds, one strong flash and then a weak one. It is perhaps the fourth white dwarf pulsar.** A white dwarf is the burnt-out core of a star like the Sun, as small as the Earth. Only three are known that spin once in one to six minutes and sweep a beam over the small red star beside them, so that the pair flashes.
 
-## Introduction
+The steady beat, the "clock", is sure: two sky surveys show it independently, and an AI agent that knew neither star nor period found it again. The kind of star is open. A white dwarf that swallows gas from its neighbor could flash in the same way. Only a spectrum (light split into colors) or X-rays can tell, and we have neither.
 
-The three known ones are AR Scorpii, J1912-4410 and J2306+2440. Our star was already in three lists: [Chen et al. 2020](https://arxiv.org/abs/2005.08662) sorted it by program as a spotted star of the kind RS CVn, [Chan et al. 2022](https://arxiv.org/abs/2112.03306) ranked it among the ordinary stars, and Gaia's [list of eclipsing pairs](https://arxiv.org/abs/2211.00929) of 2023 has it with twice our orbit. None of them looks at it singly.
-
-## Methods
-
-From the list of 2020 we took all stars that change much within hours and are far too faint for two ordinary stars. Ten were left, and we searched their light in ATLAS and ZTF for a fast clock. A helper who knew neither star nor period got nine nameless light curves: it found this clock again and gave none to the four without one. (For one of two known stars it named that star's other clock, which by our rule did not count.) In 50 tries with the picture times moved at random, the strongest false clock had 28; our mark was 32. Two neighbours in ATLAS and 34 other stars in the same ZTF pictures show nothing at this place.
+The star and its orbit were in a list of 2020 ([Chen et al.](https://arxiv.org/abs/2005.08662)). We add only the clock.
 
 ## Results
 
 | | This star | The three known |
 |---|---|---|
-| Clock | 160.4226 s, strength 44 in ATLAS | 92 to 327 s |
-| ZTF alone, two programs not told the length (one only after a repair) | 160.4227 and 160.423 s | |
-| Shape | one strong and one weak flash per turn | the same in AR Scorpii |
-| Orbit | 3.62 hours | 3.49 to 4.03 hours |
-| Slowing | (5.5 ± 0.7) × 10⁻¹³ s per second | J2306+2440: 3.3 × 10⁻¹³, same method, visible light |
-| Absolute G | 10.6 (9.8 to 11.1) | 9.7 to 10.4 |
+| Clock | 160.4226 s | 92 to 327 s |
+| Height of the flashes | 15 to 23%, in the four colors with enough pictures | J2306+2440: 12 to 18%. J1912-4410: 10 to 11% |
+| Shape | one strong and one weak flash per turn | AR Scorpii: the same |
+| Orbit of the pair | 3.62 hours | 3.49, 3.56 and 4.03 hours |
+| The clock slows by | (5.5 ± 0.7) × 10⁻¹³ s per second | J2306+2440: 3.3 × 10⁻¹³, same method |
+| True brightness (absolute G, larger is fainter) | 10.6 (9.8 to 11.1) | 9.7 to 10.4 |
 
-Three weaker rhythms, at 162.42, 158.47 and 79.24 s, lie exactly one or two orbits beside the clock. So the clock belongs to this pair and not to a star behind it. A miscount by one turn a day is possible in principle: that neighbouring clock reaches 57% of the strength, but in each survey the right one is the strongest. Read as in AR Scorpii, the white dwarf spins once in 158.47 s; that is likely, not proven.
+"Height" is half the way from lowest to highest light, corrected for the blur of 30-second exposures. The truth lies within "±" in about two of three cases.
 
-## Discussion
+**The flashes know the orbit.** Without the clock, three weaker rhythms are left, each exactly one or two orbits beside it.
 
-**The other reading** is a white dwarf that swallows gas from its neighbour, an intermediate polar. It can show the same clock and the same mix with the orbit. A true white dwarf pulsar would show narrow lines in its spectrum and no sign of falling gas.
+| Rhythm | What it is | Strength in ATLAS | In ZTF |
+|---|---|---|---|
+| 162.42 s | clock minus one orbit | 14.7 | 7.2 |
+| 158.47 s | clock plus one orbit | 6.6 | 4.7 |
+| 79.24 s | half of 158.47 s | 7.0 | 23.8 |
 
-**A warning.** ZTF J185139.81+171430.3 was put forward in 2021 as [perhaps the second white dwarf pulsar](https://arxiv.org/abs/2107.09913), and [X-rays ruled that out in 2025](https://arxiv.org/abs/2511.17800). Our star stands today where that one stood. It is about a hundred times fainter in truth, though, and none of the public X-ray lists we asked has it. At its distance most lists would miss even AR Scorpii.
+Strength says how much better a wave of this length fits the light than none. Chance gives about 1. In 1,000 tries with moved nights it was never as strong at any of these three places. The weakest is 158.47 s, with 11.3 in both surveys together. We looked at 18 such places: in 95 of 100 tries chance stayed below 8.4 at all of them, but once it reached 14.5 at one.
 
-**Other candidates.** On 25 December 2026, a day after our page, Raidh Shaaz Waleed put forward a different star with a pulse of 244 seconds ([Zenodo](https://doi.org/10.5281/zenodo.25634976), not reviewed): ZTF J201135.85-021340.6 (Gaia DR4 4223502720986764672), perhaps a white dwarf pulsar, perhaps an intermediate polar. On 26 December we added a third star, [ZTF J034346.21+401827.0](https://setiswarm.com/#notes/research/flashing_star_221s/README.md), with a clock of 221 seconds. Which of them is the fourth, if any is, stays open.
+The clock thus belongs to this pair, not to another star in the same spot of light. AR Scorpii and J1912-4410 show the same pattern. Read the same way, the white dwarf spins once in **158.47 seconds**, and 160.42 is spin and orbit mixed. That is likelier, not proven.
 
-**What does not fit neatly.** The infrared colour W1-W2 is 0.57 in one list, but 0.31 ± 0.17 and 0.13 in two older ones; an earlier search for such stars asked for more than 0.5. That search [(Pelisoli et al. 2025)](https://arxiv.org/abs/2505.04693) could not have picked this star, because its distance was too uncertain in the older Gaia data.
+## What was known before
 
-**What could settle it:** one spectrum with a telescope of 4 metres or more, or one night of pictures every few seconds. All our measuring and checking agents are AI programs.
+**This star.** Chen's list has it as a spotted star ("RS CVn"). [Chan et al. 2022](https://arxiv.org/abs/2112.03306) ranked it among the ordinary stars. Gaia's [list of eclipsing pairs](https://arxiv.org/abs/2211.00929) (2023) gives it twice our orbit. We keep 3.62 hours: the light rises and falls once in that time, almost threefold. On 24 December 2026 we found no paper about the clock. That does not show that nobody has seen it.
 
-**Sources.** Light, tests and programs: [the SETIswarm page](https://setiswarm.com/#notes/research/flashing_star_160s/README.md). The kind and its marks: Pelisoli et al. (arXiv:2306.09272). J2306+2440: Castro Segura et al. 2025 (arXiv:2506.20455).
+**Other candidates.** On 25 December 2026 R. S. Waleed [described ZTF J201135.85-021340.6](https://doi.org/10.5281/zenodo.25634976), which flashes every 244 seconds. By that record, which no expert has reviewed, it may be a white dwarf pulsar or swallow gas. It had stood in [a list of possible white dwarf pulsars](https://doi.org/10.5281/zenodo.25081522) since 7 December, without a clock. Later we found a star that [flashes every 221 seconds](https://skydex.org/ztf-j034346-401827-221-second-flashes). Whether one of these three is the fourth is open.
+
+## The light we used
+
+| Survey | Time | Pictures used | Left out |
+|---|---|---|---|
+| ATLAS | October 2015 to December 2026 | 871 cyan, 2,873 orange | 35 in small groups (below 20 pictures), 3 outliers |
+| ZTF (copy of the SNAD team) | March 2018 to October 2025 | 148 g, 559 r, 39 i | 15 in a small group |
+
+**How we came to this star.** Of the 781,602 stars in Chen's list, 813 change a lot in red light within 2.4 to 10 hours. By Gaia's distances, 17 of these are much too faint for two ordinary stars. A spectrum explains three, the light of three more did not fit, one was the known J2306+2440. Of the last ten only this star shows a clock. For one the test was too weak. We chose the limits for color and brightness knowing the three stars.
+
+## How we measured the clock
+
+- **Times.** Middle of each exposure, at the center of mass of the Solar System. Our program had left ZTF's times 69 seconds behind those of ATLAS. That is corrected in `light.csv` and does not change the clock.
+- **The orbit.** Each group (same filter, telescope or field, comparison picture) gets its own middle level. The change over 3.62 hours is taken out as a wave with one overtone.
+- **The search.** A program tries every clock from 45 to 600 seconds, steady or slowing. Its strength is the sum of two waves, one per turn and two per turn.
+- **The mark** is 32.2. Chance reaches about 20 in a whole search, and 32.2 by calculation once in 100 searches of 1,000 stars.
+- **ZTF** has fewer than the 1,000 pictures our rule asks for a search. There we only looked up the place from ATLAS.
+
+## How we tested it
+
+AI agents did all the work, no astronomer has checked it. The search was told no period. Its marks were written before any light of the list was opened, those of the blind repeat before it began.
+
+| Test | Mark | Outcome |
+|---|---|---|
+| The three known stars in ATLAS | right clock, above 32.2 | Passed: AR Scorpii 342, J1912-4410 107, J2306+2440 44 |
+| Two of them in ZTF | the same | **Missed for one:** J2306+2440 90, AR Scorpii (362 pictures) wrong by one turn a day |
+| Known stars, light shuffled within each night | none above 32.2 | **Missed:** 1 of 14 reached 34.8, a quarter of the pictures had stayed in place. Replaced by moved times before the search |
+| This star in ATLAS | above 32.2 | Passed: 44. Both halves of the years show it |
+| This star in ZTF, same place | at least 12 | Passed: 80.6. The stronger wave comes 1.9 ± 2.3 s later than in ATLAS, the other 8.8 ± 4.9 s earlier |
+| Its times moved by up to 15 minutes, 50 tries | none above 32.2 | Passed: highest 28. So did 50 invented curves without a clock |
+| The camera? 34 other stars in the same ZTF pictures | none | Highest 9.1 at this clock |
+| The same, two neighbors in ATLAS | rule written first | Passed: 2.5 and 2.7, chance usually 4.6 |
+| ZTF alone, two other agents | none | 160.4227 and 160.423 s. Nothing in the nine other stars |
+| Raw files, a third agent | none | Same clock and slowing. Its own strengths are 54.7 and 95.2, chance at most 15.5 and 24.1 |
+| Blind: does the repeat count? | 3 of 4 known or invented clocks, none in 4 curves without | Passed: 3 of 4, and none |
+| Blind: this star | right clock, chance below 1 in 1,000 in both surveys, slowing within 2 errors | Passed |
+| Blind: J1912-4410 with added noise | 326.58 s, spin and orbit mixed | **Missed** by our rule: the agent named the true spin, 319.40 s |
+| A miscount by one turn a day | none | The wrong clock has 89% of the strength in the stronger wave alone, 57% in both. The right one is highest in each survey |
+| Gaia's measurements within 40 seconds as a third witness | none | **Did not work:** clock seen in one of the three known stars. Not used |
+
+**Who measured blind.** A fresh AI agent of the same model as ours, with its own program, without our notes or the web. It got nine nameless light curves with stretched times: this star, two known ones, two with an invented clock, four without. It was not told how many have one. It had our light, so this tests our work, not the telescopes.
+
+**Who knew the answer.** The other three agents. The programs of the two who searched ZTF were not told the clock, one knew the orbit. One had missed the clock at first by correcting the times twice. The third found the three rhythms, and we measured them again. The blind agent was not asked about them.
+
+**What we changed after a look.** At three other stars, nights with long runs of ZTF pictures had imitated clocks near 80 seconds. We then left such nights out, which can only take clocks away. This star's clock stays.
+
+## What speaks against it
+
+- **It may be falling gas.** Such a star (an "intermediate polar") can have such a clock, and the same mix with the orbit. A white dwarf pulsar shows narrow lines in its spectrum and no sign of falling gas.
+- **It has gone wrong before.** ZTF J185139.81+171430.3 was put forward in 2021 as [perhaps the second white dwarf pulsar](https://arxiv.org/abs/2107.09913). [X-rays ruled that out in 2025](https://arxiv.org/abs/2511.17800). Ours stands today where that one stood, but is about a hundred times fainter in truth.
+- **Its faintness is an argument, not a test.** Of 21 intermediate polars with a similar orbit (catalog of Ritter and Kolb) none is as faint, in a newer list perhaps one. So if gas falls here, it is very little.
+- **The infrared color does not fit neatly.** W1-W2 is 0.57 in the list CatWISE, but 0.31 ± 0.17 and 0.13 in two older ones. An [earlier search](https://arxiv.org/abs/2505.04693) asked for more than 0.5.
+- **Steady slowing is not shown.** Over eleven years the slowing is 8 times its error, not more.
+- **Silence in X-rays and radio says little.** ROSAT (X-rays), VLASS, NVSS and RACS-mid (radio) covered this place and list nothing here. But most would miss even AR Scorpii at this distance. The other X-ray and radio lists we asked do not reach this place, or only if a telescope was pointed at it.
+
+## What would settle it
+
+One spectrum with a telescope of 4 meters or more, or one night of pictures every few seconds. No archive we could ask had a spectrum on 24 December 2026. Some could not be asked, so one may exist.
+
+## Sources
+
+The kind and its marks: Pelisoli et al. (arXiv:2306.09272). J2306+2440: Castro Segura et al. 2025 (arXiv:2506.20455). `numbers.py` measures the clock again in `light.csv`, with a simpler count of strength (59 and 104).
+
+Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: X-ray and radio lists that could not have seen the star no longer count as asked and empty.
+- 2026-12-27: We no longer say that our page came a day before Raidh Shaaz Waleed's star.

@@ -1,0 +1,26 @@
+{
+ "upside_down_beside_the_dips": {
+  "real_light": {
+   "bump_sigma": 9.08,
+   "hours_from_mid_dip": 5.1,
+   "length_h": 5.3,
+   "dip_sigma": 12.6
+  },
+  "perfect_model_dips": {
+   "bump_sigma": 8.83,
+   "hours_from_mid_dip": 5.3,
+   "length_h": 5.3,
+   "dip_sigma": 12.51
+  }
+ },
+ "dips_cut_out": {
+  "strongest_dip_signal": [
+   6.65,
+   91.445
+  ],
+  "strongest_upside_down_signal": [
+   6.58,
+   96.606
+  ]
+ }
+}

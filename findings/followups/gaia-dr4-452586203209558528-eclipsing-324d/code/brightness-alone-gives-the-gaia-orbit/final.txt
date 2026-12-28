@@ -1,0 +1,46 @@
+all: chi2 1162.5 n 1451; near eclipses 210.2 of 296
+fit without ASAS-SN: P 323.8135 ASAS-SN nights near eclipses 151 no eclipse chi2 8000 forecast 147 depth scale 0.985 +- 0.011
+2015-09 nights 2 measured 0.420 +- 0.010 forecast 0.426 chi2 1.3
+2018-12 nights 4 measured 0.263 +- 0.010 forecast 0.268 chi2 1.6
+2019-11 nights 2 measured 0.233 +- 0.012 forecast 0.254 chi2 4.1
+2021-10 nights 17 measured 0.218 +- 0.005 forecast 0.228 chi2 23.2
+2024-01 nights 2 measured 0.435 +- 0.021 forecast 0.444 chi2 0.6
+2025-02 nights 3 measured 0.355 +- 0.014 forecast 0.368 chi2 1.2
+2026-01 nights 5 measured 0.284 +- 0.011 forecast 0.270 chi2 2.1
+2026-12 nights 6 measured 0.268 +- 0.010 forecast 0.246 chi2 11.3
+gain at the right time 7852; shifted by more than 12 d: best -1988 at 101.0
+steps 2800 acc 0.28 tau 54.0
+P            323.8188 +- 0.0070  95% 323.8053 323.8326
+tA           58891.3404 +- 0.0305  95% 58891.2788 58891.4005
+tB           58788.7019 +- 0.0297  95% 58788.6430 58788.7588
+e            0.2920 +- 0.0004  95% 0.2914 0.2929
+w_gaia_star  177.5669 +- 1.4242  95% 174.8518 180.3268
+r_small      0.0498 +- 0.0006  95% 0.0487 0.0509
+r_big        0.0802 +- 0.0006  95% 0.0789 0.0815
+k            1.6107 +- 0.0119  95% 1.5873 1.6331
+incl         88.6311 +- 0.0959  95% 88.4507 88.8252
+light_big_g  0.6422 +- 0.0032  95% 0.6357 0.6481
+light_big_r  0.6681 +- 0.0028  95% 0.6628 0.6737
+surf_g       0.6920 +- 0.0084  95% 0.6754 0.7079
+surf_r       0.7762 +- 0.0115  95% 0.7537 0.7983
+tA 7 2026-04-28 01:43 +- 0.04 d
+tA 8 2027-03-17 21:22 +- 0.04 d
+tA 9 2028-02-04 17:01 +- 0.05 d
+tA 10 2028-12-24 12:40 +- 0.05 d
+tB 8 2026-12-05 06:02 +- 0.05 d
+tB 9 2027-10-25 01:41 +- 0.06 d
+tB 10 2028-09-12 21:20 +- 0.07 d
+tB 11 2029-08-02 16:59 +- 0.07 d
+Gaia forecast big star hidden = B off by -1.8 +- 8.3 d
+Gaia forecast small star hidden = A off by 2.9 +- 8.6 d
+total mass 1.6 a 232.1 radii 18.6 11.6 K for equal masses 19.0 km/s (Gaia 17.4 +- 0.9)
+total mass 2.0 a 250.0 radii 20.0 12.4 K for equal masses 20.4 km/s (Gaia 17.4 +- 0.9)
+total mass 2.4 a 265.7 radii 21.3 13.2 K for equal masses 21.7 km/s (Gaia 17.4 +- 0.9)
+A length       12.825 +- 0.119
+A total part   2.079 +- 0.177
+B length       12.509 +- 0.136
+B ring part    2.085 +- 0.160
+A depth g      0.481 +- 0.005
+B depth g      0.393 +- 0.004
+A depth r      0.438 +- 0.005
+B depth r      0.387 +- 0.005

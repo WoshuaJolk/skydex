@@ -1,0 +1,15 @@
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+from concurrent.futures import ThreadPoolExecutor as T
+ids='1806963939117958912 1848188096066245120 3071653034054312064 5413423616507348864 1589845095951299712 1293959713688877952 5051423534905988480 6221337682482337408 5468674518174169984 2054513381467711232 3535717137922819072 6108504974611129088'.split()
+w='('+','.join(ids)+')'
+J=[('nss.csv',f'select * from gaiadr4.nss_two_body_orbit where source_id in {w}'),('mass.csv',f'select * from gaiadr4.nss_masses where source_id in {w}'),('acc.csv',f'select * from gaiadr4.nss_acceleration_astro where source_id in {w}'),
+('src.csv',f'select source_id,parallax,parallax_error,tentative_parallax_bias,phot_g_mean_mag,bp_rp,ruwe,radial_velocity,teff,logg,mh,ag,l,b from gaiadr4.gaia_source where source_id in {w}'),
+('tm.csv',f'select b.source_id,t.j_m,t.h_m,t.ks_m from gaiadr3.tmass_psc_xsc_best_neighbour b join gaiadr1.tmass_original_valid t on t.designation=b.original_ext_source_id where b.source_id in {w}')]
+with T(5) as p:list(p.map(lambda x:q(x[1],out=x[0],n=2,wait=80),J))
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+from concurrent.futures import ThreadPoolExecutor as T
+C="g.source_id,g.ra,g.dec,g.b,g.pmra,g.pmdec,g.parallax,g.parallax_error,g.phot_g_mean_mag as gm,g.bp_rp,g.ruwe,a.teff_gspspec as teff,a.logg_gspspec as logg,a.mh_gspspec as mh"
+f=lambda k:q(f"select top 130 {C} from (select * from gaiadr3.gaia_source where phot_g_mean_mag between 8.5 and 10.6 and random_index between {k}00000000 and {k+1}00000000) g join gaiadr3.astrophysical_parameters a on a.source_id=g.source_id where abs(g.b)>35 and g.bp_rp between 1.05 and 1.45 and g.ruwe<1.2 and a.teff_gspspec between 4300 and 5200 and a.logg_gspspec between 1.7 and 3.2 and a.mh_gspspec between -0.8 and 0.5",out=f'gb{k}.csv',n=1,wait=90)
+with T(5) as p:list(p.map(f,range(10,15)))

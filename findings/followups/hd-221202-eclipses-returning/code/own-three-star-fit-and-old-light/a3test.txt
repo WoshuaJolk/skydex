@@ -1,0 +1,4 @@
+m2 AB n=1033 scatter 0.0119 images in forecast dips>2%: 18; size 0.84+-0.07, gain 62.5; constant-depth rival size 0.59+-0.06 gain 42.2; moved clocks size sd 0.10, best gain 7.3; 6 images where only the rival dips: mean 0.45% vs rival 4.0%
+m1 AB n=980 scatter 0.0252 images in forecast dips>2%: 17; size 0.79+-0.12, gain 20.9; constant-depth rival size 0.55+-0.09 gain 17.9; moved clocks size sd 0.17, best gain 3.9; 5 images where only the rival dips: mean 0.20% vs rival 4.3%
+m3 AB n=997 scatter 0.0163 images in forecast dips>2%: 17; size 0.87+-0.09, gain 47.6; constant-depth rival size 0.60+-0.07 gain 34.3; moved clocks size sd 0.12, best gain 6.3; 5 images where only the rival dips: mean 0.40% vs rival 4.3%
+m2 A n=867 scatter 0.0119 images in forecast dips>2%: 14; size 0.88+-0.06, gain 64.9; constant-depth rival size 0.67+-0.05 gain 50.7; moved clocks size sd 0.09, best gain 7.4; 5 images where only the rival dips: mean 0.70% vs rival 3.8%

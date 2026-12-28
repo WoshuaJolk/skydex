@@ -1,0 +1,6 @@
+id,ra_deg,dec_deg,position,period_min,n,span_days,power,first,last,phase_shift,pp_mmag,assessment,note,reference
+6077086013230609152,184.76068,-53.74577,approximate,15.11764028,140,,0.5797,,,,,comparison only,Previous period or search peak. No priority claim.,https://skydex.org/nine-white-dwarfs-minute-periods-hendrik
+5035191303009834368,22.99816486,-28.83710956,catalogue,22.4139676508,102,1917.58,0.57834,0.33299,0.81267,0.0281,45.87,comparison only,Previous period or search peak. No priority claim.,https://skydex.org/nine-white-dwarfs-minute-periods-hendrik
+5329953843389830656,131.69396,-45.78597,,4.41243661,92,1891.86,0.77451,,,,,comparison only,Previous period or search peak. No priority claim.,https://skydex.org/nine-white-dwarfs-minute-periods-hendrik
+4968502108854445568,32.93651695,-34.99237334,catalogue,4.413957,160,1952.16,0.63219,0.64138,0.65871,0.0542,49.6,comparison only,Previous period or search peak. No priority claim.,https://skydex.org/nine-white-dwarfs-minute-periods-hendrik
+1757592499761058816,313.90018646,11.47286393,catalogue,83.418666,91,1864.19,0.81992,0.78039,0.87919,0.0043,125.51,comparison only,Previous period or search peak. No priority claim.,https://doi.org/10.5281/zenodo.25626130

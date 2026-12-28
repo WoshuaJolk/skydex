@@ -1,0 +1,36 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programs 2014A-0283 (VR, 300 s, 2014 April 30,
+! line May 1 and 4), 2014B-0375 (VR, 150 s, 2015 January 30) and 2015A-0610 (VR, 300 s, 2015
+! line April 25 and 26), NOIRLab Community Pipeline calibrated images (public; from the NOIRLab
+! line Astro Data Lab).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image header plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD (r for VR).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0296|CCD|W84|2014-04-30T02:08:41.0Z|211.179195|-16.137865|0.07|0.07|Gaia3|24.19|0.12|VR|PS1_DR1|300|0.96||DECam exp 308157 CCD N11; VR 300s; S/N 9.0
+DSO0296|CCD|W84|2014-05-01T00:11:11.2Z|211.162533|-16.132298|0.13|0.13|Gaia3|24.22|0.18|VR|PS1_DR1|300|0.79||DECam exp 308372 CCD N11; VR 300s; S/N 6.2
+DSO0296|CCD|W84|2014-05-01T01:00:40.2Z|211.161916|-16.132045|0.09|0.09|Gaia3|24.23|0.14|VR|PS1_DR1|300|0.89||DECam exp 308381 CCD N11; VR 300s; S/N 7.7
+DSO0296|CCD|W84|2014-05-01T01:50:51.7Z|211.161246|-16.131879|0.08|0.08|Gaia3|24.06|0.13|VR|PS1_DR1|300|0.95||DECam exp 308390 CCD N11; VR 300s; S/N 8.9
+DSO0296|CCD|W84|2014-05-04T00:34:38.7Z|211.107987|-16.113963|0.14|0.14|Gaia3|24.25|0.19|VR|PS1_DR1|300|0.75||DECam exp 309802 CCD N11; VR 300s; S/N 5.6
+DSO0296|CCD|W84|2014-05-04T01:26:41.2Z|211.107300|-16.113708|0.09|0.09|Gaia3|24.25|0.15|VR|PS1_DR1|300|0.88||DECam exp 309812 CCD N11; VR 300s; S/N 7.5
+DSO0296|CCD|W84|2015-01-30T07:18:29.7Z|213.291280|-16.885838|0.08|0.08|Gaia3|24.30|0.16|VR|PS1_DR1|150|0.84||DECam exp 404581 CCD S7; VR 150s; S/N 6.9
+DSO0296|CCD|W84|2015-04-25T03:43:12.6Z|212.340968|-16.664652|0.11|0.11|Gaia3|24.32|0.17|VR|PS1_DR1|300|0.81||DECam exp 437227 CCD S3; VR 300s; S/N 6.5
+DSO0296|CCD|W84|2015-04-25T04:32:49.8Z|212.340231|-16.664471|0.09|0.09|Gaia3|24.30|0.15|VR|PS1_DR1|300|0.87||DECam exp 437236 CCD S3; VR 300s; S/N 7.4
+DSO0296|CCD|W84|2015-04-25T05:22:20.8Z|212.339581|-16.664309|0.08|0.08|Gaia3|24.14|0.13|VR|PS1_DR1|300|0.92||DECam exp 437245 CCD S3; VR 300s; S/N 8.3
+DSO0296|CCD|W84|2015-04-26T05:16:11.1Z|212.321287|-16.658421|0.13|0.13|Gaia3|24.16|0.19|VR|PS1_DR1|300|0.75||DECam exp 437499 CCD S3; VR 300s; S/N 5.6
+DSO0296|CCD|W84|2015-04-26T06:06:03.6Z|212.320759|-16.658191|0.12|0.12|Gaia3|23.81|0.14|VR|PS1_DR1|300|0.89||DECam exp 437508 CCD S3; VR 300s; S/N 7.8

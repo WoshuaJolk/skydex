@@ -1,0 +1,20 @@
+m2 0.60 chi2 119.22 (astrometry 92.6/55, speeds 26.7/31) P 11.3 e 0.09 tp 2023.1 i 31 offset 0.38  speed 2027.0 -36.1 2028.0 -36.7 sep 0 mas
+m2 0.90 chi2 98.57 (astrometry 73.6/55, speeds 25.0/31) P 16.9 e 0.05 tp 2014.8 i 36 offset 0.44  speed 2027.0 -30.9 2028.0 -31.4 sep 0 mas
+m2 1.20 chi2 89.59 (astrometry 64.8/55, speeds 24.8/31) P 22.2 e 0.11 tp 2038.1 i 41 offset 0.46  speed 2027.0 -29.5 2028.0 -29.2 sep 0 mas
+m2 1.50 chi2 84.76 (astrometry 60.1/55, speeds 24.6/31) P 27.8 e 0.17 tp 2016.1 i 46 offset 0.46  speed 2027.0 -29.2 2028.0 -28.6 sep 0 mas
+m2 1.75 chi2 82.21 (astrometry 57.7/55, speeds 24.5/31) P 32.8 e 0.22 tp 2016.2 i 49 offset 0.46  speed 2027.0 -29.1 2028.0 -28.5 sep 0 mas
+m2 2.00 chi2 80.42 (astrometry 56.0/55, speeds 24.4/31) P 38.0 e 0.26 tp 2016.3 i 52 offset 0.45  speed 2027.0 -29.1 2028.0 -28.4 sep 0 mas
+m2 2.40 chi2 78.48 (astrometry 54.2/55, speeds 24.3/31) P 47.4 e 0.32 tp 2016.3 i 55 offset 0.44  speed 2027.0 -29.0 2028.0 -28.4 sep 0 mas
+m2 2.80 chi2 77.20 (astrometry 53.1/55, speeds 24.1/31) P 58.6 e 0.38 tp 2016.4 i 58 offset 0.42  speed 2027.0 -29.1 2028.0 -28.4 sep 0 mas
+m2 3.30 chi2 76.14 (astrometry 52.2/55, speeds 24.0/31) P 76.5 e 0.46 tp 2016.4 i 62 offset 0.39  speed 2027.0 -29.1 2028.0 -28.4 sep 0 mas
+m2 4.00 chi2 75.21 (astrometry 51.4/55, speeds 23.8/31) P 115.1 e 0.56 tp 2016.4 i 65 offset 0.35  speed 2027.0 -29.2 2028.0 -28.5 sep 0 mas
+m2 5.00 chi2 74.47 (astrometry 50.9/55, speeds 23.6/31) P 251.7 e 0.73 tp 2016.5 i 69 offset 0.28  speed 2027.0 -29.3 2028.0 -28.7 sep 0 mas
+m2 6.50 chi2 73.95 (astrometry 50.6/55, speeds 23.3/31) P 1096.6 e 0.89 tp 2016.5 i 73 offset 0.21  speed 2027.0 -29.4 2028.0 -28.8 sep 0 mas
+m2 8.50 chi2 73.84 (astrometry 50.8/55, speeds 23.1/31) P 1096.6 e 0.88 tp 2016.4 i 76 offset 0.14  speed 2027.0 -29.2 2028.0 -28.5 sep 0 mas
+m2 10.50 chi2 74.05 (astrometry 51.0/55, speeds 23.1/31) P 1096.6 e 0.88 tp 2016.3 i 79 offset 0.07  speed 2027.0 -29.0 2028.0 -28.3 sep 0 mas
+m2 13.00 chi2 74.48 (astrometry 51.3/55, speeds 23.2/31) P 1096.6 e 0.87 tp 2016.2 i 81 offset -0.03  speed 2027.0 -28.9 2028.0 -28.2 sep 0 mas
+m2 17.00 chi2 75.31 (astrometry 51.6/55, speeds 23.7/31) P 1096.6 e 0.86 tp 2016.0 i 83 offset -0.16  speed 2027.0 -28.8 2028.0 -28.0 sep 0 mas
+m2 22.00 chi2 76.37 (astrometry 52.0/55, speeds 24.4/31) P 1096.6 e 0.86 tp 2015.9 i 84 offset -0.29  speed 2027.0 -28.8 2028.0 -27.9 sep 0 mas
+m2 30.00 chi2 77.91 (astrometry 52.4/55, speeds 25.5/31) P 1096.6 e 0.85 tp 2015.8 i 85 offset -0.46  speed 2027.0 -28.8 2028.0 -27.9 sep 0 mas
+m2 45.00 chi2 80.30 (astrometry 52.9/55, speeds 27.4/31) P 1096.6 e 0.84 tp 2015.6 i 86 offset -0.67  speed 2027.0 -28.7 2028.0 -27.8 sep 0 mas
+33

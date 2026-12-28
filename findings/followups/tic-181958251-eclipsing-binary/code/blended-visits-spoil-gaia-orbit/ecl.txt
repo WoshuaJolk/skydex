@@ -1,0 +1,17 @@
+aperture 1.6: 344 points, scatter 0.00052, eclipses 3 + 3
+  R2/R1 0.75 chi2 697 sum of radii 0.141 a = 1.90 Suns, R 1.08 0.81, tilt 84.45 deg, 1/sin3i 1.014, light share of star 2 0.318
+  R2/R1 0.80 chi2 562 sum of radii 0.142 a = 1.92 Suns, R 1.07 0.85, tilt 84.33 deg, 1/sin3i 1.015, light share of star 2 0.349
+  R2/R1 0.85 chi2 599 sum of radii 0.143 a = 1.93 Suns, R 1.04 0.89, tilt 84.28 deg, 1/sin3i 1.015, light share of star 2 0.382
+  R2/R1 0.90 chi2 528 sum of radii 0.143 a = 1.94 Suns, R 1.02 0.92, tilt 84.24 deg, 1/sin3i 1.015, light share of star 2 0.408
+  R2/R1 0.95 chi2 588 sum of radii 0.143 a = 1.94 Suns, R 0.99 0.94, tilt 84.23 deg, 1/sin3i 1.015, light share of star 2 0.435
+  R2/R1 1.00 chi2 585 sum of radii 0.143 a = 1.93 Suns, R 0.97 0.97, tilt 84.24 deg, 1/sin3i 1.015, light share of star 2 0.463
+  R2/R1 1.05 chi2 597 sum of radii 0.144 a = 1.94 Suns, R 0.95 0.99, tilt 84.20 deg, 1/sin3i 1.016, light share of star 2 0.490
+aperture 2.6: 344 points, scatter 0.00069, eclipses 3 + 3
+  R2/R1 0.75 chi2 684 sum of radii 0.141 a = 1.91 Suns, R 1.09 0.82, tilt 84.40 deg, 1/sin3i 1.014, light share of star 2 0.318
+  R2/R1 0.80 chi2 612 sum of radii 0.143 a = 1.92 Suns, R 1.07 0.86, tilt 84.31 deg, 1/sin3i 1.015, light share of star 2 0.349
+  R2/R1 0.85 chi2 653 sum of radii 0.143 a = 1.94 Suns, R 1.05 0.89, tilt 84.25 deg, 1/sin3i 1.015, light share of star 2 0.382
+  R2/R1 0.90 chi2 604 sum of radii 0.144 a = 1.94 Suns, R 1.02 0.92, tilt 84.20 deg, 1/sin3i 1.016, light share of star 2 0.408
+  R2/R1 0.95 chi2 619 sum of radii 0.144 a = 1.94 Suns, R 1.00 0.95, tilt 84.19 deg, 1/sin3i 1.016, light share of star 2 0.435
+  R2/R1 1.00 chi2 644 sum of radii 0.143 a = 1.94 Suns, R 0.97 0.97, tilt 84.21 deg, 1/sin3i 1.015, light share of star 2 0.463
+  R2/R1 1.05 chi2 648 sum of radii 0.144 a = 1.95 Suns, R 0.95 1.00, tilt 84.17 deg, 1/sin3i 1.016, light share of star 2 0.490
+absolute G 3.97 (no dust); Sun 4.67 -> total light 1.91 Suns

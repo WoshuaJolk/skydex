@@ -1,0 +1,21 @@
+method,band,year,loss_mag,error,pictures
+weighted aperture,g,2019,0.154,0.021,30
+weighted aperture,g,2020,0.29,0.023,18
+weighted aperture,g,2021,0.455,0.023,26
+weighted aperture,g,2022,0.629,0.025,31
+weighted aperture,g,2023,0.735,0.026,29
+weighted aperture,g,2024,0.866,0.037,20
+weighted aperture,g,2025,1.015,0.056,19
+weighted aperture,g,2026,0.972,0.031,39
+weighted aperture,r,2019,0.114,0.011,39
+weighted aperture,r,2020,0.22,0.011,40
+weighted aperture,r,2021,0.387,0.013,38
+weighted aperture,r,2022,0.502,0.011,39
+weighted aperture,r,2023,0.621,0.012,41
+weighted aperture,r,2024,0.759,0.016,30
+weighted aperture,r,2025,0.858,0.011,49
+weighted aperture,r,2026,0.839,0.012,59
+"profile fit, one star at a time",g,2025,1.073,0.05,13
+"profile fit, one star at a time",g,2026,1.077,0.041,14
+"profile fit, one star at a time",r,2025,0.852,0.012,26
+"profile fit, one star at a time",r,2026,0.825,0.015,19

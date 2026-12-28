@@ -94,15 +94,15 @@ def static(path):
     rows, p = 30, 7.9; i = np.arange(n); x = 44 + p * (i // rows); y = 172 + p * (i % rows)
     c = np.where(i < nk, BLUE, np.where(i < nk + nu, AQUA, np.where(i < nk + nu + no, ORANGE, "#2b313d")))
     ax.scatter(x, y, s=20, c=c, linewidths=0)
-    for a, col, t in ((44, BLUE, f"{nk} on UTC, from Kepler files\nmade before the 2013 repair"), (400, AQUA, f"{nu} on UTC, nearly always said in the\npaper but missing in the archive’s label"), (800, ORANGE, f"{no} wrong for other reasons,\nby a minute to six years")):
+    for a, col, t in ((44, BLUE, f"{nk} on UTC, from Kepler files\nmade before the 2013 repair"), (400, AQUA, f"{nu} from papers that say UTC or name no\nclock ({R['on_mixed_clocks']} on UTC only in part)"), (800, ORANGE, f"{no} wrong for other reasons,\nby a minute to six years")):
         ax.plot([a + 2, a + 2], [104, 141], color=col, lw=4, solid_capstyle="round"); ax.text(a + 16, 122, t, fontsize=12.5, va="center", linespacing=1.35)
-    ax.text(W - 40, 172 + rows * p + 14, f"{n - nk - nu - no:,} others: no such error found, many are listed too roughly to test", fontsize=11.5, color=MUTE, ha="right", va="center")
+    ax.text(W - 40, 172 + rows * p + 14, f"{n - nk - nu - no:,} others: no such error found, many too roughly listed to test. {R['not_settled']} of the blue and green dots are likely, not settled", fontsize=11.5, color=MUTE, ha="right", va="center")
     # lower panel
     top, y0 = 480, 560
     ax.text(40, top, "How late the real transits come", fontsize=17, weight="bold", va="center")
     ax.text(40, top + 28, "Average delay after the listed time, in seconds, from light curves and independent transit times", fontsize=11.8, color=MUTE, va="center")
     X = lambda s: 470 + 6.3 * s; K = R["kepler_check_s"]; u = R["utc_papers_check_s"]
-    L = [("Rowe et al. 2014", K["Rowe et al. 2014"], BLUE), ("Marcy et al. 2014", K["Marcy et al. 2014"], BLUE), ("Kepler’s own tables, new minus old", R["kepler_tables_step_s"], BLUE), ("papers that say UTC", [-u[0], u[1], u[2]], AQUA), ("Morton et al. 2016, for comparison", K["Morton et al. 2016"], LIGHT)]
+    L = [("Rowe et al. 2014", K["Rowe et al. 2014"], BLUE), ("Marcy et al. 2014", K["Marcy et al. 2014"], BLUE), ("Kepler’s own tables, new minus old", R["kepler_tables_step_s"], BLUE), ("papers that say UTC (some mix clocks)", [-u[0], u[1], u[2]], AQUA), ("Morton et al. 2016, for comparison", K["Morton et al. 2016"], LIGHT)]
     yb = y0 + 66 * len(L) + 4
     ax.add_patch(plt.Rectangle((X(65.2), y0 - 6), X(69.2) - X(65.2), yb - y0 + 6, color="#5b6373", alpha=.45, lw=0))
     ax.plot([X(0), X(0)], [y0 - 6, yb], color="#7a8191", lw=1.3)

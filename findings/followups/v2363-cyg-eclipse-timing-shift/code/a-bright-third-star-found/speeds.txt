@@ -1,0 +1,4 @@
+Gaia speeds poly 0 chi2 58.4 [-5.48] [0.36]
+Gaia speeds poly 1 chi2 57.8 [-0.16 -6.19] [0.22 1.04]
+Gaia speeds poly 2 chi2 54.3 [0.33 2.92 0.09] [0.18 1.66 3.5 ]
+0.36 d swing in Gaia speeds [-5.48 -0.14  0.22] [0.36 0.52 0.51]

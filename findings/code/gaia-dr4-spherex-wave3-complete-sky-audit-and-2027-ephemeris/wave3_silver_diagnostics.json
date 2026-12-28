@@ -1,0 +1,299 @@
+{
+  "generated_utc": "2026-12-27T18:50:35Z",
+  "silver_targets": {
+    "5486406346493956096": {
+      "source_id": 5486406346493956096,
+      "ra_deg": 113.31938,
+      "dec_deg": -56.917042,
+      "phot_g_mean_mag": 16.573,
+      "m1_msun": 0.708,
+      "m2_epoch_med_msun": 2.015,
+      "m2_p05_combined": 1.552,
+      "m2_iso_p05": 1.443,
+      "sigma_jit_mas": 0.0672,
+      "delta_bic_ir": 2285.51,
+      "wave3_loto_max_dm2_frac": 0.27723988104197395,
+      "loto_anatomy": {
+        "n_transits": 72,
+        "n_folds": 20,
+        "p_ref_d": 79.855,
+        "e_ref": 0.018,
+        "m2_ref_msun": 2.0153,
+        "plx_cat_mas": 1.2855,
+        "max_abs_resid_sigma_all": 2.4,
+        "rms_resid_mas": 0.1565,
+        "max_dm2_frac_reproduced": 0.2823,
+        "n_folds_gt_20pct": 3,
+        "n_folds_gt_25pct": 2,
+        "worst_fold": {
+          "fold_idx": 2,
+          "n_dropped": 4,
+          "t_rel_min_d": -786.2,
+          "t_rel_max_d": -624.1,
+          "phase_min": 0.556,
+          "phase_max": 0.979,
+          "contains_periastron": true,
+          "max_abs_resid_sigma_in_fold": 2.2,
+          "p_drop_d": 79.918,
+          "e_drop": 0.091,
+          "plx_drop_mas": 1.2653,
+          "a0_drop_mas": 0.5365,
+          "m2_drop_msun": 2.5842,
+          "dp_frac": 0.00078,
+          "dm2_frac": 0.2823
+        },
+        "second_worst_fold": {
+          "fold_idx": 0,
+          "n_dropped": 4,
+          "t_rel_min_d": -942.2,
+          "t_rel_max_d": -882.8,
+          "phase_min": 0.348,
+          "phase_max": 0.945,
+          "contains_periastron": true,
+          "max_abs_resid_sigma_in_fold": 2.4,
+          "p_drop_d": 79.525,
+          "e_drop": 0.472,
+          "plx_drop_mas": 1.2749,
+          "a0_drop_mas": 0.5378,
+          "m2_drop_msun": 2.5744,
+          "dp_frac": 0.00414,
+          "dm2_frac": 0.2774
+        },
+        "third_worst_fold": {
+          "fold_idx": 6,
+          "n_dropped": 4,
+          "t_rel_min_d": -346.8,
+          "t_rel_max_d": -247.0,
+          "phase_min": 0.059,
+          "phase_max": 0.542,
+          "contains_periastron": true,
+          "max_abs_resid_sigma_in_fold": 1.68,
+          "p_drop_d": 79.93,
+          "e_drop": 0.15,
+          "plx_drop_mas": 1.2827,
+          "a0_drop_mas": 0.5286,
+          "m2_drop_msun": 2.4346,
+          "dp_frac": 0.00094,
+          "dm2_frac": 0.2081
+        },
+        "diagnosed_loto_cause": "PARALLAX_ORBIT_SCAN_LEVERAGE (fold #2 t=[-786.2,-624.1]d, plx_fit=1.265 vs cat=1.286 mas (1.6% shift), e_drop=0.091, max |z|=2.2 sigma)"
+      },
+      "neighbor_controls_15": {
+        "n_controls_fetched": 15,
+        "target_dchi2_vs_scan": 224.61,
+        "ctrl_median_dchi2": 11.82,
+        "ctrl_max_dchi2": 20.53,
+        "target_over_max_ctrl_ratio": 10.94,
+        "controls_pass_gt_2x_max": true,
+        "controls": [
+          {
+            "source_id": 5486155378666558848,
+            "dchi2_vs_scan": 20.53,
+            "n_transits": 80
+          },
+          {
+            "source_id": 5486389918242051328,
+            "dchi2_vs_scan": 15.57,
+            "n_transits": 75
+          },
+          {
+            "source_id": 5486194106389617152,
+            "dchi2_vs_scan": 15.24,
+            "n_transits": 81
+          },
+          {
+            "source_id": 5486187814259565696,
+            "dchi2_vs_scan": 15.05,
+            "n_transits": 73
+          },
+          {
+            "source_id": 5486213450922246528,
+            "dchi2_vs_scan": 14.94,
+            "n_transits": 75
+          }
+        ]
+      },
+      "optical_36arcsec_and_15arcsec_cone": {
+        "fov_arcsec": 36,
+        "cutouts": {
+          "PS1_i": {
+            "http_ok": true,
+            "in_footprint": false,
+            "std": 0.0
+          },
+          "DESI_DR10": {
+            "http_ok": true,
+            "in_footprint": false,
+            "std": 0.0
+          },
+          "DSS2_red": {
+            "http_ok": true,
+            "in_footprint": true,
+            "std": 38.01
+          }
+        },
+        "n_gaia_neighbors_15arcsec": 1,
+        "closest_neighbor_arcsec": 7.23,
+        "neighbors_15arcsec": [
+          {
+            "source_id": 5486406346492547072,
+            "sep_arcsec": 7.23,
+            "g_mag": 20.98,
+            "delta_g_mag": 4.4
+          }
+        ]
+      },
+      "pre_registered_status": "SILVER_WATCHLIST_LOCKED (25% LOTO gate preserved; 0 new Wave 3 GOLD)"
+    },
+    "441882251351598336": {
+      "source_id": 441882251351598336,
+      "ra_deg": 51.801474,
+      "dec_deg": 50.606031,
+      "phot_g_mean_mag": 17.772,
+      "m1_msun": 0.805,
+      "m2_epoch_med_msun": 1.86,
+      "m2_p05_combined": 1.498,
+      "m2_iso_p05": 1.492,
+      "sigma_jit_mas": 0.0184,
+      "delta_bic_ir": 1284.31,
+      "wave3_loto_max_dm2_frac": 0.2743942755325162,
+      "loto_anatomy": {
+        "n_transits": 69,
+        "n_folds": 20,
+        "p_ref_d": 1024.481,
+        "e_ref": 0.065,
+        "m2_ref_msun": 1.8596,
+        "plx_cat_mas": 1.0452,
+        "max_abs_resid_sigma_all": 2.16,
+        "rms_resid_mas": 0.2995,
+        "max_dm2_frac_reproduced": 0.3467,
+        "n_folds_gt_20pct": 2,
+        "n_folds_gt_25pct": 1,
+        "worst_fold": {
+          "fold_idx": 4,
+          "n_dropped": 4,
+          "t_rel_min_d": -384.5,
+          "t_rel_max_d": -259.2,
+          "phase_min": 0.289,
+          "phase_max": 0.411,
+          "contains_periastron": false,
+          "max_abs_resid_sigma_in_fold": 1.51,
+          "p_drop_d": 1032.319,
+          "e_drop": 0.173,
+          "plx_drop_mas": 0.9518,
+          "a0_drop_mas": 2.1458,
+          "m2_drop_msun": 2.5044,
+          "dp_frac": 0.00765,
+          "dm2_frac": 0.3467
+        },
+        "second_worst_fold": {
+          "fold_idx": 16,
+          "n_dropped": 3,
+          "t_rel_min_d": 808.1,
+          "t_rel_max_d": 847.6,
+          "phase_min": 0.453,
+          "phase_max": 0.491,
+          "contains_periastron": false,
+          "max_abs_resid_sigma_in_fold": 2.08,
+          "p_drop_d": 1026.503,
+          "e_drop": 0.059,
+          "plx_drop_mas": 0.9732,
+          "a0_drop_mas": 2.0916,
+          "m2_drop_msun": 2.2937,
+          "dp_frac": 0.00197,
+          "dm2_frac": 0.2334
+        },
+        "third_worst_fold": {
+          "fold_idx": 0,
+          "n_dropped": 4,
+          "t_rel_min_d": -652.2,
+          "t_rel_max_d": -602.9,
+          "phase_min": 0.027,
+          "phase_max": 0.076,
+          "contains_periastron": true,
+          "max_abs_resid_sigma_in_fold": 0.71,
+          "p_drop_d": 1021.064,
+          "e_drop": 0.051,
+          "plx_drop_mas": 0.9919,
+          "a0_drop_mas": 2.0946,
+          "m2_drop_msun": 2.2311,
+          "dp_frac": 0.00334,
+          "dm2_frac": 0.1997
+        },
+        "diagnosed_loto_cause": "PARALLAX_ORBIT_SCAN_LEVERAGE (fold #4 t=[-384.5,-259.2]d, plx_fit=0.952 vs cat=1.045 mas (8.9% shift), e_drop=0.173, max |z|=1.5 sigma)"
+      },
+      "neighbor_controls_15": {
+        "n_controls_fetched": 15,
+        "target_dchi2_vs_scan": 416.36,
+        "ctrl_median_dchi2": 3.74,
+        "ctrl_max_dchi2": 21.77,
+        "target_over_max_ctrl_ratio": 19.13,
+        "controls_pass_gt_2x_max": true,
+        "controls": [
+          {
+            "source_id": 441843768444940288,
+            "dchi2_vs_scan": 21.77,
+            "n_transits": 67
+          },
+          {
+            "source_id": 441867133066827136,
+            "dchi2_vs_scan": 12.09,
+            "n_transits": 72
+          },
+          {
+            "source_id": 441847646796061184,
+            "dchi2_vs_scan": 9.71,
+            "n_transits": 78
+          },
+          {
+            "source_id": 441833112625147264,
+            "dchi2_vs_scan": 8.79,
+            "n_transits": 74
+          },
+          {
+            "source_id": 441893280827907456,
+            "dchi2_vs_scan": 7.4,
+            "n_transits": 74
+          }
+        ]
+      },
+      "optical_36arcsec_and_15arcsec_cone": {
+        "fov_arcsec": 36,
+        "cutouts": {
+          "PS1_i": {
+            "http_ok": true,
+            "in_footprint": true,
+            "std": 35.4
+          },
+          "DESI_DR10": {
+            "http_ok": true,
+            "in_footprint": false,
+            "std": 0.0
+          },
+          "DSS2_red": {
+            "http_ok": true,
+            "in_footprint": true,
+            "std": 31.43
+          }
+        },
+        "n_gaia_neighbors_15arcsec": 2,
+        "closest_neighbor_arcsec": 8.74,
+        "neighbors_15arcsec": [
+          {
+            "source_id": 441882247051221248,
+            "sep_arcsec": 8.74,
+            "g_mag": 19.54,
+            "delta_g_mag": 1.77
+          },
+          {
+            "source_id": 441882247051217152,
+            "sep_arcsec": 14.71,
+            "g_mag": 19.38,
+            "delta_g_mag": 1.6
+          }
+        ]
+      },
+      "pre_registered_status": "SILVER_WATCHLIST_LOCKED (25% LOTO gate preserved; 0 new Wave 3 GOLD)"
+    }
+  }
+}

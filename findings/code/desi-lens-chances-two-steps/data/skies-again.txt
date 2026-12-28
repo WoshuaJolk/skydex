@@ -1,0 +1,29 @@
+Three invented skies again, by the reader of this study. Share of the matching galaxies that lies inside the ring.
+  start 101  ring 0.5  counted 0.56261 +- 0.00263 of 35655
+  start 101  ring 0.3  counted 0.39253 +- 0.00391 of 15614
+  start 101  ring 0.7  counted 0.99655 +- 0.00061 of 9268
+  start 102  ring 0.5  counted 0.56509 +- 0.00262 of 35752
+  start 102  ring 0.3  counted 0.38924 +- 0.00388 of 15823
+  start 102  ring 0.7  counted 0.99593 +- 0.00066 of 9335
+  start 103  ring 0.5  counted 0.56905 +- 0.00264 of 35315
+  start 103  ring 0.3  counted 0.39032 +- 0.00390 of 15659
+  start 103  ring 0.7  counted 0.99722 +- 0.00056 of 8978
+  start 104  ring 0.5  counted 0.56877 +- 0.00264 of 35292
+  start 104  ring 0.3  counted 0.37910 +- 0.00388 of 15666
+  start 104  ring 0.7  counted 0.99625 +- 0.00063 of 9330
+  start 105  ring 0.5  counted 0.56348 +- 0.00264 of 35359
+  start 105  ring 0.3  counted 0.39132 +- 0.00391 of 15550
+  start 105  ring 0.7  counted 0.99701 +- 0.00057 of 9351
+  start 106  ring 0.5  counted 0.56876 +- 0.00262 of 35597
+  start 106  ring 0.3  counted 0.38544 +- 0.00388 of 15774
+  start 106  ring 0.7  counted 0.99573 +- 0.00068 of 9142
+  start 107  ring 0.5  counted 0.56702 +- 0.00262 of 35805
+  start 107  ring 0.3  counted 0.38919 +- 0.00391 of 15527
+  start 107  ring 0.7  counted 0.99659 +- 0.00061 of 9094
+  start 108  ring 0.5  counted 0.56387 +- 0.00264 of 35226
+  start 108  ring 0.3  counted 0.38280 +- 0.00389 of 15606
+  start 108  ring 0.7  counted 0.99590 +- 0.00066 of 9261
+All eight together
+  ring 0.5  counted 0.56608 +- 0.00093 of 284001 | repaired formula 0.56695 (-0.9 counting errors)
+  ring 0.3  counted 0.38749 +- 0.00138 of 125219 | repaired formula 0.38610 (+1.0 counting errors)
+  ring 0.7  counted 0.99639 +- 0.00022 of 73759 | repaired formula 0.99604 (+1.6 counting errors)

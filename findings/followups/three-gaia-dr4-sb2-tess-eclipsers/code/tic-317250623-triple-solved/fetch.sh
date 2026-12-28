@@ -1,0 +1,1 @@
+mkdir -p tc; for s in 11 12 13 27 38 39 65 66 67 93 94; do ( for k in 1 2 3; do curl -sL -m 35 "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=122.992758&dec=-84.232323&y=11&x=11&units=px&sector=$s" -o tc/$s.zip && python3 -I -m zipfile -e tc/$s.zip tc/s$s 2>/dev/null && break; done ) & done; wait

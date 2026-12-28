@@ -1,0 +1,1 @@
+cone.csv: select source_id,ra,dec,pmra,pmdec,parallax,phot_g_mean_mag,bp_rp,ruwe from gaiadr3.gaia_source where 1=contains(point('ICRS',ra,dec),circle('ICRS',116.70148,-28.12136,0.43)) and phot_g_mean_mag<17.5

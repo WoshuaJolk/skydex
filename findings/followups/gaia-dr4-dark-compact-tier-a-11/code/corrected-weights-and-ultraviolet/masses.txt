@@ -1,0 +1,12 @@
+1806963939117958912 AstroSpectroSB1          plx 0.554 offset -0.049 m1 1.24 entry 2.12 | sky raw 2.28 (2.08 to 2.50), with offset 1.97 (1.81 to 2.14) | speeds 2.03 (1.88 to 2.18) | sky/speeds raw 1.071, offset 0.983 +- 0.040 | light of the companion / giant 0.011 +- 0.025
+1848188096066245120 OrbitalPoorlyConstrained plx 0.429 offset -0.055 m1 1.19 entry 2.04 | sky raw nan (nan to nan), with offset nan (nan to nan)
+3071653034054312064 AstroSpectroSB1          plx 0.527 offset -0.062 m1 1.17 entry 2.16 | sky raw 2.06 (1.94 to 2.20), with offset 1.71 (1.62 to 1.80) | speeds 2.03 (1.81 to 2.28) | sky/speeds raw 1.008, offset 0.902 +- 0.041 | light of the companion / giant 0.066 +- 0.031
+5413423616507348864 OrbitalPoorlyConstrained plx 1.522 offset -0.064 m1 0.85 entry 1.60 | sky raw nan (nan to nan), with offset nan (nan to nan)
+1589845095951299712 no Gaia orbit
+1293959713688877952 AstroSpectroSB1          plx 1.363 offset -0.057 m1 0.97 entry 1.80 | sky raw 1.77 (1.72 to 1.82), with offset 1.65 (1.61 to 1.69) | speeds 1.72 (1.64 to 1.81) | sky/speeds raw 1.017, offset 0.976 +- 0.019 | light of the companion / giant 0.016 +- 0.013
+5051423534905988480 OrbitalPoorlyConstrained plx 0.541 offset -0.063 m1 1.03 entry 1.94 | sky raw nan (nan to nan), with offset nan (nan to nan)
+6221337682482337408 OrbitalPoorlyConstrained plx 0.268 offset -0.062 m1 0.90 entry 2.37 | sky raw 2.37 (1.05 to 4.66), with offset 1.62 (0.77 to 2.96)
+5468674518174169984 Orbital                  plx 0.410 offset -0.061 m1 0.94 entry 1.95 | sky raw 2.12 (1.98 to 2.27), with offset 1.65 (1.56 to 1.75) | speeds 1.86 (1.71 to 2.02) | sky/speeds raw 1.074, offset 0.936 +- 0.033 | light of the companion / giant 0.045 +- 0.024
+2054513381467711232 Orbital                  plx 2.210 offset -0.052 m1 1.09 entry 1.45 | sky raw 1.52 (1.21 to 1.87), with offset 1.46 (1.17 to 1.80)
+3535717137922819072 AstroSpectroSB1          plx 3.801 offset -0.058 m1 1.03 entry 1.47 | sky raw 1.51 (1.41 to 1.60), with offset 1.47 (1.38 to 1.56) | speeds 1.43 (1.32 to 1.55) | sky/speeds raw 1.032, offset 1.017 +- 0.038 | light of the companion / giant -0.010 +- 0.022
+6108504974611129088 Orbital                  plx 0.212 offset -0.063 m1 0.92 entry 2.84 | sky raw 2.91 (2.30 to 3.82), with offset 1.77 (1.49 to 2.14)

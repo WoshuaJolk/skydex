@@ -1,10 +1,10 @@
 ---
 id: sx-phe-timing-orbits
-name: 'Forty pulsating stars whose beat runs early and late, one of them perhaps circling a close binary'
-short_description: The beat of 40 pulsating stars runs early and late by one to three minutes, as if each circled a companion
-claim: 'Timed with ZTF, the beat of 40 of 131 known short-period pulsating stars (SX Phoenicis and delta Scuti type) runs early and late by 64 to 204 seconds, repeating every 111 to about 840 days, as expected if each star circles a companion. Gaia DR4 times, not used to find them, show the same delays for the group, and above 3 sigma in 33 of the 40 stars. In ZTF J161109.33+554051.9 the companion seems to show its own light: a close binary with a 6.33-hour orbit, whose clock runs early when the pulsating star''s runs late, as in a triple star with an outer orbit of about 179 days. The orbits are inferred from timing alone; the public velocities are too few to test them.'
-claim_type: new candidate
-kind: pulsating stars with companions found by timing
+name: 'The beat of 40 of 131 short-period pulsating stars runs early and late by one to three minutes'
+short_description: The delays repeat every 111 to about 840 days in ZTF; Gaia, not used to find them, shows them clearly in 33 of the 40
+claim: 'Timed with ZTF, the beat of 40 of 131 known short-period pulsating stars (SX Phoenicis and delta Scuti type) runs early and late by 64 to 204 seconds, repeating every 111 to about 840 days, as expected if each star circles a companion. Gaia DR4 times, not used to find them, show the same delays for the group, and above 3 sigma in 33 of the 40 stars. 27 of the 40 pass a fixed rule, 15 of them among 88 stars drawn at random after the rule was set. The other 13 fail it only because their periods lie near one year; Gaia shows the delay above 3 sigma in 12 of them. In ZTF J161109.33+554051.9 a second variation, of 3.17 hours, repeats the 179-day delay of the pulsation at about the same size, but the opposite way. The orbits are inferred from timing alone; the public velocities are too few to test them. Finding companions this way is a standard method (Murphy et al. 2018), and Mathur (2026) used ZTF and Gaia together as clocks for 4,560 stars before us.'
+claim_type: 'measurement: timing of known pulsating stars'
+kind: pulsating stars with a repeating timing delay
 uat:
 - SX Phoenicis variable stars
 - Delta Scuti variable stars
@@ -75,10 +75,10 @@ summary_rows:
   dim: independent times, all 40 stars together
 - label: ZTF J161109.33+554051.9
   value: 197 ± 6 s and about 210 ± 40 s, opposite
-  dim: pulsating star and close binary, every 178.9 ± 0.2 days
-- label: Least mass of the other companions
+  dim: the pulsation and the 3.17-hour variation, every 178.9 ± 0.2 days
+- label: Least mass of the companions, if the delays are orbits
   value: 0.17 to 0.64 Suns, median 0.39
-  dim: if the pulsating star has 1.0 Sun (assumed)
+  dim: the other 39 stars, if each pulsating star has 1.0 Sun (assumed)
 - label: Speed to look for
   value: 3 to 24 km/s to each side
   dim: 'if the delays are round orbits; brightest star, ZTF J172345.41+090433.9 (G 15.0): 10 km/s'
@@ -145,7 +145,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Some stars swell and shrink about once an hour, almost as steadily as a clock. If one circles a companion, its beat arrives late when the star is farther away and early when it is nearer. We see such delays, of one to three minutes, in 40 of 131 stars. In one of them the companion seems to be visible too: a pair of stars circling each other every 6.3 hours, whose clock runs early when the pulsating star's runs late.
+Some stars swell and shrink about once an hour, almost as steadily as a clock. If one circles a companion, its beat arrives late when the star is farther away and early when it is nearer. We see such delays, of one to three minutes, in 40 of 131 stars. In one of them a second rhythm in the light runs early when the star's beat runs late. It may come from a close pair of stars that the pulsating star circles, but that is not proven.
 
 ## Methods
 We timed 131 known variables (beats of 49 to 72 minutes) in ZTF. The first 43 suggested a rule, fixed before 100 more were drawn at random; 88 of these could be timed. 12 of the 43 and 15 of the 88 pass. Another 13 fail only because their period is near one year; Gaia confirms them as a group.
@@ -173,3 +173,6 @@ We timed 131 known variables (beats of 49 to 72 minutes) in ZTF. The first 43 su
 
 ## Discussion
 Companions on such orbits are expected. Velocities showed one for the SX Phoenicis star CS 22966-043 (319 days), whose pulsation times need a light-travel correction of a few minutes (Preston & Landolt 1998, 1999), and for four of five candidate metal-poor field blue stragglers, closely related stars (302 to 840 days; Carney et al. 2005; see also Preston & Sneden 2000). Velocities averaged over a whole beat, at the two dates of largest speed, would test each orbit.
+
+## Corrections
+- 2026-12-27: The title and short description now state only the measured delays; the claim names companions as the expected cause, inferred from timing alone. A close binary around which one of the stars may circle is now named in the text only. The claim now says how many stars passed the rule and names earlier work. The measurements are unchanged.

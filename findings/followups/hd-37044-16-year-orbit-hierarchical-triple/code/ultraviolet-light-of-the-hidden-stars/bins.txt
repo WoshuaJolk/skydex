@@ -1,0 +1,23 @@
+origins {'nss_non_linear_spectro': 4, 'nss_two_body_orbit': 3, 'all_source_rvs': 624}
+model: n 284 diff -0.367 scatter 0.064 (-5.7 sig) controls as bright 0.102 | mh coeff 0.82 | 16/50/84% [-0.26 -0.02  0.06]
+metal-rich: UV-bright (excess > 0.2) 56, normal 203
+   Gaia orbit/trend speed solution: 0/56 = 0% vs 3/203 = 1%  p=1
+   speed scatter gof>4: 2/56 = 4% vs 4/203 = 2%  p=0.61
+   ruwe>1.25: 0/56 = 0% vs 1/203 = 0%  p=1
+   any: 2/56 = 4% vs 8/203 = 4%  p=1
+metal-rich: UV-bright (excess > 0.3) 38, normal 203
+   Gaia orbit/trend speed solution: 0/38 = 0% vs 3/203 = 1%  p=1
+   speed scatter gof>4: 0/38 = 0% vs 4/203 = 2%  p=1
+   ruwe>1.25: 0/38 = 0% vs 1/203 = 0%  p=1
+   any: 0/38 = 0% vs 8/203 = 4%  p=0.36
+all-metallicity sample with same model: target [-0.439] scatter 0.049
+all metallicities: UV-bright (excess > 0.2) 24, normal 336
+   Gaia orbit/trend speed solution: 0/24 = 0% vs 4/336 = 1%  p=1
+   speed scatter gof>4: 0/24 = 0% vs 2/336 = 1%  p=1
+   ruwe>1.25: 0/24 = 0% vs 3/336 = 1%  p=1
+   any: 0/24 = 0% vs 9/336 = 3%  p=1
+all metallicities: UV-bright (excess > 0.3) 16, normal 336
+   Gaia orbit/trend speed solution: 0/16 = 0% vs 4/336 = 1%  p=1
+   speed scatter gof>4: 0/16 = 0% vs 2/336 = 1%  p=1
+   ruwe>1.25: 0/16 = 0% vs 3/336 = 1%  p=1
+   any: 0/16 = 0% vs 9/336 = 3%  p=1

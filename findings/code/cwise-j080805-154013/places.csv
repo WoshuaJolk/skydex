@@ -1,0 +1,4 @@
+picture,year,east_arcsec,north_arcsec,error_arcsec
+VISTA J,2012.068,0.000,0.000,0.013
+DECam z,2019.066,-0.054,0.298,0.024
+DECam z,2019.066,-0.046,0.326,0.031

@@ -1,0 +1,25 @@
+source,axis,offset_mas,error_mas,companion_light_share
+Harvard,east,253.0,47.0,0.003
+Harvard,north,13.0,56.0,0.003
+Hamburg Schmidt 1962-69,east,122.4,108.1,0.003
+Hamburg Schmidt 1962-69,north,-42.6,71.5,0.003
+Hamburg Lippert <1940,east,367.4,226.3,0.003
+Hamburg Lippert <1940,north,-86.5,201.2,0.003
+Hamburg Lippert 1954,east,99.1,490.4,0.003
+Hamburg Lippert 1954,north,-258.4,510.2,0.003
+Hamburg AG 1929,east,123.9,91.3,0.003
+Hamburg AG 1929,north,32.0,86.1,0.003
+Hamburg AG 1956,east,117.3,189.0,0.003
+Hamburg AG 1956,north,-246.0,137.9,0.003
+Hamburg Schmidt 1985,east,323.3,165.5,0.003
+Hamburg Schmidt 1985,north,89.3,163.3,0.003
+AC2000.2,east,482.0,292.8,0.003
+AC2000.2,north,387.0,302.4,0.003
+FONAC,east,94.0,68.4,0.003
+FONAC,north,-19.0,69.6,0.003
+UCAC5,east,-38.2,19.2,0.009
+UCAC5,north,-20.5,25.2,0.009
+2MASS,east,2.0,75.6,0.05
+2MASS,north,-111.8,111.6,0.05
+URAT1,east,-12.8,8.4,0.01
+URAT1,north,2.3,7.2,0.01

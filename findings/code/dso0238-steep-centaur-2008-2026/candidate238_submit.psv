@@ -1,0 +1,59 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures (runs 08BP02 and 09BP01),
+! line Elixir-processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of EXPTIME).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0238|CCD|568|2008-10-26T06:45:14.3Z|14.090440|+41.839892|0.05|0.05|Gaia3|450|1.15||CFHT MegaPrime 1038341p ccd27; i 450s; S/N 14.1
+DSO0238|CCD|568|2008-10-26T06:53:36.4Z|14.090171|+41.839783|0.05|0.05|Gaia3|450|1.00||CFHT MegaPrime 1038342p ccd27; i 450s; S/N 10.0
+DSO0238|CCD|568|2008-10-26T07:01:54.3Z|14.089968|+41.839689|0.05|0.05|Gaia3|450|1.20||CFHT MegaPrime 1038343p ccd27; i 450s; S/N 16.0
+DSO0238|CCD|568|2009-09-21T08:33:34.4Z|18.993755|+43.371032|0.05|0.05|Gaia3|450|1.49||CFHT MegaPrime 1119093p ccd01; g 450s; S/N 31.2
+DSO0238|CCD|568|2009-09-21T08:41:53.9Z|18.993557|+43.371035|0.05|0.05|Gaia3|450|1.42||CFHT MegaPrime 1119094p ccd01; g 450s; S/N 26.3
+DSO0238|CCD|568|2009-09-21T10:08:36.6Z|18.991235|+43.371062|0.05|0.05|Gaia3|450|1.45||CFHT MegaPrime 1119102p ccd01; i 450s; S/N 27.9
+DSO0238|CCD|568|2009-09-21T10:16:55.5Z|18.991020|+43.371064|0.05|0.05|Gaia3|450|1.39||CFHT MegaPrime 1119103p ccd01; i 450s; S/N 24.3
+DSO0238|CCD|568|2009-09-21T10:25:13.8Z|18.990793|+43.371061|0.05|0.05|Gaia3|450|1.44||CFHT MegaPrime 1119104p ccd01; i 450s; S/N 27.7
+DSO0238|CCD|568|2009-09-22T09:56:56.6Z|18.953632|+43.370976|0.05|0.05|Gaia3|45|1.12||CFHT MegaPrime 1119414p ccd18; g 45s; S/N 13.3
+DSO0238|CCD|568|2009-09-22T11:01:00.2Z|18.951913|+43.370986|0.05|0.05|Gaia3|45|0.99||CFHT MegaPrime 1119451p ccd18; i 45s; S/N 9.7
+# observatory
+! mpcCode V00
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.3
+! detector CCD
+# comment
+! line Archival data: single exposures of the Catalina Sky Survey Bok NEO Survey (90Prime
+! line camera, Bok 2.3-m telescope, Kitt Peak, no filter); calibrated images of the NASA PDS
+! line Small Bodies Node.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (given in the image header).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0238|CCD|V00|2025-01-23T07:30:20.3Z|95.038202|+38.359910|0.28|0.28|Gaia3|30|0.66||Bok 90Prime V00_20250123_2A_N38074_01_0001; open 30s; S/N 4.5
+DSO0238|CCD|V00|2025-01-23T07:49:20.8Z|95.037575|+38.359718|0.19|0.19|Gaia3|30|0.87||Bok 90Prime V00_20250123_2A_N38074_01_0003; open 30s; S/N 7.4
+DSO0238|CCD|V00|2025-01-23T07:57:26.1Z|95.037319|+38.359684|0.21|0.21|Gaia3|30|0.84||Bok 90Prime V00_20250123_2A_N38074_01_0004; open 30s; S/N 6.9
+DSO0238|CCD|V00|2026-12-07T09:22:13.2Z|108.522263|+32.500448|0.14|0.14|Gaia3|30|1.01||Bok 90Prime V00_20261207_2A_N32091_01_0001; open 30s; S/N 10.3
+DSO0238|CCD|V00|2026-12-07T09:30:15.5Z|108.522035|+32.500455|0.20|0.20|Gaia3|30|0.76||Bok 90Prime V00_20261207_2A_N32091_01_0002; open 30s; S/N 5.8
+DSO0238|CCD|V00|2026-12-07T09:38:17.6Z|108.521767|+32.500461|0.14|0.14|Gaia3|30|1.01||Bok 90Prime V00_20261207_2A_N32091_01_0003; open 30s; S/N 10.3
+DSO0238|CCD|V00|2026-12-07T09:46:33.3Z|108.521562|+32.500535|0.15|0.15|Gaia3|30|0.96||Bok 90Prime V00_20261207_2A_N32091_01_0004; open 30s; S/N 9.2

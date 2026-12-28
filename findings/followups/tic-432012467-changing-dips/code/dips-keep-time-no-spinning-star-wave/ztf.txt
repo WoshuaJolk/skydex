@@ -1,0 +1,15 @@
+                             size     median       std
+filtercode oid                                        
+zg         465111300003631    358  14.320018  0.016336
+           1511101400001859    32  14.325449  0.018487
+zi         465311300006854     77  12.333603  0.011709
+zr         465211300005358    505  12.974091  0.014493
+           1511201400002226    58  12.992207  0.015163
+           1512204300002988    59  12.998739  0.014383
+all                1052 points,  81 in dips, depth +0.318 +- 0.160 %, scatter 1.26 %
+g                   358 points,  20 in dips, depth +0.543 +- 0.258 %, scatter 1.48 %
+r                   617 points,  54 in dips, depth +0.244 +- 0.238 %, scatter 1.14 %
+i                    77 points,   7 in dips, depth +0.154 +- 0.464 %, scatter 1.06 %
+before mid 2020     287 points,  19 in dips, depth +0.171 +- 0.372 %, scatter 1.41 %
+Aug 2020-Jul 2021   282 points,  17 in dips, depth +0.682 +- 0.322 %, scatter 1.20 %
+after               483 points,  45 in dips, depth +0.235 +- 0.205 %, scatter 1.20 %

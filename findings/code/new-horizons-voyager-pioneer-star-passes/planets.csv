@@ -1,0 +1,21 @@
+probe,host,planets,speed_from,pc,light_years,kyr,km_s,plx,rv
+newhorizons,Barnard's star,4,archive,1.133,3.695,9.097,154.019,547.451,-110.5
+newhorizons,Proxima Cen,2,gaia,1.05,3.424,17.269,43.601,768.024,-20.895
+newhorizons,GJ 411,2,archive,1.589,5.184,19.985,97.465,392.4,-84.646
+pioneer10,Barnard's star,4,archive,1.171,3.821,10.426,131.443,547.451,-110.5
+pioneer10,GJ 411,2,archive,1.443,4.707,19.09,107.58,392.4,-84.646
+pioneer10,Proxima Cen,2,gaia,1.055,3.439,33.133,22.537,768.024,-20.895
+pioneer10,GJ 96,1,gaia,1.58,5.155,245.785,47.184,83.574,-38.495
+pioneer10,GJ 96,1,archive,1.581,5.157,245.893,47.163,83.574,-38.473
+pioneer11,Barnard's star,4,archive,1.118,3.648,9.315,151.603,547.451,-110.5
+pioneer11,Proxima Cen,2,gaia,1.063,3.466,17.967,40.938,768.024,-20.895
+pioneer11,GJ 411,2,archive,1.572,5.127,19.598,100.069,392.4,-84.646
+pioneer11,TOI-1452,1,gaia,0.786,2.565,848.792,35.145,32.773,-33.736
+voyager1,Barnard's star,4,archive,1.039,3.387,9.528,154.206,547.451,-110.5
+voyager1,Proxima Cen,2,gaia,1.094,3.569,16.29,42.368,768.024,-20.895
+voyager1,GJ 411,2,archive,1.559,5.084,18.322,107.593,392.4,-84.646
+voyager2,Barnard's star,4,archive,1.238,4.037,8.532,153.966,547.451,-110.5
+voyager2,Proxima Cen,2,gaia,0.9,2.936,20.336,45.239,768.024,-20.895
+voyager2,GJ 411,2,archive,1.452,4.737,23.18,88.336,392.4,-84.646
+voyager2,Ross 128,1,archive,1.027,3.351,113.43,27.721,296.22,-30.899
+voyager2,Ross 128,1,gaia,1.036,3.378,114.263,27.496,296.22,-30.663

@@ -1,0 +1,34 @@
+old times, seen minus forecast (min)
+  Strohmeier 1960 1930.1 main -96.0 spread of refits 8.0
+  Brelstaff 1982 1982.1 second -151.0 spread of refits 4.0
+  Brelstaff 1982 1983.9 second -207.0 spread of refits 4.0
+  Kim 2018 2000.0 second -372.0 spread of refits 2.0
+  Kim 2018 2000.0 main 12.0 spread of refits 3.0
+  Samolyk 2010 2009.3 second -6.0 spread of refits 2.0
+  Hubscher 2011 2011.1 main -4.0 spread of refits 1.0
+  Hubscher 2012 2011.2 second -5.0 spread of refits 1.0
+  Hubscher 2015 2014.6 second -1.0 spread of refits 1.0
+radii 2.159+2.646=4.805; distance of centres at mid-eclipse (solar radii)
+  1860 main 1.40 +- 0.10; second 1.74 +- 0.13;
+  1880 main 1.31 +- 0.09; second 1.63 +- 0.11;
+  1900 main 1.17 +- 0.08; second 1.47 +- 0.11;
+  1920 main 1.03 +- 0.06; second 1.29 +- 0.08;
+  1940 main 0.94 +- 0.05; second 1.18 +- 0.06;
+  1960 main 0.81 +- 0.04; second 1.02 +- 0.05;
+  1980 main 0.65 +- 0.02; second 0.83 +- 0.03;
+  2000 main 0.56 +- 0.01; second 0.71 +- 0.01;
+  2020 main 0.44 +- 0.00; second 0.56 +- 0.00;
+  2040 main 0.27 +- 0.02; second 0.35 +- 0.02;
+  2060 main 0.17 +- 0.03; second 0.22 +- 0.03;
+  2080 main 0.06 +- 0.04; second 0.08 +- 0.05;
+  2100 main -0.11 +- 0.06; second -0.14 +- 0.07;
+  2120 main -0.22 +- 0.06; second -0.29 +- 0.08;
+  2140 main -0.33 +- 0.08; second -0.42 +- 0.10;
+  2160 main -0.50 +- 0.10; second -0.64 +- 0.12;
+  2180 main -0.63 +- 0.10; second -0.81 +- 0.13;
+main BJD 2461406.8483 = 2027-01-01 08:15:57 UTC +- 0.6 min
+second BJD 2461423.2197 = 2027-01-17 17:11:32 UTC +- 0.5 min
+main BJD 2461427.8467 = 2027-01-22 08:14:34 UTC +- 0.6 min
+second BJD 2461444.2181 = 2027-02-07 17:10:31 UTC +- 0.5 min
+third star: mass 0.66, period 15.18 yr, e 0.43, orbit 9.3 au = 29 mas, nearest to the pair in 2021.7 and 2036.9; tilt between orbits 34 deg
+21

@@ -1,0 +1,12 @@
+our star: gain 33.7 at 1884 d, 17 of 17 nights inside low, low nights in all 27 of 138
+72 comparison stars: middle 4.7, highest five [ 9.8  9.8 10.5 11.2 13. ]
+low nights per comparison star: middle 11
+low nights shuffled among all nights, 500 times: middle 4.9, highest 10.3
+START 1928 between 1928-06-20 and 1928-08-06
+  start 2021: average period 1878.9 to 1881.5 d over 18 turns
+  start 2026: average period 1879.5 to 1882.0 d over 19 turns
+  end 2016: average period 1877.9 to 1881.6 d over 15 turns
+  average period 1880.0: end of this eclipse, counted from the end of 2016: 2026-12-17
+  average period 1881.5: end of this eclipse, counted from the end of 2016: 2026-12-20
+  counted from the start in 2026 with a length of 239 d: 2027-01-10
+plates alone, periods 1000 to 3000 d within 3 of the best gain: [(1876, 31.2, 16, 16), (1880, 31.2, 16, 16), (1884, 33.7, 17, 17), (1888, 33.7, 17, 17), (1892, 33.7, 17, 17), (1896, 33.7, 17, 17), (1900, 31.2, 16, 16)]

@@ -2,9 +2,9 @@
 id: heavy-fast-spinners
 name: 'Five heavy white dwarf candidates whose light repeats every 6 to 34 minutes'
 short_description: Five white dwarf candidates of about 1.0 to 1.3 solar masses vary every 6.4, 7.1, 10.7, 19.6 and 33.7 minutes
-claim: 'Candidates. WDJ0724+2102, WDJ0224+7030, WDJ0411+6709 and WDJ1948+2045 each vary with one steady period: 6.3782, 10.7420, 19.5618 and 33.7077 minutes. Gaia DR4 and ZTF, searched separately, give the same strongest period. In a fifth star, WDJ0630-0135, the period (7.1209 minutes) comes from Gaia and ZTF searched together, and ATLAS confirms it. Catalogue estimates put the masses at about 1.0 to 1.3 solar masses. Fast rotation is the likeliest reason. Two public SDSS spectra show that WDJ0724+2102 is a magnetic white dwarf, with about 12 to 14 million gauss averaged over its visible surface. That makes rotation much the likelier cause there, but does not prove it. For the other four pulsation is not excluded.'
-claim_type: 'candidate: new periods of five catalogued white dwarf candidates (none found published as of 2026-12-22)'
-kind: periodic heavy white dwarf candidates, possible fast rotators
+claim: 'The white dwarf candidates WDJ0724+2102, WDJ0224+7030, WDJ0411+6709 and WDJ1948+2045 each vary with one steady period: 6.3782, 10.7420, 19.5618 and 33.7077 minutes. Gaia DR4 and ZTF, searched separately, give the same strongest period. In a fifth star, WDJ0630-0135, the period (7.1209 minutes) comes from Gaia and ZTF searched together, and ATLAS confirms it. Catalogue estimates put the masses at about 1.0 to 1.3 solar masses. Two public SDSS spectra show that WDJ0724+2102 is a magnetic white dwarf, with about 12 to 14 million gauss averaged over its visible surface. Whether the cause is spin, pulsation or a close companion is not settled for any of the five.'
+claim_type: 'measurement: new periods of five catalogued white dwarf candidates (none found published as of 2026-12-22)'
+kind: periodic heavy white dwarf candidates
 uat:
 - White dwarf stars
 - Stellar rotation
@@ -95,7 +95,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Most white dwarfs weigh about 0.6 Suns and turn once in hours or days. These five seem to be much heavier, and their light goes up and down by a few percent every 6 to 34 minutes. The likeliest reason is fast spin with one side brighter than the other. Such stars can form when two white dwarfs merge. Public spectra show that one of the five has a strong magnetic field, the usual cause of such spots. For the other four this is untested. Three surveys were compared. ATLAS clearly confirms the periods of three stars and agrees with the other two.
+Most white dwarfs weigh about 0.6 Suns and turn once in hours or days. These five seem to be much heavier, and their light goes up and down by a few percent every 6 to 34 minutes. Fast spin with one side brighter than the other would do that; so would pulsation or a close companion. Which it is, is not settled for any of the five. Public spectra show that one of them has a strong magnetic field. That speaks for spin there, because such a field can make one side brighter. For the other four this is untested. Three surveys were compared. ATLAS clearly confirms the periods of three stars and agrees with the other two.
 
 ## Methods
 We searched the Gaia DR4 brightness measurements of white dwarfs that vary more than they should. Gaia and ZTF (g and r together) were then each searched for periods from 2 to 72 minutes. For four stars each survey gives the period clearly on its own. For WDJ0630-0135 it does not, so we also searched Gaia, ZTF g and ZTF r together. ATLAS was added last, only to test the periods already found. "Strength" is twice the gain in log-likelihood over a constant star. "Shuffled" is the highest strength in ten searches of the same data in random order.
@@ -151,3 +151,4 @@ Limits:
 
 ## Corrections
 - 2026-12-23: The entry said that there are no spectra. That was wrong for two of the five stars: SDSS DR20 has two of WDJ0724+2102 and the Keck archive has one of WDJ0224+7030. WDJ0724+2102 is magnetic, which makes pulsation unlikely there; the entry had called it the star where pulsation was most likely. The periods are unchanged.
+- 2026-12-27: The claim and the summary no longer name fast rotation as the likeliest cause; the cause is left open, and the text discusses it star by star. The measurements are unchanged.

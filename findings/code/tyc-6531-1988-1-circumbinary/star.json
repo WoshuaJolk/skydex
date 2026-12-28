@@ -1,0 +1,27 @@
+{
+ "name": "TYC 6531-1988-1",
+ "gaia_dr4_source_id": "5610429162166351744",
+ "inner_orbit": {
+  "period_d": [
+   17.911615,
+   0.00773
+  ],
+  "eccentricity": [
+   0.21546,
+   0.0845
+  ],
+  "periastron_d": [
+   -5.193,
+   1.155
+  ]
+ },
+ "masses_sun": [
+  1.03,
+  0.34
+ ],
+ "luminosity_sun": 0.906,
+ "g_mag": 12.18,
+ "radius_sun": 1.07,
+ "inner_orbit_source": "Gaia DR4 nss_two_body_orbit, solution type SB1; periastron in days after 2017.5; [value, error]",
+ "times": "days after 2017.5 (JD 2457936.875)"
+}

@@ -1,0 +1,36 @@
+lens,name,kind,star_behind,recipe,visits,closest_mas,expected_mass,expected_mass_error,mass_published,mass_published_error,mass_corrected,mass_corrected_error,in_parent_entry
+5302618648583292800,PM J08503-5848,white dwarf,5302618648591015808,faint lens (weigh.py),73,898,1.149,0.01,0.769,0.284,1.14,0.261,True
+4970215770740383616,,white dwarf,4970215770743542272,faint lens (weigh.py),100,717,0.6,0.2,0.924,0.454,1.174,0.445,True
+5389590533737966208,,white dwarf,5389590529438711552,faint lens (weigh.py),103,871,0.447,0.1,0.901,0.312,0.609,0.261,True
+4511975195861670016,,white dwarf,4511975195854757376,faint lens (weigh.py),104,910,0.65,0.2,0.234,0.778,0.96,0.779,False
+1613277131847452032,,white dwarf,1613277131848178560,faint lens (weigh.py),67,1168,0.831,0.1,2.225,0.778,1.452,0.619,True
+5334619419176460928,,white dwarf,5334619414818244992,faint lens (weigh.py),76,1104,0.483,0.055,-0.485,1.027,0.091,1.031,True
+1749725631501137152,,white dwarf,1749725631505673600,faint lens (weigh.py),65,997,0.65,0.2,-6.058,2.253,-5.743,2.1,False
+5962752819973122176,,normal star,5962753026131553152,faint lens (weigh.py),27,1986,0.365,0.055,-1.73,5.406,-1.665,5.411,False
+1723945485443865472,,white dwarf,1723945481148860032,faint lens (weigh.py),56,323,0.65,0.2,-7.128,5.191,-0.253,1.367,False
+3345752830365960320,,normal star,3345752830366632064,faint lens (weigh.py),55,1396,0.334,0.05,1.998,0.962,3.596,1.046,True
+2004916233013069824,,normal star,2004916228702626176,faint lens (weigh.py),66,1351,0.57,0.085,-2.303,2.326,2.767,2.236,False
+3374633977170787328,,normal star,3374633977168062080,faint lens (weigh.py),38,1480,0.586,0.088,-0.803,1.583,2.975,1.916,True
+5773608919790037120,,white dwarf,5773608919793861632,faint lens (weigh.py),89,617,0.65,0.2,-0.865,0.826,0.438,0.789,False
+5569129718714962944,,white dwarf,5569129718716320768,faint lens (weigh.py),69,364,0.65,0.2,-7.734,4.24,4.007,2.081,False
+5872022185548300800,,white dwarf,5872022181206608128,faint lens (weigh.py),84,958,0.65,0.2,-0.235,2.809,-1.398,2.146,False
+4235280071072332672,WD 1953-011,white dwarf,4235280071072332544,faint lens (weigh.py),48,3425,0.698,0.017,0.013,1.848,0.013,1.848,True
+1962707287281651712,,white dwarf,1962707287281652352,faint lens (weigh.py),92,1739,0.625,0.1,0.889,1.531,0.966,1.527,True
+6128698119835593728,,white dwarf,6128698085469222144,faint lens (weigh.py),78,640,0.682,0.144,4.84,3.506,4.99,3.519,False
+5302915035694108032,,normal star,5302915031389522048,faint lens (weigh.py),81,977,0.136,0.02,0.023,0.95,0.244,0.96,True
+6311405380060706560,,normal star,6311405375765715840,faint lens (weigh.py),54,900,0.158,0.024,-3.066,1.027,-0.369,0.811,True
+5879469761873435776,,white dwarf,5879469761889465728,faint lens (weigh.py),74,1165,0.65,0.2,3.039,3.279,2.415,3.221,False
+5239052307989553664,,white dwarf,5239052303673076224,faint lens (weigh.py),66,673,0.65,0.2,-1.479,3.378,-0.29,3.387,False
+5853498713190525696,Proxima Centauri,normal star,several,"bright lens (glare.py), from the parent entry",836,3739,0.122,0.002,-0.291,0.122,-0.026,0.08,True
+1872046609345556480,61 Cygni A,normal star,,"bright lens (glare.py), from the parent entry",98,12869,0.69,0.02,0.365,0.478,0.365,0.478,True
+3864972938605115520,Wolf 359,normal star,several,"bright lens (glare.py), from the parent entry",129,3525,0.11,0.003,0.072,0.185,0.113,0.148,True
+5332606522595645952,LAWD 37,white dwarf,several,"bright lens (glare.py), from the parent entry",341,2808,0.56,0.08,1.939,1.086,2.443,1.116,True
+5951824121022278144,GJ 674,normal star,5951824116677615488,"bright lens (glare.py), from the parent entry",49,3177,0.352,0.01,-4.501,1.82,0.283,0.711,True
+1872046574983497216,61 Cygni B,normal star,,"bright lens (glare.py), from the parent entry",99,34749,0.605,0.02,-0.912,2.399,-0.912,2.399,True
+5805810454276181120,2MASS J1648-7258,normal star,,"bright lens (glare.py), from the parent entry",63,3374,0.403,0.012,-0.133,1.981,-0.245,1.635,True
+5339892367684811520,GJ 422,normal star,,"bright lens (glare.py), from the parent entry",27,2542,0.358,0.011,-1.989,4.25,1.022,1.866,True
+5254061535106490112,LHS 288,normal star,,"bright lens (glare.py), from the parent entry",58,4596,0.106,0.003,-0.32,0.653,-0.086,0.684,True
+4780100658292046592,GJ 1068,normal star,,"bright lens (glare.py), from the parent entry",38,2300,0.135,0.004,-0.108,1.339,0.193,1.166,True
+547381594623756416,2MASS J0310+7346,normal star,,"bright lens (glare.py), from the parent entry",56,2834,0.134,0.004,-1.331,1.616,-0.512,1.372,True
+4472832822427129472,Barnard's star,normal star,several,"bright lens (glare.py), from the parent entry",102,22167,0.162,0.007,0.389,1.838,0.621,1.794,True
+5955305209191546112,GJ 682,normal star,5955305209177869952,"bright lens (glare.py), from the parent entry",36,2243,0.275,0.008,-3.732,5.491,-3.203,7.27,True

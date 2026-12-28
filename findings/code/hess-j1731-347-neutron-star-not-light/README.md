@@ -11,8 +11,13 @@ Quick check, with numpy and scipy only (a few seconds):
 
 They read the small tables here, print every main number and write `results.json` and `results_second_round.json`. `reproduce_output.txt` is what the first one printed for us.
 
-**Two rounds.** The first round (published 25 December 2026) fixed the distance and one dust layout and gave 1.42 Suns. The second round, the same day, tested the distance and the
-camera on their own and then left everything free: 1.26 Suns. That is the number of the entry now. Most of this file describes the first round; the second is in "The second round" below and in `second_round/`.
+    python reproduce_third_round.py
+
+The last one (needs scipy) prints the odds of a normal against a light star and the pulse limits.
+
+**Three rounds.** The first round (published 25 December 2026) fixed the distance and one dust layout and gave 1.42 Suns. The second round, the same day, tested the distance and the
+camera on their own and then left everything free: 1.26 Suns. A third round, on 27 December, searched for pulses, left out the disputed camera, weighed the distance again and compared a normal with a light star: 1.32 Suns, and odds near even.
+Most of this file describes the first round; the others are in "The second round" and "The third round" below.
 
 ## Files
 
@@ -21,7 +26,7 @@ camera on their own and then left everything free: 1.26 Suns. That is the number
 | `reproduce.py` | the glow test, the masses and the telescope comparison, from the tables here |
 | `reproduce_output.txt`, `results.json` | its output |
 | `reproduce_second_round.py`, `results_second_round.json` | the mass with everything free, the vanishing stars and the calibration lamp, from the tables here |
-| `second_round/` | plan, choices and scripts of the second round |
+| `second_round/`, `third_round/` | plans, choices and scripts of the later rounds |
 | `extract_xmm.sh` | makes the XMM-Newton spectra from the public raw data, with every circle, background and flare limit |
 | `fit_xspec.py` | the 2022 set-up, evenly spread dust and three dust sheets in XSPEC, mass stepped |
 | `fit_mass.py` | the second analysis: calibration errors as covariance, sampler |
@@ -41,6 +46,10 @@ camera on their own and then left everything free: 1.26 Suns. That is the number
 |---|---|
 | `masses.csv` | median, 68% and 95% ranges and P(<1.0), P(<1.17) of every case, from the full chains |
 | `masses_free.csv` | the same for every run of the second round |
+| `masses_third_round.csv` | the same for the third round |
+| `evidence.csv` | third round: ln evidence of each kind of star at each distance, and the share of orientations that hides a patch |
+| `odds_vs_distance.csv` | odds of normal against light, and the distance curve |
+| `pulse_limits.csv` | most pulsed light allowed (95%) per range of periods and band |
 | `mass_profile.csv` | second round: how much worse the best fit gets at each fixed mass |
 | `chandra_rings.csv`, `chandra_pileup.csv` | photons per ring and energy band in the two Chandra images; light lost where two photons arrive at once |
 | `scattering_strength.csv` | how strongly the dust scatters at each energy, from XSPEC's `xscat` table |
@@ -91,6 +100,22 @@ Chains started again give medians that differ by 0.01 to 0.03, so the last digit
 
 The 1.38 at 2.5 kpc is the number to hold against the 1.42 of the first round. The scripts in `second_round/` are the ones we ran. They document the method and need the data products, so they do not run from this folder alone:
 paths starting with `work/` stand for our working folder, and tables too large for this folder (atmosphere models, response files, the image emulator that `setup.py` trains) are left out.
+
+## The third round
+
+`third_round/PLAN3.md` holds the plan and, below it, the choices of each test, written before its numbers were seen. It was not blind to the earlier masses.
+
+| test | result |
+|---|---|
+| pulses, six observations, 5 ms to 100 s | none. 95% limits at 0.5 to 8 keV: 4.3% (0.15 to 1 s), 4.1% (1 to 100 s), 6.0% (11.4 to 150 ms). Published before: 7 to 8% |
+| can one hot patch hide on a normal star? | in 0.1 to 5% of orientations at 1.81 kpc, up to 7% at 2.0, up to 18% at 2.5. Two opposite patches: 7%, 15% and 57% on average, up to 41%, 73% and 100% |
+| MOS and Chandra only, 0.5 to 8 keV | 1.24 (0.94 to 1.43) at 2.5 kpc, 1.14 (0.86 to 1.40) with the distance free |
+| the same, 1 to 5 keV | 1.33 (0.93 to 1.53) and 1.30 (0.92 to 1.69) |
+| distance | 2.57 kpc (2.35 to 3.29) from the dust cloud and the massive neighbour, on a flat scale from 1.4 to 4 kpc |
+| mass with this distance curve | 1.32 (1.08 to 1.51; 95% 0.79 to 1.76), 9.0 km, 2.40 kpc. Without the neighbour star: 1.23 |
+| normal against light star | 1.4 to 1, 1 to 1.5 or 3.4 to 1, depending on the radii allowed |
+
+As in the second round, the scripts document the method and do not run from this folder alone. `patch_pulse.py` predicts the blinking, `evidence.py` computes the evidences, `spectra_without_pn.py` holds the camera errors.
 
 ## Running the full fits
 

@@ -44,8 +44,8 @@ reproduce:
   - {path: findings/code/h504026-h501126-two-tno-links/orbits.csv, label: Fitted orbits and tracklet names}
   data_inputs: https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz
 credit: {observed_by: 'Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP) and the original observing teams at
-    the Subaru Telescope, Maunakea', measured_by: Original observers and measurers of the Minor Planet Center tracklets
-    (station T09)., found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
+    the Subaru Telescope, Maunakea', measured_by: 'COIAS volunteers (Come On! Impacting ASteroids, a citizen science project), who found and measured
+    these tracklets in Subaru images and reported them to the Minor Planet Center (station T09)', found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
     others had measured and reported'}
 data: {survey: MPC Isolated Tracklet File; Subaru Hyper Suprime-Cam, release: ITF downloaded 26th December 2026; HSC-SSP
     PDR3 single exposures, usage_rules: 'Based on data collected at the Subaru Telescope and retrieved from the
@@ -88,3 +88,11 @@ Both show in stacks on all three nights I checked, and one position of each is e
 ## Discussion
 
 H501126 is the weaker orbit: its size runs from about 48 au to well beyond 70 au. It is also faint in the 30th January 2017 images. Sightings in another year would confirm both. A third link from the same search was left out because F. M. Giorgi had already published it as HSC1396.
+
+## Acknowledgements
+
+Every tracklet used here was found and measured by volunteers of COIAS (Come On! Impacting ASteroids), who look for moving objects in Subaru images by eye and report them to the Minor Planet Center. This entry only links their work. Thank you to all of them.
+
+## Corrections
+
+2026-12-27 · Added credit to the COIAS volunteers, which was missing when this was first posted. No measurements or orbits changed.

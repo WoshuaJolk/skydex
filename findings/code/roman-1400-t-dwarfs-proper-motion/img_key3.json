@@ -1,0 +1,107 @@
+{
+ "1": {
+  "n": 5,
+  "kind": "moving control",
+  "vid": 559078,
+  "offset": 0.3299528937894865,
+  "stack": "video_j_197.fits.fz"
+ },
+ "2": {
+  "n": 9,
+  "kind": "still control",
+  "vid": 315387,
+  "offset": 0.023293575560452605,
+  "stack": "video_j_172.fits.fz"
+ },
+ "3": {
+  "n": 7,
+  "kind": "moving control",
+  "vid": 994108,
+  "offset": 0.34376160757208263,
+  "stack": "video_j_218.fits.fz"
+ },
+ "4": {
+  "n": 11,
+  "kind": "still control",
+  "vid": 818036,
+  "offset": 0.03600426232707482,
+  "stack": "video_j_197.fits.fz"
+ },
+ "5": {
+  "n": 6,
+  "kind": "moving control",
+  "vid": 613025,
+  "offset": 0.49646730808408723,
+  "stack": "video_j_197.fits.fz"
+ },
+ "6": {
+  "n": 10,
+  "kind": "still control",
+  "vid": 1073894,
+  "offset": 0.052945337394533755,
+  "stack": "video_j_218.fits.fz"
+ },
+ "7": {
+  "n": 12,
+  "kind": "still control",
+  "vid": 1077090,
+  "offset": 0.07436539142994213,
+  "stack": "video_j_218.fits.fz"
+ },
+ "8": {
+  "n": 2,
+  "kind": "survivor",
+  "vid": 1244004,
+  "offset": 0.3796418823954392,
+  "stack": "video_j_218.fits.fz"
+ },
+ "9": {
+  "n": 1,
+  "kind": "survivor",
+  "vid": 457041,
+  "offset": 0.7865246902861034,
+  "stack": "video_j_197.fits.fz"
+ },
+ "10": {
+  "n": 13,
+  "kind": "still control",
+  "vid": 197992,
+  "offset": 0.06318119555581574,
+  "stack": "video_j_172.fits.fz"
+ },
+ "11": {
+  "n": 14,
+  "kind": "still control",
+  "vid": 1072398,
+  "offset": 0.030884019796997637,
+  "stack": "video_j_218.fits.fz"
+ },
+ "12": {
+  "n": 4,
+  "kind": "moving control",
+  "vid": 1208281,
+  "offset": 0.6285766945947143,
+  "stack": "video_j_218.fits.fz"
+ },
+ "13": {
+  "n": 0,
+  "kind": "survivor",
+  "vid": 1169020,
+  "offset": 1.1255484341436226,
+  "stack": "video_j_218.fits.fz"
+ },
+ "14": {
+  "n": 8,
+  "kind": "moving control",
+  "vid": 502418,
+  "offset": 0.39891462468030475,
+  "stack": "video_j_197.fits.fz"
+ },
+ "15": {
+  "n": 3,
+  "kind": "moving control",
+  "vid": 1089789,
+  "offset": 0.660525236399208,
+  "stack": "video_j_218.fits.fz"
+ }
+}

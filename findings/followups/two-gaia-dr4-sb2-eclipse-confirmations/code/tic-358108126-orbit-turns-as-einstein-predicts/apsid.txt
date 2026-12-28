@@ -1,0 +1,38 @@
+gap from velocities alone, side True 0.2754999430918117
+gap from velocities alone, side False 0.7245000569081883
+velocities + TESS clock and gap: chi2 68 of 42 K 67.64+-0.55 67.17+-0.56 e 0.4237+-0.0024 w 31.36 deg, masses 1.167 1.175
+gap changes -35.67 min per degree; Einstein: 0.00650 deg/yr = -0.232 min/yr
+  tides and spin, two stars of 1.1 Suns: 0.000936 deg/yr = 14.4% of Einstein
+  tides and spin, two stars of 1.2 Suns: 0.001435 deg/yr = 22.1% of Einstein
+  tides and spin, two stars of 1.3 Suns: 0.002048 deg/yr = 31.5% of Einstein
+aperture 1.6 clock free per sector                gap slope -0.271+-0.047 min/yr chi2 76 of 53 -> turn 0.00761+-0.00133 deg/yr, over Einstein 1.17+-0.20
+aperture 1.6 steady clock                         gap slope -0.276+-0.045 min/yr chi2 105 of 71 -> turn 0.00775+-0.00127 deg/yr, over Einstein 1.19+-0.19
+aperture 1.6 steady clock, +.5 min scatter main   gap slope -0.275+-0.051 min/yr chi2 67 of 71 -> turn 0.00771+-0.00142 deg/yr, over Einstein 1.19+-0.22
+aperture 1.6 clock free, no sectors 29,39         gap slope -0.276+-0.051 min/yr chi2 70 of 47 -> turn 0.00775+-0.00143 deg/yr, over Einstein 1.19+-0.22
+aperture 1.6 clock free, no 1,2,9,13              gap slope -0.303+-0.068 min/yr chi2 69 of 44 -> turn 0.00851+-0.00190 deg/yr, over Einstein 1.31+-0.29
+aperture 1.6 clock free, no 2025                  gap slope -0.230+-0.066 min/yr chi2 31 of 31 -> turn 0.00644+-0.00185 deg/yr, over Einstein 0.99+-0.28
+aperture 2.6 clock free per sector                gap slope -0.208+-0.048 min/yr chi2 55 of 52 -> turn 0.00582+-0.00135 deg/yr, over Einstein 0.90+-0.21
+aperture 2.6 steady clock                         gap slope -0.232+-0.047 min/yr chi2 80 of 70 -> turn 0.00649+-0.00131 deg/yr, over Einstein 1.00+-0.20
+aperture 2.6 steady clock, +.5 min scatter main   gap slope -0.229+-0.056 min/yr chi2 46 of 70 -> turn 0.00643+-0.00156 deg/yr, over Einstein 0.99+-0.24
+aperture 2.6 clock free, no sectors 29,39         gap slope -0.228+-0.053 min/yr chi2 49 of 46 -> turn 0.00638+-0.00147 deg/yr, over Einstein 0.98+-0.23
+aperture 2.6 clock free, no 1,2,9,13              gap slope -0.240+-0.064 min/yr chi2 47 of 43 -> turn 0.00672+-0.00179 deg/yr, over Einstein 1.03+-0.28
+aperture 2.6 clock free, no 2025                  gap slope -0.093+-0.083 min/yr chi2 31 of 30 -> turn 0.00260+-0.00232 deg/yr, over Einstein 0.40+-0.36
+sector gaps:
+  S1 2018.60 main -0.15 gap +0.73+-0.61
+  S2 2018.68 main -0.22 gap +1.02+-0.73
+  S13 2019.50 main -0.20 gap +0.55+-0.52
+  S27 2020.54 main -0.19 gap +0.75+-0.58
+  S28 2020.63 main +0.06 gap +1.02+-0.52
+  S29 2020.69 main -0.04 gap +0.42+-0.51
+  S39 2021.44 main -0.01 gap +0.03+-0.41
+  S62 2023.15 main -0.09 gap -0.30+-0.53
+  S66 2023.46 main -0.07 gap +0.55+-0.39
+  S67 2023.52 main +0.07 gap +0.26+-0.36
+  S68 2023.60 main +0.11 gap +0.72+-0.60
+  S69 2023.69 main -0.09 gap +0.28+-0.46
+  S89 2025.15 main -0.06 gap -0.88+-0.36
+  S93 2025.45 main -0.06 gap -0.16+-0.33
+  S94 2025.52 main -0.12 gap -0.62+-0.37
+  S95 2025.59 main -0.10 gap -0.50+-0.56
+  S96 2025.67 main +0.02 gap +0.03+-0.51
+  S98 2025.94 main -0.01 gap -0.88+-0.33

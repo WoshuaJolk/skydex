@@ -1,0 +1,20 @@
+source,query,utc_date,returned_total,titles_checked,literal_id_in_title,endpoint,body_sha256
+arXiv,"all:""R1400-S107""",2026-12-27,0,0,0,https://export.arxiv.org/api/query,c13e08387fe5a4822f352bf3e368390cb2f41d7366093df6480553d77bebbb83
+arXiv,"all:MINERVA AND (all:Kuiper OR all:""trans-Neptunian"")",2026-12-27,0,0,0,https://export.arxiv.org/api/query,85a05d8dd4ef906f28d96ba52566809d132ad2b552ec48f9d750ad9b8d2cb55c
+arXiv,"all:""JWST"" AND all:""Kuiper belt"" AND (all:discovery OR all:MINERVA OR all:UDS)",2026-12-27,1,1,0,https://export.arxiv.org/api/query,116e21fb216c1a4986d0928aaa9aaf0a846001b278aca0e235703ef7e6c03aff
+Zenodo,"""R1400-S107""",2026-12-27,0,0,0,https://zenodo.org/api/records,28981ddcbc27d212963c2603e7a87039e479096078c1b149e8e18b2b4e5e90b6
+Skydex follow-ups,roman-1400-xmm-lss-tnos,2026-12-27,0,0,0,https://skydex.org/roman-1400-xmm-lss-tnos.md,f74687dd3c5d7af3009aaf74480547cc8b8c9fd4dd6594665a0b74943978bd92
+arXiv,"all:""JWST"" AND (all:""trans-Neptunian"" OR all:""TNO"") AND (all:""discovery"" OR all:""serendipitous"" OR all:""survey"")",2026-12-27,11,11,0,https://export.arxiv.org/api/query,881c0301b244fa0f92fbee013774512d803fe071fb3a8aa69c66d266a69e60f9
+arXiv,"all:""NIRCam"" AND (all:""trans-Neptunian"" OR all:""Kuiper belt"")",2026-12-27,7,7,0,https://export.arxiv.org/api/query,0a4a1292cb420db696711b5e4e4cf8439f9d2e2e51d56e019a48de7fc680631e
+arXiv,"all:""Roman"" AND all:""JWST"" AND (all:""TNO"" OR all:""Kuiper belt"")",2026-12-27,0,0,0,https://export.arxiv.org/api/query,324e8c0ced81a9aaac9efb64b6738bf860dd17ae542c0a323cc6ac93d44a4be0
+arXiv,"all:""MINERVA"" AND (all:""NIRCam"" OR all:""UDS"")",2026-12-27,7,7,0,https://export.arxiv.org/api/query,955083eaa85ead56c435d6ce113877da7cdcdf05f60ba1b50211328a67bda72e
+arXiv,"all:""XMM-LSS"" AND (all:""TNO"" OR all:""Kuiper"")",2026-12-27,0,0,0,https://export.arxiv.org/api/query,5f6bf241837bd096a8e8d537451fa160abb435af296e0fbae73cfcc0bda8a12c
+arXiv,"all:""JWST"" AND (all:""moving object"" OR all:""moving objects"" OR all:""non-sidereal"") AND all:""discovery""",2026-12-27,0,0,0,https://export.arxiv.org/api/query,d45eac62a574e250519d43eb2482fee79d62bf3b01153197c207104f6bb2584a
+OpenAlex,"""R1400-S107""",2026-12-27,0,0,0,https://api.openalex.org/works,c249fb4e4d839c8088b9666b4321e3d2f5de136dcfbb705e75b34517f080e31e
+Crossref,"""R1400-S107""",2026-12-27,6533,12,0,https://api.crossref.org/works,d2f99a590b60bb14ffb034d3cf778cddcd2a89e997dedb4af370791253400d1c
+OpenAlex,"""JWST"" ""MINERVA"" ""Kuiper""",2026-12-27,9,9,0,https://api.openalex.org/works,e4a9cdfb207a25268b7131a13c1ee285074b9e60c66924fdcdc8da1a4204a496
+Crossref,"""JWST"" ""MINERVA"" ""Kuiper""",2026-12-27,34784,12,0,https://api.crossref.org/works,369489bbb6f4175f472adb61f182d54c2251e62441fac50c8622517a52fd4bf5
+Crossref,"""JWST"" ""trans-Neptunian"" survey",2026-12-27,2333433,12,0,https://api.crossref.org/works,52f7a659a1a7387c811cd4a9c5b3afcd3f80e033dbbb45c2d4d30ee91b5dc6d2
+OpenAlex,"""JWST"" ""UDS"" ""Kuiper belt""",2026-12-27,2,2,0,https://api.openalex.org/works,e174891b26f04a04073da5626328a01f6d1f0a123dffb14dea8ab06499b79f50
+OpenAlex,"""JWST"" ""trans-Neptunian"" survey",2026-12-27,424,20,0,https://api.openalex.org/works,340f6c5dec89feed7d9be9d1ad800dd31e28c0e31b61f4db110410f150c1ffa1
+Crossref,"""JWST"" ""UDS"" ""Kuiper belt""",2026-12-27,79755,12,0,https://api.crossref.org/works,dcb939913c707c3f22dde6971b1cb8a2cab37a9cfd83cec00b4218485186c881

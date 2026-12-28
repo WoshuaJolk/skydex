@@ -1,0 +1,73 @@
+$ python3 simulate.py
+ 1 Myr: nearest at 139 (103-180) pc; chance within 30/50/75/100/125/150 pc [0.0, 0.0, 0.0, 0.083, 0.456, 0.572]; {'Canopus': 0.44, 'Antares': 0.41, 'Betelgeuse': 0.1, 'Lam Vel': 0.01, '20Sig Sco': 0.01, '8Eps Peg': 0.0, '27Gam Cas': 0.0}
+ 2 Myr: nearest at 118 (103-141) pc; chance within 30/50/75/100/125/150 pc [0.0, 0.0, 0.0, 0.084, 0.648, 0.864]; {'Canopus': 0.8, 'Antares': 0.13, '27Gam Cas': 0.03, 'Betelgeuse': 0.02, 'Alp TrA': 0.01, 'HIP 78401': 0.01, '20Sig Sco': 0.01}
+ 3 Myr: nearest at 117 (103-137) pc; chance within 30/50/75/100/125/150 pc [0.0, 0.0, 0.0, 0.096, 0.673, 0.896]; {'Canopus': 0.76, 'Antares': 0.08, '27Gam Cas': 0.04, 'Alp TrA': 0.03, 'HIP 78401': 0.03, 'Spica': 0.01, 'Beta Centauri Aa': 0.01}
+ 5 Myr: nearest at 111 (101-128) pc; chance within 30/50/75/100/125/150 pc [0.0, 0.0, 0.0, 0.13, 0.798, 0.963]; {'Canopus': 0.59, 'Spica': 0.2, 'HIP 78401': 0.04, 'Beta-1 Scorpii': 0.03, 'Antares': 0.03, 'Alp TrA': 0.03, 'Beta Crucis': 0.03}
+10 Myr: nearest at 110 (100-123) pc; chance within 30/50/75/100/125/150 pc [0.0, 0.001, 0.007, 0.157, 0.864, 0.995]; {'Canopus': 0.49, 'Spica': 0.25, 'Beta-1 Scorpii': 0.07, 'Lambda Scorpii A': 0.03, 'HIP 78401': 0.02, '88Gam Peg': 0.02, 'Alp TrA': 0.02}
+   HIP             name    now     M   rem  psn    d16    d50    d84   t16   t84
+ 30438          Canopus  94.79  9.55  1.10 0.84 102.21 113.44 128.79  0.38  1.51
+  1067        88Gam Peg 120.05  8.80 12.73 0.60  85.98 123.66 147.09  7.71 18.59
+ 87812        HIP 87812 290.81  8.40 17.72 0.46  96.43 128.98 219.39 11.64 25.17
+ 65474            Spica  76.57 12.28  5.63 1.00 110.33 131.46 161.11  4.38  7.47
+107734       HIP 107734 397.80  8.07 22.54 0.35  85.30 148.01 288.27 15.48 30.50
+113802       HIP 113802 325.73  7.64 30.76 0.24  80.25 150.88 304.88 14.36 38.21
+ 78820   Beta-1 Scorpii 123.92 12.38  7.47 1.00 128.54 156.61 199.49  5.19 10.93
+106723        39Eps Cap 300.34  8.41  7.85 0.46 139.64 158.46 194.39  5.26 11.26
+ 84573           68 Her 295.75 10.18 12.90 0.93 129.74 159.79 215.21  8.73 18.34
+  4427        27Gam Cas 168.35 20.86  2.52 1.00 158.24 165.54 174.59  1.76  3.63
+ 92728        11Del1Lyr 355.40  7.60 15.72 0.20 129.36 166.33 233.76  9.82 22.43
+113469       HIP 113469 513.39  7.76 29.13 0.25  71.14 167.40 310.04 19.93 37.17
+ 80763          Antares 169.78 17.15  0.44 1.00 145.82 168.78 203.36  0.09  0.73
+ 66657          Eps Cen 131.06 12.83  6.44 1.00 146.40 170.35 204.63  4.25  9.76
+ 62434      Beta Crucis  85.40 14.08  4.93 1.00 144.35 173.79 213.58  3.71  6.67
+114097       HIP 114097 601.95  7.73 29.75 0.25  90.74 178.17 304.60 20.97 36.87
+ 78401        HIP 78401 150.60 16.80  4.89 1.00 141.77 179.57 237.05  3.00  7.56
+116856       HIP 116856 400.00 10.25 19.07 0.91 117.25 180.74 294.54 12.86 24.69
+113371       HIP 113371 459.21  8.40 17.37 0.46 115.09 181.17 284.33 11.57 24.62
+ 80569     Chi Ophiuchi 153.61  9.51  7.84 0.81 155.37 181.76 237.08  5.23 12.02
+ 85927 Lambda Scorpii A 111.98 11.20  9.43 0.99 142.32 184.87 252.38  6.25 14.05
+ 68702 Beta Centauri Aa 110.62 12.21  5.00 1.00 164.39 191.77 232.74  3.64  6.96
+ 71860          Alp Lup 142.45 12.14  4.42 1.00 170.17 192.86 229.79  3.00  6.61
+ 94385           20 Aql 289.82  7.63  8.72 0.22 181.80 194.05 212.47  6.27 11.24
+ 81377    Zeta Ophiuchi 128.04 19.61  4.48 1.00 174.35 199.27 238.71  3.24  6.41
+   HIP       name    now     M  rem  psn    d16    d50    d84  t16  t84
+ 30438    Canopus  94.79  9.55 1.10 0.84 102.21 113.44 128.79 0.38 1.51
+  4427  27Gam Cas 168.35 20.86 2.52 1.00 158.24 165.54 174.59 1.76 3.63
+ 80763    Antares 169.78 17.15 0.44 1.00 145.82 168.78 203.36 0.09 0.73
+ 27989 Betelgeuse 200.00 17.60 0.36 1.00 179.96 208.15 246.15 0.05 0.67
+ 44816    Lam Vel 166.94  9.17 2.30 0.67 193.24 214.00 237.02 1.37 3.29
+110603 HIP 110603 282.55 10.97 2.61 0.97 206.05 215.95 225.68 2.18 3.07
+ 80112  20Sig Sco 213.68 20.59 1.21 1.00 194.58 218.74 252.55 0.91 1.77
+109492  21Zet Cep 256.41  8.49 2.47 0.50 200.94 219.26 236.56 1.34 3.39
+107315   8Eps Peg 211.42  9.59 1.90 0.77 212.63 223.41 236.56 0.82 2.90
+ 27366  53Kap Ori 198.41 14.88 2.29 1.00 230.55 248.10 272.10 1.67 3.34
+ 18246  44Zet Per 230.41 16.71 1.45 1.00 250.27 262.40 277.53 1.15 1.88
+ 26727  50Zet Ori 225.73 20.69 1.82 1.00 230.27 264.07 308.10 1.15 2.96
+ 32246  27Eps Gem 259.07  8.34 1.94 0.48 261.65 275.46 293.55 0.86 2.65
+ 35264     Pi Pup 247.52  9.66 1.88 0.79 253.32 278.54 306.09 0.78 2.84
+ 24436  19Bet Ori 264.55 17.90 0.92 1.00 256.18 279.34 307.11 0.20 1.19
+ 25930  34Del Ori 212.31 18.61 2.98 1.00 242.15 279.98 330.86 1.85 4.78
+ 13268  15Eta Per 296.09  8.66 2.56 0.55 294.69 303.13 316.10 1.40 3.57
+ 39429    Zet Pup 332.23 47.99 2.55 1.00 293.42 309.25 327.29 1.81 3.63
+within 1 kpc per Myr 33.7984
+
+$ python3 3_stress_tests.py
+standard                                      | 2 Myr: 117 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.80, Antares 0.12, 27Gam Cas 0.03 | 10 Myr: 110 pc, <50 0.000 <75 0.007 <100 0.17 Canopus 0.52, Spica 0.20, Beta-1 Scorpii 0.07 
+Galaxy model B                                | 2 Myr: 117 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.80, Antares 0.12, 27Gam Cas 0.03 | 10 Myr: 110 pc, <50 0.000 <75 0.007 <100 0.17 Canopus 0.52, Spica 0.20, Beta-1 Scorpii 0.08 
+explode above 8.0 Suns                        | 2 Myr: 114 pc, <50 0.000 <75 0.000 <100 0.10 Canopus 0.94, Antares 0.03, Alp TrA 0.02 | 10 Myr: 108 pc, <50 0.000 <75 0.007 <100 0.18 Canopus 0.58, Spica 0.17, Beta-1 Scorpii 0.06 
+explode above 9.5 Suns                        | 2 Myr: 128 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.52, Antares 0.29, 27Gam Cas 0.07 | 10 Myr: 110 pc, <50 0.000 <75 0.002 <100 0.17 Canopus 0.38, Spica 0.33, Beta-1 Scorpii 0.10 
+explode above 10.5 Suns                       | 2 Myr: 163 pc, <50 0.000 <75 0.000 <100 0.00 Antares 0.67, 27Gam Cas 0.13, Betelgeuse 0.10 | 10 Myr: 120 pc, <50 0.002 <75 0.007 <100 0.08 Spica 0.48, Beta-1 Scorpii 0.19, HIP 78401 0.07 
+catalogue speeds Chi Oph -19, Kappa Sco -14   | 2 Myr: 117 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.80, Antares 0.12, 27Gam Cas 0.03 | 10 Myr: 107 pc, <50 0.000 <75 0.007 <100 0.23 Canopus 0.42, Chi Ophiuchi 0.19, Spica 0.16 
+Zeta Oph speed -9                             | 2 Myr: 117 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.80, Antares 0.12, 27Gam Cas 0.03 | 10 Myr: 106 pc, <50 0.000 <75 0.007 <100 0.21 Canopus 0.41, Zeta Ophiuchi 0.29, Spica 0.12 
+cool giants kept                              | 2 Myr: 116 pc, <50 0.000 <75 0.000 <100 0.09 Canopus 0.82, Antares 0.12, 27Gam Cas 0.02 | 10 Myr: 109 pc, <50 0.002 <75 0.007 <100 0.17 Canopus 0.51, Spica 0.25, Beta-1 Scorpii 0.08 
+temperatures looser                           | 2 Myr: 116 pc, <50 0.000 <75 0.000 <100 0.11 Canopus 0.79, Antares 0.14, 27Gam Cas 0.03 | 10 Myr: 106 pc, <50 0.000 <75 0.008 <100 0.28 Canopus 0.42, Spica 0.33, Beta-1 Scorpii 0.04 
+another random seed                           | 2 Myr: 119 pc, <50 0.000 <75 0.000 <100 0.10 Canopus 0.80, Antares 0.11, Alp TrA 0.03 | 10 Myr: 110 pc, <50 0.000 <75 0.010 <100 0.16 Canopus 0.49, Spica 0.23, Beta-1 Scorpii 0.05 
+star models without rotation                  | 2 Myr: 106 pc, <50 0.000 <75 0.000 <100 0.17 Canopus 0.89, Antares 0.05, 27Gam Cas 0.03 | 10 Myr: 104 pc, <50 0.000 <75 0.012 <100 0.29 Canopus 0.60, Spica 0.23, Beta-1 Scorpii 0.04 
+star models with rotation                     | 2 Myr: 127 pc, <50 0.000 <75 0.000 <100 0.00 Canopus 0.73, Antares 0.21, Betelgeuse 0.03 | 10 Myr: 122 pc, <50 0.000 <75 0.008 <100 0.05 Canopus 0.42, Spica 0.23, Beta-1 Scorpii 0.09 
+
+$ python3 4_quiet_spot.py
+average number of explosions in 10 Myr within r pc of the Sun: {50: 0.0, 75: 0.007, 100: 0.177, 125: 1.567, 150: 4.207, 200: 14.903, 300: 43.273, 400: 68.247, 500: 98.773, 1000: 279.993}
+height of explosions relative to Sun: median, 16-84% [ -60. -130.    3.]
+spots within 250 pc: average within 100 pc 3.54 (Sun 0.18), share of spots quieter than ours 0.04; within 150 pc average 8.74 (Sun 4.21), quieter 0.19
+spots within 400 pc: average within 100 pc 2.46 (Sun 0.18), share of spots quieter than ours 0.05; within 150 pc average 7.20 (Sun 4.21), quieter 0.30
+spots within 600 pc: average within 100 pc 1.95 (Sun 0.18), share of spots quieter than ours 0.05; within 150 pc average 5.84 (Sun 4.21), quieter 0.48

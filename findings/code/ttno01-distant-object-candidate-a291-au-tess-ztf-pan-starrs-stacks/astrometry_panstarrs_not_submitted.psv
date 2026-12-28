@@ -1,0 +1,19 @@
+# version=2022
+# observatory
+! mpcCode F51
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+# comment
+! line Archival astrometry from public Pan-STARRS 1 images, not my own observations
+! line Each row is a shift-and-stack along the orbit; exp is the total
+! line obsTime is the mid-exposure time of one image near the middle of the stack
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|exp   |notes|remarks
+TTNO01 |CCD |F51 |2011-12-16T07:27:32.4Z  |  76.686543|+34.264179|0.20 |0.20  |Gaia3 |426   |K    |stack of 12 images, 7 nights, 2011.7-2012.1, S/N 8.4
+TTNO01 |CCD |F51 |2012-12-22T09:31:09.8Z  |  77.557437|+35.316906|0.20 |0.20  |Gaia3 |766   |K    |stack of 19 images, 10 nights, 2012.7-2013.1, S/N 8.9
+TTNO01 |CCD |F51 |2014-01-16T09:03:54.3Z  |  78.094112|+36.373138|0.26 |0.26  |Gaia3 |320   |K    |stack of 8 images, 4 nights, 2013.9-2014.7, S/N 6.3

@@ -1,0 +1,27 @@
+  lam  n  before      f   err  left     A    eA
+0.782 16   7.047  0.472 0.274 0.067 2.936 0.639
+0.871 21  16.355  1.075 0.375 0.066 2.956 0.395
+1.026 21  66.344  2.607 0.481 0.039 3.514 0.228
+1.180 23 108.345  4.263 0.694 0.039 3.513 0.208
+1.649 25 264.235 12.948 1.189 0.049 3.274 0.147
+1.909 12 282.094 14.472 1.435 0.051 3.225 0.153
+2.212 28 286.760 15.459 1.489 0.054 3.171 0.151
+2.594 17 244.800 16.088 1.398 0.066 2.956 0.144
+2.967 11 214.252 17.277 1.353 0.081 2.734 0.138
+3.438 15 181.292 16.353 1.049 0.090 2.612 0.129
+3.939 37 141.990 16.185 1.058 0.114 2.358 0.130
+4.408 51 115.977 20.940 1.276 0.181 1.859 0.127
+4.800 46 107.405 18.296 1.080 0.170 1.922 0.126
+A_J/A_K = 1.11 +- 0.08 (normal dust 2.5 to 3), A_H/A_K = 1.03 +- 0.07 (normal 1.6 to 1.8)
+normal dust only: A at 1 micron                      chi2 252.4 for 13 points [18.6]
+dust with free slope: A, slope                       chi2 26.0 for 13 points [3.984 0.374]
+same share at all colours                            chi2 110.3 for 13 points [0.061]
+fixed share + warm dust: share, mJy at 4.6, T/1000 K chi2 5.0 for 13 points [ 0.044 13.276  0.891]
+fixed share + normal dust: share, A at 1 micron      chi2 10.4 for 13 points [ 0.049 24.995]
+  spread of share, light, T: [[0.038, 11.908, 0.773], [0.049, 14.712, 1.07]]
+flux before 4.95e-13 W/m2; starlight left 4.4%; warm dust 2.4%; sum 6.9%
+luminosity before at 6 and 8 kpc (no foreground dust corrected): [557, 990] Suns
+if the missing light came out from a second, cooler dust shell all around: T, mJy at 4.6 and 3.35 micron: [(150, 0.02, 0.0), (200, 1.07, 0.008), (300, 38.41, 2.035), (500, 321.43, 80.538)]
+NEOWISE 2023.6 and 2024.2: W1 16.1 17.1 mJy, W2 18.0 17.3 mJy
+dust thrown out at 20 km/s for 1.5 years is 6.3 AU away; its temperature there (dark grains, 557 Suns) 537 K
+dust thrown out at 20 km/s for 1.5 years is 6.3 AU away; its temperature there (dark grains, 990 Suns) 620 K

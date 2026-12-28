@@ -1,0 +1,77 @@
+# version=2022
+# observatory
+! mpcCode 568
+! name Maunakea
+# submitter
+! name M. Adkisson
+# observers
+! name Archival exposures; observers as recorded by each archive
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 3.6
+! fRatio 4.2
+! detector CCD
+# comment
+! line Archival measurement: CFHT + MegaCam; public Elixir-processed images from the CADC archive.
+! line Times are UTC mid-exposure. Positions: trail-matched centroid, cubic plate solution on Gaia DR3 stars (proper motions applied).
+! line Uncertainties are 1-sigma, from the centroid S/N and the plate solution.
+trkSub  |mode|stn |obsTime                |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|exp  |notes|remarks
+IH18A02 | CCD|568 |2014-07-27T07:28:55.4Z |247.9798932|-14.8625119|0.080|0.083 |Gaia3 |     |      |    |       |1.167 |60   |ZK   |Stack of 3 exposures on the predicted motion; time is the mid-time of the middle exposure. Image CFHT--2014-07-27T07:28:25 1729573p
+# version=2022
+# observatory
+! mpcCode X11
+! name VLT Survey Telescope
+# submitter
+! name M. Adkisson
+# observers
+! name Archival exposures; observers as recorded by each archive
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 2.6
+! fRatio 5.5
+! detector CCD
+# comment
+! line Archival measurement: VST + OmegaCAM; public raw images from the ESO Science Archive.
+! line Times are UTC mid-exposure. Positions: trail-matched centroid, cubic plate solution on Gaia DR3 stars (proper motions applied).
+! line Uncertainties are 1-sigma, from the centroid S/N and the plate solution.
+trkSub  |mode|stn |obsTime                |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|exp  |notes|remarks
+IH18A02 | CCD|X11 |2018-07-07T08:11:07.4Z |352.7801133|-27.4235217|0.231|0.205 |Gaia3 |22.2 |0.33  |Sr  |Gaia3  |0.920 |360  |ZtF  |Image OMEGA.2018-07-07T08:08:07.490
+IH18A02 | CCD|X11 |2018-07-07T08:24:36.3Z |352.7835074|-27.4261973|0.134|0.120 |Gaia3 |21.5 |0.31  |Sr  |Gaia3  |1.170 |360  |Zt   |Image OMEGA.2018-07-07T08:21:36.331
+IH18A02 | CCD|X11 |2018-07-07T08:31:20.6Z |352.7852795|-27.4275727|0.168|0.150 |Gaia3 |21.7 |0.31  |Sr  |Gaia3  |1.067 |360  |Zt   |Image OMEGA.2018-07-07T08:28:20.643
+IH18A02 | CCD|X11 |2018-07-07T08:38:11.5Z |352.7870160|-27.4289518|0.197|0.176 |Gaia3 |21.9 |0.32  |Sr  |Gaia3  |0.991 |360  |ZtF  |Image OMEGA.2018-07-07T08:35:11.584
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Adkisson
+# observers
+! name Archival exposures; observers as recorded by each archive
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 4.0
+! fRatio 2.7
+! detector CCD
+# comment
+! line Archival measurement: Blanco 4-m + DECam; public images from the NOIRLab Astro Data Archive (InstCal products).
+! line Times are UTC mid-exposure. Positions: trail-matched centroid, cubic plate solution on Gaia DR3 stars (proper motions applied).
+! line Uncertainties are 1-sigma, from the centroid S/N and the plate solution.
+trkSub  |mode|stn |obsTime                |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|exp  |notes|remarks
+IH18A02 | CCD|W84 |2018-09-14T06:24:51.4Z |  1.4586249|-49.6769152|0.050|0.050 |Gaia3 |21.0 |0.10  |Sr  |UNK    |1.715 |90   |Z    |Image c4d_180914_062406_ooi_r_v1
+IH18A02 | CCD|W84 |2018-09-14T06:26:48.9Z |  1.4583674|-49.6770865|0.050|0.050 |Gaia3 |21.0 |0.10  |Si  |UNK    |1.572 |90   |Z    |Image c4d_180914_062603_ooi_i_v1
+IH18A02 | CCD|W84 |2018-09-14T06:28:47.1Z |  1.4581114|-49.6772661|0.050|0.050 |Gaia3 |21.5 |0.10  |Sg  |UNK    |1.593 |90   |Z    |Image c4d_180914_062802_ooi_g_v1
+IH18A02 | CCD|W84 |2018-09-19T05:53:56.8Z |  0.5971251|-50.1875025|0.074|0.072 |Gaia3 |21.2 |0.16  |Sz  |UNK    |0.945 |90   |ZF   |Image c4d_180919_055311_ooi_z_v1
+IH18A02 | CCD|W84 |2018-10-19T03:21:45.0Z |356.9202814|-47.5418317|0.077|0.085 |Gaia3 |21.3 |0.14  |Sz  |UNK    |1.018 |90   |Z    |Image c4d_181019_032100_ooi_z_v1
+IH18A02 | CCD|W84 |2018-11-09T04:31:17.9Z |358.4688385|-41.3540030|0.055|0.063 |Gaia3 |21.9 |0.12  |Sr  |UNK    |1.258 |90   |Z    |Image c4d_181109_043032_ooi_r_v1
+IH18A02 | CCD|W84 |2018-11-09T04:33:16.2Z |358.4690372|-41.3535046|0.080|0.091 |Gaia3 |22.6 |0.13  |Sg  |UNK    |1.088 |90   |Z    |Image c4d_181109_043231_ooi_g_v1
+IH18A02 | CCD|W84 |2018-11-15T01:11:40.5Z |359.5162804|-39.2612352|0.105|0.131 |Gaia3 |22.1 |0.16  |Si  |UNK    |0.934 |90   |ZF   |Image c4d_181115_011055_ooi_i_v1
+IH18A02 | CCD|W84 |2018-11-28T03:29:54.9Z |  2.6025138|-34.2436668|0.060|0.071 |Gaia3 |22.2 |0.12  |Sr  |UNK    |1.197 |90   |Zt   |Image c4d_181128_032909_ooi_r_v1
+IH18A02 | CCD|W84 |2018-11-28T03:31:53.6Z |  2.6028406|-34.2431197|0.063|0.075 |Gaia3 |22.8 |0.13  |Sg  |UNK    |1.117 |90   |Zt   |Image c4d_181128_033108_ooi_g_v1
+IH18A02 | CCD|W84 |2021-06-02T04:02:34.4Z |230.4326505|+10.3752665|0.104|0.099 |Gaia3 |     |      |    |       |0.939 |50   |ZF   |Found by forced search at the predicted position. Image c4d_210602_040209_ooi_r_v1_S10
+IH18A02 | CCD|W84 |2021-06-02T04:03:52.4Z |230.4324467|+10.3751610|0.097|0.093 |Gaia3 |     |      |    |       |0.879 |50   |ZF   |Found by forced search at the predicted position. Image c4d_210602_040327_ooi_g_v1_S10

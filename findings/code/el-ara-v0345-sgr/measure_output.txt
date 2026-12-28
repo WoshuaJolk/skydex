@@ -1,0 +1,59 @@
+A. Period by window (days; the error adds 2.2% random wander per cycle to the fit error)
+EL Ara     plates  1896.6-1910.5: 334.4 +- 2.0   (21 nights seen, 284 limits; next best period more than 5% away 176, worse by 30)
+EL Ara     plates  1914.5-1929.4: 325.2 +- 2.1   (31 nights seen, 249 limits; next best period more than 5% away 165, worse by 11)
+EL Ara     plates  1930.3-1939.8: 322.8 +- 2.3   (60 nights seen, 268 limits; next best period more than 5% away 341, worse by 192)
+EL Ara     plates  1940.6-1950.4: 318.6 +- 2.1   (77 nights seen, 441 limits; next best period more than 5% away 160, worse by 118)
+EL Ara     plates  1970.6-1988.3: 304.4 +- 1.6   (32 nights seen, 81 limits; next best period more than 5% away 152, worse by 13)
+EL Ara     asas3   2001.1-2009.3: 290.1 +- 2.0   (234 nights seen, 0 limits; next best period more than 5% away 193, worse by 246)
+EL Ara     gaia    2014.7-2019.8: 286.2 +- 2.8   (45 nights seen, 0 limits; next best period more than 5% away 302, worse by 59)
+V0345 Sgr  plates  1889.8-1910.5: 229.4 +- 0.9   (44 nights seen, 232 limits; next best period more than 5% away 282, worse by 61)
+V0345 Sgr  plates  1913.7-1929.7: 234.1 +- 1.0   (58 nights seen, 236 limits; next best period more than 5% away 172, worse by 126)
+V0345 Sgr  plates  1930.3-1939.7: 237.4 +- 1.4   (99 nights seen, 220 limits; next best period more than 5% away 287, worse by 442)
+V0345 Sgr  plates  1940.2-1952.6: 239.5 +- 1.2   (101 nights seen, 350 limits; next best period more than 5% away 180, worse by 244)
+V0345 Sgr  plates  1970.6-1989.7: 247.6 +- 1.0   (34 nights seen, 48 limits; next best period more than 5% away 375, worse by 69)
+V0345 Sgr  asas3   2001.3-2009.9: 253.2 +- 1.6   (239 nights seen, 0 limits; next best period more than 5% away 381, worse by 278)
+V0345 Sgr  gaia    2014.7-2019.8: 254.8 +- 2.3   (33 nights seen, 0 limits; next best period more than 5% away 268, worse by 103)
+DL Pav     plates  1889.6-1910.4: 231.2 +- 0.9   (67 nights seen, 293 limits; next best period more than 5% away 338, worse by 229)
+DL Pav     plates  1913.7-1928.8: 229.3 +- 1.1   (48 nights seen, 227 limits; next best period more than 5% away 283, worse by 100)
+DL Pav     plates  1931.5-1939.8: 232.2 +- 1.4   (129 nights seen, 219 limits; next best period more than 5% away 175, worse by 633)
+DL Pav     plates  1940.3-1951.7: 230.8 +- 1.2   (208 nights seen, 429 limits; next best period more than 5% away 169, worse by 1191)
+DL Pav     plates  1971.6-1989.5: 231.4 +- 1.0   (46 nights seen, 69 limits; next best period more than 5% away 282, worse by 181)
+DL Pav     asas3   2000.9-2009.9: 231.2 +- 1.4   (231 nights seen, 0 limits; next best period more than 5% away 155, worse by 168)
+DL Pav     gaia    2014.7-2019.9: 230.5 +- 1.9   (44 nights seen, 0 limits; next best period more than 5% away 243, worse by 150)
+QX Ara     plates  1889.5-1911.7: 232.1 +- 0.9   (72 nights seen, 346 limits; next best period more than 5% away 284, worse by 212)
+QX Ara     plates  1913.5-1929.5: 229.2 +- 1.0   (62 nights seen, 286 limits; next best period more than 5% away 282, worse by 89)
+QX Ara     plates  1930.5-1939.6: 231.9 +- 1.4   (100 nights seen, 226 limits; next best period more than 5% away 341, worse by 444)
+QX Ara     plates  1940.2-1953.4: 230.8 +- 1.1   (184 nights seen, 407 limits; next best period more than 5% away 282, worse by 1093)
+QX Ara     plates  1970.4-1989.3: 230.2 +- 0.9   (44 nights seen, 54 limits; next best period more than 5% away 282, worse by 59)
+QX Ara     asas3   2001.1-2009.6: 228.9 +- 1.4   (341 nights seen, 0 limits; next best period more than 5% away 153, worse by 1337)
+QX Ara     gaia    2014.7-2019.8: 228.8 +- 2.1   (39 nights seen, 0 limits; next best period more than 5% away 243, worse by 112)
+
+B. One count of cycles, 1890s to 2020; C. prediction of the even years
+EL Ara: misfit constant 2290 (best 288.8 d), steady change 1341, with a bend 987, for 500 nights
+   steady  1900: 341.5  1920: 330.7  1940: 320.6  1960: 311.1  1980: 302.1  2005: 291.6  2017: 286.8  change 1900 to 2017 -16.0%
+   bend    1900: 334.7  1920: 328.3  1940: 320.6  1960: 312.0  1980: 302.6  2005: 290.0  2017: 283.7  change 1900 to 2017 -15.3%
+   even years, constant: median miss 0.97 mag on 109 nights; brighter than the plate limit by over 0.3 mag on 115 of 685 nights without the star
+   even years, steady  : median miss 0.54 mag on 109 nights; brighter than the plate limit by over 0.3 mag on 76 of 685 nights without the star
+   even years, bend    : median miss 0.52 mag on 109 nights; brighter than the plate limit by over 0.3 mag on 43 of 685 nights without the star
+V0345 Sgr: misfit constant 3239 (best 253.3 d), steady change 1011, with a bend 977, for 608 nights
+   steady  1900: 229.4  1920: 233.7  1940: 238.3  1960: 243.0  1980: 247.8  2005: 254.3  2017: 257.4  change 1900 to 2017 +12.2%
+   bend    1900: 229.0  1920: 233.7  1940: 238.4  1960: 243.1  1980: 247.7  2005: 253.5  2017: 256.2  change 1900 to 2017 +11.9%
+   even years, constant: median miss 0.99 mag on 151 nights; brighter than the plate limit by over 0.3 mag on 177 of 619 nights without the star
+   even years, steady  : median miss 0.44 mag on 151 nights; brighter than the plate limit by over 0.3 mag on 27 of 619 nights without the star
+   even years, bend    : median miss 0.43 mag on 151 nights; brighter than the plate limit by over 0.3 mag on 34 of 619 nights without the star
+DL Pav: misfit constant 1413 (best 230.9 d), steady change 1189, with a bend 1153, for 773 nights
+   steady  1900: 230.4  1920: 230.7  1940: 230.9  1960: 231.2  1980: 231.4  2005: 231.7  2017: 231.9  change 1900 to 2017 +0.6%
+   bend    1900: 230.1  1920: 230.7  1940: 231.0  1960: 231.2  1980: 231.3  2005: 231.1  2017: 230.9  change 1900 to 2017 +0.4%
+   even years, constant: median miss 0.32 mag on 254 nights; brighter than the plate limit by over 0.3 mag on 56 of 630 nights without the star
+   even years, steady  : median miss 0.27 mag on 254 nights; brighter than the plate limit by over 0.3 mag on 52 of 630 nights without the star
+   even years, bend    : median miss 0.27 mag on 254 nights; brighter than the plate limit by over 0.3 mag on 51 of 630 nights without the star
+QX Ara: misfit constant 1774 (best 230.6 d), steady change 1751, with a bend 1475, for 842 nights
+   steady  1900: 230.8  1920: 230.7  1940: 230.6  1960: 230.6  1980: 230.5  2005: 230.4  2017: 230.3  change 1900 to 2017 -0.2%
+   bend    1900: 229.9  1920: 230.6  1940: 230.9  1960: 230.8  1980: 230.4  2005: 229.2  2017: 228.5  change 1900 to 2017 -0.6%
+   even years, constant: median miss 0.43 mag on 230 nights; brighter than the plate limit by over 0.3 mag on 47 of 696 nights without the star
+   even years, steady  : median miss 0.51 mag on 230 nights; brighter than the plate limit by over 0.3 mag on 56 of 696 nights without the star
+   even years, bend    : median miss 0.45 mag on 230 nights; brighter than the plate limit by over 0.3 mag on 44 of 696 nights without the star
+
+D. NEOWISE
+EL Ara: 21 visits 2014.2 to 2024.2, best 284.6 d (about 2 sigma: 282 to 287); next best 185 d, worse by 26
+V0345 Sgr: 20 visits 2014.8 to 2024.3, best 259.2 d (about 2 sigma: 258 to 261); next best 235 d, worse by 56

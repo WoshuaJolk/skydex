@@ -1,0 +1,14 @@
+{
+ "point_source_f129": true,
+ "snr_min": {"F129": 8, "F146": 8, "F106": 5},
+ "match_arcsec": 0.12,
+ "k1_f129_f146_max": -0.10, "k1_plus_2sigma_max": 0.02,
+ "k2_f106_f129_min": 0.38, "k2_minus_2sigma_min": 0.10,
+ "k3_f087_f129_min": 2.0, "k3_limit_sigma": 3,
+ "k4_f129_f213_max": 0.05, "k4_limit_sigma": 3,
+ "k5_video_j_h_vega_minus_2sigma_max": 0.35,
+ "video_j_eso_max": 24.2,
+ "motion": {"min_offset_arcsec": 0.30, "n_sigma": 5},
+ "leak_limit": {"total_objects": 2.0, "fraction_of_surviving_T4plus": 0.10, "fraction_95pct_upper": 0.20, "fraction_any_bin": 0.25},
+ "bins_j_eso": [20.5, 22, 23, 23.7, 24.2]
+}

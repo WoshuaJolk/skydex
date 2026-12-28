@@ -1,0 +1,19 @@
+1. MOTIONS, mas/yr (east, north)
+  star A                         0.014 +- 0.007, 0.449 +- 0.007   (87 visits)
+  star B if it moved straight    4.82, 2.05   (61 visits; it misses them by 2.3 mas, so it does not move straight)
+  star B with a hidden orbit     1.78 (-1.13 to 3.25), 1.69 (1.06 to 2.02)   (58 of 61 visits; 413 effective draws)
+  the pair                       0.76 (-0.47 to 1.36), 0.96 (0.71 to 1.11)
+
+2. THE HIDDEN BODY: period 8.04 (5.51 to 23.37) years, mass if dark 0.11 (0.10 to 0.15) Suns; B plus hidden body hold 0.42 (0.37 to 0.47) of the mass
+
+3. CLOSEST PASS, middle value (95% range)
+  star A alone, as published                           0.22 (0.21 to 0.23) pc, 1.17 Myr ago, under 0.25 pc: 1.0000, under 1 pc: 1.000
+  PAIR WITH THE HIDDEN ORBIT (main result)             0.60 (0.39 to 0.86) pc, 1.17 Myr ago, under 0.25 pc: 0.0000, under 1 pc: 0.999
+  same, other model of the Galaxy                      0.61 (0.39 to 0.88) pc, 1.17 Myr ago, under 0.25 pc: 0.0000, under 1 pc: 0.999
+  same, star A of 0.80 Suns (StePPeD's mass)           0.57 (0.37 to 0.81) pc, 1.17 Myr ago, under 0.25 pc: 0.0000, under 1 pc: 1.000
+  same, noise 0.28 mas per visit                       0.60 (0.41 to 0.83) pc, 1.17 Myr ago, under 0.25 pc: 0.0000, under 1 pc: 1.000
+  same, noise 0.45 mas per visit                       0.61 (0.38 to 0.90) pc, 1.17 Myr ago, under 0.25 pc: 0.0005, under 1 pc: 0.997
+  Gaia DR4's own orbit for star B (weak, 1.7 sigma)    0.66 (0.41 to 1.44) pc, 1.17 Myr ago, under 0.25 pc: 0.0000, under 1 pc: 0.847
+  for comparison, star B taken as moving straight: 1.22 pc
+
+4. PLANTED TEST: 114 of 200 made-up systems had enough draws; true motion inside the 68% range in 63%, inside the 95% range in 95%

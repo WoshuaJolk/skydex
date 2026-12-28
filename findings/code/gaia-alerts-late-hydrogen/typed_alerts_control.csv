@@ -1,0 +1,140 @@
+gaia_alert,name,gaia_type,type_latest_supernovae_list,halpha_like_line,redshift_used,redshift_halpha,M_G_200d,M_G_300d,hydrogen_over_iron_calcium_dchi2,visits,passes,grade
+Gaia19bqm,AT2019ejv,AGN,,False,,,,,,,False,
+Gaia19dbt,AT2019lpo,AGN,,False,,,,,,,False,
+Gaia17bpj,AT2017exd,BL Lac,,False,,,,,,,False,
+Gaia17bqd,AT2017ezy,BL Lac,,False,,,,,,,False,
+Gaia18dyt,AT2018kuu,BL Lac,,False,,,,,,,False,
+Gaia16bld,AT2016gwt,CV,,False,,,,,,,False,
+Gaia18bzz,AT2018equ,CV,,False,,,,,,,False,
+Gaia18crd,AT2018gln,CV,,False,,,,,,,False,
+Gaia18dba,AT2018hkt,CV,,False,,,,,,,False,
+Gaia19aya,AT2019bsg,CV,,False,,,,,,,False,
+Gaia19bkb,AT2019dpb,CV,,False,,,,,,,False,
+Gaia18bvg,AT2018dya,Nova,,False,,,,,,,False,
+Gaia18ccb,AT2018ewa,Nova,,True,,0.0,,,24.3,9.0,False,
+Gaia16awz,AT2016elj,QSO,,False,,,,,,,False,
+Gaia17czm,AT2017ije,QSO,,False,,,,,,,False,
+Gaia18bzc,AT2018enz,QSO,,False,,,,,,,False,
+Gaia18dug,AT2018juj,QSO,,False,,,,,,,False,
+Gaia18dyu,AT2018kuv,QSO,,False,,,,,,,False,
+Gaia19agv,AT2019yt,QSO,,False,,,,,,,False,
+Gaia19did,AT2019cfz,QSO,,False,,,,,,,False,
+Gaia19dzq,AT2019pvw,QSO,,False,,,,,,,False,
+Gaia19ead,AT2019pwq,QSO,,True,0.1723,0.172,,,5.9,1.0,False,
+Gaia16apd,SN2016eay,SLSN,SLSN-Ic,False,,,,,,,False,
+Gaia17biu,SN2017egm,SLSN,SLSN-I,False,,,,,,,False,
+Gaia17cbp,SN2017gci,SLSN,SLSN-I,False,,,,,,,False,
+Gaia19afu,SN2018kyt,SLSN,SLSN-I,False,,,,,,,False,
+Gaia19amt,SN2018hti,SLSN,SLSN-I,False,,,,,,,False,
+Gaia19bdz,SN2019cmv,SLSN,SLSN-II,True,0.097,0.098,-18.7,-18.2,2.6,11.0,True,B
+Gaia19bsc,SN2019cqc,SLSN,SLSN-I,True,0.118,0.118,-18.7,-18.1,12.7,5.0,True,B
+Gaia19bsz,SN2019fdr,SLSN,,True,0.2723,0.272,-22.3,,86.3,8.0,True,A
+Gaia19dmp,AT2019mzv,SLSN,unk,True,0.0963,0.096,,,-0.8,3.0,False,
+Gaia19duu,SN2019meh,SLSN,SLSN-II,True,0.093,0.094,-21.6,,0.9,2.0,True,B
+Gaia16aoq,SN2016adl,SN II,II,True,0.007,0.004,-12.6,,10.4,5.0,False,
+Gaia16bmw,AT2016hdx,SN II,II,True,0.017,0.02,,,2.8,4.0,False,
+Gaia16cdn,SN2016iyk,SN II,II,True,0.016,0.026,-14.1,,4.9,4.0,False,
+Gaia17acz,SN2016iyz,SN II,IIP,True,0.0106,0.016,-13.2,-12.3,1.8,4.0,False,
+Gaia17alx,SN2017anf,SN II,II,False,,,,,,,False,
+Gaia17aqs,SN2017ahn,SN II,II,False,,,,,,,False,
+Gaia17axu,SN2017bzb,SN II,II,True,0.0031,0.002,-14.6,-13.6,51.5,19.0,False,
+Gaia17cqf,SN2017hky,SN II,II,False,,,,,,,False,
+Gaia17daj,AT2017hxj,SN II,unk,True,0.0234,0.016,,,0.2,1.0,False,
+Gaia18adx,SN2018hi,SN II,II,True,0.022,0.024,-14.9,,17.6,5.0,False,
+Gaia18ahv,SN2018nq,SN II,II,True,0.01,0.016,,,64.2,9.0,False,
+Gaia18apd,SN2018gn,SN II,II,True,0.0376,0.036,-18.3,-18.0,516.0,13.0,True,A
+Gaia18axx,SN2018amc,SN II,II,True,0.01,0.01,-13.6,-12.9,13.4,14.0,False,
+Gaia18bkf,SN2018cgj,SN II,II,True,0.0124,0.02,-13.4,-12.9,2.7,5.0,False,
+Gaia18bvk,SN2018dfy,SN II,IIn,True,0.0135,0.02,,,9.7,2.0,False,
+Gaia18cir,SN2018evy,SN II,II,True,0.018,0.022,-13.8,,2.3,10.0,False,
+Gaia18cnh,SN2018fif,SN II,II,False,,,,,,,False,
+Gaia18cur,SN2018fru,SN II,II,True,0.0103,0.008,-14.1,-13.0,4.5,6.0,False,
+Gaia18dff,SN2018hna,SN II,II,True,0.0024,0.0,-13.9,-12.8,127.0,19.0,False,
+Gaia18dia,SN2018hfg,SN II,IIn,True,0.024,0.02,-16.1,-14.0,75.4,30.0,False,
+Gaia19abx,SN2018lcd,SN II,,False,,,,,,,False,
+Gaia19brv,SN2019ejj,SN II,II,False,,,,,,,False,
+Gaia19ciw,SN2019fcc,SN II,,True,0.0126,0.016,-14.2,,4.9,11.0,False,
+Gaia19aiw,SN2018ktv,SN IIL,IIL,True,0.0279,0.024,,,22.0,4.0,False,
+Gaia15acz,,SN IIP,IIP,True,0.018,0.016,-13.7,,5.7,15.0,False,
+Gaia16bco,AT2016fqb,SN IIP,IIP,False,,,,,,,False,
+Gaia17bmy,SN2017eaw,SN IIP,IIP,True,,0.0,,,1.4,16.0,False,
+Gaia17bxi,SN2017fem,SN IIP,IIP,True,0.0142,0.018,-13.2,,0.7,2.0,False,
+Gaia18afw,SN2017ivu,SN IIP,IIP,True,0.006,0.008,-12.8,-11.6,1.5,15.0,False,
+Gaia18bkh,SN2018cgq,SN IIP,IIP,True,0.0143,0.014,,,4.3,2.0,False,
+Gaia18buo,SN2018cur,SN IIP,IIP,False,,,,,,,False,
+Gaia15aet,,SN IIb,IIb,True,0.0243,0.024,-13.7,,2.5,2.0,False,
+Gaia16abm,SN2015bi,SN IIb,IIb,True,,0.0,,,-7.5,3.0,False,
+Gaia17apq,SN2017cao,SN IIb,IIb,False,,,,,,,False,
+Gaia18chi,SN2018fex,SN IIb,IIb,False,,,,,,,False,
+Gaia18dgk,SN2018hoa,SN IIb,IIb,True,0.011,0.022,-13.3,-13.2,8.3,8.0,False,
+Gaia19bbe,SN2019aur,SN IIb,IIb,True,0.0124,0.0,,,-5.6,12.0,False,
+Gaia19cbs,SN2019gaf,SN IIb,IIb,False,,,,,,,False,
+Gaia15aev,,SN IIn,IIn,True,0.0195,0.01,-16.0,-15.1,-3.2,15.0,False,
+Gaia16aab,AT2016dbm,SN IIn,IIn,False,,,,,,,False,
+Gaia16aec,AT2016drl,SN IIn,IIn,False,,,,,,,False,
+Gaia16ate,SN2016eei,SN IIn,IIn,True,0.06,0.058,-18.8,-18.5,123.6,16.0,True,A
+Gaia16bug,SN2016idl,SN IIn,IIn,True,0.0423,0.042,-18.4,-16.6,52.7,10.0,True,A
+Gaia16buy,SN2016ieq,SN IIn,IIn,True,0.066,0.064,-19.6,-19.4,686.8,8.0,True,A
+Gaia16bxg,SN2016fir,SN IIn,IIn,True,0.1269,0.128,-19.6,-18.9,11.7,11.0,True,B
+Gaia17blw,SN2017eni,SN IIn,IIn,True,0.0816,0.078,-18.3,-17.5,7.1,9.0,True,B
+Gaia17bro,SN2017fck,SN IIn,IIn,True,0.0944,0.094,-17.7,,-1.9,7.0,True,B
+Gaia17ccy,SN2017gas,SN IIn,IIn,True,0.01,0.01,-17.5,-17.0,41.2,13.0,True,A
+Gaia17cha,SN2017gra,SN IIn,IIn,True,0.0658,0.062,-18.9,-18.0,291.1,15.0,True,A
+Gaia17cji,SN2017gvb,SN IIn,IIn,True,0.0303,0.028,-16.8,-16.5,1231.6,16.0,True,A
+Gaia17cyk,SN2017hrq,SN IIn,IIn,True,0.055,0.048,-19.5,-19.1,107.5,12.0,True,A
+Gaia17dgr,SN2017hcd,SN IIn,IIn,True,0.035,0.032,-16.7,,409.5,5.0,True,A
+Gaia17dkh,SN2017jfs,SN IIn,IIn,False,,,,,,,False,
+Gaia18anr,SN2018zd,SN IIn,IIn,True,0.003,0.002,-12.2,-11.4,123.8,11.0,False,
+Gaia18awc,SN2017ijn,SN IIn,IIn,True,0.05,0.046,-19.3,,873.7,14.0,True,A
+Gaia18azt,SN2018awp,SN IIn,IIn,True,0.07,0.066,-19.0,-17.9,165.3,34.0,True,A
+Gaia18bmg,SN2018aqn,SN IIn,IIn,False,,,,,,,False,
+Gaia18bog,SN2018bga,SN IIn,IIn,True,0.0453,0.036,-16.4,-15.8,162.4,7.0,False,
+Gaia18bpg,SN2018civ,SN IIn,IIn,False,,,,,,,False,
+Gaia18bpl,SN2018bwr,SN IIn,IIn,True,0.0449,0.042,-19.2,-18.6,169.7,22.0,True,A
+Gaia18cee,SN2018dyv,SN IIn,IIn,True,0.0398,0.04,-16.4,,171.3,3.0,False,
+Gaia18cyy,SN2018gkf,SN IIn,IIn,True,0.0838,0.08,-17.3,,20.4,5.0,True,A
+Gaia18dii,SN2018cvk,SN IIn,IIn,True,0.0247,0.022,-16.5,-15.8,931.9,38.0,True,A
+Gaia19ach,SN2018kyv,SN IIn,IIn,False,,,,,,,False,
+Gaia19aid,SN2019qt,SN IIn,IIn,True,0.035,0.032,-16.2,,272.3,8.0,False,
+Gaia19aim,SN2018lmy,SN IIn,,True,0.0512,0.05,-19.0,-18.7,1571.7,11.0,True,A
+Gaia19aky,SN2019alr,SN IIn,IIn,True,0.083,0.08,-19.0,-17.8,40.5,7.0,True,A
+Gaia19alq,SN2018hse,SN IIn,IIn,False,,,,,,,False,
+Gaia19asm,SN2018lkg,SN IIn,IIn,True,0.0143,0.014,-18.2,-17.4,51.9,71.0,True,A
+Gaia19aup,SN2018khh,SN IIn,IIn,True,0.0229,0.02,-15.7,,103.6,9.0,False,
+Gaia19buh,SN2019ejp,SN IIn,IIn,True,0.118,0.114,-18.7,,0.4,7.0,True,B
+Gaia19cag,SN2019esa,SN IIn,IIn,True,0.0059,0.0,-15.6,,63.3,7.0,False,
+Gaia19dgz,SN2019kud,SN IIn,IIn,True,0.0324,0.03,,,392.8,3.0,False,
+Gaia16bxa,SN2016iks,SN Ia,Ia-CSM,True,0.063,0.062,-18.6,,97.8,7.0,True,A
+Gaia18bzv,SN2018eqq,SN Ia,Ia,False,,,,,,,False,
+Gaia18cdg,SN2018fay,SN Ia,Ia-91T,False,,,,,,,False,
+Gaia18cwq,SN2018fub,SN Ia,Ia,False,,,,,,,False,
+Gaia18dpc,SN2018iuu,SN Ia,Ia,False,,,,,,,False,
+Gaia18dwd,SN2018evt,SN Ia,Ia-91T,True,0.025,0.022,-18.0,,17.8,7.0,True,B
+Gaia17boz,SN2017eby,SN Ia-CSM,Ia-CSM/IIn,True,0.0813,0.078,-18.6,-17.2,8.3,9.0,True,B
+Gaia18cve,SN2018gkx,SN Ia-CSM,Ia-CSM,False,,,,,,,False,
+Gaia19ajw,SN2019agi,SN Ia-CSM,Ia-CSM,True,0.0596,0.054,-17.2,-16.7,102.5,40.0,True,A
+Gaia16bzz,SN2016gxp,SN Ia-pec,Ia-91T,True,0.1303,0.13,-18.2,,-12.4,7.0,True,B
+Gaia19bqv,SN2019ein,SN Ia-pec,Ia-pec,False,,,,,,,False,
+Gaia17car,SN2017gbb,SN Iax,Ia-02cx,False,,,,,,,False,
+Gaia18afs,SN2018jq,SN Ib,Ib,False,,,,,,,False,
+Gaia18bam,SN2018alc,SN Ib,Ib,False,,,,,,,False,
+Gaia18dcg,SN2018hmk,SN Ib,Ib,False,,,,,,,False,
+Gaia16bjf,SN2016gkm,SN Ib/c,Ib/c,False,,,,,,,False,
+Gaia18boc,SN2018cqg,SN Ib/c,Ibc,True,,0.0,,,-125.8,6.0,False,
+Gaia18bvl,SN2018ebt,SN Ib/c,Ic-BL,True,,0.0,,,-92.4,4.0,False,
+Gaia15aer,,SN Ic,Ic,False,,,,,,,False,
+Gaia16bxt,SN2016iae,SN Ic,Ic,True,0.0035,0.0,-12.0,,-9.0,4.0,False,
+Gaia17bjw,SN2017ein,SN Ic,Ic,False,,,,,,,False,
+Gaia17dfz,SN2017iwh,SN Ic,Ic,False,,,,,,,False,
+Gaia17dgz,SN2017ixh,SN Ic,Ib/c,False,,,,,,,False,
+Gaia18cvx,SN2018gsk,SN Ic,Ic,True,0.0116,0.012,-13.4,,-4.9,1.0,False,
+Gaia18dfp,SN2018gwo,SN Ic,Ic,True,0.1163,0.116,,,-33.2,2.0,False,
+Gaia19ayk,SN2019yz,SN Ic,Ic,True,0.0064,0.0,-12.6,,-190.9,8.0,False,
+Gaia16acf,SN2016G,SN Ic-BL,Ic-BL,False,,,,,,,False,
+Gaia16arp,SN2016coi,SN Ic-BL,Ic-BL,True,0.0036,0.0,-13.2,-11.1,-282.6,17.0,False,
+Gaia18cyc,AT2018fyk,TDE,,False,,,,,,,False,
+Gaia18dpo,AT2018iih,TDE,,False,,,,,,,False,
+Gaia19bpt,AT2019ehz,TDE,,False,,,,,,,False,
+Gaia19bvo,AT2019azh,TDE,,False,,,,,,,False,
+Gaia19eks,AT2019qiz,TDE,,False,,,,,,,False,
+Gaia19awk,AT2019bqc,YSO,,False,,,,,,,False,

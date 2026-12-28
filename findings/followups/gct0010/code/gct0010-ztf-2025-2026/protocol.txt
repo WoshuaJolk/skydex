@@ -1,0 +1,20 @@
+pilot.txt
+
+GCT0010, NSC0202, independent camera test. Fit eight NSC positions plus the 2024 December 9 and 10 DECam positions (only two accepted with at least 10 ties and a PSF fit above 5). Keep position fixed. Query public ZTF r difference cutouts for one quality-selected deepest exposure per date. Reject edges, masks, highly flagged imagery. Fit a circular Gaussian matched filter at the fixed I41 prediction and at a 21 by 21 offset lattice with step 4.5 arcsec, no central neighbors within 6 arcsec. Convert scores to robust units with control median and MAD and clip to +/-3.5. Primary score is unweighted sum divided by sqrt count. Require at least 80% coverage at controls and >200 such controls. Require both 2020 season and all other seasons independently positive, total above max absolute displaced score and at least 5 units. Report any 2025-26 extension separately. No recentring.
+Mon Dec 28 07:27:38 UTC 2026
+
+limits.txt
+
+The first 48 public 2020 to 2023 ZTF r-band cutouts were examined at the nominal prediction. Any other imagery from 2018 to 2024 is a replication within the published baseline. The primary prospective extension test uses 2025+ observations jointly with the same filters and fixed controls as pilot.txt. No pixel scores from 2025 or 2026 have been examined. Require this later group to exceed the maximum absolute score of the displaced tracks, score > 5, at least eight nights, positive totals in each year with at least three usable nights, and at least two detections in a second camera epoch stack. Test each year separately and avoid claiming a last-date position from an average. A separate control reruns angular offsets and PSF centering on the later images and tests the published NSC-only fit without the late DECam nights. All scores are relative to the empirical control grid.
+Mon Dec 28 07:33:53 UTC 2026
+6af149a83d9194f0cdec6a2c45d6166dc71ffb66d45e5d82f78f2ea6b3a2e452  ztest.py
+00ed0e2c968782022375648a71748aeef5ffb053729ee2a6e900d9cbe577200e  fit24.py
+40e7cf7383f1219339e977cdc80cb47771ec1bf760966af80d300440aa3a2f29  decam.csv
+cbc0eb8343163da3535f4ce1ce3bc0c3e5a1d159e7a38b5ad10f01c5cfb2e6e8  pilot.txt
+Interpret the replication requirement as two separate annual stacks (2025, 2026) each beating all absolute spatial controls with positive central score. Also report the number of individual images with center score greater than 3. Individual images are not used for astrometry.
+Mon Dec 28 07:34:01 UTC 2026
+
+science.txt
+
+The annual maximum-control criterion failed for 2026 in the ZTF difference images. There are extreme cutout values, including on the target, and nearly flat regions. Check *all* 66 additional epochs on original ZTF r science images with the same model, without filtering by the prior results. This is a reduction check with shared photons. Use a robustly clipped image at 5 MAD noise units and a local difference of Gaussians at the seeing sigma and 3 times that value to suppress diffuse light. Evaluate the same grid, temporal clipping, stacking, 80% coverage and max-absolute-control criterion. Also compare the two years and visualize the 2026 field. All tests after inspecting the formal annual failure are exploratory.
+Mon Dec 28 07:37:20 UTC 2026

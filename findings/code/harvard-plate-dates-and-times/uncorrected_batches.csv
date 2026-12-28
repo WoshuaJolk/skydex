@@ -1,0 +1,6 @@
+batch,plates,correction,cause,status
+"FA 13691-13884, 1958",191.0,"unknown, hours",wrong site longitude and probably clock time,times are wrong; correction not found
+"MC 39224-39676, 1975-76",,variable,clock time read as star time,"likely: darkness and minute signature only; 230 plates in range 39224-39610, not all wrong"
+"AM 16635-16722 and AX 917-995, 1924-25",166.0,about -0.4 h,San Jose site position probably wrong,likely: stars
+"KA 284-664, 1947-48",,variable,probably clock time read as star time,"likely: darkness only; 303 plates in range, not all wrong"
+FA Oct 1946 and Oct 1947,108.0,about +1.5 h,clock time read as star time,"likely: stars, some darkness"

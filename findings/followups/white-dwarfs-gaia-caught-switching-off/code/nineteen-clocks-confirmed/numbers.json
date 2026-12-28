@@ -1,0 +1,854 @@
+[
+ {
+  "star": 1,
+  "gaia_dr4": "4909542996837627648",
+  "name": null,
+  "new": false,
+  "ra": 22.272945,
+  "dec": -58.144778,
+  "period_h": 0.7593071646,
+  "period_err_h": 1.3e-08,
+  "mid_eclipse_bmjd_utc": 59356.291659,
+  "mid_eclipse_err_s": 2.4,
+  "half_length_s": [
+   38.7,
+   35.9,
+   41.4
+  ],
+  "half_crossing_s": [
+   17.2,
+   11.7,
+   24.1
+  ],
+  "atlas_exposures_all": 1703,
+  "atlas_in_eclipse": 37,
+  "atlas_depth": [
+   0.866,
+   0.048
+  ],
+  "atlas_sigma": 14.4,
+  "largest_of_1500_wrong_periods": 4.0,
+  "light_left_cyan": [
+   0.043,
+   0.057
+  ],
+  "light_left_orange": [
+   0.09,
+   0.084
+  ],
+  "period_change_95": [
+   -1.8e-12,
+   1.2e-12
+  ],
+  "parabola_gain": 0.1,
+  "smallest_companion_radius_rsun": 0.033,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0078
+ },
+ {
+  "star": 2,
+  "gaia_dr4": "6354142194442055680",
+  "name": null,
+  "new": false,
+  "ra": 345.836848,
+  "dec": -77.184056,
+  "period_h": 1.1853013488,
+  "period_err_h": 2.6e-08,
+  "mid_eclipse_bmjd_utc": 59304.200823,
+  "mid_eclipse_err_s": 4.8,
+  "half_length_s": [
+   155.9,
+   147.6,
+   164.2
+  ],
+  "half_crossing_s": [
+   36.3,
+   17.9,
+   62.0
+  ],
+  "atlas_exposures_all": 1486,
+  "atlas_in_eclipse": 93,
+  "atlas_depth": [
+   0.896,
+   0.051
+  ],
+  "atlas_sigma": 15.2,
+  "largest_of_1500_wrong_periods": 3.2,
+  "light_left_cyan": [
+   0.031,
+   0.068
+  ],
+  "light_left_orange": [
+   0.218,
+   0.059
+  ],
+  "period_change_95": [
+   -8.7e-12,
+   4.4e-12
+  ],
+  "parabola_gain": 0.3,
+  "smallest_companion_radius_rsun": 0.114,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.161
+ },
+ {
+  "star": 3,
+  "gaia_dr4": "3803746491877719936",
+  "name": null,
+  "new": false,
+  "ra": 165.881055,
+  "dec": -0.663691,
+  "period_h": 1.4010135591,
+  "period_err_h": 4.5e-08,
+  "mid_eclipse_bmjd_utc": 59172.487268,
+  "mid_eclipse_err_s": 2.9,
+  "half_length_s": [
+   106.4,
+   102.1,
+   110.7
+  ],
+  "half_crossing_s": [
+   19.1,
+   12.8,
+   25.2
+  ],
+  "atlas_exposures_all": 3254,
+  "atlas_in_eclipse": 121,
+  "atlas_depth": [
+   0.865,
+   0.03
+  ],
+  "atlas_sigma": 24.1,
+  "largest_of_1500_wrong_periods": 3.7,
+  "light_left_cyan": [
+   0.142,
+   0.041
+  ],
+  "light_left_orange": [
+   0.164,
+   0.045
+  ],
+  "period_change_95": [
+   -1.2e-11,
+   4.3e-12
+  ],
+  "parabola_gain": 0.9,
+  "smallest_companion_radius_rsun": 0.074,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0272
+ },
+ {
+  "star": 4,
+  "gaia_dr4": "5899029592693715200",
+  "name": null,
+  "new": false,
+  "ra": 216.215874,
+  "dec": -51.016447,
+  "period_h": 1.5315852382,
+  "period_err_h": 3.5e-08,
+  "mid_eclipse_bmjd_utc": 59450.246939,
+  "mid_eclipse_err_s": 2.2,
+  "half_length_s": [
+   111.9,
+   105.9,
+   118.6
+  ],
+  "half_crossing_s": [
+   41.0,
+   30.4,
+   53.1
+  ],
+  "atlas_exposures_all": 1825,
+  "atlas_in_eclipse": 57,
+  "atlas_depth": [
+   0.896,
+   0.032
+  ],
+  "atlas_sigma": 21.6,
+  "largest_of_1500_wrong_periods": 3.2,
+  "light_left_cyan": [
+   0.125,
+   0.049
+  ],
+  "light_left_orange": [
+   0.073,
+   0.039
+  ],
+  "period_change_95": [
+   -7e-12,
+   3.8e-12
+  ],
+  "parabola_gain": 0.2,
+  "smallest_companion_radius_rsun": 0.076,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0241
+ },
+ {
+  "star": 5,
+  "gaia_dr4": "2385330827954851840",
+  "name": "WDJ232010.00-222838.74",
+  "new": true,
+  "ra": 350.042054,
+  "dec": -22.477545,
+  "period_h": 1.6925487209,
+  "period_err_h": 7.3e-08,
+  "mid_eclipse_bmjd_utc": 57199.672727,
+  "mid_eclipse_err_s": 6.1,
+  "half_length_s": [
+   93.7,
+   85.6,
+   101.1
+  ],
+  "half_crossing_s": [
+   21.7,
+   12.5,
+   35.2
+  ],
+  "atlas_exposures_all": 2002,
+  "atlas_in_eclipse": 55,
+  "atlas_depth": [
+   0.895,
+   0.072
+  ],
+  "atlas_sigma": 11.6,
+  "largest_of_1500_wrong_periods": 3.8,
+  "light_left_cyan": [
+   0.028,
+   0.095
+  ],
+  "light_left_orange": [
+   0.265,
+   0.107
+  ],
+  "period_change_95": [
+   -1.6e-11,
+   2.6e-12
+  ],
+  "parabola_gain": 1.8,
+  "smallest_companion_radius_rsun": 0.062,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0101
+ },
+ {
+  "star": 6,
+  "gaia_dr4": "6132691069323722112",
+  "name": "WDJ124514.66-441556.46",
+  "new": true,
+  "ra": 191.310962,
+  "dec": -44.265705,
+  "period_h": 1.886979997,
+  "period_err_h": 4.1e-08,
+  "mid_eclipse_bmjd_utc": 59284.938692,
+  "mid_eclipse_err_s": 3.7,
+  "half_length_s": [
+   250.8,
+   244.4,
+   256.8
+  ],
+  "half_crossing_s": [
+   24.8,
+   15.3,
+   35.5
+  ],
+  "atlas_exposures_all": 2414,
+  "atlas_in_eclipse": 145,
+  "atlas_depth": [
+   0.903,
+   0.028
+  ],
+  "atlas_sigma": 24.2,
+  "largest_of_1500_wrong_periods": 3.2,
+  "light_left_cyan": [
+   0.02,
+   0.049
+  ],
+  "light_left_orange": [
+   0.191,
+   0.031
+  ],
+  "period_change_95": [
+   -2.9e-11,
+   -1.2e-11
+  ],
+  "parabola_gain": 14.7,
+  "smallest_companion_radius_rsun": 0.158,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.1667
+ },
+ {
+  "star": 7,
+  "gaia_dr4": "5333761078495208320",
+  "name": null,
+  "new": false,
+  "ra": 170.345432,
+  "dec": -63.432568,
+  "period_h": 1.9503380543,
+  "period_err_h": 9.1e-08,
+  "mid_eclipse_bmjd_utc": 59369.071424,
+  "mid_eclipse_err_s": 4.0,
+  "half_length_s": [
+   140.3,
+   130.7,
+   151.6
+  ],
+  "half_crossing_s": [
+   38.5,
+   21.4,
+   65.9
+  ],
+  "atlas_exposures_all": 1687,
+  "atlas_in_eclipse": 52,
+  "atlas_depth": [
+   1.123,
+   0.063
+  ],
+  "atlas_sigma": 16.0,
+  "largest_of_1500_wrong_periods": 3.9,
+  "light_left_cyan": [
+   -0.12,
+   0.124
+  ],
+  "light_left_orange": [
+   -0.156,
+   0.074
+  ],
+  "period_change_95": [
+   -1.6e-11,
+   2.6e-11
+  ],
+  "parabola_gain": 0.2,
+  "smallest_companion_radius_rsun": 0.088,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0229
+ },
+ {
+  "star": 8,
+  "gaia_dr4": "5036140117120855936",
+  "name": null,
+  "new": false,
+  "ra": 23.751915,
+  "dec": -26.211263,
+  "period_h": 2.222623091,
+  "period_err_h": 5.8e-08,
+  "mid_eclipse_bmjd_utc": 59319.6108,
+  "mid_eclipse_err_s": 3.2,
+  "half_length_s": [
+   207.2,
+   201.0,
+   213.3
+  ],
+  "half_crossing_s": [
+   37.5,
+   25.9,
+   48.7
+  ],
+  "atlas_exposures_all": 3295,
+  "atlas_in_eclipse": 124,
+  "atlas_depth": [
+   0.968,
+   0.036
+  ],
+  "atlas_sigma": 24.0,
+  "largest_of_1500_wrong_periods": 3.7,
+  "light_left_cyan": [
+   0.017,
+   0.052
+  ],
+  "light_left_orange": [
+   0.117,
+   0.042
+  ],
+  "period_change_95": [
+   6e-12,
+   2.3e-11
+  ],
+  "parabola_gain": 9.9,
+  "smallest_companion_radius_rsun": 0.124,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0522
+ },
+ {
+  "star": 9,
+  "gaia_dr4": "5431432684953300992",
+  "name": null,
+  "new": false,
+  "ra": 145.747401,
+  "dec": -41.032536,
+  "period_h": 2.2503509602,
+  "period_err_h": 6.9e-08,
+  "mid_eclipse_bmjd_utc": 59205.312641,
+  "mid_eclipse_err_s": 5.0,
+  "half_length_s": [
+   255.9,
+   247.6,
+   265.6
+  ],
+  "half_crossing_s": [
+   50.5,
+   30.2,
+   74.3
+  ],
+  "atlas_exposures_all": 1399,
+  "atlas_in_eclipse": 62,
+  "atlas_depth": [
+   1.232,
+   0.048
+  ],
+  "atlas_sigma": 17.2,
+  "largest_of_1500_wrong_periods": 4.5,
+  "light_left_cyan": [
+   -0.151,
+   0.045
+  ],
+  "light_left_orange": [
+   -0.59,
+   0.146
+  ],
+  "period_change_95": [
+   -1.2e-11,
+   1e-11
+  ],
+  "parabola_gain": 0.2,
+  "smallest_companion_radius_rsun": 0.152,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0995
+ },
+ {
+  "star": 10,
+  "gaia_dr4": "5411575539316917760",
+  "name": null,
+  "new": false,
+  "ra": 146.784446,
+  "dec": -45.872594,
+  "period_h": 2.4486805328,
+  "period_err_h": 9.3e-08,
+  "mid_eclipse_bmjd_utc": 59234.969962,
+  "mid_eclipse_err_s": 3.4,
+  "half_length_s": [
+   188.8,
+   184.5,
+   193.2
+  ],
+  "half_crossing_s": [
+   34.2,
+   26.6,
+   43.4
+  ],
+  "atlas_exposures_all": 2731,
+  "atlas_in_eclipse": 86,
+  "atlas_depth": [
+   1.039,
+   0.034
+  ],
+  "atlas_sigma": 23.2,
+  "largest_of_1500_wrong_periods": 3.3,
+  "light_left_cyan": [
+   -0.207,
+   0.072
+  ],
+  "light_left_orange": [
+   0.116,
+   0.041
+  ],
+  "period_change_95": [
+   -1.4e-11,
+   1.8e-11
+  ],
+  "parabola_gain": 0.1,
+  "smallest_companion_radius_rsun": 0.109,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0285
+ },
+ {
+  "star": 11,
+  "gaia_dr4": "5728623118797366400",
+  "name": null,
+  "new": false,
+  "ra": 135.534277,
+  "dec": -18.948589,
+  "period_h": 2.7304707677,
+  "period_err_h": 7e-08,
+  "mid_eclipse_bmjd_utc": 59025.644312,
+  "mid_eclipse_err_s": 3.6,
+  "half_length_s": [
+   295.8,
+   288.8,
+   301.3
+  ],
+  "half_crossing_s": [
+   22.5,
+   9.4,
+   36.0
+  ],
+  "atlas_exposures_all": 4378,
+  "atlas_in_eclipse": 211,
+  "atlas_depth": [
+   0.799,
+   0.026
+  ],
+  "atlas_sigma": 23.9,
+  "largest_of_1500_wrong_periods": 3.4,
+  "light_left_cyan": [
+   0.134,
+   0.04
+  ],
+  "light_left_orange": [
+   0.275,
+   0.031
+  ],
+  "period_change_95": [
+   -1.4e-11,
+   2e-11
+  ],
+  "parabola_gain": 0.1,
+  "smallest_companion_radius_rsun": 0.165,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0849
+ },
+ {
+  "star": 12,
+  "gaia_dr4": "6057247701070681984",
+  "name": null,
+  "new": false,
+  "ra": 196.699131,
+  "dec": -58.16122,
+  "period_h": 3.2793589261,
+  "period_err_h": 9.7e-08,
+  "mid_eclipse_bmjd_utc": 59200.603361,
+  "mid_eclipse_err_s": 4.4,
+  "half_length_s": [
+   268.0,
+   259.5,
+   277.1
+  ],
+  "half_crossing_s": [
+   55.3,
+   41.4,
+   71.7
+  ],
+  "atlas_exposures_all": 1785,
+  "atlas_in_eclipse": 69,
+  "atlas_depth": [
+   0.699,
+   0.03
+  ],
+  "atlas_sigma": 17.7,
+  "largest_of_1500_wrong_periods": 4.0,
+  "light_left_cyan": [
+   0.208,
+   0.052
+  ],
+  "light_left_orange": [
+   0.377,
+   0.033
+  ],
+  "period_change_95": [
+   -3.4e-11,
+   -1.7e-12
+  ],
+  "parabola_gain": 4.0,
+  "smallest_companion_radius_rsun": 0.141,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0343
+ },
+ {
+  "star": 13,
+  "gaia_dr4": "6491800015151849984",
+  "name": null,
+  "new": false,
+  "ra": 344.887626,
+  "dec": -58.761279,
+  "period_h": 3.8945165746,
+  "period_err_h": 2e-07,
+  "mid_eclipse_bmjd_utc": 59447.438302,
+  "mid_eclipse_err_s": 6.2,
+  "half_length_s": [
+   345.5,
+   321.0,
+   364.1
+  ],
+  "half_crossing_s": [
+   36.6,
+   25.7,
+   52.3
+  ],
+  "atlas_exposures_all": 1333,
+  "atlas_in_eclipse": 45,
+  "atlas_depth": [
+   1.018,
+   0.054
+  ],
+  "atlas_sigma": 14.4,
+  "largest_of_1500_wrong_periods": 3.8,
+  "light_left_cyan": [
+   0.084,
+   0.078
+  ],
+  "light_left_orange": [
+   0.075,
+   0.084
+  ],
+  "period_change_95": [
+   7e-12,
+   6.3e-11
+  ],
+  "parabola_gain": 4.9,
+  "smallest_companion_radius_rsun": 0.171,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0446
+ },
+ {
+  "star": 14,
+  "gaia_dr4": "1831493390690161536",
+  "name": "WDJ203258.20+242849.11",
+  "new": true,
+  "ra": 308.242389,
+  "dec": 24.480123,
+  "period_h": 5.2459683709,
+  "period_err_h": 1.5e-07,
+  "mid_eclipse_bmjd_utc": 59035.110346,
+  "mid_eclipse_err_s": 3.4,
+  "half_length_s": [
+   296.7,
+   287.5,
+   304.7
+  ],
+  "half_crossing_s": [
+   88.8,
+   68.9,
+   115.4
+  ],
+  "atlas_exposures_all": 4439,
+  "atlas_in_eclipse": 100,
+  "atlas_depth": [
+   0.964,
+   0.025
+  ],
+  "atlas_sigma": 26.5,
+  "largest_of_1500_wrong_periods": 4.4,
+  "light_left_cyan": [
+   -0.001,
+   0.039
+  ],
+  "light_left_orange": [
+   0.06,
+   0.032
+  ],
+  "period_change_95": [
+   -9.5e-11,
+   -5.1e-11
+  ],
+  "parabola_gain": 25.3,
+  "smallest_companion_radius_rsun": 0.134,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0108
+ },
+ {
+  "star": 15,
+  "gaia_dr4": "5569113672717935104",
+  "name": null,
+  "new": false,
+  "ra": 96.692,
+  "dec": -42.901,
+  "period_h": 5.8548563192,
+  "period_err_h": 1.1e-07,
+  "mid_eclipse_bmjd_utc": 59413.213824,
+  "mid_eclipse_err_s": 2.1,
+  "half_length_s": [
+   291.1,
+   289.1,
+   293.2
+  ],
+  "half_crossing_s": [
+   28.5,
+   23.7,
+   33.6
+  ],
+  "atlas_exposures_all": 3474,
+  "atlas_in_eclipse": 76,
+  "atlas_depth": [
+   0.856,
+   0.008
+  ],
+  "atlas_sigma": 34.5,
+  "largest_of_1500_wrong_periods": 3.9,
+  "light_left_cyan": [
+   0.01,
+   0.013
+  ],
+  "light_left_orange": [
+   0.206,
+   0.009
+  ],
+  "period_change_95": [
+   -1.6e-11,
+   1.2e-11
+  ],
+  "parabola_gain": 0.1,
+  "smallest_companion_radius_rsun": 0.126,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0072
+ },
+ {
+  "star": 16,
+  "gaia_dr4": "4978552130464190976",
+  "name": "WDJ001510.25-461626.54",
+  "new": true,
+  "ra": 3.792826,
+  "dec": -46.274041,
+  "period_h": 10.9625038852,
+  "period_err_h": 3.7e-07,
+  "mid_eclipse_bmjd_utc": 59391.418108,
+  "mid_eclipse_err_s": 5.8,
+  "half_length_s": [
+   762.9,
+   751.0,
+   774.2
+  ],
+  "half_crossing_s": [
+   44.6,
+   28.1,
+   67.8
+  ],
+  "atlas_exposures_all": 2040,
+  "atlas_in_eclipse": 41,
+  "atlas_depth": [
+   0.728,
+   0.017
+  ],
+  "atlas_sigma": 17.4,
+  "largest_of_1500_wrong_periods": 5.8,
+  "light_left_cyan": [
+   0.157,
+   0.024
+  ],
+  "light_left_orange": [
+   0.359,
+   0.019
+  ],
+  "period_change_95": [
+   -1.7e-10,
+   3.3e-11
+  ],
+  "parabola_gain": 1.4,
+  "smallest_companion_radius_rsun": 0.269,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0207
+ },
+ {
+  "star": 17,
+  "gaia_dr4": "5601071149978145792",
+  "name": "WDJ075531.11-275308.56",
+  "new": true,
+  "ra": 118.879575,
+  "dec": -27.885643,
+  "period_h": 13.2689712073,
+  "period_err_h": 4.1e-06,
+  "mid_eclipse_bmjd_utc": 57824.379306,
+  "mid_eclipse_err_s": 13.6,
+  "half_length_s": [
+   461.5,
+   428.3,
+   479.1
+  ],
+  "half_crossing_s": [
+   45.5,
+   28.5,
+   73.5
+  ],
+  "atlas_exposures_all": 1639,
+  "atlas_in_eclipse": 27,
+  "atlas_depth": [
+   0.956,
+   0.072
+  ],
+  "atlas_sigma": 10.2,
+  "largest_of_1500_wrong_periods": 3.3,
+  "light_left_cyan": null,
+  "light_left_orange": [
+   0.048,
+   0.099
+  ],
+  "period_change_95": [
+   -2.3e-09,
+   2.5e-09
+  ],
+  "parabola_gain": 0.7,
+  "smallest_companion_radius_rsun": 0.153,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0024
+ },
+ {
+  "star": 18,
+  "gaia_dr4": "5602308306736175360",
+  "name": null,
+  "new": false,
+  "ra": 117.361048,
+  "dec": -25.728377,
+  "period_h": 17.3949999504,
+  "period_err_h": 8.4e-07,
+  "mid_eclipse_bmjd_utc": 59248.095579,
+  "mid_eclipse_err_s": 4.0,
+  "half_length_s": [
+   242.6,
+   231.5,
+   253.4
+  ],
+  "half_crossing_s": [
+   117.2,
+   98.4,
+   138.1
+  ],
+  "atlas_exposures_all": 4670,
+  "atlas_in_eclipse": 29,
+  "atlas_depth": [
+   0.912,
+   0.017
+  ],
+  "atlas_sigma": 29.2,
+  "largest_of_1500_wrong_periods": 7.1,
+  "light_left_cyan": [
+   0.028,
+   0.021
+  ],
+  "light_left_orange": [
+   0.122,
+   0.03
+  ],
+  "period_change_95": [
+   -1.5e-10,
+   2.2e-10
+  ],
+  "parabola_gain": 0.4,
+  "smallest_companion_radius_rsun": 0.073,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0005
+ },
+ {
+  "star": 19,
+  "gaia_dr4": "5822429297667454720",
+  "name": "WDJ155055.25-660447.58",
+  "new": true,
+  "ra": 237.730175,
+  "dec": -66.079915,
+  "period_h": 36.7522109895,
+  "period_err_h": 1.1e-05,
+  "mid_eclipse_bmjd_utc": 58648.655759,
+  "mid_eclipse_err_s": 21.1,
+  "half_length_s": [
+   897.8,
+   853.7,
+   939.2
+  ],
+  "half_crossing_s": [
+   72.0,
+   37.5,
+   150.3
+  ],
+  "atlas_exposures_all": 1596,
+  "atlas_in_eclipse": 19,
+  "atlas_depth": [
+   0.949,
+   0.062
+  ],
+  "atlas_sigma": 12.3,
+  "largest_of_1500_wrong_periods": 5.0,
+  "light_left_cyan": [
+   0.039,
+   0.072
+  ],
+  "light_left_orange": [
+   0.108,
+   0.102
+  ],
+  "period_change_95": [
+   -3.4e-10,
+   3.4e-10
+  ],
+  "parabola_gain": 0.0,
+  "smallest_companion_radius_rsun": 0.212,
+  "smallest_mass_ratio_if_inside_roche_lobe": 0.0008
+ }
+]

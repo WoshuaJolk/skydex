@@ -1,0 +1,2 @@
+true 2.84, fitted with offset -0.0632: cost of the truth median 0.3, 95% 2.6; real data 11.4; as large 0 of 120; best weight median 2.84, 16-84% 2.30 to 3.50
+true 1.77, fitted with offset -0.0632: cost of the truth median 0.2, 95% 3.6; real data 0.0; as large 120 of 120; best weight median 1.77, 16-84% 1.55 to 2.00

@@ -2,7 +2,7 @@
 id: gaia-dr4-white-dwarf-brightenings
 name: 'White dwarfs near 11,000 K are caught brighter than usual far more often than hotter ones'
 short_description: Gaia catches white dwarfs near 11,000 K brighter than usual far more often than hotter ones
-claim: 'In Gaia DR4, white dwarf candidates at 10,000 to 11,600 K (brighter than G 18.5) are brighter than usual in every pass of a visit, with matching colour, far more often than hotter ones: 26 of 4,482 stars against 4 of 14,952 for 0.05 mag or more, and 9 against 0 for 0.15 mag or more. A quarter to a third of these events may be chance pairs of ordinary pulses. ZTF supports the excess more weakly; ATLAS took images within four hours of three ZTF events, two of them in stars just above this temperature range, and shows all three stars brighter. Single stars on the list are candidates. The brightening of WDJ1918+5839 in October 2019 was reported by Guidry et al. (2021); we add that a single exponential does not fit its fade.'
+claim: 'In Gaia DR4, white dwarf candidates at 10,000 to 11,600 K (brighter than G 18.5) are brighter than usual in every pass of a visit, with matching colour, far more often than hotter ones: 26 of 4,482 stars against 4 of 14,952 for 0.05 mag or more, and 9 against 0 for 0.15 mag or more. Rare outbursts of the cooler pulsating white dwarfs were known from Kepler (Bell et al. 2015, 2016; Hermes et al. 2015); new is the count by temperature in Gaia and ZTF. A quarter to a third of these events may be chance pairs of ordinary pulses. ZTF supports the excess more weakly; ATLAS took images within four hours of three ZTF events, two of them in stars just above this temperature range, and shows all three stars brighter. Single stars on the list are candidates. The brightening of WDJ1918+5839 in October 2019 was reported by Guidry et al. (2021); we add that a single exponential does not fit its fade.'
 claim_type: 'measurement: how often white dwarfs are caught brighter than usual, by temperature, from public light curves'
 kind: brightenings of white dwarfs, counted by temperature
 uat:
@@ -134,7 +134,11 @@ WDJ1918+5839 (Guidry et al. 2021) rose within a day. A single exponential does n
 | Blends at one scan angle | 25 of 26 stars normal at similar angles, WDJ0506-1405 undecided |
 
 Limits:
+- The size of the excess depends on the rules: 22-fold here, but 5.5-fold with a stricter one (13 of 4,466 stars against 2 of 3,807 at 13,000 to 20,000 K; chance 0.009).
 - Most Gaia events are two passes 1.8 hours apart; their lengths are unknown.
 - None of the first six known outbursting pulsators (Bell et al. 2017) passes our Gaia rules, though our written test asked for it: the count misses events.
 - Single stars in the list are candidates. Temperatures come from Gaia colours and assume hydrogen atmospheres; they are not from spectra.
 - For WDJ1918+5839 a flare of an unseen cool companion is not excluded (Guidry et al. 2021).
+
+## Corrections
+- 2026-12-27: The claim now names the earlier work on such outbursts, and the limits give the smaller excess of a stricter count, which was only in the README. The measurements are unchanged.

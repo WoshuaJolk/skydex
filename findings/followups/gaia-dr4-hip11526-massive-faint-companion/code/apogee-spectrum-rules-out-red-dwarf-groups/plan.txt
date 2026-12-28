@@ -1,0 +1,4 @@
+Fixed before looking at the two targets (2026-12-28):
+- Same search as for TYC 616-898-1. Detection: above 6 sigma, or above the tail of the clean control stars if that is higher.
+- Clean control = no Gaia DR3 binary flag. All controls are shown.
+- Limits come from fake companions added to the target and to control stars, both at rest between visits and moving between visits.

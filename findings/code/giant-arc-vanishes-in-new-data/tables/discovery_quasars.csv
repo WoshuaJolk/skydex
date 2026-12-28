@@ -1,0 +1,9 @@
+volume,what,at_the_arc,elsewhere,scatter,places,share_with_more
+hull,quasars,614,678.55367,175.57963,531,0.61
+hull,redshift,1.56992,1.53566,0.04811,531,0.266
+hull,spectrum_quality,10.36151,9.74732,1.05681,531,0.249
+hull,expected_clouds,0.06288,0.05861,0.00483,531,0.183
+tube,quasars,403,417.46035,106.3494,517,0.507
+tube,redshift,1.56948,1.53758,0.05082,517,0.282
+tube,spectrum_quality,10.37374,9.76246,1.06999,517,0.246
+tube,expected_clouds,0.0624,0.05866,0.00503,517,0.221

@@ -49,9 +49,13 @@ viewer_data:
     y_label: "Brightness (nanojansky)"
     series:
       - label: "Roman F087"
-        points: [[6.3, 9], [6.4, 25], [28.4, 653], [28.5, 666], [28.9, 709]]
+        points: [[6.2, 10], [6.4, 29], [28.4, 750], [28.5, 765], [28.9, 814]]
+      - label: "Roman F106"
+        points: [[51.2, 2538], [51.3, 2578], [54.9, 2796], [70.0, 3338], [70.1, 3140]]
+      - label: "Roman F129"
+        points: [[46.5, 1653], [49.8, 1735], [49.9, 1661], [68.0, 2325], [68.5, 2545]]
       - label: "Roman F146"
-        points: [[14.2, 97], [14.6, 91], [29.8, 503], [29.9, 504], [29.9, 489]]
+        points: [[14.2, 106], [14.6, 100], [29.8, 552], [29.8, 553], [29.9, 536]]
       - label: "Rubin i (public alert)"
         points: [[49.6, 3727]]
 reproduce:
@@ -91,13 +95,21 @@ We compared the F146 images of Roman's wide-area survey from 23 and 24 December 
 ## Results
 | UTC | filter | flux (nJy) | AB magnitude |
 |---|---|---|---|
-| 23 Dec 06:10 to 06:27 | Roman F087 | 18 ± 18 | fainter than 26.6 |
-| 23 Dec 14:09 to 14:37 | Roman F146 | 94 ± 14 | 26.4, may be galaxy light |
-| 24 Dec 04:22 to 04:56 | Roman F087 | 675 ± 19 | 24.18 |
-| 24 Dec 05:43 to 05:59 | Roman F146 | 499 ± 12 | 24.56 |
+| 23 Dec 06:10 to 06:27 | Roman F087 | 20 ± 21 | fainter than 26.6 |
+| 23 Dec 14:09 to 14:37 | Roman F146 | 103 ± 16 | 26.4, may be galaxy light |
+| 24 Dec 04:22 to 04:56 | Roman F087 | 776 ± 22 | 24.18 |
+| 24 Dec 05:43 to 05:59 | Roman F146 | 547 ± 13 | 24.56 |
+| 24 Dec 22:28 | Roman F129 | 1,653 ± 50 | 23.35 |
 | 25 Dec 01:33 | Rubin i | 3,727 ± 273 | 22.47 |
+| 25 Dec 01:44 to 01:55 | Roman F129 | 1,696 ± 34 | 23.33 |
+| 25 Dec 03:10 to 03:21 | Roman F106 | 2,558 ± 39 | 22.88 |
+| 25 Dec 06:50 | Roman F106 | 2,796 ± 59 | 22.78 |
+| 25 Dec 19:59 to 20:34 | Roman F129 | 2,354 ± 50 | 22.97 |
+| 25 Dec 21:55 to 22:06 | Roman F106 | 3,179 ± 53 | 22.64 |
 
-It stays at the same place in all six exposures of 24 December, spread over 97 minutes, and Rubin's position a day later agrees within 0.15 arcsec, so it is not a Solar System object. At redshift 0.17 the absolute magnitude is about −15.2 on 24 December and −16.9 on 25 December. If the light grew with the square of time, it began near midday on 23 December.
+It stays at the same place in all six exposures of 24 December, spread over 97 minutes, and Rubin's position a day later agrees within 0.15 arcsec, so it is not a Solar System object. At redshift 0.17 the absolute magnitude is about −15.2 on 24 December and −16.9 on 25 December. Its colours on 25 December are blue, matching a surface near 20,000 K (16,000 to 30,000 K), and over the next 19 hours it kept rising but more slowly, by about a quarter in F106. Hot, blue early light like this is common when a massive star collapses.
 
 ## Discussion
-The type is unknown, and no spectrum exists that we know of. The galaxy's redshift is an estimate from its colours; a compact neighbour 2.4 arcsec away has a measured but not fully secure redshift of 0.178. The brightness jump from Roman to Rubin mixes different filters. The faint F146 signal on 23 December may be the first light of the explosion or a clump in the galaxy. A spectrum in the next few days would settle the type and distance.
+Update, 26 December: ten newer Roman exposures were added. The first version listed Roman fluxes on the pipeline's own scale, 10 to 15% too low; the magnitudes were right and have not changed.
+
+The type is still unknown, and no spectrum exists that we know of. The temperature compares two telescopes and ignores dust, and the F106 and F129 flux scales are interpolated from our F087 and F146 calibration, good to about 5%. The galaxy's redshift is an estimate from its colours; a compact neighbour 2.4 arcsec away has a measured but not fully secure redshift of 0.178. The faint F146 signal on 23 December may be the first light of the explosion or a clump in the galaxy. A spectrum in the next few days would settle the type and distance.

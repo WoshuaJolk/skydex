@@ -1,0 +1,5 @@
+system,gaia_dr4_id,published_sep_mas,published_pa,published_pa_low,published_pa_high,pa1,pa1_err,pa2,pa2_err,pa3,pa3_err,pa4,pa4_err,note
+WR 146,2067867362498337152,161,201,197,205,192,11,179,9,190.0,2.1,173,10,"Wolf-Rayet star as seen from the O star; Niemela et al. 1998, Lepine et al. 2001; helium and carbon lines, not H-alpha"
+WR 86,5978698590355238912,239,289,280,298,287,9,277,7,297.1,0.7,204,10,"Wolf-Rayet star as seen from the B star; same papers; helium and carbon lines, not H-alpha"
+nu Gem,3372552842178783616,78 to 95,122,114.6,129.3,114,10,116,3,,,117,3,"outer Be star as seen from the inner pair, November 2015 to November 2019; Klement et al. 2021, Table 2"
+beta Cep,2272185759996420992,about 200,46,46,46,45,11,41,7,,,36,7,"axis only: the Washington Double Star Catalog lists 226, which can be off by 180; Be companion: Schnerr et al. 2006, Wheelwright et al. 2009"

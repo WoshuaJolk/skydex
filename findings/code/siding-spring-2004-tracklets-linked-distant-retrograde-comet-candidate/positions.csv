@@ -1,0 +1,23 @@
+date_utc,mjd_utc,station,source,kind,ra_deg,dec_deg,err_arcsec,snr,mag,band,res_east_arcsec,res_north_arcsec,dist_earth_au,dist_sun_au
+2004-03-17T14:46:33.0,53081.61566,E12,4F40F85,survey observation (MPC unlinked file),189.67296,-29.98381,,,18.1,R,-1.10,+0.25,7.308,8.160
+2004-03-17T15:03:42.9,53081.62758,E12,4F40F85,survey observation (MPC unlinked file),189.67112,-29.98283,,,18.1,R,+0.12,+0.11,7.308,8.160
+2004-03-17T15:20:50.2,53081.63947,E12,4F40F85,survey observation (MPC unlinked file),189.66896,-29.98194,,,18.9,R,+0.29,-0.32,7.308,8.160
+2004-03-17T15:37:15.1,53081.65087,E12,4F40F85,survey observation (MPC unlinked file),189.66696,-29.98136,,,18.4,R,+0.68,-1.71,7.308,8.160
+2004-03-18T13:11:17.6,53082.54951,E12,4F40FD3,survey observation (MPC unlinked file),189.50108,-29.90394,,,18.8,R,+0.72,+0.08,7.304,8.162
+2004-03-18T13:29:28.8,53082.56214,E12,4F40FD3,survey observation (MPC unlinked file),189.49863,-29.90289,,,18.6,R,+0.42,-0.03,7.303,8.162
+2004-03-18T13:47:40.9,53082.57478,E12,4F40FD3,survey observation (MPC unlinked file),189.49625,-29.90178,,,18.4,R,+0.38,+0.06,7.303,8.162
+2004-03-18T14:06:16.4,53082.58769,E12,4F40FD3,survey observation (MPC unlinked file),189.49358,-29.90031,,,20.1,R,-0.40,+1.35,7.303,8.162
+2004-03-24T15:18:52.7,53088.63811,E12,4F000C8,survey observation (MPC unlinked file),188.36833,-29.35044,,,,,-0.39,+0.79,7.280,8.174
+2004-03-24T15:35:16.8,53088.64950,E12,4F000C8,survey observation (MPC unlinked file),188.36658,-29.34972,,,19.3,R,+0.85,-0.53,7.280,8.174
+2004-03-24T15:51:40.8,53088.66089,E12,4F000C8,survey observation (MPC unlinked file),188.36421,-29.34869,,,,,+0.13,-0.75,7.280,8.174
+2004-03-24T16:08:03.2,53088.67226,E12,4F000C8,survey observation (MPC unlinked file),188.36204,-29.34747,,,19.2,R,+0.05,-0.27,7.280,8.174
+2004-03-24T17:51:30.2,53088.74410,E12,4F000C8,survey observation (MPC unlinked file),188.34813,-29.34058,,,18.6,R,-1.23,-0.29,7.280,8.174
+2004-03-24T18:01:20.3,53088.75093,E12,4F000C8,survey observation (MPC unlinked file),188.34733,-29.34028,,,18.1,R,+0.31,-1.56,7.280,8.174
+2004-03-24T18:11:12.1,53088.75778,E12,4F000C8,survey observation (MPC unlinked file),188.34575,-29.33914,,,18.1,R,-0.63,+0.17,7.280,8.175
+2004-03-24T18:21:04.0,53088.76463,E12,4F000C8,survey observation (MPC unlinked file),188.34438,-29.33836,,,18.3,R,-0.91,+0.60,7.280,8.175
+2004-03-28T08:10:27.8,53092.34060,699,LONEOS 040328_2a_162 182 202 222,stack along the predicted motion (our measurement),187.67901,-28.98829,0.6,7.6,19.4,,+0.10,+0.83,7.272,8.182
+2004-04-24T12:29:08.7,53119.52024,E12,4H42A71,survey observation (MPC unlinked file),182.94621,-25.88886,,,19.5,R,+1.27,-1.41,7.358,8.241
+2004-04-24T12:43:56.0,53119.53051,E12,4H42A71,survey observation (MPC unlinked file),182.94429,-25.88706,,,19.5,R,+0.29,+0.53,7.358,8.241
+2004-04-24T12:58:39.0,53119.54073,E12,4H42A71,survey observation (MPC unlinked file),182.94225,-25.88572,,,19.9,R,-1.13,+0.80,7.358,8.241
+2004-04-24T13:13:22.9,53119.55096,E12,4H42A71,survey observation (MPC unlinked file),182.94088,-25.88508,,,19.3,R,-0.38,-1.44,7.358,8.241
+2004-05-15T04:35:45.6,53140.19150,699,LONEOS 040515_2a_023 048 073,stack along the predicted motion (our measurement),180.18519,-23.34557,0.8,4.6,20.2,,+0.03,+0.40,7.583,8.287

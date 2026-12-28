@@ -1,0 +1,17 @@
+target ok True J H K W1 W2 [12.016, 11.148, 10.859, 10.508, 10.585] 2MASS date MJD 50987.3780
+colour within 0.35 neighbours 267
+  J: target +0.189, neighbours scatter 0.021 (robust); fainter than target 0 of 267
+  H: target +0.193, neighbours scatter 0.025 (robust); fainter than target 0 of 267
+  K: target +0.177, neighbours scatter 0.025 (robust); fainter than target 0 of 267
+  mean of J, H, K: target +0.186, neighbours scatter 0.018, 95% within 0.035, as faint: 0 of 267
+  only neighbours seen on the same night: 118, scatter 0.018, as faint 0
+narrower: 0.2 neighbours 161
+  J: target +0.189, neighbours scatter 0.019 (robust); fainter than target 0 of 161
+  H: target +0.194, neighbours scatter 0.024 (robust); fainter than target 0 of 161
+  K: target +0.179, neighbours scatter 0.026 (robust); fainter than target 0 of 161
+  mean of J, H, K: target +0.187, neighbours scatter 0.017, 95% within 0.032, as faint: 0 of 161
+wider: 0.6 neighbours 517
+  J: target +0.189, neighbours scatter 0.021 (robust); fainter than target 0 of 517
+  H: target +0.195, neighbours scatter 0.026 (robust); fainter than target 0 of 517
+  K: target +0.179, neighbours scatter 0.024 (robust); fainter than target 0 of 517
+  mean of J, H, K: target +0.188, neighbours scatter 0.019, 95% within 0.039, as faint: 0 of 517

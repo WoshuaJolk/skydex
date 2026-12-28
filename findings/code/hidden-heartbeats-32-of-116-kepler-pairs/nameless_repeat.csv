@@ -1,0 +1,17 @@
+kic,nameless,our_answer,our_errors,our_place,our_size_ppm,our_size_error,helper_answer,helper_errors,helper_place,helper_size_ppm,helper_size_error,helper_width,helper_note
+4157488,P07,seen,52.1,0.25,2287,44,yes,122.90,0.05,1994,16,1.00,two waves per orbit; width set by hand (program 0.21)
+9851142,P15,seen,41.5,0.88,2432,59,yes,133.56,0.96,2120,27,1.00,two unequal waves per orbit; width set by hand (program 0.17)
+10909274,P13,seen,38.6,0.01,973,25,yes,49.39,0.02,776,14,0.02,short pulse right after eclipse 1; part may lie in the cut
+4281895,P04,seen,34.0,0.2,312,9,yes,42.00,0.16,628,26,0.14,brightening at closest approach plus a weak wave
+4947726,P05,seen,5.7,0.59,612,107,yes,7.46,0.68,379,46,0.10,up-down shape next to eclipse 2; size 500 to 1500 depending on shape
+9474222,P01,seen,5.7,0.82,216,38,yes,10.84,0.94,435,47,0.32,dip near closest approach; strength differs between stretches
+8553907,P12,seen,5.4,0.84,54,10,no,2.16,0.76,65,19,0.02,size is only the best fitting shape
+8700506,P08,seen,5.2,0.99,214,41,no,2.67,0.99,202,61,0.03,size is only the best fitting shape
+10490960,P06,nothing seen,3.3,0.92,372,111,yes,4.90,0.82,837,155,0.21,just above the limit; spots turn almost with the orbit
+8973000,P03,nothing seen,3.0,0.67,1248,410,unclear,3.32,0.07,2260,504,0.15,strong spots; odd and even stretches differ
+5622250,P14,nothing seen,2.4,0.15,111,47,yes,12.99,0.14,947,83,0.24,brightening at closest approach; strength differs between stretches
+8008128,P11,nothing seen,1.8,0.93,196,109,unclear,4.00,0.84,474,137,0.25,below the limit of 4.5
+3938073,P10,nothing seen,1.4,0.12,85,60,yes,11.26,0.10,1218,98,0.22,brightening at closest approach; strength differs between stretches
+10454401,P09,nothing seen,1.1,0.76,467,417,no,2.60,0.62,5781,1485,0.22,spots turn with the orbit; slow wave of thousands of ppm not excluded
+10857589,P02,nothing seen,-0.0,0.89,1,111,unclear,3.20,0.30,1578,370,0.22,strong spots; size only a best guess
+11359305,P16,nothing seen,-3.5,0.03,74,21,yes,16.33,0.09,449,27,1.00,one smooth wave per orbit; almost absent in 2 of 17 stretches

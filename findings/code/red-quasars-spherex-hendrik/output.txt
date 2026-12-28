@@ -1,0 +1,15 @@
+===== hyperluminous-quasar
+Strong line = H alpha: z = 3.810, chi2 = 253 for 184 points; H alpha 1.14 +- 0.05 mJy, O I + Ca II 0.25 +- 0.05 mJy, Pa delta 0.25 +- 0.10 mJy
+Strong line = Pa alpha: z = 0.684, chi2 = 302 for 184 points; Pa alpha 1.15 +- 0.06 mJy, Pa beta -0.03 +- 0.03 mJy, Br gamma 0.08 +- 0.06 mJy
+H alpha peak, April and May 2025: 1.17 +- 0.07 mJy
+H alpha peak, since November 2025: 1.15 +- 0.08 mJy
+Free search for a second line: strongest at 4.09 micron with 5.7 sigma; O I 8446 at z = 3.812 is expected at 4.06
+z = 3.812: nu L_nu at 22 micron observed = 1.1e+48 erg/s
+z = 0.685: nu L_nu at 22 micron observed = 1.6e+46 erg/s
+===== red-quasars
+34 redshifts from 0.40 to 3.38, median 1.95; 30 very likely, 2 likely, 2 possible
+WISEA J115329.48-343544.4, z 3.15: 1.618 +- 0.029 mJy at H alpha, 0.419 +- 0.010 mJy beside it
+WISEA J012332.54-224852.7, z 3.07: 1.655 +- 0.024 mJy at H alpha, 0.710 +- 0.011 mJy beside it
+WISEA J113324.32-012738.8, z 2.38: 1.080 +- 0.051 mJy at H alpha, 0.675 +- 0.028 mJy beside it
+WISEA J054829.41-384231.1, z 2.03: 1.228 +- 0.025 mJy at H alpha, 0.424 +- 0.012 mJy beside it
+WISEA J110731.22+340944.1, z 1.47: 0.513 +- 0.015 mJy at H alpha, 0.276 +- 0.008 mJy beside it

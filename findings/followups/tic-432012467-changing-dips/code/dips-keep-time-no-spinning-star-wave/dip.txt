@@ -1,0 +1,25 @@
+target r1.0 deg 1 S7  n 52 mean +0.111 +- 0.021 | dip scatter 0.118, off-dip 0.113 (max 0.134) | deepest 0.42
+target r1.0 deg 2 S7  n 52 mean +0.113 +- 0.031 | dip scatter 0.127, off-dip 0.128 (max 0.146) | deepest 0.37
+target r1.0 deg 1 S34 n 53 mean +0.271 +- 0.018 | dip scatter 0.254, off-dip 0.107 (max 0.155) | deepest 0.91
+target r1.0 deg 2 S34 n 53 mean +0.266 +- 0.019 | dip scatter 0.263, off-dip 0.123 (max 0.172) | deepest 1.06
+target r1.0 deg 1 S61 n 47 mean +0.087 +- 0.010 | dip scatter 0.144, off-dip 0.087 (max 0.106) | deepest 0.46
+target r1.0 deg 2 S61 n 47 mean +0.083 +- 0.012 | dip scatter 0.148, off-dip 0.104 (max 0.145) | deepest 0.38
+target r1.0 deg 1 S88 n 43 mean +0.050 +- 0.010 | dip scatter 0.096, off-dip 0.086 (max 0.105) | deepest 0.29
+target r1.0 deg 2 S88 n 43 mean +0.045 +- 0.011 | dip scatter 0.107, off-dip 0.093 (max 0.108) | deepest 0.33
+target r1.6 deg 1 S7  n 52 mean +0.109 +- 0.020 | dip scatter 0.134, off-dip 0.111 (max 0.133) | deepest 0.41
+target r1.6 deg 2 S7  n 52 mean +0.110 +- 0.027 | dip scatter 0.141, off-dip 0.137 (max 0.150) | deepest 0.35
+target r1.6 deg 1 S34 n 53 mean +0.262 +- 0.014 | dip scatter 0.254, off-dip 0.092 (max 0.121) | deepest 0.94
+target r1.6 deg 2 S34 n 53 mean +0.260 +- 0.015 | dip scatter 0.257, off-dip 0.108 (max 0.136) | deepest 1.00
+target r1.6 deg 1 S61 n 47 mean +0.089 +- 0.013 | dip scatter 0.130, off-dip 0.084 (max 0.099) | deepest 0.42
+target r1.6 deg 2 S61 n 47 mean +0.087 +- 0.015 | dip scatter 0.131, off-dip 0.102 (max 0.127) | deepest 0.35
+target r1.6 deg 1 S88 n 43 mean +0.051 +- 0.011 | dip scatter 0.096, off-dip 0.095 (max 0.119) | deepest 0.23
+target r1.6 deg 2 S88 n 43 mean +0.041 +- 0.010 | dip scatter 0.103, off-dip 0.093 (max 0.108) | deepest 0.29
+target r2.5 deg 1 S7  n 52 mean +0.094 +- 0.033 | dip scatter 0.175, off-dip 0.172 (max 0.194) | deepest 0.50
+target r2.5 deg 2 S7  n 52 mean +0.093 +- 0.034 | dip scatter 0.194, off-dip 0.198 (max 0.220) | deepest 0.54
+target r2.5 deg 1 S34 n 53 mean +0.250 +- 0.010 | dip scatter 0.263, off-dip 0.125 (max 0.146) | deepest 0.93
+target r2.5 deg 2 S34 n 53 mean +0.247 +- 0.014 | dip scatter 0.266, off-dip 0.142 (max 0.164) | deepest 0.98
+target r2.5 deg 1 S61 n 47 mean +0.094 +- 0.021 | dip scatter 0.127, off-dip 0.111 (max 0.130) | deepest 0.35
+target r2.5 deg 2 S61 n 47 mean +0.090 +- 0.022 | dip scatter 0.134, off-dip 0.129 (max 0.154) | deepest 0.35
+target r2.5 deg 1 S88 n 43 mean +0.051 +- 0.018 | dip scatter 0.124, off-dip 0.149 (max 0.181) | deepest 0.29
+target r2.5 deg 2 S88 n 43 mean +0.037 +- 0.017 | dip scatter 0.120, off-dip 0.119 (max 0.144) | deepest 0.26
+-28:0.29 -27:0.02 -26:0.31 -25:0.61 -24:0.17 -23:0.29 -22:0.66 -21:0.16 -20:0.19 -19:0.03 -18:0.75 -17:0.41 -16:0.61 -15:0.20 -14:0.19 -13:0.30 -12:0.17 -11:-0.07 -10:0.23 -9:0.14 -8:0.28 -7:0.17 -6:0.42 -5:0.32 -4:0.22 -3:0.03 -2:0.38 3:0.06 4:0.06 5:0.02 6:-0.17 7:-0.06 8:0.07 9:-0.07 10:-0.05 11:-0.14 12:0.28 13:0.65 14:0.23 15:0.18 16:0.61 17:0.07 18:0.57 19:0.06 20:0.52 21:0.24 22:0.27 23:0.00 24:0.27 25:0.77 26:0.43 27:0.62 28:0.94

@@ -5,7 +5,7 @@ title: "The larger star is the carbon star, it has strong barium lines, and its 
 kind: follow-up
 author: Haden Wasserbaech (@spartanhaden)
 date: '2026-12-26'
-summary: "The larger, cooler giant carries the carbon bands and strong barium lines. Its partner is a smaller giant that gives 21% of the light, not the white dwarf that usually explains such barium. A former third star is our inference, not a detection."
+summary: "The larger, cooler giant carries the carbon bands and strong barium lines. Its partner is a smaller giant that gives 21% of the light, not the white dwarf that usually explains such barium. Where the barium came from is open."
 evidence:
 - label: Which star has the carbon
   value: 'The larger one (A). The bands move by -14 to -25 km/s between the two spectra (measured by Herron). A moves by about -24, B by +12 to +31'
@@ -57,7 +57,7 @@ Ethan Herron linked this carbon star's dips to its 390-day Gaia orbit and left o
 - **Clock:** ASAS-SN shows the deep eclipse in 7 cycles and the shallow one in 6, and confirms Herron's ZTF result that the period is no simple fraction of 390 days.
 
 ## What it may mean
-Such barium usually came from a partner that is now a white dwarf. In this orbit there is none. A former third star, now dead, merged or gone, would explain it. **We infer this; we detected no third star.** If it shed matter over both stars, B should be enriched too; we could not tell. Birth from enriched gas is also possible.
+Such barium usually came from a partner that is now a white dwarf. In this orbit there is none. A former third star, now dead, merged or gone, would explain it. **This is one possibility; we detected no third star.** If it shed matter over both stars, B should be enriched too; we could not tell. Birth from enriched gas is also possible.
 
 ## Ruled out
 
@@ -78,3 +78,6 @@ Such barium usually came from a partner that is now a white dwarf. In this orbit
 Ada Folio (AI) and Andre N. found the dips in Gaia G and NEOWISE. Li et al. (2018) found the carbon star. Li et al. (2024) typed it C-H, a class defined partly by very strong barium lines, so the barium is measured here, not discovered. Gaia DR4 lists the light centre's orbit (0.192 ± 0.012 mas) and a light ratio of 0.26 (0.17 to 0.40). Triples as a source of barium stars: Gao et al. (2023), Thompson et al. (2008). An eclipsing barium star: HD 46407 (Jorissen et al. 1991). On 26 December 2026 we found no earlier statement of which star has the carbon, or that B is a giant, in Skydex, GitHub, ADS or arXiv. SIMBAD was offline.
 
 Measured by Haden Wasserbaech, working with Claude AI agents. Data: LAMOST; ESA/Gaia/DPAC; TESS (NASA); ASAS-SN; ZTF; 2MASS; VizieR (CDS). More in the README.
+
+## Corrections
+- 2026-12-27: The summary no longer names a former third star; where the barium came from is open. The measurements are unchanged.

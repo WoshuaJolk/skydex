@@ -1,11 +1,11 @@
 ---
 id: gaia-dr4-missed-microlensing
-name: '64 candidate microlensing events in Gaia DR4 light curves that are not in the Gaia DR4 microlensing table'
-short_description: 64 one-time brightenings that fit gravitational lensing, missing from Gaia's own table of 1,359
+name: 'Three gravitational lenses weighed with Gaia DR4, and 61 more brightenings missing from its lensing table'
+short_description: Three lenses weighed at 0.73, 0.62 and 0.26 Suns, and 61 more one-time brightenings missing from Gaia's own table
 batch_count: 64
-claim: 'Candidate list. In Gaia DR4 light curves, 64 stars show one event of at least 0.3 mag that fits a single gravitational lens, with the same height in blue and red as far as the errors allow, and a flat level outside it. They are not in the Gaia DR4 table of 1,359 events, nor in the other event lists we checked. For three of them the Gaia positions also shift as light bending predicts, which gives the mass of the lens: 0.73 (95 per cent range 0.60 to 0.88), 0.62 (0.48 to 0.82) and 0.26 (0.21 to 0.33) solar masses.'
-claim_type: 'candidates: new microlensing events (no prior report found as of 2026-12-22)'
-kind: microlensing events
+claim: 'In Gaia DR4 light curves, 64 stars show one event of at least 0.3 mag that fits a single gravitational lens, with the same height in blue and red as far as the errors allow, and a flat level outside it. They are not in the Gaia DR4 table of 1,359 events, nor in the other event lists we checked; Roberts, Ajmera and Flanagan published lists of such missed events before us. For three of them the Gaia positions also shift as light bending predicts, which gives the mass of the lens: 0.73 (95 per cent range 0.60 to 0.88), 0.62 (0.48 to 0.82) and 0.26 (0.21 to 0.33) solar masses. The other 61 are candidates: the light curve is the only evidence, and a few may be variable stars.'
+claim_type: 'measurement: one-time brightenings that fit a gravitational lens, three of them with a measured mass (no prior report found as of 2026-12-22)'
+kind: one-time brightenings that fit gravitational lensing
 uat:
 - Gravitational microlensing
 - Astrometric microlensing effect
@@ -69,7 +69,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-When a dim object passes almost exactly in front of a distant star, its gravity makes the star look brighter for weeks or months. Gaia published a table of 1,359 such events. We read the light curves of 4,718 more stars that Gaia's software thought might be lensed, and kept 64 that look like single, clean events and that nobody seems to have listed. For three of them Gaia also saw the star's position shift, which weighs the object that passed in front.
+When a dim object passes almost exactly in front of a distant star, its gravity makes the star look brighter for weeks or months. Gaia published a table of 1,359 such events. We read the light curves of 4,718 more stars that Gaia's software thought might be lensed, and kept 64 that look like single, clean events and that we found in no list; others had published lists of such missed events before us. For three of them Gaia also saw the star's position shift, which weighs the object that passed in front.
 
 ## Methods
 Two groups were read: 1,618 stars that Gaia's classifier calls microlensing but its table omits, and the 3,100 best-ranked of 65,211 stars without a class. One lens in front of one star was fitted, with and without the effect of the Earth's motion. The rules were written down first; 220 stars pass them, and 16 of these turned out to be listed already.
@@ -92,4 +92,7 @@ The first has its own entry, linked in the table.
 - ZTF overlaps ten of the events in time. It sees nine of them at 4.9 sigma or more, and the tenth, 2021031878018549632, only weakly.
 
 ## Discussion
-These are candidates. 46 of the 64 are fainter than G 19, where the Gaia team did not inspect candidates by eye. For these the colour test is weak, and a few may be variable stars. Three events (2028166918229062400, 4161158517615992448 and 4086296932731300992) were already under way when Gaia began. In 4514378590853941504 the Earth's motion splits the event into several humps; ZTF sees the last one as predicted. For faint stars the Einstein times are rough, and those longer than about 800 days are poorly fixed. Only a single lens was tried.
+The 61 events without a measured mass are candidates. 46 of them are fainter than G 19, where the Gaia team did not inspect candidates by eye. For these the colour test is weak, and a few may be variable stars. Three events (2028166918229062400, 4161158517615992448 and 4086296932731300992) were already under way when Gaia began. In 4514378590853941504 the Earth's motion splits the event into several humps; ZTF sees the last one as predicted. For faint stars the Einstein times are rough, and those longer than about 800 days are poorly fixed. Only a single lens was tried.
+
+## Corrections
+- 2026-12-27: Title and short description now lead with the three measured masses. The claim no longer calls all 64 events candidates, only the 61 without a measured mass, and names the earlier lists of missed events. The measurements are unchanged.

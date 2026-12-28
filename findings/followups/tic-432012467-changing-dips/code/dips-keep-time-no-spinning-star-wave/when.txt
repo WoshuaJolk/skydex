@@ -1,0 +1,51 @@
+clock: middle of the mean dip per sector
+S7 middle -4.1 +- 4.1 min, depth 0.094 +- 0.019 %, length 1.06 +- 0.15 h
+S34 middle +1.8 +- 0.9 min, depth 0.266 +- 0.031 %, length 0.79 +- 0.04 h
+S61 middle +4.1 +- 2.1 min, depth 0.089 +- 0.019 %, length 0.83 +- 0.10 h
+S88 middle +0.6 +- 8.0 min, depth 0.056 +- 0.015 %, length 0.70 +- 0.24 h
+period correction 1.02e-06 +- 7.2e-07 d; error of the clock in Jan 2016 (n=-4300): -4.8 +- 4.7 min
+single times of the dips deeper than 0.5%% in S34
+  -25: +2.6 +- 2.5 min depth 0.62 length 0.80 +- 0.10 h
+  -22: +0.2 +- 1.7 min depth 0.67 length 0.76 +- 0.06 h
+  -18: +4.5 +- 2.0 min depth 0.74 length 0.91 +- 0.07 h
+  -16: -1.9 +- 1.6 min depth 0.60 length 0.89 +- 0.06 h
+  13: +4.3 +- 2.3 min depth 0.69 length 0.83 +- 0.08 h
+  16: -0.4 +- 2.3 min depth 0.63 length 0.80 +- 0.08 h
+  18: -0.3 +- 1.6 min depth 0.68 length 0.61 +- 0.06 h
+  20: -2.5 +- 2.5 min depth 0.49 length 0.99 +- 0.09 h
+  25: -0.1 +- 1.6 min depth 0.87 length 0.65 +- 0.06 h
+  27: +3.0 +- 2.8 min depth 0.58 length 0.97 +- 0.10 h
+  28: +0.3 +- 1.8 min depth 0.92 length 0.80 +- 0.07 h
+  mean 0.5, chi2 of a steady clock 12.1 for 10
+shape S34: hours: deep dips (>0.35%), other dips
+  -1.5  -0.020 +- 0.039   -0.047 +- 0.021
+  -1.3  +0.010 +- 0.030   +0.006 +- 0.023
+  -1.1  -0.006 +- 0.039   +0.024 +- 0.022
+  -0.9  -0.018 +- 0.036   +0.009 +- 0.026
+  -0.7  +0.002 +- 0.030   -0.030 +- 0.023
+  -0.5  -0.091 +- 0.032   -0.045 +- 0.026
+  -0.3  -0.435 +- 0.055   -0.085 +- 0.029
+  -0.1  -0.598 +- 0.044   -0.137 +- 0.023
+  +0.1  -0.635 +- 0.036   -0.130 +- 0.029
+  +0.3  -0.534 +- 0.061   -0.137 +- 0.029
+  +0.5  -0.161 +- 0.042   -0.040 +- 0.024
+  +0.7  +0.120 +- 0.035   -0.001 +- 0.025
+  +0.9  +0.014 +- 0.034   +0.021 +- 0.023
+  +1.1  -0.062 +- 0.030   +0.026 +- 0.028
+  +1.3  +0.044 +- 0.033   -0.002 +- 0.020
+  +1.5  +0.018 +- 0.041   +0.000 +- 0.030
+  dips in each group 15 38
+order of depths: correlation with the dip k later (shuffled 95%)
+  k=1 +0.25 (0.27)  k=2 +0.27 (0.29)  k=3 +0.20 (0.28)  k=4 +0.21 (0.32)  k=5 -0.02 (0.30)  k=6 +0.01 (0.30)  k=7 +0.03 (0.28)  k=8 +0.12 (0.29)
+repeat pattern: best every 50.00 dips = 21.73 d, power 5.9, chance 0.130
+runs: longest run below .1%: 7+; chance of 9 in a row this low by shuffling: 0.0000
+neighbour star G 14.7, 57 arcsec away
+  S7 mean -0.084 +- 0.069, scatter 0.411
+  S34 mean +0.039 +- 0.037, scatter 0.267
+  S61 mean +0.087 +- 0.043, scatter 0.257
+  S88 mean +0.001 +- 0.057, scatter 0.278
+depth against the brightness of the star (rotation)
+  S7 corr -0.10 of 52
+  S34 corr -0.42 of 53
+  S61 corr +0.22 of 47
+  S88 corr -0.20 of 43

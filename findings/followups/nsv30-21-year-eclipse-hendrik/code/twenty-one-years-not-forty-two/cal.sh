@@ -1,0 +1,1 @@
+curl -s -m 40 "https://irsa.ipac.caltech.edu/cgi-bin/Gator/nph-query?spatial=cone&radius=8&radunits=arcsec&objstr=$2+$3&outfmt=1&catalog=gaia_dr3_source&selcols=phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag" -o cal/$1.tbl

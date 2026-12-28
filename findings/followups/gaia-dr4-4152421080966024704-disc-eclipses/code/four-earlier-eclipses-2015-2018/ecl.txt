@@ -1,0 +1,21 @@
+share of the light from the star: V 0.73+-0.05 g 0.65+-0.02
+chi2 ZTF 33/70 ASAS-SN 222/157
+cycle -4 57160.0  middle -1.15+-0.63  r depth 0.63+-0.14  half-depth width 11.0+-1.1  ASAS-SN gain 70 (n 5)
+cycle -3 57545.5  middle -0.57+-1.85  r depth 1.37+-0.53  half-depth width 9.9+-1.3  ASAS-SN gain 81 (n 4)
+cycle -2 57931.1  middle -3.55+-0.27  r depth 1.01+-0.19  half-depth width 7.2+-0.7  ASAS-SN gain 266 (n 13)
+cycle -1 58316.6  middle -1.17+-0.45  r depth 0.89+-0.13  half-depth width 10.3+-1.0  ASAS-SN gain 532 (n 20)
+cycle 0 58702.2  middle -0.01+-0.26  r depth 1.56+-0.11  half-depth width 9.0+-0.3  ASAS-SN gain 451 (n 38)
+cycle 1 59087.8  middle +0.71+-0.37  r depth 1.68+-0.18  half-depth width 8.2+-0.5  ASAS-SN gain 289 (n 15)
+cycle 2 59473.3  middle +0.03+-0.15  r depth 1.60+-0.08  half-depth width 8.5+-0.3  ASAS-SN gain 253 (n 25)
+cycle 3 59858.9  middle +0.06+-0.19  r depth 1.49+-0.08  half-depth width 8.2+-0.4  ASAS-SN gain 244 (n 24)
+cycle 4 60244.4  middle +9.25+-2.07  r depth 0.27+-0.04  half-depth width 9.5+-1.6  ASAS-SN gain -2 (n 13)
+2019-2022 P 385.52+-0.25 T0 58702.43 left over [-0.2, 0.5, -0.1, -0.0] chi2 1.0
+2015-2018 P 385.39+-0.34 T0 58699.66 left over [0.7, 1.5, -1.3, 1.2] chi2 10.2
+2016-2023 P 386.24+-0.13 T0 58701.25 left over [2.4, -1.2, 0.5, 0.9, 1.0, -0.4, -1.0, 7.5] chi2 28.7
+all P 386.06+-0.10 T0 58701.50 left over [1.6, 1.6, -1.8, 0.0, 0.7, 0.9, -0.3, -0.7, 8.0] chi2 34.8
+mean r depth 2016-2018 0.9446239120328426 2019-2022 1.5624965944652935
+if the star gives 0.6 of the V light: mean V fading within 4 d of the middle [np.float64(1.91), np.float64(1.16), np.float64(1.21)]
+if the star gives 0.7 of the V light: mean V fading within 4 d of the middle [np.float64(1.34), np.float64(0.9), np.float64(0.93)]
+if the star gives 0.8 of the V light: mean V fading within 4 d of the middle [np.float64(1.05), np.float64(0.74), np.float64(0.76)]
+if the star gives 0.9 of the V light: mean V fading within 4 d of the middle [np.float64(0.87), np.float64(0.63), np.float64(0.65)]
+if the star gives 1.0 of the V light: mean V fading within 4 d of the middle [np.float64(0.75), np.float64(0.54), np.float64(0.56)]

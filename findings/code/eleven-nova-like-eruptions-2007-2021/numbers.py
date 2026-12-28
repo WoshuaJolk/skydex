@@ -1,4 +1,4 @@
-"""Checks the numbers quoted in this entry from eruptions.csv and norma_2020_wise.csv.
+"""Checks the numbers quoted in this entry from the tables beside it, and counts the tests.
 
 Standard Python only, no network.
 """
@@ -40,3 +40,13 @@ print(f"  faded by a factor of {10 ** (0.4 * (float(last['mag_4.6um']) - float(p
 pavo = next(r for r in rows if r["constellation"] == "Pavo")
 v = float(re.match(r"[\d.]+", pavo["brightness_when_first_seen"]).group())
 print(f"Pavo 2007: V {v} then, G 19.0 today: {19.0 - v:.1f} magnitudes")
+
+tests = read("tests.csv")
+print(f"tests of the ten eruptions without Pavo: {len(tests)}")
+for outcome in ("passed", "in part", "missed", "can't tell", "withdrawn", "no mark"):
+    which = [t for t in tests if t["outcome"] == outcome]
+    print(f"  {outcome}: {len(which)}")
+    if outcome in ("in part", "missed", "can't tell", "withdrawn"):
+        for t in which:
+            print(f"    {t['eruption']}: {t['test']}")
+print(f"lines in what_was_seen.csv: {len(read('what_was_seen.csv'))}")

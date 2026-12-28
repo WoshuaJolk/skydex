@@ -1,0 +1,44 @@
+{
+ "step": "train",
+ "idx": 7,
+ "label": "offset-1.2",
+ "mode": -1.2,
+ "score": 8.669564657870731,
+ "nominal": -1.7710356906282303,
+ "threshold": 5.5,
+ "frames": 8,
+ "nights": 8,
+ "positive": 8,
+ "nctrl": 2440,
+ "maxabs": 5.408329755453749,
+ "exceed": 0,
+ "flag": true,
+ "omit_min": 7.931700861406529,
+ "checks": {
+  "equal_psf": {
+   "score": 8.930254200928497,
+   "frames": 8,
+   "nights": 8,
+   "positive": 8,
+   "nctrl": 2514,
+   "maxabs": 4.339228218596219
+  },
+  "aperture": {
+   "score": 8.369032105263216,
+   "frames": 8,
+   "nights": 8,
+   "positive": 8,
+   "nctrl": 2563,
+   "maxabs": 4.203332945154494
+  },
+  "clean_psf": {
+   "score": 8.486072031987852,
+   "frames": 7,
+   "nights": 7,
+   "positive": 7,
+   "nctrl": 2566,
+   "maxabs": 3.456059279215665
+  }
+ },
+ "trainlock": "b13a3f87879e90c826fc662b5bcdda06b2c9d3d9f45ae9f4269f4b6415cb4499"
+}

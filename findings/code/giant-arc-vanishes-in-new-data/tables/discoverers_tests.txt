@@ -1,0 +1,112 @@
+== linking, old list
+old field: 3450 sightlines, 236 clouds; discovery 236
+  all clouds: group at the arc 43 clouds, 4.4 sigma, 742 Mpc; above 3 sigma in 100%, above 4.5 in 0%; best group anywhere 4.4
+  all clouds: chance: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 5%, above 4.5 in 0%; best group anywhere 3.1
+  all clouds: chance and an arc of 1.3 along the chain: group at the arc 34 clouds, 4.3 sigma, 497 Mpc; above 3 sigma in 85%, above 4.5 in 48%; best group anywhere 4.9
+  all clouds: chance and an arc of 1.3 over the volume: group at the arc 36 clouds, 4.4 sigma, 472 Mpc; above 3 sigma in 90%, above 4.5 in 45%; best group anywhere 4.6
+== nearest, old list
+old close field: 3143 sightlines, 195 clouds; thinning 1
+  as the authors did, controls at random: smallest p over q 0.001 (3.3 sigma), p at q = 40 0.001, chance of so strong a signal at any q 0.002 (3.0 sigma)
+  controls in proportion to their reach: smallest p over q 0.002 (3.0 sigma), p at q = 40 0.002, chance of so strong a signal at any q 0.005 (2.6 sigma)
+  chance: seen at 3 sigma (p < 0.00135) in 0%, at 2 sigma in 0%, median p 0.4763
+  an arc of 1.3 along the chain: seen at 3 sigma (p < 0.00135) in 18%, at 2 sigma in 42%, median p 0.0378
+  an arc of 1.3 over the volume: seen at 3 sigma (p < 0.00135) in 12%, at 2 sigma in 45%, median p 0.0430
+== power, old list
+old close field [-870 1000 -248  317] 195 clouds
+  scale 270 Mpc: 4.9 sigma as the authors reckon; chance on the same quasars 0.6 +- 1.1, as high in 0.2%
+      an arc of 1.3 along the chain: 3.4, above the 99.87th percentile of chance in 21%; as low as the real sky in 78.0%
+      an arc of 1.3 over the volume: 2.9, above the 99.87th percentile of chance in 14%; as low as the real sky in 82.0%
+      an arc of 1.0 over the volume: 2.0, above the 99.87th percentile of chance in 4%; as low as the real sky in 96.0%
+  scale 200 Mpc: 4.9 sigma as the authors reckon; chance on the same quasars 0.7 +- 1.1, as high in 0.2%
+      an arc of 1.3 along the chain: 3.3, above the 99.87th percentile of chance in 24%; as low as the real sky in 78.0%
+      an arc of 1.3 over the volume: 2.6, above the 99.87th percentile of chance in 13%; as low as the real sky in 88.0%
+      an arc of 1.0 over the volume: 1.9, above the 99.87th percentile of chance in 3%; as low as the real sky in 97.5%
+  scale 350 Mpc: 3.6 sigma as the authors reckon; chance on the same quasars 0.6 +- 1.1, as high in 1.2%
+      an arc of 1.3 along the chain: 3.6, above the 99.87th percentile of chance in 25%; as low as the real sky in 50.0%
+      an arc of 1.3 over the volume: 3.4, above the 99.87th percentile of chance in 23%; as low as the real sky in 51.5%
+      an arc of 1.0 over the volume: 2.4, above the 99.87th percentile of chance in 6%; as low as the real sky in 75.0%
+== fit, old list
+old hull: own place 57 found, 23.9 expected; spread 1.06 times chance; best strength +1.38, 95% limit +2.01, odds for 1.3 +- 0.3 against none 1.5e+06
+   free place and width: best +1.38 (24 expected), gain 16.4; the same freedom at 54 random places gives 2.2 (5% above 6.1); share as good 0.00
+old tube: own place 55 found, 7.0 expected; spread 1.09 times chance; best strength +6.83, 95% limit +3.99, odds for 1.3 +- 0.3 against none 5.1e+15
+   free place and width: best +13.18 (4 expected), gain 94.7; the same freedom at 48 random places gives 3.1 (5% above 7.4); share as good 0.00
+== linking, new list
+new field: 59405 sightlines, 663 clouds; discovery 236
+  all clouds: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 0%, above 4.5 in 0%; best group anywhere 5.0
+  thinned to 236: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 2%, above 4.5 in 0%; best group anywhere 3.7
+  all clouds: chance: group at the arc 12 clouds, 2.0 sigma, 212 Mpc; above 3 sigma in 12%, above 4.5 in 2%; best group anywhere 4.4
+  all clouds: chance and an arc of 1.3 along the chain: group at the arc 104 clouds, 7.6 sigma, 554 Mpc; above 3 sigma in 95%, above 4.5 in 85%; best group anywhere 7.7
+  all clouds: chance and an arc of 1.3 over the volume: group at the arc 109 clouds, 7.2 sigma, 585 Mpc; above 3 sigma in 92%, above 4.5 in 88%; best group anywhere 7.4
+  thinned: chance: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 0%, above 4.5 in 0%; best group anywhere 3.4
+  thinned: chance and an arc of 1.3 along the chain: group at the arc 26 clouds, 4.1 sigma, 412 Mpc; above 3 sigma in 85%, above 4.5 in 40%; best group anywhere 5.0
+  thinned: chance and an arc of 1.3 over the volume: group at the arc 40 clouds, 4.4 sigma, 459 Mpc; above 3 sigma in 78%, above 4.5 in 48%; best group anywhere 4.8
+== nearest, new list
+new close field: 56697 sightlines, 644 clouds; thinning 0.3
+  as the authors did, controls at random: smallest p over q 0.037 (1.8 sigma), p at q = 40 0.698, chance of so strong a signal at any q 0.162 (1.0 sigma)
+  controls in proportion to their reach: smallest p over q 0.032 (1.9 sigma), p at q = 40 0.878, chance of so strong a signal at any q 0.149 (1.0 sigma)
+  thinned to the number of the discovery: smallest p over q 0.183 (0.9 sigma), p at q = 40 0.406, chance of so strong a signal at any q 0.536 (-0.1 sigma)
+  chance: seen at 3 sigma (p < 0.00135) in 0%, at 2 sigma in 2%, median p 0.3932
+  an arc of 1.3 along the chain: seen at 3 sigma (p < 0.00135) in 80%, at 2 sigma in 95%, median p 0.0005
+  an arc of 1.3 over the volume: seen at 3 sigma (p < 0.00135) in 42%, at 2 sigma in 72%, median p 0.0027
+== power, new list
+new close field [-870 1000 -248  317] 644 clouds
+  scale 270 Mpc: 3.6 sigma as the authors reckon; chance on the same quasars 1.5 +- 1.2, as high in 5.0%
+      simulated universes on the same quasars 1.7 +- 1.4, as high in 8.3%; their 99.87th percentile 6.7
+      an arc of 1.3 along the chain: 8.4, above the 99.87th percentile of chance in 94%; as low as the real sky in 1.0%
+      an arc of 1.3 over the volume: 7.3, above the 99.87th percentile of chance in 81%; as low as the real sky in 5.0%
+      an arc of 1.0 over the volume: 5.0, above the 99.87th percentile of chance in 44%; as low as the real sky in 25.5%
+  scale 200 Mpc: 2.7 sigma as the authors reckon; chance on the same quasars 1.5 +- 1.2, as high in 15.7%
+      simulated universes on the same quasars 1.8 +- 1.3, as high in 22.0%; their 99.87th percentile 6.0
+      an arc of 1.3 along the chain: 8.0, above the 99.87th percentile of chance in 92%; as low as the real sky in 0.0%
+      an arc of 1.3 over the volume: 6.3, above the 99.87th percentile of chance in 72%; as low as the real sky in 2.0%
+      an arc of 1.0 over the volume: 4.2, above the 99.87th percentile of chance in 30%; as low as the real sky in 14.5%
+  scale 350 Mpc: 5.2 sigma as the authors reckon; chance on the same quasars 1.6 +- 1.4, as high in 0.9%
+      simulated universes on the same quasars 1.7 +- 1.4, as high in 1.7%; their 99.87th percentile 7.1
+      an arc of 1.3 along the chain: 8.8, above the 99.87th percentile of chance in 92%; as low as the real sky in 2.5%
+      an arc of 1.3 over the volume: 8.5, above the 99.87th percentile of chance in 85%; as low as the real sky in 10.0%
+      an arc of 1.0 over the volume: 5.7, above the 99.87th percentile of chance in 48%; as low as the real sky in 42.5%
+== fit, new list
+new hull: own place 73 found, 75.4 expected; spread 1.17 times chance; best strength -0.03, 95% limit +0.27, odds for 1.3 +- 0.3 against none 0.00017
+   free place and width: best +0.33 (46 expected), gain 2.2; the same freedom at 50 random places gives 2.3 (5% above 5.6); share as good 0.50
+new tube: own place 20 found, 18.8 expected; spread 1.06 times chance; best strength +0.06, 95% limit +0.64, odds for 1.3 +- 0.3 against none 0.011
+   free place and width: best +1.03 (8 expected), gain 3.2; the same freedom at 45 random places gives 3.6 (5% above 6.9); share as good 0.62
+== linking, own list
+own field: 38433 sightlines, 600 clouds; discovery 236
+  all clouds: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 0%, above 4.5 in 0%; best group anywhere 8.7
+  thinned to 236: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 0%, above 4.5 in 0%; best group anywhere 6.1
+  all clouds: chance: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 15%, above 4.5 in 5%; best group anywhere 9.4
+  all clouds: chance and an arc of 1.3 along the chain: group at the arc 22 clouds, 3.6 sigma, 271 Mpc; above 3 sigma in 55%, above 4.5 in 40%; best group anywhere 10.5
+  all clouds: chance and an arc of 1.3 over the volume: group at the arc 20 clouds, 3.0 sigma, 261 Mpc; above 3 sigma in 50%, above 4.5 in 28%; best group anywhere 9.5
+  thinned: chance: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 5%, above 4.5 in 0%; best group anywhere 6.5
+  thinned: chance and an arc of 1.3 along the chain: group at the arc 12 clouds, 2.5 sigma, 263 Mpc; above 3 sigma in 38%, above 4.5 in 12%; best group anywhere 7.1
+  thinned: chance and an arc of 1.3 over the volume: group at the arc 0 clouds, 0.0 sigma, 0 Mpc; above 3 sigma in 25%, above 4.5 in 12%; best group anywhere 6.9
+== nearest, own list
+own close field: 36695 sightlines, 567 clouds; thinning 0.34
+  as the authors did, controls at random: smallest p over q 0.089 (1.3 sigma), p at q = 40 0.270, chance of so strong a signal at any q 0.331 (0.4 sigma)
+  controls in proportion to their reach: smallest p over q 0.132 (1.1 sigma), p at q = 40 0.276, chance of so strong a signal at any q 0.433 (0.2 sigma)
+  thinned to the number of the discovery: smallest p over q 0.092 (1.3 sigma), p at q = 40 0.404, chance of so strong a signal at any q 0.333 (0.4 sigma)
+  chance: seen at 3 sigma (p < 0.00135) in 0%, at 2 sigma in 2%, median p 0.4918
+  an arc of 1.3 along the chain: seen at 3 sigma (p < 0.00135) in 15%, at 2 sigma in 40%, median p 0.0387
+  an arc of 1.3 over the volume: seen at 3 sigma (p < 0.00135) in 2%, at 2 sigma in 32%, median p 0.0688
+== power, own list
+own close field [-870 1000 -248  317] 567 clouds
+  scale 270 Mpc: 18.7 sigma as the authors reckon; chance on the same quasars 16.2 +- 2.3, as high in 14.4%
+      simulated universes on the same quasars 16.1 +- 2.4, as high in 13.0%; their 99.87th percentile 23.0
+      an arc of 1.3 along the chain: 21.0, above the 99.87th percentile of chance in 18%; as low as the real sky in 23.5%
+      an arc of 1.3 over the volume: 20.0, above the 99.87th percentile of chance in 10%; as low as the real sky in 31.0%
+      an arc of 1.0 over the volume: 18.2, above the 99.87th percentile of chance in 3%; as low as the real sky in 58.0%
+  scale 200 Mpc: 16.0 sigma as the authors reckon; chance on the same quasars 13.9 +- 2.0, as high in 14.0%
+      simulated universes on the same quasars 14.0 +- 2.0, as high in 13.7%; their 99.87th percentile 20.9
+      an arc of 1.3 along the chain: 17.8, above the 99.87th percentile of chance in 26%; as low as the real sky in 19.5%
+      an arc of 1.3 over the volume: 16.9, above the 99.87th percentile of chance in 10%; as low as the real sky in 34.0%
+      an arc of 1.0 over the volume: 15.6, above the 99.87th percentile of chance in 4%; as low as the real sky in 56.5%
+  scale 350 Mpc: 20.1 sigma as the authors reckon; chance on the same quasars 17.4 +- 2.8, as high in 15.8%
+      simulated universes on the same quasars 17.3 +- 2.7, as high in 14.3%; their 99.87th percentile 25.2
+      an arc of 1.3 along the chain: 22.6, above the 99.87th percentile of chance in 22%; as low as the real sky in 21.0%
+      an arc of 1.3 over the volume: 21.6, above the 99.87th percentile of chance in 11%; as low as the real sky in 35.0%
+      an arc of 1.0 over the volume: 19.8, above the 99.87th percentile of chance in 5%; as low as the real sky in 52.5%
+== fit, own list
+own hull: own place 68 found, 66.1 expected; spread 1.00 times chance; best strength +0.04, 95% limit +0.39, odds for 1.3 +- 0.3 against none 0.00093
+   free place and width: best +0.25 (53 expected), gain 0.9; the same freedom at 48 random places gives 2.7 (5% above 9.0); share as good 0.90
+own tube: own place 23 found, 18.3 expected; spread 1.00 times chance; best strength +0.34, 95% limit +1.08, odds for 1.3 +- 0.3 against none 0.23
+   free place and width: best +1.47 (7 expected), gain 3.2; the same freedom at 52 random places gives 3.5 (5% above 6.7); share as good 0.62

@@ -1,0 +1,9 @@
+1874164131285937408 m1 1.33 MG 2.69 | ratio raw 0.979 offset 0.922 +- 0.068 (entry 1.004) | M2 speeds 1.51+-0.17, sky if dark 1.34+-0.03 | light 0.043 +- 0.041, Gaia table 0.045 (0.002 to 0.087)
+3082412751767070720 m1 1.31 MG 3.35 | ratio raw 0.955 offset 0.924 +- 0.044 (entry 1.032) | M2 speeds 1.52+-0.11, sky if dark 1.35+-0.02 | light 0.043 +- 0.027, Gaia table 0.039 (0.012 to 0.065)
+3138415654972991488 m1 1.27 MG 3.36 | ratio raw 1.037 offset 1.015 +- 0.050 (entry 0.982) | M2 speeds 1.31+-0.09, sky if dark 1.34+-0.02 | light -0.007 +- 0.024, Gaia table -0.009 (-0.035 to 0.018)
+345412574298262656 m1 1.35 MG 2.38 | ratio raw 0.976 offset 0.927 +- 0.074 (entry 1.013) | M2 speeds 1.42+-0.17, sky if dark 1.27+-0.03 | light 0.039 +- 0.042, Gaia table 0.049 (-0.013 to 0.118)
+4798783250633738496 m1 1.34 MG 2.68 | ratio raw 0.922 offset 0.873 +- 0.052 (entry 1.093) | M2 speeds 1.56+-0.14, sky if dark 1.27+-0.01 | light 0.073 +- 0.035, Gaia table 0.072 (0.036 to 0.111)
+4858371279004216192 m1 1.40 MG 2.79 | ratio raw 0.946 offset 0.905 +- 0.026 (entry 1.045) | M2 speeds 1.53+-0.06, sky if dark 1.31+-0.02 | light 0.052 +- 0.016, Gaia table 0.051 (0.035 to 0.068)
+585288662443369344 m1 1.36 MG 2.65 | ratio raw 0.936 offset 0.875 +- 0.047 (entry 1.044) | M2 speeds 1.97+-0.17, sky if dark 1.59+-0.04 | light 0.080 +- 0.035, Gaia table 0.076 (0.040 to 0.114)
+own mean light 0.0432 +- 0.0102
+Gaia table mean light 0.0429 +- 0.0106

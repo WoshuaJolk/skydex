@@ -1,0 +1,61 @@
+galaxy,one_archive_file,distance_archive_table,distance_full,answer_full,enough_to_see_full,second_galaxy_full,distance_third,answer_third,enough_to_see_third,distance_fifteen,answer_fifteen,enough_to_see_fifteen
+d00,jades-gds05-v4_prism-clear_1286_82155.spec.fits,3.6528,3.6524,right,yes,,,not clear,no,,not clear,no
+d01,jades-gdn2-v4_prism-clear_1181_23682.spec.fits,3.1256,3.1260,right,yes,,3.1262,right,yes,3.1425,right,yes
+d02,jades-gds05-v4_prism-clear_1286_193481.spec.fits,2.0003,2.0004,right,yes,,2.0035,right,yes,,not clear,no
+d03,jades-gds05-v4_prism-clear_1286_201150.spec.fits,2.8693,2.8690,right,yes,,,not clear,no,,not clear,no
+d04,jades-gds08-v4_prism-clear_1286_124709.spec.fits,1.9865,,not clear,no,,,not clear,no,,not clear,no
+d05,jades-gds04-v4_prism-clear_1286_54393.spec.fits,2.8345,2.8341,right,yes,,2.8341,right,yes,,not clear,no
+d06,jades-gds1-v4_prism-clear_1286_33828.spec.fits,4.1472,4.1471,right,yes,,4.1470,right,yes,4.1471,right,yes
+d07,jades-gdn2-v4_prism-clear_1181_21768.spec.fits,3.2117,3.2110,right,yes,,3.2110,right,yes,,not clear,no
+d08,jades-gds04-v4_prism-clear_1286_9542.spec.fits,2.6948,2.6943,right,yes,,2.6946,right,yes,,not clear,no
+d09,jades-gdn198-v4_prism-clear_1181_77786.spec.fits,3.6745,3.6749,right,yes,,3.6747,right,yes,,not clear,no
+d10,jades-gdn2-v4_prism-clear_1181_1137.spec.fits,3.6619,3.6624,right,yes,,3.6614,right,yes,3.6620,right,yes
+d11,jades-gdn2-v4_prism-clear_1181_2868.spec.fits,3.4031,3.4024,right,yes,,3.4023,right,yes,3.4140,not clear,yes
+d12,jades-gds10-v4_prism-clear_1287_158314.spec.fits,2.6902,2.6910,right,yes,,2.6924,right,yes,,not clear,no
+d13,jades-gds08-v4_prism-clear_1286_155596.spec.fits,2.4848,2.4849,right,yes,,2.4849,right,yes,,not clear,no
+d14,jades-gds02-v4_prism-clear_1286_85314.spec.fits,3.5853,3.5860,right,yes,,3.5860,right,yes,,not clear,yes
+d15,jades-gds07-v4_prism-clear_1286_200212.spec.fits,2.8408,2.8405,right,yes,,,not clear,no,,not clear,no
+d16,jades-gds02-v4_prism-clear_1286_187034.spec.fits,3.6528,3.6525,right,yes,,3.6520,right,yes,3.6521,right,yes
+d17,jades-gds02-v4_prism-clear_1286_189760.spec.fits,3.6018,3.6024,right,yes,,3.6021,right,yes,3.6021,right,yes
+d18,jades-gds06-v4_prism-clear_1286_171147.spec.fits,2.5635,3.0800,clear but wrong,yes,,,not clear,no,,not clear,no
+d19,jades-gdn11-v4_prism-clear_1181_29648.spec.fits,2.9602,2.9601,right,yes,,2.9602,right,yes,2.9602,right,yes
+d20,jades-gdn2-v4_prism-clear_1181_1070.spec.fits,3.8717,3.8722,right,yes,,,not clear,no,,not clear,no
+d21,jades-gds-wide2-v4_prism-clear_1180_5059.spec.fits,3.3309,3.3304,right,yes,,3.3302,right,yes,,not clear,yes
+d22,jades-gds-wide2-v4_prism-clear_1180_13643.spec.fits,3.7358,3.7358,right,yes,,3.7359,right,yes,,not clear,no
+d23,jades-gds04-v4_prism-clear_1286_184541.spec.fits,2.2945,2.2943,right,yes,,2.2943,right,yes,,not clear,no
+d24,jades-gdn2-v4_prism-clear_1181_2887.spec.fits,3.4395,3.4397,right,yes,,,not clear,no,,not clear,no
+d25,gds-deep-v4_prism-clear_1210_8105.spec.fits,3.3198,3.3201,right,yes,,3.3198,right,yes,3.3115,right,yes
+d26,jades-gds-wide3-v4_prism-clear_1180_195120.spec.fits,2.3714,2.3708,right,yes,,,not clear,no,,not clear,no
+d27,jades-gds-wide3-v4_prism-clear_1180_10013268.spec.fits,4.0391,4.0390,right,yes,,4.0400,right,yes,4.0571,right,yes
+d28,jades-gds04-v4_prism-clear_1286_11977.spec.fits,2.5734,2.5730,right,yes,,,not clear,no,,not clear,no
+d29,jades-gdn11-v4_prism-clear_1181_2845.spec.fits,4.4135,4.4125,right,yes,,4.4124,right,yes,,not clear,no
+d30,jades-gdn10-v4_prism-clear_1181_27450.spec.fits,2.9600,2.9596,right,yes,,,not clear,no,,not clear,no
+d31,jades-gdn2-v4_prism-clear_1181_3379.spec.fits,3.0801,3.0800,right,yes,,,not clear,no,,not clear,no
+d32,jades-gds1-v4_prism-clear_1286_31034.spec.fits,4.0416,4.0367,right,yes,,4.0367,right,no,,not clear,no
+d33,jades-gds-wide2-v4_prism-clear_1180_636.spec.fits,3.0749,3.0617,right,no,,,not clear,no,,not clear,no
+d34,jades-gds02-v4_prism-clear_1286_184677.spec.fits,3.1984,3.1989,right,yes,,,not clear,yes,,not clear,no
+d35,jades-gdn11-v4_prism-clear_1181_16553.spec.fits,4.3819,4.3816,right,yes,,4.3816,right,yes,4.3819,right,yes
+d36,jades-gdn10-v4_prism-clear_1181_77713.spec.fits,2.4148,2.4142,right,yes,,,not clear,yes,,not clear,no
+d37,jades-gds02-v4_prism-clear_1286_10024670.spec.fits,3.4706,3.4715,right,yes,,,not clear,no,,not clear,no
+d38,jades-gds-wide-v4_prism-clear_1180_9669.spec.fits,4.0250,4.0252,right,yes,,4.0253,right,yes,,not clear,yes
+d39,jades-gds04-v4_prism-clear_1286_161558.spec.fits,2.0080,2.0078,right,yes,,2.0079,right,yes,,not clear,no
+d40,jades-gdn10-v4_prism-clear_1181_77071.spec.fits,2.9738,2.9735,right,yes,,2.9737,right,yes,2.9736,right,yes
+d41,jades-gdn10-v4_prism-clear_1181_28746.spec.fits,4.4129,4.4147,right,yes,,4.4126,right,yes,4.4122,right,yes
+d42,jades-gds-wide2-v4_prism-clear_1180_11340.spec.fits,2.5741,2.5739,right,yes,,,not clear,no,,not clear,no
+d43,jades-gds06-v4_prism-clear_1286_158273.spec.fits,3.4693,3.4709,right,yes,,3.4693,right,yes,3.4691,right,yes
+d44,jades-gdn2-v4_prism-clear_1181_45651.spec.fits,2.2218,2.2218,right,yes,,2.2220,right,yes,2.2456,right,yes
+d45,gds-deep-v4_prism-clear_1210_9506.spec.fits,3.5992,3.5995,right,yes,,3.5998,right,yes,3.6000,right,yes
+d46,jades-gds10-v4_prism-clear_1287_162830.spec.fits,3.4706,3.4708,right,yes,,,not clear,no,,not clear,no
+d47,jades-gdn2-v4_prism-clear_1181_29393.spec.fits,2.0468,2.0481,right,yes,,,not clear,yes,,not clear,no
+d48,jades-gds05-v4_prism-clear_1286_225349.spec.fits,2.7859,2.7861,right,yes,,2.7860,right,yes,2.7859,right,yes
+d49,jades-gds02-v4_prism-clear_1286_85293.spec.fits,1.8980,,not clear,yes,,,not clear,no,,not clear,no
+d50,jades-gds-wide-v4_prism-clear_1180_7041.spec.fits,2.3372,2.3360,right,yes,,2.3494,not clear,yes,,not clear,no
+d51,jades-gds10-v4_prism-clear_1287_5093.spec.fits,3.4917,3.4908,right,yes,,3.4909,right,yes,3.4763,not clear,yes
+d52,jades-gdn10-v4_prism-clear_1181_10026755.spec.fits,2.8096,2.8097,right,yes,,2.8098,right,yes,2.8098,right,yes
+d53,jades-gds-wide-v4_prism-clear_1180_37960.spec.fits,2.6952,2.6954,right,yes,4.0537,4.0537,clear but wrong,yes,,not clear,no
+d54,gds-deep-v4_prism-clear_1210_15157.spec.fits,4.1497,4.1498,right,yes,,4.1500,right,yes,4.1500,right,yes
+d55,jades-gdn2-v4_prism-clear_1181_27088.spec.fits,2.0471,2.0475,right,yes,,2.0467,right,yes,2.0535,right,yes
+d56,jades-gds03-v4_prism-clear_1286_85849.spec.fits,4.2053,4.2046,right,yes,,4.2046,right,yes,,not clear,no
+d57,jades-gds1-v4_prism-clear_1286_36130.spec.fits,2.6239,,not clear,no,,,not clear,no,,not clear,no
+d58,jades-gds-wide-v4_prism-clear_1180_45737.spec.fits,2.0613,2.0619,right,yes,,,not clear,no,,not clear,no
+d59,jades-gdn2-v4_prism-clear_1181_25137.spec.fits,2.2315,2.2456,right,yes,,,not clear,yes,,not clear,no

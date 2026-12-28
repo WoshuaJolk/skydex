@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures (run 12BC10, 13BC01, 17AP99, 17BP99),
+! line Elixir-processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0230|CCD|568|2012-08-26T10:53:21.5Z|7.184078|+30.743274|0.05|0.05|Gaia3|45|1.05||CFHT MegaPrime 1563900p ccd02; r 45s; S/N 11.3
+DSO0230|CCD|568|2012-08-26T11:04:17.5Z|7.183935|+30.743275|0.05|0.05|Gaia3|45|1.02||CFHT MegaPrime 1563907p ccd02; r 45s; S/N 10.5
+DSO0230|CCD|568|2013-07-10T14:22:10.4Z|8.818582|+31.134090|0.05|0.05|Gaia3|45|1.14||CFHT MegaPrime 1636979p ccd01; r 45s; S/N 13.7
+DSO0230|CCD|568|2013-07-10T14:26:50.4Z|8.818607|+31.134131|0.05|0.05|Gaia3|45|1.04||CFHT MegaPrime 1636982p ccd01; r 45s; S/N 11.0
+DSO0230|CCD|568|2013-07-10T14:35:05.4Z|8.818597|+31.134184|0.05|0.05|Gaia3|45|1.16||CFHT MegaPrime 1636987p ccd13; r 45s; S/N 14.6
+DSO0230|CCD|568|2013-07-10T14:38:12.1Z|8.818603|+31.134220|0.05|0.05|Gaia3|45|1.11||CFHT MegaPrime 1636989p ccd14; r 45s; S/N 12.8
+DSO0230|CCD|568|2013-07-10T14:41:19.1Z|8.818583|+31.134250|0.05|0.05|Gaia3|45|1.09||CFHT MegaPrime 1636991p ccd17; r 45s; S/N 12.4
+DSO0230|CCD|568|2017-08-16T12:00:19.1Z|13.650504|+34.058571|0.05|0.05|Gaia3|149|1.62||CFHT MegaPrime 2163900p ccd10; r 149s; S/N 41.9
+DSO0230|CCD|568|2017-08-17T13:48:42.6Z|13.637141|+34.063962|0.05|0.05|Gaia3|135|1.43||CFHT MegaPrime 2164153p ccd22; r 135s; S/N 26.9
+DSO0230|CCD|568|2017-08-28T13:15:46.3Z|13.479690|+34.104436|0.05|0.05|Gaia3|152|1.46||CFHT MegaPrime 2166247p ccd11; r 152s; S/N 28.8
+DSO0230|CCD|568|2017-09-13T13:36:45.4Z|13.191529|+34.114878|0.05|0.05|Gaia3|204|1.59||CFHT MegaPrime 2170815p ccd26; r 204s; S/N 38.6

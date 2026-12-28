@@ -1,0 +1,6 @@
+82 theirs - mine, km/s: median -1.55 mean -2.19 scatter 1.74
+  my error 0.0-2.5: n 16 median diff -1.69 +- 0.25
+  my error 2.5-4.0: n 34 median diff -1.43 +- 0.32
+  my error 4.0-6.0: n 20 median diff -2.34 +- 0.69
+  my error 6.0-20.0: n 12 median diff -4.01 +- 2.21
+their error / mine 1.166993056897128

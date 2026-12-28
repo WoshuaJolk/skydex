@@ -1,0 +1,12 @@
+comparison giants 1571
+dust from iK u-g scatter 0.047 | 5597 -0.238 mag (-5.1 sigma), bluer giants 3 of 1571, 1979 -0.222 mag (-4.8 sigma), bluer giants 3 of 1571
+dust from iK u-i scatter 0.066 | 5597 -0.380 mag (-5.7 sigma), bluer giants 1 of 1571, 1979 -0.304 mag (-4.6 sigma), bluer giants 3 of 1571
+dust from iK g-i scatter 0.030 | 5597 -0.142 mag (-4.7 sigma), bluer giants 2 of 1571, 1979 -0.082 mag (-2.7 sigma), bluer giants 9 of 1571
+dust from JK u-g scatter 0.075 | 5597 -0.260 mag (-3.5 sigma), bluer giants 3 of 1571, 1979 -0.271 mag (-3.6 sigma), bluer giants 3 of 1571
+dust from JK u-i scatter 0.154 | 5597 -0.437 mag (-2.8 sigma), bluer giants 6 of 1571, 1979 -0.438 mag (-2.8 sigma), bluer giants 5 of 1571
+dust from JK g-i scatter 0.085 | 5597 -0.176 mag (-2.1 sigma), bluer giants 23 of 1571, 1979 -0.166 mag (-1.9 sigma), bluer giants 37 of 1571
+dust from zK u-g scatter 0.049 | 5597 -0.246 mag (-5.0 sigma), bluer giants 3 of 1571, 1979 -0.226 mag (-4.6 sigma), bluer giants 3 of 1571
+dust from zK u-i scatter 0.081 | 5597 -0.400 mag (-5.0 sigma), bluer giants 1 of 1571, 1979 -0.314 mag (-3.9 sigma), bluer giants 2 of 1571
+dust from zK g-i scatter 0.042 | 5597 -0.155 mag (-3.7 sigma), bluer giants 2 of 1571, 1979 -0.089 mag (-2.1 sigma), bluer giants 26 of 1571
+5597 closest twins 73 u-g median 2.46 scatter 0.08, star 2.21, bluer 0 | u-i median 3.90 scatter 0.13 star 3.50, bluer 0
+1979 closest twins 70 u-g median 2.68 scatter 0.09, star 2.48, bluer 2 | u-i median 4.28 scatter 0.17 star 4.06, bluer 3

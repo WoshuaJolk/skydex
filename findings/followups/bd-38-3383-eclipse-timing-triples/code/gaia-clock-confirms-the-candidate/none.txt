@@ -1,0 +1,6 @@
+n 80 scatter 0.08% , faintest pass 0.36% below the middle
+strongest dip signal 0.0031; shuffled data: median 0.0030, 95% 0.0038
+planted dips of 0.3%: found in 100% of trials
+planted dips of 0.5%: found in 100% of trials
+planted dips of 1.0%: found in 100% of trials
+planted dips of 2.0%: found in 100% of trials

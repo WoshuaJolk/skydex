@@ -83,8 +83,10 @@ The position comes from Hubble images of 2011, where the supernova sits inside i
 | Filter | Date | Result |
 |---|---|---|
 | F150W | 4 Nov 2026 | 160 ± 30 nJy |
-| F187N | 4 Nov 2026 | 897 ± 238 nJy, below our threshold |
-| F300M, F335M, F360M | 4 Nov 2026 | not detected, limits 604, 727 and 654 nJy |
+| F187N | 3 and 4 Nov 2026 | 897 ± 238 nJy, below our threshold |
+| F300M | 4 Nov 2026 | not detected, limit 604 nJy |
+| F335M | 3 Nov 2026 | not detected, limit 727 nJy |
+| F360M | 3 and 4 Nov 2026 | not detected, limit 654 nJy |
 | F770W, F1000W | 9 Nov 2026 | not detected, limits about 2.9 and 3.7 µJy |
 | F1130W, F2100W | 9 Nov 2026 | not detected, limits about 16 and 67 µJy |
 
@@ -103,6 +105,10 @@ F150W images at another orientation would show whether the source is fading. A s
 ## Data
 
 NASA, ESA and CSA via STScI/MAST. The position rests on the identification by [Van Dyk (2013)](https://arxiv.org/abs/1305.6639). The vanished star was described by [Mattila et al. (2010)](https://arxiv.org/abs/1011.5494) and [Van Dyk et al. (2012)](https://arxiv.org/abs/1011.5873).
+
+## Corrections
+
+**27 December 2026:** Three NIRCam dates in the table and in `photometry.csv` were wrong: we had given 4 November 2026 for F187N, F335M and F360M. The UTC dates are now taken from the exposure headers. The measured values, the limits, the F150W and F300M dates and the MIRI dates are unchanged.
 
 ## AI disclosure
 

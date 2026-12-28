@@ -1,0 +1,988 @@
+pl_name,default_flag,bibcode,pl_tranmid,pl_tranmiderr1,pl_tsystemref,status,action,new_pl_tranmid,new_pl_tranmiderr1,new_pl_tsystemref,shift_s,shift_low_s,shift_high_s,evidence
+TOI-4562 b,1,2024A&A...690L...7F,2459476.9004,0.00051,BJD,other slip,use the new value,2458456.9004,0.00051,as listed: BJD,-88128000.0,,,1020 d late; the paper's own transit table starts at 2458456.900401
+HD 109833 b,1,2023AJ....165...85W,2456437.57374,0.00091,BJD,other slip,use the new value,2458604.57374,0.00091,as listed: BJD,187228800.0,,,2167 d early; TESS day number printed under the Kepler zero point (BJD-2454833)
+HD 109833 c,1,2023AJ....165...85W,2456440.7567,0.0015,BJD,other slip,use the new value,2458607.7567,0.0015,as listed: BJD,187228800.0,,,2167 d early; same as planet b
+HD 15906 c,1,2023MNRAS.523.3090T,2457430.8296,0.0027,BJD,other slip,use the new value,2458430.8296,0.0027,as listed: BJD,86400000.0,,,1000 d early; paper prints 1430.8296 (BJD-2457000)
+EPIC 206024342 b,1,2019A&A...627A..66H,2456899.1324,0.0026,BJD,other slip,use the new value,2457011.24,0.0026,as listed: BJD,9686096.6,,,printed 1.1324 where 113.24 fits; good to 0.01 d only
+EPIC 206032309 b,1,2019A&A...627A..66H,2456899.132,0.0017,BJD,other slip,use the new value,2457011.2,0.0017,as listed: BJD,9682675.2,,,printed 1.1320 where 113.20 fits; good to 0.01 d only
+Kepler-75 b,1,2015A&A...575A..85B,2455640.4403,0.00012,BJD-TDB,other slip,use the new value,2455740.4403,0.00012,BJD-TDB,8640000.0,,,100 d early; paper prints 840.44030 (BJD_TDB-2454900); after the 100 days the time is still about 16 ± 10 s early
+Kepler-30 c,1,2012Natur.487..449S,2455357.887042,0.0052,BJD,other slip,use the new value,2455257.887808,0.0052,BJD-TDB,-8639933.8,,,"100 d late: the main table prints 2455357.8870, the supplement and the light curve give 2455257.887; the archive took the main table's day; also on UTC"
+K2-60 b,1,2017AJ....153..130E,2456928.0593,0.0007,BJD-TDB,other slip,use the new value,2456982.0593,0.0007,BJD-TDB,4665600.0,,,"54 d early, before the K2 data start; digits 28 and 82 look swapped"
+Kepler-56 b,1,2013Sci...342..331H,2454978.2556,0.0056,BJD,other slip,use the new value,2454958.256366,0.0056,BJD-TDB,-1727933.8,,,"20 d late: main table and supplement of the paper disagree; strong timing variations, also on UTC"
+Kepler-56 c,1,2013Sci...342..331H,2454978.656,0.0057,BJD,other slip,use the new value,2454958.656766,0.0057,BJD-TDB,-1727933.8,,,"20 d late: main table and supplement of the paper disagree; strong timing variations, also on UTC"
+XO-3 b,1,2025ApJ...983L..42R,2457424.98786,0.00011,BJD-TDB,other slip,use the new value,2457417.98786,0.00011,BJD-TDB,-604800.0,,,"7 d late: the journal prints 7.98786 after 2457417, the arXiv version 0.98762. The 7 days are certain, the corrected value itself is good to about 4 min"
+TOI-1823 b,1,2024ApJS..272...32P,2459645.70502,0.00071,BJD,other slip,use the new value,2459646.70502,0.00071,as listed: BJD,86400.0,,,1 d early; same survey's earlier epoch plus 24 periods gives 2459646.705
+TOI-5788 b,1,2026MNRAS.546ag158L,2459611.7425,0.002,JD,other slip,use the new value,2459611.2425,0.002,as listed: JD,-43200.0,,,BJD-2400000 printed as MJD
+TOI-5788 c,1,2026MNRAS.546ag158L,2459608.591365,0.0008,JD,other slip,use the new value,2459608.091365,0.0008,as listed: JD,-43200.0,,,BJD-2400000 printed as MJD
+Kepler-298 c,1,2014ApJ...784...45R,2455156.03372,0.01134,BJD,other slip,use the new value,2454976.86271,0.01134,BJD-TDB,-15480375.3,,,4.26 d from the nearest transit; DR25 value given
+Kepler-405 c,1,2014ApJ...784...45R,2456560.20398,0.40097,BJD,other slip,use the new value,2454967.6581,0.40097,BJD-TDB,-137595964.0,,,"12.7 d from the nearest transit, printed error 0.40 d; DR25 value given"
+K2-239 c,1,2018MNRAS.480L...1D,2457916.86,,BJD,other slip,use the new value,2457916.189,,BJD-TDB,-57974.4,,,no dip at the listed time; our K2 dip time given
+K2-239 d,1,2018MNRAS.480L...1D,2457908.381,,BJD,other slip,use the new value,2457906.716,,BJD-TDB,-143856.0,,,no dip at the listed time; our K2 dip time given
+K2-318 b,1,2020MNRAS.499.5416C,2457997.194,,BJD,other slip,use the new value,2457997.401,,BJD-TDB,17884.8,,,dip 5.0 h later in every K2 transit; our K2 dip time given
+WASP-161 b,1,2019AJ....157...43B,2457416.5289,0.0011,HJD,other slip,use the new value,2457416.621,0.0011,BJD-TDB,7957.4,,,"2.2 h early, and the period is 60 s too long. Already found by Maciejewski et al. 2023 (arXiv:2312.03319), whose value is given, use it with P = 5.405350 d; our TESS fit agrees within 1 min. Yang & Chary 2022 read the same offset as a changing orbit; Ivshina & Winn 2022 suspected a reporting error"
+CoRoT-8 b,1,2010A&A...520A..66B,2454238.9743,0.0004,HJD,other slip,use the new value,2454239.03311,0.0004,as listed: HJD,5081.2,,,"1.4 h early, at the edge of the transit; already found by Southworth 2011 (arXiv:1107.1235), whose value (HJD) is given"
+K2-183 c,1,2021PSJ.....2..152A,2457212.47321,0.0026,HJD,other slip,use the new value,2457212.534,0.0026,BJD-TDB,5252.3,,,1.5 h early; our K2 dip time given
+K2-156 b,1,2021PSJ.....2..152A,2457641.67248,0.0014,HJD,other slip,use the new value,2457641.689,0.0014,BJD-TDB,1427.3,,,24 min early; our K2 dip time given
+Kepler-102 d,1,2023A&A...677A..33B,2454967.09128,0.0,BJD-TDB,other slip,use the new value,2454967.0799,0.0,BJD-TDB,-983.2,,,"16 min late; time and period are those of Gajdos et al. 2019, taken over; DR25 value given"
+HAT-P-16 b,1,2022AN....34324012A,2455027.60356,0.00035,BJD-TDB,other slip,use the new value,2455027.59358,0.00035,BJD-TDB,-862.3,,,"14 min late; the fit held the old period fixed, so the drift TESS saw by 2019 was added to the reference time of 2009; our TESS line given"
+WASP-20 b,1,2022AN....34324012A,2455715.66591,0.00034,BJD-TDB,other slip,use the new value,2455715.6559,0.00034,BJD-TDB,-864.9,,,14 min late; same method; our TESS line given
+WASP-108 b,1,2022AN....34324012A,2456413.7949,0.00018,BJD-TDB,other slip,use the new value,2456413.79098,0.00018,BJD-TDB,-338.7,,,5.6 min late; same method; the literature value converted in the same paper is given
+WASP-123 b,1,2022AN....34324012A,2456845.1735,0.0004,BJD-TDB,other slip,use the new value,2456845.1715,0.0004,BJD-TDB,-172.8,,,3 min late; same method; our TESS line given
+WASP-140 b,1,2022AN....34324012A,2456912.35261,0.00016,BJD-TDB,other slip,use the new value,2456912.35183,0.00016,BJD-TDB,-67.4,,,67 s late; same method; the literature value converted in the same paper is given
+HAT-P-69 b,1,2019AJ....158..141Z,2458495.78861,0.00072,BJD-TDB,other slip,use the new value,2458495.79433,0.00072,BJD-TDB,494.2,,,8.2 min early; our TESS line is given. Light travel time (449 s) and the clock (69 s) together would give 8.6 min. Offset already listed by Shan et al. 2023
+WASP-18 b,1,2020A&A...636A..98C,2456740.8056,0.00019,BJD-TDB,other slip,use the new value,2456740.80857,0.00019,BJD-TDB,256.6,,,4.3 min early; the paper's own equation gives the corrected value; fits light travel time and TDB applied twice
+MASCARA-4 b,1,2022A&A...666A..47Z,2458909.66419,0.00046,BJD,other slip,use the new value,2458909.661851,0.00046,BJD-TDB,-202.1,,,3.4 min late; fits light travel time and TDB applied twice
+TOI-163 b,1,2019MNRAS.490.1094K,2458328.8797,0.00062,BJD-UTC,other slip,use the new value,2458328.88338,0.00062,BJD-TDB,318.0,,,5.3 min early; 69 s of it is the printed UTC label; our TESS line given
+Kepler-16 b,1,2011Sci...333.1602D,2455212.12316,,BJD,other slip,withdraw; no right value known,,,,,,,"the paper gives this as the reference epoch of the orbit; the star is then eclipsed by its companion; planet transits at 2455203.70, 2455425.20, 2455655.45"
+Kepler-34 b,1,2012Natur.481..475W,2454969.2,,BJD,other slip,withdraw; no right value known,,,,,,,"the paper gives this as the reference epoch of the orbit, near an eclipse of the two stars; also on UTC"
+Kepler-35 b,1,2012Natur.481..475W,2454965.85,,BJD,other slip,withdraw; no right value known,,,,,,,"the paper gives this as the reference epoch of the orbit, near an eclipse of the two stars; also on UTC"
+Kepler-119 b,1,2014ApJ...784...45R,2454965.93928,0.00019,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.940046,0.00019,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 80 ± 16 s
+Kepler-210 b,1,2014ApJ...784...45R,2455003.89153,0.00018,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455003.892296,0.00018,BJD-TDB,66.2,,,timed: 68 ± 10 s
+Kepler-125 b,1,2014ApJ...784...45R,2455004.08676,0.00037,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455004.087526,0.00037,BJD-TDB,66.2,,,timed: 67 ± 20 s
+Kepler-220 c,1,2014ApJ...784...45R,2455004.01425,0.00053,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.015016,0.00053,BJD-TDB,66.2,,,paper measured as a set
+Kepler-122 b,1,2014ApJ...784...45R,2454967.01488,0.00173,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.015646,0.00173,BJD-TDB,66.2,,,paper measured as a set
+Kepler-247 c,1,2014ApJ...784...45R,2455010.18536,0.00042,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455010.186126,0.00042,BJD-TDB,66.2,,,timed: 60 ± 8 s
+Kepler-304 b,1,2014ApJ...784...45R,2454966.96482,0.00037,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454966.965586,0.00037,BJD-TDB,66.2,,,timed: 84 ± 22 s
+Kepler-94 b,1,2014ApJS..210...20M,2454967.9998,,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454968.000566,,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 74 ± 10 s
+Kepler-15 b,1,2011ApJS..197...13E,2454969.328651,8.4e-05,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454969.329417,8.4e-05,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 67 ± 4 s
+Kepler-77 b,1,2013A&A...557A..74G,2455095.865727,2.9e-05,HJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455095.866493,2.9e-05,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 68 ± 3 s
+KOI-94 d,1,2013ApJ...768...14W,2454965.74052,0.00015,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.741286,0.00015,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 112 ± 22 s
+KOI-217 b,1,2010arXiv1010.4106H,2454966.414,0.0002,HJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454966.414766,0.0002,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 81 ± 5 s
+Kepler-41 b,1,2015A&A...575A..85B,2455187.280482,5.1e-05,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455187.281248,5.1e-05,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 66 ± 2 s
+Kepler-44 b,1,2015A&A...575A..85B,2455187.1564,0.00021,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455187.157166,0.00021,BJD-TDB,66.2,,,refit of the same Kepler quarters: 62 ± 7 s
+Kepler-447 b,1,2015A&A...577A.105L,2454970.259778,,,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.260544,,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 46 ± 10 s
+Kepler-341 e,1,2014ApJ...784...45R,2454979.27815,0.00917,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.278916,0.00917,BJD-TDB,66.2,,,paper measured as a set
+Kepler-275 b,1,2014ApJ...784...45R,2454975.73999,0.01185,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.740756,0.01185,BJD-TDB,66.2,,,paper measured as a set
+Kepler-297 c,1,2014ApJ...784...45R,2454958.0377,0.00098,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454958.038466,0.00098,BJD-TDB,66.2,,,timed: 58 ± 7 s
+Kepler-54 d,1,2014ApJ...784...45R,2454985.31995,0.0039,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.320716,0.0039,BJD-TDB,66.2,,,paper measured as a set
+Kepler-299 e,1,2014ApJ...784...45R,2454976.30747,0.02483,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.308236,0.02483,BJD-TDB,66.2,,,paper measured as a set
+Kepler-195 b,1,2014ApJ...784...45R,2455004.1712,0.00133,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.171966,0.00133,BJD-TDB,66.2,,,paper measured as a set
+Kepler-267 c,1,2014ApJ...784...45R,2454965.08303,0.00123,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.083796,0.00123,BJD-TDB,66.2,,,paper measured as a set
+Kepler-374 d,1,2014ApJ...784...45R,2454967.10741,0.00447,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.108176,0.00447,BJD-TDB,66.2,,,paper measured as a set
+Kepler-273 c,1,2014ApJ...784...45R,2454967.83202,0.00375,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.832786,0.00375,BJD-TDB,66.2,,,paper measured as a set
+Kepler-394 b,1,2014ApJ...784...45R,2454971.71069,0.00687,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.711456,0.00687,BJD-TDB,66.2,,,paper measured as a set
+Kepler-387 b,1,2014ApJ...784...45R,2454969.4873,0.00817,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.488066,0.00817,BJD-TDB,66.2,,,paper measured as a set
+Kepler-237 b,1,2014ApJ...784...45R,2454967.95992,0.00396,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.960686,0.00396,BJD-TDB,66.2,,,paper measured as a set
+Kepler-200 c,1,2014ApJ...784...45R,2454968.89056,0.00297,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.891326,0.00297,BJD-TDB,66.2,,,paper measured as a set
+Kepler-342 b,1,2014ApJ...784...45R,2454965.66283,0.00243,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.663596,0.00243,BJD-TDB,66.2,,,paper measured as a set
+Kepler-247 b,1,2014ApJ...784...45R,2454968.3129,0.00118,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454968.313666,0.00118,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-268 b,1,2014ApJ...784...45R,2454982.76209,0.00339,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.762856,0.00339,BJD-TDB,66.2,,,paper measured as a set
+Kepler-135 c,1,2014ApJ...784...45R,2454974.38697,0.00693,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.387736,0.00693,BJD-TDB,66.2,,,paper measured as a set
+Kepler-139 c,1,2014ApJ...784...45R,2455314.26266,0.0044,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455314.263426,0.0044,BJD-TDB,66.2,,,paper measured as a set
+Kepler-176 d,1,2014ApJ...784...45R,2454969.44951,0.00247,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.450276,0.00247,BJD-TDB,66.2,,,paper measured as a set
+Kepler-192 b,1,2014ApJ...784...45R,2455008.68501,0.00102,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.685776,0.00102,BJD-TDB,66.2,,,paper measured as a set
+Kepler-354 d,1,2014ApJ...784...45R,2454974.4763,0.01256,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.477066,0.01256,BJD-TDB,66.2,,,paper measured as a set
+Kepler-156 b,1,2014ApJ...784...45R,2455003.88529,0.00089,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.886056,0.00089,BJD-TDB,66.2,,,paper measured as a set
+Kepler-187 b,1,2014ApJ...784...45R,2454968.95186,0.00746,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.952626,0.00746,BJD-TDB,66.2,,,paper measured as a set
+Kepler-270 b,1,2014ApJ...784...45R,2454968.3951,0.00368,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.395866,0.00368,BJD-TDB,66.2,,,paper measured as a set
+Kepler-369 b,1,2014ApJ...784...45R,2455187.09555,0.00151,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455187.096316,0.00151,BJD-TDB,66.2,,,paper measured as a set
+Kepler-216 c,1,2014ApJ...784...45R,2455004.00607,0.00172,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.006836,0.00172,BJD-TDB,66.2,,,paper measured as a set
+Kepler-284 c,1,2014ApJ...784...45R,2455022.30068,0.00575,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455022.301446,0.00575,BJD-TDB,66.2,,,paper measured as a set
+Kepler-213 c,1,2014ApJ...784...45R,2454967.43649,0.00097,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.437256,0.00097,BJD-TDB,66.2,,,paper measured as a set
+Kepler-163 c,1,2014ApJ...784...45R,2455004.7359,0.00225,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.736666,0.00225,BJD-TDB,66.2,,,paper measured as a set
+Kepler-183 b,1,2014ApJ...784...45R,2454966.95634,0.00211,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.957106,0.00211,BJD-TDB,66.2,,,paper measured as a set
+Kepler-324 b,1,2014ApJ...784...45R,2454972.22656,0.00313,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.227326,0.00313,BJD-TDB,66.2,,,paper measured as a set
+Kepler-379 c,1,2014ApJ...784...45R,2454990.30359,0.00544,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454990.304356,0.00544,BJD-TDB,66.2,,,paper measured as a set
+Kepler-393 b,1,2014ApJ...784...45R,2454967.04813,0.0056,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.048896,0.0056,BJD-TDB,66.2,,,paper measured as a set
+Kepler-378 b,1,2014ApJ...784...45R,2454975.51349,0.00296,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.514256,0.00296,BJD-TDB,66.2,,,paper measured as a set
+Kepler-124 c,1,2014ApJ...784...45R,2454964.79391,0.0014,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.794676,0.0014,BJD-TDB,66.2,,,paper measured as a set
+Kepler-137 b,1,2014ApJ...784...45R,2455012.8864,0.00117,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.887166,0.00117,BJD-TDB,66.2,,,paper measured as a set
+Kepler-248 b,1,2014ApJ...784...45R,2455007.04657,0.00089,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.047336,0.00089,BJD-TDB,66.2,,,paper measured as a set
+Kepler-375 c,1,2014ApJ...784...45R,2454968.52342,0.00545,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.524186,0.00545,BJD-TDB,66.2,,,paper measured as a set
+Kepler-337 c,1,2014ApJ...784...45R,2454965.8115,0.00291,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.812266,0.00291,BJD-TDB,66.2,,,paper measured as a set
+Kepler-132 c,1,2014ApJ...784...45R,2455002.63908,0.00185,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.639846,0.00185,BJD-TDB,66.2,,,paper measured as a set
+Kepler-227 c,1,2014ApJ...784...45R,2454995.51038,0.00535,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454995.511146,0.00535,BJD-TDB,66.2,,,paper measured as a set
+Kepler-127 d,1,2014ApJ...784...45R,2455005.54709,0.00143,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.547856,0.00143,BJD-TDB,66.2,,,paper measured as a set
+Kepler-263 b,1,2014ApJ...784...45R,2454979.15154,0.00238,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.152306,0.00238,BJD-TDB,66.2,,,paper measured as a set
+Kepler-371 b,1,2014ApJ...784...45R,2454994.73489,0.00644,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454994.735656,0.00644,BJD-TDB,66.2,,,paper measured as a set
+Kepler-55 d,1,2014ApJ...784...45R,2455003.14912,0.00091,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455003.149886,0.00091,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-214 b,1,2014ApJ...784...45R,2454979.34895,0.00277,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.349716,0.00277,BJD-TDB,66.2,,,paper measured as a set
+Kepler-340 c,1,2014ApJ...784...45R,2454977.46616,0.00945,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.466926,0.00945,BJD-TDB,66.2,,,paper measured as a set
+Kepler-229 c,1,2014ApJ...784...45R,2455006.62165,0.00062,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.622416,0.00062,BJD-TDB,66.2,,,paper measured as a set
+Kepler-319 d,1,2014ApJ...784...45R,2454967.86667,0.00205,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454967.867436,0.00205,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-351 c,1,2014ApJ...784...45R,2455017.69417,0.00492,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455017.694936,0.00492,BJD-TDB,66.2,,,paper measured as a set
+Kepler-182 b,1,2014ApJ...784...45R,2454964.42414,0.0038,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.424906,0.0038,BJD-TDB,66.2,,,paper measured as a set
+Kepler-207 d,1,2014ApJ...784...45R,2455003.32243,0.00091,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.323196,0.00091,BJD-TDB,66.2,,,paper measured as a set
+Kepler-338 b,1,2014ApJ...784...45R,2454971.74833,0.00247,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.749096,0.00247,BJD-TDB,66.2,,,paper measured as a set
+Kepler-292 d,1,2014ApJ...784...45R,2455014.90973,0.00369,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455014.910496,0.00369,BJD-TDB,66.2,,,paper measured as a set
+Kepler-272 b,1,2014ApJ...784...45R,2454967.38675,0.00305,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.387516,0.00305,BJD-TDB,66.2,,,paper measured as a set
+Kepler-208 e,1,2014ApJ...784...45R,2454945.01425,0.00605,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454945.015016,0.00605,BJD-TDB,66.2,,,paper measured as a set
+Kepler-52 d,1,2014ApJ...784...45R,2454984.60115,0.00388,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.601916,0.00388,BJD-TDB,66.2,,,paper measured as a set
+Kepler-321 c,1,2014ApJ...784...45R,2454977.52374,0.00109,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.524506,0.00109,BJD-TDB,66.2,,,paper measured as a set
+Kepler-174 b,1,2014ApJ...784...45R,2455014.97351,0.00095,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455014.974276,0.00095,BJD-TDB,66.2,,,paper measured as a set
+Kepler-260 b,1,2014ApJ...784...45R,2455093.86771,0.00136,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455093.868476,0.00136,BJD-TDB,66.2,,,paper measured as a set
+Kepler-347 c,1,2014ApJ...784...45R,2454987.30618,0.00991,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454987.306946,0.00991,BJD-TDB,66.2,,,paper measured as a set
+Kepler-251 b,1,2014ApJ...784...45R,2454969.31148,0.00458,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.312246,0.00458,BJD-TDB,66.2,,,paper measured as a set
+Kepler-205 b,1,2014ApJ...784...45R,2455003.84454,0.00046,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455003.845306,0.00046,BJD-TDB,66.2,,,timed: 124 ± 30 s
+Kepler-302 c,1,2014ApJ...784...45R,2454996.88937,0.00213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454996.890136,0.00213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-257 b,1,2014ApJ...784...45R,2455003.6633,0.00125,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.664066,0.00125,BJD-TDB,66.2,,,paper measured as a set
+Kepler-275 d,1,2014ApJ...784...45R,2454978.00066,0.01103,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.001426,0.01103,BJD-TDB,66.2,,,paper measured as a set
+Kepler-130 b,1,2014ApJ...784...45R,2454972.06666,0.00269,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.067426,0.00269,BJD-TDB,66.2,,,paper measured as a set
+Kepler-374 c,1,2014ApJ...784...45R,2454964.89972,0.00375,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.900486,0.00375,BJD-TDB,66.2,,,paper measured as a set
+Kepler-390 b,1,2014ApJ...784...45R,2454966.32269,0.00634,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.323456,0.00634,BJD-TDB,66.2,,,paper measured as a set
+Kepler-202 b,1,2014ApJ...784...45R,2455004.01577,0.00098,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.016536,0.00098,BJD-TDB,66.2,,,paper measured as a set
+Kepler-292 f,1,2014ApJ...784...45R,2455019.03249,0.00604,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455019.033256,0.00604,BJD-TDB,66.2,,,paper measured as a set
+Kepler-284 b,1,2014ApJ...784...45R,2455017.98515,0.00361,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455017.985916,0.00361,BJD-TDB,66.2,,,paper measured as a set
+Kepler-222 c,1,2014ApJ...784...45R,2455006.08263,0.00061,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455006.083396,0.00061,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-215 c,1,2014ApJ...784...45R,2454978.42381,0.00314,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.424576,0.00314,BJD-TDB,66.2,,,paper measured as a set
+Kepler-201 c,1,2014ApJ...784...45R,2455009.41816,0.00794,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.418926,0.00794,BJD-TDB,66.2,,,paper measured as a set
+Kepler-250 b,1,2014ApJ...784...45R,2454966.39095,0.00672,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.391716,0.00672,BJD-TDB,66.2,,,paper measured as a set
+Kepler-233 c,1,2014ApJ...784...45R,2455014.16152,0.00573,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455014.162286,0.00573,BJD-TDB,66.2,,,paper measured as a set
+Kepler-220 d,1,2014ApJ...784...45R,2454979.91883,0.00366,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.919596,0.00366,BJD-TDB,66.2,,,paper measured as a set
+Kepler-366 c,1,2014ApJ...784...45R,2454968.0286,0.0055,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.029366,0.0055,BJD-TDB,66.2,,,paper measured as a set
+Kepler-257 d,1,2014ApJ...784...45R,2455022.02052,0.00102,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455022.021286,0.00102,BJD-TDB,66.2,,,paper measured as a set
+Kepler-164 d,1,2014ApJ...784...45R,2454967.78268,0.00338,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.783446,0.00338,BJD-TDB,66.2,,,paper measured as a set
+Kepler-257 c,1,2014ApJ...784...45R,2455007.78643,0.00063,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.787196,0.00063,BJD-TDB,66.2,,,paper measured as a set
+Kepler-169 f,1,2014ApJ...784...45R,2455020.3184,0.00276,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455020.319166,0.00276,BJD-TDB,66.2,,,paper measured as a set
+Kepler-176 c,1,2014ApJ...784...45R,2455003.31062,0.00146,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.311386,0.00146,BJD-TDB,66.2,,,paper measured as a set
+Kepler-133 b,1,2014ApJ...784...45R,2454958.97047,0.00275,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454958.971236,0.00275,BJD-TDB,66.2,,,paper measured as a set
+Kepler-363 d,1,2014ApJ...784...45R,2454975.10532,0.00443,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.106086,0.00443,BJD-TDB,66.2,,,paper measured as a set
+Kepler-222 b,1,2014ApJ...784...45R,2455002.65076,0.00063,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455002.651526,0.00063,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-269 b,1,2014ApJ...784...45R,2455190.12204,0.00329,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455190.122806,0.00329,BJD-TDB,66.2,,,paper measured as a set
+Kepler-358 c,1,2014ApJ...784...45R,2455021.53814,0.00504,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455021.538906,0.00504,BJD-TDB,66.2,,,paper measured as a set
+Kepler-196 c,1,2014ApJ...784...45R,2455049.55425,0.00223,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455049.555016,0.00223,BJD-TDB,66.2,,,paper measured as a set
+Kepler-276 b,1,2014ApJ...784...45R,2454975.89515,0.00418,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.895916,0.00418,BJD-TDB,66.2,,,paper measured as a set
+Kepler-155 b,1,2014ApJ...784...45R,2455007.79655,0.00074,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.797316,0.00074,BJD-TDB,66.2,,,paper measured as a set
+Kepler-152 b,1,2014ApJ...784...45R,2455018.84202,0.00069,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455018.842786,0.00069,BJD-TDB,66.2,,,paper measured as a set
+Kepler-310 d,1,2014ApJ...784...45R,2454978.92567,0.00419,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.926436,0.00419,BJD-TDB,66.2,,,paper measured as a set
+Kepler-166 b,1,2014ApJ...784...45R,2455004.97149,0.00088,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.972256,0.00088,BJD-TDB,66.2,,,paper measured as a set
+Kepler-151 b,1,2014ApJ...784...45R,2455009.55979,0.0011,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.560556,0.0011,BJD-TDB,66.2,,,paper measured as a set
+Kepler-236 b,1,2014ApJ...784...45R,2454968.79207,0.0023,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.792836,0.0023,BJD-TDB,66.2,,,paper measured as a set
+Kepler-157 c,1,2014ApJ...784...45R,2455004.68032,0.00219,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.681086,0.00219,BJD-TDB,66.2,,,paper measured as a set
+Kepler-189 b,1,2014ApJ...784...45R,2454974.51092,0.00438,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.511686,0.00438,BJD-TDB,66.2,,,paper measured as a set
+Kepler-360 c,1,2014ApJ...784...45R,2454969.62273,0.00263,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.623496,0.00263,BJD-TDB,66.2,,,paper measured as a set
+Kepler-55 e,1,2014ApJ...784...45R,2454968.04254,0.00224,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454968.043306,0.00224,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-341 c,1,2014ApJ...784...45R,2454968.31534,0.00366,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.316106,0.00366,BJD-TDB,66.2,,,paper measured as a set
+Kepler-357 c,1,2014ApJ...784...45R,2454975.34264,0.00299,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.343406,0.00299,BJD-TDB,66.2,,,paper measured as a set
+Kepler-339 b,1,2014ApJ...784...45R,2454967.67151,0.00227,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.672276,0.00227,BJD-TDB,66.2,,,paper measured as a set
+Kepler-174 d,1,2014ApJ...784...45R,2455197.15875,0.00346,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455197.159516,0.00346,BJD-TDB,66.2,,,paper measured as a set
+Kepler-371 c,1,2014ApJ...784...45R,2454996.5629,0.00949,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454996.563666,0.00949,BJD-TDB,66.2,,,paper measured as a set
+Kepler-397 b,1,2014ApJ...784...45R,2454982.43067,0.00524,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.431436,0.00524,BJD-TDB,66.2,,,paper measured as a set
+Kepler-165 c,1,2014ApJ...784...45R,2455004.79196,0.00192,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.792726,0.00192,BJD-TDB,66.2,,,paper measured as a set
+Kepler-134 c,1,2014ApJ...784...45R,2454968.50716,0.00296,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.507926,0.00296,BJD-TDB,66.2,,,paper measured as a set
+Kepler-367 b,1,2014ApJ...784...45R,2454974.09798,0.00455,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.098746,0.00455,BJD-TDB,66.2,,,paper measured as a set
+Kepler-359 b,1,2014ApJ...784...45R,2455208.28439,0.00369,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455208.285156,0.00369,BJD-TDB,66.2,,,paper measured as a set
+Kepler-115 b,1,2014ApJ...784...45R,2454967.72847,0.00305,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.729236,0.00305,BJD-TDB,66.2,,,paper measured as a set
+Kepler-115 c,1,2014ApJ...784...45R,2454969.73792,0.00132,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.738686,0.00132,BJD-TDB,66.2,,,paper measured as a set
+Kepler-352 b,1,2014ApJ...784...45R,2455006.23302,0.00547,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.233786,0.00547,BJD-TDB,66.2,,,paper measured as a set
+Kepler-150 d,1,2014ApJ...784...45R,2454999.79588,0.00158,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454999.796646,0.00158,BJD-TDB,66.2,,,paper measured as a set
+Kepler-327 d,1,2014ApJ...784...45R,2454965.17104,0.00126,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.171806,0.00126,BJD-TDB,66.2,,,paper measured as a set
+Kepler-338 c,1,2014ApJ...784...45R,2454970.04147,0.00397,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.042236,0.00397,BJD-TDB,66.2,,,paper measured as a set
+Kepler-208 b,1,2014ApJ...784...45R,2455003.74197,0.00213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.742736,0.00213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-332 b,1,2014ApJ...784...45R,2454969.01672,0.00221,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.017486,0.00221,BJD-TDB,66.2,,,paper measured as a set
+Kepler-224 c,1,2014ApJ...784...45R,2455002.71508,0.00098,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.715846,0.00098,BJD-TDB,66.2,,,paper measured as a set
+Kepler-335 c,1,2014ApJ...784...45R,2454982.49928,0.01285,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.500046,0.01285,BJD-TDB,66.2,,,paper measured as a set
+Kepler-169 e,1,2014ApJ...784...45R,2455007.81064,0.00145,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.811406,0.00145,BJD-TDB,66.2,,,paper measured as a set
+Kepler-228 d,1,2014ApJ...784...45R,2455004.20123,0.00184,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.201996,0.00184,BJD-TDB,66.2,,,paper measured as a set
+Kepler-221 d,1,2014ApJ...784...45R,2454970.08456,0.0006,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.085326,0.0006,BJD-TDB,66.2,,,paper measured as a set
+Kepler-122 e,1,2014ApJ...784...45R,2454996.01553,0.00579,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454996.016296,0.00579,BJD-TDB,66.2,,,paper measured as a set
+Kepler-211 c,1,2014ApJ...784...45R,2455005.59435,0.00128,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.595116,0.00128,BJD-TDB,66.2,,,paper measured as a set
+Kepler-355 c,1,2014ApJ...784...45R,2454980.70457,0.00714,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.705336,0.00714,BJD-TDB,66.2,,,paper measured as a set
+Kepler-330 c,1,2014ApJ...784...45R,2454976.30371,0.00291,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.304476,0.00291,BJD-TDB,66.2,,,paper measured as a set
+Kepler-214 c,1,2014ApJ...784...45R,2455026.30447,0.00645,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455026.305236,0.00645,BJD-TDB,66.2,,,paper measured as a set
+Kepler-265 b,1,2014ApJ...784...45R,2454965.17037,0.00564,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.171136,0.00564,BJD-TDB,66.2,,,paper measured as a set
+Kepler-203 d,1,2014ApJ...784...45R,2454966.96882,0.00445,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.969586,0.00445,BJD-TDB,66.2,,,paper measured as a set
+Kepler-210 c,1,2014ApJ...784...45R,2455004.58436,0.0002,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455004.585126,0.0002,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-188 c,1,2014ApJ...784...45R,2455005.50314,0.00146,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.503906,0.00146,BJD-TDB,66.2,,,paper measured as a set
+Kepler-366 b,1,2014ApJ...784...45R,2454965.41897,0.0037,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.419736,0.0037,BJD-TDB,66.2,,,paper measured as a set
+Kepler-300 c,1,2014ApJ...784...45R,2454979.56443,0.00343,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.565196,0.00343,BJD-TDB,66.2,,,paper measured as a set
+Kepler-326 c,1,2014ApJ...784...45R,2454967.07605,0.00134,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.076816,0.00134,BJD-TDB,66.2,,,paper measured as a set
+Kepler-403 c,1,2014ApJ...784...45R,2454973.7172,0.00648,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.717966,0.00648,BJD-TDB,66.2,,,paper measured as a set
+Kepler-331 b,1,2014ApJ...784...45R,2454966.86954,0.00185,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.870306,0.00185,BJD-TDB,66.2,,,paper measured as a set
+Kepler-190 c,1,2014ApJ...784...45R,2454965.59486,0.00141,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.595626,0.00141,BJD-TDB,66.2,,,paper measured as a set
+Kepler-169 b,1,2014ApJ...784...45R,2454966.69209,0.00232,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.692856,0.00232,BJD-TDB,66.2,,,paper measured as a set
+Kepler-195 c,1,2014ApJ...784...45R,2454986.81712,0.00551,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.817886,0.00551,BJD-TDB,66.2,,,paper measured as a set
+Kepler-404 c,1,2014ApJ...784...45R,2454970.1376,0.01059,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.138366,0.01059,BJD-TDB,66.2,,,paper measured as a set
+Kepler-217 b,1,2014ApJ...784...45R,2455003.93324,0.002,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.934006,0.002,BJD-TDB,66.2,,,paper measured as a set
+Kepler-132 d,1,2014ApJ...784...45R,2455012.42116,0.00212,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.421926,0.00212,BJD-TDB,66.2,,,paper measured as a set
+Kepler-237 c,1,2014ApJ...784...45R,2455009.94805,0.00237,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.948816,0.00237,BJD-TDB,66.2,,,paper measured as a set
+Kepler-83 d,1,2014ApJ...784...45R,2455005.631,0.0017,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.631766,0.0017,BJD-TDB,66.2,,,paper measured as a set
+Kepler-112 b,1,2014ApJ...784...45R,2454967.0062,0.00069,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.006966,0.00069,BJD-TDB,66.2,,,paper measured as a set
+Kepler-370 c,1,2014ApJ...784...45R,2454972.66161,0.0054,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.662376,0.0054,BJD-TDB,66.2,,,paper measured as a set
+Kepler-161 b,1,2014ApJ...784...45R,2455007.29899,0.0007,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.299756,0.0007,BJD-TDB,66.2,,,paper measured as a set
+Kepler-255 c,1,2014ApJ...784...45R,2455004.70016,0.0021,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.700926,0.0021,BJD-TDB,66.2,,,paper measured as a set
+Kepler-198 c,1,2014ApJ...784...45R,2455002.54001,0.00247,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.540776,0.00247,BJD-TDB,66.2,,,paper measured as a set
+Kepler-290 b,1,2014ApJ...784...45R,2454974.93413,0.00255,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.934896,0.00255,BJD-TDB,66.2,,,paper measured as a set
+Kepler-368 c,1,2014ApJ...784...45R,2455012.5342,0.0127,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.534966,0.0127,BJD-TDB,66.2,,,paper measured as a set
+Kepler-364 c,1,2014ApJ...784...45R,2455009.15025,0.00697,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.151016,0.00697,BJD-TDB,66.2,,,paper measured as a set
+Kepler-404 b,1,2014ApJ...784...45R,2454970.61764,0.01179,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.618406,0.01179,BJD-TDB,66.2,,,paper measured as a set
+Kepler-282 b,1,2014ApJ...784...45R,2454971.05444,0.02523,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.055206,0.02523,BJD-TDB,66.2,,,paper measured as a set
+Kepler-213 b,1,2014ApJ...784...45R,2455004.83986,0.00142,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.840626,0.00142,BJD-TDB,66.2,,,paper measured as a set
+Kepler-369 c,1,2014ApJ...784...45R,2454970.69114,0.00367,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.691906,0.00367,BJD-TDB,66.2,,,paper measured as a set
+Kepler-153 c,1,2014ApJ...784...45R,2454987.30653,0.00266,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454987.307296,0.00266,BJD-TDB,66.2,,,paper measured as a set
+Kepler-359 d,1,2014ApJ...784...45R,2455035.67392,0.01213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455035.674686,0.01213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-303 c,1,2014ApJ...784...45R,2454969.27187,0.00152,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.272636,0.00152,BJD-TDB,66.2,,,paper measured as a set
+Kepler-315 c,1,2014ApJ...784...45R,2454984.06838,0.01006,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.069146,0.01006,BJD-TDB,66.2,,,paper measured as a set
+Kepler-275 c,1,2014ApJ...784...45R,2454972.49745,0.00519,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.498216,0.00519,BJD-TDB,66.2,,,paper measured as a set
+Kepler-322 b,1,2014ApJ...784...45R,2454965.19171,0.00236,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.192476,0.00236,BJD-TDB,66.2,,,paper measured as a set
+Kepler-148 c,1,2014ApJ...784...45R,2455006.71928,0.00054,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.720046,0.00054,BJD-TDB,66.2,,,paper measured as a set
+Kepler-395 b,1,2014ApJ...784...45R,2454969.19136,0.00566,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.192126,0.00566,BJD-TDB,66.2,,,paper measured as a set
+Kepler-385 b,1,2014ApJ...784...45R,2455186.62503,0.00531,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455186.625796,0.00531,BJD-TDB,66.2,,,paper measured as a set
+Kepler-123 c,1,2014ApJ...784...45R,2454976.99812,0.0107,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.998886,0.0107,BJD-TDB,66.2,,,paper measured as a set
+Kepler-339 c,1,2014ApJ...784...45R,2454965.5611,0.00446,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.561866,0.00446,BJD-TDB,66.2,,,paper measured as a set
+Kepler-165 b,1,2014ApJ...784...45R,2455009.70113,0.00176,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.701896,0.00176,BJD-TDB,66.2,,,paper measured as a set
+Kepler-283 b,1,2014ApJ...784...45R,2454976.22626,0.00142,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.227026,0.00142,BJD-TDB,66.2,,,paper measured as a set
+Kepler-325 b,1,2014ApJ...784...45R,2454967.9001,0.00104,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.900866,0.00104,BJD-TDB,66.2,,,paper measured as a set
+Kepler-258 b,1,2014ApJ...784...45R,2455004.54424,0.00075,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.545006,0.00075,BJD-TDB,66.2,,,paper measured as a set
+Kepler-365 b,1,2014ApJ...784...45R,2454965.00994,0.00403,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.010706,0.00403,BJD-TDB,66.2,,,paper measured as a set
+Kepler-194 d,1,2014ApJ...784...45R,2454997.90324,0.00559,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454997.904006,0.00559,BJD-TDB,66.2,,,paper measured as a set
+Kepler-229 b,1,2014ApJ...784...45R,2455004.29884,0.0018,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.299606,0.0018,BJD-TDB,66.2,,,paper measured as a set
+Kepler-329 c,1,2014ApJ...784...45R,2454969.14841,0.00273,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.149176,0.00273,BJD-TDB,66.2,,,paper measured as a set
+Kepler-286 c,1,2014ApJ...784...45R,2454969.00318,0.00392,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.003946,0.00392,BJD-TDB,66.2,,,paper measured as a set
+Kepler-136 b,1,2014ApJ...784...45R,2455008.58649,0.00139,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.587256,0.00139,BJD-TDB,66.2,,,paper measured as a set
+Kepler-126 c,1,2014ApJ...784...45R,2454973.29159,0.00223,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.292356,0.00223,BJD-TDB,66.2,,,paper measured as a set
+Kepler-327 c,1,2014ApJ...784...45R,2454965.70664,0.00219,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.707406,0.00219,BJD-TDB,66.2,,,paper measured as a set
+Kepler-264 c,1,2014ApJ...784...45R,2455049.22078,0.01187,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455049.221546,0.01187,BJD-TDB,66.2,,,paper measured as a set
+Kepler-380 c,1,2014ApJ...784...45R,2454970.08071,0.00585,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.081476,0.00585,BJD-TDB,66.2,,,paper measured as a set
+Kepler-274 c,1,2014ApJ...784...45R,2454975.10044,0.01769,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.101206,0.01769,BJD-TDB,66.2,,,paper measured as a set
+Kepler-207 c,1,2014ApJ...784...45R,2454966.30425,0.00295,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.305016,0.00295,BJD-TDB,66.2,,,paper measured as a set
+Kepler-120 b,1,2014ApJ...784...45R,2454965.65419,0.00084,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.654956,0.00084,BJD-TDB,66.2,,,paper measured as a set
+Kepler-405 b,1,2014ApJ...784...45R,2455196.73676,0.00454,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455196.737526,0.00454,BJD-TDB,66.2,,,paper measured as a set
+Kepler-362 b,1,2014ApJ...784...45R,2454972.3793,0.00577,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.380066,0.00577,BJD-TDB,66.2,,,paper measured as a set
+Kepler-380 b,1,2014ApJ...784...45R,2454968.19896,0.00643,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.199726,0.00643,BJD-TDB,66.2,,,paper measured as a set
+Kepler-286 d,1,2014ApJ...784...45R,2454966.48698,0.00524,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.487746,0.00524,BJD-TDB,66.2,,,paper measured as a set
+Kepler-127 b,1,2014ApJ...784...45R,2454974.5114,0.00246,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.512166,0.00246,BJD-TDB,66.2,,,paper measured as a set
+Kepler-124 d,1,2014ApJ...784...45R,2454986.83698,0.0061,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.837746,0.0061,BJD-TDB,66.2,,,paper measured as a set
+Kepler-334 d,1,2014ApJ...784...45R,2454978.56945,0.00345,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.570216,0.00345,BJD-TDB,66.2,,,paper measured as a set
+Kepler-235 d,1,2014ApJ...784...45R,2454980.46149,0.00276,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.462256,0.00276,BJD-TDB,66.2,,,paper measured as a set
+Kepler-206 d,1,2014ApJ...784...45R,2454985.01049,0.01179,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.011256,0.01179,BJD-TDB,66.2,,,paper measured as a set
+Kepler-270 c,1,2014ApJ...784...45R,2454967.21176,0.01785,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.212526,0.01785,BJD-TDB,66.2,,,paper measured as a set
+Kepler-310 b,1,2014ApJ...784...45R,2454967.42673,0.0047,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.427496,0.0047,BJD-TDB,66.2,,,paper measured as a set
+Kepler-291 b,1,2014ApJ...784...45R,2454967.90112,0.00274,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.901886,0.00274,BJD-TDB,66.2,,,paper measured as a set
+Kepler-309 b,1,2014ApJ...784...45R,2454967.68239,0.00245,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.683156,0.00245,BJD-TDB,66.2,,,paper measured as a set
+Kepler-336 d,1,2014ApJ...784...45R,2454984.69139,0.00286,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.692156,0.00286,BJD-TDB,66.2,,,paper measured as a set
+Kepler-211 b,1,2014ApJ...784...45R,2454965.01632,0.00138,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.017086,0.00138,BJD-TDB,66.2,,,paper measured as a set
+Kepler-208 d,1,2014ApJ...784...45R,2454956.29541,0.0074,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454956.296176,0.0074,BJD-TDB,66.2,,,paper measured as a set
+Kepler-132 b,1,2014ApJ...784...45R,2455001.86198,0.0019,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455001.862746,0.0019,BJD-TDB,66.2,,,paper measured as a set
+Kepler-183 c,1,2014ApJ...784...45R,2455011.84301,0.00236,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.843776,0.00236,BJD-TDB,66.2,,,paper measured as a set
+Kepler-126 b,1,2014ApJ...784...45R,2455005.78966,0.00165,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.790426,0.00165,BJD-TDB,66.2,,,paper measured as a set
+Kepler-344 b,1,2014ApJ...784...45R,2454966.03648,0.00287,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.037246,0.00287,BJD-TDB,66.2,,,paper measured as a set
+Kepler-241 b,1,2014ApJ...784...45R,2455008.35418,0.00163,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.354946,0.00163,BJD-TDB,66.2,,,paper measured as a set
+Kepler-253 d,1,2014ApJ...784...45R,2455015.6162,0.00195,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455015.616966,0.00195,BJD-TDB,66.2,,,paper measured as a set
+Kepler-345 c,1,2014ApJ...784...45R,2454970.38084,0.00171,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.381606,0.00171,BJD-TDB,66.2,,,paper measured as a set
+Kepler-253 b,1,2014ApJ...784...45R,2454966.28036,0.00278,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.281126,0.00278,BJD-TDB,66.2,,,paper measured as a set
+Kepler-85 e,1,2014ApJ...784...45R,2454985.68815,0.01695,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.688916,0.01695,BJD-TDB,66.2,,,paper measured as a set
+Kepler-238 b,1,2014ApJ...784...45R,2454967.1647,0.00553,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.165466,0.00553,BJD-TDB,66.2,,,paper measured as a set
+Kepler-146 c,1,2014ApJ...784...45R,2455033.67082,0.00387,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455033.671586,0.00387,BJD-TDB,66.2,,,paper measured as a set
+Kepler-301 c,1,2014ApJ...784...45R,2454964.64467,0.00371,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.645436,0.00371,BJD-TDB,66.2,,,paper measured as a set
+Kepler-402 e,1,2014ApJ...784...45R,2454969.31655,0.00355,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.317316,0.00355,BJD-TDB,66.2,,,paper measured as a set
+Kepler-398 b,1,2014ApJ...784...45R,2454966.85795,0.00176,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.858716,0.00176,BJD-TDB,66.2,,,paper measured as a set
+Kepler-310 c,1,2014ApJ...784...45R,2454976.81309,0.00221,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.813856,0.00221,BJD-TDB,66.2,,,paper measured as a set
+Kepler-168 c,1,2014ApJ...784...45R,2455008.60934,0.00211,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.610106,0.00211,BJD-TDB,66.2,,,paper measured as a set
+Kepler-250 d,1,2014ApJ...784...45R,2454966.545,0.00297,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.545766,0.00297,BJD-TDB,66.2,,,paper measured as a set
+Kepler-110 b,1,2014ApJ...784...45R,2454970.12296,0.00166,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.123726,0.00166,BJD-TDB,66.2,,,paper measured as a set
+Kepler-49 e,1,2014ApJ...784...45R,2454974.26415,0.00242,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454974.264916,0.00242,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-357 b,1,2014ApJ...784...45R,2454970.57941,0.00323,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.580176,0.00323,BJD-TDB,66.2,,,paper measured as a set
+Kepler-170 c,1,2014ApJ...784...45R,2455013.20177,0.00169,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455013.202536,0.00169,BJD-TDB,66.2,,,paper measured as a set
+Kepler-361 c,1,2014ApJ...784...45R,2455013.75018,0.00573,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455013.750946,0.00573,BJD-TDB,66.2,,,paper measured as a set
+Kepler-171 c,1,2014ApJ...784...45R,2454970.38428,0.00138,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.385046,0.00138,BJD-TDB,66.2,,,paper measured as a set
+Kepler-151 c,1,2014ApJ...784...45R,2454979.77073,0.0026,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.771496,0.0026,BJD-TDB,66.2,,,paper measured as a set
+Kepler-176 b,1,2014ApJ...784...45R,2454971.36967,0.00268,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.370436,0.00268,BJD-TDB,66.2,,,paper measured as a set
+Kepler-304 d,1,2014ApJ...784...45R,2454967.85589,0.00091,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454967.856656,0.00091,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-148 b,1,2014ApJ...784...45R,2454966.81853,0.00133,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.819296,0.00133,BJD-TDB,66.2,,,paper measured as a set
+Kepler-287 b,1,2014ApJ...784...45R,2454970.69875,0.00254,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.699516,0.00254,BJD-TDB,66.2,,,paper measured as a set
+Kepler-136 c,1,2014ApJ...784...45R,2454964.96851,0.0018,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.969276,0.0018,BJD-TDB,66.2,,,paper measured as a set
+Kepler-353 c,1,2014ApJ...784...45R,2454966.80505,0.00265,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.805816,0.00265,BJD-TDB,66.2,,,paper measured as a set
+Kepler-234 b,1,2014ApJ...784...45R,2455003.03513,0.0013,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.035896,0.0013,BJD-TDB,66.2,,,paper measured as a set
+Kepler-280 c,1,2014ApJ...784...45R,2454967.64249,0.00104,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.643256,0.00104,BJD-TDB,66.2,,,paper measured as a set
+Kepler-337 b,1,2014ApJ...784...45R,2454966.00966,0.00345,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.010426,0.00345,BJD-TDB,66.2,,,paper measured as a set
+Kepler-218 b,1,2014ApJ...784...45R,2454968.43801,0.00183,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.438776,0.00183,BJD-TDB,66.2,,,paper measured as a set
+Kepler-269 c,1,2014ApJ...784...45R,2455191.68805,0.00938,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455191.688816,0.00938,BJD-TDB,66.2,,,paper measured as a set
+Kepler-376 c,1,2014ApJ...784...45R,2454975.59795,0.00444,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.598716,0.00444,BJD-TDB,66.2,,,paper measured as a set
+Kepler-158 c,1,2014ApJ...784...45R,2455018.47678,0.00247,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455018.477546,0.00247,BJD-TDB,66.2,,,paper measured as a set
+Kepler-286 e,1,2014ApJ...784...45R,2454972.33017,0.00718,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.330936,0.00718,BJD-TDB,66.2,,,paper measured as a set
+Kepler-295 d,1,2014ApJ...784...45R,2454993.00625,0.00919,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454993.007016,0.00919,BJD-TDB,66.2,,,paper measured as a set
+Kepler-239 b,1,2014ApJ...784...45R,2455013.93614,0.00143,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455013.936906,0.00143,BJD-TDB,66.2,,,paper measured as a set
+Kepler-24 d,1,2014ApJ...784...45R,2454970.06411,0.0068,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.064876,0.0068,BJD-TDB,66.2,,,paper measured as a set
+Kepler-306 b,1,2014ApJ...784...45R,2455187.59058,0.00257,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455187.591346,0.00257,BJD-TDB,66.2,,,paper measured as a set
+Kepler-217 c,1,2014ApJ...784...45R,2454970.96096,0.00374,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.961726,0.00374,BJD-TDB,66.2,,,paper measured as a set
+Kepler-394 c,1,2014ApJ...784...45R,2454972.89729,0.00918,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.898056,0.00918,BJD-TDB,66.2,,,paper measured as a set
+Kepler-316 b,1,2014ApJ...784...45R,2454970.82156,0.00164,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.822326,0.00164,BJD-TDB,66.2,,,paper measured as a set
+Kepler-236 c,1,2014ApJ...784...45R,2455019.2169,0.00362,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455019.217666,0.00362,BJD-TDB,66.2,,,paper measured as a set
+Kepler-388 c,1,2014ApJ...784...45R,2454973.94788,0.00559,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.948646,0.00559,BJD-TDB,66.2,,,paper measured as a set
+Kepler-282 c,1,2014ApJ...784...45R,2454974.77809,0.02213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.778856,0.02213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-363 b,1,2014ApJ...784...45R,2454967.69656,0.00852,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.697326,0.00852,BJD-TDB,66.2,,,paper measured as a set
+Kepler-348 b,1,2014ApJ...784...45R,2454965.53178,0.00236,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.532546,0.00236,BJD-TDB,66.2,,,paper measured as a set
+Kepler-225 c,1,2014ApJ...784...45R,2455010.7935,0.00216,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455010.794266,0.00216,BJD-TDB,66.2,,,paper measured as a set
+Kepler-222 d,1,2014ApJ...784...45R,2455027.91404,0.00129,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455027.914806,0.00129,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-133 c,1,2014ApJ...784...45R,2455018.15322,0.00266,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455018.153986,0.00266,BJD-TDB,66.2,,,paper measured as a set
+Kepler-338 d,1,2014ApJ...784...45R,2454976.54198,0.0048,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.542746,0.0048,BJD-TDB,66.2,,,paper measured as a set
+Kepler-154 b,1,2014ApJ...784...45R,2454994.22087,0.00429,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454994.221636,0.00429,BJD-TDB,66.2,,,paper measured as a set
+Kepler-199 b,1,2014ApJ...784...45R,2455005.64846,0.0011,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455005.649226,0.0011,BJD-TDB,66.2,,,timed: 100 ± 28 s
+Kepler-302 b,1,2014ApJ...784...45R,2454979.64006,0.00373,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.640826,0.00373,BJD-TDB,66.2,,,paper measured as a set
+Kepler-252 c,1,2014ApJ...784...45R,2455004.80432,0.00081,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.805086,0.00081,BJD-TDB,66.2,,,paper measured as a set
+Kepler-139 b,1,2014ApJ...784...45R,2455017.90582,0.0013,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455017.906586,0.0013,BJD-TDB,66.2,,,paper measured as a set
+Kepler-156 c,1,2014ApJ...784...45R,2455010.93315,0.00154,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455010.933916,0.00154,BJD-TDB,66.2,,,paper measured as a set
+Kepler-152 c,1,2014ApJ...784...45R,2454986.78027,0.00195,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.781036,0.00195,BJD-TDB,66.2,,,paper measured as a set
+Kepler-220 b,1,2014ApJ...784...45R,2454966.78646,0.00145,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.787226,0.00145,BJD-TDB,66.2,,,paper measured as a set
+Kepler-212 c,1,2014ApJ...784...45R,2455023.2483,0.00278,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455023.249066,0.00278,BJD-TDB,66.2,,,paper measured as a set
+Kepler-332 d,1,2014ApJ...784...45R,2454987.57732,0.00584,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454987.578086,0.00584,BJD-TDB,66.2,,,paper measured as a set
+Kepler-144 c,1,2014ApJ...784...45R,2454968.55344,0.00259,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.554206,0.00259,BJD-TDB,66.2,,,paper measured as a set
+Kepler-243 c,1,2014ApJ...784...45R,2454979.90767,0.00404,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.908436,0.00404,BJD-TDB,66.2,,,paper measured as a set
+Kepler-147 b,1,2014ApJ...784...45R,2454971.19015,0.01042,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.190916,0.01042,BJD-TDB,66.2,,,paper measured as a set
+Kepler-242 b,1,2014ApJ...784...45R,2455002.69117,0.00139,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.691936,0.00139,BJD-TDB,66.2,,,paper measured as a set
+Kepler-325 d,1,2014ApJ...784...45R,2454967.0309,0.00307,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.031666,0.00307,BJD-TDB,66.2,,,paper measured as a set
+Kepler-346 b,1,2014ApJ...784...45R,2454964.7057,0.00166,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.706466,0.00166,BJD-TDB,66.2,,,paper measured as a set
+Kepler-372 d,1,2014ApJ...784...45R,2454982.03083,0.01474,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.031596,0.01474,BJD-TDB,66.2,,,paper measured as a set
+Kepler-336 b,1,2014ApJ...784...45R,2454965.35611,0.00475,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.356876,0.00475,BJD-TDB,66.2,,,paper measured as a set
+Kepler-354 c,1,2014ApJ...784...45R,2454970.26772,0.0084,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.268486,0.0084,BJD-TDB,66.2,,,paper measured as a set
+Kepler-359 c,1,2014ApJ...784...45R,2454972.94136,0.00667,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.942126,0.00667,BJD-TDB,66.2,,,paper measured as a set
+Kepler-329 b,1,2014ApJ...784...45R,2454968.85335,0.00402,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.854116,0.00402,BJD-TDB,66.2,,,paper measured as a set
+Kepler-159 c,1,2014ApJ...784...45R,2455027.54523,0.00135,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455027.545996,0.00135,BJD-TDB,66.2,,,paper measured as a set
+Kepler-240 b,1,2014ApJ...784...45R,2454968.92658,0.00337,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.927346,0.00337,BJD-TDB,66.2,,,paper measured as a set
+Kepler-141 c,1,2014ApJ...784...45R,2455007.57599,0.00142,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.576756,0.00142,BJD-TDB,66.2,,,paper measured as a set
+Kepler-299 b,1,2014ApJ...784...45R,2454966.82858,0.0065,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.829346,0.0065,BJD-TDB,66.2,,,paper measured as a set
+Kepler-194 c,1,2014ApJ...784...45R,2455009.94169,0.00253,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.942456,0.00253,BJD-TDB,66.2,,,paper measured as a set
+Kepler-175 b,1,2014ApJ...784...45R,2455011.34082,0.002,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.341586,0.002,BJD-TDB,66.2,,,paper measured as a set
+Kepler-388 b,1,2014ApJ...784...45R,2454966.69965,0.0035,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.700416,0.0035,BJD-TDB,66.2,,,paper measured as a set
+Kepler-377 c,1,2014ApJ...784...45R,2454965.50842,0.00837,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.509186,0.00837,BJD-TDB,66.2,,,paper measured as a set
+Kepler-392 c,1,2014ApJ...784...45R,2454968.15286,0.00501,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.153626,0.00501,BJD-TDB,66.2,,,paper measured as a set
+Kepler-347 b,1,2014ApJ...784...45R,2454966.64816,0.00481,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.648926,0.00481,BJD-TDB,66.2,,,paper measured as a set
+Kepler-82 e,1,2014ApJ...784...45R,2454969.78443,0.00115,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454969.785196,0.00115,BJD-TDB,66.2,,,timed: 77 ± 10 s
+Kepler-346 c,1,2014ApJ...784...45R,2454980.61656,0.00271,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.617326,0.00271,BJD-TDB,66.2,,,paper measured as a set
+Kepler-390 c,1,2014ApJ...784...45R,2454977.33121,0.00969,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.331976,0.00969,BJD-TDB,66.2,,,paper measured as a set
+Kepler-228 c,1,2014ApJ...784...45R,2455005.97678,0.0023,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.977546,0.0023,BJD-TDB,66.2,,,paper measured as a set
+Kepler-279 b,1,2014ApJ...784...45R,2454970.68644,0.00246,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.687206,0.00246,BJD-TDB,66.2,,,paper measured as a set
+Kepler-368 b,1,2014ApJ...784...45R,2454975.16776,0.00668,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.168526,0.00668,BJD-TDB,66.2,,,paper measured as a set
+Kepler-235 c,1,2014ApJ...784...45R,2454969.55567,0.00455,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.556436,0.00455,BJD-TDB,66.2,,,paper measured as a set
+Kepler-340 b,1,2014ApJ...784...45R,2454976.58289,0.01595,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.583656,0.01595,BJD-TDB,66.2,,,paper measured as a set
+Kepler-295 c,1,2014ApJ...784...45R,2454965.2872,0.0096,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.287966,0.0096,BJD-TDB,66.2,,,paper measured as a set
+Kepler-357 d,1,2014ApJ...784...45R,2454972.04946,0.00538,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.050226,0.00538,BJD-TDB,66.2,,,paper measured as a set
+Kepler-251 d,1,2014ApJ...784...45R,2455023.38322,0.00301,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455023.383986,0.00301,BJD-TDB,66.2,,,paper measured as a set
+Kepler-334 b,1,2014ApJ...784...45R,2454964.49467,0.00211,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.495436,0.00211,BJD-TDB,66.2,,,paper measured as a set
+Kepler-120 c,1,2014ApJ...784...45R,2454963.76464,0.00209,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454963.765406,0.00209,BJD-TDB,66.2,,,paper measured as a set
+Kepler-363 c,1,2014ApJ...784...45R,2454965.95422,0.00492,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.954986,0.00492,BJD-TDB,66.2,,,paper measured as a set
+Kepler-290 c,1,2014ApJ...784...45R,2454997.29316,0.00271,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454997.293926,0.00271,BJD-TDB,66.2,,,paper measured as a set
+Kepler-219 b,1,2014ApJ...784...45R,2455002.8568,0.001,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.857566,0.001,BJD-TDB,66.2,,,paper measured as a set
+Kepler-122 c,1,2014ApJ...784...45R,2454967.00291,0.00047,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.003676,0.00047,BJD-TDB,66.2,,,paper measured as a set
+Kepler-268 c,1,2014ApJ...784...45R,2454991.6851,0.00592,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454991.685866,0.00592,BJD-TDB,66.2,,,paper measured as a set
+Kepler-399 d,1,2014ApJ...784...45R,2454971.73323,0.00419,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.733996,0.00419,BJD-TDB,66.2,,,paper measured as a set
+Kepler-228 b,1,2014ApJ...784...45R,2455012.5536,0.0054,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.554366,0.0054,BJD-TDB,66.2,,,paper measured as a set
+Kepler-313 c,1,2014ApJ...784...45R,2454982.10331,0.01367,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.104076,0.01367,BJD-TDB,66.2,,,paper measured as a set
+Kepler-401 b,1,2014ApJ...784...45R,2454973.55968,0.01006,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.560446,0.01006,BJD-TDB,66.2,,,paper measured as a set
+Kepler-216 b,1,2014ApJ...784...45R,2455009.50106,0.00237,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.501826,0.00237,BJD-TDB,66.2,,,paper measured as a set
+Kepler-288 d,1,2014ApJ...784...45R,2454968.55296,0.01046,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.553726,0.01046,BJD-TDB,66.2,,,paper measured as a set
+Kepler-178 c,1,2014ApJ...784...45R,2454978.02634,0.00201,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.027106,0.00201,BJD-TDB,66.2,,,paper measured as a set
+Kepler-184 c,1,2014ApJ...784...45R,2455009.80167,0.00234,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.802436,0.00234,BJD-TDB,66.2,,,paper measured as a set
+Kepler-322 c,1,2014ApJ...784...45R,2454965.84959,0.00123,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.850356,0.00123,BJD-TDB,66.2,,,paper measured as a set
+Kepler-198 b,1,2014ApJ...784...45R,2455015.43638,0.00105,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455015.437146,0.00105,BJD-TDB,66.2,,,paper measured as a set
+Kepler-320 b,1,2014ApJ...784...45R,2454970.67704,0.01257,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.677806,0.01257,BJD-TDB,66.2,,,paper measured as a set
+Kepler-255 b,1,2014ApJ...784...45R,2454965.64035,0.006,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.641116,0.006,BJD-TDB,66.2,,,paper measured as a set
+Kepler-343 c,1,2014ApJ...784...45R,2454984.0664,0.00529,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.067166,0.00529,BJD-TDB,66.2,,,paper measured as a set
+Kepler-295 b,1,2014ApJ...784...45R,2454971.62536,0.00812,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.626126,0.00812,BJD-TDB,66.2,,,paper measured as a set
+Kepler-260 c,1,2014ApJ...784...45R,2454994.71209,0.00705,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454994.712856,0.00705,BJD-TDB,66.2,,,paper measured as a set
+Kepler-243 b,1,2014ApJ...784...45R,2455007.87832,0.00109,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.879086,0.00109,BJD-TDB,66.2,,,paper measured as a set
+Kepler-384 c,1,2014ApJ...784...45R,2454975.2508,0.00907,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.251566,0.00907,BJD-TDB,66.2,,,paper measured as a set
+Kepler-251 c,1,2014ApJ...784...45R,2455009.11632,0.00181,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.117086,0.00181,BJD-TDB,66.2,,,paper measured as a set
+Kepler-126 d,1,2014ApJ...784...45R,2455078.04434,0.00131,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455078.045106,0.00131,BJD-TDB,66.2,,,paper measured as a set
+Kepler-354 b,1,2014ApJ...784...45R,2454968.70204,0.00241,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.702806,0.00241,BJD-TDB,66.2,,,paper measured as a set
+Kepler-266 b,1,2014ApJ...784...45R,2455193.3696,0.00323,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455193.370366,0.00323,BJD-TDB,66.2,,,paper measured as a set
+Kepler-244 d,1,2014ApJ...784...45R,2455021.08718,0.00377,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455021.087946,0.00377,BJD-TDB,66.2,,,paper measured as a set
+Kepler-386 c,1,2014ApJ...784...45R,2454979.43209,0.0082,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.432856,0.0082,BJD-TDB,66.2,,,paper measured as a set
+Kepler-349 b,1,2014ApJ...784...45R,2454968.49118,0.00193,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.491946,0.00193,BJD-TDB,66.2,,,paper measured as a set
+Kepler-372 c,1,2014ApJ...784...45R,2454969.58035,0.00595,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.581116,0.00595,BJD-TDB,66.2,,,paper measured as a set
+Kepler-291 c,1,2014ApJ...784...45R,2454965.68674,0.00483,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.687506,0.00483,BJD-TDB,66.2,,,paper measured as a set
+Kepler-297 b,1,2014ApJ...784...45R,2455004.28713,0.00209,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455004.287896,0.00209,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-112 c,1,2014ApJ...784...45R,2454976.8308,0.00122,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.831566,0.00122,BJD-TDB,66.2,,,paper measured as a set
+Kepler-272 c,1,2014ApJ...784...45R,2454968.92549,0.00309,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.926256,0.00309,BJD-TDB,66.2,,,paper measured as a set
+Kepler-215 e,1,2014ApJ...784...45R,2455020.03247,0.00569,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455020.033236,0.00569,BJD-TDB,66.2,,,paper measured as a set
+Kepler-127 c,1,2014ApJ...784...45R,2455042.06708,0.00121,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455042.067846,0.00121,BJD-TDB,66.2,,,paper measured as a set
+Kepler-231 c,1,2014ApJ...784...45R,2455019.76907,0.00327,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455019.769836,0.00327,BJD-TDB,66.2,,,paper measured as a set
+Kepler-325 c,1,2014ApJ...784...45R,2454976.73016,0.00342,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.730926,0.00342,BJD-TDB,66.2,,,paper measured as a set
+Kepler-263 c,1,2014ApJ...784...45R,2454984.4095,0.00572,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.410266,0.00572,BJD-TDB,66.2,,,paper measured as a set
+Kepler-341 b,1,2014ApJ...784...45R,2454965.7352,0.00557,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.735966,0.00557,BJD-TDB,66.2,,,paper measured as a set
+Kepler-232 c,1,2014ApJ...784...45R,2454966.85018,0.00219,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.850946,0.00219,BJD-TDB,66.2,,,paper measured as a set
+Kepler-231 b,1,2014ApJ...784...45R,2454969.28185,0.00148,BJD,"UTC, as a set","label BJD-UTC; the time is also off for another reason, a new fit is needed",,,,66.2,,,paper measured as a set; this T0 is also 448 s off for another reason
+Kepler-221 e,1,2014ApJ...784...45R,2454964.86048,0.00087,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.861246,0.00087,BJD-TDB,66.2,,,paper measured as a set
+Kepler-204 c,1,2014ApJ...784...45R,2454988.15165,0.00679,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454988.152416,0.00679,BJD-TDB,66.2,,,paper measured as a set
+Kepler-199 c,1,2014ApJ...784...45R,2454979.56577,0.00167,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454979.566536,0.00167,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-294 c,1,2014ApJ...784...45R,2455016.98818,0.00227,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455016.988946,0.00227,BJD-TDB,66.2,,,paper measured as a set
+Kepler-164 c,1,2014ApJ...784...45R,2455009.72046,0.00149,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.721226,0.00149,BJD-TDB,66.2,,,paper measured as a set
+Kepler-298 b,1,2014ApJ...784...45R,2454985.64156,0.0015,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.642326,0.0015,BJD-TDB,66.2,,,paper measured as a set
+Kepler-191 c,1,2014ApJ...784...45R,2454981.98862,0.00284,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454981.989386,0.00284,BJD-TDB,66.2,,,paper measured as a set
+Kepler-256 d,1,2014ApJ...784...45R,2454965.08845,0.00318,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.089216,0.00318,BJD-TDB,66.2,,,paper measured as a set
+Kepler-190 b,1,2014ApJ...784...45R,2455003.06945,0.00089,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.070216,0.00089,BJD-TDB,66.2,,,paper measured as a set
+Kepler-173 b,1,2014ApJ...784...45R,2454966.72031,0.00283,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.721076,0.00283,BJD-TDB,66.2,,,paper measured as a set
+Kepler-399 c,1,2014ApJ...784...45R,2454982.99908,0.0043,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.999846,0.0043,BJD-TDB,66.2,,,paper measured as a set
+Kepler-194 b,1,2014ApJ...784...45R,2454966.05964,0.00232,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.060406,0.00232,BJD-TDB,66.2,,,paper measured as a set
+Kepler-381 c,1,2014ApJ...784...45R,2454966.05506,0.00424,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.055826,0.00424,BJD-TDB,66.2,,,paper measured as a set
+Kepler-313 b,1,2014ApJ...784...45R,2454967.5006,0.00429,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.501366,0.00429,BJD-TDB,66.2,,,paper measured as a set
+Kepler-24 e,1,2014ApJ...784...45R,2454977.74357,0.00555,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.744336,0.00555,BJD-TDB,66.2,,,paper measured as a set
+Kepler-119 c,1,2014ApJ...784...45R,2454966.64137,0.00452,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454966.642136,0.00452,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-254 d,1,2014ApJ...784...45R,2454980.12909,0.00384,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.129856,0.00384,BJD-TDB,66.2,,,paper measured as a set
+Kepler-84 d,1,2014ApJ...784...45R,2454968.43327,0.00594,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.434036,0.00594,BJD-TDB,66.2,,,paper measured as a set
+Kepler-327 b,1,2014ApJ...784...45R,2454965.60488,0.00128,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.605646,0.00128,BJD-TDB,66.2,,,paper measured as a set
+Kepler-246 b,1,2014ApJ...784...45R,2455002.97887,0.00096,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.979636,0.00096,BJD-TDB,66.2,,,paper measured as a set
+Kepler-314 b,1,2014ApJ...784...45R,2454966.31441,0.00341,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.315176,0.00341,BJD-TDB,66.2,,,paper measured as a set
+Kepler-386 b,1,2014ApJ...784...45R,2454974.86305,0.01048,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.863816,0.01048,BJD-TDB,66.2,,,paper measured as a set
+Kepler-104 b,1,2014ApJ...784...45R,2454970.61305,0.00077,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.613816,0.00077,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-191 b,1,2014ApJ...784...45R,2454964.58517,0.00408,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.585936,0.00408,BJD-TDB,66.2,,,paper measured as a set
+Kepler-189 c,1,2014ApJ...784...45R,2455004.36552,0.00159,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.366286,0.00159,BJD-TDB,66.2,,,paper measured as a set
+Kepler-374 b,1,2014ApJ...784...45R,2454965.67854,0.00407,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.679306,0.00407,BJD-TDB,66.2,,,paper measured as a set
+Kepler-180 b,1,2014ApJ...784...45R,2454968.04028,0.00709,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.041046,0.00709,BJD-TDB,66.2,,,paper measured as a set
+Kepler-266 c,1,2014ApJ...784...45R,2455187.18347,0.00744,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455187.184236,0.00744,BJD-TDB,66.2,,,paper measured as a set
+Kepler-349 c,1,2014ApJ...784...45R,2454971.21701,0.00304,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.217776,0.00304,BJD-TDB,66.2,,,paper measured as a set
+Kepler-203 b,1,2014ApJ...784...45R,2455002.64158,0.00073,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.642346,0.00073,BJD-TDB,66.2,,,paper measured as a set
+Kepler-232 b,1,2014ApJ...784...45R,2455004.01551,0.00139,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.016276,0.00139,BJD-TDB,66.2,,,paper measured as a set
+Kepler-343 b,1,2014ApJ...784...45R,2454972.38991,0.00308,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.390676,0.00308,BJD-TDB,66.2,,,paper measured as a set
+Kepler-238 d,1,2014ApJ...784...45R,2454973.32179,0.00365,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.322556,0.00365,BJD-TDB,66.2,,,paper measured as a set
+Kepler-149 b,1,2014ApJ...784...45R,2455018.44022,0.00076,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455018.440986,0.00076,BJD-TDB,66.2,,,timed: 104 ± 27 s
+Kepler-288 c,1,2014ApJ...784...45R,2455206.19055,0.00328,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455206.191316,0.00328,BJD-TDB,66.2,,,paper measured as a set
+Kepler-170 b,1,2014ApJ...784...45R,2455002.51582,0.00106,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.516586,0.00106,BJD-TDB,66.2,,,paper measured as a set
+Kepler-172 b,1,2014ApJ...784...45R,2455002.9034,0.00119,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.904166,0.00119,BJD-TDB,66.2,,,paper measured as a set
+Kepler-181 b,1,2014ApJ...784...45R,2454966.55562,0.0024,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.556386,0.0024,BJD-TDB,66.2,,,paper measured as a set
+Kepler-249 d,1,2014ApJ...784...45R,2454980.38889,0.00254,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.389656,0.00254,BJD-TDB,66.2,,,paper measured as a set
+Kepler-235 b,1,2014ApJ...784...45R,2455004.97787,0.00084,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.978636,0.00084,BJD-TDB,66.2,,,paper measured as a set
+Kepler-314 c,1,2014ApJ...784...45R,2454970.26485,0.00051,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.265616,0.00051,BJD-TDB,66.2,,,paper measured as a set
+Kepler-254 c,1,2014ApJ...784...45R,2454975.53938,0.00389,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.540146,0.00389,BJD-TDB,66.2,,,paper measured as a set
+Kepler-172 e,1,2014ApJ...784...45R,2454985.11935,0.00408,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.120116,0.00408,BJD-TDB,66.2,,,paper measured as a set
+Kepler-318 c,1,2014ApJ...784...45R,2454966.08965,0.00091,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454966.090416,0.00091,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-259 c,1,2014ApJ...784...45R,2455007.22336,0.00267,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.224126,0.00267,BJD-TDB,66.2,,,paper measured as a set
+Kepler-162 c,1,2014ApJ...784...45R,2455003.10194,0.00131,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.102706,0.00131,BJD-TDB,66.2,,,paper measured as a set
+Kepler-245 b,1,2014ApJ...784...45R,2455007.94919,0.00132,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455007.949956,0.00132,BJD-TDB,66.2,,,timed: 63 ± 13 s
+Kepler-311 c,1,2014ApJ...784...45R,2454966.28529,0.0065,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.286056,0.0065,BJD-TDB,66.2,,,paper measured as a set
+Kepler-197 c,1,2014ApJ...784...45R,2455007.06421,0.00254,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.064976,0.00254,BJD-TDB,66.2,,,paper measured as a set
+Kepler-292 b,1,2014ApJ...784...45R,2455004.56214,0.00512,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.562906,0.00512,BJD-TDB,66.2,,,paper measured as a set
+Kepler-312 b,1,2014ApJ...784...45R,2454965.08778,0.00381,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.088546,0.00381,BJD-TDB,66.2,,,paper measured as a set
+Kepler-206 b,1,2014ApJ...784...45R,2454966.5899,0.00413,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.590666,0.00413,BJD-TDB,66.2,,,paper measured as a set
+Kepler-352 c,1,2014ApJ...784...45R,2454969.90648,0.00512,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.907246,0.00512,BJD-TDB,66.2,,,paper measured as a set
+Kepler-245 d,1,2014ApJ...784...45R,2455034.27797,0.00264,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455034.278736,0.00264,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-399 b,1,2014ApJ...784...45R,2454969.75198,0.00606,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.752746,0.00606,BJD-TDB,66.2,,,paper measured as a set
+Kepler-188 b,1,2014ApJ...784...45R,2454966.19858,0.0027,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.199346,0.0027,BJD-TDB,66.2,,,paper measured as a set
+Kepler-241 c,1,2014ApJ...784...45R,2455031.58185,0.00193,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455031.582616,0.00193,BJD-TDB,66.2,,,paper measured as a set
+Kepler-402 c,1,2014ApJ...784...45R,2454967.936,0.00285,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.936766,0.00285,BJD-TDB,66.2,,,paper measured as a set
+Kepler-182 c,1,2014ApJ...784...45R,2455003.18819,0.00232,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.188956,0.00232,BJD-TDB,66.2,,,paper measured as a set
+Kepler-398 c,1,2014ApJ...784...45R,2454975.11768,0.00271,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.118446,0.00271,BJD-TDB,66.2,,,paper measured as a set
+Kepler-122 d,1,2014ApJ...784...45R,2454975.97287,0.00379,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.973636,0.00379,BJD-TDB,66.2,,,paper measured as a set
+Kepler-318 b,1,2014ApJ...784...45R,2454967.08179,0.00034,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454967.082556,0.00034,BJD-TDB,66.2,,,timed: 58 ± 18 s
+Kepler-326 b,1,2014ApJ...784...45R,2454966.42421,0.00115,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.424976,0.00115,BJD-TDB,66.2,,,paper measured as a set
+Kepler-225 b,1,2014ApJ...784...45R,2454968.27658,0.0036,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.277346,0.0036,BJD-TDB,66.2,,,paper measured as a set
+Kepler-267 d,1,2014ApJ...784...45R,2454991.04035,0.00334,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454991.041116,0.00334,BJD-TDB,66.2,,,paper measured as a set
+Kepler-286 b,1,2014ApJ...784...45R,2454966.33057,0.00307,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.331336,0.00307,BJD-TDB,66.2,,,paper measured as a set
+Kepler-55 f,1,2014ApJ...784...45R,2454970.91714,0.00265,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.917906,0.00265,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-262 b,1,2014ApJ...784...45R,2454970.63086,0.00866,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.631626,0.00866,BJD-TDB,66.2,,,paper measured as a set
+Kepler-244 b,1,2014ApJ...784...45R,2455006.57568,0.001,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.576446,0.001,BJD-TDB,66.2,,,paper measured as a set
+Kepler-118 b,1,2014ApJ...784...45R,2454965.53666,0.00459,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.537426,0.00459,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-303 b,1,2014ApJ...784...45R,2454967.71867,0.00124,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.719436,0.00124,BJD-TDB,66.2,,,paper measured as a set
+Kepler-209 b,1,2014ApJ...784...45R,2455005.81339,0.00137,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.814156,0.00137,BJD-TDB,66.2,,,paper measured as a set
+Kepler-169 d,1,2014ApJ...784...45R,2454969.84117,0.00249,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.841936,0.00249,BJD-TDB,66.2,,,paper measured as a set
+Kepler-304 c,1,2014ApJ...784...45R,2454965.42892,0.00085,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.429686,0.00085,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-242 c,1,2014ApJ...784...45R,2454976.41348,0.00346,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.414246,0.00346,BJD-TDB,66.2,,,paper measured as a set
+Kepler-280 b,1,2014ApJ...784...45R,2454966.6526,0.0015,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.653366,0.0015,BJD-TDB,66.2,,,paper measured as a set
+Kepler-259 b,1,2014ApJ...784...45R,2455007.51955,0.00159,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.520316,0.00159,BJD-TDB,66.2,,,paper measured as a set
+Kepler-316 c,1,2014ApJ...784...45R,2454971.61401,0.00268,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.614776,0.00268,BJD-TDB,66.2,,,paper measured as a set
+Kepler-219 c,1,2014ApJ...784...45R,2454980.29108,0.00208,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.291846,0.00208,BJD-TDB,66.2,,,paper measured as a set
+Kepler-306 e,1,2014ApJ...784...45R,2455192.87387,0.00446,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455192.874636,0.00446,BJD-TDB,66.2,,,paper measured as a set
+Kepler-185 b,1,2014ApJ...784...45R,2454967.54797,0.00189,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.548736,0.00189,BJD-TDB,66.2,,,paper measured as a set
+Kepler-258 c,1,2014ApJ...784...45R,2454980.79807,0.0036,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.798836,0.0036,BJD-TDB,66.2,,,paper measured as a set
+Kepler-178 d,1,2014ApJ...784...45R,2454973.17842,0.00387,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.179186,0.00387,BJD-TDB,66.2,,,paper measured as a set
+Kepler-364 b,1,2014ApJ...784...45R,2454968.95058,0.01321,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.951346,0.01321,BJD-TDB,66.2,,,paper measured as a set
+Kepler-265 e,1,2014ApJ...784...45R,2454958.89695,0.01335,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454958.897716,0.01335,BJD-TDB,66.2,,,paper measured as a set
+Kepler-226 c,1,2014ApJ...784...45R,2455004.80599,0.00148,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.806756,0.00148,BJD-TDB,66.2,,,paper measured as a set
+Kepler-142 d,1,2014ApJ...784...45R,2454981.69926,0.00831,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454981.700026,0.00831,BJD-TDB,66.2,,,paper measured as a set
+Kepler-321 b,1,2014ApJ...784...45R,2454965.69543,0.00128,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.696196,0.00128,BJD-TDB,66.2,,,paper measured as a set
+Kepler-392 b,1,2014ApJ...784...45R,2454969.30141,0.00756,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.302176,0.00756,BJD-TDB,66.2,,,paper measured as a set
+Kepler-204 b,1,2014ApJ...784...45R,2455007.98593,0.00213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.986696,0.00213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-116 b,1,2014ApJ...784...45R,2454970.15762,0.00092,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.158386,0.00092,BJD-TDB,66.2,,,paper measured as a set
+Kepler-317 b,1,2014ApJ...784...45R,2454968.61931,0.00303,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.620076,0.00303,BJD-TDB,66.2,,,paper measured as a set
+Kepler-331 d,1,2014ApJ...784...45R,2454975.26823,0.00375,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.268996,0.00375,BJD-TDB,66.2,,,paper measured as a set
+Kepler-301 d,1,2014ApJ...784...45R,2454977.61227,0.00347,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.613036,0.00347,BJD-TDB,66.2,,,paper measured as a set
+Kepler-261 b,1,2014ApJ...784...45R,2455101.02361,0.00075,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455101.024376,0.00075,BJD-TDB,66.2,,,paper measured as a set
+Kepler-249 b,1,2014ApJ...784...45R,2454967.371,0.00173,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.371766,0.00173,BJD-TDB,66.2,,,paper measured as a set
+Kepler-215 b,1,2014ApJ...784...45R,2455004.96719,0.0025,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.967956,0.0025,BJD-TDB,66.2,,,paper measured as a set
+Kepler-239 c,1,2014ApJ...784...45R,2454965.28814,0.00575,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.288906,0.00575,BJD-TDB,66.2,,,paper measured as a set
+Kepler-287 c,1,2014ApJ...784...45R,2455005.463,0.00325,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.463766,0.00325,BJD-TDB,66.2,,,paper measured as a set
+Kepler-332 c,1,2014ApJ...784...45R,2454977.23834,0.00423,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.239106,0.00423,BJD-TDB,66.2,,,paper measured as a set
+Kepler-172 d,1,2014ApJ...784...45R,2454969.23672,0.00355,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.237486,0.00355,BJD-TDB,66.2,,,paper measured as a set
+Kepler-240 c,1,2014ApJ...784...45R,2455007.66155,0.00184,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.662316,0.00184,BJD-TDB,66.2,,,paper measured as a set
+Kepler-193 c,1,2014ApJ...784...45R,2454974.32288,0.004,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.323646,0.004,BJD-TDB,66.2,,,paper measured as a set
+Kepler-221 b,1,2014ApJ...784...45R,2454965.72929,0.00084,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.730056,0.00084,BJD-TDB,66.2,,,paper measured as a set
+Kepler-184 d,1,2014ApJ...784...45R,2455031.3679,0.00309,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455031.368666,0.00309,BJD-TDB,66.2,,,paper measured as a set
+Kepler-130 d,1,2014ApJ...784...45R,2455034.15805,0.00467,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455034.158816,0.00467,BJD-TDB,66.2,,,paper measured as a set
+Kepler-142 b,1,2014ApJ...784...45R,2455003.49468,0.00078,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.495446,0.00078,BJD-TDB,66.2,,,paper measured as a set
+Kepler-389 b,1,2014ApJ...784...45R,2454965.94408,0.00642,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.944846,0.00642,BJD-TDB,66.2,,,paper measured as a set
+Kepler-375 b,1,2014ApJ...784...45R,2454975.10445,0.00691,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.105216,0.00691,BJD-TDB,66.2,,,paper measured as a set
+Kepler-315 b,1,2014ApJ...784...45R,2455020.73232,0.00518,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455020.733086,0.00518,BJD-TDB,66.2,,,paper measured as a set
+Kepler-197 b,1,2014ApJ...784...45R,2455004.47282,0.00221,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.473586,0.00221,BJD-TDB,66.2,,,paper measured as a set
+Kepler-362 c,1,2014ApJ...784...45R,2454967.35783,0.00452,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.358596,0.00452,BJD-TDB,66.2,,,paper measured as a set
+Kepler-336 c,1,2014ApJ...784...45R,2454969.58177,0.00196,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.582536,0.00196,BJD-TDB,66.2,,,paper measured as a set
+Kepler-350 b,1,2014ApJ...784...45R,2454973.63108,0.00699,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.631846,0.00699,BJD-TDB,66.2,,,paper measured as a set
+Kepler-153 b,1,2014ApJ...784...45R,2455011.71046,0.00116,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.711226,0.00116,BJD-TDB,66.2,,,paper measured as a set
+Kepler-205 c,1,2014ApJ...784...45R,2455005.6562,0.00113,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.656966,0.00113,BJD-TDB,66.2,,,paper measured as a set
+Kepler-365 c,1,2014ApJ...784...45R,2454979.90524,0.0077,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.906006,0.0077,BJD-TDB,66.2,,,paper measured as a set
+Kepler-150 b,1,2014ApJ...784...45R,2454965.36794,0.00416,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.368706,0.00416,BJD-TDB,66.2,,,paper measured as a set
+Kepler-84 f,1,2014ApJ...784...45R,2454993.29097,0.01186,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454993.291736,0.01186,BJD-TDB,66.2,,,paper measured as a set
+Kepler-306 d,1,2014ApJ...784...45R,2455193.50885,0.00396,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455193.509616,0.00396,BJD-TDB,66.2,,,paper measured as a set
+Kepler-104 d,1,2014ApJ...784...45R,2455104.08611,0.00164,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455104.086876,0.00164,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-111 b,1,2014ApJ...784...45R,2454974.35574,0.00106,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454974.356506,0.00106,BJD-TDB,66.2,,,timed: 71 ± 17 s
+Kepler-403 b,1,2014ApJ...784...45R,2454967.45161,0.00453,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.452376,0.00453,BJD-TDB,66.2,,,paper measured as a set
+Kepler-335 b,1,2014ApJ...784...45R,2454965.60635,0.00278,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.607116,0.00278,BJD-TDB,66.2,,,paper measured as a set
+Kepler-356 c,1,2014ApJ...784...45R,2454966.3931,0.00407,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.393866,0.00407,BJD-TDB,66.2,,,paper measured as a set
+Kepler-344 c,1,2014ApJ...784...45R,2455048.44167,0.00546,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455048.442436,0.00546,BJD-TDB,66.2,,,paper measured as a set
+Kepler-306 c,1,2014ApJ...784...45R,2455188.01328,0.00219,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455188.014046,0.00219,BJD-TDB,66.2,,,paper measured as a set
+Kepler-180 c,1,2014ApJ...784...45R,2455011.68703,0.00288,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.687796,0.00288,BJD-TDB,66.2,,,paper measured as a set
+Kepler-121 b,1,2014ApJ...784...45R,2454967.47787,0.00047,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.478636,0.00047,BJD-TDB,66.2,,,paper measured as a set
+Kepler-143 c,1,2014ApJ...784...45R,2455024.80613,0.00333,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455024.806896,0.00333,BJD-TDB,66.2,,,paper measured as a set
+Kepler-58 d,1,2014ApJ...784...45R,2454965.71799,0.00903,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.718756,0.00903,BJD-TDB,66.2,,,paper measured as a set
+Kepler-353 b,1,2014ApJ...784...45R,2454969.78197,0.00569,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.782736,0.00569,BJD-TDB,66.2,,,paper measured as a set
+Kepler-49 d,1,2014ApJ...784...45R,2455005.12932,0.00066,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455005.130086,0.00066,BJD-TDB,66.2,,,timed: 64 ± 15 s
+Kepler-402 d,1,2014ApJ...784...45R,2454970.49095,0.00423,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.491716,0.00423,BJD-TDB,66.2,,,paper measured as a set
+Kepler-308 c,1,2014ApJ...784...45R,2454972.08277,0.00623,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.083536,0.00623,BJD-TDB,66.2,,,paper measured as a set
+Kepler-140 c,1,2014ApJ...784...45R,2455022.60562,0.00874,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455022.606386,0.00874,BJD-TDB,66.2,,,paper measured as a set
+Kepler-293 c,1,2014ApJ...784...45R,2455005.36515,0.00521,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.365916,0.00521,BJD-TDB,66.2,,,paper measured as a set
+Kepler-256 e,1,2014ApJ...784...45R,2454964.55493,0.00381,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.555696,0.00381,BJD-TDB,66.2,,,paper measured as a set
+Kepler-330 b,1,2014ApJ...784...45R,2454986.98309,0.0066,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.983856,0.0066,BJD-TDB,66.2,,,paper measured as a set
+Kepler-172 c,1,2014ApJ...784...45R,2455008.47434,0.00188,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.475106,0.00188,BJD-TDB,66.2,,,paper measured as a set
+Kepler-395 c,1,2014ApJ...784...45R,2454977.22265,0.00909,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.223416,0.00909,BJD-TDB,66.2,,,paper measured as a set
+Kepler-378 c,1,2014ApJ...784...45R,2454991.82172,0.00444,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454991.822486,0.00444,BJD-TDB,66.2,,,paper measured as a set
+Kepler-245 c,1,2014ApJ...784...45R,2454970.26441,0.00256,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.265176,0.00256,BJD-TDB,66.2,,,timed: 69 ± 16 s
+Kepler-265 c,1,2014ApJ...784...45R,2454976.33642,0.00479,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.337186,0.00479,BJD-TDB,66.2,,,paper measured as a set
+Kepler-175 c,1,2014ApJ...784...45R,2454967.4229,0.00426,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.423666,0.00426,BJD-TDB,66.2,,,paper measured as a set
+Kepler-192 c,1,2014ApJ...784...45R,2455003.3746,0.00218,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.375366,0.00218,BJD-TDB,66.2,,,paper measured as a set
+Kepler-125 c,1,2014ApJ...784...45R,2454965.96118,0.00468,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.961946,0.00468,BJD-TDB,66.2,,,paper measured as a set
+Kepler-281 b,1,2014ApJ...784...45R,2454969.51691,0.00588,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.517676,0.00588,BJD-TDB,66.2,,,paper measured as a set
+Kepler-299 d,1,2014ApJ...784...45R,2454977.58557,0.00804,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.586336,0.00804,BJD-TDB,66.2,,,paper measured as a set
+Kepler-376 b,1,2014ApJ...784...45R,2454968.40794,0.00788,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.408706,0.00788,BJD-TDB,66.2,,,paper measured as a set
+Kepler-142 c,1,2014ApJ...784...45R,2455003.33543,0.0006,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.336196,0.0006,BJD-TDB,66.2,,,paper measured as a set
+Kepler-187 c,1,2014ApJ...784...45R,2455012.77393,0.00237,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.774696,0.00237,BJD-TDB,66.2,,,paper measured as a set
+Kepler-294 b,1,2014ApJ...784...45R,2455013.27593,0.00355,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455013.276696,0.00355,BJD-TDB,66.2,,,paper measured as a set
+Kepler-227 b,1,2014ApJ...784...45R,2455003.53899,0.0024,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.539756,0.0024,BJD-TDB,66.2,,,paper measured as a set
+Kepler-82 d,1,2014ApJ...784...45R,2454968.08186,0.00132,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454968.082626,0.00132,BJD-TDB,66.2,,,timed: 58 ± 8 s
+Kepler-141 b,1,2014ApJ...784...45R,2454965.63058,0.00374,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.631346,0.00374,BJD-TDB,66.2,,,paper measured as a set
+Kepler-358 b,1,2014ApJ...784...45R,2454974.36327,0.00332,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.364036,0.00332,BJD-TDB,66.2,,,paper measured as a set
+Kepler-265 d,1,2014ApJ...784...45R,2454999.27537,0.0098,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454999.276136,0.0098,BJD-TDB,66.2,,,paper measured as a set
+Kepler-370 b,1,2014ApJ...784...45R,2454968.09728,0.00564,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.098046,0.00564,BJD-TDB,66.2,,,paper measured as a set
+Kepler-256 b,1,2014ApJ...784...45R,2454965.06776,0.00339,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.068526,0.00339,BJD-TDB,66.2,,,paper measured as a set
+Kepler-118 c,1,2014ApJ...784...45R,2454974.2084,0.00041,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454974.209166,0.00041,BJD-TDB,66.2,,,timed: 84 ± 13 s
+Kepler-397 c,1,2014ApJ...784...45R,2455066.69038,0.00246,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455066.691146,0.00246,BJD-TDB,66.2,,,paper measured as a set
+Kepler-299 c,1,2014ApJ...784...45R,2454971.40955,0.00356,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.410316,0.00356,BJD-TDB,66.2,,,paper measured as a set
+Kepler-234 c,1,2014ApJ...784...45R,2455005.81664,0.00178,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.817406,0.00178,BJD-TDB,66.2,,,paper measured as a set
+Kepler-230 c,1,2014ApJ...784...45R,2455026.83073,0.00941,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455026.831496,0.00941,BJD-TDB,66.2,,,paper measured as a set
+Kepler-168 b,1,2014ApJ...784...45R,2454967.56055,0.00371,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.561316,0.00371,BJD-TDB,66.2,,,paper measured as a set
+Kepler-334 c,1,2014ApJ...784...45R,2454966.9579,0.00256,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.958666,0.00256,BJD-TDB,66.2,,,paper measured as a set
+Kepler-197 d,1,2014ApJ...784...45R,2455012.46886,0.00328,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.469626,0.00328,BJD-TDB,66.2,,,paper measured as a set
+Kepler-356 b,1,2014ApJ...784...45R,2454965.77463,0.00268,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.775396,0.00268,BJD-TDB,66.2,,,paper measured as a set
+Kepler-173 c,1,2014ApJ...784...45R,2455003.5034,0.00116,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.504166,0.00116,BJD-TDB,66.2,,,paper measured as a set
+Kepler-203 c,1,2014ApJ...784...45R,2455005.23697,0.00091,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.237736,0.00091,BJD-TDB,66.2,,,paper measured as a set
+Kepler-387 c,1,2014ApJ...784...45R,2454975.2121,0.01677,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.212866,0.01677,BJD-TDB,66.2,,,paper measured as a set
+Kepler-171 d,1,2014ApJ...784...45R,2455001.11922,0.01042,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455001.119986,0.01042,BJD-TDB,66.2,,,paper measured as a set
+Kepler-53 d,1,2014ApJ...784...45R,2454971.7852,0.0043,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.785966,0.0043,BJD-TDB,66.2,,,paper measured as a set
+Kepler-274 b,1,2014ApJ...784...45R,2454973.49696,0.0072,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.497726,0.0072,BJD-TDB,66.2,,,paper measured as a set
+Kepler-372 b,1,2014ApJ...784...45R,2454967.68069,0.01274,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.681456,0.01274,BJD-TDB,66.2,,,paper measured as a set
+Kepler-124 b,1,2014ApJ...784...45R,2454964.57549,0.00362,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.576256,0.00362,BJD-TDB,66.2,,,paper measured as a set
+Kepler-393 c,1,2014ApJ...784...45R,2454973.4124,0.00736,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.413166,0.00736,BJD-TDB,66.2,,,paper measured as a set
+Kepler-140 b,1,2014ApJ...784...45R,2455005.66151,0.00133,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.662276,0.00133,BJD-TDB,66.2,,,paper measured as a set
+Kepler-382 b,1,2014ApJ...784...45R,2454969.36774,0.00573,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.368506,0.00573,BJD-TDB,66.2,,,paper measured as a set
+Kepler-226 b,1,2014ApJ...784...45R,2454969.09337,0.00284,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.094136,0.00284,BJD-TDB,66.2,,,paper measured as a set
+Kepler-161 c,1,2014ApJ...784...45R,2454968.37914,0.00092,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.379906,0.00092,BJD-TDB,66.2,,,paper measured as a set
+Kepler-224 e,1,2014ApJ...784...45R,2454974.62463,0.00283,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.625396,0.00283,BJD-TDB,66.2,,,paper measured as a set
+Kepler-385 c,1,2014ApJ...784...45R,2454977.45741,0.0109,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.458176,0.0109,BJD-TDB,66.2,,,paper measured as a set
+Kepler-272 d,1,2014ApJ...784...45R,2454969.98503,0.00372,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.985796,0.00372,BJD-TDB,66.2,,,paper measured as a set
+Kepler-202 c,1,2014ApJ...784...45R,2455013.79623,0.0014,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455013.796996,0.0014,BJD-TDB,66.2,,,paper measured as a set
+Kepler-159 b,1,2014ApJ...784...45R,2455011.44948,0.00119,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.450246,0.00119,BJD-TDB,66.2,,,paper measured as a set
+Kepler-235 e,1,2014ApJ...784...45R,2454998.23932,0.00501,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454998.240086,0.00501,BJD-TDB,66.2,,,paper measured as a set
+Kepler-238 c,1,2014ApJ...784...45R,2454967.82322,0.00446,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.823986,0.00446,BJD-TDB,66.2,,,paper measured as a set
+Kepler-351 b,1,2014ApJ...784...45R,2455033.20033,0.00698,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455033.201096,0.00698,BJD-TDB,66.2,,,paper measured as a set
+Kepler-158 b,1,2014ApJ...784...45R,2455007.75561,0.00193,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.756376,0.00193,BJD-TDB,66.2,,,paper measured as a set
+Kepler-361 b,1,2014ApJ...784...45R,2454971.01734,0.00464,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.018106,0.00464,BJD-TDB,66.2,,,paper measured as a set
+Kepler-209 c,1,2014ApJ...784...45R,2454986.83986,0.00145,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.840626,0.00145,BJD-TDB,66.2,,,paper measured as a set
+Kepler-46 d,1,2014ApJ...784...45R,2454971.05891,0.00192,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454971.059676,0.00192,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-212 b,1,2014ApJ...784...45R,2454972.64774,0.01064,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.648506,0.01064,BJD-TDB,66.2,,,paper measured as a set
+Kepler-382 c,1,2014ApJ...784...45R,2454970.53267,0.00493,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.533436,0.00493,BJD-TDB,66.2,,,paper measured as a set
+Kepler-246 c,1,2014ApJ...784...45R,2454970.18172,0.00415,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.182486,0.00415,BJD-TDB,66.2,,,paper measured as a set
+Kepler-389 c,1,2014ApJ...784...45R,2454976.86026,0.01341,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.861026,0.01341,BJD-TDB,66.2,,,paper measured as a set
+Kepler-157 b,1,2014ApJ...784...45R,2454967.5302,0.00205,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.530966,0.00205,BJD-TDB,66.2,,,paper measured as a set
+Kepler-197 e,1,2014ApJ...784...45R,2454987.41342,0.00934,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454987.414186,0.00934,BJD-TDB,66.2,,,paper measured as a set
+Kepler-81 d,1,2014ApJ...784...45R,2454965.07963,0.00533,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.080396,0.00533,BJD-TDB,66.2,,,paper measured as a set
+Kepler-285 b,1,2014ApJ...784...45R,2454967.56281,0.00251,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.563576,0.00251,BJD-TDB,66.2,,,paper measured as a set
+Kepler-367 c,1,2014ApJ...784...45R,2455004.18362,0.00434,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.184386,0.00434,BJD-TDB,66.2,,,paper measured as a set
+Kepler-208 c,1,2014ApJ...784...45R,2454965.77383,0.00486,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.774596,0.00486,BJD-TDB,66.2,,,paper measured as a set
+Kepler-333 b,1,2014ApJ...784...45R,2454970.26142,0.00226,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.262186,0.00226,BJD-TDB,66.2,,,paper measured as a set
+Kepler-110 c,1,2014ApJ...784...45R,2454975.82056,0.00177,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.821326,0.00177,BJD-TDB,66.2,,,paper measured as a set
+Kepler-292 c,1,2014ApJ...784...45R,2455002.79198,0.00513,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.792746,0.00513,BJD-TDB,66.2,,,paper measured as a set
+Kepler-207 b,1,2014ApJ...784...45R,2454966.57041,0.00226,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.571176,0.00226,BJD-TDB,66.2,,,paper measured as a set
+Kepler-373 c,1,2014ApJ...784...45R,2454976.74868,0.00671,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.749446,0.00671,BJD-TDB,66.2,,,paper measured as a set
+Kepler-155 c,1,2014ApJ...784...45R,2455016.51681,0.00237,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455016.517576,0.00237,BJD-TDB,66.2,,,paper measured as a set
+Kepler-249 c,1,2014ApJ...784...45R,2455007.32459,0.0014,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.325356,0.0014,BJD-TDB,66.2,,,paper measured as a set
+Kepler-224 b,1,2014ApJ...784...45R,2454968.67544,0.0025,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.676206,0.0025,BJD-TDB,66.2,,,paper measured as a set
+Kepler-174 c,1,2014ApJ...784...45R,2455043.75908,0.00312,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455043.759846,0.00312,BJD-TDB,66.2,,,paper measured as a set
+Kepler-355 b,1,2014ApJ...784...45R,2455195.3382,0.01661,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455195.338966,0.01661,BJD-TDB,66.2,,,paper measured as a set
+Kepler-229 d,1,2014ApJ...784...45R,2454998.02365,0.00316,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454998.024416,0.00316,BJD-TDB,66.2,,,paper measured as a set
+Kepler-301 b,1,2014ApJ...784...45R,2454968.0101,0.00232,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.010866,0.00232,BJD-TDB,66.2,,,paper measured as a set
+Kepler-219 d,1,2014ApJ...784...45R,2454974.98257,0.00387,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.983336,0.00387,BJD-TDB,66.2,,,paper measured as a set
+Kepler-377 b,1,2014ApJ...784...45R,2454970.00758,0.01348,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.008346,0.01348,BJD-TDB,66.2,,,paper measured as a set
+Kepler-300 b,1,2014ApJ...784...45R,2454966.27803,0.00225,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.278796,0.00225,BJD-TDB,66.2,,,paper measured as a set
+Kepler-331 c,1,2014ApJ...784...45R,2454969.00798,0.00216,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.008746,0.00216,BJD-TDB,66.2,,,paper measured as a set
+Kepler-178 b,1,2014ApJ...784...45R,2455009.68127,0.00124,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.682036,0.00124,BJD-TDB,66.2,,,paper measured as a set
+Kepler-248 c,1,2014ApJ...784...45R,2455008.56901,0.00079,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.569776,0.00079,BJD-TDB,66.2,,,paper measured as a set
+Kepler-224 d,1,2014ApJ...784...45R,2454967.31602,0.00182,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.316786,0.00182,BJD-TDB,66.2,,,paper measured as a set
+Kepler-104 c,1,2014ApJ...784...45R,2454965.71597,0.00134,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.716736,0.00134,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-288 b,1,2014ApJ...784...45R,2455187.06412,0.00575,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455187.064886,0.00575,BJD-TDB,66.2,,,paper measured as a set
+Kepler-293 b,1,2014ApJ...784...45R,2454997.78133,0.00245,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454997.782096,0.00245,BJD-TDB,66.2,,,paper measured as a set
+Kepler-267 b,1,2014ApJ...784...45R,2454967.86887,0.00112,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.869636,0.00112,BJD-TDB,66.2,,,paper measured as a set
+Kepler-254 b,1,2014ApJ...784...45R,2455006.01039,0.00101,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.011156,0.00101,BJD-TDB,66.2,,,paper measured as a set
+Kepler-193 b,1,2014ApJ...784...45R,2455007.55117,0.00257,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.551936,0.00257,BJD-TDB,66.2,,,paper measured as a set
+Kepler-339 d,1,2014ApJ...784...45R,2454969.34663,0.0045,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.347396,0.0045,BJD-TDB,66.2,,,paper measured as a set
+Kepler-116 c,1,2014ApJ...784...45R,2454977.43294,0.00263,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.433706,0.00263,BJD-TDB,66.2,,,paper measured as a set
+Kepler-215 d,1,2014ApJ...784...45R,2455005.93309,0.00154,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.933856,0.00154,BJD-TDB,66.2,,,paper measured as a set
+Kepler-114 b,1,2014ApJ...784...45R,2454978.3632,0.0014,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454978.363966,0.0014,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-342 c,1,2014ApJ...784...45R,2454974.99866,0.00377,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.999426,0.00377,BJD-TDB,66.2,,,paper measured as a set
+Kepler-164 b,1,2014ApJ...784...45R,2454965.65465,0.00338,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.655416,0.00338,BJD-TDB,66.2,,,paper measured as a set
+Kepler-121 c,1,2014ApJ...784...45R,2454980.03476,0.00265,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.035526,0.00265,BJD-TDB,66.2,,,paper measured as a set
+Kepler-285 c,1,2014ApJ...784...45R,2454969.63351,0.00507,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.634276,0.00507,BJD-TDB,66.2,,,paper measured as a set
+Kepler-342 d,1,2014ApJ...784...45R,2454969.46152,0.00597,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.462286,0.00597,BJD-TDB,66.2,,,paper measured as a set
+Kepler-154 c,1,2014ApJ...784...45R,2455012.09423,0.00385,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.094996,0.00385,BJD-TDB,66.2,,,paper measured as a set
+Kepler-196 b,1,2014ApJ...784...45R,2455006.21817,0.0019,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.218936,0.0019,BJD-TDB,66.2,,,paper measured as a set
+Kepler-220 e,1,2014ApJ...784...45R,2454999.56251,0.00248,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454999.563276,0.00248,BJD-TDB,66.2,,,paper measured as a set
+Kepler-162 b,1,2014ApJ...784...45R,2454967.11914,0.00403,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.119906,0.00403,BJD-TDB,66.2,,,paper measured as a set
+Kepler-206 c,1,2014ApJ...784...45R,2455003.22781,0.00307,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.228576,0.00307,BJD-TDB,66.2,,,paper measured as a set
+Kepler-149 d,1,2014ApJ...784...45R,2455084.28348,0.00324,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455084.284246,0.00324,BJD-TDB,66.2,,,paper measured as a set
+Kepler-324 c,1,2014ApJ...784...45R,2455016.00049,0.00291,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455016.001256,0.00291,BJD-TDB,66.2,,,paper measured as a set
+Kepler-201 b,1,2014ApJ...784...45R,2455025.09705,0.00169,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455025.097816,0.00169,BJD-TDB,66.2,,,paper measured as a set
+Kepler-273 b,1,2014ApJ...784...45R,2454968.71482,0.00188,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.715586,0.00188,BJD-TDB,66.2,,,paper measured as a set
+Kepler-308 b,1,2014ApJ...784...45R,2455015.45617,0.00558,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455015.456936,0.00558,BJD-TDB,66.2,,,paper measured as a set
+Kepler-283 c,1,2014ApJ...784...45R,2455006.31145,0.0073,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.312216,0.0073,BJD-TDB,66.2,,,paper measured as a set
+Kepler-185 c,1,2014ApJ...784...45R,2455018.43642,0.00293,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455018.437186,0.00293,BJD-TDB,66.2,,,paper measured as a set
+Kepler-169 c,1,2014ApJ...784...45R,2454967.71616,0.00275,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.716926,0.00275,BJD-TDB,66.2,,,paper measured as a set
+Kepler-179 c,1,2014ApJ...784...45R,2455007.02343,0.00136,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.024196,0.00136,BJD-TDB,66.2,,,paper measured as a set
+Kepler-123 b,1,2014ApJ...784...45R,2454968.09113,0.00193,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.091896,0.00193,BJD-TDB,66.2,,,paper measured as a set
+Kepler-309 c,1,2014ApJ...784...45R,2454971.68392,0.00345,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.684686,0.00345,BJD-TDB,66.2,,,paper measured as a set
+Kepler-253 c,1,2014ApJ...784...45R,2455008.33982,0.00164,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.340586,0.00164,BJD-TDB,66.2,,,paper measured as a set
+Kepler-85 d,1,2014ApJ...784...45R,2454968.53773,0.0095,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.538496,0.0095,BJD-TDB,66.2,,,paper measured as a set
+Kepler-402 b,1,2014ApJ...784...45R,2454966.76902,0.0031,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.769786,0.0031,BJD-TDB,66.2,,,paper measured as a set
+Kepler-333 c,1,2014ApJ...784...45R,2454967.42547,0.00501,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.426236,0.00501,BJD-TDB,66.2,,,paper measured as a set
+Kepler-200 b,1,2014ApJ...784...45R,2455004.62998,0.00234,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.630746,0.00234,BJD-TDB,66.2,,,paper measured as a set
+Kepler-311 b,1,2014ApJ...784...45R,2454971.7174,0.00374,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.718166,0.00374,BJD-TDB,66.2,,,paper measured as a set
+Kepler-146 b,1,2014ApJ...784...45R,2455006.90272,0.0015,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.903486,0.0015,BJD-TDB,66.2,,,paper measured as a set
+Kepler-230 b,1,2014ApJ...784...45R,2455027.13742,0.00198,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455027.138186,0.00198,BJD-TDB,66.2,,,paper measured as a set
+Kepler-84 e,1,2014ApJ...784...45R,2454978.1254,0.00408,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.126166,0.00408,BJD-TDB,66.2,,,paper measured as a set
+Kepler-184 b,1,2014ApJ...784...45R,2455002.93154,0.0012,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.932306,0.0012,BJD-TDB,66.2,,,paper measured as a set
+Kepler-256 c,1,2014ApJ...784...45R,2455003.53221,0.00252,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.532976,0.00252,BJD-TDB,66.2,,,paper measured as a set
+Kepler-319 b,1,2014ApJ...784...45R,2454968.23073,0.00134,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454968.231496,0.00134,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-261 c,1,2014ApJ...784...45R,2454968.87408,0.00159,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.874846,0.00159,BJD-TDB,66.2,,,paper measured as a set
+Kepler-341 d,1,2014ApJ...784...45R,2454976.86829,0.0071,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454976.869056,0.0071,BJD-TDB,66.2,,,paper measured as a set
+Kepler-135 b,1,2014ApJ...784...45R,2455004.71611,0.00144,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.716876,0.00144,BJD-TDB,66.2,,,paper measured as a set
+Kepler-384 b,1,2014ApJ...784...45R,2454973.4199,0.00748,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.420666,0.00748,BJD-TDB,66.2,,,paper measured as a set
+Kepler-147 c,1,2014ApJ...784...45R,2455004.33383,0.0072,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.334596,0.0072,BJD-TDB,66.2,,,paper measured as a set
+Kepler-326 d,1,2014ApJ...784...45R,2454969.61605,0.00219,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.616816,0.00219,BJD-TDB,66.2,,,paper measured as a set
+Kepler-298 d,1,2014ApJ...784...45R,2455017.24735,0.0049,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455017.248116,0.0049,BJD-TDB,66.2,,,paper measured as a set
+Kepler-137 c,1,2014ApJ...784...45R,2455010.63394,0.00105,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455010.634706,0.00105,BJD-TDB,66.2,,,paper measured as a set
+Kepler-373 b,1,2014ApJ...784...45R,2454965.76048,0.00318,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.761246,0.00318,BJD-TDB,66.2,,,paper measured as a set
+Kepler-292 e,1,2014ApJ...784...45R,2455011.9664,0.00523,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.967166,0.00523,BJD-TDB,66.2,,,paper measured as a set
+Kepler-226 d,1,2014ApJ...784...45R,2454965.80333,0.00751,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.804096,0.00751,BJD-TDB,66.2,,,paper measured as a set
+Kepler-312 c,1,2014ApJ...784...45R,2454980.1036,0.00191,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.104366,0.00191,BJD-TDB,66.2,,,paper measured as a set
+Kepler-320 c,1,2014ApJ...784...45R,2454971.2182,0.00801,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.218966,0.00801,BJD-TDB,66.2,,,paper measured as a set
+Kepler-379 b,1,2014ApJ...784...45R,2455040.5759,0.00529,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455040.576666,0.00529,BJD-TDB,66.2,,,paper measured as a set
+Kepler-317 c,1,2014ApJ...784...45R,2454966.7098,0.00707,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.710566,0.00707,BJD-TDB,66.2,,,paper measured as a set
+Kepler-319 c,1,2014ApJ...784...45R,2454970.54285,0.00061,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.543616,0.00061,BJD-TDB,66.2,,,planets of this star timed together
+Kepler-244 c,1,2014ApJ...784...45R,2455019.57903,0.00229,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455019.579796,0.00229,BJD-TDB,66.2,,,paper measured as a set
+Kepler-348 c,1,2014ApJ...784...45R,2454968.35658,0.00636,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.357346,0.00636,BJD-TDB,66.2,,,paper measured as a set
+Kepler-360 b,1,2014ApJ...784...45R,2454964.75603,0.00213,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.756796,0.00213,BJD-TDB,66.2,,,paper measured as a set
+Kepler-143 b,1,2014ApJ...784...45R,2454975.63677,0.00321,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.637536,0.00321,BJD-TDB,66.2,,,paper measured as a set
+Kepler-144 b,1,2014ApJ...784...45R,2455007.42565,0.00193,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.426416,0.00193,BJD-TDB,66.2,,,paper measured as a set
+Kepler-166 c,1,2014ApJ...784...45R,2455016.22653,0.00208,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455016.227296,0.00208,BJD-TDB,66.2,,,paper measured as a set
+Kepler-179 b,1,2014ApJ...784...45R,2455004.09382,0.00156,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.094586,0.00156,BJD-TDB,66.2,,,paper measured as a set
+Kepler-401 c,1,2014ApJ...784...45R,2455003.06041,0.00897,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.061176,0.00897,BJD-TDB,66.2,,,paper measured as a set
+Kepler-262 c,1,2014ApJ...784...45R,2454977.31467,0.00506,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.315436,0.00506,BJD-TDB,66.2,,,paper measured as a set
+Kepler-251 e,1,2014ApJ...784...45R,2455031.69312,0.00519,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455031.693886,0.00519,BJD-TDB,66.2,,,paper measured as a set
+Kepler-218 c,1,2014ApJ...784...45R,2455007.82235,0.00218,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.823116,0.00218,BJD-TDB,66.2,,,paper measured as a set
+Kepler-250 c,1,2014ApJ...784...45R,2455007.13628,0.00167,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.137046,0.00167,BJD-TDB,66.2,,,paper measured as a set
+Kepler-252 b,1,2014ApJ...784...45R,2454970.43483,0.00271,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.435596,0.00271,BJD-TDB,66.2,,,paper measured as a set
+Kepler-233 b,1,2014ApJ...784...45R,2455007.16212,0.0016,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.162886,0.0016,BJD-TDB,66.2,,,paper measured as a set
+Kepler-381 b,1,2014ApJ...784...45R,2454967.74616,0.00277,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.746926,0.00277,BJD-TDB,66.2,,,paper measured as a set
+Kepler-163 b,1,2014ApJ...784...45R,2454965.3043,0.00674,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.305066,0.00674,BJD-TDB,66.2,,,paper measured as a set
+Kepler-171 b,1,2014ApJ...784...45R,2455002.71415,0.00098,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455002.714916,0.00098,BJD-TDB,66.2,,,paper measured as a set
+Kepler-281 c,1,2014ApJ...784...45R,2454993.40092,0.00175,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454993.401686,0.00175,BJD-TDB,66.2,,,paper measured as a set
+Kepler-221 c,1,2014ApJ...784...45R,2455007.04865,0.00037,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.049416,0.00037,BJD-TDB,66.2,,,paper measured as a set
+Kepler-134 b,1,2014ApJ...784...45R,2455004.87608,0.00077,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.876846,0.00077,BJD-TDB,66.2,,,paper measured as a set
+Kepler-181 c,1,2014ApJ...784...45R,2455006.43717,0.00102,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.437936,0.00102,BJD-TDB,66.2,,,paper measured as a set
+Kepler-149 c,1,2014ApJ...784...45R,2455019.32665,0.01752,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455019.327416,0.01752,BJD-TDB,66.2,,,paper measured as a set
+Kepler-150 c,1,2014ApJ...784...45R,2455006.07123,0.0007,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.071996,0.0007,BJD-TDB,66.2,,,paper measured as a set
+Kepler-150 e,1,2014ApJ...784...45R,2454986.01043,0.00373,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.011196,0.00373,BJD-TDB,66.2,,,paper measured as a set
+Kepler-345 b,1,2014ApJ...784...45R,2454970.81508,0.00409,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.815846,0.00409,BJD-TDB,66.2,,,paper measured as a set
+Kepler-264 b,1,2014ApJ...784...45R,2454988.71209,0.0079,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454988.712856,0.0079,BJD-TDB,66.2,,,paper measured as a set
+Kepler-108 c,1,2014ApJ...784...45R,2455145.67323,0.00255,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455145.673996,0.00255,BJD-TDB,66.2,,,paper measured as a set
+Kepler-26 d,1,2014ApJ...784...45R,2454969.25903,0.00253,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.259796,0.00253,BJD-TDB,66.2,,,paper measured as a set
+Kepler-26 e,1,2014ApJ...784...45R,2454969.74318,0.00224,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.743946,0.00224,BJD-TDB,66.2,,,paper measured as a set
+Kepler-400 c,1,2014ApJ...784...45R,2454971.96655,0.00419,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.967316,0.00419,BJD-TDB,66.2,,,paper measured as a set
+Kepler-383 c,1,2014ApJ...784...45R,2454973.07568,0.0071,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.076446,0.0071,BJD-TDB,66.2,,,paper measured as a set
+Kepler-383 b,1,2014ApJ...784...45R,2454977.31985,0.00557,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454977.320616,0.00557,BJD-TDB,66.2,,,paper measured as a set
+Kepler-108 b,1,2014ApJ...784...45R,2454974.91123,0.00066,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454974.911996,0.00066,BJD-TDB,66.2,,,paper measured as a set
+Kepler-400 b,1,2014ApJ...784...45R,2454966.53848,0.00239,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.539246,0.00239,BJD-TDB,66.2,,,paper measured as a set
+Kepler-406 b,1,2014ApJS..210...20M,2455003.4568,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.457566,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-131 b,1,2014ApJS..210...20M,2455003.59795,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.598716,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-100 d,1,2014ApJS..210...20M,2454986.98031,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.981076,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-48 c,1,2014ApJS..210...20M,2454958.33925,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454958.340016,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-106 b,1,2014ApJS..210...20M,2454968.64035,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.641116,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-106 e,1,2014ApJS..210...20M,2454984.9336,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454984.934366,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-98 b,1,2014ApJS..210...20M,2455003.54328,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.544046,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-99 b,1,2014ApJS..210...20M,2455004.83893,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.839696,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-48 b,1,2014ApJS..210...20M,2454957.06113,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454957.061896,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-100 c,1,2014ApJS..210...20M,2454955.94713,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454955.947896,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-113 b,1,2014ApJS..210...20M,2454961.5463,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454961.547066,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-408 b,1,2014ApJS..210...20M,2454965.67928,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.680046,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-131 c,1,2014ApJS..210...20M,2454987.42342,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454987.424186,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-95 b,1,2014ApJS..210...20M,2454964.96841,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454964.969176,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-406 c,1,2014ApJS..210...20M,2454965.37438,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.375146,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-113 c,1,2014ApJS..210...20M,2454972.71374,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.714506,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-96 b,1,2014ApJS..210...20M,2455004.01897,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.019736,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-97 b,1,2014ApJS..210...20M,2455004.84121,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.841976,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-106 c,1,2014ApJS..210...20M,2454969.27837,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.279136,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-106 d,1,2014ApJS..210...20M,2454980.53263,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.533396,,BJD-TDB,66.2,,,paper measured as a set
+Kepler-48 d,1,2014ApJS..210...20M,2454979.06554,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.066306,,BJD-TDB,66.2,,,paper measured as a set
+KOI-94 c,1,2013ApJ...768...14W,2454971.0087,0.00103,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454971.009466,0.00103,BJD-TDB,66.2,,,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s)"
+KOI-94 e,1,2013ApJ...768...14W,2454994.2379,0.0012,BJD,"UTC, confirmed","label BJD-UTC; the time is also off for another reason, a new fit is needed",,,,66.2,,,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s); this T0 is also about 166 s off for another reason"
+KOI-94 b,1,2013ApJ...768...14W,2454964.6175,0.0021,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454964.618266,0.0021,BJD-TDB,66.2,,,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s)"
+Kepler-39 b,1,2015A&A...575A..85B,2455942.60708,0.00024,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455942.607846,0.00024,BJD-TDB,66.2,,,refit of the same Kepler quarters: 62 ± 11 s
+Kepler-4 b,1,2010ApJ...713L.126B,2454956.6127,0.0015,HJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 30 ± 57 s
+Kepler-9 d,1,2011ApJ...727...24T,2455015.0943,0.0018,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: -158 ± 144 s
+Kepler-40 b,1,2011arXiv1101.0196S,2455005.5198,0.0024,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 67 ± 62 s
+Kepler-18 d,1,2011ApJS..197....7C,2455169.1776,0.0013,BJD,"UTC, stated","label BJD-UTC, or use the new value",2455169.178366,0.0013,BJD-TDB,66.2,,,stated in the paper
+Kepler-18 b,1,2011ApJS..197....7C,2454966.5068,0.0021,BJD,"UTC, stated","label BJD-UTC, or use the new value",2454966.507566,0.0021,BJD-TDB,66.2,,,stated in the paper
+Kepler-18 c,1,2011ApJS..197....7C,2455167.0883,0.0023,BJD,"UTC, stated","label BJD-UTC, or use the new value",2455167.089066,0.0023,BJD-TDB,66.2,,,stated in the paper
+Kepler-42 b,1,2012arXiv1201.2189M,2455003.48329,0.00054,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 59 ± 26 s
+Kepler-42 d,1,2012arXiv1201.2189M,2454966.7847,0.0013,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 521 ± 53 s
+Kepler-42 c,1,2012arXiv1201.2189M,2454966.86952,0.00042,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 59 ± 17 s
+Kepler-27 c,1,2012MNRAS.421.2342S,2454986.4274,,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454986.428166,,BJD-TDB,66.2,,,"line through the printed transit times of its paper, whose table is on UTC (67.4 ± 12.9 s, 9 candidates)"
+Kepler-27 b,1,2012MNRAS.421.2342S,2454991.6726,,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454991.673366,,BJD-TDB,66.2,,,"line through the printed transit times of its paper, whose table is on UTC (67.4 ± 12.9 s, 9 candidates)"
+Kepler-31 d,1,2012ApJ...750..114F,2454967.942,0.009,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-31 c,1,2012ApJ...750..114F,2454974.191,0.007,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-32 f,1,2012ApJ...750..114F,2454965.54,0.04,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-32 d,1,2012ApJ...750..114F,2454988.211,0.011,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-31 b,1,2012ApJ...750..114F,2454992.141,0.006,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-32 c,1,2012ApJ...750..114F,2454977.378,0.013,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-32 e,1,2012ApJ...750..114F,2454966.61,0.03,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-32 b,1,2012ApJ...750..114F,2454974.902,0.008,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-33 f,1,2012ApJ...750..112L,2455005.5763,0.004,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-33 c,1,2012ApJ...750..112L,2454976.6764,0.0042,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-33 b,1,2012ApJ...750..112L,2454964.8981,0.0075,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-33 e,1,2012ApJ...750..112L,2454968.8715,0.0048,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-33 d,1,2012ApJ...750..112L,2455022.6342,0.0018,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only
+Kepler-30 b,1,2012Natur.487..449S,2455246.6476,0.0401,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,"17 printed transit times: 30 ± 26, 71 ± 26 or 19 ± 23 s early, depending on the comparison"
+Kepler-30 d,1,2012Natur.487..449S,2455273.5302,0.00969,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,"17 printed transit times: 30 ± 26, 71 ± 26 or 19 ± 23 s early, depending on the comparison"
+Kepler-38 b,1,2012ApJ...758...87O,2454932.104,0.044,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2454932.104766,0.044,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 72 ± 4 s
+Kepler-53 c,1,2013MNRAS.428.1077S,2454996.84816,0.0038,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454996.848926,0.0038,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-59 b,1,2013MNRAS.428.1077S,2454970.74767,0.011,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454970.748436,0.011,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-52 b,1,2013MNRAS.428.1077S,2455009.37692,0.0015,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455009.377686,0.0015,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-55 b,1,2013MNRAS.428.1077S,2455011.79598,0.0031,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455011.796746,0.0031,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-58 c,1,2013MNRAS.428.1077S,2454965.43209,0.0066,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454965.432856,0.0066,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-55 c,1,2013MNRAS.428.1077S,2454971.99284,0.0045,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454971.993606,0.0045,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-54 b,1,2013MNRAS.428.1077S,2455003.20573,0.0029,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455003.206496,0.0029,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-59 c,1,2013MNRAS.428.1077S,2454980.69818,0.0065,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454980.698946,0.0065,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-53 b,1,2013MNRAS.428.1077S,2455007.77608,0.0029,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455007.776846,0.0029,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-54 c,1,2013MNRAS.428.1077S,2454976.44842,0.0091,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454976.449186,0.0091,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-58 b,1,2013MNRAS.428.1077S,2454969.87048,0.0056,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454969.871246,0.0056,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-52 c,1,2013MNRAS.428.1077S,2455005.72549,0.0027,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455005.726256,0.0027,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)"
+Kepler-65 d,1,2013ApJ...766..101C,2454970.9905,0.0016,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454970.991266,0.0016,BJD-TDB,66.2,,,"same light curve as Kepler-65 c, which is confirmed"
+Kepler-65 c,1,2013ApJ...766..101C,2454965.0391,0.0003,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454965.039866,0.0003,BJD-TDB,66.2,,,refit of the same Kepler quarters: 64 ± 10 s
+Kepler-50 c,1,2013ApJ...766..101C,2454969.958,0.003,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 297 ± 113 s
+Kepler-65 b,1,2013ApJ...766..101C,2454966.499,0.0013,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454966.499766,0.0013,BJD-TDB,66.2,,,"same light curve as Kepler-65 c, which is confirmed"
+Kepler-50 b,1,2013ApJ...766..101C,2454974.376,0.007,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: -110 ± 262 s
+Kepler-69 c,1,2013ApJ...768..101B,2454983.87,0.016,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: -245 ± 610 s
+Kepler-69 b,1,2013ApJ...768..101B,2454970.8414,0.0016,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 73 ± 54 s
+Kepler-62 f,1,2013Sci...340..587B,2455422.71,0.006,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 180 ± 376 s
+Kepler-62 b,1,2013Sci...340..587B,2455003.9189,0.0009,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455003.919666,0.0009,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-62 e,1,2013Sci...340..587B,2454983.404,0.003,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454983.404766,0.003,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-62 d,1,2013Sci...340..587B,2455013.8117,0.0008,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455013.812466,0.0008,BJD-TDB,66.2,,,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-62 c,1,2013Sci...340..587B,2454967.651,0.008,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 858 ± 355 s
+PH1 b,1,2013ApJ...768..127S,2455074.49,0.052,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2455074.490766,0.052,BJD-TDB,66.2,,,timed in repaired Kepler light curves: 58 ± 14 s
+Kepler-61 b,1,2013ApJ...773...98B,2454984.188,0.0029,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 17 ± 101 s
+HAT-P-54 b,1,2015AJ....149..149B,2456299.3037,0.00024,BJD,open,clock not known; ask the authors,,,,,0.6,67.2,paper says UTC; 99% of the weight of T0 could not be tested
+HATS-5 b,1,2014AJ....147..144Z,2456273.79068,0.0001,BJD,open,clock not known; ask the authors,,,,,0.0,67.1,paper says UTC; 100% of the weight of T0 could not be tested
+HATS-33 b,1,2016AJ....152..161D,2456497.23181,0.0005,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456497.232588,0.0005,BJD-TDB,67.2,67.2,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-30 b,1,2016AJ....152..108E,2456629.76156,0.00036,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456629.762338,0.00036,BJD-TDB,67.2,67.2,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-25 b,1,2016AJ....152..108E,2456870.36872,0.00051,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456870.369498,0.00051,BJD-TDB,67.2,67.0,67.0,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-26 b,1,2016AJ....152..108E,2456867.4232,0.0012,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456867.423978,0.0012,BJD-TDB,67.2,67.2,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-27 b,1,2016AJ....152..108E,2457029.3374,0.0011,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2457029.338178,0.0011,BJD-TDB,67.2,64.6,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-28 b,1,2016AJ....152..108E,2457034.283,0.00046,BJD,mixed clocks,use the new value; no single label is right,2457034.28324,0.0004665,BJD-TDB,20.7,20.7,20.7,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-29 b,1,2016AJ....152..108E,2457031.95618,0.00038,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2457031.956958,0.00038,BJD-TDB,67.2,67.3,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-31 b,1,2016AJ....152..161D,2456960.1476,0.0011,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456960.148378,0.0011,BJD-TDB,67.2,58.7,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-32 b,1,2016AJ....152..161D,2456454.6252,0.0011,BJD,open,clock not known; ask the authors,,,,,28.5,66.8,paper says UTC; 57% of the weight of T0 could not be tested
+HATS-35 b,1,2016AJ....152..161D,2456981.80199,0.00041,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456981.802768,0.00041,BJD-TDB,67.2,69.0,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-22 b,1,2017MNRAS.468..835B,2457078.5803,0.00022,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2457078.581078,0.00022,BJD-TDB,67.2,67.4,67.2,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-23 b,1,2017MNRAS.468..835B,2457072.85266,0.0007,BJD,mixed clocks,use the new value; no single label is right,2457072.852885,0.0007044,BJD-TDB,19.4,19.4,19.4,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HAT-P-44 b,1,2014AJ....147..128H,2455696.93695,0.00024,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,paper says UTC; 100% of the weight of T0 could not be tested
+HAT-P-45 b,1,2014AJ....147..128H,2455729.98612,0.00041,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,paper says UTC; 100% of the weight of T0 could not be tested
+HAT-P-46 b,1,2014AJ....147..128H,2455701.33646,0.00047,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,paper says UTC; 100% of the weight of T0 could not be tested
+HATS-4 b,1,2014AJ....148...29J,2455808.34095,0.00036,BJD,open,clock not known; ask the authors,,,,,35.5,66.2,paper says UTC; 46% of the weight of T0 could not be tested
+HATS-6 b,1,2015AJ....149..166H,2456643.74058,8.4e-05,BJD,already TDB,label BJD-TDB; do not add a minute,,,BJD-TDB,6.4,2.3,10.6,"light curve times match exposure logs on TDB although the paper says UTC; 6 s left from a small UTC share, uncertain by 7 s, may be ignored"
+HATS-10 b,1,2015AJ....150...33B,2456457.88193,0.00022,BJD,open,clock not known; ask the authors,,,,,0.0,67.0,paper says UTC; 100% of the weight of T0 could not be tested
+HATS-8 b,1,2015AJ....150...49B,2456672.1102,0.0012,BJD,open,clock not known; ask the authors,,,,,12.6,67.2,paper says UTC; 81% of the weight of T0 could not be tested
+HATS-17 b,1,2016AJ....151...89B,2457139.1672,0.0014,BJD,open,clock not known; ask the authors,,,,,29.4,67.2,paper says UTC; 56% of the weight of T0 could not be tested
+HAT-P-66 b,1,2016AJ....152..182H,2457258.79907,0.00072,BJD,open,clock not known; ask the authors,,,,,0.0,67.7,paper says UTC; 100% of the weight of T0 could not be tested
+HATS-15 b,1,2016PASP..128g4401C,2456387.21161,0.00015,BJD,open,clock not known; ask the authors,,,,,2.1,67.1,paper says UTC; 97% of the weight of T0 could not be tested
+HATS-16 b,1,2016PASP..128g4401C,2456824.79069,0.00076,BJD,open,clock not known; ask the authors,,,,,19.3,67.2,paper says UTC; 71% of the weight of T0 could not be tested
+HATS-50 b,1,2018AJ....155...79H,2456870.34792,0.00068,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2456870.348698,0.00068,BJD-TDB,67.2,60.3,66.9,light curve times match exposure logs on UTC; T0 refitted from them
+HATS-51 b,1,2018AJ....155...79H,2457042.00405,0.00058,BJD,mixed clocks,use the new value; no single label is right,2457042.004501,0.0005852,BJD-TDB,39.0,39.0,39.0,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-52 b,1,2018AJ....155...79H,2456929.03039,0.00033,BJD,mixed clocks,use the new value; no single label is right,2456929.031096,0.0003395,BJD-TDB,61.0,60.3,61.6,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-53 b,1,2018AJ....155...79H,2457236.75653,0.00049,BJD,mixed clocks,use the new value; no single label is right,2457236.757175,0.0004963,BJD-TDB,55.7,55.0,56.4,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-39 b,1,2018MNRAS.477.3406B,2457315.28338,0.00055,BJD,open,clock not known; ask the authors,,,,,3.5,24.2,paper says UTC; 30% of the weight of T0 could not be tested
+HATS-40 b,1,2018MNRAS.477.3406B,2456962.676,0.001,BJD,mixed clocks,use the new value; no single label is right,2456962.676271,0.001003,BJD-TDB,23.4,22.2,24.7,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-41 b,1,2018MNRAS.477.3406B,2456795.724,0.0014,BJD,open,clock not known; ask the authors,,,,,20.9,54.7,paper says UTC; 50% of the weight of T0 could not be tested
+HATS-42 b,1,2018MNRAS.477.3406B,2456768.60734,0.00069,BJD,open,clock not known; ask the authors,,,,,27.8,67.2,paper says UTC; 58% of the weight of T0 could not be tested
+HATS-70 b,1,2019AJ....157...31Z,2456911.87486,0.0008,BJD,open,clock not known; ask the authors,,,,,10.6,58.2,paper says UTC; 70% of the weight of T0 could not be tested
+HATS-60 b,1,2019AJ....157...55H,2458015.72358,0.00085,BJD,open,clock not known; ask the authors,,,,,0.0,69.1,paper says UTC; 100% of the weight of T0 could not be tested
+HATS-61 b,1,2019AJ....157...55H,2457673.0611,0.0014,BJD,open,clock not known; ask the authors,,,,,20.7,65.3,paper says UTC; 65% of the weight of T0 could not be tested
+HATS-62 b,1,2019AJ....157...55H,2455808.05158,0.00043,BJD,open,clock not known; ask the authors,,,,,13.1,66.2,paper says UTC; 67% of the weight of T0 could not be tested
+HATS-63 b,1,2019AJ....157...55H,2457659.93755,0.00089,BJD,open,clock not known; ask the authors,,,,,15.8,68.2,paper says UTC; 77% of the weight of T0 could not be tested
+HATS-64 b,1,2019AJ....157...55H,2457769.82287,0.00082,BJD,already TDB,label BJD-TDB; do not add a minute,,,BJD-TDB,3.2,1.0,5.5,"light curve times match exposure logs on TDB although the paper says UTC; 3 s left from a small UTC share, uncertain by 7 s, may be ignored"
+HATS-65 b,1,2019AJ....157...55H,2457520.9613,0.00041,BJD,mixed clocks,use the new value; no single label is right,2457520.961536,0.0004171,BJD-TDB,20.4,15.1,25.6,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-66 b,1,2019AJ....157...55H,2457603.0514,0.0014,BJD,already TDB,label BJD-TDB; do not add a minute,,,BJD-TDB,3.6,3.6,3.6,"light curve times match exposure logs on TDB although the paper says UTC; 4 s left from a small UTC share, uncertain by 7 s, may be ignored"
+HATS-67 b,1,2019AJ....157...55H,2457796.88127,0.00043,BJD,open,clock not known; ask the authors,,,,,10.3,69.0,paper says UTC; 85% of the weight of T0 could not be tested
+HATS-68 b,1,2019AJ....157...55H,2457410.4086,0.0011,BJD,mixed clocks,use the new value; no single label is right,2457410.408884,0.0011026,BJD-TDB,24.5,19.7,29.3,"some light curves on UTC, others on TDB; shift from their share in the fit"
+HATS-69 b,1,2019AJ....157...55H,2457755.3939,0.00052,BJD,already TDB,label BJD-TDB; do not add a minute,,,BJD-TDB,1.1,1.1,1.1,"light curve times match exposure logs on TDB although the paper says UTC; 1 s left from a small UTC share, uncertain by 7 s, may be ignored"
+HATS-55 b,1,2019AJ....158...63E,2457413.13042,0.00051,BJD,open,clock not known; ask the authors,,,,,6.5,31.5,paper says UTC; 37% of the weight of T0 could not be tested
+HATS-56 b,1,2019AJ....158...63E,2457788.0029,0.0012,BJD,open,clock not known; ask the authors,,,,,9.0,33.2,paper says UTC; 35% of the weight of T0 could not be tested
+HATS-57 b,1,2019AJ....158...63E,2457778.49589,0.00025,BJD,open,clock not known; ask the authors,,,,,16.2,68.8,paper says UTC; 76% of the weight of T0 could not be tested
+HATS-58 A b,1,2019AJ....158...63E,2457463.2999,0.0017,BJD,open,clock not known; ask the authors,,,,,16.8,33.2,paper says UTC; 24% of the weight of T0 could not be tested
+HATS-37 A b,1,2020AJ....160..222J,2458006.80145,0.0005,BJD,open,clock not known; ask the authors,,,,,0.2,24.2,paper says UTC; 33% of the weight of T0 could not be tested
+HATS-38 b,1,2020AJ....160..222J,2457725.16042,0.00072,BJD,open,clock not known; ask the authors,,,,,0.8,37.2,paper says UTC; 53% of the weight of T0 could not be tested
+HAT-P-68 b,1,2021AJ....161...64L,2456614.20355,0.00014,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,paper says UTC; 100% of the weight of T0 could not be tested
+KELT-14 b,1,2016PASP..128f4401T,2456665.22401,0.00021,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,paper names no time standard; timing does not decide
+HAT-P-12 b,1,2009ApJ...706..785H,2454419.19556,0.0002,BJD,open,clock not known; ask the authors,,,,,0.0,65.2,paper names no time standard; timing does not decide
+Kepler-445 b,1,2015ApJ...801...18M,2454966.1194,0.0033,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454966.120166,0.0033,BJD-TDB,66.2,,,"T0 copied from the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-445 c,1,2015ApJ...801...18M,2454966.6408,0.0019,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454966.641566,0.0019,BJD-TDB,66.2,,,"T0 copied from the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-446 b,1,2015ApJ...801...18M,2454965.9135,0.0019,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454965.914266,0.0019,BJD-TDB,66.2,,,"T0 copied from the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-446 d,1,2015ApJ...801...18M,2454966.3196,0.0042,BJD,"UTC, copied","label BJD-UTC, or use the new value",2454966.320366,0.0042,BJD-TDB,66.2,,,"T0 copied from the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-130 c,1,2014ApJ...783....4W,2455015.1039,,BJD,"UTC, copied","label BJD-UTC, or use the new value",2455015.104666,,BJD-TDB,66.2,,,"T0 copied from the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)"
+Kepler-66 b,1,2013Natur.499...55M,2454967.4854,0.0025,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: 72 ± 136 s
+Kepler-67 b,1,2013Natur.499...55M,2454966.9855,0.0048,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,date of the paper only; refit of the same quarters: -38 ± 120 s
+GJ 3090 b,0,2025ApJ...985L..10A,2460158.812806,7.4e-05,BJD-TDB,other slip,use the new value,2460159.312806,7.4e-05,as listed: BJD-TDB,43200.0,,,MJD turned into JD with 2400000 instead of 2400000.5 (half a day early)
+GJ 357 b,0,2025AJ....170..219A,2460282.3413,3e-05,JD,other slip,use the new value,2460282.8413,3e-05,as listed: JD,43200.0,,,MJD turned into JD with 2400000 instead of 2400000.5 (half a day early)
+TOI-260 b,0,2026AJ....171..274M,2460264.939446,8e-05,BJD-TDB,other slip,use the new value,2460265.439446,8e-05,as listed: BJD-TDB,43200.0,,,MJD-type number printed under a plain BJD_TDB label; then turned into JD with 2400000
+TOI-270 b,0,2025AJ....170..226C,2460222.240084,3.5e-05,BJD,other slip,use the new value,2460221.740084,3.5e-05,as listed: BJD,-43200.0,,,number is BJD-2400000 but labelled BJD-2400000.5 (half a day late)
+WASP-21 b,0,2020A&A...642A..54C,2456181.93874,0.00031,BJD-TDB,other slip,use the new value,2456182.43874,0.00031,as listed: BJD-TDB,43200.0,,,MJD turned into JD with 2400000 instead of 2400000.5 (half a day early)
+K2-264 b,0,2018AJ....156..195R,2458102.09356,0.00046,BJD,other slip,use the new value,2458102.59356,0.00046,as listed: BJD,43200.0,,,number is BJD-2400000.5 but labelled BJD-2400000 (half a day early); K2 C16 dips lie at 2458102.59
+K2-264 c,0,2018AJ....156..195R,2458096.93729,0.00077,BJD,other slip,use the new value,2458097.43729,0.00077,as listed: BJD,43200.0,,,number is BJD-2400000.5 but labelled BJD-2400000 (half a day early); K2 C16 dips lie at 2458097.44
+TOI-1685 b,0,2025AJ....170...49L,2460355.412166,6.8e-05,BJD,other slip,use the new value,2460355.912166,6.8e-05,as listed: BJD,43200.0,,,"read as BJD-2460000.5; the printed label means BJD = 2400000.5 + 60000.5 + 354.912166 (listed half a day early, before the JWST exposure began). After the fix still 224 s early against Fisher et al. 2026, close to the -209 s of an uncorrected JWST UTC time"
+EPIC 206042996 b,0,2019A&A...627A..66H,2456899.1227,0.0029,BJD,other slip,use the new value,2457010.27,0.0029,as listed: BJD,9603126.7,,,factor 100 lost in print (1.1227 for 112.27); K2 C3 dips lie at BKJD 2177.27
+HD 97658 b,0,2022MNRAS.514...77M,2460865.87639,0.00023,BJD-TDB,other slip,use the new value,2458961.87639,0.00023,as listed: BJD-TDB,-164505600.0,,,2458904 added instead of 2457000 (1904 days late; 2458904 is the whole-day part of the TESS time in the same table)
+HD 106315 b,0,2022MNRAS.514...77M,2459567.4979,0.0017,BJD-TDB,other slip,use the new value,2458952.4979,0.0017,as listed: BJD-TDB,-53136000.0,,,2457615 added instead of 2457000 (615 days late; 2457615 is the whole-day part of the second time in the same table)
+Kepler-78 b,0,2013Natur.503..377P,2456465.076392,,BJD-UTC,other slip,use the new value,2454953.95995,,as listed: BJD-UTC,-130560460.6,,,reference epoch of the velocity fit entered as transit time; the paper gives mean longitude 293 ± 13 deg at that moment (transit is 90 deg)
+WASP-100 b,0,2020MNRAS.494.4077J,2441361.4376,1e-05,JD,other slip,use the new value,2458360.9376,1e-05,as listed: JD,1468756800.0,,,TJD read as Truncated Julian Date (JD - 2440000.5); the paper means the TESS day count (JD - 2457000)
+WASP-32 b,0,2014MNRAS.440.3392B,2405150.39051,0.0005,HJD,other slip,use the new value,2455151.0546,0.0005,as listed: HJD,4320057377.4,,,"two faults: one digit missing in the day number (5150 for 55150), and the number is the periastron time (e = 0.018, omega = 0), not the transit"
+K2-32 d,0,2016ApJ...823..115D,2455803.7846,0.0031,BJD,other slip,use the new value,2456903.7846,0.0031,as listed: BJD,95040000.0,,,"number is on the zero point 2456000, the column says 2454900; planets b and c of the same row are right (1100 days early)"
+Kepler-60 b,0,2016MNRAS.455L.104G,2454902.035,0.009,BJD,other slip,use the new value,2454969.035,0.009,as listed: BJD,5788800.0,,,"zero point: numbers are BJD - 2454900, the paper names 2454833"
+Kepler-60 c,0,2016MNRAS.455L.104G,2454906.075,0.009,BJD,other slip,use the new value,2454973.075,0.009,as listed: BJD,5788800.0,,,same
+Kepler-60 d,0,2016MNRAS.455L.104G,2454899.273,0.012,BJD,other slip,use the new value,2454966.273,0.012,as listed: BJD,5788800.0,,,same
+WASP-4 b,0,2020MNRAS.496L..11B,2455937.080285,3.9e-05,BJD-TDB,other slip,use the new value,2455937.000803,3.9e-05,as listed: BJD-TDB,-6867.2,,,two zeros lost after the decimal point (reading 2455937.00080285); 1.91 h late
+Kepler-296 e,0,2014ApJ...784...45R,2454954.02752,0.07612,BJD,other slip,use the new value,2454969.03624,0.07612,as listed: BJD,1296753.4,,,"15.01 days early against all other sources, not a multiple of the period; reason unknown (paper also on UTC as a set)"
+WASP-76 b,0,2022AN....34324012A,2456107.84623,0.0003,BJD-TDB,other slip,use the new value,2456107.85472,0.0003,as listed: BJD-TDB,733.5,,,"same: published shift -828 s, shift of TESS against the old period -787 and -863 s (S30, S42)"
+WASP-127 b,0,2025AJ....169...23B,2459989.546,0.001,BJD-TDB,other slip,use the new value,2459989.5521,0.001,as listed: BJD-TDB,527.0,,,plain JD_UTC of the telescope printed as BJD_TDB (-L-D = -531 s; expected JD_UTC of mid-transit 2459989.5460)
+WASP-121 b,0,2016ApJ...822L...4E,2457424.88307,0.0001,HJD-UTC,other slip,use the new value,2457424.8865,0.0001,as listed: HJD-UTC,296.4,,,plain JD_UTC printed as HJD_UTC (-L-D = -296 s). The same group lists the same transit in 2018 as MJD 57424.38341 = JD 2457424.88341; all four HST transits of the 2018 table fit plain MJD
+LTT 9779 b,0,2020ApJ...903L...7C,2458783.51636,0.00027,BJD-TDB,other slip,use the new value,2458783.51339,0.00027,as listed: BJD-TDB,-256.6,,,"light travel time added a second time (+L = +257 to +270 s): both Spitzer transits are late, +207 ± 30 and +266 ± 47 s. Spitzer header times are already barycentric UTC, so a geocentric UTC to BJD_TDB step gives exactly +L"
+TrES-3 b,0,2011ApJ...726...94C,2454538.58069,0.00021,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454538.581443,0.00021,as listed: BJD,65.1,,,"BJD_UTC, label ""BJD"" does not say so; read as TDB by Ivshina & Winn 2022"
+TrES-2 b,0,2011ApJ...726...94C,2454664.23039,0.00018,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454664.231143,0.00018,as listed: BJD,65.1,,,"BJD_UTC, label ""BJD"" does not say so; read as TDB by Ivshina & Winn 2022"
+HAT-P-4 b,0,2011ApJ...726...94C,2454502.56227,0.00021,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454502.563023,0.00021,as listed: BJD,65.1,,,"BJD_UTC, label ""BJD"" does not say so; read as TDB by Ivshina & Winn 2022"
+WASP-3 b,0,2011ApJ...726...94C,2454686.82069,0.00039,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454686.821443,0.00039,as listed: BJD,65.1,,,"BJD_UTC, label ""BJD"" does not say so; TASTE III and ExoClock converted it"
+WASP-151 b,0,2018A&A...610A..63D,2457741.0081,0.0001,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2457741.008889,0.0001,as listed: BJD,68.2,,,time standard not stated; offset equals D = 68.18 s within the error; TDB excluded at 5 sigma
+GJ 436 b,0,2011ApJ...735...27K,2454865.083208,4.2e-05,BJD,"UTC, confirmed","label BJD-UTC, or use the new value",2454865.083974,4.2e-05,as listed: BJD,66.2,,,paper states UTC; archive label dropped it
+Kepler-51 b,0,2013MNRAS.428.1077S,2454992.10435,0.00062,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-51 c,0,2013MNRAS.428.1077S,2455128.32095,0.0022,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-167 c,0,2014ApJ...784...45R,2454967.07393,0.00198,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.074696,0.00198,BJD-TDB,66.18,,,paper measured as a set
+Kepler-167 b,0,2014ApJ...784...45R,2455005.86732,0.0012,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455005.868086,0.0012,BJD-TDB,66.18,,,paper measured as a set
+Kepler-37 b,0,2014ApJS..210...20M,2455017.04171,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455017.042476,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-278 c,0,2014ApJ...784...45R,2454985.34892,0.00953,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454985.349686,0.00953,BJD-TDB,66.18,,,paper measured as a set
+Kepler-48 c,0,2013MNRAS.428.1077S,2454958.33981,0.00077,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-56 b,0,2013MNRAS.428.1077S,2454968.55893,0.0088,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-289 c,0,2014ApJ...784...45R,2455069.6563,0.00033,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455069.657066,0.00033,BJD-TDB,66.18,,,paper measured as a set
+HATS-24 b,0,2017MNRAS.468..835B,2457038.47327,0.00038,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-25 c,0,2014ApJS..210...20M,2455011.5273,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.528066,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-271 b,0,2014ApJ...784...45R,2454967.8195,0.00465,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.820266,0.00465,BJD-TDB,66.18,,,paper measured as a set
+Kepler-103 b,0,2014ApJS..210...20M,2454975.17614,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.176906,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-100 b,0,2014ApJS..210...20M,2454966.17797,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.178736,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-289 b,0,2014ApJ...784...45R,2454965.68686,0.00376,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.687626,0.00376,BJD-TDB,66.18,,,paper measured as a set
+Kepler-80 e,0,2014ApJ...784...45R,2454967.58736,0.00168,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.588126,0.00168,BJD-TDB,66.18,,,paper measured as a set
+Kepler-37 c,0,2014ApJS..210...20M,2455024.83685,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455024.837616,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-28 b,0,2012MNRAS.421.2342S,2454975.6227,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.623466,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+HATS-9 b,0,2015AJ....150...33B,2456124.25896,0.00086,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-138 b,0,2014ApJ...784...45R,2454966.54425,0.00191,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.545016,0.00191,BJD-TDB,66.18,,,paper measured as a set
+Kepler-271 c,0,2014ApJ...784...45R,2454968.74764,0.00404,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.748406,0.00404,BJD-TDB,66.18,,,paper measured as a set
+Kepler-305 d,0,2014ApJ...784...45R,2455192.41608,0.00358,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455192.416846,0.00358,BJD-TDB,66.18,,,paper measured as a set
+Kepler-107 d,0,2014ApJ...784...45R,2454970.79968,0.00612,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.800446,0.00612,BJD-TDB,66.18,,,paper measured as a set
+Kepler-30 c,0,2012ApJ...750..114F,2455076.904,0.005,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-79 e,0,2014ApJ...784...45R,2454972.52908,0.00969,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.529846,0.00969,BJD-TDB,66.18,,,paper measured as a set
+Kepler-186 d,0,2014ApJ...784...45R,2455009.90116,0.00169,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.901926,0.00169,BJD-TDB,66.18,,,paper measured as a set
+Kepler-102 c,0,2014ApJS..210...20M,2454972.98486,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.985626,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-107 b,0,2014ApJ...784...45R,2454966.49904,0.002,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.499806,0.002,BJD-TDB,66.18,,,paper measured as a set
+Kepler-57 c,0,2013MNRAS.428.1077S,2454966.99083,0.0027,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-109 b,0,2014ApJS..210...20M,2454955.97755,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454955.978316,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-296 b,0,2014ApJ...784...45R,2454967.7536,0.00506,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.754366,0.00506,BJD-TDB,66.18,,,paper measured as a set
+Kepler-93 b,0,2014ApJS..210...20M,2454967.9258,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.926566,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-160 c,0,2014ApJ...784...45R,2455004.48747,0.00127,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.488236,0.00127,BJD-TDB,66.18,,,paper measured as a set
+Kepler-223 c,0,2014ApJ...784...45R,2454971.38748,0.01037,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.388246,0.01037,BJD-TDB,66.18,,,paper measured as a set
+Kepler-160 b,0,2014ApJ...784...45R,2454967.03257,0.00245,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.033336,0.00245,BJD-TDB,66.18,,,paper measured as a set
+WASP-120 b,0,2016PASP..128f4401T,2456779.43556,0.00051,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-223 b,0,2014ApJ...784...45R,2454970.48632,0.01126,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.487086,0.01126,BJD-TDB,66.18,,,paper measured as a set
+HATS-54 b,0,2019AJ....158...63E,2457780.01102,0.00089,BJD,open,clock not known; ask the authors,,,,,0.0,69.2,same paper as rows judged above; not tested by itself
+WASP-123 b,0,2016PASP..128f4401T,2456845.17082,0.00039,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-102 f,0,2014ApJS..210...20M,2454978.02565,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.026416,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-409 b,0,2014ApJS..210...20M,2455012.08151,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455012.082276,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-186 b,0,2014ApJ...784...45R,2454966.32842,0.00144,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.329186,0.00144,BJD-TDB,66.18,,,paper measured as a set
+Kepler-107 e,0,2014ApJ...784...45R,2454971.77998,0.00134,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.780746,0.00134,BJD-TDB,66.18,,,paper measured as a set
+Kepler-296 d,0,2014ApJ...784...45R,2454966.65098,0.00275,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454966.651746,0.00275,BJD-TDB,66.18,,,paper measured as a set
+Kepler-28 c,0,2012MNRAS.421.2342S,2454981.7277,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454981.728466,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+Kepler-57 b,0,2013MNRAS.428.1077S,2454971.5584,0.001,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-102 e,0,2014ApJS..210...20M,2454967.75384,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.754606,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-50 b,0,2013MNRAS.428.1077S,2455005.63186,0.0022,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-109 c,0,2014ApJS..210...20M,2454970.5725,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.573266,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-186 e,0,2014ApJ...784...45R,2454986.79751,0.00291,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.798276,0.00291,BJD-TDB,66.18,,,paper measured as a set
+Kepler-31 d,0,2014ApJ...784...45R,2454967.93828,0.00468,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.939046,0.00468,BJD-TDB,66.18,,,paper measured as a set
+HATS-34 b,0,2016AJ....152..161D,2456634.85732,0.00075,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-411 b,0,2014ApJ...783....4W,2454970.1027,,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-25 c,0,2012MNRAS.421.2342S,2454986.0871,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454986.087866,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+Kepler-48 b,0,2013MNRAS.428.1077S,2454957.06301,0.001,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-323 b,0,2014ApJ...784...45R,2454969.05307,0.00109,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.053836,0.00109,BJD-TDB,66.18,,,paper measured as a set
+Kepler-30 d,0,2012ApJ...750..114F,2454987.22,0.038,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-50 c,0,2013MNRAS.428.1077S,2454969.96857,0.0022,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-49 c,0,2013MNRAS.428.1077S,2455002.84919,0.0022,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-323 c,0,2014ApJ...784...45R,2454967.64078,0.00133,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.641546,0.00133,BJD-TDB,66.18,,,paper measured as a set
+Kepler-111 c,0,2014ApJ...784...45R,2454975.09604,0.00095,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454975.096806,0.00095,BJD-TDB,66.18,,,paper measured as a set
+Kepler-68 b,0,2014ApJS..210...20M,2455006.85783,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455006.858596,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-68 c,0,2014ApJS..210...20M,2454969.38025,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454969.381016,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-25 b,0,2014ApJS..210...20M,2455004.70541,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455004.706176,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-223 e,0,2014ApJ...784...45R,2454968.10369,0.00593,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.104456,0.00593,BJD-TDB,66.18,,,paper measured as a set
+Kepler-117 c,0,2014ApJ...784...45R,2454968.63097,0.00046,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.631736,0.00046,BJD-TDB,66.18,,,paper measured as a set
+Kepler-30 b,0,2012ApJ...750..114F,2454983.04,0.41,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-223 d,0,2014ApJ...784...45R,2455009.76379,0.00376,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.764556,0.00376,BJD-TDB,66.18,,,paper measured as a set
+Kepler-23 d,0,2014ApJ...784...45R,2454980.58253,0.00387,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454980.583296,0.00387,BJD-TDB,66.18,,,paper measured as a set
+Kepler-129 c,0,2014ApJ...784...45R,2455041.78963,0.00478,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455041.790396,0.00478,BJD-TDB,66.18,,,paper measured as a set
+Kepler-117 b,0,2014ApJ...784...45R,2454978.82028,0.00089,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.821046,0.00089,BJD-TDB,66.18,,,paper measured as a set
+Kepler-247 d,0,2014ApJ...784...45R,2455011.66798,0.00068,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455011.668746,0.00068,BJD-TDB,66.18,,,paper measured as a set
+Kepler-79 d,0,2014ApJ...784...45R,2454991.74508,0.00077,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454991.745846,0.00077,BJD-TDB,66.18,,,paper measured as a set
+Kepler-391 c,0,2014ApJ...784...45R,2454979.92391,0.01078,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454979.924676,0.01078,BJD-TDB,66.18,,,paper measured as a set
+Kepler-186 c,0,2014ApJ...784...45R,2455007.31461,0.00137,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455007.315376,0.00137,BJD-TDB,66.18,,,paper measured as a set
+Kepler-296 c,0,2014ApJ...784...45R,2454968.92127,0.00141,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.922036,0.00141,BJD-TDB,66.18,,,paper measured as a set
+Kepler-102 b,0,2014ApJS..210...20M,2454968.8492,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454968.849966,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-101 c,0,2014ApJ...784...45R,2454965.48205,0.01146,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454965.482816,0.01146,BJD-TDB,66.18,,,paper measured as a set
+Kepler-25 b,0,2012MNRAS.421.2342S,2454973.5126,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454973.513366,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+Kepler-391 b,0,2014ApJ...784...45R,2454970.95889,0.01172,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454970.959656,0.01172,BJD-TDB,66.18,,,paper measured as a set
+Kepler-102 d,0,2014ApJS..210...20M,2454967.0792,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.079966,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-101 b,0,2014ApJ...784...45R,2455003.93126,0.00031,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455003.932026,0.00031,BJD-TDB,66.18,,,paper measured as a set
+Kepler-103 c,0,2014ApJS..210...20M,2455128.32581,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455128.326576,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-129 b,0,2014ApJ...784...45R,2455009.82166,0.00228,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455009.822426,0.00228,BJD-TDB,66.18,,,paper measured as a set
+Kepler-49 b,0,2013MNRAS.428.1077S,2455003.28753,0.001,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-296 f,0,2014ApJ...784...45R,2454995.61161,0.01043,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454995.612376,0.01043,BJD-TDB,66.18,,,paper measured as a set
+Kepler-407 b,0,2014ApJS..210...20M,2454967.13162,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.132386,,BJD-TDB,66.18,,,paper measured as a set
+HAT-P-65 b,0,2016AJ....152..182H,2456409.33263,0.00046,BJD,open,clock not known; ask the authors,,,,,0.0,67.2,same paper as rows judged above; not tested by itself
+Kepler-278 b,0,2014ApJ...784...45R,2454971.51248,0.00644,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.513246,0.00644,BJD-TDB,66.18,,,paper measured as a set
+Kepler-56 c,0,2013MNRAS.428.1077S,2454980.0928,0.0061,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-80 d,0,2014ApJ...784...45R,2454967.02149,0.00169,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454967.022256,0.00169,BJD-TDB,66.18,,,paper measured as a set
+Kepler-107 c,0,2014ApJ...784...45R,2454971.60742,0.00174,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454971.608186,0.00174,BJD-TDB,66.18,,,paper measured as a set
+Kepler-37 d,0,2014ApJS..210...20M,2455008.2495,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2455008.250266,,BJD-TDB,66.18,,,paper measured as a set
+Kepler-26 b,0,2012MNRAS.421.2342S,2454978.8321,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454978.832866,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+Kepler-26 c,0,2012MNRAS.421.2342S,2454982.8854,,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454982.886166,,BJD-TDB,66.18,,,transit table of the paper is on UTC (67.4 ± 12.9 s)
+Kepler-29 b,0,2012ApJ...750..114F,2454982.75,0.009,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-29 c,0,2012ApJ...750..114F,2454978.471,0.016,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-60 b,0,2013MNRAS.428.1077S,2454969.03637,0.0047,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-60 c,0,2013MNRAS.428.1077S,2454973.06513,0.0047,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-60 d,0,2013MNRAS.428.1077S,2454966.24626,0.0063,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-105 c,0,2014ApJ...784...45R,2454972.00421,0.00141,BJD,"UTC, as a set","label BJD-UTC, or use the new value",2454972.004976,0.00141,BJD-TDB,66.18,,,paper measured as a set
+Kepler-105 b,0,2014ApJ...783....4W,2454966.1424,,BJD,open,clock not known; ask the authors,,,,,0.0,66.2,same paper as rows judged above; not tested by itself
+Kepler-102 d,0,2019RAA....19...41G,2454967.09128,0.000101,BJD,other slip,use the new value,2454967.0799,0.000101,BJD-TDB,-983.2,,,"repeats the default value of Bonomo et al. 2023: 16 min late; time and period are those of Gajdos et al. 2019, taken over; DR25 value given"
+Kepler-41 b,0,2017A&A...602A.107B,2455187.280482,5.1e-05,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455187.281248,5.1e-05,BJD-TDB,66.2,,,repeats the default value of Bonomo et al. 2015: timed in repaired Kepler light curves: 66 ± 2 s
+Kepler-44 b,0,2017A&A...602A.107B,2455187.1564,0.00021,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455187.157166,0.00021,BJD-TDB,66.2,,,repeats the default value of Bonomo et al. 2015: refit of the same Kepler quarters: 62 ± 7 s
+Kepler-39 b,0,2017A&A...602A.107B,2455942.60708,0.00024,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455942.607846,0.00024,BJD-TDB,66.2,,,repeats the default value of Bonomo et al. 2015: refit of the same Kepler quarters: 62 ± 11 s
+Kepler-39 b,0,2012MNRAS.426.1291S,2455204.55515,0.00014,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455204.555916,0.00014,BJD-TDB,66.2,,,label says TDB; refit of the same Kepler quarters: 66 ± 10 s
+Kepler-40 b,0,2012MNRAS.426.1291S,2455204.83996,0.0002,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455204.840726,0.0002,BJD-TDB,66.2,,,label says TDB; refit of the same Kepler quarters: 60 ± 14 s
+Kepler-40 b,0,2017A&A...602A.107B,2455204.83996,0.0002,BJD-TDB,"UTC, confirmed","label BJD-UTC, or use the new value",2455204.840726,0.0002,BJD-TDB,66.2,,,label says TDB; refit of the same Kepler quarters: 60 ± 14 s

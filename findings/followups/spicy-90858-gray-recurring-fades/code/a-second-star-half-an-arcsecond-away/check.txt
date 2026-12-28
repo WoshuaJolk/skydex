@@ -1,0 +1,13 @@
+g_SDSS 57963 centre of our star 0.031 arcsec from the Gaia place; field stars: median 0.012, largest 0.039 (n 9)
+r_SDSS 57963 centre of our star 0.051 arcsec from the Gaia place; field stars: median 0.006, largest 0.028 (n 3)
+r_SDSS 57963 centre of our star 0.049 arcsec from the Gaia place; field stars: median 0.004, largest 0.014 (n 9)
+NB_659 58286 centre of our star 0.111 arcsec from the Gaia place; field stars: median 0.011, largest 0.033 (n 5)
+NB_659 58286 centre of our star 0.130 arcsec from the Gaia place; field stars: median 0.010, largest 0.047 (n 9)
+r_SDSS 58286 centre of our star 0.176 arcsec from the Gaia place; field stars: median 0.010, largest 0.035 (n 9)
+i_SDSS 58286 centre of our star 0.181 arcsec from the Gaia place; field stars: median 0.011, largest 0.032 (n 4)
+i_SDSS 58286 centre of our star 0.181 arcsec from the Gaia place; field stars: median 0.007, largest 0.037 (n 9)
+r brighter than 17.5 n 37 half years 9 slope measured 1.053, neighbour removed 1.077 +- 0.028
+r brighter than 18 n 46 half years 11 slope measured 1.047, neighbour removed 1.079 +- 0.038
+distance 0.40: share in r June 2018 0.43, neighbour r 19.85, star alone r 19.57
+distance 0.48: share in r June 2018 0.36, neighbour r 20.05, star alone r 19.44
+distance 0.60: share in r June 2018 0.29, neighbour r 20.29, star alone r 19.32

@@ -1,0 +1,3 @@
+Order of the work (2026-12-28), nothing hidden:
+1. APOGEE speeds: is there a trend, and does it match the Kepler parabola? 2. Same trend in other stars of the field. 3. Own TESS eclipse times, errors from fake eclipses.
+4. Eclipse times alone -> predicted trend. 5. One outer orbit for timing, speeds and Gaia tracking. 6. Same without one data set each, and with the third star's direct pull.

@@ -1,0 +1,15 @@
+telescope,filter,date,value,unit,note
+Hubble,F814W,2006-09-09,21.23,AB mag,programme 10915; aperture 0.20 arcsec
+Hubble,F814W,2020-11-05,21.05,AB mag,programme 15938
+Hubble,F814W,2025-09-02,20.10,AB mag,programme 17809; change since 2006 after camera correction 1.115 +/- 0.081 mag brighter
+Hubble,F475W,2006-09-09,20.84,AB mag,programme 10915
+Hubble,F606W,2006-09-09,20.93,AB mag,programme 10915
+Hubble,F606W,2020-11-05,20.78,AB mag,programme 15938
+Hubble,F275W,2025-09-02,20.03,AB mag,programme 17809; one exposure
+Hubble,F336W,2025-09-02,19.95,AB mag,programme 17809; one exposure
+Hubble,F438W,2025-09-02,19.94,AB mag,programme 17809; one exposure
+Hubble,F547M,2025-09-02,19.97,AB mag,programme 17809; one exposure
+Gaia,G,2014-2017,20.48,mag,median of alert measurements
+Gaia,G,2023-05-20,18.72,mag,brightest; one measurement
+Gaia,G,2024-01,19.42,mag,last
+Webb MIRI,F1000W,2026,<16.1,uJy,programme 10046; not detected

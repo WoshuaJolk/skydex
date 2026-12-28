@@ -1,0 +1,76 @@
+{
+ "dips": [
+  {
+   "sector": 42,
+   "cycle": -29,
+   "depth_ppm": 782,
+   "error_ppm": 150
+  },
+  {
+   "sector": 43,
+   "cycle": -28,
+   "depth_ppm": 1146,
+   "error_ppm": 146
+  },
+  {
+   "sector": 70,
+   "cycle": 0,
+   "depth_ppm": 739,
+   "error_ppm": 152
+  },
+  {
+   "sector": 71,
+   "cycle": 1,
+   "depth_ppm": 871,
+   "error_ppm": 146
+  }
+ ],
+ "mean_depth_ppm": [
+  889,
+  74
+ ],
+ "chi2_of_single_depths": [
+  4.6,
+  3
+ ],
+ "missing_light_east_north_arcsec": [
+  -1.8,
+  2.1
+ ],
+ "errors_arcsec": [
+  1.9,
+  1.7
+ ],
+ "neighbours": [
+  {
+   "name": "Gaia DR3 91887977734885376",
+   "distance_arcsec": 21.5,
+   "G": 20.52,
+   "delta_chi2_against_star": 66.8
+  },
+  {
+   "name": "Gaia DR3 91888007799846144",
+   "distance_arcsec": 47.4,
+   "G": 18.09,
+   "delta_chi2_against_star": 73.5
+  },
+  {
+   "name": "Gaia DR3 91888042160826624",
+   "distance_arcsec": 52.3,
+   "G": 21.03,
+   "delta_chi2_against_star": 79.4
+  },
+  {
+   "name": "Gaia DR3 91887874655985408",
+   "distance_arcsec": 53.2,
+   "G": 20.02,
+   "delta_chi2_against_star": 77.0
+  },
+  {
+   "name": "Gaia DR3 91887870360885376",
+   "distance_arcsec": 64.8,
+   "G": 18.92,
+   "delta_chi2_against_star": 74.9
+  }
+ ]
+}

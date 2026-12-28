@@ -1,0 +1,5 @@
+name,right_ascension,declination,brightest_visit,magnitude_4.6,error,color_3.4_minus_4.6,color_error,half_a_year_before,half_a_year_later,a_year_later
+J1747-2823,17:47:42.5,-28:23:03,2023-09,6.95,0.13,3.20,0.14,already there: 8.6 or brighter; 11.86 +- 0.13 at 3.4,9.90 +- 0.07: fainter by 2.96 +- 0.15,WISE had ended
+J1754-2633,17:54:03.8,-26:33:56,2022-03,8.10,0.10,0.59,0.13,nothing down to 12.0,nothing sure down to 11.2: fainter by at least 3.1,fainter by at least 4.1 (12.24 +- 0.15 measured once and not repeated by the second reader)
+J1752-2611,17:52:48.6,-26:11:22,2018-09,7.42,0.14,1.25,0.17,nothing down to 11.6,11.04 +- 0.08: fainter by 3.6; perhaps mixed with a neighbor 2 arcsec away,nothing down to 11.5: fainter by at least 4.1
+J1801-2320,18:01:26.3,-23:20:35,2021-03,7.65,0.08,1.87,0.10,nothing down to 12.0,11.23 +- 0.11: fainter by 3.6,nothing down to 12.0: fainter by at least 4.4

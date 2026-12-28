@@ -1,0 +1,445 @@
+{
+ "V fade >= 0.7 mag": {
+  "faders": "20/45",
+  "calm": "10/72",
+  "ratio": 3.2,
+  "p": 0.0004
+ },
+ "same, stars not seen before the rule was fixed": {
+  "faders": "15/35",
+  "calm": "6/62",
+  "ratio": 4.4,
+  "p": 0.00025
+ },
+ "V fade >= 1.0 mag": {
+  "faders": "7/45",
+  "calm": "0/72",
+  "ratio": null,
+  "p": 0.00092
+ },
+ "same, without [W60] B90 among the comparison stars": {
+  "faders": "20/45",
+  "calm": "10/71",
+  "ratio": 3.2,
+  "p": 0.00043
+ },
+ "V brightening >= 0.7 mag": {
+  "faders": "9/45",
+  "calm": "3/72",
+  "ratio": 4.8,
+  "p": 0.01
+ },
+ "same, faders whose second-faintest Gaia visit is also 0.5 mag down": {
+  "faders": "16/35",
+  "calm": "10/72",
+  "ratio": 3.3,
+  "p": 0.00061
+ },
+ "V brightening >= 0.5 mag": {
+  "faders": "22/45",
+  "calm": "8/72",
+  "ratio": 4.4,
+  "p": 8.6e-06
+ },
+ "rank correlation: Gaia scatter, ASAS-3 scatter": {
+  "r": 0.71,
+  "p": 6.6e-19,
+  "stars": 117
+ },
+ "  at fixed Ks, G, colour, Cloud": {
+  "r": 0.62,
+  "p": 2.7e-13,
+  "stars": 117
+ },
+ "  error of the first number": {
+  "error": 0.06,
+  "range95": [
+   0.58,
+   0.8
+  ]
+ },
+ "  error of the second number": {
+  "error": 0.07,
+  "range95": [
+   0.47,
+   0.73
+  ]
+ },
+ "  the first number with Gaia BP and RP in place of G": [
+  {
+   "r": 0.64,
+   "p": 8.3e-15,
+   "stars": 117
+  },
+  {
+   "r": 0.69,
+   "p": 1e-17,
+   "stars": 117
+  }
+ ],
+ "faders with BP and RP at their faintest G visit; BP down by 0.4 mag or more, RP by 0.3 or more": [
+  40,
+  38
+ ],
+ "V fade >= 0.7 mag, percent with 95% range": {
+  "faders": [
+   44,
+   31,
+   59
+  ],
+  "calm": [
+   14,
+   8,
+   24
+  ]
+ },
+ "  calm stars alone, scatter with scatter": [
+  0.75,
+  2e-14
+ ],
+ "  calm stars alone, fade with fade": [
+  0.66,
+  3.4e-10
+ ],
+ "  faders alone, scatter with scatter": [
+  0.23,
+  0.13
+ ],
+ "  faders alone, fade with fade": [
+  0.096,
+  0.53
+ ],
+ "rank correlation: Gaia fade, ASAS-3 fade": {
+  "r": 0.6,
+  "p": 7.3e-13,
+  "stars": 117
+ },
+ "  at fixed Ks, G, colour, Cloud ": {
+  "r": 0.53,
+  "p": 1.6e-09,
+  "stars": 117
+ },
+ "  also at fixed total Gaia scatter": {
+  "r": 0.13,
+  "p": 0.16,
+  "stars": 117
+ },
+ "  instead at fixed total ASAS-3 scatter": {
+  "r": 0.02,
+  "p": 0.87,
+  "stars": 117
+ },
+ "  instead at fixed Gaia scatter outside the main fade": {
+  "r": 0.24,
+  "p": 0.011,
+  "stars": 117
+ },
+ "Gaia scatter outside the main fade, ASAS-3 fade, same fixed": {
+  "r": 0.5,
+  "p": 1.5e-08,
+  "stars": 117
+ },
+ "Gaia scatter outside the main fade, median": {
+  "faders": 0.2,
+  "calm": 0.081,
+  "p": 1e-16
+ },
+ "faders whose scatter outside the fade is below the 75th percentile of the calm stars": 0,
+ "V fade >= 0.7 mag by Gaia fade": {
+  "0-0.15": "0/24",
+  "0.15-0.25": "4/29",
+  "0.25-0.35": "6/19",
+  "0.5-0.65": "8/19",
+  "0.65-0.8": "6/15",
+  "0.8-9": "6/11"
+ },
+ "labels shuffled inside the matched groups": {
+  "groups": 40,
+  "observed": 18,
+  "shuffled_mean": 10.2,
+  "shuffles": 100000,
+  "shuffles_reaching_it": 13
+ },
+ "stars of the Skydex entry": {
+  "[W60] A80": {
+   "bins": 4,
+   "v_fade": null
+  },
+  "HV 1004": {
+   "bins": 66,
+   "v_fade": 0.61,
+   "year": 2005.8,
+   "deepest_single_bin": 0.78,
+   "scatter": 0.386
+  },
+  "SP77 44-13": {
+   "bins": 77,
+   "v_fade": 0.38,
+   "year": 2007.0,
+   "deepest_single_bin": 0.38,
+   "scatter": 0.17
+  },
+  "HV 2228": {
+   "bins": 66,
+   "v_fade": 0.53,
+   "year": 2002.5,
+   "deepest_single_bin": 0.53,
+   "scatter": 0.171
+  },
+  "PMMR 116": {
+   "bins": 66,
+   "v_fade": 0.72,
+   "year": 2008.5,
+   "deepest_single_bin": 0.72,
+   "scatter": 0.297
+  },
+  "HV 5848": {
+   "bins": 69,
+   "v_fade": 0.58,
+   "year": 2006.1,
+   "deepest_single_bin": 0.58,
+   "scatter": 0.232
+  },
+  "[W60] C2": {
+   "bins": 78,
+   "v_fade": 0.62,
+   "year": 2003.4,
+   "deepest_single_bin": 0.62,
+   "scatter": 0.211
+  },
+  "HV 5845": {
+   "bins": 78,
+   "v_fade": 1.24,
+   "year": 2007.1,
+   "deepest_single_bin": 1.24,
+   "scatter": 0.471
+  },
+  "HV 832": {
+   "bins": 77,
+   "v_fade": 1.0,
+   "year": 2003.6,
+   "deepest_single_bin": 1.0,
+   "scatter": 0.333
+  },
+  "PMMR 83": {
+   "bins": 73,
+   "v_fade": 0.07,
+   "year": 2001.9,
+   "deepest_single_bin": 0.12,
+   "scatter": 0.06
+  },
+  "HV 990": {
+   "bins": 77,
+   "v_fade": 1.07,
+   "year": 2003.2,
+   "deepest_single_bin": 1.07,
+   "scatter": 0.428
+  }
+ },
+ "  with enough bins, with a V fade >= 0.7 mag": [
+  10,
+  4
+ ],
+ "four more stars of the sample that other Skydex entries list for fades": {
+  "HV 916": {
+   "bins": 70,
+   "v_fade": 1.58,
+   "year": 2005.0,
+   "deepest_single_bin": 1.58,
+   "scatter": 0.635
+  },
+  "2MASS J05202362-6933268": {
+   "bins": 66,
+   "v_fade": 0.98,
+   "year": 2005.3,
+   "deepest_single_bin": 0.98,
+   "scatter": 0.376
+  },
+  "SP77 45-62": {
+   "bins": 77,
+   "v_fade": 0.45,
+   "year": 2008.8,
+   "deepest_single_bin": 0.45,
+   "scatter": 0.214
+  },
+  "HV 5961": {
+   "bins": 77,
+   "v_fade": 0.46,
+   "year": 2003.9,
+   "deepest_single_bin": 0.46,
+   "scatter": 0.197
+  }
+ },
+ "published cases": {
+  "[W60] B90": {
+   "bins": 55,
+   "v_fade": 0.27,
+   "year": 2001.6,
+   "deepest_single_bin": 0.27,
+   "scatter": 0.115
+  },
+  "HV 11423": {
+   "bins": 66,
+   "v_fade": 0.92,
+   "year": 2001.8,
+   "deepest_single_bin": 0.92,
+   "scatter": 0.399
+  }
+ },
+ "PMMR 116, V below its median": {
+  "mid 2003": [
+   0.28,
+   0.31,
+   0.24,
+   0.05
+  ],
+  "late 2005": [
+   0.39,
+   0.35,
+   0.37,
+   0.42,
+   0.44,
+   0.47,
+   0.43,
+   0.39
+  ],
+  "early 2007": [
+   0.38,
+   0.4,
+   0.43
+  ],
+  "June to August 2008": [
+   0.72,
+   0.68,
+   0.71
+  ]
+ },
+ "  comparison stars of the Small Cloud, June to August 2008": {
+  "stars": 10,
+  "median": -0.01,
+  "single_stars": [
+   -0.16,
+   -0.11,
+   -0.11,
+   -0.07,
+   -0.02,
+   0.01,
+   0.02,
+   0.07,
+   0.15,
+   0.33
+  ]
+ },
+ "  Gaia DR4 4687481024294949376 (0.4 deg away, same field), same months": [
+  0.9,
+  0.9,
+  0.67
+ ],
+ "  Gaia DR4 4687408765770723200 (0.13 deg away, same field), same months": [
+  0.2,
+  0.1,
+  0.04
+ ],
+ "  Gaia DR4 4685894639522689536 (PMMR 83, 0.6 deg away, same field), same months": [
+  0.05,
+  -0.0,
+  -0.06
+ ],
+ "HV 1004, B at its low spells": {
+  "August 1944": {
+   "plates": 5,
+   "median": 16.2,
+   "brightest": 16.1,
+   "faintest": 16.2
+  },
+  "July to September 1946": {
+   "plates": 12,
+   "median": 16.2,
+   "brightest": 16.0,
+   "faintest": 16.4
+  },
+  "September 1948 to January 1949": {
+   "plates": 29,
+   "median": 15.9,
+   "brightest": 15.4,
+   "faintest": 16.3
+  },
+  "17 February 1949": {
+   "plates": 1,
+   "median": 16.9,
+   "brightest": 16.9,
+   "faintest": 16.9
+  },
+  "9 November 1950": {
+   "plates": 1,
+   "median": 16.5,
+   "brightest": 16.5,
+   "faintest": 16.5
+  },
+  "October 1952": {
+   "plates": 2,
+   "median": 16.7,
+   "brightest": 16.4,
+   "faintest": 17.0
+  }
+ },
+ "  back up, 26 December 1953 to 3 January 1954": [
+  15.1,
+  15.8,
+  15.7
+ ],
+ "  plates that do not list the star and are not drawn": {
+  "not listed, image not checked": 6,
+  "not listed, but seen on other plates of the same night": 3
+ },
+ "  not seen, checked on the image, plate limits": [
+  16.8,
+  16.8,
+  17.2
+ ],
+ "planted fades of 1 mag recovered": "466/570",
+ "scatter correlation, comparison stars drawn up to their share of the parent list (324 to 50)": 0.75,
+ "second agent, V fade >= 0.7 mag": {
+  "all": [
+   "29/52",
+   "18/170"
+  ],
+  "strict": [
+   "22/48",
+   "13/156"
+  ],
+  "mag1": [
+   "28/52",
+   "26/170"
+  ],
+  "mag2": [
+   "34/52",
+   "34/170"
+  ],
+  "mag3": [
+   "32/52",
+   "51/170"
+  ],
+  "mag4": [
+   "31/52",
+   "65/170"
+  ],
+  "all, nearest comparison star only": [
+   "25/46",
+   "9/45"
+  ],
+  "all, comparison stars that are not in the first sample": "6/107",
+  "faders also in the first sample": "45/52",
+  "strict, faders also in the first sample": "42/48",
+  "comparison stars also in the first sample": "63/170"
+ },
+ "Harvard plates, episodes of 0.6 mag or more": {
+  "dimmers": "18 in 102 star-years, 11 stars",
+  "controls": "17 in 123 star-years, 13 stars",
+  "ratio": 1.27,
+  "range95": [
+   0.5,
+   3.2
+  ]
+ }
+}

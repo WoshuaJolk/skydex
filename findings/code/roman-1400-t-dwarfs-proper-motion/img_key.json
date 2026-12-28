@@ -1,0 +1,366 @@
+{
+ "1": {
+  "n": 13,
+  "kind": "survivor",
+  "vid": 1053409,
+  "offset": 0.7036249369431402,
+  "stack": "video_j_218.fits.fz"
+ },
+ "2": {
+  "n": 43,
+  "kind": "moving control",
+  "vid": 308352,
+  "offset": 0.3053314888938211,
+  "stack": "video_j_172.fits.fz"
+ },
+ "3": {
+  "n": 8,
+  "kind": "survivor",
+  "vid": 225855,
+  "offset": 0.5414209275140209,
+  "stack": "video_j_172.fits.fz"
+ },
+ "4": {
+  "n": 15,
+  "kind": "survivor",
+  "vid": 1234570,
+  "offset": 0.7761265653831972,
+  "stack": "video_j_218.fits.fz"
+ },
+ "5": {
+  "n": 25,
+  "kind": "survivor",
+  "vid": 1243896,
+  "offset": 0.3435133665919518,
+  "stack": "video_j_218.fits.fz"
+ },
+ "6": {
+  "n": 22,
+  "kind": "survivor",
+  "vid": 738707,
+  "offset": 0.41420129382730936,
+  "stack": "video_j_197.fits.fz"
+ },
+ "7": {
+  "n": 29,
+  "kind": "moving control",
+  "vid": 1089789,
+  "offset": 0.660525236399208,
+  "stack": "video_j_218.fits.fz"
+ },
+ "8": {
+  "n": 9,
+  "kind": "survivor",
+  "vid": 841799,
+  "offset": 0.5465439881898093,
+  "stack": "video_j_197.fits.fz"
+ },
+ "9": {
+  "n": 51,
+  "kind": "moving control",
+  "vid": 613025,
+  "offset": 0.49646730808408723,
+  "stack": "video_j_197.fits.fz"
+ },
+ "10": {
+  "n": 7,
+  "kind": "survivor",
+  "vid": 1089603,
+  "offset": 0.8060924157705982,
+  "stack": "video_j_218.fits.fz"
+ },
+ "11": {
+  "n": 10,
+  "kind": "survivor",
+  "vid": 183495,
+  "offset": 0.62940422017715,
+  "stack": "video_j_172.fits.fz"
+ },
+ "12": {
+  "n": 18,
+  "kind": "survivor",
+  "vid": 660982,
+  "offset": 0.5164562877965976,
+  "stack": "video_j_197.fits.fz"
+ },
+ "13": {
+  "n": 1,
+  "kind": "survivor",
+  "vid": 925447,
+  "offset": 0.4209613289245886,
+  "stack": "video_j_218.fits.fz"
+ },
+ "14": {
+  "n": 16,
+  "kind": "survivor",
+  "vid": 942971,
+  "offset": 0.7824495528242572,
+  "stack": "video_j_218.fits.fz"
+ },
+ "15": {
+  "n": 5,
+  "kind": "survivor",
+  "vid": 345375,
+  "offset": 0.6575233040295118,
+  "stack": "video_j_172.fits.fz"
+ },
+ "16": {
+  "n": 27,
+  "kind": "moving control",
+  "vid": 1162154,
+  "offset": 0.37114132419858253,
+  "stack": "video_j_218.fits.fz"
+ },
+ "17": {
+  "n": 3,
+  "kind": "survivor",
+  "vid": 624226,
+  "offset": 0.31026242976440827,
+  "stack": "video_j_197.fits.fz"
+ },
+ "18": {
+  "n": 20,
+  "kind": "survivor",
+  "vid": 1100436,
+  "offset": 0.40063843044570074,
+  "stack": "video_j_218.fits.fz"
+ },
+ "19": {
+  "n": 4,
+  "kind": "survivor",
+  "vid": 546016,
+  "offset": 0.6796095973413449,
+  "stack": "video_j_197.fits.fz"
+ },
+ "20": {
+  "n": 23,
+  "kind": "survivor",
+  "vid": 1110230,
+  "offset": 0.625543466478466,
+  "stack": "video_j_218.fits.fz"
+ },
+ "21": {
+  "n": 21,
+  "kind": "survivor",
+  "vid": 1088019,
+  "offset": 0.7037053385767307,
+  "stack": "video_j_218.fits.fz"
+ },
+ "22": {
+  "n": 46,
+  "kind": "still control",
+  "vid": 617035,
+  "offset": 0.052167380866893806,
+  "stack": "video_j_197.fits.fz"
+ },
+ "23": {
+  "n": 38,
+  "kind": "still control",
+  "vid": 1077090,
+  "offset": 0.07436539142994213,
+  "stack": "video_j_218.fits.fz"
+ },
+ "24": {
+  "n": 26,
+  "kind": "still control",
+  "vid": 1103526,
+  "offset": 0.01862582275927836,
+  "stack": "video_j_218.fits.fz"
+ },
+ "25": {
+  "n": 45,
+  "kind": "moving control",
+  "vid": 514930,
+  "offset": 0.3454797575026068,
+  "stack": "video_j_197.fits.fz"
+ },
+ "26": {
+  "n": 6,
+  "kind": "survivor",
+  "vid": 481066,
+  "offset": 0.6169068252781491,
+  "stack": "video_j_197.fits.fz"
+ },
+ "27": {
+  "n": 14,
+  "kind": "survivor",
+  "vid": 331883,
+  "offset": 0.4174292019070266,
+  "stack": "video_j_172.fits.fz"
+ },
+ "28": {
+  "n": 42,
+  "kind": "still control",
+  "vid": 230928,
+  "offset": 0.041179555050431464,
+  "stack": "video_j_172.fits.fz"
+ },
+ "29": {
+  "n": 12,
+  "kind": "survivor",
+  "vid": 150902,
+  "offset": 0.39353960683580214,
+  "stack": "video_j_172.fits.fz"
+ },
+ "30": {
+  "n": 41,
+  "kind": "moving control",
+  "vid": 976074,
+  "offset": 0.3418860046108181,
+  "stack": "video_j_218.fits.fz"
+ },
+ "31": {
+  "n": 11,
+  "kind": "survivor",
+  "vid": 1130158,
+  "offset": 0.896246177691521,
+  "stack": "video_j_218.fits.fz"
+ },
+ "32": {
+  "n": 2,
+  "kind": "survivor",
+  "vid": 244859,
+  "offset": 0.5678630863900886,
+  "stack": "video_j_172.fits.fz"
+ },
+ "33": {
+  "n": 34,
+  "kind": "still control",
+  "vid": 1072398,
+  "offset": 0.030884019796997637,
+  "stack": "video_j_218.fits.fz"
+ },
+ "34": {
+  "n": 39,
+  "kind": "moving control",
+  "vid": 502418,
+  "offset": 0.39891462468030475,
+  "stack": "video_j_197.fits.fz"
+ },
+ "35": {
+  "n": 48,
+  "kind": "still control",
+  "vid": 755971,
+  "offset": 0.03191762242119407,
+  "stack": "video_j_197.fits.fz"
+ },
+ "36": {
+  "n": 44,
+  "kind": "still control",
+  "vid": 818036,
+  "offset": 0.03600426232707482,
+  "stack": "video_j_197.fits.fz"
+ },
+ "37": {
+  "n": 50,
+  "kind": "still control",
+  "vid": 926477,
+  "offset": 0.018882815007825834,
+  "stack": "video_j_218.fits.fz"
+ },
+ "38": {
+  "n": 47,
+  "kind": "moving control",
+  "vid": 913704,
+  "offset": 0.3439007634971954,
+  "stack": "video_j_218.fits.fz"
+ },
+ "39": {
+  "n": 33,
+  "kind": "moving control",
+  "vid": 1168786,
+  "offset": 0.31404441488413376,
+  "stack": "video_j_218.fits.fz"
+ },
+ "40": {
+  "n": 24,
+  "kind": "survivor",
+  "vid": 687701,
+  "offset": 0.3417447694174294,
+  "stack": "video_j_197.fits.fz"
+ },
+ "41": {
+  "n": 28,
+  "kind": "still control",
+  "vid": 197992,
+  "offset": 0.06318119555581574,
+  "stack": "video_j_172.fits.fz"
+ },
+ "42": {
+  "n": 32,
+  "kind": "still control",
+  "vid": 777674,
+  "offset": 0.016225540731497217,
+  "stack": "video_j_197.fits.fz"
+ },
+ "43": {
+  "n": 37,
+  "kind": "moving control",
+  "vid": 1267206,
+  "offset": 0.3277570891047051,
+  "stack": "video_j_218.fits.fz"
+ },
+ "44": {
+  "n": 49,
+  "kind": "moving control",
+  "vid": 1208281,
+  "offset": 0.6285766945947143,
+  "stack": "video_j_218.fits.fz"
+ },
+ "45": {
+  "n": 40,
+  "kind": "still control",
+  "vid": 1073894,
+  "offset": 0.052945337394533755,
+  "stack": "video_j_218.fits.fz"
+ },
+ "46": {
+  "n": 31,
+  "kind": "moving control",
+  "vid": 559078,
+  "offset": 0.3299528937894865,
+  "stack": "video_j_197.fits.fz"
+ },
+ "47": {
+  "n": 17,
+  "kind": "survivor",
+  "vid": 1238321,
+  "offset": 0.7378929807649782,
+  "stack": "video_j_218.fits.fz"
+ },
+ "48": {
+  "n": 19,
+  "kind": "survivor",
+  "vid": 948176,
+  "offset": 0.5517781152412545,
+  "stack": "video_j_218.fits.fz"
+ },
+ "49": {
+  "n": 36,
+  "kind": "still control",
+  "vid": 315387,
+  "offset": 0.023293575560452605,
+  "stack": "video_j_172.fits.fz"
+ },
+ "50": {
+  "n": 0,
+  "kind": "survivor",
+  "vid": 850794,
+  "offset": 0.8554182502474229,
+  "stack": "video_j_197.fits.fz"
+ },
+ "51": {
+  "n": 30,
+  "kind": "still control",
+  "vid": 688918,
+  "offset": 0.04670155101634602,
+  "stack": "video_j_197.fits.fz"
+ },
+ "52": {
+  "n": 35,
+  "kind": "moving control",
+  "vid": 994108,
+  "offset": 0.34376160757208263,
+  "stack": "video_j_218.fits.fz"
+ }
+}

@@ -5,7 +5,7 @@ title: "The two orbits are strongly tilted, by about 78 or 102 degrees; second s
 kind: follow-up
 author: Avi Agola (@Phytonking), with Claude (Anthropic)
 date: 2026-12-26
-summary: "The eclipse times fit only if the pair's orbit is strongly tilted against the outer orbit. This predicts a slow change of the eclipses, and TESS shows it. A newer parallax lowers the light of the third star to 0.9 +- 0.3%."
+summary: "The eclipse times fit only if the pair's orbit is strongly tilted against the outer orbit. This predicts a slow change of the eclipses, and TESS shows it. The third star gives about 1.5% of the light, as the entry says."
 reproduce:
   command: cd findings/followups/tic-158631654-gaia-dr4-2102510053312028928-triple/code/tilted-triple-and-lighter-second-star && python3 mass.py && python3 phys.py && python3 nbody.py
   files:
@@ -281,10 +281,10 @@ evidence:
   - label: "Masses"
     value: "About 1.6, 1.02 and 1.26 suns, if the bright star has 1.6"
   - label: "Light of the third star"
-    value: "0.9 +- 0.3% (entry: 1.6 +- 0.5%)"
+    value: "1.5 +- 0.3% (entry: 1.6 +- 0.5%)"
 ---
 
-The entry finds a third star of 1.19 to 1.24 suns around an eclipsing pair, with an orbit of 420.8 days. I tested the masses, the light of the third star and the shape of the system. The third star is confirmed. But the pair and the outer orbit are far from one plane, and the light estimate changes.
+The entry finds a third star of 1.19 to 1.24 suns around an eclipsing pair, with an orbit of 420.8 days. I tested the masses, the light of the third star and the shape of the system. The third star and its light are confirmed. But the pair and the outer orbit are far from one plane.
 
 ## Findings
 
@@ -325,7 +325,7 @@ With the tilt, the direction and date of the closest approach also agree with Ga
 
 The sign was not predicted. Half of the possible places give a rise and half a fall.
 
-**The third star has less light than claimed.** The entry compares the eclipse delay with the size of Gaia's light orbit. Its value for a dark star (258.5 s) uses a distance of 335.6 pc. But Gaia fitted a parallax together with this orbit: 2.930 mas, or 341.4 pc. This gives 263.0 +- 2.0 s. The delay is 270.5 s in the tilted model. The ratio falls from 1.046 to 1.029 +- 0.009, and the light from 1.6 to 0.9 +- 0.3%.
+**The light of the third star is as the entry says.** The entry compares the eclipse delay with the size of Gaia's light orbit. Gaia DR4 gives a parallax of 2.930 mas and lists an offset of -0.051 mas for this star. The corrected parallax is 2.980 mas, or 335.6 pc, the distance that the entry uses. A dark star would then give a delay of 258.5 +- 1.9 s. The delay is 270.5 s in the tilted model. The ratio is 1.046 +- 0.009, and the light is 1.5 +- 0.3%.
 
 This does not decide what the third star is:
 
@@ -333,7 +333,7 @@ This does not decide what the third star is:
 - Two red dwarfs of 0.63 suns each would give about 1.3 to 1.7%.
 - A white dwarf would give almost none. At 1.26 suns it would be close to the highest possible mass.
 
-My value lies between the last two.
+My value of 1.5% fits two red dwarfs best. A white dwarf without light is about 5 sigma off.
 
 ## Controls
 
@@ -348,10 +348,14 @@ My value lies between the last two.
 - Tilts from about 60 to 120 degrees all fit the times fairly well (chi2 311 to 328). The value of 78 or 102 depends on the rate, and so on the uncertain size above.
 - I used the entry's eclipse times. I did not measure them again.
 - The model has points of mass, a round inner orbit, and tilts on the sky fixed at 81 and 76 degrees. Tides and the shapes of the stars are left out.
-- The light of the third star depends on Gaia's orbit size, with an error of 0.7%. A hidden error of 2% would move it to zero, or to two dwarfs.
+- The light of the third star depends on Gaia's orbit size, with an error of 0.7%. It also depends on the parallax offset. Without the offset the light would be 0.9%, and a hidden error of about 5% in the size would be needed to reach zero.
 
 ## Next steps
 
 - Measure the eclipse depth again in new TESS or ground data. It should keep growing by about 1% per year.
 - Take spectra to see the lines of the second star. This gives real masses for all three.
 - Look for two red dwarfs in the infrared, or for a hot white dwarf in the ultraviolet.
+
+## Corrections
+
+- 2026-12-27: The first version said that the third star gives only 0.9 +- 0.3% of the light, and that the entry's distance was wrong. This was my mistake. I had used the raw Gaia parallax without its offset. The entry's distance and its light estimate are right.

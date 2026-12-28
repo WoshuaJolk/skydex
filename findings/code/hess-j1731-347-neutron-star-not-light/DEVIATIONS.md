@@ -100,3 +100,25 @@ The p-values come from the chi-square law. The planned simulations of the qualit
 - **The 2014 pn data** no longer lower the mass once the response is repaired: 1.43 from 1.5 keV, 1.46 from 1 keV.
 - **Made-up data:** in 50 fake data sets the 68% range held the true mass 35 times (distance free) and 34 times (2.5 kpc), the 95% range 48 times. None of the 25 fakes of a 0.77-Sun star gave a ratio as large as the real star.
 - **Range of light, dust stars, random start** changed one at a time move the main number between 1.21 and 1.28.
+
+# The third round
+
+`third_round/PLAN3.md` was written at 09:16 UTC on 27 December 2026, before any of its tests was run. Afterwards only paths, working names and one wrong clock time in the title were changed.
+
+| planned | done | result |
+|---|---|---|
+| A. pulses and hidden patches | yes | no pulse. One hot patch is unlikely up to 2 kpc. Two opposite patches, and any patch at 2.5 kpc, cannot be excluded |
+| B. no cut, no pn | yes | by the letter of the plan **not robust**: at 2.5 kpc the two energy ranges agree (1.24 and 1.33), with the distance free they differ by 0.153 where 0.15 was allowed. The full range does not pull the mass below 1.0 |
+| C. distance | yes | no upper limit; the link with the massive star is about 50:50 |
+| D. odds of normal against light | yes | within 10 to 1 either way: "the data cannot tell" |
+
+- **Pulses.** NICER was left out: the star gives about a fifth of its counts at 1 keV. Three full-frame XMM-Newton observations were added for periods above 0.15 s. A first search showed two false signals, made by our own time bins beating with the camera frames; the bins were changed and nothing else.
+  The 1.01 s candidate of Halpern & Gotthelf (2010) is absent in the longer 2014 data.
+- **Patches.** The fits allow a whole range of patches, from 36% of the star at 2.1 million K to 0.3% at 4 million K. The small, hot ones hide best. If the surface shone evenly in all directions, two patches would hide in 47% of orientations at 1.81 kpc, not 2%, for the best patch.
+- **Test B.** The pull to lower masses comes from 5 to 8 keV, not from soft light. In 68 made-up stars the true mass lay inside the 68% range 43 times and inside the 95% range 67 times. MOS response files contain ESA's own correction towards pn; without it 1.18 instead of 1.24.
+  The lamp shows no missing tail in MOS.
+- **Test C changed after a first run.** The first version gave a 90% chance that the massive star belongs to the neutron star. Two ingredients were then added: fast O stars have fewer massive neighbours, and few supernovae set such a star free. Both weaken the link.
+  If the remnant touches the dust cloud, the distance is about 2.0 to 2.2 kpc; this is the strongest rival.
+- **Test D.** The method was changed to importance sampling after the first evidences were seen; a second method agrees within 0.15 in ln. The share of hidden orientations was computed for 1.4 Suns and carbon, and used for light stars and hydrogen too. At 2.5 kpc none of 27 made-up stars (18 light, 9 normal) gave odds above 10 to 1 for the wrong side.
+- **An error in the second round.** The loss of light by dust was 8 to 11% too small near 0.6 keV. Only fits that use light below 1 keV together with image dust were touched. Rerun with the 2022 recipe: 0.84, 1.01 and 1.16 (carbatm), 0.61, 0.73 and 1.01 (nsx) for the public response, the repaired one, and the repaired one with extra pn errors.
+  Before: 1.01 and 0.75 for the repaired one, 1.16 and 0.91 with extra errors. The main numbers use 1 to 5 keV and did not change.

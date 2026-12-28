@@ -1,0 +1,1 @@
+for t in gaiadr4.nss_two_body_orbit gaiadr3.nss_two_body_orbit; do echo "== $t"; curl -s -m 50 -G "https://gea.esac.esa.int/tap-server/tap/sync" --data-urlencode "REQUEST=doQuery" --data-urlencode "LANG=ADQL" --data-urlencode "FORMAT=csv" --data-urlencode "QUERY=SELECT * FROM $t WHERE source_id=6523430323281262208" > nss_$(echo $t | cut -c1-7).csv; done

@@ -1,0 +1,28 @@
+scan times -2.54 to 2.55, speed times -2.79 to 2.55 (yr from 2017.5)
+no parallax shift, free period: chi2 102.9 | P 5828+-264 d e 0.220+-0.025 K 8.62+-0.11 i 59.9+-0.6 parallax 2.098+-0.010 photocentre/giant 0.925+-0.017 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.05 Msun, light share 3.9+-0.9 %
+     giant 2.36: companion 2.29 Msun, light share 3.7+-0.8 %
+parallax +0.02: chi2 102.9 | P 5828+-264 d e 0.220+-0.025 K 8.62+-0.11 i 59.9+-0.6 parallax 2.098+-0.010 photocentre/giant 0.917+-0.017 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.05 Msun, light share 4.3+-0.9 %
+     giant 2.36: companion 2.29 Msun, light share 4.1+-0.8 %
+parallax +0.04: chi2 102.9 | P 5828+-264 d e 0.220+-0.025 K 8.62+-0.11 i 59.9+-0.6 parallax 2.098+-0.010 photocentre/giant 0.908+-0.017 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.05 Msun, light share 4.8+-0.9 %
+     giant 2.36: companion 2.29 Msun, light share 4.5+-0.8 %
+entry period 5888+-32: chi2 103.0 | P 5887+-32 d e 0.226+-0.005 K 8.62+-0.10 i 59.8+-0.4 parallax 2.098+-0.010 photocentre/giant 0.923+-0.013 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.06 Msun, light share 4.0+-0.7 %
+     giant 2.36: companion 2.30 Msun, light share 3.8+-0.6 %
+entry period, parallax +0.02: chi2 103.0 | P 5887+-32 d e 0.226+-0.005 K 8.62+-0.10 i 59.8+-0.4 parallax 2.098+-0.010 photocentre/giant 0.914+-0.012 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.06 Msun, light share 4.5+-0.6 %
+     giant 2.36: companion 2.30 Msun, light share 4.2+-0.6 %
+entry period, parallax +0.04: chi2 103.0 | P 5887+-32 d e 0.226+-0.005 K 8.62+-0.10 i 59.8+-0.4 parallax 2.098+-0.010 photocentre/giant 0.906+-0.012 | scan 71/80 speed 32/37 HG 0.0
+     giant 1.89: companion 2.06 Msun, light share 4.9+-0.6 %
+     giant 2.36: companion 2.30 Msun, light share 4.6+-0.6 %
+DARK companion: chi2 137.6 | P 5872+-32 d e 0.223+-0.005 K 8.20+-0.10 i 60.7+-0.4 parallax 2.083+-0.010 photocentre/giant 1.000+-0.014 | scan 81/80 speed 49/37 HG 8.0
+     giant 1.89: companion 1.88 Msun, light share 0.0+-0.7 %
+     giant 2.36: companion 2.11 Msun, light share 0.0+-0.6 %
+DARK companion, parallax +0.02: chi2 146.4 | P 5870+-32 d e 0.223+-0.005 K 8.15+-0.10 i 60.8+-0.4 parallax 2.081+-0.010 photocentre/giant 1.000+-0.014 | scan 83/80 speed 53/37 HG 9.9
+     giant 1.89: companion 1.86 Msun, light share 0.0+-0.7 %
+     giant 2.36: companion 2.08 Msun, light share 0.0+-0.6 %
+DARK companion, parallax +0.04: chi2 156.0 | P 5868+-32 d e 0.223+-0.005 K 8.10+-0.10 i 60.9+-0.4 parallax 2.079+-0.010 photocentre/giant 1.000+-0.014 | scan 85/80 speed 58/37 HG 11.9
+     giant 1.89: companion 1.84 Msun, light share 0.0+-0.7 %
+     giant 2.36: companion 2.06 Msun, light share 0.0+-0.6 %

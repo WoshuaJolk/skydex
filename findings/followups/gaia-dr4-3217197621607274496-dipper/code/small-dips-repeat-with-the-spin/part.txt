@@ -1,0 +1,4 @@
+n 470 corr star-background 0.13 star-reference 0.09; size sd star 0.0122 ref 0.0036 bg 0.191
+after removing background and reference pixels       match 0.29+0.35  best period 4.67  share of periods better 0.00  random order 0.000
+reference pixels                                     match 0.10+0.23  best period 5.08  share of periods better 0.02  random order 0.033
+background                                           match 0.26+0.11  best period 4.83  share of periods better 0.00  random order 0.007

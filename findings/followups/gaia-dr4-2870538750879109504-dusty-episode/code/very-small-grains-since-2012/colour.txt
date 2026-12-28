@@ -1,0 +1,23 @@
+g/r slow phase, ZTF 2018 to 2020   1.55 +- 0.03 (n 147)
+g/r deep dip, nights               1.61 +- 0.10 (n 5)
+g/r second group, Nov 2020         1.21 +- 0.41 (n 8)
+pairs of g and r within 0.15 d in the deep dip:
+   59112.302 g 0.50(0.02) r 0.30 at +0.048 d ratio 1.66
+   59112.313 g 0.51(0.02) r 0.30 at +0.038 d ratio 1.70
+   59115.227 g 4.59(0.20) r 2.79 at +0.051 d ratio 1.65
+   59115.272 g 3.94(0.16) r 2.79 at +0.006 d ratio 1.41
+   59116.247 g 1.52(0.03) r 0.91 at +0.124 d ratio 1.68
+   59117.302 g 2.39(0.06) r 1.58 at +0.075 d ratio 1.51
+   59118.375 g 1.26(0.03) r 0.94 at -0.051 d ratio 1.34
+Gaia groups of visits 33
+BP/RP Gaia 2014 to 2020            1.96 +- 0.14 (n 31)
+BP/G                               1.48 +- 0.08 (n 29)
+G/RP                               1.35 +- 0.04 (n 31)
+expected: law | g/r small, g/r at r=2.5 | BP/RP, G/RP, BP/G small
+grey                             1.00 1.00 | 1.00 1.00 1.00
+1/wavelength (soot)              1.33 1.32 | 1.44 1.19 1.21
+interstellar R 5.5               1.26 1.26 | 1.44 1.19 1.21
+interstellar R 3.1               1.40 1.39 | 1.64 1.27 1.29
+interstellar R 2.1               1.57 1.54 | 1.90 1.38 1.38
+wavelength^-2                    1.76 1.71 | 2.07 1.43 1.44
+smallest grains, wavelength^-4   3.03 2.68 | 4.12 2.16 1.90

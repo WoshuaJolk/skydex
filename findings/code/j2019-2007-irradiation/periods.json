@@ -1,0 +1,80 @@
+{
+  "title": "1 white dwarf binary candidate with a 115.11-minute cycle",
+  "report": "https://skydex.org/j2019-2007-irradiation",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "1816584798991898496": {
+      "designation": "Gaia DR4 1816584798991898496",
+      "candidate_type": "Possible irradiated binary",
+      "evidence": "ZTF measures 0.500 mag in r and 0.227 mag in g. Both colours peak together.",
+      "report": "https://skydex.org/j2019-2007-irradiation",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4170",
+      "version_merged_utc": "2026-12-27T05:05:18Z",
+      "source": "Gaia G",
+      "period_min": "115.1147022",
+      "period_s": "6906.882132",
+      "frequency_cpd": "12.5092622617",
+      "details": {
+        "ra_deg": 304.963887105695,
+        "dec_deg": 20.133027037741314,
+        "identifiers": [
+          "Gaia DR4 1816584798991898496",
+          "WDJ201951.33+200758.90"
+        ],
+        "measurements": [
+          {
+            "label": "Photometric period",
+            "value": "115.11470 min",
+            "dim": "131 Gaia visits over 1,861 days"
+          },
+          {
+            "label": "White dwarf mass estimate",
+            "value": "0.24 ± 0.16 M☉",
+            "dim": "Gentile Fusillo et al. (2021), single-star fit with a pure hydrogen atmosphere"
+          },
+          {
+            "label": "Green light",
+            "value": "0.227 mag peak to peak",
+            "dim": "503 ZTF g observations"
+          },
+          {
+            "label": "Red light",
+            "value": "0.500 mag peak to peak",
+            "dim": "533 ZTF r observations"
+          },
+          {
+            "label": "Red minus green maximum",
+            "value": "−0.008 cycle",
+            "dim": "Fitted at the Gaia period, with a common ZTF time origin"
+          },
+          {
+            "label": "Without the busiest night",
+            "value": "0.452 mag in red",
+            "dim": "52 measurements remain after removing 481 on MJD 60496"
+          }
+        ],
+        "prior_work": "Gentile Fusillo et al. listed a white dwarf candidate at this position. Here we measure how the 115-minute variation changes with colour."
+      },
+      "gaia_dr4_check": {
+        "source_id": "1816584798991898496",
+        "trial_min": "115.1147022",
+        "ls_frequency_cpd": 12.509195,
+        "ls_min": 115.11532117,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 12.509263,
+        "hybrid_min": 115.114695406,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 19.778582,
+        "phot_g_scanangle_sig24": 2.2474723,
+        "astro_scanangle_sig35": 1.7294179,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": 0.095753655
+      }
+    }
+  }
+}

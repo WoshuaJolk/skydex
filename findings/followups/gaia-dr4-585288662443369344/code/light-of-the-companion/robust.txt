@@ -1,0 +1,20 @@
+controls 2010 share more than 2, 2.5, 3.3 errors low 0.0458 0.0353 0.0269 high 0.0517 0.0229 0.0055
+eccentric controls e>0.5: 374 median ratio 1.000 (expected 0.989), share more than 3.3 low 0.0267
+seven random controls: summed chi2 of 24.6 or more in 0.1594
+the seven stars, (ratio-1)/error: [-1.1 -1.7  0.3 -1.  -2.4 -3.7 -2.7] median -1.73; seven random controls have a median as low in 0.00112; six of seven at -0.95 or lower in 0.00036
+base                             sum dark 24.7 | 1874 d1.2 p2.1 3082 d2.6 p16.6 3138 d0.1 p16.9 3454 d0.9 p0.0 4798 d4.6 p0.1 4858 d10.0 p2.6 5852 d5.4 p26.7
+no offset                        sum dark 8.0 | 1874 d0.1 p7.9 3082 d0.9 p26.0 3138 d0.5 p22.7 3454 d0.1 p1.0 4798 d1.7 p3.7 4858 d3.2 p6.8 5852 d1.4 p47.0
+half offset                      sum dark 15.2 | 1874 d0.5 p4.5 3082 d1.7 p20.5 3138 d0.3 p19.6 3454 d0.4 p0.2 4798 d3.0 p1.3 4858 d6.2 p4.5 5852 d3.2 p35.4
+dwarfs 0.3 mag fainter           sum dark 24.7 | 1874 d1.2 p0.2 3082 d2.6 p9.9 3138 d0.1 p10.9 3454 d0.9 p0.3 4798 d4.6 p0.6 4858 d10.0 p0.3 5852 d5.4 p15.7
+visible stars 0.1 Suns heavier   sum dark 24.7 | 1874 d1.2 p5.1 3082 d2.6 p29.2 3138 d0.1 p26.0 3454 d0.9 p0.1 4798 d4.6 p2.1 4858 d10.0 p6.0 5852 d5.4 p39.7
+0.1 lighter                      sum dark 24.7 | 1874 d1.2 p0.5 3082 d2.6 p8.7 3138 d0.1 p10.0 3454 d0.9 p0.3 4798 d4.6 p0.4 4858 d10.0 p0.6 5852 d5.4 p17.4
+0.2 lighter                      sum dark 24.7 | 1874 d1.2 p0.0 3082 d2.6 p3.3 3138 d0.1 p5.5 3454 d0.9 p0.4 4798 d4.6 p2.3 4858 d10.0 p0.0 5852 d5.4 p10.2
+no dust                          sum dark 24.7 | 1874 d1.2 p3.6 3082 d2.6 p20.6 3138 d0.1 p20.4 3454 d0.9 p0.0 4798 d4.6 p1.3 4858 d10.0 p3.8 5852 d5.4 p33.1
+base, best fits
+1874164131285937408 dark: 1.2, 1.35 Suns | pair: 2.1, 1.53 Suns, light 0.072, visible star 1.22
+3082412751767070720 dark: 2.6, 1.36 Suns | pair: 16.6, 1.34 Suns, light 0.057, visible star 1.01
+3138415654972991488 dark: 0.1, 1.34 Suns | pair: 16.9, 1.30 Suns, light 0.046, visible star 1.02
+345412574298262656 dark: 0.9, 1.27 Suns | pair: 0.0, 1.41 Suns, light 0.035, visible star 1.36
+4798783250633738496 dark: 4.6, 1.28 Suns | pair: 0.1, 1.55 Suns, light 0.076, visible star 1.32
+4858371279004216192 dark: 10.0, 1.35 Suns | pair: 2.6, 1.44 Suns, light 0.057, visible star 1.24
+585288662443369344 dark: 5.4, 1.62 Suns | pair: 26.7, 1.56 Suns, light 0.076, visible star 1.03

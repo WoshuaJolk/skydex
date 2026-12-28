@@ -1,0 +1,10 @@
+telescope,filter,date,value,unit,note
+Hubble,F814W,2020-11-05,19.77,AB mag,programme 15938; first reduction 19.78
+Hubble,F814W,2025-07-18,18.58,AB mag,programme 17809; first reduction 18.60
+Gaia,G,2014-2021,19.93,mag,median of 96 alert measurements before 2022
+Gaia,G,2023-02-06,18.53,mag,brightest
+ZTF,g,2026-11-03,19.74,mag,alert photometry
+ZTF,r,2026-11-03,18.91,mag,alert photometry
+Webb MIRI,F770W,2023-11,343,uJy,programme 2987; aperture; first reduction 231
+Webb MIRI,F1000W,2026,440,uJy,programme 10046; aperture; first reduction 349
+Webb MIRI,F1130W,2026,436,uJy,programme 10046; aperture; first reduction 343

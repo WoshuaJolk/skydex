@@ -1,0 +1,10 @@
+2027-01-15 2020 curve at MJD 59084: 0.8 (0.1 to 0.8) nearest ZTF night 3 d
+2027-02-15 2020 curve at MJD 59115: 2.4 (1.4 to 2.4) nearest ZTF night 9 d
+2027-03-01 2020 curve at MJD 59129: 2.4 (2.4 to 2.9) nearest ZTF night 3 d
+2027-03-15 2020 curve at MJD 59143: 3.2 (2.5 to 3.2) nearest ZTF night 7 d
+2027-04-01 2020 curve at MJD 59160: 3.2 (3.2 to 3.3) nearest ZTF night 6 d
+2027-05-01 2020 curve at MJD 59190: 2.8 (2.8 to 3.1) nearest ZTF night 8 d
+2027-06-01 2020 curve at MJD 59221: 2.2 (1.8 to 2.5) nearest ZTF night 33 d
+2027-07-15 2020 curve at MJD 59265: 1.6 (1.6 to 1.7) nearest ZTF night 0 d
+2027-08-15 2020 curve at MJD 59296: 0.8 (0.7 to 1.3) nearest ZTF night 5 d
+2027-09-15 2020 curve at MJD 59327: 0.3 (0.1 to 0.6) nearest ZTF night 3 d

@@ -1,0 +1,13 @@
+detections with a limit: 1184 of 1184
+band 1 epochs 779 detected 0.55 median limit 20.04 limit minus magnitude at detections: 5% -0.41 median 0.07
+band 2 epochs 917 detected 0.83 median limit 19.85 limit minus magnitude at detections: 5% -0.16 median 0.68
+  g limit 20.0: 194 epochs, detected 0.71
+  g limit 20.4: 258 epochs, detected 0.82
+  g limit 20.8: 23 epochs, detected 0.74
+real data 0.91
+put in dg/dr 0.70 -> measured 0.61 +- 0.07 (g detections 452)
+put in dg/dr 0.90 -> measured 0.74 +- 0.08 (g detections 448)
+put in dg/dr 1.00 -> measured 0.82 +- 0.09 (g detections 446)
+put in dg/dr 1.10 -> measured 0.90 +- 0.08 (g detections 443)
+put in dg/dr 1.20 -> measured 0.98 +- 0.09 (g detections 441)
+put in dg/dr 1.35 -> measured 1.07 +- 0.11 (g detections 440)

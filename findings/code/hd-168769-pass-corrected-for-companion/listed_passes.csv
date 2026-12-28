@@ -1,0 +1,20 @@
+hip,name,gaia_dr4,closest_listed,lists_within_1,Bailer-Jones_2015,Bailer-Jones_2018a,Bailer-Jones_2018b,Bailer-Jones_2022,StePPeD_3.3,Maeda,Vats,Taylor,guillochon,exploringtheuniverse,ours,ours_low,ours_high,when,word,remark
+89825,Gliese 710,4270814637616488064,0.052,10,0.267,0.076,0.068,0.064,0.052,0.052,0.052,0.053,0.052,0.053,0.051,0.046,0.057,1.279,holds,
+70890,Proxima Centauri,5853498713190525696,0.940,7,0.940,,,0.958,,0.958,0.979,0.979,0.969,0.979,0.979,0.967,0.990,0.026,holds,
+3829,van Maanen's star,2552928187080872832,0.952,1,0.952,,,,,,,,,,4.2,,,,falls,"holds by our rules, but only with a false speed (263 km/s): then 0.97"
+23714,HD 32816,3228991219548947328,0.383,5,,,,,0.806,0.888,1.478,0.418,0.499,0.383,0.459,0.191,3.508,-5.223,can't tell,"0.46 (0.19 to 3.51) is with Gaia's speed alone, chance within 1 parsec 87 in 100; with the older speed alone 1.48 (0.31 to 9.30), 39 in 100"
+57791,HD 102928,3598849446322133248,0.402,1,7.959,,5.335,,0.402,2.498,2.957,,,,7.771,2.851,15.163,-5.346,can't tell,Gaia's own orbit gives 1.4 parsecs and a chance of 24 in 100
+90112,HD 168769,6726602067616477056,0.815,3,1.108,2.056,,0.815,,0.913,,,0.932,,4.723,4.060,5.771,-2.048,falls,"by its companion; the range is too narrow, rather 3 to 5.5"
+94512,HD 179939,4306481867124380672,0.933,2,1.830,1.264,,,0.935,0.933,1.095,,,1.080,1.067,1.005,1.128,3.242,falls,"by Gaia's plain motion too, only just"
+85661,,4362793767434602752,0.593,1,0.593,,5.717,,,,,,,,3.631,1.958,5.191,1.680,falls,by Gaia's plain motion too
+23311,GJ 183,3211461469444773376,0.550,1,0.550,,8.177,,,,,,,,8.178,8.149,8.207,-0.059,falls,by Gaia's plain motion too
+91012,,4258121978471892864,0.486,1,0.486,7.958,8.818,,,,,,,,8.659,8.196,9.175,6.908,falls,by Gaia's plain motion too
+103738,Gamma Microscopii,6781898465857257472,0.826,1,0.826,,,,,,,,,,23.547,12.074,38.685,-6.673,falls,by Gaia's plain motion too
+22111,,3200442949888408320,0.872,1,,0.872,,,,,,,,,23.644,22.089,25.462,-11.098,falls,by Gaia's plain motion too
+75159,,6251546901899531776,0.761,1,0.761,,,,,,,,,,64,,,21,falls,"by Gaia's plain motion too; on a straight line, because it lies beyond the 12 million years we follow"
+42525,,913394034663259008,0.955,1,0.955,,,,,,,,,,,,,,not counted,can't have come that close at any speed
+55606,,3590767623539652864,0.689,1,0.689,,,,,,,,,,,,,,not counted,can't have come that close at any speed
+71683,Alpha Centauri A,,0.90,1,0.90,,,,,,,,,,,,,,not judged,no 26-year motion; nobody doubts this pass
+71681,Alpha Centauri B,,0.91,1,0.91,,,,,,,,,,,,,,not judged,no 26-year motion; nobody doubts this pass
+85605,,,0.10,1,0.10,,,,,,,,,,,,,,not judged,"no 26-year motion; doubtful measurements, as the author of the list says"
+63721,,,0.27,1,0.27,,,,,,,,,,,,,,not judged,"no 26-year motion; doubtful measurements, as the author of the list says"

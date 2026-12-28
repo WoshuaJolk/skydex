@@ -1,0 +1,17 @@
+6.366 d        P 6.3660  power g 0.140 r 0.156 Gaia 0.156 (P 6.3650)  sum 0.453
+1-f            P 1.1864  power g 0.111 r 0.072 Gaia 0.010 (P 1.1865)  sum 0.192
+1+f            P 0.8642  power g 0.065 r 0.111 Gaia 0.032 (P 0.8647)  sum 0.208
+2-f            P 0.5426  power g 0.032 r 0.018 Gaia 0.022 (P 0.5427)  sum 0.072
+2+f            P 0.4636  power g 0.020 r 0.151 Gaia 0.021 (P 0.4635)  sum 0.192
+half period    P 3.1830  power g 0.014 r 0.015 Gaia 0.033 (P 3.1818)  sum 0.062
+double period  P 12.7320  power g 0.006 r 0.008 Gaia 0.057 (P 12.7366)  sum 0.07
+Gaia visits, share of all trial periods (0.45-40 d) with more power than near 6.366 d: 0.0009
+same search window at 2000 random periods: better in 0.022
+g/r all, r 0.1 to 1.5    n 36  as measured 1.28+-0.03  neighbour removed 1.20+-0.03
+g/r autumn 2021          n 8  as measured 1.60+-0.12  neighbour removed 1.53+-0.13
+g/r Jun-Aug 2022         n 10  as measured 1.32+-0.04  neighbour removed 1.25+-0.04
+g/r Aug-Oct 2022         n 18  as measured 1.24+-0.03  neighbour removed 1.17+-0.03
+g/r shallow r<.5         n 16  as measured 1.36+-0.09  neighbour removed 1.30+-0.09
+g/r deep .7-1.5          n 16  as measured 1.26+-0.03  neighbour removed 1.18+-0.03
+neighbour share of normal r light 0.045; depth 3.19 -> star alone 5.180037481665186 for 0.2 mag fainter/brighter neighbour 4.477835820140359 10.386479091817108
+{'grey': 1.0, 'soot': 1.32, 'R5.5': 1.26, 'R3.1': 1.39, 'R2.1': 1.54}

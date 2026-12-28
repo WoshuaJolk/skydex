@@ -1,0 +1,6 @@
+source,year,ra_deg,dec_deg,note
+"SuperCOSMOS Science Archive, plate E228 (Edinburgh scan of the 1950 Palomar plate)",1950.94,66.7382758,24.7287794,"class 1 = not star-like"
+"GSC 2.3.2 (VizieR I/305), N9QM001443",1994.78,66.743454,24.731510,"class 3 = non-star"
+"SDSS DR16 (VizieR V/154)",2002.93,66.744611,24.731885,"class 3 = extended; g 21.73, r 19.53, i 20.62"
+"Pan-STARRS1 DR1 (VizieR II/349), 137670667455729335",2010.07,66.745426,24.732347,"mean of 5 detections"
+"Lopez et al. 2021, Table 7, HH 300D",2016.87,66.746667,24.733056,"given as 04 26 59.2 +24 43 59, rounded to 0.1 s and 1 arcsec"

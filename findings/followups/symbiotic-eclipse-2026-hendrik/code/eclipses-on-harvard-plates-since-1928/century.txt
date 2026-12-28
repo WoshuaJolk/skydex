@@ -1,0 +1,19 @@
+comparison stars 72
+nights on which at least 60% of the comparison stars are seen: 138; our star seen on 112, missing on 26
+free search of period and middle on plates alone, best five:
+   gain 33.7, period 1882, middle nearest to 2021 eclipse MJD 59420 (17 of 17 nights inside are low)
+   gain 33.7, period 1884, middle nearest to 2021 eclipse MJD 59450 (17 of 17 nights inside are low)
+   gain 33.7, period 1886, middle nearest to 2021 eclipse MJD 59480 (17 of 17 nights inside are low)
+   gain 33.7, period 1886, middle nearest to 2021 eclipse MJD 59490 (17 of 17 nights inside are low)
+   gain 33.7, period 1888, middle nearest to 2021 eclipse MJD 59510 (17 of 17 nights inside are low)
+modern middle, from start 2021 and end 2016: MJD 59404
+period 1881.0 with the modern middle: gain 33.7; inside eclipses low 17 of 17 nights, outside low 10 of 121
+period 1891.9 with the modern middle: gain 0.0; inside eclipses low 2 of 10 nights, outside low 25 of 128
+ eclipse 1897-07-30 1898-03-26 | *1897-10-24:MISSING >16.2(61%)
+ eclipse 1928-06-24 1929-02-18 | 1928-04-25:15.59(94%) 1928-05-17:15.69(76%) 1928-06-15:16.00(89%) 1928-06-20:15.98(86%) *1928-07-09:MISSING >16.3(75%) *1928-08-06:MISSING >16.8(96%) 1929-04-06:MISSING >16.6(69%) 1929-04-13:16.04(78%)
+ eclipse 1933-08-18 1934-04-14 | 1934-06-14:16.21(100%)
+ eclipse 1938-10-12 1939-06-08 | 1938-08-17:15.74(93%) 1938-09-16:15.53(96%) *1939-03-27:MISSING >16.7(75%) *1939-04-21:MISSING >17.3(100%) *1939-05-24:16.91(100%) 1939-07-18:15.76(99%)
+ eclipse 1943-12-06 1944-08-01 | *1944-03-23:MISSING >16.5(90%) *1944-05-23:MISSING >16.9(100%) *1944-07-16:MISSING >16.5(90%)
+ eclipse 1949-01-29 1949-09-25 | *1949-04-07:MISSING >17.3(92%) *1949-04-26:MISSING >17.4(100%) *1949-05-25:MISSING >17.2(99%) *1949-06-23:MISSING >17.7(100%) *1949-06-30:MISSING >17.4(90%) *1949-07-26:MISSING >17.1(99%) *1949-07-27:MISSING >17.3(99%) *1949-07-28:MISSING >17.0(99%)
+best gain for the modern middle 31.2; random middles: 15.20% reach it
+1928 edge [('1928-04-25', 25361, True, 0.94), ('1928-05-17', 25384, True, 0.76), ('1928-06-15', 25413, True, 0.89), ('1928-06-20', 25418, True, 0.86), ('1928-07-09', 25437, False, 0.75), ('1928-08-06', 25465, False, 0.96)]

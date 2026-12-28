@@ -1,0 +1,4 @@
+image,object_major_arcsec,object_minor_arcsec,star_median_major_arcsec,star_scatter_arcsec,stars_measured,stars_wider_than_object
+H-alpha,2.31,1.81,1.02,0.04,40,0
+r,1.61,1.2,0.86,0.03,139,2
+i,1.02,0.89,0.83,0.03,209,10

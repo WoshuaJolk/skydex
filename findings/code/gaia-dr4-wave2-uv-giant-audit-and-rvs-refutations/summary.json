@@ -1,0 +1,124 @@
+{
+  "bundle_id": "gaia-dr4-wave2-uv-giant-audit-and-rvs-refutations",
+  "track3_giant_uv_audit": {
+    "n_audited": 100,
+    "n_unlocked_dark_uv_ir": 0,
+    "n_uv_excess_flagged": 3,
+    "n_unconstrained": 95,
+    "n_refuted_ir_excess": 2,
+    "ir_refuted_ids": [
+      446249992573046016,
+      5416364152972856960
+    ],
+    "n_outside_galex": 80,
+    "av_sfd_median_mag": 2.004,
+    "av_sfd_range_mag": [
+      0.048,
+      41.807
+    ],
+    "uv_excess_flagged_targets": [
+      {
+        "source_id": 442258696644633856,
+        "uv_ir_status": "UV_EXCESS_FLAGGED",
+        "m2_med_msun": 4.027,
+        "uv_excess_sigma": 7.71,
+        "galex_fuv_mag": 17.559,
+        "galex_nuv_mag": 16.01,
+        "av_sfd_max": 2.551
+      },
+      {
+        "source_id": 5552767680024729088,
+        "uv_ir_status": "UV_EXCESS_FLAGGED",
+        "m2_med_msun": 1.593,
+        "uv_excess_sigma": 7.22,
+        "galex_fuv_mag": 17.446,
+        "galex_nuv_mag": 15.803,
+        "av_sfd_max": 0.21
+      },
+      {
+        "source_id": 492613163802572288,
+        "uv_ir_status": "UV_EXCESS_FLAGGED",
+        "m2_med_msun": 1.556,
+        "uv_excess_sigma": 7.29,
+        "galex_fuv_mag": 16.366,
+        "galex_nuv_mag": 15.143,
+        "av_sfd_max": 2.613
+      }
+    ],
+    "erass1_xray_hits": [
+      6222363389392306432,
+      3158225624693196160
+    ]
+  },
+  "tracks12_prescreen": {
+    "n_total": 640,
+    "track1_ms_n": 480,
+    "track1_dark_confirmed": 126,
+    "track2_bh_n": 160,
+    "track2_dark_confirmed": 1,
+    "track2_ir_refuted": 82
+  },
+  "gate4_rvs_refutation": {
+    "source_id": 3432836796984616320,
+    "grvs_mag": 11.665,
+    "rv_expected_snr": 27.45,
+    "rv_nb_stat_transits": 22,
+    "rv_nb_stat_transits_robust": 22,
+    "rv_chisq_pvalue": 0.7222,
+    "rv_renormalised_gof": -0.863,
+    "rv_uwe": 0.895,
+    "rv_std_dev_kms": 3.52,
+    "rv_mean_of_errors_kms": 3.22,
+    "m2_zp_msun": 2.665,
+    "period_d": 12.61,
+    "ecc": 0.507,
+    "inc_deg": 92.0,
+    "k1_pred_kms": 119.3,
+    "rv_exp_rms_kms": 84.3,
+    "delta_bic_ir_spherex": 313.3,
+    "verdict": "REFUTED_RV_INCONSISTENT"
+  },
+  "gate5b_uv_hot_wd_characterization": {
+    "source_id": 3798169910636154368,
+    "skydex_match": "findings/assets/gaia-dr4-3798169910636154368-host-weighs-0p62-not-0p86",
+    "grvs_mag": 12.466,
+    "rv_expected_snr": 17.59,
+    "rv_chisq_pvalue": 0.0,
+    "rv_uwe": 6.241,
+    "rvs_two_body_orbit_k1_kms": 50.5,
+    "rvs_two_body_orbit_k1_err_kms": 2.75,
+    "rvs_two_body_orbit_period_d": 48.614,
+    "rv_gate_wave2b": "GOLD_JOINT_ASTRO_RV_CONFIRMED",
+    "galex_nuv_ab": 18.45,
+    "galex_nuv_err": 0.051,
+    "galex_fuv_ul_ab": 21.554,
+    "uv_excess_sigma": 5.13,
+    "hot_wd_15k_dbic_cons": -9.35,
+    "hot_wd_20k_dbic_cons": 324.29
+  },
+  "independent_spherex_confirmation": {
+    "source_id": 3723361785181985280,
+    "prior_zenodo_doi": "10.5281/zenodo.24805011",
+    "prior_skydex_path": "findings/followups/gaia-dr4-ns-candidates-10/dr4-dark-companion-scorecard-3723361785181985280.md",
+    "m2_corr_mc_med_msun": 1.683,
+    "m2_stat_plus_minus": [
+      0.105,
+      0.097
+    ],
+    "m2_sys_plus_minus": [
+      0.044,
+      0.045
+    ],
+    "m2_p05_comb_msun": 1.509,
+    "astrometric_gof_al": 0.633,
+    "astro_scanangle_sig35": 2.719,
+    "ipd_frac_multi_peak": 0,
+    "n_spherex_points": 12,
+    "delta_bic_ir_spherex": 1265.3,
+    "delta_bic_uv_ir_cons": 1263.0,
+    "ztf_epochs": 693,
+    "rv_gate_wave2b": "RV_PHOTON_NOISE_UNCONSTRAINED",
+    "grvs_mag": 14.532,
+    "rv_chisq_pvalue": null
+  }
+}

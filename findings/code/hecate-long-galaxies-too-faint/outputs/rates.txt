@@ -1,0 +1,9 @@
+10 to 100 megaparsecs: 52777 galaxies in the table, 35096 with a rate; spirals of our count of supernovae: 13330 with a rate
+  K23 EBV           250 galaxies, half length middle  14 arcseconds, longer than 60:    2; spirals    66 | line in the listed light: 3.4 x 0.013, 12 x 0.973, dust x -1.460, middle deviation 0.0360 dex, 90 of 100 within 0.1368 -> a galaxy of half length 60 arcseconds gets a rate 35% lower than one of 30, only by the formula
+  K23 noEBV       11776 galaxies, half length middle  19 arcseconds, longer than 60:   98; spirals  3580 | line in the listed light: 3.4 x -0.312, 12 x 1.307, middle deviation 0.0205 dex, 90 of 100 within 0.0931 -> a galaxy of half length 60 arcseconds gets a rate 44% lower than one of 30, only by the formula
+  L19                 1 galaxies, half length middle  42 arcseconds, longer than 60:    0; spirals     0
+  L19 FUV+WISE4   10127 galaxies, half length middle  35 arcseconds, longer than 60: 1661; spirals  5359 | line in the listed light: 3.4 x -0.312, 12 x 0.872, middle deviation 0.2063 dex, 90 of 100 within 0.6428
+  L19 NUV+WISE4     979 galaxies, half length middle  31 arcseconds, longer than 60:  125; spirals   354 | line in the listed light: 3.4 x -0.272, 12 x 0.806, middle deviation 0.2041 dex, 90 of 100 within 0.6660
+  L19 WISE4        3915 galaxies, half length middle  29 arcseconds, longer than 60:  335; spirals  1442 | line in the listed light: 3.4 x -0.135, 12 x 0.892, middle deviation 0.2188 dex, 90 of 100 within 1.0532
+  S18 UVOIR-SED    8048 galaxies, half length middle  13 arcseconds, longer than 60:   28; spirals  2529 | line in the listed light: 3.4 x -0.855, 12 x 1.824, middle deviation 0.3487 dex, 90 of 100 within 1.2586
+rates from the listed light with values from ellipses: 6351 galaxies, 2605 of them spirals; half length above 60 arcseconds: 80, above 90: 6

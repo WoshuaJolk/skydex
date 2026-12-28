@@ -1,0 +1,10 @@
+telescope,filter,date,object,value,unit,note
+Hubble,F814W,2004-08-17,Gaia20bsc,20.016,AB mag,programme 10182; error 0.064
+Hubble,F814W,2018-05-30,Gaia20bsc,19.621,AB mag,programme 15166; change after camera correction 0.329 +/- 0.055 mag brighter
+Hubble,F814W,2004-08-17,neighbour,20.433,AB mag,0.31 arcsec southwest
+Hubble,F814W,2018-05-30,neighbour,20.341,AB mag,change after camera correction 0.051 +/- 0.055 mag
+Hubble,F606W,2004-08-17,Gaia20bsc,20.020,AB mag,programme 10182
+Hubble,F658N,2004-08-17,Gaia20bsc,19.546,AB mag,error 0.027; 0.35 mag brighter than field stars of its colour (3.7 sigma)
+Gaia,G,2015-2017,Gaia20bsc with neighbour,19.53,mag,median of alert measurements
+Gaia,G,2022-01,Gaia20bsc with neighbour,18.68,mag,brightest
+Gaia,G,2023-12,Gaia20bsc with neighbour,18.99,mag,last

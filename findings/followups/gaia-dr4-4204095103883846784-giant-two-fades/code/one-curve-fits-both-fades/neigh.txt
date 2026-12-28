@@ -1,0 +1,27 @@
+two stars 44 steady 39 41
+56931.9 W1 +nan(nan) W2 +nan(nan) | neighbours scatter nan, as faint 0 of 0
+56936.5 W1 +0.172(18) W2 +0.169(11) | neighbours scatter 0.007, as faint 0 of 39
+57115.7 W1 -0.056(8) W2 -0.045(16) | neighbours scatter 0.007, as faint 35 of 35
+57117.8 W1 -0.053(15) W2 -0.031(19) | neighbours scatter 0.015, as faint 32 of 32
+57295.4 W1 +0.106(21) W2 +0.070(19) | neighbours scatter 0.008, as faint 0 of 39
+57483.0 W1 -0.024(15) W2 +0.002(18) | neighbours scatter 0.008, as faint 37 of 39
+57654.4 W1 -0.000(16) W2 +0.003(11) | neighbours scatter 0.007, as faint 21 of 39
+57847.2 W1 +0.045(24) W2 +0.001(9) | neighbours scatter 0.006, as faint 0 of 39
+58014.9 W1 +0.002(20) W2 +0.063(17) | neighbours scatter 0.006, as faint 16 of 39
+58211.3 W1 -0.040(15) W2 -0.022(7) | neighbours scatter 0.008, as faint 39 of 39
+58216.4 W1 +nan(nan) W2 +nan(nan) | neighbours scatter nan, as faint 0 of 0
+58375.4 W1 +0.038(23) W2 +0.009(18) | neighbours scatter 0.005, as faint 0 of 39
+58380.1 W1 +nan(nan) W2 +nan(nan) | neighbours scatter nan, as faint 0 of 0
+58578.5 W1 -0.018(20) W2 +0.011(8) | neighbours scatter 0.005, as faint 38 of 39
+58742.6 W1 +0.028(13) W2 +0.002(16) | neighbours scatter 0.005, as faint 0 of 39
+58942.7 W1 -0.005(21) W2 -0.017(6) | neighbours scatter 0.007, as faint 30 of 39
+59106.8 W1 +0.126(25) W2 +0.098(11) | neighbours scatter 0.004, as faint 0 of 39
+59306.8 W1 +0.082(16) W2 +0.086(14) | neighbours scatter 0.006, as faint 0 of 39
+59309.7 W1 +0.064(20) W2 +0.063(18) | neighbours scatter 0.008, as faint 0 of 39
+59472.4 W1 -0.002(12) W2 -0.005(12) | neighbours scatter 0.004, as faint 27 of 39
+59673.9 W1 -0.015(23) W2 -0.005(14) | neighbours scatter 0.008, as faint 38 of 39
+59838.0 W1 -0.016(7) W2 -0.027(22) | neighbours scatter 0.007, as faint 39 of 39
+60038.1 W1 +0.003(17) W2 -0.005(14) | neighbours scatter 0.009, as faint 15 of 39
+60202.2 W1 -0.002(18) W2 -0.027(8) | neighbours scatter 0.005, as faint 31 of 39
+60401.9 W1 +nan(nan) W2 +nan(nan) | neighbours scatter nan, as faint 0 of 0
+60405.3 W1 -0.011(26) W2 +0.006(13) | neighbours scatter 0.005, as faint 38 of 39

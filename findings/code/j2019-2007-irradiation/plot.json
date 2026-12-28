@@ -1,0 +1,7 @@
+{
+  "target": "Gaia DR4 1816584798991898496",
+  "frequency_cpd": 12.509262261723508,
+  "label": "115.11 min  ·  white dwarf binary candidate",
+  "unit": "relative flux (%)",
+  "note": "The ZTF curves share a phase origin. Panel C shows the red light curve after excluding the busiest night."
+}

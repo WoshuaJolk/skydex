@@ -1,0 +1,4 @@
+S7 sine periods (d: %): 9.091:0.371 20.000:0.176 4.854:0.098 0.414:0.062 3.448:0.059 | at dip period 0.006% | box search best 0.4345 d snr 6.9; dips masked best 4.6118 d snr 4.7 (median 1.5)
+S34 sine periods (d: %): 10.204:0.166 6.329:0.161 3.145:0.064 4.587:0.049 2.646:0.047 | at dip period 0.005% | box search best 0.4347 d snr 16.7; dips masked best 0.6077 d snr 4.0 (median 0.3)
+S61 sine periods (d: %): 8.772:0.228 5.747:0.137 18.519:0.081 2.857:0.063 3.937:0.056 | at dip period 0.002% | box search best 0.4345 d snr 8.2; dips masked best 0.9551 d snr 4.3 (median 1.1)
+S88 sine periods (d: %): 8.197:0.226 3.650:0.124 17.241:0.082 5.495:0.064 2.024:0.045 | at dip period 0.014% | box search best 5.0167 d snr 5.7; dips masked best 4.2357 d snr 5.6 (median 1.5)

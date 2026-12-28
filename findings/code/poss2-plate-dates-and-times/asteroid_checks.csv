@@ -1,0 +1,119 @@
+asteroid,plateID,survey,listed_UT,test,trail_day,table_day,status,score,best_other_day,start_minus_decimal_min,start_minus_clock_min
+137,A081,POSSII-F,1991-09-11T07:70:00,fresh,1,1,day confirmed by hour angle,41.2,0.0,2,-26
+138,A1GE,POSSII-J,1996-03-17T06:45:00,fresh,1,1,day confirmed by hour angle,72.3,0.5,2,-16
+139,A07B,POSSII-F,1990-10-13T06:50:00,fresh,1,1,day confirmed by hour angle,43.0,-0.2,4,-16
+139,A0DP,POSSII-F,1990-08-27T10:00:00,fresh,1,1,day confirmed by hour angle,65.6,0.2,2,2
+139,A0E2,POSSII-N,1990-10-26T05:15:00,fresh,1,1,day confirmed by hour angle,56.5,0,-6,-12
+140,A2MP,POSSII-F,1998-01-01T07:78:00,fresh,1,1,day confirmed by hour angle,64.6,0.1,4,-27
+141,A2GI,POSSII-J,1997-03-06T06:08:00,fresh,0,0,day confirmed by hour angle,44.2,0.3,-4,-7
+141,A274,POSSII-F,1997-01-10T10:20:00,fresh,0,0,day confirmed by hour angle,55.2,0.6,0,-8
+147,A41A,POSSII-N,1999-10-15T10:75:00,fresh,1,1,day confirmed by hour angle,50.2,0.3,-10,-40
+150,A41U,POSSII-N,1996-04-20T04:38:00,fresh,1,1,day confirmed by hour angle,83.8,0.8,-16,-31
+151,A1IO,POSSII-F,1988-12-12T06:75:00,fresh,1,1,day from epoch only,67.7,0.4,-6,-36
+151,A2CC,POSSII-N,1996-09-11T08:93:00,fresh,1,1,day confirmed by hour angle,68.0,0.1,12,-25
+152,A0PM,POSSII-J,1994-01-16T09:95:00,fresh,0,0,day confirmed by hour angle,80.0,0.4,0,-38
+154,A07F,POSSII-J,1991-02-08T09:13:00,fresh,1,1,day confirmed by hour angle,45.6,4.0,2,-3
+154,A1VS,POSSII-F,1989-10-29T08:00:00,fresh,0,0,day confirmed by hour angle,70.7,0.2,-2,-2
+154,A2FH,POSSII-F,1997-05-07T05:48:00,fresh,0,0,day confirmed by hour angle,46.4,0.1,-2,-21
+156,A0ST,POSSII-F,1991-07-15T09:00:00,fresh,1,1,day confirmed by hour angle,67.2,0.1,-6,-6
+157,A1YN,POSSII-F,1991-10-11T10:85:00,fresh,1,1,day from epoch only,55.9,0.1,2,-32
+157,A2FS,POSSII-F,1997-05-08T07:13:00,fresh,0,0,day confirmed by hour angle,25.7,7.8,0,-5
+158,A087,POSSII-J,1991-09-15T10:50:00,fresh,1,1,day confirmed by hour angle,51.1,1.4,-48,-68
+158,A0BN,POSSII-F,1991-09-12T10:62:00,fresh,1,1,day confirmed by hour angle,65.4,0.7,24,-1
+158,A0EM,POSSII-N,1991-10-31T07:28:00,fresh,1,1,day confirmed by hour angle,50.3,0.0,-4,-15
+158,A0Z6,POSSII-N,1991-11-25T05:08:00,fresh,1,1,day confirmed by hour angle,65.0,0.1,-4,-7
+159,A27N,POSSII-J,1997-02-03T04:73:00,fresh,0,0,day confirmed by hour angle,91.7,1.0,2,-27
+160,A27K,POSSII-J,1996-10-13T10:07:00,fresh,1,1,day confirmed by hour angle,68.2,0.8,-6,-9
+160,A2C6,POSSII-N,1996-09-19T10:73:00,fresh,1,1,day confirmed by hour angle,44.4,0.4,6,-23
+161,A067,POSSII-F,1987-09-23T08:25:00,fresh,1,1,day from epoch only,79.9,0.0,6,-4
+161,A0WW,POSSII-F,1993-01-28T09:75:00,fresh,0,0,day confirmed by hour angle,73.4,-0.3,-4,-34
+164,A06Y,POSSII-F,1990-01-29T10:77:00,fresh,1,1,day confirmed by hour angle,47.4,-0.1,-12,-43
+166,A2FD,POSSII-F,1997-03-10T06:07:00,fresh,0,0,day confirmed by hour angle,42.5,0.0,0,-3
+167,A0P0,POSSII-J,1992-08-06T10:47:00,fresh,1,1,day confirmed by hour angle,70.5,1.0,-8,-27
+168,A08N,POSSII-J,1988-10-07T06:75:00,fresh,1,1,day confirmed by hour angle,54.8,-0.0,-4,-34
+168,A0D5,POSSII-F,1988-08-18T10:08:00,fresh,1,1,day confirmed by hour angle,76.8,4.7,26,23
+168,A0PU,POSSII-F,1994-08-10T10:42:00,fresh,1,1,day confirmed by hour angle,78.6,1.2,-10,-27
+168,A0PW,POSSII-N,1994-08-30T08:27:00,fresh,1,1,day from epoch only,66.8,0.3,0,-11
+169,A0ZY,POSSII-N,1993-12-10T11:65:00,fresh,0,0,day confirmed by hour angle,37.9,0.5,4,-22
+169,A28Z,POSSII-N,1997-01-10T02:97:00,fresh,0,0,day confirmed by hour angle,92.0,0.9,-4,-43
+171,A0NB,POSSII-F,1986-11-01T06:45:00,fresh,1,1,day confirmed by hour angle,70.4,-0.1,6,-12
+171,A1Z8,POSSII-F,1992-11-01T08:25:00,fresh,1,1,day confirmed by hour angle,68.4,0,-6,-16
+175,A15G,POSSII-J,1990-02-28T06:00:00,fresh,1,1,day confirmed by hour angle,69.6,-0.0,-4,-4
+176,A150,POSSII-J,1990-07-31T10:05:00,fresh,1,1,day confirmed by hour angle,72.7,1.4,14,12
+176,A0DZ,POSSII-F,1990-10-13T04:83:00,fresh,1,1,day confirmed by hour angle,48.5,-0.1,2,-31
+176,A1RX,POSSII-N,1995-06-24T07:02:00,fresh,1,1,day confirmed by hour angle,28.7,0.2,6,5
+178,A1EX,POSSII-J,1993-10-20T09:67:00,fresh,0,0,day confirmed by hour angle,80.8,0.9,-6,-33
+180,A0UB,POSSII-F,1995-02-25T07:05:00,fresh,1,1,day confirmed by hour angle,81.5,-0.0,0,-2
+180,A2UB,POSSII-N,1998-11-14T08:37:00,fresh,1,1,day confirmed by hour angle,44.0,0.9,8,-7
+180,A421,POSSII-N,1995-02-23T07:50:00,fresh,1,1,day from epoch only,57.7,-0.3,-2,-22
+181,A02E,POSSII-J,1990-05-02T10:08:00,fresh,1,1,day confirmed by hour angle,65.6,0.1,2,-1
+183,A0L7,POSSII-F,1991-05-04T06:08:00,fresh,1,1,day confirmed by hour angle,41.0,0.1,4,1
+183,A1RC,POSSII-F,1992-04-30T10:28:00,fresh,1,1,day confirmed by hour angle,42.3,0.2,-6,-17
+185,A1R0,POSSII-J,1988-06-16T05:63:00,fresh,1,1,day confirmed by hour angle,63.2,0,-8,-33
+185,A2FO,POSSII-F,1997-04-13T09:78:00,fresh,0,0,day confirmed by hour angle,54.9,0.1,4,-27
+186,A08N,POSSII-J,1988-10-07T06:75:00,fresh,1,1,day confirmed by hour angle,51.0,-0.1,-4,-34
+187,A0FR,POSSII-N,1993-12-09T03:60:00,fresh,0,0,day confirmed by hour angle,38.7,-0.2,6,-18
+188,A1NX,POSSII-N,1994-10-26T07:97:00,fresh,1,1,day confirmed by hour angle,74.8,0.3,-4,-43
+191,A0SC,POSSII-J,1990-06-24T05:12:00,fresh,1,1,day confirmed by hour angle,63.3,3.5,4,-1
+192,A1VT,POSSII-F,1989-12-01T06:27:00,fresh,0,0,day confirmed by hour angle,84.5,-0.2,-4,-15
+194,A0WY,POSSII-F,1993-03-22T05:68:00,fresh,0,0,day confirmed by hour angle,93.5,-0.0,-6,-33
+195,A1IM,POSSII-F,1989-11-24T06:40:00,fresh,0,0,day confirmed by hour angle,76.1,0.9,-4,-20
+195,A1RM,POSSII-F,1996-04-15T06:50:00,fresh,1,1,day confirmed by hour angle,88.9,0.0,-6,-26
+195,A412,POSSII-N,1999-11-04T10:07:00,fresh,1,1,day confirmed by hour angle,70.1,1.9,-4,-7
+196,A0PQ,POSSII-J,1994-03-13T05:50:00,fresh,1,1,day confirmed by hour angle,88.8,0.3,6,-14
+196,A0ZY,POSSII-N,1993-12-10T11:65:00,fresh,0,0,day confirmed by hour angle,56.9,0.0,10,-16
+197,A2FE,POSSII-F,1996-05-07T04:17:00,fresh,1,1,day confirmed by hour angle,25.4,0.6,0,-7
+197,A41E,POSSII-N,1999-12-29T08:83:00,fresh,1,1,day confirmed by hour angle,54.3,0.3,-4,-37
+200,A08M,POSSII-J,1988-10-07T04:75:00,fresh,1,1,day confirmed by hour angle,43.7,0.0,4,-26
+200,A08U,POSSII-J,1990-01-28T06:62:00,fresh,1,1,day confirmed by hour angle,93.5,0.2,0,-25
+200,A2XK,POSSII-F,1999-03-13T04:13:00,fresh,1,1,day from epoch only,46.8,0.7,0,-5
+203,A0S0,POSSII-F,1989-12-08T11:88:00,fresh,0,0,day confirmed by hour angle,70.6,0.2,0,-35
+203,A1WA,POSSII-F,1994-01-11T06:07:00,fresh,0,0,day confirmed by hour angle,61.0,-0.3,2,-1
+205,A0DS,POSSII-F,1990-09-15T09:27:00,fresh,1,1,day confirmed by hour angle,74.7,-0.0,-6,-17
+205,A205,POSSII-N,1995-09-19T10:33:00,fresh,1,1,day confirmed by hour angle,52.4,0.3,-6,-19
+205,A20O,POSSII-N,1995-11-17T06:33:00,fresh,1,1,day confirmed by hour angle,42.6,0.4,4,-9
+206,A022,POSSII-J,1990-01-25T07:48:00,fresh,1,1,day confirmed by hour angle,45.5,-0.1,2,-17
+206,A2X1,POSSII-N,1999-01-12T09:42:00,fresh,1,1,day from epoch only,56.9,0.1,-2,-19
+208,A0FA,POSSII-J,1992-08-26T10:30:00,fresh,1,1,day confirmed by hour angle,41.9,0.4,-22,-34
+208,A0P8,POSSII-J,1992-11-17T03:93:00,fresh,1,1,day confirmed by hour angle,78.4,0,-4,-41
+208,A0RN,POSSII-J,1987-08-23T10:38:00,fresh,1,1,day confirmed by hour angle,67.5,0.3,-2,-17
+208,A2XK,POSSII-F,1999-03-13T04:13:00,fresh,1,1,day from epoch only,42.3,1.5,-20,-25
+209,A1ES,POSSII-J,1991-10-11T09:37:00,fresh,1,1,day confirmed by hour angle,73.6,0.3,6,-9
+209,A1WO,POSSII-J,1986-12-29T06:08:00,fresh,1,1,provisional: hour angle disagrees,60.7,0.2,2,-1
+210,A2C5,POSSII-N,1996-09-09T10:68:00,fresh,1,1,day confirmed by hour angle,38.5,0.4,2,-25
+212,A208,POSSII-N,1995-02-02T06:12:00,fresh,1,1,day confirmed by hour angle,58.6,-0.1,-2,-7
+216,A1JM,POSSII-F,1990-11-27T10:53:00,fresh,1,1,day confirmed by hour angle,91.7,1.5,2,-19
+217,A0Y3,POSSII-F,1995-03-28T03:73:00,fresh,1,1,day confirmed by hour angle,30.4,-0.0,4,-25
+218,A015,POSSII-J,1988-05-18T06:00:00,fresh,1,1,day from epoch only,40.6,-0.1,0,0
+218,A15Q,POSSII-J,1990-12-17T06:75:00,fresh,1,1,day confirmed by hour angle,82.0,0.4,4,-26
+218,A15R,POSSII-J,1991-01-12T04:80:00,fresh,1,1,day confirmed by hour angle,81.5,-0.1,-2,-34
+218,A15W,POSSII-J,1991-01-18T04:05:00,fresh,1,1,day confirmed by hour angle,93.3,0.3,2,0
+218,A0O7,POSSII-F,1990-11-13T09:25:00,fresh,1,1,day confirmed by hour angle,67.7,0.2,2,-8
+221,A0TH,POSSII-J,1993-06-17T04:70:00,fresh,0,0,day confirmed by hour angle,81.3,-0.0,-10,-38
+221,A1G5,POSSII-J,1995-10-26T08:95:00,fresh,1,1,day confirmed by hour angle,85.9,1.0,-8,-46
+222,A2ZU,POSSII-N,1999-05-08T05:52:00,fresh,1,1,day confirmed by hour angle,54.3,-0.2,2,-19
+224,A21Y,POSSII-J,1996-10-09T09:50:00,fresh,1,1,day confirmed by hour angle,71.6,0.5,0,-20
+224,A2BY,POSSII-N,1996-09-18T10:75:00,fresh,1,1,day confirmed by hour angle,41.1,-0.0,0,-30
+225,A15Q,POSSII-J,1990-12-17T06:75:00,fresh,1,1,day confirmed by hour angle,69.6,0.2,-6,-36
+225,A15R,POSSII-J,1991-01-12T04:80:00,fresh,1,1,day confirmed by hour angle,69.0,-0.0,8,-24
+225,A10P,POSSII-F,1995-08-01T09:53:00,fresh,1,1,day confirmed by hour angle,75.8,0.3,18,-3
+225,A1EF,POSSII-N,1995-08-23T08:17:00,fresh,1,1,day confirmed by hour angle,67.1,0.6,-8,-15
+226,A15T,POSSII-J,1991-01-15T02:88:00,fresh,1,1,day confirmed by hour angle,56.2,0.2,-6,-41
+228,A0E6,POSSII-F,1990-11-17T05:10:00,fresh,1,1,day confirmed by hour angle,60.7,0.4,4,0
+228,A0YJ,POSSII-F,1990-10-12T08:00:00,fresh,1,1,day confirmed by hour angle,59.4,0.1,-6,-6
+229,A0WY,POSSII-F,1993-03-22T05:68:00,fresh,0,0,day confirmed by hour angle,45.7,0.2,10,-17
+229,A2C7,POSSII-N,1992-02-03T05:38:00,fresh,1,1,day confirmed by hour angle,33.8,-0.1,2,-13
+229,A2NT,POSSII-N,1997-11-28T08:65:00,fresh,0,0,day confirmed by hour angle,35.2,0.7,-4,-30
+231,A19Z,POSSII-J,1993-10-19T10:20:00,fresh,0,0,day confirmed by hour angle,11.6,1.1,22,14
+232,A0OR,POSSII-N,1991-11-01T06:10:00,fresh,1,1,day confirmed by hour angle,20.6,-0.0,-4,-8
+235,A2UK,POSSII-J,1996-10-14T11:67:00,fresh,1,1,day confirmed by hour angle,55.4,0.4,-8,-35
+21,A0AV,POSSII-F,1989-12-21T04:68:00,target,1,1,day confirmed by hour angle,55.0,0.0,4,-23
+40,A0NM,POSSII-F,1989-04-04T05:28:00,target,0,0,provisional: hour angle disagrees,74.6,-0.1,4,-7
+43,A1SF,POSSII-N,1995-10-26T02:58:00,target,1,1,provisional: hour angle disagrees,68.9,-0.2,-2,-25
+52,A0RW,POSSII-F,1989-04-07T05:17:00,target,0,0,provisional: hour angle disagrees,82.8,0.4,6,-1
+57,A0ZS,POSSII-N,1993-07-14T09:45:00,target,0,0,provisional: hour angle disagrees,97.3,0.3,0,-18
+75,A1A1,POSSII-J,1986-02-04T04:50:00,target,1,1,provisional: hour angle disagrees,90.1,-0.3,2,-18
+99,A2MO,POSSII-F,1998-01-01T12:50:00,target,0,0,day confirmed by hour angle,53.8,0.2,6,-14
+101,A0SH,POSSII-J,1991-01-14T11:02:00,target,1,1,provisional: hour angle disagrees,85.7,0.9,4,3
+129,A1G9,POSSII-J,1994-01-03T06:10:00,target,1,1,provisional: hour angle disagrees,81.9,0.4,-10,-14
+134,A2N8,POSSII-J,1998-01-01T11:52:00,target,0,0,day confirmed by hour angle,63.6,0.2,0,-21

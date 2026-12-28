@@ -1,10 +1,10 @@
-expected delay if the third star is dark: 263.0 +- 2.0 s (parallax fitted with the orbit), 258.5 s (335.55 pc)
+expected delay if the third star is dark: 258.5 +- 1.9 s (parallax fitted with the orbit, offset removed), 258.5 s (335.55 pc)
 size of the three-body term 35.4 s
-tilt None shape of Gaia delay 270.6 +- 4.8 s (one sector left out 268.8..274.6) angle 109 chi2 373 orbit [4.208000e+02 1.053005e+03 1.540000e-01] waves [] ratio 1.029 +- 0.020  light 0.9 +- 0.6 %
-tilt None shape free delay 273.2 +- 3.4 s (one sector left out 271.3..275.5) angle 110 chi2 340 orbit [4.216520e+02 1.048615e+03 1.880000e-01] waves [] ratio 1.039 +- 0.015  light 1.2 +- 0.5 %
-tilt 0 shape of Gaia delay 260.8 +- 1.1 s (one sector left out 260.4..261.6) angle 67 chi2 305 orbit [4.20800e+02 9.97632e+02 1.54000e-01] waves [ 14.9 -21.1] ratio 0.992 +- 0.009  light -0.3 +- 0.3 %
-tilt 0 shape free delay 260.6 +- 1.2 s (one sector left out 260.0..261.4) angle 66 chi2 305 orbit [4.20611e+02 9.98322e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 0.991 +- 0.009  light -0.3 +- 0.3 %
-tilt 7 shape free delay 260.7 +- 1.2 s (one sector left out 260.1..261.6) angle 66 chi2 305 orbit [4.20611e+02 9.98325e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 0.991 +- 0.009  light -0.3 +- 0.3 %
-tilt 15 shape free delay 261.2 +- 1.2 s (one sector left out 260.7..262.1) angle 66 chi2 305 orbit [4.20612e+02 9.98333e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 0.993 +- 0.009  light -0.2 +- 0.3 %
-tilt 30 shape free delay 263.1 +- 1.1 s (one sector left out 262.6..263.9) angle 65 chi2 305 orbit [4.20613e+02 9.98363e+02 1.52000e-01] waves [ 15.3 -21.2] ratio 1.000 +- 0.009  light 0.0 +- 0.3 %
-tilt 40 shape free delay 264.8 +- 1.1 s (one sector left out 264.4..265.6) angle 65 chi2 305 orbit [4.20614e+02 9.98390e+02 1.52000e-01] waves [ 15.5 -21.2] ratio 1.007 +- 0.009  light 0.2 +- 0.3 %
+tilt None shape of Gaia delay 270.6 +- 4.8 s (one sector left out 268.8..274.6) angle 109 chi2 373 orbit [4.208000e+02 1.053005e+03 1.540000e-01] waves [] ratio 1.047 +- 0.020  light 1.5 +- 0.7 %
+tilt None shape free delay 273.2 +- 3.4 s (one sector left out 271.3..275.5) angle 110 chi2 340 orbit [4.216520e+02 1.048615e+03 1.880000e-01] waves [] ratio 1.057 +- 0.015  light 1.8 +- 0.5 %
+tilt 0 shape of Gaia delay 260.8 +- 1.1 s (one sector left out 260.4..261.6) angle 67 chi2 305 orbit [4.20800e+02 9.97632e+02 1.54000e-01] waves [ 14.9 -21.1] ratio 1.009 +- 0.009  light 0.3 +- 0.3 %
+tilt 0 shape free delay 260.6 +- 1.2 s (one sector left out 260.0..261.4) angle 66 chi2 305 orbit [4.20611e+02 9.98322e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 1.008 +- 0.009  light 0.3 +- 0.3 %
+tilt 7 shape free delay 260.7 +- 1.2 s (one sector left out 260.1..261.6) angle 66 chi2 305 orbit [4.20611e+02 9.98325e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 1.008 +- 0.009  light 0.3 +- 0.3 %
+tilt 15 shape free delay 261.2 +- 1.2 s (one sector left out 260.7..262.1) angle 66 chi2 305 orbit [4.20612e+02 9.98333e+02 1.52000e-01] waves [ 15.1 -21.2] ratio 1.010 +- 0.009  light 0.3 +- 0.3 %
+tilt 30 shape free delay 263.1 +- 1.1 s (one sector left out 262.6..263.9) angle 65 chi2 305 orbit [4.20613e+02 9.98363e+02 1.52000e-01] waves [ 15.3 -21.2] ratio 1.018 +- 0.009  light 0.6 +- 0.3 %
+tilt 40 shape free delay 264.8 +- 1.1 s (one sector left out 264.4..265.6) angle 65 chi2 305 orbit [4.20614e+02 9.98390e+02 1.52000e-01] waves [ 15.5 -21.2] ratio 1.024 +- 0.009  light 0.8 +- 0.3 %

@@ -1,0 +1,29 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo, Blanco 4-m with DECam
+# submitter
+! name V. Badoni
+# measurers
+! name V. Badoni
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# comment
+! line Public images from the NOIRLab Astro Data Archive, proposals 2014B-0404 (DECam Legacy Survey) and 2019A-0305 (DELVE).
+! line Times are mid-exposure, UTC. Positions are tied to Gaia DR3 stars on the same CCD.
+! line rmsRA and rmsDec: centroid error and plate-solution error added in quadrature.
+! line The last column is the archive image number. Candidates; not submitted to the MPC.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+AND02|CCD|W84|2016-08-12T09:34:30.605Z|25.348597|+22.592823|0.143|0.143|Gaia3|24.04|0.15|g|Gaia3|c4d_160812_093648
+AND02|CCD|W84|2016-08-12T10:05:10.488Z|25.348557|+22.592846|0.173|0.173|Gaia3|23.39|0.20|r|Gaia3|c4d_160812_100639
+AND02|CCD|W84|2017-09-16T07:05:35.718Z|26.303609|+22.874424|0.196|0.196|Gaia3|23.86|0.26|r|Gaia3|c4d_170916_070437
+AND02|CCD|W84|2017-09-17T06:48:10.431Z|26.288095|+22.871251|0.265|0.265|Gaia3|23.62|0.27|r|Gaia3|c4d_170917_064727
+AND02|CCD|W84|2018-10-31T04:27:39.572Z|26.815284|+22.909979|0.179|0.179|Gaia3|24.10|0.17|g|Gaia3|c4d_181031_042559
+AND02|CCD|W84|2018-11-04T04:25:38.684Z|26.736845|+22.877540|0.090|0.090|Gaia3|23.14|0.12|r|Gaia3|c4d_181104_042449
+AND02|CCD|W84|2024-11-09T03:35:37.074Z|35.029563|+24.445505|0.148|0.148|Gaia3|23.11|0.23|i|Gaia3|c4d_241109_033452
+AND02|CCD|W84|2024-11-09T03:37:37.607Z|35.029462|+24.445461|0.128|0.128|Gaia3|22.70|0.18|i|Gaia3|c4d_241109_033652
+AND02|CCD|W84|2024-12-09T02:13:58.523Z|34.484342|+24.204146|0.158|0.158|Gaia3|22.58|0.18|i|Gaia3|c4d_241209_021313
+AND02|CCD|W84|2024-12-10T01:07:52.836Z|34.470237|+24.196616|0.220|0.220|Gaia3|22.98|0.30|i|Gaia3|c4d_241210_010707

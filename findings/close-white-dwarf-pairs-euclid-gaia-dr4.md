@@ -1,6 +1,6 @@
 ---
 id: close-white-dwarf-pairs-euclid-gaia-dr4
-name: 'Close pairs of white dwarfs: 69 split in Euclid pictures, 605 candidates in Gaia DR4'
+name: 'Close pairs of white dwarfs: 69 pairs and candidates split in Euclid pictures, 605 candidates in Gaia DR4'
 short_description: 69 close white dwarf pairs and candidates split in Euclid pictures; 605 candidates picked from Gaia DR4
 claim: "Euclid DR1 pictures split 69 white dwarf pairs and pair candidates, 0.14 to 0.59 arcsec apart. The 62 with a usable distance are 23 to 294 au apart as seen on the sky (median 80 au); the other 7 rest on colour and motion. Gaia DR4's main source table lists no second star for 32 of the 69, and a few of the faintest may be unrelated neighbours. Separately, cuts on brightness, distance, motion and colour in Gaia DR4's source table give 605 candidate pairs 0.15 to 0.65 arcsec apart, more than 15 degrees from the plane of the Milky Way; 24 pairs are in both lists. 450 of the 605 are not in ESA's DR4 table of resolved pairs, in El-Badry et al. (2021) or among SIMBAD's doubles. As a group the pairs behave as orbiting stars do: relative speed falls with separation. For most we found no spectrum, and about 10 red dwarf partners probably remain."
 claim_type: 'candidate list: pairs measured in public pictures or selected in a public table'
@@ -29,7 +29,7 @@ identifiers:
 - Gaia DR4 4735313490948718208
 summary_rows:
 - label: Split in Euclid pictures
-  value: 69 pairs, 0.14-0.59 arcsec
+  value: 69 pairs and candidates, 0.14-0.59 arcsec
   dim: 32 have no second star in Gaia DR4's main table; 9 are in ESA's resolved-pair table
 - label: Selected in Gaia DR4
   value: 605 candidate pairs, 0.15-0.65 arcsec
@@ -118,3 +118,6 @@ White dwarfs are the small, hot remains of stars like the Sun. Some travel in pa
 - **False Gaia entries.** 13 of the 605 have a third Gaia source close by, probably false in most cases. Their separations may be wrong; they are marked.
 - **A failed test.** Our first fitting rule recovered 34 of 51 known pairs; we had asked for 80%. The widened rule recovers 47, including 21 of 23 not read before the change.
 - The colour cut was tuned on Euclid pairs from the same list. Neither list is complete.
+
+## Corrections
+- 2026-12-27: The title now says, as the claim did, that some of the 69 are candidates. The measurements are unchanged.

@@ -1,0 +1,6 @@
+Use all 16 other Gaia G <20.5 stars in disjoint exposures with footprint containment on both chips and no prior target. Exclude unmatched, ambiguous or otherwise ineligible stars. Same 2 arcsec match, local cuts, both signed contrasts and 337 rotations. Report every loss, all unique matched and bright >5000 separately. Primary diagnostic uses p as before, q shifted by 0.005 times (B2 minus B4 pixel location minus [175,203]), representing the detector coordinate dependence rather than a constant displacement. Control uses old offsets on the same sample. Compare weaker median and signs, no further changes. This rule was motivated by previous COSMOS failure. Distinct stars may share exposures.
+Mon Dec 28 07:28:57 UTC 2026
+84e5623ad2cc1ab355ea5f4e033360ac7dc2b57c6feb2695c92bcf54c53f101d  diagnostic.py
+42116cb296562fc6cfdf12312c14f67283dd6a2a21b0a6493b81957f3fe90fed  checkghost.py
+9087a1a1cf7847b15378c1cc21c35243e8a9fb4585902677d4ac2937c004ca83  screened.csv
+de1660592ed0596601bece839702340ab165eb74178462f74f10126414d3a420  visitlist.csv

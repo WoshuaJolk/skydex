@@ -1,0 +1,17 @@
+giants 378: scatter 0.071 mag, brighter than -3 sigma 0.063, coeffs [ 8.04  8.94 -6.43 -0.03  0.89 -5.38]
+dwarfs 382: scatter 0.286, coeffs [ 5.41  0.92  0.35  1.9  -1.08] colour [0.801 0.15  0.041] 0.04
+target NUV [16.56796] predicted for a single giant of its colour [17.016] difference [-0.448] in sigma [-6.33] mh [0.1]
+share of control giants fainter than it by residual 0.971
+case, light share: total NUV, giant, companion, giant colour, M_G each, colour each; observed minus predicted
+1 0.034 [16.71  17.172 17.86   1.143  4.214  0.749] O-P -0.14 sigma -2.0
+1 0.04 [16.625 17.208 17.58   1.146  4.037  0.729] O-P -0.06 sigma -0.8
+1 0.047 [16.533 17.25  17.324  1.15   3.862  0.712] O-P 0.03 sigma 0.5
+1 0.054 [16.45  17.292 17.12   1.154  3.712  0.699] O-P 0.12 sigma 1.7
+2 0.034 [16.875 17.137 18.548  1.139  4.966  0.861] O-P -0.31 sigma -4.3
+2 0.04 [16.807 17.17  18.174  1.142  4.79   0.831] O-P -0.24 sigma -3.4
+2 0.047 [16.722 17.21  17.825  1.146  4.615  0.803] O-P -0.15 sigma -2.2
+2 0.054 [16.634 17.251 17.542  1.15   4.464  0.781] O-P -0.07 sigma -0.9
+3 0.034 [16.953 17.11  19.134  1.136  5.407  0.948] O-P -0.39 sigma -5.4
+3 0.04 [16.91  17.14  18.706  1.139  5.23   0.912] O-P -0.34 sigma -4.8
+3 0.047 [16.848 17.177 18.303  1.142  5.055  0.877] O-P -0.28 sigma -4.0
+3 0.054 [16.778 17.216 17.974  1.146  4.904  0.85 ] O-P -0.21 sigma -3.0

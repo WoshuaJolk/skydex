@@ -1,0 +1,22 @@
+EL Ara: ATLAS alone, 231 orange and 104 cyan nights, 2022.1 to 2026.8: 288.9 d, +0.8% from Gaia DR4; next best 304 d (misfit 193 against 120); leaving out one year at a time 287.4 to 290.8 d; random wander of 2.2% per cycle adds +- 2.6 d
+   bright end cut at 40% and 60%: 290.1 d and 290.1 d; Gaia saw the star between G 9.6 and 12.1
+   constant model:    observed minus predicted maximum 2022-08-21 -10 d, 2023-06-04 -11 d, 2025-01-03 -10 d (gap), 2026-08-04 -9 d (gap); median miss 10 d = 0.03 cycle, without the gaps 10 d = 0.04 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 120
+   steady model:      observed minus predicted maximum 2022-08-21 +8 d, 2023-06-04 +11 d, 2025-01-03 +22 d (gap), 2026-08-04 +34 d (gap); median miss 16 d = 0.06 cycle, without the gaps 10 d = 0.03 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 133
+   bend model:        observed minus predicted maximum 2022-08-21 +30 d, 2023-06-04 +37 d, 2025-01-03 +56 d (gap), 2026-08-04 +77 d (gap); median miss 46 d = 0.16 cycle, without the gaps 34 d = 0.12 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 159
+   first steady:      observed minus predicted maximum 2022-08-21 +9 d, 2023-06-04 +11 d, 2025-01-03 +22 d (gap), 2026-08-04 +33 d (gap); median miss 16 d = 0.06 cycle, without the gaps 10 d = 0.03 cycle
+   first bend:        observed minus predicted maximum 2022-08-21 +38 d, 2023-06-04 +45 d, 2025-01-03 +65 d (gap), 2026-08-04 +86 d (gap); median miss 55 d = 0.19 cycle, without the gaps 41 d = 0.14 cycle
+   2001 to 2026 together: one constant period 289.9 d, misfit 224; steadily changing 290.9 d (2001) to 287.1 d (2026), misfit 220
+V0345 Sgr: ATLAS alone, 561 orange and 253 cyan nights, 2015.8 to 2026.8: 259.6 d, +1.6% from Gaia DR4; next best 247 d (misfit 784 against 454); leaving out one year at a time 259.0 to 259.9 d; random wander of 2.2% per cycle adds +- 1.4 d
+   bright end cut at 40% and 60%: 258.5 d and 259.3 d; Gaia saw the star between G 9.8 and 13.0
+   constant model:    observed minus predicted maximum 2017-07-19 +10 d, 2019-09-12 +36 d, 2020-05-23 +37 d, 2022-07-09 +54 d, 2023-12-11 +67 d (gap), 2024-09-01 +80 d, 2025-05-11 +78 d, 2026-01-22 +80 d (gap); median miss 60 d = 0.23 cycle, without the gaps 45 d = 0.17 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 643
+   steady model:      observed minus predicted maximum 2017-07-19 +8 d, 2019-09-12 +20 d, 2020-05-23 +16 d, 2022-07-09 +16 d, 2023-12-11 +18 d (gap), 2024-09-01 +25 d, 2025-05-11 +17 d, 2026-01-22 +12 d (gap); median miss 16 d = 0.06 cycle, without the gaps 16 d = 0.06 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 458
+   bend model:        observed minus predicted maximum 2017-07-19 +9 d, 2019-09-12 +25 d, 2020-05-23 +22 d, 2022-07-09 +27 d, 2023-12-11 +32 d (gap), 2024-09-01 +40 d, 2025-05-11 +34 d, 2026-01-22 +31 d (gap); median miss 29 d = 0.11 cycle, without the gaps 26 d = 0.10 cycle
+      its period history against the whole ATLAS light curve, free curve shape and offset: misfit 481
+   first steady:      observed minus predicted maximum 2019-09-12 +18 d, 2020-05-23 +14 d, 2022-07-09 +15 d, 2023-12-11 +18 d (gap), 2024-09-01 +23 d, 2025-05-11 +16 d, 2026-01-22 +12 d (gap); median miss 16 d = 0.06 cycle, without the gaps 16 d = 0.06 cycle
+   first bend:        observed minus predicted maximum 2019-09-12 +36 d, 2020-05-23 +33 d, 2022-07-09 +38 d, 2023-12-11 +42 d (gap), 2024-09-01 +50 d, 2025-05-11 +43 d, 2026-01-22 +41 d (gap); median miss 41 d = 0.16 cycle, without the gaps 38 d = 0.14 cycle
+   2001 to 2026 together: one constant period 258.6 d, misfit 660; steadily changing 251.9 d (2001) to 260.2 d (2026), misfit 580

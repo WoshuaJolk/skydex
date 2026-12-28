@@ -1,5 +1,16 @@
 NOTES
 
+Update of 2026-12-27 (it replaces the numbers of the first version below where they differ)
+- The follow-up "clock-checks-and-correction-table" tested the inferred cases and the papers that say UTC. Its notes.txt holds rules and limits.
+- corrections.csv: HATS-6 b, 64 b, 66 b and 69 b were removed (already on TDB). HATS-23 b, 28 b, 40 b, 51 b, 52 b, 53 b, 65 b and 68 b carry a smaller shift. 61 rows without a proof for the planet or its paper have an empty corrected_T0 and shift_s.
+- New evidence words: "light curves checked against exposure logs"; "measured on this planet or on another planet of the same star" (Rowe et al. 2014 and others, 51); "its light curves not all tested" (29).
+- Counts now: 807 on UTC, 758 from Kepler files (10 + 51 measured, 644 as a set, 20 copied, 3 stated, 30 inferred), 39 + 8 from papers that say UTC, 2 likely.
+- Kepler-30 b and d are inferred now: the 66.8 +- 11.7 s of the first version depends on the comparison used (30 +- 26, 71 +- 26 and 19 +- 23 s in three others).
+- Rowe et al. 2014 used the first twelve quarters of data, not ten. At most 4 to 10% of its planets can be unaffected (95%, depending on the method).
+- HAT-P-12 b: the 81 +- 21 s below is not reproduced (15 +- 22 s).
+
+First version, 2026-12-25
+
 Words
 - "Default row": the parameter set the NASA Exoplanet Archive marks as default (table ps, default_flag = 1), read on 2026-12-25. 4,398 of them have a transit time, 4,222 belong to planets the archive flags as transiting.
 - "On UTC": the listed barycentric time was formed with UTC. It is then early against the TDB standard by 65.2 s (2006 to 2008), 66.2 s (2009 to June 2012), 67.2 s (July 2012 to June 2015), 68.2 s (July 2015 to 2016) or 69.2 s (from 2017).

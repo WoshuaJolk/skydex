@@ -1,0 +1,46 @@
+run,atmosphere,data,energy_keV,distance,mass_median,mass_16,mass_84,mass_2.5,mass_97.5,radius_median,radius_16,radius_84,distance_median,distance_16,distance_84,p_below_1.0,p_below_1.17
+main,carbatm,"XMM pn and MOS, 20 arcsec circle, images",1-5,new curve,1.34,1.1,1.55,0.84,1.83,9.5,8.1,11.0,2.4,2.09,2.6,0.09,0.24
+main,nsx,"XMM pn and MOS, 20 arcsec circle, images",1-5,new curve,1.3,1.05,1.46,0.76,1.69,8.5,7.4,9.9,2.39,2.09,2.58,0.12,0.28
+main,both,"XMM pn and MOS, 20 arcsec circle, images",1-5,new curve,1.32,1.08,1.51,0.79,1.76,9.0,7.7,10.6,2.4,2.09,2.59,0.1,0.26
+B1,carbatm,"MOS, images",0.5-8,2.50 +0.14 -0.12 kpc,1.21,0.96,1.4,0.72,1.55,9.3,8.0,10.6,2.47,2.35,2.59,0.19,0.44
+B1,nsx,"MOS, images",0.5-8,2.50 +0.14 -0.12 kpc,1.12,0.85,1.29,0.65,1.44,8.7,7.6,9.8,2.46,2.34,2.58,0.31,0.61
+B1,both,"MOS, images",0.5-8,2.50 +0.14 -0.12 kpc,1.16,0.9,1.35,0.67,1.51,9.0,7.7,10.3,2.47,2.35,2.59,0.25,0.52
+B1,carbatm,"MOS, images",1-5,2.50 +0.14 -0.12 kpc,1.31,0.98,1.52,0.7,1.7,9.7,7.9,11.4,2.48,2.35,2.6,0.18,0.33
+B1,nsx,"MOS, images",1-5,2.50 +0.14 -0.12 kpc,1.18,0.83,1.4,0.64,1.59,9.4,8.1,10.9,2.48,2.36,2.61,0.3,0.48
+B1,both,"MOS, images",1-5,2.50 +0.14 -0.12 kpc,1.24,0.9,1.48,0.66,1.66,9.6,8.0,11.2,2.48,2.36,2.6,0.23,0.4
+B1,carbatm,"MOS, images",0.5-8,"free, second-round curve",1.13,0.89,1.37,0.68,1.73,8.6,7.2,10.4,2.24,1.98,2.65,0.3,0.57
+B1,nsx,"MOS, images",0.5-8,"free, second-round curve",1.05,0.81,1.28,0.64,1.64,8.2,7.0,10.0,2.26,1.99,2.79,0.39,0.7
+B1,both,"MOS, images",0.5-8,"free, second-round curve",1.09,0.85,1.34,0.66,1.68,8.4,7.1,10.2,2.25,1.99,2.74,0.35,0.64
+B1,carbatm,"MOS, images",1-5,"free, second-round curve",1.3,0.94,1.68,0.7,2.08,9.9,7.9,12.8,2.45,2.12,3.3,0.21,0.36
+B1,nsx,"MOS, images",1-5,"free, second-round curve",1.18,0.85,1.51,0.65,1.88,9.4,7.6,12.1,2.47,2.12,3.31,0.29,0.48
+B1,both,"MOS, images",1-5,"free, second-round curve",1.23,0.9,1.6,0.67,2.01,9.7,7.7,12.5,2.46,2.12,3.3,0.25,0.42
+B2,carbatm,"MOS and Chandra, images",0.5-8,2.50 +0.14 -0.12 kpc,1.3,1.03,1.48,0.77,1.62,10.0,8.6,11.3,2.46,2.34,2.58,0.14,0.31
+B2,nsx,"MOS and Chandra, images",0.5-8,2.50 +0.14 -0.12 kpc,1.19,0.86,1.36,0.66,1.49,9.4,8.3,10.5,2.46,2.34,2.58,0.28,0.47
+B2,both,"MOS and Chandra, images",0.5-8,2.50 +0.14 -0.12 kpc,1.24,0.94,1.43,0.69,1.58,9.6,8.4,10.9,2.46,2.34,2.58,0.21,0.39
+B2,carbatm,"MOS and Chandra, images",1-5,2.50 +0.14 -0.12 kpc,1.39,1.03,1.59,0.72,1.74,10.3,8.4,12.0,2.48,2.36,2.61,0.14,0.26
+B2,nsx,"MOS and Chandra, images",1-5,2.50 +0.14 -0.12 kpc,1.27,0.86,1.46,0.66,1.6,9.7,8.4,11.1,2.48,2.36,2.6,0.27,0.39
+B2,both,"MOS and Chandra, images",1-5,2.50 +0.14 -0.12 kpc,1.33,0.93,1.53,0.68,1.69,10.0,8.4,11.6,2.48,2.36,2.6,0.2,0.33
+B2,carbatm,"MOS and Chandra, images",0.5-8,"free, second-round curve",1.18,0.9,1.44,0.68,1.84,9.1,7.5,11.0,2.22,1.95,2.63,0.25,0.49
+B2,nsx,"MOS and Chandra, images",0.5-8,"free, second-round curve",1.11,0.82,1.35,0.64,1.68,8.6,7.3,10.4,2.25,1.98,2.74,0.34,0.61
+B2,both,"MOS and Chandra, images",0.5-8,"free, second-round curve",1.14,0.86,1.4,0.65,1.77,8.9,7.4,10.7,2.23,1.97,2.69,0.3,0.55
+B2,carbatm,"MOS and Chandra, images",1-5,"free, second-round curve",1.37,1.0,1.78,0.7,2.2,10.3,8.2,13.1,2.45,2.09,3.28,0.16,0.29
+B2,nsx,"MOS and Chandra, images",1-5,"free, second-round curve",1.23,0.86,1.59,0.66,1.98,9.7,7.9,12.4,2.45,2.1,3.27,0.26,0.43
+B2,both,"MOS and Chandra, images",1-5,"free, second-round curve",1.3,0.92,1.69,0.67,2.11,10.0,8.0,12.8,2.45,2.1,3.27,0.21,0.35
+B3,carbatm,"MOS, Chandra and pn double events, images",0.5-8,2.50 +0.14 -0.12 kpc,1.26,1.0,1.45,0.78,1.58,9.9,8.4,11.2,2.47,2.35,2.59,0.16,0.35
+B3,nsx,"MOS, Chandra and pn double events, images",0.5-8,2.50 +0.14 -0.12 kpc,1.02,0.78,1.28,0.64,1.42,9.7,8.5,10.6,2.46,2.34,2.57,0.48,0.69
+B3,both,"MOS, Chandra and pn double events, images",0.5-8,2.50 +0.14 -0.12 kpc,1.15,0.86,1.39,0.66,1.54,9.8,8.4,10.9,2.46,2.34,2.58,0.31,0.52
+B3,carbatm,"MOS, Chandra and pn double events, images",1-5,2.50 +0.14 -0.12 kpc,1.38,1.06,1.57,0.75,1.72,10.2,8.5,11.7,2.49,2.36,2.61,0.12,0.23
+B3,nsx,"MOS, Chandra and pn double events, images",1-5,2.50 +0.14 -0.12 kpc,1.05,0.78,1.35,0.64,1.52,10.2,8.8,11.2,2.47,2.35,2.58,0.43,0.64
+B3,both,"MOS, Chandra and pn double events, images",1-5,2.50 +0.14 -0.12 kpc,1.24,0.87,1.5,0.66,1.68,10.2,8.7,11.4,2.48,2.36,2.6,0.27,0.43
+B3,carbatm,"MOS, Chandra and pn double events, images",0.5-8,"free, second-round curve",1.13,0.87,1.36,0.66,1.67,9.2,7.7,10.9,2.22,1.98,2.6,0.31,0.57
+B3,nsx,"MOS, Chandra and pn double events, images",0.5-8,"free, second-round curve",0.93,0.71,1.21,0.62,1.52,8.9,7.7,10.4,2.23,1.98,2.61,0.59,0.81
+B3,both,"MOS, Chandra and pn double events, images",0.5-8,"free, second-round curve",1.04,0.77,1.3,0.63,1.61,9.1,7.7,10.6,2.22,1.98,2.6,0.44,0.68
+B3,carbatm,"MOS, Chandra and pn double events, images",1-5,"free, second-round curve",1.35,1.03,1.69,0.73,2.09,9.5,7.7,12.0,2.34,2.03,3.03,0.14,0.29
+B3,nsx,"MOS, Chandra and pn double events, images",1-5,"free, second-round curve",1.03,0.75,1.38,0.63,1.77,9.8,8.2,11.9,2.34,2.07,2.94,0.47,0.64
+B3,both,"MOS, Chandra and pn double events, images",1-5,"free, second-round curve",1.21,0.84,1.57,0.65,2.0,9.7,7.9,11.9,2.34,2.05,3.0,0.3,0.46
+"2022 recipe with image dust, public pn response",carbatm,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,0.84,0.68,1.06,0.54,1.34,10.2,9.2,11.2,2.3,2.13,2.53,0.77,0.93
+"2022 recipe with image dust, repaired pn response",carbatm,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,1.0,0.82,1.22,0.65,1.42,10.0,9.1,11.0,2.29,2.12,2.49,0.5,0.79
+"2022 recipe with image dust, repaired pn response and extra pn errors",carbatm,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,1.17,1.0,1.34,0.81,1.48,9.5,8.6,10.3,2.28,2.1,2.47,0.17,0.5
+"2022 recipe with image dust, public pn response",nsx,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,0.6,0.48,0.75,0.37,0.92,9.6,8.9,10.4,2.29,2.12,2.51,0.99,1.0
+"2022 recipe with image dust, repaired pn response",nsx,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,0.73,0.57,1.1,0.45,1.37,9.5,8.7,10.2,2.29,2.11,2.49,0.8,0.89
+"2022 recipe with image dust, repaired pn response and extra pn errors",nsx,"XMM pn and MOS, 50 arcsec circle, images",0.4-8,0.41 +- 0.04 mas,1.03,0.78,1.26,0.61,1.44,9.1,8.1,10.1,2.32,2.14,2.53,0.46,0.7

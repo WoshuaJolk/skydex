@@ -1,0 +1,20 @@
+PS1 g: 2013 minus 2010 +0.255 +- 0.012
+PS1 r: 2013 minus 2010 +0.155 +- 0.012
+PS1 i: 2013 minus 2010 +0.103 +- 0.012
+PS1 z: 2013 minus 2010 +0.108 +- 0.012
+PS1 y: 2013 minus 2010 +0.058 +- 0.010
+power of the wavelength law: -1.88 +- 0.16, chi2 5.4 for 5 colours; power -1: chi2 41.5; grey 167.5
+  interstellar R 5.5 chi2 37.6
+  interstellar R 3.1 chi2 17.2
+  interstellar R 2.5 chi2 10.7
+  interstellar R 2.1 chi2 8.1
+  interstellar R 1.7 chi2 11.6
+w1mpro dusty 2014-2020 13.941(0.006), clear 2021-2024 13.958(0.011), 2010 13.927(0.013); dusty minus clear -0.016 +- 0.013
+w2mpro dusty 2014-2020 14.035(0.017), clear 2021-2024 14.061(0.042), 2010 13.958(0.016); dusty minus clear -0.026 +- 0.045
+  extra light in W2 below 11.3% (2 sigma)
+   dust at 300 K: takes up less than 7.74% of the light of the star
+   dust at 500 K: takes up less than 0.92% of the light of the star
+   dust at 800 K: takes up less than 0.57% of the light of the star
+   dust at 1200 K: takes up less than 0.74% of the light of the star
+deep dip, light left in r: 59115.278 0.077, 59115.371 0.128; in g: 59115.227 0.015, 59115.272 0.026
+smallest speed of a sharp edge across a star of 0.72 Rsun: 5.1 km/s

@@ -1,0 +1,12 @@
+date_utc,mjd_utc_mid,station,telescope,band,ra_deg,dec_deg,err_east_arcsec,err_north_arcsec,snr,exposure_s,kind,image,used_in_fit,res_east_arcsec,res_north_arcsec,note
+2014-09-18T12:34:54.3,56918.52424,F51,Pan-STARRS 1,i,32.9515167,-28.6818889,0.250,0.250,,,reported by the survey (MPC unlinked file),P10eK85,1,+0.004,-0.092,
+2014-09-18T12:49:47.7,56918.53458,F51,Pan-STARRS 1,i,32.9485042,-28.6818111,0.250,0.250,,,reported by the survey (MPC unlinked file),P10eK85,1,-0.093,-0.105,
+2014-09-18T13:04:42.8,56918.54494,F51,Pan-STARRS 1,i,32.9454375,-28.6817028,0.250,0.250,,,reported by the survey (MPC unlinked file),P10eK85,1,-0.041,-0.213,
+2017-03-28T06:16:42.0,57840.26160,W84,Blanco 4 m / DECam,r,201.6213565,25.1763990,0.123,0.123,8.3,42,forced search at the prediction,c4d_170328_061750_ooi_r_vx_S26,1,+0.030,+0.042,
+2017-03-28T06:18:22.0,57840.26275,W84,Blanco 4 m / DECam,g,201.6210518,25.1764872,0.365,0.320,6.3,102,forced search at the prediction,c4d_170328_062003_ooi_g_v1_S26,0,,,"forced detection, 6.3 sigma; chance 1.1% at a random source-free place, above the 1% bar"
+2017-03-29T05:59:18.7,57841.24952,W84,Blanco 4 m / DECam,r,201.3426725,25.2121766,0.129,0.129,7.3,47,single exposure,c4d_170329_060033_ooi_r_vx,1,+0.062,+0.005,
+2018-09-16T08:14:44.5,58377.34357,W84,Blanco 4 m / DECam,g,3.2333496,-55.3650639,0.081,0.081,21.1,90,single exposure,c4d_180916_081359_ooi_g_v1,1,+0.008,+0.023,
+2018-09-19T06:39:15.8,58380.27727,W84,Blanco 4 m / DECam,z,1.9145494,-54.9357811,0.080,0.080,15.5,90,single exposure,c4d_180919_063830_ooi_z_v1,1,+0.034,+0.060,
+2018-10-28T04:46:25.1,58419.19890,W84,Blanco 4 m / DECam,i,351.5248492,-42.4700298,0.090,0.090,13.9,90,single exposure,c4d_181028_044540_ooi_i_v1,1,-0.031,-0.034,
+2018-11-27T02:49:16.1,58449.11755,X11,VST 2.6 m / OmegaCAM,i,353.7908651,-29.5210039,0.103,0.103,5.3,240,stack of 5 exposures,OMEGA.2018-11-27T02:47:16.140,1,-0.003,+0.094,
+2022-08-06T02:28:08.5,59797.10288,W84,Blanco 4 m / DECam,i,302.2127854,-72.4690533,0.119,0.119,25.0,90,galaxy subtracted,c4d_220806_022723_ooi_i_v1,1,-0.091,-0.023,

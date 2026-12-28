@@ -1,0 +1,16 @@
+===== massive-wd-companions
+J0833+0017: 9 exposures, period 0.77660 d (18.64 h), K 150.1 +- 1.0 km/s, chi-square 5.5, mass function 0.272, companion at least 0.96 solar masses for a 0.85 solar mass star
+J2230+3013: 14 exposures, period 0.40795 d (9.79 h), K 183.7 +- 1.0 km/s, chi-square 22.4, mass function 0.262, companion at least 0.79 solar masses for a 0.58 solar mass star
+===== irradiated-wd
+Strongest periods between 1 and 6 hours:
+  2.3687 h, chi-square gain 74.2
+  2.6289 h, chi-square gain 46.5
+  2.1559 h, chi-square gain 43.0
+Best period 2.368724 +- 0.000007 h
+Half range zg: 6.6 mmag
+Half range zr: 18.3 mmag
+DESI spectrum 2021-10-23: phase 0.67 (0 and 1 = brightest)
+DESI spectrum 2021-10-28: phase 0.88 (0 and 1 = brightest)
+WD J0825+7411, 2021-10-23: Ca II 8498, 8542, 8662 equivalent width in emission (A): +0.15 +- 0.23, -0.90 +- 0.58, +0.02 +- 0.25
+WD J0825+7411, 2021-10-28: Ca II 8498, 8542, 8662 equivalent width in emission (A): +1.14 +- 0.17, +1.16 +- 0.14, +1.26 +- 0.16
+WD J0700+6054, 4 exposures added: Ca II 8498, 8542, 8662 equivalent width in emission (A): +2.29 +- 0.25, +1.81 +- 0.16, +1.41 +- 0.33

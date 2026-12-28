@@ -1,0 +1,26 @@
+share of the target in the WISE light, from 2MASS K: 0.552
+56938.8 n14 W1 -0.016 +- 0.021 W2 -0.050 +- 0.023 north -1.89 +- 0.06 arcsec, days from main +428 
+57118.4 n13 W1 +0.013 +- 0.019 W2 -0.020 +- 0.025 north -1.73 +- 0.03 arcsec, days from main +608 
+57297.8 n14 W1 -0.002 +- 0.025 W2 -0.033 +- 0.012 north -1.90 +- 0.07 arcsec, days from main -506 
+57485.4 n14 W1 -0.050 +- 0.021 W2 -0.040 +- 0.013 north -1.85 +- 0.05 arcsec, days from main -318 
+57656.8 n13 W1 +0.002 +- 0.022 W2 -0.008 +- 0.012 north -1.80 +- 0.07 arcsec, days from main -147 
+57849.6 n13 W1 -0.019 +- 0.010 W2 +0.016 +- 0.021 north -1.78 +- 0.05 arcsec, days from main +46 
+58017.4 n14 W1 +0.049 +- 0.015 W2 -0.021 +- 0.027 north -1.81 +- 0.05 arcsec, days from main +214 
+58214.9 n22 W1 +0.039 +- 0.017 W2 +0.018 +- 0.020 north -1.83 +- 0.06 arcsec, days from main +411 
+58377.9 n15 W1 -0.004 +- 0.010 W2 +0.005 +- 0.019 north -1.77 +- 0.05 arcsec, days from main +574 
+58380.9 n15 W1 -0.007 +- 0.017 W2 +0.024 +- 0.021 north -1.76 +- 0.03 arcsec, days from main +577 
+58580.9 n12 W1 -0.005 +- 0.013 W2 +0.004 +- 0.012 north -1.91 +- 0.03 arcsec, days from main -516 
+58745.0 n13 W1 +0.123 +- 0.025 W2 +0.133 +- 0.017 north -2.00 +- 0.11 arcsec, days from main -351 <- second eclipse
+58945.1 n12 W1 +0.030 +- 0.018 W2 +0.021 +- 0.014 north -1.91 +- 0.04 arcsec, days from main -151 
+59109.2 n16 W1 -0.011 +- 0.015 W2 +0.029 +- 0.009 north -1.89 +- 0.04 arcsec, days from main +13 
+59312.1 n14 W1 -0.006 +- 0.022 W2 +0.009 +- 0.024 north -1.86 +- 0.03 arcsec, days from main +216 
+59476.4 n12 W1 -0.006 +- 0.033 W2 +0.016 +- 0.021 north -1.84 +- 0.06 arcsec, days from main +380 
+59676.4 n12 W1 -0.002 +- 0.022 W2 -0.011 +- 0.038 north -1.80 +- 0.04 arcsec, days from main +580 
+59840.5 n14 W1 +0.035 +- 0.028 W2 -0.032 +- 0.024 north -1.91 +- 0.06 arcsec, days from main -549 
+60040.7 n12 W1 +0.124 +- 0.025 W2 +0.159 +- 0.026 north -2.09 +- 0.07 arcsec, days from main -349 <- second eclipse
+60205.1 n16 W1 -0.008 +- 0.014 W2 -0.030 +- 0.019 north -1.98 +- 0.05 arcsec, days from main -184 
+60407.7 n14 W1 +0.012 +- 0.026 W2 +0.012 +- 0.012 north -1.86 +- 0.02 arcsec, days from main +18 
+mean of W1 and W2: normal visits scatter 0.018, largest 0.029 (19 visits); in eclipse [0.128 0.142]
+place: normal -1.85, scatter 0.06, lowest -1.98; in eclipse [-2.   -2.09]
+W1 fade of the target alone 0.23 mag; W2 fade of the target alone 0.25 mag; expected place shift -0.26 arcsec, seen -0.15
+W1 fade of the target alone 0.24 mag; W2 fade of the target alone 0.31 mag; expected place shift -0.29 arcsec, seen -0.25

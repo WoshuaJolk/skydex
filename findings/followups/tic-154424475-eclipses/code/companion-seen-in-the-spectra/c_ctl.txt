@@ -1,0 +1,18 @@
+ctl gain of the companion 186 best [ 41.33   56.422   0.641   2.003 -14.588   0.223   1.098   0.968   5.137
+   5.328] masses 1.138 0.834 noise scale 0.89
+  companion forced to K2 -90: gain 0.2 light 0.025 K1 34.6
+  companion forced to K2 -70: gain 1.7 light 0.100 K1 34.5
+  companion forced to K2 -50: gain 82.7 light 0.338 K1 15.2
+  companion forced to K2 -30: gain 65.3 light 0.422 K1 40.5
+  companion forced to K2 -10: gain 120.3 light 0.376 K1 42.7
+  companion forced to K2 10: gain 146.7 light 0.319 K1 42.7
+  companion forced to K2 25: gain 160.5 light 0.284 K1 42.5
+  companion forced to K2 35: gain 169.5 light 0.263 K1 42.3
+  companion forced to K2 45: gain 179.2 light 0.238 K1 41.7
+  companion forced to K2 50: gain 184.3 light 0.229 K1 41.5
+  companion forced to K2 55: gain 185.8 light 0.224 K1 41.4
+  companion forced to K2 60: gain 185.3 light 0.222 K1 41.2
+  companion forced to K2 65: gain 182.0 light 0.217 K1 41.1
+  companion forced to K2 75: gain 168.0 light 0.212 K1 40.9
+  companion forced to K2 90: gain 147.9 light 0.212 K1 40.5
+  companion forced to K2 110: gain 126.8 light 0.200 K1 39.8

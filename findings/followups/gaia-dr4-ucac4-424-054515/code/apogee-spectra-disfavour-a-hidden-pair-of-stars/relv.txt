@@ -1,0 +1,5 @@
+chi2 1.4 {'P': np.float64(8.663), 'e': np.float64(0.387), 'K': np.float64(11.754), 'gamma': np.float64(4.29), 'w': np.float64(12.296), 'T0': np.float64(2036.768)}
+gamma error 0.29
+1.181 1.446 companion - giant: [-10.1   4.4   8.7   8.7   8.5] mean 4.0
+1.1 1.386 companion - giant: [-10.    4.4   8.6   8.6   8.3] mean 4.0
+1.255 1.512 companion - giant: [-10.2   4.4   8.8   8.7   8.5] mean 4.1

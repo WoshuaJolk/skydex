@@ -1,0 +1,11 @@
+images,detections,stars,host_minus_flare_E_mas,host_minus_flare_N_mas,star_scatter_E_mas,star_scatter_N_mas
+"Pan-STARRS 2009-14, all bands",57,19,8,-16,16,10
+"Pan-STARRS 2009-14, g",14,18,37,-59,24,17
+"Pan-STARRS 2009-14, r",13,18,-22,-8,16,20
+"Pan-STARRS 2009-14, i",8,19,26,-14,11,14
+"DECam 2013-15, r",20,15,-22,-32,10,13
+"DECam 2013-15, i",29,15,-2,-30,8,16
+"DECam 2013-15, z",16,14,-21,-29,9,7
+"DECam 2013-15, Y",10,15,-20,-45,10,16
+"DECam 2013-15, VR",20,15,24,-24,20,10
+"DECam 2013-15, all bands",102,15,-4,-34,8,10

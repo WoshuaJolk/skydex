@@ -1,0 +1,20 @@
+rebuilt their combined mass: largest difference 0.1 MJ
+all rows 149 | spectra masses / error: mean -0.66+-0.07, after the fix -0.29+-0.07 | added mass median 11.0 (6.7-18.2) MJ | 3 sigma limits that rise 55, by median 5.8, max 13.0 MJ; limits below 80 MJ: 61 -> 61
+survey 1 54 | spectra masses / error: mean -0.47+-0.12, after the fix -0.16+-0.13 | added mass median 8.6 (6.7-11.1) MJ | 3 sigma limits that rise 27, by median 4.4, max 8.2 MJ; limits below 80 MJ: 25 -> 25
+survey IV 26 | spectra masses / error: mean -0.74+-0.14, after the fix -0.37+-0.15 | added mass median 12.5 (9.8-18.2) MJ | 3 sigma limits that rise 10, by median 5.9, max 10.8 MJ; limits below 80 MJ: 9 -> 9
+survey V 33 | spectra masses / error: mean -0.66+-0.15, after the fix -0.26+-0.16 | added mass median 12.7 (8.1-16.5) MJ | 3 sigma limits that rise 9, by median 6.9, max 13.0 MJ; limits below 80 MJ: 10 -> 10
+no longer below 80: Empty DataFrame
+Columns: [name, data_release, L0, L1]
+Index: []
+         name        tic  companion_mass_tides_mjup  companion_mass_tides_err  companion_mass_spectra_mjup  companion_mass_spectra_err  companion_mass_mjup  companion_mass_err_mjup    M1    E1  planet_odds_pct  planet_odds_cautious_pct  planet_radius_rjup  planet_vs_hidden_pair_dchi2
+0    Ogiebo-1  165157353                       -4.6                      29.3                          NaN                         NaN                 -4.6                     29.3  -4.6  29.3             99.7                      73.8                 1.6                         28.2
+18  Ogiebo-20   73487492                     -111.8                     116.2                        136.6                        97.5                 34.0                     74.7  38.3  74.7             83.5                      71.1                 1.1                         42.1
+21  Ogiebo-23  145752521                       28.3                      30.9                         23.7                        36.9                 26.4                     23.7  30.2  23.7             81.7                      58.5                 1.1                         12.7
+29  Ogiebo-31   88776521                       86.6                     129.1                         49.2                        26.4                 50.7                     25.8  58.9  25.9             12.3                      20.5                 1.1                         79.9
+31  Ogiebo-33    5672515                      -66.0                      62.3                         45.0                        40.0                 12.7                     33.6  18.4  33.7             66.3                      28.5                 1.1                         -6.1
+85  Ogiebo-87  303456441                       33.6                      27.0                         88.7                        42.8                 49.3                     22.8  53.0  22.8             91.6                      61.7                 1.5                         33.7
+survey 1 36 usable stars: share of small stars best 0.00, 90% range 0.00-0.12 | star-like (odds > 3): [('Ogiebo-31', 17.1)] | star disfavoured 20:1 or more: 23
+survey IV 22 usable stars: share of small stars best 0.00, 90% range 0.00-0.14 | star-like (odds > 3): [] | star disfavoured 20:1 or more: 11
+survey V 31 usable stars: share of small stars best 0.00, 90% range 0.00-0.11 | star-like (odds > 3): [('Ogiebo-87', 4.6)] | star disfavoured 20:1 or more: 19
+all three 89 usable stars: share of small stars best 0.00, 90% range 0.00-0.05 | star-like (odds > 3): [('Ogiebo-31', 17.1), ('Ogiebo-87', 4.6)] | star disfavoured 20:1 or more: 53
+planet hosts 86 usable stars: share of small stars best 0.00, 90% range 0.00-0.05 | star-like (odds > 3): [('Kepler-548 b', 7.2), ('Kepler-17 b', 7.8)] | star disfavoured 20:1 or more: 60

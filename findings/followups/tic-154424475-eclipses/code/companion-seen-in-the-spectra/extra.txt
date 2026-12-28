@@ -1,0 +1,41 @@
+next eclipses (barycentric):
+   35 2027-01-06 08:02 +- 0.7 min
+   36 2027-02-20 10:18 +- 0.7 min
+   37 2027-04-06 12:34 +- 0.8 min
+   38 2027-05-21 14:49 +- 0.8 min
+   39 2027-07-05 17:05 +- 0.8 min
+   40 2027-08-19 19:21 +- 0.8 min
+   41 2027-10-03 21:37 +- 0.8 min
+   42 2027-11-17 23:53 +- 0.9 min
+   43 2028-01-02 02:09 +- 0.9 min
+   44 2028-02-16 04:25 +- 0.9 min
+   45 2028-04-01 06:40 +- 0.9 min
+   46 2028-05-16 08:56 +- 0.9 min
+   47 2028-06-30 11:12 +- 1.0 min
+   48 2028-08-14 13:28 +- 1.0 min
+   49 2028-09-28 15:44 +- 1.0 min
+   50 2028-11-12 18:00 +- 1.0 min
+   51 2028-12-27 20:16 +- 1.0 min
+   52 2029-02-10 22:31 +- 1.1 min
+   53 2029-03-28 00:47 +- 1.1 min
+   54 2029-05-12 03:03 +- 1.1 min
+   55 2029-06-26 05:19 +- 1.1 min
+   56 2029-08-10 07:35 +- 1.1 min
+   57 2029-09-24 09:51 +- 1.2 min
+   58 2029-11-08 12:07 +- 1.2 min
+   59 2029-12-23 14:22 +- 1.2 min
+Gaia single velocities mass function 0.1110 companion for main star 1.0, 1.14, 1.4: [0.68, 0.73, 0.82]
+two-star spectra fit mass function 0.1492 companion for main star 1.0, 1.14, 1.4: [0.78, 0.83, 0.93]
+observed M_K 2.55 (no dust), distance 396 pc
+  temperatures 5800 5000 predicted M_K 2.50 companion share of light near 0.8 micron 0.20
+  temperatures 6000 5200 predicted M_K 2.44 companion share of light near 0.8 micron 0.21
+  temperatures 6200 5300 predicted M_K 2.39 companion share of light near 0.8 micron 0.20
+seen from Earth, UTC:
+   35 2027-01-06 08:01
+   36 2027-02-20 10:21
+   37 2027-04-06 12:38
+   38 2027-05-21 14:52
+   39 2027-07-05 17:04
+   40 2027-08-19 19:16
+   41 2027-10-03 21:30
+   42 2027-11-17 23:48

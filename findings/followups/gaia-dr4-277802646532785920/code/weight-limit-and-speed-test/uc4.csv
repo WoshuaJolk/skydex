@@ -1,0 +1,2 @@
+objt,cdf,ucac4_oid,ucac4_identifier,ra,dec,ra_error_mean_epoch,dec_error_mean_epoch,pmra,pmde,pmra_error,pmde_error,mean_epoch_ra,mean_epoch_dec,magm,maga,sigmag,n_epochs
+0,0,107874719,UCAC4-739-037197,72.505797777,57.714998333,18.0,26.0,-3.7,0.5,1.2,1.4,1999.28,1992.61,10.892,10.869,0.03,6

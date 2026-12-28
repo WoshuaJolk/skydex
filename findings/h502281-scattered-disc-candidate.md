@@ -51,8 +51,8 @@ reproduce:
   - {path: findings/code/h502281-scattered-disc-candidate/orbits.csv, label: Fitted orbits and tracklet names}
   data_inputs: https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz
 credit: {observed_by: 'Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP) and the original observing teams at
-    the Subaru Telescope, Maunakea', measured_by: Original observers and measurers of the Minor Planet Center tracklets
-    (station T09)., found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
+    the Subaru Telescope, Maunakea', measured_by: 'COIAS volunteers (Come On! Impacting ASteroids, a citizen science project), who found and measured
+    these tracklets in Subaru images and reported them to the Minor Planet Center (station T09)', found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
     others had measured and reported'}
 data: {survey: MPC Isolated Tracklet File; Subaru Hyper Suprime-Cam, release: ITF downloaded 26th December 2026; HSC-SSP
     PDR3 single exposures, usage_rules: 'Based on data collected at the Subaru Telescope and retrieved from the
@@ -89,3 +89,11 @@ The refit to 47 positions has a radial rms of 0.21 arcsec. When each night is pr
 ## Discussion
 
 The arc is only 96 days, so the distance is well known but the size and shape of the orbit are not. The 2nd January 2017 image is faint. A sighting in another year would confirm the link and fix the orbit.
+
+## Acknowledgements
+
+Every tracklet used here was found and measured by volunteers of COIAS (Come On! Impacting ASteroids), who look for moving objects in Subaru images by eye and report them to the Minor Planet Center. This entry only links their work. Thank you to all of them.
+
+## Corrections
+
+2026-12-27 · Added credit to the COIAS volunteers, which was missing when this was first posted. No measurements or orbits changed.

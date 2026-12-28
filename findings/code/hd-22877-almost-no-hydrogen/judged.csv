@@ -1,0 +1,105 @@
+gaia_dr4,group,signal,spectrum
+68385362640966912,open,180.5,"soot, strict"
+461063747095295744,"yellow, unsteady or past the giant stage",1836.7,not soot
+507688434592750592,too faint even without dust,17.9,not soot
+509020011896838784,too faint even without dust,16.6,not soot
+1806954180951623424,too faint even without dust,20.6,not soot
+1825211056159949440,cepheid,370.8,not soot
+1936071446295889664,listed carbon star,63.4,not soot
+1998148532777850880,"yellow, unsteady or past the giant stage",403.9,not soot
+2007845503785912576,too faint even without dust,17.7,not soot
+2018385387883485056,cepheid,318.1,not soot
+2155432502890870272,too faint even without dust,60.8,not soot
+2162558265968843392,open,19.3,not soot
+2189911710074047616,listed carbon star,40.7,flagged
+2692569256185400320,too faint even without dust,41.7,not soot
+2954863355630658560,too faint even without dust,195.0,not soot
+3128953360985730432,listed carbon star,64.5,not soot
+3239580581676231424,too faint even without dust,42.0,not soot
+4044194016832493696,open,33.1,not soot
+4045574453680455808,cepheid,18.3,not soot
+4049294651278639872,listed carbon star,36.0,"soot, strict"
+4051058031839503232,double or spotted star,21.0,not soot
+4053880649927702656,"yellow, unsteady or past the giant stage",16.5,not soot
+4054596530702886912,open,118.2,not soot
+4056753639379073536,open,41.0,not soot
+4059502070548707840,"open, Cepheid only by Gaia DR4",23.0,not soot
+4062270988769495552,open,25.2,"soot, strict"
+4062518443266570112,open,16.8,"soot, strict"
+4064330923780310016,open,92.9,not soot
+4065191326058484352,open,61.8,not soot
+4066374533618157184,double or spotted star,38.1,"soot, strict"
+4066740537925096064,supergiant,774.6,not soot
+4069073147470347776,open,58.6,not soot
+4069887786823732608,cepheid,131.2,not soot
+4090888729475498368,open,22.2,"soot, strict"
+4094007532908816896,cepheid,151.8,not soot
+4094477127453246336,listed carbon star,16.3,"soot, strict"
+4095751049077811200,"yellow, unsteady or past the giant stage",639.7,not soot
+4097633069395744768,cepheid,95.2,not soot
+4103627366377492736,open,18.8,"soot, strict"
+4104727698224345728,open,43.7,not soot
+4105443931337106560,"yellow, unsteady or past the giant stage",40.2,not soot
+4107938581416858624,"yellow, unsteady or past the giant stage",34.3,not soot
+4137988788260186880,too faint even without dust,30.5,not soot
+4149987071484443392,too faint even without dust,18.7,not soot
+4156537721224120832,cepheid,35.1,not soot
+4253497462612130816,open,409.1,not soot
+4253616523505214080,open,142.7,not soot
+4255149654998406912,cepheid,30.0,not soot
+4255901514779058176,cepheid,29.9,not soot
+4256467552765653376,cepheid,30.9,not soot
+4256500778634869760,open,59.5,not soot
+4258228837284969600,M star,12.5,not soot
+4259861783820291072,cepheid,60.7,not soot
+4266084160680212224,open,33.7,not soot
+4266218129306491520,cepheid,281.8,not soot
+4266248395880844544,M star,30.1,not soot
+4266505411026346880,cepheid,88.2,not soot
+4268968901251391616,M star,71.6,not soot
+4292563355595241344,listed carbon star,39.4,"soot, strict"
+4305399191770339840,"yellow, unsteady or past the giant stage",154.9,not soot
+4310378501971152000,double or spotted star,26.4,not soot
+4313179507891570304,cepheid,141.1,not soot
+4476327482693327488,open,29.9,not soot
+4513266537946839424,open,15.4,"soot, strict"
+4541420082885332480,too faint even without dust,39.5,not soot
+4795998874875011840,listed carbon star,58.0,flagged
+5193725009832516608,double or spotted star,27.6,not soot
+5403198948634826752,too faint even without dust,25.9,not soot
+5743069980031714176,too faint even without dust,81.2,not soot
+5864135319959353600,cepheid,248.0,not soot
+5864561857374685440,cepheid,84.0,not soot
+5864955727424819200,cepheid,179.1,not soot
+5874632597976076928,open,74.7,not soot
+5876735276512383616,listed carbon star,36.8,flagged
+5877120758400991104,open,207.7,not soot
+5878388529664102016,cepheid,106.6,not soot
+5882550112458438400,open,24.0,not soot
+5884337883999293440,open,39.9,not soot
+5889329529377679104,open,20.3,not soot
+5890139903783557888,M star,17.7,not soot
+5896347402831549440,M star,25.8,not soot
+5919848467421904384,open,100.0,"soot, strict"
+5934549483335296384,open,26.4,not soot
+5935070926723295232,cepheid,77.0,not soot
+5935456034983168384,open,93.4,not soot
+5937099633141128448,cepheid,143.6,not soot
+5940091782168717696,M star,43.9,not soot
+5941109174026467072,open,33.1,not soot
+5942637838797219328,cepheid,34.3,not soot
+5942810840103899776,open,16.9,not soot
+5942939586042680832,cepheid,61.9,not soot
+5942956078718518016,cepheid,60.0,not soot
+5944056861672720128,open,136.0,not soot
+5945554877483148288,open,69.2,"soot, strict"
+5953091853582071040,too faint even without dust,19.7,not soot
+5966114022627622784,open,185.8,not soot
+5972220130436909568,"yellow, unsteady or past the giant stage",510.8,not soot
+5972735384728787712,supergiant,56.6,not soot
+5973043385424011776,open,338.1,not soot
+5975971835865713920,open,19.8,not soot
+5976192352364785664,open,56.5,not soot
+6021808276610733440,too faint even without dust,26.6,not soot
+6028730458324554112,open,18.8,not soot
+6905033151008448768,too faint even without dust,44.9,not soot

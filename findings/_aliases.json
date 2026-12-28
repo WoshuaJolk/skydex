@@ -13,6 +13,9 @@
       "V* BZ Cru",
       "2MASS J12425028-6303310"
     ],
+    "2cxo-j185753-024010": [
+      "2CXO J185753.6+024010"
+    ],
     "2m0508-gaia-dark-orbit-phase": [
       "Gaia DR4 2962794236080240128",
       "RX J0508.4-2101B"
@@ -24,6 +27,9 @@
       "Gaia DR3 4930486876577526912",
       "WISEA J012655.02-481723.3"
     ],
+    "2mass-j01555705-2002404-quadruple": [
+      "WISEA J015557.08+200240.2"
+    ],
     "2mass-j06205440-zz-ceti-binary-white-dwarf": [
       "2MASS J06205440+0700503",
       "TIC 167394689",
@@ -34,14 +40,33 @@
     "2mass-j09104631-0729084-quadruple": [
       "Gaia DR4 5744327241514202368"
     ],
+    "2mass-j10075817-5218432-quintuple": [
+      "WISEA J100758.15-521843.8"
+    ],
     "2mass-j10302767-3124042": [
       "Gaia DR4 5449026524561550464"
     ],
     "2mass-j10382469-3849009-quadruple": [
       "Gaia DR4 5441085439269949440"
     ],
+    "2mass-j16293509-2436104": [
+      "WISEA J162935.09-243610.5"
+    ],
+    "2mass-j16350982-4342364": [
+      "Gaia DR4 5944400424649725824",
+      "WISEA J163509.81-434236.4"
+    ],
+    "2mass-j18083208-1725549": [
+      "2MASS J18083208-1725549"
+    ],
+    "2mass-j18525795-0717358": [
+      "WISEA J185257.95+071735.7"
+    ],
     "2mass-j18563071-5821438": [
       "Gaia DR4 2153770522346281344"
+    ],
+    "2mass-j21480080-0848308-quintuple": [
+      "WISEA J214800.86+084830.5"
     ],
     "2qz-j1302-0149": [
       "Gaia DR4 3691882694264384128",
@@ -56,6 +81,25 @@
       "Gaia DR3 2034031438383765760",
       "2MASS J19554232+3205492"
     ],
+    "4xmm-j124318-631605": [
+      "Gaia DR4 5862944170848085120",
+      "2XMM J124318.3-631604"
+    ],
+    "4xmm-j181827-154832": [
+      "2XMM J181827.2-154832"
+    ],
+    "5xmm-j231833-cv-candidate": [
+      "WISEA J231833.76-364927.8"
+    ],
+    "6dfgs-wrong-quasar-redshifts": [
+      "WISEA J085642.90-150910.4"
+    ],
+    "71-tau-companion-orbit": [
+      "V0777 Tau"
+    ],
+    "a2744-dec-2023-transient-candidate": [
+      "AC 118:[SED2002] 143"
+    ],
     "alfalfa-lsdr10-hi-udgs-and-dark-halos": [
       "GALEXASC J232843.46+034711.3"
     ],
@@ -66,8 +110,19 @@
     "allwise-j020241-carbon-mira": [
       "Gaia DR4 4637022786420930688"
     ],
+    "alpha-centauri-passes-to-2050": [
+      "Gaia DR4 5878475837752100352",
+      "2MASS J14392160-6049528"
+    ],
     "alpha-circini-dark-orbit-rv": [
       "Gaia DR4 5849837854861497856"
+    ],
+    "an-cam-third-star": [
+      "AN Cam"
+    ],
+    "asas-180735-5929-probable-nova-of-2007": [
+      "Gaia DR4 6647379746554510592",
+      "WISEA J180735.57-592921.0"
     ],
     "asas-j091029-4855-single-lined-dark-companion": [
       "Gaia DR4 5326021891021427840",
@@ -88,6 +143,21 @@
       "UCAC4 140-074995",
       "Gaia DR3 5334823481651325440",
       "2MASS J11471176-6210367"
+    ],
+    "asassn-24fw-gaia-dr4": [
+      "WISEA J070518.97+061219.4"
+    ],
+    "asassn-v-j183007-cepheid-swing-changes": [
+      "WISEA J183007.85-124008.1"
+    ],
+    "asassn-v-j203353-old-beat-returns": [
+      "WISEA J203353.00-045457.4"
+    ],
+    "at-2018maf-eclipsing-dwarf-nova-period-gap": [
+      "WISEA J180751.39+650934.9"
+    ],
+    "at-2019njt-late-radio-flare-hendrik": [
+      "WISEA J180324.93+025246.0"
     ],
     "at-2020bgf-2026-optical-brightening": [
       "AT 2020bgf"

@@ -1,0 +1,18 @@
+swing if star 3 is dark 5.27 km/s; photocentre orbit 0.863 au
+a: pair only                   chi2 328 of 28 K 51.7+-0.4 47.3+-0.4 e 0.194 w -141 g 51.42 masses 0.888 0.972 swapped 10 []
+a: steady drift                chi2 115 of 27 K 50.0+-0.4 48.9+-0.4 e 0.196 w -141 g 50.68 masses 0.916 0.938 swapped 10 [-7.06]
+a: outer orbit, size free      chi2 29 of 27 K 49.2+-0.4 49.7+-0.4 e 0.196 w -141 g 50.64 masses 0.931 0.922 swapped 10 [6.83]
+a: 1815 d sine                 chi2 34 of 26 K 48.8+-0.4 50.0+-0.4 e 0.196 w -141 g 50.92 masses 0.937 0.915 swapped 10 [ 5.97 -0.17]
+   outer clock shifted 0.10: chi2 154 swing 4.4
+   outer clock shifted 0.25: chi2 324 swing 0.7
+   outer clock shifted 0.40: chi2 166 swing -4.3
+   outer clock shifted 0.50: chi2 59 swing -5.4
+   outer clock shifted 0.60: chi2 148 swing -4.5
+   outer clock shifted 0.75: chi2 328 swing -0.1
+   outer clock shifted 0.90: chi2 166 swing 4.5
+[(53, np.float64(4.3), 2.4), (370, np.float64(5.2), 5.6), (408, np.float64(4.9), 5.6), (431, np.float64(5.9), 5.6), (465, np.float64(6.7), 5.5), (598, np.float64(4.7), 4.9), (785, np.float64(2.8), 2.9), (843, np.float64(2.5), 2.1), (907, np.float64(1.5), 1.0), (945, np.float64(-0.7), 0.4), (945, np.float64(-0.1), 0.4), (1044, np.float64(-2.4), -1.6), (1187, np.float64(-4.2), -4.7), (1187, np.float64(-4.3), -4.7), (1286, np.float64(-5.4), -6.7), (1665, np.float64(-4.4), -3.3), (1753, np.float64(-1.4), -0.5)]
+b: all                         chi2 4177 of 36 K 70.2+-0.4 62.6+-0.4 e 0.020 w 22 g -16.34 masses 1.583 1.776 swapped 13 []
+b: without the broken visit    chi2 94 of 34 K 67.2+-0.4 62.4+-0.4 e 0.027 w 51 g -17.21 masses 1.505 1.619 swapped 13 []
+b: same, drift                 chi2 93 of 33 K 67.2+-0.4 62.4+-0.4 e 0.027 w 51 g -17.17 masses 1.504 1.620 swapped 13 [0.48]
+c: all                         chi2 101 of 34 K 68.2+-0.5 66.5+-0.5 e 0.090 w 12 g -14.22 masses 1.338 1.371 swapped 9 []
+c: drift                       chi2 101 of 33 K 68.2+-0.5 66.5+-0.5 e 0.090 w 12 g -14.23 masses 1.338 1.371 swapped 9 [-0.06]

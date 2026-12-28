@@ -1,0 +1,4 @@
+scan times -2.54 to 2.55, speed times -2.79 to 2.55 (yr from 2017.5)
+raw scatter: scan 0.7812974533910441 speed 1.2371452264443323 median formal scan error 0.03930398639624666
+extra noise: scan 0.004 mas, speed 0.208 km/s
+free period: chi2 102.9 | P 5828+-264 d e 0.220+-0.025 K 8.62+-0.11 i 59.9+-0.6 parallax 2.098+-0.010 photocentre/giant 0.925+-0.017 | scan 71/80 speed 32/37 HG 0.0

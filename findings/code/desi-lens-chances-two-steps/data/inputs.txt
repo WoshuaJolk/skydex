@@ -1,0 +1,25 @@
+Sum of the repaired chances of all 4,110 candidates. It says what the formula gives, not how many lenses are real.
+  3446  repaired, inputs of the paper
+  3691  curve of background galaxies: brightness -0.3 dex
+  3169  curve of background galaxies: brightness +0.3 dex
+  3528  curve: slope at the faint end -0.4
+  3353  curve: slope at the faint end +0.4
+  3311  curve of Comparat 2016, Schechter
+  3336  curve of Comparat 2016, Saunders
+  2716  curve of Hogg 1998 as in Bolton 2004
+  2742  150 km/s where the speed is not measured
+  3173  200 km/s where the speed is not measured
+  3614  300 km/s where the speed is not measured
+  3189  all speeds x 0.9
+  3632  all speeds x 1.1
+  3542  blur 0.8
+  3320  blur 1.4
+  3368  blur 1.1 with wide wings (Moffat)
+  3475  fiber radius 0.70
+  3414  fiber radius 0.80
+  3560  size of the far galaxy 0.2
+  3378  size of the far galaxy 0.5
+  2616  UNFAVORABLE together: Saunders, wide wings, speeds x 0.9, 200 km/s if not measured
+  3746  FAVORABLE together: brightness -0.1 dex, blur 0.9, speeds x 1.1
+  1793  OLDER CURVE (Hogg) with the unfavorable inputs
+  3021  OLDER CURVE (Hogg), speeds x 1.1

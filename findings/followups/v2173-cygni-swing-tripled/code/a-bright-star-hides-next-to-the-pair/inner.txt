@@ -1,0 +1,12 @@
+neighbour only: chi2 172, n 91, rms 0.57
+entry orbit: P 85.87 e -0.38, line-of-sight size 0.199 au, rms to its table 0.03 s
+with 85.9 d orbit, free shape: chi2 157 terms [ 0.215 -0.081  0.101 -0.059]
+entry orbit, wobble reaching the light centre x1.0 (at least 0.58 mas): best chi2 204 at i 80 node 270; change +32, in errors +3.8
+entry orbit, wobble reaching the light centre x0.6 (at least 0.35 mas): best chi2 175 at i 100 node 300; change +3, in errors +1.2
+entry orbit, wobble reaching the light centre x0.4 (at least 0.23 mas): best chi2 166 at i 100 node 300; change -6, in errors -1.7
+entry orbit, wobble reaching the light centre x0.2 (at least 0.12 mas): best chi2 165 at i 100 node 300; change -7, in errors -1.8
+fakes x0.0: chi2 drop median 8, 5% 3, 95% 20
+fakes x0.6: chi2 drop median 154, 5% 30, 95% 450
+fakes x0.4: chi2 drop median 72, 5% 15, 95% 171
+fakes x0.2: chi2 drop median 20, 5% 5, 95% 54
+real drop 15

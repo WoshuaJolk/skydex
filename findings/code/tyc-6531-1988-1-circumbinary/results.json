@@ -1,0 +1,169 @@
+{
+ "visits": 119,
+ "span_d": 1909,
+ "blind_period": 673,
+ "shuffled_max": 32,
+ "best_period": 663,
+ "best_mass": 9.8,
+ "gain": 46,
+ "noise_before": 28,
+ "noise_after": 19,
+ "shortest_stable_d": 97,
+ "times_wider": 3.6,
+ "worse_by": {
+  "steady": 21,
+  "changing": 22,
+  "scan angle": 28,
+  "harmonics": 43
+ },
+ "gain_with_harmonics": 46,
+ "left_over": 26,
+ "near90": [
+  19,
+  11
+ ],
+ "longer_periods": 15,
+ "prediction": 40,
+ "blocks_better": 9,
+ "prediction_changing": -3,
+ "periods_blocks": [
+  642,
+  678
+ ],
+ "period_with_acceleration": 672,
+ "hidden_pair_au": [
+  41,
+  52
+ ],
+ "hidden_pair_arcsec": [
+  0.1,
+  0.2
+ ],
+ "blend_sigma": 2.5,
+ "hidden_pair_beyond_arcsec": 0.05,
+ "hidden_pair_lineup_percent": 19.0,
+ "light_allowed_percent": {
+  "30": 16.77,
+  "40": 7.14,
+  "50": 3.7,
+  "60": 2.18,
+  "75": 1.15,
+  "90": 0.69,
+  "110": 0.4,
+  "150": 0.18,
+  "200": 0.13,
+  "300": 0.13,
+  "400": 0.14,
+  "500": 0.15,
+  "700": 0.16,
+  "1000": 0.24,
+  "1500": 0.35
+ },
+ "parts": {
+  "telescopes": [
+   "1.11 +- 0.17",
+   "0.86 +- 0.18"
+  ],
+  "halves": [
+   "0.93 +- 0.18",
+   "1.08 +- 0.19"
+  ]
+ },
+ "own_simple": [
+  43,
+  35
+ ],
+ "neighbours": {
+  "stars": 36,
+  "middle_gain": 4,
+  "middle_shift": 10,
+  "above_20": 1,
+  "highest": [
+   54,
+   290
+  ]
+ },
+ "ranges": {
+  "period_d": [
+   668,
+   651,
+   686,
+   637,
+   707
+  ],
+  "eccentricity": [
+   0.259,
+   0.0762,
+   0.542,
+   0.0054,
+   0.801
+  ],
+  "shift_uas": [
+   36.5,
+   31.3,
+   43.4,
+   27.4,
+   52.9
+  ],
+  "tilt_deg": [
+   136,
+   121,
+   153,
+   108,
+   168
+  ],
+  "mass_jupiter": [
+   9.21,
+   7.75,
+   11.0,
+   6.39,
+   13.8
+  ],
+  "distance_au": [
+   1.66,
+   1.6,
+   1.73,
+   1.54,
+   1.79
+  ],
+  "light_earth": [
+   0.327,
+   0.304,
+   0.352,
+   0.282,
+   0.381
+  ],
+  "pull_m_s": [
+   124,
+   75.2,
+   179,
+   39.2,
+   284
+  ],
+  "angle_low_deg": [
+   30.3,
+   16.3,
+   47.3,
+   6.72,
+   60.7
+  ],
+  "angle_high_deg": [
+   63.4,
+   46.0,
+   81.0,
+   35.2,
+   95.5
+  ]
+ },
+ "rhat": [
+  1.001,
+  1.004
+ ],
+ "below13": 0.958,
+ "speed_outer": [
+  -0.54,
+  0.4
+ ],
+ "speed_star": 10,
+ "star_radius_uas": 17
+}

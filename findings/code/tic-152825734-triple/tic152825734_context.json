@@ -1,0 +1,154 @@
+{
+ "note": "Facts entered by hand from public archives and searches; everything else in the documents comes from the other files.",
+ "star": {
+  "source": "Gaia DR4 gaia_source, queried 2026-12-28; 2MASS",
+  "ra_deg": 344.6265225,
+  "dec_deg": -40.71252,
+  "pm_ra_mas_yr": 38.2236,
+  "pm_dec_mas_yr": 6.8982,
+  "g": 14.060931,
+  "bp": 15.496905,
+  "rp": 12.850801,
+  "ruwe_dr4": 3.3466,
+  "ruwe_dr3": 4.3069
+ },
+ "neighbours": {
+  "source": "Gaia DR4 cone search, 70 arcsec, 2026-12-28",
+  "g": [
+   16.476763,
+   16.868355,
+   21.53107,
+   15.474672
+  ],
+  "sep_arcsec": [
+   46.3787,
+   58.7701,
+   59.6852,
+   65.7452
+  ]
+ },
+ "gaia_eb": {
+  "source": "Gaia DR4 vari_eclipsing_binary model: depths of the two eclipses in G",
+  "depth_mag": [
+   0.17380102,
+   0.1925271
+  ]
+ },
+ "fast_rows": {
+  "stasiulis_outer_period_d": 810.7,
+  "atlas_outer_period_d": [
+   810.66,
+   810.67
+  ],
+  "dr3_eb_period_d": 1.08424,
+  "eumemic_raw_period_d": 0.542101
+ },
+ "archive_search": {
+  "date": "2026-12-28",
+  "skydex_commit": "b285204d5",
+  "table": [
+   [
+    "Skydex main, commit b285204d5, all text files, by TIC, Gaia, 2MASS and WISE names",
+    "Two findings mention the star: gaia-dr4-tess-74-pairs-changing-eclipses (Stasiulis) and gaia-dr4-red-dwarf-eclipsing-pairs-masses (Bhosale). No entry treats it as a measured triple"
+   ],
+   [
+    "Skydex pull requests (10 open) and issues",
+    "No title or text match; compared again with commit 35fb6c15 at 08:01 UTC, nothing new"
+   ],
+   [
+    "Stasiulis (2026), Zenodo 25590811, pair P20",
+    "In `table2_probable_pairs.csv`: one of 21 probable cases, not one of the 74 clear ones. Growing eclipses, Gaia's 810.7 d companion, and \"maybe\" for whether the third star can tilt the pair fast enough. No timing analysis, masses or tilt between the orbits"
+   ],
+   [
+    "Bhosale (2026), Skydex",
+    "A two-star velocity fit was tried and rejected; no accepted masses. The star passed the neighbour and blending cuts (`frozen_cuts.csv`: ok) and is marked `in sample`, but failed the later phase test. `all_49_fits.csv` keeps the rejected fit: K_A = 83 ± 12 and K_B = 1.8 ± 3.1 km/s, masses 0.001 ± 0.19 and 0.07 ± 0.09 M☉"
+   ],
+   [
+    "gaia-tess-eb-atlas (GitHub, commit 8cfe66a)",
+    "Lists the 1.0842 d pair beside Gaia's 810.66 and 810.67 d orbits, class not_triaged. No test of a link"
+   ],
+   [
+    "eumemic/exoplanets (GitHub)",
+    "A raw, unvetted signal at 0.542101 d, half the pair's period"
+   ],
+   [
+    "Gaia DR4",
+    "Both orbits: EclipsingBinary (1.084219 d) and Orbital and OrbitalAlternative (810.66 and 810.67 d)"
+   ],
+   [
+    "Gaia DR3",
+    "Eclipsing binary at 1.08424 d; no orbit; RUWE 4.31"
+   ],
+   [
+    "SIMBAD (CfA mirror)",
+    "Known only as Gaia DR3 6543142367741479552, type EB*, with two papers. We read title and abstract of both: next two rows"
+   ],
+   [
+    "2021ApJ...917...23K",
+    "Kerr et al., \"Stars with Photometrically Young Gaia Luminosities Around the Solar System (SPYGLASS). I. Mapping Young Stellar Structures and Their Star Formation Histories\". A list of possible young stars; this one has a probability of 0.15 of being younger than 50 Myr and is in no group. Not about triples, masses or eclipse timing"
+   ],
+   [
+    "2023A&A...674A..16M",
+    "Mowlavi et al., \"Gaia Data Release 3: The first Gaia catalogue of eclipsing-binary candidates\". 2 184 477 sources; the origin of the DR3 entry in this table. Not about triples, masses or eclipse timing"
+   ],
+   [
+    "AAVSO VSX (VizieR copy at CfA)",
+    "Eclipsing binary, 1.08424 d"
+   ],
+   [
+    "VizieR at CfA, all catalogues within 5 arcsec (61 tables)",
+    "Only general surveys, Gaia's eclipsing binaries and VSX. Not in Prša et al. (2022), Czavalinga et al. (2023), Kostov et al. (2022) or Zasche et al. (2024)"
+   ],
+   [
+    "ExoFOP-TESS",
+    "No TOI, no community candidate, no observations"
+   ],
+   [
+    "DataCite and Zenodo search by name",
+    "TIC number: nothing. Gaia identifier: Zenodo 25590811 and its concept record only"
+   ],
+   [
+    "arXiv metadata and OpenAlex by name",
+    "arXiv: nothing. OpenAlex: Stasiulis (2026) only; its WISE-name query failed"
+   ],
+   [
+    "arXiv full text of 166 papers on eclipsing and triple stars, by name",
+    "No match in the 163 with source files, nor in the text of two of the three PDF-only ones; the third is not about stars"
+   ],
+   [
+    "Zenodo files, 304 records since 2026-11-15 matching triple-star and eclipsing-binary terms",
+    "Incomplete. 1695 files opened, no match, but the scan hit its time limit before the last records; 12 files over 25 MB and 4 failed downloads were skipped"
+   ],
+   [
+    "Villanova TESS eclipsing binaries, copy of 2026-12-24 (4584 stars)",
+    "Not listed; the live site did not answer"
+   ],
+   [
+    "Boubée, Zenodo 25597508: eclipse timing of 5247 Gaia DR4 systems",
+    "No match by Gaia number or position, neither in the table of all 5247 fits nor in the catalogue of 476 triples"
+   ],
+   [
+    "Roberts, Zenodo 25149326, 25623996 and 25668010",
+    "In the raw input tables of 25149326 only, not in its catalogue of 520 systems. No match in the 2432-triple table (25623996), nor in the 2546-system table and the two lists of possible triples (25668010)"
+   ],
+   [
+    "Not checked",
+    "CDS VizieR (down), the live VSX site, ADS full text. Four tables are not served by the VizieR copy: J/MNRAS/526/2830, J/ApJ/975/121, J/ApJ/985/213 and J/ApJ/996/82"
+   ]
+  ]
+ },
+ "clock": {
+  "source": "TESS stays within about 1.3 light-seconds of the Earth's centre",
+  "earth_centre_error_s": 1.3
+ },
+ "stasiulis": {
+  "source": "Zenodo 25590811, table1_changing_pairs.csv and table2_probable_pairs.csv",
+  "clear_pairs": 74,
+  "probable_pairs": 21
+ },
+ "kerr": {
+  "source": "Kerr et al. (2021), J/ApJ/917/23, table 1",
+  "p_young": 0.15,
+  "list_limit": 0.1
+ }
+}

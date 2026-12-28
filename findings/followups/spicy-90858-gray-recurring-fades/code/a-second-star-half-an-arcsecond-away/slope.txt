@@ -1,0 +1,11 @@
+g 15 20 80 slope 1.012 +- 0.020 median colour 1.38
+g 15 17.5 37 slope 1.053 +- 0.019 median colour 1.39
+g 15 18 46 slope 1.047 +- 0.024 median colour 1.39
+g 17.5 20 43 slope 0.957 +- 0.073 median colour 1.38
+g 18 20 34 slope 1.006 +- 0.130 median colour 1.37
+i 15 20 11 slope 0.986 +- 0.020 median colour -0.78
+i 15 17.5 6 slope 0.972 +- 0.564 median colour -0.77
+i 15 18 9 slope 0.966 +- 0.069 median colour -0.78
+i 17.5 20 5 slope 1.094 +- 0.102 median colour -0.79
+bp flux = 0.27 G + 89 constant part mag 20.47 scatter 87
+rp flux = 1.27 G + 240 constant part mag 18.80 scatter 152

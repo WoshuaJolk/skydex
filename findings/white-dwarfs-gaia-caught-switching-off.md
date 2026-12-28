@@ -3,7 +3,7 @@ id: white-dwarfs-gaia-caught-switching-off
 name: "13 white dwarfs Gaia caught switching off"
 batch_count: 13
 short_description: "13 dead stars that vanish every 46 minutes to 17 hours; Gaia saw most of them fade within about a minute"
-claim: "Orbital periods and eclipses, not reported before as far as we could find, for 13 white dwarf binaries in Gaia DR4. The periods run from 45.56 minutes (SDSS J012905.53-580841.2, a known helium-feeding pair) through 71.12, 84.06 and 91.90 minutes to 17.395 hours. Most were found from fades that Gaia's individual detectors resolve in 5-second steps, and TESS shows the repeats. For the 45.56-minute star, four dated DECam exposures from 2013 to 2016, not used to find the period, show it faint at the predicted times. None of the hidden bodies has a measured mass."
+claim: "Eclipses with orbital periods for 13 white dwarf binaries in Gaia DR4. We found no earlier report of the eclipses; a Gaia DR4 table already holds seven of the frequencies, unlabelled. The periods run from 45.56 minutes (SDSS J012905.53-580841.2, a known helium-feeding pair) through 71.12, 84.06 and 91.90 minutes to 17.395 hours. Most were found from fades that Gaia's individual detectors resolve in 5-second steps, and TESS shows the repeats. For the 45.56-minute star, four dated DECam exposures from 2013 to 2016, not used to find the period, show it faint at the predicted times. ATLAS images, not used in the search, later confirmed all 13 periods."
 claim_type: new discovery
 status: candidate
 kind: eclipsing-white-dwarf-binaries
@@ -72,8 +72,8 @@ summary_rows:
     value: "2 of 104 ordinary stars pass the loose fade test"
     dim: "neither fades smoothly; 54 of 93 known eclipsing white dwarfs with deep dips do pass"
   - label: spectra
-    value: "2 of 13"
-    dim: "SDSS-V for the 45.56-minute star, DESI for the 84.06-minute star"
+    value: "4 of 13"
+    dim: "SDSS-V for the 45.56-minute, 3.89-hour and 5.85-hour stars, DESI for the 84.06-minute star"
 
 reproduce:
   command: "python3 findings/code/white-dwarfs-gaia-caught-switching-off/check_eclipses.py"
@@ -119,12 +119,13 @@ known_check:
     - "OpenAlex and Zenodo by Gaia number and white dwarf name: no eclipse or period found"
     - "VSX by position: only the 45.56-minute star is listed, as an interacting white dwarf pair without a period; a known eclipsing star came back correctly as a test"
     - "Gaia DR3 eclipsing-binary table: none. Gaia DR4 eclipsing-binary table: 5036140117120855936 is listed with a different frequency (3.2534 per day). DR4's classifier labels several of the others as eclipsing or variable white dwarfs"
-    - "Skydex: no entry names any of them"
+    - "Skydex: no entry named any of them on 25 December. A later entry, sixteen-white-dwarfs-eclipsed-gaia-decam-tess, finds ten of the 13 with the same orbits"
+    - "Gaia DR4 vari_classifier_feature (added 27 December): holds the right frequency, without calling it an eclipse, for 5899029592693715200, 3803746491877719936, 5431432684953300992, 5728623118797366400, 6491800015151849984, 6057247701070681984 and 5602308306736175360"
     - "arXiv 2505.10535 and 2406.19459: the 45.56-minute star is listed, without a period or eclipses"
     - "arXiv 2607.22836 (1,029 cataclysmic variables in DESI): the 84.06-minute star is listed, without a period"
     - "Recent Gaia DR4 white dwarf searches (arXiv 2612.20959, Zenodo 24904920 and 25104258): none of the 13 named"
     - "Not checked: the ADS full-text search"
-  result: "Two of the 13 were known interacting pairs. No earlier report of eclipses or of these periods was found in these sources on this date."
+  result: "Two of the 13 were known interacting pairs. No earlier report of the eclipses was found in these sources. Seven of the periods sit unlabelled in a Gaia DR4 table, which we missed at first."
 
 reported_to: "not yet"
 ---
@@ -160,6 +161,10 @@ Every one of the low Gaia visits (below 70% light) falls inside a predicted ecli
 The 84.06-minute star had the weakest period, from one TESS sector. Three older sectors, not used in the search, show the dip at the predicted times at 8.8 sigma, while 1,500 wrong periods never exceed 2.7. Its DESI spectrum has the double-peaked hydrogen line of a disc seen edge-on. The 17.4-hour period passes the same test at 4.8 sigma.
 
 ## Discussion
-Types of the hidden bodies come from brightness and colour only, with typical dwarf stars as the yardstick, so they are estimates. In the 84.06-minute pair the disc may add to the infrared light. At 71.12 minutes a pair is tighter than ordinary hydrogen-fed ones get, so that companion may be a brown dwarf or a stripped star; one spectrum would tell. The weakest detections in TESS are the 133.4-minute star (4.8 sigma, but three DECam exposures agree) and the 135.0-minute star (5.9 sigma, supported by the orbit's heating pattern in Gaia).
+Types of the hidden bodies come from brightness and colour only, with typical dwarf stars as the yardstick, so they are estimates. In the 84.06-minute pair the disc may add to the infrared light. At 71.12 minutes a pair is tighter than ordinary hydrogen-fed ones get, so that companion may be a brown dwarf or a stripped star; one spectrum would tell. The weakest detection in TESS is the 135.0-minute star (5.9 sigma, supported by the orbit's heating pattern in Gaia).
 
-Two more stars have likely periods that we do not claim: Gaia DR4 1831493390690161536 (5.246 h) and 4978552130464190976 (10.96 h). Velocities on an 8 m telescope would give the masses.
+Two more stars had likely periods: Gaia DR4 1831493390690161536 (5.246 h) and 4978552130464190976 (10.96 h). The follow-up below confirms both, adds four more stars and weighs the 5.85-hour pair.
+
+## Corrections
+- 2026-12-27: Two of the TESS image sets we used, for the 133.4-minute and 5.85-hour stars, held empty pixels because the stars had fallen off the working part of the detector. Without them the 133.4-minute star is seen at 20 sigma, not 4.8, and the 5.85-hour star at 61 sigma. The folded TESS table is repaired. The published periods and eclipse times stand within their errors.
+- 2026-12-27: We had said that none of the periods was reported before. Seven of the 13 frequencies are in a Gaia DR4 table that we had not checked. Two more stars turned out to have public SDSS spectra.

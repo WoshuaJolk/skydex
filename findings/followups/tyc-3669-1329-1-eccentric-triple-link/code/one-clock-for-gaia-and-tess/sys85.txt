@@ -1,0 +1,30 @@
+main 58 delay 0.01 +- 0.06 quarters [ 0.17 -0.23  0.05 -0.15  0.14  0.03] +- [0.13 0.15 0.14 0.13 0.13 0.14] depth 0.0185
+main 85 delay -8.98 +- 0.15 quarters [-7.72 -8.88 -9.11 -9.79 -9.7 ] +- [0.31 0.29 0.45 0.32 0.28] depth 0.0205
+alt 58 delay 0.00 +- 0.06 quarters [ 0.28 -0.04 -0.2  -0.04 -0.08  0.05] +- [0.13 0.15 0.12 0.14 0.13 0.14] depth 0.0185
+alt 85 delay -9.63 +- 0.13 quarters [ -7.58  -8.69  -9.13 -10.71 -12.07 -11.78] +- [0.28 0.28 0.26 0.47 0.42 0.26] depth 0.0204
+main 58 delay 0.01 +- 0.06 quarters [ 0.17 -0.23  0.05 -0.15  0.14  0.03] +- [0.13 0.15 0.14 0.13 0.13 0.14] depth 0.0185
+main 85 delay -8.98 +- 0.15 quarters [-7.72 -8.88 -9.11 -9.79 -9.7 ] +- [0.31 0.29 0.45 0.32 0.28] depth 0.0205
+alt 58 delay 0.00 +- 0.06 quarters [ 0.28 -0.04 -0.2  -0.04 -0.08  0.05] +- [0.13 0.15 0.12 0.14 0.13 0.14] depth 0.0185
+alt 85 delay -9.63 +- 0.13 quarters [ -7.58  -8.69  -9.13 -10.71 -12.07 -11.78] +- [0.28 0.28 0.26 0.47 0.42 0.26] depth 0.0204
+tars 58 delay -0.00 +- 0.09 quarters [ 0.39 -0.34 -0.42  0.1   0.25  0.  ] +- [0.21 0.24 0.22 0.23 0.22 0.22] depth 0.0182
+tars 85 delay -8.81 +- 0.14 quarters [ -7.26  -8.79  -9.06  -9.1  -10.13  -9.51] +- [0.31 0.34 0.3  0.37 0.5  0.32] depth 0.0202
+tars 58 delay -0.00 +- 0.09 quarters [ 0.39 -0.34 -0.42  0.1   0.25  0.  ] +- [0.21 0.24 0.22 0.23 0.22 0.22] depth 0.0182
+tars 85 delay -8.81 +- 0.14 quarters [ -7.26  -8.79  -9.06  -9.1  -10.13  -9.51] +- [0.31 0.34 0.3  0.37 0.5  0.32] depth 0.0202
+extra error 0.25 min SPOC: gain of fixed prediction 78; size -6.4 +- 0.7
+extra error 0.25 min TARS: gain of fixed prediction 78; size -6.4 +- 0.7
+extra error 0.25 min QLP: gain of fixed prediction 121; size -9.0 +- 0.7
+tars 58 delay -0.00 +- 0.09 quarters [ 0.39 -0.34 -0.42  0.1   0.25  0.  ] +- [0.21 0.24 0.22 0.23 0.22 0.22] depth 0.0182
+tars 85 delay -8.81 +- 0.14 quarters [ -7.26  -8.79  -9.06  -9.1  -10.13  -9.51] +- [0.31 0.34 0.3  0.37 0.5  0.32] depth 0.0202
+extra error 0.60 min SPOC: gain of fixed prediction 65; size -6.9 +- 0.9
+extra error 0.60 min TARS: gain of fixed prediction 65; size -6.9 +- 0.9
+extra error 0.60 min QLP: gain of fixed prediction 85; size -8.9 +- 0.9
+tars 58 delay -0.00 +- 0.09 quarters [ 0.39 -0.34 -0.42  0.1   0.25  0.  ] +- [0.21 0.24 0.22 0.23 0.22 0.22] depth 0.0182
+tars 85 delay -8.81 +- 0.14 quarters [ -7.26  -8.79  -9.06  -9.1  -10.13  -9.51] +- [0.31 0.34 0.3  0.37 0.5  0.32] depth 0.0202
+extra error 1.00 min SPOC: gain of fixed prediction 45; size -6.9 +- 1.1
+extra error 1.00 min TARS: gain of fixed prediction 46; size -6.9 +- 1.1
+extra error 1.00 min QLP: gain of fixed prediction 59; size -8.6 +- 1.1
+tars 58 delay -0.00 +- 0.09 quarters [ 0.39 -0.34 -0.42  0.1   0.25  0.  ] +- [0.21 0.24 0.22 0.23 0.22 0.22] depth 0.0182
+tars 85 delay -8.81 +- 0.14 quarters [ -7.26  -8.79  -9.06  -9.1  -10.13  -9.51] +- [0.31 0.34 0.3  0.37 0.5  0.32] depth 0.0202
+extra error 1.50 min SPOC: gain of fixed prediction 27; size -6.5 +- 1.4
+extra error 1.50 min TARS: gain of fixed prediction 28; size -6.6 +- 1.4
+extra error 1.50 min QLP: gain of fixed prediction 36; size -8.1 +- 1.4

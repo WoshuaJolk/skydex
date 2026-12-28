@@ -1,0 +1,21 @@
+Gaia, visits with 3+ neighbours out of dips: scatter 0.108 % of 36
+  day 294.12 (2015.74) h +0.09 depth +0.107 +- 0.108 %
+  day 375.83 (2015.96) h +0.10 depth +0.087 +- 0.108 %
+  day 376.25 (2015.97) h -0.10 depth +0.069 +- 0.108 %
+  day 557.49 (2016.46) h +0.00 depth +0.181 +- 0.108 %
+  mean of 4: +0.111 +- 0.054 %
+wave at the dip period and its half, amplitude in %, and 99% level at nearby periods
+  S7: 0.0039 (99%: 0.0121) half 0.0077 (0.0129)
+  S34: 0.0067 (99%: 0.0176) half 0.0115 (0.0133)
+  S61: 0.0064 (99%: 0.0175) half 0.0055 (0.0109)
+  S88: 0.0096 (99%: 0.0205) half 0.0051 (0.0219)
+quiet run, any length 4-15: chance 0.00010
+velocities 46, median 46.53, scatter 3.05, error 2.61, chi2 const 60
+  half-range at 0.4346 d: 0.48 +- 0.53 km/s; vbroad median 3.1
+  half-range at 0.8692 d: 0.77 +- 0.53 km/s; vbroad median 3.1
+absolute G 7.71
+injected wave of 0.03%, found in each sector (three phases):
+  S7 [0.0334 0.0306 0.0263]
+  S34 [0.0257 0.0363 0.0301]
+  S61 [0.0236 0.0332 0.0344]
+  S88 [0.0204 0.0354 0.0368]

@@ -1,0 +1,53 @@
+orbit -42 mid 58285 nights 12 (in window |x|<9: 6) max 0.13
+orbit -41 mid 58326 nights  9 (in window |x|<9: 3) max 0.05
+orbit -40 mid 58367 nights 12 (in window |x|<9: 6) max 0.08
+orbit -39 mid 58408 nights  9 (in window |x|<9: 1) max 0.07
+orbit -38 mid 58449 nights  8 (in window |x|<9: 1) max 0.09
+orbit -33 mid 58655 nights  9 (in window |x|<9: 3) max 0.14
+orbit -32 mid 58696 nights 20 (in window |x|<9: 11) max 0.09
+orbit -31 mid 58738 nights  8 (in window |x|<9: 3) max 0.06
+orbit -30 mid 58779 nights 10 (in window |x|<9: 3) max 0.12
+orbit -29 mid 58820 nights  6 (in window |x|<9: 2) max 0.19
+orbit -24 mid 59026 nights 10 (in window |x|<9: 5) max 0.14
+orbit -23 mid 59067 nights  9 (in window |x|<9: 4) max 0.18
+orbit -22 mid 59108 nights  5 (in window |x|<9: 2) max 0.11
+orbit -21 mid 59149 nights 17 (in window |x|<9: 8) max 0.27
+orbit -20 mid 59190 nights 12 (in window |x|<9: 5) max 0.13
+orbit -16 mid 59355 nights 15 (in window |x|<9: 6) max 0.06
+orbit -15 mid 59396 nights 19 (in window |x|<9: 7) max 0.12
+orbit -14 mid 59437 nights 20 (in window |x|<9: 9) max 0.01
+orbit -13 mid 59478 nights 20 (in window |x|<9: 8) max 0.01
+orbit -12 mid 59519 nights 12 (in window |x|<9: 7) max 0.04
+orbit  -7 mid 59725 nights 16 (in window |x|<9: 7) max 0.01
+orbit  -6 mid 59766 nights 16 (in window |x|<9: 6) max 0.06
+orbit  -5 mid 59807 nights 20 (in window |x|<9: 10) max 0.10
+orbit  -4 mid 59849 nights 18 (in window |x|<9: 10) max 0.04
+orbit  -3 mid 59890 nights 19 (in window |x|<9: 8) max 0.13
+orbit  -2 mid 59931 nights  7 (in window |x|<9: 6) max 0.05
+orbit   2 mid 60095 nights 17 (in window |x|<9: 7) max 0.45 faint from -7 to +9, weighted middle -0.8
+orbit   3 mid 60137 nights 19 (in window |x|<9: 7) max 0.32 faint from -3 to +3, weighted middle -1.5
+orbit   4 mid 60178 nights 17 (in window |x|<9: 8) max 0.44 faint from -11 to +7, weighted middle -3.1
+orbit   5 mid 60219 nights 20 (in window |x|<9: 8) max 0.61 faint from -13 to +8, weighted middle -3.0
+orbit   6 mid 60260 nights 10 (in window |x|<9: 6) max 0.49 faint from -7 to +2, weighted middle -2.3
+orbit  10 mid 60425 nights  6 (in window |x|<9: 3) max 0.35
+orbit  11 mid 60466 nights 17 (in window |x|<9: 7) max 0.48 faint from -9 to +11, weighted middle +3.6
+orbit  12 mid 60507 nights 18 (in window |x|<9: 9) max 0.67 faint from -8 to +9, weighted middle +0.3
+orbit  13 mid 60548 nights 16 (in window |x|<9: 8) max 0.44 faint from -11 to +10, weighted middle -0.8
+orbit  14 mid 60589 nights 13 (in window |x|<9: 3) max 0.34 faint from -9 to +10, weighted middle +3.8
+orbit  15 mid 60630 nights 12 (in window |x|<9: 7) max 0.56 faint from -5 to +7, weighted middle +1.1
+orbit  19 mid 60795 nights  6 (in window |x|<9: 3) max 0.30
+orbit  20 mid 60836 nights 13 (in window |x|<9: 5) max 0.30 faint from -7 to +2, weighted middle -1.2
+orbit  21 mid 60877 nights 33 (in window |x|<9: 16) max 0.42 faint from -6 to +6, weighted middle -0.2
+orbit  22 mid 60918 nights 17 (in window |x|<9: 7) max 0.33 faint from -5 to +9, weighted middle -0.0
+orbit  23 mid 60960 nights 10 (in window |x|<9: 6) max 0.25 faint from -5 to +2, weighted middle -2.0
+middles: slope 0.079 d per orbit -> P 41.229, scatter 2.0 d, n 14
+to 2022 best P 41.46, bootstrap near it 41.55 +- 0.81
+from 2023 best P 41.38, bootstrap near it 41.17 +- 0.05
+from 2023, r only best P 41.22, bootstrap near it 41.17 +- 0.08
+PS1 faint nights [[55397.41, 0.35], [55479.22, 0.23], [55795.38, 0.19], [55808.29, 0.25], [55853.23, 0.4], [55859.2, 0.33], [56072.59, 0.49]] normal 23
+41.0 phase (0 = middle) of PS1 faint nights [0.42, 0.42, 0.13, 0.44, -0.46, -0.32, -0.11] Gaia faint 2017 [-0.37]
+41.1 phase (0 = middle) of PS1 faint nights [-0.31, -0.32, 0.38, -0.31, -0.22, -0.07, 0.12] Gaia faint 2017 [-0.26]
+41.15 phase (0 = middle) of PS1 faint nights [-0.17, -0.18, -0.5, -0.18, -0.09, 0.05, 0.24] Gaia faint 2017 [-0.2]
+41.2 phase (0 = middle) of PS1 faint nights [-0.03, -0.05, -0.37, -0.06, 0.03, 0.18, 0.35] Gaia faint 2017 [-0.14]
+41.3 phase (0 = middle) of PS1 faint nights [0.24, 0.22, -0.13, 0.19, 0.28, 0.42, -0.41] Gaia faint 2017 [-0.02]
+PS1 only: arc that holds all faint nights; at 41.0-41.3: 0.69 share of periods with a smaller arc 0.70

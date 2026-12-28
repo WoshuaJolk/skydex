@@ -1,0 +1,13 @@
+name,part_of_the_sky,counts,copies_found_of_40,found,strength,extra_stars,length_deg,width_deg,stars_per_deg_of_a_copy,distance_kpc,path_in_galstreams,source
+C-19,north,no,12,yes,11.6,70,16.9,0.5,3.7,18.0,C-19.martin2022,"Martin 2022, 18 kpc; 1.5 x 46 STREAMFINDER stars"
+Gaia-12,north,no,9,yes,41.5,64,29.4,0.4,2.35,11.4,Gaia-12.ibata2024,"distance Ibata 2021, 11.4 kpc; 1.5 x 46 stars; width guessed"
+Kshir,north,yes,39,yes,28.5,87,37.0,0.4,5.7,10.7,Kshir.ibata2024,"distance Ibata 2021, 10.7 kpc; 1.5 x 141 stars; width guessed"
+M3,north,yes,34,yes,32.5,105,34.1,0.68,5.4,9.6,M3-Svol.yang2023,"Yang 2023 (2306.08883): 9.6 kpc, 1.6 deg wide, 3.4 stars per sq deg"
+M92,north,yes,40,no,,,19.2,0.29,15.8,9.1,M92.ibata2024,"Thomas 2020 width; distance Ibata 2021, 9.1 kpc; 1.5 x 202 stars"
+NGC 5466,north,yes,27,yes,20.3,57,30.9,0.6,2.9,15.8,NGC5466.jensen2021,"Jensen 2021, 14 to 20 kpc; 1.5 x 43 stars; width Grillmair 2006"
+Orphan-Chenab,north,yes,40,yes,14.3,97,18.9,0.9,15.0,42.5,Orphan-Chenab.koposov2023,"Koposov 2023, 42 kpc here; 1.5 x 867 stars over 87 deg"
+Specter,north,yes,40,yes,9.1,40,25,0.45,7.7,12.5,Spectre.chandra2022,"Chandra 2022 (2207.13717): 12.5 kpc, 25 x 1 deg, M_V -2.6"
+Achelous,north,yes,28,yes,23.1,99,24,0.19,11.2,16.6,achelous,"Chandra 2026 (2612.35461): 16.7 kpc, 0.19 deg, 270 stars"
+Jhelum,south,yes,40,no,,,27.7,0.5,45,10.6,Jhelum.ibata2021,"Ibata 2021, 10.6 kpc; 1.5 x 986 stars over 33 deg"
+ATLAS-Aliqa Uma,south,yes,39,yes,164.4,165,23.6,0.25,13,21.4,AAU-ATLAS.li2021,"Li 2021, 21 kpc; 1.5 x 208 stars over 24 deg"
+Phoenix,south,yes,35,yes,36.5,82,15,0.16,5.8,19.1,Phoenix.ibata2024,"Shipp 2018 tables 1 and 2, 19.1 kpc; 1.5 x 58 stars over 15 deg"

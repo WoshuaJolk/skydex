@@ -5,9 +5,9 @@ import pathlib
 import random
 
 HERE = pathlib.Path(__file__).parent
-CLOCK = 221.4457                                    # seconds, on 16 May 2021 (the study's page)
+CLOCK = 221.4457                                    # seconds, on 16 May 2021 (from our study)
 MIDDLE = (2459350.959 - 2458000) * 86400            # 16 May 2021, in the seconds of light.csv
-ORBIT = 3.18681 * 3600                              # the slow wave, from the study's file tests/kind.md
+ORBIT = 3.18681 * 3600                              # the slow wave, from our study
 RATIO = math.log(10) / 2.5                          # magnitudes into shares of the light
 
 

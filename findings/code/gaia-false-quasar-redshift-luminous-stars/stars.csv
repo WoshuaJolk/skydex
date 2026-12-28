@@ -1,0 +1,5 @@
+star,gaia_dr4,ra_deg,dec_deg,G,redshift_DR3,quasar_probability_DR3,redshift_DR4,quasar_probability_DR4,what
+NGC 253,2344030048774095104,11.91993,-25.26822,19.3,4.353,0.05,not in the table,not in the table,luminous emission-line star
+NGC 300,5001351156900045056,13.70817,-37.67366,18.5,4.367,1.00,0.991,0.16,luminous emission-line star
+NGC 5023,1526655814810382080,198.0342,44.01478,19.6,4.376,1.00,1.344,0.43,luminous emission-line star
+NGC 1313,4671554155977076480,49.54417,-66.50852,18.2,4.366,1.00,none given,0.004,luminous star that brightened

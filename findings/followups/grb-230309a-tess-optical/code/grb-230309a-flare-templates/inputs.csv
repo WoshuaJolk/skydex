@@ -1,0 +1,8 @@
+job,sha256,url
+tab,aaa98c8626c18a7fcf9766c6e2ee35b2bfcea0f3265e6dec4312fd44c5dfbb8c,https://zenodo.org/records/14179313/files/Table3_flare_catalog.csv?download=1
+ti,42054ecfa03528642b7aa45aa3912f1bfb16ee9394a8eb11eeaf8c268705a6dd,https://zenodo.org/records/14179313/files/TESS_original_flare_shapes_time.dat?download=1
+fl,f3a054d75ea0e7d85728251477ce05cbc9d8e75442a017145d2d14cf1eb4da7e,https://zenodo.org/records/14179313/files/TESS_original_flare_shapes_flux.dat?download=1
+alt1,87ce75b2a2773c30e1fc62a00abf6d084a0c12a4a9177373eacf07c5f5f02359,https://www.legacysurvey.org/viewer/cutout.fits?ra=88.723652&dec=-62.547899&layer=ls-dr10&pixscale=0.262&size=230&bands=griz
+tessresp,be517b2135733f16b01aea75c01f61b50752d634f3ae33d6c09965979ad49038,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=TESS/TESS.Red
+decamz,48df8d93a2c19f9bd2d64f84804dd1d2ea2af524a2529314366844800c19716f,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=CTIO/DECam.z
+a2,0172547684b8092bf8055108b2dd4dcba1b27a72cd19ad245d71c8c78f3fd26a,"https://irsa.ipac.caltech.edu/ibe/search/wise/neowiser/p1bm_frm?POS=88.72365,-62.5479&SIZE=0.001"

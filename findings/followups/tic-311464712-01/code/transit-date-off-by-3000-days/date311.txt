@@ -1,0 +1,2 @@
+S70 date 2460210.0563: dips (ppt) [11.   4.6  7.6 11.3] mean 8.6 | date in the entry 2463210.0563: [-0.   1.6 -2.2 -0.2] mean -0.2 | scatter of 400 random dates 6.5, share as deep as the first 4.0%
+S83 date 2460210.0563: dips (ppt) [8.6 5.5 3.  6.5] mean 5.9 | date in the entry 2463210.0563: [-1.3 -1.3 -2.1 -2. ] mean -1.7 | scatter of 400 random dates 1.1, share as deep as the first 0.0%

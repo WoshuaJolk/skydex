@@ -1,0 +1,2 @@
+true weight 1.75: extra chi2 of the truth, median 0.0, 84% 0.3, 95% 0.8, max 11.7 of 60; real data 8.1; share as large 0.02 78
+true weight 3.00: extra chi2 of the truth, median 0.0, 84% 0.5, 95% 0.7, max 4.7 of 60; real data 2.7; share as large 0.02 85

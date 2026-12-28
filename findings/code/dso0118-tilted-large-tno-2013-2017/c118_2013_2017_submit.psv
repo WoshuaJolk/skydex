@@ -1,0 +1,38 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures (NOIRLab Community Pipeline calibrated images, public,
+! line fetched from the NOIRLab Astro Data Lab): the DECaPS2 Galactic plane survey (2017) and the
+! line programmes 2013A-0327 and 2015A-0371 (2013, 2015). Programs:
+! line 2013A-0327, 2015A-0371, 2016B-0279.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. No magnitudes are given in the rows; magnitudes are in the review file.
+! line remarks give the exposure number and CCD.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0118|CCD|W84|2013-05-04T09:13:25.3Z|246.877495|-35.435222|0.11|0.11|Gaia3|100|1.39||DECam exp 203899 CCD S3; r 100s; S/N 24.5
+DSO0118|CCD|W84|2013-05-04T09:15:33.1Z|246.877457|-35.435213|0.11|0.11|Gaia3|100|1.35||DECam exp 203900 CCD S3; r 100s; S/N 22.4
+DSO0118|CCD|W84|2013-05-04T09:17:41.5Z|246.877414|-35.435226|0.11|0.11|Gaia3|100|1.41||DECam exp 203901 CCD S3; r 100s; S/N 25.7
+DSO0118|CCD|W84|2015-02-16T08:14:04.3Z|249.986540|-36.594522|0.11|0.11|Gaia3|150|1.58||DECam exp 410671 CCD N7; VR 150s; S/N 38.2
+DSO0118|CCD|W84|2015-02-16T08:17:02.7Z|249.986577|-36.594536|0.11|0.11|Gaia3|150|1.55||DECam exp 410672 CCD N7; VR 150s; S/N 35.7
+DSO0118|CCD|W84|2017-04-20T06:21:28.3Z|252.497741|-38.598681|0.06|0.06|Gaia3|30|1.14||DECam exp 641109 CCD S14; i 30s; S/N 13.8
+DSO0118|CCD|W84|2017-04-20T06:22:26.7Z|252.497730|-38.598692|0.06|0.06|Gaia3|30|1.04||DECam exp 641110 CCD S14; z 30s; S/N 10.9
+DSO0118|CCD|W84|2017-05-04T07:11:16.7Z|252.227605|-38.654406|0.11|0.11|Gaia3|96|1.27||DECam exp 647046 CCD N23; g 96s; S/N 18.6
+DSO0118|CCD|W84|2017-05-04T07:12:48.2Z|252.227596|-38.654402|0.11|0.11|Gaia3|30|1.16||DECam exp 647047 CCD N23; r 30s; S/N 14.4
+DSO0118|CCD|W84|2017-05-04T07:13:46.0Z|252.227562|-38.654415|0.11|0.11|Gaia3|30|1.09||DECam exp 647048 CCD N22; r 30s; S/N 12.3
+DSO0118|CCD|W84|2017-05-04T07:15:19.1Z|252.227546|-38.654419|0.11|0.11|Gaia3|96|1.18||DECam exp 647049 CCD N22; g 96s; S/N 15.1
+DSO0118|CCD|W84|2017-05-05T08:47:43.8Z|252.204722|-38.657698|0.07|0.07|Gaia3|96|1.15||DECam exp 647629 CCD N21; g 96s; S/N 14.1
+DSO0118|CCD|W84|2017-05-05T08:49:16.2Z|252.204718|-38.657678|0.07|0.07|Gaia3|30|1.06||DECam exp 647630 CCD N21; r 30s; S/N 11.5
+DSO0118|CCD|W84|2017-05-05T08:50:15.0Z|252.204664|-38.657670|0.09|0.09|Gaia3|30|0.90||DECam exp 647631 CCD N21; i 30s; S/N 8.0
+DSO0118|CCD|W84|2017-05-05T08:51:13.9Z|252.204657|-38.657703|0.08|0.08|Gaia3|30|0.87||DECam exp 647632 CCD N21; z 30s; S/N 7.4

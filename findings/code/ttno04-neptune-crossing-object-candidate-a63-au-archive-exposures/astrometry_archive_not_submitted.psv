@@ -1,0 +1,53 @@
+# version=2022
+# observatory
+! mpcCode F51
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+# comment
+! line Archival astrometry from public Pan-STARRS 1 images, not my own observations
+! line Each row is a shift-and-stack along the orbit; exp is the total
+! line obsTime is the mid-exposure time of one image near the middle of the stack
+! line Magnitudes combine all filters, assuming the colour of a moderately red object
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO04 |CCD |F51 |2011-09-14T13:23:07.1Z  |  74.752380|+58.393872|0.20 |0.20  |Gaia3 |23.00|0.30  |Pr  |779   |K    |stack of 22 images, 12 nights, 2010.8-2012.1, S/N 7.9
+TTNO04 |CCD |F51 |2014-01-05T07:41:14.0Z  |  80.152575|+57.916643|0.22 |0.22  |Gaia3 |23.39|0.30  |Pr  |1714  |K    |stack of 42 images, 19 nights, 2012.8-2015.1, S/N 7.4
+# observatory
+! mpcCode V00
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 2.3
+! detector CCD
+# comment
+! line Archival astrometry from public Kitt Peak 2.3-m Bok, 90Prime images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+! line Magnitudes are calibrated against Pan-STARRS stars in the listed band
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO04 |CCD |V00 |2017-11-27T07:28:32.3Z  |  99.609569|+53.885833|0.08 |0.08  |Gaia3 |22.37|0.14  |Pr  |183   |     |single exposure, r filter, S/N 11.3
+TTNO04 |CCD |V00 |2018-01-13T06:02:10.2Z  |  97.468737|+53.913619|0.09 |0.09  |Gaia3 |22.98|0.14  |Pg  |186   |     |single exposure, g filter, S/N 10.6
+# observatory
+! mpcCode 695
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival astrometry from public Kitt Peak 4-m, Mosaic-3 images, not my own observations
+! line Each row is one exposure; obsTime is mid-exposure
+! line Magnitudes are calibrated against Pan-STARRS stars in the listed band
+trkSub |mode|stn |obsTime                 |ra         |dec       |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO04 |CCD |695 |2015-11-22T07:49:13.1Z  |  91.330693|+56.315673|0.07 |0.07  |Gaia3 |21.64|0.13  |Pz  |140   |     |single exposure, z filter, S/N 14.0
+TTNO04 |CCD |695 |2015-11-23T07:46:50.1Z  |  91.290222|+56.322320|0.09 |0.09  |Gaia3 |21.97|0.17  |Pz  |140   |     |single exposure, z filter, S/N 7.9

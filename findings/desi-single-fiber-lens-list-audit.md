@@ -1,8 +1,8 @@
 ---
 id: desi-single-fiber-lens-list-audit
-name: "About a quarter of 245 high-probability DESI single-fiber lens candidates do not fit their published reading"
-short_description: In our test, about a quarter of 245 high-probability DESI single-fiber lens candidates look misread; some may be lenses
-claim: "The DESI single-fiber list (Karp et al. 2026) gives each candidate a foreground galaxy and an [O II] line from a galaxy behind it. We tested 245 candidates with published lens probability above 0.9 on public DESI DR1 spectra, with a rule fixed before we had looked at any result for them. It flags 57 (23%, 95% counting range 18-29%) as not fitting that reading. In 28, the line fits H-alpha, [N II], [O III] or H-beta of a galaxy at another redshift; 21 of these still lie behind the foreground galaxy, so lensing stays possible. In 25, one object, usually a quasar, fits better than the published pair; in 22 of these the published [O II] redshift stands and the foreground galaxy is in doubt. The other 4 are assigned to the foreground galaxy itself, an unreliable class. A second test, changed after its first results on these rows, flags 60, 41 of them the same (17%). With a stricter line cut our rule would flag 47 (19%)."
+name: "In our test, 57 of 245 high-probability DESI lens candidates fit another reading of their public spectra better"
+short_description: Two tests flag 57 and 60 of 245 high-probability DESI lens candidates, 41 in both; some may still be lenses
+claim: "The DESI single-fiber list (Karp et al. 2026) gives each candidate a foreground galaxy and an [O II] line from a galaxy behind it. We tested 245 candidates with published lens probability above 0.9 on public DESI DR1 spectra, with a rule fixed before we had looked at any result for them. It flags 57 (23%, 95% counting range 18-29%) as not fitting that reading. In 28, the line fits H-alpha, [N II], [O III] or H-beta of a galaxy at another redshift; 21 of these still lie behind the foreground galaxy, so lensing stays possible. In 25, one object, usually a quasar, fits better than the published pair; in 22 of these the published [O II] redshift stands and the foreground galaxy is in doubt. The other 4 are assigned to the foreground galaxy itself, an unreliable class. A second test, changed after its first results on these rows, flags 60, 41 of them the same (17%). With a stricter line cut our rule would flag 47 (19%). The authors worked from DR2 spectra, which are not public yet and can be deeper; they were not asked. Earlier work had warned that quasar lines can be taken for [O II] (McArthur et al. 2026) and that the standard templates do not cover all reddened quasars (Bailey et al. 2026)."
 claim_type: catalogue audit
 kind: catalogue-correction
 uat:
@@ -78,7 +78,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-When one galaxy sits exactly behind another, gravity can magnify it. DESI's team found thousands of candidates in single spectra: one galaxy's light plus a line of glowing oxygen, [O II], from another behind it. We tested 245 of those with a high published lens probability. For about a quarter, another reading fits the public spectrum better. Some of these could still be lenses.
+When one galaxy sits exactly behind another, gravity can magnify it. DESI's team found thousands of candidates in single spectra: one galaxy's light plus a line of glowing oxygen, [O II], from another behind it. We tested 245 of those with a high published lens probability. Our rule finds 57 whose public spectrum fits another reading better; a second test finds 60, and 41 are in both. Some of these could still be lenses.
 
 ## Results
 The published probability is the chance of lensing if both redshifts are right. Above 0.9, 713 candidates have a DR1 spectrum; for these 245, no result had been looked at when our rule was fixed. The second test is separate code with its own thresholds.
@@ -113,3 +113,7 @@ Our rule does not contradict 188 of the 245 rows, nor 471 of 505 at probability 
 - The second test uses the same spectra and Redrock templates. As first run it flagged 43 (none as one object), 25 shared with our rule. Its rules were then changed.
 - The list was made from DR2 spectra, not public on 2026-12-26. DR1 spectra can have fewer exposures; 1,945 candidates have none. We tried a rougher test on those, using the authors' published plots; it is not counted here.
 - The foreground-line class is unreliable: the second test gives 3 of the 4 to another galaxy.
+
+## Corrections
+
+- 2026-12-27: The title, short description and summary said "about a quarter". The title now gives the count of our own rule (57 of 245); the other two give the counts of both tests (57 and 60, 41 in both). The claim now says that the authors used DR2 spectra, which are not public yet, and names earlier warnings. The measurements are unchanged.

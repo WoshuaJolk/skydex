@@ -58,7 +58,19 @@ for t in forecast channels; do for v in "Giant Arc" "Big Ring" "Giant Ring" "Gia
 python lensing_checks.py sizes 0.5 0.9 1.0 & python lensing_checks.py sizes 0.65 0.8 1.1 & python lensing_checks.py sizes 1.2 1.35 0.7 & wait
 python lensing_checks.py join
 python quoted_numbers.py
-mkdir -p pictures && python sky_frames.py pictures && python animated_figure.py pictures/figure.svg
+# third round (plan 6), after the second round's commands in README.md
+curl -s -o "$ARC_DATA"/boss/galaxy_DR12v5_CMASS_North.fits.gz --create-dirs https://data.sdss.org/sas/dr12/boss/lss/galaxy_DR12v5_CMASS_North.fits.gz
+export SPECTRA=spectra_zm FOUND=found_zm
+for k in 0 1; do python fetch_desi.py $k 2 100000 & done; wait
+for k in 0 1 2 3; do python finder.py $k 4 & done; wait
+unset SPECTRA FOUND
+python fresh.py gather; python fresh_purity.py main; python fresh_purity.py show; python leftout.py purity
+for v in "Giant Ring" "Big Ring" "Giant Ring, seen by eye" "Giant Ring, best fit" "Giant Ring without the arc"; do for s in 1 2 3; do python rings.py places "$v" $s 140; done; done
+python rings.py power; python rings.py look; python rings.py repaired; python rings.py joint
+python rings.py eight 1 40; for s in 2 3; do python rings.py eight $s 180; done; python rings.py turned
+for m in real 1 2 3 4 5 6 7 8; do python control.py gas $m; done; for k in 0 1 2 3 4; do python control.py wall $k; done
+python scale350.py clouds; python scale350.py slices; python scale350.py fields 1 70; python scale350.py fields 2 70; python scale350.py fields 3 60; python scale350.py galaxies
+mkdir -p pictures && python sky_frames.py pictures && python animated_figure.py pictures/figure.svg && python ring_frames.py pictures
 cd second_analysis
 for s in lookup prepare galaxies galaxies_scatter flags gas original_search ring; do python $s.py; done
 cd weighing

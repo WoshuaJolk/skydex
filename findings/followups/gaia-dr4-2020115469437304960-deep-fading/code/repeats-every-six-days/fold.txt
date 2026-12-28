@@ -1,0 +1,10 @@
+joint period 6.3650 +- 0.0005 d
+g n 568 half range 0.0310 +- 0.0031; faintest at phase 0.906 +- 0.017
+   folded, mmag [28.5, -19.0, -10.6, -25.4, -28.5, -13.0, 4.5, -4.8, 34.3, 40.4] error ~7.8
+r n 676 half range 0.0193 +- 0.0017; faintest at phase 0.907 +- 0.014
+   folded, mmag [15.4, 3.0, -17.1, -22.1, -15.9, -5.2, -2.9, 2.7, 22.2, 16.6] error ~4.2
+Gaia n 167 half range 0.0155 +- 0.0033; faintest at phase 0.977 +- 0.028
+   folded, mmag [10.7, 3.5, -4.5, -2.3, -45.1, -4.7, -10.5, 7.5, 3.9, 0.7] error ~6.6
+cluster stars 119 median distance in motion 0.16, share beyond 0.31: 0.24 expected field stars in the 0.6 circle from the ring 1.2-2.4: 1.5
+separation 9.7 arcmin = 5.9 pc at 2.1 kpc; speed 3.1 km/s
+bright cluster stars BP-RP 0.5714712 0.9435568

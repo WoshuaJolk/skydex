@@ -1,0 +1,9 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+astropy==7.2.4
+requests==2.34.2
+Pillow==13.0.0
+jplephem==2.24
+PyYAML==6.0.3
+pyarrow==27.0.0

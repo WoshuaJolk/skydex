@@ -1,0 +1,15 @@
+===== wd-fast-gaia
+J0211-3459: 159 measurements, period 4.41396 min, share of scatter explained 0.64, next best 0.30, shuffled 0.19, half amplitude 2.3%
+  halves alone: 4.4140 min, 4.4140 min
+J0846-4547: 92 measurements, period 4.41244 min, share of scatter explained 0.76, next best 0.42, shuffled 0.42, half amplitude 4.3%
+  halves alone: 4.4124 min, 4.4124 min
+J1442+3519: 130 measurements, period 6.12516 min, share of scatter explained 0.59, next best 0.30, shuffled 0.25, half amplitude 2.0%
+  halves alone: 6.1252 min, 6.1252 min
+J2359-3516: 84 measurements, period 51.96294 min, share of scatter explained 0.94, next best 0.59, shuffled 0.44, half amplitude 13.6%
+  halves alone: 51.9629 min, 51.9628 min
+===== fast-spin-wd
+WD J1701+3308: ZTF   6733 points, best period 7.2219 min, half range 2.2 %, log10 false-alarm chance -75
+WD J1219-5344: Gaia   139 points, best period 15.1176 min, half range 1.4 %, log10 false-alarm chance -18
+WD J0632-2914: Gaia   109 points, best period 17.2126 min, half range 4.9 %, log10 false-alarm chance -58
+WD J0131-2850: Gaia   101 points, best period 22.4140 min, half range 2.2 %, log10 false-alarm chance -26
+WD J1424-3943: Gaia    57 points, best period 29.8551 min, half range 2.0 %, log10 false-alarm chance -14

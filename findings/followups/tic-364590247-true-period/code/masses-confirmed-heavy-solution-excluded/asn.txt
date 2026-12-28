@@ -1,0 +1,7 @@
+10762 scatter 0.0103 -223.4473159997724 4401.760685999878
+-10 year 2014.78 +3.1h:0.975 +3.1h:0.966 +3.1h:0.975 +3.1h:0.983
+15 year 2024.35 +1.7h:0.857 +1.8h:0.848 +1.8h:0.879
+19 year 2025.89 -1.6h:0.855
+quarter 1 points 11 mean light 1.0069 +- 0.0039 nights 3
+quarter 2 points 22 mean light 0.9986 +- 0.0023 nights 4
+quarter 3 points 16 mean light 0.9969 +- 0.0023 nights 3

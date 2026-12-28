@@ -1,0 +1,2 @@
+star,gaia_dr4_id,gaia_flag,tic_3as,nearest_toi_as,nearest_ctoi_as,ned_6as,other_dr3_10as,other_dr4_10as,nearest_other_dr4_as,nearest_brighter_dr4_as,tic_ids_8as,vsx_10as_2026_12_24,simbad_idia_30as_2026_12_24,nearest_tess_eb_as,checked_utc,prior_eclipse_report,posted_utc,other_context
+WD J1834-6752,6433161479496767488,VARIABLE,1,1188.15,4028.68,WISEA J183443.80-675254.8,1,1,5.917,5.917,292291314 1688768320,0,Gaia DR3 6433161479496767488,3969.84,2026-12-27,,,"Gaia variability flag and classifier features, no established dip period"

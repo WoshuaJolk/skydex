@@ -1,0 +1,9 @@
+epoch,w1_flux,w2_flux
+neo1,8876,14077
+neo1 neo2,10127,16123
+neo2 neo3,9789,15121
+neo3 neo4,10810,15718
+neo4 neo5,5013,6404
+neo5 neo6,4892,6180
+neo6 neo7,4768,6422
+neo7 neo11,4892,5494

@@ -19,6 +19,7 @@ v, s = flat(V, 2), flat(S, 4); B = 61.
 H = pd.read_csv('hydrogen_lines.csv'); L = []; FAST = []       # FAST: lines that move by more than 12 A per million gauss
 for (low, q, up), g in H.groupby(['low', 'q', 'up']):
     g = g.sort_values('field_MG'); u = np.log(g.field_MG); w, f, dw = float(CubicSpline(u, g.wave_vac)(np.log(B))), float(CubicSpline(u, g.f)(np.log(B))), float(CubicSpline(u, g.wave_vac)(np.log(B), 1))/B
+    if (low, q, up) == ('2s0', -1, 1): LIM = CubicSpline(u, g.wave_vac)(np.linspace(np.log(5), np.log(150), 30001)).max()   # reddest place of the line drawn up close
     if f > .05 and abs(dw) < 12 or (low, q, up) == ('2s0', -1, 2): L.append(w)
     elif f > .05: FAST.append(w)
 fig = plt.figure(figsize=(10, 9.6)); gs = fig.add_gridspec(3, 6, left=.065, right=.985, top=.965, bottom=.055, hspace=.42, wspace=1.05, height_ratios=(1, 1, .95))
@@ -31,7 +32,7 @@ for r, (lo, hi) in enumerate(((3960, 5560), (5960, 7560))):
     tx = (5148, 6450)[r]; a.text(tx, 18, 'VLT, 2.7 hours (raised by 14)', color=INK, fontsize=8.5); a.text(tx, 4.6 if r == 0 else 3.6, 'SDSS, 12 nights', color=INK, fontsize=8.5); a.text(1, 1.03, ('Marks: hydrogen at 61 million gauss. Black: H beta and H gamma. Dotted grey: H alpha lines that move fast with field' if r == 0 else 'Marks: hydrogen at 61 million gauss (H alpha)'), transform=a.transAxes, ha='right', va='bottom', color=SOFT, fontsize=8.5)
     a.set_title('Blue part of the spectrum' if r == 0 else 'Red part of the spectrum'); a.set_xlabel('wavelength in vacuum (Å)')
 a = fig.add_subplot(gs[2, :2]); k = (V.wave_vac > 7060) & (V.wave_vac < 7130); w, f = V.wave_vac[k].to_numpy(), V.flux[k].to_numpy(); e = (w < 7078) | (w > 7116); f = 100*(f/np.polyval(np.polyfit(w[e] - 7090, f[e], 1), w - 7090) - 1)
-a.plot(w, f, color=BLUE, lw=1.3, drawstyle='steps-mid'); a.axvline(7089.8, color=INK, lw=1, ls=(0, (4, 3))); a.set(xlim=(7062, 7128), ylim=(-4, 38), title='One line up close (VLT)', xlabel='wavelength in vacuum (Å)', ylabel='% above the surroundings'); a.text(7088.3, 36.5, 'reddest place\\nin the\\ncalculation'.replace('\\n', '\n'), ha='right', va='top', fontsize=8.5)
+a.plot(w, f, color=BLUE, lw=1.3, drawstyle='steps-mid'); a.axvline(LIM, color=INK, lw=1, ls=(0, (4, 3))); a.set(xlim=(7062, 7128), ylim=(-4, 38), title='One line up close (VLT)', xlabel='wavelength in vacuum (Å)', ylabel='% above the surroundings'); a.text(LIM - 1.5, 36.5, 'reddest place\\nin the\\ncalculation'.replace('\\n', '\n'), ha='right', va='top', fontsize=8.5)
 a.grid(axis='y', color=GRID, lw=.7); a.set_axisbelow(True)
 P, T0 = 149.601, 59000.; D = pd.read_csv('epochs.csv'); a = fig.add_subplot(gs[2, 2:4]); z = np.linspace(0, 2, 300); n = 8
 for bands, c, m, lab, o in ((('Gaia G',), VIOLET, 'D', 'Gaia G', -.012), (('ZTF g', 'ZTF r'), GREEN, '^', 'ZTF g and r', .012)):

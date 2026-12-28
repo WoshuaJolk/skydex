@@ -1,0 +1,24 @@
+===== 355971237 chi2 per data set [('sky', 68.7, 89), ('rv', 30.7, 39), ('gaia clock', 93.0, 112), ('ASAS-SN', 17.1, 11), ('TESS', 1.3, 8)] velocity jitter 0.1
+    {'M_star': 2.5512, 'M_pair': 2.9065, 'pair_light': 0.0775, 'a_au': 3.1128, 'a_star': 1.6578, 'a_pair': 1.4551, 'P': 858.6537, 'e': 0.4294, 'incl': 103.5434, 'plx': 0.611}
+      M_star  M_pair  pair_light   a_au  a_star  a_pair        P     e     incl    plx
+0.16   2.271   2.707       0.065  3.017   1.619   1.370  856.970  0.42  103.097  0.606
+0.50   2.515   2.890       0.078  3.105   1.655   1.449  858.500  0.43  103.535  0.612
+0.84   2.876   3.123       0.088  3.208   1.691   1.535  859.491  0.44  104.186  0.617
+    only ('sky', 'rv', 'gaia') {'M_star': 3.65, 'M_pair': 3.51, 'pair_light': 0.07, 'a_star': 1.67, 'a_pair': 1.74}
+    only ('sky', 'rv', 'ground') {'M_star': 2.3, 'M_pair': 2.77, 'pair_light': 0.08, 'a_star': 1.66, 'a_pair': 1.38}
+===== 66955501 chi2 per data set [('sky', 57.1, 70), ('rv', 17.0, 30), ('gaia clock', 60.0, 75), ('ASAS-SN', 15.8, 13), ('ZTF', 2.3, 6), ('TESS', 0.3, 3)] velocity jitter 0.1
+    {'M_star': 2.9851, 'M_pair': 3.4356, 'pair_light': 0.0725, 'a_au': 3.7286, 'a_star': 1.9951, 'a_pair': 1.7335, 'P': 1037.8052, 'e': 0.3923, 'incl': 79.7601, 'plx': 0.3328}
+      M_star  M_pair  pair_light   a_au  a_star  a_pair         P      e    incl    plx
+0.16   2.801   3.271       0.052  3.670   1.946   1.669  1034.488  0.378  78.698  0.325
+0.50   2.992   3.470       0.071  3.735   1.996   1.735  1038.162  0.391  79.675  0.332
+0.84   3.273   3.614       0.089  3.820   2.029   1.825  1042.005  0.408  80.827  0.341
+    only ('sky', 'rv', 'gaia') {'M_star': 2.92, 'M_pair': 3.42, 'pair_light': 0.08, 'a_star': 2.01, 'a_pair': 1.72}
+    only ('sky', 'rv', 'ground') {'M_star': 2.99, 'M_pair': 3.44, 'pair_light': 0.07, 'a_star': 2.0, 'a_pair': 1.74}
+===== 83624200 chi2 per data set [('sky', 84.1, 99), ('rv', 37.9, 43), ('gaia clock', 96.0, 111), ('ASAS-SN', 20.1, 12), ('ZTF', 4.2, 8)] velocity jitter 3
+    {'M_star': 1.0162, 'M_pair': 1.4253, 'pair_light': 0.1308, 'a_au': 3.1843, 'a_star': 1.859, 'a_pair': 1.3253, 'P': 1328.2728, 'e': 0.3666, 'incl': 77.4626, 'plx': 1.2091}
+      M_star  M_pair  pair_light   a_au  a_star  a_pair         P      e    incl    plx
+0.16   0.865   1.084       0.064  2.948   1.640   1.288  1319.773  0.351  77.039  1.200
+0.50   1.016   1.457       0.135  3.192   1.880   1.322  1326.066  0.365  77.430  1.211
+0.84   1.171   1.810       0.185  3.395   2.074   1.362  1336.788  0.379  77.764  1.220
+    only ('sky', 'rv', 'gaia') {'M_star': 1.03, 'M_pair': 1.44, 'pair_light': 0.13, 'a_star': 1.87, 'a_pair': 1.34}
+    only ('sky', 'rv', 'ground') {'M_star': 0.97, 'M_pair': 1.45, 'pair_light': 0.14, 'a_star': 1.9, 'a_pair': 1.27}

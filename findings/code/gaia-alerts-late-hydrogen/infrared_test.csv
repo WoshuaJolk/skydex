@@ -1,0 +1,140 @@
+gaia_alert,group,redshift,late_brightening,late_brightening_second_count,M_W1_of_the_excess,M_W2_of_the_excess
+Gaia16cbt,untyped,0.15,True,True,-22.81,-23.68
+Gaia18ahk,untyped,0.06,True,True,-22.07,-22.6
+Gaia17bon,untyped,0.08,False,False,,
+Gaia18aqd,untyped,0.12,False,False,,
+Gaia17bus,untyped,0.1,True,False,-22.2,
+Gaia16bbb,untyped,0.05,True,True,-22.22,-22.86
+Gaia17ame,untyped,0.05,False,False,,
+Gaia19aew,untyped,0.13,False,False,,
+Gaia17atz,untyped,0.11,False,False,,
+Gaia17amr,untyped,0.08,False,False,,-22.78
+Gaia17dgg,untyped,0.08,False,False,,
+Gaia19ahi,untyped,0.05,False,False,,
+Gaia16bbo,untyped,0.02,True,True,-22.0,-22.5
+Gaia16bud,untyped,0.1,False,False,,
+Gaia18afr,untyped,0.09,False,False,,
+Gaia16apx,untyped,0.05,False,False,,
+Gaia17cec,untyped,0.07,False,False,,
+Gaia17cmr,untyped,0.07,False,False,-22.69,
+Gaia17cam,untyped,0.04,True,False,,-22.35
+Gaia17ajt,untyped,0.06,True,True,-21.49,-22.46
+Gaia18bbv,untyped,0.08,True,True,-22.0,-22.72
+Gaia17cgq,untyped,0.08,True,True,-21.15,
+Gaia19bnl,untyped,0.08,False,False,,
+Gaia16bzq,untyped,0.07,False,False,-21.15,
+Gaia17azd,untyped,0.07,True,True,-21.14,-22.01
+Gaia18dsp,untyped,0.04,True,True,-20.53,
+Gaia19amc,untyped,0.09,False,False,-21.01,
+Gaia19ctb,untyped,0.07,False,False,,
+Gaia19atx,untyped,0.09,False,False,,
+Gaia18add,untyped,0.06,False,False,,
+Gaia16aux,untyped,0.04,False,False,,
+Gaia16aiz,untyped,0.05,False,False,,
+Gaia17bzm,untyped,0.05,True,True,-20.76,-21.15
+Gaia17cfw,untyped,0.04,False,False,,
+Gaia19cgz,untyped,0.05,False,False,,
+Gaia16ahg,untyped,0.03,False,False,,
+Gaia18bac,untyped,0.06,False,False,-20.89,
+Gaia17bqj,untyped,0.06,False,False,,
+Gaia15adm,untyped,0.04,True,True,,-21.99
+Gaia18ddl,untyped,0.05,True,True,-22.52,-23.07
+Gaia16bcx,untyped,0.05,True,True,-20.88,-22.11
+Gaia19bsz,"typed IIn, Ia with gas",0.27,True,True,-26.94,-27.77
+Gaia19duu,"typed IIn, Ia with gas",0.09,True,True,-25.76,-26.3
+Gaia18awc,"typed IIn, Ia with gas",0.05,True,True,-22.58,-23.02
+Gaia18azt,"typed IIn, Ia with gas",0.07,False,False,,
+Gaia17cha,"typed IIn, Ia with gas",0.07,True,True,-21.61,
+Gaia19bdz,"typed IIn, Ia with gas",0.1,True,True,-21.6,-22.3
+Gaia19bsc,"typed IIn, Ia with gas",0.12,False,False,,
+Gaia17boz,"typed IIn, Ia with gas",0.08,False,False,-21.87,
+Gaia18apd,"typed IIn, Ia with gas",0.04,True,True,-24.63,-25.46
+Gaia16bzz,"typed IIn, Ia with gas",0.13,False,False,,
+Gaia18dwd,"typed IIn, Ia with gas",0.02,True,True,-21.88,-22.2
+Gaia17ccy,"typed IIn, Ia with gas",0.01,True,True,-20.98,-21.46
+Gaia16aof,typed ordinary Ia,0.02,False,False,,
+Gaia18bqu,typed ordinary Ia,0.02,False,False,,
+Gaia19efx,typed ordinary Ia,0.03,False,False,,
+Gaia18bkk,typed ordinary Ia,0.03,False,False,,
+Gaia18boj,typed ordinary Ia,0.05,False,False,,
+Gaia18ccw,typed ordinary Ia,0.03,False,False,,
+Gaia16bly,typed ordinary Ia,0.04,False,False,,
+Gaia19cwc,typed ordinary Ia,0.05,False,False,,
+Gaia18cwq,typed ordinary Ia,0.03,False,False,,
+Gaia16cco,typed ordinary Ia,0.03,False,False,,
+Gaia16byh,typed ordinary Ia,0.03,False,False,,
+Gaia16ccs,typed ordinary Ia,0.03,False,False,,
+Gaia18ceu,typed ordinary Ia,0.03,False,False,,
+Gaia17big,typed ordinary Ia,0.04,False,False,,
+Gaia17alv,typed ordinary Ia,0.02,False,False,,
+Gaia19avk,typed ordinary Ia,0.04,False,False,,
+Gaia17dfg,typed ordinary Ia,0.03,False,False,,
+Gaia19bbg,typed ordinary Ia,0.04,False,False,,
+Gaia17bak,typed ordinary Ia,0.02,False,False,,
+Gaia19awf,typed ordinary Ia,0.04,False,False,,
+Gaia18buw,typed ordinary Ia,0.02,False,False,,
+Gaia19dxs,typed ordinary Ia,0.04,False,False,,
+Gaia18dbb,typed ordinary Ia,0.04,False,False,,
+Gaia16bxa,"typed IIn, Ia with gas",0.06,True,True,-21.34,-22.08
+Gaia16bwi,typed ordinary Ia,0.06,False,False,,
+Gaia19dlm,typed ordinary Ia,0.04,False,False,,
+Gaia19ddz,typed ordinary Ia,0.04,False,False,,
+Gaia18cdg,typed ordinary Ia,0.03,False,False,,
+Gaia19eyr,typed ordinary Ia,0.04,False,False,,
+Gaia18cri,typed ordinary Ia,0.04,False,False,,
+Gaia17azt,typed ordinary II,0.04,False,False,,
+Gaia20agy,typed ordinary II,0.01,False,False,,
+Gaia18cnh,typed ordinary II,0.02,False,False,,
+Gaia18bqx,typed ordinary II,0.02,False,False,,
+Gaia19ady,typed ordinary II,0.02,False,False,,
+Gaia18adx,typed ordinary II,0.02,False,False,-20.2,
+Gaia18aeg,typed ordinary II,0.03,True,True,,-19.88
+Gaia16bmw,typed ordinary II,0.02,False,False,,
+Gaia18dzs,typed ordinary II,0.01,False,False,,
+Gaia18bmg,typed ordinary II,0.02,False,False,,
+Gaia18dxk,typed ordinary II,0.02,False,False,,
+Gaia17ddj,typed ordinary II,0.02,False,False,,
+Gaia19dkz,typed ordinary II,0.04,False,False,,
+Gaia19exp,typed ordinary II,0.04,False,False,,
+Gaia19ciw,typed ordinary II,0.01,False,False,,
+Gaia16bco,typed ordinary II,0.03,False,False,,
+Gaia19aiw,typed ordinary II,0.03,True,True,-19.96,-20.49
+Gaia18cir,typed ordinary II,0.02,False,False,,
+Gaia18buo,typed ordinary II,0.02,False,False,,
+Gaia16cdn,typed ordinary II,0.02,False,False,,
+Gaia17bxm,typed ordinary II,0.02,False,False,,
+Gaia19dim,typed ordinary II,0.04,False,False,,
+Gaia17alx,typed ordinary II,0.02,False,False,,
+Gaia18bkf,typed ordinary II,0.01,False,False,,
+Gaia18cax,typed ordinary II,0.01,False,False,,
+Gaia17bsu,typed ordinary II,0.02,False,False,,
+Gaia18dmt,untyped,0.16,False,False,-22.52,
+Gaia18abx,untyped,0.17,True,True,-22.61,-23.48
+Gaia18dcw,untyped,0.09,True,True,-21.71,
+Gaia18aix,untyped,0.05,False,False,,
+Gaia17cko,untyped,0.09,False,False,,
+Gaia16biw,untyped,0.08,False,False,,
+Gaia17akx,untyped,0.04,True,False,-21.89,-22.7
+Gaia17bqo,untyped,0.3,False,False,,
+Gaia19dhx,"typed IIn, Ia with gas",,False,False,,
+Gaia18dfq,"typed IIn, Ia with gas",,False,False,,
+Gaia19djx,"typed IIn, Ia with gas",,False,False,,
+Gaia17bkt,"typed IIn, Ia with gas",,False,False,,
+Gaia19ddy,"typed IIn, Ia with gas",,False,False,,
+Gaia19djw,"typed IIn, Ia with gas",,False,False,,
+Gaia17cyk,"typed IIn, Ia with gas",0.06,True,True,,-22.91
+Gaia19fdw,"typed IIn, Ia with gas",,False,False,,
+Gaia19aid,"typed IIn, Ia with gas",0.04,True,True,-20.53,-21.26
+Gaia17dby,"typed IIn, Ia with gas",0.16,False,False,,
+Gaia15aev,"typed IIn, Ia with gas",0.02,False,False,,
+Gaia16atw,"typed IIn, Ia with gas",,False,False,,
+Gaia16ate,"typed IIn, Ia with gas",0.06,True,True,-22.03,-22.64
+Gaia18cyy,"typed IIn, Ia with gas",0.08,False,False,,
+Gaia18dho,"typed IIn, Ia with gas",,False,False,,
+Gaia17dkl,"typed IIn, Ia with gas",0.04,False,False,,
+Gaia19eqy,"typed IIn, Ia with gas",0.14,False,False,,
+Gaia17bgr,"typed IIn, Ia with gas",0.03,False,False,,
+Gaia19adk,"typed IIn, Ia with gas",0.12,False,False,,
+Gaia17aue,"typed IIn, Ia with gas",0.02,False,False,-18.78,
+Gaia16adw,"typed IIn, Ia with gas",,False,False,,
+Gaia18bbd,"typed IIn, Ia with gas",0.06,False,False,,

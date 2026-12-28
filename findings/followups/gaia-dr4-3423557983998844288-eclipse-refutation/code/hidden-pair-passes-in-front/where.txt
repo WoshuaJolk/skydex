@@ -1,0 +1,8 @@
+noise per pixel 0.3709706486413581
+lost light: 78.9 +- 2.8 e/s at (7.765 +- 0.025, 7.551 +- 0.030), width 0.62 0.81, chi2 118/31; from the target 0.10 px = 2.1 arcsec
+light of the target expected from Gaia RP: 1306 e/s; true depth about 0.060
+dip at the target (place free by 0.15 px): chi2 118
+dip at the 47 arcsec neighbour, G 14.5 (place free by 0.15 px): chi2 4635
+dip at the 25 arcsec neighbour, G 16.3 (place free by 0.15 px): chi2 3396
+dip at the 58 arcsec neighbour, G 15.2 (place free by 0.15 px): chi2 5289
+dip at the 15 arcsec neighbour, G 17.2 (place free by 0.15 px): chi2 1214

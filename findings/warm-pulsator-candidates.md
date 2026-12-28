@@ -1,10 +1,10 @@
 ---
 id: warm-pulsator-candidates
-name: '23 probable pulsating white dwarfs with periods of 3.5 to 9.5 minutes'
-short_description: 23 white dwarfs with a main period of 207 to 570 s, most at the temperatures where such stars pulsate
-claim: 'Candidates. 23 catalogued white dwarfs brighten and fade with a main period between 207 and 570 seconds, mostly by 1 to 3 per cent either way. The periods come from Gaia DR4 and ZTF. 22 have catalogue temperatures close to the range where hydrogen white dwarfs pulsate (about 10,500 to 13,000 K). One, J0021+0831, shows helium lines; published fits give it about 31,500 K (from colours) or 38,200 K (from its spectrum), at or above the hot end of the range where helium white dwarfs pulsate. We found no published period for any of them.'
-claim_type: 'candidate: periods of catalogued stars (no prior period found as of 2026-12-22)'
-kind: probable pulsating white dwarfs
+name: '23 white dwarfs brighten and fade every 3.5 to 9.5 minutes; 22 are near the temperatures where such stars pulsate'
+short_description: 23 white dwarfs with a main period of 207 to 570 s, 22 of them near the temperatures where such stars pulsate
+claim: '23 catalogued white dwarfs brighten and fade with a main period between 207 and 570 seconds, mostly by 1 to 3 per cent either way. The periods come from Gaia DR4 and ZTF; a blind second analysis found all 23, three of them less securely, and passed none of 25 decoys. 22 have catalogue temperatures close to the range where hydrogen white dwarfs pulsate (about 10,500 to 13,000 K). One, J0021+0831, shows helium lines; published fits give it about 31,500 K (from colours) or 38,200 K (from its spectrum), at or above the hot end of the range where helium white dwarfs pulsate. Six stars show further periods; in the other 17 we see only one. The cause is open. We found no published period for any of the 23. Gaia DR4 already labels 19 of them as variable white dwarfs, without a matching period.'
+claim_type: 'measurement: periods of catalogued stars (no prior period found as of 2026-12-22)'
+kind: white dwarfs with periods of minutes
 uat:
 - White dwarf stars
 - ZZ Ceti stars
@@ -112,7 +112,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-White dwarfs are burnt-out stellar cores. In a narrow range of temperature they ring like bells, and their light flickers every few minutes. All 23 have the right periods, and 22 of them have about the right temperature; one may be too hot. Such ringing lets astronomers study the inside of a star.
+White dwarfs are burnt-out stellar cores. In a narrow range of temperature they ring like bells, and their light flickers every few minutes. All 23 have the right periods, and 22 of them have about the right temperature; one may be too hot. For most of them we see only one period, and a spot on a fast-spinning star could give that too. Such ringing lets astronomers study the inside of a star.
 
 ## Methods
 We searched the Gaia DR4 brightness measurements of 359,000 white dwarf candidates for periods of 2 to 72 minutes and tested the best peaks in ZTF. A fast wave can be fitted to a few dozen random points, so three tests guard against that:
@@ -170,3 +170,4 @@ Limits:
 
 ## Corrections
 - 2026-12-23: The entry said that nine of the 22 cooler stars have public spectra. With SDSS DR20, where we had not looked, it is 13. The temperature of J0021+0831 (26,600 ± 7,000 K) came from a hydrogen model and is replaced by a published one for helium. Added the DESI temperature of J1111+5105 and the neighbour of J0131+0222. The periods are unchanged.
+- 2026-12-27: Title, claim and kind now state the measured periods and no longer call the stars probable pulsators; the cause is left open. The claim adds the blind test and that Gaia DR4 already labels 19 as variable. The periods are unchanged.

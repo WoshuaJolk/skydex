@@ -1,0 +1,13 @@
+g main light lost % within 18 min of the middle: 2018-2019: 24.6 +- 1.0 (n 9) | 2020-2021: 27.2 +- 1.0 (n 3) | 2022-2023: 32.0 +- 4.0 (n 2) | 2024-2025: 35.2 +- 1.5 (n 5)
+g second light lost % within 18 min of the middle: 2018-2019: 15.3 +- 0.5 (n 14) | 2020-2021: 16.6 +- 0.9 (n 3) | 2022-2023: 18.7 +- 0.9 (n 4) | 2024-2025: 19.9 +- 1.7 (n 2)
+r main light lost % within 18 min of the middle: 2018-2019: 24.2 +- 0.6 (n 10) | 2020-2021: 28.8 +- 1.1 (n 6) | 2022-2023: 31.9 +- 3.5 (n 2) | 2024-2025: 32.6 +- 2.0 (n 4)
+r second light lost % within 18 min of the middle: 2018-2019: 16.1 +- nan (n 1) | 2020-2021: nan +- nan (n 0) | 2022-2023: 17.3 +- nan (n 1) | 2024-2025: 19.3 +- 1.0 (n 3)
+fit, main eclipse at middle 2018.6 {'g': 26.7, 'r': 26.5, 'i': 24.1}
+fit, main eclipse at middle 2025.5 {'g': 38.9, 'r': 38.4, 'i': 34.7}
+neighbour g mag 15.90 light lost in main eclipses 0.04% +- 0.28 (n 32)
+neighbour r mag 14.83 light lost in main eclipses -0.20% +- 0.18 (n 32)
+Gaia visits 105 in eclipse 15 years 2014.6 to 2020.0
+Gaia, ZTF turn         scatter all 0.87% in eclipse 0.69% light share B 0.40
+Gaia, entry model      scatter all 0.86% in eclipse 0.58% light share B 0.39
+Gaia, fixed at 2021.5  scatter all 1.20% in eclipse 2.20% light share B 0.43
+Gaia, fixed at 2025    scatter all 1.83% in eclipse 3.96% light share B 0.46

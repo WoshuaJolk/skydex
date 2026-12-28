@@ -1,0 +1,50 @@
+pair 76 passes, extra noise 0.050 mas
+  order 1 chi2 77.1 plx 1.955 accel (mas/yr2) [] +- [] jerk [] []
+  order 2 chi2 75.4 plx 1.956 accel (mas/yr2) [ 0.011 -0.007] +- [0.01 0.01] jerk [] []
+  order 3 chi2 67.0 plx 1.960 accel (mas/yr2) [ 0.015 -0.007] +- [0.01 0.01] jerk [ 0.061 -0.025] [0.022 0.021]
+  sky acceleration size: median 0.015, 99.7% below 0.057 mas/yr2
+  light-centre test: 76 passes, chi2 67.0 -> 63.8; shift E,N [0.068 0.03 ] +- [0.041 0.043] mas; flux range 0.56-1.16
+  3 sigma: light share x distance below 0.20 mas
+neighbour 73 passes, extra noise 0.060 mas
+  order 1 chi2 84.5 plx 1.948 accel (mas/yr2) [] +- [] jerk [] []
+  order 2 chi2 67.8 plx 1.952 accel (mas/yr2) [ 0.044 -0.028] +- [0.012 0.012] jerk [] []
+  order 3 chi2 64.0 plx 1.955 accel (mas/yr2) [ 0.051 -0.029] +- [0.013 0.012] jerk [ 0.056 -0.003] [0.029 0.027]
+   src    year    oc  err
+Kepler 2009.50  0.36 0.30
+Kepler 2009.77  0.45 0.30
+Kepler 2010.05  0.70 0.30
+Kepler 2010.32  1.14 0.30
+Kepler 2010.59  1.19 0.30
+Kepler 2010.85  1.25 0.30
+Kepler 2011.14  1.11 0.30
+Kepler 2011.42  1.10 0.30
+Kepler 2011.69  1.20 0.30
+Kepler 2011.96  0.84 0.30
+Kepler 2012.24  0.99 0.30
+Kepler 2012.51  0.89 0.30
+Kepler 2012.78  0.81 0.30
+Kepler 2013.06  0.76 0.30
+Kepler 2013.27  0.05 0.30
+  Gaia 2015.05  5.34 3.07
+  Gaia 2016.05  3.48 1.24
+  Gaia 2017.02  4.51 0.69
+  Gaia 2017.98  7.97 0.87
+  Gaia 2018.94 12.31 0.82
+  TESS 2019.58 16.07 0.35
+  Gaia 2019.72 14.69 1.49
+  TESS 2021.52 20.93 0.35
+  TESS 2021.60 21.37 0.35
+  TESS 2022.48 24.73 0.35
+  TESS 2022.56 25.10 0.35
+  TESS 2022.63 25.55 0.35
+  TESS 2024.50 35.68 0.35
+  TESS 2024.57 36.00 0.35
+  TESS 2024.64 36.25 0.35
+knots [2014.5, 2017, 2019.5] chi2 19 of 30; line-of-sight acceleration over the Gaia passes 0.086 +- 0.016 au/yr2 = 0.17 mas/yr2 at 510 pc
+knots [2013.5, 2016, 2018.5] chi2 20 of 30; line-of-sight acceleration over the Gaia passes 0.050 +- 0.008 au/yr2 = 0.10 mas/yr2 at 510 pc
+knots [2015, 2018, 2021] chi2 29 of 30; line-of-sight acceleration over the Gaia passes 0.050 +- 0.016 au/yr2 = 0.10 mas/yr2 at 510 pc
+knots [2014, 2016, 2018, 2020.5] chi2 22 of 30; line-of-sight acceleration over the Gaia passes 0.048 +- 0.018 au/yr2 = 0.09 mas/yr2 at 510 pc
+Gaia+TESS times 2015.5-2020 only: 0.180 +- 0.070 au/yr2
+third star must lie within 31.3 deg of our line of sight: chance 14.59%
+distance of a third star of m suns: at most 29 au x sqrt(m) = 56 mas x sqrt(m)
+neighbour: 3.05 arcsec = 1558 au; relative motion 0.45 mas/yr = 1.09 km/s; bound limit 1.85 km/s for 3 suns

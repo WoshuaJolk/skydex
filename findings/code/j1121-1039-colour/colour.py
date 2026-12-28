@@ -1,0 +1,40 @@
+"""Recompute colour amplitudes and phases. Python 3, NumPy, Astropy, SciPy."""
+import json,csv,numpy as np
+from pathlib import Path
+from astropy.timeseries import LombScargle
+from scipy.optimize import minimize_scalar
+def run(d):
+ settings=json.loads((d/'input.json').read_text(encoding='utf8'))
+ f=settings['fold_cpd']
+ rows=list(csv.DictReader(open(d/'ztf.csv')))
+ def fit(b,start=0,stop=1e7,omit=-1):
+  a=[r for r in rows if r['band'] in b and start<=float(r['mjd'])<stop and int(float(r['mjd']))!=omit]
+  t,y,e=np.array([[r['hjd_minus_2458500'],r['mag'],r['err']] for r in a],float).T
+  ids=np.array([r['oid'] for r in a])
+  z=np.stack([ids==j for j in np.unique(ids)],axis=1)
+  p=2*np.pi*f*t
+  x=np.column_stack([z,np.cos(p),np.sin(p)])
+  w=np.linalg.lstsq(x/e[:,None],-y/e,rcond=None)[0]
+  v=-y-z@w[:-2]
+  out=dict(n=len(t),peak_to_peak_mag=float(2*np.hypot(*w[-2:])),phase=float(np.arctan2(w[-1],w[-2])/(2*np.pi)%1))
+  if not start and omit==-1:
+   de=-y-z@np.linalg.lstsq(z/e[:,None],-y/e,rcond=None)[0]
+   ls=LombScargle(t,de,e);freq=np.arange(8.,24.,1/(np.ptp(t)*10))
+   pow=ls.power(freq,method='fast',assume_regular_frequency=True)
+   j=np.argmax(pow);step=freq[1]-freq[0]
+   r=minimize_scalar(lambda h:-ls.power(freq[j]+h),bounds=(-step,step),method='bounded',options={'xatol':1e-11})
+   out.update(blind_min=1440/(freq[j]+r.x),at_trial=float(ls.power(f)),blind_power=-r.fun)
+  return out
+ rc={b:fit(b)for b in sorted(set(x['band'] for x in rows))};rc['combined']=fit('gr')
+ rc['phase_r_minus_g']=(rc['r']['phase']-rc['g']['phase']+.5)%1-.5
+ rc['ratio']=rc['r']['peak_to_peak_mag']/rc['g']['peak_to_peak_mag']
+
+ rc['blocks']=[]
+ for a,b in [(58119,58849),(58849,59215),(59215,59580),(59580,60310)]:
+  g=fit('g',a,b);r=fit('r',a,b)
+  rc['blocks'].append([a,b,g['n'],r['n'],(r['phase']-g['phase']+.5)%1-.5])
+ t,y,e=np.loadtxt(d/'primary.csv',delimiter=',',skiprows=1).T
+ l=LombScargle(t,y,e)
+ rc['Gaia']=dict(n=len(t),power=float(l.power(f)),trial_min=1440/f)
+ return rc
+if __name__=='__main__': print(json.dumps(run(Path(__file__).resolve().parent),indent=2))

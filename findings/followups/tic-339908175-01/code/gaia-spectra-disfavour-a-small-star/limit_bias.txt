@@ -1,0 +1,21 @@
+TIC 55093314 circular K -3.4 +- 2.8, with the control-based error +- 4.2
+   half 0: K -4.1 +- 7.6
+   half 1: K -2.4 +- 5.5
+   300 random clocks: K/error rms 1.29, K rms 4.1 km/s
+   circular: mass below 60 Jupiters (95%), 85 (99%), 104 (99.7%); chance of 0.080 Suns or more 1.10%; rescaled chi2 loss at 0.080: 8.3, at 0.1: 11.3; most likely 0 MJ
+   e 0-0.4 allowed: mass below 64 Jupiters (95%), 91 (99%), 113 (99.7%); chance of 0.080 Suns or more 1.59%; rescaled chi2 loss at 0.080: 5.3, at 0.1: 7.7; most likely 0 MJ
+   a 0.08-Sun star would give K 10.1 km/s, 0.1 Suns 12.5
+TIC 339908175 circular K -2.3 +- 2.8, with the control-based error +- 4.1
+   half 0: K -3.8 +- 8.2
+   half 1: K -0.6 +- 5.1
+   300 random clocks: K/error rms 1.22, K rms 3.3 km/s
+   circular: mass below 75 Jupiters (95%), 106 (99%), 127 (99.7%); chance of 0.080 Suns or more 3.31%; rescaled chi2 loss at 0.080: 5.4, at 0.1: 7.5; most likely 0 MJ
+   e 0-0.4 allowed: mass below 73 Jupiters (95%), 103 (99%), 124 (99.7%); chance of 0.080 Suns or more 3.01%; rescaled chi2 loss at 0.080: 4.4, at 0.1: 7.0; most likely 0 MJ
+   a 0.08-Sun star would give K 9.2 km/s, 0.1 Suns 11.4
+TIC 405406938 circular K 9.5 +- 5.3, with the control-based error +- 7.9
+   half 0: K 11.3 +- 9.5
+   half 1: K 5.7 +- 16.4
+   300 random clocks: K/error rms 1.52, K rms 8.1 km/s
+   circular: mass below 236 Jupiters (95%), 304 (99%), 345 (99.7%); chance of 0.080 Suns or more 59.10%; rescaled chi2 loss at 0.080: 0.0, at 0.1: 0.2; most likely 81 MJ
+   e 0-0.4 allowed: mass below 236 Jupiters (95%), 306 (99%), 349 (99.7%); chance of 0.080 Suns or more 58.30%; rescaled chi2 loss at 0.080: 0.1, at 0.1: 0.0; most likely 79 MJ
+   a 0.08-Sun star would give K 10.6 km/s, 0.1 Suns 13.1

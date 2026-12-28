@@ -1,9 +1,9 @@
 ---
 id: soan-stream-length
-name: 'Soan stellar stream: a candidate continuation, to about 52 degrees, from public velocities'
-short_description: 'Candidate: the star stream Soan may run about 52 degrees across the sky, not only the 18 first published'
-claim: 'Candidate: public velocities put the stellar stream candidate Soan (Ferguson & Shipp 2026, published over 18 degrees) on one orbit, with about +212 km/s at its middle (RA 226.7, Dec +7.9). An orbit fitted only to 14 stars inside the published ends predicts the place, motion and velocity of 22 stars west of them, where about 1.5 are expected. Gaia motions and colours alone, along an orbit refitted to all stars, pick out 53 western stars, where 3 are expected. If these stars belong to Soan, it spans about 52 degrees (RA 184 to 236). It is broad, and between RA 190 and 209 it may include part of the original 2009 detection of the stream Cocytos.'
-claim_type: 'candidate: extension and velocity of a published stellar stream candidate (no prior report found as of 2026-12-26)'
+name: 'Soan stellar stream: 22 stars west of its published end follow its orbit, where 1.5 are expected'
+short_description: '22 stars up to about 34 degrees west of the star stream Soan follow its orbit, where 1.5 are expected by chance'
+claim: 'Public velocities put the stellar stream candidate Soan (Ferguson & Shipp 2026, published over 18 degrees) on one orbit, with about +212 km/s at its middle (RA 226.7, Dec +7.9). An orbit fitted only to 14 stars inside the published ends predicts the place, motion and velocity of 22 stars west of them, where about 1.5 are expected. Gaia motions and colours alone, along an orbit refitted to all stars, pick out 53 western stars, where 3 are expected. Whether these stars are a longer Soan or wider debris in the crowded Virgo region is not settled; if they belong to Soan, it spans about 52 degrees (RA 184 to 236). The group is broad, and between RA 190 and 209 it may include part of the original 2009 detection of the stream Cocytos.'
+claim_type: 'measurement: velocity of a published stellar stream candidate, and stars beyond its end that share its orbit (no prior report found as of 2026-12-26)'
 kind: stellar-stream
 hunt: new-stellar-streams
 uat:
@@ -27,12 +27,12 @@ coords:
 identifiers:
 - Soan stellar stream
 summary_rows:
-- label: Candidate length
-  value: about 52°, RA 184 to 236
-  dim: published 18°, a trimmed track
 - label: Stars west of the published end
   value: 22, against 1.5 expected
   dim: place, motion and velocity of the orbit
+- label: Length if the western stars belong to it
+  value: about 52°, RA 184 to 236
+  dim: published 18°, a trimmed track
 - label: Chosen without velocities, west
   value: 53, against 3 expected
   dim: Gaia motions and colours, refitted orbit
@@ -84,7 +84,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-Soan is a faint stream of stars, probably the remains of a small galaxy or star cluster torn apart by the Milky Way. It was published in December 2026 as a candidate, 18 degrees long. Public data suggest that it may span about 52.
+Soan is a faint stream of stars, probably the remains of a small galaxy or star cluster torn apart by the Milky Way. It was published in December 2026 as a candidate, 18 degrees long. In public data we find 22 stars, up to about 34 degrees beyond its western end, that share its orbit; about 1.5 are expected by chance. Whether they belong to Soan is not settled. If they do, it spans about 52 degrees.
 
 ## Methods
 We fitted an orbit to 14 stars inside the published ends that share the motion, one velocity and the colours of an old population. We then counted stars beyond them within 2.5 degrees of its path, 0.5 mas/yr of its motion across the sky and 25 km/s of its velocity along the line of sight. Left out are stars measured to be metal-rich ([Fe/H] above -1.1) and two whose surveys disagree on the velocity; one of the two would have been a 23rd western star. As a control we moved the path sideways by 6 to 15 degrees.
@@ -117,3 +117,6 @@ Gaia motions and colours alone, along an orbit refitted to all stars, pick out 5
 - We noticed the extension first and tested it afterwards. Without DESI, only 4 western stars remain (0.5 expected).
 - Gaia-only counts are thin between RA 197 and 207, and not significant east of RA 236.
 - No RR Lyrae star on the path shares the motion, so the distance rests on the orbit and colours. Two SDSS-V stars have the motion but not the velocity.
+
+## Corrections
+- 2026-12-27: Title, short description, claim and summary now lead with the 22 stars that share the orbit. The length of 52 degrees is given only on the condition that they belong to Soan, which is not settled. The measurements are unchanged.

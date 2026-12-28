@@ -1,0 +1,9 @@
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+from concurrent.futures import ThreadPoolExecutor as T
+ids='(5060766291366909184,5060766291363683968)'
+J=[('src.csv',"select * from gaiadr4.gaia_source where 1=contains(point(ra,dec),circle(51.085292,-26.988667,0.012))"),('src3.csv',f"select * from gaiadr3.gaia_source where source_id in {ids}"),('nss.csv',f'select * from gaiadr4.nss_two_body_orbit where source_id in {ids}'),('mass.csv',f'select * from gaiadr4.nss_masses where source_id in {ids}'),('ap3.csv',f'select * from gaiadr3.astrophysical_parameters where source_id in {ids}')]
+with T(5) as p:list(p.map(lambda x:q(x[1],out=x[0],n=2,wait=40),J))
+import sys;sys.path.insert(0,'../r49')
+from gq import q
+q("select source_id,ra,dec,pmra,pmdec,phot_g_mean_mag as g,phot_rp_mean_mag as rp from gaiadr3.gaia_source where 1=contains(point(ra,dec),circle(51.0855,-26.9886,0.07)) and phot_g_mean_mag<17",out='nb.csv',n=2,wait=40)

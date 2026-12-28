@@ -1,0 +1,23 @@
+ASAS-3 chi2 gain of the published prograde model 1262 (48 points in eclipse); with the model shifted by 0.3 to 7.4 days: best -235, median -465
+ASAS-SN V chi2 gain of the published prograde model 3271 (21 points in eclipse); with the model shifted by 0.3 to 7.4 days: best -760, median -2989
+ASAS-SN g chi2 gain of the published prograde model 168 (3 points in eclipse); with the model shifted by 0.3 to 7.4 days: best -19, median -212
+plates that the refit puts in eclipse:
+           yr      r    mod series  magcal_local_rms
+1742  1985.94  0.047  0.035    dsb             0.147
+ASAS-3 refit: points in eclipse 49 chi2 49 rms 0.069
+ASAS-SN V refit: points in eclipse 21 chi2 11 rms 0.009
+ASAS-SN g refit: points in eclipse 3 chi2 1 rms 0.007
+ASAS-3 dim points (>0.2) out of eclipse: 8 of 754
+bright points (<-0.2): 3
+               t     dm    err     src  b ds  mod
+195  2452859.907  0.239  0.043  ASAS-3  2  2 -0.0
+270  2453105.559  0.243  0.046  ASAS-3  2  2 -0.0
+310  2453456.601  0.220  0.037  ASAS-3  2  2 -0.0
+435  2454372.817  0.311  0.040  ASAS-3  2  2 -0.0
+503  2454782.762  0.237  0.038  ASAS-3  2  2 -0.0
+652  2453619.886  0.230  0.037  ASAS-3  2  4 -0.0
+731  2454427.784  0.593  0.064  ASAS-3  2  4 -0.0
+765  2454595.461  0.309  0.041  ASAS-3  2  4 -0.0
+best retrograde refit: R_Ab 1.24, log-probability of the author's data -813.4 (prograde refit -785.5)
+ASAS-3 points in eclipse in either refit: 50; chi2 prograde 49, retrograde 557, none 1431
+  of these before 2005: 20; prograde 25, retrograde 416

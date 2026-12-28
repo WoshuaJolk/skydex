@@ -1,0 +1,69 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures (run 19BH22),
+! line Elixir-processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0237|CCD|568|2019-11-28T12:52:25.0Z|89.571620|+23.706035|0.05|0.05|Gaia3|60|1.66||CFHT MegaPrime 2463061p ccd09; r 60s; S/N 45.8
+DSO0237|CCD|568|2019-11-28T12:54:07.1Z|89.571584|+23.706039|0.05|0.05|Gaia3|60|1.67||CFHT MegaPrime 2463062p ccd09; r 60s; S/N 46.4
+DSO0237|CCD|568|2019-11-28T12:55:48.9Z|89.571550|+23.706045|0.05|0.05|Gaia3|60|1.70||CFHT MegaPrime 2463063p ccd09; r 60s; S/N 50.2
+# observatory
+! mpcCode 695
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single exposure with the Mosaic-1 camera on the Mayall 4-m telescope,
+! line Kitt Peak (programme 2012A-0419); processed image from the NOIRLab archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0237|CCD|695|2012-02-16T03:37:43.0Z|69.731423|+17.381694|0.05|0.05|Gaia3|200|1.11||Mosaic-1 tu1264325 ccd2; VR 200s; S/N 13.0
+# observatory
+! mpcCode V00
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.3
+! detector CCD
+# comment
+! line Archival data: single exposures of the Catalina Sky Survey Bok NEO Survey (90Prime
+! line camera, Bok 2.3-m telescope, Kitt Peak, no filter); calibrated images of the NASA PDS
+! line Small Bodies Node.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0237|CCD|V00|2025-10-17T11:18:25.9Z|105.947660|+26.969604|0.10|0.10|Gaia3|30|0.97||Bok 90Prime V00_20251017_2A_N27094_01_0001; open 30s; S/N 9.3
+DSO0237|CCD|V00|2025-10-17T11:26:29.9Z|105.947640|+26.969630|0.08|0.08|Gaia3|30|1.04||Bok 90Prime V00_20251017_2A_N27094_01_0002; open 30s; S/N 10.8
+DSO0237|CCD|V00|2025-10-17T11:34:32.5Z|105.947662|+26.969605|0.08|0.08|Gaia3|30|1.04||Bok 90Prime V00_20251017_2A_N27094_01_0003; open 30s; S/N 10.9

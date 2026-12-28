@@ -1,0 +1,58 @@
+archive,receipt,hits,outcome,bytes,sha256,url
+OpenAlex,v_oa0.json,0,"""230309A""",1058,cb5cc1573c9439ee81fba5ff2fe450b423159fd9dbc43cbbf9045d6e39f853dd,https://api.openalex.org/works?search=%22230309A%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv0.xml,0,"all:""230309A""",704,19be6d32b149352724dadd093f8e4d934200b455db54f25e7f8f99a4291f8e91,https://export.arxiv.org/api/query?search_query=all%3A%22230309A%22&max_results=10
+Zenodo,v_zenodo0.json,0,"""230309A""",438,2c7a3ff4a69c48af9ba261e1f0f36c6b06a91d23b9b3a9399892259c470176ae,https://zenodo.org/api/records?q=%22230309A%22&size=8
+OpenAlex,v_oa1.json,0,"""4758160964616230272""",1106,a62e7042e100978c42030c531f8463b5b6d547c7b91d6c407ca063c4622e3f1a,https://api.openalex.org/works?search=%224758160964616230272%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv1.xml,0,"all:""4758160964616230272""",728,447738927478491cc1563377b5f7785482fa7e9e39e770f551d3278dd9fb162a,https://export.arxiv.org/api/query?search_query=all%3A%224758160964616230272%22&max_results=10
+Zenodo,v_zenodo1.json,0,"""4758160964616230272""",450,1d9a14cfc28431bc04be0e54d60978c4bd6824be4beb5aa10438dc633ffaa057,https://zenodo.org/api/records?q=%224758160964616230272%22&size=8
+OpenAlex,v_oa2.json,0,"""J055452.66-623255.8""",1106,0f8f1b8adc24ef60c7c1f1b975f6e3c58a599ad857af988bf9ae7ee444c103ca,https://api.openalex.org/works?search=%22J055452.66-623255.8%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv2.xml,0,"all:""J055452.66-623255.8""",728,5530403767b53b7a95918c1126512d123da40f7725fcec40c76168f02ae47ba5,https://export.arxiv.org/api/query?search_query=all%3A%22J055452.66-623255.8%22&max_results=10
+Zenodo,v_zenodo2.json,0,"""J055452.66-623255.8""",450,83d911e45c01bb5def47df1f38a77da1e2db9fa57e7eaa1e9b9080c2780bf97e,https://zenodo.org/api/records?q=%22J055452.66-623255.8%22&size=8
+OpenAlex,v_oa3.json,0,"""88.72365""",1062,aed153c0a6fe346753a14d7bde814ac043692ea35ea2845b5efeda10f665c89a,https://api.openalex.org/works?search=%2288.72365%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv3.xml,0,"all:""88.72365""",706,f81fe56b3e064477776ff12eb496db983e6a72315cbc56a97b950c377dbf4619,https://export.arxiv.org/api/query?search_query=all%3A%2288.72365%22&max_results=10
+Zenodo,v_zenodo3.json,0,"""88.72365""",439,e529980ab83fe8754702249bec5a560337a6f447b780e72fac789793ea979885,https://zenodo.org/api/records?q=%2288.72365%22&size=8
+OpenAlex,v_oa4.json,0,"""05:54:53.68""",1074,74b105e034f7e4ce45f3c60d33842b88003ab9cb667157e1e101b1b45d0667f3,https://api.openalex.org/works?search=%2205%3A54%3A53.68%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv4.xml,0,"all:""05:54:53.68""",712,0a7e9b95cd3f50377d976ecc57124fdb0869889c864fc3a6cdaa04c98e5f9dde,https://export.arxiv.org/api/query?search_query=all%3A%2205%3A54%3A53.68%22&max_results=10
+Zenodo,v_zenodo4.json,0,"""05:54:53.68""",442,cbde64df08be3d7843f55ff3b5538ead1aa771e00304512aaa3ece3ab365490e,https://zenodo.org/api/records?q=%2205%3A54%3A53.68%22&size=8
+OpenAlex,v_oa5.json,0,"""J055453.7-623252""",1095,63fbdcd634a92781fd928298fb8d6956df318a9efa71859f717f3210528985cf,https://api.openalex.org/works?search=%22J055453.7-623252%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv5.xml,0,"all:""J055453.7-623252""",722,94b37083c4f9911cccfd52eaac7ec12829b789b227d91c0937598a6111ef633f,https://export.arxiv.org/api/query?search_query=all%3A%22J055453.7-623252%22&max_results=10
+Zenodo,v_zenodo5.json,0,"""J055453.7-623252""",447,52b621d47cee2e4926e74c1bc501161b7e247a3b47bf33c27e087175a2c56aa1,https://zenodo.org/api/records?q=%22J055453.7-623252%22&size=8
+OpenAlex,v_oa6.json,0,"""J055451.21-623255.4""",1105,62307a267f5c6df40bf20ac86fedbcece20842bfcd596c2a18845a23ff36a37f,https://api.openalex.org/works?search=%22J055451.21-623255.4%22&per_page=8&select=id%2Ctitle%2Cdoi
+arXiv,v_arxiv6.xml,0,"all:""J055451.21-623255.4""",728,a610b35d3f86febdd7d623896a282c53cfe8da7fefc7d0a6ee2e2e45ac009b56,https://export.arxiv.org/api/query?search_query=all%3A%22J055451.21-623255.4%22&max_results=10
+Zenodo,v_zenodo6.json,0,"""J055451.21-623255.4""",450,2a22d4f9f5d8650e60a89da8381836f17cec2171c2a3332a05d33698d2c496fa,https://zenodo.org/api/records?q=%22J055451.21-623255.4%22&size=8
+arXiv,v_arxiv7.xml,0,"all:""TIC 734355480""",716,585bdcab2e2cf0d3513a72efee20050f17e72c712d2375b315f2537978879e31,https://export.arxiv.org/api/query?search_query=all%3A%22TIC+734355480%22&max_results=10
+Zenodo,v_zenodo7.json,0,"""TIC 734355480""",444,78fff33f69dfdf164ae7649b929035e0550ff437c70517605a255c73f87ab97b,https://zenodo.org/api/records?q=%22TIC+734355480%22&size=8
+arXiv,v_arxiv8.xml,0,"all:""GRB 230309A""",712,8b6739b0a38c713f002456e2fde5e1e0f0b8e01eaabef9e9432eed244c99f72f,https://export.arxiv.org/api/query?search_query=all%3A%22GRB+230309A%22&max_results=10
+Zenodo,v_zenodo8.json,0,"""GRB 230309A""",442,b0f3877e027128cb36917298a78c3cc25f5f854e615cc37360f6e64e1528940f,https://zenodo.org/api/records?q=%22GRB+230309A%22&size=8
+arXiv,v_arxiv9.xml,0,"all:""05h54m53.68s -62d32m52.44s""",742,75db3655d3dcbe7922004818b8d92cd6d9a8100344de49a7dbddc503bb679c38,https://export.arxiv.org/api/query?search_query=all%3A%2205h54m53.68s+-62d32m52.44s%22&max_results=10
+Zenodo,v_zenodo9.json,0,"""05h54m53.68s -62d32m52.44s""",457,30b20231b1875cd3e5f6087aa1c48d0a9063bdff3cca283924aeeff63cb3fbc6,https://zenodo.org/api/records?q=%2205h54m53.68s+-62d32m52.44s%22&size=8
+arXiv,v_arxiv10.xml,0,"all:""88.72365 -62.54790""",726,62a584baedfe34fcc35008bc9c93d0245234399345b9fc78b89f512d59df19dc,https://export.arxiv.org/api/query?search_query=all%3A%2288.72365+-62.54790%22&max_results=10
+Zenodo,v_zenodo10.json,0,"""88.72365 -62.54790""",449,a5515fe835c3221e241d7cbfc238bbd208b51355899a8e3b6014db4e0afff6bc,https://zenodo.org/api/records?q=%2288.72365+-62.54790%22&size=8
+arXiv,v_arxiv11.xml,0,"all:""230309 T45138""",716,b73ca6cbfd385c4a173e80b257884f729e80713978f64c827e259d5c58bc3baa,https://export.arxiv.org/api/query?search_query=all%3A%22230309+T45138%22&max_results=10
+Zenodo,v_zenodo11.json,0,"""230309 T45138""",444,301976eb44a6b2a4ea63e27f8feebe5774678d308f5208a5c574006a62b9f49a,https://zenodo.org/api/records?q=%22230309+T45138%22&size=8
+arXiv,v_arxiv12.xml,0,"all:""J055453.68-623252.4""",728,a3048cd4ecba17933f081596b33bb9b33e8ea33ca7932c73e3042ef2d026cae4,https://export.arxiv.org/api/query?search_query=all%3A%22J055453.68-623252.4%22&max_results=10
+Zenodo,v_zenodo12.json,0,"""J055453.68-623252.4""",450,55d9d9e6607311877f1e2f52abefbe10e14e7bac1dff6d6b62de04fa0427a3f6,https://zenodo.org/api/records?q=%22J055453.68-623252.4%22&size=8
+OpenAlex,230309A_openalex.json,0,"""GRB 230309A""",1078,a8c91db25369843598853194f88d3824fc8b96b00724755e1b3b1093cf7375ed,"https://api.openalex.org/works?search=%22GRB%20230309A%22&per_page=100&select=id,title,doi,publication_date"
+OpenAlex,230309A_openalex_alt.json,0,"""230309A""",1063,dd86e294a9d66dea9452f95603aab74deb443476aa41c2cbae903d3639795a4b,https://api.openalex.org/works?search=%22230309A%22&per_page=100&select=id%2Ctitle%2Cdoi%2Cpublication_date
+ExoFOP,v_exofopGRB_230309A.html,0,GRB 230309A - No TIC object in returned page,6148,794ebe5cf227a1cabe0331473f12f0e8fea5e795e1afe7e4c96af1816b8c659f,https://exofop.ipac.caltech.edu/tess/target.php?id=GRB+230309A
+ExoFOP,v_exofopJ055452.66-623255.8.html,1,"J055452.66-623255.8 - Neighbor page, no burst report identified",85369,f179f258b9cd0c42b636e20bc4555392d140a03540a55da5193bd3a603b598da,https://exofop.ipac.caltech.edu/tess/target.php?id=J055452.66-623255.8
+ExoFOP,v_exofop.html,0,88.72365236 -62.54789931 - No TIC object in returned page,6187,3b0c2e261c4ef18859bdf1ed1cdc991ab4b06dfd0a9111fa3ee21895b5e4c2ed,https://exofop.ipac.caltech.edu/tess/target.php?id=88.72365236+-62.54789931
+ExoFOP,v_exofop4758160964616230272.html,0,4758160964616230272 - No TIC object in returned page,6170,079d1fd0f4c3f58aa9614610b1c4faabd79afbd3d4e4ab6a6085a02d50b90b9d,https://exofop.ipac.caltech.edu/tess/target.php?id=4758160964616230272
+ExoFOP,v_exofop734355480.html,1,"734355480 - Neighbor page, no burst report identified",85349,854218cfb54bef5c1c8ff255ec8e8a540d2202e442086f2ec542f6e6ad6b8263,https://exofop.ipac.caltech.edu/tess/target.php?id=734355480
+NED,v_ned-all.csv,17,"60 arcsec cone, closest 17.307 arcsec",2960,e14fe2d5e09fea6ac51f107e9d96096d49c00012dbe7f91577b46f742d64b706,https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+150+%2A+FROM+NEDTAP.objdir+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C88.72365236%2C-62.54789931%2C0.01667%29%29
+VizieR Gaia DR3 variability,v_cfa_gaia-variable.tsv,0,"60 arcsec cone, headers only",2312,092ed0a971360211946ede6f7cef2cd10c0178dd89a8283b8e0598dcc826befd,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F358%2Fvclassre&-c=88.72365236+-62.54789931&-c.rs=60.0&-out.max=200
+VizieR AAVSO VSX,v_cfa_vsx.tsv,0,"60 arcsec cone, headers only",3360,7562ec76bbc99e19cbf86d9c3023aa7b2cbae5e9969e4d288c2a565cdea99182,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=88.72365236+-62.54789931&-c.rs=60.0&-out.max=200
+VizieR GCVS,v_cfa_variable.tsv,0,"60 arcsec cone, headers only",2435,6ea5798cf6c7f2afed96e96828ee4bdeabddad3d998ce144cc48538706b6c1b1,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fgcvs%2Fgcvs_cat&-c=88.72365236+-62.54789931&-c.rs=60.0&-out.max=200
+VizieR TIC v8.2,v_cfa_tic.tsv,23,"60 arcsec cone, closest TIC 734355480 at 7.94 arcsec",18559,723db8f6e0f126470df042dd2e079e05f6de5dd09028d2fc331ce2aea537b4c7,https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=88.72365236+-62.54789931&-c.rs=60.0&-out.max=200
+ALeRCE,v_alerce.json,0,"60 arcsec cone in a southern field, limited survey coverage",108,31c30ea4acc860358cf840f997ed98cae5e8a25433956397f3f06fc4243d78c0,https://api.alerce.online/ztf/v1/objects/?ra=88.72365236&dec=-62.54789931&radius=60&page_size=5
+NASA Exoplanet Archive,v_exo.csv,0,60 arcsec cone,15,19226b931459418248c32056d269d221bc762f06e76df833b8b969f2a4bbc7e1,https://exoplanetarchive.ipac.caltech.edu/TAP/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+150+pl_name%2Cra%2Cdec+FROM+pscomppars+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C88.72365236%2C-62.54789931%2C0.01667%29%29
+MAST TESScut,230309A_sectors.json,44,Sector listing at measured sky position,3137,4038c3f53cfca06025e26ff3764e85c57d2e8c3b3feafee379aeb752c3158435,https://mast.stsci.edu/tesscut/api/v0.1/sector?ra=88.72365236&dec=-62.54789931
+arXiv full text,2307.11294,0,"Literal 230309 or 241104, 16 PDF pages",1507659,95bcb1a694a8202c8be4c99c6f361013df722d7dff9cc8d25716ce5b844b3b55,https://arxiv.org/pdf/2307.11294
+arXiv full text,2308.05148,0,"Literal 230309 or 241104, 28 PDF pages",1727425,5d9ff007f56e3f928b2792ca1ee5e845db012db602fe7d02769c4a2afe7a6bc2,https://arxiv.org/pdf/2308.05148
+arXiv full text,2502.16905,0,"Literal 230309 or 241104, 18 PDF pages",1306852,2861122e818c0720dcef17ad58564a3646f3631a99d2a96a1a0da65487bbcfde,https://arxiv.org/pdf/2502.16905
+arXiv full text,2507.06285,0,"Literal 230309 or 241104, 26 PDF pages",1673079,77061835d41afe198a29d79436c1181a4469f3a210d65db42f5edffacdc857ce,https://arxiv.org/pdf/2507.06285
+arXiv full text,2608.17242,0,"Literal 230309 or 241104, 21 PDF pages",5449670,92c32b349c854a485ec74b4b6519b01e590430138da2dc4f2de4f742a8863fbc,https://arxiv.org/pdf/2608.17242
+OpenAlex,,,Later TIC and additional alias searches stopped at rate limit,,,
+SIMBAD,,,Cone retrieval unavailable,,,
+TNS,,,Query unavailable,,,
+SkyBoT,,,Moving-object check unavailable,,,

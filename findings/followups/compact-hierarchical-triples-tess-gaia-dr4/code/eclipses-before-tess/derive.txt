@@ -1,0 +1,36 @@
+chain (290, 96, 24) autocorrelation steps max 144 first/second half median logp 12289.402577520712 12289.36781888728
+m_Aa         entry 1.2403 +- 0.1080   with ASAS 1.2378 +- 0.0976
+m_Ab         entry 0.8577 +- 0.0417   with ASAS 0.8569 +- 0.0378
+m_C          entry 0.7359 +- 0.0611   with ASAS 0.7268 +- 0.0548
+P_in         entry 7.7800 +- 0.0002   with ASAS 7.7800 +- 0.0002
+dt_pri0      entry -0.0020 +- 0.0004   with ASAS -0.0017 +- 0.0004
+ecosw_in     entry -0.0115 +- 0.0001   with ASAS -0.0115 +- 0.0001
+esinw_in     entry -0.0291 +- 0.0047   with ASAS -0.0260 +- 0.0016
+i_in_deg     entry 94.4214 +- 0.2352   with ASAS 94.6456 +- 0.0500
+dOm_deg      entry 19.3820 +- 1.9790   with ASAS 18.8791 +- 0.7420
+P_out        entry 293.2184 +- 0.2633   with ASAS 293.2435 +- 0.2636
+Tp_gaia      entry -102.5140 +- 10.4747   with ASAS -102.4647 +- 8.6708
+e_out        entry 0.0941 +- 0.0173   with ASAS 0.0921 +- 0.0143
+i_out_deg    entry 116.4677 +- 0.9071   with ASAS 116.5127 +- 0.7170
+om_out_deg   entry 24.0129 +- 13.1105   with ASAS 23.9745 +- 10.8527
+Om_out_deg   entry 128.6411 +- 1.0832   with ASAS 128.5136 +- 0.7965
+plx_mas      entry 2.2634 +- 0.0174   with ASAS 2.2624 +- 0.0184
+R_Aa         entry 1.2325 +- 0.0811   with ASAS 1.1776 +- 0.0263
+R_Ab         entry 0.7628 +- 0.1450   with ASAS 0.8942 +- 0.0260
+T_Aa         entry 5804.4424 +- 98.1291   with ASAS 5805.0375 +- 96.2938
+T_Ab         entry 5252.8074 +- 110.1459   with ASAS 5302.5295 +- 85.0973
+beta_G       entry 0.0516 +- 0.0148   with ASAS 0.0481 +- 0.0133
+dil_TESS     entry 0.0161 +- 0.0280   with ASAS 0.0093 +- 0.0222
+gamma_kms    entry 72.0637 +- 0.3848   with ASAS 72.0238 +- 0.3854
+ln_sig_rv    entry 0.8387 +- 0.1917   with ASAS 0.8337 +- 0.1992
+turn-on, turn-off, next turn-on (yr) [[1984.9, 1981.1, 1982.5, 1986.7, 1989.0], [2020.7, 2020.4, 2020.4, 2020.7, 2020.7], [2129.4, 2124.4, 2126.6, 2132.1, 2135.1]]
+mutual tilt [28.26 27.8  28.9 ]
+1990 inclination, G depth 1, 2: [92.677  0.212  0.155]
+2001 inclination, G depth 1, 2: [89.696  0.44   0.264]
+2005 inclination, G depth 1, 2: [89.734  0.444  0.264]
+2010 inclination, G depth 1, 2: [90.625  0.435  0.264]
+2015 inclination, G depth 1, 2: [92.543  0.227  0.165]
+2018 inclination, G depth 1, 2: [9.4027e+01 7.4000e-02 6.4000e-02]
+edge-on (90 deg) in [2005.6 1997.3 2007.5]
+step size check: inclination differs by at most 0.049 deg over 1964-2200
+largest log-probability: with ASAS, prograde 12297.9, retrograde 12127.5

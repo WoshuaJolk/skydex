@@ -1,0 +1,17 @@
+light centre motion in Gaia 4.99 0.50 mas/yr
+dip times, polynomial 1 chi2 289 of 17
+dip times, polynomial 2 chi2 57 of 17
+data 27 numbers, 13 free; best fits:
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+chi2 11.2 (sky 5.3 times 5.9 prior 0.0) P 39 yr e 0.31 i 86 f3 0.34 share 0.54 M 8.8 a 24 au sep 1991 50 2017.5 75 2027 25 mas
+286 fits within 6: P 37-46 sep 2027 6-25

@@ -1,0 +1,44 @@
+{
+ "step": "check",
+ "idx": 7,
+ "label": "offset-1.2",
+ "mode": -1.2,
+ "score": 8.255819087807566,
+ "nominal": 0.3190041357330945,
+ "threshold": 4.5,
+ "frames": 6,
+ "nights": 6,
+ "positive": 6,
+ "nctrl": 2776,
+ "maxabs": 4.1260921370928685,
+ "exceed": 0,
+ "flag": true,
+ "omit_min": 7.4806441900360445,
+ "checks": {
+  "equal_psf": {
+   "score": 8.337254687477406,
+   "frames": 6,
+   "nights": 6,
+   "positive": 6,
+   "nctrl": 2776,
+   "maxabs": 4.081646648841421
+  },
+  "aperture": {
+   "score": 7.852187258478574,
+   "frames": 6,
+   "nights": 6,
+   "positive": 6,
+   "nctrl": 2776,
+   "maxabs": 3.7828026236698924
+  },
+  "clean_psf": {
+   "score": 8.255819087807566,
+   "frames": 6,
+   "nights": 6,
+   "positive": 6,
+   "nctrl": 2583,
+   "maxabs": 4.1260921370928685
+  }
+ },
+ "trainlock": "b13a3f87879e90c826fc662b5bcdda06b2c9d3d9f45ae9f4269f4b6415cb4499"
+}

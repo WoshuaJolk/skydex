@@ -1,0 +1,11 @@
+constant chi2 80.7, circular 31.5 (K 6.13 +- 0.87), long 14.6 (e 0.46 w 144 K 10.52 +- 1.29), 38 velocities
+shuffled velocities: K/error above the real one in 0 of 20000, highest 5.2 (real 7.0); long orbit chi2 lowest 58.6 of 200 (real 14.6)
+circular orbits with a dip at the first TESS dip, any period 3-200 d: best [(np.float64(20.388), np.float64(21.4)), (np.float64(20.399), np.float64(24.8)), (np.float64(20.378), np.float64(26.0)), (np.float64(20.367), np.float64(34.6)), (np.float64(20.41), np.float64(39.1)), (np.float64(18.874), np.float64(43.6)), (np.float64(31.806), np.float64(45.0)), (np.float64(20.356), np.float64(45.7))] at 20.37: 31.5
+68% range: e 0.38 to 0.56, K 9.6 to 11.3
+95% range: e 0.28 to 0.64, K 8.2 to 11.8
+  star 1.0 Suns: companion circular 0.083 (0.071-0.095), long 0.130, 95% 0.109 to 0.132
+  star 1.1 Suns: companion circular 0.088 (0.075-0.102), long 0.138, 95% 0.115 to 0.141
+  star 1.2 Suns: companion circular 0.093 (0.079-0.107), long 0.146, 95% 0.122 to 0.149
+ASAS-SN at the dips: -0.0069 +- 0.0019 (63 points)
+  random phases: this low in 0.00%
+size if the star has 1.55 Suns: 0.165 Suns

@@ -1,0 +1,86 @@
+{
+  "title": "1 white dwarf candidate with an 88-minute cycle strongest in red",
+  "report": "https://skydex.org/j1559-6326-red",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 1,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "5826156706494075520": {
+      "designation": "Gaia DR4 5826156706494075520",
+      "candidate_type": "White dwarf candidate",
+      "evidence": "The red swing reaches 1.10 mag versus 0.31 mag in blue. TESS recovers the cycle in sectors 65 and 66.",
+      "report": "https://skydex.org/j1559-6326-red",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4172",
+      "version_merged_utc": "2026-12-27T05:06:39Z",
+      "source": "Gaia G",
+      "period_min": "88.003498402",
+      "period_s": "5280.20990412",
+      "frequency_cpd": "16.3629858602",
+      "details": {
+        "ra_deg": 239.979736707,
+        "dec_deg": -63.44993354,
+        "identifiers": [
+          "Gaia DR4 5826156706494075520",
+          "TIC 1113064032",
+          "WDJ155955.22-632659.34"
+        ],
+        "measurements": [
+          {
+            "label": "Gaia period",
+            "value": "88.0035 min",
+            "dim": "139 visits over 1,873 days"
+          },
+          {
+            "label": "Gaia bright to faint change",
+            "value": "0.31, 0.63 and 1.10 mag",
+            "dim": "Median differences in BP, G and RP"
+          },
+          {
+            "label": "TESS periods",
+            "value": "88.005 and 88.008 min",
+            "dim": "Separate searches of sectors 65 and 66"
+          },
+          {
+            "label": "TESS aperture contrasts",
+            "value": "3.30 and 3.76 electrons/s",
+            "dim": "Later sectors give 0.18 to 0.83 electrons/s"
+          },
+          {
+            "label": "Neighbour check",
+            "value": "133 paired visits",
+            "dim": "2.39 arcsec separation"
+          }
+        ],
+        "prior_work": "Gaia already lists a hybrid frequency of 16.362988 cycles per day. The TESS recovery, wavelength dependence and later decrease in fixed-phase contrast are the focus here."
+      },
+      "other_folds": [
+        {
+          "role": "TESS sector 65",
+          "period_min": "88.005"
+        },
+        {
+          "role": "TESS sector 66",
+          "period_min": "88.008"
+        }
+      ],
+      "gaia_dr4_check": {
+        "source_id": "5826156706494075520",
+        "trial_min": "88.003498402",
+        "ls_frequency_cpd": 16.362953,
+        "ls_min": 88.003675131,
+        "ls_match": "match",
+        "hybrid_frequency_cpd": 16.362988,
+        "hybrid_min": 88.003486894,
+        "hybrid_match": "match",
+        "gaia_match": "both",
+        "G_mag": 19.36005,
+        "phot_g_scanangle_sig24": 3.469544,
+        "astro_scanangle_sig35": 2.0334132,
+        "scan_flag": "below",
+        "phot_g_corr_ipd": -0.010822895
+      }
+    }
+  }
+}

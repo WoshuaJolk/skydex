@@ -1,0 +1,24 @@
+EL Ara: 201 V and 707 g nights, 2014.5 to 2026.8: 287.0 +- 1.6 d; next best period more than 5% away 191 d, worse by 2091
+   maxima 2014.75 2015.58 2016.35(gap) 2017.91(gap) 2018.71 2019.48 2020.27(gap) 2022.62 2023.41 2024.19 2024.99(gap) 2025.78 2026.58
+   constant observed minus expected, days: -1 +11 +7 -4 +0 -6 -8 -16 -15 -21 -15 -18 -14; from 2020, gaps left out (5 maxima): median miss 16 d = 0.05 cycle
+   steady   observed minus expected, days: -9 +4 +1 -6 +1 -2 -2 +2 +7 +6 +17 +19 +29; from 2020, gaps left out (5 maxima): median miss 7 d = 0.02 cycle
+   bend     observed minus expected, days: -22 -5 -5 -5 +5 +5 +9 +24 +33 +36 +51 +58 +72; from 2020, gaps left out (5 maxima): median miss 36 d = 0.12 cycle
+   since 2001, 6 maxima in ASAS-3 and 13 in ASAS-SN: period changes by -0.18 +- 0.16 days a year (-1.1 sigma)
+V0345 Sgr: 147 V and 654 g nights, 2014.5 to 2026.9: 258.6 +- 1.4 d; next best period more than 5% away 238 d, worse by 3626
+   maxima 2014.73 2015.44 2017.55 2018.27 2018.96(gap) 2019.68 2021.81 2022.49 2024.64 2025.34 2026.05(gap) 2026.76
+   constant observed minus expected, days: -6 +3 +13 +20 +20 +30 +50 +43 +68 +70 +76 +83; from 2020, gaps left out (5 maxima): median miss 68 d = 0.26 cycle
+   steady   observed minus expected, days: +8 +12 +10 +13 +9 +14 +18 +6 +13 +8 +8 +8; from 2020, gaps left out (5 maxima): median miss 8 d = 0.03 cycle
+   bend     observed minus expected, days: +4 +10 +11 +16 +13 +19 +28 +17 +29 +25 +27 +28; from 2020, gaps left out (5 maxima): median miss 28 d = 0.11 cycle
+   since 2001, 6 maxima in ASAS-3 and 12 in ASAS-SN: period changes by +0.32 +- 0.14 days a year (+2.3 sigma)
+DL Pav: 186 V and 799 g nights, 2014.4 to 2026.9: 230.8 +- 1.1 d; next best period more than 5% away 344 d, worse by 4966
+   maxima 2015.49 2016.72 2017.37 2018.62 2019.25 2020.52 2021.78 2022.41 2023.03(gap) 2023.68 2024.32 2025.59 2026.22
+   constant observed minus expected, days: +8 -4 +2 -1 -2 +0 -4 -2 -7 -3 +0 +2 +2; from 2020, gaps left out (7 maxima): median miss 2 d = 0.01 cycle
+   steady   observed minus expected, days: +11 -3 +2 -3 -4 -4 -11 -10 -15 -12 -10 -11 -12; from 2020, gaps left out (7 maxima): median miss 11 d = 0.05 cycle
+   bend     observed minus expected, days: +8 -4 +2 -1 -2 +0 -4 -2 -6 -2 +1 +3 +3; from 2020, gaps left out (7 maxima): median miss 2 d = 0.01 cycle
+   since 2001, 5 maxima in ASAS-3 and 13 in ASAS-SN: period changes by -0.04 +- 0.12 days a year (-0.3 sigma)
+QX Ara: 153 V and 824 g nights, 2016.2 to 2026.8: 227.4 +- 1.2 d; next best period more than 5% away 151 d, worse by 4638
+   maxima 2016.29 2016.91(gap) 2017.57 2018.17 2019.42 2020.65 2021.29 2021.91(gap) 2022.55 2023.17 2024.39 2025.65 2026.27
+   constant observed minus expected, days: -3 -9 +0 -10 -15 -26 -23 -29 -26 -29 -43 -45 -50; from 2020, gaps left out (7 maxima): median miss 29 d = 0.13 cycle
+   steady   observed minus expected, days: -3 -9 +1 -9 -14 -24 -21 -27 -23 -25 -39 -40 -45; from 2020, gaps left out (7 maxima): median miss 25 d = 0.11 cycle
+   bend     observed minus expected, days: -5 -9 +3 -5 -6 -12 -7 -11 -4 -5 -14 -10 -13; from 2020, gaps left out (7 maxima): median miss 10 d = 0.04 cycle
+   since 2001, 8 maxima in ASAS-3 and 13 in ASAS-SN: period changes by -0.08 +- 0.13 days a year (-0.6 sigma)

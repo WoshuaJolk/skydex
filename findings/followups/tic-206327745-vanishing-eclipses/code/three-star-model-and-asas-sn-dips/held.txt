@@ -1,0 +1,7 @@
+ASAS-SN sees [-4.1, -6.4, -5.3, -10.6, -4.4, -4.8, -4.8, -4.2, -1.5, -0.4]
+68.4 model   [-0.  -0.  -0.  -6.7 -5.  -1.3 -0.  -0.  -2.8 -0. ] ASAS-SN chi2 gain 31 visits >2%: 3 Gaia max 0.00
+70.7 model   [-0.  -0.  -8.6 -9.  -4.2 -1.2 -0.  -0.  -2.9 -0. ] ASAS-SN chi2 gain 37 visits >2%: 4 Gaia max 0.00
+74.5 model   [-0.  -0.  -3.8 -7.  -4.2 -1.3 -0.  -0.  -3.1 -0. ] ASAS-SN chi2 gain 35 visits >2%: 4 Gaia max 0.00
+92.9 model   [ -0.   -0.   -0.  -10.5  -3.8  -1.4  -0.   -0.   -1.   -0. ] ASAS-SN chi2 gain 37 visits >2%: 2 Gaia max 0.00
+110.3 model   [ -0.  -10.5  -0.   -6.   -5.2  -1.1  -0.   -0.   -1.6  -0. ] ASAS-SN chi2 gain 5 visits >2%: 4 Gaia max 0.00
+112.6 model   [ -0.  -11.2  -0.   -5.6  -5.5  -1.2  -0.   -0.   -1.   -0. ] ASAS-SN chi2 gain 2 visits >2%: 4 Gaia max 0.00

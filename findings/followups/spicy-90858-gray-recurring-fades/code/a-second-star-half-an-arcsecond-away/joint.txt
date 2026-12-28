@@ -1,0 +1,21 @@
+neighbour in 5 r and i images: east [-0.39 -0.39 -0.59 -0.48 -0.56] north [ 0.06  0.05 -0.06 -0.01 -0.01] mean -0.48 +- 0.04, 0.01 +- 0.02
+   r_SDSS 57963 chi2 one-two 65 field stars of G>15.5, median drop 10
+   r_SDSS 57963 chi2 one-two 82 field stars of G>15.5, median drop 19
+   r_SDSS 58286 chi2 one-two 8 field stars of G>15.5, median drop 6
+   i_SDSS 58286 chi2 one-two 15 field stars of G>15.5, median drop 10
+   i_SDSS 58286 chi2 one-two 23 field stars of G>15.5, median drop 16
+PS1: shift west (arcsec), bright and faint half of each band, and neighbour brightness if 0.48 arcsec away
+  g n 15  bright -0.010  faint -0.115 | north bright 0.004 faint 0.032 | correlation -0.90 | neighbour 21.06 (20.72 to 21.39)
+  r n 13  bright -0.015  faint -0.073 | north bright 0.008 faint 0.010 | correlation -0.94 | neighbour 20.06 (19.83 to 20.50)
+  i n 9  bright -0.028  faint -0.069 | north bright 0.011 faint 0.032 | correlation -0.50 | neighbour 19.82 (19.18 to 24.01)
+  z n 10  bright -0.013  faint -0.088 | north bright 0.005 faint 0.046 | correlation -0.83 | neighbour 19.45 (19.07 to 20.07)
+  y n 10  bright -0.014  faint -0.011 | north bright -0.003 faint -0.007 | correlation -0.65 | neighbour 18.99 (18.22 to 31.40)
+  June 2018 NB_659 shift -0.110 -> neighbour share 0.23
+  June 2018 NB_659 shift -0.129 -> neighbour share 0.27
+  June 2018 r_SDSS shift -0.174 -> neighbour share 0.36
+  June 2018 i_SDSS shift -0.181 -> neighbour share 0.37
+  June 2018 i_SDSS shift -0.181 -> neighbour share 0.38
+r range: as measured 15.92 to 19.08; faint level 2018-19 (median) 18.90 -> star alone 19.36 (neighbour +-0.3 mag: 19.23 to 19.55)
+bright 15.92 -> 15.95
+slope dg/dr: measured 1.012 +- 0.020, neighbour removed 1.130 +- 0.091
+slope di/dr: measured 0.986 +- 0.180, neighbour removed 0.947 +- 0.175

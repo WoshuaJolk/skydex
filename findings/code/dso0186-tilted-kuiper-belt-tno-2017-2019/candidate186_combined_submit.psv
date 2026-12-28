@@ -1,0 +1,65 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures of programs 2019A-0308 (field of the galaxy cluster
+! line Abell 2420; g 260 s, i 190 s, z 260 s) and 2019A-0305 (i 90 s), NOIRLab Community Pipeline
+! line calibrated images (public; fetched through the Legacy Surveys DR11 sky viewer).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time from
+! line the image table plus half the exposure time).
+! line Positions were re-registered on Gaia DR3 stars at the epoch of each exposure. remarks
+! line give the exposure number and CCD.
+! line Magnitudes use Pan-STARRS1 stars on the same CCD.
+! line The 568 rows in this file are the same object.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0186|CCD|W84|2019-08-11T04:50:27.1Z|332.226893|-11.485462|0.08|0.08|Gaia3|23.22|0.16|i|PS1_DR1|90|0.84||DECam exp 885319 CCD N20; i 90s; S/N 7.0
+DSO0186|CCD|W84|2019-08-23T07:20:37.1Z|331.971595|-11.605540|0.10|0.10|Gaia3|22.75|0.15|z|PS1_DR1|260|0.87||DECam exp 889609 CCD S20; z 260s; S/N 7.3
+DSO0186|CCD|W84|2019-08-26T02:15:07.5Z|331.912243|-11.633348|0.14|0.14|Gaia3|24.30|0.17|g|PS1_DR1|260|0.81||DECam exp 890401 CCD S20; g 260s; S/N 6.4
+DSO0186|CCD|W84|2019-08-26T02:19:57.3Z|331.912091|-11.633375|0.15|0.15|Gaia3|24.41|0.19|g|PS1_DR1|260|0.77||DECam exp 890402 CCD S20; g 260s; S/N 5.9
+DSO0186|CCD|W84|2019-08-26T06:33:51.2Z|331.908382|-11.635147|0.07|0.07|Gaia3|23.09|0.10|i|PS1_DR1|190|1.06||DECam exp 890458 CCD S20; i 190s; S/N 11.6
+DSO0186|CCD|W84|2019-08-26T06:37:30.2Z|331.908309|-11.635167|0.06|0.06|Gaia3|23.16|0.09|i|PS1_DR1|190|1.08||DECam exp 890459 CCD S20; i 190s; S/N 12.2
+DSO0186|CCD|W84|2019-08-26T06:41:44.4Z|331.908240|-11.635176|0.09|0.09|Gaia3|23.17|0.14|z|PS1_DR1|260|0.89||DECam exp 890460 CCD S20; z 260s; S/N 7.8
+DSO0186|CCD|W84|2019-08-26T06:46:34.2Z|331.908195|-11.635219|0.08|0.08|Gaia3|22.90|0.12|z|PS1_DR1|260|0.98||DECam exp 890461 CCD S20; z 260s; S/N 9.5
+DSO0186|CCD|W84|2019-08-26T06:51:22.5Z|331.908069|-11.635285|0.07|0.07|Gaia3|22.93|0.12|z|PS1_DR1|260|0.97||DECam exp 890462 CCD S14; z 260s; S/N 9.3
+DSO0186|CCD|W84|2019-08-26T06:56:13.1Z|331.908028|-11.635295|0.07|0.07|Gaia3|22.82|0.11|z|PS1_DR1|260|1.01||DECam exp 890463 CCD S14; z 260s; S/N 10.2
+DSO0186|CCD|W84|2019-08-26T07:01:02.1Z|331.907946|-11.635340|0.07|0.07|Gaia3|23.01|0.12|z|PS1_DR1|260|0.96||DECam exp 890464 CCD S15; z 260s; S/N 9.2
+DSO0186|CCD|W84|2019-08-26T07:05:51.3Z|331.907887|-11.635369|0.08|0.08|Gaia3|23.07|0.14|z|PS1_DR1|260|0.90||DECam exp 890465 CCD S20; z 260s; S/N 7.9
+DSO0186|CCD|W84|2019-08-26T07:10:40.1Z|331.907807|-11.635397|0.08|0.08|Gaia3|23.07|0.14|z|PS1_DR1|260|0.91||DECam exp 890466 CCD S20; z 260s; S/N 8.1
+DSO0186|CCD|W84|2019-08-26T07:15:30.0Z|331.907746|-11.635409|0.09|0.09|Gaia3|23.09|0.14|z|PS1_DR1|260|0.88||DECam exp 890467 CCD S20; z 260s; S/N 7.7
+DSO0186|CCD|W84|2019-08-26T07:20:19.7Z|331.907669|-11.635484|0.10|0.10|Gaia3|23.27|0.17|z|PS1_DR1|260|0.81||DECam exp 890468 CCD S20; z 260s; S/N 6.5
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures of run 17BC08 (2017 August 16 and 27; wide gri
+! line filter gri.MP9605, 300 s), Elixir-processed images from the CADC archive (public).
+! line The W84 rows in this file are the same object.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line remarks give the exposure, CCD, filter, exposure time and S/N. No magnitude is given for
+! line these rows (wide gri filter).
+! line A faint fixed source lies 1.3 arcsec north of the first position of August 27; a two-source
+! line fit moves the object by under 0.02 arcsec. The rms of that row is set to 0.15 arcsec.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|exp|logSNR|notes|remarks
+DSO0186|CCD|568|2017-08-16T08:10:58.6Z|328.198024|-11.372349|0.12|0.12|Gaia3|||||300|1.42||CFHT MegaPrime 2163814p ccd02; gri 300s; S/N 26.2
+DSO0186|CCD|568|2017-08-27T06:24:35.9Z|327.963918|-11.478705|0.15|0.15|Gaia3|||||300|1.22||CFHT MegaPrime 2165947p ccd02; gri 300s; S/N 16.6
+DSO0186|CCD|568|2017-08-27T07:16:11.2Z|327.963156|-11.479030|0.12|0.12|Gaia3|||||300|1.37||CFHT MegaPrime 2165960p ccd02; gri 300s; S/N 23.4

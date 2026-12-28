@@ -1,0 +1,12 @@
+nights 799
+periods tried 1500
+[(np.float64(323.83), np.float64(70.6)), (np.float64(971.5), np.float64(51.3)), (np.float64(107.94), np.float64(51.2)), (np.float64(162.06), np.float64(47.8)), (np.float64(648.79), np.float64(44.8)), (np.float64(215.77), np.float64(44.6)), (np.float64(540.35), np.float64(43.2)), (np.float64(1368.61), np.float64(43.1))]
+shuffled best [np.float64(31.4), np.float64(33.6), np.float64(29.4), np.float64(39.1), np.float64(31.9)]
+P/2 A nights within 2.5 d 20 of these dimmed >.15: 6 not dimmed (<.08): 14
+P/2 B nights within 2.5 d 32 of these dimmed >.15: 17 not dimmed (<.08): 15
+P/3 A nights within 2.5 d 40 of these dimmed >.15: 8 not dimmed (<.08): 30
+P/3 B nights within 2.5 d 48 of these dimmed >.15: 20 not dimmed (<.08): 26
+P/4 A nights within 2.5 d 44 of these dimmed >.15: 6 not dimmed (<.08): 38
+P/4 B nights within 2.5 d 52 of these dimmed >.15: 17 not dimmed (<.08): 35
+P A nights within 2.5 d 6 of these dimmed >.15: 6 not dimmed (<.08): 0
+P B nights within 2.5 d 17 of these dimmed >.15: 17 not dimmed (<.08): 0

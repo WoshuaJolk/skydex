@@ -57,17 +57,23 @@ utc = [r for r in corr if r["problem"].startswith("on UTC")]
 other = [r for r in corr if not r["problem"].startswith("on UTC")]
 kep = [r for r in utc if "Kepler files" in r["problem"]]
 said = [r for r in utc if "stated in the paper" in r["problem"]]
+mixed = [r for r in utc if "in part" in r["problem"]]
+unsettled = [r for r in utc if r["shift_s"] == ""]  # clock not shown for this planet or its paper: no corrected time is given
 print(f"default rows with a transit time: {len(rows)}, of these transiting planets: {len(tran)}")
 print(f"on UTC without the label saying so: {len(utc)} = {100*len(utc)/len(tran):.1f}% of the transiting planets, {100*len(utc)/len(rows):.1f}% of all rows")
 out["default_rows"], out["transiting"], out["on_utc"], out["on_utc_percent"] = len(rows), len(tran), len(utc), round(100 * len(utc) / len(tran), 1)
 
 # the size of each correction is the clock difference on that date
 for r in utc:
+    if r in mixed or r in unsettled:
+        continue
     assert abs(num(r["shift_s"]) - tdb_minus_utc(num(r["archive_T0"]))) < 0.2, r["planet"]
-s = [num(r["shift_s"]) for r in utc]
-print(f"  size of the correction: {min(s):.1f} to {max(s):.1f} s")
+s = [num(r["shift_s"]) for r in utc if r not in mixed and r not in unsettled]
+print(f"  size of the correction: {min(s):.1f} to {max(s):.1f} s; for {len(mixed)} planets on mixed clocks {min(num(r['shift_s']) for r in mixed):.0f} to {max(num(r['shift_s']) for r in mixed):.0f} s")
+print(f"  not settled: {len(unsettled)}")
+out["on_mixed_clocks"], out["not_settled"] = len(mixed), len(unsettled)
 out["correction_range_s"] = [min(s), max(s)]
-for name, group in (("Kepler files from before the 2013 repair", kep), ("paper says UTC, archive label does not", said), ("UTC likely, paper silent", [r for r in utc if r not in kep and r not in said])):
+for name, group in (("Kepler files from before the 2013 repair", kep), ("paper says UTC, archive label does not", said), ("paper says UTC, light curves on two clocks", mixed), ("UTC likely, paper silent", [r for r in utc if r not in kep and r not in said and r not in mixed])):
     ev = {}
     for r in group:
         ev[r["evidence"]] = ev.get(r["evidence"], 0) + 1
@@ -82,10 +88,10 @@ for r in kep:
 print("  largest Kepler sources:", sorted(src.items(), key=lambda a: -a[1])[:4])
 out["rowe_2014_rows_on_utc"] = src["Rowe et al. 2014"]
 out["rowe_2014_default_rows"] = sum(r["source"] == "Rowe et al. 2014" for r in rows)
-err = [(num(r["archive_T0_err_s"]), num(r["shift_s"])) for r in utc]
+err = [(num(r["archive_T0_err_s"]), num(r["shift_s"]) if r["shift_s"] else tdb_minus_utc(num(r["archive_T0"]))) for r in utc]
 big = sum(e == e and d > e for e, d in err)
 rowe_err = [num(r["archive_T0_err_s"]) for r in kep if r["source"] == "Rowe et al. 2014"]
-print(f"  clock error larger than the printed uncertainty: {big} of {len(utc)}; Rowe et al. 2014: {sum(e < 66.184 for e in rowe_err)} of {len(rowe_err)} (median printed uncertainty {np.nanmedian(rowe_err):.0f} s); papers that say UTC: {sum(num(r['archive_T0_err_s']) < num(r['shift_s']) for r in said)} of {len(said)}")
+print(f"  clock error larger than the printed uncertainty: {big} of {len(utc)}; Rowe et al. 2014: {sum(e < 66.184 for e in rowe_err)} of {len(rowe_err)} (median printed uncertainty {np.nanmedian(rowe_err):.0f} s); papers that say UTC, one clock or not tested: {sum(num(r['archive_T0_err_s']) < 65 for r in said)} of {len(said)}")
 out["clock_error_exceeds_printed_uncertainty"] = big
 out["rowe_median_printed_uncertainty_s"] = round(float(np.nanmedian(rowe_err)))
 

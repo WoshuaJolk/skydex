@@ -1,0 +1,23 @@
+speed solar radii/day [17.09 13.41] full width (h) [13.5 17.2]
+plates 4536 years 1890.2 to 1989.9
+eclipse   year  plates  gain  best_of_60_wrong_clocks  seen_minus_threestar_min  error_min  threestar_minus_steady_min  forecast_spread_min  seen_minus_steady_min  size
+   main 1906.4      25  46.4                      6.6                       -29         29                          98                   11                     69  0.96
+   main 1927.2      37 136.4                      4.5                       -29         14                          62                    9                     34  1.13
+   main 1938.4      34  17.8                      3.8                       -72         14                          74                    8                      2  1.96
+   main 1948.7      23  27.1                      3.7                       -58         36                          64                    8                      7  0.90
+   main 1987.7       8   5.6                      2.4                       -29        101                          25                    4                     -4  0.71
+ second 1906.2      37  88.9                      7.8                       -58         22                         -74                   11                   -132  0.88
+ second 1927.3      25  88.8                      7.9                       -43         14                         -73                    9                   -116  1.01
+ second 1939.5      75 257.6                      0.5                       -29         14                         -54                    8                    -83  1.01
+ second 1946.6      20  21.1                      4.5                       -58         36                         -60                   16                   -118  1.24
+ second 1975.3      24  73.7                      1.3                         0         14                         -44                    5                    -44  0.89
+good: [True, True, False, True, False, True, True, True, True, True]
+chi2 of 8 good values: three-star 24.0, steady clock 172.0
+1906 gap second-main, change against today: seen -201 +- 36 min, three-star -172
+1927 gap second-main, change against today: seen -150 +- 19 min, three-star -135
+1949 gap second-main, change against today: seen -125 +- 50 min, three-star -124
+steady clock with its own best period: chi2 104.1
+with a period correction of 1.33 s: chi2 3.5
+mean period etc [ 2.0998200e+01  4.5170000e-01  1.2080000e-01  1.9100000e-02
+  6.5840000e-01  5.5432341e+03  1.4500000e-01 -3.9980000e-01
+  2.5971470e+03  1.1707110e+02  2.5587580e+02 -2.0209200e+01]

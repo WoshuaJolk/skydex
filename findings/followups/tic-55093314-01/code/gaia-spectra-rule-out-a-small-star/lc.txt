@@ -1,0 +1,17 @@
+TIC 55093314: 4 dips, scatter 0.0109 per 200 s image; depth in this 1.5-pixel aperture 26.7 +- 1.2 ppt, length 2.20 h, mid time off the entry clock by -2.5 +- 1.5 min
+   dip 52: depth 25.4 +- 2.4, -3.8 +- 3.2 min
+   dip 53: depth 29.4 +- 2.4, -1.6 +- 2.7 min
+   dip 54: depth 26.9 +- 2.4, 2.7 +- 3.0 min
+   dip 55: depth 25.9 +- 2.3, -8.0 +- 3.1 min
+TIC 339908175: 4 dips, scatter 0.0176 per 200 s image; depth in this 1.5-pixel aperture 17.5 +- 1.8 ppt, length 2.62 h, mid time off the entry clock by -1.9 +- 3.8 min
+   dip 155: depth 15.8 +- 3.6, -3.5 +- 8.3 min
+   dip 156: depth 19.7 +- 3.6, 17.5 +- 6.5 min
+   dip 157: depth 19.6 +- 3.7, -2.2 +- 6.7 min
+   dip 158: depth 18.4 +- 3.8, -7.2 +- 7.0 min
+TIC 405406938: 6 dips, scatter 0.0094 per 200 s image; depth in this 1.5-pixel aperture 8.0 +- 0.9 ppt, length 2.05 h, mid time off the entry clock by -0.7 +- 3.6 min
+   dip -1: depth 9.5 +- 2.0, -10.7 +- 7.2 min
+   dip 0: depth 8.8 +- 2.1, 2.4 +- 8.0 min
+   dip 1: depth 8.8 +- 2.2, -3.4 +- 7.8 min
+   dip 2: depth 11.3 +- 2.0, 8.8 +- 6.0 min
+   dip 3: depth 6.2 +- 2.2, -1.5 +- 12.1 min
+   dip 4: depth 3.0 +- 2.0, -2.1 +- 22.5 min

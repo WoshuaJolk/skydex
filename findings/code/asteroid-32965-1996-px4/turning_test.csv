@@ -1,0 +1,21 @@
+data,windows_of_20_days,periods_tried,best_period_d,misfit,median_miss_of_the_season_left_out_mag
+all data,108,not turning,,787,
+all data,108,55 to 100 days,55,721,
+all data,108,100 to 200 days,149,770,
+all data,108,200 to 400 days,399,746,
+all data,108,400 to 800 days,648,554,
+all data,108,800 to 1600 days,1207,409,
+all data,108,1600 to 2500 days,1943,207,
+all data,108,2500 to 5000 days,4976,417,
+all data,108,5000 to 12000 days,7034,210,
+without 2012.6 to 2012.7,106,420 to 9000 days,1925,191,-0.27
+without 2015.0 to 2015.7,98,420 to 9000 days,1925,189,0.01
+without 2016.2 to 2017.0,99,420 to 9000 days,1925,181,0.09
+without 2017.6 to 2018.4,95,420 to 9000 days,1987,141,-0.27
+without 2019.0 to 2019.7,94,420 to 9000 days,1866,140,-0.28
+without 2020.5 to 2020.9,98,420 to 9000 days,6955,155,-0.19
+without 2021.6 to 2022.3,94,420 to 9000 days,1866,103,0.38
+without 2022.9 to 2023.5,96,420 to 9000 days,6955,186,0.11
+without 2024.5 to 2024.9,100,420 to 9000 days,1925,190,-0.1
+without 2025.7 to 2026.2,96,420 to 9000 days,1987,117,0.29
+without 2026.9 to 2026.9,106,420 to 9000 days,1925,201,0.13

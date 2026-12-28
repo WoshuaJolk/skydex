@@ -1,0 +1,28 @@
+Einstein 0.001619 deg/yr; error from e 0.000008, from masses 2%: 0.000022
+  tides and spin for k2 = 0.002, 0.010, spin 0.8: 0.000071 deg/yr = 4.4% of Einstein
+  tides and spin for k2 = 0.004, 0.010, spin 0.8: 0.000112 deg/yr = 6.9% of Einstein
+  tides and spin for k2 = 0.004, 0.010, spin 1.0: 0.000128 deg/yr = 7.9% of Einstein
+  tides and spin for k2 = 0.008, 0.012, spin 1.0: 0.000230 deg/yr = 14.2% of Einstein
+_raw       aperture 1.6 turn 0.001512+-0.000044 deg/yr chi2 421.7 of 11 -> over Einstein 0.934+-0.027
+_raw       aperture 2.6 turn 0.001465+-0.000046 deg/yr chi2 367.7 of 11 -> over Einstein 0.905+-0.028
+corrected  aperture 1.6 turn 0.001728+-0.000044 deg/yr chi2 18.5 of 11 -> over Einstein 1.067+-0.027
+corrected  aperture 2.6 turn 0.001648+-0.000046 deg/yr chi2 24.4 of 11 -> over Einstein 1.018+-0.028
+  eccentricity 0.5402: turn 0.001663 over Einstein 1.032
+  eccentricity 0.5468: turn 0.001633 over Einstein 1.003
+  without S32 main: 1.032+-0.031
+  without S33 main: 1.022+-0.032
+  without S87 main: 1.021+-0.028
+  without S98 main: 1.024+-0.028
+  without S107 main: 1.011+-0.029
+  without S109 main: 0.997+-0.029
+  without S110 main: 1.020+-0.028
+  without S6 second: 0.998+-0.034
+  without S32 second: 1.013+-0.030
+  without S33 second: 1.033+-0.030
+  without S98 second: 1.012+-0.029
+  without S98 second: 1.020+-0.029
+  without S107 second: 1.028+-0.029
+  without S108 second: 1.009+-0.030
+  without S110 second: 1.023+-0.029
+  without sector 6:  [np.float64(0.998), np.float64(0.034)]  only from sector 98 on back to 6 (no 32,33): [np.float64(1.275), np.float64(0.076)]
+no turn: chi2 1409 of 12

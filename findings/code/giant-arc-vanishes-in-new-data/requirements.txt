@@ -5,3 +5,5 @@ fitsio==1.4.2
 healpy==1.20.1
 pillow==13.0.0
 astropy==8.0.3
+numba==0.68.1
+requests==2.34.2

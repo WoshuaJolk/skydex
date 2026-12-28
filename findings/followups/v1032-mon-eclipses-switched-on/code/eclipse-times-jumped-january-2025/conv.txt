@@ -1,0 +1,7 @@
+0.005 0.216s max shift main 0.00 min, second 0.00; after a straight line 0.000 0.000; differential 0.000; tilt 0.0000
+0.01 0.109s max shift main 0.00 min, second 0.00; after a straight line 0.000 0.000; differential 0.000; tilt 0.0000
+0.02 0.055s max shift main 0.00 min, second 0.00; after a straight line 0.000 0.000; differential 0.001; tilt 0.0000
+0.03 0.037s max shift main 0.02 min, second 0.01; after a straight line 0.000 0.000; differential 0.007; tilt 0.0000
+0.05 0.023s max shift main 0.36 min, second 0.21; after a straight line 0.001 0.002; differential 0.145; tilt 0.0008
+0.06 0.020s max shift main 1.06 min, second 0.63; after a straight line 0.003 0.007; differential 0.429; tilt 0.0025
+0.08 0.015s max shift main 5.79 min, second 3.45; after a straight line 0.023 0.033; differential 2.370; tilt 0.0136

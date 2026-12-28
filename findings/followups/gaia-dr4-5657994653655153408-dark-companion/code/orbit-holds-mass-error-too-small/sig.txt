@@ -1,0 +1,18 @@
+5657994653655153408 true (6.441943556709342, np.float64(21.0), np.float64(6.604473431054231))
+  half 0 16.5 at + -0.5 - -5.5 0 -3.2
+  half 1 61.0 at + -3.6 - -15.0 0 -7.1
+  phase curve -0.62..-0.34 n=17 v=-44 +- 9 peak -43 gain 24.3
+  phase curve -0.34..-0.25 n=17 v=-45 +- 10 peak -42 gain 29.5
+  phase curve -0.25..0.42 n=17 v=2 +- 19 peak -1 gain 14.6
+  phase curve 0.42..0.78 n=16 v=-27 +- 24 peak -29 gain 46.6
+  phase curve 0.78..1.19 n=16 v=125 +- 33 peak 136 gain 0.6
+6338423851089642752 true (-0.11064190356428238, np.float64(-7.0), np.float64(0.5964209852969589))
+  half 0 -5.0 at + -2.1 - -0.5 0 -0.1
+  half 1 -7.5 at + -3.7 - -0.2 0 -0.6
+  phase curve -1.50..-0.50 n=5 v=23 +- 13 peak 24 gain 41.7
+  phase curve -0.09..0.29 n=5 v=3 +- 8 peak 3 gain 51.4
+  phase curve 0.30..0.39 n=5 v=-6 +- 12 peak -7 gain 32.4
+  phase curve 0.42..0.46 n=4 v=16 +- 10 peak 15 gain 27.4
+  phase curve 0.46..0.47 n=4 v=9 +- 21 peak 18 gain 10.7
+5657994653655153408 540 share with D>=6.4: 0.030; D>=0: 0.207
+6338423851089642752 540 share with D>=6.4: 0.007; D>=0: 0.485

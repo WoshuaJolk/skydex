@@ -1,0 +1,109 @@
+planet,source,entry_said,now,shift_s,refit_offset_s,refit_err_s,refit_quarters,log10_odds,why,table_offset_s,table_err_s,table_log10_odds,share_of_T0_on_utc,share_on_tdb,share_untested,shift_low_s,shift_high_s
+Kepler-44 b,Bonomo et al. 2015,inferred from its light curve (2 to 3 sigma),"UTC, confirmed",66.2,61.8,6.8,4 5 6 7,17.68,refit of the same Kepler quarters: 62 ± 7 s,,,,,,,,
+KOI-94 c,Weiss et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,182.7,49.1,1 4 5 8 9 12,1.79,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s)",,,,,,,,
+KOI-94 e,Weiss et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,231.6,52.6,1 4 5 8 9 12,2.06,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s); this T0 is also about 166 s off for another reason",,,,,,,,
+KOI-94 b,Weiss et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,-303.3,102.6,1 4 5 8 9 12,-0.92,"same light curve and paper as KOI-94 d, which is confirmed (76 ± 13 s)",,,,,,,,
+Kepler-39 b,Bonomo et al. 2015,inferred from its light curve (2 to 3 sigma),"UTC, confirmed",66.2,61.8,11.4,12 13 14,6.32,refit of the same Kepler quarters: 62 ± 11 s,,,,,,,,
+Kepler-4 b,Borucki et al. 2010,inferred from the date of the paper,open,,29.9,56.7,0 1,-0.03,date of the paper only; refit of the same quarters: 30 ± 57 s,,,,,,,,
+Kepler-9 d,Torres et al. 2011,inferred from the date of the paper,open,,-158.3,143.6,1 2 3,-0.27,date of the paper only; refit of the same quarters: -158 ± 144 s,,,,,,,,
+Kepler-40 b,Santerne et al. 2011,inferred from the date of the paper,open,,66.7,61.8,1,0.25,date of the paper only; refit of the same quarters: 67 ± 62 s,,,,,,,,
+Kepler-42 b,Muirhead et al. 2012,inferred from the date of the paper,open,,59.3,26.4,1 2 3,1.08,date of the paper only; refit of the same quarters: 59 ± 26 s,,,,,,,,
+Kepler-42 d,Muirhead et al. 2012,inferred from the date of the paper,open,,521.0,53.3,1 2 3,4.94,date of the paper only; refit of the same quarters: 521 ± 53 s,,,,,,,,
+Kepler-42 c,Muirhead et al. 2012,inferred from the date of the paper,open,,58.8,16.8,1 2 3,2.62,date of the paper only; refit of the same quarters: 59 ± 17 s,,,,,,,,
+Kepler-27 c,Steffen et al. 2012,inferred from the date of the paper,"UTC, confirmed",66.2,,,,,"line through the printed transit times of its paper, whose table is on UTC (67.4 ± 12.9 s, 9 candidates)",67.45,12.89,5.95,,,,,
+Kepler-27 b,Steffen et al. 2012,inferred from the date of the paper,"UTC, confirmed",66.2,,,,,"line through the printed transit times of its paper, whose table is on UTC (67.4 ± 12.9 s, 9 candidates)",67.45,12.89,5.95,,,,,
+Kepler-31 d,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-31 c,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-32 f,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-32 d,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-31 b,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-32 c,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-32 e,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-32 b,Fabrycky et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,19.19,33.95,-0.35,,,,,
+Kepler-33 f,Lissauer et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-33 c,Lissauer et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-33 b,Lissauer et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-33 e,Lissauer et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-33 d,Lissauer et al. 2012,inferred from the date of the paper,open,,,,,,date of the paper only,,,,,,,,
+Kepler-30 b,Sanchis-Ojeda et al. 2012,measured for its paper as a set,open,,,,,,"17 printed transit times: 30 ± 26, 71 ± 26 or 19 ± 23 s early, depending on the comparison",19.19,33.95,-0.35,,,,,
+Kepler-30 d,Sanchis-Ojeda et al. 2012,measured for its paper as a set,open,,,,,,"17 printed transit times: 30 ± 26, 71 ± 26 or 19 ± 23 s early, depending on the comparison",19.19,33.95,-0.35,,,,,
+Kepler-53 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-59 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-52 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-55 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-58 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-55 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-54 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-59 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-53 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-54 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-58 b,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-52 c,Steffen et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,,,,,"T0 and period equal the Q1-Q6 KOI table (old clock, 65.9 ± 0.8 s)",,,,,,,,
+Kepler-65 d,Chaplin et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,143.7,42.0,3 4 5 6 7 8 9 10 11,1.8,"same light curve as Kepler-65 c, which is confirmed",,,,,,,,
+Kepler-65 c,Chaplin et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,63.5,9.9,3 4 5 6 7 8 9 10 11,8.94,refit of the same Kepler quarters: 64 ± 10 s,,,,,,,,
+Kepler-50 c,Chaplin et al. 2013,inferred from the date of the paper,open,,297.2,113.1,1 2 3 4 5 6 7 8 9 10 11,0.59,date of the paper only; refit of the same quarters: 297 ± 113 s,,,,,,,,
+Kepler-65 b,Chaplin et al. 2013,inferred from the date of the paper,"UTC, confirmed",66.2,10.8,37.8,3 4 5 6 7 8 9 10 11,-0.45,"same light curve as Kepler-65 c, which is confirmed",,,,,,,,
+Kepler-50 b,Chaplin et al. 2013,inferred from the date of the paper,open,,-110.0,262.5,1 2 3 4 5 6 7 8 9 10 11,-0.06,date of the paper only; refit of the same quarters: -110 ± 262 s,,,,,,,,
+Kepler-69 c,Barclay et al. 2013,inferred from the date of the paper,open,,-245.4,609.8,1 2 3 4 5 6 7 8 9 10 11 12,-0.02,date of the paper only; refit of the same quarters: -245 ± 610 s,,,,,,,,
+Kepler-69 b,Barclay et al. 2013,inferred from the date of the paper,open,,73.2,53.5,1 2 3 4 5 6 7 8 9 10 11 12,0.4,date of the paper only; refit of the same quarters: 73 ± 54 s,,,,,,,,
+Kepler-62 f,Borucki et al. 2013,inferred from the date of the paper,open,,179.7,376.3,1 2 3 4 5 6 7 8 9 10 11 12,0.03,date of the paper only; refit of the same quarters: 180 ± 376 s,,,,,,,,
+Kepler-62 b,Borucki et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,57.3,45.5,1 2 3 4 5 6 7 8 9 10 11 12,0.34,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)",,,,,,,,
+Kepler-62 e,Borucki et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,164.5,127.8,1 2 3 4 5 6 7 8 9 10 11 12,0.23,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)",,,,,,,,
+Kepler-62 d,Borucki et al. 2013,inferred from the date of the paper,"UTC, copied",66.2,83.2,36.9,1 2 3 4 5 6 7 8 9 10 11 12,1.06,"T0 and period equal the Q1-Q8 KOI table (old clock, 66.2 ± 0.7 s)",,,,,,,,
+Kepler-62 c,Borucki et al. 2013,inferred from the date of the paper,open,,858.4,355.3,1 2 3 4 5 6 7 8 9 10 11 12,0.19,date of the paper only; refit of the same quarters: 858 ± 355 s,,,,,,,,
+Kepler-61 b,Ballard et al. 2013,inferred from the date of the paper,open,,16.7,101.3,1 2 3 4 5 6 7 8 9 10 11,-0.05,date of the paper only; refit of the same quarters: 17 ± 101 s,,,,,,,,
+HAT-P-54 b,Bakos et al. 2015,stated in the paper,open,,,,,,paper says UTC; 99% of the weight of T0 could not be tested,,,,0.008,0.0,0.992,0.6,67.2
+HATS-5 b,Zhou et al. 2014,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,-0.004,0.0,1.003,0.0,67.1
+HATS-33 b,de Val-Borro et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,1.0,0.0,0.0,67.2,67.2
+HATS-30 b,Espinoza et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,0.999,0.0,0.0,67.2,67.2
+HATS-25 b,Espinoza et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,1.0,0.0,0.0,67.0,67.0
+HATS-26 b,Espinoza et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,0.999,0.0,0.0,67.2,67.2
+HATS-27 b,Espinoza et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,0.959,0.0,0.041,64.6,67.2
+HATS-28 b,Espinoza et al. 2016,stated in the paper,mixed clocks,20.7,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.302,0.698,0.0,20.7,20.7
+HATS-29 b,Espinoza et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,1.001,0.0,0.0,67.3,67.2
+HATS-31 b,de Val-Borro et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,0.874,0.0,0.126,58.7,67.2
+HATS-32 b,de Val-Borro et al. 2016,stated in the paper,open,,,,,,paper says UTC; 57% of the weight of T0 could not be tested,,,,0.431,0.0,0.57,28.5,66.8
+HATS-35 b,de Val-Borro et al. 2016,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,1.0,0.0,0.0,69.0,67.2
+HATS-22 b,Bento et al. 2017,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,1.002,0.0,0.0,67.4,67.2
+HATS-23 b,Bento et al. 2017,stated in the paper,mixed clocks,19.4,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.283,0.718,0.0,19.4,19.4
+HAT-P-44 b,Hartman et al. 2014,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,0.0,0.0,1.0,0.0,66.2
+HAT-P-45 b,Hartman et al. 2014,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,0.0,0.0,1.0,0.0,66.2
+HAT-P-46 b,Hartman et al. 2014,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,0.0,0.0,1.0,0.0,66.2
+HATS-4 b,Jordan et al. 2014,stated in the paper,open,,,,,,paper says UTC; 46% of the weight of T0 could not be tested,,,,0.534,0.0,0.465,35.5,66.2
+HATS-6 b,Hartman et al. 2015,stated in the paper,already TDB,6.4,,,,,light curve times match exposure logs on TDB although the paper says UTC,,,,0.032,0.844,0.124,2.3,10.6
+HATS-10 b,Brahm et al. 2015,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,-0.002,0.0,1.0,0.0,67.0
+HATS-8 b,Bayliss et al. 2015,stated in the paper,open,,,,,,paper says UTC; 81% of the weight of T0 could not be tested,,,,0.187,0.0,0.814,12.6,67.2
+HATS-17 b,Brahm et al. 2016,stated in the paper,open,,,,,,paper says UTC; 56% of the weight of T0 could not be tested,,,,0.432,0.0,0.565,29.4,67.2
+HAT-P-66 b,Hartman et al. 2016,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,-0.001,0.0,1.001,0.0,67.7
+HATS-15 b,Ciceri et al. 2016,stated in the paper,open,,,,,,paper says UTC; 97% of the weight of T0 could not be tested,,,,0.032,0.0,0.969,2.1,67.1
+HATS-16 b,Ciceri et al. 2016,stated in the paper,open,,,,,,paper says UTC; 71% of the weight of T0 could not be tested,,,,0.287,0.0,0.713,19.3,67.2
+HATS-50 b,Henning et al. 2018,stated in the paper,"UTC, confirmed",67.2,,,,,light curve times match exposure logs on UTC; T0 refitted from them,,,,0.9,0.0,0.099,60.3,66.9
+HATS-51 b,Henning et al. 2018,stated in the paper,mixed clocks,39.0,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.579,0.42,0.0,39.0,39.0
+HATS-52 b,Henning et al. 2018,stated in the paper,mixed clocks,61.0,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.899,0.081,0.019,60.3,61.6
+HATS-53 b,Henning et al. 2018,stated in the paper,mixed clocks,55.7,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.807,0.171,0.021,55.0,56.4
+HATS-39 b,Bento et al. 2018,stated in the paper,open,,,,,,paper says UTC; 30% of the weight of T0 could not be tested,,,,0.047,0.648,0.304,3.5,24.2
+HATS-40 b,Bento et al. 2018,stated in the paper,mixed clocks,23.4,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.327,0.636,0.037,22.2,24.7
+HATS-41 b,Bento et al. 2018,stated in the paper,open,,,,,,paper says UTC; 50% of the weight of T0 could not be tested,,,,0.313,0.184,0.503,20.9,54.7
+HATS-42 b,Bento et al. 2018,stated in the paper,open,,,,,,paper says UTC; 58% of the weight of T0 could not be tested,,,,0.419,0.0,0.581,27.8,67.2
+HATS-70 b,Zhou et al. 2019,stated in the paper,open,,,,,,paper says UTC; 70% of the weight of T0 could not be tested,,,,0.157,0.138,0.705,10.6,58.2
+HATS-60 b,Hartman et al. 2019,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,-0.007,0.0,1.006,0.0,69.1
+HATS-61 b,Hartman et al. 2019,stated in the paper,open,,,,,,paper says UTC; 65% of the weight of T0 could not be tested,,,,0.307,0.045,0.648,20.7,65.3
+HATS-62 b,Hartman et al. 2019,stated in the paper,open,,,,,,paper says UTC; 67% of the weight of T0 could not be tested,,,,0.329,0.0,0.67,13.1,66.2
+HATS-63 b,Hartman et al. 2019,stated in the paper,open,,,,,,paper says UTC; 77% of the weight of T0 could not be tested,,,,0.236,0.0,0.766,15.8,68.2
+HATS-64 b,Hartman et al. 2019,stated in the paper,already TDB,3.2,,,,,light curve times match exposure logs on TDB although the paper says UTC,,,,-0.003,0.938,0.066,1.0,5.5
+HATS-65 b,Hartman et al. 2019,stated in the paper,mixed clocks,20.4,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.211,0.638,0.151,15.1,25.6
+HATS-66 b,Hartman et al. 2019,stated in the paper,already TDB,3.6,,,,,light curve times match exposure logs on TDB although the paper says UTC,,,,0.038,0.962,0.0,3.6,3.6
+HATS-67 b,Hartman et al. 2019,stated in the paper,open,,,,,,paper says UTC; 85% of the weight of T0 could not be tested,,,,0.151,0.0,0.848,10.3,69.0
+HATS-68 b,Hartman et al. 2019,stated in the paper,mixed clocks,24.5,,,,,"some light curves on UTC, others on TDB; shift from their share in the fit",,,,0.283,0.579,0.139,19.7,29.3
+HATS-69 b,Hartman et al. 2019,stated in the paper,already TDB,1.1,,,,,light curve times match exposure logs on TDB although the paper says UTC,,,,0.002,0.997,0.0,1.1,1.1
+HATS-55 b,Espinoza et al. 2019,stated in the paper,open,,,,,,paper says UTC; 37% of the weight of T0 could not be tested,,,,0.084,0.544,0.372,6.5,31.5
+HATS-56 b,Espinoza et al. 2019,stated in the paper,open,,,,,,paper says UTC; 35% of the weight of T0 could not be tested,,,,0.119,0.531,0.349,9.0,33.2
+HATS-57 b,Espinoza et al. 2019,stated in the paper,open,,,,,,paper says UTC; 76% of the weight of T0 could not be tested,,,,0.241,0.0,0.76,16.2,68.8
+HATS-58 A b,Espinoza et al. 2019,stated in the paper,open,,,,,,paper says UTC; 24% of the weight of T0 could not be tested,,,,0.241,0.521,0.238,16.8,33.2
+HATS-37 A b,Jordán et al. 2020,stated in the paper,open,,,,,,paper says UTC; 33% of the weight of T0 could not be tested,,,,0.0,0.67,0.332,0.2,24.2
+HATS-38 b,Jordán et al. 2020,stated in the paper,open,,,,,,paper says UTC; 53% of the weight of T0 could not be tested,,,,0.0,0.47,0.531,0.8,37.2
+HAT-P-68 b,Lindor et al. 2021,stated in the paper,open,,,,,,paper says UTC; 100% of the weight of T0 could not be tested,,,,0.0,0.0,1.0,0.0,67.2
+KELT-14 b,Turner et al. 2016,inferred,open,,,,,,paper names no time standard; timing does not decide,,,,,,,,
+HAT-P-12 b,Hartman et al. 2009,inferred,open,,,,,,paper names no time standard; timing does not decide,,,,,,,,
+Kepler-66 b,Meibom et al. 2013,inferred from the date of the paper,open,,71.5,135.9,1 2 3 4 5 6 7 8 9 10 11 12,0.06,date of the paper only; refit of the same quarters: 72 ± 136 s,,,,,,,,
+Kepler-67 b,Meibom et al. 2013,inferred from the date of the paper,open,,-37.5,120.5,5 6 7 8 9 10 11 12,-0.14,date of the paper only; refit of the same quarters: -38 ± 120 s,,,,,,,,

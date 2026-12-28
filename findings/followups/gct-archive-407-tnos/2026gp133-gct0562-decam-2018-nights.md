@@ -3,7 +3,7 @@ parent: gct-archive-407-tnos
 id: 2026gp133-gct0562-decam-2018-nights
 title: DECam rows of 2026 GP133 = GCT0562 on 4 nights of June 2018
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)
+author: Frank Liao (@AMongolNamedFrank)
 date: '2026-12-23'
 summary: 26 single-exposure DECam positions of GCT0562 = 2026 GP133 on 2018-06-12 to 06-15, sent to the MPC on 2026-12-18; Cerati and Rubin reported the object first.
 evidence:

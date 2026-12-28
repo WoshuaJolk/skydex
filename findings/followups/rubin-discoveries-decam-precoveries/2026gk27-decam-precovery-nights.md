@@ -3,7 +3,7 @@ parent: rubin-discoveries-decam-precoveries
 id: 2026gk27-decam-precovery-nights
 title: 'DECam precovery nights of 2026 GK27: 19 single exposures on 4 nights'
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)
+author: Frank Liao (@AMongolNamedFrank)
 date: '2026-12-23'
 summary: 19 independent DECam positions of 2026 GK27 on 4 nights (2018), found by our own mover search; a joint fit with the parent rows has max rms 0.1 arcsec and a 106.3 au. Sent to the MPC on 2026-12-18.
 evidence:

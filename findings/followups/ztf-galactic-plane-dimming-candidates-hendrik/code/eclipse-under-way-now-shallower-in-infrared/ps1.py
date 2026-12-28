@@ -1,0 +1,6 @@
+"""Pan-STARRS single images, corrected with neighbours on the same image"""
+import pandas as pd,numpy as np
+p=pd.read_csv('psn.csv');p=p[(p.psfFlux>0)&(p.psfQfPerfect>.9)].copy();p['f']=p.filterID.map({1:'g',2:'r',3:'i',4:'z',5:'y'});p['mag']=-2.5*np.log10(p.psfFlux)+8.9;p['r']=np.hypot((p.ra-298.25607)*np.cos(np.radians(26.02)),p.dec-26.0203)*3600;star=p.loc[p.r.idxmin(),'objID'];
+med=p.groupby(['objID','f']).mag.agg(['median','size',lambda v:1.48*np.median(abs(v-v.median()))]);med.columns=['med','n','sd'];p=p.join(med,on=['objID','f']);p['d']=p.mag-p.med;p['e']=(p.obsTime*2000).round()
+c=p[(p.objID!=star)&(p.n>=5)&(p.sd<.04)];z=c.groupby(['f','e']).d.agg(['median','size','std'])
+s=p[p.objID==star].join(z.rename(columns={'median':'zp','size':'k','std':'ksd'}),on=['f','e']);s['fade']=s.d-s.zp.fillna(0);s['err']=np.hypot(1.0857*s.psfFluxErr/s.psfFlux,.01);s=s.sort_values('obsTime');s['fade']-=s.f.map(s[abs(((s.obsTime-59441.5)/492.3+.5)%1-.5)*492.3>30].groupby('f').fade.median());s[['f','obsTime','mag','fade','err','k','ksd','zp']].round(3).to_csv('ps1_clean.csv',index=False);s['day']=(((s.obsTime-59441.5)/492.3+.5)%1-.5)*492.3;print(len(s),s[(s.day.abs()<32)|(s.fade.abs()>.05)][['f','obsTime','day','mag','fade','err','k','ksd','zp']].round(3).to_string())

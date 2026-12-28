@@ -1,0 +1,24 @@
+all                          edge distance in 2021.0 4.49 +- 0.10 rate 0.324 +- 0.008 deg/yr depth scale 0.997 n 691
+fixed tilt worse by 1793 in chi2 (scaled)
+bending: 0.0047 +- 0.0020 deg/yr^2, better by 4.8
+main eclipses                edge distance in 2021.0 4.39 +- 0.16 rate 0.330 +- 0.012 deg/yr depth scale 0.979 n 325
+second eclipses              edge distance in 2021.0 4.51 +- 0.32 rate 0.316 +- 0.023 deg/yr depth scale 1.003 n 349
+2016-2020                    edge distance in 2021.0 4.43 +- 0.11 rate 0.280 +- 0.017 deg/yr depth scale 1.005 n 243
+2020-2026                    edge distance in 2021.0 4.28 +- 0.18 rate 0.343 +- 0.019 deg/yr depth scale 0.970 n 448
+V band                       edge distance in 2021.0 4.37 +- 0.23 rate 0.252 +- 0.039 deg/yr depth scale 1.012 n 112
+g band                       edge distance in 2021.0 4.47 +- 0.13 rate 0.336 +- 0.011 deg/yr depth scale 0.999 n 579
+bC                           edge distance in 2021.0 4.70 +- 0.30 rate 0.335 +- 0.021 deg/yr depth scale 1.035 n 78
+bG                           edge distance in 2021.0 4.25 +- 0.22 rate 0.339 +- 0.022 deg/yr depth scale 0.965 n 176
+bk                           edge distance in 2021.0 4.32 +- 0.31 rate 0.342 +- 0.027 deg/yr depth scale 0.971 n 148
+bo                           edge distance in 2021.0 4.82 +- 0.51 rate 0.293 +- 0.056 deg/yr depth scale 1.041 n 63
+bs                           edge distance in 2021.0 4.13 +- 0.35 rate 0.366 +- 0.034 deg/yr depth scale 0.972 n 114
+300 shuffles of the years: rate -0.008 +- 0.126, largest 0.644
+edge-on in 2007.1
+main below 0.1 mag from 2036.2 gone from 2047.8
+second below 0.1 mag from 2039.5 gone from 2055.6
+model depth, visible mag, main/second: {2016: (0.58, 0.44), 2021: (0.43, 0.36), 2027: (0.27, 0.26), 2030: (0.21, 0.22)}
+raw, within 21 min of the middle, 2015.0-2018.0 main 0.543 +- 0.011 mag (n 9) second 0.398 +- 0.008 mag (n 6)
+raw, within 21 min of the middle, 2018.0-2020.6 main 0.483 +- 0.007 mag (n 9) second 0.393 +- 0.011 mag (n 8)
+raw, within 21 min of the middle, 2020.6-2022.6 main 0.403 +- 0.009 mag (n 5) second 0.334 +- 0.008 mag (n 6)
+raw, within 21 min of the middle, 2022.6-2024.6 main 0.347 +- 0.019 mag (n 4) second 0.333 +- 0.005 mag (n 10)
+raw, within 21 min of the middle, 2024.6-2027.0 main 0.302 +- 0.007 mag (n 15) second 0.278 +- 0.004 mag (n 18)

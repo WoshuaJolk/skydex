@@ -1,0 +1,8 @@
+id,ra_deg,dec_deg,period_min,other_trial_cpd,note
+05199176,268.08478397,-29.7907542,8.145307154,,The r peak is at 488.7198 s. Host unresolved.
+50727416,268.71325395,-30.32611166,8.886197005833333,,Daily aliases. The r maximum is at 466.23 s.
+23611913,268.92260564,-28.93817362,54.80377135,,Asymmetric. A source 0.73 arcsec away shares the frequency.
+6255511,268.37503984,-28.0256976,30.45105138,,Low amplitude. Reddening affects interpretation.
+19544033,269.21195671,-28.84902162,47.93672352494707,1.47532,Fast component. A slow signal is also present.
+8668095,267.98754532,-28.21841259,88.85285412027345,17.85391,Competing peaks in later data.
+47081944,269.13350327,-30.14105589,96.31404800586445,19.52101,Possible leakage from a neighbour at the second frequency.

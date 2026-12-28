@@ -1,0 +1,29 @@
+1. TIC 265143271: 18 times, 15 degrees of freedom
+   constant period: chi2 1768.2, period 1.5786426 d; next cycle count 3846010; next with half cycles 965658
+   Gaia's position orbit and masses, nothing tuned: chi2 44.6, period 1.5786420 d; next cycle count 3887882; next with half cycles 983542
+   Gaia's velocity orbit and masses, nothing tuned: chi2 965.7, period 1.5786416 d; next cycle count 3850314; next with half cycles 939549
+   size of the effect, 1 = Gaia's prediction: 1.058 +- 0.025
+   orbit and masses free inside Gaia's errors: chi2 30.8 (probability 0.009)
+2. Joint fit of the times, Gaia's velocities and Gaia's position orbit
+   chi2 55.2 for 44 degrees of freedom, 37 of 38 velocities used
+   inner orbit, d: 8.8791 +- 0.0004
+   speed of the bright star on it, km/s: 47.1785 +- 0.8118
+   wide orbit, d: 781.6169 +- 1.1277
+   its eccentricity: 0.4165 +- 0.0205
+   radius of the eclipsing pair's wide orbit, light-minutes: 13.2414 +- 0.4248
+   masses (Sun = 1): bright pair 2.90 +- 0.22, unseen star at least 0.90 +- 0.04, eclipsing pair 2.30 +- 0.18
+   eclipsing pair's own period 1.5786419 d; its eclipses move by 25.5 min in all, 20.7 min between the earliest and the latest of the 18 times
+3. Other causes
+   deep and shallow eclipses move together: correlation 0.993
+   steady change of the period (parabola): chi2 1401
+   slowly turning orbit (deep and shallow in opposite directions), best of all periods 100 to 6000 d: chi2 1378
+   correlation of the shift with the eclipse depth: -0.52
+   4000 random orbits with free size: lowest chi2 50
+4. Comparison binaries, same sectors and code (0.15 min added to each error)
+   J1913-7645: 18 times in 9 sectors, scatter 2.32 min, largest 4.3 min, chi2 of a constant period 1778 for 15 dof; on Gaia's own 1856 d orbit, inside its errors: 12 for 14 dof
+   J1915-7623: 18 times in 9 sectors, scatter 0.60 min, largest 1.2 min, chi2 of a constant period 206 for 15 dof; on Gaia's own 134 d orbit, inside its errors: 46 for 14 dof
+   J1918-7932: 18 times in 9 sectors, scatter 0.31 min, largest 0.8 min, chi2 of a constant period 10 for 15 dof
+   J1919-8158: 9 times in 9 sectors, scatter 0.26 min, largest 0.5 min, chi2 of a constant period 2 for 6 dof
+   J2008-8411: 16 times in 8 sectors, scatter 3.14 min, largest 6.3 min, chi2 of a constant period 2333 for 13 dof
+   J2040-7925: 14 times in 7 sectors, scatter 6.24 min, largest 11.5 min, chi2 of a constant period 10672 for 11 dof; on Gaia's own 156 d orbit, inside its errors: 17 for 10 dof
+   J2110-8225: 14 times in 7 sectors, scatter 0.03 min, largest 0.1 min, chi2 of a constant period 0 for 11 dof

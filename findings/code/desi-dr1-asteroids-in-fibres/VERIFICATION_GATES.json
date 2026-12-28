@@ -1,0 +1,88 @@
+{
+  "gate1_astrometry_and_spillover": {
+    "passed": true,
+    "horizons_audited_n": 22,
+    "horizons_median_diff_arcsec": 0.0146200156043652,
+    "horizons_max_diff_arcsec": 0.0915360887843492,
+    "multi_asteroid_same_exp_fibre": 0,
+    "same_asteroid_multi_exp_spillover": 46
+  },
+  "gate2_physical_flux_and_impact_falloff": {
+    "passed": true,
+    "log_flux_pearson_r": 0.8957817821178874,
+    "log_flux_pearson_p": 1.0275440391272254e-84,
+    "spearman_rho": 0.8323591612143678,
+    "median_measured_over_predicted_flux": 0.9664573148207126,
+    "det_rate_miss_le_0p65": 0.7079207920792079,
+    "det_rate_miss_gt_0p90": 0.42105263157894735,
+    "det_rate_bright_V20p5_inner": 0.7848101265822784
+  },
+  "gate3_control_calibration": {
+    "passed": true,
+    "full_rule": {
+      "real": "254/458 (55.5%)",
+      "shifted_sky": "13/308 (3.28%)",
+      "non_ast_exp": "30/639 (4.06%)",
+      "same_exp_std": "71/4974 (1.42%)"
+    },
+    "gold_rule_Stot_gt_6_all_arms_gt_1p5": {
+      "real": "219/458 (47.8%)",
+      "shifted_sky": "5/308 (1.62%)",
+      "non_ast_exp": "21/639 (3.29%)",
+      "same_exp_std": "31/4974 (0.62%)"
+    }
+  },
+  "gate4_solar_fraunhofer_stacks": {
+    "passed": true,
+    "full_tgt_stack": {
+      "n_used": 236,
+      "depth_0": 0.8773790134921627,
+      "best_v": 20.0,
+      "scatter": 0.09155478479199282,
+      "snr": 9.583103881304698
+    },
+    "weak_only_Stot_lt_15": {
+      "n_used": 114,
+      "depth_0": 0.6525130154556299,
+      "best_v": 20.0,
+      "scatter": 0.09959705201269617,
+      "snr": 6.551529410453339
+    },
+    "sky_fibre_stack": {
+      "n_used": 9,
+      "depth_0": 0.302327916301851,
+      "best_v": 720.0,
+      "scatter": 0.31010348934282644,
+      "snr": 0.9749258769791547
+    },
+    "control_non_ast_stack": {
+      "n_used": 100,
+      "depth_0": -0.027427766217734927,
+      "best_v": 1820.0,
+      "scatter": 0.026268677697978356,
+      "snr": -1.0441243572700187
+    }
+  },
+  "gate5_solar_color_locus": {
+    "passed": true,
+    "n_bright_gt10s": 89,
+    "calspec_sun_B_over_R": 1.2220783795863113,
+    "measured_median_B_over_R": 1.1625596551753963,
+    "calspec_sun_Z_over_R": 0.6675129358562211,
+    "measured_median_Z_over_R": 0.6640736002919677
+  },
+  "gate6_misclassification_proof": {
+    "passed": true,
+    "high_share_zwarn0_audited": 116,
+    "total_flagged_wrong": 9,
+    "confirmed_wrong_by_other_desi_tile": 0,
+    "confirmed_wrong_extended_morph_as_star": 4
+  },
+  "gate7_sky_fibre_asteroids": {
+    "passed": true,
+    "sky_real_detected": 13,
+    "sky_real_measured": 29,
+    "sky_solar_stack_depth_0": 0.302327916301851,
+    "sky_solar_stack_snr": 0.9749258769791547
+  }
+}

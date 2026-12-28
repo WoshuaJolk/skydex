@@ -1,0 +1,21 @@
+fitted to 3439 galaxies with both values, half length up to 45 arcseconds: by length 0.0132 magnitudes per arcsecond (the list: 0.016), scatter 0.306; by size 0.0226, scatter 0.291
+(1) EDGE-ON MINUS FROM ABOVE AT THE SAME LENGTH, judge over 12 micrometers of the list, half length 20 to 60 arcseconds, dex +- error
+  listed             60 micrometers +0.130 +- 0.012 | radio +0.161 +- 0.020 | IRAS 12, bright +0.078 +- 0.023
+  undone             60 micrometers +0.137 +- 0.012 | radio +0.151 +- 0.019 | IRAS 12, bright +0.086 +- 0.025
+  by length, fitted  60 micrometers +0.131 +- 0.012 | radio +0.158 +- 0.020 | IRAS 12, bright +0.082 +- 0.023
+  by size, fitted    60 micrometers -0.016 +- 0.012 | radio +0.019 +- 0.019 | IRAS 12, bright -0.105 +- 0.022
+(2) AT THE SAME K, DISTANCE AND LENGTH (first), OR TYPE (second, as planned): light at 12 micrometers | radio minus 12 | 60 minus 12
+  listed             same length | -0.123 (-0.193 to -0.027) | +0.145 (+0.050 to +0.228) | +0.034 (-0.040 to +0.089)
+  listed             same type   | -0.190 (-0.245 to -0.135) | +0.137 (+0.066 to +0.215) | +0.083 (+0.017 to +0.130)
+  undone             same length | -0.087 (-0.138 to -0.007) | +0.109 (+0.013 to +0.212) | -0.014 (-0.092 to +0.043)
+  undone             same type   | -0.068 (-0.120 to -0.023) | +0.015 (-0.054 to +0.093) | -0.032 (-0.087 to +0.022)
+  by length, fitted  same length | -0.100 (-0.178 to -0.014) | +0.122 (+0.043 to +0.214) | +0.022 (-0.050 to +0.076)
+  by length, fitted  same type   | -0.174 (-0.226 to -0.115) | +0.121 (+0.044 to +0.175) | +0.058 (-0.000 to +0.101)
+  by size, fitted    same length | +0.056 (-0.020 to +0.132) | -0.034 (-0.114 to +0.060) | -0.120 (-0.193 to -0.062)
+  by size, fitted    same type   | +0.005 (-0.048 to +0.059) | -0.057 (-0.128 to -0.001) | -0.108 (-0.164 to -0.063)
+BY LENGTH, all tilts: middle of judge over 12, against half length 20 to 30 arcseconds (20-30, 30-40, 40-50, 50-60, 60-90, 90-150)
+  listed             60 micrometers +0.00 -0.00 +0.01 -0.01 +0.11 +0.30 | radio +0.00 +0.01 +0.06 +0.05 +0.15 +0.35 | IRAS 12, bright +0.00 +0.05 +0.10 +0.14 +0.23 +0.45
+  undone             60 micrometers +0.00 -0.07 -0.12 -0.19 -0.20 -0.25 | radio +0.00 -0.05 -0.07 -0.12 -0.14 -0.19 | IRAS 12, bright +0.00 -0.02 -0.04 -0.06 -0.08 -0.09
+  by length, fitted  60 micrometers +0.00 -0.01 -0.01 -0.04 +0.05 +0.20 | radio +0.00 -0.00 +0.04 +0.02 +0.10 +0.26 | IRAS 12, bright +0.00 +0.04 +0.07 +0.10 +0.18 +0.35
+  by size, fitted    60 micrometers +0.00 -0.01 -0.01 -0.01 +0.07 +0.24 | radio +0.00 +0.00 +0.04 +0.04 +0.12 +0.27 | IRAS 12, bright +0.00 +0.02 +0.08 +0.14 +0.18 +0.38
+MARKS: (1) False (2) True (3) True -> the rule by area fails (the program's own last words are taken back, see README.md)

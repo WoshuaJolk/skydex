@@ -1,0 +1,42 @@
+{
+ "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=105.43699477&dec=-29.22162949&sector=88&y=13&x=13&units=px",
+ "member": "tess-s0088-2-1_105.436995_-29.221629_13x13_astrocut.fits",
+ "sha": "07c5eae24a4852d2686cfc63100fdc529bfa427c5c4357d4ae3a0e6fdceefd74",
+ "flux_sha": "8234c16dd974aa00cb718b32cb28df07bb37208701a774436cdbb170224505da",
+ "camera": 2,
+ "ccd": 1,
+ "sector": 88,
+ "x0": 148,
+ "y0": 488,
+ "w": 13,
+ "k0": 1514,
+ "phase": -35.48143555963179,
+ "trigger_utc": "2025-01-18T03:38:27.000",
+ "wind_offset": 0.725,
+ "tag": "250118B_88_21",
+ "header_url": "https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0088/2025/018/2-1/tess2025018033611-s0088-2-1-0285-s_ffic.fits",
+ "header_size": 23040,
+ "header_sha": "1d01532f017fbca9b81d7de787c8371715a6b07d1b9dbdd024b827073a203d27",
+ "header": {
+  "TSTART": 3693.654614108327,
+  "TSTOP": 3693.656928690564,
+  "BARYCORR": 0.0036799298,
+  "INT_TIME": 1.98,
+  "CRBLKSZ": 10,
+  "CRMITEN": true,
+  "DQUALITY": 0
+ },
+ "vectors": {
+  "wind": [
+   351802.7015178981,
+   -1483714.215797235,
+   -570263.5075718847
+  ],
+  "tess": [
+   47224.2378482143,
+   -195965.6991847773,
+   -199712.0820869554
+  ]
+ },
+ "epoch_mjd": 60693.15129072413
+}

@@ -1,0 +1,225 @@
+gaia_alert,group,gaia_type,type_latest_supernovae_list,brightest_G,G_150_250d,fade_mag
+Gaia17cua,"II, IIP, IIL",SN II,II,18.27,17.84,-0.43
+Gaia17ced,"II, IIP, IIL",SN II,unk,17.21,17.72,0.51
+Gaia18diy,"II, IIP, IIL",SN II,II,18.19,19.56,1.38
+Gaia18afo,"II, IIP, IIL",SN II,II,18.13,19.52,1.39
+Gaia18btc,"II, IIP, IIL",SN II,II,16.34,17.9,1.56
+Gaia18blx,"II, IIP, IIL",SN IIP,IIP,18.35,20.2,1.85
+Gaia18dff,"II, IIP, IIL",SN II,II,14.16,16.22,2.05
+Gaia17cwt,"II, IIP, IIL",SN II,II,18.34,20.48,2.15
+Gaia16alb,"II, IIP, IIL",SN IIP,IIP,17.13,19.3,2.16
+Gaia16cdn,"II, IIP, IIL",SN II,II,17.93,20.13,2.2
+Gaia19acw,"II, IIP, IIL",SN IIP,IIP,16.94,19.2,2.26
+Gaia15afq,"II, IIP, IIL",SN II,II,18.41,20.7,2.29
+Gaia18bik,"II, IIP, IIL",SN II,II,17.59,19.91,2.32
+Gaia16aoq,"II, IIP, IIL",SN II,II,17.5,19.85,2.35
+Gaia18cur,"II, IIP, IIL",SN II,II,16.76,19.15,2.39
+Gaia17bvj,"II, IIP, IIL",SN II,II,16.23,18.64,2.41
+Gaia15acj,"II, IIP, IIL",SN II,IIP,16.89,19.35,2.46
+Gaia19ciw,"II, IIP, IIL",SN II,,17.79,20.28,2.49
+Gaia19aht,"II, IIP, IIL",SN IIP,IIP,16.38,18.9,2.52
+Gaia18dsb,"II, IIP, IIL",SN II,II,17.56,20.09,2.54
+Gaia17dfx,"II, IIP, IIL",SN II,II,16.45,19.0,2.55
+Gaia19adx,"II, IIP, IIL",SN II,II,17.51,20.07,2.56
+Gaia19chu,"II, IIP, IIL",SN IIP,IIP,17.93,20.5,2.58
+Gaia17cgf,"II, IIP, IIL",SN II,II,14.13,16.73,2.6
+Gaia17cqn,"II, IIP, IIL",SN II,II,17.69,20.3,2.61
+Gaia19chr,"II, IIP, IIL",SN IIP,IIP,17.33,19.94,2.61
+Gaia18bwn,"II, IIP, IIL",SN II,II,17.73,20.37,2.64
+Gaia18axx,"II, IIP, IIL",SN II,II,16.99,19.64,2.65
+Gaia18bzn,"II, IIP, IIL",SN II,II,16.77,19.45,2.68
+Gaia15acz,"II, IIP, IIL",SN IIP,IIP,18.15,20.84,2.69
+Gaia16byk,"II, IIP, IIL",SN IIL,IIL,16.72,19.41,2.7
+Gaia19cyz,"II, IIP, IIL",SN II,II,17.77,20.5,2.72
+Gaia16aps,"II, IIP, IIL",SN II,II,17.96,20.69,2.72
+Gaia19bko,"II, IIP, IIL",SN II,II,17.31,20.06,2.75
+Gaia18adx,"II, IIP, IIL",SN II,II,17.57,20.34,2.77
+Gaia17cod,"II, IIP, IIL",SN II,II,16.43,19.21,2.78
+Gaia19bxl,"II, IIP, IIL",SN II,IIP,17.87,20.64,2.78
+Gaia17bmy,"II, IIP, IIL",SN IIP,IIP,13.15,15.95,2.8
+Gaia19brv,"II, IIP, IIL",SN II,II,17.22,20.04,2.82
+Gaia17acz,"II, IIP, IIL",SN II,IIP,17.43,20.25,2.82
+Gaia17cei,"II, IIP, IIL",SN II,II,17.96,20.83,2.87
+Gaia19bph,"II, IIP, IIL",SN II,II,16.43,19.33,2.9
+Gaia17aaq,"II, IIP, IIL",SN II,,17.38,20.3,2.92
+Gaia19dcc,"II, IIP, IIL",SN II,II,16.92,19.84,2.92
+Gaia18afw,"II, IIP, IIL",SN IIP,IIP,16.43,19.37,2.94
+Gaia18cba,"II, IIP, IIL",SN IIP,IIP,17.01,19.97,2.96
+Gaia17ddn,"II, IIP, IIL",SN II,II,15.38,18.35,2.97
+Gaia19dce,"II, IIP, IIL",SN II,II,16.92,19.89,2.97
+Gaia16bre,"II, IIP, IIL",SN II,II,15.95,18.93,2.98
+Gaia17axu,"II, IIP, IIL",SN II,II,13.07,16.06,2.99
+Gaia19abx,"II, IIP, IIL",SN II,,16.42,19.43,3.01
+Gaia19alp,"II, IIP, IIL",SN II,II,17.56,20.58,3.02
+Gaia17cfc,"II, IIP, IIL",SN IIP,IIP,17.32,20.38,3.07
+Gaia18acg,"II, IIP, IIL",SN II,II,17.37,20.45,3.09
+Gaia16bjg,"II, IIP, IIL",SN IIP,IIP,16.72,19.87,3.15
+Gaia19csz,"II, IIP, IIL",SN II,II,17.61,20.77,3.16
+Gaia18bkf,"II, IIP, IIL",SN II,II,17.27,20.5,3.23
+Gaia18abp,"II, IIP, IIL",SN II,II,16.95,20.26,3.31
+Gaia18dfg,"II, IIP, IIL",SN II,II,17.05,20.36,3.32
+Gaia19bls,"II, IIP, IIL",SN IIP,IIP,17.03,20.36,3.33
+Gaia18ciw,"II, IIP, IIL",SN IIP,IIP,15.63,18.97,3.34
+Gaia17bxi,"II, IIP, IIL",SN IIP,IIP,17.41,20.76,3.35
+Gaia18ags,"II, IIP, IIL",SN IIP,IIP,17.46,20.8,3.35
+Gaia18doh,"II, IIP, IIL",SN II,IIb,17.21,20.72,3.52
+Gaia18doi,"II, IIP, IIL",SN IIP,IIP,17.11,20.68,3.57
+Gaia18azh,"II, IIP, IIL",SN II,II,15.48,19.08,3.59
+Gaia17cqf,"II, IIP, IIL",SN II,II,16.29,19.9,3.6
+Gaia18cag,"II, IIP, IIL",SN IIP,IIP,17.07,20.67,3.6
+Gaia18aon,"II, IIP, IIL",SN II,II,15.05,18.64,3.6
+Gaia18buo,"II, IIP, IIL",SN IIP,IIP,16.82,20.45,3.63
+Gaia17bwm,"II, IIP, IIL",SN II,II,15.89,19.58,3.69
+Gaia19bcf,"II, IIP, IIL",SN II,II,17.65,21.35,3.7
+Gaia17alp,"II, IIP, IIL",SN II,II,17.07,20.96,3.89
+Gaia18cir,"II, IIP, IIL",SN II,II,17.04,21.02,3.98
+Gaia19bxq,"II, IIP, IIL",SN II,II,16.37,20.47,4.09
+Gaia18dbr,"II, IIP, IIL",SN II,II,15.15,21.18,6.03
+Gaia16bef,"Ia, Ib, Ic, IIb",SN Ia,Ia,18.3,19.89,1.58
+Gaia18dgk,"Ia, Ib, Ic, IIb",SN IIb,IIb,18.16,20.07,1.91
+Gaia17cqa,"Ia, Ib, Ic, IIb",SN Ia,II,17.82,19.8,1.99
+Gaia17dfa,"Ia, Ib, Ic, IIb",SN Ia,Ia-91T,18.21,20.7,2.49
+Gaia17aiq,"Ia, Ib, Ic, IIb",SN IIb,IIb,16.41,18.91,2.5
+Gaia18boc,"Ia, Ib, Ic, IIb",SN Ib/c,Ibc,16.42,19.02,2.59
+Gaia17dfz,"Ia, Ib, Ic, IIb",SN Ic,Ic,17.41,20.25,2.84
+Gaia18bam,"Ia, Ib, Ic, IIb",SN Ib,Ib,17.25,20.26,3.0
+Gaia18dqc,"Ia, Ib, Ic, IIb",SN Ib/c,Ib/c,17.87,20.87,3.0
+Gaia19amk,"Ia, Ib, Ic, IIb",SN IIb,IIb,16.52,19.55,3.03
+Gaia17cpj,"Ia, Ib, Ic, IIb",SN Ic,Ic,16.94,19.97,3.03
+Gaia19bxh,"Ia, Ib, Ic, IIb",SN Ic-pec,Ic-pec,16.98,20.11,3.13
+Gaia19cbs,"Ia, Ib, Ic, IIb",SN IIb,IIb,17.48,20.63,3.15
+Gaia18chi,"Ia, Ib, Ic, IIb",SN IIb,IIb,17.51,20.74,3.23
+Gaia17add,"Ia, Ib, Ic, IIb",SN Ib,Ib,17.08,20.37,3.29
+Gaia16buw,"Ia, Ib, Ic, IIb",SN IIb,IIb,16.27,19.66,3.39
+Gaia16acf,"Ia, Ib, Ic, IIb",SN Ic-BL,Ic-BL,16.84,20.23,3.39
+Gaia17cqq,"Ia, Ib, Ic, IIb",SN IIb,IIb,16.17,19.64,3.46
+Gaia18bvl,"Ia, Ib, Ic, IIb",SN Ib/c,Ic-BL,15.65,19.2,3.55
+Gaia16bjf,"Ia, Ib, Ic, IIb",SN Ib/c,Ib/c,17.24,20.98,3.74
+Gaia16arp,"Ia, Ib, Ic, IIb",SN Ic-BL,Ic-BL,14.15,17.9,3.76
+Gaia17car,"Ia, Ib, Ic, IIb",SN Iax,Ia-02cx,16.45,20.25,3.81
+Gaia16bzz,"Ia, Ib, Ic, IIb",SN Ia-pec,Ia-91T,16.17,19.99,3.82
+Gaia17dgz,"Ia, Ib, Ic, IIb",SN Ic,Ib/c,17.12,20.94,3.82
+Gaia16atv,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.76,20.63,3.86
+Gaia18cvx,"Ia, Ib, Ic, IIb",SN Ic,Ic,16.73,20.62,3.89
+Gaia16bxt,"Ia, Ib, Ic, IIb",SN Ic,Ic,15.0,18.94,3.93
+Gaia19ayk,"Ia, Ib, Ic, IIb",SN Ic,Ic,15.92,19.87,3.95
+Gaia17bjw,"Ia, Ib, Ic, IIb",SN Ic,Ic,16.26,20.27,4.01
+Gaia17bto,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.65,20.69,4.04
+Gaia18baw,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.73,20.78,4.06
+Gaia17cgy,"Ia, Ib, Ic, IIb",SN Ib/c,Ib/c,14.14,18.28,4.14
+Gaia18cpx,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.62,19.82,4.2
+Gaia18drb,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.08,20.29,4.2
+Gaia19bdb,"Ia, Ib, Ic, IIb",SN Ia,Ia,17.42,21.63,4.21
+Gaia18buh,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.06,20.27,4.21
+Gaia19cah,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.64,20.89,4.25
+Gaia18bat,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.32,19.63,4.31
+Gaia18afq,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.93,20.24,4.31
+Gaia19awg,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.87,20.23,4.36
+Gaia17crm,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.19,20.67,4.48
+Gaia16bpp,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.18,19.82,4.64
+Gaia16ane,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.91,20.59,4.69
+Gaia17bak,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.39,21.09,4.7
+Gaia17cbe,"Ia, Ib, Ic, IIb",SN Ia,Ia-91bg,14.14,18.85,4.71
+Gaia18dcd,"Ia, Ib, Ic, IIb",SN Ia,Ia-91T,15.78,20.65,4.87
+Gaia17bvc,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.26,20.14,4.88
+Gaia18dpc,"Ia, Ib, Ic, IIb",SN Ia,Ia,16.14,21.02,4.89
+Gaia16bql,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.16,20.09,4.93
+Gaia19dad,"Ia, Ib, Ic, IIb",SN Ia,Ia,14.98,19.93,4.95
+Gaia17cdp,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.25,20.3,5.06
+Gaia17cin,"Ia, Ib, Ic, IIb",SN Ia,Ia,14.42,19.55,5.13
+Gaia17bul,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.48,20.61,5.13
+Gaia19bqv,"Ia, Ib, Ic, IIb",SN Ia-pec,Ia-pec,14.11,19.55,5.44
+Gaia16bgk,"Ia, Ib, Ic, IIb",SN Ia,Ia,14.14,19.69,5.55
+Gaia18ari,"Ia, Ib, Ic, IIb",SN Ia,Ia,15.15,20.72,5.58
+Gaia16asr,"Ia, Ib, Ic, IIb",SN Ia,Ia,13.88,19.68,5.8
+Gaia19ahi,candidate A,,,18.53,18.72,0.19
+Gaia18dcw,candidate A,,,18.39,18.62,0.23
+Gaia18aix,candidate A,,,18.47,18.76,0.29
+Gaia18ahk,candidate A,,,17.62,17.92,0.3
+Gaia16bbo,candidate A,,,17.5,17.89,0.39
+Gaia17cfw,candidate A,,,18.38,18.82,0.44
+Gaia16ahg,candidate A,,,18.07,18.69,0.62
+Gaia16aux,candidate A,,,18.07,18.76,0.69
+Gaia16bbb,candidate A,,,17.34,18.07,0.73
+Gaia17bon,candidate A,,,18.16,18.94,0.78
+Gaia18bbv,candidate A,,,19.03,19.81,0.78
+Gaia17azd,candidate A,,,18.56,19.39,0.82
+Gaia17akx,candidate A,,,18.3,19.13,0.83
+Gaia17dgg,candidate A,,,18.67,19.56,0.89
+Gaia17ame,candidate A,,,17.47,18.36,0.89
+Gaia17cam,candidate A,,,17.31,18.3,0.99
+Gaia17cmr,candidate A,,,18.36,19.37,1.01
+Gaia18ddl,candidate A,,,18.83,19.89,1.06
+Gaia16biw,candidate A,,,18.74,19.85,1.11
+Gaia16bcx,candidate A,,,17.51,18.71,1.2
+Gaia15adm,candidate A,,,18.24,19.47,1.23
+Gaia18afr,candidate A,,,18.67,19.92,1.25
+Gaia16apx,candidate A,,,17.34,18.7,1.36
+Gaia18dsp,candidate A,,,17.16,18.57,1.41
+Gaia19bnl,candidate A,,,18.47,19.96,1.49
+Gaia19cgz,candidate A,,,18.06,19.74,1.67
+Gaia18bac,candidate A,,,18.61,20.45,1.83
+Gaia18add,candidate A,,,17.62,19.46,1.84
+Gaia16aiz,candidate A,,,17.52,19.55,2.03
+Gaia17cgq,candidate A,,,17.65,19.7,2.06
+Gaia17bqj,candidate A,,,18.19,20.3,2.11
+Gaia17ajt,candidate A,,,17.19,19.33,2.15
+Gaia17cec,candidate A,,,17.37,19.54,2.17
+Gaia17bzm,candidate A,,,16.9,19.43,2.54
+Gaia17amr,candidate B,,,18.44,19.31,0.87
+Gaia18aqd,candidate B,,,18.94,19.89,0.95
+Gaia18abx,candidate B,,,18.97,20.13,1.16
+Gaia19ctb,candidate B,,,18.77,19.93,1.16
+Gaia18dmt,candidate B,,,18.81,20.0,1.19
+Gaia17bus,candidate B,,,18.31,19.59,1.28
+Gaia17atz,candidate B,,,18.74,20.06,1.32
+Gaia16bud,candidate B,,,18.64,19.97,1.33
+Gaia19atx,candidate B,,,18.74,20.11,1.37
+Gaia17cko,candidate B,,,18.29,19.85,1.56
+Gaia19amc,candidate B,,,18.62,20.24,1.61
+Gaia16cbt,candidate B,,,18.22,20.04,1.82
+Gaia16bzq,candidate B,,,17.9,19.76,1.86
+Gaia16buy,known gas,SN IIn,IIn,17.95,17.93,-0.03
+Gaia19aky,known gas,SN IIn,IIn,18.88,19.0,0.12
+Gaia16ate,known gas,SN IIn,IIn,18.12,18.28,0.16
+Gaia19aim,known gas,SN IIn,,17.27,17.84,0.57
+Gaia16bug,known gas,SN IIn,IIn,16.83,17.64,0.81
+Gaia18dii,known gas,SN IIn,IIn,17.91,18.74,0.83
+Gaia18bpl,known gas,SN IIn,IIn,16.52,17.37,0.84
+Gaia18awc,known gas,SN IIn,IIn,16.5,17.38,0.87
+Gaia17cyk,known gas,SN IIn,IIn,16.31,17.32,1.01
+Gaia16bxg,known gas,SN IIn,IIn,18.37,19.41,1.04
+Gaia18dwd,known gas,SN Ia,Ia-91T,16.27,17.33,1.06
+Gaia19buh,known gas,SN IIn,IIn,18.97,20.06,1.09
+Gaia16bxa,known gas,SN Ia,Ia-CSM,17.67,18.77,1.1
+Gaia17ccy,known gas,SN IIn,IIn,15.3,16.41,1.11
+Gaia15aev,known gas,SN IIn,IIn,17.42,18.7,1.28
+Gaia18azt,known gas,SN IIn,IIn,17.19,18.51,1.33
+Gaia17boz,known gas,SN Ia-CSM,Ia-CSM/IIn,17.93,19.28,1.35
+Gaia17cji,known gas,SN IIn,IIn,17.52,18.94,1.42
+Gaia19ajw,known gas,SN Ia-CSM,Ia-CSM,18.51,19.94,1.43
+Gaia18bog,known gas,SN IIn,IIn,18.63,20.19,1.57
+Gaia18cve,known gas,SN Ia-CSM,Ia-CSM,18.49,20.19,1.71
+Gaia15aep,known gas,SN Ia,Ia-csm,17.59,19.31,1.72
+Gaia19cga,known gas,SN IIn,IIn,16.74,18.5,1.76
+Gaia17cha,known gas,SN IIn,IIn,16.73,18.52,1.79
+Gaia19alq,known gas,SN IIn,IIn,19.02,20.89,1.87
+Gaia19aup,known gas,SN IIn,IIn,17.37,19.34,1.96
+Gaia18cyy,known gas,SN IIn,IIn,18.62,20.69,2.07
+Gaia17dby,known gas,SLSN,IIn,18.62,20.69,2.08
+Gaia17blw,known gas,SN IIn,IIn,17.41,19.56,2.15
+Gaia16aab,known gas,SN IIn,IIn,18.42,20.65,2.23
+Gaia19cag,known gas,SN IIn,IIn,14.58,16.82,2.24
+Gaia17dgr,known gas,SN IIn,IIn,17.14,19.38,2.24
+Gaia18dia,known gas,SN II,IIn,16.18,18.85,2.67
+Gaia17dcj,known gas,SN IIn,IIn,13.6,16.36,2.76
+Gaia17dkh,known gas,SN IIn,IIn,17.37,20.2,2.83
+Gaia18cee,known gas,SN IIn,IIn,17.1,19.98,2.88
+Gaia19aid,known gas,SN IIn,IIn,16.44,19.42,2.98
+Gaia17bro,known gas,SN IIn,IIn,16.5,19.75,3.25
+Gaia18dhs,known gas,SN IIn,IIn,16.52,20.61,4.09
+Gaia18anr,known gas,SN IIn,IIn,14.07,18.49,4.42
+Gaia17biu,hydrogen-poor superluminous,SLSN,SLSN-I,16.75,18.94,2.2
+Gaia19amt,hydrogen-poor superluminous,SLSN,SLSN-I,17.01,20.14,3.12
+Gaia16apd,hydrogen-poor superluminous,SLSN,SLSN-Ic,16.6,20.33,3.74
+Gaia19bsc,"superluminous, listed as hydrogen-poor, published as hydrogen-rich",SLSN,SLSN-I,18.55,20.09,1.54

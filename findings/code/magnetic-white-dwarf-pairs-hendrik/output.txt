@@ -1,0 +1,31 @@
+===== magnetic-wd-220min
+Box search around the period: best 220.4345 min, score 57.2
+Exposures 2181 on 64 nights; eclipses covered: 11
+Flux in eclipse, g: 0.19 of the level before eclipse (n=11)
+Flux in eclipse, r: 0.36 of the level before eclipse (n=11)
+Flux in eclipse, i: 0.77 of the level before eclipse (n=44)
+Flux in eclipse, z: 0.76 of the level before eclipse (n=11)
+Phase 0.15 to 0.30 against -0.30 to -0.05, g: 1.043
+Phase 0.15 to 0.30 against -0.30 to -0.05, r: 0.984
+Phase 0.15 to 0.30 against -0.30 to -0.05, i: 1.204
+Phase 0.15 to 0.30 against -0.30 to -0.05, z: 1.037
+i band hump before MJD 61150: 1.214 (n=432)
+i band hump after MJD 61330: 1.168 (n=384)
+DESI 7000 to 7600 A, phase 0.04 minus phase -0.19: -0.007 +- 0.012 (level 0.66, 1e-17 erg/s/cm2/A)
+DESI 7800 to 8500 A, phase 0.04 minus phase -0.19: 0.267 +- 0.009 (level 1.04, 1e-17 erg/s/cm2/A)
+DESI 8700 to 9300 A, phase 0.04 minus phase -0.19: -0.038 +- 0.010 (level 1.33, 1e-17 erg/s/cm2/A)
+DESI 7000 to 7600 A, phase 0.47 minus phase -0.19: 0.046 +- 0.021 (level 0.66, 1e-17 erg/s/cm2/A)
+DESI 7800 to 8500 A, phase 0.47 minus phase -0.19: 0.171 +- 0.016 (level 1.04, 1e-17 erg/s/cm2/A)
+DESI 8700 to 9300 A, phase 0.47 minus phase -0.19: -0.021 +- 0.017 (level 1.33, 1e-17 erg/s/cm2/A)
+Field for a hump at 8210 A: 130 MG (harmonic 1), 65 MG (harmonic 2), 43 MG (harmonic 3)
+===== magnetic-wd-five
+J1732+1612: hump near 6590 A, peak 3.23 above a baseline of 1.24 (1e-17 erg/s/cm2/A)
+J1732+1612: hump near 4996 A, peak 1.26 above a baseline of 1.18 (1e-17 erg/s/cm2/A)
+J1558+0410: hump near 9069 A, peak 2.09 above a baseline of 6.26 (1e-17 erg/s/cm2/A)
+J0814+0518: hump near 5217 A, peak 1.37 above a baseline of 0.83 (1e-17 erg/s/cm2/A)
+J0207+1745: hump near 4318 A, peak 2.68 above a baseline of 0.32 (1e-17 erg/s/cm2/A)
+J2221+0018: hump near 4602 A, peak 2.54 above a baseline of 6.55 (1e-17 erg/s/cm2/A)
+field of 54 MG: harmonics 3 and 4 at [6611, 4958] A
+J1732+1612: best period 3.28582 h, gain 173, median elsewhere 20
+J1558+0410: best period 3.08561 h, gain 442, median elsewhere 12
+J0814+0518: best period 4.31212 h, gain 197, median elsewhere 31

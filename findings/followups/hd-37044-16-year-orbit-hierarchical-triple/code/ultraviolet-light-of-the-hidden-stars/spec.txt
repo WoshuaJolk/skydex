@@ -1,0 +1,12 @@
+training giants 42 mh from -0.49 to 0.14
+all but the calcium lines: left-out giants mh error 0.035 (mean +0.003, worst 0.13) | target mh +0.07 Teff 4871
+blue half: left-out giants mh error 0.045 (mean +0.003, worst 0.13) | target mh +0.08 Teff 4868
+red half: left-out giants mh error 0.038 (mean +0.003, worst 0.15) | target mh +0.07 Teff 4876
+everything: left-out giants mh error 0.054 (mean +0.001, worst 0.12) | target mh +0.10 Teff 4889
+closest spectra: mh, Teff, colour, N-G
+5134042384804134912 0.05 4811.0 1.148 8.26 rms 0.0014
+1609420938411262848 0.02 4847.0 1.133 8.19 rms 0.0016
+1636427692768637440 -0.01 4813.0 1.15 8.26 rms 0.0016
+2959287721701128960 0.01 4774.0 1.165 8.38 rms 0.0017
+2149164354602749952 0.01 4792.0 1.154 8.26 rms 0.0017
+1562600537844760064 0.06 4800.0 1.15 8.4 rms 0.002

@@ -2,7 +2,7 @@
 id: dso0004-distant-comet-candidate
 name: DSO0004
 short_description: Candidate comet active 18 au from the Sun, far beyond Saturn, seen by TESS and DECam
-claim: 'Candidate distant comet DSO0004: a diffuse moving source with a short tail, on a near-parabolic orbit with q about 17.9 au (e about 1.000, i 55.1 deg, perihelion 2021-09-30), seen in TESS stacks of 2019, 2021 and 2023 and in three DECam single exposures of 2019-2020. Independent red team: about 85% likely a real comet. No known comet or object matches.'
+claim: 'Candidate distant comet DSO0004: a diffuse moving source with a short tail, on a near-parabolic orbit with q about 17.9 au (e about 1.000, i 55.1 deg, perihelion 2021-09-30), seen in TESS stacks of 2019, 2021 and 2023 and in 12 DECam single exposures of 2017 to 2024. Independent red team (2026-12-17, before the 2017 and 2024 images): about 85% likely a real comet. No known comet or object matches.'
 claim_type: new discovery
 status: candidate
 kind: comet
@@ -11,13 +11,22 @@ uat:
 - Long period comets
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)
+discoverer: Frank Liao (@AMongolNamedFrank)
 discovered_date: '2026-12-17'
 viewer: solar-orbit
 coords:
   ra_deg: 132.078096
   dec_deg: -20.520793
   epoch_mjd: 58528.14181
+images:
+  cutouts:
+  - src: findings/assets/dso0004-distant-comet-candidate/cutout-2019-02-14.webp
+    label: DECam · 2019-02-14 · i · 90 s (N up, E left)
+  - src: findings/assets/dso0004-distant-comet-candidate/cutout-2019-02-24.webp
+    label: DECam · 2019-02-24 · r · 30 s (N up, E left)
+  - src: findings/assets/dso0004-distant-comet-candidate/cutout-2020-02-01.webp
+    label: DECam · 2020-02-01 · g · 90 s (N up, E left)
+  fov_arcsec: 50
 identifiers:
 - DSO0004 (MPC trkSub)
 summary_rows:
@@ -28,8 +37,8 @@ summary_rows:
   value: coma and short tail to the W/NW, no point-like nucleus
   dim: DECam 2019-02-14 i, 2019-02-24 r, 2020-02-01 g, each 9 sigma
 - label: positions sent
-  value: 3 DECam single exposures + 24 TESS stack positions
-  dim: TESS (C57) rows may need MPC SARC approval
+  value: 12 DECam single exposures + 24 TESS stack positions
+  dim: DECam 2017 (3), 2019-2020 (3) and 2024 (6); TESS (C57) rows may need MPC SARC approval
 - label: red team
   value: holds with caveats (about 85% real comet)
   dim: independent fit and pixel check, 2026-12-17
@@ -144,7 +153,7 @@ known_check:
   - SkyBoT
   - Skydex main and open pull requests
   result: No match. The largest q among known comets on 2026-12-17 was 14.1 au (C/2025 D1).
-reported_to: 'MPC, submitted 2026-12-17 by F. Liao (submission ID 2026-12-17T06:22:21.430_0000CQCW); CBAT notified 2026-12-17 and 80-column astrometry sent on request; not yet designated'
+reported_to: 'MPC, submitted 2026-12-17 by F. Liao (submission ID 2026-12-17T06:22:21.430_0000CQCW); nine more DECam positions of 2017 and 2024 submitted 2026-12-28 (2026-12-28T07:55:49.203_0000CSgJ); CBAT notified 2026-12-17 and 80-column astrometry sent on request; not yet designated'
 ---
 
 ## Plain-language summary
@@ -159,7 +168,18 @@ A TESS shift-and-stack search found a moving source in sector 8 (2019, 39.8 sigm
 ## Results
 A barycentric two-body fit to 24 TESS and 4 DECam head positions gives q 17.89 au, e 1.0001 +- 0.0010, i 55.10 deg, node 170.84, argument of perihelion 333.2, perihelion 2021-09-30 (chi2 49.5 for 56 residuals). DECam alone gives a distance of 17.5 au. Afrho is about 1000-1600 cm.
 
+Nine more DECam images, three of January 2017 and six of 2024-03-05, show the same object. All 12 DECam positions fit one orbit to 0.4 arcsec, and the orbit hardly changes. In both years the source is wider than the stars. Each 2024 image is weak by itself, but the six positions move in a line at the speed the orbit predicts.
+
+![DECam, January 20 to 22, 2017. Left: the image. Middle: the same sky on other nights. Right: left minus middle. The circle marks the comet candidate. The time is that of the left image.](findings/assets/dso0004-distant-comet-candidate/decam-2017.webp)
+
+![DECam, February 14 and 24, 2019, and February 1, 2020. Top: the image, dark on light. Bottom: images from other dates subtracted. The red marks point at the object. The arrows show the direction away from the Sun and the direction it came from (-v).](findings/assets/dso0004-distant-comet-candidate/decam-2019-2020.webp)
+
+![DECam, March 5, 2024, first three images, taken within about six minutes. Right: images from other nights subtracted. The circle marks the comet candidate.](findings/assets/dso0004-distant-comet-candidate/decam-2024-first.webp)
+
+![DECam, March 5, 2024, last three images. The lower two were taken 72 minutes after the top one, and the object has moved to the northwest. Right: images from other nights subtracted. The circle marks the comet candidate.](findings/assets/dso0004-distant-comet-candidate/decam-2024-both.webp)
+
 ## Discussion
-The red team rates it about 85% likely a real comet. Caveats: only three single-exposure detections, all diffuse, so the astrometry is of a coma centre; the link rests partly on stacked TESS positions and a fitted offset; it faded by about 1.2 mag from 2019 to late 2023 even though perihelion was in 2021; there is no DECam detection after January 2021. The decisive test is a deep image near RA 179.70, Dec +5.85 (2026-12-21, 1 sigma about 7 by 2 arcsec). Viewer dots are the observed positions placed at 18 au.
+The red team rates it about 85% likely a real comet. That rating is from before the 2017 and 2024 images were added. Caveats: every detection is diffuse, so the astrometry is of a coma centre; the link to TESS rests on stacked positions and a fitted offset; it faded by about 1.2 mag from 2019 to late 2023 even though perihelion was in 2021. The MPC marks the 12 DECam positions as near-duplicates of another report. That report is not public, and we do not know whose it is. The decisive test is a deep image near RA 179.713, Dec +5.854 (2026-12-21, 1 sigma about 7 by 2 arcsec). Viewer dots are the observed positions placed at 18 au.
 
 ## Corrections
+- 2026-12-28: Added DECam images and nine positions of 2017 and 2024. They show that the TESS offset is not constant: it grows from about 11 arcsec in 2019 to about 31 arcsec in late 2023. The predicted position for 2026-12-21 given here before was about 50 arcsec off and has been replaced.

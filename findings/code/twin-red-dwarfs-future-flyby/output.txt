@@ -1,0 +1,23 @@
+1. MOTION OF THE PAIR (mas/yr east, north; star B has half the mass)
+  Gaia DR4 pair table        -1.248, -1.618
+  my refit, stars seen apart -1.262 +- 0.021, -1.650 +- 0.023  (100 visits, 1 dropped, scatter 0.80 sigma)
+  my refit, stars as one dot -0.97 +- 0.77, -1.84 +- 0.66  (17 visits, not used above)
+  star B gives 0.502 +- 0.002 of the light
+
+2. SAME QUESTION, OLDER PICTURES (chi-square; about 2 is a good match, above 14 is ruled out at 99.9%)
+  SPM4, 1969-2007  pair   0.8   star A alone  17.3   star B alone  18.4
+  UCAC4            pair   0.3   star A alone  11.1   star B alone   9.5
+
+3. CLOSEST PASS (range holds 95% of draws)
+  star A taken alone, as in the catalogue                    2.53 pc (2.26-2.86) = 8.3 light-years, in 1.23 Myr, inside 1 pc: 0.000
+  star B taken alone                                         3.53 pc (3.17-3.97) = 11.5 light-years, in 1.23 Myr, inside 1 pc: 0.000
+  PAIR, equal masses to 4% (main result)                     0.84 pc (0.69-1.04) = 2.7 light-years, in 1.23 Myr, inside 1 pc: 0.945
+  pair, other model of the Galaxy                            0.83 pc (0.68-1.03) = 2.7 light-years, in 1.23 Myr, inside 1 pc: 0.954
+  pair, mass share uncertain by 10%                          0.84 pc (0.63-1.30) = 2.7 light-years, in 1.23 Myr, inside 1 pc: 0.779
+  pair, line-of-sight speed uncertain by 8 km/s              0.84 pc (0.60-1.28) = 2.8 light-years, in 1.23 Myr, inside 1 pc: 0.811
+  pair, my refit of the raw visits                           0.85 pc (0.70-1.05) = 2.8 light-years, in 1.23 Myr, inside 1 pc: 0.931
+  Gaia's own centre-of-mass motion (star B 0.527 of the mass)    0.95 pc in 1.23 Myr
+  the pass stays inside 1 pc for any mass share of star B from 0.29 to 0.54; the smallest possible is 0.66 pc
+
+4. OTHER NUMBERS
+  distance today 65.3 pc = 213 light-years; separation 286 mas = 18.7 au; brightness V 14.5 now, 5.0 at the pass

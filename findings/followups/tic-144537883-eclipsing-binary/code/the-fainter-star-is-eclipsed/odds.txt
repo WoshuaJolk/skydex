@@ -1,0 +1,10 @@
+B from A: 1.058 arcsec, share of light in G 0.181; common centre to A -0.191, to B +0.867 arcsec along the line
+s4 depth 0.0105, 3 eclipses along [0.37, 1.11, 0.79] across [0.12, -0.09, -0.44] | fake times 119: robust noise 0.45, full scatter 7.32
+s31 depth 0.0118, 4 eclipses along [0.87, 2.02, 0.5, 0.47] across [-0.98, 0.39, 0.1, -0.03] | fake times 137: robust noise 0.79, full scatter 0.82
+s105 depth 0.0132, 5 eclipses along [1.48, -0.09, 1.95, 0.56, 2.53] across [0.08, -0.22, 0.61, -0.07, -0.14] | fake times 129: robust noise 0.56, full scatter 0.80
+s106 depth 0.0134, 3 eclipses along [-0.06, 0.77, 0.53] across [0.35, 0.12, 0.19] | fake times 122: robust noise 0.20, full scatter 0.20
+s107 depth 0.0129, 2 eclipses along [-0.33, 1.14] across [0.74, 0.29] | fake times 152: robust noise 0.28, full scatter 0.29
+all 17 eclipses: along 0.50 +- 0.09, across 0.24 +- 0.09; median along 0.77
+expected A -0.19, B 0.87; chance of a value this high if A is eclipsed: 0.00000; chance of a value this far from B: 0.000
+scatter of the eclipses: chi2 38.4 for 16
+error from the scatter of the eclipses themselves (bootstrap): 0.20, share below A 0.0000

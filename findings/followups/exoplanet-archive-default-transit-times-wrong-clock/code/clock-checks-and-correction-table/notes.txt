@@ -1,0 +1,56 @@
+NOTES
+
+Files
+- archive_corrections.csv: rows of the NASA Exoplanet Archive table "ps" (read 2026-12-27) that need a new label or a new time, in the archive's own column names. Default rows first. "open" rows carry no new time on purpose; shift_low_s and shift_high_s say what is possible.
+  Actions: "label BJD-UTC, or use the new value" (either one is enough); "use the new value" (no label makes the printed one right); "label BJD-TDB; do not add a minute"; "clock not known; ask the authors"; "withdraw" (no right value known).
+  Rows of other papers in which the same slip was met are included, but that search is not complete. About 40 more rows from Kepler papers of 2010 to 2014 outside the default set were not judged.
+- q1_q8_table_rows.csv: the archive also serves the Q1-Q8 candidate table row by row under planet names, labelled BJD. The table was made before the clock repair; against single transit times of Rowe et al. 2015 it is 66.2 +- 0.7 s early (2,377 candidates; for the 47 with errors below 15 s: 43 confirmed one by one, none on TDB, 4 off for another reason). Only the clock is corrected there; many of these early times are off by more for other reasons, and the final Kepler catalogue (DR25) is the better choice. The Q1-Q12 table gives 0.0 +- 0.5 s.
+- light_curve_clocks.csv, planets_retested.csv, rowe_marcy_planets.csv, published_uses.csv: the measurements behind the text.
+
+Rule, fixed before the measurements
+- Odds R = L(clock difference) / L(0). Confirmed UTC: R > 100 and within 3 sigma of the clock difference. On TDB: R < 1/100 and within 3 sigma of 0. Off for another reason: more than 3 sigma from both. Open: everything else.
+
+The 55 inferred planets
+- Kepler-39 b, 44 b, 65 c: refits of the quarters the paper used, on repaired files: 62 +- 11, 62 +- 7, 64 +- 10 s. Of 213 control refits none came out on the wrong clock (Q1-Q12 table -0.7 +- 0.9 s, Q1-Q8 table 65.9 +- 3.2 s), and 6 came out as off for another reason.
+- Kepler-65 b, d and KOI-94 b, c, e count as confirmed through a sister planet in the same light curve and paper (Kepler-65 c; KOI-94 d, 76 +- 13 s). Alone they are open; KOI-94 e is also about 165 s off for another reason. This rule for sister planets was added after the plan.
+- Kepler-27 b, c: their T0 is the line through the transit times printed in Steffen et al. 2012, and that table is 67 +- 13 s early. The verdict leans on Kepler-25 c; without it the table gives 65 +- 24 s, odds 33.
+- 12 planets of Steffen et al. 2013 have the time and period of the Q1-Q6 candidate table, and Kepler-62 b, d, e those of the Q1-Q8 table, within rounding. Both tables are on UTC (65.9 +- 0.8 and 66.2 +- 0.7 s).
+- Kepler-42 c passes the rule (59 +- 17 s, odds 414) but is kept open: the result changes with the quarters used, and planet d of the same table is 521 +- 53 s off for an unknown reason.
+- KELT-14 b passes with the narrowest margin in one variant (82 +- 27 s, odds 103) and fails in others (39 to 107): kept open. HAT-P-12 b: 15 +- 22 s, open; the 81 +- 21 s of the entry is not reproduced.
+- Kepler-30 b, d: the entry counted them as measured. The 17 printed transits give 30 +- 26 s (our timing), 71 +- 26 s (against Rowe et al. 2015) or 19 +- 23 s (against Holczer et al. 2016), so they are open now.
+- The group mean of the planets still open was looked at after the results were known.
+
+Rowe et al. 2014, planet by planet
+- Uses the match of its quarters: the printed values fit the first twelve quarters, not ten as the paper says. The noise model was learnt on 237 objects of the paper that are not judged.
+- 17 planets are confirmed alone (11 of them also if the noise is allowed heavy tails), 38 when all planets of a star are taken together, 42 by either test; none on TDB. Kepler-231 b is about 450 s off for another reason.
+- Changes after seeing results: 13 planets first came out as "off for another reason"; 12 of them went back to open because the printed time itself does not disagree with both clocks. Kepler-96 b (Marcy et al. 2014) passed and was set back to open because its two comparisons differ.
+- Kepler-247 b and c first came out as on TDB against Rowe et al. 2015. For that star the 2015 list turned out to be on the old clock too (it repeats the 2014 times); timed on repaired light curves, planet c is 60 +- 8 s early. So Rowe et al. 2015 is on the right clock as a set, but not for every star.
+- Share of planets not on UTC: best value 0; 95% limit 2.1% (likelihood) or 4.2% (flat prior) for all planets, 4.0 or 7.1% with one planet per star, up to 10% if the noise is overestimated by a quarter. It is weaker for periods above 30 days (22 or 30%).
+- Controls: Morton et al. 2016, 1,142 planets: 118 right, 0 wrong, 8 "other". Q1-Q8 table, 1,633 objects: 109 right, 2 wrong, 42 "other". For planets with transit timing variations the method errs more often (6 of 155), and none is confirmed that way.
+
+HATNet and HATSouth papers
+- Light curves come from the teams' data pages; for 42 planets they were compared with the journal tables and are the same.
+- Survey photometry: for 45 of the 51 planets the printed times equal BJD computed from the frames' UTC dates, so it is on UTC as stated.
+- Follow-up photometry: 102 light curves from Las Cumbres telescopes were matched to the public exposure log. A separate program repeated 94 nights and agreed on 93; the last differs by exactly one exposure interval (HATS-39, JD 2457337), an ambiguity of regular exposures. One night of GROND at ESO (HATS-6 b) is on TDB.
+- T0 mixes both: refits of the printed tables return the printed T0 (median difference 0.27 printed errors), and the shift follows from the share of each light curve in that fit, good to about 7 s for mixed planets.
+- Among the eight planets on mixed clocks the UTC share is mostly the survey photometry (all of it for HATS-28, 65 and 68 b), checked against the survey's own frame dates, not against an outside log.
+- HATS-69 b: refits of its light curves give a T0 12 to 56 s later than printed, depending on the fit (printed uncertainty 45 s), so a separate conversion of T0 is not excluded there. For HATS-6 b it is (2 to 4 s, printed uncertainty 7 s).
+- Open means that more than 20% of the weight of T0 comes from light curves without a public exposure log. By the letter of the plan five of these (HATS-37 A, 39, 55, 56, 58 A) would count as TDB; the stricter reading was chosen after a first look.
+- Independent transits cannot decide it: 54 +- 12 s for 49 planets, equally good for "all UTC" and for the mix found here.
+- HATS-18 b (not a default row of this class) needs 27 s, which explains part of what Southworth et al. 2022 found.
+- From 2017 on, the TDB light curves are 1.5 s early instead of 0.4 s; a leap second that was not added would do that (our reading).
+- hatsouth.org has the light curve files of HATS-34 and HATS-35 interchanged.
+
+Published uses
+- The search read about 700 arXiv papers for the printed digits, so rounded or converted values can be missed; about 60 papers of low priority were not fetched. "None found" does not mean none exist.
+- "Changed" means: crosses 3 sigma or moves by more than 1 sigma after only the time is corrected.
+- WASP-161 b is not a clock error (the listed time is 130 minutes early, Maciejewski et al. 2023). ExoClock IV (arXiv:2511.14407) lists its quadratic term, -578.1 +- 6.4, among the significant ones; with the right time it is -1.4 +- 13.6 (1e-9 d per orbit squared). The authors note that inconsistencies remain.
+- HATS-18 b (arXiv:2508.18355) and HAT-P-12 b (arXiv:2503.10441) could not be decided.
+- If each UTC time with a printed error (775 usable) were joined unconverted to today's best orbit, a false period change above 3 sigma would appear for two planets: HAT-P-68 b and HAT-P-12 b.
+- Other papers with times on UTC under a TDB label: Mazeh et al. 2013 (70 +- 4 s), and Kepler-39 b and 40 b in Southworth 2012 (66 +- 10 and 60 +- 14 s).
+- Holczer et al. 2016 is right on average, but single planets scatter by about 33 s; allow for that when using one planet.
+
+Other departures from the plan
+- For planets whose papers print no single transits, long cadence was replaced by short cadence for Kepler-65 after a first look; the verdict for planet c is the same with both.
+- Rowe et al. 2015 was added as a second reference with the right clock.
+- For the simulated period changes a first version with short baselines was replaced.

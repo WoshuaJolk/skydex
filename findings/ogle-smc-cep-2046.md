@@ -87,7 +87,8 @@ known_check:
   - 'Tables of irregular period changes in Magellanic Cepheids (Rathour et al. 2025, 2026) and of EROS-2 double-mode Cepheids (Marquette et al. 2009)'
   - 'The text and online tables of Smolec et al. (2023) on overtone Cepheids of both Clouds, searched by name'
   - AAVSO VSX, through VizieR
-  result: 'No earlier report of these changes found. OGLE lists the star in 1999 and 2010 as a double-mode Cepheid (first and second overtone) and in 2015 as a single-mode one (first overtone), without a remark. VSX lists it as a possible Cepheid with G 17.27 to 17.80. It is not in the tables of Rathour et al. or Marquette et al., nor in those of Smolec et al., which list only stars with extra signals. Related Skydex entries on other Cepheids whose swing changes: tyc-7662-1647-1-swing-grows-and-collapses and asassn-v-j183007-cepheid-swing-changes. Not checked: SIMBAD, which was offline on 2026-12-23, 24 and 26.'
+  - 'Added after posting: every journal table in VizieR within 2 arcsec of the star (24 tables)'
+  result: 'No earlier report of these changes found. OGLE lists the star in 1999 and 2010 as a double-mode Cepheid (first and second overtone) and in 2015 as a single-mode one (first overtone), without a remark. VSX lists it as a possible Cepheid with G 17.27 to 17.80. It is not in the tables of Rathour et al. or Marquette et al., nor in those of Smolec et al., which list only stars with extra signals. Suveges & Anderson (2018) analysed its OGLE light and list a weak second signal at 1.623 days, without a remark on the swing. Related Skydex entries on other Cepheids whose swing changes: tyc-7662-1647-1-swing-grows-and-collapses and asassn-v-j183007-cepheid-swing-changes. Not checked: SIMBAD, which was offline on 2026-12-23, 24 and 26.'
 reported_to: not yet
 ---
 
@@ -117,7 +118,11 @@ Cepheids swell and shrink in a steady rhythm. This one, in the Small Magellanic 
 | TESS losing sensitivity | the wave fell by about 70% from 2018 to 2023-25, four steady Cepheids nearby by at most 22% |
 
 ## Limits
-Everything before 2014 rests on OGLE alone, the last fade on TESS alone (scale good to about 20%). One return does not prove a rhythm. The cause is unknown. Someone may have noticed the changes before: Smolec et al. (2023) very probably analysed this star, but list only stars with extra signals.
+Everything before 2014 rests on OGLE alone, the last fade on TESS alone (scale good to about 20%). One return does not prove a rhythm. The cause is unknown. Someone may have noticed the changes before: Smolec et al. (2023) very probably analysed this star, but list only stars with extra signals. Suveges & Anderson (2018, MNRAS 478, 1425) did analyse it, with a method that follows slow changes of the pulsation; their table gives a second signal at 1.623 days (false-alarm probability 0.4%, type unknown), not the change of swing. We have not tested that signal.
 
 ## Discussion
 Strong slow changes are known in V473 Lyrae (Molnar & Szabados 2014), Polaris (Bruntt et al. 2008) and some OGLE overtone Cepheids (Soszynski et al. 2015; Smolec et al. 2023). Soszynski et al. also list three Cepheids whose pulsation seemed to stop. In Cepheids with two overtones and changing swings, one pulsation peaks when the other is weakest (Moskalik & Kolaczkowski 2009); here both faded, the second one later, and by 2016 only the main one had returned. Related on Skydex: TYC 7662-1647-1 and ASASSN-V J183007.85-124008.1, by Josh Ludan.
+
+## Corrections
+
+- 2026-12-26: Added Suveges & Anderson (2018), who analysed this star's OGLE light before us. We had missed their table. The measurements and the claim are unchanged.

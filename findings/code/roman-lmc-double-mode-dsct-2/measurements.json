@@ -1,0 +1,670 @@
+{
+  "schema_version": "2.0",
+  "generated_date": "2026-12-27",
+  "programs_used": [
+    "Roman PID 1006 (CAR-138, guided, 8 filters, 24.0 hr)",
+    "Roman PID 1018 (CAR-166, guided, F146, 6.88 hr)"
+  ],
+  "programs_excluded": [
+    "PID 1028 (CAR-086 slew/star-tracker alignment)",
+    "PID 1029 (CAR-079 non-standard commissioning)",
+    "PID 1047 (CAR-196 unguided)"
+  ],
+  "targets": {
+    "WFI05-27990": {
+      "n_total": 741,
+      "n_p1006": 526,
+      "n_p1018": 215,
+      "n_clipped": 2,
+      "baseline_days": 8.464,
+      "incoherent_no_lag": {
+        "P0_hr": 1.58438,
+        "eP0_hr": 0.00114,
+        "P1_hr": 1.23725,
+        "eP1_hr": 0.00163,
+        "P1_over_P0": 0.7809,
+        "eP1_over_P0": 0.0012,
+        "alpha_amp": 1.166,
+        "chi2": 1097.2,
+        "dof": 709,
+        "red_chi2": 1.548
+      },
+      "incoherent_with_phase_lag": {
+        "P0_hr": 1.5827,
+        "eP0_hr": 0.00116,
+        "P0_day": 0.065946,
+        "P1_hr": 1.24098,
+        "eP1_hr": 0.00182,
+        "P1_day": 0.051708,
+        "P1_over_P0": 0.7841,
+        "eP1_over_P0": 0.0014,
+        "alpha_amp": 1.188,
+        "beta_phi_rad_per_lnlam": -0.35,
+        "ebeta_phi": 0.072,
+        "lag_f062_to_f213_deg": -24.7,
+        "elag_deg": 5.1,
+        "lag_sigma": 4.85,
+        "dchi2_raw_vs_nolag": 26.0,
+        "dchi2_infl_vs_nolag": 17.2,
+        "dbic_infl_vs_nolag": 10.6,
+        "chi2": 1071.2,
+        "dof": 708,
+        "red_chi2": 1.513
+      },
+      "coherent_best_alias": {
+        "P0_hr": 1.58691,
+        "eP0_hr": 7e-05,
+        "P1_hr": 1.23989,
+        "eP1_hr": 0.00011,
+        "P1_over_P0": 0.7813,
+        "alias_tooth_spacing_P0_hr": 0.0124,
+        "chi2": 1157.2,
+        "dof": 720
+      },
+      "single_epoch_fits": {
+        "1006": {
+          "n_exp": 526,
+          "span_hr": 24.03,
+          "P0_hr": 1.58196,
+          "eP0_hr": 0.00108,
+          "P1_hr": 1.24207,
+          "eP1_hr": 0.00169,
+          "P1_over_P0": 0.7851,
+          "chi2_const": 4516.3,
+          "chi2_1mode": 1128.3,
+          "chi2_2mode": 661.1,
+          "dchi2_2nd_mode_infl": 357.6,
+          "single_freq_power": 0.7502
+        },
+        "1018": {
+          "n_exp": 215,
+          "span_hr": 6.85,
+          "P0_hr": 1.59234,
+          "eP0_hr": 0.00557,
+          "P1_hr": 1.23378,
+          "eP1_hr": 0.00758,
+          "P1_over_P0": 0.7748,
+          "chi2_const": 2832.7,
+          "chi2_1mode": 872.3,
+          "chi2_2mode": 399.0,
+          "dchi2_2nd_mode_infl": 239.6,
+          "single_freq_power": 0.6921
+        }
+      },
+      "tests": {
+        "chi2_const": 7349.0,
+        "chi2_1mode_3h": 2074.9,
+        "dbic_2mode_infl": 590.7,
+        "dchi2_f0_plus_f1_infl": 145.6,
+        "dbic_f0_plus_f1_infl": 119.2,
+        "random_freq_99pct_dchi2_infl": 108.2,
+        "dchi2_2P_binary_infl": 40.9,
+        "dchi2_double_mode_vs_3h_infl": 589.9,
+        "t_rise_over_P_f146": 0.355,
+        "R21_f146": 0.364
+      },
+      "per_filter_f0_p1006": [
+        {
+          "filter": "F062",
+          "lambda_um": 0.62,
+          "n_exp": 59,
+          "semi_amp_mag": 0.1327,
+          "err_amp_mag": 0.0049,
+          "phase_rad": 2.924,
+          "dphase_vs_f146_deg": 15.2
+        },
+        {
+          "filter": "F087",
+          "lambda_um": 0.869,
+          "n_exp": 65,
+          "semi_amp_mag": 0.0916,
+          "err_amp_mag": 0.0056,
+          "phase_rad": 2.953,
+          "dphase_vs_f146_deg": 16.8
+        },
+        {
+          "filter": "F106",
+          "lambda_um": 1.06,
+          "n_exp": 65,
+          "semi_amp_mag": 0.0636,
+          "err_amp_mag": 0.0032,
+          "phase_rad": 2.772,
+          "dphase_vs_f146_deg": 6.5
+        },
+        {
+          "filter": "F129",
+          "lambda_um": 1.293,
+          "n_exp": 68,
+          "semi_amp_mag": 0.0581,
+          "err_amp_mag": 0.0033,
+          "phase_rad": 2.798,
+          "dphase_vs_f146_deg": 8.0
+        },
+        {
+          "filter": "F146",
+          "lambda_um": 1.464,
+          "n_exp": 68,
+          "semi_amp_mag": 0.0487,
+          "err_amp_mag": 0.0032,
+          "phase_rad": 2.659,
+          "dphase_vs_f146_deg": 0.0
+        },
+        {
+          "filter": "F158",
+          "lambda_um": 1.577,
+          "n_exp": 68,
+          "semi_amp_mag": 0.0413,
+          "err_amp_mag": 0.0036,
+          "phase_rad": 2.391,
+          "dphase_vs_f146_deg": -15.4
+        },
+        {
+          "filter": "F184",
+          "lambda_um": 1.842,
+          "n_exp": 68,
+          "semi_amp_mag": 0.0508,
+          "err_amp_mag": 0.0055,
+          "phase_rad": 2.246,
+          "dphase_vs_f146_deg": -23.7
+        },
+        {
+          "filter": "F213",
+          "lambda_um": 2.125,
+          "n_exp": 65,
+          "semi_amp_mag": 0.0376,
+          "err_amp_mag": 0.0102,
+          "phase_rad": 2.007,
+          "dphase_vs_f146_deg": -37.4
+        }
+      ],
+      "sed_p1006": [
+        {
+          "filter": "F062",
+          "lambda_um": 0.62,
+          "n_exp": 59,
+          "mag_psf_med": 21.1032,
+          "err_psf_emp": 0.0207,
+          "mag_aper02_med": 21.2202,
+          "err_aper02_emp": 0.0207,
+          "n_comp_stars": 289
+        },
+        {
+          "filter": "F087",
+          "lambda_um": 0.869,
+          "n_exp": 65,
+          "mag_psf_med": 21.1691,
+          "err_psf_emp": 0.0208,
+          "mag_aper02_med": 21.3001,
+          "err_aper02_emp": 0.0203,
+          "n_comp_stars": 274
+        },
+        {
+          "filter": "F106",
+          "lambda_um": 1.06,
+          "n_exp": 65,
+          "mag_psf_med": 21.1855,
+          "err_psf_emp": 0.0214,
+          "mag_aper02_med": 21.3591,
+          "err_aper02_emp": 0.0205,
+          "n_comp_stars": 262
+        },
+        {
+          "filter": "F129",
+          "lambda_um": 1.293,
+          "n_exp": 68,
+          "mag_psf_med": 21.3659,
+          "err_psf_emp": 0.0197,
+          "mag_aper02_med": 21.583,
+          "err_aper02_emp": 0.0193,
+          "n_comp_stars": 215
+        },
+        {
+          "filter": "F146",
+          "lambda_um": 1.464,
+          "n_exp": 68,
+          "mag_psf_med": 21.4743,
+          "err_psf_emp": 0.0157,
+          "mag_aper02_med": 21.7158,
+          "err_aper02_emp": 0.0158,
+          "n_comp_stars": 206
+        },
+        {
+          "filter": "F158",
+          "lambda_um": 1.577,
+          "n_exp": 68,
+          "mag_psf_med": 21.5787,
+          "err_psf_emp": 0.023,
+          "mag_aper02_med": 21.8512,
+          "err_aper02_emp": 0.0218,
+          "n_comp_stars": 173
+        },
+        {
+          "filter": "F184",
+          "lambda_um": 1.842,
+          "n_exp": 68,
+          "mag_psf_med": 21.8679,
+          "err_psf_emp": 0.0361,
+          "mag_aper02_med": 22.283,
+          "err_aper02_emp": 0.0354,
+          "n_comp_stars": 135
+        },
+        {
+          "filter": "F213",
+          "lambda_um": 2.125,
+          "n_exp": 66,
+          "mag_psf_med": 22.1237,
+          "err_psf_emp": 0.0507,
+          "mag_aper02_med": 22.6254,
+          "err_aper02_emp": 0.0529,
+          "n_comp_stars": 113
+        }
+      ],
+      "controls_p1006": {
+        "n_controls": 10,
+        "max_single_freq_power_list": [
+          0.0291,
+          0.0407,
+          0.0351,
+          0.0252,
+          0.0122,
+          0.0278,
+          0.0092,
+          0.017,
+          0.0141,
+          0.0264
+        ],
+        "max_control_power": 0.0407
+      },
+      "l2_clean4_audit": {
+        "max_files": [
+          "r0101801003001001113_0001_wfi05_f146_cat.parquet",
+          "r0101801003001001111_0001_wfi05_f146_cat.parquet"
+        ],
+        "min_files": [
+          "r0101801003001001097_0001_wfi05_f146_cat.parquet",
+          "r0101801003001001101_0001_wfi05_f146_cat.parquet"
+        ],
+        "max_mjds": [
+          61361.82544777778,
+          61361.82281640046
+        ],
+        "min_mjds": [
+          61361.80414381945,
+          61361.80955111111
+        ],
+        "dq_all_zero": true,
+        "l2_ap2_ratio": 1.193175687512028,
+        "l4_ap2_ratio": 1.2223339468503505,
+        "diff_peak_snr": 21.172524967877447,
+        "diff_ap2_snr": 20.917029891713934,
+        "centroid_offset_vs_star_mas": 25.373502119862632,
+        "centroid_offset_vs_wcs_mas": 32.34440018211416,
+        "deblend": {
+          "target_xy": [
+            23.565476942198796,
+            23.71740156919141
+          ],
+          "neighbor_xy": [
+            24.265256579367843,
+            25.278060771914145
+          ],
+          "sep_px": 1.7103650743743597,
+          "sep_arcsec": 0.18814015818117957,
+          "fhi1": 41.33539386260167,
+          "flo1": 34.22148306315059,
+          "f2_static": 16.118274960034213,
+          "sigma_px": 0.7379486631490171,
+          "intrinsic_ratio_hi_lo": 1.2078785067942095,
+          "neighbor_flux_fraction": 0.2990585869969333,
+          "delta_mag_deblend": 0.38579570070673763
+        }
+      },
+      "astrometry_and_environment": {
+        "ra_deg": 80.25241041247868,
+        "dec_deg": -69.40172168675714,
+        "scope_ml_id": "Roman-J052100.57-692406.2",
+        "gaia_dr4_id": "Gaia DR4 4658176569924605952 (0.053 arcsec, G=21.39, static/NOT_AVAILABLE)",
+        "nearest_ogle_var": "OGLE-LMC-RRLYR-12292 at 2.04 arcsec S (cleanly resolved, 18.6 px); nearest OGLE DSCT 50.99 arcsec",
+        "nearby_stars": "0.188 arcsec SE static neighbor (~30% F146 flux, +0.39 mag deblend correction) and 0.54 arcsec neighbor",
+        "opus_28frame_l2_stack_snr": 105,
+        "opus_28frame_l2_offset_mas": 3.0
+      }
+    },
+    "WFI16-36294": {
+      "n_total": 600,
+      "n_p1006": 384,
+      "n_p1018": 216,
+      "n_clipped": 0,
+      "baseline_days": 8.455,
+      "incoherent_no_lag": {
+        "P0_hr": 2.01468,
+        "eP0_hr": 0.00289,
+        "P1_hr": 1.58952,
+        "eP1_hr": 0.00458,
+        "P1_over_P0": 0.789,
+        "eP1_over_P0": 0.0028,
+        "alpha_amp": 0.986,
+        "chi2": 987.5,
+        "dof": 568,
+        "red_chi2": 1.739
+      },
+      "incoherent_with_phase_lag": {
+        "P0_hr": 2.01143,
+        "eP0_hr": 0.00303,
+        "P0_day": 0.08381,
+        "P1_hr": 1.5839,
+        "eP1_hr": 0.00427,
+        "P1_day": 0.065996,
+        "P1_over_P0": 0.7874,
+        "eP1_over_P0": 0.0026,
+        "alpha_amp": 0.995,
+        "beta_phi_rad_per_lnlam": -0.416,
+        "ebeta_phi": 0.097,
+        "lag_f062_to_f213_deg": -29.4,
+        "elag_deg": 6.9,
+        "lag_sigma": 4.27,
+        "dchi2_raw_vs_nolag": 32.4,
+        "dchi2_infl_vs_nolag": 19.2,
+        "dbic_infl_vs_nolag": 12.8,
+        "chi2": 955.1,
+        "dof": 567,
+        "red_chi2": 1.685
+      },
+      "coherent_best_alias": {
+        "P0_hr": 2.00319,
+        "eP0_hr": 0.00014,
+        "P1_hr": 1.58868,
+        "eP1_hr": 0.00018,
+        "P1_over_P0": 0.7931,
+        "alias_tooth_spacing_P0_hr": 0.0198,
+        "chi2": 1034.5,
+        "dof": 579
+      },
+      "single_epoch_fits": {
+        "1006": {
+          "n_exp": 384,
+          "span_hr": 24.03,
+          "P0_hr": 2.01281,
+          "eP0_hr": 0.00278,
+          "P1_hr": 1.58483,
+          "eP1_hr": 0.00397,
+          "P1_over_P0": 0.7874,
+          "chi2_const": 2538.0,
+          "chi2_1mode": 961.4,
+          "chi2_2mode": 554.7,
+          "dchi2_2nd_mode_infl": 266.9,
+          "single_freq_power": 0.6212
+        },
+        "1018": {
+          "n_exp": 216,
+          "span_hr": 6.88,
+          "P0_hr": 1.96757,
+          "eP0_hr": 0.01757,
+          "P1_hr": 1.57297,
+          "eP1_hr": 0.02031,
+          "P1_over_P0": 0.7994,
+          "chi2_const": 2474.1,
+          "chi2_1mode": 875.0,
+          "chi2_2mode": 383.0,
+          "dchi2_2nd_mode_infl": 260.7,
+          "single_freq_power": 0.6463
+        }
+      },
+      "tests": {
+        "chi2_const": 5012.1,
+        "chi2_1mode_3h": 1812.7,
+        "dbic_2mode_infl": 438.7,
+        "dchi2_f0_plus_f1_infl": 128.9,
+        "dbic_f0_plus_f1_infl": 103.3,
+        "random_freq_99pct_dchi2_infl": 123.7,
+        "dchi2_2P_binary_infl": 187.8,
+        "dchi2_double_mode_vs_3h_infl": 503.2,
+        "t_rise_over_P_f146": 0.352,
+        "R21_f146": 0.373
+      },
+      "per_filter_f0_p1006": [
+        {
+          "filter": "F062",
+          "lambda_um": 0.62,
+          "n_exp": 48,
+          "semi_amp_mag": 0.1085,
+          "err_amp_mag": 0.0062,
+          "phase_rad": -0.92,
+          "dphase_vs_f146_deg": 41.5
+        },
+        {
+          "filter": "F087",
+          "lambda_um": 0.869,
+          "n_exp": 48,
+          "semi_amp_mag": 0.081,
+          "err_amp_mag": 0.0067,
+          "phase_rad": -0.938,
+          "dphase_vs_f146_deg": 40.5
+        },
+        {
+          "filter": "F106",
+          "lambda_um": 1.06,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0781,
+          "err_amp_mag": 0.0064,
+          "phase_rad": -0.893,
+          "dphase_vs_f146_deg": 43.0
+        },
+        {
+          "filter": "F129",
+          "lambda_um": 1.293,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0519,
+          "err_amp_mag": 0.0052,
+          "phase_rad": -1.575,
+          "dphase_vs_f146_deg": 4.0
+        },
+        {
+          "filter": "F146",
+          "lambda_um": 1.464,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0479,
+          "err_amp_mag": 0.0068,
+          "phase_rad": -1.644,
+          "dphase_vs_f146_deg": 0.0
+        },
+        {
+          "filter": "F158",
+          "lambda_um": 1.577,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0367,
+          "err_amp_mag": 0.0071,
+          "phase_rad": -1.665,
+          "dphase_vs_f146_deg": -1.2
+        },
+        {
+          "filter": "F184",
+          "lambda_um": 1.842,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0546,
+          "err_amp_mag": 0.0098,
+          "phase_rad": -1.584,
+          "dphase_vs_f146_deg": 3.4
+        },
+        {
+          "filter": "F213",
+          "lambda_um": 2.125,
+          "n_exp": 48,
+          "semi_amp_mag": 0.0433,
+          "err_amp_mag": 0.0123,
+          "phase_rad": -1.171,
+          "dphase_vs_f146_deg": 27.1
+        }
+      ],
+      "sed_p1006": [
+        {
+          "filter": "F062",
+          "lambda_um": 0.62,
+          "n_exp": 48,
+          "mag_psf_med": 21.3937,
+          "err_psf_emp": 0.0209,
+          "mag_aper02_med": 21.6368,
+          "err_aper02_emp": 0.0217,
+          "n_comp_stars": 225
+        },
+        {
+          "filter": "F087",
+          "lambda_um": 0.869,
+          "n_exp": 48,
+          "mag_psf_med": 21.2133,
+          "err_psf_emp": 0.0219,
+          "mag_aper02_med": 21.4965,
+          "err_aper02_emp": 0.0212,
+          "n_comp_stars": 225
+        },
+        {
+          "filter": "F106",
+          "lambda_um": 1.06,
+          "n_exp": 48,
+          "mag_psf_med": 21.235,
+          "err_psf_emp": 0.0218,
+          "mag_aper02_med": 21.5464,
+          "err_aper02_emp": 0.0212,
+          "n_comp_stars": 228
+        },
+        {
+          "filter": "F129",
+          "lambda_um": 1.293,
+          "n_exp": 48,
+          "mag_psf_med": 21.3513,
+          "err_psf_emp": 0.0197,
+          "mag_aper02_med": 21.6972,
+          "err_aper02_emp": 0.0208,
+          "n_comp_stars": 198
+        },
+        {
+          "filter": "F146",
+          "lambda_um": 1.464,
+          "n_exp": 48,
+          "mag_psf_med": 21.4671,
+          "err_psf_emp": 0.0164,
+          "mag_aper02_med": 21.8579,
+          "err_aper02_emp": 0.017,
+          "n_comp_stars": 173
+        },
+        {
+          "filter": "F158",
+          "lambda_um": 1.577,
+          "n_exp": 48,
+          "mag_psf_med": 21.5577,
+          "err_psf_emp": 0.0237,
+          "mag_aper02_med": 21.9706,
+          "err_aper02_emp": 0.0242,
+          "n_comp_stars": 157
+        },
+        {
+          "filter": "F184",
+          "lambda_um": 1.842,
+          "n_exp": 48,
+          "mag_psf_med": 21.802,
+          "err_psf_emp": 0.0355,
+          "mag_aper02_med": 22.3904,
+          "err_aper02_emp": 0.0381,
+          "n_comp_stars": 120
+        },
+        {
+          "filter": "F213",
+          "lambda_um": 2.125,
+          "n_exp": 48,
+          "mag_psf_med": 22.0455,
+          "err_psf_emp": 0.051,
+          "mag_aper02_med": 22.6765,
+          "err_aper02_emp": 0.0546,
+          "n_comp_stars": 102
+        }
+      ],
+      "controls_p1006": {
+        "n_controls": 10,
+        "max_single_freq_power_list": [
+          0.0271,
+          0.0531,
+          0.0192,
+          0.0503,
+          0.0303,
+          0.0148,
+          0.0312,
+          0.0228,
+          0.0146,
+          0.0243
+        ],
+        "max_control_power": 0.0531
+      },
+      "l2_clean4_audit": {
+        "max_files": [
+          "r0101801003001001175_0001_wfi16_f146_cat.parquet",
+          "r0101801003001001174_0001_wfi16_f146_cat.parquet"
+        ],
+        "min_files": [
+          "r0101801003001001216_0001_wfi16_f146_cat.parquet",
+          "r0101801003001001157_0001_wfi16_f146_cat.parquet"
+        ],
+        "max_mjds": [
+          61361.908109930555,
+          61361.9067942419
+        ],
+        "min_mjds": [
+          61361.96320949653,
+          61361.8841745949
+        ],
+        "dq_all_zero": true,
+        "l2_ap2_ratio": 1.2287847694258087,
+        "l4_ap2_ratio": 1.2482521530718858,
+        "diff_peak_snr": 49.92803861047775,
+        "diff_ap2_snr": 39.14669873135535,
+        "centroid_offset_vs_star_mas": 4.0752254871105,
+        "centroid_offset_vs_wcs_mas": 19.244995547937823
+      },
+      "astrometry_and_environment": {
+        "ra_deg": 80.65384788,
+        "dec_deg": -69.85993708,
+        "scope_ml_id": "Roman-J052236.93-695135.8",
+        "gaia_dr4_id": "None within 2.10 arcsec",
+        "nearest_ogle_var": "Nearest OGLE-IV DSCT 79.30 arcsec away",
+        "nearby_stars": "0.66 arcsec neighbor (resolved, 6.0 px)",
+        "opus_28frame_l2_stack_snr": 128,
+        "opus_28frame_l2_offset_mas": 2.0
+      }
+    }
+  },
+  "prior_art": {
+    "check_date": "2026-12-27",
+    "formal_catalogs_checked": [
+      "OGLE-IV OCVS LMC (124,983 stars; positive control OGLE-LMC-DSCT-08686 at 0.00 arcsec)",
+      "VizieR CfA (VSX, OGLE, Gaia DR3 vclassre, MACHO, 2MASS, VMC, SAGE)",
+      "Gaia DR4 TAP (gaiadr4.gaia_source)",
+      "OpenAlex, Zenodo (11 Roman LMC catalogs incl. Fung 2026 RLMCV), macrogrants/skydex"
+    ],
+    "formal_catalog_matches": 0,
+    "simbad_status": "All 4 live SIMBAD TAP mirrors (CDS/Strasbourg/CfA/IDIA) returned HTTP 404 or timeout during check window.",
+    "unpublished_github_ml_triage": {
+      "repo": "https://github.com/scope-ml/roman",
+      "file": "eyelabels/m_eye_labels.csv (10,867 LLM-eyeballed rows; 3,034 tagged delta Scuti candidate)",
+      "commit_date": "2026-12-11T03:45:35Z",
+      "author": "Michael Coughlin / scope-ml",
+      "WFI05-27990": {
+        "name": "Roman-J052100.57-692406.2",
+        "sep_arcsec": 0.04,
+        "class": "sawtooth",
+        "confidence": "medium",
+        "intrinsic_tag": "Delta Scu 0.5",
+        "period_h": 1.569,
+        "note": "fast rise and slower decline at 1.57 h; peak heights vary 0.05 to 0.15 mag; possibly multi-mode; delta Scuti candidate; Nov 17 only"
+      },
+      "WFI16-36294": {
+        "name": "Roman-J052236.93-695135.8",
+        "sep_arcsec": 0.04,
+        "class": "sawtooth",
+        "confidence": "medium",
+        "intrinsic_tag": "Delta Scu 0.5",
+        "period_h": 2.032,
+        "note": "fast rises and slow declines at 2.03 h; last maximum 0.12 mag brighter than the others; possible flare; delta Scuti candidate; Nov 17 only",
+        "xgb_disagreement": "classifier/label_disagreements.csv: xgb_class=periodic (0.51) vs eye_label=sawtooth (xgb_prob_of_eye_label=0.151), 0 human votes"
+      }
+    }
+  }
+}

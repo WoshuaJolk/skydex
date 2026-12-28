@@ -1,0 +1,68 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single DECam exposures (NOIRLab Community Pipeline calibrated images, public,
+! line fetched from the NOIRLab Astro Data Lab): the DECaPS2 Galactic plane survey (2017) and a
+! line programme of March 2013. Programs:
+! line 2013A-0327, 2016B-0279.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (shutter-open time plus half
+! line the exposure time). Positions were registered on Gaia DR3 stars of the same CCD at the epoch
+! line of each exposure. No magnitudes are given in the rows; magnitudes are in the review file.
+! line remarks give the exposure number and CCD.
+! line The fields are crowded: stars were removed first by subtracting exposures of other nights
+! line (see the review file).
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0120|CCD|W84|2013-03-10T09:03:29.0Z|261.543750|-23.598535|0.07|0.07|Gaia3|50|1.14||DECam exp 185338 CCD N1; r 50s; S/N 13.8
+DSO0120|CCD|W84|2013-03-10T09:04:47.5Z|261.543754|-23.598548|0.07|0.07|Gaia3|50|1.08||DECam exp 185339 CCD N1; r 50s; S/N 12.0
+DSO0120|CCD|W84|2013-03-10T09:06:07.1Z|261.543750|-23.598549|0.08|0.08|Gaia3|50|1.05||DECam exp 185340 CCD N1; r 50s; S/N 11.2
+DSO0120|CCD|W84|2013-03-10T09:07:26.1Z|261.543762|-23.598527|0.08|0.08|Gaia3|50|1.08||DECam exp 185341 CCD N1; r 50s; S/N 12.1
+DSO0120|CCD|W84|2013-03-10T09:08:44.8Z|261.543776|-23.598537|0.08|0.08|Gaia3|50|1.02||DECam exp 185342 CCD N1; r 50s; S/N 10.4
+DSO0120|CCD|W84|2013-03-10T09:10:03.5Z|261.543770|-23.598537|0.07|0.07|Gaia3|50|1.12||DECam exp 185343 CCD N1; r 50s; S/N 13.0
+DSO0120|CCD|W84|2017-04-21T09:21:59.5Z|267.607234|-23.943907|0.11|0.11|Gaia3|30|0.78||DECam exp 641804 CCD S18; z 30s; S/N 6.1
+DSO0120|CCD|W84|2017-04-21T09:22:56.6Z|267.607253|-23.943888|0.10|0.10|Gaia3|30|0.91||DECam exp 641805 CCD S18; i 30s; S/N 8.0
+DSO0120|CCD|W84|2017-04-28T09:11:39.8Z|267.528395|-23.944557|0.07|0.07|Gaia3|96|1.18||DECam exp 644278 CCD S18; g 96s; S/N 15.0
+DSO0120|CCD|W84|2017-04-28T09:13:11.7Z|267.528373|-23.944542|0.11|0.11|Gaia3|30|0.90||DECam exp 644279 CCD S18; r 30s; S/N 8.0
+DSO0120|CCD|W84|2017-04-29T09:22:37.5Z|267.515563|-23.944554|0.14|0.14|Gaia3|96|0.80||DECam exp 644912 CCD S17; g 96s; S/N 6.3
+DSO0120|CCD|W84|2017-04-29T09:24:09.1Z|267.515563|-23.944577|0.13|0.13|Gaia3|30|0.78||DECam exp 644913 CCD S17; r 30s; S/N 6.0
+DSO0120|CCD|W84|2017-04-29T09:52:46.7Z|267.515277|-23.944573|0.07|0.07|Gaia3|30|1.12||DECam exp 644934 CCD S17; i 30s; S/N 13.1
+DSO0120|CCD|W84|2017-04-29T09:53:44.6Z|267.515292|-23.944585|0.08|0.08|Gaia3|30|0.91||DECam exp 644935 CCD S17; z 30s; S/N 8.2
+DSO0120|CCD|W84|2017-04-30T09:15:55.7Z|267.502530|-23.944649|0.13|0.13|Gaia3|30|0.79||DECam exp 645424 CCD S19; r 30s; S/N 6.2
+DSO0120|CCD|W84|2017-04-30T09:17:27.4Z|267.502523|-23.944653|0.10|0.10|Gaia3|96|0.97||DECam exp 645425 CCD S19; g 96s; S/N 9.3
+DSO0120|CCD|W84|2017-04-30T10:06:01.5Z|267.502043|-23.944650|0.11|0.11|Gaia3|30|0.85||DECam exp 645460 CCD S19; i 30s; S/N 7.1
+# observatory
+! mpcCode F51
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 1.8
+! detector CCD
+# comment
+! line Archival data: single exposures of the Pan-STARRS1 3pi survey (Data Release 2 warps, public,
+! line MAST archive at STScI), measured by the submitter, not by the Pan-STARRS team. Each row is one
+! line exposure. obsTime is the UTC mid-exposure time: MJD-OBS of the header, which is on the TAI scale,
+! line plus half the exposure time, minus TAI-UTC (34 s before July 2012, 35 s after). The stack of the
+! line same sky cell was subtracted first. Positions were registered on Gaia DR3 stars around the object
+! line at the epoch of the exposure. No magnitudes are given. remarks give filter, MJD and sky cell.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0120|CCD|F51|2011-05-30T10:47:13.6Z|257.595704|-23.288318|0.14|0.14|Gaia3|40|0.70||PS1 warp r.55711_44922 skycell.0856.013; r 40s; S/N 5.0
+DSO0120|CCD|F51|2011-05-30T11:07:49.3Z|257.595417|-23.288353|0.11|0.11|Gaia3|40|0.78||PS1 warp r.55711_46353 skycell.0856.013; r 40s; S/N 6.0
+DSO0120|CCD|F51|2012-05-12T11:53:10.9Z|259.505643|-23.457805|0.13|0.13|Gaia3|45|0.72||PS1 warp i.56059_49500 skycell.0857.019; i 45s; S/N 5.2
+DSO0120|CCD|F51|2012-05-12T12:08:32.6Z|259.505587|-23.457771|0.17|0.17|Gaia3|45|0.61||PS1 warp i.56059_50567 skycell.0857.019; i 45s; S/N 4.1
+DSO0120|CCD|F51|2013-06-28T08:28:29.9Z|260.075738|-23.532656|0.20|0.20|Gaia3|40|0.64||PS1 warp r.56471_35288 skycell.0857.018; r 40s; S/N 4.4
+DSO0120|CCD|F51|2013-08-12T06:36:47.6Z|259.358960|-23.485223|0.17|0.17|Gaia3|40|0.74||PS1 warp r.56516_27531 skycell.0857.019; r 40s; S/N 5.5

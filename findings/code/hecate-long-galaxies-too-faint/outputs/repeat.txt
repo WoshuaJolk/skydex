@@ -1,0 +1,83 @@
+What the programs of the first repeat printed, 28 December 2026. Half lengths in arcseconds; dex = powers of ten.
+
+######## 1. atlas: the list against z0MGS, by length and edge-on
+spirals of the study: 5582, in the atlas 3335, with ellipse values and good 12 micrometers there: 2935
+== 12 micrometers: light missing in the list against the atlas, set against half length 8 to 20 arcseconds (percent; number of galaxies)
+  as listed                              8-20: +0% (93) 20-30: +8% (539) 30-40: +20% (691) 40-55: +31% (737) 55-75: +46% (478) 75-110: +63% (284) 110-400: +82% (113)
+  printed term undone (0.016)            8-20: +0% (93) 20-30: -5% (539) 30-40: -6% (691) 40-55: -9% (737) 55-75: -10% (478) 75-110: -13% (284) 110-400: -10% (113)
+  slightly larger term undone (0.0167)   8-20: +0% (93) 20-30: -5% (539) 30-40: -7% (691) 40-55: -11% (737) 55-75: -13% (478) 75-110: -18% (284) 110-400: -19% (113)
+  forced photometry (their reference)    8-20: +0% (60) 20-30: +1% (305) 30-40: +3% (391) 40-55: +18% (437) 55-75: +46% (248) 75-110: +85% (150) 110-400: +90% (55)
+  straight line up to 200 arcseconds: listed light falls by 0.0154 magnitudes per arcsecond, scatter 0.206; the term is 0.016
+== 22 micrometers: light missing in the list against the atlas, set against half length 8 to 20 arcseconds (percent; number of galaxies)
+  as listed                              8-20: +0% (92) 20-30: +3% (515) 30-40: +10% (682) 40-55: +20% (725) 55-75: +33% (473) 75-110: +49% (284) 110-400: +69% (112)
+  printed term undone (0.013)            8-20: +0% (92) 20-30: -7% (515) 30-40: -10% (682) 40-55: -14% (725) 55-75: -16% (473) 75-110: -23% (284) 110-400: -23% (112)
+  slightly larger term undone (0.0137)   8-20: +0% (92) 20-30: -8% (515) 30-40: -12% (682) 40-55: -16% (725) 55-75: -20% (473) 75-110: -28% (284) 110-400: -33% (112)
+  forced photometry (their reference)    8-20: +0% (60) 20-30: -2% (288) 30-40: +5% (384) 40-55: +25% (429) 55-75: +51% (238) 75-110: +77% (146) 110-400: +82% (53)
+  straight line up to 200 arcseconds: listed light falls by 0.0113 magnitudes per arcsecond, scatter 0.205; the term is 0.013
+== edge-on minus from above at the SAME LENGTH, half length 20 to 60 arcseconds (bins 20-28, 28-36, 36-46, 46-60, weighted by their errors): light missing edge-on in the list
+  atlas over list, 12 micrometers               +0.035 +- 0.007 dex = 8% +- 1
+  atlas over list, 22 micrometers               -0.023 +- 0.008 dex = -5% +- 2
+  60 micrometers over list, all                 +0.131 +- 0.012 dex = 26% +- 2
+  radio light over list, all                    +0.165 +- 0.020 dex = 32% +- 3
+  60 micrometers over ATLAS (no list in it)     +0.091 +- 0.017 dex = 19% +- 3
+  radio light over ATLAS                        +0.124 +- 0.024 dex = 25% +- 4
+  60 over list, only galaxies of the atlas      +0.128 +- 0.017 dex = 25% +- 3
+
+######## 2. orig: listed values minus WISE's original ones, 24 galaxies drawn by lot
+24 of 60 found; half length 8 to 175 arcseconds
+   3.4 micrometers: listed - original = 0.00151 x half length -0.5290 (printed: 0.001) | 24 galaxies, middle deviation 0.00000, largest 0.0000
+    12 micrometers: listed - original = 0.01673 x half length -1.1518 (printed: 0.016, -1.152) | 24 galaxies, middle deviation 0.00000, largest 0.0000
+    22 micrometers: listed - original = 0.01374 x half length -0.9383 (printed: 0.013, -0.938) | 24 galaxies, middle deviation 0.00000, largest 0.0000
+
+######## 3. planned: at the same light at 2.2 micrometers, distance and type (dex, edge-on minus from above)
+galaxies of the atlas with both values: 2935; from above 469, edge-on 894; middle distance 52 megaparsecs
+  as listed       12 micrometers edge-on: -0.188 (-0.249 to -0.111), middle galaxy -0.181 (-0.246 to -0.112) | radio light -0.014 (-0.145 to +0.123) | 60 micrometers -0.103 (-0.202 to -0.020) | radio minus 12: +0.174 (+0.067 to +0.287) | 60 minus 12: +0.069 (-0.007 to +0.155)
+  formula undone  12 micrometers edge-on: -0.014 (-0.108 to +0.043), middle galaxy -0.099 (-0.164 to -0.031) | radio light -0.014 (-0.140 to +0.128) | 60 micrometers -0.103 (-0.199 to -0.020) | radio minus 12: -0.001 (-0.099 to +0.130) | 60 minus 12: -0.017 (-0.113 to +0.048)
+  atlas           12 micrometers edge-on: -0.076 (-0.130 to -0.015), middle galaxy -0.086 (-0.139 to -0.017) | radio light -0.014 (-0.144 to +0.122) | 60 micrometers -0.103 (-0.205 to -0.023) | radio minus 12: +0.061 (-0.045 to +0.174) | 60 minus 12: -0.023 (-0.113 to +0.046)
+
+######## 4. count: supernovae by tilt, from above, between, edge-on
+4644 spirals with all three lights: from above 676, 40-75 2469, edge-on 1499
+Type II | supernovae by tilt: [45, 130, 53]
+   as listed       edge-on 1.59 times fewer (0.98 to 2.62) | weight of the star light 0.27 +- 0.09 | log likelihood -856.1
+   formula undone  edge-on 1.30 times fewer (0.82 to 2.14) | weight of the star light 0.83 +- 0.12 | log likelihood -830.9
+   atlas           edge-on 1.29 times fewer (0.81 to 2.16) | weight of the star light 0.72 +- 0.12 | log likelihood -828.2
+Types II, Ib and Ic | supernovae by tilt: [62, 154, 64]
+   as listed       edge-on 1.83 times fewer (1.19 to 2.82) | weight of the star light 0.26 +- 0.08 | log likelihood -990.8
+   formula undone  edge-on 1.48 times fewer (0.98 to 2.23) | weight of the star light 0.87 +- 0.11 | log likelihood -956.9
+   atlas           edge-on 1.48 times fewer (0.99 to 2.22) | weight of the star light 0.76 +- 0.11 | log likelihood -955.2
+
+######## 5. samelength: are spirals of the same length equal galaxies at every tilt?
+at the same half length (20 to 60 arcseconds), edge-on minus from above; printed as "missing edge-on"
+  K light (minus 0.4 x K), all           +0.179 +- 0.013 dex = 34% +- 2
+  light at 3.4 micrometers               +0.175 +- 0.017 dex = 33% +- 3
+  distance                               -0.018 +- 0.008 dex = -4% +- 2
+  light at 12 micrometers, atlas         +0.268 +- 0.031 dex = 46% +- 4
+  light at 60 micrometers (seen ones)    +0.076 +- 0.026 dex = 16% +- 5
+at the same K, distance and type: 60 micrometers over the atlas  +0.008 (-0.030 to +0.072), 1871 galaxies
+at the same K, distance and type: radio over the atlas           +0.056 (-0.007 to +0.114), 1494 galaxies
+at the same K, distance and type: 60 over the LIST               +0.119 (+0.069 to +0.169), 1871 galaxies
+
+######## 6. shape, after the second repeat: does the reference lose light by shape, too?
+== 12 micrometers: light over the atlas, edge-on against from above at the same half length
+  20-30: forced photometry 1.15 times (0.95 to 1.26; 71 from above, 44 edge-on) | listed 0.92 times (0.87 to 0.96; 125 from above, 79 edge-on)
+  30-40: forced photometry 1.32 times (1.19 to 1.49; 40 from above, 123 edge-on) | listed 0.93 times (0.86 to 1.00; 98 from above, 210 edge-on)
+  40-55: forced photometry 2.80 times (1.49 to 4.42; 53 from above, 157 edge-on) | listed 0.93 times (0.84 to 1.04; 101 from above, 253 edge-on)
+  55-75: forced photometry 5.76 times (1.75 to 9.03; 31 from above, 98 edge-on) | listed 1.05 times (0.94 to 1.18; 66 from above, 187 edge-on)
+  75-130: forced photometry 2.09 times (0.79 to 6.81; 21 from above, 72 edge-on) | listed 1.13 times (0.91 to 1.36; 39 from above, 138 edge-on)
+== 22 micrometers: light over the atlas, edge-on against from above at the same half length
+  20-30: forced photometry 1.04 times (0.80 to 1.18; 69 from above, 40 edge-on) | listed 1.06 times (1.01 to 1.13; 122 from above, 76 edge-on)
+  30-40: forced photometry 1.34 times (0.98 to 1.60; 39 from above, 117 edge-on) | listed 1.04 times (0.99 to 1.19; 97 from above, 202 edge-on)
+  40-55: forced photometry 1.99 times (1.37 to 2.92; 53 from above, 155 edge-on) | listed 1.06 times (0.98 to 1.17; 101 from above, 245 edge-on)
+  55-75: forced photometry 2.29 times (1.32 to 4.51; 27 from above, 95 edge-on) | listed 1.09 times (0.99 to 1.23; 63 from above, 186 edge-on)
+  75-130: forced photometry 2.50 times (0.79 to 4.64; 21 from above, 68 edge-on) | listed 1.08 times (0.94 to 1.37; 39 from above, 139 edge-on)
+
+######## 7. rest, the last one: galaxy by galaxy, with different things held equal
+12 micrometers (22 in the last column), list over atlas, edge-on (above 75 degrees) minus from above (below 40), percent; minus: too faint edge-on in the list; brackets: 97.5 percent ranges
+== all lengths 2935 spirals
+  equal brightness, distance, type   | as listed -20% (-25 to -12) | undone -0% (-4 to +4) | 22 undone +13% (+9 to +18)
+  equal length                       | as listed -4% (-10 to +2) | undone -5% (-8 to -1) | 22 undone +9% (+3 to +13)
+  equal length and brightness        | as listed +1% (-4 to +8) | undone +2% (-1 to +6) | 22 undone +12% (+7 to +19)
+== half length 20 to 60 2114 spirals
+  equal brightness, distance, type   | as listed -13% (-18 to -10) | undone -3% (-7 to +2) | 22 undone +11% (+6 to +18)
+  equal length                       | as listed -7% (-10 to -3) | undone -7% (-12 to -4) | 22 undone +8% (+2 to +13)
+  equal length and brightness        | as listed -3% (-7 to +2) | undone -1% (-5 to +3) | 22 undone +11% (+5 to +18)

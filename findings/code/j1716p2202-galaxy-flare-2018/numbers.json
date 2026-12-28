@@ -1,0 +1,368 @@
+{
+ "gaia": {
+  "passes": 198,
+  "visits": 59,
+  "first": "2014-09-17",
+  "last": "2020-01-18",
+  "quiet_G": 18.42,
+  "quiet_uJy": 142.5,
+  "scatter_of_a_pass_uJy": 4.0,
+  "brightest_visit_G": 17.78,
+  "brightest_visit": "2018-04-28",
+  "largest_change_in_a_quiet_visit_uJy": 10.8,
+  "added_uJy": {
+   "2017-11-17": [
+    4.6,
+    1.4
+   ],
+   "2017-11-27": [
+    -1.9,
+    1.4
+   ],
+   "2018-01-22": [
+    -4.8,
+    2.8
+   ],
+   "2018-03-18": [
+    95.7,
+    2.8
+   ],
+   "2018-04-28": [
+    116.5,
+    2.8
+   ],
+   "2018-05-09": [
+    105.2,
+    2.8
+   ],
+   "2018-06-27": [
+    53.8,
+    2.8
+   ],
+   "2018-07-05": [
+    47.2,
+    2.3
+   ],
+   "2018-08-18": [
+    29.5,
+    4.0
+   ],
+   "2018-09-14": [
+    17.3,
+    4.0
+   ],
+   "2018-10-13": [
+    14.4,
+    2.8
+   ],
+   "2018-12-10": [
+    2.6,
+    0.7
+   ]
+  },
+  "brighter_by_mag": 0.64
+ },
+ "ztf_g": {
+  "measurements": 586,
+  "quiet_mag": 18.04,
+  "yearly_median_change_percent_2019_2025": [
+   -0.2,
+   -0.3,
+   0.4,
+   0.1,
+   -0.0,
+   -0.3,
+   0.4
+  ],
+  "added_uJy_mean_2018_03_26_to_04_23": 139.5,
+  "first_night_last_night_of_that": [
+   "2018-03-26",
+   "2018-04-21",
+   4
+  ]
+ },
+ "ztf_r": {
+  "measurements": 949,
+  "quiet_mag": 17.76,
+  "yearly_median_change_percent_2019_2025": [
+   0.7,
+   -0.2,
+   -1.0,
+   -0.4,
+   -0.4,
+   0.5,
+   0.7
+  ]
+ },
+ "ztf_i": {
+  "measurements": 268,
+  "quiet_mag": 17.51,
+  "yearly_median_change_percent_2019_2025": [
+   -0.7,
+   -0.6,
+   -0.7,
+   0.6,
+   0.4,
+   1.0
+  ]
+ },
+ "e_fold_days": {
+  "g": 79.5,
+  "r": 63.0,
+  "i": 64.5,
+  "Gaia_G": 69.5
+ },
+ "colour": [
+  {
+   "first": "2018-03-18",
+   "last": "2018-04-17",
+   "mid_mjd": 58210.0,
+   "g_minus_r": -0.27,
+   "e": 0.05,
+   "T_K": 17000,
+   "T_low": 15000,
+   "T_high": 19700,
+   "added_g_uJy": 138.0
+  },
+  {
+   "first": "2018-04-17",
+   "last": "2018-05-02",
+   "mid_mjd": 58232.5,
+   "g_minus_r": -0.24,
+   "e": 0.06,
+   "T_K": 14300,
+   "T_low": 13100,
+   "T_high": 16000,
+   "added_g_uJy": 126.9
+  },
+  {
+   "first": "2018-05-02",
+   "last": "2018-05-24",
+   "mid_mjd": 58251.0,
+   "g_minus_r": -0.18,
+   "e": 0.06,
+   "T_K": 12600,
+   "T_low": 11700,
+   "T_high": 13700,
+   "added_g_uJy": 107.1
+  },
+  {
+   "first": "2018-05-24",
+   "last": "2018-06-14",
+   "mid_mjd": 58272.5,
+   "g_minus_r": -0.3,
+   "e": 0.1,
+   "T_K": 13900,
+   "T_low": 12200,
+   "T_high": 16200,
+   "added_g_uJy": 76.4
+  },
+  {
+   "first": "2018-06-14",
+   "last": "2018-07-14",
+   "mid_mjd": 58298.0,
+   "g_minus_r": -0.3,
+   "e": 0.1,
+   "T_K": 15600,
+   "T_low": 13500,
+   "T_high": 18900,
+   "added_g_uJy": 56.7
+  },
+  {
+   "first": "2018-07-14",
+   "last": "2018-08-24",
+   "mid_mjd": 58333.5,
+   "g_minus_r": -0.36,
+   "e": 0.15,
+   "T_K": 19000,
+   "T_low": 14700,
+   "T_high": 28700,
+   "added_g_uJy": 36.8
+  },
+  {
+   "first": "2018-08-24",
+   "last": "2018-10-19",
+   "mid_mjd": 58382.0,
+   "g_minus_r": -0.43,
+   "e": 0.31,
+   "T_K": 18400,
+   "T_low": 11800,
+   "T_high": 60000,
+   "added_g_uJy": 17.9
+  }
+ ],
+ "alerts": {
+  "detections": 1082,
+  "with_own_alert": 745,
+  "first_own_alert": "2018-09-28",
+  "negative": 1082,
+  "positive": 0,
+  "first": "2018-06-12",
+  "last": "2026-02-05",
+  "reference_ids": [
+   "586120156",
+   "586120256"
+  ],
+  "g": {
+   "reference": "586120156",
+   "exposures": 15,
+   "first": "2018-03-26",
+   "last": "2018-06-21",
+   "deficit_since_2020_uJy": 93.4,
+   "mean_added_light_in_those_weeks_uJy": 104.5
+  },
+  "r": {
+   "reference": "586120256",
+   "exposures": 15,
+   "first": "2018-03-09",
+   "last": "2018-06-09",
+   "deficit_since_2020_uJy": 97.9,
+   "mean_added_light_in_those_weeks_uJy": 94.8
+  }
+ },
+ "decam_mag_against_quiet_years": {
+  "g": {
+   "quiet_images": 11,
+   "quiet_scatter": 0.02,
+   "flare": {
+    "2018-05-16": -0.371,
+    "2018-09-02": -0.072
+   }
+  },
+  "r": {
+   "quiet_images": 11,
+   "quiet_scatter": 0.014,
+   "flare": {
+    "2018-05-15": -0.216,
+    "2018-05-16": -0.219,
+    "2018-09-07": -0.041
+   }
+  },
+  "z": {
+   "quiet_images": 7,
+   "quiet_scatter": 0.022,
+   "flare": {
+    "2018-03-16": -0.152
+   }
+  }
+ },
+ "place": {
+  "passes": 186,
+  "flare_passes": 51,
+  "east_mas": [
+   8.8,
+   0.9
+  ],
+  "north_mas": [
+   1.8,
+   1.0
+  ],
+  "offset_mas": 9.0,
+  "offset_pc": 25,
+  "false_offsets_95_percent_mas": 2.9
+ },
+ "power": {
+  "DL_Mpc": 786,
+  "added_g_mag": 18.54,
+  "absolute_mag": -20.9,
+  "rest_nm": 410,
+  "black_body_erg_s_at_peak": {
+   "11000": 1.1e+44,
+   "13000": 1.2e+44,
+   "16000": 1.6e+44,
+   "20000": 2.4e+44
+  },
+  "energy_erg": 9.8e+50,
+  "energy_erg_low": 8e+50,
+  "energy_erg_high": 2.1e+51
+ },
+ "controls": {
+  "TDE": {
+   "first": [
+    10,
+    14
+   ],
+   "second": [
+    8,
+    12
+   ]
+  },
+  "IIn": {
+   "first": [
+    0,
+    10
+   ],
+   "second": [
+    0,
+    11
+   ]
+  },
+  "SLSN": {
+   "first": [
+    0,
+    10
+   ],
+   "second": [
+    0,
+    6
+   ]
+  },
+  "AGN flare": {
+   "first": [
+    0,
+    0
+   ],
+   "second": [
+    0,
+    6
+   ]
+  },
+  "this_flare": [
+   "-0.31",
+   "0.11",
+   "-0.32",
+   "0.09"
+  ],
+  "bluest_supernova": [
+   "SN2021lhy",
+   "-0.03",
+   "0.13",
+   "0.00",
+   "0.14",
+   1.6,
+   1.9
+  ],
+  "upper_limit_95_percent_supernovae": 0.14
+ },
+ "steadiness_percent": {
+  "this galaxy": [
+   1,
+   0.3,
+   0.3
+  ],
+  "active nucleus (broad lines)": [
+   14,
+   1.95,
+   22.74
+  ],
+  "starburst": [
+   13,
+   0.3,
+   5.79
+  ]
+ },
+ "host": {
+  "z": 0.163834,
+  "Ha_equivalent_width_A": 80,
+  "log_NII_Ha": -0.32,
+  "log_OIII_Hb": 0.14,
+  "log_SII_Ha": -0.7,
+  "log_OI_Ha": -1.62,
+  "Ha_observed_at_A": 7640,
+  "limit_NII_Kauffmann": -0.36,
+  "limit_NII_Kewley": 0.41,
+  "limit_SII": 0.59,
+  "limit_OI": 0.62,
+  "star_formation_from_Ha_without_dust": 5.2
+ }
+}

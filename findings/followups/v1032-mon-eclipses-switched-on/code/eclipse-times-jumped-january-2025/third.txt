@@ -1,0 +1,6 @@
+points 686 best wave: 369 d, 2.1 min, chi2 gain 25.6 shuffled: median 10.4, 95% 15.4
+period 60 d: found amplitude 0.9 min; a wave of 2.00 min or more would be found 95% of the time
+period 120 d: found amplitude 0.7 min; a wave of 2.00 min or more would be found 95% of the time
+period 240 d: found amplitude 0.6 min; a wave of 2.00 min or more would be found 95% of the time
+period 480 d: found amplitude 0.5 min; a wave of 2.25 min or more would be found 95% of the time
+period 1000 d: found amplitude 0.4 min; a wave of 2.25 min or more would be found 95% of the time

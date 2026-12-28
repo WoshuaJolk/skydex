@@ -1,0 +1,128 @@
+eruption,test,mark,outcome,result
+Norma 2020,Ordinary places where the program sees a line by mistake,at most 3%,passed,0.4% (2 of 477)
+Norma 2020,Invented lines of 5 millijanskys found again,at least 80%,passed,88% (77 of 88)
+Norma 2020,A line that repeats in the first two visits,score above 5,passed,"11.5, at 4.53 micrometers"
+Norma 2020,"The line in the third visit, which nobody had looked at",at least 5 errors,passed,9.0 errors; 6.8 with the larger errors that we use now
+Norma 2020,A helper with 16 nameless places finds the same line,within 0.02 micrometers and 1.9 millijanskys,passed,"4.5285 ± 0.0015 micrometers and 6.4 ± 0.4 millijanskys, ours 4.528 and 6.2 ± 0.3"
+Norma 2020,The helper finds the known cases,4 of 5 novae and 1 of 2 invented lines,passed,"5 of 5 and 2 of 2, none in an ordinary star; 3 of the 16 places can't be told because of bright neighbors"
+Norma 2020,Known novae with a line at the same place,at least 3 of 30,passed,"3: Gaia22alz, V1405 Cas, V1706 Sco. A fourth, WTP24abacpo, stayed below our threshold (4.4, 5 needed). 7 of 30 have any line that our program sees"
+Norma 2020,Ordinary places with a line there,at most 1 in 200,passed,"0 of 1,011"
+Norma 2020,"Radio light flickers within days, which would speak against a nova",flicker number above 1.68,passed,"0.76, none seen. Flicker of half the brightness would show in 73% of cases, of 20% in only 7%"
+Norma 2020,Radio light rises again,4 errors from one quarter of a year to the next,passed,"no, 1.0 errors at most"
+Norma 2020,Radio light still there in 2026,5 errors,can't tell,"1.2 ± 0.35 millijanskys, 3.5 errors, from 30 pictures"
+Norma 2020,A steady radio light is left,"better fit by 11, and well above the glow of the place",can't tell,not decided
+Norma 2020,Color of the radio light in autumn 2024,3 errors at 1.37 gigahertz,can't tell,"1.5 ± 0.5 millijanskys, 2.9 errors"
+Norma 2020,The radio program on four other places first,4 of 4,missed,2 of 4 failed at first. Both causes were found and repaired before the source was opened
+Serpens 2009,Nothing bright at the place before,see result,passed,"rose by at least 6.7 magnitudes, about 500 times"
+Serpens 2009,"Dust temperature in March 2010, needed for ""very probably""","400 to 1,200 kelvins",missed,"missed in part: 375 to 465 kelvins. The second measurement, 470 ± 40, meets it"
+Serpens 2009,Light left in 2014 at 4.6 micrometers,below 0.33% of the peak,passed,only just: 0.25 ± 0.15%. The second measurement reaches only 0.42% and can't decide it
+Serpens 2009,A link with a flare in gamma rays from this region in the same month,two tests,missed,"no link found, both tests failed"
+Serpens 2009,A second session measures again from the place alone,five points fixed beforehand,passed,agrees on all five
+Sagittarius 2014,"Both September places agree, no known asteroid",within 0.3 arcseconds,passed,0.18 arcseconds; the nearest known asteroid was 62 arcseconds away and fainter than 22
+Sagittarius 2014,One source for both telescopes,"places fit, a stranger unlikely",passed,0.11 to 0.12 arcseconds; a stranger this bright so close by chance: 0.12%
+Sagittarius 2014,Speed of the rise,5.0 magnitudes,passed,"at least 6.4 within 37 days, second program 6.0"
+Sagittarius 2014,"Size of the rise, the lower mark",7.0 magnitudes,in part,"in between: 6.88 to 7.14, by program and night. For ""probably"" the size or the speed had to pass, and neither to fail"
+Sagittarius 2014,"Size of the rise, needed for ""very probably""",7.1 magnitudes,missed,"by very little: 6.88 and 7.03 by the two programs, counted from 16 September, the fainter night"
+Sagittarius 2014,Empty afterwards,"5 magnitudes at 2.1 micrometers, 3 at 4.6",passed,"at least 6.3 in 2018, 6.0 in 2019; 5.0 at 4.6 micrometers"
+Sagittarius 2014,Fall at 2.1 micrometers,3.5 magnitudes,passed,5.6 in 308 days
+Sagittarius 2014,"Fall at 4.6 micrometers in half a year, against a merger",2.5 magnitudes,passed,2.71 and 2.76
+Sagittarius 2014,"Fall at 4.6 micrometers in a year, against a merger",4.0 magnitudes,passed,4.60 and 4.56
+Sagittarius 2014,One star in front as a lens,excluded if the rise is over 4 magnitudes,passed,excluded: such a lens allows 2.7 to 2.9
+Sagittarius 2014,Dwarf nova,fall below 3.5 magnitudes in half a year and a red color,passed,"speaks against it, but rests on one example star, V455 Andromedae"
+Sagittarius 2014,Supernova: no galaxy known at the place,none within 1 arcminute,passed,none known. That does not exclude one: a galaxy could stay unseen in this crowded sky
+Sagittarius 2014,X-ray star or magnetar: not in the X-ray lists,no entry,passed,no entry. But no X-ray telescope pointed there between August 2014 and December 2015
+Sagittarius 2014,"Rise at 4.5 micrometers over the old list of the Spitzer telescope, needed for ""unlike nearly all known young stars""",5.1 magnitudes,missed,just missed: at least 5.0. So we do not write those words
+Sagittarius 2014,"A second sum of the 45 older pictures, by an agent without name, place or date",limit between 16.4 and 17.0,missed,"18.1, deeper than allowed. So only our own 16.7 is used"
+Sagittarius 2014,"More pictures, September 2015: did the light keep fading?",3 joint errors against 31 August,can't tell,no night differs by more than 2.5 errors
+Sagittarius 2014,Is a light at 1.65 micrometers on 23 September 2015 this one?,the picture of 2010 empty at least 0.5 magnitudes deeper,can't tell,"17.31 ± 0.19, but the picture of 2010 is empty only down to 17.4. We do not count it"
+Sagittarius 2014,"A light with hardly any dust in front would be near, and we would have written ""we can't tell""",less than 0.40 magnitudes between 1.65 and 2.1 micrometers,passed,about 1.2 or more
+Sagittarius 2014,Our program on known stars in the pictures at 0.88 and 1.02 micrometers,"at least 18 of 20 seen, the middle right within 0.1 magnitudes",missed,"on all six pictures, also after a repair. These colors take part in nothing"
+Sagittarius 2014,The same on the two older pictures at 1.25 micrometers,at least 18 of 20 seen,missed,17 of 20 on both. This color is only described
+Sagittarius 2014,A light planted at the very place in the pictures of WISE,back within 0.3 magnitudes,passed,within 0.2 in all five sums
+Sagittarius 2014,"Radio program on four known novae first. It also served for Scorpius 2016, Ara 2020 and Sagittarius 2021",5 errors on each,missed,at one of the four: 4.7
+Sagittarius 2014,Radio picture of the MeerKAT telescope: planted sources found again,90%,missed,"82%, so we do not use the picture. For Sagittarius 2021 it was 4%"
+Scorpius 2016,Empty before: rise at 2.1 micrometers,7.0 magnitudes,passed,"at least 7.7 (1,200 times)"
+Scorpius 2016,"Empty afterwards at 2.1 micrometers, 2018 and 2019",nothing within 5 magnitudes of July 2016,passed,"nothing seen, down to 14.7 and 15.6"
+Scorpius 2016,Fall at 2.1 micrometers,3.5 magnitudes within 430 days,passed,"at least 7.6 (1,100 times)"
+Scorpius 2016,"Fall at 4.6 micrometers, against a merger",3.0 magnitudes in half a year and 4.5 in a year,passed,"about 4.5 and at least 6.6. Measured once, by a reader of another session. The list of single exposures was not deep enough to decide it"
+Scorpius 2016,"One star in front as a lens, first rule","the rise passes, and the two July nights lie within 1 magnitude",passed,excluded: 0.4 magnitudes apart
+Scorpius 2016,No known asteroid near the place,none within 30 arcseconds,missed,"by the letter: one stood 11 arcseconds away on one night, 12 magnitudes fainter. We decided only after looking that the word may stay"
+Scorpius 2016,A second reader at 2.1 micrometers who did not know our numbers,our marks,passed,every mark came out the same
+Scorpius 2016,"Our newest test, against an old star list of the Spitzer telescope",no listed star in the circle,can't tell,a listed star stands right at the edge of the circle. Concerns the young star and the single lens
+Scorpius 2016,A faint light on 11 August 2016 at 0.93 and 1.0 micrometers,10 errors in both,missed,"9.0 and 7.4. A list by others (DECaPS) and a second reader find it, too, but both were asked afterwards"
+Scorpius 2016,Would a bright neighbor hide a light at 4.6 micrometers?,none,no mark,no: planted lights of 13.0 came back between 12.6 and 13.5
+Ara 2010,"Fall in half a year at 4.6 micrometers, against a merger",2.5 magnitudes,missed,"by a hair: 2.45 to 2.47, the helper 2.49"
+Ara 2010,"Fall after three years, against a merger",4.6 magnitudes,passed,more than 6.2
+Ara 2010,Camera fault or asteroid: the light stays in place for half a year,within 0.5 arcseconds,passed,0.07
+Ara 2010,Lasting star: fainter before 2010 and since 2014,3 magnitudes,passed,more than 6 since 2014; before 2010 one infrared night of 1999 with nothing down to 15.4
+Ara 2010,Lens: faint in March 2014,fainter than 13.0,passed,fainter than 14.3
+Ara 2010,Supernova in the Milky Way,farther than 30 kiloparsecs,passed,"about 100 kiloparsecs, so it is out"
+Ara 2010,Supernova in another galaxy,no galaxy closer than 2.2 megaparsecs near the place,passed,none listed
+Ara 2010,"Young star: down on every visit since 2014, no cloud with young stars near",4.6 magnitudes,passed,"more than 6.2, no cloud listed"
+Ara 2010,Pair that makes dust now and then,no star down to 13.5 at 2.2 micrometers,passed,nothing down to 15.4 (1999) and 18.0 (2014)
+Ara 2010,Dwarf nova,in September still 3 magnitudes above its quiet light,passed,more than 4.2
+Ara 2010,X-ray star,"""unlikely"" is the best word our plan allows",can't tell,unlikely: in no X-ray list we asked. Not out
+Ara 2010,"Our program on 14 steady stars, first try",11 of 14,missed,"10. After one repair, agreed with an agent who had no part in the result, 14 of 14"
+Ara 2010,The same stars in the lists of single exposures,11 of 14,passed,14 of 14
+Ara 2010,Faint steady stars near the light,8 of 10,passed,10 of 10
+Ara 2010,"Places of stars, compared with Gaia",8 of 10,passed,9 of 10
+Ara 2010,Known novae of 2009 in the data of ASAS-3,2 of 3,passed,2 of 3
+Ara 2010,"A helper with 29 numbered pictures without names, places or dates",6 of 8 comparison objects,passed,"6 of 8; the light itself 7.62 and 10.11, ours 7.66 and 10.13"
+Ara 2010,Compared with seven known novae between the same two visits,none,no mark,they lost 2.2 to 5.1 magnitudes; V1310 Sco faded more slowly than this light
+Scutum 2014,Merger: hydrogen light against the strongest merger that Gaia measured,more than twice as strong on 2 passes,passed,"9 passes. On 8 of them the glow beside the line is too faint to measure, so the value is a lower limit. Counting only passes with a measured glow, one is left"
+Scutum 2014,"Merger: light at about 496 nanometers, where oxygen shines in old nova shells","4 errors, and the same from a second program",passed,"5.0 errors, second program 5.2. Too coarse to tell oxygen from hydrogen at 486"
+Scutum 2014,Merger and late helium flash: fade in infrared light,3 magnitudes in three years,missed,1.8 (2.3 from the first look of WISE)
+Scutum 2014,"Merger, an older mark: gets redder",by at most 0.3 magnitudes,missed,0.33. We knew this before we wrote the plan and replaced the mark
+Scutum 2014,Something in a galaxy behind: motion across the sky,"5 errors and 2 thousandths of an arcsecond a year, clean fit below 1.4",passed,"4.0 thousandths of an arcsecond a year, more than 13 errors, fit 1.37"
+Scutum 2014,Pair with a giant star,no star of magnitude 14.1 or brighter at 2.2 micrometers before,passed,nothing in 2006 and 2011
+Scutum 2014,Young star,no infrared star before,passed,"none, and the hydrogen light is too strong"
+Scutum 2014,R Coronae Borealis star,no star within 5 magnitudes of its brightest value before,passed,"nothing seen for four years, 7 magnitudes below the later brightness"
+Scutum 2014,X-ray nova,no new source of MAXI and Swift/BAT within half a degree,passed,none
+Scutum 2014,"Large outburst of a dwarf nova, which lasts weeks",after 100 days still 3 magnitudes above its faintest level,passed,after 160 days still 4 magnitudes above it. We knew this before we wrote the plan
+Scutum 2014,Gas cloud at the place,steady hydrogen light,passed,the hydrogen light rose and fell with the star. We knew the fall before we wrote the plan
+Scutum 2014,"Nameless spectra of ten light sources, another session with its own program",finds the hydrogen line,passed,"in this star and 4 of 4 novae, in none of 5 other stars. The light at 496 nanometers in this star, 3 of 4 novae and none of 7 other red stars"
+Sagittarius 2016,Real and fixed in place in March 2016,"8 exposures within 0.5 arcseconds, no known asteroid",passed,9 exposures
+Sagittarius 2016,Real in July 2016,seen on both pictures,passed,by both readings
+Sagittarius 2016,"Our program on 20 listed stars in each VISTA picture, with the place covered",see result,in part,right on 16 of 17 pictures. The one of 7 September 2015 at 1.6 micrometers failed and takes part in nothing
+Sagittarius 2016,March and July are one source: the places agree,within 3 joint errors,passed,"0.2 to 0.5 arcseconds, 1.3 or 2.65 errors"
+Sagittarius 2016,March and July are one source: chance of a stranger,below 1%,missed,"1.3% at best, 22% with the larger error of the place. So many stars crowd the field that nothing could have passed"
+Sagittarius 2016,"The same, counting only stars that had newly appeared",below 1%,passed,"at most about 0.5%. Written an hour before the VISTA pictures were opened, when we knew that the planned one would be missed, and not registered"
+Sagittarius 2016,Empty before,3 magnitudes,passed,at 2.1 micrometers only barely: 3.0 to 3.3
+Sagittarius 2016,Empty afterwards,3 magnitudes at 4.6 micrometers and 5 at 2.1,in part,met at 4.6 only. The pictures at 2.1 micrometers reach 3.0 to 3.1 below July
+Sagittarius 2016,"Fall at 4.6 micrometers, against a merger",3.0 magnitudes in half a year and 4.5 in a year,passed,4.5 and at least 5.7
+Sagittarius 2016,Fall at 2.1 micrometers in a year,3.5 magnitudes (lost its vote before the pictures were opened),can't tell,at least 2.8 to 3.1
+Sagittarius 2016,Not a normal supernova,see result,passed,"it would lie outside the Milky Way, where no galaxy is known"
+Sagittarius 2016,No X-ray source at the place,see result,passed,as far as the lists go
+Sagittarius 2016,Not a lens of one star,see result,passed,"by a second way of testing, added after we half knew that the first does not hold. None of 690,276 light curves fits"
+Ara 2020,Asteroid or camera fault,none,no mark,no: 13 exposures within 27 hours at one place within 0.3 arcseconds
+Ara 2020,"Fall in half a year, against young stars and mergers",2.5 magnitudes,passed,"at least 4.6. Three known mergers lost at most 1.25; one of 39 young stars reached the mark, with 3.2"
+Ara 2020,A second program whose user did not know our numbers,our marks,passed,"same brightness, slightly deeper fall"
+Ara 2020,Lens of one star,few expected in the whole survey,passed,at most 0.05
+Ara 2020,X-ray star like the nine known ones that we compared,0.04 counts in Swift's wide monitor,passed,it would have been noticed. One that is silent in X-rays is not excluded
+Ara 2020,Rise at 4.5 micrometers over the old list of the Spitzer telescope,5.1 magnitudes,passed,at least 6.6 (430 times). But no known young star tests this rule at a place like this one
+Ara 2020,"Dwarf nova, a smaller relative",none fixed,can't tell,"13 known ones changed by at most 2.6 magnitudes, but the rare large outbursts were not among them"
+Ara 2020,Would a bright neighbor hide a light?,none,no mark,"no: 16 of 19 planted lights came back within 0.3 magnitudes, three 0.3 to 0.7 too faint"
+Ara 2020,Is the faint star 0.5 arcseconds away the source?,within our circle,can't tell,measured in a second way it lies just outside. By chance 2 to 4 of 100 places have such a star
+Sagittarius 2021,Asteroid or camera fault,none,no mark,"no: 13 exposures within 24 hours in August 2021 at one place within 0.3 arcseconds, and again in March 2022"
+Sagittarius 2021,"Fall in a year, against young stars and mergers","4.0 magnitudes against young stars, 4.5 against mergers",passed,7.5. None of 37 young stars reached the mark; three mergers lost at most 2.0
+Sagittarius 2021,"Fall in half a year, against young stars and mergers",3.0 magnitudes,passed,4.6. Three mergers lost at most 1.25; one of 39 young stars reached 2.5
+Sagittarius 2021,A second program for August 2021 and March 2022,"our numbers, not known to it",passed,7.9 and 8.0; 10.8 both times
+Sagittarius 2021,The overexposed visit: a second agent with 14 nameless pictures,six bright stars of known brightness within 0.5 magnitudes,passed,right within 0.25 magnitudes
+Sagittarius 2021,The overexposed visit: two agents agree,within 0.5 magnitudes,passed,3.4 and 3.1
+Sagittarius 2021,Is the faint star 0.2 arcseconds away the source? Chance of one so close,at most 1 in 100,missed,"just missed: 1.1. So the word is ""possible"""
+Sagittarius 2021,Lens of one star,few expected in the whole survey,passed,at most 0.005
+Sagittarius 2021,X-ray star like the nine known ones that we compared,0.04 counts in Swift's wide monitor,passed,it would have been noticed. One that is silent in X-rays is not excluded
+Sagittarius 2021,Rise at 4.5 micrometers over the old list of the Spitzer telescope,5.1 magnitudes,passed,"at least 9.4 (5,700 times). But no known young star tests this rule at a place like this one"
+Sagittarius 2021,"Dwarf nova, a smaller relative",see result,passed,"even a rare large outburst would have to stand within about 40 light-years, and Gaia lists no near star there"
+Sagittarius 2021,Pictures of April 2024 in red light: random places pass our rule,at most 1 in 100,in part,one pair of dates missed this and was never opened
+Sagittarius 2021,Would a bright neighbor hide a light?,none,no mark,"no: 16 of 17 within 0.3 magnitudes, one 0.36 too faint"
+Sagittarius 2021,Do bright novae fade like this? Compared after the result,4.5 magnitudes in a year,no mark,"of 27 novae 18 did, 3 lost less, 6 can't be told"
+Scorpius 2010,Real and fixed in place,see result,passed,"11 and 13 exposures at one position, VISTA 0.06 arcseconds away"
+Scorpius 2010,Not a normal supernova in its first year,see result,passed,"it would lie 180,000 to 2 million light-years away, where no galaxy is known"
+Scorpius 2010,Not a pulsating or other long-lived star,see result,passed,"nothing before, nothing bright left"
+Scorpius 2010,X-ray star: not in the X-ray lists that include 2010,no source within 6 arcminutes,passed,"none with Swift's monitor and INTEGRAL, but they average over years. MAXI and RXTE count as not tested, because even the control stars were missing in their tables"
+Scorpius 2010,"Colors like novae, unlike mergers and young stars",see result,passed,"by the letter, but it helps little: 17 of 20 novae are clearly redder between 12 and 22 micrometers"
+Scorpius 2010,Fades faster at 2.1 micrometers than a merger,see result,withdrawn,"the limit was met (at least 5.8 magnitudes in 13 months), but a young merger can fade that fast: V1309 Scorpii lost about 5.4"
+Scorpius 2010,No dust left at 4.6 micrometers from 2014 on,a planted star 100 times fainter than in 2010 is found,passed,"nothing on 76 and 95 added pictures, planted stars found in at least 95% of tries. At least 5.1 magnitudes fainter"
+Scorpius 2010,"The same, by a session with six places that did not know which was the source",see result,passed,nothing at the place
+Scorpius 2010,"No change at the place in 2007, in very deep red light",two colors,can't tell,"undecided in one of the two colors, the pictures were too noisy"

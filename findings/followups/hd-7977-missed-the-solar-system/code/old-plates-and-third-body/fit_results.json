@@ -1,0 +1,974 @@
+{
+ "without images": {
+  "closest_pass_pc": {
+   "median": 2.925,
+   "range68": [
+    2.558,
+    3.28
+   ],
+   "range95": [
+    2.131,
+    3.643
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.911,
+   "range68": [
+    2.869,
+    2.953
+   ],
+   "range95": [
+    2.829,
+    2.995
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.567,
+   "range68": [
+    2.232,
+    2.89
+   ],
+   "range95": [
+    1.84,
+    3.224
+   ]
+  },
+  "period_yr": {
+   "median": 40.328,
+   "range68": [
+    38.324,
+    42.589
+   ],
+   "range95": [
+    34.847,
+    46.588
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.248,
+   "range68": [
+    12.775,
+    13.715
+   ],
+   "range95": [
+    11.977,
+    14.452
+   ]
+  },
+  "eccentricity": {
+   "median": 0.427,
+   "range68": [
+    0.339,
+    0.516
+   ],
+   "range95": [
+    0.263,
+    0.627
+   ]
+  },
+  "companion_suns": {
+   "median": 0.422,
+   "range68": [
+    0.372,
+    0.473
+   ],
+   "range95": [
+    0.323,
+    0.524
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, old errors x1.3": {
+  "closest_pass_pc": {
+   "median": 2.866,
+   "range68": [
+    2.333,
+    3.355
+   ],
+   "range95": [
+    1.788,
+    3.886
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.909,
+   "range68": [
+    2.866,
+    2.952
+   ],
+   "range95": [
+    2.825,
+    2.993
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.512,
+   "range68": [
+    2.025,
+    2.96
+   ],
+   "range95": [
+    1.527,
+    3.467
+   ]
+  },
+  "period_yr": {
+   "median": 40.158,
+   "range68": [
+    37.133,
+    43.255
+   ],
+   "range95": [
+    30.865,
+    48.496
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.203,
+   "range68": [
+    12.515,
+    13.849
+   ],
+   "range95": [
+    11.155,
+    14.906
+   ]
+  },
+  "eccentricity": {
+   "median": 0.43,
+   "range68": [
+    0.325,
+    0.546
+   ],
+   "range95": [
+    0.238,
+    0.75
+   ]
+  },
+  "companion_suns": {
+   "median": 0.421,
+   "range68": [
+    0.369,
+    0.473
+   ],
+   "range95": [
+    0.321,
+    0.524
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, without Harvard": {
+  "closest_pass_pc": {
+   "median": 2.316,
+   "range68": [
+    1.622,
+    2.992
+   ],
+   "range95": [
+    1.224,
+    3.582
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.894,
+   "range68": [
+    2.848,
+    2.942
+   ],
+   "range95": [
+    2.805,
+    2.986
+   ]
+  },
+  "share_below_1pc": 0.005247201492537314,
+  "motion_mas_yr": {
+   "median": 2.008,
+   "range68": [
+    1.392,
+    2.63
+   ],
+   "range95": [
+    1.018,
+    3.172
+   ]
+  },
+  "period_yr": {
+   "median": 37.462,
+   "range68": [
+    29.353,
+    41.184
+   ],
+   "range95": [
+    26.9,
+    46.173
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 12.574,
+   "range68": [
+    10.824,
+    13.408
+   ],
+   "range95": [
+    10.183,
+    14.429
+   ]
+  },
+  "eccentricity": {
+   "median": 0.522,
+   "range68": [
+    0.38,
+    0.798
+   ],
+   "range95": [
+    0.285,
+    0.891
+   ]
+  },
+  "companion_suns": {
+   "median": 0.424,
+   "range68": [
+    0.367,
+    0.477
+   ],
+   "range95": [
+    0.307,
+    0.527
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, without Hamburg": {
+  "closest_pass_pc": {
+   "median": 3.145,
+   "range68": [
+    2.655,
+    3.71
+   ],
+   "range95": [
+    2.096,
+    4.422
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.912,
+   "range68": [
+    2.87,
+    2.953
+   ],
+   "range95": [
+    2.83,
+    2.995
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.772,
+   "range68": [
+    2.322,
+    3.297
+   ],
+   "range95": [
+    1.808,
+    3.958
+   ]
+  },
+  "period_yr": {
+   "median": 41.858,
+   "range68": [
+    39.032,
+    47.03
+   ],
+   "range95": [
+    34.342,
+    55.215
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.572,
+   "range68": [
+    12.939,
+    14.587
+   ],
+   "range95": [
+    11.907,
+    16.27
+   ]
+  },
+  "eccentricity": {
+   "median": 0.38,
+   "range68": [
+    0.266,
+    0.489
+   ],
+   "range95": [
+    0.187,
+    0.631
+   ]
+  },
+  "companion_suns": {
+   "median": 0.419,
+   "range68": [
+    0.37,
+    0.47
+   ],
+   "range95": [
+    0.324,
+    0.521
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, without UCAC5, 2MASS, URAT1": {
+  "closest_pass_pc": {
+   "median": 2.955,
+   "range68": [
+    2.584,
+    3.31
+   ],
+   "range95": [
+    2.182,
+    3.688
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.912,
+   "range68": [
+    2.87,
+    2.953
+   ],
+   "range95": [
+    2.83,
+    2.995
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.594,
+   "range68": [
+    2.257,
+    2.917
+   ],
+   "range95": [
+    1.888,
+    3.266
+   ]
+  },
+  "period_yr": {
+   "median": 40.341,
+   "range68": [
+    38.389,
+    42.689
+   ],
+   "range95": [
+    35.446,
+    46.85
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.256,
+   "range68": [
+    12.789,
+    13.742
+   ],
+   "range95": [
+    12.147,
+    14.541
+   ]
+  },
+  "eccentricity": {
+   "median": 0.425,
+   "range68": [
+    0.336,
+    0.511
+   ],
+   "range95": [
+    0.255,
+    0.604
+   ]
+  },
+  "companion_suns": {
+   "median": 0.423,
+   "range68": [
+    0.373,
+    0.472
+   ],
+   "range95": [
+    0.33,
+    0.52
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, companion 0.5 +- 0.25 Suns": {
+  "closest_pass_pc": {
+   "median": 2.797,
+   "range68": [
+    2.441,
+    3.182
+   ],
+   "range95": [
+    2.098,
+    3.61
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.894,
+   "range68": [
+    2.851,
+    2.94
+   ],
+   "range95": [
+    2.812,
+    2.989
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.464,
+   "range68": [
+    2.137,
+    2.81
+   ],
+   "range95": [
+    1.823,
+    3.194
+   ]
+  },
+  "period_yr": {
+   "median": 41.158,
+   "range68": [
+    38.886,
+    44.342
+   ],
+   "range95": [
+    36.228,
+    50.046
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.31,
+   "range68": [
+    12.793,
+    13.884
+   ],
+   "range95": [
+    12.198,
+    14.965
+   ]
+  },
+  "eccentricity": {
+   "median": 0.347,
+   "range68": [
+    0.275,
+    0.469
+   ],
+   "range95": [
+    0.217,
+    0.614
+   ]
+  },
+  "companion_suns": {
+   "median": 0.359,
+   "range68": [
+    0.316,
+    0.444
+   ],
+   "range95": [
+    0.293,
+    0.58
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, without the companion's velocity": {
+  "closest_pass_pc": {
+   "median": 2.911,
+   "range68": [
+    2.388,
+    3.287
+   ],
+   "range95": [
+    1.77,
+    3.699
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.908,
+   "range68": [
+    2.843,
+    2.954
+   ],
+   "range95": [
+    2.546,
+    2.996
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.556,
+   "range68": [
+    2.151,
+    2.897
+   ],
+   "range95": [
+    1.65,
+    3.28
+   ]
+  },
+  "period_yr": {
+   "median": 40.543,
+   "range68": [
+    38.463,
+    43.389
+   ],
+   "range95": [
+    29.04,
+    49.319
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.354,
+   "range68": [
+    12.854,
+    13.929
+   ],
+   "range95": [
+    10.712,
+    15.119
+   ]
+  },
+  "eccentricity": {
+   "median": 0.43,
+   "range68": [
+    0.332,
+    0.539
+   ],
+   "range95": [
+    0.239,
+    0.837
+   ]
+  },
+  "companion_suns": {
+   "median": 0.425,
+   "range68": [
+    0.373,
+    0.478
+   ],
+   "range95": [
+    0.32,
+    0.527
+   ]
+  },
+  "samples": 17152
+ },
+ "without images, without old positions": {
+  "closest_pass_pc": {
+   "median": 1.691,
+   "range68": [
+    1.298,
+    2.643
+   ],
+   "range95": [
+    0.962,
+    4.71
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.88,
+   "range68": [
+    2.832,
+    2.928
+   ],
+   "range95": [
+    2.789,
+    2.974
+   ]
+  },
+  "share_below_1pc": 0.031424906716417914,
+  "motion_mas_yr": {
+   "median": 1.471,
+   "range68": [
+    1.109,
+    2.314
+   ],
+   "range95": [
+    0.798,
+    4.232
+   ]
+  },
+  "period_yr": {
+   "median": 30.81,
+   "range68": [
+    27.494,
+    40.13
+   ],
+   "range95": [
+    25.681,
+    53.042
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 11.149,
+   "range68": [
+    10.367,
+    13.155
+   ],
+   "range95": [
+    9.889,
+    15.931
+   ]
+  },
+  "eccentricity": {
+   "median": 0.765,
+   "range68": [
+    0.408,
+    0.881
+   ],
+   "range95": [
+    0.227,
+    0.935
+   ]
+  },
+  "companion_suns": {
+   "median": 0.435,
+   "range68": [
+    0.383,
+    0.485
+   ],
+   "range95": [
+    0.31,
+    0.531
+   ]
+  },
+  "samples": 17152
+ },
+ "everything, image errors x1.3 (adopted)": {
+  "closest_pass_pc": {
+   "median": 2.986,
+   "range68": [
+    2.8,
+    3.174
+   ],
+   "range95": [
+    2.595,
+    3.356
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.908,
+   "range68": [
+    2.868,
+    2.949
+   ],
+   "range95": [
+    2.83,
+    2.989
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.625,
+   "range68": [
+    2.467,
+    2.787
+   ],
+   "range95": [
+    2.296,
+    2.934
+   ]
+  },
+  "period_yr": {
+   "median": 40.834,
+   "range68": [
+    39.687,
+    42.119
+   ],
+   "range95": [
+    38.603,
+    44.53
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.438,
+   "range68": [
+    13.17,
+    13.707
+   ],
+   "range95": [
+    12.901,
+    14.031
+   ]
+  },
+  "eccentricity": {
+   "median": 0.442,
+   "range68": [
+    0.389,
+    0.49
+   ],
+   "range95": [
+    0.34,
+    0.532
+   ]
+  },
+  "companion_suns": {
+   "median": 0.439,
+   "range68": [
+    0.398,
+    0.482
+   ],
+   "range95": [
+    0.342,
+    0.523
+   ]
+  },
+  "samples": 12800
+ },
+ "everything, image errors as published": {
+  "closest_pass_pc": {
+   "median": 3.003,
+   "range68": [
+    2.828,
+    3.172
+   ],
+   "range95": [
+    2.653,
+    3.342
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.908,
+   "range68": [
+    2.868,
+    2.949
+   ],
+   "range95": [
+    2.83,
+    2.99
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.639,
+   "range68": [
+    2.494,
+    2.784
+   ],
+   "range95": [
+    2.344,
+    2.929
+   ]
+  },
+  "period_yr": {
+   "median": 40.84,
+   "range68": [
+    39.745,
+    42.066
+   ],
+   "range95": [
+    38.66,
+    44.294
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.439,
+   "range68": [
+    13.173,
+    13.694
+   ],
+   "range95": [
+    12.892,
+    13.981
+   ]
+  },
+  "eccentricity": {
+   "median": 0.441,
+   "range68": [
+    0.393,
+    0.488
+   ],
+   "range95": [
+    0.345,
+    0.529
+   ]
+  },
+  "companion_suns": {
+   "median": 0.439,
+   "range68": [
+    0.4,
+    0.481
+   ],
+   "range95": [
+    0.351,
+    0.521
+   ]
+  },
+  "samples": 12800
+ },
+ "everything, image errors x2": {
+  "closest_pass_pc": {
+   "median": 2.969,
+   "range68": [
+    2.763,
+    3.175
+   ],
+   "range95": [
+    2.573,
+    3.372
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.908,
+   "range68": [
+    2.867,
+    2.949
+   ],
+   "range95": [
+    2.83,
+    2.991
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.611,
+   "range68": [
+    2.432,
+    2.788
+   ],
+   "range95": [
+    2.269,
+    2.957
+   ]
+  },
+  "period_yr": {
+   "median": 40.825,
+   "range68": [
+    39.646,
+    42.163
+   ],
+   "range95": [
+    38.438,
+    44.315
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.432,
+   "range68": [
+    13.147,
+    13.697
+   ],
+   "range95": [
+    12.842,
+    14.02
+   ]
+  },
+  "eccentricity": {
+   "median": 0.44,
+   "range68": [
+    0.385,
+    0.493
+   ],
+   "range95": [
+    0.336,
+    0.537
+   ]
+  },
+  "companion_suns": {
+   "median": 0.438,
+   "range68": [
+    0.394,
+    0.483
+   ],
+   "range95": [
+    0.341,
+    0.526
+   ]
+  },
+  "samples": 12800
+ },
+ "everything, no assumed companion mass, x1.3": {
+  "closest_pass_pc": {
+   "median": 2.939,
+   "range68": [
+    2.731,
+    3.182
+   ],
+   "range95": [
+    2.568,
+    3.442
+   ]
+  },
+  "million_years_ago": {
+   "median": 2.904,
+   "range68": [
+    2.863,
+    2.947
+   ],
+   "range95": [
+    2.827,
+    2.99
+   ]
+  },
+  "share_below_1pc": 0.0,
+  "motion_mas_yr": {
+   "median": 2.589,
+   "range68": [
+    2.408,
+    2.793
+   ],
+   "range95": [
+    2.274,
+    3.009
+   ]
+  },
+  "period_yr": {
+   "median": 40.957,
+   "range68": [
+    39.788,
+    42.413
+   ],
+   "range95": [
+    38.621,
+    44.389
+   ]
+  },
+  "semi_major_axis_au": {
+   "median": 13.434,
+   "range68": [
+    13.157,
+    13.721
+   ],
+   "range95": [
+    12.863,
+    14.021
+   ]
+  },
+  "eccentricity": {
+   "median": 0.424,
+   "range68": [
+    0.364,
+    0.495
+   ],
+   "range95": [
+    0.32,
+    0.562
+   ]
+  },
+  "companion_suns": {
+   "median": 0.422,
+   "range68": [
+    0.372,
+    0.489
+   ],
+   "range95": [
+    0.342,
+    0.572
+   ]
+  },
+  "samples": 12800
+ }
+}

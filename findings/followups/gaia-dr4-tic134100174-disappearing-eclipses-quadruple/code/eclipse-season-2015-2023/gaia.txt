@@ -1,0 +1,3 @@
+epochs 114 years 2014.60-2020.02 scatter 0.008
+2456877.7572 yr 2014.600 Gaia dimming 0.0688  fit 0.0000  (draws in eclipse 0%)
+2456878.0073 yr 2014.601 Gaia dimming 0.0505  fit 0.0000  (draws in eclipse 0%)

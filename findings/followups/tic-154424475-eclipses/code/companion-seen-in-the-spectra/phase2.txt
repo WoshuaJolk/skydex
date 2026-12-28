@@ -1,0 +1,8 @@
+e 0.600 w 111.0 second at phase 0.337, distances/a main 0.410 second 1.455
+e 0.620 w 111.0 second at phase 0.329, distances/a main 0.390 second 1.462
+e 0.620 w 115.0 second at phase 0.302, distances/a main 0.394 second 1.405
+e 0.640 w 113.0 second at phase 0.306, distances/a main 0.372 second 1.437
+e 0.655 w 113.7 second at phase 0.294, distances/a main 0.357 second 1.427
+4473
+deepest [(np.float64(-0.19), np.float64(0.318), np.int64(13)), (np.float64(-0.19), np.float64(0.667), np.int64(10)), (np.float64(-0.19), np.float64(0.668), np.int64(9)), (np.float64(-0.19), np.float64(0.662), np.int64(10)), (np.float64(-0.17), np.float64(0.663), np.int64(10)), (np.float64(-0.17), np.float64(0.317), np.int64(13)), (np.float64(-0.16), np.float64(0.664), np.int64(11)), (np.float64(-0.15), np.float64(0.958), np.int64(17)), (np.float64(-0.15), np.float64(0.516), np.int64(9)), (np.float64(-0.14), np.float64(0.299), np.int64(13)), (np.float64(-0.14), np.float64(0.669), np.int64(9)), (np.float64(-0.13), np.float64(0.959), np.int64(18))]
+range .30-.75: covered 450 of 450; deepest [(np.float64(-0.19), np.float64(0.318), np.int64(13)), (np.float64(-0.19), np.float64(0.667), np.int64(10)), (np.float64(-0.19), np.float64(0.668), np.int64(9)), (np.float64(-0.19), np.float64(0.662), np.int64(10)), (np.float64(-0.17), np.float64(0.663), np.int64(10)), (np.float64(-0.17), np.float64(0.317), np.int64(13))] scatter 0.06%

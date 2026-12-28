@@ -1,0 +1,25 @@
+{
+  "bundle_type": "channel0_cl2_and_allsky_falsification_audit",
+  "n_enriched_screened": 568,
+  "n_audited_7gate": 262,
+  "tier_counts": {
+    "ASTROMETRIC_SURVIVOR_SED_UNCONSTRAINED": 169,
+    "REFUTED": 87,
+    "UNDEFEATED_7GATE_DARK_NS": 4,
+    "CL2_INDEPENDENTLY_CONFIRMED_DARK_BH": 1,
+    "DARK_SURVIVOR_RV_TENSION_CAVEAT": 1
+  },
+  "channel_0_total": 29,
+  "channel_0_refuted": 26,
+  "channel_0_luminous_excess": 16,
+  "channel_0_eclipsing_triple": 3,
+  "channel_0_independently_confirmed_dark_bh": 1,
+  "channel_0_sole_dark_survivor": "Gaia DR4 2232326539342829056 (Gaia-BHOI-059; arXiv:2612.21116)",
+  "independent_dr3_ns_recoveries": [
+    "Gaia DR4 1801110822095134848 (J2145+2837; El-Badry et al. 2024 arXiv:2405.00089)",
+    "Gaia DR4 1581117310088807552 (arXiv:2608.06453)"
+  ],
+  "rv_tension_flagged": [
+    "Gaia DR4 5446310318525312768 (arXiv:2608.06453 'No RV follow-up'; observed RVS scatter 0.66 km/s vs 11.30 km/s predicted)"
+  ]
+}

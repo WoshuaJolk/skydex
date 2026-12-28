@@ -1,0 +1,117 @@
+{
+ "search": {
+  "pairs_not_in_contact": 834830,
+  "narrow_dips_and_100_points": 569890,
+  "of_these_measured_well_enough_to_notice_a_change": 302567,
+  "finds_both_dips_together": {
+   "bulge": 116,
+   "disk": 32
+  },
+  "constant_copies": {
+   "bulge": {
+    "tested": 124872,
+    "false": 1
+   },
+   "disk": {
+    "tested": 83836,
+    "false": 1
+   }
+  },
+  "set_aside": {
+   "flagged_by_ogle": 32,
+   "reported_by_others": 3,
+   "not_convincing_by_eye": 43,
+   "fit_failed": 1
+  },
+  "not_flagged_not_reported_after_pictures": 69
+ },
+ "firm": 32,
+ "firm_bulge": 25,
+ "firm_disk": 7,
+ "firm_by_ogle_lines": 25,
+ "firm_by_tess_only": 7,
+ "firm_change": {
+  "shallower": 18,
+  "deeper": 10,
+  "rose, then fell": 4
+ },
+ "likely": 14,
+ "likely_bulge": 14,
+ "likely_disk": 0,
+ "left_out": 23,
+ "left_out_wrong_period": 6,
+ "controls": {
+  "ogle_flagged": {
+   "tested": 45,
+   "change_at_the_given_period": 45,
+   "kept_by_all_five": 36
+  },
+  "constant": {
+   "tested": 200,
+   "change_at_the_given_period": 24,
+   "kept_by_all_five": 0
+  },
+  "wrong_period_on_purpose": {
+   "tested": 110,
+   "change_at_the_given_period": 53,
+   "kept_by_all_five": 1
+  }
+ },
+ "tess_decidable_among_69": 15,
+ "tess_for_change": 13,
+ "tess_for_constant": [
+  "OGLE-BLG-ECL-139035",
+  "OGLE-GD-ECL-160573"
+ ],
+ "tess_dchi2_over_10": [
+  "OGLE-BLG-ECL-063134",
+  "OGLE-BLG-ECL-080530",
+  "OGLE-BLG-ECL-114214",
+  "OGLE-BLG-ECL-212654",
+  "OGLE-BLG-ECL-286587",
+  "OGLE-BLG-ECL-315905",
+  "OGLE-GD-ECL-007173",
+  "OGLE-GD-ECL-046713",
+  "OGLE-GD-ECL-092760",
+  "OGLE-GD-ECL-135753",
+  "OGLE-GD-ECL-277604",
+  "OGLE-GD-ECL-320825"
+ ],
+ "listed_with_usable_tess": {
+  "firm": [
+   "OGLE-BLG-ECL-080530",
+   "OGLE-BLG-ECL-114214",
+   "OGLE-BLG-ECL-212654",
+   "OGLE-BLG-ECL-315905",
+   "OGLE-GD-ECL-007173",
+   "OGLE-GD-ECL-046713",
+   "OGLE-GD-ECL-092760",
+   "OGLE-GD-ECL-135753",
+   "OGLE-GD-ECL-277604",
+   "OGLE-GD-ECL-320825"
+  ],
+  "likely": [
+   "OGLE-BLG-ECL-286587"
+  ]
+ },
+ "straight_line_disk_pairs": {
+  "listed_gain_min_max": [
+   278,
+   903
+  ],
+  "listed_tested": 6,
+  "control_tested": 1000,
+  "control_gain_max": 223,
+  "control_above_56": 15,
+  "control_above_122": 4
+ },
+ "blind_period_search_BLG-ECL-315905": {
+  "best_days": 832,
+  "gain": 36.7,
+  "half_swing_s": 264,
+  "second_days": 251,
+  "second_gain": 29.0,
+  "highest_of_300_shuffles": 26.5,
+  "gaia_days": 838.15
+ }
+}

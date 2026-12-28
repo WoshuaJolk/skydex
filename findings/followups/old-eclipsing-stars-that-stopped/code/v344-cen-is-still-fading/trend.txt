@@ -1,0 +1,31 @@
+TESS 11    year 2019.4 mid-eclipse 2458612.8190 +- 0.0025 cycle 6
+TESS 64    year 2023.3 mid-eclipse 2460054.4569 +- 0.0025 cycle 768
+TESS 100   year 2026.1 mid-eclipse 2461087.4447 +- 0.0024 cycle 1314
+ASAS-3 V   year 2007.2 mid-eclipse 2454162.9841 +- 0.0062 cycle -2346
+Gaia g     year 2017.7 mid-eclipse 2458026.3044 +- 0.0074 cycle -304
+plates     year 1940.4 mid-eclipse 2429770.5185 +- 0.0012 cycle -15239
+ASAS-SN g  year 2023.1 mid-eclipse 2459969.3209 +- 0.0012 cycle 723
+ASAS-SN V  year 2017.5 mid-eclipse 2457935.5077 +- 0.0024 cycle -352
+modern clock: P 1.891924 +- 0.000001, t0 2458601.4606; misfit in days: {'TESS 11': np.float64(0.0069), 'TESS 64': np.float64(-0.0014), 'TESS 100': np.float64(-0.004), 'ASAS-3 V': np.float64(-0.0226), 'Gaia g': np.float64(-0.0113), 'ASAS-SN g': np.float64(-0.0007), 'ASAS-SN V': np.float64(0.0044)} chi2 29.7
+plates: offset from the modern clock 0.089 d (phase 0.047)
+TESS 11          2019.3 main 0.1086(22) second 0.0142(22) wave -0.0202(6) main/wave -5.39 +- 0.20, scatter 0.010 n 992
+TESS 64          2023.3 main 0.0958(27) second 0.0147(28) wave -0.0239(8) main/wave -4.01 +- 0.17, scatter 0.014 n 1265
+TESS 100         2026.1 main 0.0589(34) second 0.0087(34) wave -0.0195(9) main/wave -3.01 +- 0.23, scatter 0.016 n 1044
+ASAS-3 all       2006.6 main 0.1239(134) second 0.0251(150) wave -0.0118(39) main/wave -10.53 +- 3.70, scatter 0.069 n 1147
+ASAS-3           2001.6 main 0.0500(679) second 0.0122(1107) wave -0.0240(222) main/wave -2.08 +- 3.42, scatter 0.091 n 73
+ASAS-3           2004.5 main 0.1547(228) second 0.0267(242) wave -0.0135(60) main/wave -11.46 +- 5.38, scatter 0.055 n 306
+ASAS-3           2007.9 main 0.1206(166) second 0.0301(186) wave -0.0103(51) main/wave -11.68 +- 5.97, scatter 0.072 n 769
+Gaia g           2017.5 main 0.1273(129) second 0.0413(115) wave -0.0102(37) main/wave -12.42 +- 4.64, scatter 0.019 n 98
+ASAS-SN V        2017.6 main 0.0837(43) second 0.0158(38) wave -0.0067(11) main/wave -12.56 +- 2.16, scatter 0.016 n 768
+ASAS-SN g        2018.8 main 0.0909(81) second 0.0030(85) wave -0.0048(25) main/wave -19.07 +- 10.20, scatter 0.014 n 126
+ASAS-SN g        2019.3 main 0.0797(39) second 0.0013(37) wave -0.0057(11) main/wave -14.06 +- 2.73, scatter 0.015 n 745
+ASAS-SN g        2020.4 main 0.0717(63) second 0.0163(58) wave -0.0093(15) main/wave -7.67 +- 1.43, scatter 0.014 n 346
+ASAS-SN g        2021.3 main 0.0658(39) second 0.0068(57) wave -0.0093(11) main/wave -7.07 +- 0.97, scatter 0.015 n 583
+ASAS-SN g        2022.4 main 0.0741(76) second -0.0038(56) wave -0.0060(17) main/wave -12.28 +- 3.62, scatter 0.016 n 367
+ASAS-SN g        2023.3 main 0.0701(46) second 0.0003(49) wave -0.0093(12) main/wave -7.57 +- 1.08, scatter 0.015 n 556
+ASAS-SN g        2024.2 main 0.0614(82) second 0.0008(71) wave -0.0090(17) main/wave -6.81 +- 1.57, scatter 0.017 n 369
+ASAS-SN g        2025.4 main 0.0683(44) second 0.0192(56) wave -0.0040(13) main/wave -17.21 +- 5.76, scatter 0.016 n 615
+ASAS-SN g        2026.2 main 0.0591(37) second 0.0015(45) wave -0.0100(11) main/wave -5.89 +- 0.75, scatter 0.016 n 750
+ASAS-SN g trend main: 0.0713 in 2022, -0.00250 +- 0.00063 mag per year (-3.5% per year), chi2 8.4 for 9 years; flat chi2 24.3
+ASAS-SN g trend second: 0.0043 in 2022, +0.00027 +- 0.00069 mag per year (6.3% per year), chi2 15.5 for 9 years; flat chi2 15.7
+ASAS-SN g trend wave: -0.0076 in 2022, -0.00022 +- 0.00018 mag per year (2.9% per year), chi2 22.4 for 9 years; flat chi2 23.9

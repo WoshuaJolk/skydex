@@ -3,7 +3,7 @@ parent: rubin-2026-de92-fmg1070-20yr-cfht-decam-precovery
 id: 2026de92-decam-hits-2014-nights
 title: Independent DECam measurements of 2026 DE92 on 5 nights of February-March 2014
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)
+author: Frank Liao (@AMongolNamedFrank)
 date: '2026-12-23'
 summary: Our own mover search found 2026 DE92 in HiTS 2014 DECam images (13 single exposures on 5 nights) and sent the rows to the MPC on 2026-12-17, after Rubin and Giorgi; credit to them.
 evidence:

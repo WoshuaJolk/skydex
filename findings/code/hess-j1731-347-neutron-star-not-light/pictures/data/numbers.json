@@ -1,6 +1,6 @@
 {
  "masses": {
-  "comment": "median, 68% low, 68% high, in Suns; \"published\", \"same_distance\" and \"all_free\" hold camera errors too, the others photon noise only (tables/masses.csv, tables/masses_free.csv)",
+  "comment": "median, 68% low, 68% high, in Suns; \"published\", \"same_distance\" \"no_pn_no_cut\" and \"all_free\" hold camera errors too, the others photon noise only (tables/masses.csv, tables/masses_free.csv, tables/masses_third_round.csv)",
   "published": [
    0.77,
    0.6,
@@ -32,9 +32,14 @@
    1.53
   ],
   "all_free": [
-   1.26,
-   1.01,
-   1.5
+   1.32,
+   1.08,
+   1.51
+  ],
+  "no_pn_no_cut": [
+   1.24,
+   0.94,
+   1.43
   ]
  },
  "reference": {

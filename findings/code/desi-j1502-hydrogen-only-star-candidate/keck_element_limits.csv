@@ -1,0 +1,18 @@
+element,kind,value_1d_lte,minus,plus,shift_realistic_models,source_of_shift
+Fe,3 sigma limit,-5.0,,,+0.62,"3D NLTE, Amarsi et al. (2022) routine"
+Ca,measured (K line shape),-4.79,0.14,0.13,-0.1 to -0.2,"3D NLTE K line"
+C,measured (CH band),-1.7,0.3,0.3,about -0.6 or up,"3D CH; carbon atoms in similar stars point the other way (arXiv:2608.26731)"
+Mg,3 sigma limit,-4.5,,,+0.2 to +0.3,"3D NLTE tables"
+Li,3 sigma limit in A(Li),1.98,,,+0.01,"Breidablik 3D NLTE network"
+O,3 sigma limit,-1.54,,,,
+Na,3 sigma limit,-3.99,,,,
+Al,3 sigma limit,-4.54,,,,
+Si,3 sigma limit,-3.92,,,,
+Sc,3 sigma limit,-3.52,,,,
+Ti,3 sigma limit,-3.71,,,,
+Cr,3 sigma limit,-4.12,,,,
+Mn,3 sigma limit,-3.63,,,,
+Co,3 sigma limit,-2.81,,,,
+Ni,3 sigma limit,-3.33,,,,
+Sr,3 sigma limit,-4.31,,,,
+Ba,3 sigma limit,-3.43,,,,

@@ -1,0 +1,33 @@
+[('4893936842328126848', 55), ('2915251318936591488', 58), ('2908949468042142208', 55), ('2937994579521767552', 83)]
+HATS550-016 known K 17.7 found 20.2 +- 3.7 strength 1.05 gain 1041 HD128167 blur 25
+HATS551-019 known K 18.4 found 19.1 +- 0.6 strength 1.13 gain 13279 HD128167 blur 10
+HATS551-021 known K 16.3 found 15.1 +- 1.2 strength 1.11 gain 3065 HD128167 blur 10
+HATS553-001 known K 20.9 found 20.9 +- 1.1 strength 0.96 gain 5871 HD9826 blur 10
+Ogiebo-31 small star would give 14.8
+   HD69830 blur 0: K 15.0 +- 4.5 gain 268
+   HD69830 blur 25: K 18.0 +- 6.5 gain 255
+   HD192310 blur 0: K 15.0 +- 4.6 gain 277
+   HD192310 blur 25: K 16.9 +- 6.3 gain 265
+   HD189733 blur 0: K 14.5 +- 4.7 gain 285
+   HD189733 blur 25: K 16.2 +- 6.5 gain 270
+   HD32147 blur 0: K 13.7 +- 4.3 gain 283
+   HD32147 blur 25: K 16.0 +- 6.2 gain 272
+   HD9826 blur 0: K 16.1 +- 4.9 gain 243
+   HD9826 blur 25: K 18.9 +- 6.9 gain 231
+   leave one visit out: K 11.1 .. 18.2 visits 33
+   300 wrong clocks: share with K at least as high 0.003, spread 5.8
+   chi2: K=0 worse by 9.6; small star worse by 0.0 K>0 side only
+Ogiebo-87 small star would give 9.5
+   HD69830 blur 0: K 8.1 +- 4.8 gain 317
+   HD69830 blur 25: K 19.4 +- 6.5 gain 327
+   HD192310 blur 0: K 7.2 +- 4.8 gain 308
+   HD192310 blur 25: K 19.2 +- 6.5 gain 323
+   HD189733 blur 0: K 6.8 +- 5.4 gain 305
+   HD189733 blur 25: K 20.6 +- 7.2 gain 319
+   HD32147 blur 0: K 6.9 +- 4.8 gain 296
+   HD32147 blur 25: K 20.5 +- 6.8 gain 315
+   HD9826 blur 0: K 9.2 +- 5.2 gain 314
+   HD9826 blur 25: K 18.8 +- 6.5 gain 321
+   leave one visit out: K 15.8 .. 23.0 visits 39
+   300 wrong clocks: share with K at least as high 0.017, spread 10.0
+   chi2: K=0 worse by 9.5; small star worse by 2.3 K>0 side only

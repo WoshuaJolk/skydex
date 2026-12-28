@@ -1,0 +1,6 @@
+filter,how,flux_microJy,error_microJy,archive_product
+F555W,"circle, against January 2013",1.060,0.062,hst_11570_20_wfc3_uvis_f555w_ib1f20
+F814W,"circle, against January 2013",1.233,0.130,hst_11570_20_wfc3_uvis_f814w_ib1f20
+F160W,fit of all stars,0.647,0.062,hst_11570_20_wfc3_ir_f160w_ib1f20
+F160W,"the same, place left free",0.857,0.062,hst_11570_20_wfc3_ir_f160w_ib1f20
+F160W,"circle of 0.4 arcsec, neighbours removed",0.708,0.062,hst_11570_20_wfc3_ir_f160w_ib1f20

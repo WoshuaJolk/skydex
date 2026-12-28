@@ -1,0 +1,32 @@
+4386.716 2026-12-12 05:11:02.400000
+   Chile (Paranal)                  -2.5h star  65 sun -35 | +0.0h star  48 sun -42 | +2.5h star  24 sun -24
+   Hawaii                           -2.5h star  -8 sun  12 | +0.0h star  12 sun -20 | +2.5h star  21 sun -54
+   Easter Island                    -2.5h star  56 sun  -8 | +0.0h star  68 sun -32 | +2.5h star  51 sun -39
+   New Zealand (Lake Tekapo)        -2.5h star  20 sun  56 | +0.0h star  40 sun  30 | +2.5h star  64 sun   4
+   East Australia (Siding Spring)   -2.5h star  -0 sun  77 | +0.0h star  19 sun  46 | +2.5h star  43 sun  15
+   West Australia (Perth)           -2.5h star  -8 sun  69 | +0.0h star   2 sun  74 | +2.5h star  22 sun  43
+   South Africa (Sutherland)        -2.5h star  20 sun  -8 | +0.0h star   1 sun  20 | +2.5h star  -8 sun  52
+4403.787 2026-12-29 06:53:16.800000
+   Chile (Paranal)                  -2.5h star  45 sun -42 | +0.0h star  21 sun -33 | +2.5h star  -1 sun  -7
+   Hawaii                           -2.5h star  14 sun  -8 | +0.0h star  21 sun -41 | +2.5h star  13 sun -75
+   Easter Island                    -2.5h star  67 sun -24 | +0.0h star  48 sun -39 | +2.5h star  24 sun -31
+   New Zealand (Lake Tekapo)        -2.5h star  43 sun  40 | +0.0h star  67 sun  14 | +2.5h star  84 sun  -9
+   East Australia (Siding Spring)   -2.5h star  22 sun  58 | +0.0h star  46 sun  27 | +2.5h star  68 sun  -3
+   West Australia (Perth)           -2.5h star   4 sun  81 | +0.0h star  25 sun  55 | +2.5h star  49 sun  23
+   South Africa (Sutherland)        -2.5h star  -1 sun   9 | +0.0h star  -9 sun  40 | +2.5h star  -3 sun  71
+4420.912 2027-01-15 09:53:16.800000
+   Chile (Paranal)                  -2.5h star   6 sun -31 | +0.0h star -11 sun  -3 | +2.5h star -16 sun  29
+   Hawaii                           -2.5h star  18 sun -46 | +0.0h star   2 sun -81 | +2.5h star -21 sun -64
+   Easter Island                    -2.5h star  32 sun -42 | +0.0h star   9 sun -30 | +2.5h star  -8 sun  -4
+   New Zealand (Lake Tekapo)        -2.5h star  82 sun   8 | +0.0h star  70 sun -14 | +2.5h star  46 sun -25
+   East Australia (Siding Spring)   -2.5h star  61 sun  21 | +0.0h star  72 sun  -9 | +2.5h star  52 sun -31
+   West Australia (Perth)           -2.5h star  40 sun  49 | +0.0h star  64 sun  18 | +2.5h star  71 sun -11
+   South Africa (Sutherland)        -2.5h star  -6 sun  44 | +0.0h star   7 sun  74 | +2.5h star  28 sun  66
+4438.006 2027-02-01 12:08:38.400000
+   Chile (Paranal)                  -2.5h star -14 sun  -9 | +0.0h star -15 sun  23 | +2.5h star  -1 sun  57
+   Hawaii                           -2.5h star  -6 sun -76 | +0.0h star -30 sun -68 | +2.5h star -53 sun -33
+   Easter Island                    -2.5h star   2 sun -36 | +0.0h star -12 sun -10 | +2.5h star -12 sun  22
+   New Zealand (Lake Tekapo)        -2.5h star  61 sun -15 | +0.0h star  38 sun -28 | +2.5h star  18 sun -24
+   East Australia (Siding Spring)   -2.5h star  67 sun  -8 | +0.0h star  44 sun -33 | +2.5h star  20 sun -41
+   West Australia (Perth)           -2.5h star  70 sun  20 | +0.0h star  65 sun -11 | +2.5h star  41 sun -34
+   South Africa (Sutherland)        -2.5h star  13 sun  68 | +0.0h star  36 sun  67 | +2.5h star  60 sun  37

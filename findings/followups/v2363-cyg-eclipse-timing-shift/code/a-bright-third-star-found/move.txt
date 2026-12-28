@@ -1,0 +1,26 @@
+extra noise .06 mas; 86 passes 2014.8-2020.0
+no third star, free curved path    chi2 5098, parameters 9
+fixed third star                   chi2 314, parameters 11
+moving third star                  chi2 128, parameters 13
+moving on a curve                  chi2 117, parameters 15
+F3 x separation E,N (mas): [14.72  9.09] [0.39 0.27]  motion (mas/yr): [-1.14 -1.77] [0.24 0.18]
+F3 x separation 2017.5: 17.3 +- 0.4 mas
+halves:
+  2016.1: F3 x sep = E 16.5 N 11.7, length 20.2 mas, angle 55
+  2018.7: F3 x sep = E 13.0 N 6.5, length 14.6 mas, angle 63
+brightness values shuffled between passes: best chi2 of 500 = 3965
+F3 0.3 separation on the sky (au) 2014.8/2016/2017.5/2019, straight then curved: 46(>41) 43(>33) 41(>38) 41(>37) 35(>32) 37(>32) 29(>26) 29(>25)
+F3 0.5 separation on the sky (au) 2014.8/2016/2017.5/2019, straight then curved: 27(>25) 26(>20) 24(>23) 25(>22) 21(>19) 22(>19) 18(>16) 17(>15)
+F3 0.7 separation on the sky (au) 2014.8/2016/2017.5/2019, straight then curved: 20(>18) 18(>14) 17(>16) 18(>16) 15(>14) 16(>14) 13(>11) 12(>11)
+F3 0.8 separation on the sky (au) 2014.8/2016/2017.5/2019, straight then curved: 17(>15) 16(>12) 15(>14) 15(>14) 13(>12) 14(>12) 11(>10) 11(>9)
+strongest possible pull along our line of sight, 2014.8, F3 0.8, third star 2.5 suns: 0.62 (3 sigma 0.75) 0.69 (3 sigma 1.19) km/s/yr
+strongest possible pull along our line of sight, 2014.8, F3 0.8, third star 1.6 suns: 0.39 (3 sigma 0.48) 0.44 (3 sigma 0.76) km/s/yr
+strongest possible pull along our line of sight, 2014.8, F3 0.6, third star 1.4 suns: 0.19 (3 sigma 0.24) 0.22 (3 sigma 0.37) km/s/yr
+change spread over 0.1 yr: chi2 40.2 (n 26), start 2013.5, step 8.1 min/yr = 4.6 km/s -> pull 46.2 km/s/yr
+change spread over 0.5 yr: chi2 40.2 (n 26), start 2013.3, step 8.1 min/yr = 4.6 km/s -> pull 9.2 km/s/yr
+change spread over 1.0 yr: chi2 37.7 (n 26), start 2012.7, step 8.1 min/yr = 4.6 km/s -> pull 4.6 km/s/yr
+change spread over 1.5 yr: chi2 34.3 (n 26), start 2012.5, step 8.3 min/yr = 4.8 km/s -> pull 3.2 km/s/yr
+change spread over 2.0 yr: chi2 31.5 (n 26), start 2012.2, step 8.6 min/yr = 4.9 km/s -> pull 2.5 km/s/yr
+change spread over 3.0 yr: chi2 27.6 (n 26), start 2011.6, step 9.4 min/yr = 5.3 km/s -> pull 1.8 km/s/yr
+change spread over 4.0 yr: chi2 26.6 (n 26), start 2011.0, step 10.6 min/yr = 6.0 km/s -> pull 1.5 km/s/yr
+change spread over 6.0 yr: chi2 26.7 (n 26), start 2009.0, step 15.5 min/yr = 8.8 km/s -> pull 1.5 km/s/yr

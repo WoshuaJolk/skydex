@@ -1,0 +1,13 @@
+g 6 n 65 size -6.1 +- 0.7 min, gain over none 81, over reversed 330, chi2/dof 2.0
+g 8 n 65 size -6.6 +- 0.7 min, gain over none 112, over reversed 484, chi2/dof 1.5
+g 10 n 65 size -6.8 +- 0.6 min, gain over none 141, over reversed 579, chi2/dof 1.1
+bp 6 n 62 size -6.8 +- 1.6 min, gain over none 19, over reversed 79, chi2/dof 6.3
+rp 6 n 62 size -7.0 +- 0.9 min, gain over none 57, over reversed 231, chi2/dof 2.5
+24 starting dates (53 d steps): gain over none with the sign of the real one: 112 84 38 11 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7 17 34 57 84 109
+planted: {-8: {'mean': -8.08, 'std': 0.61}, -4: {'mean': -4.09, 'std': 0.61}, 0: {'mean': -0.09, 'std': 0.6}}
+speeds no outer motion chi2 42 n 37 inner swing 58 km/s 
+speeds with chi2 36 n 37 inner swing 58 km/s share of the motion expected for the pair 1.09 +- 0.47 (expected half-swing 6.8 km/s)
+pair of 1.50 suns: third star 0.76 (0.68 to 0.85) suns, gives 7% (4 to 10) of the light; distance 3.03 au
+pair of 1.92 suns: third star 0.88 (0.79 to 0.97) suns, gives 7% (4 to 9) of the light; distance 3.25 au
+pair of 2.40 suns: third star 1.00 (0.90 to 1.10) suns, gives 6% (4 to 8) of the light; distance 3.47 au
+dark third star would give 5.2 min

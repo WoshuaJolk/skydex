@@ -1,0 +1,9 @@
+heavier star forced to 0.900: chi2 +59.0
+heavier star forced to 0.950: chi2 +22.2
+heavier star forced to 0.989: chi2 +6.1
+heavier star forced to 1.010: chi2 +1.6
+heavier star forced to 1.030: chi2 +0.0
+heavier star forced to 1.050: chi2 +1.5
+heavier star forced to 1.070: chi2 +6.1
+heavier star forced to 1.120: chi2 +29.8
+20 fakes: true masses 1.033 0.955; found mean 1.040 0.959 scatter 0.023 0.016; K scatter 0.50 0.88; e up to 0.022; light2 scatter 0.004

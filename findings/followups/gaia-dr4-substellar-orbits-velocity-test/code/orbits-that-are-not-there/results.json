@@ -1,0 +1,330 @@
+{
+ "all": {
+  "tested": 314149,
+  "real": 255573,
+  "false": 14431,
+  "false_share": 0.0534,
+  "stars": 299825
+ },
+ "precise": {
+  "tested": 135582,
+  "real": 118653,
+  "false": 10572,
+  "false_share": 0.0818,
+  "stars": 127966
+ },
+ "by_type": {
+  "Orbital": {
+   "tested": 94201,
+   "real": 84984,
+   "false": 4793,
+   "false_share": 0.0534,
+   "stars": 94201
+  },
+  "OrbitalAlternative": {
+   "tested": 30275,
+   "real": 23724,
+   "false": 5248,
+   "false_share": 0.1811,
+   "stars": 30275
+  },
+  "OrbitalPoorlyConstrained": {
+   "tested": 11106,
+   "real": 9945,
+   "false": 531,
+   "false_share": 0.0507,
+   "stars": 11106
+  }
+ },
+ "by_period": {
+  "0-3": {
+   "tested": 4670,
+   "real": 453,
+   "false": 3777,
+   "false_share": 0.8929,
+   "stars": 4670
+  },
+  "3-10": {
+   "tested": 3246,
+   "real": 1843,
+   "false": 1029,
+   "false_share": 0.3583,
+   "stars": 3246
+  },
+  "10-30": {
+   "tested": 14667,
+   "real": 11981,
+   "false": 1348,
+   "false_share": 0.1011,
+   "stars": 13647
+  },
+  "30-100": {
+   "tested": 15967,
+   "real": 14197,
+   "false": 1029,
+   "false_share": 0.0676,
+   "stars": 15007
+  },
+  "100-300": {
+   "tested": 18060,
+   "real": 17036,
+   "false": 531,
+   "false_share": 0.0302,
+   "stars": 16949
+  },
+  "300-1000": {
+   "tested": 35247,
+   "real": 33605,
+   "false": 753,
+   "false_share": 0.0219,
+   "stars": 33062
+  },
+  "1000-1500": {
+   "tested": 13762,
+   "real": 13124,
+   "false": 202,
+   "false_share": 0.0152,
+   "stars": 12932
+  },
+  "1500-2200": {
+   "tested": 14843,
+   "real": 12007,
+   "false": 1568,
+   "false_share": 0.1155,
+   "stars": 14275
+  },
+  "2200-100000": {
+   "tested": 15120,
+   "real": 14407,
+   "false": 335,
+   "false_share": 0.0227,
+   "stars": 14320
+  }
+ },
+ "dwarf_100_1500": {
+  "tested": 12610,
+  "real": 12354,
+  "false": 35,
+  "false_share": 0.0028,
+  "stars": 10428
+ },
+ "dwarf_1600_1900": {
+  "tested": 600,
+  "real": 590,
+  "false": 1,
+  "false_share": 0.0017,
+  "stars": 479
+ },
+ "giant_100_1500": {
+  "tested": 44784,
+  "real": 42655,
+  "false": 1253,
+  "false_share": 0.0285,
+  "stars": 44230
+ },
+ "giant_1600_1900": {
+  "tested": 6276,
+  "real": 4560,
+  "false": 970,
+  "false_share": 0.1754,
+  "stars": 6232
+ },
+ "dwarf_100_1500_wide": {
+  "tested": 39936,
+  "real": 34791,
+  "false": 94,
+  "false_share": 0.0027,
+  "stars": 34961
+ },
+ "dwarf_1600_1900_wide": {
+  "tested": 2169,
+  "real": 1998,
+  "false": 13,
+  "false_share": 0.0065,
+  "stars": 1798
+ },
+ "light": {
+  "tested": 1751,
+  "real": 844,
+  "false": 424,
+  "false_share": 0.3344,
+  "stars": 1565
+ },
+ "light_by_period": {
+  "0-30": {
+   "tested": 485,
+   "real": 136,
+   "false": 236,
+   "false_share": 0.6344,
+   "stars": 429
+  },
+  "30-100": {
+   "tested": 224,
+   "real": 119,
+   "false": 53,
+   "false_share": 0.3081,
+   "stars": 192
+  },
+  "100-1500": {
+   "tested": 457,
+   "real": 388,
+   "false": 8,
+   "false_share": 0.0202,
+   "stars": 389
+  },
+  "1500-2200": {
+   "tested": 499,
+   "real": 134,
+   "false": 120,
+   "false_share": 0.4724,
+   "stars": 485
+  },
+  "2200-100000": {
+   "tested": 86,
+   "real": 67,
+   "false": 7,
+   "false_share": 0.0946,
+   "stars": 75
+  }
+ },
+ "light_1600_1900": {
+  "tested": 348,
+  "real": 76,
+  "false": 75,
+  "false_share": 0.4967,
+  "stars": 342
+ },
+ "alias": {
+  "25-25.6": {
+   "tested": 528,
+   "real": 366,
+   "false": 69,
+   "false_share": 0.1586,
+   "stars": 505
+  },
+  "45.7-48.5": {
+   "tested": 1430,
+   "real": 942,
+   "false": 178,
+   "false_share": 0.1589,
+   "stars": 1369
+  },
+  "90.3-93.9": {
+   "tested": 803,
+   "real": 466,
+   "false": 149,
+   "false_share": 0.2423,
+   "stars": 781
+  },
+  "55-70": {
+   "tested": 7112,
+   "real": 5503,
+   "false": 186,
+   "false_share": 0.0327,
+   "stars": 6805
+  },
+  "100-110": {
+   "tested": 3054,
+   "real": 2429,
+   "false": 82,
+   "false_share": 0.0327,
+   "stars": 2907
+  }
+ },
+ "poorly": {
+  "tested": 11106,
+  "real": 9945,
+  "false": 531,
+  "false_share": 0.0507,
+  "stars": 11106
+ },
+ "sig<5": {
+  "tested": 35770,
+  "real": 25114,
+  "false": 5174,
+  "false_share": 0.1708,
+  "stars": 35354
+ },
+ "false_with_own_motion": 0.291,
+ "false_quiet": 0.532,
+ "catalogue": {
+  "orbits": 4084521,
+  "under3": 5489,
+  "ruwe": 10373,
+  "ruwe_light": 1132,
+  "p1600_1900": 444336,
+  "light": 162505
+ },
+ "borrowed_real": 0.0337,
+ "borrowed_real_wide": 0.0356,
+ "original_rule_of_the_plan": {
+  "testable": 405083,
+  "moves": 233110,
+  "still": 20684,
+  "false_share": 0.0815,
+  "undecided_share": 0.373,
+  "borrowed_moves": 0.0175,
+  "false_share_by_period": {
+   "0-3": 0.945,
+   "3-10": 0.472,
+   "10-30": 0.207,
+   "30-100": 0.121,
+   "100-300": 0.043,
+   "300-1000": 0.032,
+   "1000-1500": 0.028,
+   "1500-2200": 0.153,
+   "2200+": 0.034
+  }
+ },
+ "controls": {
+  "velocity_based_orbits_real": 0.9971,
+  "velocity_based_orbits_false": 0.0016
+ },
+ "warning_signs": {
+  "kept_aside": {
+   "orbits": 80854,
+   "false": 4189,
+   "area": 0.948,
+   "period_only": 0.812,
+   "size_over_error": 0.788,
+   "calibration_gap": 0.02
+  },
+  "below_80_jupiter_masses": {
+   "orbits": 1268,
+   "false": 424,
+   "area": 0.958,
+   "period_only": 0.854,
+   "calibration_gap": 0.089
+  },
+  "apogee_only": {
+   "area": 0.745,
+   "size_over_error": 0.709
+  },
+  "limit_set_beforehand": 0.85
+ },
+ "apogee_check": {
+  "gaia_real": {
+   "tested": 3218,
+   "real": 2908,
+   "false": 116
+  },
+  "gaia_false": {
+   "tested": 282,
+   "real": 47,
+   "false": 203
+  }
+ },
+ "dark_companions": {
+  "with_velocities": 400,
+  "testable": 213,
+  "confirmed": 140,
+  "refuted": 2,
+  "expected_by_chance": 4,
+  "gaia_velocities_only": {
+   "testable": 211,
+   "confirmed": 138,
+   "refuted": 2,
+   "in_common": 137
+  }
+ }
+}

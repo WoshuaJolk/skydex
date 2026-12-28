@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-white-dwarfs-beside-brighter-stars
-name: '384 probable white dwarfs and candidates beside brighter stars, from a second colour in Gaia DR4'
-short_description: A second Gaia colour picks out 384 probable white dwarfs and candidates in the glare of brighter stars
-claim: 'The pseudocolour in Gaia DR4, a colour that comes from the position measurements, separates white dwarfs from red dwarfs among faint companions of brighter stars, for most pairs down to about 0.75 arcsec. We list 384 companions within 167 parsecs that it places among the white dwarfs and that the lists we checked do not mark as white dwarfs or possible ones: 363 probable ones and 21 candidates. Public SDSS and DESI spectra show white dwarf features in 13 of them; the others have no confirming spectrum that we know of.'
+name: 'A second colour in Gaia DR4 places 384 faint companions of brighter stars among the white dwarfs'
+short_description: A second Gaia colour places 384 faint companions of brighter stars among white dwarfs; 20 to 50 may be red dwarfs
+claim: 'The pseudocolour in Gaia DR4, a colour that comes from the position measurements, separates white dwarfs from red dwarfs among faint companions of brighter stars, for most pairs down to about 0.75 arcsec. We list 384 companions within 167 parsecs that it places among the white dwarfs and that the lists we checked do not mark as white dwarfs or possible ones: 363 probable ones and 21 candidates. By two ways of counting, about 20 to 50 of the 384 are red dwarfs, and we cannot say which. Public SDSS and DESI spectra show white dwarf features in 13 of them; the others have no confirming spectrum that we know of. El-Badry et al. (2021) had already listed 291 of the 384 pairs, none as holding a white dwarf.'
 claim_type: 'identification: Gaia DR4 sources recognised here as probable white dwarfs from published Gaia columns'
 kind: white dwarfs beside brighter stars (probable, and candidates)
 batch_count: 384
@@ -90,7 +90,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-White dwarfs are the cooling remains of dead stars. Close to a brighter star, glare spoils their measured colour and they pass for small red stars. Gaia's fourth data release holds a second colour that suffers less. It points to 384 probable white dwarfs and candidates that the lists we checked do not mark as such.
+White dwarfs are the cooling remains of dead stars. Close to a brighter star, glare spoils their measured colour and they pass for small red stars. Gaia's fourth data release holds a second colour that suffers less. It points to 384 probable white dwarfs and candidates that the lists we checked do not mark as such. About 20 to 50 of them are probably red dwarfs after all, and we cannot say which.
 
 ## Introduction
 Gaia's usual colour, BP-RP, is often missing or mixed with a close neighbour's light. The pseudocolour comes from how a star's measured position shifts with its colour.
@@ -122,3 +122,6 @@ Tests:
 - Candidate HD 88072 B was published as a red dwarf (González-Payo et al. 2024).
 - We could not read four lists of similar pairs (Rebassa-Mansergas et al. 2012 and 2021, Anguiano et al. 2022, Garbutt et al. 2026); some of ours may be in them.
 - The list is incomplete, and most of its stars have no spectrum.
+
+## Corrections
+- 2026-12-27: The title now states what was measured, the claim says that about 20 to 50 of the 384 are red dwarfs (before, only the limits did), and it names El-Badry et al. (2021). The list is unchanged.

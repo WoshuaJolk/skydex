@@ -1,0 +1,20 @@
+date,light,source,what
+1999-08,1.24 to 2.16 micron,2MASS,"normal by definition: J 10.39, H 8.70, Ks 7.91"
+2004-07-07,deep red,IPHAS,normal
+2006 to 2007,9 micron,AKARI,"not in the list, says nothing: the list misses 9% of such stars"
+2009-07-05,0.75 micron,Pan-STARRS,"i 20.36 +- 0.22, 3.0 magnitudes too faint"
+2010-04,3.4 and 4.6 micron,WISE,3.19 and 2.45 too faint
+2010-06,0.75 micron,Pan-STARRS,2.46 too faint
+2010-06-27,1.24 to 2.16 micron,UKIDSS,"3.88, 3.95 and 3.77 too faint"
+2010-09,0.87 and 0.96 micron,Pan-STARRS,2.97 and 3.16 too faint
+2010-10,3.4 and 4.6 micron,WISE,2.92 and 2.26 too faint
+2012-06-11,0.75 micron,Pan-STARRS,"i 19.80, still 2.4 too faint"
+2012-06,0.96 micron,Pan-STARRS,"about 1 of 3.2 magnitudes still missing, between y 15.03 in April and 14.36 in October"
+2012-08-12,2.16 micron,UKIDSS,still 1.4 too faint
+2013-05,0.75 micron,Pan-STARRS,"i 17.23 to 17.56 in May and June, normal"
+2014-10,3.4 and 4.6 micron,NEOWISE,"0.32 and 0.14 fainter than the later middle"
+2015-01 to 2024-04,3.4 and 4.6 micron,NEOWISE,"normal at every visit, never more than 0.13 too faint at 3.4 micron, at most 202 days between two visits"
+2015-02 to 2019-11,visible,Gaia,"80 passes, only the pulsation"
+2018-06 to 2019-10,0.8 micron,OGLE,"54 nights, only the pulsation"
+2024-04 to 2025-09,none,none,17 months without a look
+2025-09 to 2026-10,3.4 and 4.6 micron,SPHEREx,"four visits, normal"

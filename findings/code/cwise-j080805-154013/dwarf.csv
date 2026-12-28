@@ -1,0 +1,16 @@
+quantity,value,error,unit,source
+ra,122.023386,,deg (J2000; year 2012.07),VISTA J
+dec,-15.670485,,deg (J2000; year 2012.07),VISTA J
+J,17.892,0.025,mag (Vega),VISTA Hemisphere Survey list
+Ks,17.708,0.127,mag (Vega),VISTA Hemisphere Survey list
+J_minus_Ks_without_name,0.131,0.095,mag,second measurement in nameless pictures
+z_minus_Y,1.85,0.26,mag (AB),Pan-STARRS1 pictures
+z_minus_Y_without_name,1.882,0.219,mag (AB),second measurement in nameless pictures
+W1,17.791,0.101,mag (Vega),"CatWISE2020, fit with motion"
+W2,16.182,0.074,mag (Vega),"CatWISE2020, fit with motion"
+catwise_pm_east,-0.127,0.080,arcsec a year,CatWISE2020
+catwise_pm_north,0.145,0.080,arcsec a year,CatWISE2020
+stack_y_pm_east,0.001,0.005,arcsec a year,"Pan-STARRS1 stack y (2012.09) to DECam z (2019.07)"
+stack_y_pm_north,0.052,0.005,arcsec a year,"Pan-STARRS1 stack y (2012.09) to DECam z (2019.07)"
+stack_z_pm_east,0.003,0.008,arcsec a year,"Pan-STARRS1 stack z (2011.53) to DECam z (2019.07)"
+stack_z_pm_north,0.040,0.008,arcsec a year,"Pan-STARRS1 stack z (2011.53) to DECam z (2019.07)"

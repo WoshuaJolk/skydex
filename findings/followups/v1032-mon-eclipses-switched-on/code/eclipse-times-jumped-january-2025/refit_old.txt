@@ -1,0 +1,9 @@
+start 1640 fit 1635 P2 342.0 mass 0.30 e 0.60 times chi2 240 worst 1.18 min
+start 1667 fit 1636 P2 341.8 mass 0.32 e 0.58 times chi2 241 worst 1.20 min
+start 1910 fit 1903 P2 221.0 mass 0.34 e 0.28 times chi2 297 worst 1.13 min
+start 1914 fit 1729 P2 256.8 mass 0.40 e 0.27 times chi2 312 worst 1.32 min
+start 1936 fit 1883 P2 375.8 mass 0.33 e 0.65 times chi2 446 worst 1.10 min
+start 1940 fit 1919 P2 220.8 mass 0.26 e 0.26 times chi2 370 worst 1.39 min
+start 1952 fit 1876 P2 189.4 mass 0.22 e 0.28 times chi2 422 worst 1.49 min
+start 2191 fit 2170 P2 604.4 mass 0.81 e 0.70 times chi2 595 worst 1.32 min
+start 2203 fit 2155 P2 605.8 mass 0.79 e 0.70 times chi2 541 worst 1.47 min

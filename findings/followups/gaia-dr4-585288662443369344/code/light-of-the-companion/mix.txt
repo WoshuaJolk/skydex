@@ -1,0 +1,7 @@
+1874164131285937408 best 0.0: dark 0.72 + star 0.79; 90% ranges dark 0.62 to 1.22, star 0.20 to 0.94
+3082412751767070720 best 0.0: dark 0.82 + star 0.71; 90% ranges dark 0.72 to 1.16, star 0.20 to 0.80
+3138415654972991488 best 0.1: dark 1.14 + star 0.20; 90% ranges dark 0.72 to 1.20, star 0.20 to 0.69
+345412574298262656 best 0.0: dark 0.60 + star 0.81; 90% ranges dark 0.50 to 1.14, star 0.20 to 0.98
+4798783250633738496 best 0.0: dark 0.68 + star 0.88; 90% ranges dark 0.58 to 0.84, star 0.68 to 0.97
+4858371279004216192 best 0.0: dark 0.72 + star 0.80; 90% ranges dark 0.62 to 0.84, star 0.71 to 0.88
+585288662443369344 best 0.0: dark 1.06 + star 0.89; 90% ranges dark 0.92 to 1.28, star 0.71 to 0.98

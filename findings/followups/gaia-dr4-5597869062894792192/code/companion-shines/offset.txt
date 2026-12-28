@@ -1,0 +1,16 @@
+binaries 2943 median bias -0.059
+light companions: under 0.7 Suns if the giant has 1.5 973
+  parallax 0.15-0.50 n 157: raw 1.156+-0.008, offset -0.03 1.072, Gaia offset 1.002+-0.005
+  parallax 0.50-0.80 n 269: raw 1.085+-0.004, offset -0.03 1.035, Gaia offset 0.994+-0.004
+  parallax 0.80-1.20 n 212: raw 1.050+-0.003, offset -0.03 1.018, Gaia offset 0.989+-0.003
+  parallax 1.20-2.00 n 159: raw 1.029+-0.004, offset -0.03 1.008, Gaia offset 0.991+-0.003
+  parallax 2.00-3.00 n 176: raw 1.015+-0.004, offset -0.03 1.005, Gaia offset 0.994+-0.004
+all 2943
+  parallax 0.15-0.50 n 726: raw 1.106+-0.005, offset -0.03 1.026, Gaia offset 0.958+-0.003
+  parallax 0.50-0.80 n 852: raw 1.043+-0.004, offset -0.03 0.997, Gaia offset 0.954+-0.003
+  parallax 0.80-1.20 n 509: raw 1.018+-0.004, offset -0.03 0.985, Gaia offset 0.958+-0.004
+  parallax 1.20-2.00 n 422: raw 0.986+-0.005, offset -0.03 0.966, Gaia offset 0.950+-0.005
+  parallax 2.00-3.00 n 434: raw 0.965+-0.006, offset -0.03 0.954, Gaia offset 0.944+-0.005
+best single offset from the light companions: -0.053 +- 0.002 mas 791
+5597869062894792192 corrected ratio 0.755 ; light companions at small parallax with a ratio as low: 0 of 157 ; raw ratio of these: 5% 1.04, median 1.16
+1979834822280900224 corrected ratio 0.797 ; light companions at small parallax with a ratio as low: 0 of 157 ; raw ratio of these: 5% 1.04, median 1.16

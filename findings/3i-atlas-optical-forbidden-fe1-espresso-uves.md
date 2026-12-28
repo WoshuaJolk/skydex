@@ -98,3 +98,15 @@ An unreleased VLT/UVES 580 nm exposure of `3I/ATLAS` (**`UVES.2025-12-26T07:04:4
 - **Unresolved heavy-carbon isotopologue rows:** `85-92` candidates per primary line lack decisive companions in `rival_table.csv` (explicitly preserved; Astra R3 confirmed the 3-line identification survives even if every heavy-C2 exclusion is discarded).
 - **Permanent Zenodo Archive (`v1.0.0`, `245`-file sealed `bundle_p2_v3/` + verbatim `ASTRA_AUDIT_R1/R2/R3.md`):** [10.5281/zenodo.25600693](https://doi.org/10.5281/zenodo.25600693)
 - **Reproducible GitHub Release (`v1.0.0`):** [https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.0.0](https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.0.0)
+
+## Blind Prospective Hold-Out Result (2026-12-26 UTC): PREDICTION HELD
+
+On `2026-12-26T08:07:54Z` (two minutes after the public ESO release of `UVES.2025-12-26T07:04:49.759.fits`, `EXPTIME = 3200 s`, program `116.28NL.002`), the pre-registered frozen scoring script (`FROZEN.txt` SHA-256 `41e1d13fba3b24ecbb09687505c4f54a071f612ff34518c0dabfd8739eb1ee8f`, RFC 3161 TSA timestamped `2026-12-24T08:20:09Z`; `RECORD_FROZEN.txt` TSA `2026-12-24T10:19:07Z`) executed once (`record_score.py --ca`) and returned **`PREDICTION HELD`** (`score.json` SHA-256 `fe137ce41acba8f0a1ff42f4ea3f84fce835f06aa43d70acb71beaedd1c52f69`):
+
+- **Quality gates (4/4 pass):** slit and setting, exposure time, lamp RMS (`0.042 / 0.066 km/s`), and solar zero point (`-0.098 / -0.118 km/s`).
+- **Forbidden `[Fe I]` sum:** `55.090 +/- 13.982` (**HELD**).
+- **Permitted `Fe I` sum:** `241.726 +/- 15.664` (**HELD**).
+- **Cometary rest-frame velocity:** `-0.607 +/- 0.497 km/s` (**HELD**; `joint_signal = 6.6` vs maximum blank-sky control `1.8`).
+- **Secondary line ratios (inconclusive as expected at single-exposure SNR):** `5834/5696 = 0.544 +/- 0.501`, `5639/5696 = 0.645 +/- 0.213`.
+- **Supplementary sensitivity checks (4/4 consistent):** `no Moon`, `air`, `air and sky`, and `air and sky (no Moon)` all independently return **`PREDICTION HELD`**.
+- **Archived Dec 26 Hold-Out Release (`v1.1.0`):** [https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.1.0](https://github.com/Belzedar94/3i-atlas-optical-forbidden-fe1-espresso-uves/releases/tag/v1.1.0)

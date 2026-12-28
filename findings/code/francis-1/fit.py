@@ -1,5 +1,7 @@
-"""Fit the orbit of Francis-1 to the 17 Gaia-tied positions, predict the two held-out
-August 2016 positions, and leave 2018 out as a second test.
+"""Fit the orbit of Francis-1 to the 17 positions first published (used = 1), predict the
+held-out positions of August 2016 (used = 0) and July 2024 (used = 2), leave 2018 out as a
+further test, predict July 2024 again from all 19 earlier positions, then fit all 22 for
+the adopted orbit.
 Needs numpy, pandas, adam_core and adam_assist (all planets, light time)."""
 import json
 import os
@@ -74,12 +76,15 @@ if __name__ == "__main__":
     s0, t0 = np.array(st["state"]), st["epoch_mjd_tdb"]
     used = A[A.used == 1].reset_index(drop=True)
     held = A[A.used == 0].reset_index(drop=True)
+    late = A[A.used == 2].reset_index(drop=True)
+
+    def summary(ob, s, C, r, chi2):
+        G = np.random.default_rng(0).multivariate_normal(s, C, 1000, method="eigh")
+        return dict(epoch_mjd_tdb=t0, state=s.tolist(), covariance=C.tolist(), elements=elements(s),
+                    sigma=pd.DataFrame([elements(g) for g in G]).std().to_dict(), positions=len(ob),
+                    rms_arcsec=float(np.sqrt((r ** 2).sum(1).mean())), chi2=chi2, dof=2 * len(ob) - 6)
     s, C, r, chi2 = fit(used, s0, t0)
-    el = elements(s)
-    G = np.random.default_rng(0).multivariate_normal(s, C, 1000, method="eigh")
-    sd = pd.DataFrame([elements(g) for g in G]).std().to_dict()
-    out = dict(epoch_mjd_tdb=t0, state=s.tolist(), covariance=C.tolist(), elements=el, sigma=sd,
-               rms_arcsec=float(np.sqrt((r ** 2).sum(1).mean())), chi2=chi2, dof=2 * len(used) - 6)
+    first = summary(used, s, C, r, chi2)
 
     def predict(state, cov, ob):
         g = np.vstack([state, np.random.default_rng(0).multivariate_normal(state, cov, 60, method="eigh")])
@@ -88,9 +93,19 @@ if __name__ == "__main__":
         d = np.c_[(ob.ra_deg - P[0, :, 0]) * c, ob.dec_deg - P[0, :, 1]] * 3600
         return dict(observed_minus_predicted_arcsec=d.round(3).tolist(),
                     prediction_sigma_arcsec=(P[1:].std(0) * 3600).round(3).tolist())
-    out["held_out_2016"] = predict(s, C, held)
+    first["held_out_2016"] = predict(s, C, held)
+    first["held_out_2024"] = predict(s, C, late)
     k = used.utc.str[:4] == "2018"
     a, b, _, _ = fit(used[~k].reset_index(drop=True), s, t0)
-    out["without_2018"] = predict(a, b, used[k].reset_index(drop=True))
+    first["without_2018"] = predict(a, b, used[k].reset_index(drop=True))
+    early = A[A.used != 2].reset_index(drop=True)
+    e = fit(early, s, t0)
+    second = summary(early, *e)
+    second["held_out_2024"] = predict(e[0], e[1], late)
+    full = fit(A, s, t0)
+    out = summary(A, *full)
+    out["residuals_arcsec"] = full[2].round(3).tolist()
+    out["fit_first_17"] = first
+    out["fit_19_to_2018"] = second
     json.dump(out, open(os.path.join(HERE, "results.json"), "w"), indent=1)
-    print(json.dumps({k: v for k, v in out.items() if k not in ("covariance", "state")}, indent=1))
+    print(json.dumps(out, indent=1))

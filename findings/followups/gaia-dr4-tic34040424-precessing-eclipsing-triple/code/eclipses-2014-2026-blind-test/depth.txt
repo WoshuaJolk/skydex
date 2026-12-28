@@ -1,0 +1,29 @@
+changing path 3842; best fixed path b/R1=0.62: 3574; loss 268
+2014 2015.5 images 10 in eclipse 6  b/R1 measured 0.66 [0.58 0.70]  model 0.68 chi2 11.4
+2015.5 2017 images 10 in eclipse 4  b/R1 measured 0.76 [0.72 0.80]  model 0.80 chi2 1.8
+2017 2018.3 images 16 in eclipse 11  b/R1 measured 0.76 [0.74 0.78]  model 0.84 chi2 15.5
+2018.3 2019.2 images 40 in eclipse 11  b/R1 measured 0.76 [0.72 0.78]  model 0.82 chi2 37.8
+2019.2 2020.2 images 54 in eclipse 27  b/R1 measured 0.76 [0.74 0.76]  model 0.77 chi2 56.6
+2020.2 2021.7 images 23 in eclipse 9  b/R1 measured 0.56 [0.52 0.60]  model 0.66 chi2 30.1
+2021.7 2022.7 images 45 in eclipse 9  b/R1 measured 0.52 [0.46 0.56]  model 0.48 chi2 68.4
+2022.7 2023.7 images 35 in eclipse 24  b/R1 measured 0.18 [0.00 0.22]  model 0.30 chi2 38.2
+2023.7 2024.3 images 22 in eclipse 16  b/R1 measured 0.00 [0.00 0.26]  model 0.14 chi2 29.9
+2024.3 2025.3 images 41 in eclipse 9  b/R1 measured 0.30 [0.04 0.38]  model 0.08 chi2 42.9
+2025.3 2026.3 images 20 in eclipse 7  b/R1 measured 0.38 [0.30 0.50]  model 0.29 chi2 7.0
+2026.3 2027 images 12 in eclipse 6  b/R1 measured 0.44 [0.18 0.54]  model 0.52 chi2 10.6
+2014 night with the 2018 path (.86): chi2 69.4, with the model 8.2, n 6
+               bjd       r       s camera       m  full18
+2247  2.456944e+06  0.1297  0.0113     be  0.1023  0.0690
+2248  2.456944e+06  0.1031  0.0113     be  0.1023  0.0690
+2778  2.456944e+06  0.0980  0.0113     be  0.1023  0.0687
+2779  2.456944e+06  0.0993  0.0113     be  0.1022  0.0686
+2890  2.456944e+06  0.0883  0.0122     bf  0.1019  0.0672
+2891  2.456944e+06  0.1132  0.0122     bf  0.1017  0.0670
+               bjd       r       s  quality camera  mod
+1354  2.460575e+06 -0.0024  0.0146        0     bF -0.0
+1355  2.460575e+06  0.0114  0.0146        0     bF -0.0
+1356  2.460575e+06 -0.0038  0.0146        0     bF -0.0
+8896  2.460574e+06  0.0487  0.0230        0     bq -0.0
+8897  2.460574e+06  0.0975  0.0230        0     bq -0.0
+8898  2.460574e+06  0.0797  0.0230        0     bq -0.0
+days from next eclipse -1.3704920004638552

@@ -1,0 +1,9 @@
+inner period 0.4-5.0 d: 0.0% still possible 
+inner period 5.0-15.0 d: 0.0% still possible 
+inner period 15.0-24.0 d: 0.0% still possible 
+inner period 24.0-40.0 d: 0.0% still possible 
+inner period 40.0-60.0 d: 92.8% still possible around 41.21, 43.19, 45.27, 47.45, 49.74, 52.13, 54.64, 57.27
+companion 1.0 Suns, e 0.645: outer orbit 2.54 au, inner orbit below 0.161 au, inner period below 23.5 d
+companion 1.0 Suns, e 0.700: outer orbit 2.54 au, inner orbit below 0.130 au, inner period below 17.1 d
+companion 1.3 Suns, e 0.645: outer orbit 2.66 au, inner orbit below 0.177 au, inner period below 23.8 d
+companion 1.3 Suns, e 0.700: outer orbit 2.66 au, inner orbit below 0.143 au, inner period below 17.3 d

@@ -1,9 +1,9 @@
 ---
 id: "sfjc-archival-tno-precoveries"
 name: "SDO Hunter Phoenix precoveries (lead: 2006 QC181)"
-batch_count: 19
-short_description: "Years-older sightings of 19 recently found bodies beyond Neptune, from public archives"
-claim: "Our archival positions (2013-2025) of 19 trans-Neptunian objects designated by others in 2006-2026; each link has a chance below 1%, passes the two-arc rule (when ours and theirs are single oppositions, one spans 2 weeks or more and our motion fits, chi2 <= 13.8) and extends the observed arc by years."
+batch_count: 23
+short_description: "Years-older sightings of 23 recently found bodies beyond Neptune, from public archives"
+claim: "Our archival positions (2013-2025) of 23 trans-Neptunian objects designated by others in 2006-2026; each link has a chance below 1%, passes the two-arc rule (when ours and theirs are single oppositions, one spans 2 weeks or more and our motion fits, chi2 <= 13.8) and extends the observed arc by years."
 claim_type: "precovery"
 kind: "trans-neptunian-object-precoveries"
 uat:
@@ -27,6 +27,9 @@ identifiers:
   - "2026 HS21"
   - "2026 GZ25"
   - "2026 FE35"
+  - "2026 DX70"
+  - "2026 EJ134"
+  - "2026 ET141"
   - "2026 FT37"
   - "2026 GZ131"
   - "2025 NA562"
@@ -34,22 +37,23 @@ identifiers:
   - "2025 NT668"
   - "2025 OK697"
   - "2026 EL138"
+  - "2025 NO547"
   - "2025 NT560"
   - "2025 OY697"
   - "2006 QC181"
   - "2026 DB67"
 summary_rows:
   - label: "bodies"
-    value: "19 designated TNOs"
+    value: "23 designated TNOs"
     dim: "our nights 2013-2025, designated 2006-2026"
   - label: "lead"
     value: "2006 QC181: arc now 18.2 years"
     dim: "2 of our nights, 2024-10-22"
   - label: "MPC"
-    value: "17 of 19 submitted"
+    value: "21 of 23 submitted"
     dim: "the MPC answered 'near-duplicate' for 4: it may already hold positions from the same archival images; 2 not sent"
 viewer_data:
-  export_pill: "19 TNO precoveries · archival DECam · SFJC"
+  export_pill: "23 TNO precoveries · archival DECam · SFJC"
   orbits_file: "findings/code/sfjc-archival-tno-precoveries/catalog.csv"
   el:
     a: 43.8516062
@@ -86,6 +90,12 @@ reproduce:
       label: "2026 GZ25: our ADES 2022 positions as submitted to the MPC (2026-12-16T15:07:25.877_0000CQ6s)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026FE35.psv"
       label: "2026 FE35: our ADES 2022 positions as submitted to the MPC (2026-12-23T08:56:47.389_0000CRe0)"
+    - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026DX70.psv"
+      label: "2026 DX70: our ADES 2022 positions as submitted to the MPC (2026-12-28T09:45:08.519_0000CShY)"
+    - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026EJ134.psv"
+      label: "2026 EJ134: our ADES 2022 positions (not submitted)"
+    - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026ET141.psv"
+      label: "2026 ET141: our ADES 2022 positions as submitted to the MPC (2026-12-28T09:45:46.446_0000CSha)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026FT37.psv"
       label: "2026 FT37: our ADES 2022 positions as submitted to the MPC (2026-12-13T18:15:35.033_0000CP3D)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026GZ131.psv"
@@ -95,11 +105,13 @@ reproduce:
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025NO563.psv"
       label: "2025 NO563: our ADES 2022 positions as submitted to the MPC (2026-12-25T10:02:58.204_0000CRyR)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025NT668.psv"
-      label: "2025 NT668: our ADES 2022 positions (not submitted)"
+      label: "2025 NT668: our ADES 2022 positions as submitted to the MPC (2026-12-27T09:23:15.589_0000CSRQ)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025OK697.psv"
       label: "2025 OK697: our ADES 2022 positions as submitted to the MPC (2026-12-26T09:24:25.746_0000CSDF)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026EL138.psv"
       label: "2026 EL138: our ADES 2022 positions (not submitted)"
+    - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025NO547.psv"
+      label: "2025 NO547: our ADES 2022 positions as submitted to the MPC (2026-12-25T10:02:54.643_0000CRyQ)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025NT560.psv"
       label: "2025 NT560: our ADES 2022 positions as submitted to the MPC (2026-12-23T08:56:40.479_0000CRdy)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025OY697.psv"
@@ -124,24 +136,24 @@ reproduce:
   data_inputs: "NOIRLab Astro Data Archive (DECam InstCal images) and NOIRLab Source Catalog DR2"
 credit:
   observed_by: "Archival public programmes on DECam/Blanco 4 m (W84); programme IDs per body in catalog.csv; the bodies were discovered and designated by others (MPC)"
-  measured_by: "J. Cody on stacked images (15 bodies); NOIRLab Source Catalog DR2 single-exposure positions (4 bodies)"
+  measured_by: "J. Cody on stacked images (19 bodies); NOIRLab Source Catalog DR2 single-exposure positions (4 bodies)"
   found_by: "J. Cody (SDO Hunter Phoenix: the link to the designated orbit)"
 data:
   survey: "Archival DECam images and NOIRLab Source Catalog DR2"
   release: "Public archive data as of 2026"
   usage_rules: "Public archival data; credit to the original programmes and NOIRLab"
 known_check:
-  date: "2026-12-26"
+  date: "2026-12-28"
   sources:
     - "MPC orbits (MPCORB) of the designated bodies"
     - "Skydex positions"
     - "GitHub, Zenodo, Hugging Face and arXiv postings"
   result: "Each body is designated by others; our positions are the earlier sightings. Bodies whose earlier positions another searcher posted first are left out, except 1 listed with that searcher's credit (catalog.csv, column credit)."
-reported_to: "MPC: 17 of 19 position sets submitted in December 2026 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 2 not sent."
+reported_to: "MPC: 21 of 23 position sets submitted in December 2026 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 2 not sent."
 ---
 
 ## Plain-language summary
-These are 19 small bodies beyond Neptune that others discovered in 2006-2026 and that we found again, years earlier, in public archive images. Our older sightings stretch each known orbit from a few weeks to several years.
+These are 23 small bodies beyond Neptune that others discovered in 2006-2026 and that we found again, years earlier, in public archive images. Our older sightings stretch each known orbit from a few weeks to several years.
 
 ## Introduction
 A newly found distant body has a loosely known orbit until it is seen again years apart. Archival images often caught it long before its discovery; these are such earlier sightings.
@@ -150,7 +162,7 @@ A newly found distant body has a loosely known orbit until it is seen again year
 Our search of archival DECam images (stacked along trial motions) and of the NOIRLab Source Catalog DR2 found these bodies without being told where to look. Each was then matched to a designated body by fitting one orbit through our positions and the published ones; a match is accepted only when chance gives it under 1%. When our arc and the published one are each a single opposition, one of them must also span two weeks or more and our motion must fit the orbit (chi2 <= 13.8); weaker links wait for a third arc and are not listed here.
 
 ## Results
-The 19 bodies were seen by us in 2013-2025; their designations date from 2006-2026. 15 sets were measured by us on stacked images and 4 come from NOIRLab Source Catalog DR2 single-exposure positions linked by us. Arcs and link chances are in catalog.csv, and positions in ades/.
+The 23 bodies were seen by us in 2013-2025; their designations date from 2006-2026. 19 sets were measured by us on stacked images and 4 come from NOIRLab Source Catalog DR2 single-exposure positions linked by us. Arcs and link chances are in catalog.csv, and positions in ades/.
 
 Listed with another searcher's credit: 2025 NT668, posted first by Huang as candidate C292 (Hugging Face, 4 December 2026) from the same 2019 DECam images; listed here with that credit.
 
@@ -169,3 +181,5 @@ The link chances come from one orbit fitted through our positions and the publis
 - 2026-12-24: Bitcoin dating updated for 2006 QC181, 2025 NA562, 2025 NO563, 2025 NT560, 2025 NT668, 2025 OY697, 2026 DB67, 2026 FE35; catalogue values recomputed for 2006 QC181, 2025 NO563, 2025 NP549, 2025 NT560, 2025 NT668, 2025 OY697, 2026 DB67, 2026 EY139, 2026 FE35, 2026 GE27, 2026 GZ131, 2026 GZ25, 2026 HS21.
 - 2026-12-25: added 1 objects (2026EQ123); MPC state updated for 2025 NA562, 2025 NO563, 2026 DB67; Bitcoin dating updated for 2025 NO563, 2026 DB67.
 - 2026-12-26: added 2 objects (2025OK697, 2026EL138); catalogue values recomputed for 2006 QC181, 2025 NO563, 2025 NT560, 2026 DB67, 2026 EY139, 2026 FE35, 2026 GZ25, 2026 HS21.
+- 2026-12-27: MPC state updated for 2025 NT668, 2025 OK697; Bitcoin dating updated for 2026 EL138.
+- 2026-12-28: added 4 objects (2026DX70, 2026EJ134, 2026ET141, 2025NO547).

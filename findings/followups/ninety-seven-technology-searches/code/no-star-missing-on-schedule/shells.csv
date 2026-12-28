@@ -1,0 +1,7 @@
+shells,share_of_orbits_counted,share_found
+"as large as fit, none colder than 300 K",1,0.42
+"as large as fit, none colder than 200 K",1,0.47
+"as large as fit, none colder than 400 K",1,0.25
+"as large as fit, none colder than 600 K",1,0.10
+"only orbits in which a shell of 300 K fits, first run",0.295,0.361
+"only orbits in which a shell of 300 K fits, second run",0.283,0.357

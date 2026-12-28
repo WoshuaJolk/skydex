@@ -1,0 +1,59 @@
+g 11 16.474
+  55423.463 psf -0.006 ap 16.469 phase 0.838 model -0.000
+  55423.475 psf +0.016 ap 16.493 phase 0.838 model -0.000
+  55827.262 psf -0.012 ap 16.459 phase 0.305 model -0.000
+  55829.257 psf +0.000 ap 16.475 phase 0.307 model -0.000
+  55829.269 psf +0.003 ap 16.476 phase 0.307 model -0.000
+  56155.357 psf +0.017 ap 16.484 phase 0.684 model -0.000
+  56155.368 psf +0.018 ap 16.481 phase 0.684 model -0.000
+  56507.324 psf -0.000 ap 16.474 phase 0.090 model -0.000
+  56507.335 psf -0.003 ap 16.472 phase 0.090 model -0.000
+  56513.305 psf +0.007 ap 16.460 phase 0.097 model -0.000
+  56513.316 psf -0.004 ap 16.465 phase 0.097 model -0.000
+r 15 14.96
+  55423.320 psf +0.014 ap 14.942 phase 0.838 model -0.000
+  55423.332 psf -0.003 ap 14.938 phase 0.838 model -0.000
+  55431.413 psf +0.000 ap 14.957 phase 0.847 model -0.000
+  55431.425 psf +0.010 ap 14.945 phase 0.847 model -0.000
+  55754.505 psf -0.066 ap 14.887 phase 0.220 model -0.000
+  55754.515 psf -0.011 ap 14.905 phase 0.220 model -0.000
+  55830.255 psf +0.017 ap 14.948 phase 0.308 model -0.000
+  55830.264 psf +0.008 ap 14.936 phase 0.308 model -0.000
+  55831.253 psf -0.018 ap 14.940 phase 0.309 model -0.000
+  55831.265 psf -0.001 ap 14.952 phase 0.309 model -0.000
+  55831.267 psf +0.010 ap 14.958 phase 0.309 model -0.000
+  56499.357 psf -0.016 ap 14.935 phase 0.081 model -0.000
+  56499.367 psf -0.007 ap 14.938 phase 0.081 model -0.000
+  56524.288 psf +0.004 ap 14.958 phase 0.110 model -0.000
+  56524.298 psf +0.007 ap 14.958 phase 0.110 model -0.000
+i 8 14.138
+  55399.358 psf -0.002 ap 14.138 phase 0.810 model -0.000
+  55731.520 psf +0.009 ap 14.149 phase 0.194 model -0.000
+  55731.530 psf +0.002 ap 14.130 phase 0.194 model -0.000
+  55754.482 psf +0.007 ap 14.119 phase 0.220 model -0.000
+  55754.493 psf -0.024 ap 14.095 phase 0.220 model -0.000
+  56499.394 psf -0.006 ap 14.115 phase 0.081 model -0.000
+  56499.405 psf -0.019 ap 14.107 phase 0.081 model -0.000
+  56524.357 psf +0.008 ap 14.125 phase 0.110 model -0.000
+z 6 13.654
+  55340.617 psf +0.005 ap 13.615 phase 0.742 model -0.000
+  55340.620 psf -0.025 ap 13.592 phase 0.742 model -0.000
+  55696.592 psf +0.010 ap 13.648 phase 0.154 model -0.000
+  55696.604 psf -0.005 ap 13.630 phase 0.154 model -0.000
+  55841.221 psf -0.046 ap 13.597 phase 0.321 model -0.000
+  55841.227 psf +0.007 ap 13.657 phase 0.321 model -0.000
+y 14 13.299
+  54988.571 psf -0.001 ap 13.284 phase 0.335 model -0.000
+  54988.585 psf +0.004 ap 13.281 phase 0.335 model -0.000
+  55403.427 psf -0.012 ap 13.291 phase 0.815 model -0.000
+  55403.439 psf +0.010 ap 13.300 phase 0.815 model -0.000
+  55492.300 psf -0.000 ap 13.279 phase -0.083 model -0.000
+  55492.313 psf +0.010 ap 13.281 phase -0.082 model -0.000
+  55696.617 psf -0.006 ap 13.289 phase 0.154 model -0.000
+  55696.621 psf -0.003 ap 13.289 phase 0.154 model -0.000
+  55818.379 psf +0.004 ap 13.295 phase 0.294 model -0.000
+  56222.194 psf +0.000 ap 13.290 phase 0.761 model -0.000
+  56222.200 psf +0.006 ap 13.291 phase 0.761 model -0.000
+  56409.611 psf -0.002 ap 13.282 phase -0.023 model -0.000
+  56409.623 psf -0.017 ap 13.282 phase -0.023 model -0.000
+  56566.214 psf +0.014 ap 13.296 phase 0.158 model -0.000

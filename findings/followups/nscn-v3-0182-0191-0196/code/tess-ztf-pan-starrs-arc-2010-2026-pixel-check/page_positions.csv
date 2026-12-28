@@ -1,0 +1,14 @@
+utc,source,kind,ra_deg,dec_deg,sigma_arcsec,dE_from_my_orbit_arcsec,dN_from_my_orbit_arcsec
+2016-10-22T11:37:39.0Z,page,single exposure,14.3971359,19.9826552,0.066,-0.05,0.028
+2016-10-22T11:39:08.7Z,page,single exposure,14.3971085,19.9826774,0.069,-0.077,0.145
+2016-10-22T11:40:38.1Z,page,single exposure,14.3971154,19.982657,0.066,0.012,0.109
+2018-01-16T05:26:56.7Z,page,single exposure,15.1329488,19.2521616,0.033,-0.148,-0.018
+2018-01-16T05:32:38.1Z,page,single exposure,15.1329829,19.2521496,0.036,-0.126,-0.007
+2016-08-12T08:43:33.8Z,page,single exposure,15.5392218,20.3890274,0.073,0.049,-0.046
+2017-07-22T09:33:54.5Z,page,single exposure,17.0288685,20.3396286,0.047,-0.025,-0.002
+2018-09-03T07:06:10.1Z,page,single exposure,18.1060333,20.3073414,0.058,-0.086,-0.039
+2018-10-17T06:02:02.9Z,page,single exposure,17.3298769,20.0102851,0.072,-0.138,-0.029
+2023-10-25T03:49:10.9Z,page,single exposure,24.4316655,19.6758702,0.064,0.064,-0.037
+2024-12-09T00:45:48.5Z,page,single exposure,25.1511857,19.1642771,0.055,-0.052,-0.022
+2014-08-11T10:03:52.6Z,follow-up nsc-decam-catalogue-precovery,catalogue detection,12.7852694,20.3855727,0.15,0.066,0.026
+2018-07-25T10:12:09.7Z,follow-up nsc-decam-catalogue-precovery,catalogue detection,18.4214026,20.3211584,0.15,0.088,0.082

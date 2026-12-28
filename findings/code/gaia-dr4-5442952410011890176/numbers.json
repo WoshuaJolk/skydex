@@ -1,0 +1,221 @@
+{
+ "gaia_passes_visits": [
+  18,
+  9
+ ],
+ "first_last_seen": [
+  "2014-11-07",
+  "2015-08-12"
+ ],
+ "G_first_last": [
+  18.78,
+  19.03
+ ],
+ "fade_mag_per_year": 0.27,
+ "largest_distance_from_line": 0.049,
+ "days_seen": 278,
+ "days_at_most": 467,
+ "missing_before": [
+  46,
+  46,
+  7.5
+ ],
+ "dates_inside": [
+  9,
+  9
+ ],
+ "gaia_dates_after_without_star": [
+  41,
+  0
+ ],
+ "gaia_last_date": "2020-01-12",
+ "motion_ra_dec_mas_yr": [
+  -19.5,
+  1.5,
+  -5.1,
+  1.2
+ ],
+ "motion_total": 20.1,
+ "parallax_mas": [
+  0.05,
+  0.53
+ ],
+ "chi2_with_without_motion": [
+  10.1,
+  13,
+  247.4,
+  15
+ ],
+ "quasars": [
+  60,
+  17.1,
+  237.3
+ ],
+ "quasar_false_motion": [
+  1.5,
+  12.9
+ ],
+ "skymapper_nights_bright": [
+  "2015-01-17",
+  "2015-01-18",
+  "2015-03-18",
+  "2015-03-19"
+ ],
+ "skymapper_mag": {
+  "g": [
+   18.98,
+   0.02
+  ],
+  "r": [
+   19.04,
+   0.02
+  ],
+  "i": [
+   19.31,
+   0.07
+  ]
+ },
+ "decam_i_bright": [
+  "2015-03-03",
+  19.32
+ ],
+ "sightings_while_bright": [
+  13,
+  74
+ ],
+ "faint_object": {
+  "g_2014": [
+   25.31,
+   0.23,
+   4.7
+  ],
+  "g_2021": [
+   24.55,
+   0.33,
+   3.2
+  ],
+  "i_2015": [
+   19.32,
+   0.01,
+   179.4
+  ],
+  "i_2018": [
+   23.53,
+   0.3,
+   3.6
+  ],
+  "r_2019": [
+   24.05,
+   0.25,
+   4.4
+  ]
+ },
+ "amplitude_g": [
+  6.33,
+  0.23
+ ],
+ "amplitude_g_at_least": 5.8,
+ "faint_object_four_other_ways": [
+  [
+   25.29,
+   4.4,
+   5.74
+  ],
+  [
+   25.35,
+   3.4,
+   5.68
+  ],
+  [
+   25.28,
+   4.6,
+   5.75
+  ],
+  [
+   25.31,
+   4.2,
+   5.74
+  ]
+ ],
+ "share_as_bright": [
+  3.2,
+  4.6,
+  6.2,
+  4.5,
+  5.2
+ ],
+ "level_uJy": {
+  "c": 90,
+  "o": 79
+ },
+ "atlas_nights": [
+  160,
+  157,
+  151
+ ],
+ "atlas_images": 587,
+ "atlas_from_to": [
+  "2015-12-13",
+  "2026-11-11"
+ ],
+ "atlas_highest": [
+  29.2,
+  2.4
+ ],
+ "atlas_mean_uJy": [
+  -0.01,
+  0.58
+ ],
+ "atlas_comparison_stars": [
+  12,
+  1093,
+  98.0
+ ],
+ "dates_not_bright": {
+  "Gaia": 41,
+  "SkyMapper": 11,
+  "DECam": 4,
+  "ATLAS": 151
+ },
+ "all_dates_not_bright": [
+  207,
+  "2015-11-17",
+  "2026-11-11"
+ ],
+ "longest_gaps_days": [
+  [
+   168,
+   "2020-05-30",
+   "2020-11-14"
+  ],
+  [
+   158,
+   "2021-06-06",
+   "2021-11-11"
+  ],
+  [
+   114,
+   "2025-07-24",
+   "2025-11-15"
+  ],
+  [
+   112,
+   "2024-07-14",
+   "2024-11-03"
+  ]
+ ],
+ "missed_60_days": 11.1,
+ "missed_100_days": 3.8,
+ "missed_150_days": 0.6,
+ "missed_200_days": 0.0,
+ "missed_278_days": 0.0,
+ "decam_before_not_bright": [
+  "2013-03-01",
+  "2013-03-02",
+  "2013-03-03",
+  "2013-03-04",
+  "2013-03-05",
+  "2013-03-22",
+  "2014-05-31"
+ ]
+}

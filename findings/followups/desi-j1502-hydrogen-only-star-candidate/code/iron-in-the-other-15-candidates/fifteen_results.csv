@@ -1,0 +1,16 @@
+star,gaia_dr3,teff_K,rv_kms,snr_blue,iron_sigma,fe_over_h,fe_low,fe_high,fe_below_2sigma,second_iron_sigma,second_fe_over_h,second_mg_over_h,verdict,reason
+DESI J1426+5201,1604885418587090048,6170,-195.2,98.5,4.8,-4.22,-4.49,-4.03,-3.89,4.5,-4.31 (-0.19/+0.16),-3.87 (-0.29/+0.23),confirmed,iron lines measured in both analyses
+DESI J0006+2724,2853835515688452736,6120,-283.2,10.1,1.7,,,,,1.2,<-2.36,<-2.45,supported,calcium weak in three Sloan spectra: 0.35 +/- 0.10 A against a limit of 0.69 +/- 0.11; iron not tested
+DESI J1435+5037,1603756112772293120,5300,60.1,14.6,0.1,,,,-3.70,0.0,<-3.75,<-3.42,supported,"no iron lines; the star is cool, so they would be strong"
+DESI J0946-0340,3826025449314844288,6450,11.3,95.2,1.4,,,,-3.86,3.5,-4.08 (-0.21/+0.17),<-3.57,supported,"iron near -4.1 to -4.4, secure in only one of the two analyses"
+DESI J1228+4912,1544144582340465024,5690,-217.1,30.3,2.2,-3.96,-4.43,-3.59,-3.33,2.3,-4.04 (-0.52/+0.33),-3.69 (-0.44/+0.37),supported,calcium weak in three Sloan visits: 0.52 +/- 0.15 A against a limit of 1.04 +/- 0.12; iron at 2 sigma only
+DESI J1647+0241,4385816952507415552,5780,-305.1,36.9,0.4,,,,-4.28,0.0,<-4.47,<-3.53,supported,no iron lines although the spectrum is good
+DESI J1624+3507,1329235306587225472,6000,-305.4,18.7,-0.1,,,,-3.44,0.0,<-3.38,-2.00 (-0.07/edge of models),unusual,two magnesium b lines but no iron; carbon band
+DESI J0407-0254,3252127589896099712,6370,315.6,10.8,-0.1,,,,-2.56,0.5,<-2.35,,undecided,iron lines too weak for this spectrum
+DESI J0028-0151,2541049677634443392,6340,-257.7,23.6,-0.2,,,,-3.44,0.0,<-3.32,,undecided,"no iron lines, but the limit is no better than -3.4"
+DESI J1632+0612,4438551660479476224,5920,-146.6,11.9,0.8,,,,-2.87,0.0,<-3.54,,undecided,iron lines too weak for this spectrum
+DESI J1604+0932,4454798289106599808,6480,-329.3,26.5,1.2,,,,-2.86,1.0,<-3.03,<-2.42,undecided,iron lines too weak for this spectrum
+DESI J0217+1859,86981402800711424,5820,250.2,21.5,1.8,,,,-3.15,1.8,<-3.33,-2.75 (-0.44/+0.31),undecided,iron lines too weak for this spectrum
+DESI J1215-0532,3596761194566037632,6250,197.1,32.1,2.6,-3.45,-4.04,-3.06,-2.79,4.2,-3.25 (-0.24/+0.21),<-2.81,weakened,"iron lines at -3.3 to -3.5, above the calcium-based limit of -3.69"
+DESI J0229+0220,2503211535448014976,5590,-100.6,22.3,2.5,-3.83,-3.92,-3.31,-3.01,3.3,-3.40 (-0.32/+0.26),<-2.82,weakened,"the two analyses disagree, -3.8 and -3.4; the LAMOST spectrum is too noisy to decide"
+DESI J1610+0419,4437458131743051008,6080,122.8,27.6,3.5,-3.32,-3.60,-3.09,-2.88,4.5,-3.15 (-0.26/+0.22),<-2.81,weakened,"iron lines at -3.2 to -3.3, above the calcium-based limit of -3.57"

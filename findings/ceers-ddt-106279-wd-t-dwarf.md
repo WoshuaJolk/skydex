@@ -1,10 +1,10 @@
 ---
 id: ceers-ddt-106279-wd-t-dwarf
-name: 'CEERS DDT 106279: a faint moving star whose Webb spectrum looks like a cool white dwarf plus a T dwarf'
-short_description: Webb spectrum of a faint moving star splits into a cool white dwarf and a methane brown dwarf, about 1,000 pc away
-claim: 'The public Webb NIRSpec prism spectrum of CEERS DDT 106279 (programme DD 2750, 24 March 2023; r = 24.6) is a smooth continuum close to a 5,500 K blackbody plus peaks at 1.07, 1.27, 1.58, 2.08 and 4.05 micron that match a T dwarf (best T5 to T6, range T4 to T7). The peaks at 1.27, 1.58, 2.08 and 4.05 micron are present in each of the 9 exposures. In Hubble images of 2004 and 2013 the object is unresolved and moves 7.8 ± 1.2 mas a year against field objects, so it is in our Galaxy. The light of the brown dwarf lies within 7 mas (3 sigma) of the light of the white dwarf along the slit. Candidate white dwarf + T dwarf pair at roughly 1,000 pc; that the two are bound is not shown.'
-claim_type: 'candidate: new interpretation of a public spectrum (no prior report found as of 2026-12-22)'
-kind: candidate white dwarf + brown dwarf binary
+name: 'CEERS DDT 106279: a faint moving point whose Webb spectrum shows a brown dwarf plus smooth light of 5,500 K'
+short_description: Webb spectrum of a faint moving point shows the methane peaks of a T5 to T6 dwarf on a smooth 5,500 K continuum
+claim: 'The public Webb NIRSpec prism spectrum of CEERS DDT 106279 (programme DD 2750, 24 March 2023; r = 24.6) is a smooth continuum close to a 5,500 K blackbody plus peaks at 1.07, 1.27, 1.58, 2.08 and 4.05 micron that match a T dwarf (best T5 to T6, range T4 to T7). The peaks at 1.27, 1.58, 2.08 and 4.05 micron are present in each of the 9 exposures. In Hubble images of 2004 and 2013 the object is unresolved and moves 7.8 ± 1.2 mas a year against field objects, so it is in our Galaxy. The light of the T dwarf lies within 7 mas (3 sigma) of the smooth light along the slit. The smooth light would fit a cool white dwarf at roughly 1,000 pc, but no line of one is seen. It is not shown that the two are bound.'
+claim_type: 'measurement: a T dwarf on a smooth continuum in a public spectrum (no prior report found as of 2026-12-22)'
+kind: T dwarf spectrum on a smooth continuum
 uat:
 - White dwarf stars
 - T dwarfs
@@ -18,7 +18,7 @@ images:
   fov_arcsec: 10
   survey: auto
   figure: findings/assets/ceers-ddt-106279-wd-t-dwarf/figure.webp
-  figure_caption: 'Top: the Webb spectrum split into a blackbody and a T6 standard. Lower left: the excess at three slit positions. Lower right: Hubble shifts of the object and 16 others; a line joins the two filters.'
+  figure_caption: 'Top: the Webb spectrum split into a blackbody and a T6 standard. The labels call the blackbody "white dwarf"; that is the likely reading, not a proven one. Lower left: the excess at three slit positions. Lower right: Hubble shifts of the object and 16 others; a line joins the two filters.'
 coords:
   ra_deg: 214.858499
   dec_deg: 52.928593
@@ -37,7 +37,7 @@ summary_rows:
   dim: March 2023
 - label: Distance
   value: about 1,000 pc
-  dim: 'white dwarf models 790 to 960 pc for 0.6 solar masses (550 to 1,250 pc for other masses); T5 to T6 dwarf 1,000 to 1,130 pc ± 20%'
+  dim: 'if the smooth light is a white dwarf, models give 790 to 960 pc for 0.6 solar masses (550 to 1,250 pc for other masses); T5 to T6 dwarf 1,000 to 1,130 pc ± 20%'
 reproduce:
   command: 'cd findings/code/ceers-ddt-106279-wd-t-dwarf/ && uv run --with numpy,pandas,scipy python check_pair.py .'
   files:
@@ -77,7 +77,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-The light of a faint point in a well-studied deep field is best explained by two objects in one: a white dwarf, the cooling core of a dead star, and on top of it the methane-marked glow of a brown dwarf. It drifts slowly across the sky, so it is in our Galaxy, about 3,000 light years away.
+Webb's spectrum of a faint point in a well-studied deep field shows the methane-marked glow of a brown dwarf on top of smooth light from something at about 5,500 K. The point drifts slowly across the sky, so it is in our Galaxy. The smooth light is best explained by a white dwarf, the cooling core of a dead star, about 3,000 light years away. But no line of a white dwarf is seen.
 
 ## Methods
 We fitted the public spectrum with a blackbody plus each of 98 SpeX spectra of known dwarfs (M, L, T and subdwarfs), and extracted the nine exposures ourselves. We compared Hubble positions from 2004 and 2013, filter by filter, for this object and for every compact object nearby that is measured in both filters, with none removed.
@@ -100,9 +100,12 @@ We fitted the public spectrum with a blackbody plus each of 98 SpeX spectra of k
 A T dwarf falling by chance within the same 0.2 arcsecond shutter is expected about once in a million targets. This object was picked out of 47,616 public prism spectra, so over the whole archive the chance is about 5%, and lower if the match along the slit is counted.
 
 Limits:
-- No spectral line of the white dwarf is seen; it is inferred from colour, faintness and motion.
+- No spectral line of a white dwarf is seen; it is inferred from colour, faintness and motion.
 - The early Hubble position rests on a single visit in 2004.
 - Beyond 4 micron the brown dwarf is fainter than T5 and T6 standards scaled to the shorter wavelengths, by 1.3 to 1.9 times at 4.05 micron and about 3 times further out. We have no explanation.
 - No infrared image from another year exists to show the two moving together.
 
 Deeper Webb imaging in a few years would test whether they do.
+
+## Corrections
+- 2026-12-27: Title, short description and claim had named a cool white dwarf as the source of the smooth light. They now state what was measured: a T dwarf on a smooth 5,500 K continuum. A white dwarf is still the best explanation, but no line of one is seen. The measurements are unchanged.

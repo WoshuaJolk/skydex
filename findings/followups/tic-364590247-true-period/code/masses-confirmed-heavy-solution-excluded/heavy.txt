@@ -1,0 +1,8 @@
+M1 sin3i 0.90: worse by 12.8 e 0.778 sum of radii 2.40 expected G 10.63 (seen 10.46)
+M1 sin3i 1.03: worse by 0.0 e 0.784 sum of radii 2.51 expected G 10.53 (seen 10.46)
+M1 sin3i 1.15: worse by 8.3 e 0.789 sum of radii 2.62 expected G 10.44 (seen 10.46)
+M1 sin3i 1.30: worse by 29.9 e 0.810 sum of radii 2.84 expected G 10.26 (seen 10.46)
+M1 sin3i 1.50: worse by 54.7 e 0.844 sum of radii 3.25 expected G 9.97 (seen 10.46)
+M1 sin3i 1.70: worse by 70.6 e 0.858 sum of radii 3.51 expected G 9.80 (seen 10.46)
+M1 sin3i 2.00: worse by 86.3 e 0.873 sum of radii 3.86 expected G 9.60 (seen 10.46)
+M1 sin3i 2.30: worse by 96.4 e 0.885 sum of radii 4.19 expected G 9.42 (seen 10.46)

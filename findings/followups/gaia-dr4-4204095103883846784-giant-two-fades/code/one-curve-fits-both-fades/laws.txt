@@ -1,0 +1,14 @@
+gaps over 15 days in the 2020 r curve: [(59065, 59087), (59087, 59124), (59126, 59150), (59154, 59172), (59182, 59253), (59272, 59300)]
+times of the 2014 points on the 2020 curve: [59113, 59123, 59138, 59144, 59166, 59253, 59272, 59287]
+grey                   chi2 1425.2, depth ratio 0.71 | equal depth 1935.2 | without WISE 20.7, ratio 0.79, shift 2335.6
+power 1.0 (fine soot)  chi2 13.6, depth ratio 1.03 | equal depth 17.3 | without WISE 5.2, ratio 1.03, shift 2336.1
+interstellar R 3.1     chi2 35.8, depth ratio 1.24 | equal depth 154.9 | without WISE 17.6, ratio 1.24, shift 2336.7
+interstellar R 5.5     chi2 26.6, depth ratio 1.12 | equal depth 63.4 | without WISE 9.5, ratio 1.12, shift 2336.3
+leave out 56778: shift 2336.2, depth 1.06; left-out measured, predicted [('z', 1.81, 1.89)]
+leave out 56788: shift 2336.2, depth 1.05; left-out measured, predicted [('y', 1.77, 1.69), ('y', 1.76, 1.69)]
+leave out 56803: shift 2335.7, depth 1.05; left-out measured, predicted [('z', 2.32, 2.18), ('z', 2.34, 2.18)]
+leave out 56809: shift 2336.2, depth 1.06; left-out measured, predicted [('z', 2.54, 2.51), ('z', 2.5, 2.51)]
+leave out 56831: shift 2336.2, depth 1.07; left-out measured, predicted [('z', 2.52, 2.64)]
+leave out 56917: shift 2336.1, depth 1.07; left-out measured, predicted [('Gbp', 1.81, 2.1), ('Grp', 1.43, 1.47)]
+leave out 56952: shift 2337.4, depth 1.05; left-out measured, predicted [('Gbp', 1.44, 1.06), ('Grp', 0.87, 0.74)]
+points with a ZTF night within 7 days: 7 of 12; fit on them: chi2 1.2 shift 2346.7 depth 1.07

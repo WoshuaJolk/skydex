@@ -1,0 +1,8 @@
+S16 1738.68..1763.31 935 pts exp 30.0 min noise 0.0013 phase 0.721..0.267 expected eclipses [(-24, np.float64(1751.27), 0)]
+S17 1764.70..1789.68 1000 pts exp 30.0 min noise 0.0019 phase 0.298..0.852 expected eclipses []
+S56 2825.26..2853.14 11766 pts exp 3.3 min noise 0.0032 phase 0.817..0.435 expected eclipses [(0, np.float64(2833.53), 78)]
+S57 2853.36..2882.12 10791 pts exp 3.3 min noise 0.0030 phase 0.440..0.077 expected eclipses [(1, np.float64(2878.63), 77)]
+S76 3367.70..3394.77 11413 pts exp 3.3 min noise 0.0042 phase 0.845..0.446 expected eclipses [(12, np.float64(3374.66), 78)]
+S77 3395.48..3423.54 7684 pts exp 3.3 min noise 0.0038 phase 0.462..0.084 expected eclipses [(13, np.float64(3419.76), 78)]
+S83 3559.44..3584.38 10462 pts exp 3.3 min noise 0.0041 phase 0.098..0.651 expected eclipses []
+S84 3584.60..3610.34 10555 pts exp 3.3 min noise 0.0042 phase 0.655..0.226 expected eclipses [(17, np.float64(3600.14), 78)]

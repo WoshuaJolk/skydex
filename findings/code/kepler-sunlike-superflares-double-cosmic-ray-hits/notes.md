@@ -56,3 +56,27 @@
 - Earlier versions of the main rate were 0.8 (missing Gaia matches read as companions), 2.5 and 3.8 (fast rotators still inside). The reviews found these mistakes.
 
 **Tables.** second_round.json holds counts per star without star numbers or times.
+
+# Third round (27 December 2026)
+
+**Position.** flare_position.py fits the star's mean image and the extra light of three readings with Kepler's pixel response function. A flare is on the star when its offset is below 0.6 arcseconds or below 4 sigma, beside it up to 4.5 arcseconds, and is dropped when it does not look like a star image. Control: flares of fast, active stars without a companion mark have a median offset of 0.17 arcseconds, and 1 of 54 lies beyond 0.6. Of planted flares 58% (signal 12 to 15) to 94% (above 50) are placed on the star, and 2.1% wrongly beside it. The rule was written down after the first positions had been seen, before the rates were computed. Limits of 0.4 or 0.8 arcseconds give the same rates; 3 instead of 4 sigma gives 4.2 (1.2 to 12) for slow rotators.
+
+**Missed flares.** The share found now comes from planted flares on the same group of stars: 0.16 for slow rotators and 0.09 for stars without a period, at a slope of 2, since the latter are fainter.
+
+**1-minute data.** 96 flares on 37 stars were picked from 1-minute data alone. The ratio 0.65 replaces the factor of 0.89 to 1.29 for flare lengths used in round two. It already contains the effect of the cosmic-ray cleaner.
+
+**Cleaner.** cleaner_copy.py learns from 640,000 readings. On 250 real flares the copy removes 17.8% of the light, Kepler removed 17.0%. Of 1,643 planted flares that pass without it, 1,588 pass with it; the measured energy falls by a median 9%.
+
+**Companion forecast.** 4,844 Sun-like stars with a known partner 3 to 20 arcseconds away have TESS data. In 289 star-years with partners of absolute magnitude 6.4 to 11.5, image cut-outs place 12 flares on 12 partners. 23,978 simulated systems (companion frequency 0.5) give the share that Gaia DR4 leaves unmarked. The plan's rule was: a middle forecast at or above 1.5 per 1,000 years means that companions can make all flares and the rate is an upper limit. The forecast is far too high for stars without a known period, which the plan did not foresee; their companions must flare less or be rarer.
+
+**Rotation.** Seven flaring stars in 23,314 star-years with a slow period against one in 51,326 without (p = 0.002, or about 0.02 after allowing for a sensitivity higher by a factor of 1.6). Found afterwards, not planned. Age may be behind it: stars with visible spots are younger, and so are their companions.
+
+**Activity.** Kepler variability gives a slope of 0.78 (-0.22 to 1.76) by flares and 1.04 (-0.10 to 2.16) by stars. The plan allowed a claim only if the range left out zero, or the slope of fast stars. TESS: 19 quiet flaring stars without a companion mark rank at 0.62 (0.50 to 0.75) in the Gaia DR4 calcium index among stars of equal brightness and temperature; 76 with a mark rank at 0.63 (0.55 to 0.70). For the Kepler stars the index is too noisy.
+
+**The ten stars.** Each was compared with ordinary quiet stars in Gaia scatter, image shape, velocity error, brightness for its colour, 2MASS and WISE excess, and LAMOST velocities. The plan called a sign shown when fewer than 1 in 100 ordinary stars have it, and expected at least 3 of 10. Two have flares from a neighbour. Among 60 to 1,300 stars of equal brightness, temperature and number of visits, the Gaia velocity error of KIC 8958017 ranks in the top 0.9% and that of KIC 9944991 in the top 0.8%. About 40 looks (eight stars, five signs) give 0.4 such cases by chance. The eight together are unusual at p = 0.003, found afterwards; for the eight stars of the final group it is p = 0.05. Stars whose events were rejected, stars with a mark and fast stars show no such excess. KIC 6935515 seemed to change its velocity by 26 km/s between LAMOST and Gaia, but its spectrum is too noisy, and 6 of 114 ordinary stars with similar spectra differ as much.
+
+**False alarms.** With time reversed 16 events pass the light-curve rules in the main group and one of them lies on its star. Upside down, four lie on the star, all from one star with repeated dips.
+
+**What did not go as planned.** An early idea was to scale hidden companions from the flares beside the star; it failed because most of those neighbours are not bound. We expected the rate to fall with the new position test; it did not, because the old test had also lost real flares.
+
+**Tables.** third_round.json holds counts per star and the offset of each flare, without star numbers, times or energies.

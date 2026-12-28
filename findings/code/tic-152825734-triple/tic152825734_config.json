@@ -1,0 +1,38 @@
+{
+  "tic_id": 152825734,
+  "gaia_dr4_source_id": "6543142367741479552",
+  "inner_period_d": 1.084204,
+  "t_ref_btjd": 3234.0,
+  "outer": {
+    "period_d": 810.6619760034405,
+    "period_error_d": 6.530617,
+    "ecc": 0.7093561872971872,
+    "ecc_error": 0.07762484,
+    "t_peri_btjd": 549.7775353979663,
+    "t_peri_error_d": 10.073599,
+    "omega_deg": 189.2202382179082,
+    "omega_error_deg": 5.6998277,
+    "node_deg": 118.86866030558863,
+    "node_error_deg": 1.7303761,
+    "inc_deg": 85.08863172202423,
+    "inc_error_deg": 1.9198829,
+    "a_phot_mas": 1.5138666931619431,
+    "a_phot_error_mas": 0.07594218,
+    "parallax_mas": 9.791460748809945,
+    "parallax_error_mas": 0.038662486
+  },
+  "gaia_eb_inclination_deg": 82.81685408441797,
+  "ks_mag": 10.398,
+  "ks_mag_error": 0.022,
+  "g_mag": 14.060931,
+  "forecast_after_btjd": 4402.5,
+  "forecast_window_d": [
+    -40,
+    80
+  ],
+  "sources": {
+    "eclipses": "data/outputs/mega_triples_triage (TESS-SPOC; photometry=ffi_aperture is our own aperture photometry)",
+    "gaia": "Gaia DR4 TAP nss_two_body_orbit; DataLink EPOCH_ASTROMETRY, EPOCH_FLAGS_NSS, EPOCH_PARAMETERS_RVS_SINGLE; fetched 2026-12-28; TCB converted to TDB",
+    "ks": "2MASS via gaiadr1.tmass_original_valid"
+  }
+}

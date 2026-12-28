@@ -1,0 +1,36 @@
+star 1 behind at main True w 102.02 chi2 547 [-55.855 -49.525   0.543  33.942]
+star 1 behind at main True w 102.02 chi2 547 [-55.855 -49.525   0.543  33.942]
+A True w near 281.79999999999995 gap impossible
+A False w near 101.8 gap impossible
+star 1 behind at main False w 282.02 chi2 547 [55.855 49.525  0.543 33.942]
+star 1 behind at main False w 282.02 chi2 547 [55.855 49.525  0.543 33.942]
+visits 25 swapped 3
+  5.1 ph 0.643 flag 1.0 left +0.6 -0.0
+  67.5 ph 0.717 flag 1.0 left -0.7 -0.4
+  67.6 ph 0.720 flag 1.0 left -0.7 +0.1
+  223.2 ph 0.891 flag 1.0 left -1.6 +0.2
+  335.1 ph 0.612 flag 1.0 left -0.2 -0.5
+  553.0 ph 0.853 flag 1.0 left +3.9 -0.8
+  687.9 ph 0.333 flag 1.0 left +1.2 +1.7
+  762.8 ph 0.825 flag 1.0 left +1.3 +1.4
+  762.9 ph 0.827 flag 1.0 left -0.8 -0.3
+  820.6 ph 0.746 flag 1.0 left +0.7 +0.5
+  820.7 ph 0.748 flag 1.0 left -2.1 +0.5
+  920.5 ph 0.066 flag 1.0 left -0.2 -0.7
+  920.6 ph 0.068 flag 1.0 left -0.5 -1.1
+  1068.5 ph 0.981 flag 1.0 left +0.5 -0.9
+  1068.5 ph 0.983 flag nan left +3.4 +1.5
+  1089.7 ph 0.687 flag 1.0 left +0.2 -1.0
+  1089.8 ph 0.690 flag nan left -625.6 +20.6
+  1297.3 ph 0.587 flag 1.0 left +2.0 +0.9
+  1307.6 ph 0.928 flag 0.0 left -0.8 -1.1
+  1450.1 ph 0.663 flag 1.0 left -1.2 -0.7
+  1468.1 ph 0.261 flag 1.0 left -1.2 +0.0
+  1627.3 ph 0.551 flag 1.0 left +1.8 -0.2
+  1673.4 ph 0.086 flag 1.0 left -1.7 -0.3
+  1702.6 ph 0.053 flag 1.0 left +2.4 +0.3
+  1813.2 ph 0.729 flag 1.0 left -2.0 -0.9
+left out [1089.78803639]
+clean: chi2 82 of 44 K1 -55.84+-0.29 K2 -49.52+-0.32 e 0.5435+-0.0033 w 102.01 gamma 33.95 masses (sin3i) 1.014 1.143
+w free (velocities only for the shape): e 0.5445+-0.0033 w 102.56+-0.41
+total mass 2.157 a 52.61 Suns; gap -294.14 min per degree; Einstein 0.001619 deg/yr = -0.476 min/yr

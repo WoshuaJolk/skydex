@@ -1,0 +1,129 @@
+{
+ "ordinary star": {
+  "before any test": {
+   "pass below 1.0 pc": 0.0036498577084966752,
+   "pass below 0.5 pc": 0.000829098717623248
+  },
+  "images, catalogue and Gaia's positions": {
+   "pass below 1.0 pc": 1.1989184527782408e-05,
+   "pass below 0.5 pc": 3.244421668144565e-06
+  },
+  "and the old positions": {
+   "pass below 1.0 pc": 8.955195173353927e-10,
+   "pass below 0.5 pc": 1.6208040399166126e-11
+  }
+ },
+ "white dwarf": {
+  "before any test": {
+   "pass below 1.0 pc": 0.0009683965335207206,
+   "pass below 0.5 pc": 0.00022626739397881007
+  },
+  "images, catalogue and Gaia's positions": {
+   "pass below 1.0 pc": 0.0004462679962955183,
+   "pass below 0.5 pc": 0.00010933612481219668
+  },
+  "and the old positions": {
+   "pass below 1.0 pc": 0.0002472945657933444,
+   "pass below 0.5 pc": 6.53267040527583e-05
+  }
+ },
+ "neutron star": {
+  "before any test": {
+   "pass below 1.0 pc": 0.00011493737573809956,
+   "pass below 0.5 pc": 2.753715036004111e-05
+  },
+  "images, catalogue and Gaia's positions": {
+   "pass below 1.0 pc": 0.00023177021725956864,
+   "pass below 0.5 pc": 5.7161901113702994e-05
+  },
+  "and the old positions": {
+   "pass below 1.0 pc": 0.00015331185534523406,
+   "pass below 0.5 pc": 3.800786021277046e-05
+  }
+ },
+ "any of the three": {
+  "before any test": {
+   "pass below 1.0 pc": 0.0047331916177554955,
+   "pass below 0.5 pc": 0.0010829032619620992
+  },
+  "images, catalogue and Gaia's positions": {
+   "pass below 1.0 pc": 0.0006900273980828694,
+   "pass below 0.5 pc": 0.00016974244759404423
+  },
+  "and the old positions": {
+   "pass below 1.0 pc": 0.00040060731665809583,
+   "pass below 0.5 pc": 0.00010333458047356917
+  }
+ },
+ "misfit added by each source (values, mark)": {
+  "Harvard": [
+   0.22,
+   2,
+   6.0
+  ],
+  "Hamburg Schmidt 1962-69": [
+   0.15,
+   2,
+   6.0
+  ],
+  "Hamburg Lippert <1940": [
+   0.64,
+   2,
+   6.0
+  ],
+  "Hamburg Lippert 1954": [
+   0.25,
+   2,
+   6.0
+  ],
+  "Hamburg AG 1929": [
+   0.98,
+   2,
+   6.0
+  ],
+  "Hamburg AG 1956": [
+   2.83,
+   2,
+   6.0
+  ],
+  "Hamburg Schmidt 1985": [
+   2.34,
+   2,
+   6.0
+  ],
+  "AC2000.2": [
+   2.04,
+   2,
+   6.0
+  ],
+  "FONAC": [
+   0.07,
+   2,
+   6.0
+  ],
+  "UCAC5": [
+   0.35,
+   2,
+   6.0
+  ],
+  "2MASS": [
+   0.54,
+   2,
+   6.0
+  ],
+  "URAT1": [
+   2.12,
+   2,
+   6.0
+  ],
+  "Tycho-2": [
+   0.89,
+   2,
+   6.0
+  ]
+ },
+ "misfit of all old positions together": [
+  14.0,
+  26
+ ]
+}

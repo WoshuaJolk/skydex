@@ -1,0 +1,22 @@
+solution_id,source_id,solution_type,original_solution_types,subtype,bit_index,obj_func_value,gof,significance,efficiency,bic,flags,correlations,astrometric_n_obs_al,astrometric_n_good_obs_al,ra,ra_error,dec,dec_error,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,period,period_error,t_periastron,t_periastron_error,eccentricity,eccentricity_error,inclination,inclination_error,arg_periastron,arg_periastron_error,pos_ascending_node,pos_ascending_node_error,semi_major_axis,semi_major_axis_error,a_thiele_innes,a_thiele_innes_error,b_thiele_innes,b_thiele_innes_error,f_thiele_innes,f_thiele_innes_error,g_thiele_innes,g_thiele_innes_error,astrometric_jitter,astrometric_jitter_error,ref_flux_g,flux_factor_cms_vim,flux_factor_cms_vim_error,tuwe_uncertainty_rescaled,tuwe,rv_used,rv_used_in_astrometry,rv_n_obs_primary,rv_n_good_obs_primary,rv_n_obs_secondary,rv_n_good_obs_secondary,center_of_mass_velocity,center_of_mass_velocity_error,semi_amplitude_primary,semi_amplitude_primary_error,semi_amplitude_secondary,semi_amplitude_secondary_error,velocity_scan_angle_sine1,velocity_scan_angle_sine1_error,velocity_scan_angle_cosine1,velocity_scan_angle_cosine1_error,velocity_scan_angle_sine2,velocity_scan_angle_sine2_error,velocity_scan_angle_cosine2,velocity_scan_angle_cosine2_error,largest_gap_in_phase,conf_spectro_period,f_statistics,mass_function,sb2_orth_corr_coeff,n_sucessive_empty_bins,n_edge_observations,n_significant_periods,highest_peaks_ratio,bootstrap_probability,phot_g_n_obs,phot_g_n_good_obs,esinw,esinw_error,ecosw,ecosw_error,mass_ratio,mass_ratio_error,fill_factor_primary,fill_factor_primary_error,fill_factor_secondary,fill_factor_secondary_error,temperature_primary,temperature_primary_error,temperature_secondary,temperature_secondary_error,temperature_ratio,temperature_ratio_error,temperature_ratio_definition,r_pole_sum,r_l1_point_sum,r_sphere_sum,eclipse_time_primary,eclipse_time_secondary,eclipse_duration_primary,eclipse_duration_secondary,g_luminosity_ratio,g_rank,bp_rank,rp_rank,region
+4329405996008423489,1561057441995578752,Orbital,,Elliptical,8191,107.09304,2.2938378,80.841194,0.4711503,-244.63324,0,"[ 3.68505985e-01  1.12550385e-01  4.97416928e-02  7.41308406e-02
+  1.73690677e-01  5.59104122e-02  1.28987789e-01 -3.26094069e-02
+  1.49617091e-01  2.01890439e-01  1.91654667e-01  6.25469208e-01
+ -4.38218527e-02  1.86354816e-01 -7.00434446e-02 -4.12201315e-01
+ -3.68785530e-01 -6.34377897e-02  4.61275466e-02 -4.66464609e-02
+  5.10039888e-02  4.37416345e-01  7.19617470e-04  2.00307984e-02
+ -3.42864692e-02  1.01978920e-01  1.50306314e-01  5.67883141e-02
+ -3.26740652e-01 -2.22977981e-01 -1.91732839e-01 -1.56360403e-01
+ -6.15283102e-02 -1.37296647e-01  7.12731406e-02  8.85083526e-02
+  2.42833018e-01  9.26914871e-01  4.34669480e-02  1.89068660e-01
+ -5.35005936e-03  6.00475907e-01 -6.77740052e-02 -1.38133671e-03
+ -2.48642191e-01  1.56215280e-01  7.35886395e-02  1.09362714e-01
+ -1.95524231e-01 -1.21353306e-02 -3.98122892e-02 -1.86798781e-01
+  1.02259584e-01 -5.05800545e-02  3.58072706e-02 -4.48975533e-01
+ -3.80152047e-01 -9.11348835e-02  5.01400195e-02 -6.03922568e-02
+  3.36623564e-02  9.86078203e-01  6.20496273e-03  7.09839612e-02
+ -8.37280601e-02 -2.43731990e-01]",899,704,206.16077694506706,0.008487102,54.18088516905724,0.036067065,4.639720925183029,0.007314637,-62.33393645593406,0.0047575966,22.069210642115408,0.0049006767,249.40577106907872,0.19101262,-50.671719521048345,2.4744713,0.2895539332627094,0.023134923,95.39268862547578,0.5531143,25.059348228587996,3.8028517,3.977999371497547,0.54604614,0.9497447370362609,0.011748277,,,,,,,,,0.02198314,,,,,False,0.9142674,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,223
+4329405996008423489,1561057441995578752,SB2,,Elliptical,255,849.1416,23.644732,31.974995,0.9009714,0.0,0,"[-0.0044153  -0.0323962   0.23201032  0.254       0.05304931  0.04455636
+ -0.13786538 -0.20999688 -0.03914377 -0.02490119  0.09825823  0.28192276
+  0.03585874 -0.01561651 -0.13416502  0.01742462 -0.3930912  -0.24767056
+ -0.16085099  0.02474809  0.27235153]",,,,,,,,,,,,,4.426967840553168,0.00016862848,1.0653091755561253,0.02088662,0.01139208122185346,0.022383144,,,141.50319505468295,1.7153486,,,,,,,,,,,,,0.0,,,,,,,,,28,28,28,28,-16.524481138524152,1.0562619,68.11556881851078,2.1302762,85.65573598894369,1.5676271,,,,,,,,,0.0915295392699278,1.0,1.0,[0.92858624        nan],-0.95869964,0,0,[74  0],[1.0891641       nan],1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,223

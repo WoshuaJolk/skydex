@@ -1,0 +1,9 @@
+scatter out of dip, ppt: G 6.4 BP 8.5 RP 5.8; BP-G 9.8 RP-G 7.1
+28 pairs of visits 1.8 h apart: G changes by (scatter) 5.4, largest 25.5
+sorted G (ppt fainter than median), brightest 8: [-17.9 -13.9 -12.5 -11.9 -11.2 -10.7 -10.2  -9.8] ; faintest 8 [ 8.1  8.3  8.9  9.3 10.3 10.5 12.5 13.5]
+hour -0.87 G 9.8 BP 35.6 RP 19.4 BJD-2457000 -17.5352
+hour 0.90 G 3.6 BP 3.0 RP 6.5 BJD-2457000 -17.4612
+hour -1.67 G 2.9 BP 19.4 RP 7.3 BJD-2457000 1692.3445
+G error of the two [1.35918562 1.04002507]
+first sigma from a full 26.3 ppt dip: G -2.6 BP 1.1 RP -1.2  from no dip: G 1.5 BP 4.2 RP 3.4
+second sigma from a full 26.3 ppt dip: G -3.5 BP -2.7 RP -3.4  from no dip: G 0.6 BP 0.4 RP 1.1

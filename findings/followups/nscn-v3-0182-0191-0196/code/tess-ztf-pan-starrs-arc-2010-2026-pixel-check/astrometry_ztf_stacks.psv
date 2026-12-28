@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode I41
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Schmidt
+! aperture 1.2
+! detector CCD
+# comment
+! line Archival astrometry from public ZTF difference images, not my own observations
+! line Each row is an independent shift-and-stack of one July-June season; exp is total
+! line obsTime: mean mid-exposure time of one night near mid-season; ra, dec are the position at that time
+! line V is from g, r, i images with an assumed colour
+! line Not detectable in single exposures; first found in stacked TESS images
+trkSub |mode|stn |obsTime                 |ra        |dec      |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO06 |CCD |I41 |2018-09-05T10:24:00Z    |  18.07553|+20.29915|1.0  |1.0   |Gaia1 |22.2 |0.3   |Vj  |3780  |K    |stack of 126 images, 66 nights, S/N 19.1
+TTNO06 |CCD |I41 |2019-08-29T09:28:22Z    |  19.59706|+20.28741|1.0  |1.0   |Gaia1 |22.3 |0.3   |Vj  |5400  |K    |stack of 180 images, 84 nights, S/N 19.5
+TTNO06 |CCD |I41 |2020-10-16T08:13:57Z    |  20.20677|+19.94102|1.0  |1.0   |Gaia1 |22.3 |0.3   |Vj  |4530  |K    |stack of 151 images, 75 nights, S/N 17.2
+TTNO06 |CCD |I41 |2021-09-05T10:38:51Z    |  22.37724|+20.15747|1.0  |1.0   |Gaia1 |22.1 |0.3   |Vj  |1710  |K    |stack of 57 images, 36 nights, S/N 14.6
+TTNO06 |CCD |I41 |2022-09-19T08:12:21Z    |  23.62820|+20.02466|1.0  |1.0   |Gaia1 |22.1 |0.3   |Vj  |3720  |K    |stack of 124 images, 72 nights, S/N 19.1
+TTNO06 |CCD |I41 |2023-10-19T08:11:01Z    |  24.54608|+19.72799|1.0  |1.0   |Gaia1 |22.1 |0.3   |Vj  |2640  |K    |stack of 88 images, 55 nights, S/N 14.8
+TTNO06 |CCD |I41 |2024-09-04T09:10:45Z    |  26.77869|+19.91825|1.0  |1.0   |Gaia1 |22.2 |0.3   |Vj  |3840  |K    |stack of 128 images, 64 nights, S/N 15.6
+TTNO06 |CCD |I41 |2025-10-18T08:00:56Z    |  27.52136|+19.54367|1.0  |1.0   |Gaia1 |22.1 |0.3   |Vj  |2730  |K    |stack of 91 images, 54 nights, S/N 15.1
+TTNO06 |CCD |I41 |2026-09-13T09:52:52Z    |  29.63187|+19.66166|1.0  |1.0   |Gaia1 |22.2 |0.3   |Vj  |4320  |K    |stack of 144 images, 65 nights, S/N 22.6

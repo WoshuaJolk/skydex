@@ -2,8 +2,8 @@
 id: euclid-j102317-691254-m81-dwarf-candidate
 name: "Euclid J102317.0+691254"
 batch_count: null
-short_description: "A tiny, faint swarm of old stars 2.5 degrees from M81, possibly a new dwarf galaxy"
-claim: "Euclid DR1 resolves a loose group of 11 star-like sources with old red-giant colours within 0.5 arcmin of RA 155.8209, Dec +69.2150, against 1.12 expected; the brightness of the stars fits the distance of the M81 group, so this is an ultra-faint dwarf galaxy candidate with no earlier report found."
+short_description: "A loose group of faint stars 2.5 degrees from M81; a later test suggests it is probably a chance grouping"
+claim: "Euclid DR1 resolves a loose group of 11 star-like sources with old red-giant colours within 0.5 arcmin of RA 155.8209, Dec +69.2150, against 1.12 expected; the brightness of the stars fits the distance of the M81 group, but a later test found no clear excess of the fainter giants a real dwarf should have, so this is probably a chance grouping."
 claim_type: new discovery
 status: candidate
 kind: resolved-ultrafaint-dwarf-galaxy-candidate
@@ -27,6 +27,9 @@ coords:
 identifiers:
   - "Euclid J102317.0+691254"
 summary_rows:
+  - label: "Faint-star test"
+    value: "Not passed: 4 faint giants"
+    dim: "2.8 expected from the surroundings, about 10 to 13 if it were a real dwarf"
   - label: "Second telescope"
     value: "8 of 11 stars seen in stacked CFHT r"
     dim: "median 3.7 sigma; the same pattern shifted sideways gives 0.15 +- 0.34"
@@ -69,12 +72,12 @@ known_check:
     - "NED within 3 arcmin, nearby galaxies and clusters only"
     - "ADS/SciX full text by coordinate-style names"
     - "Skydex findings and attached data tables (no position within 2 arcmin)"
-  result: "No earlier report found. SIMBAD was offline and was not checked."
+  result: "No earlier report found. SIMBAD (28 December 2026, within 60 arcsec, allowing for star motion) lists nothing here. That does not rule out a report in a paper it has not indexed."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Euclid's camera is sharp enough to pick out single giant stars in galaxies 12 million light years away. Here eleven of them sit in one small patch of sky near the galaxy M81, which could make this one of its faintest known companions.
+Euclid's camera is sharp enough to pick out single giant stars in galaxies 12 million light years away. Here eleven of them sit in one small patch of sky near the galaxy M81, which could make this one of its faintest known companions. A later check found almost no extra fainter stars in the same spot, so the group is probably a coincidence.
 
 ## Introduction
 Ultra-faint dwarf galaxies are among the smallest galaxies known, and very few have been found outside the Milky Way's own neighbourhood.
@@ -96,5 +99,15 @@ In the VIS image the sources are as sharp as stars: 0.681 +- 0.018 of their ligh
 ### Second telescope
 I stacked archival CFHT MegaCam r-band exposures (12 files) and measured the light at each Euclid position. Eight of 11 stars are above 3 sigma, with a median of 3.7 sigma against 2.0 expected. None of 72 sideways shifts of the pattern came close.
 
+### Faint-star test, added 27 December 2026
+This test was run after the page went up, and the candidate does not pass it. A real dwarf should also hold fainter giants, just below the brightness range used in the search. I counted star-like sources with old-giant colours at VIS 25.7 to 26.2 within 0.5 arcmin.
+
+| Object | Faint giants found | Expected from the surroundings |
+|---|---|---|
+| This candidate | 4 | 2.8 |
+| Five other M81-area dwarfs and dwarf candidates | 12, 12, 12, 12 and 19 | 2.2 to 2.7 |
+
+Scaling from those five, a real dwarf with this many bright giants should show about 10 to 13 faint ones. The chance of seeing this few would be about 0.4 to 3%. The five are a small and possibly richer comparison set, so this is strong doubt, not proof. The total number of catalogue sources in the circle is normal, and no Gaia star brighter than G = 15 lies within 1.1 arcmin, so I found no sign that a gap or glare hid the faint stars.
+
 ## Discussion
-A distant galaxy cluster would show fuzzy sources, which are not in excess here. The distance rests on only a few bright giants, so it is rough. No diffuse glow is detected, and Subaru's legacy archive has only a shallow i image at this position. The CFHT detection shows that the sources are real and fixed on the sky, but it does not by itself show that they are one galaxy. The wide search covered thousands of fields, so the quoted strength is higher than the true odds. The stars are spread more loosely than in a typical compact dwarf, so a chance grouping of M81 halo stars is a real alternative. Deeper two-colour imaging that shows a clear giant branch would confirm or reject it.
+After the faint-star test, a chance grouping of stars is the more likely explanation. A distant galaxy cluster would show fuzzy sources, which are not in excess here. The distance rests on only a few bright giants, so it is rough. No diffuse glow is detected, and Subaru's legacy archive has only a shallow i image at this position. The CFHT detection shows that the sources are real and fixed on the sky, but it does not by itself show that they are one galaxy. The wide search covered thousands of fields, so the quoted strength is higher than the true odds. The stars are spread more loosely than in a typical compact dwarf, so a chance grouping of M81 halo stars is a real alternative. Deeper two-colour imaging that shows a clear giant branch would confirm or reject it.

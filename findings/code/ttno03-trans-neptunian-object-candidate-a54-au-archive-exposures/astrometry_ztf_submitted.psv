@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode I41
+# submitter
+! name M. Adkisson
+# measurers
+! name M. Adkisson
+# telescope
+! design Schmidt
+! aperture 1.2
+! detector CCD
+# comment
+! line Archival astrometry from public ZTF difference images, not my own observations
+! line Each row is an independent shift-and-stack of one July-June season; exp is total
+! line obsTime: mean mid-exposure time of one night near mid-season; ra, dec are the position at that time
+! line V is from g, r, i images with an assumed colour
+! line Not detectable in single exposures; first found in stacked TESS images
+trkSub |mode|stn |obsTime                 |ra        |dec      |rmsRA|rmsDec|astCat|mag  |rmsMag|band|exp   |notes|remarks
+TTNO03 |CCD |I41 |2019-02-08T04:51:38Z    | 121.45196|+46.76919|1.0  |1.0   |Gaia1 |22.3 |0.3   |Vj  |4200  |K    |stack of 140 images, 69 nights, S/N 14.6
+TTNO03 |CCD |I41 |2020-01-27T05:29:55Z    | 124.00556|+46.08159|1.0  |1.0   |Gaia1 |22.3 |0.3   |Vj  |4500  |K    |stack of 150 images, 58 nights, S/N 17.3
+TTNO03 |CCD |I41 |2021-01-12T09:06:36Z    | 126.53687|+45.30214|1.0  |1.0   |Gaia1 |22.4 |0.3   |Vj  |10950 |K    |stack of 365 images, 118 nights, S/N 24.8
+TTNO03 |CCD |I41 |2021-11-14T10:13:33Z    | 129.64199|+44.00090|1.0  |1.0   |Gaia1 |22.4 |0.3   |Vj  |3660  |K    |stack of 122 images, 53 nights, S/N 13.7
+TTNO03 |CCD |I41 |2022-11-21T10:37:05Z    | 131.50523|+43.27970|1.0  |1.0   |Gaia1 |22.5 |0.3   |Vj  |4710  |K    |stack of 157 images, 71 nights, S/N 13.2
+TTNO03 |CCD |I41 |2023-12-18T11:00:22Z    | 133.00917|+42.73525|1.0  |1.0   |Gaia1 |22.4 |0.3   |Vj  |4800  |K    |stack of 160 images, 71 nights, S/N 15.3
+TTNO03 |CCD |I41 |2025-01-31T08:11:41Z    | 133.71989|+42.23515|1.0  |1.0   |Gaia1 |22.4 |0.3   |Vj  |3390  |K    |stack of 113 images, 57 nights, S/N 12.6
+TTNO03 |CCD |I41 |2025-12-13T09:57:38Z    | 136.61403|+41.00504|1.0  |1.0   |Gaia1 |22.4 |0.3   |Vj  |2340  |K    |stack of 78 images, 35 nights, S/N 10.3

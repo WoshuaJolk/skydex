@@ -1,10 +1,10 @@
 # Eleven eruptions that behave like novae: files
 
-`python3 numbers.py` checks the counts, the places and the brightness changes quoted in the entry, in under a second, without a network.
+`python3 numbers.py` checks the counts, the places and the brightness changes quoted in the entry and counts the tests, in under a second, without a network.
 
 ## eruptions.csv
 
-One row per eruption, the strongest word first. Every value is copied from the page of that eruption (column `page`) or from the public files beside it.
+One row per eruption, the strongest word first. Every value is copied from our study of that eruption.
 
 | Column | Meaning |
 |---|---|
@@ -12,29 +12,108 @@ One row per eruption, the strongest word first. Every value is copied from the p
 | `ra_deg`, `dec_deg`, `place_in_words` | place (J2000), in degrees and in hours, minutes, seconds |
 | `brightness_when_first_seen`, `brightest_value_we_have` | magnitude (larger = fainter) and the color of light. The colors differ, so rows can't be compared directly. "Overexposed" values are rough, 0.2 to 0.5 magnitudes |
 | `change` | how much it rose or faded |
-| `our_word` | our verdict, in the words of the page |
+| `our_word` | our verdict |
 | `what_speaks_against_or_is_missing` | the main weak points. "No spectrum" means: none that we know of |
-| `already_listed_before_us` | who had the source in a catalogue before, and as what |
+| `already_listed_before_us` | who had the source in a catalog before, and as what |
 | `checked_on` | when the lists were asked |
-| `page`, `paper` | the page with all measurements, and the draft paper if there is one |
 
-The row for Pavo follows the newer paper (version 2, 24 December 2026). That eruption has an entry of its own, `asas-180735-5929-probable-nova-of-2007`.
+The row for Pavo follows the newer version of our draft paper (version 2, 24 December 2026). That eruption has an entry of its own, `asas-180735-5929-probable-nova-of-2007`.
+
+## tests.csv
+
+The tests of the ten eruptions without Pavo, 127 lines, copied from the pages and plans of our studies. The tests that were missed or could not decide are in it, as far as those pages and plans name them. Small checks of the programs that passed are not all listed. Pavo's tests stand in its own entry.
+
+| Column | Meaning |
+|---|---|
+| `eruption` | constellation and year |
+| `test` | what was asked. Where another cause is named (a merger, a lens, a young star), "passed" means that the light met our mark against this cause |
+| `mark` | the limit, set before the look unless `result` says something else. "none" or "see result" where no number was set |
+| `outcome` | passed, in part, missed, can't tell, withdrawn, or no mark |
+| `result` | what came out |
+
+## what_was_seen.csv
+
+111 lines: eruption, date, telescope, light and brightness. Plain numbers are magnitudes, mJy are millijanskys (radio light and spectral lines). The empty pictures are in it, too, with their limits where we have them. Values with "overexposed" are rough. Pavo's light curve is attached to its own entry.
 
 ## norma_2020_wise.csv
 
-The eight visits of the WISE satellite shown in the graph: middle magnitude and scatter of the good exposures at 3.4 and 4.6 microns. From `tables/wise-history.csv` of the page [norma_2020](https://setiswarm.com/#notes/research/norma_2020/README.md). The error bars in the graph are this scatter. In February 2020, half a year before the first of them, WISE listed nothing at the place.
+The eight visits of the WISE satellite shown in the graph: middle magnitude and scatter of the good exposures at 3.4 and 4.6 microns. The error bars in the graph are this scatter. In February 2020, half a year before the first of them, WISE listed nothing at the place.
 
 ## The figure
 
-`argon-line.webp` is the figure of the same page, only converted. We drew it from our own measurements of public SPHEREx pictures. Its numbers are in `tables/object-light.csv` there.
+`argon-line.webp` is our own. We drew it from our measurements of public SPHEREx pictures. Its numbers are not attached.
 
 ## Not recalculated here
 
-The strength of the line, the comparison with 1,011 ordinary places and 30 known novae, the radio light and every "at least" in the table. The data and programs are on the pages.
+The program reads the tables and counts. It does not measure anything again. The strength of the lines, the comparison with 1,011 ordinary places and 30 known novae, the radio light, the comparison with other novae, young stars and mergers and every "at least" come from our studies. Their data and programs are not attached.
+
+## Small things that are not on the page
+
+**What the catalogs have.** Six of the sources stand in star catalogs, none of them as an eruption.
+- Norma: a source without a kind. RACS has the radio light, SkyMapper the visible light of March 2021, VIRAC2 the faint star of before.
+- Pavo: the star, as a strong variable and as an eclipsing pair (Mowlavi and others 2021, Gaia DR4).
+- Scutum: the star, as a slow red variable (Gaia's catalog of 2022, and after it the AAVSO's list).
+- Ara 2010: the light itself, as a source without a word that it vanished (AllWISE; CatWISE probably has a trace of it). Gaia DR4 calls the faint blue star there variable, without a kind.
+- Scorpius 2010: the light itself, as a source (AllWISE J173103.69-332302.9).
+- Sagittarius 2014: the light itself, as a star (VIRAC2). The list gives it a fast motion that is not real.
+
+**Lists that could not have had these lights.** Not to stand in a list means something only if the list covers the place and the time.
+- For Scorpius 2016, Ara 2020 and Sagittarius 2021 ten lists take in the whole sky and the year: the Transient Name Server, the alerts of Gaia and of ASAS-SN, the Central Bureau's page of new objects, the nova lists of Mukai and of Gray, Bishop's lists of new lights, VSX, SIMBAD and Skydex. That still says little, because most of them rest on visible light, which dust hides.
+- For Sagittarius 2014 eleven lists could have had it, if somebody had reported it or if it looked like what they collect: the Central Bureau's page, Mukai's two lists (novae and unconfirmed novae), Gray's and Bishop's lists, VSX, SIMBAD, Skydex, and three lists of lens events and strongly changing stars made from VISTA's pictures.
+- For Sagittarius 2016 it is eight: VSX, GCVS, the nova lists of Mukai and Gray, the Central Bureau's page, the Transient Name Server and two tables of the most variable stars in VISTA's pictures.
+- The list of Zuckerman and others 2023, infrared outbursts seen by the same satellite, takes lights first seen from January 2015 to July 2020. That fits Scorpius 2016 and Sagittarius 2016. Its table has one of 30 September 2014, so Sagittarius 2014 is at the edge. None of the three is in it. By its rules it leaves out overexposed sources (brighter than about magnitude 8, though its table goes up to 6.5). The two of 2016 were overexposed, at about 6.3 or brighter, so it could hardly have had them, and we don't count it above. We asked it on 23 December 2026 for Sagittarius 2016 and on 27 December 2026 for all eleven: none is in it, and its nearest entry is 37 arcminutes from one of them.
+- The Transient Name Server hardly covers the early years. Of its 217,109 entries 24 were found in 2009 to 2011 and 113 in 2014.
+- OGLE looked at the places of Sagittarius 2014 and 2016 only now and then, in light that dust weakens a lot. It was closed from March 2020 to August 2022, so it saw neither Ara 2020 nor Sagittarius 2021. For Scorpius 2010 and 2016 we could not find out whether it watched the place. The northernmost nova in its atlas stands at declination -17.4 degrees, Serpens at -13.8.
+- KMTNet's alerts begin in 2016. None of those up to 2024 lies within 50 arcminutes of Sagittarius 2014 or 40 of Sagittarius 2016, and it does not look at the place of Ara 2020.
+- The largest list of strongly variable stars from VISTA's pictures (Lucas and others 2024) ends in 2019, before Ara 2020 and Sagittarius 2021. Scorpius 2016 was too bright for it and seen on two dates only.
+- The list of Palomar Gattini-IR, an infrared survey, ends in November 2020, before Sagittarius 2021. That survey could have seen it, and we know of no public list of its later finds.
+- Gaia began to look in 2014 and VarWISE uses WISE pictures from December 2013 on, so neither could see Ara 2010. For Scutum the alerts of Gaia began months after the outburst, ZTF began in 2018, and CRTS does not look into the band of the Milky Way.
+- SIMBAD was asked in a copy of April 2026. The Astronomer's Telegram and the alerts of MOA could not be asked. The one list made from all of WISE's pictures, that of the WISE Transients Project, could not be had by 27 December 2026.
+
+**X-rays: who looked where.** An empty list says something only if the telescope looked at the place.
+- Norma: eROSITA covers this half of the sky, and XMM-Newton looked here, since its list has weak sources 2 arcminutes away. Chandra has sources from 3 arcminutes on. None lists our source. Swift's list has nothing within 10 arcminutes, so we can't say that it ever pointed there. Its wide monitor has no source within half a degree. Most of these looks came before the eruption.
+- Serpens: XMM-Newton looked three weeks after the flare and saw hard X-rays that a red star 0.8 arcseconds away explains as well. Chandra looked in 2001 and has nothing at the place.
+- Sagittarius 2014: no X-ray telescope pointed there between August 2014 and December 2015.
+- Sagittarius 2016: Swift looked for 32 minutes on 9 June 2016, between the two bright states, and nothing bright showed. A very bright X-ray star, 1A 1742-294, lies only 59 arcseconds away and hides faint X-rays.
+- Scorpius 2010: Swift's monitor and INTEGRAL watched in 2010 and list nothing, but they average over years. Swift pointed near the place in 2012, XMM-Newton in 2014 and 2023, all after the eruption.
+- Ara 2010: only outbursts strong enough for the monitors are ruled out, for Swift about 30 thousandths of the Crab Nebula on a single day.
+- Scutum: the monitors MAXI and Swift/BAT have no new source within half a degree.
+- Scorpius 2016, Ara 2020 and Sagittarius 2021: the lists of Swift, XMM-Newton and Chandra have nothing within 60 arcseconds. They hold only places where these telescopes pointed, and we did not check whether they ever pointed there. The wide monitors see only bright sources. For Ara 2020 and Sagittarius 2021 they would have noticed one like the nine known ones that we compared.
+
+**Radio.** Pictures of the places of Sagittarius 2014, Scorpius 2016, Ara 2020 and Sagittarius 2021 from 2018 to 2026 (VLASS, RACS, MeerKAT) show nothing. For Sagittarius 2014 and Scorpius 2016 that speaks a little against near novae of the usual radio-bright kind. It says little about distant ones. At Sagittarius 2014 and 2021 the deepest picture, MeerKAT's, was not usable, because bright gas around the place hid our planted sources.
+
+**Norma.**
+- Two counts that look alike: 0 of 1,011 is our fixed mark, the ordinary places where our program finds a line there. A later table asks how many ordinary places show as much light at exactly this wavelength: 0 of 1,018. In that table a fourth nova counts, WTP24abacpo, which stayed below the threshold of the mark. At 3.934 micrometers it is 0 of 1,016.
+- A faint star of magnitude 16.5 (near infrared) stood there before. If it erupted and all dust lies between us, the distance is 11,000 to 22,000 light-years. Then the radio light was 2 to 9 times as strong as the brightest of 13 known novae at that age.
+- Radio light of a thick warm cloud would be 3.5 times brighter at 1.66 gigahertz than at 0.89. Here both are about the same, 9 to 11 errors away from that. Colliding shells of gas explain it better. The two pictures were taken 75 days apart.
+- On 60 days from November 2022 to July 2026 it faded as age to the power of -2.0 ± 0.3 (if it erupted on 27 February 2020) or -1.8 ± 0.2 (7 August 2020).
+- The line of the first visit has 1.1 ± 0.2 times the light of the third. In the three known novae it got 1.8 to 2.6 times weaker. The light beside the lines fell to 0.74 ± 0.04.
+- 7 of 30 known novae have any line that our program sees. A line of silicon at 2.48 micrometers that should come with the others is missing, but our limit there is weak.
+- At this place the values scatter 1.33 times as much as their errors say. The errors on the page are enlarged by that, the marks were fixed for the smaller ones.
+- Our own note before we knew the lines said: an ordinary nova is unlikely if it is farther than about 7,500 light-years, a nova with strong shocks fits best.
+- We went through twelve other ideas, among them a planetary nebula, a symbiotic star, a supernova, a black hole here or in another galaxy, glowing carbon monoxide and a dying star that flares up again. All fit worse.
+
+**Serpens.** The rise at 4.6 micrometers was at least 6.7 magnitudes. Webb sees two stars 0.12 arcseconds apart in August 2022, at 4.4 micrometers at least 12 magnitudes fainter than in March 2010. A star as bright as the brighter one lies this close by chance in 3 of 100 cases. Seven mergers were compared, the fastest lost 1.3 magnitudes in half a year, this light 4.2 to 4.5.
+
+**Sagittarius 2014.** The chance that the two telescopes saw two different stars is 0.12% for a single light, and more in a search among many. The color puts a normal supernova no nearer than 400,000 light-years.
+
+**Scorpius 2016.** A red star 1.0 to 1.1 arcseconds away is not the source. If it were, the rise would be only about 400 times. That is less than the 580 times of the largest known rise of a young star, and this argument would go. That nothing was there in March 2016 speaks for a nova, but we found that test only afterwards. The same holds for Ara 2020 and Sagittarius 2021.
+
+**Ara 2010.** The faint blue star at the place fades by 0.115 ± 0.015 magnitudes a year, twelve neighbors by 0.000. That fits what a nova leaves behind. We saw the star before we made our rules and its fading after we had judged, so neither counts. The fastest falls we know from mergers at this wavelength are about half of our mark (1.25 magnitudes in 204 days, 1.1 in 164). The study should have ended when the first test failed. An agent who had no part in the result allowed one repair and one repeat, with stricter limits.
+
+**Scutum.** The light near 496 nanometers grew two- to threefold while the red hydrogen line fell by half, as oxygen does in the thinning shell of a nova. We saw that only afterwards. In infrared light the star became redder from 2014 to 2018, so warm dust may have come later. That is usual after a merger, and many novae make dust, too. A late helium flash has little hydrogen, which speaks against it.
+
+**Sagittarius 2016.** Of 49 known novae 33 lost at least 4.5 magnitudes in a year, the four mergers at most 2.0. Only three of those were measured over a full year. A star 0.4 arcseconds away was there before and is still there.
+
+**Ara 2020 and Sagittarius 2021.** In 2020 the color was that of dust of 800 to 1,200 kelvins. The comparison of these two, Sagittarius 2014 and Scorpius 2016 with 56 known novae, 45 young stars and three pairs that merged comes from our joint study of the four. Rare large outbursts of dwarf novae were not among the known ones that we compared, so for Ara 2020 one is not excluded. For Sagittarius 2021 it would have to stand within 40 light-years, and no near star is listed there. Its light was more than 16 magnitudes fainter in orange light than at 4.6 micrometers.
+
+**Scorpius 2010.** Of 38 known novae followed for three years or more 34 had faded by more than 4.6 magnitudes. V1309 Scorpii, a merger, was down by 2.8 to 4.3, depending on how one counts. Only three mergers were followed to the same age, so up to 63% of all mergers could still lose their dust faster. From May to August 2010 the source got 2.5 times brighter at 1.25 micrometers, and we can't say why. An old supernova is very unlikely: detectors for neutrinos and gamma rays noticed nothing. Two X-ray binaries, CI Cam and GX 1+4, have one similar color.
+
+**Our own mistakes, all corrected.** The "at least" numbers of three studies were too high at first (Ara 2020: 300, now 270; Sagittarius 2021: 950, now 900). NASA's correction for overexposed stars was overlooked at first. Sagittarius 2021 was first given as "6.1 or brighter". For Scorpius 2010 a table that mixes up two stars gave a fall of 7 magnitudes instead of 5.8, and early versions said that two X-ray telescopes had never looked near the place.
 
 ## Credits
 
-WISE and NEOWISE (NASA, JPL-Caltech, UCLA; lists from NASA/IPAC IRSA), SPHEREx (NASA/JPL-Caltech), VISTA surveys VVV and VVVX (ESO), ASAS-3 (G. Pojmański, Las Campanas Observatory), Gaia (ESA, DPAC), TESS and GALEX (NASA, MAST), Pan-STARRS1 (STScI), SkyMapper, RACS and VAST (CSIRO), MeerKAT (SARAO), ZTF. This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France.
+WISE and NEOWISE (NASA, JPL-Caltech, UCLA; lists from NASA/IPAC IRSA), 2MASS, Spitzer (NASA/IPAC IRSA), Webb and Hubble (NASA, ESA, CSA, STScI), UKIDSS, DECam and NEWFIRM (NOIRLab), CFHT, XMM-Newton (ESA), Chandra and Swift (NASA), VLASS (NRAO), SPHEREx (NASA/JPL-Caltech), VISTA surveys VVV and VVVX (ESO), ASAS-3 (G. Pojmański, Las Campanas Observatory), Gaia (ESA, DPAC), TESS and GALEX (NASA, MAST), Pan-STARRS1 (STScI), SkyMapper, RACS and VAST (CSIRO), MeerKAT (SARAO), ZTF. This research has made use of the SIMBAD database, operated at CDS, Strasbourg, France.
 
 In the words that ATLAS asks for: This work has made use of data from the Asteroid Terrestrial-impact Last Alert System (ATLAS) project. The Asteroid Terrestrial-impact Last Alert System (ATLAS) project is primarily funded to search for near earth asteroids through NASA grants NN12AR55G, 80NSSC18K0284, and 80NSSC18K1575; byproducts of the NEO search include images and catalogs from the survey area. This work was partially funded by Kepler/K2 grant J1944/80NSSC19K0112 and HST GO-15889, and STFC grants ST/T000198/1 and ST/S006109/1. The ATLAS science products have been made possible through the contributions of the University of Hawaii Institute for Astronomy, the Queen's University Belfast, the Space Telescope Science Institute, the South African Astronomical Observatory, and The Millennium Institute of Astrophysics (MAS), Chile.
 

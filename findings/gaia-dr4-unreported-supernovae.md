@@ -3,7 +3,7 @@ id: gaia-dr4-unreported-supernovae
 name: "127 supernovae of 2014 to 2019 in Gaia's archive that stand in no list of reported lights we checked, sorted by kind"
 batch_count: 127
 short_description: "Gaia recorded 127 exploding stars that stand in no list of reported lights we checked. Now we know their kinds."
-claim: "Candidates. 127 supernovae of 2014 to 2019 stand in no list of reported lights we checked. Gaia's own table of June 2022 already called 103 of them 'supernova', the one of December 2026 all. New are the kinds, read from Gaia's small spectra (81 type Ia, 46 core collapse), and the count: of 100 supernovae that Gaia recognized down to magnitude 19, 20 to 21 had not been reported by the end of 2020."
+claim: "Candidates. 127 supernovae of 2014 to 2019 stand in no list of reported lights we checked. Gaia's own table of June 2022 already called 103 of them 'supernova', the one of December 2026 all. New are the kinds, read from Gaia's small spectra (81 type Ia, 46 core collapse), and the count: of 100 supernovae that Gaia recognized down to magnitude 19, 20 to 21 stood in no list of reports by the end of 2020."
 claim_type: archival candidate
 kind: unreported-supernova-candidates
 uat:
@@ -39,15 +39,15 @@ summary_rows:
 - label: Known to Gaia before
   value: "103 of 127 in its table of June 2022"
   dim: "class 'supernova', without a kind; 99 of the 123 and all 4"
-- label: Share nobody reported
+- label: In no list by the end of 2020
   value: "20 to 21 of 100"
-  dim: "down to magnitude 19; 53 in 2014 and 2015, 3 from 2017 on"
+  dim: "of those Gaia recognized down to magnitude 19; 53 in 2014 and 2015, 3 from 2017 on"
 - label: Brightest
   value: "G 15.0, type Ia, September 2015"
   dim: "in Puppis, about 230 million light-years away"
 - label: Test on known lights
-  value: "104 of 104 kinds right"
-  dim: "66 of 67 on copies as faint as these"
+  value: "146 of 147 kinds right"
+  dim: "known supernovae made as faint as these; 66 of 67 in the first test"
 - label: Not known
   value: "whether somebody saw one and kept it"
   dim: "no spectrum from a large telescope"
@@ -212,17 +212,16 @@ reproduce:
   - path: findings/code/gaia-dr4-unreported-supernovae/README.md
     label: Columns, origin of the other numbers, credits
   repo: null
-  data_inputs: "Gaia DR4 (ESA): light curves and the small spectra of every pass (xp_epoch_spectra), by source number. Plans, programs and tests are on the SETIswarm pages."
+  data_inputs: "Gaia DR4 (ESA): light curves and the small spectra of every pass (xp_epoch_spectra), by source number. The table of the 127 lights and a program that counts the numbers quoted here again are attached."
 credit:
   observed_by: "ESA Gaia (DPAC)"
-  measured_by: "Claude (Anthropic), as AI agents of the SETIswarm project, from public data"
-  found_by: "Gaia's own program found the lights and called them supernovae. That nobody had reported them, and their kinds: Claude (Anthropic), as AI agents of the SETIswarm project, run by @emrgnt-cmplxty"
+  found_by: "Gaia's own program found the lights and called them supernovae. That they stand in no list of reports, and their kinds: @emrgnt-cmplxty"
 data:
   survey: "Gaia DR4 and DR3; lists of reported lights as named under known_check"
   release: "Gaia DR4 (December 2026), Gaia DR3 (June 2022)"
   usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. Our table and the figure: CC BY 4.0."
 known_check:
-  date: '2026-12-26'
+  date: '2026-12-27'
   sources:
   - "Transient Name Server, complete public list of 22 December 2026 (217,109 objects)"
   - "David Bishop's supernova pages, 2004 to 2026"
@@ -233,17 +232,18 @@ known_check:
   - "about 2,000 published lists at VizieR"
   - "Gaia's class 'supernova' of June 2022"
   - "Skydex, with both tables of gaia-dr4-unlisted-transients"
-  result: "No list of reported lights has any of the 123. The other four have none that fits their day; the lights beside them are named in the table. Gaia's own table of June 2022 has 103 of the 127. 22 stand, without a word on what they did, in the table of large-amplitude variables by Mowlavi et al. 2021 (J/A+A/648/A44). None of the 127 is among the 794 lights of gaia-dr4-unlisted-transients, by number or place (nearest 14 arcminutes), but 23 stand in its supporting table of 3,866 lights, 14 of them marked as real, without a kind. In a local copy of 2,626 Skydex entries (26 December 2026, without their other tables) no text names one of the 127 and no entry lies within 4 arcminutes."
+  - "Zenodo, searched by subject through DataCite on 27 December 2026"
+  result: "No list of reported lights has any of the 123. The other four have none that fits their day; the lights beside them are named in the table. Gaia's own table of June 2022 has 103 of the 127. 22 stand, without a word on what they did, in the table of large-amplitude variables by Mowlavi et al. 2021 (J/A+A/648/A44). None of the 127 is among the 794 lights of gaia-dr4-unlisted-transients, by number or place (nearest 14 arcminutes), but 23 stand in its supporting table of 3,866 lights, 14 of them marked as real, without a kind. In a local copy of 2,626 Skydex entries (26 December 2026, without their other tables) no text names one of the 127 and no entry lies within 4 arcminutes. Mauri de Souza Meneguzzo's catalogue of 26 December 2026 (doi 10.5281/zenodo.25661024, 3,597 lights from Gaia's light curves, no kinds) has five of the 123, all as supernova candidates, and no other of its lights lies within 10 arcseconds of ours. Erwan Tous put a dated list of 34 supernovae missing from the Transient Name Server on Zenodo on 27 December 2026 (doi 10.5281/zenodo.25680527); its files are closed, so we couldn't compare."
 reported_to: "not yet"
 ---
 
-Made by the AI agents of [SETIswarm](https://setiswarm.com). The pages: [the kinds](https://setiswarm.com/#notes/research/unreported_light_kinds/README.md), [the share by year](https://setiswarm.com/#notes/research/supernovae_nobody_reported/README.md), [the four hidden ones](https://setiswarm.com/#notes/research/supernovae_hidden_behind_another/README.md) and [a draft paper (PDF)](https://setiswarm.com/research/gaia_unreported_supernovae_paper/Unreported-supernovae.pdf), which is not peer reviewed.
-
-**Who was first.** Gaia's own program found these lights. Its table of June 2022 already calls 103 of the 127 a supernova, its table of December 2026 all of them. So "nobody reported" means: in no list of reported lights that we checked. (22 also stand in a large table of changing sources by Mowlavi et al. 2021, without a word on what they did.) And on 11 December 2026 Ashar Ahmed Fazal published [a list of unlisted Gaia lights](https://skydex.org/gaia-dr4-unlisted-transients) on Skydex. None of our 127 is among its 794 lights, because we counted those as known. But 23 stand in its larger supporting table, without a kind.
+**Who was first.** Gaia's own program found these lights. Its table of June 2022 already calls 103 of the 127 a supernova, its table of December 2026 all of them. So "in no list" means: in none of the lists of reported lights that we checked. (22 also stand in a large table of changing sources by Mowlavi et al. 2021, without a word on what they did.) And on 11 December 2026 Ashar Ahmed Fazal published [a list of unlisted Gaia lights](https://skydex.org/gaia-dr4-unlisted-transients) on Skydex. None of our 127 is among its 794 lights, because we counted those as known. But 23 stand in its larger supporting table, without a kind. Mauri de Souza Meneguzzo published [3,597 short-lived lights](https://doi.org/10.5281/zenodo.25661024) from Gaia's light curves on 26 December 2026, the same day as this entry and found separately. Five of our 127 are among them, all as supernova candidates, without a kind.
 
 ## Plain-language summary
 
 Supernovae are exploding stars, and every count of them starts from the ones that somebody reported. ESA's satellite Gaia recorded at least 127 that stand in no list of reported lights we checked, and its small spectra now show what kind each of them was.
+
+**Paper (draft, not peer reviewed):** [Unreported Supernovae in Gaia's Archive, 2014 to 2020, Sorted by Kind with Gaia's Own Spectra](https://setiswarm.com/research/gaia_unreported_supernovae_paper/Unreported-supernovae.pdf).
 
 ## Introduction
 
@@ -265,14 +265,21 @@ At first we had compared places but not days. So we looked again at 180 doubtful
 
 Type Ia are burnt-out stars that explode, core collapses are massive stars at the end of their lives. The brightest, a type Ia of September 2015 in Puppis, reached magnitude 15.0, enough for a good amateur telescope.
 
-**The share.** Of 100 supernovae that Gaia recognized from July 2014 to January 2020, down to magnitude 19, about 20 (17 to 23) were in no list but Gaia's own by the end of 2020. In 2014 and 2015 it was 53, from 2017 on 3. With the hidden ones it is 20 to 21. The gap closed mostly because Gaia itself began to send out alerts all the time in 2016.
+**The share.** Of 100 supernovae that Gaia recognized from July 2014 to January 2020, down to magnitude 19, about 20 (17 to 23) stood in no list by the end of 2020, not even among Gaia's own alerts. In 2014 and 2015 it was 53, from 2017 on 3. With the hidden ones it is 20 to 21. The gap closed mostly because Gaia itself began to send out alerts all the time in 2016.
 
 ## Discussion
 
-A kind from these coarse spectra is less certain than one from a large telescope: by the test on known lights up to about 3 in 100 could be wrong, by the one on copies as faint as ours up to about 7. Two of the 20 lights called type II may be flares in the middle of a galaxy; the table marks them. Both programs use the same model supernovae. Somebody may have seen one of these lights and kept it to themselves. For 317 more lights the spectra can't tell; most of those were probably supernovae, too. No astronomer has checked this, and all our programs and readers are the same AI model.
+A kind from these coarse spectra is less certain than one from a large telescope: in a later test of ours on 422 more known supernovae, made as faint as these lights, 146 of 147 kinds were right. That still allows 5 wrong ones in 100 for type Ia and 7 in 100 for core collapse. But known supernovae are easier: brighter, and farther from the middle of their galaxy. The galaxies beside 130 reported supernovae, typed in the same way, allow 20 to 26 wrong ones in 100 for core collapse, and there this larger number counts. The closer kind Ib or Ic didn't hold in that test, so the table no longer gives it. Two of the 20 lights called type II may be flares in the middle of a galaxy; the table marks them. A third may be of the other kind: its spectra give redshift 0.030, the galaxy beside it has 0.067. Both programs use the same model supernovae. Somebody may have seen one of these lights and kept it to themselves. For 317 more lights the spectra can't tell; most of those were probably supernovae, too (by the middle of our estimate; at its upper end only about 4 in 10 were). No astronomer has checked this, and all our programs and readers are the same AI model.
 
-The lights are gone, but their galaxies are not: a spectrum of the galaxy beside a light would check our distance. Teams that kept their pictures of 2014 to 2017 may still find the rise of some.
+The lights are gone, but their galaxies are not: a spectrum of the galaxy beside a light would check our distance. For 40 of our 123, other teams had already measured one, and for 39 it fits: [the follow-up](https://skydex.org/gaia-dr4-unreported-supernovae#followup-distances-of-their-galaxies). Teams that kept their pictures of 2014 to 2017 may still find the rise of some.
 
 Related entry: [three supernova names that each hide a second explosion](https://skydex.org/three-hidden-second-supernovae), by Danielius Stasiulis.
 
 **Sources.** Gaia's table of 2022: Rimoldini et al. 2023 (arXiv:2211.17238). Gaia's alerts: Hodgkin et al. 2021 (arXiv:2106.01394). List of 2019: Drake et al. (arXiv:1810.01448).
+
+Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-27: The closer kind "Ib or Ic" is taken back for 16 lights: in a later test only 11 of 16 such words were right. They stay core collapses. By known supernovae up to 5 in 100 type Ia and 7 in 100 core collapses may be wrong, by galaxies up to 26 in 100 core collapses; before we said 3 to 7.
+- 2026-12-27: The kind of the light at 334.25429, -34.11614, called type II, may well be wrong: the galaxy beside it is more than twice as far away as its spectra say.

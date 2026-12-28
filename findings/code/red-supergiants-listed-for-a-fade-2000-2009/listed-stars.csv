@@ -1,0 +1,27 @@
+star,galaxy,entry on Skydex,"depth printed there (magnitudes, Gaia G)","faintest 40-day value here (magnitudes below the middle, V)",dips,when,sudden fades,brightenings,light of neighbors mixed in,share of planted fades found,note
+HV 916,LMC,massive-star-episodic-ejections-cross-hr,0.33 to 0.76 for five stars together,1.59,4,2002.7 to 2003.1; 2004.9 to 2005.4; 2007.0 to 2007.2; 2009.0 to 2009.2,0,1,yes,0.71,"fainter than the limit, counted apart"
+2MASS J05202362-6933268,LMC,lmc-bar-four-massive-star-episodic-events,0.83,1.23,1,2005.0 to 2005.4,1,2,,0.66,
+HV 5845,LMC,rsg-five-galaxy-episodic-dimmings,1.029,1.21,3,2005.7 to 2005.9; 2007.0 to 2007.4; 2008.1 to 2008.4,2,2,,0.77,
+HV 888,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,1.11,2,2006.0 to 2006.4; 2008.6 to 2009.2,0,2,,0.77,
+HV 990,LMC,rsg-five-galaxy-episodic-dimmings,0.953,1.08,2,2001.0 to 2001.2; 2002.9 to 2003.5,0,1,,0.74,
+HV 12185,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,1.02,2,2000.9 to 2001.2; 2002.7 to 2003.1,2,2,,0.64,
+HV 832,SMC,rsg-five-galaxy-episodic-dimmings,0.705,0.94,1,2003.4 to 2003.8,1,1,,0.71,
+HV 2232,SMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.9,1,2005.7 to 2005.9,0,1,,0.65,
+HV 12420,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.74,1,2004.1 to 2004.4,0,0,yes,0.64,
+HV 1004,LMC,rsg-five-galaxy-episodic-dimmings,0.867,0.72,0,,0,2,,0.37,
+PMMR 116,SMC,rsg-five-galaxy-episodic-dimmings,0.918,0.71,0,,0,1,,0.74,
+HV 2236,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.61,0,,0,0,,0.0,can't be used
+[W60] C2,LMC,rsg-five-galaxy-episodic-dimmings,0.996,0.57,0,,0,0,yes,0.8,
+HV 5848,LMC,rsg-five-galaxy-episodic-dimmings,0.614,0.55,0,,0,0,,0.56,
+HV 2228,SMC,rsg-five-galaxy-episodic-dimmings,0.628,0.52,0,,0,0,,0.64,
+HV 2649,LMC,rsg-five-galaxy-episodic-dimmings,0.610 (in its results.json),0.48,0,,0,0,,0.66,first counted as not listed
+HV 1652,SMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.48,0,,0,0,,0.58,
+HV 5961,LMC,rsg-m33-lmc-great-dimmings-2026,0.998,0.46,0,,0,0,,0.78,
+SP77 45-62,LMC,massive-star-episodic-ejections-cross-hr,0.33 to 0.76 for five stars together,0.46,0,,0,0,,0.76,
+SP77 39-21,LMC,lmc-bar-four-massive-star-episodic-events,0.20,0.4,0,,0,0,,0.56,
+SP77 44-13,LMC,rsg-five-galaxy-episodic-dimmings,0.765,0.38,0,,0,0,,0.75,
+[W60] D44,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.36,0,,0,0,,0.83,
+W61 19-24,LMC,gaia-dr4-rvs-rsg-faint-state-spectroscopy-non-specificity,not printed,0.27,0,,0,0,yes,0.69,
+PMMR 83,SMC,rsg-five-galaxy-episodic-dimmings,0.385,0.12,0,,0,0,,0.62,
+[W60] A80,LMC,rsg-five-galaxy-episodic-dimmings,0.983,,,,,,,,"can't be used fainter than the limit, counted apart"
+W61 7-8,LMC,massive-star-episodic-ejections-cross-hr,0.33 to 0.76 for five stars together,,,,,,,,"can't be used fainter than the limit, counted apart"

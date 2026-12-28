@@ -1,0 +1,8 @@
+{
+ "body": "2015 HB195",
+ "p": 10,
+ "q": 3,
+ "positions": "../../../../code/2015-hb195-precovery/2015_HB195_nbody_residuals.csv",
+ "summary": "../../../../code/2015-hb195-precovery/summary.json",
+ "long_copies": 50
+}

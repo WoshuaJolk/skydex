@@ -1,0 +1,22 @@
+n 284
+clean flags 0.9894366197183099
+colour,mh,M,ebv all: n 284 diff -0.373 scatter 0.117 (-3.2 sig) controls as bright 0.158 | mh coeff 0.17 | 16/50/84% [-0.33 -0.02  0.13]
+colour,mh,M,ebv clean: n 281 diff -0.371 scatter 0.114 (-3.3 sig) controls as bright 0.153 | mh coeff 0.17 | 16/50/84% [-0.31 -0.02  0.13]
+colour,mh,M,ebv twins(c,mh): n 44 diff -0.166 scatter 0.362 (-0.5 sig) controls as bright 0.295 | mh coeff -0.56 | 16/50/84% [-0.26  0.01  0.32]
+colour,mh,logg,ebv all: n 284 diff -0.341 scatter 0.096 (-3.5 sig) controls as bright 0.116 | mh coeff 1.06 | 16/50/84% [-0.21 -0.01  0.1 ]
+colour,mh,logg,ebv clean: n 281 diff -0.340 scatter 0.097 (-3.5 sig) controls as bright 0.110 | mh coeff 1.06 | 16/50/84% [-0.21 -0.01  0.09]
+colour,mh,logg,ebv twins(c,mh): n 44 diff -0.195 scatter 0.174 (-1.1 sig) controls as bright 0.205 | mh coeff -0.36 | 16/50/84% [-0.26  0.07  0.19]
+Teff,mh,logg,ebv all: n 284 diff -0.387 scatter 0.110 (-3.5 sig) controls as bright 0.109 | mh coeff 0.54 | 16/50/84% [-0.28 -0.    0.12]
+Teff,mh,logg,ebv clean: n 281 diff -0.386 scatter 0.111 (-3.5 sig) controls as bright 0.110 | mh coeff 0.55 | 16/50/84% [-0.28 -0.    0.11]
+Teff,mh,logg,ebv twins(c,mh): n 44 diff -0.232 scatter 0.225 (-1.0 sig) controls as bright 0.159 | mh coeff -0.73 | 16/50/84% [-0.19  0.06  0.22]
+colour,Teff,mh,logg,ebv all: n 284 diff -0.367 scatter 0.064 (-5.7 sig) controls as bright 0.102 | mh coeff 0.82 | 16/50/84% [-0.26 -0.02  0.06]
+colour,Teff,mh,logg,ebv clean: n 281 diff -0.351 scatter 0.078 (-4.5 sig) controls as bright 0.103 | mh coeff 0.86 | 16/50/84% [-0.24 -0.01  0.08]
+colour,Teff,mh,logg,ebv twins(c,mh): n 44 diff -0.214 scatter 0.202 (-1.1 sig) controls as bright 0.182 | mh coeff -0.51 | 16/50/84% [-0.23  0.05  0.21]
+plain twins: n 24 N-G percentiles [7.34 7.59 8.1  8.29 8.42] target 7.675 share brighter 0.208
+colour,mh,M,ebv all: n 284 diff -0.373 scatter 0.117 (-3.2 sig) controls as bright 0.158 | mh coeff 0.17 | 16/50/84% [-0.33 -0.02  0.13]
+-3 -0.6 17 Teff 4871.0 logg 2.55 M 0.47 mh 0.03 colour 1.166
+-0.6 -0.3 32 Teff 4944.0 logg 2.63 M 0.56 mh 0.04 colour 1.13
+-0.3 -0.1 39 Teff 4888.0 logg 2.41 M 0.64 mh 0.03 colour 1.122
+-0.1 0.1 140 Teff 4782.0 logg 2.26 M 0.55 mh 0.01 colour 1.17
+0.1 0.3 53 Teff 4835.0 logg 2.3 M 0.68 mh 0.04 colour 1.125
+0.3 2 3 Teff 4935.0 logg 2.55 M 0.7 mh 0.02 colour 1.084

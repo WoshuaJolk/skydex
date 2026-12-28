@@ -1,10 +1,10 @@
 ---
 id: cool-fast-cycles
 name: '16 cool white dwarfs whose light repeats every 6 to 83 minutes'
-short_description: 16 cool white dwarfs brighten and fade on a steady cycle of 6 to 83 minutes, probably as they spin
-claim: 'Candidate periods for 16 cool white dwarfs (7,400 to 10,000 K by catalogue estimates). Each varies by about 0.7 to 5 per cent either way with one steady period between 5.95 and 54.5 minutes; in two stars alternate cycles differ, so the full cycle is twice as long: 83.4 minutes in J1112+3943 and 15.5 minutes in J0749+7032. Gaia DR4 (2014-2020) and ZTF (2018-2025), searched separately over 2 to 90 minutes, give the same strongest period in all 16. We found no earlier report of a period for 15 of these stars; for J1112+3943 a table by Bustabad Alonso, put online about 16 hours before this entry, already lists the full cycle, sorted as quiet. They are too cool for the known kinds of pulsation, with one or two borderline cases, so fast rotation of a spotted star is the likeliest reason.'
-claim_type: 'candidate: periods of catalogued stars (as of 2026-12-26 no prior report found for 15 of the 16; J1112+3943 has an earlier table row, see the text)'
-kind: periodic cool white dwarfs, probable fast rotators
+short_description: 16 cool white dwarfs brighten and fade every 6 to 83 minutes; Gaia and ZTF, searched separately, agree on all 16
+claim: 'Sixteen cool white dwarfs (7,400 to 10,000 K by catalogue estimates) each vary by about 0.7 to 5 per cent either way with one steady period between 5.95 and 54.5 minutes; in two stars alternate cycles differ, so the full cycle is twice as long: 83.4 minutes in J1112+3943 and 15.5 minutes in J0749+7032. Gaia DR4 (2014-2020) and ZTF (2018-2025), searched separately over 2 to 90 minutes, give the same strongest period in all 16. We found no earlier report of a period for 15 of these stars; for J1112+3943 a table by Bustabad Alonso, put online about 16 hours before this entry, already lists the full cycle, sorted as quiet. They are too cool for the known kinds of pulsation, with one or two borderline cases. In J1131+2421 the magnetic lines of the spectrum change in step with the light, which shows that the star rotates; for the others the cause is open.'
+claim_type: 'measurement: periods of catalogued stars (as of 2026-12-26 no prior report found for 15 of the 16; J1112+3943 has an earlier table row, see the text)'
+kind: periodic cool white dwarfs
 uat:
 - White dwarf stars
 - Stellar rotation
@@ -104,7 +104,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-White dwarfs are burnt-out stellar cores. Most turn once in hours or days. These 16 brighten and fade every 6 to 83 minutes, like clockwork, for over ten years. They are too cool to pulsate the way hotter white dwarfs do, so the likeliest reason is fast spin with one side darker than the other. That can happen when two white dwarfs merge, or when a star swallows a close companion.
+White dwarfs are burnt-out stellar cores. Most turn once in hours or days. These 16 brighten and fade every 6 to 83 minutes, like clockwork, for over ten years. They are too cool to pulsate the way hotter white dwarfs do. The spectra of one of them show that it spins in step with its light. The others may also be spinning fast with one side darker than the other, but that is not shown yet. White dwarfs can spin that fast after two of them merge, or after a star swallows a close companion.
 
 ## Methods
 We searched the Gaia DR4 brightness measurements of 359,000 white dwarf candidates for periods of 2 to 72 minutes. The best peaks were tested in ZTF. For this list we took the clear cases with a catalogue temperature below about 10,000 K.
@@ -156,5 +156,6 @@ Limits:
 - Spectra taken through one cycle would show whether the others are magnetic.
 
 ## Corrections
+- 2026-12-27: Short description, claim and summary now state the measured periods and no longer call fast rotation the likeliest cause: it is shown for J1131+2421 only, and the cause is open for the other 15. The measurements are unchanged.
 - 2026-12-26: The full cycle of J0749+7032 is 927.907 s, twice the listed wave. The entry had called this only a weaker sign. Added two tables by Luis Bustabad Alonso with the same periods; the first is older than this entry and already held the full cycle of J1112+3943, which we had missed. The attached ZTF times were labelled barycentric but are corrected to the Sun (at most 5 seconds different; no result changes).
 - 2026-12-23: The entry gave "none found" for the spectra of J1133+2402, J0445+0151 and J0125+1811. Public spectra exist: SDSS DR20 for the first two and LAMOST for the third, all with hydrogen lines. Added the test on SDSS exposures that shows the rotation of J1131+2421.

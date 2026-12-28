@@ -1,0 +1,30 @@
+all              22779.8  K 40.3 42.1 e 0.780 w 44.8 light2 0.478  masses 1.015 0.972
+without 90       22079.2  K 40.3 42.2 e 0.781 w 44.7 light2 0.477  masses 1.018 0.970
+without 218      22104.6  K 38.4 40.2 e 0.764 w 46.2 light2 0.479  masses 0.972 0.928
+without 373      22152.9  K 40.6 42.0 e 0.781 w 44.5 light2 0.478  masses 1.011 0.976
+without 496      21451.8  K 40.4 41.5 e 0.778 w 45.2 light2 0.476  masses 1.000 0.973
+without 785      22132.5  K 40.9 43.1 e 0.787 w 45.1 light2 0.477  masses 1.040 0.987
+without 909      22113.9  K 40.8 42.8 e 0.786 w 44.3 light2 0.477  masses 1.025 0.976
+without 1068     22148.0  K 40.2 42.1 e 0.780 w 44.7 light2 0.478  masses 1.013 0.968
+without 1354     22089.7  K 40.9 41.6 e 0.776 w 45.1 light2 0.484  masses 1.030 1.013
+without 1632     22147.8  K 40.3 42.8 e 0.784 w 44.3 light2 0.477  masses 1.029 0.969
+odd visits       11901.5  K 40.5 42.5 e 0.780 w 43.5 light2 0.480  masses 1.039 0.988
+even visits      12403.8  K 37.2 41.5 e 0.749 w 49.2 light2 0.468  masses 1.081 0.971
+two templates    23817.8  K 44.5 46.3 e 0.810 w 40.7 light2 0.220  masses 1.116 1.073
+start heavy      22779.8  K 40.3 42.2 e 0.781 w 44.7 light2 0.478  masses 1.014 0.970
+start e=.9       22787.4  K 42.4 43.0 e 0.789 w 44.5 light2 0.494  masses 1.053 1.040
+fake 0           22270.7  K 40.8 43.3 e 0.785 w 44.2 light2 0.483  masses 1.057 0.996
+fake 1           22041.8  K 41.8 44.6 e 0.788 w 44.5 light2 0.472  masses 1.124 1.053
+fake 2           22523.6  K 39.8 42.8 e 0.782 w 44.8 light2 0.462  masses 1.030 0.959
+fake 3           22267.6  K 40.2 41.5 e 0.777 w 45.2 light2 0.490  masses 1.000 0.968
+fake 4           22456.0  K 40.2 41.9 e 0.778 w 43.1 light2 0.479  masses 1.014 0.971
+fake 5           22501.4  K 40.9 41.6 e 0.772 w 44.5 light2 0.488  masses 1.054 1.037
+fake 6           22505.7  K 42.2 43.5 e 0.795 w 44.8 light2 0.482  masses 1.033 1.002
+fake 7           22240.0  K 40.2 42.9 e 0.785 w 45.2 light2 0.462  masses 1.025 0.961
+fake 8           22285.2  K 40.5 41.2 e 0.778 w 46.2 light2 0.489  masses 0.992 0.976
+fake 9           22421.5  K 40.6 41.4 e 0.778 w 45.6 light2 0.479  masses 1.002 0.981
+fake 10          22610.0  K 41.3 42.3 e 0.787 w 44.5 light2 0.487  masses 1.003 0.978
+fake 11          22385.3  K 40.4 44.2 e 0.782 w 43.9 light2 0.475  masses 1.112 1.016
+fake heavy 0     22288.7  K 53.0 53.1 e 0.800 w 44.5 light2 0.490  masses 1.874 1.870
+fake heavy 1     22048.4  K 51.5 53.7 e 0.796 w 46.0 light2 0.477  masses 1.911 1.835
+fake heavy 2     22510.7  K 53.0 57.6 e 0.804 w 45.1 light2 0.466  masses 2.148 1.978

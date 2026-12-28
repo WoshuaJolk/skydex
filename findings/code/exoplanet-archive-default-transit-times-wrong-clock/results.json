@@ -1,27 +1,36 @@
 {
  "default_rows": 4398,
  "transiting": 4222,
- "on_utc": 811,
- "on_utc_percent": 19.2,
+ "on_utc": 807,
+ "on_utc_percent": 19.1,
+ "on_mixed_clocks": 8,
+ "not_settled": 61,
  "correction_range_s": [
-  65.2,
-  69.2
+  66.2,
+  67.2
  ],
  "Kepler files from before the 2013 repair": {
   "planets": 758,
   "evidence": {
    "measured on this planet": 10,
-   "measured for its paper as a set": 687,
-   "inferred from its light curve (2 to 3 sigma)": 2,
-   "inferred from the date of the paper": 51,
+   "measured on this planet or on another planet of the same star": 51,
+   "measured for its paper as a set": 644,
+   "inferred from the date of the paper": 30,
    "stated in the paper": 3,
-   "copied from a table measured as a set": 5
+   "copied from a table measured as a set": 20
   }
  },
  "paper says UTC, archive label does not": {
-  "planets": 51,
+  "planets": 39,
   "evidence": {
-   "stated in the paper": 51
+   "stated in the paper, its light curves not all tested": 29,
+   "stated in the paper, light curves checked against exposure logs": 10
+  }
+ },
+ "paper says UTC, light curves on two clocks": {
+  "planets": 8,
+  "evidence": {
+   "light curves checked against exposure logs": 8
   }
  },
  "UTC likely, paper silent": {
@@ -30,10 +39,10 @@
    "inferred": 2
   }
  },
- "inferred_only": 55,
+ "inferred_only": 32,
  "rowe_2014_rows_on_utc": 665,
  "rowe_2014_default_rows": 667,
- "clock_error_exceeds_printed_uncertainty": 79,
+ "clock_error_exceeds_printed_uncertainty": 73,
  "rowe_median_printed_uncertainty_s": 253,
  "kepler_check_s": {
   "Rowe et al. 2014": [
@@ -52,9 +61,9 @@
    1181
   ],
   "inferred from the date": [
-   38.4,
-   26.7,
-   20
+   13.0,
+   29.7,
+   15
   ],
   "Kepler-41 b": [
    66.4,
@@ -127,6 +136,6 @@
    "K2-264 c"
   ]
  },
- "all_corrected": 848,
- "corrected_times_given": 845
+ "all_corrected": 844,
+ "corrected_times_given": 780
 }

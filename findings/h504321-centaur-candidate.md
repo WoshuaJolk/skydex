@@ -45,8 +45,8 @@ reproduce:
   - {path: findings/code/h504321-centaur-candidate/orbits.csv, label: Fitted orbits and tracklet names}
   data_inputs: https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz
 credit: {observed_by: 'Hyper Suprime-Cam Subaru Strategic Program (HSC-SSP) and the original observing teams at
-    the Subaru Telescope, Maunakea', measured_by: Original observers and measurers of the Minor Planet Center tracklets
-    (station T09)., found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
+    the Subaru Telescope, Maunakea', measured_by: 'COIAS volunteers (Come On! Impacting ASteroids, a citizen science project), who found and measured
+    these tracklets in Subaru images and reported them to the Minor Planet Center (station T09)', found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic), linked tracklets that
     others had measured and reported'}
 data: {survey: MPC Isolated Tracklet File; Subaru Hyper Suprime-Cam, release: ITF downloaded 26th December 2026; HSC-SSP
     PDR3 single exposures, usage_rules: 'Based on data collected at the Subaru Telescope and retrieved from the
@@ -83,3 +83,11 @@ The refit to 20 positions has a radial rms of 0.25 arcsec, and each night is pre
 ## Discussion
 
 The arc is only 13 days, so the orbit could shift when more data arrive. I found no further tracklets within 800 days. A sighting from another season is the test that matters.
+
+## Acknowledgements
+
+Every tracklet used here was found and measured by volunteers of COIAS (Come On! Impacting ASteroids), who look for moving objects in Subaru images by eye and report them to the Minor Planet Center. This entry only links their work. Thank you to all of them.
+
+## Corrections
+
+2026-12-27 · Added credit to the COIAS volunteers, which was missing when this was first posted. No measurements or orbits changed.

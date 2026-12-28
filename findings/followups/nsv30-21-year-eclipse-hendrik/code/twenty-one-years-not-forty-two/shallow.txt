@@ -1,0 +1,9 @@
+share 0.20-0.35: outside missing 109 of 182 (series ac: 55 of 85) | inside missing or faint 14 of 15
+share 0.35-0.50: outside missing 44 of 130 (series ac: 23 of 57) | inside missing or faint 14 of 16
+share 0.50-0.65: outside missing 10 of 106 (series ac: 4 of 38) | inside missing or faint 10 of 10
+share 0.65-0.80: outside missing 9 of 114 (series ac: 4 of 49) | inside missing or faint 9 of 10
+share 0.80-1.01: outside missing 0 of 532 (series ac: 0 of 148) | inside missing or faint 64 of 77
+           yr series  plate_number  limiting_mag_local  magcal_magdep   frac   seen
+573  1912.916     ac         13526              14.477            NaN  0.905  False
+623  1913.929     ac         14621              13.621            NaN  0.429  False
+632  1913.989     ac         14702              14.005            NaN  0.381  False

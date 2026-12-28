@@ -1,0 +1,8 @@
+a                1902.3 plates   4 east    535 north  -1074; formal 169; 87 neighbours scatter 183/122, mean 7/8; target 1200, farther neighbours 0, max 736
+a                1924.4 plates  15 east    344 north   -964; formal 57; 103 neighbours scatter 105/215, mean 3/-2; target 1024, farther neighbours 0, max 618
+a                1933.1 plates  10 east    388 north   -771; formal 71; 103 neighbours scatter 107/101, mean 3/-7; target 863, farther neighbours 0, max 633
+b,bi             1901.0 plates  11 east    624 north  -1118; formal 381; 86 neighbours scatter 535/330, mean -66/2; target 1281, farther neighbours 5, max 2607
+b,bi             1941.6 plates  35 east    170 north   -809; formal 83; 100 neighbours scatter 211/333, mean 22/31; target 827, farther neighbours 18, max 5472
+mf               1924.1 plates   5 east   -302 north  -1123; formal 400; 99 neighbours scatter 663/609, mean 78/-1; target 1163, farther neighbours 20, max 5176
+mf               1943.2 plates  20 east    298 north   -796; formal 164; 97 neighbours scatter 239/292, mean 2/-32; target 850, farther neighbours 13, max 4490
+rb,am,ax,dsb,ac  1943.6 plates  23 east  -2118 north  -1623; formal 306; 86 neighbours scatter 1175/1131, mean 10/-33; target 2668, farther neighbours 17, max 5998

@@ -1,0 +1,42 @@
+giants 520 NUV-G = 9.13 +7.2 dc -7.7 dc2 +0.72 mh, scatter 0.10 residual percentiles 5,16,50,84,95 [-0.43 -0.13  0.    0.11  0.17]
+1806963939117958912 G 12.27 dust map E(B-V) 0.230 col 1.231 mh 0.40 NUV-G0 9.02, minus expected -0.25 (solar metals 0.03), as bright 0.094 of 266 | M_NUV 9.61: pair with all the light 1.97 Suns, pair that explains the excess 1.76
+1806963939117958912 G 12.27 Gaia dust E(B-V) 0.232 col 1.229 mh 0.40 NUV-G0 9.01, minus expected -0.24 (solar metals 0.04), as bright 0.099 of 273 | M_NUV 9.60: pair with all the light 1.97 Suns, pair that explains the excess 1.76
+3071653034054312064 G 11.53 dust map E(B-V) 0.020 col 1.103 mh -0.10 NUV-G0 6.93, minus expected -0.91 (solar metals -0.98), as bright 0.010 of 292 | M_NUV 7.26: pair with all the light 2.50 Suns, pair that explains the excess 2.28
+3071653034054312064 G 11.53 Gaia dust E(B-V) 0.063 col 1.048 mh -0.10 NUV-G0 6.73, minus expected -0.56 (solar metals -0.63), as bright 0.007 of 145 | M_NUV 6.95: pair with all the light 2.50 Suns, pair that explains the excess 2.26
+1589845095951299712 G 10.29 dust map E(B-V) 0.014 col 1.240 mh 0.13 NUV-G0 8.50, minus expected -0.65 (solar metals -0.56), as bright 0.035 of 258 | M_NUV 9.08: pair with all the light 2.04 Suns, pair that explains the excess 1.91
+1589845095951299712 G 10.29 Gaia dust E(B-V) 0.051 col 1.191 mh 0.13 NUV-G0 8.32, minus expected -0.45 (solar metals -0.36), as bright 0.053 of 323 | M_NUV 8.81: pair with all the light 2.08 Suns, pair that explains the excess 1.91
+1293959713688877952 G 9.96 dust map E(B-V) 0.010 col 1.203 mh -0.04 NUV-G0 8.61, minus expected -0.14 (solar metals -0.16), as bright 0.157 of 313 | M_NUV 9.31: pair with all the light 1.99 Suns, pair that explains the excess 1.72
+1293959713688877952 G 9.96 Gaia dust E(B-V) 0.049 col 1.152 mh -0.04 NUV-G0 8.42, minus expected 0.10 (solar metals 0.07), as bright 0.825 of 337 | M_NUV 9.03: pair with all the light 2.04 Suns, pair that explains the excess -
+5468674518174169984 G 12.53 dust map E(B-V) 0.073 col 1.139 mh -0.00 NUV-G0 7.85, minus expected -0.39 (solar metals -0.39), as bright 0.047 of 341 | M_NUV 8.56: pair with all the light 2.12 Suns, pair that explains the excess 1.92
+5468674518174169984 G 12.53 Gaia dust E(B-V) 0.101 col 1.102 mh -0.00 NUV-G0 7.71, minus expected -0.19 (solar metals -0.19), as bright 0.107 of 290 | M_NUV 8.35: pair with all the light 2.16 Suns, pair that explains the excess 1.85
+3535717137922819072 G 8.06 dust map E(B-V) 0.064 col 1.155 mh 0.02 NUV-G0 8.63, minus expected 0.24 (solar metals 0.25), as bright 0.991 of 342 | M_NUV 9.47: pair with all the light 1.97 Suns, pair that explains the excess -
+3535717137922819072 G 8.06 Gaia dust E(B-V) 0.028 col 1.203 mh 0.02 NUV-G0 8.80, minus expected 0.02 (solar metals 0.03), as bright 0.578 of 313 | M_NUV 9.73: pair with all the light 1.94 Suns, pair that explains the excess -
+5051423534905988480 G 11.14 dust map E(B-V) 0.020 col 1.331 mh -0.13 NUV-G0 8.19, minus expected -1.37 (solar metals -1.47), as bright 0.009 of 108 | M_NUV 8.18: pair with all the light 2.19 Suns, pair that explains the excess 2.11
+5051423534905988480 G 11.14 Gaia dust E(B-V) 0.066 col 1.271 mh -0.13 NUV-G0 7.97, minus expected -1.21 (solar metals -1.31), as bright 0.011 of 185 | M_NUV 7.85: pair with all the light 2.28 Suns, pair that explains the excess 2.17
+6221337682482337408 G 13.27 dust map E(B-V) 0.082 col 1.033 mh -0.23 NUV-G0 6.80, minus expected -0.24 (solar metals -0.40), as bright 0.061 of 115 | M_NUV 7.46: pair with all the light 2.44 Suns, pair that explains the excess 2.00
+6221337682482337408 G 13.27 Gaia dust E(B-V) 0.093 col 1.018 mh -0.23 NUV-G0 6.75, minus expected -0.14 (solar metals -0.30), as bright 0.100 of 90 | M_NUV 7.37: pair with all the light 2.50 Suns, pair that explains the excess 1.93
+
+Chance that the giant plus a pair of normal stars is as faint as measured
+1806963939117958912 dust map giant alone 0.692 | pair of 1.77: 0.437, 1.90: 0.160, 2.00: 0.041, 2.10: 0.007
+1806963939117958912 Gaia dust giant alone 0.687 | pair of 1.77: 0.433, 1.90: 0.161, 2.00: 0.042, 2.10: 0.007
+1293959713688877952 dust map giant alone 0.771 | pair of 1.60: 0.681, 1.70: 0.478, 1.80: 0.138
+1293959713688877952 Gaia dust giant alone 0.243 | pair of 1.60: 0.174, 1.70: 0.091, 1.80: 0.019
+3535717137922819072 dust map giant alone 0.055 | pair of 1.40: 0.051, 1.45: 0.048, 1.60: 0.027
+3535717137922819072 Gaia dust giant alone 0.435 | pair of 1.40: 0.419, 1.45: 0.405, 1.60: 0.273
+5468674518174169984 dust map giant alone 0.918 | pair of 1.65: 0.892, 1.86: 0.611, 1.95: 0.299
+5468674518174169984 Gaia dust giant alone 0.761 | pair of 1.65: 0.715, 1.86: 0.419, 1.95: 0.196
+1589845095951299712 dust map giant alone 0.968 | pair of 1.60: 0.963, 1.86: 0.686
+1589845095951299712 Gaia dust giant alone 0.947 | pair of 1.60: 0.941, 1.86: 0.634
+3071653034054312064 dust map giant alone 0.991 | pair of 1.80: 0.991, 2.03: 0.974, 2.20: 0.643
+3071653034054312064 Gaia dust giant alone 0.986 | pair of 1.80: 0.983, 2.03: 0.937, 2.20: 0.578
+5051423534905988480 dust map giant alone 0.992 | pair of 1.70: 0.989, 1.94: 0.958
+5051423534905988480 Gaia dust giant alone 0.986 | pair of 1.70: 0.985, 1.94: 0.977
+6221337682482337408 dust map giant alone 0.787 | pair of 1.60: 0.777, 2.00: 0.441
+6221337682482337408 Gaia dust giant alone 0.686 | pair of 1.60: 0.672, 2.00: 0.362
+dwarf scatter 0.60, masses 0.80 to 1.15
+
+The dwarf 5413423616507348864
+entry limit E(B-V) 0.10, absolute NUV 12.45; expected for one dwarf of 0.80, 0.85, 0.94 Suns [13.64 12.56 10.91]; absolute G 5.10 colour 0.854 ; all light from one star 0.85 or a pair of 1.64
+GALEX, Gaia dust E(B-V) 0.10, absolute NUV 10.50; expected for one dwarf of 0.80, 0.85, 0.94 Suns [13.64 12.56 10.91]; absolute G 5.10 colour 0.854 ; all light from one star 0.97 or a pair of 1.84
+GALEX, dust map E(B-V) 0.23, absolute NUV 9.58; expected for one dwarf of 0.80, 0.85, 0.94 Suns [13.64 12.56 10.91]; absolute G 4.78 colour 0.689 ; all light from one star 1.04 or a pair of 1.96
+dwarfs of the same colour: 62 NUV-G median 6.06, 5-95% [5.58 6.54]; this star 5.40

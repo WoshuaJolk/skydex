@@ -1,0 +1,18 @@
+== bd38 3383 n 95 photocentre path 3.83 light min G range [0.749 0.755 1.    1.138]
+  harmonics 6: size 4.7 +- 1.4 min chi2/dof 16.2 gain over none 12 reversed 50
+  harmonics 10: size 3.4 +- 1.1 min chi2/dof 10.5 gain over none 9 reversed 31
+== tyc4288 n 94 photocentre path 0.97 light min G range [0.854 0.953 1.    1.005]
+  harmonics 6: size -3.1 +- 18.7 min chi2/dof 1.1 gain over none 0 reversed 0
+  harmonics 10: size -9.1 +- 8.0 min chi2/dof 10.5 gain over none 2 reversed 8
+== hd66647 n 130 photocentre path 2.36 light min G range [0.86  0.929 1.    1.022]
+  harmonics 6: size -17.7 +- 11.0 min chi2/dof 10.7 gain over none 3 reversed 10
+  harmonics 10: size 31.7 +- 12.7 min chi2/dof 6.0 gain over none 5 reversed 17
+== ato252 n 65 photocentre path 5.22 light min G range [0.807 0.83  1.    1.046]
+  harmonics 6: size -6.1 +- 0.7 min chi2/dof 2.0 gain over none 81 reversed 322
+  harmonics 10: size -6.8 +- 0.6 min chi2/dof 1.1 gain over none 138 reversed 583
+== tyc3926 n 80 photocentre path 0.35 light min G range [0.996 0.998 1.    1.003]
+  harmonics 6: size -1.7 +- 35.4 min chi2/dof 0.3 gain over none 0 reversed 0
+  harmonics 10: size 16.4 +- 11.4 min chi2/dof 0.3 gain over none 2 reversed 8
+== kic5039441 (control) n 96 photocentre path 3.61 light min G range [0.736 0.761 1.    1.005]
+  harmonics 6: size -45.5 +- 12.3 min chi2/dof 262.0 gain over none 9 reversed 21
+  harmonics 10: size -11.6 +- 5.3 min chi2/dof 78.9 gain over none 5 reversed 21

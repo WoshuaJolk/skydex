@@ -1,0 +1,5441 @@
+group,alert,rest_wavelength_nm,relative_flux
+candidate A,Gaia18dcw,610.0,1.339
+candidate A,Gaia18dcw,614.0,1.355
+candidate A,Gaia18dcw,618.0,1.394
+candidate A,Gaia18dcw,622.0,1.469
+candidate A,Gaia18dcw,626.0,1.549
+candidate A,Gaia18dcw,630.0,1.645
+candidate A,Gaia18dcw,634.0,1.761
+candidate A,Gaia18dcw,638.0,1.932
+candidate A,Gaia18dcw,642.0,2.162
+candidate A,Gaia18dcw,646.0,2.511
+candidate A,Gaia18dcw,650.0,2.825
+candidate A,Gaia18dcw,654.0,3.086
+candidate A,Gaia18dcw,658.0,3.161
+candidate A,Gaia18dcw,662.0,2.977
+candidate A,Gaia18dcw,666.0,2.708
+candidate A,Gaia18dcw,670.0,2.281
+candidate A,Gaia18dcw,674.0,1.887
+candidate A,Gaia18dcw,678.0,1.589
+candidate A,Gaia18dcw,682.0,1.309
+candidate A,Gaia18dcw,686.0,1.281
+candidate A,Gaia18dcw,690.0,1.252
+candidate A,Gaia18dcw,694.0,1.185
+candidate A,Gaia18dcw,698.0,1.111
+candidate A,Gaia18dcw,702.0,1.075
+candidate A,Gaia18dcw,706.0,1.07
+candidate A,Gaia18dcw,710.0,1.066
+candidate A,Gaia18dcw,714.0,1.069
+candidate A,Gaia18dcw,718.0,1.072
+candidate A,Gaia18dcw,722.0,1.046
+candidate A,Gaia18dcw,726.0,1.012
+candidate A,Gaia18dcw,730.0,0.995
+candidate A,Gaia18dcw,734.0,1.006
+candidate A,Gaia18dcw,738.0,1.018
+candidate A,Gaia18dcw,742.0,1.005
+candidate A,Gaia18dcw,746.0,0.99
+candidate A,Gaia18dcw,750.0,0.971
+candidate A,Gaia18dcw,754.0,0.943
+candidate A,Gaia18dcw,758.0,0.914
+candidate A,Gaia18dcw,762.0,0.892
+candidate A,Gaia18dcw,766.0,0.874
+candidate A,Gaia18dcw,770.0,0.857
+candidate A,Gaia18dcw,774.0,0.837
+candidate A,Gaia18dcw,778.0,0.818
+candidate A,Gaia18dcw,782.0,0.804
+candidate A,Gaia18dcw,786.0,0.824
+candidate A,Gaia18dcw,790.0,0.843
+candidate A,Gaia18dcw,794.0,0.851
+candidate A,Gaia18dcw,798.0,0.825
+candidate A,Gaia18dcw,802.0,0.798
+candidate A,Gaia18dcw,806.0,0.782
+candidate A,Gaia18dcw,810.0,0.782
+candidate A,Gaia18dcw,814.0,0.782
+candidate A,Gaia18dcw,818.0,0.792
+candidate A,Gaia18ahk,618.0,1.363
+candidate A,Gaia18ahk,622.0,1.377
+candidate A,Gaia18ahk,626.0,1.504
+candidate A,Gaia18ahk,630.0,1.68
+candidate A,Gaia18ahk,634.0,1.867
+candidate A,Gaia18ahk,638.0,2.092
+candidate A,Gaia18ahk,642.0,2.462
+candidate A,Gaia18ahk,646.0,2.949
+candidate A,Gaia18ahk,650.0,3.646
+candidate A,Gaia18ahk,654.0,4.108
+candidate A,Gaia18ahk,658.0,4.306
+candidate A,Gaia18ahk,662.0,4.056
+candidate A,Gaia18ahk,666.0,3.324
+candidate A,Gaia18ahk,670.0,2.665
+candidate A,Gaia18ahk,674.0,2.085
+candidate A,Gaia18ahk,678.0,1.664
+candidate A,Gaia18ahk,682.0,1.441
+candidate A,Gaia18ahk,686.0,1.325
+candidate A,Gaia18ahk,690.0,1.441
+candidate A,Gaia18ahk,694.0,1.503
+candidate A,Gaia18ahk,698.0,1.302
+candidate A,Gaia18ahk,702.0,1.101
+candidate A,Gaia18ahk,706.0,1.169
+candidate A,Gaia18ahk,710.0,1.265
+candidate A,Gaia18ahk,714.0,1.258
+candidate A,Gaia18ahk,718.0,1.183
+candidate A,Gaia18ahk,722.0,1.104
+candidate A,Gaia18ahk,726.0,1.011
+candidate A,Gaia18ahk,730.0,0.918
+candidate A,Gaia18ahk,734.0,0.953
+candidate A,Gaia18ahk,738.0,1.017
+candidate A,Gaia18ahk,742.0,1.047
+candidate A,Gaia18ahk,746.0,1.018
+candidate A,Gaia18ahk,750.0,0.989
+candidate A,Gaia18ahk,754.0,0.94
+candidate A,Gaia18ahk,758.0,0.888
+candidate A,Gaia18ahk,762.0,0.866
+candidate A,Gaia18ahk,766.0,0.911
+candidate A,Gaia18ahk,770.0,0.957
+candidate A,Gaia18ahk,774.0,0.966
+candidate A,Gaia18ahk,778.0,0.947
+candidate A,Gaia18ahk,782.0,0.929
+candidate A,Gaia18ahk,786.0,0.925
+candidate A,Gaia18ahk,790.0,0.925
+candidate A,Gaia18ahk,794.0,0.926
+candidate A,Gaia18ahk,798.0,0.935
+candidate A,Gaia18ahk,802.0,0.943
+candidate A,Gaia18ahk,806.0,0.954
+candidate A,Gaia18ahk,810.0,0.977
+candidate A,Gaia18ahk,814.0,1.0
+candidate A,Gaia18ahk,818.0,1.013
+candidate A,Gaia17bon,610.0,1.324
+candidate A,Gaia17bon,614.0,1.223
+candidate A,Gaia17bon,618.0,1.265
+candidate A,Gaia17bon,622.0,1.343
+candidate A,Gaia17bon,626.0,1.484
+candidate A,Gaia17bon,630.0,1.693
+candidate A,Gaia17bon,634.0,1.956
+candidate A,Gaia17bon,638.0,2.223
+candidate A,Gaia17bon,642.0,2.492
+candidate A,Gaia17bon,646.0,2.859
+candidate A,Gaia17bon,650.0,3.252
+candidate A,Gaia17bon,654.0,3.358
+candidate A,Gaia17bon,658.0,3.41
+candidate A,Gaia17bon,662.0,3.06
+candidate A,Gaia17bon,666.0,2.645
+candidate A,Gaia17bon,670.0,2.246
+candidate A,Gaia17bon,674.0,1.853
+candidate A,Gaia17bon,678.0,1.595
+candidate A,Gaia17bon,682.0,1.399
+candidate A,Gaia17bon,686.0,1.301
+candidate A,Gaia17bon,690.0,1.306
+candidate A,Gaia17bon,694.0,1.298
+candidate A,Gaia17bon,698.0,1.251
+candidate A,Gaia17bon,702.0,1.203
+candidate A,Gaia17bon,706.0,1.188
+candidate A,Gaia17bon,710.0,1.174
+candidate A,Gaia17bon,714.0,1.094
+candidate A,Gaia17bon,718.0,0.967
+candidate A,Gaia17bon,722.0,0.866
+candidate A,Gaia17bon,726.0,0.872
+candidate A,Gaia17bon,730.0,0.879
+candidate A,Gaia17bon,734.0,0.915
+candidate A,Gaia17bon,738.0,0.962
+candidate A,Gaia17bon,742.0,1.0
+candidate A,Gaia17bon,746.0,1.016
+candidate A,Gaia17bon,750.0,1.032
+candidate A,Gaia17bon,754.0,1.031
+candidate A,Gaia17bon,758.0,1.019
+candidate A,Gaia17bon,762.0,1.007
+candidate A,Gaia17bon,766.0,1.0
+candidate A,Gaia17bon,770.0,0.992
+candidate A,Gaia17bon,774.0,0.982
+candidate A,Gaia17bon,778.0,0.964
+candidate A,Gaia17bon,782.0,0.947
+candidate A,Gaia17bon,786.0,0.929
+candidate A,Gaia17bon,790.0,0.913
+candidate A,Gaia17bon,794.0,0.897
+candidate A,Gaia17bon,798.0,0.892
+candidate A,Gaia17bon,802.0,0.895
+candidate A,Gaia17bon,806.0,0.899
+candidate A,Gaia17bon,810.0,0.914
+candidate A,Gaia17bon,814.0,0.936
+candidate A,Gaia17bon,818.0,0.958
+candidate A,Gaia16bbb,622.0,1.573
+candidate A,Gaia16bbb,626.0,1.672
+candidate A,Gaia16bbb,630.0,1.853
+candidate A,Gaia16bbb,634.0,2.064
+candidate A,Gaia16bbb,638.0,2.332
+candidate A,Gaia16bbb,642.0,2.668
+candidate A,Gaia16bbb,646.0,3.049
+candidate A,Gaia16bbb,650.0,3.54
+candidate A,Gaia16bbb,654.0,4.069
+candidate A,Gaia16bbb,658.0,4.042
+candidate A,Gaia16bbb,662.0,3.917
+candidate A,Gaia16bbb,666.0,3.29
+candidate A,Gaia16bbb,670.0,2.578
+candidate A,Gaia16bbb,674.0,2.093
+candidate A,Gaia16bbb,678.0,1.648
+candidate A,Gaia16bbb,682.0,1.447
+candidate A,Gaia16bbb,686.0,1.305
+candidate A,Gaia16bbb,690.0,1.24
+candidate A,Gaia16bbb,694.0,1.215
+candidate A,Gaia16bbb,698.0,1.166
+candidate A,Gaia16bbb,702.0,1.093
+candidate A,Gaia16bbb,706.0,1.043
+candidate A,Gaia16bbb,710.0,1.067
+candidate A,Gaia16bbb,714.0,1.091
+candidate A,Gaia16bbb,718.0,1.095
+candidate A,Gaia16bbb,722.0,1.098
+candidate A,Gaia16bbb,726.0,1.081
+candidate A,Gaia16bbb,730.0,1.049
+candidate A,Gaia16bbb,734.0,1.019
+candidate A,Gaia16bbb,738.0,1.006
+candidate A,Gaia16bbb,742.0,0.994
+candidate A,Gaia16bbb,746.0,0.969
+candidate A,Gaia16bbb,750.0,0.938
+candidate A,Gaia16bbb,754.0,0.908
+candidate A,Gaia16bbb,758.0,0.889
+candidate A,Gaia16bbb,762.0,0.87
+candidate A,Gaia16bbb,766.0,0.876
+candidate A,Gaia16bbb,770.0,0.901
+candidate A,Gaia16bbb,774.0,0.925
+candidate A,Gaia16bbb,778.0,0.911
+candidate A,Gaia16bbb,782.0,0.891
+candidate A,Gaia16bbb,786.0,0.871
+candidate A,Gaia16bbb,790.0,0.873
+candidate A,Gaia16bbb,794.0,0.876
+candidate A,Gaia16bbb,798.0,0.871
+candidate A,Gaia16bbb,802.0,0.854
+candidate A,Gaia16bbb,806.0,0.836
+candidate A,Gaia16bbb,810.0,0.834
+candidate A,Gaia16bbb,814.0,0.852
+candidate A,Gaia16bbb,818.0,0.87
+candidate A,Gaia18aix,626.0,1.532
+candidate A,Gaia18aix,630.0,1.621
+candidate A,Gaia18aix,634.0,1.524
+candidate A,Gaia18aix,638.0,1.589
+candidate A,Gaia18aix,642.0,1.863
+candidate A,Gaia18aix,646.0,2.226
+candidate A,Gaia18aix,650.0,2.63
+candidate A,Gaia18aix,654.0,2.604
+candidate A,Gaia18aix,658.0,2.482
+candidate A,Gaia18aix,662.0,2.214
+candidate A,Gaia18aix,666.0,1.933
+candidate A,Gaia18aix,670.0,1.695
+candidate A,Gaia18aix,674.0,1.462
+candidate A,Gaia18aix,678.0,1.212
+candidate A,Gaia18aix,682.0,0.959
+candidate A,Gaia18aix,686.0,0.805
+candidate A,Gaia18aix,690.0,0.67
+candidate A,Gaia18aix,694.0,0.662
+candidate A,Gaia18aix,698.0,0.714
+candidate A,Gaia18aix,702.0,0.758
+candidate A,Gaia18aix,706.0,0.794
+candidate A,Gaia18aix,710.0,0.844
+candidate A,Gaia18aix,714.0,0.94
+candidate A,Gaia18aix,718.0,1.036
+candidate A,Gaia18aix,722.0,1.008
+candidate A,Gaia18aix,726.0,0.967
+candidate A,Gaia18aix,730.0,0.996
+candidate A,Gaia18aix,734.0,1.087
+candidate A,Gaia18aix,738.0,1.179
+candidate A,Gaia18aix,742.0,1.292
+candidate A,Gaia18aix,746.0,1.404
+candidate A,Gaia18aix,750.0,1.388
+candidate A,Gaia18aix,754.0,1.281
+candidate A,Gaia18aix,758.0,1.175
+candidate A,Gaia18aix,762.0,1.087
+candidate A,Gaia18aix,766.0,0.999
+candidate A,Gaia18aix,770.0,0.964
+candidate A,Gaia18aix,774.0,0.985
+candidate A,Gaia18aix,778.0,1.005
+candidate A,Gaia18aix,782.0,1.001
+candidate A,Gaia18aix,786.0,0.987
+candidate A,Gaia18aix,790.0,0.973
+candidate A,Gaia18aix,794.0,0.902
+candidate A,Gaia18aix,798.0,0.826
+candidate A,Gaia18aix,802.0,0.767
+candidate A,Gaia18aix,806.0,0.78
+candidate A,Gaia18aix,810.0,0.793
+candidate A,Gaia18aix,814.0,0.832
+candidate A,Gaia18aix,818.0,0.937
+candidate A,Gaia17ame,618.0,1.193
+candidate A,Gaia17ame,622.0,1.376
+candidate A,Gaia17ame,626.0,1.524
+candidate A,Gaia17ame,630.0,1.619
+candidate A,Gaia17ame,634.0,1.764
+candidate A,Gaia17ame,638.0,1.938
+candidate A,Gaia17ame,642.0,2.347
+candidate A,Gaia17ame,646.0,2.79
+candidate A,Gaia17ame,650.0,3.369
+candidate A,Gaia17ame,654.0,3.843
+candidate A,Gaia17ame,658.0,3.775
+candidate A,Gaia17ame,662.0,3.62
+candidate A,Gaia17ame,666.0,3.038
+candidate A,Gaia17ame,670.0,2.475
+candidate A,Gaia17ame,674.0,2.0
+candidate A,Gaia17ame,678.0,1.563
+candidate A,Gaia17ame,682.0,1.393
+candidate A,Gaia17ame,686.0,1.222
+candidate A,Gaia17ame,690.0,1.139
+candidate A,Gaia17ame,694.0,1.056
+candidate A,Gaia17ame,698.0,1.042
+candidate A,Gaia17ame,702.0,1.042
+candidate A,Gaia17ame,706.0,1.047
+candidate A,Gaia17ame,710.0,1.057
+candidate A,Gaia17ame,714.0,1.074
+candidate A,Gaia17ame,718.0,1.108
+candidate A,Gaia17ame,722.0,1.142
+candidate A,Gaia17ame,726.0,1.111
+candidate A,Gaia17ame,730.0,1.072
+candidate A,Gaia17ame,734.0,1.04
+candidate A,Gaia17ame,738.0,1.013
+candidate A,Gaia17ame,742.0,0.987
+candidate A,Gaia17ame,746.0,0.979
+candidate A,Gaia17ame,750.0,0.97
+candidate A,Gaia17ame,754.0,0.963
+candidate A,Gaia17ame,758.0,0.956
+candidate A,Gaia17ame,762.0,0.949
+candidate A,Gaia17ame,766.0,0.945
+candidate A,Gaia17ame,770.0,0.941
+candidate A,Gaia17ame,774.0,0.94
+candidate A,Gaia17ame,778.0,0.951
+candidate A,Gaia17ame,782.0,0.963
+candidate A,Gaia17ame,786.0,0.965
+candidate A,Gaia17ame,790.0,0.953
+candidate A,Gaia17ame,794.0,0.941
+candidate A,Gaia17ame,798.0,0.916
+candidate A,Gaia17ame,802.0,0.886
+candidate A,Gaia17ame,806.0,0.856
+candidate A,Gaia17ame,810.0,0.868
+candidate A,Gaia17ame,814.0,0.889
+candidate A,Gaia17ame,818.0,0.909
+candidate A,Gaia17dgg,610.0,1.455
+candidate A,Gaia17dgg,614.0,1.622
+candidate A,Gaia17dgg,618.0,1.459
+candidate A,Gaia17dgg,622.0,1.18
+candidate A,Gaia17dgg,626.0,1.221
+candidate A,Gaia17dgg,630.0,1.303
+candidate A,Gaia17dgg,634.0,1.52
+candidate A,Gaia17dgg,638.0,1.827
+candidate A,Gaia17dgg,642.0,2.278
+candidate A,Gaia17dgg,646.0,2.843
+candidate A,Gaia17dgg,650.0,3.55
+candidate A,Gaia17dgg,654.0,4.039
+candidate A,Gaia17dgg,658.0,4.305
+candidate A,Gaia17dgg,662.0,3.977
+candidate A,Gaia17dgg,666.0,3.074
+candidate A,Gaia17dgg,670.0,2.302
+candidate A,Gaia17dgg,674.0,1.706
+candidate A,Gaia17dgg,678.0,1.279
+candidate A,Gaia17dgg,682.0,1.195
+candidate A,Gaia17dgg,686.0,1.117
+candidate A,Gaia17dgg,690.0,1.08
+candidate A,Gaia17dgg,694.0,1.043
+candidate A,Gaia17dgg,698.0,1.027
+candidate A,Gaia17dgg,702.0,1.013
+candidate A,Gaia17dgg,706.0,1.008
+candidate A,Gaia17dgg,710.0,1.009
+candidate A,Gaia17dgg,714.0,1.014
+candidate A,Gaia17dgg,718.0,1.033
+candidate A,Gaia17dgg,722.0,1.053
+candidate A,Gaia17dgg,726.0,0.973
+candidate A,Gaia17dgg,730.0,0.87
+candidate A,Gaia17dgg,734.0,0.833
+candidate A,Gaia17dgg,738.0,0.913
+candidate A,Gaia17dgg,742.0,0.993
+candidate A,Gaia17dgg,746.0,1.031
+candidate A,Gaia17dgg,750.0,1.064
+candidate A,Gaia17dgg,754.0,1.075
+candidate A,Gaia17dgg,758.0,1.007
+candidate A,Gaia17dgg,762.0,0.939
+candidate A,Gaia17dgg,766.0,0.888
+candidate A,Gaia17dgg,770.0,0.854
+candidate A,Gaia17dgg,774.0,0.821
+candidate A,Gaia17dgg,778.0,0.86
+candidate A,Gaia17dgg,782.0,0.912
+candidate A,Gaia17dgg,786.0,0.964
+candidate A,Gaia17dgg,790.0,1.03
+candidate A,Gaia17dgg,794.0,1.096
+candidate A,Gaia17dgg,798.0,1.13
+candidate A,Gaia17dgg,802.0,1.015
+candidate A,Gaia17dgg,806.0,0.899
+candidate A,Gaia17dgg,810.0,0.815
+candidate A,Gaia17dgg,814.0,0.832
+candidate A,Gaia17dgg,818.0,0.848
+candidate A,Gaia19ahi,618.0,1.533
+candidate A,Gaia19ahi,622.0,1.524
+candidate A,Gaia19ahi,626.0,1.562
+candidate A,Gaia19ahi,630.0,1.673
+candidate A,Gaia19ahi,634.0,1.826
+candidate A,Gaia19ahi,638.0,2.002
+candidate A,Gaia19ahi,642.0,2.581
+candidate A,Gaia19ahi,646.0,3.204
+candidate A,Gaia19ahi,650.0,3.803
+candidate A,Gaia19ahi,654.0,4.301
+candidate A,Gaia19ahi,658.0,4.271
+candidate A,Gaia19ahi,662.0,4.121
+candidate A,Gaia19ahi,666.0,3.38
+candidate A,Gaia19ahi,670.0,2.679
+candidate A,Gaia19ahi,674.0,2.179
+candidate A,Gaia19ahi,678.0,1.717
+candidate A,Gaia19ahi,682.0,1.516
+candidate A,Gaia19ahi,686.0,1.315
+candidate A,Gaia19ahi,690.0,1.265
+candidate A,Gaia19ahi,694.0,1.217
+candidate A,Gaia19ahi,698.0,1.224
+candidate A,Gaia19ahi,702.0,1.241
+candidate A,Gaia19ahi,706.0,1.204
+candidate A,Gaia19ahi,710.0,1.125
+candidate A,Gaia19ahi,714.0,1.083
+candidate A,Gaia19ahi,718.0,1.136
+candidate A,Gaia19ahi,722.0,1.189
+candidate A,Gaia19ahi,726.0,1.161
+candidate A,Gaia19ahi,730.0,1.124
+candidate A,Gaia19ahi,734.0,1.058
+candidate A,Gaia19ahi,738.0,0.958
+candidate A,Gaia19ahi,742.0,0.86
+candidate A,Gaia19ahi,746.0,0.895
+candidate A,Gaia19ahi,750.0,0.93
+candidate A,Gaia19ahi,754.0,0.961
+candidate A,Gaia19ahi,758.0,0.987
+candidate A,Gaia19ahi,762.0,1.013
+candidate A,Gaia19ahi,766.0,0.953
+candidate A,Gaia19ahi,770.0,0.888
+candidate A,Gaia19ahi,774.0,0.83
+candidate A,Gaia19ahi,778.0,0.801
+candidate A,Gaia19ahi,782.0,0.772
+candidate A,Gaia19ahi,786.0,0.761
+candidate A,Gaia19ahi,790.0,0.773
+candidate A,Gaia19ahi,794.0,0.786
+candidate A,Gaia19ahi,798.0,0.799
+candidate A,Gaia19ahi,802.0,0.813
+candidate A,Gaia19ahi,806.0,0.827
+candidate A,Gaia19ahi,810.0,0.839
+candidate A,Gaia19ahi,814.0,0.85
+candidate A,Gaia19ahi,818.0,0.862
+candidate A,Gaia16bbo,638.0,1.743
+candidate A,Gaia16bbo,642.0,2.009
+candidate A,Gaia16bbo,646.0,2.483
+candidate A,Gaia16bbo,650.0,2.996
+candidate A,Gaia16bbo,654.0,3.265
+candidate A,Gaia16bbo,658.0,3.4
+candidate A,Gaia16bbo,662.0,3.075
+candidate A,Gaia16bbo,666.0,2.668
+candidate A,Gaia16bbo,670.0,2.085
+candidate A,Gaia16bbo,674.0,1.624
+candidate A,Gaia16bbo,678.0,1.363
+candidate A,Gaia16bbo,682.0,1.195
+candidate A,Gaia16bbo,686.0,1.216
+candidate A,Gaia16bbo,690.0,1.197
+candidate A,Gaia16bbo,694.0,1.063
+candidate A,Gaia16bbo,698.0,0.956
+candidate A,Gaia16bbo,702.0,0.987
+candidate A,Gaia16bbo,706.0,1.018
+candidate A,Gaia16bbo,710.0,1.012
+candidate A,Gaia16bbo,714.0,1.005
+candidate A,Gaia16bbo,718.0,0.952
+candidate A,Gaia16bbo,722.0,0.883
+candidate A,Gaia16bbo,726.0,0.864
+candidate A,Gaia16bbo,730.0,0.915
+candidate A,Gaia16bbo,734.0,0.966
+candidate A,Gaia16bbo,738.0,1.016
+candidate A,Gaia16bbo,742.0,1.066
+candidate A,Gaia16bbo,746.0,1.067
+candidate A,Gaia16bbo,750.0,1.037
+candidate A,Gaia16bbo,754.0,1.005
+candidate A,Gaia16bbo,758.0,0.958
+candidate A,Gaia16bbo,762.0,0.91
+candidate A,Gaia16bbo,766.0,0.92
+candidate A,Gaia16bbo,770.0,0.972
+candidate A,Gaia16bbo,774.0,1.025
+candidate A,Gaia16bbo,778.0,1.01
+candidate A,Gaia16bbo,782.0,0.995
+candidate A,Gaia16bbo,786.0,1.067
+candidate A,Gaia16bbo,790.0,1.292
+candidate A,Gaia16bbo,794.0,1.516
+candidate A,Gaia16bbo,798.0,1.544
+candidate A,Gaia16bbo,802.0,1.408
+candidate A,Gaia16bbo,806.0,1.273
+candidate A,Gaia16bbo,810.0,1.274
+candidate A,Gaia16bbo,814.0,1.339
+candidate A,Gaia16bbo,818.0,1.405
+candidate A,Gaia18afr,610.0,1.588
+candidate A,Gaia18afr,614.0,1.676
+candidate A,Gaia18afr,618.0,1.682
+candidate A,Gaia18afr,622.0,1.601
+candidate A,Gaia18afr,626.0,1.689
+candidate A,Gaia18afr,630.0,1.85
+candidate A,Gaia18afr,634.0,1.968
+candidate A,Gaia18afr,638.0,2.079
+candidate A,Gaia18afr,642.0,2.636
+candidate A,Gaia18afr,646.0,3.209
+candidate A,Gaia18afr,650.0,3.404
+candidate A,Gaia18afr,654.0,3.59
+candidate A,Gaia18afr,658.0,3.619
+candidate A,Gaia18afr,662.0,3.647
+candidate A,Gaia18afr,666.0,2.967
+candidate A,Gaia18afr,670.0,2.278
+candidate A,Gaia18afr,674.0,1.807
+candidate A,Gaia18afr,678.0,1.357
+candidate A,Gaia18afr,682.0,1.055
+candidate A,Gaia18afr,686.0,0.809
+candidate A,Gaia18afr,690.0,0.733
+candidate A,Gaia18afr,694.0,0.823
+candidate A,Gaia18afr,698.0,0.913
+candidate A,Gaia18afr,702.0,1.006
+candidate A,Gaia18afr,706.0,1.099
+candidate A,Gaia18afr,710.0,1.056
+candidate A,Gaia18afr,714.0,0.994
+candidate A,Gaia18afr,718.0,1.028
+candidate A,Gaia18afr,722.0,1.163
+candidate A,Gaia18afr,726.0,1.285
+candidate A,Gaia18afr,730.0,1.242
+candidate A,Gaia18afr,734.0,1.199
+candidate A,Gaia18afr,738.0,1.213
+candidate A,Gaia18afr,742.0,1.265
+candidate A,Gaia18afr,746.0,1.316
+candidate A,Gaia18afr,750.0,1.092
+candidate A,Gaia18afr,754.0,0.858
+candidate A,Gaia18afr,758.0,0.716
+candidate A,Gaia18afr,762.0,0.809
+candidate A,Gaia18afr,766.0,0.901
+candidate A,Gaia18afr,770.0,0.898
+candidate A,Gaia18afr,774.0,0.848
+candidate A,Gaia18afr,778.0,0.797
+candidate A,Gaia18afr,782.0,0.671
+candidate A,Gaia18afr,786.0,0.536
+candidate A,Gaia18afr,790.0,0.408
+candidate A,Gaia18afr,794.0,0.477
+candidate A,Gaia18afr,798.0,0.546
+candidate A,Gaia18afr,802.0,0.607
+candidate A,Gaia18afr,806.0,0.613
+candidate A,Gaia18afr,810.0,0.619
+candidate A,Gaia18afr,814.0,0.606
+candidate A,Gaia18afr,818.0,0.496
+candidate A,Gaia16apx,622.0,1.663
+candidate A,Gaia16apx,626.0,1.721
+candidate A,Gaia16apx,630.0,1.832
+candidate A,Gaia16apx,634.0,2.062
+candidate A,Gaia16apx,638.0,2.521
+candidate A,Gaia16apx,642.0,3.12
+candidate A,Gaia16apx,646.0,3.814
+candidate A,Gaia16apx,650.0,4.527
+candidate A,Gaia16apx,654.0,5.246
+candidate A,Gaia16apx,658.0,5.12
+candidate A,Gaia16apx,662.0,4.844
+candidate A,Gaia16apx,666.0,4.042
+candidate A,Gaia16apx,670.0,3.151
+candidate A,Gaia16apx,674.0,2.479
+candidate A,Gaia16apx,678.0,1.847
+candidate A,Gaia16apx,682.0,1.55
+candidate A,Gaia16apx,686.0,1.335
+candidate A,Gaia16apx,690.0,1.279
+candidate A,Gaia16apx,694.0,1.303
+candidate A,Gaia16apx,698.0,1.273
+candidate A,Gaia16apx,702.0,1.189
+candidate A,Gaia16apx,706.0,1.121
+candidate A,Gaia16apx,710.0,1.104
+candidate A,Gaia16apx,714.0,1.086
+candidate A,Gaia16apx,718.0,1.082
+candidate A,Gaia16apx,722.0,1.079
+candidate A,Gaia16apx,726.0,1.057
+candidate A,Gaia16apx,730.0,1.019
+candidate A,Gaia16apx,734.0,0.988
+candidate A,Gaia16apx,738.0,1.008
+candidate A,Gaia16apx,742.0,1.028
+candidate A,Gaia16apx,746.0,0.992
+candidate A,Gaia16apx,750.0,0.924
+candidate A,Gaia16apx,754.0,0.861
+candidate A,Gaia16apx,758.0,0.823
+candidate A,Gaia16apx,762.0,0.785
+candidate A,Gaia16apx,766.0,0.793
+candidate A,Gaia16apx,770.0,0.834
+candidate A,Gaia16apx,774.0,0.875
+candidate A,Gaia16apx,778.0,0.88
+candidate A,Gaia16apx,782.0,0.879
+candidate A,Gaia16apx,786.0,0.879
+candidate A,Gaia16apx,790.0,0.9
+candidate A,Gaia16apx,794.0,0.921
+candidate A,Gaia16apx,798.0,0.936
+candidate A,Gaia16apx,802.0,0.939
+candidate A,Gaia16apx,806.0,0.942
+candidate A,Gaia16apx,810.0,0.945
+candidate A,Gaia16apx,814.0,0.948
+candidate A,Gaia16apx,818.0,0.951
+candidate A,Gaia17cec,610.0,1.147
+candidate A,Gaia17cec,614.0,1.258
+candidate A,Gaia17cec,618.0,1.264
+candidate A,Gaia17cec,622.0,1.199
+candidate A,Gaia17cec,626.0,1.256
+candidate A,Gaia17cec,630.0,1.33
+candidate A,Gaia17cec,634.0,1.378
+candidate A,Gaia17cec,638.0,1.465
+candidate A,Gaia17cec,642.0,1.634
+candidate A,Gaia17cec,646.0,1.734
+candidate A,Gaia17cec,650.0,1.753
+candidate A,Gaia17cec,654.0,1.803
+candidate A,Gaia17cec,658.0,1.887
+candidate A,Gaia17cec,662.0,1.819
+candidate A,Gaia17cec,666.0,1.608
+candidate A,Gaia17cec,670.0,1.425
+candidate A,Gaia17cec,674.0,1.27
+candidate A,Gaia17cec,678.0,1.112
+candidate A,Gaia17cec,682.0,0.949
+candidate A,Gaia17cec,686.0,0.851
+candidate A,Gaia17cec,690.0,0.924
+candidate A,Gaia17cec,694.0,0.994
+candidate A,Gaia17cec,698.0,0.969
+candidate A,Gaia17cec,702.0,0.944
+candidate A,Gaia17cec,706.0,0.918
+candidate A,Gaia17cec,710.0,0.893
+candidate A,Gaia17cec,714.0,0.913
+candidate A,Gaia17cec,718.0,0.99
+candidate A,Gaia17cec,722.0,1.063
+candidate A,Gaia17cec,726.0,1.034
+candidate A,Gaia17cec,730.0,1.006
+candidate A,Gaia17cec,734.0,1.009
+candidate A,Gaia17cec,738.0,1.031
+candidate A,Gaia17cec,742.0,1.05
+candidate A,Gaia17cec,746.0,1.042
+candidate A,Gaia17cec,750.0,1.033
+candidate A,Gaia17cec,754.0,1.045
+candidate A,Gaia17cec,758.0,1.071
+candidate A,Gaia17cec,762.0,1.096
+candidate A,Gaia17cec,766.0,1.019
+candidate A,Gaia17cec,770.0,0.933
+candidate A,Gaia17cec,774.0,0.859
+candidate A,Gaia17cec,778.0,0.847
+candidate A,Gaia17cec,782.0,0.834
+candidate A,Gaia17cec,786.0,0.833
+candidate A,Gaia17cec,790.0,0.845
+candidate A,Gaia17cec,794.0,0.856
+candidate A,Gaia17cec,798.0,0.878
+candidate A,Gaia17cec,802.0,0.906
+candidate A,Gaia17cec,806.0,0.935
+candidate A,Gaia17cec,810.0,0.923
+candidate A,Gaia17cec,814.0,0.899
+candidate A,Gaia17cec,818.0,0.875
+candidate A,Gaia17cmr,618.0,1.467
+candidate A,Gaia17cmr,622.0,1.486
+candidate A,Gaia17cmr,626.0,1.542
+candidate A,Gaia17cmr,630.0,1.601
+candidate A,Gaia17cmr,634.0,1.661
+candidate A,Gaia17cmr,638.0,1.803
+candidate A,Gaia17cmr,642.0,1.967
+candidate A,Gaia17cmr,646.0,2.348
+candidate A,Gaia17cmr,650.0,2.717
+candidate A,Gaia17cmr,654.0,2.769
+candidate A,Gaia17cmr,658.0,2.779
+candidate A,Gaia17cmr,662.0,2.369
+candidate A,Gaia17cmr,666.0,1.978
+candidate A,Gaia17cmr,670.0,1.753
+candidate A,Gaia17cmr,674.0,1.54
+candidate A,Gaia17cmr,678.0,1.488
+candidate A,Gaia17cmr,682.0,1.437
+candidate A,Gaia17cmr,686.0,1.312
+candidate A,Gaia17cmr,690.0,1.183
+candidate A,Gaia17cmr,694.0,1.179
+candidate A,Gaia17cmr,698.0,1.206
+candidate A,Gaia17cmr,702.0,1.168
+candidate A,Gaia17cmr,706.0,1.077
+candidate A,Gaia17cmr,710.0,1.0
+candidate A,Gaia17cmr,714.0,0.963
+candidate A,Gaia17cmr,718.0,0.926
+candidate A,Gaia17cmr,722.0,0.99
+candidate A,Gaia17cmr,726.0,1.064
+candidate A,Gaia17cmr,730.0,1.065
+candidate A,Gaia17cmr,734.0,0.993
+candidate A,Gaia17cmr,738.0,0.923
+candidate A,Gaia17cmr,742.0,0.943
+candidate A,Gaia17cmr,746.0,0.962
+candidate A,Gaia17cmr,750.0,0.964
+candidate A,Gaia17cmr,754.0,0.95
+candidate A,Gaia17cmr,758.0,0.938
+candidate A,Gaia17cmr,762.0,1.008
+candidate A,Gaia17cmr,766.0,1.079
+candidate A,Gaia17cmr,770.0,1.117
+candidate A,Gaia17cmr,774.0,1.073
+candidate A,Gaia17cmr,778.0,1.029
+candidate A,Gaia17cmr,782.0,1.0
+candidate A,Gaia17cmr,786.0,0.983
+candidate A,Gaia17cmr,790.0,0.967
+candidate A,Gaia17cmr,794.0,0.957
+candidate A,Gaia17cmr,798.0,0.948
+candidate A,Gaia17cmr,802.0,0.94
+candidate A,Gaia17cmr,806.0,0.944
+candidate A,Gaia17cmr,810.0,0.949
+candidate A,Gaia17cmr,814.0,0.955
+candidate A,Gaia17cmr,818.0,0.991
+candidate A,Gaia16biw,610.0,2.183
+candidate A,Gaia16biw,614.0,1.957
+candidate A,Gaia16biw,618.0,2.29
+candidate A,Gaia16biw,622.0,2.665
+candidate A,Gaia16biw,626.0,3.081
+candidate A,Gaia16biw,630.0,3.35
+candidate A,Gaia16biw,634.0,3.447
+candidate A,Gaia16biw,638.0,3.557
+candidate A,Gaia16biw,642.0,3.674
+candidate A,Gaia16biw,646.0,5.454
+candidate A,Gaia16biw,650.0,8.001
+candidate A,Gaia16biw,654.0,8.764
+candidate A,Gaia16biw,658.0,8.89
+candidate A,Gaia16biw,662.0,7.314
+candidate A,Gaia16biw,666.0,5.178
+candidate A,Gaia16biw,670.0,3.857
+candidate A,Gaia16biw,674.0,2.928
+candidate A,Gaia16biw,678.0,2.663
+candidate A,Gaia16biw,682.0,2.875
+candidate A,Gaia16biw,686.0,2.708
+candidate A,Gaia16biw,690.0,1.916
+candidate A,Gaia16biw,694.0,1.218
+candidate A,Gaia16biw,698.0,1.105
+candidate A,Gaia16biw,702.0,0.991
+candidate A,Gaia16biw,706.0,0.897
+candidate A,Gaia16biw,710.0,0.808
+candidate A,Gaia16biw,714.0,0.86
+candidate A,Gaia16biw,718.0,1.071
+candidate A,Gaia16biw,722.0,1.263
+candidate A,Gaia16biw,726.0,1.207
+candidate A,Gaia16biw,730.0,1.151
+candidate A,Gaia16biw,734.0,1.009
+candidate A,Gaia16biw,738.0,0.818
+candidate A,Gaia16biw,742.0,0.647
+candidate A,Gaia16biw,746.0,0.594
+candidate A,Gaia16biw,750.0,0.54
+candidate A,Gaia16biw,754.0,0.575
+candidate A,Gaia16biw,758.0,0.703
+candidate A,Gaia16biw,762.0,0.831
+candidate A,Gaia16biw,766.0,0.963
+candidate A,Gaia16biw,770.0,1.095
+candidate A,Gaia16biw,774.0,1.208
+candidate A,Gaia16biw,778.0,1.205
+candidate A,Gaia16biw,782.0,1.203
+candidate A,Gaia16biw,786.0,1.257
+candidate A,Gaia16biw,790.0,1.421
+candidate A,Gaia16biw,794.0,1.585
+candidate A,Gaia16biw,798.0,1.765
+candidate A,Gaia16biw,802.0,1.962
+candidate A,Gaia16biw,806.0,2.158
+candidate A,Gaia16biw,810.0,2.184
+candidate A,Gaia16biw,814.0,2.065
+candidate A,Gaia16biw,818.0,1.945
+candidate A,Gaia17cam,626.0,1.85
+candidate A,Gaia17cam,630.0,1.83
+candidate A,Gaia17cam,634.0,1.881
+candidate A,Gaia17cam,638.0,1.952
+candidate A,Gaia17cam,642.0,2.125
+candidate A,Gaia17cam,646.0,2.34
+candidate A,Gaia17cam,650.0,2.67
+candidate A,Gaia17cam,654.0,2.864
+candidate A,Gaia17cam,658.0,2.85
+candidate A,Gaia17cam,662.0,2.561
+candidate A,Gaia17cam,666.0,1.981
+candidate A,Gaia17cam,670.0,1.551
+candidate A,Gaia17cam,674.0,1.288
+candidate A,Gaia17cam,678.0,1.123
+candidate A,Gaia17cam,682.0,1.079
+candidate A,Gaia17cam,686.0,1.04
+candidate A,Gaia17cam,690.0,1.011
+candidate A,Gaia17cam,694.0,0.983
+candidate A,Gaia17cam,698.0,0.96
+candidate A,Gaia17cam,702.0,0.939
+candidate A,Gaia17cam,706.0,0.969
+candidate A,Gaia17cam,710.0,0.998
+candidate A,Gaia17cam,714.0,1.018
+candidate A,Gaia17cam,718.0,1.035
+candidate A,Gaia17cam,722.0,1.054
+candidate A,Gaia17cam,726.0,1.076
+candidate A,Gaia17cam,730.0,1.096
+candidate A,Gaia17cam,734.0,1.081
+candidate A,Gaia17cam,738.0,1.065
+candidate A,Gaia17cam,742.0,1.044
+candidate A,Gaia17cam,746.0,1.021
+candidate A,Gaia17cam,750.0,1.001
+candidate A,Gaia17cam,754.0,1.011
+candidate A,Gaia17cam,758.0,1.022
+candidate A,Gaia17cam,762.0,0.999
+candidate A,Gaia17cam,766.0,0.952
+candidate A,Gaia17cam,770.0,0.905
+candidate A,Gaia17cam,774.0,0.889
+candidate A,Gaia17cam,778.0,0.873
+candidate A,Gaia17cam,782.0,0.862
+candidate A,Gaia17cam,786.0,0.866
+candidate A,Gaia17cam,790.0,0.871
+candidate A,Gaia17cam,794.0,0.86
+candidate A,Gaia17cam,798.0,0.826
+candidate A,Gaia17cam,802.0,0.792
+candidate A,Gaia17cam,806.0,0.791
+candidate A,Gaia17cam,810.0,0.806
+candidate A,Gaia17cam,814.0,0.822
+candidate A,Gaia17cam,818.0,0.861
+candidate A,Gaia17ajt,614.0,1.195
+candidate A,Gaia17ajt,618.0,1.328
+candidate A,Gaia17ajt,622.0,1.428
+candidate A,Gaia17ajt,626.0,1.503
+candidate A,Gaia17ajt,630.0,2.019
+candidate A,Gaia17ajt,634.0,2.612
+candidate A,Gaia17ajt,638.0,3.11
+candidate A,Gaia17ajt,642.0,3.838
+candidate A,Gaia17ajt,646.0,5.197
+candidate A,Gaia17ajt,650.0,6.2
+candidate A,Gaia17ajt,654.0,6.645
+candidate A,Gaia17ajt,658.0,6.707
+candidate A,Gaia17ajt,662.0,6.229
+candidate A,Gaia17ajt,666.0,5.347
+candidate A,Gaia17ajt,670.0,3.925
+candidate A,Gaia17ajt,674.0,2.746
+candidate A,Gaia17ajt,678.0,1.929
+candidate A,Gaia17ajt,682.0,1.276
+candidate A,Gaia17ajt,686.0,1.036
+candidate A,Gaia17ajt,690.0,0.854
+candidate A,Gaia17ajt,694.0,1.009
+candidate A,Gaia17ajt,698.0,1.165
+candidate A,Gaia17ajt,702.0,1.02
+candidate A,Gaia17ajt,706.0,0.84
+candidate A,Gaia17ajt,710.0,0.782
+candidate A,Gaia17ajt,714.0,0.799
+candidate A,Gaia17ajt,718.0,0.835
+candidate A,Gaia17ajt,722.0,0.921
+candidate A,Gaia17ajt,726.0,1.008
+candidate A,Gaia17ajt,730.0,1.055
+candidate A,Gaia17ajt,734.0,1.095
+candidate A,Gaia17ajt,738.0,1.083
+candidate A,Gaia17ajt,742.0,0.992
+candidate A,Gaia17ajt,746.0,0.902
+candidate A,Gaia17ajt,750.0,1.037
+candidate A,Gaia17ajt,754.0,1.193
+candidate A,Gaia17ajt,758.0,1.219
+candidate A,Gaia17ajt,762.0,1.032
+candidate A,Gaia17ajt,766.0,0.846
+candidate A,Gaia17ajt,770.0,0.843
+candidate A,Gaia17ajt,774.0,0.932
+candidate A,Gaia17ajt,778.0,1.022
+candidate A,Gaia17ajt,782.0,0.963
+candidate A,Gaia17ajt,786.0,0.888
+candidate A,Gaia17ajt,790.0,0.849
+candidate A,Gaia17ajt,794.0,0.943
+candidate A,Gaia17ajt,798.0,1.038
+candidate A,Gaia17ajt,802.0,1.04
+candidate A,Gaia17ajt,806.0,0.871
+candidate A,Gaia17ajt,810.0,0.701
+candidate A,Gaia17ajt,814.0,0.582
+candidate A,Gaia17ajt,818.0,0.531
+candidate A,Gaia18bbv,610.0,1.689
+candidate A,Gaia18bbv,614.0,1.682
+candidate A,Gaia18bbv,618.0,1.582
+candidate A,Gaia18bbv,622.0,1.361
+candidate A,Gaia18bbv,626.0,1.344
+candidate A,Gaia18bbv,630.0,1.575
+candidate A,Gaia18bbv,634.0,1.599
+candidate A,Gaia18bbv,638.0,1.51
+candidate A,Gaia18bbv,642.0,2.169
+candidate A,Gaia18bbv,646.0,3.021
+candidate A,Gaia18bbv,650.0,3.85
+candidate A,Gaia18bbv,654.0,4.675
+candidate A,Gaia18bbv,658.0,4.654
+candidate A,Gaia18bbv,662.0,4.532
+candidate A,Gaia18bbv,666.0,3.522
+candidate A,Gaia18bbv,670.0,2.41
+candidate A,Gaia18bbv,674.0,1.741
+candidate A,Gaia18bbv,678.0,1.176
+candidate A,Gaia18bbv,682.0,1.168
+candidate A,Gaia18bbv,686.0,1.394
+candidate A,Gaia18bbv,690.0,1.391
+candidate A,Gaia18bbv,694.0,1.149
+candidate A,Gaia18bbv,698.0,0.955
+candidate A,Gaia18bbv,702.0,0.916
+candidate A,Gaia18bbv,706.0,0.876
+candidate A,Gaia18bbv,710.0,0.956
+candidate A,Gaia18bbv,714.0,1.045
+candidate A,Gaia18bbv,718.0,1.186
+candidate A,Gaia18bbv,722.0,1.369
+candidate A,Gaia18bbv,726.0,1.491
+candidate A,Gaia18bbv,730.0,1.215
+candidate A,Gaia18bbv,734.0,0.939
+candidate A,Gaia18bbv,738.0,0.945
+candidate A,Gaia18bbv,742.0,1.083
+candidate A,Gaia18bbv,746.0,1.172
+candidate A,Gaia18bbv,750.0,1.044
+candidate A,Gaia18bbv,754.0,0.915
+candidate A,Gaia18bbv,758.0,0.842
+candidate A,Gaia18bbv,762.0,0.822
+candidate A,Gaia18bbv,766.0,0.801
+candidate A,Gaia18bbv,770.0,0.956
+candidate A,Gaia18bbv,774.0,1.159
+candidate A,Gaia18bbv,778.0,1.305
+candidate A,Gaia18bbv,782.0,1.111
+candidate A,Gaia18bbv,786.0,0.917
+candidate A,Gaia18bbv,790.0,0.748
+candidate A,Gaia18bbv,794.0,0.632
+candidate A,Gaia18bbv,798.0,0.517
+candidate A,Gaia18bbv,802.0,0.498
+candidate A,Gaia18bbv,806.0,0.605
+candidate A,Gaia18bbv,810.0,0.712
+candidate A,Gaia18bbv,814.0,0.794
+candidate A,Gaia18bbv,818.0,0.851
+candidate A,Gaia17cgq,610.0,1.055
+candidate A,Gaia17cgq,614.0,1.167
+candidate A,Gaia17cgq,618.0,1.206
+candidate A,Gaia17cgq,622.0,1.153
+candidate A,Gaia17cgq,626.0,1.31
+candidate A,Gaia17cgq,630.0,1.541
+candidate A,Gaia17cgq,634.0,1.692
+candidate A,Gaia17cgq,638.0,1.866
+candidate A,Gaia17cgq,642.0,2.329
+candidate A,Gaia17cgq,646.0,2.82
+candidate A,Gaia17cgq,650.0,3.47
+candidate A,Gaia17cgq,654.0,3.977
+candidate A,Gaia17cgq,658.0,3.896
+candidate A,Gaia17cgq,662.0,3.692
+candidate A,Gaia17cgq,666.0,3.003
+candidate A,Gaia17cgq,670.0,2.354
+candidate A,Gaia17cgq,674.0,2.004
+candidate A,Gaia17cgq,678.0,1.656
+candidate A,Gaia17cgq,682.0,1.399
+candidate A,Gaia17cgq,686.0,1.142
+candidate A,Gaia17cgq,690.0,1.037
+candidate A,Gaia17cgq,694.0,0.968
+candidate A,Gaia17cgq,698.0,1.064
+candidate A,Gaia17cgq,702.0,1.288
+candidate A,Gaia17cgq,706.0,1.425
+candidate A,Gaia17cgq,710.0,1.306
+candidate A,Gaia17cgq,714.0,1.187
+candidate A,Gaia17cgq,718.0,1.088
+candidate A,Gaia17cgq,722.0,0.992
+candidate A,Gaia17cgq,726.0,1.008
+candidate A,Gaia17cgq,730.0,1.153
+candidate A,Gaia17cgq,734.0,1.292
+candidate A,Gaia17cgq,738.0,1.225
+candidate A,Gaia17cgq,742.0,1.158
+candidate A,Gaia17cgq,746.0,1.077
+candidate A,Gaia17cgq,750.0,0.982
+candidate A,Gaia17cgq,754.0,0.888
+candidate A,Gaia17cgq,758.0,0.869
+candidate A,Gaia17cgq,762.0,0.862
+candidate A,Gaia17cgq,766.0,0.848
+candidate A,Gaia17cgq,770.0,0.788
+candidate A,Gaia17cgq,774.0,0.729
+candidate A,Gaia17cgq,778.0,0.736
+candidate A,Gaia17cgq,782.0,0.808
+candidate A,Gaia17cgq,786.0,0.879
+candidate A,Gaia17cgq,790.0,0.875
+candidate A,Gaia17cgq,794.0,0.836
+candidate A,Gaia17cgq,798.0,0.797
+candidate A,Gaia17cgq,802.0,0.783
+candidate A,Gaia17cgq,806.0,0.775
+candidate A,Gaia17cgq,810.0,0.767
+candidate A,Gaia17cgq,814.0,0.726
+candidate A,Gaia17cgq,818.0,0.68
+candidate A,Gaia19bnl,610.0,1.651
+candidate A,Gaia19bnl,614.0,1.455
+candidate A,Gaia19bnl,618.0,1.247
+candidate A,Gaia19bnl,622.0,1.224
+candidate A,Gaia19bnl,626.0,1.306
+candidate A,Gaia19bnl,630.0,1.514
+candidate A,Gaia19bnl,634.0,1.467
+candidate A,Gaia19bnl,638.0,1.279
+candidate A,Gaia19bnl,642.0,1.446
+candidate A,Gaia19bnl,646.0,1.705
+candidate A,Gaia19bnl,650.0,2.017
+candidate A,Gaia19bnl,654.0,2.338
+candidate A,Gaia19bnl,658.0,2.304
+candidate A,Gaia19bnl,662.0,2.226
+candidate A,Gaia19bnl,666.0,1.826
+candidate A,Gaia19bnl,670.0,1.389
+candidate A,Gaia19bnl,674.0,1.157
+candidate A,Gaia19bnl,678.0,0.974
+candidate A,Gaia19bnl,682.0,0.956
+candidate A,Gaia19bnl,686.0,1.006
+candidate A,Gaia19bnl,690.0,1.003
+candidate A,Gaia19bnl,694.0,0.942
+candidate A,Gaia19bnl,698.0,0.905
+candidate A,Gaia19bnl,702.0,0.945
+candidate A,Gaia19bnl,706.0,0.985
+candidate A,Gaia19bnl,710.0,0.954
+candidate A,Gaia19bnl,714.0,0.917
+candidate A,Gaia19bnl,718.0,0.935
+candidate A,Gaia19bnl,722.0,0.998
+candidate A,Gaia19bnl,726.0,1.051
+candidate A,Gaia19bnl,730.0,1.048
+candidate A,Gaia19bnl,734.0,1.045
+candidate A,Gaia19bnl,738.0,1.032
+candidate A,Gaia19bnl,742.0,1.014
+candidate A,Gaia19bnl,746.0,1.015
+candidate A,Gaia19bnl,750.0,1.104
+candidate A,Gaia19bnl,754.0,1.193
+candidate A,Gaia19bnl,758.0,1.193
+candidate A,Gaia19bnl,762.0,1.109
+candidate A,Gaia19bnl,766.0,1.025
+candidate A,Gaia19bnl,770.0,1.002
+candidate A,Gaia19bnl,774.0,0.997
+candidate A,Gaia19bnl,778.0,0.989
+candidate A,Gaia19bnl,782.0,0.967
+candidate A,Gaia19bnl,786.0,0.946
+candidate A,Gaia19bnl,790.0,0.931
+candidate A,Gaia19bnl,794.0,0.932
+candidate A,Gaia19bnl,798.0,0.933
+candidate A,Gaia19bnl,802.0,0.968
+candidate A,Gaia19bnl,806.0,1.047
+candidate A,Gaia19bnl,810.0,1.126
+candidate A,Gaia19bnl,814.0,1.116
+candidate A,Gaia19bnl,818.0,1.012
+candidate A,Gaia17azd,610.0,1.287
+candidate A,Gaia17azd,614.0,1.533
+candidate A,Gaia17azd,618.0,1.589
+candidate A,Gaia17azd,622.0,1.576
+candidate A,Gaia17azd,626.0,1.65
+candidate A,Gaia17azd,630.0,1.784
+candidate A,Gaia17azd,634.0,2.071
+candidate A,Gaia17azd,638.0,2.199
+candidate A,Gaia17azd,642.0,2.145
+candidate A,Gaia17azd,646.0,2.242
+candidate A,Gaia17azd,650.0,2.437
+candidate A,Gaia17azd,654.0,2.612
+candidate A,Gaia17azd,658.0,2.774
+candidate A,Gaia17azd,662.0,2.513
+candidate A,Gaia17azd,666.0,2.043
+candidate A,Gaia17azd,670.0,1.685
+candidate A,Gaia17azd,674.0,1.386
+candidate A,Gaia17azd,678.0,1.235
+candidate A,Gaia17azd,682.0,1.203
+candidate A,Gaia17azd,686.0,1.104
+candidate A,Gaia17azd,690.0,0.919
+candidate A,Gaia17azd,694.0,0.797
+candidate A,Gaia17azd,698.0,0.926
+candidate A,Gaia17azd,702.0,1.055
+candidate A,Gaia17azd,706.0,1.026
+candidate A,Gaia17azd,710.0,0.987
+candidate A,Gaia17azd,714.0,0.998
+candidate A,Gaia17azd,718.0,1.044
+candidate A,Gaia17azd,722.0,1.066
+candidate A,Gaia17azd,726.0,1.006
+candidate A,Gaia17azd,730.0,0.945
+candidate A,Gaia17azd,734.0,1.002
+candidate A,Gaia17azd,738.0,1.091
+candidate A,Gaia17azd,742.0,1.153
+candidate A,Gaia17azd,746.0,1.153
+candidate A,Gaia17azd,750.0,1.153
+candidate A,Gaia17azd,754.0,1.102
+candidate A,Gaia17azd,758.0,1.038
+candidate A,Gaia17azd,762.0,0.979
+candidate A,Gaia17azd,766.0,0.975
+candidate A,Gaia17azd,770.0,0.97
+candidate A,Gaia17azd,774.0,0.955
+candidate A,Gaia17azd,778.0,0.919
+candidate A,Gaia17azd,782.0,0.883
+candidate A,Gaia17azd,786.0,0.87
+candidate A,Gaia17azd,790.0,0.866
+candidate A,Gaia17azd,794.0,0.863
+candidate A,Gaia17azd,798.0,0.921
+candidate A,Gaia17azd,802.0,0.991
+candidate A,Gaia17azd,806.0,1.06
+candidate A,Gaia17azd,810.0,1.019
+candidate A,Gaia17azd,814.0,0.971
+candidate A,Gaia17azd,818.0,0.923
+candidate A,Gaia18dsp,626.0,2.412
+candidate A,Gaia18dsp,630.0,2.643
+candidate A,Gaia18dsp,634.0,2.999
+candidate A,Gaia18dsp,638.0,3.376
+candidate A,Gaia18dsp,642.0,3.818
+candidate A,Gaia18dsp,646.0,4.474
+candidate A,Gaia18dsp,650.0,5.495
+candidate A,Gaia18dsp,654.0,6.047
+candidate A,Gaia18dsp,658.0,6.141
+candidate A,Gaia18dsp,662.0,5.514
+candidate A,Gaia18dsp,666.0,4.399
+candidate A,Gaia18dsp,670.0,3.532
+candidate A,Gaia18dsp,674.0,2.841
+candidate A,Gaia18dsp,678.0,2.346
+candidate A,Gaia18dsp,682.0,2.004
+candidate A,Gaia18dsp,686.0,1.663
+candidate A,Gaia18dsp,690.0,1.323
+candidate A,Gaia18dsp,694.0,1.086
+candidate A,Gaia18dsp,698.0,1.041
+candidate A,Gaia18dsp,702.0,1.015
+candidate A,Gaia18dsp,706.0,1.071
+candidate A,Gaia18dsp,710.0,1.127
+candidate A,Gaia18dsp,714.0,1.154
+candidate A,Gaia18dsp,718.0,1.178
+candidate A,Gaia18dsp,722.0,1.164
+candidate A,Gaia18dsp,726.0,1.123
+candidate A,Gaia18dsp,730.0,1.075
+candidate A,Gaia18dsp,734.0,0.997
+candidate A,Gaia18dsp,738.0,0.919
+candidate A,Gaia18dsp,742.0,0.932
+candidate A,Gaia18dsp,746.0,0.979
+candidate A,Gaia18dsp,750.0,1.003
+candidate A,Gaia18dsp,754.0,0.95
+candidate A,Gaia18dsp,758.0,0.896
+candidate A,Gaia18dsp,762.0,0.857
+candidate A,Gaia18dsp,766.0,0.825
+candidate A,Gaia18dsp,770.0,0.801
+candidate A,Gaia18dsp,774.0,0.845
+candidate A,Gaia18dsp,778.0,0.889
+candidate A,Gaia18dsp,782.0,0.974
+candidate A,Gaia18dsp,786.0,1.13
+candidate A,Gaia18dsp,790.0,1.286
+candidate A,Gaia18dsp,794.0,1.263
+candidate A,Gaia18dsp,798.0,1.091
+candidate A,Gaia18dsp,802.0,0.918
+candidate A,Gaia18dsp,806.0,0.866
+candidate A,Gaia18dsp,810.0,0.842
+candidate A,Gaia18dsp,814.0,0.818
+candidate A,Gaia18dsp,818.0,0.793
+candidate A,Gaia18add,618.0,1.463
+candidate A,Gaia18add,622.0,1.599
+candidate A,Gaia18add,626.0,1.837
+candidate A,Gaia18add,630.0,2.113
+candidate A,Gaia18add,634.0,2.774
+candidate A,Gaia18add,638.0,3.45
+candidate A,Gaia18add,642.0,4.163
+candidate A,Gaia18add,646.0,4.681
+candidate A,Gaia18add,650.0,4.944
+candidate A,Gaia18add,654.0,4.87
+candidate A,Gaia18add,658.0,4.519
+candidate A,Gaia18add,662.0,3.959
+candidate A,Gaia18add,666.0,3.235
+candidate A,Gaia18add,670.0,2.667
+candidate A,Gaia18add,674.0,2.219
+candidate A,Gaia18add,678.0,1.868
+candidate A,Gaia18add,682.0,1.601
+candidate A,Gaia18add,686.0,1.391
+candidate A,Gaia18add,690.0,1.264
+candidate A,Gaia18add,694.0,1.149
+candidate A,Gaia18add,698.0,1.069
+candidate A,Gaia18add,702.0,0.99
+candidate A,Gaia18add,706.0,1.12
+candidate A,Gaia18add,710.0,1.252
+candidate A,Gaia18add,714.0,1.3
+candidate A,Gaia18add,718.0,1.312
+candidate A,Gaia18add,722.0,1.302
+candidate A,Gaia18add,726.0,1.249
+candidate A,Gaia18add,730.0,1.197
+candidate A,Gaia18add,734.0,1.144
+candidate A,Gaia18add,738.0,1.091
+candidate A,Gaia18add,742.0,1.008
+candidate A,Gaia18add,746.0,0.888
+candidate A,Gaia18add,750.0,0.768
+candidate A,Gaia18add,754.0,0.805
+candidate A,Gaia18add,758.0,0.851
+candidate A,Gaia18add,762.0,0.894
+candidate A,Gaia18add,766.0,0.933
+candidate A,Gaia18add,770.0,0.971
+candidate A,Gaia18add,774.0,0.986
+candidate A,Gaia18add,778.0,0.989
+candidate A,Gaia18add,782.0,0.992
+candidate A,Gaia18add,786.0,0.978
+candidate A,Gaia18add,790.0,0.962
+candidate A,Gaia18add,794.0,0.936
+candidate A,Gaia18add,798.0,0.874
+candidate A,Gaia18add,802.0,0.811
+candidate A,Gaia18add,806.0,0.793
+candidate A,Gaia18add,810.0,0.874
+candidate A,Gaia18add,814.0,0.955
+candidate A,Gaia18add,818.0,1.02
+candidate A,Gaia16aux,626.0,1.35
+candidate A,Gaia16aux,630.0,1.425
+candidate A,Gaia16aux,634.0,1.634
+candidate A,Gaia16aux,638.0,2.209
+candidate A,Gaia16aux,642.0,2.925
+candidate A,Gaia16aux,646.0,3.788
+candidate A,Gaia16aux,650.0,4.501
+candidate A,Gaia16aux,654.0,5.155
+candidate A,Gaia16aux,658.0,4.913
+candidate A,Gaia16aux,662.0,4.51
+candidate A,Gaia16aux,666.0,3.636
+candidate A,Gaia16aux,670.0,2.727
+candidate A,Gaia16aux,674.0,2.155
+candidate A,Gaia16aux,678.0,1.615
+candidate A,Gaia16aux,682.0,1.405
+candidate A,Gaia16aux,686.0,1.24
+candidate A,Gaia16aux,690.0,1.174
+candidate A,Gaia16aux,694.0,1.131
+candidate A,Gaia16aux,698.0,1.095
+candidate A,Gaia16aux,702.0,1.063
+candidate A,Gaia16aux,706.0,1.063
+candidate A,Gaia16aux,710.0,1.099
+candidate A,Gaia16aux,714.0,1.13
+candidate A,Gaia16aux,718.0,1.134
+candidate A,Gaia16aux,722.0,1.138
+candidate A,Gaia16aux,726.0,1.131
+candidate A,Gaia16aux,730.0,1.121
+candidate A,Gaia16aux,734.0,1.082
+candidate A,Gaia16aux,738.0,1.007
+candidate A,Gaia16aux,742.0,0.932
+candidate A,Gaia16aux,746.0,0.931
+candidate A,Gaia16aux,750.0,0.932
+candidate A,Gaia16aux,754.0,0.922
+candidate A,Gaia16aux,758.0,0.899
+candidate A,Gaia16aux,762.0,0.876
+candidate A,Gaia16aux,766.0,0.919
+candidate A,Gaia16aux,770.0,0.967
+candidate A,Gaia16aux,774.0,0.993
+candidate A,Gaia16aux,778.0,0.977
+candidate A,Gaia16aux,782.0,0.962
+candidate A,Gaia16aux,786.0,0.942
+candidate A,Gaia16aux,790.0,0.919
+candidate A,Gaia16aux,794.0,0.896
+candidate A,Gaia16aux,798.0,0.87
+candidate A,Gaia16aux,802.0,0.844
+candidate A,Gaia16aux,806.0,0.817
+candidate A,Gaia16aux,810.0,0.846
+candidate A,Gaia16aux,814.0,0.874
+candidate A,Gaia16aux,818.0,0.904
+candidate A,Gaia17akx,626.0,1.619
+candidate A,Gaia17akx,630.0,1.82
+candidate A,Gaia17akx,634.0,1.981
+candidate A,Gaia17akx,638.0,2.063
+candidate A,Gaia17akx,642.0,2.303
+candidate A,Gaia17akx,646.0,2.662
+candidate A,Gaia17akx,650.0,2.972
+candidate A,Gaia17akx,654.0,3.269
+candidate A,Gaia17akx,658.0,3.03
+candidate A,Gaia17akx,662.0,2.747
+candidate A,Gaia17akx,666.0,2.266
+candidate A,Gaia17akx,670.0,1.785
+candidate A,Gaia17akx,674.0,1.59
+candidate A,Gaia17akx,678.0,1.398
+candidate A,Gaia17akx,682.0,1.322
+candidate A,Gaia17akx,686.0,1.251
+candidate A,Gaia17akx,690.0,1.217
+candidate A,Gaia17akx,694.0,1.187
+candidate A,Gaia17akx,698.0,1.195
+candidate A,Gaia17akx,702.0,1.217
+candidate A,Gaia17akx,706.0,1.216
+candidate A,Gaia17akx,710.0,1.197
+candidate A,Gaia17akx,714.0,1.173
+candidate A,Gaia17akx,718.0,1.133
+candidate A,Gaia17akx,722.0,1.093
+candidate A,Gaia17akx,726.0,1.036
+candidate A,Gaia17akx,730.0,0.979
+candidate A,Gaia17akx,734.0,0.965
+candidate A,Gaia17akx,738.0,0.99
+candidate A,Gaia17akx,742.0,1.01
+candidate A,Gaia17akx,746.0,0.97
+candidate A,Gaia17akx,750.0,0.93
+candidate A,Gaia17akx,754.0,0.892
+candidate A,Gaia17akx,758.0,0.856
+candidate A,Gaia17akx,762.0,0.823
+candidate A,Gaia17akx,766.0,0.92
+candidate A,Gaia17akx,770.0,1.018
+candidate A,Gaia17akx,774.0,1.039
+candidate A,Gaia17akx,778.0,0.964
+candidate A,Gaia17akx,782.0,0.889
+candidate A,Gaia17akx,786.0,0.903
+candidate A,Gaia17akx,790.0,0.962
+candidate A,Gaia17akx,794.0,1.021
+candidate A,Gaia17akx,798.0,1.017
+candidate A,Gaia17akx,802.0,1.001
+candidate A,Gaia17akx,806.0,0.989
+candidate A,Gaia17akx,810.0,1.004
+candidate A,Gaia17akx,814.0,1.02
+candidate A,Gaia17akx,818.0,1.045
+candidate A,Gaia16aiz,622.0,1.537
+candidate A,Gaia16aiz,626.0,1.99
+candidate A,Gaia16aiz,630.0,2.371
+candidate A,Gaia16aiz,634.0,2.637
+candidate A,Gaia16aiz,638.0,2.761
+candidate A,Gaia16aiz,642.0,2.982
+candidate A,Gaia16aiz,646.0,3.243
+candidate A,Gaia16aiz,650.0,4.042
+candidate A,Gaia16aiz,654.0,4.935
+candidate A,Gaia16aiz,658.0,4.691
+candidate A,Gaia16aiz,662.0,4.399
+candidate A,Gaia16aiz,666.0,3.569
+candidate A,Gaia16aiz,670.0,2.721
+candidate A,Gaia16aiz,674.0,2.119
+candidate A,Gaia16aiz,678.0,1.527
+candidate A,Gaia16aiz,682.0,1.338
+candidate A,Gaia16aiz,686.0,1.184
+candidate A,Gaia16aiz,690.0,1.184
+candidate A,Gaia16aiz,694.0,1.228
+candidate A,Gaia16aiz,698.0,1.23
+candidate A,Gaia16aiz,702.0,1.206
+candidate A,Gaia16aiz,706.0,1.169
+candidate A,Gaia16aiz,710.0,1.107
+candidate A,Gaia16aiz,714.0,1.046
+candidate A,Gaia16aiz,718.0,0.988
+candidate A,Gaia16aiz,722.0,0.931
+candidate A,Gaia16aiz,726.0,0.897
+candidate A,Gaia16aiz,730.0,0.874
+candidate A,Gaia16aiz,734.0,0.862
+candidate A,Gaia16aiz,738.0,0.883
+candidate A,Gaia16aiz,742.0,0.905
+candidate A,Gaia16aiz,746.0,0.966
+candidate A,Gaia16aiz,750.0,1.039
+candidate A,Gaia16aiz,754.0,1.081
+candidate A,Gaia16aiz,758.0,1.039
+candidate A,Gaia16aiz,762.0,0.997
+candidate A,Gaia16aiz,766.0,0.995
+candidate A,Gaia16aiz,770.0,1.01
+candidate A,Gaia16aiz,774.0,1.024
+candidate A,Gaia16aiz,778.0,1.003
+candidate A,Gaia16aiz,782.0,0.98
+candidate A,Gaia16aiz,786.0,0.955
+candidate A,Gaia16aiz,790.0,0.919
+candidate A,Gaia16aiz,794.0,0.882
+candidate A,Gaia16aiz,798.0,0.869
+candidate A,Gaia16aiz,802.0,0.881
+candidate A,Gaia16aiz,806.0,0.893
+candidate A,Gaia16aiz,810.0,0.943
+candidate A,Gaia16aiz,814.0,1.018
+candidate A,Gaia16aiz,818.0,1.094
+candidate A,Gaia17bzm,626.0,1.645
+candidate A,Gaia17bzm,630.0,1.824
+candidate A,Gaia17bzm,634.0,2.137
+candidate A,Gaia17bzm,638.0,2.533
+candidate A,Gaia17bzm,642.0,3.037
+candidate A,Gaia17bzm,646.0,3.961
+candidate A,Gaia17bzm,650.0,5.082
+candidate A,Gaia17bzm,654.0,5.329
+candidate A,Gaia17bzm,658.0,5.381
+candidate A,Gaia17bzm,662.0,4.885
+candidate A,Gaia17bzm,666.0,4.336
+candidate A,Gaia17bzm,670.0,3.326
+candidate A,Gaia17bzm,674.0,2.267
+candidate A,Gaia17bzm,678.0,1.977
+candidate A,Gaia17bzm,682.0,1.785
+candidate A,Gaia17bzm,686.0,1.649
+candidate A,Gaia17bzm,690.0,1.525
+candidate A,Gaia17bzm,694.0,1.448
+candidate A,Gaia17bzm,698.0,1.394
+candidate A,Gaia17bzm,702.0,1.303
+candidate A,Gaia17bzm,706.0,1.177
+candidate A,Gaia17bzm,710.0,1.089
+candidate A,Gaia17bzm,714.0,1.128
+candidate A,Gaia17bzm,718.0,1.168
+candidate A,Gaia17bzm,722.0,1.082
+candidate A,Gaia17bzm,726.0,0.984
+candidate A,Gaia17bzm,730.0,1.016
+candidate A,Gaia17bzm,734.0,1.163
+candidate A,Gaia17bzm,738.0,1.286
+candidate A,Gaia17bzm,742.0,1.11
+candidate A,Gaia17bzm,746.0,0.933
+candidate A,Gaia17bzm,750.0,0.885
+candidate A,Gaia17bzm,754.0,0.927
+candidate A,Gaia17bzm,758.0,0.963
+candidate A,Gaia17bzm,762.0,0.896
+candidate A,Gaia17bzm,766.0,0.83
+candidate A,Gaia17bzm,770.0,0.823
+candidate A,Gaia17bzm,774.0,0.878
+candidate A,Gaia17bzm,778.0,0.932
+candidate A,Gaia17bzm,782.0,0.92
+candidate A,Gaia17bzm,786.0,0.882
+candidate A,Gaia17bzm,790.0,0.844
+candidate A,Gaia17bzm,794.0,0.885
+candidate A,Gaia17bzm,798.0,0.931
+candidate A,Gaia17bzm,802.0,0.957
+candidate A,Gaia17bzm,806.0,0.894
+candidate A,Gaia17bzm,810.0,0.832
+candidate A,Gaia17bzm,814.0,0.807
+candidate A,Gaia17bzm,818.0,0.872
+candidate A,Gaia17cfw,630.0,1.345
+candidate A,Gaia17cfw,634.0,1.362
+candidate A,Gaia17cfw,638.0,1.454
+candidate A,Gaia17cfw,642.0,1.603
+candidate A,Gaia17cfw,646.0,1.971
+candidate A,Gaia17cfw,650.0,2.401
+candidate A,Gaia17cfw,654.0,2.722
+candidate A,Gaia17cfw,658.0,2.961
+candidate A,Gaia17cfw,662.0,2.613
+candidate A,Gaia17cfw,666.0,2.282
+candidate A,Gaia17cfw,670.0,2.016
+candidate A,Gaia17cfw,674.0,1.75
+candidate A,Gaia17cfw,678.0,1.479
+candidate A,Gaia17cfw,682.0,1.232
+candidate A,Gaia17cfw,686.0,1.148
+candidate A,Gaia17cfw,690.0,1.066
+candidate A,Gaia17cfw,694.0,1.013
+candidate A,Gaia17cfw,698.0,0.959
+candidate A,Gaia17cfw,702.0,0.97
+candidate A,Gaia17cfw,706.0,0.991
+candidate A,Gaia17cfw,710.0,0.999
+candidate A,Gaia17cfw,714.0,1.001
+candidate A,Gaia17cfw,718.0,1.005
+candidate A,Gaia17cfw,722.0,1.011
+candidate A,Gaia17cfw,726.0,1.019
+candidate A,Gaia17cfw,730.0,1.065
+candidate A,Gaia17cfw,734.0,1.111
+candidate A,Gaia17cfw,738.0,1.104
+candidate A,Gaia17cfw,742.0,1.067
+candidate A,Gaia17cfw,746.0,1.033
+candidate A,Gaia17cfw,750.0,1.02
+candidate A,Gaia17cfw,754.0,1.006
+candidate A,Gaia17cfw,758.0,0.974
+candidate A,Gaia17cfw,762.0,0.932
+candidate A,Gaia17cfw,766.0,0.891
+candidate A,Gaia17cfw,770.0,0.878
+candidate A,Gaia17cfw,774.0,0.865
+candidate A,Gaia17cfw,778.0,0.857
+candidate A,Gaia17cfw,782.0,0.855
+candidate A,Gaia17cfw,786.0,0.852
+candidate A,Gaia17cfw,790.0,0.881
+candidate A,Gaia17cfw,794.0,0.922
+candidate A,Gaia17cfw,798.0,0.963
+candidate A,Gaia17cfw,802.0,0.966
+candidate A,Gaia17cfw,806.0,0.963
+candidate A,Gaia17cfw,810.0,0.954
+candidate A,Gaia17cfw,814.0,0.894
+candidate A,Gaia17cfw,818.0,0.834
+candidate A,Gaia19cgz,626.0,1.602
+candidate A,Gaia19cgz,630.0,1.69
+candidate A,Gaia19cgz,634.0,1.798
+candidate A,Gaia19cgz,638.0,2.047
+candidate A,Gaia19cgz,642.0,2.477
+candidate A,Gaia19cgz,646.0,2.89
+candidate A,Gaia19cgz,650.0,3.295
+candidate A,Gaia19cgz,654.0,3.557
+candidate A,Gaia19cgz,658.0,3.787
+candidate A,Gaia19cgz,662.0,3.491
+candidate A,Gaia19cgz,666.0,3.144
+candidate A,Gaia19cgz,670.0,2.646
+candidate A,Gaia19cgz,674.0,2.132
+candidate A,Gaia19cgz,678.0,1.771
+candidate A,Gaia19cgz,682.0,1.43
+candidate A,Gaia19cgz,686.0,1.363
+candidate A,Gaia19cgz,690.0,1.351
+candidate A,Gaia19cgz,694.0,1.277
+candidate A,Gaia19cgz,698.0,1.174
+candidate A,Gaia19cgz,702.0,1.104
+candidate A,Gaia19cgz,706.0,1.065
+candidate A,Gaia19cgz,710.0,1.043
+candidate A,Gaia19cgz,714.0,1.081
+candidate A,Gaia19cgz,718.0,1.119
+candidate A,Gaia19cgz,722.0,1.106
+candidate A,Gaia19cgz,726.0,1.087
+candidate A,Gaia19cgz,730.0,1.063
+candidate A,Gaia19cgz,734.0,1.034
+candidate A,Gaia19cgz,738.0,1.007
+candidate A,Gaia19cgz,742.0,0.993
+candidate A,Gaia19cgz,746.0,0.98
+candidate A,Gaia19cgz,750.0,0.978
+candidate A,Gaia19cgz,754.0,0.984
+candidate A,Gaia19cgz,758.0,0.985
+candidate A,Gaia19cgz,762.0,0.927
+candidate A,Gaia19cgz,766.0,0.868
+candidate A,Gaia19cgz,770.0,0.835
+candidate A,Gaia19cgz,774.0,0.829
+candidate A,Gaia19cgz,778.0,0.822
+candidate A,Gaia19cgz,782.0,0.816
+candidate A,Gaia19cgz,786.0,0.81
+candidate A,Gaia19cgz,790.0,0.804
+candidate A,Gaia19cgz,794.0,0.829
+candidate A,Gaia19cgz,798.0,0.856
+candidate A,Gaia19cgz,802.0,0.877
+candidate A,Gaia19cgz,806.0,0.873
+candidate A,Gaia19cgz,810.0,0.869
+candidate A,Gaia19cgz,814.0,0.871
+candidate A,Gaia19cgz,818.0,0.886
+candidate A,Gaia16ahg,634.0,2.377
+candidate A,Gaia16ahg,638.0,2.677
+candidate A,Gaia16ahg,642.0,3.129
+candidate A,Gaia16ahg,646.0,3.661
+candidate A,Gaia16ahg,650.0,4.227
+candidate A,Gaia16ahg,654.0,4.711
+candidate A,Gaia16ahg,658.0,4.05
+candidate A,Gaia16ahg,662.0,3.417
+candidate A,Gaia16ahg,666.0,2.914
+candidate A,Gaia16ahg,670.0,2.444
+candidate A,Gaia16ahg,674.0,2.081
+candidate A,Gaia16ahg,678.0,1.761
+candidate A,Gaia16ahg,682.0,1.606
+candidate A,Gaia16ahg,686.0,1.459
+candidate A,Gaia16ahg,690.0,1.356
+candidate A,Gaia16ahg,694.0,1.262
+candidate A,Gaia16ahg,698.0,1.318
+candidate A,Gaia16ahg,702.0,1.375
+candidate A,Gaia16ahg,706.0,1.258
+candidate A,Gaia16ahg,710.0,1.117
+candidate A,Gaia16ahg,714.0,1.109
+candidate A,Gaia16ahg,718.0,1.164
+candidate A,Gaia16ahg,722.0,1.185
+candidate A,Gaia16ahg,726.0,1.141
+candidate A,Gaia16ahg,730.0,1.097
+candidate A,Gaia16ahg,734.0,1.047
+candidate A,Gaia16ahg,738.0,0.997
+candidate A,Gaia16ahg,742.0,0.982
+candidate A,Gaia16ahg,746.0,0.995
+candidate A,Gaia16ahg,750.0,1.003
+candidate A,Gaia16ahg,754.0,0.969
+candidate A,Gaia16ahg,758.0,0.934
+candidate A,Gaia16ahg,762.0,0.888
+candidate A,Gaia16ahg,766.0,0.832
+candidate A,Gaia16ahg,770.0,0.776
+candidate A,Gaia16ahg,774.0,0.834
+candidate A,Gaia16ahg,778.0,0.893
+candidate A,Gaia16ahg,782.0,0.93
+candidate A,Gaia16ahg,786.0,0.927
+candidate A,Gaia16ahg,790.0,0.925
+candidate A,Gaia16ahg,794.0,0.921
+candidate A,Gaia16ahg,798.0,0.915
+candidate A,Gaia16ahg,802.0,0.91
+candidate A,Gaia16ahg,806.0,0.9
+candidate A,Gaia16ahg,810.0,0.889
+candidate A,Gaia16ahg,814.0,0.879
+candidate A,Gaia16ahg,818.0,0.889
+candidate A,Gaia18bac,614.0,1.098
+candidate A,Gaia18bac,618.0,1.12
+candidate A,Gaia18bac,622.0,1.282
+candidate A,Gaia18bac,626.0,1.443
+candidate A,Gaia18bac,630.0,1.44
+candidate A,Gaia18bac,634.0,1.528
+candidate A,Gaia18bac,638.0,1.752
+candidate A,Gaia18bac,642.0,2.127
+candidate A,Gaia18bac,646.0,2.616
+candidate A,Gaia18bac,650.0,2.921
+candidate A,Gaia18bac,654.0,3.145
+candidate A,Gaia18bac,658.0,3.173
+candidate A,Gaia18bac,662.0,3.124
+candidate A,Gaia18bac,666.0,2.711
+candidate A,Gaia18bac,670.0,2.171
+candidate A,Gaia18bac,674.0,1.815
+candidate A,Gaia18bac,678.0,1.533
+candidate A,Gaia18bac,682.0,1.159
+candidate A,Gaia18bac,686.0,0.725
+candidate A,Gaia18bac,690.0,0.546
+candidate A,Gaia18bac,694.0,0.654
+candidate A,Gaia18bac,698.0,0.781
+candidate A,Gaia18bac,702.0,0.972
+candidate A,Gaia18bac,706.0,1.163
+candidate A,Gaia18bac,710.0,1.097
+candidate A,Gaia18bac,714.0,1.016
+candidate A,Gaia18bac,718.0,1.0
+candidate A,Gaia18bac,722.0,1.028
+candidate A,Gaia18bac,726.0,1.054
+candidate A,Gaia18bac,730.0,1.072
+candidate A,Gaia18bac,734.0,1.091
+candidate A,Gaia18bac,738.0,1.055
+candidate A,Gaia18bac,742.0,1.0
+candidate A,Gaia18bac,746.0,0.994
+candidate A,Gaia18bac,750.0,1.126
+candidate A,Gaia18bac,754.0,1.258
+candidate A,Gaia18bac,758.0,1.158
+candidate A,Gaia18bac,762.0,0.975
+candidate A,Gaia18bac,766.0,0.796
+candidate A,Gaia18bac,770.0,0.741
+candidate A,Gaia18bac,774.0,0.687
+candidate A,Gaia18bac,778.0,0.612
+candidate A,Gaia18bac,782.0,0.481
+candidate A,Gaia18bac,786.0,0.349
+candidate A,Gaia18bac,790.0,0.339
+candidate A,Gaia18bac,794.0,0.416
+candidate A,Gaia18bac,798.0,0.492
+candidate A,Gaia18bac,802.0,0.568
+candidate A,Gaia18bac,806.0,0.643
+candidate A,Gaia18bac,810.0,0.719
+candidate A,Gaia18bac,814.0,0.704
+candidate A,Gaia18bac,818.0,0.667
+candidate A,Gaia17bqj,614.0,1.328
+candidate A,Gaia17bqj,618.0,1.077
+candidate A,Gaia17bqj,622.0,1.121
+candidate A,Gaia17bqj,626.0,1.382
+candidate A,Gaia17bqj,630.0,1.964
+candidate A,Gaia17bqj,634.0,2.588
+candidate A,Gaia17bqj,638.0,3.022
+candidate A,Gaia17bqj,642.0,3.586
+candidate A,Gaia17bqj,646.0,4.505
+candidate A,Gaia17bqj,650.0,5.244
+candidate A,Gaia17bqj,654.0,5.703
+candidate A,Gaia17bqj,658.0,5.642
+candidate A,Gaia17bqj,662.0,4.847
+candidate A,Gaia17bqj,666.0,4.175
+candidate A,Gaia17bqj,670.0,3.668
+candidate A,Gaia17bqj,674.0,3.219
+candidate A,Gaia17bqj,678.0,2.859
+candidate A,Gaia17bqj,682.0,2.449
+candidate A,Gaia17bqj,686.0,1.914
+candidate A,Gaia17bqj,690.0,1.443
+candidate A,Gaia17bqj,694.0,1.351
+candidate A,Gaia17bqj,698.0,1.258
+candidate A,Gaia17bqj,702.0,1.337
+candidate A,Gaia17bqj,706.0,1.435
+candidate A,Gaia17bqj,710.0,1.367
+candidate A,Gaia17bqj,714.0,1.194
+candidate A,Gaia17bqj,718.0,1.048
+candidate A,Gaia17bqj,722.0,0.979
+candidate A,Gaia17bqj,726.0,0.909
+candidate A,Gaia17bqj,730.0,1.021
+candidate A,Gaia17bqj,734.0,1.164
+candidate A,Gaia17bqj,738.0,1.225
+candidate A,Gaia17bqj,742.0,1.161
+candidate A,Gaia17bqj,746.0,1.098
+candidate A,Gaia17bqj,750.0,0.893
+candidate A,Gaia17bqj,754.0,0.674
+candidate A,Gaia17bqj,758.0,0.506
+candidate A,Gaia17bqj,762.0,0.417
+candidate A,Gaia17bqj,766.0,0.328
+candidate A,Gaia17bqj,770.0,0.463
+candidate A,Gaia17bqj,774.0,0.712
+candidate A,Gaia17bqj,778.0,0.961
+candidate A,Gaia17bqj,782.0,0.828
+candidate A,Gaia17bqj,786.0,0.651
+candidate A,Gaia17bqj,790.0,0.49
+candidate A,Gaia17bqj,794.0,0.383
+candidate A,Gaia17bqj,798.0,0.277
+candidate A,Gaia17bqj,802.0,0.29
+candidate A,Gaia17bqj,806.0,0.525
+candidate A,Gaia17bqj,810.0,0.76
+candidate A,Gaia17bqj,814.0,0.932
+candidate A,Gaia17bqj,818.0,1.016
+candidate A,Gaia15adm,626.0,1.689
+candidate A,Gaia15adm,630.0,1.895
+candidate A,Gaia15adm,634.0,1.964
+candidate A,Gaia15adm,638.0,1.986
+candidate A,Gaia15adm,642.0,2.321
+candidate A,Gaia15adm,646.0,2.735
+candidate A,Gaia15adm,650.0,3.409
+candidate A,Gaia15adm,654.0,3.832
+candidate A,Gaia15adm,658.0,3.756
+candidate A,Gaia15adm,662.0,3.422
+candidate A,Gaia15adm,666.0,2.736
+candidate A,Gaia15adm,670.0,2.169
+candidate A,Gaia15adm,674.0,1.772
+candidate A,Gaia15adm,678.0,1.467
+candidate A,Gaia15adm,682.0,1.311
+candidate A,Gaia15adm,686.0,1.236
+candidate A,Gaia15adm,690.0,1.331
+candidate A,Gaia15adm,694.0,1.394
+candidate A,Gaia15adm,698.0,1.29
+candidate A,Gaia15adm,702.0,1.187
+candidate A,Gaia15adm,706.0,1.174
+candidate A,Gaia15adm,710.0,1.162
+candidate A,Gaia15adm,714.0,1.124
+candidate A,Gaia15adm,718.0,1.075
+candidate A,Gaia15adm,722.0,1.044
+candidate A,Gaia15adm,726.0,1.044
+candidate A,Gaia15adm,730.0,1.044
+candidate A,Gaia15adm,734.0,0.952
+candidate A,Gaia15adm,738.0,0.859
+candidate A,Gaia15adm,742.0,0.855
+candidate A,Gaia15adm,746.0,0.93
+candidate A,Gaia15adm,750.0,1.002
+candidate A,Gaia15adm,754.0,0.984
+candidate A,Gaia15adm,758.0,0.967
+candidate A,Gaia15adm,762.0,0.953
+candidate A,Gaia15adm,766.0,0.942
+candidate A,Gaia15adm,770.0,0.931
+candidate A,Gaia15adm,774.0,0.952
+candidate A,Gaia15adm,778.0,0.976
+candidate A,Gaia15adm,782.0,0.998
+candidate A,Gaia15adm,786.0,1.014
+candidate A,Gaia15adm,790.0,1.029
+candidate A,Gaia15adm,794.0,1.025
+candidate A,Gaia15adm,798.0,0.985
+candidate A,Gaia15adm,802.0,0.944
+candidate A,Gaia15adm,806.0,0.908
+candidate A,Gaia15adm,810.0,0.875
+candidate A,Gaia15adm,814.0,0.842
+candidate A,Gaia15adm,818.0,0.871
+candidate A,Gaia18ddl,622.0,1.711
+candidate A,Gaia18ddl,626.0,2.014
+candidate A,Gaia18ddl,630.0,2.419
+candidate A,Gaia18ddl,634.0,2.864
+candidate A,Gaia18ddl,638.0,2.99
+candidate A,Gaia18ddl,642.0,3.207
+candidate A,Gaia18ddl,646.0,3.856
+candidate A,Gaia18ddl,650.0,4.487
+candidate A,Gaia18ddl,654.0,5.087
+candidate A,Gaia18ddl,658.0,5.078
+candidate A,Gaia18ddl,662.0,4.311
+candidate A,Gaia18ddl,666.0,3.571
+candidate A,Gaia18ddl,670.0,2.864
+candidate A,Gaia18ddl,674.0,2.203
+candidate A,Gaia18ddl,678.0,1.605
+candidate A,Gaia18ddl,682.0,1.269
+candidate A,Gaia18ddl,686.0,1.354
+candidate A,Gaia18ddl,690.0,1.428
+candidate A,Gaia18ddl,694.0,1.462
+candidate A,Gaia18ddl,698.0,1.478
+candidate A,Gaia18ddl,702.0,1.269
+candidate A,Gaia18ddl,706.0,1.06
+candidate A,Gaia18ddl,710.0,1.029
+candidate A,Gaia18ddl,714.0,1.041
+candidate A,Gaia18ddl,718.0,1.07
+candidate A,Gaia18ddl,722.0,1.116
+candidate A,Gaia18ddl,726.0,1.151
+candidate A,Gaia18ddl,730.0,1.105
+candidate A,Gaia18ddl,734.0,1.059
+candidate A,Gaia18ddl,738.0,0.969
+candidate A,Gaia18ddl,742.0,0.857
+candidate A,Gaia18ddl,746.0,0.786
+candidate A,Gaia18ddl,750.0,0.884
+candidate A,Gaia18ddl,754.0,0.982
+candidate A,Gaia18ddl,758.0,1.006
+candidate A,Gaia18ddl,762.0,0.994
+candidate A,Gaia18ddl,766.0,0.972
+candidate A,Gaia18ddl,770.0,0.873
+candidate A,Gaia18ddl,774.0,0.774
+candidate A,Gaia18ddl,778.0,0.72
+candidate A,Gaia18ddl,782.0,0.746
+candidate A,Gaia18ddl,786.0,0.771
+candidate A,Gaia18ddl,790.0,0.846
+candidate A,Gaia18ddl,794.0,0.96
+candidate A,Gaia18ddl,798.0,1.074
+candidate A,Gaia18ddl,802.0,1.024
+candidate A,Gaia18ddl,806.0,0.944
+candidate A,Gaia18ddl,810.0,0.864
+candidate A,Gaia18ddl,814.0,0.831
+candidate A,Gaia18ddl,818.0,0.8
+candidate A,Gaia16bcx,618.0,1.321
+candidate A,Gaia16bcx,622.0,1.494
+candidate A,Gaia16bcx,626.0,1.597
+candidate A,Gaia16bcx,630.0,1.593
+candidate A,Gaia16bcx,634.0,1.728
+candidate A,Gaia16bcx,638.0,1.938
+candidate A,Gaia16bcx,642.0,2.235
+candidate A,Gaia16bcx,646.0,2.55
+candidate A,Gaia16bcx,650.0,3.025
+candidate A,Gaia16bcx,654.0,3.387
+candidate A,Gaia16bcx,658.0,3.167
+candidate A,Gaia16bcx,662.0,2.913
+candidate A,Gaia16bcx,666.0,2.487
+candidate A,Gaia16bcx,670.0,2.091
+candidate A,Gaia16bcx,674.0,1.842
+candidate A,Gaia16bcx,678.0,1.603
+candidate A,Gaia16bcx,682.0,1.432
+candidate A,Gaia16bcx,686.0,1.261
+candidate A,Gaia16bcx,690.0,1.205
+candidate A,Gaia16bcx,694.0,1.15
+candidate A,Gaia16bcx,698.0,1.09
+candidate A,Gaia16bcx,702.0,1.029
+candidate A,Gaia16bcx,706.0,0.999
+candidate A,Gaia16bcx,710.0,0.992
+candidate A,Gaia16bcx,714.0,1.001
+candidate A,Gaia16bcx,718.0,1.051
+candidate A,Gaia16bcx,722.0,1.101
+candidate A,Gaia16bcx,726.0,1.094
+candidate A,Gaia16bcx,730.0,1.081
+candidate A,Gaia16bcx,734.0,1.062
+candidate A,Gaia16bcx,738.0,1.036
+candidate A,Gaia16bcx,742.0,1.01
+candidate A,Gaia16bcx,746.0,0.978
+candidate A,Gaia16bcx,750.0,0.946
+candidate A,Gaia16bcx,754.0,0.94
+candidate A,Gaia16bcx,758.0,0.961
+candidate A,Gaia16bcx,762.0,0.982
+candidate A,Gaia16bcx,766.0,0.972
+candidate A,Gaia16bcx,770.0,0.96
+candidate A,Gaia16bcx,774.0,0.956
+candidate A,Gaia16bcx,778.0,0.98
+candidate A,Gaia16bcx,782.0,1.004
+candidate A,Gaia16bcx,786.0,0.993
+candidate A,Gaia16bcx,790.0,0.935
+candidate A,Gaia16bcx,794.0,0.877
+candidate A,Gaia16bcx,798.0,0.875
+candidate A,Gaia16bcx,802.0,0.896
+candidate A,Gaia16bcx,806.0,0.916
+candidate A,Gaia16bcx,810.0,0.943
+candidate A,Gaia16bcx,814.0,0.973
+candidate A,Gaia16bcx,818.0,1.002
+candidate B,Gaia19ctb,610.0,0.988
+candidate B,Gaia19ctb,614.0,0.783
+candidate B,Gaia19ctb,618.0,0.99
+candidate B,Gaia19ctb,622.0,1.208
+candidate B,Gaia19ctb,626.0,1.454
+candidate B,Gaia19ctb,630.0,1.434
+candidate B,Gaia19ctb,634.0,1.223
+candidate B,Gaia19ctb,638.0,1.304
+candidate B,Gaia19ctb,642.0,1.476
+candidate B,Gaia19ctb,646.0,1.775
+candidate B,Gaia19ctb,650.0,2.087
+candidate B,Gaia19ctb,654.0,2.183
+candidate B,Gaia19ctb,658.0,2.265
+candidate B,Gaia19ctb,662.0,2.051
+candidate B,Gaia19ctb,666.0,1.83
+candidate B,Gaia19ctb,670.0,1.608
+candidate B,Gaia19ctb,674.0,1.386
+candidate B,Gaia19ctb,678.0,1.23
+candidate B,Gaia19ctb,682.0,1.083
+candidate B,Gaia19ctb,686.0,1.021
+candidate B,Gaia19ctb,690.0,0.986
+candidate B,Gaia19ctb,694.0,0.994
+candidate B,Gaia19ctb,698.0,1.04
+candidate B,Gaia19ctb,702.0,1.069
+candidate B,Gaia19ctb,706.0,1.046
+candidate B,Gaia19ctb,710.0,1.023
+candidate B,Gaia19ctb,714.0,0.969
+candidate B,Gaia19ctb,718.0,0.913
+candidate B,Gaia19ctb,722.0,0.911
+candidate B,Gaia19ctb,726.0,0.951
+candidate B,Gaia19ctb,730.0,1.006
+candidate B,Gaia19ctb,734.0,1.167
+candidate B,Gaia19ctb,738.0,1.328
+candidate B,Gaia19ctb,742.0,1.322
+candidate B,Gaia19ctb,746.0,1.227
+candidate B,Gaia19ctb,750.0,1.137
+candidate B,Gaia19ctb,754.0,1.082
+candidate B,Gaia19ctb,758.0,1.026
+candidate B,Gaia19ctb,762.0,0.959
+candidate B,Gaia19ctb,766.0,0.877
+candidate B,Gaia19ctb,770.0,0.795
+candidate B,Gaia19ctb,774.0,0.809
+candidate B,Gaia19ctb,778.0,0.862
+candidate B,Gaia19ctb,782.0,0.909
+candidate B,Gaia19ctb,786.0,0.848
+candidate B,Gaia19ctb,790.0,0.787
+candidate B,Gaia19ctb,794.0,0.742
+candidate B,Gaia19ctb,798.0,0.754
+candidate B,Gaia19ctb,802.0,0.766
+candidate B,Gaia19ctb,806.0,0.786
+candidate B,Gaia19ctb,810.0,0.824
+candidate B,Gaia19ctb,814.0,0.862
+candidate B,Gaia19ctb,818.0,0.901
+candidate B,Gaia18dmt,610.0,1.144
+candidate B,Gaia18dmt,614.0,1.145
+candidate B,Gaia18dmt,618.0,1.156
+candidate B,Gaia18dmt,622.0,1.184
+candidate B,Gaia18dmt,626.0,1.241
+candidate B,Gaia18dmt,630.0,1.342
+candidate B,Gaia18dmt,634.0,1.406
+candidate B,Gaia18dmt,638.0,1.423
+candidate B,Gaia18dmt,642.0,1.48
+candidate B,Gaia18dmt,646.0,1.605
+candidate B,Gaia18dmt,650.0,1.736
+candidate B,Gaia18dmt,654.0,1.885
+candidate B,Gaia18dmt,658.0,2.003
+candidate B,Gaia18dmt,662.0,1.896
+candidate B,Gaia18dmt,666.0,1.788
+candidate B,Gaia18dmt,670.0,1.59
+candidate B,Gaia18dmt,674.0,1.382
+candidate B,Gaia18dmt,678.0,1.256
+candidate B,Gaia18dmt,682.0,1.173
+candidate B,Gaia18dmt,686.0,1.113
+candidate B,Gaia18dmt,690.0,1.094
+candidate B,Gaia18dmt,694.0,1.075
+candidate B,Gaia18dmt,698.0,1.06
+candidate B,Gaia18dmt,702.0,1.044
+candidate B,Gaia18dmt,706.0,1.041
+candidate B,Gaia18dmt,710.0,1.047
+candidate B,Gaia18dmt,714.0,1.052
+candidate B,Gaia18dmt,718.0,1.012
+candidate B,Gaia18dmt,722.0,0.971
+candidate B,Gaia18dmt,726.0,0.95
+candidate B,Gaia18dmt,730.0,0.945
+candidate B,Gaia18dmt,734.0,0.94
+candidate B,Gaia18dmt,738.0,0.986
+candidate B,Gaia18dmt,742.0,1.036
+candidate B,Gaia18dmt,746.0,1.063
+candidate B,Gaia18dmt,750.0,1.026
+candidate B,Gaia18dmt,754.0,0.988
+candidate B,Gaia18dmt,758.0,0.937
+candidate B,Gaia18dmt,762.0,0.873
+candidate B,Gaia18dmt,766.0,0.809
+candidate B,Gaia18dmt,770.0,0.859
+candidate B,Gaia18dmt,774.0,0.955
+candidate B,Gaia18dmt,778.0,1.05
+candidate B,Gaia18abx,610.0,0.793
+candidate B,Gaia18abx,614.0,0.886
+candidate B,Gaia18abx,618.0,1.014
+candidate B,Gaia18abx,622.0,1.13
+candidate B,Gaia18abx,626.0,1.25
+candidate B,Gaia18abx,630.0,1.438
+candidate B,Gaia18abx,634.0,1.627
+candidate B,Gaia18abx,638.0,1.78
+candidate B,Gaia18abx,642.0,1.932
+candidate B,Gaia18abx,646.0,2.089
+candidate B,Gaia18abx,650.0,2.245
+candidate B,Gaia18abx,654.0,2.522
+candidate B,Gaia18abx,658.0,2.828
+candidate B,Gaia18abx,662.0,2.66
+candidate B,Gaia18abx,666.0,2.199
+candidate B,Gaia18abx,670.0,1.859
+candidate B,Gaia18abx,674.0,1.708
+candidate B,Gaia18abx,678.0,1.546
+candidate B,Gaia18abx,682.0,1.32
+candidate B,Gaia18abx,686.0,1.094
+candidate B,Gaia18abx,690.0,1.096
+candidate B,Gaia18abx,694.0,1.143
+candidate B,Gaia18abx,698.0,1.139
+candidate B,Gaia18abx,702.0,1.046
+candidate B,Gaia18abx,706.0,0.953
+candidate B,Gaia18abx,710.0,0.96
+candidate B,Gaia18abx,714.0,0.983
+candidate B,Gaia18abx,718.0,1.001
+candidate B,Gaia18abx,722.0,1.011
+candidate B,Gaia18abx,726.0,1.021
+candidate B,Gaia18abx,730.0,0.999
+candidate B,Gaia18abx,734.0,0.969
+candidate B,Gaia18abx,738.0,0.956
+candidate B,Gaia18abx,742.0,1.025
+candidate B,Gaia18abx,746.0,1.094
+candidate B,Gaia18abx,750.0,1.097
+candidate B,Gaia18abx,754.0,1.018
+candidate B,Gaia18abx,758.0,0.94
+candidate B,Gaia18abx,762.0,0.914
+candidate B,Gaia18abx,766.0,0.912
+candidate B,Gaia18abx,770.0,0.91
+candidate B,Gaia16cbt,610.0,1.517
+candidate B,Gaia16cbt,614.0,1.493
+candidate B,Gaia16cbt,618.0,1.403
+candidate B,Gaia16cbt,622.0,1.544
+candidate B,Gaia16cbt,626.0,1.741
+candidate B,Gaia16cbt,630.0,1.917
+candidate B,Gaia16cbt,634.0,2.089
+candidate B,Gaia16cbt,638.0,2.432
+candidate B,Gaia16cbt,642.0,2.796
+candidate B,Gaia16cbt,646.0,3.352
+candidate B,Gaia16cbt,650.0,3.951
+candidate B,Gaia16cbt,654.0,4.238
+candidate B,Gaia16cbt,658.0,4.4
+candidate B,Gaia16cbt,662.0,4.184
+candidate B,Gaia16cbt,666.0,3.662
+candidate B,Gaia16cbt,670.0,3.067
+candidate B,Gaia16cbt,674.0,2.321
+candidate B,Gaia16cbt,678.0,1.615
+candidate B,Gaia16cbt,682.0,1.389
+candidate B,Gaia16cbt,686.0,1.163
+candidate B,Gaia16cbt,690.0,1.15
+candidate B,Gaia16cbt,694.0,1.196
+candidate B,Gaia16cbt,698.0,1.229
+candidate B,Gaia16cbt,702.0,1.245
+candidate B,Gaia16cbt,706.0,1.261
+candidate B,Gaia16cbt,710.0,1.137
+candidate B,Gaia16cbt,714.0,1.006
+candidate B,Gaia16cbt,718.0,0.969
+candidate B,Gaia16cbt,722.0,1.069
+candidate B,Gaia16cbt,726.0,1.168
+candidate B,Gaia16cbt,730.0,1.134
+candidate B,Gaia16cbt,734.0,1.092
+candidate B,Gaia16cbt,738.0,1.046
+candidate B,Gaia16cbt,742.0,0.994
+candidate B,Gaia16cbt,746.0,0.942
+candidate B,Gaia16cbt,750.0,0.903
+candidate B,Gaia16cbt,754.0,0.872
+candidate B,Gaia16cbt,758.0,0.841
+candidate B,Gaia16cbt,762.0,0.803
+candidate B,Gaia16cbt,766.0,0.763
+candidate B,Gaia16cbt,770.0,0.724
+candidate B,Gaia16cbt,774.0,0.726
+candidate B,Gaia16cbt,778.0,0.727
+candidate B,Gaia18aqd,610.0,1.747
+candidate B,Gaia18aqd,614.0,1.76
+candidate B,Gaia18aqd,618.0,1.768
+candidate B,Gaia18aqd,622.0,1.76
+candidate B,Gaia18aqd,626.0,1.792
+candidate B,Gaia18aqd,630.0,1.9
+candidate B,Gaia18aqd,634.0,1.99
+candidate B,Gaia18aqd,638.0,2.06
+candidate B,Gaia18aqd,642.0,2.096
+candidate B,Gaia18aqd,646.0,2.101
+candidate B,Gaia18aqd,650.0,2.212
+candidate B,Gaia18aqd,654.0,2.42
+candidate B,Gaia18aqd,658.0,2.488
+candidate B,Gaia18aqd,662.0,2.409
+candidate B,Gaia18aqd,666.0,2.257
+candidate B,Gaia18aqd,670.0,1.966
+candidate B,Gaia18aqd,674.0,1.705
+candidate B,Gaia18aqd,678.0,1.587
+candidate B,Gaia18aqd,682.0,1.469
+candidate B,Gaia18aqd,686.0,1.297
+candidate B,Gaia18aqd,690.0,1.121
+candidate B,Gaia18aqd,694.0,0.996
+candidate B,Gaia18aqd,698.0,0.9
+candidate B,Gaia18aqd,702.0,0.854
+candidate B,Gaia18aqd,706.0,0.921
+candidate B,Gaia18aqd,710.0,0.987
+candidate B,Gaia18aqd,714.0,1.004
+candidate B,Gaia18aqd,718.0,1.017
+candidate B,Gaia18aqd,722.0,1.051
+candidate B,Gaia18aqd,726.0,1.104
+candidate B,Gaia18aqd,730.0,1.157
+candidate B,Gaia18aqd,734.0,1.21
+candidate B,Gaia18aqd,738.0,1.263
+candidate B,Gaia18aqd,742.0,1.279
+candidate B,Gaia18aqd,746.0,1.213
+candidate B,Gaia18aqd,750.0,1.148
+candidate B,Gaia18aqd,754.0,1.086
+candidate B,Gaia18aqd,758.0,1.027
+candidate B,Gaia18aqd,762.0,0.968
+candidate B,Gaia18aqd,766.0,0.948
+candidate B,Gaia18aqd,770.0,0.928
+candidate B,Gaia18aqd,774.0,0.915
+candidate B,Gaia18aqd,778.0,0.924
+candidate B,Gaia18aqd,782.0,0.933
+candidate B,Gaia18aqd,786.0,0.91
+candidate B,Gaia18aqd,790.0,0.838
+candidate B,Gaia18aqd,794.0,0.767
+candidate B,Gaia18aqd,798.0,0.761
+candidate B,Gaia18aqd,802.0,0.823
+candidate B,Gaia18aqd,806.0,0.884
+candidate B,Gaia17bus,610.0,1.622
+candidate B,Gaia17bus,614.0,2.008
+candidate B,Gaia17bus,618.0,2.228
+candidate B,Gaia17bus,622.0,2.156
+candidate B,Gaia17bus,626.0,2.094
+candidate B,Gaia17bus,630.0,2.038
+candidate B,Gaia17bus,634.0,2.007
+candidate B,Gaia17bus,638.0,1.988
+candidate B,Gaia17bus,642.0,2.306
+candidate B,Gaia17bus,646.0,2.742
+candidate B,Gaia17bus,650.0,3.231
+candidate B,Gaia17bus,654.0,3.735
+candidate B,Gaia17bus,658.0,3.676
+candidate B,Gaia17bus,662.0,3.436
+candidate B,Gaia17bus,666.0,3.072
+candidate B,Gaia17bus,670.0,2.654
+candidate B,Gaia17bus,674.0,2.249
+candidate B,Gaia17bus,678.0,1.855
+candidate B,Gaia17bus,682.0,1.61
+candidate B,Gaia17bus,686.0,1.652
+candidate B,Gaia17bus,690.0,1.687
+candidate B,Gaia17bus,694.0,1.644
+candidate B,Gaia17bus,698.0,1.602
+candidate B,Gaia17bus,702.0,1.563
+candidate B,Gaia17bus,706.0,1.524
+candidate B,Gaia17bus,710.0,1.43
+candidate B,Gaia17bus,714.0,1.251
+candidate B,Gaia17bus,718.0,1.074
+candidate B,Gaia17bus,722.0,1.066
+candidate B,Gaia17bus,726.0,1.057
+candidate B,Gaia17bus,730.0,1.019
+candidate B,Gaia17bus,734.0,0.959
+candidate B,Gaia17bus,738.0,0.9
+candidate B,Gaia17bus,742.0,0.938
+candidate B,Gaia17bus,746.0,0.981
+candidate B,Gaia17bus,750.0,0.968
+candidate B,Gaia17bus,754.0,0.825
+candidate B,Gaia17bus,758.0,0.682
+candidate B,Gaia17bus,762.0,0.702
+candidate B,Gaia17bus,766.0,0.786
+candidate B,Gaia17bus,770.0,0.869
+candidate B,Gaia17bus,774.0,0.946
+candidate B,Gaia17bus,778.0,1.022
+candidate B,Gaia17bus,782.0,1.071
+candidate B,Gaia17bus,786.0,0.961
+candidate B,Gaia17bus,790.0,0.85
+candidate B,Gaia17bus,794.0,0.796
+candidate B,Gaia17bus,798.0,0.891
+candidate B,Gaia17bus,802.0,0.986
+candidate B,Gaia17bus,806.0,1.046
+candidate B,Gaia17bus,810.0,1.037
+candidate B,Gaia17bus,814.0,1.027
+candidate B,Gaia17atz,610.0,1.219
+candidate B,Gaia17atz,614.0,1.594
+candidate B,Gaia17atz,618.0,1.632
+candidate B,Gaia17atz,622.0,1.648
+candidate B,Gaia17atz,626.0,1.721
+candidate B,Gaia17atz,630.0,1.794
+candidate B,Gaia17atz,634.0,1.864
+candidate B,Gaia17atz,638.0,2.072
+candidate B,Gaia17atz,642.0,2.576
+candidate B,Gaia17atz,646.0,3.185
+candidate B,Gaia17atz,650.0,3.965
+candidate B,Gaia17atz,654.0,4.459
+candidate B,Gaia17atz,658.0,4.417
+candidate B,Gaia17atz,662.0,4.177
+candidate B,Gaia17atz,666.0,3.479
+candidate B,Gaia17atz,670.0,2.838
+candidate B,Gaia17atz,674.0,2.531
+candidate B,Gaia17atz,678.0,2.223
+candidate B,Gaia17atz,682.0,1.874
+candidate B,Gaia17atz,686.0,1.523
+candidate B,Gaia17atz,690.0,1.222
+candidate B,Gaia17atz,694.0,0.942
+candidate B,Gaia17atz,698.0,0.807
+candidate B,Gaia17atz,702.0,0.897
+candidate B,Gaia17atz,706.0,0.985
+candidate B,Gaia17atz,710.0,1.041
+candidate B,Gaia17atz,714.0,1.098
+candidate B,Gaia17atz,718.0,1.202
+candidate B,Gaia17atz,722.0,1.331
+candidate B,Gaia17atz,726.0,1.422
+candidate B,Gaia17atz,730.0,1.385
+candidate B,Gaia17atz,734.0,1.349
+candidate B,Gaia17atz,738.0,1.233
+candidate B,Gaia17atz,742.0,1.07
+candidate B,Gaia17atz,746.0,0.907
+candidate B,Gaia17atz,750.0,0.941
+candidate B,Gaia17atz,754.0,0.979
+candidate B,Gaia17atz,758.0,1.007
+candidate B,Gaia17atz,762.0,1.02
+candidate B,Gaia17atz,766.0,1.033
+candidate B,Gaia17atz,770.0,0.993
+candidate B,Gaia17atz,774.0,0.927
+candidate B,Gaia17atz,778.0,0.86
+candidate B,Gaia17atz,782.0,0.867
+candidate B,Gaia17atz,786.0,0.888
+candidate B,Gaia17atz,790.0,0.908
+candidate B,Gaia17atz,794.0,0.943
+candidate B,Gaia17atz,798.0,0.979
+candidate B,Gaia17atz,802.0,1.019
+candidate B,Gaia17atz,806.0,1.12
+candidate B,Gaia17atz,810.0,1.222
+candidate B,Gaia17amr,610.0,0.7
+candidate B,Gaia17amr,614.0,0.691
+candidate B,Gaia17amr,618.0,0.694
+candidate B,Gaia17amr,622.0,0.784
+candidate B,Gaia17amr,626.0,0.893
+candidate B,Gaia17amr,630.0,1.023
+candidate B,Gaia17amr,634.0,1.165
+candidate B,Gaia17amr,638.0,1.315
+candidate B,Gaia17amr,642.0,1.598
+candidate B,Gaia17amr,646.0,1.914
+candidate B,Gaia17amr,650.0,1.988
+candidate B,Gaia17amr,654.0,2.018
+candidate B,Gaia17amr,658.0,1.857
+candidate B,Gaia17amr,662.0,1.672
+candidate B,Gaia17amr,666.0,1.503
+candidate B,Gaia17amr,670.0,1.335
+candidate B,Gaia17amr,674.0,1.225
+candidate B,Gaia17amr,678.0,1.128
+candidate B,Gaia17amr,682.0,1.053
+candidate B,Gaia17amr,686.0,0.986
+candidate B,Gaia17amr,690.0,0.971
+candidate B,Gaia17amr,694.0,1.011
+candidate B,Gaia17amr,698.0,1.032
+candidate B,Gaia17amr,702.0,0.995
+candidate B,Gaia17amr,706.0,0.958
+candidate B,Gaia17amr,710.0,0.979
+candidate B,Gaia17amr,714.0,1.005
+candidate B,Gaia17amr,718.0,1.026
+candidate B,Gaia17amr,722.0,1.042
+candidate B,Gaia17amr,726.0,1.06
+candidate B,Gaia17amr,730.0,1.093
+candidate B,Gaia17amr,734.0,1.126
+candidate B,Gaia17amr,738.0,1.096
+candidate B,Gaia17amr,742.0,1.036
+candidate B,Gaia17amr,746.0,0.98
+candidate B,Gaia17amr,750.0,0.945
+candidate B,Gaia17amr,754.0,0.91
+candidate B,Gaia17amr,758.0,0.896
+candidate B,Gaia17amr,762.0,0.903
+candidate B,Gaia17amr,766.0,0.91
+candidate B,Gaia17amr,770.0,0.928
+candidate B,Gaia17amr,774.0,0.948
+candidate B,Gaia17amr,778.0,0.973
+candidate B,Gaia17amr,782.0,1.025
+candidate B,Gaia17amr,786.0,1.076
+candidate B,Gaia17amr,790.0,1.114
+candidate B,Gaia17amr,794.0,1.123
+candidate B,Gaia17amr,798.0,1.132
+candidate B,Gaia17amr,802.0,1.124
+candidate B,Gaia17amr,806.0,1.093
+candidate B,Gaia17amr,810.0,1.062
+candidate B,Gaia17amr,814.0,1.067
+candidate B,Gaia17amr,818.0,1.109
+candidate B,Gaia16bud,610.0,1.351
+candidate B,Gaia16bud,614.0,1.187
+candidate B,Gaia16bud,618.0,1.147
+candidate B,Gaia16bud,622.0,1.293
+candidate B,Gaia16bud,626.0,1.61
+candidate B,Gaia16bud,630.0,1.954
+candidate B,Gaia16bud,634.0,2.31
+candidate B,Gaia16bud,638.0,2.383
+candidate B,Gaia16bud,642.0,2.382
+candidate B,Gaia16bud,646.0,2.744
+candidate B,Gaia16bud,650.0,3.159
+candidate B,Gaia16bud,654.0,3.46
+candidate B,Gaia16bud,658.0,3.751
+candidate B,Gaia16bud,662.0,3.346
+candidate B,Gaia16bud,666.0,2.83
+candidate B,Gaia16bud,670.0,2.338
+candidate B,Gaia16bud,674.0,1.851
+candidate B,Gaia16bud,678.0,1.545
+candidate B,Gaia16bud,682.0,1.351
+candidate B,Gaia16bud,686.0,1.181
+candidate B,Gaia16bud,690.0,1.045
+candidate B,Gaia16bud,694.0,0.93
+candidate B,Gaia16bud,698.0,0.941
+candidate B,Gaia16bud,702.0,0.952
+candidate B,Gaia16bud,706.0,1.053
+candidate B,Gaia16bud,710.0,1.175
+candidate B,Gaia16bud,714.0,1.199
+candidate B,Gaia16bud,718.0,1.095
+candidate B,Gaia16bud,722.0,0.994
+candidate B,Gaia16bud,726.0,1.006
+candidate B,Gaia16bud,730.0,1.017
+candidate B,Gaia16bud,734.0,1.036
+candidate B,Gaia16bud,738.0,1.06
+candidate B,Gaia16bud,742.0,1.085
+candidate B,Gaia16bud,746.0,1.109
+candidate B,Gaia16bud,750.0,1.134
+candidate B,Gaia16bud,754.0,1.088
+candidate B,Gaia16bud,758.0,0.862
+candidate B,Gaia16bud,762.0,0.636
+candidate B,Gaia16bud,766.0,0.593
+candidate B,Gaia16bud,770.0,0.635
+candidate B,Gaia16bud,774.0,0.678
+candidate B,Gaia16bud,778.0,0.643
+candidate B,Gaia16bud,782.0,0.6
+candidate B,Gaia16bud,786.0,0.572
+candidate B,Gaia16bud,790.0,0.71
+candidate B,Gaia16bud,794.0,0.847
+candidate B,Gaia16bud,798.0,0.939
+candidate B,Gaia16bud,802.0,0.83
+candidate B,Gaia16bud,806.0,0.721
+candidate B,Gaia16bud,810.0,0.658
+candidate B,Gaia16bud,814.0,0.746
+candidate B,Gaia16bud,818.0,0.834
+candidate B,Gaia17cko,610.0,1.139
+candidate B,Gaia17cko,614.0,1.225
+candidate B,Gaia17cko,618.0,1.595
+candidate B,Gaia17cko,622.0,1.664
+candidate B,Gaia17cko,626.0,1.534
+candidate B,Gaia17cko,630.0,1.701
+candidate B,Gaia17cko,634.0,1.939
+candidate B,Gaia17cko,638.0,2.05
+candidate B,Gaia17cko,642.0,2.163
+candidate B,Gaia17cko,646.0,2.407
+candidate B,Gaia17cko,650.0,2.681
+candidate B,Gaia17cko,654.0,3.239
+candidate B,Gaia17cko,658.0,3.731
+candidate B,Gaia17cko,662.0,3.719
+candidate B,Gaia17cko,666.0,3.688
+candidate B,Gaia17cko,670.0,3.227
+candidate B,Gaia17cko,674.0,2.766
+candidate B,Gaia17cko,678.0,2.233
+candidate B,Gaia17cko,682.0,1.698
+candidate B,Gaia17cko,686.0,1.365
+candidate B,Gaia17cko,690.0,1.098
+candidate B,Gaia17cko,694.0,1.007
+candidate B,Gaia17cko,698.0,1.077
+candidate B,Gaia17cko,702.0,1.139
+candidate B,Gaia17cko,706.0,1.173
+candidate B,Gaia17cko,710.0,1.207
+candidate B,Gaia17cko,714.0,1.276
+candidate B,Gaia17cko,718.0,1.35
+candidate B,Gaia17cko,722.0,1.318
+candidate B,Gaia17cko,726.0,1.166
+candidate B,Gaia17cko,730.0,1.02
+candidate B,Gaia17cko,734.0,1.043
+candidate B,Gaia17cko,738.0,1.065
+candidate B,Gaia17cko,742.0,0.993
+candidate B,Gaia17cko,746.0,0.847
+candidate B,Gaia17cko,750.0,0.7
+candidate B,Gaia17cko,754.0,0.697
+candidate B,Gaia17cko,758.0,0.709
+candidate B,Gaia17cko,762.0,0.717
+candidate B,Gaia17cko,766.0,0.71
+candidate B,Gaia17cko,770.0,0.703
+candidate B,Gaia17cko,774.0,0.684
+candidate B,Gaia17cko,778.0,0.657
+candidate B,Gaia17cko,782.0,0.629
+candidate B,Gaia17cko,786.0,0.649
+candidate B,Gaia17cko,790.0,0.682
+candidate B,Gaia17cko,794.0,0.715
+candidate B,Gaia17cko,798.0,0.743
+candidate B,Gaia17cko,802.0,0.771
+candidate B,Gaia17cko,806.0,0.799
+candidate B,Gaia17cko,810.0,0.901
+candidate B,Gaia17cko,814.0,1.003
+candidate B,Gaia17cko,818.0,1.106
+candidate B,Gaia16bzq,610.0,1.252
+candidate B,Gaia16bzq,614.0,1.274
+candidate B,Gaia16bzq,618.0,1.193
+candidate B,Gaia16bzq,622.0,1.116
+candidate B,Gaia16bzq,626.0,1.129
+candidate B,Gaia16bzq,630.0,1.178
+candidate B,Gaia16bzq,634.0,1.271
+candidate B,Gaia16bzq,638.0,1.302
+candidate B,Gaia16bzq,642.0,1.295
+candidate B,Gaia16bzq,646.0,1.47
+candidate B,Gaia16bzq,650.0,1.699
+candidate B,Gaia16bzq,654.0,1.784
+candidate B,Gaia16bzq,658.0,1.835
+candidate B,Gaia16bzq,662.0,1.682
+candidate B,Gaia16bzq,666.0,1.49
+candidate B,Gaia16bzq,670.0,1.308
+candidate B,Gaia16bzq,674.0,1.127
+candidate B,Gaia16bzq,678.0,1.053
+candidate B,Gaia16bzq,682.0,1.018
+candidate B,Gaia16bzq,686.0,1.004
+candidate B,Gaia16bzq,690.0,1.003
+candidate B,Gaia16bzq,694.0,1.005
+candidate B,Gaia16bzq,698.0,1.012
+candidate B,Gaia16bzq,702.0,1.019
+candidate B,Gaia16bzq,706.0,1.024
+candidate B,Gaia16bzq,710.0,1.029
+candidate B,Gaia16bzq,714.0,1.019
+candidate B,Gaia16bzq,718.0,1.005
+candidate B,Gaia16bzq,722.0,1.003
+candidate B,Gaia16bzq,726.0,1.019
+candidate B,Gaia16bzq,730.0,1.036
+candidate B,Gaia16bzq,734.0,1.015
+candidate B,Gaia16bzq,738.0,0.992
+candidate B,Gaia16bzq,742.0,0.987
+candidate B,Gaia16bzq,746.0,0.997
+candidate B,Gaia16bzq,750.0,1.008
+candidate B,Gaia16bzq,754.0,0.971
+candidate B,Gaia16bzq,758.0,0.932
+candidate B,Gaia16bzq,762.0,0.895
+candidate B,Gaia16bzq,766.0,0.861
+candidate B,Gaia16bzq,770.0,0.827
+candidate B,Gaia16bzq,774.0,0.816
+candidate B,Gaia16bzq,778.0,0.822
+candidate B,Gaia16bzq,782.0,0.828
+candidate B,Gaia16bzq,786.0,0.85
+candidate B,Gaia16bzq,790.0,0.874
+candidate B,Gaia16bzq,794.0,0.894
+candidate B,Gaia16bzq,798.0,0.859
+candidate B,Gaia16bzq,802.0,0.824
+candidate B,Gaia16bzq,806.0,0.792
+candidate B,Gaia16bzq,810.0,0.781
+candidate B,Gaia16bzq,814.0,0.771
+candidate B,Gaia16bzq,818.0,0.756
+candidate B,Gaia19amc,610.0,1.516
+candidate B,Gaia19amc,614.0,1.545
+candidate B,Gaia19amc,618.0,1.215
+candidate B,Gaia19amc,622.0,1.019
+candidate B,Gaia19amc,626.0,0.911
+candidate B,Gaia19amc,630.0,1.234
+candidate B,Gaia19amc,634.0,1.661
+candidate B,Gaia19amc,638.0,2.051
+candidate B,Gaia19amc,642.0,2.435
+candidate B,Gaia19amc,646.0,2.687
+candidate B,Gaia19amc,650.0,2.933
+candidate B,Gaia19amc,654.0,3.114
+candidate B,Gaia19amc,658.0,3.249
+candidate B,Gaia19amc,662.0,3.042
+candidate B,Gaia19amc,666.0,2.823
+candidate B,Gaia19amc,670.0,2.364
+candidate B,Gaia19amc,674.0,1.906
+candidate B,Gaia19amc,678.0,1.582
+candidate B,Gaia19amc,682.0,1.264
+candidate B,Gaia19amc,686.0,1.229
+candidate B,Gaia19amc,690.0,1.287
+candidate B,Gaia19amc,694.0,1.258
+candidate B,Gaia19amc,698.0,1.149
+candidate B,Gaia19amc,702.0,1.069
+candidate B,Gaia19amc,706.0,1.091
+candidate B,Gaia19amc,710.0,1.112
+candidate B,Gaia19amc,714.0,1.108
+candidate B,Gaia19amc,718.0,1.1
+candidate B,Gaia19amc,722.0,1.072
+candidate B,Gaia19amc,726.0,1.019
+candidate B,Gaia19amc,730.0,0.968
+candidate B,Gaia19amc,734.0,0.978
+candidate B,Gaia19amc,738.0,0.988
+candidate B,Gaia19amc,742.0,0.968
+candidate B,Gaia19amc,746.0,0.923
+candidate B,Gaia19amc,750.0,0.879
+candidate B,Gaia19amc,754.0,0.907
+candidate B,Gaia19amc,758.0,0.942
+candidate B,Gaia19amc,762.0,0.978
+candidate B,Gaia19amc,766.0,1.014
+candidate B,Gaia19amc,770.0,1.05
+candidate B,Gaia19amc,774.0,1.012
+candidate B,Gaia19amc,778.0,0.918
+candidate B,Gaia19amc,782.0,0.823
+candidate B,Gaia19amc,786.0,0.825
+candidate B,Gaia19amc,790.0,0.855
+candidate B,Gaia19amc,794.0,0.885
+candidate B,Gaia19amc,798.0,0.917
+candidate B,Gaia19amc,802.0,0.949
+candidate B,Gaia19amc,806.0,0.982
+candidate B,Gaia19amc,810.0,0.977
+candidate B,Gaia19amc,814.0,0.971
+candidate B,Gaia19amc,818.0,0.965
+candidate B,Gaia19atx,610.0,2.005
+candidate B,Gaia19atx,614.0,1.968
+candidate B,Gaia19atx,618.0,1.942
+candidate B,Gaia19atx,622.0,1.923
+candidate B,Gaia19atx,626.0,1.907
+candidate B,Gaia19atx,630.0,1.931
+candidate B,Gaia19atx,634.0,1.964
+candidate B,Gaia19atx,638.0,2.302
+candidate B,Gaia19atx,642.0,2.64
+candidate B,Gaia19atx,646.0,2.77
+candidate B,Gaia19atx,650.0,2.933
+candidate B,Gaia19atx,654.0,3.397
+candidate B,Gaia19atx,658.0,3.775
+candidate B,Gaia19atx,662.0,3.497
+candidate B,Gaia19atx,666.0,3.205
+candidate B,Gaia19atx,670.0,2.636
+candidate B,Gaia19atx,674.0,2.068
+candidate B,Gaia19atx,678.0,1.824
+candidate B,Gaia19atx,682.0,1.595
+candidate B,Gaia19atx,686.0,1.482
+candidate B,Gaia19atx,690.0,1.405
+candidate B,Gaia19atx,694.0,1.352
+candidate B,Gaia19atx,698.0,1.321
+candidate B,Gaia19atx,702.0,1.299
+candidate B,Gaia19atx,706.0,1.308
+candidate B,Gaia19atx,710.0,1.317
+candidate B,Gaia19atx,714.0,1.334
+candidate B,Gaia19atx,718.0,1.353
+candidate B,Gaia19atx,722.0,1.341
+candidate B,Gaia19atx,726.0,1.295
+candidate B,Gaia19atx,730.0,1.245
+candidate B,Gaia19atx,734.0,1.079
+candidate B,Gaia19atx,738.0,0.912
+candidate B,Gaia19atx,742.0,0.822
+candidate B,Gaia19atx,746.0,0.791
+candidate B,Gaia19atx,750.0,0.761
+candidate B,Gaia19atx,754.0,0.77
+candidate B,Gaia19atx,758.0,0.784
+candidate B,Gaia19atx,762.0,0.802
+candidate B,Gaia19atx,766.0,0.838
+candidate B,Gaia19atx,770.0,0.874
+candidate B,Gaia19atx,774.0,0.914
+candidate B,Gaia19atx,778.0,0.955
+candidate B,Gaia19atx,782.0,0.997
+candidate B,Gaia19atx,786.0,1.003
+candidate B,Gaia19atx,790.0,0.997
+candidate B,Gaia19atx,794.0,0.992
+candidate B,Gaia19atx,798.0,0.977
+candidate B,Gaia19atx,802.0,0.961
+candidate B,Gaia19atx,806.0,0.944
+candidate B,Gaia19atx,810.0,0.955
+candidate B,Gaia19atx,814.0,0.967
+candidate B,Gaia19atx,818.0,0.978
+interacting,Gaia18bmg,638.0,1.617
+interacting,Gaia18bmg,642.0,2.201
+interacting,Gaia18bmg,646.0,3.285
+interacting,Gaia18bmg,650.0,4.508
+interacting,Gaia18bmg,654.0,4.062
+interacting,Gaia18bmg,658.0,3.523
+interacting,Gaia18bmg,662.0,2.769
+interacting,Gaia18bmg,666.0,2.062
+interacting,Gaia18bmg,670.0,1.479
+interacting,Gaia18bmg,674.0,1.064
+interacting,Gaia18bmg,678.0,0.996
+interacting,Gaia18bmg,682.0,1.015
+interacting,Gaia18bmg,686.0,1.261
+interacting,Gaia18bmg,690.0,1.386
+interacting,Gaia18bmg,694.0,1.076
+interacting,Gaia18bmg,698.0,0.807
+interacting,Gaia18bmg,702.0,0.857
+interacting,Gaia18bmg,706.0,0.907
+interacting,Gaia18bmg,710.0,0.7
+interacting,Gaia18bmg,714.0,0.469
+interacting,Gaia18bmg,718.0,0.594
+interacting,Gaia18bmg,722.0,0.871
+interacting,Gaia18bmg,726.0,1.071
+interacting,Gaia18bmg,730.0,1.137
+interacting,Gaia18bmg,734.0,1.202
+interacting,Gaia18bmg,738.0,1.221
+interacting,Gaia18bmg,742.0,1.239
+interacting,Gaia18bmg,746.0,1.135
+interacting,Gaia18bmg,750.0,0.934
+interacting,Gaia18bmg,754.0,0.752
+interacting,Gaia18bmg,758.0,0.851
+interacting,Gaia18bmg,762.0,0.95
+interacting,Gaia18bmg,766.0,1.102
+interacting,Gaia18bmg,770.0,1.303
+interacting,Gaia18bmg,774.0,1.504
+interacting,Gaia18bmg,778.0,1.291
+interacting,Gaia18bmg,782.0,1.05
+interacting,Gaia18bmg,786.0,0.876
+interacting,Gaia18bmg,790.0,0.854
+interacting,Gaia18bmg,794.0,0.832
+interacting,Gaia18bmg,798.0,0.816
+interacting,Gaia18bmg,802.0,0.807
+interacting,Gaia18bmg,806.0,0.798
+interacting,Gaia18bmg,810.0,0.738
+interacting,Gaia18bmg,814.0,0.647
+interacting,Gaia18bmg,818.0,0.557
+interacting,Gaia17cha,614.0,1.824
+interacting,Gaia17cha,618.0,2.129
+interacting,Gaia17cha,622.0,2.15
+interacting,Gaia17cha,626.0,2.225
+interacting,Gaia17cha,630.0,2.402
+interacting,Gaia17cha,634.0,2.414
+interacting,Gaia17cha,638.0,2.327
+interacting,Gaia17cha,642.0,3.379
+interacting,Gaia17cha,646.0,4.727
+interacting,Gaia17cha,650.0,4.944
+interacting,Gaia17cha,654.0,5.067
+interacting,Gaia17cha,658.0,4.562
+interacting,Gaia17cha,662.0,4.026
+interacting,Gaia17cha,666.0,3.277
+interacting,Gaia17cha,670.0,2.521
+interacting,Gaia17cha,674.0,2.059
+interacting,Gaia17cha,678.0,1.611
+interacting,Gaia17cha,682.0,1.467
+interacting,Gaia17cha,686.0,1.38
+interacting,Gaia17cha,690.0,1.312
+interacting,Gaia17cha,694.0,1.251
+interacting,Gaia17cha,698.0,1.254
+interacting,Gaia17cha,702.0,1.327
+interacting,Gaia17cha,706.0,1.36
+interacting,Gaia17cha,710.0,1.227
+interacting,Gaia17cha,714.0,1.095
+interacting,Gaia17cha,718.0,1.071
+interacting,Gaia17cha,722.0,1.065
+interacting,Gaia17cha,726.0,1.059
+interacting,Gaia17cha,730.0,1.052
+interacting,Gaia17cha,734.0,1.044
+interacting,Gaia17cha,738.0,1.015
+interacting,Gaia17cha,742.0,0.985
+interacting,Gaia17cha,746.0,0.959
+interacting,Gaia17cha,750.0,0.935
+interacting,Gaia17cha,754.0,0.911
+interacting,Gaia17cha,758.0,0.918
+interacting,Gaia17cha,762.0,0.924
+interacting,Gaia17cha,766.0,0.927
+interacting,Gaia17cha,770.0,0.919
+interacting,Gaia17cha,774.0,0.912
+interacting,Gaia17cha,778.0,0.922
+interacting,Gaia17cha,782.0,0.946
+interacting,Gaia17cha,786.0,0.971
+interacting,Gaia17cha,790.0,0.953
+interacting,Gaia17cha,794.0,0.929
+interacting,Gaia17cha,798.0,0.904
+interacting,Gaia17cha,802.0,0.918
+interacting,Gaia17cha,806.0,0.933
+interacting,Gaia17cha,810.0,0.943
+interacting,Gaia17cha,814.0,0.922
+interacting,Gaia17cha,818.0,0.9
+interacting,Gaia18awc,622.0,1.913
+interacting,Gaia18awc,626.0,1.958
+interacting,Gaia18awc,630.0,2.332
+interacting,Gaia18awc,634.0,2.808
+interacting,Gaia18awc,638.0,3.43
+interacting,Gaia18awc,642.0,4.078
+interacting,Gaia18awc,646.0,4.804
+interacting,Gaia18awc,650.0,5.338
+interacting,Gaia18awc,654.0,5.57
+interacting,Gaia18awc,658.0,5.434
+interacting,Gaia18awc,662.0,4.918
+interacting,Gaia18awc,666.0,4.161
+interacting,Gaia18awc,670.0,3.154
+interacting,Gaia18awc,674.0,2.406
+interacting,Gaia18awc,678.0,1.935
+interacting,Gaia18awc,682.0,1.573
+interacting,Gaia18awc,686.0,1.354
+interacting,Gaia18awc,690.0,1.216
+interacting,Gaia18awc,694.0,1.277
+interacting,Gaia18awc,698.0,1.327
+interacting,Gaia18awc,702.0,1.295
+interacting,Gaia18awc,706.0,1.263
+interacting,Gaia18awc,710.0,1.143
+interacting,Gaia18awc,714.0,1.007
+interacting,Gaia18awc,718.0,0.993
+interacting,Gaia18awc,722.0,1.081
+interacting,Gaia18awc,726.0,1.135
+interacting,Gaia18awc,730.0,1.026
+interacting,Gaia18awc,734.0,0.916
+interacting,Gaia18awc,738.0,0.956
+interacting,Gaia18awc,742.0,1.053
+interacting,Gaia18awc,746.0,1.109
+interacting,Gaia18awc,750.0,1.042
+interacting,Gaia18awc,754.0,0.976
+interacting,Gaia18awc,758.0,0.957
+interacting,Gaia18awc,762.0,0.956
+interacting,Gaia18awc,766.0,0.958
+interacting,Gaia18awc,770.0,0.97
+interacting,Gaia18awc,774.0,0.982
+interacting,Gaia18awc,778.0,0.972
+interacting,Gaia18awc,782.0,0.931
+interacting,Gaia18awc,786.0,0.89
+interacting,Gaia18awc,790.0,0.901
+interacting,Gaia18awc,794.0,0.943
+interacting,Gaia18awc,798.0,0.985
+interacting,Gaia18awc,802.0,1.016
+interacting,Gaia18awc,806.0,1.046
+interacting,Gaia18awc,810.0,1.076
+interacting,Gaia18awc,814.0,1.095
+interacting,Gaia18awc,818.0,1.114
+interacting,Gaia18azt,610.0,1.502
+interacting,Gaia18azt,614.0,1.488
+interacting,Gaia18azt,618.0,1.57
+interacting,Gaia18azt,622.0,1.694
+interacting,Gaia18azt,626.0,1.722
+interacting,Gaia18azt,630.0,1.774
+interacting,Gaia18azt,634.0,1.914
+interacting,Gaia18azt,638.0,2.06
+interacting,Gaia18azt,642.0,2.215
+interacting,Gaia18azt,646.0,2.381
+interacting,Gaia18azt,650.0,2.558
+interacting,Gaia18azt,654.0,2.62
+interacting,Gaia18azt,658.0,2.605
+interacting,Gaia18azt,662.0,2.364
+interacting,Gaia18azt,666.0,1.988
+interacting,Gaia18azt,670.0,1.648
+interacting,Gaia18azt,674.0,1.331
+interacting,Gaia18azt,678.0,1.116
+interacting,Gaia18azt,682.0,1.001
+interacting,Gaia18azt,686.0,0.941
+interacting,Gaia18azt,690.0,0.966
+interacting,Gaia18azt,694.0,0.984
+interacting,Gaia18azt,698.0,0.962
+interacting,Gaia18azt,702.0,0.94
+interacting,Gaia18azt,706.0,0.954
+interacting,Gaia18azt,710.0,0.973
+interacting,Gaia18azt,714.0,1.005
+interacting,Gaia18azt,718.0,1.047
+interacting,Gaia18azt,722.0,1.083
+interacting,Gaia18azt,726.0,1.093
+interacting,Gaia18azt,730.0,1.102
+interacting,Gaia18azt,734.0,1.101
+interacting,Gaia18azt,738.0,1.095
+interacting,Gaia18azt,742.0,1.091
+interacting,Gaia18azt,746.0,1.087
+interacting,Gaia18azt,750.0,1.084
+interacting,Gaia18azt,754.0,1.06
+interacting,Gaia18azt,758.0,1.027
+interacting,Gaia18azt,762.0,0.995
+interacting,Gaia18azt,766.0,0.957
+interacting,Gaia18azt,770.0,0.918
+interacting,Gaia18azt,774.0,0.882
+interacting,Gaia18azt,778.0,0.848
+interacting,Gaia18azt,782.0,0.814
+interacting,Gaia18azt,786.0,0.797
+interacting,Gaia18azt,790.0,0.79
+interacting,Gaia18azt,794.0,0.782
+interacting,Gaia18azt,798.0,0.775
+interacting,Gaia18azt,802.0,0.768
+interacting,Gaia18azt,806.0,0.761
+interacting,Gaia18azt,810.0,0.764
+interacting,Gaia18azt,814.0,0.768
+interacting,Gaia18azt,818.0,0.773
+interacting,Gaia19cag,650.0,1.761
+interacting,Gaia19cag,654.0,1.853
+interacting,Gaia19cag,658.0,1.696
+interacting,Gaia19cag,662.0,1.505
+interacting,Gaia19cag,666.0,1.252
+interacting,Gaia19cag,670.0,1.042
+interacting,Gaia19cag,674.0,0.981
+interacting,Gaia19cag,678.0,0.937
+interacting,Gaia19cag,682.0,0.933
+interacting,Gaia19cag,686.0,0.931
+interacting,Gaia19cag,690.0,0.932
+interacting,Gaia19cag,694.0,0.931
+interacting,Gaia19cag,698.0,0.921
+interacting,Gaia19cag,702.0,0.918
+interacting,Gaia19cag,706.0,0.975
+interacting,Gaia19cag,710.0,1.032
+interacting,Gaia19cag,714.0,1.069
+interacting,Gaia19cag,718.0,1.107
+interacting,Gaia19cag,722.0,1.125
+interacting,Gaia19cag,726.0,1.136
+interacting,Gaia19cag,730.0,1.132
+interacting,Gaia19cag,734.0,1.114
+interacting,Gaia19cag,738.0,1.097
+interacting,Gaia19cag,742.0,1.096
+interacting,Gaia19cag,746.0,1.094
+interacting,Gaia19cag,750.0,1.062
+interacting,Gaia19cag,754.0,1.017
+interacting,Gaia19cag,758.0,0.981
+interacting,Gaia19cag,762.0,0.982
+interacting,Gaia19cag,766.0,0.983
+interacting,Gaia19cag,770.0,0.982
+interacting,Gaia19cag,774.0,0.98
+interacting,Gaia19cag,778.0,0.977
+interacting,Gaia19cag,782.0,0.966
+interacting,Gaia19cag,786.0,0.956
+interacting,Gaia19cag,790.0,0.96
+interacting,Gaia19cag,794.0,0.982
+interacting,Gaia19cag,798.0,1.004
+interacting,Gaia19cag,802.0,1.023
+interacting,Gaia19cag,806.0,1.04
+interacting,Gaia19cag,810.0,1.057
+interacting,Gaia19cag,814.0,1.063
+interacting,Gaia19cag,818.0,1.067
+interacting,Gaia17ccy,646.0,3.379
+interacting,Gaia17ccy,650.0,4.056
+interacting,Gaia17ccy,654.0,4.363
+interacting,Gaia17ccy,658.0,4.373
+interacting,Gaia17ccy,662.0,3.878
+interacting,Gaia17ccy,666.0,3.185
+interacting,Gaia17ccy,670.0,2.499
+interacting,Gaia17ccy,674.0,1.813
+interacting,Gaia17ccy,678.0,1.51
+interacting,Gaia17ccy,682.0,1.218
+interacting,Gaia17ccy,686.0,1.193
+interacting,Gaia17ccy,690.0,1.169
+interacting,Gaia17ccy,694.0,1.172
+interacting,Gaia17ccy,698.0,1.178
+interacting,Gaia17ccy,702.0,1.192
+interacting,Gaia17ccy,706.0,1.208
+interacting,Gaia17ccy,710.0,1.178
+interacting,Gaia17ccy,714.0,1.128
+interacting,Gaia17ccy,718.0,1.092
+interacting,Gaia17ccy,722.0,1.072
+interacting,Gaia17ccy,726.0,1.054
+interacting,Gaia17ccy,730.0,1.041
+interacting,Gaia17ccy,734.0,1.029
+interacting,Gaia17ccy,738.0,1.01
+interacting,Gaia17ccy,742.0,0.99
+interacting,Gaia17ccy,746.0,0.978
+interacting,Gaia17ccy,750.0,0.975
+interacting,Gaia17ccy,754.0,0.973
+interacting,Gaia17ccy,758.0,0.959
+interacting,Gaia17ccy,762.0,0.944
+interacting,Gaia17ccy,766.0,0.933
+interacting,Gaia17ccy,770.0,0.926
+interacting,Gaia17ccy,774.0,0.919
+interacting,Gaia17ccy,778.0,0.917
+interacting,Gaia17ccy,782.0,0.916
+interacting,Gaia17ccy,786.0,0.923
+interacting,Gaia17ccy,790.0,0.953
+interacting,Gaia17ccy,794.0,0.982
+interacting,Gaia17ccy,798.0,0.98
+interacting,Gaia17ccy,802.0,0.957
+interacting,Gaia17ccy,806.0,0.933
+interacting,Gaia17ccy,810.0,0.936
+interacting,Gaia17ccy,814.0,0.948
+interacting,Gaia17ccy,818.0,0.961
+interacting,Gaia15aev,642.0,1.857
+interacting,Gaia15aev,646.0,1.867
+interacting,Gaia15aev,650.0,1.959
+interacting,Gaia15aev,654.0,1.991
+interacting,Gaia15aev,658.0,1.849
+interacting,Gaia15aev,662.0,1.74
+interacting,Gaia15aev,666.0,1.671
+interacting,Gaia15aev,670.0,1.511
+interacting,Gaia15aev,674.0,1.276
+interacting,Gaia15aev,678.0,1.198
+interacting,Gaia15aev,682.0,1.234
+interacting,Gaia15aev,686.0,1.237
+interacting,Gaia15aev,690.0,1.212
+interacting,Gaia15aev,694.0,1.159
+interacting,Gaia15aev,698.0,1.075
+interacting,Gaia15aev,702.0,1.018
+interacting,Gaia15aev,706.0,1.012
+interacting,Gaia15aev,710.0,1.016
+interacting,Gaia15aev,714.0,1.08
+interacting,Gaia15aev,718.0,1.144
+interacting,Gaia15aev,722.0,1.126
+interacting,Gaia15aev,726.0,1.099
+interacting,Gaia15aev,730.0,1.065
+interacting,Gaia15aev,734.0,1.023
+interacting,Gaia15aev,738.0,0.991
+interacting,Gaia15aev,742.0,0.997
+interacting,Gaia15aev,746.0,1.003
+interacting,Gaia15aev,750.0,0.974
+interacting,Gaia15aev,754.0,0.933
+interacting,Gaia15aev,758.0,0.904
+interacting,Gaia15aev,762.0,0.919
+interacting,Gaia15aev,766.0,0.934
+interacting,Gaia15aev,770.0,0.923
+interacting,Gaia15aev,774.0,0.899
+interacting,Gaia15aev,778.0,0.876
+interacting,Gaia15aev,782.0,0.856
+interacting,Gaia15aev,786.0,0.836
+interacting,Gaia15aev,790.0,0.815
+interacting,Gaia15aev,794.0,0.793
+interacting,Gaia15aev,798.0,0.771
+interacting,Gaia15aev,802.0,0.774
+interacting,Gaia15aev,806.0,0.795
+interacting,Gaia15aev,810.0,0.815
+interacting,Gaia15aev,814.0,0.822
+interacting,Gaia15aev,818.0,0.823
+interacting,Gaia17dkh,646.0,0.943
+interacting,Gaia17dkh,650.0,0.898
+interacting,Gaia17dkh,654.0,0.86
+interacting,Gaia17dkh,658.0,0.842
+interacting,Gaia17dkh,662.0,0.887
+interacting,Gaia17dkh,666.0,1.028
+interacting,Gaia17dkh,670.0,1.111
+interacting,Gaia17dkh,674.0,1.15
+interacting,Gaia17dkh,678.0,1.186
+interacting,Gaia17dkh,682.0,1.221
+interacting,Gaia17dkh,686.0,1.201
+interacting,Gaia17dkh,690.0,1.154
+interacting,Gaia17dkh,694.0,1.147
+interacting,Gaia17dkh,698.0,1.172
+interacting,Gaia17dkh,702.0,1.164
+interacting,Gaia17dkh,706.0,1.123
+interacting,Gaia17dkh,710.0,1.087
+interacting,Gaia17dkh,714.0,1.059
+interacting,Gaia17dkh,718.0,1.031
+interacting,Gaia17dkh,722.0,1.005
+interacting,Gaia17dkh,726.0,0.978
+interacting,Gaia17dkh,730.0,0.963
+interacting,Gaia17dkh,734.0,0.948
+interacting,Gaia17dkh,738.0,0.95
+interacting,Gaia17dkh,742.0,0.967
+interacting,Gaia17dkh,746.0,0.983
+interacting,Gaia17dkh,750.0,0.995
+interacting,Gaia17dkh,754.0,1.007
+interacting,Gaia17dkh,758.0,1.011
+interacting,Gaia17dkh,762.0,1.01
+interacting,Gaia17dkh,766.0,1.007
+interacting,Gaia17dkh,770.0,0.983
+interacting,Gaia17dkh,774.0,0.959
+interacting,Gaia17dkh,778.0,0.926
+interacting,Gaia17dkh,782.0,0.883
+interacting,Gaia17dkh,786.0,0.84
+interacting,Gaia17dkh,790.0,0.889
+interacting,Gaia17dkh,794.0,0.952
+interacting,Gaia17dkh,798.0,0.996
+interacting,Gaia17dkh,802.0,0.957
+interacting,Gaia17dkh,806.0,0.918
+interacting,Gaia17dkh,810.0,0.904
+interacting,Gaia17dkh,814.0,0.939
+interacting,Gaia17dkh,818.0,0.975
+interacting,Gaia19dgz,634.0,1.658
+interacting,Gaia19dgz,638.0,1.835
+interacting,Gaia19dgz,642.0,2.181
+interacting,Gaia19dgz,646.0,2.564
+interacting,Gaia19dgz,650.0,3.035
+interacting,Gaia19dgz,654.0,3.217
+interacting,Gaia19dgz,658.0,3.127
+interacting,Gaia19dgz,662.0,2.747
+interacting,Gaia19dgz,666.0,2.193
+interacting,Gaia19dgz,670.0,1.789
+interacting,Gaia19dgz,674.0,1.451
+interacting,Gaia19dgz,678.0,1.311
+interacting,Gaia19dgz,682.0,1.271
+interacting,Gaia19dgz,686.0,1.232
+interacting,Gaia19dgz,690.0,1.192
+interacting,Gaia19dgz,694.0,1.183
+interacting,Gaia19dgz,698.0,1.2
+interacting,Gaia19dgz,702.0,1.198
+interacting,Gaia19dgz,706.0,1.161
+interacting,Gaia19dgz,710.0,1.125
+interacting,Gaia19dgz,714.0,1.094
+interacting,Gaia19dgz,718.0,1.064
+interacting,Gaia19dgz,722.0,1.062
+interacting,Gaia19dgz,726.0,1.064
+interacting,Gaia19dgz,730.0,1.05
+interacting,Gaia19dgz,734.0,1.019
+interacting,Gaia19dgz,738.0,0.987
+interacting,Gaia19dgz,742.0,0.942
+interacting,Gaia19dgz,746.0,0.898
+interacting,Gaia19dgz,750.0,0.913
+interacting,Gaia19dgz,754.0,0.968
+interacting,Gaia19dgz,758.0,1.013
+interacting,Gaia19dgz,762.0,0.922
+interacting,Gaia19dgz,766.0,0.831
+interacting,Gaia19dgz,770.0,0.802
+interacting,Gaia19dgz,774.0,0.832
+interacting,Gaia19dgz,778.0,0.862
+interacting,Gaia19dgz,782.0,0.846
+interacting,Gaia19dgz,786.0,0.824
+interacting,Gaia19dgz,790.0,0.807
+interacting,Gaia19dgz,794.0,0.823
+interacting,Gaia19dgz,798.0,0.839
+interacting,Gaia19dgz,802.0,0.849
+interacting,Gaia19dgz,806.0,0.841
+interacting,Gaia19dgz,810.0,0.833
+interacting,Gaia19dgz,814.0,0.831
+interacting,Gaia19dgz,818.0,0.836
+interacting,Gaia16bug,626.0,1.624
+interacting,Gaia16bug,630.0,1.512
+interacting,Gaia16bug,634.0,1.826
+interacting,Gaia16bug,638.0,2.42
+interacting,Gaia16bug,642.0,2.482
+interacting,Gaia16bug,646.0,2.577
+interacting,Gaia16bug,650.0,4.833
+interacting,Gaia16bug,654.0,6.289
+interacting,Gaia16bug,658.0,4.41
+interacting,Gaia16bug,662.0,2.982
+interacting,Gaia16bug,666.0,2.713
+interacting,Gaia16bug,670.0,2.467
+interacting,Gaia16bug,674.0,2.285
+interacting,Gaia16bug,678.0,2.021
+interacting,Gaia16bug,682.0,1.498
+interacting,Gaia16bug,686.0,1.059
+interacting,Gaia16bug,690.0,1.007
+interacting,Gaia16bug,694.0,0.964
+interacting,Gaia16bug,698.0,1.399
+interacting,Gaia16bug,702.0,1.834
+interacting,Gaia16bug,706.0,1.537
+interacting,Gaia16bug,710.0,1.101
+interacting,Gaia16bug,714.0,0.876
+interacting,Gaia16bug,718.0,0.825
+interacting,Gaia16bug,722.0,0.792
+interacting,Gaia16bug,726.0,0.822
+interacting,Gaia16bug,730.0,0.852
+interacting,Gaia16bug,734.0,0.87
+interacting,Gaia16bug,738.0,0.885
+interacting,Gaia16bug,742.0,0.957
+interacting,Gaia16bug,746.0,1.128
+interacting,Gaia16bug,750.0,1.298
+interacting,Gaia16bug,754.0,1.277
+interacting,Gaia16bug,758.0,1.227
+interacting,Gaia16bug,762.0,1.188
+interacting,Gaia16bug,766.0,1.171
+interacting,Gaia16bug,770.0,1.154
+interacting,Gaia16bug,774.0,1.036
+interacting,Gaia16bug,778.0,0.886
+interacting,Gaia16bug,782.0,0.736
+interacting,Gaia16bug,786.0,0.757
+interacting,Gaia16bug,790.0,0.781
+interacting,Gaia16bug,794.0,0.786
+interacting,Gaia16bug,798.0,0.69
+interacting,Gaia16bug,802.0,0.595
+interacting,Gaia16bug,806.0,0.512
+interacting,Gaia16bug,810.0,0.446
+interacting,Gaia16bug,814.0,0.38
+interacting,Gaia16bug,818.0,0.518
+interacting,Gaia19aup,638.0,3.108
+interacting,Gaia19aup,642.0,3.663
+interacting,Gaia19aup,646.0,4.538
+interacting,Gaia19aup,650.0,5.618
+interacting,Gaia19aup,654.0,5.798
+interacting,Gaia19aup,658.0,5.747
+interacting,Gaia19aup,662.0,4.644
+interacting,Gaia19aup,666.0,3.556
+interacting,Gaia19aup,670.0,2.61
+interacting,Gaia19aup,674.0,1.773
+interacting,Gaia19aup,678.0,1.575
+interacting,Gaia19aup,682.0,1.391
+interacting,Gaia19aup,686.0,1.33
+interacting,Gaia19aup,690.0,1.267
+interacting,Gaia19aup,694.0,1.166
+interacting,Gaia19aup,698.0,1.064
+interacting,Gaia19aup,702.0,1.009
+interacting,Gaia19aup,706.0,0.957
+interacting,Gaia19aup,710.0,0.925
+interacting,Gaia19aup,714.0,0.901
+interacting,Gaia19aup,718.0,0.924
+interacting,Gaia19aup,722.0,0.992
+interacting,Gaia19aup,726.0,1.065
+interacting,Gaia19aup,730.0,1.16
+interacting,Gaia19aup,734.0,1.256
+interacting,Gaia19aup,738.0,1.299
+interacting,Gaia19aup,742.0,1.329
+interacting,Gaia19aup,746.0,1.304
+interacting,Gaia19aup,750.0,1.179
+interacting,Gaia19aup,754.0,1.055
+interacting,Gaia19aup,758.0,1.008
+interacting,Gaia19aup,762.0,0.974
+interacting,Gaia19aup,766.0,0.922
+interacting,Gaia19aup,770.0,0.828
+interacting,Gaia19aup,774.0,0.734
+interacting,Gaia19aup,778.0,0.785
+interacting,Gaia19aup,782.0,0.891
+interacting,Gaia19aup,786.0,0.982
+interacting,Gaia19aup,790.0,0.947
+interacting,Gaia19aup,794.0,0.911
+interacting,Gaia19aup,798.0,0.874
+interacting,Gaia19aup,802.0,0.832
+interacting,Gaia19aup,806.0,0.79
+interacting,Gaia19aup,810.0,0.794
+interacting,Gaia19aup,814.0,0.865
+interacting,Gaia19aup,818.0,0.936
+interacting,Gaia17cji,634.0,2.353
+interacting,Gaia17cji,638.0,2.851
+interacting,Gaia17cji,642.0,3.779
+interacting,Gaia17cji,646.0,4.839
+interacting,Gaia17cji,650.0,5.812
+interacting,Gaia17cji,654.0,6.499
+interacting,Gaia17cji,658.0,5.922
+interacting,Gaia17cji,662.0,5.147
+interacting,Gaia17cji,666.0,3.891
+interacting,Gaia17cji,670.0,2.844
+interacting,Gaia17cji,674.0,2.176
+interacting,Gaia17cji,678.0,1.621
+interacting,Gaia17cji,682.0,1.308
+interacting,Gaia17cji,686.0,1.074
+interacting,Gaia17cji,690.0,1.054
+interacting,Gaia17cji,694.0,1.033
+interacting,Gaia17cji,698.0,1.011
+interacting,Gaia17cji,702.0,0.989
+interacting,Gaia17cji,706.0,1.015
+interacting,Gaia17cji,710.0,1.041
+interacting,Gaia17cji,714.0,1.059
+interacting,Gaia17cji,718.0,1.074
+interacting,Gaia17cji,722.0,1.1
+interacting,Gaia17cji,726.0,1.139
+interacting,Gaia17cji,730.0,1.17
+interacting,Gaia17cji,734.0,1.143
+interacting,Gaia17cji,738.0,1.117
+interacting,Gaia17cji,742.0,1.051
+interacting,Gaia17cji,746.0,0.968
+interacting,Gaia17cji,750.0,0.898
+interacting,Gaia17cji,754.0,0.875
+interacting,Gaia17cji,758.0,0.852
+interacting,Gaia17cji,762.0,0.857
+interacting,Gaia17cji,766.0,0.874
+interacting,Gaia17cji,770.0,0.888
+interacting,Gaia17cji,774.0,0.869
+interacting,Gaia17cji,778.0,0.851
+interacting,Gaia17cji,782.0,0.82
+interacting,Gaia17cji,786.0,0.777
+interacting,Gaia17cji,790.0,0.734
+interacting,Gaia17cji,794.0,0.728
+interacting,Gaia17cji,798.0,0.739
+interacting,Gaia17cji,802.0,0.749
+interacting,Gaia17cji,806.0,0.74
+interacting,Gaia17cji,810.0,0.727
+interacting,Gaia17cji,814.0,0.719
+interacting,Gaia17cji,818.0,0.76
+interacting,Gaia17cyk,618.0,2.106
+interacting,Gaia17cyk,622.0,2.109
+interacting,Gaia17cyk,626.0,2.126
+interacting,Gaia17cyk,630.0,2.156
+interacting,Gaia17cyk,634.0,2.268
+interacting,Gaia17cyk,638.0,2.408
+interacting,Gaia17cyk,642.0,2.671
+interacting,Gaia17cyk,646.0,2.955
+interacting,Gaia17cyk,650.0,3.358
+interacting,Gaia17cyk,654.0,3.609
+interacting,Gaia17cyk,658.0,3.448
+interacting,Gaia17cyk,662.0,3.158
+interacting,Gaia17cyk,666.0,2.535
+interacting,Gaia17cyk,670.0,2.011
+interacting,Gaia17cyk,674.0,1.745
+interacting,Gaia17cyk,678.0,1.525
+interacting,Gaia17cyk,682.0,1.45
+interacting,Gaia17cyk,686.0,1.372
+interacting,Gaia17cyk,690.0,1.278
+interacting,Gaia17cyk,694.0,1.183
+interacting,Gaia17cyk,698.0,1.206
+interacting,Gaia17cyk,702.0,1.235
+interacting,Gaia17cyk,706.0,1.204
+interacting,Gaia17cyk,710.0,1.146
+interacting,Gaia17cyk,714.0,1.111
+interacting,Gaia17cyk,718.0,1.112
+interacting,Gaia17cyk,722.0,1.113
+interacting,Gaia17cyk,726.0,1.087
+interacting,Gaia17cyk,730.0,1.062
+interacting,Gaia17cyk,734.0,1.037
+interacting,Gaia17cyk,738.0,1.011
+interacting,Gaia17cyk,742.0,0.989
+interacting,Gaia17cyk,746.0,0.986
+interacting,Gaia17cyk,750.0,0.983
+interacting,Gaia17cyk,754.0,0.961
+interacting,Gaia17cyk,758.0,0.928
+interacting,Gaia17cyk,762.0,0.898
+interacting,Gaia17cyk,766.0,0.911
+interacting,Gaia17cyk,770.0,0.924
+interacting,Gaia17cyk,774.0,0.921
+interacting,Gaia17cyk,778.0,0.887
+interacting,Gaia17cyk,782.0,0.852
+interacting,Gaia17cyk,786.0,0.832
+interacting,Gaia17cyk,790.0,0.824
+interacting,Gaia17cyk,794.0,0.817
+interacting,Gaia17cyk,798.0,0.827
+interacting,Gaia17cyk,802.0,0.839
+interacting,Gaia17cyk,806.0,0.852
+interacting,Gaia17cyk,810.0,0.867
+interacting,Gaia17cyk,814.0,0.882
+interacting,Gaia17cyk,818.0,0.897
+interacting,Gaia18dii,638.0,4.17
+interacting,Gaia18dii,642.0,5.207
+interacting,Gaia18dii,646.0,7.063
+interacting,Gaia18dii,650.0,8.882
+interacting,Gaia18dii,654.0,9.194
+interacting,Gaia18dii,658.0,8.863
+interacting,Gaia18dii,662.0,6.954
+interacting,Gaia18dii,666.0,5.199
+interacting,Gaia18dii,670.0,3.686
+interacting,Gaia18dii,674.0,2.642
+interacting,Gaia18dii,678.0,2.188
+interacting,Gaia18dii,682.0,1.833
+interacting,Gaia18dii,686.0,1.631
+interacting,Gaia18dii,690.0,1.479
+interacting,Gaia18dii,694.0,1.428
+interacting,Gaia18dii,698.0,1.372
+interacting,Gaia18dii,702.0,1.305
+interacting,Gaia18dii,706.0,1.237
+interacting,Gaia18dii,710.0,1.149
+interacting,Gaia18dii,714.0,1.061
+interacting,Gaia18dii,718.0,1.033
+interacting,Gaia18dii,722.0,1.018
+interacting,Gaia18dii,726.0,0.988
+interacting,Gaia18dii,730.0,0.941
+interacting,Gaia18dii,734.0,0.9
+interacting,Gaia18dii,738.0,0.893
+interacting,Gaia18dii,742.0,0.886
+interacting,Gaia18dii,746.0,0.906
+interacting,Gaia18dii,750.0,0.938
+interacting,Gaia18dii,754.0,0.963
+interacting,Gaia18dii,758.0,0.955
+interacting,Gaia18dii,762.0,0.947
+interacting,Gaia18dii,766.0,0.961
+interacting,Gaia18dii,770.0,0.987
+interacting,Gaia18dii,774.0,1.012
+interacting,Gaia18dii,778.0,1.02
+interacting,Gaia18dii,782.0,1.028
+interacting,Gaia18dii,786.0,1.028
+interacting,Gaia18dii,790.0,1.018
+interacting,Gaia18dii,794.0,1.007
+interacting,Gaia18dii,798.0,0.983
+interacting,Gaia18dii,802.0,0.95
+interacting,Gaia18dii,806.0,0.917
+interacting,Gaia18dii,810.0,0.917
+interacting,Gaia18dii,814.0,0.928
+interacting,Gaia18dii,818.0,0.939
+interacting,Gaia19aim,622.0,1.309
+interacting,Gaia19aim,626.0,1.495
+interacting,Gaia19aim,630.0,1.645
+interacting,Gaia19aim,634.0,1.85
+interacting,Gaia19aim,638.0,2.321
+interacting,Gaia19aim,642.0,2.901
+interacting,Gaia19aim,646.0,3.624
+interacting,Gaia19aim,650.0,4.194
+interacting,Gaia19aim,654.0,4.651
+interacting,Gaia19aim,658.0,4.462
+interacting,Gaia19aim,662.0,3.968
+interacting,Gaia19aim,666.0,3.229
+interacting,Gaia19aim,670.0,2.376
+interacting,Gaia19aim,674.0,1.881
+interacting,Gaia19aim,678.0,1.559
+interacting,Gaia19aim,682.0,1.347
+interacting,Gaia19aim,686.0,1.201
+interacting,Gaia19aim,690.0,1.104
+interacting,Gaia19aim,694.0,1.06
+interacting,Gaia19aim,698.0,1.027
+interacting,Gaia19aim,702.0,1.015
+interacting,Gaia19aim,706.0,1.004
+interacting,Gaia19aim,710.0,1.009
+interacting,Gaia19aim,714.0,1.014
+interacting,Gaia19aim,718.0,1.025
+interacting,Gaia19aim,722.0,1.037
+interacting,Gaia19aim,726.0,1.032
+interacting,Gaia19aim,730.0,0.999
+interacting,Gaia19aim,734.0,0.966
+interacting,Gaia19aim,738.0,0.991
+interacting,Gaia19aim,742.0,1.02
+interacting,Gaia19aim,746.0,1.018
+interacting,Gaia19aim,750.0,0.98
+interacting,Gaia19aim,754.0,0.942
+interacting,Gaia19aim,758.0,0.9
+interacting,Gaia19aim,762.0,0.858
+interacting,Gaia19aim,766.0,0.859
+interacting,Gaia19aim,770.0,0.93
+interacting,Gaia19aim,774.0,1.001
+interacting,Gaia19aim,778.0,0.996
+interacting,Gaia19aim,782.0,0.949
+interacting,Gaia19aim,786.0,0.901
+interacting,Gaia19aim,790.0,0.871
+interacting,Gaia19aim,794.0,0.843
+interacting,Gaia19aim,798.0,0.827
+interacting,Gaia19aim,802.0,0.88
+interacting,Gaia19aim,806.0,0.933
+interacting,Gaia19aim,810.0,0.97
+interacting,Gaia19aim,814.0,0.954
+interacting,Gaia19aim,818.0,0.938
+interacting,Gaia17boz,610.0,1.595
+interacting,Gaia17boz,614.0,1.544
+interacting,Gaia17boz,618.0,1.604
+interacting,Gaia17boz,622.0,1.744
+interacting,Gaia17boz,626.0,1.761
+interacting,Gaia17boz,630.0,1.761
+interacting,Gaia17boz,634.0,1.742
+interacting,Gaia17boz,638.0,1.755
+interacting,Gaia17boz,642.0,1.873
+interacting,Gaia17boz,646.0,1.938
+interacting,Gaia17boz,650.0,1.877
+interacting,Gaia17boz,654.0,1.932
+interacting,Gaia17boz,658.0,2.211
+interacting,Gaia17boz,662.0,2.241
+interacting,Gaia17boz,666.0,1.823
+interacting,Gaia17boz,670.0,1.489
+interacting,Gaia17boz,674.0,1.375
+interacting,Gaia17boz,678.0,1.27
+interacting,Gaia17boz,682.0,1.207
+interacting,Gaia17boz,686.0,1.145
+interacting,Gaia17boz,690.0,1.101
+interacting,Gaia17boz,694.0,1.058
+interacting,Gaia17boz,698.0,1.028
+interacting,Gaia17boz,702.0,1.004
+interacting,Gaia17boz,706.0,0.993
+interacting,Gaia17boz,710.0,1.0
+interacting,Gaia17boz,714.0,1.006
+interacting,Gaia17boz,718.0,1.001
+interacting,Gaia17boz,722.0,0.997
+interacting,Gaia17boz,726.0,1.0
+interacting,Gaia17boz,730.0,1.009
+interacting,Gaia17boz,734.0,1.023
+interacting,Gaia17boz,738.0,1.066
+interacting,Gaia17boz,742.0,1.109
+interacting,Gaia17boz,746.0,1.082
+interacting,Gaia17boz,750.0,1.026
+interacting,Gaia17boz,754.0,0.972
+interacting,Gaia17boz,758.0,0.978
+interacting,Gaia17boz,762.0,0.983
+interacting,Gaia17boz,766.0,0.964
+interacting,Gaia17boz,770.0,0.89
+interacting,Gaia17boz,774.0,0.817
+interacting,Gaia17boz,778.0,0.822
+interacting,Gaia17boz,782.0,0.863
+interacting,Gaia17boz,786.0,0.904
+interacting,Gaia17boz,790.0,0.91
+interacting,Gaia17boz,794.0,0.91
+interacting,Gaia17boz,798.0,0.91
+interacting,Gaia17boz,802.0,0.911
+interacting,Gaia17boz,806.0,0.912
+interacting,Gaia17boz,810.0,0.913
+interacting,Gaia17boz,814.0,0.918
+interacting,Gaia17boz,818.0,0.923
+interacting,Gaia19aid,630.0,1.886
+interacting,Gaia19aid,634.0,2.027
+interacting,Gaia19aid,638.0,2.422
+interacting,Gaia19aid,642.0,3.08
+interacting,Gaia19aid,646.0,3.48
+interacting,Gaia19aid,650.0,3.77
+interacting,Gaia19aid,654.0,3.858
+interacting,Gaia19aid,658.0,3.907
+interacting,Gaia19aid,662.0,3.446
+interacting,Gaia19aid,666.0,2.98
+interacting,Gaia19aid,670.0,2.467
+interacting,Gaia19aid,674.0,1.973
+interacting,Gaia19aid,678.0,1.689
+interacting,Gaia19aid,682.0,1.413
+interacting,Gaia19aid,686.0,1.281
+interacting,Gaia19aid,690.0,1.15
+interacting,Gaia19aid,694.0,1.148
+interacting,Gaia19aid,698.0,1.151
+interacting,Gaia19aid,702.0,1.155
+interacting,Gaia19aid,706.0,1.158
+interacting,Gaia19aid,710.0,1.147
+interacting,Gaia19aid,714.0,1.126
+interacting,Gaia19aid,718.0,1.094
+interacting,Gaia19aid,722.0,1.033
+interacting,Gaia19aid,726.0,0.972
+interacting,Gaia19aid,730.0,1.028
+interacting,Gaia19aid,734.0,1.091
+interacting,Gaia19aid,738.0,1.088
+interacting,Gaia19aid,742.0,1.029
+interacting,Gaia19aid,746.0,0.97
+interacting,Gaia19aid,750.0,0.913
+interacting,Gaia19aid,754.0,0.857
+interacting,Gaia19aid,758.0,0.806
+interacting,Gaia19aid,762.0,0.761
+interacting,Gaia19aid,766.0,0.716
+interacting,Gaia19aid,770.0,0.722
+interacting,Gaia19aid,774.0,0.728
+interacting,Gaia19aid,778.0,0.737
+interacting,Gaia19aid,782.0,0.753
+interacting,Gaia19aid,786.0,0.769
+interacting,Gaia19aid,790.0,0.797
+interacting,Gaia19aid,794.0,0.835
+interacting,Gaia19aid,798.0,0.873
+interacting,Gaia19aid,802.0,0.923
+interacting,Gaia19aid,806.0,0.977
+interacting,Gaia19aid,810.0,1.03
+interacting,Gaia19aid,814.0,0.944
+interacting,Gaia19aid,818.0,0.858
+interacting,Gaia16ate,618.0,1.934
+interacting,Gaia16ate,622.0,1.977
+interacting,Gaia16ate,626.0,2.119
+interacting,Gaia16ate,630.0,2.22
+interacting,Gaia16ate,634.0,2.276
+interacting,Gaia16ate,638.0,2.343
+interacting,Gaia16ate,642.0,2.412
+interacting,Gaia16ate,646.0,2.674
+interacting,Gaia16ate,650.0,2.946
+interacting,Gaia16ate,654.0,3.058
+interacting,Gaia16ate,658.0,3.145
+interacting,Gaia16ate,662.0,2.809
+interacting,Gaia16ate,666.0,2.464
+interacting,Gaia16ate,670.0,1.99
+interacting,Gaia16ate,674.0,1.526
+interacting,Gaia16ate,678.0,1.337
+interacting,Gaia16ate,682.0,1.147
+interacting,Gaia16ate,686.0,1.072
+interacting,Gaia16ate,690.0,1.007
+interacting,Gaia16ate,694.0,0.98
+interacting,Gaia16ate,698.0,0.964
+interacting,Gaia16ate,702.0,0.968
+interacting,Gaia16ate,706.0,0.989
+interacting,Gaia16ate,710.0,1.011
+interacting,Gaia16ate,714.0,1.03
+interacting,Gaia16ate,718.0,1.049
+interacting,Gaia16ate,722.0,1.065
+interacting,Gaia16ate,726.0,1.081
+interacting,Gaia16ate,730.0,1.091
+interacting,Gaia16ate,734.0,1.093
+interacting,Gaia16ate,738.0,1.095
+interacting,Gaia16ate,742.0,1.092
+interacting,Gaia16ate,746.0,1.089
+interacting,Gaia16ate,750.0,1.062
+interacting,Gaia16ate,754.0,1.011
+interacting,Gaia16ate,758.0,0.961
+interacting,Gaia16ate,762.0,0.963
+interacting,Gaia16ate,766.0,0.967
+interacting,Gaia16ate,770.0,0.959
+interacting,Gaia16ate,774.0,0.916
+interacting,Gaia16ate,778.0,0.872
+interacting,Gaia16ate,782.0,0.846
+interacting,Gaia16ate,786.0,0.84
+interacting,Gaia16ate,790.0,0.833
+interacting,Gaia16ate,794.0,0.82
+interacting,Gaia16ate,798.0,0.805
+interacting,Gaia16ate,802.0,0.79
+interacting,Gaia16ate,806.0,0.787
+interacting,Gaia16ate,810.0,0.784
+interacting,Gaia16ate,814.0,0.782
+interacting,Gaia16ate,818.0,0.898
+interacting,Gaia18cyy,610.0,1.15
+interacting,Gaia18cyy,614.0,1.838
+interacting,Gaia18cyy,618.0,1.915
+interacting,Gaia18cyy,622.0,2.021
+interacting,Gaia18cyy,626.0,2.335
+interacting,Gaia18cyy,630.0,2.801
+interacting,Gaia18cyy,634.0,3.455
+interacting,Gaia18cyy,638.0,4.382
+interacting,Gaia18cyy,642.0,5.485
+interacting,Gaia18cyy,646.0,6.634
+interacting,Gaia18cyy,650.0,7.806
+interacting,Gaia18cyy,654.0,7.928
+interacting,Gaia18cyy,658.0,7.647
+interacting,Gaia18cyy,662.0,6.826
+interacting,Gaia18cyy,666.0,5.812
+interacting,Gaia18cyy,670.0,4.596
+interacting,Gaia18cyy,674.0,3.275
+interacting,Gaia18cyy,678.0,2.254
+interacting,Gaia18cyy,682.0,1.462
+interacting,Gaia18cyy,686.0,1.01
+interacting,Gaia18cyy,690.0,1.158
+interacting,Gaia18cyy,694.0,1.306
+interacting,Gaia18cyy,698.0,1.451
+interacting,Gaia18cyy,702.0,1.597
+interacting,Gaia18cyy,706.0,1.751
+interacting,Gaia18cyy,710.0,1.908
+interacting,Gaia18cyy,714.0,1.668
+interacting,Gaia18cyy,718.0,0.959
+interacting,Gaia18cyy,722.0,0.305
+interacting,Gaia18cyy,726.0,0.656
+interacting,Gaia18cyy,730.0,1.007
+interacting,Gaia18cyy,734.0,1.122
+interacting,Gaia18cyy,738.0,1.088
+interacting,Gaia18cyy,742.0,1.042
+interacting,Gaia18cyy,746.0,0.913
+interacting,Gaia18cyy,750.0,0.784
+interacting,Gaia18cyy,754.0,0.85
+interacting,Gaia18cyy,758.0,1.135
+interacting,Gaia18cyy,762.0,1.42
+interacting,Gaia18cyy,766.0,0.993
+interacting,Gaia18cyy,770.0,0.341
+interacting,Gaia18cyy,774.0,-0.192
+interacting,Gaia18cyy,778.0,0.085
+interacting,Gaia18cyy,782.0,0.362
+interacting,Gaia18cyy,786.0,0.591
+interacting,Gaia18cyy,790.0,0.717
+interacting,Gaia18cyy,794.0,0.843
+interacting,Gaia18cyy,798.0,0.966
+interacting,Gaia18cyy,802.0,1.085
+interacting,Gaia18cyy,806.0,1.204
+interacting,Gaia18cyy,810.0,1.083
+interacting,Gaia18cyy,814.0,0.74
+interacting,Gaia18cyy,818.0,0.397
+interacting,Gaia18anr,650.0,3.693
+interacting,Gaia18anr,654.0,4.686
+interacting,Gaia18anr,658.0,4.918
+interacting,Gaia18anr,662.0,4.087
+interacting,Gaia18anr,666.0,3.169
+interacting,Gaia18anr,670.0,2.187
+interacting,Gaia18anr,674.0,1.634
+interacting,Gaia18anr,678.0,1.235
+interacting,Gaia18anr,682.0,0.963
+interacting,Gaia18anr,686.0,0.724
+interacting,Gaia18anr,690.0,0.69
+interacting,Gaia18anr,694.0,0.706
+interacting,Gaia18anr,698.0,0.75
+interacting,Gaia18anr,702.0,0.805
+interacting,Gaia18anr,706.0,0.965
+interacting,Gaia18anr,710.0,1.193
+interacting,Gaia18anr,714.0,1.347
+interacting,Gaia18anr,718.0,1.416
+interacting,Gaia18anr,722.0,1.514
+interacting,Gaia18anr,726.0,1.715
+interacting,Gaia18anr,730.0,1.915
+interacting,Gaia18anr,734.0,1.971
+interacting,Gaia18anr,738.0,2.02
+interacting,Gaia18anr,742.0,1.849
+interacting,Gaia18anr,746.0,1.517
+interacting,Gaia18anr,750.0,1.209
+interacting,Gaia18anr,754.0,1.035
+interacting,Gaia18anr,758.0,0.86
+interacting,Gaia18anr,762.0,0.785
+interacting,Gaia18anr,766.0,0.758
+interacting,Gaia18anr,770.0,0.731
+interacting,Gaia18anr,774.0,0.7
+interacting,Gaia18anr,778.0,0.67
+interacting,Gaia18anr,782.0,0.659
+interacting,Gaia18anr,786.0,0.665
+interacting,Gaia18anr,790.0,0.672
+interacting,Gaia18anr,794.0,0.695
+interacting,Gaia18anr,798.0,0.72
+interacting,Gaia18anr,802.0,0.744
+interacting,Gaia18anr,806.0,0.765
+interacting,Gaia18anr,810.0,0.785
+interacting,Gaia18anr,814.0,0.811
+interacting,Gaia18anr,818.0,0.849
+interacting,Gaia17bro,610.0,1.213
+interacting,Gaia17bro,614.0,1.299
+interacting,Gaia17bro,618.0,1.358
+interacting,Gaia17bro,622.0,1.407
+interacting,Gaia17bro,626.0,1.496
+interacting,Gaia17bro,630.0,1.591
+interacting,Gaia17bro,634.0,1.713
+interacting,Gaia17bro,638.0,1.837
+interacting,Gaia17bro,642.0,1.968
+interacting,Gaia17bro,646.0,2.148
+interacting,Gaia17bro,650.0,2.444
+interacting,Gaia17bro,654.0,2.584
+interacting,Gaia17bro,658.0,2.411
+interacting,Gaia17bro,662.0,2.266
+interacting,Gaia17bro,666.0,2.192
+interacting,Gaia17bro,670.0,2.061
+interacting,Gaia17bro,674.0,1.709
+interacting,Gaia17bro,678.0,1.364
+interacting,Gaia17bro,682.0,1.374
+interacting,Gaia17bro,686.0,1.383
+interacting,Gaia17bro,690.0,1.339
+interacting,Gaia17bro,694.0,1.282
+interacting,Gaia17bro,698.0,1.227
+interacting,Gaia17bro,702.0,1.175
+interacting,Gaia17bro,706.0,1.122
+interacting,Gaia17bro,710.0,1.07
+interacting,Gaia17bro,714.0,1.018
+interacting,Gaia17bro,718.0,0.982
+interacting,Gaia17bro,722.0,0.95
+interacting,Gaia17bro,726.0,0.968
+interacting,Gaia17bro,730.0,1.063
+interacting,Gaia17bro,734.0,1.158
+interacting,Gaia17bro,738.0,1.282
+interacting,Gaia17bro,742.0,1.409
+interacting,Gaia17bro,746.0,1.433
+interacting,Gaia17bro,750.0,1.205
+interacting,Gaia17bro,754.0,0.977
+interacting,Gaia17bro,758.0,0.908
+interacting,Gaia17bro,762.0,0.942
+interacting,Gaia17bro,766.0,0.975
+interacting,Gaia17bro,770.0,0.859
+interacting,Gaia17bro,774.0,0.742
+interacting,Gaia17bro,778.0,0.669
+interacting,Gaia17bro,782.0,0.747
+interacting,Gaia17bro,786.0,0.825
+interacting,Gaia17bro,790.0,0.866
+interacting,Gaia17bro,794.0,0.846
+interacting,Gaia17bro,798.0,0.826
+interacting,Gaia17bro,802.0,0.793
+interacting,Gaia17bro,806.0,0.745
+interacting,Gaia17bro,810.0,0.697
+interacting,Gaia17bro,814.0,0.726
+interacting,Gaia17bro,818.0,0.826
+interacting,Gaia16aec,614.0,1.173
+interacting,Gaia16aec,618.0,1.312
+interacting,Gaia16aec,622.0,1.474
+interacting,Gaia16aec,626.0,1.673
+interacting,Gaia16aec,630.0,1.821
+interacting,Gaia16aec,634.0,1.941
+interacting,Gaia16aec,638.0,1.787
+interacting,Gaia16aec,642.0,1.628
+interacting,Gaia16aec,646.0,1.786
+interacting,Gaia16aec,650.0,1.945
+interacting,Gaia16aec,654.0,2.116
+interacting,Gaia16aec,658.0,2.191
+interacting,Gaia16aec,662.0,1.912
+interacting,Gaia16aec,666.0,1.694
+interacting,Gaia16aec,670.0,1.686
+interacting,Gaia16aec,674.0,1.71
+interacting,Gaia16aec,678.0,1.862
+interacting,Gaia16aec,682.0,1.979
+interacting,Gaia16aec,686.0,1.663
+interacting,Gaia16aec,690.0,1.347
+interacting,Gaia16aec,694.0,1.035
+interacting,Gaia16aec,698.0,0.722
+interacting,Gaia16aec,702.0,0.749
+interacting,Gaia16aec,706.0,0.933
+interacting,Gaia16aec,710.0,1.027
+interacting,Gaia16aec,714.0,0.985
+interacting,Gaia16aec,718.0,0.945
+interacting,Gaia16aec,722.0,0.95
+interacting,Gaia16aec,726.0,0.954
+interacting,Gaia16aec,730.0,0.989
+interacting,Gaia16aec,734.0,1.042
+interacting,Gaia16aec,738.0,1.078
+interacting,Gaia16aec,742.0,1.038
+interacting,Gaia16aec,746.0,0.998
+interacting,Gaia16aec,750.0,1.002
+interacting,Gaia16aec,754.0,1.028
+interacting,Gaia16aec,758.0,1.065
+interacting,Gaia16aec,762.0,1.172
+interacting,Gaia16aec,766.0,1.28
+interacting,Gaia16aec,770.0,1.277
+interacting,Gaia16aec,774.0,1.129
+interacting,Gaia16aec,778.0,0.981
+interacting,Gaia16aec,782.0,0.877
+interacting,Gaia16aec,786.0,0.797
+interacting,Gaia16aec,790.0,0.716
+interacting,Gaia16aec,794.0,0.705
+interacting,Gaia16aec,798.0,0.697
+interacting,Gaia16aec,802.0,0.677
+interacting,Gaia16aec,806.0,0.566
+interacting,Gaia16aec,810.0,0.455
+interacting,Gaia16aec,814.0,0.358
+interacting,Gaia16aec,818.0,0.329
+interacting,Gaia19buh,610.0,1.412
+interacting,Gaia19buh,614.0,1.244
+interacting,Gaia19buh,618.0,1.245
+interacting,Gaia19buh,622.0,1.439
+interacting,Gaia19buh,626.0,1.623
+interacting,Gaia19buh,630.0,1.8
+interacting,Gaia19buh,634.0,1.991
+interacting,Gaia19buh,638.0,2.187
+interacting,Gaia19buh,642.0,2.507
+interacting,Gaia19buh,646.0,2.864
+interacting,Gaia19buh,650.0,3.296
+interacting,Gaia19buh,654.0,3.753
+interacting,Gaia19buh,658.0,3.593
+interacting,Gaia19buh,662.0,3.21
+interacting,Gaia19buh,666.0,2.712
+interacting,Gaia19buh,670.0,2.136
+interacting,Gaia19buh,674.0,1.724
+interacting,Gaia19buh,678.0,1.53
+interacting,Gaia19buh,682.0,1.361
+interacting,Gaia19buh,686.0,1.288
+interacting,Gaia19buh,690.0,1.215
+interacting,Gaia19buh,694.0,1.06
+interacting,Gaia19buh,698.0,0.897
+interacting,Gaia19buh,702.0,0.897
+interacting,Gaia19buh,706.0,1.021
+interacting,Gaia19buh,710.0,1.125
+interacting,Gaia19buh,714.0,1.158
+interacting,Gaia19buh,718.0,1.191
+interacting,Gaia19buh,722.0,1.143
+interacting,Gaia19buh,726.0,1.075
+interacting,Gaia19buh,730.0,1.011
+interacting,Gaia19buh,734.0,0.963
+interacting,Gaia19buh,738.0,0.914
+interacting,Gaia19buh,742.0,0.89
+interacting,Gaia19buh,746.0,0.883
+interacting,Gaia19buh,750.0,0.875
+interacting,Gaia19buh,754.0,0.842
+interacting,Gaia19buh,758.0,0.809
+interacting,Gaia19buh,762.0,0.815
+interacting,Gaia19buh,766.0,0.902
+interacting,Gaia19buh,770.0,0.989
+interacting,Gaia19buh,774.0,1.05
+interacting,Gaia19buh,778.0,1.09
+interacting,Gaia19buh,782.0,1.129
+interacting,Gaia19buh,786.0,1.027
+interacting,Gaia19buh,790.0,0.863
+interacting,Gaia19buh,794.0,0.699
+interacting,Gaia19buh,798.0,0.704
+interacting,Gaia19buh,802.0,0.751
+interacting,Gaia19buh,806.0,0.797
+interacting,Gaia19asm,642.0,2.164
+interacting,Gaia19asm,646.0,2.577
+interacting,Gaia19asm,650.0,2.956
+interacting,Gaia19asm,654.0,3.231
+interacting,Gaia19asm,658.0,3.257
+interacting,Gaia19asm,662.0,2.938
+interacting,Gaia19asm,666.0,2.484
+interacting,Gaia19asm,670.0,1.943
+interacting,Gaia19asm,674.0,1.622
+interacting,Gaia19asm,678.0,1.401
+interacting,Gaia19asm,682.0,1.283
+interacting,Gaia19asm,686.0,1.203
+interacting,Gaia19asm,690.0,1.168
+interacting,Gaia19asm,694.0,1.155
+interacting,Gaia19asm,698.0,1.148
+interacting,Gaia19asm,702.0,1.143
+interacting,Gaia19asm,706.0,1.14
+interacting,Gaia19asm,710.0,1.137
+interacting,Gaia19asm,714.0,1.13
+interacting,Gaia19asm,718.0,1.106
+interacting,Gaia19asm,722.0,1.083
+interacting,Gaia19asm,726.0,1.062
+interacting,Gaia19asm,730.0,1.041
+interacting,Gaia19asm,734.0,1.023
+interacting,Gaia19asm,738.0,1.007
+interacting,Gaia19asm,742.0,0.993
+interacting,Gaia19asm,746.0,0.988
+interacting,Gaia19asm,750.0,0.983
+interacting,Gaia19asm,754.0,0.981
+interacting,Gaia19asm,758.0,0.979
+interacting,Gaia19asm,762.0,0.974
+interacting,Gaia19asm,766.0,0.956
+interacting,Gaia19asm,770.0,0.939
+interacting,Gaia19asm,774.0,0.946
+interacting,Gaia19asm,778.0,0.964
+interacting,Gaia19asm,782.0,0.98
+interacting,Gaia19asm,786.0,0.968
+interacting,Gaia19asm,790.0,0.957
+interacting,Gaia19asm,794.0,0.953
+interacting,Gaia19asm,798.0,0.957
+interacting,Gaia19asm,802.0,0.961
+interacting,Gaia19asm,806.0,0.958
+interacting,Gaia19asm,810.0,0.951
+interacting,Gaia19asm,814.0,0.944
+interacting,Gaia19asm,818.0,0.943
+interacting,Gaia19ajw,618.0,1.517
+interacting,Gaia19ajw,622.0,1.597
+interacting,Gaia19ajw,626.0,1.682
+interacting,Gaia19ajw,630.0,1.713
+interacting,Gaia19ajw,634.0,1.674
+interacting,Gaia19ajw,638.0,1.762
+interacting,Gaia19ajw,642.0,1.904
+interacting,Gaia19ajw,646.0,2.108
+interacting,Gaia19ajw,650.0,2.323
+interacting,Gaia19ajw,654.0,2.351
+interacting,Gaia19ajw,658.0,2.375
+interacting,Gaia19ajw,662.0,2.009
+interacting,Gaia19ajw,666.0,1.642
+interacting,Gaia19ajw,670.0,1.445
+interacting,Gaia19ajw,674.0,1.248
+interacting,Gaia19ajw,678.0,1.186
+interacting,Gaia19ajw,682.0,1.128
+interacting,Gaia19ajw,686.0,1.076
+interacting,Gaia19ajw,690.0,1.025
+interacting,Gaia19ajw,694.0,1.032
+interacting,Gaia19ajw,698.0,1.063
+interacting,Gaia19ajw,702.0,1.061
+interacting,Gaia19ajw,706.0,1.021
+interacting,Gaia19ajw,710.0,0.997
+interacting,Gaia19ajw,714.0,1.057
+interacting,Gaia19ajw,718.0,1.117
+interacting,Gaia19ajw,722.0,1.087
+interacting,Gaia19ajw,726.0,1.035
+interacting,Gaia19ajw,730.0,1.006
+interacting,Gaia19ajw,734.0,1.012
+interacting,Gaia19ajw,738.0,1.018
+interacting,Gaia19ajw,742.0,1.003
+interacting,Gaia19ajw,746.0,0.986
+interacting,Gaia19ajw,750.0,0.973
+interacting,Gaia19ajw,754.0,0.965
+interacting,Gaia19ajw,758.0,0.956
+interacting,Gaia19ajw,762.0,0.958
+interacting,Gaia19ajw,766.0,0.96
+interacting,Gaia19ajw,770.0,0.957
+interacting,Gaia19ajw,774.0,0.93
+interacting,Gaia19ajw,778.0,0.903
+interacting,Gaia19ajw,782.0,0.885
+interacting,Gaia19ajw,786.0,0.882
+interacting,Gaia19ajw,790.0,0.879
+interacting,Gaia19ajw,794.0,0.901
+interacting,Gaia19ajw,798.0,0.934
+interacting,Gaia19ajw,802.0,0.967
+interacting,Gaia19ajw,806.0,0.954
+interacting,Gaia19ajw,810.0,0.932
+interacting,Gaia19ajw,814.0,0.911
+interacting,Gaia19ajw,818.0,0.988
+interacting,Gaia19ach,610.0,1.345
+interacting,Gaia19ach,614.0,1.506
+interacting,Gaia19ach,618.0,1.757
+interacting,Gaia19ach,622.0,2.048
+interacting,Gaia19ach,626.0,1.746
+interacting,Gaia19ach,630.0,1.402
+interacting,Gaia19ach,634.0,1.227
+interacting,Gaia19ach,638.0,1.21
+interacting,Gaia19ach,642.0,1.972
+interacting,Gaia19ach,646.0,2.388
+interacting,Gaia19ach,650.0,1.707
+interacting,Gaia19ach,654.0,1.238
+interacting,Gaia19ach,658.0,1.331
+interacting,Gaia19ach,662.0,1.303
+interacting,Gaia19ach,666.0,0.838
+interacting,Gaia19ach,670.0,0.54
+interacting,Gaia19ach,674.0,1.26
+interacting,Gaia19ach,678.0,1.979
+interacting,Gaia19ach,682.0,1.839
+interacting,Gaia19ach,686.0,1.661
+interacting,Gaia19ach,690.0,1.556
+interacting,Gaia19ach,694.0,1.476
+interacting,Gaia19ach,698.0,1.353
+interacting,Gaia19ach,702.0,1.179
+interacting,Gaia19ach,706.0,1.021
+interacting,Gaia19ach,710.0,0.981
+interacting,Gaia19ach,714.0,0.941
+interacting,Gaia19ach,718.0,0.909
+interacting,Gaia19ach,722.0,0.88
+interacting,Gaia19ach,726.0,0.818
+interacting,Gaia19ach,730.0,0.686
+interacting,Gaia19ach,734.0,0.554
+interacting,Gaia19ach,738.0,0.683
+interacting,Gaia19ach,742.0,0.854
+interacting,Gaia19ach,746.0,0.998
+interacting,Gaia19ach,750.0,1.048
+interacting,Gaia19ach,754.0,1.099
+interacting,Gaia19ach,758.0,1.08
+interacting,Gaia19ach,762.0,1.002
+interacting,Gaia19ach,766.0,0.925
+interacting,Gaia19ach,770.0,0.992
+interacting,Gaia19ach,774.0,1.069
+interacting,Gaia19ach,778.0,1.132
+interacting,Gaia19ach,782.0,1.112
+interacting,Gaia19ach,786.0,1.093
+interacting,Gaia19ach,790.0,1.054
+interacting,Gaia19ach,794.0,0.971
+interacting,Gaia19ach,798.0,0.889
+interacting,Gaia19ach,802.0,0.837
+interacting,Gaia19ach,806.0,0.831
+interacting,Gaia19ach,810.0,0.824
+interacting,Gaia19ach,814.0,0.914
+interacting,Gaia19ach,818.0,1.126
+interacting,Gaia18cee,630.0,1.74
+interacting,Gaia18cee,634.0,2.062
+interacting,Gaia18cee,638.0,2.477
+interacting,Gaia18cee,642.0,3.085
+interacting,Gaia18cee,646.0,3.937
+interacting,Gaia18cee,650.0,4.498
+interacting,Gaia18cee,654.0,4.919
+interacting,Gaia18cee,658.0,4.921
+interacting,Gaia18cee,662.0,4.819
+interacting,Gaia18cee,666.0,4.163
+interacting,Gaia18cee,670.0,3.435
+interacting,Gaia18cee,674.0,2.759
+interacting,Gaia18cee,678.0,2.091
+interacting,Gaia18cee,682.0,2.014
+interacting,Gaia18cee,686.0,2.054
+interacting,Gaia18cee,690.0,1.916
+interacting,Gaia18cee,694.0,1.723
+interacting,Gaia18cee,698.0,1.417
+interacting,Gaia18cee,702.0,1.033
+interacting,Gaia18cee,706.0,0.857
+interacting,Gaia18cee,710.0,0.97
+interacting,Gaia18cee,714.0,1.058
+interacting,Gaia18cee,718.0,0.963
+interacting,Gaia18cee,722.0,0.868
+interacting,Gaia18cee,726.0,0.953
+interacting,Gaia18cee,730.0,1.086
+interacting,Gaia18cee,734.0,1.182
+interacting,Gaia18cee,738.0,1.218
+interacting,Gaia18cee,742.0,1.254
+interacting,Gaia18cee,746.0,1.075
+interacting,Gaia18cee,750.0,0.878
+interacting,Gaia18cee,754.0,0.733
+interacting,Gaia18cee,758.0,0.66
+interacting,Gaia18cee,762.0,0.587
+interacting,Gaia18cee,766.0,0.744
+interacting,Gaia18cee,770.0,0.933
+interacting,Gaia18cee,774.0,1.062
+interacting,Gaia18cee,778.0,1.046
+interacting,Gaia18cee,782.0,1.03
+interacting,Gaia18cee,786.0,0.958
+interacting,Gaia18cee,790.0,0.835
+interacting,Gaia18cee,794.0,0.711
+interacting,Gaia18cee,798.0,0.757
+interacting,Gaia18cee,802.0,0.879
+interacting,Gaia18cee,806.0,1.001
+interacting,Gaia18cee,810.0,1.133
+interacting,Gaia18cee,814.0,1.265
+interacting,Gaia18cee,818.0,1.396
+interacting,Gaia16aab,614.0,2.823
+interacting,Gaia16aab,618.0,2.695
+interacting,Gaia16aab,622.0,2.237
+interacting,Gaia16aab,626.0,1.621
+interacting,Gaia16aab,630.0,2.33
+interacting,Gaia16aab,634.0,2.955
+interacting,Gaia16aab,638.0,2.9
+interacting,Gaia16aab,642.0,2.948
+interacting,Gaia16aab,646.0,3.166
+interacting,Gaia16aab,650.0,3.556
+interacting,Gaia16aab,654.0,4.12
+interacting,Gaia16aab,658.0,4.116
+interacting,Gaia16aab,662.0,3.593
+interacting,Gaia16aab,666.0,3.095
+interacting,Gaia16aab,670.0,2.618
+interacting,Gaia16aab,674.0,2.185
+interacting,Gaia16aab,678.0,1.795
+interacting,Gaia16aab,682.0,1.64
+interacting,Gaia16aab,686.0,1.845
+interacting,Gaia16aab,690.0,1.89
+interacting,Gaia16aab,694.0,1.48
+interacting,Gaia16aab,698.0,1.079
+interacting,Gaia16aab,702.0,1.349
+interacting,Gaia16aab,706.0,1.619
+interacting,Gaia16aab,710.0,1.515
+interacting,Gaia16aab,714.0,1.274
+interacting,Gaia16aab,718.0,1.073
+interacting,Gaia16aab,722.0,0.937
+interacting,Gaia16aab,726.0,0.802
+interacting,Gaia16aab,730.0,0.96
+interacting,Gaia16aab,734.0,1.127
+interacting,Gaia16aab,738.0,1.035
+interacting,Gaia16aab,742.0,0.707
+interacting,Gaia16aab,746.0,0.384
+interacting,Gaia16aab,750.0,0.211
+interacting,Gaia16aab,754.0,0.037
+interacting,Gaia16aab,758.0,0.016
+interacting,Gaia16aab,762.0,0.144
+interacting,Gaia16aab,766.0,0.273
+interacting,Gaia16aab,770.0,0.593
+interacting,Gaia16aab,774.0,0.965
+interacting,Gaia16aab,778.0,1.328
+interacting,Gaia16aab,782.0,1.404
+interacting,Gaia16aab,786.0,1.479
+interacting,Gaia16aab,790.0,1.334
+interacting,Gaia16aab,794.0,0.773
+interacting,Gaia16aab,798.0,0.211
+interacting,Gaia16aab,802.0,-0.127
+interacting,Gaia16aab,806.0,-0.224
+interacting,Gaia16aab,810.0,-0.321
+interacting,Gaia16aab,814.0,-0.304
+interacting,Gaia16aab,818.0,-0.197
+interacting,Gaia18bpl,626.0,1.674
+interacting,Gaia18bpl,630.0,1.727
+interacting,Gaia18bpl,634.0,1.809
+interacting,Gaia18bpl,638.0,1.909
+interacting,Gaia18bpl,642.0,2.078
+interacting,Gaia18bpl,646.0,2.302
+interacting,Gaia18bpl,650.0,2.593
+interacting,Gaia18bpl,654.0,2.685
+interacting,Gaia18bpl,658.0,2.645
+interacting,Gaia18bpl,662.0,2.332
+interacting,Gaia18bpl,666.0,1.896
+interacting,Gaia18bpl,670.0,1.556
+interacting,Gaia18bpl,674.0,1.26
+interacting,Gaia18bpl,678.0,1.093
+interacting,Gaia18bpl,682.0,0.991
+interacting,Gaia18bpl,686.0,0.938
+interacting,Gaia18bpl,690.0,0.918
+interacting,Gaia18bpl,694.0,0.912
+interacting,Gaia18bpl,698.0,0.924
+interacting,Gaia18bpl,702.0,0.946
+interacting,Gaia18bpl,706.0,0.994
+interacting,Gaia18bpl,710.0,1.042
+interacting,Gaia18bpl,714.0,1.062
+interacting,Gaia18bpl,718.0,1.083
+interacting,Gaia18bpl,722.0,1.095
+interacting,Gaia18bpl,726.0,1.102
+interacting,Gaia18bpl,730.0,1.105
+interacting,Gaia18bpl,734.0,1.094
+interacting,Gaia18bpl,738.0,1.084
+interacting,Gaia18bpl,742.0,1.076
+interacting,Gaia18bpl,746.0,1.07
+interacting,Gaia18bpl,750.0,1.05
+interacting,Gaia18bpl,754.0,1.006
+interacting,Gaia18bpl,758.0,0.962
+interacting,Gaia18bpl,762.0,0.955
+interacting,Gaia18bpl,766.0,0.958
+interacting,Gaia18bpl,770.0,0.956
+interacting,Gaia18bpl,774.0,0.94
+interacting,Gaia18bpl,778.0,0.924
+interacting,Gaia18bpl,782.0,0.898
+interacting,Gaia18bpl,786.0,0.861
+interacting,Gaia18bpl,790.0,0.824
+interacting,Gaia18bpl,794.0,0.811
+interacting,Gaia18bpl,798.0,0.811
+interacting,Gaia18bpl,802.0,0.81
+interacting,Gaia18bpl,806.0,0.822
+interacting,Gaia18bpl,810.0,0.834
+interacting,Gaia18bpl,814.0,0.847
+interacting,Gaia18bpl,818.0,0.881
+interacting,Gaia16buy,614.0,1.147
+interacting,Gaia16buy,618.0,1.263
+interacting,Gaia16buy,622.0,1.309
+interacting,Gaia16buy,626.0,1.407
+interacting,Gaia16buy,630.0,1.592
+interacting,Gaia16buy,634.0,1.815
+interacting,Gaia16buy,638.0,2.059
+interacting,Gaia16buy,642.0,2.393
+interacting,Gaia16buy,646.0,2.746
+interacting,Gaia16buy,650.0,3.067
+interacting,Gaia16buy,654.0,3.386
+interacting,Gaia16buy,658.0,3.21
+interacting,Gaia16buy,662.0,3.024
+interacting,Gaia16buy,666.0,2.472
+interacting,Gaia16buy,670.0,1.92
+interacting,Gaia16buy,674.0,1.662
+interacting,Gaia16buy,678.0,1.409
+interacting,Gaia16buy,682.0,1.286
+interacting,Gaia16buy,686.0,1.182
+interacting,Gaia16buy,690.0,1.141
+interacting,Gaia16buy,694.0,1.123
+interacting,Gaia16buy,698.0,1.113
+interacting,Gaia16buy,702.0,1.112
+interacting,Gaia16buy,706.0,1.106
+interacting,Gaia16buy,710.0,1.085
+interacting,Gaia16buy,714.0,1.065
+interacting,Gaia16buy,718.0,1.03
+interacting,Gaia16buy,722.0,0.994
+interacting,Gaia16buy,726.0,0.988
+interacting,Gaia16buy,730.0,1.014
+interacting,Gaia16buy,734.0,1.039
+interacting,Gaia16buy,738.0,1.03
+interacting,Gaia16buy,742.0,1.021
+interacting,Gaia16buy,746.0,1.006
+interacting,Gaia16buy,750.0,0.986
+interacting,Gaia16buy,754.0,0.966
+interacting,Gaia16buy,758.0,0.918
+interacting,Gaia16buy,762.0,0.871
+interacting,Gaia16buy,766.0,0.839
+interacting,Gaia16buy,770.0,0.84
+interacting,Gaia16buy,774.0,0.84
+interacting,Gaia16buy,778.0,0.842
+interacting,Gaia16buy,782.0,0.844
+interacting,Gaia16buy,786.0,0.847
+interacting,Gaia16buy,790.0,0.839
+interacting,Gaia16buy,794.0,0.829
+interacting,Gaia16buy,798.0,0.82
+interacting,Gaia16buy,802.0,0.831
+interacting,Gaia16buy,806.0,0.841
+interacting,Gaia16buy,810.0,0.85
+interacting,Gaia16buy,814.0,0.853
+interacting,Gaia16buy,818.0,0.856
+interacting,Gaia17blw,610.0,1.976
+interacting,Gaia17blw,614.0,2.006
+interacting,Gaia17blw,618.0,1.98
+interacting,Gaia17blw,622.0,1.92
+interacting,Gaia17blw,626.0,1.748
+interacting,Gaia17blw,630.0,1.589
+interacting,Gaia17blw,634.0,1.572
+interacting,Gaia17blw,638.0,1.599
+interacting,Gaia17blw,642.0,1.735
+interacting,Gaia17blw,646.0,1.845
+interacting,Gaia17blw,650.0,1.904
+interacting,Gaia17blw,654.0,1.933
+interacting,Gaia17blw,658.0,1.912
+interacting,Gaia17blw,662.0,1.838
+interacting,Gaia17blw,666.0,1.682
+interacting,Gaia17blw,670.0,1.522
+interacting,Gaia17blw,674.0,1.356
+interacting,Gaia17blw,678.0,1.202
+interacting,Gaia17blw,682.0,1.094
+interacting,Gaia17blw,686.0,0.987
+interacting,Gaia17blw,690.0,1.04
+interacting,Gaia17blw,694.0,1.092
+interacting,Gaia17blw,698.0,1.064
+interacting,Gaia17blw,702.0,1.012
+interacting,Gaia17blw,706.0,0.989
+interacting,Gaia17blw,710.0,1.0
+interacting,Gaia17blw,714.0,1.014
+interacting,Gaia17blw,718.0,1.046
+interacting,Gaia17blw,722.0,1.079
+interacting,Gaia17blw,726.0,1.089
+interacting,Gaia17blw,730.0,1.088
+interacting,Gaia17blw,734.0,1.079
+interacting,Gaia17blw,738.0,1.043
+interacting,Gaia17blw,742.0,1.007
+interacting,Gaia17blw,746.0,0.999
+interacting,Gaia17blw,750.0,1.0
+interacting,Gaia17blw,754.0,0.995
+interacting,Gaia17blw,758.0,0.933
+interacting,Gaia17blw,762.0,0.871
+interacting,Gaia17blw,766.0,0.846
+interacting,Gaia17blw,770.0,0.883
+interacting,Gaia17blw,774.0,0.92
+interacting,Gaia17blw,778.0,0.932
+interacting,Gaia17blw,782.0,0.936
+interacting,Gaia17blw,786.0,0.94
+interacting,Gaia17blw,790.0,0.909
+interacting,Gaia17blw,794.0,0.874
+interacting,Gaia17blw,798.0,0.842
+interacting,Gaia17blw,802.0,0.853
+interacting,Gaia17blw,806.0,0.864
+interacting,Gaia17blw,810.0,0.873
+interacting,Gaia17blw,814.0,0.862
+interacting,Gaia17blw,818.0,0.851
+interacting,Gaia18bog,626.0,2.926
+interacting,Gaia18bog,630.0,3.007
+interacting,Gaia18bog,634.0,3.205
+interacting,Gaia18bog,638.0,3.681
+interacting,Gaia18bog,642.0,4.855
+interacting,Gaia18bog,646.0,5.762
+interacting,Gaia18bog,650.0,6.429
+interacting,Gaia18bog,654.0,6.443
+interacting,Gaia18bog,658.0,6.124
+interacting,Gaia18bog,662.0,4.992
+interacting,Gaia18bog,666.0,3.595
+interacting,Gaia18bog,670.0,2.637
+interacting,Gaia18bog,674.0,1.828
+interacting,Gaia18bog,678.0,1.593
+interacting,Gaia18bog,682.0,1.573
+interacting,Gaia18bog,686.0,1.446
+interacting,Gaia18bog,690.0,1.265
+interacting,Gaia18bog,694.0,1.149
+interacting,Gaia18bog,698.0,1.094
+interacting,Gaia18bog,702.0,1.043
+interacting,Gaia18bog,706.0,1.0
+interacting,Gaia18bog,710.0,0.967
+interacting,Gaia18bog,714.0,1.115
+interacting,Gaia18bog,718.0,1.262
+interacting,Gaia18bog,722.0,1.127
+interacting,Gaia18bog,726.0,0.893
+interacting,Gaia18bog,730.0,0.774
+interacting,Gaia18bog,734.0,0.87
+interacting,Gaia18bog,738.0,0.965
+interacting,Gaia18bog,742.0,1.0
+interacting,Gaia18bog,746.0,1.029
+interacting,Gaia18bog,750.0,1.014
+interacting,Gaia18bog,754.0,0.935
+interacting,Gaia18bog,758.0,0.857
+interacting,Gaia18bog,762.0,0.894
+interacting,Gaia18bog,766.0,0.947
+interacting,Gaia18bog,770.0,0.991
+interacting,Gaia18bog,774.0,1.015
+interacting,Gaia18bog,778.0,1.04
+interacting,Gaia18bog,782.0,1.023
+interacting,Gaia18bog,786.0,0.973
+interacting,Gaia18bog,790.0,0.922
+interacting,Gaia18bog,794.0,0.908
+interacting,Gaia18bog,798.0,0.907
+interacting,Gaia18bog,802.0,0.906
+interacting,Gaia18bog,806.0,0.873
+interacting,Gaia18bog,810.0,0.84
+interacting,Gaia18bog,814.0,0.816
+interacting,Gaia18bog,818.0,0.884
+interacting,Gaia18bpg,638.0,1.834
+interacting,Gaia18bpg,642.0,1.696
+interacting,Gaia18bpg,646.0,1.404
+interacting,Gaia18bpg,650.0,1.21
+interacting,Gaia18bpg,654.0,1.254
+interacting,Gaia18bpg,658.0,1.186
+interacting,Gaia18bpg,662.0,1.004
+interacting,Gaia18bpg,666.0,0.99
+interacting,Gaia18bpg,670.0,1.088
+interacting,Gaia18bpg,674.0,1.118
+interacting,Gaia18bpg,678.0,1.113
+interacting,Gaia18bpg,682.0,1.066
+interacting,Gaia18bpg,686.0,0.991
+interacting,Gaia18bpg,690.0,0.926
+interacting,Gaia18bpg,694.0,0.869
+interacting,Gaia18bpg,698.0,0.886
+interacting,Gaia18bpg,702.0,0.991
+interacting,Gaia18bpg,706.0,1.081
+interacting,Gaia18bpg,710.0,1.128
+interacting,Gaia18bpg,714.0,1.171
+interacting,Gaia18bpg,718.0,1.127
+interacting,Gaia18bpg,722.0,1.083
+interacting,Gaia18bpg,726.0,1.074
+interacting,Gaia18bpg,730.0,1.079
+interacting,Gaia18bpg,734.0,1.051
+interacting,Gaia18bpg,738.0,0.963
+interacting,Gaia18bpg,742.0,0.875
+interacting,Gaia18bpg,746.0,0.977
+interacting,Gaia18bpg,750.0,1.094
+interacting,Gaia18bpg,754.0,1.133
+interacting,Gaia18bpg,758.0,1.069
+interacting,Gaia18bpg,762.0,1.005
+interacting,Gaia18bpg,766.0,0.995
+interacting,Gaia18bpg,770.0,0.99
+interacting,Gaia18bpg,774.0,0.972
+interacting,Gaia18bpg,778.0,0.921
+interacting,Gaia18bpg,782.0,0.87
+interacting,Gaia18bpg,786.0,0.837
+interacting,Gaia18bpg,790.0,0.811
+interacting,Gaia18bpg,794.0,0.785
+interacting,Gaia18bpg,798.0,0.817
+interacting,Gaia18bpg,802.0,0.857
+interacting,Gaia18bpg,806.0,0.897
+interacting,Gaia18bpg,810.0,0.884
+interacting,Gaia18bpg,814.0,0.87
+interacting,Gaia18bpg,818.0,0.864
+interacting,Gaia19alq,610.0,1.17
+interacting,Gaia19alq,614.0,1.673
+interacting,Gaia19alq,618.0,1.955
+interacting,Gaia19alq,622.0,1.561
+interacting,Gaia19alq,626.0,1.259
+interacting,Gaia19alq,630.0,1.11
+interacting,Gaia19alq,634.0,1.218
+interacting,Gaia19alq,638.0,1.614
+interacting,Gaia19alq,642.0,1.894
+interacting,Gaia19alq,646.0,2.048
+interacting,Gaia19alq,650.0,2.637
+interacting,Gaia19alq,654.0,3.712
+interacting,Gaia19alq,658.0,4.219
+interacting,Gaia19alq,662.0,3.711
+interacting,Gaia19alq,666.0,3.204
+interacting,Gaia19alq,670.0,2.701
+interacting,Gaia19alq,674.0,2.199
+interacting,Gaia19alq,678.0,1.898
+interacting,Gaia19alq,682.0,1.596
+interacting,Gaia19alq,686.0,1.36
+interacting,Gaia19alq,690.0,1.147
+interacting,Gaia19alq,694.0,1.007
+interacting,Gaia19alq,698.0,0.962
+interacting,Gaia19alq,702.0,0.927
+interacting,Gaia19alq,706.0,0.993
+interacting,Gaia19alq,710.0,1.058
+interacting,Gaia19alq,714.0,1.021
+interacting,Gaia19alq,718.0,0.942
+interacting,Gaia19alq,722.0,0.92
+interacting,Gaia19alq,726.0,1.202
+interacting,Gaia19alq,730.0,1.484
+interacting,Gaia19alq,734.0,1.627
+interacting,Gaia19alq,738.0,1.66
+interacting,Gaia19alq,742.0,1.679
+interacting,Gaia19alq,746.0,1.307
+interacting,Gaia19alq,750.0,0.935
+interacting,Gaia19alq,754.0,0.672
+interacting,Gaia19alq,758.0,0.619
+interacting,Gaia19alq,762.0,0.565
+interacting,Gaia19alq,766.0,0.633
+interacting,Gaia19alq,770.0,0.787
+interacting,Gaia19alq,774.0,0.94
+interacting,Gaia19alq,778.0,1.016
+interacting,Gaia19alq,782.0,1.071
+interacting,Gaia19alq,786.0,1.125
+interacting,Gaia19alq,790.0,0.951
+interacting,Gaia19alq,794.0,0.753
+interacting,Gaia19alq,798.0,0.556
+interacting,Gaia18cve,610.0,2.0
+interacting,Gaia18cve,614.0,1.953
+interacting,Gaia18cve,618.0,1.585
+interacting,Gaia18cve,622.0,1.464
+interacting,Gaia18cve,626.0,1.827
+interacting,Gaia18cve,630.0,2.091
+interacting,Gaia18cve,634.0,2.23
+interacting,Gaia18cve,638.0,2.241
+interacting,Gaia18cve,642.0,2.108
+interacting,Gaia18cve,646.0,2.039
+interacting,Gaia18cve,650.0,2.044
+interacting,Gaia18cve,654.0,2.038
+interacting,Gaia18cve,658.0,2.014
+interacting,Gaia18cve,662.0,1.946
+interacting,Gaia18cve,666.0,1.738
+interacting,Gaia18cve,670.0,1.534
+interacting,Gaia18cve,674.0,1.434
+interacting,Gaia18cve,678.0,1.333
+interacting,Gaia18cve,682.0,1.248
+interacting,Gaia18cve,686.0,1.167
+interacting,Gaia18cve,690.0,1.081
+interacting,Gaia18cve,694.0,0.99
+interacting,Gaia18cve,698.0,0.923
+interacting,Gaia18cve,702.0,0.971
+interacting,Gaia18cve,706.0,1.02
+interacting,Gaia18cve,710.0,1.032
+interacting,Gaia18cve,714.0,1.035
+interacting,Gaia18cve,718.0,1.02
+interacting,Gaia18cve,722.0,0.953
+interacting,Gaia18cve,726.0,0.886
+interacting,Gaia18cve,730.0,0.924
+interacting,Gaia18cve,734.0,1.009
+interacting,Gaia18cve,738.0,1.07
+interacting,Gaia18cve,742.0,1.015
+interacting,Gaia18cve,746.0,0.96
+interacting,Gaia18cve,750.0,0.969
+interacting,Gaia18cve,754.0,1.042
+interacting,Gaia18cve,758.0,1.114
+interacting,Gaia18cve,762.0,1.071
+interacting,Gaia18cve,766.0,0.991
+interacting,Gaia18cve,770.0,0.911
+interacting,Gaia18cve,774.0,0.962
+interacting,Gaia18cve,778.0,1.016
+interacting,Gaia18cve,782.0,1.055
+interacting,Gaia18cve,786.0,0.977
+interacting,Gaia18cve,790.0,0.9
+interacting,Gaia17dgr,630.0,1.953
+interacting,Gaia17dgr,634.0,2.737
+interacting,Gaia17dgr,638.0,3.564
+interacting,Gaia17dgr,642.0,4.437
+interacting,Gaia17dgr,646.0,5.779
+interacting,Gaia17dgr,650.0,7.321
+interacting,Gaia17dgr,654.0,7.657
+interacting,Gaia17dgr,658.0,7.812
+interacting,Gaia17dgr,662.0,6.053
+interacting,Gaia17dgr,666.0,4.369
+interacting,Gaia17dgr,670.0,3.269
+interacting,Gaia17dgr,674.0,2.228
+interacting,Gaia17dgr,678.0,1.826
+interacting,Gaia17dgr,682.0,1.433
+interacting,Gaia17dgr,686.0,1.216
+interacting,Gaia17dgr,690.0,0.998
+interacting,Gaia17dgr,694.0,0.945
+interacting,Gaia17dgr,698.0,0.897
+interacting,Gaia17dgr,702.0,0.832
+interacting,Gaia17dgr,706.0,0.763
+interacting,Gaia17dgr,710.0,0.875
+interacting,Gaia17dgr,714.0,1.107
+interacting,Gaia17dgr,718.0,1.248
+interacting,Gaia17dgr,722.0,1.172
+interacting,Gaia17dgr,726.0,1.095
+interacting,Gaia17dgr,730.0,1.045
+interacting,Gaia17dgr,734.0,0.997
+interacting,Gaia17dgr,738.0,0.985
+interacting,Gaia17dgr,742.0,1.003
+interacting,Gaia17dgr,746.0,1.021
+interacting,Gaia17dgr,750.0,1.029
+interacting,Gaia17dgr,754.0,1.038
+interacting,Gaia17dgr,758.0,1.051
+interacting,Gaia17dgr,762.0,1.07
+interacting,Gaia17dgr,766.0,1.088
+interacting,Gaia17dgr,770.0,0.943
+interacting,Gaia17dgr,774.0,0.797
+interacting,Gaia17dgr,778.0,0.741
+interacting,Gaia17dgr,782.0,0.824
+interacting,Gaia17dgr,786.0,0.908
+interacting,Gaia17dgr,790.0,0.936
+interacting,Gaia17dgr,794.0,0.927
+interacting,Gaia17dgr,798.0,0.919
+interacting,Gaia17dgr,802.0,0.805
+interacting,Gaia17dgr,806.0,0.658
+interacting,Gaia17dgr,810.0,0.514
+interacting,Gaia17dgr,814.0,0.52
+interacting,Gaia17dgr,818.0,0.526
+interacting,Gaia19aky,610.0,1.767
+interacting,Gaia19aky,614.0,1.533
+interacting,Gaia19aky,618.0,1.768
+interacting,Gaia19aky,622.0,2.066
+interacting,Gaia19aky,626.0,2.122
+interacting,Gaia19aky,630.0,2.133
+interacting,Gaia19aky,634.0,2.054
+interacting,Gaia19aky,638.0,2.112
+interacting,Gaia19aky,642.0,2.314
+interacting,Gaia19aky,646.0,2.644
+interacting,Gaia19aky,650.0,3.079
+interacting,Gaia19aky,654.0,3.236
+interacting,Gaia19aky,658.0,3.208
+interacting,Gaia19aky,662.0,2.884
+interacting,Gaia19aky,666.0,2.375
+interacting,Gaia19aky,670.0,2.033
+interacting,Gaia19aky,674.0,1.836
+interacting,Gaia19aky,678.0,1.649
+interacting,Gaia19aky,682.0,1.476
+interacting,Gaia19aky,686.0,1.339
+interacting,Gaia19aky,690.0,1.32
+interacting,Gaia19aky,694.0,1.301
+interacting,Gaia19aky,698.0,1.345
+interacting,Gaia19aky,702.0,1.389
+interacting,Gaia19aky,706.0,1.353
+interacting,Gaia19aky,710.0,1.281
+interacting,Gaia19aky,714.0,1.235
+interacting,Gaia19aky,718.0,1.238
+interacting,Gaia19aky,722.0,1.242
+interacting,Gaia19aky,726.0,1.183
+interacting,Gaia19aky,730.0,1.12
+interacting,Gaia19aky,734.0,1.057
+interacting,Gaia19aky,738.0,0.995
+interacting,Gaia19aky,742.0,0.932
+interacting,Gaia19aky,746.0,0.892
+interacting,Gaia19aky,750.0,0.851
+interacting,Gaia19aky,754.0,0.847
+interacting,Gaia19aky,758.0,0.917
+interacting,Gaia19aky,762.0,0.986
+interacting,Gaia19aky,766.0,1.005
+interacting,Gaia19aky,770.0,0.994
+interacting,Gaia19aky,774.0,0.983
+interacting,Gaia19aky,778.0,0.984
+interacting,Gaia19aky,782.0,0.985
+interacting,Gaia19aky,786.0,0.979
+interacting,Gaia19aky,790.0,0.938
+interacting,Gaia19aky,794.0,0.896
+interacting,Gaia19aky,798.0,0.867
+interacting,Gaia19aky,802.0,0.865
+interacting,Gaia19aky,806.0,0.864
+interacting,Gaia19aky,810.0,0.874
+interacting,Gaia19aky,814.0,0.904
+interacting,Gaia19aky,818.0,0.934
+interacting,Gaia16bxg,610.0,1.598
+interacting,Gaia16bxg,614.0,1.592
+interacting,Gaia16bxg,618.0,1.574
+interacting,Gaia16bxg,622.0,1.633
+interacting,Gaia16bxg,626.0,1.709
+interacting,Gaia16bxg,630.0,1.69
+interacting,Gaia16bxg,634.0,1.671
+interacting,Gaia16bxg,638.0,1.767
+interacting,Gaia16bxg,642.0,1.88
+interacting,Gaia16bxg,646.0,2.37
+interacting,Gaia16bxg,650.0,2.855
+interacting,Gaia16bxg,654.0,3.191
+interacting,Gaia16bxg,658.0,3.527
+interacting,Gaia16bxg,662.0,3.135
+interacting,Gaia16bxg,666.0,2.669
+interacting,Gaia16bxg,670.0,2.259
+interacting,Gaia16bxg,674.0,1.867
+interacting,Gaia16bxg,678.0,1.522
+interacting,Gaia16bxg,682.0,1.217
+interacting,Gaia16bxg,686.0,1.009
+interacting,Gaia16bxg,690.0,1.066
+interacting,Gaia16bxg,694.0,1.124
+interacting,Gaia16bxg,698.0,1.089
+interacting,Gaia16bxg,702.0,1.049
+interacting,Gaia16bxg,706.0,1.003
+interacting,Gaia16bxg,710.0,0.952
+interacting,Gaia16bxg,714.0,0.932
+interacting,Gaia16bxg,718.0,1.018
+interacting,Gaia16bxg,722.0,1.105
+interacting,Gaia16bxg,726.0,1.09
+interacting,Gaia16bxg,730.0,1.023
+interacting,Gaia16bxg,734.0,0.961
+interacting,Gaia16bxg,738.0,0.969
+interacting,Gaia16bxg,742.0,0.978
+interacting,Gaia16bxg,746.0,0.997
+interacting,Gaia16bxg,750.0,1.027
+interacting,Gaia16bxg,754.0,1.056
+interacting,Gaia16bxg,758.0,1.036
+interacting,Gaia16bxg,762.0,1.005
+interacting,Gaia16bxg,766.0,0.972
+interacting,Gaia16bxg,770.0,0.913
+interacting,Gaia16bxg,774.0,0.853
+interacting,Gaia16bxg,778.0,0.79
+interacting,Gaia16bxg,782.0,0.716
+interacting,Gaia16bxg,786.0,0.641
+interacting,Gaia16bxg,790.0,0.612
+interacting,Gaia16bxg,794.0,0.66
+interacting,Gaia16bxg,798.0,0.708
+type II,Gaia18ahv,646.0,3.013
+type II,Gaia18ahv,650.0,4.077
+type II,Gaia18ahv,654.0,4.827
+type II,Gaia18ahv,658.0,5.325
+type II,Gaia18ahv,662.0,5.085
+type II,Gaia18ahv,666.0,4.558
+type II,Gaia18ahv,670.0,3.642
+type II,Gaia18ahv,674.0,2.682
+type II,Gaia18ahv,678.0,2.134
+type II,Gaia18ahv,682.0,1.599
+type II,Gaia18ahv,686.0,1.317
+type II,Gaia18ahv,690.0,1.037
+type II,Gaia18ahv,694.0,1.082
+type II,Gaia18ahv,698.0,1.157
+type II,Gaia18ahv,702.0,1.082
+type II,Gaia18ahv,706.0,0.976
+type II,Gaia18ahv,710.0,1.089
+type II,Gaia18ahv,714.0,1.296
+type II,Gaia18ahv,718.0,1.407
+type II,Gaia18ahv,722.0,1.409
+type II,Gaia18ahv,726.0,1.387
+type II,Gaia18ahv,730.0,1.282
+type II,Gaia18ahv,734.0,1.177
+type II,Gaia18ahv,738.0,1.099
+type II,Gaia18ahv,742.0,1.024
+type II,Gaia18ahv,746.0,0.966
+type II,Gaia18ahv,750.0,0.927
+type II,Gaia18ahv,754.0,0.889
+type II,Gaia18ahv,758.0,0.831
+type II,Gaia18ahv,762.0,0.774
+type II,Gaia18ahv,766.0,0.752
+type II,Gaia18ahv,770.0,0.773
+type II,Gaia18ahv,774.0,0.794
+type II,Gaia18ahv,778.0,0.802
+type II,Gaia18ahv,782.0,0.809
+type II,Gaia18ahv,786.0,0.833
+type II,Gaia18ahv,790.0,0.911
+type II,Gaia18ahv,794.0,0.989
+type II,Gaia18ahv,798.0,0.929
+type II,Gaia18ahv,802.0,0.773
+type II,Gaia18ahv,806.0,0.617
+type II,Gaia18ahv,810.0,0.572
+type II,Gaia18ahv,814.0,0.568
+type II,Gaia18ahv,818.0,0.564
+type II,Gaia17cqf,646.0,1.768
+type II,Gaia17cqf,650.0,2.114
+type II,Gaia17cqf,654.0,2.217
+type II,Gaia17cqf,658.0,2.085
+type II,Gaia17cqf,662.0,1.75
+type II,Gaia17cqf,666.0,1.316
+type II,Gaia17cqf,670.0,1.134
+type II,Gaia17cqf,674.0,0.995
+type II,Gaia17cqf,678.0,1.023
+type II,Gaia17cqf,682.0,1.064
+type II,Gaia17cqf,686.0,0.99
+type II,Gaia17cqf,690.0,0.909
+type II,Gaia17cqf,694.0,0.924
+type II,Gaia17cqf,698.0,0.953
+type II,Gaia17cqf,702.0,0.945
+type II,Gaia17cqf,706.0,0.928
+type II,Gaia17cqf,710.0,0.959
+type II,Gaia17cqf,714.0,1.018
+type II,Gaia17cqf,718.0,1.059
+type II,Gaia17cqf,722.0,1.075
+type II,Gaia17cqf,726.0,1.099
+type II,Gaia17cqf,730.0,1.16
+type II,Gaia17cqf,734.0,1.221
+type II,Gaia17cqf,738.0,1.258
+type II,Gaia17cqf,742.0,1.289
+type II,Gaia17cqf,746.0,1.271
+type II,Gaia17cqf,750.0,1.181
+type II,Gaia17cqf,754.0,1.091
+type II,Gaia17cqf,758.0,1.014
+type II,Gaia17cqf,762.0,0.938
+type II,Gaia17cqf,766.0,0.889
+type II,Gaia17cqf,770.0,0.881
+type II,Gaia17cqf,774.0,0.872
+type II,Gaia17cqf,778.0,0.908
+type II,Gaia17cqf,782.0,0.953
+type II,Gaia17cqf,786.0,0.986
+type II,Gaia17cqf,790.0,0.972
+type II,Gaia17cqf,794.0,0.958
+type II,Gaia17cqf,798.0,0.966
+type II,Gaia17cqf,802.0,0.992
+type II,Gaia17cqf,806.0,1.018
+type II,Gaia17cqf,810.0,1.033
+type II,Gaia17cqf,814.0,1.042
+type II,Gaia17cqf,818.0,1.051
+type II,Gaia18cur,646.0,2.895
+type II,Gaia18cur,650.0,3.461
+type II,Gaia18cur,654.0,3.629
+type II,Gaia18cur,658.0,3.534
+type II,Gaia18cur,662.0,3.005
+type II,Gaia18cur,666.0,2.346
+type II,Gaia18cur,670.0,1.906
+type II,Gaia18cur,674.0,1.483
+type II,Gaia18cur,678.0,1.296
+type II,Gaia18cur,682.0,1.118
+type II,Gaia18cur,686.0,1.105
+type II,Gaia18cur,690.0,1.092
+type II,Gaia18cur,694.0,0.97
+type II,Gaia18cur,698.0,0.845
+type II,Gaia18cur,702.0,0.917
+type II,Gaia18cur,706.0,1.017
+type II,Gaia18cur,710.0,1.067
+type II,Gaia18cur,714.0,1.099
+type II,Gaia18cur,718.0,1.161
+type II,Gaia18cur,722.0,1.248
+type II,Gaia18cur,726.0,1.311
+type II,Gaia18cur,730.0,1.309
+type II,Gaia18cur,734.0,1.306
+type II,Gaia18cur,738.0,1.218
+type II,Gaia18cur,742.0,1.123
+type II,Gaia18cur,746.0,1.057
+type II,Gaia18cur,750.0,1.021
+type II,Gaia18cur,754.0,0.983
+type II,Gaia18cur,758.0,0.884
+type II,Gaia18cur,762.0,0.785
+type II,Gaia18cur,766.0,0.722
+type II,Gaia18cur,770.0,0.695
+type II,Gaia18cur,774.0,0.667
+type II,Gaia18cur,778.0,0.662
+type II,Gaia18cur,782.0,0.66
+type II,Gaia18cur,786.0,0.679
+type II,Gaia18cur,790.0,0.746
+type II,Gaia18cur,794.0,0.814
+type II,Gaia18cur,798.0,0.846
+type II,Gaia18cur,802.0,0.857
+type II,Gaia18cur,806.0,0.869
+type II,Gaia18cur,810.0,0.886
+type II,Gaia18cur,814.0,0.904
+type II,Gaia18cur,818.0,0.923
+type II,Gaia16aoq,650.0,3.255
+type II,Gaia16aoq,654.0,3.685
+type II,Gaia16aoq,658.0,3.648
+type II,Gaia16aoq,662.0,3.409
+type II,Gaia16aoq,666.0,2.483
+type II,Gaia16aoq,670.0,1.773
+type II,Gaia16aoq,674.0,1.382
+type II,Gaia16aoq,678.0,1.216
+type II,Gaia16aoq,682.0,1.305
+type II,Gaia16aoq,686.0,1.238
+type II,Gaia16aoq,690.0,1.007
+type II,Gaia16aoq,694.0,0.847
+type II,Gaia16aoq,698.0,0.791
+type II,Gaia16aoq,702.0,0.818
+type II,Gaia16aoq,706.0,1.028
+type II,Gaia16aoq,710.0,1.19
+type II,Gaia16aoq,714.0,1.112
+type II,Gaia16aoq,718.0,1.035
+type II,Gaia16aoq,722.0,1.052
+type II,Gaia16aoq,726.0,1.075
+type II,Gaia16aoq,730.0,1.156
+type II,Gaia16aoq,734.0,1.264
+type II,Gaia16aoq,738.0,1.296
+type II,Gaia16aoq,742.0,1.159
+type II,Gaia16aoq,746.0,1.022
+type II,Gaia16aoq,750.0,0.994
+type II,Gaia16aoq,754.0,0.979
+type II,Gaia16aoq,758.0,0.976
+type II,Gaia16aoq,762.0,0.991
+type II,Gaia16aoq,766.0,1.006
+type II,Gaia16aoq,770.0,0.971
+type II,Gaia16aoq,774.0,0.93
+type II,Gaia16aoq,778.0,0.859
+type II,Gaia16aoq,782.0,0.715
+type II,Gaia16aoq,786.0,0.57
+type II,Gaia16aoq,790.0,0.558
+type II,Gaia16aoq,794.0,0.612
+type II,Gaia16aoq,798.0,0.666
+type II,Gaia16aoq,802.0,0.687
+type II,Gaia16aoq,806.0,0.708
+type II,Gaia16aoq,810.0,0.727
+type II,Gaia16aoq,814.0,0.728
+type II,Gaia16aoq,818.0,0.73
+type II,Gaia18adx,638.0,1.311
+type II,Gaia18adx,642.0,1.425
+type II,Gaia18adx,646.0,1.539
+type II,Gaia18adx,650.0,1.655
+type II,Gaia18adx,654.0,1.995
+type II,Gaia18adx,658.0,2.453
+type II,Gaia18adx,662.0,2.289
+type II,Gaia18adx,666.0,2.019
+type II,Gaia18adx,670.0,1.63
+type II,Gaia18adx,674.0,1.235
+type II,Gaia18adx,678.0,1.26
+type II,Gaia18adx,682.0,1.286
+type II,Gaia18adx,686.0,1.115
+type II,Gaia18adx,690.0,0.932
+type II,Gaia18adx,694.0,0.98
+type II,Gaia18adx,698.0,1.06
+type II,Gaia18adx,702.0,1.123
+type II,Gaia18adx,706.0,1.181
+type II,Gaia18adx,710.0,1.163
+type II,Gaia18adx,714.0,1.089
+type II,Gaia18adx,718.0,1.064
+type II,Gaia18adx,722.0,1.134
+type II,Gaia18adx,726.0,1.202
+type II,Gaia18adx,730.0,1.187
+type II,Gaia18adx,734.0,1.171
+type II,Gaia18adx,738.0,1.108
+type II,Gaia18adx,742.0,1.02
+type II,Gaia18adx,746.0,0.938
+type II,Gaia18adx,750.0,0.886
+type II,Gaia18adx,754.0,0.834
+type II,Gaia18adx,758.0,0.824
+type II,Gaia18adx,762.0,0.832
+type II,Gaia18adx,766.0,0.835
+type II,Gaia18adx,770.0,0.798
+type II,Gaia18adx,774.0,0.761
+type II,Gaia18adx,778.0,0.746
+type II,Gaia18adx,782.0,0.748
+type II,Gaia18adx,786.0,0.75
+type II,Gaia18adx,790.0,0.738
+type II,Gaia18adx,794.0,0.725
+type II,Gaia18adx,798.0,0.715
+type II,Gaia18adx,802.0,0.729
+type II,Gaia18adx,806.0,0.743
+type II,Gaia18adx,810.0,0.734
+type II,Gaia18adx,814.0,0.652
+type II,Gaia18adx,818.0,0.569
+type II,Gaia15acz,642.0,1.495
+type II,Gaia15acz,646.0,1.752
+type II,Gaia15acz,650.0,2.535
+type II,Gaia15acz,654.0,3.402
+type II,Gaia15acz,658.0,2.801
+type II,Gaia15acz,662.0,2.215
+type II,Gaia15acz,666.0,1.68
+type II,Gaia15acz,670.0,1.264
+type II,Gaia15acz,674.0,1.128
+type II,Gaia15acz,678.0,1.023
+type II,Gaia15acz,682.0,0.979
+type II,Gaia15acz,686.0,0.932
+type II,Gaia15acz,690.0,0.875
+type II,Gaia15acz,694.0,0.843
+type II,Gaia15acz,698.0,0.911
+type II,Gaia15acz,702.0,0.976
+type II,Gaia15acz,706.0,1.008
+type II,Gaia15acz,710.0,1.04
+type II,Gaia15acz,714.0,1.053
+type II,Gaia15acz,718.0,1.064
+type II,Gaia15acz,722.0,1.108
+type II,Gaia15acz,726.0,1.17
+type II,Gaia15acz,730.0,1.172
+type II,Gaia15acz,734.0,1.035
+type II,Gaia15acz,738.0,0.897
+type II,Gaia15acz,742.0,1.003
+type II,Gaia15acz,746.0,1.132
+type II,Gaia15acz,750.0,1.162
+type II,Gaia15acz,754.0,1.079
+type II,Gaia15acz,758.0,0.997
+type II,Gaia15acz,762.0,0.992
+type II,Gaia15acz,766.0,0.991
+type II,Gaia15acz,770.0,0.985
+type II,Gaia15acz,774.0,0.972
+type II,Gaia15acz,778.0,0.959
+type II,Gaia15acz,782.0,0.948
+type II,Gaia15acz,786.0,0.938
+type II,Gaia15acz,790.0,0.931
+type II,Gaia15acz,794.0,0.942
+type II,Gaia15acz,798.0,0.953
+type II,Gaia15acz,802.0,0.939
+type II,Gaia15acz,806.0,0.869
+type II,Gaia15acz,810.0,0.799
+type II,Gaia15acz,814.0,0.746
+type II,Gaia15acz,818.0,0.715
+type II,Gaia17axu,650.0,3.962
+type II,Gaia17axu,654.0,4.31
+type II,Gaia17axu,658.0,4.22
+type II,Gaia17axu,662.0,3.556
+type II,Gaia17axu,666.0,2.714
+type II,Gaia17axu,670.0,1.747
+type II,Gaia17axu,674.0,1.309
+type II,Gaia17axu,678.0,1.044
+type II,Gaia17axu,682.0,0.914
+type II,Gaia17axu,686.0,0.815
+type II,Gaia17axu,690.0,0.801
+type II,Gaia17axu,694.0,0.805
+type II,Gaia17axu,698.0,0.859
+type II,Gaia17axu,702.0,0.931
+type II,Gaia17axu,706.0,1.021
+type II,Gaia17axu,710.0,1.121
+type II,Gaia17axu,714.0,1.208
+type II,Gaia17axu,718.0,1.281
+type II,Gaia17axu,722.0,1.341
+type II,Gaia17axu,726.0,1.357
+type II,Gaia17axu,730.0,1.373
+type II,Gaia17axu,734.0,1.353
+type II,Gaia17axu,738.0,1.332
+type II,Gaia17axu,742.0,1.276
+type II,Gaia17axu,746.0,1.196
+type II,Gaia17axu,750.0,1.108
+type II,Gaia17axu,754.0,0.979
+type II,Gaia17axu,758.0,0.851
+type II,Gaia17axu,762.0,0.781
+type II,Gaia17axu,766.0,0.738
+type II,Gaia17axu,770.0,0.701
+type II,Gaia17axu,774.0,0.701
+type II,Gaia17axu,778.0,0.7
+type II,Gaia17axu,782.0,0.681
+type II,Gaia17axu,786.0,0.646
+type II,Gaia17axu,790.0,0.611
+type II,Gaia17axu,794.0,0.624
+type II,Gaia17axu,798.0,0.641
+type II,Gaia17axu,802.0,0.655
+type II,Gaia17axu,806.0,0.661
+type II,Gaia17axu,810.0,0.667
+type II,Gaia17axu,814.0,0.675
+type II,Gaia17axu,818.0,0.687
+type II,Gaia16bmw,642.0,1.698
+type II,Gaia16bmw,646.0,1.639
+type II,Gaia16bmw,650.0,1.557
+type II,Gaia16bmw,654.0,1.464
+type II,Gaia16bmw,658.0,1.429
+type II,Gaia16bmw,662.0,1.4
+type II,Gaia16bmw,666.0,1.282
+type II,Gaia16bmw,670.0,1.175
+type II,Gaia16bmw,674.0,1.145
+type II,Gaia16bmw,678.0,1.12
+type II,Gaia16bmw,682.0,1.12
+type II,Gaia16bmw,686.0,1.118
+type II,Gaia16bmw,690.0,1.088
+type II,Gaia16bmw,694.0,1.058
+type II,Gaia16bmw,698.0,1.033
+type II,Gaia16bmw,702.0,1.008
+type II,Gaia16bmw,706.0,1.064
+type II,Gaia16bmw,710.0,1.127
+type II,Gaia16bmw,714.0,1.112
+type II,Gaia16bmw,718.0,1.065
+type II,Gaia16bmw,722.0,1.048
+type II,Gaia16bmw,726.0,1.066
+type II,Gaia16bmw,730.0,1.08
+type II,Gaia16bmw,734.0,1.06
+type II,Gaia16bmw,738.0,1.04
+type II,Gaia16bmw,742.0,0.992
+type II,Gaia16bmw,746.0,0.934
+type II,Gaia16bmw,750.0,0.884
+type II,Gaia16bmw,754.0,0.857
+type II,Gaia16bmw,758.0,0.83
+type II,Gaia16bmw,762.0,0.824
+type II,Gaia16bmw,766.0,0.825
+type II,Gaia16bmw,770.0,0.825
+type II,Gaia16bmw,774.0,0.827
+type II,Gaia16bmw,778.0,0.829
+type II,Gaia16bmw,782.0,0.821
+type II,Gaia16bmw,786.0,0.807
+type II,Gaia16bmw,790.0,0.793
+type II,Gaia16bmw,794.0,0.784
+type II,Gaia16bmw,798.0,0.776
+type II,Gaia16bmw,802.0,0.766
+type II,Gaia16bmw,806.0,0.741
+type II,Gaia16bmw,810.0,0.715
+type II,Gaia16bmw,814.0,0.706
+type II,Gaia16bmw,818.0,0.753
+type II,Gaia18apd,630.0,1.613
+type II,Gaia18apd,634.0,1.837
+type II,Gaia18apd,638.0,2.111
+type II,Gaia18apd,642.0,2.417
+type II,Gaia18apd,646.0,2.961
+type II,Gaia18apd,650.0,3.496
+type II,Gaia18apd,654.0,4.01
+type II,Gaia18apd,658.0,4.123
+type II,Gaia18apd,662.0,3.752
+type II,Gaia18apd,666.0,3.095
+type II,Gaia18apd,670.0,2.185
+type II,Gaia18apd,674.0,1.569
+type II,Gaia18apd,678.0,1.239
+type II,Gaia18apd,682.0,1.082
+type II,Gaia18apd,686.0,1.117
+type II,Gaia18apd,690.0,1.137
+type II,Gaia18apd,694.0,1.133
+type II,Gaia18apd,698.0,1.119
+type II,Gaia18apd,702.0,1.067
+type II,Gaia18apd,706.0,1.017
+type II,Gaia18apd,710.0,1.01
+type II,Gaia18apd,714.0,1.003
+type II,Gaia18apd,718.0,1.0
+type II,Gaia18apd,722.0,1.0
+type II,Gaia18apd,726.0,0.975
+type II,Gaia18apd,730.0,0.914
+type II,Gaia18apd,734.0,0.854
+type II,Gaia18apd,738.0,0.904
+type II,Gaia18apd,742.0,0.954
+type II,Gaia18apd,746.0,0.975
+type II,Gaia18apd,750.0,0.969
+type II,Gaia18apd,754.0,0.964
+type II,Gaia18apd,758.0,0.96
+type II,Gaia18apd,762.0,0.957
+type II,Gaia18apd,766.0,0.988
+type II,Gaia18apd,770.0,1.058
+type II,Gaia18apd,774.0,1.129
+type II,Gaia18apd,778.0,1.114
+type II,Gaia18apd,782.0,1.088
+type II,Gaia18apd,786.0,1.058
+type II,Gaia18apd,790.0,0.994
+type II,Gaia18apd,794.0,0.931
+type II,Gaia18apd,798.0,0.888
+type II,Gaia18apd,802.0,0.902
+type II,Gaia18apd,806.0,0.915
+type II,Gaia18apd,810.0,0.912
+type II,Gaia18apd,814.0,0.892
+type II,Gaia18apd,818.0,0.871
+type II,Gaia18axx,646.0,2.142
+type II,Gaia18axx,650.0,2.528
+type II,Gaia18axx,654.0,2.678
+type II,Gaia18axx,658.0,2.639
+type II,Gaia18axx,662.0,2.377
+type II,Gaia18axx,666.0,2.028
+type II,Gaia18axx,670.0,1.732
+type II,Gaia18axx,674.0,1.443
+type II,Gaia18axx,678.0,1.23
+type II,Gaia18axx,682.0,1.02
+type II,Gaia18axx,686.0,1.053
+type II,Gaia18axx,690.0,1.087
+type II,Gaia18axx,694.0,1.035
+type II,Gaia18axx,698.0,0.976
+type II,Gaia18axx,702.0,0.972
+type II,Gaia18axx,706.0,0.979
+type II,Gaia18axx,710.0,1.027
+type II,Gaia18axx,714.0,1.092
+type II,Gaia18axx,718.0,1.131
+type II,Gaia18axx,722.0,1.142
+type II,Gaia18axx,726.0,1.15
+type II,Gaia18axx,730.0,1.147
+type II,Gaia18axx,734.0,1.143
+type II,Gaia18axx,738.0,1.131
+type II,Gaia18axx,742.0,1.118
+type II,Gaia18axx,746.0,1.082
+type II,Gaia18axx,750.0,1.021
+type II,Gaia18axx,754.0,0.959
+type II,Gaia18axx,758.0,0.89
+type II,Gaia18axx,762.0,0.82
+type II,Gaia18axx,766.0,0.797
+type II,Gaia18axx,770.0,0.832
+type II,Gaia18axx,774.0,0.868
+type II,Gaia18axx,778.0,0.837
+type II,Gaia18axx,782.0,0.797
+type II,Gaia18axx,786.0,0.771
+type II,Gaia18axx,790.0,0.789
+type II,Gaia18axx,794.0,0.806
+type II,Gaia18axx,798.0,0.812
+type II,Gaia18axx,802.0,0.809
+type II,Gaia18axx,806.0,0.806
+type II,Gaia18axx,810.0,0.802
+type II,Gaia18axx,814.0,0.797
+type II,Gaia18axx,818.0,0.792
+type II,Gaia19brv,650.0,1.136
+type II,Gaia19brv,654.0,1.162
+type II,Gaia19brv,658.0,1.175
+type II,Gaia19brv,662.0,1.171
+type II,Gaia19brv,666.0,1.156
+type II,Gaia19brv,670.0,1.133
+type II,Gaia19brv,674.0,1.107
+type II,Gaia19brv,678.0,1.08
+type II,Gaia19brv,682.0,1.071
+type II,Gaia19brv,686.0,1.067
+type II,Gaia19brv,690.0,1.034
+type II,Gaia19brv,694.0,0.994
+type II,Gaia19brv,698.0,1.007
+type II,Gaia19brv,702.0,1.041
+type II,Gaia19brv,706.0,1.039
+type II,Gaia19brv,710.0,1.015
+type II,Gaia19brv,714.0,1.006
+type II,Gaia19brv,718.0,1.013
+type II,Gaia19brv,722.0,1.022
+type II,Gaia19brv,726.0,1.034
+type II,Gaia19brv,730.0,1.046
+type II,Gaia19brv,734.0,1.04
+type II,Gaia19brv,738.0,1.034
+type II,Gaia19brv,742.0,1.007
+type II,Gaia19brv,746.0,0.964
+type II,Gaia19brv,750.0,0.928
+type II,Gaia19brv,754.0,0.925
+type II,Gaia19brv,758.0,0.922
+type II,Gaia19brv,762.0,0.912
+type II,Gaia19brv,766.0,0.899
+type II,Gaia19brv,770.0,0.886
+type II,Gaia19brv,774.0,0.88
+type II,Gaia19brv,778.0,0.873
+type II,Gaia19brv,782.0,0.872
+type II,Gaia19brv,786.0,0.876
+type II,Gaia19brv,790.0,0.88
+type II,Gaia19brv,794.0,0.876
+type II,Gaia19brv,798.0,0.871
+type II,Gaia19brv,802.0,0.864
+type II,Gaia19brv,806.0,0.847
+type II,Gaia19brv,810.0,0.831
+type II,Gaia19brv,814.0,0.82
+type II,Gaia19brv,818.0,0.823
+type II,Gaia19ciw,646.0,1.768
+type II,Gaia19ciw,650.0,1.974
+type II,Gaia19ciw,654.0,2.063
+type II,Gaia19ciw,658.0,2.103
+type II,Gaia19ciw,662.0,1.864
+type II,Gaia19ciw,666.0,1.639
+type II,Gaia19ciw,670.0,1.442
+type II,Gaia19ciw,674.0,1.306
+type II,Gaia19ciw,678.0,1.26
+type II,Gaia19ciw,682.0,1.199
+type II,Gaia19ciw,686.0,1.116
+type II,Gaia19ciw,690.0,1.058
+type II,Gaia19ciw,694.0,1.042
+type II,Gaia19ciw,698.0,1.019
+type II,Gaia19ciw,702.0,0.976
+type II,Gaia19ciw,706.0,0.945
+type II,Gaia19ciw,710.0,0.984
+type II,Gaia19ciw,714.0,1.023
+type II,Gaia19ciw,718.0,1.021
+type II,Gaia19ciw,722.0,1.016
+type II,Gaia19ciw,726.0,1.053
+type II,Gaia19ciw,730.0,1.11
+type II,Gaia19ciw,734.0,1.14
+type II,Gaia19ciw,738.0,1.113
+type II,Gaia19ciw,742.0,1.087
+type II,Gaia19ciw,746.0,1.056
+type II,Gaia19ciw,750.0,1.025
+type II,Gaia19ciw,754.0,0.982
+type II,Gaia19ciw,758.0,0.926
+type II,Gaia19ciw,762.0,0.87
+type II,Gaia19ciw,766.0,0.834
+type II,Gaia19ciw,770.0,0.8
+type II,Gaia19ciw,774.0,0.786
+type II,Gaia19ciw,778.0,0.807
+type II,Gaia19ciw,782.0,0.828
+type II,Gaia19ciw,786.0,0.838
+type II,Gaia19ciw,790.0,0.845
+type II,Gaia19ciw,794.0,0.848
+type II,Gaia19ciw,798.0,0.825
+type II,Gaia19ciw,802.0,0.803
+type II,Gaia19ciw,806.0,0.794
+type II,Gaia19ciw,810.0,0.829
+type II,Gaia19ciw,814.0,0.864
+type II,Gaia19ciw,818.0,0.879
+type II,Gaia18afw,650.0,1.602
+type II,Gaia18afw,654.0,1.576
+type II,Gaia18afw,658.0,1.509
+type II,Gaia18afw,662.0,1.438
+type II,Gaia18afw,666.0,1.382
+type II,Gaia18afw,670.0,1.306
+type II,Gaia18afw,674.0,1.165
+type II,Gaia18afw,678.0,1.07
+type II,Gaia18afw,682.0,1.082
+type II,Gaia18afw,686.0,1.074
+type II,Gaia18afw,690.0,1.023
+type II,Gaia18afw,694.0,0.987
+type II,Gaia18afw,698.0,1.0
+type II,Gaia18afw,702.0,1.013
+type II,Gaia18afw,706.0,1.017
+type II,Gaia18afw,710.0,1.021
+type II,Gaia18afw,714.0,1.077
+type II,Gaia18afw,718.0,1.134
+type II,Gaia18afw,722.0,1.118
+type II,Gaia18afw,726.0,1.078
+type II,Gaia18afw,730.0,1.06
+type II,Gaia18afw,734.0,1.061
+type II,Gaia18afw,738.0,1.059
+type II,Gaia18afw,742.0,1.029
+type II,Gaia18afw,746.0,1.0
+type II,Gaia18afw,750.0,0.95
+type II,Gaia18afw,754.0,0.892
+type II,Gaia18afw,758.0,0.842
+type II,Gaia18afw,762.0,0.821
+type II,Gaia18afw,766.0,0.799
+type II,Gaia18afw,770.0,0.796
+type II,Gaia18afw,774.0,0.802
+type II,Gaia18afw,778.0,0.806
+type II,Gaia18afw,782.0,0.806
+type II,Gaia18afw,786.0,0.805
+type II,Gaia18afw,790.0,0.808
+type II,Gaia18afw,794.0,0.815
+type II,Gaia18afw,798.0,0.822
+type II,Gaia18afw,802.0,0.812
+type II,Gaia18afw,806.0,0.797
+type II,Gaia18afw,810.0,0.782
+type II,Gaia18afw,814.0,0.77
+type II,Gaia18afw,818.0,0.759
+type II,Gaia16bco,634.0,0.48
+type II,Gaia16bco,638.0,0.905
+type II,Gaia16bco,642.0,1.279
+type II,Gaia16bco,646.0,1.577
+type II,Gaia16bco,650.0,1.907
+type II,Gaia16bco,654.0,2.258
+type II,Gaia16bco,658.0,1.93
+type II,Gaia16bco,662.0,1.45
+type II,Gaia16bco,666.0,1.546
+type II,Gaia16bco,670.0,1.692
+type II,Gaia16bco,674.0,1.903
+type II,Gaia16bco,678.0,2.115
+type II,Gaia16bco,682.0,2.026
+type II,Gaia16bco,686.0,1.918
+type II,Gaia16bco,690.0,1.641
+type II,Gaia16bco,694.0,1.343
+type II,Gaia16bco,698.0,1.23
+type II,Gaia16bco,702.0,1.164
+type II,Gaia16bco,706.0,1.248
+type II,Gaia16bco,710.0,1.431
+type II,Gaia16bco,714.0,1.501
+type II,Gaia16bco,718.0,1.401
+type II,Gaia16bco,722.0,1.3
+type II,Gaia16bco,726.0,1.2
+type II,Gaia16bco,730.0,1.099
+type II,Gaia16bco,734.0,0.964
+type II,Gaia16bco,738.0,0.814
+type II,Gaia16bco,742.0,0.736
+type II,Gaia16bco,746.0,0.837
+type II,Gaia16bco,750.0,0.939
+type II,Gaia16bco,754.0,0.931
+type II,Gaia16bco,758.0,0.894
+type II,Gaia16bco,762.0,0.876
+type II,Gaia16bco,766.0,0.909
+type II,Gaia16bco,770.0,0.941
+type II,Gaia16bco,774.0,0.979
+type II,Gaia16bco,778.0,1.019
+type II,Gaia16bco,782.0,1.051
+type II,Gaia16bco,786.0,0.981
+type II,Gaia16bco,790.0,0.912
+type II,Gaia16bco,794.0,0.866
+type II,Gaia16bco,798.0,0.889
+type II,Gaia16bco,802.0,0.912
+type II,Gaia16bco,806.0,0.96
+type II,Gaia16bco,810.0,1.045
+type II,Gaia16bco,814.0,1.13
+type II,Gaia16bco,818.0,1.149
+type II,Gaia19aiw,634.0,1.412
+type II,Gaia19aiw,638.0,1.997
+type II,Gaia19aiw,642.0,2.406
+type II,Gaia19aiw,646.0,2.542
+type II,Gaia19aiw,650.0,2.797
+type II,Gaia19aiw,654.0,3.135
+type II,Gaia19aiw,658.0,2.922
+type II,Gaia19aiw,662.0,2.572
+type II,Gaia19aiw,666.0,2.17
+type II,Gaia19aiw,670.0,1.761
+type II,Gaia19aiw,674.0,1.713
+type II,Gaia19aiw,678.0,1.678
+type II,Gaia19aiw,682.0,1.654
+type II,Gaia19aiw,686.0,1.632
+type II,Gaia19aiw,690.0,1.499
+type II,Gaia19aiw,694.0,1.351
+type II,Gaia19aiw,698.0,1.177
+type II,Gaia19aiw,702.0,0.995
+type II,Gaia19aiw,706.0,0.994
+type II,Gaia19aiw,710.0,1.122
+type II,Gaia19aiw,714.0,1.125
+type II,Gaia19aiw,718.0,0.925
+type II,Gaia19aiw,722.0,0.746
+type II,Gaia19aiw,726.0,0.914
+type II,Gaia19aiw,730.0,1.083
+type II,Gaia19aiw,734.0,1.149
+type II,Gaia19aiw,738.0,1.169
+type II,Gaia19aiw,742.0,1.154
+type II,Gaia19aiw,746.0,1.042
+type II,Gaia19aiw,750.0,0.93
+type II,Gaia19aiw,754.0,0.949
+type II,Gaia19aiw,758.0,1.007
+type II,Gaia19aiw,762.0,1.042
+type II,Gaia19aiw,766.0,1.005
+type II,Gaia19aiw,770.0,0.968
+type II,Gaia19aiw,774.0,0.913
+type II,Gaia19aiw,778.0,0.847
+type II,Gaia19aiw,782.0,0.783
+type II,Gaia19aiw,786.0,0.736
+type II,Gaia19aiw,790.0,0.688
+type II,Gaia19aiw,794.0,0.685
+type II,Gaia19aiw,798.0,0.817
+type II,Gaia19aiw,802.0,0.95
+type II,Gaia19aiw,806.0,1.026
+type II,Gaia19aiw,810.0,1.012
+type II,Gaia19aiw,814.0,0.999
+type II,Gaia19aiw,818.0,0.967
+type II,Gaia18cir,642.0,1.425
+type II,Gaia18cir,646.0,1.593
+type II,Gaia18cir,650.0,1.64
+type II,Gaia18cir,654.0,1.661
+type II,Gaia18cir,658.0,1.568
+type II,Gaia18cir,662.0,1.483
+type II,Gaia18cir,666.0,1.434
+type II,Gaia18cir,670.0,1.365
+type II,Gaia18cir,674.0,1.251
+type II,Gaia18cir,678.0,1.158
+type II,Gaia18cir,682.0,1.107
+type II,Gaia18cir,686.0,1.065
+type II,Gaia18cir,690.0,1.047
+type II,Gaia18cir,694.0,1.034
+type II,Gaia18cir,698.0,1.033
+type II,Gaia18cir,702.0,1.037
+type II,Gaia18cir,706.0,1.095
+type II,Gaia18cir,710.0,1.154
+type II,Gaia18cir,714.0,1.134
+type II,Gaia18cir,718.0,1.104
+type II,Gaia18cir,722.0,1.115
+type II,Gaia18cir,726.0,1.149
+type II,Gaia18cir,730.0,1.154
+type II,Gaia18cir,734.0,1.09
+type II,Gaia18cir,738.0,1.026
+type II,Gaia18cir,742.0,0.974
+type II,Gaia18cir,746.0,0.923
+type II,Gaia18cir,750.0,0.891
+type II,Gaia18cir,754.0,0.881
+type II,Gaia18cir,758.0,0.87
+type II,Gaia18cir,762.0,0.854
+type II,Gaia18cir,766.0,0.838
+type II,Gaia18cir,770.0,0.84
+type II,Gaia18cir,774.0,0.872
+type II,Gaia18cir,778.0,0.903
+type II,Gaia18cir,782.0,0.905
+type II,Gaia18cir,786.0,0.9
+type II,Gaia18cir,790.0,0.899
+type II,Gaia18cir,794.0,0.921
+type II,Gaia18cir,798.0,0.942
+type II,Gaia18cir,802.0,0.965
+type II,Gaia18cir,806.0,0.991
+type II,Gaia18cir,810.0,1.017
+type II,Gaia18cir,814.0,1.007
+type II,Gaia18cir,818.0,0.949
+type II,Gaia16cdn,642.0,1.593
+type II,Gaia16cdn,646.0,1.754
+type II,Gaia16cdn,650.0,2.081
+type II,Gaia16cdn,654.0,2.565
+type II,Gaia16cdn,658.0,2.697
+type II,Gaia16cdn,662.0,2.674
+type II,Gaia16cdn,666.0,2.5
+type II,Gaia16cdn,670.0,2.307
+type II,Gaia16cdn,674.0,2.148
+type II,Gaia16cdn,678.0,1.991
+type II,Gaia16cdn,682.0,1.683
+type II,Gaia16cdn,686.0,1.376
+type II,Gaia16cdn,690.0,1.28
+type II,Gaia16cdn,694.0,1.199
+type II,Gaia16cdn,698.0,1.144
+type II,Gaia16cdn,702.0,1.094
+type II,Gaia16cdn,706.0,1.058
+type II,Gaia16cdn,710.0,1.027
+type II,Gaia16cdn,714.0,1.014
+type II,Gaia16cdn,718.0,1.018
+type II,Gaia16cdn,722.0,1.051
+type II,Gaia16cdn,726.0,1.157
+type II,Gaia16cdn,730.0,1.263
+type II,Gaia16cdn,734.0,1.121
+type II,Gaia16cdn,738.0,0.964
+type II,Gaia16cdn,742.0,0.904
+type II,Gaia16cdn,746.0,0.921
+type II,Gaia16cdn,750.0,0.942
+type II,Gaia16cdn,754.0,0.986
+type II,Gaia16cdn,758.0,1.031
+type II,Gaia16cdn,762.0,0.94
+type II,Gaia16cdn,766.0,0.751
+type II,Gaia16cdn,770.0,0.564
+type II,Gaia16cdn,774.0,0.638
+type II,Gaia16cdn,778.0,0.712
+type II,Gaia16cdn,782.0,0.774
+type II,Gaia16cdn,786.0,0.819
+type II,Gaia16cdn,790.0,0.865
+type II,Gaia16cdn,794.0,0.849
+type II,Gaia16cdn,798.0,0.814
+type II,Gaia16cdn,802.0,0.779
+type II,Gaia16cdn,806.0,0.834
+type II,Gaia16cdn,810.0,0.897
+type II,Gaia16cdn,814.0,0.955
+type II,Gaia16cdn,818.0,0.878
+type II,Gaia18bkh,642.0,1.554
+type II,Gaia18bkh,646.0,1.948
+type II,Gaia18bkh,650.0,2.311
+type II,Gaia18bkh,654.0,2.581
+type II,Gaia18bkh,658.0,2.59
+type II,Gaia18bkh,662.0,2.235
+type II,Gaia18bkh,666.0,1.963
+type II,Gaia18bkh,670.0,1.746
+type II,Gaia18bkh,674.0,1.51
+type II,Gaia18bkh,678.0,1.266
+type II,Gaia18bkh,682.0,1.134
+type II,Gaia18bkh,686.0,1.046
+type II,Gaia18bkh,690.0,0.97
+type II,Gaia18bkh,694.0,0.901
+type II,Gaia18bkh,698.0,0.926
+type II,Gaia18bkh,702.0,1.023
+type II,Gaia18bkh,706.0,1.121
+type II,Gaia18bkh,710.0,1.22
+type II,Gaia18bkh,714.0,1.277
+type II,Gaia18bkh,718.0,1.188
+type II,Gaia18bkh,722.0,1.099
+type II,Gaia18bkh,726.0,1.103
+type II,Gaia18bkh,730.0,1.108
+type II,Gaia18bkh,734.0,1.112
+type II,Gaia18bkh,738.0,1.115
+type II,Gaia18bkh,742.0,1.098
+type II,Gaia18bkh,746.0,1.021
+type II,Gaia18bkh,750.0,0.944
+type II,Gaia18bkh,754.0,0.946
+type II,Gaia18bkh,758.0,0.971
+type II,Gaia18bkh,762.0,0.979
+type II,Gaia18bkh,766.0,0.939
+type II,Gaia18bkh,770.0,0.899
+type II,Gaia18bkh,774.0,0.837
+type II,Gaia18bkh,778.0,0.765
+type II,Gaia18bkh,782.0,0.699
+type II,Gaia18bkh,786.0,0.712
+type II,Gaia18bkh,790.0,0.725
+type II,Gaia18bkh,794.0,0.736
+type II,Gaia18bkh,798.0,0.745
+type II,Gaia18bkh,802.0,0.754
+type II,Gaia18bkh,806.0,0.736
+type II,Gaia18bkh,810.0,0.698
+type II,Gaia18bkh,814.0,0.66
+type II,Gaia18bkh,818.0,0.68
+type II,Gaia17alx,638.0,1.702
+type II,Gaia17alx,642.0,1.836
+type II,Gaia17alx,646.0,1.769
+type II,Gaia17alx,650.0,1.603
+type II,Gaia17alx,654.0,1.612
+type II,Gaia17alx,658.0,1.661
+type II,Gaia17alx,662.0,1.868
+type II,Gaia17alx,666.0,2.007
+type II,Gaia17alx,670.0,1.789
+type II,Gaia17alx,674.0,1.569
+type II,Gaia17alx,678.0,1.338
+type II,Gaia17alx,682.0,1.135
+type II,Gaia17alx,686.0,1.082
+type II,Gaia17alx,690.0,1.034
+type II,Gaia17alx,694.0,1.04
+type II,Gaia17alx,698.0,1.045
+type II,Gaia17alx,702.0,0.996
+type II,Gaia17alx,706.0,0.947
+type II,Gaia17alx,710.0,1.004
+type II,Gaia17alx,714.0,1.088
+type II,Gaia17alx,718.0,1.124
+type II,Gaia17alx,722.0,1.126
+type II,Gaia17alx,726.0,1.118
+type II,Gaia17alx,730.0,1.08
+type II,Gaia17alx,734.0,1.042
+type II,Gaia17alx,738.0,1.037
+type II,Gaia17alx,742.0,1.037
+type II,Gaia17alx,746.0,1.023
+type II,Gaia17alx,750.0,0.99
+type II,Gaia17alx,754.0,0.957
+type II,Gaia17alx,758.0,0.893
+type II,Gaia17alx,762.0,0.827
+type II,Gaia17alx,766.0,0.769
+type II,Gaia17alx,770.0,0.725
+type II,Gaia17alx,774.0,0.681
+type II,Gaia17alx,778.0,0.71
+type II,Gaia17alx,782.0,0.756
+type II,Gaia17alx,786.0,0.785
+type II,Gaia17alx,790.0,0.732
+type II,Gaia17alx,794.0,0.679
+type II,Gaia17alx,798.0,0.643
+type II,Gaia17alx,802.0,0.636
+type II,Gaia17alx,806.0,0.629
+type II,Gaia17alx,810.0,0.619
+type II,Gaia17alx,814.0,0.605
+type II,Gaia17alx,818.0,0.59
+type II,Gaia18bkf,646.0,1.381
+type II,Gaia18bkf,650.0,1.38
+type II,Gaia18bkf,654.0,1.572
+type II,Gaia18bkf,658.0,1.745
+type II,Gaia18bkf,662.0,1.675
+type II,Gaia18bkf,666.0,1.566
+type II,Gaia18bkf,670.0,1.363
+type II,Gaia18bkf,674.0,1.223
+type II,Gaia18bkf,678.0,1.194
+type II,Gaia18bkf,682.0,1.167
+type II,Gaia18bkf,686.0,1.143
+type II,Gaia18bkf,690.0,1.119
+type II,Gaia18bkf,694.0,1.095
+type II,Gaia18bkf,698.0,1.072
+type II,Gaia18bkf,702.0,1.05
+type II,Gaia18bkf,706.0,1.033
+type II,Gaia18bkf,710.0,1.052
+type II,Gaia18bkf,714.0,1.072
+type II,Gaia18bkf,718.0,1.085
+type II,Gaia18bkf,722.0,1.097
+type II,Gaia18bkf,726.0,1.103
+type II,Gaia18bkf,730.0,1.106
+type II,Gaia18bkf,734.0,1.091
+type II,Gaia18bkf,738.0,1.03
+type II,Gaia18bkf,742.0,0.97
+type II,Gaia18bkf,746.0,0.91
+type II,Gaia18bkf,750.0,0.85
+type II,Gaia18bkf,754.0,0.822
+type II,Gaia18bkf,758.0,0.837
+type II,Gaia18bkf,762.0,0.851
+type II,Gaia18bkf,766.0,0.857
+type II,Gaia18bkf,770.0,0.862
+type II,Gaia18bkf,774.0,0.874
+type II,Gaia18bkf,778.0,0.898
+type II,Gaia18bkf,782.0,0.923
+type II,Gaia18bkf,786.0,0.907
+type II,Gaia18bkf,790.0,0.873
+type II,Gaia18bkf,794.0,0.843
+type II,Gaia18bkf,798.0,0.856
+type II,Gaia18bkf,802.0,0.87
+type II,Gaia18bkf,806.0,0.88
+type II,Gaia18bkf,810.0,0.879
+type II,Gaia18bkf,814.0,0.879
+type II,Gaia18bkf,818.0,0.869
+type II,Gaia18dff,650.0,3.695
+type II,Gaia18dff,654.0,4.051
+type II,Gaia18dff,658.0,4.106
+type II,Gaia18dff,662.0,3.522
+type II,Gaia18dff,666.0,2.742
+type II,Gaia18dff,670.0,1.742
+type II,Gaia18dff,674.0,1.152
+type II,Gaia18dff,678.0,0.797
+type II,Gaia18dff,682.0,0.714
+type II,Gaia18dff,686.0,0.75
+type II,Gaia18dff,690.0,0.754
+type II,Gaia18dff,694.0,0.744
+type II,Gaia18dff,698.0,0.839
+type II,Gaia18dff,702.0,1.003
+type II,Gaia18dff,706.0,1.147
+type II,Gaia18dff,710.0,1.272
+type II,Gaia18dff,714.0,1.461
+type II,Gaia18dff,718.0,1.763
+type II,Gaia18dff,722.0,2.032
+type II,Gaia18dff,726.0,2.045
+type II,Gaia18dff,730.0,2.058
+type II,Gaia18dff,734.0,1.885
+type II,Gaia18dff,738.0,1.678
+type II,Gaia18dff,742.0,1.459
+type II,Gaia18dff,746.0,1.226
+type II,Gaia18dff,750.0,0.997
+type II,Gaia18dff,754.0,0.856
+type II,Gaia18dff,758.0,0.715
+type II,Gaia18dff,762.0,0.634
+type II,Gaia18dff,766.0,0.601
+type II,Gaia18dff,770.0,0.567
+type II,Gaia18dff,774.0,0.568
+type II,Gaia18dff,778.0,0.569
+type II,Gaia18dff,782.0,0.597
+type II,Gaia18dff,786.0,0.665
+type II,Gaia18dff,790.0,0.732
+type II,Gaia18dff,794.0,0.71
+type II,Gaia18dff,798.0,0.661
+type II,Gaia18dff,802.0,0.618
+type II,Gaia18dff,806.0,0.646
+type II,Gaia18dff,810.0,0.673
+type II,Gaia18dff,814.0,0.716
+type II,Gaia18dff,818.0,0.821
+type II,Gaia17daj,638.0,1.813
+type II,Gaia17daj,642.0,1.992
+type II,Gaia17daj,646.0,2.29
+type II,Gaia17daj,650.0,2.641
+type II,Gaia17daj,654.0,2.584
+type II,Gaia17daj,658.0,2.428
+type II,Gaia17daj,662.0,1.815
+type II,Gaia17daj,666.0,1.288
+type II,Gaia17daj,670.0,1.166
+type II,Gaia17daj,674.0,1.058
+type II,Gaia17daj,678.0,1.002
+type II,Gaia17daj,682.0,0.972
+type II,Gaia17daj,686.0,1.065
+type II,Gaia17daj,690.0,1.136
+type II,Gaia17daj,694.0,1.025
+type II,Gaia17daj,698.0,0.916
+type II,Gaia17daj,702.0,0.875
+type II,Gaia17daj,706.0,0.834
+type II,Gaia17daj,710.0,0.977
+type II,Gaia17daj,714.0,1.162
+type II,Gaia17daj,718.0,1.275
+type II,Gaia17daj,722.0,1.338
+type II,Gaia17daj,726.0,1.382
+type II,Gaia17daj,730.0,1.37
+type II,Gaia17daj,734.0,1.358
+type II,Gaia17daj,738.0,1.237
+type II,Gaia17daj,742.0,1.103
+type II,Gaia17daj,746.0,1.028
+type II,Gaia17daj,750.0,1.026
+type II,Gaia17daj,754.0,1.023
+type II,Gaia17daj,758.0,0.961
+type II,Gaia17daj,762.0,0.896
+type II,Gaia17daj,766.0,0.827
+type II,Gaia17daj,770.0,0.754
+type II,Gaia17daj,774.0,0.68
+type II,Gaia17daj,778.0,0.684
+type II,Gaia17daj,782.0,0.704
+type II,Gaia17daj,786.0,0.71
+type II,Gaia17daj,790.0,0.655
+type II,Gaia17daj,794.0,0.6
+type II,Gaia17daj,798.0,0.595
+type II,Gaia17daj,802.0,0.676
+type II,Gaia17daj,806.0,0.757
+type II,Gaia17daj,810.0,0.81
+type II,Gaia17daj,814.0,0.833
+type II,Gaia17daj,818.0,0.856
+type II,Gaia17acz,646.0,1.52
+type II,Gaia17acz,650.0,1.905
+type II,Gaia17acz,654.0,1.847
+type II,Gaia17acz,658.0,1.552
+type II,Gaia17acz,662.0,1.629
+type II,Gaia17acz,666.0,1.789
+type II,Gaia17acz,670.0,1.618
+type II,Gaia17acz,674.0,1.444
+type II,Gaia17acz,678.0,1.241
+type II,Gaia17acz,682.0,1.053
+type II,Gaia17acz,686.0,0.999
+type II,Gaia17acz,690.0,0.948
+type II,Gaia17acz,694.0,1.013
+type II,Gaia17acz,698.0,1.078
+type II,Gaia17acz,702.0,1.065
+type II,Gaia17acz,706.0,1.046
+type II,Gaia17acz,710.0,1.064
+type II,Gaia17acz,714.0,1.091
+type II,Gaia17acz,718.0,1.059
+type II,Gaia17acz,722.0,0.984
+type II,Gaia17acz,726.0,0.983
+type II,Gaia17acz,730.0,1.135
+type II,Gaia17acz,734.0,1.286
+type II,Gaia17acz,738.0,1.192
+type II,Gaia17acz,742.0,1.09
+type II,Gaia17acz,746.0,1.024
+type II,Gaia17acz,750.0,0.987
+type II,Gaia17acz,754.0,0.953
+type II,Gaia17acz,758.0,0.948
+type II,Gaia17acz,762.0,0.943
+type II,Gaia17acz,766.0,0.907
+type II,Gaia17acz,770.0,0.847
+type II,Gaia17acz,774.0,0.786
+type II,Gaia17acz,778.0,0.795
+type II,Gaia17acz,782.0,0.806
+type II,Gaia17acz,786.0,0.821
+type II,Gaia17acz,790.0,0.842
+type II,Gaia17acz,794.0,0.863
+type II,Gaia17acz,798.0,0.874
+type II,Gaia17acz,802.0,0.88
+type II,Gaia17acz,806.0,0.886
+type II,Gaia17acz,810.0,0.912
+type II,Gaia17acz,814.0,0.941
+type II,Gaia17acz,818.0,0.97
+type II,Gaia17bxi,642.0,2.056
+type II,Gaia17bxi,646.0,1.983
+type II,Gaia17bxi,650.0,1.903
+type II,Gaia17bxi,654.0,1.801
+type II,Gaia17bxi,658.0,1.726
+type II,Gaia17bxi,662.0,1.691
+type II,Gaia17bxi,666.0,1.697
+type II,Gaia17bxi,670.0,1.73
+type II,Gaia17bxi,674.0,1.676
+type II,Gaia17bxi,678.0,1.579
+type II,Gaia17bxi,682.0,1.478
+type II,Gaia17bxi,686.0,1.376
+type II,Gaia17bxi,690.0,1.286
+type II,Gaia17bxi,694.0,1.204
+type II,Gaia17bxi,698.0,1.165
+type II,Gaia17bxi,702.0,1.163
+type II,Gaia17bxi,706.0,1.161
+type II,Gaia17bxi,710.0,1.162
+type II,Gaia17bxi,714.0,1.155
+type II,Gaia17bxi,718.0,1.118
+type II,Gaia17bxi,722.0,1.081
+type II,Gaia17bxi,726.0,1.085
+type II,Gaia17bxi,730.0,1.09
+type II,Gaia17bxi,734.0,1.065
+type II,Gaia17bxi,738.0,1.022
+type II,Gaia17bxi,742.0,0.978
+type II,Gaia17bxi,746.0,0.931
+type II,Gaia17bxi,750.0,0.883
+type II,Gaia17bxi,754.0,0.868
+type II,Gaia17bxi,758.0,0.861
+type II,Gaia17bxi,762.0,0.856
+type II,Gaia17bxi,766.0,0.855
+type II,Gaia17bxi,770.0,0.855
+type II,Gaia17bxi,774.0,0.847
+type II,Gaia17bxi,778.0,0.837
+type II,Gaia17bxi,782.0,0.826
+type II,Gaia17bxi,786.0,0.806
+type II,Gaia17bxi,790.0,0.786
+type II,Gaia17bxi,794.0,0.774
+type II,Gaia17bxi,798.0,0.774
+type II,Gaia17bxi,802.0,0.775
+type II,Gaia17bxi,806.0,0.77
+type II,Gaia17bxi,810.0,0.762
+type II,Gaia17bxi,814.0,0.755
+type II,Gaia17bxi,818.0,0.741
+type II,Gaia17aqs,646.0,4.062
+type II,Gaia17aqs,650.0,4.358
+type II,Gaia17aqs,654.0,4.757
+type II,Gaia17aqs,658.0,5.314
+type II,Gaia17aqs,662.0,5.025
+type II,Gaia17aqs,666.0,4.06
+type II,Gaia17aqs,670.0,3.081
+type II,Gaia17aqs,674.0,2.098
+type II,Gaia17aqs,678.0,1.813
+type II,Gaia17aqs,682.0,1.698
+type II,Gaia17aqs,686.0,1.251
+type II,Gaia17aqs,690.0,0.735
+type II,Gaia17aqs,694.0,0.416
+type II,Gaia17aqs,698.0,0.163
+type II,Gaia17aqs,702.0,0.232
+type II,Gaia17aqs,706.0,0.47
+type II,Gaia17aqs,710.0,0.564
+type II,Gaia17aqs,714.0,0.528
+type II,Gaia17aqs,718.0,0.614
+type II,Gaia17aqs,722.0,0.995
+type II,Gaia17aqs,726.0,1.369
+type II,Gaia17aqs,730.0,1.571
+type II,Gaia17aqs,734.0,1.774
+type II,Gaia17aqs,738.0,1.664
+type II,Gaia17aqs,742.0,1.403
+type II,Gaia17aqs,746.0,1.193
+type II,Gaia17aqs,750.0,1.118
+type II,Gaia17aqs,754.0,1.042
+type II,Gaia17aqs,758.0,1.299
+type II,Gaia17aqs,762.0,1.638
+type II,Gaia17aqs,766.0,1.708
+type II,Gaia17aqs,770.0,1.005
+type II,Gaia17aqs,774.0,0.302
+type II,Gaia17aqs,778.0,0.239
+type II,Gaia17aqs,782.0,0.483
+type II,Gaia17aqs,786.0,0.711
+type II,Gaia17aqs,790.0,0.664
+type II,Gaia17aqs,794.0,0.618
+type II,Gaia17aqs,798.0,0.765
+type II,Gaia17aqs,802.0,1.212
+type II,Gaia17aqs,806.0,1.659
+type II,Gaia17aqs,810.0,1.842
+type II,Gaia17aqs,814.0,1.79
+type II,Gaia17aqs,818.0,1.737
+type II,Gaia18bvk,646.0,1.412
+type II,Gaia18bvk,650.0,1.676
+type II,Gaia18bvk,654.0,1.592
+type II,Gaia18bvk,658.0,1.532
+type II,Gaia18bvk,662.0,1.536
+type II,Gaia18bvk,666.0,1.478
+type II,Gaia18bvk,670.0,1.352
+type II,Gaia18bvk,674.0,1.268
+type II,Gaia18bvk,678.0,1.218
+type II,Gaia18bvk,682.0,1.17
+type II,Gaia18bvk,686.0,1.122
+type II,Gaia18bvk,690.0,1.071
+type II,Gaia18bvk,694.0,1.018
+type II,Gaia18bvk,698.0,1.057
+type II,Gaia18bvk,702.0,1.218
+type II,Gaia18bvk,706.0,1.327
+type II,Gaia18bvk,710.0,1.32
+type II,Gaia18bvk,714.0,1.314
+type II,Gaia18bvk,718.0,1.32
+type II,Gaia18bvk,722.0,1.326
+type II,Gaia18bvk,726.0,1.215
+type II,Gaia18bvk,730.0,1.083
+type II,Gaia18bvk,734.0,0.984
+type II,Gaia18bvk,738.0,0.919
+type II,Gaia18bvk,742.0,0.864
+type II,Gaia18bvk,746.0,0.899
+type II,Gaia18bvk,750.0,0.935
+type II,Gaia18bvk,754.0,0.892
+type II,Gaia18bvk,758.0,0.805
+type II,Gaia18bvk,762.0,0.74
+type II,Gaia18bvk,766.0,0.867
+type II,Gaia18bvk,770.0,0.993
+type II,Gaia18bvk,774.0,1.036
+type II,Gaia18bvk,778.0,1.007
+type II,Gaia18bvk,782.0,0.977
+type II,Gaia18bvk,786.0,0.975
+type II,Gaia18bvk,790.0,0.974
+type II,Gaia18bvk,794.0,0.973
+type II,Gaia18bvk,798.0,0.97
+type II,Gaia18bvk,802.0,0.967
+type II,Gaia18bvk,806.0,0.984
+type II,Gaia18bvk,810.0,1.028
+type II,Gaia18bvk,814.0,1.073
+type II,Gaia18bvk,818.0,1.077
+type II,Gaia18dia,638.0,2.032
+type II,Gaia18dia,642.0,2.504
+type II,Gaia18dia,646.0,3.02
+type II,Gaia18dia,650.0,3.549
+type II,Gaia18dia,654.0,3.574
+type II,Gaia18dia,658.0,3.491
+type II,Gaia18dia,662.0,2.981
+type II,Gaia18dia,666.0,2.472
+type II,Gaia18dia,670.0,1.97
+type II,Gaia18dia,674.0,1.568
+type II,Gaia18dia,678.0,1.371
+type II,Gaia18dia,682.0,1.213
+type II,Gaia18dia,686.0,1.16
+type II,Gaia18dia,690.0,1.12
+type II,Gaia18dia,694.0,1.13
+type II,Gaia18dia,698.0,1.138
+type II,Gaia18dia,702.0,1.13
+type II,Gaia18dia,706.0,1.121
+type II,Gaia18dia,710.0,1.106
+type II,Gaia18dia,714.0,1.091
+type II,Gaia18dia,718.0,1.072
+type II,Gaia18dia,722.0,1.051
+type II,Gaia18dia,726.0,1.038
+type II,Gaia18dia,730.0,1.037
+type II,Gaia18dia,734.0,1.035
+type II,Gaia18dia,738.0,1.012
+type II,Gaia18dia,742.0,0.988
+type II,Gaia18dia,746.0,0.962
+type II,Gaia18dia,750.0,0.933
+type II,Gaia18dia,754.0,0.907
+type II,Gaia18dia,758.0,0.906
+type II,Gaia18dia,762.0,0.906
+type II,Gaia18dia,766.0,0.903
+type II,Gaia18dia,770.0,0.899
+type II,Gaia18dia,774.0,0.895
+type II,Gaia18dia,778.0,0.893
+type II,Gaia18dia,782.0,0.892
+type II,Gaia18dia,786.0,0.884
+type II,Gaia18dia,790.0,0.863
+type II,Gaia18dia,794.0,0.842
+type II,Gaia18dia,798.0,0.833
+type II,Gaia18dia,802.0,0.836
+type II,Gaia18dia,806.0,0.839
+type II,Gaia18dia,810.0,0.861
+type II,Gaia18dia,814.0,0.895
+type II,Gaia18dia,818.0,0.929

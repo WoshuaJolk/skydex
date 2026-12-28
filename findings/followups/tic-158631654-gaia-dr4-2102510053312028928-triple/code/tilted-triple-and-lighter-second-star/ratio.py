@@ -1,7 +1,7 @@
 """Eclipse delay against the size of Gaia's light orbit, with the three-body terms as free waves."""
 import numpy as np,pandas as pd
 from mass import *
-rng=np.random.default_rng(3);S=1.591385,.010787;PLX=2.929521,.00836;INC=75.9974,.4078
+rng=np.random.default_rng(3);S=1.591385,.010787;PLX=2.929521+.050689,.00836;INC=75.9974,.4078   # parallax with the Gaia DR4 offset
 def exp(p,pe,n=20000):return rng.normal(*S,n)/rng.normal(p,pe,n)*np.sin(np.radians(rng.normal(*INC,n)))*499.0048
 T=T[T.inlier];t=T.t_mid.values;y=T.obs_oc_s.values;er=np.hypot(T.err_s.values,3);sec=T.secondary.values.astype(float)
 FLAT=(Pi**2/(2*np.pi*Po))*.327*(1-e*e)**-1.5*86400     # size of the three-body term for one common plane, s
@@ -16,7 +16,7 @@ def run(tilt,free,m=None):
         return (q,r) if full else np.r_[r,(x[1]-To)/5.7,(x[0]-420.80)/.36,(x[2]-e)/.02]
     r=least_squares(f,[Po,To,.1535],x_scale=[1,5,.02]);q,z=f(r.x,1);return np.hypot(q[0],q[1]),np.degrees(np.arctan2(q[1],q[0])),(z**2).sum(),r.x,q
 if __name__=='__main__':
-    D=exp(*PLX);O=exp(1000/335.55,.01);print('expected delay if the third star is dark: %.1f +- %.1f s (parallax fitted with the orbit), %.1f s (335.55 pc)'%(D.mean(),D.std(),O.mean()));print('size of the three-body term %.1f s'%FLAT);ss=T.sector.unique()
+    D=exp(*PLX);O=exp(1000/335.55,.01);print('expected delay if the third star is dark: %.1f +- %.1f s (parallax fitted with the orbit, offset removed), %.1f s (335.55 pc)'%(D.mean(),D.std(),O.mean()));print('size of the three-body term %.1f s'%FLAT);ss=T.sector.unique()
     for tilt,free in((None,0),(None,1),(0,0),(0,1),(7,1),(15,1),(30,1),(40,1)):
         a,w,c,x,q=run(tilt,free);J=[]
         for s in ss:J.append(run(tilt,free,(T.sector!=s).values*1.)[0])     # leave out one sector at a time

@@ -1,0 +1,9 @@
+scan 20
+m2 1.75 extra chi2 by speed in 2027.0: {-31.0: np.float64(12.2), -30.0: np.float64(8.9), -29.0: np.float64(8.4), -28.0: np.float64(8.8), -27.0: np.float64(9.5), -26.0: np.float64(27.1), -25.0: np.float64(48.4), -24.0: np.float64(166.5)}
+m2 3.0 extra chi2 by speed in 2027.0: {-31.0: np.float64(10.8), -30.0: np.float64(3.4), -29.0: np.float64(2.9), -28.0: np.float64(3.1), -27.0: np.float64(3.6), -26.0: np.float64(6.2), -25.0: np.float64(13.8), -24.0: np.float64(25.7)}
+m2 6.0 extra chi2 by speed in 2027.0: {-31.0: np.float64(126.9), -30.0: np.float64(57.4), -29.0: np.float64(0.3), -28.0: np.float64(0.8), -27.0: np.float64(1.5), -26.0: np.float64(4.2), -25.0: np.float64(7.2), -24.0: np.float64(16.7)}
+m2 12.0 extra chi2 by speed in 2027.0: {-31.0: np.float64(22.8), -30.0: np.float64(7.7), -29.0: np.float64(0.8), -28.0: np.float64(1.9), -27.0: np.float64(3.8), -26.0: np.float64(6.7), -25.0: np.float64(10.5), -24.0: np.float64(18.2)}
+old position (UCAC4): m2 1.75 east 24 north 59 mas (forecast) against 12 +- 18, 119 +- 26
+old position (UCAC4): m2 3.0 east 14 north 51 mas (forecast) against 12 +- 18, 119 +- 26
+old position (UCAC4): m2 6.0 east 5 north 53 mas (forecast) against 12 +- 18, 119 +- 26
+old position (UCAC4): m2 12.0 east -1 north 52 mas (forecast) against 12 +- 18, 119 +- 26

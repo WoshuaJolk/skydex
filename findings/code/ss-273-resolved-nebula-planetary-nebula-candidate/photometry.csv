@@ -1,0 +1,11 @@
+band,value,unit,source
+887.5 MHz,9.74,mJy,RACS-low DR1
+1367.5 MHz,10.64,mJy,RACS-mid
+12 um,0.225,Jy,IRAS PSC
+25 um,0.994,Jy,IRAS PSC
+60 um,1.94,Jy,IRAS PSC
+18 um,0.378,Jy,AKARI IRC
+W1,12.178,mag,AllWISE
+W2,11.533,mag,AllWISE
+W3,7.002,mag,AllWISE
+W4,2.578,mag,AllWISE

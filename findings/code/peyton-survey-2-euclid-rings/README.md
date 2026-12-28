@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 2: ring galaxies in Euclid's first data release
 
-Version 1.4, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.5, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 575 galaxies that look like a ring or a closed loop, Peyton-68 to Peyton-642, found in the pictures of Euclid Data Release 1. **Every ring is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time without knowing which pictures came from the list: they call 415 rings clear and 160 doubtful. Jason Peyton started the survey and set its goals.
 
@@ -9,7 +9,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey II: 575 ring-shaped galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 2, version 1.4.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 2, version 1.5.
 
 ## What is in here
 
@@ -39,7 +39,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 | `second_look` | `clear` or `doubtful`, what the second look said |
 | `possible_lens` | `yes` if it is on the lens team's list (ECLIPSE) or an earlier list of possible lenses, or looked like a lens to two copies of the model. `note` says which |
 | `partner` | The second ring, or the disk seen from the side, in 13 systems |
-| `redshift`, `redshift_low`, `redshift_high`, `redshift_kind` | Redshift, and the 68% range of Euclid's estimate from colors. 14 redshifts come from NED, 13 of them marked there as from a spectrum, 18 from spectra of DESI Data Release 1, that of Peyton-231 from its Euclid spectrum, read by BroadbandBug (GitHub, December 2026), and 11 from Euclid spectra that we read ourselves (`data_release_5/code/speclib.py`); for all these the range is still Euclid's |
+| `redshift`, `redshift_low`, `redshift_high`, `redshift_kind` | Redshift, and the 68% range of Euclid's estimate from colors. 14 redshifts come from spectra listed in NED (for Peyton-133 NED does not name the method, but the value is that of the 2dF Galaxy Redshift Survey), 18 from spectra of DESI Data Release 1, that of Peyton-231 from its Euclid spectrum, read by BroadbandBug (GitHub, December 2026), and 11 from Euclid spectra that we read ourselves (`data_release_5/code/speclib.py`); for all these the range is still Euclid's |
 | `ring_half_axis_kpc` | Long half-axis in kiloparsecs, for a flat universe with a Hubble constant of 67.7 km/s/Mpc and a matter density of 0.31 |
 | `log_stellar_mass` | Euclid's estimate of the mass in stars, logarithm of solar masses. It goes with Euclid's own redshift, also where we list a better one |
 | `mag_I_E`, `mag_Y`, `mag_J`, `mag_H` | Brightness of the catalog entry, AB magnitudes |
@@ -81,10 +81,11 @@ All pictures and measurements were made from Euclid Data Release 1, as served by
 - The rings were chosen by the eye of an AI model. A second look by two copies of the same model called 160 of the 575 doubtful.
 - The list is far from complete. The first cuts kept 39 of the 180 collisional rings that the JHMW atlas (Jacquart et al. 2026) has in this area.
 - Most distances are estimates from colors. Sizes in kiloparsecs, masses and neighbors depend on them.
-- SIMBAD could not be reached, and VizieR only through its copy at Harvard. Of 77 catalogs that we asked for, 66 could be compared. Eight are missing there and in the copy in South Africa, and three give no positions. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+- SIMBAD answered on December 26, 2026, through its copy at Harvard. Asked within 5 arcseconds of every find, it names nobody who had one of them first and is not credited here. VizieR could be reached only through its copy at Harvard. Of 77 catalogs that we asked for, 66 could be compared. Eight are missing there and in the copy in South Africa, and three give no positions. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
 
 ## Changes
 
+- Version 1.5, December 27, 2026, with version 7 of the paper. The redshift of Peyton-133 is marked as one from a spectrum, because it comes from the 2dF Galaxy Redshift Survey. SIMBAD has answered. No ring was added, taken out or measured again.
 - Version 1.4, December 26, 2026, with version 6 of the paper, which joins two texts that went out on that day. The paper no longer calls our list of rings the first one, because Simon (2026) has a list, too, of 48 rings; none of them is on ours. It also says more exactly which databases and catalogs could not be read. The tables are those of version 1.3.
 - Version 1.3, December 26, 2026, with version 4 of the paper: redshifts from Euclid's own spectra for eleven rings (Peyton-74, 143, 226, 230, 233, 312, 380, 392, 434, 437 and 489), with the sizes that follow. Peyton-380 grows from 4 to 7 kiloparsecs, Peyton-434 from 15 to 19, and Peyton-392 has a size for the first time. The neighbors were counted with the older redshifts. No ring was added, taken out or measured again.
 - Version 1.2, December 25, 2026, with version 3 of the paper: credit for seven rings that volunteers of the project Space Warps had noted (Peyton-191, 237, 252, 330, 411, 499 and 528) and for an earlier note on Peyton-317; remarks of others on Peyton-87 and Peyton-120; 19 new redshifts from spectra. Three sizes change a lot by this: Peyton-532 from 15 to 22 kiloparsecs, Peyton-627 from 7 to 12, Peyton-546 from 9 to 7. The neighbors were counted with the older redshifts. No ring was added, taken out or measured again.

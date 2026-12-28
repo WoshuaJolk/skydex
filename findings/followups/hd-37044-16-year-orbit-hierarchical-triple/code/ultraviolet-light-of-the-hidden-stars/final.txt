@@ -1,0 +1,19 @@
+pulsating giants 308, scatter 0.062, excess 0.467 mag, as bright 4; colour slope 7.8, metal slope 1.05
+metallicity needed for no excess: -0.35
+1 dwarf(s): share 4.5% (68%: 3.2-6.5; 95%: 2.2-9.8), M_G each 3.91
+     at 3.8%: predicted NUV 16.66
+     at 4.7%: predicted NUV 16.53
+2 dwarf(s): share 6.0% (68%: 4.5-7.8; 95%: 3.2-10.8), M_G each 4.35
+     at 3.8%: predicted NUV 16.84
+     at 4.7%: predicted NUV 16.72
+3 dwarf(s): share 7.3% (68%: 5.8-9.5; 95%: 3.8-12.5), M_G each 4.58
+     at 3.8%: predicted NUV 16.93
+     at 4.7%: predicted NUV 16.85
+injected pair 0% -> 0.0% (68%: 0.0-2.5)
+injected pair 3% -> 3.2% (68%: 2.2-3.8)
+injected pair 5% -> 5.3% (68%: 4.2-6.2)
+injected pair 8% -> 8.0% (68%: 6.5-10.0)
+white dwarf 1.0 Msun (0.008 Rsun) 12000 FUV 23.1 NUV 21.6
+white dwarf 1.0 Msun (0.008 Rsun) 15000 FUV 21.4 NUV 20.5
+white dwarf 1.0 Msun (0.008 Rsun) 20000 FUV 19.7 NUV 19.3
+white dwarf 1.0 Msun (0.008 Rsun) 30000 FUV 18.0 NUV 18.1

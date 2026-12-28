@@ -1,0 +1,70 @@
+{
+  "name": "GRB 230309A",
+  "trigger_utc": "2023-03-09T12:32:18.000",
+  "konus_s": 0.667,
+  "vectors_km": {
+    "TESS": [
+      -132661.65566586066,
+      56206.813981624306,
+      103683.51940900956
+    ],
+    "Wind": [
+      1185685.1244490242,
+      -816900.9838609479,
+      -360143.4915933104
+    ]
+  },
+  "header": {
+    "TSTART": 3013.023346862075,
+    "TSTOP": 3013.025661444354,
+    "BARYCORR": 0.00035111108,
+    "DQUALITY": 0,
+    "INT_TIME": 1.98,
+    "NAXIS1": 2136,
+    "NAXIS2": 2078,
+    "CRMITEN": true,
+    "CRBLKSZ": 10
+  },
+  "header_url": "https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0062/2023/068/4-2/tess2023068123158-s0062-4-2-0254-s_ffic.fits",
+  "header_bytes": 23040,
+  "header_sha256": "2254efb06a722b9a7786b53945fc1ef96f53c28380b6a38abb916decaea1b56c",
+  "epoch_mjd": 60012.52335228431,
+  "x0": 783,
+  "y0": 1643,
+  "w": 33,
+  "main": {
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=88.7248005&dec=-62.5484628&sector=62&y=17&x=17&units=px",
+    "member": "tess-s0062-4-2_88.724801_-62.548463_17x17_astrocut.fits",
+    "sha256": "dad03cc416848d964c12909cb7d4b39360235ba451b0762efe5ab7d0b9d725fa",
+    "size": 63394560,
+    "flux_sha256": "ba5e5367a1778091070f9ed3e32c191b5dce7e9dcdb24d2d2ee4944eef14e0c9",
+    "frames": 10837,
+    "x": 8.99931332211868,
+    "y": 8.935266885241404,
+    "x0": 791,
+    "y0": 1651,
+    "trigger_index": 10349
+  },
+  "central": {
+    "g": "230309A",
+    "tag": "230309A_+0_+0",
+    "sector": 62,
+    "center_x": 800,
+    "center_y": 1660,
+    "i": 0,
+    "j": 0,
+    "url": "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=88.724800545&dec=-62.548462849&sector=62&y=33&x=33&units=px",
+    "w": 33,
+    "member": "tess-s0062-4-2_88.724801_-62.548463_33x33_astrocut.fits",
+    "sha256": "6e1e9e73da57fb66da47f13e2a6789705787bddde4e288fcfe4925c464d74d67",
+    "x0": 783,
+    "y0": 1643,
+    "n": 10837,
+    "k0": 10349,
+    "flux_sha256": "db4952199c60e29acd81453fac620ae429f8c7e537bae81bc07f6e138492622d"
+  },
+  "full_footprint": [
+    17,
+    17
+  ]
+}

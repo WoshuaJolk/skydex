@@ -74,7 +74,7 @@ summary_rows:
   value: 23 as rings or related objects · 12 more as possible lenses
   dim: credited one by one in the catalog, column listed_before
 - label: paper
-  value: alphaXiv 2612.peyton-survey-2-euclid-ring-galaxies, version 6
+  value: alphaXiv 2612.peyton-survey-2-euclid-ring-galaxies, version 7
   dim: not peer reviewed · written by Claude, an AI model
 viewer_data:
   export_pill: 575 rings · Euclid DR1
@@ -663,7 +663,7 @@ reproduce:
     label: The functions that fitted, measured and drew the rings
   - path: findings/code/peyton-survey-2-euclid-rings/README.md
     label: What the files and columns mean
-  repo: https://github.com/ogienet/peyton-survey/tree/91f9f906c80a1294e5eaf218547c985372fc1523/data_release_2
+  repo: https://github.com/ogienet/peyton-survey/tree/ba5ac375ec2354a4fcce1ee5f4966b05d7398a0b/data_release_2
   data_inputs: 'Public archive: Euclid Data Release 1 mosaics, shape scores, merged catalog and photometric redshifts at the NASA/IPAC Infrared Science Archive (also on Amazon S3, bucket nasa-irsa-euclid-dr1); redshifts of 18 rings from DESI Data Release 1 and of 14 from NED'
 credit:
   observed_by: Euclid (ESA and the Euclid Consortium), Data Release 1, served by the NASA/IPAC Infrared Science Archive
@@ -683,9 +683,10 @@ known_check:
   - All Skydex findings up to 2026-12-24
   - 1,428 Zenodo records
   - The forum of Space Warps, whose volunteers look for lenses in Euclid's pictures
-  - 'Not checked: SIMBAD (it did not answer), 11 catalogs on VizieR (eight are missing in the copies that we could read, three give no positions), and the lens lists of Li et al. (2026) and Ma et al. (2026)'
+  - SIMBAD, within 5 arcseconds of every find (December 26, 2026, through its copy at Harvard)
+  - 'Not checked: 11 catalogs on VizieR (eight are missing in the copies that we could read, three give no positions), and the lens lists of Li et al. (2026) and Ma et al. (2026)'
   result: '552 of the 575 are on no list of rings that we could read. The other 23 were listed or noted first by Madore et al. (2009; Peyton-271 and 306), Rojas et al. (2022; Peyton-308 and 352), Jacquart et al. (2026; nine rings), the Euclid lens search (Peyton-317), on Skydex by green-notes (Peyton-110) and Abhi Panigrahi (Peyton-240), and in the forum of Space Warps by dlorenzo (Peyton-191, 330 and 499), PrinceofEuropa (Peyton-237), c_cld (Peyton-252), brunochi (Peyton-317 and 411) and philholloway (Peyton-528). 12 more are on lists of possible lenses. NED knows 513 of the galaxies under some name; what is new is the shape.'
-reported_to: alphaXiv, 2026-12-24, version 6 on 2026-12-26 (paper, not peer reviewed)
+reported_to: alphaXiv, 2026-12-24, version 7 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
@@ -708,3 +709,4 @@ A shape does not say how it was made. Of the rings, 26% have a neighbor within 5
 - 2026-12-25: credit added for seven rings that volunteers of Space Warps had noted first (Peyton-191, 237, 252, 330, 411, 499 and 528) and for an earlier note on Peyton-317; 19 redshifts from spectra, 18 of them from DESI, with the sizes that follow. No ring was added, taken out or measured again.
 - 2026-12-26: redshifts from Euclid's own spectra for eleven rings (Peyton-74, 143, 226, 230, 233, 312, 380, 392, 434, 437 and 489), with the sizes that follow. Peyton-380 grows from 4 to 7 kpc and Peyton-434 from 15 to 19.
 - 2026-12-26: we had said that we found no list of the ring galaxies in this release. Simon (2026) has one, of 48. The entry also says more exactly which catalogs could not be read. No ring and no number changed by this.
+- 2026-12-27: the redshift of Peyton-133 is marked as one from a spectrum, because it is that of the 2dF Galaxy Redshift Survey. SIMBAD has answered now and names nobody who had one of them first and is not credited here. No ring and no size changed.

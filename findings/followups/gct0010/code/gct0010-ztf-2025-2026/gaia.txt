@@ -1,0 +1,4 @@
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=32.256908+%2B24.257669&-c.rd=0.054&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CPlx&Gmag=%3C20.5&-out.max=5000
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=32.288546+%2B24.273910&-c.rd=0.064&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CPlx&Gmag=%3C20.5&-out.max=5000
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=32.267079+%2B24.262972&-c.rd=0.063&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CPlx&Gmag=%3C20.5&-out.max=5000
+https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=32.653854+%2B24.427187&-c.rd=0.063&-out=Source%2CRA_ICRS%2CDE_ICRS%2CpmRA%2CpmDE%2CGmag%2CPlx&Gmag=%3C20.5&-out.max=5000

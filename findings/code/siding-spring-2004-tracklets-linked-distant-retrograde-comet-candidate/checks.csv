@@ -1,0 +1,13 @@
+check,result,script
+"Leave one Siding Spring night out, predict it from the other three",each predicted to about 1.2 sigma,nbody.py
+Orbits tilted less than 60 deg,none fits,capt.py
+"LONEOS 2004-03-28 stack, random places",0 of 3328 random places reach S/N 7.6,lstack2.py
+"LONEOS 2004-03-28 and 05-15, 441 trial motions each",strongest signal at the predicted motion on both nights,lcheck.py
+LONEOS 2004-05-15 stack with an orbit that never used that night,4.7 sigma; matched in 0.02 percent of 5000 random search areas,lcheck.py
+LONEOS 2004-04-16,dead detector column at the predicted place: no information,lstack2.py
+"Catalogued galaxy WISEA J123043.13-285921.9, 4.7 arcsec from the LONEOS 2004-03-28 position","object moves 28.9 arcsec/h, 49 arcsec over the four exposures; galaxy is 15, 6, 6 and 32 arcsec from the predicted place in turn while the signal stays at the moving place; galaxy is 1.6 sigma in the fixed-sky image",wise_neighbour_check.py
+Sloan 2006,not found; half of the predicted area covered,sdss2004.py
+Spacewatch 2006-03-05 and 03-09,not found; planted fakes recovered 76 percent at mag 20.5 and 2 percent at mag 22,sw2006.py
+"Search of the MPC unlinked file, fakes planted on tilted orbits",4624 of 5053 recovered; no false group in the scrambled control,capt.py
+Known comets and unusual asteroids wound back to 2004 (2026-12-26),"0 matches among all MPC and JPL comets and 30056 asteroids with tilt above 60 deg, e above 0.7 or a above 5 au; nearest 3 deg away",known.py
+Orbital-plane match in the MPC files of 2026-12-27,no comet; asteroids 2016 XK24 and 2022 HB5 share the plane but have q 1.3 and 3.5 au and perihelia 145 and 71 deg away,known2004_refresh.py

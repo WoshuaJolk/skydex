@@ -1,0 +1,72 @@
+{
+ "final_sample": 121,
+ "with_dr4": 114,
+ "no_dr4": [
+  352353080,
+  64034062,
+  152057417,
+  62640798,
+  73502040,
+  294435053,
+  356357345
+ ],
+ "dr4_types": {
+  "AstroSpectroSB1": 55,
+  "Orbital": 36,
+  "SB1": 21,
+  "SB2": 1,
+  "AstroSpectroSB2": 1
+ },
+ "zP": {
+  "n": 114,
+  "median_abs": 0.67,
+  "within2": 0.851,
+  "within3": 0.912,
+  "over5": 5,
+  "expected_within2_if_gaussian": 0.954
+ },
+ "ze": {
+  "n": 114,
+  "median_abs": 1.0,
+  "within2": 0.816,
+  "within3": 0.886,
+  "over5": 5,
+  "expected_within2_if_gaussian": 0.954
+ },
+ "zw": {
+  "n": 114,
+  "median_abs": 0.91,
+  "within2": 0.798,
+  "within3": 0.886,
+  "over5": 6,
+  "expected_within2_if_gaussian": 0.954
+ },
+ "zi": {
+  "n": 92,
+  "median_abs": 0.5,
+  "within2": 0.913,
+  "within3": 0.989,
+  "over5": 0,
+  "expected_within2_if_gaussian": 0.954
+ },
+ "n_disagree": 12,
+ "disagree_TIC": [
+  123993015,
+  178942976,
+  235202923,
+  54494046,
+  267694283,
+  178539190,
+  371799572,
+  301863175,
+  395412263,
+  371840569,
+  306666151,
+  231725460
+ ],
+ "eccentric_outliers_dr4_closer_to_dr3_than_joint": 9,
+ "eccentric_outliers_n": 12,
+ "e_dr3_vs_dr4_within2": 0.894,
+ "e_joint_minus_dr4_median": 0.002,
+ "e_joint_gt_dr4_fraction": 0.526
+}

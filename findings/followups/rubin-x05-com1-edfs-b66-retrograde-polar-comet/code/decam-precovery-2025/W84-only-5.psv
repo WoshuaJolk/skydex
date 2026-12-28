@@ -1,0 +1,7 @@
+# version=2022
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|logSNR|exp|rmsFit|nStars|obsSubID|remarks
+HIN0001|CCD|W84|2025-10-12T07:58:54.724Z|139.053865227|-59.829121094|0.08791|0.07748|-0.0519|Gaia3|22.087|0.1001|r|Gaia3|1.037|240.00|||DECAM-OCT-CLEAN|DECam r. One position from 8 exposures of 30 s aligned on motion at mean midpoint. Statistical errors only.
+HIN0001|CCD|W84|2026-12-14T00:52:08.864Z|57.868589938|-48.821543640|0.32159|0.29249|-0.2484|Gaia3|21.983|0.2940|UNK|Gaia3|0.567|150.00|0.0240|56|DECAM-1520479|DECam M464, native MAGZERO tied to Gaia DR3 spectrophotometry. Local statistical errors only.
+HIN0001|CCD|W84|2026-12-14T00:58:07.598Z|57.867447171|-48.821054913|0.16483|0.14626|-0.2358|Gaia3|21.593|0.1474|UNK|Gaia3|0.867|150.00|0.0254|51|DECAM-1520481|DECam M464, native MAGZERO tied to Gaia DR3 spectrophotometry. Local statistical errors only.
+HIN0001|CCD|W84|2026-12-14T01:01:07.639Z|57.866758877|-48.820747914|0.18933|0.17915|-0.2496|Gaia3|21.931|0.1797|UNK|Gaia3|0.781|150.00|0.0293|39|DECAM-1520482|DECam M464, native MAGZERO tied to Gaia DR3 spectrophotometry. Local statistical errors only.
+HIN0001|CCD|W84|2026-12-14T01:07:06.336Z|57.865279447|-48.820191782|0.17443|0.15308|-0.2747|Gaia3|22.374|0.1735|UNK|Gaia3|0.796|150.00|0.0281|35|DECAM-1520484|DECam M464, native MAGZERO tied to Gaia DR3 spectrophotometry. Local statistical errors only.

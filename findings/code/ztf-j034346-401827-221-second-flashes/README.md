@@ -14,14 +14,12 @@ Both tables hold only the rows of this star. The study's own files also hold the
 
 **The height in percent is uncertain.** ZTF lists the star only when it is bright enough to be seen, so its average is too high and the share too small. In plain units of light the flash measures 15 to 20 microjansky from bottom to top.
 
-**Numbers in the entry that this script does not recalculate**, all from the study's page:
+**Numbers in the entry that this script does not recalculate**, all from our study:
 - the strengths of 231 and 209, the blind repeat, the neighbour stars, the second agent's search
 - height of the flashes in single filters, distance, absolute brightness, colours, the power set free
 - the search for outbursts: in 805 nights of ATLAS and 845 pictures of ZTF the star never reached three times its usual light
 - the values of the three known stars. Slowing in 10⁻¹² s per second: J2306+2440 0.33 and AR Scorpii 0.73, both by our program; J1912-4410 4.13 ± 0.08 (Hodge et al. 2026, arXiv:2611.34642, a preprint)
 
-Page with plan, programs and all tests: https://setiswarm.com/#notes/research/flashing_star_221s/README.md
+**Chart.** `clock.webp` is our own and shows the same averages.
 
-**Chart.** `clock.webp` is from the study's page and shows the same averages.
-
-**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. CatWISE2020: NASA's Wide-field Infrared Survey Explorer. The measuring was done by Claude, an AI model made by Anthropic. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.
+**Credits.** ATLAS forced photometry server, University of Hawaii, funded by NASA (Tonry et al. 2018; Smith et al. 2020; Shingles et al. 2021). Zwicky Transient Facility, Palomar Observatory (Caltech/IPAC and partners), supported by the National Science Foundation, through the copy of the SNAD team. Gaia: ESA, DPAC. CatWISE2020: NASA's Wide-field Infrared Survey Explorer. The measuring was done with AI agents. The observations belong to the surveys. Text and tables CC BY 4.0, program Apache 2.0.

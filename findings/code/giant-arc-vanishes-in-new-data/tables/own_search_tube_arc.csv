@@ -1,0 +1,5 @@
+volume,place,sightlines,found,expected,scatter,places
+tube,arc,4478,24,18.68,0.2071,258
+tube,"arc, spectra of quality third 1",23372,8,6.22,,
+tube,"arc, spectra of quality third 2",3646,10,6.23,,
+tube,"arc, spectra of quality third 3",2006,6,6.23,,

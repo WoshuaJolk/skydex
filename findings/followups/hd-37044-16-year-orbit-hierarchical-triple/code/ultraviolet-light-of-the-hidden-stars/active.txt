@@ -1,0 +1,9 @@
+all controls 632 scatter 0.054 target -0.42
+pulsations measured: UV-bright 10/76, normal 282/502, p=5e-13
+line broadening km/s, median (16-84): UV-bright [ 8.3  6.9 10. ] normal [8.2 6.8 9.9] p=0.9 target 10.1
+UV-bright with pulsations: vbroad [ 6.0676665  7.9498534  6.418938   7.511535   7.844586   5.048262
+  8.539377  14.35736    7.7500725        nan]
+variable class bright [(np.str_(''), 76)] normal [(np.str_(''), 499), (np.str_('S'), 3)]
+as bright as target: pulsating 4 / 308  not measured 34 / 324
+slow rotators (vbroad < 10.3) as bright: 29/542
+42

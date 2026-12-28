@@ -1,0 +1,4 @@
+target 2239 visits, scatter 1.9% [(4352.689, -45.6), (4369.693, -49.3)] visits (2+ frames) below -40%: [4352.689, 4369.693]
+G 14.29 2246 visits, scatter 1.9% [(4352.689, -2.6), (4369.693, -1.1)] visits (2+ frames) below -40%: []
+G 14.38 2220 visits, scatter 2.3% [(4352.689, 0.3), (4369.693, 1.7)] visits (2+ frames) below -40%: []
+G 14.24 2245 visits, scatter 2.1% [(4352.689, 0.0), (4369.693, 5.9)] visits (2+ frames) below -40%: []

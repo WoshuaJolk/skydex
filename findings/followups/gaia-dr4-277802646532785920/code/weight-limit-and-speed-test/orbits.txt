@@ -1,0 +1,15 @@
+weight 1.75 chi2 82.4 (passes 57.8, speeds 23.9) P 27.4 e 0.12 closest 2015.3 tilt 47 parallax 0.808 offset 0.57 | speeds 2027 -28.5 2028 -27.8 2030 -26.7
+weight 1.75 chi2 82.9 (passes 58.1, speeds 24.1) P 22.6 e 0.07 closest 2010.8 tilt 45 parallax 0.808 offset 0.70 | speeds 2027 -27.5 2028 -26.7 2030 -26.1
+weight 1.75 chi2 83.9 (passes 58.2, speeds 24.7) P 19.9 e 0.14 closest 2009.3 tilt 44 parallax 0.807 offset 0.83 | speeds 2027 -26.5 2028 -26.0 2030 -27.6
+weight 1.75 chi2 85.6 (passes 57.7, speeds 26.3) P 18.4 e 0.20 closest 2009.6 tilt 46 parallax 0.808 offset 1.16 | speeds 2027 -25.5 2028 -25.8 2030 -30.0
+weight 1.75 chi2 87.2 (passes 57.3, speeds 27.6) P 18.1 e 0.22 closest 2009.7 tilt 49 parallax 0.808 offset 1.38 | speeds 2027 -25.0 2028 -25.6 2030 -30.6
+weight 3.00 chi2 76.8 (passes 52.7, speeds 23.7) P 47.7 e 0.28 closest 2015.9 tilt 59 parallax 0.803 offset 0.49 | speeds 2027 -28.5 2028 -27.7 2030 -26.2
+weight 3.00 chi2 77.2 (passes 52.9, speeds 23.8) P 35.0 e 0.12 closest 2014.0 tilt 59 parallax 0.803 offset 0.59 | speeds 2027 -27.5 2028 -26.4 2030 -24.3
+weight 3.00 chi2 77.7 (passes 53.1, speeds 24.0) P 29.3 e 0.08 closest 2009.3 tilt 58 parallax 0.802 offset 0.65 | speeds 2027 -26.5 2028 -25.0 2030 -22.4
+weight 3.00 chi2 78.1 (passes 53.3, speeds 24.3) P 26.1 e 0.13 closest 2007.5 tilt 57 parallax 0.802 offset 0.68 | speeds 2027 -25.5 2028 -23.6 2030 -20.6
+weight 3.00 chi2 78.4 (passes 53.3, speeds 24.4) P 25.0 e 0.16 closest 2007.4 tilt 56 parallax 0.802 offset 0.69 | speeds 2027 -25.0 2028 -23.0 2030 -19.8
+weight 8.50 chi2 77.5 (passes 52.9, speeds 24.6) P 1096.6 e 0.88 closest 2017.1 tilt 83 parallax 0.796 offset 0.23 | speeds 2027 -28.5 2028 -27.8 2030 -26.4
+weight 8.50 chi2 95.0 (passes 58.4, speeds 36.5) P 1096.6 e 0.88 closest 2018.4 tilt 85 parallax 0.798 offset 0.20 | speeds 2027 -27.5 2028 -26.6 2030 -25.1
+weight 8.50 chi2 121.1 (passes 65.7, speeds 55.3) P 1096.6 e 0.89 closest 2019.5 tilt 80 parallax 0.802 offset 0.12 | speeds 2027 -26.5 2028 -25.5 2030 -23.8
+weight 8.50 chi2 151.5 (passes 74.6, speeds 76.6) P 1096.6 e 0.89 closest 2020.4 tilt 77 parallax 0.807 offset 0.09 | speeds 2027 -25.5 2028 -24.4 2030 -22.5
+weight 8.50 chi2 167.0 (passes 80.2, speeds 86.4) P 1096.6 e 0.89 closest 2020.8 tilt 76 parallax 0.810 offset 0.06 | speeds 2027 -25.0 2028 -23.8 2030 -21.8

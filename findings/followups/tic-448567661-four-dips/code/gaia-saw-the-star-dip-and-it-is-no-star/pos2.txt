@@ -1,0 +1,18 @@
+=== plain
+39 lost light at east 0.7 north -2.1 arcsec, 8.5 e/s {'cost': 321, 'mirrored': 342, 'scale_neighbours': np.float64(0.78), 'scale_star': np.float64(0.96), 'own': [0.96, -0.97], 'shift': [-0.073, 0.108]} error 2.9 3.4 from 57 tests
+65 lost light at east 5.7 north -3.4 arcsec, 11.3 e/s {'cost': 736, 'mirrored': 799, 'scale_neighbours': np.float64(0.62), 'scale_star': np.float64(0.91), 'own': [2.07, 0.45], 'shift': [-0.116, 0.115]} error 2.5 2.4 from 60 tests
+101 lost light at east 6.9 north -1.1 arcsec, 9.4 e/s {'cost': 719, 'mirrored': 733, 'scale_neighbours': np.float64(0.7), 'scale_star': np.float64(0.91), 'own': [2.76, -0.05], 'shift': [0.05, 0.087]} error 2.0 2.1 from 51 tests
+102 lost light at east 7.4 north 1.8 arcsec, 6.9 e/s {'cost': 1533, 'mirrored': 1547, 'scale_neighbours': np.float64(0.6), 'scale_star': np.float64(0.9), 'own': [4.44, -0.97], 'shift': [-0.129, 0.095]} error 3.4 2.7 from 43 tests
+  if star G 12.3 (0.1, -0.1) dims: average should be 0.1 -0.1, is 5.9 -1.1, error 1.8 2.3; made-up sets this far off or more: 0.0362; chi2 11.0
+  if star G 16.7 (4.2, 2.2) dims: average should be 4.2 2.0, is 5.9 -0.9, error 1.8 1.9; made-up sets this far off or more: 0.1735; chi2 3.3
+  if star G 18.1 (6.7, 4.2) dims: average should be 6.4 3.9, is 6.0 -0.8, error 1.9 2.0; made-up sets this far off or more: 0.0542; chi2 7.2
+  if star G 17.2 (3.4, -10.7) dims: average should be 3.4 -10.3, is 5.9 -1.5, error 1.7 2.3; made-up sets this far off or more: 0.0022; chi2 24.1
+=== image movements removed
+39 lost light at east 3.7 north -7.4 arcsec, 8.9 e/s {'cost': 321, 'mirrored': 342, 'scale_neighbours': np.float64(0.78), 'scale_star': np.float64(0.96), 'own': [0.96, -0.97], 'shift': [-0.073, 0.108]} error 3.9 3.4 from 57 tests
+65 lost light at east 4.4 north -2.2 arcsec, 11.1 e/s {'cost': 736, 'mirrored': 799, 'scale_neighbours': np.float64(0.62), 'scale_star': np.float64(0.91), 'own': [2.07, 0.45], 'shift': [-0.116, 0.115]} error 2.6 2.9 from 60 tests
+101 lost light at east 1.3 north 4.2 arcsec, 9.3 e/s {'cost': 719, 'mirrored': 733, 'scale_neighbours': np.float64(0.7), 'scale_star': np.float64(0.91), 'own': [2.76, -0.05], 'shift': [0.05, 0.087]} error 3.2 2.8 from 53 tests
+102 lost light at east 7.8 north 0.9 arcsec, 6.8 e/s {'cost': 1533, 'mirrored': 1547, 'scale_neighbours': np.float64(0.6), 'scale_star': np.float64(0.9), 'own': [4.44, -0.97], 'shift': [-0.129, 0.095]} error 3.3 2.9 from 46 tests
+  if star G 12.3 (0.1, -0.1) dims: average should be 0.3 -0.2, is 3.9 -0.2, error 1.8 2.0; made-up sets this far off or more: 0.1160; chi2 4.1
+  if star G 16.7 (4.2, 2.2) dims: average should be 4.2 2.1, is 3.8 -0.1, error 1.9 2.1; made-up sets this far off or more: 0.4258; chi2 1.1
+  if star G 18.1 (6.7, 4.2) dims: average should be 6.7 3.8, is 4.0 0.8, error 2.0 2.7; made-up sets this far off or more: 0.1293; chi2 2.8
+  if star G 17.2 (3.4, -10.7) dims: average should be 3.6 -10.3, is 3.6 -0.6, error 1.7 1.9; made-up sets this far off or more: 0.0008; chi2 28.6

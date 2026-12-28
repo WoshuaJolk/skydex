@@ -1,0 +1,10 @@
+main 58 delay 0.01 +- 0.06 quarters [ 0.17 -0.23  0.05 -0.15  0.14  0.03] +- [0.13 0.15 0.14 0.13 0.13 0.14] depth 0.0185
+main 85 delay -8.98 +- 0.15 quarters [-7.72 -8.88 -9.11 -9.79 -9.7 ] +- [0.31 0.29 0.45 0.32 0.28] depth 0.0205
+alt 58 delay 0.00 +- 0.06 quarters [ 0.28 -0.04 -0.2  -0.04 -0.08  0.05] +- [0.13 0.15 0.12 0.14 0.13 0.14] depth 0.0185
+alt 85 delay -9.63 +- 0.13 quarters [ -7.58  -8.69  -9.13 -10.71 -12.07 -11.78] +- [0.28 0.28 0.26 0.47 0.42 0.26] depth 0.0204
+Gaia chi2/dof with free smooth waves 2.38; pull unit 0.63 min/rad, half-size of pull curve 0.95 min; light half-size expected 3.44
+SPOC t chi2: no delay 16.4 | light only, fixed 9.1 | light + pull, nothing free 12.2 | reversed 29.6 || A free no pull -3.91 (9.0) | A free with pull -2.60 +- 1.43 (11.9) | both free A -7.49 B -2.72 (5.7)
+SPOC gt chi2: no delay 243.7 | light only, fixed 179.4 | light + pull, nothing free 165.4 | reversed 296.4 || A free no pull -7.64 (146.7) | A free with pull -6.35 +- 0.71 (149.0) | both free A -9.99 B -1.82 (145.0)
+QLP t chi2: no delay 91.7 | light only, fixed 53.1 | light + pull, nothing free 47.3 | reversed 128.4 || A free no pull -10.78 (19.7) | A free with pull -9.51 +- 1.27 (24.5) | both free A -15.92 B -4.07 (11.1)
+QLP gt chi2: no delay 336.8 | light only, fixed 240.4 | light + pull, nothing free 215.5 | reversed 411.1 || A free no pull -10.27 (150.9) | A free with pull -8.97 +- 0.70 (155.0) | both free A -14.22 B -3.03 (145.5)
+fixed prediction started at 36 dates (4.7 d steps): 165 167 169 172 177 186 199 222 266 363 527 629 608 511 437 434 447 454 459 470 506 544 510 397 269 211 192 182 176 172 170 167 166 165 164 165

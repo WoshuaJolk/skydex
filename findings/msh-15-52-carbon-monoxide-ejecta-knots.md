@@ -2,7 +2,7 @@
 id: msh-15-52-carbon-monoxide-ejecta-knots
 name: "Carbon monoxide knots in the supernova remnant MSH 15-52"
 short_description: "Hot carbon monoxide found in the debris of a star that exploded about 1,700 years ago"
-claim: "Candidate detection of molecules in the debris of the supernova remnant MSH 15-52 (RCW 89, around the pulsar B1509-58). SPHEREx spectra from 2025 and 2026 of six compact knots show two humps with a gap near 4.7 microns, the shape of the fundamental band of carbon monoxide at about 1,000 to 2,000 K, as in Cassiopeia A. Three other knots show a single sharp line at 4.49 to 4.50 microns, probably magnesium, [Mg IV]. WISE images show the knots brightening and fading since 2010. We found no earlier report."
+claim: "Candidate detection of molecules in the debris of the supernova remnant MSH 15-52 (RCW 89, around the pulsar B1509-58). SPHEREx spectra of six compact knots show the two humps of carbon monoxide at about 600 to 2,000 K; three other knots show a sharp line at 4.49 to 4.50 microns. Follow-up with Spitzer (2004, 2012) and Chandra (2004 to 2018): seven of the nine knots coincide with X-ray knots rich in neon and magnesium, and they move away from the pulsar at about 0.2 arcsec a year. Where both are seen, the sharp line shares the speed of the carbon monoxide if it is magnesium, [Mg IV], and not if it is argon."
 claim_type: new discovery
 status: candidate
 kind: supernova-remnant-molecules
@@ -32,41 +32,34 @@ identifiers:
 
 images:
   cutouts:
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2010.webp"
-      label: "2010, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2014.webp"
-      label: "2014 and 2015, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2016.webp"
-      label: "2016 and 2017, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2018.webp"
-      label: "2018 and 2019, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2020.webp"
-      label: "2020 and 2021, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2022.webp"
-      label: "2022, WISE 4.6 microns, 14-year mean removed"
-    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/2023.webp"
-      label: "2023 and 2024, WISE 4.6 microns, 14-year mean removed"
+    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2004.webp"
+      label: "2004: Spitzer 4.5 microns, stars removed (top); Chandra X-rays (bottom)"
+    - src: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/knots-2012-2018.webp"
+      label: "2012 Spitzer (top) and 2018 Chandra (bottom): the knots have moved north"
   crosshair: false
-  fov_arcsec: 510
+  fov_arcsec: 78
   survey: auto
   blink_surveys: []
-  scale_label: "8.5 arcmin wide; north up, east left; 1 to 6 carbon monoxide, A to C line at 4.49 microns"
-  figure: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/figure.webp"
-  figure_caption: "Top: WISE change, then SPHEREx maps in carbon monoxide and the 4.49 micron line. Bottom: spectra of three knots"
+  scale_label: "each square 18 arcsec wide; north up, east left"
+  figure: "findings/assets/msh-15-52-carbon-monoxide-ejecta-knots/followup-figure.webp"
+  figure_caption: "Top: infrared and X-ray knots; speed of the sharp line against carbon monoxide. Bottom: motion of three knots"
 
 summary_rows:
   - label: carbon monoxide
-    value: "6 knots, about 1,000 to 2,000 K"
-    dim: "SPHEREx; a simple gas model beats a smooth curve by 37 to 101 in chi-square in every knot (23 channels)"
+    value: "6 knots, about 600 to 2,000 K"
+    dim: "SPHEREx; in every knot far better than nine separate lines (BIC 57 to 139 worse even with free speeds); clearly better than any two humps in knots 4, 5 and 6"
+  - label: X-ray counterparts
+    value: "7 of 9 knots within 4 arcsec"
+    dim: "Chandra; 0.6 expected by chance, none of 1,000 shifted patterns reaches 7"
+  - label: motion
+    value: "0.20 +- 0.05 arcsec a year away from the pulsar"
+    dim: "Spitzer 2004 to 2012, five knots; about 5,000 km/s at 5.2 kpc; X-ray knots: 0.12 to 0.21"
   - label: sharp line, probably magnesium
     value: "3 knots, line at 4.4885 to 4.5009 microns"
-    dim: "[Mg IV] is at 4.487 microns at rest; [Ar VI] at 4.530, moving towards us, is the less likely choice; knot A shows it in three separate visits, July 2025, February and July 2026"
-  - label: speeds along the line of sight
-    value: "about 0 to 4,000 km/s, away from us"
-    dim: "rough: one SPHEREx channel covers about 2,600 km/s"
-  - label: change since 2010
-    value: "9 changing spots in this part of the remnant, 1 in five empty fields of the same size"
-    dim: "WISE, seen at 4.6 microns and not at 3.4 microns"
+    dim: "as [Mg IV] it is within 640 km/s of the carbon monoxide in knots 4, 5 and 6; as [Ar VI] 2,900 to 3,500 km/s off"
+  - label: other remnants
+    value: "no such knots in 37 others"
+    dim: "50 checked in total, 12 too bright or crowded to tell; Cassiopeia A shows the pattern; 20 empty fields show nothing"
   - label: distance and age
     value: "about 17,000 light years (5.2 kpc); about 1,700 years"
     dim: "from the literature (Gaensler et al. 1999; Seward et al. 1983)"
@@ -249,17 +242,37 @@ reproduce:
       label: "The same map test on 20 other young remnants"
     - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/knots.csv
       label: "Places and fit results of the nine knots"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/plan.md
+      label: "Follow-up plan, written before the new data were measured"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/knot_exposures.csv
+      label: "All single SPHEREx exposures of the nine knots, 0.75 to 5 microns"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/co_band.py
+      label: "Carbon monoxide with hot bands and optical depth against rival spectra"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/line_speed.py
+      label: "Speed of the sharp line against the speed of the carbon monoxide"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/partner_lines.py
+      label: "Search for partner lines of magnesium and argon"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/images.py
+      label: "Spitzer and Chandra images: X-ray match and motion"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/knot_motions.csv
+      label: "Infrared and X-ray motion of each knot"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/xray_lines.py
+      label: "Chandra line fit"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/xray_speeds.csv
+      label: "Chandra speeds and line ratios"
+    - path: findings/code/msh-15-52-carbon-monoxide-ejecta-knots/more_fields.csv
+      label: "Map test on 30 more remnants, the rest of MSH 15-52 and 20 empty fields"
   repo: null
-  data_inputs: "SPHEREx spectral images, 2025 to 2026 (IRSA); unWISE time-resolved coadds, neo11 release, tile 2275m591 (NERSC)"
+  data_inputs: "SPHEREx spectral images, 2025 to 2026 (IRSA); unWISE time-resolved coadds, neo11 release, tile 2275m591 (NERSC); Spitzer GLIMPSE I and Deep GLIMPSE mosaics (IRSA); Chandra observations 5562, 9138, 19299, 19300, 20910, 20932, 20933 (HEASARC)"
 
 credit:
-  observed_by: "NASA SPHEREx team; NASA WISE and NEOWISE teams"
+  observed_by: "NASA SPHEREx team; NASA WISE and NEOWISE teams; Spitzer GLIMPSE teams; Chandra X-ray Observatory"
   measured_by: "Wentao Li, with Claude Opus 5.6 (Anthropic)"
   found_by: "Wentao Li, with Claude Opus 5.6 (Anthropic)"
 
 data:
-  survey: "SPHEREx, WISE and NEOWISE"
-  release: "SPHEREx quick release; unWISE neo11 time-resolved coadds"
+  survey: "SPHEREx, WISE and NEOWISE, Spitzer, Chandra"
+  release: "SPHEREx quick release; unWISE neo11 time-resolved coadds; GLIMPSE I v2.0; Deep GLIMPSE; Chandra archive"
   usage_rules: "All public data. This publication makes use of data products from the Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer (SPHEREx), which is a joint project of the Jet Propulsion Laboratory and the California Institute of Technology, and is funded by the National Aeronautics and Space Administration. This publication makes use of data products from the Wide-field Infrared Survey Explorer, a joint project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute of Technology, and NEOWISE, a project of the Jet Propulsion Laboratory/California Institute of Technology, both funded by NASA."
 
 known_check:
@@ -270,6 +283,7 @@ known_check:
     - "X-ray and radio papers: Borkowski et al. 2020 (arXiv 2005.07721, moving X-ray knots), arXiv 2508.14476, 2509.04723 and 2610.11813"
     - "Telescope archives: no Webb observation at this place and no Webb programme named after it in cycles 1 to 5. Spitzer covered RCW 89 only in its surveys of the Milky Way. ESO lists no infrared observation of it"
     - "Skydex and Star Hunter: no entry on this remnant"
+    - "2026-12-27: Reach et al. 2006 (Spitzer survey of remnants, astro-ph/0510630) stops at 1 degree from the plane and leaves this one out; Borkowski et al. 2020 and arXiv 2511.12891 do not mention knots at 4.5 microns. ALMA has no data on the knots"
     - "Not checked: ADS full text, SIMBAD (out of service on this date), and work that is not published yet"
   result: "Not found in these sources on this date."
 
@@ -277,38 +291,40 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-When a massive star explodes, its debris flies out at thousands of kilometres a second. In the debris of one such star, seen around a pulsar about 17,000 light years away, we find small clouds of hot carbon monoxide, a simple molecule, and other clouds that glow in a single colour, probably the light of magnesium.
+When a massive star explodes, its debris flies out at thousands of kilometres a second. In the debris of one such star, around a pulsar about 17,000 light years away, we found small clouds of hot carbon monoxide, a simple molecule. Older Spitzer and Chandra pictures now show that these clouds sit in the X-ray debris of the explosion and are still flying away from the pulsar.
 
 ## Introduction
-Molecules are the first step from exploded gas to dust. Carbon monoxide is known in the debris of Cassiopeia A (Rho et al. 2009, 2012, 2024), a remnant about 350 years old. MSH 15-52 is about 1,700 years old. Its northern part, RCW 89, has been known to shine in the near-infrared light of iron since 1983 (Seward et al. 1983; a new map is in arXiv 2511.12891), and it holds X-ray knots rich in neon and magnesium that move at up to 5,000 km/s (Borkowski et al. 2020). The knots turned up here by accident, in a search of WISE images for moving brown dwarfs: they change at 4.6 microns and cannot be seen at 3.4 microns.
+Molecules are the first step from exploded gas to dust. Carbon monoxide is known in the debris of Cassiopeia A, about 350 years old (Rho et al. 2009, 2012, 2024). MSH 15-52 is about 1,700 years old, and its northern part, RCW 89, holds X-ray knots rich in neon and magnesium (Borkowski et al. 2020, arXiv 2005.07721). The first version of this entry (25 December 2026) left three questions open: are the knots debris, do they move, and is the sharp line at 4.49 microns magnesium or argon? This version adds archive data on all three. The tests and their pass marks were written down first (plan.md).
 
 ## Methods
-We measured SPHEREx spectra at the knots, together with all stars around them, and made maps in single wavelength ranges with the light of the stars at 4.15 to 4.39 microns subtracted. Each spectrum from 4.2 to 5 microns was compared with a carbon monoxide model (thin gas at one temperature), with a smooth curve and with a constant. For the sharp line we used the single exposures. To see changes, we matched 24 WISE visits from 2010 to 2024 to their mean.
+SPHEREx: every single exposure of the nine knots, with the stars around them fitted at the same time. Carbon monoxide was modelled with its hot bands and with optical depth, and compared with nine separate lines and with two humps of any place and width. Spitzer: 4.5 micron images of March 2004 and May 2012, with the stars removed by means of the 3.6 micron images. Chandra: observations of 2004, 2008 and 2017 to 2018.
 
 ## Results
-| Knot | RA, Dec (degrees) | chi-square, CO / smooth curve | CO temperature (K) | CO velocity (km/s) | Centre of the sharp line (microns) |
+| Knot | RA, Dec (degrees) | CO speed (km/s) | Sharp line as [Mg IV] / [Ar VI] (km/s) | Distance to X-ray knot (arcsec) | Outward motion, infrared / X-ray (arcsec a year) |
 |---|---|---|---|---|---|
-| 1 | 228.5064, -58.9853 | 18 / 67 | 1000 | +1000 |  |
-| 2 | 228.4711, -59.0255 | 16 / 85 | 1200 | +4000 |  |
-| 3 | 228.4578, -59.0255 | 21 / 122 | 1800 | +4000 |  |
-| 4 | 228.4114, -59.0442 | 19 / 56 | 1000 | +3000 |  |
-| 5 | 228.3223, -59.0258 | 34 / 93 | 1200 | +1000 | 4.5063 ± 0.0024 |
-| 6 | 228.3100, -59.0287 | 36 / 110 | 2000 | +2000 | 4.4981 ± 0.0031 |
-| A | 228.4477, -58.9965 |  |  |  | 4.4885 ± 0.0015 |
-| B | 228.4218, -59.0125 |  |  |  | 4.5009 ± 0.0019 |
-| C | 228.3968, -59.0255 |  |  |  | 4.4968 ± 0.0021 |
+| 1 | 228.5064, -58.9853 | +375 |  | none | 0.19 / - |
+| 2 | 228.4711, -59.0255 | +3600 |  | 4.4 | 0.33 / 0.02 |
+| 3 | 228.4578, -59.0255 | +2250 |  | 1.5 | 0.20 / 0.14 |
+| 4 | 228.4114, -59.0442 | +3400 | +2700 / -100 | 3.0 | 0.18 / 0.18 |
+| 5 | 228.3223, -59.0258 | +1400 | +1300 / -1600 | 2.7 | 0.27 / 0.20 |
+| 6 | 228.3100, -59.0287 | +900 | +700 / -2100 | 1.0 | 0.19 / 0.06 |
+| A | 228.4477, -58.9965 |  | +100 / -2700 | 3.5 | 0.02 / 0.04 |
+| B | 228.4218, -59.0125 |  | +1000 / -1800 | 1.2 | 0.08 / 0.10 |
+| C | 228.3968, -59.0255 |  | +700 / -2200 | 2.3 | 0.11 / -0.01 |
 
-**Carbon monoxide.** The six spectra have a hump on each side of a gap near 4.7 microns. This is the pattern of the two branches of the molecule. In the map at 4.67 to 4.70 microns, inside the gap, the knots nearly vanish. The shape is the same as that of a knot in Cassiopeia A measured in the same way. At 20 empty places beside knot 4, the same fit never improves on a smooth curve by more than 2 in chi-square.
+**The knots are supernova debris: passed.** Seven of nine have an X-ray knot within 4 arcsec. Shifted patterns give 0.6 on average, and none of 1,000 gives seven. The X-ray spectra of knots 3, 4, 5, A, B and C are ruled by neon and magnesium.
 
-**Could separate lines imitate it?** We also fitted nine narrow lines that occur in such debris, among them magnesium, argon, potassium, hydrogen, iron and molecular hydrogen, with free strengths and one common speed. In knots 1 to 5 they fit much worse than carbon monoxide does: chi-square 62 to 111, against 16 to 34. In knot 6 the difference is small, 45 against 36, so knot 6 is the weakest case.
+**They move: half passed.** The five knots bright enough in 2004 moved away from the pulsar by 0.20 ± 0.05 arcsec a year on average, like the X-ray knots (0.12 to 0.21), while stars stay put within 0.02. The plan also asked for no sideways motion. We find 0.09 ± 0.03 clockwise, mostly from knot 3, which changed shape and faded, so that part failed. The error comes from the scatter between knots; flickering shapes can still imitate part of a single knot's motion.
 
-**The sharp line.** Knots A, B and C are bright in one narrow range. In knot A, exposures at 4.485 to 4.489 microns are about seven times brighter than those at 4.518 to 4.521 microns, in two separate visits, and a third visit agrees. Knots 5 and 6 show the line as well, on top of the carbon monoxide. Webb spectra of Cassiopeia A show two strong lines nearby, [Mg IV] at 4.488 and [Ar VI] at 4.530 microns (Dickinson et al. 2026, arXiv 2612.15721). Here only one is seen. As magnesium it would move away from us at 100 to 1,300 km/s, like the carbon monoxide knots. As argon it would come towards us at 1,500 to 2,700 km/s. We prefer magnesium, but we cannot exclude argon.
+**Carbon monoxide: passed in three of six knots.** Nine separate lines fail in all six, even if each has its own speed (BIC worse by 57 to 139). In knots 4, 5 and 6 carbon monoxide also beats two free humps (by 58 to 113). In knots 1, 2 and 3 two free humps do as well (+9, -5, -3), so there the shape alone does not prove the molecule. The glow needs at least 10^-11 to 10^-10 solar masses of hot gas; the true mass can be far larger, because the gas may be too thin to shine at full strength.
 
-**Other remnants.** We made the same maps of the central 10 by 10 arcminutes of 20 other young remnants. Cassiopeia A shows the carbon monoxide pattern all around its ring. In 13 others the maps are deep enough to show a knot as bright as knot 1, and none has one: 3C 58, Crab, E0102, G21.5-0.9, G292.0+1.8, G330.2+1.0, G350.1-0.3, G54.1+0.3, Kepler, N132D, Puppis A, Tycho and W49B. The other six fields are too bright to tell. The filaments of the Crab and the ring of Cassiopeia A also shine at 4.49 microns.
+**Magnesium or argon? Undecided by our own rule, but magnesium is much more likely.**
+- Partner lines: none passes 4 sigma. The best, [Al VI] on the magnesium side, has 3.3. [Ca IV] and [Ca V], expected with argon, are not seen.
+- Spitzer in 2004: knot A has a 4.1 sigma signal at 8.0 microns and none at 5.8. By our rule that favours argon, though the knot lies on a patch of diffuse light. B and C show nothing certain.
+- Chandra: in A, B and C the argon line has at most 3 per cent of the photons of the magnesium line (3 sigma). The gas moves at -100, +800 and +1,100 km/s, close to the magnesium reading. This scale is rough: for a neighbouring knot we get -5,300 where the published value is -3,100. Correcting for that would move A to C further from argon.
+- Not in the plan: in knots 4, 5 and 6 we measured the carbon monoxide speed with 4.46 to 4.56 microns cut out. The sharp line agrees with it within 110 to 640 km/s as magnesium, and is off by 2,900 to 3,500 km/s as argon.
 
-**Change.** In WISE, nine spots in this part of the remnant changed at 4.6 microns without a change at 3.4 microns. Five other fields of the same size in the same image contain one in total.
+**Other remnants.** The map test on 30 more remnants, the rest of MSH 15-52 and 20 empty fields found no new knot. Places the rule flagged were bright stars or their halos, one single-exposure flash and one place at the threshold with nothing in its spectrum. The maps are deep enough for knot 1 in 24 of the 30. The rule is strict: in MSH 15-52 itself it finds only knot 1 again, so fainter or crowded knots elsewhere can be missed.
 
 ## Discussion
-The place, the changes and the spectra fit debris that is being heated now, as in Cassiopeia A. The temperatures and speeds are rough, because SPHEREx is coarse and the model leaves out hotter bands and thick gas. WISE seems to show some knots moving outward, but neighbouring knots that brighten and fade can look like motion, so we give no speeds across the sky. The line in knots A to C could still be argon.
-
-A spectrum from the Webb telescope, or from a large telescope on the ground near 4.7 microns, would show the separate lines of the molecule. If it showed a smooth hump instead, the carbon monoxide claim would be wrong.
+The knots are debris of the explosion, heated now as they run into denser gas, and 1,700 years after the explosion some still hold carbon monoxide. Temperatures and speeds are rough, because SPHEREx is coarse. The entry stays a candidate until the separate lines of the molecule are seen. A Webb spectrum would show them, and would settle the 4.49 micron line with [Mg V] at 5.61 and [Ar II] at 6.99 microns. If it showed a smooth hump, the carbon monoxide claim would be wrong.

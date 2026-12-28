@@ -1,0 +1,14 @@
+telescope,filter,date,flux_uJy,error_uJy,note
+Hubble WFC3,F160W,2016-04-18,0.29,0.47,before the outburst; no source
+Hubble WFC3,F160W,2018-01-16,2.43,0.49,during the outburst; range over profiles 2.03-3.09
+Hubble WFC3,F160W,2018 minus 2016,2.46,0.16,difference image; error is local scatter
+Webb NIRCam,F150W,2026-11-10,1.99,,first reduction 1.88
+Webb NIRCam,F187N,2026-11-07/2026-11-08,4.45,,first reduction 4.61; no line claimed
+Webb NIRCam,F300M,2026-11-10,4.17,,first reduction 4.35
+Webb NIRCam,F335M,2026-11-07,5.10,,first reduction 5.24
+Webb NIRCam,F360M,2026-11-08,5.06,,first reduction 5.67
+Webb MIRI,F770W,2026-11-09,8.3,,first reduction 6.1; depends on the profile
+Webb MIRI,F1000W,2026-11-09,8.6,,first reduction 6.3; depends on the profile
+Webb MIRI,F1130W,2026-11-09,,,not detected; working upper scale 22
+Webb MIRI,F2100W,2026-11-09,,,not detected; working upper scale 67
+Spitzer IRAC,3.6 micron,2017-03-16,69.3,,published peak 16.52 mag (Bond et al. 2022)

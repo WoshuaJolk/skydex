@@ -1,0 +1,17 @@
+V344 Cen   depth 0.075 trend -3.60 +- 0.97 % per year, 8 years, half width 0.060, P 1.891924 [0.084, 0.082, 0.069, 0.082, 0.073, 0.068, 0.069, 0.061]
+V0440 Cen  depth 1.217 trend -0.09 +- 0.81 % per year, 8 years, half width 0.075, P 3.313477 [1.164, 1.31, 1.22, 1.265, 1.242, 1.107, 1.231, 1.227]
+V0808 Aql  depth 0.701 trend +0.71 +- 0.96 % per year, 7 years, half width 0.045, P 1.573869 [0.629, 0.722, 0.756, 0.724, 0.662, 0.675, 0.745]
+EL Vel     depth 1.464 trend -0.58 +- 1.07 % per year, 9 years, half width 0.045, P 2.758369 [1.596, 1.536, 1.48, 1.401, 1.421, 1.286, 1.328, 1.493, 1.608]
+CX Car     depth 1.608 trend +2.11 +- 0.92 % per year, 8 years, half width 0.060, P 3.347130 [1.452, 1.524, 1.756, 1.515, 1.71, 1.766, 1.689, 1.7]
+V0467 Sco LinAlgError('SVD did not converge in Linear Least Squares')
+FR Ara     depth 0.582 trend -1.38 +- 0.50 % per year, 8 years, half width 0.110, P 1.668696 [0.592, 0.611, 0.602, 0.574, 0.587, 0.538, 0.532, 0.567]
+XY CMa     depth 0.869 trend -0.32 +- 0.43 % per year, 9 years, half width 0.075, P 1.409701 [0.931, 0.856, 0.861, 0.835, 0.872, 0.889, 0.846, 0.866, 0.864]
+V0634 Sco  depth 0.426 trend -0.03 +- 0.27 % per year, 9 years, half width 0.090, P 1.224028 [0.42, 0.428, 0.418, 0.434, 0.423, 0.422, 0.422, 0.426, 0.431]
+CI Car     depth 1.274 trend -1.34 +- 0.86 % per year, 8 years, half width 0.060, P 2.818438 [1.376, 1.371, 1.148, 1.196, 1.211, 1.267, 1.234, 1.237]
+V0519 Ori  depth 0.057 trend -33.11 +- 24.01 % per year, 7 years, half width 0.030, P 3.103742 [0.034, 0.217, 0.01, -0.019, 0.004, 0.013, -0.023]
+V0501 Sgr  depth 0.922 trend -0.98 +- 0.29 % per year, 9 years, half width 0.075, P 1.513275 [0.979, 0.933, 0.925, 0.941, 0.883, 0.922, 0.884, 0.897, 0.898]
+CV CMa     depth 0.657 trend -0.82 +- 1.21 % per year, 9 years, half width 0.060, P 3.628263 [0.591, 0.686, 0.683, 0.711, 0.656, 0.677, 0.73, 0.591, 0.538]
+FF Ori     depth 1.000 trend +0.61 +- 0.61 % per year, 9 years, half width 0.075, P 1.810524 [0.909, 1.016, 0.978, 1.048, 1.048, 0.968, 1.058, 1.012, 0.982]
+AM Cru     depth 0.667 trend +0.44 +- 0.43 % per year, 8 years, half width 0.075, P 2.086905 [0.641, 0.671, 0.676, 0.657, 0.706, 0.672, 0.667, 0.668]
+V0602 Aql  depth 0.962 trend +0.57 +- 0.65 % per year, 9 years, half width 0.060, P 3.012390 [1.01, 0.976, 0.906, 0.923, 0.944, 0.923, 0.987, 0.982, 1.054]
+controls with error under 1.5% per year: 13, median -0.09, scatter 0.94 (robust 1.03), range -1.38 to +2.11

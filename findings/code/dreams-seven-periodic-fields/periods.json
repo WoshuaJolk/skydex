@@ -1,0 +1,194 @@
+{
+  "title": "7 short-period variable candidates in DREAMS, 8.15–96.31 min",
+  "report": "https://skydex.org/dreams-seven-periodic-fields",
+  "author": "Xinghang Yu (@bestdo77)",
+  "object_count": 7,
+  "units": "P is a photometric folding period. Digits retain the fold, not its uncertainty. Frequency is in cycles per day.",
+  "provenance": "Each link points to a merged SkyDex version containing the object. This dates the report, not worldwide priority for any period. See prior work in the article.",
+  "sources": {
+    "05199176": {
+      "designation": "DREAMS 05199176",
+      "candidate_type": "Rapid pulsator candidate",
+      "evidence": "The r and z peaks agree within 0.002 s. The source is unresolved.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "8.145307154",
+      "period_s": "488.71842924",
+      "frequency_cpd": "176.7889132693",
+      "details": {
+        "id": "05199176",
+        "ra_deg": "268.08478397",
+        "dec_deg": "-29.7907542",
+        "period_min": "8.145307154",
+        "other_trial_cpd": "",
+        "note": "The r peak is at 488.7198 s. Host unresolved."
+      },
+      "other_folds": [
+        {
+          "role": "r peak",
+          "period_s": "488.7198"
+        }
+      ]
+    },
+    "50727416": {
+      "designation": "DREAMS 50727416",
+      "candidate_type": "Rapid variable",
+      "evidence": "The strongest r signal is at 466.23 s. Another z peak lies near 529.85 s.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "8.886197005833333",
+      "period_s": "533.17182034999998",
+      "frequency_cpd": "162.0490744302",
+      "details": {
+        "id": "50727416",
+        "ra_deg": "268.71325395",
+        "dec_deg": "-30.32611166",
+        "period_min": "8.886197005833333",
+        "other_trial_cpd": "",
+        "note": "Daily aliases. The r maximum is at 466.23 s."
+      },
+      "other_folds": [
+        {
+          "role": "r peak",
+          "period_s": "466.23"
+        },
+        {
+          "role": "z alias",
+          "period_s": "529.85"
+        }
+      ]
+    },
+    "23611913": {
+      "designation": "DREAMS 23611913",
+      "candidate_type": "Asymmetric pulsator candidate",
+      "evidence": "Both colours show a rapid rise and a slower decline. A neighbour 0.73 arcsec away shares the signal.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "54.80377135",
+      "period_s": "3288.226281",
+      "frequency_cpd": "26.2755639717",
+      "details": {
+        "id": "23611913",
+        "ra_deg": "268.92260564",
+        "dec_deg": "-28.93817362",
+        "period_min": "54.80377135",
+        "other_trial_cpd": "",
+        "note": "Asymmetric. A source 0.73 arcsec away shares the frequency."
+      }
+    },
+    "6255511": {
+      "designation": "DREAMS 6255511",
+      "candidate_type": "Low-amplitude variable",
+      "evidence": "Both colours show a weak half-hour variation. Reddening complicates classification.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "30.45105138",
+      "period_s": "1827.0630828",
+      "frequency_cpd": "47.2890075955",
+      "details": {
+        "id": "6255511",
+        "ra_deg": "268.37503984",
+        "dec_deg": "-28.0256976",
+        "period_min": "30.45105138",
+        "other_trial_cpd": "",
+        "note": "Low amplitude. Reddening affects interpretation."
+      }
+    },
+    "19544033": {
+      "designation": "DREAMS 19544033",
+      "candidate_type": "Two timescales",
+      "evidence": "A slower change accompanies the 47.94 min signal. Additional trial at 976.059431174 min.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "47.93672352494707",
+      "period_s": "2876.2034114968242",
+      "frequency_cpd": "30.0396",
+      "details": {
+        "id": "19544033",
+        "ra_deg": "269.21195671",
+        "dec_deg": "-28.84902162",
+        "period_min": "47.93672352494707",
+        "other_trial_cpd": "1.47532",
+        "note": "Fast component. A slow signal is also present."
+      },
+      "other_folds": [
+        {
+          "role": "other trial",
+          "frequency_cpd": "1.47532",
+          "period_min": "976.059431174"
+        }
+      ]
+    },
+    "8668095": {
+      "designation": "DREAMS 8668095",
+      "candidate_type": "Possible second cycle",
+      "evidence": "The preferred peak changes in later observations. Additional trial at 80.654601709 min.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "88.85285412027345",
+      "period_s": "5331.171247216407",
+      "frequency_cpd": "16.20657",
+      "details": {
+        "id": "8668095",
+        "ra_deg": "267.98754532",
+        "dec_deg": "-28.21841259",
+        "period_min": "88.85285412027345",
+        "other_trial_cpd": "17.85391",
+        "note": "Competing peaks in later data."
+      },
+      "other_folds": [
+        {
+          "role": "other trial",
+          "frequency_cpd": "17.85391",
+          "period_min": "80.654601709"
+        }
+      ]
+    },
+    "47081944": {
+      "designation": "DREAMS 47081944",
+      "candidate_type": "Possible second cycle",
+      "evidence": "A nearby star may contribute the shorter signal. Additional trial at 73.766674982 min.",
+      "report": "https://skydex.org/dreams-seven-periodic-fields",
+      "author": "Xinghang Yu (@bestdo77)",
+      "entry_version": "https://github.com/macrogrants/skydex/pull/4255",
+      "version_merged_utc": "2026-12-27T08:45:17Z",
+      "source": "DREAMS reference fold",
+      "period_min": "96.31404800586445",
+      "period_s": "5778.842880351867",
+      "frequency_cpd": "14.95109",
+      "details": {
+        "id": "47081944",
+        "ra_deg": "269.13350327",
+        "dec_deg": "-30.14105589",
+        "period_min": "96.31404800586445",
+        "other_trial_cpd": "19.52101",
+        "note": "Possible leakage from a neighbour at the second frequency."
+      },
+      "other_folds": [
+        {
+          "role": "other trial",
+          "frequency_cpd": "19.52101",
+          "period_min": "73.766674982"
+        }
+      ]
+    }
+  }
+}

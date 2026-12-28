@@ -1,0 +1,37 @@
+kind,station,telescope,utc,jd_utc,ra_deg,dec_deg,sigma_arcsec,dE_arcsec,dN_arcsec,sn,used_in_fit,season,where,image,band,mag,V,images,nights,best_control,counted,excluded_because,note
+"TESS stack, 10-day part of the sector",C57,TESS,2023-12-10T17:41:21.5Z,2460289.237055,94.75445,48.058348,8.4,23.686,11.208,9.5,True,,"sector 73, camera 1, CCD 1",,,,,,,,,,found in the blind search
+"TESS stack, 10-day part of the sector",C57,TESS,2023-12-20T17:41:21.5Z,2460299.237055,94.418375,48.115497,8.4,11.121,6.011,9.5,True,,"sector 73, camera 1, CCD 1",,,,,,,,,,found in the blind search
+"TESS stack, 10-day part of the sector",C57,TESS,2023-12-30T17:41:21.5Z,2460309.237055,94.081179,48.15948,8.4,-1.012,7.179,9.5,True,,"sector 73, camera 1, CCD 1",,,,,,,,,,found in the blind search
+"TESS stack, 10-day part of the sector",C57,TESS,2022-12-26T05:55:47.8Z,2459939.747081,92.119632,46.922493,8.4,7.974,-1.168,8.6,True,,"sector 60, camera 1, CCD 2",,,,,,,6.0,,,"predicted, test fixed beforehand; best of 188 control regions 6.0"
+"TESS stack, 10-day part of the sector",C57,TESS,2023-01-05T05:55:47.8Z,2459949.747081,91.793373,46.942608,8.4,5.392,-2.91,8.6,True,,"sector 60, camera 1, CCD 2",,,,,,,6.0,,,"predicted, test fixed beforehand; best of 188 control regions 6.0"
+"TESS stack, 10-day part of the sector",C57,TESS,2023-01-15T05:55:47.7Z,2459959.747081,91.483541,46.950664,8.4,-2.123,2.022,8.6,True,,"sector 60, camera 1, CCD 2",,,,,,,6.0,,,"predicted, test fixed beforehand; best of 188 control regions 6.0"
+"TESS stack, 10-day part of the sector",C57,TESS,2019-12-01T03:06:40.4Z,2458818.629635,87.395049,43.19246,8.4,-9.915,4.566,8.1,True,,"sector 19, camera 1, CCD 1",,,,,,,5.19,,,"predicted, test fixed beforehand; best of 160 control regions 5.19"
+"TESS stack, 10-day part of the sector",C57,TESS,2019-12-11T03:06:40.4Z,2458828.629635,87.109746,43.237028,8.4,-9.185,0.272,8.1,True,,"sector 19, camera 1, CCD 1",,,,,,,5.19,,,"predicted, test fixed beforehand; best of 160 control regions 5.19"
+"TESS stack, 10-day part of the sector",C57,TESS,2019-12-21T03:06:40.4Z,2458838.629635,86.813676,43.272213,8.4,-4.406,0.76,8.1,True,,"sector 19, camera 1, CCD 1",,,,,,,5.19,,,"predicted, test fixed beforehand; best of 160 control regions 5.19"
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2018-09-16T12:16:44.0Z,2458378.01162,86.772835,41.366728,1.0,-0.159,0.188,15.5,True,2018-19,,,,,,185,89,5.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2018-12-24T07:17:20.0Z,2458476.803704,85.141272,42.085473,1.0,-0.306,-0.196,15.5,True,2018-19,,,,,,185,89,5.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2019-04-12T03:38:16.0Z,2458585.651574,84.145604,41.770066,1.0,0.1,-0.849,15.5,True,2018-19,,,,,,185,89,5.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2019-10-04T10:55:59.9Z,2458760.955556,88.373614,42.685008,1.0,0.48,0.1,14.7,True,2019-20,,,,,,341,87,6.2,False,,"not counted: first season tried, rule changed after it"
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2019-11-25T08:30:15.0Z,2458812.85434,87.55349,43.155033,1.0,0.212,-0.427,14.7,True,2019-20,,,,,,341,87,6.2,False,,"not counted: first season tried, rule changed after it"
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2020-01-19T04:42:41.0Z,2458867.696308,86.007776,43.279568,1.0,-0.251,-0.706,14.7,True,2019-20,,,,,,341,87,6.2,False,,"not counted: first season tried, rule changed after it"
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2020-09-07T10:20:14.0Z,2459099.930718,89.920835,43.532101,1.0,-0.193,-0.139,19.3,True,2020-21,,,,,,329,120,6.0,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2021-03-01T03:43:09.9Z,2459274.654977,86.970526,44.335496,1.0,-0.32,0.278,19.3,True,2020-21,,,,,,329,120,6.0,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2021-05-11T03:42:47.9Z,2459345.654722,87.952075,44.027142,1.0,0.75,0.162,19.3,True,2020-21,,,,,,329,120,6.0,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2021-07-28T11:49:44.9Z,2459423.992882,90.712367,44.26299,1.0,0.272,-0.038,16.2,True,2021-22,,,,,,97,38,6.1,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2021-09-14T11:10:46.0Z,2459471.96581,91.781017,44.748034,1.0,0.148,0.097,16.2,True,2021-22,,,,,,97,38,6.1,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2021-11-18T08:51:55.9Z,2459536.869398,91.263505,45.480134,1.0,0.337,0.462,16.2,True,2021-22,,,,,,97,38,6.1,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2022-08-06T11:37:19.0Z,2459797.984248,92.823527,45.468511,1.0,0.142,-0.211,17.3,True,2022-23,,,,,,124,65,6.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2022-10-28T09:44:22.0Z,2459880.90581,93.652827,46.438479,1.0,-0.077,0.042,17.3,True,2022-23,,,,,,124,65,6.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2023-04-02T04:22:29.0Z,2460036.68228,90.636669,46.57825,1.0,0.662,0.67,17.3,True,2022-23,,,,,,124,65,6.5,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2023-08-07T11:36:29.9Z,2460163.983681,94.826984,46.607414,1.0,0.281,-0.015,20.2,True,2023-24,,,,,,167,77,5.8,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2023-10-21T10:45:00.0Z,2460238.947917,95.849281,47.512995,1.0,-0.196,0.146,20.2,True,2023-24,,,,,,167,77,5.8,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2024-05-11T03:57:33.9Z,2460441.664977,93.521967,47.557684,1.0,-0.521,0.645,20.2,True,2023-24,,,,,,167,77,5.8,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2024-08-12T11:49:23.0Z,2460534.992627,97.148301,47.786197,1.0,0.219,-0.323,15.2,True,2024-25,,,,,,137,75,6.6,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2024-12-19T09:51:50.0Z,2460663.910995,96.71969,49.321034,1.0,-0.259,0.071,15.2,True,2024-25,,,,,,137,75,6.6,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2025-04-30T04:14:19.0Z,2460795.676609,95.327799,48.800145,1.0,-0.575,0.449,15.2,True,2024-25,,,,,,137,75,6.6,True,,
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2025-09-21T09:26:56.0Z,2460939.893704,100.449226,49.369918,1.0,-0.647,-0.453,14.3,True,2025-26,,,,,,73,45,5.7,False,,not counted: search box moved after the first run
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2025-11-20T10:11:07.9Z,2460999.924398,100.085521,50.227271,1.0,-0.033,-0.274,14.3,True,2025-26,,,,,,73,45,5.7,False,,not counted: search box moved after the first run
+"ZTF season stack, one third of the season",I41,Palomar 1.2 m / ZTF,2026-01-17T08:10:30.0Z,2461057.840625,98.184599,50.625542,1.0,-0.065,0.034,14.3,True,2025-26,,,,,,73,45,5.7,False,,not counted: search box moved after the first run
+Pan-STARRS1 stack,F51,Pan-STARRS1 1.8 m,2011-12-16T07:27:32.4Z,2455911.810792,76.686543,34.264179,0.2,-0.081,0.11,8.4,True,,,PS1 2011.7-2012.1,,,,12,7,,,,
+Pan-STARRS1 stack,F51,Pan-STARRS1 1.8 m,2012-12-22T09:31:09.8Z,2456283.896641,77.557437,35.316906,0.2,0.113,0.029,8.9,True,,,PS1 2012.7-2013.1,,,,19,10,,,,
+Pan-STARRS1 stack,F51,Pan-STARRS1 1.8 m,2014-01-16T09:03:54.3Z,2456673.877712,78.094112,36.373138,0.26,0.002,-0.199,6.3,True,,,PS1 2013.9-2014.7,,,,8,4,,,,

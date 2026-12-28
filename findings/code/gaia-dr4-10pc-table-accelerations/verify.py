@@ -20,6 +20,7 @@ if __name__ == '__main__':
     print(d[['name', 's_along', 's_across', 'speed', 'e_speed', 'rv_astrom', 'rv_astrom_error', 'accel_tan_snr', 'zenodo_accel_tan_snr']].round(2).to_string(index=False))
     print('\n1. archive copy: listed perspective term minus the formula for zero speed, 13 white dwarfs, largest difference %.6f mas/yr2' % abs(persp(w, 0) - np.hypot(w.persp_accel_ra, w.persp_accel_dec)).max())
     print('2. %d white dwarfs: chi-square along %.0f, across %.1f; without the RA-Dec correlation %.0f and %.1f' % (len(w), (w.s_along ** 2).sum(), (w.s_across ** 2).sum(), ((w.along / w.e_along0) ** 2).sum(), ((w.across / w.e_across0) ** 2).sum()))
+    n9 = w[w.zenodo_rv_spect.isna()]; print('   the %d without a velocity in the Zenodo copy either: chi-square along %.0f, across %.1f' % (len(n9), (n9.s_along ** 2).sum(), (n9.s_across ** 2).sum()))
     b = w[w.accel_tan_snr > 4]; print('   listed S/N above 4: ' + ', '.join(f'{n} {s:.1f} (Zenodo copy {z:.1f})' for n, s, z in zip(b['name'], b.accel_tan_snr, b.zenodo_accel_tan_snr)) + '; largest across, any star: %.1f sigma' % w.s_across.abs().max())
     q = (w.speed - w.rv_astrom) / w.e_speed; print('   speed from the acceleration minus rv_astrom, in errors: rms %.1f, largest %.1f (same data, so only a consistency check)' % ((q ** 2).mean() ** .5, q.abs().max()))
     s = w[w.line_velocity.notna()]; pk = per_kms[s.index]; e = np.hypot(s.e_along, pk * s.line_velocity_error)

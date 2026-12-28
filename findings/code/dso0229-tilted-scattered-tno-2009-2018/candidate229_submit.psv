@@ -1,0 +1,82 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Archival data: single CFHT MegaPrime exposures (runs 09AC08, 17AP30),
+! line Elixir-processed images from the CADC archive (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0229|CCD|568|2009-05-21T07:02:04.1Z|154.423572|+33.867574|0.05|0.05|Gaia3|120|1.20||CFHT MegaPrime 1080452p ccd10; g 120s; S/N 15.8
+DSO0229|CCD|568|2009-05-21T07:16:12.1Z|154.423625|+33.867506|0.05|0.05|Gaia3|120|1.28||CFHT MegaPrime 1080454p ccd10; g 120s; S/N 19.0
+DSO0229|CCD|568|2009-05-21T07:21:57.2Z|154.423637|+33.867469|0.05|0.05|Gaia3|120|1.02||CFHT MegaPrime 1080456p ccd10; g 120s; S/N 10.5
+DSO0229|CCD|568|2009-05-23T06:27:02.3Z|154.433062|+33.851656|0.05|0.05|Gaia3|120|1.18||CFHT MegaPrime 1080664p ccd10; g 120s; S/N 15.3
+DSO0229|CCD|568|2009-05-23T06:48:44.7Z|154.433127|+33.851529|0.05|0.05|Gaia3|120|1.22||CFHT MegaPrime 1080666p ccd10; g 120s; S/N 16.7
+DSO0229|CCD|568|2009-05-23T06:56:02.7Z|154.433158|+33.851489|0.05|0.05|Gaia3|120|1.26||CFHT MegaPrime 1080668p ccd10; r 120s; S/N 18.4
+DSO0229|CCD|568|2009-05-23T07:01:43.1Z|154.433168|+33.851459|0.05|0.05|Gaia3|120|1.41||CFHT MegaPrime 1080670p ccd10; r 120s; S/N 25.6
+DSO0229|CCD|568|2009-05-23T07:07:53.0Z|154.433206|+33.851426|0.05|0.05|Gaia3|120|1.17||CFHT MegaPrime 1080672p ccd10; r 120s; S/N 14.9
+DSO0229|CCD|568|2017-04-03T06:16:46.7Z|172.270252|+36.784423|0.05|0.05|Gaia3|293|1.70||CFHT MegaPrime 2091275p ccd23; r 293s; S/N 50.7
+DSO0229|CCD|568|2018-02-11T11:34:21.9Z|175.572671|+36.434483|0.05|0.05|Gaia3|104|1.66||CFHT MegaPrime 2243421p ccd22; r 104s; S/N 46.0
+DSO0229|CCD|568|2018-02-13T10:27:03.0Z|175.536953|+36.463651|0.05|0.05|Gaia3|138|1.57||CFHT MegaPrime 2243878p ccd22; r 138s; S/N 37.0
+DSO0229|CCD|568|2018-03-15T13:30:02.4Z|174.895573|+36.825733|0.05|0.05|Gaia3|100|1.57||CFHT MegaPrime 2246016p ccd34; r 100s; S/N 36.7
+# observatory
+! mpcCode 695
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival data: single exposures of the Mayall z-band Legacy Survey (MzLS) with the Mosaic-3
+! line camera on the Mayall 4-m telescope, Kitt Peak; NOIRLab Community Pipeline images (public).
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0229|CCD|695|2016-02-12T10:06:30.1Z|171.159022|+36.119986|0.08|0.08|Gaia3|80|1.22||KPNO 4m Mosaic-3 k4m_160212_100550 ccd1; z 80s; S/N 16.7
+DSO0229|CCD|695|2016-02-15T09:31:06.6Z|171.100075|+36.162159|0.10|0.10|Gaia3|101|0.93||KPNO 4m Mosaic-3 k4m_160215_093016 ccd2; z 101s; S/N 8.5
+DSO0229|CCD|695|2016-03-09T08:42:28.1Z|170.597746|+36.433031|0.08|0.08|Gaia3|80|0.96||KPNO 4m Mosaic-3 k4m_160309_084148 ccd1; z 80s; S/N 9.1
+DSO0229|CCD|695|2017-02-17T09:55:01.1Z|173.254450|+36.382683|0.13|0.13|Gaia3|250|0.93||KPNO 4m Mosaic-3 k4m_170217_095256 ccd3; z 250s; S/N 8.4
+DSO0229|CCD|695|2017-02-27T09:25:38.1Z|173.043742|+36.511862|0.12|0.12|Gaia3|250|0.98||KPNO 4m Mosaic-3 k4m_170227_092333 ccd4; z 250s; S/N 9.6
+DSO0229|CCD|695|2017-03-04T09:20:55.1Z|172.932949|+36.569060|0.08|0.08|Gaia3|80|1.07||KPNO 4m Mosaic-3 k4m_170304_092015 ccd2; z 80s; S/N 11.7
+DSO0229|CCD|695|2017-03-18T08:50:18.1Z|172.616665|+36.698454|0.08|0.08|Gaia3|80|1.17||KPNO 4m Mosaic-3 k4m_170318_084938 ccd2; z 80s; S/N 14.8
+# observatory
+! mpcCode V00
+# submitter
+! name F. Liao
+# observers
+! name F. Liao
+# measurers
+! name F. Liao
+# telescope
+! design Reflector
+! aperture 2.3
+! detector CCD
+# comment
+! line Archival data: single exposures of the Beijing-Arizona Sky Survey (BASS) with the 90Prime
+! line camera on the Bok 2.3-m telescope, Kitt Peak; public images of the DESI Legacy Surveys DR9.
+! line Each row is one exposure. obsTime is the UTC mid-exposure time (MJD-OBS plus half of
+! line EXPTIME). Positions were re-registered on Gaia DR3 stars at the epoch of each exposure.
+! line logSNR is the S/N in the exposure. No magnitudes are given in the rows; magnitudes are in
+! line the review file. remarks give the exposure, CCD, filter, exposure time and S/N.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|exp|logSNR|notes|remarks
+DSO0229|CCD|V00|2016-02-09T09:17:36.2Z|171.216959|+36.075658|0.08|0.08|Gaia3|90|0.98||Bok 90Prime ksb_160209_091651 CCD3; r 90s; S/N 9.5
+DSO0229|CCD|V00|2016-02-12T08:56:59.2Z|171.159977|+36.119312|0.08|0.08|Gaia3|67|1.07||Bok 90Prime ksb_160212_085625 CCD3; r 67s; S/N 11.8

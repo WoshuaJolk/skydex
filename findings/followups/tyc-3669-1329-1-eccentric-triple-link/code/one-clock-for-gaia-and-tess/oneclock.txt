@@ -1,0 +1,7 @@
+main 58 delay 0.01 +- 0.06 quarters [ 0.17 -0.23  0.05 -0.15  0.14  0.03] +- [0.13 0.15 0.14 0.13 0.13 0.14] depth 0.0185
+main 85 delay -8.98 +- 0.15 quarters [-7.72 -8.88 -9.11 -9.79 -9.7 ] +- [0.31 0.29 0.45 0.32 0.28] depth 0.0205
+Gaia with TESS shape: chi2/dof 3.46 n 127 depth ratio G/TESS 0.79
+g size -3.18 +- 3.74, best chi2 123.5, gain over none 0.7, over reversed 2.8 [ 0.01 -2.2 ]
+t size -3.91 +- 1.44, best chi2 9.0, gain over none 7.4, over reversed 29.8 [-4.23 -9.32]
+gt size -6.56 +- 0.78, best chi2 143.2, gain over none 65.1, over reversed 214.1 [-7.11 -7.06]
+orbit started at 36 dates (steps of 4.7 d): chi2 143 142 141 144 153 172 191 204 208 208 208 208 208 208 208 208 208 208 208 208 208 208 208 208 203 182 171 164 160 158 155 153 151 149 147 145

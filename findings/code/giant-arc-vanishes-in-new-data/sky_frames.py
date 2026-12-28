@@ -134,6 +134,19 @@ clouds_around(im, outside)
 clouds_inside(im, new[inside])
 finish(im, "New light, same place", f"{found} clouds found, {expected:.0f} on an average sky", "3_new_light")
 
+# 3b. our own search of DESI's public spectra (second round)
+from own_gas import Search, package
+
+G = package(Search(), near=vec(ra, de))
+own, inside, (found, expected) = G["ax"], HULL.inside(G["ax"]), HULL.count(G)
+seen = np.zeros((N, N), np.float32)
+dots(seen[..., None], px(G["v"][in_view(G["v"])]), 16, (1.0,), 1.0)
+im = base() + np.clip(1.2 - seen / np.median(seen[seen > 0]) * 6, 0, 1)[..., None] * np.array([0.05, 0.056, 0.068], np.float32)
+outline(im)
+clouds_around(im, own[~inside & in_view(own)])
+clouds_inside(im, own[inside])
+finish(im, "Our own search of the spectra", f"{found} clouds found, {expected:.0f} on an average sky", "7_own_search", tag="GREY: NO DESI SPECTRA YET")
+
 # 4. DESI's luminous red galaxies in the same slice, all drawn alike; the grey part of the sky has no DESI galaxies yet
 g = read_cat("desi/LRG_NGC_clustering.dat.fits", ZLO, ZHI)
 v = PAPER.xyz(g["RA"], g["DEC"], g["Z"])

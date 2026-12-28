@@ -1,0 +1,1 @@
+real 0.71; 3000 fake curves: median 0.05, 99% 0.53, 99.9% 0.73, highest 0.95; as high as the real one: 4

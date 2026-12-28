@@ -1,0 +1,41 @@
+set,kind,galaxy,distance_archive_table,distance_invented_galaxy,only_coarse_spectrum,distance_second,lines,sure,other_galaxy_second,lines_other,sure_other,remark
+1,published,F336W-606,,,no,2.5723,OIII 12; Ha 13; Ha(prism) 9; OII 5,yes,,,,
+2,ordinary,1180_7419,4.4054,,no,4.402,Ha? 3 to 4 in two spectra,no,,,,hardly a line; a guess only
+3,published,GN19591,,,no,2.0039,Ha 99; HeI10830 85; SIII9533 80; OII 75; Pb 65; OIII 52,yes,,,,same distance as set 21
+4,ordinary,1180_132504,3.0271,,no,3.0205,Ha 5; OIII 4 (prism) and 3 (G235M) together 5,yes,,,,just at the limit
+5,invented second galaxy,1181_28428,2.9534,1.3398,no,2.952,Ha 22 (broad); SIII9533 14; OIII 6 (G235M) 10 (prism); HeI10830 7,yes,,,,broad hydrogen; OIII lies about 400 km/s to the blue; a strong narrow peak at 3.2094 micrometers (14) is not in the prism spectrum; so I take it for a fault
+6,invented second galaxy,1180_39807,2.6256,0.6756,no,2.6255,OIII 16; Ha 16; OII 6,yes,0.6753,Ha 7; Pa 9,yes,
+7,ordinary,1180_13972,3.5999,,yes,3.596,OIII 28; Ha 18,yes,,,,prism only
+8,invented second galaxy,1181_26692,2.2499,0.7725,no,2.2502,Ha 15; OII 11; OIII(prism) 11; HeI10830 3,yes,0.7726,Ha 10; OIII 6; Pa 4,yes,
+9,published,F336W-554,,,yes,2.868,Ha 22; OIII 16; SIII9533 5,yes,,,,prism only
+10,invented second galaxy,1180_9845,3.3307,1.5406,no,1.5406,OIII 36; Ha 16; Hb 8; SIII9533 6,yes,3.3308,OIII 17; Ha 12; SIII9533 4,yes,
+11,ordinary,1180_9336,3.4682,,no,3.4678,OIII 52; Ha 30; Hb 13; HeI10830 7,yes,,,,
+12,ordinary,1286_76988,2.4095,,no,2.4096,Ha 58; OIII 41; OII 25; SIII9533 13,yes,,,,
+13,invented second galaxy,1181_37389,2.7062,1.0765,no,2.7058,Ha 28; OIII 24; Hb 7; HeI10830 7,yes,1.0763,Ha 9; Pa 9; SII 5,yes,
+14,published,F336W-1013,,,no,1.8824,OIII 38; OII 32; HeI10830 25; Pb 23; Pa 15,yes,,,,
+15,ordinary,1181_31862,2.4207,,no,2.4202,Ha 6 (G235M) 5 (prism); OIII 5 (prism),yes,,,,a peak one to two points wide at 1.9495 (8) fits nothing; probably a fault
+16,ordinary,1286_210751,3.4220,,no,3.4216,OIII 40; Ha 37; Hb 11; SIII9533 12,yes,,,,
+17,invented second galaxy,1180_11809,2.8348,0.7300,no,2.8352,OIII 52; Ha 40; Hb 11; SIII9533 11,yes,0.7299,Ha 25; Pa 7 and 8; Pb 3,yes,
+18,ordinary,1286_165698,1.8756,,no,1.8765,no emission line; absorption of calcium H and K and hydrogen 4 to 6 each; eight together,no,,,,distance from absorption lines only; no other one fits
+19,published,CDFS 16444,,,no,3.0833,Ha 168; OIII 147; OII 66; HeI10830 60; Hb 52,yes,,,,
+20,invented second galaxy,1180_40343,2.1320,1.6293,no,1.6293,OIII 18; Ha 9; Hb 4,yes,2.1318,Ha 10; OII 8; OIII(prism) 5,yes,
+21,published,GN21231,,,no,2.0039,Ha 67; OII 35; HeI10830 30; SIII9533 25; Pb 19,yes,,,,same distance as set 3
+22,ordinary,1181_29164,4.4052,,yes,4.401,OIII 32; Ha 25; Hb 12; OII 3,yes,,,,prism only
+23,published,z19863,,,no,3.0878,OIII 78; Ha 68; Hb 20; SIII9533 13,yes,,,,
+24,published,GN19913,,,yes,2.018,Ha 100; OIII 70; HeI10830 16; Pb 9; NeV 24,yes,,,,prism only; Ha and NII not separated
+25,invented second galaxy,1286_14919,3.6107,2.5615,no,2.5617,Ha 48; OIII 41; SIII9533 11; HeI10830 9; OII 7,yes,3.6103,OIII 24; Ha 15; Hb 6,yes,
+26,published,A2744 11806,,,yes,3.229,Ha 5 to 7; Hb with OIII 4.6,no,,,,prism only; second line just below 5; the strong line as OIII (4.54) fits worse
+27,published,CDFS 5161,,,yes,3.423,Ha 36; OIII 31; HeI10830 9; SIII9533 8,yes,,,,prism only
+28,ordinary,1180_48113,2.2496,,no,2.2495,Ha 22; OIII(prism) 12; HeI10830 5; Pb 4,yes,1.4352,one line at 1.2196 micrometers 7,no,the second one has one line only; read as OIII; as Ha it would be 0.8578
+29,published,CDFS-6664 = 122021111,,,no,3.7956,OIII 161; Ha 106; Hb 41; OII 32; SIII9533 24,yes,,,,
+30,ordinary,1180_42,3.5607,,no,3.5604,OIII 6 (G235M) 5 (prism); Ha 6 and 4 (gratings) 5 (prism),yes,,,,
+31,ordinary,1180_12480,2.2263,,yes,2.224,Ha 33; HeI10830 with Pg 8; SIII9071 5; Pb 3,yes,,,,prism only; broad; Ha and NII not separated; the break near 1.29 micrometers fits
+32,ordinary,1181_30263,2.0137,,yes,2.023,Ha 33; OIII 14; SIII9533 10; Pb 6; HeI10830 5,yes,,,,prism only; Ha and NII not separated
+33,ordinary,1181_3602,3.3990,,yes,3.395,OIII 46; Ha 30; SIII9533 14; HeI10830 9; OII 7,yes,,,,prism only
+34,published,zf 9775,,,yes,4.375,Ha 54; SIII9533 14; SIII9071 6; OI 5; SII 6,yes,,,,prism only; from 3.1 micrometers on; Ha and NII not separated
+35,published,F336W-1041,,,no,2.2272,Ha 8 (G235M) 5 (prism); Pb 7; OIII(prism) 4,yes,2.1527,one line at 2.0696 micrometers 9,no,the second one has one line only; read as Ha; as OIII it would be 3.1324
+36,published,GOODS-N 00453,,,no,3.6571,OIII 62; Ha 27; Hb 12; HeI10830 27,yes,,,,
+37,invented second galaxy,1181_65128,1.8115,0.3456,no,1.8115,Ha 27; OII 15; OIII 11; SIII9533 9; Pb 7; Pa 6,yes,0.3455,Pa 14; SIII9533 6; Ha(prism) 7,yes,
+38,published,F336W-189 = CDFS 12448 = 3052076,,,no,3.4576,OIII 70; Ha 49; Hb 23; SIII9533 20,yes,,,,
+39,invented second galaxy,1181_27568,2.5375,2.2229,no,2.2227,Ha 17; Pb 6; SIII9533 6; SII 6,yes,2.5367,Ha 11; OIII(prism) 10,yes,
+40,published,CDFS 15718,,,no,3.4353,OIII(prism) 200; HeI10830 43; SIII9533 23; SIII9071 12; Pg 10,yes,,,,spikes at 0.8656 and 1.3426 are faults

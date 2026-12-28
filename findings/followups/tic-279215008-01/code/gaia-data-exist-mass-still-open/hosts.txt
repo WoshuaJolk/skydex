@@ -1,0 +1,2 @@
+known planet hosts 86 scatter in final errors 0.97, beyond 3 errors 0
+low side: beyond -2.5 errors 0 high side beyond +2.5 0

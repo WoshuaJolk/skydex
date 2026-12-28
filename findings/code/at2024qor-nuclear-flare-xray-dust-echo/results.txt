@@ -1,0 +1,12 @@
+Gaia: quiet level G 20.05, scatter 0.10, 80 points to 2023-12-10; last night 18.99
+VST g: brightest -1.20 on 2024-08-05; e-fold 188 +- 12 d (chi2 9/5); t^-5/3 chi2 35; last -0.28; June 2025 (interpolated) / June 2024 added light 0.26
+VST r: brightest -0.51 on 2024-07-15; e-fold 198 +- 10 d (chi2 12/18); t^-5/3 chi2 35; last -0.10; June 2025 (interpolated) / June 2024 added light 0.27
+NEOWISE w1: 21 quiet visits, June 2024 = 1.66 +- 0.07 x quiet
+NEOWISE w2: 21 quiet visits, June 2024 = 2.08 +- 0.18 x quiet
+SPHEREx 3.0-3.8 um target: 2025-06 548+-14 uJy, 2025-12 401+-12 uJy, 2026-06 340+-15 uJy; June 2026/June 2025 = 0.62 +- 0.03
+SPHEREx 3.0-3.8 um control_W1_15.77: 2025-06 164+-11 uJy, 2025-12 165+-14 uJy, 2026-06 155+-11 uJy; June 2026/June 2025 = 0.94 +- 0.09
+SPHEREx 3.0-3.8 um control_W1_14.55: 2025-06 488+-14 uJy, 2025-12 476+-20 uJy, 2026-06 494+-37 uJy; June 2026/June 2025 = 1.01 +- 0.08
+light lost June 2025 to June 2026: blackbody 1340 K (1260-1430) at z=0.25, chi2 12.1/8; power law chi2 18.0
+0.82 um bump: target 5.3 at 0.827 um; highest of 82 controls 3.1
+Einstein Probe: 77 counts, 2.1 background; constant rate p = 0.16; flux 1.4e-13 (9.2e-14-2.5e-13) erg/s/cm2, 0.2-2.3 keV; expected in eRASS:3 53 counts
+weakest visit: chance of a background fluctuation 2e-06

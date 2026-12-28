@@ -1,0 +1,6 @@
+volume,claimed,desi,desi_expected,left_out,left_out_expected,found,expected,if_real,excess,scatter,places,share_as_high,below_claim,verdict
+Giant Ring,0.4,24,34.1,73,72.6,97,106.7,139.5,-0.119,0.145,420,0.779,3.58,ruled out
+"Giant Ring, seen by eye",0.51,22,34.5,83,67.3,105,101.8,141.6,0.041,0.14,420,0.383,3.35,ruled out
+"Giant Ring, best fit",0.56,44,41.7,80,75.2,124,116.9,167.0,0.079,0.135,420,0.283,3.57,ruled out
+Giant Ring without the arc,0.4,11,20.0,63,61.0,74,81.0,106.2,-0.112,0.158,420,0.762,3.24,ruled out
+Big Ring,0.75,0,0.0,28,22.8,28,22.8,36.4,0.288,0.265,420,0.169,1.75,undecided

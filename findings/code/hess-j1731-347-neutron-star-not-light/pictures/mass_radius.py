@@ -26,6 +26,6 @@ fig.text(0.04, 0.898, 'Inner and outer outlines hold 68% and 95% of the probabil
 contours(a, 'mass_radius_2022', BLUE); contours(a, 'mass_radius_free', ORANGE)
 m0 = N['reference']['lightest precise mass']; a.axhline(m0, color=DIM, lw=1.3, ls=(0, (6, 4)), zorder=1); a.text(15.9, m0 - 0.03, f'lightest neutron star\nweighed precisely: {m0:.2f}', fontsize=11.5, color=DIM, ha='right', va='top', linespacing=1.3)
 m, r = O['ordinary']; a.scatter([r], [m], marker='*', s=260, color=INK, edgecolor=BG, lw=1.2, zorder=6); a.annotate(f'ordinary neutron star\n({m} Suns, {r:.0f} km)', (r + 0.12, m), (13.45, 1.375), fontsize=12, color=INK, va='center', linespacing=1.3, bbox=dict(fc=BG, ec='none', alpha=0.75, pad=2), arrowprops=dict(arrowstyle='-', color=DIM, lw=1, shrinkA=2, shrinkB=6))
-for x, y, t, col in ((12.05, 0.42, 'published in 2022: 0.77 Suns', BLUE), (5.2, 2.15, 'this work, everything free: 1.26 Suns', ORANGE)): a.text(x, y, t, fontsize=13.5, fontweight=600, color=col, ha='left')
+for x, y, t, col in ((12.05, 0.42, 'published in 2022: 0.77 Suns', BLUE), (5.2, 2.15, 'this work, everything free: 1.32 Suns', ORANGE)): a.text(x, y, t, fontsize=13.5, fontweight=600, color=col, ha='left')
 a.set(xlim=(5, 16), ylim=(0.2, 2.25), xlabel='radius (km)'); a.set_ylabel('mass (Suns)'); a.set_yticks([0.4, 0.8, 1.2, 1.6, 2.0]); a.grid(True, axis='y'); a.tick_params(length=0)
 save_webp(fig_to_image(fig), f'{out}/mass_radius.webp')

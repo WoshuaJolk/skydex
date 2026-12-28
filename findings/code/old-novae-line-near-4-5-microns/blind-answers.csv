@@ -1,0 +1,122 @@
+item,what_it_was,program_answer,final_answer,wavelength_um,height_mJy,error_mJy,visits_with_line,why
+item_001,empty place,no line,no line,,,0.38,,A line above about 2.3 mJy would not have been called no line.
+item_002,V435 CMa,no line,no line,,,0.07,,A line above about 0.4 mJy would not have been called no line.
+item_003,ordinary star,no line,no line,,,0.15,,A line above about 0.9 mJy would not have been called no line.
+item_004,ordinary star,cannot tell,cannot tell,,,0.79,,Too uncertain: a line of about 4.7 mJy could hide.
+item_005,V1661 Sco,no line,no line,,,0.16,,A line above about 1.0 mJy would not have been called no line.
+item_006,empty place,cannot tell,cannot tell,,,1.10,,Too uncertain: a line of about 6.6 mJy could hide.
+item_007,ordinary star,no line,no line,,,0.31,,A line above about 1.9 mJy would not have been called no line.
+item_008,empty place,no line,no line,,,0.08,,A line above about 0.5 mJy would not have been called no line.
+item_009,FM Cir,line,line,4.485,2.11,0.31,1 2 3,"Close to the limit (4.6), but clear by eye in all visits; more bumps near 4.31, 4.65 and 4.76. Heights per visit: 2.78, 1.96, 1.59 mJy."
+item_010,ordinary star,cannot tell,cannot tell,,,0.49,,Too uncertain: a line of about 2.9 mJy could hide.
+item_011,empty place,no line,no line,,,0.14,,A line above about 0.8 mJy would not have been called no line.
+item_012,V4370 Oph,no line,no line,,,0.38,,A line above about 2.3 mJy would not have been called no line.
+item_013,empty place,no line,no line,,,0.08,,A line above about 0.5 mJy would not have been called no line.
+item_014,V1391 Cas,cannot tell,line,4.490,0.77,0.13,1 2 3,"Program: certainty 4.3, just under the limit of 4.5. Eye: a small bump of the same color, right at the place, in all three visits (0.8, 0.9, 0.6 mJy), also without the neighbor model. Eye overrules program. Heights per visit: 0.81, 0.89, 0.62 mJy."
+item_015,V670 Ser,no line,no line,,,0.27,,A line above about 1.6 mJy would not have been called no line.
+item_016,empty place,no line,no line,,,0.43,,A line above about 2.6 mJy would not have been called no line.
+item_017,empty place,no line,no line,,,0.13,,A line above about 0.8 mJy would not have been called no line.
+item_018,empty place,cannot tell,cannot tell,,,0.61,,Too uncertain: a line of about 3.7 mJy could hide.
+item_019,V5855 Sgr,no line,no line,,,0.41,,A line above about 2.5 mJy would not have been called no line.
+item_020,V612 Sct,line,line,4.525,13.35,0.51,1 2 4,"Clear. Visit 3 has only two pictures, none at this color. Heights per visit: 15.1, 13.0, 12.0 mJy."
+item_021,empty place,no line,no line,,,0.16,,A line above about 1.0 mJy would not have been called no line.
+item_022,V555 Nor,no line,no line,,,0.38,,A line above about 2.3 mJy would not have been called no line.
+item_023,V6593 Sgr,no line,no line,,,0.20,,A line above about 1.2 mJy would not have been called no line.
+item_024,PGIR22akgylf,line,line,4.525,37.80,2.40,1 2 4,"Clear; weaker bumps near 4.65 and 4.76 too. Visit 3 has no picture at this color. Heights per visit: 63.75, 39.37, 32.65 mJy."
+item_025,V357 Mus,no line,no line,,,0.15,,A line above about 0.9 mJy would not have been called no line.
+item_026,empty place,cannot tell,cannot tell,,,0.92,,Too uncertain: a line of about 5.5 mJy could hide.
+item_027,empty place,no line,no line,,,0.05,,A line above about 0.3 mJy would not have been called no line.
+item_028,empty place,cannot tell,cannot tell,,,1.34,,Too uncertain: a line of about 8.0 mJy could hide.
+item_029,V906 Car,line,line,4.505,120.85,8.92,1 2 3,"Bright and clear. Four pictures at the peak (4.47 to 4.49) were thrown out by the misfit limit, so color and height are off: by eye the peak is near 4.48 and about 200 to 320 mJy high. Heights per visit: 122.3, 159.14, 87.38 mJy."
+item_030,empty place,no line,no line,,,0.17,,A line above about 1.0 mJy would not have been called no line.
+item_031,empty place,no line,no line,,,0.26,,A line above about 1.5 mJy would not have been called no line.
+item_032,V3663 Oph,no line,no line,,,0.16,,A line above about 1.0 mJy would not have been called no line.
+item_033,ASASSN-21pa,no line,no line,,,0.34,,A line above about 2.0 mJy would not have been called no line.
+item_034,V3665 Oph,no line,no line,,,0.12,,A line above about 0.8 mJy would not have been called no line.
+item_035,V1658 Sco,cannot tell,cannot tell,,,0.64,,Too uncertain: a line of about 3.8 mJy could hide.
+item_036,V2891 Cyg,line,line,4.490,0.50,0.07,1 2 3 4,"Faint, but in all four visits. Heights per visit: 0.87, 0.37, 0.42, 0.55 mJy."
+item_037,empty place,cannot tell,cannot tell,,,0.65,,Too uncertain: a line of about 3.9 mJy could hide.
+item_038,PGIR23gjp,no line,no line,,,0.14,,"A weak hint (0.5 mJy, certainty 2.6) near 4.50; the light is not gathered in a point, so it stays no line. A line above about 0.8 mJy would not have been called no line."
+item_039,empty place,no line,no line,,,0.14,,A line above about 0.9 mJy would not have been called no line.
+item_040,empty place,no line,no line,,,0.27,,A line above about 1.6 mJy would not have been called no line.
+item_041,empty place,no line,no line,,,0.08,,A line above about 0.5 mJy would not have been called no line.
+item_042,empty place,no line,no line,,,0.38,,A line above about 2.3 mJy would not have been called no line.
+item_043,ordinary star,no line,no line,,,0.36,,A line above about 2.2 mJy would not have been called no line.
+item_044,Gaia21dwe,no line,no line,,,0.29,,A line above about 1.7 mJy would not have been called no line.
+item_045,V962 Cep,no line,no line,,,0.07,,A line above about 0.4 mJy would not have been called no line.
+item_046,empty place,no line,no line,,,0.06,,A line above about 0.4 mJy would not have been called no line.
+item_047,ZTF23aagmerr,line,line,4.490,3.17,0.39,1 2 3,"Clear in visit 1, weaker later; crowded place (light level below zero from the neighbor model). Heights per visit: 4.84, 2.69, 1.9 mJy."
+item_048,ordinary star,cannot tell,cannot tell,,,0.50,,Too uncertain: a line of about 3.0 mJy could hide.
+item_049,ordinary star,no line,no line,,,0.36,,A line above about 2.2 mJy would not have been called no line.
+item_050,ordinary star,no line,no line,,,0.20,,A line above about 1.2 mJy would not have been called no line.
+item_051,empty place,no line,no line,,,0.22,,A line above about 1.3 mJy would not have been called no line.
+item_052,ordinary star,no line,no line,,,0.28,,A line above about 1.7 mJy would not have been called no line.
+item_053,empty place,cannot tell,cannot tell,,,0.49,,Too uncertain: a line of about 3.0 mJy could hide.
+item_054,ordinary star,cannot tell,cannot tell,,,0.47,,Too uncertain: a line of about 2.8 mJy could hide.
+item_055,V5857 Sgr,no line,no line,,,0.36,,A line above about 2.2 mJy would not have been called no line.
+item_056,V6568 Sgr,no line,no line,,,0.29,,A line above about 1.7 mJy would not have been called no line.
+item_057,ordinary star,no line,no line,,,0.42,,A line above about 2.5 mJy would not have been called no line.
+item_058,V1717 Sco,line,line,4.480,8.73,0.81,1 2 3,"Clear, fading from about 20 to 4 mJy. Heights per visit: 19.84, 7.71, 4.41 mJy."
+item_059,empty place,no line,no line,,,0.09,,A line above about 0.5 mJy would not have been called no line.
+item_060,ordinary star,no line,no line,,,0.22,,A line above about 1.3 mJy would not have been called no line.
+item_061,V1662 Sco,cannot tell,cannot tell,,,0.82,,Too uncertain: a line of about 4.9 mJy could hide.
+item_062,V5668 Sgr,no line,no line,,,0.21,,"Bumps near 4.31, 4.65 and 4.77, none in the band asked for. A line above about 1.2 mJy would not have been called no line."
+item_063,ordinary star,no line,no line,,,0.33,,A line above about 2.0 mJy would not have been called no line.
+item_064,empty place,no line,no line,,,0.10,,A line above about 0.6 mJy would not have been called no line.
+item_065,V1831 Aql,no line,no line,,,0.14,,A line above about 0.8 mJy would not have been called no line.
+item_066,ordinary star,no line,no line,,,0.28,,A line above about 1.7 mJy would not have been called no line.
+item_067,V2000 Aql,no line,no line,,,0.11,,A line above about 0.6 mJy would not have been called no line.
+item_068,empty place,no line,no line,,,0.25,,A line above about 1.5 mJy would not have been called no line.
+item_069,V3662 Oph,cannot tell,cannot tell,,,1.15,,Too uncertain: a line of about 6.9 mJy could hide.
+item_070,ordinary star,no line,no line,,,0.35,,A line above about 2.1 mJy would not have been called no line.
+item_071,ordinary star,no line,no line,,,0.39,,A line above about 2.3 mJy would not have been called no line.
+item_072,ordinary star,cannot tell,cannot tell,,,0.54,,Too uncertain: a line of about 3.2 mJy could hide.
+item_073,Gaia18cew,cannot tell,cannot tell,,,0.49,,"A weak bump near 4.53, strongest in visit 1, not certain in visit 3. Too uncertain: a line of about 2.9 mJy could hide."
+item_074,empty place,no line,no line,,,0.06,,A line above about 0.3 mJy would not have been called no line.
+item_075,V2949 Oph,cannot tell,cannot tell,,,5.86,,Too uncertain: a line of about 35.2 mJy could hide.
+item_076,V6620 Sgr,line,line,4.495,53.63,5.17,1 2 3,"Clear, fading. A second bump near 4.69, outside the band asked for, in every visit. Heights per visit: 139.17, 69.85, 37.64 mJy."
+item_077,empty place,no line,no line,,,0.06,,A line above about 0.4 mJy would not have been called no line.
+item_078,empty place,no line,no line,,,0.23,,A line above about 1.4 mJy would not have been called no line.
+item_079,ordinary star,cannot tell,cannot tell,,,0.92,,Too uncertain: a line of about 5.5 mJy could hide.
+item_080,V549 Vel,line,line,4.530,3.31,0.26,1 2,"Clear in both visits that looked at this color; visit 3 has no picture at the peak. Heights per visit: 3.79, 2.98 mJy."
+item_081,V6594 Sgr,no line,no line,,,0.09,,A line above about 0.6 mJy would not have been called no line.
+item_082,ordinary star,no line,no line,,,0.20,,A line above about 1.2 mJy would not have been called no line.
+item_083,empty place,no line,no line,,,0.06,,A line above about 0.4 mJy would not have been called no line.
+item_084,V5667 Sgr,line,line,4.485,1.77,0.18,1 2 3,"Clear in every visit that looked. Heights per visit: 1.91, 1.91, 1.61 mJy."
+item_085,empty place,no line,no line,,,0.24,,A line above about 1.4 mJy would not have been called no line.
+item_086,V1659 Sco,cannot tell,cannot tell,,,1.56,,Too uncertain: a line of about 9.4 mJy could hide.
+item_087,empty place,no line,no line,,,0.07,,A line above about 0.4 mJy would not have been called no line.
+item_088,empty place,no line,no line,,,0.28,,A line above about 1.7 mJy would not have been called no line.
+item_089,V0606 Vul,line,line,4.485,1.58,0.11,1 2 3,"Clear, fading. Visit 4 has no usable picture at the peak. Heights per visit: 2.09, 1.56, 1.02 mJy."
+item_090,ordinary star,cannot tell,cannot tell,,,0.49,,Too uncertain: a line of about 2.9 mJy could hide.
+item_091,empty place,no line,no line,,,0.12,,A line above about 0.7 mJy would not have been called no line.
+item_092,empty place,no line,no line,,,0.26,,A line above about 1.5 mJy would not have been called no line.
+item_093,ordinary star,no line,no line,,,0.32,,A line above about 1.9 mJy would not have been called no line.
+item_094,V659 Sct,line,line,4.485,1.13,0.12,1 2 3,"Clear in every visit that looked. Heights per visit: 1.57, 1.13, 0.89 mJy."
+item_095,empty place,no line,no line,,,0.31,,A line above about 1.8 mJy would not have been called no line.
+item_096,V2029 Aql,cannot tell,cannot tell,,,0.48,,Too uncertain: a line of about 2.9 mJy could hide.
+item_097,J1548-5359,line,line,4.530,6.39,0.35,1 2 3,"Clear in every visit that looked. Heights per visit: 5.98, 7.26, 5.99 mJy."
+item_098,V1405 Cen,no line,no line,,,0.20,,A line above about 1.2 mJy would not have been called no line.
+item_099,ordinary star,cannot tell,cannot tell,,,0.70,,"Bump near 4.49 in visits 1 and 3, not in visit 2. Too uncertain: a line of about 4.2 mJy could hide."
+item_100,N Sct 2023,line,line,4.490,3.53,0.28,1 2 3,"Clear in every visit that looked. Heights per visit: 5.06, 3.12, 2.25 mJy."
+item_101,ordinary star,no line,no line,,,0.41,,A line above about 2.4 mJy would not have been called no line.
+item_102,empty place,no line,no line,,,0.42,,A line above about 2.5 mJy would not have been called no line.
+item_103,empty place,no line,no line,,,0.16,,A line above about 1.0 mJy would not have been called no line.
+item_104,ordinary star,cannot tell,cannot tell,,,1.07,,Too uncertain: a line of about 6.4 mJy could hide.
+item_105,ordinary star,cannot tell,cannot tell,,,0.58,,Too uncertain: a line of about 3.5 mJy could hide.
+item_106,empty place,no line,no line,,,0.14,,A line above about 0.9 mJy would not have been called no line.
+item_107,Gaia19buy,no line,no line,,,0.16,,A line above about 0.9 mJy would not have been called no line.
+item_108,ordinary star,no line,no line,,,0.37,,A line above about 2.2 mJy would not have been called no line.
+item_109,V1112 Per,no line,no line,,,0.07,,A line above about 0.4 mJy would not have been called no line.
+item_110,V613 Sct,cannot tell,cannot tell,,,0.91,,Too uncertain: a line of about 5.4 mJy could hide.
+item_111,V6567 Sgr,no line,no line,,,0.23,,A line above about 1.4 mJy would not have been called no line.
+item_112,empty place,no line,no line,,,0.26,,A line above about 1.6 mJy would not have been called no line.
+item_113,empty place,cannot tell,cannot tell,,,37.34,,"Very bright star, most pictures unusable. Too uncertain: a line of about 224.0 mJy could hide."
+item_114,ordinary star,cannot tell,cannot tell,,,1.05,,Too uncertain: a line of about 6.3 mJy could hide.
+item_115,V6566 Sgr,cannot tell,cannot tell,,,0.74,,Too uncertain: a line of about 4.5 mJy could hide.
+item_116,ordinary star,no line,no line,,,0.12,,A line above about 0.7 mJy would not have been called no line.
+item_117,V5853 Sgr,cannot tell,cannot tell,,,0.53,,Too uncertain: a line of about 3.2 mJy could hide.
+item_118,ordinary star,no line,no line,,,0.38,,A line above about 2.3 mJy would not have been called no line.
+item_119,V3666 Oph,no line,no line,,,0.16,,A line above about 0.9 mJy would not have been called no line.
+item_120,V408 Lup,no line,no line,,,0.13,,A line above about 0.8 mJy would not have been called no line.
+item_121,ordinary star,cannot tell,cannot tell,,,0.46,,Too uncertain: a line of about 2.7 mJy could hide.

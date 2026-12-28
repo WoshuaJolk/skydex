@@ -1,0 +1,2 @@
+object,ra_deg,dec_deg,z,z_type,flares,ztf_alert,note
+J065257.8+564141.6,103.2409,56.6949,0.1515,spectroscopic (DESI DR1),2019.6; 2022.5; weak 2025.0,ZTF19abqyosy,infrared echoes after both strong flares

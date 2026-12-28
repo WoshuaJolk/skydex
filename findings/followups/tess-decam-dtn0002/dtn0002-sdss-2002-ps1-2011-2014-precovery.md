@@ -3,7 +3,7 @@ parent: tess-decam-dtn0002
 id: dtn0002-sdss-2002-ps1-2011-2014-precovery
 title: "DTN0002 precovered in SDSS (2002) and Pan-STARRS1 (2011-2014): arc grows from 6 to 23 years"
 kind: follow-up
-author: "Frank Liao (@AMongolNamedFrank), with Claude (Anthropic)"
+author: Frank Liao (@AMongolNamedFrank)
 date: 2026-12-17
 summary: "SDSS frames of 2002-02-08 (g, r, i) and Pan-STARRS1 nightly stacks on 11 nights in 2011-2014 show DTN0002. An orbit fitted to DTN0002's own 18 DECam positions alone predicts all 14 to within 0.7 arcsec. D. Stasiulis found and reported it first."
 reproduce:

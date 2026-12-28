@@ -1,0 +1,3 @@
+405406938 noise shared with neighbour 1..6: [0.28 0.09 0.1  0.09 0.09 0.09] error factor for wide features 1.39
+55093314 noise shared with neighbour 1..6: [0.24 0.04 0.06 0.06 0.05 0.04] error factor for wide features 1.30
+339908175 noise shared with neighbour 1..6: [0.29 0.1  0.1  0.1  0.09 0.09] error factor for wide features 1.41

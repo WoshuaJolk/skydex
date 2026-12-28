@@ -1,0 +1,259 @@
+{
+ "no mark, period of 20 days or more [1e34-1e35]": {
+  "flares": 12,
+  "stars": 7,
+  "star_years": 22843,
+  "rate": 4.94,
+  "low": 1.48,
+  "high": 13.98
+ },
+ "no mark, no known period [1e34-1e35]": {
+  "flares": 1,
+  "stars": 1,
+  "star_years": 50352,
+  "rate": 0.31,
+  "low": 0.03,
+  "high": 1.82
+ },
+ "no mark, not fast [1e34-1e35]": {
+  "flares": 13,
+  "stars": 8,
+  "star_years": 73197,
+  "rate": 2.41,
+  "low": 0.73,
+  "high": 6.89
+ },
+ "companion mark, not fast [1e34-1e35]": {
+  "flares": 29,
+  "stars": 17,
+  "star_years": 18201,
+  "rate": 17.42,
+  "low": 6.56,
+  "high": 43.92
+ },
+ "no mark, fast [1e34-1e35]": {
+  "flares": 50,
+  "stars": 24,
+  "star_years": 10652,
+  "rate": 47.45,
+  "low": 19.22,
+  "high": 111.66
+ },
+ "no mark, any rotation [1e34-1e35]": {
+  "flares": 65,
+  "stars": 33,
+  "star_years": 85291,
+  "rate": 9.25,
+  "low": 3.81,
+  "high": 21.42
+ },
+ "published sample [1e34-1e35]": {
+  "flares": 23,
+  "stars": 19,
+  "star_years": 83550,
+  "rate": 4.4,
+  "low": 1.61,
+  "high": 11.07
+ },
+ "no mark, period of 20 days or more [1e34-1e35] no 1-minute correction": {
+  "flares": 12,
+  "stars": 7,
+  "star_years": 22843,
+  "rate": 3.21,
+  "low": 1.17,
+  "high": 7.11
+ },
+ "no mark, no known period [1e34-1e35] no 1-minute correction": {
+  "flares": 1,
+  "stars": 1,
+  "star_years": 50352,
+  "rate": 0.2,
+  "low": 0.02,
+  "high": 0.97
+ },
+ "no mark, not fast [1e34-1e35] no 1-minute correction": {
+  "flares": 13,
+  "stars": 8,
+  "star_years": 73197,
+  "rate": 1.56,
+  "low": 0.59,
+  "high": 3.46
+ },
+ "companion mark, not fast [1e34-1e35] no 1-minute correction": {
+  "flares": 29,
+  "stars": 17,
+  "star_years": 18201,
+  "rate": 11.32,
+  "low": 5.58,
+  "high": 21.4
+ },
+ "no mark, fast [1e34-1e35] no 1-minute correction": {
+  "flares": 50,
+  "stars": 24,
+  "star_years": 10652,
+  "rate": 30.84,
+  "low": 16.93,
+  "high": 52.41
+ },
+ "no mark, any rotation [1e34-1e35] no 1-minute correction": {
+  "flares": 65,
+  "stars": 33,
+  "star_years": 85291,
+  "rate": 6.01,
+  "low": 3.47,
+  "high": 9.87
+ },
+ "published sample [1e34-1e35] no 1-minute correction": {
+  "flares": 23,
+  "stars": 19,
+  "star_years": 83550,
+  "rate": 2.86,
+  "low": 1.38,
+  "high": 5.27
+ },
+ "no mark, period of 20 days or more [3e34-1e35]": {
+  "flares": 7,
+  "stars": 4,
+  "star_years": 22843,
+  "rate": 1.23,
+  "low": 0.29,
+  "high": 4.33
+ },
+ "no mark, no known period [3e34-1e35]": {
+  "flares": 1,
+  "stars": 1,
+  "star_years": 50352,
+  "rate": 0.12,
+  "low": 0.01,
+  "high": 0.69
+ },
+ "no mark, not fast [3e34-1e35]": {
+  "flares": 8,
+  "stars": 5,
+  "star_years": 73197,
+  "rate": 0.57,
+  "low": 0.15,
+  "high": 1.89
+ },
+ "companion mark, not fast [3e34-1e35]": {
+  "flares": 21,
+  "stars": 13,
+  "star_years": 18201,
+  "rate": 5.54,
+  "low": 2.2,
+  "high": 13.51
+ },
+ "no mark, fast [3e34-1e35]": {
+  "flares": 39,
+  "stars": 21,
+  "star_years": 10652,
+  "rate": 20.44,
+  "low": 8.34,
+  "high": 47.8
+ },
+ "no mark, any rotation [3e34-1e35]": {
+  "flares": 49,
+  "stars": 27,
+  "star_years": 85291,
+  "rate": 3.03,
+  "low": 1.3,
+  "high": 6.83
+ },
+ "published sample [3e34-1e35]": {
+  "flares": 12,
+  "stars": 11,
+  "star_years": 83550,
+  "rate": 0.75,
+  "low": 0.29,
+  "high": 1.84
+ },
+ "no mark, period of 20 days or more [3e34-1e35] no 1-minute correction": {
+  "flares": 7,
+  "stars": 4,
+  "star_years": 22843,
+  "rate": 0.8,
+  "low": 0.22,
+  "high": 2.33
+ },
+ "no mark, no known period [3e34-1e35] no 1-minute correction": {
+  "flares": 1,
+  "stars": 1,
+  "star_years": 50352,
+  "rate": 0.08,
+  "low": 0.01,
+  "high": 0.36
+ },
+ "no mark, not fast [3e34-1e35] no 1-minute correction": {
+  "flares": 8,
+  "stars": 5,
+  "star_years": 73197,
+  "rate": 0.37,
+  "low": 0.12,
+  "high": 0.97
+ },
+ "companion mark, not fast [3e34-1e35] no 1-minute correction": {
+  "flares": 21,
+  "stars": 13,
+  "star_years": 18201,
+  "rate": 3.6,
+  "low": 1.91,
+  "high": 6.3
+ },
+ "no mark, fast [3e34-1e35] no 1-minute correction": {
+  "flares": 39,
+  "stars": 21,
+  "star_years": 10652,
+  "rate": 13.29,
+  "low": 7.61,
+  "high": 22.44
+ },
+ "no mark, any rotation [3e34-1e35] no 1-minute correction": {
+  "flares": 49,
+  "stars": 27,
+  "star_years": 85291,
+  "rate": 1.97,
+  "low": 1.21,
+  "high": 3.11
+ },
+ "published sample [3e34-1e35] no 1-minute correction": {
+  "flares": 12,
+  "stars": 11,
+  "star_years": 83550,
+  "rate": 0.48,
+  "low": 0.25,
+  "high": 0.87
+ },
+ "companions, each": {
+  "rate": 51.1,
+  "low": 27.0,
+  "high": 88.7
+ },
+ "companions, no_mark": {
+  "rate": 8.4,
+  "low": 3.9,
+  "high": 17.2
+ },
+ "companions, mark": {
+  "rate": 20.9,
+  "low": 9.6,
+  "high": 42.8
+ },
+ "seen and expected, no mark, period of 20 days or more": {
+  "seen": 12,
+  "expected": 21
+ },
+ "seen and expected, no mark, no known period": {
+  "seen": 1,
+  "expected": 28
+ },
+ "flaring stars, no mark, period of 20 days or more": {
+  "on": 7,
+  "beside": 4,
+  "star_years": 23313.5
+ },
+ "flaring stars, no mark, no known period": {
+  "on": 1,
+  "beside": 6,
+  "star_years": 51326.2
+ }
+}

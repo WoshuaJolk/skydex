@@ -1,0 +1,361 @@
+field,kind,strength,beside_over_middle,share_in_4_degrees,called
+Specter,thin25,14.5,0.006,0.25,thin
+Specter,thin25,12.0,-0.011,0.34,thin
+Specter,thin25,14.4,-0.019,0.42,thin
+Specter,thin25,15.3,0.006,0.33,thin
+Specter,thin25,15.8,-0.009,0.29,thin
+Specter,thin25,15.1,-0.021,0.44,thin
+Specter,thin25,16.1,-0.016,0.32,thin
+Specter,thin25,16.1,-0.027,0.50,thin
+Specter,thin25,12.1,0.011,0.31,thin
+Specter,thin25,14.8,-0.004,0.31,thin
+Specter,thin25,10.9,-0.009,0.48,thin
+Specter,thin25,9.8,0.003,0.42,thin
+Specter,thin25,15.1,-0.037,0.33,thin
+Specter,thin25,15.9,-0.008,0.33,thin
+Specter,thin25,9.5,-0.009,0.46,thin
+Specter,thin60,19.0,-0.052,0.38,thin
+Specter,thin60,10.6,-0.001,0.41,thin
+Specter,thin60,15.9,0.014,0.42,thin
+Specter,thin60,12.7,-0.006,0.33,thin
+Specter,thin60,19.6,0.016,0.29,thin
+Specter,thin60,9.2,,,cannot be judged
+Specter,thin60,19.0,-0.008,0.48,thin
+Specter,thin60,16.5,0.017,0.35,thin
+Specter,thin60,15.0,-0.018,0.32,thin
+Specter,thin60,10.3,0.064,0.37,thin
+Specter,thin60,14.4,0.015,0.30,thin
+Specter,thin60,12.8,-0.005,0.32,thin
+Specter,thin60,13.4,-0.010,0.35,thin
+Specter,thin60,16.2,0.001,0.36,thin
+Specter,thin60,18.3,-0.073,0.36,thin
+Specter,mid15,12.1,0.033,0.45,thin
+Specter,mid15,9.0,,,cannot be judged
+Specter,mid15,9.5,0.146,0.34,middle
+Specter,mid15,17.3,0.133,0.24,middle
+Specter,mid15,10.4,,,cannot be judged
+Specter,mid15,10.9,0.116,0.31,middle
+Specter,mid15,12.4,0.111,0.28,middle
+Specter,mid15,18.2,0.132,0.25,middle
+Specter,mid15,17.0,,,cannot be judged
+Specter,mid15,19.3,,,cannot be judged
+Specter,mid15,15.2,0.122,0.31,middle
+Specter,mid15,11.6,0.151,0.44,wide
+Specter,mid15,12.7,,,cannot be judged
+Specter,mid15,11.6,0.114,0.22,middle
+Specter,mid15,13.1,0.111,0.43,middle
+Specter,cloud25,12.1,0.384,0.22,wide
+Specter,cloud25,10.4,0.270,0.54,wide
+Specter,cloud25,11.8,0.237,0.53,wide
+Specter,cloud25,13.3,0.155,0.65,wide
+Specter,cloud25,18.1,0.311,0.29,wide
+Specter,cloud25,11.3,0.366,0.30,wide
+Specter,cloud25,13.8,0.370,0.24,wide
+Specter,cloud25,11.9,0.166,0.44,wide
+Specter,cloud25,13.7,0.375,0.34,wide
+Specter,cloud25,13.8,0.463,0.24,wide
+Specter,cloud25,11.8,0.434,0.28,wide
+Specter,cloud25,10.9,0.386,0.44,wide
+Specter,cloud25,11.5,0.217,0.48,wide
+Specter,cloud25,15.0,0.475,0.36,wide
+Specter,cloud25,17.0,0.395,0.24,wide
+Specter,cloud40,9.2,0.481,0.26,wide
+Specter,cloud40,9.6,0.434,0.75,wide
+Specter,clump12,12.7,0.041,0.76,short
+Specter,clump12,17.3,0.049,0.90,short
+Specter,clump12,11.9,-0.024,0.92,short
+Specter,clump12,18.3,0.017,0.85,short
+Specter,clump12,14.0,0.068,0.89,short
+Specter,clump12,10.9,-0.038,0.95,short
+Specter,clump12,9.6,0.052,0.79,short
+Specter,clump20,12.9,0.176,0.72,wide
+Specter,clump20,12.8,0.289,0.58,wide
+Specter,clump20,18.8,0.166,0.74,wide
+Specter,clump20,19.4,0.186,0.60,wide
+Specter,clump20,14.5,0.211,0.72,wide
+Specter,clump20,17.2,0.214,0.88,wide
+Specter,clump20,16.6,0.234,0.68,wide
+Specter,clump20,16.6,0.132,0.66,middle
+Specter,clump20,14.1,0.257,0.75,wide
+Specter,clump20,9.8,0.215,0.73,wide
+Specter,clump20,9.3,0.046,0.64,thin
+Specter,clump20,12.5,0.207,0.64,wide
+Specter,clump20,9.0,0.218,0.66,wide
+Specter,clump20,13.1,0.064,0.68,thin
+Specter,clump20,11.5,0.255,0.71,wide
+Kshir,thin25,13.8,-0.021,0.30,thin
+Kshir,thin25,11.1,-0.068,0.41,thin
+Kshir,thin25,13.4,0.000,0.28,thin
+Kshir,thin25,14.1,,,cannot be judged
+Kshir,thin25,9.2,0.008,0.35,thin
+Kshir,thin25,17.3,0.001,0.34,thin
+Kshir,thin25,17.9,0.034,0.37,thin
+Kshir,thin25,15.6,-0.056,0.36,thin
+Kshir,thin25,13.2,,,cannot be judged
+Kshir,thin25,9.5,-0.248,0.59,thin
+Kshir,thin25,13.6,-0.039,0.55,thin
+Kshir,thin25,11.1,,,cannot be judged
+Kshir,thin25,15.3,,,cannot be judged
+Kshir,thin25,14.0,,,cannot be judged
+Kshir,thin25,10.2,-0.027,0.39,thin
+Kshir,thin60,11.3,-0.015,0.32,thin
+Kshir,thin60,9.6,-0.080,0.59,thin
+Kshir,thin60,11.8,-0.322,0.34,thin
+Kshir,thin60,13.9,,,cannot be judged
+Kshir,thin60,16.9,-0.005,0.32,thin
+Kshir,thin60,13.6,,,cannot be judged
+Kshir,thin60,10.9,0.031,0.39,thin
+Kshir,thin60,11.2,0.095,0.52,middle
+Kshir,thin60,9.2,0.009,0.32,thin
+Kshir,thin60,19.5,-0.003,0.32,thin
+Kshir,thin60,13.7,-0.063,0.49,thin
+Kshir,thin60,13.9,,,cannot be judged
+Kshir,thin60,15.6,-0.079,0.32,thin
+Kshir,thin60,10.3,-0.082,0.30,thin
+Kshir,thin60,12.6,,,cannot be judged
+Kshir,mid15,15.3,0.050,0.23,thin
+Kshir,mid15,16.5,0.089,0.25,middle
+Kshir,mid15,10.7,0.048,0.30,thin
+Kshir,mid15,13.9,,,cannot be judged
+Kshir,mid15,13.5,,,cannot be judged
+Kshir,mid15,19.0,0.057,0.21,thin
+Kshir,mid15,16.5,,,cannot be judged
+Kshir,mid15,10.9,-0.022,0.35,thin
+Kshir,mid15,14.0,0.119,0.27,middle
+Kshir,mid15,19.4,0.132,0.28,middle
+Kshir,mid15,10.6,,,cannot be judged
+Kshir,mid15,14.8,0.099,0.56,middle
+Kshir,mid15,14.2,0.054,0.24,thin
+Kshir,mid15,16.4,,,cannot be judged
+Kshir,mid15,12.2,,,cannot be judged
+Kshir,cloud25,15.7,0.308,0.44,wide
+Kshir,cloud25,11.2,,,cannot be judged
+Kshir,cloud25,14.4,,,cannot be judged
+Kshir,cloud25,11.0,0.335,0.41,wide
+Kshir,cloud25,14.4,0.343,0.25,wide
+Kshir,cloud25,9.1,,,cannot be judged
+Kshir,cloud25,11.2,,,cannot be judged
+Kshir,cloud25,10.2,0.260,0.31,wide
+Kshir,cloud25,13.2,0.295,0.26,wide
+Kshir,cloud25,9.2,,,cannot be judged
+Kshir,cloud25,18.0,0.323,0.25,wide
+Kshir,cloud25,14.5,0.314,0.20,wide
+Kshir,cloud25,13.9,0.222,0.46,wide
+Kshir,cloud25,15.6,0.335,0.45,wide
+Kshir,cloud25,12.7,0.319,0.45,wide
+Kshir,cloud40,12.7,-0.011,0.88,short
+Kshir,cloud40,12.5,,,cannot be judged
+Kshir,cloud40,13.6,,,cannot be judged
+Kshir,cloud40,9.8,,,cannot be judged
+Kshir,cloud40,13.3,,,cannot be judged
+Kshir,cloud40,11.3,,,cannot be judged
+Kshir,cloud40,9.2,0.403,0.67,wide
+Kshir,cloud40,9.3,,,cannot be judged
+Kshir,clump12,14.5,-0.066,0.83,short
+Kshir,clump12,9.1,-0.090,0.79,short
+Kshir,clump12,10.3,-0.078,0.65,thin
+Kshir,clump12,9.9,0.069,0.71,short
+Kshir,clump12,10.9,-0.209,0.76,short
+Kshir,clump12,16.1,-0.024,0.84,short
+Kshir,clump12,9.3,-0.068,0.70,short
+Kshir,clump12,12.5,-0.105,0.82,short
+Kshir,clump12,13.4,0.015,0.76,short
+Kshir,clump12,14.8,0.022,1.02,short
+Kshir,clump12,14.6,-0.114,0.71,short
+Kshir,clump20,13.2,0.174,0.65,wide
+Kshir,clump20,16.4,0.213,0.60,wide
+Kshir,clump20,16.3,0.112,0.61,middle
+Kshir,clump20,9.9,0.136,0.58,middle
+Kshir,clump20,14.4,0.232,0.78,wide
+Kshir,clump20,18.8,0.220,0.65,wide
+Kshir,clump20,14.6,,,cannot be judged
+Kshir,clump20,13.7,,,cannot be judged
+Kshir,clump20,9.3,-0.025,0.63,thin
+Kshir,clump20,9.7,0.081,0.66,middle
+Kshir,clump20,10.9,0.247,0.75,wide
+Kshir,clump20,9.2,0.207,0.68,wide
+Kshir,clump20,17.2,0.154,0.61,wide
+Kshir,clump20,16.6,0.290,0.73,wide
+Kshir,clump20,10.1,0.092,0.54,middle
+Achelous,thin25,11.9,0.007,0.29,thin
+Achelous,thin25,10.5,-0.063,0.35,thin
+Achelous,thin25,14.7,,,cannot be judged
+Achelous,thin25,9.6,0.075,0.29,thin
+Achelous,thin25,13.1,-0.021,0.29,thin
+Achelous,thin25,9.2,-0.036,0.47,thin
+Achelous,thin25,10.6,-0.014,0.42,thin
+Achelous,thin25,13.3,-0.010,0.33,thin
+Achelous,thin25,10.6,-0.016,0.31,thin
+Achelous,thin25,15.4,-0.023,0.40,thin
+Achelous,thin25,12.8,-0.012,0.35,thin
+Achelous,thin25,15.4,-0.015,0.32,thin
+Achelous,thin25,12.8,-0.088,0.54,thin
+Achelous,thin25,12.4,,,cannot be judged
+Achelous,thin25,14.6,-0.036,0.31,thin
+Achelous,thin60,12.8,-0.035,0.34,thin
+Achelous,thin60,12.6,0.008,0.42,thin
+Achelous,thin60,9.1,-0.117,0.39,thin
+Achelous,thin60,18.9,-0.020,0.33,thin
+Achelous,thin60,9.8,,,cannot be judged
+Achelous,thin60,17.4,-0.017,0.34,thin
+Achelous,thin60,9.3,0.015,0.48,thin
+Achelous,thin60,12.7,,,cannot be judged
+Achelous,thin60,9.3,-0.104,0.35,thin
+Achelous,thin60,9.4,0.001,0.34,thin
+Achelous,thin60,11.8,-0.050,0.48,thin
+Achelous,thin60,15.9,-0.042,0.33,thin
+Achelous,thin60,10.9,-0.032,0.41,thin
+Achelous,thin60,10.1,0.042,0.33,thin
+Achelous,thin60,13.3,-0.019,0.36,thin
+Achelous,mid15,14.8,0.081,0.38,middle
+Achelous,mid15,12.4,0.009,0.50,thin
+Achelous,mid15,13.0,0.136,0.29,middle
+Achelous,mid15,16.9,,,cannot be judged
+Achelous,mid15,10.2,-0.007,0.47,thin
+Achelous,mid15,12.3,0.152,0.28,wide
+Achelous,mid15,10.9,0.055,0.36,thin
+Achelous,mid15,13.8,0.055,0.33,thin
+Achelous,mid15,14.6,0.100,0.42,middle
+Achelous,mid15,16.7,0.165,0.27,wide
+Achelous,mid15,13.7,,,cannot be judged
+Achelous,mid15,15.7,0.168,0.28,wide
+Achelous,mid15,15.6,0.177,0.30,wide
+Achelous,mid15,16.8,0.051,0.35,thin
+Achelous,mid15,9.9,-0.073,0.54,thin
+Achelous,cloud25,11.1,,,cannot be judged
+Achelous,cloud25,10.8,,,cannot be judged
+Achelous,cloud25,12.9,,,cannot be judged
+Achelous,cloud25,10.6,0.460,0.28,wide
+Achelous,cloud25,11.9,0.286,0.56,wide
+Achelous,cloud25,14.6,0.266,0.42,wide
+Achelous,cloud25,12.7,0.347,0.24,wide
+Achelous,cloud25,15.7,0.310,0.31,wide
+Achelous,cloud25,13.5,,,cannot be judged
+Achelous,cloud25,18.2,,,cannot be judged
+Achelous,cloud25,12.0,0.461,0.28,wide
+Achelous,cloud25,14.1,0.419,0.23,wide
+Achelous,cloud25,17.6,0.359,0.24,wide
+Achelous,cloud25,14.1,0.278,0.30,wide
+Achelous,cloud25,10.4,,,cannot be judged
+Achelous,cloud40,9.1,0.447,0.32,wide
+Achelous,cloud40,9.7,0.612,0.28,wide
+Achelous,clump12,9.5,0.158,0.59,wide
+Achelous,clump12,11.9,-0.045,0.83,short
+Achelous,clump12,12.7,-0.046,0.75,short
+Achelous,clump12,18.7,0.026,0.92,short
+Achelous,clump12,14.6,-0.019,1.00,short
+Achelous,clump12,12.3,0.145,0.59,middle
+Achelous,clump12,9.5,0.055,0.36,thin
+Achelous,clump12,10.2,-0.018,0.69,thin
+Achelous,clump12,14.1,0.044,0.58,thin
+Achelous,clump12,15.0,-0.081,0.87,short
+Achelous,clump12,13.0,0.004,0.87,short
+Achelous,clump12,11.0,-0.167,0.62,thin
+Achelous,clump20,12.5,0.248,0.68,wide
+Achelous,clump20,15.1,0.177,0.73,wide
+Achelous,clump20,14.4,0.207,0.66,wide
+Achelous,clump20,9.5,0.163,0.65,wide
+Achelous,clump20,12.4,0.168,0.77,wide
+Achelous,clump20,9.0,0.098,0.46,middle
+Achelous,clump20,12.4,0.218,0.63,wide
+Achelous,clump20,14.0,0.142,0.67,middle
+Achelous,clump20,9.0,0.132,0.70,middle
+Achelous,clump20,9.8,0.127,0.54,middle
+Achelous,clump20,10.0,0.433,0.71,wide
+Achelous,clump20,12.8,0.259,0.49,wide
+Achelous,clump20,9.8,0.210,0.59,wide
+Achelous,clump20,19.1,0.257,0.73,wide
+Achelous,clump20,10.8,0.252,0.63,wide
+Orphan-Chenab,thin25,19.6,0.026,0.31,thin
+Orphan-Chenab,thin25,14.9,-0.007,0.35,thin
+Orphan-Chenab,thin25,11.6,-0.015,0.38,thin
+Orphan-Chenab,thin25,9.6,-0.037,0.36,thin
+Orphan-Chenab,thin25,17.0,-0.018,0.49,thin
+Orphan-Chenab,thin25,14.4,-0.022,0.33,thin
+Orphan-Chenab,thin25,14.9,0.004,0.44,thin
+Orphan-Chenab,thin25,14.4,0.009,0.33,thin
+Orphan-Chenab,thin25,18.4,-0.010,0.27,thin
+Orphan-Chenab,thin25,14.8,-0.023,0.38,thin
+Orphan-Chenab,thin25,9.7,0.018,0.35,thin
+Orphan-Chenab,thin25,12.9,0.000,0.39,thin
+Orphan-Chenab,thin25,12.0,-0.002,0.30,thin
+Orphan-Chenab,thin25,12.8,0.000,0.54,thin
+Orphan-Chenab,thin25,15.5,-0.038,0.42,thin
+Orphan-Chenab,thin60,12.7,-0.006,0.38,thin
+Orphan-Chenab,thin60,16.8,,,cannot be judged
+Orphan-Chenab,thin60,14.1,-0.014,0.44,thin
+Orphan-Chenab,thin60,9.0,0.022,0.37,thin
+Orphan-Chenab,thin60,15.0,-0.011,0.56,thin
+Orphan-Chenab,thin60,15.4,-0.019,0.53,thin
+Orphan-Chenab,thin60,14.1,0.058,0.40,thin
+Orphan-Chenab,thin60,12.8,-0.160,0.50,thin
+Orphan-Chenab,thin60,16.8,0.004,0.36,thin
+Orphan-Chenab,thin60,13.1,-0.059,0.36,thin
+Orphan-Chenab,thin60,11.5,-0.037,0.41,thin
+Orphan-Chenab,thin60,11.9,0.007,0.35,thin
+Orphan-Chenab,thin60,12.5,-0.024,0.31,thin
+Orphan-Chenab,thin60,11.1,0.016,0.31,thin
+Orphan-Chenab,thin60,11.9,-0.016,0.36,thin
+Orphan-Chenab,mid15,19.9,0.129,0.33,middle
+Orphan-Chenab,mid15,12.2,0.126,0.34,middle
+Orphan-Chenab,mid15,16.9,,,cannot be judged
+Orphan-Chenab,mid15,11.6,0.177,0.37,wide
+Orphan-Chenab,mid15,19.8,0.098,0.25,middle
+Orphan-Chenab,mid15,14.0,-0.054,0.72,short
+Orphan-Chenab,mid15,13.0,0.028,0.30,thin
+Orphan-Chenab,mid15,18.5,,,cannot be judged
+Orphan-Chenab,mid15,19.0,0.113,0.27,middle
+Orphan-Chenab,mid15,17.5,0.205,0.31,wide
+Orphan-Chenab,mid15,13.9,0.118,0.29,middle
+Orphan-Chenab,mid15,15.6,0.077,0.32,thin
+Orphan-Chenab,mid15,17.4,0.160,0.31,wide
+Orphan-Chenab,mid15,11.5,0.111,0.34,middle
+Orphan-Chenab,mid15,12.2,0.094,0.34,middle
+Orphan-Chenab,cloud25,14.0,0.381,0.30,wide
+Orphan-Chenab,cloud25,15.7,0.176,0.78,wide
+Orphan-Chenab,cloud25,9.9,,,cannot be judged
+Orphan-Chenab,cloud25,10.5,0.402,0.22,wide
+Orphan-Chenab,cloud25,10.7,0.247,0.37,wide
+Orphan-Chenab,cloud25,12.2,0.274,0.30,wide
+Orphan-Chenab,cloud25,9.8,0.335,0.32,wide
+Orphan-Chenab,cloud25,9.4,0.329,0.28,wide
+Orphan-Chenab,cloud25,15.4,0.015,0.87,short
+Orphan-Chenab,cloud25,13.4,0.340,0.26,wide
+Orphan-Chenab,cloud25,10.2,0.285,0.48,wide
+Orphan-Chenab,cloud25,10.1,0.349,0.38,wide
+Orphan-Chenab,cloud25,10.7,0.367,0.24,wide
+Orphan-Chenab,cloud25,11.4,0.401,0.28,wide
+Orphan-Chenab,cloud25,14.4,0.340,0.26,wide
+Orphan-Chenab,cloud40,13.0,0.053,0.82,short
+Orphan-Chenab,cloud40,9.2,0.194,0.81,wide
+Orphan-Chenab,cloud40,18.2,-0.017,0.83,short
+Orphan-Chenab,clump12,17.2,0.015,0.73,short
+Orphan-Chenab,clump12,14.0,0.020,0.88,short
+Orphan-Chenab,clump12,17.9,0.034,0.88,short
+Orphan-Chenab,clump12,15.6,-0.277,0.76,short
+Orphan-Chenab,clump12,17.5,0.048,0.95,short
+Orphan-Chenab,clump12,13.0,0.007,0.90,short
+Orphan-Chenab,clump12,13.6,0.002,0.82,short
+Orphan-Chenab,clump12,17.4,0.001,0.83,short
+Orphan-Chenab,clump12,19.9,-0.018,0.87,short
+Orphan-Chenab,clump12,13.1,-0.035,0.73,short
+Orphan-Chenab,clump12,16.2,-0.012,0.94,short
+Orphan-Chenab,clump12,12.6,0.048,0.80,short
+Orphan-Chenab,clump12,13.1,-0.092,0.76,short
+Orphan-Chenab,clump12,16.0,0.018,0.87,short
+Orphan-Chenab,clump12,16.3,-0.077,0.83,short
+Orphan-Chenab,clump20,9.5,0.324,0.59,wide
+Orphan-Chenab,clump20,13.6,0.195,0.72,wide
+Orphan-Chenab,clump20,10.7,0.127,0.60,middle
+Orphan-Chenab,clump20,12.2,0.324,0.57,wide
+Orphan-Chenab,clump20,15.0,0.289,0.63,wide
+Orphan-Chenab,clump20,14.9,0.084,0.72,middle
+Orphan-Chenab,clump20,17.2,0.209,0.75,wide
+Orphan-Chenab,clump20,18.6,0.191,0.67,wide
+Orphan-Chenab,clump20,9.2,0.160,0.53,wide
+Orphan-Chenab,clump20,10.2,0.095,0.66,middle
+Orphan-Chenab,clump20,13.5,0.229,0.62,wide
+Orphan-Chenab,clump20,14.3,0.195,0.73,wide
+Orphan-Chenab,clump20,10.6,0.163,0.60,wide
+Orphan-Chenab,clump20,10.8,0.123,0.72,middle
+Orphan-Chenab,clump20,9.4,0.029,0.55,thin

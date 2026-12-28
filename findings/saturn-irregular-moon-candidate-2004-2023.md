@@ -2,16 +2,16 @@
 id: saturn-irregular-moon-candidate-2004-2023
 name: Candidate irregular moon of Saturn (S8632a)
 short_description: A faint possible moon of Saturn, traced backwards round the planet from 2004 to 2023
-claim: Five unlinked Subaru tracklets from 2004 to 2007 fit one retrograde Saturn-centred orbit (a about 17.4 million
-  km, e 0.13, i 151 degrees). An orbit from those data alone led to a source in CFHT images on four nights in 2023,
-  about 1 arcsec from the predicted place once the Subaru images were remeasured against Gaia DR3.
-claim_type: link of existing observations with new archival positions
+claim: Five unlinked Subaru tracklets from 2004 to 2007 fit one retrograde Saturn-centred orbit, a link first reported by
+  James Mifflin on 6th December 2026. This entry found the same link separately and adds a source in CFHT images on four
+  nights in 2023, about 1 arcsec from the place predicted by the 2004-07 Subaru images once remeasured against Gaia DR3.
+claim_type: confirmation
 status: candidate
 kind: Irregular satellite candidate of Saturn
 uat: [Saturnian satellites, Irregular satellites, Astrometry]
 moving: true
-discoverer: Paul Friend (@paulamihc)
-discovered_date: '2026-12-25'
+discoverer: James Mifflin (@JM12344321), who linked it first; found separately and followed to 2023 by Paul Friend (@paulamihc)
+discovered_date: '2026-12-06'
 viewer: data-plot
 images:
   cutouts:
@@ -84,29 +84,32 @@ reproduce:
 credit: {observed_by: 'Original Subaru Suprime-Cam observers (station 568); CFHT MegaCam programmes 23BP34 (CLASSY,
     PI W. Fraser) and 23BT05 (PI E. Ashton) in 2023; Saturn moon programmes in 2019-20 including PIs E. Ashton,
     J.-M. Petit and M. Alexandersen', measured_by: Original MPC contributors for the 2004-07 positions; the 2023
-    positions were measured for this entry, found_by: 'Paul Friend, with analysis assistance from Claude (Anthropic)'}
+    positions were measured for this entry, found_by: 'James Mifflin, who reported the five-tracklet
+    link and orbit on the Minor Planet Mailing List on 6th December 2026 (message 42410). Paul Friend, with analysis
+    assistance from Claude (Anthropic), found the same link separately on 25th December and added the 2007, 2019-20 and
+    2023 sightings from archive images'}
 data: {survey: MPC Isolated Tracklet File; Subaru Suprime-Cam; CFHT MegaCam, release: ITF downloaded 26th December
     2026; public images from CADC, usage_rules: 'Public archive data. Credit the original observers, the Subaru
     Telescope, CFHT and the Canadian Astronomy Data Centre.'}
 known_check:
-  date: '2026-12-26'
+  date: '2026-12-27'
   sources: ['MPC natural satellite ephemerides, 268 moons (25th December 2026)', 'MPC Isolated Tracklet File, all
       five tracklets still present (26th December 2026)', 'Skydex repository, by tracklet name, position and orbit
-      (26th December 2026)']
-  result: No match. The nearest of 268 listed moons, including 70 with short arcs, was 689 arcsec away in 2023.
-    No tracklet is named on Skydex. S-D9FEAB, the nearest Skydex candidate in type, has a different orbit (e 0.35,
-    i 160 degrees) and shares no tracklet.
+      (26th December 2026)', 'Minor Planet Mailing List archive, by tracklet name (27th December 2026)']
+  result: 'Already reported. James Mifflin posted the same five tracklets and nearly the same orbit on the Minor Planet
+    Mailing List on 6th December 2026, https://groups.io/g/mpml/message/42410. The first version of this entry missed it
+    because that list was not checked. No match among 268 listed moons; the nearest was 689 arcsec away in 2023.'
 reported_to: Minor Planet Center identifications form, 25th December 2026 14:42 UTC; receipt acknowledged, no reference
   number, no decision yet. Only the five tracklets were sent, not the CFHT positions.
 ---
 
 ## Plain-language summary
 
-Saturn has hundreds of small outer moons, many circling it backwards. This looks like another: a dot about 3 km across that turns up where one orbit says it should in pictures taken almost 19 years apart.
+Saturn has hundreds of small outer moons, many circling it backwards. This looks like another: a dot about 3 km across that turns up where one orbit says it should in pictures taken almost 19 years apart. James Mifflin was the first to report it.
 
 ## Introduction
 
-The Minor Planet Center's Isolated Tracklet File holds short runs of sightings that nobody has matched to an object. I looked for tracks near Saturn that belong to one moon.
+The Minor Planet Center's Isolated Tracklet File holds short runs of sightings that nobody has matched to an object. I looked for tracks near Saturn that belong to one moon. James Mifflin had already done this and [reported the same link](https://groups.io/g/mpml/message/42410) on the Minor Planet Mailing List on 6th December 2026, 19 days before I found it. I didn't know about that report when I posted this entry. Thank you to K Ly for pointing it out.
 
 ## Methods
 
@@ -124,5 +127,7 @@ The five tracklets cover eight nights from December 2004 to March 2007. In CFHT 
 | 197 CFHT exposures from 2019-20, not used in the fit | signal-to-noise 8.9, 0.8 arcsec from the fitted orbit |
 
 ## Discussion
+
+Correction, 27th December 2026: credit for the link belongs to James Mifflin. Mifflin's post uses the same 18 positions and gives a 17.24 million km, e 0.152 and i 151.7 degrees. It also predicted where the moon should be on 16th August 2020 and 15th August 2023, and suggested checking CFHT images from those dates, though Mifflin hadn't looked at them. The CFHT source reported here for 15th August 2023 is 6.5 arcsec from that prediction, against a quoted 1-sigma error of about 2.6. This is close to the 6.2 arcsec miss I got from the same published positions. What this entry adds is the CFHT sightings in 2023 and 2019-20, the February 2007 Subaru sightings and the Gaia DR3 remeasurement.
 
 Correction, 26th December 2026: this entry first gave the expected 2023 scatter as 2.4 arcsec. That came from only 12 random draws; 1,200 draws give 3.2. I also remeasured 16 Subaru exposures against Gaia DR3. The published 2006 and 2007 positions were off by 0.5 to 0.8 arcsec, which explains most of the 2023 miss. The January 2007 tracklet couldn't be remeasured because its images aren't in the archive, but its published positions fit. Including five fainter single-exposure detections from February and March 2007 would raise the miss to 1.6 arcsec. The CFHT images come from teams that search for Saturn's moons, so they may already know this object without having announced it. Independent measurements of the 2019-20 and 2023 exposures would settle whether the link is right.

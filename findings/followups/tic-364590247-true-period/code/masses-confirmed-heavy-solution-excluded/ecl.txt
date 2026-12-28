@@ -1,0 +1,15 @@
+{'E0': 16, 'E1': 16, 'E12': 32, 'E13': 32, 'E17': 32, 'E18': 32, 'E19': 32, 'E2': 16, 'E5': 32, 'E6': 32, 'E7': 32}
+sky speed at the eclipse, km/s [126.1 129.6 132.7]
+scatter 0.00047
+R2/R1 0.955 light2 0.477 front 1: chi2 1274 of 906 | sum of radii 2.519, closest 1.059 Rsun, ratio b/sum 0.421, middle -0.5 s
+R2/R1 0.955 light2 0.477 front 2: chi2 1349 of 906 | sum of radii 2.520, closest 1.058 Rsun, ratio b/sum 0.420, middle -0.9 s
+R2/R1 1.000 light2 0.477 front 1: chi2 1261 of 906 | sum of radii 2.504, closest 1.003 Rsun, ratio b/sum 0.401, middle -0.8 s
+R2/R1 1.000 light2 0.477 front 2: chi2 1437 of 906 | sum of radii 2.537, closest 1.114 Rsun, ratio b/sum 0.439, middle -0.9 s
+R2/R1 0.900 light2 0.477 front 1: chi2 1587 of 906 | sum of radii 2.539, closest 1.130 Rsun, ratio b/sum 0.445, middle -0.4 s
+R2/R1 0.900 light2 0.477 front 2: chi2 1454 of 906 | sum of radii 2.502, closest 0.986 Rsun, ratio b/sum 0.394, middle -1.0 s
+R2/R1 1.000 light2 0.500 front 1: chi2 1288 of 906 | sum of radii 2.520, closest 1.060 Rsun, ratio b/sum 0.421, middle -0.5 s
+R2/R1 1.000 light2 0.500 front 2: chi2 1288 of 906 | sum of radii 2.520, closest 1.060 Rsun, ratio b/sum 0.421, middle -0.5 s
+R2/R1 0.900 light2 0.440 front 1: chi2 1270 of 906 | sum of radii 2.509, closest 1.033 Rsun, ratio b/sum 0.412, middle -1.2 s
+R2/R1 0.900 light2 0.440 front 2: chi2 1359 of 906 | sum of radii 2.524, closest 1.068 Rsun, ratio b/sum 0.423, middle -0.9 s
+R2/R1 0.850 light2 0.420 front 1: chi2 1354 of 906 | sum of radii 2.509, closest 1.044 Rsun, ratio b/sum 0.416, middle -0.9 s
+R2/R1 0.850 light2 0.420 front 2: chi2 1330 of 906 | sum of radii 2.515, closest 1.038 Rsun, ratio b/sum 0.413, middle -1.0 s

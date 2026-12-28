@@ -1,0 +1,19 @@
+number,star,camera,what_it_was,faulty_column,measurer_A_fits,measurer_B_fits,both_columns_judged_rightly,fault_named,size_named,size_differs_from_1000_times_the_real_motion_percent
+1,WASP-108,CORALIE14,thousandths,B,yes,no,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +25.6, dec -22.6 arcsec per year",0.6
+2,HD 17289,CORALIE07,arcseconds,none,yes,yes,yes,,,
+3,HD 65243,CORALIE98,clock,A,yes,yes,no,"wrong time (small fault, inside my mark)",10.0 minutes later than the date given,
+4,HD 167665,CORALIE14,arcseconds,none,yes,yes,yes,,,
+5,HD 89707,CORALIE07,arcseconds,none,yes,yes,yes,,,
+6,HD 25874,CORALIE14,scale,A,yes,yes,no,"wrong fixed place (small fault, inside my mark)","RA*cos(dec) -36, dec +31 arcsec",
+7,HD 18168,CORALIE14,arcseconds,none,yes,yes,yes,,,
+8,HD 146389,CORALIE14,thousandths,B,yes,no,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) -31.3, dec -38.6 arcsec per year",1.2
+9,WASP-165,CORALIE14,thousandths,A,no,yes,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +27.9, dec -3.1 arcsec per year",0.9
+10,WASP-126,CORALIE07,thousandths,B,yes,no,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +63.9, dec +53.0 arcsec per year",0.9
+11,WASP-183,CORALIE14,thousandths,A,no,yes,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) -28.4, dec +23.8 arcsec per year",1.3
+12,WASP-4,CORALIE14,thousandths,A,no,yes,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +9.9, dec -87.6 arcsec per year",0.1
+13,WASP-98,CORALIE07,thousandths,A,no,yes,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +33.9, dec -12.9 arcsec per year",1.6
+14,HD 220689,CORALIE07,place,A,no,yes,yes,"wrong fixed place, east only","+298 arcsec on the sky = +318 arcsec in RA (21.2 s), dec 0 +-3 arcsec",
+15,HD 18599,CORALIE07,arcseconds,none,yes,yes,yes,,,
+16,HD 167665,CORALIE98,telescope,A,no,yes,yes,wrong telescope: La Palma instead of La Silla,"longitude -17.880+-0.012, latitude +28.755+-0.067 degrees",
+17,HD 137812,CORALIE14,arcseconds,none,yes,yes,yes,,,
+18,WASP-4,CORALIE07,thousandths,B,yes,no,yes,"the star is moved evenly over the sky, zero in 2000","RA*cos(dec) +9.9, dec -87.7 arcsec per year",0.1

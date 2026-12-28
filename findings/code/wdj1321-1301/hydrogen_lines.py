@@ -1,11 +1,14 @@
 """Hydrogen atom in a uniform magnetic field: wavelengths and strengths of the lines that start from n = 2 (H-alpha, H-beta, H-gamma, H-delta).
 Laguerre functions times spherical harmonics, matrix diagonalised for each symmetry. Writes hydrogen_lines.csv (fields of 5 to 150 million gauss; some minutes).
 Wavelengths are for vacuum. Lines keep their labels from field to field, so they can be interpolated.
+The proton has its finite mass (corrected 2026-12-27). With m = electron/proton mass and b = field in atomic units: energy = E0(b(1+m)^2)/(1+m) + (1-m) b M/2,
+where E0 is the energy for an infinitely heavy proton without the part that is linear in the field, and M the magnetic quantum number.
+Until 2026-12-27 the wavelengths for an infinitely heavy proton were only multiplied by 1.000545. That left out the change of b; at 61 million gauss the lines of this star came out 0.1 to 1.7 angstrom too red.
 Columns: low = lower state, q = change of m (0 pi, +1 and -1 the two sigma groups), up = number of the upper state in its symmetry, field in MG, wavelength in angstrom, f = strength."""
 import os, numpy as np
 from scipy.special import gammaln, roots_laguerre
 from scipy.linalg import eigh
-B0 = 2350.517; LH = 911.7633/2                               # MG per atomic unit; angstrom times hartree, with the reduced mass
+B0 = 2350.517567; LH = 455.6335253; MP = 1/1836.15267343      # MG per atomic unit; angstrom times hartree; electron mass over proton mass
 NR, NL, LAM, NQ = 36, 14, .45, 130; X, WQ = roots_laguerre(NQ); r = X/LAM
 
 def radial(l):                                               # orthonormal functions and derivatives at the nodes, weight included
@@ -38,15 +41,15 @@ def dip(kf, k, m, q):
         DM[kf, k, m, q] = M
     return DM[kf, k, m, q]
 def lines(B, nup=12):
-    b = B/B0; E = {k: eigh(BL[k][1] + b*b*BL[k][2], subset_by_index=(0, nup-1)) for k in KEYS}; out = []
+    b = B/B0; z = b*(1 + MP)**2; E = {k: eigh(BL[k][1] + z*z*BL[k][2], subset_by_index=(0, nup-1)) for k in KEYS}; out = []
     for low, k, i, m in (('2s0', (0, 0), 1, 0), ('2p0', (0, 1), 0, 0), ('2p-1', (1, 1), 0, -1), ('2p+1', (1, 1), 0, 1)):
-        ei = E[k][0][i] + b*m/2
+        ei = E[k][0][i]/(1 + MP) + (1 - MP)*b*m/2
         for q in (-1, 0, 1):
             kf = (abs(m+q), 1 - k[1])
             if kf not in E: continue
-            D = E[kf][1].T@(dip(kf, k, m, q)@E[k][1][:, i])
+            D = (1 + MP)*(E[kf][1].T@(dip(kf, k, m, q)@E[k][1][:, i]))
             for j in range(nup):
-                de = E[kf][0][j] + b*(m+q)/2 - ei
+                de = E[kf][0][j]/(1 + MP) + (1 - MP)*b*(m+q)/2 - ei
                 if de > 0: out.append((low, q, j, LH/de, 2*de*D[j]**2))
     return out
 if __name__ == '__main__':

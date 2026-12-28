@@ -1,0 +1,21 @@
+wave removed, trend 3 d                              match 0.25+0.40  best period 4.75  share of periods better 0.00  random order 0.000
+no wave removed, trend 3 d                           match 0.38+0.41  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 2 d                              match 0.30+0.41  best period 4.75  share of periods better 0.00  random order 0.000
+no wave removed, trend 2 d                           match 0.36+0.41  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 1.5 d                            match 0.25+0.34  best period 4.75  share of periods better 0.00  random order 0.000
+no wave removed, trend 1.5 d                         match 0.31+0.38  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 1 d                              match 0.22+0.23  best period 4.75  share of periods better 0.00  random order 0.000
+no wave removed, trend 1 d                           match 0.24+0.30  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed at a wrong period 3.7 d, trend 2 d      match 0.34+0.44  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed at a wrong period 4.2 d, trend 2 d      match 0.38+0.44  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed at a wrong period 5.4 d, trend 2 d      match 0.35+0.39  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed at a wrong period 6.1 d, trend 2 d      match 0.36+0.41  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 2 d, losses cut at 0.02          match 0.29+0.38  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 2 d, losses cut at 0.03          match 0.30+0.39  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 2 d, losses cut at 0.06          match 0.29+0.42  best period 4.75  share of periods better 0.00  random order 0.000
+wave removed, trend 2 d, losses cut at 0.2           match 0.29+0.42  best period 4.75  share of periods better 0.00  random order 0.000
+wave with 4 parts removed, trend 2 d                 match 0.38+0.45  best period 4.75  share of periods better 0.00  random order 0.000
+first 26 d match after one turn 0.34, two turns nan
+last 26 d match after one turn nan, two turns nan
+sector 110 (spots, few dips): one turn -0.11
+real 0.71; 300 fake curves with the same wave and 25 dips at random times: median 0.03, 99% 0.47, highest 0.59, share as high 0.000

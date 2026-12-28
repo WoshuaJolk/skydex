@@ -3,7 +3,7 @@ id: ogiebo-survey-giant-planets
 name: Ogiebo-2 (TIC 393946979)
 batch_count: 48
 short_description: 48 possible giant planets, most with a year of one to two days, around faint stars that TESS watched
-claim: 48 transiting giant planet candidates with periods of 0.80 to 2.20 days around faint TESS stars (Tmag 13.5 to 15.4), from a search of 20,950,821 TGLC light curves in 43 camera fields. 37 are solid and 11 are weak. By our own estimate about 7 to 14 of the 48 are false.
+claim: 48 transiting giant planet candidates with periods of 0.80 to 2.20 days around faint TESS stars (Tmag 13.5 to 15.4), from a search of 20,950,821 TGLC light curves in 43 camera fields. 37 are solid and 11 are weak. By our own estimate about 9 to 16 of the 48 are false.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidates
@@ -87,7 +87,7 @@ summary_rows:
   value: 48 candidates · 0.86 to 1.63 R♃ · 0.80 to 2.20 d
   dim: 37 solid, 11 weak · Tmag 13.5 to 15.4 · 332 to 1,438 pc
 - label: expected false
-  value: about 7 of 48 (14 on cautious rates)
+  value: about 9 of 48 (16 on cautious rates)
   dim: odds from Gaia, TESS and ZTF data with assumed rates; nobody outside the project has checked the method
 - label: already reported
   value: 7 more finds left out of this batch
@@ -202,8 +202,9 @@ A box search of TGLC light curves from 43 camera fields (sectors 14 to 26, 42 an
 48 unreported candidates remain, with radii of 0.86 to 1.63 Jupiters and periods of 0.80 to 2.20 days. The best is Ogiebo-2: a 1.26 Jupiter-radius companion on a 1.12-day orbit, seen as a 27.5σ dip on the star itself, with published LAMOST velocities that rule out a star as the companion. Ogiebo-41 has the shortest year, 19.1 hours. The full table is in [candidates.csv](findings/code/ogiebo-survey-giant-planets/candidates.csv).
 
 ## Discussion
-These are candidates. No professional astronomer has reviewed them, none has a measured mass, and we expect about 7 to 14 of the 48 to be false. For the 11 weak ones, a pair of eclipsing stars hidden in the light could also explain the dip. Two or three spectra per star, taken at opposite points of the orbit, would expose a star or a brown dwarf. The search also missed 9 of 17 candidates that others had found in the same fields, so the list is far from complete. The method, all tests and the signals we set aside are in the [paper](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates).
+These are candidates. No professional astronomer has reviewed them, none has a measured mass, and we expect about 9 to 16 of the 48 to be false. For the 11 weak ones, a pair of eclipsing stars hidden in the light could also explain the dip. Two or three spectra per star, taken at opposite points of the orbit, would expose a star or a brown dwarf. The search also missed 9 of 17 candidates that others had found in the same fields, so the list is far from complete. The method, all tests and the signals we set aside are in the [paper](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates).
 
 ## Corrections
+- 2026-12-26: the planet odds are worked out again with the final companion masses, corrected for an offset of the Gaia spectra. Before, they had used rougher masses from an earlier step. Most of them are lower than before. The number that we expect to be false rises from about 7 to 14 to about 9 to 16. No candidate was added or dropped, and no measurement has changed.
 - 2026-12-25: wording only. For Ogiebo-22, 28 and 37 the test that the dip comes from the star itself used TESS pictures, not Gaia and ZTF. SIMBAD is no longer among the lists checked, because it was down on December 24. The Planet Hunters TESS forum was searched as well, and none of the 48 is there. "No astronomer" now says "no professional astronomer". No number has changed.
 - 2026-12-24: first posted.

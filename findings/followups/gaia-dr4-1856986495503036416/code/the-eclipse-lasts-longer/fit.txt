@@ -1,0 +1,63 @@
+points 48
+k 0.60 chi2 542.8 T0 57232.721 P 759.644 b/(1+k) 0.00 T2/T1 0.300 xBP 0.00 xRP 0.00 ATLAS 1.11 | length 1.94 d, R sum/speed 0.97 d, light ratio 0.00, second eclipse 0.00 mag (same path) 0.00 (central)
+k 0.65 chi2 131.7 T0 57232.725 P 759.647 b/(1+k) 0.00 T2/T1 0.300 xBP 0.00 xRP 0.00 ATLAS 1.10 | length 1.78 d, R sum/speed 0.89 d, light ratio 0.00, second eclipse 0.00 mag (same path) 0.00 (central)
+k 0.70 chi2  46.2 T0 57232.731 P 759.650 b/(1+k) 0.13 T2/T1 0.397 xBP 0.00 xRP 0.05 ATLAS 1.08 | length 1.71 d, R sum/speed 0.86 d, light ratio 0.00, second eclipse 0.00 mag (same path) 0.00 (central)
+k 0.75 chi2  44.2 T0 57232.729 P 759.650 b/(1+k) 0.13 T2/T1 0.743 xBP 0.03 xRP 0.02 ATLAS 1.08 | length 1.75 d, R sum/speed 0.88 d, light ratio 0.10, second eclipse 0.11 mag (same path) 0.11 (central)
+k 0.80 chi2  44.5 T0 57232.728 P 759.648 b/(1+k) 0.20 T2/T1 0.725 xBP 0.03 xRP 0.02 ATLAS 1.08 | length 1.74 d, R sum/speed 0.89 d, light ratio 0.10, second eclipse 0.10 mag (same path) 0.10 (central)
+k 0.85 chi2  44.6 T0 57232.727 P 759.648 b/(1+k) 0.23 T2/T1 0.726 xBP 0.03 xRP 0.02 ATLAS 1.08 | length 1.73 d, R sum/speed 0.89 d, light ratio 0.11, second eclipse 0.10 mag (same path) 0.12 (central)
+k 0.90 chi2  44.9 T0 57232.727 P 759.648 b/(1+k) 0.22 T2/T1 0.784 xBP 0.04 xRP 0.02 ATLAS 1.08 | length 1.73 d, R sum/speed 0.89 d, light ratio 0.21, second eclipse 0.17 mag (same path) 0.21 (central)
+k 0.95 chi2  45.1 T0 57232.728 P 759.650 b/(1+k) 0.21 T2/T1 0.813 xBP 0.04 xRP 0.01 ATLAS 1.08 | length 1.73 d, R sum/speed 0.89 d, light ratio 0.29, second eclipse 0.22 mag (same path) 0.28 (central)
+k 1.00 chi2  45.2 T0 57232.727 P 759.649 b/(1+k) 0.20 T2/T1 0.838 xBP 0.05 xRP 0.01 ATLAS 1.08 | length 1.74 d, R sum/speed 0.89 d, light ratio 0.39, second eclipse 0.27 mag (same path) 0.35 (central)
+k 1.05 chi2  45.3 T0 57232.727 P 759.648 b/(1+k) 0.18 T2/T1 0.854 xBP 0.05 xRP 0.01 ATLAS 1.08 | length 1.74 d, R sum/speed 0.89 d, light ratio 0.48, second eclipse 0.31 mag (same path) 0.39 (central)
+k 1.10 chi2  45.3 T0 57232.727 P 759.650 b/(1+k) 0.16 T2/T1 0.868 xBP 0.05 xRP 0.01 ATLAS 1.08 | length 1.74 d, R sum/speed 0.88 d, light ratio 0.57, second eclipse 0.35 mag (same path) 0.43 (central)
+k 1.15 chi2  44.6 T0 57232.728 P 759.649 b/(1+k) 0.02 T2/T1 0.902 xBP 0.04 xRP 0.02 ATLAS 1.08 | length 1.75 d, R sum/speed 0.87 d, light ratio 0.78, second eclipse 0.48 mag (same path) 0.48 (central)
+k 1.20 chi2  45.2 T0 57232.728 P 759.650 b/(1+k) 0.09 T2/T1 0.887 xBP 0.05 xRP 0.02 ATLAS 1.08 | length 1.72 d, R sum/speed 0.86 d, light ratio 0.77, second eclipse 0.43 mag (same path) 0.44 (central)
+k 1.25 chi2  46.9 T0 57232.728 P 759.651 b/(1+k) 0.13 T2/T1 0.874 xBP 0.05 xRP 0.01 ATLAS 1.08 | length 1.69 d, R sum/speed 0.85 d, light ratio 0.77, second eclipse 0.38 mag (same path) 0.41 (central)
+k 1.40 chi2  56.2 T0 57232.728 P 759.649 b/(1+k) 0.23 T2/T1 0.831 xBP 0.07 xRP 0.01 ATLAS 1.08 | length 1.64 d, R sum/speed 0.84 d, light ratio 0.72, second eclipse 0.27 mag (same path) 0.31 (central)
+k 1.60 chi2  70.0 T0 57232.727 P 759.660 b/(1+k) 0.32 T2/T1 0.786 xBP 0.10 xRP 0.00 ATLAS 1.09 | length 1.59 d, R sum/speed 0.84 d, light ratio 0.67, second eclipse 0.18 mag (same path) 0.22 (central)
+k 1.80 chi2  64.5 T0 57232.728 P 759.657 b/(1+k) 0.56 T2/T1 0.571 xBP 0.04 xRP 0.01 ATLAS 1.08 | length 1.56 d, R sum/speed 0.95 d, light ratio 0.08, second eclipse 0.01 mag (same path) 0.03 (central)
+k 2.20 chi2  68.9 T0 57232.727 P 759.655 b/(1+k) 0.63 T2/T1 0.505 xBP 0.02 xRP 0.02 ATLAS 1.08 | length 1.55 d, R sum/speed 1.00 d, light ratio 0.04, second eclipse 0.00 mag (same path) 0.01 (central)
+good fits, k 0.70 to 1.25: T0 57232.727 to 57232.731
+good fits, k 0.70 to 1.25: P 759.648 to 759.651
+good fits, k 0.70 to 1.25: length 1.695 to 1.752
+good fits, k 0.70 to 1.25: R sum/speed 0.855 to 0.889
+good fits, k 0.70 to 1.25: T2/T1 0.397 to 0.902
+good fits, k 0.70 to 1.25: light ratio 0.000 to 0.775
+second eclipse 0.00 to 0.48 mag
+Gaia only k 0.75 chi2 24.0 length 1.77 T0 57232.725; others (offset, light, predicted) [(np.str_('o'), 1.04, 0.86, 1.0), (np.str_('o'), -0.44, 0.65, 0.74), (np.str_('o'), -0.12, 0.38, 0.47), (np.str_('c'), -0.81, 0.83, 0.99), (np.str_('o'), 0.18, 0.39, 0.52), (np.str_('i'), -0.49, 0.82, 0.79)]
+Gaia only k 0.85 chi2 24.2 length 1.78 T0 57232.724; others (offset, light, predicted) [(np.str_('o'), 1.05, 0.86, 1.0), (np.str_('o'), -0.43, 0.65, 0.7), (np.str_('o'), -0.12, 0.38, 0.45), (np.str_('c'), -0.81, 0.83, 0.95), (np.str_('o'), 0.18, 0.39, 0.59), (np.str_('i'), -0.49, 0.82, 0.8)]
+Gaia only k 0.95 chi2 24.2 length 1.76 T0 57232.724; others (offset, light, predicted) [(np.str_('o'), 1.05, 0.86, 1.0), (np.str_('o'), -0.43, 0.65, 0.85), (np.str_('o'), -0.12, 0.38, 0.61), (np.str_('c'), -0.81, 0.83, 1.0), (np.str_('o'), 0.18, 0.39, 0.44), (np.str_('i'), -0.49, 0.82, 0.76)]
+Gaia only k 1.00 chi2 24.3 length 1.77 T0 57232.724; others (offset, light, predicted) [(np.str_('o'), 1.05, 0.86, 1.0), (np.str_('o'), -0.43, 0.65, 0.73), (np.str_('o'), -0.12, 0.38, 0.47), (np.str_('c'), -0.81, 0.83, 0.98), (np.str_('o'), 0.18, 0.39, 0.53), (np.str_('i'), -0.49, 0.82, 0.8)]
+Gaia only k 1.10 chi2 25.6 length 1.77 T0 57232.724; others (offset, light, predicted) [(np.str_('o'), 1.05, 0.86, 1.0), (np.str_('o'), -0.43, 0.65, 0.74), (np.str_('o'), -0.12, 0.38, 0.47), (np.str_('c'), -0.81, 0.83, 0.99), (np.str_('o'), 0.19, 0.39, 0.52), (np.str_('i'), -0.49, 0.82, 0.79)]
+Gaia only k 1.20 chi2 26.3 length 1.73 T0 57232.726; others (offset, light, predicted) [(np.str_('o'), 1.04, 0.86, 1.0), (np.str_('o'), -0.44, 0.65, 0.74), (np.str_('o'), -0.12, 0.38, 0.47), (np.str_('c'), -0.81, 0.83, 0.99), (np.str_('o'), 0.18, 0.39, 0.52), (np.str_('i'), -0.49, 0.82, 0.8)]
+bootstrap T0 57232.727 +- 0.003
+bootstrap P 759.645 +- 0.024
+bootstrap length 1.747 +- 0.031
+bootstrap R sum/speed 0.889 +- 0.012
+next minimum MJD 61790.60 +- 0.20
+g 57232.51 dt -0.22 light 0.54 +- 0.01 model 0.54
+bp 57232.51 dt -0.22 light 0.54 +- 0.02 model 0.53
+rp 57232.51 dt -0.22 light 0.56 +- 0.01 model 0.57
+g 57232.58 dt -0.15 light 0.49 +- 0.01 model 0.48
+bp 57232.58 dt -0.15 light 0.45 +- 0.02 model 0.47
+rp 57232.58 dt -0.15 light 0.53 +- 0.01 model 0.52
+g 57232.76 dt 0.03 light 0.43 +- 0.01 model 0.43
+bp 57232.76 dt 0.03 light 0.44 +- 0.02 model 0.42
+rp 57232.76 dt 0.03 light 0.47 +- 0.01 model 0.48
+g 57232.83 dt 0.10 light 0.46 +- 0.01 model 0.45
+g 57233.01 dt 0.28 light 0.60 +- 0.01 model 0.60
+bp 57233.01 dt 0.28 light 0.58 +- 0.02 model 0.59
+rp 57233.01 dt 0.28 light 0.61 +- 0.01 model 0.62
+g 57233.08 dt 0.35 light 0.67 +- 0.01 model 0.66
+bp 57233.08 dt 0.35 light 0.67 +- 0.02 model 0.66
+rp 57233.08 dt 0.35 light 0.68 +- 0.01 model 0.68
+g 57233.33 dt 0.60 light 0.88 +- 0.01 model 0.88
+bp 57233.33 dt 0.60 light 0.88 +- 0.02 model 0.88
+rp 57233.33 dt 0.60 light 0.88 +- 0.01 model 0.88
+o 57993.43 dt 1.05 light 0.86 +- 0.08 model 1.00
+c 58751.37 dt -0.66 light 1.02 +- 0.06 model 0.91
+o 59511.27 dt -0.41 light 0.65 +- 0.08 model 0.70
+o 60271.25 dt -0.08 light 0.38 +- 0.08 model 0.41
+c 61030.21 dt -0.77 light 0.83 +- 0.06 model 0.97
+o 61031.21 dt 0.23 light 0.39 +- 0.08 model 0.52
+i 56472.57 dt -0.51 light 0.82 +- 0.02 model 0.81

@@ -5,8 +5,8 @@ import pathlib
 import random
 
 HERE = pathlib.Path(__file__).parent
-CLOCK, ORBIT_HOURS = 160.4226, 3.62      # as on the study's page
-ORBIT = 3.61926 * 3600                   # the same with more digits, from the study's table of lines
+CLOCK, ORBIT_HOURS = 160.4226, 3.62      # as in the entry
+ORBIT = 3.61926 * 3600                   # the same with more digits, from our table of the three weaker rhythms
 RATIO = math.log(10) / 2.5               # magnitudes into shares of the light
 
 
@@ -72,7 +72,7 @@ class Survey:
 
 filters = {(r["survey"], r["filter_number"]): r for r in table("filters.csv") if r["used"] == "yes"}
 light = table("light.csv")
-print(f"1. {len(light)} measurements in the table. Two ATLAS values of 20 and 46 times the usual light are left out here; the study left out a third one")
+print(f"1. {len(light)} measurements in the table. Two ATLAS values of 20 and 46 times the usual light are left out here; our own search left out a third one")
 surveys = {}
 for name in ("atlas", "ztf"):
     groups = [[r for r in light if r["survey"] == name and r["filter_number"] == n and not (name == "atlas" and abs(float(r["value"])) > 10)] for s, n in filters if s == name]
@@ -89,14 +89,14 @@ for _ in range(4):                       # climbs to the best clock near the pub
     bend[1][0] = bend[0][1]
     step = solve(bend, [-r for r in rise])
     f, d = f + max(-2, min(2, step[0])) * df, d + max(-2, min(2, step[1])) * dd
-print(f"2. Best clock near the published one: {1 / f:.4f} s, longer by {-d / f ** 2:.1e} s every second (page: 160.4226 and 5.5e-13 +- 0.7e-13)")
+print(f"2. Best clock near the published one: {1 / f:.4f} s, longer by {-d / f ** 2:.1e} s every second (entry: 160.4226 and 5.5e-13 +- 0.7e-13)")
 
 random.seed(1)
 tries = [random.uniform(1 / 600, 1 / 45) for _ in range(300)]
 for name, s in surveys.items():
     other = [s.fit(x, 0.0)[0] for x in tries]
     print(f"3. {name}: strength {s.fit(f, d)[0]:.0f} at the clock, at most {max(other):.0f} at {len(tries)} random clocks from 45 to 600 s")
-print("   Strengths are worked out more simply here than in the study (there 44 in ATLAS, mark 32), so the numbers differ")
+print("   Strengths are worked out more simply here than in our own search (there 44 in ATLAS, mark 32), so the numbers differ")
 
 heights = {n: s.fit(f, d)[1] for n, s in surveys.items()}
 for k in (0, 2):

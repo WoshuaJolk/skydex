@@ -1,0 +1,20 @@
+outer orbit alone, 58 km/s         chi2 706.4 (96 points): b 1.04, body 0.53 Suns, speed 58 km/s, middle -0.09 h
+outer orbit alone, 62 km/s         chi2 546.4 (96 points): b 1.03, body 0.53 Suns, speed 62 km/s, middle -0.09 h
+outer orbit alone, 67 km/s         chi2 381.5 (96 points): b 1.02, body 0.53 Suns, speed 67 km/s, middle -0.09 h
+outer orbit alone, 72 km/s         chi2 251.3 (96 points): b 1.01, body 0.54 Suns, speed 72 km/s, middle -0.09 h
+speed free                         chi2 48.5 (96 points): b 0.87, body 0.43 Suns, speed 92 km/s, middle -0.08 h
+speed free, b = 0.0                chi2 202.6 (96 points): b 0.00, body 0.31 Suns, speed 138 km/s, middle -0.08 h
+speed free, b = 0.3                chi2 182.8 (96 points): b 0.30, body 0.32 Suns, speed 132 km/s, middle -0.08 h
+speed free, b = 0.5                chi2 141.5 (96 points): b 0.50, body 0.32 Suns, speed 120 km/s, middle -0.08 h
+speed free, b = 0.7                chi2 69.1 (96 points): b 0.70, body 0.35 Suns, speed 102 km/s, middle -0.08 h
+speed free, b = 0.8                chi2 49.3 (96 points): b 0.80, body 0.38 Suns, speed 94 km/s, middle -0.08 h
+speed free, b = 0.9                chi2 48.5 (96 points): b 0.90, body 0.46 Suns, speed 92 km/s, middle -0.08 h
+speed free, b = 1.0                chi2 48.6 (96 points): b 1.00, body 0.56 Suns, speed 91 km/s, middle -0.08 h
+speed free, b = 1.1                chi2 48.6 (96 points): b 1.10, body 0.67 Suns, speed 92 km/s, middle -0.08 h
+orbit M2 1.0 e 0.645: speed 58 km/s, distance 0.90 au, distance per Sun radius of offset 0.29 deg
+orbit M2 1.3 e 0.645: speed 60 km/s, distance 0.95 au, distance per Sun radius of offset 0.28 deg
+orbit M2 1.0 e 0.700: speed 64 km/s, distance 0.76 au, distance per Sun radius of offset 0.35 deg
+orbit M2 1.3 e 0.700: speed 67 km/s, distance 0.80 au, distance per Sun radius of offset 0.33 deg
+entry: closest distance 1.07 of the star radius; body radius 0.26 of it: covers the star fully only below 0.74, so light lost would be 0.0169
+entry with b = 0.85 star radii: lasts 8.2 h, loss 0.052
+inner period 1 d: red dwarf moves 137 km/s, 2.7 Sun radii from the common centre; inner period 2 d: red dwarf moves 109 km/s, 4.3 Sun radii from the common centre; inner period 3 d: red dwarf moves 95 km/s, 5.6 Sun radii from the common centre; inner period 5 d: red dwarf moves 80 km/s, 7.9 Sun radii from the common centre; inner period 8 d: red dwarf moves 68 km/s, 10.8 Sun radii from the common centre; inner period 12 d: red dwarf moves 60 km/s, 14.2 Sun radii from the common centre; inner period 17 d: red dwarf moves 53 km/s, 17.9 Sun radii from the common centre; inner period 23 d: red dwarf moves 48 km/s, 21.9 Sun radii from the common centre; 

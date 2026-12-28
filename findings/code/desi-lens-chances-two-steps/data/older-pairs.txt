@@ -1,0 +1,11 @@
+117 pairs with a measured speed. Hubble: 62 sure lenses (A), 15 possible (B), 40 not or unclear (X)
+Line strengths drawn, not measured. Sum of the chances, and mean chance of the pairs graded A, B, X
+  blur 1.2  Drake 2013 (used in the paper)  repaired 100 (0.95 0.83 0.72) | as printed, with fiber  76 (0.80 0.60 0.43)
+  blur 1.2  Comparat 2016                   repaired  93 (0.90 0.74 0.65) | as printed, with fiber  54 (0.61 0.39 0.27)
+  blur 1.2  Hogg 1998 as in Bolton 2004     repaired  64 (0.66 0.49 0.38) | as printed, with fiber  10 (0.12 0.08 0.03)
+  blur 1.5  Drake 2013 (used in the paper)  repaired  99 (0.94 0.82 0.71) | as printed, with fiber  71 (0.76 0.55 0.39)
+  blur 1.5  Comparat 2016                   repaired  90 (0.88 0.72 0.63) | as printed, with fiber  48 (0.55 0.35 0.23)
+  blur 1.5  Hogg 1998 as in Bolton 2004     repaired  59 (0.62 0.44 0.35) | as printed, with fiber   9 (0.10 0.08 0.03)
+  blur 1.8  Drake 2013 (used in the paper)  repaired  98 (0.94 0.81 0.70) | as printed, with fiber  66 (0.72 0.51 0.35)
+  blur 1.8  Comparat 2016                   repaired  89 (0.87 0.71 0.60) | as printed, with fiber  42 (0.48 0.30 0.18)
+  blur 1.8  Hogg 1998 as in Bolton 2004     repaired  55 (0.58 0.41 0.31) | as printed, with fiber   7 (0.09 0.05 0.03)

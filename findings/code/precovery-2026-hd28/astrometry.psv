@@ -1,0 +1,65 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name A. De Cia
+! name C. Smith
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2014A-0239, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HD28|CCD|W84|2014-07-17T00:09:21.10Z|244.2309705|-11.0153729|0.041|0.043|Gaia3|23.11|0.07|Vj|Gaia3|c4d_140717_001129 N20 filter r S/N 14.5
+|2026 HD28|CCD|W84|2014-07-17T00:12:17.89Z|244.2309391|-11.0153812|0.041|0.044|Gaia3|23.11|0.07|Vj|Gaia3|c4d_140717_001426 N20 filter r S/N 14.7
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name A. Zenteno
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2015A-0371, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HD28|CCD|W84|2015-02-24T07:12:08.04Z|248.5128182|-10.9580524|0.064|0.058|Gaia3|23.18|0.10|Vj|Gaia3|c4d_150224_071414 N23 filter r S/N 10.7
+|2026 HD28|CCD|W84|2015-02-24T07:15:05.89Z|248.5128652|-10.9580639|0.072|0.068|Gaia3|23.21|0.11|Vj|Gaia3|c4d_150224_071711 N23 filter r S/N 9.7
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Salunkhe
+# observers
+! name K. Vivas
+# measurers
+! name S. Mohammad
+! name W. Li
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam image, NOIRLab Astro Data Archive, proposal 2017A-0389, remeasured on Gaia DR3.
+! line obsTime is mid-exposure (UTC). V tied to Gaia DR3 stars of similar colour.
+permID|provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+|2026 HD28|CCD|W84|2017-07-17T03:58:06.39Z|250.8155307|-7.1876802|0.144|0.103|Gaia3|23.11|0.13|Vj|Gaia3|c4d_170717_040014 S13 filter VR S/N 8.2
+|2026 HD28|CCD|W84|2017-07-17T04:01:05.56Z|250.8155611|-7.1876632|0.100|0.098|Gaia3|23.12|0.12|Vj|Gaia3|c4d_170717_040313 S13 filter VR S/N 9.3

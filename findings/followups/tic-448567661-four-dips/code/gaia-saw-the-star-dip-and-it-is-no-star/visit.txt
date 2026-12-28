@@ -1,0 +1,30 @@
+target: 110 visits, scatter G 0.00069; visit [[1665.74738, 0.9967, 0.00041, 0.99718, 0.0014, 0.99795, 0.0012, 9.0]]
+38 quiet comparison stars (scatter 0.12% or less), G [np.float64(11.7), np.float64(11.8), np.float64(12.0), np.float64(12.0), np.float64(12.1), np.float64(12.1), np.float64(12.1), np.float64(12.1), np.float64(12.2), np.float64(12.2), np.float64(12.2), np.float64(12.2), np.float64(12.2), np.float64(12.3), np.float64(12.3), np.float64(12.4), np.float64(12.4), np.float64(12.4), np.float64(12.5), np.float64(12.5), np.float64(12.5), np.float64(12.5), np.float64(12.5), np.float64(12.6), np.float64(12.6), np.float64(12.6), np.float64(12.6), np.float64(12.6), np.float64(12.6), np.float64(12.7), np.float64(12.7), np.float64(12.7), np.float64(12.7), np.float64(12.8), np.float64(12.8), np.float64(13.2), np.float64(13.2), np.float64(13.4)]
+visit 1665.75 g : target -3.30 per mille; 29 comparison stars middle +0.58, scatter 1.02, lowest -1.75
+visit 1665.75 bp: target -2.82 per mille; 28 comparison stars middle -0.12, scatter 2.59, lowest -6.11
+visit 1665.75 rp: target -2.05 per mille; 29 comparison stars middle +0.62, scatter 1.70, lowest -15.63
+visit 1665.92 g : target +1.23 per mille; 35 comparison stars middle -0.04, scatter 1.07, lowest -3.52
+visit 1665.92 bp: target -0.27 per mille; 34 comparison stars middle -0.35, scatter 1.95, lowest -10.61
+visit 1665.92 rp: target +0.40 per mille; 34 comparison stars middle -0.21, scatter 1.57, lowest -16.82
+visit 220.91 g : target -0.21 per mille; 37 comparison stars middle -0.07, scatter 0.90, lowest -2.56
+visit 220.91 bp: target +2.86 per mille; 37 comparison stars middle +0.17, scatter 1.82, lowest -5.60
+visit 220.91 rp: target +1.32 per mille; 37 comparison stars middle -0.22, scatter 1.54, lowest -10.68
+visit 220.98 g : target -0.43 per mille; 22 comparison stars middle -0.38, scatter 0.98, lowest -2.68
+visit 220.98 bp: target -1.42 per mille; 20 comparison stars middle +1.37, scatter 3.07, lowest -31.80
+visit 220.98 rp: target -0.13 per mille; 20 comparison stars middle +0.73, scatter 1.47, lowest -33.44
+good visits of quiet stars: 3943, of them 0.28% or more low: 12 (0.30%), from 7 stars
+                      i          t       g      eg
+7   5846154830137823744    83.5005  0.9965  0.0005
+31  5846206163586942592   521.7175  0.9971  0.0003
+5   5846210909546736896    30.0260  0.9971  0.0004
+5   5846216334069494272    83.4265  0.9970  0.0007
+81  5846216334069494272  1438.1088  0.9971  0.0008
+37  5846220942590758784   573.2043  0.9958  0.0008
+5   5846225718593907456    49.2762  0.9959  0.0006
+6   5846225718593907456    83.4267  0.9971  0.0006
+10  5846225718593907456   143.1678  0.9972  0.0007
+25  5846225718593907456   405.5697  0.9961  0.0006
+26  5846225718593907456   459.9750  0.9960  0.0008
+0   5846950017558557696  -101.0559  0.9968  0.0005
+target: low visits [(-100.98, 0.9971, np.float64(0.46)), (1263.44, 0.993, np.float64(0.03)), (1665.75, 0.9967, np.float64(0.0))]
+target visits within 6 h of the 41.28 d clock [(220.91, 0.2, 0.9998), (220.98, 2.0, 0.9996), (1665.75, -2.6, 0.9967), (1665.92, 1.6, 1.0012)]

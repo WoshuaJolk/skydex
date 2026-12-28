@@ -1,0 +1,23 @@
+Harsher test (ABS=8): share of fakes found above 6 sigma at the right speed
+set     control  target
+f                      
+0.0025      0.0     0.0
+0.0050      2.0     0.0
+0.0075      6.0     1.0
+0.0100     11.0     6.0
+0.0150     27.0    29.0
+0.0200     47.0    51.0
+0.0300     76.0    84.0
+0.0500     91.0    95.0
+within 20 km/s
+set     control  target
+f                      
+0.0025      0.0     0.0
+0.0050      3.0     0.0
+0.0075      4.0     0.0
+0.0100      6.0     0.0
+0.0150     17.0    11.0
+0.0200     29.0    22.0
+0.0300     52.0    58.0
+0.0500     71.0    80.0
+target strongest 2.7 controls above it 57 of 60

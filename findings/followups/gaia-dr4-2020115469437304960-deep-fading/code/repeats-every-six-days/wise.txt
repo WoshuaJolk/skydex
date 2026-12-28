@@ -1,0 +1,30 @@
+neighbour at 6.3 arcsec
+quiet: W1 13.067 W2 13.062, place 2.24 arcsec towards the neighbour
+56775 n12  dW1 -0.05+-0.02 dW2 -0.00+-0.03 place 2.2+-0.1
+56954 n 9  dW1 +0.08+-0.10 dW2 -0.21+-0.10 place 2.1+-0.1
+57137 n10  dW1 +0.01+-0.04 dW2 -0.00+-0.04 place 1.9+-0.1
+57313 n10  dW1 -0.06+-0.06 dW2 -0.13+-0.05 place 2.0+-0.1
+57502 n16  dW1 +0.01+-0.03 dW2 -0.02+-0.02 place 2.5+-0.1
+57675 n 8  dW1 +0.04+-0.09 dW2 +0.05+-0.05 place 2.2+-0.2
+57868 n 8  dW1 -0.05+-0.04 dW2 +0.06+-0.05 place 2.2+-0.2
+58036 n12  dW1 -0.00+-0.03 dW2 +0.04+-0.04 place 2.3+-0.2
+58232 n 8  dW1 +0.00+-0.05 dW2 +0.01+-0.04 place 2.2+-0.1
+58396 n 7  dW1 -0.02+-0.07 dW2 +0.05+-0.05 place 2.4+-0.1
+58596 n10  dW1 +0.01+-0.02 dW2 -0.02+-0.04 place 2.4+-0.1
+58761 n 8  dW1 -0.03+-0.04 dW2 +0.00+-0.02 place 2.2+-0.1
+58963 n12  dW1 -0.01+-0.04 dW2 +0.05+-0.05 place 2.4+-0.1
+59127 n 7  dW1 +0.15+-0.16 dW2 +0.08+-0.08 place 2.4+-0.3
+59328 n11  dW1 +0.01+-0.05 dW2 -0.00+-0.04 place 2.3+-0.2
+59491 n 3  dW1 +0.10+-0.04 dW2 +0.07+-0.22 place 2.1+-0.4
+59693 n 8  dW1 +0.32+-0.05 dW2 +0.19+-0.06 place 3.7+-0.2
+59857 n12  dW1 +0.10+-0.04 dW2 +0.01+-0.04 place 2.8+-0.2
+60059 n10  dW1 +0.08+-0.03 dW2 +0.03+-0.05 place 2.4+-0.2
+60223 n 7  dW1 +0.05+-0.04 dW2 -0.00+-0.05 place 2.0+-0.2
+60423 n 9  dW1 -0.02+-0.06 dW2 +0.13+-0.08 place 2.7+-0.2
+spread of the 18 quiet half years: W1 0.052, W2 0.073, place 0.18
+share of the star in the quiet W1 light, from the place: 0.64
+W1 April 2022: together 0.32 +- 0.07, star alone 0.56 (0.42 to 0.71)
+W2 April 2022: together 0.19 +- 0.09, star alone 0.31 (0.15 to 0.48)
+place expected from the loss of light: 3.0, seen 3.7
+ZTF r nights near it: [(59670, 2.47), (59713, 2.96)]
+expected W1 fade / r fade: {3.1: np.float64(0.068), 5.5: np.float64(0.078)}

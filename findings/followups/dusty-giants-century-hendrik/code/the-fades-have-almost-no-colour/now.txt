@@ -1,0 +1,30 @@
+== J1814
+fade only (after MJD 57900): BP/RP 0.90 +- 0.03, G/RP 0.98, visits 22
+brightest: G 8.90 BP 11.07 RP 8.42; faintest: G +0.90 BP +0.95 RP +0.89
+ASAS-SN V against Gaia G: slope 1.56 +- 0.15 (n 21)
+  W1 against V: slope -0.485 +- 0.119, visits 8, scatter 0.044
+  W2 against V: slope 0.150 +- 0.331, visits 8, scatter 0.121
+  W1 against g: slope 0.359 +- 0.146, visits 12, scatter 0.174
+  W2 against g: slope -0.068 +- 0.087, visits 12, scatter 0.103
+g: faintest 13.18 on 2020-04-21; brightest 11.48 on 2026-05-19; last 11.54 on 2026-10-18
+   2018: 12.48 to 12.60;   2019: 12.55 to 12.99;   2020: 12.97 to 13.18;   2021: 12.37 to 12.81;   2022: 12.10 to 12.27;   2023: 11.92 to 12.10;   2024: 11.68 to 11.91;   2025: 11.48 to 11.63;   2026: 11.48 to 11.62;
+== g19fru
+fade only (after MJD 58330): BP/RP 1.19 +- 0.06, G/RP 1.14, visits 17
+brightest: G 11.18 BP 12.59 RP 10.93; faintest: G +1.33 BP +1.39 RP +1.16
+ASAS-SN V against Gaia G: slope 1.36 +- 0.08 (n 11)
+  W1 against V: slope 0.247 +- 0.301, visits 6, scatter 0.026
+  W2 against V: slope -0.170 +- 0.313, visits 6, scatter 0.027
+  W1 against g: slope 0.422 +- 0.040, visits 12, scatter 0.062
+  W2 against g: slope 0.190 +- 0.034, visits 12, scatter 0.053
+g: faintest 15.30 on 2021-02-16; brightest 13.66 on 2026-10-01; last 13.66 on 2026-10-01
+   2018: 13.70 to 13.75;   2019: 13.74 to 14.45;   2020: 14.72 to 15.23;   2021: 15.04 to 15.30;   2022: 14.87 to 15.25;   2023: 14.58 to 15.18;   2024: 14.25 to 14.94;   2025: 13.74 to 14.06;   2026: 13.66 to 14.22;
+== J0103
+fade only (after MJD 0): BP/RP 1.08 +- 0.01, G/RP 1.04, visits 40
+brightest: G 11.27 BP 12.19 RP 11.34; faintest: G +1.28 BP +1.32 RP +1.25
+ASAS-SN V against Gaia G: slope 1.04 +- 0.01 (n 21)
+  W1 against V: slope 0.250 +- 0.015, visits 10, scatter 0.016
+  W2 against V: slope 0.106 +- 0.016, visits 10, scatter 0.018
+  W1 against g: slope 0.181 +- 0.032, visits 16, scatter 0.029
+  W2 against g: slope 0.071 +- 0.043, visits 16, scatter 0.039
+g: faintest 14.07 on 2026-06-27; brightest 12.73 on 2024-01-04; last 13.24 on 2026-12-19
+   2018: 12.81 to 13.03;   2019: 13.07 to 13.68;   2020: 12.95 to 13.58;   2021: 12.85 to 13.23;   2022: 12.79 to 13.15;   2023: 12.77 to 12.89;   2024: 12.73 to 13.57;   2025: 12.90 to 13.21;   2026: 13.09 to 14.07;

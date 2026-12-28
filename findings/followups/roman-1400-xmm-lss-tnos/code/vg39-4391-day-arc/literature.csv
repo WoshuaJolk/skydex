@@ -1,0 +1,19 @@
+source,query,utc_date,total,titles,literal_S084,literal_K004,literal_VG39,endpoint,sha256
+SkyDex,roman-1400-xmm-lss-tnos,2026-12-27,0,1,0,0,0,https://skydex.org/roman-1400-xmm-lss-tnos.md,f74687dd3c5d7af3009aaf74480547cc8b8c9fd4dd6594665a0b74943978bd92
+MPC,2015 XX351,2026-12-27,65,0,0,0,0,https://data.minorplanetcenter.net/api/get-obs,0609c61a5d4fc2b577ca4705a6f0d8f49357074acf1e050e9660acb8bd40102a
+JPL,2025 VG39,2026-12-27,1,1,0,0,1,https://ssd-api.jpl.nasa.gov/sbdb.api,2cb68dd632f34950e00ed7fe086f5517d173bd133354267ab826f14e7853e687
+OpenAlex,"""R1400-S084""",2026-12-27,0,0,0,0,0,https://api.openalex.org/works,0e225ff37fc019e855972be3cec507e17d625d8f2431b68cd4bb7f643c3c5ae9
+arXiv,"""R1400-S084""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,eab805b5f35ec7db02b84068fb5d2b24d158bdc097a2ee31ad6e498978ebf69d
+Crossref,"""R1400-S084""",2026-12-27,55,12,0,0,0,https://api.crossref.org/works,22a49b44c4df94ab88c130e63463bc47ed7827ca1d55f1a599474b8a4d63f4b8
+OpenAlex,"""R1400-K004""",2026-12-27,0,0,0,0,0,https://api.openalex.org/works,bc72222a565773aa9d977e5462bb3b3bd83717a9d8d125b308483519f14c100f
+arXiv,"""R1400-K004""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,b23270b6c81073204bc411bbf74aa1e7504cfe617f27cc81cbd90db2e69f2862
+Crossref,"""R1400-K004""",2026-12-27,26,12,0,0,0,https://api.crossref.org/works,f8f3b66a9930fdd9a4712718877741fcab209c1120d67f0eb26eafc805dc7345
+OpenAlex,"""2025 VG39""",2026-12-27,0,0,0,0,0,https://api.openalex.org/works,e5577f4eb8b5bd6593f3f524be7157b1a083e01ae8e30d2a9acc864e45ebbb86
+arXiv,"""2025 VG39""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,843dd94f6069e0a05e513ef25a3367d2cf630155d59d223897643356fb9f5707
+Crossref,"""2025 VG39""",2026-12-27,10565889,12,0,0,0,https://api.crossref.org/works,3c5d8d485a04f32587fce21818732cb1b2ebf4425ec97e81cb8513ec9baf989c
+arXiv,"""XMM-LSS"" ""DECam"" ""trans-Neptunian""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,51b4d0c45fd90783b5bc0df9cc6368ca93a0f51d9f3100da2d0e33c9e0469f74
+Crossref,"""XMM-LSS"" ""DECam"" ""trans-Neptunian""",2026-12-27,1601693,12,0,0,0,https://api.crossref.org/works,e9eeaf65645b30e11f4cda90b9a6415cd31b5a216991c01608a483d8a5ee7aa2
+OpenAlex,"""Roman"" ""XMM-LSS"" ""TNO""",2026-12-27,2,2,0,0,0,https://api.openalex.org/works,99a1b534aa411d43e8fda989d4ee22f91cf83fdb82b9c911ebbde50b7438dbb7
+arXiv,"""Roman"" ""XMM-LSS"" ""TNO""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,6ce18892f534d508c25585a735f1ed72ffb77abc598b93dd414f5831bb0b4827
+arXiv,"""2024A-755342""",2026-12-27,0,0,0,0,0,https://export.arxiv.org/api/query,f62c14bae650a0c8224f593947a95babb3d7429656b6c2e2e2905f23a022c857
+Crossref,"""2024A-755342""",2026-12-27,29,12,0,0,0,https://api.crossref.org/works,81e41a24b249f21c4d3a4be61b8f47ce33c9b5b5a55f1b476006c38325824b46

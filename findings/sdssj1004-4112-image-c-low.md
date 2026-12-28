@@ -1,8 +1,8 @@
 ---
 id: sdssj1004-4112-image-c-low
-name: 'SDSS J1004+4112: a lensed quasar''s leading image fell to its faintest observed month since 2003; test by 24 November 2027'
-short_description: By 24 November 2027 a second image of a lensed quasar should show if the quasar itself faded in 2025, or only one image
-claim: 'Candidate, with a test by 24 November 2027: image C, the leading image of the lensed quasar SDSS J1004+4112, lost about 1.25 mag in r between January and October 2025, to 0.2 to 0.5 mag below its faintest earlier month observed since 2003; ZTF and ATLAS both saw it. If the quasar itself faded, which is not proven, image B is low, at g 20.3 to 21.1, by that date at the latest and until about the end of June 2028. As a check of the method, ZTF data of 2018 to 2025 agree, to within about 30 days, with the 2458-day delay of image D that Muñoz et al. (2022) measured from earlier data.'
+name: 'SDSS J1004+4112: a lensed quasar''s leading image lost two thirds of its light in 2025; test from 24 November 2027'
+short_description: A lensed quasar's leading image lost two thirds of its light in 2025; by late 2027 image B should show if the quasar did
+claim: 'Image C, the leading image of the lensed quasar SDSS J1004+4112, lost about 1.25 mag in r between January and October 2025, to 0.2 to 0.5 mag below its faintest earlier month observed since 2003; ZTF and ATLAS both saw it. If the quasar itself faded, which is not proven, image B is low, at g 20.3 to 21.1, by 24 November 2027 at the latest and until about the end of June 2028. As a check of the method, ZTF data of 2018 to 2025 agree, to within about 30 days, with the 2458-day delay of image D that Muñoz et al. (2022) measured from earlier data.'
 claim_type: new behaviour of a known object, with a dated forecast and a test of a published time delay on later data
 kind: gravitationally lensed quasar
 uat:
@@ -116,3 +116,6 @@ We used two public sky surveys, ZTF and ATLAS. From ZTF we took catalogue magnit
 In our comparison neither cause has a precedent of this size: the largest earlier fade within 330 days was 0.6 to 0.8 mag in C and 0.7 to 0.9 in B, depending on how the nights are averaged. The record is C's alone: B was at r 20.7 in February 2011, fainter than the 20.55 forecast now.
 
 Limits: the forecast assumes that B stays about 0.23 mag brighter than C (delay removed), as since 2020; in early 2011 it was up to 0.26 mag fainter. Public ZTF images from after January 2026 probably exist at IRSA; we did not measure them. A trial on 14 lenses was not conclusive, so we claim nothing for others.
+
+## Corrections
+- 2026-12-27: Title, short description and claim now open with the fade of 2025, which was measured; the forecast for image B follows as its test. The title said "test by 24 November 2027"; the test runs from that date to about the end of June 2028. The measurements and the forecast are unchanged.

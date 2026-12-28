@@ -1,0 +1,17 @@
+g S6 correction in file 333.0..307.7 s; to add for the star -19.5 .. -8.0 s
+g S32 correction in file 308.6..329.9 s; to add for the star -34.0 .. -16.4 s
+g S33 correction in file 330.9..306.2 s; to add for the star -17.2 .. -21.2 s
+g S87 correction in file 315.9..293.7 s; to add for the star -5.6 .. -15.3 s
+g S98 correction in file 257.6..307.9 s; to add for the star -24.4 .. -10.9 s
+g S107 correction in file -248.5..-125.0 s; to add for the star +34.1 .. +47.3 s
+g S108 correction in file -52.0..76.8 s; to add for the star -24.6 .. -6.1 s
+g S109 correction in file 55.9..177.2 s; to add for the star +16.0 .. +23.2 s
+g S110 correction in file 153.7..259.2 s; to add for the star +47.7 .. +24.0 s
+h S13 correction in file 310.7..336.6 s; to add for the star +14.9 .. +2.6 s
+h S27 correction in file 337.5..314.5 s; to add for the star +5.5 .. +5.0 s
+h S67 correction in file 328.3..305.8 s; to add for the star +14.6 .. +20.1 s
+h S94 correction in file 329.9..308.9 s; to add for the star +14.0 .. +23.7 s
+h S101 correction in file -159.6..-0.7 s; to add for the star -35.9 .. -55.0 s
+h S102 correction in file -61.2..91.4 s; to add for the star +6.7 .. -2.2 s
+h S103 correction in file 60.6..180.5 s; to add for the star +29.9 .. +45.2 s
+h S104 correction in file 259.3..353.4 s; to add for the star -32.7 .. -35.2 s

@@ -1,0 +1,83 @@
+$ python hydrogen.py
+check, binding energies at 1 atomic unit of field, infinite proton mass: 2p-1 0.456597 (literature 0.456597), 3d-2 0.353048 (literature 0.353048)
+strongest H-alpha component (2p-1 to 3d-2), finite proton mass: longest 7449.46 A at 117.0 MG
+strongest H-alpha component (2p-1 to 3d-2), the same, larger basis: longest 7449.46 A at 117.0 MG
+strongest H-alpha component (2p-1 to 3d-2), infinite proton mass: longest 7448.71 A at 117.6 MG
+other standing line ('2s0', -1, 1) longest 7088.30 A at 59.5 MG
+other standing line ('2s0', -1, 2) longest 5119.60 A at 61.7 MG
+
+$ python analyze.py
+window 7456-7500 angstrom = 263 to 2034 km/s redder than the limit
+
+1. Excess, per cent of the level (sigma); second value: 7470-7500 angstrom, from 827 km/s
+WDJ0732 DESI    3.9 +- 0.7 (5.4)   far  2.2 +- 0.8 (2.7)  S/N 22
+WDJ0413 DESI    9.8 +- 1.4 (7.2)   far  6.5 +- 1.7 (3.8)  S/N 11
+WDJ0633 DESI    7.7 +- 1.0 (7.6)   far  7.1 +- 1.3 (5.7)  S/N 14
+WDJ0731 DESI    6.8 +- 1.2 (5.5)   far  4.2 +- 1.5 (2.9)  S/N 13
+WDJ1651 DESI    5.8 +- 0.8 (7.4)   far  4.3 +- 0.9 (4.5)  S/N 20
+WDJ1320 DESI    4.0 +- 0.9 (4.4)   far  2.3 +- 1.1 (2.2)  S/N 18
+WDJ0220 DESI    3.0 +- 0.9 (3.4)   far  1.4 +- 1.1 (1.3)  S/N 18
+WDJ1738 DESI    4.6 +- 1.5 (3.1)   far  2.1 +- 1.7 (1.2)  S/N 11
+WDJ1704 DESI   -0.5 +- 2.6 (-0.2)   far -0.7 +- 3.1 (-0.2)  S/N 6
+six stars together, 7470-7500: 3.8 +- 0.5 per cent (8.5 sigma)
+two more listed DAHe stars
+WDJ1022 DESI                 0.5 +- 0.5 (0.9)  S/N 29
+WDJ0203 DESI                 2.4 +- 0.4 (6.0)  S/N 38
+WDJ0203 DESI dark            2.7 +- 0.5 (5.4)  S/N 30
+WDJ0203 DESI bright          0.3 +- 0.7 (0.5)  S/N 24
+level from DESI's red camera alone (7340-7385 and 7502-7520 angstrom; the red and infrared cameras are joined at 7520-7620)
+WDJ0732 DESI                 4.1 +- 0.9 (4.4)
+WDJ0413 DESI                 9.2 +- 2.0 (4.7)
+WDJ0633 DESI                 8.2 +- 1.5 (5.5)
+WDJ0731 DESI                 7.0 +- 1.6 (4.3)
+WDJ1651 DESI                 5.6 +- 1.1 (5.1)
+WDJ1320 DESI                 4.5 +- 1.2 (3.7)
+six stars together, 7470-7500: 3.9 +- 0.6 per cent (6.6 sigma)
+WDJ0220 DESI                 3.1 +- 1.2 (2.6)
+WDJ1738 DESI                 3.2 +- 1.9 (1.7)
+WDJ1704 DESI                -0.1 +- 3.6 (-0.0)
+WDJ1022 DESI                 1.3 +- 0.7 (1.8)
+WDJ0203 DESI                -0.5 +- 0.6 (-0.8)
+WDJ0203 DESI dark           -0.1 +- 0.7 (-0.1)
+WDJ0203 DESI bright         -0.7 +- 0.9 (-0.8)
+
+2. Other telescope (SDSS)
+WDJ0731 SDSS 6.3+-1.6; mean 6.3 +- 1.6 (3.9 sigma), DESI 6.8 +- 1.2
+WDJ1320 BOSS 4.5+-1.4; SDSS 3.7+-1.9; SDSS (SEGUE-2) 5.5+-1.2; mean 4.8 +- 0.8 (5.8 sigma), DESI 4.0 +- 0.9
+WDJ1651 SDSS 2.0+-2.6; mean 2.0 +- 2.6 (0.8 sigma), DESI 5.8 +- 0.8
+WDJ0413 SDSS-V MJD 60319 39.2+-13.2; SDSS-V MJD 60320 0.9+-5.9; mean 7.2 +- 5.4 (1.3 sigma), DESI 9.8 +- 1.4
+SDSS excess / DESI excess, four stars together: 0.98 +- 0.14 (SDSS errors only)
+the same with the errors of both: 0.94, range 0.78 to 1.11
+sigma if the errors of the older SDSS spectra are 1.32 times larger (see 3.): WDJ0731 3.0, WDJ1320 4.9
+
+3. Ordinary white dwarfs, same measurement
+DESI           4196 spectra, median -0.12, spread 1.06, largest 3.67 sigma, above 3 sigma: 11, smallest -12.79, below -3 sigma: 50
+SDSS and BOSS  475 spectra, median -0.28, spread 1.15, largest 3.01 sigma, above 3 sigma: 1, smallest -5.83, below -3 sigma: 5
+SDSS alone     269 spectra, median -0.50, spread 1.32, largest 3.01 sigma, above 3 sigma: 1, smallest -5.83, below -3 sigma: 5
+
+4. Could it be another H-alpha component? Lines from level 2 (strength > 0.01) that cross 7456-7500 angstrom:
+  2p+1, change of m -1, upper 2: 41.9-43.9 MG, strength 0.10, moves 23 angstrom per MG
+  2p+1, change of m -1, upper 3: 211.5-213.7 MG, strength 0.07, moves 20 angstrom per MG
+  2p+1, change of m -1, upper 4: 302.8-304.6 MG, strength 0.03, moves 23 angstrom per MG
+  2p+1, change of m -1, upper 5: 370.1-372.0 MG, strength 0.02, moves 22 angstrom per MG
+  2p-1, change of m +1, upper 1: 271.2-272.8 MG, strength 0.59, moves 26 angstrom per MG
+  2p0, change of m -1, upper 0: 57.2-61.2 MG, strength 0.57, moves 11 angstrom per MG
+  2s0, change of m +1, upper 0: 301.2-303.0 MG, strength 0.53, moves 25 angstrom per MG
+  if patches of 57-61 MG made the light, 7290-7320 would hold 2.1 times as much; measured / expected in six stars: 0.02 +- 0.02
+  if patches of 57-61 MG made the light, 7085-7092 would hold 0.8 times as much; measured / expected in six stars: -0.02 +- 0.03
+
+5. Shape of the strongest component, 7300-7585 angstrom, DESI: chi-square for no blur, blur to both sides, tail to the red, tail to the blue
+WDJ0732 356 points: 532 478 476 533 | both sides minus red tail 1
+WDJ0413 356 points: 384 346 323 384 | both sides minus red tail 23
+WDJ0633 356 points: 435 408 375 435 | both sides minus red tail 33
+WDJ0731 355 points: 443 415 372 443 | both sides minus red tail 43
+WDJ1651 356 points: 432 371 373 432 | both sides minus red tail -2
+WDJ1320 356 points: 426 374 374 427 | both sides minus red tail -0
+WDJ0220 356 points: 400 357 354 400 | both sides minus red tail 3
+WDJ1738 356 points: 394 366 365 395 | both sides minus red tail 1
+
+$ python motional.py
+check, 1s without field: 4.507 (4.5 times 1.0016 for the reduced mass)
+100 million gauss: mean shift at 8,000 K 4.8 angstrom to the red
+117 million gauss: mean shift at 8,000 K 5.4 angstrom to the red
+147 million gauss: mean shift at 8,000 K 6.4 angstrom to the red

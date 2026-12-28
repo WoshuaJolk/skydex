@@ -1,0 +1,8 @@
+S11: 64 of 64 hours of the window covered; largest dip 382 ppm; elsewhere in the sector scatter 3376, 99% 881 ppm (469)
+S31: 64 of 64 hours of the window covered; largest dip 1458 ppm; elsewhere in the sector scatter 203, 99% 613 ppm (453)
+S62: 64 of 64 hours of the window covered; largest dip 447 ppm; elsewhere in the sector scatter 501, 99% 1129 ppm (494)
+S67: 64 of 64 hours of the window covered; largest dip 648 ppm; elsewhere in the sector scatter 294, 99% 838 ppm (542)
+S88: 59 of 64 hours of the window covered; largest dip 1087 ppm; elsewhere in the sector scatter 307, 99% 597 ppm (550)
+S93: 64 of 64 hours of the window covered; largest dip 4375 ppm; elsewhere in the sector scatter 2038, 99% 6242 ppm (510)
+S97: 64 of 64 hours of the window covered; largest dip 486 ppm; elsewhere in the sector scatter 479, 99% 1281 ppm (1167)
+median over sectors, sectors per hour min 6; largest dip 242 ppm at day 123.57; scatter 140

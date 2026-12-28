@@ -1,0 +1,2 @@
+# TIC 232615051: TESS cutouts of all sectors with a predicted eclipse
+mkdir -p tcm; mkdir -p tcm; printf '%s\n' 16 47 51 56 60 74 78 83 | xargs -P 8 -I{} sh -c 'for k in 1 2 3; do curl -sL -m 38 "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=259.265497&dec=60.440639&y=11&x=11&units=px&sector={}" -o tcm/{}.zip && python3 -I -m zipfile -e tcm/{}.zip tcm/s{} 2>/dev/null && rm tcm/{}.zip && break; done'

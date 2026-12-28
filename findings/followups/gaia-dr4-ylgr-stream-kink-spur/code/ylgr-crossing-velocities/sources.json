@@ -1,0 +1,4378 @@
+{
+ "retrieved": "2026-12-27",
+ "services": {
+  "gaia": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "noir": "https://datalab.noirlab.edu/tap/sync"
+ },
+ "tap_parameters": {
+  "REQUEST": "doQuery",
+  "LANG": "ADQL",
+  "FORMAT": "csv",
+  "MAXREC": 500000
+ },
+ "tap_responses": [
+  {
+   "name": "circle_-10_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',166.924148,-10.069329,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 9434,
+   "bytes": 2396533,
+   "sha256": "7d4905e40a24a5a8f78807de15b40d4e2915dd87cc0f797c34242ef81885d475"
+  },
+  {
+   "name": "circle_-10_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',172.244875,-8.434049,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 9137,
+   "bytes": 2317338,
+   "sha256": "48bf252838a2f1e7e29b0d16bbae23b153d28b6d02ebe5a68979d8ba6a4ce232"
+  },
+  {
+   "name": "circle_-14_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',165.753130,-6.245716,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 7877,
+   "bytes": 1998669,
+   "sha256": "2fd961b20b7bcfe6575884a6fa4b1a4a32e480af987b30d170d9488b8b59fcc1"
+  },
+  {
+   "name": "circle_-14_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',171.032669,-4.624420,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 7543,
+   "bytes": 1915189,
+   "sha256": "86502ede0b3f65577a6f913cccf4b4c18f9caabc653157522381a3f751939722"
+  },
+  {
+   "name": "circle_-18_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',164.586305,-2.423418,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 6850,
+   "bytes": 1740789,
+   "sha256": "9d084e65e440eacf0ecda2a9b0c3a6d02cba6b00e30c86b297fa7d9b32f77bf3"
+  },
+  {
+   "name": "circle_-18_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',169.846226,-0.808770,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 6530,
+   "bytes": 1659765,
+   "sha256": "7063fa778e762d598ab3208c37fd39f0b20c6ad5cba65e124a9e3bf2571d17d9"
+  },
+  {
+   "name": "circle_-22_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',163.413262,1.395973,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 5904,
+   "bytes": 1494801,
+   "sha256": "1bd0901f8e07d270168651eebf8ae7a255dec899571f7978d85f8d717b1c11b8"
+  },
+  {
+   "name": "circle_-22_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',168.674814,3.011173,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 5585,
+   "bytes": 1414261,
+   "sha256": "c57039597c5e87b8e1528583951b740627be36a17fcd4998bc40a1b0c0a612c1"
+  },
+  {
+   "name": "circle_-2_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',169.322484,-17.714036,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 13852,
+   "bytes": 3522004,
+   "sha256": "61e69f0859527dc8407a8f54cec6d83665754001d8f807bf2e63811d79299105"
+  },
+  {
+   "name": "circle_-2_0_2.8",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',172.070144,-16.888886,2.80000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 9020,
+   "bytes": 2294523,
+   "sha256": "beb528f19703c4fccbe001943c7aefff436fe1352a3e18ebc19fc3e226629c62"
+  },
+  {
+   "name": "circle_-2_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',174.793364,-16.027437,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 13227,
+   "bytes": 3367120,
+   "sha256": "f280896c256df0275dd4c6f4092073d9b542898ce764c682843deaf98c00f0c4"
+  },
+  {
+   "name": "circle_-6_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',168.110106,-13.892657,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 11189,
+   "bytes": 2847628,
+   "sha256": "2feca5965cc12b3a21840770a8eb98370a897be872753d72413b3b595681adc8"
+  },
+  {
+   "name": "circle_-6_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',173.494266,-12.235763,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 10817,
+   "bytes": 2750031,
+   "sha256": "d864ce61984ff4abbd1a8017efec26bc4ddfefc62e29b74c78f2f33835d1e145"
+  },
+  {
+   "name": "circle_10_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',173.254194,-29.147392,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 28453,
+   "bytes": 7239228,
+   "sha256": "2a96f7a97fb31ee11a7e439cb133d9d55ba5c4cb5760fd5a09e75f7e1b0fc53a"
+  },
+  {
+   "name": "circle_10_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',179.141373,-27.315451,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 26407,
+   "bytes": 6717676,
+   "sha256": "f84ab6d23a78e2a47e0a902271550564d08228de9cb55f60c408bb9eea2bb5e1"
+  },
+  {
+   "name": "circle_14_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',174.720089,-32.940412,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 38567,
+   "bytes": 9805971,
+   "sha256": "8c2298a457437b3b53079ee35df578f70155e774fac7a78be8deff52833fa4fc"
+  },
+  {
+   "name": "circle_14_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',180.805668,-31.037416,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 36211,
+   "bytes": 9199386,
+   "sha256": "f5c4ac2e361b1b6137162a4432978590684bd5348feefd34aab3b0041ceed431"
+  },
+  {
+   "name": "circle_18_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',176.301489,-36.719253,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 53797,
+   "bytes": 13654458,
+   "sha256": "622c5009f6e98a4f1ce7025ecefc6bf1974dda6b15028a32467c632268b2aadc"
+  },
+  {
+   "name": "circle_18_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',182.620113,-34.731103,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 50431,
+   "bytes": 12796179,
+   "sha256": "2003b7e030455a43ed62fd384901e7a3b92eb17dfc6f0ec4da4c10d3443bea7c"
+  },
+  {
+   "name": "circle_22_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',178.029748,-40.479676,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 78643,
+   "bytes": 19956405,
+   "sha256": "171944faa768caf6bd59e5d9686ec02d382b56f6e5754e32f501a979a273abea"
+  },
+  {
+   "name": "circle_22_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',184.619395,-38.389889,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 74564,
+   "bytes": 18938564,
+   "sha256": "d5fd13e9d510c7cbfb698d1a80edbc6e03325d0d123d7e97e23b684af8f6b95d"
+  },
+  {
+   "name": "circle_2_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',170.573945,-21.531672,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 17192,
+   "bytes": 4370358,
+   "sha256": "3d8ec2db840b6d0687cd3b8d4232a78d83027c470101a8dfbfcace7550060fb6"
+  },
+  {
+   "name": "circle_2_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',176.156266,-19.806624,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 16309,
+   "bytes": 4147375,
+   "sha256": "12a09a15e3d07624ccfac1ec6d47a76a9afd86c02da1b144960731f34e43da38"
+  },
+  {
+   "name": "circle_6_-2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',171.878895,-25.343562,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 21770,
+   "bytes": 5538714,
+   "sha256": "1895f02d052800d1235f66d50ba1b2e24ea24fa532713680ad1cf4f2e47f67e3"
+  },
+  {
+   "name": "circle_6_2.75_3.45",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,phot_bp_mean_mag,phot_rp_mean_mag,phot_bp_mean_flux_over_error,phot_rp_mean_flux_over_error,bp_rp,astrometric_matched_transits,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',177.599224,-23.570447,3.45000)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4.5 AND 4 AND ABS(pmdec+8.1+0.16*(dec+19))<4 AND parallax-3*parallax_error<0.5",
+   "rows": 20208,
+   "bytes": 5139254,
+   "sha256": "7e8eb2b409d1b1b747bd158e09e663723da3f811576d6491323fa7ae3b75ac81"
+  },
+  {
+   "name": "delve_-1.2_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,169.921742,-18.374760,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 51816,
+   "bytes": 8387290,
+   "sha256": "da2c208f667091ac48ac2fe1d95336c0caaf5f369b2d04ca16f33d6aca5a92a8"
+  },
+  {
+   "name": "delve_-1.2_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,172.327693,-17.650145,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 50733,
+   "bytes": 8202723,
+   "sha256": "088e6efc493f1b260f2b0492c221dae2d5454d620f4ea2b7a7504fed46debb03"
+  },
+  {
+   "name": "delve_-1.2_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,174.713979,-16.896580,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 48590,
+   "bytes": 7855536,
+   "sha256": "546dc5ade6a85aabf3ed0c98398522126365dbf3bba8e78a80d4a743a30e0a98"
+  },
+  {
+   "name": "delve_-3.6_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,169.181957,-16.083316,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 46342,
+   "bytes": 7499817,
+   "sha256": "96b360f9092bc982b4c390f744e5e10419cde92f27556cf41525dff6b058bfa1"
+  },
+  {
+   "name": "delve_-3.6_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,171.561142,-15.365428,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 47216,
+   "bytes": 7635056,
+   "sha256": "d42e74801bd7729de62d3dbffa715676020d231491afa6051390eea677a107a8"
+  },
+  {
+   "name": "delve_-3.6_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,173.923720,-14.622476,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 48119,
+   "bytes": 7773186,
+   "sha256": "3002c12a0c2bb09c6e4fa7ea2657d264a3aa60c15a820a02d6a08a9da52f86fa"
+  },
+  {
+   "name": "delve_-6.0_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,168.454912,-13.790610,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 44833,
+   "bytes": 7255990,
+   "sha256": "69e65bef6801bb2343e1ddcf0445a4f90599ee6faa00e132f08712b393221a9e"
+  },
+  {
+   "name": "delve_-6.0_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,170.811226,-13.078147,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 39869,
+   "bytes": 6446011,
+   "sha256": "68ad85101acc7d2d1f7d749e4847c9c81bc2ec753d9a4e95b11d494a8c404f4d"
+  },
+  {
+   "name": "delve_-6.0_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,173.153767,-12.344453,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 40567,
+   "bytes": 6563779,
+   "sha256": "289fff0ac2fb1f2fb0c579db7db09046084171026da063193962dcd450a5e43d"
+  },
+  {
+   "name": "delve_-8.4_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,170.075104,-10.788743,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 37976,
+   "bytes": 6129557,
+   "sha256": "af30018305002e01905dd230b8b558c06d8b398ec6102626c759fdc073ae6e7c"
+  },
+  {
+   "name": "delve_1.2_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,170.677156,-20.664531,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 55676,
+   "bytes": 9015763,
+   "sha256": "4567c91366dde971391782927cd2468a444614121f441248258993c533fa69a3"
+  },
+  {
+   "name": "delve_1.2_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,173.113942,-19.931823,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 52931,
+   "bytes": 8567640,
+   "sha256": "0b4820a8e71fe9ca3df2268b6e61044b8e293e9af221b55a2cb8316998ad69a0"
+  },
+  {
+   "name": "delve_1.2_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,175.527735,-19.166217,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 54980,
+   "bytes": 8916883,
+   "sha256": "ee374e69d37c1ffbe11c066a61c92478f3f5b101818c544fe2371826c4b3d909"
+  },
+  {
+   "name": "delve_3.6_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,171.451333,-22.952187,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 61240,
+   "bytes": 9936929,
+   "sha256": "c3afe31f74ee7edab091a05f740a9242982511c8fc4a475c9cd34d34dfeed12b"
+  },
+  {
+   "name": "delve_3.6_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,173.923225,-22.209942,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 56079,
+   "bytes": 9090542,
+   "sha256": "eba176ffa6239c47e01b09446340184dac88b38e66145b82f5ecf561a65e0e8a"
+  },
+  {
+   "name": "delve_3.6_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,176.368469,-21.430780,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 50838,
+   "bytes": 8240161,
+   "sha256": "a79184ea35f79b71f0afe303a9b34feec2770bc334972b0f6a662cc97d6b6152"
+  },
+  {
+   "name": "delve_6.0_-2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,172.247707,-25.237247,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 66408,
+   "bytes": 10763884,
+   "sha256": "56af2b5c5d87333141c72497ce95e35d762e71983de40737de0c297e2516f06b"
+  },
+  {
+   "name": "delve_6.0_0.0_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,174.759207,-24.483929,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 65038,
+   "bytes": 10543507,
+   "sha256": "c7e0e5e619691faead3d12e5c149acea66eba3b4c31ed78f9ca0b6aeaa37657b"
+  },
+  {
+   "name": "delve_6.0_2.4_1.74",
+   "service": "noir",
+   "query": "SELECT coadd_object_id,ra,dec,psf_mag_aper_8_g,psf_mag_aper_8_r,psf_mag_aper_8_i,psf_mag_err_aper_8_g,psf_mag_err_aper_8_r,psf_mag_err_aper_8_i,ebv_sfd98,ext_xgb,flags_foreground,flags_gold FROM delve_dr3.coadd_objects WHERE q3c_radial_query(ra,dec,177.240010,-23.689596,1.74000) = 't' AND ext_xgb IN (0,1) AND psf_mag_aper_8_r BETWEEN 14 AND 23.3 AND psf_mag_aper_8_g-psf_mag_aper_8_r BETWEEN -0.45 AND 1.20",
+   "rows": 61672,
+   "bytes": 9989836,
+   "sha256": "86eb19d588b2277e39e13ef3d996267f0eb18c6fc5ce33313b2e4acd348fbf7c"
+  },
+  {
+   "name": "mws_near",
+   "service": "noir",
+   "query": "SELECT targetid,ref_id,target_ra,target_dec,source_id,sn_b,sn_r,sn_z,rvs_warn,program,survey,success,zcat_primary FROM desi_dr1.mws WHERE target_ra BETWEEN 160 AND 186 AND target_dec BETWEEN -32 AND -6",
+   "rows": 86316,
+   "bytes": 12045632,
+   "sha256": "478841fa260d27f5af0bb1914af5c036cbd10fca2465ba6ea3c8a6a9089033d4"
+  },
+  {
+   "name": "mws_north",
+   "service": "noir",
+   "query": "SELECT targetid,ref_id,target_ra,target_dec,source_id,sn_b,sn_r,sn_z,rvs_warn,program,survey,success,zcat_primary FROM desi_dr1.mws WHERE target_ra BETWEEN 153 AND 180 AND target_dec BETWEEN -6 AND 7",
+   "rows": 354740,
+   "bytes": 47369854,
+   "sha256": "64adb44570ffc7aefdea759e0ed84094437be5cd7c6402c83d48ec6d5c99f5a3"
+  },
+  {
+   "name": "mws_south",
+   "service": "noir",
+   "query": "SELECT targetid,ref_id,target_ra,target_dec,source_id,sn_b,sn_r,sn_z,rvs_warn,program,survey,success,zcat_primary FROM desi_dr1.mws WHERE target_ra BETWEEN 165 AND 191 AND target_dec BETWEEN -45 AND -32",
+   "rows": 0,
+   "bytes": 107,
+   "sha256": "c3e31b4c28cd3abd7b5b64f808ccd33765186e0512c9e39994c398908874305f"
+  },
+  {
+   "name": "rvgaia-3",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index,radial_velocity,radial_velocity_error,rv_nb_transits,rv_expected_sig_to_noise,rv_single_outlier_probability,rv_assumed_sb2 FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',171.751105,-15.936866,5.55)) AND radial_velocity IS NOT NULL AND pmra BETWEEN -3.5 AND 3 AND ABS(pmdec+8.1+0.16*(dec+19))<3.5 AND parallax-3*parallax_error<0.5",
+   "rows": 561,
+   "bytes": 151770,
+   "sha256": "390c4a67b57c2f6028bd99ac6e6dd90011382172673e7ad77812f2649277b670"
+  },
+  {
+   "name": "rvgaia3",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,unreliable_astrometry,blended,radial_velocity_origin,random_index,radial_velocity,radial_velocity_error,rv_nb_transits,rv_expected_sig_to_noise,rv_single_outlier_probability,rv_assumed_sb2 FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',173.718551,-21.640777,5.55)) AND radial_velocity IS NOT NULL AND pmra BETWEEN -3.5 AND 3 AND ABS(pmdec+8.1+0.16*(dec+19))<3.5 AND parallax-3*parallax_error<0.5",
+   "rows": 812,
+   "bytes": 219539,
+   "sha256": "c042d5f4810fcf04cf7bfb1c88a02dd24b81b8044ce86fc627c0bba9754e71f8"
+  },
+  {
+   "name": "cgaia4590",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',189.866577,-26.744057,0.45)) AND parallax-3*parallax_error<0.6 AND phot_g_mean_mag<20.8 AND ruwe<1.4 AND pmra BETWEEN -4.732 AND -0.7320000000000002 AND pmdec BETWEEN -0.236 AND 3.7640000000000002",
+   "rows": 9484,
+   "bytes": 1793384,
+   "sha256": "5883c0aba93f9998480ba4011b4799ac92f4beaf45f617299e4e1d326cf1f80f"
+  },
+  {
+   "name": "cgaia7099",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',325.092133,-23.179861,0.45)) AND parallax-3*parallax_error<0.6 AND phot_g_mean_mag<20.8 AND ruwe<1.4 AND pmra BETWEEN -2.732 AND 1.268 AND pmdec BETWEEN -9.307 AND -5.307",
+   "rows": 10659,
+   "bytes": 2013793,
+   "sha256": "75f47a0f594b20fa1a5d294ac9a3ce547dd7cc30724916dff5ac96b2036fe1a6"
+  },
+  {
+   "name": "cgaia6809",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',294.998779,-30.96475,0.45)) AND parallax-3*parallax_error<0.6 AND phot_g_mean_mag<20.8 AND ruwe<1.4 AND pmra BETWEEN -5.4350000000000005 AND -1.435 AND pmdec BETWEEN -11.296 AND -7.295999999999999",
+   "rows": 31946,
+   "bytes": 6009186,
+   "sha256": "35b6608e8a33176e997a7d5d197c720e58dd00eb424c692760edac11f791fd53"
+  },
+  {
+   "name": "cgaia7089",
+   "service": "gaia",
+   "query": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',323.362579,-0.82325,0.45)) AND parallax-3*parallax_error<0.6 AND phot_g_mean_mag<20.8 AND ruwe<1.4 AND pmra BETWEEN 1.4449999999999998 AND 5.445 AND pmdec BETWEEN -4.177 AND -0.17700000000000005",
+   "rows": 13914,
+   "bytes": 2620804,
+   "sha256": "5c3208e225ac4cb98174648d3d4d665fd2867c72a75cd0b542e6a90bfa3377fa"
+  }
+ ],
+ "archives": [
+  {
+   "name": "streamfinder_gaiadr3.fits",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/streamfinder_gaiadr3.fits",
+   "bytes": 2361600,
+   "sha256": "7f37a787501a3d0e398f812b18e2ed833065fc68a78e474ca21672a45b239f4c",
+   "git_blob": "510b3da57ea0500589308af5f4704c491bd59710"
+  },
+  {
+   "name": "sf3_only_table.csv",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/sf3_only_table.csv",
+   "bytes": 2926,
+   "sha256": "71830d0c6079bce7a20093481bbb4d5a953ad8f0ec774bf23d243fe1a4618fe4",
+   "git_blob": "771baa3ff4dbba1568486d363bb55f6d0d566f10"
+  },
+  {
+   "name": "iso_a13.0_z0.00024.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a13.0_z0.00024.dat",
+   "bytes": 23604,
+   "sha256": "7d4f38861ed31fdefd40b8d69b4a8e90c3aeca2d5613245d5f5a475f11bf9530",
+   "git_blob": "15eb0f70f6a234647d6293b067baf434537a09f1"
+  },
+  {
+   "name": "iso_a12.0_z0.00024.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a12.0_z0.00024.dat",
+   "bytes": 23604,
+   "sha256": "e9f6f385b2cc54c0191af74e1378a9d11b23a276f9f6ec2f125ee8513cfff16f",
+   "git_blob": "37bb74a94c37c456c144680baff5b203e2a2edf8"
+  },
+  {
+   "name": "iso_a12.0_z0.00037.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a12.0_z0.00037.dat",
+   "bytes": 23604,
+   "sha256": "f1b717f588ec826855a87ac71ac4f3e5e77625f40dd4a1e025d6a9b4e0221007",
+   "git_blob": "47f42ca1d94a44907180a617f6521a8273f75f03"
+  },
+  {
+   "name": "iso_a11.0_z0.00024.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a11.0_z0.00024.dat",
+   "bytes": 23691,
+   "sha256": "f2c239a032778bd69de5b7d2a4fc456c972c5784f539796313eb62ff9e2ebbc5",
+   "git_blob": "d10460491a27d887a28558270d3271dbed23c89c"
+  },
+  {
+   "name": "iso_a12.0_z0.00014.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a12.0_z0.00014.dat",
+   "bytes": 23604,
+   "sha256": "a9695890de951c2838d3bbe69e7838547287202142e606bb8719043430964a18",
+   "git_blob": "19cb67b2ca1aae8e64937fbb457ed783be13edbe"
+  },
+  {
+   "name": "iso_a12.0_z0.00009.dat",
+   "url": "https://raw.githubusercontent.com/nassmohammed/DESI-DR1_streamTutorial/d66366688fddb9946c4a337032451155dc38caa4/data/dotter/iso_a12.0_z0.00009.dat",
+   "bytes": 23604,
+   "sha256": "bcdc2d78411298dc1ee32ba7fcfd139039103a8b3c9f2ed5610893cb0d952f64",
+   "git_blob": "9c14ad48691a88af9ad84d16681e2221102bf86e"
+  },
+  {
+   "name": "SDSSssppDR9_rerun122.fit.gz",
+   "url": "https://raw.githubusercontent.com/astroML/astroML-data/869ca28294159d4c6302c1e63b9402bd54abf29f/datasets/SDSSssppDR9_rerun122.fit.gz",
+   "bytes": 27479338,
+   "sha256": "e305979ff26f818fdc5d4959f728b2a3b63afe9d506e9b551a0319d9d568bdf4",
+   "git_blob": "59b0a05059b375488440be79074b76b52264235f"
+  },
+  {
+   "name": "plate-2859-54570-26.html",
+   "url": "https://raw.githubusercontent.com/sciserver/das.sdss.org/3bf624e9ecc574d845adace1e9699c7eb8b89f35/html/www/html/spectro/plate-2859-54570-26.html",
+   "bytes": 253286,
+   "sha256": "895c48741188d4696211374d785961d54e0fe29f4196df5f96541be19b91223f",
+   "git_blob": "888905a0da9920ad5708ee70df34f395e2253015"
+  },
+  {
+   "name": "plate-2708-54561-26.html",
+   "url": "https://raw.githubusercontent.com/sciserver/das.sdss.org/3bf624e9ecc574d845adace1e9699c7eb8b89f35/html/www/html/spectro/plate-2708-54561-26.html",
+   "bytes": 252555,
+   "sha256": "d7b07f7163ef8da11fe66e65f72570c195d70494784a9faf8dc9dadd1fbafec4",
+   "git_blob": "1bc43029b6d9b442aec8ba29310a7eaa98e86dd8"
+  },
+  {
+   "name": "plate-2874-54561-26.html",
+   "url": "https://raw.githubusercontent.com/sciserver/das.sdss.org/3bf624e9ecc574d845adace1e9699c7eb8b89f35/html/www/html/spectro/plate-2874-54561-26.html",
+   "bytes": 252558,
+   "sha256": "4b62ebe8d745666ae11b3fb0bc4350606fdd1d5b5e1ddd0bd2f561ea0cf9a2c2",
+   "git_blob": "80e22d008169c177a26860370018e30893a822e4"
+  },
+  {
+   "name": "gaiadr3_rrab_data.fits",
+   "url": "https://raw.githubusercontent.com/vasilybelokurov/weave_pisces_targets/ea3b219622fef32aee6ecb5c1865847b06aecccf/gaiadr3_rrab_data.fits",
+   "bytes": 20350080,
+   "sha256": "c86c1738800e851141e5ee834e1971c6f90410faf831358c6bcd35299a4b132f",
+   "git_blob": "95a26ac4081688bf4301b9449ff6b9730eab6076"
+  },
+  {
+   "name": "galstreams-1.2.1.tar.gz",
+   "url": "https://pypi.org/pypi/galstreams/1.2.1/json",
+   "bytes": 35248665,
+   "sha256": "bb98b85fe346e317b2a8e97868d0a2f4398b117227195819ffcbe5a3826483e2"
+  },
+  {
+   "name": "all_streams_unique.fits",
+   "url": "https://raw.githubusercontent.com/abonaca/streams_overview/2663cc06e5ced4b02850de15140bc9f136f3341b/data/members/all_streams_unique.fits",
+   "bytes": 22141440,
+   "sha256": "464cbe660af3e5d0b9ea26e1dc88e2086c6bbd8ae9f5f1aafc701fc5294ab8b8",
+   "git_blob": "5b4ed248fe558dfed40047f1cf74d4e02fd98b0a"
+  },
+  {
+   "name": "asas_ylgr.csv",
+   "url": "https://raw.githubusercontent.com/JosephKarpinski/ASAS-SN/9f2c42b290004367eb0c3dedba79c90b34e06b55/Gaia_DR3_Streams/df_gaia_dr3_Ylgr.csv",
+   "bytes": 134634,
+   "sha256": "578d2e521408d0b83fcb258dfd5e4bd5f189c46448888ad83540fe91217e407a",
+   "git_blob": "700bef8b15b263a667227b59485db89a1e35b162"
+  }
+ ],
+ "external_references": [
+  {
+   "url": "https://people.smp.uq.edu.au/HolgerBaumgardt/globular/orbits_table.txt",
+   "sha256": "c95a085586e11e29a655a69fb9c31116072f774209ce561c11c92de1ede4bda3"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/davidwhogg/Platypus/64373614be0830d537a0d12e564791c8fe5ada8d/cluster-catalog/harris_mwgc.txt",
+   "sha256": "68aa16f5bf142c01b404bd9790711e11876ca92e9624e4476ab79abc621b8506"
+  }
+ ],
+ "sloan_and_sky": [
+  {
+   "name": "sd10_C",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0238.fits",
+   "sha256": "f127ef2c60572f581a3e94733438df31b85d3f928415a773e02cff6586ddc421"
+  },
+  {
+   "name": "sd10_A",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0229.fits",
+   "sha256": "327ca745c76922a8b38d1d46d1bdc894d83e4864c3a53930503467f67068c8fa"
+  },
+  {
+   "name": "sd10_R",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0166.fits",
+   "sha256": "c5dcf4bdb4450dd7511cad44bfae168dbd092ad64daa5785edf3380530d05fff"
+  },
+  {
+   "name": "sd10_C2",
+   "bytes": 1327680,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2708/spec-2708-54561-0624.fits",
+   "sha256": "a6140b4554bc9b35bb7ace1fc71b4bd37215ad1d2e227cd301c5d6c6e46b108c"
+  },
+  {
+   "name": "sd10_A2",
+   "bytes": 1759680,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2874/spec-2874-54561-0137.fits",
+   "sha256": "4fb560040d385fa2c85654ca021304bf8ff18b2d7e2901c774842e16e5e7bc28"
+  },
+  {
+   "name": "ctrl2859_0002.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0002.fits",
+   "sha256": "ccec56e8e747cf9726e356dc05f5fea02991744e39b024bcffd911be462fa8c5"
+  },
+  {
+   "name": "ctrl2859_0023.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0023.fits",
+   "sha256": "fe44fa93fe349bf4640eba17b132279c477b1acd8b4ec5f9df68594aa32c693b"
+  },
+  {
+   "name": "ctrl2859_0025.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0025.fits",
+   "sha256": "daa67941ebb1ffee4416143bdea557492ba2117554a78c8853cbe2ba86ba51b4"
+  },
+  {
+   "name": "ctrl2859_0047.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0047.fits",
+   "sha256": "1b27b4abbfdc7e27542bae882865f183f9c7ddd59bac7c25aaaeddfbdb83c55b"
+  },
+  {
+   "name": "ctrl2859_0052.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0052.fits",
+   "sha256": "7d4adc90de5dda6f3868b1d08c60473cfb1c9f29f5f4607f8184413052b7e94d"
+  },
+  {
+   "name": "ctrl2859_0062.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0062.fits",
+   "sha256": "ece7e0280c04da6e70e11468e3a63d61d162d90623c7cebf353d1301f053312d"
+  },
+  {
+   "name": "ctrl2859_0066.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0066.fits",
+   "sha256": "0f68ec41d703f7eda3f69b0c0993d7b781397e9cd7d57bc3b9f7be7017dd40f3"
+  },
+  {
+   "name": "ctrl2859_0083.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0083.fits",
+   "sha256": "8fbf497339248c17f1e585b08b8e344fef0a76129ccccdddc95c568f4128a016"
+  },
+  {
+   "name": "ctrl2859_0098.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0098.fits",
+   "sha256": "b0f205962fd11394e394d25d34cb2aee1006619918cc040c77e747ea1b0ffd98"
+  },
+  {
+   "name": "ctrl2859_0115.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0115.fits",
+   "sha256": "85b190c8d0cfdf5db323b96899faefe235cf5acb1143024753393d6cc2d6af04"
+  },
+  {
+   "name": "ctrl2859_0137.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0137.fits",
+   "sha256": "1563334057db8ae87f65687b739088b54013a0c4e2edf5f8605c4377e2639534"
+  },
+  {
+   "name": "ctrl2859_0139.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0139.fits",
+   "sha256": "0bd9654cd11f0e38694fddcc063d9d7a32e4d386fdec3e7c4e5fbad93fd28abb"
+  },
+  {
+   "name": "ctrl2859_0143.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0143.fits",
+   "sha256": "fee804bbb9d4f0a745c9e1b1f88866ff4c9b6e0032d006102b23b0c501129521"
+  },
+  {
+   "name": "ctrl2859_0144.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0144.fits",
+   "sha256": "9fc72284acb24d6c1b04496ddf62e71b96a83068de8f2c196cd1e09f373992f8"
+  },
+  {
+   "name": "ctrl2859_0152.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0152.fits",
+   "sha256": "c9620817b39e51538e46c16b82bcf9bf2a2637981a35ab5b8122a891c55620b9"
+  },
+  {
+   "name": "ctrl2859_0154.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0154.fits",
+   "sha256": "bb3327efdbc71573ef3d7f1398282d7f7609965bc257ceb150971c55a814f10a"
+  },
+  {
+   "name": "ctrl2859_0194.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0194.fits",
+   "sha256": "6610d27e24114e37dfd687fd7e3d9f74bec790c96bd04bdc9218efc94e8f81ad"
+  },
+  {
+   "name": "ctrl2859_0195.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0195.fits",
+   "sha256": "e081c391b34e2aafa6f0902e53ee9934f8d1e9cb24881b51a5b7977527d08763"
+  },
+  {
+   "name": "ctrl2859_0208.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0208.fits",
+   "sha256": "d71112b3ada113c7ae3b79ff9ee73ceed0b6ef8c67f7630818babda6986ad2f2"
+  },
+  {
+   "name": "ctrl2859_0214.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0214.fits",
+   "sha256": "e7d27ac9b75c242c1eaa68901b8380b3e652eb2388445368bade18647dd41095"
+  },
+  {
+   "name": "ctrl2859_0240.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0240.fits",
+   "sha256": "79a486041a57a844c25071031bb75d60928bc2f7e1c3a90c7803e177e1a09b27"
+  },
+  {
+   "name": "ctrl2859_0281.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0281.fits",
+   "sha256": "2e5f1cbad6dab85828339a56c9acdbd5289acdfefeee4724eda82f821ee3d6fc"
+  },
+  {
+   "name": "ctrl2859_0296.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0296.fits",
+   "sha256": "d8593af0380d1a70af5248e4da2e5b1595dc96cf2ed9b35ba3831531e84234de"
+  },
+  {
+   "name": "ctrl2859_0308.fits",
+   "bytes": 1036800,
+   "url": "https://data.sdss.org/sas/dr17/sdss/spectro/redux/26/spectra/2859/spec-2859-54570-0308.fits",
+   "sha256": "077df401b6c07e301e9f5e0b5299b8aab15f6116815bc045d985b78162850a1f"
+  },
+  {
+   "name": "extra_ps1.jpg",
+   "bytes": 126149,
+   "url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=CDS%2FP%2FPanSTARRS%2FDR1%2Fcolor-z-zg-g&width=900&height=900&fov=0.116&projection=TAN&coordsys=icrs&rotation_angle=0.0&ra=168.8725&dec=-12.0089&format=jpg",
+   "sha256": "a9f8d6ca4980d331e6fcfedaa9910d101a2ddd4e7941dbd22bc2c8479480b269"
+  }
+ ],
+ "extra_queries": [
+  {
+   "name": "gaia_outer10",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT source_id,ra,dec,radial_velocity,radial_velocity_error,rv_nb_transits,rv_expected_sig_to_noise,rv_renormalised_gof,rv_chisq_pvalue,rv_method_used,rv_template_teff,rv_template_logg,grvs_mag,pmra,pmra_error,pmdec,pmdec_error,parallax,parallax_error,ruwe,teff_gspphot,mh_gspphot,logg_gspphot,phot_g_mean_mag,bp_rp FROM gaiadr3.gaia_source WHERE source_id IN (3545978983024102528,3538650841103466240,3548192746607460224,3565537675677236352,3565536644885084160,3565501293010092160,3559634088510401408,3565444084045731456)"
+   },
+   "bytes": 2074,
+   "rows": 8,
+   "sha256": "63e1deb820ac6349cbfba07013a0bb033adf6936be96742fc7b222af0b592113"
+  },
+  {
+   "name": "desius",
+   "url": "https://datalab.noirlab.edu/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT targetid,ref_id,target_ra,target_dec,source_id,sn_b,sn_r,sn_z,rvs_warn,program,survey,success,zcat_primary,vrad,vrad_err,feh,feh_err,logg,teff FROM desi_dr1.mws WHERE targetid IN (39627733117962500,39627751258326943,39627781457316323,39627787501307602,39627751258327695,39627841909818670,39627684824744723,39627769377719852,39627793536913081,39627751262521588,39627654822889201,39627636804158362,39627570844533184,39627793583049967,39627648745344081,39627558915935331,39627570840344053,39627552955827859,39627654852251724,39627805603926275,39627853939084351,2780996093083662,2780767025365005,2780803062824974,2780971946475532,2780857232261130,2780863263670286,2780851209240583,39627817696101150)"
+   },
+   "bytes": 8265,
+   "rows": 33,
+   "sha256": "d334e65c709379edc957f79b51ee1aa016577c7d2bbacb428d44938c177cfd0c"
+  },
+  {
+   "name": "mws10north",
+   "url": "https://datalab.noirlab.edu/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT targetid,target_ra,target_dec,ref_id,sn_r,vrad,vrad_err,feh,feh_err,alphafe,alphafe_err,logg,logg_err,teff,teff_err,program,survey,rvs_warn,success,zcat_primary FROM desi_dr1.mws WHERE target_ra BETWEEN 153 AND 175 AND target_dec BETWEEN -6 AND 7 AND rvs_warn=0 AND success=1 AND zcat_primary='t' AND sn_r>=5 AND vrad_err<20\n"
+   },
+   "bytes": 47295508,
+   "rows": 163611,
+   "sha256": "9ec8d4355e02d3f2f7c89efd3f5c572e0a1db6eea19617baf4818b26145c35f6"
+  },
+  {
+   "name": "ap11_0",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,teff,logg,mh,distance_gspphot,phot_variable_best_class,phot_variable_flag,phot_variable_score,rv_renormalised_gof,rv_assumed_sb2,rvs_spec_sig_to_noise FROM gaiadr4.gaia_source WHERE source_id IN (3565537675677236352,3565536644885084160,3565501293010092160,3565434665181839104,3559634088510401408,3565444084045731456,3809730412113614208,3809627234114140928,3808880146027763712,3803581255895767936,3565537675677236352,3565536644885084160,3565501293010092160,3548034966688609152,3548211678823138560,3545351642920138880,3541223251635920256,3545152871833719168,3540325977131608192,3539959706617275776,3484438836181316992,3491854457994916608,3480625111380221952,3479902285563961856,3465868359665394560,3462218045484172032,3545978983024102528,3547876808812555520,3560369940964405504,3548192746607460224,3547779124076639488,3490679492380983424,3533799555283616512,3485704923819976832,3538650841103466240,3801988514519281152,3803595725641220480,3804581502239474432,3804664274849539072,3803596339821129856,3811325086226416128,3801069181064821888,3803701514980515200,3804667332866299264,3803581255895767936)"
+   },
+   "date": "2026-12-27 10:18:32",
+   "bytes": 3942,
+   "rows": 41,
+   "sha256": "0dc07255c3afea5cbc12a4aa4f4a2b15957e16fa95f14697e9726c8d38cc1430"
+  },
+  {
+   "name": "ap11_45",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,teff,logg,mh,distance_gspphot,phot_variable_best_class,phot_variable_flag,phot_variable_score,rv_renormalised_gof,rv_assumed_sb2,rvs_spec_sig_to_noise FROM gaiadr4.gaia_source WHERE source_id IN (3786473713961034880,3785571122289003392,3759290079966763264,3804117478268746752,3787764746771026944,3759014544928802048,3759283341161960192,3758974859430930944,3785727974495501056,3804948429885580800,3808619252534533632,3808463087523327360,3763376582434558336,3787678950503848192,3805280138799834112,3789330210810512384,3789350105099099008,3789266507855440768,3805347209009264000,3801810011382991488,3789355259059878016,3808816717950425984,3814583896956253696,3808533353188100096,3805284880443747456,3810365139559974272,3804034976241128960,3803923478889969920,3791586412966379520,3790620693864051456,3790519435715343360,3786828753137594368,3786576518298662784,3591577860530049280,3808071253363357440,3804990039528575872,3802018648009818240,3790913576274296192,3790190686033978496,3788543819478308480,3785770198317956608,3759863952021193984,3565708374857846528,3564952013937095680)"
+   },
+   "date": "2026-12-27 10:18:36",
+   "bytes": 3823,
+   "rows": 44,
+   "sha256": "4fa3e291ba1d84223ee76a32d74408f94cded95e2de6f05f902f859f165235e2"
+  }
+ ],
+ "mws_tiles": [
+  {
+   "filename": "rvtab_coadd-main-backup-25301.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25301/rvtab_coadd-main-backup-25301.fits",
+   "bytes": 411840,
+   "sha256": "49124e57b0e28cc7934de83cfb5a929ba30b2e1bb5dd536f1df0a0bedab10dfa",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25302.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25302/rvtab_coadd-main-backup-25302.fits",
+   "bytes": 210240,
+   "sha256": "205ef27d79e7c9c058ccf657a2cbdd914e30bc99ab090cca180bbcce6419a554",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25303.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25303/rvtab_coadd-main-backup-25303.fits",
+   "bytes": 290880,
+   "sha256": "1626459fc739f726b611e202350c5867f1d834dd4330e1fe4be89e427ff7f778",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25305.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25305/rvtab_coadd-main-backup-25305.fits",
+   "bytes": 509760,
+   "sha256": "80d7f450e1f1b2afd08d4d3b6d3a6a22d05cb4f15a897e8a7aa91e1abe9db277",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25307.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25307/rvtab_coadd-main-backup-25307.fits",
+   "bytes": 573120,
+   "sha256": "1bbc3dcb829d03faf4268b5eeaad1ddfdf8ad229ff400785b74a9150894f5639",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25308.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25308/rvtab_coadd-main-backup-25308.fits",
+   "bytes": 573120,
+   "sha256": "f0fea26fa9af112d9a4a432b5a6aea2a15d808ac6dc467235edb8d293004c609",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25309.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25309/rvtab_coadd-main-backup-25309.fits",
+   "bytes": 486720,
+   "sha256": "b88816689d59ded4118d0393d8c7cfbda3714d2a09e24ab192337885879ae771",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25310.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25310/rvtab_coadd-main-backup-25310.fits",
+   "bytes": 480960,
+   "sha256": "2d438a54b4d8917aba9f790d457418dc7acf1cdf508e9343a47ee8ec240a74f8",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25311.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25311/rvtab_coadd-main-backup-25311.fits",
+   "bytes": 535680,
+   "sha256": "741a4cb5124f3fb6521bf9d2d73c2369a0159346af8b292990be0464817fa6d4",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25325.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25325/rvtab_coadd-main-backup-25325.fits",
+   "bytes": 639360,
+   "sha256": "378e6c58eed6370f8472c977b232cf88812ef767615d9a0a1b9dabd8fbf406d0",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25329.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25329/rvtab_coadd-main-backup-25329.fits",
+   "bytes": 446400,
+   "sha256": "4b3f8795ef57873e73ef04825be7719bb3ad2304e355cacceaeb5c0cec087fb3",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25330.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25330/rvtab_coadd-main-backup-25330.fits",
+   "bytes": 627840,
+   "sha256": "b89c0bd62524d8f1df32fb2c4816f2560dc8e22e1ee2b371f6b4525664233109",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25331.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25331/rvtab_coadd-main-backup-25331.fits",
+   "bytes": 567360,
+   "sha256": "6b376c29c4ba197152b769de740b766b9b40927d7f04d9b14544723270139205",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25332.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25332/rvtab_coadd-main-backup-25332.fits",
+   "bytes": 532800,
+   "sha256": "f97a558d2d0e09c2fd7ed44b833ab750da205345fa87a9212bdcbcf10a57ef18",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25333.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25333/rvtab_coadd-main-backup-25333.fits",
+   "bytes": 529920,
+   "sha256": "7817d75401d506894c5726e9c678d5f063e8a3f2ebb89ebe50b3a60208cbc844",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25335.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25335/rvtab_coadd-main-backup-25335.fits",
+   "bytes": 414720,
+   "sha256": "0b40ee470f12a5973373b2fbe27876bfd9cb4be96c6a39a11806a809b9456ec7",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25336.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25336/rvtab_coadd-main-backup-25336.fits",
+   "bytes": 547200,
+   "sha256": "fb194bcab9f533183a18415810fb3cfe243963b735560d493062f0ac9936c340",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25337.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25337/rvtab_coadd-main-backup-25337.fits",
+   "bytes": 593280,
+   "sha256": "40c5dda047f4e50db90972804e1747d91b57bf195c9d91ad4358e845b34388b1",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25338.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25338/rvtab_coadd-main-backup-25338.fits",
+   "bytes": 544320,
+   "sha256": "34994242264e38fb7169fae942babc69366b57f509e24e4cc0846432d5581b7d",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25339.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25339/rvtab_coadd-main-backup-25339.fits",
+   "bytes": 411840,
+   "sha256": "61f5a379b3933a7ccb2c9d8d62e2c8cbcc93abc79d20f1f558fbfb6438d55e45",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25340.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25340/rvtab_coadd-main-backup-25340.fits",
+   "bytes": 385920,
+   "sha256": "e0168e6bbcfedcc3409f55a30c00866d4d55689c6c85a2be258e2b963303293b",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25341.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25341/rvtab_coadd-main-backup-25341.fits",
+   "bytes": 466560,
+   "sha256": "66af431680408bf6277129ac76f02fe1fb1c43769e371ca941ffb63088a82f96",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25343.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25343/rvtab_coadd-main-backup-25343.fits",
+   "bytes": 495360,
+   "sha256": "ccb3953f8421e2799ae5d9a2980aa071734e1aa769b71dd1b4d0650a791145ab",
+   "nIDs": 5
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25384.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25384/rvtab_coadd-main-backup-25384.fits",
+   "bytes": 100800,
+   "sha256": "0d727aa99a9b8d4b295c0b4ceebf5e88d7f37dc51696e74710c82735514452df",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25386.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25386/rvtab_coadd-main-backup-25386.fits",
+   "bytes": 515520,
+   "sha256": "cef01d184bd9d36290214a8c8c6555df311141061bb6bc82dd80598081863bcb",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25472.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25472/rvtab_coadd-main-backup-25472.fits",
+   "bytes": 440640,
+   "sha256": "8ad25615c0ef6de605276110f9cf59c348f62e12fb51f9557a6239aac8d3b37d",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25473.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25473/rvtab_coadd-main-backup-25473.fits",
+   "bytes": 460800,
+   "sha256": "7fd48143951fa3263871501d7cffd94b2241a87f0ca881f485762e2c831a12ff",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25474.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25474/rvtab_coadd-main-backup-25474.fits",
+   "bytes": 478080,
+   "sha256": "eb42abf34a9ca06dcaebe9b7bfdb76dfe79bba03908d6421bce96e904f9d353a",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25475.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25475/rvtab_coadd-main-backup-25475.fits",
+   "bytes": 478080,
+   "sha256": "0a37817bba30e9224a6cb30bbffcfd3438de158cbc177c3afe7e4c172882f8c4",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25478.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25478/rvtab_coadd-main-backup-25478.fits",
+   "bytes": 285120,
+   "sha256": "d4f375dc6da72d6d1d2f5d8ebcce8f934cf0242e5c78e53580ecb3b0598bc011",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25480.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25480/rvtab_coadd-main-backup-25480.fits",
+   "bytes": 192960,
+   "sha256": "bd5657319784687350559a25c3ccee1acaf28a4beec779a06d72e73a57330375",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25482.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25482/rvtab_coadd-main-backup-25482.fits",
+   "bytes": 455040,
+   "sha256": "c20d3577203c7d5dec65fc9efbe6af324478816308801396bcad0da1ad436a1a",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25483.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25483/rvtab_coadd-main-backup-25483.fits",
+   "bytes": 699840,
+   "sha256": "e29354604d22a072112fe3b999b1173aa9fa8b37defb85505962e857d7f41747",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25484.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25484/rvtab_coadd-main-backup-25484.fits",
+   "bytes": 400320,
+   "sha256": "b7717648940712ac9bd80930f5a2be0b6272f0cd2f36e780f02303b0c8226bd6",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25486.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25486/rvtab_coadd-main-backup-25486.fits",
+   "bytes": 676800,
+   "sha256": "b934be203eb81aa24808055857853baa2065e976b3b71afd39717160da905b2b",
+   "nIDs": 5
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25487.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25487/rvtab_coadd-main-backup-25487.fits",
+   "bytes": 504000,
+   "sha256": "529e94671490a20661fb064d676ab45aa100d34b96135a1ceb60a9cac893460c",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25505.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25505/rvtab_coadd-main-backup-25505.fits",
+   "bytes": 696960,
+   "sha256": "e5e60d19e0b2df73444ea336288e4c427b3cdb78bc61502a07d8a68c3fdcf154",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25506.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25506/rvtab_coadd-main-backup-25506.fits",
+   "bytes": 391680,
+   "sha256": "984b99251b1ea16bcbda247d0899b40c40358b0eaadeae8fbaab00eb4046f570",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25507.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25507/rvtab_coadd-main-backup-25507.fits",
+   "bytes": 457920,
+   "sha256": "647f0ccbb085c87da8c251ffe817f75e14a2fdd95364fb95459cd28c0590f7f1",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25508.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25508/rvtab_coadd-main-backup-25508.fits",
+   "bytes": 604800,
+   "sha256": "faaadb52a60af9b955df4e34c10fef3c8001401695000d283ce922eb1d545d49",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25509.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25509/rvtab_coadd-main-backup-25509.fits",
+   "bytes": 676800,
+   "sha256": "512cd20fecaaa2767fa1ee741899c8d82d31e1652b02eeb95a0c52bd1419e486",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25510.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25510/rvtab_coadd-main-backup-25510.fits",
+   "bytes": 601920,
+   "sha256": "a10de6e70b5782342da9f5b392cfd144734a97095494818f5deb93aeaa375d79",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25511.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25511/rvtab_coadd-main-backup-25511.fits",
+   "bytes": 354240,
+   "sha256": "41957addde6f681dfc075c1fb569f93f51b540d76916d187390ed60d1d761fbe",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25512.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25512/rvtab_coadd-main-backup-25512.fits",
+   "bytes": 429120,
+   "sha256": "73aea6166bf17baedb87d3339df04a0ce87fba102c90a35ff9728b38fdf070e3",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25513.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25513/rvtab_coadd-main-backup-25513.fits",
+   "bytes": 380160,
+   "sha256": "55da0833426a5c583cb6f3246d85b00c9673e052dc0c749fca04ed0c170d3cd3",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25514.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25514/rvtab_coadd-main-bright-25514.fits",
+   "bytes": 158400,
+   "sha256": "25ecd7fc45b9b47afbf1b5d75d5f8837eb6f788c8a79b67eabe7d7b13c6d781e",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25514.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25514/rvtab_coadd-main-backup-25514.fits",
+   "bytes": 446400,
+   "sha256": "5f254d05db2891665ec62fe5cd3b0a297f64ec543d1d846002bf3105e67158f4",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-25515.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25515/rvtab_coadd-main-backup-25515.fits",
+   "bytes": 457920,
+   "sha256": "76407f780f2d5226d8743075f0b26dc6f9db9f1f6187f0ada5d0903bc5ba1188",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25515.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25515/rvtab_coadd-main-bright-25515.fits",
+   "bytes": 198720,
+   "sha256": "565157937596def6fbd546f2bbd58e1000d07644263584a5f3a91526baba3284",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25517.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25517/rvtab_coadd-main-bright-25517.fits",
+   "bytes": 178560,
+   "sha256": "9042996c684fabf8cd5b0209672e81dd02902cf0081572fdbf56c2a442a1884b",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25518.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25518/rvtab_coadd-main-bright-25518.fits",
+   "bytes": 250560,
+   "sha256": "35d058cfd4e27ffe051c31e16aebdab2cab52ee08d95a7820d8067ba4a1c2c5a",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25519.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25519/rvtab_coadd-main-bright-25519.fits",
+   "bytes": 253440,
+   "sha256": "80e012c0dff72c2a56c6fecb0c732fda93a70c8807fb9e8dbdd509c5241faf8b",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25522.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25522/rvtab_coadd-main-bright-25522.fits",
+   "bytes": 201600,
+   "sha256": "7485fc61a9dd60cb84a70ccd94fc67e2a0d451a5f0a72a99a8a8675c7b70264c",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25528.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25528/rvtab_coadd-main-bright-25528.fits",
+   "bytes": 348480,
+   "sha256": "57e2f800b6e861ae678bc053badb778511a0fbd4800cae127d2946957aab2226",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-25528.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/255/25528/rvtab_coadd-main-dark-25528.fits",
+   "bytes": 158400,
+   "sha256": "f54684d9d292c5f10c96a540531fa57c7da0765a3c9d4403919e00acd100f506",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-25529.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/255/25529/rvtab_coadd-main-dark-25529.fits",
+   "bytes": 172800,
+   "sha256": "bd5604f3762be23e0f5b322c0634c02928990aba4e4c7785f85d023d75fdc1a4",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25529.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25529/rvtab_coadd-main-bright-25529.fits",
+   "bytes": 492480,
+   "sha256": "4b05c89184fa9faacc31320b4a6610a91b7aae83733908de7d22565f1e1804ff",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25530.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25530/rvtab_coadd-main-bright-25530.fits",
+   "bytes": 408960,
+   "sha256": "dac450a54743c4b0c161dfb397c2f4d6413a368e099b6e3693b78b1563a28cf6",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-25531.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25531/rvtab_coadd-main-bright-25531.fits",
+   "bytes": 495360,
+   "sha256": "47ace0ae9751c20a36cf591f607d5725c17117641444c370346c1ad2d02fb1f9",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-25531.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/255/25531/rvtab_coadd-main-dark-25531.fits",
+   "bytes": 169920,
+   "sha256": "8740b635c8b1182a059b4d05c5ff126d12bc934cfbdf35271c0f7f87a63bb162",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26709.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26709/rvtab_coadd-main-bright-26709.fits",
+   "bytes": 267840,
+   "sha256": "edb98f03d1e5d8cd023ec24505f3b30bb977f08d3c52c29d68722eb9eeca5df2",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-26709.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/267/26709/rvtab_coadd-main-backup-26709.fits",
+   "bytes": 195840,
+   "sha256": "2ba0803b8898e2bd5befa8a3674c07a798b802433e5d31af9f24060616726d2b",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26710.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26710/rvtab_coadd-main-dark-26710.fits",
+   "bytes": 120960,
+   "sha256": "0670361e8d43c3698ef65296d6a50174705f1faf32e3f84075a22b9fdb1fd4fc",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26710.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26710/rvtab_coadd-main-bright-26710.fits",
+   "bytes": 187200,
+   "sha256": "7ec7a227ab28a5c0f032fc8dae69f8b1c51370c5d672b70c8a878f23ac779c81",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26711.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26711/rvtab_coadd-main-bright-26711.fits",
+   "bytes": 290880,
+   "sha256": "a4d9463156c1fb840e29695b6f1163bde2d7a9f2f55b8ac804304298b8faf3f8",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26713.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26713/rvtab_coadd-main-bright-26713.fits",
+   "bytes": 103680,
+   "sha256": "9c383bc3fa50b8c469dde100e4386b63028872221c9b2bc4d19398d6c36c9523",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26713.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26713/rvtab_coadd-main-dark-26713.fits",
+   "bytes": 100800,
+   "sha256": "ccbc520adfa274c0ebf7da8ce8b4ea336cf44f25da22f513f2f133884d12ef67",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26715.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26715/rvtab_coadd-main-bright-26715.fits",
+   "bytes": 250560,
+   "sha256": "554b9bd2067aeb051191e9069a09bbbc0f59497fa4089cf9a2d7d5a8a793e768",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26715.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26715/rvtab_coadd-main-dark-26715.fits",
+   "bytes": 115200,
+   "sha256": "b781a54ba97bd02dca96f956656d892b0b6689de15a489340faaa59c8477df75",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26716.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26716/rvtab_coadd-main-bright-26716.fits",
+   "bytes": 247680,
+   "sha256": "d1cb7f02f8aae608f4c2ae75cc3c16d3bd2d3a7d15c671ec612b8b88b119fd0d",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26717.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26717/rvtab_coadd-main-dark-26717.fits",
+   "bytes": 178560,
+   "sha256": "f8af1715eba23108557ee57631accf8096a770d75942f6cdc158d88865158765",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26717.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26717/rvtab_coadd-main-bright-26717.fits",
+   "bytes": 374400,
+   "sha256": "9369c128384d0f68ad956138f169a0858c2a14e74e8546bdf13b5fac1b4f8da4",
+   "nIDs": 8
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26718.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26718/rvtab_coadd-main-bright-26718.fits",
+   "bytes": 391680,
+   "sha256": "afcf14fa2350f70fbebb80e7de947bbc04da1873f5c38f82e18b3271c24b00a8",
+   "nIDs": 6
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26719.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26719/rvtab_coadd-main-bright-26719.fits",
+   "bytes": 506880,
+   "sha256": "7039a26cf9429cd40eaa371210e8941a242e3c5772a26713069973b6f75b76d9",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26719.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26719/rvtab_coadd-main-dark-26719.fits",
+   "bytes": 175680,
+   "sha256": "b3d7931ab7f76c5ab4a9cafc146558b1a5f5635beaa5684224f7d6301758b3b3",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26740.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26740/rvtab_coadd-main-bright-26740.fits",
+   "bytes": 504000,
+   "sha256": "0c7cfcb1442a10ca36f29763cfe05ae24e751e5473da3db27c1d1b4e88464d47",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26740.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26740/rvtab_coadd-main-dark-26740.fits",
+   "bytes": 141120,
+   "sha256": "703c41e9595a0e9d3660dac719037bfc91ff2abbfec9248499b43b73b4ccfd47",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26741.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26741/rvtab_coadd-main-bright-26741.fits",
+   "bytes": 590400,
+   "sha256": "c87a9051de7ed2006c857fcea0beb3a014a8fb2b256ed4f16067c5b242c5ecba",
+   "nIDs": 5
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26742.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26742/rvtab_coadd-main-bright-26742.fits",
+   "bytes": 561600,
+   "sha256": "ec6172a5cafd3b224f1adf41ed5cbc3622aab95127524f365d1a440a28823fde",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26742.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26742/rvtab_coadd-main-dark-26742.fits",
+   "bytes": 135360,
+   "sha256": "71f7916069bc50be062336bfddd0fb42838a2599ea13d0e2c920d36f82142791",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26743.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26743/rvtab_coadd-main-bright-26743.fits",
+   "bytes": 590400,
+   "sha256": "6eeacfad54d031ec41f588d352a6ef28ede07627edfed18b3f1bb72229b6d328",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26748.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/267/26748/rvtab_coadd-main-dark-26748.fits",
+   "bytes": 172800,
+   "sha256": "60b3a345cc967184188815c71a9c0019b9f58da57c8d5ec570010f1474a8c1f4",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26748.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26748/rvtab_coadd-main-bright-26748.fits",
+   "bytes": 521280,
+   "sha256": "7983c0db7e7fac87250702e1bdebadea1581afcdb9123d15f08242d8ce75c302",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26749.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26749/rvtab_coadd-main-bright-26749.fits",
+   "bytes": 541440,
+   "sha256": "bacee71ef20dc8f70944ede114531652d22c6a5f6032bc42f70199125e2c857e",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26880.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26880/rvtab_coadd-main-bright-26880.fits",
+   "bytes": 288000,
+   "sha256": "270a9b26c697dacd4d891808a9d8ac244778a033b676c4c2b19ec59ce00b986b",
+   "nIDs": 5
+  },
+  {
+   "filename": "rvtab_coadd-main-backup-26880.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/268/26880/rvtab_coadd-main-backup-26880.fits",
+   "bytes": 311040,
+   "sha256": "aa56e35f3ec5a0b33aec0ebc14fc3e299dcb47ab87c9354e25700905bc6b8ff6",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26881.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26881/rvtab_coadd-main-bright-26881.fits",
+   "bytes": 290880,
+   "sha256": "917faadbe616fe8c8b3f6a2fe0f335ae8bd11bcce0d49453e471735ee4dddaa7",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26881.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26881/rvtab_coadd-main-dark-26881.fits",
+   "bytes": 106560,
+   "sha256": "e837ddd072ad6378d7434dbfd55be6028ce6d8eb7230c24dd585fff98f104bb1",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26882.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26882/rvtab_coadd-main-bright-26882.fits",
+   "bytes": 383040,
+   "sha256": "1e7f2b28f9f9060a67ddb0c23133b5f07205c7f3fd57900cc05252ec4386aad2",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26883.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26883/rvtab_coadd-main-bright-26883.fits",
+   "bytes": 397440,
+   "sha256": "c1ea07dff3d5bab4a3fcffe2b5d847e64b5f93d0c76685bb6947b83b742e5db3",
+   "nIDs": 9
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26884.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26884/rvtab_coadd-main-bright-26884.fits",
+   "bytes": 374400,
+   "sha256": "c722c76752dfe6609f39b41120a58e05b7d2337ff49fc9ddd70913a877a24480",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26884.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26884/rvtab_coadd-main-dark-26884.fits",
+   "bytes": 135360,
+   "sha256": "f4ce1aa36e16b6a016fe567b4b1894f347ef1b0a675bd39b643f76ba6db61b60",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26885.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26885/rvtab_coadd-main-dark-26885.fits",
+   "bytes": 164160,
+   "sha256": "9fcbf387ef91f12cf97cc89bddb8d0613f8be9a3192466e2c7915b2378a9e5c7",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26885.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26885/rvtab_coadd-main-bright-26885.fits",
+   "bytes": 527040,
+   "sha256": "91495fb5cb269ed4fa7c7f3a0fb016a82c1d24497f6070cd5f93fa8521c56c0d",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26886.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26886/rvtab_coadd-main-bright-26886.fits",
+   "bytes": 457920,
+   "sha256": "71b09af75e9a5209f90189938b51a115c328b33a6115e499387d275c653c3b55",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26887.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26887/rvtab_coadd-main-dark-26887.fits",
+   "bytes": 155520,
+   "sha256": "f0224a35bb09117263794d2aa3b6766ea0a77d921f9103c5a0fe3d0bf369d002",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26887.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26887/rvtab_coadd-main-bright-26887.fits",
+   "bytes": 538560,
+   "sha256": "432c1a30f19c316a1be04c05aebb72fa3679e26597756203043d6247d30d001e",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26888.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26888/rvtab_coadd-main-bright-26888.fits",
+   "bytes": 377280,
+   "sha256": "d21f9d234bb2fc600e928ed8a241227b90005d030899ef443d659b6551b2b9e5",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26888.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26888/rvtab_coadd-main-dark-26888.fits",
+   "bytes": 164160,
+   "sha256": "4396b55cb1e66aa8745ab1a8abbe0d817bca9ab065944de134287a14f2872bc2",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26889.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26889/rvtab_coadd-main-dark-26889.fits",
+   "bytes": 112320,
+   "sha256": "fe9cda61a05816a7cdbb93daa60cff95476ed977a5d8207214b4508c9cad3a7e",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26889.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26889/rvtab_coadd-main-bright-26889.fits",
+   "bytes": 420480,
+   "sha256": "a1f4fcb6e8eb56ee422a7e18546d9dcf093ef2039d4babc7a9b3c82c5fe336c1",
+   "nIDs": 7
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26890.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26890/rvtab_coadd-main-bright-26890.fits",
+   "bytes": 480960,
+   "sha256": "eb7344947de1607a138f440676d2da9f9ecc836e5e3632627528f9c7a9b7aabc",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26890.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26890/rvtab_coadd-main-dark-26890.fits",
+   "bytes": 187200,
+   "sha256": "5ee15ef73b2c7785060293e191cbc57c35c368f4a4eade416b5106171fb4f7ba",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26891.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26891/rvtab_coadd-main-bright-26891.fits",
+   "bytes": 391680,
+   "sha256": "ea6f4d38b5172b2f72b1d5d3e948ef83ab7591a7df4a244f1fd2dcb170bfe6b0",
+   "nIDs": 5
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26892.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26892/rvtab_coadd-main-dark-26892.fits",
+   "bytes": 144000,
+   "sha256": "91e0aaccd8e0b0a31655fb3631b99a1300ea1565876272c5fdf1ce2e074b3eb0",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26892.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26892/rvtab_coadd-main-bright-26892.fits",
+   "bytes": 325440,
+   "sha256": "539e9e01160d04457026ebabb3b9296c2e1ac7b715becf45dbdf0b25cc83415d",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26893.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26893/rvtab_coadd-main-bright-26893.fits",
+   "bytes": 388800,
+   "sha256": "3486a956a9044925b6ac3197490facda803677c880766826c4c767c4f9ba58a4",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26896.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26896/rvtab_coadd-main-dark-26896.fits",
+   "bytes": 135360,
+   "sha256": "388d72d703179f25e9157d5c0b5755dd71a7e3ad7e52bb85913289d9fab2259f",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26896.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26896/rvtab_coadd-main-bright-26896.fits",
+   "bytes": 578880,
+   "sha256": "c7bf7b8f95583a9dc7b9d3b50bf03b23e0cb1d191386e9d90067eaa1e3833ba2",
+   "nIDs": 4
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26897.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26897/rvtab_coadd-main-bright-26897.fits",
+   "bytes": 466560,
+   "sha256": "a097360ffd3f4e695df6e8ea1bdd1009374b2e5c9ba37479a89e8ec3224d24b2",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26898.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26898/rvtab_coadd-main-dark-26898.fits",
+   "bytes": 172800,
+   "sha256": "42c0ca6f24b463bca010573bc9617541c621c90fb7e875d82cc457aeb23fbbdf",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26898.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26898/rvtab_coadd-main-bright-26898.fits",
+   "bytes": 650880,
+   "sha256": "86cd40f88564f54a4efcb1e87fa377923d395c7a5a0e979a6abd7e23f3d59bc2",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26912.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/269/26912/rvtab_coadd-main-dark-26912.fits",
+   "bytes": 192960,
+   "sha256": "f3a11f961baa7b298697153c9a10007f3f3a7f8d7ac1331b8af26b14cac6bc8d",
+   "nIDs": 3
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26912.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/269/26912/rvtab_coadd-main-bright-26912.fits",
+   "bytes": 593280,
+   "sha256": "57e1f1190427bbf7ba418bfba708f024ba462bbd2fa8f1f5d87433ac782444f1",
+   "nIDs": 2
+  },
+  {
+   "filename": "rvtab_coadd-main-dark-26913.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/269/26913/rvtab_coadd-main-dark-26913.fits",
+   "bytes": 138240,
+   "sha256": "05fb7dd061ef58efde92b275272009439cbf44956e217aa5814a09eae776f25f",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26913.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/269/26913/rvtab_coadd-main-bright-26913.fits",
+   "bytes": 504000,
+   "sha256": "4244714e60d5be07206ae6af8b4f29d23fea94e1b82df34045078fe7f737bfba",
+   "nIDs": 1
+  },
+  {
+   "filename": "rvtab_coadd-main-bright-26914.fits",
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/269/26914/rvtab_coadd-main-bright-26914.fits",
+   "bytes": 596160,
+   "sha256": "620eb38eeeea189f3f60018bb108bfb976a895a56ea8aa6b06a703fd5eb71b41",
+   "nIDs": 1
+  }
+ ],
+ "northern_queries": [
+  {
+   "name": "ao11_-26_2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',167.508026,6.833777,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 10:21:26",
+   "bytes": 2079667,
+   "rows": 10250,
+   "sha256": "dfe191f0c7d6d775bcfae48b3a64d67573adf4f3a9c20d630b146f1fbd5d1475"
+  },
+  {
+   "name": "ao11_-26_-2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',162.223568,5.210813,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 10:22:12",
+   "bytes": 2116957,
+   "rows": 10444,
+   "sha256": "d36b1be2d63dca197c499fb738daecad578741b168c2ed887159bca6027236fc"
+  },
+  {
+   "name": "ao11_-30_-2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',161.006408,9.019352,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 10:22:38",
+   "bytes": 2162940,
+   "rows": 10670,
+   "sha256": "06c078aea6f8bbae1546245c4df6742f08b665b3d3280d7d509ae6af36f27713"
+  },
+  {
+   "name": "ao11_-34_-2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',159.750221,12.819667,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 10:24:06",
+   "bytes": 2190661,
+   "rows": 10785,
+   "sha256": "86a2a085432a893c97da2cbfd588ad44b9889ade1152877fd165e4c1f2e637e7"
+  },
+  {
+   "name": "ao11_-38_2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',163.928644,18.301514,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 11:01:52",
+   "bytes": 2131249,
+   "rows": 10492,
+   "sha256": "041047b8c071c78c1229a6028e26157dc24fbf335e45bb2c47bfae0002e28062"
+  },
+  {
+   "name": "ao11_-42_2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',162.669946,22.118403,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:02:13",
+   "bytes": 2124926,
+   "rows": 10473,
+   "sha256": "1fb0646ac581e70c9be9de5672e92d1f97ef14b6a65a506192b783c8d1e1203a"
+  },
+  {
+   "name": "ao11_-26_8.25",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',172.827797,8.398811,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:02:31",
+   "bytes": 2031691,
+   "rows": 10009,
+   "sha256": "04f5199f30e7236fdc8dacd2b27d5764538c066bc6ac32425bd1cff8e89b7b1f"
+  },
+  {
+   "name": "ao11_-30_8.25",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',171.720413,12.204573,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:03:10",
+   "bytes": 1971325,
+   "rows": 9687,
+   "sha256": "55ae85d42ca67d24b3e7f03c0a3b3482e5b3b60ebfbca6724d376d79955f12d7"
+  },
+  {
+   "name": "ao11_-34_8.25",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',170.620349,16.016753,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 11:03:20",
+   "bytes": 2009559,
+   "rows": 9875,
+   "sha256": "aebdf51056b7d8848eaea63655deb3e3feb3ed6b302d14e671772d670eceef12"
+  },
+  {
+   "name": "ao11_-38_8.25",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',169.517957,19.833927,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 11:03:26",
+   "bytes": 2047682,
+   "rows": 10070,
+   "sha256": "e0f6114e7ec0c1b55f7ea6c9da27435cba6535fa48d20fb2a7d0dfc52152e755"
+  },
+  {
+   "name": "ao11_core-30",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',167.163843,10.902869,3.2)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4 AND 1 AND pmdec BETWEEN -17 AND -10 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:03:30",
+   "bytes": 333014,
+   "rows": 1628,
+   "sha256": "d4cc87fd31aaad83f860dfc37392483d0ce1b07fc4aaa5666474e191d8e70644"
+  },
+  {
+   "name": "ao11_core-34",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',166.185080,14.783988,3.2)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -4 AND 1 AND pmdec BETWEEN -17 AND -10 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:03:44",
+   "bytes": 352213,
+   "rows": 1722,
+   "sha256": "306b480388c349893b0fac700e4b0fcbb8586c1edffd044b0091dae5e6ca2fe6"
+  },
+  {
+   "name": "ao11_-42_8.25",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',168.402918,23.654705,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 11:03:45",
+   "bytes": 1981926,
+   "rows": 9743,
+   "sha256": "d06bcea776950313504d863ee53903358eeafcd96386285a7c5a81c045b7b34b"
+  },
+  {
+   "name": "ao11_-38_-2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',158.442273,16.609589,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35"
+   },
+   "date": "2026-12-27 11:04:03",
+   "bytes": 2165243,
+   "rows": 10664,
+   "sha256": "47d898812307b8da49afd162887c4d6300062f5c1c8f651c91fa45f34605b51f"
+  },
+  {
+   "name": "ao11_-42_-2.75",
+   "url": "https://gea.esac.esa.int/tap-server/tap/async",
+   "spec": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "MAXREC": 300000,
+    "QUERY": "SELECT source_id,ra,dec,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,parallax,parallax_error,phot_g_mean_mag,bp_rp,ruwe,radial_velocity_origin,random_index FROM gaiadr4.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',157.068178,20.386613,3.45)) AND phot_g_mean_mag<20.8 AND pmra BETWEEN -6 AND 4 AND pmdec BETWEEN -17 AND -6 AND parallax-3*parallax_error<0.5 AND ruwe<1.35",
+    "PHASE": "RUN"
+   },
+   "date": "2026-12-27 11:04:21",
+   "bytes": 2215843,
+   "rows": 10940,
+   "sha256": "ce764ab6e6c0c19f2b1deedddf02b5fbfd8930c7934099f8ede4e093dced92f1"
+  }
+ ],
+ "northern_controls": [
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25496/rvtab_coadd-main-backup-25496.fits",
+   "bytes": 515520,
+   "ids": 2,
+   "sha256": "28cd297ee0ea866ce0c02f5665faa455ea7853c4ab6e0d80c72d913a8b3d65c6"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/254/25499/rvtab_coadd-main-bright-25499.fits",
+   "bytes": 201600,
+   "ids": 1,
+   "sha256": "ae8a941832e82d6d0928fe19737fa15b3f366106f88083bf0c550e10ae00a29b"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25523/rvtab_coadd-main-bright-25523.fits",
+   "bytes": 374400,
+   "ids": 4,
+   "sha256": "ad94321a943bb9b353efd8a61dee40a99a59755543e555fd58575587a59ef5c2"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/252/25215/rvtab_coadd-main-backup-25215.fits",
+   "bytes": 285120,
+   "ids": 1,
+   "sha256": "b5c0ae3b5394b6431be1f853b736acf9c5e189e701218c63f4ac419a078c1357"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25303/rvtab_coadd-main-backup-25303.fits",
+   "bytes": 290880,
+   "ids": 1,
+   "sha256": "1626459fc739f726b611e202350c5867f1d834dd4330e1fe4be89e427ff7f778"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25304/rvtab_coadd-main-backup-25304.fits",
+   "bytes": 63360,
+   "ids": 1,
+   "sha256": "582db34dec4523c57948e327cd8432fb8d800f9a501d78e20c2bd012bcb328c3"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25305/rvtab_coadd-main-backup-25305.fits",
+   "bytes": 509760,
+   "ids": 3,
+   "sha256": "80d7f450e1f1b2afd08d4d3b6d3a6a22d05cb4f15a897e8a7aa91e1abe9db277"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25307/rvtab_coadd-main-backup-25307.fits",
+   "bytes": 573120,
+   "ids": 2,
+   "sha256": "1bbc3dcb829d03faf4268b5eeaad1ddfdf8ad229ff400785b74a9150894f5639"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25308/rvtab_coadd-main-backup-25308.fits",
+   "bytes": 573120,
+   "ids": 2,
+   "sha256": "f0fea26fa9af112d9a4a432b5a6aea2a15d808ac6dc467235edb8d293004c609"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25310/rvtab_coadd-main-backup-25310.fits",
+   "bytes": 480960,
+   "ids": 1,
+   "sha256": "2d438a54b4d8917aba9f790d457418dc7acf1cdf508e9343a47ee8ec240a74f8"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25311/rvtab_coadd-main-backup-25311.fits",
+   "bytes": 535680,
+   "ids": 1,
+   "sha256": "741a4cb5124f3fb6521bf9d2d73c2369a0159346af8b292990be0464817fa6d4"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25329/rvtab_coadd-main-backup-25329.fits",
+   "bytes": 446400,
+   "ids": 3,
+   "sha256": "4b3f8795ef57873e73ef04825be7719bb3ad2304e355cacceaeb5c0cec087fb3"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25331/rvtab_coadd-main-backup-25331.fits",
+   "bytes": 567360,
+   "ids": 1,
+   "sha256": "6b376c29c4ba197152b769de740b766b9b40927d7f04d9b14544723270139205"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25332/rvtab_coadd-main-backup-25332.fits",
+   "bytes": 532800,
+   "ids": 2,
+   "sha256": "f97a558d2d0e09c2fd7ed44b833ab750da205345fa87a9212bdcbcf10a57ef18"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25334/rvtab_coadd-main-backup-25334.fits",
+   "bytes": 187200,
+   "ids": 2,
+   "sha256": "ecec000e8703c241bdd984bb5dc4d9b0ff427399f9df198fbe1dd78adbd42752"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25337/rvtab_coadd-main-backup-25337.fits",
+   "bytes": 593280,
+   "ids": 1,
+   "sha256": "40c5dda047f4e50db90972804e1747d91b57bf195c9d91ad4358e845b34388b1"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25340/rvtab_coadd-main-backup-25340.fits",
+   "bytes": 385920,
+   "ids": 4,
+   "sha256": "e0168e6bbcfedcc3409f55a30c00866d4d55689c6c85a2be258e2b963303293b"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25341/rvtab_coadd-main-backup-25341.fits",
+   "bytes": 466560,
+   "ids": 1,
+   "sha256": "66af431680408bf6277129ac76f02fe1fb1c43769e371ca941ffb63088a82f96"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25379/rvtab_coadd-main-backup-25379.fits",
+   "bytes": 380160,
+   "ids": 2,
+   "sha256": "41bc74b1b8c0fb1244fc4947e3e0a07eb2c562221d48ac661d4623f7ce9154bf"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25384/rvtab_coadd-main-backup-25384.fits",
+   "bytes": 100800,
+   "ids": 1,
+   "sha256": "0d727aa99a9b8d4b295c0b4ceebf5e88d7f37dc51696e74710c82735514452df"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25385/rvtab_coadd-main-backup-25385.fits",
+   "bytes": 302400,
+   "ids": 1,
+   "sha256": "f9588ec41a735d20547bfa174f44cd220f2f652aff106bd31216f16c0279c71e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25386/rvtab_coadd-main-backup-25386.fits",
+   "bytes": 515520,
+   "ids": 1,
+   "sha256": "cef01d184bd9d36290214a8c8c6555df311141061bb6bc82dd80598081863bcb"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25387/rvtab_coadd-main-backup-25387.fits",
+   "bytes": 449280,
+   "ids": 1,
+   "sha256": "2e8762c097748a713382dfa82cb1744b18d75da7cbcb653c8a4541dabe6bb949"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/253/25388/rvtab_coadd-main-backup-25388.fits",
+   "bytes": 495360,
+   "ids": 2,
+   "sha256": "96299a175ff5f7d4fc008469fe8099139550e725c46fe1405f0d9889ba73ab4e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25472/rvtab_coadd-main-backup-25472.fits",
+   "bytes": 440640,
+   "ids": 3,
+   "sha256": "8ad25615c0ef6de605276110f9cf59c348f62e12fb51f9557a6239aac8d3b37d"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25474/rvtab_coadd-main-backup-25474.fits",
+   "bytes": 478080,
+   "ids": 1,
+   "sha256": "eb42abf34a9ca06dcaebe9b7bfdb76dfe79bba03908d6421bce96e904f9d353a"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25475/rvtab_coadd-main-backup-25475.fits",
+   "bytes": 478080,
+   "ids": 3,
+   "sha256": "0a37817bba30e9224a6cb30bbffcfd3438de158cbc177c3afe7e4c172882f8c4"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25478/rvtab_coadd-main-backup-25478.fits",
+   "bytes": 285120,
+   "ids": 2,
+   "sha256": "d4f375dc6da72d6d1d2f5d8ebcce8f934cf0242e5c78e53580ecb3b0598bc011"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25479/rvtab_coadd-main-backup-25479.fits",
+   "bytes": 544320,
+   "ids": 1,
+   "sha256": "7b4193838ef547d1aaef23553148e4cbfa52a90bebe6525bc6d5635fb205d518"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25482/rvtab_coadd-main-backup-25482.fits",
+   "bytes": 455040,
+   "ids": 1,
+   "sha256": "c20d3577203c7d5dec65fc9efbe6af324478816308801396bcad0da1ad436a1a"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25486/rvtab_coadd-main-backup-25486.fits",
+   "bytes": 676800,
+   "ids": 3,
+   "sha256": "b934be203eb81aa24808055857853baa2065e976b3b71afd39717160da905b2b"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/254/25490/rvtab_coadd-main-backup-25490.fits",
+   "bytes": 472320,
+   "ids": 1,
+   "sha256": "65854716d9062d782793fb8c1fbcec33cd17692195ab6e19970dbc96f4263380"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25504/rvtab_coadd-main-backup-25504.fits",
+   "bytes": 325440,
+   "ids": 1,
+   "sha256": "d748381e4957a74ce713c2f917f5f59c1a6052860c73c6d78fc3010f0b8b6f2a"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25505/rvtab_coadd-main-backup-25505.fits",
+   "bytes": 696960,
+   "ids": 1,
+   "sha256": "e5e60d19e0b2df73444ea336288e4c427b3cdb78bc61502a07d8a68c3fdcf154"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25507/rvtab_coadd-main-backup-25507.fits",
+   "bytes": 457920,
+   "ids": 1,
+   "sha256": "647f0ccbb085c87da8c251ffe817f75e14a2fdd95364fb95459cd28c0590f7f1"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25509/rvtab_coadd-main-backup-25509.fits",
+   "bytes": 676800,
+   "ids": 1,
+   "sha256": "512cd20fecaaa2767fa1ee741899c8d82d31e1652b02eeb95a0c52bd1419e486"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/255/25512/rvtab_coadd-main-backup-25512.fits",
+   "bytes": 429120,
+   "ids": 1,
+   "sha256": "73aea6166bf17baedb87d3339df04a0ce87fba102c90a35ff9728b38fdf070e3"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25514/rvtab_coadd-main-bright-25514.fits",
+   "bytes": 158400,
+   "ids": 1,
+   "sha256": "25ecd7fc45b9b47afbf1b5d75d5f8837eb6f788c8a79b67eabe7d7b13c6d781e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25515/rvtab_coadd-main-bright-25515.fits",
+   "bytes": 198720,
+   "ids": 1,
+   "sha256": "565157937596def6fbd546f2bbd58e1000d07644263584a5f3a91526baba3284"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25518/rvtab_coadd-main-bright-25518.fits",
+   "bytes": 250560,
+   "ids": 1,
+   "sha256": "35d058cfd4e27ffe051c31e16aebdab2cab52ee08d95a7820d8067ba4a1c2c5a"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25520/rvtab_coadd-main-bright-25520.fits",
+   "bytes": 172800,
+   "ids": 1,
+   "sha256": "bdf871e3b97063b81c1d45a867dffdcf1a31028afd27e53ce0483e79ab327133"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25521/rvtab_coadd-main-bright-25521.fits",
+   "bytes": 192960,
+   "ids": 1,
+   "sha256": "404bb24d5413118eb89f9ef079e438b211458f42f35c2899b472de333fce57ea"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/255/25521/rvtab_coadd-main-dark-25521.fits",
+   "bytes": 100800,
+   "ids": 1,
+   "sha256": "310019057ec40d55d4b1409a3d4eb7c25c9680f183608e9354a23eba3ec35d8a"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25528/rvtab_coadd-main-bright-25528.fits",
+   "bytes": 348480,
+   "ids": 1,
+   "sha256": "57e2f800b6e861ae678bc053badb778511a0fbd4800cae127d2946957aab2226"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25529/rvtab_coadd-main-bright-25529.fits",
+   "bytes": 492480,
+   "ids": 4,
+   "sha256": "4b05c89184fa9faacc31320b4a6610a91b7aae83733908de7d22565f1e1804ff"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/255/25529/rvtab_coadd-main-dark-25529.fits",
+   "bytes": 172800,
+   "ids": 1,
+   "sha256": "bd5604f3762be23e0f5b322c0634c02928990aba4e4c7785f85d023d75fdc1a4"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25532/rvtab_coadd-main-bright-25532.fits",
+   "bytes": 529920,
+   "ids": 2,
+   "sha256": "3a3ad60c12a725817ac9f39da352e82619d513a4d31f097105ad97aa803e9931"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/255/25534/rvtab_coadd-main-bright-25534.fits",
+   "bytes": 590400,
+   "ids": 2,
+   "sha256": "74e8727d2e760f23a50ed2ff8940d62a101b3670223c44c3d82b6725a7cbdb7e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26709/rvtab_coadd-main-bright-26709.fits",
+   "bytes": 267840,
+   "ids": 4,
+   "sha256": "edb98f03d1e5d8cd023ec24505f3b30bb977f08d3c52c29d68722eb9eeca5df2"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/267/26711/rvtab_coadd-main-bright-26711.fits",
+   "bytes": 290880,
+   "ids": 1,
+   "sha256": "a4d9463156c1fb840e29695b6f1163bde2d7a9f2f55b8ac804304298b8faf3f8"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26881/rvtab_coadd-main-bright-26881.fits",
+   "bytes": 290880,
+   "ids": 1,
+   "sha256": "917faadbe616fe8c8b3f6a2fe0f335ae8bd11bcce0d49453e471735ee4dddaa7"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26882/rvtab_coadd-main-bright-26882.fits",
+   "bytes": 383040,
+   "ids": 2,
+   "sha256": "1e7f2b28f9f9060a67ddb0c23133b5f07205c7f3fd57900cc05252ec4386aad2"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26883/rvtab_coadd-main-bright-26883.fits",
+   "bytes": 397440,
+   "ids": 1,
+   "sha256": "c1ea07dff3d5bab4a3fcffe2b5d847e64b5f93d0c76685bb6947b83b742e5db3"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26886/rvtab_coadd-main-bright-26886.fits",
+   "bytes": 457920,
+   "ids": 2,
+   "sha256": "71b09af75e9a5209f90189938b51a115c328b33a6115e499387d275c653c3b55"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26887/rvtab_coadd-main-bright-26887.fits",
+   "bytes": 538560,
+   "ids": 3,
+   "sha256": "432c1a30f19c316a1be04c05aebb72fa3679e26597756203043d6247d30d001e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26889/rvtab_coadd-main-bright-26889.fits",
+   "bytes": 420480,
+   "ids": 1,
+   "sha256": "a1f4fcb6e8eb56ee422a7e18546d9dcf093ef2039d4babc7a9b3c82c5fe336c1"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26890/rvtab_coadd-main-bright-26890.fits",
+   "bytes": 480960,
+   "ids": 2,
+   "sha256": "eb7344947de1607a138f440676d2da9f9ecc836e5e3632627528f9c7a9b7aabc"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26891/rvtab_coadd-main-bright-26891.fits",
+   "bytes": 391680,
+   "ids": 1,
+   "sha256": "ea6f4d38b5172b2f72b1d5d3e948ef83ab7591a7df4a244f1fd2dcb170bfe6b0"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/268/26892/rvtab_coadd-main-bright-26892.fits",
+   "bytes": 325440,
+   "ids": 1,
+   "sha256": "539e9e01160d04457026ebabb3b9296c2e1ac7b715becf45dbdf0b25cc83415d"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/dark/268/26894/rvtab_coadd-main-dark-26894.fits",
+   "bytes": 135360,
+   "ids": 1,
+   "sha256": "675cff08c6d68ba4ce6f4c58bce6910edd9b32f05fc35ceaaa1551d75581c04e"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/backup/269/26912/rvtab_coadd-main-backup-26912.fits",
+   "bytes": 509760,
+   "ids": 1,
+   "sha256": "11e756e5a1f5901cd56b6bfb21f9bb7b94e6053fc118655873257f747f6806f3"
+  },
+  {
+   "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/bright/269/26913/rvtab_coadd-main-bright-26913.fits",
+   "bytes": 504000,
+   "ids": 1,
+   "sha256": "4244714e60d5be07206ae6af8b4f29d23fea94e1b82df34045078fe7f737bfba"
+  }
+ ],
+ "northern_coadd_root": "https://data.desi.lbl.gov/public/dr1/vac/dr1/mws/iron/v1.0/rv_output/240520/healpix/main/",
+ "northern_coadds": [
+  [
+   5125,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   5125,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   5125,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27129,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27129,
+   "bright",
+   200,
+   63360,
+   "74e4e4c731e829f60ed8de09756a2613d9e0b67221c4c01b2e1b978b9972a2ca"
+  ],
+  [
+   27129,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27130,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27130,
+   "bright",
+   200,
+   57600,
+   "b4714d7ee2501b678bca58fc514e491e2175c372f65a45a657a5862fab3b3413"
+  ],
+  [
+   27130,
+   "dark",
+   200,
+   60480,
+   "94b118975287d93a4d01be4b2da66978a9d6774bc6a83c94eb7c49c7822a5b6f"
+  ],
+  [
+   27131,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27131,
+   "bright",
+   200,
+   92160,
+   "5f360044a351103ae87ba7c726c092d5395d6607f1f33dafc1c1264883c81c1b"
+  ],
+  [
+   27131,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27132,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27132,
+   "bright",
+   200,
+   132480,
+   "546b3f74a40e8068ebd16d6fe5ce115909c19d06dd0e31460e49aa86a874d5ec"
+  ],
+  [
+   27132,
+   "dark",
+   200,
+   72000,
+   "dcde44afbc874ef90887aed66b327d1b43961ab08e4fcc7aa777e6668c2571c7"
+  ],
+  [
+   27133,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27133,
+   "bright",
+   200,
+   172800,
+   "7ef5ce984470577ec6483c67e53acb5767b9054dd076da27cb556143bbc336b3"
+  ],
+  [
+   27133,
+   "dark",
+   200,
+   103680,
+   "880f37f7620da6a58112e864dec887662d588fa1518bbb8b7e2da0c55e979bd4"
+  ],
+  [
+   27134,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27134,
+   "bright",
+   200,
+   146880,
+   "1e0f4a8993a27f666cdc117e872e393c8ac76c14d609598cecb7852164880b43"
+  ],
+  [
+   27134,
+   "dark",
+   200,
+   57600,
+   "f3850e6b9b8ce45f5eadb39be10bf35123a6dc998d8206a89b793ed8843fc6e2"
+  ],
+  [
+   27461,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27461,
+   "bright",
+   200,
+   190080,
+   "ec301eb816139765b84c2497ec515cc49ba4ecef18806f31dad8220086beb0a9"
+  ],
+  [
+   27461,
+   "dark",
+   200,
+   66240,
+   "fa12c9c32b049071f9891d20a8829a61b76f15740f322db5794c43032b4cc70d"
+  ],
+  [
+   27463,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27463,
+   "bright",
+   200,
+   267840,
+   "fdfb8680bde320c58ef46afd021e60418fb26f33c61dcf20e0486bee8581bab5"
+  ],
+  [
+   27463,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27468,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27468,
+   "bright",
+   200,
+   172800,
+   "cb3fe4086a3617f009dbaec1f65c507d51d105a241fb2256174618531299ccf2"
+  ],
+  [
+   27468,
+   "dark",
+   200,
+   63360,
+   "773125595726833534be80ee429778bf95802b6cdfd574428b968cc051683433"
+  ],
+  [
+   27469,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27469,
+   "bright",
+   200,
+   221760,
+   "1de1313aeb85c16740d4378afabee07fd354d0c114b0b6f6a179c750d04131b7"
+  ],
+  [
+   27469,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27471,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27471,
+   "bright",
+   200,
+   198720,
+   "d73aa7a0c2a9a09fb7d4f8bf6cbadf20a379afd969a1702e384eeda58e1b8d9b"
+  ],
+  [
+   27471,
+   "dark",
+   200,
+   89280,
+   "c0a5bd7e3b6270d014b646b235719fe2c2a2c3541262ba4565cc7fadd610aee1"
+  ],
+  [
+   27472,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27472,
+   "bright",
+   200,
+   92160,
+   "4aef08bfbb8428fa350bfdb247b19abb6631503c3c9327436cd257417dd9e868"
+  ],
+  [
+   27472,
+   "dark",
+   200,
+   60480,
+   "f49d7ce45bcb9a0077146b215387a16f9ceaf5cc4f64fe3c8767d75b56fb540a"
+  ],
+  [
+   27476,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27476,
+   "bright",
+   200,
+   132480,
+   "447dcfd4c2df52b550b1026ff5998a31055782e895b61ac90b31d1f24874af52"
+  ],
+  [
+   27476,
+   "dark",
+   200,
+   63360,
+   "f9fa2a2754ad571cbe314dd93d89acee04abbc541b94356429a777b3ae3ec3cf"
+  ],
+  [
+   27483,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27483,
+   "bright",
+   200,
+   144000,
+   "2106c751c3ca9ac0e8bc2e3996a6e7e70dedf2ab03435a1340bb8e4cf2437737"
+  ],
+  [
+   27483,
+   "dark",
+   200,
+   103680,
+   "e5c5ecd783127387f9109cbe839617a212b924320b126d34bebd8479f9ce4fef"
+  ],
+  [
+   27486,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27486,
+   "bright",
+   200,
+   57600,
+   "f9ed505f918e39f250ac8b624f2b13f42dcb02dbc4c93bfa0aa13d01c9015fba"
+  ],
+  [
+   27486,
+   "dark",
+   200,
+   103680,
+   "bb3325554bb5969aa8c5ca8441c1a0324f9634f966ebd8bfd341570c9839c937"
+  ],
+  [
+   27495,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27495,
+   "bright",
+   200,
+   138240,
+   "df06ef2a67365b56c9ecd6cff9c4702606e374e10ec2c20ac0921cd2dff813dd"
+  ],
+  [
+   27495,
+   "dark",
+   200,
+   167040,
+   "c383eddc706e2386efbee2254e5ed84e538affef4a9816e9bdd3d415e72a9c2b"
+  ],
+  [
+   27504,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27504,
+   "bright",
+   200,
+   112320,
+   "e2670605131c61a2e33f397a1fe0a0e398ef5199e1f68990f03f7b64e4a27295"
+  ],
+  [
+   27504,
+   "dark",
+   200,
+   106560,
+   "ac715ee525952d519ff3eb3768fc17ad68ec6c53d26546a4c895cc404521c2a6"
+  ],
+  [
+   27505,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27505,
+   "bright",
+   200,
+   120960,
+   "fba0f443c841187ead1bb3fbd0f21efbf6ced45a0d2d4bf21466689109e9c326"
+  ],
+  [
+   27505,
+   "dark",
+   200,
+   72000,
+   "30f40e1ff0a4e75a667df705a1c2de7785094dde98147e21625159b8994e8088"
+  ],
+  [
+   27506,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27506,
+   "bright",
+   200,
+   129600,
+   "5013740888d64c8a0cf37761edfe9de6fed30d5d45a0b59fe6602f76b291276f"
+  ],
+  [
+   27506,
+   "dark",
+   200,
+   155520,
+   "ea08da3e2844a9dda2fe1529e29f165aad17ce0f6c65c8214e56a1bbaef2e5d0"
+  ],
+  [
+   27508,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27508,
+   "bright",
+   200,
+   60480,
+   "ffb91775c040cc4047935b833889020cd15a24795d7d499db469858c9c4e36d1"
+  ],
+  [
+   27508,
+   "dark",
+   200,
+   103680,
+   "4cef85292f65626a0a74675417e340d53e4324ea4272939f8d533f62c04457b5"
+  ],
+  [
+   27515,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27515,
+   "bright",
+   200,
+   103680,
+   "02fc54ea9bcd1bf5fb9fd328b61c0f0cd701df5b23030d563c8c384c78ac8217"
+  ],
+  [
+   27515,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27516,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27516,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27516,
+   "dark",
+   200,
+   109440,
+   "f4e4ef0877fcad698612bff9eeba378229f9cf9c93be5d1531fded9bbf111026"
+  ],
+  [
+   27519,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27519,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27519,
+   "dark",
+   200,
+   77760,
+   "8eaa39d4c86585f33fceb8a711bed843e14545cb849b376bae4b51c323902fa9"
+  ],
+  [
+   27604,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27604,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27604,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   27606,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27606,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27606,
+   "dark",
+   200,
+   72000,
+   "62f8ba782a39eb799f7baaa8b17d9e2d024e17fe5e8bbcadc0e7bb72525c6f04"
+  ],
+  [
+   27607,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27607,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27607,
+   "dark",
+   200,
+   92160,
+   "d2eeb4ca0e58ea7815ca6c2a1848e62b7a52e625acd7cc18a58d85e649c8fd66"
+  ],
+  [
+   27612,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27612,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27612,
+   "dark",
+   200,
+   103680,
+   "adeb75869bf208b76212960148e639c32f6f7ea024fb9e2b4fa0d3a487e59995"
+  ],
+  [
+   27613,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27613,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27613,
+   "dark",
+   200,
+   109440,
+   "2f8da164553df0db796623e634ddc188934903a914391452fe43e11bbfabe38b"
+  ],
+  [
+   27816,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27816,
+   "bright",
+   200,
+   95040,
+   "66528467bee551efac286803c33ec81ea80d3acf9c37508365694e88a0cd650b"
+  ],
+  [
+   27816,
+   "dark",
+   200,
+   97920,
+   "55694e18ed5dfd8a7826f8ed524b03a2fec230d8d1e3e1b62b934e9105122ff8"
+  ],
+  [
+   27819,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   27819,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   27819,
+   "dark",
+   200,
+   112320,
+   "8b2cc5800e737c4e4dbff4bf33a7291e23d3708109c9ed75e37aff786dbb0802"
+  ],
+  [
+   28160,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28160,
+   "bright",
+   200,
+   146880,
+   "2784fa2052610b137e30558e0ff8dfef2eb27b89650b422414287d60aadc7112"
+  ],
+  [
+   28160,
+   "dark",
+   200,
+   60480,
+   "62c3c032aeb5aec93307ef9baf84f6252dbd39c2016a08b983348f010dc949f5"
+  ],
+  [
+   28165,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28165,
+   "bright",
+   200,
+   103680,
+   "5ab313f5e2fecaee7300a5e91e20af53fe6d1cab3b1cbbc8734763a6aa0d69e2"
+  ],
+  [
+   28165,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28166,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28166,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28166,
+   "dark",
+   200,
+   83520,
+   "305b9b4b774d8fb03700efe33eb7608a8f4343243f503480bed1182600365895"
+  ],
+  [
+   28167,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28167,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28167,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28168,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28168,
+   "bright",
+   200,
+   135360,
+   "d881b3b4c567e0d988d350cf649f327c2368d095e19cb3eef72dd81d8c3c610b"
+  ],
+  [
+   28168,
+   "dark",
+   200,
+   126720,
+   "287375f52c0a6d4c2c43dc842cd4d6d59631e223ab315407e14095467c93803d"
+  ],
+  [
+   28169,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28169,
+   "bright",
+   200,
+   120960,
+   "0a15baec8f4fa044616c0924a8ef7b90d7c0946a30a48a2435b00e570b610bfa"
+  ],
+  [
+   28169,
+   "dark",
+   200,
+   103680,
+   "6f8ea46f464a6275b43a1329b86a2f1a783ba943ff56d536b76bff605d6b0f9e"
+  ],
+  [
+   28170,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28170,
+   "bright",
+   200,
+   126720,
+   "042aeb3a77871a7bcdfddea72f46113dedeae75fa03ad36cb42878cc56474d2b"
+  ],
+  [
+   28170,
+   "dark",
+   200,
+   120960,
+   "ce5378899e0c36421dec5300f38dbca991bb838e73fd88a489381070eefd659d"
+  ],
+  [
+   28171,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28171,
+   "bright",
+   200,
+   144000,
+   "6c547b055acb7d440c917404852c590dfa5451fa33e8973022e828a3e5c66049"
+  ],
+  [
+   28171,
+   "dark",
+   200,
+   112320,
+   "fa4adc8accc6ec5d75229f8c3daf58b6249a6d0914eb635c8c5150e2fdd67aeb"
+  ],
+  [
+   28192,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28192,
+   "bright",
+   200,
+   132480,
+   "38e81ab21fd31e9e4d8ebb306767118e5f078386aeecd3646d984092a9fd6902"
+  ],
+  [
+   28192,
+   "dark",
+   200,
+   103680,
+   "249b2822f9eaa85c65a74ee9b3f683afb718681ee43ef3f1e902470f3c9201e2"
+  ],
+  [
+   28193,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28193,
+   "bright",
+   200,
+   135360,
+   "6a861ce59b7a82dcb509b381b5fa0d5a73bec840097570831db2342c560ae06a"
+  ],
+  [
+   28193,
+   "dark",
+   200,
+   77760,
+   "202b8f6d2f6519aa41adc7f2347bbe8458c4f428e330f6af92b2f908adc36321"
+  ],
+  [
+   28195,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28195,
+   "bright",
+   200,
+   72000,
+   "b9d7a68a8ec2d58a254c049f214b5c0985c0067213c7969f051c7b0d1a3e43e1"
+  ],
+  [
+   28195,
+   "dark",
+   200,
+   89280,
+   "a203115a6b8e7d15567b3763f82bca0b2d24d49b06b9eef1deaa6112b4d07fef"
+  ],
+  [
+   28196,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28196,
+   "bright",
+   200,
+   89280,
+   "fb337b50342b2fe455250f2c9e985cc3d581b0dd86d6bd726815a846a75e17f2"
+  ],
+  [
+   28196,
+   "dark",
+   200,
+   89280,
+   "aad1a42fe13c3fdb86a1603c63b99ee06e42b4be396b4138414615dc5fb4d396"
+  ],
+  [
+   28197,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28197,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28197,
+   "dark",
+   200,
+   77760,
+   "9c54aa9e72b76c2253c0db01e483e58726ddcf54e4dfa9be73cc36bbdffb77d5"
+  ],
+  [
+   28198,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28198,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28198,
+   "dark",
+   200,
+   120960,
+   "eaa82758da597bd2fa840fc4545178cc70453d089195aea4d7d2317e61c5b1f6"
+  ],
+  [
+   28199,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28199,
+   "bright",
+   200,
+   77760,
+   "eca74accad55142675996904025502a4717e2b06fef7104d13addbef929310e5"
+  ],
+  [
+   28199,
+   "dark",
+   200,
+   120960,
+   "1c2b07fe5b7e877a15ce0ee3c7560d77ec4a352dba42d7d6520e795ce7abf281"
+  ],
+  [
+   28200,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28200,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28200,
+   "dark",
+   200,
+   112320,
+   "29a6d176aae000fa520f55ac92d6bde59a7c162812c4ba589757de474b48538b"
+  ],
+  [
+   28202,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28202,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28202,
+   "dark",
+   200,
+   63360,
+   "a3154bc938a8a1863e0343b67c70bd06d778ca61c583df207649bf68fa920625"
+  ],
+  [
+   28206,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28206,
+   "bright",
+   200,
+   63360,
+   "36f4da389afebe339cd4b913de1ea63cb9555e1ba7c0713d549f49bb2971405a"
+  ],
+  [
+   28206,
+   "dark",
+   200,
+   109440,
+   "86a930484a23b5687ded6e88c5836407e9cda912a7b381ae11089feb41f25574"
+  ],
+  [
+   28209,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28209,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28209,
+   "dark",
+   200,
+   155520,
+   "fb46a25c44fdc9910cd0b6716dec9b065c3d0c3e4f2678c898433042e5ab5e6d"
+  ],
+  [
+   28211,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28211,
+   "bright",
+   200,
+   66240,
+   "3618358e88df2098b13fc1f9ca3afb04cb7b9ae787fc0d163d378ff4f5522221"
+  ],
+  [
+   28211,
+   "dark",
+   200,
+   89280,
+   "32d4181aa561153cc8c53ec1c65850eec85ddbade29f6d93e9b2b0c86054ee72"
+  ],
+  [
+   28216,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28216,
+   "bright",
+   200,
+   149760,
+   "d99789160807017fb5facde1b4b8719a86231bfd831b60a9e7ee81dfa297ee48"
+  ],
+  [
+   28216,
+   "dark",
+   200,
+   103680,
+   "4b051450caadfc15c2c4c4413664268d507717e7b2d700921b63cf1a1e556436"
+  ],
+  [
+   28217,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28217,
+   "bright",
+   200,
+   132480,
+   "268a6326f3b6bd64a6342d1d674acbcb8b803c4e4e89eaf843dad04c7f6b74ad"
+  ],
+  [
+   28217,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28219,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28219,
+   "bright",
+   200,
+   141120,
+   "3c403200c187d4bc15af71d7621c14ced378ef90a6cf33222da495dafa4c8c79"
+  ],
+  [
+   28219,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28220,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28220,
+   "bright",
+   200,
+   57600,
+   "656bf0ffdf406354d52afb920f2ce2cb330710c2dabb402bf3d710916a56e879"
+  ],
+  [
+   28220,
+   "dark",
+   200,
+   57600,
+   "565506978b7f9f6164cb1f365a58cb697dfadb73873ce27e58baa1859c151a2d"
+  ],
+  [
+   28222,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28222,
+   "bright",
+   200,
+   77760,
+   "ce445742f26b26f2ad87380704ed66c73ef5202bd0e2323a619c8712577c2dcd"
+  ],
+  [
+   28222,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28266,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28266,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28266,
+   "dark",
+   200,
+   103680,
+   "60bbeb1fcf7abe2d98d7b7fd75fd3458e19b539d4e6789e5509ee83770827194"
+  ],
+  [
+   28289,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28289,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28289,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28290,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28290,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28290,
+   "dark",
+   200,
+   72000,
+   "30946418eeaca5e5420ff8eebd2dd512dc36559a8d0b89f87751e14a69c84560"
+  ],
+  [
+   28291,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28291,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28291,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28293,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28293,
+   "bright",
+   200,
+   123840,
+   "f05526c2eaacb19c74cc74455a0950366711f8874781eb5fe1155b35466411f3"
+  ],
+  [
+   28293,
+   "dark",
+   200,
+   63360,
+   "4f4cfb5548a318eda16d3f1b2fa236646074d918fb95bdf491c0abd25cd2f90e"
+  ],
+  [
+   28294,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28294,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28294,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28295,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28295,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28295,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28305,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28305,
+   "bright",
+   200,
+   120960,
+   "e3f10b6364a697a5d7b8de781515dd17dd79ecca00cd3e0b063cc2ad49ca0f52"
+  ],
+  [
+   28305,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28308,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28308,
+   "bright",
+   200,
+   57600,
+   "4a68c5844621a71560c60f47ab143628e5075009253b2b38b660c48a63c54459"
+  ],
+  [
+   28308,
+   "dark",
+   200,
+   89280,
+   "59609a6384f3709b1bd5723127be8b0b7151946a481db6d545d27f142731b6d2"
+  ],
+  [
+   28309,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28309,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28309,
+   "dark",
+   200,
+   112320,
+   "abe355424142090fbf0cb390d5dda35b581770f40cb20bfda92ef3487ce908ee"
+  ],
+  [
+   28310,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28310,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28310,
+   "dark",
+   200,
+   120960,
+   "2c50bd602c93e9ec2b92fe6855fa494439da4994662770168ac6fd9be573face"
+  ],
+  [
+   28311,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28311,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28311,
+   "dark",
+   200,
+   109440,
+   "7ce48a4d79a3478d7824536d53ed20b192ec5954b0a2f2c91e8d9e0a7f7a0121"
+  ],
+  [
+   28312,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28312,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28312,
+   "dark",
+   200,
+   72000,
+   "7fd53cc530a2a5b4b2bd452989415bb478ee753b789ec72b35b1cb68973b14c5"
+  ],
+  [
+   28313,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28313,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28313,
+   "dark",
+   200,
+   63360,
+   "58b12aec030d76335af8551fb4bb032c3d5fcf2aa9cf3919a138b02643448575"
+  ],
+  [
+   28315,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28315,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28315,
+   "dark",
+   200,
+   57600,
+   "ff52b30ded581a37965282c1454f73a6e3aa044d254100eadc4c4c03e287d3c4"
+  ],
+  [
+   28316,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28316,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28316,
+   "dark",
+   200,
+   120960,
+   "d41c3e54d78b8f36c1fde8f4d443935303b04c97aa9f09146d1a607d957b60e9"
+  ],
+  [
+   28319,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28319,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28319,
+   "dark",
+   200,
+   89280,
+   "735fcf902d880abfc12e3d069f639ab0593bede6cd134c32c3766814c5110d78"
+  ],
+  [
+   28320,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28320,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28320,
+   "dark",
+   200,
+   95040,
+   "af1461fd4ccf05232bbf7e8246b6c9b89075d8b2c5b3138614786fb664753669"
+  ],
+  [
+   28323,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28323,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28323,
+   "dark",
+   200,
+   106560,
+   "2357743920b38100817a1b83f299a3c9fead5ae8d42e1d0f24c49bcf677abc6e"
+  ],
+  [
+   28324,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28324,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28324,
+   "dark",
+   200,
+   109440,
+   "135e0fccc5e949f15a7b5547e412ccf2dc5469781bce8ffefc3d552119411d80"
+  ],
+  [
+   28325,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28325,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28325,
+   "dark",
+   200,
+   109440,
+   "65615356733c35c27447e2ec8944e082b6bece5f5eca1bddbca530cd23b09859"
+  ],
+  [
+   28333,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28333,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28333,
+   "dark",
+   200,
+   57600,
+   "ba37b039d4650263a0989434160fa5d722ac20a28b5b17549cb6bd74dfcc04d9"
+  ],
+  [
+   28334,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28334,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28334,
+   "dark",
+   200,
+   112320,
+   "318d6f74958d91c0683a7f1f86335c5b9bfdaa1ea701198f02f8d0714d8d63d9"
+  ],
+  [
+   28337,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28337,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28337,
+   "dark",
+   200,
+   57600,
+   "91835a1967a66b8b0b6ae6509bc2840402e64ac9413cb46456ff714cf0757390"
+  ],
+  [
+   28338,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28338,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28338,
+   "dark",
+   200,
+   63360,
+   "4691cf7bf2fe4a6d2fea3e81e934b09d90d8c28e373daf447a1f81a9ccacd57c"
+  ],
+  [
+   28339,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28339,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28339,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28340,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28340,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28340,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28342,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28342,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28342,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28343,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28343,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28343,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28344,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28344,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28344,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28345,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28345,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28345,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28346,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28346,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28346,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28350,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28350,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28350,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28362,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28362,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28362,
+   "dark",
+   200,
+   60480,
+   "e9077a25c17faaff6db89ae1ef1ac0682393865a01713525f463882531ba8672"
+  ],
+  [
+   28363,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28363,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28363,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28364,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28364,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28364,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28365,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28365,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28365,
+   "dark",
+   200,
+   57600,
+   "1252459d753ddce560af5e03815715f80712043cca1a6672d4788f6a1628d314"
+  ],
+  [
+   28378,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28378,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28378,
+   "dark",
+   200,
+   106560,
+   "e23c984651a98678617cf8304214d7f77d18a2d31b9fc6bdf8501bfe85f25dc0"
+  ],
+  [
+   28384,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28384,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28384,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28385,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28385,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28385,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28386,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28386,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28386,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28387,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28387,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28387,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28392,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28392,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28392,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28393,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28393,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28393,
+   "dark",
+   404,
+   153,
+   ""
+  ],
+  [
+   28394,
+   "backup",
+   404,
+   153,
+   ""
+  ],
+  [
+   28394,
+   "bright",
+   404,
+   153,
+   ""
+  ],
+  [
+   28394,
+   "dark",
+   404,
+   153,
+   ""
+  ]
+ ],
+ "northern_programs": {
+  "3869633420502536960": "bright",
+  "3981950388705761920": "bright",
+  "3871223829712591360": "dark",
+  "3967689555389852160": "dark"
+ }
+}
