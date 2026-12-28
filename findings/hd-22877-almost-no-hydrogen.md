@@ -22,7 +22,7 @@ images:
   fov_arcsec: 180
   scale_label: '180" across, HD 22877'
   figure: findings/assets/hd-22877-almost-no-hydrogen/spectra.webp
-  figure_caption: "HD 22877 and R Coronae Borealis have the same lines. The ordinary star has a deep hydrogen line; the other two don't."
+  figure_caption: "The ordinary star has a deep hydrogen line. HD 22877 and R Coronae Borealis don't. The likeness doesn't show what kind of star HD 22877 is."
 coords:
   ra_deg: 55.30367
   dec_deg: 24.89293
@@ -47,6 +47,9 @@ summary_rows:
 - label: Its carbon lines
   value: "2 to 10 times as strong"
   dim: "as in any of the 12 ordinary stars"
+- label: Its carbon for its iron (Sun = 1)
+  value: "3 by one measurement, 19 by another"
+  dim: "so its kind stays open"
 - label: Expected wrong ones
   value: "about 1 in 6, at most half"
   dim: "by our strictest count, made afterwards"
@@ -123,10 +126,10 @@ reproduce:
   repo: null
   data_inputs: "Gaia DR4: mean RVS spectra (846 to 870 nm) of stars with Teff 5000 to 8200, [M/H] above 0.8 and log g 3.0 to 4.2 in ESA's neural-network table, signal 10 or more. LAMOST spectra of HD 22877."
 credit:
-  observed_by: "Gaia (ESA/DPAC), LAMOST (National Astronomical Observatories, Chinese Academy of Sciences), 2MASS, WISE and ASAS teams"
+  observed_by: "Gaia (ESA/DPAC), LAMOST (National Astronomical Observatories, Chinese Academy of Sciences), APOGEE (Sloan Digital Sky Survey), 2MASS, WISE and ASAS teams"
   found_by: "@emrgnt-cmplxty"
 data:
-  survey: "Gaia DR4; LAMOST; 2MASS; WISE; ASAS; APPLAUSE"
+  survey: "Gaia DR4; LAMOST; APOGEE; 2MASS; WISE; ASAS; APPLAUSE"
   release: "Public archive data, among them Gaia DR4"
   usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. Our tables and the figure, which we drew ourselves: CC BY 4.0."
 known_check:
@@ -138,7 +141,7 @@ known_check:
   - "VizieR (copy at Harvard) within 5 arcseconds, OpenAlex and the web by name"
   - "ESO's archive of raw files"
   - "Skydex, 2,821 findings"
-  result: "Asked on 26 and 27 December 2026. No list says that one of the six has almost no hydrogen. That says little: the lists of soot stars, carbon stars, helium stars and variable stars reach the whole sky, but they collect what others found (of 137 bright warm carbon stars only 7 stand in III/227), and ESO's archive holds only what somebody pointed at. Gaia's own labels know carbon stars and fading soot stars, but none that we know of says 'almost no hydrogen'. NOT ASKED: SIMBAD, the main star database; its home in Strasbourg is down after a cybersecurity incident (operators' notice of 7 December 2026), and its copies in South Africa and at Harvard didn't answer. Also closed to programs: the GALAH spectrum of CD-55 7274 and one paper of 2 November 2026 on this kind of star (aa62934-26). Already listed as something else: HD 22877 as G0, by ASAS as a young star, by ASAS-SN as a star with a gas disk; APOGEE lists far too much carbon and nitrogen for it, without comment; J18015465-2814338 by OGLE as a small red giant; the two CD stars as 'Ge' in a list of 1972."
+  result: "Asked on 26 and 27 December 2026. No list says that one of the six has almost no hydrogen. That says little: the lists of soot stars, carbon stars, helium stars and variable stars reach the whole sky, but they collect what others found (of 137 bright warm carbon stars only 7 stand in III/227), and ESO's archive holds only what somebody pointed at. Gaia's own labels know carbon stars and fading soot stars, but none that we know of says 'almost no hydrogen'. NOT ASKED: SIMBAD, the main star database; its home in Strasbourg is down after a cybersecurity incident (operators' notice of 7 December 2026), and its copies in South Africa and at Harvard didn't answer. Also closed to programs: the GALAH spectrum of CD-55 7274 and one paper of 2 November 2026 on this kind of star (aa62934-26). Already listed as something else: HD 22877 as G0, by ASAS as a young star, by ASAS-SN as a star with a gas disk; a study of 2019 gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra and without comment; J18015465-2814338 by OGLE as a small red giant; the two CD stars as 'Ge' in a list of 1972."
 reported_to: "not yet"
 ---
 
@@ -148,7 +151,9 @@ HD 22877, a star you can see with binoculars, very probably has almost no hydrog
 
 The main doubts: the five rest on one telescope, and by our strictest count about 1 in 6 such finds is expected to be wrong, at most half.
 
-Nine tenths of the atoms in an ordinary star are hydrogen. [About 235 giants](https://zenodo.org/records/24200207) are known that have lost nearly all of theirs, many astronomers think when two burnt-out stars merged. Some make soot and vanish for months (R Coronae Borealis stars, here "soot stars"). Their quiet sisters look like any yellow star.
+Nine tenths of the atoms in an ordinary star are hydrogen. [About 235 giants](https://zenodo.org/records/24200207) are known that have lost nearly all of theirs, many astronomers think when two burnt-out stars merged. Some make soot and vanish for months (R Coronae Borealis stars, here "soot stars"). Their quiet sisters look like any yellow star. A few other stars lost their hydrogen to a partner.
+
+**We don't know what kind of star HD 22877 is.** One measurement gives it 3 times the Sun's carbon for its iron, a second one, made without its name, 19 times. An earlier version of this page guessed a soot star from its carbon and its dust; that guess is gone, because the two values are too far apart to show the kind.
 
 ## Results
 
@@ -180,7 +185,7 @@ Warm dust surrounds it, and this dust has probably changed ([follow-up](https://
 
 ## What was known before
 
-HD 22877 is listed as an ordinary G0 star, by ASAS as a young star, by ASAS-SN as a star with a gas disk. APOGEE lists far too much carbon and nitrogen for it, without comment. A list of 1972 calls the two CD stars "Ge". Three finds were known as carbon stars, but not as poor in hydrogen.
+HD 22877 is listed as an ordinary G0 star, by ASAS as a young star, by ASAS-SN as a star with a gas disk. A study of 2019 ([Ting et al.](https://arxiv.org/abs/1804.01530)) gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra and without comment. A list of 1972 calls the two CD stars "Ge". Three finds were known as carbon stars, but not as poor in hydrogen.
 
 On 26 and 27 December 2026 we found no list or paper that says of any of the twelve that it lacks hydrogen. Which could have said it?
 
@@ -194,6 +199,7 @@ On 26 and 27 December 2026 we found no list or paper that says of any of the twe
 |---|---|---|
 | Gaia, fine spectra, 846 to 870 nm | 104 stars, judged once | 3 spoiled ones |
 | LAMOST, three nights of 2014 and 2016 | HD 22877, 12 ordinary stars, known soot stars | its printed speeds: for one star they differ by 80 km/s within a month |
+| APOGEE, sharp infrared spectra, three nights | carbon and iron of HD 22877, 25 yellow giants (Cepheids) and one known soot star | the hydrogen lines of HD 22877: our way of reading them missed its own test |
 | Gaia, single speeds, 2014 to 2020 | 12 of HD 22877, 40 soot stars, 54 doubles | 2 of 1,049 speeds, over 100 km/s off |
 
 ## How we measured
@@ -219,13 +225,14 @@ All marks were set before the data were loaded, except where the table says othe
 | Carbon band, first try | limit from known stars and Cepheids | **Missed:** none of 12 passed. Two Cepheids with hardly any blue light pushed the limit from 0.25 to 0.97, a fault in our rule |
 | Carbon band, second try, fresh stars | at most 1 with hydrogen reaches 0.25 | Passed: 0 of 29, and 13 of 21 known ones do. So do five finds, whose values we knew beforehand |
 | Ordinary carbon stars, 107, of them 88 warm | none passes | Passed: none comes close |
+| Carbon for its iron, infrared | a second measurement without names within 2 times | **Missed:** 3.2 and 19 times the Sun's. For four Cepheids the two agree. So the kind of star stays open |
 | Finds expected to be wrong, counted for the six and the two close doubles | fewer than 1 in 10 | Passed by the plan's two ways, 4 and 9 in 100. **A stricter count, made later, says 17 in 100, at most half** |
 | Partner: does the method work? | five marks | Passed: 0 of 40 soot stars called double, 51 of 54 doubles found, 95% of planted orbits found. HD 22877 itself: "quiet" |
 | Did HD 22877 ever fade? | 1 magnitude, two nights within 60 days | Not in 206 nights (ASAS, 2002 to 2009), nor by more than 0.26 for Gaia (2014 to 2020). One plate of 1921 shows it 2 magnitudes fainter, but 2 of 11 neighbors "fall" on plates, too |
 | Dust, 1996 against 2006 | 1 in 100 steady stars as far off, and 30% | Passed for "probably": 2 of 886, and 57% more light. We knew this odd value before we set the mark. **"Very probably" (0.3 in 100) missed** |
 | Dust, 1983 against 2010 | 8 usable soot stars | **Missed:** 7. So its 0.90 times doesn't mean "unchanged" |
 
-**Who measured blind.** Only the judge. Readers repeated the main numbers with their own programs, but knew which star it was. All are AI agents of one model. No astronomer has checked this.
+**Who measured blind.** The judge, and the second measurer of the carbon. That one had seen the star's name in the name of a folder and says that it didn't use it. Readers repeated the main numbers with their own programs, but knew which star it was. All are AI agents of one model. No astronomer has checked this.
 
 **What we got wrong.** We first measured a known soot star at a wrong speed (+180 instead of -338 km/s), and so believed that HD 22877 has carbon bands as deep. They are weak at best. Its carbon shows in single atoms.
 
@@ -237,15 +244,15 @@ All marks were set before the data were loaded, except where the table says othe
 - **No partner doesn't mean soot star.** Most lone stars are as quiet, and a burnt-out core that flared up once more would be alone, too. A partner like the known ones (swing 46 to 51 km/s) would look this quiet in 0.1 of 100 cases, but one lighter than about a tenth of the Sun, or a far one, could stay hidden. The known hydrogen-poor doubles couldn't be tested: Gaia marks all their 99 speeds as invalid, because of bright lines. HD 22877 shows none.
 - **The changed dust rests on one value of one satellite,** and the shape of the light may explain a part. Among the 43 steady stars as dusty as HD 22877 one is as far off, a chance of 4.5 in 100, which misses our mark.
 
-Our guess, from carbon and dust, is a soot star that rarely or never makes enough soot to fade.
+**What kind of star it is stays open.** 17 known soot stars have 15 to 230 times the Sun's carbon for their iron. HD 22877 has 3.2 (1.8 to 5.6) by our simple model and 19 (6.5 to 48) by the second one, which has many layers. For the one soot star we could test, with a published 23, ours came out too low (13) and the second too high (36). So we can't say which is nearer the truth.
 
 ## What would settle it
 
 - **For each star one spectrum from 470 to 670 nanometers.** It shows carbon and hydrogen at once. For most, a mirror of one or two meters is enough.
-- **For HD 22877** a sharp spectrum of carbon and nitrogen (stars stripped by a partner have much nitrogen, little carbon), or old photographs that show it dark.
+- **For HD 22877** a sharp spectrum in visible light, which shows dozens of carbon lines. At least 15 times the Sun's carbon for its iron, as in the known soot stars, would speak for one. Old photographs that show it dark would settle it at once.
 
 ## Sources
 
-Gaia DR4 (ESA), LAMOST DR7, orbits from the catalog SB9. ESA's table: arXiv:2612.03724. Known stars: Tisserand et al. 2022 (arXiv:2112.07693), Crawford et al. 2022 (arXiv:2210.04416). Hydrogen-poor doubles: Jeffery 2022 (arXiv:2211.03598). Smaller details: the README beside the program.
+Gaia DR4 (ESA), LAMOST DR7, APOGEE (Sloan Digital Sky Survey, release 17), orbits from the catalog SB9. ESA's table: arXiv:2612.03724. Known stars: Tisserand et al. 2022 (arXiv:2112.07693), Crawford et al. 2022 (arXiv:2210.04416). Their carbon and iron: Asplund et al. 2000, from the table in Jeffery et al. 2011 (arXiv:1103.1556). Hydrogen-poor doubles: Jeffery 2022 (arXiv:2211.03598). Smaller details: the README beside the program.
 
 Made with AI agents. No journal has reviewed it.

@@ -70,6 +70,20 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 - DY Centauri, a hydrogen-poor star, had a partner reported in 2012 (arXiv:1210.4199). Spectra of 2020 didn't confirm it (arXiv:2002.03931).
 - Gaia's third release: middle speed -40.7 km/s, range 3 km/s, no partner marked.
 
+**Carbon, iron and sulfur in the infrared.** From APOGEE's spectra of three nights (1.51 to 1.70 micrometers, public since 2017). Sun = 1, in brackets the range that each measurement couldn't exclude.
+
+| | Carbon for iron, ours | second | published | Carbon for sulfur, ours | second | published |
+|---|---|---|---|---|---|---|
+| HD 22877 | 3.2 (1.8 to 5.6) | 19 (6.5 to 48) | none | 1.7 (1.4 to 2.0) | 7.9 (4.5 to 14) | none |
+| UV Cassiopeiae, soot star | 13 (0.7 to 280) | 36 (15 to 100) | 23 | 3.2 (2.3 to 5) | 11 (7 to 21) | 8 |
+| Cepheids | 0.2 to 1.0 (15 stars) | 0.5 to 0.7 (4 of them) | 0.3 to 0.8 | 0.3 to 0.6 | 0.4 to 0.7 | 0.3 to 0.7 |
+
+- Rules fixed before the star was opened: at least 7.4 times the Sun's carbon for its iron over the whole range means "as much as soot stars", at most 3.7 "speaks against a soot star", a range wider than 2.5 times "can't tell". Ours is 3.1 times wide.
+- The second measurement had to agree within 2 times. It misses that for HD 22877 (5.9 for iron, 4.8 for sulfur) and for UV Cassiopeiae (2.8 and 3.4), and meets it for four Cepheids (at most 1.7).
+- Ours treats the outer gas as one layer and fits stars without hydrogen badly. In the second one two groups of iron lines contradict each other, and its measurer widened the ranges by hand after seeing them, to 4.7 to 74 for HD 22877.
+- Both say that HD 22877 has more carbon for its iron than ordinary yellow giants.
+- **The hydrogen lines in these spectra stay unread.** Our way of reading them had to show hydrogen in 40 of 42 Cepheids and found it in 37, twice. A known star without hydrogen, HD 182040, missed its limit as well.
+
 **Which lists could have the twelve stars.**
 
 | List | Reaches the places? | Worth of its silence |
@@ -86,4 +100,4 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 
 **The list of 1972** (bibcode 1972POAN....2...59S): seven of its 3,143 stars are labeled "Ge" in some form, among them CD-55 7274, CD-51 11237 and J19444060-3454422, a known sister without dust. We looked after the finds were known, so the overlap has no chance number.
 
-**Credits.** This work uses data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC). LAMOST (Guoshoujing Telescope) is operated by the National Astronomical Observatories, Chinese Academy of Sciences. Also used: 2MASS, WISE, ASAS, APPLAUSE, VizieR and VSX. The measuring was done with AI agents. The observations belong to the surveys. Text, tables and chart CC BY 4.0, program Apache 2.0.
+**Credits.** This work uses data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC). LAMOST (Guoshoujing Telescope) is operated by the National Astronomical Observatories, Chinese Academy of Sciences. Also used: APOGEE (release 17 of the Sloan Digital Sky Survey), 2MASS, WISE, ASAS, APPLAUSE, VizieR and VSX. Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions. The measuring was done with AI agents. The observations belong to the surveys. Text, tables and chart CC BY 4.0, program Apache 2.0.
