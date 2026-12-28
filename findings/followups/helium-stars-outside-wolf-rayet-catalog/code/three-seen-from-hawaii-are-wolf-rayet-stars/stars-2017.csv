@@ -1,0 +1,53 @@
+star,name_in_2017,ra_2000,dec_2000,Ks,night,group,word,word_of_the_judge,word_of_the_program,strength_2189_nm,error_nm,faintest_line_nm
+G029.7575+00.2781,wrc_knn_010,281.16312,-2.69789,10.471,20170603,one of our 122,Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,3.88,0.09,0.5
+G031.4833-00.2181,wrc_knn_390,282.39296,-1.38867,10.447,20170604,one of our 122,Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,4.62,0.1,0.8
+G031.7035+00.0383,wrc_knn_037,282.26517,-1.07575,10.113,20170604,one of our 122,Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,6.67,0.2,0.8
+G024.1645+00.5109,wrc_knn_297,278.37921,-7.56106,10.358,20170604,our rule had said: can't tell,Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,1.45,0.1,0.8
+G011.2494+00.4852,wrc_knn_042,272.13429,-18.96219,10.929,20170604,our rule had said: can't tell,no word: we cannot say which of two stars this is,something else that shines,no word: we cannot say which of two stars this is,0.13,0.1,0.8
+G014.1573-00.4274,wrc_knn_177,274.44129,-16.84794,10.296,20170604,our rule had said: can't tell,no word: colors do not fit,can't tell,no word: colors do not fit,-0.52,0.12,0.8
+G017.1055-00.1640,wrc_knn_056,275.64371,-14.12419,10.887,20170604,our rule had said: can't tell,something else that shines,something else that shines,something else that shines,-0.08,0.24,1.2
+G026.8830-00.0655,wrc_knn_112,280.15163,-5.41139,10.677,20170604,our rule had said: can't tell,can't tell,can't tell,something else that shines,0.11,0.18,1.2
+G031.6512-00.5106,wrc_knn_097,282.73000,-1.37267,11.330,20170603,our rule had said: can't tell,something else that shines,something else that shines,something else that shines,-0.07,0.1,0.5
+G034.7768+00.0978,wrc_knn_005,283.61387,1.68656,12.483,20170603,our rule had said: can't tell,no line above 0.8 nm,can't tell,no line above 0.8 nm,-0.14,0.14,0.8
+G023.4771+00.1970,wrc_knn_063,278.34033,-8.31575,10.208,20170604,not judged by our rule,Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,8.47,0.15,0.8
+G010.7441-00.5094,wrc_knn_024,272.79858,-19.88531,11.663,20170603,not judged by our rule,something else that shines,something else that shines,something else that shines,-0.31,0.15,0.8
+G025.9915-00.2834,wrc_knn_275,279.93583,-6.30367,12.010,20170603,not judged by our rule,no word: colors do not fit,Wolf-Rayet,no word: colors do not fit,10.12,0.18,0.8
+G032.4915-00.3093,wrc_knn_028,282.93396,-0.53300,12.746,20170603,not judged by our rule,something else that shines,something else that shines,something else that shines,-0.47,0.23,1.2
+G011.2816+00.3013,wrc_knn_027,272.32092,-19.02308,10.913,20170603,our rule had said: none,no word: colors do not fit,can't tell,no word: colors do not fit,0.08,0.11,0.8
+G013.5271+00.0457,wrc_knn_143,273.69246,-17.17703,10.714,20170604,our rule had said: none,no spectrum: the package stopped at one pair of frames,,,,,
+G015.6481-00.5028,wrc_knn_019,275.24408,-15.56975,10.304,20170603,our rule had said: none,something else that shines,something else that shines,something else that shines,0.09,0.1,0.5
+G016.0636+00.8305,wrc_knn_606,274.23100,-14.57303,8.455,20170603,our rule had said: none,can't tell,can't tell,something else that shines,-0.11,0.11,0.5
+G016.2355-00.2955,wrc_knn_132,275.34117,-14.95394,8.221,20170604,our rule had said: none,can't tell,ordinary star,Wolf-Rayet,-0.36,0.1,0.5
+G016.8331+00.1443,wrc_knn_052,275.23092,-14.21964,10.455,20170604,our rule had said: none,something else that shines,something else that shines,something else that shines,0.29,0.21,1.2
+G017.5129-00.0878,wrc_knn_415,275.77142,-13.72872,10.961,20170604,our rule had said: none,can't tell,ordinary star,can't tell,-0.48,0.14,0.8
+G021.3158-00.6205,wrc_knn_167,278.06404,-10.61039,10.380,20170604,our rule had said: none,ordinary star,ordinary star,ordinary star,-0.15,0.08,0.8
+G023.1433-00.6487,wrc_knn_094,278.94417,-9.00167,10.935,20170604,our rule had said: none,something else that shines,something else that shines,something else that shines,0.03,0.15,1.2
+G023.8279-00.4590,wrc_knn_077,279.09217,-8.30653,9.662,20170604,our rule had said: none,something else that shines,something else that shines,something else that shines,0.02,0.09,0.8
+G024.9995-00.9523,wrc_knn_090,280.07721,-7.49175,10.364,20170604,our rule had said: none,can't tell,can't tell,can't tell,-0.11,0.18,0.8
+G026.8422+00.9221,wrc_knn_732,279.25154,-4.99467,11.521,20170603,our rule had said: none,can't tell,can't tell,something else that shines,0.12,0.1,0.5
+G029.1800-00.2523,wrc_knn_060,281.37162,-3.45392,10.110,20170604,our rule had said: none,can't tell,can't tell,something else that shines,6.42,39.0,0.8
+G031.1462-00.0072,wrc_knn_002,282.05150,-1.59253,11.255,20170603,our rule had said: none,something else that shines,something else that shines,something else that shines,0.04,0.09,0.5
+G032.2223+00.9288,wrc_knn_065,281.70921,-0.20783,10.157,20170604,our rule had said: none,can't tell,something else that shines,Wolf-Rayet,0.1,0.11,0.8
+G032.2247+00.5113,wrc_knn_022,282.08192,-0.39617,9.634,20170603,our rule had said: none,something else that shines,something else that shines,something else that shines,0.04,0.08,0.5
+G033.0982+00.0997,wrc_knn_161,282.84658,0.19350,10.701,20170604,our rule had said: none,something else that shines,something else that shines,something else that shines,0.12,0.12,0.8
+G033.3886+00.4947,wrc_knn_075,282.62737,0.63203,10.951,20170603,our rule had said: none,no word: colors do not fit,can't tell,no word: colors do not fit,-0.1,0.11,0.5
+G034.1190-01.0998,wrc_knn_031,284.37962,0.55478,10.655,20170604,our rule had said: none,no line above 1.2 nm,can't tell,no line above 1.2 nm,-0.48,0.26,1.2
+wrc_knn_017,wrc_knn_017,278.72521,-7.39664,,20170603,outside our list,no word: colors do not fit,can't tell,no word: colors do not fit,-0.31,0.15,0.8
+wrc_knn_076,wrc_knn_076,273.34612,-17.59147,,20170604,outside our list,can't tell,ordinary star,can't tell,-0.11,0.08,0.8
+wrc_knn_082,wrc_knn_082,277.06067,-13.06864,,20170604,outside our list,can't tell,can't tell,something else that shines,0.44,0.27,2.5
+wrc_knn_083,wrc_knn_083,275.10746,-15.64731,,20170604,outside our list,can't tell,can't tell,can't tell,0.23,0.21,0.8
+wrc_knn_084,wrc_knn_084,275.51683,-15.57858,,20170604,outside our list,can't tell,can't tell,can't tell,0.51,0.18,0.8
+wrc_knn_093,wrc_knn_093,275.76171,-14.28950,,20170604,outside our list,no word: no color to compare,can't tell,no word: no color to compare,1.15,0.5,1.2
+wrc_knn_1010,wrc_knn_1010,282.65808,1.62994,,20170604,outside our list,something else that shines,something else that shines,something else that shines,-1.71,0.27,0.8
+wrc_knn_1074,wrc_knn_1074,274.90996,-14.03739,,20170604,outside our list,no line above 0.8 nm,can't tell,no line above 0.8 nm,-0.44,0.19,0.8
+wrc_knn_133,wrc_knn_133,282.12837,-2.26758,,20170603,outside our list,something else that shines,something else that shines,something else that shines,-0.66,0.54,0.8
+wrc_knn_159,wrc_knn_159,271.64837,-19.19364,,20170604,outside our list,no word: colors do not fit,can't tell,no word: colors do not fit,0.14,0.36,0.8
+wrc_knn_199,wrc_knn_199,275.85858,-11.66922,,20170603,outside our list,can't tell,can't tell,can't tell,-0.17,0.14,0.5
+wrc_knn_251,wrc_knn_251,282.15229,-2.13236,,20170604,outside our list,ordinary star,ordinary star,ordinary star,-0.02,0.08,0.8
+wrc_knn_607,wrc_knn_607,279.10008,-6.66008,,20170604,outside our list,no word: colors do not fit,can't tell,no word: colors do not fit,-0.2,0.21,0.8
+wrc_knn_650,wrc_knn_650,282.05775,-1.65147,,20170604,outside our list,something else that shines,something else that shines,something else that shines,0.1,0.09,0.8
+VSX_M,wrc_knn_122,276.11954,-11.64686,7.931,20170604,listed cool giant,can't tell,can't tell,can't tell,-0.34,0.14,0.5
+121-12,wrc_knn_047,281.50400,-1.24300,10.642,20170603,"known Wolf-Rayet, WN5",Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,8.7,0.11,0.5
+122-13,wrc_knn_089,283.23829,0.04836,11.159,20170603,"known Wolf-Rayet, WN5",Wolf-Rayet,Wolf-Rayet,Wolf-Rayet,9.24,0.12,0.5
+111-8,wrc_knn_464,272.27596,-19.90761,10.395,20170603,"known Wolf-Rayet, WN9",something else that shines,something else that shines,something else that shines,0.08,0.08,0.5
+118-11,wrc_knn_486,279.46596,-6.52186,9.493,20170603,"known Wolf-Rayet, WN8",no word: colors do not fit,something else that shines,no word: colors do not fit,0.17,0.07,0.5

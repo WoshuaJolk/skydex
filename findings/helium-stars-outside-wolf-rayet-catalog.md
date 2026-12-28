@@ -1,9 +1,9 @@
 ---
 id: helium-stars-outside-wolf-rayet-catalog
-name: "122 infrared stars outside the Wolf-Rayet catalog shine in two lines of hot helium; three are Wolf-Rayet stars by their spectra, two of them found by Graham Kanarek"
+name: "122 infrared stars outside the Wolf-Rayet catalog shine in two lines of hot helium; six of the seven with a spectrum are Wolf-Rayet stars, two of them found by Graham Kanarek"
 batch_count: 122
-short_description: "122 candidates for hidden Wolf-Rayet stars, from SPHEREx. Three of four spectra show one, two of them Kanarek's finds."
-claim: "Of 2,209 infrared stars with the colors of Wolf-Rayet stars that the catalog of such stars (version 1.36) lacks, 122 show two lines of hot helium (He II at 4.763 and 3.09 µm) in public SPHEREx pictures. The same rule finds 113 of 139 known Wolf-Rayet stars and 0 of 819 comparison stars. Six days before us, on 21 December 2026, Shashish Vasireddi had posted 129 Wolf-Rayet candidates from SPHEREx spectra (Zenodo 25466876); that table is closed, so we don't know how many of the 122 are in it. We know spectra of four of the 122. Three are Wolf-Rayet stars, two of them found by Graham Kanarek (observed 2013, thesis 2017): G327.3925-00.2269 (WC5:) and G339.9192-00.3965 (WC6:), of the carbon kind. The other two have a public Sloan spectrum, judged without names: G326.6088-00.4383 is a Wolf-Rayet star of the nitrogen kind (He II 1012.4 nm, 1,390 km/s wide), G049.0167-00.3037 stays open. The other 118 are candidates and still need a spectrum: up to 18 may be ordinary stars, and a test on 541 published nebulae and star pairs lets us expect about one to three other hot things. ESA's Gaia DR4 class had named ten of the 122 before, G326.6088-00.4383 among them, and Adhir Badul had listed six of these ten."
+short_description: "122 candidates for hidden Wolf-Rayet stars, from SPHEREx. Six of seven known spectra show one, two are Kanarek's finds."
+claim: "Of 2,209 infrared stars with the colors of Wolf-Rayet stars that the catalog of such stars (version 1.36) lacks, 122 show two lines of hot helium (He II at 4.763 and 3.09 µm) in public SPHEREx pictures. The same rule finds 113 of 139 known Wolf-Rayet stars and 0 of 819 comparison stars. Six days before us, on 21 December 2026, Shashish Vasireddi had posted 129 Wolf-Rayet candidates from SPHEREx spectra (Zenodo 25466876); that table is closed, so we don't know how many of the 122 are in it. We know spectra of seven of the 122. Six are Wolf-Rayet stars, two of them found by Graham Kanarek (observed 2013, thesis 2017): G327.3925-00.2269 (WC5:) and G339.9192-00.3965 (WC6:), of the carbon kind. Three were observed in Hawaii in June 2017 for Jon Mauerhan's program (2017A080); we know of no published result, read the raw frames and find the nitrogen kind: G029.7575+00.2781, G031.4833-00.2181 and G031.7035+00.0383. Two have a public Sloan spectrum. We had these five judged without names: G326.6088-00.4383 is a Wolf-Rayet star of the nitrogen kind (He II 1012.4 nm, 1,390 km/s wide), G049.0167-00.3037 stays open. Six of seven is no success rate. The other 115 are candidates and still need a spectrum: up to 18 of the 122 may be ordinary stars, a test on 541 published nebulae and star pairs lets us expect about one to three other hot things, and by radio light at most 12 can be ordinary nebulae. ESA's Gaia DR4 class had named ten of the 122 before, G326.6088-00.4383 among them, and Adhir Badul had listed six of these ten."
 claim_type: measurement
 kind: wolf-rayet-star-candidates
 uat:
@@ -157,14 +157,14 @@ summary_rows:
   value: "113 of 139"
   dim: "0 of 819 comparison stars, 0 of 8,603 other stars nearby"
 - label: First real spectra
-  value: "3 Wolf-Rayet stars, 1 open"
-  dim: "two found by Graham Kanarek (thesis 2017); two Sloan spectra, judged without names among six control stars"
+  value: "6 Wolf-Rayet stars, 1 open"
+  dim: "two found by Graham Kanarek (thesis 2017), three observed for Jon Mauerhan in Hawaii in 2017, two from the Sloan survey"
 - label: Found again without names
   value: "105 of 122"
   dim: "two agents with programs of their own; 0 of 50 ordinary stars"
 - label: Could be something else
   value: "up to 18 ordinary stars, about 1 to 3 other hot things"
-  dim: "hardly more than 11 other hot things, if nebulae behind much dust have the same colors as others"
+  dim: "by radio light at most 12 ordinary nebulae"
 reproduce:
   command: python3 findings/code/helium-stars-outside-wolf-rayet-catalog/numbers.py
   files:
@@ -183,22 +183,22 @@ reproduce:
   repo: null
   data_inputs: "SPHEREx pictures (IRSA and Amazon); GLIMPSE, 2MASS, AllWISE; Sloan Digital Sky Survey release 20 (BOSS spectra); Gaia DR4 table of emission-line classes."
 credit:
-  observed_by: "SPHEREx (NASA/JPL-Caltech); Spitzer GLIMPSE; 2MASS; WISE; Sloan Digital Sky Survey V; Gaia (ESA). Spectra of G327.3925-00.2269 and G339.9192-00.3965: Graham Kanarek (1.5 m telescope, Cerro Tololo, 2013)"
-  found_by: "G327.3925-00.2269 and G339.9192-00.3965 as Wolf-Rayet stars: Graham Kanarek (thesis 2017). The way to find the others: Crowther and Smith 2026. The first list of such candidates from SPHEREx: Shashish Vasireddi (129 stars, Zenodo, 21 December 2026; the table is closed, overlap unknown). Ten of the 122 have the class Wolf-Rayet in Gaia DR4 (Frémat and others 2026), six of these were listed by Adhir Badul. This search and its open table: @emrgnt-cmplxty"
+  observed_by: "SPHEREx (NASA/JPL-Caltech); Spitzer GLIMPSE; 2MASS; WISE; Sloan Digital Sky Survey V; Gaia (ESA). Spectra of G327.3925-00.2269 and G339.9192-00.3965: Graham Kanarek (1.5 m telescope, Cerro Tololo, 2013). Spectra of G029.7575+00.2781, G031.4833-00.2181 and G031.7035+00.0383: Jon Mauerhan's program 2017A080 (NASA Infrared Telescope Facility, 2017). Radio light: MeerKAT"
+  found_by: "G327.3925-00.2269 and G339.9192-00.3965 as Wolf-Rayet stars: Graham Kanarek (thesis 2017). Three others were picked by color and observed in 2017 by Jon Mauerhan's program. The way to find the others: Crowther and Smith 2026. The first list of such candidates from SPHEREx: Shashish Vasireddi (129 stars, Zenodo, 21 December 2026; the table is closed, overlap unknown). Ten of the 122 have the class Wolf-Rayet in Gaia DR4 (Frémat and others 2026), six of these were listed by Adhir Badul. This search and its open table: @emrgnt-cmplxty"
 data:
   survey: "SPHEREx; GLIMPSE; 2MASS; SDSS-V"
   release: "Public archive data; SDSS release 20"
   usage_rules: "Measurements from public archives, with credit to each survey. Tables and chart are our own (CC BY 4.0)."
 known_check:
-  date: '2026-12-27'
+  date: '2026-12-28'
   sources:
   - "P. Crowther's catalog of Wolf-Rayet stars, version 1.36 (718 stars): none within 20 arcsec"
   - "B. Skiff's collection of spectral types, VSX, GCVS, Gaia DR3, ZTF, VVV, three lists of planetary nebulae, Chandra, XMM, Swift, eROSITA, SPICY, RMS, WISE H II regions"
   - "Badul (Zenodo 25295652), Mulato et al. 2025 (arXiv 2502.17695), Kanarek 2017 (58 stars with spectra and 834 candidates; doi 10.7916/D8N87B9H), Crowther & Smith 2026 (arXiv 2609.28640), Frémat et al. 2026 (arXiv 2612.06096)"
   - "Vasireddi, 129 Wolf-Rayet candidates and 117 planetary nebula candidates from SPHEREx (Zenodo 25466876 and 25466880, both 21 December 2026): read as notes only, the tables are closed"
   - "Notes and data sets registered since September 2026 (DataCite, by subject), 27 December 2026: no further list of Wolf-Rayet or hot helium stars from SPHEREx"
-  - "Skydex, all entries and follow-ups (about 4,250 texts), 27 December 2026, by name and place, for 50 also by Gaia number: some treat known Wolf-Rayet stars, none has one of these"
-  result: "Vasireddi's list of 129 candidates came six days before ours, and an unknown number of the 122 may be in it. None of the 122 is in the Wolf-Rayet catalog. Two are published Wolf-Rayet stars all the same (Kanarek 2017: 1023-15F6 and 1123-1BBF, 0.2 and 0.1 arcsec away). Ten have the class Wolf-Rayet in Gaia DR4, six of these are in Badul's lists. SIMBAD was down and could not be asked, so a paper on a single star may know more of them."
+  - "Skydex, all entries and follow-ups (4,444 texts), 28 December 2026, by name and place, for 50 also by Gaia number the day before: some treat known Wolf-Rayet stars, none has one of these"
+  result: "Vasireddi's list of 129 candidates came six days before ours, and an unknown number of the 122 may be in it. None of the 122 is in the Wolf-Rayet catalog. Two are published Wolf-Rayet stars all the same (Kanarek 2017: 1023-15F6 and 1123-1BBF, 0.2 and 0.1 arcsec away). Three were observed in 2017 for Jon Mauerhan's program (2017A080, NASA's infrared telescope in Hawaii); we found no published result. Ten have the class Wolf-Rayet in Gaia DR4, six of these are in Badul's lists. SIMBAD was down on 27 December 2026 and we have no answer from it yet, so a paper on a single star may know more of them."
 reported_to: "not yet"
 ---
 
@@ -210,9 +210,9 @@ A Wolf-Rayet star is a very hot, heavy star that blows its outer layers into spa
 
 **A list of this kind came out six days before ours.** On 21 December 2026 [Shashish Vasireddi](https://doi.org/10.5281/zenodo.25466876) posted 129 Wolf-Rayet candidates, found in spectra from the same satellite. The table is closed for now, so we can't say how many of our 122 are in it. What we add is a second way (we measured the light in the pictures ourselves), the 819 comparison stars, two repeats without names (105 of the 122 found again), and a table with all places open.
 
-**We know real spectra of four of the 122. Three are Wolf-Rayet stars, two of them found by [Graham Kanarek](https://doi.org/10.7916/D8N87B9H) (observed in 2013, thesis of 2017).** The third has a spectrum from the Sloan survey that we read, and so has the fourth star, which stays open. The other 118 are candidates.
+**We know real spectra of seven of the 122. Six are Wolf-Rayet stars, two of them found by [Graham Kanarek](https://doi.org/10.7916/D8N87B9H) (observed in 2013, thesis of 2017).** Three were observed in Hawaii in 2017 for Jon Mauerhan's program, and we read the raw frames ([follow-up](https://skydex.org/helium-stars-outside-wolf-rayet-catalog#followup-three-seen-from-hawaii-are-wolf-rayet-stars)). The sixth has a spectrum from the Sloan survey that we read, and so has the seventh star, which stays open. Six of seven is no success rate. The other 115 are candidates.
 
-What speaks against it most: SPHEREx is too coarse to show how wide a line is, and only a spectrum can decide. Up to 18 of the 122 may be ordinary stars, and probably a few are other hot things. No astronomer has checked this.
+What speaks against it most: SPHEREx is too coarse to show how wide a line is, and only a spectrum can decide. Up to 18 of the 122 may be ordinary stars, and probably a few are other hot things. Radio light leaves room for at most 12 ordinary nebulae ([follow-up](https://skydex.org/helium-stars-outside-wolf-rayet-catalog#followup-radio-light-leaves-at-most-12-nebulae)). No astronomer has checked this.
 
 **What it is good for.** 36 of the 122 are brighter than magnitude 11 at 2.2 µm. A telescope of two to four meters can take a spectrum of each in minutes.
 
@@ -243,6 +243,9 @@ Extra light in percent of the light beside the line. Ks is the magnitude at 2.2 
 | G327.3925-00.2269 | 15:52:08.51 -54:16:58.0 | 11.7 | 77 ± 3 | 64 ± 8 | **Wolf-Rayet star, carbon kind** (found by Kanarek) |
 | G339.9192-00.3965 | 16:48:24.12 -45:33:50.5 | 11.4 | 74 ± 3 | 26 ± 13 | **Wolf-Rayet star, carbon kind** (found by Kanarek) |
 | G326.6088-00.4383 | 15:48:50.33 -54:56:19.3 | 9.7 | 58 ± 2 | 52 ± 6 | **Wolf-Rayet star, nitrogen kind** (Sloan spectrum) |
+| G031.7035+00.0383 | 18:49:03.64 -01:04:32.7 | 10.1 | 44 ± 3 | 39 ± 5 | **Wolf-Rayet star, nitrogen kind** (Mauerhan's program, Hawaii 2017) |
+| G031.4833-00.2181 | 18:49:34.32 -01:23:19.2 | 10.4 | 45 ± 6 | 46 ± 6 | **Wolf-Rayet star, nitrogen kind** (the same); a radio source |
+| G029.7575+00.2781 | 18:44:39.15 -02:41:52.4 | 10.5 | 14 ± 3 | 16 ± 7 | **Wolf-Rayet star, nitrogen kind** (the same) |
 | G049.0167-00.3037 | 19:22:30.30 +14:07:55.7 | 8.8 | 13 ± 2 | 11 ± 5 | open (Sloan spectrum) |
 | G339.4858-00.6276 | 16:47:48.68 -46:02:39.4 | 9.3 | 36 ± 4 | 39 ± 5 | Gaia: carbon kind; candidate of Badul |
 | G353.7798-00.5068 | 17:32:01.09 -34:28:01.7 | 9.5 | 45 ± 3 | 34 ± 4 | Gaia: carbon kind; candidate of Badul |
@@ -258,9 +261,11 @@ Extra light in percent of the light beside the line. Ks is the magnitude at 2.2 
 | G341.5439-01.0483 | 16:57:06.10 -44:43:15.1 | 9.6 | 50 ± 9 | 40 ± 5 | listed as slowly changing |
 | G030.7353-00.2165 | 18:48:12.09 -02:03:13.0 | 9.7 | 92 ± 6 | 96 ± 10 | nothing in the lists we asked |
 
-## The first four spectra
+## The first seven spectra
 
 **Two are Graham Kanarek's.** The [thesis](https://doi.org/10.7916/D8N87B9H) calls G327.3925-00.2269 "1023-15F6" and G339.9192-00.3965 "1123-1BBF". Both were observed in Chile in 2013, with the 1.5-meter telescope on Cerro Tololo. Both show the wide line of carbon near 2.08 µm. Their types are WC5: and WC6:, the carbon kind; the colon means that the number can be off by up to two. Our rule had called the first one carbon and left the second one open. In SPHEREx both show the carbon light at 2.08 µm, too.
+
+**Three are from Hawaii.** In June 2017 NASA's infrared telescope observed G029.7575+00.2781, G031.4833-00.2181 and G031.7035+00.0383 for Jon Mauerhan's program. We know of no published result. The raw frames are public, and we read them: all three have wide, bright lines of hot helium, of the nitrogen kind. The [follow-up](https://skydex.org/helium-stars-outside-wolf-rayet-catalog#followup-three-seen-from-hawaii-are-wolf-rayet-stars) has the spectra and the tests.
 
 **Two are from the Sloan survey,** and we read them:
 
@@ -280,14 +285,14 @@ An AI agent judged eight spectra without knowing names or how many of each kind 
 
 - **The way to find such stars is Crowther's and Smith's.** [Their paper](https://arxiv.org/abs/2609.28640) of September 2026 looked at 30 stars with SPHEREx and found 13 new Wolf-Rayet stars. They name both helium lines.
 - **The first list of candidates from SPHEREx that we know of is [Shashish Vasireddi's](https://doi.org/10.5281/zenodo.25466876),** posted on 21 December 2026. They searched 62,951 infrared-selected stars near the plane of the Milky Way, and 133 passed every test. Two of these were known, and two have published spectra of another kind of star, which leaves 129. Of these, 80 repeat a line of helium or carbon that is more specific to Wolf-Rayet stars; the note calls the other 49 "much less certain". The method finds 253 of 291 known Wolf-Rayet stars again. The files are closed while Vasireddi looks for observations. [A second note](https://doi.org/10.5281/zenodo.25466880) of the same day has 117 candidates for planetary nebulae with the helium line at 4.764 µm, 116 of them from older lists; its table is closed, too.
-- **Two of the 122 are Graham Kanarek's finds,** published in the [thesis of 2017](https://doi.org/10.7916/D8N87B9H) (see above). The catalog lacks them, as it lacks all 16 Wolf-Rayet stars from that run in Chile. A third one from that run, G349.0396+00.4408 of the cool kind WN8, is among the 2,209, and our rule said "none". None of the other 118 is among the thesis's 58 confirmed stars or its 834 candidates for the carbon kind.
+- **Two of the 122 are Graham Kanarek's finds,** published in the [thesis of 2017](https://doi.org/10.7916/D8N87B9H) (see above). The catalog lacks them, as it lacks all 16 Wolf-Rayet stars from that run in Chile. A third one from that run, G349.0396+00.4408 of the cool kind WN8, is among the 2,209, and our rule said "none". None of the other 120 is among the thesis's 58 confirmed stars or its 834 candidates for the carbon kind.
 - **Ten of the 122 have the class "Wolf-Rayet" in Gaia's release of December 2026** ([Frémat and others 2026](https://arxiv.org/abs/2612.06096)). We looked that up only after our result was fixed. Of the 2,209 stars Gaia gives this class to ten, and all ten are among the 122. G326.6088-00.4383 is one, with a probability of 0.5.
 - **Six of these ten** stand in lists by [Adhir Badul](https://zenodo.org/records/25295652) of December 2026, four of them as candidates. Badul also looked at G346.7521-01.1140 with SPHEREx before us and saw carbon light. By the plan of that look the result was "formally inconclusive".
 - Earlier searches chose by color: [Hadfield and others 2007](https://arxiv.org/abs/astro-ph/0612574), [Mauerhan and others 2011](https://arxiv.org/abs/1105.5134), [Faherty and others 2014](https://arxiv.org/abs/1401.7030). Eight stars of our list have a published spectrum without Wolf-Rayet lines ([Morello and others 2018](https://arxiv.org/abs/1712.01409)). Our rule had said "none" to all eight.
 - In earlier tests of ours, one of which missed a mark, three of Kanarek's 834 candidates (113, 166 and 645) showed carbon and helium light. They need a spectrum, too, and aren't counted here.
 - On Skydex, Josh Ludan wrote about [three known Wolf-Rayet stars](https://skydex.org/three-wolf-rayet-stars-day-long-periods). None of the 122 stands in any entry.
 - The Sloan team is preparing a list of its stars with bright lines ([Müller-Horn and others 2026](https://arxiv.org/abs/2608.05276)). It may hold both Sloan stars of this page.
-- NASA's infrared telescope on Hawaii observed three of the 122 in June 2017 for Jon Mauerhan's search for Wolf-Rayet stars (program 2017A080): G029.7575+00.2781, G031.4833-00.2181 and G031.7035+00.0383. The raw data are public. We know of no published result.
+- NASA's infrared telescope on Hawaii observed three of the 122 in June 2017 for Jon Mauerhan's search for Wolf-Rayet stars (program 2017A080): G029.7575+00.2781, G031.4833-00.2181 and G031.7035+00.0383. They were picked by color, nine years before our list. We know of no published result ([follow-up](https://skydex.org/helium-stars-outside-wolf-rayet-catalog#followup-three-seen-from-hawaii-are-wolf-rayet-stars)).
 
 ## Methods
 
@@ -314,14 +319,14 @@ An AI agent judged eight spectra without knowing names or how many of each kind 
 
 **A third detector,** never used for the choice, shows light of helium and hydrogen at 1.86 µm in 90 of the 104 candidates that can be measured there, as strong as in known Wolf-Rayet stars (70 and 71 percent in the middle). This had no mark, and hydrogen alone can do it, too: 6 of 28 stars known as something else show it.
 
-**Other hot things.** We put 541 published nebulae, symbiotic pairs, X-ray pairs, old novae and close pairs with a white dwarf through the same rule. 7 of 374 pass, all of them planetary nebulae. Of 538 only 6 have the right colors. So we expect about one to three of the 122 to be of this kind, hardly more than 11, if the published lists hold at least a tenth of all such things. **The weak point:** this puts nebulae from two areas together. Of 43 in our strip one has the right colors, of 164 outside it none, and those lie behind less dust. With the strip alone the upper end is 40 if every nebula of the right colors has the helium, and 3 with the share we measured (7 of 167).
+**Other hot things.** We put 541 published nebulae, symbiotic pairs, X-ray pairs, old novae and close pairs with a white dwarf through the same rule. 7 of 374 pass, all of them planetary nebulae. Of 538 only 6 have the right colors. So we expect about one to three of the 122 to be of this kind, hardly more than 11, if the published lists hold at least a tenth of all such things. **The weak point:** this puts nebulae from two areas together. Of 43 in our strip one has the right colors, of 164 outside it none, and those lie behind less dust. With the strip alone the upper end is 40 if every nebula of the right colors has the helium, and 3 with the share we measured (7 of 167). Radio light has since brought the 40 down to 12, for ordinary nebulae up to 12 arcseconds wide ([follow-up](https://skydex.org/helium-stars-outside-wolf-rayet-catalog#followup-radio-light-leaves-at-most-12-nebulae)).
 
 ## What speaks against it
 
-- **For 118 of the 122 we know of no spectrum that somebody has read.** One color step of SPHEREx is 0.04 µm wide at 4.763 and 0.09 at 3.09.
+- **For 115 of the 122 we know of no spectrum that somebody has read.** One color step of SPHEREx is 0.04 µm wide at 4.763 and 0.09 at 3.09.
 - **Many of the 122 may already stand in Vasireddi's list of 129.** We can't check that while the table is closed.
 - **Up to 18 may be ordinary stars.** 0 of 306 can still mean 1 in 100.
-- **Three of four is no success rate.** The four weren't drawn by lot. Sloan's two are among the nine brightest of the 122 in visible light. Kanarek's thesis gives places only for stars that turned out to be Wolf-Rayet stars and for candidates not yet observed. So a star of ours that failed there would not show.
+- **Six of seven is no success rate.** The seven weren't drawn by lot. Sloan's two are among the nine brightest of the 122 in visible light. Kanarek's thesis gives places only for stars that turned out to be Wolf-Rayet stars and for candidates not yet observed. So a star of ours that failed there would not show. The three from Hawaii are a fairer test, because nobody had chosen them by their outcome. But three are few, and they are bright.
 - **WR-C-45,** probably a nebula with a Wolf-Rayet middle, passes our rule and has Gaia's class, too. A thing of this kind fools both.
 - **Which star?** A pixel is 6 arcseconds wide. For 18 of the 122 the neighbors give more than half as much light as the star itself.
 - **Seventeen weren't clear in the first runs of the second measurement.** Both used the same pictures as we did, so they test our program, not the satellite.
@@ -330,7 +335,7 @@ An AI agent judged eight spectra without knowing names or how many of each kind 
 
 ## What would settle it
 
-One spectrum of each of the other 118 stars near 2.1 µm. Wide lines of helium with nitrogen or carbon show a Wolf-Rayet star, narrow ones a nebula. For G049.0167-00.3037 a second spectrum on another day, because the lines of a pair move. Vasireddi's table, once it is open, will show which stars two searches found on their own.
+One spectrum of each of the other 115 stars near 2.1 µm. Wide lines of helium with nitrogen or carbon show a Wolf-Rayet star, narrow ones a nebula. For G049.0167-00.3037 a second spectrum on another day, because the lines of a pair move. Vasireddi's table, once it is open, will show which stars two searches found on their own.
 
 Made with AI agents. No journal has reviewed it.
 
