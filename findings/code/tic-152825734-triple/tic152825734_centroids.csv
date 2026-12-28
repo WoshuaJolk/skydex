@@ -1,0 +1,9 @@
+sector,eclipse,eclipse_minus_target_east_arcsec,eclipse_minus_target_north_arcsec,star_image_minus_target_east_arcsec,star_image_minus_target_north_arcsec
+95,pri,-1.137,1.054,-1.599,0.62
+95,sec,-1.249,0.607,-1.582,0.623
+96,pri,-1.515,3.578,-1.378,3.097
+96,sec,-1.059,3.112,-1.318,3.039
+105,pri,1.932,1.621,1.013,0.625
+105,sec,1.707,0.878,0.981,0.649
+106,pri,2.558,-2.489,2.289,-2.583
+106,sec,2.461,-2.144,2.272,-2.587

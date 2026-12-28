@@ -1,0 +1,1189 @@
+{
+  "note": "Three point masses with WHFast. Tides and relativity are left out; in a 1-2 d binary they suppress the growth of the inner eccentricity that point masses show at high mutual inclination.",
+  "draw_0": "highest posterior",
+  "draw_1": "closest to the medians",
+  "years": 5000.0,
+  "all_stable": true,
+  "stable_means": "both orbits stay bound and keep their size within 10%",
+  "n_stars_touch_without_tides": 0,
+  "integrations": [
+    {
+      "branch": "prograde_high",
+      "draw": 0,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.002715694909853905,
+      "relative_energy_error": 3.252617952753667e-09,
+      "mutual_inclination_start_deg": 47.806032301028296,
+      "mutual_inclination_range_deg": [
+        40.18795951418856,
+        47.84119105831611
+      ],
+      "max_ecc_in": 0.4479627310622804,
+      "ecc_out_range": [
+        0.8359327608062753,
+        0.8366288317545546
+      ],
+      "closest_approach_over_radius_sum": 3.147819775137559,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 2.796882979811352,
+      "seconds": 34.5
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 1,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001233816707132851,
+      "relative_energy_error": 6.196527735369273e-10,
+      "mutual_inclination_start_deg": 50.22876770402531,
+      "mutual_inclination_range_deg": [
+        40.42121808762624,
+        50.26103023269673
+      ],
+      "max_ecc_in": 0.5072882495458964,
+      "ecc_out_range": [
+        0.7836115227710613,
+        0.7841028362534299
+      ],
+      "closest_approach_over_radius_sum": 2.6991440354363334,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.9822130444932684,
+      "seconds": 33.6
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 2,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.000911394566478041,
+      "relative_energy_error": 2.8599288492969777e-09,
+      "mutual_inclination_start_deg": 53.3738925806974,
+      "mutual_inclination_range_deg": [
+        40.37639363004449,
+        53.396953262033314
+      ],
+      "max_ecc_in": 0.5823519708103417,
+      "ecc_out_range": [
+        0.7519089575165254,
+        0.752349419345864
+      ],
+      "closest_approach_over_radius_sum": 2.2541506740876804,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.776062880101351,
+      "seconds": 34.5
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 3,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0014024227453224292,
+      "relative_energy_error": 1.3251295616356629e-09,
+      "mutual_inclination_start_deg": 56.89772839901825,
+      "mutual_inclination_range_deg": [
+        40.19830966205239,
+        56.96372850189783
+      ],
+      "max_ecc_in": 0.662452314791671,
+      "ecc_out_range": [
+        0.7525509787606973,
+        0.7532295161114415
+      ],
+      "closest_approach_over_radius_sum": 1.9392988595666192,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.755759897573884,
+      "seconds": 34.9
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 4,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0014134277965137665,
+      "relative_energy_error": 9.260148203793506e-12,
+      "mutual_inclination_start_deg": 55.69844549812479,
+      "mutual_inclination_range_deg": [
+        40.2512812869921,
+        55.731672990986915
+      ],
+      "max_ecc_in": 0.631898640701051,
+      "ecc_out_range": [
+        0.7605696162278236,
+        0.761152990016845
+      ],
+      "closest_approach_over_radius_sum": 2.1368671607798437,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.573219587468015,
+      "seconds": 33.8
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 5,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0010518015485219134,
+      "relative_energy_error": 6.857123757697536e-10,
+      "mutual_inclination_start_deg": 54.05711984109821,
+      "mutual_inclination_range_deg": [
+        40.35406566190474,
+        54.1212290328241
+      ],
+      "max_ecc_in": 0.5981599899301492,
+      "ecc_out_range": [
+        0.7651672811839144,
+        0.7656410236974501
+      ],
+      "closest_approach_over_radius_sum": 2.2962271729370256,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.462803907176603,
+      "seconds": 34.7
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 6,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0012142724838313246,
+      "relative_energy_error": 2.4646540364159364e-10,
+      "mutual_inclination_start_deg": 48.99562718998172,
+      "mutual_inclination_range_deg": [
+        40.4436428857149,
+        49.0218244220184
+      ],
+      "max_ecc_in": 0.4715371278918156,
+      "ecc_out_range": [
+        0.7786217614803096,
+        0.7791151111194797
+      ],
+      "closest_approach_over_radius_sum": 2.975887368223493,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.089133914967876,
+      "seconds": 33.5
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 7,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0019541889135823443,
+      "relative_energy_error": 2.731972426062157e-10,
+      "mutual_inclination_start_deg": 47.31472713684902,
+      "mutual_inclination_range_deg": [
+        40.36827479576683,
+        47.34366626209698
+      ],
+      "max_ecc_in": 0.43072758240061043,
+      "ecc_out_range": [
+        0.8182514487729734,
+        0.818841282297498
+      ],
+      "closest_approach_over_radius_sum": 2.8956757283376797,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.1772652680508333,
+      "seconds": 34.7
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 8,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0022989487930061836,
+      "relative_energy_error": 6.813849484643697e-10,
+      "mutual_inclination_start_deg": 64.4552966698012,
+      "mutual_inclination_range_deg": [
+        40.1043962456559,
+        64.48513872514003
+      ],
+      "max_ecc_in": 0.7802639456831835,
+      "ecc_out_range": [
+        0.7634967388826573,
+        0.7645438766126935
+      ],
+      "closest_approach_over_radius_sum": 1.14944221885739,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.563408970614627,
+      "seconds": 34.5
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 9,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0011435734002576137,
+      "relative_energy_error": 2.8941957719297307e-09,
+      "mutual_inclination_start_deg": 45.79164594215202,
+      "mutual_inclination_range_deg": [
+        40.37999720363454,
+        45.82182717310001
+      ],
+      "max_ecc_in": 0.37156637404493714,
+      "ecc_out_range": [
+        0.7753297153011879,
+        0.7757271211092851
+      ],
+      "closest_approach_over_radius_sum": 3.2507674834378912,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.138135750130254,
+      "seconds": 34.4
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 10,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0009815707658400452,
+      "relative_energy_error": 1.0792055027408765e-09,
+      "mutual_inclination_start_deg": 44.8898386436172,
+      "mutual_inclination_range_deg": [
+        40.39946913271536,
+        44.92476014605071
+      ],
+      "max_ecc_in": 0.3382432158714593,
+      "ecc_out_range": [
+        0.7618612185974037,
+        0.7622171375990542
+      ],
+      "closest_approach_over_radius_sum": 3.5391559294269537,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.469336620741736,
+      "seconds": 34.2
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 11,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0009330904808670937,
+      "relative_energy_error": 1.5279577603166672e-10,
+      "mutual_inclination_start_deg": 48.76346189600568,
+      "mutual_inclination_range_deg": [
+        40.43123189749495,
+        48.78963439538518
+      ],
+      "max_ecc_in": 0.46772443401502084,
+      "ecc_out_range": [
+        0.7610544139697883,
+        0.761471275332652
+      ],
+      "closest_approach_over_radius_sum": 2.8693289688150947,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.487313822215551,
+      "seconds": 34.6
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 0,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0013191873800932896,
+      "relative_energy_error": 2.9275046831145346e-09,
+      "mutual_inclination_start_deg": 39.23025320616803,
+      "mutual_inclination_range_deg": [
+        39.17876742904211,
+        39.25963480272192
+      ],
+      "max_ecc_in": 0.014532605992248405,
+      "ecc_out_range": [
+        0.8083866285438823,
+        0.8086664055017724
+      ],
+      "closest_approach_over_radius_sum": 5.625297339456576,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.3439115300869293,
+      "seconds": 34.8
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 1,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0016257681008298164,
+      "relative_energy_error": 2.924251951696988e-10,
+      "mutual_inclination_start_deg": 37.401690431884816,
+      "mutual_inclination_range_deg": [
+        37.343237585582656,
+        37.443421416182545
+      ],
+      "max_ecc_in": 0.009388439080238974,
+      "ecc_out_range": [
+        0.8032845465747643,
+        0.8036312648661095
+      ],
+      "closest_approach_over_radius_sum": 5.449943648293441,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.440352021288441,
+      "seconds": 34.4
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 2,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.002314584621128102,
+      "relative_energy_error": 1.715193542750626e-09,
+      "mutual_inclination_start_deg": 45.72422011735502,
+      "mutual_inclination_range_deg": [
+        40.418222182117496,
+        45.75435523343393
+      ],
+      "max_ecc_in": 0.3736807630611692,
+      "ecc_out_range": [
+        0.8371227119015316,
+        0.8376182741373185
+      ],
+      "closest_approach_over_radius_sum": 3.7023578792091185,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 2.787498552428804,
+      "seconds": 34.8
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 3,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0014466125450616207,
+      "relative_energy_error": 3.4685954108937267e-10,
+      "mutual_inclination_start_deg": 32.50873427139205,
+      "mutual_inclination_range_deg": [
+        32.45303740397957,
+        32.54907044754207
+      ],
+      "max_ecc_in": 0.017893308768999205,
+      "ecc_out_range": [
+        0.7963899420109655,
+        0.7967110346269642
+      ],
+      "closest_approach_over_radius_sum": 5.889946034982476,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.5603276687484624,
+      "seconds": 34.7
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 4,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0011880996037216818,
+      "relative_energy_error": 3.3759262052512895e-10,
+      "mutual_inclination_start_deg": 44.071707236854486,
+      "mutual_inclination_range_deg": [
+        40.319532346223944,
+        44.10023946489544
+      ],
+      "max_ecc_in": 0.3149373730789266,
+      "ecc_out_range": [
+        0.7905188188629164,
+        0.7908562401894687
+      ],
+      "closest_approach_over_radius_sum": 3.7974817707791058,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.7818691597619907,
+      "seconds": 34.7
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 5,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0010866140988790018,
+      "relative_energy_error": 2.36392683206077e-10,
+      "mutual_inclination_start_deg": 27.479772758162262,
+      "mutual_inclination_range_deg": [
+        27.44794130830891,
+        27.50527540535764
+      ],
+      "max_ecc_in": 0.005243945193312828,
+      "ecc_out_range": [
+        0.770101266697771,
+        0.770378875510269
+      ],
+      "closest_approach_over_radius_sum": 5.270412018110837,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.131437249909132,
+      "seconds": 34.0
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 6,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0016000448481412466,
+      "relative_energy_error": 2.4112600804926387e-10,
+      "mutual_inclination_start_deg": 30.25163826587874,
+      "mutual_inclination_range_deg": [
+        30.19236646188538,
+        30.29472208632751
+      ],
+      "max_ecc_in": 0.023881252567256317,
+      "ecc_out_range": [
+        0.8112124697737105,
+        0.8115442067506672
+      ],
+      "closest_approach_over_radius_sum": 5.851211854277804,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.1935649708177043,
+      "seconds": 34.4
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 7,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.000940889780244758,
+      "relative_energy_error": 1.915368308402776e-09,
+      "mutual_inclination_start_deg": 24.708920687288796,
+      "mutual_inclination_range_deg": [
+        24.683194714739024,
+        24.73238315146723
+      ],
+      "max_ecc_in": 0.014863590218415072,
+      "ecc_out_range": [
+        0.7578856425186665,
+        0.7581454726960289
+      ],
+      "closest_approach_over_radius_sum": 5.726678800691867,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.415451203445542,
+      "seconds": 34.2
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 8,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001198175279859992,
+      "relative_energy_error": 1.5929879637610611e-09,
+      "mutual_inclination_start_deg": 41.20432529747496,
+      "mutual_inclination_range_deg": [
+        40.96447974659584,
+        41.23641178012579
+      ],
+      "max_ecc_in": 0.07726258136286741,
+      "ecc_out_range": [
+        0.769280262858809,
+        0.7696455556606555
+      ],
+      "closest_approach_over_radius_sum": 4.932359462488858,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.253678920567315,
+      "seconds": 33.6
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 9,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001947229252153626,
+      "relative_energy_error": 1.517991599087054e-08,
+      "mutual_inclination_start_deg": 38.49753811962445,
+      "mutual_inclination_range_deg": [
+        38.43186953491904,
+        38.54070490243782
+      ],
+      "max_ecc_in": 0.011496872851095501,
+      "ecc_out_range": [
+        0.8117814655221401,
+        0.8122043637104684
+      ],
+      "closest_approach_over_radius_sum": 5.103119332790097,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.267288986467555,
+      "seconds": 34.0
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 10,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0011934170682159628,
+      "relative_energy_error": 5.895502774855288e-08,
+      "mutual_inclination_start_deg": 37.84863661814384,
+      "mutual_inclination_range_deg": [
+        37.79905142296915,
+        37.8835218695652
+      ],
+      "max_ecc_in": 0.010021442055362,
+      "ecc_out_range": [
+        0.785304358854769,
+        0.7855942089943343
+      ],
+      "closest_approach_over_radius_sum": 5.814341843074394,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.8389142538073537,
+      "seconds": 33.5
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 11,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0010060883846898516,
+      "relative_energy_error": 1.9184116517578786e-09,
+      "mutual_inclination_start_deg": 32.42872063293581,
+      "mutual_inclination_range_deg": [
+        32.394948056832064,
+        32.45482365693601
+      ],
+      "max_ecc_in": 0.002755300056479022,
+      "ecc_out_range": [
+        0.7575780328480757,
+        0.7578472480482552
+      ],
+      "closest_approach_over_radius_sum": 5.1220393465677745,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.448458656609429,
+      "seconds": 33.1
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 0,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.002141844962091799,
+      "relative_energy_error": 1.8460419859422927e-09,
+      "mutual_inclination_start_deg": 134.39316186318308,
+      "mutual_inclination_range_deg": [
+        134.3007883904581,
+        141.86145723681003
+      ],
+      "max_ecc_in": 0.4921251032486162,
+      "ecc_out_range": [
+        0.8278177619822027,
+        0.8284017291162146
+      ],
+      "closest_approach_over_radius_sum": 2.743565378662805,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.523115915232176,
+      "seconds": 34.2
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 1,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001560582323362869,
+      "relative_energy_error": 1.1691808632363632e-09,
+      "mutual_inclination_start_deg": 131.14193123013948,
+      "mutual_inclination_range_deg": [
+        131.09798089907991,
+        141.773813066675
+      ],
+      "max_ecc_in": 0.5911419288497741,
+      "ecc_out_range": [
+        0.7769994296168637,
+        0.7776674094243875
+      ],
+      "closest_approach_over_radius_sum": 2.3159617526205207,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.848436223793225,
+      "seconds": 35.0
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 2,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.002608836262532943,
+      "relative_energy_error": 1.5129342223474396e-11,
+      "mutual_inclination_start_deg": 122.6689913260629,
+      "mutual_inclination_range_deg": [
+        122.57842903989513,
+        141.68765086314545
+      ],
+      "max_ecc_in": 0.775953054563089,
+      "ecc_out_range": [
+        0.7887619903493605,
+        0.7901134328567226
+      ],
+      "closest_approach_over_radius_sum": 1.1772580252577787,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.432825436260034,
+      "seconds": 35.0
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 3,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001273933981294606,
+      "relative_energy_error": 4.039439893688268e-09,
+      "mutual_inclination_start_deg": 134.84913298834854,
+      "mutual_inclination_range_deg": [
+        134.8058827223537,
+        141.87606864061883
+      ],
+      "max_ecc_in": 0.4803168144001829,
+      "ecc_out_range": [
+        0.7836740207829237,
+        0.7841257476684766
+      ],
+      "closest_approach_over_radius_sum": 2.878135407189344,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.703744173870749,
+      "seconds": 34.7
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 4,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0014524076214033066,
+      "relative_energy_error": 2.834437129450862e-10,
+      "mutual_inclination_start_deg": 129.70599294745253,
+      "mutual_inclination_range_deg": [
+        129.60289235962546,
+        141.7033699485352
+      ],
+      "max_ecc_in": 0.6213562399093375,
+      "ecc_out_range": [
+        0.8018955659414231,
+        0.8027328801829277
+      ],
+      "closest_approach_over_radius_sum": 2.205976390842544,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.144522219293385,
+      "seconds": 35.0
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 5,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.00044433568056301276,
+      "relative_energy_error": 2.9948532542789508e-09,
+      "mutual_inclination_start_deg": 133.05108021039257,
+      "mutual_inclination_range_deg": [
+        133.0351820910827,
+        141.9933901789393
+      ],
+      "max_ecc_in": 0.548052184577503,
+      "ecc_out_range": [
+        0.6726229007195885,
+        0.6729180912069318
+      ],
+      "closest_approach_over_radius_sum": 2.219795815565289,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 7.91663992686996,
+      "seconds": 34.2
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 6,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001139176225691818,
+      "relative_energy_error": 9.529301792099432e-10,
+      "mutual_inclination_start_deg": 134.46782347209162,
+      "mutual_inclination_range_deg": [
+        134.42864956443978,
+        141.95068805150595
+      ],
+      "max_ecc_in": 0.4971046966404478,
+      "ecc_out_range": [
+        0.7747439531734972,
+        0.7751648211009045
+      ],
+      "closest_approach_over_radius_sum": 2.4849798533731264,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.944019137745837,
+      "seconds": 34.7
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 7,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001179524470422022,
+      "relative_energy_error": 1.3162626544271916e-10,
+      "mutual_inclination_start_deg": 134.29707727472035,
+      "mutual_inclination_range_deg": [
+        134.25757574838676,
+        141.79946234984146
+      ],
+      "max_ecc_in": 0.4967929462131837,
+      "ecc_out_range": [
+        0.7740244014092714,
+        0.7744895308308914
+      ],
+      "closest_approach_over_radius_sum": 2.735456774054792,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.965009525333296,
+      "seconds": 34.2
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 8,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.00295770995763478,
+      "relative_energy_error": 1.7301746535469675e-06,
+      "mutual_inclination_start_deg": 121.64688642902881,
+      "mutual_inclination_range_deg": [
+        121.56623422809818,
+        141.74290354663503
+      ],
+      "max_ecc_in": 0.7918759030739475,
+      "ecc_out_range": [
+        0.8081433417773153,
+        0.8091721335117056
+      ],
+      "closest_approach_over_radius_sum": 1.0630885336060318,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.9224025982837074,
+      "seconds": 33.6
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 9,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.004920216535128308,
+      "relative_energy_error": 1.5239902673158667e-09,
+      "mutual_inclination_start_deg": 126.37139966895732,
+      "mutual_inclination_range_deg": [
+        126.25759365488105,
+        141.827070129432
+      ],
+      "max_ecc_in": 0.7053061992610269,
+      "ecc_out_range": [
+        0.8305810947347252,
+        0.8320331916765878
+      ],
+      "closest_approach_over_radius_sum": 1.4613157044663767,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.396739491242317,
+      "seconds": 33.9
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 10,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0019834613906013487,
+      "relative_energy_error": 3.1598457184145445e-10,
+      "mutual_inclination_start_deg": 132.05961123235681,
+      "mutual_inclination_range_deg": [
+        131.97696796015975,
+        141.85494858132145
+      ],
+      "max_ecc_in": 0.5605479117048527,
+      "ecc_out_range": [
+        0.8216852714038413,
+        0.8224268008338053
+      ],
+      "closest_approach_over_radius_sum": 2.5051645913920004,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.6714087781097695,
+      "seconds": 34.0
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 11,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0008957730908740746,
+      "relative_energy_error": 2.955913291913248e-10,
+      "mutual_inclination_start_deg": 123.38450744445203,
+      "mutual_inclination_range_deg": [
+        123.37778187693789,
+        141.67490860060457
+      ],
+      "max_ecc_in": 0.7638685040358357,
+      "ecc_out_range": [
+        0.7525231570611659,
+        0.7528223614056192
+      ],
+      "closest_approach_over_radius_sum": 1.3026476264281817,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 5.442109592537263,
+      "seconds": 33.5
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 0,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0017339667479490117,
+      "relative_energy_error": 2.203922599974817e-10,
+      "mutual_inclination_start_deg": 144.55936372460286,
+      "mutual_inclination_range_deg": [
+        144.50445480821674,
+        144.58838653637065
+      ],
+      "max_ecc_in": 0.0030826029616085335,
+      "ecc_out_range": [
+        0.8037919074448007,
+        0.8041601346446177
+      ],
+      "closest_approach_over_radius_sum": 5.677966396700171,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.240334942890838,
+      "seconds": 34.0
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 1,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0014797126339485267,
+      "relative_energy_error": 1.2210437105864003e-09,
+      "mutual_inclination_start_deg": 146.39560428014062,
+      "mutual_inclination_range_deg": [
+        146.35156276785565,
+        146.41908415027075
+      ],
+      "max_ecc_in": 0.011337661873245372,
+      "ecc_out_range": [
+        0.7937454221898439,
+        0.7940787670622672
+      ],
+      "closest_approach_over_radius_sum": 5.5206463691574985,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.533148801583578,
+      "seconds": 33.3
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 2,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001357388750027777,
+      "relative_energy_error": 2.1605232047861023e-09,
+      "mutual_inclination_start_deg": 149.20322015754473,
+      "mutual_inclination_range_deg": [
+        149.17256356152285,
+        149.22889878438622
+      ],
+      "max_ecc_in": 0.008264290030786674,
+      "ecc_out_range": [
+        0.783006200620252,
+        0.7833311559604567
+      ],
+      "closest_approach_over_radius_sum": 5.237632163767007,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.886467593439695,
+      "seconds": 33.9
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 3,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0009573338818866794,
+      "relative_energy_error": 1.3395153874995458e-09,
+      "mutual_inclination_start_deg": 136.60520776141658,
+      "mutual_inclination_range_deg": [
+        136.5731513544349,
+        142.02397751415074
+      ],
+      "max_ecc_in": 0.42303646847651954,
+      "ecc_out_range": [
+        0.7572791582238059,
+        0.7576427597030984
+      ],
+      "closest_approach_over_radius_sum": 3.047951204901432,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 5.466825371499785,
+      "seconds": 34.4
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 4,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.002003308277600091,
+      "relative_energy_error": 1.3544476651361492e-09,
+      "mutual_inclination_start_deg": 143.86287665829306,
+      "mutual_inclination_range_deg": [
+        143.80191720771114,
+        143.9001331990813
+      ],
+      "max_ecc_in": 0.011950785780628255,
+      "ecc_out_range": [
+        0.8158355263771155,
+        0.8162331354937034
+      ],
+      "closest_approach_over_radius_sum": 5.907366579477821,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.9229208735702814,
+      "seconds": 34.3
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 5,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0019798686025263024,
+      "relative_energy_error": 1.7993631207247063e-07,
+      "mutual_inclination_start_deg": 141.93298384978436,
+      "mutual_inclination_range_deg": [
+        141.87395499678806,
+        141.99191532577163
+      ],
+      "max_ecc_in": 0.032579534553588335,
+      "ecc_out_range": [
+        0.8176462917230596,
+        0.8180832191211954
+      ],
+      "closest_approach_over_radius_sum": 5.457510606429337,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.849274499364244,
+      "seconds": 34.2
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 6,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0020701544012886597,
+      "relative_energy_error": 3.547402371850694e-10,
+      "mutual_inclination_start_deg": 153.04695942431047,
+      "mutual_inclination_range_deg": [
+        152.97666091359585,
+        153.08450909245448
+      ],
+      "max_ecc_in": 0.015707531762720994,
+      "ecc_out_range": [
+        0.8306862461451201,
+        0.8310707908111507
+      ],
+      "closest_approach_over_radius_sum": 5.794744214064491,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.545318073332259,
+      "seconds": 33.9
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 7,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.000543657732762659,
+      "relative_energy_error": 3.209478733889881e-07,
+      "mutual_inclination_start_deg": 146.39423475636502,
+      "mutual_inclination_range_deg": [
+        146.36501361533558,
+        146.41841240180648
+      ],
+      "max_ecc_in": 0.009291962158424058,
+      "ecc_out_range": [
+        0.769454805754099,
+        0.7695885247775159
+      ],
+      "closest_approach_over_radius_sum": 5.914690838419632,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 5.239440190932686,
+      "seconds": 33.5
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 8,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.001227306375375603,
+      "relative_energy_error": 2.6303688116513513e-09,
+      "mutual_inclination_start_deg": 150.14501122169713,
+      "mutual_inclination_range_deg": [
+        150.10250753904694,
+        150.1679111494438
+      ],
+      "max_ecc_in": 0.01675277728251539,
+      "ecc_out_range": [
+        0.7937897804849675,
+        0.7940699231744686
+      ],
+      "closest_approach_over_radius_sum": 5.322846280075291,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 4.5646441141182885,
+      "seconds": 33.4
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 9,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0011921467363060767,
+      "relative_energy_error": 7.116784939142917e-10,
+      "mutual_inclination_start_deg": 141.44150832549545,
+      "mutual_inclination_range_deg": [
+        141.40301315993318,
+        141.89033330497426
+      ],
+      "max_ecc_in": 0.12301011067026942,
+      "ecc_out_range": [
+        0.7743748143584611,
+        0.7746823298866021
+      ],
+      "closest_approach_over_radius_sum": 5.040439046163645,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 5.007500976410383,
+      "seconds": 33.8
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 10,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 2.8407474747416117e-05,
+      "relative_energy_error": 6.451750245162202e-11,
+      "mutual_inclination_start_deg": 144.48605358819998,
+      "mutual_inclination_range_deg": [
+        144.44082633231048,
+        144.4960506411199
+      ],
+      "max_ecc_in": 0.003402588131476463,
+      "ecc_out_range": [
+        0.8266814317503397,
+        0.8267020817470587
+      ],
+      "closest_approach_over_radius_sum": 5.645990212693936,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 3.6080339052683015,
+      "seconds": 33.1
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 11,
+      "years": 5000.000055559337,
+      "stable": true,
+      "bound": true,
+      "max_relative_change_of_a": 0.0008684536523499986,
+      "relative_energy_error": 2.262687037735134e-09,
+      "mutual_inclination_start_deg": 145.31848960583204,
+      "mutual_inclination_range_deg": [
+        145.29069518655913,
+        145.33462237632355
+      ],
+      "max_ecc_in": 0.002597402003426427,
+      "ecc_out_range": [
+        0.7515687957617617,
+        0.7518088726140059
+      ],
+      "closest_approach_over_radius_sum": 5.057181914991712,
+      "stars_touch_without_tides": false,
+      "mardling_aarseth_ratio": 5.749809761652498,
+      "seconds": 33.5
+    }
+  ],
+  "closed_form_model_against_nbody": [
+    {
+      "branch": "prograde_low",
+      "draw": 0,
+      "n_times": 157,
+      "max_time_difference_s": 1.6993673030810896,
+      "same_without_third_body_term_s": 39.27939385703212,
+      "max_inclination_difference_deg": 0.0032206591639625183,
+      "inclination_range_deg": 1.0396711742396614
+    },
+    {
+      "branch": "prograde_low",
+      "draw": 1,
+      "n_times": 157,
+      "max_time_difference_s": 1.6550713480683044,
+      "same_without_third_body_term_s": 40.77139540659118,
+      "max_inclination_difference_deg": 0.003090527807392542,
+      "inclination_range_deg": 0.979698608863485
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 0,
+      "n_times": 157,
+      "max_time_difference_s": 2.235226046468597,
+      "same_without_third_body_term_s": 25.946030498016626,
+      "max_inclination_difference_deg": 0.00381444770731131,
+      "inclination_range_deg": 1.3495052964995076
+    },
+    {
+      "branch": "prograde_high",
+      "draw": 1,
+      "n_times": 157,
+      "max_time_difference_s": 0.6447116516937967,
+      "same_without_third_body_term_s": 13.844406415591948,
+      "max_inclination_difference_deg": 0.0011906833854905103,
+      "inclination_range_deg": 0.7442986744045752
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 0,
+      "n_times": 157,
+      "max_time_difference_s": 0.713429650204489,
+      "same_without_third_body_term_s": 45.00410686341638,
+      "max_inclination_difference_deg": 0.0018718570509979045,
+      "inclination_range_deg": 1.028443406050056
+    },
+    {
+      "branch": "retrograde_low",
+      "draw": 1,
+      "n_times": 157,
+      "max_time_difference_s": 0.5865752427780535,
+      "same_without_third_body_term_s": 41.95403589274065,
+      "max_inclination_difference_deg": 0.0012679631869126837,
+      "inclination_range_deg": 0.8847378889742054
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 0,
+      "n_times": 157,
+      "max_time_difference_s": 0.7885542254371103,
+      "same_without_third_body_term_s": 27.408624891722866,
+      "max_inclination_difference_deg": 0.0012732986984169694,
+      "inclination_range_deg": 1.2765369713185906
+    },
+    {
+      "branch": "retrograde_high",
+      "draw": 1,
+      "n_times": 157,
+      "max_time_difference_s": 0.32629571651341394,
+      "same_without_third_body_term_s": 10.458987086349225,
+      "max_inclination_difference_deg": 0.0007040041118567113,
+      "inclination_range_deg": 0.7326949949315447
+    }
+  ]
+}
