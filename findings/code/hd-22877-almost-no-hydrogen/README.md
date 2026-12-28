@@ -58,6 +58,7 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 - AKARI against WISE gives 1.38 times, and none of 541 steady stars is as far off. That is a hint only: a hump of light near 8 micrometers that never changed can make it.
 - Among the 40 known soot stars the middle of 1996 against 2006 lies at 1.12, and six stand as high as HD 22877. Among steady stars with as much dust the chance is 4.5 in 100, over our limit of 1.
 - Steady spectra of odd shape reach 1.09 to 1.27 in our sums, we see 1.57. If 1.25 of that were shape, 1.2 in 100 steady stars would be as far off, outside the limit.
+- Before us: Kraemer and others (2003, AJ 126, 1423, table J/AJ/126/1423 at VizieR) list HD 22877 among MSX's sources toward the Pleiades, with 0.874 ± 0.044 Jy at 8.3 micrometers. That is a little less than the 0.94 of MSX's own list, which we used. We haven't redone our comparison with it. Clarke, Oudmaijer and Lumsden (2005, arXiv:astro-ph/0508453) listed the star's extra infrared light. Their table 6, stars in regions where stars form, gives the same 0.94 and an excess of 2.80 magnitudes. Stars counted from 0.40 on. The star only lies in the direction of the Pleiades, far behind them.
 - Two neighbors within 60 arcseconds give under 1% of the light. The Pleiades with their clouds are 1.5 degrees away, and 3 of 11 stars within 6 degrees disagree between MSX and AKARI.
 - A reader counted again from the lists: 884 steady stars, 1.57 times, two as far off.
 - Two mistakes on the way, both with the filter curves: we first took the filters for boxes, then multiplied AKARI's curve by the wavelength twice. The measured values never changed.
@@ -69,6 +70,7 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 - Three known doubles were called quiet. We didn't look into them. The planted orbits were added to finished speeds, so they don't show that Gaia reads a real shift in so odd a spectrum.
 - DY Centauri, a hydrogen-poor star, had a partner reported in 2012 (arXiv:1210.4199). Spectra of 2020 didn't confirm it (arXiv:2002.03931).
 - Gaia's third release: middle speed -40.7 km/s, range 3 km/s, no partner marked.
+- Before us: Reis and others (2018, arXiv:1711.00022) saw a single peak when they compared APOGEE's spectrum with a model, "suggesting it is not a binary star". Kounkel and others (2019, arXiv:1903.10523) give -38.1, -37.9 and -39.5 km/s for the three visits of 13, 17 and 20 October 2011, with errors of 1.4, 1.6 and 8.0. That is far below both of their limits for a change, but one week is short. On a second set of lines they give no verdict: the star has their code 0, "Undeconvolvable cross-correlation function". Their fit gives it 6,970 kelvins, and their even search for partners stops at 6,000.
 
 **Carbon, iron and sulfur in the infrared.** From APOGEE's spectra of three nights (1.51 to 1.70 micrometers, public since 2017). Sun = 1, in brackets the range that each measurement couldn't exclude.
 
@@ -82,7 +84,7 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 - The second measurement had to agree within 2 times. It misses that for HD 22877 (5.9 for iron, 4.8 for sulfur) and for UV Cassiopeiae (2.8 and 3.4), and meets it for four Cepheids (at most 1.7).
 - Ours treats the outer gas as one layer and fits stars without hydrogen badly. In the second one two groups of iron lines contradict each other, and its measurer widened the ranges by hand after seeing them, to 4.7 to 74 for HD 22877.
 - Both say that HD 22877 has more carbon for its iron than ordinary yellow giants.
-- **The hydrogen lines in these spectra stay unread.** Our way of reading them had to show hydrogen in 40 of 42 Cepheids and found it in 37, twice. A known star without hydrogen, HD 182040, missed its limit as well.
+- **The hydrogen lines in these spectra stay unread.** Our way of reading them had to show hydrogen in 40 of 42 Cepheids and found it in 37, twice. A known star without hydrogen, HD 182040, missed its limit as well. Reis and others (2018, section 5.7 and figure 7) looked at the same spectra before us and write "there is no H-Br absorption". That is their finding. We couldn't repeat it by measuring.
 
 **Which lists could have the twelve stars.**
 
@@ -95,8 +97,9 @@ None of the numbers from here on is recalculated by `numbers.py`. They come from
 | OGLE | the center and two thirds of the disk of the Milky Way and the Magellanic Clouds (Udalski et al. 2015, arXiv:1504.05966). HD 22877 is 24 degrees off the disk | lists J18015465-2814338 as a small red giant, says nothing about HD 22877 |
 | ESO's archive | only what somebody pointed at | no spectrograph at Paranal or La Silla was pointed at one of the 12 |
 | Spitzer's source list | only pointed pictures | nothing at HD 22877, which says nothing |
-| OpenAlex, 33 forms of the names | papers by title and abstract | none |
-| SIMBAD, GALAH's spectra, one paper of November 2026 (aa62934-26, perhaps the printed form of arXiv:2610.37404, which names none of the twelve) | | not asked or closed to programs |
+| OpenAlex, 33 forms of the names | papers by title and abstract | none. But Reis and others (2018) name HD 22877 only inside the text and in table A1, as 2M03411288+2453344, and this search missed them. It could miss others |
+| SIMBAD (its copy at Harvard, state of October 2026) | whole sky | HD 22877: type G0 and 12 papers, among them Reis and others 2018, Clarke and others 2005, Kounkel and others 2019, Ting and others 2019. No entry within 10 arcseconds for J18105610-3014256, J17585400-2936008, J18153336-2135032, J18363760-1456027 and J19255315+0426021. J18163358-2322017 without a paper. J18015465-2814338 and J18192465-2001477 as pulsating stars (the second with a question mark), one paper each, which we haven't checked. For the two CD stars and J19114080+1620417 it was too busy on 28 December 2026 |
+| GALAH's spectra, one paper of November 2026 (aa62934-26, perhaps the printed form of arXiv:2610.37404, which names none of the twelve) | | closed to programs |
 
 **The list of 1972** (bibcode 1972POAN....2...59S): seven of its 3,143 stars are labeled "Ge" in some form, among them CD-55 7274, CD-51 11237 and J19444060-3454422, a known sister without dust. We looked after the finds were known, so the overlap has no chance number.
 

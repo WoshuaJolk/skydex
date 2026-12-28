@@ -39,7 +39,7 @@ evidence:
 - **1983 against 2010 shows no difference.** That fits a puff of dust that came and went, and it fits a star that never changed. This pair also missed a test: only 7 known soot stars could be used, and 8 were needed.
 - **Among dusty stars the case is weaker.** Only 43 of the 886 steady stars have as much dust as HD 22877, and one of them is as far off (the other way). For them alone the chance is 4.5 in 100, and our mark was 1 in 100.
 
-The way of looking isn't new: [Rao and Lambert (2015)](https://arxiv.org/abs/1412.7623) followed the dust of known soot stars from IRAS to WISE, and [García-Hernández and others (2011)](https://arxiv.org/abs/1107.1185) compared IRAS with Spitzer.
+That the star has extra infrared light isn't new: [Clarke and others (2005)](https://arxiv.org/abs/astro-ph/0508453) listed it from the same MSX value. [Kraemer and others (2003)](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/126/1423) had listed the star among MSX's sources, with a value about 7% lower than the one we used. We haven't redone the comparison with it. The way of looking isn't new either: [Rao and Lambert (2015)](https://arxiv.org/abs/1412.7623) followed the dust of known soot stars from IRAS to WISE, and [García-Hernández and others (2011)](https://arxiv.org/abs/1107.1185) compared IRAS with Spitzer.
 
 A spectrum between 5 and 14 micrometers would show how much is shape. Old photographs could show whether the star ever went dark.
 

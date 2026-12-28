@@ -2,8 +2,8 @@
 id: hd-22877-almost-no-hydrogen
 name: "HD 22877 and five more stars that seem to have almost no hydrogen"
 batch_count: 6
-short_description: "HD 22877, a star for binoculars, very probably has almost no hydrogen. Five fainter stars seem to be like it."
-claim: "Six candidates, led by HD 22877 (G 8.8, listed as G0), which very probably has almost no hydrogen: Gaia's fine spectrum shows none, and LAMOST spectra of three nights have -0.24 to -0.13 Å at Hα against 1.84 to 3.52 Å in 12 ordinary stars. By Gaia's spectra alone CD-55 7274 and CD-51 11237 are very probably like it, and 2MASS J18015465-2814338, J18153336-2135032 and J19114080+1620417 are probably carbon stars with almost no hydrogen. SIMBAD could not be asked, and by our strictest count about 1 in 6 finds is expected to be wrong, at most half."
+short_description: "HD 22877 very probably has almost no hydrogen. A paper of 2018 saw a first sign. Five fainter stars seem like it."
+claim: "Six candidates, led by HD 22877 (G 8.8, listed as G0), which very probably has almost no hydrogen. Reis et al. (2018) noted before us that its infrared spectra (APOGEE) have no hydrogen absorption, and left the star unexplained. We add other light and two other telescopes: Gaia's fine spectrum shows no hydrogen, and LAMOST spectra of three nights have -0.24 to -0.13 Å at Hα against 1.84 to 3.52 Å in 12 ordinary stars. By Gaia's spectra alone CD-55 7274 and CD-51 11237 are very probably like it, and 2MASS J18015465-2814338, J18153336-2135032 and J19114080+1620417 are probably carbon stars with almost no hydrogen. By our strictest count about 1 in 6 finds is expected to be wrong, at most half."
 claim_type: archival candidate
 kind: hydrogen-deficient-star-candidates
 uat:
@@ -29,6 +29,7 @@ coords:
   epoch_mjd: null
 identifiers:
 - HD 22877
+- 2MASS J03411288+2453344
 - Gaia DR4 68385362640966912
 - CD-55 7274
 - CD-51 11237
@@ -36,6 +37,9 @@ identifiers:
 - 2MASS J18153336-2135032
 - 2MASS J19114080+1620417
 summary_rows:
+- label: HD 22877, seen before us
+  value: "no hydrogen lines in infrared light, left unexplained"
+  dim: "Reis and others 2018"
 - label: Very probably almost no hydrogen
   value: "HD 22877, CD-55 7274, CD-51 11237"
   dim: "kind open"
@@ -54,7 +58,7 @@ summary_rows:
   value: "about 1 in 6, at most half"
   dim: "by our strictest count, made afterwards"
 - label: Missing
-  value: "SIMBAD, and a second telescope for the five"
+  value: "a second telescope for the five"
 viewer_data:
   plot:
     mode: scatter
@@ -127,27 +131,31 @@ reproduce:
   data_inputs: "Gaia DR4: mean RVS spectra (846 to 870 nm) of stars with Teff 5000 to 8200, [M/H] above 0.8 and log g 3.0 to 4.2 in ESA's neural-network table, signal 10 or more. LAMOST spectra of HD 22877."
 credit:
   observed_by: "Gaia (ESA/DPAC), LAMOST (National Astronomical Observatories, Chinese Academy of Sciences), APOGEE (Sloan Digital Sky Survey), 2MASS, WISE and ASAS teams"
-  found_by: "@emrgnt-cmplxty"
+  found_by: "The missing infrared hydrogen lines of HD 22877: Itamar Reis, Dovi Poznanski, Dalya Baron, Gail Zasowski and Sahar Shahaf (2018). Its extra infrared light: Clarke, Oudmaijer and Lumsden (2005). The rest: @emrgnt-cmplxty"
 data:
   survey: "Gaia DR4; LAMOST; APOGEE; 2MASS; WISE; ASAS; APPLAUSE"
   release: "Public archive data, among them Gaia DR4"
   usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. Our tables and the figure, which we drew ourselves: CC BY 4.0."
 known_check:
-  date: '2026-12-27'
+  date: '2026-12-28'
   sources:
+  - "Reis et al. 2018 (MNRAS 476, 2117), Kraemer et al. 2003 (AJ 126, 1423), Clarke et al. 2005, Kounkel et al. 2019, Ting et al. 2019"
+  - "SIMBAD (its copy at Harvard, state of October 2026), for HD 22877 and eight of the other eleven"
   - "Tisserand's catalogue of November 2026 (235 stars), Tisserand et al. 2022, Crawford et al. 2022"
   - "VSX, GCVS, Skiff's spectral types, the catalogue of carbon stars (III/227)"
   - "Lists of helium stars, hot subdwarfs and stripped double stars"
   - "VizieR (copy at Harvard) within 5 arcseconds, OpenAlex and the web by name"
   - "ESO's archive of raw files"
   - "Skydex, 2,821 findings"
-  result: "Asked on 26 and 27 December 2026. No list says that one of the six has almost no hydrogen. That says little: the lists of soot stars, carbon stars, helium stars and variable stars reach the whole sky, but they collect what others found (of 137 bright warm carbon stars only 7 stand in III/227), and ESO's archive holds only what somebody pointed at. Gaia's own labels know carbon stars and fading soot stars, but none that we know of says 'almost no hydrogen'. NOT ASKED: SIMBAD, the main star database; its home in Strasbourg is down after a cybersecurity incident (operators' notice of 7 December 2026), and its copies in South Africa and at Harvard didn't answer. Also closed to programs: the GALAH spectrum of CD-55 7274 and one paper of 2 November 2026 on this kind of star (aa62934-26). Already listed as something else: HD 22877 as G0, by ASAS as a young star, by ASAS-SN as a star with a gas disk; a study of 2019 gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra and without comment; J18015465-2814338 by OGLE as a small red giant; the two CD stars as 'Ge' in a list of 1972."
+  result: "Asked on 26 to 28 December 2026. HD 22877 was noted before us: Reis et al. (2018) list it under its number 2M03411288+2453344 as an 'unexplained non red giant' with 'no H-Br absorption' (no infrared hydrogen lines) and a single peak, 'suggesting it is not a binary star'. Kraemer et al. (2003) list it as an infrared source, Clarke et al. (2005) its extra infrared light, and Kounkel et al. (2019) give nearly the same speed for three nights within one week of October 2011, without a verdict on a second set of lines. SIMBAD (its copy at Harvard, state of October 2026) has it as G0 with 12 papers, these among them. We found these papers only after this page was public. For the other five no list says that they have almost no hydrogen. That says little: the lists of soot stars, carbon stars, helium stars and variable stars reach the whole sky, but they collect what others found (of 137 bright warm carbon stars only 7 stand in III/227), and ESO's archive holds only what somebody pointed at. Gaia's own labels know carbon stars and fading soot stars, but none that we know of says 'almost no hydrogen'. Of the other five, SIMBAD has no entry for J18153336-2135032 and one paper, which we haven't checked, for J18015465-2814338, as a pulsating star. NOT ANSWERED: SIMBAD for the two CD stars and J19114080+1620417, its copy was too busy on 28 December 2026. Papers that name one of them only inside the text can be missed, as this one was. Closed to programs: the GALAH spectrum of CD-55 7274 and one paper of 2 November 2026 on this kind of star (aa62934-26). Already listed as something else: HD 22877 as G0, by ASAS as a young star, by ASAS-SN as a star with a gas disk; a study of 2019 gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra, and marks its own fit as bad; J18015465-2814338 by OGLE as a small red giant; the two CD stars as 'Ge' in a list of 1972."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-HD 22877, a star you can see with binoculars, very probably has almost no hydrogen. Two telescopes show it. Five fainter stars seem to be like it, two very probably and three probably. No list we checked says so, but that says little: the lists of soot, carbon and helium stars only collect what others found, Gaia has no label for this kind, and SIMBAD, the main star database, could not be asked.
+HD 22877, a star you can see with binoculars, very probably has almost no hydrogen. Others saw the first sign: in 2018 Itamar Reis and others noted that the hydrogen lines are missing in its infrared light, and left the star unexplained. We came to it another way and learned of their paper only afterwards. We find the lines missing in visible and deep red light, too, with two other telescopes. What kind of star it is stays open.
+
+Five fainter stars seem to be like it, two very probably and three probably. No list we checked says so of these five, but that says little: the lists of soot, carbon and helium stars only collect what others found, and Gaia has no label for this kind.
 
 The main doubts: the five rest on one telescope, and by our strictest count about 1 in 6 such finds is expected to be wrong, at most half.
 
@@ -159,7 +167,7 @@ Nine tenths of the atoms in an ordinary star are hydrogen. [About 235 giants](ht
 
 | Star | Brightness (G, larger is fainter) | Carbon band | What we may say | Missing hydrogen |
 |---|---|---|---|---|
-| **HD 22877** | 8.8 | 0.10 ± 0.06 | **very probably** almost no hydrogen, kind open | seen by two telescopes |
+| **HD 22877** | 8.8 | 0.10 ± 0.06 | **very probably** almost no hydrogen, kind open | in infrared light by Reis and others (2018), by us with two other telescopes |
 | CD-55 7274 | 10.7 | 0.06 ± 0.01 | **very probably** the same, kind open | seen by Gaia |
 | CD-51 11237 | 10.8 | 0.05 ± 0.01 | **very probably** the same, kind open | seen by Gaia |
 | 2MASS J18015465-2814338 | 13.8 | 0.29 ± 0.04 | **probably** a carbon star with almost no hydrogen | by likeness |
@@ -181,17 +189,25 @@ Three more stars passed our rule: two close doubles ("can't tell") and 2MASS J18
 
 Lines are missing light in tenths of a nanometer. Below zero means more light than beside the line. Missing hydrogen alone makes all lines grow, those of iron up to 1.6 times (an added look). The star is about 12,000 light-years away and at least 3,000 times as bright as the Sun.
 
-Warm dust surrounds it, and this dust has probably changed ([follow-up](https://skydex.org/hd-22877-almost-no-hydrogen#followup-dust-probably-changed-since-1996)).
+Warm dust surrounds it. Its extra infrared light was listed in 2005 (see below). This dust has probably changed ([follow-up](https://skydex.org/hd-22877-almost-no-hydrogen#followup-dust-probably-changed-since-1996)).
 
 ## What was known before
 
-HD 22877 is listed as an ordinary G0 star, by ASAS as a young star, by ASAS-SN as a star with a gas disk. A study of 2019 ([Ting et al.](https://arxiv.org/abs/1804.01530)) gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra and without comment. A list of 1972 calls the two CD stars "Ge". Three finds were known as carbon stars, but not as poor in hydrogen.
+**The missing hydrogen lines of HD 22877 were noted eight years before us.** [Reis and others (2018)](https://arxiv.org/abs/1711.00022) let a program pick the oddest spectra of the American project APOGEE, which takes sharp infrared spectra. A few of them they couldn't explain, and one is this star, under its number 2M03411288+2453344. They call it an "unexplained non red giant" and write "there is no H-Br absorption", which means that the infrared lines of hydrogen are missing, on all three visits. They also give the first hint against a partner: one single peak where a double star can show two, "suggesting it is not a binary star".
 
-On 26 and 27 December 2026 we found no list or paper that says of any of the twelve that it lacks hydrogen. Which could have said it?
+**What we add:** the missing hydrogen lines and the strong carbon and nitrogen lines in visible and deep red light, its carbon measured against its iron, a search for a partner in 4.6 years of speeds, a probable change of the dust, and the five fainter stars.
+
+**Its infrared light was known, too.** Both from the satellite MSX, [Kraemer and others (2003)](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/AJ/126/1423) list the star by name among the sources toward the Pleiades, and [Clarke and others (2005)](https://arxiv.org/abs/astro-ph/0508453) among stars with more infrared light than usual. [Kounkel and others (2019)](https://arxiv.org/abs/1903.10523) looked for partners of young stars in APOGEE's spectra. For this star their table gives nearly the same speed on three nights within one week of October 2011. Whether it has a second set of lines they leave open: their program couldn't take its signal apart.
+
+SIMBAD (its copy at Harvard, state of October 2026) has HD 22877 as an ordinary G0 star and lists 12 papers, these among them. ASAS calls it a young star, ASAS-SN a star with a gas disk. A study of 2019 ([Ting et al.](https://arxiv.org/abs/1804.01530)) gives it 4 times the Sun's carbon and 18 times its nitrogen for its hydrogen, from APOGEE's spectra, and marks its own fit as bad. A list of 1972 calls the two CD stars "Ge". Three finds were known as carbon stars, but not as poor in hydrogen.
+
+For the other eleven we found no list or paper that says that they lack hydrogen (26 to 28 December 2026). Which could have said it?
 
 - **Lists of soot, carbon, helium and variable stars** reach the whole sky, but only collect what others found. Only 7 of 137 bright warm carbon stars stand in the general catalog of carbon stars.
 - **Gaia** labels stars all over the sky by program. Its labels know carbon stars and fading soot stars ([type RCB](https://arxiv.org/abs/2211.17238)), but none that we know of says "almost no hydrogen".
-- **Not asked:** SIMBAD ([down after a security incident](https://cds.unistra.fr/)) and, closed to programs, a GALAH spectrum of CD-55 7274 and one paper of November 2026 (aa62934-26).
+- **Papers** we searched by title and abstract. Reis and others name HD 22877 only inside the text, so we missed them at first. We could have missed such a paper on the others, too.
+- **SIMBAD** answered for eight of the eleven. Five it doesn't have, one it has without a paper, and two as pulsating stars with one paper each, which we haven't checked. For the two CD stars and J19114080+1620417 its copy was too busy on 28 December.
+- **Closed to programs:** a GALAH spectrum of CD-55 7274 and one paper of November 2026 (aa62934-26).
 
 ## The light we used
 
@@ -199,7 +215,7 @@ On 26 and 27 December 2026 we found no list or paper that says of any of the twe
 |---|---|---|
 | Gaia, fine spectra, 846 to 870 nm | 104 stars, judged once | 3 spoiled ones |
 | LAMOST, three nights of 2014 and 2016 | HD 22877, 12 ordinary stars, known soot stars | its printed speeds: for one star they differ by 80 km/s within a month |
-| APOGEE, sharp infrared spectra, three nights | carbon and iron of HD 22877, 25 yellow giants (Cepheids) and one known soot star | the hydrogen lines of HD 22877: our way of reading them missed its own test |
+| APOGEE, sharp infrared spectra, three nights | carbon and iron of HD 22877, 25 yellow giants (Cepheids) and one known soot star | the hydrogen lines of HD 22877: our way of reading them missed its own test. Reis and others saw none |
 | Gaia, single speeds, 2014 to 2020 | 12 of HD 22877, 40 soot stars, 54 doubles | 2 of 1,049 speeds, over 100 km/s off |
 
 ## How we measured
@@ -238,7 +254,7 @@ All marks were set before the data were loaded, except where the table says othe
 
 ## What speaks against it
 
-- **Glowing gas could fill the dips of the first three,** the best ordinary explanation. "Ge" normally means bright hydrogen lines, and ASAS-SN speaks of a gas disk. Against it: HD 22877 looks the same on three nights in two years, the two CD stars have calcium lines as deep as the known stars, and a known dustless sister is called "Ge", too.
+- **Glowing gas could fill the dips of the first three,** the best ordinary explanation. "Ge" normally means bright hydrogen lines, and ASAS-SN speaks of a gas disk. Against it: HD 22877 looks the same on three nights in two years, its infrared hydrogen lines were missing on three nights of 2011, too (Reis and others; dates from Kounkel and others), the two CD stars have calcium lines as deep as the known stars, and a known dustless sister is called "Ge", too.
 - **In the six cooler finds nobody has seen that hydrogen is missing.** The carbon band shows only carbon. Of five listed carbon stars on our list three passed, and we can't tell whether they are wrong ones.
 - **OGLE lists J18015465-2814338 as a small pulsating red giant.** It is far too blue for that. We saw this only after our lists were fixed. If it counts as wrong, too, about 2 in 10 finds are expected to be wrong, more than our plan allows.
 - **No partner doesn't mean soot star.** Most lone stars are as quiet, and a burnt-out core that flared up once more would be alone, too. A partner like the known ones (swing 46 to 51 km/s) would look this quiet in 0.1 of 100 cases, but one lighter than about a tenth of the Sun, or a far one, could stay hidden. The known hydrogen-poor doubles couldn't be tested: Gaia marks all their 99 speeds as invalid, because of bright lines. HD 22877 shows none.
@@ -253,6 +269,10 @@ All marks were set before the data were loaded, except where the table says othe
 
 ## Sources
 
-Gaia DR4 (ESA), LAMOST DR7, APOGEE (Sloan Digital Sky Survey, release 17), orbits from the catalog SB9. ESA's table: arXiv:2612.03724. Known stars: Tisserand et al. 2022 (arXiv:2112.07693), Crawford et al. 2022 (arXiv:2210.04416). Their carbon and iron: Asplund et al. 2000, from the table in Jeffery et al. 2011 (arXiv:1103.1556). Hydrogen-poor doubles: Jeffery 2022 (arXiv:2211.03598). Smaller details: the README beside the program.
+HD 22877 before us: Reis et al. 2018 (MNRAS 476, 2117, arXiv:1711.00022), Kraemer et al. 2003 (AJ 126, 1423), Clarke et al. 2005 (arXiv:astro-ph/0508453), Kounkel et al. 2019 (arXiv:1903.10523), found through SIMBAD (its copy at Harvard, state of October 2026). Gaia DR4 (ESA), LAMOST DR7, APOGEE (Sloan Digital Sky Survey, release 17), orbits from the catalog SB9. ESA's table: arXiv:2612.03724. Known stars: Tisserand et al. 2022 (arXiv:2112.07693), Crawford et al. 2022 (arXiv:2210.04416). Their carbon and iron: Asplund et al. 2000, from the table in Jeffery et al. 2011 (arXiv:1103.1556). Hydrogen-poor doubles: Jeffery 2022 (arXiv:2211.03598). Smaller details: the README beside the program.
 
 Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-28: Reis and others (2018) noted the missing infrared hydrogen lines of HD 22877 before us. Kraemer and others (2003) had listed its infrared light, and Clarke and others (2005) that it is more than usual. We had missed all three. The picture no longer says "our find" beside HD 22877.
