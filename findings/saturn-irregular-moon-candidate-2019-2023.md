@@ -185,6 +185,16 @@ Last, I used the orbit from 2019 to 2023 to look in Subaru Suprime-Cam pictures 
 - **2004 to 2007 as a test:** the orbit from 2019 to 2023 alone predicts the Subaru places to within 0.2 arcsec. All 35 exposures together give signal-to-noise 8.4. The best of 1,000 wrong positions reached 4.1.
 - **Blind test:** a mistake in my set-up left 2nd July 2019 out of the first 2019 search. After fixing it, and before looking at that night, I used the other nights to fix the exact spot. The object was there, within one 0.37 arcsec pixel, at signal-to-noise 5.6. None of 2,847 random spots on that night reached it.
 
+### Further checks, 28th December 2026
+
+- **False alarms in the first search:** linking three of the 2023 nights ranked this object third of 178 unlisted links. I repeated the search 16 times with the dots scrambled. Four of the 16 gave at least one chance link as strong. The first search wasn't enough by itself, and the case rests on the later nights the orbit predicted.
+- **How exact the 2004 to 2007 prediction was:** the orbit from 2019 to 2023 alone had an uncertainty of about 1.2 to 3.3 arcsec on those dates. The object was within 0.2 arcsec of the predicted places, well inside that range.
+- **Splitting each night in two:** I divided each night's exposures into two halves, removed the stars separately, and measured both. On 15th August and 18th September 2023 together the halves give 6.7 and 5.4. On 1st and 2nd July 2019 they give 4.1 and 3.3. None of 1,000 wrong positions passed 3 in both halves.
+- **An orbit round the Sun instead:** the best one I could find misses the four 2023 nights alone by chi-squared 77 for 2 degrees of freedom, from 414 starting distances and speeds. The orbit round Saturn gives 11.9 for 28 with all 17 nights.
+- **Does the fit finish?** Yes. It settles in three steps, and letting it run on changes nothing.
+- **Error margins:** the scatter round the orbit is smaller than the stated errors allow, so those errors are about 1.5 times too large. They come from a deliberately cautious formula.
+- **Other nights:** I also checked 29th October 2019, which the page didn't mention. Stars cover the spot, so it says nothing either way. I know of no clear, deep night where the object should have shown up and didn't.
+
 ## Discussion
 
 The object goes round Saturn backwards at a distance shared by many of Saturn's small outer moons, so nothing about the orbit is unusual.

@@ -167,6 +167,14 @@ I then followed that orbit into other years: a search of July 2019 and July 2021
 - **2003 to 2007:** 38 Subaru exposures from 15 nights together give 6.5 in the same test as the controls. The best of 1,000 wrong positions reached 3.8.
 - **Leaving years out:** without the 2020 nights that found it, the rest predict all four 2020 places to within about 0.2 arcsec. Without the Subaru nights, the rest predict those to within 0.9 arcsec.
 
+### Further checks, 28th December 2026
+
+- **False alarms in the first search:** linking three of the 2020 nights ranked this object first of 928 links. Three scrambled repeats gave nothing as strong.
+- **Splitting each night in two:** I divided each night's exposures into two halves, removed the stars separately, and measured both. On 21st August, 16th October and 18th October 2023 together the halves give 5.0 and 4.5. None of 870 wrong positions passed 3 in both halves.
+- **An orbit round the Sun instead:** the best one I could find misses the four 2020 nights alone by chi-squared 286 for 2 degrees of freedom.
+- **Does the fit finish?** Yes. It settles in three steps, and letting it run on changes nothing.
+- **Error margins:** the scatter round the orbit is smaller than the stated errors allow, so those errors are about 1.7 times too large. They come from a deliberately cautious formula.
+
 ## Discussion
 
 The Subaru nights are weak one at a time, with signal-to-noise of 2.6 to 3.4, so the case there rests on the total. Ten more Subaru nights were too weak to measure and aren't in the fit. The 2021 position came from a search over a wide strip, and on its own it could be chance: the best wrong position there did almost as well. It counts because the 2023 places it led to then held up. On 3rd July 2019, 22nd and 24th to 28th August 2019 and 27th and 28th October 2019 the spot was hidden by stars. A signal on 13th October 2023 is left out because a star sits beside the path.

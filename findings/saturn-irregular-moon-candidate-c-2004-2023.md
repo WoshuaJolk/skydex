@@ -155,6 +155,15 @@ That gave an orbit good to a fraction of an arcsecond in 2019 and about 12 arcse
 - **2021 and 2023:** measured again from freshly fetched pictures, these give 8.2 and 9.2. The best of about 400 wrong positions reached 3.3 and 2.7.
 - **Leaving years out:** without the three 2020 nights that found it, the rest predict all three 2020 places to within about 1.1 arcsec.
 
+### Further checks, 28th December 2026
+
+- **False alarms in the first search:** linking three 2020 nights ranked this object third of 1,220 links. Eight scrambled repeats gave nothing as strong.
+- **Splitting each night in two:** I divided each night's exposures into two halves, removed the stars separately, and measured both. All seven CFHT nights together give 10.6 and 11.1. None of 1,000 wrong positions passed 3 in both halves.
+- **An orbit round the Sun instead:** the best one I could find misses the 2020 and 2023 nights by chi-squared 632 for 2 degrees of freedom.
+- **Does the fit finish?** Yes. It settles in three steps, and letting it run on changes nothing.
+- **Error margins:** the scatter round the orbit is smaller than the stated errors allow, so those errors are about 1.4 times too large. They come from a deliberately cautious formula.
+- **Other nights:** I also checked 16th June 2020 and 22nd, 24th and 28th August 2019, which the page didn't mention. Stars cover the spot on all four, so they say nothing either way.
+
 ## Discussion
 
 Most of the Subaru signal comes from 12th December 2004 and 5th January 2005, and only those two nights are in the fit. Signals on 1st February 2006 and 18th February 2007 lie within about 0.8 arcsec of the orbit, but they are two to three times too bright, so they may be partly leftover starlight and I left them out. The other seven Subaru nights were too weak to measure. July 2019 is a crowded Milky Way field, and stars hide part of the path on both nights.
