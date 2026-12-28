@@ -1,0 +1,13 @@
+group,part,stars,judged,helium
+known Wolf-Rayet stars,faint,78,69,65
+known Wolf-Rayet stars,bright,79,51,40
+"no published kind, usual colors",faint,266,247,3
+"no published kind, usual colors",bright,68,66,0
+published as a hot star or nebula,faint,268,255,0
+published as a hot star or nebula,bright,116,99,0
+published as a cool star,faint,111,108,0
+published as a cool star,bright,214,185,1
+published as something else,faint,10,8,0
+published as something else,bright,6,4,0
+other colors,faint,234,207,0
+other colors,bright,165,142,0
