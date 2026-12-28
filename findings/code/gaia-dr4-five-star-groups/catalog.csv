@@ -1,0 +1,7 @@
+# Copyright (c) 2026 Mars Projects LLC. Five candidate star groups; parallax with the DR4 bias column removed.
+name,position_name,ra_deg,dec_deg,l_deg,b_deg,pmra_masyr,pmra_err,pmdec_masyr,pmdec_err,parallax_mas,parallax_err,half_number_radius_arcmin,stars_fitted,count_radius_arcmin,stars_inside,stars_expected,fullest_of_3000_places,fit_score
+D0748,J103341-615859,158.4226,-61.9832,287.501,-3.311,-3.290,0.015,1.961,0.015,0.048,0.014,0.29,46,1.0,40,6.5,18,228
+Y1,J103859-613426,159.7470,-61.5741,287.843,-2.645,-3.309,0.028,1.925,0.026,0.073,0.025,0.30,50,1.0,35,6.5,17,209
+O,J030047+623212,45.1993,62.5368,137.239,3.315,-0.725,0.007,0.122,0.008,0.203,0.015,0.94,29,1.5,22,4.7,13,121
+X2,J235325+653349,358.3550,65.5638,116.975,3.365,-2.571,0.017,-0.621,0.018,0.169,0.034,0.61,26,1.5,24,3.7,17,121
+D1000,J101712-601953,154.3008,-60.3316,284.936,-2.965,-4.417,0.012,2.589,0.011,0.118,0.014,0.68,54,1.0,52,13.5,30,124

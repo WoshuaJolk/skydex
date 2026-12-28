@@ -1,0 +1,61 @@
+
+D0748  RA 158.4226 Dec -61.9832  l 287.501 b -3.311  | files 901301 901310
+  joint fit: score 228, 46 stars, half-number radius 0.29 +- 0.05 arcmin, motion -3.290 +- 0.015, 1.961 +- 0.015 mas/yr (l -3.83, b 0.04), extra scatter in motion 0.048 mas/yr
+  parallax -0.007, minus the DR4 bias column (-0.056) = 0.048 +- 0.014 mas; with 0.02 mas systematic error: 13.7 to 42.0 kpc (1 sigma), farther than 10.3 kpc (2 sigma)
+  stars of this motion inside 1.0 arcmin: 40, expected 6.5 from the ring 3-10 arcmin (100% of it covered); 3000 control places: mean 6.5, fullest 18
+  stars of other motions inside 1.0 arcmin: 235, expected 226 (ratio 1.04 +- 0.07)
+  best-measured stars (error < 0.12) by distance from the group motion: 0-0.2 mas/yr 17, expected 1.1; 0.2-0.8 mas/yr 13, expected 8.5
+  all Gaia stars, any motion, inside 0.3 arcmin: 59, expected 27
+  offset from the group motion in units of the stated error (robust; 1 = errors explain it): 17 members without a neighbour inside 3 arcsec 1.19, 34 others 1.57
+  if it circles the Galaxy with the disk (232 km/s, Sun at 8.2 kpc), its motion fits 15.6 kpc from us (14.1 to 17.0 for 20 km/s of its own), 15.3 kpc from the centre; predicted motion in b -0.01 mas/yr
+  purest stars (within 0.15 mas/yr): 17; on one BP-RP track: 14.5; 1,000 draws of outside stars, same motion and brightness: mean 5.5, best 9.8, as good 0
+  dust-free color index: 20 members median 0.134, spread 0.035; 37 outside stars of the same motion 0.132, 0.045; 3712 other stars 0.221, 0.076; chance that draws of same-motion stars are as tight 0.088; members and other stars differ, p = 4e-07
+
+Y1  RA 159.7470 Dec -61.5741  l 287.843 b -2.645  | files 901132 901133 901310
+  joint fit: score 209, 50 stars, half-number radius 0.30 +- 0.05 arcmin, motion -3.309 +- 0.028, 1.925 +- 0.026 mas/yr (l -3.83, b 0.07), extra scatter in motion 0.108 mas/yr
+  parallax 0.020, minus the DR4 bias column (-0.052) = 0.073 +- 0.025 mas; with 0.02 mas systematic error: 9.5 to 24.7 kpc (1 sigma), farther than 7.3 kpc (2 sigma)
+  stars of this motion inside 1.0 arcmin: 35, expected 6.5 from the ring 3-10 arcmin (92% of it covered); 3000 control places: mean 5.9, fullest 17
+  stars of other motions inside 1.0 arcmin: 311, expected 302 (ratio 1.03 +- 0.06)
+  best-measured stars (error < 0.12) by distance from the group motion: 0-0.2 mas/yr 14, expected 0.9; 0.2-0.8 mas/yr 16, expected 10.1
+  all Gaia stars, any motion, inside 0.3 arcmin: 71, expected 35
+  offset from the group motion in units of the stated error (robust; 1 = errors explain it): 10 members without a neighbour inside 3 arcsec 1.00, 42 others 1.96
+  if it circles the Galaxy with the disk (232 km/s, Sun at 8.2 kpc), its motion fits 15.7 kpc from us (14.2 to 17.1 for 20 km/s of its own), 15.3 kpc from the centre; predicted motion in b -0.03 mas/yr
+  purest stars (within 0.15 mas/yr): 11; on one BP-RP track: 5.2; 1,000 draws of outside stars, same motion and brightness: mean 4.5, best 7.9, as good 204
+  red giants (G < 19, BP-RP 1.8 to 2.25) of this motion inside 0.6 arcmin: 4, expected 0.03
+
+O  RA 45.1993 Dec 62.5368  l 137.239 b 3.315  | files 03033
+  joint fit: score 121, 29 stars, half-number radius 0.94 +- 0.21 arcmin, motion -0.725 +- 0.007, 0.122 +- 0.008 mas/yr (l -0.70, b -0.24), extra scatter in motion 0.012 mas/yr
+  parallax 0.145, minus the DR4 bias column (-0.058) = 0.203 +- 0.015 mas; with 0.02 mas systematic error: 4.4 to 5.6 kpc (1 sigma), farther than 4.0 kpc (2 sigma)
+  stars of this motion inside 1.5 arcmin: 22, expected 4.7 from the ring 3-10 arcmin (100% of it covered); 3000 control places: mean 4.5, fullest 13
+  stars of other motions inside 1.5 arcmin: 94, expected 95 (ratio 0.99 +- 0.10)
+  best-measured stars (error < 0.12) by distance from the group motion: 0-0.2 mas/yr 12, expected 1.2; 0.2-0.8 mas/yr 12, expected 13.0
+  all Gaia stars, any motion, inside 0.3 arcmin: 8, expected 5
+  offset from the group motion in units of the stated error (robust; 1 = errors explain it): 15 members without a neighbour inside 3 arcsec 1.05, 6 others 0.76
+  purest stars (within 0.15 mas/yr): 12; on one BP-RP track: 8.9; 1,000 draws of outside stars, same motion and brightness: mean 6.2, best 9.5, as good 3
+  its 10 members brighter than G 18.5 span BP-RP 1.35 to 1.45
+  dust-free color index: 15 members median 0.104, spread 0.033; 8 outside stars of the same motion 0.150, 0.036; 707 other stars 0.178, 0.069; chance that draws of other stars are as tight 0.064; members and other stars differ, p = 9e-05
+
+X2  RA 358.3550 Dec 65.5638  l 116.975 b 3.365  | files 02333 31333 33111
+  joint fit: score 121, 26 stars, half-number radius 0.61 +- 0.13 arcmin, motion -2.571 +- 0.017, -0.621 +- 0.018 mas/yr (l -2.64, b -0.03), extra scatter in motion 0.002 mas/yr
+  parallax 0.117, minus the DR4 bias column (-0.052) = 0.169 +- 0.034 mas; with 0.02 mas systematic error: 4.8 to 7.7 kpc (1 sigma), farther than 4.0 kpc (2 sigma)
+  stars of this motion inside 1.5 arcmin: 24, expected 3.7 from the ring 3-10 arcmin (100% of it covered); 3000 control places: mean 3.6, fullest 17
+  stars of other motions inside 1.5 arcmin: 67, expected 74 (ratio 0.91 +- 0.11)
+  best-measured stars (error < 0.12) by distance from the group motion: 0-0.2 mas/yr 15, expected 0.7; 0.2-0.8 mas/yr 7, expected 7.2
+  all Gaia stars, any motion, inside 0.3 arcmin: 13, expected 4
+  offset from the group motion in units of the stated error (robust; 1 = errors explain it): 20 members without a neighbour inside 3 arcsec 0.74, 3 others 1.26
+  purest stars (within 0.15 mas/yr): 13; on one BP-RP track: 8.2; 1,000 draws of outside stars, same motion and brightness: mean 6.1, best 9.5, as good 32
+  dust-free color index: 14 members median 0.010, spread 0.076; 8 outside stars of the same motion 0.089, 0.073; 504 other stars 0.088, 0.080; chance that draws of other stars are as tight 0.444; members and other stars differ, p = 0.006
+  Pan-STARRS1 stars of i 20 to 22 without a Gaia motion inside 1 arcmin: 65; 5,000 random places: mean 39.2, fullest 65, as full 1
+
+D1000  RA 154.3008 Dec -60.3316  l 284.936 b -2.965  | files 901303 901312 901321 90133
+  joint fit: score 124, 54 stars, half-number radius 0.68 +- 0.14 arcmin, motion -4.417 +- 0.012, 2.589 +- 0.011 mas/yr (l -5.11, b -0.30), extra scatter in motion 0.021 mas/yr
+  parallax 0.061, minus the DR4 bias column (-0.057) = 0.118 +- 0.014 mas; with 0.02 mas systematic error: 7.0 to 10.7 kpc (1 sigma), farther than 6.0 kpc (2 sigma)
+  stars of this motion inside 1.0 arcmin: 52, expected 13.5 from the ring 3-10 arcmin (100% of it covered); 3000 control places: mean 11.2, fullest 30
+  stars of other motions inside 1.0 arcmin: 232, expected 210 (ratio 1.11 +- 0.07)
+  best-measured stars (error < 0.12) by distance from the group motion: 0-0.2 mas/yr 22, expected 2.5; 0.2-0.8 mas/yr 28, expected 23.7
+  all Gaia stars, any motion, inside 0.3 arcmin: 36, expected 26
+  offset from the group motion in units of the stated error (robust; 1 = errors explain it): 13 members without a neighbour inside 3 arcsec 1.13, 36 others 1.39
+  purest stars (within 0.15 mas/yr): 15; on one BP-RP track: 6.6; 1,000 draws of outside stars, same motion and brightness: mean 5.8, best 10.5, as good 443
+  dust-free color index: 19 members median 0.127, spread 0.026; 131 outside stars of the same motion 0.185, 0.062; 4134 other stars 0.214, 0.074; chance that draws of same-motion stars are as tight 0.007; members and other stars differ, p = 1e-07
+
+D0748 and Y1: 45 arcmin apart, motions differ by 0.041 mas/yr
