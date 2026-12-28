@@ -19,7 +19,7 @@ uat:
   - Tidal tails
   - Milky Way disk
 moving: false
-discoverer: "Mesh (@ganesh2106)"
+discoverer: "@ganesh2106"
 discovered_date: "2026-12-28"
 viewer: figure
 images:
@@ -72,8 +72,8 @@ reproduce:
   data_inputs: "ESA Gaia DR4 gaia_source and ap_rvs (TAP cones across l=115–129 deg, b=5–10 deg, G<=20.8, RUWE<1.4); Gaia DR3 via VizieR I/355/gaiadr3; 2MASS PSC (II/246/out); Pan-STARRS1 DR2 (MAST); IRSA S&F 2011 dust map."
 credit:
   observed_by: "ESA Gaia (DPAC, DR4 & DR3); 2MASS; Pan-STARRS1; DSS2"
-  measured_by: "Mesh (@ganesh2106), with AI-assisted blind astrometric search and vetting"
-  found_by: "Mesh (@ganesh2106)"
+  measured_by: "@ganesh2106, with AI-assisted blind astrometric search and vetting"
+  found_by: "@ganesh2106"
 data:
   survey: "Gaia DR4; Gaia DR3; 2MASS; Pan-STARRS1 DR2"
   release: "Gaia DR4 (gaia_source, ap_rvs); Gaia DR3; 2MASS PSC; PS1 DR2"

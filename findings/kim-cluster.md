@@ -17,7 +17,7 @@ uat:
   - Star clusters
   - Milky Way disk
 moving: false
-discoverer: "Mesh (@ganesh2106)"
+discoverer: "@ganesh2106"
 discovered_date: "2026-12-28"
 viewer: figure
 images:
@@ -65,8 +65,8 @@ reproduce:
   data_inputs: "ESA Gaia DR4 gaia_source and ap_rvs (r=6' cone to G<=21.0 plus 2x2 deg tile l=150–152, b=+4–+6); Gaia DR3 via VizieR I/355/gaiadr3; Pan-STARRS1 DR2 (MAST); 2MASS PSC (II/246/out); AllWISE (II/328/allwise); IRSA S&F 2011 dust map."
 credit:
   observed_by: "ESA Gaia (DPAC, DR4 & DR3); Pan-STARRS1; 2MASS; AllWISE"
-  measured_by: "Mesh (@ganesh2106), with AI-assisted blind astrometric search and vetting"
-  found_by: "Mesh (@ganesh2106)"
+  measured_by: "@ganesh2106, with AI-assisted blind astrometric search and vetting"
+  found_by: "@ganesh2106"
 data:
   survey: "Gaia DR4; Gaia DR3; Pan-STARRS1 DR2; 2MASS; AllWISE"
   release: "Gaia DR4 (gaia_source, ap_rvs); Gaia DR3; PS1 DR2; 2MASS PSC; AllWISE"
