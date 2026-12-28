@@ -1,8 +1,8 @@
 ---
 id: g-264-012-c-21-hour-year
-name: "G 264-012 c: a year of 21 hours, not 8 days"
-short_description: "A nearby planet's year may be 21 hours, not 8 days: once-a-night observing can hide a lap every day"
-claim: "In the public CARMENES velocities, an orbital period of 0.8895 d for G 264-012 c is favoured over the published 8.05 d by Delta ln L = 29.5; the two are one-day aliases. This would make c the inner planet, with a minimum mass of about 2.0 instead of 3.75 Earth masses. Candidate revision: all data come from one instrument, with one spectrum per night."
+name: "G 264-012 c may orbit in 21 hours"
+short_description: "Once-a-night measurements can make a 21-hour orbit look like an 8-day one."
+claim: "The 158 CARMENES velocities favour a candidate period of 0.8895 days for G 264-012 c over the published 8.05 days by 29.5 in log likelihood. The shorter orbit would put c closer to the star than b and reduce its minimum mass from 3.75 to about 2 Earth masses."
 claim_type: refinement
 status: candidate
 kind: exoplanet period revision (daily alias)
@@ -20,7 +20,7 @@ images:
   fov_arcsec: 180
   survey: auto
   figure: "findings/assets/g-264-012-c-21-hour-year/figure.webp"
-  figure_caption: "The same speeds folded at 0.8895 d and at 8.05 d, and the gain in fit against orbits per day."
+  figure_caption: "Each fold removes its own fit for activity and planet b. The scan fixes the noise model. Refitting it gives the 29.5 difference."
 coords:
   ra_deg: 326.66767
   dec_deg: 66.80296
@@ -31,15 +31,15 @@ summary_rows:
     dim: "21.3 hours; published 8.05 d"
   - label: Preference
     value: "Δ ln L = 29.5"
-    dim: "None of 150 simulated 8.05-day planets came near; 20.6 before the nightly zero-point correction"
+    dim: "None of 150 simulated 8-day planets came close. The lead was 20.6 before the nightly correction."
   - label: Minimum mass
     value: "about 2.0 Earths"
     dim: "Was 3.75 at 8.05 d"
-  - label: Settled by
-    value: "one long night"
-    dim: "In 11 hours a 21-hour planet goes half way round, an 8-day planet barely moves"
+  - label: "Useful next test"
+    value: "Several spectra in one long night"
+    dim: "In 11 hours the planet would cover half the short orbit or just 6% of the long one."
 viewer_data:
-  export_pill: "G 264-012 c: a year of 21 hours, not 8 days"
+  export_pill: "G 264-012 c may orbit in 21 hours"
   plot:
     mode: phase
     title: "Star speeds folded at both periods, phase bins"
@@ -75,12 +75,12 @@ reproduce:
     - path: findings/code/g-264-012-c-21-hour-year/phase_bins.csv
       label: "Phase bins at both periods"
     - path: findings/code/g-264-012-c-21-hour-year/period_scan.csv
-      label: "Gain in fit against orbits per day"
+      label: "Scan with the noise model fixed"
   data_inputs: "CARMENES GTO data release 1 (Ribas et al. 2023), velocities of G 264-012"
 credit:
   observed_by: "CARMENES consortium, Calar Alto 3.5 m"
   measured_by: "Velocities: CARMENES consortium. Period analysis: Harvey Yorke, with AI agents; literature search with Valyu"
-  found_by: "Planets b and c: Amado et al. 2021. Revised period of c: Harvey Yorke"
+  found_by: "Amado et al. (2021) found planets b and c. Harvey Yorke proposes the shorter period for c."
 data:
   survey: "CARMENES"
   release: "CARMENES GTO DR1 (Ribas et al. 2023)"
@@ -88,17 +88,17 @@ data:
 known_check:
   date: "2026-12-26"
   sources: ["NASA Exoplanet Archive", "arXiv", "Valyu", "OpenAlex", "GitHub", "Zenodo", "Skydex"]
-  result: "Published period 8.05 d (Amado et al. 2021, arXiv:2105.13785; also in the archive and the 2023 release). No source found that gives 0.89 d. The discovery search ran from 1.5 to 220 d, so it could not have shown it."
+  result: "Amado et al. (2021, arXiv:2105.13785) reported 8.05 days. Their published search plot stops near one day and their final fit allowed 1.5 to 220 days, so neither covers 0.8895 days. We found no earlier report favouring it."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-This small planet, 52 light years away, was thought to go round its star in 8 days. The same public data fit much better if its year is just 21 hours: seen only once each night, a planet that laps its star slightly more than once a day looks like a much slower one.
+This little planet 52 light years away may go round its star in just 21 hours. Watch it once each night and you could miss a whole lap between visits. The orbit would then look eight days long.
 
 ## Introduction
 
-Observing once a night can turn a fast orbit into a slow one, a trap known as a daily alias (Dawson & Fabrycky 2010). Amado et al. (2021) found two planets around G 264-012, but searched only periods longer than 1.5 days.
+Amado et al. (2021) found two planets around G 264-012. Their search plot stops near one day, and their final fit allowed periods from 1.5 to 220 days. We tried shorter periods too, looking for a daily alias (Dawson & Fabrycky 2010).
 
 ## Methods
 
@@ -106,12 +106,14 @@ We refitted the 158 public CARMENES velocities with two planets and a model of t
 
 ## Results
 
-A period of 0.8895 d beats 8.05 d by 29.5 in log-likelihood, and planet b stays at 2.305 d. Fake 8.05-day planets always pointed the other way (at best -3.8). The lead is 20.6 before the nightly zero-point correction, so that correction is not the cause.
+The 0.8895-day orbit leads by 29.5 in log likelihood. Planet b stays at 2.305 days. All 150 simulated 8.05-day planets favoured the longer orbit, with the closest score at −3.8. Even before the nightly zero-point correction the short orbit leads by 20.6.
 
-![G 264-012 c: the same star speeds folded at 21 hours and at 8 days](findings/assets/g-264-012-c-21-hour-year/figure.webp)
+![G 264-012 c folded at two possible periods, with a scan that holds the noise model fixed](findings/assets/g-264-012-c-21-hour-year/figure.webp)
 
 ## Discussion
 
-All the evidence is from one instrument, with one spectrum a night. It is also uneven: the 2016 and 2017 data alone do not choose, and before the zero-point correction, leaving out 2018 cuts the lead to 2.6. TESS shows no transit, which was unlikely anyway (about 12%). **One long night would settle it:** eight hours with MAROON-X or KPF on Mauna Kea, near 23 August 2027 for the best phase.
+All the spectra come from one instrument, one per night. The 2016 and 2017 data together hardly favour either period. Before the nightly correction, dropping 2018 cuts the lead to 2.6. We found no convincing TESS transit. Eight hours of frequent, precise measurements with MAROON-X or KPF on Maunakea near 23 August 2027 could tell the periods apart. A second night would check the answer.
 
 ## Corrections
+
+27 December 2026. Clarified that the 21-hour orbit is a proposal, how we compared the two fits and what one night could tell us.
