@@ -291,7 +291,7 @@ A neutron star near the center of the Milky Way spins 329 times per second. It c
 ## Evidence
 - **Orbital motion.** In 400-second segments the pulse frequency moves smoothly between 329.02 and 329.11 Hz. 31 of 34 segments lie on one circular orbit. The other three are too weak.
 - **Coherent signal.** With the orbit removed, 7.9 million photons add up to a power of 817. Pure noise gives 2. At 40 random frequencies the highest value is 7.
-- **All detectors.** The four active detectors show the pulse separately, with amplitudes of 1.3 to 1.5 percent.
+- **All detectors.** The active detectors show the pulse separately, with amplitudes of 1.3 to 1.5 percent.
 - **More days.** Seven further data sets from 7 and 8 October show the same pulse on the same orbit, with powers from 70 to 241. The full search finds it on every observed day from 6 to 15 October 2007.
 - **Second harmonic.** The profile has a weaker signal at exactly twice the frequency.
 - **Not the satellite.** The RXTE orbit takes 1.6 hours, not 2.77 hours. Its motion was removed.
@@ -303,13 +303,14 @@ Output of fit_orbit.py and from_raw_data.py:
 - highest power at 40 random frequencies nearby 7.4
 
 ## Which source is it?
-RXTE was pointed at SAX J1747.0-2853, which was in outburst. The Earth moves around the Sun, so the arrival times over nine days depend on the direction of the source. The best direction lies about 1 arcmin from SAX J1747.0-2853 in ecliptic longitude. Other known X-ray sources nearby fit clearly worse. Phase noise makes this test uncertain, and weaker solutions exist about 5 and 40 arcmin away.
+RXTE was pointed at SAX J1747.0-2853, which was in outburst. The Earth moves around the Sun, so the arrival times over nine days depend on the direction of the source. The best direction lies about 1 arcmin from SAX J1747.0-2853 in ecliptic longitude. Other known X-ray sources nearby fit clearly worse. SAX J1747.0-2853 was also the only known source in the field that brightened strongly in October 2007. Phase noise makes this test uncertain, and weaker solutions exist about 5 and 40 arcmin away.
 
 ## Limits
 - RXTE does not make images. A neighbor in this crowded region is not fully excluded.
 - The orbit is assumed to be circular.
 - The orbital period from one day alone is 9953 s, slightly shorter than from nine days. Small changes of the pulse shape can cause this.
 - RXTE data from outbursts in 2000, 2001, 2004 and 2011 show no pulse. In 2007 it was also missing on 5 October. Such pulses are known to come and go.
+- NICER observed the source almost alone in 2022 and 2025. It shows no pulse, with a limit of about 1.5 percent in 2022 and 3 percent in 2025. Either the pulse is intermittent, or it belongs to another source.
 - 4U 1702-429 has burst oscillations near 329 Hz. It lies more than ten degrees away.
 
 ## Confidence
