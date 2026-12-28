@@ -38,6 +38,10 @@ We measured every eclipse in the TESS pixels, then split the two sets of lines i
 - **The light is lost at this star.** The offsets of single eclipses average 0.006 TESS pixels and never exceed 0.016.
 
 ## Discussion
-The masses are the weak point. They rest mostly on four spectra from three close passages, and the spectra alone allow a tail to about twice these masses. The brightness and temperature of the star strongly disfavour that branch. The quoted ranges cover 68% and come from resampling the passages. A faint third star is not excluded. The sum of the radii, 2.56 Suns (+0.14, -0.08), is firmer than each radius, which depends on the light ratio in the spectra.
+The masses are the weak point of our own fit. They rest mostly on four spectra from three close passages, and in our resampling the spectra alone allow a tail to about twice these masses. The brightness and temperature of the star strongly disfavour that branch. The quoted ranges cover 68% and come from resampling the passages. A faint third star is not excluded. The sum of the radii, 2.56 Suns (+0.14, -0.08), is firmer than each radius, which depends on the light ratio in the spectra.
 
-**Eight to ten new spectra in the 11 days before an eclipse would settle the masses.** The best window in 2027 ends with the eclipse of 21 October (02:19 UTC, visible from Chile and South Africa); the lines are widest apart around 18 October.
+**Eight to ten new spectra in the 11 days before an eclipse would pin down the masses.** The best window in 2027 ends with the eclipse of 21 October (02:19 UTC, visible from Chile and South Africa); the lines are widest apart around 18 October.
+
+**A different analysis supports our masses.** In a [follow-up](https://skydex.org/tic-364590247-true-period#followup-masses-confirmed-heavy-solution-excluded), Avi Agola fitted all 32 public Gaia spectra together, using the TESS period and eclipse time and assuming that both stars have the same spectral shape. The result is 1.03 +/- 0.04 and 0.99 +/- 0.04 Suns, in agreement with ours. Under those assumptions the spectra alone strongly disfavour masses twice as large. We checked the published files but did not repeat the fit. New spectra could test the assumptions and improve the masses.
+
+**Thanks.** We thank Avi Agola for the follow-up, which tested the weakest point of this entry.
