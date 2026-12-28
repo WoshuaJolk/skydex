@@ -135,6 +135,8 @@ reproduce:
     label: "Place, distance, three motions and speed of each star"
   - path: findings/code/hd-168769-pass-corrected-for-companion/companion.csv
     label: "The companion of HD 168769 in Gaia's third and fourth release"
+  - path: findings/code/hd-168769-pass-corrected-for-companion/bent_paths.csv
+    label: "The three of the 13 stars whose path bends in Gaia's fourth release"
   - path: findings/code/hd-168769-pass-corrected-for-companion/README.md
     label: "Columns, sources, and what the program does not calculate again"
   repo: null
@@ -150,7 +152,7 @@ data:
 known_check:
   date: '2026-12-28'
   sources:
-  - "Skydex: every text and table, state of 28 December 2026, 04:38 UTC, by subject and by the names and numbers of the stars"
+  - "Skydex: every text and table, state of 28 December 2026, 08:23 UTC, by subject and by the names and numbers of the stars"
   - "DataCite, with the records of arXiv and Zenodo: questions by subject and by the names of the stars, 27 and 28 December 2026"
   - "Bailer-Jones 2015, 2018 and 2022 (arXiv:1412.3648, arXiv:1708.08595, arXiv:1805.07581, arXiv:2207.06258)"
   - "Bobylev and Bajkova 2021 (arXiv:2104.10487)"
@@ -187,7 +189,7 @@ This came out of a check of all 13 listed close passes of bright stars that we c
 - **The range** (4.1 to 5.8) should hold the truth in 90 of 100 cases, if the companion's motion is right. We trust it less than that. With either release, and any mass of the bright star between 0.6 and 2 Suns, the pass lies between 3 and 5.5 parsecs. That is the bar in the picture.
 - **How wrong would Gaia have to be?** Even if both motions were off by about 3 thousandths of an arcsecond a year in each direction, several times the stated errors, fewer than 1 in 100 cases would come within 1 parsec.
 - **If nothing were known about the companion's motion,** and any orbit allowed that keeps the two together, 8 of 100 cases would pass within 1 parsec (middle: about 2.5).
-- **There is probably a third star.** The bright star's motion changes about five times as fast as the companion we see could make it. Our range allows for that: the program tried many possible third stars that fit the measured motions, and in none of 4,000 draws did the pass come within 1 parsec.
+- **There is probably a third body that nobody has seen,** a faint star or something lighter. The bright star's motion changes about five times as fast as the companion we see could make it. Gaia's newest release fits that. It has no orbit for the star in either of its two tables of orbits, but a path that bends: the motion changes by 0.18 thousandths of an arcsecond a year in each year, about 13 times the error. We had calculated the same size from the older motions, but in a direction 44 degrees away. That can be, because the pull turns as the body moves. A companion that needs longer than Gaia's five and a half years for one turn often shows itself like that. Our range allows for such a body: the program tried many possible ones that fit the older motions, and in none of 4,000 draws did the pass come within 1 parsec. The bend itself wasn't used in that.
 
 **The 13 listed passes we could judge.** "Lists" counts how many of the lists we compared have the star within 1 parsec.
 
@@ -208,8 +210,9 @@ This came out of a check of all 13 listed close passes of bright stars that we c
 | HIP 75159 | 0.76 | 1 | about 64 | in about 21 | falls |
 
 - **The last seven fall by Gaia's plain motion alone.** That isn't our finding. For GJ 183, HIP 91012 and HIP 75159 the list of 2015 had used false speeds and marked them as doubtful itself.
-- **HD 32816 is likely, but open.** With Gaia's speed (46.6 ± 1.0 km/s) the chance of a pass within 1 parsec is 87 in 100. An older speed from the ground (40.2 ± 8.7, [Grenier and others 1999](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/A%2BAS/137/451)) comes from three exposures that scatter more than they should. With it alone the chance is 39 in 100, with both together 86. Our rule asks every calculation to agree.
-- **HD 102928** is a known pair. Gaia's own orbit for it gives 1.4 parsecs and a chance of 24 in 100.
+- **HD 32816 is likely, but open.** With Gaia's speed (46.6 ± 1.0 km/s) the chance of a pass within 1 parsec is 87 in 100. An older speed from the ground (40.2 ± 8.7, [Grenier and others 1999](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/A%2BAS/137/451)) comes from three exposures that scatter more than they should. With it alone the chance is 39 in 100, with both together 86. Our rule asks every calculation to agree. Gaia's own speeds don't agree well either: the third release had 42.8 ± 1.1, and with that the pass comes out at 0.9 parsecs (0.4 to 4.0), with a chance of 65 in 100.
+- **HD 102928** is a known pair. Gaia's own orbit for it gives 1.4 parsecs and a chance of 24 in 100. It is the only one of the 13 stars with an orbit in Gaia's tables.
+- **HIP 85661** probably has an unseen companion, too: in Gaia's newest release its path bends, and the bend is 50 times as large as its error. Vedant Badoni had already used Gaia's bent path for this star, in the files of [their entry](https://skydex.org/future-brightest-stars-hd-179939), and gets 2.5 parsecs in 1.8 million years. That lies in our range.
 - **Van Maanen's star holds only with a false speed.** The tables say 263 km/s, which goes back to a single exposure in a list of 1926. [Lindegren and Dravins](https://arxiv.org/abs/2105.09014) showed in 2021 from its motion that it is about -12 ± 7 km/s. Our own program was fooled and said "holds".
 - **Not judged:** Alpha Centauri A and B, HIP 85605 and HIP 63721, which have no motion over 26 years in the table we used. Nobody doubts Alpha Centauri. The other two have doubtful measurements, as the author of the list says. HIP 42525 and HIP 55606, also from the list of 2015, can't have come that close at any speed and aren't counted.
 
@@ -250,7 +253,7 @@ A second AI agent read the plan twice. It noticed that a first version of the me
 | 132 real pairs with orbits of 2 to 5.5 years | 70 in 100 | Passed: 94 |
 | HD 168769 again, without a name, by a second AI agent with its own program | no pass, middle within 1.5 parsecs of ours | Passed: 4.67 (4.13 to 5.37), straight line |
 | The same by a third AI agent | the same | Passed: 4.37 (3.48 to 5.12), straight line |
-| Twelve nameless stars, the same two agents | 10 of 12 agree with ours | Passed: 12 and 11. The one outside is HIP 85661 |
+| Twelve nameless stars, the same two agents | 10 of 12 agree with ours | Passed: 12 and 11. The one outside is HIP 85661, whose path bends (see above) |
 
 - **The nameless repeats used the same numbers from Gaia.** They check the calculation, not Gaia. No astronomer has checked it.
 - **Two words aren't the program's.** It called four passes "holds". One was van Maanen's star, with the false speed. The other was HD 32816, because for hot stars the program left out one kind of older speed. Another AI agent noticed that after the opening. With the older speed our rule says "open".
@@ -258,7 +261,7 @@ A second AI agent read the plan twice. It noticed that a first version of the me
 ## What speaks against it
 
 - **The companion's measurement is poor.** Gaia's mark for a poor fit (RUWE, 1 is good) is 7 in the third release and 38 in the fourth. The two releases disagree about its motion by more than their errors.
-- **The supposed third star** is only allowed for, not known. We couldn't look at the orbit that Gaia's fourth release has for HD 168769, because the archive didn't answer.
+- **The supposed third body** is only allowed for, not known. The bent path says that something pulls, but not what it is or how it moves. So the last doubt about the pass stays open.
 - **Our ranges are roughly right, not exact.** Among the invented stars that came near in the largest test they held the truth in 85 of 100 cases, not 90, and in only 78 where an unseen companion takes 5 to 300 years for one turn.
 - **Bright stars only.** Most stars that pass the Sun are faint red dwarfs. We say nothing about them.
 - **HD 32816 depends on the pull of the Milky Way.** On a straight line it would pass at about 5 parsecs. HD 179939 sits so close to the edge that the model decides, too.
@@ -266,10 +269,14 @@ A second AI agent read the plan twice. It noticed that a first version of the me
 
 ## What would settle it
 
-Gaia's own orbit for HD 168769. Or one sharp picture of the pair today: since 2016 the companion should have moved by 0.12 to 0.16 arcseconds to the northwest against the bright star, if Gaia is roughly right. For a pass within 1 parsec it would have had to move east instead. For HD 32816, a good speed from the ground.
+An orbit for the unseen companion of HD 168769. Gaia's fifth release, with about twice the time, may give one. Or one sharp picture of the pair today: since 2016 the companion should have moved by 0.12 to 0.16 arcseconds to the northwest against the bright star, if Gaia is roughly right. For a pass within 1 parsec it would have had to move east instead. For HD 32816, a good speed from the ground.
 
 ## Sources
 
-Gaia (ESA, DPAC), third and fourth release, the fourth through GAVO (dc.g-vo.org). Hipparcos (ESA 1997, van Leeuwen 2007). Motions: Brandt 2021. Older speeds: Gontcharov 2006, Grenier and others 1999. Pairs: El-Badry, Rix and Heintz 2021, Washington Double Star Catalog. Orbits of the fourth release: Shahaf and others, "Triage of the Gaia DR4 astrometric orbits. I." (in preparation, gams-triage.org). Tables through VizieR (CDS, Strasbourg, and its copy at Harvard). Lists and papers: linked above.
+Gaia (ESA, DPAC), third and fourth release, the fourth through GAVO (dc.g-vo.org) and, for orbits and bent paths, ESA's archive. Hipparcos (ESA 1997, van Leeuwen 2007). Motions: Brandt 2021. Older speeds: Gontcharov 2006, Grenier and others 1999. Pairs: El-Badry, Rix and Heintz 2021, Washington Double Star Catalog. Orbits of the fourth release: Shahaf and others, "Triage of the Gaia DR4 astrometric orbits. I." (in preparation, gams-triage.org). Tables through VizieR (CDS, Strasbourg, and its copy at Harvard). Lists and papers: linked above.
 
 Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-28: We had written that Gaia's fourth release has an orbit for HD 168769. It has none, only a path that bends.
