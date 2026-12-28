@@ -1,0 +1,7 @@
+# SF02803 held out check
+
+Zeel Patel, a researcher · Fixed on December 28, 2026 before fetching these six ephemerides and scans
+
+The first nine inspection tracks point to 10:49 UTC on October 2, 1989 with an 85 minute exposure. Predict that the central 65 minutes of these six new paths will be brighter on the image than the same positions along displaced paths, the tracks for the previous day, or the tracks for the following day. Selection is the first six remaining numbered SkyBoT objects, ordered by brightness in our list with apparent speeds greater than 20 arcseconds per hour. Keep all of 27816, 65834, 21509, 37641, 12836 and 37369. Use the exact plate label. Count wrong labels or missing data as a failed test for the affected track.
+
+Sample the JPL astrometric track each minute from 10:59 through 12:03 UTC inclusive. Smooth with a Gaussian of 0.85 pixels and subtract the median of four samples normal to the motion at ±5 and ±7 pixels. Score with the median of the resulting 65 residuals. Repeat displaced to both sides in steps of 6 pixels from 12 through 120 pixels. A win requires a higher score than all 38 displaced paths on the nominal day and both on-track medians on the adjacent days. Require at least four wins out of six. The tracks share a photograph and controls overlap, so this is a check of a prediction, without a probability claim. Keep day comparisons restricted to those three dates.
