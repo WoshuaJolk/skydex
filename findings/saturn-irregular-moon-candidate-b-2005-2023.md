@@ -1,12 +1,9 @@
 ---
 id: saturn-irregular-moon-candidate-b-2005-2023
-name: Second possible new moon of Saturn, seen from 2005 to 2023
-short_description: A faint dot circling Saturn backwards 20 million km out, found by adding up public pictures from two
-  telescopes
-claim: Added-up images from CFHT and Subaru show an unlisted object of about magnitude 26.5 on 14 nights between January
-  2005 and October 2023. One Saturn-centred orbit fits every measured position, with a 20.04 million km, e 0.312 and i 169.2
-  degrees, so it is probably an irregular moon that has not been announced.
-claim_type: archival candidate
+name: Faint moon of Saturn (Sa325214), followed from 2005 to 2023
+short_description: A faint moon of Saturn first reported by a CFHT team in 2025, followed here through nearly 19 years of public pictures
+claim: Sa325214, reported to the Minor Planet Center by a CFHT team in August 2025 from four nights in 2020, was found separately here in the same public images. Added-up CFHT and Subaru images extend it to 14 nights from January 2005 to October 2023 on one Saturn-centred orbit, with a 20.04 million km, e 0.312 and i 169.2 degrees.
+claim_type: confirmation
 status: candidate
 kind: Irregular satellite of Saturn
 uat:
@@ -14,8 +11,10 @@ uat:
 - Irregular satellites
 - Astrometry
 moving: true
-discoverer: Paul Friend (@paulamihc)
-discovered_date: '2026-12-27'
+discoverer: CFHT Saturn moon team, who reported it first as Sa325214; found separately and followed over nearly 19 years by Paul Friend (@paulamihc)
+discovered_date: '2025-08-26'
+identifiers:
+- Sa325214
 viewer: data-plot
 images:
   cutouts:
@@ -114,7 +113,8 @@ credit:
   observed_by: CFHT MegaCam programmes led by M. Alexandersen, E. Ashton and J.-M. Petit in 2019-21; the CFHT Saturn moon
     teams in 2023; Subaru Suprime-Cam observers in 2003-07 (station 568)
   measured_by: Paul Friend, with analysis by Claude (Anthropic)
-  found_by: Paul Friend, with analysis by Claude (Anthropic), in a stacked search of public images
+  found_by: The CFHT Saturn moon team, who reported it to the Minor Planet Center as Sa325214. Found separately by Paul Friend, with
+    analysis by Claude (Anthropic), in a stacked search of public images
 data:
   survey: CFHT MegaCam; Subaru Suprime-Cam
   release: public images from CADC
@@ -129,13 +129,18 @@ known_check:
   - Skydex repository, by position (27th December 2026)
   - Jovian Moon Hunt repository, github.com/thunkii/jovian-moon-hunt, by position (27th December 2026)
   - Minor Planet Mailing List archive, Saturn moon threads (27th December 2026)
-  result: No match. The nearest listed moon was over 1,000 arcsec away on at least one of the three dates.
-reported_to: not yet
+  - Minor Planet Center observation lookup (WAMO), by name and position (28th December 2026)
+  result: Already reported. A CFHT team's tracklet Sa325214 matches this object to within 0.5 arcsec at each of its eight positions. It
+    isn't in the public Isolated Tracklet File, whose format has no room for names longer than seven characters, so the first
+    checks missed it.
+reported_to: Reported first by the CFHT team, 26th August 2025. The extra nights here have not been sent to the Minor Planet Center.
 ---
 
 ## Plain-language summary
 
-This looks like another small moon of Saturn that isn't on the official list. It's a different object from [the one posted earlier on 27th December 2026](https://skydex.org/saturn-irregular-moon-candidate-2019-2023). It's too faint to see in a single picture, and shows up only when many pictures are lined up on its motion and added together. One orbit puts it in the right place from 2005 to 2023.
+**Correction, 28th December 2026:** I first posted this as a possible new moon. It isn't my discovery. A team using the Canada-France-Hawaii Telescope had already reported it to the Minor Planet Center as Sa325214, on 26th August 2025. The 2020 nights here are the same four. The other ten nights, from 2005 to 2007, 2019, 2021 and 2023, are what this entry adds, and one orbit fits all 14. Thank you to [thunkii](https://github.com/thunkii), who spotted the earlier reports and pointed them out on 28th December 2026.
+
+This is another small moon of Saturn that isn't on the official list yet, though a professional team had already reported it. It's a different object from [the one posted earlier on 27th December 2026](https://skydex.org/saturn-irregular-moon-candidate-2019-2023). It's too faint to see in a single picture, and shows up only when many pictures are lined up on its motion and added together. One orbit puts it in the right place from 2005 to 2023.
 
 ## Methods
 
@@ -181,10 +186,12 @@ The Subaru nights are weak one at a time, with signal-to-noise of 2.6 to 3.4, so
 
 The object is about twice as bright in the Subaru stacks as in the CFHT ones. Saturn being closer explains part of that. I haven't explained the rest, though the uncertainty is large.
 
-The teams that took the CFHT pictures may already know about this object. A mailing list post in April 2025 mentioned ten candidate moons fainter than magnitude 26 that had been submitted but not announced. I can't see that list. If this is one of them, the discovery is theirs.
+The first report of this object is the CFHT team's. Their tracklet Sa325214 covers four nights in June, July and August 2020, and all eight of its positions lie within 0.5 arcsec of the orbit here. The report dates come from the observation IDs the Center shows in its lookup tool, which have the time of the report built in. The Center doesn't show who sent it. thunkii identifies it as Edward Ashton's team.
 
-No positions have been submitted to the Minor Planet Center. On 27th December 2026 I asked the Center how it would like a moon found by adding exposures together to be reported.
+I missed it because I relied on the public Isolated Tracklet File. That file's format has no room for names longer than seven characters, so this one isn't in it. The Center's own lookup tool does show it.
+
+I haven't submitted any positions to the Minor Planet Center. On 27th December 2026 I asked the Center how it would like a moon found by adding exposures together to be reported.
 
 ## Acknowledgements
 
-Thank you to the observing teams at CFHT and the Subaru Telescope, and to the Canadian Astronomy Data Centre for keeping the images public.
+Thank you to thunkii for the correction, to the observing teams at CFHT and the Subaru Telescope, and to the Canadian Astronomy Data Centre for keeping the images public.
