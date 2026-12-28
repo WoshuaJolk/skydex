@@ -37,7 +37,7 @@ summary_rows:
   dim: "263 type Ia, 120 core collapse, 419 without a clear type"
 - label: Not known
   value: "how many supernovae Gaia itself missed"
-  dim: "dust, bright galaxy centers, lights gone within days"
+  dim: "dust, bright galaxy centers, lights gone within days; see the follow-up on three ways to lose a supernova"
 viewer_data:
   plot:
     mode: timeseries

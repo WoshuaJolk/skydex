@@ -1,0 +1,16 @@
+search,test,tested,passed,mark,mark_is,met,what_stopped_it
+"WISE infrared pictures, inner parts of 300 near galaxies, first try",known supernovae found again,36,9,13,at least,no,error near bright parts of a galaxy set three times too high
+"WISE infrared pictures, the same galaxies with better rules",known supernovae found again,36,15,,rules chosen with them in view,,"three lights on no list, two held, 1.4 expected by chance: no share"
+"radio sources that appeared since the 1990s (NVSS, RACS-mid)",known radio supernovae come out as new,4,2,3,at least,no,old pictures too blurred
+"radio sources that appeared since the survey FIRST",known radio supernovae come out as new,3,1,2,at least,no,only one came out
+"radio sources that faded since the survey FIRST, 1796 galaxies",invented sources of 5 millijansky seen again,100,87,60,at least,yes,"none found, but only 1.5 expected, known ones included"
+"light echoes in the Milky Way (Spitzer, WISE)",planted echoes found,60,0,,no limit follows,no,false patches come in clumps
+"Pan-STARRS measurements of 2010 to 2014",known supernovae found again,79,18,30,at least,no,"27 of the 79 seen on fewer than three nights, rule too strict for 22 more"
+"star list of the first Palomar survey (USNO-B1.0)",known supernovae stand there as wanted,22,2,40 in 100,at least,no,the list joins a supernova with a knot of its galaxy
+Harvard's plates of 24 galaxies,overlooked supernovae expected,,4.3,6,at least,no,too few plates of these galaxies whose depth is known
+"close to galaxy centers (Gaia), bright flares",flares in active galaxies called beside the center,53,11,4,at most,no,"some may be supernovae, so the test wasn't clean"
+"close to galaxy centers (Gaia), all flares",flares in active galaxies called beside the center,115,17,8,at most,no,"two of the 17 are known supernovae, so the test wasn't clean"
+"close to galaxy centers (Gaia), known supernovae",known supernovae called beside the center,46,34,30 in 100,at least,yes,the other two tests failed
+"close to galaxy centers (Gaia), directions",direction agrees with the known place,8,5,80 in 100,at least,no,too few and too often wrong
+"beside another supernova (Gaia), first count",reports with days dealt out at random still fit,355,40.8 in 100,35 in 100,at most,no,days of reports crowd together
+"north against south, first count",northern lights without a kind,526,71,10 in 100,at most,no,holds too many lights that are perhaps no supernovae
