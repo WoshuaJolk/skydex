@@ -1,0 +1,230 @@
+{
+ "periods_searched": 201785,
+ "range_days": [
+  5.0,
+  100.0
+ ],
+ "strongest": [
+  {
+   "sigma": 9.93,
+   "period_d": 29.6912,
+   "length_h": 4.0,
+   "depth_ppm": 1091
+  },
+  {
+   "sigma": 9.9,
+   "period_d": 52.8424,
+   "length_h": 3.0,
+   "depth_ppm": 1141
+  },
+  {
+   "sigma": 9.16,
+   "period_d": 26.421,
+   "length_h": 3.0,
+   "depth_ppm": 847
+  },
+  {
+   "sigma": 8.14,
+   "period_d": 49.4876,
+   "length_h": 4.0,
+   "depth_ppm": 1204
+  },
+  {
+   "sigma": 7.49,
+   "period_d": 89.0821,
+   "length_h": 5.3,
+   "depth_ppm": 1140
+  },
+  {
+   "sigma": 7.49,
+   "period_d": 59.3881,
+   "length_h": 5.3,
+   "depth_ppm": 1140
+  }
+ ],
+ "strongest_without_the_dips_of_c": [
+  {
+   "sigma": 9.93,
+   "period_d": 29.6912,
+   "length_h": 4.0,
+   "depth_ppm": 1091
+  },
+  {
+   "sigma": 7.49,
+   "period_d": 59.3881,
+   "length_h": 5.3,
+   "depth_ppm": 1140
+  },
+  {
+   "sigma": 7.49,
+   "period_d": 89.0821,
+   "length_h": 5.3,
+   "depth_ppm": 1140
+  },
+  {
+   "sigma": 7.27,
+   "period_d": 69.2777,
+   "length_h": 4.0,
+   "depth_ppm": 1118
+  },
+  {
+   "sigma": 7.15,
+   "period_d": 69.5384,
+   "length_h": 5.3,
+   "depth_ppm": 1056
+  },
+  {
+   "sigma": 7.06,
+   "period_d": 14.8457,
+   "length_h": 4.0,
+   "depth_ppm": 538
+  }
+ ],
+ "strongest_without_the_dips_of_b": [
+  {
+   "sigma": 9.9,
+   "period_d": 52.8424,
+   "length_h": 3.0,
+   "depth_ppm": 1141
+  },
+  {
+   "sigma": 9.16,
+   "period_d": 26.421,
+   "length_h": 3.0,
+   "depth_ppm": 847
+  },
+  {
+   "sigma": 7.31,
+   "period_d": 79.2612,
+   "length_h": 4.0,
+   "depth_ppm": 933
+  },
+  {
+   "sigma": 7.18,
+   "period_d": 56.4455,
+   "length_h": 5.3,
+   "depth_ppm": 892
+  },
+  {
+   "sigma": 7.15,
+   "period_d": 69.5384,
+   "length_h": 5.3,
+   "depth_ppm": 1056
+  },
+  {
+   "sigma": 7.08,
+   "period_d": 96.0775,
+   "length_h": 3.0,
+   "depth_ppm": 1131
+  }
+ ],
+ "upside_down_strongest": 7.06,
+ "upside_down_period_d": 29.691,
+ "copies": 40,
+ "copies_strongest": [
+  7.05,
+  7.08,
+  7.1,
+  7.18,
+  7.18,
+  7.19,
+  7.22,
+  7.25,
+  7.26,
+  7.28,
+  7.29,
+  7.35,
+  7.43,
+  7.47,
+  7.48,
+  7.5,
+  7.52,
+  7.58,
+  7.58,
+  7.58,
+  7.61,
+  7.65,
+  7.67,
+  7.68,
+  7.79,
+  7.8,
+  7.8,
+  7.82,
+  7.89,
+  7.89,
+  8.05,
+  8.07,
+  8.08,
+  8.12,
+  8.29,
+  8.32,
+  8.37,
+  8.45,
+  8.58,
+  8.6
+ ],
+ "copies_without_dips_strongest": [
+  6.12,
+  6.32,
+  6.44,
+  6.44,
+  6.52,
+  6.54,
+  6.57,
+  6.58,
+  6.61,
+  6.61,
+  6.62,
+  6.63,
+  6.68,
+  6.69,
+  6.69,
+  6.7,
+  6.72,
+  6.72,
+  6.74,
+  6.78,
+  6.78,
+  6.8,
+  6.82,
+  6.84,
+  6.87,
+  6.89,
+  6.93,
+  6.93,
+  6.93,
+  6.94,
+  6.95,
+  7.04,
+  7.05,
+  7.07,
+  7.11,
+  7.22,
+  7.29,
+  7.54,
+  7.67,
+  7.8
+ ],
+ "signals": {
+  "b": {
+   "sigma": 9.93,
+   "period_d": 29.6912,
+   "length_h": 4.0,
+   "depth_ppm": 1091,
+   "copies_as_strong": 0,
+   "copies_without_dips_as_strong": 0,
+   "chance_extrapolated": 0.0008,
+   "chance_extrapolated_without_dips": 1e-06
+  },
+  "c": {
+   "sigma": 9.9,
+   "period_d": 52.8424,
+   "length_h": 3.0,
+   "depth_ppm": 1141,
+   "copies_as_strong": 0,
+   "copies_without_dips_as_strong": 0,
+   "chance_extrapolated": 0.0009,
+   "chance_extrapolated_without_dips": 2e-06
+  }
+ }
+}

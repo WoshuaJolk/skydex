@@ -1,0 +1,629 @@
+{
+ "b": {
+  "sectors": [
+   {
+    "sector": 17,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 4.3,
+    "best_neighbour": [
+     3.6,
+     "Gaia DR3 2213244446322164992"
+    ]
+   },
+   {
+    "sector": 24,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 2.7,
+    "best_neighbour": [
+     -9.7,
+     "Gaia DR3 2213244545107339520"
+    ]
+   },
+   {
+    "sector": 57,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 5.6,
+    "best_neighbour": [
+     8.2,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 58,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 9.0,
+    "best_neighbour": [
+     27.0,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 77,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 6.4,
+    "best_neighbour": [
+     17.3,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 84,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 4.4,
+    "best_neighbour": [
+     -18.9,
+     "Gaia DR3 2213244652483405056"
+    ]
+   },
+   {
+    "sector": 85,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 6.4,
+    "best_neighbour": [
+     3.8,
+     "Gaia DR3 2213244545107339520"
+    ]
+   }
+  ],
+  "on_the_star_sigma": 15.5,
+  "missing_light_east_north_arcsec": [
+   0.8,
+   -2.1
+  ],
+  "errors_arcsec": [
+   1.6,
+   1.3
+  ],
+  "neighbours": [
+   {
+    "name": "Gaia DR3 2213244755557993088",
+    "distance_arcsec": 12.9,
+    "G": 19.58,
+    "delta_chi2_against_star": 94.3
+   },
+   {
+    "name": "Gaia DR3 2213244751265774848",
+    "distance_arcsec": 17.1,
+    "G": 19.36,
+    "delta_chi2_against_star": 159.2
+   },
+   {
+    "name": "Gaia DR3 2213244652478772480",
+    "distance_arcsec": 21.1,
+    "G": 20.22,
+    "delta_chi2_against_star": 125.6
+   },
+   {
+    "name": "Gaia DR3 2213244652483404160",
+    "distance_arcsec": 21.8,
+    "G": 12.85,
+    "delta_chi2_against_star": 124.1
+   },
+   {
+    "name": "Gaia DR3 2213244545107339520",
+    "distance_arcsec": 21.9,
+    "G": 19.08,
+    "delta_chi2_against_star": 102.8
+   },
+   {
+    "name": "Gaia DR3 2213244751265775616",
+    "distance_arcsec": 22.6,
+    "G": 18.89,
+    "delta_chi2_against_star": 190.0
+   },
+   {
+    "name": "Gaia DR3 2213244755559811584",
+    "distance_arcsec": 25.0,
+    "G": 20.48,
+    "delta_chi2_against_star": 211.2
+   },
+   {
+    "name": "Gaia DR3 2213244652483405056",
+    "distance_arcsec": 26.5,
+    "G": 17.55,
+    "delta_chi2_against_star": 139.7
+   },
+   {
+    "name": "Gaia DR3 2213244652483402880",
+    "distance_arcsec": 26.9,
+    "G": 19.69,
+    "delta_chi2_against_star": 205.3
+   },
+   {
+    "name": "Gaia DR3 2213244648186868736",
+    "distance_arcsec": 27.2,
+    "G": 19.72,
+    "delta_chi2_against_star": 166.6
+   },
+   {
+    "name": "Gaia DR3 2213244549404192640",
+    "distance_arcsec": 30.4,
+    "G": 17.99,
+    "delta_chi2_against_star": 159.4
+   },
+   {
+    "name": "Gaia DR3 2213244545107336064",
+    "distance_arcsec": 30.7,
+    "G": 19.03,
+    "delta_chi2_against_star": 204.0
+   },
+   {
+    "name": "Gaia DR3 2213244716906350592",
+    "distance_arcsec": 31.7,
+    "G": 20.23,
+    "delta_chi2_against_star": 228.1
+   },
+   {
+    "name": "Gaia DR3 2213244751266234880",
+    "distance_arcsec": 32.5,
+    "G": 20.76,
+    "delta_chi2_against_star": 215.3
+   },
+   {
+    "name": "Gaia DR3 2213244721200068352",
+    "distance_arcsec": 34.3,
+    "G": 20.5,
+    "delta_chi2_against_star": 230.5
+   },
+   {
+    "name": "Gaia DR3 2213244648186550400",
+    "distance_arcsec": 34.4,
+    "G": 18.19,
+    "delta_chi2_against_star": 196.4
+   },
+   {
+    "name": "Gaia DR3 2213244549404194432",
+    "distance_arcsec": 34.8,
+    "G": 16.54,
+    "delta_chi2_against_star": 218.1
+   },
+   {
+    "name": "Gaia DR3 2213244648187052672",
+    "distance_arcsec": 35.3,
+    "G": 20.3,
+    "delta_chi2_against_star": 196.4
+   },
+   {
+    "name": "Gaia DR3 2213244755561030528",
+    "distance_arcsec": 36.8,
+    "G": 20.34,
+    "delta_chi2_against_star": 209.0
+   },
+   {
+    "name": "Gaia DR3 2213244446322164992",
+    "distance_arcsec": 41.0,
+    "G": 20.32,
+    "delta_chi2_against_star": 210.1
+   },
+   {
+    "name": "Gaia DR3 2213244549405722624",
+    "distance_arcsec": 42.3,
+    "G": 18.1,
+    "delta_chi2_against_star": 212.1
+   },
+   {
+    "name": "Gaia DR3 2213244721201299840",
+    "distance_arcsec": 43.1,
+    "G": 20.75,
+    "delta_chi2_against_star": 225.8
+   },
+   {
+    "name": "Gaia DR3 2213244545107331200",
+    "distance_arcsec": 45.2,
+    "G": 18.26,
+    "delta_chi2_against_star": 227.6
+   },
+   {
+    "name": "Gaia DR3 2213244549401385600",
+    "distance_arcsec": 46.3,
+    "G": 20.48,
+    "delta_chi2_against_star": 207.3
+   },
+   {
+    "name": "Gaia DR3 2213244545107333504",
+    "distance_arcsec": 47.1,
+    "G": 19.27,
+    "delta_chi2_against_star": 226.0
+   },
+   {
+    "name": "Gaia DR3 2213244721201301376",
+    "distance_arcsec": 47.4,
+    "G": 20.7,
+    "delta_chi2_against_star": 221.7
+   },
+   {
+    "name": "Gaia DR3 2213244716906353152",
+    "distance_arcsec": 50.7,
+    "G": 19.96,
+    "delta_chi2_against_star": 210.9
+   },
+   {
+    "name": "Gaia DR3 2213244716906038272",
+    "distance_arcsec": 51.0,
+    "G": 18.66,
+    "delta_chi2_against_star": 225.8
+   },
+   {
+    "name": "Gaia DR3 2213244716906352896",
+    "distance_arcsec": 51.8,
+    "G": 19.9,
+    "delta_chi2_against_star": 218.7
+   },
+   {
+    "name": "Gaia DR3 2213244824280907008",
+    "distance_arcsec": 52.2,
+    "G": 20.61,
+    "delta_chi2_against_star": 206.3
+   },
+   {
+    "name": "Gaia DR3 2213244579467081216",
+    "distance_arcsec": 54.3,
+    "G": 18.37,
+    "delta_chi2_against_star": 215.1
+   },
+   {
+    "name": "Gaia DR3 2213244583760138240",
+    "distance_arcsec": 55.2,
+    "G": 20.42,
+    "delta_chi2_against_star": 220.3
+   },
+   {
+    "name": "Gaia DR3 2213244819985259008",
+    "distance_arcsec": 57.1,
+    "G": 18.99,
+    "delta_chi2_against_star": 210.4
+   },
+   {
+    "name": "Gaia DR3 2213244579467082368",
+    "distance_arcsec": 58.7,
+    "G": 18.85,
+    "delta_chi2_against_star": 223.5
+   },
+   {
+    "name": "Gaia DR3 2213244755557982080",
+    "distance_arcsec": 59.4,
+    "G": 20.43,
+    "delta_chi2_against_star": 236.7
+   },
+   {
+    "name": "Gaia DR3 2213244819985259136",
+    "distance_arcsec": 59.7,
+    "G": 19.3,
+    "delta_chi2_against_star": 203.3
+   },
+   {
+    "name": "Gaia DR3 2213244442028433152",
+    "distance_arcsec": 59.8,
+    "G": 18.96,
+    "delta_chi2_against_star": 227.5
+   },
+   {
+    "name": "Gaia DR3 2213244819989241216",
+    "distance_arcsec": 60.0,
+    "G": 19.89,
+    "delta_chi2_against_star": 223.2
+   },
+   {
+    "name": "Gaia DR3 2213244446323392128",
+    "distance_arcsec": 61.2,
+    "G": 20.83,
+    "delta_chi2_against_star": 228.1
+   },
+   {
+    "name": "Gaia DR3 2213244476388174848",
+    "distance_arcsec": 61.6,
+    "G": 19.3,
+    "delta_chi2_against_star": 202.6
+   }
+  ]
+ },
+ "c": {
+  "sectors": [
+   {
+    "sector": 18,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 5.8,
+    "best_neighbour": [
+     12.8,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 24,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 2.2,
+    "best_neighbour": [
+     -7.6,
+     "Gaia DR3 2213244579467081216"
+    ]
+   },
+   {
+    "sector": 57,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 5.3,
+    "best_neighbour": [
+     4.5,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 58,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 6.2,
+    "best_neighbour": [
+     11.7,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 78,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 4.4,
+    "best_neighbour": [
+     10.5,
+     "Gaia DR3 2213244755557993088"
+    ]
+   },
+   {
+    "sector": 84,
+    "dips": 1,
+    "missing_light_on_the_star_sigma": 2.3,
+    "best_neighbour": [
+     -6.5,
+     "Gaia DR3 2213244755561030528"
+    ]
+   }
+  ],
+  "on_the_star_sigma": 11.4,
+  "missing_light_east_north_arcsec": [
+   2.3,
+   -2.6
+  ],
+  "errors_arcsec": [
+   2.0,
+   2.0
+  ],
+  "neighbours": [
+   {
+    "name": "Gaia DR3 2213244755557993088",
+    "distance_arcsec": 12.9,
+    "G": 19.58,
+    "delta_chi2_against_star": 43.4
+   },
+   {
+    "name": "Gaia DR3 2213244751265774848",
+    "distance_arcsec": 17.1,
+    "G": 19.36,
+    "delta_chi2_against_star": 73.3
+   },
+   {
+    "name": "Gaia DR3 2213244652478772480",
+    "distance_arcsec": 21.1,
+    "G": 20.22,
+    "delta_chi2_against_star": 79.5
+   },
+   {
+    "name": "Gaia DR3 2213244652483404160",
+    "distance_arcsec": 21.8,
+    "G": 12.85,
+    "delta_chi2_against_star": 82.0
+   },
+   {
+    "name": "Gaia DR3 2213244545107339520",
+    "distance_arcsec": 21.9,
+    "G": 19.08,
+    "delta_chi2_against_star": 70.9
+   },
+   {
+    "name": "Gaia DR3 2213244751265775616",
+    "distance_arcsec": 22.6,
+    "G": 18.89,
+    "delta_chi2_against_star": 85.5
+   },
+   {
+    "name": "Gaia DR3 2213244755559811584",
+    "distance_arcsec": 25.0,
+    "G": 20.48,
+    "delta_chi2_against_star": 97.8
+   },
+   {
+    "name": "Gaia DR3 2213244652483405056",
+    "distance_arcsec": 26.5,
+    "G": 17.55,
+    "delta_chi2_against_star": 91.7
+   },
+   {
+    "name": "Gaia DR3 2213244652483402880",
+    "distance_arcsec": 26.9,
+    "G": 19.69,
+    "delta_chi2_against_star": 96.8
+   },
+   {
+    "name": "Gaia DR3 2213244648186868736",
+    "distance_arcsec": 27.2,
+    "G": 19.72,
+    "delta_chi2_against_star": 87.2
+   },
+   {
+    "name": "Gaia DR3 2213244549404192640",
+    "distance_arcsec": 30.4,
+    "G": 17.99,
+    "delta_chi2_against_star": 104.6
+   },
+   {
+    "name": "Gaia DR3 2213244545107336064",
+    "distance_arcsec": 30.7,
+    "G": 19.03,
+    "delta_chi2_against_star": 105.8
+   },
+   {
+    "name": "Gaia DR3 2213244716906350592",
+    "distance_arcsec": 31.7,
+    "G": 20.23,
+    "delta_chi2_against_star": 105.4
+   },
+   {
+    "name": "Gaia DR3 2213244751266234880",
+    "distance_arcsec": 32.5,
+    "G": 20.76,
+    "delta_chi2_against_star": 116.0
+   },
+   {
+    "name": "Gaia DR3 2213244721200068352",
+    "distance_arcsec": 34.3,
+    "G": 20.5,
+    "delta_chi2_against_star": 108.1
+   },
+   {
+    "name": "Gaia DR3 2213244648186550400",
+    "distance_arcsec": 34.4,
+    "G": 18.19,
+    "delta_chi2_against_star": 106.4
+   },
+   {
+    "name": "Gaia DR3 2213244549404194432",
+    "distance_arcsec": 34.8,
+    "G": 16.54,
+    "delta_chi2_against_star": 113.4
+   },
+   {
+    "name": "Gaia DR3 2213244648187052672",
+    "distance_arcsec": 35.3,
+    "G": 20.3,
+    "delta_chi2_against_star": 104.1
+   },
+   {
+    "name": "Gaia DR3 2213244755561030528",
+    "distance_arcsec": 36.8,
+    "G": 20.34,
+    "delta_chi2_against_star": 109.1
+   },
+   {
+    "name": "Gaia DR3 2213244446322164992",
+    "distance_arcsec": 41.0,
+    "G": 20.32,
+    "delta_chi2_against_star": 123.2
+   },
+   {
+    "name": "Gaia DR3 2213244549405722624",
+    "distance_arcsec": 42.3,
+    "G": 18.1,
+    "delta_chi2_against_star": 116.1
+   },
+   {
+    "name": "Gaia DR3 2213244721201299840",
+    "distance_arcsec": 43.1,
+    "G": 20.75,
+    "delta_chi2_against_star": 113.2
+   },
+   {
+    "name": "Gaia DR3 2213244545107331200",
+    "distance_arcsec": 45.2,
+    "G": 18.26,
+    "delta_chi2_against_star": 127.0
+   },
+   {
+    "name": "Gaia DR3 2213244549401385600",
+    "distance_arcsec": 46.3,
+    "G": 20.48,
+    "delta_chi2_against_star": 119.4
+   },
+   {
+    "name": "Gaia DR3 2213244545107333504",
+    "distance_arcsec": 47.1,
+    "G": 19.27,
+    "delta_chi2_against_star": 121.5
+   },
+   {
+    "name": "Gaia DR3 2213244721201301376",
+    "distance_arcsec": 47.4,
+    "G": 20.7,
+    "delta_chi2_against_star": 118.5
+   },
+   {
+    "name": "Gaia DR3 2213244716906353152",
+    "distance_arcsec": 50.7,
+    "G": 19.96,
+    "delta_chi2_against_star": 111.7
+   },
+   {
+    "name": "Gaia DR3 2213244716906038272",
+    "distance_arcsec": 51.0,
+    "G": 18.66,
+    "delta_chi2_against_star": 115.8
+   },
+   {
+    "name": "Gaia DR3 2213244716906352896",
+    "distance_arcsec": 51.8,
+    "G": 19.9,
+    "delta_chi2_against_star": 115.1
+   },
+   {
+    "name": "Gaia DR3 2213244824280907008",
+    "distance_arcsec": 52.2,
+    "G": 20.61,
+    "delta_chi2_against_star": 109.9
+   },
+   {
+    "name": "Gaia DR3 2213244579467081216",
+    "distance_arcsec": 54.3,
+    "G": 18.37,
+    "delta_chi2_against_star": 106.2
+   },
+   {
+    "name": "Gaia DR3 2213244583760138240",
+    "distance_arcsec": 55.2,
+    "G": 20.42,
+    "delta_chi2_against_star": 106.3
+   },
+   {
+    "name": "Gaia DR3 2213244819985259008",
+    "distance_arcsec": 57.1,
+    "G": 18.99,
+    "delta_chi2_against_star": 109.5
+   },
+   {
+    "name": "Gaia DR3 2213244579467082368",
+    "distance_arcsec": 58.7,
+    "G": 18.85,
+    "delta_chi2_against_star": 102.7
+   },
+   {
+    "name": "Gaia DR3 2213244755557982080",
+    "distance_arcsec": 59.4,
+    "G": 20.43,
+    "delta_chi2_against_star": 118.5
+   },
+   {
+    "name": "Gaia DR3 2213244819985259136",
+    "distance_arcsec": 59.7,
+    "G": 19.3,
+    "delta_chi2_against_star": 108.5
+   },
+   {
+    "name": "Gaia DR3 2213244442028433152",
+    "distance_arcsec": 59.8,
+    "G": 18.96,
+    "delta_chi2_against_star": 124.3
+   },
+   {
+    "name": "Gaia DR3 2213244819989241216",
+    "distance_arcsec": 60.0,
+    "G": 19.89,
+    "delta_chi2_against_star": 119.2
+   },
+   {
+    "name": "Gaia DR3 2213244446323392128",
+    "distance_arcsec": 61.2,
+    "G": 20.83,
+    "delta_chi2_against_star": 122.4
+   },
+   {
+    "name": "Gaia DR3 2213244476388174848",
+    "distance_arcsec": 61.6,
+    "G": 19.3,
+    "delta_chi2_against_star": 121.7
+   }
+  ]
+ }
+}
