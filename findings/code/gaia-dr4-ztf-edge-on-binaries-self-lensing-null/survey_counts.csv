@@ -1,0 +1,10 @@
+quantity,binaries,in_gaia_black_hole_table
+searched,8441,38
+with ZTF data,4152,24
+with Gaia epoch photometry,8441,38
+with TESS data,66,2
+observed at a predicted flash time,4719,31
+observed at two or more predicted flash times,1665,18
+"of those, lined up well enough to flash",473,5
+passed the detection rules,2,0
+confirmed after inspection,0,0

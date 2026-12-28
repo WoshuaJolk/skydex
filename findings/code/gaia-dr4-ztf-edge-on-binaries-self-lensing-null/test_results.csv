@@ -1,0 +1,4 @@
+test,passed,tried,wanted
+known self-lensing binaries found,6,7,as many as possible
+simulated flashes found,293,300,as many as possible
+false alarms in signal-free data,0,2000,zero

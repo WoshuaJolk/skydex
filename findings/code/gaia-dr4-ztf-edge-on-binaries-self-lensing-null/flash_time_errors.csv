@@ -1,0 +1,6 @@
+error_from_days,error_to_days,binaries
+0,2,64
+2,5,135
+5,10,212
+10,30,522
+30,100,732

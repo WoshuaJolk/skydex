@@ -1,0 +1,13 @@
+group,period_from_days,period_to_days,with_ztf,without_ztf
+all,0,50,6,4
+all,50,200,188,95
+all,200,600,545,60
+all,600,2621,740,27
+companion of 3 or more solar masses,0,50,0,0
+companion of 3 or more solar masses,50,200,10,3
+companion of 3 or more solar masses,200,600,17,6
+companion of 3 or more solar masses,600,2621,21,0
+Gaia black hole table,0,50,6,4
+Gaia black hole table,50,200,6,2
+Gaia black hole table,200,600,0,0
+Gaia black hole table,600,2621,0,0

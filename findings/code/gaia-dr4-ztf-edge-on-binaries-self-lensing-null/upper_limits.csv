@@ -1,0 +1,13 @@
+group,binaries,assumption,effective_number,limit_percent
+all,1665,bright flash at the predicted time,1626.2,0.227
+all,1665,60 mmag flash at a random time,276.9,1.323
+all,1665,100 mmag flash at a random time,462.7,0.794
+all,1665,180 mmag flash at a random time,843.3,0.436
+companion of 3 or more solar masses,57,bright flash at the predicted time,55.7,6.416
+companion of 3 or more solar masses,57,60 mmag flash at a random time,9.7,31.633
+companion of 3 or more solar masses,57,100 mmag flash at a random time,16.9,19.619
+companion of 3 or more solar masses,57,180 mmag flash at a random time,27.2,12.669
+Gaia black hole table,18,bright flash at the predicted time,17.6,18.973
+Gaia black hole table,18,60 mmag flash at a random time,5.3,50.147
+Gaia black hole table,18,100 mmag flash at a random time,8.0,37.124
+Gaia black hole table,18,180 mmag flash at a random time,8.3,35.785
