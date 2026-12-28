@@ -226,12 +226,13 @@ known_check:
   date: '2026-12-28'
   sources:
   - Skydex main and pull requests, by position
+  - SIMBAD
   - GCN circulars up to 46606
   - AAVSO VSX (mirror copy, not up to date)
   - arXiv
   - OpenAlex
   - Zenodo
-  result: Nothing found at this position. The nearest gamma-ray burst of that night, GRB 250818B, lies about 11 degrees away and came 26 minutes later, so it is unrelated. SIMBAD and the Transient Name Server could not be queried.
+  result: Nothing found at this position. The nearest gamma-ray burst of that night, GRB 250818B, lies about 11 degrees away and came 26 minutes later, so it is unrelated. SIMBAD lists no object within 30 arcsec. The Transient Name Server could not be queried.
 reported_to: not yet
 ---
 
