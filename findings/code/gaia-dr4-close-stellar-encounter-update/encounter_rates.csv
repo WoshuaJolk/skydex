@@ -1,0 +1,6 @@
+quantity,span_myr,stars_inside_1pc,rate_per_myr,error
+observed within 1 Myr,2.0,8,4.0,
+observed within 2 Myr,4.0,17,4.25,
+observed within 5 Myr,10.0,23,2.3,
+observed within 15 Myr,30.0,38,1.267,
+corrected for missed stars,,,11.8,3.4
