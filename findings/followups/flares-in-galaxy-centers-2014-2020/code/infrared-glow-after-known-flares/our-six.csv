@@ -1,0 +1,7 @@
+galaxy,day_of_peak,our_word,redshift,redshift_from,w2,visits_before,visits_after,rise_percent,rise_in_errors,extra_light_1e42,error_1e42,highest_visit_1e42,highest_visit_day
+J0810+4908,2018-08-10,very probably a supernova,0.1359,Gaia's rough estimate,14.5,10,5,295,130.5,23.99,0.18,39.77,433
+J0347-1828,2018-10-11,can't tell,0.1248,Gaia's rough estimate,14.3,11,4,49,10.9,3.97,0.37,7.56,99
+J0122+1757,2019-07-08,probably a torn star,0.0573,LAMOST spectrum,13.4,14,2,61,17.9,2.17,0.12,2.53,377
+J1621+2711,2018-01-18,can't tell,0.0965,DESI spectrum,15.1,10,4,63,14.0,1.42,0.10,1.63,393
+J1344-1658,2017-08-14,probably a torn star,0.0571,Gaia's rough estimate,13.3,10,4,34,14.8,1.41,0.10,2.29,685
+J1420+4834,2015-07-29,very probably a torn star,0.1474,DESI spectrum,15.0,5,4,17,3.2,1.12,0.35,2.18,682

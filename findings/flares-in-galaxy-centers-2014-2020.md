@@ -93,7 +93,7 @@ reported_to: "not yet"
 
 We went through the light of 3.3 million galaxies, measured by ESA's satellite Gaia from 2014 to 2020, and looked for flares in the exact center. **We found 53 that didn't turn red the way most supernovae do. 22 of them look like a star torn apart by the galaxy's giant black hole, and 11 of these are in no list we asked. What made the 11 flare stays open: our test for black holes that only stir now and then failed. So we claim no torn star and give no rate.**
 
-When a star comes too close to such a black hole, it is torn apart, and the center shines blue for months. A restless black hole can look the same. Five of the 22 are published torn stars, and six were known to others. The published ones alone already fit the published rate, so none of the 11 is needed. We know of no spectrum from the months of their flares. No astronomer has checked this.
+When a star comes too close to such a black hole, it is torn apart, and the center shines blue for months. A restless black hole can look the same. Five of the 22 are published torn stars, and six were known to others. The published ones alone already fit the published rate, so none of the 11 is needed. We know of no spectrum from the first months of their flares. No astronomer has checked this.
 
 ## Results
 
@@ -102,7 +102,7 @@ When a star comes too close to such a black hole, it is torn apart, and the cent
 | One clear flare | 2,645 |
 | It fades slowly, over 50 or 100 days | 580 |
 | The galaxy isn't listed as an active center and doesn't have the infrared color of one | 547 |
-| Its infrared light was calm outside the flare | 343 |
+| Its infrared light was calm before the flare, or more than 1,500 days after it | 343 |
 | The flare doesn't turn red, as supernovae do | 323 |
 | It stands surely in the center | 45 |
 | With 8 faster or slower ones that stay blue, also in the center | **53** |
@@ -134,10 +134,10 @@ Each of the 53 got one of four words that we had fixed before the search:
 
 "Flare" is the magnitude of the added light, "peak" the center at its brightest. Redshift stands for distance, a tilde marks Gaia's rough estimate. "Very probably" needs a public spectrum of a quiet galaxy. "Probably" means that there is no clear one.
 
-- **J1420+4834 and J2309+1200** flared 3 ± 4 and 1 ± 4 thousandths of an arcsecond from the middle, and both galaxies have quiet spectra. The blind look at the color couldn't decide for either.
+- **J1420+4834 and J2309+1200** flared 3 ± 4 and 1 ± 4 thousandths of an arcsecond from the middle, and both galaxies have quiet spectra. The blind look at the color couldn't decide for either. The spectrum of J2309+1200 is of 2 December 2016, 200 days after the peak. The flare may still have been in it, so "quiet" isn't as sure there as for the others.
 - **The galaxy of J2309+1200 stands in a list of candidates for variable sources** ([Xu and others 2022](https://doi.org/10.3847/1538-4365/ac3f2c)), because its light scattered from 2018 on. That list says nothing about the flare of 2016, so the flare still counts as unlisted. Such scatter often comes from the changing sharpness of the pictures, but it could mean a restless center.
 - **Warning: Gaia's own catalog calls J0024-4357 an active center.** That makes a torn star less likely there. A program chose the word from the same light curve that we used, so the flare itself may have earned it. But none of the five published torn stars among the 22 got it. J0024-4357 stays among the 11, because our rule, fixed before the search, used two other lists of active centers.
-- **J0122+1757** flared for the Zwicky survey in California, too: blue for at least two months, visible for more than half a year. But the center was already about 5 percent brighter in green light the year before.
+- **J0122+1757** flared for the Zwicky survey in California, too: blue for at least two months, visible for more than half a year. Ordinary supernovae turn red within weeks, a few rare kinds don't. Also against a torn star: the center was already about 5 percent brighter in green light the year before.
 
 **The other 11 of the 22, known before**
 
@@ -156,6 +156,8 @@ Each of the 53 got one of four words that we had fixed before the search:
 | J1610+3301 | 242.50590, +33.02239 | July 2017 | 19.82 | 3.2 | 0.130 | probably | SRGE J161001.2+330121, a published torn star, found by X-rays ([Sazonov and others 2021](https://arxiv.org/abs/2108.02449)); its visible flare: David Jiménez Alba |
 
 ![Dates and magnitudes of the 53 flares. The five published torn stars among the 22 are mostly brighter than magnitude 18, the 11 unlisted flares lie between 18.3 and 20.5.](findings/assets/flares-in-galaxy-centers-2014-2020/when.webp)
+
+**Five centers glowed in the infrared after their flare:** J0122+1757, J0347-1828, J0810+4908, J1344-1658 and J1621+2711. Such a glow alone says little, as [a count of known flares](https://skydex.org/flares-in-galaxy-centers-2014-2020#followup-infrared-glow-after-known-flares) shows. It came after 22 of 39 torn stars, 15 of 69 supernovae of heavy stars and 20 of 333 of type Ia. But these five glowed more brightly than any of 372 ordinary supernovae in calm centers, which speaks against ordinary supernovae there. [Jiang and others](https://arxiv.org/abs/2012.06806) had found before us that the supernovae they looked at stay at or below about this brightness. It doesn't show a torn star (only J1621+2711 is a published one, and it is one of the 39): flares in active centers glow like that, too, and so can a supernova in thick gas. We had picked the five because they glowed, and saw only afterwards that brightness parts the groups. J1420+4834 got a little brighter, too, but that says nothing either way. That count didn't look at our other unexplained flares.
 
 **Why there is no rate.** Two counts with rules of their own, fixed before the search:
 
@@ -247,7 +249,7 @@ The last two tests came late. After the first, restless black holes stay possibl
 - **J1344-1658** may have woken up slowly. Its infrared light began to rise 5 to 11 months after the flare, peaked more than four years later and carried at least 17 times more energy. Dust warmed by the flare fits only if most of the flare's light was invisible to Gaia.
 - **J2309+1200 and J1320-1640 are faint,** about -16.6 and -16.4 in absolute magnitude, fainter than nearly all known torn stars. For J1320-1640 the second program put the peak 59 days from ours, and 60 was the limit.
 - **Others disagree with us on three.** One list has AT 2018ifr as a supernova, a program of others calls J1332-2339 one, with 54 to 56 percent, and Gaia's program calls J0024-4357 an active center.
-- **We doubt one of our words.** J0810+4908 is "very probably a supernova" by our rule. But it stayed blue for 300 days in the Zwicky survey, and its infrared light grew sixfold afterwards. [Necker and others 2025](https://arxiv.org/abs/2407.01039) list it among infrared flares that they mostly put down to black holes. A rare supernova in thick gas could do this, too.
+- **We doubt one of our words.** J0810+4908 is "very probably a supernova" by our rule. But it stayed blue for 300 days in the Zwicky survey, and its infrared light grew sixfold afterwards, to a brighter glow than after any of 372 ordinary supernovae in calm centers. [Necker and others 2025](https://arxiv.org/abs/2407.01039) list it among infrared flares that they mostly put down to black holes. A rare supernova in thick gas could do this, too.
 - **Mostly one satellite.** Of the 11 only J0122+1757 is clearly seen by a second telescope, as far as we know.
 
 ## What would settle it
