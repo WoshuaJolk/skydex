@@ -1,0 +1,2 @@
+{"half_window":10,"side_nights":[18,60],"comparison_series":"ZTF g","fit_span":70,"half_length_grid":[11,18.1,0.5],"edge_grid":[1,2,4,6,8],"middle_range":10,
+ "eclipses":[58996.0,60941.0],"cycle_numbers":[0,2],"next_cycles":[3],"night_error":{"ZTF g":0.012,"ASAS-SN g":0.016,"ASAS-SN V":0.013},"tries":500,"pair":{"bp_rp":0.53,"share_G":0.016,"g_minus_rp":[[0.83,0.519],[1.05,0.625],[1.23,0.717]]}}
