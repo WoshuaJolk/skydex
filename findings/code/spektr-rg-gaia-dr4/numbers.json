@@ -1,0 +1,39 @@
+{
+ "distance_million_km": 1.1690008552348434,
+ "detection_minus_orbit_arcsec": [
+  -4.128580859298505,
+  0.4513836041362047
+ ],
+ "offset_arcsec": 4.153182763838954,
+ "offset_km": 23.53806396355459,
+ "predicted_speed_along_mas_s": -31.92065045167771,
+ "predicted_speed_across_mas_s": -0.8157291923716468,
+ "phase_angle_deg": 95.1252781891089,
+ "start_mas": 1474.56,
+ "still_model_chi2": 135.98006924289717,
+ "samples": 84,
+ "delta_chi2": -51.01174649347283,
+ "place_in_AF8_mas": 208.0,
+ "place_range": [
+  196.0,
+  216.0
+ ],
+ "speed_mas_s": -32.3928388746803,
+ "speed_error": 0.39950126219471377,
+ "light_ratio": 0.22335188987179044,
+ "light_ratio_error": 0.030140820944234894,
+ "still_source_would_stay_at_mas": 1474.56,
+ "passes_covering": 82,
+ "passes_with_detection": 1,
+ "mean_share_of_stars_seen": 0.8769439024390243,
+ "mean_share_of_faint_stars_seen": 0.804390243902439,
+ "next_nearest_detection_arcsec": 1.4303,
+ "control_crossings": 179,
+ "controls_as_strong_and_like_light": 2,
+ "controls_with_good_star_fit": 122,
+ "of_these_as_strong": 0,
+ "chance_place_one_pass": 0.006963720477233991,
+ "chance_place_six_passes": 0.04106164053417194,
+ "share_with_accidental_mover": 0.0111731843575419,
+ "chance_both": 0.00045878927971141834
+}

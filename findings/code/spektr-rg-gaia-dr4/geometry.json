@@ -1,0 +1,41 @@
+{
+ "note": "Barycentric ICRF positions in km and velocities in km/day. Spektr-RG: our smooth orbit (gravity and constant sunlight pressure) fitted to 61 of the 64 ground positions of 2019-08-06 to 2019-10-20 published by Project Pluto, at the moment the light left it. Gaia: DR4 geocentric positions plus the Earth from DE440s.",
+ "crossing_mjd_tdb": 58742.702037146315,
+ "spektr_rg_position": [
+  150144421.89659473,
+  -16034928.659276962,
+  -7052961.758098726
+ ],
+ "spektr_rg_velocity": [
+  266944.42388415337,
+  2354829.8000842333,
+  1009106.8139071576
+ ],
+ "gaia_position": [
+  150389131.1220684,
+  -15083380.209174458,
+  -6419529.882033594
+ ],
+ "gaia_velocity": [
+  259559.9464197579,
+  2363495.460729852,
+  1028277.8834466677
+ ],
+ "sun_position": [
+  -434021.407134138,
+  1041631.7114471205,
+  451368.72368426167
+ ],
+ "scan_angle_deg": -38.007,
+ "detection": {
+  "crossing": 118823292512027457,
+  "ra_deg": 255.5764313,
+  "dec_deg": -32.810051,
+  "G": 20.05
+ },
+ "star": {
+  "crossing": 118823292496298812,
+  "gaia_dr4": 6026563935010959232,
+  "G": 19.06
+ }
+}
