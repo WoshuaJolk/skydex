@@ -1,0 +1,7 @@
+sample,binary_filter,filter_chosen,planets_before,planets_after,depth_before,depth_after,depth_change,bootstrap_error,p_random_removal
+Kepler,astrometric flags only,after DR4 was opened,2369,2073,0.27177,0.28198,0.01021,0.0136,0.232
+Kepler,fixed in advance,before DR4 was opened,2369,1480,0.27177,0.29643,0.02466,0.02592,0.192
+Kepler,recalibrated on DR4,after DR4 was opened,2369,1784,0.27177,0.31922,0.04745,0.02061,0.012
+Combined,astrometric flags only,after DR4 was opened,4162,3674,0.30181,0.30260,0.00079,0.0089,0.502
+Combined,fixed in advance,before DR4 was opened,4162,2249,0.30181,0.30839,0.00658,0.02181,0.434
+Combined,recalibrated on DR4,after DR4 was opened,4162,3198,0.30181,0.32339,0.02158,0.01338,0.06

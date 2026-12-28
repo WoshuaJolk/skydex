@@ -1,0 +1,9 @@
+filter,estimator,parameter,slope,error
+recalibrated on DR4,two-component mixture,period,-0.097,0.0123
+recalibrated on DR4,two-component mixture,stellar mass,0.1549,0.0296
+recalibrated on DR4,two-component mixture,metallicity,0.0004,0.0182
+recalibrated on DR4,two-component mixture,kinematic age,0.0128,0.007
+recalibrated on DR4,density-ratio minimum,period,-0.1099,0.0188
+recalibrated on DR4,density-ratio minimum,stellar mass,0.1802,0.048
+fixed in advance,two-component mixture,period,-0.0782,0.0147
+fixed in advance,two-component mixture,stellar mass,0.1532,0.0348

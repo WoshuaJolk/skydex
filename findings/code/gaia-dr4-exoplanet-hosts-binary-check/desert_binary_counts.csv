@@ -1,0 +1,13 @@
+planets,binary_filter,region,n_planets,n_flagged
+unconfirmed candidates,recalibrated on DR4,desert,348,186
+unconfirmed candidates,RUWE above 1.2,desert,348,72
+unconfirmed candidates,DR4 orbit or acceleration solution,desert,348,92
+unconfirmed candidates,bright companion inside 4 arcsec,desert,348,106
+unconfirmed candidates,recalibrated on DR4,comparison,467,134
+unconfirmed candidates,RUWE above 1.2,comparison,467,24
+unconfirmed candidates,DR4 orbit or acceleration solution,comparison,467,60
+unconfirmed candidates,bright companion inside 4 arcsec,comparison,467,61
+confirmed planets,recalibrated on DR4,desert,129,31
+confirmed planets,recalibrated on DR4,comparison,338,82
+candidates and confirmed,fixed in advance,desert,477,306
+candidates and confirmed,fixed in advance,comparison,805,434
