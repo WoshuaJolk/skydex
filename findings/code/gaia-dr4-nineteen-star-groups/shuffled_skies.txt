@@ -1,0 +1,40 @@
+S4-01  real sky: found as crowd 1 of the scan (10.9 sigma), fit score 197, spread 0.030
+      eight shuffled skies: best tight crowds 41 33 32 30; best broad crowds 71 47 46 43
+S4-02  real sky: found as crowd 1 of the scan (12.4 sigma), fit score 237, spread 0.030
+      eight shuffled skies: best tight crowds 39 26 26 25; best broad crowds 31 29 20 15
+S4-03  real sky: found as crowd 4 of the scan (9.3 sigma), fit score 194, spread 0.004
+      eight shuffled skies: best tight crowds 29 27 27 26; best broad crowds 33 24 22
+S4-04  real sky: found as crowd 3 of the scan (9.3 sigma), fit score 219, spread 0.030
+      eight shuffled skies: best tight crowds 35 32 31 28; best broad crowds 42 30 24 22
+S4-05  real sky: found as crowd 2 of the scan (8.9 sigma), fit score 173, spread 0.030
+      eight shuffled skies: best tight crowds 39 36 35 35; best broad crowds 33 19 19
+S4-06  real sky: found as crowd 5 of the scan (7.8 sigma), fit score 158, spread 0.004
+      eight shuffled skies: best tight crowds 42 37 34 32; best broad crowds 36 33 29
+S4-07  real sky: found as crowd 1 of the scan (8.9 sigma), fit score 163, spread 0.075
+      eight shuffled skies: best tight crowds 36 35 34 32; best broad crowds 45
+S4-08  real sky: found as crowd 1 of the scan (10.9 sigma), fit score 182, spread 0.050
+      eight shuffled skies: best tight crowds 36 32 29 27; best broad crowds none
+S4-10  real sky: found as crowd 9 of the scan (8.3 sigma), fit score 200, spread 0.125
+      eight shuffled skies: best tight crowds 48 42 41 35; best broad crowds 86 80 23
+S4-11  real sky: found as crowd 1 of the scan (9.7 sigma), fit score 154, spread 0.030
+      eight shuffled skies: best tight crowds 35 33 31 30; best broad crowds 15
+S4-12  real sky: found as crowd 1 of the scan (9.7 sigma), fit score 161, spread 0.030
+      eight shuffled skies: best tight crowds 31 29 28 28; best broad crowds 29 21 19
+S4-13  real sky: found as crowd 7 of the scan (7.5 sigma), fit score 147, spread 0.030
+      eight shuffled skies: best tight crowds 72 42 42 41; best broad crowds none
+S4-14  real sky: found as crowd 1 of the scan (8.9 sigma), fit score 176, spread 0.075
+      eight shuffled skies: best tight crowds 42 38 34 33; best broad crowds 53 52 36 34
+S4-15  real sky: found as crowd 1 of the scan (10.0 sigma), fit score 168, spread 0.030
+      eight shuffled skies: best tight crowds 35 34 33 33; best broad crowds 37 28 18 13
+S4-16  real sky: found as crowd 1 of the scan (8.3 sigma), fit score 147, spread 0.004
+      eight shuffled skies: best tight crowds 35 29 28 27; best broad crowds 40 24 23 15
+S4-17  real sky: found as crowd 1 of the scan (9.8 sigma), fit score 177, spread 0.004
+      eight shuffled skies: best tight crowds 31 29 28 28; best broad crowds 21 18 18 17
+S4-18  real sky: found as crowd 3 of the scan (11.1 sigma), fit score 177, spread 0.030
+      eight shuffled skies: best tight crowds 56 43 43 42; best broad crowds 72 67 61 45
+S4-19  real sky: found as crowd 3 of the scan (9.3 sigma), fit score 181, spread 0.050
+      eight shuffled skies: best tight crowds 35 32 31 30; best broad crowds 33 27 24
+S4-20  real sky: found as crowd 1 of the scan (8.4 sigma), fit score 136, spread 0.030
+      eight shuffled skies: best tight crowds 35 30 30 26; best broad crowds 31 27 26 23
+
+All 152 shuffled skies (312 square degrees in all): 685 tight crowds, highest scores 72 56 48 43 43 42; 75 broad crowds, highest 86 80 72 71 67 61
