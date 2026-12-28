@@ -1,0 +1,208 @@
+{
+ "BAT 14-50 keV": {
+  "ratio": 0.229,
+  "err": 0.106,
+  "err_from_cycles": 0.131,
+  "cycles": 24,
+  "random_sets_as_low": 1,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119,
+  "lowest_window_at_day": -0.5,
+  "lowest_window_elsewhere": 0.532,
+  "leave_one_out": [
+   0.185,
+   0.289
+  ],
+  "by_quarter_and_neighbours": [
+   [
+    1.35,
+    0.19
+   ],
+   [
+    0.39,
+    0.21
+   ],
+   [
+    0.28,
+    0.21
+   ],
+   [
+    -0.14,
+    0.22
+   ],
+   [
+    0.36,
+    0.21
+   ],
+   [
+    0.8,
+    0.23
+   ]
+  ]
+ },
+ "BAT 14-195 keV": {
+  "ratio": 0.225,
+  "err": 0.117,
+  "err_from_cycles": 0.156,
+  "cycles": 24,
+  "random_sets_as_low": 4,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119
+ },
+ "BAT 14-24 keV": {
+  "ratio": 0.414,
+  "err": 0.151,
+  "err_from_cycles": 0.166,
+  "cycles": 24,
+  "random_sets_as_low": 738,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119
+ },
+ "BAT 24-50 keV": {
+  "ratio": 0.02,
+  "err": 0.15,
+  "err_from_cycles": 0.146,
+  "cycles": 24,
+  "random_sets_as_low": 0,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119
+ },
+ "MAXI 4-10 keV, box": {
+  "ratio": 0.101,
+  "err": 0.13,
+  "err_from_cycles": 0.135,
+  "cycles": 33,
+  "random_sets_as_low": 0,
+  "random_sets": 200000,
+  "first_mjd": 55130,
+  "last_mjd": 61328,
+  "lowest_window_at_day": -0.5,
+  "lowest_window_elsewhere": 0.769,
+  "leave_one_out": [
+   0.041,
+   0.152
+  ],
+  "by_quarter_and_neighbours": [
+   [
+    0.87,
+    0.24
+   ],
+   [
+    0.17,
+    0.25
+   ],
+   [
+    0.21,
+    0.28
+   ],
+   [
+    -0.15,
+    0.27
+   ],
+   [
+    0.13,
+    0.25
+   ],
+   [
+    1.22,
+    0.22
+   ]
+  ]
+ },
+ "MAXI 4-10 keV, image fit": {
+  "ratio": 0.372,
+  "err": 0.138,
+  "err_from_cycles": 0.152,
+  "cycles": 33,
+  "random_sets_as_low": 11,
+  "random_sets": 200000,
+  "first_mjd": 55133,
+  "last_mjd": 61327,
+  "lowest_window_at_day": 1.5,
+  "lowest_window_elsewhere": 0.733,
+  "leave_one_out": [
+   0.313,
+   0.43
+  ],
+  "by_quarter_and_neighbours": [
+   [
+    0.93,
+    0.27
+   ],
+   [
+    0.69,
+    0.26
+   ],
+   [
+    0.52,
+    0.28
+   ],
+   [
+    -0.02,
+    0.29
+   ],
+   [
+    0.22,
+    0.27
+   ],
+   [
+    1.27,
+    0.27
+   ]
+  ]
+ },
+ "MAXI 2-4 keV, box": {
+  "ratio": -0.159,
+  "err": 0.114,
+  "err_from_cycles": 0.11,
+  "cycles": 33,
+  "random_sets_as_low": 0,
+  "random_sets": 200000,
+  "first_mjd": 55130,
+  "last_mjd": 61328
+ },
+ "MAXI 4-10 keV, box, after 58120": {
+  "ratio": 0.177,
+  "err": 0.179,
+  "err_from_cycles": 0.222,
+  "cycles": 17,
+  "random_sets_as_low": 101,
+  "random_sets": 200000,
+  "first_mjd": 58121,
+  "last_mjd": 61328
+ },
+ "MAXI 4-10 keV, image fit, after 58120": {
+  "ratio": 0.499,
+  "err": 0.209,
+  "err_from_cycles": 0.243,
+  "cycles": 17,
+  "random_sets_as_low": 4576,
+  "random_sets": 200000,
+  "first_mjd": 58121,
+  "last_mjd": 61327
+ },
+ "BAT 14-195 keV, N24": {
+  "ratio": 0.635,
+  "err": 0.119,
+  "err_from_cycles": 0.167,
+  "cycles": 25,
+  "random_sets_as_low": 7338,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119
+ },
+ "BAT 14-50 keV, N24": {
+  "ratio": 0.643,
+  "err": 0.108,
+  "err_from_cycles": 0.14,
+  "cycles": 25,
+  "random_sets_as_low": 5924,
+  "random_sets": 200000,
+  "first_mjd": 53360,
+  "last_mjd": 58119
+ }
+}

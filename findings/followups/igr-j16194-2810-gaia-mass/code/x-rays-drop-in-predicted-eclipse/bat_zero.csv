@@ -1,0 +1,4 @@
+half_width_d,cycles,in_eclipse_1e5,err,err_from_cycles,out_1e5,of_own_flux,of_IGR_J16194_normal_flux,err_from_cycles_same_unit
+0.327,1119,-1.13,0.49,0.99,18.09,-0.063,-0.17,0.15
+0.262,1092,-1.11,0.55,1.14,18.09,-0.061,-0.17,0.17
+0.196,1055,-0.36,0.63,1.31,18.09,-0.020,-0.05,0.20
