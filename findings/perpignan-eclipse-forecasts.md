@@ -48,11 +48,11 @@ reported_to: "Open Inquiry, 20 December 2026, https://joshuawicoff.com/perpignan
 
 ## Plain-language summary
 
-A Hebrew manuscript in Paris preserves three consecutive forecasts that closely match a Catalan text known from a printed transcription. The two lists even appear to share a pair of errors. In both, the solar dates fall four weeks after the corresponding eclipses.
+Three consecutive eclipse forecasts in a Hebrew manuscript in Paris closely match the Catalan forecasts from Perpignan. Both lists appear to place each of the two solar eclipses four weeks late. [Sciència.cat](https://www.sciencia.cat/db/imatges.htm?obra=2909) credits Joshua Wicoff with proposing this specific parallel and [cites his research note](https://www.sciencia.cat/db/imatges.htm?bib=37697).
 
 ## Introduction
 
-Pierre Vidal printed the Catalan forecasts in 1888 (Revue des langues romanes 32, § XIII, pp. [358](https://archive.org/download/revuedeslanguesr32univuoft/page/358.jpg)–[359](https://archive.org/download/revuedeslanguesr32univuoft/page/359.jpg)). The leaves remain unlocated. A Hebrew source had already been proposed. [Sciència.cat](https://www.sciencia.cat/db/imatges.htm?obra=2909) credits Joshua Wicoff with proposing a specific parallel in [Paris, BnF Hébreu 1082, folio 32v](https://iiif.nli.org.il/IIIFv21/FL41608173/full/max/0/default.jpg), lines 15–20.
+Pierre Vidal printed the Catalan forecasts in 1888 (Revue des langues romanes 32, § XIII, pp. [358](https://archive.org/download/revuedeslanguesr32univuoft/page/358.jpg)–[359](https://archive.org/download/revuedeslanguesr32univuoft/page/359.jpg)). The leaves remain unlocated. Earlier scholarship had suggested a Hebrew source. The passage in [Paris, BnF Hébreu 1082, folio 32v](https://iiif.nli.org.il/IIIFv21/FL41608173/full/max/0/default.jpg), lines 15–20, makes a direct comparison possible.
 
 Both lists pair the first hour of daylight with 4½ digits in the first solar forecast. A digit is one twelfth of the Sun’s diameter. The next forecast pairs eight hours with a quarter of the Sun. The Hebrew day of the month for the lunar forecast is uncertain, so the test uses Vidal’s printed dates throughout.
 
@@ -69,3 +69,7 @@ Only three shifts match both solar dates. The plot shows all three as days added
 Both texts point to Wednesday night, which fits the February eclipse. The August lunar maximum fell on a Friday. Eclipse seasons recur, so the shared hours and amounts matter. A fourth forecast, dated 30 August 1402, fails the four-week test. [NASA lists](https://eclipse.gsfc.nasa.gov/LEcat5/LE1401-1500.html) a lunar eclipse on 13 August that year, well after 2 August. The two lists might draw on the same table or on an existing set of predictions. The direction of transmission remains open.
 
 [Research note and sources](https://joshuawicoff.com/perpignan-eclipses/) · [Methods and data](https://doi.org/10.5281/zenodo.25469750)
+
+## Corrections
+
+- 2026-12-27 — Clarified the distinction between the earlier Hebrew source hypothesis and the specific Paris parallel credited by Sciència.cat. The readings and calculations are unchanged.
