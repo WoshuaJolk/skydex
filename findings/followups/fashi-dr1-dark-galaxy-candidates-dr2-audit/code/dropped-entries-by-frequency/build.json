@@ -1,0 +1,40 @@
+{
+ "dr1": 41741,
+ "dr2": 156411,
+ "dropped": 1551,
+ "cand_missing": 60,
+ "cand_returned": 10,
+ "redshifts": 1090271,
+ "null": {
+  "all_drawn_labels": {
+   "sets": 2000,
+   "false_per_set": 0.002,
+   "most": 1,
+   "smallest_p": 2.226702299574328e-06
+  },
+  "all_matched_kept_entries": {
+   "sets": 500,
+   "false_per_set": 0.008,
+   "most": 1,
+   "smallest_p": 2.3292154199506227e-06
+  },
+  "strict_drawn_labels": {
+   "sets": 2000,
+   "false_per_set": 0.003,
+   "most": 1,
+   "smallest_p": 1.3337247823494671e-07
+  },
+  "strict_matched_kept_entries": {
+   "sets": 500,
+   "false_per_set": 0.018,
+   "most": 1,
+   "smallest_p": 6.540128128665565e-07
+  }
+ },
+ "chance_galaxy_at_moved_place": 0.014806333162237928,
+ "with_galaxy": {
+  "dropped_at_the_seven": 10,
+  "of": 84,
+  "share_of_similar_kept": 0.6148809523809524
+ }
+}
