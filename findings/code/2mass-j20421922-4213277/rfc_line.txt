@@ -1,0 +1,5 @@
+#   J2000 name Comm name  Right ascension Declination       D_alp   D_Del   Corr    #Obs   #Sca  #Ses       S-band flux           C-band Flux           X-band Flux           U-band flux           K-band Flux       Epoch
+#                                                                                                       Shr    Mid   Unres    Shr    Mid    Unres   Shr    Mid    Unres   Shr    Mid    Unres   Shr    Mid    Unres
+#                         hr mn seconds   deg mn seconds     mas    mas                                  Jy     Jy     Jy      Jy     Jy     Jy      Jy     Jy     Jy      Jy     Jy     Jy      Jy     Jy     Jy     Years
+#
+RFC J2042+4213  2040+420  20 42 19.216973 +42 13 27.68297    5.57   3.14    0.666      11      1     1  -9.99  -9.99  -9.99    0.020  0.014 -9.99    0.015 -9.99  -9.99   -9.99  -9.99  -9.99   -9.99  -9.99  -9.99   2018.397

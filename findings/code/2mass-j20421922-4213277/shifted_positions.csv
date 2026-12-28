@@ -1,0 +1,9 @@
+radius_arcsec,gaia_sources_within_radius,shifted_positions_tested
+0.02,0,95464
+0.05,2,95464
+0.1,7,95464
+0.2,21,95464
+0.5,122,95464
+1,512,95464
+2,1969,95464
+3,4419,95464
