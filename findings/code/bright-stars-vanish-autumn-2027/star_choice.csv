@@ -1,0 +1,42 @@
+hip,ubsc_flag,use,note,source,epoch,ra,dec,e_ra_mas,e_dec_mas,pm_ra,pm_dec,e_pm_ra,e_pm_dec
+8903,3,UBSC,,,,,,,,,,,
+14135,3,UBSC,,,,,,,,,,,
+17702,3,UBSC,,,,,,,,,,,
+21421,3,UBSC,,,,,,,,,,,
+23015,1,UBSC,,,,,,,,,,,
+24608,1,UBSC,,,,,,,,,,,
+25336,3,UBSC,,,,,,,,,,,
+25428,1,UBSC,,,,,,,,,,,
+26311,2,Gaia,5 mas from Hipparcos motion,Gaia DR4 refit (Wasserbaech),2018.974,84.05339588,-1.20192454,4.0,4.0,,,,
+26451,3,UBSC,,,,,,,,,,,
+30343,3,UBSC,,,,,,,,,,,
+31681,3,UBSC,,,,,,,,,,,
+36188,3,UBSC,,,,,,,,,,,
+36850,1,UBSC,,,,,,,,,,,
+37826,1,UBSC,,,,,,,,,,,
+50583,3,UBSC,,,,,,,,,,,
+57632,3,UBSC,,,,,,,,,,,
+59803,2,Hipparcos-2,,,,,,,,,,,
+61359,2,Gaia,2 mas from Hipparcos motion,Gaia DR3,2016.0,188.59681758233,-23.39701223384,3.0,3.0,1.116,-56.704,0.4,0.4
+61941,2,double,"double star, motion not straight",,,,,,,,,,
+72622,2,Gaia,4 mas from Hipparcos motion,Gaia DR3,2016.0,222.71914825914,-16.04208101148,6.0,6.0,,,,
+74785,2,Gaia,6 mas from Hipparcos motion,Gaia DR3,2016.0,229.25128229269,-9.38300332857,6.0,6.0,,,,
+78265,2,Gaia,34 mas from Hipparcos motion,Gaia DR3,2016.0,239.7129047279,-26.11422686647,3.0,3.0,-12.399,-26.21,0.523,0.572
+78401,2,Hipparcos-2,,,,,,,,,,,
+78820,2,Hipparcos-2,,,,,,,,,,,
+80112,2,Gaia,69 mas from Hipparcos motion,Gaia DR3,2016.0,245.29708594324,-25.59288089269,6.0,6.0,,,,
+80763,2,Gaia,26 mas from Hipparcos motion,Gaia DR4 refit (Wasserbaech),2019.062,247.35184466,-26.43211871,4.0,4.0,,,,
+81266,2,Gaia,6 mas from Hipparcos motion,Gaia DR3,2016.0,248.97058883393,-28.21611804303,6.0,6.0,,,,
+81377,2,Gaia,65 mas from Hipparcos motion,Gaia DR3,2016.0,249.28979755823,-10.56697607712,3.0,3.0,10.465,24.742,0.653,0.605
+84012,2,double,"double star, motion not straight",,,,,,,,,,
+85696,2,Hipparcos-2,,,,,,,,,,,
+85927,2,Hipparcos-2,,,,,,,,,,,
+86670,2,Gaia,27 mas from Hipparcos motion,Gaia DR3,2016.0,265.62193838278,-39.03009162628,6.0,6.0,,,,
+89931,2,Gaia,31 mas from Hipparcos motion,Gaia DR3,2016.0,275.24868220695,-29.82822386701,3.0,3.0,33.212,-27.361,0.4,0.4
+90496,2,Gaia,20 mas from Hipparcos motion,Gaia DR3,2016.0,276.9924434005,-25.42252303364,3.0,3.0,-46.152,-185.067,0.4,0.4
+92855,2,Hipparcos-2,,,,,,,,,,,
+93506,2,double,"double star, motion not straight",,,,,,,,,,
+94141,2,Gaia,16 mas from Hipparcos motion,Gaia DR3,2016.0,287.44096792889,-21.0237787257,3.0,3.0,-1.353,-36.817,0.4,0.4
+107556,2,Gaia,10 mas from Hipparcos motion,Gaia DR3,2016.0,326.76139246142,-16.12860718813,3.0,3.0,259.707,-296.721,0.497,0.448
+108085,2,Gaia,148 mas from Hipparcos motion,Gaia DR3,2016.0,328.48276886316,-37.36494848914,3.0,3.0,110.445,-17.161,0.563,0.643
+109268,2,Gaia,14 mas from Hipparcos motion,Gaia DR4 bright stars,2017.5,332.0591679960928,-46.96169407697378,5.0,5.0,,,,
