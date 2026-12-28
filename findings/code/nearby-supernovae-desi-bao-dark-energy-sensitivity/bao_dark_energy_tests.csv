@@ -1,0 +1,12 @@
+bao_input,supernovae,improvement,significance_sigma
+all six bins,none,3.54,1.37
+all six bins,Pantheon+,5.19,1.78
+all six bins,Union3,9.47,2.62
+all six bins,DES-Dovekie,7.71,2.31
+all six bins,DES-Y5,12.9,3.16
+published six bins,DES-Y5,16.39,3.64
+without LRG2,DES-Y5,8.11,2.38
+without LRG1 and LRG2,DES-Y5,6.48,2.06
+without imaging weights,DES-Y5,12.94,3.16
+northern imaging only,DES-Y5,4.92,1.72
+southern imaging only,DES-Y5,13.95,3.31

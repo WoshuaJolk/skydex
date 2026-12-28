@@ -1,0 +1,17 @@
+compilation,treatment,points,chi2_constant,chi2_evolving,improvement,offset_constant_mag,offset_evolving_mag
+Pantheon+,published distances,1590,1422.114,1415.738,6.376,,
+Pantheon+,only z above 0.1,960,853.049,848.303,4.747,,
+Pantheon+,free offset below z 0.1,1590,1420.033,1415.607,4.427,0.0154,-0.0066
+Pantheon+,free host-mass step,1590,1421.486,1415.226,6.259,0.0074,0.0067
+DES-Y5,published distances,1829,1664.837,1649.434,15.403,,
+DES-Y5,only z above 0.1,1632,1465.947,1462.972,2.975,,
+DES-Y5,free offset below z 0.1,1829,1652.250,1648.779,3.471,0.0425,0.0202
+DES-Y5,free host-mass step,1829,1663.582,1648.221,15.362,-0.0094,-0.0092
+Union3,published distances,22,44.815,33.032,11.784,,
+Union3,only z above 0.1,20,37.228,30.577,6.651,,
+Union3,free offset below z 0.1,22,44.487,32.376,12.110,0.0132,-0.0205
+DES-Dovekie,published distances,1820,1651.149,1641.592,9.557,,
+DES-Dovekie,only z above 0.1,1619,1432.174,1429.486,2.689,,
+DES-Dovekie,free offset below z 0.1,1820,1643.988,1640.720,3.268,0.0328,0.0220
+DES-Dovekie,free host-mass step,1820,1650.571,1640.954,9.617,-0.0067,-0.0070
+DES-Y5 with Pantheon+ nearby sample,published distances,2262,2034.151,2030.887,3.264,,
