@@ -1,0 +1,2 @@
+{"half_window":25,"side_nights":[42,110],"comparison_series":"ASAS-SN g","fit_span":120,"half_length_grid":[28,40.1,1.0],"edge_grid":[2,4,6,8,12,16],"middle_range":12,
+ "eclipses":[57843.0,58699.0,59554.0,60411.0],"cycle_numbers":[-2,-1,0,1],"next_cycles":[2,3],"night_error":{"ASAS-SN g":0.02,"ASAS-SN V":0.02},"tries":500}
