@@ -1,0 +1,12 @@
+planet,listed_as_bjd_tdb,printed_in_paper,label_in_paper,source,corrected_bjd_tdb,agol2010_bjd_tdb,note
+HD 189733 b,2454281.65533,2454281.655329,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454281.656083,2454281.656045,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+HD 189733 b,2454283.87393,2454283.873934,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454283.874688,2454283.874638,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+HD 189733 b,2454394.80283,2454394.802829,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454394.803583,2454394.803465,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+HD 189733 b,2454419.20695,2454419.206955,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454419.207709,2454419.207757,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+HD 189733 b,2454629.97177,2454629.971770,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454629.972524,2454629.972448,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+HD 189733 b,2454632.1905,2454632.190498,"BJD, no clock named","Morvan et al. 2020, 2020AJ....159..109M",2454632.191252,2454632.190882,on UTC (inferred): add 65.184 s; Agol et al. 2010 value for the same transit in the last column
+WASP-12 b,2455518.54070,55518.0407,BMJD from the Spitzer keyword BMJD_OBS,"Cowan et al. 2012, 2012ApJ...747...82C",2455518.541466,,on UTC: add 66.184 s
+WASP-12 b,2455542.55210,55542.0521,BMJD from the Spitzer keyword BMJD_OBS,"Cowan et al. 2012, 2012ApJ...747...82C",2455542.552866,,on UTC: add 66.184 s
+WASP-17 b,2455679.82916,2455679.82838,"headed HJD, but on BJD(TDB)","Southworth et al. 2012, 2012MNRAS.426.1338S",2455679.82838,,already on TDB: take the 67.4 s off
+WASP-17 b,2455724.654,2455724.65322,"headed HJD, but on BJD(TDB)","Southworth et al. 2012, 2012MNRAS.426.1338S",2455724.65322,,already on TDB: take the 67.4 s off
+WASP-17 b,2455739.596,2455739.59522,"headed HJD, but on BJD(TDB)","Southworth et al. 2012, 2012MNRAS.426.1338S",2455739.59522,,already on TDB: take the 67.4 s off
