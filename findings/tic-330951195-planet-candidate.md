@@ -1,7 +1,9 @@
 ---
 id: tic-330951195-planet-candidate
 name: TIC 330951195
-short_description: "Possible planet around a star near V345 Lac, with shallow dips every 18.34 days"
+short_description: "Withdrawn: false positive caused by the neighboring eclipsing binary TIC 330951170"
+status: withdrawn
+withdrawn: true
 claim: "TIC 330951195 (V = 11.97, Gaia DR3 2198463539721659136) shows seven shallow dips of about 0.3-0.7% on a P = 18.34066 d clock in TESS QLP data, with the light flat at phase 0.5. This is a possible planet candidate only: the depth changes from dip to dip, and Gaia DR3 lists a separate 912.6 d spectroscopic binary orbit."
 claim_type: new discovery
 kind: exoplanet-candidate
@@ -93,3 +95,6 @@ The dips are about 0.3-0.7% deep, the times scatter by 10 minutes rms (largest r
 
 ## Discussion
 The changing depth, the Gaia spectroscopic orbit, and the high RUWE leave open an eclipsing blend or another source, so the planet interpretation is unconfirmed. The star is listed by SIMBAD as a spectroscopic binary (UCAC4 735-083288) but is not cataloged as a variable or planet host. Camera photometry of a predicted transit, keeping the rotator 54 arcsec away out of the aperture, is the decisive next test. Full details, light curves, and updated transit predictions are on the [TIC 330951195 star page](https://seansastronomyshop.com/tess-eclipses/tic-330951195/), the [TESS eclipses index](https://seansastronomyshop.com/tess-eclipses/), and the [TESS papers page](https://seansastronomyshop.com/tess-papers/).
+
+## Corrections
+- **2026-12-28:** Withdrawn as a planet candidate. TESS difference images, Gaia DR4 epoch photometry, and ZTF *i*-band photometry show that the 18.34-day dips come from the blended background eclipsing binary [TIC 330951170](https://skydex.org/tic-330951170-eclipsing-binary). See the [correction follow-up](https://skydex.org/tic-330951195-planet-candidate#followup-false-positive-blended-eclipsing-binary).
