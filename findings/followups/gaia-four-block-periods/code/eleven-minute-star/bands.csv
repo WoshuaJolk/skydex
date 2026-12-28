@@ -1,0 +1,8 @@
+band,magnitude,error,system,source
+vphas_u,18.86,0.10,AB,"VPHAS+ images of 2018 (three exposures), our photometry, scaled to Gaia synthetic u of six field stars"
+vphas_u_header,19.17,0.10,AB,"the same images with the zero point in the file header"
+ps1_g,18.369,0.03,AB,Pan-STARRS1 DR2 mean PSF
+ps1_r,18.156,0.04,AB,Pan-STARRS1 DR2 mean PSF
+ps1_i,18.065,0.05,AB,Pan-STARRS1 DR2 mean PSF
+ps1_z,18.036,0.06,AB,Pan-STARRS1 DR2 mean PSF
+ukidss_K,17.372,0.151,Vega,"UKIDSS GPS DR6, 2 arcsec aperture (VizieR II/316)"
