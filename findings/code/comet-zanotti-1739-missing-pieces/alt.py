@@ -28,5 +28,5 @@ if __name__=='__main__':
                 try:
                     r=fit5(fn,sE,E0,fr,keep=keep,verb=False); b,R=road(r['s'],E0); a=sky(pos(b,R,tps,t),t); a2=sky(pos(b,R,tps[1:],t2),t2); c=np.cos(np.radians(ref[1])); c2=np.cos(np.radians(ref2[1]))
                     print(fn[4:6],'P %6.0f'%Py,'push' if fr[0] else 'none','chi2 %.0f/%d A1 %.0fe-8'%(r['chi2'],r['nd'],r['A'][0]*1e8),'| shift of map now:',' '.join('%+.2f%+.2f'%((x-y)*z,p-q) for x,y,z,p,q in zip(a[0],ref[0],c,a[1],ref[1])),'| in May 2027:',' '.join('%+.2f%+.2f'%((x-y)*z,p-q) for x,y,z,p,q in zip(a2[0],ref2[0],c2,a2[1],ref2[1])),flush=True)
-                    np.savez('alt_%s_%d_%d.npz'%(fn[4:6],Py,fr[0]),s=r['s'],A=r['A'],E0=E0)
+                    orb.save('alt_%s_%d_%d'%(fn[4:6],Py,fr[0]),s=r['s'],A=r['A'],E0=E0)
                 except Exception as e: print(fn[4:6],Py,fr[0],'failed',repr(e)[:120],flush=True)

@@ -1,8 +1,8 @@
-from zan import *
+from zan import *; import orb
 def paths():
     out={}
     for nm in ('W1_0','W1_1','X2_0','X2_1','X2_2'):
-        f=np.load('fit_%s.npz'%nm); E0=float(f['E0']); 
+        f=orb.load('fit_'+nm); E0=float(f['E0']); 
         t=E0-300
         while True:
             b0=back(f['s'],E0,t)

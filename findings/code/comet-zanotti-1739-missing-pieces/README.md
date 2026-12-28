@@ -10,7 +10,7 @@
 | `blind.py` | The blind test, and how near fresh dust comes to the Earth |
 | `fit.py`, `fit2.py` | Orbits of both pieces from their sightings, made to pass the Sun in June 1739 |
 | `alt.py` | The same with periods of 1,200, 5,000 and 30,000 years |
-| `fit_*.npz`, `alt_*.npz` | The fitted orbits. The first number is the period in years; the last is 1 if an outward push was allowed |
+| `orbits.json`, `orb.py` | The fitted orbits, and how to read them. In `alt_` names the first number is the period in years; the last is 1 if an outward push was allowed |
 | `obs_W1.json`, `obs_X2.json`, `getobs.py` | Sightings from the Minor Planet Center (27 December 2026) and how to fetch them |
 | `comets.jsonl` | JPL's orbits of the two pieces |
 | `lp.py`, `zan.py`, `mh.py`, `dust.c`, `export_eph.py` | The orbit program: Sun, planets, Moon, relativity |

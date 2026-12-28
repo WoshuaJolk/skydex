@@ -1,6 +1,6 @@
 # how fast must two pieces separate, at different dates since 1739, to arrive 38 days apart?
 from strip import *
-f=np.load('alt_X2_5000_1.npz'); E0=float(f['E0']); s=f['s']; Tq=E0+120
+f=orb.load('alt_X2_5000_1'); E0=float(f['E0']); s=f['s']; Tq=E0+120
 def tp_after(s,t):   # next perihelion near 2027 from a state at t, full gravity, dust-code integrator
     S=goto(s,t,np.zeros(3),Tq-150)[0]; y=S-sun(Tq-150); e,q,w,om,i=osc(S,Tq-150); r=np.linalg.norm(y[:3]); a=q*AU/(1-e); E=2*np.pi-np.arccos((1-r/a)/e); return Tq-150+(2*np.pi-(E-e*np.sin(E)))*np.sqrt(a**3/GMS)
 print('split date | distance au | days of arrival shift per 1 m/s (along track, outward, sideways) | speed for 38.4 days')

@@ -1,9 +1,9 @@
 from strip import *; from alt import road
-import glob
+import orb
 def roads():
     out={}
     for k in ('W1_288_0','W1_288_1','W1_5000_1','W1_30000_1','X2_288_0','X2_288_1','X2_1200_1','X2_5000_1','X2_30000_1'):
-        f=glob.glob('alt_%s.npz'%k.replace('_288_','_287_')); g=np.load(f[0]); out[k]=road(g['s'],float(g['E0']))
+        g=orb.load('alt_'+k.replace('_288_','_287_')); out[k]=road(g['s'],float(g['E0']))
     return out
 def many(RR,tps,t):
     A=[sky(pos(b,R,tps,t),t) for b,R in RR.values()]; a=np.array([x[0] for x in A]); d=np.array([x[1] for x in A]); a0=(np.degrees(np.angle(np.exp(1j*np.radians(a)).mean(0))))%360; d0=d.mean(0); u=((a-a0+180)%360-180)*np.cos(np.radians(d0)); v=d-d0; return a0,d0,np.sqrt(u**2+v**2).max(0),A[0][2],A[0][3],A[0][4]

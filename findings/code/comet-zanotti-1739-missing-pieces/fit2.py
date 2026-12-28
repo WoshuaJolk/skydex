@@ -1,4 +1,4 @@
-from fit import *
+from fit import *; import orb
 from scipy.optimize import brentq
 def solve_speed(s,E0,T=T1739,tol=.02):
     """scale the Sun-centred speed so that the previous perihelion falls on T (one orbit earlier)"""
@@ -31,5 +31,5 @@ if __name__=='__main__':
         t0,x0=nominal(o); s=h2s(x0[0],t0); E0=np.floor(float(o['elements']['tp'])-120)+.5; sE=back(s,t0,E0); print(o['full'],'E0',cal(E0)); solve_speed.last=None
         g=fit(f,sE,E0,(False,)*3,tie=False); keep=g['good']; s=sE; A=None
         for fr,l in (((False,)*3,'gravity only'),((True,False,False),'push A1'),((True,True,False),'A1+A2'),((True,True,True),'A1+A2+A3')):
-            r=fit5(f,s,E0,fr,keep=keep,A0=A); s,A=r['s'],r['A']; show(s,E0,'tied to 1739, '+l); np.savez('fit_%s_%d.npz'%(f[4:6],sum(fr)),s=r['s'],A=r['A'],C=r['C'],E0=E0,chi2=r['chi2'],nd=r['nd'])
+            r=fit5(f,s,E0,fr,keep=keep,A0=A); s,A=r['s'],r['A']; show(s,E0,'tied to 1739, '+l); orb.save('fit_%s_%d'%(f[4:6],sum(fr)),s=r['s'],A=r['A'],C=r['C'],E0=E0,chi2=r['chi2'],nd=r['nd'])
             b=back(r['s'],E0,T1739+100); e,q,w,om,i=osc(b,T1739+100); print('     in 1739: q %.4f w %.2f Om %.2f i %.2f   (seen: q 0.674 w 104.75 Om 211.04 i 124.26)'%(q,w,om,i),flush=True)
