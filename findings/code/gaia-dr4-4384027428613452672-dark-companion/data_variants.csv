@@ -1,13 +1,29 @@
 data,chi2,best_period_yr,period_yr,mass_p2_5,mass_p16,mass_median,mass_p84,probability_above_1_4,probability_above_2,probability_above_3
+with DECam,,,10.876,2.63,3.668,5.486,8.746,1.0,0.996,0.937
+"with DECam, star: no brightness information",,,10.876,1.836,2.883,4.996,10.083,0.996,0.96,0.817
+"with DECam, star: fainter by 0.35",,,10.832,2.015,2.874,4.139,6.527,0.999,0.976,0.807
+"with DECam, star: metal-poor: fainter by 0.3, 12% lighter",,,10.834,1.97,2.884,4.274,6.928,0.999,0.972,0.81
+"with DECam, star: metal-rich: as bright as Gaia's spectral analysis says",,,10.901,3.051,4.464,6.554,10.9,1.0,0.999,0.977
+"with DECam, without September 2019 transit",,,11.362,2.074,2.906,4.359,6.966,0.999,0.981,0.818
+"with DECam, star: metal-poor and without that transit",,,11.393,1.63,2.264,3.301,5.38,0.992,0.907,0.588
+"with DECam, star: metal-rich and without that transit",,,11.333,2.497,3.529,5.51,8.651,1.0,0.995,0.92
+"with DECam, without the DECam images of 2013",,,10.526,2.523,3.785,5.815,9.403,1.0,0.998,0.943
+"with DECam, without the DECam images of 2016",,,11.002,2.504,3.684,5.327,8.611,1.0,0.998,0.93
+"with DECam, without the DECam images of 2018",,,11.035,2.651,3.82,5.545,9.02,1.0,0.998,0.946
+"with DECam, without the DECam images of 2021",,,10.426,2.934,4.129,6.264,10.498,1.0,0.999,0.971
+"with DECam, without the DECam images of 2024",,,10.387,2.454,3.456,5.329,8.661,1.0,0.996,0.915
+"with DECam, without the DECam images of 2025-2026",,,11.685,2.815,3.867,5.8,9.242,1.0,0.998,0.962
+"with DECam, shared DECam errors 1.5 times as large",,,11.062,2.612,3.815,5.885,9.074,1.0,0.997,0.947
+"with DECam, shared DECam errors 2 times as large",,,10.824,2.655,3.784,5.651,9.374,1.0,0.998,0.943
 Gaia,79.711,10.902,8.61,2.517,3.954,6.664,11.112,1.0,0.998,0.913
 Gaia + PS1,121.603,18.326,11.229,2.959,4.299,6.84,11.652,1.0,0.999,0.973
 Gaia + ZTF,428.241,10.965,10.594,3.038,4.514,6.89,12.005,1.0,0.999,0.976
-all,470.648,12.428,12.14,2.983,4.416,6.178,10.3,1.0,0.999,0.974
-"all, survey errors x1.5",259.093,12.137,10.958,2.891,4.322,6.685,10.941,1.0,0.999,0.967
-"all, survey errors x2",181.923,11.893,10.103,3.06,4.319,6.797,10.887,1.0,0.999,0.977
-"all, shared errors x2",423.379,12.79,11.247,3.135,4.471,6.741,10.675,1.0,1.0,0.983
-"all, PS1 nights 15 mas",458.209,11.936,11.2,3.057,4.548,6.764,11.16,1.0,0.998,0.976
-"all, ZTF season 10 mas",466.062,12.713,11.402,2.83,4.26,6.7,11.067,1.0,0.999,0.966
+before DECam,470.648,12.428,12.14,2.983,4.416,6.178,10.3,1.0,0.999,0.974
+"before DECam, survey errors x1.5",259.093,12.137,10.958,2.891,4.322,6.685,10.941,1.0,0.999,0.967
+"before DECam, survey errors x2",181.923,11.893,10.103,3.06,4.319,6.797,10.887,1.0,0.999,0.977
+"before DECam, shared errors x2",423.379,12.79,11.247,3.135,4.471,6.741,10.675,1.0,1.0,0.983
+"before DECam, PS1 nights 15 mas",458.209,11.936,11.2,3.057,4.548,6.764,11.16,1.0,0.998,0.976
+"before DECam, ZTF season 10 mas",466.062,12.713,11.402,2.83,4.26,6.7,11.067,1.0,0.999,0.966
 Gaia without 2015.0-2015.5,78.118,30.083,9.264,3.005,4.311,6.588,10.882,1.0,0.999,0.975
 Gaia without 2015.5-2016.0,62.017,9.867,8.547,3.003,4.193,6.418,10.911,1.0,0.998,0.976
 Gaia without 2016.0-2016.5,67.675,19.37,9.475,3.082,4.536,6.979,11.716,1.0,0.999,0.978
@@ -19,54 +35,54 @@ Gaia without 2018.5-2019.0,72.313,53.641,9.706,2.671,4.191,7.556,15.492,1.0,0.99
 Gaia without 2019.0-2019.5,71.684,23.113,8.919,2.792,4.309,6.965,12.739,1.0,0.997,0.966
 Gaia without 2019.5-2020.0,75.272,6.115,6.206,1.586,2.489,4.411,8.743,0.989,0.924,0.741
 Gaia without 2020.0-2020.5,58.172,7.088,8.256,3.131,4.686,7.453,13.092,1.0,0.999,0.98
-all without Gaia 2015.0-2015.6,461.092,12.347,11.473,2.807,4.024,6.093,9.867,1.0,0.999,0.964
-all without Gaia 2018.6-2019.2,462.853,13.28,11.84,1.305,2.029,4.016,9.628,0.966,0.849,0.645
-all without Gaia 2018.3-2019.5,459.953,12.303,12.768,1.173,1.703,2.816,5.681,0.929,0.735,0.458
-all without Gaia 2019.5-2020.1,445.432,11.646,11.672,1.87,2.948,5.161,10.179,0.996,0.967,0.833
-"all, star: no brightness information",,,,2.05,3.072,5.223,10.106,0.996,0.981,0.854
-"all, star: fainter by 0.35",,,,2.318,3.352,4.945,7.788,1.0,0.996,0.903
-"all, star: brighter by 0.35",,,,3.874,5.764,8.891,14.845,1.0,1.0,0.995
-"all, star: twice the error",,,,2.286,3.542,5.835,10.233,0.999,0.994,0.916
-"all, star: metal-poor, fainter by 0.3, 12% lighter",,,,2.26,3.333,5.047,8.308,0.999,0.99,0.899
-"all, star: extinction 0.3",,,,2.929,4.333,6.622,10.503,1.0,1.0,0.973
+before DECam without Gaia 2015.0-2015.6,461.092,12.347,11.473,2.807,4.024,6.093,9.867,1.0,0.999,0.964
+before DECam without Gaia 2018.6-2019.2,462.853,13.28,11.84,1.305,2.029,4.016,9.628,0.966,0.849,0.645
+before DECam without Gaia 2018.3-2019.5,459.953,12.303,12.768,1.173,1.703,2.816,5.681,0.929,0.735,0.458
+before DECam without Gaia 2019.5-2020.1,445.432,11.646,11.672,1.87,2.948,5.161,10.179,0.996,0.967,0.833
+"before DECam, star: no brightness information",,,,2.05,3.072,5.223,10.106,0.996,0.981,0.854
+"before DECam, star: fainter by 0.35",,,,2.318,3.352,4.945,7.788,1.0,0.996,0.903
+"before DECam, star: brighter by 0.35",,,,3.874,5.764,8.891,14.845,1.0,1.0,0.995
+"before DECam, star: twice the error",,,,2.286,3.542,5.835,10.233,0.999,0.994,0.916
+"before DECam, star: metal-poor, fainter by 0.3, 12% lighter",,,,2.26,3.333,5.047,8.308,0.999,0.99,0.899
+"before DECam, star: extinction 0.3",,,,2.929,4.333,6.622,10.503,1.0,1.0,0.973
 "Gaia, star: no brightness information",,,,2.157,3.064,5.566,11.762,0.999,0.982,0.847
 "Gaia, star: fainter by 0.35",,,,2.436,3.053,4.919,8.272,1.0,0.993,0.846
 "Gaia, star: brighter by 0.35",,,,3.697,5.694,9.293,15.568,1.0,1.0,0.991
 "Gaia, star: twice the error",,,,2.461,3.4,6.019,11.264,1.0,0.992,0.889
 "Gaia, star: metal-poor, fainter by 0.3, 12% lighter",,,,2.388,3.088,5.049,8.749,1.0,0.992,0.853
 "Gaia, star: extinction 0.3",,,,2.541,4.213,6.722,11.372,1.0,0.999,0.946
-all without the visit of 2015.13,,,,2.959,4.304,6.515,10.165,,0.999,0.968
-all without the visit of 2015.22,,,,3.005,4.378,6.601,10.652,,0.999,0.976
-all without the visit of 2015.27,,,,2.956,4.204,6.652,10.652,,0.999,0.973
-all without the visit of 2015.54,,,,3.167,4.425,6.58,10.035,,0.999,0.982
-all without the visit of 2015.57,,,,2.786,4.408,6.971,10.972,,1.0,0.963
-all without the visit of 2015.67,,,,3.069,4.265,6.612,10.596,,0.998,0.979
-all without the visit of 2015.79,,,,2.89,4.269,6.723,9.644,,0.999,0.969
-all without the visit of 2015.80,,,,2.932,4.475,6.519,10.26,,0.999,0.971
-all without the visit of 2016.02,,,,2.966,4.448,6.675,11.459,,0.999,0.974
-all without the visit of 2016.06,,,,2.737,4.226,6.649,10.737,,0.999,0.957
-all without the visit of 2016.16,,,,3.15,4.369,6.552,10.612,,1.0,0.981
-all without the visit of 2016.26,,,,2.997,4.271,6.64,10.877,,0.999,0.974
-all without the visit of 2016.29,,,,2.948,4.391,6.638,11.058,,0.999,0.973
-all without the visit of 2016.56,,,,3.115,4.447,6.881,10.832,,0.999,0.98
-all without the visit of 2017.05,,,,2.834,4.257,6.462,10.015,,1.0,0.969
-all without the visit of 2017.10,,,,2.729,4.383,6.557,10.43,,0.999,0.964
-all without the visit of 2017.19,,,,3.0,4.33,6.678,10.808,,0.998,0.975
-all without the visit of 2017.59,,,,2.991,4.255,6.526,10.943,,0.999,0.974
-all without the visit of 2017.65,,,,3.265,4.662,7.432,11.881,,0.999,0.986
-all without the visit of 2017.73,,,,2.73,3.897,5.849,9.268,,0.998,0.957
-all without the visit of 2018.07,,,,2.987,4.397,6.673,10.69,,1.0,0.974
-all without the visit of 2018.22,,,,2.872,4.353,6.659,11.337,,0.999,0.969
-all without the visit of 2018.62,,,,2.938,4.438,6.627,11.394,,0.999,0.97
-all without the visit of 2018.70,,,,2.859,4.366,6.738,10.908,,0.999,0.969
-all without the visit of 2018.76,,,,3.778,6.071,10.325,20.258,,1.0,0.996
-all without the visit of 2019.10,,,,3.016,4.221,6.429,10.795,,0.999,0.976
-all without the visit of 2019.18,,,,2.561,3.824,6.166,10.797,,0.995,0.941
-all without the visit of 2019.24,,,,2.732,4.207,6.453,9.999,,0.999,0.96
-all without the visit of 2019.61,,,,3.46,4.712,7.598,13.349,,1.0,0.99
-all without the visit of 2019.70,,,,2.181,3.255,5.375,9.138,,0.986,0.887
-all without the visit of 2019.75,,,,2.896,4.407,6.671,11.231,,0.996,0.96
-all without the visit of 2020.02,,,,2.944,4.604,7.108,12.076,,1.0,0.971
+before DECam without the visit of 2015.13,,,,2.959,4.304,6.515,10.165,,0.999,0.968
+before DECam without the visit of 2015.22,,,,3.005,4.378,6.601,10.652,,0.999,0.976
+before DECam without the visit of 2015.27,,,,2.956,4.204,6.652,10.652,,0.999,0.973
+before DECam without the visit of 2015.54,,,,3.167,4.425,6.58,10.035,,0.999,0.982
+before DECam without the visit of 2015.57,,,,2.786,4.408,6.971,10.972,,1.0,0.963
+before DECam without the visit of 2015.67,,,,3.069,4.265,6.612,10.596,,0.998,0.979
+before DECam without the visit of 2015.79,,,,2.89,4.269,6.723,9.644,,0.999,0.969
+before DECam without the visit of 2015.80,,,,2.932,4.475,6.519,10.26,,0.999,0.971
+before DECam without the visit of 2016.02,,,,2.966,4.448,6.675,11.459,,0.999,0.974
+before DECam without the visit of 2016.06,,,,2.737,4.226,6.649,10.737,,0.999,0.957
+before DECam without the visit of 2016.16,,,,3.15,4.369,6.552,10.612,,1.0,0.981
+before DECam without the visit of 2016.26,,,,2.997,4.271,6.64,10.877,,0.999,0.974
+before DECam without the visit of 2016.29,,,,2.948,4.391,6.638,11.058,,0.999,0.973
+before DECam without the visit of 2016.56,,,,3.115,4.447,6.881,10.832,,0.999,0.98
+before DECam without the visit of 2017.05,,,,2.834,4.257,6.462,10.015,,1.0,0.969
+before DECam without the visit of 2017.10,,,,2.729,4.383,6.557,10.43,,0.999,0.964
+before DECam without the visit of 2017.19,,,,3.0,4.33,6.678,10.808,,0.998,0.975
+before DECam without the visit of 2017.59,,,,2.991,4.255,6.526,10.943,,0.999,0.974
+before DECam without the visit of 2017.65,,,,3.265,4.662,7.432,11.881,,0.999,0.986
+before DECam without the visit of 2017.73,,,,2.73,3.897,5.849,9.268,,0.998,0.957
+before DECam without the visit of 2018.07,,,,2.987,4.397,6.673,10.69,,1.0,0.974
+before DECam without the visit of 2018.22,,,,2.872,4.353,6.659,11.337,,0.999,0.969
+before DECam without the visit of 2018.62,,,,2.938,4.438,6.627,11.394,,0.999,0.97
+before DECam without the visit of 2018.70,,,,2.859,4.366,6.738,10.908,,0.999,0.969
+before DECam without the visit of 2018.76,,,,3.778,6.071,10.325,20.258,,1.0,0.996
+before DECam without the visit of 2019.10,,,,3.016,4.221,6.429,10.795,,0.999,0.976
+before DECam without the visit of 2019.18,,,,2.561,3.824,6.166,10.797,,0.995,0.941
+before DECam without the visit of 2019.24,,,,2.732,4.207,6.453,9.999,,0.999,0.96
+before DECam without the visit of 2019.61,,,,3.46,4.712,7.598,13.349,,1.0,0.99
+before DECam without the visit of 2019.70,,,,2.181,3.255,5.375,9.138,,0.986,0.887
+before DECam without the visit of 2019.75,,,,2.896,4.407,6.671,11.231,,0.996,0.96
+before DECam without the visit of 2020.02,,,,2.944,4.604,7.108,12.076,,1.0,0.971
 Gaia without the visit of 2015.13,,,,2.965,4.164,6.65,10.61,,0.999,0.968
 Gaia without the visit of 2015.22,,,,2.838,4.355,6.979,11.686,,0.999,0.97
 Gaia without the visit of 2015.27,,,,3.028,4.341,6.583,11.015,,0.999,0.976

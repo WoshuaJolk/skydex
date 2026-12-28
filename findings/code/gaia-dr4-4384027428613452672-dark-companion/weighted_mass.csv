@@ -1,13 +1,21 @@
 data,case,mass_p2_5,mass_median_and_68pc_range,weighted_mass_p2_5,weighted_mass_median_and_68pc_range,weighted_probability_above_2,weighted_probability_above_3
-all,adopted,2.981,6.5 (4.2-10.4),2.096,6.5 (4.1-10.3),0.982,0.948
-all,no brightness information,2.073,5.3 (3.1-10.2),1.009,1.7 (1.3-6.2),0.43,0.352
-all,fainter by 0.35,2.383,5.0 (3.4-7.7),1.333,4.4 (2.0-7.3),0.849,0.744
-all,"metal-poor: fainter by 0.3, 12% lighter",2.334,5.1 (3.3-8.2),1.257,4.2 (1.7-7.3),0.776,0.683
-all,without September 2019 transit,2.109,5.1 (3.1-8.6),1.07,2.2 (1.4-6.5),0.529,0.44
-all,metal-poor and without that transit,1.619,3.8 (2.4-6.5),0.954,1.4 (1.1-1.9),0.146,0.095
-gaia,adopted,2.595,6.7 (4.3-11.3),1.889,6.6 (4.0-11.1),0.969,0.923
-gaia,no brightness information,2.142,5.7 (3.2-11.7),1.088,2.3 (1.4-7.9),0.529,0.445
-gaia,fainter by 0.35,2.388,5.1 (3.2-8.4),1.342,4.3 (1.8-7.6),0.804,0.687
-gaia,"metal-poor: fainter by 0.3, 12% lighter",2.351,5.2 (3.2-8.8),1.289,4.2 (1.7-7.8),0.757,0.646
-gaia,without September 2019 transit,1.506,4.1 (2.5-7.3),1.006,1.4 (1.3-1.9),0.144,0.101
-gaia,metal-poor and without that transit,1.337,3.0 (1.7-5.4),0.867,1.4 (1.1-1.6),0.036,0.018
+with DECam,adopted,2.63,5.5 (3.7-8.7),1.468,5.1 (2.6-8.2),0.876,0.807
+with DECam,no brightness information,1.836,5.0 (2.9-10.1),1.06,1.6 (1.3-4.6),0.306,0.237
+with DECam,fainter by 0.35,2.015,4.1 (2.9-6.5),1.317,2.1 (1.5-5.0),0.52,0.392
+with DECam,"metal-poor: fainter by 0.3, 12% lighter",1.97,4.3 (2.9-6.9),1.246,1.9 (1.4-5.0),0.46,0.352
+with DECam,metal-rich: as bright as Gaia's spectral analysis says,3.051,6.6 (4.5-10.9),1.779,6.4 (4.2-10.8),0.97,0.943
+with DECam,without September 2019 transit,2.074,4.4 (2.9-7.0),1.132,2.6 (1.5-5.7),0.588,0.455
+with DECam,metal-poor and without that transit,1.63,3.3 (2.3-5.4),0.915,1.5 (1.2-2.0),0.155,0.082
+with DECam,metal-rich and without that transit,2.497,5.5 (3.5-8.7),1.371,4.9 (2.2-8.1),0.862,0.776
+before DECam,adopted,2.981,6.5 (4.2-10.4),2.096,6.5 (4.1-10.3),0.982,0.948
+before DECam,no brightness information,2.073,5.3 (3.1-10.2),1.009,1.7 (1.3-6.2),0.43,0.352
+before DECam,fainter by 0.35,2.383,5.0 (3.4-7.7),1.333,4.4 (2.0-7.3),0.849,0.744
+before DECam,"metal-poor: fainter by 0.3, 12% lighter",2.334,5.1 (3.3-8.2),1.257,4.2 (1.7-7.3),0.776,0.683
+before DECam,without September 2019 transit,2.109,5.1 (3.1-8.6),1.07,2.2 (1.4-6.5),0.529,0.44
+before DECam,metal-poor and without that transit,1.619,3.8 (2.4-6.5),0.954,1.4 (1.1-1.9),0.146,0.095
+Gaia,adopted,2.595,6.7 (4.3-11.3),1.889,6.6 (4.0-11.1),0.969,0.923
+Gaia,no brightness information,2.142,5.7 (3.2-11.7),1.088,2.3 (1.4-7.9),0.529,0.445
+Gaia,fainter by 0.35,2.388,5.1 (3.2-8.4),1.342,4.3 (1.8-7.6),0.804,0.687
+Gaia,"metal-poor: fainter by 0.3, 12% lighter",2.351,5.2 (3.2-8.8),1.289,4.2 (1.7-7.8),0.757,0.646
+Gaia,without September 2019 transit,1.506,4.1 (2.5-7.3),1.006,1.4 (1.3-1.9),0.144,0.101
+Gaia,metal-poor and without that transit,1.337,3.0 (1.7-5.4),0.867,1.4 (1.1-1.6),0.036,0.018

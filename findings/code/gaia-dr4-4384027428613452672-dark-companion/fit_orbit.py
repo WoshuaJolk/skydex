@@ -1,7 +1,7 @@
 """Astrometric orbit of Gaia DR4 4384027428613452672 from Gaia DR4 transits and ground-based positions.
 
 Fits a single star and an orbit to the Gaia transits, then an orbit to all positions, finds how much worse the fit gets when the
-companion is held at a given mass, and draws from the posterior.  Prints and writes every orbit number of the write-up (results.json).
+companion is held at a given mass, draws from the posterior, and tests the DECam images against the orbit predicted without them.  Prints and writes every orbit number of the write-up (results.json).
 Needs numpy, scipy and pandas; takes one to three minutes.  Run it from anywhere:  python fit_orbit.py
 
 Units: mas, Julian years, solar masses.  Position, proper motion, refraction and shared survey errors are linear with Gaussian
@@ -10,7 +10,8 @@ priors and are integrated out.  That leaves parallax and A, B, F, G at each tria
 gaia_transits.csv      one row per transit: along-scan position w from RA 249.81416807, Dec +1.16600985 (parallax zero point of -0.0449 mas
                        taken off), its error, scan angle and parallax factor
 ground_positions.csv   one row per exposure: x (east) and y (north) from the same point, tied to Gaia by nearby reference stars; pa, pd
-                       parallax factors; zx, zy direction of the refraction term
+                       parallax factors; zx, zy direction of the refraction term; for DECam also the image, the spot on the chip (place)
+                       and the error shared by all images with the star on that spot
 absolute_magnitude.csv density of the star's absolute magnitude plus extinction, M_G + A_G, from parallaxes and BP/RP spectra of nearby dwarfs
 comparison_stars.csv   the same Gaia fit on 30 nearby stars of like brightness and colour, and on the neighbour 7.2 arcsec away
 """
@@ -30,9 +31,11 @@ T0 = 2017.5
 G = 17.873255
 M1_OF_MG = [3.6, 4.2, 4.7, 5.0, 5.6, 6.1, 6.5, 7.0, 7.5, 8.2], [1.25, 1.1, 1.0, 0.95, 0.87, 0.78, 0.73, 0.68, 0.63, 0.57]      # mass of a dwarf from M_G (Pecaut & Mamajek table)
 A_G = 0.16
-# errors (mas) that exposures have in common, and a factor on the single errors, from 30 field stars of like brightness around the target
-SHARED = dict(ps1=dict(offset=3.0, night=4.5, season=1.5), ztf=dict(offset=5.6, night=8.0, season=2.0), sdss=dict(offset=3.5))
-SCALE = dict(ps1=1.0, ztf=1.0, sdss=1.0)
+# errors (mas) that exposures have in common, and a factor on the single errors, from field stars of like brightness around the target; refraction: how far (mas per unit tan z) a band may be off, 50 where not given.
+# The star is refracted unusually in the DECam g band, so that band is left free.
+SHARED = dict(ps1=dict(offset=3.0, night=4.5, season=1.5), ztf=dict(offset=5.6, night=8.0, season=2.0), sdss=dict(offset=3.5),
+              decam=dict(offset=1.0, night=0.7, refraction=dict(g=30.0, VR=10.0, r=4.0, i=3.0, z=3.0, M464=3.0, M490=3.0, M517=3.0)))
+SCALE = dict(ps1=1.0, ztf=1.0, sdss=1.0, decam=0.82)
 MIDDLE, WINDOW = 1.35, 2.0          # periastron is sought within a year of 2018.85: a scan without this limit puts every acceptable orbit between 2018.5 and 2019.2
 REFRACTION = 50.0
 # companions per unit ln mass among 1,876 well-measured OpenOrbit v2.4 orbits of main-sequence stars (orbit size known to 10 sigma or better); only two of those are above 2 solar masses, so the
@@ -40,7 +43,7 @@ REFRACTION = 50.0
 POPULATION = [.8, 1.0, 1.2, 1.4, 1.6, 1.85, 2.25, 2.7, 200.], [4500., 4155., 2100., 797., 344., 92., 8., 5., 5.]
 
 
-def blocks(use=("gaia", "ps1", "ztf", "sdss"), keep=None, inflate=1.0):
+def blocks(use=("gaia", "ps1", "ztf", "sdss", "decam"), keep=None, inflate=1.0):
     d = pd.read_csv(HERE / "gaia_transits.csv"); d = d if keep is None else d[keep(d)]; a = np.radians(d.scan_angle_deg.to_numpy()); s, c, t = np.sin(a), np.cos(a), d.t_jyear.to_numpy() - T0
     out = [dict(name="gaia", t=t, y=d.w_mas.to_numpy(), F=np.column_stack([s, c, t * s, t * c]), plx=d.parallax_factor.to_numpy(), east=s, north=c, sig=d.sig_mas.to_numpy(), U=np.zeros((len(d), 1)))]
     h = pd.read_csv(HERE / "ground_positions.csv")
@@ -50,11 +53,12 @@ def blocks(use=("gaia", "ps1", "ztf", "sdss"), keep=None, inflate=1.0):
         q = h[h.survey == name].reset_index(drop=True); n = len(q); t, o, z = q.t_jyear.to_numpy() - T0, np.ones(n), np.zeros(n); U = []; e = SHARED[name]
         groups = [(o > 0, e["offset"])] + [(q.night == k, e["night"]) for k in sorted(set(q.night)) if "night" in e] + [(q.season == k, e["season"]) for k in sorted(set(q.season)) if "season" in e]
         groups += [((q.season == k) & (q.band == b), e["season_band"]) for k in sorted(set(q.season)) for b in sorted(set(q.band)) if "season_band" in e]
+        groups += [(q.place == k, q.place_err_mas[q.place == k].iloc[0]) for k in sorted(set(q.place.dropna()))]
         for m, w in groups:
             v = np.asarray(m, float) * w
             if v.any():
                 U += [np.r_[v, z], np.r_[z, v]]
-        U += [REFRACTION * np.r_[(q.band == b) * q.zx, (q.band == b) * q.zy] for b in sorted(set(q.band))]
+        U += [e.get("refraction", {}).get(b, REFRACTION) * np.r_[(q.band == b) * q.zx, (q.band == b) * q.zy] for b in sorted(set(q.band))]
         out.append(dict(name=name, t=np.r_[t, t], y=np.r_[q.x_mas, q.y_mas], F=np.column_stack([np.r_[o, z], np.r_[z, o], np.r_[t, z], np.r_[z, t]]), plx=np.r_[q.pa, q.pd], east=np.r_[o, z], north=np.r_[z, o], sig=inflate * SCALE[name] * np.tile(q.sig_mas, 2), U=np.column_stack(U)))
     return [b for b in out if b["name"] in use]
 
@@ -214,11 +218,29 @@ def ladder(model, draws):
     return cost_of_mass(model, draws, [1., 1.2, 1.4, 1.7, 2., 2.2, 2.5, 3., 3.5, 4., 5., 6., 8., 10., 14., 20., 40.])
 
 
-USE = dict(gaia=("gaia",), gaia_ps1=("gaia", "ps1"), all=("gaia", "ps1", "ztf", "sdss"))
+def decam_test(k=16, n=4000, seed=4):
+    """The DECam images against the orbit predicted without them: how much better than Gaia's straight path, and how far each season lies from the prediction."""
+    m = Model(blocks(USE["before_decam"])); d = posterior(m, k=k); rng = np.random.default_rng(seed); j = rng.choice(len(d["w"]), n, p=d["w"]); b, P, e, tp = d["b"][j].T, d["P"][j], d["e"][j], d["tp"][j]
+    g = blocks(("gaia",))[0]; s = np.linalg.lstsq(np.column_stack([g["F"], g["plx"]]) / g["sig"][:, None], g["y"] / g["sig"], rcond=None)[0]; q = blocks(("decam",))[0]; line = q["F"] @ s[:4] + q["plx"] * s[4]
+    F, plx, E, N, y = m.raw; X, Y = (v.T for v in m.xy(P, e, tp)); z = y[:, None] - np.outer(plx, b[0]) - E @ (b[2] * X + b[4] * Y) - N @ (b[1] * X + b[3] * Y); lin = np.linalg.pinv(F) @ z + np.linalg.cholesky(np.linalg.inv(F.T @ F)) @ rng.standard_normal((4, n))
+    K = kepler(2 * np.pi * (q["t"][:, None] - tp) / P, e); x_, y_ = np.cos(K) - e, np.sqrt(1 - e * e) * np.sin(K); seen = q["F"] @ lin + np.outer(q["plx"], b[0]) + q["east"][:, None] * (b[2] * x_ + b[4] * y_) + q["north"][:, None] * (b[1] * x_ + b[3] * y_)
+    C = np.linalg.inv(np.diag(q["sig"] ** 2) + q["U"] @ q["U"].T); cost = lambda r: np.einsum("i...,i...->...", r, C @ r); straight = float(cost(q["y"] - line)); c = cost(q["y"][:, None] - seen); orbit = float(-2 * (np.logaddexp.reduce(-.5 * c) - np.log(n)))
+    h = pd.read_csv(HERE / "ground_positions.csv"); h = h[h.survey == "decam"]; run = h.season.replace(2026, 2025).to_numpy(); names = sorted(set(run)); D = np.column_stack([run == r for r in names]).astype(float); O = np.zeros_like(D); T = np.column_stack([np.r_[D, O], np.r_[O, D]])
+    V = np.linalg.inv(T.T @ C @ T); mean = V @ T.T @ C; a, pred = mean @ (q["y"] - line), mean @ (seen - line[:, None]); err = np.sqrt(np.diag(V)); spread = pred.std(1); pull = (a - pred.mean(1)) / np.hypot(err, spread); i = len(names); r = a - pred.mean(1)
+    out = dict(values=len(q["y"]), chi2_straight_path=straight, chi2_predicted_orbits=orbit, gain=straight - orbit, gain_in_sigma=max(straight - orbit, 0) ** .5, largest_pull=float(np.abs(pull).max()), chi2_of_seasons=float(r @ np.linalg.solve(V + np.cov(pred), r)), seasons=[])
+    for u, r_ in enumerate(names):
+        for ax, w in (("east", u), ("north", u + i)): out["seasons"].append(dict(season="2025-2026" if r_ == 2025 else str(r_), images=int(D[:, u].sum()), axis=ax, offset_from_straight_path_mas=float(a[w]), error_mas=float(err[w]), predicted_mas=float(pred.mean(1)[w]), spread_of_prediction_mas=float(spread[w]), pull=float(pull[w])))
+    return out
+
+
+USE = dict(gaia=("gaia",), gaia_ps1=("gaia", "ps1"), before_decam=("gaia", "ps1", "ztf", "sdss"), all=("gaia", "ps1", "ztf", "sdss", "decam"))
 
 
 def task(a):
-    kind, name = a; m = Model(blocks(USE[name]))
+    kind, name = a
+    if kind == "test":
+        return decam_test()
+    m = Model(blocks(USE[name]))
     if kind == "orbit":
         return dict(single_star_chi2=float(m.chi2_single), **describe(m, m.best()))
     if kind == "ladder":
@@ -227,7 +249,7 @@ def task(a):
 
 
 if __name__ == "__main__":
-    jobs = [(k, n) for k in ("posterior", "ladder", "orbit") for n in ("all", "gaia", "gaia_ps1")] + [("mass_flat_linear_prior", "gaia")]
+    jobs = [(k, n) for k in ("posterior", "ladder", "orbit") for n in ("all", "before_decam", "gaia", "gaia_ps1")] + [("mass_flat_linear_prior", "gaia"), ("test", "decam")]
     with ProcessPoolExecutor(min(5, os.cpu_count() or 1)) as pool:
         out = list(pool.map(task, jobs))
     c = pd.read_csv(HERE / "comparison_stars.csv"); near = c[c.role == "comparison"]; R = dict(percentiles=[2.5, 16, 50, 84, 97.5], comparison_stars=dict(number=len(near), median_gain=float(near.chi2_gain.median()), largest_gain=float(near.chi2_gain.max())))

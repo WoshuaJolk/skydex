@@ -13,6 +13,149 @@
  },
  "all_posterior": {
   "period_yr": [
+   8.0714,
+   9.16766,
+   10.8759,
+   13.9469,
+   20.8686
+  ],
+  "eccentricity": [
+   0.756824,
+   0.836676,
+   0.898306,
+   0.939518,
+   0.968548
+  ],
+  "periastron": [
+   2018.58,
+   2018.68,
+   2018.83,
+   2018.92,
+   2018.99
+  ],
+  "next_periastron": [
+   2027.35,
+   2028.17,
+   2029.86,
+   2033.17,
+   2039.68
+  ],
+  "a0_mas": [
+   2.40598,
+   2.77722,
+   3.23961,
+   3.97308,
+   5.41893
+  ],
+  "inclination_deg": [
+   8.76966,
+   17.3474,
+   33.216,
+   46.4927,
+   55.6818
+  ],
+  "parallax_mas": [
+   0.317975,
+   0.361568,
+   0.405984,
+   0.458346,
+   0.510083
+  ],
+  "distance_kpc": [
+   1.96046,
+   2.18175,
+   2.46315,
+   2.76572,
+   3.1449
+  ],
+  "star_mass": [
+   0.761067,
+   0.794539,
+   0.841956,
+   0.882771,
+   0.91997
+  ],
+  "companion_mass": [
+   2.62994,
+   3.66801,
+   5.48555,
+   8.74617,
+   17.6361
+  ],
+  "semi_major_axis_au": [
+   6.8315,
+   7.90236,
+   9.22695,
+   11.3644,
+   15.2435
+  ],
+  "periastron_separation_au": [
+   0.386058,
+   0.619813,
+   0.951376,
+   1.4447,
+   2.0744
+  ],
+  "probability_mass_above": {
+   "1.4": 0.999899,
+   "2.0": 0.995644,
+   "2.2": 0.990568,
+   "2.5": 0.98044,
+   "3.0": 0.937356,
+   "5.0": 0.588968
+  },
+  "effective_draws": 2014.24,
+  "weighted_by_how_common_each_mass_is": {
+   "companion_mass": [
+    1.46803,
+    2.62278,
+    5.05797,
+    8.22428,
+    16.5587
+   ],
+   "probability_mass_above": {
+    "1.4": 0.980306,
+    "2.0": 0.875537,
+    "2.2": 0.85744,
+    "2.5": 0.84496,
+    "3.0": 0.807051,
+    "5.0": 0.507094
+   }
+  },
+  "velocity_half_range_kms": [
+   6.03629,
+   14.1972,
+   24.3158,
+   38.7176,
+   90.163
+  ],
+  "velocity_change_1_yr_kms": [
+   0.0835312,
+   0.431997,
+   1.82273,
+   13.6941,
+   47.5954
+  ],
+  "chance_change_above_1_kms_1_yr": 0.639417,
+  "velocity_change_2_yr_kms": [
+   0.176249,
+   0.983246,
+   4.70007,
+   20.8611,
+   48.4342
+  ],
+  "chance_change_above_1_kms_2_yr": 0.838094,
+  "velocity_change_3_yr_kms": [
+   0.325708,
+   1.57491,
+   6.59477,
+   20.5562,
+   46.5376
+  ],
+  "chance_change_above_1_kms_3_yr": 0.901502
+ },
+ "before_decam_posterior": {
+  "period_yr": [
    6.83713,
    9.24445,
    11.6292,
@@ -441,6 +584,25 @@
   "chance_change_above_1_kms_3_yr": 0.858437
  },
  "all_ladder": {
+  "1.0": 25.5366,
+  "1.2": 19.014,
+  "1.4": 14.6062,
+  "1.7": 10.1897,
+  "2.0": 7.2184,
+  "2.2": 5.76527,
+  "2.5": 4.13906,
+  "3.0": 2.42723,
+  "3.5": 1.44062,
+  "4.0": 0.806898,
+  "5.0": 0.173262,
+  "6.0": 0.0100475,
+  "8.0": 0.0,
+  "10.0": 0.0147538,
+  "14.0": 0.0435087,
+  "20.0": 0.0739569,
+  "40.0": 0.122701
+ },
+ "before_decam_ladder": {
   "1.0": 29.0906,
   "1.2": 22.4805,
   "1.4": 17.9373,
@@ -498,6 +660,25 @@
   "40.0": 0.549738
  },
  "all_orbit": {
+  "single_star_chi2": 1015.89,
+  "chi2": 676.946,
+  "period_yr": 10.3396,
+  "eccentricity": 0.924848,
+  "periastron": 2018.91,
+  "a0_mas": 3.30744,
+  "inclination_deg": 15.2237,
+  "parallax_mas": 0.453569,
+  "parallax_err": 0.0870404,
+  "mass_function": 3.62695,
+  "chi2_by_data": {
+   "gaia": 81.2038,
+   "ps1": 42.3201,
+   "ztf": 348.97,
+   "sdss": 0.289008,
+   "decam": 204.163
+  }
+ },
+ "before_decam_orbit": {
   "single_star_chi2": 782.694,
   "chi2": 470.648,
   "period_yr": 12.4284,
@@ -552,5 +733,136 @@
   8.99503,
   18.3823,
   61.2186
- ]
+ ],
+ "decam_test": {
+  "values": 232,
+  "chi2_straight_path": 236.494,
+  "chi2_predicted_orbits": 206.232,
+  "gain": 30.2624,
+  "gain_in_sigma": 5.50113,
+  "largest_pull": 1.28265,
+  "chi2_of_seasons": 8.81419,
+  "seasons": [
+   {
+    "season": "2013",
+    "images": 51,
+    "axis": "east",
+    "offset_from_straight_path_mas": 0.0747664,
+    "error_mas": 1.43777,
+    "predicted_mas": 0.401207,
+    "spread_of_prediction_mas": 0.68981,
+    "pull": -0.204705
+   },
+   {
+    "season": "2013",
+    "images": 51,
+    "axis": "north",
+    "offset_from_straight_path_mas": 2.60091,
+    "error_mas": 1.56395,
+    "predicted_mas": 3.29365,
+    "spread_of_prediction_mas": 0.418846,
+    "pull": -0.427863
+   },
+   {
+    "season": "2016",
+    "images": 12,
+    "axis": "east",
+    "offset_from_straight_path_mas": 2.17192,
+    "error_mas": 2.22561,
+    "predicted_mas": 0.300098,
+    "spread_of_prediction_mas": 0.105627,
+    "pull": 0.840091
+   },
+   {
+    "season": "2016",
+    "images": 12,
+    "axis": "north",
+    "offset_from_straight_path_mas": 0.841762,
+    "error_mas": 2.31093,
+    "predicted_mas": -0.289112,
+    "spread_of_prediction_mas": 0.0640034,
+    "pull": 0.489172
+   },
+   {
+    "season": "2018",
+    "images": 12,
+    "axis": "east",
+    "offset_from_straight_path_mas": -0.509296,
+    "error_mas": 2.08634,
+    "predicted_mas": -1.45742,
+    "spread_of_prediction_mas": 0.149725,
+    "pull": 0.453279
+   },
+   {
+    "season": "2018",
+    "images": 12,
+    "axis": "north",
+    "offset_from_straight_path_mas": -2.89863,
+    "error_mas": 2.16891,
+    "predicted_mas": -0.691817,
+    "spread_of_prediction_mas": 0.147674,
+    "pull": -1.01512
+   },
+   {
+    "season": "2021",
+    "images": 25,
+    "axis": "east",
+    "offset_from_straight_path_mas": 2.67018,
+    "error_mas": 1.955,
+    "predicted_mas": 4.52699,
+    "spread_of_prediction_mas": 0.742878,
+    "pull": -0.887833
+   },
+   {
+    "season": "2021",
+    "images": 25,
+    "axis": "north",
+    "offset_from_straight_path_mas": -2.73774,
+    "error_mas": 1.97736,
+    "predicted_mas": -4.74263,
+    "spread_of_prediction_mas": 0.762865,
+    "pull": 0.945963
+   },
+   {
+    "season": "2024",
+    "images": 12,
+    "axis": "east",
+    "offset_from_straight_path_mas": 12.0331,
+    "error_mas": 4.50287,
+    "predicted_mas": 6.98008,
+    "spread_of_prediction_mas": 1.99614,
+    "pull": 1.02589
+   },
+   {
+    "season": "2024",
+    "images": 12,
+    "axis": "north",
+    "offset_from_straight_path_mas": -9.63818,
+    "error_mas": 4.6217,
+    "predicted_mas": -10.195,
+    "spread_of_prediction_mas": 1.924,
+    "pull": 0.111223
+   },
+   {
+    "season": "2025-2026",
+    "images": 4,
+    "axis": "east",
+    "offset_from_straight_path_mas": 7.37193,
+    "error_mas": 2.92935,
+    "predicted_mas": 7.50334,
+    "spread_of_prediction_mas": 2.73534,
+    "pull": -0.0327875
+   },
+   {
+    "season": "2025-2026",
+    "images": 4,
+    "axis": "north",
+    "offset_from_straight_path_mas": -7.45794,
+    "error_mas": 3.00849,
+    "predicted_mas": -12.717,
+    "spread_of_prediction_mas": 2.78566,
+    "pull": 1.28265
+   }
+  ]
+ }
 }
