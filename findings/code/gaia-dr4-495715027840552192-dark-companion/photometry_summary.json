@@ -1,0 +1,62 @@
+{
+  "gaia_epoch_photometry": {
+    "n_g": 220,
+    "g_med": 17.6641,
+    "g_std": 0.0095,
+    "g_mad_sigma": 0.0072,
+    "g_min": 17.5942,
+    "g_max": 17.6899
+  },
+  "sandf_2011_ebv": {
+    "mean": 0.3631,
+    "std": 0.0137
+  },
+  "ps1_mean": {
+    "g": 18.3553,
+    "r": 17.6488,
+    "i": 17.3066,
+    "z": 17.1415,
+    "y": 17.0094
+  },
+  "twomass": {
+    "2MASS": "04325654+6742118",
+    "Jmag": "15.942",
+    "e_Jmag": "0.080",
+    "Hmag": "15.664",
+    "e_Hmag": "0.137",
+    "Kmag": "15.536",
+    "e_Kmag": "0.187"
+  },
+  "catwise": {
+    "Name": "J043256.54+674211.7",
+    "W1mproPM": "15.547",
+    "e_W1mproPM": "0.020",
+    "W2mproPM": "15.648",
+    "e_W2mproPM": "0.041"
+  },
+  "gaia_all_source_rvs": {
+    "radial_velocity_single": -213.78,
+    "radial_velocity_single_error": 32.29,
+    "radial_velocity_single_is_valid": false,
+    "rvs_spec_sig_to_noise": 0.18,
+    "rv_nb_transits": 6
+  },
+  "gaia_catalog": {
+    "l_deg": 141.6441,
+    "b_deg": 13.2991,
+    "ruwe": 1.275,
+    "single_star_parallax_mas": 0.2513,
+    "single_star_parallax_err_mas": 0.0732,
+    "bp_rp": 1.2944,
+    "ipd_frac_multi_peak": 0,
+    "spurious_signal_log10_fap_post_scan": -63.0,
+    "spurious_signal_scanangle_sig35": 2.82,
+    "spurious_signal_phot_g_red_chi2": 0.789,
+    "raw_transits_total": 225,
+    "excluded_transits": 11,
+    "ps1_total_detections_before_cuts": 44,
+    "ztf_total_field_exposures": 2491,
+    "ps1_ctrl_rms_mas": 13.68,
+    "ztf_ctrl_rms_mas": 25.34
+  }
+}

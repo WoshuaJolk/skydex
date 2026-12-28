@@ -1,7 +1,7 @@
 """Generate 3 publication-grade WebP figures (<150 KB each) for Gaia DR4 495715027840552192:
-  1. sky-orbit.webp       (Left: 15-yr sky path 2011-2026; Right: proper-motion-subtracted orbit + yearly ground means)
-  2. gaia-checks.webp     ((a) Single-star AL residuals; (b) Best-orbit AL residuals; (c) 30 comparison stars chi2 gain)
-  3. companion-mass.webp  ((a) M2 posterior PDF Gaia-only vs All data; (b) True fixed-M2 profile-likelihood delta-chi2 ladder)
+  1. sky-orbit.webp       (Left: 14-yr sky path 2012-2026; Right: zoomed reflex orbit with PS1 yearly means)
+  2. gaia-checks.webp     ((a) Single-star AL residuals; (b) Best-orbit AL residuals; (c) 20 comparison stars chi2 gain)
+  3. companion-mass.webp  ((a) True fixed-M2 profile-likelihood delta-chi2 ladder; (b) Robustness across subsets & priors)
 """
 from __future__ import annotations
 
@@ -78,8 +78,8 @@ def make_sky_orbit(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, res: dict):
     th = solve_full_linear(gaia_df, ground_df, P, e, tp)
     dra0, ddec0, pmra, pmdec, plx_raw, A, B, F, G = th
 
-    # Fine time grid 2010.5 .. 2026.5
-    t_grid = np.linspace(2010.5, 2026.5, 1200) - rep.T0
+    # Fine time grid 2012.0 .. 2026.2
+    t_grid = np.linspace(2012.0, 2026.2, 1200) - rep.T0
     Eg = rep.kepler_E(2.0 * np.pi * (t_grid - tp) / P, np.full_like(t_grid, e))
     Xg, Yg = np.cos(Eg) - e, math.sqrt(1.0 - e * e) * np.sin(Eg)
     orb_e = B * Xg + G * Yg
@@ -102,10 +102,17 @@ def make_sky_orbit(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, res: dict):
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10.2, 4.6), gridspec_kw={"wspace": 0.28})
 
     # Left: Full sky motion (East left, North up — astronomical convention)
-    ax1.plot(tot_e, tot_n, color="#1d4ed8", lw=2.0, label="Best joint orbit (PS1+Gaia+ZTF)", zorder=4)
+    ax1.plot(tot_e, tot_n, color="#1d4ed8", lw=2.0, label=f"Representative MAP orbit (P = {P:.1f} yr)", zorder=4)
     ax1.plot(dra0 + pmra * t_grid, ddec0 + pmdec * t_grid, color="#999999", ls="--", lw=1.1, label="Linear proper motion", zorder=2)
 
     colors = {"ps1": "#d97706", "ztf": "#059669"}
+    # Clean manual non-overlapping label offsets (dx, dy in pts) per (survey, season)
+    offsets_left = {
+        ("ps1", 2012): (-34, 8), ("ps1", 2013): (8, -12), ("ps1", 2014): (8, -10),
+        ("ztf", 2018): (6, 5), ("ztf", 2019): (8, -12), ("ztf", 2020): (-34, 8),
+        ("ztf", 2021): (8, 5), ("ztf", 2022): (6, 5), ("ztf", 2023): (-34, 6),
+        ("ztf", 2024): (-34, -14), ("ztf", 2025): (6, -12), ("ztf", 2026): (-36, -14),
+    }
     for srv in ("ps1", "ztf"):
         sub = gr[gr["survey"] == srv]
         if len(sub) == 0:
@@ -115,8 +122,9 @@ def make_sky_orbit(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, res: dict):
             xm = float(np.sum(w * g["x_mas"]) / np.sum(w))
             ym = float(np.sum(w * g["y_mas"]) / np.sum(w))
             se = float(math.hypot(np.sum(w) ** -0.5, 3.5))
-            ax1.errorbar(xm, ym, xerr=se, yerr=se, fmt="o", ms=5.5, color=colors[srv], capsize=2, lw=1.1, zorder=5)
-            ax1.annotate(str(sea), (xm, ym), xytext=(4, 4), textcoords="offset points", fontsize=7.5, color=colors[srv])
+            ax1.errorbar(xm, ym, xerr=se, yerr=se, fmt="o", ms=5.0, color=colors[srv], capsize=2, lw=1.0, alpha=0.88, zorder=5)
+            dx, dy = offsets_left.get((srv, int(sea)), (5, 4))
+            ax1.annotate(str(sea), (xm, ym), xytext=(dx, dy), textcoords="offset points", fontsize=7.5, color=colors[srv], fontweight="bold")
         ax1.scatter([], [], color=colors[srv], s=30, label=f"{srv.upper()} yearly means")
 
     # Mark Gaia epoch span on curve
@@ -127,7 +135,7 @@ def make_sky_orbit(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, res: dict):
     ax1.set_aspect("equal", adjustable="datalim")
     ax1.set_xlabel("East offset from J2017.5 reference (mas)")
     ax1.set_ylabel("North offset (mas)")
-    ax1.set_title("Sky path (2011–2026) — N up, E left", fontsize=10, fontweight="bold")
+    ax1.set_title("Sky path (2012–2026) — N up, E left", fontsize=10, fontweight="bold")
     ax1.grid(True)
     ax1.legend(loc="best", fontsize=7.8, framealpha=0.92)
 
@@ -139,15 +147,19 @@ def make_sky_orbit(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, res: dict):
 
     # Plot yearly PS1 means on the zoomed reflex panel (ZTF has ~25 mas scatter, shown in Left panel)
     sub_ps1 = gr[gr["survey"] == "ps1"]
+    offsets_right = {2012: (6, 5), 2013: (6, 5), 2014: (6, 5)}
+    ps1_max_ext = 0.0
     for sea, g in sub_ps1.groupby("season"):
         w = 1.0 / (g["sig_mas"].to_numpy(float) ** 2)
         xm = float(np.sum(w * g["orb_x"]) / np.sum(w))
         ym = float(np.sum(w * g["orb_y"]) / np.sum(w))
-        se = float(math.hypot(np.sum(w) ** -0.5, 3.5))
+        se = float(math.sqrt(float(np.sum(w) ** -1) + 3.5**2 + 2.5**2))
+        ps1_max_ext = max(ps1_max_ext, abs(xm) + se, abs(ym) + se)
         ax2.errorbar(xm, ym, xerr=se, yerr=se, fmt="o", ms=5.0, color=colors["ps1"], alpha=0.85, capsize=2, lw=1.0, zorder=3)
-        ax2.annotate(str(sea), (xm, ym), xytext=(4, 3), textcoords="offset points", fontsize=7.5, color=colors["ps1"])
+        dx, dy = offsets_right.get(int(sea), (5, 4))
+        ax2.annotate(str(sea), (xm, ym), xytext=(dx, dy), textcoords="offset points", fontsize=7.8, color=colors["ps1"], fontweight="bold")
 
-    pad = max(12.0, 1.45 * max(np.max(np.abs(cyc_e)), np.max(np.abs(cyc_n))))
+    pad = max(16.5, ps1_max_ext + 1.8, 1.5 * max(np.max(np.abs(cyc_e)), np.max(np.abs(cyc_n))))
     ax2.set_xlim(pad, -pad)  # East left
     ax2.set_ylim(-pad, pad)
     ax2.set_aspect("equal")
@@ -254,14 +266,15 @@ def make_companion_mass(res: dict):
     ]
     vmap = [
         ("With dust/CMD prior", "with_photo_distance_prior"),
+        ("Faint metal-poor (0.75 M☉)", "faint_metal_poor_host_0p75_MG5"),
         ("M⁻²·³ mass prior", "prior_salpeter_M_m2p3"),
         ("Ground errors ×2", "ground_errors_2x"),
         ("Gaia errors ×1.5", "gaia_errors_1p5x"),
         ("Odd transits only", "odd_gaia_transits"),
         ("Even transits only", "even_gaia_transits"),
-        ("Drop first year", "drop_first_year_gaia"),
-        ("Drop last year", "drop_last_year_gaia"),
-        ("Host M₁ = 0.85 M☉", "host_mass_0p85_Msun"),
+        ("Drop first 0.9 yr", "drop_first_year_gaia"),
+        ("Gaia after 2016.0 only", "gaia_after_2016p0"),
+        ("Drop last 0.9 yr", "drop_last_year_gaia"),
     ]
     for lbl, key in vmap:
         v = res["variants"][key]

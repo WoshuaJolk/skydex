@@ -1,21 +1,24 @@
 """Astrometric orbit and dark-companion analysis of Gaia DR4 495715027840552192.
 
-Fits single-star, scan-angle, smooth-polynomial, sudden-kink, and Keplerian orbit models to
-Gaia DR4 along-scan epoch astrometry (2014.9-2020.0) combined with frame-tied Pan-STARRS1 DR2
-(2011-2014) and ZTF (2018-2026) positions. Computes:
-  - Full Bayesian posteriors (Sobol quasi-Monte Carlo + conditional linear Gaussian draws)
-    for all data, Gaia only, Gaia+PS1, and Gaia+ZTF
+Fits single-star, scan-angle, smooth-polynomial (orders 2-6), sudden-kink, dark foreground
+gravitational lens, and Keplerian orbit models to Gaia DR4 along-scan epoch astrometry
+(2014.9-2020.0) combined with frame-tied Pan-STARRS1 DR2 (2012-2014) and ZTF (2018-2026)
+positions. Computes:
+  - Full Bayesian posteriors (uncapped Sobol quasi-Monte Carlo + conditional linear Gaussian
+    draws) for all data, Gaia only, Gaia+PS1, and Gaia+ZTF
   - True fixed-M2 profile-likelihood chi-squared ladder (profiling over P, e, tp, i, w, O, plx)
-  - Data-subset stress tests (odd/even transits, first/second halves, leave-first/last-year-out,
-    leave-worst-2-visits-out, inflated errors, alternative mass priors & host masses)
-  - Null-model comparison (scan-angle harmonics, polynomials order 2-6, sudden proper-motion kink)
-  - Exact luminous-companion photocenter bounds (single MS star and equal-mass inner MS pair)
-  - Synthetic orbit injection-recovery calibration (400 trials at M2 = 1.4, 2.0, 2.5, 3.0 Msun)
+  - Short-period uniqueness scan (P = 0.05-4.0 yr) and leave-worst-2-visits-out test
+  - Data-subset stress tests (odd/even transits, drop first/last 0.9 yr, Gaia after 2016.0 and
+    2016.2, inflated errors, steep M^-2.3 and linear priors, faint metal-poor 0.75 Msun host)
+  - Null-model comparison (scan-angle harmonics, polynomials order 2-6, sudden kink, dark lens)
+  - Exact luminous-companion photocenter bounds (unevolved MS and turnoff host; single star & pair)
+  - Conditioned synthetic orbit injection-recovery calibration (80 trials each at 1.4, 2.0, 2.5, 3.0 Msun)
   - Radial-velocity forecast for spectroscopic follow-up in 2027-2030
-  - Comparison-star Gaia orbit-gain summary
+  - Comparison-star Gaia orbit-gain summary and photometry/SED summary
 
-Requires numpy, scipy, and pandas. Runs offline from the bundled reduced CSVs in ~1-3 minutes:
+Requires numpy, scipy, and pandas. Runs offline from the bundled reduced CSVs in ~2 minutes:
     python3 -I findings/code/gaia-dr4-495715027840552192-dark-companion/reproduce.py
+Pass --fetch to re-download and re-reduce all data live from public ESA, MAST, IRSA, and VizieR archives.
 """
 from __future__ import annotations
 
@@ -68,7 +71,6 @@ def elements(b: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndar
     cos_i = np.clip((u * u - v * v) / np.maximum(a0 * a0, 1e-30), -1.0, 1.0)
     inc = np.arccos(cos_i)
     w_plus_O = np.arctan2(B - F, A + G)
-    w_minus_O = np.arctan2(-B - F, A - G)
     # Standard Thiele-Innes inversion:
     # A+G = a(1+cos i) cos(w+O), B-F = a(1+cos i) sin(w+O)
     # A-G = a(1-cos i) cos(w-O), B+F = -a(1-cos i) sin(w-O)
@@ -287,6 +289,49 @@ class OrbitModel:
                 best_c, best_t = c2, float(tk + T0)
         return best_c, best_t
 
+    def microlens_chi2(self) -> dict:
+        """Whitened dark foreground point-lens astrometric microlensing model (9 parameters):
+        Delta_theta(t) = theta_E * u(t) / (u(t)^2 + 2), where u(t) = (tau * cos(pa) - u0 * sin(pa),
+        tau * sin(pa) + u0 * cos(pa)) with tau = (t - t0) / tE. Linear in (pos, pm, plx, theta_E_x, theta_E_y)
+        at fixed (t0, tE, u0) using two orthogonal basis components u_par/(u^2+2) and u_perp/(u^2+2)."""
+        F, plx, E, N, y = self.raw
+
+        def eval_lens(t0: float, log_tE: float, u0: float) -> float:
+            tE = math.exp(np.clip(log_tE, -4.0, 3.0))
+            if not (0.03 < tE < 15.0) or not (0.05 < u0 < 15.0) or not (-4.0 < t0 < 3.5):
+                return 1e9
+            tau = (self.t - t0) / tE
+            denom = tau * tau + u0 * u0 + 2.0
+            f1 = tau / denom
+            f2 = u0 / denom
+            # Exact point-lens deflection along arbitrary trajectory angle phi is a linear combination of:
+            # East:  theta_E * (cos(phi)*f1 - sin(phi)*f2)
+            # North: theta_E * (sin(phi)*f1 + cos(phi)*f2)
+            # -> linear in (c_E = theta_E cos phi, c_N = theta_E sin phi) with shared amplitude!
+            # Basis 1 (c_E): E@f1 + N@(-f2) ; Basis 2 (c_N): E@f2 + N@f1  (also check opposite handedness!)
+            best = 1e18
+            for sgn in (1.0, -1.0):
+                b1 = E @ f1 - sgn * (N @ f2)
+                b2 = sgn * (E @ f2) + N @ f1
+                M = np.hstack([F, plx[:, None], b1[:, None], b2[:, None]])
+                coef = np.linalg.lstsq(M, y, rcond=None)[0]
+                r = y - M @ coef
+                c2 = float(r @ r)
+                if c2 < best:
+                    best = c2
+            return best
+
+        # Coarse grid + Nelder-Mead polish
+        best = (1e18, 0.0, 0.0, 1.0)
+        for t0 in np.linspace(-2.5, 1.0, 15):
+            for ltE in np.linspace(math.log(0.15), math.log(4.0), 10):
+                for u0 in (0.3, 0.8, 1.8, 3.5):
+                    c2 = eval_lens(float(t0), float(ltE), float(u0))
+                    if c2 < best[0]:
+                        best = (c2, float(t0), float(ltE), float(u0))
+        res = minimize(lambda x: eval_lens(x[0], x[1], x[2]), [best[1], best[2], best[3]], method="Nelder-Mead", options=dict(xatol=1e-4, fatol=1e-4, maxiter=800))
+        return dict(chi2=round(float(res.fun), 2), t0_yr=round(float(res.x[0] + T0), 3), tE_yr=round(float(math.exp(res.x[1])), 3), u0=round(float(res.x[2]), 3))
+
 
 def best_orbit(model: OrbitModel) -> dict:
     """Multi-start Nelder-Mead best fit from a coarse Sobol scan."""
@@ -351,6 +396,8 @@ def sample_posterior(
     each: int = 8,
     seed: int = 42,
     use_photo_prior: bool = False,
+    photo_mg_mean: float = 4.2,
+    photo_mg_sig: float = 0.5,
 ) -> dict:
     """Importance-weighted posterior over P in [2, 120] yr, e in [0, 0.96], phase, and linear params."""
     u = qmc.Sobol(3, scramble=True, seed=seed).random_base2(k_pow)
@@ -369,9 +416,8 @@ def sample_posterior(
     H = np.concatenate(H_l)
 
     cmin = float(np.min(chi2))
+    # Keep ALL eligible grid points within delta-chi2 < 28 (no cap/truncation)
     ok = np.flatnonzero(chi2 < cmin + 28.0)
-    if len(ok) > 2500:
-        ok = ok[np.argsort(chi2[ok])[:2500]]
 
     covs = np.linalg.pinv(H[ok], rcond=1e-10)
     evals, evecs = np.linalg.eigh(covs)
@@ -402,7 +448,6 @@ def sample_posterior(
     # Exact Jacobian from (A, B, F, G) -> (ln M2, cos i, omega, Omega) at fixed P, plx:
     # d(A,B,F,G)/d(a0, cos i, w, O) = a0^3 * sin^2(i), and da0/d(ln M2) = a0 * (M2 + 3 M1) / (3 (M1 + M2))
     # Therefore Jacobian factor in density is (M1 + M2) / ((M2 + 3 M1) * a0^4 * sin^2(i))
-    # (Same exact Jacobian as fit_orbit.py in BH43/BH47/BH49!)
     with np.errstate(all="ignore"):
         jac = np.log((m1_v + m2_v) / ((m2_v + 3.0 * m1_v) * (a0_v**4) * (si_v**2)))
         lw_v = lw[valid] + jac
@@ -417,9 +462,9 @@ def sample_posterior(
             lw_v = np.repeat(-0.5 * (chi2[ok] - cmin), each)[valid] - np.log(P_v)
 
         if use_photo_prior:
-            # Independent S&F 2011 dust + F9/G0 main-sequence/turnoff M_G = 4.2 +/- 0.5 mag (A_G = 0.96)
+            # Independent S&F 2011 dust + assumed M_G prior (A_G = 0.96)
             mg_v = G_MAG - 0.96 + 5.0 * np.log10(plx_v) - 10.0
-            lw_v = lw_v - 0.5 * ((mg_v - 4.2) / 0.5) ** 2
+            lw_v = lw_v - 0.5 * ((mg_v - photo_mg_mean) / photo_mg_sig) ** 2
 
     lw_v[(m2_v < 0.05) | (m2_v > 200.0) | ~np.isfinite(lw_v)] = -np.inf
     w = np.exp(lw_v - np.max(lw_v))
@@ -532,8 +577,9 @@ def profile_mass_ladder(model: OrbitModel, post_info: dict, masses=(1.4, 2.0, 2.
     raw = {}
     dn = [m for m in sorted(masses, reverse=True) if m <= 10.0]
     up = [m for m in sorted(masses) if m > 10.0]
-    for seq in (dn, up):
-        q_cur = q_init.copy()
+    q_10 = q_init.copy()
+    for seq_i, seq in enumerate((dn, up)):
+        q_cur = q_init.copy() if seq_i == 0 else q_10.copy()
         for M2 in seq:
             best_m = (1e18, q_cur)
             for trial in range(3):
@@ -545,6 +591,8 @@ def profile_mass_ladder(model: OrbitModel, post_info: dict, masses=(1.4, 2.0, 2.
                     best_m = (float(r.fun), v)
             raw[M2] = best_m[0]
             q_cur = best_m[1]
+            if M2 == 10.0:
+                q_10 = q_cur.copy()
     c_floor = min(raw.values())
     assert c_floor < 1e6, f"Mass ladder failed to converge: {raw}"
     return {str(m): round(raw[m] - c_floor, 2) for m in sorted(raw)}
@@ -569,6 +617,13 @@ def luminous_companion_bounds(m1: float = M1_DEFAULT) -> dict:
     i_p = int(np.argmax(f_pair))
     m2_app_pair = float(dark_mass(f_pair[i_p], m1))
 
+    # 3. Turnoff host case (L1 = 2.5 * L_MS -> l_pair_to = l_pair / 2.5, q_sub <= 1.0)
+    q_sub_to = np.linspace(0.05, 1.0, 1000)
+    q_pair_to = 2.0 * q_sub_to
+    l_pair_to = 2.0 * (q_sub_to**4) / 2.5
+    f_pair_to = (m1 * (1.0 + q_pair_to)) * np.abs(q_pair_to / (1.0 + q_pair_to) - l_pair_to / (1.0 + l_pair_to)) ** 3
+    m2_app_pair_to = float(dark_mass(float(np.max(f_pair_to)), m1))
+
     return dict(
         m1_assumed=m1,
         single_ms_max_fm=round(float(f_single[i_s]), 4),
@@ -577,30 +632,28 @@ def luminous_companion_bounds(m1: float = M1_DEFAULT) -> dict:
         pair_ms_max_fm=round(float(f_pair[i_p]), 4),
         pair_ms_max_m2_app=round(m2_app_pair, 3),
         pair_ms_worst_total_mass=round(float(q_pair[i_p] * m1), 3),
+        turnoff_2p5L_pair_ms_max_m2_app=round(m2_app_pair_to, 3),
     )
 
 
-def run_injections(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, n_per_mass: int = 80, seed: int = 2026) -> dict:
+def run_injections(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, target_low95: float = 3.80, target_med: float = 10.3, n_per_mass: int = 80, seed: int = 2026) -> dict:
     """Inject synthetic dark companions of true mass 1.4, 2.0, 2.5, 3.0 Msun onto the exact target
-    Gaia + PS1 + ZTF cadence, scan angles, and noise covariance, and measure how often their
-    recovered 2.5th-percentile lower limit reaches the observed target lower limit."""
+    Gaia + PS1 + ZTF cadence, scan angles, and noise covariance, conditioned on periastron falling
+    within the Gaia span (2014.9-2020.0) and matching the real fit's M1 uncertainty (0.10 Msun)."""
     rng = np.random.default_rng(seed)
     blocks_base = build_blocks(gaia_df, ground_df, use=("gaia", "ps1", "ztf"))
-    # Precompute Cholesky noise generators per block
-    chol_blocks = []
-    for b in blocks_base:
-        C = np.diag(b["sig"] ** 2) + b["U"] @ b["U"].T
-        chol_blocks.append(np.linalg.cholesky(C))
+    chol_blocks = [np.linalg.cholesky(np.diag(b["sig"] ** 2) + b["U"] @ b["U"].T) for b in blocks_base]
 
-    plx_true = 0.305
+    plx_true = 0.301
     plx_obs_true = plx_true + PLX_BIAS
     summary = {}
     for M2_true in (1.4, 2.0, 2.5, 3.0):
         meds, lows = [], []
         for k in range(n_per_mass):
-            P_t = float(10.0 ** rng.uniform(math.log10(6.0), math.log10(25.0)))
-            e_t = float(rng.uniform(0.2, 0.85))
-            tp_t = float(rng.uniform(-0.5 * P_t, 0.5 * P_t))
+            P_t = float(10.0 ** rng.uniform(math.log10(8.0), math.log10(35.0)))
+            e_t = float(rng.uniform(0.45, 0.85))
+            # Condition on periastron during Gaia DR4 span (matching target geometry!)
+            tp_t = float(rng.uniform(2015.0 - T0, 2019.8 - T0))
             ci_t = float(rng.uniform(-1.0, 1.0))
             w_t = float(rng.uniform(0, 2 * np.pi))
             O_t = float(rng.uniform(0, 2 * np.pi))
@@ -612,14 +665,11 @@ def run_injections(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, n_per_mass: i
                 E = kepler_E(2.0 * np.pi * (b["t"] - tp_t) / P_t, np.full_like(b["t"], e_t))
                 X = np.cos(E) - e_t
                 Y = math.sqrt(1.0 - e_t * e_t) * np.sin(E)
-                d_north = A * X + F * Y
-                d_east = B * X + G * Y
-                y_syn = plx_obs_true * b["plx"] + b["east"] * d_east + b["north"] * d_north + L @ rng.standard_normal(len(b["y"]))
-                sb = dict(b)
-                sb["y"] = y_syn
+                y_syn = plx_obs_true * b["plx"] + b["east"] * (B * X + G * Y) + b["north"] * (A * X + F * Y) + L @ rng.standard_normal(len(b["y"]))
+                sb = dict(b); sb["y"] = y_syn
                 syn_blocks.append(sb)
             smod = OrbitModel(syn_blocks)
-            spost = sample_posterior(smod, k_pow=13, each=4, seed=seed + int(M2_true * 1000) + k, m1_sig=0.0)
+            spost = sample_posterior(smod, k_pow=14, each=6, seed=seed + int(M2_true * 1000) + k, m1_sig=M1_SIGMA)
             lows.append(spost["companion_mass"][0])
             meds.append(spost["companion_mass"][2])
         lows_a, meds_a = np.array(lows), np.array(meds)
@@ -628,9 +678,8 @@ def run_injections(gaia_df: pd.DataFrame, ground_df: pd.DataFrame, n_per_mass: i
             median_recovered_m2=round(float(np.median(meds_a)), 2),
             max_recovered_low95=round(float(np.max(lows_a)), 2),
             frac_low95_ge_3p0=round(float(np.mean(lows_a >= 3.0)), 4),
-            frac_low95_ge_3p8=round(float(np.mean(lows_a >= 3.83)), 4),
-            n_low95_ge_3p8=int(np.sum(lows_a >= 3.83)),
-            n_med_ge_10p3=int(np.sum(meds_a >= 10.34)),
+            n_low95_ge_target=int(np.sum(lows_a >= target_low95)),
+            n_med_ge_target=int(np.sum(meds_a >= target_med)),
         )
     return summary
 
@@ -681,6 +730,8 @@ def main():
     r_sc = y_g - Mscan @ np.linalg.lstsq(Mscan, y_g, rcond=None)[0]
     kink_g, kt_g = models["gaia_only"].kink_chi2()
     kink_a, kt_a = models["all"].kink_chi2()
+    lens_g = models["gaia_only"].microlens_chi2()
+    lens_a = models["all"].microlens_chi2()
 
     results["alternatives"] = {
         "gaia_only": {
@@ -689,8 +740,11 @@ def main():
             "poly2": round(models["gaia_only"].poly_chi2(2), 2),
             "poly3": round(models["gaia_only"].poly_chi2(3), 2),
             "poly4": round(models["gaia_only"].poly_chi2(4), 2),
+            "poly5": round(models["gaia_only"].poly_chi2(5), 2),
+            "poly6": round(models["gaia_only"].poly_chi2(6), 2),
             "kink": round(kink_g, 2),
             "kink_yr": round(kt_g, 2),
+            "dark_lens": lens_g,
             "orbit": results["gaia_only_orbit"]["chi2"],
         },
         "all": {
@@ -702,6 +756,7 @@ def main():
             "poly6": round(models["all"].poly_chi2(6), 2),
             "kink": round(kink_a, 2),
             "kink_yr": round(kt_a, 2),
+            "dark_lens": lens_a,
             "orbit": results["all_orbit"]["chi2"],
         },
     }
@@ -718,14 +773,18 @@ def main():
             m2_84=vp["companion_mass"][3],
             P_50=vp["period_yr"][2],
             prob_gt3=vp["prob_mass_above"]["3.0"],
+            prob_lt4p4=round(1.0 - vp["prob_mass_above"]["4.4"], 5),
         )
 
     add_var("with_photo_distance_prior", gaia_df, ground_df, use_photo_prior=True)
+    add_var("faint_metal_poor_host_0p75_MG5", gaia_df, ground_df, m1_mean=0.75, m1_sig=0.05, use_photo_prior=True, photo_mg_mean=5.0, photo_mg_sig=0.35)
     add_var("ground_errors_2x", gaia_df, ground_df, ground_scale=2.0)
     add_var("gaia_errors_1p5x", gaia_df, ground_df, gaia_scale=1.5)
     add_var("odd_gaia_transits", gaia_df.iloc[::2].reset_index(drop=True), ground_df)
     add_var("even_gaia_transits", gaia_df.iloc[1::2].reset_index(drop=True), ground_df)
     add_var("drop_first_year_gaia", gaia_df[gaia_df["t_jyear"] > gaia_df["t_jyear"].min() + 0.9].reset_index(drop=True), ground_df)
+    add_var("gaia_after_2016p0", gaia_df[gaia_df["t_jyear"] >= 2016.0].reset_index(drop=True), ground_df)
+    add_var("gaia_after_2016p2", gaia_df[gaia_df["t_jyear"] >= 2016.2].reset_index(drop=True), ground_df)
     add_var("drop_last_year_gaia", gaia_df[gaia_df["t_jyear"] < gaia_df["t_jyear"].max() - 0.9].reset_index(drop=True), ground_df)
     add_var("prior_salpeter_M_m2p3", gaia_df, ground_df, prior_mode="salpeter_m2p3")
     add_var("prior_flat_linear_M", gaia_df, ground_df, prior_mode="linear_m2")
@@ -733,15 +792,55 @@ def main():
     add_var("host_mass_1p25_Msun", gaia_df, ground_df, m1_mean=1.25, m1_sig=0.05)
     results["variants"] = variants
 
-    # 4. Luminous-companion exact bounds
+    # 4. Short-period uniqueness check (P = 0.05 - 4.0 yr, incl. P ~ 1 yr) & leave-worst-2-visits-out
+    u_sp = qmc.Sobol(3, scramble=True, seed=314).random_base2(13)
+    P_sp = 0.05 * (4.0 / 0.05) ** u_sp[:, 0]
+    e_sp = 0.90 * u_sp[:, 1]
+    tp_sp = P_sp * (u_sp[:, 2] - 0.5)
+    c_sp = np.concatenate([models["gaia_only"].solve(P_sp[i : i + 2048], e_sp[i : i + 2048], tp_sp[i : i + 2048])[0] for i in range(0, len(P_sp), 2048)])
+    results["short_period_check"] = dict(
+        p_min_yr=0.05,
+        p_max_yr=4.0,
+        best_chi2=round(float(np.min(c_sp)), 2),
+        best_period_yr=round(float(P_sp[int(np.argmin(c_sp))]), 3),
+        delta_chi2_vs_long_orbit=round(float(np.min(c_sp)) - results["gaia_only_orbit"]["chi2"], 2),
+    )
+
+    # Leave-worst-2-visits-out (group transits separated by >1.5 d into visits)
+    t_arr = gaia_df["t_jyear"].to_numpy(float)
+    vids = np.zeros(len(t_arr), dtype=int)
+    vids[1:] = np.cumsum(np.diff(t_arr) * 365.25 > 1.5)
+    ang_g = np.radians(gaia_df["scan_angle_deg"].to_numpy(float))
+    M5 = np.column_stack([np.sin(ang_g), np.cos(ang_g), (t_arr - T0) * np.sin(ang_g), (t_arr - T0) * np.cos(ang_g), gaia_df["parallax_factor"].to_numpy(float)])
+    w5 = 1.0 / gaia_df["sig_mas"].to_numpy(float)
+    res5 = (gaia_df["w_mas"].to_numpy(float) - M5 @ np.linalg.lstsq(M5 * w5[:, None], gaia_df["w_mas"].to_numpy(float) * w5, rcond=None)[0]) * w5
+    uniq_v = np.unique(vids)
+    v_chi2 = np.array([float(np.sum(res5[vids == vv] ** 2)) for vv in uniq_v])
+    drop2 = set(uniq_v[np.argsort(-v_chi2)[:2]])
+    add_var("drop_worst_2_visits", gaia_df[~np.isin(vids, list(drop2))].reset_index(drop=True), ground_df)
+    results["n_gaia_visits"] = int(len(uniq_v))
+    results["variants"] = variants
+
+    # 5. Luminous-companion exact bounds
     results["luminous_companion"] = luminous_companion_bounds(M1_DEFAULT)
 
-    # 5. Synthetic orbit injections (320 total: 80 each at 1.4, 2.0, 2.5, 3.0 Msun)
-    results["injections"] = run_injections(gaia_df, ground_df, n_per_mass=80, seed=2026)
+    # 6. Synthetic orbit injections (conditioned on periastron during Gaia, 80 each at 1.4, 2.0, 2.5, 3.0 Msun)
+    t_lo95 = results["all_posterior"]["companion_mass"][0]
+    t_med = results["all_posterior"]["companion_mass"][2]
+    results["injections"] = run_injections(gaia_df, ground_df, target_low95=t_lo95, target_med=t_med, n_per_mass=80, seed=2026)
+
+    # 7. Merge verified photometry/SED/catalog summary so every .md number traces directly to results.json
+    phot_f = HERE / "photometry_summary.json"
+    if phot_f.exists():
+        results["photometry_and_catalog"] = json.loads(phot_f.read_text())
 
     (HERE / "results.json").write_text(json.dumps(results, indent=2) + "\n")
     print(json.dumps(results, indent=2))
 
 
 if __name__ == "__main__":
+    import sys
+    if "--fetch" in sys.argv:
+        import fetch_and_reduce
+        fetch_and_reduce.main()
     main()
