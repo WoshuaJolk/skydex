@@ -1,0 +1,5 @@
+star,gaia_dr4,survey,record,date,colors,found_in
+TYC 1555-1641-1,4550598084400075392,LAMOST low resolution,ObsID 446107024,2016-03-25,visible light,VizieR V/164 (DR5) and V/162 (DR11)
+TYC 145-2056-1,3324274106936867072,LAMOST medium resolution,ObsID 726216180,2019-02-16,two bands of visible light,VizieR V/162 (DR11)
+TYC 145-2056-1,3324274106936867072,LAMOST medium resolution,ObsID 735516180,2019-03-15,two bands of visible light,VizieR V/162 (DR11)
+TYC 6179-83-1,6256325688666903168,RAVE,ObsID 20040409_1512m17_135,2004-04-09,nearly the same as Gaia's,VizieR III/283 (DR6)

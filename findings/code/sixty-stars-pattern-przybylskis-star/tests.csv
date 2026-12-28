@@ -1,0 +1,26 @@
+half,kind,tried,like,weaker,no,limit fixed before
+practice,Przybylski's Star itself (gives the pattern),1,1,0,0,
+practice,"ordinary, metallic-line, metal-poor, badly fitted stars and fast rotators",85,0,0,85,
+practice,strongest rare-metal stars found by others in 2026,6,0,4,2,
+practice,known magnetic stars rich in strontium chromium europium,15,0,2,13,
+exam,"ordinary stars, sharp lines",30,0,0,30,none like
+exam,"ordinary stars, wide lines",15,0,0,15,none like
+exam,fast rotators,20,0,0,20,none like
+exam,metallic-line stars,8,0,0,8,none like
+exam,metal-poor stars,2,0,0,2,none like
+exam,stars that ESA's program fits badly,10,0,0,10,none like
+exam,faint stars that would pass the first filter,6,0,0,6,
+exam,strongest rare-metal stars found by others in 2026,6,2,3,1,at least 3 like or weaker
+exam,known magnetic stars rich in strontium chromium europium,15,1,0,14,
+exam,whole pattern laid into 30 ordinary stars,120,120,0,0,at least 114 like
+exam,three quarters of the pattern laid in,120,120,0,0,
+exam,half of the pattern laid in,120,0,120,0,
+exam,a quarter of the pattern laid in,120,0,120,0,at least 108 like or weaker
+exam,nothing laid in,120,0,0,120,
+exam,three real relatives made 0.8 strong,135,135,0,0,at least 108 like
+exam,three real relatives made 0.4 strong,135,0,135,0,
+exam,double stars made of two real ones,200,0,0,200,none like and at most 2 weaker
+after the search,"pattern looked for at ten wrong places in 1000 stars called no: 407 that could be judged",4070,0,3,4067,at most 1 like in all 10000 tries
+after the search,"the same: 593 with broad lines, which can't be judged",5930,0,0,5930,
+after the search,"the same on all 4516 stars called no that could be judged, the 407 among them",45160,0,8,45152,none fixed before
+after the search,whole pattern smeared as a spin of ESA's width in 150 stars with broad lines,150,0,95,55,

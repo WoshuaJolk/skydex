@@ -1,0 +1,123 @@
+"""Counts the numbers of the entry again from the tables beside it. Python 3, nothing else. Ends with an error if a number doesn't fit."""
+import csv
+import os
+from collections import Counter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def read(name):
+    with open(os.path.join(HERE, name), newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def check(what, found, expected):
+    print(("ok    " if found == expected else "WRONG ") + what + ": " + str(found))
+    if found != expected:
+        raise SystemExit("expected " + str(expected))
+
+
+stars, weaker, every = read("stars-60.csv"), read("stars-weaker-199.csv"), read("all-stars.csv")
+tests, second = read("tests.csv"), read("second-measurer.csv")
+YES, NONE = "yes", "in none of the lists"
+magnetic = read("magnetic-lists.csv")
+
+print("The search")
+check("stars searched", len(every), 10683)
+check("no star twice", len({r["gaia_dr4"] for r in every}), 10683)
+check("words", dict(Counter(r["word"] for r in every)), {"no": 10424, "weaker": 199, "like": 60})
+for code, stars_in, like, weak, name in (("a", 302, 2, 0, "misread as badly"), ("b", 2421, 47, 155, "a little less, sharp lines"),
+                                         ("c", 5911, 0, 3, "a little less, broad lines"), ("d", 2049, 11, 41, "less badly, wider rule")):
+    words = Counter(r["word"] for r in every if r["list"] == code)
+    check(name + ": stars, like, weaker", (sum(words.values()), words["like"], words["weaker"]), (stars_in, like, weak))
+    if code != "c":
+        print("       in 100: %.1f" % (100 * like / stars_in))
+same60 = {r["gaia_dr4"] for r in stars} == {r["gaia_dr4"] for r in every if r["word"] == "like"}
+same199 = {r["gaia_dr4"] for r in weaker} == {r["gaia_dr4"] for r in every if r["word"] == "weaker"}
+check("both tables name the same 60 and 199 stars", (same60, same199), (True, True))
+
+print("\nThe 60")
+strength = [float(r["strength"]) for r in stars]
+likeness = [float(r["likeness"]) for r in stars]
+check("all at 0.6 or more, likeness 0.7 or more", min(strength) >= 0.6 and min(likeness) >= 0.7, True)
+check("strength at least five times its error", all(float(r["strength"]) >= 5 * float(r["error"]) for r in stars), True)
+check("own test stars among them", sum(r["own_test_star"] == "yes" for r in stars), 3)
+check("at least as strong as Przybylski's Star", sum(s >= 1 for s in strength), 7)
+check("strongest: star, strength, likeness", (stars[0]["star"], strength[0], likeness[0]), ("TYC 1044-474-1", 1.4, 0.732))
+light = [float(r["light_years"]) for r in stars]
+bright = [float(r["g_magnitude"]) for r in stars]
+check("distance in light-years, nearest and farthest", (min(light), max(light)), (707.0, 3325.0))
+check("magnitude, brightest and faintest", (min(bright), max(bright)), (8.58, 12.3))
+
+print("\nKnown before")
+check("of the 60: listed as odd, in none", (sum(r["known_or_suspected_as_odd"] == YES for r in stars), sum(r["known_or_suspected_as_odd"] == NONE for r in stars)), (21, 39))
+check("of the 199: listed as odd, in none", (sum(r["known_or_suspected_as_odd"] == YES for r in weaker), sum(r["known_or_suspected_as_odd"] == NONE for r in weaker)), (111, 87))
+check("of the 199: could not be asked", sum(r["known_or_suspected_as_odd"] == "could not be asked" for r in weaker), 1)
+check("of those in none: south of -10 degrees", sum(r["known_or_suspected_as_odd"] == NONE and float(r["dec_2000"]) < -10 for r in stars), 14)
+lists = read("lists-asked.csv")
+asked = [r for r in lists if not r["how_asked"].startswith("not asked")]
+check("lists asked, not asked", (len(asked), len(lists) - len(asked)), (38, 1))
+BEGINS = {"Gaia DR4": "Gaia DR4's program", "Six papers": "six papers", "Skiff": "Skiff", "Skydex": "Skydex", "VSX": "VSX"}
+
+
+def holds(row, name):
+    return any(part.strip().startswith(name) for part in row["listed_by"].split(";"))
+
+
+for r in asked:
+    begin = next((BEGINS[b] for b in BEGINS if r["list"].startswith(b)), r["list"].split(" (")[0])
+    check("in " + begin + ": of the 60, of the 199", (sum(holds(s, begin) for s in stars), sum(holds(s, begin) for s in weaker)), (int(r["of_the_60"]), int(r["of_the_199"])))
+for names, number in ((("Ghazaryan",), 2), (("Netopil", "Bernhard"), 3), (("Glagolevskij",), 2), (("Hümmerich", "Labadie"), 0), (("Flanagan", "Ceballos"), 6),
+                      (("Rustem", "Bychkov", "Bagnulo", "Kochukhov", "Didelon"), 1), (("Chen and others 2017", "Renson and Catalano"), 1), (("Sikora", "Faltova"), 0)):
+    check("of the 60 in " + " or ".join(names), sum(any(holds(s, n) for n in names) for s in stars), number)
+check("a list is named for every known star and for no other", all((r["known_or_suspected_as_odd"] == YES) == bool(r["listed_by"]) for r in stars + weaker), True)
+
+print("\nLists of magnetic stars, matched with all stars searched")
+words = {r["gaia_dr4"]: r["word"] for r in every}
+flanagan = {r["gaia_dr4"] for r in magnetic if r["list"].startswith("Flanagan")}
+check("Flanagan's stars among ours, by word", dict(sorted(Counter(words[g] for g in flanagan).items())), {"like": 5, "weaker": 33})
+group = {r["gaia_dr4"]: r["list"] for r in every}
+size, hit = Counter(group.values()), Counter(group[r["gaia_dr4"]] for r in every if r["word"] != "no")
+check("hits expected among them without any link, by the share of hits in each group", round(sum(hit[group[g]] / size[group[g]] for g in flanagan), 1), 3.0)
+for name, expected in (("Chen", {"like": 2, "no": 19, "weaker": 9}), ("Shi", {"no": 23, "weaker": 5}), ("Ceballos", {"like": 1, "weaker": 2})):
+    these = {r["gaia_dr4"] for r in magnetic if r["list"].startswith(name)}
+    check(name + "'s stars among ours, by word", dict(sorted(Counter(words[g] for g in these).items())), expected)
+
+print("\nThe second measurer, without names")
+check("the 60", dict(Counter(r["second_measurer"] for r in stars)), {"same": 54, "weaker": 6})
+six = sorted(float(r["strength"]) for r in stars if r["second_measurer"] == "weaker")
+check("our strength for the six", (six[0], six[-1]), (0.617, 0.665))
+key = {(r["gaia_dr4"], r["word"]) for r in second}
+check("the same words in both tables", all((r["gaia_dr4"], r["second_measurer"]) in key for r in stars), True)
+for part in "123":
+    here = [r for r in second if r["part"] == part]
+    strong = [r["word"] for r in here if r["what_it_was"] in ("planted 1.00", "planted 0.65")]
+    plain = [r["word"] for r in here if r["what_it_was"] == "ordinary"]
+    check("part %s: stronger planted ones seen, ordinary ones taken for one" % part, (sum(w != "no" for w in strong), len(strong), sum(w != "no" for w in plain), len(plain)), (10, 10, 0, 10))
+
+print("\nTests with known stars and planted patterns")
+for r in tests:
+    n = int(r["tried"])
+    if n != int(r["like"]) + int(r["weaker"]) + int(r["no"]):
+        raise SystemExit("sum wrong: " + r["kind"])
+    print("       %-16s %-90s %5d: %s like, %s weaker, %s no" % (r["half"], r["kind"], n, r["like"], r["weaker"], r["no"]))
+check("known stars, practice and exam", tuple(sum(int(r["tried"]) for r in tests if r["half"] == h and "laid" not in r["kind"] and "made" not in r["kind"]) for h in ("practice", "exam")), (107, 112))
+plain = [r for r in tests if r["half"] == "exam" and r["limit fixed before"] == "none like" and "double" not in r["kind"]]
+check("ordinary and other odd stars of the exam, like", (sum(int(r["tried"]) for r in plain), sum(int(r["like"]) for r in plain)), (85, 0))
+
+print("\nHow often an ordinary star would slip in (95 percent)")
+judged = 302 + 2421 + 2049
+wrong = next(r for r in tests if "wrong places" in r["kind"])
+broad = next(r for r in tests if r["kind"].startswith("the same: 593"))
+tries = int(wrong["tried"])
+check("tries at wrong places: in stars that could be judged, with broad lines", (tries, int(broad["tried"])), (4070, 5930))
+share = 1 - 0.05 ** (1 / tries)  # none "like" in so many tries
+check("as planned: of %d stars that could be judged, like by chance, at most" % judged, round(share * judged, 1), 3.5)
+repeat = next(r for r in tests if "all 4516 stars" in r["kind"])
+tries = int(repeat["tried"])
+check("afterwards: stars called no that could be judged, tries", (sum(r["word"] == "no" and r["list"] != "c" for r in every), tries), (4516, 45160))
+share = 1 - 0.05 ** (1 / tries)
+check("afterwards: like by chance, at most; weaker by chance, about", (round(share * judged, 1), round(int(repeat["weaker"]) / tries * judged)), (0.3, 1))
+other = 1 - 0.05 ** (1 / 85)  # none "like" among 85 other stars
+check("other odd stars: at most in 100, at most among all", (round(100 * other, 1), round(other * judged)), (3.5, 165))
+print("\nAll numbers fit.")

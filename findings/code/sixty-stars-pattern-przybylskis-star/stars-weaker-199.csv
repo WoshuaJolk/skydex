@@ -1,0 +1,200 @@
+star,other_name,gaia_dr4,tic,ra_2000,dec_2000,g_magnitude,light_years,found_in,strength,error,likeness,second_measurer,second_measurer_strength,known_or_suspected_as_odd,listed_by
+TYC 4068-933-1,,476491853735678080,84585729,062.89375,+63.54346,10.79,1385,"a little less, sharp lines",0.742,0.009,0.648,,,in none of the lists,
+TYC 3680-1369-1,,425947166773543424,445318910,013.53325,+58.72187,10.15,1153,"a little less, sharp lines",0.597,0.011,0.788,same,0.62,yes,"Gaia DR4's program, chemically peculiar; Flanagan 2026b; Chen and others 2026 (LAMOST) CP2"
+TYC 8979-339-1,,6053784136360756992,311595293,185.80410,-63.27555,10.34,1470,"a little less, sharp lines",0.595,0.015,0.64,,,yes,Chojnowski and others 2019 (magnetic fields)
+TYC 2850-263-1,,335694918734166144,67663211,043.25910,+39.92021,9.654,822,"less badly, wider rule",0.594,0.014,0.84,weaker,0.58,yes,"Renson and Manfroid 2009; Bernhard and others 2020; Skiff, type ApSrCrEu: (1983AJ.....88.1182B)"
+TYC 1761-772-1,,105728320868135808,118247716,030.87030,+26.53721,8.403,526,"less badly, wider rule",0.591,0.006,0.886,same,0.63,yes,"Gaia DR4's program, chemically peculiar; Qin and others 2019 (Am stars, LAMOST); Skiff, type A4pSrEuCr (1979RA......9..479C); Skiff, type A2pSrSi (1999A&AS..137..451G)"
+TYC 469-3627-1,,4288869924211306368,114556776,290.74590,+02.15899,10.00,837,"a little less, sharp lines",0.587,0.013,0.824,,,in none of the lists,
+TYC 2336-1099-1,,333402303847280896,139508447,039.48552,+37.01544,9.848,1559,"a little less, sharp lines",0.581,0.009,0.783,,,yes,"VSX, class ACV|roAm|roAp|SXARI"
+TYC 5381-1156-1,,3052328807969520512,125346019,105.60860,-08.07485,10.03,1251,"a little less, sharp lines",0.581,0.021,0.732,,,in none of the lists,
+TYC 2376-2023-1,,172297118501810816,408301570,066.01409,+31.99769,10.34,2440,"less badly, wider rule",0.58,0.011,0.889,weaker,0.54,in none of the lists,
+TYC 2445-1933-1,,939845943669672704,165052884,104.82254,+35.07675,9.091,579,"less badly, wider rule",0.573,0.008,0.937,,,yes,"six papers, by TIC number"
+TIC 366690758,,4299366446326283008,366690758,302.56912,+09.25952,10.86,2335,"a little less, sharp lines",0.573,0.015,0.694,,,in none of the lists,
+TYC 7139-140-1,,5643153308272760320,56785658,127.36901,-31.98134,10.61,1807,"a little less, sharp lines",0.568,0.011,0.824,,,yes,Flanagan 2026b
+TYC 7385-326-1,,4041441595634530304,112647229,266.94098,-35.25954,11.06,1939,"a little less, sharp lines",0.564,0.018,0.904,,,in none of the lists,
+TYC 120-185-1,,3319262949550602624,158702770,087.08854,+03.08779,11.41,1916,"a little less, sharp lines",0.561,0.016,0.784,weaker,0.54,yes,Chojnowski and others 2019 (magnetic fields)
+TYC 7672-666-1,,5520986399516411008,81712530,123.45209,-43.54720,11.03,2212,"a little less, sharp lines",0.561,0.018,0.849,,,yes,Flanagan 2026b
+TYC 7404-3550-1,,4037608393222825856,331601058,272.58125,-37.42495,11.08,2141,"a little less, sharp lines",0.544,0.025,0.702,,,in none of the lists,
+TYC 9444-1774-1,,5801349666880034048,343575978,269.78310,-75.79879,9.339,975,"a little less, sharp lines",0.543,0.007,0.861,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, chemically peculiar; Netopil and others 2017; Skiff, type ApSrEuCr: (1975MSS...C01....0H)"
+TYC 8173-116-1,,5324360872552319616,126739767,136.89710,-50.07547,10.43,1702,"a little less, sharp lines",0.542,0.012,0.827,weaker,0.51,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, magnetic, spotted; Netopil and others 2017; Bernhard and others 2015; Skiff, type Ap:Eu:Cr:Sr: (1978MSS...C02....0H); Skydex: roap-tess-200s-renson"
+TYC 9343-1659-1,,6382281755014375552,421919808,342.35940,-72.73783,10.99,1821,"a little less, sharp lines",0.54,0.018,0.698,,,yes,Flanagan 2026b
+TYC 510-339-1,,4231484660005324416,375889072,308.36011,+00.98166,9.974,1712,"a little less, sharp lines",0.536,0.013,0.707,,,yes,"Renson and Manfroid 2009; VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Rustem and others 2023 (magnetic stars); Skiff, type ApSrEu (1981AJ.....86..553B)"
+TYC 6732-1021-1,,6273253112555779712,422528693,215.76989,-23.64623,11.03,2044,"a little less, sharp lines",0.534,0.017,0.892,weaker,0.59,in none of the lists,
+TYC 2699-3076-1,,1870356350740411008,100406845,310.92420,+35.77055,11.12,2063,"a little less, sharp lines",0.534,0.024,0.786,,,in none of the lists,
+TYC 3132-1679-1,,2106134455951549824,158275114,286.61479,+44.84261,10.19,1583,"a little less, sharp lines",0.531,0.013,0.808,,,yes,"Renson and Manfroid 2009; Shang and others 2022 (LAMOST); Skiff, type A5p (1952ApJ...116..592M); Skiff, type kA3hA5mA8 SiEu (2016AJ....151...13G)"
+TYC 1834-100-1,,147316008158900736,150173160,070.63718,+24.86479,10.69,698,"a little less, sharp lines",0.52,0.017,0.912,,,yes,"Renson and Manfroid 2009; Shang and others 2022 (LAMOST); Skiff, type A2p (1968AbaOB..38...93M)"
+TYC 6445-487-1,,5060945305604660864,144463745,049.07521,-28.18915,10.38,1554,"a little less, sharp lines",0.518,0.011,0.778,,,in none of the lists,
+TYC 9292-1545-1,,6433476734391333376,325014410,283.23178,-68.72060,11.41,2339,"a little less, sharp lines",0.518,0.018,0.86,,,yes,Flanagan 2026c
+TYC 7644-705-1,,5585476329889802112,174148197,113.88783,-38.22237,11.01,1777,"a little less, sharp lines",0.514,0.017,0.859,,,yes,Flanagan 2026b
+TYC 2874-738-1,,238477307497102208,65199914,053.27237,+43.66231,11.89,3275,"a little less, sharp lines",0.513,0.026,0.692,,,yes,"Shang and others 2022 (LAMOST); Qin and others 2019 (Am stars, LAMOST)"
+TYC 2423-267-1,,3450245983062564736,353467483,090.25487,+32.24829,10.80,1826,"a little less, sharp lines",0.512,0.014,0.713,,,yes,"Shang and others 2022 (LAMOST); Chojnowski and others 2019 (magnetic fields); Yang and others 2024 (LAMOST, candidate)"
+TYC 5971-1088-1,,2932934180335674240,80395299,105.45939,-18.81103,10.26,1563,"a little less, sharp lines",0.51,0.015,0.771,,,yes,Flanagan 2026c
+TYC 8292-297-1,,5900230293781505152,288967834,224.24850,-52.08303,11.81,2053,"a little less, sharp lines",0.504,0.027,0.848,,,in none of the lists,
+TYC 9468-247-1,,6361864751800095232,318007796,303.48485,-78.87840,9.872,945,"a little less, sharp lines",0.503,0.009,0.864,,,yes,"Renson and Manfroid 2009; VSX, class roAp; Gaia DR4's program, chemically peculiar; Rustem and others 2023 (magnetic stars); Bychkov and others 2009; Bagnulo and others 2015; Skiff, type ApEuSr (1975MSS...C01....0H)"
+TYC 6519-1018-1,,2895699734454635520,172120780,098.25065,-28.19067,11.26,2641,"a little less, sharp lines",0.501,0.018,0.727,,,yes,Flanagan 2026b
+TYC 4822-3057-1,,3101535453699831680,33198022,105.81795,-04.61178,11.34,2693,"a little less, sharp lines",0.501,0.031,0.636,,,in none of the lists,
+TYC 1069-171-1,,4318429194857788800,341898579,295.58515,+14.93244,10.06,1198,"a little less, sharp lines",0.499,0.024,0.797,,,in none of the lists,
+TYC 1309-2677-1,,3403731830844694144,353888766,082.87015,+21.80923,10.84,923,"less badly, wider rule",0.495,0.013,0.928,weaker,0.48,yes,"Yang and others 2024 (LAMOST, candidate)"
+TYC 7467-563-1,,6694942351822757504,290477903,306.07266,-37.08256,10.76,2018,"a little less, sharp lines",0.495,0.017,0.678,weaker,0.43,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar; Skiff, type ApSi (1982MSS...C03....0H)"
+TYC 5975-2798-1,,2928885400570874880,79693324,104.65513,-21.50459,10.71,1721,"a little less, sharp lines",0.49,0.014,0.711,,,yes,Flanagan 2026b
+TYC 9297-2282-1,,5809733546123149312,294679218,266.90301,-71.67081,10.69,1996,"a little less, sharp lines",0.489,0.011,0.875,,,yes,Flanagan 2026b
+TYC 4031-2966-1,,509775616904752384,389976421,023.59342,+60.12211,11.72,2449,"a little less, sharp lines",0.486,0.019,0.769,,,in none of the lists,
+TYC 3993-1662-1,,2010099159022857600,428317346,344.54761,+57.47140,11.73,2408,"a little less, sharp lines",0.485,0.026,0.801,weaker,0.51,yes,Flanagan 2026c
+TYC 3624-1704-1,,1983671950364703872,200609705,339.51527,+46.94612,11.64,3112,"a little less, sharp lines",0.483,0.02,0.857,,,in none of the lists,
+TIC 372351911,,446740409118516608,372351911,050.01888,+54.07978,11.75,1290,"a little less, sharp lines",0.475,0.022,0.889,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 3194-1727-1,,1971638242287392000,139215573,320.96503,+44.96258,11.76,2834,"a little less, sharp lines",0.475,0.025,0.756,,,in none of the lists,
+TYC 633-684-1,,73512698893638400,337026521,032.21691,+12.04301,10.47,1236,"a little less, sharp lines",0.471,0.015,0.809,,,in none of the lists,
+TYC 3692-2718-1,,505587027354513280,370603865,027.21304,+56.64370,10.84,2096,"a little less, sharp lines",0.47,0.012,0.735,,,in none of the lists,
+TIC 302087877,,341048131612944256,302087877,040.67815,+45.62242,11.98,3121,"a little less, sharp lines",0.47,0.031,0.691,,,yes,"Hümmerich and others 2020 (LAMOST); VSX, class ACV; Labadie-Bartz and others 2023"
+TYC 3398-1286-1,,991076008634779648,335457083,101.44164,+49.07991,8.394,565,"less badly, wider rule",0.469,0.008,0.872,weaker,0.40,yes,"VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar"
+TYC 2802-690-1,,375033078249501824,283427157,012.79301,+41.19790,9.870,1108,"a little less, sharp lines",0.465,0.013,0.821,weaker,0.48,yes,"Renson and Manfroid 2009; Rustem and others 2023 (magnetic stars); Chen and others 2017 (Ap and Am stars); Bychkov and others 2021; Bychkov and others 2009; Bychkov and others 2003; Skiff, type ApSrCrEu (1985AJ.....90..341B)"
+TYC 8716-26-1,,5930427590404196352,221531121,248.45911,-54.54863,10.71,1825,"a little less, sharp lines",0.462,0.019,0.925,,,in none of the lists,
+TYC 2662-32-1,,2046455400041029248,21848090,292.47752,+33.93529,10.32,1307,"a little less, sharp lines",0.459,0.016,0.807,,,yes,"Gaia DR4's program, chemically peculiar; Flanagan 2026b; Skydex: roap-tess-200s-gaia-ap"
+TYC 6325-1591-1,,6864391898413850496,242008285,299.17642,-22.00516,10.23,1484,"a little less, sharp lines",0.456,0.014,0.827,,,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar; Skiff, type FpSrCrEu (1973AJ.....78..687B); Skydex: roap-tess-200s-renson"
+TYC 2846-1148-1,,142281206977154432,68043508,044.20232,+37.65389,11.34,2605,"a little less, sharp lines",0.455,0.026,0.712,,,in none of the lists,
+TYC 8235-2820-1,,6131813659047773312,72563061,187.88779,-47.03823,11.31,2433,"a little less, sharp lines",0.451,0.019,0.797,weaker,0.48,yes,Flanagan 2026b
+TYC 5113-363-1,,4259798939875545600,174781145,279.52180,-01.73273,9.690,1033,"less badly, wider rule",0.45,0.008,0.8,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 188-700-1,,3137598923996461056,271369250,117.33123,+05.26439,11.13,2475,"a little less, sharp lines",0.45,0.02,0.814,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Yang and others 2024 (LAMOST, candidate); Qin and others 2019 (Am stars, LAMOST); Labadie-Bartz and others 2023; Shi and others 2023 (LAMOST)"
+TYC 4068-872-1,,476604102702200320,84345014,061.95925,+63.66470,11.67,2104,"a little less, sharp lines",0.447,0.015,0.81,,,in none of the lists,
+TYC 9297-2088-1,,5809725265425979776,294769049,268.01057,-71.69014,9.335,878,"less badly, wider rule",0.443,0.007,0.867,weaker,0.41,yes,"Renson and Manfroid 2009; VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Skiff, type ApSrEuCr: (1975MSS...C01....0H); Skydex: roap-tess-200s-renson"
+TYC 3634-177-1,,1986050056579136512,252560309,345.28969,+50.67990,10.74,1143,"less badly, wider rule",0.443,0.011,0.942,weaker,0.47,yes,"Yang and others 2024 (LAMOST, candidate); Lu and others 2025 (LAMOST); Skydex: tyc-3634-177-1-przybylski-cousins"
+TYC 3629-289-1,,1989516198270830336,66353786,341.14047,+50.55751,11.14,1666,"less badly, wider rule",0.443,0.016,0.902,,,yes,Flanagan 2026c
+TYC 7834-1837-1,,6003424751432168320,161056701,227.79066,-43.84191,11.10,1294,"less badly, wider rule",0.442,0.015,0.907,,,in none of the lists,
+TYC 2904-184-1,,195193344342077824,368533918,079.53829,+42.30709,11.42,2102,"a little less, sharp lines",0.442,0.027,0.783,,,in none of the lists,
+TIC 81755576,,467247641008040064,81755576,047.51135,+64.83840,12.58,2263,"a little less, sharp lines",0.436,0.026,0.985,,,in none of the lists,
+TYC 1098-2310-1,,1751793125680441728,376783749,312.22076,+11.31883,11.75,2563,"a little less, sharp lines",0.432,0.027,0.739,,,yes,Flanagan 2026c
+TYC 8197-278-1,,5367195783984500608,146236900,157.94603,-46.04168,11.26,1423,"less badly, wider rule",0.428,0.018,0.835,weaker,0.38,yes,Skydex: galah-dr4-four-przybylski-star-analogs
+TIC 331321321,,413743236234890112,331321321,017.72178,+58.44545,12.25,3474,"a little less, sharp lines",0.428,0.031,0.699,weaker,0.38,in none of the lists,
+TYC 5146-1522-1,,4235031856325684224,251665581,296.42128,-01.66081,10.21,862,"a little less, sharp lines",0.425,0.015,0.825,weaker,0.41,yes,Skydex: galah-dr4-seven-przybylski-star-analogs
+Gaia DR4 500287724903711616,,500287724903711616,,,,,,"a little less, sharp lines",0.423,0.015,0.727,,,yes,Flanagan 2026b
+TIC 88155783,,4111240281763655808,88155783,261.66467,-24.22264,11.95,1333,"a little less, sharp lines",0.421,0.024,0.861,,,in none of the lists,
+TYC 8685-1638-1,,5881666139496387328,35905913,225.01623,-55.05001,8.722,566,"a little less, sharp lines",0.42,0.007,0.866,weaker,0.39,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar; Skiff, type ApEuSrCr (1975MSS...C01....0H)"
+TYC 9268-1267-1,,5794565336546795904,426008282,236.91705,-72.68516,10.26,1421,"a little less, sharp lines",0.42,0.013,0.876,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: bps-cs-22959-0126-and-ree-ap-r2-survey"
+TYC 2711-360-1,,1855327504246760960,117393873,319.89380,+34.57374,11.68,2504,"a little less, sharp lines",0.419,0.023,0.725,weaker,0.45,in none of the lists,
+TYC 819-736-1,,590171902819968768,311967154,138.71647,+08.43520,9.807,1186,"a little less, sharp lines",0.413,0.011,0.885,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Labadie-Bartz and others 2023"
+TYC 2750-286-1,,1886560162817247616,305927289,346.10534,+30.94076,9.539,1099,"a little less, sharp lines",0.41,0.008,0.823,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 897-269-1,,3742621518049484032,282794409,199.51025,+13.00012,8.547,708,"a little less, sharp lines",0.408,0.007,0.772,,,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar; Rustem and others 2023 (magnetic stars); Bychkov and others 2009; Didelon 1983; Skiff, type A2p (1969AJ.....74..139P); Skiff, type kA2hA7mF0(IV) EuSr (2020AJ....160...52M)"
+TYC 4073-499-1,,477154206410654208,84983002,065.08804,+64.86321,11.47,1303,"a little less, sharp lines",0.407,0.012,0.816,,,in none of the lists,
+TYC 1442-1706-1,,3925047058490310144,86178367,180.52642,+15.34489,10.16,1144,"less badly, wider rule",0.404,0.016,0.826,,,yes,"Chojnowski and others 2019 (magnetic fields); Skiff, type A5pEuSr (arXiv:1903.01514)"
+TYC 8646-1371-1,,6077730090845277952,422084838,188.84552,-53.09343,11.44,2400,"a little less, sharp lines",0.399,0.02,0.761,weaker,0.36,in none of the lists,
+TYC 2380-594-1,,176314665270306944,286560742,065.93585,+35.12787,10.20,1118,"a little less, sharp lines",0.397,0.014,0.807,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Yang and others 2024 (LAMOST, candidate); Labadie-Bartz and others 2023; Shi and others 2023 (LAMOST)"
+TYC 2131-730-1,,2036246090977694720,403415357,288.51245,+26.58656,11.33,2145,"a little less, sharp lines",0.396,0.02,0.853,,,in none of the lists,
+TYC 4021-632-1,,522933266397424000,444498069,014.70293,+62.68229,11.19,1934,"a little less, sharp lines",0.393,0.017,0.738,,,yes,"Chojnowski and others 2019 (magnetic fields); Ceballos Rastello 2026; Skiff, type A2:pEu (arXiv:1903.01514)"
+TIC 309609657,,212547902734055168,309609657,081.04429,+48.04669,11.40,2071,"a little less, sharp lines",0.39,0.025,0.764,,,yes,"Shang and others 2022 (LAMOST); Qin and others 2019 (Am stars, LAMOST)"
+TYC 8650-292-1,,6073031568414515200,272063039,187.42396,-54.89588,11.20,2272,"a little less, sharp lines",0.383,0.017,0.778,,,yes,Flanagan 2026b
+TYC 4813-1013-1,,3099299085713407744,123844931,103.44831,-06.91956,10.80,1787,"a little less, sharp lines",0.382,0.02,0.768,,,yes,Flanagan 2026c
+TYC 6545-3211-1,,5616066083409896960,66432284,109.31488,-26.72051,10.03,1354,"a little less, sharp lines",0.379,0.012,0.767,,,yes,"Gaia DR4's program, chemically peculiar; Flanagan 2026b; Skydex: roap-tess-200s-gaia-ap"
+TYC 6663-345-1,,3484665335576172032,398244587,172.95460,-28.45853,11.25,1851,"a little less, sharp lines",0.377,0.024,1.014,weaker,0.33,yes,Flanagan 2026b
+TYC 7090-724-1,,5604624153087713920,97495946,106.87246,-30.70205,10.58,1885,"a little less, sharp lines",0.374,0.012,0.668,,,yes,"Gaia DR4's program, chemically peculiar; Flanagan 2026b; Skydex: roap-tess-200s-gaia-ap"
+TYC 7119-340-1,,5594560838563545984,151617593,119.12397,-31.80260,11.18,1792,"a little less, sharp lines",0.372,0.019,0.69,,,in none of the lists,
+TYC 5944-2490-1,,2917951719495811968,123925509,090.98935,-20.86847,9.420,1135,"a little less, sharp lines",0.37,0.007,0.768,,,yes,"Renson and Manfroid 2009; VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Skiff, type ApSrEuCr (1988MSS...C04....0H); Skiff, type ApSrCr (1973AJ.....78..687B)"
+TYC 7663-3789-1,,5534875980148704768,132930001,120.31504,-39.48407,11.58,2873,"a little less, sharp lines",0.37,0.026,0.664,,,in none of the lists,
+TYC 2364-1337-1,,219877281604090496,26535713,057.45382,+35.60019,9.472,837,"a little less, sharp lines",0.368,0.013,0.83,weaker,0.34,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, chemically peculiar; Rustem and others 2023 (magnetic stars); Skiff, type ApSiSr (1977AJ.....82..598G); Skiff, type A2.4pSrCrEu (1985AISAO..20....3K); Skiff, type A2IIp (1985CBVMS.C......0V)"
+Gaia DR4 205138053361663104,,205138053361663104,,,,,,"a little less, sharp lines",0.367,0.028,0.998,,,could not be asked,
+TYC 4867-1458-1,,3073180805461599360,149668224,129.75396,-01.98084,10.65,1969,"a little less, sharp lines",0.365,0.016,0.798,,,in none of the lists,
+TYC 7893-275-1,,5957714651522754176,470232478,267.29283,-41.34074,10.63,1331,"a little less, sharp lines",0.363,0.02,0.891,,,in none of the lists,
+TYC 7877-874-1,,5965686179489237760,381102790,257.25891,-42.22202,11.03,1896,"a little less, sharp lines",0.354,0.021,0.701,,,in none of the lists,
+TYC 3689-711-1,,456419994097982592,374777515,031.74042,+54.65876,10.94,2022,"a little less, sharp lines",0.353,0.02,0.825,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 6377-108-1,,6826581862493302912,102185539,331.10030,-16.86407,10.67,1622,"a little less, sharp lines",0.352,0.021,0.714,,,in none of the lists,
+TYC 4302-93-1,,537429670065372928,373057595,000.05595,+72.40747,10.59,1741,"a little less, sharp lines",0.349,0.013,0.763,,,yes,Flanagan 2026b
+TYC 2195-907-1,,1847465583783854976,15177108,321.97907,+27.40440,9.650,1287,"less badly, wider rule",0.348,0.008,0.724,weaker,0.34,yes,"VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar"
+TYC 5378-1363-1,,3098767643636505216,119546219,100.73963,-08.77333,11.22,1931,"a little less, sharp lines",0.347,0.019,0.86,,,in none of the lists,
+TYC 2263-195-1,,2874001284792684800,283883787,002.14301,+32.20152,11.62,2535,"a little less, sharp lines",0.345,0.022,0.679,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Qin and others 2019 (Am stars, LAMOST); Labadie-Bartz and others 2023"
+TYC 1935-483-1,,683752406908777216,95694328,122.05263,+27.28413,11.07,1838,"a little less, sharp lines",0.338,0.021,0.761,,,yes,Chen and others 2026 (LAMOST) CP2
+TIC 314747848,,4517809616896133760,314747848,285.56425,+19.37634,12.03,1922,"a little less, sharp lines",0.335,0.026,0.726,,,in none of the lists,
+TYC 3699-2151-1,,464999101067429504,245418130,038.70609,+59.08119,11.30,1829,"a little less, sharp lines",0.334,0.015,0.7,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, magnetic, spotted; Ceballos Rastello 2026; Skiff, type A5p (1985CBVMS.C......0V)"
+TYC 3414-366-1,,935436665820733312,252980390,121.41210,+51.35570,10.29,1080,"a little less, sharp lines",0.333,0.011,0.843,,,yes,"Shang and others 2022 (LAMOST); Chojnowski and others 2019 (magnetic fields); VSX, class ACV; Gaia DR4's program, chemically peculiar; Qin and others 2019 (Am stars, LAMOST)"
+TYC 6514-894-1,,2899237653632854272,37995169,094.68651,-28.03819,11.09,1630,"a little less, sharp lines",0.333,0.016,0.82,,,in none of the lists,
+TYC 5604-895-1,,6266661407206291328,386889053,233.72790,-12.70008,11.33,2361,"a little less, sharp lines",0.332,0.026,0.682,,,in none of the lists,
+TYC 6852-1125-1,,4051963960711547008,51209831,276.13388,-26.83344,10.86,1507,"a little less, sharp lines",0.331,0.027,0.614,,,in none of the lists,
+TYC 473-2558-1,,4292509307724877184,391593418,291.26404,+03.94341,9.357,1031,"a little less, sharp lines",0.33,0.012,0.639,,,yes,"Renson and Manfroid 2009; VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Rustem and others 2023 (magnetic stars); Bychkov and others 2009; Skiff, type ApCrEu (1964PASP...76..119C)"
+TYC 6542-1754-1,,5616563990375518208,107625792,111.32732,-25.61875,11.00,1551,"less badly, wider rule",0.323,0.012,0.793,weaker,0.30,in none of the lists,
+TYC 8250-398-1,,6085308406001657344,258522734,196.68854,-47.90980,11.58,1995,"a little less, sharp lines",0.322,0.023,0.814,weaker,0.30,in none of the lists,
+TYC 7074-2004-1,,2894067131484448896,51995191,098.42390,-30.68180,10.50,1710,"a little less, sharp lines",0.321,0.012,0.625,,,in none of the lists,
+TYC 4339-69-1,,544513930860259968,418247527,054.96359,+73.19203,11.26,1741,"less badly, wider rule",0.315,0.018,0.808,,,in none of the lists,
+TYC 7091-576-1,,5583871347849913472,52274771,099.72856,-31.89485,11.64,2841,"a little less, sharp lines",0.315,0.023,0.735,,,in none of the lists,
+TYC 6553-3502-1,,5614773671905860736,141516911,117.29445,-23.86968,9.860,2142,"a little less, sharp lines",0.314,0.013,0.702,,,yes,"VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar"
+TYC 1423-832-1,,624529991920759936,171578696,156.51672,+19.40145,8.927,810,"a little less, sharp lines",0.31,0.008,0.75,weaker,0.29,in none of the lists,
+TYC 669-15-1,,3293383228971809024,356792649,068.86602,+09.28376,11.81,1812,"a little less, sharp lines",0.308,0.021,0.814,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 8601-3352-1,,5353922617077113216,458334294,159.71487,-54.02372,11.10,2166,"a little less, sharp lines",0.307,0.021,0.658,,,yes,Flanagan 2026c
+TYC 7720-2051-1,,5414284740270592000,101919830,153.58062,-44.70760,10.90,1612,"a little less, sharp lines",0.306,0.013,0.79,weaker,0.32,in none of the lists,
+TYC 5469-572-1,,5690214291421074560,405485067,143.68356,-12.60707,9.042,841,"a little less, broad lines",0.305,0.01,0.696,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, chemically peculiar; Netopil and others 2017; Bernhard and others 2015; Skiff, type ApSrEu: (1981AJ.....86..553B)"
+TIC 302602874,,712924065301624832,302602874,133.84252,+32.71008,10.97,1909,"a little less, sharp lines",0.304,0.02,1.241,,,yes,"VSX, class roAp; Skydex: gaia-dr4-tess-three-uncatalogued-roap-stars"
+TYC 7872-694-1,,5969751585051316224,338852956,253.24279,-40.29637,10.19,1380,"a little less, sharp lines",0.3,0.017,0.655,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 3388-1900-1,,995325926018514432,470949994,096.47868,+51.87603,9.608,1084,"a little less, sharp lines",0.298,0.008,0.763,weaker,0.30,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 1057-418-1,,4301089037460935552,281248779,296.19523,+08.04774,11.33,1499,"less badly, wider rule",0.297,0.019,0.832,weaker,0.29,in none of the lists,
+TYC 3690-1059-1,,455966376832771840,348525618,035.63378,+55.45968,11.67,2395,"a little less, sharp lines",0.297,0.023,0.768,,,in none of the lists,
+TYC 6523-3240-1,,2921661261271970688,63301488,104.96565,-23.94851,11.75,2720,"a little less, sharp lines",0.295,0.025,0.811,,,yes,Flanagan 2026c
+TYC 5805-1151-1,,2614224719083377152,50200814,331.71831,-10.40848,9.536,788,"less badly, wider rule",0.294,0.011,0.84,weaker,0.29,in none of the lists,
+TYC 3280-999-1,,355902228762458880,291840097,029.86683,+46.17568,10.31,1293,"a little less, sharp lines",0.294,0.012,0.836,,,in none of the lists,
+TYC 2219-1183-1,,1875448635745830784,411432088,338.42609,+23.71359,11.46,2610,"less badly, wider rule",0.291,0.023,0.814,weaker,0.31,in none of the lists,
+TYC 3566-1273-1,,2087775635431702144,351297241,300.43207,+49.51039,9.815,1579,"a little less, sharp lines",0.291,0.013,0.574,weaker,0.30,yes,"VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 2826-972-1,,348463001808349824,326969462,023.15739,+43.20450,11.34,1853,"a little less, sharp lines",0.284,0.03,0.856,weaker,0.25,yes,"Yang and others 2024 (LAMOST, candidate); Qin and others 2019 (Am stars, LAMOST); Lu and others 2025 (LAMOST); Flanagan 2026c"
+TYC 2743-183-1,,1904205640816731520,397678197,338.24094,+35.43782,7.493,440,"less badly, wider rule",0.282,0.005,0.698,weaker,0.30,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar"
+TYC 1599-1128-1,,4321087401635451776,401665025,289.51557,+16.05495,11.20,1642,"a little less, sharp lines",0.281,0.019,0.667,,,yes,Flanagan 2026b
+TYC 4251-1111-1,,2195974485907157120,305680428,316.03706,+62.70077,11.50,1479,"a little less, sharp lines",0.28,0.018,0.831,weaker,0.26,in none of the lists,
+TYC 1886-748-1,,3432013842595670912,84329359,096.16272,+26.34801,10.60,1666,"less badly, wider rule",0.279,0.02,0.645,weaker,0.22,yes,"Gaia DR4's program, chemically peculiar; Yang and others 2024 (LAMOST, candidate); Flanagan 2026b; Shi and others 2023 (LAMOST); Skydex: roap-tess-200s-gaia-ap"
+TYC 5965-2292-2,,2935137120600543232,295281544,108.57727,-16.29879,11.38,2178,"a little less, sharp lines",0.279,0.025,0.839,,,in none of the lists,
+TIC 53062225,,5583218517119129088,53062225,102.59929,-32.40353,11.15,1497,"less badly, wider rule",0.27,0.016,0.671,,,in none of the lists,
+TYC 5405-1575-1,,3033816502489625728,405168145,113.73826,-12.76942,10.51,1572,"a little less, sharp lines",0.27,0.015,0.685,,,yes,Flanagan 2026b
+TYC 4788-1203-1,,3117793661560097664,251187362,095.28362,-02.61285,11.30,1586,"less badly, wider rule",0.269,0.021,0.92,,,in none of the lists,
+TYC 6195-1604-1,,6248228060410219008,12627187,239.64392,-18.88080,11.36,1591,"a little less, sharp lines",0.265,0.023,0.76,,,in none of the lists,
+TYC 8710-1955-1,,5932803978640373760,430015489,241.78346,-53.91128,11.04,1494,"a little less, sharp lines",0.26,0.022,0.5,,,in none of the lists,
+TYC 9244-734-1,,5847524512383869696,448844113,213.81816,-68.33350,10.63,2534,"less badly, wider rule",0.259,0.023,0.565,,,in none of the lists,
+TIC 1106053585,,5795884063307362304,1106053585,229.93199,-71.03232,11.45,2166,"a little less, sharp lines",0.258,0.026,0.589,,,yes,Flanagan 2026c
+TYC 4140-610-1,,1053170717358560256,356538050,152.65514,+64.00706,10.54,1607,"less badly, wider rule",0.256,0.012,0.757,weaker,0.27,in none of the lists,
+TYC 1357-1248-1,,3367818482546791296,436950764,106.03164,+22.15888,10.76,1761,"a little less, sharp lines",0.253,0.022,0.854,,,yes,Shang and others 2022 (LAMOST)
+TYC 6727-84-1,,6176259561169255424,49332521,205.33261,-28.78327,9.945,1048,"less badly, wider rule",0.252,0.01,0.784,weaker,0.23,yes,"Renson and Manfroid 2009; VSX, class roAp; Rustem and others 2023 (magnetic stars); Glagolevskij 2019; Skiff, type ApSrEuCr: (1982MSS...C03....0H); Skydex: roap-tess-200s-renson"
+TYC 5985-455-1,,5718476554921443200,334144241,116.66211,-17.78837,10.81,2297,"a little less, sharp lines",0.251,0.015,0.643,weaker,0.23,yes,Flanagan 2026b
+TYC 3598-1595-1,,2171126382128251136,277578503,320.96870,+49.97433,10.69,1538,"a little less, sharp lines",0.246,0.023,0.509,,,yes,Flanagan 2026b
+TYC 3750-928-1,,216024485484967552,313135192,087.78439,+53.26968,11.53,2237,"a little less, sharp lines",0.243,0.038,0.551,,,yes,Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Chojnowski and others 2019 (magnetic fields); Labadie-Bartz and others 2023
+TYC 8653-561-1,,6066688485854418816,253445898,196.69333,-55.89785,10.82,1811,"a little less, sharp lines",0.239,0.014,0.654,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 7285-833-1,,6123898820293113216,272208028,212.09186,-33.12476,10.96,1930,"less badly, wider rule",0.237,0.018,0.896,,,in none of the lists,
+TYC 3685-1079-1,,359963717338678144,250480018,030.96794,+52.88732,10.70,1075,"less badly, wider rule",0.235,0.015,0.73,weaker,0.23,in none of the lists,
+TYC 7298-496-1,,6217820276070162432,323468194,224.08650,-30.87720,8.540,793,"a little less, sharp lines",0.233,0.007,0.584,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, chemically peculiar; Netopil and others 2017; Skiff, type ApSrCrEu (1973AJ.....78..687B); Skiff, type ApSrCrEu (1982MSS...C03....0H)"
+TYC 6850-4063-1,,4062736971201254912,195958046,270.24383,-27.74476,11.40,2396,"a little less, sharp lines",0.231,0.025,0.654,,,in none of the lists,
+TYC 5743-1854-1,,4190832141716269952,70879763,301.22864,-10.78270,11.19,2042,"a little less, sharp lines",0.228,0.026,0.749,,,in none of the lists,
+TYC 9050-2533-1,,5815529445569596800,364166731,251.70911,-66.15126,11.94,2783,"a little less, sharp lines",0.227,0.032,0.657,,,yes,Flanagan 2026c
+TYC 4028-886-1,,529201582179789440,407354490,010.75852,+66.92577,11.86,1416,"a little less, broad lines",0.225,0.019,0.627,weaker,0.24,in none of the lists,
+TYC 4554-625-1,,1716568037300537088,298052991,197.49892,+78.02764,9.058,635,"a little less, sharp lines",0.22,0.009,0.651,weaker,0.19,yes,"six papers, by TIC number; Gaia DR4's program, chemically peculiar"
+TYC 6839-382-1,,4060429783486025472,200754706,264.59409,-28.27488,9.501,2717,"a little less, sharp lines",0.219,0.014,0.714,,,yes,"VSX, class ACV|roAm|roAp|SXARI"
+TYC 7653-2843-1,,5536237553497051776,174951984,115.29447,-41.79962,9.891,915,"a little less, sharp lines",0.218,0.01,0.711,,,yes,"Gaia DR4's program, chemically peculiar"
+TYC 199-1000-1,,3091035809147126528,452974103,122.22406,+02.60488,11.57,2668,"a little less, sharp lines",0.218,0.026,0.768,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 6473-1249-1,,2960748629057856384,146521844,076.78195,-23.39896,11.95,2329,"a little less, sharp lines",0.216,0.025,0.526,,,in none of the lists,
+TYC 4091-1404-1,,482373381950822656,66400492,072.93206,+65.81073,12.20,1965,"a little less, sharp lines",0.216,0.023,0.598,,,in none of the lists,
+TYC 6875-2386-1,,6770779688885443968,12444007,290.63144,-23.53837,11.43,2537,"a little less, sharp lines",0.216,0.032,0.575,,,in none of the lists,
+TYC 3364-1075-1,,210287130731487616,274010896,087.04629,+47.82715,11.30,1520,"a little less, sharp lines",0.215,0.029,0.646,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 9025-177-1,,5875096316995241088,456376307,231.39010,-62.38357,11.13,2295,"a little less, sharp lines",0.21,0.024,0.672,,,in none of the lists,
+TYC 1521-41-1,,4558080020511163264,392475799,253.22635,+16.05297,11.51,1731,"less badly, wider rule",0.209,0.014,0.731,,,in none of the lists,
+TYC 3683-1615-1,,506500755878356096,71933644,026.37102,+59.33592,11.55,2057,"less badly, wider rule",0.206,0.024,0.596,,,in none of the lists,
+TYC 3731-31-1,,471148673904895488,8889375,066.65969,+59.88150,11.21,2102,"a little less, sharp lines",0.203,0.014,0.682,,,in none of the lists,
+TYC 6327-955-1,,6854198467849378176,71243291,303.01042,-21.30078,9.746,855,"less badly, wider rule",0.202,0.01,0.688,weaker,0.17,yes,"Renson and Manfroid 2009; Skiff, type FpSrCrEu (1973AJ.....78..687B); Skydex: roap-tess-200s-renson"
+TYC 5117-473-1,,4259706095537798400,175539446,279.78558,-02.28481,9.610,994,"a little less, sharp lines",0.202,0.014,0.509,,,yes,"Gaia DR4's program, chemically peculiar; Skydex: roap-tess-200s-gaia-ap"
+TYC 1577-1508-1,,4525384354331193856,256180953,276.20638,+19.61938,11.92,4507,"a little less, sharp lines",0.202,0.027,0.586,,,yes,Chen and others 2026 (LAMOST) CP2
+TYC 4811-778-1,,3100068743849503744,119239581,100.36869,-06.69813,11.55,2573,"a little less, sharp lines",0.2,0.028,0.52,,,in none of the lists,
+TYC 4765-708-1,,3208860059292148096,34366540,082.06708,-06.63891,10.74,1188,"less badly, wider rule",0.198,0.019,0.584,,,yes,"Hümmerich and others 2020 (LAMOST); Qin and others 2019 (Am stars, LAMOST); Labadie-Bartz and others 2023"
+TYC 3558-1813-1,,2085350731256278272,240220861,300.61525,+46.50191,11.31,1970,"a little less, sharp lines",0.197,0.018,0.797,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Labadie-Bartz and others 2023; Skiff, type A1IV/VpSrSiEu (2016AJ....151...13G); Skiff, type kA2hA5/7mA7/9 SiEu (2016AJ....151...13G)"
+TYC 8926-854-1,,5302043122971918976,355083318,129.78806,-60.68344,10.35,1235,"less badly, wider rule",0.195,0.014,0.517,weaker,0.16,in none of the lists,
+TYC 3702-74-1,,446774493979070848,385338773,049.26996,+54.12713,11.73,1339,"less badly, wider rule",0.194,0.02,0.602,weaker,0.16,yes,Chen and others 2026 (LAMOST) CP2
+TYC 3187-943-1,,1966022692798925056,304968908,324.29341,+40.34909,11.13,1545,"a little less, sharp lines",0.194,0.018,0.52,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); VSX, class ACV; Labadie-Bartz and others 2023; Shi and others 2023 (LAMOST)"
+TYC 4541-1955-1,,1125467420816088576,313005572,134.64643,+76.53029,10.11,1225,"less badly, wider rule",0.193,0.013,0.748,weaker,0.21,in none of the lists,
+TYC 9038-1293-1,,5830800017144224640,372537235,249.52883,-60.47382,9.361,1364,"a little less, sharp lines",0.192,0.007,0.506,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Gaia DR4's program, chemically peculiar; Netopil and others 2017; Skiff, type ApSiCr (1975MSS...C01....0H)"
+TYC 6605-1587-1,,5661165095434212736,189536618,143.46047,-25.98559,11.50,3603,"a little less, sharp lines",0.184,0.024,0.666,,,yes,Flanagan 2026b
+TYC 4266-1166-1,,2216500753095540352,410779158,328.35446,+63.21579,10.25,1262,"a little less, sharp lines",0.183,0.013,0.792,weaker,0.17,in none of the lists,
+TYC 8669-728-1,,5896360665691078528,209923309,211.14318,-55.49350,10.83,1739,"a little less, sharp lines",0.181,0.03,0.55,,,in none of the lists,
+TYC 4310-828-1,,520093743250369792,398165159,027.05174,+68.92174,10.61,1287,"a little less, sharp lines",0.18,0.011,0.501,,,in none of the lists,
+TYC 3713-292-1,,461117142128412544,251511854,045.26420,+58.28180,9.206,1125,"less badly, wider rule",0.179,0.008,0.649,weaker,0.18,yes,"Chojnowski and others 2019 (magnetic fields); VSX, class ACV|roAm|roAp|SXARI; Gaia DR4's program, chemically peculiar"
+TYC 3128-1438-1,,2104073451467807232,120495323,285.38537,+41.86648,9.169,1019,"a little less, sharp lines",0.178,0.008,0.507,,,yes,"Shang and others 2022 (LAMOST); Hümmerich and others 2020 (LAMOST); Chojnowski and others 2019 (magnetic fields); Gaia DR4's program, chemically peculiar; Labadie-Bartz and others 2023; Skiff, type A1IV/VpSrSiEu (2016AJ....151...13G); Skiff, type A1VpSiCrCrEu (arXiv:1808.05669); Skiff, type A2Vp (2016A&A...594A..39F); Shi and others 2023 (LAMOST)"
+TYC 3277-1179-1,,406828961661262464,354151617,021.18528,+51.34509,11.24,,"a little less, sharp lines",0.178,0.023,0.631,,,yes,"Shang and others 2022 (LAMOST); Qin and others 2019 (Am stars, LAMOST)"
+TYC 6798-340-1,,6048573447640492160,420920414,245.04091,-25.85734,9.352,474,"a little less, sharp lines",0.175,0.009,0.548,,,yes,"Renson and Manfroid 2009; VSX, class ACV; Skiff, type A7pSrCrEu? (1967ApJ...147.1003G); Skydex: roap-tess-200s-renson"
+TYC 1791-505-1,,112434895123958784,34856836,047.04782,+26.29576,10.51,1303,"less badly, wider rule",0.173,0.011,0.645,,,in none of the lists,
+TYC 9179-1409-1,,5269013381350005120,300162713,109.31871,-67.89660,9.208,887,"less badly, wider rule",0.171,0.009,0.509,weaker,0.16,yes,"Renson and Manfroid 2009; Gaia DR4's program, chemically peculiar; Skiff, type ApSr (1973AJ.....78..687B)"
+TYC 8268-3559-1,,6094083432207944576,328807830,211.43957,-48.63286,11.74,2269,"a little less, sharp lines",0.169,0.023,0.604,,,in none of the lists,
+TYC 2687-229-1,,1862815659474596480,100336517,310.91611,+31.76499,11.08,2164,"a little less, sharp lines",0.166,0.015,0.733,,,in none of the lists,
+TYC 1009-2171-1,,4481240822205506944,338882969,273.37542,+08.01229,10.75,1484,"a little less, broad lines",0.164,0.014,0.762,,,in none of the lists,
+TYC 3195-1454-1,,1967738652492215936,240591650,324.28709,+43.56362,10.40,1503,"less badly, wider rule",0.158,0.012,0.662,weaker,0.16,yes,Shang and others 2022 (LAMOST); Lu and others 2025 (LAMOST)
+TYC 5394-843-1,,3051828220940841600,177983194,107.83697,-07.90712,11.23,1846,"a little less, sharp lines",0.158,0.019,0.646,,,in none of the lists,
+TYC 4064-956-1,,475483910810679296,84431211,062.17026,+61.70248,11.55,1676,"less badly, wider rule",0.157,0.016,0.71,,,yes,Lu and others 2025 (LAMOST)
+TYC 5973-2698-1,,2930031675798123520,4711037,109.50311,-20.53677,10.90,1837,"a little less, sharp lines",0.157,0.012,0.659,,,in none of the lists,
+TYC 2115-134-1,,4586978587703553792,322427409,278.84931,+28.05239,11.34,1924,"less badly, wider rule",0.155,0.017,0.658,,,in none of the lists,
+TYC 7137-1471-1,,5641311660653772800,186220934,131.95540,-30.28567,11.70,2060,"a little less, sharp lines",0.155,0.021,0.598,no,0.14,in none of the lists,
