@@ -1,0 +1,55 @@
+event,detector,ra_deg,dec_deg,peak_time_h,width_h,strength,height_dn_s,nearest_listed_star_f146,nearest_listed_star_sep_px,height_percent_of_star,host_f146,host_f146_from,colour_f087_f158,colour_error,n_comparison_stars,residual_colour,strip_position,colour_status,rubin_szapudi_candidate,brighter_star_within_1arcsec,brighter_star_nearest_sep_arcsec,brighter_star_largest_mag_difference,filters_with_listed_source,no_listed_source,listed_earlier_by
+1,15,79.648734,-69.733326,15.62,6.91,77.8,9.17,22.53,0.28,13.4,22.53,source list,-0.434,0.011,1934,-0.175,inside,measured,,no,,,7,no,"scope-ml, 11 December 2026"
+2,6,79.735348,-69.325482,14.37,5.78,56.7,8.33,22.33,0.33,10.2,22.33,source list,-0.405,0.010,1179,-0.202,inside,measured,,no,,,6,no,none found
+3,3,79.847993,-69.390092,14.83,6.91,52.5,7.10,22.61,0.16,11.2,22.61,source list,-0.449,0.007,1257,-0.176,inside,measured,,no,,,7,no,"scope-ml, 11 December 2026"
+4,13,80.443804,-69.725067,11.70,5.21,50.3,7.06,22.15,0.16,7.3,22.15,source list,-0.372,0.009,1711,-0.119,inside,measured,,no,,,6,no,"SkyDex, search for short brightenings (rejected there), 12 December 2026"
+5,16,80.307655,-69.916922,9.67,5.36,48.3,6.91,22.19,0.33,7.4,22.19,source list,-0.385,0.009,2320,-0.238,bluer,measured,,no,,,7,no,"SkyDex, search for short brightenings, 12 December 2026"
+6,6,79.937179,-69.299023,15.72,5.69,47.2,6.67,22.31,0.23,8.0,22.31,source list,-0.380,0.016,2599,-0.148,inside,measured,,no,,,5,no,none found
+7,12,79.721795,-69.537144,8.92,5.89,45.8,7.31,17.39,6.51,,21.46,predicted from F158 and colour,-0.001,0.008,1971,0.264,redder,measured,,yes,0.68,4.8,5,no,none found
+8,4,80.724421,-69.352880,17.81,4.30,43.5,6.68,21.95,0.41,5.7,21.95,source list,-0.386,0.007,2178,-0.157,inside,measured,,no,,,7,no,none found
+9,18,79.722471,-69.890788,6.09,4.63,41.1,5.42,22.81,0.34,10.3,22.81,source list,-0.457,0.016,1816,-0.261,bluer,measured,,no,,,5,no,none found
+10,18,79.550417,-69.805629,6.14,5.69,39.5,6.69,22.17,0.42,7.1,22.17,source list,-0.383,0.018,2030,-0.185,inside,measured,,no,,,7,no,none found
+11,6,79.860709,-69.319439,9.88,4.92,39.1,10.21,21.29,0.18,4.8,21.29,source list,-0.566,0.004,1400,-0.310,bluer,measured,,yes,0.74,2.5,7,no,"SkyDex, 11 December 2026, and its search for short brightenings, 12 December 2026"
+12,2,79.983085,-69.474695,4.69,4.09,39.0,5.54,22.05,0.31,5.3,22.05,source list,-0.439,0.008,2405,-0.169,inside,measured,,yes,0.26,3.8,6,no,none found
+13,4,80.721172,-69.409531,6.98,5.89,38.1,5.51,20.65,3.46,,,,,,,,,no usable colour,2,yes,0.11,3.8,4,no,none found
+14,16,80.475644,-69.902811,6.91,6.30,37.0,5.19,21.82,0.68,4.0,21.82,source list,-0.106,0.012,1992,0.026,redder,measured,,no,,,7,no,none found
+15,16,80.485801,-69.986437,14.33,4.39,36.7,5.00,22.46,0.12,6.9,22.46,source list,-0.452,0.014,1252,-0.302,bluer,measured,,no,,,7,no,none found
+16,5,80.130683,-69.366198,7.24,6.07,36.5,7.40,20.80,1.32,,21.11,predicted from F158 and colour,-0.325,0.009,952,-0.030,redder,measured,,no,,,7,no,none found
+17,16,80.348671,-69.934594,14.94,5.37,34.9,5.15,21.93,0.14,4.3,21.93,source list,-0.260,0.010,2249,-0.141,inside,measured,,yes,0.93,2.7,7,no,none found
+18,4,80.745234,-69.404992,5.63,5.10,34.6,5.40,21.57,0.81,3.3,21.57,source list,-0.291,0.007,1703,-0.049,inside,measured,,no,,,7,no,"SkyDex, list of slow variables, 11 December 2026"
+19,4,80.851230,-69.350155,5.37,3.92,33.8,4.29,22.55,0.39,6.4,22.55,source list,-0.478,0.016,1679,-0.275,bluer,measured,,no,,,5,no,"SkyDex, list of slow variables, 11 December 2026"
+20,18,79.623770,-69.822638,3.88,4.63,33.3,4.36,22.33,0.23,5.3,22.33,source list,-0.387,0.012,2331,-0.189,inside,measured,,no,,,7,no,none found
+21,6,79.972761,-69.315090,16.51,4.52,32.6,5.48,21.46,1.39,,21.97,predicted from F158 and colour,-0.142,0.010,2398,0.096,redder,measured,,yes,0.54,2.6,7,no,none found
+22,7,81.081779,-69.233136,11.04,6.48,32.6,3.79,22.55,0.33,5.7,22.55,source list,-0.228,0.021,2082,-0.130,inside,measured,,no,,,7,no,none found
+23,6,80.035815,-69.373967,4.88,5.11,30.9,4.32,22.53,0.27,6.4,22.53,source list,-0.496,0.010,500,-0.225,bluer,measured,,yes,0.59,1.7,6,no,none found
+24,16,80.444505,-69.897754,11.47,5.43,30.7,5.35,22.08,0.26,5.2,22.08,source list,-0.305,0.009,2421,-0.168,inside,measured,,yes,0.72,4.0,7,no,none found
+25,4,80.603572,-69.327007,4.59,4.97,30.4,4.55,21.87,0.59,3.6,21.87,source list,-0.333,0.009,1814,-0.090,inside,measured,,no,,,7,no,none found
+26,2,80.242152,-69.417785,3.47,3.70,30.2,4.86,22.00,0.44,4.4,22.00,source list,-0.340,0.006,1770,-0.057,inside,measured,,no,,,7,no,none found
+27,13,80.243067,-69.734596,13.76,4.09,28.8,4.54,21.22,1.77,,21.98,predicted from F158 and colour,-0.364,0.012,2129,-0.103,inside,measured,,no,,,7,no,none found
+28,15,79.744590,-69.710044,14.75,3.14,28.5,4.05,20.14,10.03,,,,,,,,,no usable colour,,yes,0.97,6.1,4,no,none found
+29,6,79.965081,-69.333648,6.45,6.43,28.4,3.96,22.29,0.83,4.7,22.29,source list,-0.353,0.008,2643,-0.113,inside,measured,,no,,,7,no,none found
+30,12,79.520066,-69.527504,10.27,4.82,28.2,7.36,21.11,0.24,2.9,21.11,source list,-0.429,0.005,1093,-0.173,inside,measured,8,no,,,7,no,none found
+31,5,80.231773,-69.311863,9.13,4.18,27.8,4.40,22.30,0.22,5.3,22.30,source list,-0.387,0.008,2632,-0.146,inside,measured,,no,,,7,no,none found
+32,12,79.483485,-69.545057,9.26,3.67,27.8,5.02,21.66,0.34,3.3,21.66,source list,-0.334,0.009,1364,-0.076,inside,measured,,no,,,7,no,none found
+33,2,80.260092,-69.424403,10.25,5.29,26.9,3.17,22.18,0.12,3.4,22.18,source list,-0.422,0.007,1543,-0.137,inside,measured,,no,,,7,no,none found
+34,12,79.592876,-69.512187,11.87,4.01,26.6,4.67,21.80,0.09,3.5,21.80,source list,-0.186,0.006,2399,0.069,redder,measured,,yes,0.63,3.9,7,no,none found
+35,17,79.821866,-69.892536,14.97,4.03,26.3,5.97,21.06,0.77,2.3,21.06,source list,-0.283,0.006,439,-0.030,redder,measured,,no,,,7,no,none found
+36,6,79.874234,-69.284268,7.46,5.27,25.9,4.51,21.81,0.51,3.4,21.81,source list,-0.345,0.006,2199,-0.117,inside,measured,3,yes,0.72,1.7,7,no,none found
+37,5,80.380952,-69.323673,6.54,4.72,25.9,9.47,19.93,1.06,,,,,,,,,too few comparison stars,,yes,0.28,2.3,5,no,none found
+38,6,79.876211,-69.288901,14.03,5.33,25.8,4.76,21.46,0.18,2.6,21.46,source list,-0.339,0.005,1597,-0.106,inside,measured,,no,,,7,no,"SkyDex, list of slow variables, 11 December 2026"
+39,10,80.422355,-69.632244,16.51,3.92,25.5,3.47,21.59,3.79,,22.49,predicted from F158 and colour,-0.517,0.034,917,-0.192,inside,measured,,no,,,5,no,none found
+40,11,79.907089,-69.592466,15.80,4.06,25.5,4.38,21.45,1.06,,21.80,predicted from F158 and colour,-0.309,0.009,2452,-0.027,redder,measured,,no,,,6,no,none found
+41,13,80.251918,-69.692233,14.10,5.81,24.7,3.83,22.29,0.08,4.5,22.29,source list,-0.409,0.008,691,-0.147,inside,measured,,no,,,7,no,none found
+42,12,79.540028,-69.563527,17.07,4.82,24.4,3.38,21.53,2.95,,21.96,predicted from F158 and colour,-0.184,0.013,2323,0.063,redder,measured,,yes,0.17,1.7,7,no,none found
+43,10,80.314719,-69.655558,12.18,6.75,24.3,4.14,22.43,0.48,5.5,22.43,source list,-0.410,0.007,1505,-0.163,inside,measured,,yes,0.30,2.0,5,no,none found
+44,12,79.533580,-69.480911,6.29,4.79,24.2,4.10,21.80,0.06,3.1,21.80,source list,-0.370,0.010,1001,-0.106,inside,measured,,yes,0.66,2.1,7,no,"SkyDex, list of slow variables, 11 December 2026"
+45,12,79.661157,-69.563349,17.09,3.62,23.9,3.91,22.11,0.17,3.9,22.11,source list,-0.392,0.007,2489,-0.145,inside,measured,,no,,,7,no,none found
+46,11,80.127972,-69.539798,17.36,3.90,23.6,3.05,22.00,4.94,,,,,,,,,no usable colour,,no,,,3,no,none found
+47,10,80.513998,-69.655458,7.07,6.99,23.1,2.37,22.11,0.24,2.4,22.11,source list,-0.441,0.008,1703,-0.170,inside,measured,,no,,,7,no,"SkyDex, list of slow variables, 11 December 2026"
+48,2,80.211474,-69.427819,4.04,3.35,23.0,3.63,21.80,0.28,2.7,21.80,source list,-0.362,0.007,2274,-0.075,inside,measured,,yes,0.28,2.1,7,no,none found
+49,12,79.504187,-69.567201,4.58,4.33,22.9,3.53,22.34,0.17,4.3,22.34,source list,-0.503,0.010,1747,-0.226,bluer,measured,,no,,,7,no,none found
+50,15,79.586405,-69.749955,7.24,7.11,16.9,1.70,22.13,0.13,1.7,22.13,source list,-0.462,0.012,1415,-0.234,bluer,measured,,no,,,7,no,"SkyDex, list of slow variables, 11 December 2026"
+51,12,79.677537,-69.581756,14.09,6.80,15.4,1.11,21.72,3.92,,,,,,,,,no usable colour,,yes,0.78,1.8,0,yes,none found
+52,1,80.617370,-69.538133,7.21,6.76,12.9,1.53,19.03,3.55,,,,,,,,,no usable colour,,yes,0.08,5.3,0,yes,none found
+53,11,79.876328,-69.569669,6.84,6.75,12.5,1.17,22.00,0.86,1.1,22.00,source list,-0.446,0.006,2096,-0.161,inside,measured,,no,,,7,no,"SkyDex, list of slow variables, 11 December 2026"
+54,2,80.134457,-69.471741,6.78,3.60,11.7,1.97,22.38,0.23,2.5,,,,,,,,no usable colour,,yes,0.41,3.2,4,no,none found
