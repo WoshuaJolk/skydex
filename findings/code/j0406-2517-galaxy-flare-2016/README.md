@@ -11,6 +11,15 @@
 | `comparison_epochs.csv` | Gaia passes of SN 2016eay and SN 2017egm (superluminous supernovae), AT 2018fyk and AT 2019azh (tidal disruptions), Gaia16aax (active nucleus) |
 | `decam.csv` | NOIRLab Source Catalog DR2, one row per exposure. `change_mag`: magnitude minus the quiet level (before April 2016), after the same change in the 53 to 100 neighbouring objects of the exposure is taken out. `field_galaxy_scatter`: scatter of 29 neighbouring galaxies treated the same way |
 | `history.csv` | Pan-STARRS nights, ZTF medians of 60 days (3 or more points), WISE half-years (Legacy Surveys DR10), SkyMapper exposures; microjansky |
+| `atlas.csv` | ATLAS forced photometry on difference images, every image from October 2015 to March 2019: MJD, filter (c 533 nm, o 679 nm), flux and error in microjansky, quality of the fit, 5-sigma depth, image name |
+| `atlas_check.py` | `uv run --with numpy,scipy python atlas_check.py` prints the ATLAS numbers and writes `atlas_numbers.json` |
+
+## ATLAS
+The level before the flare is -30 (c) and -32 (o) microjansky, probably because ATLAS's comparison image contains some of the flare. We subtract it. One exponential with the same time scale in both colours is fitted to the 35 nights from September 2016 to March 2017 (chi-square per degree of freedom 1.7; errors enlarged to match). It falls by a factor e in 126 ± 7 days; a second analysis that left the final level free found 89 ± 17 days. The page therefore says "halved about every three months".
+
+The ratio of cyan to orange is 1.31 ± 0.07 from the fit, and 1.23 to 1.40 (95%: 1.14 to 1.52) when whole nights are drawn again, those before the flare included. That is a black body of about 18,600 K (14,500 to 27,400) as seen from Earth, after Galactic dust and with one wavelength per filter; at 95% it is above 12,000 K with no useful upper limit. The zero level is the weak point: with zero in place of the level before the flare the ratio would be 1.42.
+
+From August 2017 to March 2018 ATLAS still has about 32 microjansky more than before the flare in both colours; Gaia has fewer. We do not use this late light, because ATLAS's zero level is uncertain by about 10 microjansky.
 
 ## Temperature of the added light
 As seen from Earth, in thousands of K. Multiply by 1.09 to 1.14 for the galaxy's frame.
@@ -35,4 +44,3 @@ Published disruptions come out too cool in this code: AT 2019azh at 10,000 to 11
 - **Radio:** no source within 36 arcsec in RACS low, mid and high (typical noise 0.22, 0.16 and 0.16 mJy).
 - **X-rays:** no source within 2 arcmin in eROSITA DR2; none within 20 arcmin in 2RXS, the Swift and XMM catalogues or the Chandra Source Catalog.
 - **Infrared:** WISE W1 after the flare minus before: -1 ± 4%. AllWISE lists a marginal 12-micron detection (signal to noise 3.3), so weak activity or star formation cannot be ruled out.
-- **Not used:** ATLAS photometry, which should cover July to November 2016.
