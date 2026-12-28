@@ -1,0 +1,15 @@
+date_utc,mjd,telescope,band,flux_over_baseline,error,method,note
+2016-02-28,57446.39,LCO 1.0 m,i,1.00,0.05,PSF; aperture gives 1.00,reference epoch; 1.05 +/- 0.05 against 2025 DECam reference
+2016-05-03,57511.29,LCO 1.0 m,i,0.80,0.05,PSF; aperture gives 0.77-0.78,two 60 s frames; 0 of 120 similar-brightness stars this low
+2016-05-14,57522.00,LCO 1.0 m,i,0.78,0.06,PSF; aperture gives 0.74-0.78,two 60 s frames in 2.0 arcsec seeing; 1 of 111 similar-brightness stars this low
+2016-05-03,57511.29,LCO 1.0 m,r,0.87,0.10,PSF,flat-field gradient between cameras removed with a quartic surface; low weight
+2016-05-14,57522.00,LCO 1.0 m,r,0.84,0.13,PSF,as above; low weight
+2017-01-05,57758.97,Blanco 4 m/DECam,i,0.0329,0.0025,PSF against 2025 DECam frames,six frames 2017 Jan 4-8 (program 2016B-0910)
+2017-01-06,57759.64,Blanco 4 m/DECam,g,0.024,0.006,PSF against 2025 DECam frames,nine frames 2017 Jan 4-8 (program 2016B-0910)
+2017-03-19,57831.25,Blanco 4 m/DECam,i,0.129,0.012,PSF against 2025 DECam frames,one frame; star 19 px from CCD edge (program 2017A-0916)
+2026-05-30,61190.12,VST/OmegaCAM,NB_659,0.985,0.022,PSF against 2026 May 27 frames in the same filter and CCD,five frames on CCD 82; five frames on CCD 92 give 0.91 +/- 0.03 but carry an illumination gradient
+2026-06-13/2026-06-18,61206.9,SPHEREx,0.75-2.4 um,1.061,0.044,blended star+galaxy flux corrected for the galaxy,star-only value; add about 5 percent systematic
+2026-06-28/2026-07-15,61228.3,SPHEREx,0.75-2.4 um,1.034,0.025,blended star+galaxy flux corrected for the galaxy,star-only value; add about 5 percent systematic
+2026-08-04/2026-08-08,61258.6,SPHEREx,0.75-2.4 um,1.17,0.12,blended star+galaxy flux corrected for the galaxy,star-only value; four exposures
+2026-07-31,61252.36,LCO 0.4 m,r,1.21,0.19,3.0 arcsec aperture on the blended star+galaxy pair,blended pair; not star-only
+2026-08-22,61274.72,LCO 0.4 m,i,0.96,0.32,3.0 arcsec aperture on the blended star+galaxy pair,blended pair at 3 sigma; not star-only; latest public frame found
