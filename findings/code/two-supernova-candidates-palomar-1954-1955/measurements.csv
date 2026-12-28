@@ -1,0 +1,11 @@
+galaxy,plate,date,mag,is_limit,star_scatter,stars,signal_to_noise,offset_arcsec,concentration,star_concentration,star_concentration_scatter
+NGC 337A,poss1_red,1954-09-07,16.92,False,0.36,67,21.1,0.33,0.42,0.43,0.04
+NGC 337A,poss1_blue,1954-09-07,20.11,False,0.59,89,8.3,0.5,0.45,0.45,0.04
+NGC 337A,poss2ukstu_blue,1982-11-06,21.25,False,0.58,83,4.6,,,,
+NGC 337A,poss2ukstu_red,1988-10-07,19.92,False,0.48,96,4.5,,,,
+NGC 3344,poss1_red,1955-03-24,17.88,False,0.45,64,15.3,0.45,0.48,0.48,0.05
+NGC 3344,poss1_blue,1955-03-24,18.52,False,0.51,36,19.1,0.4,0.46,0.48,0.05
+NGC 3344,poss1_red,1955-04-12,18.37,False,0.37,85,13.2,0.18,0.46,0.46,0.04
+NGC 3344,poss1_blue,1955-04-12,18.77,False,0.53,76,22.0,0.19,0.48,0.48,0.05
+NGC 3344,poss2ukstu_blue,1997-05-09,21.59,True,0.51,86,2.8,,,,
+NGC 3344,poss2ukstu_red,1997-03-10,19.99,False,0.37,82,3.6,,,,
