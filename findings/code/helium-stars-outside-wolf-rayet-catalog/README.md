@@ -12,6 +12,8 @@
 
 **The first run of the second measurement.** Of 40 stars it found 30 again, two fewer than needed. After a fault was mended it found 32. So the other 82 stars went to another agent with another program, with marks fixed before. Of its seven misses six came from single spoiled pictures at 3.09 micrometers.
 
+**Gaia-HELIX** (Malhotra and others 2026, table J/A+A/714/A90 at VizieR's copy at Harvard). We asked it on 28 December 2026 for all 122 places, within 3 arcseconds. Only G326.6088-00.4383 stands in the table, which also holds stars that its authors didn't count as likely hydrogen stars, and it is marked as one of these. As a check we asked for 253 known Wolf-Rayet stars: 30 are in the table, and 18 of them carry the label Wolf-Rayet.
+
 **Not reached:** SIMBAD, which was down on 27 December 2026.
 
 **What lists say.** 15 of the 122 are called young and 17 slowly changing or "long-period variable" (12 and 14 percent). Of 149 known Wolf-Rayet stars that pass the rule 14 and 14 percent are. So these words don't speak against a star. Two are listed as close pairs, with circles of 3.97 and 19.9 days. None is in a list of planetary nebulae.
