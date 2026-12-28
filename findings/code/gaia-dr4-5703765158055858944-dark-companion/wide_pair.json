@@ -1,0 +1,167 @@
+{
+ "difference_mas_yr": 0.1888,
+ "chi2_of_motion": 3.04,
+ "expected_by_chance_as_close_in_motion": {
+  "stars": 42,
+  "stars_with_fitting_parallax": 34,
+  "expected": 0.0006908,
+  "expected_with_fitting_parallax": 0.0005592
+ },
+ "expected_by_chance_motion_chi2_below_6": {
+  "stars": 91,
+  "stars_with_fitting_parallax": 66,
+  "expected": 0.001497,
+  "expected_with_fitting_parallax": 0.001086
+ },
+ "pairs": [
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "any distance",
+   "separation": "5-8.8 arcsec",
+   "found": 6,
+   "by_chance": 0.4389,
+   "share_real": 0.9268
+  },
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "any distance",
+   "separation": "5-13 arcsec",
+   "found": 14,
+   "by_chance": 1.205,
+   "share_real": 0.9139
+  },
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-8.8 arcsec",
+   "found": 3,
+   "by_chance": 0.3574,
+   "share_real": 0.8809
+  },
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-13 arcsec",
+   "found": 7,
+   "by_chance": 0.9813,
+   "share_real": 0.8598
+  },
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-8.8 arcsec",
+   "found": 3,
+   "by_chance": 0.2447,
+   "share_real": 0.9184
+  },
+  {
+   "motion_tolerance": 0.15,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-13 arcsec",
+   "found": 4,
+   "by_chance": 0.672,
+   "share_real": 0.832
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "any distance",
+   "separation": "5-8.8 arcsec",
+   "found": 10,
+   "by_chance": 0.7575,
+   "share_real": 0.9243
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "any distance",
+   "separation": "5-13 arcsec",
+   "found": 23,
+   "by_chance": 2.08,
+   "share_real": 0.9096
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-8.8 arcsec",
+   "found": 5,
+   "by_chance": 0.6293,
+   "share_real": 0.8741
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-13 arcsec",
+   "found": 11,
+   "by_chance": 1.728,
+   "share_real": 0.8429
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-8.8 arcsec",
+   "found": 4,
+   "by_chance": 0.4273,
+   "share_real": 0.8932
+  },
+  {
+   "motion_tolerance": 0.2,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-13 arcsec",
+   "found": 5,
+   "by_chance": 1.173,
+   "share_real": 0.7653
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "any distance",
+   "separation": "5-8.8 arcsec",
+   "found": 10,
+   "by_chance": 1.068,
+   "share_real": 0.8932
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "any distance",
+   "separation": "5-13 arcsec",
+   "found": 23,
+   "by_chance": 2.933,
+   "share_real": 0.8725
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-8.8 arcsec",
+   "found": 5,
+   "by_chance": 0.9012,
+   "share_real": 0.8198
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "bright star 1.8-5 kpc away",
+   "separation": "5-13 arcsec",
+   "found": 11,
+   "by_chance": 2.475,
+   "share_real": 0.775
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-8.8 arcsec",
+   "found": 4,
+   "by_chance": 0.6021,
+   "share_real": 0.8495
+  },
+  {
+   "motion_tolerance": 0.25,
+   "pairs": "same, moving 3-8 mas/yr",
+   "separation": "5-13 arcsec",
+   "found": 5,
+   "by_chance": 1.653,
+   "share_real": 0.6693
+  }
+ ],
+ "share_real_median": 0.8733,
+ "share_real_range": [
+  0.6693,
+  0.9268
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "chi2_orbit": 317.1,
+ "passing_object_of_at_most": {
+  "10 solar masses": {
+   "chi2": 338.4,
+   "chi2_positions": 340.9,
+   "chi2_light": -2.471,
+   "mass": 10.01,
+   "einstein_radius_mas": 21.68,
+   "distance_pc": 163.0,
+   "speed_kms": 60.98,
+   "motion_mas_yr": 78.89,
+   "closest": 2016.05,
+   "closest_mas": 94.82,
+   "brightening": 0.004511,
+   "worse_than_orbit_by": 21.33
+  },
+  "20 solar masses": {
+   "chi2": 333.7,
+   "chi2_positions": 336.6,
+   "chi2_light": -2.893,
+   "mass": 20.01,
+   "einstein_radius_mas": 22.65,
+   "distance_pc": 284.2,
+   "speed_kms": 105.7,
+   "motion_mas_yr": 78.43,
+   "closest": 2016.01,
+   "closest_mas": 98.58,
+   "brightening": 0.004592,
+   "worse_than_orbit_by": 16.57
+  },
+  "35 solar masses": {
+   "chi2": 332.5,
+   "chi2_positions": 335.5,
+   "chi2_light": -2.957,
+   "mass": 35.0,
+   "einstein_radius_mas": 22.95,
+   "distance_pc": 451.0,
+   "speed_kms": 168.3,
+   "motion_mas_yr": 78.72,
+   "closest": 2016.01,
+   "closest_mas": 100.1,
+   "brightening": 0.004548,
+   "worse_than_orbit_by": 15.41
+  },
+  "60 solar masses": {
+   "chi2": 332.1,
+   "chi2_positions": 335.1,
+   "chi2_light": -2.957,
+   "mass": 60.0,
+   "einstein_radius_mas": 23.04,
+   "distance_pc": 686.4,
+   "speed_kms": 257.0,
+   "motion_mas_yr": 78.99,
+   "closest": 2016.01,
+   "closest_mas": 100.8,
+   "brightening": 0.004506,
+   "worse_than_orbit_by": 15.06
+  },
+  "100 solar masses": {
+   "chi2": 332.0,
+   "chi2_positions": 335.0,
+   "chi2_light": -2.947,
+   "mass": 100.0,
+   "einstein_radius_mas": 23.07,
+   "distance_pc": 976.6,
+   "speed_kms": 366.5,
+   "motion_mas_yr": 79.16,
+   "closest": 2016.01,
+   "closest_mas": 101.1,
+   "brightening": 0.004479,
+   "worse_than_orbit_by": 14.95
+  }
+ },
+ "orbit_integral": {
+  "narrow": {
+   "ln_integral": -177.7,
+   "effective_draws": 7344.0,
+   "mass": [
+    5.072,
+    6.5,
+    8.565
+   ],
+   "period_yr": [
+    6.778,
+    7.402,
+    7.941
+   ]
+  },
+  "wide": {
+   "ln_integral": -178.1,
+   "effective_draws": 10560.0,
+   "mass": [
+    3.99,
+    5.342,
+    7.552
+   ],
+   "period_yr": [
+    6.79,
+    7.426,
+    7.962
+   ]
+  }
+ },
+ "passing_integral": {
+  "narrow masses": {
+   "ln_integral": -200.6,
+   "effective_draws": 3633.0,
+   "mass": [
+    12.93,
+    16.64,
+    21.63
+   ],
+   "distance_pc": [
+    133.8,
+    215.7,
+    300.9
+   ],
+   "speed_kms": [
+    72.82,
+    91.77,
+    114.1
+   ],
+   "einstein_radius_mas": [
+    20.71,
+    23.81,
+    29.97
+   ],
+   "equal_if_this_share_of_stars_has_a_black_hole_companion": 1.14e-10,
+   "orbit_more_likely_by_if_1_star_in_10_million_has": 877.0
+  },
+  "wide masses": {
+   "ln_integral": -200.1,
+   "effective_draws": 2974.0,
+   "mass": [
+    16.26,
+    22.42,
+    30.96
+   ],
+   "distance_pc": [
+    170.0,
+    270.1,
+    385.9
+   ],
+   "speed_kms": [
+    87.03,
+    111.8,
+    140.4
+   ],
+   "einstein_radius_mas": [
+    21.15,
+    24.43,
+    30.47
+   ],
+   "equal_if_this_share_of_stars_has_a_black_hole_companion": 2.836e-10,
+   "orbit_more_likely_by_if_1_star_in_10_million_has": 352.6
+  }
+ }
+}
