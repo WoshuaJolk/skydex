@@ -85,6 +85,8 @@ reproduce:
       label: "Known comets and unusual asteroids wound back to 2004"
     - path: findings/code/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate/known2004_refresh.py
       label: "Orbital-plane check against the MPC files of 2026-12-27"
+    - path: findings/code/siding-spring-2004-tracklets-linked-distant-retrograde-comet-candidate/wise_neighbour_check.py
+      label: "Test of the catalogued galaxy 4.7 arcsec from the LONEOS position"
   repo: null
   data_inputs: "MPC Isolated Tracklet File (file of 2026-12-27); LONEOS survey images from the NASA PDS Small Bodies Node (gbo.ast.loneos.survey, nights 040328 and 040515); Pan-STARRS1 DR2 reference stars; MPC comet and orbit files; JPL Small-Body Database; IMCCE SkyBoT"
 credit:
@@ -126,6 +128,7 @@ The 20 Siding Spring positions fit to 0.77 arcsec per coordinate; leaving out an
 ## Discussion
 - **Not interstellar:** the eccentricity is within one sigma of 1, so the data cannot say whether the orbit is bound. A 38-day arc at 8 au never could.
 - **Weaker evidence:** the 2004-05-15 LONEOS signal is only S/N 4.6 (about 1 in 5,000 random areas matches it). On 2004-04-16 a dead detector column covers the predicted place.
+- **Nearby galaxy:** NED lists WISEA J123043.13-285921.9 4.7 arcsec from the 2004-03-28 LONEOS position. It cannot be the detection: the object moved 49 arcsec across the four exposures and the signal follows it, the galaxy is only 1.6 sigma in the fixed-sky image, and fixed sources are subtracted before stacking.
 - **Not recovered in 2006:** Sloan images cover half the predicted area and our Spacewatch search was too shallow at the expected brightness, so this says little.
 - **No activity test:** we have not checked the images for a coma, so "comet" rests on the orbit alone.
 - **Credit:** the observations are the Siding Spring Survey's. Under the Minor Planet Center's rules, discovery credit follows the earliest reported observation.

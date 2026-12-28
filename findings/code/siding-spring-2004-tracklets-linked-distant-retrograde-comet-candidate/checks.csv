@@ -5,6 +5,7 @@ Orbits tilted less than 60 deg,none fits,capt.py
 "LONEOS 2004-03-28 and 05-15, 441 trial motions each",strongest signal at the predicted motion on both nights,lcheck.py
 LONEOS 2004-05-15 stack with an orbit that never used that night,4.7 sigma; matched in 0.02 percent of 5000 random search areas,lcheck.py
 LONEOS 2004-04-16,dead detector column at the predicted place: no information,lstack2.py
+"Catalogued galaxy WISEA J123043.13-285921.9, 4.7 arcsec from the LONEOS 2004-03-28 position","object moves 28.9 arcsec/h, 49 arcsec over the four exposures; galaxy is 15, 6, 6 and 32 arcsec from the predicted place in turn while the signal stays at the moving place; galaxy is 1.6 sigma in the fixed-sky image",wise_neighbour_check.py
 Sloan 2006,not found; half of the predicted area covered,sdss2004.py
 Spacewatch 2006-03-05 and 03-09,not found; planted fakes recovered 76 percent at mag 20.5 and 2 percent at mag 22,sw2006.py
 "Search of the MPC unlinked file, fakes planted on tilted orbits",4624 of 5053 recovered; no false group in the scrambled control,capt.py
