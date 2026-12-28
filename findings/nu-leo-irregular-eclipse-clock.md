@@ -7,7 +7,6 @@ claim_type: new measurement
 kind: eclipsing-binary-variable-star
 uat:
   - Eclipsing binary stars
-  - Eclipsing binary minima timing method
 moving: false
 discoverer: "Simonluca Landi (@simonlucalandi)"
 discovered_date: "2026-12-28"
