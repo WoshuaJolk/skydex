@@ -1,0 +1,5 @@
+way,images,flux_uJy,error_uJy,blank_places,share_as_bright
+"aperture, radius 0.8 arcsec",7,0.2788,0.0629,1466,0.0464
+"aperture, radius 1.0 arcsec",7,0.2623,0.0775,1466,0.0621
+"star shape, width 1.10 arcsec",7,0.2812,0.0608,1466,0.045
+"star shape, width 1.25 arcsec",7,0.2732,0.0649,1466,0.0525
