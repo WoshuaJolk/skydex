@@ -1,8 +1,8 @@
 ---
 id: yz-cep-2015-infrared-brightening
-name: "YZ Cep: warm dust appeared within three months of its 2015 dimming"
-short_description: "A Sun-like star known for a 17-year dimming a century ago lit up in infrared when it dimmed again in 2015"
-claim: "Follow-up to Liu (2026, arXiv:2612.10405). NEOWISE shows that the G0 dwarf YZ Cep brightened by 56 % at 4.6 micron and 16 % at 3.4 micron between July and December 2015. ASAS-SN and Gaia DR4 place the start of its visible dimming between 25 September and 2 October 2015, and ASAS-SN and INTEGRAL/OMC show it back near its earlier brightness by about 2024. The added light fits dust near 700 K carrying about 2 % of the stellar luminosity; it has faded to a third by 2024 and SPHEREx still finds +19 % at 4.6 micron in 2025-2026. The infrared photocentre moved 0.11 arcsec at the jump, directly away from a blended background star 9 arcsec away, as expected if YZ Cep itself brightened."
+name: "YZ Cep: an infrared brightening in the months when its 2015 dimming began"
+short_description: "A Sun-like star known for a 17-year dimming a century ago lit up in infrared in the months it began to dim in 2015"
+claim: "Follow-up to Liu (2026, arXiv:2612.10405). In the NEOWISE catalogue the G0 dwarf YZ Cep, blended there with a star 9.3 arcsec away, is 56 % brighter at 4.6 micron and 16 % brighter at 3.4 micron on 28 December 2015 than on 5 July 2015; a two-star fit to the images gives +59 % and +21 %. ASAS-SN and Gaia DR4 show a visible dimming that began between 10 September and 2 October 2015. ASAS-SN then shows a median deficit of 0.06-0.11 mag in 2016-2018 and a return to within about 0.03 mag by 2023-2025, with dips continuing. The added light has a colour temperature near 700 K, about 2 % of the stellar luminosity as one blackbody. It has faded by half or more, and SPHEREx shows it still falling in 2025-2026. The infrared photocentre moved 0.11 arcsec at the jump, mostly away from the 9.3 arcsec star; a simulation gives 0.02-0.11 arcsec for that if YZ Cep itself brightened."
 claim_type: characterization
 kind: infrared-brightening-with-optical-dimming
 uat:
@@ -31,28 +31,28 @@ identifiers:
 summary_rows:
   - label: rise at 4.6 micron
     value: "+56 %"
-    dim: "by 28 December 2015; +16 % at 3.4 micron"
+    dim: "catalogue, by 28 December 2015; +16 % at 3.4 micron; two-star fit +59 % and +21 %"
   - label: last quiet infrared visit
     value: "5 July 2015"
     dim: "four flat visits from 2014.0"
   - label: visible dimming begins
-    value: "25 Sep to 2 Oct 2015"
-    dim: "normal in ASAS-SN 23 Sep and Gaia 25 Sep; 0.11 mag fainter 2 Oct"
+    value: "10 Sep to 2 Oct 2015"
+    dim: "ASAS-SN: at the median 10 Sep, 0.02 mag low 23 Sep, 0.11 mag low 2 Oct"
   - label: deepest dip
     value: "1.71 mag, 4 Nov 2015"
-    dim: "ASAS-SN V; Liu (2026) found 1.35-1.42 from an earlier reduction"
+    dim: "ASAS-SN V3; Liu (2026) reports 1.35-1.42; 9 % extra light in one reduction would reconcile them"
   - label: visible recovery
-    value: "by about 2024"
-    dim: "INTEGRAL/OMC V: 0.07 mag faint in 2021, 0.01 in 2024"
+    value: "within 0.03 mag by 2023-2025"
+    dim: "yearly medians; dips continue; OMC V 0.07 mag low in 2021, 0.01 in 2024"
   - label: colour temperature
     value: "about 700 K"
     dim: "590 to 830 K over 17 visits"
   - label: decline
-    value: "to +17 % by mid-2024"
-    dim: "SPHEREx 2025-2026: +19 %, still falling"
+    value: "by half or more"
+    dim: "added 4.6 micron flux: 46 % left in December 2023; SPHEREx 30-45 % in 2025-2026, less if its scale is high"
   - label: photocentre shift
     value: "0.11 arcsec north-west"
-    dim: "directly away from a blended star 9.2 arcsec south-south-east; 140 comparison stars: none"
+    dim: "16 deg from straight away from the 9.3 arcsec star; simulation 0.02-0.11; about 130 comparison stars: median none"
 viewer_data:
   export_pill: "YZ Cep, infrared and visible"
   plot:
@@ -113,7 +113,7 @@ viewer_data:
           - [2023.508, 7.3, 1.4]
           - [2023.952, 5.0, 1.3]
           - [2024.513, 0.4, 2.0]
-      - label: "Visible light (Gaia DR4 G, each transit)"
+      - label: "Visible light (Gaia DR4 G, per transit)"
         color: "#2563eb"
         style: points
         points:
@@ -340,19 +340,31 @@ reproduce:
     - path: findings/code/yz-cep-2015-infrared-brightening/exposures.csv
       label: The NEOWISE single exposures behind the visits, with quality flags
     - path: findings/code/yz-cep-2015-infrared-brightening/centroid.csv
-      label: Infrared photocentre per visit, for YZ Cep and for 140 comparison stars
+      label: Infrared photocentre per visit, for YZ Cep and for the median of 125-132 comparison stars
     - path: findings/code/yz-cep-2015-infrared-brightening/gaia_dr4_epochs.csv
       label: Gaia DR4 epoch photometry (G, BP, RP)
     - path: findings/code/yz-cep-2015-infrared-brightening/spherex.csv
       label: SPHEREx fluxes 0.75 to 5 micron, 2025-2026, our own fits to Level 2 cutouts
     - path: findings/code/yz-cep-2015-infrared-brightening/recompute_update.py
-      label: Recomputes the numbers added on 2026-12-28 (standard Python only)
+      label: Recomputes the numbers added on 2026-12-28, both updates (standard Python only)
+    - path: findings/code/yz-cep-2015-infrared-brightening/notes.md
+      label: Longer statements of each result, with caveats
+    - path: findings/code/yz-cep-2015-infrared-brightening/centroid_simulation.py
+      label: Simulated pull of the 9.3 arcsec star on a one-star fit (needs numpy and scipy)
+    - path: findings/code/yz-cep-2015-infrared-brightening/epsf_w1.csv
+      label: Empirical NEOWISE PSF at 3.4 micron, 4x oversampled, from field stars
+    - path: findings/code/yz-cep-2015-infrared-brightening/epsf_w2.csv
+      label: Empirical NEOWISE PSF at 4.6 micron, 4x oversampled, from field stars
+    - path: findings/code/yz-cep-2015-infrared-brightening/asassn_nov2015_all_rows.csv
+      label: Every ASAS-SN V row from 5 September to 1 December 2015, with quality flags
+    - path: findings/code/yz-cep-2015-infrared-brightening/asassn_apass_check.csv
+      label: ASAS-SN V3 against APASS V for field stars and for YZ Cep before the onset
     - path: findings/code/yz-cep-2015-infrared-brightening/asassn_nights.csv
       label: ASAS-SN Sky Patrol V3, YZ Cep minus six comparison stars, per night and camera
     - path: findings/code/yz-cep-2015-infrared-brightening/omc_nights.csv
       label: INTEGRAL/OMC V-band nightly medians, 2003-2024 (IOMC 3990000041)
     - path: findings/code/yz-cep-2015-infrared-brightening/spitzer.csv
-      label: Spitzer SMOG and SEIP catalogue photometry of YZ Cep and the 9.2 arcsec neighbour
+      label: Spitzer SMOG and SEIP catalogue photometry of YZ Cep and the 9.3 arcsec star
     - path: findings/code/yz-cep-2015-infrared-brightening/neowise_two_star.csv
       label: Two-star fit to the NEOWISE single-exposure images, per visit
     - path: findings/code/yz-cep-2015-infrared-brightening/gaia_dr4_pair.csv
@@ -368,7 +380,7 @@ reproduce:
 credit:
   observed_by: "WISE/NEOWISE, Gaia, SPHEREx, ASAS-SN, INTEGRAL/OMC, Spitzer"
   measured_by: "Matthew Adkisson"
-  found_by: "Matthew Adkisson (infrared jump, photocentre shift, Gaia DR4 and SPHEREx measurements, onset date and recovery from ASAS-SN and OMC). The 1924-1941 dimming, the November 2015 dip in ASAS-SN and OMC, the stellar parameters and the second Gaia DR4 source: B. Liu 2026, arXiv:2612.10405. The 2010 infrared excess: Cruz-Saenz de Miera et al. 2014, MNRAS 437, 391."
+  found_by: "Matthew Adkisson (infrared jump, photocentre shift, Gaia DR4 and SPHEREx measurements, onset date and recovery from ASAS-SN and OMC). The 1924-1941 dimming, the November 2015 dip in ASAS-SN and OMC, the later TESS dips, the stellar parameters, the field star 9.3 arcsec away, the second Gaia DR4 source and the proposed imaging and mid-infrared spectroscopy: B. Liu 2026, arXiv:2612.10405. The earlier infrared excess in WISE data: Cruz-Saenz de Miera et al. 2014, MNRAS 437, 391."
 data:
   survey: "NEOWISE-R, AllWISE, Gaia, SPHEREx, ASAS-SN, INTEGRAL/OMC, Spitzer"
   release: "NEOWISE-R 2024 final, Gaia DR4, SPHEREx DR1 and QR3, ASAS-SN Sky Patrol V3, Spitzer SMOG"
@@ -376,43 +388,45 @@ data:
 known_check:
   date: "2026-12-28"
   sources: ["Liu 2026 (arXiv:2612.10405 v1, full text)", "VarWISE", "Skydex", "GitHub (gaia-dr4-anomalies, gaia-dr4-fading-stars)", "arXiv listing of 2612.10405", "SIMBAD (CfA mirror)", "ADS/SciX", "OpenAlex full text", "Moor et al. 2021 and 2024, Su et al. 2026 (extreme debris disk samples)"]
-  result: "No earlier report of the 2015 infrared brightening found. Liu (2026) reports the 2010 excess, the November 2015 dip and later dips, but its text does not mention NEOWISE or a change in the infrared, and it is still at version 1; it says a separate paper on the present-day dust and the possible companion will follow. The star is not in VarWISE. SIMBAD (CfA mirror, 2026-12-25) lists 15 references, none later than 2021. An ADS/SciX search for YZ Cep in 2016-2027 returned only Liu (2026) and the 2018 GCVS list for Cepheus. Reports in preparation or in data tables may exist."
+  result: "No earlier report of the 2015 infrared brightening found. Liu (2026) cites the WISE excess, reports the November 2015 dip and later dips, and notes the star 9.3 arcsec away, but its text does not mention NEOWISE or a change in the infrared, and it is still at version 1 (checked 2026-12-28); it says a separate paper on the present-day dust, the possible companion and the causes of the dimming will follow. The star is not in VarWISE. SIMBAD (CfA mirror, 2026-12-25) lists 15 references, none later than 2021. An ADS/SciX search for YZ Cep in 2016-2027 returned only Liu (2026) and the 2018 GCVS list for Cepheus. Reports in preparation or in data tables may exist."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-YZ Cep is a Sun-like star that dimmed for 17 years a century ago, as a recent paper found in old photographic plates. When it dimmed again in autumn 2015, it also became half again as bright in infrared light within about three months, which means a large amount of hot dust appeared close to the star at the same time. Its visible light was back to normal by about 2024; the infrared glow is still fading.
+YZ Cep is a Sun-like star that dimmed for 17 years a century ago, as a recent paper found in old photographic plates. In the second half of 2015 it became half again as bright at 4.6 micron, in the same months in which its visible light began a shallow dimming with brief deep dips. Hot dust close to the star is the simplest explanation. The visible light has mostly recovered; the infrared glow is still fading.
 
 ## Introduction
-Liu (2026) could not tell what hid YZ Cep in 1924-1941 and noted a sharp dip in November 2015 and a warm infrared excess measured in 2010; it says an analysis of the present-day dust and a possible companion will follow. Whether the infrared changed in 2015 tests whether the dimming material is near the star.
+Liu (2026) could not establish what caused the 1924-1941 dimming, and noted a sharp dip in November 2015, later dips, and the warm infrared excess found in WISE data by Cruz-Saenz de Miera et al. (2014); it says an analysis of the present-day dust, the possible companion and the causes of the dimming will follow. Whether the infrared changed in 2015 tests whether circumstellar dust changed when the dimming began.
 
 ## Methods
-We reduced the NEOWISE single exposures to per-visit medians (found in a search of 228 million stars), took the Gaia DR4 epoch photometry, and fitted SPHEREx Level 2 cutouts ourselves. The photocentre of YZ Cep in each visit was compared with 140 stars of similar brightness within 12 arcmin. Added 2026-12-28: ASAS-SN Sky Patrol V3 photometry against six comparison stars, the INTEGRAL/OMC V-band light curve, earlier Spitzer catalogue photometry, a two-star fit to the NEOWISE images, and Gaia DR4 astrometry and radial velocities.
+We reduced the NEOWISE single exposures to per-visit medians (found in a search of 228 million stars), took the Gaia DR4 epoch photometry, and fitted SPHEREx Level 2 cutouts ourselves. The photocentre in each visit was compared with about 130 similar stars within 12 arcmin. Added 2026-12-28: ASAS-SN Sky Patrol V3 against six comparison stars, INTEGRAL/OMC, Spitzer, a two-star fit to the NEOWISE images, and Gaia DR4 astrometry and radial velocities. `notes.md` with the code gives each result in full.
 
 ## Results
 | Date | 3.4 micron | 4.6 micron | Gaia G |
 |---|---|---|---|
-| 2014.0 to 2015.5 (4 visits) | 9.54 mag | 9.56 mag | 11.40, flat |
+| 2014.0 to 2015.5 (4 visits) | 9.54 mag | 9.56 mag | 11.40 |
 | 2015.77 to 2015.88 | no visit | no visit | 0.12 mag fainter |
 | 2015.99 | +16 % | +56 % | 0.25 to 0.32 mag fainter |
-| 2016.12 | no visit | no visit | 0.49 mag fainter, redder by 0.20 |
+| 2016.12 | no visit | no visit | 0.45 to 0.49 mag fainter, redder by 0.20 |
 | 2016.5 to 2018.0 | +11 to +18 % | +51 to +57 % | irregular dips |
-| 2024.5 | 0 % | +17 % | no data |
+| 2024.5 (6 exposures) | 0 % | +17 % | no data |
 
-The added light keeps a colour temperature near 700 K for eight years; with one blackbody that is about 2 % of the stellar luminosity from dust at roughly 0.2 au, on top of the cooler excess known from 2010. Gaia finds the star fainter than normal by more than 0.05 mag in 47 of 61 transits from 2016.25 to 2020.0. SPHEREx gives 1.19 times the pre-jump level at 4.6 micron in 2025-2026, falling from 32.4 to 30.2 mJy over three seasons, and 0.98 at 3.4 micron. The infrared photocentre moved by 0.07 arcsec west and 0.09 arcsec north (± 0.015) at the jump and stayed displaced; the comparison stars did not move.
+The added light has a colour temperature near 700 K (590 to 830 K over 17 visits, no change detectable); as one blackbody that is about 2 % of the stellar luminosity at roughly 0.2 au, on top of the cooler excess already known. The added 4.6 micron flux fell to 46 % of its first value by December 2023. SPHEREx gives 45 %, 34 % and 30 % in its three seasons of 2025-2026, or 16-36 % if its scale is 4-7 % high, as a comparison at Ks suggests. The photocentre moved 0.07 arcsec west and 0.09 arcsec north (± 0.02) at the jump; the median of the comparison stars did not move.
 
-- **Onset and recovery:** ASAS-SN finds the star normal on 23 September 2015 (Gaia: 25 September) and 0.11 mag fainter on 2 October. On 4 November it was 1.71 mag below normal (Liu 2026: 1.35-1.42 from an earlier reduction; unexplained), and OMC recorded 1.17 mag on 6 November. OMC, steady to 0.03 mag from 2003 to 2014, gives 0.07 mag in 2021 and 0.01 mag in 2024.
-- **Before the event:** Spitzer's [4.5] = 9.573 ± 0.040 implies a 13 ± 6 % excess, so the event added about five times the earlier 4.6 micron excess.
-- **Blend:** the catalogue fits do not separate a background star 9.2 arcsec away with 0.27-0.32 of YZ Cep's flux. A two-star fit to the images gives +59 % and +21 % for YZ Cep; the background star changed by -5 % and -2 %.
-- **Second Gaia source:** 0.767 arcsec away, due east, with parallax 3.79 ± 0.03 mas (RUWE 3.4) against 3.850 ± 0.008 and a proper motion differing by 0.85 mas/yr (1.0 km/s). Its two epoch radial velocities average -14.6 ± 3.6 km/s; YZ Cep's 13 are constant at -6.1 ± 0.4 km/s across the onset.
+- **Onset:** ASAS-SN has the star at its earlier median on 10 September 2015, 0.02 mag low on 23 September (one night) and 0.11 mag low on 2 October. The infrared rose between 5 July and 28 December, so the data do not say which came first.
+- **November 2015 dip:** 1.71 mag on 4 November in ASAS-SN Sky Patrol V3; Liu (2026) reports 1.35-1.42 mag. A constant 9 % of extra light in one of the two reductions would bring these together, and the 7 November values to within 0.04 mag; we cannot say which is right.
+- **Before and after:** four OMC nights in 2011-2012 are 0.08-0.14 mag low, so small dips predate 2015. Yearly medians are 0.06-0.11 mag low in 2016-2018 (ASAS-SN) and 0.07 and 0.01 mag low in 2021 and 2024 (OMC). Liu (2026) notes that yearly medians stay within 0.10 mag of normal, apart from the OMC year with the 2015 dip, and reports no second long dimming; we read those years as a shallow deficit while the infrared excess was high. Dips continue (Liu: 19 in TESS, 2019-2024).
+- **Blend:** Liu (2026) lists a star 9.3 arcsec away whose parallax puts it in the background; the catalogue fits do not model it. A two-star fit to the images gives +59 % and +21 % for YZ Cep. We cannot explain the 3.4 micron difference from the catalogue's +16 %; it moves the first-visit colour temperature between about 720 and 840 K.
+- **Earlier excess:** Spitzer shows a 13 ± 6 % excess at 4.5 micron before the event, so the rise is nominally five times that (3.5 to 8.6).
+- **Second Gaia source:** 0.767 arcsec due east. Its parallax and proper motion fit a pair about 200 au apart, but its radial velocity differs by 8.5 ± 3.7 km/s and may be contaminated by YZ Cep, so whether it is bound is unsettled. YZ Cep's 13 epoch velocities show no change across the onset.
 
 ## Discussion
-- **Where the dust is:** the blend's catalogue position is pulled toward the background star. At the jump it moved 0.11 arcsec directly away from that star, as expected when only YZ Cep brightens, and 0.03 ± 0.02 arcsec west, away from the second Gaia source. Both are consistent with the new light being on YZ Cep itself.
-- **Is the second source bound?** Parallax and proper motion fit a pair about 200 au apart in projection, but the radial velocities differ by 8.5 ± 3.7 km/s. Unsettled.
-- **What it does not show:** this ties hot dust to the 2015 dimming, not to the 1924-1941 one, and does not say whether a collision, a disk warp or a companion's disk made it.
-- **Limits:** two infrared bands, visits six months apart. ASAS-SN changed from V to g in 2018, so the recovery rests on OMC and on a 0.14 mag rise within one g-band camera from 2018 to 2026. The Spitzer date was not checked beyond its programme (50398).
-- **Decisive test:** high-resolution imaging to place the second source, and a mid-infrared spectrum of the dust.
+- **Where the new light is:** the blend's catalogue position is pulled toward the 9.3 arcsec star. At the jump it moved 0.11 arcsec, 16 degrees from straight away from that star, and stayed displaced in all 18 later visits. A simulation gives 0.02-0.11 arcsec, depending on band and fitting radius, if YZ Cep alone brightened, so the observed shift is at the top of that range. The remaining 0.03 ± 0.02 arcsec is away from the second Gaia source. The new light is on YZ Cep to within a few tenths of an arcsec; the 0.2 au comes only from the colour temperature.
+- **What it does not show:** this ties hot dust to the 2015 episode, not to the far deeper 1924-1941 dimming, whose onset was 91 years earlier, and does not say whether a collision, a disk warp or a companion's disk made it.
+- **Limits:** two infrared bands, visits six months apart, and catalogue errors that are optimistic for a blend. The weak last NEOWISE visit (31 %) lies below SPHEREx's first season unless SPHEREx reads high, and SPHEREx finds 0.98 of the pre-jump level at 3.4 micron, less than 700 K dust would give. The V-to-g change in ASAS-SN leaves the recovery uncertain by an estimated 0.03 mag.
+- **Next tests, as Liu (2026) proposes:** high-resolution imaging of the second source, and a mid-infrared spectrum of the dust.
 
 ## Corrections
 - 2026-12-27: first posted.
 - 2026-12-28: added ASAS-SN, INTEGRAL/OMC, Spitzer, a two-star NEOWISE image fit, and Gaia DR4 astrometry and radial velocities. Two statements corrected: the visible dimming began between 25 September and 2 October 2015 (10 October was Gaia's first faint transit), and the northward photocentre shift, called unexplained before, comes from a blended background star 9.2 arcsec to the south-south-east that the first version did not mention.
+- 2026-12-28, second update after an independent audit: onset window widened to 10 September-2 October (the earlier lower bound was not supported); "steady" and "recovered" qualified; the fade restated; Liu (2026) credited for the 9.3 arcsec star and the proposed tests; "from an earlier reduction" and "measured in 2010" removed as our inferences; photocentre wording, its simulation and the number of comparison stars (about 130, not 140) corrected.
