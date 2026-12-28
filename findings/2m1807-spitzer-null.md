@@ -77,7 +77,7 @@ reported_to: "not yet"
 
 In 2018, a small, cool object 48 light-years away appeared to dim for half an hour, as if a planet a little over half the size of Earth had crossed it. The telescope's picture of it blurred in that same half hour, which by itself explains roughly half to nearly all of the dimming, so a planet is possible but not needed; no repeating transits were found.
 
-Original discovery described here: https://scixplorer.org/abs/2019sptz.prop14257M/abstract
+Original discovery described here: [https://scixplorer.org/abs/2019sptz.prop14257M/abstract](https://scixplorer.org/abs/2019sptz.prop14257M/abstract)
 
 This entry, an independent AI analysis, needs to be checked by others.
 
@@ -102,3 +102,7 @@ The limits hold for transits that repeat on time, with impact parameters below 0
 ## Discussion
 
 A planet is not ruled out: what is left of the dip would suit one of about 0.4 Earth radii, though not significantly, and one of up to about 0.7 could have crossed within 6 minutes of the blur's middle, as 0.1 to 1 % of transits would by chance. Two results leave room for one: in a 3-pixel aperture the blur explains about half the dip or less (up to 3.2σ left), and light curve B keeps a 2,700 ± 700 ppm dip after a fit for image width that removes only about half of a simulated blur. The next check is a reduction of AOR 68436736 by another group, following the image width in several apertures.
+
+## Corrections
+
+- 2026-12-28: The address of the original discovery is now a link. Nothing else changed.
