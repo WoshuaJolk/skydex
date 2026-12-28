@@ -142,6 +142,8 @@ reproduce:
       label: Gaia DR4 epoch photometry (G, BP, RP)
     - path: findings/code/k-dwarf-one-off-infrared-burst-2016/spherex.csv
       label: SPHEREx fluxes 0.75 to 5 micron, 2025-2026, our own fits to Level 2 cutouts
+    - path: findings/code/k-dwarf-one-off-infrared-burst-2016/image_difference.csv
+      label: Position and size of the added light in differenced NEOWISE images, per visit
     - path: findings/code/k-dwarf-one-off-infrared-burst-2016/comparison_stars.csv
       label: 245 comparison stars at the same distance from the bright neighbour
     - path: findings/code/k-dwarf-one-off-infrared-burst-2016/visits.py
@@ -188,7 +190,11 @@ The added light has a colour temperature near 620 K in the first three visits; f
 
 ## Discussion
 - **Bright neighbour:** a star of W2 = 0.9 lies 5.8 arcmin away and half the exposures carry a halo flag at 3.4 micron. The 245 comparison stars at the same distance changed by a median 0.016 mag and at most 0.15 mag against 0.39 mag here, and flagged and unflagged exposures agree.
-- **Background source:** the centroid limits an unrelated variable source to within about 0.15 arcsec; Gaia has no other source within 8 arcsec. We did not difference the images.
+- **Background source:** the catalogue centroid limits an unrelated variable source to within about 0.15 arcsec. Differences of the NEOWISE images themselves (burst minus quiet visits of the same season, re-centred for proper motion) show a point source like the star, 0.11 ± 0.09 arcsec west and 0.17 ± 0.08 arcsec south of it on average over three visits. That direction is opposite a constant W2 = 11.2 star 14 arcsec to the north-north-east, whose subtraction residual probably pulls the centroid. Gaia has no other source within 8 arcsec; Pan-STARRS has a faint one at 2.5 arcsec, which both measurements exclude as the source.
 - **Age unknown:** the 4.07 day rotation suggests a star younger than a few hundred million years or a close binary, while its 44 km/s motion relative to the local standard of rest is more typical of an older star. Wilson et al. (2023) list an age near 10^8.1 yr. There is no spectrum in LAMOST, APOGEE, DESI, RAVE or GALAH.
 - **Activity:** a ZTF alert (ZTF20aavmutd) shows the star about 0.6 mag brighter in r in one image on 19 July 2022 and normal otherwise. If real it is probably a stellar flare, which fits an active star; it comes six years after the infrared event and lasts too briefly to explain it.
 - **Decisive test:** a spectrum for lithium, activity and radial-velocity changes would settle youth and binarity.
+
+## Corrections
+- 2026-12-27: first posted; same day, related searches, the wider prior-work check and the 2022 ZTF alert added.
+- 2026-12-28: image differencing and the list of neighbouring sources added; the first version said the images had not been differenced. No measured number changed.
