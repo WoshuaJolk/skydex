@@ -1,0 +1,62 @@
+kind,name,sigma
+known stream,Gaia-11.ibata2021,1.32
+known stream,LMS-1.malhan2021,5.52
+known stream,M68-Fjorm.ibata2021,1.84
+known stream,AAU-ATLAS.li2021,8.68
+known stream,NGC288.ibata2024,1.88
+strip beside LMS-1.malhan2021,,6.59
+strip beside LMS-1.malhan2021,,6.16
+strip beside LMS-1.malhan2021,,6.32
+strip beside LMS-1.malhan2021,,6.06
+strip beside LMS-1.malhan2021,,7.47
+strip beside LMS-1.malhan2021,,9.36
+strip beside LMS-1.malhan2021,,7.41
+strip beside LMS-1.malhan2021,,8.09
+strip beside LMS-1.malhan2021,,7.93
+strip beside LMS-1.malhan2021,,7.10
+strip beside LMS-1.malhan2021,,7.25
+strip beside LMS-1.malhan2021,,7.75
+strip beside LMS-1.malhan2021,,6.48
+strip beside LMS-1.malhan2021,,5.32
+strip beside LMS-1.malhan2021,,8.24
+strip beside LMS-1.malhan2021,,6.45
+strip beside LMS-1.malhan2021,,6.82
+strip beside LMS-1.malhan2021,,6.74
+strip beside LMS-1.malhan2021,,6.49
+strip beside LMS-1.malhan2021,,6.51
+strip beside LMS-1.malhan2021,,6.00
+strip beside LMS-1.malhan2021,,8.63
+strip beside LMS-1.malhan2021,,7.31
+strip beside LMS-1.malhan2021,,6.85
+strip beside LMS-1.malhan2021,,6.71
+strip beside LMS-1.malhan2021,,7.65
+strip beside LMS-1.malhan2021,,6.94
+strip beside LMS-1.malhan2021,,7.20
+strip beside LMS-1.malhan2021,,5.41
+strip beside LMS-1.malhan2021,,6.66
+strip beside LMS-1.malhan2021,,6.69
+strip beside LMS-1.malhan2021,,5.84
+strip beside LMS-1.malhan2021,,7.66
+strip beside LMS-1.malhan2021,,7.99
+strip beside LMS-1.malhan2021,,6.40
+strip beside LMS-1.malhan2021,,5.81
+strip beside LMS-1.malhan2021,,6.21
+strip beside LMS-1.malhan2021,,8.73
+strip beside LMS-1.malhan2021,,7.15
+strip beside LMS-1.malhan2021,,6.43
+chance strip in a shuffled sky,,0.61
+chance strip in a shuffled sky,,-0.20
+chance strip in a shuffled sky,,-0.34
+chance strip in a shuffled sky,,-0.31
+chance strip in a shuffled sky,,-0.33
+chance strip in a shuffled sky,,0.68
+chance strip in a shuffled sky,,-0.10
+chance strip in a shuffled sky,,0.38
+chance strip in a shuffled sky,,-0.50
+chance strip in a shuffled sky,,-1.20
+chance strip in a shuffled sky,,-0.30
+chance strip in a shuffled sky,,-0.80
+chance strip in a shuffled sky,,-0.17
+chance strip in a shuffled sky,,0.08
+chance strip in a shuffled sky,,-0.84
+chance strip in a shuffled sky,,-0.14
