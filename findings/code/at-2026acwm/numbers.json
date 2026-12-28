@@ -1,0 +1,380 @@
+{
+ "alerts": {
+  "exposures": 715,
+  "nights": 299,
+  "used": 695,
+  "nights_used": 292,
+  "by_band": {
+   "g": 259,
+   "r": 333,
+   "i": 103
+  },
+  "first": "2019-09-06",
+  "last": "2026-12-19"
+ },
+ "all": {
+  "points": 695,
+  "best_cycles_a_day": 15.44639,
+  "minutes": 93.2257,
+  "power": 0.363,
+  "one_day_neighbours": [
+   0.252,
+   0.245
+  ],
+  "half_period": 0.255,
+  "range_mag": 0.56,
+  "brightest_at_phase": 0.5,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.062,
+   "nights_moved_by_up_to_90_min": 0.077,
+   "trials": 100
+  }
+ },
+ "2020": {
+  "points": 81,
+  "best_cycles_a_day": 15.44658,
+  "minutes": 93.2245,
+  "power": 0.644,
+  "one_day_neighbours": [
+   0.562,
+   0.601
+  ],
+  "half_period": 0.279,
+  "range_mag": 0.66,
+  "brightest_at_phase": 0.51,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.429,
+   "nights_moved_by_up_to_90_min": 0.48,
+   "trials": 100
+  }
+ },
+ "2023": {
+  "points": 81,
+  "best_cycles_a_day": 15.44694,
+  "minutes": 93.2224,
+  "power": 0.337,
+  "one_day_neighbours": [
+   0.287,
+   0.26
+  ],
+  "half_period": 0.192,
+  "range_mag": 0.62,
+  "brightest_at_phase": 0.47,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.362,
+   "nights_moved_by_up_to_90_min": 0.406,
+   "trials": 100
+  }
+ },
+ "2024": {
+  "points": 175,
+  "best_cycles_a_day": 15.44629,
+  "minutes": 93.2263,
+  "power": 0.434,
+  "one_day_neighbours": [
+   0.356,
+   0.333
+  ],
+  "half_period": 0.404,
+  "range_mag": 0.67,
+  "brightest_at_phase": 0.51,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.186,
+   "nights_moved_by_up_to_90_min": 0.241,
+   "trials": 100
+  }
+ },
+ "2026": {
+  "points": 352,
+  "best_cycles_a_day": 15.44633,
+  "minutes": 93.226,
+  "power": 0.376,
+  "one_day_neighbours": [
+   0.284,
+   0.314
+  ],
+  "half_period": 0.274,
+  "range_mag": 0.55,
+  "brightest_at_phase": 0.5,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.098,
+   "nights_moved_by_up_to_90_min": 0.111,
+   "trials": 100
+  }
+ },
+ "g": {
+  "points": 259,
+  "best_cycles_a_day": 15.44638,
+  "minutes": 93.2257,
+  "power": 0.513,
+  "one_day_neighbours": [
+   0.382,
+   0.428
+  ],
+  "half_period": 0.233,
+  "range_mag": 0.73,
+  "brightest_at_phase": 0.5,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.187,
+   "nights_moved_by_up_to_90_min": 0.199,
+   "trials": 100
+  }
+ },
+ "r": {
+  "points": 333,
+  "best_cycles_a_day": 15.4464,
+  "minutes": 93.2256,
+  "power": 0.345,
+  "one_day_neighbours": [
+   0.237,
+   0.235
+  ],
+  "half_period": 0.277,
+  "range_mag": 0.57,
+  "brightest_at_phase": 0.5,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.118,
+   "nights_moved_by_up_to_90_min": 0.186,
+   "trials": 100
+  }
+ },
+ "i": {
+  "points": 103,
+  "best_cycles_a_day": 15.44644,
+  "minutes": 93.2253,
+  "power": 0.435,
+  "one_day_neighbours": [
+   0.32,
+   0.314
+  ],
+  "half_period": 0.354,
+  "range_mag": 0.49,
+  "brightest_at_phase": 0.5,
+  "highest_power_in_shuffles": {
+   "magnitudes_mixed_within_a_month": 0.316,
+   "nights_moved_by_up_to_90_min": 0.325,
+   "trials": 100
+  }
+ },
+ "period": {
+  "minutes": 93.22567,
+  "error": 4e-05,
+  "cycles_a_day": 15.446389,
+  "error_cycles_a_day": 7e-06
+ },
+ "which_cycle": {
+  "46.6 min only": 0.248,
+  "93.2 and 46.6 min": 0.363,
+  "also 186.5 and 62.2 min": 0.363
+ },
+ "season_predicted_from_the_others": {
+  "2020": {
+   "period_without_it": 93.2257,
+   "correlation": 0.721,
+   "highest_in_2000_shuffles": 0.377
+  },
+  "2023": {
+   "period_without_it": 93.2256,
+   "correlation": 0.475,
+   "highest_in_2000_shuffles": 0.371
+  },
+  "2024": {
+   "period_without_it": 93.2257,
+   "correlation": 0.562,
+   "highest_in_2000_shuffles": 0.244
+  },
+  "2026": {
+   "period_without_it": 93.2257,
+   "correlation": 0.592,
+   "highest_in_2000_shuffles": 0.202
+  }
+ },
+ "catalogue_by_year": {
+  "2018 r": {
+   "points": 6,
+   "median": 20.42,
+   "brightest": 20.15,
+   "faintest": 21.24
+  },
+  "2018 i": {
+   "points": 1,
+   "median": 20.15,
+   "brightest": 20.15,
+   "faintest": 20.15
+  },
+  "2019 r": {
+   "points": 14,
+   "median": 19.72,
+   "brightest": 19.27,
+   "faintest": 20.92
+  },
+  "2019 i": {
+   "points": 7,
+   "median": 19.61,
+   "brightest": 19.31,
+   "faintest": 20.53
+  },
+  "2020 r": {
+   "points": 72,
+   "median": 18.89,
+   "brightest": 18.42,
+   "faintest": 19.76
+  },
+  "2020 i": {
+   "points": 1,
+   "median": 18.58,
+   "brightest": 18.58,
+   "faintest": 18.58
+  },
+  "2021 r": {
+   "points": 12,
+   "median": 18.63,
+   "brightest": 17.98,
+   "faintest": 21.19
+  },
+  "2022 r": {
+   "points": 11,
+   "median": 20.61,
+   "brightest": 20.07,
+   "faintest": 21.69
+  },
+  "2022 i": {
+   "points": 3,
+   "median": 20.17,
+   "brightest": 19.44,
+   "faintest": 20.25
+  },
+  "2023 r": {
+   "points": 45,
+   "median": 19.3,
+   "brightest": 18.6,
+   "faintest": 20.77
+  },
+  "2023 i": {
+   "points": 34,
+   "median": 19.18,
+   "brightest": 18.82,
+   "faintest": 20.18
+  },
+  "2024 r": {
+   "points": 104,
+   "median": 19.0,
+   "brightest": 18.34,
+   "faintest": 20.46
+  },
+  "2024 i": {
+   "points": 15,
+   "median": 19.18,
+   "brightest": 18.7,
+   "faintest": 19.71
+  },
+  "2025 r": {
+   "points": 8,
+   "median": 21.33,
+   "brightest": 20.8,
+   "faintest": 21.58
+  },
+  "2025 i": {
+   "points": 4,
+   "median": 20.7,
+   "brightest": 20.4,
+   "faintest": 21.09
+  }
+ },
+ "catalogue_2021_r": {
+  "january": {
+   "points": 10,
+   "median": 18.56
+  },
+  "later": {
+   "2021-08-27": 20.83,
+   "2021-09-04": 21.19
+  }
+ },
+ "catalogue_period": {
+  "points": 278,
+  "minutes": 93.2257,
+  "power": 0.367,
+  "half_period": 0.324
+ },
+ "alerts_by_year": {
+  "2019 g": {
+   "points": 5,
+   "median": 19.38,
+   "first": "2019-09-06",
+   "last": "2019-11-25"
+  },
+  "2019 r": {
+   "points": 8,
+   "median": 19.7,
+   "first": "2019-09-06",
+   "last": "2019-11-25"
+  },
+  "2020 g": {
+   "points": 39,
+   "median": 19.22,
+   "first": "2020-09-22",
+   "last": "2020-12-04"
+  },
+  "2020 r": {
+   "points": 48,
+   "median": 18.95,
+   "first": "2020-09-22",
+   "last": "2020-12-07"
+  },
+  "2022 g": {
+   "points": 4,
+   "median": 20.24,
+   "first": "2022-07-08",
+   "last": "2022-09-19"
+  },
+  "2023 g": {
+   "points": 40,
+   "median": 19.74,
+   "first": "2023-06-18",
+   "last": "2023-10-18"
+  },
+  "2023 r": {
+   "points": 41,
+   "median": 19.31,
+   "first": "2023-06-18",
+   "last": "2023-10-20"
+  },
+  "2024 g": {
+   "points": 71,
+   "median": 19.29,
+   "first": "2024-06-12",
+   "last": "2024-12-09"
+  },
+  "2024 r": {
+   "points": 101,
+   "median": 19.0,
+   "first": "2024-06-03",
+   "last": "2024-12-20"
+  },
+  "2024 i": {
+   "points": 3,
+   "median": 18.87,
+   "first": "2024-09-23",
+   "last": "2024-09-24"
+  },
+  "2026 g": {
+   "points": 114,
+   "median": 19.39,
+   "first": "2026-06-04",
+   "last": "2026-12-17"
+  },
+  "2026 r": {
+   "points": 139,
+   "median": 19.0,
+   "first": "2026-05-01",
+   "last": "2026-12-19"
+  },
+  "2026 i": {
+   "points": 102,
+   "median": 19.06,
+   "first": "2026-05-08",
+   "last": "2026-11-22"
+  }
+ }
+}
