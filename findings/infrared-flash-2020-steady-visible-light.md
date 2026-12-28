@@ -2,7 +2,7 @@
 id: infrared-flash-2020-steady-visible-light
 name: "An infrared flash on a steady star in Cygnus, November 2020 (WISEA J205932.78+414919.3)"
 short_description: "A star became 4.5 times brighter in infrared for months while its visible light stayed constant"
-claim: "Candidate, cause unknown: Gaia DR4 2065651640411368192 (865 pc), flat in NEOWISE for 13 visits from 2014 to May 2020, was 4.5 times brighter at 4.6 micron and 2.2 times at 3.4 micron on 7 November 2020, 1.9 and 1.3 times in May 2021, and normal again by May 2022. ZTF g and r were normal two days before and four days after the peak visit and stayed within 0.06 mag throughout. The added light fits dust cooling from about 850 to 650 K with a peak luminosity of 0.4 solar. The star is not Sun-like and its type is not established."
+claim: "Candidate, cause unknown: Gaia DR4 2065651640411368192 (865 pc), flat in NEOWISE for 13 visits from 2014 to May 2020, was 4.5 times brighter at 4.6 micron and 2.2 times at 3.4 micron on 7 November 2020, 1.9 and 1.3 times in May 2021, and normal again by May 2022. ZTF g and r were normal two days before and four days after the peak visit and stayed within 0.06 mag throughout, perhaps 2 % brighter in the following month. The added light fits dust cooling from about 850 to 650 K with a peak luminosity of 0.4 solar. The star is not Sun-like and its type is not established."
 claim_type: candidate
 kind: unexplained-infrared-flash
 uat:
@@ -208,7 +208,7 @@ data:
   usage_rules: "Public data"
 known_check:
   date: "2026-12-27"
-  sources: ["GitHub code search", "Zenodo", "OpenAlex", "Skydex", "VarWISE", "VSX (VizieR copy)", "GCVS", "Gaia DR3 variables", "Gaia DR4 variability flag", "ASAS-SN variables", "ATLAS variables", "ZTF periodic variables", "Gaia Science Alerts"]
+  sources: ["GitHub code search", "Zenodo", "OpenAlex", "Skydex", "VarWISE", "VSX (VizieR copy)", "GCVS", "Gaia DR3 variables", "Gaia DR4 variability flag", "ASAS-SN variables", "ATLAS variables", "ZTF periodic variables", "Gaia Science Alerts", "ALeRCE"]
   result: "No earlier report found: the Gaia identifiers return nothing in GitHub code search, Zenodo or OpenAlex, and the star is in none of the variable-star lists checked or the Gaia Science Alerts. Gaia DR4 flags it as not variable (its data end before the flash). We could not reach SIMBAD or the VSX web site and did not query TNS or ADS, so other reports may exist."
 reported_to: "not yet"
 ---
@@ -231,12 +231,13 @@ The star was flagged in a search of the NEOWISE single-exposure table for 228 mi
 | 7 November 2021 | × 1.05 | × 1.21 | 650 K |
 | 29 May 2022 to 2023.9 | × 1.00 | × 1.00 to 1.03 | |
 
-The peak visit has 17 exposures over 1.4 days, all unflagged and constant to 0.05 mag. ZTF observed on 5 and 11 November 2020 and its 55 points within 50 days of the peak have a median 0.007 mag brighter than the long-term median. Gaia DR4 G stayed between 13.38 and 13.41 from 2014.6 to 2020.0. AllWISE shows no excess in 2010. The comparison stars changed by at most 0.03 mag at 4.6 micron.
+The peak visit has 17 exposures over 1.4 days, all unflagged and constant to 0.05 mag. ZTF observed on 5 and 11 November 2020 and its 55 points within 50 days of the peak have a median 0.007 mag brighter than the long-term median. The 30-day medians just after the peak visit are 0.02 mag brighter in g and 0.015 in r. Gaia DR4 G stayed between 13.38 and 13.41 from 2014.6 to 2020.0. AllWISE shows no excess in 2010. The comparison stars changed by at most 0.03 mag at 4.6 micron.
 
 The colours (G = 13.37, BP−RP = 1.26, J−K = 0.36) and E(B−V) = 0.71 from Wilson et al. (2023) fit an A or F star of roughly ten solar luminosities; without that reddening it would be a K subgiant. Gaia DR4 gives a radial velocity of +137 km/s. SPHEREx finds 1.19 times the old level at 4.6 micron in mid-2025, falling to 1.10 by 2026, with 3.4 micron falling from 1.08 to 1.00; NEOWISE in May 2024 was at 1.06.
 
 ## Discussion
 - **What it could be:** dust made or lit up quickly and seen from the side, intercepting about 3 % of the light of an A or F star, or more of a fainter one. A dust-forming outburst should dim the star if the dust crosses our line of sight; none is seen.
 - **A second episode?** The SPHEREx decline suggests another, weaker event after mid-2024. A comparison between two instruments can be off by several percent, so this is tentative.
+- **ZTF alerts:** ALeRCE lists 11 alerts at the position (ZTF18acitwwv) between 2018 and 2025: isolated images 0.1 to 0.2 mag off in either direction with low real-bogus scores, as bright stars often give. One, in g on 27 December 2020, seven weeks after the peak visit, is 0.07 mag brighter. A visible brightening of a few percent after the flash is possible; a dimming is not seen.
 - **Unrelated source:** a transient within about 0.06 arcsec of the star would look the same. Gaia has no other source within 3 arcsec.
 - **Decisive test:** a spectrum to settle the type of star, and continued 4.6 micron monitoring with SPHEREx.
