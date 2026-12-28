@@ -1,0 +1,45 @@
+{
+ "object": "SLLTNZ3",
+ "frame": "barycentric, ICRF equatorial, au and au/day",
+ "epoch_mjd_utc": 58286.296774,
+ "state": [
+  12.92850461736555,
+  -39.60075560441544,
+  -17.01169490238256,
+  0.0033412981372661237,
+  -0.0002253440433341073,
+  0.0007489666376251457
+ ],
+ "a_au": 212.5539,
+ "a_formal_sigma": 16.0418,
+ "a_adopted_sigma": 15,
+ "e": 0.80377,
+ "i_deg": 13.49042,
+ "node_deg": 285.9313,
+ "peri_deg": 327.513,
+ "mean_anomaly_deg": 2.267,
+ "q_au": 41.71,
+ "chi2": 4.5,
+ "dof": 8,
+ "chi2_at_fixed_a_au": {
+  "130": 691.9,
+  "160": 182.9,
+  "190": 25.9,
+  "212": 2.7,
+  "240": 23.9,
+  "300": 138.2
+ },
+ "chi2_at_fixed_a_note": "computed before one exposure of 2019-07-06 was removed",
+ "heliocentric_for_3d_view": {
+  "a": 222.75117,
+  "e": 0.812758,
+  "i": 13.46432,
+  "node": 285.92595,
+  "peri": 327.58085,
+  "M0": 2.10412,
+  "n": 0.000296465,
+  "epoch": 2458286.796774,
+  "label": "SLLTNZ3",
+  "color": "#4f7391"
+ }
+}
