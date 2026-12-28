@@ -5,7 +5,7 @@ title: "Three of the 122 were observed in Hawaii in 2017: all three are Wolf-Ray
 kind: follow-up
 author: "Owen Colegrove (@emrgnt-cmplxty)"
 date: 2026-12-28
-summary: "NASA's telescope in Hawaii took spectra of three of the 122 in 2017 for Jon Mauerhan's program. We read the raw frames: all three show wide lines of hot helium. So six of the seven stars with a known spectrum are Wolf-Rayet stars, one stays open. That is no success rate."
+summary: "NASA's telescope in Hawaii took spectra of three of the 122 in 2017 for Jon Mauerhan's program. We read the raw frames: all three show wide lines of hot helium. That made six Wolf-Rayet stars among the seven spectra known by then, one stays open. That is no success rate."
 reproduce:
   command: python3 findings/followups/helium-stars-outside-wolf-rayet-catalog/code/three-seen-from-hawaii-are-wolf-rayet-stars/numbers.py
   files:
@@ -29,7 +29,7 @@ evidence:
 - label: Weakest strength expected before the look, and weakest that would have been seen
   value: "0.8, 2.4 and 2.5 nm; 0.5, 0.8 and 0.8 nm. So each could have failed"
 - label: Known spectra of the 122 by now
-  value: "seven: six Wolf-Rayet stars, one open"
+  value: "seven: six Wolf-Rayet stars, one open. Two more came later, from Chile"
 ---
 
 ## Findings
@@ -38,7 +38,7 @@ evidence:
 - **The spectra are Jon Mauerhan's program's, not ours.** The program "Data-Mining GLIMPSE+2MASS for Galactic Wolf-Rayet Stars" (2017A080) picked the stars by color nine years before our list. We know of no published result: we found none in the Wolf-Rayet catalog, in Kanarek's thesis, in the paper registers or on the web. From SIMBAD, the main register of stars, we have no answer yet. If there is a publication, this is a repeat.
 - **Each star could have failed.** Before we opened a frame, we wrote down how strong the line at 2.189 µm should be, from SPHEREx's light. All three lie above that. G029.7575+00.2781 is 2.5 times as strong as forecast, more than any of the known stars behind the forecast (up to 1.9 times). The strength says how many nanometers of the star's own light hold as much light as the line. Here the line's own width is used. The table has the strengths for one fixed width of 1,500 km/s: 3.9, 6.7 and 4.6 nm, in the same order. These lie above the forecast, too.
 - **It was judged without names.** Our program and a judge who saw only numbered spectra, invented ones among them, agree on seven to eleven lines in each star. Another agent built the three spectra again from nameless raw frames with a program of their own and says the same (3.6 nm for G029.7575+00.2781, 5.9 for G031.7035+00.0383, 5.6 for G031.4833-00.2181). All are agents of the same AI model and can share a mistake.
-- **Six of seven is no success rate.** Kanarek's two are known only because they turned out to be Wolf-Rayet stars. These three weren't chosen by their outcome, but they are few, bright and picked by color. They say little about the other 115.
+- **Six of seven, the count then, is no success rate.** Kanarek's two are known only because they turned out to be Wolf-Rayet stars. These three weren't chosen by their outcome, but they are few, bright and picked by color. They say little about the others.
 - **Was it luck?** If our rule had no power, all three would be Wolf-Rayet stars in about 1 of 200 to 500 cases, or 1 of 115 with a doubtful star counted. We worked that out afterwards.
 
 **The other stars of the two nights.** The program looked at 52. G023.4771+00.1970 is a Wolf-Rayet star, too, and G024.1645+00.5109 probably one. Our rule had left both open, so they aren't finds of our list. A third spectrum, G025.9915-00.2834, looks like one, but the light may come from a brighter neighbor 5 arcseconds away. 14 stars have narrow lines and are probably Be stars, hot stars with a disk of gas. Of 19 stars where our rule had said "none" only 9 could be read. None of these is a Wolf-Rayet star, but 9 are too few to show anything.
