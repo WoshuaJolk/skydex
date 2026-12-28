@@ -4,7 +4,7 @@ name: NU Leo
 short_description: "A known eclipsing star whose eclipse clock has drifted irregularly since 1897, and runs slower since 2023"
 claim: "The primary eclipses of the known eclipsing binary NU Leo (1.297914 d) do not keep a constant period: on a fixed ephemeris they moved from 108 minutes early around 1944 to 13 minutes late around 1988, back to 27 minutes early by 2020, and since 2023 they arrive about 7.8 minutes later every year. One period change, a steady change or a third star alone do not describe the 61 timings. Whether a third star contributes is not settled."
 claim_type: new measurement
-kind: eclipsing binary period variation
+kind: eclipsing-binary-variable-star
 uat:
   - Eclipsing binary stars
   - Eclipsing binary minima timing method
