@@ -1,0 +1,57 @@
+gaia_dr4_source_id,color_nm_star,color_nm_seen_from_the_sun,height,score,width_samples,esa_class,esa_gives_a_speed,average_moved_by_km_s,color_nm_in_single_passes,passes_height,passes_score,passes_halves,passes_telescopes,passes_height_above_expected,passes_score_above_expected,reason
+506351119219453568,846.85,846.825,0.0756,8.65,1.6,B,no,792,844.594,,,0.0 0.0,0.0 0.0,,,"rests on 23 of 127 exposures: ESA moved the passes by a wrong speed, so the edge of the range lies here"
+3073137340392062848,869.4,870.602,0.4544,8.71,1.0,G,yes,-414,870.602,,,0.0 0.0,0.0 0.0,,,rests on 3 of 80 exposures: outside the range that all passes cover
+4049715425014095872,851.65,853.025,0.2672,8.44,2.0,,no,846,850.625,0.172,3.6,1.8 3.4,3.2 1.9,,,a bump in a very cool star; not clear in the single passes
+5858925902582272256,856.9,856.900,0.1057,8.37,2.0,,no,752,854.756,0.011,1.1,1.8 -0.1,1.2 0.2,,,one of many bumps in the bands of a very cool star
+5405674636526894976,857.3,857.775,0.7987,9.52,2.5,AGBC,no,556,856.187,1.127,17.9,12.4 12.9,11.2 13.9,,,"gap between the dark bands of a carbon star; checked: steady in the passes at 856.19, where it stands before ESA moved the average"
+4053747020535962624,863.15,863.072,0.1301,11.29,2.0,B,yes,22,863.087,0.024,5.0,1.0 6.3,6.9 0.1,0.114,24.2,nitrogen (863.16) in the hot supergiant LS 4256; its color drifts from pass to pass
+4053747020535962624,849.25,849.173,0.1092,9.82,3.0,B,yes,22,849.188,0.058,8.1,4.2 7.1,6.0 5.4,0.072,9.8,iron (849.24) in the hot supergiant LS 4256; its color drifts from pass to pass
+489893766606405120,847.75,847.750,0.4326,13.18,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+4076655791975399936,847.75,847.879,0.6731,8.59,2.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+3370573235915266176,859.75,859.925,0.1409,8.71,2.5,B,no,0,859.925,0.103,13.5,10.7 8.3,8.9 10.2,0.156,20.2,"hydrogen (860.08), double line of a disk around a hot star"
+4894247420003587968,868.7,868.925,0.172,12.75,1.6,,no,880,866.382,0.061,14.3,11.7 8.3,9.3 11.0,,,calcium (866.45); ESA moved the average by a wrong speed
+2026679927503031936,847.75,847.873,0.5448,9.57,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+2026924985469255680,847.75,847.668,0.8565,12.64,3.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+445240022421595520,847.75,847.727,0.4449,8.1,2.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+6057611742503157760,846.75,847.275,0.209,9.42,0.8,B,no,622,845.521,,,0.0 0.0,0.0 0.0,,,"rests on 4 of 48 exposures: ESA moved the passes by a wrong speed, so the edge of the range lies here"
+5284201794471541504,851.025,851.885,0.6135,8.55,1.6,AGBC,yes,-302,851.883,0.894,23.9,15.1 18.6,16.3 17.7,0.725,18.6,"gap between the dark bands of a carbon star; checked: the 40 most similar stars have it, too"
+5588107873535095168,847.75,848.037,0.6187,11.25,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+379159751546888960,869.025,868.799,0.0702,9.31,1.6,A,yes,78,868.799,0.010,1.2,1.9 -0.2,0.4 1.2,0.064,7.5,shoulder of a dark line that is narrower or weaker than the blocks expect; no steady peak above its surroundings
+3331232984751244800,847.75,847.988,0.6075,8.77,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+3331257659340401536,860.175,860.175,0.3046,8.9,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+2179970681854919552,858.25,857.675,1.2733,10.7,1.6,AGBC,no,608,855.939,1.891,33.5,23.9 23.5,24.5 22.9,,,"gap between the dark bands of a carbon star; checked: steady in the passes at 855.94, where it stands before ESA moved the average"
+5312091181796318976,847.75,847.923,0.7982,11.19,3.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+533935666929586048,860.175,860.175,0.3082,8.06,1.6,AGBC,no,54,860.020,0.525,19.7,14.0 14.0,13.0 14.8,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+3118598259256587392,847.75,847.918,0.5876,17.46,2.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+4056470652674595328,849.05,847.900,0.2179,8.77,1.6,B,no,-592,849.578,0.120,4.2,2.2 3.7,3.3 2.7,,,"calcium and hydrogen (850.04 and 850.49), wide and double; ESA moved the average by a wrong speed"
+5865372270515361280,847.425,847.775,0.2157,8.34,1.27,B,no,790,845.547,,,0.0 0.0,0.0 0.0,,,"rests on 21 of 92 exposures: ESA moved the passes by a wrong speed, so the edge of the range lies here"
+5339223039990901888,868.275,868.235,0.3002,8.85,1.0,G,yes,14,868.234,0.172,4.3,3.1 3.0,2.3 4.0,0.225,5.8,"OPEN: weak; steady by the rule of the plan in our program, two other programs miss the rule; its passes scatter more than their errors allow; noise makes about one such line in a search of this size"
+2167673881248584320,847.75,847.668,0.6251,8.06,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5369899616216304768,847.75,847.658,0.7991,10.26,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5534469298286847232,847.75,847.750,0.5396,8.69,2.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+1974105202780210816,860.175,860.080,0.3276,8.39,1.6,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5526536798625830784,868.575,868.750,0.1055,10.0,1.27,B,no,0,868.750,0.028,2.1,-0.2 3.3,0.7 2.2,0.109,8.9,shoulder of a dark line that is narrower or weaker than the blocks expect; no steady peak above its surroundings
+3445010894668477696,868.375,868.575,0.1513,9.26,2.0,O,no,728,866.471,0.068,4.3,1.3 5.1,2.6 3.5,,,"calcium and hydrogen (866.45 and 866.75), wide; ESA moved the average by a wrong speed"
+3445019518961768448,860.175,860.175,0.2823,9.02,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5356425002461963136,847.75,847.750,0.4535,8.9,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5356568454369544960,860.175,860.175,0.3628,8.06,1.6,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+4041463001746991488,846.925,846.396,0.1454,9.15,1.6,M,yes,188,846.394,0.207,9.7,6.5 7.2,6.2 7.4,0.163,9.3,hydrogen (846.96): five of its lines are bright in this red giant
+4500451283203229824,869.05,868.997,0.0712,9.94,1.27,A,yes,18,868.998,-0.001,-0.2,0.2 -0.4,-1.1 0.7,0.070,11.6,shoulder of a dark line that is narrower or weaker than the blocks expect; no steady peak above its surroundings
+4085073618635177600,847.75,847.598,0.7509,8.9,2.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+2014677765949438208,847.775,847.627,0.7366,11.52,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+2058108715768815104,858.425,859.800,0.214,11.92,3.0,B,no,0,859.800,0.130,13.2,8.5 10.4,9.9 8.8,0.238,20.8,"hydrogen (860.08), wide line of gas around a hot star"
+2058123696611993216,847.75,847.750,0.5092,8.61,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+457946322394053760,863.15,863.039,0.0583,12.93,2.0,B,yes,38,863.041,0.014,10.1,6.9 7.3,7.7 6.5,0.054,37.0,nitrogen (863.16) in a hot supergiant
+4057011165630968576,847.75,847.661,0.8589,10.11,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+4052560510049395840,847.0,845.426,0.3814,19.3,2.5,K,yes,558,845.426,,,0.0 0.0,0.0 0.0,,,rests on 2 of 59 exposures: outside the range that all passes cover
+4052584325751221248,847.75,847.671,0.8234,11.28,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5851865315572798592,846.9,846.900,0.1758,8.87,2.0,,no,780,844.702,,,0.0 0.0,0.0 0.0,,,"rests on 31 of 95 exposures: ESA moved the passes by a wrong speed, so the edge of the range lies here"
+183813540731499264,860.175,860.244,0.3541,9.11,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+3157527125570404992,847.75,847.750,0.8225,13.39,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+275697322283186816,847.75,847.646,0.5352,11.21,3.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+1978858700788281472,846.925,846.610,0.1268,8.24,1.0,M,yes,110,846.614,0.076,3.1,2.9 1.5,2.0 2.5,0.095,4.3,shoulder of a dark line that is narrower or weaker than the blocks expect; no steady peak above its surroundings
+430553910034478976,847.75,847.625,0.9045,11.47,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+6108117706000645632,850.9,851.900,0.3095,10.34,1.6,M,no,-900,854.465,0.455,10.7,8.3 7.0,9.3 5.9,,,calcium (854.44); ESA moved the average by a wrong speed
+259556762166960512,847.75,847.624,0.6085,9.44,3.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+207377788606925440,847.75,847.599,0.9357,13.1,3.0,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them
+5324628534923197184,847.75,847.846,0.5564,11.59,2.5,AGBC,,,,,,,,,,gap between the dark bands of a carbon star; the same color stands out in several of them

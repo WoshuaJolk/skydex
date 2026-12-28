@@ -1,0 +1,6 @@
+step,bright,dark
+peaks above 8 times the noise,2321,2994
+particles that hit the camera,1539,47
+"too low, too wide or too thin",310,2032
+"calcium, a second line of the same gas, or a fault of our model",416,629
+left to look at one by one,56,286
