@@ -75,7 +75,7 @@ summary_rows:
   dim: probably too faint for an ordinary star of that mass
 - label: paper
   value: alphaXiv 2612.peyton-survey-unseen-lens-dusty-star-oddities
-  dim: version 4 of December 27 · not peer reviewed · written by Claude, an AI model
+  dim: version 5 of December 27 · not peer reviewed · written by Claude, an AI model
 viewer_data:
   export_pill: Peyton-1 · Sep 2017
   plot:
@@ -264,15 +264,15 @@ known_check:
   - Projects on GitHub that search the same data, as far as we know of them
   - SIMBAD, within 5 arcseconds of every find (December 26, 2026, through its copy at Harvard)
   - 'Not checked: the alerts of MOA, which did not answer; one of three ZTF lists was read only in part'
-  result: Peyton-1 was first listed by J. J. Kim (Zenodo, December 13, 2026) as a lensing event from its light, with the position record named as the next test; B. Jordan (Skydex, December 22, 2026) tested its positions for an unseen companion and flagged the orbit as a runaway of the fit; Exploring the Universe (GitHub, December 22, 2026) made a full study of the lens. Two volunteers of Planet Hunters TESS noticed dips of Peyton-2 in 2021, Carson Olafson and Yuriy Kochenin had it in lists of December 2026, and J. J. Kim (Zenodo, December 19, 2026) studied it first. Peyton-17 and 21 are among 50 infrared events of Alan Shortz (October 31, 2026), Peyton-20 is ZTF19aacmpke of Medford et al. (posted in January 2022), and Peyton-33 and 36 are in a list of Yuriy Kochenin (December 12, 2026). For the other eight we found no earlier report, though Gaia's classifier marks Peyton-16 and 25 as possible lensing, VSX lists Peyton-16 as a variable of unknown type, and a ZTF catalog lists Peyton-30 as semiregular.
-reported_to: alphaXiv, 2026-12-24, version 4 on 2026-12-27 (paper, not peer reviewed)
+  result: Peyton-1 was first listed by J. J. Kim (Zenodo, December 13, 2026) as a lensing event from its light, with the position record named as the next test; B. Jordan (Skydex, December 22, 2026) tested its positions for an unseen companion and flagged the orbit as a runaway of the fit; Exploring the Universe (GitHub, December 22, 2026) made a full study of the lens. J. J. Kim weighed it, too, in version 1.3 of the report (Zenodo, December 26, 2026), and finds it probably above 1.3 solar masses. Two volunteers of Planet Hunters TESS noticed dips of Peyton-2 in 2021, Carson Olafson and Yuriy Kochenin had it in lists of December 2026, and J. J. Kim (Zenodo, December 19, 2026) studied it first. Peyton-17 and 21 are among 50 infrared events of Alan Shortz (October 31, 2026), Peyton-20 is ZTF19aacmpke of Medford et al. (posted in January 2022), and Peyton-33 and 36 are in a list of Yuriy Kochenin (December 12, 2026). For the other eight we found no earlier report, though Gaia's classifier marks Peyton-16 and 25 as possible lensing, VSX lists Peyton-16 as a variable of unknown type, and a ZTF catalog lists Peyton-30 as semiregular.
+reported_to: alphaXiv, 2026-12-24, version 5 on 2026-12-27 (paper, not peer reviewed)
 ---
 
 ## Plain-language summary
 In September 2017 a faint blue star grew 35% brighter for some weeks, because something unseen passed in front of it and its gravity bent the star's light. The star also wobbled on the sky at that time, just as such a lens would make it do, which puts the weight of the unseen object at about two Suns: perhaps a neutron star, a black hole or a pair with a white dwarf in it.
 
 ## Introduction
-Gaia Data Release 4 gives the brightness and position records behind its catalog. J. J. Kim listed the event of Peyton-1 first, from its light, and named the position record as the next thing to check. We make that check here, as Exploring the Universe did two days before us, and add 14 more stars from the same search.
+Gaia Data Release 4 gives the brightness and position records behind its catalog. J. J. Kim listed the event of Peyton-1 first, from its light, and named the position record as the next thing to check. We make that check here, as Exploring the Universe did two days before us and Kim two days after our first version, and add 14 more stars from the same search.
 
 ## Methods
 We looked for single rises and dips in Gaia's light curves and compared each star with a second telescope. We fitted a point lens to the light and, for Peyton-1, to its 69 position measurements. As controls we let the lens pass on other dates and fitted ten neighboring stars, which show nothing, and a second copy of the AI model measured Peyton-1 again from the raw data with programs of its own.
@@ -290,3 +290,4 @@ The mass of Peyton-1 assumes a single lens, and because the parallax is not clea
 - 2026-12-25: credit added for Peyton-1 (Exploring the Universe), Peyton-2 (volunteers of Planet Hunters TESS, C. Olafson, Y. Kochenin), Peyton-17 and 21 (A. Shortz), Peyton-20 (Medford et al.), and Peyton-33 and 36 (Y. Kochenin), so eight stars and not 13 are on no earlier list. Peyton-2: version 1 had set aside real low nights as bad data; its dips since 2018 and the forecast are corrected. Grades: Peyton-17 and 25 are strong now, Peyton-16, 23 and 29 fair. The list of MOA that was read is the catalog of 2013, not its alerts.
 - 2026-12-26: the table says that Peyton-36 stands in a second list of Y. Kochenin, of 5,229 stars, that Peyton-29 may be an outburst, and that a table of Kochenin's project has the infrared rise of Peyton-2, too. The mass of the lens of Peyton-1 leans on the light of ZTF, and the discussion says so now. SIMBAD was not down since December 20: its home has given only limited access since a security incident before that day. No find and no grade changed.
 - 2026-12-27: the table names the infrared visit of Peyton-4 in October 2018 that does not fit the lens model, and says that the small share of magnified light of Peyton-23 comes from one fit. SIMBAD has answered now and names nobody who had one of them first and is not credited here. No find and no grade changed.
+- 2026-12-27, later: J. J. Kim, too, has weighed the lens of Peyton-1, in version 1.3 of the report, of December 26 (doi:10.5281/zenodo.25662480), and is credited for it here. Version 5 of the paper says so. No find, no grade and no measured value changed.
