@@ -1,0 +1,136 @@
+{
+ "places": {
+  "clear": 338,
+  "weaker": 101,
+  "known": 4,
+  "all": 443
+ },
+ "clear_with_earlier_listing": 35,
+ "clear_in_no_list": 303,
+ "clear_in_meneguzzo_2026": 31,
+ "clear_with_gaia_dr4_source": 47,
+ "alerts_at_clear_places": {
+  "fainter": 165892,
+  "brighter": 15,
+  "places_with_a_brighter_one": 7
+ },
+ "clear_with_nothing_in_pan_starrs_within_1.5_arcsec": 133,
+ "clear_with_galaxy_redshift": {
+  "n": 104,
+  "abs_mag_10_50_90_percent": [
+   -19.7,
+   -18.8,
+   -17.2
+  ]
+ },
+ "peak_date_range_clear": [
+  "2018-03-20",
+  "2018-11-12"
+ ],
+ "light_match": {
+  "2018": {
+   "places_compared": 436,
+   "places_that_match": 368,
+   "measurements": 701,
+   "ratio_16_50_84_percent": [
+    0.74,
+    0.98,
+    1.33
+   ]
+  },
+  "2020": {
+   "places_compared": 203,
+   "places_that_match": 0,
+   "measurements": 296,
+   "ratio_16_50_84_percent": [
+    -0.07,
+    -0.01,
+    0.06
+   ]
+  },
+  "2021": {
+   "places_compared": 248,
+   "places_that_match": 0,
+   "measurements": 383,
+   "ratio_16_50_84_percent": [
+    -0.06,
+    0.0,
+    0.09
+   ]
+  },
+  "2022": {
+   "places_compared": 216,
+   "places_that_match": 0,
+   "measurements": 326,
+   "ratio_16_50_84_percent": [
+    -0.08,
+    0.0,
+    0.1
+   ]
+  },
+  "2023": {
+   "places_compared": 220,
+   "places_that_match": 0,
+   "measurements": 315,
+   "ratio_16_50_84_percent": [
+    -0.07,
+    -0.0,
+    0.07
+   ]
+  }
+ },
+ "light_match_other_years": {
+  "compared": 887,
+  "match": 0,
+  "distinct_places": 258
+ },
+ "match_with_swapped_places": {
+  "factor_2": {
+   "real": 368,
+   "swapped_mean": 306
+  },
+  "within_25_percent": {
+   "real": 262,
+   "swapped_mean": 139
+  }
+ },
+ "ratio_clear_2018_16_50_84_percent": [
+  0.8,
+  0.99,
+  1.32
+ ],
+ "added_light_from_light_curves_over_table": {
+  "n": 701,
+  "median": 1.0,
+  "within_5_percent": 689
+ },
+ "shape": {
+  "measured": 335,
+  "rise_seen": 62,
+  "fall_seen": 309,
+  "peak_mag_5_50_95_percent": [
+   18.4,
+   19.7,
+   20.6
+  ]
+ },
+ "listed_transients": {
+  "n": 1581,
+  "only_fainter": 538
+ },
+ "listed_shining_75_percent_of_the_dates": {
+  "n": 328,
+  "only_fainter": 196
+ },
+ "pair_separation_arcsec": 14.4,
+ "example": {
+  "alerts": 1475,
+  "light_in_image_difference_ujy": 90.0,
+  "missing_g_2019_to_2026_ujy": [
+   43.39,
+   50.17
+  ],
+  "added_g_during_comparison_dates_ujy": 45.59,
+  "missing_g_mean_ujy": 44.33
+ }
+}
