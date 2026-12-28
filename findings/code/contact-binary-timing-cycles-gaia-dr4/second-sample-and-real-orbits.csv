@@ -1,0 +1,365 @@
+name,gaia_dr4_source_id,group,cycle_or_orbit_yr,G,parallax_mas,expected_wobble_mas,planted_caught,score_orbit,score_acceleration,threshold_orbit,threshold_acceleration,wobble_seen,why_not,no_wobble,lap_count,counted_first_choice,counted_first_choice_half_size,second_choice_share,counted_second_choice,strict_full_size,strict_half_size,second_choice_half_size_share,counted_second_choice_half_size,cycles_covered,smallest_orbit_seen_full_size,smallest_orbit_seen_half_size,fitted_size_over_timing_size,neighbours_tested,neighbours_flagged
+44 Boo,1588936345294751872,new pair,,,,,,,,,,,DR3 parallax/error 0.0 < 8,,PASS,no,,,,,,,,3.00,,,,,
+AH Aur,3432822846931027200,new pair,32.5,10.195,4.186,6.877,1.0,17741.0,9478.1,24.0,18.0,yes,,no,PASS,yes,yes,0.966,no,no,no,0.9762,no,1.35,,,16.097,6,2
+AK Her,4546891252744542976,new pair,45.7,8.471,9.496,8.293,0.99,3.4,0.1,49.0,18.0,no,,yes,PASS,yes,no,0.9814,no,no,no,0.892,no,2.75,no,no,1.56,6,0
+AR Boo,1444212753627383296,shared with first sample,34.7,12.776,2.538,5.195,0.96,5.5,0.3,25.9,18.0,no,under 99 % planted caught,,PASS,no,,,,,,,,1.35,,,0.677,6,0
+AW Vir,3712749402030010624,new pair,29.5,11.074,4.483,1.076,0.66,11.9,11.4,50.5,56.5,no,under 99 % planted caught,,SUSPECT,no,no,0.6574,no,no,no,0.2452,no,1.60,,,0.753,6,1
+BO Ari,107134287002625536,new pair,12.2,9.842,7.034,2.831,1.0,10.2,8.4,84.6,131.7,no,,yes,PASS,yes,yes,1.0,yes,yes,no,0.989,no,2.05,yes,no,0.085,6,2
+BX Peg,1800400576239988224,shared with first sample,37.1,11.016,6.576,9.309,1.0,70.1,25.8,48.5,35.5,yes,,no,PASS,yes,,,,,,,,1.45,,,1.194,6,0
+CN And,380329082164174848,new pair,44.9,9.658,4.95,3.24,0.92,2.9,1.3,27.7,18.0,no,under 99 % planted caught,,PASS,no,no,0.9404,no,no,no,0.6954,no,1.65,,,1.721,6,0
+DY Cet,5158131859934912640,new pair,10.8,9.625,5.295,1.417,1.0,1.0,1.1,28.4,41.0,no,,yes,PASS,yes,yes,1.0,yes,yes,no,0.993,yes,2.05,yes,yes,0.029,6,0
+EH Cnc,664142307790054016,new pair,19.5,11.906,1.993,1.653,0.99,10.8,10.5,24.0,18.0,no,,yes,PASS,yes,no,0.9972,yes,no,no,0.9596,no,2.20,no,no,0.175,6,0
+EQ Tau,64013807487711360,shared with first sample,32.8,11.21,4.417,5.617,0.995,1.7,1.4,33.9,35.0,no,,yes,PASS,yes,,,,,,,,2.20,no,no,0.238,6,1
+FU Dra,1639708154429199104,new pair,16.2,10.538,6.247,4.58,1.0,1526.5,1531.4,25.9,26.5,yes,,no,PASS,yes,yes,1.0,yes,yes,no,1.0,yes,1.50,,,0.384,5,1
+GM Dra,1433203206259978112,new pair,18.2,8.678,10.581,9.23,1.0,40039.1,4949.8,102.5,170.0,yes,,no,PASS,yes,yes,1.0,yes,yes,no,0.9926,yes,1.85,,,8.42,6,3
+GU Ori,3344023676532540032,new pair,35.3,12.526,1.519,2.255,0.81,4.1,1.4,47.9,32.6,no,under 99 % planted caught,,PASS,no,no,0.803,no,no,no,0.4796,no,2.75,,,2.4,6,0
+HI Pup,5493804788438991872,new pair,16.1,10.487,3.959,2.407,1.0,8.3,4.4,42.5,46.2,no,,yes,PASS,yes,yes,0.9952,yes,yes,no,0.9706,no,1.55,yes,no,0.192,6,1
+LR Cam,484756264165992448,new pair,17.6,10.587,4.793,2.487,1.0,26.7,24.2,47.7,30.9,no,,yes,PASS,yes,yes,1.0,yes,no,no,0.99,yes,1.35,yes,no,0.13,6,1
+PY Lyr,2038147490188839424,shared with first sample,18.5,12.98,1.605,1.041,0.835,4.2,0.8,104.4,48.5,no,under 99 % planted caught,,PASS,no,,,,,,,,2.60,,,0.098,6,0
+RZ Tau,3410404320237268096,new pair,47.8,10.26,4.532,30.468,0.995,12.9,3.0,52.7,83.4,no,,yes,SHOWN,yes,no,0.9854,no,no,no,0.936,no,1.55,no,no,0.42,6,2
+TU Boo,1453346327999716224,new pair,35.8,11.523,3.768,6.199,0.97,2.5,0.6,48.3,44.2,no,under 99 % planted caught,,PASS,no,no,0.985,no,no,no,0.9178,no,1.40,,,0.527,6,1
+TZ Boo,1391924687894823296,new pair,35.7,10.527,5.437,11.111,1.0,1407.6,870.4,24.0,18.0,yes,,no,PASS,yes,yes,0.9856,no,yes,no,0.996,yes,1.80,,,3.778,5,0
+V0473 Cam,1139994172739421184,new pair,10.5,11.617,4.742,1.814,1.0,1.8,1.4,24.0,18.0,no,,yes,PASS,yes,yes,1.0,yes,yes,yes,1.0,yes,2.30,yes,yes,0.015,6,1
+V1107 Cas,510889593977238784,shared with first sample,16.3,12.913,3.155,10.665,1.0,1.5,1.3,24.0,18.0,no,,yes,CANNOT,yes,,,,,,,,1.55,yes,yes,0.004,6,2
+V1848 Ori,3239099515275360640,new pair,8.1,11.19,7.892,4.921,1.0,6.5,2.8,32.3,41.5,no,,yes,CANNOT,yes,yes,1.0,yes,yes,yes,1.0,yes,2.35,yes,yes,0.014,6,2
+V366 Cas,413765333853629184,new pair,26.1,11.603,0.323,0.541,0.68,40.7,16.4,58.4,63.0,no,under 99 % planted caught,,PASS,no,no,0.5172,no,no,no,0.3096,no,3.30,,,5.484,5,1
+V471 Cas,409219849696621056,new pair,13.3,13.586,1.26,0.282,0.08,6.8,2.6,350.1,635.2,no,under 99 % planted caught,,CANNOT,no,no,0.1326,no,no,no,0.0402,no,1.65,,,1.327,5,2
+V523 Cas,415494796916632192,new pair,42.7,10.586,14.908,9.996,0.36,4.7,2.3,2528.9,1888.4,no,under 99 % planted caught,,PASS,no,no,0.4554,no,no,no,0.1574,no,1.45,,,0.698,6,3
+V608 Cas,545350624850083840,shared with first sample,19.9,12.129,2.67,3.587,0.995,1.6,1.6,29.0,33.0,no,,yes,PASS,yes,,,,,,,,1.20,yes,yes,0.01,6,2
+V781 Tau,3430968898528864768,shared with first sample,48.2,8.623,12.461,20.613,0.985,1.4,1.3,34.3,18.0,no,under 99 % planted caught,,PASS,no,,,,,,,,1.60,,,0.213,6,1
+V842 Her,1400549875578714240,new pair,18.9,10.006,5.835,7.975,1.0,10.0,7.7,33.9,18.0,no,,yes,PASS,yes,yes,0.9924,yes,yes,yes,1.0,yes,1.85,yes,yes,0.048,6,1
+VY Cet,5139342408807143168,new pair,7.0,11.06,3.473,1.738,1.0,12165.8,3165.1,58.4,87.3,yes,,no,PASS,yes,yes,0.9872,no,yes,yes,1.0,yes,7.41,,,0.506,6,1
+XY Boo,1248533596945173248,new pair,38.1,10.367,4.14,3.926,0.7,9.7,1.5,35.3,33.7,no,under 99 % planted caught,,PASS,no,no,0.7352,no,no,no,0.9582,no,1.50,,,0.663,5,0
+YY CrB,1376446965790270592,shared with first sample,21.7,8.587,11.056,14.784,1.0,5.6,5.3,26.6,25.8,no,,yes,PASS,yes,,,,,,,,1.55,yes,yes,0.01,6,1
+AB And,1916588203329221632,new pair,41.0,9.713,11.663,16.899,1.0,7.5,1.0,24.0,18.0,no,,yes,PASS,yes,no,0.995,yes,no,no,0.9938,yes,2.40,no,no,0.588,6,2
+AH Cnc,604918213470564992,new pair,15.1,13.323,1.119,0.858,0.95,2.0,1.6,61.8,38.0,no,under 99 % planted caught,,PASS,no,no,0.9024,no,no,no,0.6166,no,1.70,,,0.237,6,2
+AL Cas,521244450885154304,shared with first sample,32.8,12.452,1.447,1.03,0.865,4.6,3.7,24.0,18.3,no,under 99 % planted caught,,PASS,no,,,,,,,,1.35,,,1.248,6,1
+AS CrB,1372013563108357760,new pair,14.2,11.561,2.496,1.791,1.0,150.2,10.8,24.0,18.4,yes,,no,PASS,yes,yes,1.0,yes,yes,no,0.9984,yes,1.85,,,0.698,6,1
+BH Cas,428237896170920576,new pair,17.7,12.562,2.231,1.768,0.995,6.8,0.5,27.4,18.8,no,,yes,PASS,yes,yes,1.0,yes,no,no,0.9848,no,1.70,no,no,0.344,6,0
+BS Cas,414023787807414400,shared with first sample,21.3,11.674,2.434,5.916,0.98,98.3,51.8,292.3,145.9,no,under 99 % planted caught,,SUSPECT,no,,,,,,,,1.80,,,0.084,6,3
+CC Com,4001489436181526656,new pair,33.3,11.189,13.94,11.471,1.0,22.5,21.5,30.8,18.0,yes,,no,PASS,yes,no,0.9976,yes,no,no,0.9988,yes,1.75,,,0.198,6,1
+CW Cas,523846239000492928,shared with first sample,57.2,11.161,6.003,15.414,0.97,6.7,4.4,123.2,149.3,no,under 99 % planted caught,,PASS,no,,,,,,,,1.35,,,0.556,6,0
+DZ Psc,2802651432644974080,new pair,17.4,10.995,3.101,2.322,1.0,7.8,1.3,28.6,24.2,no,,yes,PASS,yes,no,1.0,yes,no,no,0.9868,no,1.55,no,no,0.38,6,1
+EK Com,3961709277286878592,new pair,7.5,12.175,5.1,3.314,1.0,2.8,1.3,24.0,33.6,no,,yes,CANNOT,yes,yes,1.0,yes,yes,yes,1.0,yes,4.80,yes,yes,0.01,6,1
+ER Ori,3206917595908399232,new pair,54.2,9.423,5.592,15.471,1.0,21949.3,13680.9,64.7,65.9,yes,,no,PASS,yes,yes,0.9534,no,no,no,0.9218,no,1.75,,,34.667,6,0
+FV CVn,1457452729053004416,shared with first sample,16.2,12.322,2.598,2.75,1.0,2928.8,2803.9,92.6,70.1,yes,,no,PASS,yes,,,,,,,,1.55,,,0.41,6,1
+GN Boo,1281813580534856448,shared with first sample,13.7,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.70,,,,,
+GV Leo,622383646439544320,shared with first sample,14.2,11.444,5.288,6.05,1.0,11346.7,11233.5,43.9,36.7,yes,,no,PASS,yes,,,,,,,,1.60,,,0.383,6,0
+KN Per,236411325145154304,new pair,23.8,11.478,1.091,1.231,0.995,539.3,512.0,47.2,40.3,yes,,no,PASS,yes,yes,0.7314,no,no,no,0.9272,no,1.35,,,1.456,6,1
+LS Del,1813514756363926400,new pair,33.7,8.584,9.99,12.507,1.0,8.0,1.9,33.4,25.9,no,,yes,PASS,yes,yes,0.9964,yes,no,no,0.9898,no,1.45,no,no,0.548,6,0
+RW Com,3960862618973453312,new pair,39.9,10.998,9.22,14.639,1.0,9.9,4.0,32.4,20.4,no,,yes,PASS,yes,yes,0.998,yes,no,no,0.9998,yes,1.45,no,no,0.485,6,1
+SS Ari,104063247946740352,shared with first sample,32.9,10.214,5.227,7.032,0.985,5.7,2.7,38.4,30.1,no,under 99 % planted caught,,PASS,no,,,,,,,,2.50,,,0.511,6,2
+TW Cet,5136147262376858240,new pair,11.4,10.677,6.484,1.935,1.0,14.3,7.6,34.3,24.8,no,,yes,PASS,yes,yes,1.0,yes,yes,no,0.9886,no,5.20,yes,no,0.183,6,1
+U Peg,2772362326841050240,new pair,32.5,9.601,7.317,9.017,0.975,8.6,8.5,51.0,52.9,no,under 99 % planted caught,,CANNOT,no,no,0.9898,no,no,no,0.963,no,4.00,,,0.092,6,1
+V1062 Her,1348731301310860416,new pair,19.4,13.557,2.728,2.197,0.985,2.7,1.3,27.0,22.2,no,under 99 % planted caught,,PASS,no,no,0.9946,yes,no,no,0.9438,no,1.30,,,0.266,6,1
+V1123 Tau,56361520092917376,new pair,23.8,9.918,6.261,6.388,0.99,2.8,1.9,47.1,25.9,no,,yes,PASS,yes,no,0.9988,yes,no,no,0.9872,no,1.35,no,no,0.161,6,1
+V1918 Cyg,2136382948545723904,new pair,33.2,10.773,2.858,3.584,0.695,6.6,0.5,290.4,438.1,no,under 99 % planted caught,,PASS,no,no,0.7606,no,no,no,0.3738,no,1.15,,,1.136,6,2
+V409 Hya,579059452331499264,new pair,18.6,11.171,2.242,2.426,0.985,6.0,4.3,24.3,18.0,no,under 99 % planted caught,,PASS,no,yes,0.9946,yes,no,no,0.9768,no,1.35,,,0.182,6,0
+V483 And,380313895159911296,new pair,8.9,11.872,4.192,2.319,0.99,2.9,2.2,24.0,22.0,no,,yes,PASS,yes,yes,0.9888,no,yes,yes,1.0,yes,1.60,yes,yes,0.003,6,0
+V566 Oph,4472890168828541952,new pair,52.9,7.553,13.396,19.736,0.995,14.0,7.4,58.8,21.9,no,,yes,CANNOT,yes,no,0.9706,no,no,no,0.8734,no,1.55,no,no,3.356,5,0
+V658 Lyr,2118604498357977088,new pair,15.8,11.226,3.251,3.863,1.0,1770.6,854.5,30.4,43.0,yes,,no,PASS,yes,yes,0.9958,yes,yes,yes,0.9998,yes,1.60,,,1.194,6,1
+V796 Cep,565778176503496704,new pair,12.4,12.123,1.964,1.083,0.995,8.9,0.3,31.4,38.5,no,,yes,PASS,yes,yes,1.0,yes,yes,no,0.9866,no,1.55,yes,no,0.237,6,1
+V859 Cyg,2026452607803073408,new pair,20.0,11.5,2.221,2.628,1.0,29.6,7.3,24.0,18.0,yes,,no,PASS,yes,yes,1.0,yes,yes,no,0.995,yes,2.10,,,0.556,5,1
+VZ Lib,6264845082720999808,shared with first sample,33.3,10.208,5.719,6.051,1.0,40704.4,534.8,39.8,53.8,yes,,no,CANNOT,yes,,,,,,,,1.35,,,62.108,6,1
+XY Leo,623076270045202048,new pair,19.7,9.293,14.912,47.797,1.0,70061.2,68777.6,49.5,44.5,yes,,no,PASS,yes,yes,0.9956,yes,yes,yes,0.9946,yes,4.15,,,0.138,6,1
+YY Eri,3191950017134972928,new pair,42.9,8.403,17.818,36.089,1.0,3.2,1.5,31.0,26.0,no,,yes,PASS,yes,yes,1.0,yes,no,no,1.0,yes,1.75,yes,no,0.167,6,0
+AC Boo,1587269421243711872,new pair,50.2,10.097,6.337,14.385,1.0,19906.3,19563.7,42.0,41.4,yes,,no,PASS,yes,yes,0.9786,no,no,no,0.9544,no,1.45,,,8.307,6,0
+AH Tau,66847287606832768,shared with first sample,43.3,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.55,,,,,
+AM Leo,3867724225935158656,new pair,39.3,9.306,7.993,7.126,0.985,3.9,1.7,27.9,39.0,no,under 99 % planted caught,,CANNOT,no,no,0.9828,no,no,no,0.9128,no,1.75,,,0.941,6,1
+AU Ser,1218233805261820288,new pair,40.8,10.913,6.12,7.421,0.9,30.4,10.4,53.2,50.1,no,under 99 % planted caught,,CANNOT,no,yes,0.9174,no,no,no,0.9942,yes,1.65,,,0.534,6,1
+BI CVn,1516514611046233344,new pair,27.4,10.288,4.51,2.604,1.0,752.6,6.8,83.0,118.0,yes,,no,PASS,yes,yes,0.9386,no,no,no,0.7324,no,1.60,,,11.225,6,2
+BV Eri,3194189584882388096,new pair,38.7,8.23,7.836,15.494,1.0,8258.7,8195.8,24.0,18.6,yes,,no,PASS,yes,yes,0.9934,yes,no,no,0.9652,no,1.55,,,2.181,6,0
+CE Leo,4004078648625238912,new pair,37.9,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.35,,,,,
+DF Hya,583594147522154368,shared with first sample,32.0,10.757,5.262,6.596,1.0,14.2,6.5,24.0,22.1,no,,yes,PASS,yes,,,,,,,,1.65,no,no,0.912,6,0
+EF CVn,1448960547916014080,new pair,13.5,12.991,2.293,2.385,0.995,24.0,21.0,24.0,19.2,yes,,no,PASS,yes,yes,0.9898,no,yes,no,0.9988,yes,1.85,,,0.08,6,1
+EM Lac,2004876440123986432,new pair,20.1,12.49,1.782,0.624,0.94,145.9,144.4,24.0,18.0,yes,under 99 % planted caught,,PASS,no,no,0.9454,no,no,no,0.7614,no,1.65,,,1.182,6,1
+ET Leo,3889936491119648256,new pair,16.4,9.356,9.401,27.138,0.995,6.5,5.4,149.8,264.0,no,,yes,PASS,yes,yes,1.0,yes,yes,yes,1.0,yes,1.45,yes,yes,0.004,6,1
+FZ Ori,3223238093675753344,shared with first sample,40.0,,,,,,,,,,no DR4 per-CCD positions,,CANNOT,no,,,,,,,,1.70,,,,,
+GR Boo,1267903865090816896,new pair,15.4,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.50,,,,,
+GW Cep,565776248060972160,shared with first sample,25.1,11.235,4.519,3.622,1.0,1.2,0.5,38.8,25.6,no,,yes,PASS,yes,,,,,,,,1.95,no,no,0.146,6,1
+LO And,1938276860462797568,shared with first sample,33.9,11.222,3.36,5.023,1.0,540.0,87.3,46.6,38.8,yes,,no,PASS,yes,,,,,,,,1.95,,,5.484,6,1
+MQ UMa,783867373022334592,shared with first sample,18.4,11.401,1.764,2.349,0.99,7.2,0.5,28.4,21.6,no,,yes,PASS,yes,,,,,,,,1.35,yes,no,0.185,6,0
+RW Dor,4658717357748393088,shared with first sample,17.9,10.899,8.039,2.736,1.0,3.7,2.7,56.4,32.2,no,,yes,PASS,yes,,,,,,,,1.60,yes,no,0.114,6,1
+SW Lac,1928018863649494912,new pair,42.1,8.858,14.018,32.144,1.0,43.3,36.3,24.0,25.8,yes,,no,PASS,yes,yes,1.0,yes,yes,no,0.995,yes,3.15,,,0.227,6,0
+TX Cnc,661190015991474688,new pair,25.3,10.03,5.398,3.87,0.98,1.3,0.8,42.6,53.5,no,under 99 % planted caught,,PASS,no,no,0.9804,no,no,no,0.898,no,2.80,,,0.199,6,1
+UX Eri,5179913528878335872,new pair,23.7,10.693,4.151,5.347,0.995,2.0,1.4,24.0,28.0,no,,yes,PASS,yes,yes,0.9992,yes,yes,no,0.9934,yes,2.95,yes,no,0.088,6,1
+V1067 Her,1349062975865669632,new pair,19.4,12.992,3.243,2.775,0.995,4.2,2.7,24.0,18.0,no,,yes,PASS,yes,no,1.0,yes,yes,no,0.9884,no,1.30,yes,no,0.165,6,1
+V1128 Tau,37141885040921216,new pair,15.1,9.547,10.154,1.419,1.0,3.6,0.0,24.0,19.0,no,,yes,PASS,yes,no,0.9996,yes,no,no,0.9852,no,1.60,no,no,0.288,6,1
+V2240 Cyg,2060828598311428480,new pair,21.0,11.844,1.664,1.826,0.975,27.8,24.6,24.0,31.2,yes,under 99 % planted caught,,PASS,no,yes,0.9682,no,yes,no,0.9854,no,1.20,,,0.112,6,1
+V410 Aur,185042004454012032,new pair,21.5,10.307,5.797,19.665,1.0,56.3,47.5,24.0,18.0,yes,,no,PASS,yes,yes,0.9958,yes,yes,yes,0.9902,yes,1.55,,,0.073,6,0
+V508 Cyg,2071533988961124352,new pair,28.0,12.401,0.321,0.315,0.01,5.7,1.5,78.9,117.0,no,under 99 % planted caught,,PASS,no,no,0.059,no,no,no,0.0314,no,1.15,,,5.348,6,0
+V574 Lyr,2095795370159466624,new pair,13.7,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.85,,,,,
+V700 Cyg,2064107926079227648,new pair,17.3,11.325,5.996,3.392,1.0,7.8,6.7,32.9,23.4,no,,yes,PASS,yes,yes,1.0,yes,yes,no,0.996,yes,1.75,yes,yes,0.067,6,1
+V829 Her,1338980488596974464,new pair,22.6,10.149,5.337,5.674,1.0,179.9,159.8,24.0,18.0,yes,,no,PASS,yes,yes,0.995,yes,yes,no,0.9984,yes,1.55,,,0.423,6,0
+VW Boo,1226714132289140352,new pair,25.1,10.504,6.645,5.836,0.99,5.8,3.7,45.0,34.9,no,,yes,CANNOT,yes,no,0.9896,no,no,no,0.946,no,2.15,no,no,0.32,6,0
+VZ Psc,2660317625204804480,new pair,8.7,9.813,18.32,7.014,1.0,3.6,0.3,31.7,22.0,no,,yes,SUSPECT,yes,yes,1.0,yes,yes,yes,1.0,yes,5.45,yes,yes,0.0,6,1
+XZ Leo,622859597535110016,new pair,28.7,10.365,2.684,0.646,0.555,13.6,1.7,24.6,18.0,no,under 99 % planted caught,,PASS,no,no,0.4942,no,no,no,0.1932,no,2.85,,,8.805,6,0
+AD Phe,4985326015445428608,new pair,27.8,10.306,5.084,7.891,0.995,9.8,8.1,34.9,53.8,no,,yes,PASS,yes,yes,0.9954,yes,no,no,0.9962,yes,1.65,yes,no,0.148,5,0
+AH Vir,3908308711944442368,new pair,31.5,9.15,9.606,17.422,1.0,26.4,11.7,50.8,66.2,no,,yes,PASS,yes,yes,0.995,yes,no,no,0.9988,yes,3.15,yes,no,0.265,6,1
+AP Leo,3816274189925586048,new pair,39.9,9.44,6.849,15.065,0.985,5.7,3.8,25.9,40.3,no,under 99 % planted caught,,CANNOT,no,yes,0.985,no,no,no,0.9848,no,1.45,,,0.286,6,0
+AV Pup,5721901774154688512,new pair,38.0,10.633,3.47,5.006,0.935,16.9,13.6,31.3,40.1,no,under 99 % planted caught,,PASS,no,no,0.944,no,no,no,0.8206,no,1.45,,,1.234,6,2
+BN Ari,106993102837561088,new pair,15.7,10.42,8.432,8.142,1.0,17118.3,15724.4,61.6,60.1,yes,,no,PASS,yes,yes,1.0,yes,yes,yes,1.0,yes,1.60,,,1.371,6,2
+BX Dra,1629262759606566656,new pair,40.7,10.729,1.846,2.196,0.5,74.3,48.2,118.1,142.3,no,under 99 % planted caught,,PASS,no,no,0.462,no,no,no,0.7354,no,2.25,,,2.001,6,0
+CK Boo,1176145805821258368,new pair,35.8,9.011,8.191,45.755,1.0,1714.4,599.5,25.9,18.0,yes,,no,CANNOT,yes,yes,0.995,yes,yes,yes,0.9626,no,1.40,,,1.539,6,1
+DK Cyg,1950492606448789120,shared with first sample,36.6,10.584,2.608,1.076,1.0,1687.2,219.3,95.6,85.4,yes,,no,PASS,yes,,,,,,,,2.70,,,62.819,6,3
+EF Dra,2260078831302085504,new pair,22.2,10.842,3.474,4.869,0.99,45.4,32.4,31.2,28.2,yes,,no,PASS,yes,yes,0.9816,no,yes,no,0.9932,yes,1.60,,,0.216,6,2
+EP And,350288706506804864,shared with first sample,49.5,11.448,2.389,5.249,1.0,1206.5,619.5,24.0,22.4,yes,,no,PASS,yes,,,,,,,,1.90,,,26.739,6,2
+FG Hya,3091950774617206016,new pair,36.6,10.065,6.509,9.391,0.95,9.5,6.8,37.5,41.9,no,under 99 % planted caught,,PASS,no,yes,0.9082,no,no,no,0.99,yes,1.40,,,0.195,5,0
+GK Aqr,2677855484207663104,new pair,24.5,12.056,4.135,6.759,1.0,61315.6,11351.4,37.3,51.1,yes,,no,PASS,yes,yes,0.9836,no,yes,no,0.997,yes,2.40,,,14.771,6,0
+GR Vir,6330650681838332032,new pair,25.5,7.945,15.767,10.93,0.88,10.6,6.6,115.5,117.9,no,under 99 % planted caught,,PASS,no,yes,0.881,no,yes,no,1.0,yes,1.80,,,0.053,6,3
+HH Boo,1506787678352110848,new pair,6.0,11.035,5.105,2.282,1.0,40300.7,20016.4,38.4,20.3,yes,,no,PASS,yes,yes,1.0,yes,yes,yes,1.0,yes,3.50,,,0.621,5,1
+LP UMa,855120777384480512,new pair,20.8,12.478,2.176,1.182,0.94,11.0,10.4,24.0,18.0,no,under 99 % planted caught,,PASS,no,yes,0.9064,no,yes,yes,0.9802,no,1.30,,,0.035,6,1
+PP Lac,2002302453348903296,shared with first sample,38.8,11.672,3.113,4.766,0.98,8.4,7.6,24.4,24.7,no,under 99 % planted caught,,PASS,no,,,,,,,,1.25,,,0.381,5,1
+RZ Com,3958901639985988096,new pair,37.7,10.577,4.843,4.731,0.97,2.6,1.0,31.3,24.6,no,under 99 % planted caught,,CANNOT,no,no,0.959,no,no,no,0.8756,no,2.60,,,0.828,6,0
+SZ Hor,4727644504718888064,new pair,11.3,11.109,1.879,1.752,1.0,616.8,607.9,25.0,40.9,yes,,no,PASS,yes,yes,0.9912,yes,yes,yes,1.0,yes,2.15,,,0.235,4,1
+TY Boo,1290207905137101312,new pair,59.5,11.399,4.524,13.195,0.975,8.3,1.7,32.0,44.2,no,under 99 % planted caught,,PASS,no,yes,0.966,no,no,no,0.9614,no,1.45,,,1.032,5,0
+UY UMa,1562252095738259968,new pair,21.5,12.727,1.324,0.736,0.915,8.6,5.4,24.2,23.1,no,under 99 % planted caught,,PASS,no,no,0.933,no,no,no,0.7176,no,1.40,,,1.227,6,0
+V1101 Her,2116395231603186048,new pair,18.1,11.996,2.278,1.835,0.99,1.3,0.0,24.0,18.0,no,,yes,PASS,yes,no,0.9998,yes,no,no,0.9742,no,1.40,yes,no,0.173,6,1
+V1191 Cyg,2068647358620451456,new pair,16.5,10.853,4.488,5.194,0.99,2.2,1.2,213.9,285.7,no,,yes,PASS,yes,no,0.9878,no,yes,no,0.9912,yes,1.90,yes,no,0.037,6,3
+V2612 Oph,4477209046201404800,new pair,18.5,9.299,7.701,7.836,1.0,6.7,1.9,33.9,25.4,no,,yes,CANNOT,yes,yes,1.0,yes,yes,no,0.9986,yes,1.20,yes,yes,0.106,6,1
+V417 Aql,4291364028927627648,new pair,28.7,10.597,4.682,3.127,0.915,10.8,10.5,107.3,179.5,no,under 99 % planted caught,,PASS,no,no,0.8764,no,no,no,0.5548,no,1.85,,,0.287,6,2
+V508 Oph,4496631919106078080,shared with first sample,42.3,10.346,6.302,9.445,0.97,14.8,13.5,76.3,102.2,no,under 99 % planted caught,,PASS,no,,,,,,,,2.10,,,0.623,6,2
+V599 Aur,181350836546742784,new pair,13.4,12.01,3.345,2.206,1.0,18.5,14.8,24.0,30.2,no,,yes,PASS,yes,yes,1.0,yes,yes,no,1.0,yes,1.80,yes,no,0.134,6,0
+V728 Her,1348042457276499840,shared with first sample,,,,,,,,,,,DR3 parallax/error 4.6 < 8,,PASS,no,,,,,,,,1.25,,,,,
+V839 Oph,4481606508598024064,new pair,46.3,8.879,8.658,20.504,0.995,12.0,7.5,35.4,18.0,no,,yes,CANNOT,yes,no,0.9902,yes,no,no,0.9842,no,1.45,no,no,0.644,6,0
+VW Cep,2278045985170934016,shared with first sample,33.5,7.269,37.743,75.837,1.0,129002.6,128828.3,770.7,297.1,yes,,no,PASS,yes,,,,,,,,2.95,,,0.874,6,3
+WZ Cep,2228618333299303808,new pair,43.6,11.23,3.365,5.8,0.985,12.5,12.2,24.0,18.0,no,under 99 % planted caught,,PASS,no,no,0.9734,no,no,no,0.9392,no,1.40,,,0.43,6,1
+Y Sex,3835185102728741632,new pair,34.7,,,,,,,,,,no DR4 per-CCD positions,,PASS,no,,,,,,,,1.70,,,,,
+HIP 84949,1346932740806216960,"real orbit, out of range",5.53,5.326,15.747,13.821,1.0,3414693.3,996055.3,706.0,843.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 5822 MMU 276,5887654801320534016,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 4.9 < 8,,,no,,,,,,,,,,,,,
+HIP 90163,2108626018020266240,"real orbit, out of range",6.43,5.926,3.462,2.222,1.0,483241.0,419112.0,41.5,44.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 2081,4993479684438433792,"real orbit, out of range",10.54,,,,,,,,,,only 0 neighbours,,,no,,,,,,,,,,,,,
+GAIADR2 4228176122142169600,4228176122142169600,"real orbit, in range",9.45,10.403,4.658,1.955,1.0,124374.1,80504.3,47.3,49.5,yes,,no,,yes,yes,0.9756,no,yes,yes,0.9998,yes,,,,,,
+HIP 90723,2095578452833236096,"real orbit, out of range",12.73,6.34,2.041,2.07,1.0,16107.6,13226.9,24.0,18.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 29860,3317901165746471552,"real orbit, out of range",34.2,5.565,52.202,105.086,1.0,29186.6,29177.0,90.8,114.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 65327,1565976794456209792,"real orbit, out of range",11.92,9.14,40.901,33.271,1.0,104780.1,85569.9,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 9827,2507203484211316224,"real orbit, out of range",14.52,6.068,6.658,19.554,1.0,443668.5,304990.1,55.5,62.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 108317,2216536246703152256,"real orbit, out of range",20.34,3.94,1.293,2.848,0.99,86.2,17.2,49.4,29.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 72773,5873984023533350400,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 7.9 < 8,,,no,,,,,,,,,,,,,
+HIP 40167,657244521593509376,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 32491,3379658642229156352,"real orbit, out of range",22.44,7.602,1.38,5.935,0.995,331.6,311.3,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* IC 4651 EGG 65,5949565380526332928,"real orbit, out of range",15.27,10.519,1.062,0.801,1.0,437.0,385.7,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 116522,1925659724015571584,"real orbit, out of range",8.85,7.469,1.342,1.056,1.0,6029.8,2413.5,122.3,185.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 89620,4052127925286198400,"real orbit, out of range",12.19,6.238,31.89,8.485,1.0,86905.5,85730.8,58.9,50.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 2354,428617468202189824,"real orbit, out of range",6.73,8.496,0.385,0.712,1.0,47873.6,45135.1,57.5,73.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 40348,3064470302549283456,"real orbit, out of range",40.04,7.86,1.362,8.693,1.0,1943.6,1808.8,24.0,24.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +01 568,3268559176993466240,"real orbit, out of range",11.98,8.763,1.443,1.345,1.0,2572.7,2462.6,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 61681,3959246783557460096,"real orbit, out of range",18.33,8.219,4.334,13.712,1.0,256.6,249.7,24.0,29.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 50747,3768135204334961792,"real orbit, out of range",8.39,8.189,15.395,5.24,1.0,142578.0,125008.8,58.1,64.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +02 263,2560480320135497216,"real orbit, out of range",18.02,10.469,2.864,2.354,0.975,54.3,43.0,24.0,32.1,yes,under 99 % planted caught,,,no,yes,0.7524,no,yes,no,0.9966,yes,,,,,,
+HIP 19341,162348771653286144,"real orbit, out of range",6.09,6.692,1.769,1.121,1.0,35197.9,21944.9,27.8,27.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 88848,4590455518346609792,"real orbit, out of range",5.73,7.333,30.651,17.397,1.0,1134004.2,906803.2,24.7,31.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 2539 MMU 209,5727490488683081216,"real orbit, out of range",31.91,10.259,0.748,1.466,0.29,41.0,33.5,118.6,117.0,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 112821,2830267660041706752,"real orbit, out of range",11.27,7.313,8.178,7.819,1.0,204493.4,177401.5,62.2,80.5,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 60129,3695061317957036928,"real orbit, out of range",13.12,,,,,,,,,,only 0 neighbours,,,no,,,,,,,,,,,,,
+HIP 105879,6575527451946286848,"real orbit, out of range",8.04,7.092,13.02,7.97,1.0,449215.5,382781.7,73.8,105.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 84148,1364668825433448704,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 26363,191167349378062592,"real orbit, out of range",21.44,5.796,2.134,8.824,1.0,7784.1,7717.4,54.4,43.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 71729,1241620894326361344,"real orbit, out of range",9.27,6.039,10.101,19.426,1.0,99430.9,66518.0,45.6,36.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 111685,1908305169922494208,"real orbit, out of range",16.91,8.84,44.474,49.761,1.0,1925837.8,1914167.1,81.6,39.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 17206,3274729155212442880,"real orbit, out of range",13.53,8.137,3.015,3.093,1.0,4924.4,4578.2,37.8,36.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 188 PKM 5700,573939713877301120,"real orbit, out of range",7.67,14.21,0.5,0.345,1.0,2031.0,1813.0,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+CD -49 11421,5949552766172895360,"real orbit, out of range",7.57,10.351,1.041,0.665,1.0,5092.2,4855.4,223.8,305.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 101953,1862290780109100416,"real orbit, out of range",7.69,7.014,2.88,2.184,1.0,70457.2,64666.9,65.1,62.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 11352,326940164774368384,"real orbit, out of range",6.93,7.823,21.501,14.951,1.0,14836.4,10008.5,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 31089,3326002509154881024,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 8876,97746175687968768,"real orbit, out of range",11.33,8.016,0.954,0.8,1.0,4977.7,4841.4,32.3,21.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 70772,3670032688096260352,"real orbit, out of range",7.7,6.446,1.611,0.997,1.0,9225.7,9165.1,24.0,21.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 95001,2050058813187074432,"real orbit, out of range",13.89,7.906,1.384,3.581,1.0,13799.6,13408.7,324.5,581.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 92872,4282868549224887552,"real orbit, out of range",8.2,,,,,,,,,,only 3 neighbours,,,no,,,,,,,,,,,,,
+HIP 74003,1187722731253739520,"real orbit, out of range",14.16,9.52,0.575,0.31,0.69,31.1,23.2,40.7,33.6,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 17491,244808226728958848,"real orbit, out of range",14.02,7.48,31.893,26.107,1.0,7340341.6,7268380.1,27.6,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 5697,2532042104717887360,"real orbit, out of range",39.75,8.776,18.7,38.853,1.0,2409.4,2400.9,29.6,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +05 3857,4284036260635165824,"real orbit, in range",15.85,9.162,2.101,5.787,1.0,2457.9,2182.0,32.8,42.1,yes,,no,,yes,yes,1.0,yes,yes,yes,0.9652,no,,,,,,
+HIP 28691,3374718330328109440,"real orbit, out of range",12.98,5.084,3.691,8.649,1.0,8048.1,750.4,879.4,1056.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 60061,4009804011829909120,"real orbit, out of range",6.14,8.782,16.221,10.514,1.0,1769029.5,1472922.7,31.2,44.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 79986,1319001091011627648,"real orbit, in range",6.2,8.778,4.414,2.867,1.0,457331.0,318710.3,30.8,39.9,yes,,no,,yes,yes,0.9998,yes,yes,yes,1.0,yes,,,,,,
+HIP 24286,3388785550811667072,"real orbit, out of range",10.08,8.458,3.386,2.624,1.0,6612.9,4599.9,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 10533,72288358336408832,"real orbit, in range",14.32,9.352,9.905,10.997,1.0,9283.5,9252.9,24.0,18.0,yes,,no,,yes,yes,0.995,yes,yes,yes,1.0,yes,,,,,,
+HIP 27172,3444174479853674880,"real orbit, out of range",6.3,7.225,0.589,0.279,1.0,15404.6,14664.0,48.9,41.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 114576,2658510028089009792,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+GAIADR2 3313241714640886400,3313241714640886400,"real orbit, out of range",22.11,9.7,20.741,27.094,1.0,59917.2,58317.2,64.0,63.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 62886,3942757338955937408,"real orbit, out of range",7.96,,,,,,,,,,only 0 neighbours,,,no,,,,,,,,,,,,,
+HIP 57001,3480675173518741120,"real orbit, out of range",17.87,6.285,23.547,11.962,1.0,93934.4,73783.7,26.2,39.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+CD -53 6286,5884758996947770496,"real orbit, in range",7.26,8.926,12.02,2.736,1.0,415863.5,192554.3,24.0,33.7,yes,,no,,yes,yes,0.9994,yes,yes,yes,1.0,yes,,,,,,
+HIP 47205,3854247614992959872,"real orbit, out of range",7.76,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+HIP 97979,1827184679530329472,"real orbit, out of range",22.61,6.21,2.739,5.468,1.0,25856.0,24669.9,31.0,20.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +27 825,3441695523513083520,"real orbit, out of range",7.26,9.073,0.833,1.494,1.0,4363.8,3197.4,59.6,71.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 56282,3797206978968367616,"real orbit, out of range",9.99,7.961,16.241,13.337,1.0,130176.7,101054.3,47.0,25.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +37 418,342928644388637184,"real orbit, in range",9.09,8.699,2.338,1.889,1.0,61802.2,55178.0,42.8,39.0,yes,,no,,yes,yes,0.883,no,yes,yes,0.9902,yes,,,,,,
+Cl* NGC 2477 MMU 3170,5538865588144799488,"real orbit, out of range",13.99,11.898,0.662,0.735,1.0,2876.9,2058.1,44.5,28.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 24560,2989889947800291328,"real orbit, out of range",10.7,6.266,3.823,1.906,1.0,80519.5,17330.8,75.3,85.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 91784,2147817903832181632,"real orbit, out of range",12.2,7.204,4.899,4.344,1.0,134253.0,115629.6,39.1,58.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 55016,3965092440205592064,"real orbit, out of range",8.11,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+HIP 43527,5733955788848361216,"real orbit, out of range",9.5,9.581,1.135,0.958,1.0,3533.8,3187.7,165.3,48.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 78709,1219254942328596736,"real orbit, out of range",12.19,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 24035,3422047495539178496,"real orbit, out of range",6.23,8.918,23.685,12.687,1.0,47588.6,8368.2,24.0,33.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +14 2505,3932829229993060864,"real orbit, out of range",24.57,9.091,0.998,1.359,1.0,6312.0,6219.4,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 35599,1101765630909612544,"real orbit, in range",6.66,8.79,11.565,6.761,1.0,437942.9,155569.2,38.5,49.2,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 5742,294090536905167744,"real orbit, out of range",20.46,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+HIP 70950,1480314599451475712,"real orbit, out of range",7.31,8.342,45.41,7.588,1.0,462282.1,233794.3,74.9,102.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+GAIADR2 4661326189635227648,4661326189635227648,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 1.5 < 8,,,no,,,,,,,,,,,,,
+HIP 32627,3132397473782935424,"real orbit, out of range",8.2,6.616,1.113,0.862,1.0,585.7,50.2,25.8,38.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 79624,1642133333483394432,"real orbit, out of range",8.29,8.977,1.897,1.403,1.0,1437.4,1186.7,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 72603,6309706875115188224,"real orbit, out of range",14.31,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+Cl* NGC 2360 MMU 44,3031256014786019584,"real orbit, out of range",22.99,10.41,0.843,1.953,0.995,786.3,782.8,51.9,31.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 117522,2758912516494305152,"real orbit, out of range",6.23,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 29655,3377072212924335488,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+Cl* NGC 2437 MMU 29,3029213873794022528,"real orbit, out of range",9.17,10.463,0.627,0.533,1.0,1621.6,1237.0,57.7,39.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 2099 MMU 1505,3451169882070548352,"real orbit, out of range",6.58,9.914,0.678,1.195,1.0,985.8,796.6,117.9,189.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 55560,783826381854457088,"real orbit, out of range",45.1,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+HIP 91820,2098191102913725440,"real orbit, out of range",7.95,5.858,2.091,1.184,1.0,93265.2,81778.6,3358.4,5119.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +17 2603,3936767818083675136,"real orbit, in range",25.4,9.654,7.635,23.244,1.0,738.8,673.8,26.2,23.7,yes,,no,,yes,yes,1.0,yes,yes,yes,0.9996,yes,,,,,,
+Cl* NGC 2632 KW 539,659768038217395968,"real orbit, in range",15.2,11.136,5.542,6.491,1.0,39491.2,17231.1,25.5,21.2,yes,,no,,yes,yes,0.9996,yes,yes,yes,0.995,yes,,,,,,
+HIP 11923,450495000807136896,"real orbit, out of range",6.38,7.614,20.738,6.48,1.0,2803957.2,2572654.4,447.9,744.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 11784,327523283893186048,"real orbit, out of range",17.13,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+BD +26 2299,4003117194426649344,"real orbit, out of range",6.73,9.403,22.025,14.064,1.0,299683.9,296695.6,37.9,29.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 76425,1165158832802119040,"real orbit, out of range",14.58,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+BD +16 2510,3745143763364472960,"real orbit, in range",6.08,8.813,3.532,2.185,1.0,109696.3,85782.5,303.1,302.9,yes,,no,,yes,yes,0.99,yes,yes,yes,0.9904,yes,,,,,,
+HIP 9238,521409377630259968,"real orbit, in range",12.49,9.124,10.182,9.784,1.0,178720.6,174226.4,64.9,67.8,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 31704,3133880341305753600,"real orbit, out of range",5.75,7.885,0.809,1.281,1.0,15979.1,13527.8,56.0,42.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 51233,754644862217132160,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 9500,330556527235711744,"real orbit, out of range",12.9,7.952,21.769,65.116,1.0,161765.9,132652.1,50.0,44.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 5822 MMU 4,5887669262462767488,"real orbit, out of range",12.24,9.724,1.354,1.358,1.0,23266.0,21958.0,45.3,31.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 86722,4556066746008265344,"real orbit, out of range",7.0,7.297,47.78,29.212,1.0,3528442.9,3140732.2,62.3,38.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +13 2572,3928929159171016064,"real orbit, out of range",22.34,9.13,2.424,2.51,0.965,119.9,119.6,41.1,19.7,yes,under 99 % planted caught,,,no,no,0.9786,no,no,no,0.8856,no,,,,,,
+HIP 12780,5076722404106123264,"real orbit, out of range",6.69,6.824,21.835,10.093,1.0,483261.1,481943.2,105.2,168.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 104684,6896932529152994048,"real orbit, out of range",7.77,8.695,1.998,1.199,1.0,1836.9,1343.5,24.0,18.0,yes,outside the range of the pairs,,,no,yes,,,,,0.995,yes,,,,,,
+HIP 111300,2729329125357091712,"real orbit, out of range",7.99,9.109,15.419,7.964,1.0,744641.6,706304.7,24.0,21.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 64508,1525602040291039232,"real orbit, out of range",12.52,7.631,1.943,4.529,1.0,33056.0,31770.5,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 2682 MMU 224,604904503934969856,"real orbit, out of range",17.65,10.465,1.099,2.541,1.0,1303.5,1104.8,34.9,35.4,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 23824,4614931093854496640,"real orbit, out of range",26.99,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 103263,2163773535558219136,"real orbit, out of range",12.61,6.766,5.43,5.243,1.0,4277.0,706.5,32.5,55.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 12770,5158225936898617344,"real orbit, out of range",7.45,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+BD +22 2212,721794577220424576,"real orbit, in range",6.31,9.007,5.719,2.179,1.0,49919.0,35614.3,30.7,43.1,yes,,no,,yes,yes,0.9964,yes,yes,yes,1.0,yes,,,,,,
+HIP 36497,3163695832476398208,"real orbit, out of range",7.41,7.811,19.447,14.146,1.0,3416720.6,3034304.1,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +23 3992,1831094645933958528,"real orbit, out of range",8.48,8.401,0.713,0.484,1.0,1581.2,999.1,24.4,31.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 23068,3419439831914622720,"real orbit, out of range",8.98,5.427,6.217,4.974,1.0,10592.5,10663.3,90.1,37.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +08 4506,1750795043999682304,"real orbit, out of range",5.73,9.036,0.407,0.198,1.0,7780.2,6949.6,68.7,71.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 84402,4136551726563919872,"real orbit, out of range",6.43,5.703,10.285,10.59,1.0,1761029.6,629437.8,2385.8,4180.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 113884,2832735823127881088,"real orbit, out of range",6.58,7.071,32.384,21.2,1.0,1905573.5,714894.8,45.2,70.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 88563,4502238127039492992,"real orbit, out of range",7.5,6.032,2.469,1.175,1.0,43708.5,33027.6,167.2,100.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 7082 MMU 174,1978282350540834048,"real orbit, out of range",5.68,10.376,0.653,0.405,1.0,6481.1,5782.4,55.4,36.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+GAIADR2 2976698453967787776,2976698453967787776,"real orbit, out of range",7.46,10.705,0.528,0.227,1.0,3640.3,2906.7,25.5,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 116728,2229060783650256512,"real orbit, out of range",8.11,5.752,9.222,6.621,1.0,519074.7,215209.0,63.8,26.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 109563,2720384323387143552,"real orbit, out of range",10.46,8.297,15.44,7.158,1.0,173903.5,165543.2,24.0,19.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD -01 340,2499956259475287296,"real orbit, in range",22.95,8.854,5.06,5.569,1.0,43310.4,42544.3,26.7,28.7,yes,,no,,yes,yes,0.9776,no,yes,no,0.9958,yes,,,,,,
+HIP 108473,2695668504585758592,"real orbit, out of range",7.18,6.812,18.384,10.049,1.0,53127.7,28858.8,46.3,28.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 79932,5835124087174043136,"real orbit, out of range",9.81,6.176,1.016,0.823,0.985,29.8,14.6,178.7,267.3,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 2563,2857638073574327552,"real orbit, out of range",5.83,8.486,17.933,15.133,1.0,144417.3,113483.1,26.6,27.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +28 3147,2040334045153826176,"real orbit, out of range",21.09,7.683,3.352,13.608,1.0,24266.1,24109.0,49.2,48.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +13 2616,3737384887763568256,"real orbit, in range",9.46,9.779,5.011,2.014,1.0,2718.3,2708.2,33.6,39.2,yes,,no,,yes,yes,0.9746,no,yes,yes,0.995,yes,,,,,,
+HIP 75695,1273423791421021568,"real orbit, out of range",10.5,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 43109,583151353574583552,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+BD -07 4015,6321017448151070464,"real orbit, out of range",5.48,8.297,2.653,1.59,1.0,9075.0,2588.8,31.7,18.0,yes,outside 5.5-60 yr,,,no,,,,,,,,,,,,,
+HIP 67201,1455673822317385728,"real orbit, out of range",10.64,7.773,1.52,1.401,1.0,15437.4,14082.0,55.5,41.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+[HGM2009b] WOCS 002008,2076298761268676352,"real orbit, out of range",6.51,11.136,0.369,0.182,1.0,3530.8,2820.5,176.7,225.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+GAIADR2 156902512603777408,156902512603777408,"real orbit, out of range",6.93,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 94371,4513495442518338688,"real orbit, out of range",7.01,7.751,18.069,11.939,1.0,3947779.1,3463867.5,30.9,24.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 89270,4589331164627790464,"real orbit, out of range",9.63,7.957,12.064,6.491,1.0,42477.5,26471.1,108.4,76.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 104858,1743871762876699776,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 110894,1878822452815621120,"real orbit, out of range",10.89,9.758,16.32,14.254,1.0,210852.6,195574.2,60.2,34.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 20885,3312748824193704832,"real orbit, out of range",16.68,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+HIP 59600,3582095053777917952,"real orbit, in range",6.1,8.914,6.921,4.257,1.0,39557.8,12444.8,38.7,19.6,yes,,no,,yes,yes,0.9976,yes,yes,yes,1.0,yes,,,,,,
+HIP 84481,4136456103410398336,"real orbit, out of range",11.41,5.653,3.33,3.014,1.0,79414.6,78991.1,68.9,49.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +00 1775,3113014806070440576,"real orbit, out of range",7.94,9.402,0.974,1.991,1.0,1345.7,1234.8,47.8,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +05 3850,4284005306836919936,"real orbit, out of range",5.48,8.857,1.906,1.099,1.0,69541.9,46319.5,59.5,31.7,yes,outside 5.5-60 yr,,,no,,,,,,,,,,,,,
+HIP 29804,5572065414759903616,"real orbit, out of range",6.45,8.416,26.243,2.372,1.0,702501.6,617693.5,24.0,18.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 80751,1299173975785921536,"real orbit, out of range",14.38,9.58,30.934,35.543,1.0,578566.8,557937.7,141.0,128.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD -07 642,3244067761643728896,"real orbit, in range",15.66,8.829,5.592,5.696,1.0,128916.0,126069.5,29.9,18.0,yes,,no,,yes,yes,0.9974,yes,yes,yes,1.0,yes,,,,,,
+HIP 20298,232982257618507008,"real orbit, in range",10.68,9.755,9.112,5.128,1.0,90422.6,77629.1,48.4,74.3,yes,,no,,yes,yes,0.9276,no,yes,yes,1.0,yes,,,,,,
+HIP 96458,1825621002188696448,"real orbit, out of range",6.87,6.7,1.533,0.774,1.0,25628.0,14290.8,54.9,75.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 188 PKM 1888,573973111543073024,"real orbit, out of range",6.13,14.767,0.507,0.174,1.0,1704.9,1728.4,38.0,33.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 30586,3356599340777616384,"real orbit, out of range",6.14,6.641,1.806,3.359,1.0,37636.8,28996.3,65.4,75.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 14313,4747692003307387520,"real orbit, out of range",,,,,,,,,,,wrong star (faint neighbour in the wide match),,,no,,,,,,,,,,,,,
+Cl* NGC 2099 BRON 421,3451208017080169088,"real orbit, out of range",8.43,11.329,0.449,0.346,1.0,2026.4,1652.8,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 101887,6681308064040654080,"real orbit, out of range",8.82,8.691,0.991,0.755,1.0,4744.6,3935.0,38.9,44.5,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+GAIADR2 402687067000812928,402687067000812928,"real orbit, in range",6.99,10.869,9.701,6.862,1.0,1021197.3,855996.1,510.5,789.8,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 73449,1161797900633510144,"real orbit, out of range",6.92,7.086,25.988,41.467,1.0,857.1,741.6,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 61597,1717627794711189760,"real orbit, out of range",11.27,6.856,28.703,27.692,1.0,7520682.1,6368366.1,26.9,23.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 35706,1108328134781066880,"real orbit, out of range",12.98,9.679,24.032,14.526,1.0,7980725.2,7646730.4,58.9,31.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 3850,2348830516542653824,"real orbit, out of range",31.74,6.958,53.172,31.08,1.0,2330.7,2321.4,27.0,19.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 114071,1930718714454863488,"real orbit, out of range",12.36,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+HIP 7989,509720469527150976,"real orbit, out of range",9.82,6.562,2.763,0.922,1.0,324468.1,306299.8,177.6,82.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 95038,2143168240957479040,"real orbit, out of range",10.56,,,,,,,,,,only 0 neighbours,,,no,,,,,,,,,,,,,
+HIP 103356,2162139936140541952,"real orbit, out of range",7.86,6.728,4.015,2.453,1.0,22842.6,22779.6,42.2,53.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 104732,1851924859353116928,"real orbit, out of range",17.77,,,,,,,,,,only 0 neighbours,,,no,,,,,,,,,,,,,
+HIP 29099,5548864035788683776,"real orbit, out of range",8.81,8.314,0.796,0.599,1.0,1828.6,1500.0,24.0,23.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+[HGM2009b] WOCS 011006,2076299963859446016,"real orbit, out of range",21.38,14.286,0.349,0.494,0.8,48.0,45.5,24.0,24.4,yes,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 108496,2681477863920261504,"real orbit, in range",7.29,10.058,9.872,6.115,1.0,952192.0,701382.4,24.0,18.0,yes,,no,,yes,yes,0.9966,yes,yes,yes,1.0,yes,,,,,,
+Cl* NGC 188 PKM 4392,573935762507400192,"real orbit, out of range",12.7,15.049,0.476,0.469,0.875,80.9,78.2,29.3,33.3,yes,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 447,2752856200291132416,"real orbit, out of range",53.75,7.978,3.302,7.016,0.995,807.9,801.5,56.3,27.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 188 PKM 5438,573938236408558464,"real orbit, out of range",11.83,13.343,0.501,0.484,0.89,9.0,7.4,93.6,35.6,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 78163,5996470340391825280,"real orbit, in range",5.7,10.093,12.624,5.815,1.0,1031187.2,878730.3,27.9,58.1,yes,,no,,yes,yes,0.9766,no,yes,yes,1.0,yes,,,,,,
+HIP 32960,3132872467104095744,"real orbit, out of range",7.93,7.199,4.001,2.935,1.0,33927.1,17299.4,38.4,47.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 103360,2168772460856481792,"real orbit, out of range",17.33,5.636,3.397,11.634,1.0,229355.0,206275.4,193.9,63.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 77122,1640157511088224384,"real orbit, in range",11.75,8.771,9.503,11.016,1.0,21504.9,21427.2,32.9,19.6,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 13055,568834887547325952,"real orbit, out of range",5.52,5.485,5.573,2.579,1.0,2243783.3,2038752.6,103.2,146.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 25452,4657954193667549184,"real orbit, out of range",7.26,7.725,3.528,2.111,1.0,44478.3,30957.0,41.4,34.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 8647,5142191483953148160,"real orbit, out of range",11.33,8.39,7.776,7.234,1.0,286672.0,250761.0,36.2,40.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 44727,1012212779648877440,"real orbit, out of range",15.37,8.315,19.522,23.116,1.0,8415.8,8341.5,207.3,161.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 106306,1797435227738208768,"real orbit, out of range",7.81,6.179,7.147,4.628,1.0,1236015.9,1188457.1,57.6,74.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 91921,2156998993426001280,"real orbit, out of range",8.48,7.299,2.231,4.04,1.0,5381.8,5317.7,57.3,46.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 11452,2515752565074318720,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 111528,2002988445525788032,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 62755,1579783155807527296,"real orbit, out of range",6.13,10.999,0.945,0.814,1.0,50263.7,31882.6,25.4,19.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 111570,2231007778225666944,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 12169,451423675817561984,"real orbit, out of range",10.72,6.876,1.612,3.482,1.0,80487.9,79734.2,110.1,127.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 27913,3399063235755057792,"real orbit, out of range",14.25,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+HIP 5772,308866701872125568,"real orbit, out of range",12.58,5.363,3.137,1.906,1.0,46237.2,40165.3,146.8,78.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+G 143-27,1807677930171525248,"real orbit, out of range",9.94,12.775,3.075,2.772,1.0,27424.9,23647.6,58.7,72.5,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 52668,854033497823970432,"real orbit, in range",23.47,10.13,8.866,6.292,1.0,97671.8,96127.0,106.0,178.5,yes,,no,,yes,yes,0.9434,no,yes,yes,0.99,yes,,,,,,
+G 123-14,1545151700628810624,"real orbit, out of range",6.91,12.703,3.804,1.503,1.0,62669.4,35083.8,63.1,24.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 78985,1205269051344217088,"real orbit, out of range",6.11,,,,,,,,,,only 2 neighbours,,,no,,,,,,,,,,,,,
+HIP 109951,2619653390242676096,"real orbit, out of range",50.49,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+Hen 3-461,5360768073375283712,"real orbit, out of range",6.22,9.609,0.672,0.359,1.0,23976.7,18012.4,57.3,82.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 69962,3639984066101401344,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+BD +29 1925,647945470718924032,"real orbit, in range",13.87,10.399,5.535,6.153,1.0,43056.9,17193.5,26.7,22.0,yes,,no,,yes,yes,0.9988,yes,yes,yes,1.0,yes,,,,,,
+HIP 82611,1407880457039926912,"real orbit, out of range",5.8,5.555,4.674,2.124,1.0,580705.2,405469.2,50.8,34.5,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 7719,350442122738958336,"real orbit, out of range",20.76,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+HIP 80356,4331872408083943040,"real orbit, in range",13.32,9.706,8.535,5.69,1.0,87914.0,83842.1,34.8,33.3,yes,,no,,yes,yes,0.9578,no,yes,yes,0.9976,yes,,,,,,
+HIP 103956,2170445612615808512,"real orbit, out of range",7.34,5.686,7.374,5.315,1.0,1119188.1,693264.8,38.8,25.7,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 188 PKM 5309,573940435431764992,"real orbit, out of range",7.31,14.811,0.499,0.345,0.35,207.8,140.2,561.5,572.9,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 44044,1145636037482765824,"real orbit, in range",6.56,8.65,5.048,5.424,1.0,20664.3,15115.5,24.0,28.9,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+BD +29 2313,3962579368940811904,"real orbit, in range",21.79,9.947,7.542,9.065,1.0,6284.2,6230.1,24.0,18.0,yes,,no,,yes,yes,0.995,yes,yes,yes,0.999,yes,,,,,,
+BD +15 2810,1183742567880082048,"real orbit, in range",10.19,9.426,4.09,2.682,1.0,95853.0,94282.8,31.3,35.0,yes,,no,,yes,yes,0.9764,no,yes,yes,0.9978,yes,,,,,,
+BD +38 118,368060765779919360,"real orbit, out of range",10.61,8.439,0.95,0.601,1.0,2395.7,2123.1,24.0,36.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +55 570,458319228639270016,"real orbit, out of range",12.51,8.027,28.988,30.126,1.0,4255013.6,3177089.5,104.8,92.3,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+CD -58 3764,5338709636773621888,"real orbit, out of range",6.14,7.553,2.028,2.644,1.0,89521.0,86734.4,37.3,41.5,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 2477 HART 1044,5538869715618486144,"real orbit, out of range",8.51,11.401,0.659,0.52,1.0,5517.0,4148.0,56.3,46.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 103256,1758463038092175232,"real orbit, out of range",5.95,8.444,41.883,15.613,1.0,1965964.6,1408977.5,164.9,87.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 36165,5591534810757825280,"real orbit, out of range",6.3,6.922,20.725,13.561,1.0,7049389.2,4057810.5,121.6,224.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 71631,1668690628102524672,"real orbit, out of range",12.53,7.524,29.165,29.954,1.0,13642.8,13602.8,30.5,27.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 34101,1115405107012944256,"real orbit, out of range",10.32,6.706,3.341,1.073,0.995,2491.0,2499.3,45.2,55.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 56429,3916285149112698240,"real orbit, out of range",10.97,6.624,10.024,20.434,1.0,301650.4,211246.6,41.5,50.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 101788,1863957811531587840,"real orbit, out of range",17.8,6.993,1.553,2.03,1.0,238.5,237.4,39.6,28.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 23016,502524131551915264,"real orbit, in range",9.98,9.28,8.976,7.178,1.0,1076323.6,1002693.6,29.4,30.0,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 9631,2506789415004253568,"real orbit, out of range",5.66,,,,,,,,,,only 3 neighbours,,,no,,,,,,,,,,,,,
+HIP 117054,2419576358847950592,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 7.8 < 8,,,no,,,,,,,,,,,,,
+HIP 44032,1016894946836723584,"real orbit, in range",37.26,8.579,2.168,1.719,1.0,1217.9,1212.9,24.0,18.0,yes,,no,,yes,yes,0.6368,no,no,no,0.9296,no,,,,,,
+HIP 69290,6290109626537096192,"real orbit, out of range",23.33,8.34,1.61,1.69,1.0,19676.7,15014.0,56.3,56.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +25 4058,1835019696300206976,"real orbit, out of range",16.57,7.009,1.898,2.227,1.0,4756.1,4744.8,52.6,80.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 18608,489030890496653696,"real orbit, in range",11.57,9.345,13.527,10.021,1.0,544744.6,540833.5,71.1,88.0,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+BD -02 6090,2448771519302047616,"real orbit, in range",14.45,8.789,2.118,4.897,1.0,1475.2,1393.1,50.8,38.9,yes,,no,,yes,yes,0.9996,yes,yes,yes,0.965,no,,,,,,
+CD -27 15871,6621781977685546496,"real orbit, out of range",29.81,9.901,0.927,0.879,0.995,299.2,295.7,24.0,18.9,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +79 156,556458681586067072,"real orbit, out of range",29.93,8.479,0.512,0.952,0.995,204.7,180.1,42.3,38.8,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 1817 BJG 379,3394757960534898304,"real orbit, out of range",6.96,10.968,0.548,0.293,0.995,601.8,594.5,31.9,26.6,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+Cl* NGC 2682 MMU 170,604917354477128448,"real orbit, out of range",12.07,9.234,1.014,0.927,0.99,1700.2,1691.5,35.5,31.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+[HGM2009b] WOCS 006002,2076300028271234816,"real orbit, out of range",9.2,12.646,0.387,0.323,1.0,7491.9,5055.8,24.0,18.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +36 3762,2071816018020077056,"real orbit, out of range",6.3,10.14,0.926,1.55,1.0,6809.6,4725.3,48.5,24.1,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 5336,411413925153484544,"real orbit, out of range",,,,,,,,,,,wrong star (faint neighbour in the wide match),,,no,,,,,,,,,,,,,
+HIP 22275,174489098011145216,"real orbit, out of range",39.96,7.086,0.923,4.796,1.0,163.4,116.2,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +36 368,342861711618456704,"real orbit, in range",14.44,8.661,2.212,2.427,1.0,17424.3,17287.2,26.4,20.2,yes,,no,,yes,yes,0.7764,no,yes,yes,0.9922,yes,,,,,,
+HIP 59094,1683524861026802176,"real orbit, out of range",6.51,8.073,12.425,6.957,1.0,327360.1,152553.5,33.4,44.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD -01 3022,6339607406637617152,"real orbit, in range",8.9,8.97,2.218,1.85,1.0,8066.6,7656.1,35.8,32.1,yes,,no,,yes,yes,0.9866,no,yes,yes,1.0,yes,,,,,,
+HIP 171,2853900872207888768,"real orbit, out of range",26.31,,,,,,,,,,no DR4 per-CCD positions,,,no,,,,,,,,,,,,,
+G 242-14,2285798568643843712,"real orbit, in range",6.13,11.71,6.635,4.298,1.0,291654.6,253993.1,48.1,81.8,yes,,no,,yes,yes,0.995,yes,yes,yes,1.0,yes,,,,,,
+HIP 72519,5893857318236883968,"real orbit, out of range",9.83,9.419,2.026,1.112,1.0,4240.0,3922.2,26.1,38.2,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+HIP 46404,5745464991235898752,"real orbit, out of range",34.47,5.163,30.996,89.516,1.0,1773570.9,102887.3,238.7,253.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +18 2441,3983573856278580352,"real orbit, in range",7.66,10.815,7.771,4.462,1.0,59172.5,59972.6,24.0,18.0,yes,,no,,yes,yes,1.0,yes,yes,yes,1.0,yes,,,,,,
+HIP 103655,1873073175244118784,"real orbit, out of range",29.51,9.397,66.577,123.066,1.0,491360.8,491086.1,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,
+BD +31 4391,1854380687297108096,"real orbit, out of range",18.48,8.744,0.605,0.817,0.01,1222.4,1160.6,7566.7,13645.7,no,under 99 % planted caught,,,no,,,,,,,,,,,,,
+HIP 81693,1312665361415345920,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 39424,875981845857570304,"real orbit, out of range",6.67,,,,,,,,,,only 1 neighbours,,,no,,,,,,,,,,,,,
+HIP 38382,3035507276491946368,"real orbit, out of range",,,,,,,,,,,DR3 parallax/error 0.0 < 8,,,no,,,,,,,,,,,,,
+HIP 62456,3957822950359491840,"real orbit, out of range",57.49,6.95,4.715,13.42,1.0,5554.7,5432.0,24.0,18.0,yes,outside the range of the pairs,,,no,,,,,,,,,,,,,

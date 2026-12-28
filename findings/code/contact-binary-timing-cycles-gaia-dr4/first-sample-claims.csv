@@ -1,0 +1,158 @@
+name,ref,pair_type,orbit_yr,planted_caught,motion_by_our_test,openorbit_entry,why_not,no_motion,counted_first_choice,gaia_dr4_source_id,second_choice_share,counted_second_choice,strict_both_sizes,strict_both_sizes_phase_free,third_light_listed,planted_caught_listed_light,counted_first_choice_listed_light,second_choice_share_listed_light,counted_second_choice_listed_light
+AR Aur,"arXiv:0711.1984; Petr Zasche (first author); Astrophys.SpaceSci.296:127,2005",other,23.92,1.0,True,,,no,yes,181983575426242944,0.9966,yes,,,,1.0,yes,0.9966,yes
+FZ CMa,"arXiv:0711.1984; Petr Zasche (first author); Astrophys.SpaceSci.296:127,2005",other,1.511,1.0,True,,set aside: doubtful,,no,,,,,,,1.0,no,,
+R CMa,"arXiv:0711.1984; Petr Zasche (first author); Astrophys.SpaceSci.296:127,2005",other,93.89,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+TX Her,"arXiv:0711.1984; Petr Zasche (first author); Astrophys.SpaceSci.296:127,2005",other,51.53,0.91,True,,under 99 % planted caught,,no,1348044175263408384,0.8622,no,,,,0.91,no,0.8622,no
+OO Aql,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",contact,71.72,0.89,False,,under 99 % planted caught,,no,,,,,,,0.89,no,,
+V338 Her,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",other,26.35,0.94,False,,under 99 % planted caught,,no,1346411194338424704,0.9182,no,,,,0.94,no,0.9182,no
+T LMi,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",other,136.98,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+RV Lyr,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",other,67.99,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+TW Lac,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",other,105.98,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+V396 Mon,"arXiv:0711.2952; Zasche Petr (first author); Astrophys.Space Sci.304:177,2006",contact,133.71,0.225,False,,under 99 % planted caught,,no,,,,,,,0.225,no,,
+EW Lyr,arXiv:0711.2676; P. Zasche (first author); 2006ASPC..349..379Z,other,77.83,,,,no DR4 per-CCD positions,,no,,,,,,,,no,,
+IV Cas,arXiv:0711.2676; P. Zasche (first author); 2006ASPC..349..379Z,other,57.78,1.0,True,,,no,yes,1945398324261707008,0.2218,no,,,,1.0,yes,0.2218,no
+VW Cep,"arXiv:0711.3980; P. Zasche (first author); Astron.Nachr.328:928-937,2007",contact,29.79,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+zeta Phe,"arXiv:0711.3980; P. Zasche (first author); Astron.Nachr.328:928-937,2007",other,220.9,,,,set aside: joint,,no,,,,,,,,no,,
+HT Vir,"arXiv:0711.3980; P. Zasche (first author); Astron.Nachr.328:928-937,2007",contact,260.7,0.975,True,,set aside: joint,,no,,,,,,,0.975,no,,
+WZ And,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,67.8,0.96,False,,under 99 % planted caught,,no,,,,,,,0.96,no,,
+V803 Aql,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,74.6,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+DF Hya,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,86.3,0.9,False,,under 99 % planted caught,,no,,,,,,,0.9,no,,
+PY Lyr,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,52.5,0.785,False,,under 99 % planted caught,,no,2038147490188839424,0.8222,no,yes,no,0.195,1.0,yes,0.9952,yes
+FZ Ori,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,48.9,,,,no DR4 per-CCD positions,,no,,,,,,,,no,,
+AH Tau,arXiv:0811.0640; P. Zasche (first author); doi:10.1016/j.newast.2008.06.002,contact,77.6,,,,no DR4 per-CCD positions,,no,,,,,,,,no,,
+DK Cep,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,31.3,1.0,True,,,no,yes,2203236210462742272,0.6688,no,,,,1.0,yes,0.6688,no
+TY Del,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,64.9,0.53,False,,under 99 % planted caught,,no,,,,,,,0.53,no,,
+RR Dra,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,84.3,0.845,False,,under 99 % planted caught,,no,,,,,,,0.845,no,,
+TZ Eri,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,48.8,0.74,False,,under 99 % planted caught,,no,3202234883261674368,0.8128,no,,,,0.74,no,0.8128,no
+VX Lac,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,68.2,0.78,False,,under 99 % planted caught,,no,,,,,,,0.78,no,,
+UZ Sge,"arXiv:0803.2825; P. Zasche (first author); New Astron.13:405-413,2008",other,47.0,0.705,True,,under 99 % planted caught,,no,1822442863813574656,0.1938,no,,,,0.705,no,0.1938,no
+DP Cep,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,18.3,0.97,True,,under 99 % planted caught,,no,2014880763285000832,0.8778,no,,,0.05,1.0,yes,1.0,yes
+AL Gem,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,,,,,DR3 parallax/error 0.0 < 8,,no,,,,,,0.125,,no,,
+FG Gem,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,16.9,,,,no DR4 per-CCD positions,,no,,,,,,0.05,,no,,
+UU Leo,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,72.0,1.0,True,,outside 5.5-60 yr,,no,,,,,,0.115,1.0,no,,
+CF Tau,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,23.5,1.0,True,,,no,yes,53192796302413952,0.565,no,,,0.043,1.0,yes,1.0,yes
+AW Vul,"arXiv:1404.2790; Alexios Liakos (first author); 2011, New Astronomy, Volume 16, Issue 8, p. 530-538",other,38.0,0.83,False,,under 99 % planted caught,,no,1831669896673362688,0.8752,no,,,0.03,0.72,no,0.6222,no
+X Tri,arXiv:0910.2812; A. Liakos (first author); arXiv only / not checked,other,36.9,1.0,False,,,yes,yes,298268990328628224,0.9994,yes,no,no,0,1.0,yes,1.0,yes
+RY Aqr,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,105.0,0.67,False,,under 99 % planted caught,,no,,,,,,,0.67,no,,
+BF CMi,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,46.3,0.955,False,,under 99 % planted caught,,no,3136737113034335744,0.9624,no,,,,0.955,no,0.9624,no
+RW Cap,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,80.1,1.0,True,,set aside: doubtful,,no,,,,,,,1.0,no,,
+TY Cap,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,70.4,0.66,False,,under 99 % planted caught,,no,,,,,,,0.66,no,,
+SS Cet,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,20.4,1.0,True,,,no,yes,2499439420290788864,0.9784,no,,,,1.0,yes,0.9784,no
+RV Per,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,99.8,0.02,False,,under 99 % planted caught,,no,,,,,,,0.02,no,,
+BO Vul,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,42.2,0.88,False,,under 99 % planted caught,,no,1834169498928288384,0.9156,no,,,,0.88,no,0.9156,no
+QS Aql,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,,,,,set aside: joint,,no,,,,,,,,no,,
+V505 Sgr,arXiv:0801.4258; P. Zasche (first author); arXiv only / not checked,other,36.86,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+V819 Her,arXiv:1407.5741; P. Zasche (first author); 2014AcA....64..125Z,other,5.519,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+V2388 Oph,arXiv:1407.5741; P. Zasche (first author); 2014AcA....64..125Z,contact,8.975,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+V1031 Ori,arXiv:1407.5741; P. Zasche (first author); 2014AcA....64..125Z,other,,,,,set aside: joint,,no,,,,,,,,no,,
+V418 Aql,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,other,69.95,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+SU Boo,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,other,7.42,1.0,True,,,no,yes,1286997911003433344,0.9936,yes,,,,1.0,yes,0.9936,yes
+RV CVn,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,contact,53.1,0.13,False,,under 99 % planted caught,,no,1454791155002756736,0.1332,no,,,,0.13,no,0.1332,no
+CR Cas,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,other,37.1,1.0,True,,set aside: doubtful,,no,,,,,,,1.0,no,,
+GV Cyg,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,other,27.0,1.0,True,,,no,yes,1975238077708802688,0.9724,no,,,,1.0,yes,0.9724,no
+BD+42 2782,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,contact,17.7,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+V432 Per,arXiv:1405.3064; P. Zasche (first author); 2014AJ....147..130Z,contact,52.36,0.98,False,,under 99 % planted caught,,no,240483160299931520,0.9816,no,,,,0.98,no,0.9816,no
+V1297 Cas,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,contact,2.54,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+HD 24105,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,16.2,1.0,True,,,no,yes,66971291906511616,0.9952,yes,,,0.207,1.0,yes,0.9786,no
+KU Aur,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,26.6,0.89,False,,under 99 % planted caught,,no,3435569525758824320,0.8874,no,,,,0.89,no,0.8874,no
+GU CMa,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,,,,,DR3 parallax/error 0.0 < 8,,no,,,,,,,,no,,
+GH Mon,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,64.2,0.005,False,,under 99 % planted caught,,no,,,,,,0.126,0.005,no,,
+AZ Vel,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,5.65,1.0,True,,,no,yes,5525989138752380544,0.9932,yes,,,,1.0,yes,0.9932,yes
+DI Lyn,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,22.3,1.0,True,,,no,yes,813111839701758080,0.9938,yes,,,,1.0,yes,0.9938,yes
+DK Her,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,115.2,0.27,False,,under 99 % planted caught,,no,,,,,,0.17,0.29,no,,
+GQ Dra,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,27.4,0.99,False,,,yes,yes,1415133175038821888,0.991,yes,yes,no,,0.99,yes,0.991,yes
+V624 Her,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,42.2,1.0,False,yes,,no,yes,4500441112720667904,0.9956,yes,,,,1.0,yes,0.9956,yes
+V1134 Her,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,contact,6.86,1.0,True,,,no,yes,4484333198663805952,0.9426,no,,,0.313,1.0,yes,0.9726,no
+KIC 6187893,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,11.2,1.0,True,,,no,yes,2103876982484984704,1.0,yes,,,0.858,1.0,yes,0.9744,no
+V1928 Aql,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,contact,4.14,1.0,True,,outside 5.5-60 yr,,no,,,,,,0.056,1.0,no,,
+V2486 Cyg,arXiv:2012.03614; P. Zasche (first author); 2020A&A...643A.130Z,other,8.37,1.0,True,,,no,yes,1968636850415694976,1.0,yes,,,0.551,1.0,yes,0.9664,no
+KR Com,"arXiv:1011.6563; P. Zasche (first author); 2010, Astronomy and Astrophysics, Volume 519, id.A78",contact,10.98,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+GK Boo,arXiv:1201.4973; P. Zasche (first author); 2012A&A...537A.109Z,other,4.032,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+AE For,arXiv:1201.4973; P. Zasche (first author); 2012A&A...537A.109Z,other,6.912,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+V1055 Sco,arXiv:1507.07325; P. Zasche (first author); 2015AcA....65..151Z,other,,,,,DR3 parallax/error 0.0 < 8,,no,,,,,,,,no,,
+XX Leo,"arXiv:0711.2955; P. Zasche (first author); IAU Symp.240:127,2007",other,59.66,0.64,False,,set aside: doubtful,,no,,,,,,,0.64,no,,
+XY Dra,arXiv:1508.00704; P. Zasche (first author); doi:10.1016/j.newast.2015.06.009,other,17.7,0.875,False,,under 99 % planted caught,,no,2149283346673008000,0.9098,no,no,no,0,1.0,yes,1.0,yes
+BS Cas,arXiv:2609.30792; Min-Ji Jeong (first author); doi:10.3847/1538-3881/aea98e,contact,18.376,1.0,False,,,yes,yes,414023787807414400,0.994,yes,no,no,,1.0,yes,0.994,yes
+CW Cas,arXiv:2607.17650; Azizbek Matekov (first author); doi:10.3847/1538-4357/ae3c9c,contact,99.4,0.995,False,,outside 5.5-60 yr,,no,,,,,,0,1.0,no,,
+V2790 Ori,arXiv:2512.01584; Si-Rui Wang (first author); arXiv only / not checked,contact,7.44,1.0,True,,,no,yes,3374103973908764032,1.0,yes,,,,1.0,yes,1.0,yes
+GV Leo,arXiv:2504.09747; Jae Woo Lee (first author); arXiv only / not checked,contact,14.85,1.0,True,,,no,yes,622383646439544320,0.995,yes,,,,1.0,yes,0.995,yes
+V608 Cas,arXiv:2201.08043; Jang-Ho Park (first author); doi:10.5303/JKAS.2022.55.1.1,contact,15.98,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+V608 Cas (second solution in same paper),arXiv:2201.08043; Jang-Ho Park (first author); doi:10.5303/JKAS.2022.55.1.1,contact,26.27,0.99,False,,set aside: doubtful,,no,,,,,,,0.99,no,,
+CK Aqr,arXiv:2104.04957; Michel Bonnardeau (first author); OEJV dec 2020,contact,8.237,0.985,False,,under 99 % planted caught,,no,6890062990957518976,0.9934,yes,,,,0.985,no,0.9934,yes
+YZ Phe,arXiv:1901.00237; T. Sarotsakulchai (first author); doi:10.1093/pasj/psz062,contact,40.759,0.995,False,,,yes,yes,4955123908498793984,0.9936,yes,no,no,,0.995,yes,0.9936,yes
+RW Dor,arXiv:1804.00384; T. Sarotsakulchai (first author); doi:10.1093/pasj/psy149,contact,49.921,0.98,False,,under 99 % planted caught,,no,4658717357748393088,0.9714,no,,,,0.98,no,0.9714,no
+UZ Leo,arXiv:1712.07864; Jae Woo Lee (first author); doi:10.1088/1538-3873/aaa390,contact,138.8,0.16,False,,under 99 % planted caught,,no,,,,,,0.1,0.09,no,,
+V1073 Cyg,arXiv:1712.01072; Xiao-man Tian (first author); doi:10.1088/1674-4527/18/2/20,contact,82.7,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+V502 Oph,"arXiv:1705.03808; Xiao Zhou (first author); 2016,PASJ,68,102X",contact,18.7,1.0,False,,,yes,yes,4383725101572110720,0.9896,no,no,no,,1.0,yes,0.9896,no
+V776 Cas,"arXiv:1608.01050; X. Zhou (first author); 2016,ApJ,817,133Z",contact,23.7,1.0,False,,,yes,yes,521747992852872320,0.994,yes,yes,yes,0.149,0.99,yes,0.9878,no
+NO Cam,arXiv:1705.05736; Xiao Zhou (first author); doi:10.1093/pasj/psx010,contact,2.25,1.0,False,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+V781 Tau,arXiv:1601.00412; Kai Li (first author); doi:10.1007/s10509-016-2649-8,contact,44.8,0.905,False,,under 99 % planted caught,,no,3430968898528864768,0.914,no,,,,0.905,no,0.914,no
+V728 Her,arXiv:1512.07897; Naci Erkan (first author); doi:10.1016/j.newast.2015.12.009,contact,,,,,set aside: doubtful,,no,,,,,,0.028,,no,,
+DK Cyg,arXiv:1504.03752; Jae Woo Lee (first author); doi:10.1088/0004-6256/149/6/194,contact,78.1,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+EP And,arXiv:1302.0358; Jae Woo Lee (first author); doi:10.1088/0004-6256/145/4/100,contact,44.62,1.0,True,,,no,yes,350288706506804864,0.9594,no,,,0.025,1.0,yes,0.9196,no
+EP And (second solution in same paper),arXiv:1302.0358; Jae Woo Lee (first author); doi:10.1088/0004-6256/145/4/100,contact,1.834,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+KR Cyg,arXiv:1206.6094; Esin Sipahi (first author); 2012NewA...17..383S,contact,75.6,0.935,True,,under 99 % planted caught,,no,,,,,,,0.935,no,,
+WZ Cyg,arXiv:1104.3603; Jae Woo Lee (first author); doi:10.1088/0004-6256/142/1/12,contact,47.9,0.88,False,,under 99 % planted caught,,no,1872716418085288832,0.8712,no,,,,0.88,no,0.8712,no
+BX Peg,arXiv:0910.3977; Jae Woo Lee (first author); doi:10.1086/649230,contact,55.15,0.995,True,,,no,yes,1800400576239988224,0.9794,no,,,,0.995,yes,0.9794,no
+BX Peg (second solution in same paper),arXiv:0910.3977; Jae Woo Lee (first author); doi:10.1086/649230,contact,15.88,1.0,True,,second solution of the same star,,no,1800400576239988224,1.0,yes,,,,1.0,no,1.0,yes
+AR Boo,arXiv:0905.4094; Jae Woo Lee (first author); doi:10.1088/0004-6256/138/2/478,contact,7.573,0.995,False,,,yes,yes,1444212753627383296,1.0,yes,yes,no,,0.995,yes,1.0,yes
+V344 Lac,arXiv:2006.16475; Liang Liu (first author); Astrophys Space Sci (2020) 365:71,contact,12.4,0.485,False,,under 99 % planted caught,,no,2001201704775335680,0.5722,no,,,0.0981,0.1,no,0.1008,no
+SS Ari,arXiv:1103.2004; Liu Liang (first author); Astrophys Space Sci (2009) 321: 19-35,contact,37.75,0.99,False,,,yes,yes,104063247946740352,0.9764,no,no,no,0,0.99,yes,0.9866,no
+SS Ari (second solution in same paper),arXiv:1103.2004; Liu Liang (first author); Astrophys Space Sci (2009) 321: 19-35,contact,87.0,0.985,False,,under 99 % planted caught,,no,,,,,,,0.985,no,,
+GO Cyg,arXiv:1109.2634; B. Ulas (first author); doi:10.1016/j.newast.2011.09.002,contact,92.3,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+YY CrB,arXiv:2308.08908; Somayeh Soomandar (first author); arXiv only / not checked,contact,20.126,0.98,False,,under 99 % planted caught,,no,1376446965790270592,0.9866,no,,,,0.98,no,0.9866,no
+TY UMa,arXiv:2612.30527; Ian D. Sharp (first author); arXiv only / not checked,contact,10.6,1.0,False,,,yes,yes,1573684680204473600,1.0,yes,no,no,,1.0,yes,1.0,yes
+V802 Aql,"Yang et al. 2008 PASJ 60, 803 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,8.32,1.0,False,,taken out after the test: its authors prefer a magnetic cycle,,no,,,,,,0,1.0,no,,
+MQ UMa,"Zhou et al. 2015 AJ 150, 83 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,13.6,0.995,False,,,yes,yes,783867373022334592,1.0,yes,,,0.251,0.985,no,0.9788,no
+VZ Lib,"Liao, Qian & Sarotsakulchai 2019 AJ 157, 207 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,2.96,1.0,True,,outside 5.5-60 yr,,no,,,,,,0.104,1.0,no,,
+EZ Hya,"Yang, Qian & Zhu 2004 PASP 116, 826 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,30.9,1.0,True,,,no,yes,5689693157269867776,0.9166,no,,,0,1.0,yes,1.0,yes
+DF CVn,"Dai, Yang & Yin 2011 NewA 16, 173 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,17.2,1.0,False,,,yes,yes,1521293500895890176,0.995,yes,yes,yes,0,1.0,yes,1.0,yes
+V1005 Her,"Zhu et al. 2019 MNRAS 489, 2677 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,18.1,1.0,True,,,no,yes,1411733248863118720,0.9502,no,,,0.042,1.0,yes,1.0,yes
+GN Boo,"Yang, Li & Dai 2013 AJ 145, 60 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,9.89,,,,no DR4 per-CCD positions,,no,,,,,,0,,no,,
+GSC 03526-01995,"Liao, Qian & Liu 2012 AJ 144, 178 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,7.39,0.84,False,,under 99 % planted caught,,no,2118237605071936896,0.8598,no,yes,yes,0,1.0,yes,1.0,yes
+EP And,"Liao et al. 2013 AJ 146, 79 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,40.89,1.0,True,,second solution of the same star,,no,350288706506804864,0.9698,no,,,0.093,1.0,no,0.8086,no
+GSC 01537-01557,"Xiang et al. 2015a AJ 150, 9 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,8.1,1.0,True,,,no,yes,4547058511653459840,1.0,yes,,,0,1.0,yes,1.0,yes
+RT LMi,"Qian, He & Xiang 2008 PASJ 60, 77 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,46.7,0.665,False,,under 99 % planted caught,,no,796029174219793536,0.6486,no,,,0,0.67,no,0.6574,no
+GW Cep,"Lee et al. 2010 AJ 139, 898 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,32.63,1.0,False,,,yes,yes,565776248060972160,0.9986,yes,no,no,0,1.0,yes,0.9998,yes
+V396 Mon,"Liu et al. 2011 AJ 141, 44 (arXiv 1103.2010) [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,42.4,0.95,False,,under 99 % planted caught,,no,3130193129062856448,0.9474,no,,,0.0087,0.975,no,0.9794,no
+TY UMa,"Li et al. 2015 AJ 149, 120 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,51.7,0.905,False,,second solution of the same star,,no,1573684680204473600,0.904,no,,,0,1.0,no,1.0,yes
+FV CVn,"Liao & Sarotsakulchai 2019 PASP 131, 014202 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,17.65,1.0,True,,,no,yes,1457452729053004416,0.9798,no,,,0.277,1.0,yes,0.9958,yes
+PP Lac,"Qian, Zhu & Soonthornthum 2005 NewA 11, 52 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,19.7,0.995,False,,,yes,yes,2002302453348903296,1.0,yes,yes,yes,0,1.0,yes,1.0,yes
+EQ Tau,"Li, Qian, Hu & He 2014 (AJ) [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,22.7,1.0,False,,,yes,yes,64013807487711360,0.9998,yes,no,no,0,1.0,yes,1.0,yes
+UZ CMi,"Qian et al. 2013a AJ 145, 91 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,21.1,0.93,False,,under 99 % planted caught,,no,3089250820739258752,0.9336,no,,,,0.93,no,0.9336,no
+LU Lac,"Liao et al. 2014 NewA 31, 65 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,51.92,0.695,False,,under 99 % planted caught,,no,2000927376623111424,0.639,no,,,0,0.81,no,0.7232,no
+CW Cas,"Wang et al. 2014 AJ 148, 95 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,69.9,0.46,False,,outside 5.5-60 yr,,no,,,,,,0.0998,1.0,no,,
+AH Tau,"Xiang, Xiao & Yu 2015b AJ 150, 25 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,54.62,,,,no DR4 per-CCD positions,,no,,,,,,0,,no,,
+V508 Oph,"Xiang, Yu & Xiao 2015c AJ 149, 62 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,24.27,0.975,False,,under 99 % planted caught,,no,4496631919106078080,0.9872,no,,,0,0.98,no,0.9874,no
+V1107 Cas,"Liu et al. 2016 PASJ 68, 31 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,6.74,1.0,False,,,yes,yes,510889593977238784,1.0,yes,yes,yes,0.0183,1.0,yes,1.0,yes
+AL Cas,"Qian et al. 2014a AJ 148, 79 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,86.6,0.71,False,,under 99 % planted caught,,no,,,,,,0,0.81,no,,
+PY Vir,"Zhu et al. 2013 AJ 145, 39 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,5.22,1.0,True,,outside 5.5-60 yr,,no,,,,,,0,1.0,no,,
+V1044 Her,"Lu et al. 2016 NewA 48, 58 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,14.1,1.0,False,,,yes,yes,1341162641222391808,0.9968,yes,no,no,0,1.0,yes,1.0,yes
+FZ Ori,"Prasad et al. 2014 Ap&SS 353, 575 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,30.1,,,,no DR4 per-CCD positions,,no,,,,,,0,,no,,
+BI Vul,"Qian et al. 2013b ApJS 209, 13 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,10.8,1.0,False,,,yes,yes,1847030726936532480,1.0,yes,yes,yes,0,1.0,yes,1.0,yes
+DM Del,"He & Qian 2010 PASJ 62, 441 [values via arXiv:2006.16475 = 2020Ap&SS.365...71L compilation]",contact,51.22,1.0,True,,,no,yes,1762395750666941952,0.9116,no,,,0,1.0,yes,0.977,no
+TY UMa (second solution in same paper),arXiv:2612.30527; Ian D. Sharp (first author); arXiv only / not checked,contact,51.7,0.9,False,,set aside: rejected,,no,,,,,,,0.9,no,,
+ASAS J174406+2446.8,arXiv:2003.09359; Xiang-Dong Shi (first author); doi:10.1088/1674-4527/20/6/96,contact,11.89,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+ASASSN-V J012214.37+643943.3,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,3.3,0.995,False,,outside 5.5-60 yr,,no,,,,,,,0.995,no,,
+ASASSN-V J052227.78+345257.6,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,3.15,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+ASASSN-V J203158.98+410731.4,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,2.68,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+ASASSN-V J230945.10+605349.3,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,2.34,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+ASASSN-V J231028.27+590841.8,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,4.92,,,,no DR4 per-CCD positions,,no,,,,,,,,no,,
+NSV 14698,arXiv:2403.16657; P. Zasche (first author); 2024A&A...683A.158Z,other,0.5,0.81,False,,under 99 % planted caught,,no,,,,,,,0.81,no,,
+CV Boo,arXiv:1611.04627; A. I. Bogomazov (first author); doi:10.1007/s10509-016-2976-9,other,0.204,0.965,False,,set aside: doubtful,,no,,,,,,,0.965,no,,
+V0873 Per,arXiv:1511.08171; A. I. Bogomazov (first author); doi:10.1007/s10509-015-2591-1,contact,0.813,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+AD And,arXiv:1404.2799; Alexios Liakos (first author); 2012A&A...539A.129L,other,14.3,,,,no DR4 per-CCD positions,,no,,,,,,,,no,,
+AL Cam,arXiv:1404.2799; Alexios Liakos (first author); 2012A&A...539A.129L,other,28.0,1.0,False,,,yes,yes,1130293589667301632,0.9974,yes,yes,no,,1.0,yes,0.9974,yes
+V338 Her,arXiv:1404.2799; Alexios Liakos (first author); 2012A&A...539A.129L,other,29.6,0.99,False,,,yes,yes,1346411194338424704,0.9864,no,yes,no,,0.99,yes,0.9864,no
+WY Per,arXiv:1006.5259; Liao Wen-Ping (first author); arXiv only / not checked,other,71.5,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,
+RW Leo,arXiv:1006.5259; Liao Wen-Ping (first author); arXiv only / not checked,other,77.8,0.06,False,,under 99 % planted caught,,no,,,,,,,0.06,no,,
+R CMa,arXiv:astro-ph/0201148; Ignasi Ribas (first author); doi:10.1086/339560,other,92.8,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+KM UMa,arXiv:2410.06994; Fangbin Meng (first author); doi:10.3847/1538-4357/ad6df7,other,33.66,0.97,False,,under 99 % planted caught,,no,4031268437308995712,0.9792,no,,,,0.97,no,0.9792,no
+LO And,arXiv:2301.11151; Peifeng Peng (first author); arXiv only / not checked,contact,32.7,1.0,True,,,no,yes,1938276860462797568,0.9934,yes,,,,1.0,yes,0.9934,yes
+BF Pav,arXiv:2008.05068; Atila Poro (first author); doi:10.1088/1674-4527/21/8/203,contact,18.3,0.995,False,,,yes,yes,6633190475979659904,0.9802,no,no,no,,0.995,yes,0.9802,no
+BQ Ari,arXiv:2006.00528; A. Poro (first author); doi:10.1134/S1063773721060050,contact,6.28,1.0,False,,set aside: doubtful,,no,,,,,,,1.0,no,,
+UZ Sge,"arXiv:1001.2838; A. Liakos (first author); 2008, Romanian Astronomical Journal, Vol. 18, Supplement, p. 67-71",other,39.36,0.705,True,,under 99 % planted caught,,no,1822442863813574656,0.3122,no,,,,0.705,no,0.3122,no
+V Pup,arXiv:0806.4944; S. -B. Qian (first author); doi:10.1086/591515,other,5.47,1.0,True,,set aside: joint,,no,,,,,,,1.0,no,,
+V Pup,arXiv:2512.20087; Guang-Yao Xiao (first author); arXiv only / not checked,other,14.034,,,,set aside: joint,,no,,,,,,,,no,,
+CY Ari,arXiv:2512.20087; Guang-Yao Xiao (first author); arXiv only / not checked,contact,5.406,,,,set aside: joint,,no,,,,,,,,no,,
+HZ Dra,arXiv:2405.16365; Ping Li (first author); arXiv only / not checked,other,1.05,1.0,True,,outside 5.5-60 yr,,no,,,,,,,1.0,no,,

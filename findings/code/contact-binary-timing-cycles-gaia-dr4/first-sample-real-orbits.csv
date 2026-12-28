@@ -1,0 +1,241 @@
+name,status,orbit_yr,G,motion,usable,in_range,second_choice_share,counted_second_choice
+HIP 84949,tested,5.53,5.3263936,True,yes,no,,
+HIP 56282,tested,9.99,7.9611807,True,yes,no,,
+HIP 79932,tested,9.81,6.175861,False,no,no,,
+HIP 12169,tested,10.72,6.876243,True,yes,no,,
+Cl* NGC 5822 MMU 276,DR3 parallax/error 4.9 < 8,,,,no,no,,
+BD +37 418,tested,9.09,8.698869,True,yes,yes,1.0,yes
+HIP 2563,tested,5.83,8.486446,True,yes,no,,
+HIP 27913,only 1 neighbours,14.25,,,no,no,,
+HIP 90163,tested,6.43,5.925939,True,yes,no,,
+Cl* NGC 2477 MMU 3170,tested,13.99,11.898122,True,yes,yes,0.9158,no
+BD +28 3147,tested,21.09,7.6827326,True,yes,no,,
+HIP 5772,tested,12.58,5.3627467,True,yes,no,,
+HIP 2081,only 0 neighbours,10.54,,,no,no,,
+HIP 24560,tested,10.7,6.2663727,True,yes,no,,
+BD +13 2616,tested,9.46,9.778663,True,yes,yes,1.0,yes
+G 143-27,tested,9.94,12.775424,True,yes,yes,0.9872,no
+GAIADR2 4228176122142169600,tested,9.45,10.40324,True,yes,yes,0.9992,yes
+HIP 91784,tested,12.2,7.2041388,True,yes,no,,
+HIP 75695,no DR4 per-CCD positions,10.5,,,no,no,,
+HIP 52668,tested,23.47,10.129673,True,yes,no,,
+HIP 90723,tested,12.73,6.340103,True,yes,no,,
+HIP 55016,only 2 neighbours,8.11,,,no,no,,
+HIP 43109,DR3 parallax/error 0.0 < 8,,,,no,no,,
+G 123-14,tested,6.91,12.703339,True,yes,yes,0.8222,no
+HIP 29860,tested,34.2,5.5651684,True,yes,no,,
+HIP 43527,tested,9.5,9.580717,True,yes,yes,0.9526,no
+BD -07 4015,tested,5.48,8.2970705,True,yes,no,,
+HIP 78985,only 2 neighbours,6.11,,,no,no,,
+HIP 65327,tested,11.92,9.139757,True,yes,no,,
+HIP 78709,no DR4 per-CCD positions,12.19,,,no,no,,
+HIP 67201,tested,10.64,7.7726865,True,yes,no,,
+HIP 109951,no DR4 per-CCD positions,50.49,,,no,no,,
+HIP 9827,tested,14.52,6.0680456,True,yes,no,,
+HIP 24035,tested,6.23,8.917552,True,yes,no,,
+[HGM2009b] WOCS 002008,tested,6.51,11.136348,True,yes,no,,
+Hen 3-461,tested,6.22,9.608948,True,yes,yes,0.9968,yes
+HIP 108317,tested,20.34,3.94011,True,yes,no,,
+BD +14 2505,tested,24.57,9.090632,True,yes,yes,0.9908,yes
+GAIADR2 156902512603777408,no DR4 per-CCD positions,6.93,,,no,no,,
+HIP 69962,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 72773,DR3 parallax/error 7.9 < 8,,,,no,no,,
+HIP 35599,tested,6.66,8.789621,True,yes,no,,
+HIP 94371,tested,7.01,7.7513204,True,yes,no,,
+BD +29 1925,tested,13.87,10.398746,True,yes,yes,0.9946,yes
+HIP 40167,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 5742,only 2 neighbours,20.46,,,no,no,,
+HIP 89270,tested,9.63,7.9566236,True,yes,no,,
+HIP 82611,tested,5.8,5.555265,True,yes,no,,
+HIP 32491,tested,22.44,7.601629,True,yes,no,,
+HIP 70950,tested,7.31,8.342081,True,yes,no,,
+HIP 104858,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 7719,only 1 neighbours,20.76,,,no,no,,
+Cl* IC 4651 EGG 65,tested,15.27,10.519258,True,yes,yes,1.0,yes
+GAIADR2 4661326189635227648,DR3 parallax/error 1.5 < 8,,,,no,no,,
+HIP 110894,tested,10.89,9.758149,True,yes,no,,
+[HGM2009b] WOCS 056010,no Gaia match,,,,no,no,,
+HIP 80356,tested,13.32,9.705989,True,yes,no,,
+HIP 116522,tested,8.85,7.4687247,True,yes,no,,
+HIP 32627,tested,8.2,6.615571,True,yes,no,,
+HIP 20885,only 2 neighbours,16.68,,,no,no,,
+HIP 103956,tested,7.34,5.6857815,True,yes,no,,
+HIP 89620,tested,12.19,6.23846,True,yes,no,,
+HIP 79624,tested,8.29,8.977398,True,yes,yes,0.9636,no
+HIP 59600,tested,6.1,8.914068,True,yes,yes,1.0,yes
+Cl* NGC 188 PKM 5309,tested,7.31,14.810662,False,no,no,,
+HIP 2354,tested,6.73,8.496492,True,yes,no,,
+HIP 72603,only 1 neighbours,14.31,,,no,no,,
+HIP 84481,tested,11.41,5.6532536,True,yes,no,,
+HIP 44044,tested,6.56,8.650327,True,yes,yes,1.0,yes
+HIP 40348,tested,40.04,7.8598785,True,yes,no,,
+Cl* NGC 2360 MMU 44,tested,22.99,10.409697,True,no,no,0.9668,no
+BD +00 1775,tested,7.94,9.402282,True,yes,yes,0.9916,yes
+BD +29 2313,tested,21.79,9.9467325,True,yes,yes,0.987,no
+BD +01 568,tested,11.98,8.763445,True,yes,yes,0.8846,no
+HIP 117522,no DR4 per-CCD positions,6.23,,,no,no,,
+BD +05 3850,tested,5.48,8.857158,True,yes,no,,
+BD +15 2810,tested,10.19,9.42614,True,yes,yes,0.9842,no
+HIP 61681,tested,18.33,8.21925,True,yes,yes,1.0,yes
+HIP 29655,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 29804,tested,6.45,8.416396,True,yes,no,,
+BD +38 118,tested,10.61,8.439125,True,yes,yes,0.9986,yes
+HIP 50747,tested,8.39,8.189493,True,yes,no,,
+Cl* NGC 2437 MMU 29,tested,9.17,10.462839,True,yes,no,,
+HIP 80751,tested,14.38,9.579839,True,yes,no,,
+BD +55 570,tested,12.51,8.027337,True,yes,no,,
+BD +02 263,tested,18.02,10.469326,True,yes,yes,0.9934,yes
+Cl* NGC 2099 MMU 1505,tested,6.58,9.914359,True,yes,yes,0.9946,yes
+BD -07 642,tested,15.66,8.828567,True,yes,yes,1.0,yes
+CD -58 3764,tested,6.14,7.5533347,True,yes,no,,
+HIP 19341,tested,6.09,6.6924043,True,yes,no,,
+HIP 55560,only 2 neighbours,45.1,,,no,no,,
+HIP 20298,tested,10.68,9.755131,True,yes,no,,
+Cl* NGC 2477 HART 1044,tested,8.51,11.401268,True,yes,no,,
+HIP 88848,tested,5.73,7.33291,True,yes,no,,
+HIP 91820,tested,7.95,5.8578944,True,yes,no,,
+HIP 96458,tested,6.87,6.700444,True,yes,no,,
+HIP 103256,tested,5.95,8.44404,True,yes,no,,
+Cl* NGC 2539 MMU 209,tested,31.91,10.2591,False,no,no,0.1668,no
+BD +17 2603,tested,25.4,9.65358,True,yes,no,,
+Cl* NGC 188 PKM 1888,tested,6.13,14.766526,True,yes,no,,
+HIP 36165,tested,6.3,6.9217825,True,yes,no,,
+HIP 112821,tested,11.27,7.312635,True,yes,no,,
+Cl* NGC 2632 KW 539,tested,15.2,11.136124,True,yes,yes,1.0,yes
+HIP 30586,tested,6.14,6.640966,True,yes,no,,
+HIP 71631,tested,12.53,7.5240374,True,yes,no,,
+HIP 60129,only 0 neighbours,13.12,,,no,no,,
+HIP 11923,tested,6.38,7.614327,True,yes,no,,
+HIP 14313,tested,18.2,14.894364,False,no,no,,
+HIP 34101,tested,10.32,6.705945,True,yes,no,,
+HIP 105879,tested,8.04,7.091873,True,yes,no,,
+HIP 11784,only 2 neighbours,17.13,,,no,no,,
+Cl* NGC 2099 BRON 421,tested,8.43,11.329057,True,yes,no,,
+HIP 56429,tested,10.97,6.624008,True,yes,no,,
+HIP 84148,DR3 parallax/error 0.0 < 8,,,,no,no,,
+BD +26 2299,tested,6.73,9.403355,True,yes,no,,
+HIP 101887,tested,8.82,8.69119,True,yes,no,,
+HIP 101788,tested,17.8,6.993307,True,yes,no,,
+HIP 26363,tested,21.44,5.795647,True,yes,no,,
+HIP 76425,only 2 neighbours,14.58,,,no,no,,
+GAIADR2 402687067000812928,tested,6.99,10.868554,True,yes,no,,
+HIP 23016,tested,9.98,9.280347,True,yes,no,,
+HIP 71729,tested,9.27,6.038795,True,yes,no,,
+BD +16 2510,tested,6.08,8.813322,True,yes,yes,0.9624,no
+HIP 73449,tested,6.92,7.0855875,True,yes,no,,
+HIP 9631,only 3 neighbours,5.66,,,no,no,,
+HIP 111685,tested,16.91,8.840223,True,yes,no,,
+HIP 9238,tested,12.49,9.123983,True,yes,no,,
+HIP 61597,tested,11.27,6.855833,True,yes,no,,
+HIP 117054,DR3 parallax/error 7.8 < 8,,,,no,no,,
+HIP 17206,tested,13.53,8.137286,True,yes,no,,
+HIP 31704,tested,5.75,7.8849797,True,yes,no,,
+HIP 35706,tested,12.98,9.679021,True,yes,no,,
+HIP 44032,tested,37.26,8.578617,True,yes,yes,0.9696,no
+Cl* NGC 188 PKM 5700,tested,7.67,14.20974,True,yes,no,,
+HIP 51233,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 3850,tested,31.74,6.9578214,True,yes,no,,
+HIP 69290,tested,23.33,8.340143,True,yes,yes,0.871,no
+CD -49 11421,tested,7.57,10.350831,True,yes,yes,0.809,no
+HIP 9500,tested,12.9,7.9522824,True,yes,no,,
+HIP 114071,no DR4 per-CCD positions,12.36,,,no,no,,
+BD +25 4058,tested,16.57,7.0094585,True,yes,no,,
+HIP 101953,tested,7.69,7.0138593,True,yes,no,,
+Cl* NGC 5822 MMU 4,tested,12.24,9.723714,True,yes,yes,0.9798,no
+HIP 7989,tested,9.82,6.561955,True,yes,no,,
+HIP 18608,tested,11.57,9.345462,True,yes,no,,
+HIP 11352,tested,6.93,7.823375,True,yes,no,,
+HIP 86722,tested,7.0,7.2970448,True,yes,no,,
+HIP 95038,only 0 neighbours,10.56,,,no,no,,
+BD -02 6090,tested,14.45,8.789412,True,no,no,1.0,yes
+HIP 31089,DR3 parallax/error 0.0 < 8,,,,no,no,,
+BD +13 2572,tested,22.34,9.1297455,True,no,no,0.984,no
+HIP 103356,tested,7.86,6.7282767,True,yes,no,,
+CD -27 15871,tested,29.81,9.900681,True,yes,yes,0.7854,no
+HIP 8876,tested,11.33,8.015768,True,yes,no,,
+HIP 12780,tested,6.69,6.824281,True,yes,no,,
+HIP 104732,only 0 neighbours,17.77,,,no,no,,
+BD +79 156,tested,29.93,8.479082,True,yes,no,,
+HIP 70772,tested,7.7,6.4455376,True,yes,no,,
+HIP 104684,tested,7.77,8.695427,True,yes,yes,0.8972,no
+HIP 29099,tested,8.81,8.313821,True,yes,no,,
+Cl* NGC 1817 BJG 379,tested,6.96,10.968396,True,yes,no,,
+HIP 95001,tested,13.89,7.9063935,True,yes,no,,
+HIP 111300,tested,7.99,9.108858,True,yes,no,,
+[HGM2009b] WOCS 011006,tested,21.38,14.286271,True,no,no,,
+Cl* NGC 2682 MMU 170,tested,12.07,9.234212,True,yes,yes,0.959,no
+HIP 92872,only 3 neighbours,8.2,,,no,no,,
+HIP 64508,tested,12.52,7.6307387,True,yes,no,,
+HIP 108496,tested,7.29,10.057819,True,yes,no,,
+[HGM2009b] WOCS 006002,tested,9.2,12.6463585,True,yes,no,,
+HIP 74003,tested,14.16,9.5196,False,no,no,,
+Cl* NGC 2682 MMU 224,tested,17.65,10.464759,True,yes,yes,0.9806,no
+Cl* NGC 188 PKM 4392,tested,12.7,15.048803,True,no,no,,
+BD +36 3762,tested,6.3,10.140322,True,yes,yes,0.9876,no
+HIP 17491,tested,14.02,7.480358,True,yes,no,,
+HIP 23824,no DR4 per-CCD positions,26.99,,,no,no,,
+HIP 447,tested,53.75,7.977885,True,no,no,,
+HIP 5336,tested,21.43,15.084611,False,no,no,,
+HIP 5697,tested,39.75,8.776263,True,yes,no,,
+HIP 103263,tested,12.61,6.76553,True,yes,no,,
+Cl* NGC 188 PKM 5438,tested,11.83,13.343314,False,no,no,,
+HIP 22275,tested,39.96,7.085648,True,yes,no,,
+BD +05 3857,tested,15.85,9.161573,True,yes,yes,0.9956,yes
+HIP 12770,only 1 neighbours,7.45,,,no,no,,
+HIP 78163,tested,5.7,10.093026,True,yes,no,,
+BD +36 368,tested,14.44,8.660713,True,yes,yes,1.0,yes
+HIP 28691,tested,12.98,5.0840883,True,yes,no,,
+GAIADR2 3451169882070548352,tested,6.64,9.914359,True,no,no,,
+BD +22 2212,tested,6.31,9.007143,True,yes,yes,1.0,yes
+HIP 32960,tested,7.93,7.1992197,True,yes,no,,
+HIP 59094,tested,6.51,8.072952,True,yes,no,,
+HIP 60061,tested,6.14,8.781927,True,yes,no,,
+HIP 36497,tested,7.41,7.810895,True,yes,no,,
+HIP 103360,tested,17.33,5.6359653,True,yes,no,,
+BD -01 3022,tested,8.9,8.970326,True,yes,yes,0.9752,no
+HIP 79986,tested,6.2,8.778469,True,yes,yes,0.9858,no
+BD +23 3992,tested,8.48,8.401244,True,yes,no,,
+HIP 77122,tested,11.75,8.770987,True,yes,no,,
+HIP 171,no DR4 per-CCD positions,26.31,,,no,no,,
+HIP 24286,tested,10.08,8.457989,True,yes,yes,0.9184,no
+HIP 23068,tested,8.98,5.4268966,True,yes,no,,
+HIP 13055,tested,5.52,5.485071,True,yes,no,,
+G 242-14,tested,6.13,11.7099285,True,yes,yes,0.993,yes
+HIP 10533,tested,14.32,9.351762,True,yes,no,,
+BD +08 4506,tested,5.73,9.035668,True,yes,no,,
+HIP 25452,tested,7.26,7.7251062,True,yes,no,,
+HIP 72519,tested,9.83,9.4187155,True,yes,yes,0.9948,yes
+HIP 27172,tested,6.3,7.2250395,True,yes,no,,
+HIP 84402,tested,6.43,5.703131,True,yes,no,,
+HIP 8647,tested,11.33,8.390309,True,yes,yes,0.9948,yes
+HIP 46404,tested,34.47,5.1625314,True,yes,no,,
+HIP 114576,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 113884,tested,6.58,7.071385,True,yes,no,,
+HIP 44727,tested,15.37,8.315451,True,yes,no,,
+BD +18 2441,tested,7.66,10.815102,True,yes,yes,0.9976,yes
+GAIADR2 3313241714640886400,tested,22.11,9.699967,True,yes,no,,
+HIP 88563,tested,7.5,6.0317297,True,yes,no,,
+HIP 106306,tested,7.81,6.1791406,True,yes,no,,
+HIP 103655,tested,29.51,9.396831,True,yes,no,,
+HIP 62886,only 0 neighbours,7.96,,,no,no,,
+Cl* NGC 7082 MMU 174,tested,5.68,10.376091,True,yes,no,,
+HIP 91921,tested,8.48,7.299411,True,yes,no,,
+BD +31 4391,tested,18.48,8.744216,False,no,no,0.0456,no
+HIP 57001,tested,17.87,6.285429,True,yes,no,,
+GAIADR2 2976698453967787776,tested,7.46,10.705297,True,yes,no,,
+HIP 11452,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 81693,DR3 parallax/error 0.0 < 8,,,,no,no,,
+CD -53 6286,tested,7.26,8.926484,True,yes,no,,
+HIP 116728,tested,8.11,5.752431,True,yes,no,,
+HIP 111528,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 39424,only 1 neighbours,6.67,,,no,no,,
+HIP 47205,only 1 neighbours,7.76,,,no,no,,
+HIP 109563,tested,10.46,8.296645,True,yes,no,,
+HIP 62755,tested,6.13,10.999,True,yes,yes,1.0,yes
+HIP 38382,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 97979,tested,22.61,6.2102613,True,yes,no,,
+BD -01 340,tested,22.95,8.8542385,True,yes,yes,0.9578,no
+HIP 111570,DR3 parallax/error 0.0 < 8,,,,no,no,,
+HIP 62456,tested,57.49,6.9499745,True,yes,no,,
+BD +27 825,tested,7.26,9.072687,True,yes,yes,0.9818,no
+HIP 108473,tested,7.18,6.812403,True,yes,no,,
