@@ -1,0 +1,2 @@
+source_id,ra,dec,ref_epoch,pmra,pmdec,parallax,parallax_error,phot_g_mean_mag,bp_rp,phot_variable_flag,phot_variable_best_class,ls_frequency,hybrid_frequency,model_frequency
+5967770887866744448,250.6306327916206,-42.797717667915954,2017.5,-7.636041531235396,-0.7648824370356047,1.3591836264474666,0.2118079,19.07738,1.20228,VARIABLE,,0.0904563,0.0905263,0.0904563
