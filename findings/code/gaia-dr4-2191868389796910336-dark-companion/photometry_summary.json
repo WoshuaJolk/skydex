@@ -1,0 +1,101 @@
+{
+  "gaia_epoch_photometry_status": "unavailable:HTTP Error 500: 500",
+  "sandf_2011_ebv": {
+    "mean": 0.6531,
+    "std": 0.0436,
+    "a_g_est": 1.7209
+  },
+  "ps1_mean": {
+    "g": 19.105,
+    "r": 17.9773,
+    "i": 17.3798,
+    "z": 17.0437,
+    "y": 16.7957
+  },
+  "ps1_epoch_photometry_steadiness": {
+    "1": {
+      "n": 7,
+      "med": 19.1055,
+      "mad_sig": 0.0318
+    },
+    "2": {
+      "n": 15,
+      "med": 17.9802,
+      "mad_sig": 0.0176
+    },
+    "3": {
+      "n": 15,
+      "med": 17.3809,
+      "mad_sig": 0.0164
+    },
+    "4": {
+      "n": 5,
+      "med": 17.044,
+      "mad_sig": 0.0106
+    },
+    "5": {
+      "n": 12,
+      "med": 16.7819,
+      "mad_sig": 0.0183
+    }
+  },
+  "twomass": {
+    "2MASS": "21205170+6003111",
+    "Jmag": "15.531",
+    "e_Jmag": "0.055",
+    "Hmag": "15.014",
+    "e_Hmag": "0.092",
+    "Kmag": "14.923",
+    "e_Kmag": "0.122",
+    "JD": "2451683.9234"
+  },
+  "catwise": {
+    "Name": "J212051.71+600311.2",
+    "W1mproPM": "14.661",
+    "e_W1mproPM": "0.012",
+    "W2mproPM": "14.848",
+    "e_W2mproPM": "0.018"
+  },
+  "gaia_catalog": {
+    "l_deg": 99.3558,
+    "b_deg": 7.2115,
+    "g_mag": 17.9082,
+    "bp_rp": 1.8345,
+    "ruwe": 1.2249,
+    "ipd_frac_multi_peak": 0,
+    "ipd_gof_harmonic_amplitude": 0.0361,
+    "astrometric_gof_al": 8.184,
+    "astrometric_excess_noise_mas": 0.6863,
+    "single_star_parallax_mas": 0.2198,
+    "single_star_parallax_err_mas": 0.072,
+    "tentative_parallax_bias_mas": -0.051817,
+    "pm_mas_yr": 10.1993,
+    "pmra_mas_yr": -9.0329,
+    "pmdec_mas_yr": -4.7362,
+    "dr3_pmra_mas_yr": -10.6584,
+    "dr3_pmdec_mas_yr": -3.718,
+    "dpm_dr3_dr4_sigma": 15.48,
+    "phot_g_n_obs": 828,
+    "phot_g_flux_scatter_mag": 0.0229,
+    "in_spurious_signal_table": true,
+    "spurious_signal_astro_n_obs": 77,
+    "spurious_signal_circ_freq_daym1": 0.000411,
+    "spurious_signal_log10_fap_post_scan": -1.842,
+    "spurious_signal_scanangle_red_chi2": 3.226,
+    "spurious_signal_scanangle_sig35": 8.003,
+    "nearest_gaia_neighbor_arcsec": 12.32,
+    "nearest_gaia_neighbor_gmag": 21.06,
+    "twomass_ctrl_rms_mas": 45.68,
+    "ps1_ctrl_rms_mas": 18.57,
+    "ztf_ctrl_rms_mas": 25.0,
+    "raw_transits_total": 106,
+    "excluded_transits": 25,
+    "excluded_transit_breakdown": {
+      "multipeak": 0,
+      "blended": 0,
+      "lt3_agis_or_flags": 25,
+      "lt3_after_sigma_clip": 0
+    },
+    "tap_source": "live"
+  }
+}
