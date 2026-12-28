@@ -1,0 +1,41 @@
+quantity,value,low95,high95,note
+sky in the wide catalogue (sq. deg.),2018.2,,,
+sky in the deep catalogue (sq. deg.),75,,,
+sky in both,37,,,"so 2,057 sq. deg. in all"
+usable part of the wide survey (sq. deg.),1849,,,
+"catalogue entries read, wide",888152165,,,
+"catalogue entries read, deep",51820952,,,
+"thin shapes that point at a galaxy and are not red, measured in the VIS pictures, wide",136230,,,
+"thin shapes that point at a galaxy and are not red, measured in the VIS pictures, deep",4853,,,
+"ranked, then viewed or tested, wide",2199,,,
+"ranked, then viewed or tested, deep",72,,,
+"still open, wide",7,,,
+"still open, deep",1,,,
+copies of RBH-1 planted at 0.20-0.30 of its light: share found by the catalogue search,0.19,0.086,0.341,42 copies
+copies of RBH-1 planted at 0.20-0.30 of its light: share also ranked,0.119,0.04,0.256,42 copies
+copies of RBH-1 planted at 0.30-0.45 of its light: share found by the catalogue search,0.338,0.234,0.454,77 copies
+copies of RBH-1 planted at 0.30-0.45 of its light: share also ranked,0.26,0.166,0.372,77 copies
+copies of RBH-1 planted at 0.45-0.70 of its light: share found by the catalogue search,0.674,0.567,0.77,89 copies
+copies of RBH-1 planted at 0.45-0.70 of its light: share also ranked,0.551,0.441,0.656,89 copies
+copies of RBH-1 planted at 0.70-1.10 of its light: share found by the catalogue search,0.778,0.664,0.867,72 copies
+copies of RBH-1 planted at 0.70-1.10 of its light: share also ranked,0.694,0.575,0.798,72 copies
+copies of RBH-1 planted at 1.10-1.60 of its light: share found by the catalogue search,0.821,0.696,0.911,56 copies
+copies of RBH-1 planted at 1.10-1.60 of its light: share also ranked,0.804,0.676,0.898,56 copies
+copies of RBH-1 planted at 1.60-4.00 of its light: share found by the catalogue search,0.891,0.764,0.964,46 copies
+copies of RBH-1 planted at 1.60-4.00 of its light: share also ranked,0.761,0.612,0.874,46 copies
+planted copies recognised by eye in two blind tests,0.886,,,93 of 105
+"lines beside real galaxies: Straight, thin, aimed at the galaxy",623,575,673.9,
+"expected by chance: Straight, thin, aimed at the galaxy",273,178.3,400,"the same search with lines paired to wrong galaxies, scaled by 10.5"
+"lines beside real galaxies: and blue outer part, no red middle",358,321.9,397.1,
+"expected by chance: and blue outer part, no red middle",147,80.4,246.6,"the same search with lines paired to wrong galaxies, scaled by 10.5"
+lines beside real galaxies: and brightest at the far end,67,51.9,85.1,
+expected by chance: and brightest at the far end,0,0,31.5,"the same search with lines paired to wrong galaxies, scaled by 10.5"
+lines beside real galaxies: Most like the known trail (keeps 90% of planted copies),48,35.4,63.6,
+expected by chance: Most like the known trail (keeps 90% of planted copies),0,0,31.5,"the same search with lines paired to wrong galaxies, scaled by 10.5"
+sky effectively searched for trails of 0.7 to 1.6 times the light of RBH-1 (sq. deg.),1205,,,usable area x 0.738 ranked x 0.883 recognised by eye
+sky effectively searched for trails of 0.3 to 0.7 times the light of RBH-1 (sq. deg.),683,,,usable area x 0.415 ranked x 0.889 recognised by eye
+"trails per 1,000 sq. deg. with 0.7 to 1.6 times the light of RBH-1, if none of the eight is real",0,0,2.49,95% upper limit (Poisson)
+"the same, if N1668 is real",0.83,0.02,4.62,central 95% range (Poisson)
+"trails per 1,000 sq. deg. with 0.3 to 0.7 times the light of RBH-1, if none of the eight is real",0,0,4.39,95% upper limit (Poisson)
+"the same, if all six wide-survey lines of that brightness are real",8.79,3.23,19.13,central 95% range (Poisson)
+"the same, from the one find in 27 sq. deg. of Hubble pictures",37.04,0.94,206.36,central 95% range (Poisson)
