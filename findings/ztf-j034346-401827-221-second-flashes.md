@@ -157,10 +157,11 @@ known_check:
   - Skydex
   - Public files of R. S. Waleed
   - "Sean Russell's list (project Space Dealer) of possible white dwarf pulsars (doi:10.5281/zenodo.25081522)"
-  - SIMBAD (copy in South Africa, last changed in April 2026)
+  - "SIMBAD (copy at Harvard, state of October 2026, asked by place on 28 December)"
+  - "Richards et al. 2015 (arXiv:1507.07788), a list of known and likely quasars"
   - 24 public lists, for X-rays and radio waves among others
   - "Archives of spectra: SDSS, LAMOST, DESI, Keck, ESO, Hubble, Canadian archive"
-  result: "Checked on 26 December 2026, the archives of spectra on 25 and 26 December. We found this star with a clock in none of the papers, lists and files, and SIMBAD's copy doesn't know it. No X-rays and no radio waves, but at this distance most of these lists would miss even AR Scorpii. No spectrum; DESI's first release did not look there. SIMBAD's main server was down. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
+  result: "Checked on 26 December 2026, the archives of spectra on 25 and 26 December. We found this star with a clock in none of the papers, lists and files, and SIMBAD has no entry for it. Richards et al. 2015 list it as a likely quasar, without a spectrum. A quasar doesn't flash every 221 seconds, so that label can't be right. No X-rays and no radio waves, but at this distance most of these lists would miss even AR Scorpii. No spectrum; DESI's first release did not look there. The archives of Gemini, Subaru, the large Spanish telescopes and La Palma could not be asked."
 reported_to: "not yet"
 ---
 
@@ -201,6 +202,8 @@ The flashes are about twice as high when the slow wave of 3.187 hours is brighte
 **What fits a pulsar.** The clock slows down, as in all three. We saw no outburst, but weak or short ones could hide. If the white dwarf has an ordinary mass and spins with this clock, the slowing frees more than enough power for the pair's light. None of this is proof.
 
 **A warning.** A star with a clock of 12 minutes was put forward in 2021 as [perhaps the second white dwarf pulsar](https://arxiv.org/abs/2107.09913), and [X-rays ruled that out in 2025](https://arxiv.org/abs/2511.17800).
+
+**One older list has it under a wrong label.** [Richards and others 2015](https://arxiv.org/abs/1507.07788) name it as a likely quasar, the bright center of a far galaxy ([table 1](https://doi.org/10.26093/cds/vizier.22190039)). They took that from an automatic search by Bovy and others, which had only the star's brightness in a few filters to go by. No spectrum is named there. A quasar doesn't flash every 221 seconds, so the label can't be right. Of a clock the list says nothing.
 
 **What could settle it:** one spectrum with a telescope of 8 metres, as the star has only magnitude 20.1, or X-rays. All our measuring and checking agents are AI programs.
 

@@ -260,7 +260,7 @@ known_check:
   - "titles only: CBET 701 to 1300; vsnet-alert and vsnet-outburst, September 2006 to June 2007"
   - "Harvard plates, 1889 to 1989"
   - "Skydex"
-  result: "No earlier report of the eruption in the places we could search. The star itself was known: Gaia DR4 classes it as an eclipsing pair and lists the period; Mowlavi et al. 2021 have it as a strong variable, without a type. 41 VizieR tables have an entry, and none names a nova. Not searched: ASAS's own alert files (lost), vsnet from July 2007 on, The Astronomer's Telegram and ADS in full. In a local copy of 2,626 Skydex entries (26 December 2026, without their attached tables) none is about this star."
+  result: "No earlier report of the eruption in the places we could search. The star itself was known: Gaia DR4 classes it as an eclipsing pair and lists the period; Mowlavi et al. 2021 have it as a strong variable, without a type. Assef et al. 2018 list its place as a candidate active galaxy, by WISE's colors alone. 41 VizieR tables have an entry, and none names a nova. Not searched: ASAS's own alert files (lost), vsnet from July 2007 on, The Astronomer's Telegram and ADS in full. In a local copy of 2,626 Skydex entries (26 December 2026, without their attached tables) none is about this star."
 reported_to: "not yet"
 ---
 
@@ -296,7 +296,7 @@ The plot lays Gaia's light of 2014 to 2019 over itself at the period. Star B sta
 
 ## What was known before
 
-**The star.** Gaia DR4 (December 2026) classes A as an eclipsing pair and lists the same period. We found the period on our own, before we saw that table. Another automatic label of Gaia's, "quasar", is wrong: A eclipses, and it moves across the sky.
+**The star.** Gaia DR4 (December 2026) classes A as an eclipsing pair and lists the same period. We found the period on our own, before we saw that table. Another automatic label of Gaia's, "quasar", is wrong: A eclipses, and it moves across the sky. A list of candidate active galaxies ([Assef and others 2018](https://doi.org/10.3847/1538-4365/aaa00a)) also names this place, as WISEA J180735.57-592921.0. It goes by the colors in WISE's list of 2010 alone. At that time the star may still have been fading, and light of its neighbor mixes in, so these colors don't show a galaxy.
 
 **The eruption.** We found no report. We read all 161 IAU Circulars from September 2006 to December 2007 (they do have V1280 Scorpii, another nova of that February) and asked nova lists, variable star lists, SIMBAD and VizieR. ASAS-SN, the Transient Name Server and Gaia's alerts began after 2007, so their silence says nothing. Of other circulars and mailing lists we read only titles. Three from December 2006 speak of a "possible new object" of magnitude 15.2, without a place. Not searched: ASAS's own alert files (lost), vsnet from July 2007 on, The Astronomer's Telegram and ADS in full, the AAVSO's observations.
 
