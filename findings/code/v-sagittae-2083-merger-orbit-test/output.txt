@@ -1,0 +1,22 @@
+ sector     E          bjd    err  orbits    tilt     low      high
+     14 40464 2458696.1842 0.0051      33 -0.0188 4784.28  8174.880
+     54 42579 2459783.6934 0.0082      42 -0.0171 4721.70  7752.370
+     55 42632 2459810.9441 0.0039      53 -0.0205 4146.90  6742.600
+     81 44014 2460521.5488 0.0023      47  0.0532 2445.83 15237.815
+     82 44062 2460546.2332 0.0038      51  0.0587 2429.13 11248.870
+main           points 28 | runaway date best 2044, 1 sigma 2035-2065, 2 sigma 2030-2153 | chi2 steady 21.4, 2083 16.0, best 14.2
+bigger errors  points 28 | runaway date best 2044, 1 sigma 2033-2077, 2 sigma 2028-2963 | chi2 steady 13.2, 2083 10.0, best 8.9
+smaller errors points 28 | runaway date best 2044, 1 sigma 2037-2063, 2 sigma 2032-2116 | chi2 steady 27.4, 2083 20.3, best 18.0
+no TESS        points 23 | runaway date best 2027, 1 sigma 2027-2040, 2 sigma 2027-2101 | chi2 steady 17.3, 2083 14.0, best 10.5
+add eye, photo points 45 | runaway date best 2096, 1 sigma 2063-2198, 2 sigma 2048-none | chi2 steady 54.1, 2083 49.4, best 49.3
+after 1970     points 25 | runaway date best 2050, 1 sigma 2035-2105, 2 sigma 2029-none | chi2 steady 17.0, 2083 14.6, best 14.0
+after 1985     points 24 | runaway date best none, 1 sigma 2071-none, 2 sigma 2033-none | chi2 steady 11.7, 2083 12.3, best 11.6
+before 2010    points 16 | runaway date best 2063, 1 sigma 2027-none, 2 sigma 2027-none | chi2 steady 4.3, 2083 4.3, best 4.3
+slow wobble 0 min: 2083 fits better by 5.4; a steady orbit does this 0.2% of the time, a 2083 orbit 6%
+slow wobble 4 min: 2083 fits better by 5.4; a steady orbit does this 3.2% of the time, a 2083 orbit 14%
+slow wobble 7 min: 2083 fits better by 5.4; a steady orbit does this 9.0% of the time, a 2083 orbit 22%
+shrinking, milliseconds a year: steady -16.6; 2083 model -11.9 in 1962, -24.4 in 2024
+2028 eclipses come 6.0 minutes earlier under 2083 than under a steady orbit
+2030 eclipses come 8.6 minutes earlier under 2083 than under a steady orbit
+2035 eclipses come 17.2 minutes earlier under 2083 than under a steady orbit
+2040 eclipses come 29.7 minutes earlier under 2083 than under a steady orbit
