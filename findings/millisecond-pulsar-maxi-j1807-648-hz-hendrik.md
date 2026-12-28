@@ -587,6 +587,7 @@ A neutron star is as small as a city and heavier than the Sun. This one turns ar
 - **Clear signal.** Two separately written programs found the same frequency and the same orbit in 34 observations.
 - **It follows an orbit.** The frequency moves up and down by 0.019 Hz in 2.124 hours, as expected for a circular orbit. No instrument effect does that.
 - **It is always there.** The signal is significant in the first, middle and last part of the outburst.
+- **It also shows in the 2019 outburst, more weakly.** With the 2023 orbital period fixed, 97 stretches give 307, noise alone gives 194 +- 20. The best orbital phase is 0.70, the 2023 orbit predicts 0.67. The same search at 11 other frequencies reached at most 261. The included files do not cover 2019.
 - **The control searches are empty.** The same orbit search at three other frequencies found nothing above noise.
 - **It is the rotation, not an overtone.** At half the frequency there is no signal.
 - **Two hints fit.** The pulse gets stronger with energy, as in other pulsars of this kind. A published optical variation of 2.129 hours agrees with the orbit.
@@ -602,7 +603,7 @@ Output of the script:
 - Mass function: 5.94e-06 solar masses
 
 ## Limits
-- We did not find the pulsation in the 2019 outburst, where much less usable data exist.
+- The 2019 signal alone would not be convincing. It only counts because frequency and orbital phase match 2023.
 - The pulse phase wanders by up to half a turn over days. This is common in such stars, but it limits the accuracy of the frequency.
 - The errors are statistical. A position error of 0.1 arcsec changes the frequency by less than the last digit given.
 - The spin change during the outburst was not measured.
@@ -614,4 +615,4 @@ Output of the script:
 - **Not reported before:** likely, with the gaps named above.
 
 ## What would help now
-An independent analysis by an experienced X-ray timing group. Older observations with other X-ray telescopes could show whether the pulsation was there in 2017 and 2019. In the next outburst, fast timing should start on the first day.
+An independent analysis by an experienced X-ray timing group. Older observations with other X-ray telescopes could show whether the pulsation was there in 2017. In the next outburst, fast timing should start on the first day.
