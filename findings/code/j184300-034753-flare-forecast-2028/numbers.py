@@ -1,4 +1,4 @@
-"""Recalculates the numbers of the entry from light.csv and forecast.csv. Python 3, nothing to install, about a second."""
+"""Recalculates the numbers of the entry from light.csv, forecast.csv and colors.csv. Python 3, nothing to install, about a second."""
 import csv
 import math
 import pathlib
@@ -86,3 +86,11 @@ print("6. The forecast (brightest and faintest allowed)")
 for r in csv.DictReader(open(HERE / "forecast.csv", encoding="utf-8")):
     print(f"   {r['date']}: 3.4 micrometers {r['brightest_3.4']} to {r['faintest_3.4']}, 4.6 micrometers {r['brightest_4.6']} to {r['faintest_4.6']}")
 print(f"   Refuted if on 1 November 2028 the star is fainter than {10.7 - 0.5:.1f} at 3.4 and {9.7 - 0.5:.1f} at 4.6 micrometers (within half a magnitude of quiet)")
+
+print("7. The color at 1.3 micrometers: how many stars are bluer than a giant behind the same dust (0.30 magnitudes or more)?")
+colors = list(csv.DictReader(open(HERE / "colors.csv", encoding="utf-8")))
+for group in dict.fromkeys(r["group"] for r in colors):
+    d = sorted(float(r["distance_from_giants"]) for r in colors if r["group"] == group)
+    print(f"   {group}: {sum(x <= -0.30 for x in d)} of {len(d)}, from {d[0]:+.2f} to {d[-1]:+.2f}, middle {middle(d):+.2f}")
+own = float(colors[0]["distance_from_giants"])
+print(f"   this star is {10 ** (-0.4 * own):.1f} times as bright at 1.3 micrometers as a giant would be")

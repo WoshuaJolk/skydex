@@ -1,4 +1,4 @@
-"""Recalculates the light-curve and distance numbers of the entry from light.csv. Python 3, nothing to install."""
+"""Recalculates the light-curve and distance numbers of the entry from light.csv, and one step to the pictures of 2024. Python 3, nothing to install."""
 import csv
 import math
 import pathlib
@@ -41,3 +41,5 @@ for mpc in (16, 24):
     print(f"   at {mpc} megaparsecs ({ly / 1e6:.0f} million light-years): {ly * math.radians(gap / 60):,.0f} light-years")
 for name, speed in (("Local Group", 1200), ("cosmic background radiation", 1690)):
     print(f"7. {speed} km/s against the {name}: {speed / 75:.1f} to {speed / 70:.1f} megaparsecs")
+print(f"8. The faint light of 2024 (magnitude 24.4) is {10 ** (0.4 * (24.4 - 21.9)):.0f} times fainter "
+      "than the faintest star the pictures of 2016 and 2017 could show (21.9); both magnitudes are from the entry")

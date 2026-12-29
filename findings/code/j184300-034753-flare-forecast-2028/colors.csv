@@ -1,0 +1,109 @@
+group,name,type,h_minus_k,k_mag,distance_from_giants,word
+this star,,,2.57,12.05,-0.88,bluer
+carbon Wolf-Rayet star,WR 100-6,WCd,2.59,9.04,-0.37,bluer
+carbon Wolf-Rayet star,WR 100-2,WC9?d,2.42,11.11,-0.89,bluer
+carbon Wolf-Rayet star,WR 101-7,WC9?d,1.88,11.14,-1.17,bluer
+carbon Wolf-Rayet star,WR 101-4,WC9d; WC9,2.90,10.4,-1.54,bluer
+carbon Wolf-Rayet star,WR 101-9,WC9,2.60,12.02,-0.82,bluer
+carbon Wolf-Rayet star,WR 101p,WC8-9; WC8,1.84,11.2,-0.66,bluer
+carbon Wolf-Rayet star,WR 102bd,WC8-9; WC9,1.98,11.49,-1.16,bluer
+carbon Wolf-Rayet star,WR 102e,WC8; WC8-9,2.79,10.41,-1.06,bluer
+carbon Wolf-Rayet star,WR 102-7,WC9d,2.53,7.84,-0.84,bluer
+carbon Wolf-Rayet star,WR 102-1,WC?; WCLd; WCd+O,2.78,7.18,0.66,too red
+nitrogen Wolf-Rayet star,WR 100-3,WN8,1.35,10.17,-0.56,bluer
+nitrogen Wolf-Rayet star,WR 100-1,WN7; WN7b; WN6-7,1.53,11.08,-0.61,bluer
+nitrogen Wolf-Rayet star,WR 101-10,WN5,1.80,12.7,-0.12,like a giant
+nitrogen Wolf-Rayet star,WR 101-3,WN7-8h; WN8o,1.99,11.09,-0.40,bluer
+nitrogen Wolf-Rayet star,WR 101-5,WN5-6b; WN6b,2.99,12.22,-0.68,bluer
+nitrogen Wolf-Rayet star,WR 101-6,"WN8-9h, WN8-9ha + neb",1.74,9.72,-0.57,bluer
+nitrogen Wolf-Rayet star,WR 101-1,WN8-9h; WN9h,1.84,10.42,-0.54,bluer
+nitrogen Wolf-Rayet star,WR 102a,"WN8, WN7-8ha",2.24,11.02,-0.51,bluer
+nitrogen Wolf-Rayet star,WR 102-12,WN8-9h; WN9,2.48,11.136,-0.75,bluer
+nitrogen Wolf-Rayet star,WR 102ae,WN8-9h,1.77,10.62,-0.88,bluer
+nitrogen Wolf-Rayet star,WR 102b,WN7; WN7b; WN6-7,1.63,10.85,-0.45,bluer
+nitrogen Wolf-Rayet star,WR 102bb,WN8-9h,1.99,10.36,-1.03,bluer
+nitrogen Wolf-Rayet star,WR 102-6,WN5-6b,1.56,10.84,-0.06,like a giant
+nitrogen Wolf-Rayet star,WR 102i,WN9; WN8-9ha,1.45,10.221,-0.28,between
+nitrogen Wolf-Rayet star,WR 102-28,"WN8-9ha/O6-7 Ia+, O6 If+",1.64,10.13,-0.03,like a giant
+nitrogen Wolf-Rayet star,WR 102j,WN9; WN8-9ha,1.36,10.41,0.93,too red
+nitrogen Wolf-Rayet star,WR 102ka,WN10,1.43,8.84,-0.44,bluer
+nitrogen Wolf-Rayet star,WR 102-29,WN8-9ha,1.60,12.5,-0.42,bluer
+nitrogen Wolf-Rayet star,WR 102-17,WN5b; WN6b; WN5-6b,1.83,11.434,-0.71,bluer
+nitrogen Wolf-Rayet star,WR 102-30,WN11h,1.74,9.55,-0.61,bluer
+nitrogen Wolf-Rayet star,WR 102-9,WN8-9h; WN9h,2.11,10.467,-0.19,between
+nitrogen Wolf-Rayet star,WR 102-10,WN7-8h; WN8o,2.29,10.78,-0.61,bluer
+ordinary star,,,2.367,8.615,-1.44,bluer
+ordinary star,,,2.427,9.885,-0.67,bluer
+ordinary star,,,2.194,11.857,-0.50,bluer
+ordinary star,,,2.456,10.819,-0.48,bluer
+ordinary star,,,2.698,11.750,-0.47,bluer
+ordinary star,,,2.468,10.779,-0.36,bluer
+ordinary star,,,2.497,11.194,-0.26,between
+ordinary star,,,2.173,11.805,-0.26,between
+ordinary star,,,2.312,10.844,-0.25,between
+ordinary star,,,2.502,11.586,-0.24,between
+ordinary star,,,2.273,11.947,-0.23,between
+ordinary star,,,2.814,11.387,-0.23,between
+ordinary star,,,2.437,9.016,-0.22,between
+ordinary star,,,2.228,10.565,-0.21,between
+ordinary star,,,2.793,11.376,-0.20,between
+ordinary star,,,2.361,9.067,-0.20,between
+ordinary star,,,2.359,11.776,-0.16,between
+ordinary star,,,2.500,12.106,-0.15,between
+ordinary star,,,2.644,9.474,-0.15,like a giant
+ordinary star,,,2.386,11.808,-0.13,like a giant
+ordinary star,,,2.552,11.561,-0.12,like a giant
+ordinary star,,,2.207,11.349,-0.12,like a giant
+ordinary star,,,2.594,11.050,-0.12,like a giant
+ordinary star,,,2.248,10.906,-0.10,like a giant
+ordinary star,,,2.494,10.311,-0.08,like a giant
+ordinary star,,,2.306,10.694,-0.08,like a giant
+ordinary star,,,2.191,10.366,-0.06,like a giant
+ordinary star,,,2.312,12.034,-0.06,like a giant
+ordinary star,,,2.255,11.902,-0.04,like a giant
+ordinary star,,,2.329,11.516,-0.02,like a giant
+ordinary star,,,2.924,11.441,-0.02,like a giant
+ordinary star,,,2.423,11.881,-0.01,like a giant
+ordinary star,,,2.210,12.114,-0.01,like a giant
+ordinary star,,,2.462,11.537,-0.01,like a giant
+ordinary star,,,2.890,8.677,0.00,like a giant
+ordinary star,,,2.588,10.657,0.01,like a giant
+ordinary star,,,2.741,11.821,0.03,like a giant
+ordinary star,,,2.301,10.543,0.03,like a giant
+ordinary star,,,2.371,9.526,0.04,like a giant
+ordinary star,,,2.391,12.483,0.04,like a giant
+ordinary star,,,2.456,11.051,0.04,like a giant
+ordinary star,,,2.191,11.347,0.05,like a giant
+ordinary star,,,2.586,10.917,0.07,like a giant
+ordinary star,,,2.305,11.211,0.07,like a giant
+ordinary star,,,2.347,10.995,0.07,like a giant
+ordinary star,,,2.735,11.830,0.10,like a giant
+ordinary star,,,2.271,12.189,0.10,like a giant
+ordinary star,,,2.253,11.826,0.10,like a giant
+ordinary star,,,2.243,10.309,0.11,like a giant
+ordinary star,,,2.269,11.550,0.11,like a giant
+ordinary star,,,2.508,9.313,0.15,like a giant
+ordinary star,,,2.504,11.489,0.15,like a giant
+ordinary star,,,2.462,12.079,0.16,like a giant
+ordinary star,,,2.299,11.329,0.17,like a giant
+ordinary star,,,2.634,9.086,0.17,like a giant
+ordinary star,,,2.473,10.028,0.19,like a giant
+ordinary star,,,2.207,11.344,0.24,like a giant
+ordinary star,,,2.948,10.971,0.25,like a giant
+ordinary star,,,2.398,11.691,0.26,like a giant
+ordinary star,,,2.387,11.520,0.28,like a giant
+ordinary star,,,2.196,11.330,0.28,like a giant
+ordinary star,,,2.505,10.280,0.29,like a giant
+ordinary star,,,2.540,11.677,0.31,like a giant
+ordinary star,,,2.393,11.186,0.37,like a giant
+ordinary star,,,2.868,11.708,0.43,like a giant
+ordinary star,,,2.194,11.565,0.43,like a giant
+ordinary star,,,2.783,10.699,0.48,too red
+ordinary star,,,2.684,10.371,0.50,too red
+ordinary star,,,2.626,11.409,0.56,too red
+ordinary star,,,2.781,10.031,0.67,too red
+ordinary star,,,2.666,9.623,0.68,too red
+ordinary star,,,2.336,10.664,0.80,too red
+ordinary star,,,2.938,10.106,0.82,too red
+ordinary star,,,2.623,9.670,1.36,too red
+ordinary star,,,2.327,11.477,4.86,too red
