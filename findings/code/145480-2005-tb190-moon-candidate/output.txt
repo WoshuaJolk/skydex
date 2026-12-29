@@ -1,0 +1,78 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Printed by measure_moon.py on 29 December 2026.
+measure_moon.py: the faint point beside (145480) 2005 TB190 in public Webb and Hubble pictures
+
+======================================================================================================================
+
+Webb, NIRSpec IFU, prism, program 2418, 28 November 2022. Other worlds: 12; controls: 12 of them.
+Strongest point left over between 0.15 and 0.40 arcsec from our world:
+  picture                      UTC       arcsec east, north      arcsec  angle  % of light     mag fainter     signal/noise
+  jw02418025001_02101_00001    17:54:51  -0.168 +0.205 +-0.010   0.265  321   1.56 +-0.26   4.51 +-0.18     9.0
+  jw02418025001_02101_00002    18:03:51  -0.159 +0.186 +-0.010   0.245  319   1.73 +-0.26   4.41 +-0.17     8.6
+  jw02418025001_02101_00003    18:13:06  -0.143 +0.219 +-0.010   0.262  327   1.96 +-0.26   4.27 +-0.15    10.9
+  jw02418025001_02101_00004    18:22:05  -0.089 +0.208 +-0.010   0.227  337   2.18 +-0.26   4.15 +-0.13     9.8
+  all together                 18:08:28  -0.152 +0.211 +-0.005   0.260  324   1.76 +-0.13   4.39 +-0.08    18.4
+  In each color, all pictures together (a moon keeps its place; an effect of the optics moves outward with the wavelength):
+    0.95-1.15 um   -0.158 +0.197   distance 0.253 arcsec, 1.84 % of the light, 4.34 magnitudes fainter
+    1.15-1.35 um   -0.155 +0.212   distance 0.263 arcsec, 1.92 % of the light, 4.29 magnitudes fainter
+    1.35-1.55 um   -0.152 +0.221   distance 0.268 arcsec, 1.78 % of the light, 4.37 magnitudes fainter
+    1.55-1.85 um   -0.146 +0.210   distance 0.256 arcsec, 1.89 % of the light, 4.31 magnitudes fainter
+    1.85-2.15 um   -0.149 +0.212   distance 0.260 arcsec, 1.72 % of the light, 4.41 magnitudes fainter
+    2.15-2.65 um   -0.150 +0.218   distance 0.265 arcsec, 1.35 % of the light, 4.67 magnitudes fainter
+  From picture to picture the place changes by 0.027 arcsec (scatter per axis). A star would have slid by 0.35 arcsec from the first to the last picture.
+  Errors come from 62 artificial points at about the same distance, one picture each: 0 lost, the others found with 106 % of their light (this loss is corrected above).
+Controls, treated in the same way:
+  Same offset in the camera: the other worlds show +0.10 % of their light on average, scatter 0.17 %, highest 0.46 % (2004UX10); ours, measured the same way, 1.92 %.
+  Strongest false point anywhere in the ring: signal/noise 5.4 in the middle world, highest 10.7 (2003UY413), 8.6 (2008NW4), 7.9 (2004UX10), 7.2 (2004TY364); ours 18.2.
+  Other worlds with a false point as strong as ours: 0 of 12. (All strengths are divided by 1.00, the usual scatter in the rings of the other worlds.)
+
+======================================================================================================================
+
+Hubble, WFPC2/PC1, program 11113, 05 May 2008. Other worlds: 49; controls: 21 of them.
+Strongest point left over between 0.09 and 0.32 arcsec from our world:
+  picture                      UTC       arcsec east, north      arcsec  angle  % of light     mag fainter     signal/noise
+  u9yz3001m                    23:27:27  +0.103 -0.154 +-0.016   0.185  146   2.07 +-0.61   4.21 +-0.32     4.5
+  u9yz3002m                    23:36:27  +0.126 -0.141 +-0.016   0.189  138   2.40 +-0.61   4.05 +-0.27     4.8
+  u9yz3003m                    23:45:27  +0.110 -0.146 +-0.016   0.182  143   1.59 +-0.61   4.50 +-0.41     2.6
+  u9yz3004m                    23:54:27  +0.114 -0.171 +-0.016   0.205  146   2.50 +-0.61   4.00 +-0.26     4.7
+  all together                 23:40:57  +0.111 -0.158 +-0.007   0.193  145   2.07 +-0.23   4.21 +-0.12     6.5
+  In each color, all pictures together:
+    F606W          +0.111 -0.158   distance 0.193 arcsec, 2.07 % of the light, 4.21 magnitudes fainter
+  From picture to picture the place changes by 0.012 arcsec (scatter per axis). Against the stars the world moved by 0.90 arcsec from the first to the last picture, as seen from the center of the Earth (Hubble's own orbit changes this by some tenths).
+  Errors come from 64 artificial points at about the same distance, one picture each: 0 lost, the others found with 134 % of their light (this loss is corrected above).
+Controls, treated in the same way:
+  Same offset in the camera: the other worlds show +1.00 % of their light on average, scatter 3.72 %, highest 17.57 % (40314); ours, measured the same way, 2.80 %.
+  Strongest false point anywhere in the ring: signal/noise 2.6 in the middle world, highest 7.2 (05CA79), 5.0 (07UM126), 4.8 (145451), 4.4 (32532); ours 6.5.
+  Other worlds with a false point as strong as ours: 1 of 21. (All strengths are divided by 1.48, the usual scatter in the rings of the other worlds.)
+
+======================================================================================================================
+
+Hubble, WFC3/UVIS, program 11644, 04 August 2010. Other worlds: 60; controls: 24 of them.
+Strongest point left over between 0.09 and 0.32 arcsec from our world (not counted: this close to the world it cannot be told from leftovers of the image):
+  picture                      UTC       arcsec east, north      arcsec  angle  % of light     mag fainter     signal/noise
+  ib2k23qtq                    23:49:39  +0.115 +0.035 +-0.019   0.120   73   1.71 +-0.81   4.42 +-0.52     4.8
+  ib2k23quq                    23:53:05  +0.091 +0.083 +-0.019   0.123   48   3.01 +-0.81   3.80 +-0.29     6.4
+  ib2k23qvq                    23:57:08  +0.108 +0.031 +-0.019   0.112   74   2.00 +-0.81   4.25 +-0.44     5.2
+  ib2k23qwq                    00:00:34  +0.120 +0.046 +-0.019   0.128   69   2.36 +-0.81   4.07 +-0.37     5.1
+  all together                 23:55:07  +0.116 +0.040 +-0.011   0.123   71   1.95 +-0.71   4.27 +-0.39     8.9
+  In each color, all pictures together:
+    F606W          +0.112 +0.033   distance 0.117 arcsec, 1.84 % of the light, 4.34 magnitudes fainter
+    F814W          +0.119 +0.052   distance 0.130 arcsec, 2.41 % of the light, 4.05 magnitudes fainter
+  From picture to picture the place changes by 0.019 arcsec (scatter per axis). Against the stars the world moved by 0.40 arcsec from the first to the last picture, as seen from the center of the Earth (Hubble's own orbit changes this by some tenths).
+  Errors come from 64 artificial points at about the same distance, one picture each: 0 lost, the others found with 119 % of their light (this loss is corrected above).
+Controls, treated in the same way:
+  Same offset in the camera: the other worlds show -4.30 % of their light on average, scatter 11.69 %, highest 5.27 % (2005RO43); ours, measured the same way, 2.30 %.
+  Strongest false point anywhere in the ring: signal/noise 2.7 in the middle world, highest 14.0 (2007RH283), 12.5 (2004XR190), 8.5 (2002GO9), 6.2 (2003UZ117); ours 8.7.
+  Other worlds with a false point as strong as ours: 2 of 24. (All strengths are divided by 1.23, the usual scatter in the rings of the other worlds.)
+What these pictures would show: 8 artificial points with 2 % of the light at each distance. Seen = signal/noise of 5 or more within 0.03 arcsec of the place.
+  0.10 arcsec: 5 of 8 seen, signal/noise  7.8 (2.4 to 10.9). Strongest light that our pictures really show at this distance: 7.9
+  0.13 arcsec: 6 of 8 seen, signal/noise  8.2 (2.5 to 12.3). Strongest light that our pictures really show at this distance: 8.5
+  0.16 arcsec: 6 of 8 seen, signal/noise 10.8 (4.8 to 11.8). Strongest light that our pictures really show at this distance: 6.2
+  0.20 arcsec: 8 of 8 seen, signal/noise 11.0 (8.2 to 12.4). Strongest light that our pictures really show at this distance: 3.6
+  0.25 arcsec: 8 of 8 seen, signal/noise 11.3 (9.2 to 13.5). Strongest light that our pictures really show at this distance: 2.4
+  0.30 arcsec: 8 of 8 seen, signal/noise 11.8 (8.0 to 12.5). Strongest light that our pictures really show at this distance: 1.8
+
+======================================================================================================================
+
+Round orbits of any tilt through the places of 28 November 2022 and 05 May 2008, the moon anywhere on its circle at each date. Many orbits fit, and none of this is a measured orbit.
+    distance from the world 9300 km; two thirds of these orbits: 8600 to 11400 km; nine tenths: 8300 to 14600 km
+    chance that such a moon stood within 0.16 arcsec of the world on 04 August 2010: 29 %; within 0.20 arcsec: 41 %
