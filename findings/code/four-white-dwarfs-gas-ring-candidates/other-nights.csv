@@ -1,0 +1,27 @@
+star,date,spectrum,in_errors,weakest_line_in_errors,ca8500_angstrom,ca8544_angstrom,ca8664_angstrom,expected_errors_if_unchanged,shown,passes_the_whole_rule
+WD J195913.04+220852.31,2024-08-10,"Sloan release 20, field 102402, MJD 60532",14.5,6.8,4.1,6.0,6.2,17.4,yes,yes
+WD J230752.92-000207.45,2000-09-24,"SDSS, release 17, plate 381, MJD 51811, fiber 425",2.1,0.3,1.5,11.2,10.3,,no,no
+WD J230752.92-000207.45,2010-10-09,"BOSS, release 17, plate 4209, MJD 55478, fiber 518",7.8,4.0,7.2,9.2,14.2,,yes,yes
+WD J230752.92-000207.45,2021-09-24,"DESI release 1, TARGETID 39627790546378313",10.4,5.7,8.6,12.9,9.5,,yes,yes
+WD J000545.13+580538.24,2020-12-21,"Sloan release 20, field 15078, MJD 59204",10.5,5.6,0.9,1.1,1.0,10.6,yes,yes
+WD J000545.13+580538.24,2020-12-24,"Sloan release 20, field 15076, MJD 59207",4.6,2.6,1.3,1.1,1.2,4.2,yes,no
+WD J000545.13+580538.24,2023-10-05,"Sloan release 20, field 100582, MJD 60222",3.4,1.5,1.0,1.3,1.5,2.7,yes,no
+WD J000545.13+580538.24,2023-11-03,"Sloan release 20, field 100582, MJD 60251",0.9,-0.3,0.1,0.6,-0.1,5.1,no,no
+WD J062500.08+413410.73,2021-01-31,"Sloan release 20, field 15197, MJD 59245",4.3,1.8,2.2,0.9,1.4,3.4,yes,no
+WD J062500.08+413410.73,2021-03-21,"Sloan release 20, field 15288, MJD 59294",3.1,1.5,1.8,1.0,1.0,2.9,yes,no
+WD J064438.09-004550.51,2021-02-28,"Sloan release 20, field 15281, MJD 59273",2.2,0.7,0.5,1.1,0.4,7.8,no,no
+WD J084539.18+225728.25,2023-02-28,"Sloan release 20, field 101969, MJD 60003",3.5,1.6,4.3,4.9,3.0,1.7,yes,no
+WD J085921.91+043812.35,2003-01-31,"SDSS, release 17, plate 1190, MJD 52670, fiber 632",1.4,0.3,1.5,1.6,8.4,,no,no
+WD J085921.91+043812.35,2010-12-05,"BOSS, release 17, plate 3814, MJD 55535, fiber 950",0.7,-1.5,0.2,-1.2,2.3,,no,no
+WD J085921.91+043812.35,2021-03-19,"Sloan release 20, field 15259, MJD 59292",5.5,3.0,5.7,4.8,7.1,5.1,yes,yes
+WD J085921.91+043812.35,2021-04-02,"Sloan release 20, field 15261, MJD 59306",8.4,3.4,2.7,4.5,4.8,7.7,yes,yes
+WD J085921.91+043812.35,2022-03-07,"DESI release 1, TARGETID 39627901678653625",7.8,4.2,3.4,4.3,4.7,,yes,yes
+WD J085921.91+043812.35,2022-11-21,"Sloan release 20, field 104406, MJD 59904",4.8,2.6,4.2,5.0,5.8,3.9,yes,yes
+WD J085921.91+043812.35,2023-11-22,"Sloan release 20, field 104406, MJD 60270",6.5,3.5,3.8,4.5,4.8,6.0,yes,yes
+WD J150933.34-094504.56,2024-07-02,"Sloan release 20, field 104942, MJD 60493",1.4,0.7,0.6,0.7,0.6,6.8,no,no
+WD J152045.95-035452.03,2023-05-14,"Sloan release 20, field 25317, MJD 60078",0.7,0.1,0.0,0.5,0.1,5.3,no,no
+WD J213352.72+242747.79,2024-10-08,"Sloan release 20, field 102476, MJD 60591",1.3,-1.1,-0.3,0.4,0.5,7.4,no,no
+WD J220823.66-011534.09,2000-09-01,"SDSS, release 17, plate 373, MJD 51788, fiber 86",0.7,-0.2,-0.3,1.9,0.8,,no,no
+WD J220823.66-011534.09,2021-09-27,"DESI release 1, TARGETID 39627760099920559",5.5,1.9,0.6,1.6,1.3,,yes,yes
+WD J220823.66-011534.09,2021-11-06,"DESI release 1, TARGETID 39627760099920559",9.7,4.6,3.1,4.1,3.3,,yes,yes
+WD J224539.30+201633.35,2024-09-29,"Sloan release 20, field 103898, MJD 60582",14.8,7.6,2.5,3.3,2.6,14.9,yes,yes
