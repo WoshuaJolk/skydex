@@ -70,7 +70,7 @@ I searched each [Gaia G series](https://gea.esac.esa.int/archive/) and both time
 
 All 28 fits retained at least 80% of the weighted variance after trimming. Both halves recovered the cycle in 27 stars. For Gaia DR4 3968143443238498432 the first half favours 54.292 minutes over the full series value of 54.867 minutes.
 
-Eleven TESS fields and one ZTF source agree with the Gaia search. Nine of those twelve also agree in both halves of at least one external series. For the star shown, Gaia DR4 6323754746771561344, the catalog LS feature corresponds to 123.48 minutes. Gaia and ZTF g, r and i separately favour 50.892 minutes. Only g and r pass both ZTF half tests. The chart shows individual Gaia visits with brighter points higher.
+Eleven TESS fields and one ZTF source agree with the Gaia search. Nine of those twelve also agree in both halves of at least one external series. For the star shown, Gaia DR4 6323754746771561344, the catalog LS feature corresponds to 123.48 minutes. Gaia and ZTF g, r and i separately favour 50.892 minutes. Only g and r pass both ZTF half tests. Gaia reports multiple peaks in 1% of successful image windows for this source (ipd_frac_multi_peak = 1). A brighter neighbour lies 18.77 arcsec away. The frequency agreement alone cannot locate the variable component. The chart shows individual Gaia visits with brighter points higher.
 
 ## Discussion
 
@@ -79,3 +79,5 @@ TESS pixels span about 21 arcseconds. A brighter neighbour 14.6 arcseconds from 
 ## Prior work
 
 I checked Gaia DR4 classifier frequencies and the eclipsing-binary and short-timescale tables, VSX and selected survey catalogs via VizieR, the Skydex public index and cached Flanagan tables. The chart source has a nearby ZTF alert, ZTF19aalbodw. I do not claim these stars were previously unknown. The period comparison is subject to incomplete prior coverage.
+
+Gaia DR4 2725562812700370304 is 0.17 arcsec from ZTFJ220015.33+092743.7 in the suspected-variable list of [Chen et al. (2020), Table 3](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/249/18/table3). The published periods are 72.1440 minutes in g and 72.1584 minutes in r. They bracket the 72.1522 minutes measured here. I count this as a recovery.

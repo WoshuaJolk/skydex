@@ -286,7 +286,7 @@ images:
   figure_caption: Three fields folded on P and twice P. Colours identify the four time blocks.
   fov_arcsec: 45
 reproduce:
-  command: python3 findings/code/gaia-four-block-periods/verify.py
+  command: python3 findings/code/gaia-four-block-periods/verify.py && python3 findings/code/gaia-four-block-periods/extension_check.py
   files:
   - path: findings/code/gaia-four-block-periods/gaia_checks.csv
     label: Gaia DR4 catalogue periods and scan-angle checks for each source
@@ -343,7 +343,7 @@ reproduce:
   - path: findings/code/gaia-four-block-periods/extension_g2.csv
     label: Gaia relative brightness, extension part 2
   - path: findings/code/gaia-four-block-periods/extension_external.csv
-    label: All 115 external comparisons, including disagreements
+    label: All 123 external comparisons (65 TESS and 58 ZTF), including disagreements
   - path: findings/code/gaia-four-block-periods/tess_6252972624882824704.csv
     label: Reduced TESS photometry for Gaia 6252972624882824704
   - path: findings/code/gaia-four-block-periods/tess_3304671811776083072.csv
@@ -366,7 +366,7 @@ known_check:
   - Selected Zenodo tables
   - Project literature and catalogue matches
   - Gaia DR4 variability tables, VizieR and selected literature tables
-  result: The original sample excludes three matching periods. The extension omits five more matches to Gaia classifier features. All 129 additions have a Gaia variability flag. SIMBAD did not return reliable results. Priority remains open.
+  result: The original sample excludes three matching periods. The extension omits five more matches to Gaia classifier features. All 129 additions have a Gaia variability flag. Chen et al. (2020) Table 3 lists a close g-band period for Gaia DR4 4556724906784312448. SIMBAD did not return reliable results. Priority remains open.
 reported_to: not yet
 ---
 ## Plain-language summary
@@ -378,9 +378,11 @@ In the original sample, two stars in different parts of the sky brighten and fad
 
 ## 129 additional variables with 48 to 73 minute cycles
 
+The date on this page refers to the [original sample](https://github.com/macrogrants/skydex/pull/4269) of 126 retained periods on 27 December 2026. These 129 additional sources, including the four pairs below, entered the main branch on **29 December 2026** in [PR #5189](https://github.com/macrogrants/skydex/pull/5189).
+
 I measured periods for [129 more Gaia variables](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension.csv). Their cycles beat a constant brightness prediction in each of four time blocks, even though nine stars gave competing peaks when I searched the two halves separately. One of those nine, Gaia DR4 6324244342979598592, shows the same 52.5435-minute cycle in all three ZTF filters.
 
-I could compare 68 fields with other telescopes. The strongest peak agreed in 30 fields with TESS and 18 with ZTF, including three with both. The [comparison table](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension_external.csv) retains the failures. The remaining 61 fields have only Gaia evidence here.
+I could compare 68 fields with other telescopes. The strongest peak agreed in 30 fields with TESS and 18 with ZTF, including three with both. The [comparison table](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension_external.csv) retains the failures. Our comparison did not cover the remaining 61 fields. One has an earlier measurement. Gaia DR4 4556724906784312448 lies 0.14 arcsec from ZTFJ173542.54+221049.4 in the suspected-variable list of [Chen et al. (2020), Table 3](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/249/18/table3). The published g-band period is 52.97760 minutes (log FAP −13.581), compared with 52.97114 here. The frequencies differ by 0.00331 cycles/day, about 6.5 resolution elements across 1,948 days. The r-band frequency is about 1.0003 cycles/day higher than ours. I make no first-period claim for this source.
 
 ### Four candidates for more than one pulsation
 
@@ -391,9 +393,11 @@ Select a source to see each wave after fitting the other. Periods are in minutes
 | [6252972624882824704](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair76.webp) | 55.45491 | 69.90237 | Both peaks lead their respective searches in Sector 91. |
 | [3304671811776083072](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair108.webp) | 56.55461 | 57.16070 | Both signals appear in Sectors 32 and 71. The second leads the residual search only in 71. |
 | [6174231198437887232](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair112.webp) | 53.02663 | 52.18624 | Sector 102 supports both. Sector 37 recovers neither. |
-| [1322632159442647424](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair38.webp) | 51.94705 | 26.83872 | Sector 51 supports both. Sector 78 recovers only the main cycle. |
+| [1322632159442647424](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair38.webp) | 51.94704 | 26.83871 | Sector 51 supports both. Sector 78 recovers only the main cycle. |
 
-In the first field, the two Gaia waves span 52.6 and 20.5 millimagnitudes. A star 5.24 arcseconds away shows little variation at the second frequency in Gaia. The two close periods in the second field predict a 3.70-day beat. In 139 ZTF g and 177 r measurements of this star, adding the 57.16070-minute wave reduces the weighted residual sum of squares by 28% and 17%, respectively. The combined ZTF residual peak is slightly offset at 57.16841 minutes. Continuous observations could distinguish separate pulsation modes from changes in amplitude or light from another star.
+In the first field, the two Gaia waves span 52.6 and 20.5 millimagnitudes. A star 5.24 arcseconds away shows little variation at the second frequency in Gaia. The two close periods in the second field predict a 3.70-day beat. In 139 ZTF g and 177 r measurements of this star, adding the 57.16070-minute wave reduces the weighted residual sum of squares by 28% and 17%, respectively. After removing the primary and its first two harmonics separately in each band, the pooled ZTF residuals have competing peaks at 57.16841 and 57.16078 minutes. The latter has 95% of the power of the former and falls within 0.1 resolution element of the Gaia secondary. The stronger peak is 8.6 resolution elements away.
+
+For the third field, 6174231198437887232, the ZTF residual peaks at 54.15404 and 52.18610 minutes differ by about one cycle per sidereal day. Their powers differ by less than 1%, so ZTF leaves the daily alias unresolved. Continuous observations could distinguish separate pulsation modes from changes in amplitude or light from another star.
 
 I compared [10,265 Gaia visits and the external searches](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension_readme.md) after excluding five periods already present in Gaia classifier features. All 129 stars carry a Gaia variability flag. For 118, the frequency exceeds the 25 cycles per day limit of the classifier's least-squares search. This explains why that search could miss the period without establishing who measured it first.
 
@@ -594,4 +598,6 @@ The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data
 
 2026-12-29. Added Wasserbaech’s follow-ups on source position and pulse timing. The table retains the original measurements and flags.
 
-2026-12-29. Added 129 fields to the 126 retained in the first sample. The original tables, plots and follow-up credits remain in place.
+2026-12-29. Added 129 fields to the 126 retained in the first sample ([merge b2ed711](https://github.com/macrogrants/skydex/commit/b2ed711988b76292394ba1658938c08264312687), 12:44:26 UTC). The original tables, plots and follow-up credits remain in place.
+
+The revised extension credits the earlier Chen Table 3 measurement, fills 23 missing Gaia classifier frequency pairs and clarifies the competing ZTF peaks. The original page date applies to the first sample only.

@@ -16,7 +16,11 @@ The neighbour column uses Gaia DR3 sources between 0.55 and 28 arcseconds from t
 
 ## External timing checks
 
-Rows in external.csv refer to the specified sectors or filters. Compare absolute dfT, the difference between the external and trial frequencies times the baseline in days, with 0.5. Split by observation count, re-search each half over the same range and use each half's own span. External fields without rows lack usable data. Null recoveries are retained.
+Rows in external.csv refer to the specified sectors or filters. Compare absolute dfT, the difference between the external and trial frequencies times the baseline in days, with 0.5. Split by observation count, re-search each half over the same range and use each half's own span. The revised external.csv includes all TESScut sectors returned for these three positions at the time of this check. S4 and S44 are retained even where the strongest peak misses. The original five rows form a subset. For the complete search run
+
+    python3 findings/followups/gaia-periodic-fields/code/three-red-cycle-checks/coverage.py
+
+An optional cache directory uses tessNN_S.fits with NN = 01, 02 or 03 in catalog order and S the integer sector number. The script writes external.csv and prediction.csv. The fixed list of sectors is in SECTORS. For 30-minute sampling only the main period search and reduced prediction model are interpreted. The pixel distance is taken from the same simultaneous harmonic fit as in alternation.py. At low cadence it can be affected by aliases.
 
 For each TESS row request a 7 by 7 pixel MAST TESScut at the catalog position and sector. Keep finite frames with QUALITY zero. Subtract the median of the outer pixels beyond 2.5 pixels with below-median baseline flux. Subtract a 0.4 day running mean in cadence order using the nearest lower even count plus one, with reflected boundaries. Sum pixels within 1.45 pixels of the WCS coordinate, clip beyond ten median absolute deviations, and scan uniformly weighted sinusoids over 0.5 to min(100, 0.495 divided by the median cadence in days) cycles/day. Use seven samples per peak and refine the maximum locally. peak_pixel_distance is the distance of the largest fitted sinusoidal amplitude pixel at the trial frequency from the target position. The 21 arcsecond pixels allow confusion.
 
@@ -46,3 +50,10 @@ Offsets are distances from the WCS position to the pixel of largest fitted ampli
 [ESA Gaia archive](https://gea.esac.esa.int/archive/) · [NASA MAST TESScut](https://mast.stsci.edu/tesscut/) · [Gaia DR3 neighbourhood](https://vizier.cds.unistra.fr/viz-bin/VizieR-4?-source=I/355/gaiadr3&-c=64.242606%20-50.917798&-c.rs=28)
 
 The individual series used by alternation.py is j0416.csv, also included in gaia.csv. The two scripts use different grid oversampling, six and seven respectively, for the initial Gaia comparison.
+
+
+## Conditional prediction and phase
+
+Split by time order into nearly equal counts using numpy.array_split. For each held-out group refit all coefficients on the remaining observations. Sum inverse-variance weighted squared residuals over the held-out groups, with unit weights for TESS. Gaia_equal_weights repeats the Gaia test with unit weights for fitting and scoring. delta_loss_pct is 100 times the ratio of expanded to baseline error minus 100. Negative values indicate improvement. The selected frequency stays fixed throughout. This tests shape at a known frequency, not a blind detection.
+
+For S3, S4 and S5 the reduced baseline contains a constant and f. The expansion adds f/2 only. S4 misses the main peak, so its amplitude ratio and phase are unreliable. Other rows compare f and 2f with a model adding f/2 and 3f/2. Use minus delta G for Gaia and flux for TESS. For a cosine coefficient a and sine coefficient b, define phase as atan2(b,a). Report phase(f/2) minus half of phase(f) modulo 180 degrees because the choice of main cycle is arbitrary. This is a shape diagnostic, not an absolute timing measurement.
