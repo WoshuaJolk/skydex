@@ -1,0 +1,321 @@
+{
+ "NEOWISE visits": 21,
+ "last visit before": [
+  "2019-01-22",
+  "2019-01-23"
+ ],
+ "first bright visit": [
+  "2019-08-15",
+  "2019-08-23"
+ ],
+ "last NEOWISE visit": "2024-01-23",
+ "w1 level 2014 to Jan 2019": [
+  15.065,
+  0.014
+ ],
+ "w1 brightest visit": 14.441,
+ "w1 change at the brightest visit": [
+  -0.624,
+  0.025
+ ],
+ "w1 change 2020 to 2024": [
+  -0.43,
+  0.02
+ ],
+ "w1 Jan 2019 visit against the ten before": [
+  -0.094,
+  0.048
+ ],
+ "w1 scatter of the old visits about their mean, chi2": [
+  11.8,
+  10
+ ],
+ "w1 all visits after against before: star, field stars within 0.5 mag, their scatter, largest change, number changed as much": [
+  -0.451,
+  519,
+  0.021,
+  0.066,
+  0
+ ],
+ "w1 brightest visit: field stars that rose as much": 0,
+ "w1 drift per visit, smallest and largest": [
+  0.982,
+  1.031
+ ],
+ "w2 level 2014 to Jan 2019": [
+  15.128,
+  0.06
+ ],
+ "w2 brightest visit": 14.033,
+ "w2 change at the brightest visit": [
+  -1.096,
+  0.077
+ ],
+ "w2 change 2020 to 2024": [
+  -0.663,
+  0.067
+ ],
+ "w2 Jan 2019 visit against the ten before": [
+  -0.336,
+  0.114
+ ],
+ "w2 scatter of the old visits about their mean, chi2": [
+  24.5,
+  10
+ ],
+ "w2 all visits after against before: star, field stars within 0.5 mag, their scatter, largest change, number changed as much": [
+  -0.715,
+  519,
+  0.069,
+  1.303,
+  2
+ ],
+ "w2 brightest visit: field stars that rose as much": 0,
+ "w2 drift per visit, smallest and largest": [
+  0.972,
+  1.048
+ ],
+ "centre of the 3.4 micron light before, arcsec east and north of the star": [
+  0.13,
+  -0.27,
+  0.04
+ ],
+ "centre of the 3.4 micron light after, arcsec east and north of the star": [
+  0.08,
+  -0.09,
+  0.03
+ ],
+ "centre of the added 3.4 micron light, arcsec east and north, error": [
+  -0.02,
+  0.26,
+  0.12
+ ],
+ "temperature Aug 2019, no reddening": [
+  995,
+  1084,
+  1199
+ ],
+ "temperature Aug 2019, A_V 1.7": [
+  1018,
+  1112,
+  1232
+ ],
+ "temperature Aug 2019, A_V 1.7, old 4.6 micron level from CatWISE2020 (15.167 +- 0.031)": [
+  1003,
+  1088,
+  1197
+ ],
+ "temperature 2020 to 2024, A_V 1.7": [
+  1348,
+  1556,
+  1871
+ ],
+ "temperature 2020 to 2024, no reddening": [
+  1308,
+  1500,
+  1787
+ ],
+ "temperature 2020 to 2024, A_V 1.7, old 4.6 micron level from CatWISE2020": [
+  1308,
+  1462,
+  1669
+ ],
+ "Gaia span before": [
+  "2015-01-05",
+  "2019-04-11"
+ ],
+ "Gaia G before: transits, median, scatter, largest distance from the median": [
+  88,
+  19.143,
+  0.036,
+  0.119
+ ],
+ "Gaia typical single error": 0.015,
+ "Gaia G faintest": [
+  20.09,
+  "2019-07-03"
+ ],
+ "ZTF span": [
+  "2018-06-07",
+  "2025-10-21"
+ ],
+ "ZTF r nights": 747,
+ "ZTF r before 17 May 2019: nights, median, scatter, faintest night": [
+  138,
+  19.176,
+  0.063,
+  19.34
+ ],
+ "first night more than 0.3 mag fainter (two exposures or more)": "2019-06-14",
+ "dip 1: faintest night of two or more exposures, loss": [
+  "2019-07-19",
+  19.59,
+  0.41
+ ],
+ "dip 1: median of its five faintest nights, loss": 0.35,
+ "dip 2: faintest night of two or more exposures, loss": [
+  "2019-08-23",
+  20.91,
+  1.73
+ ],
+ "dip 2: median of its five faintest nights, loss": 1.25,
+ "2024: faintest night of two or more exposures, loss": [
+  "2024-10-24",
+  20.69,
+  1.51
+ ],
+ "2024: median of its five faintest nights, loss": 0.6,
+ "last season: faintest night of two or more exposures, loss": [
+  "2025-10-13",
+  20.0,
+  0.82
+ ],
+ "last season: median of its five faintest nights, loss": 0.58,
+ "last ZTF nights in the release": [
+  [
+   "2025-10-13",
+   20.0
+  ],
+  [
+   "2025-10-17",
+   20.18
+  ],
+  [
+   "2025-10-18",
+   20.06
+  ],
+  [
+   "2025-10-19",
+   20.06
+  ],
+  [
+   "2025-10-20",
+   20.61
+  ],
+  [
+   "2025-10-21",
+   19.74
+  ]
+ ],
+ "share of nights since June 2019 more than 0.3 mag fainter": 0.48,
+ "ZTF r in the days around the brightest infrared visit, loss": [
+  11,
+  1.35
+ ],
+ "median loss Dec 2019 onwards": 0.27,
+ "ZTF alerts against the release, r: common nights, median difference, scatter": [
+  90,
+  0.05,
+  0.08
+ ],
+ "alert nights after the release": [
+  23,
+  "2025-10-22",
+  "2026-01-19"
+ ],
+ "alerts 24 Nov to 22 Dec 2025: nights, median loss, smallest, largest": [
+  11,
+  1.48,
+  1.1,
+  1.71
+ ],
+ "last alert night, loss": [
+  "2026-01-19",
+  0.83
+ ],
+ "ZTF r loss Aug_to_Oct_2019: star, field stars within 1 mag, their median, largest loss": [
+  0.75,
+  286,
+  0.009,
+  0.22
+ ],
+ "ZTF r loss Sep_to_Oct_2024: star, field stars within 1 mag, their median, largest loss": [
+  1.38,
+  286,
+  0.007,
+  0.24
+ ],
+ "ZTF r loss Aug_to_Oct_2025: star, field stars within 1 mag, their median, largest loss": [
+  0.49,
+  286,
+  0.003,
+  0.25
+ ],
+ "share of nights since June 2019 over 0.3 mag fainter: star, median and largest of the field stars": [
+  0.48,
+  0.002,
+  0.25
+ ],
+ "ZTF r 16 to 31 Aug 2019: nights, median loss, faintest night": [
+  9,
+  1.36,
+  1.73
+ ],
+ "ZTF r Sep to Oct 2024: nights, median loss, faintest night": [
+  18,
+  1.39,
+  1.91
+ ],
+ "ZTF r Jan 2020 to Jan 2024: nights, median loss, faintest night": [
+  385,
+  0.23,
+  1.13
+ ],
+ "H-alpha pointing 1: r - Halpha of the star, median of stars of like r - i, their scatter, excess, number, number as high, error of the star": [
+  0.77,
+  0.53,
+  0.074,
+  0.24,
+  157,
+  0,
+  0.064
+ ],
+ "H-alpha pointing 2: r - Halpha of the star, median of stars of like r - i, their scatter, excess, number, number as high, error of the star": [
+  0.79,
+  0.51,
+  0.089,
+  0.28,
+  97,
+  0,
+  0.058
+ ],
+ "SPHEREx dates": [
+  "2025-08-06",
+  "2026-08-06"
+ ],
+ "SPHEREx 3.4 micron flux over the old level, all: star after correction, error, comparison stars, their scatter, their largest": [
+  1.61,
+  0.04,
+  143,
+  0.09,
+  1.26
+ ],
+ "SPHEREx 3.4 micron flux over the old level, Aug 2025: star after correction, error, comparison stars, their scatter, their largest": [
+  1.52,
+  0.03,
+  142,
+  0.08,
+  1.33
+ ],
+ "SPHEREx 3.4 micron flux over the old level, Jan to Feb 2026: star after correction, error, comparison stars, their scatter, their largest": [
+  1.69,
+  0.08,
+  142,
+  0.08,
+  1.28
+ ],
+ "SPHEREx 3.4 micron flux over the old level, Aug to Sep 2026: star after correction, error, comparison stars, their scatter, their largest": [
+  1.58,
+  0.04,
+  142,
+  0.09,
+  1.31
+ ],
+ "arcmin from the centre of UBC 46": 8.5,
+ "arcmin from the centre of NGC 869": 30.0,
+ "ages in million years from log age 8.05 and 7.18": [
+  112,
+  15
+ ],
+ "distance in kiloparsecs of a giant of absolute magnitude -1 seen at G 19.14 behind 1.70 mag of dust": 49
+}
