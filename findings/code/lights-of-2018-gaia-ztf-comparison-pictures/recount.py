@@ -41,15 +41,20 @@ if len(sys.argv) == 3:
     sys.exit()
 
 NONE = "none of the lists asked"
-in_w = [r for r in lights if "Wasserbaech" in r["listed_in"]]; in_m = [r for r in lights if "Meneguzzo" in r["listed_in"]]
+in_l = [r for r in lights if r["lang_grade"]]; in_w = [r for r in lights if "Wasserbaech" in r["listed_in"]]; in_m = [r for r in lights if "Meneguzzo" in r["listed_in"]]
 new = [r for r in lights if r["listed_in"] == NONE]
-older = [r for r in lights if "Meneguzzo" not in r["listed_in"] and "variable" not in r["listed_in"]]      # the plan's own count: Wasserbaech's table and what it names wasn't known yet
+only_lang = lambda r: r["listed_in"] in ("Lang", "Lang + name service")      # in no other list; Lang had them named on 28 December 2026
+first = [r for r in lights if r["listed_in"] == NONE or only_lang(r)]      # what we called "none of the lists asked" before we knew Lang's list
+older = [r for r in lights if "Meneguzzo" not in r["listed_in"] and "variable" not in r["listed_in"]]      # the plan's own count: Lang's and Wasserbaech's tables, and what they name, weren't known yet
 print("THE LIGHTS")
 print("places in no list of 22 December 2026 where Gaia lists a source:", len(lights) + sum(r["group"] == "not reported" for r in others))
 print("  a light came and went at the time of the comparison picture:", len(lights), "| other answers:", dict(Counter(r["what_gaia_saw"] for r in others if r["group"] == "not reported")))
+print("  in Lang's tables:", len(in_l), dict(Counter(r["lang_grade"] for r in in_l)), "| in no other list", sum(map(only_lang, lights)), "| named on 28 December 2026", sum("name service" in r["listed_in"] for r in in_l), "| also in Wasserbaech's", sum(r in in_w for r in in_l), "| also in Meneguzzo's", sum(r in in_m for r in in_l))
+print("     Lang's tables use a sighting by Gaia at", sum(r["lang_gaia"] == "yes" for r in in_l), "of them")
+print("  in neither Lang's nor Wasserbaech's tables:", sum(r not in in_l and r not in in_w for r in lights))
 print("  in Wasserbaech's table:", len(in_w), "(in no other list", str(sum(r["listed_in"] == "Wasserbaech" for r in lights)) + ")", "| in Meneguzzo's list:", len(in_m), "| in both:", sum(r in in_m for r in in_w), "| variable star index:", sum("variable" in r["listed_in"] for r in lights))
 print("  in all combinations:", dict(Counter(r["listed_in"] for r in lights).most_common()))
-print("  in none of the lists asked:", len(new), "| as the plan counted, before we knew Wasserbaech's table:", len(older))
+print("  in none of the lists asked:", len(new), "| before we knew Lang's list:", len(first), "| as the plan counted, before we knew Lang's and Wasserbaech's tables:", len(older))
 one = lambda R: sum(r["gaia_days_seen"] == "1" for r in R)
 print("  of the", len(new), ": seen by Gaia on one day", one(new), "| on two or more", len(new) - one(new), "| long comparison picture", sum(r["long_comparison"] == "yes" for r in new), "(of all 298:", str(sum(r["long_comparison"] == "yes" for r in lights)) + ")")
 
@@ -76,23 +81,25 @@ def away(r):
 for t, R in ((f"the {len(new)}", new), ("the reported ones", [r for r in others if r["group"] == "reported" and r["what_gaia_saw"] == "then"])):
     n = {r["gaia_dr4_source_id"] for r in R}; d = [away(r) for r in again if r["gaia_dr4_source_id"] in n]; print(f"  {t}: no sighting between first and last photo at", sum(x > 0 for x in d), "of", len(d), f"| farthest {int(max(d))} days")
 
-print("\nTWO SEARCHES COMPARED: Wasserbaech's grade and what Gaia saw")
-for g in ("clear", "weaker", "known"):
-    k = sum(r["wasserbaech_grade"] == g for r in lights); print(f"  {g}:", share(k, k + sum(r["wasserbaech_grade"] == g for r in others)), "at the right time")
+print("\nTHE SEARCHES COMPARED: what Gaia saw at the places of Lang and of Wasserbaech where it lists a source")
+for who, column, grades in (("Lang", "lang_grade", ("list", "less certain", "filed as stars")), ("Wasserbaech", "wasserbaech_grade", ("clear", "weaker", "known"))):
+    for g in grades:
+        k = sum(r[column] == g for r in lights); print(f"  {who}, {g}:", share(k, k + sum(r[column] == g for r in others)), "at the right time")
 
 print("\nHOW MANY STOOD IN NO OLDER LIST, among lights that Gaia saw at the right time")
 reported = [r for r in others if r["group"] == "reported" and r["what_gaia_saw"] == "then"]
 BINS = (("19 or brighter", 0, 19.0001), ("19 to 20", 19.0001, 20), ("fainter than 20", 20, 99), ("all", 0, 99))
-def rows(column, full=True):
+def rows(column, full=True, unlisted=lambda r: r["listed_in"] == NONE):
     for t, a, b in BINS:
         box = lambda R: [r for r in R if a <= float(r[column]) < b]
-        L, R = box(lights), box(reported); n = len(L) + len(R); before = len(R) + sum("variable" in r["listed_in"] or "Myers" in r["listed_in"] for r in L); none = sum(r["listed_in"] == NONE for r in L)
+        L, R = box(lights), box(reported); n = len(L) + len(R); before = len(R) + sum("variable" in r["listed_in"] or "Myers" in r["listed_in"] for r in L); none = sum(map(unlisted, L))
         print(f"  {t}: {n} lights, {len(L)} of the {len(lights)} and {len(R)} of the {len(reported)} reported ones | in a list before December 2026 {before} | first listed in December 2026 {n - before - none} | in none {none}")
         if not full: continue
         print("     in no list before December 2026:", share(n - before, n), "| in none of the lists asked:", share(none, n))
         p = len(box(older)); print("     the way the plan counts:", share(p, p + len(R)))
 print(" by the light missing in ZTF's later pictures (missing_mag):"); rows("missing_mag")
-print(" the wrong table before the correction of 29 December 2026, by ZTF's star list (comparison_mag):"); rows("comparison_mag", False)
+print(" the same before we knew Lang's list:"); rows("missing_mag", False, lambda r: r in first)
+print(" the wrong table before the first correction of 29 December 2026, by ZTF's star list (comparison_mag):"); rows("comparison_mag", False, lambda r: r in first)
 def middle(x): x = sorted(x); n = len(x); return (x[(n - 1) // 2] + x[n // 2]) / 2
 print(" how much fainter the missing light is than the listed one, in magnitudes:")
 for t, a, b in (("no galaxy within 10 arcseconds", 99, 100), ("a galaxy within 2", 0, 2), ("at 2 to 4", 2, 4), ("at 4 to 10", 4, 99), ("all", 0, 100)):
@@ -103,7 +110,7 @@ rng = random.Random(5); draw = lambda x: sum(rng.choices(x, k=len(x))) / len(x)
 def sides(R): return [int(r[s] == "galaxy") for r in R for s in ("beside_north", "beside_east") if r[s] in ("galaxy", "none")]
 K = [r for r in controls if r["used_for"].startswith("galaxies")]; k, km = [int(bool(r["galaxy_arcsec"])) for r in K], sides(K)
 print("  known supernovae:", share(sum(k), len(k)), "| places 1 arcminute beside them:", share(sum(km), len(km)))
-for t, R in ((f"the {len(older)}", older), (f"the {len(new)}", new)):
+for t, R in ((f"the {len(older)}", older), (f"the {len(first)} before we knew Lang's list", first), (f"the {len(new)}", new)):
     h, m = [int(bool(r["galaxy_arcsec"])) for r in R], sides(R); ds, qs = [], []
     for _ in range(10000):
         d = draw(h) - draw(m); ds.append(d); qs.append(d / (draw(k) - draw(km)))
