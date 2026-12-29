@@ -363,7 +363,7 @@ known_check:
   - Skydex main and pull requests, by position and name
   - OpenAlex full text, by names and frequency
   - arXiv
-  result: Burst oscillations near 567 Hz are known since 2001 (arXiv astro-ph/0108009). Bahar et al. 2021 (arXiv 2102.03132) list 304 s of 10 August 2001 at 567.89 Hz with 4.5 sigma, but the source is missing in their results after the orbital correction. A claim of 890 Hz from 2020 (arXiv 2010.06638) was withdrawn by its authors. No secure detection in the persistent emission found. SIMBAD and Astronomer's Telegram could not be checked.
+  result: Burst oscillations near 567 Hz are known since 2001 (arXiv astro-ph/0108009). Bahar et al. 2021 (arXiv 2102.03132) list 304 s of 10 August 2001 at 567.89 Hz with 4.5 sigma, but the source is missing in their results after the orbital correction. A claim of 890 Hz from 2020 (arXiv 2010.06638) was withdrawn by its authors. No secure detection in the persistent emission found. The Astronomer's Telegrams listed for 1658-298, 1659-298 and MXB 1659 were searched by title. ATel 8046 and ATel 8699 were read in full and report no pulsation. SIMBAD could not be checked.
 reported_to: not yet
 ---
 

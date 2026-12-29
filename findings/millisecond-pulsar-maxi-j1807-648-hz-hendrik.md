@@ -576,7 +576,7 @@ known_check:
   - OpenAlex full text
   - arXiv, including full text of four papers on this source
   - Table of accreting millisecond pulsars in arXiv 2610.10691 (October 2026)
-  result: The binary has been known since 2017 and its X-ray bursts since 2019. We found no report of a pulsation, and the 2026 table does not list the source. A search during its bursts found none (arXiv 2011.10448). An optical variation of 2.129 +- 0.004 hours is published and was read as half the orbital period (arXiv 2508.20178). The Astronomer's Telegram and SIMBAD could not be checked.
+  result: The binary has been known since 2017 and its X-ray bursts since 2019. We found no report of a pulsation, and the 2026 table does not list the source. A search during its bursts found none (arXiv 2011.10448). An optical variation of 2.129 +- 0.004 hours is published and was read as half the orbital period (arXiv 2508.20178). The titles of the 36 Astronomer's Telegrams listed for J1807 name no pulsation from this source. ATel 16125 searched NICER data of July 2023 and found none, with a 3 sigma limit of about 5.8 percent amplitude, above the 1 to 4 percent measured here. ATel 13239 reports two X-ray bursts and no spin. SIMBAD could not be checked.
 reported_to: not yet
 ---
 
