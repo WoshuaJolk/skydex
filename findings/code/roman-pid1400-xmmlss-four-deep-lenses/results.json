@@ -20,7 +20,7 @@
   },
   "matched_controls": {
     "selection_bar": "combined_score >= 22.0 AND res_peak_snr >= 12.0 AND delta_bic_eff_ring >= +50.0",
-    "looser_bar_disclosure": "Unlike PR 1 (Eridanus), this bar intentionally omits `delta_bic_eff_pair >= +10.0` because 3 of the 4 unmasked XMM-LSS candidates lose to the unconstrained 2-component pair model.",
+    "looser_bar_disclosure": "This bar intentionally omits `delta_bic_eff_pair >= +10.0` because 3 of the 4 unmasked XMM-LSS candidates lose to the unconstrained 2-component pair model.",
     "control_band_note": "Matched controls were modeled on single-band F146, whereas candidate SIE/ring/pair/3-blob models used the 4-band F087+F106+F129+F146 stack.",
     "n_controls": 15,
     "n_skycells_covered": 4,
@@ -1043,7 +1043,7 @@
         "arxiv_live_clear": true,
         "nagam_kelly_2612_33956_clear": true,
         "euclid_eclipse_clear": true,
-        "simbad_tap_status": "UNAVAILABLE (HTTP 404 on 2026-12-29; not run)",
+        "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 lens hits; host VIPERS 114070946 [G], z=0.7843 @ 0.36\", 3 VIPERS/FMR refs)",
         "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (3 stars, med_dx=-0.52 px, med_dy=-0.08 px)",
         "euclid_eclipse_rows_checked": 29246,
         "euclid_eclipse_nearest_arcsec": 83632.7,
@@ -1053,7 +1053,40 @@
         "nagam_kelly_2612_33956_table_rows_checked": 98,
         "nagam_kelly_2612_33956_nearest_arcsec": 392048.6,
         "euclid_eclipse_dr1_rows": 26662,
-        "euclid_eclipse_q1_rows": 2584
+        "euclid_eclipse_q1_rows": 2584,
+        "simbad_audit_utc": "2026-12-29T22:02:36Z",
+        "simbad_15as_objects": [
+          {
+            "main_id": "VIPERS 114070946",
+            "otype": "G",
+            "nbref": 3,
+            "z": 0.7843,
+            "sep_arcsec": 0.36,
+            "bibcodes": [
+              "2018A&A...609A..84S",
+              "2022A&A...666A.131S",
+              "2024A&A...683A.203P"
+            ]
+          },
+          {
+            "main_id": "[GPC2018] UKIDSS46899",
+            "otype": "G",
+            "nbref": 1,
+            "z": 0.5908,
+            "sep_arcsec": 5.77,
+            "bibcodes": []
+          },
+          {
+            "main_id": "HSCS J021814-051920",
+            "otype": "EmG",
+            "nbref": 4,
+            "z": 3.986,
+            "sep_arcsec": 7.24,
+            "bibcodes": []
+          }
+        ],
+        "simbad_lens_hits": 0,
+        "simbad_clear": true
       }
     },
     {
@@ -1686,7 +1719,7 @@
         "arxiv_live_clear": true,
         "nagam_kelly_2612_33956_clear": true,
         "euclid_eclipse_clear": true,
-        "simbad_tap_status": "UNAVAILABLE (HTTP 404 on 2026-12-29; not run)",
+        "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 lens hits; host VIPERS 123064467 [G], z=0.8920 @ 0.30\", 3 VIPERS/FMR refs)",
         "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (5 stars, med_dx=-0.14 px, med_dy=-0.21 px)",
         "euclid_eclipse_rows_checked": 29246,
         "euclid_eclipse_nearest_arcsec": 81062.4,
@@ -1696,7 +1729,40 @@
         "nagam_kelly_2612_33956_table_rows_checked": 98,
         "nagam_kelly_2612_33956_nearest_arcsec": 391743.1,
         "euclid_eclipse_dr1_rows": 26662,
-        "euclid_eclipse_q1_rows": 2584
+        "euclid_eclipse_q1_rows": 2584,
+        "simbad_audit_utc": "2026-12-29T22:02:36Z",
+        "simbad_15as_objects": [
+          {
+            "main_id": "VIPERS 123064467",
+            "otype": "G",
+            "nbref": 3,
+            "z": 0.892,
+            "sep_arcsec": 0.3,
+            "bibcodes": [
+              "2014A&A...562A..23G",
+              "2018A&A...609A..84S",
+              "2024A&A...683A.203P"
+            ]
+          },
+          {
+            "main_id": "HSCS J021646.83-042339.1",
+            "otype": "G",
+            "nbref": 1,
+            "z": 1.201,
+            "sep_arcsec": 4.11,
+            "bibcodes": []
+          },
+          {
+            "main_id": "GAMA 1100069",
+            "otype": "G",
+            "nbref": 3,
+            "z": 0.14348,
+            "sep_arcsec": 10.18,
+            "bibcodes": []
+          }
+        ],
+        "simbad_lens_hits": 0,
+        "simbad_clear": true
       }
     },
     {
@@ -2293,7 +2359,7 @@
         "arxiv_live_clear": true,
         "nagam_kelly_2612_33956_clear": true,
         "euclid_eclipse_clear": true,
-        "simbad_tap_status": "UNAVAILABLE (HTTP 404 on 2026-12-29; not run)",
+        "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 lens hits; host VIPERS 114137464 [G], z=0.6218 @ 0.15\", 4 VIPERS/FMR refs)",
         "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (4 stars, med_dx=-1.11 px, med_dy=-0.99 px)",
         "euclid_eclipse_rows_checked": 29246,
         "euclid_eclipse_nearest_arcsec": 82638.4,
@@ -2303,7 +2369,41 @@
         "nagam_kelly_2612_33956_table_rows_checked": 98,
         "nagam_kelly_2612_33956_nearest_arcsec": 392205.1,
         "euclid_eclipse_dr1_rows": 26662,
-        "euclid_eclipse_q1_rows": 2584
+        "euclid_eclipse_q1_rows": 2584,
+        "simbad_audit_utc": "2026-12-29T22:02:36Z",
+        "simbad_15as_objects": [
+          {
+            "main_id": "VIPERS 114137464",
+            "otype": "G",
+            "nbref": 4,
+            "z": 0.6218,
+            "sep_arcsec": 0.15,
+            "bibcodes": [
+              "2014A&A...562A..23G",
+              "2018A&A...609A..84S",
+              "2022A&A...666A.131S",
+              "2024A&A...683A.203P"
+            ]
+          },
+          {
+            "main_id": "[DLL2015] SXDSS-39672",
+            "otype": "EmG",
+            "nbref": 1,
+            "z": 0.8,
+            "sep_arcsec": 10.49,
+            "bibcodes": []
+          },
+          {
+            "main_id": "[GPC2018] UKIDSS103976",
+            "otype": "G",
+            "nbref": 1,
+            "z": 0.7143,
+            "sep_arcsec": 14.96,
+            "bibcodes": []
+          }
+        ],
+        "simbad_lens_hits": 0,
+        "simbad_clear": true
       }
     },
     {
@@ -2819,7 +2919,7 @@
         "arxiv_live_clear": true,
         "nagam_kelly_2612_33956_clear": true,
         "euclid_eclipse_clear": true,
-        "simbad_tap_status": "UNAVAILABLE (HTTP 404 on 2026-12-29; not run)",
+        "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 matches within 15\")",
         "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (5 stars, med_dx=+0.01 px, med_dy=-0.18 px)",
         "euclid_eclipse_rows_checked": 29246,
         "euclid_eclipse_nearest_arcsec": 83588.3,
@@ -2829,7 +2929,11 @@
         "nagam_kelly_2612_33956_table_rows_checked": 98,
         "nagam_kelly_2612_33956_nearest_arcsec": 388213.6,
         "euclid_eclipse_dr1_rows": 26662,
-        "euclid_eclipse_q1_rows": 2584
+        "euclid_eclipse_q1_rows": 2584,
+        "simbad_audit_utc": "2026-12-29T22:02:36Z",
+        "simbad_15as_objects": [],
+        "simbad_lens_hits": 0,
+        "simbad_clear": true
       }
     }
   ]
