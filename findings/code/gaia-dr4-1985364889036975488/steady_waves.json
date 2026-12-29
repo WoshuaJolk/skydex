@@ -1,0 +1,15 @@
+{
+ "numbers_of_separate_waves": 72,
+ "2 waves": {
+  "worse_by": 392,
+  "fewer_numbers": 54,
+  "shared_worse_by": 599,
+  "shared_fewer_numbers": 63
+ },
+ "3 waves": {
+  "worse_by": 264,
+  "fewer_numbers": 45,
+  "shared_worse_by": 400,
+  "shared_fewer_numbers": 60
+ }
+}
