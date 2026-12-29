@@ -3,7 +3,7 @@
 `verify.py` runs offline and recomputes the page's orbits and scores.
 
 - `orbits.csv`: orbital elements. `a_au` to `epoch_jd_tdb` are heliocentric, ecliptic J2000, for the viewer. The `_bary` columns and the state vector (ICRS, au, au/day, same epoch) are barycentric. Errors are formal.
-- `older_images.csv`: DECam images before 2024 that show the place of S140, S068, S117 or D031, with archive file, best-path position and signal-to-noise there. `archive_hdu_idx` does not count the primary header, so add 1 when downloading.
+- `older_images.csv`: DECam images before 2024 that show the place of each object except S067, with archive file, best-path position and signal-to-noise there. `archive_hdu_idx` does not count the primary header, so add 1 when downloading.
 - `shifted_scores.csv`: best score of the same test on 1,000 shifted skies per object.
 - `planted.csv`: planted objects recovered by the same test.
 - `rule.md`: the test rule, written before the older images were listed.
