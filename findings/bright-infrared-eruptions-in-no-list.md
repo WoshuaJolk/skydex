@@ -99,7 +99,7 @@ What speaks against the count most: "in no list" is only as good as the lists. F
 
 **What it is good for.** Here are the places of 13 such stars. A spectrum or a sharp picture can settle what each one was. One, J1746-2803, was still fading in 2026.
 
-**Paper (draft, not peer reviewed):** [Four Infrared Eruptions toward the Galactic Plane, 2014 to 2021: Nova Candidates without a Spectrum](https://setiswarm.com/research/four_eruptions_paper/Four-eruptions.pdf). It covers two of the 13, J1756-2457 and J1758-2449. It doesn't have VISTA's later pictures of J1758-2449 yet.
+**Paper (draft, not peer reviewed):** [Four Infrared Eruptions toward the Galactic Plane, 2014 to 2021: Nova Candidates without a Spectrum](https://setiswarm.com/research/four_eruptions_paper/Four-eruptions.pdf). It covers two of the 13, J1756-2457 and J1758-2449.
 
 ## The 13 stars
 

@@ -81,7 +81,7 @@ known_check:
   - "Shields and others 2019 (arXiv 1809.04075), candidates from ASAS-SN; Karambelkar and others 2024 (arXiv 2407.08653), the northern search"
   - "VSX, GCVS, Gaia's labels, and L. Bustabad Alonso's audit of 153 of Gaia's older labels (doi 10.5281/zenodo.25565850)"
   - "Skydex, all texts and attached tables, by place and by name"
-  - "SIMBAD didn't answer"
+  - "SIMBAD, 29 December 2026: kinds and titles of papers for all nine"
   result: "None of the nine is in the catalog of November 2026. Six of them had been called soot stars or possible ones before. For 152, 198 and 1212 we found no such word. The two papers by Tisserand and others name none of the nine in their text."
 reported_to: "not yet"
 ---
@@ -114,7 +114,7 @@ We looked through the 983 suspects that lie too far south for the [search from C
 
 **The strongest case is 1218.** Its finer spectrum from Gaia looks like a soot star's, too. But only two of 325 southern stars looked like that, and by our own plan about three false alarms were to be expected. So this spectrum proves nothing. The finer spectra of the other eight are too weak or missing.
 
-**152 and 1212 are the weakest of the nine.** The telescope OGLE lists both as Mira stars, ordinary pulsating giants. Giants that throw off dust all of a sudden are the likeliest other cause there. By infrared color OGLE's team [sorts 152 as rich in oxygen](https://arxiv.org/abs/2212.00035), which speaks against a soot star.
+**152 and 1212 are the weakest of the nine.** The telescope OGLE lists both as [Mira stars](https://doi.org/10.3847/1538-4365/ac6676), ordinary pulsating giants. It lists 1211 as one, too, though others have called that one a soot star or a possible one. The list alone decides nothing: it also holds WISE-ToI-1220, a soot star known by its spectrum. Giants that throw off dust all of a sudden are the likeliest other cause there. By infrared color OGLE's team [sorts 152 as rich in oxygen](https://arxiv.org/abs/2212.00035), which speaks against a soot star.
 
 ## How sure is it?
 
@@ -150,7 +150,7 @@ A second agent judged the light curves of 158, 198, 152 and 1212 without names, 
 - **The suspects** come from Tisserand and others. They [took spectra of 488 of all 2,356](https://arxiv.org/abs/1809.01743) and found 45 new soot stars. We found no full list of those that turned out to be something else. For 199 more they had light curves that swing like those of Mira or RV Tauri stars. We found no list of these either. So somebody may have looked at some of our nine already. Their text names none of them.
 - **None of the nine is in the [catalog of November 2026](https://zenodo.org/records/24200207).** It lists 199 soot stars.
 - **On Skydex,** [nine carbon stars hiding in soot](https://skydex.org/nine-carbon-stars-hiding-in-soot) by Josh Ludan is a different set. None of our stars is in it.
-- **SIMBAD,** the register of what papers say about single stars, didn't answer us.
+- **SIMBAD,** the register of what papers say about single stars, was asked on 29 December 2026. It has all nine and calls only 243 a possible soot star. By the titles it names, the team of the survey ASAS-SN called 243 a likely one in 2019 (Astronomer's Telegram 13159), and three lists of carbon stars hold it. 152, 1211 and 1212 it calls Mira stars. For all nine it names the [search from California](https://arxiv.org/abs/2407.08653), whose list holds the southern suspects, too. That team took spectra of only three stars so far south, and none of them is one of our nine.
 
 ## What would settle it
 

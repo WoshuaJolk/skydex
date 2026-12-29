@@ -79,7 +79,8 @@ known_check:
   - "212 tables in VizieR that cover the place, of which 208 answered, and 38 more by name: variable stars (VSX, GCVS, ZTF, ATLAS), quasars and blazars, X-ray, gamma-ray and radio sources"
   - "Gaia's fourth release; a copy of the Transient Name Server's list of 22 December 2026; notes on Zenodo"
   - "Skydex, all texts and attached tables, by place and by name"
-  - "Not asked: the list of the WISE Transients Project, which we couldn't find anywhere. SIMBAD didn't answer"
+  - "Not asked: the list of the WISE Transients Project, which we couldn't find anywhere"
+  - "SIMBAD, 29 December 2026: nothing within 30 arcseconds"
   result: "Kang and others list the source as variable, without a kind. Apart from that only lists of faint stars have it: AllWISE, unWISE, CatWISE, Pan-STARRS and the Guide Star Catalog 2.4.2. A paper that names it can have escaped us."
 reported_to: "not yet"
 ---
@@ -137,7 +138,8 @@ The color of the flare is that of something at about 1,100 kelvin, warm dust for
 
 - **Kang and others (2026)** came first ([paper](https://doi.org/10.3847/1538-4365/ae623c), [list](https://doi.org/10.12149/101775)). We know their row from earlier work of ours. We couldn't ask for it again now, because the server refused.
 - **The library VizieR** has 212 tables that cover this place, and 208 gave a sure answer. Only lists of faint stars have the source. We also asked 38 tables by name, among them the lists of variable stars, blazars, X-ray sources and radio sources. It is in none.
-- **What we couldn't ask:** the list of the WISE Transients Project, which we didn't find anywhere, and SIMBAD, the register of what papers say about single objects. It didn't answer. So a paper that names this source can have escaped us.
+- **SIMBAD,** the register of what papers say about single objects, has nothing within 30 arcseconds (asked on 29 December 2026).
+- **What we couldn't ask:** the list of the WISE Transients Project, which we didn't find anywhere. A paper that names this source can still have escaped us.
 
 ## What would settle it
 

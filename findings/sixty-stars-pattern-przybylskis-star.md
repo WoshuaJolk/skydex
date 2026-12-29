@@ -160,7 +160,7 @@ known_check:
   - "Zenodo: three lists of Flanagan 2026, one of Ceballos Rastello 2026"
   - "Gaia DR4's own classes by the light curve; six papers on magnetic stars by TIC number; all tables and entry pages of Skydex"
   - "All tables of VizieR (copy at Harvard) within 5 arcseconds of the ten brightest stars that stood in no list at the time"
-  result: "21 of 60 known or suspected as odd, 39 in none of these 38 lists. The last answer came on 28 December 2026 at 22:43 UTC. Not asked: Xie and Cao 2025, no table found to load. SIMBAD didn't answer. LAMOST doesn't see the sky south of about -10 degrees, where 14 of the 39 lie."
+  result: "21 of 60 known or suspected as odd, 39 in none of these 38 lists. The last answer came on 28 December 2026 at 22:43 UTC. Not asked: Xie and Cao 2025, no table found to load. SIMBAD, asked on 29 December 2026, has 35 of the 39 and marks none as odd. LAMOST doesn't see the sky south of about -10 degrees, where 14 of the 39 lie."
 reported_to: "not yet"
 ---
 
@@ -399,7 +399,8 @@ We asked 38 lists for all 60 stars, by place or by number, on 27 and 28 December
 - **Lists asked late still found some.** On 28 December five more of the 60 turned up in Chen 2026, Qin 2019, Flanagan and Ceballos Rastello. More may turn up.
 - **"In none of the lists" is weak where the lists don't look.** 14 of the 39 lie south of about -10 degrees, where LAMOST can't see. Many older lists stop at stars brighter than most of these.
 - **Papers by name:** the index OpenAlex names none for the 39. That says little: of eight others of the 60 that do stand in lists, it found only one.
-- **Not asked:** [Xie and Cao 2025](https://doi.org/10.1093/mnras/staf1962), with stars from LAMOST; we found no table to load. SIMBAD, the largest collection of star names and papers, didn't answer.
+- **Not asked:** [Xie and Cao 2025](https://doi.org/10.1093/mnras/staf1962), with stars from LAMOST; we found no table to load.
+- **SIMBAD,** the largest collection of star names and papers, was asked on 29 December 2026. It has 35 of the 39, but names papers for only 13. It marks none as an odd or magnetic star, and no title speaks of that. One star, TYC 7460-377-1, stands in a list of 1999 of stars that may be poor in metals (Norris and others, ApJS 123, 639).
 
 ## Who saw it before
 
