@@ -80,6 +80,7 @@ known_check:
     - DESI DR1 (iron & zpix) catalog
     - JPL Horizons (MPC 695) & JPL SBDB (Tholen/SMASS/WISE)
   result: "Inspired by H. Wasserbaech's SDSS DR17 finding sdss-asteroids-in-fibres (SkyDex PR #4029, 2026-12-26; 0/326 shared asteroids). NASA ADS query title:'asteroid' AND title:'DESI' returns 0 papers, 97/98 reflectance targets lack prior Tholen or SMASS taxonomy in JPL SBDB, and no prior DESI DR1 asteroid-in-fibres census or zpix misclassification audit exists on ADS or SkyDex."
+reported_to: "Zenodo v2 https://doi.org/10.5281/zenodo.25739960 (prior v1 https://doi.org/10.5281/zenodo.25672605); Valency Hub v2 https://hub.valency.io/works/W_m4zm74j7"
 ---
 
 ## Summary
@@ -104,3 +105,6 @@ On single-exposure tiles (`TILE_NEXP == 1`), `4.00% (13/325)` of crossed extende
 Enabled by DESI's dual-prism Atmospheric Dispersion Corrector and unrescaled `cframe` calibration ($0.38$--$0.96\,\mu\mathrm{m}$), extracted reflectance slopes $S'$ and $0.9\,\mu\mathrm{m}$ olivine/pyroxene ratios $R(0.90)/R(0.73)$ correlate with WISE/IRAS geometric albedos ($N = 48$) at **$\rho = +0.537$ ($p = 8.29 \times 10^{-5}$, $4.0\sigma$)** and **$\rho = -0.502$ ($p = 2.76 \times 10^{-4}$)**, recovering the Gradie & Tedesco (1982) main-belt gradient (`47.8%, 11/23` inner-belt S/V share vs `14.7%, 5/34` outer belt; `desi_asteroid_reflectance_taxonomy.csv`).
 
 **Open-Access Companion Preprint (v2 PDF):** [Zenodo DOI 10.5281/zenodo.25672605](https://doi.org/10.5281/zenodo.25672605) (Concept DOI: [10.5281/zenodo.25672351](https://doi.org/10.5281/zenodo.25672351))
+
+## Published Paper (Valency Hub)
+The companion paper — *Reflected Sunlight in Public DESI DR1 Fibres: 326 Candidate Asteroid Crossings and 98 Serendipitous Reflectance Spectra* (Mitra & Cao) — is published at [Valency Hub (`W_m4zm74j7`)](https://hub.valency.io/works/W_m4zm74j7) alongside [Zenodo v2 (10.5281/zenodo.25739960)](https://doi.org/10.5281/zenodo.25739960).

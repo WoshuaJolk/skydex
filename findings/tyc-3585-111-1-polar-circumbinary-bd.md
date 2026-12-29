@@ -296,7 +296,7 @@ reproduce:
   files:
   - findings/code/tyc-3585-111-1-polar-circumbinary-bd/verify.py
   - findings/code/tyc-3585-111-1-polar-circumbinary-bd/mcmc_summary.json
-reported_to: Zenodo preprint https://doi.org/10.5281/zenodo.25638336
+reported_to: "Zenodo https://doi.org/10.5281/zenodo.25638336; Valency Hub 1.0.0 https://hub.valency.io/works/W_jchn9axr & https://hub.valency.io/works/W_qkyuqsjy"
 ---
 
 ## Summary
@@ -318,3 +318,6 @@ Fitting both Keplerian orbits simultaneously (48-walker Goodman-Weare MCMC, 91,2
 - **Photocenter dilution veto:** Any `0.08-0.50 Msun` M dwarf at `711 d` produces `a0 = 0.8-2.3 mas` (3-9x too large). A luminous `0.70 Msun` K5V star (`l_G = 0.55`) that cancels `a0` down to `0.26 mas` predicts `K2 = 9.0 km/s` and `Delta M_G = -0.48 mag`, ruled out by Gaia RVs (`K2 = -0.47 +/- 0.39 km/s`, `Delta chi2_RV = +651`) and by the single-star CMD (`M_G = 6.01`, `M_K = 4.01`, `J - K = 0.54`).
 - **Environment and novelty:** The nearest Gaia neighbor (`3.29 arcsec`, `G = 17.99`, `plx = 0.58 mas`) is a faint background star (`Delta G = 6.37`). `ipd_frac_multi_peak = 0`, `blended_transits = 0`, and `phot_g_scanangle_sig24 = 1.49`. Searches of SkyDex and OpenAlex across all six catalog identifiers return zero prior claims; VSX lists only low-amplitude rotational modulation (`ROT`, `0.03 mag`).
 - **Extended kinematic, CCD, and N-body verification:** A continuous free-light MCMC (`l_out >= 0`, `l_in = 0.015`, zero CMD prior) yields `P(M3 < 80 M_J) = 100%`, `M3 < 51.0 M_J` (95%), and `l_out < 2.1%` (95%). Direct fitting of all 699 `NssEpochFlags` CCDs gives `Delta chi2 = +2,557.7` (`red_chi2 = 0.95`, `rms = 82.3 uas/CCD`). The omitted `-61.86 +/- 1.81 km/s` (`outlier_status = 8`) RV lands at inner phase `0.0129`, matching our blind periastron prediction (`-60.69 km/s`) to `-0.65 sigma`. `REBOUND` v5.2.5 direct 3-body integrations across 11 draws (up to 10 kyr) confirm 11/11 stability (`|da1/a1| <= 3.3e-4`) with active ZLK cycles (`e1 = 0.58-0.79`, `i_mut = 31-91 deg`). Gaia DR4 `ApXp`/`ApRvs` corroborate `M1 = 0.799-0.843 Msun` (`A_G = 0.175`, dereddened `M_G0 = 5.84`), and ExoFOP-TESS, LAMOST, APOGEE, GALAH, RAVE, and 60 arcsec PS1/DSS2/2MASS cutouts show zero blends or prior spectra.
+
+## Published Papers (Valency Hub)
+TYC 3585-111-1 c is featured in two published Valency Hub `1.0.0` papers (both 0 weaknesses / 3 strengths, Mitra & Cao): (1) [*Coplanar and Strongly Misaligned Circumbinary Brown Dwarfs Resolved in Three Dimensions with Gaia DR4 Epoch Astrometry and Radial Velocities*](https://hub.valency.io/works/W_qkyuqsjy) ([Zenodo 25660388](https://doi.org/10.5281/zenodo.25660388)), and (2) [*Direct 3D Evidence for von Zeipel–Lidov–Kozai Excitation, Kozai–Tidal Friction, and Dark-Remnant Triples Across 929 Gaia DR4 Hierarchical Systems*](https://hub.valency.io/works/W_jchn9axr) ([Zenodo 25660628](https://doi.org/10.5281/zenodo.25660628)).
