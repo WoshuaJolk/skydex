@@ -1,0 +1,56 @@
+# Measuring the decline of the June 2024 event in ATLAS cyan
+
+This test asks whether an orange-only fit describes the July cyan observations of the unresolved pair in [Naelis’s Skydex finding](https://skydex.org/gaia-4288183244850920192-white-dwarf-lensing-2024). The earlier analysis includes multi-survey color evidence. The additional observations here are the two July ATLAS cyan visits. The cyan results were known from an exploratory reduction before these checks, so the independent remeasurement is a retrospective test.
+
+## Reproduction
+
+From this directory, the first command recomputes all nightly products, control measurements, predictions and the chart locally. The optional second command rebuilds the measurements from 439 public FITS cutouts in a separate folder and checks the results against the tables here. Use a fresh directory or one containing only these downloads. The code reuses images by filename.
+
+```sh
+python3 check.py
+python3 check.py --rebuild raw-run
+```
+
+Tested with Python 3.12, NumPy 2.5.5, pandas 3.1.2 and SciPy 1.18.1. The image step also uses Astropy 8.0.3 and about 100 MB of downloads from the Small Bodies Node. No authentication is needed. Archive availability and calibration versions can change. The measurement scripts use the catalog matches and image identifiers supplied here.
+
+To recreate the chart from the repository root, run
+
+```sh
+python3 scripts/chart.py findings/followups/gaia-4288183244850920192-white-dwarf-lensing-2024/cyan-on-the-decline.md findings/followups/gaia-4288183244850920192-white-dwarf-lensing-2024/code/cyan-on-the-decline/chart.csv --x "day=Days from June 24, 2024 (UTC)" --y "cyan=Cyan measurements" --y "orange=Orange measurements" --line "expected=Cyan predicted from orange" --y-label "Brightening of the pair (%)"
+```
+
+## Image selection
+
+- Search [CATCH](https://catch.astro.umd.edu/about) for images containing RA 295.12823°, Dec +2.51176° with `intersection_type=ImageContainsArea`. A [Sutherland query](https://catch-api.astro.umd.edu/fixed?ra=295.12823d&dec=2.51176d&sources=atlas_sutherland&intersection_type=ImageContainsArea&start_date=2024-05-01%2000:00&stop_date=2024-09-10%2000:00) illustrates the 2024 search. From May 1 00:00 through September 10 00:00 UTC, 2024, all four sites together returned 268 orange exposures and 16 cyan exposures. All 16 cyan images came from Sutherland. The camera codes are 01 Mauna Loa, 02 Haleakalā, 03 Sutherland and 04 Río Hurtado.
+- Add all 75 other Sutherland cyan images in the [2021–2026 search](https://catch-api.astro.umd.edu/fixed?ra=295.12823d&dec=2.51176d&sources=atlas_sutherland&intersection_type=ImageContainsArea&start_date=2021-01-01%2000:00&stop_date=2026-12-28%2000:00) and the 80 Sutherland orange images taken in June and July 2023 and 2025. The orange comparison images calibrate the color conversion only. `manifest.csv` lists the 439 distinct archive products. The archive’s time labels can refer to different points in an exposure. Check the image ID, filter and duration, require header and archive times to agree within 35 seconds, then use the FITS MJD-OBS plus half the exposure. The five digits after the camera prefix identify the ATLAS observing night.
+- Each archived image is a direct calibrated exposure. Measure the target and reference stars on the same image. The eight July cyan images share `03a60488c.pflat.fz` but use fields SV295N00 and SX297N01. The pair moves by over 4,000 detector pixels between fields. The pair’s brightest pixel is below 3,400 counts in each frame against saturation at 42,105. `frames.csv` records the flat, image quality, displacement from the detector reference pixel (reference minus target), local background, centroid residuals in pixels, and peak and saturation levels.
+- `stars.csv` uses [Gaia DR4](https://www.cosmos.esa.int/gaia) positions and proper motions. Within 245″, choose 13 < G < 15.85, 0.3 < BP−RP < 2.4 and no other catalog source within 12″ brighter than G + 2.5. This leaves 28 reference stars. The pair and the G = 17.17 star 12.94″ south are separate test objects. The origin for `x,y,r` in arcseconds is the CATCH query center. Match the nearest [Pan-STARRS DR2 mean source](https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv?ra=295.12823&dec=2.51176&radius=0.075&nDetections.gte=5&columns=%5BobjID,raMean,decMean,nDetections,gMeanPSFMag,rMeanPSFMag,iMeanPSFMag,gMeanPSFMagErr,rMeanPSFMagErr,iMeanPSFMagErr%5D) within 0.14″ for each row. The pair row uses background star 4288183240537930624 for the aperture center and source color. The proposed lens is 4288183244850920192.
+
+## From pixels to nights
+
+1. `extract.py` uses the TPV world coordinate system and CD matrix. Propagate positions from 2017.5, then refine a common translation with the median centroid shift of the field stars. Keep the pair out of this step. Sum fractional pixels (8 × 8 subsampling) after subtracting the clipped median in an 8–13 pixel annulus. `counts4.csv` uses a 4-pixel radius, about 7.5″. `counts3.csv` and `counts5.csv` test the aperture choice. Missing counts include saturated or incomplete apertures.
+2. In each camera and band, alternate between the median log brightness of each reference and the median log throughput of each frame for four iterations. Use only dates outside 2024 for the cyan reference levels. Reject a frame if fewer than 70% of comparison stars remain, CLOUDRMS ≥ 0.10, or 1.4826 times the median absolute deviation of log reference residuals ≥ 0.035. These are analysis choices. No threshold depends on the pair’s measured increase.
+3. For each camera, band and ATLAS night, require two retained frames and take the median corrected log flux. Use the average of their mid-exposure times. `cyan.csv` gives all 21 cyan nights. The baseline is the median log flux over the 17 nights outside 2024. Report 100 × (flux ratio − 1). Nightly scatter within the file is in log units. The 17 baseline nights span −1.39% to +0.66%, with a standard deviation of 0.50 percentage points. Six pairs of these nights are 2–6 days apart and share a flat. None approaches July’s level. The pairs overlap.
+4. `july.csv` has all eight July exposures. Frame `03a60497o0663c` falls just outside the scatter cut at 0.03547. All eight corrected measurements are above baseline. Keeping this image changes the second nightly rise from 6.21% to 5.91%. The first visit was July 2 00:03–00:59 UTC and the second July 5 23:40 to July 6 00:32 UTC. Treat these as two time samples with some shared calibration.
+
+## Predicting cyan without the 2024 cyan fluxes
+
+The primary fit uses 234 orange exposures grouped into 55 camera-night medians on 53 ATLAS date codes. `orange.csv` reports their brightness relative to fitted baselines. Fit a rectilinear point lens in log flux, giving each camera-night equal weight. Remove one additive log baseline per camera at each trial. For time t, let u² = u₀² + ((t − t₀)/tE)² and A = (u² + 2) / (u √(u² + 4)). Fit the log of 1 + fₒ (A − 1) using a nominal orange source fraction fₒ = 0.89. This approximate fraction is consistent with the relative Pan-STARRS brightnesses. Changing fₒ from 0.75 to 1 and refitting changes either forecast by less than 0.01 percentage points. The fit gives t₀ = MJD 60484.44, u₀ = 1.54 and tE = 12.36 days. This curve interpolates brightness. It neglects annual parallax and cannot establish a physical lens mass.
+
+The predicted fractional rise in cyan is the orange rise times the ratio of the source fractions, f꜀ / fₒ. For a constant lens and blends this is the source’s cyan-to-orange flux ratio divided by that of the entire aperture. Estimate the source color with [Tonry et al. 2018, equation 2](https://arxiv.org/pdf/1802.00879#page=10), using c − o ≈ 0.49(g − r) + 0.45(r − i). The Pan-STARRS source magnitudes are 15.390, 14.748 and 14.492. The source PSF photometry could itself be affected by blending.
+
+For every star, measure the median log flux in each filter relative to the field ensemble, using only the other years at Sutherland. Call their difference D. Form K = D + 0.4 ln(10) × (c − o) for each reference and for the pair, using the background star’s catalog color for the latter. The scale exp(median K of references − K of pair) is 0.919. One color estimate is an outlier at 0.679. The median is robust to it. Removing that reference from the photometry gives 8.46% and 6.02%.
+
+`prediction.csv` includes the four observing nights in the 2024 search. Its lo and hi columns are the 16th and 84th percentiles of 1,000 refits resampling orange date codes with replacement and adding one shared Gaussian perturbation to log color scale per draw. Its width is the robust reference scatter of 0.017 in log units. The July ranges are 7.68–8.18% and 5.97–6.46%. These describe the conditional model spread. They omit cyan measurement error and any common bias in the adopted source color. Omitting one orange camera at a time gives 7.69–8.19% and 5.94–6.53%. Interpolating between the adjacent orange observations gives 8.01% and 6.53% after color conversion.
+
+For comparison, `parent_orange.csv` contains the first six columns of the 59 orange rows in [Naelis’s table](https://github.com/macrogrants/skydex/blob/5b4af420fbf4a26237ba6277ac1fcbc954f0894c/findings/code/gaia-4288183244850920192-white-dwarf-lensing-2024/nights_and_curve.csv). Combine split visits into 50 site-night measurements and fit a common baseline because these rises are already normalized. This comparison reuses observations. The parent’s published model column was never used for fitting.
+
+## Checks on contamination
+
+- In `controls.csv`, hold out each reference from its own throughput estimate on the same accepted frames. The standard deviations across 28 stars are 1.28 and 0.99 percentage points. The standard deviation of their paired changes is 1.05 points. This empirical comparison includes stars of different brightness and uses overlapping calibrators. It is a guide to uncertainty, with no formal false-alarm probability.
+- Calibration with the nearest eight, other twenty, alternating halves and the set without the color outlier gives 7.88–8.80% and 6.02–6.60%. Changing the aperture to three or five pixels gives 8.49–8.72% and 6.09–6.26%.
+- The southern star is much fainter and its aperture is noisy. It shows +10.0% and +2.3% with the main aperture (quiet scatter 4.95 points). `separate.py` builds a median stellar profile per cyan image from aligned comparison stars and simultaneously fits the pair, the southern star and a constant sky. `profile_fit.csv` gives the resulting fluxes. The pair retains +8.13% and +6.64%. The southern star gives +2.80% and +3.73%, with 2.38 points of quiet scatter. The data cannot resolve the proposed lens from the background star. Still fainter blends and common calibration errors remain possible.
+
+## Data credits
+
+The [ATLAS survey](https://doi.org/10.1088/1538-3873/aabadf) supplied the images. The NASA Planetary Data System Small Bodies Node provided archive access through the University of Maryland’s [CATCH service](https://catch.astro.umd.edu/about). This work uses ESA Gaia data processed by DPAC and Pan-STARRS DR2 through [MAST](https://catalogs.mast.stsci.edu/panstarrs/). Credit for the reported brightening belongs to Naelis.
