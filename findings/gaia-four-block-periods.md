@@ -1,8 +1,8 @@
 ---
 id: gaia-four-block-periods
-name: 126 Gaia variable candidates with cycles from 44.09 s to 107.72 min
-short_description: Two stars brighten every 55.85 minutes. Both vary more in green than in red, but their waves have different shapes.
-claim: Gaia DR4 1844934228843660544 and 1991928178879112960 show nearly identical 55.85-minute periods. In each field the same cycle leads separate searches of green and red ZTF data.
+name: 255 Gaia variable candidates with cycles from 44.09 s to 107.72 min
+short_description: Four stars show a second rhythm in Gaia and TESS. One beats every 55 and 70 minutes.
+claim: I measure candidate periods for 129 additional Gaia variables, bringing the sample to 255. Independent TESS or ZTF searches recover 45 of the added periods, with evidence for a second signal in four fields.
 claim_type: candidate sample
 kind: periodic variability screen
 uat:
@@ -10,7 +10,7 @@ uat:
 moving: false
 discoverer: Xinghang Yu (@bestdo77)
 discovered_date: '2026-12-27'
-batch_count: 126
+batch_count: 255
 coords:
   ra_deg: 209.67024
   dec_deg: -68.46986
@@ -141,6 +141,135 @@ identifiers:
 - Gaia DR4 3059693023309271296
 - Gaia DR4 3117403609810566144
 - Gaia DR4 6418346522389501056
+- Gaia DR4 5052293179884790784
+- Gaia DR4 2599505458138762880
+- Gaia DR4 5082693263345967104
+- Gaia DR4 2381921414195347200
+- Gaia DR4 1217780462876211456
+- Gaia DR4 2556024068227331200
+- Gaia DR4 1322632159442647424
+- Gaia DR4 1374730452044105728
+- Gaia DR4 3818310970792160000
+- Gaia DR4 6617549029716839040
+- Gaia DR4 2417937811643864320
+- Gaia DR4 757880759297583744
+- Gaia DR4 4556724906784312448
+- Gaia DR4 1658585699631007232
+- Gaia DR4 6539183812348891648
+- Gaia DR4 2523902484561630208
+- Gaia DR4 1685591461850777984
+- Gaia DR4 2118122603027201280
+- Gaia DR4 825845485725142272
+- Gaia DR4 2725721623411149056
+- Gaia DR4 4701613528275593856
+- Gaia DR4 4432303243274450304
+- Gaia DR4 6369807520718828672
+- Gaia DR4 4922422852140729856
+- Gaia DR4 6404714403561043200
+- Gaia DR4 3635770737543661184
+- Gaia DR4 4910456970174664064
+- Gaia DR4 2406203132062245504
+- Gaia DR4 3968569714447767296
+- Gaia DR4 1318854851668927616
+- Gaia DR4 733878210009340160
+- Gaia DR4 732558418098873728
+- Gaia DR4 6842772166916944256
+- Gaia DR4 1160019779877616384
+- Gaia DR4 3645906340671090432
+- Gaia DR4 6885649650067030912
+- Gaia DR4 6474353931011339520
+- Gaia DR4 6340513193764568448
+- Gaia DR4 4919520618185115520
+- Gaia DR4 1153120550571801088
+- Gaia DR4 2294695958469670016
+- Gaia DR4 3721011712221489536
+- Gaia DR4 2383401185047518976
+- Gaia DR4 2336439772115347840
+- Gaia DR4 6252972624882824704
+- Gaia DR4 6275051157664602880
+- Gaia DR4 6345265660977169152
+- Gaia DR4 6588020515378005632
+- Gaia DR4 6324244342979598592
+- Gaia DR4 2619263304132552704
+- Gaia DR4 3508814901592582400
+- Gaia DR4 4914636003417067648
+- Gaia DR4 1363749187038083712
+- Gaia DR4 1181229359176944000
+- Gaia DR4 1362283980420520320
+- Gaia DR4 6849938547486810880
+- Gaia DR4 4807644902036917888
+- Gaia DR4 1204109616333795072
+- Gaia DR4 6304152245450469888
+- Gaia DR4 6671072809081632768
+- Gaia DR4 1669368060408151808
+- Gaia DR4 2771026725155472640
+- Gaia DR4 5206218378205740288
+- Gaia DR4 3857825936930709248
+- Gaia DR4 3603260854474148480
+- Gaia DR4 1424235520704770432
+- Gaia DR4 5096055731237801728
+- Gaia DR4 1158931332085893120
+- Gaia DR4 4737772892300111616
+- Gaia DR4 6839744764729115008
+- Gaia DR4 1653992803338866304
+- Gaia DR4 5146489882927431040
+- Gaia DR4 1257154347926985472
+- Gaia DR4 1165142786804337024
+- Gaia DR4 6261084787313604096
+- Gaia DR4 1016230532575595520
+- Gaia DR4 3304671811776083072
+- Gaia DR4 3561901045264837888
+- Gaia DR4 3494980777572967040
+- Gaia DR4 1564496508207824640
+- Gaia DR4 6174231198437887232
+- Gaia DR4 6366746750930315008
+- Gaia DR4 4594022707726241536
+- Gaia DR4 1213202199535989248
+- Gaia DR4 328469890388577280
+- Gaia DR4 3610607825531121408
+- Gaia DR4 3472760231690724736
+- Gaia DR4 1359448339929787392
+- Gaia DR4 1774002088033956736
+- Gaia DR4 6860702968183391488
+- Gaia DR4 298527238122137984
+- Gaia DR4 1880594006566252160
+- Gaia DR4 4781473566061744256
+- Gaia DR4 681179957719783808
+- Gaia DR4 3660563517864114944
+- Gaia DR4 6340804667425891584
+- Gaia DR4 736048233646184448
+- Gaia DR4 1188190955703586560
+- Gaia DR4 1777211047079635072
+- Gaia DR4 6311383870865750144
+- Gaia DR4 6670613144501784192
+- Gaia DR4 4906711685676499968
+- Gaia DR4 3458764513821917952
+- Gaia DR4 6860578276693210880
+- Gaia DR4 1388856771279843456
+- Gaia DR4 6473430817984830720
+- Gaia DR4 6775107053113143936
+- Gaia DR4 6252456537312467072
+- Gaia DR4 3475572748074760448
+- Gaia DR4 3517600480535042176
+- Gaia DR4 6678458748377471104
+- Gaia DR4 1407552145444051200
+- Gaia DR4 6752252844936873856
+- Gaia DR4 2403008054351628288
+- Gaia DR4 6251092455699702656
+- Gaia DR4 6168373584600594816
+- Gaia DR4 1741814988937757056
+- Gaia DR4 6464219693682114176
+- Gaia DR4 6294617688635456256
+- Gaia DR4 6482606281175867520
+- Gaia DR4 1583815266809416192
+- Gaia DR4 4388991929772091008
+- Gaia DR4 4390605810976660224
+- Gaia DR4 6480562800158524544
+- Gaia DR4 3822578755239620992
+- Gaia DR4 6672345528150899328
+- Gaia DR4 1767427558254691584
+- Gaia DR4 5209401709181214976
+- Gaia DR4 6692306650654054528
 summary_rows:
 - label: Two separate fields
   value: 55.85 min each
@@ -201,24 +330,74 @@ reproduce:
     label: Derived Gaia G photometry 1
   - path: findings/code/gaia-four-block-periods/visits2.csv
     label: Derived Gaia G photometry 2
+  - path: findings/code/gaia-four-block-periods/extension_ztf_pairs.csv
+    label: Two candidate pairs in ZTF g and r
+  - path: findings/code/gaia-four-block-periods/extension.csv
+    label: 129 additional fields, periods and four-block tests
+  - path: findings/code/gaia-four-block-periods/extension_readme.md
+    label: Selection, column definitions, data access and limitations
+  - path: findings/code/gaia-four-block-periods/extension_check.py
+    label: Repeat the four-block tests and two-frequency fits
+  - path: findings/code/gaia-four-block-periods/extension_g1.csv
+    label: Gaia relative brightness, extension part 1
+  - path: findings/code/gaia-four-block-periods/extension_g2.csv
+    label: Gaia relative brightness, extension part 2
+  - path: findings/code/gaia-four-block-periods/extension_external.csv
+    label: All 115 external comparisons, including disagreements
+  - path: findings/code/gaia-four-block-periods/tess_6252972624882824704.csv
+    label: Reduced TESS photometry for Gaia 6252972624882824704
+  - path: findings/code/gaia-four-block-periods/tess_3304671811776083072.csv
+    label: Reduced TESS photometry for Gaia 3304671811776083072
+  - path: findings/code/gaia-four-block-periods/tess_6174231198437887232.csv
+    label: Reduced TESS photometry for Gaia 6174231198437887232
+  - path: findings/code/gaia-four-block-periods/tess_1322632159442647424.csv
+    label: Reduced TESS photometry for Gaia 1322632159442647424
+credit:
+  observed_by: ESA Gaia / DPAC, NASA TESS and ZTF
+  measured_by: Xinghang Yu
+  found_by: Xinghang Yu (@bestdo77)
 data:
-  survey: Gaia
-  release: Gaia DR4
-  usage_rules: Derived measurements with attribution to ESA Gaia and DPAC.
+  survey: Gaia, TESS and ZTF
+  release: Gaia DR4, TESS full-frame images via MAST and ZTF light curves via IRSA
+  usage_rules: Derived measurements with survey attribution. See the extension notes for archive links.
 known_check:
   sources:
   - SkyDex
   - Selected Zenodo tables
   - Project literature and catalogue matches
-  result: Both Gaia DR4 catalogue searches match three periods. No usable LS or hybrid frequency was available for 25 sources. We report measurements without claiming priority.
+  - Gaia DR4 variability tables, VizieR and selected literature tables
+  result: The original sample excludes three matching periods. The extension omits five more matches to Gaia classifier features. All 129 additions have a Gaia variability flag. SIMBAD did not return reliable results. Priority remains open.
 reported_to: not yet
 ---
 ## Plain-language summary
-Two stars in different parts of the sky brighten and fade almost exactly once every 56 minutes. The first has a sharper wave and a larger swing in green. These stars offer a way to ask whether the same kind of pulsation can produce different wave shapes at nearly the same period.
+In the new sample, one star brightens every 55 minutes while a slower wave repeats every 70 minutes. Both rhythms show up in light from two space telescopes.
+
+In the original sample, two stars in different parts of the sky brighten and fade almost exactly once every 56 minutes. The first has a sharper wave and a larger swing in green. These stars offer a way to ask whether the same kind of pulsation can produce different wave shapes at nearly the same period.
 
 [Compare Gaia and both ZTF colours](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/ztf_folds.webp). We searched 27,482 [ZTF measurements](https://irsa.ipac.caltech.edu/Missions/ztf.html) from 25 fields. The [individual peaks](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/ztf_peaks.csv) and [source index](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/periods.json) include disagreements. [Original report](https://github.com/macrogrants/skydex/pull/4269).
 
-## Results
+## 129 additional variables with 48 to 73 minute cycles
+
+I measured periods for [129 more Gaia variables](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension.csv). Their cycles beat a constant brightness prediction in each of four time blocks, even though nine stars gave competing peaks when I searched the two halves separately. One of those nine, Gaia DR4 6324244342979598592, shows the same 52.5435-minute cycle in all three ZTF filters.
+
+I could compare 68 fields with other telescopes. The strongest peak agreed in 30 fields with TESS and 18 with ZTF, including three with both. The [comparison table](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension_external.csv) retains the failures. The remaining 61 fields have only Gaia evidence here.
+
+### Four candidates for more than one pulsation
+
+Select a source to see each wave after fitting the other. Periods are in minutes.
+
+| Gaia DR4 | Main | Second | What TESS shows |
+|---|---:|---:|---|
+| [6252972624882824704](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair76.webp) | 55.45491 | 69.90237 | Both peaks lead their respective searches in Sector 91. |
+| [3304671811776083072](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair108.webp) | 56.55461 | 57.16070 | Both signals appear in Sectors 32 and 71. The second leads the residual search only in 71. |
+| [6174231198437887232](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair112.webp) | 53.02663 | 52.18624 | Sector 102 supports both. Sector 37 recovers neither. |
+| [1322632159442647424](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/gaia-four-block-periods/pair38.webp) | 51.94705 | 26.83872 | Sector 51 supports both. Sector 78 recovers only the main cycle. |
+
+In the first field, the two Gaia waves span 52.6 and 20.5 millimagnitudes. A star 5.24 arcseconds away shows little variation at the second frequency in Gaia. The two close periods in the second field predict a 3.70-day beat. In 139 ZTF g and 177 r measurements of this star, adding the 57.16070-minute wave reduces the weighted residual sum of squares by 28% and 17%, respectively. The combined ZTF residual peak is slightly offset at 57.16841 minutes. Continuous observations could distinguish separate pulsation modes from changes in amplitude or light from another star.
+
+I compared [10,265 Gaia visits and the external searches](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/extension_readme.md) after excluding five periods already present in Gaia classifier features. All 129 stars carry a Gaia variability flag. For 118, the frequency exceeds the 25 cycles per day limit of the classifier's least-squares search. This explains why that search could miss the period without establishing who measured it first.
+
+## Results from the original fields
 Gaia DR4 1844934228843660544 and 1991928178879112960 each show a 55.85-minute cycle in Gaia and in both ZTF colours. Adding a second harmonic to describe the shape reduces the Gaia prediction error by 31% for the first and 8% for the second. The second field may contain blended light. The similar periods alone do not imply any physical connection.
 
 In 14 of the 25 fields with usable ZTF data, the strongest peaks in both filters fall within one inverse observing span of the Gaia frequency. In the full list, ten fields carry scan-angle warnings and twelve lack the scan statistic.
@@ -233,7 +412,7 @@ Outside those 14 fields, Gaia DR4 3040936763687300352 deserves a fresh timing ch
 
 In two fields, successive cycles may differ. For Gaia DR4 4262578367819550848, a 79.916-minute wave predicts the data 27% better by squared error than identical 39.958-minute cycles. The strongest ZTF peaks differ, at 39.958 minutes in green and 479.56 minutes in red. Blending remains possible. For Gaia DR4 4690504921814411008 the gain depends on the weights. Neither establishes an orbit.
 
-## Methods
+## Methods for the original fields
 We searched the [remaining variations](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/second_wave.csv) from 3 to 100 cycles per day in each of the 14 fields. Only one field had matching strongest residual peaks in all three series within one inverse span for every pair. We used the shorter span in each pair.
 
 For fields where both ZTF colours recover the Gaia frequency within one inverse observing span, we fitted each light curve separately. We included a second harmonic to follow the wave shape and resampled observing dates 400 times to check how the periods depend on the dates used. The [local fits](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/gaia-four-block-periods/local_periods.csv) test the chosen peaks only.
@@ -252,13 +431,13 @@ I thank Haden Wasserbaech (@spartanhaden) for investigating two of the open ques
 
 **Gaia DR4 5751661843066024576.** [His timing analysis](https://skydex.org/gaia-four-block-periods#followup-period-change-seen-by-tess) finds that the observed period shortened by 8.2 ± 1.2 milliseconds between the Gaia and later ZTF measurements. A changing period fitted to those surveys predicts pulse times in four TESS sectors to within 70 seconds. A steady period misses by up to 438 ± 74 seconds. Orbital motion could still mimic an intrinsic change.
 
-## Interpreting the groups
+## Interpreting the original groups
 
 Of the 50 trials between two and eight minutes, 37 have a crowding or attribution flag. The median Gaia magnitude is 20.21. The similar fitted powers could reflect how we selected the sample. We treat these as exploratory unless another survey or other evidence supports them.
 
 Of 43 trials from 48 to 60 minutes, 11 have both ZTF filters here and ten pass the broad two-filter comparison. The close pairs near 55.85 and 55.14 minutes merit checks against nearby control stars. Similar periods alone cannot identify a common mechanism or an instrumental signal.
 
-## Gaia DR4 periods by source
+## Original Gaia DR4 periods by source
 
 Full Gaia IDs and periods follow. Digits reproduce the folds. See the CSV for flags and comparison measurements.
 
@@ -414,3 +593,5 @@ The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data
 2026-12-27. Grouped results by checks and then by gain. Clarified the limits of the four-block test and flagged scan-angle risks, missing values and catalogue periods. Removed 3 previously reported periods from the target list and count. The original measurements remain available as comparisons in the supporting data.
 
 2026-12-29. Added Wasserbaech’s follow-ups on source position and pulse timing. The table retains the original measurements and flags.
+
+2026-12-29. Added 129 fields to the 126 retained in the first sample. The original tables, plots and follow-up credits remain in place.
