@@ -1,0 +1,24 @@
+region,plate,plate_id,ra,dec,group,candidate_a,time_a_ut,hits_a,tested_a,candidate_b,time_b_ut,hits_b,tested_b,supported,median_offset_min,best_other_night,result
+N571,ST187,03O6,283.72104,6.2154717,wrong month,corrected,1982-07-25T06:30,2,5,recorded,1982-06-25T06:30,0,2,corrected,0.05,0,confirmed
+N460,ST195,03QN,337.74071,18.653761,wrong month,corrected,1982-07-25T10:26,0,1,recorded,1982-06-25T10:26,0,1,,,,unresolved
+N345,ST267,01H2,346.17549,30.784264,wrong month,corrected,1982-10-18T04:56,3,5,recorded,1982-11-18T04:56,0,0,corrected,-1.32,0,confirmed
+N483,ST357,02UW,116.00452,11.692177,wrong month,corrected,1982-12-17T09:22,5,5,recorded,1982-11-17T09:22,0,5,corrected,-1.47,1,confirmed
+N183,ST534,00TC,289.96719,48.258866,wrong month,corrected,1983-06-14T09:03,0,0,recorded,1983-05-14T09:03,0,0,,,,unresolved
+N255,ST781,02TL,107.33821,35.810651,swapped timestamps,corrected,1983-11-07T11:30,5,5,recorded,1984-01-08T11:28,0,5,corrected,0.5,0,confirmed
+N315,ST789,021H,151.5868,29.348199,swapped timestamps,corrected,1984-01-08T11:28,5,5,recorded,1983-11-07T11:30,0,4,corrected,0.23,0,confirmed
+N562,ST147,292,229.84961,5.4601984,wrong hour,corrected,1982-06-24T05:03,5,5,recorded,1982-06-24T09:03,0,5,corrected,-0.28,0,confirmed
+N299,ST276,00DF,47.671881,30.482356,wrong hour,corrected,1982-10-18T09:09,5,5,recorded,1982-10-18T13:09,0,5,corrected,-0.33,0,confirmed
+N463,ST298,00GP,355.76505,18.780032,wrong hour,corrected,1982-10-21T05:24,5,5,recorded,1982-10-21T09:24,0,5,corrected,-0.11,0,confirmed
+N488,ST924,01X2,145.91988,11.343853,wrong hour,corrected,1985-01-18T08:37,5,5,recorded,1985-01-18T06:37,0,5,corrected,1.04,0,confirmed
+N569,ST154,02V7,271.76534,6.0329896,out of sequence,corrected,1982-06-24T08:22,0,1,recorded,1982-06-24T09:07,0,1,,,,unresolved
+N453,ST144,03OV,295.62786,18.314194,placeholder,corrected,1982-06-23T09:31,1,1,next_day,1982-06-24T09:31,0,1,corrected,2.74,0,provisional
+N558,ST854,019P,205.75889,5.2242461,epoch mismatch,recorded,1984-03-03T10:43,0,5,epoch_1982,1982-01-25T10:43,0,5,,,,unresolved
+N269,ST833,01QW,204.53556,35.239924,epoch mismatch,recorded,1984-03-01T11:07,0,3,epoch_1982,1982-01-25T11:07,0,0,,,,unresolved
+N466,ST584,028Y,13.854943,12.793919,suspect label,recorded,1982-10-17T06:28,5,5,next_day,1982-10-18T06:28,0,5,recorded,0.96,0,confirmed
+N240,ST240,036Q,1.9229987,36.745864,suspect label,recorded,1982-10-21T05:50,1,2,next_day,1982-10-22T05:50,0,0,recorded,0.59,0,provisional
+N471,ST255,00GT,43.92579,12.643863,control,recorded,1982-10-17T08:56,5,5,next_day,1982-10-18T08:56,0,5,recorded,-0.53,0,confirmed
+N427,ST839,01G6,139.99802,17.421007,control,recorded,1984-03-02T06:11,5,5,next_day,1984-03-03T06:11,0,5,recorded,0.91,0,confirmed
+N612,ST645,515,352.8909,3.6454752,control,recorded,1983-09-06T08:29,5,5,next_day,1983-09-07T08:29,0,5,recorded,0.21,0,confirmed
+N531,ST315,00ZU,43.937769,6.5419928,control,recorded,1982-11-18T06:39,4,4,next_day,1982-11-19T06:39,0,4,recorded,0.55,0,confirmed
+N365,ST393,00EL,112.59623,23.600469,control,recorded,1983-01-13T07:54,4,5,next_day,1983-01-14T07:54,0,5,recorded,0.69,0,confirmed
+N430,ST344,026A,157.98602,17.180436,control,recorded,1982-12-16T12:25,5,5,next_day,1982-12-17T12:25,0,5,recorded,-0.39,0,confirmed
