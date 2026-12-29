@@ -1,0 +1,38 @@
+{
+  "date_utc": "2026-12-29",
+  "skybot_2026_12_29": {
+    "2020-10-18": {
+      "status": "ok_no_match",
+      "http": 200,
+      "complete": true,
+      "matches_120as": [],
+      "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459140.594524&-ra=354.314763&-dec=-4.214791&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexLocal"
+    },
+    "2021-09-09": {
+      "status": "ok_no_match",
+      "http": 200,
+      "complete": true,
+      "matches_120as": [],
+      "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459466.632470&-ra=356.443090&-dec=-3.294677&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexLocal"
+    },
+    "2021-10-06": {
+      "status": "ok_match",
+      "http": 200,
+      "complete": true,
+      "matches_120as": [
+        {
+          "num": "470377",
+          "name": "2007 TR178",
+          "class": "MB>Middle",
+          "mv": "20.7",
+          "sep_as": 54.819,
+          "dra_ashr": "-32.9595",
+          "ddec_ashr": "0.405"
+        }
+      ],
+      "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459493.584860&-ra=355.934032&-dec=-3.511822&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexLocal"
+    }
+  },
+  "jpl_sb_ident_2020_10_18": "HTTP 200 ok_no_match (77.1s)",
+  "nearby_excluded": "(470377) 2007 TR178 (MB>Middle, 2021-10-06, sep=54.8\", dv=30.3\"/h)"
+}

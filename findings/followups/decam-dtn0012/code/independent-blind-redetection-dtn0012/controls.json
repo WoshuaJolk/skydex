@@ -1,0 +1,51 @@
+{
+  "date_utc": "2026-12-29",
+  "per_night_controls": {
+    "2020-10-18": {
+      "n_frames": 15,
+      "z_mf_center": 7.14,
+      "z_mf_peak_r4": 7.42,
+      "split_a_z": 4.72,
+      "split_b_z": 5.13,
+      "rev_vel_z_center": -0.9,
+      "static_z_center": -0.11,
+      "witness_max_z": [
+        0.93,
+        0.97,
+        2.29,
+        1.77
+      ]
+    },
+    "2021-09-09": {
+      "n_frames": 16,
+      "z_mf_center": 5.42,
+      "z_mf_peak_r4": 5.53,
+      "split_a_z": 3.84,
+      "split_b_z": 3.97,
+      "rev_vel_z_center": 0.32,
+      "static_z_center": -0.11,
+      "witness_max_z": [
+        1.98,
+        2.48,
+        0.87,
+        3.3
+      ]
+    },
+    "2021-10-06": {
+      "n_frames": 16,
+      "z_mf_center": 6.69,
+      "z_mf_peak_r4": 6.69,
+      "split_a_z": 4.43,
+      "split_b_z": 4.97,
+      "rev_vel_z_center": -0.2,
+      "static_z_center": 0.29,
+      "witness_max_z": [
+        2.07,
+        1.58,
+        2.06,
+        3.01
+      ]
+    }
+  },
+  "note": "Independent blind shift-and-stack re-detection on 3/3 overlapping DECam VR nights; raw ori not newly fetched due to NOIRLab archive timeout on 2026-12-29 UTC."
+}

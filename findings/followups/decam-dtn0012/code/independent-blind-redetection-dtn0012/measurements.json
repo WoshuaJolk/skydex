@@ -1,0 +1,182 @@
+{
+  "parent_finding": "decam-dtn0012",
+  "target": "DTN0012",
+  "epochs_compared": [
+    {
+      "epoch": "E0",
+      "skx_obsTime": "2020-10-18T02:16:06.90Z",
+      "dtn_mid_obsTime": "2020-10-18T02:14:53.365Z",
+      "dt_sec": 73.54,
+      "skx_ra_dec": [
+        354.3147628,
+        -4.2147906
+      ],
+      "dtn_mid_ra_dec": [
+        354.3147654,
+        -4.2147684
+      ],
+      "dtn_interp_ra_dec": [
+        354.3147516,
+        -4.2147741
+      ],
+      "dRA_arcsec": 0.0401,
+      "dDec_arcsec": -0.0595,
+      "sep_raw_arcsec": 0.0805,
+      "sep_interp_arcsec": 0.0717,
+      "skx_rate_ashr": [
+        -2.45,
+        -0.97
+      ],
+      "dtn_rate_ashr": [
+        -2.418,
+        -0.999
+      ]
+    },
+    {
+      "epoch": "E1",
+      "skx_obsTime": "2021-09-09T03:10:45.43Z",
+      "dtn_mid_obsTime": "2021-09-09T03:12:00.889Z",
+      "dt_sec": -75.46,
+      "skx_ra_dec": [
+        356.4430896,
+        -3.2946772
+      ],
+      "dtn_mid_ra_dec": [
+        356.4430836,
+        -3.2947358
+      ],
+      "dtn_interp_ra_dec": [
+        356.4431001,
+        -3.2947295
+      ],
+      "dRA_arcsec": -0.0378,
+      "dDec_arcsec": 0.1882,
+      "sep_raw_arcsec": 0.2121,
+      "sep_interp_arcsec": 0.192,
+      "skx_rate_ashr": [
+        -2.98,
+        -1.22
+      ],
+      "dtn_rate_ashr": [
+        -2.832,
+        -1.084
+      ]
+    },
+    {
+      "epoch": "E2",
+      "skx_obsTime": "2021-10-06T02:02:11.93Z",
+      "dtn_mid_obsTime": "2021-10-06T02:03:25.832Z",
+      "dt_sec": -73.9,
+      "skx_ra_dec": [
+        355.9340322,
+        -3.5118219
+      ],
+      "dtn_mid_ra_dec": [
+        355.9340377,
+        -3.5118626
+      ],
+      "dtn_interp_ra_dec": [
+        355.9340533,
+        -3.5118567
+      ],
+      "dRA_arcsec": -0.0757,
+      "dDec_arcsec": 0.1254,
+      "sep_raw_arcsec": 0.1478,
+      "sep_interp_arcsec": 0.1464,
+      "skx_rate_ashr": [
+        -2.7,
+        -1.0
+      ],
+      "dtn_rate_ashr": [
+        -2.725,
+        -1.031
+      ]
+    }
+  ],
+  "per_night_stacks": {
+    "2020-10-18": {
+      "ccd": 36,
+      "metrics": {
+        "n_frames": 15,
+        "n_nights": 1,
+        "nights": [
+          "2020-10-18"
+        ],
+        "subtraction_mode": "per_night_static_sky_cube",
+        "fwhm_arcsec_med": 1.169,
+        "z_mf_center": 7.14,
+        "z_mf_peak_r4": 7.42,
+        "peak_offset_arcsec": 0.263,
+        "split_a_z": 4.72,
+        "split_b_z": 5.13,
+        "rev_vel_z_center": -0.9,
+        "rev_vel_z_peak": 0.01,
+        "static_z_center": -0.11,
+        "static_z_peak": 1.19,
+        "witness_max_z": [
+          0.93,
+          0.97,
+          2.29,
+          1.77
+        ],
+        "frac_frames_positive": 1.0
+      }
+    },
+    "2021-09-09": {
+      "ccd": 3,
+      "metrics": {
+        "n_frames": 16,
+        "n_nights": 1,
+        "nights": [
+          "2021-09-09"
+        ],
+        "subtraction_mode": "per_night_static_sky_cube",
+        "fwhm_arcsec_med": 1.479,
+        "z_mf_center": 5.42,
+        "z_mf_peak_r4": 5.53,
+        "peak_offset_arcsec": 0.263,
+        "split_a_z": 3.84,
+        "split_b_z": 3.97,
+        "rev_vel_z_center": 0.32,
+        "rev_vel_z_peak": 0.77,
+        "static_z_center": -0.11,
+        "static_z_peak": 1.13,
+        "witness_max_z": [
+          1.98,
+          2.48,
+          0.87,
+          3.3
+        ],
+        "frac_frames_positive": 1.0
+      }
+    },
+    "2021-10-06": {
+      "ccd": 2,
+      "metrics": {
+        "n_frames": 16,
+        "n_nights": 1,
+        "nights": [
+          "2021-10-06"
+        ],
+        "subtraction_mode": "per_night_static_sky_cube",
+        "fwhm_arcsec_med": 1.236,
+        "z_mf_center": 6.69,
+        "z_mf_peak_r4": 6.69,
+        "peak_offset_arcsec": 0.0,
+        "split_a_z": 4.43,
+        "split_b_z": 4.97,
+        "rev_vel_z_center": -0.2,
+        "rev_vel_z_peak": 0.23,
+        "static_z_center": 0.29,
+        "static_z_peak": 2.71,
+        "witness_max_z": [
+          2.07,
+          1.58,
+          2.06,
+          3.01
+        ],
+        "frac_frames_positive": 1.0
+      }
+    }
+  }
+}
