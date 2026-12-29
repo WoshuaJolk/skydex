@@ -1,0 +1,13 @@
+object,statistic,found,masked_unshifted,controls,control_median,control_max,planted_r_mag,planted_recovered,planted_total
+R1400-S140,night-capped,12.53,7.47,20,7.46,9.04,24.83,7,8
+R1400-S140,night-capped,12.53,7.47,20,7.46,9.04,25.13,1,8
+R1400-S140,night-capped,12.53,7.47,20,7.46,9.04,25.43,0,8
+R1400-S140,original,14.86,11.96,40,11.36,12.68,24.83,5,6
+R1400-S140,original,14.86,11.96,40,11.36,12.68,25.23,0,6
+R1400-S068,night-capped,10.01,7.40,40,7.89,8.57,,,
+R1400-S068,night-capped,10.01,7.40,20,7.97,8.51,24.72,6,8
+R1400-S068,night-capped,10.01,7.40,20,7.97,8.51,25.02,1,8
+R1400-S068,night-capped,10.01,7.40,20,7.97,8.51,25.32,0,8
+R1400-S117,night-capped,10.87,8.24,40,7.92,9.43,24.72,6,8
+R1400-S117,night-capped,10.87,8.24,40,7.92,9.43,25.02,1,8
+R1400-S117,night-capped,10.87,8.24,40,7.92,9.43,25.32,0,8
