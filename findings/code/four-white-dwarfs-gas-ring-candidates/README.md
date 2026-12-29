@@ -34,6 +34,9 @@ The same columns for one spectrum per star, the sharpest one. In addition:
 | `lines_move`, `second_night` | Do the lines move between exposures, and was there a second night? |
 | `nameless_check` | Answer of the first agent who measured without names |
 | `others_say` | What others had published or posted about pairs among these stars, with the period where they give one. Not a full search for each pair |
+| `vsx_name`, `vsx_kind`, `vsx_hours` | Name, kind and period in the Variable Star Index, for all 63 stars. We asked by place, within 3 arcseconds. Empty: not listed there, or listed without a period. The kinds are the index's own codes: UG, CV and the like are feeding pairs, E, EA and EW eclipsing pairs, R a star lit by its partner, VAR and WD only say that the light changes |
+| `joce_hours` | Time of the steady change of light in joce's tables on Skydex, found by Gaia number. For J0600-4038 it comes from Gaia's light only, joce's test with TESS didn't confirm it |
+| `simbad_kind` | SIMBAD's word for the star: CV* or CV? a feeding pair, ** a double star, EB* an eclipsing pair, WD* or WD? a white dwarf, HS* a hot small star |
 | `would_be_found_in` | In how many of the 18,839 spectra the rule would find lines of this strength. Only for the rings and candidates |
 
 ## all-stars.csv
@@ -66,7 +69,8 @@ The errors are Sloan's, raised where 1,500 practice stars scatter more.
 - **Lines:** the same three boxes with one fixed width, moved in steps of 20 kilometers a second in each exposure. The smallest error we allow is 15. For J1959+2208 the place depends on the width: a reader got 60 and 64 kilometers a second at our width of 1,000, 32 and 60 at 1,100. Between widths of 1,000 and 1,400 the place wanders from about 90 to -70, but the two nights never differ by more than about 50.
 - **How five pairs were called:** "steady change of light in lists on Skydex" means that a helper saw a narrow peak of hydrogen by eye, and that the star stands in one of joce's tables of steadily changing stars. joce calls them periodic, not proven pairs.
 - **The eight pairs named beforehand:** J2245+2016, J2353-3851, J2026+4116, J1502+3334 and J0644-0045 beat. J0811+0539, J1339+4847 and J1811+4455 don't. The mark was at least four. Without J2245+2016 and J0644-0045, called pairs because of their steady light, it's three of six: still half, but fewer than four. Without all five such stars 6 of 15 clear pairs beat, not 10 of 20. joce had found J1509-0945 in TESS's own light, so its beat tells nothing new.
-- **Beats slower than 8 hours** weren't looked for. By Swan and others 2026 J0811+0539 (9.1 hours), J1811+4455 (8.6), J0253-0130 (10.2) and J0437-0857 (12.5) are such pairs. For J0644-0045 joce gives 14.2 hours, twice our beat of 7.1.
+- **Beats slower than 8 hours** weren't looked for. By Swan and others 2026 J0811+0539 (9.1 hours), J1811+4455 (8.6), J0253-0130 (10.2) and J0437-0857 (12.5) are such pairs. The Variable Star Index has J1106-0105 (9.9), joce's tables J2033-5007 (12.9), and both have J2157-6151 (13.1) and J2013+4002 (16.9). These are all six quiet stars among the 15 "probably pairs" with light from TESS. For J0644-0045 joce gives 14.2 hours, twice our beat of 7.1.
+- **Beats known before.** Of the 19 stars with a beat 13 stand in joce's tables: 12 with the same time to within 0.1 percent, J0644-0045 with twice ours. The Variable Star Index has the time of four more: the same as ours for J2123+0542, twice ours for J0633+0303, J1502+3334 and J2353-3851. J1922+1401 is in Adamane Pallathadka and others 2025. That leaves J1257-2830 (0.69 hours). In a feeding pair or a lit one the light can rise twice in one round, so half a period is no contradiction. For J0934-0251 and J1936-5245 the index has other times than we and joce.
 - **What could be planted and found:** in J1959+2208's light all 180 beats of 2 percent, but only 22 of 180 of 1 percent. For J0039-0356 and J2307-0002 a beat would have to reach 16 percent or more.
 - **"Measured well"** means a noise of 0.75 percent or less in the star's best sector. By the worst sector it would be 10 clear pairs instead of 11, and 6 with a beat instead of 7.
 
@@ -92,6 +96,7 @@ The fits themselves (they need the spectra), the planted rings (84 of 100), the 
 - **White dwarfs:** Gentile Fusillo and others 2021 (doi 10.1093/mnras/stab2672), from ESA's Gaia, processed by DPAC.
 - **Light:** NASA's TESS, light curves of the mission's own pipeline, from the MAST archive. CatWISE2020 (NASA's WISE and NEOWISE). VISTA Hemisphere Survey, release 5.
 - **Lists of others** through VizieR and SIMBAD (CDS, Strasbourg).
+- **Variable stars:** the International Variable Star Index (VSX), operated at AAVSO, Cambridge, Massachusetts, USA (Watson and others 2006), read through VizieR (B/vsx) at its copy at the Center for Astrophysics, Harvard & Smithsonian. joce's tables on Skydex (https://skydex.org/white-dwarf-periodic-candidates-gaia-dr4-ztf-tess), turned into hours by us.
 
 Our tables, program, picture and text: CC BY 4.0.
 

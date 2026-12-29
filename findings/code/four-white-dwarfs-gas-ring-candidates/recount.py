@@ -136,6 +136,18 @@ check("   without the two called pairs because of their steady light", sum(not b
 check("   with a beat", sum(r["tess_beat"] == "yes" and not by_light(r) for r in named), 3)
 slow = [short(r) for r in well if r["tess_beat"] == "no" and "Swan" in r["others_say"] and float(r["others_say"].split(" hours")[0].split()[-1]) > 8]
 check("   quiet, but slower than 8 hours by Swan and others (%s)" % ", ".join(slow), len(slow), 2)
+probable = [r for r in kind("probably a pair") if r["tess_beat"] != "not measured"]
+quiet = [r for r in probable if r["tess_beat"] == "no"]
+
+
+def earlier(r):
+    """All periods in hours that others give for a star."""
+    return [float(r[k]) for k in ("joce_hours", "vsx_hours") if r[k]] + [float(w.split()[-1]) for w in r["others_say"].split(" hours")[:-1]]
+
+
+check("probably pairs with light from TESS", len(probable), 15)
+check("   quiet", len(quiet), 6)
+check("   of these slower than 8 hours by others (%s)" % ", ".join("%s %.1f" % (short(r), min(earlier(r))) for r in quiet if earlier(r)), sum(bool(earlier(r)) and min(earlier(r)) > 8 for r in quiet), 6)
 rings = kind("listed ring") + kind("known to")
 check("known rings with light from TESS", sum(r["tess_beat"] != "not measured" for r in rings), 6)
 check("   with a beat", sum(r["tess_beat"] == "yes" for r in rings), 0)
@@ -148,7 +160,28 @@ second = [r for r in lines if r["second_night"] == "yes"]
 check("   of these with a second night", len(second), 10)
 check("   noticed", sum(r["lines_move"] == "yes" for r in second), 3)
 
-print("\n7. HOW COMMON?")
+print("\n7. WHAT OTHERS HAD BEFORE")
+check("stars in the Variable Star Index", sum(bool(r["vsx_name"]) for r in HITS), 39)
+check("   with a period", sum(bool(r["vsx_hours"]) for r in HITS), 30)
+check("   feeding pairs", sum(bool(r["vsx_name"]) for r in kind("pair: the white dwarf feeds")), 16)
+check("   probably pairs", sum(bool(r["vsx_name"]) for r in kind("probably a pair")), 15)
+check("   candidates and known rings, also in joce's tables", sum(bool(r["vsx_name"] or r["joce_hours"]) for r in FOUR + kind("tentative") + rings), 0)
+check("stars in joce's tables", sum(bool(r["joce_hours"]) for r in HITS), 19)
+check("   of the five called pairs because of them", sum(bool(r["joce_hours"]) for r in HITS if by_light(r)), 5)
+check("stars that SIMBAD calls a pair", sum(r["simbad_kind"] in ("CV*", "CV?", "**", "EB*") for r in HITS), 23)
+check("pairs and probably pairs of which others had written, or known their change of light", sum(bool(r["others_say"]) for r in kind("pair") + kind("probably a pair")), 44)
+beats = [r for r in light + probable if r["tess_beat"] == "yes"]
+ratio = {r["star"]: [h / float(r["beat_hours"]) for h in earlier(r)] for r in beats}
+same = [s for s in ratio if any(abs(q - 1) < 0.002 for q in ratio[s])]
+twice = [s for s in ratio if s not in same and any(abs(q - 2) < 0.006 for q in ratio[s])]
+check("pairs or probably pairs with a beat", len(beats), 19)
+check("   same time by others", len(same), 14)
+check("   twice our time by others", len(twice), 4)
+check("   no earlier time (%s)" % ", ".join(s for s in ratio if s not in same + twice), len(beats) - len(same) - len(twice), 1)
+near = [r for r in beats if r["joce_hours"] and abs(float(r["joce_hours"]) / float(r["beat_hours"]) - 1) < 0.0011]
+check("   in joce's tables with the same time to within 0.1 percent", len(near), 12)
+
+print("\n8. HOW COMMON?")
 rings = [r for r in FOUR + kind("tentative") + kind("listed ring") if float(r["three_lines_angstrom"]) >= 15]
 rate = sum(1000 / float(r["would_be_found_in"]) for r in rings)
 low, high, _ = poisson_limits(len(rings))
