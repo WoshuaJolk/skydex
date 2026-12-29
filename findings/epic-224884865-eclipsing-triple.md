@@ -6,6 +6,7 @@ claim: "The unseen companion of the giant star EPIC 224884865 (Gaia DR4 41166476
 claim_type: new discovery
 status: candidate
 kind: hierarchical-triple-star
+topic: stars-transients
 uat:
   - Multiple stars
   - Eclipsing binary stars
