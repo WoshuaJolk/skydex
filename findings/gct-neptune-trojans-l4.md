@@ -2,7 +2,7 @@
 id: gct-neptune-trojans-l4
 name: "7 L4 Neptune Trojans in the GCT catalogue"
 batch_count: 7
-short_description: "Seven objects share Neptune's orbit, 60° ahead of it; most of them can stay there for a billion years"
+short_description: "Seven Neptune Trojans found in archival images"
 claim: "Seven objects of the GCT survey are Neptune Trojans around L4. In integrations of one billion years, five of them keep all their test orbits at L4; GCT0015 keeps 24 of 25 and GCT0339 17 of 25."
 claim_type: measurement
 status: candidate
@@ -125,3 +125,4 @@ The high share of inclined orbits is not a measurement of the real population. T
 The MPC orbit of 2026 WM7 (GCT0044) still uses only the eight days of its discovery, so it does not look like a Trojan there. With all the observations, over 17 years, it clearly is one.
 
 ## Corrections
+- 2026-12-29: shorter title.
