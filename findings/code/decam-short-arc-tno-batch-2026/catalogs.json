@@ -1,0 +1,168 @@
+{
+  "checked_utc": "2026-12-29",
+  "sources": [
+    "MPCORB.DAT.gz (1.60M objects, local DE440s propagation)",
+    "mpc_distant.txt (10,376 objects)",
+    "jpl_sbdb_tno_cen.json (10,447 objects)",
+    "MPC ITF 2026-12-23 dump (8,935,202 rows)",
+    "IMCCE SkyBoT (live 2026-12-29 UTC, 5/5 complete)",
+    "JPL sb_ident API (live 2026-12-29 UTC, TNO,CEN,TJN, 5/5 ok_no_match)",
+    "GCT catalog (561 rows, arXiv:2611.14330)",
+    "F. M. Giorgi Zenodo 25157200 (S1/S2/S3, 2,830 rows)",
+    "ATHEON Zenodo 25476979/25476980",
+    "skydex.org/llms.txt + GitHub open PRs (live 2026-12-29 UTC)"
+  ],
+  "jpl_sb_ident_summary": {
+    "total": 5,
+    "ok_no_match": 5,
+    "ok_match": 0,
+    "timeout": 0,
+    "other": 0
+  },
+  "prior_art_summary": {
+    "skydex_llms_txt": {
+      "status": "ok",
+      "http": 200,
+      "lines": 3320,
+      "bytes": 1096046,
+      "keyword_hits": {
+        "Hw1e1YY": 0,
+        "209.7497": 0,
+        "309.5348": 0,
+        "26.3381": 0,
+        "26.5532": 0,
+        "26.3592": 0,
+        "decam-short-arc-tno-batch-2026": 0
+      }
+    },
+    "github_open_prs_count": 0,
+    "github_issue_pr_search": {
+      "Hw1e1YY": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      },
+      "209.7497": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      },
+      "309.5348": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      },
+      "26.3381": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      },
+      "26.5532": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      },
+      "26.3592": {
+        "http": 200,
+        "total_count": 0,
+        "items": []
+      }
+    },
+    "gct_hits": 0,
+    "giorgi_hits": {
+      "giorgi_S1.csv": 0,
+      "giorgi_S2.csv": 0,
+      "giorgi_S3.csv": 0
+    },
+    "atheon_kw_hits": {
+      "hw1e1yy": false,
+      "209.75": false,
+      "309.53": false,
+      "26.34": false,
+      "26.55": false,
+      "26.36": false
+    }
+  },
+  "per_object": {
+    "DEC-SA01": {
+      "mpcorb_1p6m_de440s_kinematic_match": false,
+      "mpc_distant_match": false,
+      "jpl_sbdb_local_match": false,
+      "itf_8p93m_same_epoch_hits_150as": 0,
+      "skybot_2026_12_29": {
+        "status": "ok_match",
+        "matches_120as": [
+          {
+            "num": "146927",
+            "name": "2002 CX276",
+            "class": "MB>Outer",
+            "mv": "20.3",
+            "sep_as": 35.082,
+            "dra_ashr": "-26.8757",
+            "ddec_ashr": "10.584"
+          }
+        ]
+      },
+      "jpl_sb_ident_2026_12_29": "HTTP 200 ok_no_match complete=True (16.3s)",
+      "excluded_nearby": "(146927) 2002 CX276 (MB>Outer, sep=31.6-35.1\", dv=26.5\"/h)"
+    },
+    "DEC-SA02": {
+      "mpcorb_1p6m_de440s_kinematic_match": false,
+      "mpc_distant_match": false,
+      "jpl_sbdb_local_match": false,
+      "itf_8p93m_same_epoch_hits_150as": 0,
+      "skybot_2026_12_29": {
+        "status": "ok_no_match",
+        "matches_120as": []
+      },
+      "jpl_sb_ident_2026_12_29": "HTTP 200 ok_no_match complete=True (4.7s)",
+      "excluded_nearby": "none within 60\" (2025 LF6 rejected: RMS=0.64\", max=3.46\")"
+    },
+    "DEC-SA03": {
+      "mpcorb_1p6m_de440s_kinematic_match": false,
+      "mpc_distant_match": false,
+      "jpl_sbdb_local_match": false,
+      "itf_8p93m_same_epoch_hits_150as": 0,
+      "skybot_2026_12_29": {
+        "status": "ok_no_match",
+        "matches_120as": []
+      },
+      "jpl_sb_ident_2026_12_29": "HTTP 200 ok_no_match complete=True (2.2s)",
+      "excluded_nearby": "none within 60\""
+    },
+    "DEC-SA04": {
+      "mpcorb_1p6m_de440s_kinematic_match": false,
+      "mpc_distant_match": false,
+      "jpl_sbdb_local_match": false,
+      "itf_8p93m_same_epoch_hits_150as": 0,
+      "skybot_2026_12_29": {
+        "status": "ok_match",
+        "matches_120as": [
+          {
+            "num": "588562",
+            "name": "2008 GE135",
+            "class": "MB>Outer",
+            "mv": "21.2",
+            "sep_as": 59.035,
+            "dra_ashr": "-27.3941",
+            "ddec_ashr": "-15.033"
+          }
+        ]
+      },
+      "jpl_sb_ident_2026_12_29": "HTTP 200 ok_no_match complete=True (4.8s)",
+      "excluded_nearby": "(588562) 2008 GE135 (MB>Outer, sep=59.0\", dv=28.2\"/h)"
+    },
+    "DEC-SA05": {
+      "mpcorb_1p6m_de440s_kinematic_match": false,
+      "mpc_distant_match": false,
+      "jpl_sbdb_local_match": false,
+      "itf_8p93m_same_epoch_hits_150as": 0,
+      "skybot_2026_12_29": {
+        "status": "ok_no_match",
+        "matches_120as": []
+      },
+      "jpl_sb_ident_2026_12_29": "HTTP 200 ok_no_match complete=True (3.3s)",
+      "excluded_nearby": "none within 60\""
+    }
+  }
+}
