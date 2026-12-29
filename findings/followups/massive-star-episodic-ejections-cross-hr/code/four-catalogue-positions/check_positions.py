@@ -1,4 +1,8 @@
-"""Compare the 15 positions in catalog_15.csv with Gaia DR4 positions for the source IDs in the same rows."""
+"""Compare the 15 positions in catalog_15.csv with Gaia DR4 positions for the source IDs in the same rows.
+
+The author corrected four rows on 28 December 2026 (commit 89254a7). rows_before_fix.csv keeps those four rows
+as first published (commit 830a1e1), so that the script shows both the error and the fix.
+"""
 import math, pathlib
 import csv, io, time, urllib.parse, urllib.request
 
@@ -33,9 +37,16 @@ def separation(ra1, dec1, ra2, dec2):
     return math.degrees(2 * math.asin(math.sqrt(h))) * 3600
 
 
-print("name                     offset(arcsec)  Gaia RA      Gaia Dec     G: catalogue / Gaia")
-for r in rows:
-    g = gaia_pos[r["gaia_dr4_source_id"]]
-    ra, dec = float(g["ra"]), float(g["dec"])
-    off = separation(float(r["ra_deg"]), float(r["dec_deg"]), ra, dec)
-    print(f"{r['name']:24s} {off:12.2f}   {ra:11.6f} {dec:11.6f}   {r['G_mag']} / {float(g['phot_g_mean_mag']):.2f}")
+def compare(title, table):
+    print(title)
+    print("name                     offset(arcsec)  Gaia RA      Gaia Dec     G: catalogue / Gaia")
+    for r in table:
+        g = gaia_pos[r["gaia_dr4_source_id"]]
+        ra, dec = float(g["ra"]), float(g["dec"])
+        off = separation(float(r["ra_deg"]), float(r["dec_deg"]), ra, dec)
+        print(f"{r['name']:24s} {off:12.2f}   {ra:11.6f} {dec:11.6f}   {r['G_mag']} / {float(g['phot_g_mean_mag']):.2f}")
+
+
+before = pathlib.Path(__file__).with_name("rows_before_fix.csv")
+compare("FOUR ROWS AS FIRST PUBLISHED", list(csv.DictReader(before.open())))
+compare("ALL 15 ROWS IN THE CURRENT TABLE", rows)

@@ -1,18 +1,20 @@
 ---
 parent: massive-star-episodic-ejections-cross-hr
 id: four-catalogue-positions
-title: "Four of the 15 catalogue positions miss their star; the Gaia IDs are right"
+title: "Four of the 15 catalogue positions missed their star; now fixed"
 kind: correction
 author: "Parithosh (@parithosh), with AI models (GPT-6.2 Sol, Claude Opus 5.6)"
 date: 2026-12-25
-summary: "In catalog_15.csv, the positions of WS1, SP77 45-62, WRAY 17-96 and WR 112 lie 1.33 degrees, 118, 86 and 20 arcseconds from the Gaia DR4 stars named in the same rows. Corrected positions are given here."
+summary: "Fixed by the author on 28 December 2026. In catalog_15.csv as first published, the positions of WS1, SP77 45-62, WRAY 17-96 and WR 112 lay 1.33 degrees, 118, 86 and 20 arcseconds from the Gaia DR4 stars named in the same rows."
 reproduce:
   command: python3 findings/followups/massive-star-episodic-ejections-cross-hr/code/four-catalogue-positions/check_positions.py
   files:
     - path: findings/followups/massive-star-episodic-ejections-cross-hr/code/four-catalogue-positions/check_positions.py
       label: "Compares each listed position with Gaia DR4"
     - path: findings/followups/massive-star-episodic-ejections-cross-hr/code/four-catalogue-positions/output.txt
-      label: "Output of the script on 25 December 2026"
+      label: "Output of the script on 29 December 2026"
+    - path: findings/followups/massive-star-episodic-ejections-cross-hr/code/four-catalogue-positions/rows_before_fix.csv
+      label: "The four rows as first published"
   data_inputs: "Gaia DR4 gaia_source; the entry's catalog_15.csv"
 evidence:
   - label: "Positions that differ"
@@ -22,6 +24,8 @@ evidence:
   - label: "Gaia IDs and magnitudes"
     value: "15 of 15 agree"
 ---
+
+**Update, 29 December 2026: fixed.** The author corrected all four positions on 28 December. All 15 now agree with Gaia DR4. We also checked the author's statement that the light curves were taken at the true positions: the deposited Gaia data of WS1, SP77 45-62 and WR 112, and the WISE data of WS1, match the archives there. The text below describes the table as first published; the script checks those four rows and the corrected table.
 
 AI models did this check for Parithosh. Two models worked separately from the public data.
 
