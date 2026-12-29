@@ -1,0 +1,24 @@
+target,filter,wavelength_um,excess_flux_njy,flux_err_njy,snr
+RXCJ0018c (Dec 2026 active),F150W,1.501,72.9,8.7,8.4
+RXCJ0018c (Dec 2026 active),F200W,1.989,75.0,10.4,7.2
+RXCJ0018c (Dec 2026 active),F277W,2.762,50.3,11.2,4.5
+RXCJ0018c (Dec 2026 active),F356W,3.568,73.7,8.8,8.4
+RXCJ0018c (Dec 2026 active),F444W,4.421,55.0,11.7,4.7
+A2744b (F200W dropout),F150W,1.501,0.5,2.71,0.2
+A2744b (F200W dropout),F200W,1.989,3.99,2.4,1.7
+A2744b (F200W dropout),F277W,2.762,20.19,2.17,9.3
+A2744b (F200W dropout),F356W,3.568,35.89,2.1,17.1
+A2744b (F200W dropout),F444W,4.421,37.83,5.02,7.5
+A370b (hostless 2-prog),F150W,1.501,28.6,3.5,8.2
+A370b (hostless 2-prog),F200W,1.989,30.9,7.8,4.0
+A370b (hostless 2-prog),F277W,2.762,28.0,5.3,5.3
+A370b (hostless 2-prog),F356W,3.568,27.7,4.9,5.7
+A2744c (z_phot=3.09 host),F090W,0.901,3.1,8.2,0.4
+A2744c (z_phot=3.09 host),F115W,1.154,-3.4,7.2,-0.5
+A2744c (z_phot=3.09 host),F150W,1.501,6.9,7.8,0.9
+A2744c (z_phot=3.09 host),F200W,1.989,35.6,9.1,3.9
+A2744c (z_phot=3.09 host),F277W,2.762,59.2,7.9,7.5
+A2744c (z_phot=3.09 host),F356W,3.568,60.9,7.2,8.5
+A2744c (z_phot=3.09 host),F444W,4.421,64.0,8.1,7.9
+SMACSc (ERO 2736),F150W,1.501,172.1,11.6,14.8
+SMACSc (ERO 2736),F444W,4.421,108.6,8.6,12.6
