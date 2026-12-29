@@ -275,7 +275,7 @@ A spectrum first, best from a telescope of 8 meters. With 4 meters it works only
 - **Hydrogen and helium on the right, and the helium line itself wider than 350 km/s, by at least three times the error:** gas is falling, and it is no white dwarf pulsar. Gaia22ayj comes out here, with lines about 1,200 km/s wide and helium about as strong as H beta.
 - **Anything else:** it stays open.
 
-Width and helium count on the left only if they also lie at least three times their error below the limit on the right, and on the right only if they lie as far above it. The limits are our own. They rest on papers about the three known stars and 11 that swallow gas (see "Sources"). A night of fast pictures would sharpen the clock, but we have not shown that it can tell the two kinds apart.
+Width and helium count on the left only if they also lie at least three times their error below the limit on the right, and on the right only if they lie as far above it. The limits are our own. They rest on papers about the three known stars and 11 that swallow gas (see "Sources"). A night of fast pictures would sharpen the clock. Whether it could tell the two kinds apart was not tested.
 
 No archive we could ask had a spectrum on 24 December 2026. Some could not be asked, so one may exist.
 

@@ -17,7 +17,7 @@ Both tables hold only the rows of this star. The study's own files also hold the
 **Numbers in the entry that this script does not recalculate**, all from our study:
 - the strengths of 231 and 209, the blind repeat, the neighbour stars, the second agent's search
 - height of the flashes in single filters, distance, absolute brightness, colours, the power set free
-- the search for outbursts: in 805 nights of ATLAS and 845 pictures of ZTF the star never reached three times its usual light, apart from the three bad pictures. A flare of two days would have met no night with two good pictures in 57 of 100 cases
+- the search for outbursts: in 868 nights of ATLAS with at least four pictures the middle value never reached three times the usual light (the brightest night: 2.7), nor did any of the 845 pictures of ZTF. Of ATLAS's single good pictures 33 lie above three times, none by more than 1.6 of its errors. A flare of two days would have met no night with two good pictures in 56 of 100 cases
 - the values of the three known stars. Slowing in 10⁻¹² s per second: J2306+2440 0.33 and AR Scorpii 0.73, both by our program; J1912-4410 4.13 ± 0.08 (Hodge et al. 2026, arXiv:2611.34642, a preprint)
 - the values of Gaia22ayj, from Rodriguez et al. 2025 (arXiv:2501.01490). Its true brightness is our sum from their G = 19.2 and 2,500 parsecs (1,500 to 4,000), without dust: absolute G about 7.2, against 11.0 for this star. So "thirty times brighter" is rough: with the errors of both distances it is between 6 and 130 times
 

@@ -142,8 +142,6 @@ No list we asked by 27 December 2026 names one of these eruptions, though six of
 - Scutum 2014: [Novae That Nobody Noticed in Gaia's Fourth Data Release: an Upper Limit and One Candidate](https://setiswarm.com/research/missed_novae_paper/Missed-novae.pdf)
 - Pavo 2007: [A 3.48-hour Eclipsing Binary at the Position of a 2007 Nova Candidate in Pavo](https://setiswarm.com/research/nova_2007_paper/Pavo-nova-v2.pdf)
 
-The paper on Scutum 2014 doesn't have VISTA's later picture yet.
-
 ## Results
 
 | Where, first seen bright | What was seen | Our word |
