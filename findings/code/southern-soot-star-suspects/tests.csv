@@ -1,0 +1,10 @@
+test,asked,passed,of,outcome
+known soot stars in the table of changing stars that pass,at least 70 in 100,69,78,met
+other stars that pass by mistake,at most 5,5,597,met
+the same without known pulsating stars with a dust ring and pairs,no mark,2,597,
+the dust of soot stars glows on,at least 85 in 100,57,58,met
+the dust of ordinary giants follows the light,at least 60 in 100,26,26,met
+carbon in the small spectrum of soot stars,at least 70 in 100,49,60,met
+oxygen in the small spectrum of soot stars,at most 1,0,60,met
+carbon in the small spectrum of giants rich in oxygen,at most 1,2,23,missed
+"carbon in ordinary giants, second try on fresh stars",at most 3,9,80,missed
