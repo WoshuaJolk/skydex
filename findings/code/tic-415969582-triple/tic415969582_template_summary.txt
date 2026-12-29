@@ -1,0 +1,163 @@
+---
+id: tic-415969582-triple
+name: "TIC 415969582"
+short_description: "Two red dwarfs eclipse every {{LINE.period_d|.1f}} days; their clock fits a third star on Gaia's {{par('P_out')['median']|.0f}}-day orbit"
+claim: "Candidate hierarchical triple: TESS eclipse times of the {{LINE.period_d|.5f}} d red-dwarf pair TIC 415969582 follow the {{gaia.period|.0f}} d orbit that Gaia DR4 lists for this star, and in a joint three-body fit they prefer Gaia's listed node over its 180° mirror by {{R.modes.gain_best|.2f}} in ln(posterior). The third star has {{q('M_C',3)}} solar masses; the chains miss our convergence limits (split R-hat {{min(phys[0])|.2f}} to {{max(phys[0])|.2f}}, and {{tilt_r[0][0]|.2f}} for the tilt between the orbits)."
+claim_type: link
+status: candidate
+kind: "hierarchical triple star (eclipse timing and astrometry)"
+uat:
+  - "Trinary stars"
+  - "Eclipsing binary stars"
+  - "Eclipsing binary minima timing method"
+  - "Astrometric binary stars"
+  - "M dwarf stars"
+moving: false
+
+discoverer: "Saurabh Prakash (@lightninGod100)"
+discovered_date: "2026-12-29"
+
+viewer: data-plot
+
+images:
+  cutout: null
+  cutout_label: null
+  fov_arcsec: 60
+  survey: auto
+  blink_surveys: ["dss2", "ps1"]
+  scale_label: null
+  figure: findings/assets/tic-415969582-triple/clock.webp
+  figure_caption: "Top: eclipse times against the best fit for Gaia's listed node and for its mirror. Bottom: the same test without the three-body model, and the forecast that can check it."
+
+coords:
+  ra_deg: {{X.star.ra_deg|.7f}}
+  dec_deg: {{format(X.star.dec_deg, ".7f")}}
+  epoch_mjd: 57936.375
+
+identifiers:
+  - "TIC 415969582"
+  - "Gaia DR4 2402976894364358144"
+  - "Gaia DR3 2402976894364358144"
+  - "2MASS J22490436-1827050"
+  - "ASASSN-V J224904.36-182705.8"
+
+summary_rows:
+  - label: status
+    value: "Known eclipsing pair, known outer orbit; the eclipse times link the two"
+    dim: "candidate; not the first to list the pair and Gaia's companion together"
+  - label: inner pair
+    value: "{{LINE.period_d|.6f}} d · {{par('M_A')['median']|.2f}} + {{par('M_B')['median']|.2f}} M☉"
+    dim: "these two masses rest mostly on priors · {{TT.all.n}} TESS eclipses"
+  - label: outer orbit
+    value: "{{q('P_out',1)}} d · e = {{q('ecc',3)}}"
+    dim: "from {{A.n}} Gaia DR4 transits; scatter {{A.rms_without|.3f}} → {{A.rms_with|.3f}} mas"
+  - label: third star
+    value: "{{q('M_C',3)}} M☉"
+    dim: "{{q('M_C',3,1)}} with the mirrored node; its light is not seen separately"
+  - label: sky node
+    value: "Ω = {{par('Omega_out')['median']|.1f}}° preferred over {{par('Omega_out',1)['median']|.1f}}°"
+    dim: "Δln(posterior) = +{{R.modes.gain_best|.2f}}; without the three-body model: +{{NOISE.free.mirror_against_expected|.1f}} in ln(likelihood), +{{NOISE.prior.mirror_against_expected|.1f}} with noise priors"
+  - label: convergence
+    value: "Limits missed: R-hat {{min(phys[0])|.2f}} to {{max(phys[0])|.2f}}, tilt {{tilt_r[0][0]|.2f}}"
+    dim: "length {{length[0]|.1f}} autocorrelation times; limits 1.05 and 50. Mode 1: up to {{max_r[1]|.2f}}"
+  - label: tilt
+    value: "Not measured: {{limits(par('mutual_deg'),0)}}° (95%)"
+    dim: "tilt between the two orbits"
+  - label: next test
+    value: "Velocity of the pair in 2027 and 2028"
+    dim: "{{SWING}} km/s; the mirrored orbit drifts the other way"
+
+viewer_data:
+  export_pill: "Triple star candidate · {{LINE.period_d|.2f}} d eclipsing pair on a {{gaia.period|.0f}} d orbit · TESS + Gaia DR4"
+  plot:
+    mode: scatter
+    title: "TIC 415969582: do the eclipses follow Gaia's orbit?"
+    x_label: "Time (BJD TDB − 2457000)"
+    y_label: "Eclipses late by (minutes)"
+    series:
+{{plot()}}
+
+reproduce:
+  command: "python3 findings/code/tic-415969582-triple/verify_415969582.py"
+  files:
+    - path: findings/code/tic-415969582-triple/verify_415969582.py
+      label: "Compares the printed numbers with the tables and recomputes the main results"
+    - path: findings/code/tic-415969582-triple/tic415969582_notes.md
+      label: "Full tables: prior-art search, data, model, convergence, both modes, tests, stability, forecast"
+    - path: findings/code/tic-415969582-triple/tic415969582_run.py
+      label: "The three-body fit, runs on its own (command and versions: notes file, section 11)"
+    - path: findings/code/tic-415969582-triple/tic415969582_eclipses.csv
+      label: "Eclipse times"
+    - path: findings/code/tic-415969582-triple/tic415969582_gaia_transits.csv
+      label: "Gaia DR4 transits, along-scan positions"
+    - path: findings/code/tic-415969582-triple/tic415969582_draws_mode0.csv
+      label: "Draws from the chain, Gaia's listed node"
+    - path: findings/code/tic-415969582-triple/tic415969582_draws_mode1.csv
+      label: "Draws from the chain, mirrored node"
+    - path: findings/code/tic-415969582-triple/tic415969582_diagnostics.json
+      label: "R-hat and autocorrelation times of both modes"
+    - path: findings/code/tic-415969582-triple/tic415969582_forecast_daily.csv
+      label: "Forecast of velocity and light delay, every day of 2027 and 2028"
+    - path: findings/code/tic-415969582-triple/tic415969582_forecast_eclipses.csv
+      label: "Forecast of every eclipse of 2027 and 2028"
+    - path: findings/code/tic-415969582-triple/tic415969582_package_checks.py
+      label: "Tests made after the fit"
+  data_inputs: "TESS Sectors 2, 29, 42, 69, 92 and 96 (MAST); Gaia DR4 epoch astrometry, epoch velocities and binary-star table (ESA Gaia Archive)"
+
+credit:
+  observed_by: "NASA TESS; ESA Gaia"
+  measured_by: "Outer orbit: Gaia DPAC. Eclipse times and three-body fit: Saurabh Prakash (@lightninGod100)"
+  found_by: "Eclipsing pair with Gaia's companion: Snowstar38 (review R8116, 29 December 2026), from the machine list of Kostov et al. (2025). Outer orbit: Gaia DR4. Timing link and choice of the node: Saurabh Prakash (@lightninGod100)"
+
+data:
+  survey: "TESS; Gaia"
+  release: "TESS Sectors 2, 29, 42, 69, 92, 96; Gaia DR4"
+  usage_rules: "Public MAST and ESA Gaia Archive data"
+
+known_check:
+  date: "2026-12-29"
+  sources:
+    - "Skydex main branch (commit 3e2c4157), pull requests and issues; GitHub code search"
+    - "Zenodo and DataCite, including the catalogues of Boubée and Roberts; arXiv; OpenAlex"
+    - "Gaia DR4 binary-star table, ExoFOP-TESS, VizieR (CfA mirror), Oddo et al. (2025)"
+  result: "No earlier timing link or three-body fit found. Known before: the eclipsing pair together with Gaia's wide companion (Snowstar38, review R8116, 29 December 2026, which left the timing open), a machine-made candidate flag (Kostov et al. 2025, table 2), a rotational variable at 1.7068 d (VSX) and the outer orbit (Gaia DR4). Not checked: SIMBAD (no answer), Pate (Zenodo 25662858, under embargo), which tests eclipse times against Gaia DR4 orbits and might include this star, and ADS full text. Details: notes file, section 1."
+
+reported_to: "not yet"
+---
+
+## Plain-language summary
+Two small red stars circle each other every {{LINE.period_d*24|.0f}} hours and cover each other twice per lap. Gaia saw the light of this pair swing around on the sky every {{gaia.period/365.25|.1f}} years, as if a third star pulled on it. If so, the pair is sometimes nearer to us and sometimes farther away, and its eclipses should come a few minutes early or late. TESS eclipse times are consistent with that wobble. They also favour one half of the orbit coming toward us, which Gaia alone cannot tell.
+
+## What was known
+**Neither orbit is our discovery.** Snowstar38 (GitHub, review R8116, 29 December 2026) lists the eclipsing pair together with "the wide companion" of Gaia, and says that its eclipse times are not precise enough to test the link. Before that, the star was on the unvetted machine list of Kostov et al. (2025, table 2) and in VSX as a rotating star (ROT, 1.7068 d). Gaia DR4 published the outer orbit. We found no earlier timing link or three-body fit.
+
+## Methods
+REBOUND integrates three stars and is compared with {{TT.all.n}} TESS eclipse times (five sectors, 2020 to 2025) and {{A.n}} Gaia transits. Sector 2 is not timed: its 30-minute exposures hit nearly the same phases in every orbit. Spots can shift a whole sector, so each sector may have a shared offset (`sector_jitter`). Astrometry allows two mirrored orbits: Ω and ω both turned by 180°. Each had its own chain.
+
+**The chains miss our limits** (R-hat 1.05, 50 autocorrelation times; `converged: false`). Mode 0 has R-hat {{min(phys[0])|.2f}} to {{max(phys[0])|.2f}}, {{tilt_r[0][0]|.2f}} for the tilt, and a length of {{length[0]|.1f}} autocorrelation times. Mode 1 has up to {{max(phys[1])|.2f}}, {{tilt_r[1][0]|.2f}} and {{length[1]|.1f}}.
+
+## Results
+{{t_short()}}
+
+![Eclipse times for both nodes and forecast](assets/tic-415969582-triple/clock.webp)
+
+**The eclipse times support Gaia's orbit.** Adding it as a light delay lowers χ² from {{TT.all.chi2_without|.1f}} to {{TT.all.chi2_with|.1f}} (gain {{TT.all.gain|.1f}}, formal errors only). Deep and shallow eclipses agree: {{TT.primary.amplitude|.2f}} ± {{TT.primary.error|.2f}} and {{TT.secondary.amplitude|.2f}} ± {{TT.secondary.error|.2f}} min.
+
+**They prefer Gaia's listed node** by {{R.modes.gain_best|.2f}} in ln(posterior). Without the three-body model, and with shared offsets allowed, the mirrored node still loses {{NOISE.free.mirror_against_expected|.1f}} in ln(likelihood) (or {{NOISE.prior.mirror_against_expected|.1f}} with the fit's noise priors). It needs unexplained offsets of {{par('sector_min',1)['median']|.1f}} instead of {{par('sector_min')['median']|.1f}} min per sector.
+
+![Eclipses, their place on the sky, Gaia's wobble](assets/tic-415969582-triple/evidence.webp)
+
+**The eclipses are on this star.** In all six sectors the lost light of the deep eclipses lies within {{off(PRIM).max()|.1f}}″; the neighbour {{NB_DIST|.0f}}″ away is ruled out. Gaia's own velocities, though noisy, follow the {{LINE.period_d|.3f}} d period at the phase that the eclipses predict.
+
+![The chains](assets/tic-415969582-triple/chain.webp)
+
+**Stability.** {{STABLE_SHORT}}
+
+## Limits
+- **Only five time windows.** With shared offsets allowed, dropping the link costs {{NOISE.free.loss_no_link|.1f}} in ln(likelihood) (or {{NOISE.prior.loss_no_link|.1f}} with the fit's noise priors, falling to {{TT.drop_with_sector_shifts['69'].no_link_against_expected|.1f}} without Sector 69). In the formal-error phase scan, {{100*TT.phases_as_good|.0f}}% of random outer phases fit as well as Gaia's. The case rests on Gaia and TESS together.
+- **Stars A and B are not weighed.** Their masses mostly return the priors, and star C's mass scales with them.
+- **The tilt between the orbits is not measured.**
+- Spots, tides and relativity are not modelled.
+
+## Next test
+{{NEXT_TEST}} With the mirrored node it would go the other way. **Spectra covering the inner orbit near both dates would test the node choice.** The next periastron is around {{FC.periastron.date}} ({{days(FC.periastron)}}). Daily and eclipse forecasts are in the files.

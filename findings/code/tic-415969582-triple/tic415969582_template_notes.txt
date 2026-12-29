@@ -1,0 +1,168 @@
+# TIC 415969582: full tables
+
+Companion to `findings/tic-415969582-triple.md`. `verify_415969582.py` compares the printed numbers with the tables in this folder and recomputes the main ones.
+
+Author: Saurabh Prakash, Independent Researcher (@lightninGod100). Date: 2026-12-29.
+
+**In short.** The eclipse times of a {{LINE.period_d|.5f}} d pair of red dwarfs follow the {{gaia.period|.1f}} d orbit that Gaia DR4 lists for this star, as expected if a third star of {{q('M_C',3)}} M☉ circles the pair. The times prefer Gaia's listed node over its 180° mirror by {{R.modes.gain_best|.2f}} in ln(posterior). **The chains miss our convergence limits** (`converged: false`): in mode 0 split R-hat is {{min(phys[0])|.2f}} to {{max(phys[0])|.2f}}, and {{tilt_r[0][0]|.2f}} for the tilt between the orbits. Treat the intervals as provisional.
+
+Names used here: **stars A and B** are the eclipsing pair; A is hidden in the deep eclipses (even half cycles), B in the shallow ones (odd). **Star C** is the third star. **Mode 0** has the node as Gaia lists it, **mode 1** the mirrored one. Angles Ω and ω are those of star C around the pair; Gaia's ω is that of the light centre, 180° away.
+
+## 1. Prior art, checked 2026-12-29
+
+{{t_prior()}}
+
+What was known, and by whom:
+- **The pair as an eclipsing binary, together with Gaia's companion:** Snowstar38, review R8116. Its report gives {{X.earlier.review.period_d|.7f}} d; our straight line gives {{LINE.period_d|.7f}} ± {{LINE.period_err_d|.7f}} d. It favours this star over the neighbour in the pixels of two sectors, and marks the eclipse clock as open.
+- **A candidate flag without a period:** Kostov et al. (2025), table 2.
+- **A variable star at 1.7068 d:** VSX, type ROT. The star's spots turn in step with the pair, so the rotation period and the orbital period are nearly the same.
+- **The outer orbit:** Gaia DR4, {{gaia.period|.2f}} ± {{gaia.period_error|.2f}} d, e = {{gaia.eccentricity|.3f}} ± {{gaia.eccentricity_error|.3f}}, inclination {{gaia.inclination|.1f}} ± {{gaia.inclination_error|.1f}}°, node {{gaia.pos_ascending_node|.1f}}°, orbit of the light centre {{gaia.semi_major_axis|.3f}} ± {{gaia.semi_major_axis_error|.3f}} mas, significance {{gaia.significance|.1f}} (OrbitalAlternative). The second listed solution (Orbital) has {{gaia2.period|.2f}} ± {{gaia2.period_error|.2f}} d and significance {{gaia2.significance|.1f}}.
+
+What we add, as far as we could check: the test that the eclipse times support Gaia's orbit, the choice between the two mirrored nodes, the joint three-body fit and the forecast. That is not proof that nobody did this before: SIMBAD did not answer, and the files of Pate's survey, which makes a similar test, are under embargo.
+
+## 2. Data
+
+{{t_sectors()}}
+
+- **Eclipse times:** {{TT.primary.n}} deep and {{TT.secondary.n}} shallow eclipses. Each was fitted within ± 0.105 d with a common shape for its kind on a curved spot trend, smeared over the exposure time. Kept only if both sides are covered, the depth is above 5 times its error, the time error is below 0.005 d and the shift below 0.011 d.
+- **Sector 2 is left out of the timing.** Its exposures last 30 minutes, and one orbit is {{P_IN*48|.2f}} exposures long; in addition, TESS quality flags remove most mid-eclipse exposures of the deep eclipses under the quality-zero cut (leaving a gap at mid-eclipse in the second figure, though the raw flux shows the expected dip). Only two deep eclipses had a usable centre, and the shallow ones had errors of 7.7 min. Both eclipses are clearly there at the expected place.
+- **Offsets of the lost light** come from difference images (one TESS pixel is 21″); the errors come from repeating the measurement on random selections of the eclipses. The neighbour is Gaia DR4 2402976894364356224, G = {{X.star.neighbour_G|.2f}}, {{NB_DIST|.1f}}″ to the north-east. A star image at its place fits the lost light {{loc.neighbour_misfit_ratio.min()|.1f}} to {{loc.neighbour_misfit_ratio.max()|.1f}} times worse than one at the target. The lost light is {{loc.neighbour_distance.min()|.1f}}″ or more from the neighbour in every case. The deep eclipses lie within {{off(PRIM).max()|.1f}}″ of the target, the weaker shallow ones within {{off(SEC_).max()|.1f}}″. An unrelated star within a few arcseconds cannot be ruled out by images alone.
+- **Gaia astrometry:** {{A.n}} transits, each the median of at least 3 accepted CCD measurements, median error {{A.median_error|.3f}} mas.
+- **Star:** G {{X.star.G|.2f}}, BP {{X.star.BP|.2f}}, RP {{X.star.RP|.2f}}, Ks {{X.star.Ks|.2f}}; parallax {{gaia.parallax|.3f}} ± {{gaia.parallax_error|.3f}} mas, {{X.star.distance_pc|.0f}} pc; {{X.star.teff_tic}} K in the TESS Input Catalog, which treats it as one star.
+
+## 3. Model, priors and approximations
+The fit (`tic415969582_run.py`) integrates three point masses with REBOUND (WHFast, corrector of order 11, 16 steps per inner orbit). At the best points it agrees with the IAS15 integrator to {{1000*max(R.best.mode0.ias15_difference_s, R.best.mode1.ias15_difference_s)|.2f}} ms.
+
+1. **Gaia enters transit by transit.** Position, proper motion and parallax are integrated out exactly. The search windows around the outer orbit are wide but centred on Gaia's published solution.
+2. **Eclipse times** include the light-travel time of the pair. The shallow eclipses may have a common shift.
+3. **Noise of the times:** the formal error, one extra scatter, and one shared random shift per sector (`sector_jitter`, prior: half of a bell curve of width {{R.priors.sector_min|.1f}} min). The shared shift stands for spots, which can move all eclipses of a month together.
+4. **Masses of A and B are mostly priors.** The priors come from the colour and brightness of the source and are not a calibrated fit to its spectrum:
+
+{{t_priors()}}
+
+5. **Velocities are used only as a weak prior** on the motion of star A, {{R.priors.K_A.centre|.2f}} ± {{R.priors.K_A.sigma|.0f}} km/s (section 8).
+6. **Star C's light** is tied to its mass by a rough rule (light as the fourth power of mass) with a scatter of 0.045. The pair is assumed to dominate the light.
+7. The inner orbit starts as a circle. Eclipse visibility is a simple cut at the reference date, with radii of (mass + 0.03) in solar units. Depths and shapes of the eclipses are not used.
+8. No tides, no relativity, no model of the spots.
+
+## 4. Convergence: limits missed
+
+{{t_modes()}}
+
+- Limits: split R-hat below 1.05 **and** at least 50 autocorrelation times. **Neither mode passes.** The run had 64 walkers and 6,000 steps per mode; the first 2,000 steps were dropped and {{KEPT|,}} kept.
+- In mode 0 the masses and the outer orbit are close to the limit (R-hat {{min(phys[0])|.2f}} to {{max(phys[0])|.2f}}). The two numbers that describe the tilt are not ({{tilt_r[0][0]|.2f}} and {{tilt_r[0][1]|.2f}}). In mode 1 `dnode` reaches {{tilt_r[1][0]|.2f}}, partly because this angle jumps between +180° and −180° there (third figure).
+- Each half of a walker counts as one chain in R-hat; walkers of one ensemble are not fully independent.
+
+{{t_convergence()}}
+
+τ is the integrated autocorrelation time in steps.
+
+## 5. Posterior of both modes (provisional)
+Medians and ranges of the kept steps. **Mode 0 is preferred, but mode 1 is given in full.** The two are separate chains and must not be mixed with equal weight.
+
+{{t_posterior()}}
+
+- Reference date of the inner orbit: BTJD {{T0|.5f}} (BJD TDB − 2457000).
+- The tilt between the orbits is not measured: its 95% range in mode 0 is {{limits(par('mutual_deg'),0)}}°, and the tilt has the worst R-hat of all.
+- The spread of star C's mass comes mostly from its unknown light and from the prior on the pair.
+- Files: `tic415969582_draws_mode0.csv` and `tic415969582_draws_mode1.csv` hold every 32nd kept record of all walkers. The Zenodo record also has the whole chain.
+
+## 6. Which node? How the eclipse times bear on Gaia's 180° ambiguity
+Positions on the sky fit equally well if the node Ω and the argument of periastron ω are both turned by 180°. This mirrors the orbit through the plane of the sky: the half that was behind comes to the front. Gaia lists the solution with the node below 180° by convention. The light-travel delay changes sign between the two, so eclipse times can choose.
+
+| | Mode 0 | Mode 1 |
+|---|---|---|
+| Ω of star C (°) | {{q('Omega_out',1)}} | {{q('Omega_out',1,1)}} |
+| ω of star C (°) | {{q('omega_out',1)}} | {{q('omega_out',1,1)}} |
+| Best ln(posterior) | **{{M[0].MAP_logp|.2f}}** | **{{M[1].MAP_logp|.2f}}** |
+| `sector_jitter`, median (min) | {{par('sector_min')['median']|.2f}} | {{par('sector_min',1)['median']|.2f}} |
+| Scatter of Gaia's transits at the best point (mas) | {{R.best.mode0.rms_AL|.3f}} | {{R.best.mode1.rms_AL|.3f}} |
+| Scatter of the eclipse times at the best point (min) | {{R.best.mode0.rms_times_min|.2f}} | {{R.best.mode1.rms_times_min|.2f}} |
+
+- **Δln(posterior) = +{{R.modes.gain_best|.2f}} for mode 0** between the best points, +{{R.modes.gain_median|.2f}} between the medians of the packaged draws. Gaia's data fit almost equally well in both; the difference comes from the eclipse times.
+- Mode 1 can only explain the times by calling the signal noise: it needs shared shifts of {{par('sector_min',1)['median']|.2f}} min per sector. The prior on that noise contributes {{R.best.mode1.prior_cost_sector-R.best.mode0.prior_cost_sector|.1f}} to the difference.
+- This compares best fits of chains that missed the convergence limits. It is not a computed evidence ratio, and it holds for this noise model. **We call it a strong preference, not a proof.** Velocities can settle it (section 10).
+
+## 7. Eclipse times without the three-body fit
+Period, reference time, a shift between deep and shallow eclipses, and Gaia's light-travel curve with an amplitude free in size and sign.
+
+**Formal errors only:**
+
+{{t_timing()}}
+
+- Scatter of the times: {{TT.rms_without|.2f}} → {{TT.rms_with|.2f}} min. The remaining χ² of {{TT.all.chi2_with|.0f}} for {{TT.all.n}} times shows that the formal errors are too small, so the gain of {{TT.all.gain|.1f}} overstates the significance.
+- The amplitude stays positive, {{min(e.amplitude for e in drops)|.2f}} to {{max(e.amplitude for e in drops)|.2f}} min, when any one sector is left out. Sector 69 matters most.
+- Expected from Gaia alone, if star C is dark: {{R.third_star_without_fit.delay_if_dark_min|.2f}} min; more if it shines. The three-body fit gives {{dq('delay_min',2)}} min.
+- **In the formal-error phase scan, {{100*TT.phases_as_good|.0f}}% of random outer phases fit at least as well** ({{100*TT.phases_as_good_same_sign|.0f}}% with the same sign). Five time windows cannot find the orbit; they can only test the one that Gaia gives.
+
+**With extra scatter and a shared shift per sector,** as in the fit. This is the fair test (first column: profile ln likelihood with free noise parameters; second column: profile ln posterior including the fit's noise priors):
+
+{{t_noise()}}
+
+{{t_noise_drop()}}
+
+- The profile weights on negative amplitudes are normalized over a finite amplitude grid after optimizing the noise parameters and are **not** calibrated posterior probabilities or false-positive rates. Without Sector 69, the prior-penalized profile loss for no link drops to {{TT.drop_with_sector_shifts['69'].no_link_against_expected|.1f}}.
+- The mirrored node loses at least {{min(drops_mirror)|.1f}} in ln profile posterior whichever sector is left out.
+- The amplitudes compared here, plus and minus {{NOISE.prior.expected|.2f}} min, are the median of the three-body fit. The leave-one-out table uses the fit's priors on the noise.
+
+## 8. Gaia astrometry and velocities without the three-body fit
+**Astrometry.** With Gaia's period, eccentricity and phase, and four free numbers for the shape of the orbit, the scatter of the {{A.n}} transits falls from {{A.rms_without|.3f}} to {{A.rms_with|.3f}} mas ({{R.best.mode0.rms_AL|.3f}} mas at the best point of the joint fit). The orbit of the light centre has {{A.size_mas|.3f}} mas (Gaia DR4: {{gaia.semi_major_axis|.3f}}). This repeats Gaia's own measurement; it is not new evidence.
+
+**Mass of star C from one formula.** The light centre moves on an orbit of {{R.third_star_without_fit.light_centre_au|.4f}} AU. If star C is dark, this needs {{R.third_star_without_fit.mass_if_dark_pair_0p8|.2f}}, {{R.third_star_without_fit.mass_if_dark_pair_1p0|.2f}} or {{R.third_star_without_fit.mass_if_dark_pair_1p2|.2f}} M☉ for a pair of 0.8, 1.0 or 1.2 M☉. If it shines, more. All are far above the hydrogen-burning limit of about 0.075 M☉.
+
+**Velocities.** Gaia DR4 has {{V.all.n}} valid single-transit velocities from 2014 to 2019, with a median error of {{V.median_error|.1f}} km/s. A circle at the eclipse period, with an error floor of 3 km/s:
+
+{{t_rvs()}}
+
+- The eclipses fix when star A should approach and recede. **The velocities agree with that phase within {{abs(V.all.full.phase_offset_deg)|.0f}}°,** and prefer the full period over half of it. So the two eclipses are two different events, and the lines that Gaia measures move mainly with star A.
+- **The fit is poor.** One epoch of {{V.outlier_kms|.0f}} km/s is an outlier, and the lines of two stars are blended. The amplitude is not a measured orbit of star A, and nothing here shows the outer orbit.
+
+## 9. Stability
+- {{S.draws}} draws of mode 0 were followed for {{S.years|,}} years with REBOUND (WHFast, point masses, Newtonian gravity; 25 steps per inner orbit, 200 where the inner orbit became eccentric). **{{S.bound}} of {{S.draws}} stay bound.** The size of the inner orbit varies by a fraction of at most {{sci(S.a_in_spread_max)}}, that of the outer orbit by {{sci(S.a_out_spread_max)}}. The outer eccentricity stays between {{S.min_e_out|.2f}} and {{S.max_e_out|.2f}}. Relative energy error: at most {{sci(S.energy_error_max)}}.
+- {{S.checked_with_ias15}} draws were repeated for the full time with IAS15; their largest inner eccentricity differs by at most {{sci(S.ias15_largest_e_difference)}}.
+- **Tilted orbits make the inner orbit eccentric.** In {{S.e_in_above_0p1}} draws the inner eccentricity passes 0.1, up to {{S.e_in_max|.2f}}; in {{S.touching}} the two stars would touch. These are Kozai-Lidov cycles, which need a tilt between about 39 and 141° ({{S.tilted}} of the draws). Outside that range the inner eccentricity stays below {{S.e_in_max_not_tilted+0.0005|.3f}}.
+- Real stars may avoid this. The cycles would need about {{round(R.derived.mode0.kozai_time_yr.median, -2)|,.0f}} years per radian; tidal bulges would turn the inner orbit by one radian in about {{R.precession.tides_yr|.0f}} years and relativity in {{R.precession.relativity_yr|.0f}} years, which may suppress the cycles. This is a rough estimate with an assumed apsidal constant of {{R.precession.k2|.2f}}. The point-mass test therefore does not exclude any tilt.
+- The outer orbit is {{dq('over_stability_limit',1)}} times the limit of Mardling & Aarseth (2001), without a correction for tilt.
+- 5,000 years are short against the age of the star.
+
+## 10. Forecast for 2027 and 2028
+All ranges come from {{FC.draws_per_mode}} draws per mode and are provisional. Velocities are relative to the mean velocity of the whole system, which is not well known.
+
+**Velocity of the pair, the best test of the node.** The extremes within the two years; the outer period is longer than that.
+
+{{t_extremes()}}
+
+Star A moves around this drift by about {{R.derived.mode0.K_A_kms.median|.0f}} km/s in {{LINE.period_d|.2f}} d, so both stars of the pair must be measured, at several phases. Next periastron passage: around {{FC.periastron.date}} ({{days(FC.periastron)}}).
+
+{{t_daily(60)}}
+
+**Eclipse times.** The straight line through the TESS times is BJD {{LINE.t0_btjd+2457000|.5f}} + {{LINE.period_d|.7f}} d × (half cycle / 2), and {{LINE.secondary_shift_min|.1f}} min for the shallow eclipses. Its error is {{LINE.forecast_err_min[0]|.1f}} to {{LINE.forecast_err_min[1]|.1f}} min over the two years. The table gives what each mode adds to that line. The modes differ most, compared with their ranges, around {{FC.best_eclipse.date}}: by {{abs(FC.best_eclipse.difference_min)|.1f}} min, {{FC.best_eclipse.separation_sigma|.1f}} times their combined 68% half range.
+
+{{t_eclipses(35)}}
+
+- Only some deep eclipses are listed here. Every eclipse is in `tic415969582_forecast_eclipses.csv`, every day in `tic415969582_forecast_daily.csv`.
+- UTC and BJD are barycentric; an observer on Earth sees the eclipse up to 8 minutes earlier or later.
+- Spots can shift the eclipses of a whole month by a minute or so. Timing in several months is needed.
+- If the orbits are tilted, the inner inclination drifts and the depths change. From 2020 to the end of 2028 the change is below {{FC.inclination_change_abs68|.1f}}° for 68% of the draws of mode 0.
+
+## 11. Running the fit again, limits of this package
+`tic415969582_run.py` runs on its own. It reads `eclipses.csv` and `gaia_transits.csv`, with or without the prefix `tic415969582_`, from its own folder or from the folder given with `--inputs`.
+
+`pip install rebound==4.4.10 emcee==3.1.6 h5py==3.12.1 numpy scipy pandas`
+
+`python3 tic415969582_run.py --smoke --outputs smoke_out` tests the software in a few minutes (run `verify_415969582.py` first, or write outputs outside the package folder so checkpoint files do not interfere with the clean-folder file check).
+
+`python3 tic415969582_run.py --steps 6000 --walkers 64 --thin 5 --workers 8 --outputs fit_output` repeats the run.
+
+- Pinned packages of the run: `rebound==4.4.10`, `emcee==3.1.6`, `h5py==3.12.1`. The versions of numpy, scipy and pandas in the run were not recorded. The checks here ran with Python 3.12, numpy 2.0.2, scipy 1.18.1 and pandas 2.3.3.
+- Start it again with the same `--outputs` and a larger `--steps` to lengthen a chain. The slowest number, the tilt, would need about {{round(50*max_tau[0]*1.5,-3)|,.0f}} steps in mode 0 and {{round(50*max_tau[1]*1.5,-3)|,.0f}} in mode 1 to reach 50 autocorrelation times.
+- The model, priors, start values and random seeds are those of the published run. Only file reading, options and the plot were changed. The verifier checks that the script returns the stored ln(posterior) of the draws.
+- `tic415969582_package_checks.py` repeats sections 7 to 10.
+- **Not included:** the programs that measured the eclipse times and the difference images; their results are in the tables.
+
+Limitations in short:
+1. The chains miss the convergence limits, clearly so for the tilt between the orbits.
+2. Five time windows; in the formal-error phase scan, {{100*TT.phases_as_good|.0f}}% of random outer phases fit as well as Gaia's.
+3. The node is preferred within one noise model for spots; velocities have not tested it.
+4. Masses of stars A and B rest on priors, and star C's mass scales with them. Its light has not been seen separately.
+5. The prior-art search has gaps: SIMBAD, the embargoed files of Pate and ADS full text.
