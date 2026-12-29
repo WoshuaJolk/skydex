@@ -1,0 +1,8 @@
+source,radius_arcsec,matches_at_target,detail
+SkyDex (all 3258 findings & open PRs),300,0,Nearest finding 686.2 arcsec (11.44 arcmin) away (roman-j034215-471306-transient in NGC 1433)
+DESI Legacy DR10 FITS (g/r/i/z),1.0,0,"g SNR=+0.19 (5sig=25.82), r SNR=+1.11 (5sig=25.45), i SNR=-0.07 (5sig=24.87), z SNR=+1.58 (5sig=24.03)"
+DES DR2 (II/371/des_dr2),1.0,0,"0 at target; stationary red host galaxy 1.41 arcsec E (g=26.15, r=25.59, i=24.87, z=23.99); 0/29 DES DR2 sources within 25 arcsec vanished"
+CatWISE2020 (II/365/catwise),5.0,0,0 matches within 5 arcsec (nearest 5.98 arcsec away)
+VISTA VHS DR5 (II/367/vhs_dr5),8.0,0,0 matches within 8 arcsec (nearest 9.34 arcsec away)
+NED,5.0,0,0 matches within 5 arcsec (nearest WISEA J034258.13-470420.2 at 5.8 arcsec)
+SIMBAD,30.0,0,0 matches within 30 arcsec
