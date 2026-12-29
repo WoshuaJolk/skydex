@@ -2,8 +2,8 @@
 id: gaia-dr4-5873531711922525568-dwarf-nova-hendrik
 name: Gaia DR4 5873531711922525568
 short_description: 'Faint reddened star in Circinus with repeated 2-mag outbursts: dwarf nova candidate'
-claim: Gaia DR4 5873531711922525568 (G = 18.6 in quiescence, b = -4.4 deg) shows at least 13 brightenings of 0.8-2.2 mag in Gaia G, BP and RP between 2014 and 2019, including a 3-day plateau at G = 16.4
-  followed by a 1.4 mag decline within 0.8 d; this makes it a candidate dwarf nova (cataclysmic variable) that is not in VSX and has no variability class in Gaia DR3/DR4.
+claim: Gaia DR4 5873531711922525568 (G = 18.6 in quiescence, b = -4.4 deg) shows at least 13 brightenings of 0.8-2.2 mag in Gaia G, BP and RP between 2014 and 2019, including a flat top at G = 16.4 for at least 16 h
+  and, after a gap of 2.3 d, a decline of 1.1 mag within 0.8 d; this makes it a candidate dwarf nova (cataclysmic variable) that is not in VSX and has no variability class in Gaia DR3/DR4.
 claim_type: new discovery
 kind: cataclysmic-variable-candidate
 moving: false
@@ -17,7 +17,7 @@ images:
   blink_surveys:
   - dss2
   figure: findings/assets/gaia-dr4-5873531711922525568-dwarf-nova-hendrik/lightcurve.webp
-  figure_caption: 'Gaia DR4 epoch photometry (G black, BP blue, RP red). Right: the Nov 2018 outburst, 3-day plateau and fast decline.'
+  figure_caption: 'Gaia DR4 epoch photometry (G black, BP blue, RP red). Right: the Nov 2018 outburst, flat top and fast decline.'
 coords:
   ra_deg: 228.677587
   dec_deg: -62.895291
@@ -553,7 +553,7 @@ reported_to: not yet
 - Null control: the same selection with BP/RP taken from a random other transit of the same star. Multi-transit brightening events: 1293 stars real vs 391 control. This star has 12 such points in two events, plus single-transit brightenings at 11 further epochs.
 - Common-mode test: at the two flagged event times only 2.0 % and 2.6 % of ~2,350 other stars in the same bulk file were >= 3 sigma bright (baseline 2.6 %). In the same HEALPix level-10 pixel (~3.4 arcmin) it was 2/20 and 4/20 stars, below the systematics threshold. The 13 outburst epochs are spread over 5 years.
 - No Gaia DR4 source within 6 arcsec. BP/RP blending flags are 0/93, contamination 0/93, ipd_frac_multi_peak 0, RUWE 1.03. A neighbour or blend is therefore an unlikely cause.
-- Physical consistency: all three bands brighten together (by ~2.2 mag in G, 2.5 mag in BP, 2.1 mag in RP at the Nov 2018 peak). The star is bluer in outburst (BP-RP 2.51 vs 2.67). The best-sampled outburst shows a flat top lasting at least 16 h followed by a monotonic 1.4 mag decline in 0.8 d over 7 transits. This pattern is typical of dwarf-nova outbursts.
+- Physical consistency: all three bands brighten together (by ~2.2 mag in G, 2.5 mag in BP, 2.1 mag in RP at the Nov 2018 peak). The star is bluer in outburst (BP-RP 2.51 vs 2.67). The best-sampled outburst shows a flat top lasting at least 16 h followed, after a gap of 2.3 d, by a decline from 16.69 to 17.77 (1.1 mag) in 0.75 d over 6 transits. The last transit is 0.13 mag brighter again. This pattern is typical of dwarf-nova outbursts.
 
 ## Measured
 - Position (Gaia DR4, epoch 2016.0): RA 228.677587, Dec -62.895291; l = 318.44, b = -4.42.
@@ -584,3 +584,4 @@ reported_to: not yet
 
 ## Corrections
 - 2026-12-11: first draft (not submitted).
+- 2026-12-29: the wording of the November 2018 outburst did not match our own table. The flat top is covered for 16 hours, not 3 days, and the fast decline is 1.1 mag in 0.75 d, not 1.4 mag in 0.8 d. From the top to the faintest point it is 1.35 to 1.4 mag in 3 to 3.7 d.

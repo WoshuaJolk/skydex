@@ -187,7 +187,7 @@ Recovered known objects, measured blind (not claimed): **D / AT 2026amvp**: F158
 The full per-epoch tables are in `catalog.csv`, `lightcurve_F.csv`, `lightcurve_G.csv` and `raw_results/`.
 
 ## Inferred
-- **F:** probably a supernova in the edge-on galaxy. It is a new point source on the galaxy's disc, absent 10 days earlier, seen in three filters and still rising after 8 days. No redshift is known. *Illustration only:* if F at its last epoch had a peak absolute magnitude between −17 and −19.5 (typical supernovae), F062 ≈ 21.8 would mean a distance modulus of 39.3–41.3, i.e. 0.7–1.8 Gpc (z ≈ 0.15–0.35). That range ignores K-correction, extinction and the unknown peak. Its colours are odd: in difference photometry F146 − F184 = −2.0 mag, much bluer than a blackbody. We have not checked the F184 zero point on stars, so we do not interpret this colour.
+- **F:** probably a supernova in the edge-on galaxy. It is a new point source on the galaxy's disc, absent 10 days earlier, seen in three filters and still rising after 8 days. No redshift is known. *Illustration only:* if F at its last epoch had a peak absolute magnitude between −17 and −19.5 (typical supernovae), F062 ≈ 21.8 would mean a distance modulus of 38.8–41.3, i.e. 0.6–1.8 Gpc (z ≈ 0.12–0.33). That range ignores K-correction, extinction and the unknown peak. Its colours are odd: in difference photometry F146 − F184 = −2.0 mag, much bluer than a blackbody. We have not checked the F184 zero point on stars, so we do not interpret this colour.
 - **C:** a nuclear transient: a supernova close to the nucleus, a tidal disruption event, or an AGN flare. The change is larger in bluer filters, so the added light is hot. With two epochs the three options cannot be separated.
 - **E:** probably a supernova near a faint galaxy (new point source, five filters, weeks-long).
 - **G:** a blue transient on a faint red point-like source. A supernova in a compact host is possible. So are a dwarf-nova or AGN outburst.
@@ -214,3 +214,4 @@ These are judgment calls, not computed probabilities. **F**: high that it is a r
 
 ## Corrections
 - 2026-12-10: candidate A was withdrawn before posting (it is AT 2026ahmo). F's first detection was moved to 2026-11-28 (programme 1096 F184). F is at the *southern* tip of its host, as the coordinates show; an earlier internal note had said "northern".
+- 2026-12-29: the example calculation for F had a wrong lower limit. The distance modulus is 38.8 to 41.3, i.e. 0.6 to 1.8 Gpc (z about 0.12 to 0.33).

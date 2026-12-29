@@ -3,7 +3,7 @@ id: six-galaxies-extended-line-gas-hendrik
 name: Six galaxies with line-emitting gas far outside the nucleus
 batch_count: 6
 short_description: Glowing gas 6 to 14 arcsec long around six galaxies, one confirmed by a DESI spectrum with very strong [O III]
-claim: Six galaxies in the Legacy Surveys have gas that is bright in only one broad-band filter and reaches 6 to 14 arcsec, roughly 30 to 90 kpc if the photometric redshifts are right. This points to strong line emission, most likely [O III] lit by an active nucleus. For J042847.2+002533 a DESI spectrum confirms it at z = 0.349. The other five have no spectrum, so their redshifts and the power source are not confirmed.
+claim: Six galaxies in the Legacy Surveys have gas that is bright in only one broad-band filter and reaches 6 to 14 arcsec, roughly 30 to 70 kpc if the photometric redshifts are right. This points to strong line emission, most likely [O III] lit by an active nucleus. For J042847.2+002533 a DESI spectrum confirms it at z = 0.349. The other five have no spectrum, so their redshifts and the power source are not confirmed.
 claim_type: new discovery
 status: candidate
 kind: extended-emission-line-region-candidates
@@ -475,7 +475,7 @@ Lines of J042847.2+002533 in DESI:
 
 ## Inferred
 - **Redshifts of the other five** come from the filter pattern, assuming [O III] in the bright filter.
-- **Size:** 30 to 90 kpc at these redshifts.
+- **Size:** 30 to 70 kpc at these redshifts.
 - **Power source:** infrared colors of the nuclei fit active black holes. [O III] is about eight times stronger than H-beta in J0428, which also fits.
 
 ## Limits
@@ -497,4 +497,4 @@ Judgment calls, not computed probabilities.
 - `python3 findings/code/six-galaxies-extended-line-gas-hendrik/analyze.py` prints both tables.
 
 ## Corrections
-- None yet.
+- 2026-12-29: the size range is 30 to 70 kpc, not 30 to 90 kpc. It follows from the lengths and redshifts in the table (31, 36, 47, 62, 64 and 68 kpc).

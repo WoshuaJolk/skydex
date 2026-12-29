@@ -174,7 +174,8 @@ known_check:
   - AAVSO VSX
   - SIMBAD (mirror, 24 December)
   - NED
-  result: No entry for the eclipses. The outer orbits themselves are listed in Gaia DR4. TIC 4933150 is known as the proper-motion star 1RXS J070933.6-033809. The red-dwarf binaries of arXiv 2508.13941 were not compared in full.
+  - TESS eclipsing binaries of Kostov et al. 2025 (ApJS 279, 50), checked on 2026-12-29
+  result: The eclipses of TIC 178148775 are listed by Kostov et al. 2025 with a period of 3.736736 d, twice ours. No entry for the eclipses of the other three. The outer orbits themselves are listed in Gaia DR4. TIC 4933150 is known as the proper-motion star 1RXS J070933.6-033809. The red-dwarf binaries of arXiv 2508.13941 were not compared in full.
 reported_to: not yet
 ---
 
@@ -190,14 +191,14 @@ reported_to: not yet
 |---|---|---|---|---|---|
 | TIC 73630660 | 155.23900 -37.09081 | 13.314 d | 1.8% | 1001.5 d | triple system; pair of M dwarfs of about 0.5 solar masses each fits; period could be 26.63 d |
 | TIC 30738202 | 134.53027 -46.23475 | 73.3438 d | 3.5% | 73.44 d | companion of an M4 dwarf; brown dwarf or second red dwarf |
-| TIC 178148775 | 113.57506 -2.80112 | 1.8683893 d | 0.9% | 1101.8 d | triple system; only three timing points; period could be 3.7368 d |
+| TIC 178148775 | 113.57506 -2.80112 | 1.8683893 d | 0.9% | 1101.8 d | triple system; only three timing points; published period 3.736736 d with two similar minima (Kostov et al. 2025) |
 | TIC 4933150 | 107.38769 -3.63458 | 1.53127 d | 1.0% | 149.69 d | triple system of red dwarfs; period probably 3.0625 d; timing not yet modelled |
 
 Depths are as observed. TESS pixels cover 21 arcsec, so light of neighbours makes eclipses look shallower; for TIC 30738202 the true depth is about 8 to 9%.
 
 ## Inferred
 - **TIC 73630660.** The visible star is orbited by a pair of red dwarfs that eclipse each other. Their combined mass is about 1.03 solar masses, with only 8% of the light. The pull of the visible star shifts the eclipse times.
-- **TIC 178148775.** The same picture: about 1.15 solar masses with about 10% of the light.
+- **TIC 178148775.** The same picture: about 1.15 solar masses with about 10% of the light. The two minima are 1.0% and 0.9% deep and half an orbit apart (Kostov et al. 2025), so the inner pair takes 3.7367 d, not 1.8684 d.
 - **TIC 4933150.** Gaia gives 0.35 and 0.41 solar masses for the outer orbit. The times shift by up to 15 minutes, more than light travel time alone explains.
 - **TIC 30738202.** A dark companion would have about 45 Jupiter masses. The star is 0.7 to 0.8 mag too bright for its colour, which speaks for two similar red dwarfs and a grazing eclipse. Both remain possible.
 
@@ -221,4 +222,4 @@ Judgment calls, not computed probabilities.
 - `python3 findings/code/hidden-companions-eclipses-hendrik/eclipse_fit.py findings/code/hidden-companions-eclipses-hendrik/eclipse_lightcurves.csv` measures all mid-times again (needs numpy and scipy).
 
 ## Corrections
-- None yet.
+- 2026-12-29: the eclipses of TIC 178148775 were already published by Kostov et al. 2025 (ApJS 279, 50, table 3) with a period of 3.736736 d. Our 1.8683893 d is half of that. The outer orbit and the reading as a triple system are unchanged.
