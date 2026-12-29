@@ -1,0 +1,12 @@
+supernova,from,to,distance_arcsec,error_of_the_way_arcsec,at_the_place_up_to_arcsec,beside_it_above_arcsec,word,common_points
+SN 2009hd,itself in Hubble F814W 2009-12-14,4.4-micron point 2024-12-21,0.0076,0.0012,0.038,0.060,at the place,204+223
+SN 2009hd,itself in Hubble F555W 2009-12-14,4.4-micron point 2024-12-21,0.0070,0.0019,0.055,0.060,at the place,110+223
+SN 2009hd,itself in Hubble F814W 2009-12-14,3.0-micron point 2023-01-13,0.0066,,,,"measured beside, no mark",
+SN 2009hd,itself in Hubble F814W 2009-12-14,3.6-micron point 2023-01-13,0.0103,,,,"measured beside, no mark",
+SN 2009hd,itself in Hubble F555W 2009-12-14,3.0-micron point 2023-01-13,0.0077,,,,"measured beside, no mark",
+SN 2009hd,itself in Hubble F555W 2009-12-14,3.6-micron point 2023-01-13,0.0132,,,,"measured beside, no mark",
+SN 2009hd,4.4-micron point 2024-12-21,10-micron point 2023-01-13,0.0213,0.0039,0.10,,same source,165
+SN 2009hd,itself in Hubble F814W 2009-12-14,10-micron point 2023-01-13,0.0146,,,,"measured beside, no mark",
+SN 1979C,"radio place, way 1 (common points)",10-micron point 2023-01-17,0.0039,0.0105,0.10,0.122,at the place,34+83+327+108
+SN 1979C,"radio place, way 2 (pattern of soot)",10-micron point 2023-01-17,0.0221,,0.10,0.122,way 2; the two ways differ by 0.0232 (allowed 0.05),
+SN 1979C,radio place,point in Hubble F814W 2019-05-23,0.0094,,,,"measured beside, no mark",
