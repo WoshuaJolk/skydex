@@ -1,0 +1,144 @@
+{
+  "check_date": "2026-12-29",
+  "checked_utc": "2026-12-29T01:31:39.777558+00:00",
+  "primary_identification": "2025 NH552 (MPC/JPL, 63-day Rubin X05 arc; Horizons 6-yr extrapolation missed 2019 by 323-341 arcsec)",
+  "itf_link": "W84:RL00k68 (19 obs on 2019-08-29; 4 exposure timestamps match local stack to <0.4 s and are deduplicated)",
+  "publication_checks": {
+    "Skydex.org Index": {
+      "checked_utc": "2026-12-29T00:21:14.974381+00:00",
+      "query": "https://skydex.org/llms.txt",
+      "outcome": "clear",
+      "result": "0 matches among live skydex.org/llms.txt (1057099 bytes) and 30/30 DTN findings scanned.",
+      "propagation": false
+    },
+    "Skydex PR": {
+      "checked_utc": "2026-12-29T00:21:15.226148+00:00",
+      "query": "https://api.github.com/repos/macrogrants/skydex/pulls?state=open",
+      "outcome": "clear",
+      "result": "0 correspondance parmi 0 PR ouverte(s) sur macrogrants/skydex.",
+      "propagation": false
+    },
+    "IMCCE SkyBoT": {
+      "checked_utc": "2026-12-29T01:31:28.565193+00:00",
+      "query": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2458672.786955&-ra=308.709308&-dec=-18.744657&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexOps",
+      "outcome": "clear",
+      "result": "0 Solar System objects within 60\" at W84 across 2/2 anchor epoch(s): 2019-07-08 clear (JD 2458672.7870); 2019-08-29 clear (JD 2458724.5979)",
+      "propagation": false
+    },
+    "JPL sb_ident": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "https://ssd-api.jpl.nasa.gov/sb_ident.api (sb_class=TNO,CEN,TJN)",
+      "outcome": "clear",
+      "result": "0 match within 60\" at 2019-07-08T06:53:13 (sb_class=TNO,CEN,TJN, complete=True; ALL-class timeout: The read operation timed out; offline 1.60M ALL-class MPCORB.DAT.gz verified = 0 match).",
+      "propagation": false
+    },
+    "Gaia DR3": {
+      "checked_utc": "2026-12-28T23:36:43.158073+00:00",
+      "query": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "outcome": "clear",
+      "result": "0 Gaia DR3 sources within 15\" at 2019-07-08 position (2019-08-29 nearest G=16.50 at 6.88 arcsec).",
+      "propagation": false
+    },
+    "SIMBAD": {
+      "checked_utc": "2026-12-28T23:39:10.236559+00:00",
+      "query": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "outcome": "unavailable",
+      "result": "simbad.cds.unistra.fr: HTTP Error 404: Not Found",
+      "propagation": false
+    },
+    "NED": {
+      "checked_utc": "2026-12-28T23:39:30.743922+00:00",
+      "query": "https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10+prefname%2C+prefphytype%2C+ra%2C+dec%2C+z+FROM+NEDTAP.objdir+WHERE+CONTAINS%28POINT%28%27J2000%27%2C+ra%2C+dec%29%2C+CIRCLE%28%27J2000%27%2C+308.709308%2C+-18.744657%2C+0.004167%29%29+%3D+1",
+      "outcome": "clear",
+      "result": "0 NED extragalactic sources within 15\" at reference epoch.",
+      "propagation": false
+    },
+    "MPCORB": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "local:MPCORB",
+      "outcome": "clear",
+      "result": "Cache local MPCORB.DAT.gz présent (âge 6.1 j).",
+      "propagation": false
+    },
+    "MPC Distant": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "local:mpc_distant.txt",
+      "outcome": "clear",
+      "result": "0 unrelated strict matches among 10376 MPC Distant objects (local cache mpc_distant.txt).",
+      "propagation": false
+    },
+    "MPC ITF": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "local:MPC ITF",
+      "outcome": "clear",
+      "result": "0 tracklet ITF dans 60\" sur les époques testées.",
+      "propagation": false
+    },
+    "OpenAlex": {
+      "checked_utc": "2026-12-28T23:34:54.645280+00:00",
+      "query": "https://api.openalex.org/works?search=2025+NH552&per-page=5",
+      "outcome": "clear",
+      "result": "0 résultat OpenAlex pour '2025 NH552'.",
+      "propagation": false
+    },
+    "arXiv": {
+      "checked_utc": "2026-12-28T23:34:54.645280+00:00",
+      "query": "https://export.arxiv.org/api/query?search_query=all%3A%222025+NH552%22&max_results=5",
+      "outcome": "clear",
+      "result": "0 preprint arXiv pour '2025 NH552'.",
+      "propagation": false
+    },
+    "Zenodo": {
+      "checked_utc": "2026-12-28T23:34:54.645280+00:00",
+      "query": "https://zenodo.org/api/records?q=%222025+NH552%22&size=5",
+      "outcome": "clear",
+      "result": "0 dépôt Zenodo pour '2025 NH552'.",
+      "propagation": false
+    },
+    "MPC observation history": {
+      "checked_utc": "2026-12-29T00:21:45.027576+00:00",
+      "query": "https://data.minorplanetcenter.net/api/get-obs",
+      "outcome": "observations_clear",
+      "result": "10 public MPC observations retrieved for 2025 NH552 (station(s): X05).",
+      "propagation": true
+    },
+    "JPL SBDB": {
+      "checked_utc": "2026-12-29T00:21:45.606442+00:00",
+      "query": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2025 NH552",
+      "outcome": "expected_known",
+      "result": "Cataloged 2025 NH552 (n_obs_used=10, MPC).",
+      "propagation": false
+    },
+    "JPL Horizons": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "local:JPL Horizons",
+      "outcome": "expected_known",
+      "result": "Position propagée par Horizons pour 2025 NH552, W84, MJD UTC 58672.286955.",
+      "propagation": false
+    },
+    "Skydex follow-ups": {
+      "checked_utc": "2026-12-29T00:21:44.672494+00:00",
+      "query": "https://skydex.org/2025-nh552-6yr-precovery.json",
+      "outcome": "clear",
+      "result": "404 (not yet published; 0 follow-ups)",
+      "propagation": false
+    }
+  },
+  "update_checks": {
+    "SBDB_arc_days": 63,
+    "skydex_llms_entries_checked": 3206,
+    "skydex_open_prs_checked": 0,
+    "index_and_pr_alias_matches": 0,
+    "skydex_proximity_flags_W84_approx_deg": {
+      "roman-1086-j2045279-200433": 5.72
+    },
+    "OpenAlex": "0 hits",
+    "arXiv": 0,
+    "Zenodo": 0,
+    "MPC_get_obs_X05": 10,
+    "MPC_Distant_10376": "0 unrelated strict matches",
+    "SIMBAD": "unavailable (CFA timeout; CDS 404)",
+    "JPL_sb_ident": "HTTP Error 429: Too Many Requests",
+    "note_2021_dropped": "The 2021-09-12/13 epoch near Gaia G=15.34 (6.4 arcsec) was refuted and removed; 2019 positions are clear (0 Gaia/NED within 15 arcsec on 2019-07-08)."
+  }
+}
