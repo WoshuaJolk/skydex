@@ -1,0 +1,29 @@
+n,message,target,shift_arcmin,off_arcmin,strength_percent,outcome,off_at_printed_place_arcmin,strength_at_printed_place_percent,outcome_at_printed_place,off_arcmin_second_sum
+1,Arecibo message,M 13,0.69,2.83,1.1,"misses the middle, inside the cluster",,,,2.83
+2,Message to Altair,Altair,0.64,0.29,100.0,hits,,,,0.30
+3,Cosmic Call 1999,16 Cygni A,0.63,0.76,86.8,hits,0.95,80.3,hits,0.76
+4,Cosmic Call 1999,HD 178428,0.66,0.87,83.1,hits,1.63,52.7,"hits, weakened",0.87
+5,Cosmic Call 1999,15 Sagittae,0.62,1.57,55.1,"hits, weakened",4.08,1.8,misses,1.57
+6,Cosmic Call 1999,Gliese 777,0.62,1.00,78.5,hits,7.12,<1,far off,1.00
+7,Teen Age Message,HD 197076,0.66,0.49,94.4,hits,,,,0.49
+8,Teen Age Message,37 Geminorum,0.35,0.28,98.1,hits,,,,0.28
+9,Teen Age Message,47 Ursae Majoris,0.67,0.21,99.0,hits,,,,0.21
+10,Teen Age Message,HD 126053,0.44,1.41,61.7,"hits, weakened",,,,1.41
+11,Teen Age Message,HD 76151,0.62,0.30,97.8,hits,,,,0.30
+12,Teen Age Message,HD 193664,0.67,0.41,96.1,hits,,,,0.41
+13,Cosmic Call 2003,HD 10307,0.42,1.45,60.2,"hits, weakened",,,,1.48
+14,Cosmic Call 2003,Gliese 208,0.63,0.64,90.6,hits,,,,0.64
+15,Cosmic Call 2003,55 Cancri,0.62,0.54,93.1,hits,,,,0.54
+16,Cosmic Call 2003,47 Ursae Majoris,0.53,0.39,96.5,hits,,,,0.39
+17,Cosmic Call 2003,Gliese 49,0.56,1.05,76.6,hits,,,,1.05
+18,Across the Universe,Polaris,0.66,1.08,55.9,"hits, weakened",,,,1.08
+19,Doritos advert,47 Ursae Majoris,0.41,0.51,100.0,hits,,,,0.51
+20,A Message From Earth,Gliese 581,0.58,0.41,96.1,hits,,,,0.41
+21,Hello From Earth,Gliese 581,0.22,0.72,77.2,hits,,,,0.72
+22,RuBisCo Stars,TZ Arietis (GJ 83.1),0.67,1.10,50.6,"hits, weakened",,,,1.10
+23,RuBisCo Stars,Teegarden's Star,0.69,1.94,11.8,misses,,,,1.94
+24,RuBisCo Stars,Kappa1 Ceti,0.69,0.40,91.2,hits,,,,0.40
+25,Reply to the Wow signal,HD 54351,0.54,1.46,29.7,"hits, weakened",,,,1.46
+28,Lone Signal,Gliese 526,0.37,1.22,88.8,hits,,,,1.22
+29,A Simple Response,Polaris,0.63,0.04,100.0,hits,,,,0.04
+30,Sonar Calling,Luyten's Star,0.20,1.72,99.5,hits,,,,1.72

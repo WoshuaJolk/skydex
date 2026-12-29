@@ -1,0 +1,10 @@
+star,telescope,line_to_overhead_deg,star_from_overhead_deg,partner_off_the_line_deg,used
+AT Vir,Gemini South,38.0,32.7,2.1 and 1.9,yes
+BH Peg,Gemini North,112.1,11.6,84.3 and 84.8,no
+DN Aqr,Gemini South,118.8,13.9,36.9,no
+IK Hya,Gemini South,75.0,12.8,24.5 and 27.8,no
+IU Car,Gemini South,132.1,35.6,18.0,yes
+TT Cnc,Gemini North,40.6,8.8,18.4 and 23.6,no
+TT Cnc,Gemini South,158.8,46.7,43.4 and 38.2,yes
+V0445 Oph,Gemini South,43.2,34.5,1.6 and 1.6,yes
+WZ Hya,Gemini South,129.6,29.5,6.4,yes
