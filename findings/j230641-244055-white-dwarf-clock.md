@@ -198,7 +198,7 @@ Gray points in the plot are second possible times, half a flash away. In three c
 
 ## What was known before
 
-This is the third known "white dwarf pulsar". The two others were known to slow down at a similar pace: AR Scorpii by -4.74e-17 or -4.95e-17, depending on the method, and J1912-4410 by -4.05e-17 Hz per second. (The two published periods of J1912-4410 do not fit together.) For this star we found no published value on 23 December 2026.
+This is the third known "white dwarf pulsar". The two others were known to slow down at a similar pace: AR Scorpii by -4.74e-17 or -4.95e-17, depending on the method, and J1912-4410 by -4.05e-17 Hz per second. (The two published periods of J1912-4410 do not fit together.) A slowing clock alone does not mark a white dwarf pulsar: [Gaia22ayj](https://arxiv.org/abs/2501.01490) slows down, too, and still swallows gas. This star has its class from the discovery paper. There it rests mainly on the spectrum (a red dwarf with mostly narrow lines), the flashes and the missing signs of falling gas, not on any slowing. For the slowing of this star we found no published value on 23 December 2026.
 
 ## The light we used
 

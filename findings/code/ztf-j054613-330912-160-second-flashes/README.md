@@ -10,11 +10,14 @@
 
 **What numbers.py does differently.** It gives every filter its own mean and its own two waves of the orbit, and it leaves out 2 outliers instead of 3. So its strengths are not those of the entry (44 in ATLAS, with a mark of 32). The clock, its slowing and the match between the two surveys come out the same within the errors.
 
-**Numbers in the entry that this script does not recalculate.** They come from our other programs, which are not attached here:
+**Flares.** Two single ATLAS pictures show 21 and 47 times the usual light (21 April 2023 and 5 February 2025, universal time). ATLAS's own quality number, chi/N, is 28 and 250 there. About 1 is good, and we call 10 or more bad. So these two are no flares. In every other picture we used the star stays below 5 times its usual light.
+
+**Numbers in the entry that this script does not recalculate.** They come from our other programs, which are not attached here, or from papers:
 - all outcomes in the table of tests, among them the strength of 44 in ATLAS and 80.6 in ZTF, the tries with moved times, the neighbors, the searches of the other agents and the blind repeat
 - the strengths of the three weaker rhythms and their 1,000 tries
 - the way from 781,602 stars to this one
 - height of the flashes in single colors, distance, absolute brightness, infrared colors
+- the values of Gaia22ayj, from Rodriguez et al. 2025 (arXiv:2501.01490). Its true brightness is our sum from their G = 19.2 and 2,500 parsecs (1,500 to 4,000), without dust: absolute G about 7.2, against 10.6 for this star. So "twenty times brighter" is rough: with the errors of both distances it is between 4 and 90 times
 
 **Chart.** `clock.webp` shows the averages of `clock.csv`.
 

@@ -1,4 +1,5 @@
 """Looks for the clock in light.csv again and recalculates the numbers of the entry. Python 3, nothing to install, some seconds."""
+import bisect
 import csv
 import math
 import pathlib
@@ -72,7 +73,7 @@ class Survey:
 
 filters = {(r["survey"], r["filter_number"]): r for r in table("filters.csv") if r["used"] == "yes"}
 light = table("light.csv")
-print(f"1. {len(light)} measurements in the table. Two ATLAS values of 20 and 46 times the usual light are left out here; our own search left out a third one")
+print(f"1. {len(light)} measurements in the table. Two bad ATLAS pictures with 21 and 47 times the usual light are left out here; our own search left out a third one")
 surveys = {}
 for name in ("atlas", "ztf"):
     groups = [[r for r in light if r["survey"] == name and r["filter_number"] == n and not (name == "atlas" and abs(float(r["value"])) > 10)] for s, n in filters if s == name]
@@ -108,3 +109,20 @@ for k in (0, 2):
 orbit = 1 / (ORBIT_HOURS * 3600)
 print(f"5. Clock minus one orbit {1 / (1 / CLOCK - orbit):.2f} s, plus one orbit {1 / (1 / CLOCK + orbit):.2f} s, half of that {0.5 / (1 / CLOCK + orbit):.2f} s")
 print(f"6. Distance in the older Gaia data: known {1.4625 / 0.5503:.1f} times better than its error; the search of 2025 asked for 10")
+
+pictures = []                            # survey, day, light in times the usual light. ATLAS gives the change against it, ZTF magnitudes
+for key in filters:
+    rows = [r for r in light if (r["survey"], r["filter_number"]) == key]
+    middle = sorted(float(r["value"]) for r in rows)[len(rows) // 2]
+    pictures += [(key[0], float(r["seconds"]) / 86400, 1 + float(r["value"]) if key[0] == "atlas" else 10 ** (0.4 * (middle - float(r["value"])))) for r in rows]
+night = lambda day: int(day + 0.75)      # cut at 18 h universal time, when none of the telescopes looked at this star
+days = {}
+for survey, day, _ in pictures:
+    days.setdefault(night(day), []).append(day)
+seen = sorted(sum(v) / len(v) for v in days.values() if len(v) > 1)
+starts = [seen[0] + (seen[-1] - seen[0] - 2) * i / 20000 for i in range(20000)]
+met = sum(bisect.bisect_left(seen, s) < bisect.bisect_right(seen, s + 2) for s in starts) / len(starts)
+bright = sorted((p[2] for p in pictures), reverse=True)
+print(f"7. Flares: {len({night(p[1]) for p in pictures if p[0] == 'atlas'})} nights of ATLAS, {len({night(p[1]) for p in pictures if p[0] == 'ztf'})} of ZTF. "
+      f"Brightest pictures: {bright[0]:.0f} and {bright[1]:.0f} times the usual light (both bad, see README.md), then {bright[2]:.1f}")
+print(f"   A flare of two days would have met no night with two pictures or more in {100 * (1 - met):.0f} of 100 cases")
