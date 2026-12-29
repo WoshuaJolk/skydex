@@ -1,0 +1,19 @@
+item,value,note
+name,Sk -69 98,"also TIC 179308589, Gaia DR3 4658170208955675904, 2MASS J05182739-6937015"
+RA_deg_ICRS,79.61423,"Gaia DR3 position, epoch 2016"
+Dec_deg_ICRS,-69.61712,
+RA_hms,05:18:27.42,
+Dec_dms,-69:37:01.6,
+G_mag,12.22,Gaia DR3; BP-RP -0.24; V 12.23
+spectral_type,B0,Rousseau et al. 1978; He II 5411 seen in MUSE
+period_days,210.9443 +- 0.0023,"fitted on six TESS eclipses, one of them (sector 27) half seen; the five others alone give 210.9430 +- 0.0005 (made after looking); a seventh (September 2025; first half only), ASAS-SN (2015-2026), ASAS-3 (2000-2007) and VISTA (2022) check it independently"
+T0_BTJD,1415.268 +- 0.014,BTJD = BJD - 2457000; the five others alone give 1415.283 +- 0.003
+eclipse_depth_TESS,31 +- 2 %,"of Sk -69 98's own TESS light (method recovering 0.99 of 197 planted eclipses); flat bottom 0.37 d, total length 1.12 d (the five eclipses seen from start to end)"
+eclipse_depth_VISTA_J,22.6 +- 0.7 %,"eclipse of 2022-11-08, VIRCAM frames dark-subtracted and flat-fielded (raw frames 22.7 +- 1.0 %); why it is lower than TESS is not known"
+MUSE_epoch_1,"MJD 57005.28, phase 0.318",ESO ADP.2016-06-20T10:56:54.878
+MUSE_epoch_2,"MJD 57021.11, phase 0.393",ESO ADP.2016-06-15T12:28:49.481; lines +11.4 +- 1.5 km/s vs epoch 1; a star in the same cubes +2.0 +- 2.2; net +9.4 +- 2.7
+GALAH_epoch,"MJD 57761.505, phase 0.903","sobject 170108002201167, Hbeta 278 +- 20 km/s"
+predicted_mid_eclipse_E15,2027-06-22 22:22 UTC,"BTJD 4579.432, +- about 1 h"
+predicted_mid_eclipse_E16,2028-01-19 21:02 UTC,"BTJD 4790.377, +- about 1 h"
+predicted_mid_eclipse_E17,2028-08-17 19:42 UTC,"BTJD 5001.321, +- about 1 h"
+predicted_mid_eclipse_E18,2029-03-16 18:22 UTC,"BTJD 5212.265, +- about 1 h"
