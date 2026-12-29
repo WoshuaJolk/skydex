@@ -1,0 +1,12 @@
+category,target,dss_region,dss_date_hdr,usnob_or_hdr_epoch,true_or_bycd_epoch,blind_pm_epoch_yr,blind_pm_err_yr,n_stars,color_slope,note
+pm_calibration,POS_S075_J1582,S075,1985-06-10T18:08,1985.44,1975.44,1975.765,0.562,272,0.153,20x shuffled PM median err 39.5 yr; RMS 0.104 arcsec
+pm_calibration,POS_S390_J2359,S390,1986-05-31T13:57,1986.41,1976.41,1978.428,1.315,1261,0.995,20x shuffled PM median err 39.7 yr; RMS 0.360 arcsec
+pm_calibration,POS_S673_SWAPPED,S673,1982-06-29T18:22,1982.49,1983.77,1982.59,0.99,185,0.089,20x shuffled PM median err 31.7 yr; RMS 0.165 arcsec
+pm_calibration,NEG_CLEAN_IS814,IS814,1995-07-07T15:48:00,1995.51,1995.51,1995.767,0.488,392,-0.661,20x shuffled PM median err 20.4 yr; RMS 0.105 arcsec
+pm_calibration,NEG_CLEAN_IS815,IS815,1992-09-02T12:55:00,1992.67,1992.67,1992.506,0.538,313,-0.723,20x shuffled PM median err 23.3 yr; RMS 0.106 arcsec
+swapped_or_audit_plate,SWAP_F786,XI786,2000/05/23,1991.1,2000.391,1999.564,0.48,307,-0.592,"usnob SN03799 (75m) -> PN07956 (60m, 2000-05-23T04:53); usnob.data implied I=1999.98; single-cutout linear PM audit 1998.73+/-1.70 yr (+4.5 sigma); Hixson mid 04:56:00 (-3.0m)"
+swapped_or_audit_plate,SWAP_F571,XI571,2000/05/03,1999.21,2000.337,2000.079,0.332,249,-0.647,"usnob SN07797 (80m) -> PN07951 (75m, 2000-05-03T05:20); usnob.data implied I=1999.89; Hixson mid 05:20:30 (-0.5m)"
+swapped_or_audit_plate,SWAP_F857,IS857,1986/04/01,1996.238,2000.339,1986.119,0.288,321,-0.661,"Provisional: usnob SN06717 (60m) vs PN07952 (67m, 2000-05-04T04:58, Hixson mid 04:55:30 +2.5m); equatorial Dec=-0.27 serves southern IS857 AN10955 (1986-04-01)"
+swapped_or_audit_plate,PN07953_F785,XI785,2000/05/05,2000.346,2000.342,2000.881,0.554,275,-0.669,"Palomar PN07953 (75m, 2000-05-05T05:12); Hixson mid 05:14:30 (-2.5m); near-IR passband confirmed"
+swapped_or_audit_plate,PN07959_F715,XI715,2000/06/01,2000.42,2000.416,2000.26,0.369,272,-0.754,"Palomar PN07959 (75m, 2000-06-01T05:06); asteroid (1914) SNR 116.02 (dt=+3m); Hixson mid 05:09:30 (-3.5m)"
+swapped_or_audit_plate,SERCI_AN15061,IS108,1992/07/21,1992.558,1992.554,1993.193,0.245,713,-0.578,"Provisional: AN15061 (IS108, 1992-07-21) retains upstream UKST 4h LST typo (03:09 vs 23:09) corroborated in WFPDB SID124"
