@@ -1,0 +1,120 @@
+{
+ "A_blend_unlensed": {
+  "mass_msun_2.5_50_97.5": [
+   1.759,
+   3.767,
+   8.335
+  ],
+  "mass_median_per_chain": [
+   3.76,
+   3.78
+  ],
+  "P(M>3)": 0.7251,
+  "best_log_posterior": 27.46,
+  "chi2_light": 90.4,
+  "n_light": 129,
+  "n_positions": 123,
+  "thetaE_mas": [
+   2.505,
+   4.092,
+   6.027
+  ],
+  "piE": [
+   0.079,
+   0.133,
+   0.202
+  ],
+  "tE_day": [
+   94.983,
+   105.278,
+   117.32
+  ],
+  "source_light_fraction": [
+   0.207,
+   0.264,
+   0.335
+  ],
+  "blend_offset_mas": [
+   2.262,
+   3.427,
+   4.904
+  ],
+  "blend_offset_mean_sd": [
+   3.47,
+   0.68
+  ],
+  "blend_offset_north_east_mas": [
+   2.64,
+   2.18
+  ],
+  "delta_chi2_deflection": 40.2
+ },
+ "B_blend_lensed": {
+  "mass_msun_2.5_50_97.5": [
+   0.646,
+   1.141,
+   2.11
+  ],
+  "mass_median_per_chain": [
+   1.14,
+   1.14
+  ],
+  "P(M>3)": 0.0047,
+  "best_log_posterior": 28.21,
+  "chi2_light": 90.0,
+  "n_light": 129,
+  "n_positions": 123,
+  "thetaE_mas": [
+   1.167,
+   1.743,
+   2.361
+  ],
+  "piE": [
+   0.102,
+   0.182,
+   0.396
+  ],
+  "tE_day": [
+   69.256,
+   90.551,
+   101.475
+  ],
+  "source_light_fraction": [
+   0.269,
+   0.347,
+   0.632
+  ],
+  "blend_offset_mas": [
+   3.17,
+   5.608,
+   7.319
+  ],
+  "blend_offset_mean_sd": [
+   5.49,
+   1.03
+  ],
+  "blend_offset_north_east_mas": [
+   3.95,
+   2.62
+  ],
+  "delta_chi2_deflection": 41.6
+ },
+ "null_delta_chi2_model_A": [
+  -1.7,
+  -1.6,
+  -1.4,
+  -1.4,
+  -1.4,
+  -1.3,
+  -1.0,
+  -0.9,
+  -0.9,
+  -0.8,
+  -0.7,
+  -0.4,
+  -0.0,
+  0.1,
+  0.5,
+  1.6
+ ]
+}
