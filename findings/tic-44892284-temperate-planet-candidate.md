@@ -120,7 +120,7 @@ The search puts 13.7402 days first at 6.6 sigma, but only just: 9.32 days reache
 | 260 other red dwarfs on the same detectors, at the same moments | none above 2.4 sigma; 6.7 for this star |
 | 315 neighbouring red dwarfs searched for dips at periods of 13.24 to 14.24 d | 1 as strong as this star; 2 to 7 in each of four other one-day ranges |
 | Average of four teams' light curves, 14 transits | 7.6 sigma |
-| Place of the dimming | within about 2" of the star; the only close neighbour (22", G = 20.5) would have to lose 70% of its light |
+| Place of the dimming | within about 2" of the star; the only close neighbour in Gaia's list (22", G = 20.5) would have to lose 70% of its light |
 | Shorter periods, down to 0.12 d | no dips |
 
 ## Discussion
