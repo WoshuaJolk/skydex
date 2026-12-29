@@ -1,6 +1,8 @@
 """How often would an ordinary orbit pass for a wide one?  Orbits with semi-major axis 39-48 au, eccentricity 0.05-0.3 and any
-inclination are placed at SFJC-R1's position and distance, observed at its 18 times with its errors, and fitted as in fit.py.
-Prints the lower limit of the semi-major axis for each.  Python 3 with numpy; about a minute.     python3 control.py [number]
+inclination are placed at an object's position and distance (SFJC-R1 if none is named), observed at its times with its errors,
+and fitted as in fit.py.
+Prints the lower limit of the semi-major axis for each.  Python 3 with numpy; about a minute.     python3 control.py [number] [object low high]
+For example: python3 control.py 40 SFJC-R5 36.0 36.6     or     python3 control.py 40 SFJC-R6 38.2 39.0   (distances from the Sun, au)
 """
 import math
 import os
@@ -13,15 +15,16 @@ import fit
 
 def main():
     number = int(sys.argv[1]) if len(sys.argv) > 1 else 40
+    name, low_r, high_r = (sys.argv[2], float(sys.argv[3]), float(sys.argv[4])) if len(sys.argv) > 4 else ("SFJC-R1", 36.5, 37.5)
     here = os.path.dirname(os.path.abspath(__file__))
-    a = fit.load(os.path.join(here, "astrometry.csv"))["SFJC-R1"]
+    a = fit.load(os.path.join(here, "astrometry.csv"))[name]
     track, n = fit.Track(a), len(a)
     o0 = np.array([np.polyval(c, 0.0) for c in track.coef])
     low = []
     for seed in (100, 101):
         rng, k = np.random.default_rng(seed), 0
         while k < number // 2:
-            axis, ecc, r = rng.uniform(39, 48), rng.uniform(0.05, 0.3), rng.uniform(36.5, 37.5)
+            axis, ecc, r = rng.uniform(39, 48), rng.uniform(0.05, 0.3), rng.uniform(low_r, high_r)
             if not axis * (1 - ecc) < r < axis * (1 + ecc):
                 continue
             k += 1
