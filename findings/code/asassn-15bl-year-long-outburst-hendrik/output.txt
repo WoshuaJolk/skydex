@@ -1,0 +1,12 @@
+bright phase: 9 Gaia visits over 340 days, median G = 17.02, range 16.76-17.26
+fading 2016 to January 2017: 0.0048 mag per day
+8 January 2015, 3-sigma limits: [('g', 19.57), ('r', 19.13), ('i', 19.7)]
+16-17 January 2015: [('g', 16.77), ('r', 16.55), ('i', 16.77), ('z', 16.66), ('g', 16.24), ('r', 16.06), ('i', 15.72), ('z', 15.6)]
+DECam MJD 57784.3152 g: 19.748 (3-sigma limit 24.73)
+DECam MJD 57784.3165 r: 20.421 (3-sigma limit 24.36)
+DECam MJD 57849.9967 z: 19.796 (3-sigma limit 22.83)
+DECam MJD 58506.1974 z: not detected (3-sigma limit 22.7)
+DECam MJD 58506.1991 z: 23.156 (3-sigma limit 23.33)
+DECam MJD 58829.3174 z: not detected (3-sigma limit 22.72)
+DECam MJD 59250.1509 g: 23.405 (3-sigma limit 24.77)
+Gaia DR3 parallax 0.851 +/- 0.108 mas: 1175 pc; absolute magnitude 6.7 bright, 13.1 faint; range 6.4 mag

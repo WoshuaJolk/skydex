@@ -1,0 +1,14 @@
+LAMOST Ca II 8500               14.5 +- 0.5 angstroms (positive = emission)
+LAMOST Ca II 8544               14.7 +- 0.5 angstroms (positive = emission)
+LAMOST Ca II 8665               16.9 +- 0.5 angstroms (positive = emission)
+LAMOST Mg I + Fe II 5172         6.8 +- 0.5 angstroms (positive = emission)
+LAMOST Fe II 5318                2.1 +- 0.3 angstroms (positive = emission)
+LAMOST H-alpha                   0.7 +- 0.2 angstroms (positive = emission)
+Gaia Ca II 8500: peaks 159 km/s apart, height 4.1 and 3.0 times the continuum
+Gaia Ca II 8544: peaks 150 km/s apart, height 4.0 and 3.2 times the continuum
+Gaia Ca II 8665: peaks 139 km/s apart, height 3.9 and 3.2 times the continuum
+ztf_g: 266 nights or visits, 14.29 to 16.52 mag, strongest period 39.3 days (power 0.23)
+ztf_r: 236 nights or visits, 13.60 to 15.82 mag, strongest period 39.4 days (power 0.41)
+ztf_i: 72 nights or visits, 13.59 to 15.95 mag, strongest period 39.4 days (power 0.43)
+gaia: 31 nights or visits, 13.61 to 15.33 mag, strongest period 39.6 days (power 0.44)
+distance 229 pc, absolute G 7.74, tangential speed 107 km/s

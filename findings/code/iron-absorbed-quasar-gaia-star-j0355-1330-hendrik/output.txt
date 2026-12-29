@@ -1,0 +1,24 @@
+SPHEREx: 256 images, 231 usable, 0 read errors
+
+H-alpha line: brightness on the line (1.83-1.87 um) relative to the surroundings
+  quasar_mjy           on [2.33 2.26 2.26 2.29]  off 0.88 +- 0.07  ratio 2.58  excess 18.9 sigma
+  quasar_aperture_mjy  on [2.47 2.44 2.36 2.43]  off 0.91 +- 0.12  ratio 2.67  excess 13.0 sigma
+  star_mjy             on [11.2  10.31 12.05 12.66]  off 11.87 +- 2.21  ratio 0.98  excess -0.1 sigma
+  star_aperture_mjy    on [14.03 13.61 13.7  13.69]  off 13.57 +- 2.13  ratio 1.01  excess 0.1 sigma
+  pass 1: z = 1.793 +- 0.003 (fit only), height 1.66 mJy, chi-squared drops by 347, 16 images
+  pass 2: z = 1.798 +- 0.004 (fit only), height 1.55 mJy, chi-squared drops by 151, 12 images
+  both: z = 1.796 +- 0.002 (fit only), height 1.61 mJy, chi-squared drops by 504, 28 images
+
+Luminosity, no dust correction, no lensing correction (H0 = 70, Om = 0.3): log lambda*L = 46.77 at 3100 A, 46.71 at 5100 A
+  total, with standard factors 5.15 and 9.26: log L = 47.48 and 47.68; factor uncertainty about 0.2 dex
+Gaia spectrum: mean 0.172 mJy at 0.70-0.74 um, 0.827 mJy at 0.79-0.81 um
+
+Legacy Survey DR10 catalogue within 2 arcsec:
+  0.02 arcsec  type PSF  radius 0.00  flux g r i z = 13.22 28.86 148.25 245.72
+  0.59 arcsec  type EXP  radius 2.87  flux g r i z = 0.38 0.98 2.50 3.40
+  the same kind of companion (extended, within 1.5 arcsec) at 7 of 1429 stars of similar brightness
+  light at 1.2-3 arcsec relative to the median of 60 isolated stars, percent of the source:
+    g: quasar +5.8, stars -1.2 +- 5.3; 8 of 60 stars have at least as much
+    r: quasar +5.8, stars -0.2 +- 3.9; 2 of 60 stars have at least as much
+    i: quasar +1.0, stars +0.1 +- 1.7; 18 of 60 stars have at least as much
+    z: quasar +0.4, stars +0.1 +- 1.7; 25 of 60 stars have at least as much

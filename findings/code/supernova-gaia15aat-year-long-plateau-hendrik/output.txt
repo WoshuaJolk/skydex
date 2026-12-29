@@ -1,0 +1,26 @@
+luminosity distance 219 Mpc, distance modulus 36.70
+first Pan-STARRS point to mid-December 2014: 327 days; red-light magnitudes 17.85 to 18.49, factor 1.8
+brightest measured absolute magnitude -18.8 (i, galactic dust 0.03 mag)
+decline March to October 2015, as measured: 0.26 mag per 100 days in the rest frame (cobalt-56 alone: 0.98)
+decline March to October 2015, galaxy light subtracted: 0.42 mag per 100 days in the rest frame (cobalt-56 alone: 0.98)
+nickel-56 needed if radioactivity alone supplied the light, all of it trapped, explosion at the first detection:
+MJD 56873  +186 d  L = 6.2e+42 erg/s -> 2.3 solar masses; galaxy light subtracted: 2.1
+MJD 56903  +215 d  L = 5.5e+42 erg/s -> 2.6 solar masses; galaxy light subtracted: 2.4
+MJD 56910  +222 d  L = 5.5e+42 erg/s -> 2.8 solar masses; galaxy light subtracted: 2.5
+MJD 56949  +259 d  L = 4.9e+42 erg/s -> 3.4 solar masses; galaxy light subtracted: 3.1
+MJD 56970  +279 d  L = 4.5e+42 erg/s -> 3.8 solar masses; galaxy light subtracted: 3.3
+MJD 57005  +312 d  L = 4.1e+42 erg/s -> 4.7 solar masses; galaxy light subtracted: 4.1
+MJD 57040  +346 d  L = 3.7e+42 erg/s -> 5.6 solar masses; galaxy light subtracted: 4.8
+MJD 57056  +362 d  L = 2.7e+42 erg/s -> 4.8 solar masses; galaxy light subtracted: 3.8
+MJD 57105  +407 d  L = 1.9e+42 erg/s -> 5.1 solar masses; galaxy light subtracted: 3.7
+MJD 57153  +453 d  L = 1.7e+42 erg/s -> 6.8 solar masses; galaxy light subtracted: 4.7
+MJD 57209  +507 d  L = 1.5e+42 erg/s -> 10.0 solar masses; galaxy light subtracted: 6.5
+MJD 57252  +549 d  L = 1.3e+42 erg/s -> 12.6 solar masses; galaxy light subtracted: 7.5
+MJD 57267  +563 d  L = 1.2e+42 erg/s -> 13.4 solar masses; galaxy light subtracted: 7.6
+MJD 57326  +619 d  L = 1.2e+42 erg/s -> 21.0 solar masses; galaxy light subtracted: 11.5
+MJD 57351  +642 d  L = 9.7e+41 erg/s -> 21.5 solar masses; galaxy light subtracted: 9.7
+MJD 57381  +671 d  L = 7.8e+41 erg/s -> 22.3 solar masses; galaxy light subtracted: 7.0
+[O I] 630 nm: highest point at 636 nm (rest frame)
+[Ca II] 730 nm: highest point at 732 nm (rest frame)
+O I 777 nm: highest point at 783 nm (rest frame)
+Ca II 857 nm: highest point at 870 nm (rest frame)

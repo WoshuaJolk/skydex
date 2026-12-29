@@ -1,0 +1,7 @@
+normal brightness (median after April 2018): G = 20.02
+peak: G = 17.45 on MJD 57217, 10.6 times normal
+longest gap before the peak visit: 100 days
+W1: peak 2.34 times normal on MJD 57411, 194 days after the optical peak; last epoch 0.98
+W2: peak 2.05 times normal on MJD 57411, 194 days after the optical peak; last epoch 1.01
+distance modulus at z = 0.577 (H0 70, Om 0.3): 42.64; peak absolute magnitude (no K correction) -25.2
+extra light at peak (nu L_nu, G band): 2.3e+45 erg/s; energy in this band: 3.0e+52 erg

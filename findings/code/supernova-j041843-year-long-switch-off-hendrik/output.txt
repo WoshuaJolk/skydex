@@ -1,0 +1,13 @@
+luminosity distance 173 Mpc, distance modulus 36.19
+24 usable Gaia transits, MJD 56922.6 to 57556.8, G 17.72 to 20.47
+November 2014 to April 2015: 0.04 mag per 100 days
+first 421 days: G 17.72 to 18.41, factor 1.9
+from November 2015 the flux falls on a straight line; it would reach zero at MJD 57585, scatter 2.1% of the starting flux
+absolute magnitude (G, no dust or colour correction): -18.5 at the first Gaia visit
+DECam MJD 56632.306 g: 3-sigma limit 23.6 against the 2016-2018 images
+DECam MJD 57424.13 g,r: 3-sigma limit  bright point source at the detector edge, not measurable
+DECam MJD 57725.25 g: 3-sigma limit 23.84 
+DECam MJD 58052.35 g: 3-sigma limit 23.85 
+DECam MJD 58163.1 g: 3-sigma limit 23.8 
+H-alpha: peak at 684 nm observed, redshift 0.042
+Ca II triplet: peak at 892 nm observed, redshift 0.041

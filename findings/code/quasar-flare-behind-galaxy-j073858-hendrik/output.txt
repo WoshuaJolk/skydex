@@ -1,0 +1,4 @@
+Gaia: faintest 19.57, brightest 17.27 on MJD 58222
+SkyMapper September 2021: [19.4919, 19.4746]
+single-star lens: chi-squared 165 for 99 points, BIC 184, parameters [58262.508, 1018.204, 0.185]
+lopsided flare: chi-squared 137 for 99 points, BIC 160, parameters [58222.21, 273.282, 376.264]

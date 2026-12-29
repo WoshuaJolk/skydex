@@ -1,0 +1,8 @@
+quiet level 2014 to March 2017: G 21.48, scatter 0.16, 15 visits
+peak: G 17.60 at MJD 58076, factor 36 above the quiet level
+plateau: 17 visits over 500 days, mean G 18.43, scatter 0.06, trend 0.016 mag per 100 days
+NEOWISE 3.4 um: 14.15 before, 12.30 at peak (factor 5.5), 13.40 in January 2024 (factor 2.0)
+NEOWISE 4.6 um: 13.63 before, 11.56 at peak (factor 6.7), 12.41 in January 2024 (factor 3.1)
+z = 0.117: dust temperature 1650 K falling to 832 K, infrared energy 1.5e+52 erg, absolute G at peak -21.2
+z = 0.180: dust temperature 1743 K falling to 879 K, infrared energy 3.7e+52 erg, absolute G at peak -22.2
+strongest line at 732 nm; as H-alpha this is redshift 0.115
