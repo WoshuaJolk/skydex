@@ -1,0 +1,817 @@
+plate,exposure,batch,time_used,sun_height_deg,field_height_deg
+dsr00436,0,A,As listed,5.4,-3.9
+dsr00437,0,A,As listed,24.8,57.6
+dsr00438,0,A,As listed,-7.4,-12.8
+dsr00439,0,A,As listed,17.7,-15.3
+dsr00440,0,A,As listed,6.3,29.8
+dsr00441,0,A,As listed,49.0,12.6
+dsr00442,0,A,As listed,30.5,0.4
+dsr00443,0,A,As listed,54.1,-27.9
+dsr00444,0,A,As listed,63.8,10.0
+dsr00445,0,A,As listed,26.3,-3.4
+dsr00446,0,A,As listed,35.6,25.1
+dsr00447,0,A,As listed,44.6,-27.4
+dsr00448,0,A,As listed,53.7,-3.6
+dsr00449,0,A,As listed,62.5,5.9
+dsr00450,0,A,As listed,5.7,-29.9
+dsr00451,0,A,As listed,14.4,-21.2
+dsr00452,0,A,As listed,23.4,17.7
+dsr00453,0,A,As listed,-26.7,-4.7
+dsr00454,0,A,As listed,-10.9,-25.8
+dsr00455,0,A,As listed,4.4,-22.2
+dsr00456,0,A,As listed,-23.6,-33.6
+dsr00457,0,A,As listed,-0.1,19.1
+dsr00458,0,A,As listed,17.3,-16.7
+dsr00459,0,A,As listed,38.2,-19.2
+dsr00460,0,A,As listed,-15.9,16.0
+dsr00461,0,A,As listed,-5.0,-3.9
+dsr00462,0,A,As listed,-20.2,8.3
+dsr00463,0,A,As listed,-10.2,2.2
+dsr00464,0,A,As listed,3.4,6.3
+dsr00465,0,A,As listed,21.9,22.8
+dsr00466,0,A,As listed,30.4,3.8
+dsr00467,0,A,As listed,45.8,26.2
+dsr00468,0,A,As listed,-36.6,-10.8
+dsr00469,0,A,As listed,-27.7,-31.8
+dsr00470,0,A,As listed,-33.6,0.6
+dsr00471,0,A,As listed,-24.5,20.0
+dsr00472,0,A,As listed,-15.5,-27.4
+dsr00473,0,A,As listed,-29.9,-19.2
+dsr00474,0,A,As listed,-18.2,3.7
+dsr00475,0,A,As listed,-4.7,11.9
+dsr00476,0,A,As listed,4.3,1.9
+dsr00477,0,A,As listed,12.9,-23.6
+dsr00478,0,A,As listed,-9.1,-25.0
+dsr00479,0,A,As listed,6.0,16.9
+dsr00480,0,A,As listed,17.1,29.7
+dsr00481,0,A,As listed,24.8,-24.4
+dsr00482,0,A,As listed,32.5,14.6
+dsr00483,0,A,As listed,38.6,29.7
+dsr00484,0,A,As listed,43.1,-15.0
+dsr00485,0,A,As listed,-37.2,-3.8
+dsr00486,0,A,As listed,-28.1,18.5
+dsr00487,0,A,As listed,15.5,-15.7
+dsr00488,0,A,As listed,-53.3,-26.1
+dsr00489,0,A,As listed,-40.8,2.3
+dsr00490,0,A,As listed,-31.8,14.1
+dsr00491,0,A,As listed,-22.9,-36.3
+dsr00492,0,A,As listed,-46.9,-33.1
+dsr00493,0,A,As listed,-37.7,29.5
+dsr00494,0,A,As listed,-17.2,-24.9
+dsr00495,0,A,As listed,-52.2,-29.9
+dsr00496,0,A,As listed,-43.1,-16.3
+dsr00497,0,A,As listed,-50.5,-33.2
+dsr00498,0,A,As listed,-41.4,-23.8
+dsr00499,0,A,As listed,-32.0,-5.8
+dsr00500,0,A,As listed,-23.1,16.2
+dsr00501,0,A,As listed,-14.5,-31.9
+dsr00502,0,A,As listed,-6.0,-23.9
+dsr00503,0,A,As listed,2.1,20.3
+dsr00504,0,A,As listed,10.2,-21.8
+dsr00505,0,A,As listed,17.4,-6.9
+dsr00506,0,A,As listed,23.7,-21.5
+dsr00507,0,A,As listed,29.1,-3.3
+dsr00508,0,A,As listed,33.2,16.7
+dsr00509,0,A,As listed,35.7,-36.1
+dsr00510,0,A,As listed,36.4,-34.2
+dsr00511,0,A,As listed,-10.0,-7.9
+dsr00512,0,A,As listed,-1.4,20.0
+dsr00513,0,A,As listed,6.8,-2.1
+dsr00514,0,A,As listed,15.1,-16.0
+dsr00515,0,A,As listed,22.3,11.3
+dsr00516,0,A,As listed,28.6,-15.6
+dsr00517,0,A,As listed,33.8,16.4
+dsr00518,0,A,As listed,37.4,-14.1
+dsr00519,0,A,As listed,-53.6,5.2
+dsr00520,0,A,As listed,-44.4,-1.4
+dsr00521,0,A,As listed,-35.3,-21.3
+dsr00522,0,A,As listed,-26.3,13.2
+dsr00523,0,A,As listed,-38.2,-29.9
+dsr00524,0,A,As listed,-28.9,-2.4
+dsr00525,0,A,As listed,-19.6,-29.8
+dsr00526,0,A,As listed,-10.2,-21.1
+dsr00527,0,A,As listed,-1.4,-3.3
+dsr00528,0,A,As listed,7.1,16.7
+dsr00529,0,A,As listed,-33.2,34.6
+dsr00530,0,A,As listed,8.1,-56.7
+dsr00531,0,A,As listed,16.4,-31.4
+dsr00532,0,A,As listed,24.2,-22.9
+dsr00534,0,A,As listed,39.7,19.8
+dsr00535,0,A,As listed,43.8,-16.2
+dsr00536,0,A,As listed,45.9,-0.6
+dsr00537,0,A,As listed,-28.4,-43.1
+dsr00538,0,A,As listed,-10.7,-15.5
+dsr00539,0,A,As listed,-1.6,4.9
+dsr00540,0,A,As listed,7.7,-40.6
+dsr00541,0,A,As listed,16.6,12.4
+dsr00542,0,A,As listed,25.3,-22.0
+dsr00543,0,A,As listed,41.6,-21.3
+dsr00544,0,A,As listed,48.4,-5.5
+dsr00545,0,A,As listed,53.8,9.7
+dsr00546,0,A,As listed,16.0,-22.5
+dsr00547,0,A,As listed,24.8,-42.7
+dsr00548,0,A,As listed,33.7,-17.7
+dsr00549,0,A,As listed,42.9,-42.0
+dsr00550,0,A,As listed,52.0,5.0
+dsr00551,0,A,As listed,61.0,-41.1
+dsr00552,0,A,As listed,20.6,-19.0
+dsr00553,0,A,As listed,29.5,1.2
+dsr00554,0,A,As listed,38.5,-12.1
+dsr00555,0,A,As listed,48.9,24.2
+dsr00556,0,A,As listed,1.8,-37.6
+dsr00557,0,A,As listed,10.6,-27.6
+dsr00558,0,A,As listed,19.6,-10.8
+dsr00559,0,A,As listed,28.6,7.7
+dsr00560,0,A,As listed,-0.6,-15.9
+dsr00561,0,A,As listed,8.2,18.7
+dsr00562,0,A,As listed,17.1,-9.4
+dsr00563,0,A,As listed,25.7,3.7
+dsr00564,0,A,As listed,34.8,20.4
+dsr00565,0,A,As listed,43.8,-7.0
+dsr00566,0,A,As listed,52.6,-13.5
+dsr00567,0,A,As listed,58.5,29.8
+dsr00568,0,A,As listed,5.1,-30.9
+dsr00569,0,A,As listed,14.1,3.8
+dsr00570,0,A,As listed,23.1,21.4
+dsr00571,0,A,As listed,32.2,-5.5
+dsr00572,0,A,As listed,40.3,21.5
+dsr00573,0,A,As listed,38.1,4.0
+dsr00574,0,A,As listed,46.9,-39.0
+dsr00575,0,A,As listed,59.6,-16.0
+dsr00576,0,A,As listed,-5.3,-9.8
+dsr00577,0,A,As listed,3.8,-30.5
+dsr00578,0,A,As listed,12.9,-22.1
+dsr00579,0,A,As listed,21.9,33.9
+dsr00580,0,A,As listed,30.8,18.4
+dsr00581,0,A,As listed,-28.2,-26.8
+dsr00582,0,A,As listed,-19.2,31.9
+dsr00583,0,A,As listed,-10.2,-11.5
+dsr00584,0,A,As listed,-1.1,0.4
+dsr00585,0,A,As listed,7.8,-24.8
+dsr00586,0,A,As listed,16.6,-14.2
+dsr00587,0,A,As listed,25.0,-0.7
+dsr00588,0,A,As listed,8.9,20.5
+dsr00589,0,A,As listed,17.4,1.7
+dsr00590,0,A,As listed,-47.4,-1.7
+dsr00591,0,A,As listed,-38.4,-23.0
+dsr00592,0,A,As listed,-49.4,-22.3
+dsr00593,0,A,As listed,-40.3,-6.4
+dsr00594,0,A,As listed,-31.3,-20.6
+dsr00595,0,A,As listed,-22.4,-3.2
+dsr00596,0,A,As listed,-13.7,17.1
+dsr00597,0,A,As listed,-5.2,-10.7
+dsr00598,0,A,As listed,-53.8,16.9
+dsr00599,0,A,As listed,-44.7,34.5
+dsr00600,0,A,As listed,-35.7,22.9
+dsr00601,0,A,As listed,-26.7,-8.5
+dsr00602,0,A,As listed,-17.9,31.2
+dsr00603,0,A,As listed,-9.3,21.9
+dsr00604,0,A,As listed,-0.9,2.9
+dsr00605,0,A,As listed,7.1,29.7
+dsr00606,0,A,As listed,14.7,20.5
+dsr00607,0,A,As listed,-58.2,-10.9
+dsr00608,0,A,As listed,17.0,-6.6
+dsr00609,0,A,As listed,30.3,-7.6
+dsr00610,0,A,As listed,34.1,9.5
+dsr00611,0,A,As listed,36.3,23.8
+dsr00612,0,A,As listed,36.6,-14.7
+dsr00613,0,A,As listed,35.0,9.2
+dsr00614,0,A,As listed,-44.5,-35.4
+dsr00615,0,A,As listed,-35.5,-16.9
+dsr00616,0,A,As listed,-26.5,-35.9
+dsr00617,0,A,As listed,-17.7,-10.9
+dsr00618,0,A,As listed,-9.1,12.1
+dsr00619,0,A,As listed,-0.8,-22.7
+dsr00620,0,A,As listed,7.1,-12.0
+dsr00621,0,A,As listed,14.6,-21.8
+dsr00622,0,A,As listed,21.4,-6.5
+dsr00623,0,A,As listed,27.3,-20.2
+dsr00624,0,A,As listed,-44.9,-21.2
+dsr00625,0,A,As listed,-30.8,1.7
+dsr00626,0,A,As listed,-21.8,-1.7
+dsr00627,0,A,As listed,-12.9,21.8
+dsr00628,0,A,As listed,-4.1,-22.8
+dsr00629,0,A,As listed,4.4,-4.6
+dsr00630,0,A,As listed,18.4,8.7
+dsr00631,0,A,As listed,27.3,23.6
+dsr00632,0,A,As listed,-8.2,-27.9
+dsr00633,0,A,As listed,9.5,-32.7
+dsr00634,0,A,As listed,18.6,-22.4
+dsr00635,0,A,As listed,4.5,-9.5
+dsr00636,0,A,As listed,13.4,3.5
+dsr00637,0,A,As listed,22.4,23.4
+dsr00638,0,A,As listed,31.5,-16.9
+dsr00639,0,A,As listed,40.5,3.4
+dsr00640,0,A,As listed,-5.7,-33.7
+dsr00641,0,A,As listed,0.2,-26.2
+dsr00642,0,A,As listed,9.0,-17.3
+dsr00643,0,A,As listed,20.0,14.5
+dsr00644,0,A,As listed,-1.9,29.8
+dsr00645,0,A,As listed,6.7,-14.6
+dsr00646,0,A,As listed,15.6,-1.4
+dsr00647,0,A,As listed,24.6,-14.4
+dsr00648,0,A,As listed,33.7,4.8
+dsr00649,0,A,As listed,42.7,-13.5
+dsr00650,0,A,As listed,51.7,17.5
+dsr00651,0,A,As listed,60.4,-12.4
+dsr00652,0,A,As listed,68.5,-3.7
+dsr00653,0,A,As listed,14.5,-24.3
+dsr00654,0,A,As listed,23.0,-16.4
+dsr00655,0,A,As listed,31.8,-5.9
+dsr00656,0,A,As listed,40.8,-17.7
+dsr00657,0,A,As listed,49.9,-1.7
+dsr00658,0,A,As listed,58.9,17.7
+dsr00659,0,A,As listed,12.9,-31.9
+dsr00660,0,A,As listed,21.6,9.3
+dsr00661,0,A,As listed,30.5,-30.0
+dsr00662,0,A,As listed,39.5,-16.7
+dsr00663,0,A,As listed,48.7,-28.7
+dsr00664,0,A,As listed,57.8,-11.6
+dsr00665,0,A,As listed,20.6,17.3
+dsr00666,0,A,As listed,29.4,34.9
+dsr00667,0,A,As listed,40.7,21.7
+dsr00668,0,A,As listed,9.8,-46.3
+dsr00669,0,A,As listed,18.4,-20.3
+dsr00670,0,A,As listed,27.2,24.9
+dsr00671,0,A,As listed,36.1,1.0
+dsr00672,0,A,As listed,45.1,19.8
+dsr00673,0,A,As listed,54.4,30.9
+dsr00674,0,A,As listed,63.4,-6.5
+dsr00675,0,A,As listed,12.1,31.2
+dsr00676,0,A,As listed,62.8,22.7
+dsr00677,0,A,As listed,2.6,-37.0
+dsr00678,0,A,As listed,12.0,-31.2
+dsr00679,0,A,As listed,20.9,-23.0
+dsr00680,0,A,As listed,6.8,7.2
+dsr00681,0,A,As listed,30.2,-17.2
+dsr00682,0,A,As listed,11.0,-9.7
+dsr00683,0,A,As listed,36.8,-6.6
+dsr00684,0,A,As listed,45.8,3.6
+dsr00685,0,A,As listed,54.8,-5.7
+dsr00686,0,A,As listed,64.0,3.1
+dsr00687,0,A,As listed,-4.0,-46.9
+dsr00688,0,A,As listed,4.7,-24.2
+dsr00689,0,A,As listed,13.5,-28.4
+dsr00690,0,A,As listed,22.5,-11.6
+dsr00700,0,A,As listed,31.5,-27.1
+dsr00701,0,A,As listed,40.6,-4.4
+dsr00702,0,A,As listed,49.6,-26.3
+dsr00703,0,A,As listed,58.3,17.3
+dsr00704,0,A,As listed,66.4,-7.2
+dsr00705,0,A,As listed,-1.1,21.3
+dsr00706,0,A,As listed,54.7,20.6
+dsr00707,0,A,As listed,0.6,38.7
+dsr00708,0,A,As listed,-31.5,-12.2
+dsr00709,0,A,As listed,-23.0,6.8
+dsr00710,0,A,As listed,-14.1,22.8
+dsr00711,0,A,As listed,-29.6,-8.3
+dsr00712,0,A,As listed,-20.7,-11.7
+dsr00713,0,A,As listed,-11.7,11.4
+dsr00714,0,A,As listed,-2.4,-11.4
+dsr00715,0,A,As listed,6.0,25.7
+dsr00717,0,A,As listed,12.9,-9.0
+dsr00718,0,A,As listed,21.6,4.7
+dsr00719,0,A,As listed,29.9,-8.2
+dsr00720,0,A,As listed,37.6,10.2
+dsr00721,0,A,As listed,44.4,24.0
+dsr00722,0,A,As listed,49.9,-15.2
+dsr00723,0,A,As listed,53.3,9.3
+dsr00724,0,A,As listed,54.2,-14.1
+dsr00725,0,A,As listed,-36.2,17.0
+dsr00726,0,A,As listed,46.6,31.6
+dsr00727,0,A,As listed,50.3,25.0
+dsr00728,0,A,As listed,50.5,-6.9
+fa13696,0,B,As listed,-63.1,8.4
+fa13711,0,B,As listed,35.7,12.6
+fa13739,0,B,As listed,33.4,-13.3
+fa13748,0,B,As listed,19.6,-16.0
+fa13749,0,B,As listed,44.6,-24.9
+fa13751,0,B,As listed,37.7,-15.8
+fa13752,0,B,As listed,31.3,-17.6
+fa13754,0,B,As listed,15.8,-17.2
+fa13755,0,B,As listed,7.3,-16.3
+fa13765,0,B,As listed,44.5,-18.7
+fa13767,0,B,As listed,44.4,-18.3
+fa13770,0,B,As listed,28.3,-19.2
+fa13771,0,B,As listed,20.5,-18.1
+fa13782,0,B,As listed,53.4,-35.2
+fa13784,0,B,As listed,41.1,-35.3
+fa13787,0,B,As listed,50.0,-36.1
+fa13788,0,B,As listed,54.9,-36.5
+fa13791,0,B,As listed,50.9,-36.0
+fa13793,0,B,As listed,36.7,-36.6
+fa13797,0,B,As listed,58.3,-36.2
+fa13801,0,B,As listed,48.1,-39.1
+fa13802,0,B,As listed,41.0,-40.3
+fa13803,0,B,As listed,48.5,-38.3
+fa13811,0,B,As listed,65.2,-43.4
+fa13822,0,B,As listed,65.1,-43.5
+fa13826,0,B,As listed,57.1,-43.2
+fa13827,0,B,As listed,65.6,-43.5
+fa13830,0,B,As listed,53.6,-44.4
+fa13831,0,B,As listed,26.1,-44.0
+fa13832,0,B,As listed,25.9,-44.3
+fa13833,0,B,As listed,38.0,-43.6
+fa13834,0,B,As listed,50.1,-43.2
+fa13835,0,B,As listed,61.0,-43.2
+fa13838,0,B,As listed,58.3,-43.1
+fa13840,0,B,As listed,60.2,-43.6
+fa13845,0,B,As listed,71.0,-42.6
+fa13851,0,B,As listed,23.1,-40.1
+fa13853,0,B,As listed,46.8,-39.4
+fa13855,0,B,As listed,7.2,-32.9
+fa13862,0,B,As listed,35.3,-34.8
+fa13863,0,B,As listed,57.3,-32.4
+fa13864,0,B,As listed,68.9,-33.5
+fa13865,0,B,As listed,37.9,-33.0
+fa13867,0,B,As listed,7.4,-32.7
+fa13868,0,B,As listed,18.6,-32.8
+fa13869,0,B,As listed,31.0,-32.5
+fa13870,0,B,As listed,43.6,-32.1
+fa13871,0,B,As listed,56.1,-32.3
+fa13872,0,B,As listed,17.8,-33.2
+fa13873,0,B,As listed,30.2,-31.4
+fa13874,0,B,As listed,42.8,-30.7
+fa13876,0,B,As listed,67.1,-31.6
+fa13882,0,B,As listed,66.0,-36.2
+fa13883,0,B,As listed,61.8,-29.4
+mc39128,0,C,As listed,63.7,-33.7
+mc39130,0,C,As listed,2.2,-1.6
+mc39131,0,C,As listed,16.6,-39.0
+mc39132,0,C,As listed,22.4,-22.7
+mc39151,0,C,As listed,4.8,78.1
+mc39152,0,C,As listed,-20.7,16.5
+mc39159,0,C,As listed,-29.2,-6.3
+mc39168,0,C,As listed,-25.5,26.2
+mc39176,0,C,As listed,-28.9,37.2
+mc39178,0,C,As listed,-21.2,24.1
+mc39179,0,C,As listed,-18.8,20.8
+mc39185,0,C,As listed,-38.9,44.4
+mc39186,0,C,As listed,-33.3,50.5
+mc39197,0,C,As listed,-45.3,66.9
+mc39213,0,C,As listed,-49.6,16.9
+mc39214,0,C,As listed,-45.8,18.1
+mc39221,0,C,As listed,-60.3,21.5
+mc39228,0,C,As listed,-52.6,20.9
+mc39229,0,C,As listed,-65.1,33.8
+mc39230,0,C,As listed,18.5,58.8
+mc39231,0,C,As listed,9.6,76.6
+mc39249,0,C,As listed,11.8,-35.0
+mc39254,0,C,As listed,38.4,24.4
+mc39255,0,C,As listed,31.9,27.4
+mc39256,0,C,As listed,41.2,1.6
+mc39259,0,C,As listed,43.0,24.3
+mc39272,0,C,As listed,29.0,-23.7
+mc39273,0,C,As listed,23.0,-19.7
+mc39274,0,C,As listed,38.0,-31.5
+mc39280,0,C,As listed,0.7,-7.8
+mc39290,0,C,As listed,-7.9,10.3
+mc39293,0,C,As listed,13.7,26.1
+mc39337,0,C,As listed,-34.3,50.9
+mc39352,0,C,As listed,-19.3,45.0
+mc39353,0,C,As listed,-28.5,53.5
+mc39357,0,C,As listed,-20.9,58.7
+mc39358,0,C,As listed,-38.1,71.1
+mc39359,0,C,As listed,-48.8,69.2
+mc39360,0,C,As listed,-51.6,88.1
+mc39371,0,C,As listed,-47.1,31.7
+mc39372,0,C,As listed,-34.0,18.7
+mc39406,0,C,As listed,-55.8,61.8
+mc39445,0,C,As listed,-33.6,51.8
+mc39446,0,C,As listed,-46.7,75.8
+mc39454,0,C,As listed,18.6,-7.7
+mc39456,0,C,As listed,-22.3,18.3
+mc39458,0,C,As listed,-44.6,69.7
+mc39460,0,C,As listed,-64.6,19.9
+mc39465,0,C,As listed,-65.8,10.2
+mc39482,0,C,As listed,9.1,-4.0
+mc39485,0,C,As listed,22.7,17.6
+mc39486,0,C,As listed,17.9,-5.4
+mc39489,0,C,As listed,-12.2,-7.5
+mc39505,0,C,As listed,30.2,37.5
+mc39528,0,C,As listed,52.5,-35.5
+mc39545,0,C,As listed,41.6,-16.6
+mc39582,0,C,As listed,18.9,4.7
+mc39604,0,C,As listed,-33.9,28.6
+mc39605,0,C,As listed,-29.2,25.6
+mc39613,0,C,As listed,-31.7,48.0
+mc39623,0,C,As listed,-32.9,42.9
+mc39645,0,C,As listed,-27.1,28.7
+mc39647,0,C,As listed,-60.6,25.9
+mc39649,0,C,As listed,2.2,55.4
+mc39658,0,C,As listed,-17.0,58.6
+mc39664,0,C,As listed,-6.4,50.8
+mc39666,0,C,As listed,21.5,60.2
+mc39676,0,C,As listed,2.3,55.8
+mc50066,0,C,As listed,24.6,-15.5
+mc50067,0,C,As listed,22.8,23.8
+mc50079,0,C,As listed,61.5,-38.8
+mc50080,0,C,As listed,62.3,-28.6
+dsr00436,0,A,Corrected,-30.2,74.5
+dsr00437,0,A,Corrected,-35.7,32.1
+dsr00438,0,A,Corrected,-19.5,26.2
+dsr00439,0,A,Corrected,-31.1,46.7
+dsr00440,0,A,Corrected,-26.7,45.0
+dsr00441,0,A,Corrected,-28.2,78.1
+dsr00442,0,A,Corrected,-22.4,86.1
+dsr00443,0,A,Corrected,-19.8,45.3
+dsr00444,0,A,Corrected,-16.3,73.9
+dsr00445,0,A,Corrected,-26.3,81.0
+dsr00446,0,A,Corrected,-26.8,59.1
+dsr00447,0,A,Corrected,-25.8,57.2
+dsr00448,0,A,Corrected,-23.4,79.9
+dsr00449,0,A,Corrected,-19.8,86.6
+dsr00450,0,A,Corrected,-20.9,56.0
+dsr00451,0,A,Corrected,-24.5,59.8
+dsr00452,0,A,Corrected,-26.9,58.5
+dsr00453,0,A,Corrected,-20.3,74.8
+dsr00454,0,A,Corrected,-32.0,45.5
+dsr00455,0,A,Corrected,-40.6,45.4
+dsr00456,0,A,Corrected,-23.3,44.1
+dsr00457,0,A,Corrected,-38.9,72.2
+dsr00458,0,A,Corrected,-45.2,45.3
+dsr00459,0,A,Corrected,-43.4,45.8
+dsr00460,0,A,Corrected,-29.5,56.1
+dsr00461,0,A,Corrected,-36.6,75.7
+dsr00462,0,A,Corrected,-28.6,72.1
+dsr00463,0,A,Corrected,-35.7,53.2
+dsr00464,0,A,Corrected,-43.3,68.5
+dsr00465,0,A,Corrected,-48.2,59.6
+dsr00466,0,A,Corrected,-47.5,70.6
+dsr00467,0,A,Corrected,-40.6,58.5
+dsr00468,0,A,Corrected,-23.8,67.9
+dsr00469,0,A,Corrected,-31.1,54.8
+dsr00470,0,A,Corrected,-26.7,85.8
+dsr00471,0,A,Corrected,-33.9,59.1
+dsr00472,0,A,Corrected,-40.7,57.5
+dsr00473,0,A,Corrected,-31.6,60.2
+dsr00474,0,A,Corrected,-40.7,88.9
+dsr00475,0,A,Corrected,-49.8,79.6
+dsr00476,0,A,Corrected,-54.4,53.8
+dsr00477,0,A,Corrected,-57.1,59.4
+dsr00478,0,A,Corrected,-49.3,58.7
+dsr00479,0,A,Corrected,-57.4,73.3
+dsr00480,0,A,Corrected,-59.5,44.2
+dsr00481,0,A,Corrected,-58.1,45.8
+dsr00482,0,A,Corrected,-54.0,76.6
+dsr00483,0,A,Corrected,-48.4,56.5
+dsr00484,0,A,Corrected,-41.9,60.8
+dsr00485,0,A,Corrected,-28.2,79.5
+dsr00486,0,A,Corrected,-35.6,58.2
+dsr00487,0,A,Corrected,-65.2,44.1
+dsr00488,0,A,Corrected,-24.1,46.2
+dsr00489,0,A,Corrected,-34.5,71.0
+dsr00490,0,A,Corrected,-42.0,74.5
+dsr00491,0,A,Corrected,-49.4,44.1
+dsr00492,0,A,Corrected,-29.4,45.4
+dsr00493,0,A,Corrected,-37.2,44.8
+dsr00494,0,A,Corrected,-54.1,46.3
+dsr00495,0,A,Corrected,-25.1,45.5
+dsr00496,0,A,Corrected,-32.7,70.9
+dsr00497,0,A,Corrected,-26.7,53.6
+dsr00498,0,A,Corrected,-34.2,59.8
+dsr00499,0,A,Corrected,-42.1,76.3
+dsr00500,0,A,Corrected,-49.5,55.2
+dsr00501,0,A,Corrected,-56.5,54.3
+dsr00502,0,A,Corrected,-62.7,58.3
+dsr00503,0,A,Corrected,-67.4,58.9
+dsr00504,0,A,Corrected,-69.4,60.1
+dsr00505,0,A,Corrected,-67.8,74.3
+dsr00506,0,A,Corrected,-63.4,59.9
+dsr00507,0,A,Corrected,-57.3,80.4
+dsr00508,0,A,Corrected,-50.3,56.1
+dsr00509,0,A,Corrected,-42.9,51.0
+dsr00510,0,A,Corrected,-35.4,52.9
+dsr00511,0,A,Corrected,-56.4,75.7
+dsr00512,0,A,Corrected,-61.9,71.5
+dsr00513,0,A,Corrected,-65.5,74.9
+dsr00514,0,A,Corrected,-66.1,44.6
+dsr00515,0,A,Corrected,-63.4,80.0
+dsr00516,0,A,Corrected,-58.5,44.4
+dsr00517,0,A,Corrected,-52.3,73.6
+dsr00518,0,A,Corrected,-45.3,44.2
+dsr00519,0,A,Corrected,-21.0,87.6
+dsr00520,0,A,Corrected,-28.7,74.1
+dsr00521,0,A,Corrected,-36.2,45.6
+dsr00522,0,A,Corrected,-43.6,74.1
+dsr00523,0,A,Corrected,-29.0,56.4
+dsr00524,0,A,Corrected,-36.5,81.8
+dsr00525,0,A,Corrected,-43.8,56.4
+dsr00526,0,A,Corrected,-50.6,60.6
+dsr00527,0,A,Corrected,-56.1,80.1
+dsr00528,0,A,Corrected,-59.9,56.2
+dsr00529,0,A,Corrected,-31.4,55.4
+dsr00530,0,A,Corrected,-58.4,30.1
+dsr00531,0,A,Corrected,-59.8,55.0
+dsr00532,0,A,Corrected,-58.5,59.6
+dsr00534,0,A,Corrected,-47.1,59.7
+dsr00535,0,A,Corrected,-40.4,60.8
+dsr00536,0,A,Corrected,-33.3,84.7
+dsr00537,0,A,Corrected,-22.9,41.0
+dsr00538,0,A,Corrected,-35.9,71.5
+dsr00539,0,A,Corrected,-41.4,68.2
+dsr00540,0,A,Corrected,-45.6,42.6
+dsr00541,0,A,Corrected,-48.1,74.8
+dsr00542,0,A,Corrected,-48.6,64.4
+dsr00543,0,A,Corrected,-43.5,45.3
+dsr00544,0,A,Corrected,-38.6,75.4
+dsr00545,0,A,Corrected,-32.5,73.2
+dsr00546,0,A,Corrected,-19.6,63.6
+dsr00547,0,A,Corrected,-21.9,41.3
+dsr00548,0,A,Corrected,-22.8,69.5
+dsr00549,0,A,Corrected,-22.4,41.4
+dsr00550,0,A,Corrected,-20.6,68.2
+dsr00551,0,A,Corrected,-17.6,41.7
+dsr00552,0,A,Corrected,-22.7,60.6
+dsr00553,0,A,Corrected,-24.2,87.6
+dsr00554,0,A,Corrected,-24.4,60.3
+dsr00555,0,A,Corrected,-22.8,66.0
+dsr00556,0,A,Corrected,-22.6,43.4
+dsr00557,0,A,Corrected,-26.6,46.2
+dsr00558,0,A,Corrected,-29.5,74.8
+dsr00559,0,A,Corrected,-30.8,71.0
+dsr00560,0,A,Corrected,-22.0,71.1
+dsr00561,0,A,Corrected,-26.4,58.5
+dsr00562,0,A,Corrected,-29.5,58.6
+dsr00563,0,A,Corrected,-31.2,73.0
+dsr00564,0,A,Corrected,-31.5,71.2
+dsr00565,0,A,Corrected,-30.2,75.1
+dsr00566,0,A,Corrected,-27.5,44.9
+dsr00567,0,A,Corrected,-24.9,44.4
+dsr00568,0,A,Corrected,-28.9,55.7
+dsr00569,0,A,Corrected,-32.4,89.1
+dsr00570,0,A,Corrected,-34.5,59.5
+dsr00571,0,A,Corrected,-35.0,57.7
+dsr00572,0,A,Corrected,-34.0,68.7
+dsr00573,0,A,Corrected,-35.0,88.8
+dsr00574,0,A,Corrected,-32.8,43.2
+dsr00575,0,A,Corrected,-26.4,60.9
+dsr00576,0,A,Corrected,-31.7,69.2
+dsr00577,0,A,Corrected,-36.5,55.8
+dsr00578,0,A,Corrected,-40.0,59.7
+dsr00579,0,A,Corrected,-41.9,58.8
+dsr00580,0,A,Corrected,-42.0,59.0
+dsr00581,0,A,Corrected,-27.6,45.3
+dsr00582,0,A,Corrected,-34.6,54.5
+dsr00583,0,A,Corrected,-40.9,74.9
+dsr00584,0,A,Corrected,-46.3,73.1
+dsr00585,0,A,Corrected,-50.3,46.3
+dsr00586,0,A,Corrected,-52.5,44.9
+dsr00587,0,A,Corrected,-52.5,73.0
+dsr00588,0,A,Corrected,-54.8,71.1
+dsr00589,0,A,Corrected,-56.4,62.2
+dsr00590,0,A,Corrected,-21.4,82.7
+dsr00591,0,A,Corrected,-29.0,59.2
+dsr00592,0,A,Corrected,-26.5,59.2
+dsr00593,0,A,Corrected,-34.0,74.5
+dsr00594,0,A,Corrected,-41.6,60.4
+dsr00595,0,A,Corrected,-48.9,80.8
+dsr00596,0,A,Corrected,-55.9,56.1
+dsr00597,0,A,Corrected,-62.0,58.8
+dsr00598,0,A,Corrected,-23.0,56.5
+dsr00599,0,A,Corrected,-30.5,52.5
+dsr00600,0,A,Corrected,-38.0,67.6
+dsr00601,0,A,Corrected,-45.5,58.4
+dsr00602,0,A,Corrected,-52.7,61.4
+dsr00603,0,A,Corrected,-59.3,68.4
+dsr00604,0,A,Corrected,-64.7,54.7
+dsr00605,0,A,Corrected,-67.9,56.5
+dsr00606,0,A,Corrected,-68.0,69.8
+dsr00607,0,A,Corrected,-19.5,66.2
+dsr00608,0,A,Corrected,-67.8,59.2
+dsr00609,0,A,Corrected,-55.7,59.6
+dsr00610,0,A,Corrected,-48.6,82.1
+dsr00611,0,A,Corrected,-41.2,59.5
+dsr00612,0,A,Corrected,-33.7,61.5
+dsr00613,0,A,Corrected,-26.2,82.7
+dsr00614,0,A,Corrected,-31.1,44.8
+dsr00615,0,A,Corrected,-38.6,70.2
+dsr00616,0,A,Corrected,-46.1,44.1
+dsr00617,0,A,Corrected,-53.3,74.7
+dsr00618,0,A,Corrected,-59.8,74.2
+dsr00619,0,A,Corrected,-65.2,46.3
+dsr00620,0,A,Corrected,-68.4,74.3
+dsr00621,0,A,Corrected,-68.4,45.8
+dsr00622,0,A,Corrected,-65.1,75.4
+dsr00623,0,A,Corrected,-59.7,45.6
+dsr00624,0,A,Corrected,-25.5,59.2
+dsr00625,0,A,Corrected,-37.1,87.2
+dsr00626,0,A,Corrected,-44.3,82.3
+dsr00627,0,A,Corrected,-51.0,59.3
+dsr00628,0,A,Corrected,-56.9,59.7
+dsr00629,0,A,Corrected,-61.2,78.4
+dsr00630,0,A,Corrected,-43.5,73.1
+dsr00631,0,A,Corrected,-44.1,68.4
+dsr00632,0,A,Corrected,-30.9,54.1
+dsr00633,0,A,Corrected,-39.8,45.0
+dsr00634,0,A,Corrected,-42.3,46.5
+dsr00635,0,A,Corrected,-25.2,59.6
+dsr00636,0,A,Corrected,-28.9,89.3
+dsr00637,0,A,Corrected,-31.2,59.5
+dsr00638,0,A,Corrected,-32.0,60.5
+dsr00639,0,A,Corrected,-31.2,89.1
+dsr00640,0,A,Corrected,-19.2,53.3
+dsr00641,0,A,Corrected,-20.9,58.4
+dsr00642,0,A,Corrected,-25.1,44.7
+dsr00643,0,A,Corrected,-28.7,74.4
+dsr00644,0,A,Corrected,-18.9,44.9
+dsr00645,0,A,Corrected,-23.4,72.3
+dsr00646,0,A,Corrected,-26.8,74.5
+dsr00647,0,A,Corrected,-28.9,44.4
+dsr00648,0,A,Corrected,-29.5,70.5
+dsr00649,0,A,Corrected,-28.6,44.0
+dsr00650,0,A,Corrected,-26.2,72.7
+dsr00651,0,A,Corrected,-22.6,43.7
+dsr00652,0,A,Corrected,-17.9,75.7
+dsr00653,0,A,Corrected,-19.0,61.9
+dsr00654,0,A,Corrected,-21.4,65.1
+dsr00655,0,A,Corrected,-22.7,76.5
+dsr00656,0,A,Corrected,-22.5,60.8
+dsr00657,0,A,Corrected,-21.0,83.0
+dsr00658,0,A,Corrected,-18.3,56.1
+dsr00659,0,A,Corrected,-18.7,44.6
+dsr00660,0,A,Corrected,-21.4,72.6
+dsr00661,0,A,Corrected,-22.8,45.2
+dsr00662,0,A,Corrected,-22.9,70.5
+dsr00663,0,A,Corrected,-21.6,45.6
+dsr00664,0,A,Corrected,-18.9,74.3
+dsr00665,0,A,Corrected,-20.9,56.5
+dsr00666,0,A,Corrected,-22.5,52.1
+dsr00667,0,A,Corrected,-22.6,68.6
+dsr00668,0,A,Corrected,-17.5,39.3
+dsr00669,0,A,Corrected,-20.7,66.5
+dsr00670,0,A,Corrected,-22.6,67.4
+dsr00671,0,A,Corrected,-23.1,38.3
+dsr00672,0,A,Corrected,-22.3,59.1
+dsr00673,0,A,Corrected,-20.1,61.8
+dsr00674,0,A,Corrected,-16.8,41.7
+dsr00675,0,A,Corrected,-19.1,43.8
+dsr00676,0,A,Corrected,-17.5,55.0
+dsr00677,0,A,Corrected,-18.1,50.0
+dsr00678,0,A,Corrected,-22.4,55.3
+dsr00679,0,A,Corrected,-25.2,59.6
+dsr00680,0,A,Corrected,-21.0,84.8
+dsr00681,0,A,Corrected,-27.3,60.4
+dsr00682,0,A,Corrected,-23.1,69.1
+dsr00683,0,A,Corrected,-27.6,58.2
+dsr00684,0,A,Corrected,-26.4,52.8
+dsr00685,0,A,Corrected,-23.7,75.7
+dsr00686,0,A,Corrected,-19.7,88.6
+dsr00687,0,A,Corrected,-18.5,38.9
+dsr00688,0,A,Corrected,-23.2,60.8
+dsr00689,0,A,Corrected,-26.9,46.1
+dsr00690,0,A,Corrected,-29.3,74.3
+dsr00700,0,A,Corrected,-30.2,45.3
+dsr00701,0,A,Corrected,-29.6,77.0
+dsr00702,0,A,Corrected,-27.5,45.9
+dsr00703,0,A,Corrected,-24.1,56.9
+dsr00704,0,A,Corrected,-19.6,59.9
+dsr00705,0,A,Corrected,-20.5,59.3
+dsr00706,0,A,Corrected,-26.0,69.7
+dsr00707,0,A,Corrected,-27.8,48.0
+dsr00708,0,A,Corrected,-18.9,60.2
+dsr00709,0,A,Corrected,-25.8,85.7
+dsr00710,0,A,Corrected,-32.4,59.0
+dsr00711,0,A,Corrected,-24.2,71.8
+dsr00712,0,A,Corrected,-31.2,60.5
+dsr00713,0,A,Corrected,-37.6,80.2
+dsr00714,0,A,Corrected,-43.3,59.7
+dsr00715,0,A,Corrected,-47.3,58.7
+dsr00717,0,A,Corrected,-50.4,59.3
+dsr00718,0,A,Corrected,-51.5,88.0
+dsr00719,0,A,Corrected,-50.4,58.7
+dsr00720,0,A,Corrected,-47.3,81.7
+dsr00721,0,A,Corrected,-42.6,58.7
+dsr00722,0,A,Corrected,-36.7,60.3
+dsr00723,0,A,Corrected,-30.1,82.7
+dsr00724,0,A,Corrected,-23.0,60.7
+dsr00725,0,A,Corrected,-22.2,55.6
+dsr00726,0,A,Corrected,-40.0,55.3
+dsr00727,0,A,Corrected,-33.4,65.2
+dsr00728,0,A,Corrected,-19.2,59.7
+fa13696,0,B,Corrected,-25.8,76.2
+fa13711,0,B,Corrected,-27.7,57.9
+fa13739,0,B,Corrected,-70.2,62.0
+fa13748,0,B,Corrected,-63.0,59.8
+fa13749,0,B,Corrected,-56.5,68.0
+fa13751,0,B,Corrected,-68.5,59.8
+fa13752,0,B,Corrected,-68.8,60.4
+fa13754,0,B,Corrected,-57.5,60.1
+fa13755,0,B,Corrected,-49.1,59.3
+fa13765,0,B,Corrected,-44.6,61.3
+fa13767,0,B,Corrected,-61.1,61.0
+fa13770,0,B,Corrected,-65.8,60.3
+fa13771,0,B,Corrected,-59.5,60.7
+fa13782,0,B,Corrected,-56.5,60.2
+fa13784,0,B,Corrected,-45.4,60.0
+fa13787,0,B,Corrected,-48.7,59.6
+fa13788,0,B,Corrected,-54.2,61.0
+fa13791,0,B,Corrected,-53.5,61.6
+fa13793,0,B,Corrected,-40.1,60.9
+fa13797,0,B,Corrected,-55.9,62.3
+fa13801,0,B,Corrected,-41.3,57.9
+fa13802,0,B,Corrected,-34.1,62.0
+fa13803,0,B,Corrected,-40.5,59.2
+fa13811,0,B,Corrected,-45.1,60.1
+fa13822,0,B,Corrected,-34.1,58.5
+fa13826,0,B,Corrected,-46.2,59.3
+fa13827,0,B,Corrected,-44.1,58.8
+fa13830,0,B,Corrected,-19.9,60.0
+fa13831,0,B,Corrected,-32.5,59.1
+fa13832,0,B,Corrected,-32.7,58.8
+fa13833,0,B,Corrected,-40.1,59.3
+fa13834,0,B,Corrected,-44.5,58.9
+fa13835,0,B,Corrected,-44.7,58.9
+fa13838,0,B,Corrected,-21.1,59.7
+fa13840,0,B,Corrected,-44.0,58.9
+fa13845,0,B,Corrected,-31.3,60.1
+fa13851,0,B,Corrected,-33.9,58.8
+fa13853,0,B,Corrected,-39.7,60.3
+fa13855,0,B,Corrected,-24.7,65.3
+fa13862,0,B,Corrected,-38.0,61.1
+fa13863,0,B,Corrected,-33.4,61.5
+fa13864,0,B,Corrected,-26.4,60.8
+fa13865,0,B,Corrected,-37.3,60.9
+fa13867,0,B,Corrected,-26.7,61.5
+fa13868,0,B,Corrected,-33.0,60.7
+fa13869,0,B,Corrected,-36.7,60.9
+fa13870,0,B,Corrected,-36.6,61.1
+fa13871,0,B,Corrected,-32.9,61.1
+fa13872,0,B,Corrected,-32.7,59.6
+fa13873,0,B,Corrected,-36.4,61.4
+fa13874,0,B,Corrected,-36.4,62.0
+fa13876,0,B,Corrected,-25.9,61.1
+fa13882,0,B,Corrected,-26.2,57.3
+fa13883,0,B,Corrected,-28.2,63.2
+mc39128,0,C,Corrected,-14.9,35.2
+mc39130,0,C,Corrected,-17.1,44.2
+mc39131,0,C,Corrected,-24.1,33.3
+mc39132,0,C,Corrected,-25.5,46.1
+mc39151,0,C,Corrected,-24.8,42.2
+mc39152,0,C,Corrected,-21.5,35.4
+mc39159,0,C,Corrected,-12.8,20.7
+mc39168,0,C,Corrected,-32.6,36.0
+mc39176,0,C,Corrected,-32.8,59.7
+mc39178,0,C,Corrected,-32.6,48.2
+mc39179,0,C,Corrected,-31.9,45.0
+mc39185,0,C,Corrected,-37.0,40.9
+mc39186,0,C,Corrected,-33.4,50.4
+mc39197,0,C,Corrected,-33.5,80.0
+mc39213,0,C,Corrected,-30.8,38.4
+mc39214,0,C,Corrected,-25.8,39.5
+mc39221,0,C,Corrected,-51.2,45.2
+mc39228,0,C,Corrected,-57.0,47.0
+mc39229,0,C,Corrected,-41.6,40.5
+mc39230,0,C,Corrected,-29.9,61.2
+mc39231,0,C,Corrected,-46.0,41.7
+mc39249,0,C,Corrected,-61.0,47.1
+mc39254,0,C,Corrected,-53.7,61.5
+mc39255,0,C,Corrected,-49.7,57.6
+mc39256,0,C,Corrected,-51.8,83.6
+mc39259,0,C,Corrected,-48.0,58.9
+mc39272,0,C,Corrected,-29.3,60.0
+mc39273,0,C,Corrected,-26.2,59.4
+mc39274,0,C,Corrected,-30.2,51.3
+mc39280,0,C,Corrected,-20.4,53.8
+mc39290,0,C,Corrected,-20.6,58.1
+mc39293,0,C,Corrected,-23.4,33.0
+mc39337,0,C,Corrected,-37.4,55.2
+mc39352,0,C,Corrected,-27.3,39.6
+mc39353,0,C,Corrected,-36.4,48.3
+mc39357,0,C,Corrected,-31.6,54.2
+mc39358,0,C,Corrected,-46.1,60.5
+mc39359,0,C,Corrected,-51.6,57.5
+mc39360,0,C,Corrected,-48.6,77.7
+mc39371,0,C,Corrected,-37.0,44.6
+mc39372,0,C,Corrected,-21.0,31.4
+mc39406,0,C,Corrected,-23.8,61.6
+mc39445,0,C,Corrected,-67.8,75.2
+mc39446,0,C,Corrected,-58.9,49.8
+mc39454,0,C,Corrected,-28.5,43.0
+mc39456,0,C,Corrected,-69.6,44.3
+mc39458,0,C,Corrected,-59.4,53.5
+mc39460,0,C,Corrected,-37.9,67.2
+mc39465,0,C,Corrected,-11.4,63.6
+mc39482,0,C,Corrected,-63.6,64.8
+mc39485,0,C,Corrected,-41.7,87.8
+mc39486,0,C,Corrected,-52.4,44.1
+mc39489,0,C,Corrected,-67.0,65.0
+mc39505,0,C,Corrected,-51.2,55.0
+mc39528,0,C,Corrected,-35.1,53.4
+mc39545,0,C,Corrected,-31.5,65.4
+mc39582,0,C,Corrected,-22.0,58.1
+mc39604,0,C,Corrected,-29.5,22.0
+mc39605,0,C,Corrected,-33.9,27.3
+mc39613,0,C,Corrected,-35.7,64.5
+mc39623,0,C,Corrected,-24.0,56.0
+mc39645,0,C,Corrected,-53.4,53.7
+mc39647,0,C,Corrected,-43.9,44.4
+mc39649,0,C,Corrected,-27.4,31.1
+mc39658,0,C,Corrected,-58.6,76.9
+mc39664,0,C,Corrected,-52.7,81.2
+mc39666,0,C,Corrected,-19.5,44.1
+mc39676,0,C,Corrected,-57.9,60.3
+mc50066,0,C,Corrected,-37.4,70.8
+mc50067,0,C,Corrected,-18.8,58.1
+mc50079,0,C,Corrected,-15.1,36.1
+mc50080,0,C,Corrected,-19.2,37.5
