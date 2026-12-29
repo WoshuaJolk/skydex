@@ -1,0 +1,4 @@
+star,name,parent_table_name,ra_deg,dec_deg,flare_ahead_of_lens_bic,flare_ahead_of_next_best_bic,same_without_cleaning_bic,planted_flares_named_flare,planted_lenses_named_flare,planted_variables_named_flare,quiet_stars_given_a_name,chip_halves_apart_errors,extra_light_from_listed_place_mas,galaxy_share_percent,galaxy_share_tripled_percent
+1,Roman J052157.57-692337.0,lmc_wfi04_d1_21040,80.489890,-69.393623,582,558,327,42 of 42,0 of 42,1 of 42,3 of 42,1.9,-10.4 +- 3.1 / 24.9 +- 3.4,2.6,7.9
+2,Roman J052134.06-692925.1,lmc_wfi01_d1_23745,80.391946,-69.490331,166,166,122,50 of 53,0 of 53,1 of 53,4 of 53,3.1,0.6 +- 2.2 / -1.7 +- 1.7,3.1,9.4
+3,Roman J051854.49-695333.2,lmc_wfi18_d1_29637,79.727045,-69.892571,16,16,4,58 of 59,0 of 59,2 of 59,3 of 74,3.4,5.5 +- 2.1 / 7.8 +- 2.0,20.4,61.2
