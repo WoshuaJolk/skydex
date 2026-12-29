@@ -35,13 +35,13 @@
 
 **cerium-28-stars.csv**: the 28 of our stars with a sharp infrared spectrum from Sloan's survey APOGEE, five of the 60 and 23 of the 199.
 
-- `known_before`: where the star stood before this look. The printed table is that of Chojnowski and others 2019. `measured_by_joshua_wolk`: he measured the lines of cerium in this star before us and published it on Skydex.
+- `known_before`: where the star stood before this look. The printed table is that of Chojnowski and others 2019. `measured_by_joshua_wolk`: Joshua Wolk measured the lines of cerium in this star before us and published it on Skydex.
 - `our_word`: "cerium" needs both lines, at 15,961.157 and 16,133.170 angstroms, at five times their error and at least 40 thousandths of an angstrom each, and stronger than at 190 of 200 wrong places. "No cerium seen" means both below 40 at two errors. The rest is "can't tell".
 - `line_15961_mA` and so on: how much light is missing, in thousandths of an angstrom. What the lines of aluminum and silicon almost on top explain is taken off. It isn't an amount of cerium. The third line, at 16,293, doesn't decide the word.
 - `second_measurer`: the word of the measurer who saw no names. `word_of_this_page`: "cerium" only if both say so.
 - `both_unexplained_lines`: whether two lines at 1.5231 and 1.6184 micrometers show, which no table of atoms explains (five times the error, 15 thousandths of an angstrom). Looked at afterwards.
 
-**cerium-other-stars.csv**: the 139 other stars of the same look, 100 ordinary ones and 39 known as magnetic from visible light. The second measurer got 110 spectra: all 55 that we had called "cerium" and 55 of the others by lot.
+**cerium-other-stars.csv**: the 139 other stars of the same look, 100 ordinary ones and 39 known as magnetic from visible light. The second measurer got 110 spectra: all 55 that we had called "cerium" and 55 of the others by lot. Gaia DR4 3045397143065304832 is HD 55015, one of the six cerium stars that Joshua Wolk listed on Skydex before us.
 
 **Tests of the cerium rule, fixed before.** "Cerium" in 37 of 40 other stars of the printed table (needed: 32). In 2 of 60 ordinary stars, both with the third line (allowed: 9, at most 3 of them without the third line). In 51 of the same 60 with lines of 100 thousandths of an angstrom laid in (needed: 45). Practice had moved these limits before the test began, two of them to easier ones, and a reader agreed. Weak lines are missed: about 14 in 100 of 100 thousandths, 27 in 100 of 80. The words were written before the names were opened, on 29 December 2026 at 10:21 UTC.
 

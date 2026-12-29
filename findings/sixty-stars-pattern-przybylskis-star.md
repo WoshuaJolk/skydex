@@ -146,7 +146,7 @@ reproduce:
   data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); RAVE spectra, data release 6; Sloan's APOGEE spectra, data releases 17, 19 and 20; Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
 credit:
   observed_by: "ESA/Gaia/DPAC (Gaia DR4 and DR3); RAVE survey (data release 6); Sloan Digital Sky Survey, APOGEE; NASA/MIT (TESS)"
-  found_by: "@emrgnt-cmplxty. Likeness of TIC 328227618 and HD 245968 to Przybylski's Star, in LAMOST's and Gaia's light: Naelis. Both listed first as candidates by Yang and others 2024. Likeness of HD 965: Hubrig and others 2002. Cerium's infrared lines as a mark of odd stars, and 12 of the 28 stars: Chojnowski and others 2019. These lines in HD 965, TYC 2977-1620-1 and TYC 8979-339-1 (CPD-62 2717): Joshua Wolk"
+  found_by: "@emrgnt-cmplxty. Likeness of TIC 328227618 and HD 245968 to Przybylski's Star, in LAMOST's and Gaia's light: Naelis. Both listed first as candidates by Yang and others 2024. Likeness of HD 965: Hubrig and others 2002. Cerium's infrared lines as a mark of odd stars, and 12 of the 28 stars: Chojnowski and others 2019. These lines in HD 965, TYC 2977-1620-1, TYC 8979-339-1 (CPD-62 2717) and, among the ordinary stars, HD 55015: Joshua Wolk"
 data:
   survey: Gaia
   release: "Gaia DR4 (averaged fine spectra); for five of the 60 also RAVE data release 6, for 28 of the 259 stars also APOGEE, data releases 17, 19 and 20"
@@ -243,7 +243,7 @@ The survey APOGEE of Sloan takes sharp spectra in infrared light, at 1.51 to 1.7
 
 **Looked at afterwards, without a mark:** 24 of the 27 stars with cerium also show two lines that no table of atoms explains. Chojnowski's team reports them in magnetic stars only. That fits our guess about what these stars are.
 
-**[Joshua Wolk](https://skydex.org/bps-cs-22959-0126-and-ree-ap-r2-survey) searched Sloan's newest release for the same lines before us** and lists six stars. None of our seven from no list is among his six. He also measured the lines in three of our 28 and found them strong: HD 965, TYC 2977-1620-1 and TYC 8979-339-1, which he calls CPD-62 2717. Only HD 965 is one of the 14.
+**[Joshua Wolk](https://skydex.org/bps-cs-22959-0126-and-ree-ap-r2-survey) searched Sloan's newest release for the same lines before us** and lists six stars. None of our seven from no list is among those six. But HD 55015 is, one of our three ordinary stars with cerium. Wolk also measured the lines in three of our 28 and found them strong: HD 965, TYC 2977-1620-1 and TYC 8979-339-1, there called CPD-62 2717. Only HD 965 is one of the 14.
 
 ## What was searched
 
