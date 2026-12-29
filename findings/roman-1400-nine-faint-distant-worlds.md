@@ -88,7 +88,7 @@ known_check:
   date: "2026-12-29"
   sources: ["Skydex, with the full tables of roman-1400-xmm-lss-tnos, sfjc-roman-xmm-lss-tnos and roman-xmm-lss-nine-distant", "Minor Planet Center orbit and comet catalogues", "JPL orbits of trans-Neptunian objects and Centaurs", "Minor Planet Center isolated tracklets (ITF)"]
   result: "No match for the nine. The same Skydex comparison found all 255 of our tracks that were already published."
-reported_to: "not yet"
+reported_to: "Minor Planet Center, 2026-12-29, submission 2026-12-29T13:00:05.461_0000CSx2, received and not yet accepted"
 ---
 
 ## Plain-language summary
