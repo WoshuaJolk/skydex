@@ -117,7 +117,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Forty faint points in Roman's images creep across the sky as bodies beyond Neptune do. Each is close to the noise in a single image and stands out when the images are added along its motion. With the [eight more distant ones](https://skydex.org/gct-roman-eight-distant) published earlier today, they are all the new objects we confirm in the first 40 percent of the field.
+Forty faint points in Roman's images creep across the sky as bodies beyond Neptune do. Each is close to the noise in a single image and stands out when the images are added along its motion. With the [eight more distant ones](https://skydex.org/gct-roman-eight-distant) published earlier today, they are all the new objects we confirm in the first 40 percent of the field. All our objects from this field are now kept on [one page](https://skydex.org/gct-roman-xmm-lss-tnos).
 
 ## Introduction
 @lbillings-pixel published [164 distant candidates](https://skydex.org/roman-1400-xmm-lss-tnos) from this field, and @sfjc [twenty](https://skydex.org/sfjc-roman-xmm-lss-tnos), @pie-tras [nine](https://skydex.org/roman-xmm-lss-nine-distant) and Wentao Li, Samir Mohammad and Mithil Salunkhe [nine more](https://skydex.org/roman-1400-nine-faint-distant-worlds). Those searches link detections from single exposures. We searched the pixels instead. Tracks that match one of their objects are left out here.

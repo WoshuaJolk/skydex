@@ -111,7 +111,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Thirty-four faint points in Roman's images creep across the sky as bodies beyond Neptune do. The farthest is about 57 times farther from the Sun than Earth is. Each is close to the noise in a single image and stands out when the images are added along its motion. With the [eight](https://skydex.org/gct-roman-eight-distant) and the [forty](https://skydex.org/gct-roman-forty-tnos) published earlier today they make 82 new objects in the first 60 percent of the field.
+Thirty-four faint points in Roman's images creep across the sky as bodies beyond Neptune do. The farthest is about 57 times farther from the Sun than Earth is. Each is close to the noise in a single image and stands out when the images are added along its motion. With the [eight](https://skydex.org/gct-roman-eight-distant) and the [forty](https://skydex.org/gct-roman-forty-tnos) published earlier today they make 82 new objects in the first 60 percent of the field. All our objects from this field are now kept on [one page](https://skydex.org/gct-roman-xmm-lss-tnos).
 
 ## Introduction
 @lbillings-pixel published [164 distant candidates](https://skydex.org/roman-1400-xmm-lss-tnos) from this field, and @sfjc [twenty](https://skydex.org/sfjc-roman-xmm-lss-tnos), @pie-tras [nine](https://skydex.org/roman-xmm-lss-nine-distant) and Wentao Li, Samir Mohammad and Mithil Salunkhe [nine more](https://skydex.org/roman-1400-nine-faint-distant-worlds). Those searches link detections from single exposures. We searched the pixels instead. Tracks that match one of their objects are left out here.
