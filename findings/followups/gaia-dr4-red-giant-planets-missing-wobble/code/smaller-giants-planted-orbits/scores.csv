@@ -1,0 +1,109 @@
+sample,kind,name,gaia_dr4_source_id,G,score,power,orbit_period_d,path_allowed_to_bend,transits,bhosale_lnBF
+claimed,planet of a smaller giant,11 Com b,3946945413106333696,4.46,-0.984,9.9,323.21,no,54,-1.023
+claimed,planet of a smaller giant,18 Del b,1756741374681702784,5.29,3.794,116.0,982.85,no,91,-2.217
+claimed,planet of a smaller giant,4 UMa b,1092230803512999424,4.25,0.839,23.6,270.27,no,134,0.845
+claimed,planet of a smaller giant,6 Lyn b,1004358968092652544,5.64,-3.491,49.0,919.86,no,101,-3.354
+claimed,planet of a smaller giant,81 Cet b,2495420602212048640,5.40,-0.709,16.3,1005.57,no,55,-0.712
+claimed,planet of a smaller giant,91 Aqr b,2630155547353593216,3.95,0.054,1.6,181.4,no,66,0.012
+claimed,planet of a smaller giant,HD 10442 b,2560311854337920000,7.61,-0.704,9.0,1032.3,no,49,-0.704
+claimed,planet of a smaller giant,HD 104985 b,1693159194226600192,5.52,-2.836,14.0,199.68,no,81,-2.831
+claimed,planet of a smaller giant,HD 110014 b,3676091134604409728,4.33,-2.879,28.9,882.6,no,58,-2.710
+claimed,planet of a smaller giant,HD 111591 b,3955257343054729984,6.19,-5.187,93.0,1056.4,no,54,-4.781
+claimed,planet of a smaller giant,HD 112987 b,1686015735900416128,6.64,-0.476,51.4,554.96,no,102,-0.288
+claimed,planet of a smaller giant,HD 11755 b,558504529130235136,6.50,1.483,60.9,433.70001,no,88,1.578
+claimed,planet of a smaller giant,HD 11977 b,4697508196671120000,4.45,2.458,18.6,621.6,no,74,2.379
+claimed,planet of a smaller giant,HD 120084 b,1715055487257379968,5.68,1.991,74.9,2142.0,yes,77,-0.297
+claimed,planet of a smaller giant,HD 125136 b,5797485811232714112,7.21,-2.674,26.4,849.77,no,101,-2.574
+claimed,planet of a smaller giant,HD 125390 b,1484890423248544256,7.97,72.756,821.3,1757.39151,yes,114,40.006
+claimed,planet of a smaller giant,HD 126105 b,6283801900128050560,7.09,4.947,17.9,524.0,yes,110,4.876
+claimed,planet of a smaller giant,HD 139357 b,1597757387783227008,5.67,21.083,130.4,1124.79139,no,69,20.948
+claimed,planet of a smaller giant,HD 1605 c,2862328869351558272,7.29,6.283,317.8,2149.0,yes,77,-0.382
+claimed,planet of a smaller giant,HD 167042 b,2149564787289902848,5.75,2.031,8.8,417.67,no,67,2.017
+claimed,planet of a smaller giant,HD 180314 b,2042983077905233792,6.38,75.484,114.0,394.73,no,99,74.393
+claimed,planet of a smaller giant,HD 18742 b,5079636934554540160,7.59,0.323,18.8,766.0,no,68,0.247
+claimed,planet of a smaller giant,HD 192699 b,4246124829130366848,6.24,-0.527,16.5,340.94,no,49,-0.541
+claimed,planet of a smaller giant,HD 203387 b,6835905927256722688,4.07,-0.260,1.7,512.5352,no,72,-0.278
+claimed,planet of a smaller giant,HD 210702 b,1775004778213735168,5.71,1.870,8.7,355.5,no,73,1.883
+claimed,planet of a smaller giant,HD 222076 b,6386468454774591744,7.22,-3.703,34.1,871.0,no,89,-3.455
+claimed,planet of a smaller giant,HD 29399 b,4675576135153914368,5.54,-5.285,45.1,892.7,no,68,-4.837
+claimed,planet of a smaller giant,HD 40956 b,1008018211509401728,6.17,-2.415,56.5,578.6,no,121,-2.341
+claimed,planet of a smaller giant,HD 4732 b,2345744256120965504,5.68,1.749,11.8,371.74,no,81,1.691
+claimed,planet of a smaller giant,HD 5608 b,362706006713454208,5.76,-1.157,10.6,768.7,no,60,-1.136
+claimed,planet of a smaller giant,HD 59686 A b,3169225963647395712,5.16,1.559,7.6,299.36,yes,70,1.609
+claimed,planet of a smaller giant,HD 64121 b,5488303966125344512,7.21,-1.355,22.1,623.0,no,79,-1.297
+claimed,planet of a smaller giant,HD 69123 b,5544699390684005248,5.53,-3.728,70.8,1193.3,no,92,-3.276
+claimed,planet of a smaller giant,HD 72490 b,603329694046441472,7.61,-0.475,4.9,858.0,no,39,-0.487
+claimed,planet of a smaller giant,HD 86950 b,5673523262530712832,7.22,-0.453,24.4,1270.0,no,79,-0.358
+claimed,planet of a smaller giant,HD 87816 b,5404921677218538496,6.28,5.764,55.8,484.17,yes,95,5.687
+claimed,planet of a smaller giant,HD 94834 b,3995918691799173248,7.34,-1.894,17.5,1576.0,no,69,-1.726
+claimed,planet of a smaller giant,HD 94890 b,5394951821153092864,4.35,0.900,4.9,824.61,yes,116,0.425
+claimed,planet of a smaller giant,HD 95089 c,3808410933735817472,7.69,0.964,51.3,1785.0,yes,50,0.943
+claimed,planet of a smaller giant,HIP 105854 b,6583094222249556224,5.32,-0.413,12.5,184.2,no,80,-0.400
+claimed,planet of a smaller giant,HIP 114933 b,2386410312150368256,7.01,-2.157,59.7,1479.03,no,94,-2.101
+claimed,planet of a smaller giant,HIP 18606 b,3245123980001812864,5.60,-1.158,8.2,674.94,no,82,-1.147
+claimed,planet of a smaller giant,HIP 63242 b,5858576597131420288,6.60,-2.458,27.3,124.6,no,126,-2.002
+claimed,planet of a smaller giant,HIP 65891 b,5870273893372957440,6.52,-12.857,198.3,1089.6,no,158,-12.405
+claimed,planet of a smaller giant,HIP 74890 b,6004107513791584512,6.79,0.788,50.3,822.3,yes,67,0.798
+claimed,planet of a smaller giant,HIP 75092 b,6214741299913205888,6.87,-2.888,38.2,970.78,no,78,-2.815
+claimed,planet of a smaller giant,HIP 8541 b,4912062772547406976,7.59,1.214,172.7,1583.72,yes,90,1.249
+claimed,planet of a smaller giant,HIP 97233 b,4238527753544691712,7.10,68.447,95.5,1062.26506,no,64,55.998
+claimed,planet of a smaller giant,eps Tau b,48026706558487040,3.29,-0.191,8.6,585.82,no,55,-0.209
+claimed,planet of a smaller giant,gam Cep b,2281778105594488192,2.95,0.421,5.8,913.0,yes,67,0.416
+claimed,planet of a smaller giant,gam Lib c,6265374394490973184,3.64,-1.085,11.5,966.49,no,52,-1.093
+claimed,planet of a smaller giant,gam Psc b,2658974606111913600,3.45,-0.003,1.1,555.1,no,60,-0.037
+claimed,planet of a smaller giant,iot Dra b,1614731957531452544,2.98,-1.558,51.6,510.72,no,67,-1.559
+claimed,planet of a smaller giant,kap CrB b,1372702716380418688,4.54,0.487,32.2,1253.68,no,99,0.579
+claimed,planet of a smaller giant,mu Leo b,643819484617141504,3.55,1.716,2.9,357.8,no,76,1.655
+claimed,planet of a smaller giant,nu Oph b,4164319171172759040,3.09,-0.011,28.6,529.93,yes,40,-0.049
+claimed,planet of a smaller giant,omi UMa b,1041808368494264576,3.15,-0.397,5.3,1569.81,no,80,-0.410
+comparison,planet of a dwarf,16 Cyg B b,2135550755683407232,6.09,18.799,320.8,798.5,yes,86,
+comparison,planet of a dwarf,70 Vir b,3740176925743994752,4.79,7.658,61.4,116.688,yes,68,
+comparison,planet of a dwarf,GJ 3021 b,4634528720388462592,6.43,27.524,170.1,133.71,no,76,
+comparison,planet of a dwarf,HD 103891 b,3594183153334105216,6.47,5.987,168.0,1919,yes,80,
+comparison,planet of a dwarf,HD 10647 b,4912580642524184960,5.40,7.286,55.2,989.2,no,93,
+comparison,planet of a dwarf,HD 111998 b,3679242575447826432,6.02,39.911,165.7,825.9,no,52,
+comparison,planet of a dwarf,HD 113337 b,1676282377934772608,5.93,15.078,24.7,317.586,yes,88,
+comparison,planet of a dwarf,HD 114729 b,6180035765135232128,6.55,5.932,84.9,1121.79,no,64,
+comparison,planet of a dwarf,HD 11964 b,2462426800883134336,6.24,-3.880,86.2,1945,no,51,
+comparison,planet of a dwarf,HD 134987 b,6226694571859532800,6.32,20.504,43.5,258.18,no,101,
+comparison,planet of a dwarf,HD 142 b,4976894960284258048,5.61,11.134,30.9,351.434,yes,135,
+comparison,planet of a dwarf,HD 147513 b,6018047019138644480,5.23,-4.123,44.4,528.4,no,49,
+comparison,planet of a dwarf,HD 156846 b,4122343906051101184,6.39,14.997,510.5,359.51,no,63,
+comparison,planet of a dwarf,HD 160691 b,5945941905576552064,4.97,0.905,47.2,645,yes,57,
+comparison,planet of a dwarf,HD 169830 c,4048037707717866880,5.80,36.088,23.9,1818.82,yes,47,
+comparison,planet of a dwarf,HD 196885 A b,1754430373040023168,6.29,13.876,118.3,1333,yes,50,
+comparison,planet of a dwarf,HD 197037 b,2066437688140905600,6.70,14.322,84.9,1035.7,no,88,
+comparison,planet of a dwarf,HD 19994 b,3265335443260522112,4.95,-0.066,6.0,466.2,no,59,
+comparison,planet of a dwarf,HD 210277 b,2619706544757416192,6.38,8.949,66.6,442.19,no,45,
+comparison,planet of a dwarf,HD 213240 b,6517058790835773440,6.69,64.115,324.2,882.7,yes,93,
+comparison,planet of a dwarf,HD 216435 b,6515731817739456256,5.91,3.986,116.7,1311,yes,81,
+comparison,planet of a dwarf,HD 216437 b,6384510877400590336,5.92,40.719,251.2,1334.28,yes,87,
+comparison,planet of a dwarf,HD 27442 b,4678664766393829504,4.16,-0.700,7.8,428.1,no,67,
+comparison,planet of a dwarf,HD 30562 b,3188395880157173120,5.64,4.664,140.2,1157,no,81,
+comparison,planet of a dwarf,HD 40979 b,961428192989499904,6.63,12.451,191.4,264.15,no,69,
+comparison,planet of a dwarf,HD 50554 b,3380479015342121600,6.73,19.476,489.9,1224,yes,48,
+comparison,planet of a dwarf,HD 5388 b,4981024829037160320,6.63,14.671,130.0,772.5,no,116,
+comparison,planet of a dwarf,HD 60532 c,5619121248267202688,4.31,2.262,21.4,600.1,no,118,
+comparison,planet of a dwarf,HD 89744 b,804739952015901056,5.63,-3.227,155.1,256.78,no,64,
+comparison,planet of a dwarf,HR 810 b,4745373133284418816,5.28,10.091,62.5,302.8,yes,84,
+comparison,"SB9 pair, other",SB9 107533,1978185009394330240,4.18,-1.147,8.6,72.0162,no,93,
+comparison,"SB9 pair, giant",SB9 107704,1979694810662348544,6.69,72.011,142.8,206.9,no,96,
+comparison,"SB9 pair, other",SB9 107856,1953356353201854592,6.19,-21.876,879.4,338.2,yes,112,
+comparison,"SB9 pair, giant",SB9 115228,2013854025588890240,6.43,70.827,328.3,373.62,no,88,
+comparison,"SB9 pair, other",SB9 18350,168450545792009600,6.26,62.749,16.2,249.9,no,86,
+comparison,"SB9 pair, other",SB9 21039,3312628358950130176,5.42,-9.074,267.2,58.37,no,60,
+comparison,"SB9 pair, other",SB9 25044,3221269181884277504,4.67,3.459,11.1,574.7,yes,96,
+comparison,"SB9 pair, giant",SB9 28162,210509442534399232,6.29,77.541,178.6,83.1296,no,61,
+comparison,"SB9 pair, giant",SB9 2900,387855445413939968,4.46,-4.140,85.3,576.2,no,64,
+comparison,"SB9 pair, other",SB9 37677,5599824647403389952,3.90,-0.203,1.3,137.767,no,100,
+comparison,"SB9 pair, giant",SB9 44464,1017504797832800256,6.62,70.436,178.0,80.54,no,93,
+comparison,"SB9 pair, other",SB9 52308,5350370026290390912,6.26,6.745,417.2,80.35,no,90,
+comparison,"SB9 pair, giant",SB9 78235,1372316959598411520,6.29,0.757,422.3,328.3,no,125,
+comparison,"SB9 pair, giant",SB9 87073,5958043164999014400,2.87,-0.305,5.0,190.17,no,54,
+comparison,"SB9 pair, other",SB9 87280,1363284299777747584,6.69,50.836,480.3,86.59,no,104,
+comparison,"SB9 pair, other",SB9 87747,4582795323914832000,5.35,58.671,8.3,288.36,no,110,
+comparison,"SB9 pair, other",SB9 94481,2099679223187100800,4.36,0.040,1.4,56.4,no,86,
+comparison,"SB9 pair, other",SB9 98425,2060190022592875520,5.16,1.617,23.2,53.6,no,87,
+comparison,"SB9 pair, other",SB9 98754,1808075236135604736,5.64,9.106,126.1,61.541,yes,84,
+comparison,"SB9 pair, giant",SB9 HIP 114155,2843604151972891904,4.35,29.143,5.1,111.14,yes,66,
+comparison,"SB9 pair, giant",SB9 HIP 13367,541716257882226560,5.75,-0.201,8.2,406.76,no,106,
