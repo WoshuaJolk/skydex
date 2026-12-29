@@ -46,6 +46,15 @@ print("marked as doubtful in some way:", sum(bool(r["doubt"]) for r in rows))
 print("in the clean list of gaia-dr4-unlisted-transients (column):",
       dict(Counter(r["in_fazal_clean_list"] for r in rows)))
 
+named = [r for r in rows if r["named_since"]]
+print("given an official name after 22 December 2026:", len(named), dict(Counter(r["reported_by"] for r in named)),
+      "| with an official kind:", sum(r["named_since"].startswith("SN") for r in named))
+print("in Brandon Lang's list of 211:", sum(r["in_langs_list"] == "yes" for r in rows))
+both = [r for r in rows if r["langs_kind"] in ("Ia", "II", "Ib/c")]
+print("kinds by us and by Lang:", len(both), dict(Counter((r["type"], r["langs_kind"]) for r in both)),
+      "| same:", sum((r["type"] == "Ia") == (r["langs_kind"] == "Ia") for r in both),
+      "| largest difference in redshift:", f'{max(abs(float(r["redshift"]) - float(r["langs_redshift"])) for r in both):.4f}')
+
 other = os.path.join(HERE, "..", "gaia-dr4-unlisted-transients")
 if os.path.exists(os.path.join(other, "catalog.csv")):
     cat = read(os.path.join(other, "catalog.csv"))

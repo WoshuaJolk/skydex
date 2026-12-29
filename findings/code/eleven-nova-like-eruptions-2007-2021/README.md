@@ -101,7 +101,7 @@ The program reads the tables and counts. It does not measure anything again. The
 **What the catalogs have.** Six of the sources stand in star catalogs, none of them as an eruption.
 - Norma: a source without a kind. RACS has the radio light, SkyMapper the visible light of March 2021, VIRAC2 the faint star of before.
 - Pavo: the star, as a strong variable and as an eclipsing pair (Mowlavi and others 2021, Gaia DR4).
-- Scutum: the star, as a slow red variable (Gaia's catalog of 2022, and after it the AAVSO's list).
+- Scutum: the star, as a slow red variable (Gaia's catalog of 2022, and after it the AAVSO's list). As an eruption it stands in no catalog, but Brandon Lang published it as [a probable nova](https://github.com/yoitsblang/missed-explosions/blob/main/nova-scuti-2013-14/README.md) on 25 December 2026, six hours before us.
 - Ara 2010: the light itself, as a source without a word that it vanished (AllWISE; CatWISE probably has a trace of it). Gaia DR4 calls the faint blue star there variable, without a kind.
 - Scorpius 2010: the light itself, as a source (AllWISE J173103.69-332302.9).
 - Sagittarius 2014: the light itself, as a star (VIRAC2). The list gives it a fast motion that is not real.

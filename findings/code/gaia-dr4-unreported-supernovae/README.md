@@ -1,4 +1,4 @@
-# 127 supernovae in Gaia's archive that stand in no list of reports: files
+# 127 supernovae in Gaia's archive that stood in no list of reports by 22 December 2026: files
 
 `python3 numbers.py` counts the numbers quoted in the entry again, in under a second, without a network. If the folder of the entry `gaia-dr4-unlisted-transients` lies beside this one, it also compares the two lists by Gaia number and by place.
 
@@ -20,6 +20,9 @@ One row per supernova: first the 123 by brightness, then the four hidden ones.
 | `hidden_by` | the four: the other light, its distance on the sky, when it was seen |
 | `in_fazal_catalog`, `in_fazal_clean_list` | whether the Gaia number stands in `catalog.csv` or `clean_list_compact.csv` of `gaia-dr4-unlisted-transients` (Ashar Ahmed Fazal, 11 December 2026) |
 | `doubt` | six rows: what makes the kind or the redshift less sure |
+| `named_since`, `reported_by` | official name given after 22 December 2026, and who reported the light, by Brandon Lang's tables of 29 December 2026. Empty: none that we know of. "SN" means that the name server has a kind, too |
+| `in_langs_list` | whether Lang's list of 211 probable supernovae has it (GitHub, 25 December 2026) |
+| `langs_kind`, `langs_redshift` | kind and redshift that Lang read from the same small spectra (28 December 2026). `Ib/c` and `II` are both core collapses |
 
 ## Where the other numbers come from
 
@@ -36,6 +39,10 @@ Not recalculated here, but taken from our studies, whose data and programs are n
 ## Compared with Mauri de Souza Meneguzzo's catalogue
 
 "Gaia DR4: a catalogue of 3,597 transient candidates away from the Galactic plane", 26 December 2026, [doi 10.5281/zenodo.25661024](https://doi.org/10.5281/zenodo.25661024). Five of our 127 are in it by Gaia number, all among its 1,867 supernova candidates: 2906728626352686720, 4735966398992678016, 4638639210250911872, 1384075068227193728 and 4819254645318969984.
+
+## Compared with Brandon Lang's collection
+
+[missed-explosions](https://github.com/yoitsblang/missed-explosions) on GitHub, folders `supernovae` and `register`, read on 29 December 2026. We compared by Gaia number and by place (2 arcseconds). 14 of the 30 new names were reported by Lang. For 15 others Lang's table of kinds names the first reporter: Deepnil Ray (12) and Simonluca Landi (3). None of the 30 stands in our copy of the name server's list of 22 December 2026. The light at 334.25429, -34.11614 is now called SN 2015ht, type II. That kind was read from the same spectra as ours, so our doubt stays.
 
 ## The figure
 

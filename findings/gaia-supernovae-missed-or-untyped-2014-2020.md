@@ -2,7 +2,7 @@
 id: gaia-supernovae-missed-or-untyped-2014-2020
 name: "How many supernovae the public lists missed, 2014 to 2020"
 short_description: "Of 100 supernovae that Gaia recognized, 20 stood in no list by the end of 2020. Most gaps are from 2014 and 2015."
-claim: "Of 100 supernovae that Gaia recognized from July 2014 to January 2020 down to magnitude 19, about 20 (95% range 17 to 23) stood in none of the public lists we checked by the end of 2020, not even among Gaia's own alerts: 53 in 2014 and 2015, about 3 from 2017 on. The count rests on 2,466 lights, 553 of them in no list. Of the reported ones 802 have no type in the big lists; two programs that read Gaia's small spectra give 383 of them a candidate type: 263 Ia, 120 core collapse."
+claim: "Of 100 supernovae that Gaia recognized from July 2014 to January 2020 down to magnitude 19, about 20 (95% range 17 to 23) stood in none of the public lists we checked by the end of 2020, not even among Gaia's own alerts: 53 in 2014 and 2015, about 3 from 2017 on. The count rests on 2,466 lights, 553 of them in no list. Of the reported ones 802 had no type in the big lists by 22 December 2026; two programs that read Gaia's small spectra give 383 of them a candidate type: 263 Ia, 120 core collapse."
 claim_type: measurement
 kind: supernova-population
 uat:
@@ -80,6 +80,8 @@ reproduce:
     label: "All 3,027 lights: brightness, year, who reported it, kind"
   - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/known_lights.csv
     label: "357 lights of known kind and the word our method gives them"
+  - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/known-since.csv
+    label: "Names given after 22 December 2026, and Brandon Lang's list and types for the same lights"
   - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/README.md
     label: Columns, origin of the numbers, credits
   repo: null
@@ -100,19 +102,23 @@ known_check:
   - "papers on how complete single surveys are"
   - "Skydex, all texts and tables (copy of 27 December 2026, 21:34 UTC), by Gaia number and by place"
   - "Zenodo, searched by subject through DataCite on 27 December 2026"
-  result: "We know of no such number for all telescopes together. Single surveys measured themselves: ASAS-SN was nearly complete down to magnitude 16.7 in 2018 to 2020 (arXiv:2210.06492), Gaia's alerts caught 46 in 100 of the known supernovae (arXiv:2106.01394). 364 of the 553 already stood in Gaia's own class 'supernova' of June 2022 (arXiv:2211.17238). On Skydex, gaia-dr4-unlisted-transients has 794 unlisted Gaia lights, 88 of the 553 among them, and 59 more stand in the larger table behind it; it gives no share. Derek Gathright's two entries of 23 December 2026 (decam-archival-supernova-candidates and its second part) have 364 candidates from DECam pictures of 2013 to 2019; one of the 553, Gaia DR4 6510450378059469056, is in the table of the second one, which leaves it out of its count because Fazal had it. Mauri de Souza Meneguzzo's catalogue of 26 December 2026 (doi 10.5281/zenodo.25661024, 3,597 lights from Gaia's light curves, a separate search) has 22 of the 553, 16 of them as supernova candidates, and none of the 802; it gives no kinds and no share. Haden Wasserbaech's Skydex entry gaia-alerts-late-hydrogen has 29 of the 802, and the table of a calcium test in Wasserbaech's entry gaia16azv has 197 of them, without types. Paul Barbaste's entry hermes-fashi-j050141 names one of the 802, Gaia17bwp. Erwan Tous put a dated list of 34 supernovae missing from the Transient Name Server on Zenodo on 27 December 2026 (doi 10.5281/zenodo.25680527); its files are closed, so we couldn't compare."
+  - "Brandon Lang's collection missed-explosions on GitHub (29 December 2026)"
+  result: "We know of no such number for all telescopes and all galaxies together. Brandon Lang's collection (GitHub, 25 December 2026) has one for large galaxies: nobody had announced 108 of 978 explosions down to magnitude 19. Its list of 211 probable supernovae has 98 of the 553, and its types of 28 December cover 173 of the 802. Single surveys measured themselves: ASAS-SN was nearly complete down to magnitude 16.7 in 2018 to 2020 (arXiv:2210.06492), Gaia's alerts caught 46 in 100 of the known supernovae (arXiv:2106.01394). 364 of the 553 already stood in Gaia's own class 'supernova' of June 2022 (arXiv:2211.17238). On Skydex, gaia-dr4-unlisted-transients has 794 unlisted Gaia lights, 88 of the 553 among them, and 59 more stand in the larger table behind it; it gives no share. Derek Gathright's two entries of 23 December 2026 (decam-archival-supernova-candidates and its second part) have 364 candidates from DECam pictures of 2013 to 2019; one of the 553, Gaia DR4 6510450378059469056, is in the table of the second one, which leaves it out of its count because Fazal had it. Mauri de Souza Meneguzzo's catalogue of 26 December 2026 (doi 10.5281/zenodo.25661024, 3,597 lights from Gaia's light curves, a separate search) has 22 of the 553, 16 of them as supernova candidates, and none of the 802; it gives no kinds and no share. Haden Wasserbaech's Skydex entry gaia-alerts-late-hydrogen has 29 of the 802, and the table of a calcium test in Wasserbaech's entry gaia16azv has 197 of them, without types. Paul Barbaste's entry hermes-fashi-j050141 names one of the 802, Gaia17bwp. Erwan Tous put a dated list of 34 supernovae missing from the Transient Name Server on Zenodo on 27 December 2026 (doi 10.5281/zenodo.25680527); its files are closed, so we couldn't compare."
 reported_to: "not yet"
 ---
 
-**Who was first.** Gaia's own program found these lights, and 364 of the 553 that stand in no list were already in its class "supernova" of June 2022 ([Rimoldini and others 2023](https://arxiv.org/abs/2211.17238)). Three other people published lists of possible supernovae that the public lists lack. None gives a share:
+**Who was first.** Gaia's own program found these lights, and 364 of the 553 that stood in no list by the end of 2020 were already in its class "supernova" of June 2022 ([Rimoldini and others 2023](https://arxiv.org/abs/2211.17238)). Four other people published lists of possible supernovae that the public lists lacked. Only Brandon Lang gives a share, for large galaxies:
 
 - Ashar Ahmed Fazal on 11 December 2026: [unlisted Gaia lights](https://skydex.org/gaia-dr4-unlisted-transients). 88 of the 553 are among them, 59 more in the larger table behind that entry.
 - Derek Gathright on 23 December 2026: [100](https://skydex.org/decam-archival-supernova-candidates) and [264](https://skydex.org/decam-archival-supernova-candidates-2) lights in public pictures of the camera DECam, some with a likely kind. That is a search with another telescope. One of the 553 shows there, too; it was already in Fazal's list.
+- Brandon Lang on 25 December 2026, a day before this entry: [211 probable supernovae](https://github.com/yoitsblang/missed-explosions/tree/main/supernovae) from the same Gaia data, found separately. 98 of the 553 are among them. Lang also counted explosions in large galaxies: nobody had announced 108 of 978 down to magnitude 19, and near a galaxy's center the odds of being missed were about five times as high. That is another choice of galaxies and lights than ours, so the two shares can't be compared directly. We learned of this only on 29 December.
 - Mauri de Souza Meneguzzo on 26 December 2026: [3,597 short-lived lights](https://doi.org/10.5281/zenodo.25661024), found in a separate search of Gaia's light curves. 22 of the 553 are among them, 16 as supernova candidates.
 
 Gaia's alert team showed in 2014 [how to read a type from the small spectra](https://arxiv.org/abs/1404.7150). And 29 of the 802 reported lights without a type stand in Haden Wasserbaech's entry on [a late hydrogen glow](https://skydex.org/gaia-alerts-late-hydrogen) of 26 December 2026, as candidates for supernovae that run into gas. Our method gives none of these 29 a clear type.
 
 One of the 802, Gaia17bwp, lies on [a galaxy that Paul Barbaste found](https://skydex.org/hermes-fashi-j050141) behind a bright star (27 October 2026). Barbaste already wrote that this light was about as bright as a normal type Ia supernova. Gaia's small spectra now say type Ia, too, at redshift 0.020. The gas of that galaxy has 0.0198.
+
+**Known since (29 December 2026).** After 22 December at least 118 of the 553 were given an official name: 82 were reported by Brandon Lang, 23 by Deepnil Ray, 9 by Noel McDermott, 3 by Simonluca Landi and 1 by Phuong Cao. And 90 of the 802 have an official type since 28 December, sent in by Lang. Our share holds for the end of 2020 and doesn't change.
 
 ## Plain-language summary
 
@@ -165,6 +171,8 @@ Of the 553, 370 have unclear spectra. We work out how many are supernovae, we do
 
 The types rest on two programs, not on a large telescope. On 580 known supernovae they gave 386 types, and 384 were right by the lists. Made as faint as the lights asked here, 146 of 147 were right: at most 5 in 100 wrong type Ia and 7 in 100 wrong core collapses in a later test of ours. But known ones are easier: brighter, and farther from the middle of their galaxy.
 
+**A check from outside:** on 28 December 2026 Brandon Lang published [types](https://github.com/yoitsblang/missed-explosions/blob/main/supernovae/register_types.md) for 278 reported lights that had no official one, read from the same small spectra with another program. 173 of them are among our 802. Where both name a type, for 140 lights, all 140 agree (97 type Ia, 43 core collapse). That checks the reading, not the light.
+
 So we also asked the galaxies beside the lights, because a wrong type mostly comes with a wrong distance. Beside 156 of the 383 others have measured one: SDSS, DESI, 6dF and 2dF, and for 26 of them works collected in NASA's database NED. In 146 of the 156 the distances agree closely. Among types like these, with a measured galaxy beside them, at most 5 in 100 type Ia and 16 to 20 in 100 core collapses are wrong, and for core collapses this larger number counts. That also uses the brightness of the lights. With the distance alone it would be about 9 to 12 and 19 to 23 in 100. No single type is proven by this.
 
 All are 95% limits. No astronomer has checked this, and all our programs and readers are the same AI model.
@@ -174,3 +182,7 @@ The same count with another survey that recognizes supernovae without asking who
 Our own entry on [127 of the lights in no list, sorted by kind](https://skydex.org/gaia-dr4-unreported-supernovae) belongs to this one.
 
 Made with AI agents. No journal has reviewed it.
+
+## Corrections
+
+- 2026-12-29: Brandon Lang had published 98 of the 553 lights, and a share of missed explosions for large galaxies, a day before this entry. We had written that nobody else gives a share.
