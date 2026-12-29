@@ -1,0 +1,31 @@
+file,kind,tic,expected_days,answer_days,strength_thousandths,how_sure,double_fits_better,fits_expected_time_or_its_half
+01,laid in,135487309,4.633,4.6627,10.32,sure,yes,yes
+02,ordinary,,,1.6208,5.77,unsure,no,
+03,ordinary,,,12.053,2.23,unsure,no,
+04,known,237336864,4.2,2.1005,11.17,sure,no,yes
+05,one of the 11,411432088,2.63,2.6228,18.90,sure,no,yes
+06,laid in,364106697,4.631,3.3116,8.91,sure,no,no
+07,ordinary,,,6.6815,2.09,unsure,no,
+08,laid in,452881795,5.651,5.6829,3.66,sure,no,yes
+09,ordinary,,,10.9689,1.84,unsure,no,
+10,laid in,4816038,7.751,7.724,3.23,sure,no,yes
+11,known,264509538,3.103,3.1049,4.98,sure,no,yes
+12,ordinary,,,1.7964,14.72,sure,no,
+13,ordinary,,,12.7768,17.71,unsure,no,
+14,one of the 11,422528693,8.573,4.0491,2.58,likely,yes,yes
+15,known,363716787,5.974,3.0389,7.88,unsure,yes,yes
+16,ordinary,,,2.2791,1.90,unsure,no,
+17,known,340006157,7.679,3.8407,5.02,sure,no,yes
+18,known,3814749,1.689,1.6813,1.58,sure,no,yes
+19,laid in,307944010,7.528,7.459,9.39,sure,no,yes
+20,one of the 11,305927289,4.63,4.6432,7.78,sure,yes,yes
+21,known,318007796,4.041,4.0377,19.48,sure,no,yes
+22,one of the 11,410779158,2.858,2.8871,6.62,sure,no,yes
+23,one of the 11,101919830,5.511,5.3831,9.74,sure,no,yes
+24,ordinary,,,3.5018,0.71,sure,no,
+25,ordinary,,,12.2001,0.57,unsure,no,
+26,known,96315731,6.674,6.5118,8.08,likely,no,yes
+27,known,310817678,2.75,1.3748,4.82,sure,yes,yes
+28,ordinary,,,1.9239,3.09,sure,no,
+29,ordinary,,,3.2376,0.30,unsure,no,
+30,ordinary,,,12.6796,0.92,unsure,no,

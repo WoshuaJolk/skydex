@@ -390,6 +390,8 @@ Many magnetic stars rich in rare metals flicker every few minutes. We looked at 
 - **Two marks were missed on the way.** The first test found 59 of 85 planted beats; 60 were needed. In the second, another star had the same beat at 3.3 times the noise; the limit was 3. A third test cleared the camera, but we set it when we knew the star.
 - **In TYC 3333-403-1 we saw no beat.** One of 0.2 thousandths of the measured light would have been found 40 of 40 times.
 
+Later we looked at many more with one rule. Of the 60 we could judge 35 others, and 2 of them flicker. Of the weaker ones 9 of 103 do, of ordinary stars 1 of 262 ([entry](https://skydex.org/przybylski-pattern-stars-that-flicker)).
+
 ## Which lists were asked
 
 We asked 38 lists for all 60 stars, by place or by number, on 27 and 28 December 2026: collections of odd and magnetic stars, measured fields, nine lists from the telescope LAMOST, two of variable stars, four on Zenodo, and Skydex. `lists-asked.csv` names each one, with a DOI where there is one, and says how and when we asked, and how many of our stars it holds.
