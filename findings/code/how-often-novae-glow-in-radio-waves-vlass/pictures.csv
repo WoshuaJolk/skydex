@@ -1,0 +1,407 @@
+nova,group,vlass_epoch,date,years_since_eruption,mjy,error_mjy,limit_5_errors_mjy,arcsec_from_place,word,chance_of_a_source,in_the_count,picture
+V2674 Oph,ordinary,VLASS1.1,2018-02-15,7.992,0.291,0.149,0.75,1.41,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J172647-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6345 Sgr,ordinary,VLASS1.1,2018-02-18,7.907,0.117,0.143,0.72,0.50,nothing,0.0000,yes,VLASS1.1.ql.T03t28.J182023-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5586 Sgr,ordinary,VLASS1.1,2018-02-15,7.817,0.174,0.179,0.89,2.00,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J175358-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1723 Aql,ordinary,VLASS1.1,2017-11-13,7.173,0.207,0.192,0.96,2.00,nothing,0.0000,yes,VLASS1.1.ql.T10t29.J184600-033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+T Pyx,recurrent,VLASS1.1,2018-02-14,6.839,0.033,0.150,0.75,1.80,nothing,0.0000,yes,VLASS1.1.ql.T02t19.J090221-323000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V2676 Oph,ordinary,VLASS1.1,2018-02-08,5.875,0.215,0.142,0.71,0.71,nothing,0.0033,yes,VLASS1.1.ql.T04t27.J172637-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5589 Sgr,ordinary,VLASS1.2,2019-07-04,7.201,0.094,0.210,1.05,1.00,nothing,0.0000,yes,VLASS1.2.ql.T05t27.J174353-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5863 Sgr,ordinary,VLASS1.1,2018-02-08,5.771,0.124,0.164,0.82,1.80,nothing,0.0000,yes,VLASS1.1.ql.T04t27.J175757-273000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V5590 Sgr,giant partner,VLASS1.1,2018-02-17,5.780,1.879,0.147,0.73,1.12,source,0.0000,yes,VLASS1.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5590 Sgr,giant partner,VLASS2.1,2020-10-24,8.463,1.99,0.19,0.95,1.41,source,,"no, added later",VLASS2.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5590 Sgr,giant partner,VLASS3.1,2023-06-08,11.083,1.89,0.17,0.85,1.12,source,,"no, added later",VLASS3.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5590 Sgr,giant partner,VLASS4.1,2026-02-07,13.752,1.34,0.2,1.00,1.41,source,,"no, added later",VLASS4.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2677 Oph,ordinary,VLASS1.1,2018-02-08,5.725,0.077,0.155,0.78,2.00,nothing,0.0000,yes,VLASS1.1.ql.T04t27.J173942-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1324 Sco,ordinary,VLASS1.1,2018-02-11,5.725,0.081,0.180,0.90,1.80,nothing,0.0067,yes,VLASS1.1.ql.T02t36.J175113-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5591 Sgr,ordinary,VLASS1.2,2019-07-04,7.020,0.003,0.212,1.06,2.00,nothing,0.0000,yes,VLASS1.2.ql.T05t27.J175208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5592 Sgr,ordinary,VLASS1.1,2018-02-17,5.615,-0.055,0.168,0.84,2.00,nothing,0.0000,yes,VLASS1.1.ql.T04t28.J182012-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5593 Sgr,ordinary,VLASS1.2,2019-07-06,6.971,0.169,0.202,1.01,1.80,nothing,0.0000,yes,VLASS1.2.ql.T06t28.J181902-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V959 Mon,ordinary,VLASS1.1,2017-11-18,5.276,0.282,0.183,0.92,1.80,nothing,0.0000,yes,VLASS1.1.ql.T12t10.J063804+053000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V959 Mon,ordinary,VLASS2.1,2020-08-08,7.997,0.165,0.240,1.20,2.00,nothing,0.0000,yes,VLASS2.1.ql.T12t10.J063804+053000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1703 Sco,giant partner,VLASS1.1,2018-02-11,5.377,1.400,0.141,0.71,0.00,source,0.0000,yes,VLASS1.1.ql.T02t36.J175127-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1703 Sco,giant partner,VLASS2.1,2020-11-06,8.112,0.88,0.19,0.95,0.71,nothing,,"no, added later",VLASS2.1.ql.T02t36.J175127-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1703 Sco,giant partner,VLASS3.1,2023-06-04,10.686,0.26,0.17,0.85,0.71,nothing,,"no, added later",VLASS3.1.ql.T02t36.J175127-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1703 Sco,giant partner,VLASS4.1,2026-02-01,13.350,0.09,0.19,0.95,1.58,nothing,,"no, added later",VLASS4.1.ql.T02t36.J175127-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1724 Aql,ordinary,VLASS1.1,2017-12-09,5.136,0.699,0.182,0.91,0.50,nothing,0.0000,yes,VLASS1.1.ql.T10t29.J185359-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1724 Aql,ordinary,VLASS2.1,2020-08-05,7.792,0.801,0.230,1.15,0.71,nothing,0.0000,yes,VLASS2.1.ql.T10t29.J185359-003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V809 Cep,ordinary,VLASS1.1,2017-11-19,4.794,0.170,0.128,0.64,2.00,nothing,0.0017,yes,VLASS1.1.ql.T25t18.J230759+603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V809 Cep,ordinary,VLASS2.1,2020-09-06,7.592,0.185,0.186,0.93,2.00,nothing,0.0017,yes,VLASS2.1.ql.T25t18.J230759+603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1533 Sco,ordinary,VLASS1.2,2019-07-05,6.086,0.271,0.262,1.31,1.80,nothing,0.0000,yes,VLASS1.2.ql.T01t36.J173228-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V339 Del,ordinary,VLASS1.2,2019-05-05,5.722,0.122,0.164,0.82,1.12,nothing,0.0027,yes,VLASS1.2.ql.T16t28.J202123+203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1830 Aql,ordinary,VLASS1.1,2017-11-14,4.047,0.096,0.165,0.82,0.50,nothing,0.0000,yes,VLASS1.1.ql.T11t29.J190201+033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1830 Aql,ordinary,VLASS2.1,2020-07-21,6.730,0.421,0.203,1.02,0.71,nothing,0.0000,yes,VLASS2.1.ql.T11t29.J190201+033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V556 Ser,ordinary,VLASS1.2,2019-03-10,5.290,0.410,0.233,1.16,1.80,nothing,0.0000,yes,VLASS1.2.ql.T08t28.J181011-113000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5666 Sgr,ordinary,VLASS1.2,2019-06-29,5.421,0.390,0.209,1.04,1.58,nothing,0.0017,yes,VLASS1.2.ql.T05t28.J182343-223000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V745 Sco,giant partner,VLASS1.1,2018-02-11,4.014,0.049,0.139,0.69,2.00,nothing,0.0017,yes,VLASS1.1.ql.T02t36.J175613-333000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V745 Sco,giant partner,VLASS2.1,2020-11-06,6.749,0.375,0.235,1.17,0.00,nothing,0.0000,yes,VLASS2.1.ql.T02t36.J175613-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V962 Cep,ordinary,VLASS1.2,2019-04-28,5.139,-0.015,0.162,0.81,2.00,nothing,0.0000,yes,VLASS1.2.ql.T25t16.J205200+603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V962 Cep,ordinary,VLASS2.2,2021-10-05,7.578,0.225,0.149,0.75,1.80,nothing,0.0000,yes,VLASS2.2.ql.T25t16.J205200+603000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1534 Sco,ordinary,VLASS1.1,2018-02-13,3.888,0.335,0.155,0.77,0.71,nothing,0.0000,yes,VLASS1.1.ql.T03t26.J171459-313000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V1534 Sco,ordinary,VLASS2.1,2020-11-05,6.615,0.370,0.193,0.97,1.41,nothing,0.0000,yes,VLASS2.1.ql.T03t26.J171459-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2659 Cyg,ordinary,VLASS1.2,2019-06-13,5.202,0.499,0.163,0.81,0.50,nothing,0.0000,yes,VLASS1.2.ql.T18t28.J202159+313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2659 Cyg,ordinary,VLASS2.2,2021-11-10,7.614,0.028,0.166,0.83,2.00,nothing,0.0000,yes,VLASS2.2.ql.T18t28.J202159+313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1535 Sco,ordinary,VLASS1.1,2018-02-10,2.998,0.109,0.143,0.71,2.00,nothing,0.0000,yes,VLASS1.1.ql.T02t35.J170226-353000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V1535 Sco,ordinary,VLASS2.1,2020-11-03,5.728,0.391,0.202,1.01,1.80,nothing,0.0000,yes,VLASS2.1.ql.T02t35.J170226-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5667 Sgr,ordinary,VLASS1.1,2018-02-17,3.014,0.569,0.145,0.72,0.50,nothing,0.0000,yes,VLASS1.1.ql.T04t28.J181526-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5667 Sgr,ordinary,VLASS2.1,2020-10-24,5.697,0.445,0.186,0.93,0.50,nothing,0.0000,yes,VLASS2.1.ql.T04t28.J181526-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1658 Sco,ordinary,VLASS1.1,2018-02-11,2.990,0.142,0.149,0.75,1.41,nothing,0.0000,yes,VLASS1.1.ql.T02t36.J174630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1658 Sco,ordinary,VLASS2.1,2020-11-06,5.725,0.648,0.253,1.26,0.71,nothing,0.0000,yes,VLASS2.1.ql.T02t36.J174630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5668 Sgr,ordinary,VLASS1.1,2018-02-18,2.932,4.986,0.152,0.76,0.50,source,0.0000,yes,VLASS1.1.ql.T03t28.J183807-283000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V5668 Sgr,ordinary,VLASS2.1,2020-10-31,5.632,1.248,0.200,1.00,0.71,source,0.0000,yes,VLASS2.1.ql.T03t28.J183807-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2944 Oph,ordinary,VLASS1.2,2019-06-30,4.255,0.245,0.217,1.08,1.80,nothing,0.0000,yes,VLASS1.2.ql.T06t27.J173030-183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2944 Oph,ordinary,VLASS2.2,2022-02-07,6.864,0.308,0.185,0.92,1.80,nothing,0.0000,yes,VLASS2.2.ql.T06t27.J173030-183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5669 Sgr,ordinary,VLASS1.1,2018-02-18,2.396,0.356,0.163,0.82,1.41,nothing,0.0017,yes,VLASS1.1.ql.T03t28.J180215-283000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V5669 Sgr,ordinary,VLASS2.1,2020-10-31,5.095,0.011,0.213,1.07,1.00,nothing,0.0000,yes,VLASS2.1.ql.T03t28.J180215-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5669 Sgr,ordinary,VLASS3.1,2023-06-14,7.713,0.056,0.206,1.03,1.80,nothing,0.0000,yes,VLASS3.1.ql.T03t28.J180215-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1831 Aql,ordinary,VLASS1.2,2019-03-30,3.483,0.998,0.307,1.54,1.00,nothing,0.0000,yes,VLASS1.2.ql.T14t30.J192204+153000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1831 Aql,ordinary,VLASS2.2,2021-10-07,6.007,0.231,0.194,0.97,1.58,nothing,0.0000,yes,VLASS2.2.ql.T14t30.J192204+153000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2949 Oph,ordinary,VLASS1.1,2018-02-08,2.330,0.336,0.171,0.86,0.50,nothing,0.0000,yes,VLASS1.1.ql.T04t27.J173519-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2949 Oph,ordinary,VLASS2.1,2020-10-30,5.054,0.305,0.191,0.96,1.12,nothing,0.0000,yes,VLASS2.1.ql.T04t27.J173519-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2949 Oph,ordinary,VLASS3.1,2023-06-03,7.644,0.263,0.178,0.89,1.58,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J173519-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5850 Sgr,ordinary,VLASS1.2,2019-07-06,3.680,0.061,0.222,1.11,1.80,nothing,0.0017,yes,VLASS1.2.ql.T06t28.J182316-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5850 Sgr,ordinary,VLASS2.2,2022-02-19,6.305,0.189,0.184,0.92,1.41,nothing,0.0033,yes,VLASS2.2.ql.T06t28.J182316-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3661 Oph,ordinary,VLASS1.1,2018-02-15,1.933,0.310,0.165,0.82,0.50,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J173600-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3661 Oph,ordinary,VLASS2.1,2020-11-01,4.643,0.182,0.187,0.93,2.00,nothing,0.0017,yes,VLASS2.1.ql.T03t27.J173600-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3661 Oph,ordinary,VLASS3.1,2023-06-15,7.261,0.437,0.171,0.85,1.00,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J173600-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1655 Sco,ordinary,VLASS1.2,2019-07-05,3.066,0.198,0.203,1.02,1.80,nothing,0.0000,yes,VLASS1.2.ql.T01t36.J173730-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1655 Sco,ordinary,VLASS2.2,2022-02-14,5.681,0.176,0.152,0.76,2.00,nothing,0.0000,yes,VLASS2.2.ql.T01t36.J173730-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5854 Sgr,ordinary,VLASS1.1,2018-02-15,1.596,0.351,0.174,0.87,1.80,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5854 Sgr,ordinary,VLASS2.1,2020-11-01,4.307,0.274,0.207,1.03,1.41,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5854 Sgr,ordinary,VLASS3.1,2023-06-15,6.924,0.430,0.183,0.91,1.58,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5853 Sgr,ordinary,VLASS1.1,2018-02-17,1.533,0.326,0.157,0.79,1.12,nothing,0.0017,yes,VLASS1.1.ql.T04t28.J180213-263000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V5853 Sgr,ordinary,VLASS2.1,2020-10-24,4.216,0.199,0.181,0.90,2.00,nothing,0.0017,yes,VLASS2.1.ql.T04t28.J180213-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5853 Sgr,ordinary,VLASS3.1,2023-06-08,6.836,0.171,0.171,0.85,2.00,nothing,0.0000,yes,VLASS3.1.ql.T04t28.J180213-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1656 Sco,ordinary,VLASS1.1,2018-02-15,1.443,0.204,0.253,1.26,2.00,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J172219-313000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V1656 Sco,ordinary,VLASS2.1,2020-11-01,4.153,0.352,0.231,1.15,1.50,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J172219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1656 Sco,ordinary,VLASS3.1,2023-06-15,6.771,0.644,0.239,1.20,1.50,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J172219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1659 Sco,ordinary,VLASS1.1,2018-02-11,1.429,0.280,0.144,0.72,2.00,nothing,0.0000,yes,VLASS1.1.ql.T02t36.J174155-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1659 Sco,ordinary,VLASS2.1,2020-11-06,4.164,0.244,0.222,1.11,1.80,nothing,0.0000,yes,VLASS2.1.ql.T02t36.J174155-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1659 Sco,ordinary,VLASS3.1,2023-06-04,6.738,0.093,0.149,0.75,2.00,nothing,0.0000,yes,VLASS3.1.ql.T02t36.J174155-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V611 Sct,ordinary,VLASS1.2,2019-03-10,2.502,-0.013,0.203,1.02,1.80,nothing,0.0000,yes,VLASS1.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V611 Sct,ordinary,VLASS2.2,2022-01-15,5.355,-0.064,0.200,1.00,2.00,nothing,0.0000,yes,VLASS2.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V611 Sct,ordinary,VLASS3.2,2024-06-03,7.737,0.308,0.202,1.01,2.00,nothing,0.0000,yes,VLASS3.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5855 Sgr,ordinary,VLASS1.1,2018-02-17,1.328,0.318,0.149,0.74,1.12,nothing,0.0000,yes,VLASS1.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5855 Sgr,ordinary,VLASS2.1,2020-10-24,4.011,0.009,0.181,0.90,0.71,nothing,0.0000,yes,VLASS2.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5855 Sgr,ordinary,VLASS3.1,2023-06-08,6.631,-0.054,0.166,0.83,1.58,nothing,0.0000,yes,VLASS3.1.ql.T04t28.J181113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5856 Sgr,ordinary,VLASS1.1,2018-02-18,1.317,0.381,0.145,0.72,0.50,nothing,0.0000,yes,VLASS1.1.ql.T03t28.J182023-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5856 Sgr,ordinary,VLASS2.1,2020-10-31,4.016,1.608,0.174,0.87,0.50,source,0.0000,yes,VLASS2.1.ql.T03t28.J182023-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5856 Sgr,ordinary,VLASS3.1,2023-06-14,6.634,1.726,0.176,0.88,0.00,source,0.0000,yes,VLASS3.1.ql.T03t28.J182023-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1657 Sco,ordinary,VLASS1.2,2019-07-14,2.445,0.049,0.212,1.06,1.58,nothing,0.0050,yes,VLASS1.2.ql.T01t34.J165232-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1657 Sco,ordinary,VLASS2.2,2022-02-04,5.008,0.367,0.157,0.78,1.80,nothing,0.0017,yes,VLASS2.2.ql.T01t34.J165232-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1657 Sco,ordinary,VLASS3.2,2024-09-28,7.655,0.418,0.229,1.14,1.80,nothing,0.0067,yes,VLASS3.2.ql.T01t34.J165232-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3662 Oph,ordinary,VLASS1.1,2018-02-08,0.756,0.369,0.156,0.78,1.80,nothing,0.0000,yes,VLASS1.1.ql.T04t27.J173942-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3662 Oph,ordinary,VLASS2.1,2020-10-30,3.480,0.235,0.187,0.94,0.50,nothing,0.0000,yes,VLASS2.1.ql.T04t27.J173942-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3662 Oph,ordinary,VLASS3.1,2023-06-03,6.070,0.292,0.164,0.82,1.80,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J173942-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V612 Sct,ordinary,VLASS1.2,2019-06-19,1.999,2.239,0.213,1.06,0.00,source,0.0000,yes,VLASS1.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V612 Sct,ordinary,VLASS2.2,2022-02-01,4.621,4.735,0.217,1.08,0.00,source,0.0000,yes,VLASS2.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V612 Sct,ordinary,VLASS3.2,2024-05-21,6.921,1.092,0.207,1.04,0.50,source,0.0000,yes,VLASS3.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3664 Oph,ordinary,VLASS1.1,2018-02-08,0.353,0.466,0.153,0.77,1.12,nothing,0.0000,yes,VLASS1.1.ql.T04t27.J172634-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3664 Oph,ordinary,VLASS2.1,2020-10-30,3.077,0.201,0.176,0.88,1.50,nothing,0.0000,yes,VLASS2.1.ql.T04t27.J172634-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3664 Oph,ordinary,VLASS3.1,2023-06-03,5.667,0.232,0.183,0.91,1.58,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J172634-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1660 Sco,ordinary,VLASS1.1,2018-02-15,0.339,0.776,0.181,0.90,1.80,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J173139-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1660 Sco,ordinary,VLASS2.1,2020-11-01,3.050,-0.161,0.171,0.86,1.80,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J173139-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1660 Sco,ordinary,VLASS3.1,2023-06-15,5.667,0.100,0.176,0.88,1.41,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J173139-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-17no (Gaia18ajn),ordinary,VLASS1.1,2018-02-15,0.331,0.278,0.159,0.80,1.12,nothing,0.0000,yes,VLASS1.1.ql.T03t27.J175001-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-17no (Gaia18ajn),ordinary,VLASS2.1,2020-11-01,3.042,0.156,0.185,0.93,1.80,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J175001-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-17no (Gaia18ajn),ordinary,VLASS3.1,2023-06-15,5.659,0.178,0.181,0.90,1.12,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J175001-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3663 Oph,ordinary,VLASS1.1,2018-02-05,0.235,0.726,0.178,0.89,0.71,nothing,0.0033,yes,VLASS1.1.ql.T04t26.J171713-243000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V3663 Oph,ordinary,VLASS2.1,2020-10-23,2.949,0.453,0.198,0.99,1.80,nothing,0.0033,yes,VLASS2.1.ql.T04t26.J171713-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3663 Oph,ordinary,VLASS3.1,2023-06-09,5.574,0.008,0.190,0.95,1.80,nothing,0.0033,yes,VLASS3.1.ql.T04t26.J171713-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1661 Sco,ordinary,VLASS1.1,2018-02-10,0.066,0.359,0.157,0.79,1.58,nothing,0.0000,yes,VLASS1.1.ql.T02t35.J171630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1661 Sco,ordinary,VLASS2.1,2020-11-03,2.795,0.064,0.215,1.08,1.80,nothing,0.0000,yes,VLASS2.1.ql.T02t35.J171630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1661 Sco,ordinary,VLASS3.1,2023-06-05,5.380,0.184,0.174,0.87,1.80,nothing,0.0000,yes,VLASS3.1.ql.T02t35.J171630-323000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1663 Sco,ordinary,VLASS1.2,2019-07-15,1.385,0.537,0.198,0.99,0.50,nothing,0.0000,yes,VLASS1.2.ql.T01t35.J170232-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1663 Sco,ordinary,VLASS2.2,2022-02-03,3.943,0.323,0.164,0.82,1.12,nothing,0.0000,yes,VLASS2.2.ql.T01t35.J170232-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1663 Sco,ordinary,VLASS3.2,2024-09-22,6.576,0.090,0.204,1.02,0.50,nothing,0.0000,yes,VLASS3.2.ql.T01t35.J170232-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3665 Oph,ordinary,VLASS1.1,2018-02-13,-0.068,0.351,0.167,0.84,0.71,nothing,0.0017,before the eruption,VLASS1.1.ql.T03t26.J171358-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3665 Oph,ordinary,VLASS2.1,2020-11-05,2.658,0.314,0.252,1.26,2.00,nothing,0.0000,yes,VLASS2.1.ql.T03t26.J171358-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3665 Oph,ordinary,VLASS3.1,2023-06-10,5.251,0.190,0.218,1.09,2.00,nothing,0.0017,yes,VLASS3.1.ql.T03t26.J171358-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3665 Oph,ordinary,VLASS4.1,2026-01-26,7.882,0.156,0.258,1.29,1.80,nothing,0.0017,yes,VLASS4.1.ql.T03t26.J171358-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V435 CMa,ordinary,VLASS1.1,2018-02-17,-0.096,0.389,0.165,0.82,0.71,nothing,0.0017,before the eruption,VLASS1.1.ql.T05t11.J071208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V435 CMa,ordinary,VLASS2.1,2020-11-03,2.615,0.263,0.188,0.94,1.58,nothing,0.0000,yes,VLASS2.1.ql.T05t11.J071208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V435 CMa,ordinary,VLASS3.1,2023-06-16,5.229,0.332,0.199,1.00,2.00,nothing,0.0000,yes,VLASS3.1.ql.T05t11.J071208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5857 Sgr,ordinary,VLASS1.2,2019-07-06,1.243,0.767,0.258,1.29,0.71,nothing,0.0000,yes,VLASS1.2.ql.T06t28.J180206-183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5857 Sgr,ordinary,VLASS2.2,2022-02-19,3.869,0.419,0.201,1.01,1.58,nothing,0.0000,yes,VLASS2.2.ql.T06t28.J180206-183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V5857 Sgr,ordinary,VLASS3.2,2024-09-27,6.472,0.452,0.226,1.13,1.12,nothing,0.0000,yes,VLASS3.2.ql.T06t28.J180206-183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V392 Per,ordinary,VLASS1.2,2019-05-14,1.040,0.236,0.157,0.79,2.00,nothing,0.0000,yes,VLASS1.2.ql.T22t05.J044359+473000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V392 Per,ordinary,VLASS2.2,2021-10-26,3.493,0.280,0.146,0.73,0.00,nothing,0.0000,yes,VLASS2.2.ql.T22t05.J044359+473000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V392 Per,ordinary,VLASS3.2,2024-06-08,6.111,0.088,0.159,0.79,1.80,nothing,0.0000,yes,VLASS3.2.ql.T22t05.J044359+473000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V613 Sct,ordinary,VLASS1.2,2019-06-19,0.972,0.527,0.224,1.12,1.12,nothing,0.0000,yes,VLASS1.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V613 Sct,ordinary,VLASS2.2,2022-02-01,3.595,0.231,0.215,1.07,1.80,nothing,0.0000,yes,VLASS2.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V613 Sct,ordinary,VLASS3.2,2024-05-21,5.895,0.134,0.216,1.08,2.00,nothing,0.0000,yes,VLASS3.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3666 Oph,ordinary,VLASS1.2,2019-07-04,0.903,0.256,0.203,1.01,1.58,nothing,0.0000,yes,VLASS1.2.ql.T05t27.J174324-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3666 Oph,ordinary,VLASS2.2,2022-02-12,3.515,0.054,0.168,0.84,2.00,nothing,0.0000,yes,VLASS2.2.ql.T05t27.J174324-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3666 Oph,ordinary,VLASS3.2,2024-09-29,6.144,0.438,0.208,1.04,1.80,nothing,0.0000,yes,VLASS3.2.ql.T05t27.J174324-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia18cew,ordinary,VLASS1.1,2018-02-08,-0.509,0.332,0.168,0.84,2.00,nothing,0.0036,before the eruption,VLASS1.1.ql.T04t27.J174441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia18cew,ordinary,VLASS2.1,2020-10-30,2.215,0.907,0.198,0.99,0.50,nothing,0.0036,yes,VLASS2.1.ql.T04t27.J174441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia18cew,ordinary,VLASS3.1,2023-06-03,4.805,0.399,0.179,0.90,1.80,nothing,0.0036,yes,VLASS3.1.ql.T04t27.J174441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia18cew,ordinary,VLASS4.1,2026-01-27,7.458,0.339,0.217,1.09,2.00,nothing,0.0036,yes,VLASS4.1.ql.T04t27.J174441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia19buy,ordinary,VLASS1.1,2017-11-13,-1.383,0.157,0.177,0.88,1.41,nothing,0.0000,before the eruption,VLASS1.1.ql.T11t29.J190200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia19buy,ordinary,VLASS2.1,2020-07-21,1.303,0.235,0.204,1.02,1.58,nothing,0.0000,yes,VLASS2.1.ql.T11t29.J190200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia19buy,ordinary,VLASS3.1,2023-03-21,3.967,0.041,0.189,0.95,1.80,not usable,,no,VLASS3.1.ql.T11t29.J190200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia19buy,ordinary,VLASS4.1,2025-10-20,6.552,0.146,0.199,1.00,1.80,nothing,0.0033,yes,VLASS4.1.ql.T11t29.J190200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1706 Sco,ordinary,VLASS1.2,2019-07-15,0.172,0.094,0.238,1.19,2.00,nothing,0.0000,yes,VLASS1.2.ql.T01t35.J170724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1706 Sco,ordinary,VLASS2.2,2022-02-03,2.730,1.252,0.193,0.96,0.50,source,0.0000,yes,VLASS2.2.ql.T01t35.J170724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1706 Sco,ordinary,VLASS3.2,2024-09-22,5.363,0.360,0.203,1.01,1.80,nothing,0.0000,yes,VLASS3.2.ql.T01t35.J170724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3731 Oph,ordinary,VLASS1.1,2018-02-08,-1.421,0.245,0.154,0.77,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J173951-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3731 Oph,ordinary,VLASS2.1,2020-10-30,1.303,0.271,0.164,0.82,0.71,nothing,0.0000,yes,VLASS2.1.ql.T04t27.J173951-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3731 Oph,ordinary,VLASS3.1,2023-06-03,3.893,0.125,0.163,0.82,1.80,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J173951-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3731 Oph,ordinary,VLASS4.1,2026-01-27,6.546,0.218,0.230,1.15,1.58,nothing,0.0000,yes,VLASS4.1.ql.T04t27.J173951-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2860 Ori,ordinary,VLASS1.1,2017-10-14,-1.812,0.195,0.136,0.68,0.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T14t10.J061013+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2860 Ori,ordinary,VLASS2.1,2020-08-01,0.986,0.201,0.195,0.98,2.00,nothing,0.0000,yes,VLASS2.1.ql.T14t10.J061013+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2860 Ori,ordinary,VLASS3.1,2023-01-29,3.480,0.421,0.176,0.88,1.50,nothing,0.0000,yes,VLASS3.1.ql.T14t10.J061013+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2860 Ori,ordinary,VLASS4.1,2025-09-20,6.122,0.206,0.187,0.94,2.00,nothing,0.0000,yes,VLASS4.1.ql.T14t10.J061013+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V569 Vul,ordinary,VLASS1.2,2019-05-26,-0.230,0.551,0.184,0.92,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T17t27.J195012+273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V569 Vul,ordinary,VLASS2.2,2021-11-30,2.286,0.170,0.168,0.84,0.71,nothing,0.0000,yes,VLASS2.2.ql.T17t27.J195012+273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V569 Vul,ordinary,VLASS3.2,2024-07-12,4.901,0.393,0.165,0.83,1.12,nothing,0.0000,yes,VLASS3.2.ql.T17t27.J195012+273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS1.1,2018-02-17,-1.522,0.757,0.224,1.12,1.12,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t28.J183250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS1.2,2019-06-29,-0.162,,,,,not usable,,no,VLASS1.2.ql.T05t28.J183235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS2.1,2020-10-24,1.161,1.063,0.324,1.62,1.80,nothing,0.0000,yes,VLASS2.1.ql.T04t28.J183250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS2.2,2022-02-15,2.472,,,,,not usable,,no,VLASS2.2.ql.T05t28.J183235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS3.1,2023-06-08,3.781,0.573,0.261,1.30,2.00,nothing,0.0096,yes,VLASS3.1.ql.T04t28.J183250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS3.2,2024-09-24,5.079,,,,,not usable,,no,VLASS3.2.ql.T05t28.J183235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3890 Sgr,giant partner,VLASS4.1,2026-02-07,6.450,0.365,0.385,1.93,1.80,nothing,0.0033,yes,VLASS4.1.ql.T04t28.J183250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3730 Oph,ordinary,VLASS1.1,2018-02-15,-1.577,0.315,0.193,0.96,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t27.J174034-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3730 Oph,ordinary,VLASS2.1,2020-11-01,1.133,0.201,0.193,0.97,1.58,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J174034-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3730 Oph,ordinary,VLASS3.1,2023-06-15,3.751,0.143,0.164,0.82,2.00,nothing,0.0018,yes,VLASS3.1.ql.T03t27.J174034-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3730 Oph,ordinary,VLASS4.1,2026-02-03,6.390,0.137,0.210,1.05,1.80,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J174034-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1707 Sco,ordinary,VLASS1.1,2018-02-11,-1.591,0.160,0.138,0.69,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T02t36.J173719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1707 Sco,ordinary,VLASS2.1,2020-11-06,1.144,0.016,0.185,0.92,1.80,nothing,0.0000,yes,VLASS2.1.ql.T02t36.J173719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1707 Sco,ordinary,VLASS3.1,2023-06-04,3.718,0.177,0.155,0.77,2.00,nothing,0.0000,yes,VLASS3.1.ql.T02t36.J173719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1707 Sco,ordinary,VLASS4.1,2026-02-01,6.382,0.285,0.189,0.94,2.00,nothing,0.0000,yes,VLASS4.1.ql.T02t36.J173719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2891 Cyg,ordinary,VLASS1.2,2019-05-24,-0.318,0.239,0.193,0.97,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T23t22.J210858+483000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2891 Cyg,ordinary,VLASS2.2,2021-11-18,2.171,0.808,0.195,0.97,0.00,nothing,0.0017,yes,VLASS2.2.ql.T23t22.J210858+483000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2891 Cyg,ordinary,VLASS3.2,2024-06-01,4.706,0.222,0.164,0.82,2.00,nothing,0.0000,yes,VLASS3.2.ql.T23t22.J210858+483000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V659 Sct,ordinary,VLASS1.2,2019-03-10,-0.638,0.224,0.357,1.79,1.80,nothing,0.0017,before the eruption,VLASS1.2.ql.T08t28.J183816-103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V659 Sct,ordinary,VLASS2.2,2022-01-14,2.212,0.221,0.262,1.31,2.00,nothing,0.0000,yes,VLASS2.2.ql.T08t29.J184201-103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V659 Sct,ordinary,VLASS3.2,2024-06-03,4.597,0.038,0.293,1.46,0.71,nothing,0.0017,yes,VLASS3.2.ql.T08t28.J183816-103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6566 Sgr,ordinary,VLASS1.1,2018-02-15,-1.955,0.182,0.163,0.81,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t27.J175418-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6566 Sgr,ordinary,VLASS2.1,2020-11-01,0.756,0.203,0.184,0.92,1.80,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J175418-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6566 Sgr,ordinary,VLASS3.1,2023-06-15,3.373,0.112,0.171,0.85,0.50,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J175418-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6566 Sgr,ordinary,VLASS4.1,2026-02-03,6.012,0.426,0.209,1.04,1.80,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J175418-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V670 Ser,ordinary,VLASS1.2,2019-06-19,-0.679,0.054,0.238,1.19,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T07t28.J181021-153000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V670 Ser,ordinary,VLASS2.2,2022-02-01,1.944,-0.083,0.239,1.19,1.80,nothing,0.0000,yes,VLASS2.2.ql.T07t28.J181021-153000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V670 Ser,ordinary,VLASS3.2,2024-05-21,4.244,0.478,0.206,1.03,1.00,nothing,0.0000,yes,VLASS3.2.ql.T07t28.J181021-153000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2000 Aql,ordinary,VLASS1.1,2017-11-13,-2.494,0.116,0.142,0.71,2.00,nothing,0.0022,before the eruption,VLASS1.1.ql.T11t29.J184200+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2000 Aql,ordinary,VLASS2.1,2020-07-21,0.192,0.620,0.228,1.14,1.80,nothing,0.0022,yes,VLASS2.1.ql.T11t29.J184200+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2000 Aql,ordinary,VLASS3.1,2023-03-21,2.856,0.199,0.193,0.97,1.80,nothing,0.0022,yes,VLASS3.1.ql.T11t29.J184200+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2000 Aql,ordinary,VLASS4.1,2025-10-20,5.440,0.260,0.204,1.02,1.80,nothing,0.0022,yes,VLASS4.1.ql.T11t29.J184200+003000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6567 Sgr,ordinary,VLASS1.2,2019-07-06,-0.903,-0.025,0.214,1.07,0.50,nothing,0.0000,before the eruption,VLASS1.2.ql.T06t28.J182316-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6567 Sgr,ordinary,VLASS2.2,2022-02-19,1.722,0.431,0.179,0.90,1.12,nothing,0.0000,yes,VLASS2.2.ql.T06t28.J182316-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6567 Sgr,ordinary,VLASS3.2,2024-09-27,4.326,0.067,0.192,0.96,1.00,nothing,0.0000,yes,VLASS3.2.ql.T06t28.J182316-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2029 Aql,ordinary,VLASS1.2,2019-04-02,-1.281,0.206,0.194,0.97,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T14t29.J191502+143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2029 Aql,ordinary,VLASS2.2,2021-10-02,1.221,0.333,0.173,0.86,1.80,nothing,0.0000,yes,VLASS2.2.ql.T14t29.J191502+143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2029 Aql,ordinary,VLASS3.2,2024-06-25,3.951,0.290,0.165,0.82,1.80,nothing,0.0000,yes,VLASS3.2.ql.T14t29.J191502+143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6568 Sgr,ordinary,VLASS1.1,2018-02-15,-2.415,0.556,0.175,0.87,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t27.J175828-303000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V6568 Sgr,ordinary,VLASS2.1,2020-11-01,0.296,0.229,0.185,0.93,1.80,nothing,0.0000,yes,VLASS2.1.ql.T03t27.J175828-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6568 Sgr,ordinary,VLASS3.1,2023-06-15,2.913,0.284,0.175,0.87,1.80,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J175828-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6568 Sgr,ordinary,VLASS4.1,2026-02-03,5.552,0.541,0.241,1.20,2.00,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J175828-303000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1391 Cas,ordinary,VLASS1.1,2017-11-05,-2.724,0.218,0.163,0.81,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T27t01.J001445+663000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1391 Cas,ordinary,VLASS2.1,2020-08-11,0.041,0.009,0.209,1.05,0.00,nothing,0.0000,yes,VLASS2.1.ql.T27t01.J001445+663000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1391 Cas,ordinary,VLASS3.1,2023-03-15,2.631,0.509,0.205,1.02,0.50,nothing,0.0000,yes,VLASS3.1.ql.T27t01.J001445+663000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1391 Cas,ordinary,VLASS4.1,2025-12-18,5.394,0.424,0.189,0.95,1.80,nothing,0.0000,yes,VLASS4.1.ql.T27t01.J001445+663000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1708 Sco,giant partner,VLASS1.1,2018-02-15,-2.563,0.212,0.181,0.91,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t27.J172219-313000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V1708 Sco,giant partner,VLASS2.1,2020-11-01,0.148,3.148,0.178,0.89,0.00,source,0.0000,yes,VLASS2.1.ql.T03t27.J172219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1708 Sco,giant partner,VLASS3.1,2023-06-15,2.765,0.146,0.171,0.86,0.00,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J172219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1708 Sco,giant partner,VLASS4.1,2026-02-03,5.405,0.407,0.205,1.02,1.12,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J172219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6593 Sgr,ordinary,VLASS1.2,2019-07-04,-1.248,0.109,0.204,1.02,0.71,nothing,0.0000,before the eruption,VLASS1.2.ql.T05t27.J175625-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6593 Sgr,ordinary,VLASS2.2,2022-02-12,1.363,0.310,0.172,0.86,0.50,nothing,0.0000,yes,VLASS2.2.ql.T05t27.J175625-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6593 Sgr,ordinary,VLASS3.2,2024-09-29,3.992,0.161,0.190,0.95,0.50,nothing,0.0000,yes,VLASS3.2.ql.T05t27.J175625-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1112 Per,ordinary,VLASS1.2,2019-05-14,-1.536,0.295,0.163,0.82,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T21t05.J043004+433000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1112 Per,ordinary,VLASS2.2,2021-10-24,0.912,0.056,0.184,0.92,2.00,nothing,0.0000,yes,VLASS2.2.ql.T21t05.J043004+433000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1112 Per,ordinary,VLASS3.2,2024-05-25,3.496,0.170,0.193,0.97,1.58,nothing,0.0000,yes,VLASS3.2.ql.T21t05.J043004+433000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3732 Oph,ordinary,VLASS1.1,2018-02-08,-3.020,0.108,0.149,0.74,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3732 Oph,ordinary,VLASS2.1,2020-10-30,-0.296,0.323,0.174,0.87,1.41,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3732 Oph,ordinary,VLASS3.1,2023-06-03,2.294,0.273,0.162,0.81,2.00,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V3732 Oph,ordinary,VLASS4.1,2026-01-27,4.947,0.318,0.209,1.04,1.80,nothing,0.0000,yes,VLASS4.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1405 Cas,ordinary,VLASS1.1,2017-11-18,-3.329,0.128,0.157,0.79,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T26t18.J232522+613000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1405 Cas,ordinary,VLASS2.1,2020-08-21,-0.572,0.122,0.179,0.89,1.41,nothing,0.0000,before the eruption,VLASS2.1.ql.T26t18.J232522+613000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1405 Cas,ordinary,VLASS3.1,2023-03-03,1.958,27.698,0.165,0.83,0.00,source,0.0000,yes,VLASS3.1.ql.T26t18.J232522+613000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1405 Cas,ordinary,VLASS4.1,2025-10-18,4.586,2.606,0.173,0.87,0.00,source,0.0000,yes,VLASS4.1.ql.T26t18.J232522+613000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6594 Sgr,ordinary,VLASS1.2,2019-07-12,-1.703,0.144,0.235,1.18,2.00,nothing,0.0039,before the eruption,VLASS1.2.ql.T06t29.J185034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6594 Sgr,ordinary,VLASS2.2,2022-02-04,0.865,0.569,0.204,1.02,1.80,nothing,0.0000,yes,VLASS2.2.ql.T06t29.J185034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6594 Sgr,ordinary,VLASS3.2,2024-09-28,3.513,0.213,0.202,1.01,1.80,nothing,0.0000,yes,VLASS3.2.ql.T06t29.J185034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6595 Sgr,ordinary,VLASS1.1,2018-02-15,-3.132,-0.140,0.186,0.93,2.00,nothing,0.0017,before the eruption,VLASS1.1.ql.T03t27.J175817-293000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V6595 Sgr,ordinary,VLASS2.1,2020-11-01,-0.422,0.159,0.188,0.94,1.80,nothing,0.0017,before the eruption,VLASS2.1.ql.T03t27.J175817-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6595 Sgr,ordinary,VLASS3.1,2023-06-15,2.196,0.340,0.173,0.87,1.00,nothing,0.0017,yes,VLASS3.1.ql.T03t27.J175817-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6595 Sgr,ordinary,VLASS4.1,2026-02-03,4.835,0.282,0.229,1.14,1.80,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J175817-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1710 Sco,ordinary,VLASS1.2,2019-07-15,-1.741,0.398,0.204,1.02,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T01t35.J170730-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1710 Sco,ordinary,VLASS2.2,2022-02-03,0.816,0.988,0.162,0.81,0.00,source,0.0000,yes,VLASS2.2.ql.T01t35.J170730-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1710 Sco,ordinary,VLASS3.2,2024-09-22,3.450,0.167,0.181,0.91,1.80,nothing,0.0000,yes,VLASS3.2.ql.T01t35.J170730-373000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2030 Aql,ordinary,VLASS1.1,2017-10-27,-3.477,0.213,0.146,0.73,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T13t29.J190615+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2030 Aql,ordinary,VLASS2.1,2020-08-31,-0.632,0.418,0.211,1.06,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T13t29.J190615+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2030 Aql,ordinary,VLASS3.1,2023-02-11,1.815,0.034,0.180,0.90,1.41,nothing,0.0000,yes,VLASS3.1.ql.T13t29.J190615+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2030 Aql,ordinary,VLASS4.1,2025-11-23,4.597,0.278,0.174,0.87,2.00,nothing,0.0000,yes,VLASS4.1.ql.T13t29.J190615+083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21cpb (PGIR21fvh),ordinary,VLASS1.2,2019-04-02,-2.097,0.252,0.222,1.11,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T14t29.J191040+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21cpb (PGIR21fvh),ordinary,VLASS2.2,2021-10-02,0.405,0.300,0.151,0.76,1.80,nothing,0.0000,yes,VLASS2.2.ql.T14t29.J191040+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21cpb (PGIR21fvh),ordinary,VLASS3.2,2024-06-25,3.135,0.062,0.164,0.82,2.00,nothing,0.0000,yes,VLASS3.2.ql.T14t29.J191040+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1674 Her,ordinary,VLASS1.2,2019-03-26,-2.215,0.019,0.171,0.85,1.58,nothing,0.0000,before the eruption,VLASS1.2.ql.T15t26.J185524+163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1674 Her,ordinary,VLASS2.2,2021-10-26,0.372,0.131,0.168,0.84,1.80,nothing,0.0000,yes,VLASS2.2.ql.T15t26.J185524+163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1674 Her,ordinary,VLASS3.2,2024-07-02,3.055,-0.029,0.183,0.91,1.80,nothing,0.0000,yes,VLASS3.2.ql.T15t26.J185524+163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1711 Sco,ordinary,VLASS1.2,2019-07-05,-1.966,0.168,0.241,1.21,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T01t36.J173724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1711 Sco,ordinary,VLASS2.2,2022-02-14,0.649,0.303,0.180,0.90,1.80,nothing,0.0000,yes,VLASS2.2.ql.T01t36.J173724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1711 Sco,ordinary,VLASS3.2,2024-09-20,3.247,0.071,0.208,1.04,2.00,nothing,0.0000,yes,VLASS3.2.ql.T01t36.J173724-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V606 Vul,ordinary,VLASS1.2,2019-06-13,-2.092,-0.030,0.209,1.05,1.80,nothing,0.0017,before the eruption,VLASS1.2.ql.T18t28.J202151+293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V606 Vul,ordinary,VLASS2.2,2021-11-10,0.320,0.334,0.267,1.33,2.00,nothing,0.0017,yes,VLASS2.2.ql.T18t28.J202151+293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V606 Vul,ordinary,VLASS3.2,2024-08-02,3.047,0.051,0.231,1.16,1.41,nothing,0.0017,yes,VLASS3.2.ql.T18t28.J202151+293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+RS Oph,giant partner,VLASS1.2,2019-04-16,-2.313,0.342,0.169,0.85,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T09t27.J175009-063000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+RS Oph,giant partner,VLASS2.2,2021-11-12,0.263,31.692,0.179,0.90,0.00,source,0.0000,yes,VLASS2.2.ql.T09t27.J175009-063000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+RS Oph,giant partner,VLASS3.2,2024-06-04,2.823,2.121,0.189,0.94,0.00,source,0.0000,yes,VLASS3.2.ql.T09t27.J175009-063000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21dyi (ASASSN-21pa),ordinary,VLASS1.1,2018-02-10,-3.529,0.251,0.148,0.74,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T02t35.J172613-333000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21dyi (ASASSN-21pa),ordinary,VLASS2.1,2020-11-03,-0.799,-0.070,0.199,0.99,2.00,nothing,0.0000,before the eruption,VLASS2.1.ql.T02t35.J172613-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21dyi (ASASSN-21pa),ordinary,VLASS3.1,2023-06-05,1.785,0.204,0.162,0.81,0.00,nothing,0.0000,yes,VLASS3.1.ql.T02t35.J172613-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21dyi (ASASSN-21pa),ordinary,VLASS4.1,2026-01-24,4.424,0.391,0.204,1.02,1.80,nothing,0.0000,yes,VLASS4.1.ql.T02t35.J172613-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+WTP 21aaeuqd,ordinary,VLASS1.2,2019-03-10,-2.505,0.209,0.212,1.06,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+WTP 21aaeuqd,ordinary,VLASS2.2,2022-01-15,0.348,0.299,0.225,1.12,1.58,nothing,0.0000,yes,VLASS2.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+WTP 21aaeuqd,ordinary,VLASS3.2,2024-06-03,2.730,0.204,0.214,1.07,1.80,nothing,0.0000,yes,VLASS3.2.ql.T08t28.J182619-093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21ejf,ordinary,VLASS1.1,2018-02-11,-3.603,0.311,0.179,0.89,0.50,nothing,0.0021,before the eruption,VLASS1.1.ql.T02t36.J173223-333000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21ejf,ordinary,VLASS2.1,2020-11-06,-0.868,0.370,0.272,1.36,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T02t36.J173223-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21ejf,ordinary,VLASS3.1,2023-06-04,1.706,0.289,0.185,0.92,2.00,nothing,0.0000,yes,VLASS3.1.ql.T02t36.J173223-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR21git (Gaia21ejq),ordinary,VLASS1.2,2019-06-29,-2.226,0.147,0.209,1.05,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T05t28.J180208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR21git (Gaia21ejq),ordinary,VLASS2.2,2022-02-15,0.408,0.229,0.195,0.98,1.80,nothing,0.0000,yes,VLASS2.2.ql.T05t28.J180208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR21git (Gaia21ejq),ordinary,VLASS3.2,2024-09-24,3.014,-0.023,0.219,1.09,1.41,nothing,0.0000,yes,VLASS3.2.ql.T05t28.J180208-213000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21esm,ordinary,VLASS1.1,2018-02-08,-3.614,0.302,0.164,0.82,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J175250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21esm,ordinary,VLASS2.1,2020-10-30,-0.890,0.303,0.188,0.94,1.58,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J175250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia21esm,ordinary,VLASS3.1,2023-06-03,1.700,-0.035,0.195,0.98,1.12,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J175250-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia22bhs,ordinary,VLASS1.1,2018-02-15,-4.033,0.399,0.175,0.87,1.80,nothing,0.0033,before the eruption,VLASS1.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia22bhs,ordinary,VLASS2.1,2020-11-01,-1.322,0.569,0.221,1.11,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia22bhs,ordinary,VLASS3.1,2023-06-15,1.295,0.552,0.182,0.91,0.50,nothing,0.0000,yes,VLASS3.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia22bhs,ordinary,VLASS4.1,2026-02-03,3.934,0.569,0.243,1.22,1.58,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22gjh,ordinary,VLASS1.2,2019-07-06,-2.801,0.157,0.228,1.14,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T06t28.J181034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22gjh,ordinary,VLASS2.2,2022-02-19,-0.175,0.646,0.203,1.01,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T06t28.J181034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22gjh,ordinary,VLASS3.2,2024-09-27,2.428,0.417,0.213,1.07,2.00,nothing,0.0000,yes,VLASS3.2.ql.T06t28.J181034-193000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+U Sco (2022),recurrent,VLASS1.2,2019-07-06,-2.919,0.237,0.202,1.01,2.00,nothing,0.0017,before the eruption,VLASS1.2.ql.T06t25.J162300-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+U Sco (2022),recurrent,VLASS2.2,2022-02-11,-0.315,0.028,0.178,0.89,2.00,nothing,0.0017,before the eruption,VLASS2.2.ql.T06t25.J162300-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+U Sco (2022),recurrent,VLASS3.2,2024-10-05,2.333,0.215,0.207,1.04,2.00,nothing,0.0000,yes,VLASS3.2.ql.T06t25.J162300-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22akgylf (AT 2022sfe),ordinary,VLASS1.2,2019-06-07,-3.192,0.146,0.169,0.84,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T19t26.J200224+343000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22akgylf (AT 2022sfe),ordinary,VLASS2.2,2021-12-02,-0.704,0.221,0.215,1.08,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T19t26.J200224+343000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR22akgylf (AT 2022sfe),ordinary,VLASS3.2,2024-07-11,1.903,4.270,0.193,0.97,0.00,source,0.0000,yes,VLASS3.2.ql.T19t26.J200224+343000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6596 Sgr,ordinary,VLASS1.2,2019-06-30,-3.641,0.296,0.213,1.07,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T06t27.J175533-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6596 Sgr,ordinary,VLASS2.2,2022-02-07,-1.032,0.021,0.187,0.94,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T06t27.J175533-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6596 Sgr,ordinary,VLASS3.2,2024-10-01,1.615,0.169,0.209,1.05,1.80,nothing,0.0000,yes,VLASS3.2.ql.T06t27.J175533-173000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia23azk,ordinary,VLASS1.1,2017-10-27,-5.352,0.244,0.150,0.75,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T13t29.J190619+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia23azk,ordinary,VLASS2.1,2020-08-31,-2.508,0.436,0.229,1.14,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T13t29.J190619+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia23azk,ordinary,VLASS3.1,2023-02-11,-0.060,0.189,0.182,0.91,2.00,nothing,0.0000,before the eruption,VLASS3.1.ql.T13t29.J190619+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+Gaia23azk,ordinary,VLASS4.1,2025-11-23,2.721,0.452,0.166,0.83,1.80,nothing,0.0000,yes,VLASS4.1.ql.T13t29.J190619+093000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR23gjp,ordinary,VLASS1.1,2017-10-27,-5.457,0.161,0.157,0.78,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T13t29.J191027+103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR23gjp,ordinary,VLASS2.1,2020-08-31,-2.612,0.192,0.228,1.14,1.80,nothing,0.0017,before the eruption,VLASS2.1.ql.T13t29.J191027+103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR23gjp,ordinary,VLASS3.1,2023-02-11,-0.164,0.399,0.174,0.87,1.41,nothing,0.0000,before the eruption,VLASS3.1.ql.T13t29.J191027+103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PGIR23gjp,ordinary,VLASS4.1,2025-11-24,2.620,0.259,0.159,0.80,1.80,nothing,0.0017,yes,VLASS4.1.ql.T13t29.J191027+103000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF23aagmerr,ordinary,VLASS1.1,2018-02-08,-5.191,0.145,0.160,0.80,1.58,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J174827-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF23aagmerr,ordinary,VLASS2.1,2020-10-30,-2.467,0.191,0.194,0.97,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J174827-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF23aagmerr,ordinary,VLASS3.1,2023-06-03,0.123,0.091,0.183,0.92,1.80,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J174827-243000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6597 Sgr,ordinary,VLASS1.1,2018-02-08,-5.265,0.290,0.158,0.79,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J175748-263000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V6597 Sgr,ordinary,VLASS2.1,2020-10-30,-2.541,0.328,0.166,0.83,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J175748-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6597 Sgr,ordinary,VLASS3.1,2023-06-03,0.049,0.162,0.167,0.83,1.80,nothing,0.0000,yes,VLASS3.1.ql.T04t27.J175748-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6597 Sgr,ordinary,VLASS4.1,2026-01-27,2.702,0.395,0.204,1.02,1.80,nothing,0.0000,yes,VLASS4.1.ql.T04t27.J175748-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6598 Sgr,ordinary,VLASS1.2,2019-07-04,-4.030,0.835,0.222,1.11,0.00,nothing,0.0017,before the eruption,VLASS1.2.ql.T05t27.J175155-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6598 Sgr,ordinary,VLASS2.2,2022-02-12,-1.418,0.169,0.185,0.92,0.71,nothing,0.0017,before the eruption,VLASS2.2.ql.T05t27.J175155-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6598 Sgr,ordinary,VLASS3.2,2024-09-29,1.210,0.472,0.219,1.09,1.12,nothing,0.0017,yes,VLASS3.2.ql.T05t27.J175155-203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1717 Sco,ordinary,VLASS1.1,2018-02-15,-5.435,0.181,0.174,0.87,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t27.J172659-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1717 Sco,ordinary,VLASS2.1,2020-11-01,-2.724,0.266,0.179,0.89,1.58,nothing,0.0000,before the eruption,VLASS2.1.ql.T03t27.J172659-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1717 Sco,ordinary,VLASS3.1,2023-06-15,-0.107,0.126,0.170,0.85,2.00,nothing,0.0000,before the eruption,VLASS3.1.ql.T03t27.J172659-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1717 Sco,ordinary,VLASS4.1,2026-02-03,2.533,0.263,0.222,1.11,0.50,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J172659-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1718 Sco,ordinary,VLASS1.1,2018-02-13,-5.544,0.201,0.158,0.79,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t26.J171839-313000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V1718 Sco,ordinary,VLASS2.1,2020-11-05,-2.817,0.340,0.198,0.99,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T03t26.J171839-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1718 Sco,ordinary,VLASS3.1,2023-06-10,-0.225,0.358,0.169,0.84,1.12,nothing,0.0000,before the eruption,VLASS3.1.ql.T03t26.J171839-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2023tow,ordinary,VLASS1.2,2019-04-05,-4.435,0.013,0.315,1.57,2.00,nothing,0.0067,before the eruption,VLASS1.2.ql.T09t29.J184200-073000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2023tow,ordinary,VLASS2.2,2021-09-26,-1.958,-0.054,0.207,1.03,1.80,nothing,0.0067,before the eruption,VLASS2.2.ql.T09t29.J184200-073000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2023tow,ordinary,VLASS3.2,2024-06-17,0.767,0.021,0.214,1.07,1.58,nothing,0.0083,yes,VLASS3.2.ql.T09t29.J184200-073000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6620 Sgr,ordinary,VLASS1.1,2018-02-18,-5.938,0.039,0.152,0.76,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t28.J180217-293000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V6620 Sgr,ordinary,VLASS2.1,2020-10-31,-3.239,0.082,0.177,0.89,2.00,nothing,0.0000,before the eruption,VLASS2.1.ql.T03t28.J180217-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6620 Sgr,ordinary,VLASS3.1,2023-06-14,-0.621,0.270,0.165,0.82,1.80,nothing,0.0000,before the eruption,VLASS3.1.ql.T03t28.J180217-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V6620 Sgr,ordinary,VLASS4.1,2026-02-02,2.018,1.031,0.202,1.01,0.50,source,0.0000,yes,VLASS4.1.ql.T03t28.J180217-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1723 Sco,ordinary,VLASS1.2,2019-07-15,-4.569,0.254,0.208,1.04,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T01t35.J172741-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1723 Sco,ordinary,VLASS2.2,2022-02-03,-2.012,0.007,0.171,0.86,2.00,nothing,0.0000,before the eruption,VLASS2.2.ql.T01t35.J172741-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1723 Sco,ordinary,VLASS3.2,2024-09-22,0.621,4.295,0.185,0.92,0.50,source,0.0000,yes,VLASS3.2.ql.T01t35.J172741-383000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4370 Oph,ordinary,VLASS1.1,2018-02-08,-6.084,0.158,0.137,0.69,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J174001-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4370 Oph,ordinary,VLASS2.1,2020-10-30,-3.359,0.213,0.163,0.81,1.41,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J174001-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4370 Oph,ordinary,VLASS3.1,2023-06-03,-0.769,0.335,0.172,0.86,1.50,nothing,0.0000,before the eruption,VLASS3.1.ql.T04t27.J174001-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4370 Oph,ordinary,VLASS4.1,2026-01-27,1.884,0.085,0.204,1.02,1.50,nothing,0.0000,yes,VLASS4.1.ql.T04t27.J174001-263000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1724 Sco,ordinary,VLASS1.2,2019-07-15,-4.679,0.243,0.209,1.05,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T01t35.J170228-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1724 Sco,ordinary,VLASS2.2,2022-02-03,-2.122,0.457,0.175,0.88,1.58,nothing,0.0000,before the eruption,VLASS2.2.ql.T01t35.J170228-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1724 Sco,ordinary,VLASS3.2,2024-09-22,0.512,0.367,0.200,1.00,2.00,nothing,0.0000,yes,VLASS3.2.ql.T01t35.J170228-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF24aaomlxy,ordinary,VLASS1.2,2019-03-10,-5.194,0.500,0.197,0.98,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T08t28.J183810-083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF24aaomlxy,ordinary,VLASS2.2,2022-01-15,-2.341,0.192,0.191,0.95,2.00,nothing,0.0000,before the eruption,VLASS2.2.ql.T08t28.J183810-083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ZTF24aaomlxy,ordinary,VLASS3.2,2024-06-03,0.041,0.278,0.223,1.12,1.41,nothing,0.0000,yes,VLASS3.2.ql.T08t28.J183810-083000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME24aadwvh,ordinary,VLASS1.1,2018-02-15,-6.412,-0.643,0.569,2.85,1.80,nothing,0.0067,before the eruption,VLASS1.1.ql.T03t27.J174454-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME24aadwvh,ordinary,VLASS2.1,2020-11-01,-3.702,1.924,0.726,3.63,1.58,nothing,0.0089,before the eruption,VLASS2.1.ql.T03t27.J174454-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME24aadwvh,ordinary,VLASS4.1,2026-02-03,1.555,,,,,not usable,,no,VLASS4.1.ql.T03t27.J174926-283000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-24fb,ordinary,VLASS1.2,2019-07-04,-5.038,0.507,0.213,1.07,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T05t27.J174814-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-24fb,ordinary,VLASS2.2,2022-02-12,-2.426,0.319,0.184,0.92,2.00,nothing,0.0000,before the eruption,VLASS2.2.ql.T05t27.J174814-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+ASASSN-24fb,ordinary,VLASS3.2,2024-09-30,0.205,0.167,0.184,0.92,2.00,nothing,0.0000,yes,VLASS3.2.ql.T05t27.J174814-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V615 Vul,ordinary,VLASS1.2,2019-04-20,-5.276,0.359,0.165,0.82,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T16t27.J194453+203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V615 Vul,ordinary,VLASS2.2,2021-10-01,-2.825,0.175,0.158,0.79,1.58,nothing,0.0000,before the eruption,VLASS2.2.ql.T16t27.J194453+203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V615 Vul,ordinary,VLASS3.2,2024-05-31,-0.162,0.171,0.157,0.78,1.12,nothing,0.0000,before the eruption,VLASS3.2.ql.T16t27.J194453+203000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1725 Sco,ordinary,VLASS1.1,2018-02-10,-6.579,0.241,0.168,0.84,1.00,nothing,0.0267,before the eruption,VLASS1.1.ql.T02t35.J170719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1725 Sco,ordinary,VLASS2.1,2020-11-03,-3.849,-0.116,0.233,1.16,1.80,nothing,0.0017,before the eruption,VLASS2.1.ql.T02t35.J170719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1725 Sco,ordinary,VLASS3.1,2023-06-05,-1.265,0.069,0.174,0.87,1.80,nothing,0.0017,before the eruption,VLASS3.1.ql.T02t35.J170719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1725 Sco,ordinary,VLASS4.1,2026-01-24,1.374,0.235,0.211,1.05,0.50,nothing,0.0000,yes,VLASS4.1.ql.T02t35.J170719-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7991 Sgr,ordinary,VLASS1.1,2018-02-17,-6.940,0.446,0.154,0.77,1.41,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t28.J182441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7991 Sgr,ordinary,VLASS2.1,2020-10-24,-4.257,0.270,0.198,0.99,1.41,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t28.J182441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7991 Sgr,ordinary,VLASS3.1,2023-06-08,-1.637,0.335,0.180,0.90,1.58,nothing,0.0000,before the eruption,VLASS3.1.ql.T04t28.J182441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7991 Sgr,ordinary,VLASS4.1,2026-02-07,1.032,0.690,0.194,0.97,0.00,nothing,0.0000,yes,VLASS4.1.ql.T04t28.J182441-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS1.1,2018-02-11,-6.965,,,,,not usable,,no,VLASS1.1.ql.T02t36.J175938-353000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS1.2,2019-07-05,-5.572,0.298,0.343,1.71,2.00,nothing,0.0046,before the eruption,VLASS1.2.ql.T01t36.J175711-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS2.1,2020-11-06,-4.230,,,,,not usable,,no,VLASS2.1.ql.T02t36.J175938-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS2.2,2022-02-14,-2.957,0.966,0.273,1.37,1.41,nothing,0.0069,before the eruption,VLASS2.2.ql.T01t36.J175711-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS3.1,2023-06-04,-1.656,,,,,not usable,,no,VLASS3.1.ql.T02t36.J175938-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS3.2,2024-09-20,-0.359,0.321,0.303,1.52,1.80,nothing,0.0094,before the eruption,VLASS3.2.ql.T01t36.J175711-363000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7992 Sgr,ordinary,VLASS4.1,2026-02-01,1.008,,,,,not usable,,no,VLASS4.1.ql.T02t36.J175938-353000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME25aaghjd,ordinary,VLASS1.1,2018-02-15,-7.003,0.287,0.181,0.91,2.00,nothing,0.0017,before the eruption,VLASS1.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME25aaghjd,ordinary,VLASS2.1,2020-11-01,-4.293,0.098,0.222,1.11,2.00,nothing,0.0017,before the eruption,VLASS2.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME25aaghjd,ordinary,VLASS3.1,2023-06-15,-1.676,0.222,0.201,1.00,1.80,nothing,0.0000,before the eruption,VLASS3.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME25aaghjd,ordinary,VLASS4.1,2026-02-03,0.964,0.174,0.280,1.40,1.80,nothing,0.0000,yes,VLASS4.1.ql.T03t27.J174943-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7993 Sgr,ordinary,VLASS1.1,2018-02-03,-7.135,0.083,0.151,0.75,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T02t37.J180223-333000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V7993 Sgr,ordinary,VLASS2.1,2020-11-09,-4.370,-0.038,0.218,1.09,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T02t37.J180223-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7993 Sgr,ordinary,VLASS3.1,2023-06-06,-1.799,0.078,0.157,0.78,2.00,nothing,0.0000,before the eruption,VLASS3.1.ql.T02t37.J180223-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7993 Sgr,ordinary,VLASS4.1,2026-01-31,0.857,0.190,0.218,1.09,1.80,nothing,0.0000,yes,VLASS4.1.ql.T02t37.J180223-333000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V691 Ser,ordinary,VLASS1.1,2017-09-28,-7.800,0.088,0.243,1.22,1.58,nothing,0.0033,before the eruption,VLASS1.1.ql.T10t28.J183801-033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V691 Ser,ordinary,VLASS2.1,2020-07-17,-4.999,0.187,0.283,1.41,2.00,nothing,0.0033,before the eruption,VLASS2.1.ql.T10t28.J183801-033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V691 Ser,ordinary,VLASS3.1,2023-02-04,-2.448,0.283,0.268,1.34,0.71,nothing,0.0033,before the eruption,VLASS3.1.ql.T10t28.J183801-033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V691 Ser,ordinary,VLASS4.1,2025-09-09,0.148,0.286,0.270,1.35,1.80,nothing,0.0033,yes,VLASS4.1.ql.T10t28.J183801-033000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4371 Oph,ordinary,VLASS1.1,2018-02-08,-7.573,0.251,0.167,0.84,1.80,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4371 Oph,ordinary,VLASS2.1,2020-10-30,-4.849,0.286,0.180,0.90,2.00,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4371 Oph,ordinary,VLASS3.1,2023-06-03,-2.259,0.074,0.174,0.87,1.00,nothing,0.0000,before the eruption,VLASS3.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V4371 Oph,ordinary,VLASS4.1,2026-01-27,0.394,0.419,0.228,1.14,1.80,nothing,0.0000,yes,VLASS4.1.ql.T04t27.J173113-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7994 Sgr,ordinary,VLASS1.1,2018-02-18,-7.589,0.157,0.146,0.73,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T03t28.J180219-313000.10.2048.v2.I.iter1.image.pbcor.tt0.subim.fits
+V7994 Sgr,ordinary,VLASS2.1,2020-10-31,-4.890,-0.079,0.182,0.91,2.00,nothing,0.0000,before the eruption,VLASS2.1.ql.T03t28.J180219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7994 Sgr,ordinary,VLASS3.1,2023-06-14,-2.272,0.321,0.167,0.83,0.50,nothing,0.0000,before the eruption,VLASS3.1.ql.T03t28.J180219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V7994 Sgr,ordinary,VLASS4.1,2026-02-02,0.367,0.272,0.193,0.97,1.80,nothing,0.0000,yes,VLASS4.1.ql.T03t28.J180219-313000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8053 Sgr,ordinary,VLASS1.2,2019-07-06,-6.623,0.236,0.211,1.05,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T06t28.J181843-163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8053 Sgr,ordinary,VLASS2.2,2022-02-19,-3.997,0.310,0.190,0.95,2.00,nothing,0.0000,before the eruption,VLASS2.2.ql.T06t28.J181843-163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8053 Sgr,ordinary,VLASS3.2,2024-09-26,-1.396,0.321,0.211,1.05,1.80,nothing,0.0000,before the eruption,VLASS3.2.ql.T06t28.J181843-163000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8054 Sgr,ordinary,VLASS1.1,2018-02-15,-8.063,0.419,0.467,2.34,1.41,nothing,0.0267,before the eruption,VLASS1.1.ql.T03t27.J174509-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8054 Sgr,ordinary,VLASS2.1,2020-11-01,-5.352,0.526,0.559,2.80,1.50,nothing,0.0117,before the eruption,VLASS2.1.ql.T03t27.J174509-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8054 Sgr,ordinary,VLASS3.1,2023-06-15,-2.735,1.002,0.479,2.39,2.00,not usable,,no,VLASS3.1.ql.T03t27.J174509-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8054 Sgr,ordinary,VLASS4.1,2026-02-03,-0.096,1.083,0.555,2.77,1.12,nothing,0.0150,before the eruption,VLASS4.1.ql.T03t27.J174509-293000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME26ahygn (ZTF26aaudhyz),ordinary,VLASS1.1,2018-02-08,-8.131,0.088,0.147,0.74,2.00,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J174416-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME26ahygn (ZTF26aaudhyz),ordinary,VLASS2.1,2020-10-30,-5.407,-0.187,0.162,0.81,1.80,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J174416-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME26ahygn (ZTF26aaudhyz),ordinary,VLASS3.1,2023-06-03,-2.817,0.320,0.170,0.85,1.80,nothing,0.0000,before the eruption,VLASS3.1.ql.T04t27.J174416-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+PRIME26ahygn (ZTF26aaudhyz),ordinary,VLASS4.1,2026-01-27,-0.164,0.781,0.237,1.18,1.12,nothing,0.0000,before the eruption,VLASS4.1.ql.T04t27.J174416-253000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026lck (ZTF26aatyimr),ordinary,VLASS1.1,2017-11-13,-8.441,0.285,0.174,0.87,1.12,nothing,0.0026,before the eruption,VLASS1.1.ql.T11t29.J184200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026lck (ZTF26aatyimr),ordinary,VLASS2.1,2020-07-21,-5.755,0.297,0.183,0.91,2.00,nothing,0.0026,before the eruption,VLASS2.1.ql.T11t29.J184200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026lck (ZTF26aatyimr),ordinary,VLASS3.1,2023-03-21,-3.091,0.282,0.186,0.93,1.58,nothing,0.0026,before the eruption,VLASS3.1.ql.T11t29.J184200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026lck (ZTF26aatyimr),ordinary,VLASS4.1,2025-10-20,-0.507,0.099,0.196,0.98,1.80,nothing,0.0053,before the eruption,VLASS4.1.ql.T11t29.J184200+013000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2104 Aql,ordinary,VLASS1.2,2019-04-02,-7.247,0.189,0.211,1.05,2.00,nothing,0.0000,before the eruption,VLASS1.2.ql.T14t29.J191445+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2104 Aql,ordinary,VLASS2.2,2021-10-02,-4.745,0.395,0.165,0.83,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T14t29.J191445+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V2104 Aql,ordinary,VLASS3.2,2024-06-25,-2.015,0.246,0.175,0.87,2.00,nothing,0.0017,before the eruption,VLASS3.2.ql.T14t29.J191445+123000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026stb,ordinary,VLASS1.2,2019-05-21,-7.132,-0.018,0.210,1.05,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T09t28.J183006-053000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026stb,ordinary,VLASS2.2,2021-09-27,-4.778,0.380,0.194,0.97,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T09t28.J183006-053000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+AT 2026stb,ordinary,VLASS3.2,2024-06-18,-2.053,0.156,0.185,0.92,2.00,nothing,0.0000,before the eruption,VLASS3.2.ql.T09t28.J183006-053000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1452 Tau,ordinary,VLASS1.2,2019-03-31,-7.351,0.344,0.178,0.89,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T16t08.J052131+233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1452 Tau,ordinary,VLASS2.2,2021-11-02,-4.758,0.161,0.159,0.79,1.80,nothing,0.0000,before the eruption,VLASS2.2.ql.T16t08.J052131+233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V1452 Tau,ordinary,VLASS3.2,2024-06-02,-2.177,0.193,0.213,1.07,2.00,nothing,0.0000,before the eruption,VLASS3.2.ql.T16t08.J052131+233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8055 Sgr,ordinary,VLASS1.2,2019-06-29,-7.140,0.139,0.211,1.05,1.80,nothing,0.0000,before the eruption,VLASS1.2.ql.T05t28.J182343-223000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8055 Sgr,ordinary,VLASS2.2,2022-02-15,-4.507,0.511,0.177,0.89,1.50,nothing,0.0000,before the eruption,VLASS2.2.ql.T05t28.J182343-223000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8055 Sgr,ordinary,VLASS3.2,2024-09-24,-1.900,0.300,0.198,0.99,1.80,nothing,0.0000,before the eruption,VLASS3.2.ql.T05t28.J182343-223000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V488 Sge,ordinary,VLASS1.2,2019-04-20,-7.348,0.057,0.166,0.83,1.80,nothing,0.0017,before the eruption,VLASS1.2.ql.T15t27.J194443+183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V488 Sge,ordinary,VLASS2.2,2021-11-02,-4.810,0.083,0.184,0.92,2.00,nothing,0.0000,before the eruption,VLASS2.2.ql.T15t27.J194443+183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V488 Sge,ordinary,VLASS3.2,2024-07-10,-2.125,0.415,0.171,0.85,1.80,nothing,0.0000,before the eruption,VLASS3.2.ql.T15t27.J194443+183000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+TCP J17520680-2343207,ordinary,VLASS1.2,2019-07-04,-7.181,0.292,0.224,1.12,1.12,nothing,0.0000,before the eruption,VLASS1.2.ql.T05t27.J175235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+TCP J17520680-2343207,ordinary,VLASS2.2,2022-02-12,-4.569,0.249,0.202,1.01,0.50,nothing,0.0000,before the eruption,VLASS2.2.ql.T05t27.J175235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+TCP J17520680-2343207,ordinary,VLASS3.2,2024-09-30,-1.938,0.196,0.199,0.99,2.00,nothing,0.0000,before the eruption,VLASS3.2.ql.T05t27.J175235-233000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8056 Sgr,ordinary,VLASS1.1,2018-02-08,-8.674,0.447,0.152,0.76,0.50,nothing,0.0000,before the eruption,VLASS1.1.ql.T04t27.J175340-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8056 Sgr,ordinary,VLASS2.1,2020-10-30,-5.949,0.717,0.181,0.90,0.50,nothing,0.0000,before the eruption,VLASS2.1.ql.T04t27.J175340-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8056 Sgr,ordinary,VLASS3.1,2023-06-03,-3.359,0.723,0.166,0.83,0.50,nothing,0.0000,before the eruption,VLASS3.1.ql.T04t27.J175340-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+V8056 Sgr,ordinary,VLASS4.1,2026-01-27,-0.706,0.753,0.215,1.07,0.50,nothing,0.0000,before the eruption,VLASS4.1.ql.T04t27.J175340-273000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits

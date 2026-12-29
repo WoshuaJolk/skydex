@@ -1,0 +1,8 @@
+survey,date,mjd,years_since_eruption,ghz,seen,mjy,error_listed_mjy,error_used_mjy,limit_5_errors_mjy,peak_mjy,arcsec_from_nova,beam_major_arcsec,beam_minor_arcsec,beam_angle_deg,decides,source
+VLASS 1.2,2019-06-19,58653.272,2.00,3.0,yes,2.239,0.213,0.213,,,0.0,3.49,2.11,-16,known before,VLASS1.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+VLASS 2.2,2022-02-01,59611.629,4.62,3.0,yes,4.735,0.217,0.217,,,0.0,4.37,1.93,-15,known before,VLASS2.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+VLASS 3.2,2024-05-21,60451.316,6.92,3.0,yes,1.092,0.207,0.207,,,0.5,4.04,2.19,-33,known before,VLASS3.2.ql.T07t28.J183055-143000.10.2048.v1.I.iter1.image.pbcor.tt0.subim.fits
+RACS-low1,2019-04-29,58602.937,1.86,0.8875,no,,,0.732,3.66,,,25,25,,no,"CASDA table AS110.racs_dr1_gaussians_galacticregion_v2021_08_v02, field RACS_1831-12A"
+RACS-mid,2021-01-18,59232.136,3.61,1.3675,yes,1.758,0.320,0.365,,1.861,0.4,10.0,7.8,77,no,"CASDA table AS110.racs_mid_components_v01, entry RACS_1821-14_1061"
+RACS-high,2022-02-14,,4.66,1.6555,yes,2.650,0.501,0.567,,2.013,0.8,9.4,7.1,110,yes,"CASDA table AS110.racs_high_components_v01, entry RACS_1821-14_669"
+RACS-low2,2022-04-08,,4.80,0.8875,no,,,0.221,1.10,,,13.3,11.7,76,yes,"CASDA table AS110.racs_low2_v02, field RACS_1831-12"
