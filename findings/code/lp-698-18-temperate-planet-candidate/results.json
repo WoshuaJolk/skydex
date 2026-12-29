@@ -1,59 +1,59 @@
 {
  "blind_search": [
   {
-   "period_days": 6.8588,
-   "strength": 8.27
+   "period_days": 6.8589,
+   "strength": 7.79
   },
   {
    "period_days": 3.4294,
-   "strength": 7.67
+   "strength": 7.46
   },
   {
    "period_days": 10.2882,
-   "strength": 6.36
+   "strength": 6.32
   },
   {
    "period_days": 6.9848,
-   "strength": 6.12
+   "strength": 6.11
   },
   {
    "period_days": 8.2601,
-   "strength": 6.1
+   "strength": 6.11
   }
  ],
  "blind_search_upside_down": [
   {
-   "period_days": 6.8287,
-   "strength": 6.08
-  },
-  {
    "period_days": 2.4336,
-   "strength": 5.6
+   "strength": 5.65
   },
   {
    "period_days": 8.4961,
-   "strength": 5.57
-  },
-  {
-   "period_days": 13.2114,
-   "strength": 5.54
+   "strength": 5.53
   },
   {
    "period_days": 12.9382,
-   "strength": 5.48
+   "strength": 5.42
+  },
+  {
+   "period_days": 6.8287,
+   "strength": 5.41
+  },
+  {
+   "period_days": 13.2114,
+   "strength": 5.4
   }
  ],
  "clock": {
-  "period_days": 6.85884,
+  "period_days": 6.85885,
   "period_error": 4e-05,
-  "mid_bjd": 2460419.6847,
+  "mid_bjd": 2460419.6858,
   "mid_error": 0.0021
  },
  "crossings": {
-  "readings": 10,
-  "dip_percent": 1.309,
-  "error_percent": 0.142,
-  "strength": 9.21,
+  "readings": 9,
+  "dip_percent": 1.237,
+  "error_percent": 0.152,
+  "strength": 8.16,
   "each": [
    {
     "sector": 55,
@@ -69,7 +69,7 @@
    },
    {
     "sector": 55,
-    "bjd": 2459816.106,
+    "bjd": 2459816.107,
     "dip_percent": 1.38,
     "error_percent": 0.49
    },
@@ -81,37 +81,31 @@
    },
    {
     "sector": 82,
-    "bjd": 2460536.285,
-    "dip_percent": 1.11,
+    "bjd": 2460536.286,
+    "dip_percent": 1.09,
     "error_percent": 0.39
    },
    {
     "sector": 82,
-    "bjd": 2460543.144,
-    "dip_percent": 0.74,
-    "error_percent": 0.55
+    "bjd": 2460543.145,
+    "dip_percent": 0.85,
+    "error_percent": 0.56
    },
    {
     "sector": 82,
-    "bjd": 2460550.003,
-    "dip_percent": 1.83,
-    "error_percent": 0.41
-   },
-   {
-    "sector": 82,
-    "bjd": 2460556.862,
-    "dip_percent": 1.27,
-    "error_percent": 0.54
+    "bjd": 2460556.863,
+    "dip_percent": 1.18,
+    "error_percent": 0.53
    },
    {
     "sector": 92,
-    "bjd": 2460810.639,
+    "bjd": 2460810.64,
     "dip_percent": 0.96,
     "error_percent": 0.36
    },
    {
     "sector": 92,
-    "bjd": 2460824.356,
+    "bjd": 2460824.358,
     "dip_percent": 1.78,
     "error_percent": 0.37
    }
@@ -119,9 +113,9 @@
  },
  "halfway": {
   "readings": 8,
-  "dip_percent": 0.253,
-  "error_percent": 0.156,
-  "strength": 1.62,
+  "dip_percent": 0.369,
+  "error_percent": 0.154,
+  "strength": 2.39,
   "each": [
    {
     "sector": 55,
@@ -143,42 +137,42 @@
    },
    {
     "sector": 82,
-    "bjd": 2460539.714,
-    "dip_percent": 0.34,
+    "bjd": 2460539.716,
+    "dip_percent": 0.33,
+    "error_percent": 0.49
+   },
+   {
+    "sector": 82,
+    "bjd": 2460546.575,
+    "dip_percent": 0.64,
     "error_percent": 0.5
    },
    {
     "sector": 82,
-    "bjd": 2460546.573,
-    "dip_percent": 0.66,
-    "error_percent": 0.5
-   },
-   {
-    "sector": 82,
-    "bjd": 2460553.432,
-    "dip_percent": 0.42,
-    "error_percent": 0.36
+    "bjd": 2460553.433,
+    "dip_percent": 0.54,
+    "error_percent": 0.34
    },
    {
     "sector": 92,
-    "bjd": 2460807.209,
-    "dip_percent": 0.14,
+    "bjd": 2460807.211,
+    "dip_percent": 0.1,
     "error_percent": 0.43
    },
    {
     "sector": 92,
-    "bjd": 2460820.927,
-    "dip_percent": 0.01,
+    "bjd": 2460820.929,
+    "dip_percent": 0.72,
     "error_percent": 0.42
    }
   ],
-  "crossings_deeper_by_sigma": 5.0
+  "crossings_deeper_by_sigma": 4.0
  },
  "other_start_times": {
   "stacks": 627,
-  "scatter": 0.98,
-  "strongest": 3.16,
-  "share_as_strong_as_halfway_percent": 7.3
+  "scatter": 1.0,
+  "strongest": 3.22,
+  "share_as_strong_as_halfway_percent": 1.0
  },
  "gaia": {
   "readings": 86,
@@ -186,14 +180,14 @@
   "crossings": [
    {
     "bjd": 2457669.29,
-    "hours_from_middle": 0.02,
+    "hours_from_middle": 0.11,
     "clock_error_hours": 0.43,
     "light_percent": -1.2,
     "error_percent": 0.2
    },
    {
     "bjd": 2457936.806,
-    "hours_from_middle": 0.53,
+    "hours_from_middle": 0.61,
     "clock_error_hours": 0.39,
     "light_percent": -0.92,
     "error_percent": 0.11
@@ -202,21 +196,14 @@
   "halfway": [
    {
     "bjd": 2457514.97,
-    "hours_from_middle": 0.13,
+    "hours_from_middle": 0.22,
     "clock_error_hours": 0.45,
     "light_percent": -0.29,
     "error_percent": 0.22
    },
    {
-    "bjd": 2458084.288,
-    "hours_from_middle": 0.95,
-    "clock_error_hours": 0.36,
-    "light_percent": -0.12,
-    "error_percent": 0.19
-   },
-   {
     "bjd": 2458776.965,
-    "hours_from_middle": -0.65,
+    "hours_from_middle": -0.61,
     "clock_error_hours": 0.26,
     "light_percent": -0.11,
     "error_percent": 0.28
