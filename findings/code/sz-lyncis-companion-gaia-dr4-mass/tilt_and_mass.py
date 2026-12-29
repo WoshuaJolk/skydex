@@ -1,6 +1,6 @@
 """SZ Lyncis: which orbital tilt fits the Gaia DR4 positions, and which companion mass follows.
 
-Reads gaia_visits.csv, writes chart.csv (next to this file) and prints the numbers in the text. Takes about a minute.
+Reads gaia_visits.csv, writes tilt_fit.csv and chart.csv (next to this file) and prints the numbers in the text. Takes about a minute.
 gaia_visits.csv: DR4 epoch astrometry of source 929015208675675520, one row per visit, reduced with the public code
 gaiamock.dr4 of the OpenOrbit authors. time_yr is in years from their reference epoch.
 """
@@ -62,7 +62,7 @@ print("free fit: tilt %.1f deg, period %.0f d, eccentricity %.3f, chi-square %.1
 
 tilts = sorted([*range(5, 180, 5), PUBLISHED, 82, 83, 84, 84.5, 85.5, 85.86, 86.5, 87, 88, 89])
 table = [(x, chi2_at(x)) for x in tilts]
-with open(os.path.join(HERE, "chart.csv"), "w", newline="") as fh:
+with open(os.path.join(HERE, "tilt_fit.csv"), "w", newline="") as fh:
     out = csv.writer(fh, lineterminator="\n")
     out.writerow(["tilt_deg", "chi2", "published_tilt", "dr4_tilt"])
     for x, v in table:
@@ -89,5 +89,14 @@ for m1 in (1.57, 1.83, 2.0):
     print("pulsating star %.2f Msun: companion %.2f (%.2f to %.2f, 68%%) at the DR4 tilt, %.2f at %.2f deg" % (
         m1, *np.percentile(companion(fm / np.sin(np.radians(inc)) ** 3, m1), [50, 16, 84]),
         np.median(companion(fm / np.sin(np.radians(PUBLISHED)) ** 3, m1)), PUBLISHED))
+# Chart: companion mass against tilt, for a pulsating star of 1.83 Msun and the central values of the velocity orbit.
+f_mid = 1.0361e-7 * 9.51**3 * 1188.51 * (1 - 0.186**2) ** 1.5
+with open(os.path.join(HERE, "chart.csv"), "w", newline="") as fh:
+    out = csv.writer(fh, lineterminator="\n")
+    out.writerow(["tilt_deg", "companion_mass", "lightest_neutron_stars", "at_preprint_tilt", "at_dr4_tilt"])
+    for x in sorted([*range(30, 91, 2), PUBLISHED, 85.86]):
+        m = round(float(companion(f_mid / np.sin(np.radians(x)) ** 3, 1.83)[0]), 3)
+        out.writerow([x, m, 1.17, m if x == PUBLISHED else "", m if x == 85.86 else ""])
+
 f0 = np.median(fm / np.sin(np.radians(inc)) ** 3)
 print("a companion of 1.17 Msun needs a pulsating star of %.1f Msun" % ((1.17**3 / f0) ** 0.5 - 1.17))

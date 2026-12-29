@@ -46,34 +46,37 @@ summary_rows:
     dim: "95%, Gaia G band"
 viewer_data:
   plot:
-    made_from: {"file": "findings/code/sz-lyncis-companion-gaia-dr4-mass/chart.csv", "x": "tilt_deg", "y": ["published_tilt", "dr4_tilt"], "line": ["chi2"], "log": "y"}
+    made_from: {"file": "findings/code/sz-lyncis-companion-gaia-dr4-mass/chart.csv", "x": "tilt_deg", "y": ["at_preprint_tilt", "at_dr4_tilt"], "line": ["companion_mass", "lightest_neutron_stars"]}
     mode: "scatter"
-    x_label: "Tilt of the orbit (degrees, 90 = edge-on)"
-    y_label: "Mismatch with Gaia positions (chi-square)"
-    y_log: true
+    x_label: "Tilt of the orbit (degrees, 90 = seen edge-on)"
+    y_label: "Companion mass (solar masses)"
     series:
-      - label: "Tilt in the neutron star preprint (38.7)"
+      - label: "Tilt in the preprint: 1.74"
         style: points
         points:
-          [[38.67, 8476.8]]
-      - label: "Tilt in Gaia DR4 (85.9)"
+          [[38.67, 1.737]]
+      - label: "Tilt measured by Gaia: 0.91"
         style: points
         points:
-          [[85.86, 50.4]]
-      - label: "Best orbit at each tilt"
+          [[85.86, 0.913]]
+      - label: "Companion mass"
         style: line
         points:
-          [[5, 10976.6], [10, 10857], [15, 10669.6], [20, 10409.6], [30, 9563.3], [35, 8990.4], [38.67, 8476.8], [40, 8335.3],
-           [45, 7499.7], [50, 6580.7], [55, 5550.4], [60, 4424.7], [65, 3255.4], [70, 2122.2], [75, 1119.4], [80, 383.1],
-           [82, 195.8], [83, 129.5], [84, 82.7], [84.5, 66.9], [85, 56.2], [85.5, 50.9], [85.86, 50.4], [86.5, 56.4],
-           [87, 67.3], [89, 166.8], [90, 250.4], [95, 999.3], [100, 2237.4], [105, 3824.1], [110, 5591.8], [115, 7380.4],
-           [120, 9068.7], [125, 10603.1], [130, 11924.6], [135, 12999], [140, 13893.4], [145, 14631.8], [150, 15232], [155, 15704.6],
-           [160, 16096.5], [170, 16538.9], [175, 16647.4]]
+          [[30, 2.451], [32, 2.234], [34, 2.054], [36, 1.903], [38, 1.775], [38.67, 1.737], [40, 1.666], [42, 1.571],
+           [44, 1.489], [46, 1.417], [48, 1.354], [50, 1.298], [52, 1.248], [54, 1.204], [56, 1.165], [58, 1.13],
+           [60, 1.099], [62, 1.071], [64, 1.046], [66, 1.024], [68, 1.004], [72, 0.971], [74, 0.958], [76, 0.946],
+           [80, 0.928], [82, 0.922], [85.86, 0.913], [90, 0.91]]
+      - label: "Lightest neutron stars: 1.17"
+        style: line
+        points:
+          [[30, 1.17], [90, 1.17]]
 reproduce:
   command: python3 findings/code/sz-lyncis-companion-gaia-dr4-mass/tilt_and_mass.py
   files:
     - path: findings/code/sz-lyncis-companion-gaia-dr4-mass/chart.csv
       label: The numbers in the chart
+    - path: findings/code/sz-lyncis-companion-gaia-dr4-mass/tilt_fit.csv
+      label: How well each tilt fits the Gaia positions (chi-square)
     - path: findings/code/sz-lyncis-companion-gaia-dr4-mass/tilt_and_mass.py
       label: Fits the tilt and derives the companion mass (needs NumPy and SciPy)
     - path: findings/code/sz-lyncis-companion-gaia-dr4-mass/gaia_visits.csv
@@ -113,6 +116,8 @@ Velocities alone give only a minimum mass; the tilt of the orbit sets the rest. 
 We fitted an orbit to the 62 Gaia DR4 visits with our own code, first freely and then with the tilt fixed, keeping period and eccentricity within 5 sigma of the published velocity orbit. The mass follows from the published velocities and the DR4 tilt. Two checks do not use the Gaia positions to measure the size of the orbit: 27 Gaia velocities, and the light-travel delay of the pulsation in Gaia and TESS photometry.
 
 ## Results
+The chart shows the companion mass that the measured velocities require at each tilt. At the tilt in the preprint it is well above the lightest known neutron stars; at the tilt measured by Gaia it is below them.
+
 | Quantity | Preprint | This work |
 |---|---|---|
 | Orbital tilt | 38.67 +/- 0.29 deg | 85.8 +/- 0.5 deg (own fit), 85.9 +/- 0.3 deg (DR4) |
@@ -123,3 +128,6 @@ The tilt changes by less than 0.5 degrees when any third of the data is left out
 
 ## Discussion
 The mass error of 0.01 holds only for a fixed mass of the pulsating star; 1.57 to 2.0 solar masses give 0.84 to 0.96. A companion of 1.17 solar masses, among the lowest measured for neutron stars, would need a pulsating star of 2.8. The companion can be a white dwarf, a main-sequence star or a close pair of fainter stars; the light limit slightly disfavors a main-sequence star but does not exclude it. The preprint's larger timing amplitude is not fully explained, but with the DR4 tilt it still gives only 1.04 solar masses. The work was done with an AI agent under the author's direction and has not been peer reviewed. A high-resolution near-infrared spectrum could reveal a main-sequence companion.
+
+## Corrections
+2026-12-29: Replaced the chart. It now shows the companion mass at each tilt; the earlier one showed the fit quality, which is still attached as a table. No result changed.
