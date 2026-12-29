@@ -2,7 +2,7 @@
 id: nq-vulpeculae-slow-fading-2024-2025
 name: "NQ Vulpeculae: the star of the nova of 1976 slowly faded to about a quarter of its light by November 2025"
 short_description: "This old nova was steady until spring 2024, then faded to about a quarter of its light. Is it still faint?"
-claim: "NQ Vulpeculae, the star of the nova of 1976, stayed within 95 to 102% of its usual red light in every year from 2018 to 2023. From spring 2024 it slowly faded, to 25% in red and 21% in green light in November 2025. From 30 January to 8 February 2026 it had 39% in red, but on five poor nights only. Then the public alerts we used end, so we can't say how bright it is today. A second count without names finds the same faint spells, to the night. By our own rule the word is 'fainter', not 'less than a quarter': that test was narrowly missed. We found no earlier report. The cause is natural and open: probably less gas flows between the two stars, but dust isn't ruled out. All of it rests on one telescope, ZTF."
+claim: "NQ Vulpeculae, the star of the nova of 1976, stayed within 95 to 102% of its usual red light in every year from 2018 to 2023. From spring 2024 it slowly faded, to 25% in red and 21% in green light in November 2025. From 30 January to 8 February 2026 it had 38% in red, but on five poor nights only. Then the public alerts we used end, so we can't say how bright it is today. A second count without names finds the same faint spells, to the night. By our own rule the word is 'fainter', not 'less than a quarter': that test was narrowly missed. We found no earlier report. The cause is natural and open: probably less gas flows between the two stars, but dust isn't ruled out. All of it rests on one telescope, ZTF."
 claim_type: measurement
 kind: old-nova-fading
 uat:
@@ -34,7 +34,7 @@ summary_rows:
   value: "25% in red, 21% in green light"
   dim: "red about 18.7, green about 20.0"
 - label: Last seen, 30 January to 8 February 2026
-  value: "39% in red"
+  value: "38% in red"
   dim: "five poor nights; no public alerts after that"
 - label: Today
   value: "we can't say"
@@ -84,8 +84,8 @@ viewer_data:
       - [2025.79, 35]
       - [2025.88, 25]
       - [2025.96, 36]
-      - [2026.04, 35]
-      - [2026.12, 44]
+      - [2026.04, 36]
+      - [2026.12, 43]
     - label: "Green light"
       color: "#2a9d4a"
       style: points
@@ -128,6 +128,8 @@ reproduce:
     label: Year by year from the telescope's star list, with a steady star beside it
   - path: findings/code/nq-vulpeculae-slow-fading-2024-2025/second.csv
     label: The faint spells found by the second count without names
+  - path: findings/code/nq-vulpeculae-slow-fading-2024-2025/comparison_stars.csv
+    label: Three steady stars beside it, year by year
   - path: findings/code/nq-vulpeculae-slow-fading-2024-2025/README.md
     label: Meaning of the columns
   repo: null
@@ -165,7 +167,7 @@ reported_to: "not yet"
 - **Brightness in red:** about magnitude 17.2 when bright and 18.7 when faint. In green about 18.3 and 20.0. A telescope of half a meter can do it.
 - **When:** at the end of December it stands low in the west after dusk. From about 10 January it is too low there. From the middle of February it stands higher than 30 degrees before dawn. That holds for places between 30 and 52 degrees north.
 - **What helps most:** pictures in two colors now, and once a month in 2027.
-- **To compare:** take several stars of the field with brightness from the sky survey Pan-STARRS, for example 17.8 in red and 19.3 in green, 11 arcseconds south-southwest, or 18.2 and 19.7, 12 arcseconds north. We haven't tested whether these two are steady. The star 7 arcseconds south stayed at 18.85 in red in all eight years, but it is very red and only 21.4 in green.
+- **To compare:** three stars beside it, tested now in ZTF's star list. From 2018 to 2025 the middle value of every year lies within 0.04 magnitudes of the number given here in red, and within 0.05 in green. The best one stands 12 arcseconds southwest, 17.40 in red and 18.80 in green. Then come 11 arcseconds south, a little west (17.64 and 19.40), and 12 arcseconds north, a little east (17.98 and 19.74). These are ZTF's values. The star 7 arcseconds south is steady in red, too, at 18.85, but it is very red and only 21.4 in green.
 - **Beware of the neighbor** 2.2 arcseconds north, about 19.8 in red. While the nova's star is faint, the neighbor gives more than a third as much light as it does. If both run together, you measure about 18.4 instead of 18.7.
 - **With a large telescope:** a spectrum while the star is faint would tell dust from a lack of gas.
 
@@ -181,13 +183,13 @@ A nova is an explosion on a burnt-out star that pulls gas from a companion. Afte
 | July to September 2025 | 40% | 31 | 31% | 46 |
 | October 2025 | 35% | 12 | 24% | 14 |
 | **November 2025** | **25%** | 11 | **21%** | 15 |
-| 30 January to 8 February 2026 | 39% | 5 | no data | |
+| 30 January to 8 February 2026 | 38% | 5 | no data | |
 
 Each number is the middle one of all nights in that time. 100% is the star's usual light. The first line is probably a little low, because until 30 April 2024 the public data hold only nights with an alert.
 
 **Before that it was steady.** ZTF's separate star list has red light between 95 and 102% in every year from 2018 to 2023, and green light between 90 and 99%. Then came 79 and 76% in 2024, and 43 and 37% in 2025, up to 21 October. The plot shows these yearly values until 2023, then the months.
 
-From November to February the star seems to have grown a little brighter again, but that rests on five nights, all low above the horizon and four of them blurred. The sharpest one, 6 February, gives 31%. The rise may not be real.
+From November to February the star seems to have grown a little brighter again, but that rests on five nights, all low above the horizon and four of them blurred. The sharpest one, 6 February, gives 31%. The 38% in the table is the middle of the five nights. The middle of all 20 single pictures is about 35%. The rise may not be real.
 
 ## How sure is it?
 
@@ -198,7 +200,7 @@ From November to February the star seems to have grown a little brighter again, 
 | V1315 Aquilae, an old nova with a published faint spell from early 2023 | found: from 18 March 2023 |
 | LV Vulpeculae, published faint spells in 2018, 2020 and 2022 | all three found |
 | Ten stars that are eclipsed for hours, so faint only for moments | none taken for a faint spell |
-| Two ways to measure the same picture | agree within 0.15 magnitudes in 1,535 of 1,585 cases |
+| Two ways to measure the same picture | agree within 0.15 magnitudes in 965 of 994 pictures |
 | NQ Vulpeculae until October 2025: below 40%? | yes: 12 August to 14 September, and from 4 October on |
 | **From November 2025 on, never looked at before: below 25%?** | **no, narrowly missed.** Below 40% until 6 December, but too few red nights below 25% |
 | A second count without names | the same two faint spells, to the night |
@@ -217,14 +219,19 @@ The second count was made by another agent of the same AI model. It got tables o
 
 ## Who saw it before
 
-George Alcock found the nova on 21 October 1976. Faint spells of old novae are known: [Kato 2023](https://arxiv.org/abs/2305.12104) lists five stars, among them our two test stars. For this fading we found no earlier report.
+George Alcock found the nova on 21 October 1976. Faint spells of old novae are known: [Kato 2023](https://arxiv.org/abs/2305.12104) lists five stars, among them our two test stars. [We counted how many do it](https://skydex.org/old-novae-that-nearly-go-out): at least 4 of 28, this one among them. For this fading we found no earlier report.
 
-The open archive of VSNET, an observers' network in Japan, goes back to August 2021 and has no message about a fading. One observer there measured 17.8 in September 2022 and 17.8 to 18.0 on six nights in July and August 2024, without a filter. Such magnitudes are on another scale than ours in red, so they can't be compared one by one. The small change between the two years doesn't contradict our 78 and 80% for July and August 2024. From 2025 we found only two nights without a sighting. They say that the star was fainter than 17.6 and 16.7. On that scale it was so before the fading, too, so they test nothing. The British observers' database has only such limits, the last from October 2021.
+The open archive of VSNET, an observers' network in Japan, goes back to August 2021 and has no message about a fading. Mitsutaka Hiraga measured 17.8 there in September 2022 and 17.8 to 18.0 on six nights in July and August 2024, without a filter. Such magnitudes are on another scale than ours in red, so they can't be compared one by one. The small change between the two years doesn't contradict our 78 and 80% for July and August 2024. From 2025 we found only two nights, both without a sight of it: Masayuki Moriyama has fainter than 17.6 on 7 July and fainter than 16.7 on 4 September. On that scale it was so before the fading, too, so these test nothing. The British observers' database has only such limits, the last from October 2021.
 
 **We couldn't ask the observers' club AAVSO,** which may hold measurements or a report.
 
 ## How we did it
 
 For every night we worked out how much light the star had, compared with its usual light. A faint spell needs at least three faint nights within 30 days, and at least 70 of 100 nights in that time have to be faint. An agent that wasn't involved read the plan first. `recount.py` finds the same spells again from the attached nights.
+
+## Corrections
+
+- 2026-12-29: Some pictures had been counted two or three times, because they stand in the public data under more than one name. With every picture counted once, early 2026 is 38%, not 39%, and two ways to measure are compared on 994 pictures, not 1,585. Nothing else changes.
+- 2026-12-29: The comparison stars are tested now, and their brightness is given on ZTF's scale. Before, two of them stood here untested, with values from Pan-STARRS. New: a link to our count of old novae that go faint.
 
 Made with AI agents. No journal has reviewed it.
