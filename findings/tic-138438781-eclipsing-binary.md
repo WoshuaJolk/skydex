@@ -132,11 +132,13 @@ known_check:
   - SIMBAD, South African mirror with data to April 2026, 2 arcminutes around the star
   - Gaia DR4 eclipsing binary and two-body orbit tables, and Gaia DR3 variability tables
   - Other VizieR tables with an entry at this position
+  - ALeRCE, which sorts ZTF alerts automatically, at this position (added after first publication)
   - Ogiebo Survey, every file in its repository
   - Skydex findings, by TIC number and Gaia number
   result: Kostov et al. 2025 list the star in table 2, their automated list of about 870,000 stars with possible eclipses.
     That table gives no period and the star was not vetted. No other list we checked has it as an eclipsing star. SIMBAD has
     no entry for it. The nearest star there is TYC 4537-1013-1, 21 arcseconds away.
+    ZTF alerts exist for the star as ZTF19acrxhuo. ALeRCE's automatic sorting calls it periodic, without a settled type.
 reported_to: Nowhere else
 ---
 
@@ -144,7 +146,7 @@ reported_to: Nowhere else
 
 Two similar stars circle each other every 6.35 days in Camelopardalis, near the north celestial pole. We see the orbit almost edge-on, so each star passes in front of the other once a lap, and the light drops by more than a quarter for nearly five hours. The two dips are nearly the same depth, so it is easy to take the orbit for half its true length.
 
-We weren't the first to notice something here. An automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually. What we add is confirming the eclipses, working out the orbit, and seeing both stars move.
+We weren't the first to notice something here. An automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually. The star has also set off automatic alerts from the ZTF survey (ZTF19acrxhuo), which the ALeRCE service sorts by computer as a periodic star of uncertain type. What we add is confirming the eclipses, working out the orbit, and seeing both stars move.
 
 ## Methods
 
