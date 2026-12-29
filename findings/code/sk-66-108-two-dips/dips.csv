@@ -1,0 +1,43 @@
+data,dip,turn,middle_or_visit_BJD_minus_2457000,light_lost_percent,error_percent,points_inside,largest_loss_at_quiet_moments_percent,usable
+ASAS-SN,main,-18,-110.48,6.0,0.8,8,,
+ASAS-SN,main,-17,26.22,9.2,1.2,3,,
+ASAS-SN,main,-14,436.32,6.2,0.8,6,,
+ASAS-SN,main,-10,983.12,7.4,1.0,6,,
+ASAS-SN,main,-9,1119.82,9.2,0.6,11,,
+ASAS-SN,main,-7,1393.22,5.6,0.5,11,,
+ASAS-SN,main,-6,1529.92,9.6,0.6,6,,
+ASAS-SN,main,-4,1803.32,7.2,0.7,7,,
+ASAS-SN,main,0,2350.12,8.3,1.0,4,,
+ASAS-SN,main,4,2896.92,6.0,0.5,11,,
+ASAS-SN,main,9,3580.42,5.8,0.5,15,,
+ASAS-SN,main,12,3990.52,7.4,0.5,10,,
+ASAS-SN,main,13,4127.22,10.1,0.5,20,,
+ASAS-SN,second,-17,72.45,4.9,0.8,4,,
+ASAS-SN,second,-15,345.85,3.0,0.9,6,,
+ASAS-SN,second,-10,1029.35,5.4,0.7,11,,
+ASAS-SN,second,-9,1166.05,3.3,0.4,17,,
+ASAS-SN,second,-7,1439.45,4.7,0.6,6,,
+ASAS-SN,second,-6,1576.15,4.8,0.5,11,,
+ASAS-SN,second,-5,1712.85,5.6,0.8,6,,
+ASAS-SN,second,-4,1849.55,3.4,0.5,10,,
+ASAS-SN,second,-2,2122.95,6.8,1.1,4,,
+ASAS-SN,second,-1,2259.65,6.7,0.7,6,,
+ASAS-SN,second,1,2533.05,4.6,0.6,9,,
+ASAS-SN,second,2,2669.75,5.0,0.5,14,,
+ASAS-SN,second,3,2806.45,3.5,0.7,6,,
+ASAS-SN,second,4,2943.15,3.5,0.7,4,,
+ASAS-SN,second,7,3353.25,4.1,0.5,12,,
+ASAS-SN,second,9,3626.65,5.9,0.5,23,,
+ASAS-SN,second,10,3763.35,3.5,0.7,6,,
+ASAS-SN,second,11,3900.05,2.3,0.8,6,,
+TESS sector 10,second,-6,1576.4,4.6,,71,2.2,yes
+TESS sector 30,second,-2,2123.2,4.4,,72,0.6,yes
+TESS sector 35,second,-1,2259.9,3.9,,72,1.8,yes
+TESS sector 65,second,5,3080.1,3.3,,72,2.0,yes
+TESS sector 95,second,11,3900.3,6.5,,48,1.3,yes
+TESS sector 98,second,12,4037.0,9.9,,71,27.9,no
+Gaia DR4,second,-15,346.64,5.0,,1,,
+Gaia DR4,main,-11,847.16,6.1,,1,,
+Gaia DR4,main,-5,1666.64,6.8,,1,,
+Gaia DR4,main,-5,1666.72,6.0,,1,,
+Gaia DR4,second,-4,1850.35,2.6,,1,,
