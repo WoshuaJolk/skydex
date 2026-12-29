@@ -1,0 +1,53 @@
+1. The three Roman dates
+Roman, 24 October + 12 November + 15 December: 16 positions, 52.0 days, one orbit bound to the Sun: scatter 0.0135" per coordinate, chi-square 26.0 for 26; each date about its own straight line: 0.0157"
+   bound orbits within +4 in chi-square: distance from the Sun on 15 December 39.96 to 39.97 au, from Roman 39.60 to 39.61 au; inclination 13.86 to 13.88 deg, node 191.89 to 191.97 deg, a 66.7 to 74.6 au, e 0.49 to 0.57, nearest point to the Sun 32.0 to 33.8 au, farthest 100 to 117 au
+2. Leave one date out
+   24 October + 12 November -> 15 December: orbits at 32.0 to 43.0 au from Roman fit; allowed place 429" long and 4.1" wide; seen 0.58" from the nearest allowed orbit; motion of that orbit -0.857 -0.168 "/h (east, north), seen -0.860 -0.163
+   24 October + 15 December -> 12 November: orbits at 39.5 to 39.7 au from Roman fit; allowed place 4" long and 0.8" wide; seen 0.07" from the nearest allowed orbit; motion of that orbit +1.180 -0.955 "/h (east, north), seen +1.189 -0.908
+   12 November + 15 December -> 24 October: orbits at 39.4 to 39.7 au from Roman fit; allowed place 9" long and 1.3" wide; seen 0.04" from the nearest allowed orbit; motion of that orbit +2.212 -1.253 "/h (east, north), seen +2.238 -1.344
+3. Every earlier candidate with every slow 15 December track (CT1-1215 is the known third date of CT1)
+   CT1               + J095843.8+022730  best bound orbit misses by   42.196" (rms)
+   CT1               + J095902.4+024026  best bound orbit misses by  118.640" (rms)
+   CT1               + J095904.4+025227  best bound orbit misses by  309.879" (rms)
+   CT1               + J095919.9+025004  best bound orbit misses by  296.741" (rms)
+   CT1               + J100014.3+023847  best bound orbit misses by  218.290" (rms)
+   CT1               + J100015.1+021539  best bound orbit misses by  108.820" (rms)
+   CT1               + J100300.0+020042  best bound orbit misses by  603.706" (rms)
+   CT1               + CT1-1215          best bound orbit misses by    0.006" (rms)
+   MOV-1049-A        + J095843.8+022730  best bound orbit misses by   10.222" (rms)
+   MOV-1049-A        + J095902.4+024026  best bound orbit misses by    9.954" (rms)
+   MOV-1049-A        + J095904.4+025227  best bound orbit misses by   12.325" (rms)
+   MOV-1049-A        + J095919.9+025004  best bound orbit misses by    9.600" (rms)
+   MOV-1049-A        + J100014.3+023847  best bound orbit misses by    4.422" (rms)
+   MOV-1049-A        + J100015.1+021539  best bound orbit misses by    0.006" (rms)
+   MOV-1049-A        + J100300.0+020042  best bound orbit misses by    3.696" (rms)
+   MOV-1049-A        + CT1-1215          best bound orbit misses by    2.172" (rms)
+   MOV-1049-B        + J095843.8+022730  best bound orbit misses by    6.973" (rms)
+   MOV-1049-B        + J095902.4+024026  best bound orbit misses by    5.567" (rms)
+   MOV-1049-B        + J095904.4+025227  best bound orbit misses by    5.924" (rms)
+   MOV-1049-B        + J095919.9+025004  best bound orbit misses by    4.924" (rms)
+   MOV-1049-B        + J100014.3+023847  best bound orbit misses by    3.133" (rms)
+   MOV-1049-B        + J100015.1+021539  best bound orbit misses by    2.943" (rms)
+   MOV-1049-B        + J100300.0+020042  best bound orbit misses by    2.022" (rms)
+   MOV-1049-B        + CT1-1215          best bound orbit misses by    3.489" (rms)
+   J100200.6+021644  + J095843.8+022730  best bound orbit misses by   28.172" (rms)
+   J100200.6+021644  + J095902.4+024026  best bound orbit misses by   79.561" (rms)
+   J100200.6+021644  + J095904.4+025227  best bound orbit misses by  160.237" (rms)
+   J100200.6+021644  + J095919.9+025004  best bound orbit misses by  139.912" (rms)
+   J100200.6+021644  + J100014.3+023847  best bound orbit misses by  137.347" (rms)
+   J100200.6+021644  + J100015.1+021539  best bound orbit misses by    5.441" (rms)
+   J100200.6+021644  + J100300.0+020042  best bound orbit misses by    0.014" (rms)
+   J100200.6+021644  + CT1-1215          best bound orbit misses by   30.962" (rms)
+4. Rubin alert object 313871013375377529 of 19 December 2025
+   allowed place from Roman 10" long and 0.5" wide; the four detections miss the best Roman orbit by [0.59 0.67 0.61 0.38] arcsec
+   chi-square of the four places (6 degrees of freedom): moving as predicted 6.0, standing still 11.0
+   brightness: Roman F062 378 +- 36 nJy; Rubin alerts [649, 630, 577, 643] nJy, signal-to-noise [6.3, 5.5, 5.4, 5.3], mean 1.65 times Roman; with the reference image's flux (mean -81) added back 1.44 times; expected of a source at Roman's brightness that passes the threshold [553, 615, 560, 654] nJy
+   alerts expected in those nine visits: 0.3 at Roman's brightness (378 nJy), 1.1 with the reference image's flux taken into account (459 nJy); seen: 4
+Roman + the four alerts: 20 positions, 361.1 days, one orbit bound to the Sun: scatter 0.0455" per coordinate, chi-square 32.1 for 34
+   bound orbits within +4 in chi-square: distance from the Sun on 15 December 39.97 to 39.97 au, from Roman 39.61 to 39.61 au; inclination 13.87 to 13.87 deg, node 191.94 to 191.94 deg, a 69.7 to 70.0 au, e 0.53 to 0.53, nearest point to the Sun 32.9 to 33.0 au, farthest 106 to 107 au
+   one-night alert objects with 4 or more detections within 300" of the path, December 2025 to November 2026: 39 on 10 nights; real path meets [(61028, '313871013375377529')]; of 20,000 moved paths 0.46 % meet one on any night, 0.045 % on 19 December 2025
+5. Where to look next (Roman alone)
+   2027-01-05 07:12 UTC: RA 150.5467, Dec +2.0308 deg, allowed place 0.4" long and 0.0" wide
+   2027-01-15 07:12 UTC: RA 150.4046, Dec +2.0626 deg, allowed place 0.7" long and 0.0" wide
+   2027-02-05 07:12 UTC: RA 150.0359, Dec +2.1765 deg, allowed place 1.8" long and 0.1" wide
+   seen from Roman on 7 December 2026, 15:03 UTC: RA 150.7823, Dec +2.0255 deg, allowed place 0.05" by 0.02"
