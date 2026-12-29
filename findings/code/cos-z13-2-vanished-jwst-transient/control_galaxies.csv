@@ -1,0 +1,5 @@
+control_id,ra_deg,dec_deg,sep_arcsec,aperture_arcsec,f277w_2023_nJy,err_f277w_nJy,f444w_2023_nJy,err_f444w_nJy,f356w_2025_nJy,err_f356w_nJy,f360m_2025_nJy,err_f360m_nJy,notes
+Ctrl1,150.016713,2.038175,7.12,0.20,146.8,8.0,149.4,10.3,150.0,6.2,152.9,12.8,WCS-registered steady compact galaxy in all 4 LW mosaics
+Ctrl3,150.016371,2.039266,11.19,0.20,131.3,8.0,141.5,10.3,130.8,6.2,,,WCS-registered steady galaxy (outside PID 6480 F360M cutout edge)
+Ctrl5,150.018950,2.036285,4.65,0.20,84.5,8.0,77.8,10.3,87.7,6.2,103.0,12.8,WCS-registered faint steady galaxy (unshifted: 84.2/79.2 -> 88.3/89.4 nJy)
+NE_z4p5_gal,150.017878,2.036845,1.64,0.15,28.3,6.4,24.7,8.8,41.7,4.5,57.7,10.3,Steady background Halpha-emitting galaxy present in 2023 and 2025 (also F200W 28.1+/-7.2 nJy)
