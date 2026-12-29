@@ -72,3 +72,35 @@ print("\n5. OTHER WAVELENGTHS, told without a test")
 O = {r["filter"]: r for r in read("other-wavelengths.csv")}
 print("  " + ", ".join(f"{r['microns']} microns {r['all_light_ujy']}" for r in O.values()))
 print(f"  Webb, core of the point: 1.87 over 1.5 microns = {float(O['F187N']['core_ujy']) / float(O['F150W']['core_ujy']):.1f}")
+
+print("\n6. SLOW GAS: the spectra (light at the place, less the galaxy's light beside it)")
+H0, C = 6562.80 * 1.003793, 299792.0   # hydrogen's line as Messier 77's speed shifts it, in angstrom; speed of light in km/s
+rule = read("spectrum-rule.csv"); S = read("spectra.csv"); mean = lambda v: sum(v) / len(v)
+for r in rule[:3]:
+    p = [(float(x["angstrom"]), float(x["ujy_" + r["date"].replace("-", "_")])) for x in S]
+    q = [(a - H0, y) for a, y in p if 6405 <= a < 6450 or 6790 <= a < 6850]           # beside the lines
+    mx, my = mean([a for a, _ in q]), mean([y for _, y in q]); k = sum((a - mx) * (y - my) for a, y in q) / sum((a - mx) ** 2 for a, _ in q)
+    e = [((a / H0 - 1) * C, y - my - k * (a - H0 - mx)) for a, y in p]
+    blue, red = mean([y for v, y in e if -5000 < v < -1800]), mean([y for v, y in e if 2200 < v < 4650])
+    print(f"  {r['date']}: wings {blue:.1f} blue, {red:.1f} red; in the table {float(r['wing_blue_ujy']):.1f} and {float(r['wing_red_ujy']):.1f}, limits {float(r['limit_blue_ujy']):.1f} and {float(r['limit_red_ujy']):.1f} (largest of {r['other_places']} other places): {r['word']}")
+for r in rule[3:]:
+    print(f"  {r['date']}, afterwards, starlight and skirt taken off: {float(r['wing_blue_ujy']):.1f} and {float(r['wing_red_ujy']):.1f}, largest elsewhere {float(r['limit_blue_ujy']):.1f} and {float(r['limit_red_ujy']):.1f}")
+Z = read("spectrum-lines.csv"); ours = [r for r in Z if not r["way"].startswith("second")]; ratio = [float(r["nitrogen_over_hydrogen"]) for r in ours]
+share = lambda r: 1 / (1 + float(r["hydrogen_6563"]) / (float(r["nitrogen_6583"]) * 4 / 3))    # the weaker nitrogen line always has a third of the stronger one's light
+own = [float(r["hydrogen_width_kms"]) for r in ours if r["way"].startswith("hydrogen with")]
+print(f"  October 2022, {len(ours)} fits: nitrogen (6583) over hydrogen {min(ratio):.1f} to {max(ratio):.1f}, second measurement {float(Z[-1]['nitrogen_over_hydrogen']):.1f}; both nitrogen lines give {100 * min(map(share, ours)):.0f} to {100 * max(map(share, ours)):.0f} in 100 of the light of the three")
+print(f"  hydrogen's width {min(own):.0f} to {max(own):.0f} km/s, second measurement {Z[-1]['hydrogen_width_kms']}")
+Q = {(r["gas"], r["line_angstrom"]): [float(r[x]) for x in ("at_the_place", "scatter_at_other_places", "galaxy_beside_it_same_area")] for r in read("other-lines-2022.csv")}
+s1, s2, h = Q["sulfur", "6716"], Q["sulfur", "6731"], Q["hydrogen", "6563"]; a, da = (s1[0] + s2[0]) / h[0], math.hypot(s1[1], s2[1]) / h[0]
+print(f"  sulfur over hydrogen: {a:.2f} +- {da:.2f} at the place, {(s1[2] + s2[2]) / h[2]:.2f} beside it; stronger nitrogen line over hydrogen beside it {Q['nitrogen', '6583'][2] / h[2]:.1f}")
+for r in read("cloud-2003.csv"):
+    v, e, x = (float(r[k]) for k in ("ujy_at_the_place", "error", "expected_from_a_steady_cloud"))
+    print(f"  October 2003, circle of {r['circle_arcsec']} arcseconds: {v:.0f} +- {e:.0f}, a steady cloud would give {x:.0f}: {'out' if v + 2 * e < x / 3 else 'not out'}")
+
+print("\n7. THE SPECTRA WITHOUT NAMES")
+N = read("nameless-spectra.csv"); word = lambda k, w: sum(r["word"] == w for r in N if r["what_it_was"] == k); many = lambda k: sum(r["what_it_was"] == k for r in N)
+print(f"  {len(N)} sheets; slow ones called slow {word('planted, slow', 'slow')} of {many('planted, slow')}, fast ones called fast {word('planted, fast', 'fast')} of {many('planted, fast')} (15 of the 18 needed); empty ones called a source {sum(r['source'] == 'yes' for r in N if r['what_it_was'] == 'empty place')} of {many('empty place')} (at most 2)")
+print(f"  a wide part under narrow lines was seen in {sum(r['wide_part_seen'] == 'yes' for r in N if r['planted_wide_part_ujy'])} of {sum(bool(r['planted_wide_part_ujy']) for r in N)}")
+for r in N:
+    if r["what_it_was"] == "the supernova":
+        print(f"  the supernova on {r['spectrum_of']}: source {r['source']}, {r['word']}, at most {r['width_highest']} km/s, wide part: {r['wide_part_seen']}")

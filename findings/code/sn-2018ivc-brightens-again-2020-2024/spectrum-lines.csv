@@ -1,0 +1,20 @@
+way,ground_from_arcsec,ground_to_arcsec,along_slit_arcsec,nitrogen_6548,hydrogen_6563,nitrogen_6583,nitrogen_over_hydrogen,hydrogen_width_kms,hydrogen_shift_kms,nitrogen_shift_kms
+one width for all three lines,1.6,3.2,1.5,1819,3581,5393,1.51,,,-47
+one width for all three lines,1.2,2.4,1.5,1866,2761,5544,2.01,,,-63
+one width for all three lines,2.0,4.1,1.5,1185,2481,3124,1.26,,,-28
+one width for all three lines,1.6,3.2,0.9,1535,2679,4548,1.70,,,-50
+one width for all three lines,1.2,2.0,0.9,1544,1781,4574,2.57,,,-63
+one width for all three lines,2.7,5.4,1.5,1144,1961,3045,1.55,,,-39
+hydrogen with a width of its own,1.6,3.2,1.5,1803,4725,5226,1.11,315,-70,-46
+hydrogen with a width of its own,1.2,2.4,1.5,1879,3890,5459,1.40,331,-124,-57
+hydrogen with a width of its own,2.0,4.1,1.5,1176,3798,3026,0.80,376,-68,-27
+hydrogen with a width of its own,1.6,3.2,0.9,1522,3820,4425,1.16,372,-84,-49
+hydrogen with a width of its own,1.2,2.0,0.9,1532,2941,4533,1.54,410,-154,-60
+hydrogen with a width of its own,2.7,5.4,1.5,1198,3042,3029,1.00,291,-112,-30
+hydrogen with a width of its own,1.6,2.4,1.5,1942,4529,5519,1.22,324,-97,-54
+hydrogen with a width of its own,2.4,3.2,1.5,1601,4649,4353,0.94,309,-64,-36
+"hydrogen in two parts, the wider one is described",1.6,3.2,1.5,,5242,5714,1.09,583,-143,-46
+"hydrogen in two parts, the wider one is described",1.2,2.4,1.5,,4139,5918,1.43,432,-199,-59
+"hydrogen in two parts, the wider one is described",2.0,4.1,1.5,,4195,3524,0.84,614,-175,-25
+"hydrogen in two parts, the wider one is described",2.7,5.4,1.5,,3224,3579,1.11,288,-226,-29
+"second measurement, without names",,,1.5,1362,2774,4085,1.47,480,,

@@ -17,6 +17,8 @@ Light is always in microjansky (`ujy`), AB magnitude = 23.9 - 2.5 x log10(microj
 
 One more F555W picture of that winter, `ieyq03010` of 5 January 2024, isn't here: we found only 6 shared points in it, too few to lay it on the others. Nobody of us has looked at the supernova's spot in it. Two pictures at 0.8 microns (`ieyq03020` of 5 January and `ieyq12020` of 17 February 2024) were seen before the plan; between them the core gained 16.5 ± 3.9 in 100.
 
+**The fit:** the shape of a single point on a slanted piece of ground, within 4 pixels (0.16 arcseconds). The shape is the supernova's own point of July 2019, blurred until it fits the ordinary points of each picture. Differences in scale between the later pictures, up to 5 in 100, are taken out.
+
 ## winter-test.csv and limits.csv: the test
 
 - `common_shift_ln`: by how much the 117 ordinary points of a picture are brighter or fainter than usual (logarithm). It is taken out of the supernova's light.
@@ -28,7 +30,7 @@ One more F555W picture of that winter, `ieyq03010` of 5 January 2024, isn't here
 
 - **2024:** light in F657N against the light in F555W and F814W (weights 0.55 and 0.45 in the logarithm), less the usual value of ordinary points of the same color. The limit, 0.994 in the logarithm or 2.7 times, is what 99 of 100 ordinary points stay below.
 - **Before the explosion:** `width_angstrom` is the filter's width. Line light = light in the filter, for 2024 less the light beside the line, times the width. The light of 2003 is brought to the scale of 2024 by 34 points seen in both (`f658n_over_f657n`). "Not there before" means: the line light of 2003 plus twice its error is below a quarter of that of 2024. For 2003 we left the starlight in, which makes the test harder. Without it the value is 16, not 46.
-- Both filters also let the nitrogen lines at 654.8 and 658.3 nanometers through.
+- Both filters also let the nitrogen lines at 654.8 and 658.3 nanometers through. In the spectrum of October 2022 these two give about half to three quarters of the light of the three lines (`spectrum-lines.csv`).
 
 ## ground.csv: nine ways to take away the ground
 
@@ -36,7 +38,7 @@ The point's core alone, and the whole point fitted within 3, 4, 5 or 6 pixels (0
 
 ## published.csv: other teams' values
 
-Magnitudes as printed. `ujy` for Hubble's filters uses the Vega zero points of the SVO Filter Profile Service: 3726.5 jansky for F555W and 2448.6 for F814W. The red filters `r` and `R` hold hydrogen's line, so their values can't be compared with ours directly.
+Magnitudes as printed. `ujy` for Hubble's filters uses the Vega zero points of the SVO Filter Profile Service: 3726.5 jansky for F555W and 2448.6 for F814W. The red filters `r` and `R` hold hydrogen's line, so their values can't be compared with ours directly. The 13 microjansky of September 2022 can be more than our values of December 2023 without a fall in between. Yellow-green light was still falling when the radio light turned, about a year after the explosion (Reguitti and others, Maeda and others).
 
 ## other-wavelengths.csv
 
@@ -47,8 +49,27 @@ Told without a test. `all_light_ujy` is rough: the core divided by the share of 
 Another AI agent of the same model got 70 numbered sets of small pictures (2.4 arcseconds wide) without names and without a word on what they are for. It wrote its rule and program first and ran them once.
 
 - **25 sets**, two colors, 2 December 2020, February 2024 and 16 September 2024. The order in time was hidden. `planted_...` is what we had laid in, `measured_...` what came back. A planted growth counts as found if it is within 20 in 100 in both colors.
-- **45 sets** with the ten winter pictures, here in the order of `winter-test.csv`. The agent got them with the days counted backwards. The bar is the mean of the 18 steady points plus 2 standard deviations.
+- **45 sets** with the ten winter pictures, here in the order of `winter-test.csv`. The agent got them with the days counted backwards. The bar is the mean of the 18 steady points plus 2 standard deviations. One of the 18 went above it, too (0.061).
+- **The gap at 0.8 microns.** For September 2024 the two measurements nearly agree (18.4 and 19.5), for December 2020 they don't (5.6 ± 0.5 and 3.7 ± 0.3). Its way gave faint planted points 0.2 to 1.4 too much: a part of the gap, not all. Four planted points that grew sixfold really grew 1.04 to 1.27 times more than it found.
 - The files' errors hold what the agent gave as its own. In the 25 sets they include the uneven ground.
+
+## The spectra
+
+Five public raw files of 20 minutes each from the Keck telescope's spectrograph LRIS: `LR.20221029.44755.18` and `LR.20221029.46013.86` (program U114, Dan Kasen), `LR.20230721.49208.94`, `LR.20230721.50461.52` and `LR.20230721.51714.80` (U154, Stefano Valenti). For practice two of 10 minutes, `LR.20190205.21295` and `LR.20190205.22029` (the archive lists the observers Burdge, Prince, Dong and Bostroem. It files these red files under program C281, "Prince", and the blue ones of the same exposures under U019, "Valenti"), whose wide line Bostroem and others had published. Lines are counted in microjansky x angstrom.
+
+- **spectra.csv:** light at the place against wavelength. It is the light of 1.5 arcseconds along the slit, less the ground 1.6 to 3.2 arcseconds beside it, brought to microjansky with Hubble's F657N picture of the same galaxy (good to a factor of about 1.5 for the whole light of the lines). In July 2023 the values are below zero, because the galaxy is brighter beside the place than at it.
+- **spectrum-rule.csv:** the rule. A straight line through 6405 to 6450 and 6790 to 6850 angstrom is taken off. The wings are the mean light from 1,800 to 5,000 km/s on the blue side and from 2,200 to 4,650 on the red side of hydrogen's line. The limits are the largest values at all other places along the slit whose ground is at most 1.5 times as bright. "Slow": light between 6505 and 6626 angstrom above its limit, no wing above, width at most 1,500 km/s. "Fast": both wings above, width at least 2,000 km/s.
+- **spectrum-lines.csv:** the three lines of October 2022 with 18 ways to fit them, and the second measurement. Looked at afterwards. Hydrogen in two parts fits a little better than one line: a narrow one and one of about 300 to 600 km/s, shifted 140 to 230 km/s toward us. Part of it may come from the neighboring cloud. In February 2019 the narrow lines had 1.4 times (hydrogen) and 0.4 times (nitrogen) the light of October 2022.
+- **Did the lines grow?** Hubble's F657N picture of September 2024 has about 280 microjansky in a plain circle of 0.42 arcseconds, the spectrum of October 2022 about 120, good to a factor of 1.5. That hints at growth, no more. (198 in `hydrogen.csv` is the core alone. Fitted like the points in `light.csv`, the whole point has about 330 to 370.)
+- **other-lines-2022.csv:** what else could shine there, against the galaxy's gas beside it. The oxygen lines are mixed with the night sky's. Looked at afterwards.
+- **cloud-2003.csv:** a cloud that always shone like the lines of October 2022 should stand in Hubble's picture `j8mx02010` of October 2003. "Out" means: the light found plus twice its error is less than a third of what the cloud would give. The two small circles say "out", the two wide ones don't, and 0.75 arcseconds is the one that our plan had named. These four values come from the whole picture. We had first measured in a copy in which the supernova's spot was blanked out, a reader noticed it, and we counted again. If the place is off by up to 0.3 arcseconds, the two small circles still hold at most 3. The error comes from 400 other places 2 to 8 arcseconds away. The expected light counts the nitrogen line at 6608 angstrom only half, because it lies near the filter's edge (139 in all; 185 if it counts fully).
+- **nameless-spectra.csv:** the second measurement. Another AI agent of the same model got 42 pieces of spectra with shifted wavelengths and no names: 28 with planted lines, 12 empty places and our two nights. The marks were written before it began. The planted width is 0 where the line is as narrow as the instrument shows. Our comparing program first counted the six sheets with a wide part under slow lines among the slow ones and stopped at 24 instead of 18. We put the count right to the 18 that the rules name. The agent noticed that some sheets shared a background, and didn't use it. It had looked at first fits of all sheets before it set its limits.
+
+**Order.** The first plan was fixed on 29 December 2026 at 17:44 UTC, before the files were loaded. Another agent had read it. October 2022 passed its four checks at 17:50, the answer came at 17:51. Before that a test had found a fault: our program took an unlit strip of the camera for sky. July 2023 missed one check: its place lay 1.7 to 1.9 arcseconds from where we expected it, and 1.5 were allowed. A second plan, read again and fixed at 18:32, set new checks and marks for that night.
+
+**July 2023.** The rule's word was "fast": 3.6 and 2.6 in the wings against 3.0 and 2.1. But at this place too much starlight had been taken off, and at other places that makes false wings. With this taken out, the blue wing is at 2.3 against 2.2, the red one is below. So we say "can't tell".
+
+**Planted lines** in the frames of October 2022, 100 counts of light (315 microjansky): 120 of 120 at 4,000 and 8,000 km/s were called fast, 0 of 120 at 700 and 1,000. A fast part of 13 microjansky under the narrow lines was seen in 40 of 40 cases, one of about 8 in 33.
 
 ## The place
 
@@ -56,7 +77,7 @@ RA 40.671984, Dec -0.008867 is the published one. In the coordinates of Hubble's
 
 ## What the program doesn't calculate again
 
-It starts from the tables here. Not in it: the light itself, the laying of the pictures on each other, the 117 ordinary points behind the limits, the rehearsal, and the 397 ordinary points in Webb's pictures (99 in 100 of them stay below 2.4 for the light at 1.87 over 1.5 microns, the highest has 5.4).
+It starts from the tables here. Not in it: the way from Keck's raw files to the spectra, the fits of the lines, the limits from the other places, the light itself, the laying of the pictures on each other, the 117 ordinary points behind the limits, the rehearsal, and the 397 ordinary points in Webb's pictures (99 in 100 of them stay below 2.4 for the light at 1.87 over 1.5 microns, the highest has 5.4).
 
 July 2019 stands on that day's own scale. The ordinary points in the fits come out about 7 to 12 in 100 fainter in the later pictures at 0.55 microns and about 5 at 0.8. This comes from the fit, not from the camera: in plain circles of 3 pixels a reader found ordinary points as bright as in 2019 within 2 in 100 (10 points at 0.55 microns, 19 at 0.8). It doesn't touch the growth from 2020 to 2024.
 
@@ -73,12 +94,14 @@ July 2019 stands on that day's own scale. The ordinary points in the fits come o
 - Hubble, program 17165: `ieyq01010` to `ieyq12010` (F555W, 2,364 seconds each) and `ieyq01020`, `ieyq07020`, `ieyq10020` (F814W, 2,356 seconds). Program 17502: `ifab01030` (F814W), `ifab01040` (F438W), `ifab01050` (F336W), `ifab01060` (F275W), `ifab01070` (F555W), `ifab38020` (F657N). Program 16179: `ieb329010`, `ieb329020`. Program 15151: `idm104010`, `idm104020`. Program 9788 (camera ACS): `j8mx02010` (F658N), `j8mx02fgq` (F814W).
 - Webb, program 3707, 8 January 2024: `jw03707-o128_t002_nircam_clear-` f150w, f187n, f300m, f335m.
 
-In `places.webp` north is up and east is left. Ours are the marks and labels.
+In `places.webp` north is up and east is left. Ours are the marks and labels. `spectra.webp` is drawn from `spectra.csv`.
 
 ## Data
 
 - NASA/ESA Hubble Space Telescope and NASA/ESA/CSA James Webb Space Telescope, archive of the Space Telescope Science Institute, through its public copy at Amazon
 - How much of a point's light lies within which circle: table for WFC3/UVIS2 of the Space Telescope Science Institute (within 0.40 to 0.44 arcseconds 91.3 to 91.9 in 100 at F555W, 90.2 to 90.9 at F814W)
+- Keck: this research has made use of the Keck Observatory Archive (KOA), which is operated by the W. M. Keck Observatory and the NASA Exoplanet Science Institute (NExScI), under contract with the National Aeronautics and Space Administration
+- Distance of the galaxy: 10.72 ± 0.52 million parsecs, Markham and others 2026 (arXiv 2602.22407)
 - Published values: Baer-Way and others 2024 (arXiv 2401.12185), Reguitti and others 2024 (arXiv 2409.16890)
 
 Tables, pictures and text: CC BY 4.0. Program: MIT.
