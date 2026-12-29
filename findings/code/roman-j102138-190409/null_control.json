@@ -1,0 +1,66 @@
+{
+  "target": "Roman J102138.59+190408.6",
+  "pid": "1020",
+  "skycell": "156p18x55y66",
+  "ra_deg": 155.410798,
+  "dec_deg": 19.069065,
+  "bands": {
+    "F062": {
+      "raw_asdf_snr": 688.0,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F087": {
+      "raw_asdf_snr": 459.5,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F106": {
+      "raw_asdf_snr": 344.5,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F129": {
+      "raw_asdf_snr": 275.7,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F158": {
+      "raw_asdf_snr": 169.2,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F184": {
+      "raw_asdf_snr": 95.9,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    },
+    "F213": {
+      "raw_asdf_snr": 50.8,
+      "n_nan_in_aperture": 0,
+      "null_exceed": 0,
+      "null_total": 300
+    }
+  },
+  "motion_2p93hr": {
+    "span_hr": 2.932,
+    "solar_elong_deg": 107.14,
+    "dra_mas_hr": 4.05,
+    "dra_err": 2.32,
+    "ddec_mas_hr": 1.09,
+    "ddec_err": 3.2,
+    "total_mas_hr": 4.19
+  },
+  "l4_dither_span_px": {
+    "det_x_span": 1929.8,
+    "det_y_span": 1989.8,
+    "n_exposures": 28,
+    "detector": "wfi15"
+  }
+}

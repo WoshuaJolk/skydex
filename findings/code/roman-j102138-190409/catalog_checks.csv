@@ -1,0 +1,11 @@
+archive,status,details
+"SkyDex (all 3,325 merged findings & open PRs)",0 matches,"Nearest finding 1,436.8 arcsec (23.95 arcmin) away (roman-1020-j102209p192655-dropout)"
+"IAU Transient Name Server (TNS, <60 arcsec)",0 matches,No AT/SN reported
+"DESI Legacy DR10 FITS (g,r,z at target)",0 matches (blank sky),"5-sigma limits g > 25.67 (SNR -0.37), r > 25.07 (SNR +1.21), z > 23.82 (SNR +1.04); Delta r > 2.70 mag"
+"DESI Legacy DR9 FITS (g,r,z at target)",0 matches (blank sky),"Confirmed dark in DR9 (1681/1681 nonzero pixels in g,r,z); all 3 nearby sources (>5.0 arcsec) stationary in Roman"
+Pan-STARRS DR1 (<10 arcsec),0 at target,"Only host spiral 5.0 arcsec NW (g=22.05, r=21.38, i=20.96, z=20.45)"
+SDSS DR16 (<10 arcsec),0 at target,"Host spiral SDSS J102138.32+190411.9 (objID 1237667781748851153, r=20.85, z_phot=0.415 +/- 0.115) 5.0 arcsec NW"
+Gaia DR3 (<10 arcsec),0 matches,No foreground Galactic star within 10 arcsec
+CatWISE2020 (<10 arcsec),0 at target,Only host galaxy J102138.34+190412.4 at 5.0 arcsec NW
+ALeRCE / ZTF (<10 arcsec),0 matches,No prior ZTF alert
+SIMBAD (<5 arcsec),0 matches,No cataloged object
