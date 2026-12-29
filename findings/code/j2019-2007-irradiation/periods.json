@@ -1,5 +1,5 @@
 {
-  "title": "1 white dwarf binary candidate with a 115.11-minute cycle",
+  "title": "The 115-minute eclipsing binary J2019+2007 varies twice as much in red",
   "report": "https://skydex.org/j2019-2007-irradiation",
   "author": "Xinghang Yu (@bestdo77)",
   "object_count": 1,
@@ -8,8 +8,8 @@
   "sources": {
     "1816584798991898496": {
       "designation": "Gaia DR4 1816584798991898496",
-      "candidate_type": "Possible irradiated binary",
-      "evidence": "ZTF measures 0.500 mag in r and 0.227 mag in g. Both colours peak together.",
+      "candidate_type": "Catalogued eclipsing white dwarf binary with a reflection tag",
+      "evidence": "In ZTFJ2019+2007, a known eclipsing binary, we measure a red-to-green amplitude ratio of 2.20 in magnitudes and a peak offset of −0.008 cycle. The red enhancement persists across nights.",
       "report": "https://skydex.org/j2019-2007-irradiation",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4170",
@@ -23,41 +23,49 @@
         "dec_deg": 20.133027037741314,
         "identifiers": [
           "Gaia DR4 1816584798991898496",
-          "WDJ201951.33+200758.90"
+          "WDJ201951.33+200758.90",
+          "ZTFJ2019+2007"
         ],
         "measurements": [
           {
-            "label": "Photometric period",
-            "value": "115.11470 min",
-            "dim": "131 Gaia visits over 1,861 days"
-          },
-          {
-            "label": "White dwarf mass estimate",
-            "value": "0.24 ± 0.16 M☉",
-            "dim": "Gentile Fusillo et al. (2021), single-star fit with a pure hydrogen atmosphere"
-          },
-          {
-            "label": "Green light",
-            "value": "0.227 mag peak to peak",
-            "dim": "503 ZTF g observations"
-          },
-          {
-            "label": "Red light",
-            "value": "0.500 mag peak to peak",
-            "dim": "533 ZTF r observations"
+            "label": "Red to green amplitude ratio",
+            "value": 2.2,
+            "dim": "Fitted peak-to-peak amplitudes of 0.500 mag in ZTF r and 0.227 mag in g"
           },
           {
             "label": "Red minus green maximum",
             "value": "−0.008 cycle",
-            "dim": "Fitted at the Gaia period, with a common ZTF time origin"
+            "dim": "Both fits use the same time origin and the Gaia period"
           },
           {
             "label": "Without the busiest night",
-            "value": "0.452 mag in red",
-            "dim": "52 measurements remain after removing 481 on MJD 60496"
+            "value": 1.99,
+            "dim": "The red amplitude is 0.452 mag across the remaining 44 days of observations"
+          },
+          {
+            "label": "Leave one more red day out",
+            "value": "1.92–2.12",
+            "dim": "Range of 44 amplitude ratios with the green data held fixed"
+          },
+          {
+            "label": "Photometric period",
+            "value": "115.1147022 min",
+            "dim": "Gaia fold across 131 visits, consistent with the earlier ZTF catalogue"
           }
         ],
-        "prior_work": "Gentile Fusillo et al. listed a white dwarf candidate at this position. Here we measure how the 115-minute variation changes with colour."
+        "prior_work": "Jan van Roestel's [31 March 2026 table](https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js) lists ZTFJ2019+2007 with a period of 115.114750 minutes and the tags `eclipsing` and `reflection`. See also the [ZTF catalogue of eclipsing white dwarfs](https://doi.org/10.5281/zenodo.15007293).",
+        "prior_catalogue": {
+          "name": "ZTFJ2019+2007",
+          "author": "Jan van Roestel",
+          "date": "2026-03-31",
+          "period_min": 115.1147499696,
+          "tags": [
+            "eclipsing",
+            "reflection"
+          ],
+          "table": "https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js",
+          "doi": "https://doi.org/10.5281/zenodo.15007293"
+        }
       },
       "gaia_dr4_check": {
         "source_id": "1816584798991898496",

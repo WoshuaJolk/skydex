@@ -7,8 +7,8 @@ def run(d):
  settings=json.loads((d/'input.json').read_text(encoding='utf8'))
  f=settings['fold_cpd']
  rows=list(csv.DictReader(open(d/'ztf.csv')))
- def fit(b,start=0,stop=1e7,omit=-1):
-  a=[r for r in rows if r['band'] in b and start<=float(r['mjd'])<stop and int(float(r['mjd']))!=omit]
+ def fit(b,start=0,stop=1e7,omit=(),search=True):
+  a=[r for r in rows if r['band'] in b and start<=float(r['mjd'])<stop and int(float(r['mjd'])) not in omit]
   t,y,e=np.array([[r['hjd_minus_2458500'],r['mag'],r['err']] for r in a],float).T
   ids=np.array([r['oid'] for r in a])
   z=np.stack([ids==j for j in np.unique(ids)],axis=1)
@@ -23,7 +23,7 @@ def run(d):
    out['dim_phases']=((t[np.argsort(v)[:6]]*f)%1).tolist()
    out['omit_six_dim_pp']=float(2*np.hypot(*coeff[-2:]))
    out['omit_six_dim_phase']=float(np.arctan2(coeff[-1],coeff[-2])/(2*np.pi)%1)
-  if not start:
+  if search and not start:
    de=-y-z@np.linalg.lstsq(z/e[:,None],-y/e,rcond=None)[0]
    ls=LombScargle(t,de,e);freq=np.arange(8.,24.,1/(np.ptp(t)*10))
    pow=ls.power(freq,method='fast',assume_regular_frequency=True)
@@ -34,7 +34,18 @@ def run(d):
  rc={b:fit(b)for b in sorted(set(x['band'] for x in rows))};rc['combined']=fit('gr')
  rc['phase_r_minus_g']=(rc['r']['phase']-rc['g']['phase']+.5)%1-.5
  rc['ratio']=rc['r']['peak_to_peak_mag']/rc['g']['peak_to_peak_mag']
- if 'r' in rc:rc['exclude_mjd60496']=fit('r',omit=60496)
+ # All measurements on the busiest MJD are in r. Keep the same green reference.
+ red_days={int(float(r['mjd'])) for r in rows if r['band']=='r'}
+ assert not any(int(float(r['mjd']))==60496 and r['band']=='g' for r in rows)
+ trimmed=fit('r',omit=(60496,))
+ rc['exclude_mjd60496']=trimmed
+ green=rc['g']['peak_to_peak_mag']
+ trimmed['ratio_to_g']=trimmed['peak_to_peak_mag']/green
+ # Check whether another day dominates the remaining measurements.
+ ratios=[fit('r',omit=(60496,day),search=False)['peak_to_peak_mag']/green
+         for day in sorted(red_days-{60496})]
+ rc['red_leave_one_more_day_out_at_gaia_period']=dict(
+  n_trials=len(ratios),min_ratio=min(ratios),max_ratio=max(ratios))
 
  t,y,e=np.loadtxt(d/'primary.csv',delimiter=',',skiprows=1).T
  l=LombScargle(t,y,e)

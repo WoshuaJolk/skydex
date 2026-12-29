@@ -1,12 +1,10 @@
 ---
 id: j2019-2007-irradiation
-name: 1 white dwarf binary candidate with a 115.11-minute cycle
-short_description: J2019+2007 varies twice as much in red as in green. A hot white dwarf may be heating a cool companion.
-claim: Gaia and ZTF show a 115.11-minute cycle in Gaia DR4 1816584798991898496. The strong red modulation suggests
-  a white dwarf heating a cooler companion. A catalogue mass estimate of 0.24 ± 0.16 M☉ raises the possibility of
-  an extremely low-mass white dwarf.
-claim_type: Colour-dependent brightness changes in a possible irradiated white dwarf binary
-kind: white dwarf binary candidate
+name: The 115-minute eclipsing binary J2019+2007 varies twice as much in red
+short_description: Red and green peak together. The red amplitude stays twice as large after excluding the busiest night.
+claim: In ZTFJ2019+2007, a known eclipsing binary, we measure a red-to-green amplitude ratio of 2.20 in magnitudes and a peak offset of −0.008 cycle. The red enhancement persists across nights.
+claim_type: Colour dependence of the modulation in a known eclipsing binary
+kind: eclipsing white dwarf binary
 uat:
 - Short period variable stars
 - White dwarf stars
@@ -19,25 +17,23 @@ coords:
 identifiers:
 - Gaia DR4 1816584798991898496
 - WDJ201951.33+200758.90
+- ZTFJ2019+2007
 summary_rows:
-- label: Photometric period
-  value: 115.11470 min
-  dim: 131 Gaia visits over 1,861 days
-- label: White dwarf mass estimate
-  value: 0.24 ± 0.16 M☉
-  dim: Gentile Fusillo et al. (2021), single-star fit with a pure hydrogen atmosphere
-- label: Green light
-  value: 0.227 mag peak to peak
-  dim: 503 ZTF g observations
-- label: Red light
-  value: 0.500 mag peak to peak
-  dim: 533 ZTF r observations
+- label: Red to green amplitude ratio
+  value: 2.20
+  dim: Fitted peak-to-peak amplitudes of 0.500 mag in ZTF r and 0.227 mag in g
 - label: Red minus green maximum
   value: −0.008 cycle
-  dim: Fitted at the Gaia period, with a common ZTF time origin
+  dim: Both fits use the same time origin and the Gaia period
 - label: Without the busiest night
-  value: 0.452 mag in red
-  dim: 52 measurements remain after removing 481 on MJD 60496
+  value: 1.99
+  dim: The red amplitude is 0.452 mag across the remaining 44 days of observations
+- label: Leave one more red day out
+  value: 1.92–2.12
+  dim: Range of 44 amplitude ratios with the green data held fixed
+- label: Photometric period
+  value: 115.1147022 min
+  dim: Gaia fold across 131 visits, consistent with the earlier ZTF catalogue
 reproduce:
   command: python3 findings/code/j2019-2007-irradiation/check.py
   files:
@@ -50,7 +46,7 @@ reproduce:
   - path: findings/code/j2019-2007-irradiation/ztf.csv
     label: ZTF photometry by band and object ID
   - path: findings/code/j2019-2007-irradiation/check.py
-    label: Colour fits, separate searches and one-night exclusion
+    label: Colour fits, separate period searches and 44 tests of the red amplitude
   - path: findings/code/j2019-2007-irradiation/primary.csv
     label: Time, relative brightness and error for the plotted Gaia data
   - path: findings/code/j2019-2007-irradiation/continuum.csv
@@ -65,18 +61,21 @@ reproduce:
 credit:
   observed_by: ESA Gaia / DPAC and ZTF
   measured_by: Xinghang Yu (Tianjin University)
-  found_by: Xinghang Yu (@bestdo77)
+  found_by: Jan van Roestel catalogued the eclipsing system and reflection effect. Xinghang Yu (@bestdo77) measured the colour contrast and tested its persistence.
 data:
   survey: Gaia and ZTF
   release: Gaia DR4 and ZTF public photometry
   usage_rules: Derived measurements. Original survey credit applies.
 known_check:
-  date: '2026-12-27'
+  date: '2026-12-30'
   sources:
+  - Jan van Roestel, ZTF eclipsing white dwarf catalogue, https://doi.org/10.5281/zenodo.15007293
+  - https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js
+  - Gaia DR4 classification features
   - Gentile Fusillo et al. (2021) white dwarf candidates
   - Project VSX and literature cross-matches
   - Skydex index and selected attached files
-  result: Gaia DR4 already lists the period. We compare ZTF colours and repeat the red search after removing one densely sampled night.
+  result: ZTFJ2019+2007 was already listed with a 115.114750-minute period, eclipses and reflection. Gaia DR4 also lists the period. This analysis measures the relative amplitudes and peak phases independently using public data.
 reported_to: not yet
 viewer: data-plot
 images:
@@ -103,29 +102,33 @@ viewer_data:
       points: [[-0.47671963, 19.6991, 0.031], [-0.4252781, 19.7068, 0.0241], [-0.3769609, 19.7662, 0.0184], [-0.32260601, 19.7651, 0.0229], [-0.27309953, 19.778, 0.0203], [-0.22326136, 19.8233, 0.0386], [-0.17463505, 19.8701, 0.0288], [-0.13638601, 20.034, 0.31], [-0.063006167, 19.9531, 0.208], [-0.025879375, 19.8231, 0.0435], [0.027160996, 19.8413, 0.0189], [0.076713248, 19.843, 0.0307], [0.1252803, 19.7973, 0.0229], [0.17605894, 19.7879, 0.0184], [0.22367935, 19.703, 0.0188], [0.27936615, 19.6937, 0.0244], [0.32395287, 19.657, 0.0267], [0.37471117, 19.6709, 0.0229], [0.42066201, 19.6663, 0.0237], [0.46900407, 19.6574, 0.0228]]
 ---
 ## Plain-language summary
-This star reaches maximum brightness in red and green light at almost the same time every 115 minutes. The change in red light is more than twice as large in magnitudes. One explanation is that we see the heated side of a cool companion as it orbits a white dwarf.
+Every 115 minutes, J2019+2007 reaches its brightest point in red and green light at nearly the same time. The swing in red is twice as large in magnitudes. One night accounts for 90% of the red measurements. Does the difference survive without it?
 
-## Candidate periods
-Gaia match compares each period with the [Gaia DR4 LS and hybrid searches](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_feature.html) within 0.1%. Both means both agree. Different means neither agrees. Missing denotes unavailable data. Scan flags a possible dependence on scan angle. Below means below our cut. Neither check establishes priority or confirms a period.
-
-|Source|P (min)|P (s)|Candidate type|Evidence and limits|Gaia match|Scan|
-|---|---:|---:|---|---|---|---|
-|Gaia DR4 1816584798991898496|115.1147022|6906.882132|Possible irradiated binary|ZTF measures 0.500 mag in r and 0.227 mag in g. Both colours peak together.|both|below|
-
-Gaia DR4 already lists this period in its classification features (115.11532 min from LS and 115.11470 min from the hybrid search). The new evidence here is the colour contrast and its persistence outside the most densely sampled night.
+## Prior work
+Jan van Roestel's [31 March 2026 table](https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js) lists ZTFJ2019+2007 with a period of 115.114750 minutes and the tags `eclipsing` and `reflection`. See also the [ZTF catalogue of eclipsing white dwarfs](https://doi.org/10.5281/zenodo.15007293). The catalogue position is within 0.1 arcsec of Gaia DR4 1816584798991898496. We independently measured how the wave changes with colour using the same survey and checked its period against Gaia.
 
 ## Methods
-We measured the cycle in 131 Gaia visits and searched the two ZTF filters separately for periods from 60 to 180 minutes. We then fitted a sinusoid in each filter at the Gaia period, with a common time origin and a separate offset for each ZTF object ID.
+We searched 60 to 180 minutes in each ZTF filter separately. At the Gaia period we fitted a sinusoid in each band with a common time origin and a separate offset for each ZTF object ID. The amplitudes below measure the full swing of the fitted wave, not the depth of the eclipse.
 
 ## Results
-Gaia gives 115.11470 minutes. ZTF gives 115.11460 minutes in green and 115.11464 minutes in red. The red maximum precedes the green maximum by 0.008 cycle. The fitted peak-to-peak amplitudes are 0.227 mag in green and 0.500 mag in red. Removing the 481 red observations from MJD 60496 leaves 52 measurements with a fitted amplitude of 0.452 mag. A fresh 60–180 minute search of those 52 points alone peaks at 115.11473 minutes.
 
-The six faintest green measurements cluster between phases 0.87 and 0.97. After noticing this feature, we repeated the fit without those points. The green amplitude fell to 0.211 mag and the fitted maximum shifted by less than 0.001 cycle.
+| Data | Measurements | Period (min) | Fitted peak-to-peak amplitude (mag) |
+|---|---:|---:|---:|
+| Gaia G folding period | 131 | 115.1147022 | — |
+| ZTF g | 503 | 115.114604 | 0.227 |
+| ZTF r | 533 | 115.114645 | 0.500 |
+| ZTF r without MJD 60496 | 52 | 115.114728 | 0.452 |
+
+The red amplitude is **2.20 times** the green amplitude. The fitted red peak leads the green peak by 0.008 cycle. Gaia DR4 also lists 115.11532 and 115.11470 minutes in its [classification features](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_feature.html).
+
+Removing the 481 red measurements on MJD 60496 leaves a ratio of **1.99**. We then removed one more observing day at a time from the remaining red data and repeated the fit at the Gaia period. With the green measurements unchanged, all 44 ratios fall between **1.92 and 2.12**. This range describes sensitivity to sampling, not a confidence interval.
+
+The six faintest green points cluster between phases 0.87 and 0.97. Excluding them reduces the green amplitude to 0.211 mag and shifts its fitted maximum by less than 0.001 cycle.
 
 ## Discussion
 [Gentile Fusillo et al. (2021)](https://doi.org/10.1093/mnras/stab2672) list this source as WDJ201951.33+200758.90. Their [pure hydrogen model](https://vizier.cds.unistra.fr/viz-bin/VizieR-5?-source=J/MNRAS/508/3877/maincat&GaiaEDR3=1816584798991898496) gives a mass of 0.24 ± 0.16 M☉ and an effective temperature of 25,864 ± 7,582 K. An extremely low-mass white dwarf is possible, although light from a companion could bias the single-star fit.
 
-Gaia assigns a score of 0.804 to the delta Scuti or SX Phoenicis class. Pulsation is an alternative to irradiation. The estimate of 0.24 ± 0.16 solar masses assumes a single star with a hydrogen atmosphere. Blended light or a luminous companion could bias it. The mass alone cannot establish an extremely low-mass white dwarf. A neighbour 3 arcseconds away could dilute the two bands differently. High-speed photometry around minimum light could test for an eclipse, and radial velocities could establish the orbital period.
+The stronger red wave and nearly coincident maxima are consistent with the catalogued reflection effect. A cool companion can contribute more red light when its heated face turns toward us. Gaia's automated classifier gives the delta Scuti or SX Phoenicis class a score of 0.804. A neighbour 3 arcseconds away could dilute the bands differently. Fast multicolour measurements through eclipse could separate the light of the two stars.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4) and [ZTF at Palomar via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html).
 
@@ -137,3 +140,5 @@ The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data
 ## Corrections
 
 2026-12-27. Added the catalogue period and competing classification, qualified the mass estimate and repeated the red search without MJD 60496.
+
+2026-12-30. We missed van Roestel's earlier catalogue entry in the original report. We now credit the period, eclipsing classification and reflection tag, and add 44 tests of the red amplitude after excluding the busiest night.
