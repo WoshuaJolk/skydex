@@ -116,6 +116,8 @@ What speaks against it most: six stars are few, two of them are only just in, an
 | 13554645010340 | 2018 to 2019 | UKIDSS | No. 137 |
 | 13575126006031 | 2018, nearly as dark in 2013 and 2015 | UKIDSS | Table C1, as a young star |
 
+**A long dimming that we didn't count.** `stars.csv` also lists 13509592007932. It was already dark in 2010, when VISTA's list begins, and stayed so into 2016. Both of our judges said "can't tell". [Hendrik](https://skydex.org/vanished-stars-hendrik) had posted this dimming before us, in an entry dated 24 December 2026, and saw more of it: the star was bright in 2000, almost 5 magnitudes fainter in 2015 and bright again in 2022.
+
 **Is the center special? We can't tell.** Shallower dimmings were 2.2 times as frequent there, but 0.5 to 15 times fits. The one star elsewhere is 13521890002108 (No. 163). Lucas and others give it a slow regular beat. Our judges, who did not know that, saw an irregular dimming. VISTA burns out on bright giants unless dust dims them, so the crowd of 18 published ones near the center may only show where it can see them.
 
 **Against another count, ours is higher.** [A Skydex entry of 16 December](https://skydex.org/vvv-virac2-six-gc-great-dimmers-and-wc9d) gives 1 in 10,000 to 1 in 20,000 per year, for dips of only 0.5 to 1 magnitude among 61,080 stars. One would expect deep dimmings to be rarer. None of its six stars is one of ours, and its rule is another one. We haven't found out what makes the difference.
