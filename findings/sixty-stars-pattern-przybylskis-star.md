@@ -2,8 +2,8 @@
 id: sixty-stars-pattern-przybylskis-star
 name: "60 stars show the light pattern of Przybylski's Star"
 batch_count: 60
-short_description: "Of 10,683 stars that ESA's programs misread, 60 show the light pattern of Przybylski's Star; 39 are in no list we asked"
-claim: "Of 10,683 stars that ESA's programs misread as badly as Przybylski's Star (HD 101065) or somewhat less, 60 show its pattern of small dips in the averaged fine spectra of Gaia DR4 (846 to 870 nm) at 0.6 or more of its strength. A second measurer without names called 54 'same' and 6 'weaker'. 21 were listed before as odd or suspected, 39 stand in none of the lists asked. The filter finds only stars misread in this way and was widened after it had proved blind to three known relatives, so how many are missed is unknown. One narrow band of color can't name the elements. Most are probably magnetic stars rich in rare metals; we measured no magnetic field."
+short_description: "60 stars show the light pattern of Przybylski's Star; a second telescope recorded five of them and sees it in all five"
+claim: "Of 10,683 stars that ESA's programs misread as badly as Przybylski's Star (HD 101065) or somewhat less, 60 show its pattern of small dips in the averaged fine spectra of Gaia DR4 (846 to 870 nm) at 0.6 or more of its strength. A second measurer without names called 54 'same' and 6 'weaker'. The ground survey RAVE had recorded five of the 60 by chance; its spectra show the pattern in all five, about as strongly (limit 0.4 there, not 0.6). 21 were listed before as odd or suspected, 39 stand in none of the lists asked. The filter finds only stars misread in this way and was widened after it had proved blind to three known relatives, so how many are missed is unknown. One narrow band of color can't name the elements. Most are probably magnetic stars rich in rare metals; we measured no magnetic field."
 claim_type: candidate-detection
 kind: chemically peculiar star candidates
 uat:
@@ -96,6 +96,9 @@ summary_rows:
 - label: Second measurer, without names
   value: "54 same, 6 weaker, none no"
   dim: "10 of 10 planted ones seen (as same or weaker) and 0 of 10 false in each of three parts"
+- label: "A second telescope, RAVE"
+  value: "5 of 5"
+  dim: "the five of the 60 it had recorded by chance; none of 120 ordinary spectra. Limit 0.4 here; with the 0.6 of the search, 3 of 5"
 - label: Known or suspected as odd before
   value: "21 of 60"
   dim: "39 in none of the 38 lists asked by 28 December 2026, 22:43 UTC"
@@ -124,17 +127,23 @@ reproduce:
     label: "What the second measurer said to every numbered spectrum, and what it was"
   - path: findings/code/sixty-stars-pattern-przybylskis-star/magnetic-lists.csv
     label: "Which of all our stars stand in six published lists of magnetic stars"
+  - path: findings/code/sixty-stars-pattern-przybylskis-star/rave-13-stars.csv
+    label: "A second telescope: 13 of our stars in Gaia and in RAVE"
+  - path: findings/code/sixty-stars-pattern-przybylskis-star/rave-spectra.csv
+    label: "The 17 RAVE spectra of these 13 stars, one by one"
+  - path: findings/code/sixty-stars-pattern-przybylskis-star/rave-tests.csv
+    label: "RAVE spectra of ordinary and other odd stars, for the test"
   - path: findings/code/sixty-stars-pattern-przybylskis-star/public-spectra.csv
-    label: "Record numbers of public spectra of three of the 60"
+    label: "Record numbers of public spectra of seven of the 60"
   repo: null
-  data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
+  data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); RAVE spectra, data release 6; Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
 credit:
-  observed_by: "ESA/Gaia/DPAC (Gaia DR4 and DR3); NASA/MIT (TESS)"
+  observed_by: "ESA/Gaia/DPAC (Gaia DR4 and DR3); RAVE survey (data release 6); NASA/MIT (TESS)"
   found_by: "@emrgnt-cmplxty. Likeness of TIC 328227618 and HD 245968 to Przybylski's Star, in LAMOST's and Gaia's light: Naelis. Both listed first as candidates by Yang and others 2024. Likeness of HD 965: Hubrig and others 2002"
 data:
   survey: Gaia
-  release: "Gaia DR4 (averaged fine spectra)"
-  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. Our tables, program and figure: CC BY 4.0."
+  release: "Gaia DR4 (averaged fine spectra); for five of the 60 also RAVE data release 6"
+  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. RAVE data release 6: CC0. Our tables, program and figures: CC BY 4.0."
 known_check:
   date: '2026-12-28'
   sources:
@@ -152,7 +161,9 @@ reported_to: "not yet"
 
 **60 stars show the light pattern of Przybylski's Star.** That star, HD 101065, is famous for its strange surface. Its light hardly shows iron, but it is full of the marks of rare metals such as neodymium, europium and holmium. We looked at 10,683 stars in fine spectra of ESA's satellite Gaia. A spectrum is light spread out by color.
 
-**The weak point first.** We searched only among stars that ESA's own programs misread much like Przybylski's Star. Our first filter would have missed three known relatives. We widened it after we had seen that, so nobody can tell from our search how many such stars there are or how many we missed.
+**A second telescope had recorded five of the 60 stars by chance. It sees the pattern in all five.** The spectra come from the survey RAVE in Australia, from 2004 to 2013. So a fault of Gaia is out for these five. RAVE saw the same narrow band of light, so it doesn't tell what makes the pattern.
+
+**The weak point of the search.** We searched only among stars that ESA's own programs misread much like Przybylski's Star. Our first filter would have missed three known relatives. We widened it after we had seen that, so nobody can tell from our search how many such stars there are or how many we missed.
 
 **What the pattern doesn't say.** We see one narrow band of deep red light, where many magnetic stars look alike. We can't name the elements. A spectrum like that of Przybylski's Star in this band doesn't make a star as strange as Przybylski's Star.
 
@@ -161,6 +172,45 @@ reported_to: "not yet"
 **A second look without names:** another measurer saw only numbered spectra. It called 54 of the 60 "same", 6 "weaker" and none "no".
 
 **The likeliest reading is an ordinary one:** magnetic stars on whose calm surface rare metals float to the top.
+
+## A second telescope
+
+All of this rested on one satellite, Gaia. RAVE was a survey with a telescope on the ground, the UK Schmidt Telescope in Australia. It took about 518,000 spectra between 2003 and 2013, in nearly the same colors as Gaia and a third less sharp. Nobody chose its stars for this pattern. Five of our 60 are among them. We fixed the test first and then opened their spectra once.
+
+| Star | Known or suspected as odd before? | Gaia | RAVE | Second measurer, RAVE |
+|---|---|--:|--:|--:|
+| TYC 8491-1085-1 | in none of the lists | 0.86 | 0.96 ± 0.04 | 0.91 |
+| TYC 6179-83-1 | yes | 0.81 | 1.03 ± 0.03 | 0.90 |
+| TYC 7268-1910-1 | in none of the lists | 0.69 | 0.83 ± 0.03 | 0.84 |
+| TYC 6932-1079-1 | yes | 0.64 | 0.53 ± 0.04 | 0.54 |
+| TYC 4664-318-1 = HD 965 | yes | 0.60 | 0.57 ± 0.03 | 0.56 |
+
+*Strength of the pattern; Przybylski's Star has 1. The errors count only the noise. A single spectrum can be off by more: the two of TYC 7268-1910-1 gave 0.93 and 0.76.*
+
+![Strength of the pattern in Gaia against its strength in RAVE. The five stars of the 60 lie between 0.5 and 1.05 in RAVE, eight weaker stars between 0.2 and 0.65, all within 0.22 of the line of equal strength. 120 ordinary spectra lie around zero, the highest at 0.32.](findings/assets/sixty-stars-pattern-przybylskis-star/two-telescopes.webp)
+
+- **The limit was lower than for the 60.** "Seen" starts at a strength of 0.4 here, not at 0.6. We think that is fair, because these stars were named beforehand and not picked from thousands. With 0.6 it would have been three of five.
+- **The largest difference is unexplained:** 0.22 for TYC 6179-83-1. For the second measurer it was 0.09. Magnetic stars turn, and their dips change with it; that is one possible reason.
+- **Eight of the 199 weaker stars** had RAVE spectra, too. No limit was fixed for them. RAVE's strengths follow Gaia's there as well: four count as "seen", one as "can't tell", three as "not seen". Those three lie below 0.4 in both telescopes.
+
+| Test, limit fixed before | Needed | Outcome |
+|---|---|---|
+| 120 spectra of ordinary stars | at most 2 seen | none |
+| The pattern laid into the same 120 | at least 108 seen | 119 |
+| **The five stars** | at least 4 seen, at least 4 within 0.25 of Gaia | **5 and 5** |
+| Second measurer, without names: the five stars | at least 4 | 5 |
+| Second measurer: 27 ordinary spectra, 11 of known odd stars, 5 with the pattern laid in back to front | at most 1 wrongly "has it" | none |
+| Second measurer: strength within 0.3 of ours | at least 4 of 5 | 5 |
+
+- **Other odd stars didn't show it.** We tried 11 spectra of nine known ones, six metallic-line stars and three magnetic ones. The highest strength was 0.17.
+- **Real stars would have come through.** Before the test we made Gaia's own spectra of the other 55 stars as coarse and noisy as RAVE's. All 165 tries were "seen".
+
+**What it settles:** a fault of Gaia's camera or programs is out for these five. **What it doesn't:**
+
+- **It is the same narrow band of light.** So this doesn't tell which metals make the pattern, or whether other kinds of stars can show it, too.
+- **The pattern itself still comes from Gaia,** from its spectrum of Przybylski's Star. RAVE never took that star.
+- **About the other 55 it says nothing directly.**
+- **These stars are no copies of Przybylski's Star.** One dip, at 863.1 nanometers, is deeper than the pattern says in most of them: 1.0 to 1.6 times as deep in Gaia's spectra of the five, 1.0 to 2.2 times in RAVE's. The second measurer noticed it without knowing the stars. Which atom makes it is open. Nitrogen has a line there, but its stronger lines near 868.5 nanometers are missing.
 
 ## What was searched
 
@@ -324,8 +374,10 @@ We asked 38 lists for all 60 stars, by place or by number, on 27 and 28 December
 - **Six of the 60 stand in lists of candidates for magnetic stars that two people made from Gaia's light shortly before us,** in December 2026: five in Raymond Flanagan's, one in Franco Ceballos Rastello's. Four of the six are in other lists, too.
 - **Twelve of our test stars come from others' searches in 2026,** most in spectra of the survey GALAH: [Joshua Wolk](https://skydex.org/bps-cs-22959-0126-and-ree-ap-r2-survey), [David Jiménez Alba](https://skydex.org/galah-dr4-twelve-extreme-ree-ap-candidates), [@rpinho](https://skydex.org/galah-dr4-seven-przybylski-star-analogs), [SinatrasC with Paradigma Discovery Well](https://skydex.org/galah-dr4-four-przybylski-star-analogs) and Naelis. Their spectra name the elements, ours don't.
 - **[@lbillings-pixel](https://skydex.org/roap-tess-200s-gaia-ap)** chose TYC 6932-1079-1 as a candidate for a magnetic star, looked for a fast flicker and found none.
+- **RAVE's spectra** are the work of [Steinmetz and others 2020](https://doi.org/10.3847/1538-3881/ab9ab9).
+- **An atlas of odd stars in the colors of RAVE and Gaia** was published by [Tomasella and others 2010](https://arxiv.org/abs/1009.5566).
 
-We found no earlier search of Gaia's fine spectra for such stars beyond the one by Naelis.
+We found no earlier search of Gaia's fine spectra for such stars beyond the one by Naelis, and none for magnetic stars in RAVE's spectra. For RAVE we made two web searches only.
 
 ## How it was done
 
@@ -335,14 +387,20 @@ Every spectrum is divided by its smooth course, and calcium's three wide dips ar
 
 The rule was fixed on 27 December 2026 at 07:44 UTC, before the search. The wider list was added after the test with known stars and before any searched star was asked for; the rule stayed as it was. Every list of stars was judged once, when it was complete.
 
-**Who checked it.** The second measurer used a program of its own and saw no names. A reader who wasn't involved found that our first test with broad lines had smeared them too little and that lists were missing; both are put right. All are agents of the same AI model. No astronomer has checked this.
+**For RAVE** the measure is the same. The ordinary shapes come from 81 ordinary spectra of RAVE itself, so RAVE's own faults are in them, and the pattern from Gaia was blurred to RAVE's sharpness. "Seen" means a strength of 0.4 or more, a likeness of 0.5 or more (0.7 for the 60; all five have that, too), at least five times the error, and the pattern in both halves of the colors. Plan and programs were fixed on 29 December 2026 at 01:17 UTC. The spectra of our stars were opened at 01:26 UTC, after the test with ordinary ones.
+
+**Who checked it.** The second measurer used a program of its own and saw no names. A reader who wasn't involved found that our first test with broad lines had smeared them too little and that lists were missing; both are put right. RAVE's spectra went to a second measurer, too: 60 numbered ones, without names, and with a program of its own. All are agents of the same AI model. No astronomer has checked this.
 
 ## What would settle it
 
 **A sharp spectrum from the ground,** from blue to red, one night for the strongest. It would show single lines of neodymium, praseodymium, europium and holmium, and how much iron is there. Weak iron and strong holmium would make a star one of the closest relatives known.
 
-**Four spectra of three of the 60 are public already,** and we haven't looked at them: LAMOST's of TYC 1555-1641-1 (2016) and TYC 145-2056-1 (two, 2019), and RAVE's of TYC 6179-83-1 (2004), in nearly the same colors as Gaia. The record numbers are in `public-spectra.csv`.
+**Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. That is our next step, with a test of its own.
 
-**Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and picture CC BY 4.0.
+**Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4, and RAVE, data release 6. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and pictures CC BY 4.0.
+
+## Corrections
+
+- 2026-12-29: A second telescope, RAVE, is taken in: it had recorded five of the 60 and sees the pattern in all five. Before, this page named a RAVE spectrum of only one of them.
 
 Made with AI agents. No journal has reviewed it.

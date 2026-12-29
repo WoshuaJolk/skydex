@@ -10,7 +10,7 @@ Chen and others 2017 (magnetic and metallic-line stars),10.3847/1538-3881/aa679a
 Chen and others 2026 (LAMOST),10.3847/1538-4365/ae3952,"Zenodo 18834357, by Gaia number and place",28 December 2026,2,9
 Chojnowski and others 2019,10.3847/2041-8213/ab0750,"VizieR J/ApJ/873/L5, by place",27 and 28 December 2026,3,9
 Didelon 1983,,"VizieR II/134, by place, radius 60 arcseconds, control star found in every question","28 December 2026, 22:38:37 UTC",0,1
-Faltova and others 2021,10.1051/0004-6361/202141534,"VizieR J/A+A/656/A125, by place, radius 5 arcseconds, control star found in every question","28 December 2026, 15:25 UTC, and again 22:43 UTC, and again 22:43 UTC",0,0
+Faltova and others 2021,10.1051/0004-6361/202141534,"VizieR J/A+A/656/A125, by place, radius 5 arcseconds, control star found in every question","28 December 2026, 15:25 UTC, and again 22:43 UTC",0,0
 Flanagan 2026a,10.5281/zenodo.24984021,"Zenodo 24984021, by Gaia number and place",28 December 2026,1,0
 Flanagan 2026b,10.5281/zenodo.25099199,"Zenodo 25099199, by Gaia number and place",28 December 2026,2,22
 Flanagan 2026c,10.5281/zenodo.25667902,"Zenodo 25667902, by Gaia number and place",28 December 2026,2,11
@@ -31,7 +31,7 @@ Renson and Manfroid 2009,10.1051/0004-6361/200810788,"VizieR III/260/catalog, by
 Rustem and others 2023 (magnetic stars),10.1088/1674-4527/ace9b0,"VizieR J/other/RAA/23.I5024, by place, radius 10 arcseconds, control star found in every question","28 December 2026, 22:33:44 UTC",1,7
 Shang and others 2022 (LAMOST),10.3847/1538-4365/ac5831,"VizieR J/ApJS/259/63, by place",27 and 28 December 2026,5,17
 Shi and others 2023 (LAMOST),10.3847/1538-4357/aca89e,"VizieR J/ApJ/943/147, all 2,700 rows, by Gaia number, then by place within 40 arcseconds and brightness","28 December 2026, 22:25 UTC",0,5
-Sikora and others 2019,10.1093/mnras/sty2895,"VizieR J/MNRAS/483/3127, by place, radius 5 arcseconds, control star found in every question","28 December 2026, 15:25 UTC, and again 22:43 UTC, and again 22:43 UTC",0,0
+Sikora and others 2019,10.1093/mnras/sty2895,"VizieR J/MNRAS/483/3127, by place, radius 5 arcseconds, control star found in every question","28 December 2026, 15:25 UTC, and again 22:43 UTC",0,0
 "Six papers: Mathys and others 2020, 2022, 2023; Hümmerich and others 2018; Holdsworth and others 2021, 2024",,"tables in the papers, by TIC number",28 December 2026,0,2
 "Skiff, spectral types of all papers up to 2014 (only odd types count)",,"VizieR B/mk/mktypes, by place",27 and 28 December 2026,7,29
 "Skydex, all tables and entry pages",,"by Gaia, TIC and Tycho number, by name and by place",28 December 2026,7,22

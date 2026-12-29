@@ -120,4 +120,37 @@ share = 1 - 0.05 ** (1 / tries)
 check("afterwards: like by chance, at most; weaker by chance, about", (round(share * judged, 1), round(int(repeat["weaker"]) / tries * judged)), (0.3, 1))
 other = 1 - 0.05 ** (1 / 85)  # none "like" among 85 other stars
 check("other odd stars: at most in 100, at most among all", (round(100 * other, 1), round(other * judged)), (3.5, 165))
+
+print("\nA second telescope, RAVE")
+both, spectra, control = read("rave-13-stars.csv"), read("rave-spectra.csv"), read("rave-tests.csv")
+five = [r for r in both if r["group"] == "one of the 60"]
+eight = [r for r in both if r["group"] == "one of the 199 weaker"]
+check("stars of the 60, of the 199, their spectra", (len(five), len(eight), len(spectra)), (5, 8, 17))
+here = {r["gaia_dr4"]: r["strength"] for r in stars + weaker}
+check("Gaia's strengths are those of the other tables", all(here[r["gaia_dr4"]] == r["gaia_strength"] for r in both), True)
+for r in both:
+    mine = [s for s in spectra if s["gaia_dr4"] == r["gaia_dr4"]]
+    weight = [1 / float(s["error"]) ** 2 for s in mine]
+    mean = sum(w * float(s["strength"]) for w, s in zip(weight, mine)) / sum(weight)
+    if abs(mean - float(r["rave_strength"])) > 0.003 or abs(sum(weight) ** -0.5 - float(r["rave_error"])) > 0.001:
+        raise SystemExit("average wrong: " + r["star"])
+    print("       %-16s Gaia %.2f, RAVE %.2f +- %.2f: %s; second measurer %s" % (r["star"], float(r["gaia_strength"]), mean, float(r["rave_error"]), r["rave_word"], r["second_measurer_strength"]))
+apart = [abs(float(r["rave_strength"]) - float(r["gaia_strength"])) for r in five]
+check("the five: seen, within 0.25 of Gaia, largest difference", (sum(r["rave_word"] == "seen" for r in five), sum(a <= 0.25 for a in apart), round(max(apart), 2)), (5, 5, 0.22))
+check("the five: at 0.6 or more in RAVE", sum(float(r["rave_strength"]) >= 0.6 for r in five), 3)
+check("the five: lowest likeness of a spectrum is 0.7 or more", min(float(s["likeness"]) for s in spectra if s["gaia_dr4"] in {r["gaia_dr4"] for r in five}) >= 0.7, True)
+check("the eight weaker ones, by word", dict(Counter(r["rave_word"] for r in eight)), {"seen": 4, "can't tell": 1, "not seen": 3})
+check("highest at wrong places in the 17 spectra", max(float(s["highest_at_wrong_places"]) for s in spectra), 0.274)
+exam, odd = [r for r in control if r["part"] == "exam"], [r for r in control if r["part"] == "practice"]
+check("ordinary spectra, seen, highest strength", (len(exam), sum(r["word"] == "seen" for r in exam), max(float(r["strength"]) for r in exam)), (120, 0, 0.321))
+check("the pattern laid into them: seen", sum(r["word_with_pattern_laid_in"] == "seen" for r in exam), 119)
+check("odd stars: spectra, stars, seen, highest strength", (len(odd), len({r["gaia_dr4"] for r in odd}), sum(r["word"] == "seen" for r in odd), max(float(r["strength"]) for r in odd)), (11, 9, 0, 0.165))
+check("second measurer: the five", sum(set(r["second_measurer"].split(" and ")) == {"has it"} for r in five), 5)
+check("second measurer: within 0.3 of ours", sum(abs(float(r["second_measurer_strength"]) - float(r["rave_strength"])) <= 0.3 for r in five), 5)
+asked2 = [r for r in control if r["second_measurer"]]
+check("second measurer: ordinary, odd, back to front, wrongly 'has it'", (sum(r["kind"] == "ordinary" for r in asked2), sum(r["kind"].startswith("odd") for r in asked2), sum(r["kind"].startswith("mirrored") for r in asked2), sum(r["second_measurer"] == "has it" for r in asked2)), (27, 11, 5, 0))
+of_five = [s for s in spectra if s["gaia_dr4"] in {r["gaia_dr4"] for r in five}]
+for name, expected in (("gaia", (1.0, 1.6)), ("rave", (1.0, 2.2))):
+    dip = [float(s["dip_863_%s_times_expected" % name]) for s in of_five]
+    check("the five: dip at 863.1 nm, times as deep as the pattern says, " + name, (min(dip), max(dip)), expected)
 print("\nAll numbers fit.")
