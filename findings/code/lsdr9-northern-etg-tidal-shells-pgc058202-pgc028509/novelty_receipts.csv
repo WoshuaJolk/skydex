@@ -1,0 +1,19 @@
+gate,source,scope_or_catalog,pgc058202_result,pgc028509_result,notes
+Gate 1,Skydex local findings index,"5932 md files (120"" cone + IDs)",0,0,Clear; zero matches for both targets
+Gate 1,Skydex GitHub PRs,300 open+closed PRs,0,0,Clear; zero matches for both targets
+Gate 1,"Unfiltered VizieR 15""/30"" + 2022-2026 journal sweep","VII/*, J/A+A/*, J/ApJ/*, J/ApJS/*, J/MNRAS/*, J/AJ/*",0 tidal/shell hits,0 tidal/shell hits,Only routine galaxy/photometry/redshift/group catalogs returned
+Gate 1,Galaxy Zoo 1 & 2 (Lintott+2011; Willett+2013),J/MNRAS/410/166; J/MNRAS/435/2835,pMg=0.000; 93.6% not odd,pMg=0.000; 94.6% not odd,Missed by visual SDSS classifications
+Gate 1,Galaxy Zoo DESI (Walmsley+2023),J/MNRAS/526/4768,"MNo=0.66, MM=0.03","MNo=0.44, MM=0.02",Missed by DESI Legacy ML merger probabilities
+Gate 1,Nair & Abraham (2010) & Dominguez Sanchez+2018,J/ApJS/186/427; J/MNRAS/476/3661,Not in catalog,"TT=-5/Int=0; Pdisk=0.00043, Pmerg=0.104",PGC 028509 classified as undisturbed pure elliptical
+Gate 1,Mamon et al. (2020) SDSS stellar ages,J/MNRAS/492/1791,Not in catalog,"ageSV=9.10, ageVB=11.18, ageVM=10.84 Gyr",Confirms pure old stellar population (f0-1=0.00)
+Gate 2,Malin & Carter (1983),"J/ApJ/274/534 (30"" cone)",0,0,Classic elliptical shell catalog
+Gate 2,Atkinson et al. (2013),"J/ApJ/765/28 (30"" cone)",0,0,CFHTLS faint tidal features
+Gate 2,"Kaviraj (2010) & Kaviraj et al. (2010, 2011)",J/ApJ/716/131; J/MNRAS/406/382; J/MNRAS/411/2148,0,0,SDSS Stripe 82 & early-type disturbed galaxies
+Gate 2,Miskolczi et al. (2011) & Darg et al. (2010),J/A+A/536/A66; J/MNRAS/401/1043,0,0,SDSS tidal streams & GZ mergers
+Gate 2,Duc et al. (2015) & Bilek et al. (2020),J/MNRAS/446/120; J/MNRAS/498/2138,0,0,MATLAS deep ETG shell/stream census
+Gate 2,Morales et al. (2018) & Hood et al. (2018),J/MNRAS/479/4004; J/ApJ/857/144; J/ApJ/862/1,0,0,SDSS/RESOLVE tidal feature catalogs
+Gate 2,Kado-Fong et al. (2018),J/ApJ/866/103 / HSC tidal shells,0,0,HSC-SSP tidal shell catalog
+Gate 2,"Sola et al. (2022, 2025) STRRINGS",J/A+A/662/A124 (z <= 0.02),0,0,Both targets at z > 0.033 (outside STRRINGS z <= 0.02)
+Gate 2,Martinez-Delgado et al. (2023) SSLS,J/A+A/671/A141,0,0,Legacy Survey Stellar Stream Legacy Survey
+Gate 2,Miro-Carretero et al. (2024),J/A+A/687/A110 / J/A+A/691/A196,0,0,DES/Legacy Survey stellar streams
+Gate 2,Desmons et al. (2024) & Gordon et al. (2024),J/MNRAS/531/4070; J/ApJ/965/111; J/ApJS/271/52,0,0,HSC/LS ML tidal feature catalogs
