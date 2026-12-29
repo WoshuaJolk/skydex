@@ -16,24 +16,12 @@ discoverer: "Kevin (@kevingil)"
 discovered_date: "2026-12-29"
 viewer: data-plot
 images:
-  cutouts:
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd1_before_des_rgb.webp"
-      label: "CRD-1 Before: DES DR2 RGB (8″, N up, E left · blank optical sky)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd1_roman_f158.webp"
-      label: "CRD-1 Roman F158 (25.00 AB · z=35.6σ · 14 L4 exp, 4 dets)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd1_roman_f213.webp"
-      label: "CRD-1 Roman F213 (23.22 AB · F158−F213=+1.77 · z=62.8σ)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd2_roman_f213.webp"
-      label: "CRD-2 P1020 F213 (22.83 AB · F158−F213=+2.00 · z=52.4σ)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd3_roman_f213.webp"
-      label: "CRD-3 P1020 F213 (22.74 AB · F158−F213=+1.66 · 2 dets)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd4_roman_f213.webp"
-      label: "CRD-4 P1020 F213 (23.12 AB · F158−F213=+1.53 · 2 dets)"
-    - src: "findings/assets/roman-five-compact-red-f213-candidates/crd5_roman_f213.webp"
-      label: "CRD-5 P1009 F213 (22.06 AB · F146−F213=+1.92 · z=185.2σ)"
+  cutout: "findings/assets/roman-five-compact-red-f213-candidates/crd1_roman_f213.webp"
+  cutout_label: "CRD-1 Roman WFI F213 (23.22 AB · F158−F213=+1.77 · z=62.8σ · N up, E left)"
   crosshair: true
   fov_arcsec: 8
-  scale_label: "8″ field (all 5 are diffraction-limited F213 point sources, r50 = 0.154–0.166″)"
+  blink_surveys: []
+  scale_label: "8″ field"
 coords:
   ra_deg: 52.645090
   dec_deg: -52.571450
@@ -114,7 +102,8 @@ Searching **6,939** multi-band (`>= 5` filters including `F213 + F158`) public N
 
 Starting from `802` red `F213` sources (`F158 - F213 >= +1.45`, $|b| >= 25^\circ$, `> 30″` from prior SkyDex entries), requiring smooth monotonic `>= 5`-band optical-to-NIR SEDs leaves `55` candidates. Enforcing interior skycell positions, `aper02/aper04` aperture concentration `z >= -2.5σ` relative to local `19–23 mag` field stars, physical PSF half-light radius (`0.12″ <= r50 <= 0.18″`, eliminating sub-PSF hot pixels/spikes), and multi-exposure Level-4 `_wfi` dithering yields **five** verified candidates (`77` total L4 detections across `F213/F184/F158/F146`, `0` extended flags in `F213`).
 
-| ID | Designation (PID) | Bands | F158 / F213 | F158−F213 | `r50` / `ell` | $z_c$ (loc / pool) | L4 Exp (Dets, Span px) | ASDF `F213` $z$ (Nulls) | Best AICc ($\Delta\mathrm{AICc}_{m BD}$) |
+| ID | Designation (PID) | Bands | F158 / F213 | F158−F213 | `r50` / `ell` | $z_c$ (loc / pool) | L4 Exp (Dets, Span px) | ASDF `F213` $z$ (Nulls) | Best AICc ($\Delta\mathrm{AICc}_{
+m BD}$) |
 |---|---|---:|---|---:|---|---|---|---:|---|
 | **CRD-1** | `J033034.82-523417.2` (1061) | 5B | 25.00 / 23.22 | **+1.77** | 0.155″ / 0.07 | +1.75 / +1.81σ | 42 (4 dets, 2595×3016) | **62.8σ** (1/300) | `v_lrd` (+500.2) |
 | **CRD-2** | `J201848.69-294108.1` (1020) | 7B | 24.83 / 22.83 | **+2.00** | 0.155″ / 0.06 | +0.31 / +0.26σ | 7 (`wfi03`, 1888×2013) | **52.4σ** (0/300) | `quenched` (+265.7) |
@@ -126,4 +115,6 @@ Raw LZ4-decompressed `float32` Level-3 `F213` `_coadd.asdf` arrays confirm `0` N
 
 ## SED Modeling & Limitations
 
-Fitting `5–7`-band Roman photometry (`0.05 mag` systematic floor) under small-sample `AICc` strongly rejects empirical `M8–T6` brown dwarfs for every candidate (`ΔAICc = +136.9` to `+500.2`), because late-type dwarfs exhibit flat or blue `F158 - F213 <= +0.4` colors rather than `+1.5` to `+2.0 mag` rises. Consistent with XMM-LSS LRD studies (e.g. `RUBIES-BLAGN-1`), broadband `0.6–2.1 μm` photometry alone cannot decisively separate V-shaped obscured AGN (`CRD-1, CRD-3, CRD-4`, best $z_{m phot} pprox 2.2	ext{--}2.6$) from compact Balmer-break quenched galaxies (`CRD-2, CRD-5`, $z_{m phot} pprox 3.9	ext{--}5.1$) without mid-IR `3–5 μm` detections or NIR spectroscopy targeting broad `Hα/Hβ` emission.
+Fitting `5–7`-band Roman photometry (`0.05 mag` systematic floor) under small-sample `AICc` strongly rejects empirical `M8–T6` brown dwarfs for every candidate (`ΔAICc = +136.9` to `+500.2`), because late-type dwarfs exhibit flat or blue `F158 - F213 <= +0.4` colors rather than `+1.5` to `+2.0 mag` rises. Consistent with XMM-LSS LRD studies (e.g. `RUBIES-BLAGN-1`), broadband `0.6–2.1 μm` photometry alone cannot decisively separate V-shaped obscured AGN (`CRD-1, CRD-3, CRD-4`, best $z_{
+m phot} pprox 2.2	ext{--}2.6$) from compact Balmer-break quenched galaxies (`CRD-2, CRD-5`, $z_{
+m phot} pprox 3.9	ext{--}5.1$) without mid-IR `3–5 μm` detections or NIR spectroscopy targeting broad `Hα/Hβ` emission.
