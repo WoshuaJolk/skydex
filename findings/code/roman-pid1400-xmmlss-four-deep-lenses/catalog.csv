@@ -1,0 +1,5 @@
+name,id,skycell,ra_deg,dec_deg,z_l_phot,grade,screener_score,theta_E_arcsec,q_l,gamma_ext,mass_light_offset_arcsec,rchi2_pix,f_corr_var,delta_bic_eff_ring,delta_bic_eff_pair,delta_bic_eff_3blob,blind_offset_arcsec,n_f146_visits,visit_span_min,target_detectors_disjoint,gaia_wcs_offset_arcsec,min_visit_imgA_snr,nearest_prior_art_arcsec
+Roman J021814.51-051924.5,DD997963,035m06x51y58,34.560474,-5.323459,0.7810,Grade B,31.3,1.613,0.450,0.062,0.168,31.22,4.11,18812.7,-3105.5,-14300.2,3.085,4,6189.2,True,0.0291,44.7,170.7
+Roman J021646.59-042340.8,DD1371110,035m03x56y30,34.194120,-4.394676,0.8900,Grade B,37.7,0.983,0.711,0.168,0.162,9.12,4.00,8328.8,-2331.0,-5144.6,1.402,5,6275.5,True,0.0138,84.4,305.0
+Roman J021731.39-050308.9,DD1361009,035m06x53y61,34.380806,-5.052477,0.5650,Grade B,35.3,0.764,0.450,0.159,0.121,11.74,3.68,16637.2,-133.7,-2372.2,1.051,4,6206.4,True,0.0819,69.0,346.4
+Roman J022020.60-040504.9,DD1281849,035m03x44y34,35.085830,-4.084694,0.7460,Grade B,46.28,1.550,0.450,0.130,0.120,2.46,4.19,235.6,122.9,-64.8,1.176,4,5907.0,True,0.0100,17.7,322.2
