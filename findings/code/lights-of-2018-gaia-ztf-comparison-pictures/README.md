@@ -19,7 +19,8 @@ Gaia's numbers have 19 digits. A spreadsheet rounds them, so open that column as
 | `listed_in` | Lists that hold the light: `Fazal`, `Gathright`, `Meneguzzo`, `Myers` (a paper of 2024), `Wasserbaech`, `name service`, `variable star index`, or `none of the lists asked` |
 | `name_there` | Name in these lists, where they give one |
 | `wasserbaech_grade` | Wasserbaech's grade: clear, weaker or known |
-| `comparison_mag`, `comparison_band` | Brightness of the light in ZTF's comparison picture, and its color filter |
+| `missing_mag` | **Brightness of the hidden light:** the light missing in ZTF's later pictures, the middle value of the alerts that say "fainter". Added on 29 December 2026 |
+| `comparison_mag`, `comparison_band` | Magnitude in ZTF's star list of the comparison picture, and its color filter. Beside a galaxy it also holds light of the galaxy, up to 1.5 magnitudes too bright, so use `missing_mag`. Our rule for holes compares the two |
 | `comparison_first`, `comparison_last` | First and last photo that went into the comparison picture |
 | `long_comparison` | `yes` if more than 30 in 100 of the days on which Gaia looked would fit the comparison picture anyway |
 | `gaia_first_day`, `gaia_last_day` | First and last day on which Gaia saw the light |
@@ -60,7 +61,7 @@ An AI agent of the same model, which didn't know the study, got 40 tables with d
 2. Pan-STARRS (2010 to 2014) has nothing within 1.5 arcseconds;
 3. from 200 days after the last photo of the comparison picture there are at least 10 measurements in at least 2 calendar years, and 95 in 100 of them say "fainter";
 4. the hole is steady: scatter up to 0.3 magnitudes, no drift above 0.25;
-5. it is as deep as that light was bright: at most 0.5 magnitudes deeper, 1.5 shallower.
+5. it is as deep as that light was bright: at most 0.5 magnitudes deeper, 1.5 shallower. (`missing_mag` is the depth, `comparison_mag` the listed light.)
 
 Holes closer than 2 arcseconds are one place. Then Gaia's third release (looks from 2014 to 2017) takes out places with a fast star within 1.5 arcseconds, any source within 1 arcsecond, or a star brighter than magnitude 14 within 15 arcseconds. Unclear cases are out, too. We searched north of declination -28 (a line in the southern sky, as latitude on a globe) and more than 15 degrees from the middle of the Milky Way's band.
 
@@ -81,13 +82,15 @@ Holes closer than 2 arcseconds are one place. Then Gaia's third release (looks f
 
 ## What the program doesn't calculate again
 
-It starts from the tables here. Not attached are the search for the 5,132 holes, the first three tests of the entry, the count with ZTF's own measurements (14 of 208), the 1,870 moved places, and the list of the 831 unreported places without a Gaia source: many of those are camera faults, and we can't tell which.
+It starts from the tables here. Not attached are the search for the 5,132 holes, the first three tests of the entry, the count with ZTF's own measurements (14 of 208, and that 45 of the 208 are fainter than 19 by `missing_mag`), the 1,870 moved places, and the list of the 831 unreported places without a Gaia source: many of those are camera faults, and we can't tell which.
 
 The ranges are those that hold in 95 of 100 cases. The ones for galaxies come from drawing the places again by lot, so their ends can differ by a point between two runs. The range "47 to 61" was "48 to 61" in our first calculation.
 
 The first study's look without names was planned with the ATLAS telescopes. Their queue was too long, so it didn't take place.
 
-By our plan's own count 236 lights stood in no list. It leaves out the 62 in Meneguzzo's list and the Variable Star Index, and counts Wasserbaech's as unlisted, because we didn't know that table yet. It gives 236 of 634, 37 in 100 (33 to 41). The entry's 43 in 100 was chosen after the count. It holds only for lights that Gaia lists. Gaia's own alerts fed the lists of reported lights, so among all hidden lights the part in no list is probably larger.
+**Corrected on 29 December 2026:** the counts by brightness used `comparison_mag`. Now they use `missing_mag`. `recount.py` prints both. At the 71 of the 298 lights with no galaxy within 10 arcseconds the two agree (middle difference 0.02 magnitudes). With a galaxy closer than 2 arcseconds the listed light is 0.5 magnitudes brighter in the middle.
+
+By our plan's own count 236 lights stood in no list. It leaves out the 62 in Meneguzzo's list and the Variable Star Index, and counts Wasserbaech's as unlisted, because we didn't know that table yet. It gives 236 of 634, 37 in 100 (33 to 41), by brightness 4, 24 and 53. The entry's 43 in 100 was chosen after the count. It holds only for lights that Gaia lists. Gaia's own alerts fed the lists of reported lights, so among all hidden lights the part in no list is probably larger.
 
 ## Data
 

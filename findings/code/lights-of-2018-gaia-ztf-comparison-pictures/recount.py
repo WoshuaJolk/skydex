@@ -82,12 +82,21 @@ for g in ("clear", "weaker", "known"):
 
 print("\nHOW MANY STOOD IN NO OLDER LIST, among lights that Gaia saw at the right time")
 reported = [r for r in others if r["group"] == "reported" and r["what_gaia_saw"] == "then"]
-for t, a, b in (("19 or brighter", 0, 19.0001), ("19 to 20", 19.0001, 20), ("fainter than 20", 20, 99), ("all", 0, 99)):
-    box = lambda R: [r for r in R if a <= float(r["comparison_mag"]) < b]
-    L, R = box(lights), box(reported); n = len(L) + len(R); before = len(R) + sum("variable" in r["listed_in"] or "Myers" in r["listed_in"] for r in L); none = sum(r["listed_in"] == NONE for r in L)
-    print(f"  {t}: {n} lights | in a list before December 2026 {before} | first listed in December 2026 {n - before - none} | in none {none}")
-    print("     in no list before December 2026:", share(n - before, n), "| in none of the lists asked:", share(none, n))
-    p = len(box(older)); print("     the way the plan counts:", share(p, p + len(R)))
+BINS = (("19 or brighter", 0, 19.0001), ("19 to 20", 19.0001, 20), ("fainter than 20", 20, 99), ("all", 0, 99))
+def rows(column, full=True):
+    for t, a, b in BINS:
+        box = lambda R: [r for r in R if a <= float(r[column]) < b]
+        L, R = box(lights), box(reported); n = len(L) + len(R); before = len(R) + sum("variable" in r["listed_in"] or "Myers" in r["listed_in"] for r in L); none = sum(r["listed_in"] == NONE for r in L)
+        print(f"  {t}: {n} lights, {len(L)} of the {len(lights)} and {len(R)} of the {len(reported)} reported ones | in a list before December 2026 {before} | first listed in December 2026 {n - before - none} | in none {none}")
+        if not full: continue
+        print("     in no list before December 2026:", share(n - before, n), "| in none of the lists asked:", share(none, n))
+        p = len(box(older)); print("     the way the plan counts:", share(p, p + len(R)))
+print(" by the light missing in ZTF's later pictures (missing_mag):"); rows("missing_mag")
+print(" the wrong table before the correction of 29 December 2026, by ZTF's star list (comparison_mag):"); rows("comparison_mag", False)
+def middle(x): x = sorted(x); n = len(x); return (x[(n - 1) // 2] + x[n // 2]) / 2
+print(" how much fainter the missing light is than the listed one, in magnitudes:")
+for t, a, b in (("no galaxy within 10 arcseconds", 99, 100), ("a galaxy within 2", 0, 2), ("at 2 to 4", 2, 4), ("at 4 to 10", 4, 99), ("all", 0, 100)):
+    x = [float(r["missing_mag"]) - float(r["comparison_mag"]) for r in lights if a <= float(r["galaxy_arcsec"] or 99) < b]; print(f"  {t}: {len(x)} lights, middle {middle(x):.2f}, from {min(x):.2f} to {max(x):.2f}, more than 0.5 at {sum(v > .5 for v in x)}")
 
 print("\nGALAXIES WITHIN 10 ARCSECONDS")
 rng = random.Random(5); draw = lambda x: sum(rng.choices(x, k=len(x))) / len(x)

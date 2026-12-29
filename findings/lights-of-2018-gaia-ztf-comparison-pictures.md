@@ -149,16 +149,16 @@ Some lights stand in two or three lists, so the rows add up to more than 298. "N
 
 ## How many stood in no older list
 
-We put the same question to Gaia for the holes that somebody had reported. Together it saw 696 lights at the right time.
+We put the same question to Gaia for the holes that somebody had reported. It saw 398 of these lights at the right time. **The table counts them together with our 298, so it has 696 lights:**
 
-| Magnitude in the comparison picture (larger is fainter) | Lights | In a list before December 2026 | First listed in December 2026 | In none of the lists asked |
-|---|--:|--:|--:|--:|
-| 19 or brighter | 147 | 123 | 15 | 9 |
-| 19 to 20 | 279 | 168 | 64 | 47 |
-| fainter than 20 | 270 | 109 | 74 | 87 |
-| **All** | **696** | **400** | **153** | **143** |
+| Magnitude of the hidden light (larger is fainter) | All lights | Of these our 298 | In a list before December 2026 | First listed in December 2026 | In none of the lists asked |
+|---|--:|--:|--:|--:|--:|
+| 19 or brighter | 74 | 4 | 70 | 3 | 1 |
+| 19 to 20 | 236 | 68 | 168 | 41 | 27 |
+| fainter than 20 | 386 | 226 | 162 | 109 | 115 |
+| **All** | **696** | **298** | **400** | **153** | **143** |
 
-So 296 of 696 stood in none of the lists we asked from before December 2026: 16, 40 and 60 in 100 in the three groups. **This holds only for lights that Gaia lists.**
+So 296 of 696 stood in none of the lists we asked from before December 2026: 5, 29 and 58 in 100 in the three groups. Of the 74 bright ones only 1 stands in none of the lists asked. **This holds only for lights that Gaia lists.** The magnitude is that of the light missing in ZTF's later pictures.
 
 We chose this way of counting after we had seen the numbers. The way fixed in our plan leaves out the 62 lights in Meneguzzo's list and the Variable Star Index. It counts Wasserbaech's as unlisted, because we didn't know that table yet. It gives 37 in 100 (33 to 41).
 
@@ -195,7 +195,7 @@ Every mark was set before we looked.
 | More galaxies beside the 236 lights than 1 arcminute away | at least 30 in 100 more | 54 in 100 more (47 to 61) |
 | Another AI agent, who saw 40 bare tables without names, finds the same | at least 8 of 10 known ones, at most 1 of 10 restless stars, at least 16 of 20 of ours | 10, 0 and 17; for 3 of ours "can't tell" |
 
-- **The first step ended with "can't tell".** ZTF's own measurements could show only 14 of the 208 brighter holes to be lights that came and went, and our plan said: below 20 in 100 we give no number. Gaia was a second study with a plan of its own.
+- **The first step ended with "can't tell".** ZTF's own measurements could show only 14 of the 208 brighter holes to be lights that came and went, and our plan said: below 20 in 100 we give no number. The 208 were chosen by our first magnitudes. By the corrected ones 45 of them are fainter than 19. Gaia was a second study with a plan of its own.
 - **The look without names read the same Gaia tables as our rule.** So it checks the program, not the lights. For the lights we have ZTF's picture, the time, the galaxies and Wasserbaech's own measurements.
 - **A passing asteroid isn't the cause.** ZTF shows a light at the same spot, and of 1,870 places moved by 10 arcseconds only 2 have a Gaia source.
 
@@ -207,7 +207,7 @@ Every mark was set before we looked.
 - **Some may be stars that flared.** Three of the 143 stand toward the star-forming clouds of Orion, where young stars have outbursts: ZTF19abucvof, ZTF19aalwhwl and ZTF18acszilk. The last one lies 1.7 arcseconds from S Ori 54, a very faint young star or brown dwarf. Gaia's place is good to 0.3, so the light is probably not that star, but look there first.
 - **The time isn't always sharp.** For 12 of the 143 the comparison picture was put together over most of a year. At 41 Gaia saw the light only before its first or after its last photo, up to 44 days away. Among the reported lights this is as frequent (117 of 398).
 - **We don't know how many there are in all.** The rule finds a third of the known supernovae and misses most lights in the centers of galaxies. About the 831 places without a Gaia source we can't say anything.
-- **We give more places than planned.** Our plan wanted a table only of the lights of magnitude 19 or brighter, 24 of the 298 and 9 of the 143, and only after asking the Variable Star Index and SIMBAD, a large database of known objects. SIMBAD answered only after the table was made. Within 10 arcseconds of the 143 it knows 20 galaxies, two stars, a gas cloud and a supernova of 1998, and none of our lights. That says little: of 50 reported lights drawn by lot it knew only 18. NED, the database of galaxies, knew 11 of 17 and has none of the 143 either. The Variable Star Index has nothing within 5 arcseconds of them. We give all places so that others can check them. The fainter ones are less sure.
+- **We give more places than planned.** Our plan wanted a table only of the lights of magnitude 19 or brighter, 4 of the 298 and 1 of the 143 (24 and 9 by our first magnitudes), and only after asking the Variable Star Index and SIMBAD, a large database of known objects. SIMBAD answered only after the table was made. Within 10 arcseconds of the 143 it knows 20 galaxies, two stars, a gas cloud and a supernova of 1998, and none of our lights. That says little: of 50 reported lights drawn by lot it knew only 18. NED, the database of galaxies, knew 11 of 17 and has none of the 143 either. The Variable Star Index has nothing within 5 arcseconds of them. We give all places so that others can check them. The fainter ones are less sure.
 
 ## Who had it before
 
@@ -220,5 +220,9 @@ Every mark was set before we looked.
 
 - **For one light:** a spectrum of the galaxy beside it. It gives the distance and so the true brightness, if the light belonged to that galaxy. This can still be done today.
 - **For the number:** pictures of 2018 from other telescopes.
+
+## Corrections
+
+- 2026-12-29: The table by brightness was wrong. We had used the magnitudes of ZTF's star list, which beside a galaxy also hold light of the galaxy, up to 1.5 magnitudes too bright. The three rows had 147, 279 and 270 lights, with 9, 47 and 87 in none of the lists. Now they have 74, 236 and 386, with 1, 27 and 115. The totals (696, 298, 143, 43 in 100) stay, because the rule that chose the holes had compared both values from the start.
 
 Made with AI agents. No journal has reviewed it.
