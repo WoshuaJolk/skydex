@@ -34,7 +34,7 @@ def upper_counted(k, n):
     return lo
 
 def rule(f7, f10, f11, f21, e10=0.0, e21=0.0):
-    """the rule for a point of warm dust, brightness in microjansky"""
+    """the rule for a point of warm dust, light of the core in microjansky"""
     return f10 > 5 and f10 > 5 * e10 and f7 / f10 < 1 and .7 < f11 / f10 < 2.6 and 1.5 < f21 / f10 < 15 and f21 > 5 * e21
 
 places, light, sn, cuts, sets, clusters = (read(n + ".csv") for n in ("places", "brightness", "supernovae-21", "nameless-84", "nameless-14", "clusters"))
@@ -61,20 +61,31 @@ print(f"  warm points among the {len(massive)}: {len(hits)} ({', '.join(hits)});
 back = {r["supernova"]: min(float(r["found_again_near"]), float(r["found_again_same_ground"])) for r in massive + known}; judged = [s for s, b in back.items() if b >= .5]
 seen = [r["supernova"] for r in massive + known if r["warm_point"] == "yes" and r["supernova"] in judged]
 print(f"  judged, SN 1983V included: {len(judged)} of {len(back)}, with a warm point: {len(seen)} ({', '.join(seen)}); so at most {100 * upper([back[s] for s in judged], len(seen)):.1f} in 100 shine like this (95 in 100 sure)")
-print("  the rule on the first agent's brightness:", all(rule(*(float(r[k]) for k in ("ujy_7_7", "ujy_10", "ujy_11_3", "ujy_21"))) for r in sn if r["warm_point"] == "yes"))
-says = [(r, rule(*(float(r[k]) for k in ("ujy_7_7", "ujy_10", "ujy_11_3", "ujy_21", "error_10", "error_21")))) for r in cuts]
+print("  the rule on the core light of the first agent:", all(rule(*(float(r[k]) for k in ("core_ujy_7_7", "core_ujy_10", "core_ujy_11_3", "core_ujy_21"))) for r in sn if r["warm_point"] == "yes"))
+says = [(r, rule(*(float(r[k]) for k in ("core_ujy_7_7", "core_ujy_10", "core_ujy_11_3", "core_ujy_21", "core_error_10", "core_error_21")))) for r in cuts]
 print(f"  second agent, {len(cuts)} pictures without names: warm point at {sum(y and r['what'] == 'place' for r, y in says)} of {sum(r['what'] == 'place' for r in cuts)} places ({', '.join(sorted(r['picture_of'] for r, y in says if y and r['what'] == 'place'))}) and at {sum(y and r['what'] == 'ordinary' for r, y in says)} of {sum(r['what'] == 'ordinary' for r in cuts)} ordinary spots; its own word is the same for all: {all((r['answer'] == 'yes') == y for r, y in says)}")
 
-print("\n4. THE LIGHT")
-for s in ("SN 1979C", "SN 2009hd", "SN 1983V"):
-    L = [r for r in light if r["supernova"] == s and r["ujy_second"]]; F = [float(r["ujy_first"]) for r in L]
-    print(f"  {s}: against 10 microns, 7.7 has {F[0] / F[1]:.2f}, 11.3 has {F[2] / F[1]:.2f}, 21 has {F[3] / F[1]:.1f}; second agent against first, at 7.7 / 10 / 11.3 / 21 microns:", " ".join(f"{float(r['ujy_second']) / float(r['ujy_first']):.2f}" for r in L))
-    T = []
+print("\n4. THE LIGHT, in microjansky (core: the bright middle that our programs fitted; all: the whole point)")
+bands = (7.7, 10.0, 11.3, 21.0)
+near = lambda x: str(math.floor(x + .5))
+def temperatures(F, E):
+    """best plain dust of one temperature; every value has its own error, but at least 10 in 100"""
+    E = [max(e, .1 * f) for f, e in zip(F, E)]; T = []
     for slope in (0, 1, 2):   # light of the dust falls with wavelength to this power
         best = (9e9, 0)
         for t in range(80, 700, 2):
-            m = [r ** -(3 + slope) / math.expm1(14387.8 / (r * t)) for r in (7.7, 10.0, 11.3, 21.0)]
-            a = sum(x * y / (.1 * y) ** 2 for x, y in zip(m, F)) / sum((x / (.1 * y)) ** 2 for x, y in zip(m, F))
-            best = min(best, (sum(((y - a * x) / (.1 * y)) ** 2 for x, y in zip(m, F)), t))
+            m = [r ** -(3 + slope) / math.expm1(14387.8 / (r * t)) for r in bands]
+            a = sum(x * y / e ** 2 for x, y, e in zip(m, F, E)) / sum((x / e) ** 2 for x, e in zip(m, E))
+            best = min(best, (sum(((y - a * x) / e) ** 2 for x, y, e in zip(m, F, E)), t))
         T.append(best)
-    print("     dust of one temperature, three kinds:", ", ".join(f"{t} kelvin (misfit {x:.0f} for 4 points)" for x, t in T))
+    return ", ".join(f"{t} kelvin (misfit {x:.0f} for 4 points)" for x, t in T)
+for s in ("SN 1979C", "SN 2009hd", "SN 1983V"):
+    L = [r for r in light if r["supernova"] == s and r["core_ujy_second"]]
+    core, error, second = ([float(r[k]) for r in L] for k in ("core_ujy_first", "core_error_first", "core_ujy_second"))
+    share = [float(r["share_in_core_of_lonely_stars"] or 0) for r in L]
+    whole = [c / f if f else float(r["all_ujy"]) for c, f, r in zip(core, share, L)]
+    print(f"  {s} at 7.7 / 10 / 11.3 / 21 microns, all: {' / '.join(map(near, whole))}; core: {' / '.join(map(near, core))}; the core holds {' / '.join(near(100 * c / w) for c, w in zip(core, whole))} in 100 of all" + (" (share at lonely stars, so all is an estimate)" if share[0] else ""))
+    print("     second agent's core against ours:", " ".join(f"{b / a:.2f}" for a, b in zip(core, second)))
+    for name, F, E in (("core", core, error), ("all", whole, [float(r["all_error"] or e * w / c) for r, e, w, c in zip(L, error, whole, core)])):
+        print(f"     {name}: against 10 microns, 7.7 has {F[0] / F[1]:.2f}, 11.3 has {F[2] / F[1]:.2f}, 21 has {F[3] / F[1]:.1f}; passes the rule: {rule(*F)}; dust of one temperature, three kinds: {temperatures(F, E)}")
+print("  SN 2009hd below 5 microns, all (estimate) and core:", "; ".join(f"{r['microns']} microns in {r['date'][:4]}: {float(r['core_ujy_first']) / float(r['share_in_core_of_lonely_stars']):.1f} and {float(r['core_ujy_first']):.1f}" for r in light if not r["core_ujy_second"]))

@@ -1,4 +1,4 @@
-number,picture_of,what,answer,x_arcsec,y_arcsec,ujy_7_7,ujy_10,ujy_11_3,ujy_21,error_10,error_21,close_to_a_limit
+number,picture_of,what,answer,x_arcsec,y_arcsec,core_ujy_7_7,core_ujy_10,core_ujy_11_3,core_ujy_21,core_error_10,core_error_21,close_to_a_limit
 1,SN 1999gn,ordinary,no,0.13,0.35,4.17,1.77,-0.98,-379.37,2.91,101.94,
 2,SN 2014dt,ordinary,no,-0.21,-0.19,2.39,1.51,7.03,0.56,1.04,7.78,
 3,SN 1986I,ordinary,no,0.85,-0.45,19.80,12.33,49.19,50.57,3.55,24.10,
