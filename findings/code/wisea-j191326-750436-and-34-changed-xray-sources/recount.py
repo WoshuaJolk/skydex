@@ -1,7 +1,8 @@
 """recount.py : counts the numbers of the entry again from the tables beside it. Plain Python 3, no packages.
 Use: python3 recount.py"""
-import csv, math, os
+import csv, math, os, random
 from collections import Counter, defaultdict
+from statistics import mean, median
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 f = float
@@ -169,3 +170,68 @@ for r in table("chance.csv"):
         print("  true scale %s, ordinary factor %s, judged with %s: brighter %s expected, at most %s | fainter %s, at most %s" % (r["true_scale_over_ours"], r["ordinary_factor"], r["judged_with"], r["brighter_expected"], r["brighter_at_most"], r["fainter_expected"], r["fainter_at_most"]))
 B = table("weaker-changes.csv")
 print("\nweaker or at a target:", len(B), "| weaker:", sum(r["at_target"] == "no" for r in B), "| at a target:", sum(r["at_target"] == "yes" for r in B))
+
+print("\n== The galaxy's visible light")
+L = table("visible-light.csv")
+
+
+def nights(light, start, column):
+    """all values of one color and one year or month. The reference picture itself counts as 0"""
+    return [f(r[column] or 0) for r in L if r["light"].startswith(light) and r["day"].startswith(start)]
+
+
+for light, start, words in (("blue", "2017", "20 June 2017"), ("blue", "2022", "10 May 2022"), ("blue", "2025", "20 July 2025"), ("red", "2017", "20 June 2017")):
+    ours = mean(nights(light, start, "brighter_by"))
+    theirs = mean(nights(light, start, "their_brighter_by")) - mean(nights(light, "2016", "their_brighter_by"))
+    print("  %s, %s: %.2f times 2016 (%.2f magnitudes brighter) | without names %.2f times (%.2f)" % (words, light, 10 ** (0.4 * ours), ours, 10 ** (0.4 * theirs), theirs))
+i = [r for r in L if r["light"].startswith("near infrared (i)")]
+print("   near infrared, against September 2019:", ", ".join("%s: %.2f times" % (r["day"], 10 ** (0.4 * f(r["brighter_by"]))) for r in i if r["brighter_by"]))
+in_100 = lambda m: "%.3f magnitudes, or %.0f in 100" % (f(m), 100 * (10 ** (0.4 * f(m)) - 1))
+late = [r for r in L if r["light"][:3] in ("blu", "red") and r["day"] > "2017"]
+print("   28 against 29 June 2016, blue:", in_100(L[0]["brighter_by"]))
+half = f(L[0]["brighter_by"]) / 2  # how far the mean of the two June nights may be off
+print("   change over error, June nights counted in:", ", ".join("%s: %.0f" % (d, mean(f(r["brighter_by"]) for r in L if r["day"][:4] == d and r["light"][:4] == "blue") / math.hypot(half, max(f(r["error"]) for r in L if r["day"][:4] == d and r["light"][:4] == "blue"))) for d in ("2017", "2022", "2025")))
+print("   without names, against 28 June 2016 alone:", ", ".join("%s: %.0f" % (r["day"], f(r["their_brighter_by"]) / f(r["their_error"])) for r in L if r["light"][:4] == "blue" and r["day"] > "2017"))
+print("   errors of these nights: from", in_100(min(r["error"] for r in late)), "(ours) to", in_100(max(r["their_error"] for r in late)), "(without names)")
+T = table("visible-light-test.csv")
+for w in ("neighbor with added light", "quiet neighbor", "neighbor that our rule had called changed", "the galaxy"):
+    print("  ", w + ":", dict(Counter(r["called_changed"] for r in T if r["what_it_is"] == w)))
+
+print("\n== The warm dust of 20 galaxies")
+D = table("dust.csv")
+
+
+def rank_test(a, b):
+    """chance that luck puts group a so far above group b (one-sided rank test, normal approximation)"""
+    both = sorted(a + b)
+    place = {x: both.index(x) + (both.count(x) + 1) / 2 for x in set(both)}
+    m, n = len(a), len(b)
+    u = sum(place[x] for x in a) - m * (m + 1) / 2
+    return math.erfc((u - m * n / 2 - 0.5) / math.sqrt(m * n * (m + n + 1) / 12) / math.sqrt(2)) / 2
+
+
+def compare(words, value, draws=0):
+    a, b = [[value(r) for r in D if r["group"] == g and value(r) is not None] for g in ("X-rays jumped", "steady X-rays")]
+    more = lambda x: "%d" % round(100 * (10 ** (0.4 * x) - 1))
+    d = median(a) - median(b)
+    print("%s: %d against %d galaxies, %.3f against %.3f magnitudes (%s and %s in 100)" % (words, len(a), len(b), median(a), median(b), more(median(a)), more(median(b))))
+    print("   difference %.3f magnitudes, or %s in 100 | luck: 1 in %.0f" % (d, more(d), 1 / rank_test(a, b)))
+    if draws:
+        draw = random.Random(1)
+        m = sorted(median(draw.choices(a, k=len(a))) - median(draw.choices(b, k=len(b))) for _ in range(draws))
+        low_end, high_end = m[draws // 40], m[-draws // 40]
+        print("   range for 95 in 100: %.3f to %.3f, or %s to %s in 100" % (low_end, high_end, more(low_end), more(high_end)))
+
+
+compare("2020 to 2026", lambda r: f(r["change"]) if r["change"] else None, 20000)
+compare("counted from 2014 to 2019", lambda r: f(r["change"]) - f(r["magnitude_2020_minus_2014_to_2019"]) if r["change"] and r["magnitude_2020_minus_2014_to_2019"] else None, 4000)
+compare("without names, 2020 to 2026", lambda r: f(r["second_change"]) if r["second_change"] else None)
+compare("without AT 2024qor", lambda r: f(r["change"]) if r["change"] and r["name_in_transient_list"] != "AT 2024qor" else None, 4000)
+compare("without all in the Transient Name Server's list", lambda r: f(r["change"]) if r["change"] and not r["name_in_transient_list"] else None, 4000)
+compare("error at most 0.12", lambda r: f(r["change"]) if r["change"] and f(r["error"]) <= 0.12 else None)
+print("(the ranges come from random draws, so their last digit can differ from the README's)")
+J = [r for r in D if r["group"] == "X-rays jumped"]
+print("above the middle of their own partners:", sum(f(r["change"]) > median(f(q["change"]) for q in D if q["partner_of"] == r["number"] and q["change"]) for r in J), "of", len(J))
+both = [f(r["second_change"]) - f(r["change"]) for r in D if r["change"] and r["second_change"]]
+print("the two measurements agree within 0.15 magnitudes, once their middle difference is taken out:", sum(abs(x - median(both)) <= 0.15 for x in both), "of", len(both))
+print("where the 20 stand here:", dict(Counter(r["table"] for r in J)), "| all found in sources.csv:", {r["name"] for r in J if r["table"] == "sources.csv"} <= {r["name"] for r in S})
