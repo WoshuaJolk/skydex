@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "ExoFOP user lafargamagro; ExoFOP user tuson"
+  found_by: "ExoFOP user lafargamagro; ExoFOP user tuson; Brown; Lafarga and co-authors; eumemic/exoplanets on GitHub"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -104,8 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-19 of these 24 planets were first listed by 2 earlier sources; each is named in `catalog.csv`.
-My blind search found the remaining 5. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+All 24 planets were first listed by earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are in the linked repository. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -116,3 +115,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 2.0.0, updated 2026-12-29: batch 2: 24 validated planets added or updated. Earlier versions remain in the repository log and under their Zenodo DOIs.
+
+## Corrections
+- 2026-12-30: This page first said that my search alone had found TIC 32152429.91, TIC 363779498.91, TIC 440769121.91, TIC 440769121.92, TIC 462551899.91. Public works had listed them before.
