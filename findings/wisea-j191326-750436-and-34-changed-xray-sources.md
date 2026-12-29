@@ -176,7 +176,7 @@ The light is in 10^-14 erg per square centimeter and second, 0.2 to 2.3 keV. "±
 | 20 July 2025 | blue | 1.26 | 1.31 |
 | 20 June 2017 | red | 1.19 | 1.19 |
 
-The two nights of June 2016 differ by 6 in 100 in our measurement. With that counted in, the changes of 2017 and 2022 are about 15 times the error, that of 2025 about 6 times.
+In our measurement the two nights of June 2016 differ by 6 in 100. That is more than any of 30 galaxies around it shows. So this galaxy may flicker a little from night to night, on the later nights, too. With that counted in, the changes of 2017 and 2022 are 9 to 10 times the error, that of 2025 about 4 times.
 
 ![Above: the galaxy in blue light at four dates. Below: its blue light and its X-ray light over the years](findings/assets/wisea-j191326-750436-and-34-changed-xray-sources/visible-light.webp)
 
@@ -295,5 +295,6 @@ Other AI agents of the same model measured without names, each with its own prog
 ## Corrections
 
 - 29 December 2026: The first version called the cause of the galaxy's rise open. Its visible light now makes a black hole that has been feeding unevenly for years the likeliest.
+- 29 December 2026: The changes in blue light are 9 to 10 times and about 4 times the error, not 15 and 6 times. We had not counted that the galaxy may flicker on the later nights, too.
 
 Made with AI agents. No journal has reviewed it.

@@ -189,8 +189,12 @@ print("   near infrared, against September 2019:", ", ".join("%s: %.2f times" % 
 in_100 = lambda m: "%.3f magnitudes, or %.0f in 100" % (f(m), 100 * (10 ** (0.4 * f(m)) - 1))
 late = [r for r in L if r["light"][:3] in ("blu", "red") and r["day"] > "2017"]
 print("   28 against 29 June 2016, blue:", in_100(L[0]["brighter_by"]))
-half = f(L[0]["brighter_by"]) / 2  # how far the mean of the two June nights may be off
-print("   change over error, June nights counted in:", ", ".join("%s: %.0f" % (d, mean(f(r["brighter_by"]) for r in L if r["day"][:4] == d and r["light"][:4] == "blue") / math.hypot(half, max(f(r["error"]) for r in L if r["day"][:4] == d and r["light"][:4] == "blue"))) for d in ("2017", "2022", "2025")))
+apart = (abs(f(L[0]["brighter_by"])) + abs(f(L[1]["brighter_by"]))) / 2  # how far the two June nights lie apart
+half = apart / 2  # so far each of them lies from their mean
+flicker = apart / math.sqrt(2)  # scatter of one night, if the galaxy flickers like that every night
+print("   each June night lies %.3f from their mean, one night scatters by %.3f" % (half, flicker))
+for words, extra in (("June nights counted in", half), ("later night may flicker, too", math.hypot(half, flicker))):
+    print("   change over error, %s:" % words, ", ".join("%s: %.1f" % (r["day"], f(r["brighter_by"]) / math.hypot(extra, f(r["error"]))) for r in late if r["light"][:4] == "blue"))
 print("   without names, against 28 June 2016 alone:", ", ".join("%s: %.0f" % (r["day"], f(r["their_brighter_by"]) / f(r["their_error"])) for r in L if r["light"][:4] == "blue" and r["day"] > "2017"))
 print("   errors of these nights: from", in_100(min(r["error"] for r in late)), "(ours) to", in_100(max(r["their_error"] for r in late)), "(without names)")
 T = table("visible-light-test.csv")

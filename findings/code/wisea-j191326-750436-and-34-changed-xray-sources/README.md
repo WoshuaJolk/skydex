@@ -81,7 +81,7 @@ With the lower scale six more sources pass as brighter, with the higher ones non
 
 Measured on 17 public pictures of the Dark Energy Camera, with the light within 2.0 arcseconds of RA 288.361854, Dec -75.076711 (its place in VISTA's list) minus the sky in a ring from 6 to 9 arcseconds. The archive lists 23. In six of them the galaxy fell into a gap between the detector's chips. Days are UTC.
 
-**Method.** Each picture is compared with earlier ones in the same color. A smooth fit through all lonely stars and galaxies takes out clouds and blur. `error` is the scatter of the same number among the galaxies nearest in brightness (12 or more), never below 0.015. A picture counts as changed from 8 in 100 and four errors on.
+**Method.** Each picture is compared with earlier ones in the same color. A smooth fit through all lonely stars and galaxies takes out clouds and blur. `error` is the scatter of the same number among the galaxies nearest in brightness (12 or more), never below 0.015. It doesn't hold a flicker of the galaxy itself. A picture counts as changed from 8 in 100 and four errors on.
 
 **visible-light.csv,** one row for each picture:
 
@@ -93,7 +93,7 @@ Measured on 17 public pictures of the Dark Energy Camera, with the light within 
 | `their_brighter_by`, `their_error`, `their_reference` | The measurement without names. It used one picture as reference, so for the table in the entry we subtract its mean of June (red light: June and July) 2016 |
 
 - One picture is missing in the table, the near-infrared one of 31 May 2021: it shows only three galaxies to compare with.
-- **How sure are the changes in blue?** The two nights of June 2016, our reference, differ by 0.07 magnitudes, more than any of the 30 neighbors did (0.05 at most). With half of that counted in, the changes of 2017 and 2022 are about 15 times the error, that of 2025 about 6 times. The measurement without names, against the first of these nights alone, has 13 to 17 times and 8 times.
+- **How sure are the changes in blue?** The two nights of June 2016, our reference, differ by 0.07 magnitudes, more than any of the 30 neighbors did (0.05 at most). So the galaxy may flicker from night to night. That isn't sure: the measurement without names has 0.04 for these two nights, with an error of 0.035. We count it in twice: 0.033 magnitudes for the mean of the two June nights and 0.047 for the one later night. Added in squares to `error`, that makes the changes of 2017 and 2022 9 to 10 times the error, that of 2025 about 4 times, right at our mark of four. The bars of the later nights in the picture show this error. With only the June nights counted in it would be about 15 and 6 times. The measurement without names, against the first of these nights alone and without flicker, has 13 to 17 times and 8 times.
 - **In near-infrared light** the galaxy was the same on 1 November 2020 as in September 2019, and 1.09 times as bright on 23 May 2021.
 - **The new light,** what is there beyond June 2016, on SkyMapper's scale: blue magnitude 20.8 in June 2017, 20.7 in May 2022, 21.7 in July 2025, red 21.1 in June 2017. Blue minus red is about -0.3, unsure by about 0.2. The galaxy as a whole is red.
 - **The neighbors:** of 23 galaxies seen on both late blue nights 22 stay within 4 in 100. One was 21 in 100 brighter in 2022 and 55 in 100 brighter in 2025. Its infrared color is that of an active center, so it probably changes itself.
