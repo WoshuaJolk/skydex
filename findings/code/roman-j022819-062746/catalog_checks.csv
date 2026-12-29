@@ -1,0 +1,12 @@
+source,query_date_utc,search_radius,result,notes
+SkyDex PR #3684 (roman-xmm-lss-598-supernova-candidates),2026-12-29,all 674 rows,NO_MATCH,Nearest candidate J022826.45-062220.89 is 343.8 arcsec (5.7 arcmin) away
+IAU Transient Name Server (WIS-TNS),2026-12-29,5 deg (180d) + AT 2026aslu-aslx,NO_MATCH,"0 matches within 3 arcmin; blind pipeline controls recover SN 2026aigd (0.01"") & AT 2026apxr (0.02"")"
+Subaru HSC-DR3,2026-12-29,10 arcsec cutout,DARK_AT_SN,"No point source at transient position (~26.5 AB mag); host galaxy DES J022819.16-062746.5 sits 1.22"" East"
+DESI Legacy Surveys DR10 FITS,2026-12-29,"r=0.58"" aperture",DARK_IN_Z_G,"z-band SNR=+1.72 (3-sigma > 24.82), g-band SNR=+1.31 (3-sigma > 26.75); host galaxy REX 8000293135005139 (z_phot=0.79+-0.23) sits 1.22"" East"
+DES DR2 (II/371/des_dr2),2026-12-29,5 arcsec,HOST_ONLY,"Host galaxy DES J022819.16-062746.5 (g=24.61, r=23.73, i=23.45, z=23.64) at 1.22"" East; 0 sources at transient"
+ALeRCE / ZTF Broker,2026-12-29,30 arcsec,NO_MATCH,0 ZTF alerts
+SIMBAD / NED,2026-12-29,18 arcsec,NO_MATCH,0 cataloged extragalactic transients or AGN
+Gaia DR3 (I/355/gaiadr3),2026-12-29,5 arcsec,NO_MATCH,0 stars
+AAVSO VSX (B/vsx/vsx),2026-12-29,5 arcsec,NO_MATCH,0 variable stars
+Milliquas (VII/294) / 4XMM-DR13 / VLA FIRST,2026-12-29,5 arcsec,NO_MATCH,"0 QSO, X-ray, or radio sources"
+IMCCE SkyBoT (JD 2461398.416),2026-12-29,6 arcmin,NO_MATCH,"Nearest minor planet 2025 OD578 is >4 arcmin away; pos_rms=0.013"" over 3.06d rules out Solar System body"

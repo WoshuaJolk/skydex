@@ -1,0 +1,16 @@
+{
+  "F087": {
+    "target_snr": 128.3,
+    "n_null": 365,
+    "null_max_snr": 24.7,
+    "null_p95_snr": 5.5,
+    "n_exceed": 0
+  },
+  "F146": {
+    "target_snr": 117.4,
+    "n_null": 365,
+    "null_max_snr": 32.8,
+    "null_p95_snr": 5.9,
+    "n_exceed": 0
+  }
+}
