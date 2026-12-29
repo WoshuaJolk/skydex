@@ -1,0 +1,61 @@
+star,strip_of_sky,color,year,nights,median_magnitude,percent_of_level
+NQ Vulpeculae,590,red,2018,113,17.230,102
+NQ Vulpeculae,590,red,2019,89,17.254,100
+NQ Vulpeculae,590,red,2020,115,17.306,95
+NQ Vulpeculae,590,red,2021,76,17.275,98
+NQ Vulpeculae,590,red,2022,90,17.256,99
+NQ Vulpeculae,590,red,2023,82,17.264,99
+NQ Vulpeculae,590,red,2024,75,17.510,79
+NQ Vulpeculae,590,red,2025,70,18.158,43
+NQ Vulpeculae,591,red,2018,85,17.195,105
+NQ Vulpeculae,591,red,2019,66,17.207,104
+NQ Vulpeculae,591,red,2020,91,17.279,97
+NQ Vulpeculae,591,red,2021,69,17.277,98
+NQ Vulpeculae,591,red,2022,85,17.240,101
+NQ Vulpeculae,591,red,2023,83,17.245,100
+NQ Vulpeculae,591,red,2024,79,17.490,80
+NQ Vulpeculae,591,red,2025,62,18.161,43
+NQ Vulpeculae,1636,red,2018,9,17.233,102
+NQ Vulpeculae,1636,red,2019,7,17.199,105
+NQ Vulpeculae,1636,red,2020,18,17.254,100
+NQ Vulpeculae,1636,red,2023,6,17.271,98
+NQ Vulpeculae,590,green,2018,105,18.269,99
+NQ Vulpeculae,590,green,2019,81,18.297,97
+NQ Vulpeculae,590,green,2020,104,18.368,90
+NQ Vulpeculae,590,green,2021,77,18.333,93
+NQ Vulpeculae,590,green,2022,71,18.320,94
+NQ Vulpeculae,590,green,2023,74,18.310,95
+NQ Vulpeculae,590,green,2024,63,18.560,76
+NQ Vulpeculae,590,green,2025,61,19.330,37
+NQ Vulpeculae,591,green,2018,101,18.298,96
+NQ Vulpeculae,591,green,2019,77,18.306,96
+NQ Vulpeculae,591,green,2020,109,18.385,89
+NQ Vulpeculae,591,green,2021,70,18.301,96
+NQ Vulpeculae,591,green,2022,72,18.330,94
+NQ Vulpeculae,591,green,2023,70,18.319,94
+NQ Vulpeculae,591,green,2024,64,18.617,72
+NQ Vulpeculae,591,green,2025,63,19.372,36
+NQ Vulpeculae,1636,green,2019,7,18.231,103
+NQ Vulpeculae,1636,green,2020,10,18.387,89
+NQ Vulpeculae,1636,green,2021,6,18.281,98
+NQ Vulpeculae,1636,green,2023,6,18.382,89
+star 7 arcseconds away,590,red,2018,110,18.855,
+star 7 arcseconds away,590,red,2019,89,18.865,
+star 7 arcseconds away,590,red,2020,114,18.859,
+star 7 arcseconds away,590,red,2021,73,18.846,
+star 7 arcseconds away,590,red,2022,88,18.856,
+star 7 arcseconds away,590,red,2023,81,18.853,
+star 7 arcseconds away,590,red,2024,75,18.853,
+star 7 arcseconds away,590,red,2025,69,18.850,
+star 7 arcseconds away,591,red,2018,85,18.844,
+star 7 arcseconds away,591,red,2019,63,18.876,
+star 7 arcseconds away,591,red,2020,89,18.837,
+star 7 arcseconds away,591,red,2021,66,18.830,
+star 7 arcseconds away,591,red,2022,81,18.867,
+star 7 arcseconds away,591,red,2023,81,18.847,
+star 7 arcseconds away,591,red,2024,77,18.834,
+star 7 arcseconds away,591,red,2025,63,18.839,
+star 7 arcseconds away,1636,red,2018,9,18.862,
+star 7 arcseconds away,1636,red,2019,7,18.833,
+star 7 arcseconds away,1636,red,2020,17,18.820,
+star 7 arcseconds away,1636,red,2023,5,18.754,
