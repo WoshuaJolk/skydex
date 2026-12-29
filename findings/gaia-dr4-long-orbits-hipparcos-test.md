@@ -84,7 +84,7 @@ known_check:
     orbits near 1,800 days (OpenOrbit), the mechanism and the joint test for single stars (Decin et al.,
     arXiv:2612.08306), a conflict with Hipparcos beyond 3 sigma for 47% of 2,288 DR3 orbits (HipTyc v0.4),
     and the share of false orbits by period from velocities (Wentao Li, Skydex, 27 December).
-reported_to: "not yet"
+reported_to: "Zenodo, 29 December 2026, doi:10.5281/zenodo.25754779"
 ---
 
 ## Plain-language summary
@@ -101,3 +101,6 @@ The conflicts rise from 2% at 100 to 1300 days to about 60% at 1600 to 2000 days
 
 ## Discussion
 A conflict means a wrong period or a further companion, not that the star has no companion, and the fit does not give the true period. If the listed Gaia errors are 2.3 times too small, the share falls from 55% to 46%. A velocity test of 314,149 DR4 orbits by Wentao Li finds 12% false at 1500 to 2200 days; the samples differ, and we have not tested why the shares do. The results hold only for stars bright enough for Hipparcos. The work was done with an AI agent under the author's direction and has not been peer reviewed. Velocities over several years would decide single cases.
+
+## Corrections
+- 2026-12-29: Added the DOI of the paper, [10.5281/zenodo.25754779](https://doi.org/10.5281/zenodo.25754779). No other change.
