@@ -1,0 +1,554 @@
+{
+ "period_Gaia_days": 0.1634096,
+ "period_TESS_days": 0.16341,
+ "period_days": 0.1634099,
+ "period_hours": 3.92184,
+ "visits": [
+  94,
+  100
+ ],
+ "years": [
+  2014.83,
+  2019.95
+ ],
+ "TESS_sector_45_strongest_and_half": [
+  12.24,
+  6.12
+ ],
+ "TESS_sector_46_strongest_and_half": [
+  12.24,
+  6.12
+ ],
+ "TESS_sector_72_strongest_and_half": [
+  12.24,
+  6.12
+ ],
+ "scatter_left_full_and_half_period": [
+  0.063,
+  0.208
+ ],
+ "G_brightest_and_faintest_tenth": [
+  17.212,
+  17.672
+ ],
+ "G_extremes": [
+  17.163,
+  17.684
+ ],
+ "star_B_rms_mag": 0.0063,
+ "visits_with_spectra": [
+  92,
+  88
+ ],
+ "ratio_450nm": [
+  453.85,
+  0.26,
+  0.22
+ ],
+ "ratio_550nm": [
+  550.96,
+  0.82,
+  0.1
+ ],
+ "ratio_586nm": [
+  585.63,
+  1.25,
+  0.08
+ ],
+ "ratio_610nm": [
+  605.27,
+  1.03,
+  0.07
+ ],
+ "ratio_681nm": [
+  680.6,
+  1.74,
+  0.12
+ ],
+ "ratio_697nm": [
+  696.64,
+  1.5,
+  0.12
+ ],
+ "ratio_760nm": [
+  759.92,
+  0.65,
+  0.05
+ ],
+ "ratio_860nm": [
+  859.66,
+  1.07,
+  0.04
+ ],
+ "ratio_950nm": [
+  951.83,
+  0.37,
+  0.08
+ ],
+ "ratio_1010nm": [
+  1009.7,
+  0.21,
+  0.17
+ ],
+ "star_B_change_per_doubling_of_A": [
+  0.005,
+  0.015,
+  0.041
+ ],
+ "copy_test_chi2_and_samples": [
+  633.0,
+  50
+ ],
+ "copy_test_fakes_median_and_largest": [
+  58.0,
+  165.0
+ ],
+ "copy_plus_black_body_chi2_and_temperature": [
+  395.0,
+  3000
+ ],
+ "copy_plus_other_red_dwarf_plus_black_body_chi2": [
+  259.0,
+  12,
+  5000
+ ],
+ "spread_of_ratio_650_1000nm": 1.22,
+ "spread_comparison_stars": [
+  19,
+  0.14,
+  0.58
+ ],
+ "copy_plus_bands_of_one_field_chi2_and_MG": [
+  [
+   63.0,
+   25.5
+  ],
+  [
+   64.0,
+   31.0
+  ],
+  [
+   65.0,
+   15.5
+  ],
+  [
+   78.0,
+   17.5
+  ],
+  [
+   121.0,
+   20.5
+  ],
+  [
+   314.0,
+   40.5
+  ]
+ ],
+ "peaks_and_dip_nm": [
+  590.0,
+  695.0,
+  760.0,
+  854.0
+ ],
+ "peaks_and_dip_scatter_nm": [
+  5.0,
+  4.0,
+  4.0,
+  6.0
+ ],
+ "peaks_and_dip_median_and_found_of_200": [
+  [
+   587.0,
+   694.0,
+   760.0,
+   854.0
+  ],
+  [
+   161,
+   200,
+   197,
+   200
+  ]
+ ],
+ "field_MG_if_harmonics_4_5_6": [
+  31.4,
+  30.8,
+  30.3
+ ],
+ "field_MG_if_harmonics_5_6_7": [
+  25.1,
+  25.7,
+  25.9
+ ],
+ "added_light_level_855_760_695_652_615_578_530nm": [
+  1.0,
+  0.58,
+  0.77,
+  0.55,
+  0.31,
+  0.33,
+  0.22
+ ],
+ "steps_in_errors_695_over_760__695_over_652__578_over_530__578_over_615": [
+  2.6,
+  3.6,
+  4.7,
+  0.7
+ ],
+ "main_maximum_BJD_TDB": 2458287.468,
+ "peaks_first_hump_nm": [
+  590.0,
+  696.0,
+  762.0,
+  850.0
+ ],
+ "ratio_first_hump_681_760_860": [
+  1.61,
+  0.75,
+  1.08
+ ],
+ "peaks_second_hump_nm": [
+  589.0,
+  692.0,
+  758.0,
+  856.0
+ ],
+ "ratio_second_hump_681_760_860": [
+  1.81,
+  0.53,
+  0.96
+ ],
+ "peaks_B_along_the_scan_nm": [
+  42,
+  584.0,
+  697.0,
+  754.0,
+  851.0
+ ],
+ "ratio_B_along_the_scan_681_760_860": [
+  1.84,
+  0.66,
+  1.23,
+  0.17,
+  0.1,
+  0.06
+ ],
+ "peaks_B_across_the_scan_nm": [
+  43,
+  NaN,
+  684.0,
+  766.0,
+  823.0
+ ],
+ "ratio_B_across_the_scan_681_760_860": [
+  1.72,
+  0.64,
+  0.88,
+  0.18,
+  0.06,
+  0.07
+ ],
+ "velocity_by_template_kms": [
+  [
+   -49.0,
+   -51.0,
+   -46.0,
+   -43.0,
+   -50.0,
+   -42.0,
+   -40.0
+  ],
+  [
+   -174.0,
+   -179.0,
+   -177.0,
+   -172.0,
+   -178.0,
+   -178.0,
+   -176.0
+  ]
+ ],
+ "velocities_kms": [
+  -46.0,
+  -177.0
+ ],
+ "velocity_fit_errors_kms": [
+  6.7,
+  5.7
+ ],
+ "velocity_difference_kms": [
+  -129.0,
+  11.0
+ ],
+ "velocities_without_spin_kms": [
+  -44.0,
+  -175.0
+ ],
+ "velocities_leaving_one_region_out": [
+  [
+   -53.0,
+   -45.0
+  ],
+  [
+   -179.0,
+   -173.0
+  ]
+ ],
+ "jackknife_error_kms": [
+  7.0,
+  4.0
+ ],
+ "difference_leaving_one_region_out": [
+  -133.0,
+  -124.0
+ ],
+ "difference_jackknife_error": 8.0,
+ "velocity_region_by_region": [
+  [
+   -46.0,
+   -18.0,
+   -58.0,
+   -79.0,
+   -23.0,
+   -69.0,
+   -22.0
+  ],
+  [
+   -186.0,
+   -170.0,
+   -184.0,
+   -176.0,
+   -155.0,
+   -163.0,
+   -175.0
+  ]
+ ],
+ "templates_against_each_other_rms_kms": 5.4,
+ "night_sky_lines_shift_between_exposures_kms": [
+  -0.3,
+  1.0
+ ],
+ "minutes_between_exposures": 21.0,
+ "K_change_alone_kms": [
+  239.0,
+  179.0,
+  300.0
+ ],
+ "partner_change_alone_for_0.30_0.35_0.42": [
+  [
+   0.55,
+   0.34,
+   0.84
+  ],
+  [
+   0.59,
+   0.37,
+   0.89
+  ],
+  [
+   0.64,
+   0.41,
+   0.95
+  ]
+ ],
+ "K_second_exposure_against_B_kms": [
+  232.0,
+  207.0,
+  257.0
+ ],
+ "partner_second_exposure_against_B_for_0.30_0.35_0.42": [
+  [
+   0.52,
+   0.43,
+   0.63
+  ],
+  [
+   0.56,
+   0.46,
+   0.67
+  ],
+  [
+   0.61,
+   0.5,
+   0.72
+  ]
+ ],
+ "K_both_against_B_kms": [
+  295.0,
+  247.0,
+  347.0
+ ],
+ "partner_both_against_B_for_0.30_0.35_0.42": [
+  [
+   0.82,
+   0.59,
+   1.13
+  ],
+  [
+   0.86,
+   0.62,
+   1.19
+  ],
+  [
+   0.92,
+   0.67,
+   1.26
+  ]
+ ],
+ "lowest_partner_change_alone_first_velocity_-46_-56_-61_-68": [
+  0.34,
+  0.29,
+  0.27,
+  0.23
+ ],
+ "equal_masses_needed_by_change_alone": [
+  0.93,
+  0.39,
+  1.82
+ ],
+ "absolute_K_and_mass_if_all_light_is_the_red_dwarf": [
+  6.24,
+  0.4
+ ],
+ "red_dwarf_in_front_at_phase": [
+  0.227,
+  0.202,
+  0.245
+ ],
+ "dark_visits_phase_and_G": [
+  [
+   0.145,
+   17.53
+  ],
+  [
+   0.145,
+   17.51
+  ],
+  [
+   0.159,
+   17.54
+  ],
+  [
+   0.162,
+   17.54
+  ],
+  [
+   0.189,
+   17.64
+  ],
+  [
+   0.19,
+   17.65
+  ],
+  [
+   0.206,
+   17.53
+  ],
+  [
+   0.207,
+   17.64
+  ],
+  [
+   0.207,
+   17.66
+  ],
+  [
+   0.212,
+   17.66
+  ],
+  [
+   0.223,
+   17.65
+  ],
+  [
+   0.223,
+   17.65
+  ],
+  [
+   0.228,
+   17.67
+  ],
+  [
+   0.229,
+   17.67
+  ],
+  [
+   0.233,
+   17.65
+  ],
+  [
+   0.237,
+   17.65
+  ],
+  [
+   0.263,
+   17.37
+  ],
+  [
+   0.268,
+   17.35
+  ],
+  [
+   0.271,
+   17.34
+  ],
+  [
+   0.28,
+   17.36
+  ],
+  [
+   0.285,
+   17.35
+  ],
+  [
+   0.285,
+   17.35
+  ],
+  [
+   0.31,
+   17.3
+  ],
+  [
+   0.312,
+   17.31
+  ]
+ ],
+ "light_of_an_ordinary_partner_over_the_whole_pair": {
+  "0.45": 1.32,
+  "0.5": 1.75,
+  "0.55": 2.35,
+  "0.7": 4.97
+ },
+ "light_of_two_ordinary_stars_of_0.30_and_0.34_over_the_whole_pair": 1.23,
+ "the_same_with_the_parallax_of_star_B_0.45_and_0.30+0.34_and_0.30+0.43": [
+  1.2,
+  1.12,
+  1.56
+ ],
+ "distance_to_star_B": [
+  3.34,
+  1170.1
+ ],
+ "proper_motion_difference_mas_per_year": 0.66,
+ "SDSS_phases_after_main_maximum": [
+  [
+   0.75,
+   0.813
+  ],
+  [
+   0.839,
+   0.903
+  ]
+ ],
+ "extra_G_light_expected": [
+  0.05,
+  0.25
+ ],
+ "SDSS_band_test_chi2_without_and_with": [
+  155,
+  127,
+  122
+ ],
+ "SDSS_band_size_over_expected": 0.27,
+ "SDSS_grey_factor": 1.19
+}
