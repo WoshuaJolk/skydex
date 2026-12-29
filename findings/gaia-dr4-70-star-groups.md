@@ -192,3 +192,8 @@ Distances are 1-sigma ranges. All 70 are in `catalog.csv`.
 
 ## Discussion
 None of this proves a cluster. Gaia's motions picked every member, and all programs read the same files; only colors and a few speeds test the groups from outside. Six of the 70 have two or more stars with a speed: two agree well, two weakly, and two (Magvas 35 and Magvas 52) not at all. A group may still be part of a larger young complex that our test missed. Speeds of five or more stars per group would decide.
+
+
+## Corrections
+- 2026-12-29: Magvas 78 was already known. Winston et al. (2019) list it as sub-cluster 9 of the young cluster G104.64+0.32. It is part of a larger group of young stars, so the statement above that no larger moving group lies around any of the 70 is wrong for it. Details: [follow-up](https://skydex.org/gaia-dr4-70-star-groups#followup-magvas-78-known-since-2019).
+- 2026-12-29: SIMBAD, which did not answer on 28 December, was asked through its South African copy (data to April 2026). It has no cluster within 3 arcmin of any of the 70; the nearest is King 20, 3.9 arcmin from Magvas 58, with a different motion.

@@ -1,0 +1,4 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. The two published places compared with Magvas 78. Values as in VizieR: J/ApJS/254/33 table2 and J/ApJ/880/9 table3. Motions in mas/yr along Galactic l and b, parallax in mas.
+name,source,l_deg,b_deg,pm_l,pm_l_err,pm_b,pm_b_err,parallax,parallax_err,young_stars,radius_deg
+G104.6+0.3,"Kuhn et al. 2021",104.63479,0.35325,-2.991,0.106,-0.151,0.103,0.189,0.068,97,
+G104.64+0.32,"Winston et al. 2019",104.64,0.32,,,,,,,221,0.483

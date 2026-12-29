@@ -1,0 +1,9 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. The seven young stars of sub-cluster 9 of cluster 22 (G104.64+0.32) in Winston et al. 2019, places from VizieR J/ApJ/880/9/table1. gaia_dr4: only where the star is a likely member of Magvas 78.
+source,ra_deg,dec_deg,gaia_dr4,probability_in_magvas_78
+SRC1392,336.484410,57.596891,2007872613620185600,0.99
+SRC4417,336.459482,57.602050,2007872304382521216,0.96
+SRC4412,336.456109,57.595826,2007872235663049216,0.99
+SRC4410,336.462237,57.586433,,
+SRC4480,336.445425,57.581762,,
+SRC4439,336.444093,57.555759,,
+SRC4531,336.426948,57.548355,,
