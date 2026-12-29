@@ -1,0 +1,22 @@
+dataset,band,wavelength_um,mag,mag_err,mag_system,zp_jy,a_lam_mag,flux_uJy,err_uJy,notes
+SkyMapper_DR4,SMSS_v,0.3879,17.4176,0.0083,AB,3631.0,0.0450,408.31,8.14,PSF mag (ClassStar=0.983; 0.02 mag sys floor)
+SkyMapper_DR4,SMSS_g,0.5075,17.3810,0.0023,AB,3631.0,0.0300,416.51,7.72,PSF mag (47 good obs)
+SkyMapper_DR4,SMSS_r,0.6138,17.5051,0.0027,AB,3631.0,0.0240,369.48,6.87,PSF mag (44 good obs)
+SkyMapper_DR4,SMSS_i,0.7779,17.7413,0.0034,AB,3631.0,0.0186,295.76,5.53,PSF mag (55 good obs)
+SkyMapper_DR4,SMSS_z,0.9120,17.8928,0.0194,AB,3631.0,0.0135,256.04,6.57,PSF mag (7 good obs)
+Gaia_DR3,Gaia_BP,0.5036,17.4021,0.0077,Vega,3552.01,0.0300,399.61,7.89,Riello+2021 Vega ZP
+Gaia_DR3,Gaia_G,0.6218,17.3917,0.0030,Vega,3228.75,0.0240,364.72,6.79,Riello+2021 Vega ZP
+Gaia_DR3,Gaia_RP,0.7734,17.4041,0.0142,Vega,2554.95,0.0186,283.91,6.41,Riello+2021 Vega ZP
+VISTA_VHS_DR5,VHS_J,1.2540,17.5640,0.0254,Vega,1544.0,0.0084,146.69,4.37,Point-source Jap3 (2.0 arcsec ap; pStar=0.994)
+VISTA_VHS_DR5,VHS_Ks,2.1490,17.1968,0.0902,Vega,657.0,0.0033,87.13,7.41,Point-source Ksap3 (J-Kspnt=+0.367+/-0.094; J-Ksext=+0.446)
+CatWISE2020,CatW1,3.3526,16.1700,0.0280,Vega,309.540,0.0015,105.52,3.34,w1snr=39.3; w1mpro_pm=16.186+/-0.028; 3.42x WD (+22.3 sigma)
+CatWISE2020,CatW2,4.6028,15.4100,0.0370,Vega,171.787,0.0015,117.92,4.57,w2snr=29.2; w2mpro_pm=15.369+/-0.036; 6.85x WD (+22.0 sigma)
+SPHEREx_DR1_diff,SPHEREx_D4_IVW,3.1300,,,flux,,,91.40,11.20,Live DR1 diff PSF (N=16; median 93.3+/-6.0 uJy; IVW 8.2 sigma)
+SPHEREx_DR1_diff,SPHEREx_D5_IVW,4.1200,,,flux,,,108.70,20.50,Live DR1 diff PSF (N=16; median 105.2+/-7.6 uJy; IVW 5.3 sigma)
+SPHEREx_DR1_diff,SPHEREx_D6_IVW,4.7100,,,flux,,,121.60,33.10,Live DR1 diff PSF (N=15; median 109.2+/-33.7 uJy; IVW 3.7 sigma)
+SPHEREx_ePSF_218fr,SPHEREx_D1,0.9040,,,flux,,,248.90,11.40,218-frame DR1+QR3 ePSF (0.74-1.06 um; N=21; SNR=21.8)
+SPHEREx_ePSF_218fr,SPHEREx_D2,1.3660,,,flux,,,153.30,13.20,218-frame DR1+QR3 ePSF (1.11-1.65 um; N=19; SNR=11.6)
+SPHEREx_ePSF_218fr,SPHEREx_D3,2.0110,,,flux,,,92.40,7.50,218-frame DR1+QR3 ePSF (1.68-2.37 um; N=23; SNR=12.3; turnover)
+SPHEREx_ePSF_218fr,SPHEREx_D4,3.0280,,,flux,,,119.60,4.70,218-frame DR1+QR3 ePSF (2.44-3.82 um; N=50; SNR=25.4)
+SPHEREx_ePSF_218fr,SPHEREx_D5,4.1160,,,flux,,,118.60,10.90,218-frame DR1+QR3 ePSF (3.81-4.42 um; N=51; SNR=10.9)
+SPHEREx_ePSF_218fr,SPHEREx_D6,4.6660,,,flux,,,121.70,17.10,218-frame DR1+QR3 ePSF (4.43-4.99 um; N=53; SNR=7.1)
