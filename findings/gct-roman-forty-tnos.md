@@ -139,3 +139,6 @@ Every object has its own line in objects.csv and its positions in astrometry.csv
 
 ## Discussion
 These are candidates without orbits: four days fix the distance but not the orbit. Most are at the distance of the classical belt, and nothing here says that any of them is unusual. GCS0287, GCS0290, GCS0293 and GCS0296 lie over faint fixed light in some F146 exposures, which was subtracted; they are clean in the other filters. GCS0271 is the least certain in F146, with only four usable single positions. Roman images of the field some weeks from now would lengthen all forty arcs.
+
+## Corrections
+- 2026-12-29: objects.csv now also gives the F146 S/N in the search itself (last column). The S/N 9.5 threshold applies to that number, which is 9.6 or more for every object. The other F146 S/N is a second measurement at the final positions, and it is lower than 9.5 for GCS0271, GCS0290 and GCS0296.

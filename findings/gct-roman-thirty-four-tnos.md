@@ -133,3 +133,7 @@ Every object has its own line in objects.csv and its positions in astrometry.csv
 
 ## Discussion
 These are candidates without orbits: four days fix the distance but not the orbit. GCS0309, the farthest, is seen in 6 exposures of F146 and in 14 of the other filters; if bound, its perihelion can lie anywhere between 28 and 58 au. Six objects are beyond 48 au, and GCS0342, at 28 au, is now closer than Neptune. GCS0312 is the weakest in the other filters (S/N 6). GCS0314, GCS0322, GCS0328, GCS0329, GCS0337 and GCS0338 lie over or beside faint fixed light in some F146 exposures, which was subtracted; the remaining exposures still show them. Roman images of the field some weeks from now would lengthen all these arcs.
+
+## Corrections
+- 2026-12-29: objects.csv now also gives the F146 S/N in the search itself (last column). The S/N 9.5 threshold applies to that number, which is 10.0 or more for every object. The other F146 S/N is a second measurement at the final positions, and it is lower than 9.5 for GCS0315.
+- 2026-12-29: the distance of GCS0315 is less certain than the others. Its single-exposure positions alone give 45.3 au with an error of 2.6 au, and 42 to 61 au when one day is left out.
