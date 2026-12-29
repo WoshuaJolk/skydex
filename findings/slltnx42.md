@@ -46,7 +46,7 @@ summary_rows:
     value: "9 positions on 5 nights, June 2021 to August 2022"
     dim: "2 oppositions · magnitude about 24.4"
   - label: MPC
-    value: "not submitted yet"
+    value: "submitted 29 December 2026"
 viewer_data:
   export_pill: "SLLTNX42 · elongated trans-Neptunian orbit · archival DECam"
   el:
@@ -92,7 +92,7 @@ known_check:
     - "Skydex positions, as of 29 December 2026"
     - "Published lists of Cerati, Giorgi and Huang et al."
   result: "No match found. The nearest unidentified detections in the MPC file are 63 arcsec away. The nearest orbital plane of a known object is 0.4° away (2025 ML398), but that orbit is very different (a 40 au, e 0.20)."
-reported_to: "Not yet submitted to the Minor Planet Center"
+reported_to: "Minor Planet Center, 9 positions sent on 29 December 2026 (submission 2026-12-29T18:39:17.183_0000CT0m), no reply on the object yet"
 ---
 
 ## Plain-language summary
