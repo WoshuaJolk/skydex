@@ -3,7 +3,7 @@ id: tic-198487336-eclipsing-binary
 name: TIC 198487336
 short_description: An eclipsing pair of stars in Draco with an orbit of 2.50 days
 claim: The star TIC 198487336 (Tmag 12.2) is an eclipsing pair with an orbit of 2.49692 days. It dims by about 11%, with a second dip of about 2% half an orbit later, in eight TESS sectors, and Gaia DR4 spectra show the brighter star moving in step with the eclipses. Automated lists had flagged the star before, but none we found calls it eclipsing with this orbit.
-claim_type: new discovery
+claim_type: confirmation
 status: candidate
 kind: eclipsing-binary
 uat: [Eclipsing binary stars, Spectroscopic binary stars, Radial velocity]
@@ -122,11 +122,12 @@ known_check:
   - ALeRCE, which sorts ZTF alerts automatically, and the TEQUILA list of varying stars in TESS images (Ogunwale et al. 2025)
   - SIMBAD, South African mirror with data to April 2026
   - Gaia DR4 eclipsing binary and two-body orbit tables, and Gaia DR3 variability tables
+  - Gaia DR4's automatic variable star classifier, in its main source table (added after first publication)
   - The whole VizieR library (Harvard copy), searched by position
   - Ogiebo Survey, every file in its repository
   - Skydex findings, by TIC number and Gaia number
   result: "Kostov et al. 2025 list the star in table 2, their automated list of about 870,000 stars with possible eclipses.
-    That table gives no period and the star was not vetted. ALeRCE sorts its ZTF alerts by computer as a periodic star, without a settled type. The alerts are ZTF18acdwast, ZTF19adakfak and ZTF19aanbnan. TEQUILA notes a brightness change at this position, with no type or period. No list we checked has it as an eclipsing star with a period. SIMBAD has no entry for it."
+    That table gives no period and the star was not vetted. Gaia DR4's automatic classifier has it as a variable star of the spotted, Sun-like kind (class SOLARLIKE), not as eclipsing. ALeRCE sorts its ZTF alerts by computer as a periodic star, without a settled type. The alerts are ZTF18acdwast, ZTF19adakfak and ZTF19aanbnan. TEQUILA notes a brightness change at this position, with no type or period. No list we checked has it as an eclipsing star with a period. SIMBAD has no entry for it."
 reported_to: Nowhere else
 ---
 
@@ -149,3 +150,7 @@ The Gaia spectra agree. The brighter star moves back and forth at 66 km/s, give 
 ## Discussion
 
 We haven't given masses, because the fainter star's lines are too weak in Gaia's spectra to follow with any confidence. The brighter star's speed comes from a simple model with one line pattern, so the true uncertainty may be a little larger than the figure given. Better spectra that show both stars, and a proper light curve model, would give good masses and sizes.
+
+## Corrections
+
+- 29th December 2026: the type of claim was changed from "new discovery" to "confirmation", because an automated list (Kostov et al. 2025) had already flagged this star as possibly eclipsing. We also added that Gaia DR4's automatic classifier has it as a different kind of variable star. The measurements haven't changed.

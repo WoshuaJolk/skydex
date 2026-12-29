@@ -2,8 +2,8 @@
 id: tic-372730144-eclipsing-binary
 name: TIC 372730144
 short_description: Two near-identical Sun-like stars in Leo Minor that eclipse each other, with a true orbit of 6.4 days
-claim: The star TIC 372730144 (Tmag 11.3) is an eclipsing pair of near-identical Sun-like stars with an orbit of 6.4060 days. It dims by about 19% every half orbit in TESS sectors 21 and 48, and Gaia DR4 spectra show the lines of both stars moving in opposite directions at about 70 km/s. An automated 2025 list had flagged the star, without a period or any follow-up.
-claim_type: new discovery
+claim: The star TIC 372730144 (Tmag 11.3) is an eclipsing pair of near-identical Sun-like stars with an orbit of 6.4060 days. It dims by about 19% every half orbit in TESS sectors 21 and 48, and Gaia DR4 spectra show the lines of both stars moving in opposite directions at about 70 km/s. Two automated lists, from Kostov et al. (2025) and Gaia DR4, had flagged the star as eclipsing, without a period or any follow-up.
+claim_type: confirmation
 status: candidate
 kind: eclipsing-binary
 uat: [Eclipsing binary stars, Spectroscopic binary stars, Radial velocity]
@@ -24,7 +24,7 @@ summary_rows:
 - {label: eclipses, value: "about 19% each", dim: "one every 3.2030 days; TESS sectors 21 and 48"}
 - {label: velocity swing, value: "K = 68 +/- 6 and 72 +/- 3 km/s", dim: 22 Gaia DR4 visits; circular orbit assumed}
 - {label: masses, value: "about 0.9 solar masses each (roughly +/- 0.1)", dim: estimates from the velocities}
-- {label: already flagged, value: Kostov et al. 2025 table 2, dim: automated and unchecked; no period given}
+- {label: already flagged, value: Kostov et al. 2025 table 2 and Gaia DR4, dim: both automated; no period given}
 viewer_data:
   export_pill: P = 6.40605 d
   plot:
@@ -119,7 +119,7 @@ reproduce:
   - {path: findings/code/tic-372730144-eclipsing-binary/velocities.csv, label: 'The velocity of each star at the Gaia visits where both could be measured'}
   data_inputs: TESS full-frame images (MAST), Gaia DR4 epoch spectra and photometry (ESA). All public.
 credit: {observed_by: NASA TESS; ESA Gaia, measured_by: 'Claude (Anthropic), from public
-    images and spectra', found_by: 'Paul Friend, with search and analysis by Claude (Anthropic); first flagged by the automated search of Kostov et al. 2025'}
+    images and spectra', found_by: 'Paul Friend, with search and analysis by Claude (Anthropic); flagged earlier by the automated search of Kostov et al. 2025 and by the Gaia DR4 variable star classifier'}
 data: {survey: NASA TESS, release: 'Full-frame images, sectors 21 and 48; Gaia DR4', usage_rules: Public
     archive data}
 known_check:
@@ -131,11 +131,12 @@ known_check:
   - ASAS-SN, ATLAS, ZTF, KELT and WISE variable star lists, and the Gavras et al. (2023) compilation
   - SIMBAD, South African mirror with data to April 2026, 2 arcminutes around the star
   - Gaia DR4 eclipsing binary and two-body orbit tables, and Gaia DR3 variability tables
+  - Gaia DR4's automatic variable star classifier, in its main source table (added after first publication)
   - Other VizieR tables with an entry at this position
   - Ogiebo Survey, every file in its repository
   - Skydex findings, by TIC number and Gaia number
   result: Kostov et al. 2025 list the star in table 2, their automated list of about 870,000 stars with possible eclipses.
-    That table gives no period and the star was not vetted. No other list we checked has it as an eclipsing star. SIMBAD has it
+    That table gives no period and the star was not vetted. Gaia DR4's automatic classifier also has it as an eclipsing star (class ECL), again with no period, and it isn't in Gaia DR4's separate table of eclipsing binaries. No other list we checked has it as an eclipsing star. SIMBAD has it
     as TYC 3000-435-1, an ordinary star with no papers.
 reported_to: Nowhere else
 ---
@@ -144,7 +145,7 @@ reported_to: Nowhere else
 
 Two stars much like the Sun, and very like each other, circle one another every 6.4 days in Leo Minor. We see the orbit almost edge-on, so each star passes in front of the other once a lap and the light drops by about a fifth, for just under four hours. Because the two dips look the same, it is easy to take the orbit for half its true length.
 
-We weren't the first to notice something here. An automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually. What we add is confirming the eclipses, working out the orbit, and seeing both stars move.
+We weren't the first to notice something here. An automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually. Gaia's own computer sorting of variable stars, released in December 2026, also marks it as eclipsing. What we add is confirming the eclipses, working out the orbit, and seeing both stars move.
 
 ## Methods
 
@@ -159,3 +160,7 @@ The spectra agree. A model with two moving stars on a 6.406-day orbit fits far b
 ## Discussion
 
 The masses assume a circular orbit and that we see it almost exactly edge-on, which the deep eclipses suggest. They come from a simple model with one star's spectrum as the pattern for both, so treat them as estimates. A dedicated set of spectra and a proper light curve model would give good masses and sizes. TESS has only seen the star in two sectors that we measured, so more eclipse timings would help too.
+
+## Corrections
+
+- 29th December 2026: the first version of this page said that Kostov et al. (2025) was the only list we checked that had this star as eclipsing. That was wrong. Gaia DR4's automatic classifier also marks it as eclipsing, without a period. Because of these two earlier flags, the type of claim was changed from "new discovery" to "confirmation". The measurements haven't changed.
