@@ -203,7 +203,7 @@ The brightness of 2008, 2009 and 2022 has a plan of its own, read by another age
 ## What would settle it
 
 - **Chandra, pointed straight at it.** That would give the place to a fraction of an arcsecond.
-- **The iron line in Suzaku's light of 2008 and 2009.** That light is public. Was the line there when the source was fainter?
+- **A long look with XMM-Newton while the source is faint.** The line [was already there in 2008 and 2009](https://skydex.org/5xmm-j174117-301637-hot-iron-line#followup-line-already-there-in-2008-and-2009), but Suzaku's light of those days is too weak to tell a dimmer source from a more hidden one.
 - **X-ray looks spread over years.** A rise and fall that repeats over months or years would speak for a pair of massive stars, a steady beat of minutes for a small star.
 - **Better infrared spectra over months.** Lines that swing back and forth would show a partner.
 - **Radio waves** that don't come from heat are typical for colliding winds.
