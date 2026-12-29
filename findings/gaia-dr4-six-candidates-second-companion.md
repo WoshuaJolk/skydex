@@ -1,7 +1,6 @@
 ---
 id: gaia-dr4-six-candidates-second-companion
 name: Six Gaia planet candidates that one companion cannot explain
-batch_count: 6
 short_description: "Six stars with a Gaia planet candidate seem to have another, more distant companion"
 claim: >-
   For 6 of 86 Gaia DR4 planet candidates with a favored orbit and Hipparcos data, no single companion fits both the Gaia
