@@ -1,0 +1,350 @@
+kind,survey_or_set,band_or_name,year,value,n
+light,SDSS,g,1999.79,18.656,1
+light,SDSS,g,2000.75,18.647,1
+light,SDSS,g,2001.72,18.626,2
+light,SDSS,g,2002.77,18.525,5
+light,SDSS,g,2003.8,18.509,2
+light,SDSS,g,2004.84,18.461,1
+light,SDSS,r,1999.79,17.422,1
+light,SDSS,r,2000.75,17.375,1
+light,SDSS,r,2001.72,17.368,2
+light,SDSS,r,2002.77,17.334,5
+light,SDSS,r,2003.8,17.313,2
+light,SDSS,r,2004.84,17.312,1
+light,SDSS,i,1999.79,16.778,1
+light,SDSS,i,2000.75,16.773,1
+light,SDSS,i,2001.72,16.763,2
+light,SDSS,i,2002.77,16.754,5
+light,SDSS,i,2003.8,16.749,2
+light,SDSS,i,2004.84,16.776,1
+light,PS1 mean 2010-2014,g,2012.85,18.538,1
+light,PS1 mean 2010-2014,r,2012.85,17.383,1
+light,PS1 mean 2010-2014,i,2012.85,16.815,1
+light,DECam,g,2013.69,18.409,3
+light,DECam,g,2016.69,18.359,2
+light,DECam,g,2017.79,18.215,2
+light,DECam,g,2018.85,18.09,1
+light,DECam,r,2013.74,17.404,3
+light,DECam,r,2016.69,17.336,2
+light,DECam,r,2017.79,17.281,2
+light,DECam,r,2018.71,17.246,1
+light,DECam,i,2013.71,16.913,3
+light,DECam,i,2016.65,16.843,1
+light,DECam,i,2017.79,16.804,2
+light,DECam,i,2018.71,16.783,1
+light,ZTF,g,2018.69,18.156,50
+light,ZTF,g,2019.64,18.081,51
+light,ZTF,g,2020.75,18.016,86
+light,ZTF,g,2021.63,17.87,65
+light,ZTF,g,2022.67,17.829,61
+light,ZTF,g,2023.66,17.797,51
+light,ZTF,g,2024.72,17.706,51
+light,ZTF,g,2025.58,17.653,96
+light,ZTF,r,2018.72,17.155,60
+light,ZTF,r,2019.71,17.117,69
+light,ZTF,r,2020.84,17.093,135
+light,ZTF,r,2021.62,17.054,73
+light,ZTF,r,2022.7,17.035,63
+light,ZTF,r,2023.78,17.038,72
+light,ZTF,r,2024.69,17.009,57
+light,ZTF,r,2025.59,16.984,74
+light,ZTF,i,2018.7,16.7,13
+light,ZTF,i,2019.7,16.673,10
+light,ZTF,i,2021.66,16.664,35
+light,ZTF,i,2022.67,16.672,33
+light,ZTF,i,2023.69,16.686,35
+light,ZTF,i,2024.55,16.686,10
+light,ZTF,i,2025.57,16.672,28
+light,ZTF alerts,g,2026.66,17.649,123
+light,ZTF alerts,r,2026.59,16.986,36
+light,WISE,W1,2010.39,12.652,12
+light,WISE,W1,2010.89,12.642,11
+light,WISE,W1,2014.4,12.669,11
+light,WISE,W1,2014.89,12.653,13
+light,WISE,W1,2015.39,12.668,14
+light,WISE,W1,2015.88,12.653,13
+light,WISE,W1,2016.39,12.666,14
+light,WISE,W1,2016.87,12.652,9
+light,WISE,W1,2017.4,12.655,11
+light,WISE,W1,2017.85,12.658,11
+light,WISE,W1,2018.39,12.678,12
+light,WISE,W1,2018.84,12.658,12
+light,WISE,W1,2019.39,12.659,18
+light,WISE,W1,2019.84,12.657,14
+light,WISE,W1,2020.4,12.664,11
+light,WISE,W1,2020.84,12.66,11
+light,WISE,W1,2021.39,12.68,12
+light,WISE,W1,2021.84,12.653,11
+light,WISE,W1,2022.4,12.653,14
+light,WISE,W1,2022.84,12.657,19
+light,WISE,W1,2023.39,12.651,13
+light,WISE,W1,2023.84,12.651,13
+light,WISE,W1,2024.39,12.679,14
+g-r change,bright,SDSS J121826.08+110505.3,,-0.03,
+g-r change,bright,SDSS J135817.59+575204.5,,0.062,
+g-r change,bright,SDSS J122511.16+141708.8,,0.018,
+g-r change,bright,SDSS J153901.53+220620.1,,-0.032,
+g-r change,bright,SDSS J121841.00+501535.8,,-0.032,
+g-r change,bright,SDSS J105059.20+352539.9,,0.063,
+g-r change,bright,SDSS J002610.61+093405.7,,0.006,
+g-r change,bright,SDSS J083836.46+293325.0,,0.024,
+g-r change,bright,SDSS J023521.86-083229.3,,-0.022,
+g-r change,bright,SDSS J170819.79+614207.2,,-0.005,
+g-r change,bright,SDSS J103135.98+480914.7,,0.023,
+g-r change,bright,SDSS J092109.30+141601.9,,-0.028,
+g-r change,bright,SDSS J100120.69+555355.6,,-0.025,
+g-r change,bright,SDSS J131023.01+385340.5,,-0.289,
+g-r change,bright,SDSS J091145.03+145556.8,,-0.014,
+g-r change,bright,SDSS J103236.84-010610.9,,-0.003,
+g-r change,bright,SDSS J113809.94+663713.3,,0.015,
+g-r change,bright,SDSS J103527.46+495827.7,,-0.065,
+g-r change,bright,SDSS J155230.85+092709.3,,0.01,
+g-r change,bright,SDSS J100533.41+055128.6,,0.1,
+g-r change,bright,SDSS J230609.22+000844.1,,-0.009,
+g-r change,bright,SDSS J123639.80+524843.5,,0.058,
+g-r change,bright,SDSS J121016.12+001204.9,,0.037,
+g-r change,bright,SDSS J074505.92+261409.7,,-0.159,
+g-r change,bright,SDSS J105440.83+273306.4,,-0.037,
+g-r change,bright,SDSS J142310.50+093357.1,,-0.0,
+g-r change,bright,SDSS J100120.83+555349.6,,-0.067,
+g-r change,bright,SDSS J033001.64-071828.5,,-0.028,
+g-r change,bright,SDSS J092332.32+574557.3,,0.012,
+g-r change,bright,SDSS J090824.14+033929.8,,-0.04,
+g-r change,bright,SDSS J130313.02+281107.7,,-0.046,
+g-r change,bright,SDSS J091208.82+065343.6,,-0.006,
+g-r change,bright,SDSS J013235.29-002704.8,,0.066,
+g-r change,bright,SDSS J092712.31+124458.9,,0.057,
+g-r change,bright,SDSS J172314.14+654746.1,,-0.015,
+g-r change,bright,SDSS J094803.01+522210.8,,-0.019,
+g-r change,bright,SDSS J114842.91+352052.9,,0.017,
+g-r change,bright,SDSS J102457.43-001742.1,,0.101,
+g-r change,bright,SDSS J100033.84+132410.8,,-0.015,
+g-r change,bright,SDSS J080630.29+144242.4,,-0.029,
+g-r change,bright,SDSS J080226.44+513403.0,,-0.044,
+g-r change,bright,SDSS J122829.08+204340.9,,0.021,
+g-r change,bright,SDSS J105250.06+335504.9,,0.052,
+g-r change,bright,SDSS J102016.96+174314.3,,-0.071,
+g-r change,bright,SDSS J102356.43+251240.9,,-0.002,
+g-r change,bright,SDSS J233112.65-100758.0,,-0.017,
+g-r change,bright,SDSS J144052.94+061016.1,,0.015,
+g-r change,bright,SDSS J124557.77+223205.3,,0.024,
+g-r change,bright,SDSS J114107.44+522818.6,,-0.029,
+g-r change,bright,SDSS J145147.40-012735.2,,0.065,
+g-r change,bright,SDSS J114412.46-013454.6,,-0.092,
+g-r change,bright,SDSS J234403.11+003804.1,,-0.006,
+g-r change,bright,SDSS J124244.37+624659.1,,-0.04,
+g-r change,bright,SDSS J145141.02+194328.4,,0.023,
+g-r change,bright,SDSS J172046.37+353412.9,,0.026,
+g-r change,bright,SDSS J135150.48-000738.9,,-0.041,
+g-r change,bright,SDSS J092929.91+071105.9,,-0.006,
+g-r change,bright,SDSS J154600.53+510357.9,,0.046,
+g-r change,bright,SDSS J161136.57+152054.5,,-0.003,
+g-r change,bright,SDSS J074011.65+253728.1,,-0.005,
+g-r change,bright,SDSS J152843.91+520517.7,,-0.052,
+g-r change,bright,SDSS J003648.12+315114.3,,-0.032,
+g-r change,bright,SDSS J090603.63+194142.2,,0.042,
+g-r change,bright,SDSS J020652.01+030241.7,,-0.004,
+g-r change,bright,SDSS J161902.49+303051.6,,0.069,
+g-r change,bright,SDSS J083220.08+243100.5,,-0.017,
+g-r change,bright,SDSS J100334.72+050232.0,,-0.07,
+g-r change,bright,SDSS J123317.75+103538.1,,0.009,
+g-r change,bright,SDSS J091511.03+201248.3,,-0.028,
+g-r change,bright,SDSS J151509.11+592824.8,,-0.001,
+g-r change,bright,SDSS J232324.82+004416.3,,0.115,
+g-r change,bright,SDSS J110820.86+633808.4,,-0.054,
+g-r change,bright,SDSS J135218.49+224708.9,,0.018,
+g-r change,bright,SDSS J234442.95-001339.5,,0.055,
+g-r change,bright,SDSS J084501.35+125113.8,,-0.073,
+g-r change,bright,SDSS J080501.15+523701.5,,0.032,
+g-r change,bright,SDSS J130100.86+281944.7,,0.133,
+g-r change,bright,SDSS J074527.42+222453.3,,0.068,
+g-r change,bright,SDSS J132848.89+372959.7,,0.02,
+g-r change,bright,SDSS J220302.02-090808.6,,-0.004,
+g-r change,bright,SDSS J235527.68+150938.0,,0.01,
+g-r change,bright,SDSS J115651.57+050335.6,,0.058,
+g-r change,bright,SDSS J223045.88+030918.6,,0.035,
+g-r change,bright,SDSS J095847.88+690532.7,,-0.083,
+g-r change,bright,SDSS J133731.25+055531.5,,0.001,
+g-r change,bright,SDSS J145848.67+624526.8,,0.091,
+g-r change,bright,SDSS J144358.61+633226.4,,0.011,
+g-r change,bright,SDSS J101515.63+015853.3,,-0.051,
+g-r change,bright,SDSS J132843.42+015119.5,,0.012,
+g-r change,bright,SDSS J133934.12+444931.3,,0.029,
+g-r change,bright,SDSS J134301.41+215436.8,,-0.025,
+g-r change,bright,SDSS J163013.57+375821.7,,0.026,
+g-r change,bright,SDSS J155158.20+580644.4,,0.052,
+g-r change,bright,SDSS J095002.88+185005.9,,-0.002,
+g-r change,bright,SDSS J095216.52+204316.5,,-0.008,
+g-r change,bright,SDSS J125325.12+570115.5,,-0.003,
+g-r change,bright,SDSS J084205.09+183540.9,,-0.014,
+g-r change,bright,SDSS J003413.04-010026.9,,0.043,
+g-r change,bright,SDSS J123116.40+120023.8,,0.154,
+g-r change,bright,SDSS J123647.71+060048.4,,0.007,
+g-r change,bright,SDSS J142059.13+081136.8,,-0.007,
+g-r change,bright,SDSS J232925.18-100722.4,,-0.041,
+g-r change,bright,SDSS J150648.33+184443.4,,-0.075,
+g-r change,bright,SDSS J135919.95+271622.6,,-0.131,
+g-r change,bright,SDSS J225128.49+140146.1,,-0.007,
+g-r change,bright,SDSS J094636.86+323949.5,,-0.021,
+g-r change,bright,SDSS J093113.54+052421.6,,0.049,
+g-r change,bright,SDSS J135805.64+510307.4,,-0.037,
+g-r change,bright,SDSS J132459.46+050852.4,,-0.003,
+g-r change,bright,SDSS J102030.95+072001.8,,-0.021,
+g-r change,bright,SDSS J120702.41+592853.1,,-0.175,
+g-r change,bright,SDSS J152800.28+535223.7,,0.023,
+g-r change,faint,SDSS J140657.73+162049.6,,-0.081,
+g-r change,faint,SDSS J074912.53+300151.5,,0.197,
+g-r change,faint,SDSS J145629.77+313925.7,,0.034,
+g-r change,faint,SDSS J102738.99+032059.5,,0.016,
+g-r change,faint,SDSS J124441.09+221835.0,,0.114,
+g-r change,faint,SDSS J120627.62+002335.4,,0.045,
+g-r change,faint,SDSS J113914.30+291205.9,,-0.075,
+g-r change,faint,SDSS J114957.57-010634.4,,-0.026,
+g-r change,faint,SDSS J083136.90+035415.2,,-0.022,
+g-r change,faint,SDSS J081511.22+171450.3,,0.054,
+g-r change,faint,SDSS J135722.05+224854.5,,0.048,
+g-r change,faint,SDSS J074534.16+195115.7,,-0.016,
+g-r change,faint,SDSS J152126.50+150336.0,,0.016,
+g-r change,faint,SDSS J152817.09+320641.7,,0.069,
+g-r change,faint,SDSS J142556.38-001818.7,,-0.003,
+g-r change,faint,SDSS J154100.47+271555.0,,0.054,
+g-r change,faint,SDSS J134610.06+164951.2,,-0.009,
+g-r change,faint,SDSS J142259.61+281809.2,,-0.087,
+g-r change,faint,SDSS J151405.53+303153.0,,0.022,
+g-r change,faint,SDSS J120958.08+154224.7,,0.022,
+g-r change,faint,SDSS J140923.89+194405.5,,-0.201,
+g-r change,faint,SDSS J135335.94+210948.9,,-0.067,
+g-r change,faint,SDSS J122652.01-001159.5,,-0.014,
+g-r change,faint,SDSS J102421.69+112143.8,,0.017,
+g-r change,faint,SDSS J090005.54+035532.9,,0.1,
+g-r change,faint,SDSS J142454.28+262307.2,,-0.018,
+g-r change,faint,SDSS J124315.43+233121.9,,0.075,
+g-r change,faint,SDSS J133501.26+250827.1,,-0.1,
+g-r change,faint,SDSS J121623.25+151103.9,,0.036,
+g-r change,faint,SDSS J131237.92+085010.2,,-0.023,
+g-r change,faint,SDSS J131449.42+022505.4,,-0.068,
+g-r change,faint,SDSS J111744.69+264222.8,,-0.013,
+g-r change,faint,SDSS J122848.02+151018.4,,0.009,
+g-r change,faint,SDSS J120927.22+224259.0,,0.084,
+g-r change,faint,SDSS J130537.33+283007.0,,0.033,
+g-r change,faint,SDSS J091705.20-000043.7,,-0.031,
+g-r change,faint,SDSS J090121.17+125033.1,,-0.029,
+g-r change,faint,SDSS J155419.47+324605.1,,-0.014,
+g-r change,faint,SDSS J135726.39+250447.5,,-0.035,
+g-r change,faint,SDSS J104225.63+035539.1,,0.001,
+g-r change,faint,SDSS J105507.35+175619.0,,0.048,
+g-r change,faint,SDSS J133113.33-024712.1,,0.018,
+g-r change,faint,SDSS J095511.63+262817.0,,0.034,
+g-r change,faint,SDSS J120059.70+313900.0,,-0.021,
+g-r change,faint,SDSS J105855.33+081350.7,,-0.049,
+g-r change,faint,SDSS J115658.85+005555.4,,-0.063,
+g-r change,faint,SDSS J105422.47+033719.3,,0.003,
+g-r change,faint,SDSS J150958.51+065019.5,,0.037,
+g-r change,faint,SDSS J135233.94+203326.4,,0.083,
+g-r change,faint,SDSS J140153.86+302034.8,,-0.014,
+g-r change,faint,SDSS J125017.39+092859.9,,0.051,
+g-r change,faint,SDSS J115231.21+223657.8,,0.145,
+g-r change,faint,SDSS J132948.52-020028.3,,0.032,
+g-r change,faint,SDSS J140205.44+194106.4,,-0.124,
+g-r change,faint,SDSS J142553.55+201010.1,,-0.031,
+g-r change,faint,SDSS J151458.10+230633.4,,-0.138,
+g-r change,faint,SDSS J134110.21+311652.6,,-0.098,
+g-r change,faint,SDSS J112650.28+175119.0,,-0.008,
+g-r change,faint,SDSS J143736.83+142715.9,,0.009,
+g-r change,faint,SDSS J104637.30+075318.7,,-0.021,
+g-r change,faint,SDSS J143038.26+315917.4,,0.104,
+g-r change,faint,SDSS J131006.87+010427.3,,-0.041,
+g-r change,faint,SDSS J160353.04+264515.9,,0.039,
+g-r change,faint,SDSS J114351.58+153709.2,,-0.063,
+g-r change,faint,SDSS J120420.07+170900.4,,-0.032,
+g-r change,faint,SDSS J130159.82+231914.3,,0.063,
+g-r change,faint,SDSS J141354.40+262339.7,,-0.025,
+g-r change,faint,SDSS J122855.62+162754.3,,-0.104,
+g-r change,faint,SDSS J144014.96+044116.6,,0.021,
+g-r change,faint,SDSS J103757.30+321629.8,,0.053,
+g-r change,faint,SDSS J155028.12+040041.3,,0.013,
+g-r change,faint,SDSS J100719.31+030554.5,,-0.009,
+g-r change,faint,SDSS J105641.07+342059.2,,-0.138,
+g-r change,faint,SDSS J112609.48-011944.1,,-0.054,
+g-r change,faint,SDSS J094053.92+032442.7,,0.035,
+g-r change,faint,SDSS J144945.77+013401.1,,-0.013,
+g-r change,faint,SDSS J120247.90+174034.4,,0.017,
+g-r change,faint,SDSS J133656.88+272542.4,,0.231,
+g-r change,faint,SDSS J095353.11+035318.8,,-0.022,
+g-r change,faint,SDSS J121737.82+053852.2,,-0.091,
+g-r change,faint,SDSS J153108.78+160140.7,,0.025,
+g-r change,faint,SDSS J115431.67+221127.2,,0.008,
+g-r change,faint,SDSS J122334.81+090234.4,,-0.087,
+g-r change,faint,SDSS J075602.82+124043.1,,0.004,
+g-r change,faint,SDSS J131206.42+040806.3,,-0.093,
+g-r change,faint,SDSS J125408.66-001947.4,,0.021,
+g-r change,faint,SDSS J110621.87+140654.6,,-0.037,
+g-r change,faint,SDSS J103321.21+014223.0,,0.018,
+g-r change,faint,SDSS J112848.34+080106.8,,-0.078,
+g-r change,faint,SDSS J101148.97+020732.0,,0.018,
+g-r change,faint,SDSS J081954.82+345624.2,,0.002,
+g-r change,faint,SDSS J112100.85+180557.7,,-0.301,
+g-r change,faint,SDSS J160753.48+152211.8,,-0.103,
+g-r change,faint,SDSS J120107.76+250553.8,,0.047,
+g-r change,faint,SDSS J095224.34+082229.3,,-0.015,
+g-r change,faint,SDSS J090014.15+232109.6,,-0.015,
+g-r change,faint,SDSS J135004.01+110703.3,,0.01,
+g-r change,faint,SDSS J102257.90+004910.5,,-0.089,
+g-r change,faint,SDSS J145152.17+285937.7,,0.054,
+g-r change,faint,SDSS J151656.19+105338.4,,0.101,
+g-r change,faint,SDSS J102010.25+253718.6,,-0.055,
+g-r change,faint,SDSS J155211.33+231223.7,,-0.269,
+g-r change,faint,SDSS J153522.25+292453.0,,0.066,
+g-r change,faint,SDSS J112056.63+215053.9,,0.078,
+g-r change,faint,SDSS J125707.64+111726.8,,-0.018,
+g-r change,faint,SDSS J120005.85+144511.6,,-0.052,
+g-r change,faint,SDSS J160502.82+252420.4,,-0.046,
+g-r change,faint,SDSS J141550.37+314350.4,,-0.151,
+g-r change,faint,SDSS J135643.24+342839.4,,-0.182,
+g-r change,faint,SDSS J155151.14-010031.9,,-0.021,
+g-r change,faint,SDSS J111447.95+145136.3,,-0.112,
+g-r change,faint,SDSS J093611.75+052251.5,,0.012,
+g-r change,faint,SDSS J095522.77+085755.4,,0.016,
+g-r change,faint,SDSS J085457.96+024908.5,,0.154,
+g-r change,faint,SDSS J101311.17+202523.8,,0.021,
+g-r change,faint,SDSS J160845.18-005615.4,,-0.075,
+g-r change,faint,SDSS J125339.33+330618.4,,0.026,
+g-r change,faint,SDSS J133919.23+044217.0,,-0.181,
+g-r change,faint,SDSS J075212.74+191032.0,,0.021,
+g-r change,faint,SDSS J135135.42+014500.1,,-0.134,
+g-r change,faint,SDSS J084216.30+064324.1,,0.139,
+g-r change,faint,SDSS J092522.86+040603.7,,0.023,
+g-r change,faint,SDSS J090635.64-000435.8,,-0.034,
+g-r change,faint,SDSS J133325.04+182035.0,,-0.01,
+g-r change,faint,SDSS J092002.23+061803.2,,-0.043,
+g-r change,faint,SDSS J141243.21+281230.6,,0.081,
+g-r change,faint,SDSS J080025.10+160518.0,,-0.015,
+g-r change,faint,SDSS J123048.63+071349.6,,0.034,
+g-r change,faint,SDSS J123532.50+135026.8,,0.008,
+g-r change,faint,SDSS J124325.65+041757.9,,0.054,
+g-r change,faint,SDSS J142120.12+330316.3,,-0.04,
+g-r change,faint,SDSS J134422.96+194205.9,,-0.128,
+g-r change,faint,SDSS J102509.39+101612.2,,0.013,
+g-r change,faint,SDSS J101145.08+061105.7,,-0.19,
+g-r change,faint,SDSS J144957.84+195852.4,,-0.045,
+g-r change,faint,SDSS J101118.45+055731.4,,0.012,
+g-r change,faint,SDSS J131802.01+262830.3,,-0.03,
+g-r change,faint,SDSS J133024.60-022940.4,,-0.005,
+g-r change,faint,SDSS J134938.86+130345.7,,0.033,
+g-r change,faint,SDSS J140505.61-030052.4,,0.065,
+g-r change,faint,SDSS J103707.28-005635.8,,-0.012,
+g-r change,faint,SDSS J153112.98+091138.7,,-0.022,
+g-r change,faint,SDSS J113245.62+003427.7,,-0.011,
+g-r change,faint,SDSS J113235.64+340428.3,,0.021,
+g-r change,faint,SDSS J105421.90+212131.2,,0.08,
+g-r change,faint,SDSS J101734.17+084936.6,,0.015,
+g-r change,faint,SDSS J081710.06+080940.0,,0.015,
+g-r change,faint,SDSS J154610.44+343758.5,,0.147,
+g-r change,faint,SDSS J125515.95-032237.4,,-0.014,
+g-r change,faint,SDSS J143556.61+172934.6,,0.027,
+g-r change,faint,SDSS J133343.17+135653.3,,0.055,
+g-r change,faint,SDSS J095556.37+061642.4,,0.09,
+g-r change,faint,SDSS J112334.18+335037.1,,-0.014,
+g-r change,faint,SDSS J113248.27+000155.7,,0.103,
+g-r change,faint,SDSS J083649.05+301114.2,,0.006,
+g-r change,faint,SDSS J105435.64+101816.3,,-0.006,

@@ -1,0 +1,238 @@
+{
+ "break_depth_2000-09-01": 0.666,
+ "  random_error_2000-09-01": 0.005,
+ "  slope_above_break_2000-09-01": -0.345,
+ "break_depth_2010-10-11": 0.573,
+ "  random_error_2010-10-11": 0.003,
+ "  slope_above_break_2010-10-11": -0.32,
+ "break_depth_2017-10-14": 0.484,
+ "  random_error_2017-10-14": 0.002,
+ "  slope_above_break_2017-10-14": -0.341,
+ "break_depth_2021-10-03": 0.175,
+ "  random_error_2021-10-03": 0.002,
+ "  slope_above_break_2021-10-03": -0.342,
+ "break_depth_2021-10-20": 0.173,
+ "  random_error_2021-10-20": 0.003,
+ "  slope_above_break_2021-10-20": -0.364,
+ "break_depth_2021_mean": 0.174,
+ "change_of_break_depth_2000_to_2021": -0.493,
+ "flux_ratio_2021-10-03_to_2000_at_1700_2500_A": 2.155,
+ "flux_ratio_2021-10-03_to_2000_at_3150_3900_A": 1.078,
+ "flux_ratio_2021-10-20_to_2000_at_1700_2500_A": 2.121,
+ "flux_ratio_2021-10-20_to_2000_at_3150_3900_A": 1.029,
+ "g_1999_2000": 18.651,
+ "g_2004": 18.461,
+ "g_2010_2014_PS1": 18.538,
+ "g_2025": 17.653,
+ "g_change_1999_2000_to_2025": -0.999,
+ "r_1999_2000": 17.399,
+ "r_2004": 17.312,
+ "r_2010_2014_PS1": 17.383,
+ "r_2025": 16.984,
+ "r_change_1999_2000_to_2025": -0.415,
+ "i_1999_2000": 16.775,
+ "i_2004": 16.776,
+ "i_2010_2014_PS1": 16.815,
+ "i_2025": 16.672,
+ "i_change_1999_2000_to_2025": -0.104,
+ "ZTF_g_seasons": [
+  [
+   2018,
+   18.156
+  ],
+  [
+   2019,
+   18.081
+  ],
+  [
+   2020,
+   18.016
+  ],
+  [
+   2021,
+   17.87
+  ],
+  [
+   2022,
+   17.829
+  ],
+  [
+   2023,
+   17.797
+  ],
+  [
+   2024,
+   17.706
+  ],
+  [
+   2025,
+   17.653
+  ]
+ ],
+ "brighter_in_g_every_season_2018_2025": true,
+ "ZTF_alerts_minus_light_curve_same_exposure_g": {
+  "n": 298,
+  "median": -0.002,
+  "scatter": 0.015
+ },
+ "g_2026_alerts": 17.649,
+ "  points_and_change_since_2025_g": [
+  123,
+  -0.004
+ ],
+ "ZTF_alerts_minus_light_curve_same_exposure_r": {
+  "n": 67,
+  "median": 0.005,
+  "scatter": 0.011
+ },
+ "r_2026_alerts": 16.986,
+ "  points_and_change_since_2025_r": [
+  36,
+  0.002
+ ],
+ "last_alert_mjd": 61393.131,
+ "W1_half_year_means": 23,
+ "W1_first_last_year": [
+  2010.4,
+  2024.4
+ ],
+ "W1_scatter_of_means": 0.01,
+ "W1_largest_minus_smallest": 0.038,
+ "J2204_change_g_r_i_ZTF": [
+  -0.459,
+  -0.125,
+  -0.012
+ ],
+ "J2204_change_of_g_minus_r": -0.334,
+ "stars_nearby_g_changes": [
+  -0.004,
+  -0.008,
+  -0.012,
+  -0.002
+ ],
+ "stars_nearby_r_changes": [
+  -0.003,
+  -0.001,
+  -0.002,
+  -0.0
+ ],
+ "stars_nearby_i_changes": [
+  -0.007,
+  0.003,
+  -0.013,
+  0.0
+ ],
+ "nearest_other_ZTF_source_arcsec": 21.8,
+ "bright_quasars": 112,
+ "  bright_z_range": [
+  1.201,
+  1.499
+ ],
+ "  bright_i_range": [
+  16.512,
+  17.058
+ ],
+ "  bright_95_percent_within": 0.149,
+ "  bright_largest": [
+  [
+   "SDSS J123639.80+524843.5",
+   -0.198
+  ],
+  [
+   "SDSS J144052.94+061016.1",
+   -0.179
+  ],
+  [
+   "SDSS J120932.25+004555.9",
+   -0.157
+  ],
+  [
+   "SDSS J100120.83+555349.6",
+   -0.149
+  ]
+ ],
+ "faint_quasars": 156,
+ "  faint_z_range": [
+  1.1,
+  1.525
+ ],
+ "  faint_i_range": [
+  17.601,
+  19.398
+ ],
+ "  faint_95_percent_within": 0.171,
+ "  faint_largest": [
+  [
+   "SDSS J120627.62+002335.4",
+   -1.203
+  ],
+  [
+   "SDSS J084526.06+010332.2",
+   -0.731
+  ],
+  [
+   "SDSS J103038.91+023429.2",
+   -0.218
+  ],
+  [
+   "SDSS J104225.63+035539.1",
+   -0.215
+  ]
+ ],
+ "quasars_that_changed_g_minus_r_as_much": "0 of 268",
+ "ratio_i_to_g_change_quasars_with_g_change_over_0.15": {
+  "n": 29,
+  "median": 0.756,
+  "p16_p84": [
+   0.595,
+   0.901
+  ]
+ },
+ "ratio_i_to_g_change_J2204": 0.027,
+ "bright_spectra": 74,
+ "  bright_changed_more_than_J2204": 0,
+ "faint_spectra": 133,
+ "  faint_changed_more_than_J2204": 2,
+ "MgII_BAL_spectra": 48,
+ "  MgII_BAL_95_percent_within": 0.773,
+ "  MgII_BAL_changed_more_than_J2204": 4,
+ "  MgII_BAL_largest": [
+  [
+   "SDSS J120627.62+002335.3",
+   -1.165
+  ],
+  [
+   "SDSS J073751.16+321327.1",
+   -0.934
+  ],
+  [
+   "SDSS J145729.62+042655.7",
+   0.788
+  ],
+  [
+   "SDSS J084526.06+010332.2",
+   -0.746
+  ]
+ ],
+ "slope_above_break_95_percent_of_ordinary_within": 0.11,
+ "slope_above_break_change_J2204": -0.008,
+ "break_depth_of_ordinary_quasars_median_DESI": -0.49,
+ "  their_5_to_95_percent": [
+  -0.657,
+  -0.338
+ ],
+ "J2204_excess_over_ordinary_2000_and_2021": [
+  1.156,
+  0.664
+ ],
+ "light_at_2350_A_against_ordinary_2000_and_2021": [
+  0.345,
+  0.543
+ ],
+ "DECam_change_2013_to_2018_g_i": [
+  -0.319,
+  -0.13
+ ],
+ "i_change_expected_from_g_change_SMC": -0.607,
+ "i_change_expected_from_g_change_Milky_Way": -0.574
+}
