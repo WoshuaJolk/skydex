@@ -1,4 +1,5 @@
-"""Counts the falls and rises again from the attached visits, and works out what chance does.
+"""Part 1: averages the change of 38 dusty stars in ten years, one vote for each star (ten_years.csv).
+Part 2: counts the falls and rises again from the attached visits (visits.csv), and works out what chance does.
 Plain Python 3, no packages.   usage: python3 recount.py   (about 20 seconds; the last part plants invented fades)"""
 import csv, math, os, random
 
@@ -50,17 +51,70 @@ def line(name, count):
     print("  %-46s falls %4d  rises %4d  skew %+.2f  by lot %4.1f of 100, only toward falls %4.1f" % (name, falls, rises, skew(rises, falls), both, down))
 
 
+def average(stars):
+    """Average change, its error, and how much the stars really differ. Each star weighs 1 / (its error squared + the difference
+    between stars squared). That difference is the one of 101 values that fits the stars best (restricted likelihood)."""
+    best = None
+    for u in [0.0] + [0.3 * (100 / 0.3) ** (i / 99) for i in range(100)]:  # percent
+        w = [1 / (e * e + u * u) for _, e in stars]
+        m = sum(a * b for a, (b, _) in zip(w, stars)) / sum(w)
+        fit = -0.5 * (sum(a * (b - m) ** 2 - math.log(a) for a, (b, _) in zip(w, stars)) + math.log(sum(w)))
+        if best is None or fit > best[0]:
+            best = fit, m, sum(w) ** -0.5, u
+    return best[1:]
+
+
+def ten_years():
+    T = list(csv.DictReader(open(os.path.join(HERE, "ten_years.csv"), newline="")))
+    for r in T:
+        r["b"], r["e"] = float(r["change_percent"]), float(r["error_percent"])
+    say = lambda name, part: print("  %-46s %2d stars  %+.1f +- %.1f" % ((name, len(part)) + average([(r["b"], r["e"]) for r in part])[:2]))
+    print("Change of all light at 3.4 micrometers in ten years, percent")
+    say("all", T)
+    m, s, u = average([(r["b"], r["e"]) for r in T])
+    print("  range (95 in 100) %+.1f to %+.1f; the stars really differ by about %.0f percent" % (m - 1.96 * s, m + 1.96 * s, u))
+    say("the sharpest measurements", [r for r in T if r["sharp"] == "yes"])
+    pull = sorted(T, key=lambda r: abs(r["b"] - m) / (r["e"] ** 2 + u * u))
+    say("without the three that pull the average hardest", pull[:-3])
+    print("    these three: " + ", ".join("%s %+.0f +- %.0f" % (r["star"], r["b"], r["e"]) for r in pull[-3:]))
+    say("with gas", [r for r in T if r["gas"] == "yes"])
+    say("without gas", [r for r in T if r["gas"] != "yes"])
+    say("without a close neighbor", [r for r in T if r["close_neighbor"] != "yes"])
+    sure = [r for r in T if abs(r["b"]) > 3 * r["e"]]
+    print("  fainter %d, brighter %d; by more than three errors: fainter %d, brighter %d" % (sum(r["b"] < 0 for r in T), sum(r["b"] > 0 for r in T), sum(r["b"] < 0 for r in sure), sum(r["b"] > 0 for r in sure)))
+
+
 if __name__ == "__main__":
+    ten_years()
     L = load()
-    print("Paper: falls %d, rises %d, skew %+.2f" % (PAPER_FALLS, PAPER_RISES, skew(PAPER_RISES, PAPER_FALLS)))
+    print("\nCount of falls and rises\nPaper: falls %d, rises %d, skew %+.2f" % (PAPER_FALLS, PAPER_RISES, skew(PAPER_RISES, PAPER_FALLS)))
     print("  its skew with one star left out runs from -0.53 to -0.22, so its error is at least %.2f" % math.sqrt(50 / 51 * (0.15**2 + 0.16**2)))
     print("\nOur count, 51 stars")
     N = {n: pairs(v) for n, v in L.items()}
-    line("error from the scatter (the one we chose)", list(N.values()))
-    line("error from the single exposures", [pairs(v, error=lambda x: x[2]) for v in L.values()])
-    line("the larger of both", [pairs(v, error=lambda x: max(x[2], x[3])) for v in L.values()])
-    line("error from the scatter, camera drift taken out", [pairs(v, 4, lambda x: x[5]) for v in L.values()])
+    # Six readings of the error. NASA's correction multiplies light and error of a visit by the same factor, x[4] / x[1].
+    SIX = {"error from the scatter (the one we chose)": (1, lambda x: x[3]), "error from the single exposures": (1, lambda x: x[2]), "the larger of both": (1, lambda x: max(x[2], x[3]))}
+    SIX.update({"scatter, camera drift taken out": (4, lambda x: x[5]), "exposures, camera drift taken out": (4, lambda x: x[2] * x[4] / x[1]), "larger of both, camera drift taken out": (4, lambda x: max(x[2] * x[4] / x[1], x[5]))})
+    P = {k: {n: pairs(v, *way) for n, v in L.items()} for k, way in SIX.items()}
+    for k in SIX:
+        line(k, list(P[k].values()))
     line("without the visits of 2010 and 2011", [pairs([x for x in v if x[0] > 56000]) for v in L.values()])
+
+    magnitude = {r["star"]: float(r["magnitude"]) for r in csv.DictReader(open(os.path.join(HERE, "stars.csv"), newline=""))}
+    faint = [n for n in L if magnitude[n] >= 16]
+    print("\nJoined with the pictures of 2010 and 2011, stars at magnitude 16 or fainter seem to brighten")
+    line("only these %d" % len(faint), [N[n] for n in faint])
+    joined = sum(b[1] - a[1] > 3 * math.hypot(a[3], b[3]) for n in faint for a in L[n] for b in L[n] if a[0] < 56000 < b[0])
+    print("  of their rises %d join an early picture with a later one" % joined)
+    print("\nWhat is left without them. A drift of the later pictures toward falls is still in here")
+    for k, way in SIX.items():
+        line(k, [P[k][n] for n in L if magnitude[n] < 16])
+    chances = lambda f: " ".join("%.0f" % by_lot([r - q for r, q in f(k, way)])[0] for k, way in SIX.items())
+    print("By lot, of 100, in the same six readings")
+    print("  with the line at magnitude 16.1:              ", chances(lambda k, way: [P[k][n] for n in L if magnitude[n] < 16.1]))
+    print("  line at 16, and without 2010 and 2011:        ", chances(lambda k, way: [pairs([x for x in L[n] if x[0] > 56000], *way) for n in L if magnitude[n] < 16]))
+    factors = [(x[0], x[4] / x[1]) for v in L.values() for x in v if x[0] > 56000]
+    mx, my = (sum(x[i] for x in factors) / len(factors) for i in (0, 1))
+    print("NASA's correction takes %.1f percent in ten years out of the later pictures" % (365250 * sum((d - mx) * (c - my) for d, c in factors) / sum((d - mx) ** 2 for d, c in factors)))
 
     U, D = sum(c[0] for c in N.values()), sum(c[1] for c in N.values())
     one_out = [skew(U - r, D - f) for r, f in N.values()]
@@ -89,6 +143,16 @@ if __name__ == "__main__":
     extra = (PAPER_FALLS - D) - (PAPER_RISES - U)
     for k in (1, 2, 4, 5):
         print("  their %d extra falls put on %d of the nearly lost stars: by lot %.0f of 100, only toward falls %.0f" % ((extra, k) + by_lot([r - f - (extra / k if n in weak[:k] else 0) for n, (r, f) in M.items()])))
+    print("  the same without the pairs of the faint stars, by lot, of 100, in the six readings")
+    for part in (weak[2:3], weak[2:4], weak[2:], weak):
+        out = []
+        for k in SIX:
+            rises, falls = sum(c[0] for c in P[k].values()), sum(c[1] for c in P[k].values())
+            lean = {n: r - f for n, (r, f) in P[k].items() if n not in faint}
+            for n in part:
+                lean[n] = lean.get(n, 0) - ((PAPER_FALLS - falls) - (PAPER_RISES - rises)) / len(part)
+            out.append(by_lot(list(lean.values()))[0])
+        print("    put on %d: " % len(part) + " ".join("%.1f" % x for x in out))
 
     print("\nInvented fades of all light, each star first turned around by lot (200 tries each)")
     for fade in (0.0, 0.05, 0.10):
