@@ -1,0 +1,58 @@
+{
+ "sectors": 9,
+ "east_arcsec": 0.2,
+ "east_error": 1.5,
+ "north_arcsec": 0.4,
+ "north_error": 1.7,
+ "chi2": 149.0,
+ "degrees_of_freedom": 172,
+ "dwarf_chi2_worse": 0.1,
+ "neighbours_checked": 56,
+ "closest_calls": [
+  {
+   "source_id": "2179966897977963392",
+   "g_mag": "19.357218",
+   "rp_mag": "18.33672",
+   "east_arcsec": "-7.06",
+   "north_arcsec": "6.32",
+   "distance_arcsec": "9.48",
+   "chi2_worse": "32.4"
+  },
+  {
+   "source_id": "2179966897977948800",
+   "g_mag": "18.626772",
+   "rp_mag": "17.73186",
+   "east_arcsec": "-8.44",
+   "north_arcsec": "-5.75",
+   "distance_arcsec": "10.21",
+   "chi2_worse": "55.2"
+  },
+  {
+   "source_id": "2179967001057187328",
+   "g_mag": "19.630796",
+   "rp_mag": "18.766357",
+   "east_arcsec": "5.92",
+   "north_arcsec": "12.05",
+   "distance_arcsec": "13.43",
+   "chi2_worse": "75.3"
+  },
+  {
+   "source_id": "2179967005362612608",
+   "g_mag": "16.553413",
+   "rp_mag": "15.517025",
+   "east_arcsec": "11.45",
+   "north_arcsec": "3.35",
+   "distance_arcsec": "11.93",
+   "chi2_worse": "75.9"
+  },
+  {
+   "source_id": "2179966902277766400",
+   "g_mag": "20.76289",
+   "rp_mag": "19.753607",
+   "east_arcsec": "-11.19",
+   "north_arcsec": "9.5",
+   "distance_arcsec": "14.68",
+   "chi2_worse": "82.1"
+  }
+ ]
+}

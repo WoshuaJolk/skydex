@@ -1,0 +1,2 @@
+Written 2026-12-29 before TESS sectors 15, 16, 41, 55 were downloaded or looked at.
+Fit to sectors 56,75,76,82,83 only: P 6.75976 +- 0.00002 d, mid-dip MJD(BJD-2400000.5) 60353.3886 +- 0.0006, depth 0.43 of target light, half-widths 0.25/0.48 h.
