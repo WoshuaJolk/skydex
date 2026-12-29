@@ -395,12 +395,13 @@ The rule was fixed on 27 December 2026 at 07:44 UTC, before the search. The wide
 
 **A sharp spectrum from the ground,** from blue to red, one night for the strongest. It would show single lines of neodymium, praseodymium, europium and holmium, and how much iron is there. Weak iron and strong holmium would make a star one of the closest relatives known.
 
-**Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. That is our next step, with a test of its own.
+**Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. We tried to use them, but first our rule had to pass a test on known stars. It found the lines in 6 of 8 known odd stars, but also in 3 of 22 that we took for ordinary (1 in 10 was allowed; one of the three is a listed odd star), and too few of these could be judged. So we left the ten spectra unopened, and this says nothing for or against the 60. The spectra are public, so others can look at them.
 
 **Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4, and RAVE, data release 6. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and pictures CC BY 4.0.
 
 ## Corrections
 
+- 2026-12-29: Our try with LAMOST's finer spectra is over. The rule didn't pass its own test, so the ten spectra stay unopened. Before, this page called it our next step.
 - 2026-12-29: A second telescope, RAVE, is taken in: it had recorded five of the 60 and sees the pattern in all five. Before, this page named a RAVE spectrum of only one of them.
 
 Made with AI agents. No journal has reviewed it.
