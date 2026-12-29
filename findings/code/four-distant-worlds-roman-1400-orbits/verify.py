@@ -12,3 +12,8 @@ for o in rd('orbits.csv'):
     if m:
         z = sum(p*w for p, w in m) / math.sqrt(sum(w*w for p, w in m)); c = [float(q['best_score_on_shifted_sky']) for q in S if q['object'] == o['label']]
         print(f"   images before 2024: {len(m)}, {sum(p > 0 for p, w in m)} positive, score {z:.1f}; best of {len(c)} shifted skies {max(c):.1f}")
+N, NS, Q = rd('new_images.csv'), rd('new_shifted_scores.csv'), {r['object']: r for r in rd('new_search.csv')}
+for o in Q:
+    m = [(float(q['snr_at_position']), float(q['weight'])) for q in N if q['object'].endswith(o) and q['use'] == 'set aside']
+    z = sum(p*w for p, w in m) / math.sqrt(sum(w*w for p, w in m)); c = [float(q['score_on_shifted_sky']) for q in NS if q['object'] == o]
+    print(f"{o}: search score {Q[o]['search_score']}, best of {Q[o]['shifted_searches']} shifted searches {Q[o]['shifted_best']}; set-aside images {len(m)}, score {z:.1f}; best of {len(c)} shifted places {max(c):.1f}")
