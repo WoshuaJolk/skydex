@@ -1,0 +1,25 @@
+{
+ "gaia_visits": 67,
+ "light_cycle_min": 82.9135,
+ "orbit_min": 165.8269,
+ "orbit_error_min": 0.0001,
+ "faintest_bjd_tdb": 2460313.22764,
+ "faintest_error_d": 0.00104,
+ "light_half_range_mag": 0.092,
+ "velocity_range_km_s": 526,
+ "K_sodium_km_s": 277,
+ "K_error_km_s": 5,
+ "chi2_constant": 3186,
+ "chi2_orbit_is_light_cycle": 2256,
+ "chi2_orbit_is_twice": 1.8,
+ "K_halpha_km_s": 152,
+ "mass_function_suns": [
+  0.254,
+  0.297
+ ],
+ "red_dwarf_suns": 0.25,
+ "least_companion_suns": [
+  0.54,
+  0.6
+ ]
+}
