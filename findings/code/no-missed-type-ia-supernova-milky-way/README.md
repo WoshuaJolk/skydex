@@ -12,6 +12,6 @@ INTEGRAL's samples have only the day here, not the hour. So 50 of its 274 rises 
 
 The program's own count of made-up explosions is simpler than the search: one mean area for each detector and direction, no shadow of the Earth, and the light is added to the finished samples. For ordinary explosions it agrees with the search from July 1990 on, within 5 of 100. In the first half year it gives 94 instead of 85. For weak and very weak ones it mostly gives more, for example 52 instead of 35 of 100 very weak ones since 2004. The entry uses the lower numbers of the search.
 
-The program doesn't work out again: the way from the satellites' records to the samples, the computed glow, the tests with a known gamma-ray burst, the test with the shadow of the Earth, the fit for the summer of 2002, and anything about Ulysses and NEAR. Their records are public and too large to repeat here.
+The program doesn't work out again: the way from the satellites' records to the samples, the computed glow, the tests with a known gamma-ray burst, the test with the shadow of the Earth, the fit for the summer of 2002, the missed test with Konus, and anything about Ulysses and NEAR. Their records are public and too large to repeat here.
 
 Credit: Compton (BATSE), INTEGRAL (SPI shield) and Fermi (GBM) through NASA's HEASARC; Ulysses (gamma-ray burst experiment, K. Hurley) through NASA's CDAWeb; NEAR through the Planetary Data System. Rate of 1.4 a century: Adams and others 2013 (arXiv 1306.0559). Our tables: CC BY 4.0.

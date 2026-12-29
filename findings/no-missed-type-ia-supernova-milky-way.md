@@ -135,7 +135,7 @@ What passed: the known burst with Compton (1.4 times the forecast), Fermi (0.97,
 
 ## What speaks against our answer
 
-- **The gap.** Compton was brought down in June 2000, and INTEGRAL's records begin in January 2003. That an explosion fell just into these two and a half years is unlikely, about 1 in 29 at 1.4 a century. We can't exclude it.
+- **The gap.** Compton was brought down in June 2000, and INTEGRAL's records begin in January 2003. That an explosion fell just into these two and a half years is unlikely, about 1 in 29 at 1.4 a century. We can't exclude it. We tried to close the gap with rates of the detector Konus on the satellite Wind, from its public files around solar flares, in a test of its own. The test was missed before any rate of the gap was opened: our rule found 77 of 100 made-up explosions, and 95 were needed. So the gap stays open.
 - **An earlier search makes the gap smaller.** [Teegarden and Watanabe 2006](https://arxiv.org/abs/astro-ph/0604277) looked for unknown gamma-ray lines along the Milky Way in INTEGRAL's first year, 2003, and found none. An ordinary explosion at the center in January 2000 would still have shone at least eight times brighter in one line than they needed. But they left out energies where the instrument itself is loud, and don't say whether this line was among them.
 - **Weak explosions can hide.** Rare kinds with even less nickel than in our table we can't exclude at all.
 - **The glow is computed.** No type Ia has been seen in gamma rays from closer than 11 million light-years. Two checks fit within a quarter.
@@ -158,7 +158,7 @@ There is a second kind of supernova: heavy stars that collapse. They send out ne
 
 ## What would settle it
 
-**The gap:** the detector Konus on the satellite Wind has listened to the whole sky since November 1994, far from the Earth. [Its institute](https://www.ioffe.ru/LEA/kw/wm/) shows rates for thousands of moments. A supernova at the center would raise them many times over. This entry doesn't use them. RHESSI, from February 2002, would see back into 2001. Its archive cut the connection to our program.
+**The gap:** the detector Konus on the satellite Wind has listened to the whole sky since November 1994, far from the Earth. [Its institute](https://www.ioffe.ru/LEA/kw/wm/) shows rates for thousands of moments. A supernova at the center would raise them many times over. Our own try with other public files of Konus missed its test, as told above. That doesn't show that Konus is unfit. RHESSI, from February 2002, would see back into 2001. Its archive cut the connection to our program.
 
 **Before 1989:** Solar Maximum watched the Sun from 1980 to 1989 and would have seen such a glow. We haven't read its records.
 

@@ -1,5 +1,6 @@
 """Works out the numbers of the entry again from the attached tables: the counts of Duran and Loeb, the surplus by speed,
-how often luck makes a surplus as large, what steady engines would give, and the shares of the look for heat.
+how often luck makes a surplus as large, what steady engines would give, the shares of the look for heat,
+and the limits from the photographs of the 1950s.
 Plain Python 3, no packages.   usage: python3 recount.py [trials for luck, usually 1000]   (about half a minute)"""
 import csv
 import math
@@ -136,4 +137,26 @@ check("ruled out at 1 part in 100,000, of 100 stars looked at", round(100 * (loo
 print("   fewer than 1 in %.0f stars has such an engine, if every single limit held; 96 of 100 do, so 1 in %.0f" % ((looked - left) / 3, 0.96 * (looked - left) / 3))
 second = int(HEAT["second counter, all light counts as heat"]["not_ruled_out_1_in_100000"])
 check("second counter apart from us, in 100", round(100 * (left - second) / left, 1), 1.2)
+
+print("\n7. PHOTOGRAPHS OF THE 1950s: stars whose old place fits a steady push")
+OLD = {r["side"]: {k: float(v) for k, v in r.items() if k != "side"} for r in read("old-photographs.csv")}
+for side, r in OLD.items():
+    print("   %-8s asked %d, judged %d (%.0f in 100), fit a steady push %d, by chance %.1f" % (side, r["stars_asked"], r["could_be_judged"], 100 * r["could_be_judged"] / r["stars_asked"], r["fit_a_steady_push"], r["expected_from_bad_old_places"]))
+hits = int(OLD["forward"]["fit_a_steady_push"])
+low, high = 0.0, 50.0  # largest true number for which so few hits still come in 5 of 100 cases
+for _ in range(60):
+    x = (low + high) / 2
+    if sum(math.exp(-x) * x ** k / math.factorial(k) for k in range(hits + 1)) > 0.05:
+        low = x
+    else:
+        high = x
+usable, seen, lost = 0.852, 0.835, 0.96  # forward stars that could be judged; planted pushes seen that began 45 years ago; what test runs lose on top
+in_list = 0.906 * 1279 / 5777  # share of the paper's stars in both directions whose shift shows and whose push would pass as steady
+check("largest number among the 311 forward stars, 95 in 100 sure", round(x / (usable * seen * lost)), 11)
+check("largest number among the 255, if they are like the paper's other stars", round(x / (in_list * usable * seen * lost)), 57)
+check("of the 255, stars that would be in the list of 311", round(255 * in_list), 51)
+for r in read("old-photographs-engines.csv"):
+    n = int(r["engines_among_the_255"])
+    now = n * in_list * usable * 0.859 * lost  # 0.859: planted pushes seen that were always steady
+    print("   %3d engines among the 255: %s of the forward stars would fit in the test runs (%s to %s); by this simple sum %.0f" % (n, r["stars_that_would_look_steadily_pushed"], r["in_90_of_100_runs_from"], r["in_90_of_100_runs_to"], now))
 print("\nAll numbers fit.")
