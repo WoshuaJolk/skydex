@@ -16,24 +16,12 @@ discoverer: "Kevin (@kevingil)"
 discovered_date: "2026-12-29"
 viewer: data-plot
 images:
-  cutouts:
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td1_before_legacy.webp"
-      label: "TD-1 Before: Legacy DR10 RGB (8″, N up, E left · blank optical sky)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td1_roman_f129.webp"
-      label: "TD-1 Roman F129 J-Peak (22.89 AB · z=140.4σ · T5 ~262 pc)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td1_roman_f184.webp"
-      label: "TD-1 Roman F184 H2O+CH4 Dip (24.33 AB · −1.44m collapse · z=23.2σ)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td2_roman_f129.webp"
-      label: "TD-2 P1089 F129 (22.50 AB · T4 ~274 pc · 21 L4 exp, 2 dets)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td3_roman_f129.webp"
-      label: "TD-3 P1009 F129 (22.36 AB · T6 ~150 pc · −1.95m F184 dip)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td4_roman_f129.webp"
-      label: "TD-4 P1020 F129 (22.85 AB · T5 ~245 pc · −1.08m F184 dip)"
-    - src: "findings/assets/roman-five-distant-methane-tdwarfs/td5_roman_f129.webp"
-      label: "TD-5 P1020 F129 (23.05 AB · T5 ~276 pc · 2 skycells)"
+  cutout: "findings/assets/roman-five-distant-methane-tdwarfs/td1_roman_f129.webp"
+  cutout_label: "TD-1 Roman WFI F129 J-Peak (22.89 AB · z=140.4σ · T5 ~262 pc · N up, E left)"
   crosshair: true
   fov_arcsec: 8
-  scale_label: "8″ field (point-like substellar sources, r50 = 0.108–0.114″; sharp F184 CH4/H2O drop)"
+  blink_surveys: []
+  scale_label: "8″ field"
 coords:
   ra_deg: 140.604482
   dec_deg: 26.804618
@@ -113,7 +101,9 @@ Searching **5,335** multi-band (`>= 5` filters covering `F087` to `F213`) public
 
 All five candidates pass strict point-source isolation (`<= 4` sources within `5″`), diffraction-limited `F129` half-light radii (`r50 = 0.108–0.114″`, ellipticity `0.03–0.09`, pooled stellar concentration `MAD = 0.0068` across `301` stars), and multi-exposure Level-4 `_wfi` dithering (`48` total individual exposures across `F106/F129/F158`, `0/48` extended flags), with `TD-1`, `TD-2`, and `TD-5` independently recovered across two separate Roman skycells/epochs (`TD-1` separated by `7.7 d`).
 
-| ID | Designation (PID) | SpT ($T_{m eff}$, $d$) | `F106` / `F129` / `F158` / `F184` / `F213` | `J−F184` / `F184−K` | L4 Exp (Span px) | ASDF `F129` → `F184` $z$ | $\Delta\mathrm{AICc}_{m PL/BB}$ |
+| ID | Designation (PID) | SpT ($T_{
+m eff}$, $d$) | `F106` / `F129` / `F158` / `F184` / `F213` | `J−F184` / `F184−K` | L4 Exp (Span px) | ASDF `F129` → `F184` $z$ | $\Delta\mathrm{AICc}_{
+m PL/BB}$ |
 |---|---|---|---:|---:|---|---:|---:|
 | **TD-1** | `Roman J092225.08+264816.6` (1020) | **T5** (1050 K, 262 pc) | 23.31 / **22.89** / 23.32 / **24.33** / 23.91 | **−1.44** / +0.42 | 6 (`1.5×1989`) | **140.4σ → 23.2σ** | +385 / +268 |
 | **TD-2** | `Roman J034319.18-470552.4` (1089) | **T4** (1150 K, 274 pc) | 23.12 / **22.50** / 22.87 / **23.63** / 23.04 | **−1.13** / +0.59 | 21 (2 dets, `2301×3970`) | **112.4σ → 26.5σ** | +75 / +66 |
