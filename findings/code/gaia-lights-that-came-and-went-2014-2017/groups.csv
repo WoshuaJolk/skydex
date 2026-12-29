@@ -1,0 +1,13 @@
+group,brightest_measurement,lights,galaxy_2_to_15_arcsec,galaxy_within_2_arcsec
+"one fading light, in no list on 22 December",brighter than 18.5,46,17,11
+"one fading light, in no list on 22 December",18.5 to 19.5,229,100,40
+"one fading light, in no list on 22 December",fainter than 19.5,479,140,78
+known exploding stars with a short-lived entry,brighter than 18.5,672,369,63
+known exploding stars with a short-lived entry,18.5 to 19.5,288,145,47
+known exploding stars with a short-lived entry,fainter than 19.5,96,41,31
+lights of this search that stand in lists,brighter than 18.5,171,76,15
+lights of this search that stand in lists,18.5 to 19.5,392,163,84
+lights of this search that stand in lists,fainter than 19.5,290,81,119
+"the 1,692 places moved by 3 arcminutes",all,1692,47,0
+entries the rule calls false,all,129,3,46
+"beside a bright star or in a swarm, 150 by lot",all,150,4,68
