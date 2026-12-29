@@ -1,0 +1,18 @@
+band,survey,wave_um,wave_lo_um,wave_hi_um,flux_ujy,err_ujy,snr,n_channels,median_nhits,ap_corr,notes
+DES_g,DES_DR2,0.472,0.398,0.546,357.18,6.58,54.3,1,0,1.000,Dereddened E(B-V)=0.0216 (0.02 mag floor)
+DES_r,DES_DR2,0.642,0.568,0.716,292.70,5.39,54.3,1,0,1.000,Dereddened E(B-V)=0.0216 (0.02 mag floor)
+DES_i,DES_DR2,0.784,0.710,0.858,237.80,4.38,54.3,1,0,1.000,Dereddened E(B-V)=0.0216 (0.02 mag floor)
+DES_z,DES_DR2,0.926,0.850,1.002,194.76,3.59,54.3,1,0,1.000,Dereddened E(B-V)=0.0216 (0.02 mag floor)
+DES_Y,DES_DR2,0.990,0.950,1.030,176.69,4.07,43.4,1,0,1.000,Dereddened E(B-V)=0.0216 (0.025 mag floor)
+SPX_D1a,SPHEREx_DR1,0.84,0.75,0.93,185.2,19.9,9.3,9,9,1.269,Npix5165_cube.fits 1-pix ap-corrected
+SPX_D1b,SPHEREx_DR1,1.02,0.93,1.11,137.8,31.7,4.3,8,9,1.269,Npix5165_cube.fits 1-pix ap-corrected
+SPX_D2a,SPHEREx_DR1,1.25,1.11,1.38,117.5,8.9,13.1,10,18,1.353,Npix5165_cube.fits 1-pix ap-corrected
+SPX_D2b,SPHEREx_DR1,1.51,1.38,1.64,77.3,11.9,6.5,7,19,1.353,Npix5165_cube.fits 1-pix ap-corrected
+SPX_D3a,SPHEREx_DR1,1.85,1.64,2.05,72.9,11.2,6.5,10,9,1.389,Npix5165_cube.fits 1-pix ap-corrected
+SPX_D3b,SPHEREx_DR1,2.24,2.05,2.42,43.2,15.0,2.9,6,10,1.389,Npix5165_cube.fits thermal turnover minimum
+SPX_D4a,SPHEREx_DR1,2.76,2.42,3.10,63.1,12.9,4.9,8,8,1.551,Npix5165_cube.fits rising IR excess
+SPX_D4b,SPHEREx_DR1,3.46,3.10,3.82,85.0,12.4,6.8,8,9,1.551,Npix5165_cube.fits matches Tractor W1
+SPX_D5,SPHEREx_DR1,4.12,3.82,4.42,81.7,12.9,6.3,17,17,1.459,Npix5165_cube.fits +5.1 sigma over WD
+SPX_D6,SPHEREx_DR1,4.71,4.42,5.00,119.5,55.7,2.1,17,9,1.313,Npix5165_cube.fits matches Tractor W2
+WISE_W1,LS_DR10_Tractor,3.353,2.90,3.80,88.95,3.10,28.7,1,0,1.000,Deblended objid=10278 (24.408+/-0.519 nmgy; 0.03 mag floor)
+WISE_W2,LS_DR10_Tractor,4.603,4.10,5.10,121.18,5.32,22.8,1,0,1.000,Deblended objid=10278 (33.298+/-1.125 nmgy; 0.03 mag floor)
