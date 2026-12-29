@@ -134,7 +134,7 @@ reproduce:
   - path: findings/code/sixty-stars-pattern-przybylskis-star/rave-tests.csv
     label: "RAVE spectra of ordinary and other odd stars, for the test"
   - path: findings/code/sixty-stars-pattern-przybylskis-star/public-spectra.csv
-    label: "Record numbers of public spectra of seven of the 60"
+    label: "Record numbers of public spectra of 16 of the 60, among them the ten we left unopened"
   repo: null
   data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); RAVE spectra, data release 6; Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
 credit:
@@ -395,7 +395,7 @@ The rule was fixed on 27 December 2026 at 07:44 UTC, before the search. The wide
 
 **A sharp spectrum from the ground,** from blue to red, one night for the strongest. It would show single lines of neodymium, praseodymium, europium and holmium, and how much iron is there. Weak iron and strong holmium would make a star one of the closest relatives known.
 
-**Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. We tried to use them, but first our rule had to pass a test on known stars. It found the lines in 6 of 8 known odd stars, but also in 3 of 22 that we took for ordinary (1 in 10 was allowed; one of the three is a listed odd star), and too few of these could be judged. So we left the ten spectra unopened, and this says nothing for or against the 60. The spectra are public, so others can look at them.
+**Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. We tried to use them, but first our rule had to pass a test on known stars. It found the lines in 6 of 8 known odd stars, but also in 3 of 22 that we took for ordinary (1 in 10 was allowed; one of the three is a listed odd star), and too few of these could be judged. So we left the ten spectra unopened, and this says nothing for or against the 60. The spectra are public, so others can look at them: `public-spectra.csv` has their record numbers.
 
 **Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4, and RAVE, data release 6. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and pictures CC BY 4.0.
 

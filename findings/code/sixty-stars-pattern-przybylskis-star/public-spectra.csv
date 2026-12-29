@@ -1,7 +1,16 @@
 star,gaia_dr4,survey,record,date,colors,found_in,used_here
 TYC 1555-1641-1,4550598084400075392,LAMOST low resolution,ObsID 446107024,2016-03-25,visible light,VizieR V/164 (DR5) and V/162 (DR11),no
+TYC 137-1838-1,3123737346541712128,LAMOST medium resolution,ObsID 765605117,2019-11-14,two bands of visible light,VizieR V/162 (DR11),no
 TYC 145-2056-1,3324274106936867072,LAMOST medium resolution,ObsID 726216180,2019-02-16,two bands of visible light,VizieR V/162 (DR11),no
 TYC 145-2056-1,3324274106936867072,LAMOST medium resolution,ObsID 735516180,2019-03-15,two bands of visible light,VizieR V/162 (DR11),no
+TYC 170-2288-1,3128630650023507712,LAMOST medium resolution,ObsID 775104184,2019-12-11,two bands of visible light,VizieR V/162 (DR11),no
+TYC 2440-588-1,937625827831381504,LAMOST medium resolution,ObsID 1050805078,2022-11-03,two bands of visible light,VizieR V/162 (DR11),no
+TYC 3194-2882-1,1970571544208238080,LAMOST medium resolution,ObsID 766816210,2019-11-19,two bands of visible light,VizieR V/162 (DR11),no
+TYC 3317-236-1,248137066901720704,LAMOST medium resolution,ObsID 610316236,2017-12-02,two bands of visible light,VizieR V/162 (DR11),no
+TYC 3543-1612-1,2126783456123398144,LAMOST medium resolution,ObsID 591805036,2017-10-04,two bands of visible light,VizieR V/162 (DR11),no
+TYC 3671-415-1,408996236519777792,LAMOST medium resolution,ObsID 694702136,2018-11-27,two bands of visible light,VizieR V/162 (DR11),no
+TYC 4476-1319-1,2225237227666077824,LAMOST medium resolution,ObsID 1054208168,2022-11-15,two bands of visible light,VizieR V/162 (DR11),no
+TYC 794-568-2,3098157174157949056,LAMOST medium resolution,ObsID 944210042,2021-11-22,two bands of visible light,VizieR V/162 (DR11),no
 TYC 8491-1085-1,4740983607988173312,RAVE,ObsID 20041024_0242m53_143,2004-10-24,nearly the same as Gaia's,VizieR III/283 (DR6),yes
 TYC 8491-1085-1,4740983607988173312,RAVE,ObsID 20071005_0229m54_106,2007-10-05,nearly the same as Gaia's,VizieR III/283 (DR6),yes
 TYC 6179-83-1,6256325688666903168,RAVE,ObsID 20040409_1512m17_135,2004-04-09,nearly the same as Gaia's,VizieR III/283 (DR6),yes

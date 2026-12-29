@@ -31,7 +31,7 @@
 
 **rave-tests.csv**: 120 spectra of ordinary stars, drawn by lot, and 11 spectra of nine known odd stars, each as it is and with the pattern laid in at 0.6. RAVE took some stars twice, so 120 spectra needn't be 120 stars. The last two columns are the second measurer's, who got 27 of the 120 and all 11. Five more had the pattern laid in back to front (short and long colors swapped), 0.9 strong; only the second measurer judged those. `signal` is the light against the noise. For the 120 it is given as one of two groups.
 
-**public-spectra.csv**: record numbers of public spectra of seven of the 60, from the surveys LAMOST and RAVE. We used RAVE's here, not LAMOST's. For LAMOST the table isn't complete: it has finer spectra of ten of the 60.
+**public-spectra.csv**: record numbers of public spectra of 16 of the 60, from the surveys LAMOST and RAVE. We used RAVE's here, not LAMOST's. LAMOST has finer spectra ("medium resolution") of ten of the 60. Our test with known stars missed its mark, so none of us has opened these ten; they are free for anyone to look at. For each of the ten stars the table names the one spectrum that we had drawn by lot, and for TYC 145-2056-1 a second one. Six of the ten have two or four in LAMOST's 11th release, so the table isn't complete.
 
 **recount.py** needs Python 3, nothing else. `python3 recount.py` counts the numbers of the entry again from these tables. It ends with an error if a number doesn't fit.
 
