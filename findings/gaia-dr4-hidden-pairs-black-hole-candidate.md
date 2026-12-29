@@ -6,8 +6,7 @@ short_description: "A black hole candidate shows eclipses, so its unseen compani
 claim: "TIC 358318526 (Gaia DR4 2165325668017028992), listed as a black hole candidate of 5.3 Suns, shows eclipses every 8.36010 days in TESS and in Gaia's own photometry, deeper in blue light (at least 12%) than in red (4 to 5%). Its unseen companion is probably two hot ordinary stars. Three more Gaia DR4 stars with heavy unseen companions also show eclipses. In two of them, TIC 301868495 and TIC 14850215, the eclipse times follow the Gaia orbit."
 claim_type: new discovery
 status: candidate
-kind: hierarchical-triple-star
-topic: stars-transients
+kind: eclipsing-binary
 uat:
   - Multiple stars
   - Eclipsing binary stars

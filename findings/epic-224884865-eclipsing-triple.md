@@ -5,8 +5,7 @@ short_description: "A giant star's unseen companion looks like two ordinary star
 claim: "The unseen companion of the giant star EPIC 224884865 (Gaia DR4 4116647606856739840, 1,136-day orbit) is probably a pair of ordinary stars that eclipse each other every 1.17276 days. The eclipses come from within 0.3 arcsec of the star, the pair's estimated mass matches the Gaia orbit, and the eclipses arrive later by about 3 minutes over 65 days."
 claim_type: new discovery
 status: candidate
-kind: hierarchical-triple-star
-topic: stars-transients
+kind: eclipsing-binary
 uat:
   - Multiple stars
   - Eclipsing binary stars
