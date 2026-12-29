@@ -104,3 +104,61 @@ print(f"  a wide part under narrow lines was seen in {sum(r['wide_part_seen'] ==
 for r in N:
     if r["what_it_was"] == "the supernova":
         print(f"  the supernova on {r['spectrum_of']}: source {r['source']}, {r['word']}, at most {r['width_highest']} km/s, wide part: {r['wide_part_seen']}")
+
+print("\n8. IS THE GAS DENSE? Nitrogen's red lines against its yellow one")
+X = [{k: float(v) if v else None for k, v in r.items()} for r in read("nitrogen-spectra.csv")]; Z8 = 1.003793    # the galaxy's own speed shifts every line by this factor
+FACTOR = {"keck_2022_10_29": 0.53, "keck_2019_02_05": 0.56}     # a count at 5755 stands for 1 / 0.53 as much light as one at 6583; the most careful of three values
+
+def yellow(col, rest, half=8, side=(12, 32), kms=-50):
+    """light within 8 angstrom of the line, over a straight line through its sides"""
+    x0 = rest * Z8 * (1 + kms / C); p = [(r["angstrom"] - x0, r[col]) for r in X if r[col] is not None and abs(r["angstrom"] - x0) <= side[1]]
+    q = [(a, y) for a, y in p if abs(a) >= side[0]]; mx, my = mean([a for a, _ in q]), mean([y for _, y in q])
+    k = sum((a - mx) * (y - my) for a, y in q) / sum((a - mx) ** 2 for a, _ in q)
+    return sum(y - my - k * (a - mx) for a, y in p if abs(a) <= half)
+
+def solve(A, b):
+    n = len(b); M = [row[:] + [v] for row, v in zip(A, b)]
+    for i in range(n):
+        j = max(range(i, n), key=lambda t: abs(M[t][i])); M[i], M[j] = M[j], M[i]
+        for t in range(n):
+            if t != i:
+                f = M[t][i] / M[i][i]; M[t] = [u - f * v for u, v in zip(M[t], M[i])]
+    return [M[i][n] / M[i][i] for i in range(n)]
+
+def red(col, sharp):
+    """light of nitrogen 6583 from a fit of all three red lines: nitrogen's as narrow as the lamp's, hydrogen's with a shift and a width of its own"""
+    p = [(r["angstrom"], r[col]) for r in X if 6530 <= r["angstrom"] < 6640]
+    def fit(v, vh, wh):
+        g = lambda rest, k, w: (rest * Z8 * (1 + k / C), math.hypot(sharp, w / 2.3548 * rest * Z8 / C)); L = [g(6548.05, v, 0), g(6562.8, vh, wh), g(6583.45, v, 0)]
+        B = [[math.exp(-0.5 * ((a - c) / s) ** 2) / (s * 2.5066) for c, s in L] + [1, (a - 6590) / 50] for a, _ in p]
+        z = solve([[sum(b[i] * b[j] for b in B) for j in range(5)] for i in range(5)], [sum(b[i] * y for b, (_, y) in zip(B, p)) for i in range(5)])
+        return sum((y - sum(u * w for u, w in zip(z, b))) ** 2 for b, (_, y) in zip(B, p)), z[2]
+    now, step = [-50.0, -80.0, 300.0], [40.0, 60.0, 100.0]; best = fit(*now)
+    while step[0] > 0.3:
+        moved = False
+        for i in range(3):
+            for sign in (1, -1):
+                t = now[:]; t[i] = max(t[i] + sign * step[i], 0) if i == 2 else t[i] + sign * step[i]; e = fit(*t)
+                if e[0] < best[0]:
+                    now, best, moved = t, e, True
+        if not moved:
+            step = [s / 2 for s in step]
+    return best[1], now[0]
+
+L8 = {(r["night"], r["line"]): r for r in read("nitrogen-lines.csv")}; ratio8 = {}
+for col, night, sharp in (("keck_2022_10_29", "2022-10-29", 2.70), ("keck_2019_02_05", "2019-02-05", 3.20)):
+    y, e = yellow(col, 5754.59), float(L8[night, "nitrogen 5755"]["error"]); r3, v = red(col, sharp); k = FACTOR[col] * r3 * 4 / 3     # 6548 has a third of the light of 6583
+    ratio8[night] = k / y; print(f"  {night}, Keck: yellow line {y:.0f} +- {e} (in the table {L8[night, 'nitrogen 5755']['light']}), red line 6583 {r3:.0f}; red over yellow {k / y:.1f}, at most {k / (y - 2 * e):.1f} with two errors (mark: 30)")
+for col, night in (("vlt_2022_09_27", "2022-09-27"), ("vlt_2022_09_23", "2022-09-23")):
+    print(f"  {night}, Very Large Telescope: yellow line {yellow(col, 5754.6, 13.999, (22.001, 39.999), 0):.0f} +- {L8[night, 'nitrogen 5755']['error']} (in the table {L8[night, 'nitrogen 5755']['light']})")
+for A8, B8, source in ((8.23, 0.0044, "Osterbrock and Ferland 2006"), (7.53, 0.0027, "a second set of constants")):
+    thin = lambda T: A8 * math.exp(25000 / T); dens = lambda R, T: (thin(T) / R - 1) * math.sqrt(T) / B8
+    print(f"  {source}: thin gas has {thin(15000):.0f} at 15,000 degrees and {thin(8000):.0f} at 8,000; 9.7 means {dens(9.7, 10000):,.0f} particles in a cubic centimeter at 10,000 degrees, {dens(9.7, 20000):,.0f} at 20,000, {dens(9.7, 40000):,.0f} at 40,000, {dens(9.7, 60000):,.0f} at 60,000; without density above {25000 / math.log(9.7 / A8):,.0f} degrees only, 10.4 above {25000 / math.log(10.4 / A8):,.0f}")
+Q8 = read("nameless-nitrogen.csv"); strong = [r for r in Q8 if r["what_it_was"] == "planted line" and float(r["planted_light"]) >= 60]; none = [r for r in Q8 if r["what_it_was"] not in ("planted line", "the supernova")]
+print(f"  without names: {len(Q8)} sheets, {sum(r['word'] == 'yes' for r in strong)} of {len(strong)} stronger planted lines found, {sum(r['word'] == 'yes' for r in none)} of {len(none)} sheets without a line at the place called one")
+for r in Q8:
+    if r["what_it_was"] == "the supernova":
+        n = r["spectrum_of"] == "2022-10-29" and r["line"] == "nitrogen 5755"; l, e = float(r["light"]), float(r["error"]); k = 0.53 * 1789 * 4 / 3
+        print(f"    {r['spectrum_of']} {r['line']}: {r['word']}, {l:.0f} +- {e:.0f}, width {r['width_lowest']} to {r['width_highest']} km/s" + (f"; with our red light the ratio is {k / l:.1f}, at most {k / (l - 2 * e):.1f}" if n else ""))
+for r in read("wide-line-september.csv"):
+    print(f"  {r['night']}, wide line of fast gas: wings {r['wing_blue_ujy']} and {r['wing_red_ujy']} microjansky, limits {r['limit_blue_ujy']} and {r['limit_red_ujy']}: {r['word']}; one of {r['found_in_95_of_100_ujy']} would have been found in 95 of 100 cases")

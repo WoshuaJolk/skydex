@@ -29,16 +29,16 @@ One more F555W picture of that winter, `ieyq03010` of 5 January 2024, isn't here
 ## hydrogen.csv: the light around hydrogen's line
 
 - **2024:** light in F657N against the light in F555W and F814W (weights 0.55 and 0.45 in the logarithm), less the usual value of ordinary points of the same color. The limit, 0.994 in the logarithm or 2.7 times, is what 99 of 100 ordinary points stay below.
-- **Before the explosion:** `width_angstrom` is the filter's width. Line light = light in the filter, for 2024 less the light beside the line, times the width. The light of 2003 is brought to the scale of 2024 by 34 points seen in both (`f658n_over_f657n`). "Not there before" means: the line light of 2003 plus twice its error is below a quarter of that of 2024. For 2003 we left the starlight in, which makes the test harder. Without it the value is 16, not 46.
+- **Before the explosion:** `width_angstrom` is the filter's width. Line light = light in the filter, for 2024 less the light beside the line, times the width. The light of 2003 is brought to the scale of 2024 by 34 points seen in both (`f658n_over_f657n`). "Not there before" means: the line light of 2003 plus twice its error is below a quarter of that of 2024. For 2003 we left the starlight in, which makes the test harder. Without it the value is 16, not 46. If a wide line has come back since 2022, the filter of 2024 misses part of it. So the 22,800 of 2024 are a lower limit.
 - Both filters also let the nitrogen lines at 654.8 and 658.3 nanometers through. In the spectrum of October 2022 these two give about half to three quarters of the light of the three lines (`spectrum-lines.csv`).
 
 ## ground.csv: nine ways to take away the ground
 
-The point's core alone, and the whole point fitted within 3, 4, 5 or 6 pixels (0.04 arcseconds each) on flat or slanted ground. Here only the two pictures of a color are matched to each other, so the values differ a little from `light.csv`.
+The point's core alone, and the whole point fitted within 3, 4, 5 or 6 pixels (0.04 arcseconds each) on flat or slanted ground. Here only the two pictures of a color are matched to each other, so the values differ a little from `light.csv`. The growth is 5.5 to 6.2 times at 0.55 microns and 4.8 to 5.5 times at 0.8.
 
 ## published.csv: other teams' values
 
-Magnitudes as printed. `ujy` for Hubble's filters uses the Vega zero points of the SVO Filter Profile Service: 3726.5 jansky for F555W and 2448.6 for F814W. The red filters `r` and `R` hold hydrogen's line, so their values can't be compared with ours directly. The 13 microjansky of September 2022 can be more than our values of December 2023 without a fall in between. Yellow-green light was still falling when the radio light turned, about a year after the explosion (Reguitti and others, Maeda and others).
+Magnitudes as printed. `ujy` for Hubble's filters uses the Vega zero points of the SVO Filter Profile Service: 3726.5 jansky for F555W and 2448.6 for F814W. Ours are 6 to 11 in 100 lower than those of Baer-Way and others, because our shape ends 0.42 arcseconds from the middle. That leaves the growth as it is. The red filters `r` and `R` hold hydrogen's line, so their values can't be compared with ours directly. The 13 microjansky of September 2022 can be more than our values of December 2023 without a fall in between. Yellow-green light was still falling when the radio light turned, about a year after the explosion (Reguitti and others, Maeda and others).
 
 ## other-wavelengths.csv
 
@@ -71,13 +71,39 @@ Five public raw files of 20 minutes each from the Keck telescope's spectrograph 
 
 **Planted lines** in the frames of October 2022, 100 counts of light (315 microjansky): 120 of 120 at 4,000 and 8,000 km/s were called fast, 0 of 120 at 700 and 1,000. A fast part of 13 microjansky under the narrow lines was seen in 40 of 40 cases, one of about 8 in 33.
 
+## Is the gas dense? The yellow nitrogen line
+
+Two Keck files of October 2022 and two of February 2019 (above), and four files of 20 minutes from the Very Large Telescope's spectrograph FORS2: `FORS2.2022-09-23T08:01:55.479`, `T08:25:23.388`, `FORS2.2022-09-27T05:13:30.992`, `T05:36:58.729` (program 105.20DF.002, Hanindyo Kuncarayakti). The frames of 23 September are filed under a reference star's name, but the slit lay on the supernova. A third night, 18 September, was left out by a rule fixed before: the air was too blurred.
+
+- **nitrogen-spectra.csv:** light at the place less the ground beside it, in counts for each angstrom, around the yellow line (5755), the red lines (only Keck's) and a helium line (7065). Everything stands 1.003793 times redder, because the galaxy moves away from us.
+- **nitrogen-lines.csv:** the two lines on four nights, in counts x angstrom. The error is the scatter of the same measurement at all other places of the slit. `places_with_as_much`: how many of them have as much light or more. Keck, 2022 is the test, the rest was seen before it or told beside it. Helium's width lies exactly at the limit of the rule (1.50 times the lamp's), so it passes only just.
+- **The rule for "dense",** fixed before we looked at these colors in Keck's spectrum: the yellow line stronger than at all other places, its middle within 150 km/s of the red line's, at most 1.5 times as wide as a lamp's line, and red over yellow at most 30, with the yellow line two errors weaker. Red is 6548 plus 6583, and 6548 has a third of the light of 6583. The light of 6583 comes from a fit of all three red lines together. The program here does this fit again. The plan was fixed on 29 December 2026 at 19:55 UTC, after another agent had read it and asked for four changes. The answer came right after. The plan for the wide line of September dates from 19:22 and 19:31 UTC.
+- **Counts aren't light.** The galaxy's starlight, held against Hubble's pictures, shows how sensitive the cameras are: the ratio in counts times 0.53 is the true one for Keck in October 2022. Other parts of the slit gave 0.44 and 0.46, we took the most careful value.
+- **Other ways to take away the ground** give a ratio of 6.3 to 10.4.
+- **From the ratio to the density:** (6548 + 6583) / 5755 = 8.23 x exp(25,000 / T) / (1 + 0.0044 x n / sqrt(T)), with n electrons in a cubic centimeter and T degrees (kelvin), from Osterbrock and Ferland 2006, as printed in arXiv 2004.09030, equation 2. A second set of constants (7.53 and 0.0027) shows how far the numbers move. We don't know where it was first printed. For a ratio of 9.7 the first set gives 212,000 electrons at 10,000 degrees, 63,000 at 20,000, 27,000 at 40,000 and 16,000 at 60,000, the second 313,000, 90,000, 33,000 and 16,000. Without any density 9.7 needs more than 152,000 or 99,000 degrees, 10.4 more than 107,000 or 77,000. From the lowest of these comes "hotter than about 80,000 degrees". The mark of 30 alone would say less: thin gas passes it above about 20,000 degrees.
+- **February 2019:** the ratio is 12, but it moves from 4 to 15 with the way the ground is taken away, because the supernova itself was still bright. The yellow line was no wider than the instrument shows, in October 2022 about 300 km/s. So it needn't be the same gas.
+- **27 September:** the yellow line stands 4 to 6 angstrom too far in the red. The supernova was 0.6 arcseconds beside the middle of a wide slit, and that can move a line by about as much. We didn't check the direction.
+- **nameless-nitrogen.csv:** the second measurement of the yellow line and the helium line. Another AI agent of the same model got 64 pieces of spectra with shifted wavelengths and no names: 32 with planted lines, 24 without a line at the place (some with a line beside it or at another color) and eight real ones. The marks were written before the pieces were ready: at least 8 in 10 of the planted lines with 60 counts or more found, at most 3 in 20 of the others called a line, and in October 2022 at least 42 counts after two errors are taken off (it has 115). Helium was "yes" on three nights and "unclear" on 27 September.
+- **wide-line-september.csv:** the search for a wide line of fast gas with the Very Large Telescope, in microjansky. It says "no wide line", not "slow", which would also ask for narrow lines above their limit. On the 23rd those can't be measured well, because the picture is overexposed from 1.1 arcseconds beside the place, and on both nights this instrument smears a line over about 1,000 km/s. These spectra also reach oxygen's line at 4363 angstrom, which could tell the heat. Something stands there on both nights. We haven't tested it. The wings are 2,200 to 5,000 km/s on the blue side and 2,600 to 4,650 on the red side, because this instrument smears a line more. The limits are the largest values at the other places. The last numbers tell how bright a line 5,000 km/s wide had to be, within our circle, to be found in 95 of 100 cases, and what share of a point's light the circle holds.
+
+## Practice: planted light and empty places
+
+| Trial | Mark | Outcome |
+|---|---|---|
+| Pictures without names: planted growth found within 20 in 100 | 8 of 10 | 9 of 10 |
+| Pictures without names: planted winter rises of 25 in 100 seen | 8 of 10 | 10 of 10 |
+| Spectrum: planted fast lines called fast, slow ones called fast | at least 48 of 60, at most 2 of 60 | 120 of 120, 0 of 120 |
+| Spectra without names: slow and fast lines told apart, empty places called a source | 15 of 18, at most 2 of 12 | 18 of 18, 0 of 12 |
+| Yellow line without names: stronger planted ones found, places without a line called one | 8 in 10, at most 3 in 20 | 21 of 22, 0 of 24 |
+| Density: planted lines with a ratio of 10, 20, 30 and 45 called dense | none | 100, 94, 7 and 0 in 100 |
+
 ## The place
 
 RA 40.671984, Dec -0.008867 is the published one. In the coordinates of Hubble's picture of 1 July 2019 the point lies at 40.671997, -0.008889, 0.09 arcseconds away. Such pictures can be off by that much.
 
 ## What the program doesn't calculate again
 
-It starts from the tables here. Not in it: the way from Keck's raw files to the spectra, the fits of the lines, the limits from the other places, the light itself, the laying of the pictures on each other, the 117 ordinary points behind the limits, the rehearsal, and the 397 ordinary points in Webb's pictures (99 in 100 of them stay below 2.4 for the light at 1.87 over 1.5 microns, the highest has 5.4).
+It starts from the tables here. Not in it: the way from Keck's raw files to the spectra, the fits of the three red lines in `spectrum-lines.csv`, the limits from the other places, the light itself, the laying of the pictures on each other, the 117 ordinary points behind the limits, the rehearsal, and the 397 ordinary points in Webb's pictures (99 in 100 of them stay below 2.4 for the light at 1.87 over 1.5 microns, the highest has 5.4).
 
 July 2019 stands on that day's own scale. The ordinary points in the fits come out about 7 to 12 in 100 fainter in the later pictures at 0.55 microns and about 5 at 0.8. This comes from the fit, not from the camera: in plain circles of 3 pixels a reader found ordinary points as bright as in 2019 within 2 in 100 (10 points at 0.55 microns, 19 at 0.8). It doesn't touch the growth from 2020 to 2024.
 
@@ -94,13 +120,14 @@ July 2019 stands on that day's own scale. The ordinary points in the fits come o
 - Hubble, program 17165: `ieyq01010` to `ieyq12010` (F555W, 2,364 seconds each) and `ieyq01020`, `ieyq07020`, `ieyq10020` (F814W, 2,356 seconds). Program 17502: `ifab01030` (F814W), `ifab01040` (F438W), `ifab01050` (F336W), `ifab01060` (F275W), `ifab01070` (F555W), `ifab38020` (F657N). Program 16179: `ieb329010`, `ieb329020`. Program 15151: `idm104010`, `idm104020`. Program 9788 (camera ACS): `j8mx02010` (F658N), `j8mx02fgq` (F814W).
 - Webb, program 3707, 8 January 2024: `jw03707-o128_t002_nircam_clear-` f150w, f187n, f300m, f335m.
 
-In `places.webp` north is up and east is left. Ours are the marks and labels. `spectra.webp` is drawn from `spectra.csv`.
+In `places.webp` north is up and east is left. Ours are the marks and labels. `spectra.webp` is drawn from `spectra.csv`, `nitrogen.webp` from `nitrogen-spectra.csv`. Its orange curve is a line 40 times weaker than the red ones together, the most that thin gas of up to 15,000 degrees shows.
 
 ## Data
 
 - NASA/ESA Hubble Space Telescope and NASA/ESA/CSA James Webb Space Telescope, archive of the Space Telescope Science Institute, through its public copy at Amazon
 - How much of a point's light lies within which circle: table for WFC3/UVIS2 of the Space Telescope Science Institute (within 0.40 to 0.44 arcseconds 91.3 to 91.9 in 100 at F555W, 90.2 to 90.9 at F814W)
 - Keck: this research has made use of the Keck Observatory Archive (KOA), which is operated by the W. M. Keck Observatory and the NASA Exoplanet Science Institute (NExScI), under contract with the National Aeronautics and Space Administration
+- Very Large Telescope: based on data obtained from the ESO Science Archive Facility, program 105.20DF.002
 - Distance of the galaxy: 10.72 ± 0.52 million parsecs, Markham and others 2026 (arXiv 2602.22407)
 - Published values: Baer-Way and others 2024 (arXiv 2401.12185), Reguitti and others 2024 (arXiv 2409.16890)
 
