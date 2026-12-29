@@ -1,9 +1,9 @@
 ---
 id: harvard-star-clock-and-site-errors
-name: Corrected times or places for 1,072 Harvard plates
-batch_count: 1072
-short_description: "1,072 more old Harvard sky photographs have a wrong time or place on record, and 804 others have an impossible time"
-claim: "In DASCH DR7, 1,072 further Harvard plates (1947 to 1984, plus scattered earlier ones) have a wrong time or observatory, and we give corrections. For 284 red Damon plates of 1981 to 1984 the time is right but the site is not: Mount John, New Zealand, instead of Cerro Tololo, Chile. For 742 plates in four batches clock time was read as star time. 804 more plates have impossible times that we list without a correction."
+name: Corrected times or places for 1,320 Harvard plates
+batch_count: 1320
+short_description: "1,320 old Harvard sky photographs have a wrong time or place on record, and 559 others have an impossible time"
+claim: "In DASCH DR7, 1,320 Harvard plates (mostly 1947 to 1984) have a wrong time or observatory, and we give corrections; 42 of them also have a correction in an earlier Skydex entry. For 284 red Damon plates of 1981 to 1984 the time is right but the site is not: Mount John, New Zealand, instead of Cerro Tololo, Chile. For 742 plates in four batches clock time was read as star time. For 248 plates the paper jacket gave the time, including five pairs with swapped pictures and eight pictures filed under a wrong plate number. 559 more plates have impossible times that we list without a corrected time."
 claim_type: correction
 kind: photographic plate times
 uat:
@@ -34,9 +34,15 @@ summary_rows:
   - label: Clock time written on the jacket
     value: "24 of 25 agree"
     dim: "within two minutes; MC plates, 1974 to 1976"
-  - label: Impossible, not corrected
-    value: "804 plates"
-    dim: "348 with exposures listed as 12 hours or more, 456 single plates"
+  - label: Corrected from the paper jackets
+    value: "248 plates"
+    dim: "190 confirmed, 58 probable; includes 5 swapped pairs and 8 wrong plate numbers"
+  - label: Check against an independent entry
+    value: "16 of 19 agree"
+    dim: "within 75 minutes of the times Guillochon calls confirmed; the other 3 differ by 7 to 10 hours"
+  - label: Impossible, no corrected time
+    value: "559 plates"
+    dim: "27 of them show another field than their jacket names"
 reproduce:
   command: python3 findings/code/harvard-star-clock-and-site-errors/verify.py
   files:
@@ -45,17 +51,23 @@ reproduce:
     - path: findings/code/harvard-star-clock-and-site-errors/corrections.csv
       label: Listed and corrected middle of each exposure, status and evidence
     - path: findings/code/harvard-star-clock-and-site-errors/impossible_times.csv
-      label: Single plates whose listed time is impossible, without a correction
+      label: Single plates whose listed time is impossible, as found in the first pass
     - path: findings/code/harvard-star-clock-and-site-errors/jacket_reads.csv
       label: Dates and clock times read from the jackets of batches B and C
     - path: findings/code/harvard-star-clock-and-site-errors/jacket_long.csv
       label: Dates, exposures and Julian dates read from jackets of batch F
     - path: findings/code/harvard-star-clock-and-site-errors/jacket_single.csv
       label: Times read from the jackets of single plates
+    - path: findings/code/harvard-star-clock-and-site-errors/corrections_jackets.csv
+      label: Second pass, result for each of the 804 plates first left open and 4 swap partners
+    - path: findings/code/harvard-star-clock-and-site-errors/jacket_open.csv
+      label: Dates, exposures, times and fields read from 537 jackets in the second pass
+    - path: findings/code/harvard-star-clock-and-site-errors/overlap.csv
+      label: Our times beside Guillochon's for the 64 plates in both entries
     - path: findings/code/harvard-star-clock-and-site-errors/verify.py
-      label: Recomputes the darkness and horizon test
+      label: Recomputes the counts and the darkness and horizon test
   repo: null
-  data_inputs: "Exposure lists of about 420,000 plates from the public DASCH DR7 service, and plate jackets from Harvard Starglass, read 2026-12-28"
+  data_inputs: "Exposure lists of about 420,000 plates from the public DASCH DR7 service, and plate jackets from Harvard Starglass, read 2026-12-28 and 2026-12-29"
 credit:
   observed_by: "Harvard College Observatory; plates digitized by DASCH"
   measured_by: "Matt (@millarm) with Claude (Anthropic)"
@@ -68,7 +80,7 @@ known_check:
   date: "2026-12-29"
   sources:
     - "Skydex: all entries of this hunt, compared plate by plate"
-  result: "None of these plates has a correction on Skydex. James Guillochon's entry had flagged three of the batches (FA 1958, MC 1974-76, KA 1947-48) as wrong: the first without a correction, the other two as probably clock time read as star time."
+  result: "64 of our plates also appear in James Guillochon's corrections: 42 that we correct and 22 that we list without a time. The other 1,278 corrected plates have no correction on Skydex. His entry had also flagged three of the batches (FA 1958, MC 1974-76, KA 1947-48) as wrong: the first without a correction, the other two as probably clock time read as star time."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -189,13 +201,13 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Harvard's old sky photographs are used to see how stars changed long ago, so each needs the right time and place. We found 1,072 more with a wrong one and worked out the right one, and 804 others that cannot be right as listed.
+Harvard's old sky photographs are used to see how stars changed long ago, so each needs the right time and place. We found 1,320 with a wrong one and worked out the right one, and 559 others that cannot be right as listed. A few pictures had even been filed under another plate's number.
 
 ## Introduction
 [James Guillochon](https://skydex.org/harvard-plate-dates-and-times) and [Michael Coughlin](https://skydex.org/harvard-fa-plate-times-1949-1954) corrected about 4,000 Harvard plates. We tested nearly the whole catalogue in another way: was it dark, and was the field above the horizon?
 
 ## Methods
-We computed the height of the Sun and of the field for each listed exposure, and looked for runs of plates that fail. For each run we tried simple mix-ups. A clock reading taken for star time leaves a trace: the listed start falls on a whole minute of star time, which happens by chance for about one plate in eight. We then read the paper jackets where photographs exist. We did the analysis with Claude (Anthropic).
+We computed the height of the Sun and of the field for each listed exposure, and looked for runs of plates that fail. For each run we tried simple mix-ups. A clock reading taken for star time leaves a trace: the listed start falls on a whole minute of star time, which happens by chance for about one plate in eight. We then read the paper jackets where photographs exist. In a second pass we read 537 jackets of the 804 plates still open. We did the analysis with Claude (Anthropic).
 
 ## Results
 | Batch | Plates | What happened | Possible as listed | Corrected |
@@ -207,6 +219,7 @@ We computed the height of the Sun and of the field for each listed exposure, and
 | E: KA, 1947-48 | 167 | Eastern time read as star time | not measured | not measured |
 | F: impossible length | 36 | Start or end mistyped | 0 | 36 fit the jacket |
 | G: single plates | 10 | Various | 0 | 10 fit the jacket |
+| H: read from jackets | 248 | Mistyped times, dates and plate numbers | 3 swap partners | 248 fit the sky |
 
 The last two columns count exposures, for A to D only those whose field was measured from its stars. Clock times drawn at random fit 35 of 100 fields in batches B and C.
 
@@ -214,9 +227,21 @@ The last two columns count exposures, for A to D only those whose field was meas
 - **B:** all 183 exposures start on a whole star minute, for the wrong longitude in the catalogue (139.54 instead of 105.82 degrees west).
 - **C:** 25 jackets give a clock time; 24 agree within two minutes, and five say "EST". Five Julian dates agree within ten minutes, too.
 - **F:** the catalogue lists exposures of 12 hours to several days. The jackets we could read say 3 to 132 minutes.
+- **H:** 188 plates have a time or Julian date on the jacket. For 38 more, only one listed clock reading fits the jacket; for five the month was mistyped.
+- **Swapped pictures:** MF 25561 and 25721, MF 31525 and 31539, B 18681 and 18690, BI 1969 and 2004, IR 830 and 1262. Each jacket names the field measured on the other. For BI 2004 only the night is known.
+- **Wrong plate number:** the picture listed as MC 15579 is MC 15179, MF 3524 is MF 3549, MF 23752 is MF 23652, I 29800 is I 28900, MD 30902 is MD 30792, I 5876 is IR 5876, AM 14387 is AM 14587, and I 17557 is I 17357.
+- **Do not use yet:** 27 pictures show another field than the jacket names, while the listed time suits the jacket's field. Either the wrong plate was scanned or the star match is wrong.
+- **Test of the jacket times:** of 165 single plates with a time on the jacket, 149 were possible at that time. Times spread evenly over the same day fit 54 of 165.
+- **Against Guillochon's entry:** 19 plates have a time in both that he calls confirmed. 16 agree within 75 minutes. For AM 2144 and AM 2271 the jacket's Julian date supports ours; AM 2145 rests on the jacket date and the sky. For the other 23 shared plates he marked the hour doubtful, and we give one.
 
 ## Discussion
-- 432 plates are marked confirmed: a jacket, or a measured field that is impossible as listed and fits when corrected. The other 640 are probable, and batches D and E lean mostly on darkness and the whole star minutes.
+- 622 plates are marked confirmed: a jacket, or a measured field that is impossible as listed and fits when corrected. The other 698 are probable, and batches D and E lean mostly on darkness and the whole star minutes.
 - Corrected dates may be a day off where no jacket was read. In batches B and C, four of 86 jackets give a neighbouring date, and we used the jacket's for three of them.
 - We left out plates in batches B to E that the rule does not fit.
-- The 456 single plates and 348 long exposures need their jackets or logbooks read.
+- The 559 plates without a time need their logbooks read. For 16 the jacket gives the right night only, and for 67 we list two possible times. For 22, use the date or time in Guillochon's entry.
+- We read each jacket once, so a few misreadings are possible.
+- Swapped pictures can pass our test, so there may be more.
+
+## Corrections
+- 2026-12-29: Added 248 plates corrected from their jackets, and `corrections_jackets.csv`. The list without a corrected time falls from 804 plates to 559.
+- 2026-12-29: The first version said that none of its 1,072 plates had a correction on Skydex. That was wrong: ten are in Guillochon's entry, and so are 54 of the plates we listed as open. Our comparison had missed plate numbers written without leading zeros. `overlap.csv` lists them all.

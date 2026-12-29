@@ -18,3 +18,16 @@ for r in rows:
         t = dt.datetime.fromisoformat(r[k]); c[r['batch']][k] += sun(t, *s) < -9 and alt(t, float(r['ra']), float(r['dec']), *s) > 10
 print('plates corrected', len(plates['corrected']), '| impossible, still open', len(plates['open']-plates['corrected'])+len({r['plate'] for r in load('impossible_times.csv')}))
 for k, v in c.items(): print(f"{k}: {v['fields']} measured fields, possible as listed {v['recorded_mid_ut']}, corrected {v['corrected_mid_ut']}")
+# second pass: jackets of the plates left open above
+J = load('corrections_jackets.csv'); T = dt.datetime.fromisoformat; ut = lambda j: dt.datetime(2000, 1, 1, 12)+dt.timedelta(days=j-2451545)
+def ok(t, r, s=-9, a=8): L = float(r['site_lat']), float(r['site_lon_east']); return sun(t, *L) < s and alt(t, float(r['ra']), float(r['dec']), *L) > a
+new = {r['plate']: r['status'] for r in J if r['corrected_mid_ut']}; first = {r['plate']: r['status'] for r in rows if r['corrected_mid_ut']}
+listed = {r['plate'] for r in J if r['earlier_list'] != 'swap partner'}
+print('second pass: open before', len(listed), '| corrected now', len(new), Counter(new.values()), 'of them on the open list', len(set(new) & listed), '| still without a time', len(listed-set(new)))
+print('all corrected plates', len({**first, **new}), Counter({**first, **new}.values()))
+print('exposures by result', Counter((r['result'], r['status']) for r in J))
+print('corrected times in a dark sky with the field up', sum(ok(T(r['corrected_mid_ut']), r, -8, 8) for r in J if r['corrected_mid_ut']), 'of', sum(r['corrected_mid_ut'] != '' for r in J))
+S = [r for r in J if r['jacket_mid_jd'] and r['site_lat']]; noon = lambda r: int(float(r['jacket_mid_jd'])+float(r['site_lon_east'])/360)-float(r['site_lon_east'])/360
+print('single plates with a jacket time', len(S), '| possible at that time', sum(ok(ut(float(r['jacket_mid_jd'])), r) for r in S), '| at times spread evenly over the same night, noon to noon', round(sum(ok(ut(noon(r)+k/48), r) for r in S for k in range(48))/48, 1))
+O = load('overlap.csv'); G = {r['plate'] for r in O}; c = [r for r in O if r['our_mid_ut']]; f = [r for r in c if r['guillochon_status'] == 'confirmed']
+print("also in Guillochon's entry", len(G), '| with our time', len({r['plate'] for r in c}), '| his confirmed', len(f), 'agree within 75 min', sum(abs(int(r['ours_minus_his_mid_min'])) <= 75 for r in f), '| our corrected plates new to Skydex', len(set({**first, **new})-G), '| his time where we have none', len({r['plate'] for r in O if not r['our_mid_ut']}))
