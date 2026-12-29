@@ -1,7 +1,7 @@
 ---
 id: slltnz3
 name: SLLTNZ3
-short_description: "A faint icy world whose long orbit goes out to almost 400 times the Earth-Sun distance, found in old telescope images"
+short_description: "A faint icy world, now 48 times farther from the Sun than Earth, on an orbit that goes out to about 380 times"
 claim: "SLLTNZ3 is an extreme trans-Neptunian object candidate in public DECam images, measured at 7 positions on 6 nights in June 2018, July 2019 and August 2021. One orbit fits them all: barycentric a = 212 ± 15 au, e = 0.80, i = 13.5°, perihelion 41.7 au. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -33,14 +33,14 @@ images:
     label: "2021-08-10 · around 04:54 UTC · 44 exposures of 120 s, DECam VR, stars removed"
     crosshair: [0.666, 0.517]
   - src: findings/assets/slltnz3/field.webp
-    label: "Where it passed · the same patch with its stars. Circles mark the three positions (UTC). The object itself is too faint to see here"
+    label: "The three positions together · SLLTNZ3 is the bright dot in each circle (times in UTC). Joined from the three images before, stars removed"
     crosshair: false
 summary_rows:
   - label: orbit
     value: "a 212 ± 15 au · e 0.80 · i 13.5°"
     dim: "barycentric · one turn takes about 3,000 years"
   - label: distance
-    value: "45 au from the Sun in 2018"
+    value: "about 48 au from the Sun now (45 au in 2018)"
     dim: "closest 41.7 au, farthest about 380 au"
   - label: size
     value: "about 60 to 140 km"
@@ -101,7 +101,7 @@ reported_to: "The 7 positions of 2018 to 2021 were sent to the Minor Planet Cent
 
 ## Plain-language summary
 
-SLLTNZ3 is a faint icy body beyond Neptune, seen when it was 45 times farther from the Sun than Earth is. Its orbit is very long: at the far end it is almost 400 times farther than Earth, and one turn takes about 3,000 years. I found it in public images taken for other projects in 2018, 2019 and 2021.
+SLLTNZ3 is a faint icy body beyond Neptune, seen when it was 45 times farther from the Sun than Earth is. Today it is at about 48 times. Its orbit is very long: at the far end it will be about 380 times farther than Earth, and one turn takes about 3,000 years. I found it in public images taken for other projects in 2018, 2019 and 2021.
 
 ## Introduction
 
@@ -135,5 +135,6 @@ Two seasons are not enough to trust such a pair. In the whole comparison, about 
 ## Corrections
 
 - **2026-12-29:** added the probable images of June 2005, the simulation of the orbit, and the submission to the Minor Planet Center. The orbit at the top and the 7 positions did not change.
+- **2026-12-29, second update:** the fourth image now shows the object in its three positions. Before, it showed the star field, where the object is too faint to see. The distance today was added.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.
