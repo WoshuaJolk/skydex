@@ -1,0 +1,5 @@
+k2_part,eclipse,eclipses_used,offset_arcsec,scatter_arcsec,chi2_target,chi2_neighbor_g16p5,chi2_best_other_star,pixels
+c111,main,20,0.07,0.16,76,6598,6596,42
+c111,second,19,0.10,0.16,18,2576,2574,42
+c112,main,37,0.24,0.15,160,6385,6385,42
+c112,second,40,0.24,0.20,88,2684,2684,42
