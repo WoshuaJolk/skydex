@@ -1,0 +1,19 @@
+engines_stop,seen,extra_stars_expected_150_to_300_kms,engines_allowed_among_the_245,one_of_the_eight_cases
+after making the star 250 km/s faster,from the side,453,29,yes
+after making the star 250 km/s faster,at any angle,262,49,yes
+after making the star 400 km/s faster,from the side,527,25,yes
+after making the star 400 km/s faster,at any angle,411,32,yes
+after making the star 600 km/s faster,from the side,529,24,yes
+after making the star 600 km/s faster,at any angle,457,28,yes
+after 470 years,from the side,463,28,yes
+after 470 years,at any angle,382,34,yes
+after 250 years,from the side,333,39,no
+after 250 years,at any angle,267,48,no
+after 200 years,from the side,280,46,no
+after 200 years,at any angle,224,58,no
+after 150 years,from the side,214,60,no
+after 150 years,at any angle,172,75,no
+after 100 years,from the side,136,95,no
+after 100 years,at any angle,108,120,no
+after 60 years,from the side,54,239,no
+after 60 years,at any angle,39,245,no

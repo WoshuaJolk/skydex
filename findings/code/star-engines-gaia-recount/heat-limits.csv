@@ -1,0 +1,10 @@
+way_of_counting,looked_at,not_ruled_out_1_in_1000000,not_ruled_out_1_in_100000,not_ruled_out_1_in_10000,not_ruled_out_1_in_1000,not_ruled_out_1_in_100
+"all light counts as heat (main)",108264,14148,3815,591,148,46
+"the same, mass / 1.5 and size x 1.5",108264,31598,5703,1197,247,66
+"the same, distance and push two errors to the safe side",108264,17348,4199,693,162,52
+"the same, all of these to the safe side",108264,39500,6195,1423,268,71
+"star's own light taken off",108264,17863,1457,246,86,43
+"only giants (more than 5 times the Sun's size)",5588,5553,3477,533,111,12
+"only within 5 degrees of the Milky Way's middle plane",9429,2705,777,105,21,3
+"second counter, all light counts as heat",108241,,3769,557,115,
+"second counter, all to the safe side",108241,,6148,1389,235,

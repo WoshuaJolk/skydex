@@ -1,0 +1,23 @@
+number,place_in_the_paper,paper,recount,counted_again_by_recount.py
+"stars with a measured change of motion",section 2.1,"3,365,820","3,365,820",no
+"faster than 80 km/s",section 2.2,"251,096","251,096",no
+"of these, change at least 8 times its error",section 2.2,"109,666","109,666",yes
+"forward and backward within 1 degree",table 1,"630, 591","630, 591",yes
+"forward and backward within 2 degrees",table 1,"1,272, 1,154","1,272, 1,154",yes
+"forward and backward within 5 degrees",table 1,"3,176, 2,921","3,176, 2,921",yes
+"forward and backward within 10 degrees",table 1,"6,180, 5,963","6,180, 5,963",yes
+"forward and backward within 20 degrees",table 1,"12,259, 12,032","12,259, 12,032",yes
+"forward and backward within 45 degrees",table 1,"27,569, 27,255","27,569, 27,255",yes
+"forward and backward within 90 degrees",table 1,"55,027, 54,639","55,027, 54,639",yes
+"above 10 km/s, within 5 degrees",section 4.1,"37,860, 37,754","37,860, 37,754",yes
+"above 10 km/s, within 90 degrees",section 4.1,"680,967, 680,966","680,967, 680,966",yes
+"largest deviation, speed limit and angle free",section 4.1,"3.49 errors at 81 km/s and 5 degrees","the same",yes
+"luck makes one as large, speed limit and angle free",section 4.1,"14.9 in 100","15.0 in 100 (20,000 trials)",yes
+"luck makes one as large, third limit free, too",section 4.1,"55 in 100","55 in 100 (4,000 trials)",no
+"push changes little, forward and backward",table 2,"1,047, 954","1,046, 954",no
+"push changes much, forward and backward",table 2,"2,129, 1,967","2,130, 1,967",no
+"5 to 60 km/s, forward and backward",section 4.3,"33,914, 33,952","33,915, 33,953",no
+"score 5 to 8, forward minus backward",section 4.3,"-18, error 60","-18, error 60",yes
+"other motion of the Sun (Dehnen and Binney 1998)",section 4.3,"160, 2.0 errors","the same",no
+"other motion of the Sun (Coskunoglu and others 2011)",section 4.3,"237, 3.0 errors","the same",no
+"errors counted with their connection, forward and backward",section 4.3,"3,264, 3,009","3,264, 3,009",no
