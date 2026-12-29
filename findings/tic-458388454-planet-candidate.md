@@ -4,7 +4,7 @@ name: TIC 458388454
 short_description: A possible giant planet on a three-day orbit around a faint orange star
 claim: The 3.1% dip every 3.05772 days on the K dwarf TIC 458388454 (Tmag 13.6), listed as an eclipsing binary by
   Kostov et al. (2025), fits a companion of about 1.2 Jupiter radii. Gaia DR4 spectra limit its mass to below about
-  43 Jupiters (3 sigma), so it isn't a star.
+  50 Jupiters (3 sigma), so it isn't a star.
 claim_type: measurement
 status: candidate
 kind: exoplanet-transit-candidate
@@ -24,7 +24,7 @@ identifiers: [TIC 458388454, Gaia DR4 934288844400273024]
 summary_rows:
 - {label: companion, value: about 1.2 Jupiter radii, dim: for a star of 0.71 solar radii (TESS Input Catalog)}
 - {label: orbit, value: 3.05772 days, dim: mid-dip BJD 2458845.4505}
-- {label: mass limit, value: below about 43 Jupiters (3 sigma), dim: K = -0.9 +/- 2.7 km/s from Gaia DR4 epoch spectra;
+- {label: mass limit, value: below about 50 Jupiters (3 sigma), dim: K = 0.3 +/- 2.7 km/s from Gaia DR4 epoch spectra;
     a star of 80 Jupiters would give about 14 km/s}
 - {label: on the right star, value: ZTF dip 2.9 +/- 0.2%, dim: TESS dip 3.1%}
 - {label: second eclipse, value: 0.02 +/- 0.03%, dim: none seen}
@@ -122,10 +122,11 @@ The dip appears in all three sectors, with a combined strength of about 94 sigma
 
 ## Discussion
 
-This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf of up to about 43 Jupiters is still possible. A few precise velocity measurements at opposite points of the orbit would settle it. The size depends on the catalogue's size for the star.
+This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf of up to about 50 Jupiters is still possible. A few precise velocity measurements at opposite points of the orbit would settle it. The size depends on the catalogue's size for the star.
 
 Kostov et al. (2025, ApJS 279, 50) list the star among 7,936 new eclipsing binaries, with the same period and no second eclipse. Their catalogue doesn't give a mass. The Gaia DR4 spectra don't allow a stellar companion on this orbit.
 
 ## Corrections
 
 - 28th December 2026: the first version of this page said the star wasn't on any list we had checked, and called it a new discovery. It was already in the TESS Ten Thousand Catalog of eclipsing binaries (Kostov et al. 2025), which we hadn't checked. Credit for finding the dips belongs to them. The claim, the summary and the list of checks have been changed. The measurements haven't.
+- 29th December 2026: the mass limit has gone from about 43 to about 50 Jupiters. The first figure underestimated the noise in the spectra. The companion is still too light to be a star.

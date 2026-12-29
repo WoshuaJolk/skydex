@@ -2,7 +2,7 @@
 id: tic-198487336-eclipsing-binary
 name: TIC 198487336
 short_description: An eclipsing pair of stars in Draco with an orbit of 2.50 days
-claim: The star TIC 198487336 (Tmag 12.2) is an eclipsing pair with an orbit of 2.49692 days. It dims by about 11%, with a second dip of about 2% half an orbit later, in eight TESS sectors, and Gaia DR4 spectra show the brighter star moving in step with the eclipses. Automated lists had flagged the star before, but none we found calls it eclipsing with this orbit.
+claim: The star TIC 198487336 (Tmag 12.2) is an eclipsing pair with an orbit of 2.49692 days. It dims by about 11%, with a second dip of about 2% half an orbit later, in eight TESS sectors, and Gaia DR4 spectra show the brighter star moving in step with the eclipses. The EMONT catalogue (Montes 2026) had already listed it as eclipsing, with twice this orbit, and Kostov et al. (2025) had flagged it without a period.
 claim_type: confirmation
 status: candidate
 kind: eclipsing-binary
@@ -23,6 +23,7 @@ summary_rows:
 - {label: orbit, value: 2.49692 days (+/- 0.00001), dim: mid-eclipse BJD 2459559.1518 (+/- 0.001)}
 - {label: eclipses, value: "about 11%, then about 2%", dim: "half an orbit apart; TESS sectors 15, 20, 40, 41, 47, 48, 74 and 75"}
 - {label: velocity swing, value: "K = 66 +/- 3 km/s", dim: brighter star; 35 of 44 Gaia DR4 visits}
+- {label: listed before, value: "EMONT V97939 (Montes 2026)", dim: "with an orbit of 4.9958 days, twice ours"}
 - {label: already flagged, value: Kostov et al. 2025 table 2, dim: automated and unchecked; no period given}
 viewer_data:
   export_pill: P = 2.49692 d
@@ -108,7 +109,7 @@ reproduce:
   - {path: findings/code/tic-198487336-eclipsing-binary/velocities.csv, label: 'The velocity of the brighter star at each usable Gaia visit'}
   data_inputs: TESS full-frame images (MAST), Gaia DR4 epoch spectra and photometry (ESA). All public.
 credit: {observed_by: NASA TESS; ESA Gaia, measured_by: 'Claude (Anthropic), from public
-    images and spectra', found_by: 'Paul Friend, with search and analysis by Claude (Anthropic); first flagged by the automated search of Kostov et al. 2025'}
+    images and spectra', found_by: 'Paul Friend, with search and analysis by Claude (Anthropic); listed earlier in the EMONT catalogue by Jose Montes, and first flagged by the automated search of Kostov et al. 2025'}
 data: {survey: NASA TESS, release: 'Full-frame images, sectors 15, 20, 40, 41, 47, 48, 74 and 75; Gaia DR4', usage_rules: Public
     archive data}
 known_check:
@@ -123,11 +124,12 @@ known_check:
   - SIMBAD, South African mirror with data to April 2026
   - Gaia DR4 eclipsing binary and two-body orbit tables, and Gaia DR3 variability tables
   - Gaia DR4's automatic variable star classifier, in its main source table (added after first publication)
+  - EMONT catalogue of 100,000 eclipsing binaries (Montes 2026, Zenodo 24886983) (added after first publication)
   - The whole VizieR library (Harvard copy), searched by position
   - Ogiebo Survey, every file in its repository
   - Skydex findings, by TIC number and Gaia number
-  result: "Kostov et al. 2025 list the star in table 2, their automated list of about 870,000 stars with possible eclipses.
-    That table gives no period and the star was not vetted. Gaia DR4's automatic classifier has it as a variable star of the spotted, Sun-like kind (class SOLARLIKE), not as eclipsing. ALeRCE sorts its ZTF alerts by computer as a periodic star, without a settled type. The alerts are ZTF18acdwast, ZTF19adakfak and ZTF19aanbnan. TEQUILA notes a brightness change at this position, with no type or period. No list we checked has it as an eclipsing star with a period. SIMBAD has no entry for it."
+  result: "The EMONT catalogue, published on Zenodo in early December 2026, lists the star as EMONT V97939, an eclipsing binary with a period of 4.995799 days from TESS data. That's twice the orbit given here. Kostov et al. 2025 list the star in table 2, their automated list of about 870,000 stars with possible eclipses.
+    That table gives no period and the star was not vetted. Gaia DR4's automatic classifier has it as a variable star of the spotted, Sun-like kind (class SOLARLIKE), not as eclipsing. ALeRCE sorts its ZTF alerts by computer as a periodic star, without a settled type. The alerts are ZTF18acdwast, ZTF19adakfak and ZTF19aanbnan. TEQUILA notes a brightness change at this position, with no type or period. No other list we checked has it as an eclipsing star with a period. SIMBAD has no entry for it."
 reported_to: Nowhere else
 ---
 
@@ -135,7 +137,7 @@ reported_to: Nowhere else
 
 A star a little like the Sun and a fainter companion circle each other every two and a half days in Draco. We see the orbit almost edge-on, so each passes in front of the other once a lap. When the brighter star is partly covered the light drops by about a ninth, for just under three hours. Half a lap later there's a much smaller dip of about 2%.
 
-We weren't the first to notice something here. An automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually, and the ZTF survey has sent out automatic alerts about it. What we add is showing that it's an eclipsing pair, working out the orbit, and seeing the brighter star move in step with it.
+We weren't the first to notice something here. Jose Montes listed the star as an eclipsing pair in the EMONT catalogue, published in early December 2026, with an orbit twice as long as the one we find. Before that, an automated search by Kostov and colleagues flagged the star in 2025, among about 870,000 others that nobody had checked individually, and the ZTF survey has sent out automatic alerts about it. What we add is confirming the eclipses, showing that the orbit is half as long as listed, and seeing the brighter star move in step with it.
 
 ## Methods
 
@@ -154,3 +156,4 @@ We haven't given masses, because the fainter star's lines are too weak in Gaia's
 ## Corrections
 
 - 29th December 2026: the type of claim was changed from "new discovery" to "confirmation", because an automated list (Kostov et al. 2025) had already flagged this star as possibly eclipsing. We also added that Gaia DR4's automatic classifier has it as a different kind of variable star. The measurements haven't changed.
+- 29th December 2026: we've added that the EMONT catalogue (Montes 2026) already listed this star as an eclipsing pair, with a period of 4.9958 days. We missed it when we first checked, so our statement that no list gave a period was wrong. Our orbit is still 2.4969 days, for the reasons given under Results.

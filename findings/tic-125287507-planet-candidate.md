@@ -4,7 +4,7 @@ name: TIC 125287507
 short_description: A possible giant planet on a 1.76-day orbit around a star slightly bigger than the Sun in Puppis
 claim: A 0.65% dip every 1.75721 days on TIC 125287507 (Tmag 13.9), seen in four TESS sectors from 2019 to 2026
   and in Gaia DR4 brightness measurements, fits a companion of about 1.1 Jupiter radii. Gaia DR4 spectra limit its
-  mass to below about 71 Jupiters (3 sigma), just under the lightest ordinary stars.
+  mass to below about 100 Jupiters (3 sigma), so a very small star isn't quite ruled out.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidate
@@ -24,7 +24,7 @@ identifiers: [TIC 125287507, Gaia DR4 5726424232983666560, 2MASS 08134694-134846
 summary_rows:
 - {label: companion, value: about 1.1 Jupiter radii, dim: for a star of 1.44 solar radii (TESS Input Catalog)}
 - {label: orbit, value: 1.75721 days, dim: mid-dip BJD 2459642.870 (+/- 0.002)}
-- {label: mass limit, value: below about 71 Jupiters (3 sigma), dim: K = -1.5 +/- 3.9 km/s from Gaia DR4 epoch spectra;
+- {label: mass limit, value: below about 100 Jupiters (3 sigma), dim: K = -1.2 +/- 4.4 km/s from Gaia DR4 epoch spectra;
     a star of 80 Jupiters would give about 11 km/s}
 - {label: seen by Gaia, value: 0.42 to 0.69% dimmer on all five visits during a dip, dim: 1.1 +/- 0.2 times the
     TESS depth}
@@ -118,7 +118,7 @@ reported_to: Nowhere else
 
 ## Plain-language summary
 
-A star a little bigger than the Sun, about 3,900 light years away in Puppis, dims by about 0.65% for roughly two and a half hours every 1.76 days. Something about as wide as Jupiter seems to be passing in front of it. Gaia's measurements suggest it's too light to be an ordinary star. It may be a giant planet, or a brown dwarf, which is an object between a planet and a star.
+A star a little bigger than the Sun, about 3,900 light years away in Puppis, dims by about 0.65% for roughly two and a half hours every 1.76 days. Something about as wide as Jupiter seems to be passing in front of it. Gaia's measurements suggest it's probably too light to be an ordinary star. It may be a giant planet, or a brown dwarf, which is an object between a planet and a star. A very small star is unlikely but not ruled out.
 
 ## Methods
 
@@ -130,4 +130,8 @@ The dip appears in all four TESS sectors, with 52 dips covered. Alternate dips m
 
 ## Discussion
 
-This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf is still possible. The limit sits close to where ordinary stars begin, and depends on the catalogue's mass for the star. A faint eclipsing pair hidden in this star's light could also imitate a planet, and wouldn't show up as motion. A few precise velocity measurements at opposite points of the orbit would help settle it.
+This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf is still possible. The limit is slightly above where ordinary stars begin, at about 80 Jupiters. We put the chance of the companion being that heavy at under 1%, from the spectra alone. The limit depends on the mass assumed for the star. A faint eclipsing pair hidden in this star's light could also imitate a planet, and wouldn't show up as motion. A few precise velocity measurements at opposite points of the orbit would help settle it.
+
+## Corrections
+
+- 29th December 2026: the first version of this page gave a mass limit of about 71 Jupiters, just below the lightest ordinary stars. It was too tight, because we had underestimated the noise in the spectra and allowed speeds below zero, which can't be real. A second analysis gives about 100 Jupiters, so the page no longer says the companion is too light to be a star. The period, depth and size haven't changed.
