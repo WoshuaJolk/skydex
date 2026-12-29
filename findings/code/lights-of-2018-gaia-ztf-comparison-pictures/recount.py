@@ -30,13 +30,14 @@ def share(k, n):
     high = 1.0 if k == n else solve(lambda p: tail(k, n, p) - 0.025)
     return f"{k} of {n} = {100 * k / n:.0f} in 100 ({100 * low:.0f} to {100 * high:.0f})"
 
-lights, others, controls, look = (read(n + ".csv") for n in ("lights-298", "other-places", "controls", "nameless-look"))
+lights, others, controls, look, kinds, second, brighter = (read(n + ".csv") for n in ("lights-298", "other-places", "controls", "nameless-look", "kinds-298", "second-measurement-101", "brighter-alerts"))
+kind = {r["ztf_name"]: r for r in kinds}
 
 if len(sys.argv) == 3:
     a, d = float(sys.argv[1]), float(sys.argv[2])
     far = lambda r: 3600 * math.hypot(((float(r["ra_deg"]) - a + 180) % 360 - 180) * math.cos(math.radians(d)), float(r["dec_deg"]) - d)
     hit = [r for r in lights if far(r) <= 10]
-    for r in hit: print(f"{far(r):.1f} arcseconds away:", ", ".join(f"{k} {v}" for k, v in r.items() if v))
+    for r in hit: print(f"{far(r):.1f} arcseconds away:", ", ".join(f"{k} {v}" for k, v in {**r, **kind[r["ztf_name"]]}.items() if v))
     if not hit: print("None of the 298 lights. That doesn't mean that nothing shone there.")
     sys.exit()
 
@@ -56,9 +57,13 @@ print("  in Wasserbaech's table:", len(in_w), "(in no other list", str(sum(r["li
 print("  in all combinations:", dict(Counter(r["listed_in"] for r in lights).most_common()))
 print("  in none of the lists asked:", len(new), "| before we knew Lang's list:", len(first), "| as the plan counted, before we knew Lang's and Wasserbaech's tables:", len(older))
 one = lambda R: sum(r["gaia_days_seen"] == "1" for r in R)
-print("  of the", len(new), ": seen by Gaia on one day", one(new), "| on two or more", len(new) - one(new), "| long comparison picture", sum(r["long_comparison"] == "yes" for r in new), "(of all 298:", str(sum(r["long_comparison"] == "yes" for r in lights)) + ")")
+print("  of the", len(new), ": seen by Gaia on one day", one(new), "| on two or more", len(new) - one(new), "| time says less", sum(r["time_says_less"] == "yes" for r in new), "(of all 298:", str(sum(r["time_says_less"] == "yes" for r in lights)) + ")")
 
 print("     one look only", sum(r["gaia_looks_seen"] == "1" for r in new), "| two or more days and no caution", sum(r["gaia_days_seen"] != "1" and not r["caution"] for r in new), "| SIMBAD has something within 10 arcseconds:", dict(Counter(r["simbad_nearest"].split("(")[-1].split(",")[0] for r in new if "(" in r["simbad_nearest"])))
+two_names = [r for r in lights if r["other_ztf_name"]]; of_2018 = [r for r in two_names if int(r["other_name_alerts_2018"])]
+print("  with a second ZTF name:", len(two_names), "| of the", len(new), ":", sum(r in new for r in two_names), "| second name has alerts from 2018:", len(of_2018), "| of the", len(new), ":", sum(r in new for r in of_2018))
+shown = lambda y: sorted({a["ztf_name"] for a in brighter if (a["day"][:4] == "2018") == y})
+print("  ZTF's alerts called the light new in 2018:", shown(True), "| of the", len(new), ":", sum(r["ztf_name"] in shown(True) for r in new), "| only later:", [n for n in shown(False) if n not in shown(True)])
 print("  year of Gaia's brightest day, all 298:", dict(Counter(r["gaia_brightest_day"][:4] for r in lights)))
 
 print("\nTHE RULE, RUN AGAIN on the days in gaia-days-298.csv and gaia-days-other.csv")
@@ -118,19 +123,52 @@ for t, R in ((f"the {len(older)}", older), (f"the {len(first)} before we knew La
     print(f"  {t}:", share(sum(h), len(h)), "| 1 arcminute beside them:", share(sum(m), len(m)))
     print(f"     difference {100 * d:.0f} in 100 ({100 * ds[250]:.0f} to {100 * ds[9749]:.0f}) | share that stands beside galaxies as known supernovae do: {100 * d / (sum(k) / len(k) - sum(km) / len(km)):.0f} in 100 ({100 * qs[250]:.0f} to {100 * qs[9749]:.0f}); the ends come from a lottery and can differ by a point")
 
+print("\nWHAT WERE THEY? (kinds-298.csv)")
+WORDS = ("probably an exploding star", "probably in that galaxy, distance unknown", "in that galaxy, but faint", "can't tell")
+CHANCE = {WORDS[0]: 5, WORDS[1]: 24, WORDS[2]: 1}      # places with nothing, beside the lights, that get the same word: so many of 2,644
+word = lambda r: kind[r["ztf_name"]]["word"]
+for w in WORDS:
+    a, b = sum(word(r) == w for r in new), sum(word(r) == w for r in lights)
+    print(f"  {w}: {a} in none of the lists asked, {b - a} in another, {b} of all", f"| expected wrong by chance {CHANCE[w] / 2644 * len(lights):.1f}" if w in CHANCE else "")
+def way(z, steps=2000):
+    """millions of years that the light traveled, and light-years on the sky for one arcsecond (flat universe, H0 = 70, matter 0.3)"""
+    e = [(1 + x, math.sqrt(0.3 * (1 + x) ** 3 + 0.7)) for x in ((i + 0.5) * z / steps for i in range(steps))]
+    far = 299792.458 / 70 * math.fsum(1 / b for a, b in e) * z / steps * 3.2616e6      # light-years
+    return 977800 / 70 * math.fsum(1 / a / b for a, b in e) * z / steps, far / (1 + z) / 206265
+two = lambda x: f"{float(f'{x:.1e}'):,.0f}"
+suns = lambda k: 10 ** ((4.65 - float(k["true_brightness"])) / 2.5) / 1e6
+twelve = [r for r in new if word(r) == WORDS[0]]
+for t, R in (("the twelve", twelve), ("in Lang's tables and in no other list", [r for r in lights if only_lang(r) and word(r) == WORDS[0]]), ("faint", [r for r in new if word(r) == WORDS[2]])):
+    print(f"  {t}:")
+    for r in sorted(R, key=lambda r: float(kind[r["ztf_name"]]["chance_number"])):
+        k = kind[r["ztf_name"]]; years, one_arcsec = way(float(k["redshift"]))
+        print(f"     {r['ztf_name']} {r['name_there']}: light travels {round(years, -1):,.0f} million years | {two(suns(k))} million Suns | {round(one_arcsec * float(k['arcsec_from_galaxy']), -3):,.0f} light-years from the middle | days with Gaia {r['gaia_days_seen']} | {r['caution']} | chance number {k['chance_number']}")
+print("  of the twelve: one day with Gaia", one(twelve), "| a single look", sum("one look only" in r["caution"] for r in twelve))
+peak = min((a for a in brighter if a["ztf_name"] == "ZTF18adofatc"), key=lambda a: float(a["magnitude"])); k = kind["ZTF18adofatc"]; M = float(k["true_brightness"]) - float(k["light_mag"]) + float(peak["magnitude"])
+print(f"  ZTF18adofatc in ZTF's alerts, as {peak['name_of_the_alert']}: magnitude {peak['magnitude']} on {peak['day']}, absolute {M:.1f}, {two(suns({'true_brightness': M}))} million Suns")
+far = [kind[r["ztf_name"]] for r in new if word(r) == WORDS[1]]
+print("  of the", len(far), "without a distance: galaxy brighter than magnitude 18.6 at", sum(float(k["galaxy_i_mag"]) < 18.6 for k in far), "| second measurement:", dict(Counter(k["second_measurement"] for k in far)))
+ours = [r for r in second if r["our_word"] in WORDS[:3]]; doubt = [r for r in second if r["our_word"] == WORDS[3]]; empty = [r for r in second if r["what_it_is"].startswith("place")]
+seen = lambda R: [r for r in R if r["second_word"] != "not covered"]
+tied = lambda R: sum(r["second_word"].startswith("galaxy") for r in R)
+print(f"  second measurement: {len(second)} places, not covered {len(second) - len(seen(second))} | with a word {tied(seen(ours))} of {len(seen(ours))} (of {len(ours)}) tied to a galaxy | can't tell {tied(seen(doubt))} of {len(seen(doubt))} | empty places {tied(seen(empty))} of {len(seen(empty))}")
+both = [r for r in ours if r["our_redshift"] and r["second_redshift"]]
+star = [r for r in seen(ours) if r["our_word"] == WORDS[0]]
+print("     same redshift within 0.003:", sum(abs(float(r["our_redshift"]) - float(r["second_redshift"])) <= 0.003 for r in both), "of", len(both), "| probably an exploding star, found so, too:", sum(r["second_word"] == "galaxy, distance known" and -21 <= float(r["second_absolute_mag"]) <= -15.5 for r in star), "of", len(star))
+
 print("\nTESTS OF THE RULE")
 for t in ("rule on known supernovae", "rule on restless stars"):
     R = [r for r in controls if r["used_for"] == t]; print(f"  {t}:", sum(r["what_gaia_saw"] == "then" for r in R), "of", len(R), "at the right time |", dict(Counter(r["what_gaia_saw"] for r in R)))
 print("  could the time fit by accident?")
 for t, T, X in (("the 298", lights, [r for r in others if r["group"] == "not reported"]), ("the reported ones", reported, [r for r in others if r["group"] == "reported"])):
-    T = [r for r in T if r["long_comparison"] == "no"]; X = [r for r in X if r["what_gaia_saw"] == "other time" and r["long_comparison"] == "no"]
+    T = [r for r in T if r["time_says_less"] == "no"]; X = [r for r in X if r["what_gaia_saw"] == "other time" and r["time_says_less"] == "no"]
     c = [float(r["share_of_days_in_window"]) for r in T + X]; mean = sum(x / (1 - x) for x in c) / len(c)
     low, high = 0.0, 100.0      # upper end of the range for the count of lights at another time (Poisson)
     for _ in range(60):
         m = (low + high) / 2
         if math.exp(-m) * math.fsum(m ** i / math.factorial(i) for i in range(len(X) + 1)) > 0.025: low = m
         else: high = m
-    print(f"     {t}: {len(T)} at the right time, {len(X)} at another time (long comparison pictures left out): at most {low * mean:.1f} accidents; the mark was a tenth, {len(T) / 10:.1f}")
+    print(f"     {t}: {len(T)} at the right time, {len(X)} at another time (those where the time says less left out): at most {low * mean:.1f} accidents; the mark was a tenth, {len(T) / 10:.1f}")
 print("  look without names:")
 for t in dict.fromkeys(r["was"] for r in sorted(look, key=lambda r: r["was"])):
     R = [r for r in look if r["was"] == t]; print(f"     {t}:", dict(Counter(r["answer"] for r in R)), "| brightest day agrees:", sum(r["brightest_day_agrees"] == "yes" for r in R))
