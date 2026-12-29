@@ -1,0 +1,107 @@
+{
+  "program": 1400,
+  "field": "1_XMM-LSS_Deep",
+  "skycells_scanned": 1004,
+  "area_deg2": 5.0,
+  "blind_trigger_rows": 39607,
+  "pilot_single_visit_ghost_pct": {
+    "F087": 55.0,
+    "F106": 53.1,
+    "F129": 51.0,
+    "F146": 44.0,
+    "F213": 44.0
+  },
+  "selection_cuts": {
+    "f213_min_visits": 4,
+    "f213_ab_range": [
+      21.0,
+      24.4
+    ],
+    "f213_ext_max": 0.2,
+    "f146_r50_max_arcsec": 0.145,
+    "f213_r50_max_arcsec": 0.178,
+    "f146_minus_f213_min": 1.35
+  },
+  "dropped_audit": {
+    "resolved_edge_source": {
+      "ra_deg": 35.387582,
+      "dec_deg": -5.49852,
+      "reason": "Resolved in stacked F213 (z=-3.25 sigma vs stars) and clipped by skycell edge"
+    },
+    "spitzer_unmatched_compact": [
+      {
+        "ra_deg": 35.560329,
+        "dec_deg": -4.059536,
+        "reason": "No Spitzer DeepDrill IRAC match within 1.2 arcsec"
+      },
+      {
+        "ra_deg": 34.570041,
+        "dec_deg": -4.136496,
+        "reason": "No Spitzer DeepDrill IRAC match within 1.2 arcsec"
+      },
+      {
+        "ra_deg": 35.117213,
+        "dec_deg": -5.523791,
+        "reason": "No Spitzer DeepDrill IRAC match within 1.2 arcsec"
+      }
+    ],
+    "track_3a_z9_11_null_count": 9,
+    "track_3a_z9_11_null_reason": "All 9 single-visit F087=0, F106=0 blue dropout candidates showed 3.5-19 sigma flux in 4-9 visit stacked F087/F106 pixels.",
+    "sharp_xray_agn_recovered": [
+      {
+        "iauname": "5XMM J021911.4-051508",
+        "ra_deg": 34.79839,
+        "dec_deg": -5.2526,
+        "ned_z": 2.685
+      },
+      {
+        "iauname": "5XMM J021736.7-052920",
+        "ra_deg": 34.40278,
+        "dec_deg": -5.48903,
+        "ned_z": 3.56
+      }
+    ],
+    "resolved_wider_r50_count": 5,
+    "resolved_wider_r50_f213_z_range": [
+      -10.44,
+      -3.8
+    ],
+    "resolved_wider_r50_range": [
+      0.16,
+      0.2
+    ]
+  },
+  "cluster_min_visits": 3,
+  "initial_blind_cuts": {
+    "f213_r50_max_arcsec": 0.225,
+    "f213_ext_max": 0.35,
+    "f146_minus_f213_min": 1.0,
+    "f213_min_visits": 4
+  },
+  "lrd1_ned_match": "SSTSL2 J022241.67-042918.3 (0.3 arcsec, no redshift)",
+  "area_nominal_sum_deg2": 5.85,
+  "area_exact_union_deg2": 4.996,
+  "funnel_counts": {
+    "start_sharp_roman": 83,
+    "after_cut1_xmmi12_match": 45,
+    "after_cut2_xmmi12_color_ge_0.15": 17,
+    "after_cut3_optical_faint": 9,
+    "after_cut4_5xmm_nondet": 7,
+    "after_cut5_pooled_psf_wcs": 4
+  },
+  "prior_art_checks": {
+    "ma2026_apj1000_59_table3_rows": 182,
+    "ma2026_xmmlss_rows": 108,
+    "ma2026_overlap_with_4_survivors": 0,
+    "ma2026_min_sep_arcsec": 352.8,
+    "skydex_pr5276_overlap_with_4_survivors": 0,
+    "pinho2026_zenodo25755605_overlap_with_4_survivors": 0,
+    "hatfield2022_vizier_table": "J/MNRAS/513/3719/xmmphotz"
+  },
+  "psf_3sigma_rule": {
+    "f213_z_local_max_abs": 3.0,
+    "f213_z_pooled_max_abs": 3.0,
+    "require_gaia_wcs_verified": true,
+    "note": "Pooled 7-skycell RMS MAD added post-hoc; both local and pooled 3.0-sigma metrics are reported for every target."
+  }
+}
