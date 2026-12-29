@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-12-29",
+  "parent_pr": 2661,
+  "mpc_get_obs_2025_nj552": "11 obs, X05 only (2025-07-02..29, 27-day arc)",
+  "mpc_wamo_rl00k7v": "9/9 lines status='I' (ITF, iau_desig=null)",
+  "skybot_2026_12_29": {
+    "status": "ok_match",
+    "http": 200,
+    "complete": true,
+    "matches_120as": [
+      {
+        "num": "98822",
+        "name": "2000 YR132",
+        "class": "MB>Middle",
+        "mv": "18.2",
+        "sep_as": 89.327,
+        "dra_ashr": "-34.4454",
+        "ddec_ashr": "5.499"
+      }
+    ],
+    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2458672.816260&-ra=308.123243&-dec=-18.754210&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexLocal"
+  },
+  "jpl_sb_ident_2026_12_29": "timeout (90.4s, JPL sb_ident slow/rate-limited)",
+  "nearby_excluded": "(98822) 2000 YR132 (MB>Middle, sep=89.3\", dv=32.6\"/h)"
+}

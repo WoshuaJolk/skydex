@@ -1,0 +1,28 @@
+{
+  "date_utc": "2026-12-29",
+  "split_a_z": 8.13,
+  "split_b_z": 4.43,
+  "rev_vel_z_center": 0.25,
+  "static_z_center": 1.02,
+  "witness_max_z": [
+    1.37,
+    1.41,
+    1.54,
+    1.09
+  ],
+  "raw_ori_status": "UNAVAILABLE (NOIRLab adv_search timed out on 2026-12-29 UTC for expnum 871326/871626 CCD 13; kept explicitly pending)",
+  "raw_ori_receipt": {
+    "871326": {
+      "status": "timeout",
+      "ok": false,
+      "path": "raw_871326_ccd13.fits.fz",
+      "error": "NOIRLab adv_search read timed out (117.6s, archive degraded)"
+    },
+    "871626": {
+      "status": "timeout",
+      "ok": false,
+      "path": "raw_871626_ccd13.fits.fz",
+      "error": "NOIRLab adv_search read timed out (117.6s, archive degraded)"
+    }
+  }
+}
