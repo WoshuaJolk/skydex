@@ -1,0 +1,7 @@
+name,value,meaning
+gain_70_days_ln,0.07706,97.5 of 100 of 117 ordinary points gain less in 70 days (logarithm)
+loss_70_days_ln,-0.1132,99 of 100 lose less than this
+line_excess_ln,0.99428,99 of 100 ordinary points have less extra light in F657N (logarithm)
+line_color_a,0.060617,usual extra light of ordinary points in F657N: a + b x ln(F555W/F814W)
+line_color_b,-0.056753,the same
+f658n_over_f657n,1.21495,"the same 34 points in 2003 (F658N) and 2024 (F657N), middle ratio"

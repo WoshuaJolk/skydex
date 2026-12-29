@@ -1,0 +1,10 @@
+date,mjd,telescope,filter,magnitude,error,system,ujy,source,note
+2019-07-01,58665.14,Hubble WFC3,F555W,20.33,0.01,Vega,27.5,Baer-Way and others 2024 (arXiv 2401.12185),"program 15151, the same picture as ours; the paper prints no day"
+2019-07-01,58665.16,Hubble WFC3,F814W,19.03,0.01,Vega,59.83,Baer-Way and others 2024 (arXiv 2401.12185),"program 15151, the same picture as ours; the paper prints no day"
+2019-12-08,58825.48,Subaru FOCAS,V,21.47,0.13,Vega,,Reguitti and others 2024 (arXiv 2409.16890),other filter
+2019-12-08,58825.48,Subaru FOCAS,R,20.8,0.31,Vega,,Reguitti and others 2024 (arXiv 2409.16890),other filter; holds the hydrogen line
+2020-12-02,59185.04,Hubble WFC3,F555W,22.71,0.02,Vega,3.07,Baer-Way and others 2024 (arXiv 2401.12185),the same picture as ours
+2020-12-02,59185.03,Hubble WFC3,F814W,21.97,0.03,Vega,3.99,Baer-Way and others 2024 (arXiv 2401.12185),the same picture as ours
+2022-09-23,59845.33,Very Large Telescope FORS2,r,21.11,0.07,AB,13.06,Reguitti and others 2024 (arXiv 2409.16890),red filter that holds the hydrogen line: not to be compared with ours directly
+2022-09-27,59849.21,Very Large Telescope FORS2,r,21.08,0.05,AB,13.43,Reguitti and others 2024 (arXiv 2409.16890),the same
+2022-10-21,59873.17,MPG/ESO 2.2 m WFI,R,20.87,0.15,Vega,,Reguitti and others 2024 (arXiv 2409.16890),the same
