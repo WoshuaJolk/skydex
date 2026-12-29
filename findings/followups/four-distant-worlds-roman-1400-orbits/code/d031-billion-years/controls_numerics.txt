@@ -1,0 +1,10 @@
+== step size and IAS15 (ctlD.py)
+VP113 half largest difference a 0.0 q 0.0 allowed (0.1, 0.01)
+VP113 ias15 largest difference a 0.0 q 0.0 allowed (0.1, 0.01)
+C34 half largest difference a 0.0157 q 5e-05 allowed (0.5, 0.05)
+C34 ias15 largest difference a 0.021 q 7e-05 allowed (0.5, 0.05)
+== energy (energy.py)
+step 0.4 yr, 100,000 yr: energy error min -1.3e-06 max 3.8e-07, mean of first and last fifth 3.44e-09 1.70e-09
+step 0.2 yr, 100,000 yr: energy error min -3.0e-07 max 9.4e-08, mean of first and last fifth 5.91e-10 5.03e-10
+== Pluto (ana.py pluto)
+E Pluto: empty sector, deg: {'3:2': [190.0, 190.0, 190.0], '5:3': [1.0, 1.0, 1.0], '7:4': [1.0, 1.0, 1.0]} dE -4.898581051904216e-08
