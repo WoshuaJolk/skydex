@@ -29,7 +29,7 @@ Not recalculated here, but taken from our studies, whose data and programs are n
 - 20 to 21 with the hidden ones, the 180 doubtful cases and the 29.
 - The tests (104 of 104, 66 of 67, and the later one: 146 of 147), the 317 unclear lights.
 - 819 lights, and the lists we asked.
-- How many kinds could be wrong (95% limits): 5 in 100 type Ia and 7 in 100 core collapses from the 146 of 147; 20 to 26 in 100 core collapses from the galaxies beside 130 reported supernovae.
+- How many kinds could be wrong (95% limits): 5 in 100 type Ia and 7 in 100 core collapses from the 146 of 147; 16 to 20 in 100 core collapses from the galaxies beside 156 reported supernovae.
 
 103 is our sum of two published numbers: 99 of the 123 and all four hidden ones.
 

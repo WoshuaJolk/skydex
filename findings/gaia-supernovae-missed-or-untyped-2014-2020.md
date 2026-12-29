@@ -90,7 +90,7 @@ credit:
 data:
   survey: "Gaia DR4; public lists of reported lights as named under known_check"
   release: "Gaia DR4 (December 2026)"
-  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. Our tables and the figure: CC BY 4.0."
+  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. It used the NASA/IPAC Extragalactic Database (NED), operated by the California Institute of Technology and funded by NASA. Our tables and the figure: CC BY 4.0."
 known_check:
   date: '2026-12-27'
   sources:
@@ -163,7 +163,11 @@ Three rows have only ranges: the spectra there were stronger than those of the k
 
 Of the 553, 370 have unclear spectra. We work out how many are supernovae, we don't see it. Counting from type Ia alone gives 23. Later corrections move the 20 between 19 and 21.
 
-The types rest on two programs, not on a large telescope. On 580 known supernovae they gave 386 types, and 384 were right by the lists. Made as faint as the lights asked here, 146 of 147 were right: at most 5 in 100 wrong type Ia and 7 in 100 wrong core collapses in a later test of ours. But known ones are easier: brighter, and farther from the middle of their galaxy. The galaxies beside 130 of the 383 allow at most 6 and 20 to 26 in 100, and for core collapses this larger number counts. All are 95% limits. No astronomer has checked this, and all our programs and readers are the same AI model.
+The types rest on two programs, not on a large telescope. On 580 known supernovae they gave 386 types, and 384 were right by the lists. Made as faint as the lights asked here, 146 of 147 were right: at most 5 in 100 wrong type Ia and 7 in 100 wrong core collapses in a later test of ours. But known ones are easier: brighter, and farther from the middle of their galaxy.
+
+So we also asked the galaxies beside the lights, because a wrong type mostly comes with a wrong distance. Beside 156 of the 383 others have measured one: SDSS, DESI, 6dF and 2dF, and for 26 of them works collected in NASA's database NED. In 146 of the 156 the distances agree closely. Among types like these, with a measured galaxy beside them, at most 5 in 100 type Ia and 16 to 20 in 100 core collapses are wrong, and for core collapses this larger number counts. That also uses the brightness of the lights. With the distance alone it would be about 9 to 12 and 19 to 23 in 100. No single type is proven by this.
+
+All are 95% limits. No astronomer has checked this, and all our programs and readers are the same AI model.
 
 The same count with another survey that recognizes supernovae without asking who reported them would settle it.
 
