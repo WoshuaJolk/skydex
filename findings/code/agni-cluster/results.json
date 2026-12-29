@@ -1,0 +1,626 @@
+{
+  "id": "agni-cluster",
+  "name": "Agni (GDR4 J0226+5244)",
+  "claim_classification": "new cluster linkage / candidate embedded Herbig Be + Class I/II YSO star-forming cluster",
+  "coordinates": {
+    "ra_deg": 36.596674,
+    "dec_deg": 52.747573,
+    "l_deg": 137.1588,
+    "b_deg": -7.4815
+  },
+  "host_molecular_cloud": {
+    "name": "PGCC G137.18-7.50",
+    "ra_deg": 36.611019,
+    "dec_deg": 52.720039,
+    "offset_from_agni_arcmin": 1.73,
+    "geometry": "Agni lies 1.73' N of the PGCC G137.18-7.50 centroid, inside its 9.70' x 6.08' cold-clump envelope (S/N = 61.68, T_dust = 12.88 K, N(H2) = 4.05e20 cm^-2).",
+    "major_arcmin": 9.7,
+    "minor_arcmin": 6.08,
+    "temperature_k": 12.88,
+    "n_h2_cm2": 4.04983e+20,
+    "snr": 61.68
+  },
+  "archive_verification": {
+    "esa_dr4_cone_arcmin": 16.0,
+    "count_star": 9048,
+    "fetched_rows": 9048,
+    "truncated": false,
+    "q_std_rows": 8031,
+    "med_tentative_parallax_bias_mas": -0.05689
+  },
+  "primary_membership": {
+    "definition": "r <= 2.0' (plus 4th Marton+16 YSO at r = 2.032' in r <= 2.1'), dPM <= 0.25 mas/yr around (pmra=+0.0478, pmdec=-2.0531), G <= 21.0, RUWE < 1.4, vis >= 14, astrometric_params >= 31, unreliable_astrometry = False, unreliable_g_photometry = False",
+    "n_stars_r2p0": 11,
+    "n_systems_r2p0_dedup": 10,
+    "n_stars_r2p1": 12,
+    "n_systems_r2p1_dedup": 11,
+    "n_r1p5": 8,
+    "n_r0p75": 6,
+    "r50_arcmin": 0.553,
+    "r50_pc": 0.42,
+    "vis_periods_range": [
+      32,
+      37
+    ],
+    "ruwe_range": [
+      0.97,
+      1.132
+    ],
+    "deduplicated_binary": {
+      "system_id": "S09",
+      "source_ids": [
+        452411445277662208,
+        452411449571717888
+      ],
+      "sep_arcsec": 1.586,
+      "projected_sep_au_at_2p58kpc": 4092.0,
+      "allwise_id": "WISEA J022634.52+524442.0",
+      "tns_id": "AT 2017afb"
+    },
+    "morphology_r2p0": {
+      "quadrants": {
+        "NE": 4,
+        "NW": 1,
+        "SE": 3,
+        "SW": 3
+      },
+      "axis_ratio_b_over_a": 0.405,
+      "pa_deg_e_of_n": 77.3
+    },
+    "max_classprob_dsc_galaxy": 1.0205972e-05,
+    "max_classprob_dsc_quasar": 2.5543196e-07
+  },
+  "astrophysical_parameters": {
+    "pmra_mas_yr": 0.0476,
+    "pmra_err_mas_yr": 0.0052,
+    "pmra_chi2_red": 0.32,
+    "pmdec_mas_yr": -2.055,
+    "pmdec_err_mas_yr": 0.0052,
+    "pmdec_chi2_red": 2.43,
+    "plx_r2p0_11stars": {
+      "n": 11,
+      "mu": 0.3875,
+      "err": 0.0124,
+      "snr": 31.2,
+      "chi2_red": 0.71,
+      "p_chi2": 0.7158
+    },
+    "plx_r2p0_10systems": {
+      "n": 10,
+      "mu": 0.3873,
+      "err": 0.0125,
+      "snr": 31.06,
+      "chi2_red": 0.79,
+      "p_chi2": 0.6287
+    },
+    "plx_r2p1_12stars": {
+      "n": 12,
+      "mu": 0.3887,
+      "err": 0.0121,
+      "snr": 32.03,
+      "chi2_red": 0.67,
+      "p_chi2": 0.7726
+    },
+    "plx_r2p1_11systems": {
+      "n": 11,
+      "mu": 0.3886,
+      "err": 0.0122,
+      "snr": 31.91,
+      "chi2_red": 0.73,
+      "p_chi2": 0.6967
+    },
+    "ms_vs_dnper_lock": {
+      "faint_pms_G_gt_17p5_n10": {
+        "n": 10,
+        "mu": 0.4144,
+        "err": 0.0496,
+        "snr": 8.35,
+        "chi2_red": 0.75,
+        "p_chi2": 0.6592
+      },
+      "dn_per_G_le_17p5_n1": {
+        "n": 1,
+        "mu": 0.3857,
+        "err": 0.0128,
+        "snr": 30.06,
+        "chi2_red": null,
+        "p_chi2": null
+      },
+      "delta_plx_mas": 0.0287,
+      "delta_plx_sigma": 0.56
+    },
+    "distance_kpc": 2.58,
+    "distance_err_kpc": 0.08,
+    "R_GC_kpc": 10.2,
+    "Z_pc": -310.0,
+    "galactocentric_constants": {
+      "R_0_kpc": 8.178,
+      "z_sun_pc": 20.8
+    },
+    "v_lsr_flat_rotation_kms": -31.6,
+    "v_lsr_note": "Flat rotation curve V_0=236 km/s, R_0=8.178 kpc at l=137.159 deg, b=-7.481 deg, d=2.58 kpc.",
+    "mist_v1p2_pms_age_myr": "1.0-3.2 (logAge = 6.0-6.5, A_V = 1.9-2.2 mag, [Fe/H]=0.0)"
+  },
+  "statistical_tests": {
+    "n_lee_trials": 41800,
+    "lee_definition": "418 Batch-2 PGCC cones x 100 effective aperture/PM trials",
+    "deduplicated_apertures_bg_4_16": {
+      "r0p75": {
+        "r_am": 0.75,
+        "n_raw": 6,
+        "n_systems": 6,
+        "n_bg_4_16": 47,
+        "alpha_geom": 0.002344,
+        "alpha_dust": 0.002251,
+        "dfac_exact": 0.9603,
+        "n_nonpm_in": 13,
+        "n_nonpm_bg_4_16": 5776,
+        "exp_raw": 0.11,
+        "exp_dust": 0.106,
+        "z_lima_raw": 5.96,
+        "p_lima_raw": 1.285620015433263e-09,
+        "p_lee_lima_raw": 5.3738916645110395e-05,
+        "z_lima_dust": 6.0,
+        "p_lima_dust": 1.006761532520834e-09,
+        "p_lee_lima_dust": 4.208263205937087e-05,
+        "z_prop": 5.65,
+        "p_prop": 8.083416068401177e-09,
+        "p_lee_prop": 0.0003378867916591692,
+        "N_cone_hyp": 8031,
+        "K_clpm_hyp": 63,
+        "n_in_all_hyp": 21,
+        "z_hyper": 5.63,
+        "p_hyper": 9.045288380411298e-09,
+        "p_lee_hyper": 0.00037809305430119226
+      },
+      "r1p00": {
+        "r_am": 1.0,
+        "n_raw": 7,
+        "n_systems": 7,
+        "n_bg_4_16": 47,
+        "alpha_geom": 0.004167,
+        "alpha_dust": 0.003809,
+        "dfac_exact": 0.9141,
+        "n_nonpm_in": 22,
+        "n_nonpm_bg_4_16": 5776,
+        "exp_raw": 0.196,
+        "exp_dust": 0.179,
+        "z_lima_raw": 5.96,
+        "p_lima_raw": 1.2594106278451953e-09,
+        "p_lee_lima_raw": 5.2643364243929164e-05,
+        "z_lima_dust": 6.06,
+        "p_lima_dust": 6.739185985206485e-10,
+        "p_lee_lima_dust": 2.8169797418163108e-05,
+        "z_prop": 5.76,
+        "p_prop": 4.117306454954087e-09,
+        "p_lee_prop": 0.00017210340981708085,
+        "N_cone_hyp": 8031,
+        "K_clpm_hyp": 63,
+        "n_in_all_hyp": 35,
+        "z_hyper": 5.67,
+        "p_hyper": 7.34986825137655e-09,
+        "p_lee_hyper": 0.0003072244929075398
+      },
+      "r1p50": {
+        "r_am": 1.5,
+        "n_raw": 8,
+        "n_systems": 8,
+        "n_bg_4_16": 47,
+        "alpha_geom": 0.009375,
+        "alpha_dust": 0.007791,
+        "dfac_exact": 0.831,
+        "n_nonpm_in": 45,
+        "n_nonpm_bg_4_16": 5776,
+        "exp_raw": 0.441,
+        "exp_dust": 0.366,
+        "z_lima_raw": 5.49,
+        "p_lima_raw": 2.03052835112274e-08,
+        "p_lee_lima_raw": 0.0008487608507693053,
+        "z_lima_dust": 5.74,
+        "p_lima_dust": 4.829181034420021e-09,
+        "p_lee_lima_dust": 0.00020185976723875688,
+        "z_prop": 5.5,
+        "p_prop": 1.9052116156389683e-08,
+        "p_lee_prop": 0.0007963784553370887,
+        "N_cone_hyp": 8031,
+        "K_clpm_hyp": 63,
+        "n_in_all_hyp": 70,
+        "z_hyper": 5.3,
+        "p_hyper": 5.849972112740708e-08,
+        "p_lee_hyper": 0.002445288343125616
+      },
+      "r2p00": {
+        "r_am": 2.0,
+        "n_raw": 11,
+        "n_systems": 10,
+        "n_bg_4_16": 47,
+        "alpha_geom": 0.016667,
+        "alpha_dust": 0.0116,
+        "dfac_exact": 0.696,
+        "n_nonpm_in": 67,
+        "n_nonpm_bg_4_16": 5776,
+        "exp_raw": 0.783,
+        "exp_dust": 0.545,
+        "z_lima_raw": 5.55,
+        "p_lima_raw": 1.4090018526725668e-08,
+        "p_lee_lima_raw": 0.0005889627744171329,
+        "z_lima_dust": 6.12,
+        "p_lima_dust": 4.552008797894687e-10,
+        "p_lee_lima_dust": 1.9027396775199792e-05,
+        "z_prop": 5.9,
+        "p_prop": 1.7684299432361686e-09,
+        "p_lee_prop": 7.392037162727184e-05,
+        "N_cone_hyp": 8031,
+        "K_clpm_hyp": 63,
+        "n_in_all_hyp": 111,
+        "z_hyper": 5.58,
+        "p_hyper": 1.1697597801195952e-08,
+        "p_lee_hyper": 0.0004889595880899907
+      },
+      "r2p10": {
+        "r_am": 2.1,
+        "n_raw": 12,
+        "n_systems": 11,
+        "n_bg_4_16": 47,
+        "alpha_geom": 0.018375,
+        "alpha_dust": 0.012985,
+        "dfac_exact": 0.7067,
+        "n_nonpm_in": 75,
+        "n_nonpm_bg_4_16": 5776,
+        "exp_raw": 0.864,
+        "exp_dust": 0.61,
+        "z_lima_raw": 5.8,
+        "p_lima_raw": 3.21975150887323e-09,
+        "p_lee_lima_raw": 0.000134585613070901,
+        "z_lima_dust": 6.38,
+        "p_lima_dust": 8.782882925792471e-11,
+        "p_lee_lima_dust": 3.671245062981253e-06,
+        "z_prop": 6.16,
+        "p_prop": 3.5540006271484305e-10,
+        "p_lee_prop": 1.485572262148044e-05,
+        "N_cone_hyp": 8031,
+        "K_clpm_hyp": 63,
+        "n_in_all_hyp": 123,
+        "z_hyper": 5.87,
+        "p_hyper": 2.176745032636735e-09,
+        "p_lee_hyper": 9.098794236421553e-05
+      }
+    },
+    "pm_ring_8offset_r2p0_dedup": [
+      {
+        "label": "TARGET",
+        "pmra": 0.0478,
+        "pmdec": -2.0531,
+        "n_on": 10,
+        "n_bg_4_16": 47,
+        "exp": 0.783,
+        "z_lima_raw": 5.55
+      },
+      {
+        "label": "OFFSET_000deg",
+        "pmra": 0.6478,
+        "pmdec": -2.0531,
+        "n_on": 1,
+        "n_bg_4_16": 52,
+        "exp": 0.867,
+        "z_lima_raw": 0.14
+      },
+      {
+        "label": "OFFSET_045deg",
+        "pmra": 0.4721,
+        "pmdec": -1.6288,
+        "n_on": 3,
+        "n_bg_4_16": 65,
+        "exp": 1.083,
+        "z_lima_raw": 1.49
+      },
+      {
+        "label": "OFFSET_090deg",
+        "pmra": 0.0478,
+        "pmdec": -1.4531,
+        "n_on": 2,
+        "n_bg_4_16": 70,
+        "exp": 1.167,
+        "z_lima_raw": 0.69
+      },
+      {
+        "label": "OFFSET_135deg",
+        "pmra": -0.3765,
+        "pmdec": -1.6288,
+        "n_on": 2,
+        "n_bg_4_16": 75,
+        "exp": 1.25,
+        "z_lima_raw": 0.61
+      },
+      {
+        "label": "OFFSET_180deg",
+        "pmra": -0.5522,
+        "pmdec": -2.0531,
+        "n_on": 0,
+        "n_bg_4_16": 49,
+        "exp": 0.817,
+        "z_lima_raw": -1.27
+      },
+      {
+        "label": "OFFSET_225deg",
+        "pmra": -0.3765,
+        "pmdec": -2.4774,
+        "n_on": 0,
+        "n_bg_4_16": 31,
+        "exp": 0.517,
+        "z_lima_raw": -1.01
+      },
+      {
+        "label": "OFFSET_270deg",
+        "pmra": 0.0478,
+        "pmdec": -2.6531,
+        "n_on": 0,
+        "n_bg_4_16": 25,
+        "exp": 0.417,
+        "z_lima_raw": -0.91
+      },
+      {
+        "label": "OFFSET_315deg",
+        "pmra": 0.4721,
+        "pmdec": -2.4774,
+        "n_on": 1,
+        "n_bg_4_16": 22,
+        "exp": 0.367,
+        "z_lima_raw": 0.85
+      }
+    ],
+    "sensitivity_grid_30cell_raw_11stars": {
+      "grid_spec": "r in [0.5, 0.75, 1.0, 1.5, 2.0, 2.5]' x dPM in [0.15, 0.20, 0.25, 0.30, 0.35] mas/yr (30 cells)",
+      "z_raw_range": [
+        4.63,
+        6.57
+      ],
+      "cells_ge_5sigma": 25,
+      "cells_p_lee_lt_1e4": 11
+    },
+    "sensitivity_grid_30cell_dedup": {
+      "grid_spec": "r in [0.5, 0.75, 1.0, 1.5, 2.0, 2.5]' x dPM in [0.15, 0.20, 0.25, 0.30, 0.35] mas/yr (30 cells)",
+      "z_raw_range": [
+        4.48,
+        6.38
+      ],
+      "cells_ge_5sigma": 23,
+      "cells_p_lee_lt_1e4": 9
+    },
+    "radial_profile_bg6_16": {
+      "cluster_pm_per_arcmin2": 0.05932,
+      "non_pm_per_arcmin2": 7.70599,
+      "core_spike_ratio": 57.2
+    },
+    "gaia_dr3_recovery_r8_bg3_8": {
+      "r0p75": {
+        "n_on": 5,
+        "n_bg_3_8": 27,
+        "z_lima": 4.33
+      },
+      "r1p20": {
+        "n_on": 6,
+        "n_bg_3_8": 27,
+        "z_lima": 3.76
+      },
+      "r1p50": {
+        "n_on": 7,
+        "n_bg_3_8": 27,
+        "z_lima": 3.59
+      },
+      "r2p00": {
+        "n_on": 8,
+        "n_bg_3_8": 27,
+        "z_lima": 3.04
+      }
+    },
+    "marton2016_yso_kinematic_lock": {
+      "n_yso_in_10am": 4,
+      "n_yso_in_2p03am": 4,
+      "max_dpm_mas_yr": 0.1282,
+      "p_spatial": 2.909e-06,
+      "n_pm_013_in_r16": 27,
+      "N_qstd_in_r16": 8031,
+      "frac_pm_013": 0.00336,
+      "p_pm_3_extra": 3.799989658951049e-08,
+      "p_combined": 1.1053860792968191e-13,
+      "p_lee_41800": 4.620513811460704e-09
+    }
+  },
+  "multiwavelength_and_prior_art": {
+    "yang2002_co_outflow": {
+      "citation": "Yang et al. (2002, ApJS 141, 157), VizieR J/ApJS/141/157",
+      "target": "IRAS 02230+5231 (r=0.383', Assoc = DN PER)",
+      "feature": "CO(1-0) molecular outflow wing",
+      "T_A_star_K": "3.76 +/- 0.13",
+      "FWHM_kms": 2.06,
+      "V_LSR_kms": -35.62,
+      "d_kin_kpc": 2.82,
+      "companion_knot": "IRAS 02227+5225 (6.70' SW, V_LSR = -35.39 km/s, d_kin = 2.78 kpc)"
+    },
+    "sunada2007_h2o_maser": "Sunada et al. (2007, PASJ 59, 1185): Seq 124 IRAS 02230+5231 non-detection (1sigma = 0.21 Jy); Seq 123 IRAS 02227+5225 (1sigma = 0.20 Jy)",
+    "asassn_dn_per": "ASASSN-V J022620.50+524429.2 (Type=YSO, V=14.30, Amp=0.31); GCVS DN Per (ISA)",
+    "akari": "AKARI FIS 0226209+524446 (0.36', S90=0.85 Jy, S140=6.61 Jy, S160=7.13 Jy); AKARI IRC 0226151+524313 (2.03') & 0226204+524428 (0.55')",
+    "tns_at_2017afb": "AT 2017afb (2017-01-05, i=19.2+/-0.11, PS1_Bot1 unclassified alert, no spectrum/z) on 1.586\" YSO binary WISEA J022634.52+524442.0 \u2014 refutes NED SN/QSO tags",
+    "allwise_yso_excess": {
+      "n_in": 4,
+      "n_bg": 6,
+      "exp": 0.29,
+      "z_lima": 3.42
+    },
+    "ps1_excess": {
+      "r0.50": {
+        "pt_n": 15,
+        "pt_exp": 15.08,
+        "pt_z": -0.02,
+        "ext_n": 8,
+        "ext_exp": 2.48,
+        "ext_z": 2.75
+      },
+      "r0.75": {
+        "pt_n": 35,
+        "pt_exp": 33.94,
+        "pt_z": 0.18,
+        "ext_n": 14,
+        "ext_exp": 5.58,
+        "ext_z": 2.94
+      },
+      "r1.00": {
+        "pt_n": 61,
+        "pt_exp": 60.33,
+        "pt_z": 0.08,
+        "ext_n": 21,
+        "ext_exp": 9.93,
+        "ext_z": 2.98
+      },
+      "r1.50": {
+        "pt_n": 131,
+        "pt_exp": 135.75,
+        "pt_z": -0.39,
+        "ext_n": 31,
+        "ext_exp": 22.33,
+        "ext_z": 1.66
+      },
+      "r2.00": {
+        "pt_n": 216,
+        "pt_exp": 241.33,
+        "pt_z": -1.55,
+        "ext_n": 49,
+        "ext_exp": 39.7,
+        "ext_z": 1.32
+      }
+    },
+    "ps1_anti_dust_hole_nonpm": {
+      "r0.75": {
+        "g_i": {
+          "n_in": 11,
+          "delta": 0.698,
+          "p_red": 0.00356
+        },
+        "r_i": {
+          "n_in": 12,
+          "delta": 0.338,
+          "p_red": 0.00453
+        },
+        "r_z": {
+          "n_in": 12,
+          "delta": 0.493,
+          "p_red": 0.00584
+        },
+        "i_z": {
+          "n_in": 12,
+          "delta": 0.149,
+          "p_red": 0.01331
+        }
+      },
+      "r1.00": {
+        "g_i": {
+          "n_in": 19,
+          "delta": 0.685,
+          "p_red": 0.00018
+        },
+        "r_i": {
+          "n_in": 20,
+          "delta": 0.294,
+          "p_red": 0.0004
+        },
+        "r_z": {
+          "n_in": 20,
+          "delta": 0.464,
+          "p_red": 0.00053
+        },
+        "i_z": {
+          "n_in": 20,
+          "delta": 0.144,
+          "p_red": 0.00184
+        }
+      }
+    },
+    "twomass_r1p0_excess": {
+      "n_cone": 494,
+      "n_core_matched": 10,
+      "r1p0_excess_n": 21,
+      "r1p0_exp": 10.29,
+      "r1p0_z_lima": 2.86
+    },
+    "cmd_mag_matched_mc": {
+      "gaia_vs_nonpm": {
+        "n": 10,
+        "n_pool": 4778,
+        "iqr_obs": 0.3262,
+        "std_obs": 0.5162,
+        "p_iqr_unmatched": 0.24376,
+        "p_std_unmatched": 0.64336,
+        "p_iqr_matched": 0.26074,
+        "p_std_matched": 0.6993,
+        "iqr_matched_med": 0.4691,
+        "std_matched_med": 0.4351
+      },
+      "gaia_vs_kin": {
+        "n": 10,
+        "n_pool": 76,
+        "iqr_obs": 0.3262,
+        "std_obs": 0.5162,
+        "p_iqr_unmatched": 0.6024,
+        "p_std_unmatched": 0.998,
+        "p_iqr_matched": 0.56943,
+        "p_std_matched": 0.999,
+        "iqr_matched_med": 0.3045,
+        "std_matched_med": 0.2785
+      },
+      "ps1_gi": {
+        "n": 7,
+        "n_pool": 561,
+        "iqr_obs": 0.1872,
+        "std_obs": 0.6023,
+        "p_iqr_unmatched": 0.06394,
+        "p_std_unmatched": 0.78022,
+        "p_iqr_matched": 0.04995,
+        "p_std_matched": 0.72527,
+        "iqr_matched_med": 0.5435,
+        "std_matched_med": 0.4998
+      },
+      "ps1_ri": {
+        "n": 7,
+        "n_pool": 593,
+        "iqr_obs": 0.2292,
+        "std_obs": 0.7314,
+        "p_iqr_unmatched": 0.49451,
+        "p_std_unmatched": 0.996,
+        "p_iqr_matched": 0.49351,
+        "p_std_matched": 0.998,
+        "iqr_matched_med": 0.2324,
+        "std_matched_med": 0.2597
+      },
+      "ps1_iz": {
+        "n": 7,
+        "n_pool": 601,
+        "iqr_obs": 0.2069,
+        "std_obs": 0.4117,
+        "p_iqr_unmatched": 0.80819,
+        "p_std_unmatched": 0.999,
+        "p_iqr_matched": 0.78222,
+        "p_std_matched": 0.999,
+        "iqr_matched_med": 0.1298,
+        "std_matched_med": 0.1321
+      }
+    }
+  },
+  "novelty_audit": {
+    "date": "2026-12-29",
+    "unified_catalog_entries": 54681,
+    "nearest_catalog_cluster": "cwnu4025 at 29.85' (dPM = 1.833 mas/yr, dplx = 0.222 mas \u2014 unrelated)",
+    "vizier_catalogs_checked": "120+ VizieR tables (85+ general + 35 outflow/Herbig/IRAS-cluster tables incl. Yang+02, Testi+98/99, Kumar+06, Porras+03, Avedisova02, Bica03/19, Vioque18/20/22/23, Kuhn21, Kounkel19-23), 0 errors",
+    "vizier_wildcard_fixed": "Open_Clusters (3 tables, halo stars >= 7.54'), Infrared_clusters (0), Star_Forming_Regions (0), Associations (6, >=5.04'), YSOs (1, >=8.66'); M37 positive control: 151 tables",
+    "cds_simbad_outage": "SIMBAD globally unavailable (Dec 7, 2026 CDS Strasbourg cybersecurity outage); VizieR failed over to CFA Harvard / IDIA; OpenAlex HTTP 429; NED classic CGI HTTP 503",
+    "cluster_hits": 0
+  },
+  "caveats": [
+    "1.586\" resolved Class I/II YSO binary (452411445277662208 + 452411449571717888, projected sep 4,090 AU) deduplicated to 1 physical system in spatial overdensity and LEE calculations.",
+    "Two inner r=0.09' stars (452413987898305920 and 452414056617786112) carry AllWISE halo/diffraction flags (ccf=hh00 and dh00) near DN Per; their 2MASS JHKs photometry remains clean. Star 452413884819054720 has ccf=0h00.",
+    "Elongated filamentary morphology (b/a = 0.405, PA = 77.3 deg E of N) consistent with active star formation inside PGCC G137.18-7.50.",
+    "No Gaia DR4 radial velocities for cluster members (wide-field foreground star 452414060915944064 at r=0.83', dPM=0.398, plx=0.481+/-0.007, RV=-36.94+/-0.37 is foreground at 2.08 kpc). Gas kinematics lock comes from Yang+02 CO(1-0) outflow.",
+    "Elevated median Riello+21 C* (+0.276; 8/11 > 0.2) and broad optical CMD scatter reflect circumstellar nebulosity, PMS binarity, and thick differential cloud extinction, not galaxies (max P_gal = 1.0e-5, P_qso = 2.6e-7; only 452411445277662208 blended with its binary companion and 452413923477012992 in reflection nebulosity show i_PSF - i_Kron > 0.15).",
+    "SIMBAD offline globally following Dec 7, 2026 CDS Strasbourg incident; recheck once restored."
+  ]
+}
