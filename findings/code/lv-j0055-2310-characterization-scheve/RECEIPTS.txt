@@ -1,0 +1,57 @@
+RECEIPTS for findings/code/lv-j0055-2310-characterization-scheve  (written 2026-12-29 07:37 local time)
+
+Software used to make the shipped tables (original run, Windows 11):
+  DOLPHOT 2.1 with the ACS module, built with MinGW (PSF photometry, artificial stars)
+  analysis and figure scripts: Python with numpy, scipy, matplotlib, astropy (uv-managed environments)
+Software used to run analyze.py (the earlier check): python 3.12.13, numpy 2.6.0, scipy 1.18.1, matplotlib 3.11.2
+
+How each table was made (script names are those of the original working directory; they are not all shipped):
+  catalog_chip*_*.csv   <- DOLPHOT output after the fixed cuts of the analysis plan (p1_cuts.py): type 1, S/N>=5 in both bands,
+                           (sharp_F606W+sharp_F814W)^2<=0.075, crowd sum<=0.5, flag<=3 in both bands, mag<40
+  artificial_stars_summary.json <- 40000 DOLPHOT artificial stars (p1_fakelists.py, p1_fakes.py)
+  trgb_fit_result.json, trgb_bootstrap_m0.csv, ridge.json, region_raw.json <- p1_region.py, p1_trgb.py (ML fit, 1000 bootstraps)
+  populations_p2.json, structure_p2.json <- p2_*.py;  hi_environment_p3.json <- p3_hi_env.py
+  derived_with_adopted_MV.json <- p4b_derived.py (plan sec. 20; the earlier p4_derived.py version is p4_derived_sec19.json, not shipped);  MV_by_eye_star_masked_output.txt <- p4b_mv.py (adopted);
+  MV_by_eye_mask_no_star_mask_output.txt <- p4_mv2.py (sec. 19.3, unmasked Gaia star, superseded); MV_baseline_mask_output.txt <- p4_mv.py (automatic mask, superseded)
+  gaia_star_and_red2_checks.txt <- p4b_sources.py, p4b_hst.py, p4b_hst_find.py, p4b_red2_cmd.py, p4b_red2_id.py, p4b_parsec_test.py (text outputs, concatenated);  gaia_dr3_cone_70arcsec.tsv <- VizieR I/355/gaiadr3 cone, r = 70 arcsec (p4b_gaia.py, curl)
+  fig_mask_star_masked.jpg <- p4b_mv.py (figs/p4b_mask_manual.png), resized to 800 px wide and JPEG q=76 by p4b_bundle_fig.py to fit the 150 KB limit
+  cmd_plot.csv <- p4_cmdcsv.py (same stars as the two catalogues; galaxy region a<60 arcsec and chip 1)
+  figures <- p1_colour.py, p4_figfix.py (fig2, fig3), p1_trgb.py (fig4), p2_figs.py (fig5-7), p3_hi_env.py (fig_env)
+  fig5_cmd_pops.png in this folder is the original figure palette-quantised to 256 colours to fit the 150 KB limit (no re-plot).
+  figure_text_overlap_check.txt <- p4_textcheck.py (text-vs-text overlap only)
+
+Re-run result (analyze.py, 2026-12-29, run before the sec. 20 update; analyze.py and its inputs were not touched by it): m_TRGB 23.790, mu0 27.861, N=479 -- identical to trgb_fit_result.json.
+
+sha256  bytes  file
+0bee0827f3356e50ee8d02c5f3f2b317f4048dca4191fd67fa12cef8dfbdd783  8152  MV_baseline_mask_output.txt
+c0911d3f55f03ebcae44b2fe2f2a366db1f594b5e4e8af8ae178a447ea749fa1  3896  MV_by_eye_mask_no_star_mask_output.txt
+98e1a35b8cf56b669271faa163c794cd7ccb443b55f7ec845843991eb4631ff2  5396  MV_by_eye_star_masked_output.txt
+f271ab56015bed74ed1758d33e04a38cbae337b64af290c10a24e2fdf8b55a2d  6038  README.md
+64925a596bf5834079a4bb5938a904f16091f7ef8d68ef93509f750361323368  8437  analyze.py
+e838594995737716348a54a5e41ad424debc5c0bab70a6b1d052aa5e3ae29f36  4583  artificial_stars_summary.json
+df361e48f68d15a74278fa3b1af26491ea811103390da9532dad3acfc1504ce7  8165  catalog_chip1_field_chip.csv
+58401205f338dc86947d4bd2be5318ade0e36d89a164f0ce333a6496676db0b0  100152  catalog_chip2_galaxy_chip.csv
+9e8ac64a163caa4ebe388180390f91e7b061b3bdd7cbf990992385f236ad50ca  57091  cmd_plot.csv
+4ff6723ed238aeceacb2c89809c3785ea90232371dcf71ef0b8b062890510c69  1088  derived_with_adopted_MV.json
+3b7f9262e49c90ec80a3c086c661ac7422f745492d760827e1dbcd8fdcb5a04c  131019  fig1_colour.jpg
+0323dfc0e9c2598061c79b461f5f7e661ec800ac0429513956b2a3ca4ba92b89  82400  fig2_cmd_trgb.png
+0b7c3559abc37a7ff3734f6817d649047f7723b67cbfab3239a71d598ad5a2f7  124132  fig3_lf_fit.png
+7424d7d69ed3398b683da1c31f4245a8c0e9bcf0f9ca43586198113212a7aeee  111169  fig4_completeness.png
+86441f3c03d5e39b086b8bd2012b5d7ea82152c038e2df975c5347aec28e7510  66141  fig5_cmd_pops.png
+22234f6ef266b1ece5860bf2a45156b7f87ea73a8b040865d0c88d793550f23a  119396  fig6_maps.png
+20263500b3498aa07cce3b5139a38bdb13e5e743adc75b7924a49e6dc08f90aa  99343  fig7_profiles.png
+5f6edd97b50814ce74c14f8253cd3471947dba85e7e375c4039a17525aee2125  123286  fig_env.png
+ac069dd6474f5bb603648d17f6bedb5a0c950e219facc1dd0ac98c58dc9e711f  138555  fig_mask_star_masked.jpg
+77866d1e3ecaa67a3b3c62bbd2d6d541f7352d483bd1d482a40fe2327fe6837a  596  figure_text_overlap_check.txt
+8644c5e944b6ec5f2b55f8c58c4a42260518d2c90710fd3075a5c086cb27ca52  3742  gaia_dr3_cone_70arcsec.tsv
+6236ea43406938ffc6f25f1fdacf0ba2d05aa104a5987840a0245d06a4e4da26  17758  gaia_star_and_red2_checks.txt
+bf4cba635f5ac6a35814c494ca4cc5b08a44f0a040dcd3d1d36cb0a045cf24fe  11461  hi_environment_p3.json
+06d9f38352b1002ec10917d847f08b38134eda3fa06d1d848aa536cf37f5a02b  6004  plume_stars.csv
+1b4c734d7418aa9a1206addbb1d4d2dd6dfe35874de574a8c843f467ddc44464  10302  populations_p2.json
+477c8a60987330882fcbf8f064483ea46a75a72968bf8de0f9ccc6650ae2dfd8  816  region_raw.json
+80c99bea7a9ca5211db2fb415affb80e97a23b9198da4b2b34b4e3cc3602acd3  51650  reproduced_cmd_lf_fit.png
+840160d064c4e7dff7a15a18e418a7c9a956eefa8e17c32b06bf1b32014080d4  630  reproduced_fit.json
+327b16d457a7a469fb3698bcb937be5c51d9ff964d7a86ad2f1ea4468b86ca40  53  ridge.json
+9ead3a4e498537567cebf0ec2f546836325cc51106515e3377d140cbe4bb260a  4814  structure_p2.json
+6ba8a0aa222e4744d3f2316d5ed61d46db21b2d9af17c31713a59eba4055a349  8099  trgb_bootstrap_m0.csv
+975f856f6fdc270c7c6d54d5a1590b8d28f7fd1a8f95f98d78ec0f8521e5f723  1490  trgb_fit_result.json

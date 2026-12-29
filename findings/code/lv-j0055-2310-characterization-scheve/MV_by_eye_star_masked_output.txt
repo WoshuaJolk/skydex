@@ -1,0 +1,47 @@
+star mask (3"): 413 px; already masked in the old by-eye mask: 0 px; newly masked: 413 px
+blue knot (Gaia 7.4") unmasked in the new mask: True ; red2 unmasked: True
+separation star-knot 8.0", star-red2 11.5"
+mask fraction inside 2.5 R_e: old 0.0834 new 0.0873 ; inside 1 R_e: old 0.0111 new 0.0356
+=== ADOPTED configuration: by-eye mask + Gaia foreground star (3") ===
+A star-masked, Sersic, clipped                       g=17.357 r=16.890 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=20.9 n_g=1.11 Re_r=22.8 chi2g/dof 41.7/11
+A star-masked, exponential, clipped                  g=17.400 r=16.924 (g-r)0=0.460 V0=17.079 M_V=-10.781 Re_g=20.0 n_g=1.00 Re_r=22.0 chi2g/dof 45.1/12
+A star-masked, Sersic, UNclipped                     g=17.292 r=16.793 (g-r)0=0.483 V0=16.958 M_V=-10.903 Re_g=21.3 n_g=1.29 Re_r=23.8 chi2g/dof 28.5/11
+A star-masked, exponential, UNclipped                g=17.393 r=16.903 (g-r)0=0.473 V0=17.064 M_V=-10.797 Re_g=20.1 n_g=1.00 Re_r=22.4 chi2g/dof 40.7/12
+=== references: old by-eye mask (no star mask) and baseline automatic mask ===
+R old by-eye mask (sec. 19.3 adopted), Sersic        g=17.356 r=16.889 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=20.8 n_g=1.10 Re_r=22.7 chi2g/dof 41.9/11
+R baseline automatic mask, Sersic                    g=17.509 r=17.024 (g-r)0=0.468 V0=17.183 M_V=-10.678 Re_g=23.1 n_g=1.09 Re_r=24.6 chi2g/dof 2.1/10
+=== sensitivity: star mask radius, red2 masked as well ===
+S star radius 2.0", Sersic                           g=17.357 r=16.890 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=20.9 n_g=1.10 Re_r=22.7 chi2g/dof 41.9/11
+S star radius 4.0", Sersic                           g=17.356 r=16.889 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=21.0 n_g=1.11 Re_r=22.8 chi2g/dof 41.2/11
+S star 3" + red2 masked (r=2"), Sersic               g=17.357 r=16.890 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=21.0 n_g=1.11 Re_r=22.9 chi2g/dof 42.2/11
+=== sky variants with the star-masked by-eye mask ===
+K star-masked, sky R>120                             g=17.377 r=16.888 (g-r)0=0.472 V0=17.049 M_V=-10.812 Re_g=20.5 n_g=1.08 Re_r=22.8 chi2g/dof 39.8/11
+K star-masked, sky R>150                             g=17.427 r=16.929 (g-r)0=0.481 V0=17.093 M_V=-10.768 Re_g=19.4 n_g=1.00 Re_r=21.8 chi2g/dof 31.8/11
+K star-masked, sigma-clipped mean                    g=17.371 r=16.897 (g-r)0=0.457 V0=17.051 M_V=-10.810 Re_g=20.7 n_g=1.09 Re_r=22.7 chi2g/dof 40.9/11
+K star-masked, sky +1 sky_err                        g=17.382 r=16.924 (g-r)0=0.441 V0=17.072 M_V=-10.789 Re_g=20.5 n_g=1.08 Re_r=22.2 chi2g/dof 40.4/11
+K star-masked, sky -1 sky_err                        g=17.331 r=16.854 (g-r)0=0.460 V0=17.009 M_V=-10.851 Re_g=21.4 n_g=1.13 Re_r=23.5 chi2g/dof 43.3/11
+K star-masked, sky +2 sky_err                        g=17.406 r=16.957 (g-r)0=0.432 V0=17.101 M_V=-10.760 Re_g=20.1 n_g=1.06 Re_r=21.6 chi2g/dof 39.4/11
+K star-masked, sky -2 sky_err                        g=17.304 r=16.817 (g-r)0=0.471 V0=16.977 M_V=-10.884 Re_g=22.0 n_g=1.16 Re_r=24.3 chi2g/dof 45.3/11
+K star-masked, free sky offset                       g=17.374 r=16.897 (g-r)0=0.460 V0=17.053 M_V=-10.808 Re_g=20.6 n_g=1.09 Re_r=22.7 chi2g/dof 41.6/13
+K star-masked, free sky offset, exp                  g=17.419 r=16.938 (g-r)0=0.465 V0=17.095 M_V=-10.766 Re_g=19.7 n_g=1.00 Re_r=21.8 chi2g/dof 43.6/14
+=== curve of growth, star-masked by-eye mask (masked pixels filled with the band model) ===
+a<= 10.0" (0.41 Re): M_V -9.540   frac of g Sersic total 0.354  (g-r)0 0.186  masked 0.000
+a<= 15.0" (0.61 Re): M_V -9.972   frac of g Sersic total 0.512  (g-r)0 0.242  masked 0.021
+a<= 20.0" (0.81 Re): M_V -10.240   frac of g Sersic total 0.642  (g-r)0 0.278  masked 0.037
+a<= 25.0" (1.01 Re): M_V -10.414   frac of g Sersic total 0.744  (g-r)0 0.304  masked 0.035
+a<= 30.0" (1.22 Re): M_V -10.544   frac of g Sersic total 0.829  (g-r)0 0.325  masked 0.030
+a<= 35.0" (1.42 Re): M_V -10.654   frac of g Sersic total 0.907  (g-r)0 0.346  masked 0.055
+a<= 40.0" (1.62 Re): M_V -10.734   frac of g Sersic total 0.969  (g-r)0 0.361  masked 0.064
+a<= 50.0" (2.03 Re): M_V -10.847   frac of g Sersic total 1.066  (g-r)0 0.378  masked 0.086
+a<= 60.0" (2.43 Re): M_V -10.923   frac of g Sersic total 1.136  (g-r)0 0.389  masked 0.089
+a<= 70.0" (2.84 Re): M_V -10.954   frac of g Sersic total 1.167  (g-r)0 0.394  masked 0.098
+a<= 80.0" (3.25 Re): M_V -10.969   frac of g Sersic total 1.181  (g-r)0 0.397  masked 0.109
+a<= 90.0" (3.65 Re): M_V -10.976   frac of g Sersic total 1.187  (g-r)0 0.399  masked 0.109
+a<=100.0" (4.06 Re): M_V -10.974   frac of g Sersic total 1.186  (g-r)0 0.396  masked 0.116
+a<=115.0" (4.67 Re): M_V -10.969   frac of g Sersic total 1.178  (g-r)0 0.402  masked 0.119
+aperture a where M_V reaches -10.12 at mu=27.86: 17.6"
+aperture a where M_V reaches -10.12 at mu=27.79: 19.0"
+band g: flux in the 3" star disc above the Sersic model = 1.684 nmgy (mag 21.93); Sersic total flux 114.1 nmgy -> 1.48% of the total
+band r: flux in the 3" star disc above the Sersic model = 5.714 nmgy (mag 20.61); Sersic total flux 175.4 nmgy -> 3.26% of the total
+ERROR BUDGET: stat 0.06, mask 0.071 (half |A - baseline -10.678|), sky 0.062 (half-range of 8 variants), profile model/clipping 0.061, transform 0.03, distance 0.10 -> total 0.165
+ADOPTED (plan sec. 20): M_V = -10.820 +/- 0.16 ; previous (sec. 19.3) -10.820 +/- 0.16 ; delta 0.000

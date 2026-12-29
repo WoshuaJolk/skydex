@@ -1,0 +1,11 @@
+== p2_figs
+TEXTCHECK fig5_cmd_pops.png: 45 text objects, 0 overlapping pairs, 0 off-canvas
+TEXTCHECK fig6_maps.png: 54 text objects, 0 overlapping pairs, 0 off-canvas
+TEXTCHECK fig7_profiles.png: 40 text objects, 0 overlapping pairs, 0 off-canvas
+== p3_hi_env
+TEXTCHECK fig_env.png: 58 text objects, 0 overlapping pairs, 0 off-canvas
+== p4_figfix
+TEXTCHECK fig2_cmd_trgb.png: 27 text objects, 0 overlapping pairs, 0 off-canvas
+TEXTCHECK fig3_lf_fit.png: 31 text objects, 0 overlapping pairs, 0 off-canvas
+== p1_colour
+TEXTCHECK fig1_colour.jpg: 17 text objects, 0 overlapping pairs, 0 off-canvas

@@ -1,0 +1,75 @@
+=== T1 reproduction (Sersic n free; expect g0=17.458, r0=17.041, M_V=-10.648 from p2_legacy.json) ===
+T1 Sersic baseline (thr3 dil1 sky>100 median) g=17.509 r=17.076 (g-r)0=0.416 V0=17.213 M_V=-10.648  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T1 exponential n=1                           g=17.538 r=17.117 (g-r)0=0.404 V0=17.249 M_V=-10.612  Re_g=22.9 n_g=1.00 Re_r=23.2  mask=0.154
+=== T2 mask variants ===
+T2 mask: thr 2.5                             g=17.521 r=17.109 (g-r)0=0.395 V0=17.237 M_V=-10.623  Re_g=22.8 n_g=1.13 Re_r=22.6  mask=0.220
+T2 mask: thr 3 (base)                        g=17.509 r=17.076 (g-r)0=0.416 V0=17.213 M_V=-10.648  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T2 mask: thr 5                               g=17.441 r=16.979 (g-r)0=0.445 V0=17.128 M_V=-10.733  Re_g=22.8 n_g=1.14 Re_r=23.6  mask=0.083
+T2 mask: thr 3 dil 0                         g=17.478 r=17.014 (g-r)0=0.447 V0=17.164 M_V=-10.697  Re_g=20.2 n_g=1.00 Re_r=22.3  mask=0.025
+T2 mask: thr 3 dil 0.7                       g=17.473 r=17.058 (g-r)0=0.398 V0=17.188 M_V=-10.673  Re_g=22.6 n_g=1.15 Re_r=23.5  mask=0.099
+T2 mask: thr 3 dil 1.5                       g=17.553 r=17.169 (g-r)0=0.367 V0=17.285 M_V=-10.576  Re_g=23.3 n_g=1.03 Re_r=23.2  mask=0.264
+T2 mask: thr 3, mask removed inside 1 Re     g=17.441 r=17.034 (g-r)0=0.391 V0=17.160 M_V=-10.701  Re_g=19.1 n_g=1.00 Re_r=19.7  mask=0.144
+T2 mask: thr 5, mask removed inside 1 Re     g=17.424 r=16.979 (g-r)0=0.428 V0=17.121 M_V=-10.740  Re_g=19.6 n_g=1.03 Re_r=20.9  mask=0.076
+T2 mask: thr 3, mask removed inside 2 Re     g=17.324 r=16.859 (g-r)0=0.448 V0=17.009 M_V=-10.852  Re_g=21.5 n_g=1.12 Re_r=23.2  mask=0.132
+=== T3 sky variants ===
+T3 sky R>100                                 g=17.509 r=17.076 (g-r)0=0.416 V0=17.213 M_V=-10.648  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T3 sky R>120                                 g=17.530 r=17.059 (g-r)0=0.454 V0=17.212 M_V=-10.649  Re_g=22.7 n_g=1.06 Re_r=23.4  mask=0.154
+T3 sky R>150                                 g=17.545 r=17.065 (g-r)0=0.463 V0=17.222 M_V=-10.639  Re_g=22.5 n_g=1.03 Re_r=23.2  mask=0.154
+T3 sigma-clipped mean                        g=17.530 r=17.078 (g-r)0=0.436 V0=17.223 M_V=-10.638  Re_g=22.7 n_g=1.06 Re_r=23.1  mask=0.154
+T3 sky +1 sky_err                            g=17.547 r=17.128 (g-r)0=0.403 V0=17.259 M_V=-10.602  Re_g=22.5 n_g=1.03 Re_r=22.5  mask=0.154
+T3 sky -1 sky_err                            g=17.469 r=17.021 (g-r)0=0.432 V0=17.164 M_V=-10.697  Re_g=23.7 n_g=1.14 Re_r=23.9  mask=0.154
+T3 sky +2 sky_err                            g=17.583 r=17.176 (g-r)0=0.391 V0=17.302 M_V=-10.559  Re_g=21.9 n_g=0.99 Re_r=21.9  mask=0.154
+T3 sky -2 sky_err                            g=17.427 r=16.962 (g-r)0=0.449 V0=17.112 M_V=-10.748  Re_g=24.5 n_g=1.20 Re_r=24.8  mask=0.154
+T3 free sky offset in profile fit (R<=135")  g=17.492 r=17.035 (g-r)0=0.441 V0=17.182 M_V=-10.679  Re_g=23.3 n_g=1.11 Re_r=23.7  mask=0.154
+T3 free sky offset, exponential              g=17.537 r=17.108 (g-r)0=0.412 V0=17.243 M_V=-10.617  Re_g=22.9 n_g=1.00 Re_r=23.4  mask=0.154
+=== T5 distance / T6 transformation, extinction ===
+M_V at mu=27.86: -10.648 ; at 27.79: -10.577 ; difference 0.071
+T6 transform lupton                          g=17.509 r=17.076 (g-r)0=0.416 V0=17.213 M_V=-10.648  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T6 transform jester                          g=17.509 r=17.076 (g-r)0=0.416 V0=17.202 M_V=-10.659  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T6 transform jordi                           g=17.509 r=17.076 (g-r)0=0.416 V0=17.206 M_V=-10.654  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T6 extinction x0.86 (S&F 2011)               g=17.509 r=17.076 (g-r)0=0.419 V0=17.219 M_V=-10.642  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+T6 extinction x0 (observed, no correction)   g=17.509 r=17.076 (g-r)0=0.433 V0=17.255 M_V=-10.606  Re_g=23.1 n_g=1.09 Re_r=23.1  mask=0.154
+=== T4 curve of growth (baseline mask, baseline sky, masked pixels filled with the band model) ===
+a<= 10.0"  (0.41 Re)  M_V direct -8.744  model-only -8.745  frac of g Sersic total 0.172  g-r0 0.427  masked within 0.992
+a<= 15.0"  (0.61 Re)  M_V direct -9.355  model-only -9.355  frac of g Sersic total 0.304  g-r0 0.419  masked within 0.901
+a<= 20.0"  (0.81 Re)  M_V direct -9.739  model-only -9.729  frac of g Sersic total 0.435  g-r0 0.408  masked within 0.745
+a<= 25.0"  (1.01 Re)  M_V direct -9.983  model-only -9.979  frac of g Sersic total 0.545  g-r0 0.407  masked within 0.572
+a<= 30.0"  (1.22 Re)  M_V direct -10.151  model-only -10.153  frac of g Sersic total 0.636  g-r0 0.408  masked within 0.484
+a<= 35.0"  (1.42 Re)  M_V direct -10.278  model-only -10.278  frac of g Sersic total 0.717  g-r0 0.403  masked within 0.471
+a<= 40.0"  (1.62 Re)  M_V direct -10.371  model-only -10.370  frac of g Sersic total 0.778  g-r0 0.409  masked within 0.423
+a<= 50.0"  (2.03 Re)  M_V direct -10.492  model-only -10.489  frac of g Sersic total 0.868  g-r0 0.413  masked within 0.376
+a<= 60.0"  (2.43 Re)  M_V direct -10.563  model-only -10.556  frac of g Sersic total 0.929  g-r0 0.408  masked within 0.339
+a<= 70.0"  (2.84 Re)  M_V direct -10.599  model-only -10.595  frac of g Sersic total 0.961  g-r0 0.406  masked within 0.292
+a<= 80.0"  (3.25 Re)  M_V direct -10.618  model-only -10.617  frac of g Sersic total 0.977  g-r0 0.408  masked within 0.261
+a<= 90.0"  (3.65 Re)  M_V direct -10.624  model-only -10.630  frac of g Sersic total 0.985  g-r0 0.404  masked within 0.237
+a<=100.0"  (4.06 Re)  M_V direct -10.619  model-only -10.637  frac of g Sersic total 0.984  g-r0 0.397  masked within 0.224
+a<=115.0"  (4.67 Re)  M_V direct -10.610  model-only -10.643  frac of g Sersic total 0.975  g-r0 0.400  masked within 0.203
+elliptical-radius aperture where the direct-sum M_V first reaches -10.12 at mu 27.86: a = 29.0 arcsec
+elliptical-radius aperture where the direct-sum M_V first reaches -10.12 at mu 27.79: a = 31.5 arcsec
+=== T2 masked-object list (base mask thr 3, g band) ===
+N components with >=4 px: 480 (of 917)
+flux 74.458 nmgy  npx  590  pix (855,53)  RA 13.72255 Dec -23.19841  R_ell 214.2"
+flux 66.644 nmgy  npx 2548  pix (797,206)  RA 13.72715 Dec -23.18731  R_ell 148.6"
+flux 54.950 nmgy  npx  528  pix (558,695)  RA 13.74603 Dec -23.15173  R_ell 101.3"
+flux 26.409 nmgy  npx  369  pix (361,101)  RA 13.76168 Dec -23.19492  R_ell 154.7"
+flux 25.047 nmgy  npx  386  pix (246,269)  RA 13.77071 Dec -23.18275  R_ell 95.6"
+flux 13.179 nmgy  npx  777  pix (449,462)  RA 13.75464 Dec -23.16866  R_ell 4.4"
+flux 11.442 nmgy  npx  618  pix (300,495)  RA 13.76647 Dec -23.16630  R_ell 47.7"
+flux 5.742 nmgy  npx  221  pix (800,558)  RA 13.72688 Dec -23.16171  R_ell 93.6"
+flux 4.333 nmgy  npx  198  pix (161,144)  RA 13.77744 Dec -23.19179  R_ell 150.6"
+flux 4.005 nmgy  npx  195  pix (811,727)  RA 13.72604 Dec -23.14936  R_ell 138.5"
+flux 3.932 nmgy  npx  236  pix (603,908)  RA 13.74252 Dec -23.13619  R_ell 192.4"
+flux 3.867 nmgy  npx  196  pix (102,761)  RA 13.78212 Dec -23.14688  R_ell 170.1"
+flux 3.725 nmgy  npx  190  pix (314,40)  RA 13.76538 Dec -23.19939  R_ell 181.6"
+flux 3.722 nmgy  npx  307  pix (340,439)  RA 13.76329 Dec -23.17035  R_ell 33.4"
+flux 2.654 nmgy  npx  194  pix (550,81)  RA 13.74670 Dec -23.19637  R_ell 168.2"
+flux 2.218 nmgy  npx  184  pix (356,294)  RA 13.76206 Dec -23.18089  R_ell 74.5"
+flux 2.137 nmgy  npx  249  pix (149,603)  RA 13.77842 Dec -23.15844  R_ell 109.4"
+flux 2.037 nmgy  npx  159  pix (283,882)  RA 13.76782 Dec -23.13809  R_ell 193.5"
+flux 1.435 nmgy  npx  159  pix (410,445)  RA 13.75779 Dec -23.16988  R_ell 15.4"
+flux 1.428 nmgy  npx  155  pix (694,579)  RA 13.73525 Dec -23.16014  R_ell 74.6"
+flux 1.241 nmgy  npx  157  pix (349,533)  RA 13.76260 Dec -23.16350  R_ell 46.2"
+flux 1.138 nmgy  npx  126  pix (268,449)  RA 13.76897 Dec -23.16965  R_ell 51.9"
+flux 1.137 nmgy  npx  164  pix (704,882)  RA 13.73450 Dec -23.13809  R_ell 185.6"
+flux 1.106 nmgy  npx  155  pix (147,861)  RA 13.77860 Dec -23.13962  R_ell 200.8"
+flux 1.037 nmgy  npx  133  pix (893,242)  RA 13.71955 Dec -23.18468  R_ell 155.7"
