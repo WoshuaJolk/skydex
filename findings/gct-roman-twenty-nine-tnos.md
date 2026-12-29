@@ -16,7 +16,7 @@ viewer: solar-orbit
 images:
   cutouts:
     - src: findings/assets/gct-roman-twenty-nine-tnos/epoch1.webp
-      label: "GCS0343 · Roman F146, 2026-12-23 17:39 UTC, 1 exposures added along the motion"
+      label: "GCS0343 · Roman F146, 2026-12-23 17:39 UTC, one exposure"
       crosshair: [0.5, 0.5]
     - src: findings/assets/gct-roman-twenty-nine-tnos/epoch2.webp
       label: "GCS0343 · Roman F146, 2026-12-24 12:29 UTC, 3 exposures"

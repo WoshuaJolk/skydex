@@ -1,9 +1,9 @@
 ---
 id: gct-roman-xmm-lss-tnos
-name: "GCS0261 to GCS0384"
-batch_count: 124
-short_description: "124 new distant objects in Roman images, two beyond 90 au"
-claim: "124 candidate distant objects of AB 26.5-27.6 at 28-100 au in public Roman images of the XMM-LSS field, found by adding images along the motion. None is in anyone else's published list. All also show in three filters that the search did not use."
+name: "GCS0261 to GCS0389"
+batch_count: 129
+short_description: "129 new distant objects in Roman images, two beyond 90 au"
+claim: "129 candidate distant objects of AB 26.4-27.6 at 28-100 au in public Roman images of the XMM-LSS field, found by adding images along the motion. None is in anyone else's published list. All also show in three filters that the search did not use."
 claim_type: candidate-detection
 kind: moving-object-tracklet
 uat:
@@ -35,18 +35,18 @@ coords:
   ra_deg: 34.5294856
   dec_deg: -4.1307497
   epoch_mjd: 61397.45152936
-identifiers: ["GCS0261", "GCS0262", "GCS0263", "GCS0264", "GCS0265", "GCS0266", "GCS0267", "GCS0268", "GCS0269", "GCS0270", "GCS0271", "GCS0272", "GCS0273", "GCS0274", "GCS0275", "GCS0276", "GCS0277", "GCS0278", "GCS0279", "GCS0280", "GCS0281", "GCS0282", "GCS0283", "GCS0284", "GCS0285", "GCS0286", "GCS0287", "GCS0288", "GCS0289", "GCS0290", "GCS0291", "GCS0292", "GCS0293", "GCS0294", "GCS0295", "GCS0296", "GCS0297", "GCS0298", "GCS0299", "GCS0300", "GCS0301", "GCS0302", "GCS0303", "GCS0304", "GCS0305", "GCS0306", "GCS0307", "GCS0308", "GCS0309", "GCS0310", "GCS0311", "GCS0312", "GCS0313", "GCS0314", "GCS0315", "GCS0316", "GCS0317", "GCS0318", "GCS0319", "GCS0320", "GCS0321", "GCS0322", "GCS0323", "GCS0324", "GCS0325", "GCS0326", "GCS0327", "GCS0328", "GCS0329", "GCS0330", "GCS0331", "GCS0332", "GCS0333", "GCS0334", "GCS0335", "GCS0336", "GCS0337", "GCS0338", "GCS0339", "GCS0340", "GCS0341", "GCS0342", "GCS0343", "GCS0344", "GCS0345", "GCS0346", "GCS0347", "GCS0348", "GCS0349", "GCS0350", "GCS0351", "GCS0352", "GCS0353", "GCS0354", "GCS0355", "GCS0356", "GCS0357", "GCS0358", "GCS0359", "GCS0360", "GCS0361", "GCS0362", "GCS0363", "GCS0364", "GCS0365", "GCS0366", "GCS0367", "GCS0368", "GCS0369", "GCS0370", "GCS0371", "GCS0372", "GCS0373", "GCS0374", "GCS0375", "GCS0376", "GCS0377", "GCS0378", "GCS0379", "GCS0380", "GCS0381", "GCS0382", "GCS0383", "GCS0384"]
+identifiers: ["GCS0261", "GCS0262", "GCS0263", "GCS0264", "GCS0265", "GCS0266", "GCS0267", "GCS0268", "GCS0269", "GCS0270", "GCS0271", "GCS0272", "GCS0273", "GCS0274", "GCS0275", "GCS0276", "GCS0277", "GCS0278", "GCS0279", "GCS0280", "GCS0281", "GCS0282", "GCS0283", "GCS0284", "GCS0285", "GCS0286", "GCS0287", "GCS0288", "GCS0289", "GCS0290", "GCS0291", "GCS0292", "GCS0293", "GCS0294", "GCS0295", "GCS0296", "GCS0297", "GCS0298", "GCS0299", "GCS0300", "GCS0301", "GCS0302", "GCS0303", "GCS0304", "GCS0305", "GCS0306", "GCS0307", "GCS0308", "GCS0309", "GCS0310", "GCS0311", "GCS0312", "GCS0313", "GCS0314", "GCS0315", "GCS0316", "GCS0317", "GCS0318", "GCS0319", "GCS0320", "GCS0321", "GCS0322", "GCS0323", "GCS0324", "GCS0325", "GCS0326", "GCS0327", "GCS0328", "GCS0329", "GCS0330", "GCS0331", "GCS0332", "GCS0333", "GCS0334", "GCS0335", "GCS0336", "GCS0337", "GCS0338", "GCS0339", "GCS0340", "GCS0341", "GCS0342", "GCS0343", "GCS0344", "GCS0345", "GCS0346", "GCS0347", "GCS0348", "GCS0349", "GCS0350", "GCS0351", "GCS0352", "GCS0353", "GCS0354", "GCS0355", "GCS0356", "GCS0357", "GCS0358", "GCS0359", "GCS0360", "GCS0361", "GCS0362", "GCS0363", "GCS0364", "GCS0365", "GCS0366", "GCS0367", "GCS0368", "GCS0369", "GCS0370", "GCS0371", "GCS0372", "GCS0373", "GCS0374", "GCS0375", "GCS0376", "GCS0377", "GCS0378", "GCS0379", "GCS0380", "GCS0381", "GCS0382", "GCS0383", "GCS0384", "GCS0385", "GCS0386", "GCS0387", "GCS0388", "GCS0389"]
 summary_rows:
   - label: distances
     value: "28.2 to 100.0 au"
     dim: "most known to about 2 percent; 17 are at 50 au or more"
   - label: brightness
-    value: "AB 26.5-27.6 in F146"
+    value: "AB 26.4-27.6 in F146"
   - label: arcs
     value: "4.3 to 4.6 days, 12-31 exposures each"
     dim: "no orbits"
   - label: filters not used in the search
-    value: "S/N 6 to 15 in F087, F106 and F129 together"
+    value: "S/N 6 to 19 in F087, F106 and F129 together"
     dim: "none of 393 false tracks from scrambled images passes the same test"
 viewer_data:
   dots:
@@ -89,10 +89,13 @@ viewer_data:
     - [34.7566736, -5.3323639, 45.9]
     - [35.5919842, -4.2956655, 45.6]
     - [36.7313077, -4.7656704, 45.0]
+    - [36.7443457, -5.8719104, 44.8]
     - [36.9435906, -5.4791614, 44.7]
     - [35.8588057, -3.3349741, 44.7]
+    - [36.6901947, -3.8785215, 44.7]
     - [36.4598100, -4.4380739, 44.2]
     - [36.1503466, -4.7312190, 43.9]
+    - [36.5958091, -6.3599595, 43.9]
     - [36.4898238, -4.9261042, 43.7]
     - [36.8131290, -5.2452011, 43.7]
     - [35.7717742, -5.4647728, 43.5]
@@ -128,8 +131,10 @@ viewer_data:
     - [36.3253771, -4.5558678, 40.3]
     - [35.1113062, -5.7643685, 40.0]
     - [35.6410719, -4.4956226, 40.0]
+    - [36.5849198, -6.2435171, 40.0]
     - [36.0724335, -3.3467403, 39.9]
     - [35.5665156, -4.6743572, 39.8]
+    - [37.0634459, -3.7610238, 39.8]
     - [34.6346846, -3.7024872, 39.6]
     - [34.3538161, -3.6374964, 39.5]
     - [35.0504631, -5.4003889, 39.4]
@@ -195,19 +200,19 @@ data:
   usage_rules: Public data without exclusive access
 known_check:
   date: "2026-12-29"
-  sources: ["Skydex, with every table of the Roman XMM-LSS entries as of 16:44 UTC", "Minor Planet Center isolated tracklets", "Minor Planet Center comet orbits"]
-  result: "No match for the 124. The nearest published detection of another object (R1400-S143) is 8 arcsec from GCS0332 and moves differently."
+  sources: ["Skydex, with every table of the Roman XMM-LSS entries as of 17:25 UTC", "Minor Planet Center isolated tracklets", "Minor Planet Center comet orbits"]
+  result: "No match for the 129. The nearest published detection of another object (R1400-S143) is 8 arcsec from GCS0332 and moves differently."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-124 faint points in Roman's images creep across the sky as bodies beyond Neptune do. Two of them are about 95 and 100 times farther from the Sun than Earth is. Each is close to the noise in a single image and stands out when the images are added along its motion. This page holds all our objects from this field and grows as we search the rest of it.
+129 faint points in Roman's images creep across the sky as bodies beyond Neptune do. Two of them are about 95 and 100 times farther from the Sun than Earth is. Each is close to the noise in a single image and stands out when the images are added along its motion. This page holds all our objects from this field, which is now searched in full.
 
 ## Introduction
 @lbillings-pixel published [164 distant candidates](https://skydex.org/roman-1400-xmm-lss-tnos) from this field, and @sfjc [twenty](https://skydex.org/sfjc-roman-xmm-lss-tnos), @pie-tras [nine](https://skydex.org/roman-xmm-lss-nine-distant) and Wentao Li, Samir Mohammad and Mithil Salunkhe [nine more](https://skydex.org/roman-1400-nine-faint-distant-worlds). Those searches link detections from single exposures. We searched the pixels instead. Tracks that match one of their objects are left out here.
 
 ## Methods
-We removed the fixed sky and added the F146 images of three passes (23 to 27 December) along many trial motions, using Roman's own location. A track had to reach S/N 9.5 in the search (last column of objects.csv). We then measured the light at the predicted places in F087, F106 and F129, taken at other times: we asked for S/N 5 or more, a flux in line with F146 and a signal in every filter. None of 393 false tracks from scrambled images, away from bright stars, passes. A blind test on nine parts of the field recovered 14 of 16 published objects brighter than AB 26.5. The spike of a bright star can still pass, so we also looked at the images of every track.
+We removed the fixed sky and added the F146 images of three passes (23 to 27 December) along many trial motions, using Roman's own location. A track had to reach S/N 9.5 in the search (last column of objects.csv). We then measured the light at the predicted places in F087, F106 and F129, taken at other times: we asked for S/N 5 or more, a flux in line with F146 and a signal in every filter. None of 393 false tracks from scrambled images, away from bright stars, passes. A blind test on nine parts of the field recovered 14 of 16 published objects brighter than AB 26.5. The spike of a bright star can still pass, so we also looked at the images of every track. GCS0389 passed with a slightly different motion: at its best fit one F087 exposure falls on a fixed source.
 
 ## Results
 The 17 objects at 50 au or more:
@@ -232,20 +237,27 @@ The 17 objects at 50 au or more:
 | GCS0350 | 51.2 (50-52) | 27.1 | 30-60 |
 | GCS0310 | 50.0 (49-51) | 26.9 | 31-63 |
 
-The other 107:
+The other 112:
 
 | Distance (au) | Objects | F146 (AB) | Diameter (km) |
 |---|---|---|---|
 | 45.0 to 49.8 | 22 | 26.7 to 27.6 | 20 to 59 |
-| 42.0 to 44.7 | 21 | 26.6 to 27.6 | 17 to 51 |
-| 40.0 to 41.9 | 18 | 26.6 to 27.4 | 16 to 46 |
-| 35.1 to 39.9 | 37 | 26.5 to 27.6 | 12 to 47 |
+| 42.0 to 44.8 | 24 | 26.4 to 27.6 | 17 to 58 |
+| 40.0 to 41.9 | 19 | 26.6 to 27.4 | 16 to 46 |
+| 35.1 to 39.9 | 38 | 26.5 to 27.6 | 12 to 47 |
 | 28.2 to 34.9 | 9 | 26.8 to 27.3 | 9 to 30 |
 
 Every object has its own line in objects.csv and its positions in astrometry.csv. Distances are from the centre of the Solar System, fitted in the pixels of all four filters without assuming a bound orbit; the ranges include the 2 percent scatter we find on published objects. The attached script uses only single-exposure positions and agrees within 2.5 percent for all but GCS0287, GCS0315 and GCS0357, where it differs by 4 to 5 percent with errors of 1 to 3 au. Diameters are for albedos between 20 and 5 percent.
 
+## Depth
+- Searched: 8.14 square degrees, all 131 parts of the field, 23 to 27 December 2026.
+- Depth: AB 27.31 in F146 (50%) and 26.87 (95% of the rate for bright objects), from 4,800 injected objects, 3,906 of them on searched sky. Star masks and cuts limit that rate to 89%. This is the search step alone, without the check in the other filters.
+- Distances: 28 to 1,000 au searched, tested from 28 to 300 au.
+- Images: 5,073 F146 detector images.
+
 ## Discussion
-These are candidates without orbits: four days fix the distance but not the orbit. If bound, GCS0261 comes to 25-42 au from the Sun and GCS0262 to 21-34 au, so neither needs to be detached. Two halves of the data of GCS0261 give 97 and 103 au, so its range is wide. GCS0262 is the weaker of the two: two of its 14 exposures in the other filters do not show it. The distances of GCS0315 and GCS0366 are less certain than the others. Some objects pass over the light of a faint galaxy or beside a bright star in some F146 exposures; those exposures give no position. Roman images of the field some weeks from now would lengthen all these arcs.
+These are candidates without orbits: four days fix the distance but not the orbit. If bound, GCS0261 comes to 25-42 au from the Sun and GCS0262 to 21-34 au, so neither needs to be detached. GCS0262 is the weaker of the two: two of its 14 exposures in the other filters do not show it. The distances of GCS0315 and GCS0366 are less certain. Some objects pass over the light of a faint galaxy or beside a bright star in some F146 exposures; those exposures give no position. Roman images of the field some weeks from now would lengthen all these arcs.
 
 ## Updates
-- 2026-12-29: first version, 124 objects from 121 of the 131 parts of the field. GCS0372 to GCS0384 are new here. The others first appeared today in four smaller entries: [eight](https://skydex.org/gct-roman-eight-distant), [forty](https://skydex.org/gct-roman-forty-tnos), [thirty-four](https://skydex.org/gct-roman-thirty-four-tnos) and [twenty-nine](https://skydex.org/gct-roman-twenty-nine-tnos). New objects will be added here.
+- 2026-12-29: first version, 124 objects from 121 of the 131 parts of the field. GCS0261 to GCS0371 first appeared in four smaller entries: [eight](https://skydex.org/gct-roman-eight-distant), [forty](https://skydex.org/gct-roman-forty-tnos), [thirty-four](https://skydex.org/gct-roman-thirty-four-tnos) and [twenty-nine](https://skydex.org/gct-roman-twenty-nine-tnos).
+- 2026-12-29: GCS0385 to GCS0389 added from the last ten parts, with the depth. The search also finds 205 objects that others published.
