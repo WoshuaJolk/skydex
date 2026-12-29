@@ -1,0 +1,6 @@
+test_name,passed,total,rate_pct,requirement,notes
+published_depths_within_2sigma,42,44,95.45,>=85%,misses: TOI-431 b and WASP-17 b NIRISS
+known_shifted_or_eccentric_depth,9,9,100.00,reported,all 9 depths recovered
+known_shifted_or_eccentric_time,7,9,77.78,reported,timing recovered in 7 of 9
+testable_injections_ge6sigma,223,237,94.09,>=85%,all 223 recovered at correct time; 248/571 = 43.4% overall
+null_false_alarms_418_windows,4,571,0.70,<=1.0%,95% CI 0.19-1.78%; overlapping windows across 66 visits; all 4 in faint PRISM
