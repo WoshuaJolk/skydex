@@ -1,0 +1,7 @@
+source,t_max_JD,t_max_err,t_E_days,t_E_err,u0,source_fraction,chi2,chi2_constant,n
+"Gaia DR4, as in the entry",2458537.7,,135.3,10.1,,,,,
+Mroz+2020 table B1 (blended),2458522.024,4.161,163.824,21.721,0.315,0.923,,,
+"OGLE I own fit, no blend",2458521.199,3.845,155.991,12.513,0.341,1 (fixed),56.899,598.051,65
+"OGLE I own fit, blended",2458521.182,3.845,152.369,83.755,0.356,1.05,56.563,598.051,65
+"ZTF r (entry) own fit, no blend",2458538.67,2.348,142.673,4.02,0.435,1 (fixed),1326.587,2814.351,1106
+"ZTF r (entry) own fit, blended",2458541.176,2.643,703.178,237.674,0.048,0.082,1319.684,2814.351,1106
