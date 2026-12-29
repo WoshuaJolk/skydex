@@ -1,0 +1,36 @@
+group,table,was,objects,side_in_the_table,side_found,list_used,values_found
+1,J/A+A/709/A35/sources,a table with lost signs,WASP-183; WASP-138; WASP-54,north,south,AAVSO VSX (VizieR B/vsx),"-0.737, -0.464, -0.128"
+2,J/ApJS/225/32/stars,a good table,HD 72760; EPIC201403446; HD 130322; HD 25457; HD 108189,south,south,Hipparcos (I/239); K2 input list (IV/34),all five between -0.27 and -0.91
+3,J/AJ/139/1051/CEMPstars,a table with lost signs,1301+0014; 0928+0003; 0901-0003,north,south,worked out from the names,"HE names give the place for 1950. Carried to 2000: 1301+0014 at about -0.03, 0928+0003 at about -0.17, 0901-0003 at about -0.25. Not found in three HE lists (J/A+A/439/129, 484/721, 375/366). The rule was checked on HE 0005-0002, which stands at +0.236 in 2000"
+4,J/AN/329/801/tablea1,a good table,V1107 Ori; HD 35588 AB; HD 35926 AB; HD 35612; HD 35194,north,north,GCVS (B/gcvs); Hipparcos (I/239),between +0.44 and +0.83
+5,J/A+A/700/A154/tablea2,a table with lost signs,ED-5-2653; ED-6-3266,north,can't tell,,I know no list with names of the form ED-5-2653
+6,J/MNRAS/486/5785/sources,a table with lost signs,SN 2006py; SN 2006eb; ASASSN-14lp; SN 2004dt,north,south,Asiago Supernova Catalogue (B/sn),"-0.137, -0.102, -0.098"
+7,J/A+A/684/A15/stars,a table with lost signs,2MASS J06520463-0047080; 2MASS J06124201-0025095,north,south,2MASS (II/246),sign in both names; -0.786
+8,J/MNRAS/400/1962/tableb,a table with lost signs,NGC 4592; 2MASXi J1245041-002851; NGC 4666,north,south,NGC 2000.0 (VII/118),"-0.53, -0.47"
+9,J/A+A/693/A4/targets,a table with lost signs,HD 290498; HD 106315,north,south,Tycho-2 HD identifications (IV/25),"-0.342, -0.394"
+10,J/A+A/439/129/sample,a good table,HE 2134+0001; HE 0315+0000; HE 0248+0039; HE 1105+0027; HE 0005-0002,north,north,HERES (J/A+A/439/129),"+0.184, +0.859, +0.236. HE 0005-0002 has a minus in its name (1950) and stands north in 2000"
+11,J/MNRAS/450/2692/sources,a good table,NGC6535; NGC7089,south,south,globular clusters (VII/202),"-0.297, -0.823"
+12,J/ApJS/228/22/table2,a table with lost signs,IVS B0723-008; IVS B1555+001; QSO B0013-005; IVS B2153-008; IVS B1401+000,north,south,ICRF2 (I/323),"-0.916, -0.031, -0.253, -0.224. B1555+001 and B1401+000 have a plus in their names (1950) and stand south in 2000"
+13,J/MNRAS/445/2440/table3,a table with lost signs,SN 2006ok; SN 2006qf; SN 2002le; SN 2006ju; SN 2007re,north,south,Asiago Supernova Catalogue (B/sn),between -0.27 and -0.72
+14,J/A+A/684/A126/stars,a table with lost signs,UU Vir; SS Leo,north,south,GCVS (B/gcvs),"-0.457, -0.033"
+15,J/ApJ/790/84/table6,a good table,IRAS 18488+0000 P3; IRAS 18488+0000 P2,north,north,"IRAS point sources (II/125), carried to 2000","+0.072 for the IRAS source; P2 and P3 are parts of it, not looked up one by one"
+16,J/ApJ/708/661/sn,a good table,2006fq; 2007lx,south,south,Asiago Supernova Catalogue (B/sn),"-0.625, -0.473"
+17,J/ApJ/651/61/photom,a good table,SDSS J0303-0020; SDSS J0338-0005; SDSS J0303-0023,south,south,"Veron quasars (VII/258), there Q 0301-0035",sign in all three names; -0.389
+18,J/ApJS/247/44/table2,a table with lost signs,J16070817-0018537; J19144810-0017501; J18054863-0043055; J19510112-0035378; J17194460-0059394,north,south,2MASS (II/246),sign in all names; -0.994
+19,J/A+A/511/L10/stars,a good table,G112-43; HD51754; HD179626; G112-44,south,south,Hipparcos (I/239),"-0.480, -0.595; G112-43 and G112-44 not looked up"
+20,J/AJ/150/58/icrf2,a table with lost signs,J162848.4-004139; J102429.5-005255; J131938.7-004939; J010826.8-003724; J001611.0-001512,north,south,ICRF2 (I/323),sign in all names; -0.623
+21,J/MNRAS/443/2561/stars,a good table,20434129-0010419; 21191824-0033191; 21464040-0010233; 12504357-0046047; 22360966-0050298,south,south,2MASS (II/246),sign in all names; -0.768
+22,J/A+A/709/A277/list,a table with lost signs,HD154445; HD172028,north,south,Hipparcos (I/239); IV/25,"-0.892, -0.386"
+23,J/A+A/652/A116/stars,a good table,Karmn J09307+003; Karmn J11477+008; PM J23340+0010; Karmn J11476+002; PM J10289+0050,north,north,bright M dwarfs (J/AJ/142/138),"+0.180, +0.841, +0.323 (the last one there as I09307+0019)"
+24,J/ApJ/694/1085/table1,a table with lost signs,102634; 35039,north,south,Hipparcos (I/239),"-0.319, -0.382"
+25,J/MNRAS/445/845/icrf2a,a good table,J092507.8+001913; J113303.0+001548; J113320.0+004052; J015243.1+002039; J173034.9+002438,north,north,ICRF2 (I/323),sign in all names; +0.344
+26,J/MNRAS/430/2633/tablea1,a table with lost signs,IERS B1555+001; IERS B0013-005; IERS B0743-006,north,south,ICRF2 (I/323),"-0.031, -0.253, -0.738. B1555+001 has a plus in its name (1950) and stands south in 2000"
+27,J/ApJ/871/258/elqs,a good table,J012403.77+004432.7; J212916.60+003756.7; J152309.41+002141.7; J113621.05+005021.2; J025905.63+001121.9,north,north,Veron quasars (VII/258),sign in all names; +0.839
+28,J/A+A/706/A85/table1,a good table,JO204; P877; P12823; P21734; P45479,south,south,jellyfish candidates (J/AJ/151/78); PM2GC (J/MNRAS/416/727),"-0.914, -0.149, -0.103, -0.136, -0.131; the P numbers are the numbers of the Millennium Galaxy Catalogue"
+29,J/A+A/548/A79/omc-var,a table with lost signs,RX J0528.0-0053; V* IV Aql; FASTT 1530; FASTT 1346; V* DH Ori,north,south,GCVS; AAVSO VSX,"-0.095, -0.282, -0.827, -0.979"
+30,J/ApJ/730/19/agn,a good table,IRAS F23163-0001; IRAS F02183+0019; IRAS F01572+0009,north,north,IRAS faint sources (II/156A),"+0.243, +0.557, +0.396. F23163-0001 has a minus in its name (1950) and stands north in 2000"
+31,J/A+AS/140/89/table2,a good table,IC       87; NGC    7787; NGC     622; CGCG  21-102; CGCG  19- 64,north,north,NGC 2000.0 (VII/118),"+0.77, +0.55, +0.67; the CGCG galaxies not looked up"
+32,J/MNRAS/435/1300/sources,a good table,[B99] J0239-0001; QSO J1106-0052; [VV2000] J051633.5-002714,south,south,"Veron quasars (VII/258), there PKS 1103-006",sign in all names; -0.881
+33,J/MNRAS/391/1009/table1,a table with lost signs,UGC 05515; NGC 1713,north,south,UGC (VII/26D); NGC 2000.0 (VII/118),"-0.932, -0.50"
+34,J/MNRAS/390/1517/tables,a good table,J06262121+0029341; J03281738+0032572; J12285538+0050440,north,north,2MASS (II/246),sign in all names; +0.846
+35,J/other/PBeiO/17.105/table1,a table with lost signs,2160; 1147; 1235; 1393; 827,north,south,FK5 (I/149A) for 827; Hipparcos (I/239) at the given right ascension for the others,"-0.320, -0.382, -0.483, -0.168, -0.885"

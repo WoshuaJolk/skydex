@@ -1,0 +1,20 @@
+table,places,paper,what_it_lists,state,rows_north_0_to_1_deg,rows_south_0_to_1_deg,places_asked,star_only_on_the_other_side,chance,south_shown_by,sign_in_the_paper,where_to_get_the_sign
+J/ApJS/247/44/table2,with the paper,Arnold and others 2020,Mira-like variable stars of the KELT survey,shown,91,0,91,35,2e-99,own names (2MASS J...-00...),paper prints no places,the sign in column 2MASS
+J/AJ/150/58/icrf2,with the paper,Fey and others 2015,quasars of the reference frame ICRF2,shown,62,0,62,24,1e-32,own names; the same list as I/323,can't tell,"the sign in column ICRF2, or the original list I/323"
+J/ApJS/228/22/table2,with the paper,Lee and others 2017,quasars for radio telescopes in Korea,shown,24,0,22,12,9e-20,own names (J...-00..),missing there already,"the sign in column Name, not in column IVS, whose names give places of 1950"
+J/other/PBeiO/17.105/table1,with the paper,Lu 1990,bright stars with precise places,shown,6,0,6,5,8e-18,FK5 (I/149A) by the same star number,can't tell,FK5 (I/149A) by the same star number
+J/MNRAS/445/2440/table3,with the paper,Yershov and others 2014,supernovae and the cosmic background,shown,858,0,299,17,3e-09,supernova catalog by the same names,can't tell,a list of supernovae (B/sn) by the same names
+J/AJ/139/1051/CEMPstars,with the paper,Placco and others 2010,old stars rich in carbon,shown,8,0,8,3,7e-09,own name HE 0901-0003; other lists,missing there already,2MASS (II/246) at the mirrored place; the names give places of 1950
+J/A+A/684/A15/stars,with the paper,Nandakumar and others 2024,50 red giants,shown,2,0,2,2,2e-07,own names (2MASS J...-00...),paper prints no places,the sign in column Star
+J/ApJ/694/1085/table1,with the paper,van Belle and others 2009,stars for calibration,shown,4,0,4,2,2e-07,Hipparcos by the same HD number,missing there already,Hipparcos (I/239) by the HD number
+J/MNRAS/430/2633/tablea1,with the paper,Xu and others 2013,the 295 defining quasars of ICRF2,shown,5,0,5,3,1e-06,radio catalogs by the same names,can't tell,the original list I/323 by column IERS; these names give places of 1950
+J/ApJS/168/1/table5,with the paper,Kelly and Bechtold 2007,black holes in quasars,not shown,3,2,3,2,4e-06,the table has no names,missing there already,not possible by name
+J/MNRAS/400/1962/tableb,with the paper,Kilborn and others 2009,galaxies in groups,shown,18,0,18,3,8e-05,own name 2MASXi J1245041-002851; galaxy lists,missing there already,a list of galaxies by column OName
+J/MNRAS/391/1009/table1,with the paper,Loubser and others 2008,brightest galaxies of clusters,shown,2,0,2,2,9e-05,galaxy lists by the same names,missing there already,a list of galaxies by the same names
+J/A+A/548/A79/omc-var,from Simbad,Alfonso-Garzón and others 2012,variable stars seen by the satellite INTEGRAL,shown,145,0,145,61,6e-135,variable star catalogs by the same names,places from Simbad,"lists of variable stars (B/gcvs, B/vsx) by the same names"
+J/A+A/709/A35/sources,from Simbad,Zhang and others 2026,planet stars,shown,5,0,5,3,5e-10,planet list TEPCat by the same names,places from Simbad; paper prints none,the planet list TEPCat or B/vsx by the same names
+J/A+A/700/A154/tablea2,from Simbad,Dodd and others 2025,stars of the Milky Way's halo,shown,2,0,2,2,2e-07,Gaia by the same numbers,places from Simbad,Gaia's third release by column GaiaDR3
+J/A+A/709/A277/list,from Simbad,Siebenmorgen and others 2026,stars behind dust,shown,2,0,2,2,2e-07,star catalogs by the same HD numbers,places from Simbad,Hipparcos (I/239) or IV/25 by the HD number
+J/A+A/693/A4/targets,from Simbad,Osborne and others 2025,planet stars,shown,3,0,3,2,2e-07,star catalogs by the same HD numbers,places from Simbad,IV/25 by the HD number
+J/A+A/684/A126/stars,from Simbad,Bras and others 2024,pulsating stars,shown,3,0,3,2,6e-07,variable star catalog by the same names,places from Simbad,B/gcvs by the same names
+J/MNRAS/486/5785/sources,from Simbad,Siebert and others 2019,supernovae,shown,30,0,29,5,2e-06,supernova catalog by the same names,places from Simbad,a list of supernovae (B/sn) by the same names
