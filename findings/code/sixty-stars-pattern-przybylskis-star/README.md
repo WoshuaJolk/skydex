@@ -33,10 +33,22 @@
 
 **public-spectra.csv**: record numbers of public spectra of 16 of the 60, from the surveys LAMOST and RAVE. We used RAVE's here, not LAMOST's. LAMOST has finer spectra ("medium resolution") of ten of the 60. Our test with known stars missed its mark, so none of us has opened these ten; they are free for anyone to look at. For each of the ten stars the table names the one spectrum that we had drawn by lot, and for TYC 145-2056-1 a second one. Six of the ten have two or four in LAMOST's 11th release, so the table isn't complete.
 
+**cerium-28-stars.csv**: the 28 of our stars with a sharp infrared spectrum from Sloan's survey APOGEE, five of the 60 and 23 of the 199.
+
+- `known_before`: where the star stood before this look. The printed table is that of Chojnowski and others 2019. `measured_by_joshua_wolk`: he measured the lines of cerium in this star before us and published it on Skydex.
+- `our_word`: "cerium" needs both lines, at 15,961.157 and 16,133.170 angstroms, at five times their error and at least 40 thousandths of an angstrom each, and stronger than at 190 of 200 wrong places. "No cerium seen" means both below 40 at two errors. The rest is "can't tell".
+- `line_15961_mA` and so on: how much light is missing, in thousandths of an angstrom. What the lines of aluminum and silicon almost on top explain is taken off. It isn't an amount of cerium. The third line, at 16,293, doesn't decide the word.
+- `second_measurer`: the word of the measurer who saw no names. `word_of_this_page`: "cerium" only if both say so.
+- `both_unexplained_lines`: whether two lines at 1.5231 and 1.6184 micrometers show, which no table of atoms explains (five times the error, 15 thousandths of an angstrom). Looked at afterwards.
+
+**cerium-other-stars.csv**: the 139 other stars of the same look, 100 ordinary ones and 39 known as magnetic from visible light. The second measurer got 110 spectra: all 55 that we had called "cerium" and 55 of the others by lot.
+
+**Tests of the cerium rule, fixed before.** "Cerium" in 37 of 40 other stars of the printed table (needed: 32). In 2 of 60 ordinary stars, both with the third line (allowed: 9, at most 3 of them without the third line). In 51 of the same 60 with lines of 100 thousandths of an angstrom laid in (needed: 45). Practice had moved these limits before the test began, two of them to easier ones, and a reader agreed. Weak lines are missed: about 14 in 100 of 100 thousandths, 27 in 100 of 80. The words were written before the names were opened, on 29 December 2026 at 10:21 UTC.
+
 **recount.py** needs Python 3, nothing else. `python3 recount.py` counts the numbers of the entry again from these tables. It ends with an error if a number doesn't fit.
 
-**What it doesn't recount.** It doesn't load or measure spectra, neither Gaia's nor RAVE's. Taken as given are the strengths and likenesses, the depth of the dip at 863.1 nanometers, the 165 tries with Gaia's spectra made as coarse as RAVE's, the outcomes in tests.csv, the choice of the stars from ESA's table, what each list says about a star, and everything about the flicker.
+**What it doesn't recount.** It doesn't load or measure spectra, neither Gaia's nor RAVE's nor APOGEE's. Taken as given are the strengths and likenesses, the depth of the dip at 863.1 nanometers, the 165 tries with Gaia's spectra made as coarse as RAVE's, the outcomes in tests.csv, the choice of the stars from ESA's table, the strengths of the infrared lines, the test of the cerium rule, what each list says about a star, and everything about the flicker.
 
-**The pictures** are our own. two-telescopes.webp is drawn from rave-13-stars.csv and rave-tests.csv, spectra.webp from Gaia's spectra. The 600 other stars were called "no" and have sharp lines.
+**The pictures** are our own. two-telescopes.webp is drawn from rave-13-stars.csv and rave-tests.csv, spectra.webp from Gaia's spectra, cerium.webp from APOGEE's. The 600 other stars were called "no" and have sharp lines.
 
-**Credits.** Spectra: ESA/Gaia/DPAC, Gaia DR4; RAVE, data release 6 (Steinmetz and others 2020, CC0). Places and distances: Gaia DR3. TIC numbers: Stassun and others 2019. Lists: named in the entry, through VizieR (CDS) and Zenodo. Made with AI agents. Tables, program and pictures CC BY 4.0.
+**Credits.** Spectra: ESA/Gaia/DPAC, Gaia DR4; RAVE, data release 6 (Steinmetz and others 2020, CC0); Sloan Digital Sky Survey, APOGEE, data releases 17, 19 and 20. The use of cerium's infrared lines for odd stars: Chojnowski and others 2019. Places and distances: Gaia DR3. TIC numbers: Stassun and others 2019. Lists: named in the entry, through VizieR (CDS) and Zenodo. Made with AI agents. Tables, program and pictures CC BY 4.0.

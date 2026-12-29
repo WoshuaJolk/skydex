@@ -3,7 +3,7 @@ id: sixty-stars-pattern-przybylskis-star
 name: "60 stars show the light pattern of Przybylski's Star"
 batch_count: 60
 short_description: "60 stars show the light pattern of Przybylski's Star; a second telescope recorded five of them and sees it in all five"
-claim: "Of 10,683 stars that ESA's programs misread as badly as Przybylski's Star (HD 101065) or somewhat less, 60 show its pattern of small dips in the averaged fine spectra of Gaia DR4 (846 to 870 nm) at 0.6 or more of its strength. A second measurer without names called 54 'same' and 6 'weaker'. The ground survey RAVE had recorded five of the 60 by chance; its spectra show the pattern in all five, about as strongly (limit 0.4 there, not 0.6). 21 were listed before as odd or suspected, 39 stand in none of the lists asked. The filter finds only stars misread in this way and was widened after it had proved blind to three known relatives, so how many are missed is unknown. One narrow band of color can't name the elements. Most are probably magnetic stars rich in rare metals; we measured no magnetic field."
+claim: "Of 10,683 stars that ESA's programs misread as badly as Przybylski's Star (HD 101065) or somewhat less, 60 show its pattern of small dips in the averaged fine spectra of Gaia DR4 (846 to 870 nm) at 0.6 or more of its strength. A second measurer without names called 54 'same' and 6 'weaker'. The ground survey RAVE had recorded five of the 60 by chance; its spectra show the pattern in all five, about as strongly (limit 0.4 there, not 0.6). Sharp infrared spectra of the survey APOGEE exist for 28 of our stars, but only five of them belong to the 60, the other 23 to 199 stars that show the pattern weakly. 12 of the 28 already stood in the printed table of cerium stars of Chojnowski and others 2019. Of 15 others 14 could be judged, and all 14 show the rare metal cerium (a second measurer without names agreed on 12 and couldn't tell for two), against 3 of 70 ordinary stars. Eight of the 14 were known as odd before, and such stars often show cerium. That doesn't prove that cerium makes the pattern. 21 of the 60 were listed before as odd or suspected, 39 stand in none of the lists asked. The filter finds only stars misread in this way and was widened after it had proved blind to three known relatives, so how many are missed is unknown. One narrow band of color can't name the elements. Most are probably magnetic stars rich in rare metals; we measured no magnetic field."
 claim_type: candidate-detection
 kind: chemically peculiar star candidates
 uat:
@@ -99,6 +99,9 @@ summary_rows:
 - label: "A second telescope, RAVE"
   value: "5 of 5"
   dim: "the five of the 60 it had recorded by chance; none of 120 ordinary spectra. Limit 0.4 here; with the 0.6 of the search, 3 of 5"
+- label: "Cerium, a rare metal, in infrared light"
+  value: "14 of 14 stars that could be judged, against 3 of 70 ordinary ones"
+  dim: "28 of our stars have such spectra, only 5 of them among the 60; 12 more stood in a printed table before; a second measurer agreed on 12 of the 14 and couldn't tell for two; eight of the 14 were known as odd; not shown that cerium makes the pattern"
 - label: Known or suspected as odd before
   value: "21 of 60"
   dim: "39 in none of the 38 lists asked by 28 December 2026, 22:43 UTC"
@@ -107,7 +110,7 @@ summary_rows:
   dim: "the pattern looked for at wrong places in all 4,516 stars called no that could be judged; no limit fixed before. Expected among the 60 by chance: at most 0.3"
 - label: What we think it is
   value: "magnetic stars rich in rare metals"
-  dim: "our guess; we measured no magnetic field and named no element"
+  dim: "our guess; we measured no magnetic field, and the pattern itself names no element"
 reproduce:
   command: python3 findings/code/sixty-stars-pattern-przybylskis-star/recount.py
   files:
@@ -135,15 +138,19 @@ reproduce:
     label: "RAVE spectra of ordinary and other odd stars, for the test"
   - path: findings/code/sixty-stars-pattern-przybylskis-star/public-spectra.csv
     label: "Record numbers of public spectra of 16 of the 60, among them the ten we left unopened"
+  - path: findings/code/sixty-stars-pattern-przybylskis-star/cerium-28-stars.csv
+    label: "Cerium in infrared light: the 28 of our stars with such a spectrum"
+  - path: findings/code/sixty-stars-pattern-przybylskis-star/cerium-other-stars.csv
+    label: "The 139 ordinary and known magnetic stars of the same look"
   repo: null
-  data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); RAVE spectra, data release 6; Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
+  data_inputs: "Gaia DR4 averaged fine spectra and stellar parameters (ESA); RAVE spectra, data release 6; Sloan's APOGEE spectra, data releases 17, 19 and 20; Gaia DR3 places and distances; published lists of peculiar and magnetic stars (VizieR, Zenodo); TESS for the flicker"
 credit:
-  observed_by: "ESA/Gaia/DPAC (Gaia DR4 and DR3); RAVE survey (data release 6); NASA/MIT (TESS)"
-  found_by: "@emrgnt-cmplxty. Likeness of TIC 328227618 and HD 245968 to Przybylski's Star, in LAMOST's and Gaia's light: Naelis. Both listed first as candidates by Yang and others 2024. Likeness of HD 965: Hubrig and others 2002"
+  observed_by: "ESA/Gaia/DPAC (Gaia DR4 and DR3); RAVE survey (data release 6); Sloan Digital Sky Survey, APOGEE; NASA/MIT (TESS)"
+  found_by: "@emrgnt-cmplxty. Likeness of TIC 328227618 and HD 245968 to Przybylski's Star, in LAMOST's and Gaia's light: Naelis. Both listed first as candidates by Yang and others 2024. Likeness of HD 965: Hubrig and others 2002. Cerium's infrared lines as a mark of odd stars, and 12 of the 28 stars: Chojnowski and others 2019. These lines in HD 965, TYC 2977-1620-1 and TYC 8979-339-1 (CPD-62 2717): Joshua Wolk"
 data:
   survey: Gaia
-  release: "Gaia DR4 (averaged fine spectra); for five of the 60 also RAVE data release 6"
-  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. RAVE data release 6: CC0. Our tables, program and figures: CC BY 4.0."
+  release: "Gaia DR4 (averaged fine spectra); for five of the 60 also RAVE data release 6, for 28 of the 259 stars also APOGEE, data releases 17, 19 and 20"
+  usage_rules: "Public archive data. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium. RAVE data release 6: CC0. Funding for the Sloan Digital Sky Survey (www.sdss.org) has been provided by the Alfred P. Sloan Foundation, the Heising-Simons Foundation, the National Science Foundation, and the Participating Institutions. Our tables, program and figures: CC BY 4.0."
 known_check:
   date: '2026-12-28'
   sources:
@@ -163,9 +170,11 @@ reported_to: "not yet"
 
 **A second telescope had recorded five of the 60 stars by chance. It sees the pattern in all five.** The spectra come from the survey RAVE in Australia, from 2004 to 2013. So a fault of Gaia is out for these five. RAVE saw the same narrow band of light, so it doesn't tell what makes the pattern.
 
+**Other light shows a rare metal in these stars, cerium. But most of those looked at are weaker ones.** Besides the 60 we found 199 stars that show the pattern weakly. 28 of all these have sharp infrared spectra, and only five of the 28 belong to the 60. 12 stood in a printed table of cerium stars before. Of 15 others 14 could be judged: all 14 show cerium (a second measurer without names agreed on 12 and couldn't tell for two), against 3 of 70 ordinary stars. Eight of the 14 were known as odd stars before, and such stars often show cerium. So only the other six speak for the pattern itself. That doesn't prove that cerium makes the pattern.
+
 **The weak point of the search.** We searched only among stars that ESA's own programs misread much like Przybylski's Star. Our first filter would have missed three known relatives. We widened it after we had seen that, so nobody can tell from our search how many such stars there are or how many we missed.
 
-**What the pattern doesn't say.** We see one narrow band of deep red light, where many magnetic stars look alike. We can't name the elements. A spectrum like that of Przybylski's Star in this band doesn't make a star as strange as Przybylski's Star.
+**What the pattern doesn't say.** We see one narrow band of deep red light, where many magnetic stars look alike. From it alone we can't name the elements. A spectrum like that of Przybylski's Star in this band doesn't make a star as strange as Przybylski's Star.
 
 **Known before?** 21 of the 60 stood in lists of odd stars or were suspected. 39 stand in none of the 38 lists we asked on 27 and 28 December 2026. That isn't the same as unknown.
 
@@ -211,6 +220,30 @@ All of this rested on one satellite, Gaia. RAVE was a survey with a telescope on
 - **The pattern itself still comes from Gaia,** from its spectrum of Przybylski's Star. RAVE never took that star.
 - **About the other 55 it says nothing directly.**
 - **These stars are no copies of Przybylski's Star.** One dip, at 863.1 nanometers, is deeper than the pattern says in most of them: 1.0 to 1.6 times as deep in Gaia's spectra of the five, 1.0 to 2.2 times in RAVE's. The second measurer noticed it without knowing the stars. Which atom makes it is open. Nitrogen has a line there, but its stronger lines near 868.5 nanometers are missing.
+
+## Cerium in infrared light
+
+The survey APOGEE of Sloan takes sharp spectra in infrared light, at 1.51 to 1.70 micrometers. Our pattern lies at 0.85 to 0.87. In APOGEE's light cerium, a rare metal, has two strong lines when it has lost two electrons. 28 of our stars have such a spectrum. **Only five of them belong to the 60, the other 23 to the 199 weaker ones.** All five show cerium, but all five were known as odd before.
+
+- **12 of the 28 stood in a printed table already.** [Chojnowski and others 2019](https://arxiv.org/abs/1903.01514) found hundreds of odd stars by these lines, and printed 157 that also have a strong magnetic field. So this part of the answer is theirs. We see the lines in all 12.
+- **Of 15 others 14 could be judged, and all 14 show cerium.** Of 100 ordinary stars alike in color and brightness, 70 could be judged and 3 show it. By lot that would come up about twice in ten trillion tries. The last of the 28 is much redder than all others, so we kept it apart; it shows cerium, too.
+- **Six of the 14 stood in none of the 38 lists asked.** A second measurer without names agreed on four: **TYC 5805-1151-1, TYC 4339-69-1, TYC 2687-229-1 and TYC 4091-1404-1.** All four show the pattern weakly. For TYC 4822-3057-1 and TYC 4811-778-1, with noisy spectra, it said "can't tell", so that is our word, too.
+
+![Two panels around the two infrared lines of cerium. The curve of stars with the pattern dips to 88 percent at both lines, the curve of known magnetic stars to 95 and 96, and the curve of ordinary stars stays near 100.](findings/assets/sixty-stars-pattern-przybylskis-star/cerium.webp)
+
+*Middle of each group: half of the stars dip more, half less. The 26 are the 14 and the 12. The second dip on the left belongs to other lines, a third one of cerium among them.*
+
+**What speaks against it:**
+
+- **Eight of the 14 prove little,** because they were known as odd. Such stars often show cerium: 25 of the 29 known magnetic stars that could be judged do. Only the six from no list speak for the pattern itself: six of six against 3 of 70, by lot about four times in ten million tries. With the second measurer's words it is four of four against 4 of 47, about three times in ten thousand.
+- **It doesn't prove that cerium makes the pattern.** Both can be signs of the same kind of star, a magnetic one in whose calm outer layers rare metals rise. The lines also appear in metallic-line stars, another kind of odd star. But 24 of our 27 also show two lines that such stars don't have (see below). We measured no amount of cerium.
+- **The two largest lists of such stars aren't printed.** Chojnowski's team speaks of about 840 stars with these lines in 2019, and of a list of more than 2,100 odd stars [in 2020](https://arxiv.org/abs/2006.02508). The four may well stand there.
+- **Our plan had a gap.** The second measurer had to agree in at least 9 of 10, but the plan didn't say how "can't tell" counts. On "cerium or not" it agrees in 104 of 110 spectra. On the very same of three words it is 92, and that would have missed the mark. We noticed this when both results lay side by side. A reader of the plan who didn't know the numbers chose "cerium or not", as in the plan's other marks. The answer doesn't hang on it: by the second measurer's words alone, 12 of the 14 can be judged and all 12 show cerium.
+- **These are the stars that Sloan happened to observe,** 28 of 259.
+
+**Looked at afterwards, without a mark:** 24 of the 27 stars with cerium also show two lines that no table of atoms explains. Chojnowski's team reports them in magnetic stars only. That fits our guess about what these stars are.
+
+**[Joshua Wolk](https://skydex.org/bps-cs-22959-0126-and-ree-ap-r2-survey) searched Sloan's newest release for the same lines before us** and lists six stars. None of our seven from no list is among his six. He also measured the lines in three of our 28 and found them strong: HD 965, TYC 2977-1620-1 and TYC 8979-339-1, which he calls CPD-62 2717. Only HD 965 is one of the 14.
 
 ## What was searched
 
@@ -374,6 +407,7 @@ We asked 38 lists for all 60 stars, by place or by number, on 27 and 28 December
 - **Six of the 60 stand in lists of candidates for magnetic stars that two people made from Gaia's light shortly before us,** in December 2026: five in Raymond Flanagan's, one in Franco Ceballos Rastello's. Four of the six are in other lists, too.
 - **Twelve of our test stars come from others' searches in 2026,** most in spectra of the survey GALAH: [Joshua Wolk](https://skydex.org/bps-cs-22959-0126-and-ree-ap-r2-survey), [David Jiménez Alba](https://skydex.org/galah-dr4-twelve-extreme-ree-ap-candidates), [@rpinho](https://skydex.org/galah-dr4-seven-przybylski-star-analogs), [SinatrasC with Paradigma Discovery Well](https://skydex.org/galah-dr4-four-przybylski-star-analogs) and Naelis. Their spectra name the elements, ours don't.
 - **[@lbillings-pixel](https://skydex.org/roap-tess-200s-gaia-ap)** chose TYC 6932-1079-1 as a candidate for a magnetic star, looked for a fast flicker and found none.
+- **Cerium's lines in infrared light** as a mark of odd stars: Chojnowski and others [2019](https://arxiv.org/abs/1903.01514) and [2020](https://arxiv.org/abs/2006.02508). [Domoto and others 2023](https://arxiv.org/abs/2309.01198) studied which ordinary lines lie almost on top.
 - **RAVE's spectra** are the work of [Steinmetz and others 2020](https://doi.org/10.3847/1538-3881/ab9ab9).
 - **An atlas of odd stars in the colors of RAVE and Gaia** was published by [Tomasella and others 2010](https://arxiv.org/abs/1009.5566).
 
@@ -387,9 +421,11 @@ Every spectrum is divided by its smooth course, and calcium's three wide dips ar
 
 The rule was fixed on 27 December 2026 at 07:44 UTC, before the search. The wider list was added after the test with known stars and before any searched star was asked for; the rule stayed as it was. Every list of stars was judged once, when it was complete.
 
+**For cerium** the rule needs both lines at five times their error, at least 40 thousandths of an angstrom each, and stronger than at 190 of 200 wrong places. Lines of aluminum and silicon lie almost on top; what they explain is taken off. Before the look the rule had to pass a test: it said "cerium" to 37 of 40 known stars and to 2 of 60 ordinary ones, and found 51 of 60 lines laid in. Plan and program were fixed on 29 December 2026 at 10:02 UTC, before any spectrum of the 28 was loaded.
+
 **For RAVE** the measure is the same. The ordinary shapes come from 81 ordinary spectra of RAVE itself, so RAVE's own faults are in them, and the pattern from Gaia was blurred to RAVE's sharpness. "Seen" means a strength of 0.4 or more, a likeness of 0.5 or more (0.7 for the 60; all five have that, too), at least five times the error, and the pattern in both halves of the colors. Plan and programs were fixed on 29 December 2026 at 01:17 UTC. The spectra of our stars were opened at 01:26 UTC, after the test with ordinary ones.
 
-**Who checked it.** The second measurer used a program of its own and saw no names. A reader who wasn't involved found that our first test with broad lines had smeared them too little and that lists were missing; both are put right. RAVE's spectra went to a second measurer, too: 60 numbered ones, without names, and with a program of its own. All are agents of the same AI model. No astronomer has checked this.
+**Who checked it.** The second measurer used a program of its own and saw no names. A reader who wasn't involved found that our first test with broad lines had smeared them too little and that lists were missing; both are put right. RAVE's spectra went to a second measurer, too: 60 numbered ones, without names, and with a program of its own. So did 110 infrared ones. All are agents of the same AI model. No astronomer has checked this.
 
 ## What would settle it
 
@@ -397,10 +433,11 @@ The rule was fixed on 27 December 2026 at 07:44 UTC, before the search. The wide
 
 **Other colors.** In green and red light single lines of neodymium, praseodymium and europium stand apart. The Chinese telescope LAMOST has such spectra of ten of the 60. We tried to use them, but first our rule had to pass a test on known stars. It found the lines in 6 of 8 known odd stars, but also in 3 of 22 that we took for ordinary (1 in 10 was allowed; one of the three is a listed odd star), and too few of these could be judged. So we left the ten spectra unopened, and this says nothing for or against the 60. The spectra are public, so others can look at them: `public-spectra.csv` has their record numbers.
 
-**Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4, and RAVE, data release 6. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and pictures CC BY 4.0.
+**Credit.** Spectra: ESA/Gaia/DPAC, Gaia DR4, RAVE, data release 6, and Sloan's APOGEE, data releases 17, 19 and 20. Lists: VizieR (CDS), copy at Harvard, and Zenodo. Flicker: TESS, NASA/MIT. TIC numbers: Stassun and others 2019. Tables, program and pictures CC BY 4.0.
 
 ## Corrections
 
+- 2026-12-29: Infrared spectra of 28 of our stars are taken in: all 14 that could be judged and weren't in the printed table show cerium, by our word.
 - 2026-12-29: Our try with LAMOST's finer spectra is over. The rule didn't pass its own test, so the ten spectra stay unopened. Before, this page called it our next step.
 - 2026-12-29: A second telescope, RAVE, is taken in: it had recorded five of the 60 and sees the pattern in all five. Before, this page named a RAVE spectrum of only one of them.
 
