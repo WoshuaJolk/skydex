@@ -1,0 +1,23 @@
+MJD 61393.1965 i  4764.9 +- 215.0 nJy  22.20 mag
+MJD 61400.1872 i  1878.4 +- 255.1 nJy  23.22 mag
+MJD 61401.1925 i  1519.0 +- 192.1 nJy  23.45 mag
+MJD 61402.1514 i  1453.4 +- 293.6 nJy  23.49 mag
+i-band decline 0.150 mag/day (68%: 0.137-0.163), chi2 0.22 for 2 dof
+  power law t^-1.0: age at first detection 4.0 d, chi2 0.46
+  power law t^-1.2: age at first detection 5.4 d, chi2 0.40
+  power law t^-1.5: age at first detection 7.4 d, chi2 0.35
+  power law t^-2.2: age at first detection 12.4 d, chi2 0.30
+z 0.1: M = -16.08 at first detection, host -13.8
+z 0.2: M = -17.62 at first detection, host -15.3
+z 0.3: M = -18.53 at first detection, host -16.2
+z 0.5: M = -19.68 at first detection, host -17.4
+z 0.7: M = -20.43 at first detection, host -18.1
+z 0.96: M = -21.12 at first detection, host -18.8
+z 1.17: M = -21.53 at first detection, host -19.2
+z 1.4: M = -21.90 at first detection, host -19.6
+z 1.64: M = -22.22 at first detection, host -19.9
+z 2.0: M = -22.61 at first detection, host -20.3
+z 2.68: M = -23.16 at first detection, host -20.9
+Euclid VIS 24.83 mag in 0.6 arcsec; light within 0.2 arcsec: 0.31; 5 stars: 0.67
+artificial stars of the same brightness: median 0.75, lowest 0.56, as extended as the source: 0 of 1500
+chi2 point source 1053, exponential disc 291 (193 pixels); half-light radius 0.52 arcsec, axis ratio 0.21
