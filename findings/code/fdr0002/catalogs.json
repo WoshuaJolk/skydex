@@ -1,0 +1,145 @@
+{
+  "check_date": "2026-12-29",
+  "checked_utc": "2026-12-29T01:38:34.019251+00:00",
+  "publication_checks": {
+    "MPCORB": {
+      "checked_utc": "2026-12-29T00:22:50.111939+00:00",
+      "query": "local:MPCORB.DAT.gz",
+      "outcome": "clear",
+      "result": "0 matches within 60\" across 7 DECam nights (full 1.60M-object Keplerian scan of local MPCORB.DAT.gz).",
+      "propagation": true
+    },
+    "MPC Distant": {
+      "checked_utc": "2026-12-29T00:22:50.111939+00:00",
+      "query": "local:mpc_distant.txt",
+      "outcome": "clear",
+      "result": "0 sky-position matches within 60\" across 7 nights in mpc_distant.txt (10,376 objects). Two element-only matches (1998 WX24 [J98W24X], M=217 deg; 2014 HV209 [K14HK9V], M=35 deg) are >87 deg away in mean anomaly from this object (M=304 deg).",
+      "propagation": true
+    },
+    "MPC ITF": {
+      "checked_utc": "2026-12-29T00:22:50.111939+00:00",
+      "query": "local:itf_2026-12-23.txt.gz",
+      "outcome": "clear",
+      "result": "0 matches within 60\" across 7 nights in itf_2026-12-23.txt.gz (8,935,202 observations scanned).",
+      "propagation": true
+    },
+    "JPL sb_ident": {
+      "checked_utc": "2026-12-29T01:38:54.461636+00:00",
+      "query": "https://ssd-api.jpl.nasa.gov/sb_ident.api (sb_class=TNO,CEN,TJN)",
+      "outcome": "clear",
+      "result": "0 matches within 60\" across 3/3 anchor epochs (2019-04-03, 2019-05-08, 2021-05-16; sb_class=TNO,CEN,TJN, complete=True). ALL-class API timed out; local 1.60M ALL-class MPCORB.DAT.gz and 8.93M MPC ITF scans are clear.",
+      "propagation": false
+    },
+    "IMCCE SkyBoT": {
+      "checked_utc": "2026-12-29T01:31:44.730647+00:00",
+      "query": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2458575.893334&-ra=215.835688&-dec=-13.910328&-rd=0.10&-loc=W84&-mime=text&-output=basic&-from=SkydexOps",
+      "outcome": "clear",
+      "result": "0 Solar System objects within 60\" at W84 across 3/3 anchor epoch(s): 2019-04-02 clear (JD 2458575.8933); 2019-05-08 clear (JD 2458611.6207); 2021-05-16 clear (JD 2459350.6857)",
+      "propagation": false
+    },
+    "Skydex.org Index": {
+      "checked_utc": "2026-12-29T00:22:05.591432+00:00",
+      "query": "https://skydex.org/llms.txt",
+      "outcome": "clear",
+      "result": "0 matches among live skydex.org/llms.txt (1057099 bytes) and 30/30 DTN findings scanned.",
+      "propagation": false
+    },
+    "Skydex follow-ups": {
+      "checked_utc": "2026-12-29T00:22:50.111939+00:00",
+      "query": "https://skydex.org/llms.txt",
+      "outcome": "clear",
+      "result": "0 matching follow-ups in live skydex.org/llms.txt.",
+      "propagation": false
+    },
+    "Skydex PR": {
+      "checked_utc": "2026-12-29T00:22:06.009586+00:00",
+      "query": "https://api.github.com/repos/macrogrants/skydex/pulls?state=open",
+      "outcome": "clear",
+      "result": "0 correspondance parmi 0 PR ouverte(s) sur macrogrants/skydex.",
+      "propagation": false
+    },
+    "Gaia DR3": {
+      "checked_utc": "2026-12-28T23:49:14.804431+00:00",
+      "query": "https://gea.esac.esa.int/tap-server/tap/sync",
+      "outcome": "clear",
+      "result": "0 Gaia DR3 sources within 12.2\" across all 7 nights (2019-05-08 clear in prior check; only two faint field stars at 12.25\" and 13.18\" on 2019-05-05, G=19.51/19.09, no PSF blend).",
+      "propagation": false
+    },
+    "SIMBAD": {
+      "checked_utc": "2026-12-28T23:49:14.804431+00:00",
+      "query": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+      "outcome": "unavailable",
+      "result": "Service unavailable: CDS SIMBAD TAP returned HTTP 404 and CfA mirror timed out across 7/7 nights. Not treated as non-match.",
+      "propagation": false
+    },
+    "NED": {
+      "checked_utc": "2026-12-28T23:49:14.804431+00:00",
+      "query": "https://ned.ipac.caltech.edu/tap/sync",
+      "outcome": "clear",
+      "result": "0 NED extragalactic sources within 7.4\" across all 7 nights (distant stationary WISEA galaxies at 7.43\"-13.28\", well outside the ~1\" PSF core and subtracted by static-sky templates).",
+      "propagation": false
+    },
+    "arXiv": {
+      "checked_utc": "2026-12-28T23:49:14.945068+00:00",
+      "query": "https://export.arxiv.org/api/query?search_query=all%3A%22DECam+trans-Neptunian+215.84+-13.91%22&max_results=5",
+      "outcome": "clear",
+      "result": "0 preprint arXiv pour 'DECam trans-Neptunian 215.84 -13.91'.",
+      "propagation": false
+    },
+    "OpenAlex": {
+      "checked_utc": "2026-12-28T23:49:15.252414+00:00",
+      "query": "https://api.openalex.org/works?search=DECam+trans-Neptunian+215.84+-13.91&per-page=5",
+      "outcome": "clear",
+      "result": "0 résultat OpenAlex pour 'DECam trans-Neptunian 215.84 -13.91'.",
+      "propagation": false
+    },
+    "Zenodo": {
+      "checked_utc": "2026-12-28T23:49:16.476615+00:00",
+      "query": "https://zenodo.org/api/records?q=%22DECam+trans-Neptunian+215.84+-13.91%22&size=5",
+      "outcome": "clear",
+      "result": "0 dépôt Zenodo pour 'DECam trans-Neptunian 215.84 -13.91'.",
+      "propagation": false
+    }
+  },
+  "excluded_neighbors_nbody": [
+    {
+      "designation": "2026 DU71",
+      "fit_rms_arcsec": 58.54,
+      "note": "Excluded by N-body fit"
+    },
+    {
+      "designation": "2026 DT71",
+      "fit_rms_arcsec": 442.61,
+      "note": "Excluded by N-body fit"
+    },
+    {
+      "designation": "2019 GP207",
+      "fit_rms_arcsec": 1040.86,
+      "note": "Excluded by N-body fit"
+    },
+    {
+      "designation": "2019 GO207",
+      "fit_rms_arcsec": 1166.51,
+      "note": "Excluded by N-body fit"
+    },
+    {
+      "designation": "2014 HV209",
+      "min_horizons_sep_arcsec": 2290.7,
+      "note": "Element-only neighbor excluded by sky position"
+    },
+    {
+      "designation": "2015 VW166",
+      "min_horizons_sep_arcsec": 2290.7,
+      "note": "Element-only neighbor excluded by sky position"
+    },
+    {
+      "designation": "2015 VY166",
+      "min_horizons_sep_arcsec": 2290.7,
+      "note": "Element-only neighbor excluded by sky position"
+    },
+    {
+      "designation": "1998 WX24",
+      "note": "MPC Distant element-only match (M=217 deg vs 304 deg; 0 sky-position match within 60 arcsec)"
+    }
+  ]
+}
