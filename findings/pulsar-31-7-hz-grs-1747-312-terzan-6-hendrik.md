@@ -1,8 +1,8 @@
 ---
 id: pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik
 name: X-ray pulsations at 31.67 Hz from GRS 1747-312 in the globular cluster Terzan 6
-short_description: Intermittent pulsar in a 12.4 hour orbit, RXTE data of June to November 2001
-claim: The eclipsing neutron star binary GRS 1747-312 in the globular cluster Terzan 6 shows X-ray pulsations at 31.670 Hz (31.58 ms) in archival RXTE data of 2001. With the orbital phase left free, the pulse signal returns the phase known from the eclipses to within 0.001 cycles. The projected orbit is 2.230 light seconds, so the companion has at least about 0.55 solar masses. The pulse amplitude reaches about 0.9 percent. We found no earlier report of pulsations from this source.
+short_description: Intermittent pulsar in a 12.4 hour orbit, RXTE data of 2001 and 2006
+claim: The eclipsing neutron star binary GRS 1747-312 in the globular cluster Terzan 6 shows X-ray pulsations at 31.670 Hz (31.58 ms) in archival RXTE data. In 2001, with the orbital phase left free, the pulse signal returns the phase known from the eclipses to within 0.001 cycles. The projected orbit is 2.230 light seconds, so the companion has at least about 0.55 solar masses. The pulse returned at the same frequency on 31 July 2006. The amplitude is up to 0.9 percent in 2001 and 3.8 percent in 2006. We found no earlier report of pulsations from this source.
 claim_type: archival candidate
 status: candidate
 kind: other-candidate
@@ -51,7 +51,7 @@ summary_rows:
   value: at least about 0.55 solar masses
   dim: for a neutron star of 1.4 solar masses
 - label: Pulse amplitude
-  value: up to 0.9 %
+  value: up to 0.9 % in 2001, 3.8 % in 2006
   dim: not seen in every observation
 viewer_data:
   export_pill: RXTE
@@ -436,8 +436,10 @@ reproduce:
     label: Photon sums in steps of 8 s
   - path: findings/code/pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik/profile.csv
     label: Folded pulse profile
+  - path: findings/code/pulsar-31-7-hz-grs-1747-312-terzan-6-hendrik/july_2006.csv
+    label: Photon sums of 31 July 2006
   repo: null
-  data_inputs: Public RXTE PCA event lists (E_500us_64M_0_1s) of proposal 60038, June to November 2001.
+  data_inputs: Public RXTE PCA event lists (E_500us_64M_0_1s) of proposal 60038, June to November 2001, and GoodXenon data of observation 92046-02-01-11, 31 July 2006.
 credit:
   observed_by: Rossi X-ray Timing Explorer (NASA)
   measured_by: Hendrik (@Ginandstocks) with Claude, from public event lists
@@ -457,12 +459,13 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-GRS 1747-312 is a neutron star that pulls gas from a companion in a dense cluster of old stars. Every 12.4 hours the companion passes in front of it. Nobody seems to have found out how fast the neutron star spins. The data of 2001 contain its beat, 31.67 turns per second. That is slow for such a pair. Most of them spin several hundred times per second. The falling gas may have started to speed it up only recently.
+GRS 1747-312 is a neutron star that pulls gas from a companion in a dense cluster of old stars. Every 12.4 hours the companion passes in front of it. Nobody seems to have found out how fast the neutron star spins. The data of 2001 contain its beat, 31.67 turns per second, and in 2006 it shows up again. That is slow for such a pair. Most of them spin several hundred times per second. The falling gas may have started to speed it up only recently.
 
 ## Evidence
 - **The pulse knows the orbit.** The eclipses tell where the neutron star is on its orbit. With this phase left completely free, the pulse signal finds the same place.
 - **Two programs.** The search and the check were written separately and share no code. Both give the same frequency and orbit.
 - **Same frequency for months.** The signal adds up over 23 observations between June and November 2001 at one frequency.
+- **Back in 2006.** On 31 July 2006 the pulse is there again on the same orbit. It is the strongest signal between 20 and 1000 Hz, with a power of 44 against 27 for the next. Both active detectors and both halves of the observation show it.
 - **All energies, several detectors.** The pulse appears in five separate channel ranges and in detectors 0, 1 and 2, which contributed most of the photons.
 
 Output of measure.py:
@@ -476,14 +479,16 @@ Output of measure.py:
 - 60038-01-08-00_ebd6b60: power 20, amplitude 0.67 percent
 - 60038-01-07-03_ebaa720: power 19, amplitude 0.71 percent
 - 60038-01-07-00_eb3ff73: power 17, amplitude 0.53 percent
+- 31 July 2006, same orbit: power 45 at 31.6700 Hz, amplitude 3.9 percent
 - Companion at least 0.55 solar masses for a neutron star of 1.4
 
 ## Limits
 - All detections come from one instrument.
-- The pulse is weak. No single observation would be convincing alone, the strongest has a power of 36.
+- The pulse of 2001 is weak. No single observation of that year would be convincing alone, the strongest has a power of 36.
+- The pulse is intermittent. We have not securely seen it in other years, nor with NICER up to 2025 or XMM-Newton in 2023.
 - The field of view of RXTE is wide. The match with the eclipses ties the pulse to GRS 1747-312.
 - The circular orbit is an assumption.
-- A change of the spin over the years has not been measured yet.
+- The 2006 observation lasts only 12 minutes. It limits a change of the spin to about 0.0005 Hz in five years.
 
 ## Confidence
 - **Real pulsation:** very high.
@@ -491,4 +496,4 @@ Output of measure.py:
 - **Not reported before:** likely, with the gaps named above.
 
 ## What would help now
-A search on the same fixed orbit in newer data, for example from NICER, and during the next outburst. The source flares up every few months.
+A search on the same fixed orbit in newer data, and during the next outburst. The source flares up every few months.

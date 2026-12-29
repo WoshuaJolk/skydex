@@ -45,6 +45,12 @@ print(f"Best fit: {fr:.4f} Hz, a sin i {a:.3f} light seconds, summed power {s:.0
 top = sorted(((float(power(o, fr, a, 0.0)[0]), k, o[1]) for k, o in obs.items()), reverse=True)[:6]
 for p, k, n in top:
     print(f"{k}: power {p:.0f}, amplitude {100 * (2 * (p - 2) / n) ** 0.5:.2f} percent")
+lines = open(os.path.join(here, "july_2006.csv")).read().split("\n")
+head, d = lines[0].split(), np.array([[float(x) for x in l.split(",")] for l in lines[2:] if l])
+o = (float(head[2]), int(head[4]), d[:, 0] * 8.0 + 4.0, d[:, 1] + 1j * d[:, 2])
+g = fr + np.linspace(-0.002, 0.002, 81)
+p = power(o, g, a, 0.0)
+print(f"31 July 2006, same orbit: power {p.max():.0f} at {g[p.argmax()]:.4f} Hz, amplitude {100 * (2 * (p.max() - 2) / o[1]) ** 0.5:.1f} percent")
 m = 4 * np.pi ** 2 * a ** 3 / (4.925491e-6 * P ** 2)
 c = np.linspace(0.05, 2, 195001)
 print(f"Companion at least {c[np.searchsorted(c ** 3 / (c + 1.4) ** 2, m)]:.2f} solar masses for a neutron star of 1.4")
