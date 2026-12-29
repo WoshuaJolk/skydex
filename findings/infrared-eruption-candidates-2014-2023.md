@@ -61,12 +61,12 @@ reproduce:
   - path: findings/code/infrared-eruption-candidates-2014-2023/README.md
     label: Meaning of the columns, and the limits fixed before
   repo: null
-  data_inputs: "Single pictures of NEOWISE, March 2014 to spring 2024 (public copy at Amazon); AllWISE; Spitzer GLIMPSE, 2MASS and GLOSTAR (VizieR); Gaia DR3."
+  data_inputs: "Single pictures of NEOWISE, March 2014 to spring 2024 (public copy at Amazon); AllWISE; Spitzer GLIMPSE, 2MASS and GLOSTAR (VizieR); Gaia DR3; raw pictures of VISTA from 2022 at two of the places."
 credit:
-  observed_by: "WISE and NEOWISE (NASA); Spitzer (NASA); 2MASS; Gaia (ESA)"
+  observed_by: "WISE and NEOWISE (NASA); Spitzer (NASA); 2MASS; Gaia (ESA); VISTA (ESO, programs 198.B-2004 and 104.20VA.001)"
   found_by: "The lights in WISE's pictures: @emrgnt-cmplxty. The radio source at J1809-1811: Yang and others 2023"
 data:
-  survey: "NEOWISE; AllWISE; Spitzer GLIMPSE; 2MASS; GLOSTAR; Gaia"
+  survey: "NEOWISE; AllWISE; Spitzer GLIMPSE; 2MASS; GLOSTAR; Gaia; VVVX"
   release: "Public archive data"
   usage_rules: "Measurements from public archives, with credit to each survey. Tables and chart are our own (CC BY 4.0)."
 known_check:
@@ -155,8 +155,8 @@ A nova is an explosion on a white dwarf, a burnt-out star. Other things can flar
 
 - **J1822-1237:** any infrared picture from the winter of 2015 to the summer of 2016, or a spectrum of the red star beside it.
 - **J1817-1639:** pictures or spectra from between March 2023 and 2024.
-- **J1809-1811:** a new radio measurement at 5.8 gigahertz. If the source has faded, that would link it to the eruption. Old pictures at 2.2 µm may help, too: the survey VVVX of the telescope VISTA looked at this part of the sky 34 times between 2016 and 2022 ([Saito and others 2024](https://arxiv.org/abs/2406.16646), table A.1). We haven't looked at them.
-- **J1845-0307:** a spectrum of the star 1.0 arcseconds away.
+- **J1809-1811:** a new radio measurement at 5.8 gigahertz. If the source has faded, that would link it to the eruption. Old pictures at 2.2 µm may help, too: the survey VVVX of the telescope VISTA looked at this part of the sky 34 times between 2016 and 2022 ([Saito and others 2024](https://arxiv.org/abs/2406.16646), table A.1). We have looked only at the one of 29 July 2022: nothing new, down to magnitude 16.6. How we measured it stands in [another entry](https://skydex.org/eleven-nova-like-eruptions-2007-2021).
+- **J1845-0307:** a spectrum of the star 1.0 arcseconds away. VISTA's picture of 22 May 2022 isn't good enough to say anything.
 
 ## How we did it
 

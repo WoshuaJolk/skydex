@@ -8,6 +8,7 @@
 - the total light in 2006 against 1998 (6 to 9 times) and the share of the light that the dust gives off today
 - the temperature of the glow, from 306 SPHEREx measurements of August 2025 to October 2026
 - the tests on neighbours and hidden stars
+- the picture of 29 July 2022: we measured 17.0 at 2.2 micrometers, but only 12 of 100 planted stars of magnitude 17 came back (82 of 100 at 16.5), so the entry says "about 17 or fainter"
 
 **Pictures.** The 1998 cutout is 2MASS Ks, taken from the CDS HiPS copy. The cutouts of 2016 and 2019 are VVVX Ks tiles from ESO (programme 198.B-2004, files ADP.2021-09-23T09:45:38.401 and ADP.2021-03-12T18:15:38.908). All are turned to north up, 40 arcseconds wide, without marks. The figure is our own (UKIDSS, VVVX, WISE).
 

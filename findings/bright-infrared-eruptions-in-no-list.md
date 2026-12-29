@@ -99,7 +99,7 @@ What speaks against the count most: "in no list" is only as good as the lists. F
 
 **What it is good for.** Here are the places of 13 such stars. A spectrum or a sharp picture can settle what each one was. One, J1746-2803, was still fading in 2026.
 
-**Paper (draft, not peer reviewed):** [Four Infrared Eruptions toward the Galactic Plane, 2014 to 2021: Nova Candidates without a Spectrum](https://setiswarm.com/research/four_eruptions_paper/Four-eruptions.pdf). It covers two of the 13, J1756-2457 and J1758-2449.
+**Paper (draft, not peer reviewed):** [Four Infrared Eruptions toward the Galactic Plane, 2014 to 2021: Nova Candidates without a Spectrum](https://setiswarm.com/research/four_eruptions_paper/Four-eruptions.pdf). It covers two of the 13, J1756-2457 and J1758-2449. It doesn't have VISTA's later pictures of J1758-2449 yet.
 
 ## The 13 stars
 
@@ -121,7 +121,7 @@ Magnitudes at 4.6 µm, smaller is brighter, 5 magnitudes are a factor of 100. "O
 | J1749-2942 | 17:49:28.02 -29:42:38.7 | 17 March and 28 August 2022 | 4.7 over, March 2023 | 3.8, at least 4.8 | can't tell |
 | J1747-2823 | 17:47:42.54 -28:23:02.3 | 28 August 2022 and 19 March 2023 | 6.7 over, August 2023 | 2.96, no more pictures | yes |
 
-The last column counts back from the first visit on which WISE lists the star at 8.7 or brighter. "Can't tell" means that a neighbor or the background hides fainter stars. Places are good to 0.2 to 0.4 arcseconds, for J1755-2517 and J1733-3252 only to about 2. Nine of the 13 lost at least 3 magnitudes within a year. Two are told in more detail among [our eleven nova-like eruptions](https://skydex.org/eleven-nova-like-eruptions-2007-2021): J1756-2457 as "Sagittarius, September 2014", there called "probably a nova", and J1758-2449 as "Sagittarius, March 2021", "behaves like a nova". Neither is proven.
+The last column counts back from the first visit on which WISE lists the star at 8.7 or brighter. "Can't tell" means that a neighbor or the background hides fainter stars. Places are good to 0.2 to 0.4 arcseconds, for J1755-2517 and J1733-3252 only to about 2. Nine of the 13 lost at least 3 magnitudes within a year. Two are told in more detail among [our eleven nova-like eruptions](https://skydex.org/eleven-nova-like-eruptions-2007-2021): J1756-2457 as "Sagittarius, September 2014", there called "probably a nova", and J1758-2449 as "Sagittarius, March 2021", "behaves like a nova". VISTA still saw J1758-2449 in August 2021 and, fainter, in 2022, which speaks against a dwarf nova. Neither is proven.
 
 **What is worth a look**
 - **J1746-2803** fades slowly and was still 7.7 when WISE ended. SPHEREx saw it fade on until August 2026, to about a sixteenth of August 2023. One program sees [a line of hot gas](https://skydex.org/old-novae-line-near-4-5-microns) there as in old novae, a second one missed its limit. We can't tell.
