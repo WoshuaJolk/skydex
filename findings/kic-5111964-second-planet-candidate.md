@@ -1,7 +1,7 @@
 ---
 id: kic-5111964-second-planet-candidate
 name: "KIC 5111964, second planet candidate"
-short_description: "A second transit signal (10.10 d, about 2.5 Earth radii) of a faint star behind the cluster NGC 6819."
+short_description: "A second transit signal (10.10 d, about 2.5 Earth radii) of a faint star in front of the cluster NGC 6819."
 claim: "Kepler light curves show a second transit signal of KIC 5111964 (TIC 138970204), every 10.1036 days, which makes it a planet candidate of 2.5 ± 0.2 Earth radii. The star's signal at 4.89 days was already listed by the Kepler Bonus Survey."
 claim_type: candidate detection
 kind: exoplanet
