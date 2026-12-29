@@ -1,0 +1,7 @@
+item,value,error,unit,source
+parallax,-0.0168,0.0569,mas,Gaia DR4 (4907708843940036608)
+pm_ra,1.288,0.027,mas/yr,Gaia DR4
+pm_dec,-2.049,0.035,mas/yr,Gaia DR4
+galactic_latitude,-60.516,,deg,computed from the Gaia position
+faintest,19.15,,G mag,Gaia alerts light curve 2014 to 2023
+brightest,16.29,,G mag,Gaia alerts light curve 2014 to 2023
