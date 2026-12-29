@@ -223,7 +223,7 @@ An AI agent of the same model measured every eruption a second time, at least in
 ## What speaks against it
 
 - **Norma would be an unusual nova.** Its radio light came late, has the wrong color for a thick cloud and, unless it is nearer than about 7,500 light-years, is stronger than in 13 comparable novae. The line hardly fades. The eruption and the first hint of the line were found with another AI program, and we knew them.
-- **Two merged stars** are not excluded for Ara 2010, Scutum, Sagittarius 2016 and Scorpius 2010. Only three to seven known mergers could be compared.
+- **Two merged stars** are not excluded for Ara 2010, Scutum, Sagittarius 2016 and Scorpius 2010. Only three to seven known mergers could be compared. For Sagittarius 2016 a merger is less likely: three of four known ones in the Milky Way would have left a glow that we'd have seen there from 2019 to 2024.
 - **Scorpius 2010** kept its brightness for half a year, which 1 of 40 novae did. We can't explain that.
 - **A young star** is not excluded for Scorpius 2016, nor a dying star that flares up once more for Scutum.
 - **A supernova in a hidden galaxy, two young stars that collided, a lens of two stars:** not excluded for Sagittarius 2014, Scorpius 2016, Ara 2020 and Sagittarius 2021.
