@@ -1,0 +1,250 @@
+{
+ "clean": {
+  "87": {
+   "due_btjd": 3686.527,
+   "sigma_at_that_moment": 4.23,
+   "best_sigma_within_1_hour": 5.4,
+   "minutes_late": 17,
+   "depth_ppm": [
+    1269,
+    235
+   ],
+   "sky_there": 0.98,
+   "strongest_elsewhere_sigma_btjd_sky": {
+    "dips": [
+     [
+      6.9,
+      3677.43,
+      5.9
+     ],
+     [
+      3.7,
+      3664.54,
+      3.48
+     ],
+     [
+      3.5,
+      3677.78,
+      5.6
+     ],
+     [
+      3.2,
+      3664.13,
+      5.8
+     ]
+    ],
+    "bumps": [
+     [
+      5.7,
+      3677.59,
+      6.47
+     ],
+     [
+      3.9,
+      3663.59,
+      9.96
+     ],
+     [
+      3.4,
+      3678.56,
+      2.59
+     ],
+     [
+      3.4,
+      3664.28,
+      4.57
+     ]
+    ]
+   },
+   "calm_share_of_the_month": 0.67,
+   "strongest_other_dip_in_calm_hours": 3.2,
+   "at_btjd": 3675.84,
+   "strongest_bump_in_calm_hours": 3.3
+  },
+  "89": {
+   "due_btjd": 3725.412,
+   "sigma_at_that_moment": 6.86,
+   "best_sigma_within_1_hour": 7.1,
+   "minutes_late": 11,
+   "depth_ppm": [
+    1619,
+    228
+   ],
+   "sky_there": 1.0,
+   "strongest_elsewhere_sigma_btjd_sky": {
+    "dips": [
+     [
+      6.1,
+      3718.62,
+      1.12
+     ],
+     [
+      5.9,
+      3719.33,
+      1.12
+     ],
+     [
+      4.8,
+      3739.65,
+      0.99
+     ],
+     [
+      3.7,
+      3732.05,
+      1.03
+     ]
+    ],
+    "bumps": [
+     [
+      5.7,
+      3719.52,
+      1.13
+     ],
+     [
+      4.4,
+      3718.76,
+      1.14
+     ],
+     [
+      4.0,
+      3718.45,
+      1.15
+     ],
+     [
+      3.5,
+      3719.09,
+      1.13
+     ]
+    ]
+   },
+   "calm_share_of_the_month": 0.84,
+   "strongest_other_dip_in_calm_hours": 4.8,
+   "at_btjd": 3739.65,
+   "strongest_bump_in_calm_hours": 3.5
+  }
+ },
+ "qlp": {
+  "87": {
+   "due_btjd": 3686.527,
+   "sigma_at_that_moment": 1.34,
+   "best_sigma_within_1_hour": 2.16,
+   "minutes_late": 17,
+   "depth_ppm": [
+    1810,
+    838
+   ],
+   "sky_there": 0.98,
+   "strongest_elsewhere_sigma_btjd_sky": {
+    "dips": [
+     [
+      9.0,
+      3663.43,
+      7.96
+     ],
+     [
+      4.6,
+      3678.39,
+      2.74
+     ],
+     [
+      4.5,
+      3664.2,
+      5.25
+     ],
+     [
+      4.4,
+      3676.7,
+      3.14
+     ]
+    ],
+    "bumps": [
+     [
+      4.7,
+      3676.83,
+      4.69
+     ],
+     [
+      4.1,
+      3664.23,
+      5.07
+     ],
+     [
+      4.0,
+      3678.27,
+      3.29
+     ],
+     [
+      3.6,
+      3665.28,
+      1.83
+     ]
+    ]
+   },
+   "calm_share_of_the_month": 0.69,
+   "strongest_other_dip_in_calm_hours": 1.9,
+   "at_btjd": 3688.6,
+   "strongest_bump_in_calm_hours": 2.1
+  },
+  "89": {
+   "due_btjd": 3725.412,
+   "sigma_at_that_moment": 3.87,
+   "best_sigma_within_1_hour": 3.9,
+   "minutes_late": 11,
+   "depth_ppm": [
+    1139,
+    292
+   ],
+   "sky_there": 1.0,
+   "strongest_elsewhere_sigma_btjd_sky": {
+    "dips": [
+     [
+      4.7,
+      3733.33,
+      1.06
+     ],
+     [
+      3.2,
+      3718.48,
+      1.15
+     ],
+     [
+      2.7,
+      3740.27,
+      0.99
+     ],
+     [
+      2.5,
+      3732.05,
+      1.03
+     ]
+    ],
+    "bumps": [
+     [
+      4.8,
+      3732.87,
+      1.07
+     ],
+     [
+      3.2,
+      3729.85,
+      1.0
+     ],
+     [
+      3.1,
+      3733.48,
+      1.06
+     ],
+     [
+      2.9,
+      3741.61,
+      0.99
+     ]
+    ]
+   },
+   "calm_share_of_the_month": 0.83,
+   "strongest_other_dip_in_calm_hours": 2.7,
+   "at_btjd": 3740.27,
+   "strongest_bump_in_calm_hours": 3.2
+  }
+ }
+}

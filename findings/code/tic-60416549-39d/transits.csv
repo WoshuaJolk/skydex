@@ -1,0 +1,9 @@
+sector,cycle,mid_time_bjd_tdb,depth_ppm,error_ppm,light
+7,-38,2458508.926,1035,195,official
+34,-19,2459247.755,995,179,official
+61,0,2459986.584,1240,233,official
+87,18,2460686.527,1106,333,raw images
+89,19,2460725.412,1091,327,raw images
+7,-38,2458508.926,860,215,raw images
+34,-19,2459247.755,840,271,raw images
+61,0,2459986.584,1060,220,raw images

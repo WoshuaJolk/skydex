@@ -1,0 +1,5332 @@
+{
+ "dips_738_days_apart_d": 738.8287,
+ "length_of_dip_steps": 22,
+ "dip_of_2025_predicted_by_2019_to_2023": {
+  "predicted_btjd": 3725.3978,
+  "error_minutes": 29,
+  "at_predicted_time_sigma_depth_error": [
+   2.63,
+   885,
+   337
+  ],
+  "best_minutes_late": 20,
+  "best_sigma": 3.09
+ },
+ "years": [
+  {
+   "n": 19,
+   "period_d": 38.886,
+   "moments": 5,
+   "strength": 10.43,
+   "depth_ppm": [
+    1074,
+    103
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 0.0
+  },
+  {
+   "n": 1,
+   "period_d": 738.829,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 2,
+   "period_d": 369.414,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 3,
+   "period_d": 246.276,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 4,
+   "period_d": 184.707,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 5,
+   "period_d": 147.766,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 6,
+   "period_d": 123.138,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 7,
+   "period_d": 105.547,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 8,
+   "period_d": 92.354,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 9,
+   "period_d": 82.092,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 10,
+   "period_d": 73.883,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 11,
+   "period_d": 67.166,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 21,
+   "period_d": 35.182,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 22,
+   "period_d": 33.583,
+   "moments": 4,
+   "strength": 9.89,
+   "depth_ppm": [
+    1071,
+    108
+   ],
+   "weakest_sigma": 3.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 11.0
+  },
+  {
+   "n": 31,
+   "period_d": 23.833,
+   "moments": 6,
+   "strength": 9.8,
+   "depth_ppm": [
+    966,
+    99
+   ],
+   "weakest_sigma": -0.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 12.7
+  },
+  {
+   "n": 20,
+   "period_d": 36.941,
+   "moments": 5,
+   "strength": 9.76,
+   "depth_ppm": [
+    1005,
+    103
+   ],
+   "weakest_sigma": 1.2,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 13.5
+  },
+  {
+   "n": 18,
+   "period_d": 41.046,
+   "moments": 5,
+   "strength": 9.56,
+   "depth_ppm": [
+    984,
+    103
+   ],
+   "weakest_sigma": 0.5,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 17.4
+  },
+  {
+   "n": 23,
+   "period_d": 32.123,
+   "moments": 5,
+   "strength": 9.51,
+   "depth_ppm": [
+    906,
+    95
+   ],
+   "weakest_sigma": 1.7,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.3
+  },
+  {
+   "n": 17,
+   "period_d": 43.461,
+   "moments": 5,
+   "strength": 9.41,
+   "depth_ppm": [
+    969,
+    103
+   ],
+   "weakest_sigma": 0.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 20.2
+  },
+  {
+   "n": 16,
+   "period_d": 46.177,
+   "moments": 5,
+   "strength": 9.35,
+   "depth_ppm": [
+    963,
+    103
+   ],
+   "weakest_sigma": -0.2,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 21.4
+  },
+  {
+   "n": 12,
+   "period_d": 61.569,
+   "moments": 5,
+   "strength": 9.12,
+   "depth_ppm": [
+    941,
+    103
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 25.6
+  },
+  {
+   "n": 13,
+   "period_d": 56.833,
+   "moments": 5,
+   "strength": 9.08,
+   "depth_ppm": [
+    935,
+    103
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 26.3
+  },
+  {
+   "n": 32,
+   "period_d": 23.088,
+   "moments": 6,
+   "strength": 8.99,
+   "depth_ppm": [
+    886,
+    99
+   ],
+   "weakest_sigma": -0.2,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 28.0
+  },
+  {
+   "n": 14,
+   "period_d": 52.773,
+   "moments": 5,
+   "strength": 8.84,
+   "depth_ppm": [
+    911,
+    103
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 30.6
+  },
+  {
+   "n": 15,
+   "period_d": 49.255,
+   "moments": 5,
+   "strength": 8.82,
+   "depth_ppm": [
+    909,
+    103
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 31.0
+  },
+  {
+   "n": 33,
+   "period_d": 22.389,
+   "moments": 6,
+   "strength": 8.81,
+   "depth_ppm": [
+    868,
+    99
+   ],
+   "weakest_sigma": -0.5,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 31.2
+  },
+  {
+   "n": 34,
+   "period_d": 21.73,
+   "moments": 7,
+   "strength": 8.53,
+   "depth_ppm": [
+    775,
+    91
+   ],
+   "weakest_sigma": 0.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 36.0
+  },
+  {
+   "n": 29,
+   "period_d": 25.477,
+   "moments": 7,
+   "strength": 8.1,
+   "depth_ppm": [
+    713,
+    88
+   ],
+   "weakest_sigma": -0.4,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 43.2
+  },
+  {
+   "n": 30,
+   "period_d": 24.628,
+   "moments": 7,
+   "strength": 8.08,
+   "depth_ppm": [
+    723,
+    89
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 43.5
+  },
+  {
+   "n": 35,
+   "period_d": 21.109,
+   "moments": 7,
+   "strength": 7.85,
+   "depth_ppm": [
+    710,
+    91
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 47.2
+  },
+  {
+   "n": 28,
+   "period_d": 26.387,
+   "moments": 7,
+   "strength": 7.84,
+   "depth_ppm": [
+    690,
+    88
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 47.3
+  },
+  {
+   "n": 40,
+   "period_d": 18.471,
+   "moments": 10,
+   "strength": 7.75,
+   "depth_ppm": [
+    599,
+    77
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 48.7
+  },
+  {
+   "n": 36,
+   "period_d": 20.523,
+   "moments": 9,
+   "strength": 7.65,
+   "depth_ppm": [
+    648,
+    85
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 50.3
+  },
+  {
+   "n": 38,
+   "period_d": 19.443,
+   "moments": 10,
+   "strength": 7.58,
+   "depth_ppm": [
+    591,
+    78
+   ],
+   "weakest_sigma": -2.3,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 51.3
+  },
+  {
+   "n": 24,
+   "period_d": 30.785,
+   "moments": 7,
+   "strength": 7.57,
+   "depth_ppm": [
+    628,
+    83
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 51.5
+  },
+  {
+   "n": 61,
+   "period_d": 12.112,
+   "moments": 15,
+   "strength": 7.3,
+   "depth_ppm": [
+    446,
+    61
+   ],
+   "weakest_sigma": -2.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 55.5
+  },
+  {
+   "n": 37,
+   "period_d": 19.968,
+   "moments": 10,
+   "strength": 7.29,
+   "depth_ppm": [
+    576,
+    79
+   ],
+   "weakest_sigma": -0.4,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 55.6
+  },
+  {
+   "n": 26,
+   "period_d": 28.416,
+   "moments": 7,
+   "strength": 6.87,
+   "depth_ppm": [
+    569,
+    83
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 61.6
+  },
+  {
+   "n": 43,
+   "period_d": 17.182,
+   "moments": 10,
+   "strength": 6.75,
+   "depth_ppm": [
+    484,
+    72
+   ],
+   "weakest_sigma": -0.9,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 63.2
+  },
+  {
+   "n": 67,
+   "period_d": 11.027,
+   "moments": 14,
+   "strength": 6.65,
+   "depth_ppm": [
+    415,
+    62
+   ],
+   "weakest_sigma": -0.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 64.6
+  },
+  {
+   "n": 64,
+   "period_d": 11.544,
+   "moments": 13,
+   "strength": 6.6,
+   "depth_ppm": [
+    430,
+    65
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 65.2
+  },
+  {
+   "n": 52,
+   "period_d": 14.208,
+   "moments": 14,
+   "strength": 6.58,
+   "depth_ppm": [
+    388,
+    59
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 65.5
+  },
+  {
+   "n": 57,
+   "period_d": 12.962,
+   "moments": 15,
+   "strength": 6.44,
+   "depth_ppm": [
+    386,
+    60
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 67.3
+  },
+  {
+   "n": 25,
+   "period_d": 29.553,
+   "moments": 7,
+   "strength": 6.39,
+   "depth_ppm": [
+    525,
+    82
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 68.0
+  },
+  {
+   "n": 41,
+   "period_d": 18.02,
+   "moments": 12,
+   "strength": 6.38,
+   "depth_ppm": [
+    431,
+    68
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 68.1
+  },
+  {
+   "n": 80,
+   "period_d": 9.235,
+   "moments": 19,
+   "strength": 6.09,
+   "depth_ppm": [
+    326,
+    53
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 71.7
+  },
+  {
+   "n": 93,
+   "period_d": 7.944,
+   "moments": 21,
+   "strength": 6.04,
+   "depth_ppm": [
+    302,
+    50
+   ],
+   "weakest_sigma": -0.6,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 72.3
+  },
+  {
+   "n": 47,
+   "period_d": 15.72,
+   "moments": 13,
+   "strength": 6.01,
+   "depth_ppm": [
+    355,
+    59
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 72.7
+  },
+  {
+   "n": 39,
+   "period_d": 18.944,
+   "moments": 11,
+   "strength": 6.0,
+   "depth_ppm": [
+    435,
+    72
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 72.8
+  },
+  {
+   "n": 46,
+   "period_d": 16.061,
+   "moments": 12,
+   "strength": 5.98,
+   "depth_ppm": [
+    374,
+    62
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 73.0
+  },
+  {
+   "n": 83,
+   "period_d": 8.902,
+   "moments": 20,
+   "strength": 5.95,
+   "depth_ppm": [
+    306,
+    51
+   ],
+   "weakest_sigma": -1.6,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 73.4
+  },
+  {
+   "n": 27,
+   "period_d": 27.364,
+   "moments": 8,
+   "strength": 5.92,
+   "depth_ppm": [
+    486,
+    82
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 73.7
+  },
+  {
+   "n": 69,
+   "period_d": 10.708,
+   "moments": 15,
+   "strength": 5.81,
+   "depth_ppm": [
+    346,
+    60
+   ],
+   "weakest_sigma": -1.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 75.0
+  },
+  {
+   "n": 42,
+   "period_d": 17.591,
+   "moments": 11,
+   "strength": 5.7,
+   "depth_ppm": [
+    388,
+    68
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 76.3
+  },
+  {
+   "n": 74,
+   "period_d": 9.984,
+   "moments": 19,
+   "strength": 5.64,
+   "depth_ppm": [
+    303,
+    54
+   ],
+   "weakest_sigma": -0.6,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 77.0
+  },
+  {
+   "n": 66,
+   "period_d": 11.194,
+   "moments": 13,
+   "strength": 5.53,
+   "depth_ppm": [
+    359,
+    65
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 78.2
+  },
+  {
+   "n": 53,
+   "period_d": 13.94,
+   "moments": 13,
+   "strength": 5.51,
+   "depth_ppm": [
+    328,
+    60
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    89,
+    89
+   ],
+   "chi2_worse": 78.4
+  },
+  {
+   "n": 65,
+   "period_d": 11.367,
+   "moments": 13,
+   "strength": 5.45,
+   "depth_ppm": [
+    349,
+    64
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 79.1
+  },
+  {
+   "n": 100,
+   "period_d": 7.388,
+   "moments": 23,
+   "strength": 5.41,
+   "depth_ppm": [
+    261,
+    48
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 79.5
+  },
+  {
+   "n": 63,
+   "period_d": 11.727,
+   "moments": 14,
+   "strength": 5.37,
+   "depth_ppm": [
+    336,
+    63
+   ],
+   "weakest_sigma": -1.3,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 79.9
+  },
+  {
+   "n": 44,
+   "period_d": 16.792,
+   "moments": 12,
+   "strength": 5.32,
+   "depth_ppm": [
+    345,
+    65
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 80.5
+  },
+  {
+   "n": 89,
+   "period_d": 8.301,
+   "moments": 20,
+   "strength": 5.32,
+   "depth_ppm": [
+    273,
+    51
+   ],
+   "weakest_sigma": -1.6,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 80.5
+  },
+  {
+   "n": 49,
+   "period_d": 15.078,
+   "moments": 14,
+   "strength": 5.29,
+   "depth_ppm": [
+    308,
+    58
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 80.8
+  },
+  {
+   "n": 55,
+   "period_d": 13.433,
+   "moments": 15,
+   "strength": 5.28,
+   "depth_ppm": [
+    314,
+    59
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 80.9
+  },
+  {
+   "n": 68,
+   "period_d": 10.865,
+   "moments": 15,
+   "strength": 5.28,
+   "depth_ppm": [
+    311,
+    59
+   ],
+   "weakest_sigma": -0.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 80.9
+  },
+  {
+   "n": 76,
+   "period_d": 9.721,
+   "moments": 19,
+   "strength": 5.27,
+   "depth_ppm": [
+    281,
+    53
+   ],
+   "weakest_sigma": -6.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 81.0
+  },
+  {
+   "n": 48,
+   "period_d": 15.392,
+   "moments": 14,
+   "strength": 5.22,
+   "depth_ppm": [
+    306,
+    59
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 81.5
+  },
+  {
+   "n": 45,
+   "period_d": 16.418,
+   "moments": 13,
+   "strength": 5.17,
+   "depth_ppm": [
+    319,
+    62
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 82.1
+  },
+  {
+   "n": 91,
+   "period_d": 8.119,
+   "moments": 21,
+   "strength": 5.15,
+   "depth_ppm": [
+    262,
+    51
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 82.3
+  },
+  {
+   "n": 71,
+   "period_d": 10.406,
+   "moments": 17,
+   "strength": 5.14,
+   "depth_ppm": [
+    286,
+    56
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 82.4
+  },
+  {
+   "n": 58,
+   "period_d": 12.738,
+   "moments": 15,
+   "strength": 5.12,
+   "depth_ppm": [
+    301,
+    59
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 82.6
+  },
+  {
+   "n": 99,
+   "period_d": 7.463,
+   "moments": 22,
+   "strength": 5.03,
+   "depth_ppm": [
+    247,
+    49
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 83.5
+  },
+  {
+   "n": 85,
+   "period_d": 8.692,
+   "moments": 21,
+   "strength": 5.02,
+   "depth_ppm": [
+    255,
+    51
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 83.6
+  },
+  {
+   "n": 50,
+   "period_d": 14.777,
+   "moments": 14,
+   "strength": 5.01,
+   "depth_ppm": [
+    294,
+    59
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 83.7
+  },
+  {
+   "n": 79,
+   "period_d": 9.352,
+   "moments": 20,
+   "strength": 4.95,
+   "depth_ppm": [
+    258,
+    52
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 84.3
+  },
+  {
+   "n": 70,
+   "period_d": 10.555,
+   "moments": 16,
+   "strength": 4.94,
+   "depth_ppm": [
+    278,
+    56
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 84.4
+  },
+  {
+   "n": 92,
+   "period_d": 8.031,
+   "moments": 20,
+   "strength": 4.85,
+   "depth_ppm": [
+    249,
+    51
+   ],
+   "weakest_sigma": -2.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 85.3
+  },
+  {
+   "n": 90,
+   "period_d": 8.209,
+   "moments": 22,
+   "strength": 4.8,
+   "depth_ppm": [
+    239,
+    50
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 85.7
+  },
+  {
+   "n": 72,
+   "period_d": 10.262,
+   "moments": 18,
+   "strength": 4.79,
+   "depth_ppm": [
+    262,
+    55
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 85.8
+  },
+  {
+   "n": 54,
+   "period_d": 13.682,
+   "moments": 16,
+   "strength": 4.78,
+   "depth_ppm": [
+    274,
+    57
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 85.9
+  },
+  {
+   "n": 59,
+   "period_d": 12.523,
+   "moments": 15,
+   "strength": 4.74,
+   "depth_ppm": [
+    281,
+    59
+   ],
+   "weakest_sigma": -2.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 86.3
+  },
+  {
+   "n": 98,
+   "period_d": 7.539,
+   "moments": 21,
+   "strength": 4.74,
+   "depth_ppm": [
+    235,
+    50
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 86.3
+  },
+  {
+   "n": 60,
+   "period_d": 12.314,
+   "moments": 16,
+   "strength": 4.7,
+   "depth_ppm": [
+    277,
+    59
+   ],
+   "weakest_sigma": -2.3,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 86.7
+  },
+  {
+   "n": 95,
+   "period_d": 7.777,
+   "moments": 21,
+   "strength": 4.6,
+   "depth_ppm": [
+    228,
+    50
+   ],
+   "weakest_sigma": -1.4,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 87.6
+  },
+  {
+   "n": 56,
+   "period_d": 13.193,
+   "moments": 15,
+   "strength": 4.48,
+   "depth_ppm": [
+    267,
+    60
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 88.7
+  },
+  {
+   "n": 88,
+   "period_d": 8.396,
+   "moments": 20,
+   "strength": 4.46,
+   "depth_ppm": [
+    231,
+    52
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 88.9
+  },
+  {
+   "n": 78,
+   "period_d": 9.472,
+   "moments": 19,
+   "strength": 4.44,
+   "depth_ppm": [
+    236,
+    53
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 89.1
+  },
+  {
+   "n": 62,
+   "period_d": 11.917,
+   "moments": 15,
+   "strength": 4.4,
+   "depth_ppm": [
+    271,
+    62
+   ],
+   "weakest_sigma": -3.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 89.4
+  },
+  {
+   "n": 94,
+   "period_d": 7.86,
+   "moments": 21,
+   "strength": 4.39,
+   "depth_ppm": [
+    219,
+    50
+   ],
+   "weakest_sigma": -1.4,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 89.5
+  },
+  {
+   "n": 97,
+   "period_d": 7.617,
+   "moments": 21,
+   "strength": 4.35,
+   "depth_ppm": [
+    215,
+    49
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 89.9
+  },
+  {
+   "n": 84,
+   "period_d": 8.796,
+   "moments": 21,
+   "strength": 4.29,
+   "depth_ppm": [
+    218,
+    51
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 90.4
+  },
+  {
+   "n": 77,
+   "period_d": 9.595,
+   "moments": 20,
+   "strength": 4.18,
+   "depth_ppm": [
+    216,
+    52
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 91.3
+  },
+  {
+   "n": 86,
+   "period_d": 8.591,
+   "moments": 20,
+   "strength": 4.13,
+   "depth_ppm": [
+    216,
+    52
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 91.7
+  },
+  {
+   "n": 82,
+   "period_d": 9.01,
+   "moments": 21,
+   "strength": 4.08,
+   "depth_ppm": [
+    208,
+    51
+   ],
+   "weakest_sigma": -2.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 92.1
+  },
+  {
+   "n": 73,
+   "period_d": 10.121,
+   "moments": 18,
+   "strength": 3.88,
+   "depth_ppm": [
+    214,
+    55
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 93.7
+  },
+  {
+   "n": 87,
+   "period_d": 8.492,
+   "moments": 21,
+   "strength": 3.87,
+   "depth_ppm": [
+    196,
+    51
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 93.8
+  },
+  {
+   "n": 96,
+   "period_d": 7.696,
+   "moments": 21,
+   "strength": 3.55,
+   "depth_ppm": [
+    176,
+    50
+   ],
+   "weakest_sigma": -2.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 96.2
+  },
+  {
+   "n": 81,
+   "period_d": 9.121,
+   "moments": 22,
+   "strength": 3.17,
+   "depth_ppm": [
+    158,
+    50
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 98.7
+  },
+  {
+   "n": 51,
+   "period_d": 14.487,
+   "moments": 13,
+   "strength": 2.95,
+   "depth_ppm": [
+    175,
+    59
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89
+   ],
+   "chi2_worse": 100.1
+  },
+  {
+   "n": 75,
+   "period_d": 9.851,
+   "moments": 19,
+   "strength": 2.3,
+   "depth_ppm": [
+    122,
+    53
+   ],
+   "weakest_sigma": -2.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 103.5
+  }
+ ],
+ "years_with_the_better_cleaned_light_of_2025": [
+  {
+   "n": 19,
+   "period_d": 38.886,
+   "moments": 5,
+   "strength": 12.2,
+   "depth_ppm": [
+    1145,
+    94
+   ],
+   "weakest_sigma": 4.4,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 0.0
+  },
+  {
+   "n": 1,
+   "period_d": 738.829,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 2,
+   "period_d": 369.414,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 3,
+   "period_d": 246.276,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 4,
+   "period_d": 184.707,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 5,
+   "period_d": 147.766,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 6,
+   "period_d": 123.138,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 7,
+   "period_d": 105.547,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 8,
+   "period_d": 92.354,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 9,
+   "period_d": 82.092,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 10,
+   "period_d": 73.883,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 11,
+   "period_d": 67.166,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 21,
+   "period_d": 35.182,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 22,
+   "period_d": 33.583,
+   "moments": 4,
+   "strength": 11.41,
+   "depth_ppm": [
+    1168,
+    102
+   ],
+   "weakest_sigma": 5.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 18.7
+  },
+  {
+   "n": 31,
+   "period_d": 23.833,
+   "moments": 6,
+   "strength": 11.02,
+   "depth_ppm": [
+    997,
+    90
+   ],
+   "weakest_sigma": -0.0,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 27.4
+  },
+  {
+   "n": 23,
+   "period_d": 32.123,
+   "moments": 5,
+   "strength": 10.94,
+   "depth_ppm": [
+    997,
+    91
+   ],
+   "weakest_sigma": 1.7,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    89
+   ],
+   "chi2_worse": 29.2
+  },
+  {
+   "n": 20,
+   "period_d": 36.941,
+   "moments": 5,
+   "strength": 10.63,
+   "depth_ppm": [
+    998,
+    94
+   ],
+   "weakest_sigma": 0.4,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 35.8
+  },
+  {
+   "n": 12,
+   "period_d": 61.569,
+   "moments": 5,
+   "strength": 10.62,
+   "depth_ppm": [
+    998,
+    94
+   ],
+   "weakest_sigma": 0.4,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 36.1
+  },
+  {
+   "n": 17,
+   "period_d": 43.461,
+   "moments": 5,
+   "strength": 10.57,
+   "depth_ppm": [
+    992,
+    94
+   ],
+   "weakest_sigma": 0.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 37.1
+  },
+  {
+   "n": 18,
+   "period_d": 41.046,
+   "moments": 5,
+   "strength": 10.49,
+   "depth_ppm": [
+    985,
+    94
+   ],
+   "weakest_sigma": 0.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 38.8
+  },
+  {
+   "n": 16,
+   "period_d": 46.177,
+   "moments": 5,
+   "strength": 10.42,
+   "depth_ppm": [
+    978,
+    94
+   ],
+   "weakest_sigma": -0.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 40.3
+  },
+  {
+   "n": 13,
+   "period_d": 56.833,
+   "moments": 5,
+   "strength": 10.12,
+   "depth_ppm": [
+    950,
+    94
+   ],
+   "weakest_sigma": -0.8,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 46.4
+  },
+  {
+   "n": 32,
+   "period_d": 23.088,
+   "moments": 6,
+   "strength": 10.08,
+   "depth_ppm": [
+    912,
+    90
+   ],
+   "weakest_sigma": -0.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 47.2
+  },
+  {
+   "n": 15,
+   "period_d": 49.255,
+   "moments": 5,
+   "strength": 9.8,
+   "depth_ppm": [
+    920,
+    94
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 52.8
+  },
+  {
+   "n": 33,
+   "period_d": 22.389,
+   "moments": 6,
+   "strength": 9.78,
+   "depth_ppm": [
+    885,
+    90
+   ],
+   "weakest_sigma": -0.5,
+   "sectors": [
+    7,
+    34,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 53.2
+  },
+  {
+   "n": 34,
+   "period_d": 21.73,
+   "moments": 7,
+   "strength": 9.72,
+   "depth_ppm": [
+    819,
+    84
+   ],
+   "weakest_sigma": 0.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 54.4
+  },
+  {
+   "n": 14,
+   "period_d": 52.773,
+   "moments": 5,
+   "strength": 9.48,
+   "depth_ppm": [
+    890,
+    94
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    34,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 59.0
+  },
+  {
+   "n": 30,
+   "period_d": 24.628,
+   "moments": 7,
+   "strength": 9.09,
+   "depth_ppm": [
+    757,
+    83
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 66.2
+  },
+  {
+   "n": 29,
+   "period_d": 25.477,
+   "moments": 7,
+   "strength": 9.07,
+   "depth_ppm": [
+    745,
+    82
+   ],
+   "weakest_sigma": -0.6,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 66.6
+  },
+  {
+   "n": 24,
+   "period_d": 30.785,
+   "moments": 7,
+   "strength": 9.03,
+   "depth_ppm": [
+    704,
+    78
+   ],
+   "weakest_sigma": -0.3,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 67.3
+  },
+  {
+   "n": 36,
+   "period_d": 20.523,
+   "moments": 9,
+   "strength": 8.98,
+   "depth_ppm": [
+    670,
+    75
+   ],
+   "weakest_sigma": -0.3,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 68.2
+  },
+  {
+   "n": 38,
+   "period_d": 19.443,
+   "moments": 10,
+   "strength": 8.71,
+   "depth_ppm": [
+    608,
+    70
+   ],
+   "weakest_sigma": -2.1,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 73.0
+  },
+  {
+   "n": 35,
+   "period_d": 21.109,
+   "moments": 7,
+   "strength": 8.61,
+   "depth_ppm": [
+    696,
+    81
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    34,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 74.7
+  },
+  {
+   "n": 28,
+   "period_d": 26.387,
+   "moments": 7,
+   "strength": 8.56,
+   "depth_ppm": [
+    703,
+    82
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 75.6
+  },
+  {
+   "n": 37,
+   "period_d": 19.968,
+   "moments": 10,
+   "strength": 8.52,
+   "depth_ppm": [
+    601,
+    71
+   ],
+   "weakest_sigma": -0.7,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 76.2
+  },
+  {
+   "n": 40,
+   "period_d": 18.471,
+   "moments": 10,
+   "strength": 8.49,
+   "depth_ppm": [
+    589,
+    69
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    8,
+    34,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 76.8
+  },
+  {
+   "n": 57,
+   "period_d": 12.962,
+   "moments": 15,
+   "strength": 8.2,
+   "depth_ppm": [
+    459,
+    56
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 81.6
+  },
+  {
+   "n": 26,
+   "period_d": 28.416,
+   "moments": 7,
+   "strength": 7.99,
+   "depth_ppm": [
+    622,
+    78
+   ],
+   "weakest_sigma": -0.9,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 85.0
+  },
+  {
+   "n": 52,
+   "period_d": 14.208,
+   "moments": 14,
+   "strength": 7.94,
+   "depth_ppm": [
+    439,
+    55
+   ],
+   "weakest_sigma": -0.9,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 85.8
+  },
+  {
+   "n": 43,
+   "period_d": 17.182,
+   "moments": 10,
+   "strength": 7.79,
+   "depth_ppm": [
+    517,
+    66
+   ],
+   "weakest_sigma": -0.9,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 88.2
+  },
+  {
+   "n": 61,
+   "period_d": 12.112,
+   "moments": 15,
+   "strength": 7.65,
+   "depth_ppm": [
+    430,
+    56
+   ],
+   "weakest_sigma": -2.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 90.3
+  },
+  {
+   "n": 25,
+   "period_d": 29.553,
+   "moments": 7,
+   "strength": 7.64,
+   "depth_ppm": [
+    590,
+    77
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    87,
+    89
+   ],
+   "chi2_worse": 90.5
+  },
+  {
+   "n": 64,
+   "period_d": 11.544,
+   "moments": 13,
+   "strength": 7.41,
+   "depth_ppm": [
+    446,
+    60
+   ],
+   "weakest_sigma": -1.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 93.9
+  },
+  {
+   "n": 41,
+   "period_d": 18.02,
+   "moments": 12,
+   "strength": 7.39,
+   "depth_ppm": [
+    460,
+    62
+   ],
+   "weakest_sigma": -0.9,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 94.2
+  },
+  {
+   "n": 67,
+   "period_d": 11.027,
+   "moments": 14,
+   "strength": 7.13,
+   "depth_ppm": [
+    413,
+    58
+   ],
+   "weakest_sigma": -0.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 98.0
+  },
+  {
+   "n": 39,
+   "period_d": 18.944,
+   "moments": 11,
+   "strength": 7.11,
+   "depth_ppm": [
+    468,
+    66
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 98.3
+  },
+  {
+   "n": 27,
+   "period_d": 27.364,
+   "moments": 8,
+   "strength": 7.0,
+   "depth_ppm": [
+    541,
+    77
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    8,
+    34,
+    35,
+    61,
+    62,
+    87,
+    89
+   ],
+   "chi2_worse": 99.8
+  },
+  {
+   "n": 83,
+   "period_d": 8.902,
+   "moments": 20,
+   "strength": 6.83,
+   "depth_ppm": [
+    329,
+    48
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 102.2
+  },
+  {
+   "n": 47,
+   "period_d": 15.72,
+   "moments": 13,
+   "strength": 6.74,
+   "depth_ppm": [
+    377,
+    56
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 103.4
+  },
+  {
+   "n": 76,
+   "period_d": 9.721,
+   "moments": 19,
+   "strength": 6.7,
+   "depth_ppm": [
+    330,
+    49
+   ],
+   "weakest_sigma": -2.6,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 103.9
+  },
+  {
+   "n": 46,
+   "period_d": 16.061,
+   "moments": 12,
+   "strength": 6.68,
+   "depth_ppm": [
+    394,
+    59
+   ],
+   "weakest_sigma": -2.6,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 104.2
+  },
+  {
+   "n": 74,
+   "period_d": 9.984,
+   "moments": 19,
+   "strength": 6.67,
+   "depth_ppm": [
+    330,
+    49
+   ],
+   "weakest_sigma": -0.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 104.4
+  },
+  {
+   "n": 69,
+   "period_d": 10.708,
+   "moments": 15,
+   "strength": 6.64,
+   "depth_ppm": [
+    369,
+    56
+   ],
+   "weakest_sigma": -1.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 104.8
+  },
+  {
+   "n": 42,
+   "period_d": 17.591,
+   "moments": 11,
+   "strength": 6.57,
+   "depth_ppm": [
+    418,
+    64
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 105.7
+  },
+  {
+   "n": 48,
+   "period_d": 15.392,
+   "moments": 14,
+   "strength": 6.48,
+   "depth_ppm": [
+    356,
+    55
+   ],
+   "weakest_sigma": -0.6,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 106.8
+  },
+  {
+   "n": 68,
+   "period_d": 10.865,
+   "moments": 15,
+   "strength": 6.46,
+   "depth_ppm": [
+    355,
+    55
+   ],
+   "weakest_sigma": -0.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 107.1
+  },
+  {
+   "n": 93,
+   "period_d": 7.944,
+   "moments": 21,
+   "strength": 6.44,
+   "depth_ppm": [
+    300,
+    47
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 107.4
+  },
+  {
+   "n": 80,
+   "period_d": 9.235,
+   "moments": 19,
+   "strength": 6.35,
+   "depth_ppm": [
+    313,
+    49
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 108.5
+  },
+  {
+   "n": 72,
+   "period_d": 10.262,
+   "moments": 18,
+   "strength": 6.32,
+   "depth_ppm": [
+    319,
+    50
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 108.9
+  },
+  {
+   "n": 63,
+   "period_d": 11.727,
+   "moments": 14,
+   "strength": 6.29,
+   "depth_ppm": [
+    366,
+    58
+   ],
+   "weakest_sigma": -1.3,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 109.3
+  },
+  {
+   "n": 66,
+   "period_d": 11.194,
+   "moments": 13,
+   "strength": 6.28,
+   "depth_ppm": [
+    378,
+    60
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 109.4
+  },
+  {
+   "n": 44,
+   "period_d": 16.792,
+   "moments": 12,
+   "strength": 6.08,
+   "depth_ppm": [
+    370,
+    61
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 111.9
+  },
+  {
+   "n": 49,
+   "period_d": 15.078,
+   "moments": 14,
+   "strength": 6.08,
+   "depth_ppm": [
+    333,
+    55
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 111.9
+  },
+  {
+   "n": 53,
+   "period_d": 13.94,
+   "moments": 13,
+   "strength": 6.04,
+   "depth_ppm": [
+    346,
+    57
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    89,
+    89
+   ],
+   "chi2_worse": 112.4
+  },
+  {
+   "n": 65,
+   "period_d": 11.367,
+   "moments": 13,
+   "strength": 6.01,
+   "depth_ppm": [
+    356,
+    59
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 112.7
+  },
+  {
+   "n": 45,
+   "period_d": 16.418,
+   "moments": 13,
+   "strength": 6.0,
+   "depth_ppm": [
+    350,
+    58
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 112.8
+  },
+  {
+   "n": 55,
+   "period_d": 13.433,
+   "moments": 15,
+   "strength": 5.94,
+   "depth_ppm": [
+    330,
+    56
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 113.6
+  },
+  {
+   "n": 62,
+   "period_d": 11.917,
+   "moments": 14,
+   "strength": 5.85,
+   "depth_ppm": [
+    339,
+    58
+   ],
+   "weakest_sigma": -3.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 114.6
+  },
+  {
+   "n": 85,
+   "period_d": 8.692,
+   "moments": 21,
+   "strength": 5.77,
+   "depth_ppm": [
+    273,
+    47
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 115.5
+  },
+  {
+   "n": 60,
+   "period_d": 12.314,
+   "moments": 16,
+   "strength": 5.76,
+   "depth_ppm": [
+    313,
+    54
+   ],
+   "weakest_sigma": -2.3,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 115.7
+  },
+  {
+   "n": 58,
+   "period_d": 12.738,
+   "moments": 15,
+   "strength": 5.74,
+   "depth_ppm": [
+    316,
+    55
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 115.9
+  },
+  {
+   "n": 50,
+   "period_d": 14.777,
+   "moments": 14,
+   "strength": 5.65,
+   "depth_ppm": [
+    310,
+    55
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 116.9
+  },
+  {
+   "n": 91,
+   "period_d": 8.119,
+   "moments": 21,
+   "strength": 5.64,
+   "depth_ppm": [
+    267,
+    47
+   ],
+   "weakest_sigma": -1.1,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.0
+  },
+  {
+   "n": 99,
+   "period_d": 7.463,
+   "moments": 22,
+   "strength": 5.63,
+   "depth_ppm": [
+    256,
+    46
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.1
+  },
+  {
+   "n": 100,
+   "period_d": 7.388,
+   "moments": 23,
+   "strength": 5.63,
+   "depth_ppm": [
+    252,
+    45
+   ],
+   "weakest_sigma": -1.5,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.1
+  },
+  {
+   "n": 92,
+   "period_d": 8.031,
+   "moments": 20,
+   "strength": 5.62,
+   "depth_ppm": [
+    267,
+    48
+   ],
+   "weakest_sigma": -2.6,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.3
+  },
+  {
+   "n": 77,
+   "period_d": 9.595,
+   "moments": 20,
+   "strength": 5.6,
+   "depth_ppm": [
+    268,
+    48
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.5
+  },
+  {
+   "n": 88,
+   "period_d": 8.396,
+   "moments": 20,
+   "strength": 5.56,
+   "depth_ppm": [
+    268,
+    48
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 117.9
+  },
+  {
+   "n": 89,
+   "period_d": 8.301,
+   "moments": 20,
+   "strength": 5.55,
+   "depth_ppm": [
+    264,
+    48
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 118.0
+  },
+  {
+   "n": 95,
+   "period_d": 7.777,
+   "moments": 21,
+   "strength": 5.55,
+   "depth_ppm": [
+    257,
+    46
+   ],
+   "weakest_sigma": -1.4,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 118.0
+  },
+  {
+   "n": 59,
+   "period_d": 12.523,
+   "moments": 15,
+   "strength": 5.53,
+   "depth_ppm": [
+    307,
+    56
+   ],
+   "weakest_sigma": -2.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 118.3
+  },
+  {
+   "n": 54,
+   "period_d": 13.682,
+   "moments": 16,
+   "strength": 5.43,
+   "depth_ppm": [
+    293,
+    54
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 119.4
+  },
+  {
+   "n": 97,
+   "period_d": 7.617,
+   "moments": 21,
+   "strength": 5.34,
+   "depth_ppm": [
+    247,
+    46
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 120.3
+  },
+  {
+   "n": 70,
+   "period_d": 10.555,
+   "moments": 16,
+   "strength": 5.3,
+   "depth_ppm": [
+    276,
+    52
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 120.7
+  },
+  {
+   "n": 71,
+   "period_d": 10.406,
+   "moments": 17,
+   "strength": 5.3,
+   "depth_ppm": [
+    274,
+    52
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 120.7
+  },
+  {
+   "n": 78,
+   "period_d": 9.472,
+   "moments": 19,
+   "strength": 5.3,
+   "depth_ppm": [
+    260,
+    49
+   ],
+   "weakest_sigma": -1.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 120.7
+  },
+  {
+   "n": 98,
+   "period_d": 7.539,
+   "moments": 21,
+   "strength": 5.2,
+   "depth_ppm": [
+    241,
+    46
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 121.8
+  },
+  {
+   "n": 56,
+   "period_d": 13.193,
+   "moments": 15,
+   "strength": 5.19,
+   "depth_ppm": [
+    289,
+    56
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 121.9
+  },
+  {
+   "n": 84,
+   "period_d": 8.796,
+   "moments": 21,
+   "strength": 5.18,
+   "depth_ppm": [
+    244,
+    47
+   ],
+   "weakest_sigma": -2.4,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 122.0
+  },
+  {
+   "n": 82,
+   "period_d": 9.01,
+   "moments": 21,
+   "strength": 5.13,
+   "depth_ppm": [
+    243,
+    47
+   ],
+   "weakest_sigma": -2.2,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 122.5
+  },
+  {
+   "n": 90,
+   "period_d": 8.209,
+   "moments": 22,
+   "strength": 5.09,
+   "depth_ppm": [
+    237,
+    46
+   ],
+   "weakest_sigma": -1.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 122.9
+  },
+  {
+   "n": 79,
+   "period_d": 9.352,
+   "moments": 20,
+   "strength": 4.84,
+   "depth_ppm": [
+    234,
+    48
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 125.4
+  },
+  {
+   "n": 94,
+   "period_d": 7.86,
+   "moments": 21,
+   "strength": 4.75,
+   "depth_ppm": [
+    221,
+    46
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 126.3
+  },
+  {
+   "n": 96,
+   "period_d": 7.696,
+   "moments": 21,
+   "strength": 4.72,
+   "depth_ppm": [
+    219,
+    46
+   ],
+   "weakest_sigma": -2.7,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    87,
+    89,
+    89
+   ],
+   "chi2_worse": 126.6
+  },
+  {
+   "n": 86,
+   "period_d": 8.591,
+   "moments": 20,
+   "strength": 4.63,
+   "depth_ppm": [
+    224,
+    48
+   ],
+   "weakest_sigma": -2.1,
+   "sectors": [
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 127.4
+  },
+  {
+   "n": 87,
+   "period_d": 8.492,
+   "moments": 21,
+   "strength": 4.32,
+   "depth_ppm": [
+    203,
+    47
+   ],
+   "weakest_sigma": -1.9,
+   "sectors": [
+    7,
+    7,
+    7,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 130.2
+  },
+  {
+   "n": 73,
+   "period_d": 10.121,
+   "moments": 18,
+   "strength": 4.23,
+   "depth_ppm": [
+    214,
+    51
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 130.9
+  },
+  {
+   "n": 51,
+   "period_d": 14.487,
+   "moments": 13,
+   "strength": 3.93,
+   "depth_ppm": [
+    222,
+    56
+   ],
+   "weakest_sigma": -1.8,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    87,
+    87,
+    89
+   ],
+   "chi2_worse": 133.4
+  },
+  {
+   "n": 81,
+   "period_d": 9.121,
+   "moments": 22,
+   "strength": 3.9,
+   "depth_ppm": [
+    181,
+    47
+   ],
+   "weakest_sigma": -2.0,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    34,
+    34,
+    34,
+    35,
+    35,
+    35,
+    61,
+    61,
+    61,
+    62,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 133.6
+  },
+  {
+   "n": 75,
+   "period_d": 9.851,
+   "moments": 19,
+   "strength": 2.93,
+   "depth_ppm": [
+    143,
+    49
+   ],
+   "weakest_sigma": -2.5,
+   "sectors": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    34,
+    34,
+    35,
+    35,
+    61,
+    61,
+    62,
+    62,
+    87,
+    87,
+    87,
+    89,
+    89,
+    89
+   ],
+   "chi2_worse": 140.3
+  }
+ ]
+}

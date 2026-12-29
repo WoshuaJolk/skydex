@@ -1,0 +1,533 @@
+{
+ "noise": {
+  "7": {
+   "white_ppm": 824,
+   "fast_ppm": 0,
+   "fast_days": 0.15,
+   "slow_ppm": 182,
+   "slow_days": 0.87,
+   "points_left_out": 0
+  },
+  "8": {
+   "white_ppm": 790,
+   "fast_ppm": 96,
+   "fast_days": 0.11,
+   "slow_ppm": 516,
+   "slow_days": 2.21,
+   "points_left_out": 0
+  },
+  "34": {
+   "white_ppm": 770,
+   "fast_ppm": 0,
+   "fast_days": 0.15,
+   "slow_ppm": 922,
+   "slow_days": 2.14,
+   "points_left_out": 2
+  },
+  "35": {
+   "white_ppm": 795,
+   "fast_ppm": 4,
+   "fast_days": 0.15,
+   "slow_ppm": 582,
+   "slow_days": 0.98,
+   "points_left_out": 2
+  },
+  "61": {
+   "white_ppm": 806,
+   "fast_ppm": 9,
+   "fast_days": 0.14,
+   "slow_ppm": 2531,
+   "slow_days": 0.83,
+   "points_left_out": 0
+  },
+  "62": {
+   "white_ppm": 1028,
+   "fast_ppm": 999,
+   "fast_days": 0.51,
+   "slow_ppm": 3421,
+   "slow_days": 1.7,
+   "points_left_out": 0
+  },
+  "87": {
+   "white_ppm": 867,
+   "fast_ppm": 1089,
+   "fast_days": 0.34,
+   "slow_ppm": 7068,
+   "slow_days": 1.24,
+   "points_left_out": 10
+  },
+  "89": {
+   "white_ppm": 769,
+   "fast_ppm": 990,
+   "fast_days": 0.27,
+   "slow_ppm": 4097,
+   "slow_days": 4.98,
+   "points_left_out": 0
+  }
+ },
+ "period_d": [
+  38.88572,
+  0.00032
+ ],
+ "mid_time_bjd_tdb": [
+  2459792.155,
+  0.0076
+ ],
+ "next_dips": [
+  [
+   36,
+   2461386.4695,
+   0.0153
+  ],
+  [
+   37,
+   2461425.3552,
+   0.0156
+  ],
+  [
+   38,
+   2461464.2409,
+   0.0159
+  ],
+  [
+   39,
+   2461503.1266,
+   0.0162
+  ],
+  [
+   40,
+   2461542.0123,
+   0.0165
+  ],
+  [
+   41,
+   2461580.8981,
+   0.0168
+  ],
+  [
+   42,
+   2461619.7838,
+   0.0171
+  ],
+  [
+   43,
+   2461658.6695,
+   0.0173
+  ],
+  [
+   44,
+   2461697.5552,
+   0.0176
+  ],
+  [
+   45,
+   2461736.4409,
+   0.0179
+  ],
+  [
+   46,
+   2461775.3267,
+   0.0182
+  ],
+  [
+   47,
+   2461814.2124,
+   0.0185
+  ],
+  [
+   48,
+   2461853.0981,
+   0.0188
+  ],
+  [
+   49,
+   2461891.9838,
+   0.0191
+  ],
+  [
+   50,
+   2461930.8695,
+   0.0194
+  ],
+  [
+   51,
+   2461969.7553,
+   0.0197
+  ],
+  [
+   52,
+   2462008.641,
+   0.02
+  ],
+  [
+   53,
+   2462047.5267,
+   0.0203
+  ],
+  [
+   54,
+   2462086.4124,
+   0.0206
+  ]
+ ],
+ "official_light": {
+  "sigma": 10.43,
+  "length_h": 3.7,
+  "dips": 5,
+  "depth_ppm": [
+   1074,
+   103
+  ],
+  "sigma_of_each": [
+   5.3,
+   5.5,
+   5.3,
+   3.3,
+   3.3
+  ],
+  "chi2_of_single_depths": [
+   0.8,
+   4
+  ],
+  "sigma_without_strongest": 8.85,
+  "odd_ppm": [
+   1017,
+   157
+  ],
+  "even_ppm": [
+   1117,
+   136
+  ],
+  "half_orbit_later": [
+   5,
+   [
+    -57,
+    119
+   ]
+  ],
+  "extra_dips_if_the_period_were_shorter": {
+   "1/2": [
+    19.443,
+    5,
+    -57,
+    119
+   ],
+   "1/3": [
+    12.962,
+    10,
+    34,
+    74
+   ],
+   "1/4": [
+    9.721,
+    14,
+    -9,
+    62
+   ],
+   "1/5": [
+    7.777,
+    16,
+    -27,
+    56
+   ]
+  },
+  "other_phases": {
+   "scatter": 1.01,
+   "deepest_dip_sigma": 3.01,
+   "highest_bump_sigma": 4.08
+  },
+  "strongest_single_events_elsewhere": {
+   "dips": [
+    [
+     6.7,
+     3718.62,
+     89
+    ],
+    [
+     5.9,
+     3677.43,
+     87
+    ],
+    [
+     4.9,
+     3676.68,
+     87
+    ],
+    [
+     4.8,
+     3719.65,
+     89
+    ],
+    [
+     4.5,
+     3719.33,
+     89
+    ]
+   ],
+   "brightenings": [
+    [
+     -7.0,
+     3676.82,
+     87
+    ],
+    [
+     -6.5,
+     3677.58,
+     87
+    ],
+    [
+     -5.6,
+     3719.53,
+     89
+    ],
+    [
+     -5.6,
+     3718.75,
+     89
+    ],
+    [
+     -4.9,
+     3663.67,
+     87
+    ]
+   ]
+  }
+ },
+ "pixel_light": {
+  "sigma": 8.37,
+  "length_h": 3.7,
+  "dips": 5,
+  "depth_ppm": [
+   971,
+   116
+  ],
+  "sigma_of_each": [
+   4.0,
+   3.1,
+   4.8,
+   3.3,
+   3.3
+  ],
+  "chi2_of_single_depths": [
+   1.0,
+   4
+  ],
+  "sigma_without_strongest": 6.86,
+  "odd_ppm": [
+   942,
+   209
+  ],
+  "even_ppm": [
+   984,
+   140
+  ],
+  "half_orbit_later": [
+   5,
+   [
+    -24,
+    119
+   ]
+  ],
+  "extra_dips_if_the_period_were_shorter": {
+   "1/2": [
+    19.443,
+    5,
+    -24,
+    119
+   ],
+   "1/3": [
+    12.962,
+    10,
+    -2,
+    83
+   ],
+   "1/4": [
+    9.721,
+    15,
+    -42,
+    68
+   ],
+   "1/5": [
+    7.777,
+    19,
+    -81,
+    60
+   ]
+  },
+  "other_phases": {
+   "scatter": 1.0,
+   "deepest_dip_sigma": 2.98,
+   "highest_bump_sigma": 3.62
+  },
+  "strongest_single_events_elsewhere": {
+   "dips": [
+    [
+     6.7,
+     3718.62,
+     89
+    ],
+    [
+     6.1,
+     3007.29,
+     62
+    ],
+    [
+     5.9,
+     3677.43,
+     87
+    ],
+    [
+     5.9,
+     2229.18,
+     34
+    ],
+    [
+     5.9,
+     2255.67,
+     35
+    ]
+   ],
+   "brightenings": [
+    [
+     -7.0,
+     3676.82,
+     87
+    ],
+    [
+     -6.5,
+     3677.58,
+     87
+    ],
+    [
+     -5.6,
+     3719.53,
+     89
+    ],
+    [
+     -5.6,
+     3718.75,
+     89
+    ],
+    [
+     -5.2,
+     2229.04,
+     34
+    ]
+   ]
+  }
+ },
+ "single_dips": [
+  {
+   "sector": 7,
+   "cycle": -38,
+   "mid_btjd": 1508.927,
+   "error_minutes": 24.4,
+   "minutes_late": 1.5,
+   "sigma": 5.2
+  },
+  {
+   "sector": 34,
+   "cycle": -19,
+   "mid_btjd": 2247.773,
+   "error_minutes": 26.2,
+   "minutes_late": 25.5,
+   "sigma": 5.1
+  },
+  {
+   "sector": 61,
+   "cycle": 0,
+   "mid_btjd": 2986.573,
+   "error_minutes": 15.4,
+   "minutes_late": -15.1,
+   "sigma": 4.5
+  },
+  {
+   "sector": 87,
+   "cycle": 18,
+   "mid_btjd": 3686.539,
+   "error_minutes": 24.1,
+   "minutes_late": 17.4,
+   "sigma": 3.3
+  },
+  {
+   "sector": 89,
+   "cycle": 19,
+   "mid_btjd": 3725.409,
+   "error_minutes": 46.8,
+   "minutes_late": -5.1,
+   "sigma": 3.0
+  }
+ ],
+ "oldest_dip_predicted_by_the_others": {
+  "sector": 7,
+  "cycle": -38,
+  "years_before_the_next": 2.02,
+  "predicted_btjd": 1508.935,
+  "error_minutes": 33,
+  "at_predicted_time_sigma_depth_error": [
+   5.08,
+   822,
+   162
+  ],
+  "best_sigma_depth_error": [
+   5.2,
+   837,
+   161
+  ],
+  "best_minutes_late": -10
+ },
+ "prediction": {
+  "early_dips": 3,
+  "period_d": [
+   38.8853,
+   0.0006
+  ],
+  "late_dips": 2,
+  "error_minutes": [
+   28,
+   29
+  ],
+  "sigma_at_predicted_times": [
+   4.19,
+   990,
+   237
+  ],
+  "best_sigma_and_minutes_late": [
+   4.68,
+   15
+  ]
+ },
+ "planet": {
+  "sigma": 10.56,
+  "radius_ratio": [
+   0.0331,
+   0.0017
+  ],
+  "radius_earth": [
+   2.57,
+   0.17
+  ],
+  "impact": [
+   0.59,
+   0.53,
+   0.65
+  ],
+  "length_h": [
+   4.15,
+   3.94,
+   4.34
+  ],
+  "length_h_if_free": [
+   4.0,
+   0.14
+  ],
+  "length_h_expected_central": 5.06,
+  "distance_au": 0.2004,
+  "distance_star_radii": 60.7,
+  "light_earth": [
+   4.78,
+   0.3
+  ],
+  "temperature_K": 412
+ }
+}
