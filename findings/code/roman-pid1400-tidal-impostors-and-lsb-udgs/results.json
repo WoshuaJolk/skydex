@@ -369,7 +369,7 @@
       "roman_pid1400_topic": 0,
       "n1_coords": 0
     },
-    "simbad_mirror_status": "HTTP 404"
+    "simbad_mirror_status": "CLEAR via simbad.idia.ac.za (2026-12-29): 0 matches within 15\" on ROMAN1400-LSB-1, 1B-B6, XMM-06, XMM-08; 0 within 5\" on XMM-04; XMM-07 and XMM-10 match only ordinary VIDEO NIR galaxy catalog entries (VIDEO J022554.42-052151.14 @ 2.60\", VIDEO J022357.31-044737.91 @ 2.47\", 1 ref each: 2013MNRAS.428.1281J)"
   },
   "injection_completeness": {
     "n_total_injections": 240,

@@ -108,7 +108,6 @@
     ]
   },
   "gate0_outages_disclosed": [
-    "SIMBAD TAP (HTTP 404 on 2026-12-29; not run)",
     "ESA Gaia DR3 TAP was HTTP 503, so field-star Gaia DR3 WCS alignment was verified via Harvard CfA VizieR (`vizier.cfa.harvard.edu`, `I/355/gaiadr3`; 6 stars, median offset 0.0349\", CLEAR)."
   ],
   "system": {
@@ -447,7 +446,7 @@
       "arxiv_live_clear": true,
       "nagam_kelly_2612_33956_clear": true,
       "euclid_eclipse_clear": true,
-      "simbad_tap_status": "UNAVAILABLE (HTTP 404 on 2026-12-29; not run)",
+      "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 matches within 15\")",
       "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (6 stars, med_dx=-0.43 px, med_dy=-0.46 px)",
       "euclid_eclipse_rows_checked": 29246,
       "euclid_eclipse_nearest_arcsec": 21812.1,
@@ -459,7 +458,11 @@
       "euclid_eclipse_dr1_rows": 26662,
       "euclid_eclipse_q1_rows": 2584,
       "skydex_jname_matches": 0,
-      "skydex_jname_positive_control_j021728_hits": 2
+      "skydex_jname_positive_control_j021728_hits": 2,
+      "simbad_audit_utc": "2026-12-29T23:24:30Z",
+      "simbad_15as_objects": [],
+      "simbad_lens_hits": 0,
+      "simbad_clear": true
     }
   }
 }

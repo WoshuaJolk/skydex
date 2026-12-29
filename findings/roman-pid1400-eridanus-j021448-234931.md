@@ -69,8 +69,8 @@ known_check:
     - "Euclid ECLIPSE DR1+Q1 coordinate catalogs (Zenodo 19654904 DR1: 26,662 rows; Zenodo 15025832 Q1: 2,584 rows; total 29,246 rows)"
     - "Nagam & Kelly (2026, arXiv:2612.33956, 9 commissioning fields + 98 candidate table rows parsed from aa.tex)"
     - "Skydex origin/main full coordinate (53,038 lens coords) + J-name text scan (incl. roman-p1400-south-f158-two-lens-leads)"
-    - "Live arXiv API (export.arxiv.org), NED TAP 15″ cone search, and OpenAlex"
-  result: "Coordinate and J-name matching returns zero prior strong-lens reports for Roman J021448.17-234931.4 across lenscat (nearest 1988.8″), Lines+2026, Euclid ECLIPSE (29,246 rows: 26,662 DR1 + 2,584 Q1, nearest 21,812.1″), Nagam & Kelly 2026 (nearest field COSMOS at 117.58 deg), Skydex (0 coordinate and 0 J-name matches), and OpenAlex. NED TAP lists host WISEA J021448.22-234930.2 @ 1.37″ with no lens classification. SIMBAD TAP (HTTP 404) was unavailable and is disclosed as not run; Gaia DR3 WCS passed via vizier.cfa.harvard.edu (6 stars, 0.0349″)."
+    - "Live arXiv API (export.arxiv.org), SIMBAD TAP 15″ cone search (simbad.idia.ac.za), NED TAP 15″ cone search, and OpenAlex"
+  result: "Coordinate and J-name matching returns zero prior strong-lens reports for Roman J021448.17-234931.4 across lenscat (nearest 1988.8″), Lines+2026, Euclid ECLIPSE (29,246 rows: 26,662 DR1 + 2,584 Q1, nearest 21,812.1″), Nagam & Kelly 2026 (nearest field COSMOS at 117.58 deg), Skydex (0 coordinate and 0 J-name matches), SIMBAD TAP via simbad.idia.ac.za (0 matches within 15″), and OpenAlex. NED TAP lists host WISEA J021448.22-234930.2 @ 1.37″ with no lens classification. Gaia DR3 WCS passed via vizier.cfa.harvard.edu (6 stars, 0.0349″)."
 reported_to: "not yet"
 ---
 
@@ -96,4 +96,4 @@ Around the smooth `z_l = 0.987` elliptical host (NED `WISEA J021448.22-234930.2`
 
 - **Single-band `F158` & 3-blob compact-group alternative:** Roman Eridanus Wide Tier provides only `F158`, and `Roman J021448.17-234931.4` is optically faint in DECam (`g, r, z` null; `i snr_rot = 2.33`) with two external field galaxies in the `6.655"` stamp (`ext_masks`). Because the 18-parameter 3-blob unlensed group beats 1-Gaussian `SIE+shear` (`-816`) and the half-plane blind counter-image test misses into the wrong quadrant (`1.59"`), a `z ~ 1` compact galaxy group remains a serious physical alternative pending multi-band space colors or spectroscopy.
 - **Short visit gap, shared `r_vis` deflector model, and bound hits:** The two exposures are `5.6 min` apart (though strictly disjoint WFI detectors rule out single-detector persistence), `r_vis` subtracts the same stack-fitted deflector from both visits, and `SIE+shear` hits `['y_l=lo(-0.142)', 'src_q=lo(0.25)']`.
-- **Control sample & upstream outage:** The 4 same-skycell controls are bright isolated extended Roman `F158` galaxies (`z_phot = -1.0`) rather than LS-DR10 massive red `DEV/SER` ellipticals because `targets_wide_tier.csv` had no other massive galaxies on `035m24x61y55`. SIMBAD TAP (`HTTP 404`) was unreachable on `2026-12-29` and is disclosed as not run.
+- **Control sample:** The 4 same-skycell controls are bright isolated extended Roman `F158` galaxies (`z_phot = -1.0`) rather than LS-DR10 massive red `DEV/SER` ellipticals because `targets_wide_tier.csv` had no other massive galaxies on `035m24x61y55`.
