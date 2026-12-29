@@ -1,0 +1,19 @@
+name,in_the_count,galaxy,kind,ra_deg,dec_deg,place_from,found_on,hubble_picture,webb_day,years_after,main_filter,word,arcsec_from_place,F300M_ujy,F300M_error,F356W_ujy,F356W_error,F360M_ujy,F360M_error,F444W_ujy,F444W_error,found_if_like_sn_2009hd,found_if_like_sn_2013ej,distance_mpc,luck_in_100,bright_points_red,bright_points_looked_at
+SN 1994I,yes,Messier 51,stripped (Ic),202.47530,47.19181,"IAU Circular 5990, as in SIMBAD",1994-04-02,u2lq0205t,2025-06-09,31.2,F360M,nothing,,0.478,0.719,,,0.623,0.567,1.21,0.629,95,0,8.6,0.135,1,40
+SN 2001du,yes,NGC 1365,with hydrogen (II P),53.37129,-36.14236,"IAU Circular 7692, as in SIMBAD",2001-08-24,u6br030bm,2022-08-13,21.0,F360M,nothing,,-0.0739,0.0898,,,-0.127,0.0463,,,97,0,19.6,0.123,0,37
+SN 2003gd,yes,Messier 74,with hydrogen (II P),24.17771,15.73886,"IAU Circular 8152, as in SIMBAD",2003-06-12,j8nv01051,2022-07-29,19.1,F444W,nothing,,,,,,,,0.0146,0.0207,97,97,9.8,0.126,0,40
+SN 2004gt,yes,NGC 4038 (the Antennae),stripped (Ic),180.45988,-18.87019,"IAU Circular 8454, as in SIMBAD",2004-12-12,j90n03021,2023-05-27,18.5,F356W,nothing,,,,-0.724,0.719,,,,,65,0,22,0.027,0,40
+SN 2005cs,yes,Messier 51,with hydrogen (II P),202.47237,47.17450,"IAU Circular 8553, as in SIMBAD",2005-06-28,j9ar01031,2025-06-09,19.9,F360M,nothing,,-0.326,0.205,,,-0.171,0.362,-0.0151,0.232,100,10,8.6,0.157,0,40
+SN 2006ov,yes,Messier 61,with hydrogen (II P),185.48042,4.48797,"IAU Circular 8781, as in SIMBAD",2006-11-24,j9nw50021,2024-02-06,17.2,F360M,nothing,,0.318,0.0979,,,0.323,0.0877,,,98,0,17,0.206,2,40
+SN 2007it,yes,NGC 5530,with hydrogen (II),214.60679,-43.38161,"IAU Circular 8874, as in SIMBAD",2007-09-13,ib2t02010,2024-06-20,16.8,F300M,nothing,,-0.0458,0.0589,,,,,,,98,0,12,0.015,0,40
+SN 2008ax,yes,NGC 4490,little hydrogen (IIb),187.67000,41.63781,SIMBAD (2009ApJ...696..870D),2008-03-03,ibhh01050,2024-02-12,15.9,F444W,nothing,,-0.13,0.127,,,,,-0.0296,0.134,100,72,8,0.234,0,40
+SN 2013dk,yes,NGC 4038 (the Antennae),stripped (Ic),180.46967,-18.87175,SIMBAD,2013-06-22,ibzv02020,2023-05-27,9.9,F356W,nothing,,,,0.0045,0.132,,,,,45,0,22,0.057,0,8
+SN 2013ej,yes,Messier 74,with hydrogen (II P),24.20067,15.75861,SIMBAD,2013-07-25,icdm20040,2022-07-17,9.0,F360M,red,0.009,0.434,0.067,,,0.622,0.0416,1.1,0.0381,97,97,9.8,0.073,0,40
+SN 2014bc,yes,Messier 106,with hydrogen (II P),184.74046,47.30314,SIMBAD,2014-05-19,icd702020,2024-02-17,9.7,F356W,nothing,,,,2.22,1.24,,,,,95,0,7.6,0.017,0,40
+SN 2017gax,yes,NGC 1672,stripped (Ib/c),71.45596,-59.24516,SIMBAD (2019MNRAS.484.1899H),2017-08-14,id9704010,2023-02-09,5.5,F360M,nothing,,-0.0717,0.0613,,,-0.208,0.0695,-0.302,0.0686,98,0,19.4,0.083,1,40
+SN 2018ivc,yes,Messier 77,with hydrogen (II),40.67198,-0.00887,Transient Name Server,2018-11-24,idm104020,2024-01-08,5.1,F300M,red,0.007,68.2,0.682,,,,,,,48,0,10.7,0.077,4,40
+SN 2019ehk,yes,Messier 100,"stripped (Ib), disputed",185.73388,15.82600,SIMBAD (2019ATel12714....1T),2019-04-29,idxr44070,2023-01-17,3.7,F360M,nothing,,-0.0529,0.0603,,,-0.0491,0.0633,,,100,0,15.2,0.093,0,40
+SN 2020oi,yes,Messier 100,stripped (Ic),185.72888,15.82360,Transient Name Server,2020-01-07,idxr44040,2024-01-10,4.0,F360M,not red,0.024,11.7,0.962,,,9.86,0.935,,,70,0,15.2,0.219,1,40
+SN 2020jfo,yes,Messier 61,with hydrogen (II),185.46033,4.48168,Transient Name Server,2020-05-06,ieb348020,2024-02-06,3.8,F360M,nothing,,0.146,0.0878,,,0.22,0.0794,,,95,0,17,0.132,0,40
+SN 2006X,"no, type Ia, looked at beside it",Messier 100,burnt-out star (Ia),185.72471,15.80888,SIMBAD (2015ApJS..220....9F),,,,,F360M,nothing,,0.0048,0.0881,,,-0.0289,0.0717,,,,,,,,
+SN 2014dt,"no, type Ia, looked at beside it",Messier 61,burnt-out star (Ia),185.49000,4.47180,SIMBAD (2020MNRAS.492.4325S),,,,,F360M,nothing,,-0.0796,0.0725,,,-0.0675,0.0495,,,,,,,,

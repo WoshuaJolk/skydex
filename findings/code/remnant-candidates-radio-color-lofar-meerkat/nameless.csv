@@ -1,0 +1,153 @@
+number,what_it_was,name,diameter_arcmin,ratio,ratio_lowest,ratio_highest,verdict,slope,our_slope
+1,dimmed remnant,,14.0,2.43,1.68,3.30,steep,-0.41,-0.31
+2,candidate,G59.46+0.83,7.6,0.59,0.07,1.07,flat,0.24,0.01
+3,empty circle,,8.0,0.47,-0.90,3.34,nothing there,0.35,-0.08
+4,empty circle,,16.0,-9.45,,,nothing there,,0.22
+5,dimmed remnant,,26.0,2.58,2.03,3.16,steep,-0.43,-0.38
+6,empty circle,,27.0,9.03,,,nothing there,-1.01,-0.29
+7,empty circle,,7.6,1.47,0.20,20.41,nothing there,-0.18,0.12
+8,candidate,G36.66-0.50,16.4,1.35,-0.07,7.75,nothing there,-0.14,-0.26
+9,candidate,G31.05+0.48,4.5,0.66,0.39,0.97,flat,0.19,0.19
+10,dimmed gas cloud,,9.4,1.29,0.99,1.58,can't tell,-0.12,-0.10
+11,candidate,G037.877+00.593,6.2,1.28,0.58,3.59,can't tell,-0.11,0.08
+12,dimmed remnant,,14.0,2.34,1.80,2.90,steep,-0.39,-0.34
+13,candidate,G050.489-00.410,17.8,6.71,2.75,,steep,-0.87,-0.26
+14,candidate,G32.37-0.51,24.0,2.04,0.01,14.70,nothing there,-0.33,-0.29
+15,dimmed remnant,,4.2,3.93,2.74,5.52,steep,-0.63,-0.58
+16,empty circle,,9.4,1.06,0.49,4.05,nothing there,-0.03,0.12
+17,dimmed gas cloud,,6.2,0.93,-0.40,3.81,nothing there,0.03,-0.08
+18,empty circle,,6.0,1.51,0.49,2.30,can't tell,-0.19,-0.05
+19,candidate,G041.625+0.261,9.4,1.65,0.53,4.68,nothing there,-0.23,-0.05
+20,dimmed gas cloud,,18.2,1.18,0.89,1.47,flat,-0.08,-0.63
+21,candidate,G37.88+0.32,27.6,5.08,,,nothing there,-0.74,0.01
+22,dimmed remnant,,16.0,2.66,1.84,3.81,steep,-0.45,-0.44
+23,dimmed remnant,,11.4,3.64,1.57,9.78,nothing there,-0.59,-0.52
+24,candidate,G043.047-00.067,10.8,0.50,-0.28,1.29,flat,0.32,-0.19
+25,dimmed gas cloud,,17.0,1.13,0.76,1.51,flat,-0.06,-0.22
+26,dimmed gas cloud,,9.0,1.70,-0.01,,nothing there,-0.24,-0.10
+27,candidate,G35.75-0.25,7.0,2.55,0.47,,nothing there,-0.43,-0.38
+28,dimmed gas cloud,,6.6,1.32,0.85,1.95,can't tell,-0.13,-0.13
+29,candidate,G44.0-0.1,26.0,5.25,,,nothing there,-0.76,-0.11
+30,candidate,G38.17+0.09,21.0,0.49,,,nothing there,0.33,0.09
+31,candidate,G032.458-0.112,3.6,2.07,,,nothing there,-0.33,-0.37
+32,candidate,G58.70-0.31,8.0,0.76,0.46,1.06,flat,0.13,-0.00
+33,empty circle,,6.4,3.49,0.64,,nothing there,-0.57,-0.27
+34,dimmed remnant,,7.6,2.15,1.31,3.24,can't tell,-0.35,-0.34
+35,candidate,G037.672-0.501,5.6,1.04,0.12,,nothing there,-0.02,-0.01
+36,dimmed gas cloud,,19.6,1.20,0.90,1.51,flat,-0.08,-0.10
+37,candidate,G46.18-0.02,13.0,2.33,1.40,19.59,can't tell,-0.39,-0.22
+38,dimmed remnant,,20.2,3.65,2.42,6.31,nothing there,-0.59,-0.52
+39,candidate,G044.076+0.127,16.0,0.34,-1.09,2.39,nothing there,0.49,-0.04
+40,candidate,G51.0+0.1?,17.0,3.12,2.42,3.87,steep,-0.52,-0.40
+41,dimmed gas cloud,,5.8,1.77,1.03,2.91,can't tell,-0.26,-0.11
+42,dimmed remnant,,5.2,4.39,3.36,5.52,steep,-0.68,-0.69
+43,dimmed gas cloud,,18.0,1.17,0.84,1.53,flat,-0.07,-0.09
+44,candidate,G38.68-0.43,5.2,0.52,-0.05,1.29,flat,0.30,0.14
+45,dimmed remnant,,21.0,4.48,2.33,14.42,steep,-0.69,-0.31
+46,candidate,G39.56-0.32,17.0,0.68,,,nothing there,0.18,-0.24
+47,empty circle,,7.6,1.73,0.23,,nothing there,-0.25,0.00
+48,candidate,G36.68-0.14,19.0,0.74,-0.38,1.42,flat,0.14,-0.19
+49,dimmed gas cloud,,5.0,0.78,0.45,1.11,flat,0.11,0.10
+50,candidate,G41.95-0.18,14.0,0.97,0.68,1.29,flat,0.01,-0.02
+51,candidate,G039.539+0.366,9.0,2.39,1.79,3.02,steep,-0.40,-0.41
+52,dimmed gas cloud,,12.2,0.26,0.10,0.42,flat,0.62,-0.64
+53,candidate,G046.577+00.221,18.0,2.74,1.97,3.80,steep,-0.46,-0.41
+54,candidate,G041.699+00.975,6.0,1.27,0.67,1.84,can't tell,-0.11,-0.20
+55,candidate,G048.875+0.174,13.2,0.60,0.21,1.26,nothing there,0.23,0.07
+56,dimmed gas cloud,,3.6,0.02,-0.66,0.59,flat,1.79,0.14
+57,candidate,G056.116+00.294,5.8,0.99,0.36,1.70,can't tell,0.00,-0.09
+58,empty circle,,6.6,0.37,0.29,0.46,flat,0.45,0.44
+59,candidate,G037.455-00.282,9.4,0.65,0.12,2.02,nothing there,0.20,0.13
+60,candidate,G039.516+00.501,12.2,1.31,0.87,1.76,can't tell,-0.12,-0.32
+61,dimmed remnant,,12.0,1.97,1.32,2.76,can't tell,-0.31,-0.35
+62,dimmed remnant,,5.2,2.82,2.18,3.51,steep,-0.47,-0.48
+63,candidate,G31.44+0.36,7.8,1.98,0.42,,nothing there,-0.31,-0.22
+64,candidate,G042.711-0.272,18.2,1.23,0.03,77.49,nothing there,-0.09,-0.07
+65,dimmed remnant,,14.8,2.34,1.81,2.87,steep,-0.39,-0.43
+66,dimmed remnant,,14.0,2.35,1.80,2.91,steep,-0.39,-0.35
+67,dimmed gas cloud,,21.0,0.29,-0.01,0.59,nothing there,0.57,0.19
+68,dimmed gas cloud,,3.6,0.83,,,nothing there,0.09,0.03
+69,dimmed gas cloud,,14.0,1.11,0.80,1.45,flat,-0.05,-0.19
+70,candidate,G30.36+0.62,14.8,-2.80,,,nothing there,,-0.54
+71,candidate,G046.304+00.352,22.4,2.74,0.80,,nothing there,-0.46,-0.34
+72,candidate,G37.0-0.1,5.0,-0.26,-3.79,2.67,nothing there,,-0.09
+73,dimmed remnant,,3.4,3.52,2.47,4.95,steep,-0.58,-0.50
+74,candidate,G30.50+0.57,12.0,inf,0.92,,nothing there,,-0.44
+75,candidate,G042.506-00.445,3.4,0.60,,,nothing there,0.23,-0.04
+76,dimmed remnant,,18.6,3.47,1.16,38.07,nothing there,-0.57,-0.49
+77,empty circle,,14.8,1.55,0.42,19.31,nothing there,-0.20,-0.10
+78,candidate,G036.839-0.433,5.2,0.68,,,nothing there,0.18,-0.14
+79,empty circle,,4.6,5.83,,,nothing there,-0.81,-0.36
+80,candidate,G037.518-00.631,7.0,1.74,0.43,,nothing there,-0.25,-0.09
+81,dimmed remnant,,13.0,2.67,1.95,3.49,steep,-0.45,-0.37
+82,candidate,G040.341+00.277,3.2,1.58,0.19,3.23,nothing there,-0.21,-0.31
+83,empty circle,,16.0,4.93,0.31,,nothing there,-0.73,0.13
+84,dimmed gas cloud,,5.0,0.62,0.21,1.03,flat,0.22,0.14
+85,empty circle,,5.2,2.91,0.24,,nothing there,-0.49,-0.07
+86,candidate,G39.7+0.5,12.0,2.30,0.58,12.65,nothing there,-0.38,-0.35
+87,dimmed remnant,,10.0,3.49,2.58,4.58,steep,-0.57,-0.39
+88,candidate,G54.5+1.2,25.0,1.13,-0.39,,nothing there,-0.06,0.12
+89,candidate,G38.62-0.24,5.0,1.41,0.31,,nothing there,-0.16,-0.00
+90,dimmed remnant,,8.0,3.93,3.11,4.75,steep,-0.63,-0.62
+91,candidate,G051.746+01.384,17.2,0.90,0.47,1.57,can't tell,0.05,-0.03
+92,dimmed gas cloud,,13.0,1.38,1.06,1.71,can't tell,-0.15,-0.16
+93,dimmed gas cloud,,21.0,1.02,-0.12,,nothing there,-0.01,0.05
+94,candidate,G33.62-0.23,5.4,2.07,,,nothing there,-0.33,-0.26
+95,candidate,G59.68+1.25,11.4,0.98,0.44,1.55,can't tell,0.01,-0.63
+96,candidate,G047.741-0.971,19.6,1.43,0.01,,nothing there,-0.16,-0.07
+97,dimmed remnant,,14.0,5.11,1.09,,nothing there,-0.75,-0.32
+98,candidate,G042.954+00.074,8.8,0.93,-0.16,4.43,nothing there,0.03,-0.01
+99,dimmed gas cloud,,5.0,1.35,0.74,2.40,can't tell,-0.14,-0.08
+100,dimmed gas cloud,,3.2,1.29,0.76,1.84,can't tell,-0.12,-0.19
+101,candidate,G044.339+01.273,5.0,1.76,0.07,,nothing there,-0.26,-0.18
+102,dimmed gas cloud,,5.0,-0.76,-4.56,1.04,flat,,-0.17
+103,candidate,G40.4+0.7,10.0,4.82,2.71,8.12,steep,-0.72,-0.40
+104,dimmed remnant,,7.8,2.10,0.27,,nothing there,-0.34,-0.04
+105,dimmed remnant,,5.2,3.48,2.38,4.96,steep,-0.57,-0.55
+106,candidate,G042.186-00.802,4.0,0.92,-0.17,,nothing there,0.04,0.02
+107,candidate,G35.3-0.0,26.0,-7.93,,,nothing there,,-0.00
+108,dimmed gas cloud,,3.4,1.27,1.00,1.53,flat,-0.11,-0.11
+109,dimmed remnant,,13.0,1.86,1.39,2.42,can't tell,-0.28,-0.21
+110,empty circle,,12.5,4.25,0.67,,nothing there,-0.66,-0.06
+111,candidate,G37.33+0.42,6.6,1.24,-0.07,8.91,nothing there,-0.10,-0.04
+112,candidate,G45.24+0.18,11.4,4.12,1.21,,nothing there,-0.65,-0.11
+113,dimmed gas cloud,,17.0,1.32,,,nothing there,-0.13,-0.30
+114,candidate,G046.420-00.169,18.6,0.28,0.20,0.37,flat,0.58,0.42
+115,candidate,G38.05-0.05,8.0,0.39,0.24,0.52,flat,0.43,0.29
+116,candidate,G55.1+0.1,5.0,0.92,0.61,1.28,flat,0.04,0.05
+117,candidate,G043.023+0.726,13.0,1.66,0.70,3.55,nothing there,-0.23,-0.20
+118,empty circle,,4.7,0.45,-0.19,3.01,nothing there,0.36,0.28
+119,candidate,G038.815-00.136,8.6,0.69,0.52,0.87,flat,0.17,0.14
+120,candidate,G43.07+0.55,4.2,1.07,0.53,1.63,can't tell,-0.03,-0.08
+121,dimmed remnant,,4.5,3.77,1.84,46.65,steep,-0.61,-0.57
+122,candidate,G31.60+0.33,3.1,0.72,0.53,0.91,flat,0.15,0.16
+123,dimmed gas cloud,,4.5,1.09,-3.53,3.86,can't tell,-0.04,-0.72
+124,candidate,G042.665-00.634,3.6,0.85,-1.49,2.74,nothing there,0.07,-0.23
+125,dimmed remnant,,3.1,2.36,1.39,3.61,can't tell,-0.39,-0.41
+126,candidate,G040.449+00.540,18.2,2.60,1.73,3.78,steep,-0.44,-0.38
+127,candidate,G040.866+00.155,21.2,7.91,1.27,,nothing there,-0.95,-0.41
+128,empty circle,,10.0,1.89,0.51,,nothing there,-0.29,-0.16
+129,dimmed gas cloud,,6.6,1.36,0.78,2.07,can't tell,-0.14,-0.08
+130,empty circle,,10.2,3.47,-0.14,,nothing there,-0.57,nan
+131,candidate,G051.061+0.563,9.4,3.84,2.69,5.51,steep,-0.61,-0.40
+132,empty circle,,16.8,-0.48,,,nothing there,,0.04
+133,dimmed gas cloud,,5.2,0.58,,,nothing there,0.25,-0.20
+134,candidate,G38.72-0.87,17.0,2.66,1.37,12.77,nothing there,-0.45,-0.24
+135,candidate,G043.502+0.667,20.2,1.85,1.19,2.76,can't tell,-0.28,-0.28
+136,candidate,G37.62-0.22,4.4,3.31,0.57,,can't tell,-0.55,-0.02
+137,empty circle,,22.1,0.58,0.37,0.80,flat,0.25,0.11
+138,dimmed gas cloud,,21.2,1.15,0.60,1.86,can't tell,-0.06,-0.16
+139,dimmed remnant,,24.0,2.56,1.99,3.13,steep,-0.43,-0.38
+140,candidate,G39.20+0.81,3.2,3.13,2.14,4.53,steep,-0.52,-0.49
+141,candidate,G36.90+0.49,7.6,0.92,0.43,1.38,flat,0.04,-0.02
+142,empty circle,,6.2,4.07,0.88,,nothing there,-0.64,-0.13
+143,dimmed gas cloud,,3.2,1.24,0.91,1.57,can't tell,-0.10,-0.10
+144,candidate,G55.6+0.6,14.0,0.87,0.53,1.22,flat,0.06,0.06
+145,dimmed remnant,,3.1,2.66,1.05,,nothing there,-0.45,-0.27
+146,dimmed gas cloud,,5.2,0.47,,,nothing there,0.35,-0.24
+147,dimmed gas cloud,,19.6,0.54,0.38,0.68,flat,0.28,0.19
+148,candidate,G35.5+0.0,5.0,0.64,0.21,1.14,flat,0.20,0.18
+149,dimmed remnant,,12.0,4.07,3.16,5.03,steep,-0.64,-0.64
+150,dimmed remnant,,9.4,2.63,2.05,3.23,steep,-0.44,-0.40
+151,candidate,G036.245+00.350,21.0,2.89,1.44,5.30,can't tell,-0.49,-0.55
+152,dimmed remnant,,18.2,3.78,2.88,4.78,steep,-0.61,-0.56
