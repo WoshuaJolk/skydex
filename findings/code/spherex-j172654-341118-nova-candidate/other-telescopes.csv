@@ -1,0 +1,6 @@
+telescope,when,what,value_mjy,error_mjy,note
+"Spitzer, GLIMPSE II",2005/2006,4.5 micrometers,-0.45,0.4,SPHEREx's glow would give 5.79; measured after the search had spoken
+VLASS,2018-02-10,"radio, 3 gigahertz",0.04,0.23,nothing
+VLASS,2020-11-03,"radio, 3 gigahertz",-0.55,0.33,nothing
+VLASS,2023-06-05,"radio, 3 gigahertz",-0.16,0.24,nothing
+VLASS,2026-01-24,"radio, 3 gigahertz",1.1,0.31,doubtful by a rule written before

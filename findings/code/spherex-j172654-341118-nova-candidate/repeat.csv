@@ -1,0 +1,43 @@
+case,kind,line,light_1_mjy,error_1,light_2_mjy,error_2,light_3_mjy,error_3,change,glow_number
+001,glow then taken for unlisted,yes,,,28.2,2.1,26.1,2.01,steady,0737
+002,glow then taken for unlisted,can't tell,,,,,,,can't tell,0675
+003,glow then taken for unlisted,yes,11.3,1.97,103,18.1,,,grows,0764
+004,ordinary place,no,,,,,,,can't tell,
+005,known nebula,yes,46,4.43,44.6,4.7,52.3,9.23,steady,
+006,glow then taken for unlisted,yes,26.8,2.11,25.7,1.97,26.6,1.86,steady,0061
+007,ordinary place,no,,,,,,,can't tell,
+008,nova,yes,286,21.5,,,232,30.2,fades,
+009,glow then taken for unlisted,yes,5.62,0.475,5.02,0.558,5.58,1.01,steady,0490
+010,ordinary place,can't tell,,,,,,,can't tell,
+011,ordinary place,no,,,,,,,can't tell,
+012,ordinary place,no,,,,,,,can't tell,
+013,ordinary place,no,,,,,,,can't tell,
+014,glow then taken for unlisted,yes,55.7,5.32,56,5.38,,,steady,0394
+015,ordinary place,can't tell,,,,,,,can't tell,
+016,glow then taken for unlisted,yes,130,9.06,134,12.5,124,8.73,steady,0759
+017,ordinary place,can't tell,,,,,,,can't tell,
+018,nova,yes,276,24.2,108,11.1,49.9,8,fades,
+019,known nebula,yes,562,54.7,481,34.6,452,31,steady,
+020,known nebula,yes,70,6.05,66.5,5.7,61.7,7.05,steady,
+021,ordinary place,no,,,,,,,can't tell,
+022,known nebula,yes,323,23.6,320,23.4,,,steady,
+023,known nebula,yes,225,16,225,14.6,216,17.2,steady,
+024,ordinary place,no,,,,,,,can't tell,
+025,glow then taken for unlisted,yes,55.4,7.58,,,52.1,4.38,steady,0617
+026,nova,yes,62.8,4.74,39.6,5.83,33.8,2.89,fades,
+027,glow then taken for unlisted,yes,13.2,2.46,10.9,0.924,9.5,0.825,can't tell,0233
+028,known nebula,yes,160,12,140,17.5,146,10.8,steady,
+029,nova,yes,73.8,13.6,74.6,10.9,38.4,3.43,can't tell,
+030,nova,yes,39.8,4.46,8.3,0.99,3.52,0.746,fades,
+031,nova,yes,19.2,1.98,28.9,2.51,13.9,1.51,fades,
+032,known nebula,yes,,,601,68.5,558,39.7,steady,
+033,glow then taken for unlisted,yes,168,12.4,168,13.4,175,13.5,steady,0419
+034,known nebula,yes,,,287,21.3,259,17,steady,
+035,ordinary place,no,,,,,,,can't tell,
+036,known nebula,yes,97.4,14,86.2,5.49,88,6.63,steady,
+037,known nebula,yes,34.5,2.7,30.2,4.28,36.7,6.72,steady,
+038,glow then taken for unlisted,yes,,,29.2,3.59,27,2.88,steady,0269
+039,known nebula,yes,183,12.6,193,17.4,175,18.4,steady,
+040,ordinary place,no,,,,,,,can't tell,
+041,nova,yes,566,34.9,300,25.5,,,fades,
+042,known nebula,yes,13.3,1.04,13.8,1.09,13.7,1.12,steady,

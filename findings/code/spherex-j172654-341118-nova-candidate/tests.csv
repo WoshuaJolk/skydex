@@ -1,0 +1,5 @@
+test,mark,round_1,of_1,round_2,of_2,word_1,word_2
+listed planetary nebulae get the word glow,at least 80%,42,60,57,60,failed,passed
+these steady nebulae look steady: number that seemed to change,at most 1 in 15,7,42,0,57,failed,passed
+places without a glow: number that seemed to glow,at most 1,0,60,1,60,passed,passed
+bright listed novae outside the practice sky are found by the first two steps,"at least 6 in 10, with at least 8 novae",0,0,0,1,can't tell,can't tell
