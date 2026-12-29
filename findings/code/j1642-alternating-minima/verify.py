@@ -1,4 +1,4 @@
-"""Reproduce the independent searches and write j1642.webp offline."""
+"""Reproduce the independent searches and write fold.webp offline."""
 from pathlib import Path
 from io import BytesIO
 import numpy as np
@@ -144,4 +144,6 @@ axes[1].set_xlabel("Phase", color=ink)
 fig.text(.05,.035,"Brighter is up. The dashed curve repeats the upper fit twice. Both panels use the same observations.",size=10,color=ink)
 buf = BytesIO()
 fig.savefig(buf, format="png", dpi=160)
-Image.open(buf).convert("RGB").save("j1642.webp", quality=89, method=6)
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "fold.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+Image.open(buf).convert("RGB").save(output, quality=89, method=6)

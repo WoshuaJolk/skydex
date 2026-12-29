@@ -144,4 +144,6 @@ for i,row in enumerate(sources.itertuples()):
         ax.set_xlabel("Phase at %.5f min"%(2*P))
 axs[0,0].set_title("ZTF r  |  two consecutive cycles")
 axs[0,1].set_title("Residuals  |  fitted half-frequency in orange")
-fig.savefig("folds.png",dpi=150)
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "figure.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(output, dpi=150, pil_kwargs={"quality": 90, "method": 6})

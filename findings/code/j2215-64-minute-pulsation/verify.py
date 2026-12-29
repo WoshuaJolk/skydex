@@ -63,6 +63,9 @@ for sel in np.array_split(np.arange(len(t)), 2):
 
 gaia = LombScargle(t, y, err)
 prediction = gaia.model(t, f)
+long_wave = gaia.model(t, cat.ls_frequency)
+print("Long-wave simulation at short frequency",
+      LombScargle(t, long_wave, err).power(f))
 residual = LombScargle(t, y-prediction, err)
 for a in (cat.ls_frequency, cat.hybrid_frequency):
     print("DR4 frequency, period (min), delta f", a, 1440/a, f-a)
@@ -103,5 +106,6 @@ for ax, (label, t, y, e), color in zip(axes, series, ["#27507c", "#097360", "#ac
     ax.set_axisbelow(True)
 axes[0].set_ylabel("Relative magnitude")
 fig.text(.04,.033,"Brighter is up. Bars show reported errors. The two ground-based series sample only part of the cycle.",fontsize=11)
-fig.savefig("j2215.webp", dpi=125, pil_kwargs={"quality": 89})
-
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "fold.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(output, dpi=125, pil_kwargs={"quality": 89})

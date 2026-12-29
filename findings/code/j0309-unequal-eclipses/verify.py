@@ -64,6 +64,7 @@ def night_test(t, y, ph):
     # Two equal windows fixed from Gaia. Preserve multiple exposures within a night.
     a, b = abs(ph) < .06, abs(ph) > .44
     _, groups = np.unique(np.floor(t+.5), return_inverse=True)
+    print("Nights in both windows", len(np.intersect1d(groups[a], groups[b])))
     blocks = np.stack([np.bincount(groups.ravel(), weights=v)
                        for v in (a, b, y*a, y*b)], axis=1)
     values = []
@@ -126,5 +127,6 @@ for ax, (label, t, y), color in zip(axes, series, ["#27507c", "#097360", "#ac432
     ax.set_axisbelow(True)
 axes[0].set_ylabel("Relative magnitude")
 fig.text(.04,.033,"Brighter is up. Shading marks the windows compared in ZTF. Lines show means in 40 phase bins.",fontsize=11)
-fig.savefig("j0309.webp", dpi=125, pil_kwargs={"quality": 89})
-
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "fold.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(output, dpi=125, pil_kwargs={"quality": 89})

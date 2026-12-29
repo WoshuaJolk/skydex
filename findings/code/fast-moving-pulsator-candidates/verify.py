@@ -80,6 +80,12 @@ for ax,row in zip(axes,sources.itertuples()):
     print("DR4 at parallax +2 formal errors",4.74047*row.mu_masyr/(row.plx_mas+2*row.eplx))
     for b in ("g","r","PS"):
         print(b,"peak-to-peak mag and day-cluster error",colorfit(x[b],row.P_min))
+    shared = set(x["g"].day) & set(x["r"].day)
+    print("Shared ZTF days", len(shared))
+    for band in ("g", "r"):
+        data = x[band][x[band].day.isin(shared)]
+        if len(shared) >= 10:
+            print("Shared days", band, colorfit(data, row.P_min))
     # Propagate shared nights in g and r to the error of their difference.
     influence = []
     for b,shade,shift in [("g","#007664",-.007),("r","#ae4222",.007)]:
@@ -99,4 +105,6 @@ for ax,row in zip(axes,sources.itertuples()):
            title="Gaia DR4 "+row.gaia_id)
     ax.legend(loc="lower left",ncol=2)
 axes[0].set_ylabel("Brightening (mmag)")
-fig.savefig("folds.png",dpi=150)
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "figure.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(output, dpi=150, pil_kwargs={"quality": 90, "method": 6})

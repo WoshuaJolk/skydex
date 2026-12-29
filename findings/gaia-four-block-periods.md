@@ -244,6 +244,14 @@ The tables include individual intervals, equal weights, removal of one visit at 
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4).
 
+## Follow-up observations
+
+I thank Haden Wasserbaech (@spartanhaden) for investigating two of the open questions in this sample.
+
+**Gaia DR4 4103649803175021696.** [His position measurements](https://skydex.org/gaia-four-block-periods#followup-eleven-minute-star) place the varying light within 0.035 arcsec of the target at 99.7% confidence. The nearest known neighbour is 1.83 arcsec away. His combined Gaia and ZTF period is 660.68801 ± 0.00007 seconds. The original B flag below records why this check mattered.
+
+**Gaia DR4 5751661843066024576.** [His timing analysis](https://skydex.org/gaia-four-block-periods#followup-period-change-seen-by-tess) finds that the observed period shortened by 8.2 ± 1.2 milliseconds between the Gaia and later ZTF measurements. A changing period fitted to those surveys predicts pulse times in four TESS sectors to within 70 seconds. A steady period misses by up to 438 ± 74 seconds. Orbital motion could still mimic an intrinsic change.
+
 ## Interpreting the groups
 
 Of the 50 trials between two and eight minutes, 37 have a crowding or attribution flag. The median Gaia magnitude is 20.21. The similar fitted powers could reflect how we selected the sample. We treat these as exploratory unless another survey or other evidence supports them.
@@ -404,3 +412,5 @@ The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data
 ## Corrections
 
 2026-12-27. Grouped results by checks and then by gain. Clarified the limits of the four-block test and flagged scan-angle risks, missing values and catalogue periods. Removed 3 previously reported periods from the target list and count. The original measurements remain available as comparisons in the supporting data.
+
+2026-12-29. Added Wasserbaech’s follow-ups on source position and pulse timing. The table retains the original measurements and flags.

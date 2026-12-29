@@ -63,7 +63,7 @@ known_check:
     - Gaia DR4 gaia_source and vari_classifier_feature
     - AAVSO VSX, Chen et al. 2020, GCVS and ASAS-SN via VizieR
     - Skydex public index and GitHub pull request search
-  result: Gaia DR4 already flags this source as variable. Its LS feature gives 1.2385972 cycles per day. No match appeared within 6 arcsec in the listed external catalogs. SIMBAD was unavailable. Other names and batch tables may contain earlier reports. No priority claim.
+  result: Gaia DR4 lists an LS frequency of 1.2385972 cycles per day in vari_classifier_feature. No preferred class is given. No match appeared within 6 arcsec in the listed external catalogs. SIMBAD was unavailable. Other names and batch tables may contain earlier reports. No priority claim.
 reported_to: not yet
 viewer_data:
   # graph drawn from findings/code/j1738-109-minute-modulation/ztf.csv
@@ -88,7 +88,7 @@ J1738+1408 brightens and fades every 109 minutes. Its brightness changes about t
 
 ## Introduction
 
-[Gaia DR4](https://gea.esac.esa.int/archive/) flags this blue source as variable. Its classifier lists a frequency equivalent to 1,162.61 minutes. I checked whether the observing schedule could produce that peak from a shorter cycle.
+[Gaia DR4](https://gea.esac.esa.int/archive/) lists a classifier frequency equivalent to 1,162.61 minutes for this blue source. The spurious_signal row refers to that catalogue frequency. I checked whether the observing schedule could produce that peak from a shorter cycle.
 
 ## Methods
 
@@ -98,10 +98,14 @@ I searched 0.002–30 cycles per day separately in Gaia G and in the g and r ban
 
 The strongest peaks gave 109.19991 minutes in Gaia G (111 points), 109.19957 in ZTF g (421) and 109.19975 in ZTF r (758). The joint ZTF period was 109.19973 minutes. The red-to-green amplitude ratio was 1.99 with a 95% interval of 1.56–2.54 from resampling nights at fixed period.
 
-The ZTF r prediction correlated with the 12 Pan-STARRS r measurements at 0.949. Removing any one night gave 0.945–0.977. These measurements cover only part of the cycle. The 38 held-out ZTF r points gave a correlation of 0.762.
+The ZTF r prediction correlated with the 12 Pan-STARRS r measurements at 0.949. Removing any one night gave 0.945–0.977. Fitting only a mean offset to all 12 points reduced weighted chi-square from 126.1 for constant light to 14.9 for the ZTF prediction. Only the observed ordering of six night pairs out of 720 permutations matched the measured correlation. These measurements cover only part of the cycle. The 38 held-out ZTF r points gave a correlation of 0.762.
 
 Sampling a single 109.20-minute sinusoid at the Gaia epochs produced power 0.471 at the catalog frequency, close to the observed 0.478. ZTF g and r gave only 0.003 and 0.008 there. This favors a sampling alias.
 
 ## Discussion
 
 [Heating of a cool companion](https://doi.org/10.3847/1538-4357/ad9de5) could explain the stronger red modulation. Allowing alternating cycles did not improve the Bayesian information criterion in any of the three main series. The orbital period could still be twice the photometric period. Spectroscopy across both cycles could test for orbital motion and emission from a heated companion. The negative Gaia parallax precludes a reliable inverse-parallax distance.
+
+## Corrections
+
+2026-12-29. Clarified the Gaia feature and the fixed ZTF prediction on six Pan-STARRS nights.

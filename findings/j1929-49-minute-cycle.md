@@ -1,10 +1,10 @@
 ---
 id: j1929-49-minute-cycle
 name: A 49.78-minute cycle in a faint red star 180 pc away
-short_description: J1929+1353 varies every 49.78 minutes. Is the stronger signal in redder light tied to a cool companion?
-claim: I identify a 49.784-minute photometric period in Gaia DR4 4316641938676081280. Independent searches of Gaia G and ZTF r agree to 0.004 seconds. To my knowledge this is the first report of this period for the star.
+short_description: Gaia and ZTF agree on a 49.78-minute cycle. Does its amplitude change with colour, time or both?
+claim: I identify a 49.784-minute photometric period in Gaia DR4 4316641938676081280. Independent searches of Gaia G and ZTF r agree to about 0.0045 seconds. I found no earlier report of this period in the records checked.
 claim_type: recovery
-kind: New photometric period for a known variable and possible close binary
+kind: Photometric period measurement of a known variable
 uat:
   - Variable stars
   - Stellar photometry
@@ -71,11 +71,11 @@ reported_to: not yet
 ---
 ## Plain-language summary
 
-J1929+1353 brightens and fades every 49 minutes and 47 seconds. At just 180 parsecs it is unusually faint for its red color, raising the question of whether two stars in a tight orbit contribute to the light.
+J1929+1353 brightens and fades every 49 minutes and 47 seconds. Its largest fitted swing appears in the ZTF i band, but this filter covers only a small part of the observing span.
 
 ## Introduction
 
-[Gaia DR4](https://gea.esac.esa.int/archive/) flags this G = 19.10 star as variable without a preferred class. Its classification features point to 84.92 minutes. The same Gaia ID appears in the [Fratta et al. Gaia/IPHAS parent sample](https://doi.org/10.1093/mnras/stab1258) with both Hα excess flags zero and in [Kim et al. Table 6](https://doi.org/10.1093/mnras/stab3671) as a thick-disc or halo candidate. Neither catalog entry provides a period.
+[Gaia DR4](https://gea.esac.esa.int/archive/) flags this G = 19.10 star as variable without a preferred class. Its classification features point to 84.92 minutes. The same Gaia ID appears in the [Fratta et al. Gaia/IPHAS parent sample](https://doi.org/10.1093/mnras/stab1258) with flagCAMD and flagPOS both zero and in [Kim et al. Table 6](https://doi.org/10.1093/mnras/stab3671) as a thick-disc or halo candidate. Neither catalog entry provides a period.
 
 ## Methods
 
@@ -87,4 +87,8 @@ The strongest peaks in G and r correspond to 49.784165 and 49.784239 minutes. Bo
 
 ## Discussion
 
-At BP−RP = 1.96, the uncorrected absolute G magnitude of 12.81 should be interpreted in light of the low photometric metallicity estimated by Kim et al. A cool companion might contribute to the stronger i modulation, but the i data span only 166 days of the 7.5-year r baseline. A 99.57-minute double wave is sensitive to the Gaia weights and disfavored in r. Simultaneous multicolor photometry and radial velocities could distinguish surface variability from orbital modulation.
+At BP−RP = 1.96, the uncorrected absolute G magnitude of 12.81 should be interpreted in light of the low photometric metallicity estimated by Kim et al. The i data span just 166 days of the 7.5-year r baseline. Fitting only the 58 red measurements inside that interval raises the r amplitude from 0.088 to 0.138 mag. Changes over time could account for part of the contrast. A 99.57-minute double wave is sensitive to the Gaia weights and disfavored in r. Simultaneous multicolor photometry and radial velocities could distinguish surface variability from orbital modulation.
+
+## Corrections
+
+2026-12-29. Compared the bands over the same date range and left the physical classification open.

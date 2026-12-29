@@ -115,5 +115,6 @@ for ax,o,train,label,c in zip(axs,[g,r,old],[g,r,r],
     ax.grid(axis="y",alpha=.17)
 axs[-1].set_xlabel("Phase from ZTF r maximum")
 fig.supylabel("Relative brightness (mag, brighter up)",x=.013)
-fig.savefig(base.parents[1]/"assets"/base.name/"fold.webp",dpi=145,pil_kwargs={"quality":86})
-
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "fold.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(output,dpi=145,pil_kwargs={"quality":86})

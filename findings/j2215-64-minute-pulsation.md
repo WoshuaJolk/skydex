@@ -1,8 +1,8 @@
 ---
 id: j2215-64-minute-pulsation
-name: A 64-minute high-amplitude pulsation candidate hidden by a Gaia period alias
-short_description: J2215−3152 brightens every 64 minutes. Two SkyMapper bands put the peak within 2% of the cycle predicted by Gaia.
-claim: I find a 64.2646-minute cycle in Gaia DR4 6613823540724703872 with a fitted G amplitude of 0.307 mag peak to peak. SkyMapper g and r support this period, and the Gaia sampling reproduces the longer classification peak.
+name: A 64.26-minute pulsation candidate in Gaia with a 0.307 mag swing
+short_description: Gaia favours 64.26 over 224.95 minutes. At 64.26 minutes, both SkyMapper bands agree in phase to within 0.017 cycle.
+claim: I find a 64.2646-minute cycle in Gaia DR4 6613823540724703872 with a fitted G amplitude of 0.307 mag peak to peak. At this fixed period, SkyMapper g and r reproduce the phase of maximum light.
 claim_type: recovery
 kind: Revised photometric period of a candidate pulsating star
 uat:
@@ -85,5 +85,8 @@ The two halves gave 64.26464 and 64.26459 minutes. The full fit gives 64.26460 m
 
 ## Discussion
 
-The SkyMapper g and r peaks fall within 0.017 cycles of the Gaia prediction, although incomplete phase coverage leaves other peaks strongest in separate ground-based searches. The sampling test favors an alias for the longer Gaia peak. A continuous run covering several cycles could resolve the shape of the sharp rise near maximum light and help test the pulsation interpretation.
+At the Gaia frequency, SkyMapper g and r reach maximum light 0.017 cycle early and 0.007 cycle late, respectively. Their separate free searches favour 15.98 and 37.38 minutes. Sampling can transfer power in either direction. Simulating a 224.95-minute sinusoid at the Gaia times gives 0.447 power at 64.26 minutes. The observed short-period power of 0.886 and the small residual at 224.95 minutes after removing the short wave favour the shorter cycle. A continuous run covering several cycles could resolve the shape of the sharp rise near maximum light and help test the pulsation interpretation.
 
+## Corrections
+
+2026-12-29. Distinguished phase agreement from independent peak recovery and tested the reverse alias.

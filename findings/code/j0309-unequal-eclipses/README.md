@@ -1,6 +1,6 @@
 # J0309+1022 · Reproducing the two eclipse windows
 
-From the repository root, run `python3 findings/code/j0309-unequal-eclipses/verify.py` with Python 3, numpy, pandas, numba, matplotlib and Pillow. The first execution compiles the box search on the CPU. The script uses only the adjacent CSV files and writes j0309.webp to the current directory.
+From the repository root, run `python3 findings/code/j0309-unequal-eclipses/verify.py` with Python 3, numpy, pandas, numba, matplotlib and Pillow. The first execution compiles the box search on the CPU. The script uses only the adjacent CSV files and writes `findings/assets/j0309-unequal-eclipses/fold.webp`.
 
 ## Archive inputs
 

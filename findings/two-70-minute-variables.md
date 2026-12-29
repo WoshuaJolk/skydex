@@ -2,7 +2,7 @@
 id: two-70-minute-variables
 name: Gaia and ZTF find cycles near 70 minutes in two faint variable stars
 short_description: Both cycles recur in green light. Only J1039+3916 shows the same strongest peak in red.
-claim: Gaia G and ZTF g independently favor 70.290 minutes for J1039+3916 and 70.465 minutes for J1210+0944. The main ZTF r series supports the first cycle but favors 19.53 minutes for the second star.
+claim: Gaia G and ZTF g independently favor 70.290 minutes for J1039+3916 and 70.465 minutes for J1210+0944. ZTF r supports the first cycle. The strongest red peak for the second star changes when one observation is removed.
 claim_type: recovery
 batch_count: 2
 kind: Photometric periods of two candidate pulsators
@@ -99,10 +99,14 @@ I searched each main series independently from 0.002 to 80 cycles per day with a
 | J1039+3916 | 70.289698 | 70.289759 | 70.289903 |
 | J1210+0944 | 70.465167 | 70.465071 | 19.527097 |
 
-For J1039, all four halves of the main green and red series favor 70.28949 to 70.29020 minutes. The fitted peak-to-peak variations are 0.393 mag in green and 0.301 mag in red. The second Gaia half favors 24.176 minutes. A smaller ZTF field supports the green fit but gives a worse fit than a constant in red.
+For J1039, all four halves of the main green and red series favor 70.28949 to 70.29020 minutes. The fitted peak-to-peak variations are 0.393 mag in green and 0.301 mag in red. The second Gaia half favors 24.176 minutes. The 48 ZTF i measurements favour 48.23 minutes and give power 0.060 at 70.29 minutes. A smaller ZTF field supports the green fit but gives a worse fit than a constant in red.
 
-For J1210, 67 Gaia and 147 green measurements give full-series periods within 0.006 second of each other. This difference compares peak locations. Neither green half independently favors this cycle. The 126 red measurements give only 0.077 of the weighted variance explained at the Gaia frequency.
+For J1210, 67 Gaia and 147 green measurements give full-series periods within 0.006 second of each other. This difference compares peak locations. Neither green half favours this cycle over the original 0.002–80 cycles per day range. Raising the lower bound to 0.5 cycles per day moves the strongest peak in the later half to 70.4645 minutes. The 126 red measurements give only 0.077 of the weighted variance explained at the Gaia frequency. Removing the brightest red measurement moves the strongest peak from 19.53 to 49.18 minutes. Neither red peak establishes a second period.
 
 ## Discussion
 
 The shorter cycles explain more Gaia variance than the classifier frequencies in both stars. Continuous high-speed photometry would test J1210 in particular. The similar periods alone do not establish a shared pulsation mode or physical class.
+
+## Corrections
+
+2026-12-29. Added the i-band result and checked how the J1210 peaks depend on search limits and one bright observation.

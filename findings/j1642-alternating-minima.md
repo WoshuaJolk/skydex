@@ -1,8 +1,8 @@
 ---
 id: j1642-alternating-minima
 name: A 36.52-minute cycle with possible alternating minima in J1642-4247
-short_description: Gaia sees J1642-4247 vary by 0.22 mag every 36.52 minutes. Do alternating dips trace a 73-minute binary?
-claim: I measure a 36.51754-minute photometric period in Gaia DR4 5967770887866744448. Both halves of the G series recover it independently. A difference between successive minima motivates testing a 73.035-minute cycle.
+short_description: Gaia sees a 0.22 mag swing every 36.52 minutes. The dips may differ in depth on odd and even cycles.
+claim: I measure a 36.51754-minute photometric period in Gaia DR4 5967770887866744448. Both halves of the G series recover it independently. A difference near odd- and even-cycle minima motivates testing a 73.035-minute cycle.
 claim_type: recovery
 kind: New photometric period in a known variable and a test for alternating minima
 uat:
@@ -72,7 +72,7 @@ J1642-4247 brightens and fades roughly every 36 minutes and 31 seconds. If alter
 
 ## Introduction
 
-[Gaia DR4](https://gea.esac.esa.int/archive/) flags this G = 19.08 star as variable but assigns no preferred class. Its classification features point to about 11 days. I searched the individual visits for a shorter cycle and tested whether successive minima are interchangeable.
+[Gaia DR4](https://gea.esac.esa.int/archive/) flags this G = 19.08 star as variable but assigns no preferred class. Its classification features point to about 11 days. I searched the individual visits for a shorter cycle and tested whether points near minimum differ between odd and even cycle numbers. Gaia did not sample two adjacent minima.
 
 ## Methods
 
@@ -80,8 +80,12 @@ I ran independent weighted Lomb–Scargle searches on all 58 G transits and on e
 
 ## Results
 
-The strongest periods were 36.517542 minutes overall and 36.517518 and 36.517528 minutes in the two halves. The G sinusoid spans 0.220 mag peak to peak, and both BP and RP show modulation at the G frequency. Allowing a 73.035-minute pattern reduced the weighted prediction error sum of squares by 30 percent, but omitting one visit could erase that gain.
+The strongest periods were 36.517542 minutes overall and 36.517518 and 36.517528 minutes in the two halves. The G sinusoid spans 0.220 mag peak to peak, and both BP and RP show modulation at the G frequency. A 73.035-minute pattern reduced the weighted prediction error across time halves by 30%. Omitting one visit could erase that gain. A separate whole-series comparison still favoured the longer model weakly. The difference in Bayesian information criterion (long minus short) was −3.9 and ranged from −8.3 to −1.3 when leaving out one visit at a time.
 
 ## Discussion
 
 A close binary could produce two unequal minima per orbit. The [VIRAC2](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=II/387/virac2) sources 1.19 arcsec apart have 33 and 65 usable Ks visits, respectively. Neither independently confirms the short cycle, and both show seeing-dependent photometry. Continuous optical observations over several hours on separate nights could distinguish a repeating double wave from a single pulsation and test which source varies.
+
+## Corrections
+
+2026-12-29. Distinguished odd and even cycle numbers from consecutive observations and separated prediction sensitivity from model selection.

@@ -1,10 +1,8 @@
 ---
 id: alternating-minute-cycles
 name: 2 candidate double-wave variables with 31.92–48.26 min cycles
-short_description: Successive peaks differ slightly. Do these two stars take twice as long to repeat their
-  light curves?
-claim: ZTF red light shows alternating cycles in two Gaia variables. The longer waveforms would repeat every
-  63.84472 and 96.51544 minutes.
+short_description: Odd and even cycles may differ in mean brightness. The clearest signal is in red light at 31.92 minutes.
+claim: A weak component at half the main frequency suggests possible repeats every 96.51544 minutes for Gaia 3397343732709701248 and 63.84472 minutes for Gaia 179705314317792384. These values double the measured Gaia periods.
 claim_type: candidate sample
 kind: Short-period stars with possible alternating light curves
 uat:
@@ -24,7 +22,7 @@ identifiers:
 summary_rows:
 - label: Gaia 3397343732709701248
   value: 48.257720 min
-  dim: Alternation in Gaia and ZTF
+  dim: Possible alternation in Gaia and ZTF
 - label: Gaia 179705314317792384
   value: 31.922360 min
   dim: Strongest in ZTF red light
@@ -80,6 +78,8 @@ Independent searches of Gaia G and the green and red ZTF light curves give the f
 
 **Gaia 179705314317792384.** The extra component reaches 14.9 millimagnitudes in 1,838 red measurements. The two largest ZTF fields separately give 14.0 and 15.8 millimagnitudes. Subtracting a nearby star on 1,767 shared exposures still gives 16.8 millimagnitudes. Gaia alone and ZTF g alone do not establish alternation.
 
+At half the main frequency the ZTF r day-block tests give local p values of 0.01182 for the 48.26-minute star and 0.00002 for the 31.92-minute star. The additional wave can shift the mean brightness of alternate cycles without changing the size of the main oscillation.
+
 ## Methods
 I searched 0.05–100 cycles per day using Lomb–Scargle, then fitted a separate zero point per light curve and removed the main frequency and its next two harmonics. I tested the half-frequency against those terms, also allowing three times the half-frequency in the amplitude fit. Day-block sign flips keep paired colours together in the template test. These are exploratory tests within a selected sample. The parent search has no calibrated false-positive rate.
 
@@ -87,4 +87,8 @@ I searched 0.05–100 cycles per day using Lomb–Scargle, then fitted a separat
 Both short periods also fit Pan-STARRS photometry. The doubled periods remain candidates. Resolved, fast photometry over multiple pairs of cycles could distinguish true alternation from blending. Radial velocities could test an orbital explanation.
 
 ## Data and previous work
-Gaia DR4 classifier features give 103.37 and 241.84 minutes respectively. The ZTF alert [ZTF19aaemvkh](https://alerce.online/object/ZTF19aaemvkh) lies 0.1 arcsec from the first source. Its ALeRCE feature query returned no period. The contribution here is the shorter periods and the observed differences between alternating cycles. Data come from [ESA Gaia and DPAC](https://gea.esac.esa.int/archive/), [ZTF at IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [Pan-STARRS at MAST](https://catalogs.mast.stsci.edu/panstarrs/).
+The finder shows Gaia 3397343732709701248 (82.905150°, +17.536669°). Gaia 179705314317792384 lies at 67.291058°, +39.715757°. The catalogue frequencies in the Gaia spurious_signal rows correspond to 103.37 and 241.84 minutes, respectively. The scan statistics in sources.csv do not test the short periods directly. The ZTF alert [ZTF19aaemvkh](https://alerce.online/object/ZTF19aaemvkh) lies 0.1 arcsec from the first source. Its ALeRCE feature query returned no period. The contribution here is the shorter periods and the observed differences between alternating cycles. Data come from [ESA Gaia and DPAC](https://gea.esac.esa.int/archive/), [ZTF at IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) and [Pan-STARRS at MAST](https://catalogs.mast.stsci.edu/panstarrs/).
+
+## Corrections
+
+2026-12-29. Paired each possible doubled period with its source, clarified how it was calculated and added the red-band tests.
