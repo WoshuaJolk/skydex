@@ -2,8 +2,8 @@
 id: slltnn27
 name: SLLTNN27
 short_description: "An icy body that goes around the Sun once for every two turns of Neptune, followed over eight years"
-claim: "SLLTNN27 is a trans-Neptunian object candidate with a barycentric semi-major axis of 47.73 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 2:1 resonance with Neptune for 10 million years."
-claim_type: new discovery
+claim: "SLLTNN27 (2014 HJ209 = 2014 HZ210), a rediscovered trans-Neptunian object, has an orbit measured from 2014 to 2022, with a barycentric semi-major axis of 47.73 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 2:1 resonance with Neptune for 10 million years."
+claim_type: recovery
 status: candidate
 kind: trans-neptunian-object
 uat:
@@ -18,6 +18,8 @@ coords:
   epoch_mjd: 56771.283121
 identifiers:
   - "SLLTNN27 (MPC trkSub)"
+  - "2014 HJ209 (MPC designation)"
+  - "2014 HZ210 (MPC designation)"
 images:
   fov_arcsec: 30
   scale_label: '30" across, north up, east left. Same patch of sky in every image'
@@ -45,8 +47,8 @@ summary_rows:
     value: "25 positions on 12 nights, 2014 to 2022"
     dim: "6 oppositions · median mag 23.5"
   - label: MPC
-    value: "submitted, no designation yet"
-    dim: "25 to 27 December 2026"
+    value: "2014 HJ209 = 2014 HZ210"
+    dim: "my positions sent 25 to 27 December 2026"
 viewer_data:
   export_pill: "SLLTNN27 · 2:1 resonance · archival DECam"
   el:
@@ -104,13 +106,14 @@ data:
   release: "Public archive images"
   usage_rules: "Public data"
 known_check:
-  date: "2026-12-27"
+  date: "2026-12-30"
   sources:
     - "MPCORB and the MPC Isolated Tracklet File"
+    - "MPC Check Near-Duplicates service (published observations)"
     - "Skydex positions and orbits, including the 559 objects of the GCT survey"
     - "Published lists of Cerati and Giorgi"
-  result: "No match found."
-reported_to: "MPC, 25 to 27 December 2026. Receipts only, no designation yet."
+  result: "Same object as 2014 HJ209 and 2014 HZ210, whose published observations cover five nights between 24 April and 1 May 2014. No published orbit found."
+reported_to: "MPC, 25 to 27 December 2026. The object already had the designations 2014 HJ209 and 2014 HZ210."
 ---
 
 ## Plain-language summary
@@ -119,7 +122,7 @@ SLLTNN27 is an icy body beyond Neptune. It goes around the Sun once while Neptun
 
 ## Introduction
 
-I found SLLTNN27 in old public images from the Dark Energy Camera in Chile. It is one of the [32 candidates](https://skydex.org/decam-archive-32-tnos-landi) in my list. This page adds its motion in the images and its relation to Neptune.
+I found SLLTNN27 in old public images from the Dark Energy Camera in Chile. The search did not know it, but the object was already in the Minor Planet Center database as 2014 HJ209 and 2014 HZ210, with published observations from five nights between 24 April and 1 May 2014. This makes it one of the [rediscovered objects](https://skydex.org/decam-archive-32-tnos-landi) that check my method blindly. The first report belongs to the teams that observed it. This page adds an orbit measured from 2014 to 2022, its motion in the images and its relation to Neptune. The two designations appear to be the same object: my single orbit passes within 0.3 arcsec of both sets of positions.
 
 ## Methods
 
@@ -137,8 +140,10 @@ It was seen in six oppositions, more than any other object in my list.
 
 ## Discussion
 
-- **Still a candidate:** the Minor Planet Center has the positions but has not given a designation.
+- **Orbit not yet official:** the Minor Planet Center has my positions, but has not yet joined them to these designations.
 - **Limits of the test:** 10 orbits sample the uncertainty of the fit but not possible systematic errors in the positions. Ten million years is short compared with the age of the Solar System, so this does not show that the resonance is ancient.
 - **Next test:** new positions in 2027 would extend the 8.1-year record.
+
+**Update, 30 December 2026:** MPC designations added. The first version presented the object as a new candidate. The orbit and the resonance are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.

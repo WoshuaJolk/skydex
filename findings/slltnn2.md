@@ -2,8 +2,8 @@
 id: slltnn2
 name: SLLTNN2
 short_description: "An icy body on a tilted, elongated orbit that goes around twice while Neptune goes around five times"
-claim: "SLLTNN2 is a trans-Neptunian object candidate with a barycentric semi-major axis of 55.34 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 5:2 resonance with Neptune for 10 million years."
-claim_type: new discovery
+claim: "SLLTNN2 (2014 HF209), a rediscovered trans-Neptunian object, has an orbit measured from 2014 to 2022, with a barycentric semi-major axis of 55.34 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 5:2 resonance with Neptune for 10 million years."
+claim_type: recovery
 status: candidate
 kind: trans-neptunian-object
 uat:
@@ -18,6 +18,7 @@ coords:
   epoch_mjd: 56772.286843
 identifiers:
   - "SLLTNN2 (MPC trkSub)"
+  - "2014 HF209 (MPC designation)"
 images:
   fov_arcsec: 30
   scale_label: '30" across, north up, east left. Same patch of sky in every image'
@@ -45,8 +46,8 @@ summary_rows:
     value: "19 positions on 10 nights, 2014 to 2022"
     dim: "5 oppositions · median mag 23.7"
   - label: MPC
-    value: "submitted, no designation yet"
-    dim: "25 to 27 December 2026"
+    value: "2014 HF209"
+    dim: "my positions sent 25 to 27 December 2026"
 viewer_data:
   export_pill: "SLLTNN2 · 5:2 resonance · archival DECam"
   el:
@@ -98,13 +99,14 @@ data:
   release: "Public archive images"
   usage_rules: "Public data"
 known_check:
-  date: "2026-12-27"
+  date: "2026-12-30"
   sources:
     - "MPCORB and the MPC Isolated Tracklet File"
+    - "MPC Check Near-Duplicates service (published observations)"
     - "Skydex positions and orbits, including the 559 objects of the GCT survey"
     - "Published lists of Cerati and Giorgi"
-  result: "No match found."
-reported_to: "MPC, 25 to 27 December 2026. Receipts only, no designation yet."
+  result: "Same object as 2014 HF209, whose published observations cover two nights, 30 April and 1 May 2014. No published orbit found."
+reported_to: "MPC, 25 to 27 December 2026. The object already had the designation 2014 HF209."
 ---
 
 ## Plain-language summary
@@ -113,7 +115,7 @@ SLLTNN2 is an icy body on an elongated orbit tilted by 27 degrees. It goes aroun
 
 ## Introduction
 
-I found SLLTNN2 in old public images from the Dark Energy Camera in Chile. It is one of the [32 candidates](https://skydex.org/decam-archive-32-tnos-landi) in my list. This page adds its motion in the images and its relation to Neptune.
+I found SLLTNN2 in old public images from the Dark Energy Camera in Chile. The search did not know it, but the object was already in the Minor Planet Center database as 2014 HF209, with published observations from two nights, 30 April and 1 May 2014. This makes it one of the [rediscovered objects](https://skydex.org/decam-archive-32-tnos-landi) that check my method blindly. The first report belongs to the team that observed it. This page adds an orbit measured from 2014 to 2022, its motion in the images and its relation to Neptune.
 
 ## Methods
 
@@ -131,8 +133,10 @@ The orbit is tilted by 26.9° and takes the object from 34.7 au out to about 76 
 
 ## Discussion
 
-- **Still a candidate:** the Minor Planet Center has the positions but has not given a designation.
+- **Orbit not yet official:** the Minor Planet Center has my positions, but has not yet joined them to this designation.
 - **Limits of the test:** 10 orbits sample the uncertainty of the fit but not possible systematic errors in the positions. Ten million years is short compared with the age of the Solar System, so this does not show that the resonance is ancient.
 - **Next test:** new positions in 2027 would extend the 8.1-year record.
+
+**Update, 30 December 2026:** MPC designation added. The first version presented the object as a new candidate. The orbit and the resonance are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
