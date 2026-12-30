@@ -1,0 +1,11 @@
+TIC 61024636: 68 brightness visits (scatter 1.0 mmag, faintest [ 2.1  2.9 68.7]), 28 speeds, scatter 1.30 km/s, typical error 1.22, reduced chi2 1.01
+   P   36.257  K 0.24+-0.29 km/s -> mass below about 17 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   50.069  K 0.65+-0.32 km/s -> mass below about 28 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   52.572  K -0.51+-0.32 km/s -> mass below about 17 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   58.414  K -0.13+-0.33 km/s -> mass below about 18 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   61.850  K -0.25+-0.35 km/s -> mass below about 19 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   70.096  K 0.27+-0.36 km/s -> mass below about 26 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   80.881  K 0.22+-0.38 km/s -> mass below about 28 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P   87.621  K -0.29+-0.36 km/s -> mass below about 22 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P  105.145  K 0.44+-0.36 km/s -> mass below about 34 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []
+   P  116.827  K 0.35+-0.34 km/s -> mass below about 32 Jupiters (3 sigma, circular) | visits in the dip (time, hours from middle, mmag; expected 16): []

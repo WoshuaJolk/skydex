@@ -1,0 +1,33 @@
+{
+ "tess": {
+  "mid_dip_bjd_tdb": 2459054.309,
+  "length_hours": 5.3,
+  "depth_mmag": 15.2,
+  "depth_percent": 1.39,
+  "depth_error_percent_from_scatter": 0.022
+ },
+ "hatpi_EPD": {
+  "points": 42,
+  "mid_dip_bjd_tdb": 2460105.768,
+  "times_allowed_2_sigma_white_noise": [
+   2460105.756,
+   2460105.778
+  ],
+  "depth_mmag": 14.2,
+  "scatter_mmag": 3.9,
+  "no_dip_fits_worse_by_chi2": 323.0
+ },
+ "hatpi_TFA": {
+  "points": 42,
+  "mid_dip_bjd_tdb": 2460105.768,
+  "times_allowed_2_sigma_white_noise": [
+   2460105.756,
+   2460105.778
+  ],
+  "depth_mmag": 10.7,
+  "scatter_mmag": 3.1,
+  "no_dip_fits_worse_by_chi2": 295.3
+ },
+ "days_between_the_dips": 1051.447,
+ "radius_earth_for_a_star_of_0.986_suns": 12.7
+}
