@@ -1,0 +1,4 @@
+line,rest_wavelength_A,found_at_A,error_A,redshift,width_km_s,error_km_s,strength,error_strength
+C IV,1549.06,4315.0,1.6,1.7855,4270,579,740.8,29.1
+C III],1908.73,5308.7,1.5,1.7813,6450,420,531.2,79.9
+Mg II,2798.75,7791.1,1.0,1.7838,3805,176,430.7,19.3

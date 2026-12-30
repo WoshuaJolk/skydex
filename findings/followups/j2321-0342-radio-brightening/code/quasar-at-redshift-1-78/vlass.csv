@@ -1,0 +1,5 @@
+pass,day,noise_mJy,peak_raw_mJy,peak_neighbors_middle,peak_neighbors_scatter,peak_scaled_mJy,peak_error_mJy,whole_raw_mJy,whole_neighbors_middle,whole_neighbors_scatter,whole_scaled_mJy,whole_error_mJy
+1.1,2017-09-24,0.145,27.93,1.000,0.000,27.93,1.40,28.49,1.000,0.000,28.49,1.43
+2.1,2020-08-15,0.188,23.63,1.028,0.117,22.99,2.70,24.97,1.060,0.087,23.55,2.07
+3.1,2023-01-22,0.153,14.23,1.044,0.065,13.63,0.90,14.82,1.026,0.026,14.44,0.74
+4.1,2025-10-06,0.175,26.88,1.038,0.098,25.89,2.55,27.93,1.072,0.016,26.06,1.31
