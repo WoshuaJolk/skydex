@@ -1,0 +1,6 @@
+pair_id,sep_au,ma01_margin,accel_snr,status
+SEXT-3 (WDS 21179+2630 AB),960.0,12.83,55.93,Primary Candidate (3+3)
+SEXT-2 (MSC 15357-5258),550.0,1.82,3.2,Known MSC / Prior Listing
+SEXT-4 (TYC 7188-1606-1),6451.0,1.7,4.1,Known MSC / Prior Listing
+SEXT-5,8770.0,0.96,15.5,Rejected (Unstable)
+SEXT-1,391.0,0.01,2.7,Rejected (Unstable)
