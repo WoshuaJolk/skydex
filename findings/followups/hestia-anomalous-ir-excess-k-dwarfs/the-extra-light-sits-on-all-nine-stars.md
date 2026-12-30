@@ -18,7 +18,7 @@ evidence:
   - label: "Test: made-up galaxies"
     value: "180 within 2 arcseconds of ordinary stars: 88 in 100 seen beside the star, 11 taken for on the star, nearly all of them set closer than 0.8 arcseconds"
   - label: "Test: Hephaistos D"
-    value: "We find the light 0.69 arcseconds east and 0.90 north of the star (error 0.46). Webb's galaxy stands 0.66 east and 0.91 north (Zackrisson and others 2026, arXiv 2607.09460)"
+    value: "The 12-micrometer center (0.69 arcseconds east, 0.90 north, error 0.46, against the star's place of 2010) lies on the side of Webb's galaxy (0.21 east, 0.59 north in that year; Zackrisson and others 2026, arXiv 2607.09460), 1.2 errors from it. By its own limits the program answers 'can't tell' here, and not 'on the star'. Corrected: the first version compared our place of 2010 with the galaxy's place of 2025, and the star has moved in between"
   - label: Earlier work on these stars
     value: "Share of the 12-micrometer light that falls on the star. Ricardo Pinho's table (tractor_fstar_w3): 1.00 for Hestia-2, 0.998 for 1768914166695591296, 0.97 for 4404112795931977984, 0.96 for 1227155036451758208, 0.94 for 6308812594204740352. The D1 note's table (frac_W3_on_star): 1.03 to 1.18 for the nine, and 1 is all of it"
   - label: Earlier work on the method

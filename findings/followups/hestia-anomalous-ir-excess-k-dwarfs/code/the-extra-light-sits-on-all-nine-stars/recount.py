@@ -42,8 +42,11 @@ for g, Q in G.items():
     print('  %-4s made-up galaxies that came out as near as the group\'s farthest star (%.2f): %d of %d' % (g, top, s, len(L)))
 print('  so counted another way, %.2f chance objects are expected to look as near as the nine do' % other)
 D = Counter(r['answer'] for r in read('disks.csv')); print('  stars with known disks:', dict(D), 'and %d lost at the edge of its picture' % (40 - sum(D.values())))
-h = next(r for r in read('hephaistos.csv') if r['name'] == 'Hephaistos D'); star, galaxy = (351.9636514, 5.1072079), (351.9638354, 5.1074602)       # Webb, 10 micrometers: Zackrisson and others 2026 (arXiv 2607.09460), table A1
-print('  Hephaistos D: %s east, %s north, error %s; Webb\'s galaxy %.2f east, %.2f north' % (h['east'], h['north'], h['error'], 3600 * (galaxy[0] - star[0]) * math.cos(math.radians(star[1])), 3600 * (galaxy[1] - star[1])))
+h = next(r for r in read('hephaistos.csv') if r['name'] == 'Hephaistos D'); galaxy = (351.9638354, 5.1074602)       # Webb, 10 micrometers: Zackrisson and others 2026 (arXiv 2607.09460), table A1
+# The star moves, so its place is taken for 2010.4, the year of WISE's pictures (Gaia DR3: place of 2016, motion in milliarcseconds a year). The first version of this file took the star's place of 2025
+star = (351.9637283640838, 5.107261950673839); motion = (-30.6737, -21.6114); years = 2010.4 - 2016; c = math.cos(math.radians(star[1])); star = (star[0] + motion[0] * years / 3.6e6 / c, star[1] + motion[1] * years / 3.6e6)
+east, north = 3600 * (galaxy[0] - star[0]) * c, 3600 * (galaxy[1] - star[1]); apart = math.hypot(float(h['east']) - east, float(h['north']) - north)
+print('  Hephaistos D: %s east, %s north, error %s; Webb\'s galaxy in 2010 %.2f east, %.2f north; %.2f apart = %.1f errors' % (h['east'], h['north'], h['error'], east, north, apart, apart / float(h['error'])))
 print('  measured again (again.csv):')
 apart = []
 for r in read('again.csv'):
