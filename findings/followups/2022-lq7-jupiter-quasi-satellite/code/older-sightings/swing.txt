@@ -1,0 +1,13 @@
+copies 200 | unbroken swing through Jupiter's longitude for (years): least 3910, middle 8345, most 9982
+began less than 4,250 years away: 36 | lasts to the end of the run: 84
+of 101 copies whose beginning is seen, turned only between 50 and 100 degrees behind Jupiter before it: 83 | ahead of it: 8
+3910 years; the turns next to that (degrees from Jupiter): [-61, -83, -65, -84, -67]
+4200 years; the turns next to that (degrees from Jupiter): [-62, -83, -68, -84, -70]
+4438 years; the turns next to that (degrees from Jupiter): [-70, -82, -72, -83, -73]
+5240 years; the turns next to that (degrees from Jupiter): [-64, -75, -70, -78, -72]
+5680 years; the turns next to that (degrees from Jupiter): [-65, -84, -71, -86, -73]
+8354 years; the turns next to that (degrees from Jupiter): [-56, -90, -58, -90, -60]
+9794 years; the turns next to that (degrees from Jupiter): []
+9892 years; the turns next to that (degrees from Jupiter): []
+9920 years; the turns next to that (degrees from Jupiter): []
+9954 years; the turns next to that (degrees from Jupiter): []

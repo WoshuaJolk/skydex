@@ -1,0 +1,11 @@
+stars used 243, typical distance from the list 0.044 east 0.018 north arcseconds
+the light: 7.4 times the noise in the smoothed picture
+stars are 0.69 arcseconds wide
+pixels left out (dead column): 38 of 361
+a point                     chi-square 163 for 323 pixels, light 10.2 times its error, magnitude r 23.20, place 0.05 east 0.04 north of the listed one, error 0.04
+the foretold motion         chi-square 150 for 323 pixels, light 10.8 times its error, magnitude r 22.88, place 0.08 east 0.02 north of the listed one, error 0.06
+the same length across it   chi-square 171 for 323 pixels, light 9.8 times its error, magnitude r 22.99, place -0.01 east 0.05 north of the listed one, error 0.04
+half the motion             chi-square 157 for 323 pixels, light 10.4 times its error, magnitude r 23.09, place 0.05 east 0.03 north of the listed one, error 0.04
+one and a half times        chi-square 153 for 323 pixels, light 10.7 times its error, magnitude r 22.72, place 0.11 east 0.01 north of the listed one, error 0.07
+twice the motion            chi-square 165 for 323 pixels, light 10.1 times its error, magnitude r 22.63, place 0.11 east 0.02 north of the listed one, error 0.10
+chi-square by direction (degrees from north to east): 0: 170, 15: 171, 30: 171, 45: 168, 60: 163, 75: 157, 90: 152, 105: 149, 120: 149, 135: 153, 150: 158, 165: 165

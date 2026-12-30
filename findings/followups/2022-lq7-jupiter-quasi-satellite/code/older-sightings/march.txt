@@ -1,0 +1,18 @@
+27 March 2021, a trail of 0.86 arcseconds
+
+place foretold with the light of 2 May: 200.097435 -29.376538, search area 0.9 by 0.5 arcseconds to each side
+light exactly there: 4.5 times the noise; strongest in the search area: 4.7, 0.01 east -0.25 north of the place, i 23.04
+random places without a star: 30231; as strong exactly there: 27; as strong in the same search area: 92; 4 times the noise or more: 122
+strongest light within 3 arcseconds on 6 June 2015: 2.8 and 2.2 times the noise
+a light of five times the noise has i 23.0. Planted lights that reach 4 times the noise:
+  i 22.8: 97 of 100
+  i 23.0: 82 of 100
+  i 23.2: 53 of 100
+  i 23.4: 30 of 100
+  i 23.6: 14 of 100
+  i 23.8: 7 of 100
+
+place foretold without it: 200.097950 -29.376792, search area 2.2 by 0.5 arcseconds to each side
+light exactly there: -1.4 times the noise; strongest in the search area: 4.7, -1.55 east 0.66 north of the place, i 23.05
+random places without a star: 30231; as strong exactly there: 27416; as strong in the same search area: 190; 4 times the noise or more: 263
+strongest light within 3 arcseconds on 6 June 2015: 2.7 and 2.2 times the noise

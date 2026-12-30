@@ -1,0 +1,6 @@
+orbit of 2022: a 5.205183 for the Sun alone, 5.205066 for the heavier Sun, difference -0.000117, error of a 0.000117, speed too high by 2.99 millionths
+orbit of 2022, as on the page              | copies 200, quasi-satellites now 200 | years back (least, 5, 50, 95 in 100, most): 3975 4055 5478 10000 10000 | ahead: 9885 9975 9975 9976 9977
+orbit of 2022, one mass                    | copies 200, quasi-satellites now 200 | years back (least, 5, 50, 95 in 100, most): 3960 4252 5469 10000 10000 | ahead: 9975 9975 9975 9975 9977
+new orbit, as on the page                  | copies 200, quasi-satellites now 200 | years back (least, 5, 50, 95 in 100, most): 5475 5476 5477 5478 5478 | ahead: 9976 9976 9976 9976 9976
+new orbit, one mass                        | copies 200, quasi-satellites now 200 | years back (least, 5, 50, 95 in 100, most): 4260 4261 4261 4261 4262 | ahead: 9975 9975 9975 9975 9975
+new orbit, inner planets as own bodies     | copies 40, quasi-satellites now 40 | years back (least, 5, 50, 95 in 100, most): 3911 3975 8836 10000 10000 | ahead: 9978 9978 9978 9978 9978

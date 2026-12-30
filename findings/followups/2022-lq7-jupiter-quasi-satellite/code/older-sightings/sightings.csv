@@ -1,0 +1,3 @@
+utc_middle_of_exposure,julian_day_utc,ra_deg_j2000,dec_deg_j2000,error_arcsec,telescope,file,program,filter,exposure_s,magnitude,strength_in_errors,note
+2011-10-24T14:06:58,2455859.08817,53.691269,44.821520,0.06,CFHT MegaCam,"1421454p, chip 25 of the file",11BC21,r,150,22.9,10 to 11,place solved with Pan-STARRS stars
+2021-05-02T04:11:59,2459336.674993,193.516526,-28.241672,0.15,Blanco DECam,"c4d_210502_040951, chip S12",2021A-0149,i,256,22.8 to 23.6,5 to 7,weaker and only probably the asteroid

@@ -1,0 +1,8 @@
+all         pictures 14 | at the foretold place 3.5, 0.2 east and 0.5 north of it 7.1, best 7.1 at 0.2 east 0.5 north | 6504 random places without a star: scatter 0.97, highest 3.6
+            magnitude (V) of the best light: 23.1
+19 October  pictures  2 | at the foretold place 3.1, 0.2 east and 0.5 north of it 6.6, best 6.6 at 0.2 east 0.5 north | 6504 random places without a star: scatter 0.91, highest 3.1
+the others  pictures 12 | at the foretold place 2.0, 0.2 east and 0.5 north of it 3.6, best 3.6 at 0.3 east 0.5 north | 6504 random places without a star: scatter 1.03, highest 4.8
+night 54    pictures  2 | at the foretold place 3.1, 0.2 east and 0.5 north of it 6.6, best 6.6 at 0.2 east 0.5 north | 6504 random places without a star: scatter 0.91, highest 3.1
+night 62    pictures  2 | at the foretold place 0.7, 0.2 east and 0.5 north of it 0.6, best 1.2 at 0.6 east 1.0 north | 6504 random places without a star: scatter 1.01, highest 4.4
+night 74    pictures  8 | at the foretold place 0.8, 0.2 east and 0.5 north of it 2.6, best 2.7 at 0.4 east 0.5 north | 6504 random places without a star: scatter 1.05, highest 4.4
+night 111   pictures  2 | at the foretold place 2.1, 0.2 east and 0.5 north of it 2.4, best 2.8 at 0.2 east 0.2 north | 6504 random places without a star: scatter 0.88, highest 3.2

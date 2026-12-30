@@ -1,0 +1,6 @@
+with both, A | copies 100 | angle from Jupiter in the last 300 years: -46 to 45 degrees, every copy passes Jupiter's longitude at least 3 times
+  began less than 4,250 years ago: 32 (least 3748), earlier within the run: 27, still in the state 10,000 years ago: 41, middle 8438
+  before that: {'behind Jupiter': 53, 'ahead of Jupiter': 6, 'other': 0}
+without 2021, A | copies 100 | angle from Jupiter in the last 300 years: -46 to 45 degrees, every copy passes Jupiter's longitude at least 3 times
+  began less than 4,250 years ago: 63 (least 3744), earlier within the run: 13, still in the state 10,000 years ago: 24, middle 3884
+  before that: {'behind Jupiter': 73, 'ahead of Jupiter': 2, 'other': 1}

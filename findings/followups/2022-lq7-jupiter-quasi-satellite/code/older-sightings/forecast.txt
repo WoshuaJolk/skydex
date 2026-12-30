@@ -1,0 +1,38 @@
+weighting A
+places of 2022 alone: a 5.2049789, error 0.0000845, chi-square 75.7 for 104 numbers less six
+   24 October 2011: found minus foretold -6.24 along the line on which it is expected (error 60.60), -0.26 across that line (0.14), the line runs toward position angle 79
+      the same along the motion -5.76 (56.89), across it -2.40 (20.88) | moves 23.7 arcseconds an hour toward position angle 279 | chi-square of the offset with 0.15 arcseconds for the place itself: 1.7
+with 2011, allowed error 0.30: a 5.2049874, error 0.0000016, chi-square 76.4 for 106 numbers less six
+   2 May 2021: found minus foretold 2.08 along the line on which it is expected (error 0.99), 0.33 across that line (0.11), the line runs toward position angle 123
+      the same along the motion 2.11 (0.97), across it -0.08 (0.22) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 7.4
+with 2011, allowed error 0.05: a 5.2049863, error 0.0000014, chi-square 78.9 for 106 numbers less six
+   2 May 2021: found minus foretold 2.95 along the line on which it is expected (error 0.83), 0.00 across that line (0.05), the line runs toward position angle 120
+      the same along the motion 2.93 (0.82), across it -0.37 (0.12) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 12.2
+with both, allowed errors 0.30: a 5.2049903, error 0.0000007, chi-square 81.5 for 108 numbers less six
+   left over: 2011 -0.06 east 0.32 north, 2021 -0.30 east -0.14 north
+
+weighting B
+places of 2022 alone: a 5.2049184, error 0.0002669, chi-square 18.0 for 104 numbers less six
+   24 October 2011: found minus foretold -49.64 along the line on which it is expected (error 191.48), -0.20 across that line (0.45), the line runs toward position angle 78
+      the same along the motion -46.53 (179.75), across it -17.29 (66.00) | moves 23.7 arcseconds an hour toward position angle 279 | chi-square of the offset with 0.15 arcseconds for the place itself: 0.2
+with 2011, allowed error 0.30: a 5.2049868, error 0.0000047, chi-square 18.2 for 106 numbers less six
+   2 May 2021: found minus foretold 2.54 along the line on which it is expected (error 2.88), 0.10 across that line (0.26), the line runs toward position angle 121
+      the same along the motion 2.53 (2.85), across it -0.27 (0.49) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 0.9
+with 2011, allowed error 0.05: a 5.2049864, error 0.0000045, chi-square 18.3 for 106 numbers less six
+   2 May 2021: found minus foretold 2.81 along the line on which it is expected (error 2.66), -0.06 across that line (0.09), the line runs toward position angle 119
+      the same along the motion 2.79 (2.64), across it -0.37 (0.31) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 1.2
+with both, allowed errors 0.30: a 5.2049908, error 0.0000014, chi-square 19.0 for 108 numbers less six
+   left over: 2011 -0.02 east 0.11 north, 2021 -0.05 east -0.03 north
+
+weighting C
+places of 2022 alone: a 5.2049917, error 0.0000572, chi-square 112.1 for 104 numbers less six
+   24 October 2011: found minus foretold 2.79 along the line on which it is expected (error 40.96), -0.29 across that line (0.10), the line runs toward position angle 79
+      the same along the motion 2.72 (38.45), across it 0.69 (14.11) | moves 23.7 arcseconds an hour toward position angle 279 | chi-square of the offset with 0.15 arcseconds for the place itself: 2.6
+with 2011, allowed error 0.30: a 5.2049876, error 0.0000011, chi-square 112.9 for 106 numbers less six
+   2 May 2021: found minus foretold 1.93 along the line on which it is expected (error 0.68), 0.37 across that line (0.08), the line runs toward position angle 124
+      the same along the motion 1.96 (0.66), across it -0.02 (0.15) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 12.4
+with 2011, allowed error 0.05: a 5.2049865, error 0.0000009, chi-square 119.2 for 106 numbers less six
+   2 May 2021: found minus foretold 2.85 along the line on which it is expected (error 0.57), 0.06 across that line (0.05), the line runs toward position angle 120
+      the same along the motion 2.83 (0.57), across it -0.33 (0.09) | moves 24.6 arcseconds an hour toward position angle 293 | chi-square of the offset with 0.15 arcseconds for the place itself: 23.4
+with both, allowed errors 0.30: a 5.2049901, error 0.0000007, chi-square 121.1 for 108 numbers less six
+   left over: 2011 -0.06 east 0.37 north, 2021 -0.45 east -0.11 north

@@ -1,0 +1,8 @@
+orbit.json, Mercury as a body of its own
+copies 40 | unbroken swing through Jupiter's longitude for (years): least 3912, middle 8850, most 9978
+began less than 4,250 years away: 5 | lasts to the end of the run: 17
+of 20 copies whose beginning is seen, turned only between 50 and 100 degrees behind Jupiter before it: 17 | ahead of it: 2
+orbit-without-2021.json, Mercury as a body of its own
+copies 40 | unbroken swing through Jupiter's longitude for (years): least 3704, middle 3958, most 9962
+began less than 4,250 years away: 25 | lasts to the end of the run: 12
+of 28 copies whose beginning is seen, turned only between 50 and 100 degrees behind Jupiter before it: 27 | ahead of it: 0

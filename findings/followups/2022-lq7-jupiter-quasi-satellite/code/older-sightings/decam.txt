@@ -1,0 +1,10 @@
+simple filter, a point:                   4.9 times the noise, magnitude i 23.66
+simple filter, the foretold motion:       4.9 times the noise, magnitude i 23.27
+simple filter, the same length across it: 5.6 times the noise, magnitude i 23.13
+fit in a box of 13 pixels, ground of degree 0 | point: fits better by 33 than no light, 5.7 errors, i 23.58 | along: fits better by 40 than no light, 6.4 errors, i 23.07 | across: fits better by 23 than no light, 4.8 errors, i 23.37
+fit in a box of 13 pixels, ground of degree 1 | point: fits better by 32 than no light, 5.7 errors, i 23.58 | along: fits better by 35 than no light, 5.9 errors, i 23.14 | across: fits better by 21 than no light, 4.6 errors, i 23.41
+fit in a box of 15 pixels, ground of degree 1 | point: fits better by 30 than no light, 5.4 errors, i 23.66 | along: fits better by 30 than no light, 5.5 errors, i 23.29 | across: fits better by 18 than no light, 4.2 errors, i 23.58
+fit in a box of 19 pixels, ground of degree 2 | point: fits better by 39 than no light, 6.3 errors, i 23.41 | along: fits better by 55 than no light, 7.4 errors, i 22.82 | across: fits better by 24 than no light, 4.9 errors, i 23.26
+fit in a box of 19 pixels, ground of degree 3 | point: fits better by 42 than no light, 6.5 errors, i 23.37 | along: fits better by 54 than no light, 7.3 errors, i 22.82 | across: fits better by 26 than no light, 5.1 errors, i 23.19
+the same place in 2025: -1.7 times the noise, a light of five times the noise would have i 23.8
+chance: 31 lights of 4.5 times the noise or more in 2021 have nothing in 2025, in 408360 square arcseconds. Within 3 arcseconds of a given place one expects 0.0021
