@@ -1,0 +1,12 @@
+iras,ra,dec,l,b,jy_12_1983,jy_25_1983,class,wise_lists_share_2010,akari_9_share_2006,msx_share_1996,picture_2010_share,picture_2010_jy,hole_in_picture,map_1983_share,map_1983_error,label,what_it_is
+18315-2628,278.66536,-26.43437,7.43,-8.32,22.600,8.090,A,0.00,0.00,0.00,0.00,0.05,0.00,0.70,0.02,known change,"V4077 Sagittarii, nova of October 1982"
+F17577+0422,270.06368,4.36881,30.99,13.37,3.730,1.890,A,0.08,0.15,0.00,0.08,0.30,0.00,0.95,0.03,known change,"66 Ophiuchi, hot star that lost its gas disk"
+F17553+0438,269.45357,4.64558,30.97,14.04,1.040,0.247,A,0.01,0.00,0.00,0.00,0.00,0.00,0.76,0.07,moved,"Barnard's Star, moved out of its old place"
+18262-2517,277.34042,-25.25657,7.95,-6.73,0.893,0.379,A,0.11,0.18,0.00,0.16,0.14,0.00,0.92,0.28,known kind of change,"V4031 Sagittarii (HD 170235), hot star with a gas disk that comes and goes"
+08001-2604,120.54800,-26.21873,244.13,2.36,11.600,4.040,B,0.00,0.00,0.00,0.03,0.30,0.00,0.57,0.02,fault of the list,"two bright stars 65 and 130 arcseconds away, taken for one"
+15102-6640,228.67731,-66.85841,316.35,-7.80,5.580,6.110,B,0.20,0.36,0.00,0.25,1.42,0.00,0.85,0.02,swinging star in a low,red giant with a period of 499 days (Gaia DR4)
+19009-0105,285.89409,-1.02499,33.40,-3.17,5.260,4.820,B,0.24,0.49,0.71,0.23,1.20,0.00,0.73,0.03,swinging star in a low,Mira OGLE-GD-LPV-023906
+18323-1538,278.80821,-15.60409,17.21,-3.56,4.010,1.440,B,0.23,0.36,0.68,0.23,0.93,0.00,0.60,0.14,known kind of change,"C* 2610, soot star (R Coronae Borealis kind)"
+18176-0114,275.06047,-1.21561,28.27,6.38,2.770,1.700,B,0.20,0.31,0.00,0.25,0.69,0.00,0.52,0.06,swinging star in a low,Mira NSVS J1820144-011259
+17535-1631,269.10712,-16.53054,11.95,4.19,1.690,0.689,B,0.21,0.28,0.25,0.30,0.50,0.00,1.42,0.23,doubtful,two-star system; the light left over in the map of 1983 belongs to a neighbor 120 arcseconds away
+F06436-3053,101.37906,-30.94933,240.50,-14.73,0.694,0.326,B,0.22,0.43,0.00,0.21,0.14,0.00,0.59,0.11,known kind of change,"HP Canis Majoris (HR 2501), hot star with outbursts of its gas disk; its visible light varies, too"

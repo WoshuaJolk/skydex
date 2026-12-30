@@ -1,0 +1,14 @@
+set,what_it_was,role,early,error,late,error,ratio,word,early_25,error_25,late_25,error_25,anything_odd
+A,V4077 Sagittarii (nova of 1982),surely changes,18.119,0.730,1.911,0.113,0.11,faded,6.106,0.520,0.705,0.123,"early crossings scatter by 9 in 100, more than their errors"
+B,IRAS 18372-1426,"told, not scored",2.947,0.055,2.283,0.078,0.77,steady,,,,,"late a quarter weaker than early (7 errors), still inside 35 in 100"
+C,"empty place, planted light 2.5 then 0 Jy",surely changes,2.690,0.069,-0.053,0.047,-0.02,faded,0.019,0.070,0.019,0.101,"nothing at 25 micrometers, early or late"
+D,IRAS 18422-1312,"told, not scored",1.738,0.044,3.365,0.357,1.94,other,,,,,"brighter late, but only about twice; the three late crossings differ (2.8 to 4.1)"
+E,empty place 12 arcmin west,steady,0.119,0.085,0.039,0.045,,nothing,,,,,"one crossing of day 11 has a narrow spike of 0.46, the other two of that day have none"
+F,IRAS 18422-1344,steady,2.768,0.195,2.616,0.089,0.94,steady,,,,,
+G,IRAS 18369-1357,steady,2.447,0.226,2.010,0.042,0.82,steady,,,,,
+H,"IRAS 19009-0105 (Mira, in class B)",surely changes,1.535,0.049,5.696,0.193,3.71,risen,1.994,0.120,4.577,0.183,"late crossings fall into two groups, 5.3 and 7.7, by detector"
+J,"empty place, planted light 3.0 then 0.6 Jy",surely changes,3.200,0.066,0.839,0.119,0.26,faded,-0.011,0.049,-0.026,0.109,"nothing at 25 micrometers, early or late"
+K,"IRAS 18176-0114 (Mira, in class B)","told, not scored",2.247,0.067,0.909,0.137,0.40,other,,,,,"weaker late, but only 2.5 times"
+L,IRAS 18407-1400 (the candidate),the candidate,2.424,0.152,0.605,0.112,0.25,faded,0.750,0.073,0.437,0.149,only two late crossings
+M,IRAS 18405-1349,steady,4.400,0.089,5.159,0.549,1.17,steady,,,,,"one of three late crossings is 5.8, the others 4.4 and 4.0"
+N,"empty place, planted steady light 2.0 Jy",steady,2.162,0.052,1.979,0.108,0.92,steady,,,,,nothing at 25 micrometers
