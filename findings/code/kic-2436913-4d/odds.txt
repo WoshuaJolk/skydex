@@ -1,0 +1,2 @@
+KIC 2436913 star radius 1.16 depth x1.0 | 30 runs | not a planet on this star 0.065 (95% 0.056-0.074; quarters of the runs 0.063 0.073 0.058 0.066) | no planet at all 0.014 (95% up to 0.018) | TP 0.693 PTP 0.185 DTP 0.057 STP 0.046 SEB 0.006 BEB 0.005 BTP 0.004
+KIC 2436913 star radius 0.95 depth x1.0 | 15 runs | not a planet on this star 0.071 (95% 0.059-0.086; quarters of the runs 0.064 0.068 0.081 0.076) | no planet at all 0.018 (95% up to 0.034) | TP 0.637 PTP 0.230 DTP 0.061 STP 0.049 EBx2P 0.007 BEB 0.005 SEB 0.005 BTP 0.004

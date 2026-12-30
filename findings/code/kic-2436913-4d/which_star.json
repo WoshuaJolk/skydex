@@ -1,0 +1,235 @@
+{
+ "dips": 283,
+ "loss_ppm": [
+  3719,
+  154
+ ],
+ "scatter_of_single_images": 0.998,
+ "fainter_than_average": 244,
+ "odd_ppm": [
+  3444,
+  219
+ ],
+ "even_ppm": [
+  3986,
+  216
+ ],
+ "half_an_orbit_later_ppm": [
+  196,
+  153
+ ],
+ "by_position_on_the_detector_ppm": {
+  "season 0": [
+   3506,
+   317
+  ],
+  "season 1": [
+   4134,
+   269
+  ],
+  "season 2": [
+   3483,
+   292
+  ],
+  "season 3": [
+   3589,
+   388
+  ]
+ },
+ "by_quarter_ppm": {
+  "1": [
+   1271,
+   1025
+  ],
+  "2": [
+   4222,
+   555
+  ],
+  "3": [
+   3433,
+   784
+  ],
+  "4": [
+   3019,
+   592
+  ],
+  "5": [
+   4110,
+   548
+  ],
+  "6": [
+   4673,
+   585
+  ],
+  "7": [
+   3443,
+   857
+  ],
+  "8": [
+   3350,
+   636
+  ],
+  "9": [
+   4163,
+   501
+  ],
+  "10": [
+   2184,
+   592
+  ],
+  "11": [
+   2925,
+   787
+  ],
+  "12": [
+   4198,
+   758
+  ],
+  "13": [
+   3509,
+   549
+  ],
+  "14": [
+   2685,
+   606
+  ],
+  "15": [
+   4342,
+   702
+  ],
+  "16": [
+   3706,
+   591
+  ],
+  "17": [
+   6245,
+   666
+  ]
+ },
+ "stars": [
+  {
+   "sep": 0.0,
+   "G": 18.07,
+   "own_dip_percent": 0.372,
+   "sigma": 24.1,
+   "chi2_worse": 0.0
+  },
+  {
+   "sep": 4.0,
+   "G": 17.54,
+   "own_dip_percent": 0.11,
+   "sigma": 12.4,
+   "chi2_worse": 428.1
+  },
+  {
+   "sep": 4.8,
+   "G": 17.98,
+   "own_dip_percent": 0.061,
+   "sigma": 4.9,
+   "chi2_worse": 559.1
+  },
+  {
+   "sep": 14.4,
+   "G": 18.03,
+   "own_dip_percent": 0.023,
+   "sigma": 1.8,
+   "chi2_worse": 579.6
+  },
+  {
+   "sep": 8.5,
+   "G": 17.72,
+   "own_dip_percent": 0.01,
+   "sigma": 1.1,
+   "chi2_worse": 581.7
+  },
+  {
+   "sep": 11.6,
+   "G": 18.67,
+   "own_dip_percent": 0.025,
+   "sigma": 1.0,
+   "chi2_worse": 581.8
+  },
+  {
+   "sep": 9.3,
+   "G": 17.16,
+   "own_dip_percent": 0.003,
+   "sigma": 0.6,
+   "chi2_worse": 582.6
+  },
+  {
+   "sep": 15.5,
+   "G": 18.85,
+   "own_dip_percent": 0.014,
+   "sigma": 0.5,
+   "chi2_worse": 582.7
+  },
+  {
+   "sep": 15.2,
+   "G": 17.17,
+   "own_dip_percent": 0.003,
+   "sigma": 0.4,
+   "chi2_worse": 582.7
+  },
+  {
+   "sep": 13.1,
+   "G": 17.97,
+   "own_dip_percent": -0.011,
+   "sigma": 0.0,
+   "chi2_worse": 582.9
+  },
+  {
+   "sep": 14.0,
+   "G": 18.18,
+   "own_dip_percent": -0.031,
+   "sigma": 0.0,
+   "chi2_worse": 582.9
+  },
+  {
+   "sep": 7.5,
+   "G": 18.23,
+   "own_dip_percent": -0.007,
+   "sigma": 0.0,
+   "chi2_worse": 582.9
+  }
+ ],
+ "free_place": {
+  "east": -0.25,
+  "north": 0.0,
+  "chi2_better_than_target": 6.1
+ },
+ "quarters_drawn_again": {
+  "east": [
+   -0.32,
+   0.18
+  ],
+  "north": [
+   0.1,
+   0.18
+  ]
+ },
+ "place_by_season": {
+  "0": [
+   -1.0,
+   1.0
+  ],
+  "1": [
+   -0.25,
+   0.0
+  ],
+  "2": [
+   -0.5,
+   0.0
+  ],
+  "3": [
+   0.0,
+   0.0
+  ]
+ },
+ "check_stars": {
+  "number": 168,
+  "east_median": 0.01,
+  "north_median": 0.0,
+  "east_scatter": 0.12,
+  "north_scatter": 0.04
+ }
+}

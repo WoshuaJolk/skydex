@@ -1,0 +1,26 @@
+KIC 2436913 quarters used [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+per quarter, loss on the target alone (ppm): 1:1460+-1077 2:4546+-778 3:2637+-870 4:2974+-506 5:3066+-527 6:5256+-776 7:2452+-922 8:2253+-599 9:3378+-512 10:3359+-741 11:4163+-879 12:3040+-591 13:3010+-539 14:3381+-744 15:5367+-815 16:2559+-528 17:3036+-1057
+TRUE DEPTH, brightness from all stars together : 2942+-148 ppm, chi2 23.0 for 16 | image/catalogue 1:1.12 2:1.19 3:1.13 4:1.06 5:1.12 6:1.17 7:1.10 8:1.05 9:1.11 10:1.16 11:1.10 12:1.04 13:1.11 14:1.15 15:1.09 16:1.04 17:1.10
+TRUE DEPTH, brightness from target group on its own : 827+-42 ppm, chi2 34.6 for 16 | image/catalogue 1:4.43 2:5.02 3:4.58 4:1.99 5:4.03 6:5.15 7:4.64 8:1.97 9:4.21 10:5.16 11:4.58 12:2.04 13:4.19 14:5.16 15:4.45 16:2.04 17:4.16
+star shapes: 1:(np.float64(0.48), np.float64(1.08), np.float64(0.21), np.float64(-0.33), np.float64(0.21)) 2:(np.float64(0.63), np.float64(1.6), np.float64(0.23), np.float64(-0.2), np.float64(0.01)) 3:(np.float64(0.7), np.float64(1.5), np.float64(0.33), np.float64(-0.1), np.float64(-0.11)) 4:(np.float64(0.39), np.float64(0.9), np.float64(0.47), np.float64(-0.31), np.float64(-0.08))
+each star as the only source (loss in ppm of the target's light; chi2 worse than the best):
+     0.0'' G 18.07  loss   3220+-162  19.8 sigma  worse by 0.0  own dip 0.32%   <- target
+     4.0'' G 17.54  loss   1691+-165  10.3 sigma  worse by 288.5  own dip 0.10%
+     4.8'' G 17.98  loss    733+-161  4.6 sigma  worse by 372.9  own dip 0.07%
+     8.5'' G 17.72  loss    212+-157  1.4 sigma  worse by 391.9  own dip 0.02%
+    14.4'' G 18.03  loss    161+-149  1.1 sigma  worse by 392.6  own dip 0.02%
+    11.6'' G 18.67  loss    119+-167  0.7 sigma  worse by 393.2  own dip 0.02%
+     9.3'' G 17.16  loss     80+-146  0.6 sigma  worse by 393.4  own dip 0.00%
+    15.2'' G 18.49  loss     55+-157  0.3 sigma  worse by 393.6  own dip 0.01%
+    15.5'' G 18.85  loss     42+-136  0.3 sigma  worse by 393.7  own dip 0.01%
+    14.7'' G 18.41  loss    -25+-123  0.0 sigma  worse by 393.7  own dip -0.00%
+     9.5'' G 14.20  loss  -2142+-551  0.0 sigma  worse by 393.7  own dip -0.01%
+    15.2'' G 17.17  loss    -28+-159  0.0 sigma  worse by 393.7  own dip -0.00%
+     7.5'' G 18.23  loss    -51+-231  0.0 sigma  worse by 393.7  own dip -0.01%
+    12.4'' G 17.55  loss   -469+-299  0.0 sigma  worse by 393.7  own dip -0.03%
+    14.0'' G 18.18  loss   -249+-215  0.0 sigma  worse by 393.7  own dip -0.03%
+    13.1'' G 17.97  loss    -43+-129  0.0 sigma  worse by 393.7  own dip -0.00%
+free position: -0.5'' east 0.0'' north, 20.2 sigma, better than the best star by chi2 13.9
+quarters drawn again: east -0.58+-0.23 north 0.14+-0.29
+odd / even dips: ['3035+-224', '3379+-221']
+61 s
