@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode 289
+! name Nancy Grace Roman Space Telescope
+# submitter
+! name M. Salunkhe
+! institution University of Illinois Urbana-Champaign
+# observers
+! name T. Barclay
+# measurers
+! name W. Li
+! name S. Mohammad
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 2.4
+! detector CMO
+# comment
+! line Archival Roman WFI images, Program 1400, public at MAST. Observer is the program PI.
+! line Positions are matched-filter fits to coadded epoch cutouts on Gaia DR3 astrometry.
+! line rmsRA and rmsDec combine the PSF fit error with a 0.030 arcsec systematic floor.
+! line Roman positions are geocentric ICRF vectors from JPL Horizons (-211).
+! line No Skydex, open Skydex pull request, MPC known-object or ITF match as of 2026-12-30.
+! line Equal credit: Wentao Li, Samir Mohammad, Mithil Salunkhe.
+trkSub|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|remarks
+RP3004|CMO|289|ICRF_KM|399|-435923.289|1031766.968|602236.155|2026-12-23T05:29:24.588Z|35.7995191|-3.1986681|0.031|0.031|Gaia3|2 exposures f087; AB 26.86; S/N 6.8
+RP3004|CMO|289|ICRF_KM|399|-454224.121|1030195.500|599839.370|2026-12-23T14:58:44.729Z|35.7963292|-3.1980209|0.032|0.032|Gaia3|1 exposure f146; AB 26.91; S/N 7.3
+RP3004|CMO|289|ICRF_KM|399|-489834.906|1026637.730|594796.929|2026-12-24T09:37:16.995Z|35.7901893|-3.1966915|0.031|0.031|Gaia3|1 exposure f146; AB 26.63; S/N 9.3
+RP3004|CMO|289|ICRF_KM|399|-512734.444|1023986.778|591278.629|2026-12-24T21:45:06.099Z|35.7862593|-3.1957768|0.034|0.034|Gaia3|1 exposure f129; AB 26.87; S/N 4.2
+RP3004|CMO|289|ICRF_KM|399|-548014.168|1019340.237|585428.697|2026-12-25T16:41:14.438Z|35.7802879|-3.1942996|0.032|0.032|Gaia3|1 exposure f129; AB 26.33; S/N 6.5
+RP3004|CMO|289|ICRF_KM|399|-564441.347|1016939.243|582522.248|2026-12-26T01:37:06.789Z|35.7775163|-3.1935700|0.033|0.033|Gaia3|1 exposure f106; AB 26.74; S/N 4.6
+RP3004|CMO|289|ICRF_KM|399|-633420.438|1005218.847|569038.529|2026-12-27T16:01:48.546Z|35.7659615|-3.1902540|0.030|0.030|Gaia3|2 exposures f146; AB 26.57; S/N 13.7

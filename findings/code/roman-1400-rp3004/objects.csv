@@ -1,0 +1,2 @@
+object,internal_id,tile,ra_deg,dec_deg,epoch_mjd_utc,ab_mag,d_best_au,d_lo_95_au,d_hi_95_au,arc_days,n_positions,stack_J,holdback_sn,holdback_max_ctrl_sn,holdback_flux_ratio,holdback_rank,holdback_n_controls,holdback_n_usable
+RP3004,R1400P2-B3-004,T0607,35.7995191,-3.1986681,61397.22875681,26.61,59.91,58.31,61.27,4.439,7,13.79,11.44,2.20,1.094,1,100,2
