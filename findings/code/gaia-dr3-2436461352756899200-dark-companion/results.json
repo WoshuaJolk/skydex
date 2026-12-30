@@ -1,0 +1,223 @@
+{
+  "finding_id": "gaia-dr3-2436461352756899200-dark-companion",
+  "author": "Samuel De Queiroz (@seryn33)",
+  "orcid": "0009-0003-7113-7784",
+  "date": "2026-12-20",
+  "campaign": "Gaia DR3 x DESI DR1 / Multi-band SED & ZTF Dark Companion Hunt",
+  "totals_scanned": {
+    "gaia_channel_a1_sb1": 2693,
+    "gaia_channel_a2_orbital_high_amrf": 954,
+    "clean_shortlist_vetted_ads_simbad_vizier": 55,
+    "known_in_ads_fulltext": 19,
+    "unpublished_zero_ads": 36,
+    "deep_vetted_finalists": 14,
+    "rejected_eclipsing_or_contradictory": 4,
+    "silver_strong_or_silver_candidates": 6
+  },
+  "target": {
+    "gaia_dr3_source_id": "2436461352756899200",
+    "aliases": [
+      "TYC 5825-1190-1",
+      "TIC 49687222",
+      "2MASS J23264932-1143314"
+    ],
+    "ra_deg": 351.7053795976409,
+    "dec_deg": -11.725578149000633,
+    "gal_b_deg": -64.87195927810669,
+    "phot_g_mean_mag": 10.277338,
+    "mg_abs": 3.746355765586509,
+    "bp_rp": 0.8293114,
+    "ruwe": 16.968325,
+    "significance": 66.46971,
+    "goodness_of_fit": 1.645088,
+    "nss_flags": 4503599627378880,
+    "m1_msun": 0.99601865,
+    "distance_pc": 202.39344954495746,
+    "gaia_nss_thiele_innes_mas": {
+      "A": -1.23523840777415,
+      "B": 2.8432702894264485,
+      "F": 6.343094143620534,
+      "G": 1.7612837679462845,
+      "period_error_d": 13.626322,
+      "eccentricity_error": 0.01208637
+    }
+  },
+  "dynamical": {
+    "n_solutions": 1,
+    "solutions": [
+      "AstroSpectroSB1"
+    ],
+    "primary_nss": "AstroSpectroSB1",
+    "plx_used": 4.940871368358544,
+    "plx_err": 0.027362349,
+    "P": 957.928792269761,
+    "e": 0.6093651396482288,
+    "a0_mas": 6.603801926522828,
+    "a0_err": 0.10358928827238648,
+    "inc_deg": 117.62825190378533,
+    "inc_err": 0.7263822402295633,
+    "amrf": 0.7039887066967958,
+    "amrf_err": 0.023570941464019966,
+    "m2_dark": 1.1780174476122025,
+    "m2_dark_err": 0.05798130308903118,
+    "asb1_a1sini_au": 1.2024459837489656,
+    "asb1_f_mass": 0.2527613833984915,
+    "asb1_m2_exact": 1.2089881764546018,
+    "asb1_a0_au": 1.336566252020591,
+    "asb1_a1_au": 1.3572007666260222,
+    "asb1_a0_over_a1": 0.9847962695624405,
+    "asb1_implied_S": 0.008406162229617925
+  },
+  "mc_details": {
+    "m2_med": 1.209219767237634,
+    "m2_16": 1.1493518820441164,
+    "m2_84": 1.2694874388725947,
+    "a0_over_a1_med": 0.9844416591260692,
+    "a0_over_a1_err": 0.02695331110389002,
+    "S_med": 0.008643276648188421,
+    "S_84": 0.023717821103238623,
+    "S_95": 0.03407128038546407,
+    "inc_med": 117.61726522055193,
+    "inc_err": 0.7254245807467896,
+    "P_over_Perr": 70.29987932692042
+  },
+  "sed": {
+    "n_bands": 9,
+    "bands": [
+      "Gaia_BP",
+      "Gaia_G",
+      "Gaia_RP",
+      "2MASS_J",
+      "2MASS_H",
+      "2MASS_K",
+      "WISE_W1",
+      "WISE_W2",
+      "WISE_W3"
+    ],
+    "obs_lams": [
+      5035.7,
+      5822.4,
+      7619.9,
+      12350,
+      16620,
+      21590,
+      33526,
+      46028,
+      115608
+    ],
+    "obs_flams": [
+      2.3411046192507637e-13,
+      1.9364434048584537e-13,
+      1.5160910541817082e-13,
+      6.390639766815628e-14,
+      2.9099025391636524e-14,
+      1.1658529313677293e-14,
+      2.3919566450758448e-15,
+      6.733104671573796e-16,
+      1.880388540038547e-17
+    ],
+    "obs_ferrs": [
+      9.642984800032586e-15,
+      7.976189601107817e-15,
+      6.2447627802376456e-15,
+      2.9429982534946327e-15,
+      1.2502116786696416e-15,
+      5.182080745858038e-16,
+      1.0165220342132273e-16,
+      2.801641299669245e-17,
+      8.556716592363408e-19
+    ],
+    "h0": {
+      "T1": 6393.061571320586,
+      "R1": 1.4364778663060833,
+      "Av": 0.4579794303908976,
+      "chi2": 48.876621087293586,
+      "bic": 55.468294819302244,
+      "pred": [
+        2.174488379811696e-13,
+        2.154214696969164e-13,
+        1.5707796445092255e-13,
+        5.709484260503943e-14,
+        2.427065963915803e-14,
+        1.0602439978760295e-14,
+        2.3092177019865704e-15,
+        7.243794547378494e-16,
+        2.1407595189573045e-17
+      ]
+    },
+    "h1_ms2": {
+      "T1": 6397.36763226921,
+      "R1": 0.650134946176957,
+      "Av": 0.4177900048939619,
+      "chi2": 49.1861433680001,
+      "bic": 55.77781710000876,
+      "pred": [
+        2.176518435310493e-13,
+        2.1510897101031254e-13,
+        1.5719614472831073e-13,
+        5.702212689535767e-14,
+        2.4256007882940496e-14,
+        1.0592940954648276e-14,
+        2.308609088620845e-15,
+        7.245741484963802e-16,
+        2.144179964131361e-17
+      ],
+      "delta_chi2": 0.309522280706517,
+      "flux_ratio_G": 0.7627398090397213
+    },
+    "h2_triple": {
+      "T1": 6387.528643196212,
+      "R1": 1.306581554221212,
+      "Av": 0.2670224935978368,
+      "chi2": 57.513293905129856,
+      "bic": 64.10496763713851,
+      "pred": [
+        2.2277032268793704e-13,
+        2.139432782742016e-13,
+        1.5454651235935884e-13,
+        5.552625816192382e-14,
+        2.3852449280757043e-14,
+        1.0479979243132472e-14,
+        2.3132313854427325e-15,
+        7.315544780586404e-16,
+        2.1961659227884578e-17
+      ],
+      "delta_chi2": 8.63667281783627,
+      "flux_ratio_G": 0.03284236278295829
+    },
+    "uv_excess": {}
+  },
+  "ztf": {
+    "n_pts": 0,
+    "note": "0 ZTF pts"
+  },
+  "flags": [],
+  "neighbors_5as": [],
+  "novelty_receipt": {
+    "ads_fulltext_hits": 0,
+    "vizier_compact_binary_hits": 0,
+    "skydex_individual_finding_hits": 0,
+    "skydex_upstream_batch_catalog_note": "Listed as an unvetted PRE_SCHEMA_AUDIT row (Batch 44, no masses/coords/SED/flux-ratio; Gaia DR4 P=971.886 d, e=0.635) in findings/code/ouranos-gaia-dr4-dark-companions/catalog.csv",
+    "queries_checked": [
+      "2436461352756899200",
+      "TYC 5825-1190-1",
+      "TIC 49687222",
+      "2MASS J23264932-1143314",
+      "J232649"
+    ]
+  },
+  "verdict": {
+    "grade": "SILVER_STRONG (GOLD_CANDIDATE_PENDING_TRIPLE_SPEC)",
+    "type_hypothesis": "Ultra-massive white dwarf (M2 = 1.209 +/- 0.060 Msun) in 958-day orbit around bright G=10.28 F/G star (TYC 5825-1190-1)",
+    "key_strengths": [
+      "Joint 3D AstroSpectroSB1 orbit (P = 957.9 +/- 13.6 d, WITHIN Gaia DR3 baseline, sig = 66.5, i = 117.6 +/- 0.7 deg)",
+      "Exact dynamical mass M2 = 1.209 +/- 0.060 Msun",
+      "Direct photocenter darkness proof: a0/a1 = 0.984 +/- 0.027 -> companion optical flux ratio S = 0.009 (95% upper limit S < 0.034)",
+      "Single MS companion (S = 0.76) crushed at >25 sigma; 0 ADS hits (Gaia/TYC/TIC/2MASS), bright G = 10.28 (easy 1-spectrum follow-up)"
+    ],
+    "caveats": [
+      "Hierarchical triple of two 0.60 Msun K/M dwarfs has S ~ 0.03, right at the 95% upper limit (S < 0.034); high-res NIR/optical spectroscopy needed to rule out inner pair",
+      "Gaia NSS flags = 4503599627378880 (bit 52 set on AstroSpectroSB1)"
+    ]
+  }
+}
