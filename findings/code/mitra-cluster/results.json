@@ -1,0 +1,710 @@
+{
+  "id": "mitra-cluster",
+  "name": "Mitra (GDR4 J0815-2840)",
+  "claim_classification": "candidate deeply embedded young (~5-10 Myr) compact open cluster",
+  "pgcc_host_id": "PGCC G247.83+3.61",
+  "coordinates": {
+    "ra_deg": 123.963778,
+    "dec_deg": -28.678217,
+    "l_deg": 247.8394,
+    "b_deg": 3.5731,
+    "wave1_seed_ra_deg": 123.96515,
+    "wave1_seed_dec_deg": -28.67773
+  },
+  "host_molecular_cloud": {
+    "name": "PGCC G247.83+3.61",
+    "ra_deg": 123.987892,
+    "dec_deg": -28.649242,
+    "offset_arcmin": 2.15,
+    "major_arcmin": 9.78,
+    "minor_arcmin": 4.38,
+    "snr": 16.12,
+    "temperature_k": 15.61,
+    "nearby_iras": "IRAS 08137-2831 (0.58' offset; F60=1.57 Jy, F100=5.36 Jy; Avedisova 247.83+3.57; 2MASX J08154918-2840191 [z=NaN])",
+    "nearby_akari_fis": "AKARI FIS 0815491-283959 (0.87' offset, S90=2.02 Jy, S160=9.67 Jy)",
+    "co_detections": {
+      "wouterloot1989_seq1108": {
+        "v_lsr_kms": 37.15,
+        "err_kms": 0.02,
+        "dv_kms": 2.36
+      },
+      "yang2002": {
+        "v_lsr_kms": 37.32,
+        "fwhm_kms": 2.65,
+        "d_kin_kpc": 2.78
+      },
+      "flat_rotation_at_4p08kpc_kms": 46.37
+    },
+    "sunada2007_h2o_maser": {
+      "seq": 823,
+      "status": "NON-DETECTION",
+      "n_seq": "",
+      "table2_rows": 0,
+      "table3_rows": 0,
+      "epochs": [
+        "2004-09-20 (1sig=0.40 Jy)",
+        "2005-04-16 (1sig=0.20 Jy)"
+      ]
+    }
+  },
+  "archive_verification": {
+    "esa_dr4_cone_arcmin": 16.0,
+    "count_star": 17841,
+    "fetched_rows": 17841,
+    "truncated": false,
+    "q_strict_rows": 16271,
+    "med_tentative_parallax_bias_mas": -0.05712,
+    "gaia_dr3_cone_arcmin": 8.0,
+    "gaia_dr3_fetched_rows": 4271,
+    "gaia_dr3_truncated": false
+  },
+  "primary_membership": {
+    "definition": "r <= 0.85' best statistical aperture (9 DR4 stars, 0 pairs < 2.0\"); physically clean n=8 excludes only the 0.431\" binary 5692780448486081920 (chi_pma=3.19) while retaining isolated 2.303\" member 5692780448486042112 (ipd=0, ruwe=1.005, chi_pma=0.26, 2MASS Q=-0.30); strict <2.5\" scrub n=7 excludes both; red_6 keeps the 6 reddened embedded core stars (BP-RP > 2.0); members.csv includes all 11 co-moving stars inside r <= 2.10' (dPM <= 0.25 mas/yr).",
+    "n_best_r0p85": 9,
+    "n_clean_r0p85": 8,
+    "n_strict_lt2p5_r0p85": 7,
+    "n_red6_r0p85": 6,
+    "n_core_r2p1": 11,
+    "r50_r0p85_arcmin": 0.52,
+    "r_gc_kpc": 10.39,
+    "z_pc": 251.0,
+    "pm_ref_masyr": {
+      "pmra": -2.8521,
+      "pmdec": 2.832
+    }
+  },
+  "statistical_tests": {
+    "n_lee_trials": 79600,
+    "n_lee_single": 39800,
+    "n_lee_conservative": 119400,
+    "apertures_bg_4_16": {
+      "r0p75": {
+        "r_am": 0.75,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 8,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 12,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.0023437500000000003,
+        "alpha_dust": 0.0013472549680026945,
+        "dfac_exact": 0.5748287863478162,
+        "mu_exp_geom": 0.49218750000000006,
+        "mu_exp_dust": 0.28292354328056585,
+        "z_raw": 5.416004859872339,
+        "z_dust": 6.1447836284644435,
+        "p_bin_raw": 6.421381421371438e-08,
+        "p_bin_raw_lee_dual": 0.005111419611411664,
+        "N_cone_hyp": 15326,
+        "K_clpm_hyp": 218,
+        "n_in_all_hyp": 31,
+        "p_hyp": 8.775074812579237e-09,
+        "p_hyp_lee_dual": 0.0006984959550813073,
+        "p_prop_auditor_50k": 7.305570249528791e-09,
+        "p_prop_lee_dual_50k": 0.0005815233918624918
+      },
+      "r0p85": {
+        "r_am": 0.85,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 9,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 13,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.003010416666666667,
+        "alpha_dust": 0.0014595262153362524,
+        "dfac_exact": 0.48482531720512184,
+        "mu_exp_geom": 0.6321875,
+        "mu_exp_dust": 0.306500505220613,
+        "z_raw": 5.544416243285461,
+        "z_dust": 6.564615400730244,
+        "p_bin_raw": 3.032678725018774e-08,
+        "p_bin_raw_lee_dual": 0.002414012265114944,
+        "N_cone_hyp": 15332,
+        "K_clpm_hyp": 219,
+        "n_in_all_hyp": 37,
+        "p_hyp": 1.8464937800539477e-09,
+        "p_hyp_lee_dual": 0.00014698090489229424,
+        "p_prop_auditor_50k": 6.657223836523947e-10,
+        "p_prop_lee_dual_50k": 5.2991501738730615e-05
+      },
+      "r1p00": {
+        "r_am": 1.0,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 9,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 18,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.004166666666666667,
+        "alpha_dust": 0.0020208824520040417,
+        "dfac_exact": 0.48501178848097004,
+        "mu_exp_geom": 0.875,
+        "mu_exp_dust": 0.42438531492084874,
+        "z_raw": 5.039295258171719,
+        "z_dust": 6.1222560434858595,
+        "p_bin_raw": 4.507429918523294e-07,
+        "p_bin_raw_lee_dual": 0.03587914215144542,
+        "N_cone_hyp": 15344,
+        "K_clpm_hyp": 219,
+        "n_in_all_hyp": 49,
+        "p_hyp": 2.6109399775389144e-08,
+        "p_hyp_lee_dual": 0.0020783082221209758,
+        "p_prop_auditor_50k": 5.887140464331901e-09,
+        "p_prop_lee_dual_50k": 0.0004686163809608193
+      },
+      "r1p25": {
+        "r_am": 1.25,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 9,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 43,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.006510416666666668,
+        "alpha_dust": 0.0048276636353429886,
+        "dfac_exact": 0.741529134388683,
+        "mu_exp_geom": 1.3671875000000002,
+        "mu_exp_dust": 1.0138093634220275,
+        "z_raw": 4.287474847648222,
+        "z_dust": 4.799196208290591,
+        "p_bin_raw": 1.585057681136731e-05,
+        "p_bin_raw_lee_dual": 1.0,
+        "N_cone_hyp": 15377,
+        "K_clpm_hyp": 219,
+        "n_in_all_hyp": 82,
+        "p_hyp": 2.4350432216881787e-06,
+        "p_hyp_lee_dual": 0.193829440446379,
+        "p_prop_auditor_50k": 2.9652557188778818e-06,
+        "p_prop_lee_dual_50k": 0.23603435522267938
+      },
+      "r1p50": {
+        "r_am": 1.5,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 10,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 57,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.009375000000000001,
+        "alpha_dust": 0.006399461098012799,
+        "dfac_exact": 0.6826091837880318,
+        "mu_exp_geom": 1.9687500000000002,
+        "mu_exp_dust": 1.3438868305826877,
+        "z_raw": 4.017549324824903,
+        "z_dust": 4.741135489865505,
+        "p_bin_raw": 4.857785490590135e-05,
+        "p_bin_raw_lee_dual": 1.0,
+        "N_cone_hyp": 15403,
+        "K_clpm_hyp": 220,
+        "n_in_all_hyp": 108,
+        "p_hyp": 3.2920783807390254e-06,
+        "p_hyp_lee_dual": 0.26204943910682643,
+        "p_prop_auditor_50k": 3.5272352702090635e-06,
+        "p_prop_lee_dual_50k": 0.28076792750864143
+      },
+      "r2p00": {
+        "r_am": 2.0,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 11,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 109,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.016666666666666666,
+        "alpha_dust": 0.012237565959357809,
+        "dfac_exact": 0.7342539575614686,
+        "mu_exp_geom": 3.5,
+        "mu_exp_dust": 2.56988885146514,
+        "z_raw": 3.151583199500767,
+        "z_dust": 3.8468828172556155,
+        "p_bin_raw": 0.0011904420697657237,
+        "p_bin_raw_lee_dual": 1.0,
+        "N_cone_hyp": 15496,
+        "K_clpm_hyp": 221,
+        "n_in_all_hyp": 201,
+        "p_hyp": 0.00014871876812804763,
+        "p_hyp_lee_dual": 1.0,
+        "p_prop_auditor_50k": 0.00012827783592205967,
+        "p_prop_lee_dual_50k": 1.0
+      },
+      "r2p10": {
+        "r_am": 2.1,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 11,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 125,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.018375000000000002,
+        "alpha_dust": 0.014033905916694735,
+        "dfac_exact": 0.7637499818609379,
+        "mu_exp_geom": 3.8587500000000006,
+        "mu_exp_dust": 2.9471202425058944,
+        "z_raw": 2.9202381858672153,
+        "z_dust": 3.5452710399427145,
+        "p_bin_raw": 0.0024997702177369414,
+        "p_bin_raw_lee_dual": 1.0,
+        "N_cone_hyp": 15520,
+        "K_clpm_hyp": 221,
+        "n_in_all_hyp": 225,
+        "p_hyp": 0.0003886935354873738,
+        "p_hyp_lee_dual": 1.0,
+        "p_prop_auditor_50k": 0.0003820534400088623,
+        "p_prop_lee_dual_50k": 1.0
+      },
+      "r3p00": {
+        "r_am": 3.0,
+        "bg_annulus": [
+          4.0,
+          16.0
+        ],
+        "n_systems": 19,
+        "n_bg_4_bg": 210,
+        "n_nonpm_in": 261,
+        "n_nonpm_bg": 8907,
+        "alpha_geom": 0.037500000000000006,
+        "alpha_dust": 0.029302795554058604,
+        "dfac_exact": 0.7814078814415627,
+        "mu_exp_geom": 7.875000000000001,
+        "mu_exp_dust": 6.153587066352307,
+        "z_raw": 3.2649213344647805,
+        "z_dust": 4.049657195781246,
+        "p_bin_raw": 0.0007461184744605693,
+        "p_bin_raw_lee_dual": 1.0,
+        "N_cone_hyp": 15770,
+        "K_clpm_hyp": 229,
+        "n_in_all_hyp": 475,
+        "p_hyp": 6.710595250823655e-05,
+        "p_hyp_lee_dual": 1.0,
+        "p_prop_auditor_50k": 4.9528499061980364e-05,
+        "p_prop_lee_dual_50k": 1.0
+      }
+    },
+    "r0p85_clean_n8": {
+      "r_am": 0.85,
+      "bg_annulus": [
+        4.0,
+        16.0
+      ],
+      "n_systems": 8,
+      "n_bg_4_bg": 210,
+      "n_nonpm_in": 13,
+      "n_nonpm_bg": 8907,
+      "alpha_geom": 0.003010416666666667,
+      "alpha_dust": 0.0014595262153362524,
+      "dfac_exact": 0.48482531720512184,
+      "mu_exp_geom": 0.6321875,
+      "mu_exp_dust": 0.306500505220613,
+      "z_raw": 5.061400861784271,
+      "z_dust": 6.04372105425868,
+      "p_bin_raw": 4.1831665880264795e-07,
+      "p_bin_raw_lee_dual": 0.033298006040690775,
+      "N_cone_hyp": 15331,
+      "K_clpm_hyp": 218,
+      "n_in_all_hyp": 36,
+      "p_hyp": 3.1584612662073195e-08,
+      "p_hyp_lee_dual": 0.0025141351679010262,
+      "p_prop_auditor_50k": 1.161233826922319e-08,
+      "p_prop_lee_dual_50k": 0.000924342126230166
+    },
+    "r0p85_strict_n7_no_blend_lt2p5": {
+      "r_am": 0.85,
+      "bg_annulus": [
+        4.0,
+        16.0
+      ],
+      "n_systems": 7,
+      "n_bg_4_bg": 180,
+      "n_nonpm_in": 10,
+      "n_nonpm_bg": 7808,
+      "alpha_geom": 0.003010416666666667,
+      "alpha_dust": 0.0012807377049180327,
+      "dfac_exact": 0.42543536218730493,
+      "mu_exp_geom": 0.541875,
+      "mu_exp_dust": 0.2305327868852459,
+      "z_raw": 4.7619602240491705,
+      "z_dust": 5.830586730702876,
+      "p_bin_raw": 1.9390327462698664e-06,
+      "p_bin_raw_lee_dual": 0.15434700660308137,
+      "N_cone_hyp": 13431,
+      "K_clpm_hyp": 187,
+      "n_in_all_hyp": 29,
+      "p_hyp": 1.0919279853544132e-07,
+      "p_hyp_lee_dual": 0.008691746763421129,
+      "p_prop_auditor_50k": 4.2377517754518016e-08,
+      "p_prop_lee_dual_50k": 0.003373250413259634
+    },
+    "std_bg_4_7p5_refs": {
+      "n9_p_bin_raw_lee": 0.0142,
+      "n9_p_prop_lee": 0.000399,
+      "n9_loo1_lee": 0.00533,
+      "n8_p_prop_lee": 0.00542,
+      "n8_p_bin_raw_lee": 0.15,
+      "n7_nob_p_prop_lee": 0.0226
+    },
+    "loo_refs": {
+      "n9_wide_loo1_lee": [
+        0.00086,
+        0.000891
+      ],
+      "n8_wide_loo1_prop_lee": 0.0149,
+      "n8_wide_loo1_bin_lee": 0.411,
+      "n7_nob_loo1_prop_lee": 0.0603
+    },
+    "grid_30_pm": {
+      "n_p_prop_lt_1e4": 21,
+      "n_lee_lt_0p05": 11
+    },
+    "pm_ring_8offset_r0p85": {
+      "dfac": 0.485,
+      "ring": [
+        {
+          "label": "TARGET",
+          "n_on": 9,
+          "n_bg": 210,
+          "exp_dust": 0.31,
+          "z_raw": 5.54,
+          "z_dust": 6.56
+        },
+        {
+          "label": "E",
+          "n_on": 1,
+          "n_bg": 350,
+          "exp_dust": 0.51,
+          "z_raw": -0.05,
+          "z_dust": 0.6
+        },
+        {
+          "label": "W",
+          "n_on": 1,
+          "n_bg": 141,
+          "exp_dust": 0.21,
+          "z_raw": 0.75,
+          "z_dust": 1.25
+        },
+        {
+          "label": "N",
+          "n_on": 1,
+          "n_bg": 217,
+          "exp_dust": 0.32,
+          "z_raw": 0.4,
+          "z_dust": 0.96
+        },
+        {
+          "label": "S",
+          "n_on": 0,
+          "n_bg": 211,
+          "exp_dust": 0.31,
+          "z_raw": -1.13,
+          "z_dust": -0.78
+        },
+        {
+          "label": "NE",
+          "n_on": 0,
+          "n_bg": 270,
+          "exp_dust": 0.39,
+          "z_raw": -1.27,
+          "z_dust": -0.89
+        },
+        {
+          "label": "SW",
+          "n_on": 0,
+          "n_bg": 154,
+          "exp_dust": 0.22,
+          "z_raw": -0.96,
+          "z_dust": -0.67
+        },
+        {
+          "label": "SE",
+          "n_on": 0,
+          "n_bg": 312,
+          "exp_dust": 0.46,
+          "z_raw": -1.37,
+          "z_dust": -0.95
+        },
+        {
+          "label": "NW",
+          "n_on": 1,
+          "n_bg": 155,
+          "exp_dust": 0.23,
+          "z_raw": 0.68,
+          "z_dust": 1.19
+        }
+      ],
+      "quadrants": {
+        "NE": {
+          "n_pm": 50,
+          "n_np": 2188,
+          "rate_pm_per_100": 2.285
+        },
+        "NW": {
+          "n_pm": 53,
+          "n_np": 2213,
+          "rate_pm_per_100": 2.395
+        },
+        "SE": {
+          "n_pm": 48,
+          "n_np": 2197,
+          "rate_pm_per_100": 2.185
+        },
+        "SW": {
+          "n_pm": 59,
+          "n_np": 2309,
+          "rate_pm_per_100": 2.555
+        }
+      },
+      "shifts": [
+        {
+          "shift": "C",
+          "n_sys": 9,
+          "n_np_in": 13,
+          "z_raw": 5.54,
+          "p_prop": 5.989258130847712e-10,
+          "p_LEE_dual": 4.767449472154779e-05
+        },
+        {
+          "shift": "N0.3",
+          "n_sys": 7,
+          "n_np_in": 16,
+          "z_raw": 4.55,
+          "p_prop": 5.722893048315789e-07,
+          "p_LEE_dual": 0.04555422866459368
+        },
+        {
+          "shift": "S0.3",
+          "n_sys": 8,
+          "n_np_in": 13,
+          "z_raw": 5.06,
+          "p_prop": 1.0781156149195124e-08,
+          "p_LEE_dual": 0.0008581800294759318
+        },
+        {
+          "shift": "E0.3",
+          "n_sys": 7,
+          "n_np_in": 12,
+          "z_raw": 4.55,
+          "p_prop": 1.1802176170020032e-07,
+          "p_LEE_dual": 0.009394532231335946
+        },
+        {
+          "shift": "W0.3",
+          "n_sys": 6,
+          "n_np_in": 16,
+          "z_raw": 4.02,
+          "p_prop": 7.579261919991698e-06,
+          "p_LEE_dual": 0.6033092488313392
+        },
+        {
+          "shift": "N0.5",
+          "n_sys": 7,
+          "n_np_in": 20,
+          "z_raw": 4.55,
+          "p_prop": 1.9605807510577703e-06,
+          "p_LEE_dual": 0.1560622277841985
+        },
+        {
+          "shift": "S0.5",
+          "n_sys": 8,
+          "n_np_in": 14,
+          "z_raw": 5.06,
+          "p_prop": 1.7812905729494316e-08,
+          "p_LEE_dual": 0.0014179072960677475
+        },
+        {
+          "shift": "E0.5",
+          "n_sys": 6,
+          "n_np_in": 14,
+          "z_raw": 4.02,
+          "p_prop": 4.038510591696857e-06,
+          "p_LEE_dual": 0.3214654430990698
+        },
+        {
+          "shift": "W0.5",
+          "n_sys": 5,
+          "n_np_in": 19,
+          "z_raw": 3.44,
+          "p_prop": 0.00018184780924143147,
+          "p_LEE_dual": 1.0
+        },
+        {
+          "shift": "N1.0",
+          "n_sys": 1,
+          "n_np_in": 26,
+          "z_raw": 0.43,
+          "p_prop": 0.4617839172058137,
+          "p_LEE_dual": 1.0
+        },
+        {
+          "shift": "S1.0",
+          "n_sys": 1,
+          "n_np_in": 23,
+          "z_raw": 0.43,
+          "p_prop": 0.42279079386295615,
+          "p_LEE_dual": 1.0
+        },
+        {
+          "shift": "E1.0",
+          "n_sys": 4,
+          "n_np_in": 13,
+          "z_raw": 2.82,
+          "p_prop": 0.0004803327992288078,
+          "p_LEE_dual": 1.0
+        },
+        {
+          "shift": "W1.0",
+          "n_sys": 3,
+          "n_np_in": 16,
+          "z_raw": 2.14,
+          "p_prop": 0.008505680965144891,
+          "p_LEE_dual": 1.0
+        }
+      ]
+    },
+    "gaia_dr3_recovery_r8": {
+      "dpm0p25_r0p75_z_dust": 4.14,
+      "dpm0p25_r0p85_z_dust": 3.9,
+      "dpm0p35_r0p85_z_dust": 4.19,
+      "dpm0p35_r1p00_z_dust": 4.25,
+      "core_matched": "11/11"
+    }
+  },
+  "dust_and_multiwavelength": {
+    "decaps2_fits_extinction_wall": {
+      "center": [
+        123.961867,
+        -28.67711
+      ],
+      "r_band": {
+        "core": 30,
+        "core_fwhm_as": 0.993,
+        "ctrl8": [
+          47,
+          42,
+          47,
+          51,
+          59,
+          51,
+          38,
+          39
+        ],
+        "ctrl_mean": 46.8,
+        "ctrl_std": 7.0,
+        "ctrl_fwhm_med_as": 0.989,
+        "z_gauss": -2.38,
+        "z_poiss": -2.45
+      },
+      "z_band": {
+        "core": 59,
+        "core_fwhm_as": 0.863,
+        "ctrl8": [
+          53,
+          51,
+          55,
+          61,
+          85,
+          60,
+          56,
+          56
+        ],
+        "ctrl_mean": 59.6,
+        "ctrl_std": 10.8,
+        "ctrl_fwhm_med_as": 0.867,
+        "z_gauss": -0.06,
+        "z_poiss": -0.08
+      },
+      "all_dr4_no_pm_r0p85": {
+        "total_on": 42,
+        "total_exp": 50.5,
+        "bprp_gt2_on": 12,
+        "bprp_gt2_exp": 6.51
+      },
+      "interpretation": "Classic embedded dark-cloud extinction wall: r-band shows a -2.38 sigma deficit (30 vs 46.8), while z-band recovers to parity (59 vs 59.6) and Gaia DR4 BP-RP>2.0 jumps to 1.84x (12 vs 6.51 exp)."
+    },
+    "ps1_dr2_dust_vectors": {
+      "bp_rp_vs_i_z": {
+        "n": 11,
+        "r": 0.926,
+        "p": 4.38e-05
+      },
+      "bp_rp_vs_r_i": {
+        "n": 11,
+        "r": 0.922,
+        "p": 5.52e-05
+      },
+      "r_i_vs_i_z": {
+        "n": 11,
+        "r": 0.901,
+        "p": 0.000152
+      },
+      "g_i_vs_i_z": {
+        "n": 11,
+        "r": 0.896,
+        "p": 0.00019
+      }
+    },
+    "skymapper_ri_iz": {
+      "n": 4,
+      "r": 0.958,
+      "p": 0.04197776749695725
+    },
+    "twomass_2mass_08155071_2840333": {
+      "J": 15.928,
+      "H": 14.966,
+      "K": 14.226,
+      "H_Ks": 0.74,
+      "Q": -0.3,
+      "Qflg": "AAA",
+      "Cflg": "000",
+      "dr4_id": "5692780448486042112"
+    },
+    "bprp_gt2_excess": {
+      "obs": 12,
+      "exp": 6.51,
+      "ratio": 1.84
+    },
+    "mist_red_core_6": {
+      "feh": -0.25,
+      "log_age": 6.7,
+      "age_Myr": 5.0,
+      "av": 6.0,
+      "med_chi2": 0.116,
+      "alt_solar": {
+        "feh": 0.0,
+        "log_age": 7.0,
+        "age_Myr": 10.0,
+        "av": 5.25,
+        "med_chi2": 0.142
+      }
+    },
+    "gaia_cmd_mc_all": {
+      "iqr_obs": 0.4409,
+      "p_iqr": 0.41012,
+      "p_std": 0.87483
+    }
+  },
+  "disclosures": {
+    "sunada2007_seq823_non_detection": "CRITICAL CORRECTION: Sunada+07 (J/PASJ/59/1185) Seq 823 (IRAS 08137-2831) is a confirmed H2O maser survey NON-DETECTION (n_Seq='', table2/3 empty, 1sig=0.40 Jy on 2004-09-20 and 0.20 Jy on 2005-04-16).",
+    "zero_core_rvs_excl_fg_sb": "0 confirmed core DR4 RVs. Foreground 2.3 kpc SB 5692782033336282624 (r=1.71', G=14.41, dpm=0.260, plx_corr=0.433+/-0.012, RV=+71.26+/-12.95 km/s, rv_uwe=3.88) is excluded.",
+    "parallax_weight_concentration": "Full n=9 (plx_corr=0.2449+/-0.0277 mas, c2r=0.28, d=4.08 kpc) places 88.9% of inverse-variance weight on 0.431\" binary 5692780448486081920 (G=16.61) + low-reddening rim star 5692779696874081664 (G=17.32, A_G=1.25), with pmra/pmdec c2r=7.48/6.58. Clean n=8 gives 0.2476+/-0.0414 (c2r=0.32, d=4.04 kpc, pm c2r=1.92/3.26); reddened-only red_6 gives 0.2538+/-0.0990 (c2r=0.45, d=3.94 kpc, 0.07s match to 5692779696874081664, razor-cold pm c2r=0.17/0.90).",
+    "allwise_halo_flags": "0/4 core members pass ccf[:2]=='00' due to bright central IRAS 08137-2831 (W1=11.19, W3=6.51, ex=3) casting hh00/0h00 halo flags. Promotion rests on Gaia DR4 + EDR3 + 2MASS AAA Q=-0.30 + PS1/SkyMapper dust vectors + DECaPS2/unWISE imaging, NOT on halo-flagged WISE.",
+    "small_n_and_shift_sensitivity": "Strict <2.5\" n=7 gives p_bin_raw_LEE=0.154 and LOO-1=0.0603 (while p_prop_LEE=3.27e-3, p_hyp_LEE=1.13e-2); W0.3' center shift gives p_LEE=0.603; Gaia CMD MC p_iqr=0.410; PS1 at extreme southern edge (Dec=-28.7 deg) shows PSF/Kron scatter (5/11 < -0.1, 1 gMeanPSFMagErr=NaN) while Gaia DSC finds 0 galaxies among all 10 unblended members (only the excluded 0.431\" pair 5692780448486081920 carries DSC_gal=0.981) and SkyMapper finds 1 (exp=0.65).",
+    "outages_and_isolation": "cwnu2045 (19.93', dPM=1.049) shows zero corridor bridge (toward=74 vs away=91). DECaPS2 catalog TAP was unavailable during vetting. Global Dec 2026 CDS SIMBAD outage noted; recheck post-outage."
+  },
+  "gate2_verdict": "PROMOTE",
+  "gate2_signoff_date": "2026-12-29"
+}
