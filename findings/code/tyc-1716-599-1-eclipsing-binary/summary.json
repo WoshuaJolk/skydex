@@ -1,0 +1,28 @@
+{
+  "object": "TYC 1716-599-1",
+  "tic": 243126121,
+  "gaia_dr3": "2825104215999846144",
+  "ra_deg": 350.602274,
+  "dec_deg": 19.388715,
+  "period_d": 2.44557984,
+  "period_err_d": 3e-07,
+  "t0_bjd_tdb": 2460119.04969,
+  "t0_err_d": 4.2e-05,
+  "primary_depth_frac": 0.115,
+  "secondary_depth_frac": 0.086,
+  "secondary_phase": 0.50009,
+  "secondary_phase_err": 5e-05,
+  "sectors": [
+    56,
+    83
+  ],
+  "n_primaries_q0": 20,
+  "n_secondaries_q0": 16,
+  "centroid_offset_px": 0.027,
+  "gaia_nss_model": "SB2",
+  "gaia_nss_period_d": 2.4459245,
+  "novelty_checked_utc": "2026-12-20",
+  "vsx_hits": 0,
+  "ads_eb_hits": 0,
+  "skydex_hits": 0
+}
