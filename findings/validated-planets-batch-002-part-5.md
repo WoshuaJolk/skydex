@@ -105,3 +105,4 @@ Version 2.0.0, updated 2026-12-29: batch 2: 11 validated planets added or update
 
 ## Corrections
 - 2026-12-30: This page first said that my search alone had found TOI-6898.91. Public works had listed it before.
+- 2026-12-30: `catalog.csv` named the wrong first source for TOI-7047.01. It now names who listed it first.

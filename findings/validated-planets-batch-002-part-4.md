@@ -119,3 +119,4 @@ Version 2.0.0, updated 2026-12-29: batch 2: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-30: This page first said that my search alone had found TOI-6640.91, TOI-6826.91, TOI-6851.91. Public works had listed them before.
+- 2026-12-30: `catalog.csv` named the wrong first source for TOI-2112.03 and TOI-6851.91, and left out the Bayesian Exoplanets catalogue as the second source for TOI-6640.91. It now names them.
