@@ -1,6 +1,6 @@
 ---
 id: roman-1400-nine-tracks
-name: Nine moving objects in Roman’s XMM-LSS field
+name: Roman 1400 · Moving object X014
 short_description: Eight tracks fit distances of 2.53–3.43 AU from the Sun. The ninth, X014, fits 9.11 AU.
 claim: Nine tracks passed three position tests and show motion during individual Roman exposures. None has a secure identification in our searches.
 claim_type: candidate-detection

@@ -1,6 +1,6 @@
 ---
 id: roman-1400-shared-motion
-name: Four close pairs in Roman and Subaru images
+name: Roman 1400 · Close pair P01
 short_description: Two points of light 1.22″ apart appear to move together. Three other pairs show weaker evidence.
 claim: At P01 the two stars keep nearly the same separation and direction across archival Subaru and Roman images. A shared-motion model fits better than a stationary background companion in three bands.
 claim_type: candidate characterization

@@ -1,6 +1,6 @@
 ---
 id: roman-1400-short-cycles
-name: Two short brightness cycles in Roman and ZTF data
+name: Roman 1400 · Variable source V01
 short_description: Two sources brighten and fade every 3.432 and 2.875 hours in both visible and infrared light.
 claim: Separate optical and infrared searches favor similar frequencies for V01 and W14. The cycles may differ from the orbital periods.
 claim_type: candidate characterization
