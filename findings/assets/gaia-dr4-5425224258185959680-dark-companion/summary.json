@@ -1,0 +1,66 @@
+{
+  "source_id": "5425224258185959680",
+  "tic": "33160476",
+  "solution_type": "Orbital",
+  "ra_deg": 144.6469587031065,
+  "dec_deg": -42.79506455650567,
+  "b_deg": 7.2036161668785645,
+  "d_pc": 658.1,
+  "phot_g_mean_mag": 16.386923,
+  "period_d": 486.123666920157,
+  "period_err_d": 1.1963632,
+  "eccentricity": 0.5990310419143846,
+  "eccentricity_err": 0.03647338,
+  "significance": 33.97304,
+  "gof": 1.4117761,
+  "flags": 0,
+  "m1_msun": 0.55957305,
+  "m2_msun": 1.3497472,
+  "m2_lower_msun": 1.2643589,
+  "mass_function_msun": null,
+  "amrf": 1.105527769633468,
+  "sed": {
+    "n_bands": 8,
+    "chi2_h0": 90.7,
+    "T1_fit": 4700.0,
+    "R1_fit": 0.521,
+    "chi2_h1": 58621.4,
+    "dchi2_h1": 58530.7,
+    "chi2_h2": 3865.2,
+    "dchi2_h2": 3774.4,
+    "H1_comp": [
+      6614.0,
+      1.45
+    ],
+    "H2_comp": [
+      4287.0,
+      0.66
+    ]
+  },
+  "ztf": {
+    "n_total": 0,
+    "bands": {}
+  },
+  "tess": {
+    "sector": 63,
+    "n_cadences": 10942,
+    "span_d": 26.53,
+    "mad_ppt": 41.83,
+    "p01_drop_ppt": 179.44,
+    "max_drop_ppt": 305.13,
+    "n_dip_6sig": 0,
+    "binned_30m_std_ppt": 53.38,
+    "binned_30m_n": 1238
+  },
+  "cutout_survey": "DSS2 Color",
+  "anti_duplicate": {
+    "skydex_upstream": 0,
+    "ads": 0,
+    "openalex": 0,
+    "arxiv": 0,
+    "vsx": 0,
+    "shahaf": 0,
+    "bashi": 0,
+    "bh_table": 0
+  }
+}
