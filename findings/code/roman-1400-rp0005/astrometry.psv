@@ -16,8 +16,9 @@
 ! aperture 2.4
 ! detector CMO
 # comment
-! line Archival Roman WFI images, Program 1400, public at MAST. The observer named above is the program investigator.
-! line Positions are matched-filter fits to the images of one epoch added along the track, on the frames' Gaia DR3 registration.
+! line Archival Roman WFI images, Program 1400, public at MAST. Observer is the program PI.
+! line Positions are matched-filter fits to coadded epoch cutouts on Gaia DR3 astrometry.
+! line rmsRA and rmsDec combine the PSF fit error with a 0.030 arcsec systematic floor.
 ! line Roman positions are geocentric ICRF vectors from JPL Horizons (-211).
 ! line No Skydex, open Skydex pull request, MPC known-object or ITF match as of 2026-12-29.
 ! line Equal credit: Wentao Li, Samir Mohammad, Mithil Salunkhe.
