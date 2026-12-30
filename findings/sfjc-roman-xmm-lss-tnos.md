@@ -1,9 +1,9 @@
 ---
 id: sfjc-roman-xmm-lss-tnos
 name: "SFJC-R1"
-batch_count: 20
-short_description: "Twenty more faint distant worlds, 33 to 51 au from the Sun, in Roman survey images"
-claim: "Twenty trans-Neptunian object candidates of AB 25.6-26.9 at 32-52 au in public Roman images of the XMM-LSS field, not among the objects already published from it. SFJC-R1, at 37 au and inclined by 28 degrees, has a semi-major axis above 100 au if it is bound; SFJC-R5 and R6 have ones above 85 and 60 au."
+batch_count: 34
+short_description: "Thirty-four faint distant bodies, 15 to 58 au from the Sun, in Roman survey images"
+claim: "Thirty-three trans-Neptunian object candidates of AB 24.7-26.9 at 32-59 au, and a centaur candidate at 14.6 au, in public Roman images of the XMM-LSS field, not among the objects already published from it. SFJC-R1, at 37 au and inclined by 28 degrees, has a semi-major axis above 100 au if it is bound; SFJC-R5 and R6 have ones above 85 and 60 au."
 claim_type: candidate-detection
 status: candidate
 kind: trans-Neptunian object candidates
@@ -35,16 +35,16 @@ coords:
   ra_deg: 34.5789285
   dec_deg: -5.9691372
   epoch_mjd: 61397.3345756
-identifiers: ["SFJC-R1", "SFJC-R2", "SFJC-R3", "SFJC-R4", "SFJC-R5", "SFJC-R6", "SFJC-R7", "SFJC-R8", "SFJC-R9", "SFJC-R10", "SFJC-R11", "SFJC-R12", "SFJC-R13", "SFJC-R14", "SFJC-R15", "SFJC-R16", "SFJC-R17", "SFJC-R18", "SFJC-R19", "SFJC-R20"]
+identifiers: ["SFJC-R1", "SFJC-R2", "SFJC-R3", "SFJC-R4", "SFJC-R5", "SFJC-R6", "SFJC-R7", "SFJC-R8", "SFJC-R9", "SFJC-R10", "SFJC-R11", "SFJC-R12", "SFJC-R13", "SFJC-R14", "SFJC-R15", "SFJC-R16", "SFJC-R17", "SFJC-R18", "SFJC-R19", "SFJC-R20", "SFJC-R21", "SFJC-R22", "SFJC-R23", "SFJC-R24", "SFJC-R25", "SFJC-R26", "SFJC-R27", "SFJC-R28", "SFJC-R29", "SFJC-R30", "SFJC-R31", "SFJC-R32", "SFJC-R33", "SFJC-R34"]
 summary_rows:
   - label: distances from the Sun
-    value: "37.0, 45, 51, 32.5, 36.3, 38.3, 35.7, 38.9, 42.3, 39.4, 37.1, 45.9, 39.4, 42.4, 42.0, 51.0, 37.8, 45.0, 45.1 and 40.2 au"
-    dim: "R1 to R20"
+    value: "14.6 au (R34); 32.5-58 au (the others)"
+    dim: "each body's range is in bodies.csv"
   - label: brightness
-    value: "AB 25.6-26.9"
+    value: "AB 24.7-26.9"
   - label: arcs
-    value: "2.5-4.4 days, 7-18 positions each"
-    dim: "47 of the 188 positions were kept out of the search"
+    value: "2.5-4.6 days, 5-18 positions each"
+    dim: "49 of the 281 positions were kept out of the search"
   - label: lead object
     value: "SFJC-R1: inclination 28 deg, a > 100 au if bound"
 viewer_data:
@@ -69,19 +69,35 @@ viewer_data:
     - [34.8355180, -5.0016792, 45.0]
     - [35.9705393, -6.1010497, 45.1]
     - [35.5298479, -5.0994963, 40.2]
+    - [35.2405358, -3.2052456, 57.9]
+    - [36.5827148, -3.2700719, 48.0]
+    - [36.9723715, -3.2050270, 47.7]
+    - [36.7596599, -3.5832057, 45.5]
+    - [36.8913967, -4.5717062, 43.8]
+    - [36.7974386, -6.4030064, 41.8]
+    - [34.7826936, -3.4806192, 40.9]
+    - [34.0671972, -4.7393219, 39.7]
+    - [37.1605640, -4.8415909, 39.0]
+    - [35.4071700, -3.0923364, 38.8]
+    - [34.8226158, -3.2687713, 36.6]
+    - [37.0534940, -5.5806018, 36.4]
+    - [36.5424498, -6.5388574, 35.0]
+    - [34.5965346, -6.0801647, 14.6]
 reproduce:
   command: python3 findings/code/sfjc-roman-xmm-lss-tnos/fit.py
   files:
     - path: findings/code/sfjc-roman-xmm-lss-tnos/fit.py
       label: Bound orbits allowed by the positions, and the test on the held-out ones (numpy)
     - path: findings/code/sfjc-roman-xmm-lss-tnos/astrometry.csv
-      label: 188 single-exposure positions with exposure names and Roman's location
+      label: 281 single-exposure positions with exposure names and Roman's location
+    - path: findings/code/sfjc-roman-xmm-lss-tnos/bodies.csv
+      label: Brightness, distance and orbit ranges of all 34, and the rule that found each
     - path: findings/code/sfjc-roman-xmm-lss-tnos/control.py
       label: How often a simulated ordinary orbit passes for a wide one (R1; others by name and distance)
     - path: findings/code/sfjc-roman-xmm-lss-tnos/images.csv
-      label: Signal at the predicted place in each image, and at blank places beside it (an image of R19 with a star there is left out)
+      label: Signal at the predicted place in each image, and at blank places beside it (images with a star or galaxy there are left out)
     - path: findings/code/sfjc-roman-xmm-lss-tnos/image_places.csv
-      label: Places of R5, R6 and R11 to R20 measured in the images
+      label: Places of R5, R6 and R11 to R34 measured in the images
   repo: null
   data_inputs: "Public Roman WFI program 1400 detector catalogues and images at MAST (names in astrometry.csv)"
 credit:
@@ -93,57 +109,49 @@ data:
   release: "MAST public products, images of 23-27 December 2026"
   usage_rules: Public data without exclusive access
 known_check:
-  date: "2026-12-29"
-  sources: ["Skydex, with the full tables of roman-1400-xmm-lss-tnos", "IMCCE SkyBoT", "Minor Planet Center orbits, computed for Roman's position"]
-  result: "No detection shared with a published object of this field, and no catalogued body within 10 arcmin as seen from Roman, except 2025 WX46, predicted 4 arcmin from R5: it is a different body, 9 au farther out and more than two magnitudes brighter. The Minor Planet Center's isolated tracklets were not compared."
+  date: "2026-12-30"
+  sources: ["Skydex, with the full tables of roman-1400-xmm-lss-tnos", "IMCCE SkyBoT (R1 to R20)", "Minor Planet Center orbits, computed for Roman's position"]
+  result: "No detection shared with a published object of this field, and no catalogued body within 10 arcmin as seen from Roman, except 2025 WX46, predicted 4 arcmin from R5: it is a different body, 9 au farther out and more than two magnitudes brighter; and 2017 RZ137, 8 arcmin from R23, two magnitudes brighter and on a well-known orbit. The Minor Planet Center's isolated tracklets were not compared."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Roman's survey images show twenty faint, slow-moving bodies beyond Neptune, or near its distance, that were not on the published list for this patch of sky. Each is probably a few tens of kilometres across; some may follow long, stretched orbits.
+Roman's survey images show 34 faint, slow-moving bodies that were not on the published lists for this patch of sky. All but one are beyond Neptune, or near its distance; the last, R34, is between Saturn and Uranus. Most are probably a few tens of kilometres across; some may follow long, stretched orbits.
 
 ## Introduction
-@lbillings-pixel published [164 distant candidates](https://skydex.org/roman-1400-xmm-lss-tnos) from this field, and @WoshuaJolk [confirmed the farthest](https://skydex.org/98au-object). We tested our own linking program against that list on 2.3 square degrees, where it also found R1 to R4; R5 to R11 come from the rest of the field, searched with the same program, and R12 to R20 from a second, looser rule.
+@lbillings-pixel published [164 distant candidates](https://skydex.org/roman-1400-xmm-lss-tnos) from this field, and @WoshuaJolk [confirmed the farthest](https://skydex.org/98au-object). We tested our own linking program against that list on 2.3 square degrees, where it also found R1 to R4; R5 to R11 come from the rest of the field, R12 to R20 from a looser rule, and R21 to R34 from a second linking.
 
 ## Methods
 We linked single-exposure catalogue positions, using Roman's own location, into tracks of six or more detections in at least four epochs. In the part kept for a blind test (R1 and R4), the program found 33 of 34 published objects and made no false links with the epochs shifted, the sky mirrored or the parallax reversed. R2 and R3 come from the strip on which it was tuned. In the rest, 70 scrambled skies gave no false link, and 193 of the 200 published objects with enough detections were found.
 
-R12 to R20 are weaker cases: five to seven linked detections in only three epochs. We accepted such a track if images of 27 December, not used for the linking, showed it at the predicted place in at least two exposures and two thirds of those available. The rule was written after four such tracks had been seen there, so it is not blind. Nine of 11 tracks passed; none of 439 wrong places did, nor any of the seven such tracks from scrambled skies.
+R12 to R20 are weaker: five to seven linked detections in only three epochs. We accepted such a track if images of 27 December, not used for the linking, showed it in at least two exposures and two thirds of those available. The rule was written after four such tracks had been seen there, so it is not blind. Nine of 11 passed; none of 439 wrong places did, nor any of the seven from scrambled skies.
+
+R21 to R34 come from linking the whole field again, because the first program had missed bodies that others found. A track may now begin with any two detections 0.15 to 1.05 days apart, and F146 images of 27 December are linked too. The rule was fixed beforehand. Six or more detections in at least four epochs make a strong track; neither 84 scrambled skies nor 24,000 simulated asteroids gave one. Five detections, or six or more in three epochs, make a weak one: the skies gave five and the asteroids six, more than the four and two we had allowed. We therefore accept a weak track only if images outside it show the body. R22, R23, R24, R30 and R32 are weak, with five linked detections each; the other images show them at 8.5 to 18.4 sigma together, against at most 2.7 on 40 blank tracks beside each (for R22 and R23, after removing the light of nearby galaxies).
 
 ## Results
-For R1 to R11, 20 of the 22 detections kept out of the search lie within 0.15 arcsec of the predictions; R11's two lie within 0.04 when measured in the images. For R12 to R20, the places measured in the images of 27 December lie within 0.12 arcsec; with catalogue positions, R18 and R19 miss by 1.1, within their wide allowance. Of 114 images of these nine that no rule used, 100 show more than 3 sigma at the predicted place. All twenty show a point source, also in their medians.
+For R1 to R11, 20 of the 22 detections kept out of the search lie within 0.15 arcsec of the predictions; R11's two lie within 0.04 when measured in the images. For R12 to R20, the places measured in the images of 27 December lie within 0.12 arcsec; with catalogue positions, R18 and R19 miss by 1.1, within their wide allowance. The detections of R23 and R30 kept out lie within 0.14. All 34 show a point source, also in their medians.
 
 ![R12 to R20, centred on their fitted orbits: five exposures each, the median of all, and the same sky on another date (2.75 arcsec wide)](findings/assets/sfjc-roman-xmm-lss-tnos/figure2.webp)
+
+![R21 to R34 in the same way (* linked), with the median of the exposures not linked](findings/assets/sfjc-roman-xmm-lss-tnos/figure3.webp)
 
 | Object | AB | From the Sun (au) | Inclination (deg) | Perihelion (au) | Semi-major axis (au) |
 |---|---|---|---|---|---|
 | SFJC-R1 | 25.6 | 37.0 | 27.6-27.8 | 30-37 | over 108 |
-| SFJC-R2 | 26.2 | 44.7-45.5 | 17.8-18.0 | 31-45 | over 73 |
-| SFJC-R3 | 26.8 | 50.3-51.7 | 19.8-21.4 | 26-51 | over 53 |
-| SFJC-R4 | 26.3 | 32.4-32.6 | 27.0-27.9 | 13-25 | over 29 |
 | SFJC-R5 | 25.7 | 35.9-36.7 | 27.7-28.3 | 28-37 | over 85 |
 | SFJC-R6 | 26.4 | 38.1-38.5 | 34.1-35.9 | 26-38 | over 60 |
-| SFJC-R7 | 26.8 | 35.6-35.8 | 19.7-20.0 | 24-36 | over 56 |
-| SFJC-R8 | 26.3 | 38.7-39.1 | 21.8-22.8 | 23-39 | over 50 |
-| SFJC-R9 | 26.3 | 42.0-42.6 | 17.3-18.0 | 18-36 | over 39 |
-| SFJC-R10 | 26.4 | 38.5-40.3 | 16.1-16.3 | 24-40 | over 52 |
-| SFJC-R11 | 26.6 | 36.9-37.3 | 19.6-20.0 | 21-37 | over 45 |
-| SFJC-R12 | 25.8 | 44.9-46.7 | 19.2-22.1 | 17-37 | over 38 |
-| SFJC-R13 | 26.4 | 38.9-39.9 | 19.1-20.9 | 20-40 | over 42 |
-| SFJC-R14 | 26.8 | 42.1-42.7 | 22.4-23.1 | 18-39 | over 39 |
-| SFJC-R15 | 26.6 | 41.7-42.3 | 25.5-27.6 | 19-39 | over 39 |
-| SFJC-R16 | 26.9 | 50.6-51.4 | 18.9-18.9 | 21-41 | over 43 |
-| SFJC-R17 | 26.5 | 37.6-38.0 | 20.0-20.6 | 19-38 | over 40 |
-| SFJC-R18 | 26.6 | 44.8-45.2 | 29.2-30.2 | 23-45 | over 48 |
-| SFJC-R19 | 26.9 | 44.5-45.7 | 20.4-22.2 | 19-38 | over 39 |
-| SFJC-R20 | 26.4 | 39.9-40.5 | 27.1-28.3 | 18-38 | over 38 |
+| SFJC-R21 | 26.1 | 57.3-58.6 | 31.1-36.2 | 21-36 | over 47 |
+| SFJC-R22 | 26.5 | 47.4-48.6 | 22.0-24.6 | 27-48 | over 56 |
+| SFJC-R30 | 24.7 | 38.3-39.3 | 16.1-16.6 | 21-39 | over 44 |
+| SFJC-R34 | 26.7 | 14.5-14.6 | 26.7-27.2 | 12-14 | over 26 |
 
-Ranges are formal 95 per cent limits for bound orbits; those of R5, R6 and R11 to R20 use places measured in the images. R4 would cross Neptune's orbit.
+All 34 are in bodies.csv. Ranges are formal 95 per cent limits for bound orbits; those of R5, R6 and R11 to R34 use places measured in the images. R4 would cross Neptune's orbit, and R34 is a centaur candidate.
 
 ## Discussion
-Four days do not fix an orbit, and true errors may exceed the formal ones. In 40 simulated ordinary orbits with R1's times and errors, the same fit wrongly gave a semi-major axis above 100 au once; for R5 and R6 none of 40 came out above 60 au. The wide orbits still need confirming. @WoshuaJolk linked 171 objects in this field and lists one; some of these may be among the others. Roman images weeks from now would help greatly.
+Four days do not fix an orbit, and true errors may exceed the formal ones: R23, R24, R29, R33 and R34 scatter 1.4 to 1.6 times their errors, and their ranges are widened for it. In 40 simulated ordinary orbits with R1's times and errors, the same fit wrongly gave a semi-major axis above 100 au once; for R5 and R6 none of 40 came out above 60 au. The wide orbits still need confirming. @WoshuaJolk linked 171 objects in this field and lists one; some of ours may be among the others. Roman images weeks from now would help greatly.
 
 ## Corrections
 - 2026-12-29: Added R5 to R7 from further parts of the field. The date of discovery is now in UTC.
 - 2026-12-29: Added R8 to R11 from the rest of the field; R11 is the candidate left out before.
-- 2026-12-29: Added R12 to R20. With places measured in the images, the semi-major axes of R5 and R6 are over 85 and 60 au, not 90 and 61, and the ranges of R5, R6 and R11 changed slightly. R11's poor fit came from two catalogue positions.
+- 2026-12-29: Added R12 to R20. With places measured in the images, the semi-major axes of R5 and R6 are over 85 and 60 au, not 90 and 61, and the ranges of R5, R6 and R11 changed slightly.
+- 2026-12-30: Added R21 to R34 from a second linking of the whole field. The full table is now in bodies.csv, and fit.py also tries distances from 12 to 24 au, for R34.

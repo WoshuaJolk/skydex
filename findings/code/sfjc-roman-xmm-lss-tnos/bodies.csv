@@ -1,0 +1,35 @@
+object,found_by_rule,positions,mag_ab,sun_au_min,sun_au_max,incl_deg_min,incl_deg_max,q_au_min,q_au_max,a_au_min
+SFJC-R1,first program,18,25.6,37.0,37.0,27.6,27.8,30,37,108
+SFJC-R2,first program,9,26.2,44.7,45.5,17.8,18.0,31,45,73
+SFJC-R3,first program,8,26.8,50.3,51.7,19.8,21.4,26,51,53
+SFJC-R4,first program,12,26.3,32.4,32.6,27.0,27.9,13,25,29
+SFJC-R5,first program,8,25.7,35.9,36.7,27.7,28.3,28,37,85
+SFJC-R6,first program,10,26.4,38.1,38.5,34.1,35.9,26,38,60
+SFJC-R7,first program,9,26.8,35.6,35.8,19.7,20.0,24,36,56
+SFJC-R8,first program,10,26.3,38.7,39.1,21.8,22.8,23,39,50
+SFJC-R9,first program,11,26.3,42.0,42.6,17.3,18.0,18,36,39
+SFJC-R10,first program,7,26.4,38.5,40.3,16.1,16.3,24,40,52
+SFJC-R11,first program,8,26.6,36.9,37.3,19.6,20.0,21,37,45
+SFJC-R12,three epochs,10,25.8,44.9,46.7,19.2,22.1,17,37,38
+SFJC-R13,three epochs,8,26.4,38.9,39.9,19.1,20.9,20,40,42
+SFJC-R14,three epochs,8,26.8,42.1,42.7,22.4,23.1,18,39,39
+SFJC-R15,three epochs,9,26.6,41.7,42.3,25.5,27.6,19,39,39
+SFJC-R16,three epochs,10,26.9,50.6,51.4,18.9,18.9,21,41,43
+SFJC-R17,three epochs,10,26.5,37.6,38.0,20.0,20.6,19,38,40
+SFJC-R18,three epochs,9,26.6,44.8,45.2,29.2,30.2,23,45,48
+SFJC-R19,three epochs,7,26.9,44.5,45.7,20.4,22.2,19,38,39
+SFJC-R20,three epochs,7,26.4,39.9,40.5,27.1,28.3,18,38,38
+SFJC-R21,"second linking, strong",8,26.1,57.3,58.6,31.1,36.2,21,36,47
+SFJC-R22,"second linking, weak",5,26.5,47.4,48.6,22.0,24.6,27,48,56
+SFJC-R23,"second linking, weak",6,26.1,46.7,48.7,18.7,20.3,17,37,38
+SFJC-R24,"second linking, weak",5,26.9,44.5,46.5,20.6,22.3,20,45,42
+SFJC-R25,"second linking, strong",6,26.7,43.4,44.2,26.3,29.3,19,37,40
+SFJC-R26,"second linking, strong",8,26.5,41.4,42.2,27.1,29.5,20,41,42
+SFJC-R27,"second linking, strong",7,26.8,40.5,41.3,16.5,16.8,23,41,48
+SFJC-R28,"second linking, strong",8,24.9,38.9,40.5,17.8,18.9,19,40,40
+SFJC-R29,"second linking, strong",7,26.9,38.5,39.5,29.1,30.3,21,39,43
+SFJC-R30,"second linking, weak",6,24.7,38.3,39.3,16.1,16.6,21,39,44
+SFJC-R31,"second linking, strong",9,26.1,36.4,36.9,28.0,30.4,16,31,34
+SFJC-R32,"second linking, weak",5,26.8,36.1,36.7,20.2,20.8,20,37,41
+SFJC-R33,"second linking, strong",7,26.3,34.6,35.4,20.3,21.1,21,35,44
+SFJC-R34,"second linking, strong",6,26.7,14.5,14.6,26.7,27.2,12,14,26
