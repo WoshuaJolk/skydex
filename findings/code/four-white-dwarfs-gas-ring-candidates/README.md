@@ -1,5 +1,7 @@
 # Tables and program
 
+**A. Zarco and Eric He were earlier.** The collection [White dwarfs 2026: measurements](https://github.com/alejandrozarco/white-dwarfs-2026/blob/main/docs/gas_discs.md) has had J1959+2208, with both nights, and J0039-0356, on four nights, since 25 September 2026. [A report by Eric He](https://github.com/EricHe98/astronomy-research/pull/22) opened on 24 December 2026, five days before our look, holds [a list](https://github.com/EricHe98/astronomy-research/blob/main/investigations/j2307-calcium/evidence.json) of 17 hits from the same Sloan release. All four candidates and J2307-0002 are in it. [Notes by Derek Gathright (@derek)](https://github.com/derek/starlord/blob/main/crumbs/03-four-glowing-rings.md) of 25 December have three of the four. We read all three only on 30 December 2026. 15 of the 17 are among our 63. The other two: J1829+4537 isn't in `all-stars.csv`, because its spectrum is just too noisy for our list. Gaia DR3 3834895969825628800 reaches 8.1 errors there, but its lines stand 207 kilometers a second off, and our rule allows 140. None of their files is copied here.
+
 `python3 findings/code/four-white-dwarfs-gas-ring-candidates/recount.py` counts the numbers of the entry again from the tables here (plain Python, no packages, a second or two).
 
 An empty cell means: not measured, or not worth a number. "In errors" always means a value divided by its error. The strength of a line is its equivalent width in angstroms (an angstrom is a ten-billionth of a meter): the line adds as much light as a strip of the star's own spectrum that wide. Here glowing lines count as positive.
@@ -45,7 +47,7 @@ All 18,872 stars, with the strength of the three lines in errors. Empty: too muc
 
 ## other-nights.csv, known-answers.csv, nameless-checks.csv
 
-- **other-nights.csv:** other spectra of the hits, from Sloan (releases 17 and 20) and from DESI (release 1). `expected_errors_if_unchanged` is what the lines should have reached at this sharpness. `shown` means at least 3 errors together, a mark fixed before. The spectrum of J2307-0002 of the year 2000 is too noisy to tell.
+- **other-nights.csv:** other spectra of the hits, from Sloan (releases 17 and 20) and from DESI (release 1). `expected_errors_if_unchanged` is what the lines should have reached at this sharpness. `shown` means at least 3 errors together, a mark fixed before. The spectrum of J2307-0002 of the year 2000 is too noisy to tell. So is that of J0859+0438 of 2003, as A. Zarco shows: its "no" only means that the mark wasn't reached.
 - **known-answers.csv:** the test before the look. One of the 50 ordinary stars couldn't be judged.
 - **nameless-checks.csv:** the two measurements without names, piece by piece. The first agent said yes to 13 of the 15 hits that weren't listed rings, pairs among them, and also to J2133+2427 and J1520-0354, whose lines were missing on another night. So a yes tells that the lines stand in that spectrum, not what makes them or whether they last.
 
@@ -82,16 +84,23 @@ If the four and J2307-0002 are rings, 0.5 of 1,000 white dwarfs wear one of 15 a
 
 The rule picked WD J213352.72+242747.79 (Gaia DR3 1797494017250709632, G 15.94, about 10,450 kelvin). Its short name can be rounded to J2133+2428, and at first we took it for the listed ring of that name. But the ring is WD J213350.72+242805.93 (Gentile Fusillo and others, arXiv 2010.13807; Gaia DR3 1797494081674032512, G 17.33, 29,282 kelvin), 33 arcseconds away. It isn't among the 18,872 stars. So our star stood on no list. On the other night, one day earlier, its lines reached 1.3 times their error where 7.4 were to be expected, and the second nameless check said no. By the rule fixed before the look at other nights that means "not seen again". We compared the full names or Gaia numbers of the four listed rings: they fit.
 
+## J0413+0721 without its suspect pixel
+
+[Eric He](https://github.com/EricHe98/astronomy-research/blob/main/leads/j0413-debris/README.md) noticed one suspect pixel at 8554.6 angstroms: in the second exposure the light there is about three times the star's, in the first only 1.2 times. We fitted our rule again on 30 December 2026. With all pixels the three lines have 17.9 ± 2.7 angstroms, 6.6 times the error. Without this pixel 16.9 ± 2.7 and 6.2 times, without its two neighbors, too, 16.3 ± 2.7 and 6.0 times. The limit is 5.5. The other three candidates pass the rule without any single pixel and without any three neighbors. J2307-0002 doesn't: without one pixel at 8649.7 its weakest line falls to 1.65 times its error, and the rule asks for 2. Its lines also stand in the spectra of 2010 and 2021.
+
 ## Metals on J0413+0721
 
-Measured after the look, in the same spectrum: a dark line of calcium at 3934.8 angstroms, 3.4 ± 0.2 angstroms strong and in both exposures (a second agent with a fit of its own: 3.3 ± 0.25). A weaker sign of silicon, 0.9 ± 0.3. Magnesium shows only in a narrow fit, 1.0 ± 0.15, because a wide helium line lies beside it. None of 20 ordinary white dwarfs has a calcium line of 1 angstrom. In the other three candidates we see none, which says little: three of the four listed rings show none in these spectra either.
+Eric He had reported the calcium before us, in [a report](https://github.com/EricHe98/astronomy-research/pull/23) opened on 24 December 2026: 3.1 ± 0.3 angstroms. Our own values, measured after the look, in the same spectrum: a dark line of calcium at 3934.8 angstroms, 3.4 ± 0.2 angstroms strong and in both exposures (a second agent with a fit of its own: 3.3 ± 0.25). A weaker sign of silicon, 0.9 ± 0.3. Magnesium shows only in a narrow fit, 1.0 ± 0.15, because a wide helium line lies beside it. None of 20 ordinary white dwarfs has a calcium line of 1 angstrom. In the other three candidates we see none, which says little: three of the four listed rings show none in these spectra either.
 
 ## What the program doesn't count again
 
-The fits themselves (they need the spectra), the planted rings (84 of 100), the wrong places (1 of 7,984), the share explained by the night sky, the infrared light, the calcium on J0413+0721, the planted beats and planted moving pairs.
+The fits themselves (they need the spectra), the planted rings (84 of 100), the wrong places (1 of 7,984), the share explained by the night sky, the infrared light, the calcium on J0413+0721, its lines without the suspect pixel, the planted beats and planted moving pairs. Eric He's numbers aren't counted again either.
 
 ## Where the data come from
 
+- **First with J1959+2208 and J0039-0356:** A. Zarco, github.com/alejandrozarco/white-dwarfs-2026, 25 September 2026 (tables under CC BY 4.0; the few values quoted in the entry are named there as Zarco's).
+- **First list with all four:** Eric He, github.com/EricHe98/astronomy-research, 24 December 2026.
+- **Three of the four, 25 December 2026:** Derek Gathright, github.com/derek/starlord.
 - **Spectra:** [Sloan Digital Sky Survey, release 20](https://www.sdss.org/dr20/) (arXiv 2607.26149) and release 17. DESI, release 1 (CC BY 4.0). Funding for the Sloan Digital Sky Survey V has been provided by the Alfred P. Sloan Foundation, the Heising-Simons Foundation, the National Science Foundation, and the Participating Institutions. SDSS acknowledges support and resources from the Center for High-Performance Computing at the University of Utah. SDSS-V is managed by the Astrophysical Research Consortium for the Participating Institutions of the SDSS Collaboration. www.sdss.org.
 - **White dwarfs:** Gentile Fusillo and others 2021 (doi 10.1093/mnras/stab2672), from ESA's Gaia, processed by DPAC.
 - **Light:** NASA's TESS, light curves of the mission's own pipeline, from the MAST archive. CatWISE2020 (NASA's WISE and NEOWISE). VISTA Hemisphere Survey, release 5.
