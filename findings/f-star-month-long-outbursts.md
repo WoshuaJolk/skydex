@@ -67,7 +67,7 @@ reproduce:
     - path: findings/code/f-star-month-long-outbursts/quieting_gaia.csv
       label: "Gaia scatter before and after the outburst, 44 stars"
   repo: null
-  data_inputs: "Paper (14 pages), all tables, the list of 66,718 restless stars and the programs: https://doi.org/10.5281/zenodo.25762752"
+  data_inputs: "Paper (16 pages, version 2), all tables, the list of 66,718 restless stars and the programs: https://doi.org/10.5281/zenodo.25778122"
 credit:
   observed_by: "ESA Gaia (DPAC); Zwicky Transient Facility; NASA TESS; ASAS-SN"
   measured_by: "Misha Sychoff with Claude (Anthropic)"
