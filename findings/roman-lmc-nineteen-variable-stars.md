@@ -1,9 +1,9 @@
 ---
 id: roman-lmc-nineteen-variable-stars
 name: "RLMC-161102902047015"
-batch_count: 19
-short_description: "Nineteen faint stars toward the Large Magellanic Cloud that fade and brighten within hours, most like eclipsing pairs"
-claim: "Nineteen stars of F146 20.1-23.8 AB toward the Large Magellanic Cloud vary by 0.17-1.24 mag within 21 hours of Roman images and are in none of the variable star lists we compared. Each varies the same way in images that the search did not use (78-130 of them matched within 10 minutes of a searched image). Most look like eclipsing or contact binaries; these are candidates, from shape alone."
+batch_count: 16
+short_description: "Sixteen faint stars toward the Large Magellanic Cloud that fade and brighten within hours, most like eclipsing pairs"
+claim: "Sixteen stars of F146 20.1-23.8 AB toward the Large Magellanic Cloud vary by 0.17-1.24 mag within 21 hours of Roman images and are in none of the variable star lists we compared. Three more in the table were already published from JWST images by Wang et al. (2025); see Corrections. Each varies the same way in images that the search did not use (78-130 of them matched within 10 minutes of a searched image). Most look like eclipsing or contact binaries; these are candidates, from shape alone."
 claim_type: candidate-detection
 kind: variable-star
 uat:
@@ -22,7 +22,7 @@ images:
       label: "RLMC-161102902047015 · the light that is missing at minimum: bright minus faint images · N up, E left"
   fov_arcsec: 3.6
   figure: findings/assets/roman-lmc-nineteen-variable-stars/figure.webp
-  figure_caption: "All 19 light curves. Blue: images the search used. Orange: images it did not use."
+  figure_caption: "All 19 light curves, with the three that Wang et al. (2025) had published. Blue: images the search used. Orange: images it did not use."
 coords:
   ra_deg: 80.5514539
   dec_deg: -69.5298469
@@ -35,14 +35,14 @@ summary_rows:
     value: "0.17-1.24 mag"
     dim: "2.5 to 97.5 percent range, over 21 hours"
   - label: shapes
-    value: "8 contact or eclipsing binary-like, 5 repeated dips, 5 single dips, 1 smooth"
-    dim: "judged by eye"
+    value: "5 contact or eclipsing binary-like, 5 repeated dips, 5 single dips, 1 smooth"
+    dim: "judged by eye; the 16 stars only"
   - label: time between minima
-    value: "3.5-11.9 hours for 14"
+    value: "3.5-11.9 hours for 11"
     dim: "five stars dipped only once"
   - label: orbits, if binaries
-    value: "8.5-23.8 hours for the six with unequal minima"
-    dim: "7.1-20.0 hours for seven more, assuming two alike minima per orbit"
+    value: "8.6-23.8 hours for the five with unequal minima"
+    dim: "7.1-20.0 hours for five more, assuming two alike minima per orbit"
   - label: images not used in the search
     value: "correlation 0.86-0.97"
     dim: "0.5 percent of 5,233 ordinary stars reach 0.80"
@@ -54,7 +54,7 @@ reproduce:
     - path: findings/code/roman-lmc-nineteen-variable-stars/verify.py
       label: Recomputes the comparison with the unused images
     - path: findings/code/roman-lmc-nineteen-variable-stars/objects.csv
-      label: Position, raw flux, shifted magnitude, range, shape, times between minima, orbit and both tests
+      label: Position, raw flux, shifted magnitude, range, shape, times between minima, orbit, both tests, and earlier listing
     - path: findings/code/roman-lmc-nineteen-variable-stars/lightcurves.csv
       label: Every brightness measurement used (raw aperture flux), marked searched or unused
   repo: https://github.com/pie-tras/astro-research
@@ -62,15 +62,15 @@ reproduce:
 credit:
   observed_by: "NASA Nancy Grace Roman Space Telescope, Wide Field Instrument, program 1018"
   measured_by: "@pie-tras with Claude (Anthropic), by image subtraction"
-  found_by: "@pie-tras with Claude (Anthropic). The variable stars of this field were first listed by @pmcao, Anna Cao and Alex Cao, and by vishnu597"
+  found_by: "@pie-tras with Claude (Anthropic). The variable stars of this field were first listed by @pmcao, Anna Cao and Alex Cao, and by vishnu597; three of the 19 by Wang et al. (2025) from JWST images"
 data:
   survey: Roman WFI program 1018, crowded field in the Large Magellanic Cloud
   release: "Public commissioning images of 29-30 November 2026"
   usage_rules: Public data without exclusive access
 known_check:
   date: "2026-12-30"
-  sources: ["Skydex, all tables for this field, including roman-lmc-short-period-variable-candidates with its rejected stars", "OGLE-IV and OGLE-III variable stars", "Gaia DR4 variability flag", "VMC DR7 variable stars", "vishnu597's 4,076 candidates on Hugging Face", "Eclipsing candidates of N. Hernandez and lists of @praz88 on Zenodo", "scope-ml labels", "AAVSO VSX, through the copy in Harvard's VizieR", "MACHO and EROS-2 variable stars, same server", "SIMBAD, through Harvard's mirror (run by @pie-tras)"]
-  result: "No match for the 19. A twentieth star was left out because Gaia DR4 flags it as variable, without a type. VSX lists 1,981 stars in the field, none within 4.9 arcsec of the 19; it holds only 15 of the 66 OGLE stars we used as a control, so it is far from complete here. MACHO and EROS-2 have nothing within 6 arcsec. SIMBAD has nothing within 0.98 arcsec; the nearest is OGLE-LMC-LPV-47370, 0.96-0.99 arcsec from RLMC-161232762049467. The nearest Skydex entries are other stars: roman-lmc-j052206-693134 is 35 arcsec from the lead star, RLMC-161102902047015, and roman-lmc-j052215-693301 is 9 arcsec from RLMC-161113142045113. Four of the 19 are Gaia DR4 sources; Gaia gives no variability result for them. VMC settles little here: it also misses 105 of 106 known variables that we found."
+  sources: ["Skydex, all tables for this field, including roman-lmc-short-period-variable-candidates with its rejected stars", "OGLE-IV and OGLE-III variable stars", "Gaia DR4 variability flag", "VMC DR7 variable stars", "vishnu597's 4,076 candidates on Hugging Face", "Eclipsing candidates of N. Hernandez and lists of @praz88 on Zenodo", "scope-ml labels", "AAVSO VSX, through the copy in Harvard's VizieR", "MACHO and EROS-2 variable stars, same server", "SIMBAD, through Harvard's mirror (run by @pie-tras)", "JWST periodic variables of Wang et al. 2025, ApJS 279, 56 (added in the correction)"]
+  result: "Three of the 19 are in Wang et al. (2025), which we had missed; no match for the other 16. A twentieth star was left out because Gaia DR4 flags it as variable, without a type. VSX lists 1,981 stars in the field, none within 4.9 arcsec of the 19; it holds only 15 of the 66 OGLE stars we used as a control, so it is far from complete here. MACHO and EROS-2 have nothing within 6 arcsec. SIMBAD has nothing within 0.98 arcsec; the nearest is OGLE-LMC-LPV-47370, 0.96-0.99 arcsec from RLMC-161232762049467. The nearest Skydex entries are other stars: roman-lmc-j052206-693134 is 35 arcsec from the lead star, RLMC-161102902047015, and roman-lmc-j052215-693301 is 9 arcsec from RLMC-161113142045113. Four of the 19 are Gaia DR4 sources; Gaia gives no variability result for them. VMC settles little here: it also misses 105 of 106 known variables that we found."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -116,10 +116,10 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Nineteen faint stars toward a neighbouring galaxy dim and recover within hours, as pairs of stars do when one passes in front of the other. Others have already listed thousands of variable stars in the same Roman images; these are ones they do not have.
+Sixteen faint stars toward a neighbouring galaxy dim and recover within hours, as pairs of stars do when one passes in front of the other. Others have already listed thousands of variable stars in the same Roman images; these are ones they do not have. The table holds three more that were already known from the James Webb telescope.
 
 ## Introduction
-@pmcao, Anna Cao and Alex Cao published [16,978 periodic stars](https://skydex.org/roman-lmc-short-period-variable-candidates) from this field, and vishnu597 [4,076 candidates](https://huggingface.co/datasets/vishnu597/roman-wfi-lmc-timeseries-variables). We searched by subtracting images instead of using catalogue brightnesses, which helps where stars crowd together. Most of the 300 strongest events we found were already known or listed. This entry holds stars that were not.
+@pmcao, Anna Cao and Alex Cao published [16,978 periodic stars](https://skydex.org/roman-lmc-short-period-variable-candidates) from this field, and vishnu597 [4,076 candidates](https://huggingface.co/datasets/vishnu597/roman-wfi-lmc-timeseries-variables). We searched by subtracting images instead of using catalogue brightnesses, which helps where stars crowd together. Most of the 300 strongest events we found were already known or listed. This entry holds stars that were in no list we compared, and three that we later found in one (see Corrections).
 
 ## Methods
 We searched every fifth image of one detector, 130 in all, and kept stars that change smoothly over time. We then measured the same places in 130 other images of the same night and compared the two light curves at matching times. Times between minima come from a fit of up to 12 hours; where every second minimum has another depth, the orbit is twice that time. As a control we did the same for 5,233 ordinary stars.
@@ -133,15 +133,15 @@ All 19 repeat, with correlations of 0.86 to 0.97; 0.5 percent of the ordinary st
 | RLMC-161303882053074 | 20.4 | 0.28 | single dip | one dip | - | 0.96 |
 | RLMC-161232762049467 | 20.1 | 0.22 | smooth | 11.9 | - | 0.91 |
 | RLMC-160684682048459 | 22.4 | 0.80 | contact or eclipsing binary-like | 5.0 | 9.9 | 0.94 |
-| RLMC-160841242048338 | 22.8 | 0.75 | contact or eclipsing binary-like | 4.2 | 8.5 | 0.92 |
-| RLMC-160983362052887 | 22.3 | 0.53 | contact or eclipsing binary-like | 4.1 | 8.3* | 0.92 |
+| RLMC-160841242048338 (known) | 22.8 | 0.75 | contact or eclipsing binary-like | 4.2 | 8.5 | 0.92 |
+| RLMC-160983362052887 (known) | 22.3 | 0.53 | contact or eclipsing binary-like | 4.1 | 8.3* | 0.92 |
 | RLMC-161058222045408 | 22.6 | 0.52 | contact or eclipsing binary-like | 4.1 | 8.2* | 0.94 |
 | RLMC-161252082044850 | 22.7 | 0.53 | contact or eclipsing binary-like | 4.0 | 8.0* | 0.91 |
 | RLMC-161157062054787 | 23.2 | 0.77 | contact or eclipsing binary-like | 3.5 | 7.1* | 0.88 |
 | RLMC-160668342046303 | 22.4 | 0.47 | contact or eclipsing binary-like | 4.3 | 8.6 | 0.93 |
 | RLMC-160622802046005 | 21.2 | 0.17 | dips | 9.4 | 18.8 | 0.88 |
 | RLMC-160990862055694 | 22.5 | 0.48 | dips | 6.2 | 12.5* | 0.88 |
-| RLMC-160985342050332 | 23.3 | 1.01 | contact or eclipsing binary-like | 3.6 | 7.2* | 0.86 |
+| RLMC-160985342050332 (known) | 23.3 | 1.01 | contact or eclipsing binary-like | 3.6 | 7.2* | 0.86 |
 | RLMC-161113142045113 | 22.6 | 0.51 | single dip | one dip | - | 0.94 |
 | RLMC-160686002050023 | 21.2 | 0.30 | single dip | one dip | - | 0.97 |
 | RLMC-161004502054487 | 23.8 | 1.24 | dips | 7.0 | 13.9 | 0.93 |
@@ -149,9 +149,22 @@ All 19 repeat, with correlations of 0.86 to 0.97; 0.5 percent of the ordinary st
 | RLMC-160901662049040 | 22.2 | 0.36 | single dip | one dip | - | 0.96 |
 | RLMC-161044822054403 | 22.5 | 0.41 | dips | 11.9 | 23.8 | 0.93 |
 
+(known): already published by Wang et al. (2025).
+
 \* Assumes a binary with two alike minima per orbit; the others have minima of unequal depth.
 
 RLMC-161232762049467 lies 0.96 arcsec from the saturated red giant OGLE-LMC-LPV-47370, which is probably why Roman's catalogues miss it. Its change is not light from the giant: it is a point centred on the star, and at 15 other places as far from the giant the same change is at least 20 times weaker.
 
 ## Discussion
 These are candidates. All images come from one night and one detector, so a fault that lasts for hours could show in both sets, though it would hardly draw repeated eclipses. The 0.80 mark was set after we had seen the values. Times between minima rest on 21 hours, and the depth differences are 2 to 17 times their estimated errors, weakest for RLMC-160841242048338. In such a crowded field part of the light may come from neighbours, which makes the true changes larger. Magnitudes are our aperture values made 0.27 brighter, to match vishnu597's on 169 shared stars; the fluxes in the tables and charts are the raw, unshifted ones. Images on another date with the same orientation would confirm the periods.
+
+## Corrections
+2026-12-30: three of the 19 stars were not new. Wang et al. (2025, [ApJS 279, 56](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/ApJS/279/56)) had listed them as periodic variables from JWST images, within 0.03 arcsec of our places, and we had not compared with that list. The claim now covers the other 16; the three stay in the table, marked (known).
+
+| Star | Number in Wang et al. | Their type and period (hours) | Our time between minima (hours) |
+|---|---|---|---|
+| RLMC-160841242048338 | 71 | EW, 4.25 | 4.24 |
+| RLMC-160985342050332 | 58 | EW, 3.58 | 3.59 |
+| RLMC-160983362052887 | 223 | ROT, 6.77 | 4.13 |
+
+The JWST field covers only part of ours, so it cannot say anything about stars outside RA 80.36-80.60, Dec -69.54 to -69.46.
