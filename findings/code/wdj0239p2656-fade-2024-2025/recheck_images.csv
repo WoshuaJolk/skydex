@@ -1,0 +1,5 @@
+event,band,circle_radius_pixels,change,err,neighbours,neighbour_spread
+Nov-Feb,g,1.5,0.06,0.008,5.0,0.02
+Nov-Feb,g,2.5,0.031,0.007,5.0,0.012
+Nov-Feb,g,4.0,0.01,0.008,5.0,0.001
+Nov-Feb,g,6.0,-0.003,0.012,5.0,0.015

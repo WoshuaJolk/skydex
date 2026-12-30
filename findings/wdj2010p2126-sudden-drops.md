@@ -32,6 +32,8 @@ reproduce:
     - {path: findings/code/wdj2010p2126-sudden-drops/ztf_nights.csv, label: "Every ZTF exposure used, with the neighbour correction"}
     - {path: findings/code/wdj2010p2126-sudden-drops/neighbours.csv, label: "Change of the star and of each neighbour across each drop"}
     - {path: findings/code/wdj2010p2126-sudden-drops/gaia_dr4_transits.csv, label: "Gaia DR4 brightness, 2014 to 2019"}
+    - {path: findings/code/wdj2010p2126-sudden-drops/recheck_catalogue.csv, label: "Recheck: change and ZTF fit quality of the star and its nearest neighbours"}
+    - {path: findings/code/wdj2010p2126-sudden-drops/recheck_images.csv, label: "Recheck: change in circles of four sizes on the ZTF images"}
     - {path: findings/code/wdj2010p2126-sudden-drops/quoted.py, label: "Prints every number quoted here"}
     - {path: findings/code/wdj2010p2126-sudden-drops/measure.py, label: "How the ZTF table was made"}
   data_inputs: "ZTF DR24 light curves, public HATS files (Norder 6, Npix 13000); Gaia DR4 epoch photometry from the Gaia archive"
@@ -118,6 +120,8 @@ van Roestel et al. (2026) described three very hot white dwarfs whose light wand
 
 We searched ZTF light curves of about 10,700 white dwarfs for fades seen in both green and red light. We then compared this star with neighbours of similar brightness in the same images, because ZTF's calibration can drift by up to 0.1 mag over a small patch of sky for months. That check removed three other candidates.
 
+It isn't enough by itself. On 30th December Avi Agola [showed](https://skydex.org/wdj0239p2656-fade-2024-2025#followup-the-fade-is-a-camera-effect-a-neighbour-shares-it) that a fade we'd posted for another star was a camera effect, limited to a spot too small for that check to notice. So we've since tested this star in three stricter ways: against its closest neighbours whatever their brightness, by ZTF's own fit score, and by measuring its light directly on the images.
+
 ## Results
 
 | Drop | Green (g) | Red (r) |
@@ -130,8 +134,16 @@ The star was already faint when ZTF began in 2018 and brightened in spring 2020.
 
 Gaia saw an earlier fade. The star went from G 18.36 to 18.42 within 11 days in February and March 2015, and was at 18.53 in May. It then stayed within a few hundredths of that level until Gaia's data end in 2019.
 
+**The stricter tests agree that the drops are real.** The four nearest stars brighter than magnitude 18.5, all within 22″, change by less than 0.02 mag in every drop. About 25″ away, one star varies all the time and a close pair gets muddled together on some nights, but neither follows this star's drops. The fit score doesn't rise in the 2023 and 2024 drops. In 2021 it rises in green (0.78 to 1.05, from only seven images) but hardly in red. On the images, the star is fainter by about the same amount in circles of 1.5, 2.5 and 4 pixels, while a smeared star would look normal in the larger ones. ZTF also saw the star on a different part of its camera (field 1637), which shows the same faint level in 2018 and 2019, the same bright level in 2020 and 2021, and the same faint level after the 2023 and 2024 drops.
+
+We haven't been able to compare the 2015 fade with neighbouring stars in Gaia's data.
+
 ## Discussion
 
 Clumps of rubble crossing the star, or a change on its own surface, could both explain this. We can't tell which. The fades are slightly deeper in green than in red, which fits some dust but isn't proof of it.
 
 The temperature comes from colours, so it's uncertain, and the only published spectral type is an unsure one. A Gaia source of G 22.1 lies 0.6″ away, but it's too faint to cause a 14% change. A spectrum is the obvious next step.
+
+## Corrections
+
+- 2026-12-30: added stricter checks for camera effects, after Avi Agola's follow-up on another of our pages. The results on this page are unchanged.
