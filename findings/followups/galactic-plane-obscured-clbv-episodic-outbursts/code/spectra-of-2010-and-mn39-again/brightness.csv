@@ -1,0 +1,112 @@
+star,year,source,mag_3.4um,mag_4.6um
+MN81,2010.4,AllWISE (from the parent page),8.505,7.655
+MN81,2014.25,NEOWISE (from the parent page),8.09,7.2005
+MN81,2014.74,NEOWISE (from the parent page),8.13,7.2465
+MN81,2015.24,NEOWISE (from the parent page),7.6655,6.7845
+MN81,2015.73,NEOWISE (from the parent page),7.745,6.852
+MN81,2016.24,NEOWISE (from the parent page),7.928,6.972
+MN81,2016.71,NEOWISE (from the parent page),7.907,7.0235
+MN81,2017.24,NEOWISE (from the parent page),8.02,7.1195
+MN81,2017.7,NEOWISE (from the parent page),8.318,7.431
+MN81,2018.24,NEOWISE (from the parent page),8.379,7.554
+MN81,2018.69,NEOWISE (from the parent page),8.191,7.339
+MN81,2019.24,NEOWISE (from the parent page),8.266,7.397
+MN81,2019.69,NEOWISE (from the parent page),8.444,7.585
+MN81,2020.24,NEOWISE (from the parent page),8.368,7.533
+MN81,2020.69,NEOWISE (from the parent page),8.468,7.617
+MN81,2021.24,NEOWISE (from the parent page),8.507,7.656
+MN81,2021.69,NEOWISE (from the parent page),8.48,7.623
+MN81,2022.24,NEOWISE (from the parent page),8.399,7.558
+MN81,2022.69,NEOWISE (from the parent page),8.4965,7.621
+MN81,2023.24,NEOWISE (from the parent page),8.529,7.666
+MN81,2023.69,NEOWISE (from the parent page),8.522,7.6555
+MN81,2024.24,NEOWISE (from the parent page),8.458,7.603
+MN81,2025.68,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.42,7.62
+MN81,2025.68,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.36,7.48
+MN81,2026.25,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.46,7.63
+MN81,2026.25,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.4,7.48
+MN81,2026.67,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.47,7.65
+MN81,2026.67,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.41,7.5
+MN90,2010.4,AllWISE (from the parent page),7.52,6.566
+MN90,2014.76,NEOWISE (from the parent page),7.332,6.437
+MN90,2015.25,NEOWISE (from the parent page),7.486,6.539
+MN90,2015.74,NEOWISE (from the parent page),7.224,6.326
+MN90,2016.25,NEOWISE (from the parent page),7.192,6.362
+MN90,2016.72,NEOWISE (from the parent page),7.1835,6.412
+MN90,2017.25,NEOWISE (from the parent page),7.368,6.483
+MN90,2017.71,NEOWISE (from the parent page),7.467,6.564
+MN90,2018.25,NEOWISE (from the parent page),7.271,6.539
+MN90,2018.7,NEOWISE (from the parent page),7.2225,6.3095
+MN90,2019.25,NEOWISE (from the parent page),7.2925,6.513
+MN90,2019.7,NEOWISE (from the parent page),7.285,6.495
+MN90,2020.25,NEOWISE (from the parent page),7.029,6.283
+MN90,2020.7,NEOWISE (from the parent page),7.335,6.556
+MN90,2021.25,NEOWISE (from the parent page),6.9725,6.207
+MN90,2021.7,NEOWISE (from the parent page),6.8035,6.1145
+MN90,2022.25,NEOWISE (from the parent page),6.726,5.989
+MN90,2022.7,NEOWISE (from the parent page),6.685,6.219
+MN90,2023.25,NEOWISE (from the parent page),6.822,6.0295
+MN90,2023.7,NEOWISE (from the parent page),7.2945,6.526
+MN90,2024.25,NEOWISE (from the parent page),7.4655,6.707
+MN90,2025.69,"SPHEREx at 3.35 and 4.60 micrometers, measured",7.88,7.04
+MN90,2025.69,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",7.82,6.9
+MN90,2026.26,"SPHEREx at 3.35 and 4.60 micrometers, measured",7.96,7.11
+MN90,2026.26,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",7.9,6.97
+MN90,2026.67,"SPHEREx at 3.35 and 4.60 micrometers, measured",,6.86
+MN90,2026.67,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",,6.71
+MN39,2010.4,AllWISE (from the parent page),8.183,6.312
+MN39,2014.17,NEOWISE (from the parent page),7.696,5.475
+MN39,2014.66,NEOWISE (from the parent page),7.843,5.709
+MN39,2015.16,NEOWISE (from the parent page),8.0655,5.9195
+MN39,2015.65,NEOWISE (from the parent page),7.865,5.6045
+MN39,2016.17,NEOWISE (from the parent page),7.8555,5.601
+MN39,2016.63,NEOWISE (from the parent page),8.2895,6.201
+MN39,2017.16,NEOWISE (from the parent page),8.346,6.359
+MN39,2017.62,NEOWISE (from the parent page),8.4205,6.546
+MN39,2018.16,NEOWISE (from the parent page),8.685,6.8385
+MN39,2018.61,NEOWISE (from the parent page),8.854,7.036
+MN39,2019.17,NEOWISE (from the parent page),9.015,7.209
+MN39,2019.61,NEOWISE (from the parent page),9.1905,7.359
+MN39,2020.16,NEOWISE (from the parent page),9.194,7.377
+MN39,2020.61,NEOWISE (from the parent page),9.225,7.443
+MN39,2021.16,NEOWISE (from the parent page),9.155,7.338
+MN39,2021.61,NEOWISE (from the parent page),9.0955,7.297
+MN39,2022.17,NEOWISE (from the parent page),8.8945,7.0855
+MN39,2022.61,NEOWISE (from the parent page),9.027,7.214
+MN39,2023.16,NEOWISE (from the parent page),9.215,7.424
+MN39,2023.61,NEOWISE (from the parent page),9.197,7.4035
+MN39,2024.16,NEOWISE (from the parent page),9.1725,7.3565
+MN39,2025.6,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.11,6.07
+MN39,2025.6,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.05,5.93
+MN39,2026.16,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.08,6.13
+MN39,2026.16,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.02,5.98
+MN39,2026.6,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.48,6.47
+MN39,2026.6,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.42,6.33
+MN47,2010.4,AllWISE (from the parent page),7.9,6.985
+MN47,2014.18,NEOWISE (from the parent page),7.2975,6.4245
+MN47,2014.68,NEOWISE (from the parent page),7.591,6.71
+MN47,2015.18,NEOWISE (from the parent page),8.241,7.315
+MN47,2015.67,NEOWISE (from the parent page),8.208,7.232
+MN47,2016.18,NEOWISE (from the parent page),8.414,7.348
+MN47,2016.65,NEOWISE (from the parent page),8.615,7.542
+MN47,2017.18,NEOWISE (from the parent page),8.7165,7.662
+MN47,2017.63,NEOWISE (from the parent page),8.727,7.7205
+MN47,2018.17,NEOWISE (from the parent page),8.781,7.813
+MN47,2018.62,NEOWISE (from the parent page),8.817,7.858
+MN47,2019.18,NEOWISE (from the parent page),8.709,7.773
+MN47,2019.63,NEOWISE (from the parent page),8.765,7.774
+MN47,2020.18,NEOWISE (from the parent page),8.657,7.719
+MN47,2020.62,NEOWISE (from the parent page),8.562,7.626
+MN47,2021.18,NEOWISE (from the parent page),8.68,7.718
+MN47,2021.62,NEOWISE (from the parent page),8.738,7.785
+MN47,2022.18,NEOWISE (from the parent page),8.65,7.678
+MN47,2022.63,NEOWISE (from the parent page),8.478,7.525
+MN47,2023.18,NEOWISE (from the parent page),8.512,7.58
+MN47,2023.62,NEOWISE (from the parent page),8.56,7.5795
+MN47,2024.18,NEOWISE (from the parent page),8.468,7.5205
+MN47,2025.61,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.48,7.57
+MN47,2025.61,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.42,7.42
+MN47,2026.18,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.4,7.47
+MN47,2026.18,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.34,7.32
+MN47,2026.61,"SPHEREx at 3.35 and 4.60 micrometers, measured",8.55,7.63
+MN47,2026.61,"SPHEREx at 3.35 and 4.60 micrometers, 0.061 and 0.146 taken off (median of 5 and 7 hot comparison stars against AllWISE)",8.49,7.48
