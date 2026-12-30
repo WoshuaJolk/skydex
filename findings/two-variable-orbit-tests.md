@@ -1,9 +1,9 @@
 ---
 id: two-variable-orbit-tests
 name: Two short-period variables tested for ejection from the Galactic Centre or M4
-short_description: A 44 pc approach to M4 grows beyond 220 pc when the Milky Way disk mass changes by 20%.
+short_description: A 44 pc pass by M4 rests on one noisy spectrum. The other star misses the Galactic Centre by 1.40 kpc.
 claim_type: null-result
-claim: Neither proposed origin is secure. The nominal orbit of the 48.68-minute variable misses the Galactic Centre by 1.40 kpc. The 5.91-minute field passes near M4 only for a restricted choice of inputs.
+claim: Neither trajectory gives convincing evidence for ejection. One misses the Galactic Centre by 1.40 kpc. The other passes 44 pc from M4 in the reference model but 228 to 298 pc away when the disk mass changes by 20%.
 kind: Stellar orbit traceback
 hunt: galactic-centre-cluster-hvs
 uat:
@@ -24,10 +24,10 @@ identifiers:
 summary_rows:
 - label: 48.68 min variable
   value: 1.40 kpc
-  dim: Closest approach to the Galactic Centre 18.5 million years ago
+  dim: Nominal Galactic Centre approach 18.5 Myr ago. Two velocities differ by 39 km/s.
 - label: 5.91 min field
   value: 44 pc
-  dim: Nominal approach to M4 81 million years ago
+  dim: Nominal M4 approach 81 Myr ago. The only stellar spectrum has a signal-to-noise ratio of 1.25.
 - label: M4 sensitivity
   value: 228 to 298 pc
   dim: Closest distances in the two alternative disk models
@@ -38,7 +38,7 @@ images:
   figure_caption: Each dot marks the closest approach for one disk mass. The M4 trajectory changes much more than the Galactic Centre trajectory.
   figure: findings/assets/two-variable-orbit-tests/orbits.webp
 credit:
-  observed_by: ESA Gaia / DPAC and LAMOST DR9, with M4 data from H. Baumgardt and collaborators
+  observed_by: ESA Gaia / DPAC, LAMOST DR9 and cluster data from H. Baumgardt and collaborators
   measured_by: Xinghang Yu (Tianjin University)
   found_by: Xinghang Yu (@bestdo77)
 data:
@@ -55,10 +55,10 @@ known_check:
 reported_to: not yet
 reproduce:
   command: python3 findings/code/two-variable-orbit-tests/check.py
-  data_inputs: Attached astrometry, cluster parameters and LAMOST redshifts. NumPy and SciPy for the orbits. Matplotlib and Pillow for the optional figure.
+  data_inputs: Run check.py for the two targets and control.py for all 23 sources and 165 clusters. Run sensitivity.py to omit each selected target and azimuth.py to rotate the cluster system. These offline scripts use the attached tables and require NumPy and SciPy. The last two also require Numba. See README.md for details.
   files:
   - path: findings/code/two-variable-orbit-tests/README.md
-    label: Sample selection, assumptions and sources
+    label: Sample selection, assumptions, control experiment and sources
   - path: findings/code/two-variable-orbit-tests/astrometry.csv
     label: Two Gaia astrometric solutions and distance estimates
   - path: findings/code/two-variable-orbit-tests/spectra.csv
@@ -66,32 +66,60 @@ reproduce:
   - path: findings/code/two-variable-orbit-tests/cluster.csv
     label: M4 phase-space coordinates and uncertainties
   - path: findings/code/two-variable-orbit-tests/check.py
-    label: Orbit integrations and sensitivity tests
+    label: Orbit integrations and single-target sensitivity tests
   - path: findings/code/two-variable-orbit-tests/plot.py
     label: Draw the two separation curves for each disk model
+  - path: findings/code/two-variable-orbit-tests/sample23.csv
+    label: All 23 sources from the original exploratory sample with Gaia errors and selection roles
+  - path: findings/code/two-variable-orbit-tests/clusters165.csv
+    label: All 165 Baumgardt cluster phase-space rows and errors used in the original search
+  - path: findings/code/two-variable-orbit-tests/control.py
+    label: Perturb all 23 sources and 165 clusters together
+  - path: findings/code/two-variable-orbit-tests/control_summary.csv
+    label: Closest distances and frequencies across 200 trials per velocity width
+  - path: findings/code/two-variable-orbit-tests/sensitivity.py
+    label: Repeat each comparison with the highlighted target omitted
+  - path: findings/code/two-variable-orbit-tests/leave_out.csv
+    label: Counts with and without each target
+  - path: findings/code/two-variable-orbit-tests/azimuth.py
+    label: Rotate the cluster system around the Galactic axis
+  - path: findings/code/two-variable-orbit-tests/azimuth.csv
+    label: Closest approaches for each relative orientation
 ---
 
 ## Plain-language summary
 
-Could two stars with rapid changes in brightness have been thrown out of the Galactic Centre or the star cluster M4? One misses the centre by more than a thousand parsecs. The other passes close to M4 in one calculation, but the encounter moves hundreds of parsecs when I change the mass of the Milky Way disk.
+Did either star come from the Galactic Centre or the star cluster M4? The first star misses the centre by about 4,600 light-years. The second seems to pass much closer to M4, but its speed comes from a single noisy spectrum. Small changes to the model move the star far from the cluster.
 
 ## Introduction
 
-I previously reported [a 48.68450-minute cycle](https://skydex.org/gaia-four-block-periods) in Gaia DR4 3721011712221489536 and [a 5.907995-minute signal](https://skydex.org/gaia-periodic-fields) in the field of Gaia DR4 4514116288619507072. I selected these two cases after an exploratory orbit search. A close approach chosen from many trials can occur by chance.
+I previously reported [a 48.68450-minute cycle](https://skydex.org/gaia-four-block-periods) in Gaia DR4 3721011712221489536 and [a 5.907995-minute signal](https://skydex.org/gaia-periodic-fields) in the field of Gaia DR4 4514116288619507072. I selected these two cases after comparing 23 sources, including controls, with the Galactic Centre and 165 clusters.
 
 ## Methods
 
-I combined Gaia DR4 positions, parallaxes and proper motions with LAMOST DR9 redshifts and integrated the stars and [M4](https://people.smp.uq.edu.au/HolgerBaumgardt/globular/orbits.html) in the same Galactic potential. I checked the closest distances with a second integration method and repeated the calculation with a lighter and a heavier disk. In 5,000 trials per star I varied the astrometry and allowed for uncertainty in the stars' true radial velocities.
+I used Gaia astrometry, LAMOST spectra and the Baumgardt cluster catalogue to trace the orbits back 30 million years for the Galactic Centre and 100 million years for clusters. I tested two disk masses, 20% above and below the reference value, and an alternative Gaia distance. I varied each target's distance and velocity in 5,000 trials per setting.
+
+I then varied the entire sample together. Each source and cluster kept the same orbit across all its pairings in a trial. I repeated the comparison after removing the highlighted star from each search.
 
 ## Results
 
-| Variable | Possible origin | Closest approach | Disk mass −20% | Disk mass +20% |
-|---|---|---:|---:|---:|
-| 3721011712221489536 | Galactic Centre | 1,404 pc | 1,404 pc | 1,404 pc |
-| 4514116288619507072 | M4 | 44 pc | 298 pc | 228 pc |
+| Gaia DR4 source | Tested origin | Time ago | Closest distance | Lighter disk | Heavier disk |
+|---|---|---:|---:|---:|---:|
+| 3721011712221489536 | Galactic Centre | 18.52 Myr | 1,404 pc | 1,404 pc | 1,404 pc |
+| 4514116288619507072 | M4 | 81.08 Myr | 44 pc | 298 pc | 228 pc |
 
-The two spectra of the first star give about +82 and +121 km/s. Using them separately gives closest distances of 1.18 and 1.65 kpc. For the second star, the median distance from M4 at closest approach rose to 200 pc with an assumed velocity scatter of 30 km/s and 492 pc at 60 km/s.
+For the first star, only 0.06% and 0.16% of trials at velocity spreads of 25 and 50 km/s came within 50 pc of the centre. Its two LAMOST velocities, +121 and +82 km/s, give closest distances of 1.18 and 1.65 kpc. For the second star the only spectrum has a signal-to-noise ratio of 1.25. Its nominal 43.93 pc passage ranks first among 3,795 pairs. Using the Gaia GSP-Phot distance moves it to 486 pc.
+
+How often did any source come at least as close as the original target? Each row gives counts out of 200 trials at an assumed radial velocity spread.
+
+| Spread | Any cluster pair | Without 4514 | Galactic Centre | Without 3721 |
+|---|---:|---:|---:|---:|
+| 15 km/s | 40 | 18 | 106 | 0 |
+| 30 km/s | 32 | 19 | 111 | 0 |
+| 60 km/s | 33 | 27 | 102 | 6 |
 
 ## Discussion
 
-The only spectrum of the second star has a g-band signal-to-noise ratio of 1.25. Its inferred velocity of −57 km/s is too uncertain to establish an encounter with M4. Repeated spectroscopy could measure the velocity averaged over the brightness cycle and test whether the apparent passage survives.
+At 30 km/s, the first star itself accounts for all 111 Galactic Centre crossings of the 1.40 kpc threshold. These trials measure how sensitive the result is to the inputs.
+
+For a separate comparison I rotated the whole cluster system around the Galactic axis while keeping the stars fixed. In 100 of 720 orientations at least one pair came within 43.93 pc. A finer grid gives 410 of 2,880 (14.2%). These fractions describe a uniform rotation with fixed measurements. They do not give the probability that the M4 passage was accidental. Neither origin is secure. Repeated spectra at different phases of each cycle would help establish the stars' velocities.

@@ -1,0 +1,4 @@
+sigma_kms,trials,any_pair,any_gc,focal_pair,focal_gc,other_pair,other_gc,exclude_4514,any_pair_lt50
+15.0,200,40,106,21,106,20,0,18,49
+30.0,200,32,111,12,111,22,0,19,37
+60.0,200,33,102,3,99,30,6,27,42
