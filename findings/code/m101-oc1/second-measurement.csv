@@ -1,0 +1,35 @@
+place,kind,planted_first,planted_second,planted_third,share,share_error,word,pattern
+obj01,part,1.005,0.0,0.451,0.506,0.045,changed,"weaker after A, partly back in C"
+obj02,gone,1.255,0.0,0.0,0.006,0.040,changed,weaker after A
+obj03,ordinary,,,,,,no change seen,
+obj04,part,0.971,0.0,0.258,0.289,0.046,changed,"weaker after A, partly back in C"
+obj05,part,0.902,0.0,0.422,0.558,0.048,changed,"weaker after A, partly back in C"
+obj06,ordinary,,,,,,no change seen,
+obj07,part,1.009,0.0,0.305,0.304,0.044,changed,"weaker after A, partly back in C"
+obj08,late,0.0,0.0,1.107,,,changed,only in C
+obj09,back,1.241,0.0,1.241,1.055,0.040,changed,"weaker after A, back in C"
+obj10,late,0.0,0.0,1.096,,,changed,only in C
+obj11,part,1.159,0.0,0.362,0.304,0.035,changed,"weaker after A, partly back in C"
+obj12,gone,1.09,0.0,0.0,0.031,0.041,changed,weaker after A
+obj13,steady,0.776,0.776,0.776,,,no change seen,
+obj14,ordinary,,,,,,no change seen,
+obj15,ordinary,,,,,,no change seen,
+obj16,ordinary,,,,,,no change seen,
+obj17,ordinary,,,,,,no change seen,
+obj18,gone,1.078,0.0,0.0,-0.007,0.042,changed,weaker after A
+obj19,steady,1.034,1.034,1.034,,,no change seen,
+obj20,late,0.0,0.0,1.084,,,changed,only in C
+obj21,part,0.702,0.0,0.288,0.359,0.063,changed,"weaker after A, partly back in C"
+obj22,gone,1.108,0.0,0.0,-0.025,0.041,changed,weaker after A
+obj23,ordinary,,,,,,no change seen,
+obj24,ordinary,,,,,,no change seen,
+obj25,gone,0.795,0.0,0.0,0.043,0.056,changed,weaker after A
+obj26,back,1.177,0.0,1.177,1.051,0.042,changed,"weaker after A, back in C"
+obj27,M101-OC1,,,,0.376,0.046,changed,"weaker after A, partly back in C"
+obj28,ordinary,,,,,,no change seen,
+obj29,gone,0.71,0.0,0.0,0.040,0.060,changed,weaker after A
+obj30,ordinary,,,,,,no change seen,
+obj31,back,1.13,0.0,1.13,1.075,0.047,changed,"weaker after A, back in C"
+obj32,ordinary,,,,,,no change seen,
+obj33,ordinary,,,,-0.240,0.274,changed,weaker after A
+obj34,steady,1.203,1.203,1.203,,,no change seen,

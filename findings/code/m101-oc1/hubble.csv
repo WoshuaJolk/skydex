@@ -1,0 +1,10 @@
+day,camera_filter,color,light_against_november_2002,error,source,program
+1994-03-22 to 1995-04-17,F814W,red,0.745,0.17,"measured here, 4 nights","5397, 5766 (Jeremy Mould)"
+1994-03-22 to 1995-04-17,F555W,yellow-green,0.656,0.15,"measured here, 14 nights","5397, 5766 (Jeremy Mould)"
+2001-04-22,F547M,yellow-green,0.88,0.10,"measured here, added after the pictures had been opened",8591 (Douglas Richstone)
+2002-11-15,F814W,red,1,,the measure,9490 (Kip Kuntz)
+2002-11-15,F555W,yellow-green,1,,the measure,9490 (Kip Kuntz)
+2014-01-10,F547M,yellow-green,0.522,,"Neustadt and others 2021, 23.742 against 23.036 magnitudes",13361 (William Blair)
+2014-10-18,F547M,yellow-green,0.236,,"Neustadt and others 2021, 24.605 against 23.036 magnitudes",13361 (William Blair)
+2017-06-17,F814W,red,0.255,0.043,measured here,14678 (Benjamin Shappee)
+2023-02-22,F814W,red,0.530,0.052,measured here,17144 (Christopher Kochanek)
