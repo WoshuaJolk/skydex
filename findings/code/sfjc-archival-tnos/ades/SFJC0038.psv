@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival DECam images (NOIRLab Astro Data Archive).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S20421B|CCD|W84|2019-04-06T02:47:16.745Z|204.065286|-29.733397|0.10|0.11|0.5|0.87|Gaia3|24.95|0.15|Pr|Gaia3|0.03|359|1.2|1500|K|6 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-04-06T06:14:08.567Z|204.062405|-29.732686|0.16|0.12|0.5|0.79|Gaia3|25.17|0.18|Pr|Gaia3|0.03|366|1.2|1500|K|6 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-04-07T03:09:43.439Z|204.045473|-29.728202|0.16|0.12|0.5|0.86|Gaia3|25.02|0.15|Pr|Gaia3|0.02|340|1.0|1250|K|5 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-04-07T07:07:18.841Z|204.042142|-29.727340|0.12|0.10|0.5|0.92|Gaia3|25.15|0.13|Pr|Gaia3|0.02|341|0.9|1750|K|7 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-04-08T03:19:22.075Z|204.025737|-29.722886|0.14|0.12|0.5|0.86|Gaia3|25.10|0.15|Pr|Gaia3|0.02|348|1.0|1750|K|7 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-04-08T06:55:38.546Z|204.022853|-29.722136|0.12|0.12|0.5|0.92|Gaia3|24.99|0.13|Pr|Gaia3|0.02|330|0.9|1250|K|5 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-05-10T01:32:00.224Z|203.411222|-29.486972|0.14|0.17|0.5|0.83|Gaia3|24.89|0.16|Pr|Gaia3|0.02|341|1.2|1250|K|5 exposures shifted along the motion and stacked
+||S20421B|CCD|W84|2019-05-10T04:38:53.728Z|203.408895|-29.485764|0.25|0.21|0.5|0.65|Gaia3|25.43|0.25|Pr|Gaia3|0.02|346|1.2|1250|K|5 exposures shifted along the motion and stacked

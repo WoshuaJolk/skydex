@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name M. Laychak
+! name J. Luthe
+! name T. Burdullis
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S31616B|CCD|T14|2004-07-21T11:17:01.090Z|316.454766|-16.479129|0.12|0.10|0.5|0.91|Gaia3|||||0.03|176|1.1|3681|K|8 exposures shifted along the motion and stacked
+||S31616B|CCD|T14|2004-07-21T12:49:26.530Z|316.453590|-16.479491|0.13|0.13|0.5|0.87|Gaia3|||||0.03|178|1.2|5061|K|11 exposures shifted along the motion and stacked
+||S31616B|CCD|T14|2004-07-23T10:13:06.230Z|316.417587|-16.490268|0.13|0.14|0.5|0.84|Gaia3|||||0.02|162|0.8|3221|K|7 exposures shifted along the motion and stacked
+||S31616B|CCD|T14|2004-07-23T11:26:08.209Z|316.416602|-16.490577|0.12|0.12|0.5|0.90|Gaia3|||||0.02|165|0.8|3681|K|8 exposures shifted along the motion and stacked
+||S31616B|CCD|T14|2004-08-11T08:04:24.990Z|316.046577|-16.600919|0.05|0.05|0.5|1.14|Gaia3|||||0.03|168|0.8|4231|K|9 exposures shifted along the motion and stacked
+||S31616B|CCD|T14|2004-08-11T09:39:06.127Z|316.045268|-16.601313|0.05|0.05|0.5|1.15|Gaia3|||||0.02|170|0.9|4231|K|9 exposures shifted along the motion and stacked

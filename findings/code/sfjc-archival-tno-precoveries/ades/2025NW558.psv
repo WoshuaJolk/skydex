@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name L. Wells
+! name C. Wipper
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2025 NW558||CCD|T14|2020-06-27T12:06:48.046Z|301.180537|-20.682451|0.05|0.05|0.5|1.35|Gaia3|||||0.05|360|0.7|1436|K|7 exposures shifted along the motion and stacked
+|2025 NW558||CCD|T14|2020-06-27T12:29:27.321Z|301.180215|-20.682517|0.05|0.05|0.5|1.40|Gaia3|||||0.05|371|0.7|1641|K|8 exposures shifted along the motion and stacked
+|2025 NW558||CCD|T14|2020-06-28T11:58:44.535Z|301.160469|-20.686418|0.05|0.05|0.5|1.56|Gaia3|||||0.05|381|0.7|2461|K|12 exposures shifted along the motion and stacked
+|2025 NW558||CCD|T14|2020-06-28T13:07:12.509Z|301.159488|-20.686602|0.05|0.05|0.5|1.55|Gaia3|||||0.06|387|0.7|2256|K|11 exposures shifted along the motion and stacked

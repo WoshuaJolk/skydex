@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name C. Crowder
+! name C. Wipper
+! name D. Woodworth
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to r and i).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S13335A|CCD|T14|2018-12-31T13:27:10.179Z|132.573348|11.384374|0.17|0.15|0.5|0.66|Gaia3|24.22|0.24|Pi|Gaia3|0.02|111|0.9|606|K|5 exposures shifted along the motion and stacked
+||S13335A|CCD|T14|2018-12-31T14:00:09.081Z|132.572895|11.384437|0.12|0.12|0.5|0.73|Gaia3|24.29|0.21|Pi|Gaia3|0.01|102|0.7|363|K|3 exposures shifted along the motion and stacked
+||S13335A|CCD|T14|2019-01-03T08:49:55.341Z|132.519178|11.390603|0.11|0.10|0.5|0.89|Gaia3|23.91|0.15|Pi|Gaia3|0.01|99|0.6|605|K|5 exposures shifted along the motion and stacked
+||S13335A|CCD|T14|2019-01-03T15:17:14.170Z|132.513780|11.391229|0.15|0.12|0.5|0.80|Gaia3|24.02|0.18|Pi|Gaia3|0.01|102|0.7|484|K|4 exposures shifted along the motion and stacked
+||S13335A|CCD|T14|2019-01-08T09:09:00.034Z|132.418100|11.403789|0.17|0.08|0.5|0.79|Gaia3|24.07|0.18|Pi|Gaia3|0.01|104|0.8|363|K|3 exposures shifted along the motion and stacked
+||S13335A|CCD|T14|2019-01-08T15:52:06.051Z|132.412171|11.404628|0.13|0.13|0.5|0.74|Gaia3|||||0.02|103|0.9|363|K|3 exposures shifted along the motion and stacked; magnitude left out: a galaxy 2.8" away adds to the body's light

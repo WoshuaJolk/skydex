@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival DECam images (NOIRLab Astro Data Archive).
+! line The published orbit misses these positions by about 2 deg; see the Helpdesk note.
+! line They link with barycentric a = 235 au.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2026 EB136||CCD|W84|2016-05-01T03:39:19.254Z|211.424945|-6.339572|0.11|0.11|0.5|0.95|Gaia3|||||0.03|168|1.0|160|K|4 exposures shifted along the motion and stacked
+|2026 EB136||CCD|W84|2016-05-01T03:55:00.121Z|211.424808|-6.339556|0.11|0.10|0.5|0.93|Gaia3|||||0.02|154|1.0|300|K|3 exposures shifted along the motion and stacked
+|2026 EB136||CCD|W84|2016-05-03T06:03:23.165Z|211.398267|-6.331334|0.07|0.08|0.5|1.03|Gaia3|||||0.03|170|1.0|260|K|5 exposures shifted along the motion and stacked
+|2026 EB136||CCD|W84|2016-05-03T07:55:34.402Z|211.397232|-6.331089|0.10|0.10|0.5|0.91|Gaia3|||||0.06|161|1.2|400|K|4 exposures shifted along the motion and stacked

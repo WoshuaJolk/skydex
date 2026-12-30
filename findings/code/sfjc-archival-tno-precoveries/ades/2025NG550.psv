@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name L. Wells
+! name C. Wipper
+! name C. Crowder
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2025 NG550||CCD|T14|2020-06-27T12:11:02.865Z|301.033075|-20.614663|0.05|0.05|0.5|1.76|Gaia3|||||0.04|368|0.7|2256|K|11 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-06-27T13:18:13.847Z|301.032166|-20.614843|0.05|0.05|0.5|1.71|Gaia3|||||0.05|391|0.8|3282|K|16 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-06-28T11:51:57.464Z|301.014109|-20.618433|0.05|0.05|0.5|1.71|Gaia3|||||0.04|387|0.7|2872|K|14 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-06-28T13:09:30.898Z|301.013045|-20.618638|0.05|0.05|0.5|1.67|Gaia3|||||0.05|391|0.7|2461|K|12 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-07-23T08:47:33.817Z|300.500868|-20.718947|0.12|0.13|0.5|0.68|Gaia3|||||0.06|385|0.7|410|K|2 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-07-23T08:59:50.488Z|300.500691|-20.718993|0.14|0.15|0.5|0.64|Gaia3|||||0.06|406|0.8|820|K|4 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-07-24T10:14:14.483Z|300.478361|-20.723301|0.15|0.08|0.5|0.69|Gaia3|||||0.05|412|0.8|3076|K|15 exposures shifted along the motion and stacked
+|2025 NG550||CCD|T14|2020-07-24T11:21:33.136Z|300.477350|-20.723451|0.09|0.11|0.5|0.81|Gaia3|||||0.05|407|0.8|1025|K|5 exposures shifted along the motion and stacked

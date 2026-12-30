@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name C. Wipper
+! name L. Wells
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to r and i).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S13322B|CCD|T14|2018-12-15T13:50:02.048Z|133.268933|11.642127|0.16|0.13|0.5|0.74|Gaia3|24.09|0.20|Pi|Gaia3|0.01|96|0.9|363|K|3 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2018-12-15T14:46:24.438Z|133.268389|11.642057|0.09|0.09|0.5|0.85|Gaia3|24.00|0.17|Pi|Gaia3|0.02|97|1.0|606|K|5 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2018-12-16T11:30:53.897Z|133.256740|11.642074|0.26|0.22|0.5|0.66|Gaia3|24.01|0.24|Pi|Gaia3|0.01|95|0.9|484|K|4 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2018-12-16T15:35:44.305Z|133.254346|11.642147|0.26|0.21|0.5|0.70|Gaia3|24.07|0.23|Pi|Gaia3|0.01|92|0.8|606|K|5 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2018-12-17T15:03:50.317Z|133.240768|11.642236|0.24|0.21|0.5|0.72|Gaia3|23.94|0.22|Pi|Gaia3|0.01|97|0.9|727|K|6 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2018-12-17T15:18:06.978Z|133.240693|11.642257|0.21|0.16|0.5|0.80|Gaia3|23.78|0.18|Pi|Gaia3|0.01|94|0.8|484|K|4 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2019-02-04T09:37:20.462Z|132.313075|11.761756|0.14|0.18|0.5|0.80|Gaia3|23.67|0.18|Pi|Gaia3|0.01|90|0.6|727|K|6 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2019-02-04T12:43:45.308Z|132.310344|11.762274|0.11|0.12|0.5|0.87|Gaia3|23.83|0.16|Pi|Gaia3|0.01|92|0.7|484|K|4 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2019-02-05T09:12:24.354Z|132.292329|11.765721|0.19|0.18|0.5|0.61|Gaia3|24.09|0.27|Pi|Gaia3|0.01|88|0.5|363|K|3 exposures shifted along the motion and stacked
+||S13322B|CCD|T14|2019-02-05T11:09:37.993Z|132.290539|11.766031|0.16|0.15|0.5|0.74|Gaia3|23.99|0.20|Pi|Gaia3|0.01|89|0.6|484|K|4 exposures shifted along the motion and stacked

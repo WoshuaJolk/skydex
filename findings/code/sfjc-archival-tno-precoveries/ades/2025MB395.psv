@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name C. Crowder
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2025 MB395||CCD|T14|2020-07-22T09:00:06.723Z|301.447842|-21.073891|0.06|0.06|0.5|1.12|Gaia3|||||0.05|377|0.8|410|K|2 exposures shifted along the motion and stacked
+|2025 MB395||CCD|T14|2020-07-22T09:08:03.687Z|301.447712|-21.073918|0.07|0.06|0.5|1.05|Gaia3|||||0.04|373|0.7|410|K|2 exposures shifted along the motion and stacked
+|2025 MB395||CCD|T14|2020-07-23T08:50:57.121Z|301.424224|-21.079096|0.07|0.07|0.5|0.96|Gaia3|||||0.05|358|0.7|615|K|3 exposures shifted along the motion and stacked
+|2025 MB395||CCD|T14|2020-07-23T09:05:24.191Z|301.423986|-21.079142|0.08|0.08|0.5|0.91|Gaia3|||||0.05|383|0.9|615|K|3 exposures shifted along the motion and stacked
+|2025 MB395||CCD|T14|2020-07-24T09:08:12.589Z|301.400202|-21.084371|0.05|0.06|0.5|1.11|Gaia3|||||0.05|371|0.8|2461|K|12 exposures shifted along the motion and stacked
+|2025 MB395||CCD|T14|2020-07-24T10:51:21.153Z|301.398485|-21.084747|0.06|0.06|0.5|1.05|Gaia3|||||0.05|360|0.8|2461|K|12 exposures shifted along the motion and stacked

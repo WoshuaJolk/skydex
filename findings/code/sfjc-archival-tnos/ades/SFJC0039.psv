@@ -1,0 +1,31 @@
+# version=2022
+# observatory
+! mpcCode X11
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+! fRatio 5.5
+! pixelScale 0.214
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival VST OmegaCAM images (ESO Science Archive).
+! line Includes images of ESO programme 114.27TZ.001 (INAF guaranteed time).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S20166A|CCD|X11|2025-04-26T05:21:50.143Z|200.592985|-17.443587|0.14|0.14|0.5|0.76|Gaia3|||||0.02|131|0.8|900|K|3 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-04-26T05:51:13.063Z|200.592556|-17.443461|0.10|0.10|0.5|0.93|Gaia3|||||0.03|126|0.7|1200|K|4 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-04-27T01:05:01.398Z|200.575241|-17.438164|0.09|0.09|0.5|1.04|Gaia3|||||0.04|131|1.0|4500|K|15 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-04-27T03:11:07.650Z|200.573319|-17.437599|0.08|0.08|0.5|1.01|Gaia3|||||0.02|128|0.7|2100|K|7 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-01T00:41:45.631Z|200.490067|-17.411726|0.09|0.09|0.5|1.01|Gaia3|23.75|0.11|Pr|Gaia3|0.02|130|0.8|1800|K|6 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-01T03:36:01.665Z|200.487483|-17.410937|0.10|0.10|0.5|1.00|Gaia3|23.89|0.11|Pr|Gaia3|0.02|133|1.0|2700|K|9 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-02T01:25:49.578Z|200.468361|-17.404843|0.09|0.09|0.5|0.99|Gaia3|23.90|0.11|Pr|Gaia3|0.02|133|0.8|1800|K|6 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-02T04:24:58.227Z|200.465703|-17.404015|0.10|0.09|0.5|0.94|Gaia3|23.98|0.13|Pr|Gaia3|0.02|133|0.8|1800|K|6 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-04T05:03:17.858Z|200.423524|-17.390474|0.12|0.11|0.5|0.78|Gaia3|24.06|0.18|Pr|Gaia3|0.02|127|0.7|600|K|2 exposures shifted along the motion and stacked
+||S20166A|CCD|X11|2025-05-04T05:21:40.490Z|200.423293|-17.390337|0.10|0.10|0.5|0.85|Gaia3|23.86|0.17|Pr|Gaia3|0.02|128|0.7|600|K|2 exposures shifted along the motion and stacked

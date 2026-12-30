@@ -1,0 +1,26 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name A. Draginda
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2026 DP91||CCD|T14|2009-01-26T11:24:21.530Z|145.099536|12.416767|0.05|0.05|0.5|1.35|Gaia3|22.348|0.053|Pr|Gaia3|0.01|58|0.8|360|K|3 exposures shifted along the motion and stacked
+|2026 DP91||CCD|T14|2009-01-26T11:58:50.804Z|145.099027|12.416959|0.05|0.05|0.5|1.40|Gaia3|22.349|0.048|Pr|Gaia3|0.02|58|1.0|480|K|4 exposures shifted along the motion and stacked
+|2026 DP91||CCD|T14|2009-01-27T09:41:20.308Z|145.080094|12.424232|0.05|0.05|0.5|1.53|Gaia3|22.435|0.038|Pr|Gaia3|0.02|57|1.3|360|K|3 exposures shifted along the motion and stacked
+|2026 DP91||CCD|T14|2009-01-27T10:26:37.456Z|145.079421|12.424482|0.05|0.05|0.5|1.50|Gaia3|22.413|0.040|Pr|Gaia3|0.03|56|1.4|600|K|5 exposures shifted along the motion and stacked

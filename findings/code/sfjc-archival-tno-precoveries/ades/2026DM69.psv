@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# observers
+! name B. Miller
+! name J. Franck
+! name S. Perina
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to r and i).
+! line Archival DECam images (NOIRLab Astro Data Archive).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2026 DM69||CCD|W84|2015-04-23T02:10:02.747Z|178.486485|-26.249778|0.07|0.08|0.5|1.04|Gaia3|23.20|0.11|Pi|Gaia3|0.02|225|0.9|600|K|5 exposures shifted along the motion and stacked
+|2026 DM69||CCD|W84|2015-04-23T05:59:25.141Z|178.483824|-26.247494|0.07|0.07|0.5|1.04|Gaia3|23.17|0.11|Pi|Gaia3|0.02|229|1.0|480|K|4 exposures shifted along the motion and stacked
+|2026 DM69||CCD|W84|2015-04-24T00:07:49.384Z|178.471575|-26.236765|0.09|0.07|0.5|0.97|Gaia3|23.18|0.13|Pi|Gaia3|0.02|223|0.9|240|K|2 exposures shifted along the motion and stacked
+|2026 DM69||CCD|W84|2015-04-24T03:43:51.044Z|178.469081|-26.234593|0.07|0.08|0.5|1.03|Gaia3|23.04|0.11|Pi|Gaia3|0.03|236|1.1|360|K|3 exposures shifted along the motion and stacked

@@ -1,0 +1,28 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival DECam images (NOIRLab Astro Data Archive).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2026 HB20||CCD|W84|2015-05-31T00:16:55.259Z|185.465389|-9.493335|0.09|0.09|0.5|1.04|Gaia3|23.32|0.10|Pr|Gaia3|0.03|120|1.0|3000|K|10 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-05-31T02:39:28.558Z|185.464601|-9.492857|0.08|0.09|0.5|1.08|Gaia3|23.191|0.093|Pr|Gaia3|0.03|123|1.2|4500|K|15 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-01T00:10:07.500Z|185.457966|-9.488560|0.08|0.08|0.5|1.10|Gaia3|23.330|0.089|Pr|Gaia3|0.02|111|1.0|1800|K|6 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-01T02:47:21.935Z|185.457138|-9.488065|0.07|0.07|0.5|1.17|Gaia3|23.277|0.076|Pr|Gaia3|0.03|114|1.1|3600|K|12 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-01T23:42:47.593Z|185.451038|-9.484024|0.09|0.09|0.5|1.01|Gaia3|23.14|0.11|Pr|Gaia3|0.03|124|1.3|1800|K|6 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-02T01:39:29.726Z|185.450461|-9.483606|0.13|0.12|0.5|0.89|Gaia3|23.44|0.14|Pr|Gaia3|0.03|122|1.1|1500|K|5 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-02T23:25:01.157Z|185.444454|-9.479566|0.09|0.11|0.5|0.95|Gaia3|23.31|0.12|Pr|Gaia3|0.05|115|1.2|900|K|3 exposures shifted along the motion and stacked
+|2026 HB20||CCD|W84|2015-06-03T01:28:42.150Z|185.443943|-9.479155|0.11|0.10|0.5|0.97|Gaia3|23.34|0.12|Pr|Gaia3|0.07|129|1.4|2100|K|7 exposures shifted along the motion and stacked

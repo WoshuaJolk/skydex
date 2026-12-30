@@ -1,0 +1,24 @@
+# version=2022
+# observatory
+! mpcCode X11
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 2.6
+! detector CCD
+! fRatio 5.5
+! pixelScale 0.214
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival VST OmegaCAM images (ESO Science Archive).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+|2026 HZ27||CCD|X11|2018-05-16T05:26:40.257Z|210.057157|-11.197319|0.12|0.11|0.5|0.97|Gaia3|||||0.03|128|1.1|1200|K|4 exposures shifted along the motion and stacked
+|2026 HZ27||CCD|X11|2018-05-16T06:24:21.599Z|210.056386|-11.197035|0.14|0.15|0.5|0.88|Gaia3|23.43|0.14|Pr|Gaia3|0.02|125|0.7|1200|K|4 exposures shifted along the motion and stacked
+|2026 HZ27||CCD|X11|2018-05-17T05:14:15.840Z|210.040001|-11.191280|0.05|0.05|0.5|1.16|Gaia3|23.697|0.078|Pr|Gaia3|0.02|129|0.7|1200|K|4 exposures shifted along the motion and stacked
+|2026 HZ27||CCD|X11|2018-05-17T06:10:30.582Z|210.039302|-11.191043|0.07|0.07|0.5|0.96|Gaia3|23.94|0.12|Pr|Gaia3|0.02|136|0.7|1500|K|5 exposures shifted along the motion and stacked
