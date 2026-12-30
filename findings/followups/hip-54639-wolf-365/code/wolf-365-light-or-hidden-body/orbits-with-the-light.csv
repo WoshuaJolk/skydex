@@ -1,0 +1,33 @@
+used,masses_equally_likely,quantity,p2.5,p16,p50,p84,p97.5
+place,per factor,mass_suns,0.0876,0.1133,0.1649,0.285,0.4743
+place,per factor,period_years,64.4022,83.7429,128.4715,203.7672,275.6875
+place,per factor,distance_december_2006_mas,29.0459,40.307,53.1401,65.6085,78.9081
+place,per factor,distance_mid_2017_mas,135.1377,144.0687,153.7637,164.4926,182.5663
+place,per factor,direction_mid_2017_deg,300.3495,302.5013,304.7274,307.1276,309.5122
+place,per factor,distance_spring_2027_mas,192.3188,198.9435,205.0059,210.8135,216.2826
+place,per factor,direction_spring_2027_deg,314.8171,316.0782,317.3787,318.7592,320.1672
+place,per factor,speed_early_2009_minus_mid_2017_km_s,-0.9217,-0.827,-0.7267,-0.6328,-0.5186
+place,per sun,mass_suns,0.0932,0.1274,0.1956,0.3453,0.4876
+place,per sun,period_years,61.5955,84.657,133.4487,209.4784,275.05
+place,per sun,distance_december_2006_mas,30.2082,41.3139,53.9881,66.9291,83.0376
+place,per sun,distance_mid_2017_mas,132.9341,141.7187,152.1342,162.868,182.9932
+place,per sun,direction_mid_2017_deg,300.2683,302.4362,304.6801,307.0145,309.616
+place,per sun,distance_spring_2027_mas,192.6818,199.5315,205.7949,211.6911,217.4619
+place,per sun,direction_spring_2027_deg,314.787,316.0856,317.4039,318.7737,320.0914
+place,per sun,speed_early_2009_minus_mid_2017_km_s,-0.9474,-0.8619,-0.7612,-0.6582,-0.5193
+place and brightness,per factor,mass_suns,0.1026,0.1136,0.1298,0.1515,0.179
+place and brightness,per factor,period_years,54.8916,75.2369,112.9899,193.3146,274.5952
+place and brightness,per factor,distance_december_2006_mas,27.4023,37.3102,49.4283,62.315,75.2909
+place and brightness,per factor,distance_mid_2017_mas,139.4434,148.2798,158.0114,169.5277,194.8132
+place and brightness,per factor,direction_mid_2017_deg,301.0399,303.1504,305.3942,307.7714,310.3782
+place and brightness,per factor,distance_spring_2027_mas,190.9204,197.6519,203.8656,209.743,215.2138
+place and brightness,per factor,direction_spring_2027_deg,314.6493,315.9107,317.238,318.5405,319.8497
+place and brightness,per factor,speed_early_2009_minus_mid_2017_km_s,-0.801,-0.7395,-0.6748,-0.6012,-0.3967
+place and brightness,per sun,mass_suns,0.1034,0.1152,0.1321,0.1537,0.1794
+place and brightness,per sun,period_years,55.0483,74.4129,108.699,174.6722,264.4826
+place and brightness,per sun,distance_december_2006_mas,27.1539,36.6838,48.4935,61.8114,76.1162
+place and brightness,per sun,distance_mid_2017_mas,139.348,148.2491,158.146,169.8329,194.1942
+place and brightness,per sun,direction_mid_2017_deg,301.1554,303.2602,305.5019,307.8785,310.1854
+place and brightness,per sun,distance_spring_2027_mas,190.5536,197.3087,203.639,209.6781,215.1759
+place and brightness,per sun,direction_spring_2027_deg,314.7022,315.9193,317.2188,318.543,319.8878
+place and brightness,per sun,speed_early_2009_minus_mid_2017_km_s,-0.8,-0.7417,-0.6787,-0.6039,-0.4253
