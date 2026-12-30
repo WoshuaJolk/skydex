@@ -1,0 +1,4 @@
+mjd,f1_hz_per_s,f1_error,f2_hz_per_s2,source
+49080,-2.186137e-13,1.5e-15,,D'Amico et al. 1998 (error enlarged for the unfitted second derivative)
+55335,-1.96145e-13,3e-16,3.63e-23,Parthasarathy et al. 2019 and 2020
+59400,-1.848561e-13,1e-16,2.566e-23,Keith et al. 2024 (MeerKAT)
