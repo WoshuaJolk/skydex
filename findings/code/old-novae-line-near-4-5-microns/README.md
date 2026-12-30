@@ -3,7 +3,7 @@
 `python3 numbers.py` needs no packages. It applies our rule to the light of all 52 stars, fits both lines and prints the shares, ranges and age counts of the entry. Only the range for the third program isn't printed: 13 of 50 is 26%, 15 to 39%, by the same formula.
 
 - `novae-light.csv`: the light at the place of each nova in every single SPHEREx picture. `half`: learn (the rule was made on these), test (looked at only afterwards), paper (the two stars of Karambelkar and others 2026). `date_mjd`, `detector`, `wavelength_um`, `light_mJy`, `error_mJy`.
-- `strengths.csv`: eruption (for PGIR22akgylf and V606 Vul the brightest day, some months after they were found), years from the eruption to SPHEREx's first and last look, and the strength of both lines with errors (`Mg` at 4.487 µm, `Ar` at 4.528 µm, both of width 0.018). Fitted after the count.
+- `strengths.csv`: eruption (for PGIR22akgylf and V606 Vul the brightest day, some months after they were found), years from the eruption to SPHEREx's first and last look, and the strength of both lines with errors (`Mg` at 4.487 µm, which may be magnesium or aluminum, `Ar` at 4.528 µm, both of width 0.018). Fitted after the count.
 - `blind-answers.csv`: the 121 answers of the second agent, given before the names were opened. `what_it_was` was added afterwards. `program_answer` and `final_answer` differ for one star, V1391 Cas. V2029 Aql was measured at a place 4 arcseconds off.
 - `blind-program.py`: its program, SHA-256 74689ff91f97603ad7d1a4721c262c775ebc00fb8e68f7668111fd8c5c61ff82. It needs the small pictures (not here), numpy and scipy.
 - `second-look.csv`: the same program, once, on 15 eruptions of unknown kind and 15 empty places.

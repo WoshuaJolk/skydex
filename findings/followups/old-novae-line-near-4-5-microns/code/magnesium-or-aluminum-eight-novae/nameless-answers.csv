@@ -1,0 +1,25 @@
+number,what,name,middle,error,speed,poor,true_middle_if_made_up
+1,made-up aluminum line,,4.48297,0.00254,3250,no,4.47958
+2,nova,V7992 Sgr,4.48405,0.00133,1500,no,
+3,nebula,,4.48595,0.00132,750,no,
+4,nebula,,4.48101,0.00235,1000,no,
+5,made-up aluminum line,,4.47934,0.00415,3000,yes,4.48048
+6,made-up aluminum line,,4.48254,0.00317,4250,no,4.48066
+7,made-up aluminum line,,4.48025,0.00134,2500,no,4.47943
+8,nebula,,4.48413,0.00159,500,no,
+9,nova,V1724 Sco,4.48208,0.00126,1250,no,
+10,nebula,,4.48609,0.00166,500,no,
+11,made-up aluminum line,,4.47869,0.00162,750,no,4.48033
+12,nova,V1725 Sco,4.48483,0.00126,1750,no,
+13,made-up aluminum line,,4.47826,0.00143,2750,no,4.47759
+14,nebula,,4.48701,0.00088,500,no,
+15,nova,Gaia23azk,4.48581,0.00301,2250,no,
+16,nova,V5856 Sgr,4.48547,0.00282,1250,no,
+17,nebula,,4.48666,0.00134,0,no,
+18,nova,FM Cir,4.48281,0.00365,2000,yes,
+19,nova,V606 Vul,4.48453,0.00112,1000,no,
+20,nebula,,4.48689,0.00123,0,no,
+21,made-up aluminum line,,4.47667,0.00062,1250,no,4.47638
+22,nebula,,4.48587,0.00258,250,no,
+23,made-up aluminum line,,4.47628,0.00258,3250,no,4.47688
+24,nova,V691 Ser,4.48238,0.00378,1250,yes,

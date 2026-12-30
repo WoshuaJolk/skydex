@@ -1,6 +1,6 @@
 """Recalculates the counts of this entry from novae-light.csv. Plain Python 3, no packages: python3 numbers.py
 1. our rule: one bump at 4.49 micrometers for each nova, who passes
-2. both places at once: strength near 4.487 (magnesium) and near 4.528 (argon)
+2. both places at once: strength near 4.487 (magnesium or aluminum) and near 4.528 (argon)
 3. the shares with their 95% ranges, and the count by age"""
 import csv, math, os
 
@@ -135,7 +135,7 @@ if __name__ == '__main__':
         half[r['name']] = r['half']
     age = {r['nova']: float(r['years_first_look']) for r in table('strengths.csv')}
     blind = {r['what_it_was']: r['final_answer'] for r in table('blind-answers.csv')}
-    print('nova            half   score  rule  blind        magnesium        argon   (millijanskys)')
+    print('nova            half   score  rule  blind       near 4.487       near 4.528  (millijanskys)')
     yes = {}
     for n in sorted(light, key=lambda n: age[n]):
         s, t = rule(light[n]), bumps(light[n], [4.487, 4.528], .018)[0]
