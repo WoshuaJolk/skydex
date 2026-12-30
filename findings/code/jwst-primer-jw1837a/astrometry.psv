@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode 274
+! name James Webb Space Telescope
+# submitter
+! name M. Salunkhe
+! institution University of Illinois Urbana-Champaign
+# observers
+! name J. Dunlop
+# measurers
+! name W. Li
+! name S. Mohammad
+! name M. Salunkhe
+# telescope
+! design Reflector
+! aperture 6.5
+! detector CMO
+# comment
+! line DRAFT, not submitted. One night only.
+! line Archival JWST NIRCam, program 1837, public at MAST. Observer is the program PI.
+! line Trailed-PSF fits on static-subtracted frames, tied to Gaia DR3.
+! line JWST positions are geocentric ICRF vectors from JPL Horizons (-170).
+! line Equal credit: Wentao Li, Samir Mohammad, Mithil Salunkhe.
+trkSub|mode|stn|sys|ctr|pos1|pos2|pos3|obsTime|ra|dec|rmsRA|rmsDec|astCat|remarks
+JW1837A|CMO|274|ICRF_KM|399|-386331.2|1625679.0|234558.2|2023-01-16T05:06:15.292Z|34.50786554|-5.25438614|0.0044|0.0044|Gaia3|F090W S/N 13.1
+JW1837A|CMO|274|ICRF_KM|399|-386361.8|1625654.3|234576.2|2023-01-16T05:15:01.435Z|34.50785931|-5.25435140|0.0038|0.0038|Gaia3|F090W S/N 21.6
+JW1837A|CMO|274|ICRF_KM|399|-386406.1|1625618.7|234602.3|2023-01-16T05:27:43.738Z|34.50784877|-5.25429657|0.0042|0.0042|Gaia3|F115W S/N 19.9
+JW1837A|CMO|274|ICRF_KM|399|-386437.2|1625593.5|234620.7|2023-01-16T05:36:40.570Z|34.50784108|-5.25425785|0.0040|0.0040|Gaia3|F115W S/N 17.6
+JW1837A|CMO|274|ICRF_KM|399|-386483.4|1625556.3|234648.0|2023-01-16T05:49:55.129Z|34.50783355|-5.25420162|0.0041|0.0041|Gaia3|F150W S/N 30.6
+JW1837A|CMO|274|ICRF_KM|399|-386514.0|1625531.7|234666.0|2023-01-16T05:58:41.209Z|34.50782609|-5.25416196|0.0035|0.0035|Gaia3|F150W S/N 21.6
+JW1837A|CMO|274|ICRF_KM|399|-386558.3|1625496.0|234692.2|2023-01-16T06:11:23.512Z|34.50781810|-5.25410887|0.0046|0.0046|Gaia3|F200W S/N 18.3
+JW1837A|CMO|274|ICRF_KM|399|-386589.5|1625470.8|234710.7|2023-01-16T06:20:20.343Z|34.50781220|-5.25407189|0.0041|0.0041|Gaia3|F200W S/N 20.0
