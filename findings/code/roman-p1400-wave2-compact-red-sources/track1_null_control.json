@@ -1,0 +1,29 @@
+{
+  "sign_flipped_velocity_box": {
+    "v_ra_arcsec_hr": [
+      0.4,
+      4.0
+    ],
+    "v_dec_arcsec_hr": [
+      -0.6,
+      1.8
+    ]
+  },
+  "pre_cut_linkages": 6,
+  "final_survivors_after_rms003_3pass_stdmag06": 0,
+  "fast_search_15_to_120_arcsec_hr_tracklets": 0,
+  "skydex_exact_60cell_interior_overlap": [
+    "R1400-S024",
+    "R1400-S027",
+    "R1400-S033",
+    "R1400-K003"
+  ],
+  "skydex_recovered": [
+    "R1400-S027",
+    "R1400-K003"
+  ],
+  "skydex_unrecovered": [
+    "R1400-S024",
+    "R1400-S033"
+  ]
+}
