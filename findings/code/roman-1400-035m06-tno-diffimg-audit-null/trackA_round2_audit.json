@@ -1,0 +1,67 @@
+{
+  "empirical_recovery_all6": {
+    "k": 4,
+    "n": 6,
+    "frac": 0.6667,
+    "cp_95ci": [
+      0.2228,
+      0.9567
+    ]
+  },
+  "empirical_recovery_le26": {
+    "k": 3,
+    "n": 3,
+    "frac": 1.0,
+    "cp_95ci": [
+      0.2924,
+      1.0
+    ]
+  },
+  "empirical_recovery_gt26": {
+    "k": 1,
+    "n": 3,
+    "frac": 0.3333,
+    "cp_95ci": [
+      0.0084,
+      0.9057
+    ]
+  },
+  "real_pipeline_inj_rec_by_mag": {
+    "23.0": 0.96,
+    "24.0": 0.92,
+    "25.0": 0.96,
+    "25.5": 0.93,
+    "26.0": 0.81,
+    "26.5": 0.4,
+    "27.0": 0.01
+  },
+  "whole_visit_scrambled_10runs": [
+    0,
+    0,
+    0,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "whole_visit_scrambled_mean": 0.4,
+  "mc_100k_exact_0p65as_whole_visit": {
+    "n_trials": 100000,
+    "precut_ge4": 2678,
+    "final_pass": 0,
+    "far_per_seed_95_ul": 3e-05
+  },
+  "skybot_validation": {
+    "status": "HTTP_ERR",
+    "n_objects": 0,
+    "http_status": 403,
+    "first_3_lines": [
+      "<html>",
+      "<head>",
+      "  <title>vo-dev - Error 403</title>"
+    ]
+  }
+}

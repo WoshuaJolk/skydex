@@ -1,0 +1,7 @@
+skydex_id,skydex_ab,dist_au,rate_as_h,dets_within_1p5as,after_stat_veto,after_fwhm_cut,unique_2h_groups_orph,recovered_by_linker
+R1400-S056,24.839,39.64,1.508,9,8,7,6,True
+R1400-S058,26.36,21.89,2.555,12,5,3,3,False
+R1400-S059,26.142,102.0,0.728,10,7,5,5,True
+R1400-S060,26.116,48.21,1.51,12,8,5,5,False
+R1400-S062,25.54,42.73,1.716,9,7,6,5,True
+R1400-S063,25.837,37.5,1.618,12,11,8,6,True
