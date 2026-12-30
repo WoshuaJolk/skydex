@@ -1,0 +1,19 @@
+"""Where on the sky the light is missing: one common position for all TESS sectors, relative to the dwarf at the time of each sector, compared with the Gaia sources nearby. Reads results.json and neighbours.csv, writes position.json.
+usage: python3 position.py <folder with the TESScut files used by make_light_curve.py>"""
+import sys, glob, json, warnings; import numpy as np, pandas as pd; from astropy.io import fits; from astropy.wcs import WCS; from scipy.optimize import minimize
+warnings.filterwarnings("ignore"); RA, DEC, PMRA, PMDEC, TMAG, ZERO = 7.542088, -34.449942, -105.74, -281.91, 16.212, 20.44; F = json.load(open("results.json"))["fit"]; P, T, HALF = F["period_days"], F["mid_dip_bjd_tdb"], F["whole_hours"] / 2; N = pd.read_csv("neighbours.csv"); Z = []
+for f in sorted(glob.glob(sys.argv[1] + "/*_s*.fits")):
+    H = fits.open(f); d = H[1].data; g = (d["QUALITY"] == 0) & np.isfinite(d["TIME"]); t = d["TIME"][g] + 2457000; I = d["FLUX"][g].astype(float); k = max(1, round(600 / (np.median(np.diff(t)) * 86400))); m = len(t) // k * k; I = I[:m].reshape(-1, k, *I.shape[1:]).mean(1); t = t[:m].reshape(-1, k).mean(1)
+    yr = (t.mean() - 2457388.5) / 365.25; de, dn = PMRA * yr / 1000, PMDEC * yr / 1000; w = WCS(H[2].header); x, y = [float(v) for v in w.all_world2pix(RA + de / 3600 / np.cos(np.radians(DEC)), DEC + dn / 3600, 0)]; Y, X = np.mgrid[:I.shape[1], :I.shape[2]]; r = np.hypot(X - x, Y - y); I = I - np.nanmedian(I, 0); sky = np.nanmedian(I[:, (r > 2.6) & (r < 5.5)], 1); I = I - sky[:, None, None]
+    ok = np.abs(sky - np.nanmedian(sky)) < 6 * 1.4826 * np.nanmedian(np.abs(sky - np.nanmedian(sky))); h = ((t - T + P / 2) % P - P / 2) * 24; n = np.round((t - T) / P); q = r < 2.6; a = (np.abs(h) < HALF + .04) & ok; o = (np.abs(h) > HALF + .4) & (np.abs(h) < 4) & ok; lost, wsum = 0, 0
+    for c in np.unique(n[a]):                    # every dip against its own surroundings
+        i, j = a & (n == c), o & (n == c)
+        if j.sum() > 8: lost, wsum = lost + i.sum() * (np.nanmedian(I[j], 0) - np.nanmean(I[i], 0)), wsum + i.sum()
+    lost = lost / wsum; e = 1.4826 * np.nanmedian(np.abs(I[o] - np.nanmedian(I[o], 0)), 0) / np.sqrt(wsum); Z.append((lost[q], e[q], X[q] - x, Y[q] - y, np.linalg.inv(w.pixel_scale_matrix * 3600), de, dn, int(f.split("_s")[-1][:3])))
+def chi2(p, moving=True):                        # p: arcsec east and north of the dwarf (moving) or of its place in 2016 (fixed on the sky)
+    s = 0
+    for lost, e, X, Y, M, de, dn, k in Z: u, v = M @ (np.asarray(p) - (0 if moving else np.array([de, dn]))); B = np.c_[np.exp(-((X - u)**2 + (Y - v)**2) / (2 * .75**2)), np.ones(len(X))] / e[:, None]; c = np.linalg.lstsq(B, lost / e, rcond=None)[0]; c = c if c[0] > 0 else np.array([0, c[1]]); s += ((lost / e - B @ c)**2).sum()
+    return s
+g = np.arange(-15, 15.1, 1); start = min(((chi2((a, b)), a, b) for a in g for b in g))[1:]; b = minimize(chi2, start, method="Nelder-Mead"); dof = sum(len(z[0]) - 2 for z in Z) - 2; f = max(1, b.fun / dof); g = np.arange(-12, 12.1, .5); C = np.array([[chi2((b.x[0] + e, b.x[1] + n)) for e in g] for n in g]); C = np.exp(-.5 * (C - b.fun) / f); C /= C.sum(); err = [np.sqrt((C.sum(k) * g**2).sum() - (C.sum(k) * g).sum()**2) for k in (0, 1)]
+none = sum((((z[0] - np.average(z[0], weights=1 / z[1]**2)) / z[1])**2).sum() for z in Z); N["chi2_worse_than_dwarf"] = [round((chi2((e, n), False) - chi2((0, 0))) / f, 1) for e, n in zip(N.east_arcsec, N.north_arcsec)]
+R = dict(sectors=len(Z), east_arcsec=round(b.x[0], 1), east_error=round(err[0], 1), north_arcsec=round(b.x[1], 1), north_error=round(err[1], 1), chi2=round(b.fun, 1), degrees_of_freedom=dof, light_missing_sigma=round(np.sqrt((none - chi2((0, 0))) / f), 1), dwarf_chi2_worse_than_best=round((chi2((0, 0)) - b.fun) / f, 1), neighbours=N.astype(str).to_dict("records")); json.dump(R, open("position.json", "w"), indent=1); print(json.dumps(R, indent=1))

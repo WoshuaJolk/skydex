@@ -1,0 +1,44 @@
+{
+ "chi2_gained": {
+  "tess": 76.9,
+  "tess_and_gaia": 94.4
+ },
+ "every_size_equally_likely": {
+  "earth_radii_percentiles_2p5_16_50_84_97p5": [
+   2.3,
+   2.7,
+   3.9,
+   9.8,
+   14.7
+  ],
+  "share_below_4": 0.5,
+  "share_4_to_8": 0.27,
+  "share_above_8": 0.23
+ },
+ "weighted_with_how_common_each_size_is": {
+  "earth_radii_percentiles_2p5_16_50_84_97p5": [
+   2.2,
+   2.5,
+   2.8,
+   3.3,
+   12.6
+  ],
+  "share_below_4": 0.88,
+  "share_4_to_8": 0.04,
+  "share_above_8": 0.08
+ },
+ "best_full_crossing": {
+  "earth_radii": 2.8,
+  "closest_approach": 0.75,
+  "chi2_worse_than_best": 0.0
+ },
+ "sizes_allowed_if_its_centre_crosses_the_dwarf": [
+  2.3,
+  4.7
+ ],
+ "orbit": {
+  "distance_au": 0.0239,
+  "light_compared_with_earth": 1.27,
+  "note": "dwarf at 2690 K (Hardegree-Ullman et al. 2023)"
+ }
+}

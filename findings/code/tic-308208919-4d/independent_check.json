@@ -1,0 +1,95 @@
+{
+ "all_dips": {
+  "dips": 36,
+  "depth": 0.0394,
+  "error": 0.004,
+  "sigma": 9.9
+ },
+ "dark": 34,
+ "chi2_one_depth": 42.5,
+ "by_sector": {
+  "2": {
+   "dips": 6,
+   "depth": 0.0435,
+   "error": 0.0112,
+   "sigma": 3.9
+  },
+  "29": {
+   "dips": 6,
+   "depth": 0.0403,
+   "error": 0.0109,
+   "sigma": 3.7
+  },
+  "69": {
+   "dips": 6,
+   "depth": 0.0486,
+   "error": 0.0094,
+   "sigma": 5.2
+  },
+  "96": {
+   "dips": 6,
+   "depth": 0.0327,
+   "error": 0.0085,
+   "sigma": 3.9
+  },
+  "106": {
+   "dips": 6,
+   "depth": 0.0472,
+   "error": 0.0093,
+   "sigma": 5.1
+  },
+  "107": {
+   "dips": 6,
+   "depth": 0.025,
+   "error": 0.01,
+   "sigma": 2.5
+  }
+ },
+ "even_dips": {
+  "dips": 17,
+  "depth": 0.0362,
+  "error": 0.0057,
+  "sigma": 6.3
+ },
+ "odd_dips": {
+  "dips": 19,
+  "depth": 0.0423,
+  "error": 0.0055,
+  "sigma": 7.7
+ },
+ "half_an_orbit_later": {
+  "dips": 34,
+  "depth": 0.0007,
+  "error": 0.0041,
+  "sigma": 0.2
+ },
+ "other_moments": {
+  "tried": 400,
+  "scatter_sigma": 1.06,
+  "strongest_sigma": 2.9
+ },
+ "unused_images": {
+  "dips": 11,
+  "depth": 0.046,
+  "error": 0.0099,
+  "sigma": 4.7,
+  "cycles": [
+   -395,
+   -223,
+   -220,
+   33,
+   36,
+   200,
+   203,
+   279,
+   280,
+   283,
+   287
+  ],
+  "other_moments": {
+   "tried": 396,
+   "scatter_before_widening": 1.36,
+   "strongest_sigma": 3.4
+  }
+ }
+}

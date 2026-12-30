@@ -1,0 +1,151 @@
+{
+ "fit": {
+  "period_days": 4.277488,
+  "period_error": 6e-06,
+  "mid_dip_bjd_tdb": 2460054.0906,
+  "mid_dip_error": 0.0014,
+  "deepest_part_hours": 0.24,
+  "whole_hours": 0.62,
+  "whole_error": 0.17,
+  "strength_sigma": 8.4
+ },
+ "depth": {
+  "mean": 0.0398,
+  "error": 0.0047,
+  "by_sector": {
+   "2": [
+    0.0406,
+    0.0111
+   ],
+   "29": [
+    0.0446,
+    0.0109
+   ],
+   "69": [
+    0.0391,
+    0.0123
+   ],
+   "96": [
+    0.0387,
+    0.0117
+   ],
+   "106": [
+    0.0484,
+    0.0121
+   ],
+   "107": [
+    0.0267,
+    0.0119
+   ]
+  },
+  "chi2_one_depth": 1.9,
+  "degrees_of_freedom": 5
+ },
+ "even_dips": [
+  0.0422,
+  0.0065
+ ],
+ "odd_dips": [
+  0.037,
+  0.007
+ ],
+ "half_an_orbit_later": [
+  -0.0013,
+  0.005
+ ],
+ "same_test_at_other_times": {
+  "tried": 1003,
+  "strongest_sigma": 3.1,
+  "scatter_sigma": 1.09,
+  "strength_against_that_scatter": 7.7
+ },
+ "2018_to_2023_predicts_2025_to_2026": {
+  "period_days": 4.2775,
+  "strength_sigma": 6.6,
+  "later_depth": 0.0246,
+  "later_error": 0.0062,
+  "later_sigma": 4.0
+ },
+ "single_dips": {
+  "covered": 25,
+  "above_zero": 25,
+  "chi2_one_depth": 27.0
+ },
+ "gaia": {
+  "passages": 97,
+  "usual_scatter": 0.0102,
+  "within_0p6_hours_of_a_dip": [
+   {
+    "bjd_tdb": 2457902.51932,
+    "hours_from_mid_dip": 0.13,
+    "timing_error_hours": 0.09,
+    "g_flux": 0.9569,
+    "g_error": 0.0054,
+    "rp_flux": 0.9751,
+    "rp_error": 0.0142
+   },
+   {
+    "bjd_tdb": 2458655.3669,
+    "hours_from_mid_dip": 0.36,
+    "timing_error_hours": 0.07,
+    "g_flux": 0.9962,
+    "g_error": 0.0087,
+    "rp_flux": 0.9835,
+    "rp_error": 0.0143
+   }
+  ],
+  "rank_of_that_passage_among_all": 1,
+  "chance_of_such_a_match_at_a_random_phase": 0.004
+ },
+ "wise": {
+  "exposures": 306,
+  "one_exposure_error": 0.0227,
+  "window": {
+   "exposures_in_dips": 3,
+   "loss": 0.0358,
+   "error": 0.0136,
+   "share_of_random_phases_as_strong": 0.0165
+  },
+  "shape": {
+   "exposures_in_dips": 3,
+   "loss": 0.0619,
+   "error": 0.0219,
+   "share_of_random_phases_as_strong": 0.015
+  },
+  "in_dips": [
+   {
+    "bjd_tdb": 2458809.33202,
+    "hours_from_mid_dip": -0.23,
+    "timing_error_hours": 0.07,
+    "flux": 0.9892,
+    "error": 0.0227,
+    "w1_flux": 1.0037,
+    "w1_error": 0.0257,
+    "w2_flux": 0.9384,
+    "w2_error": 0.0481
+   },
+   {
+    "bjd_tdb": 2460109.69091,
+    "hours_from_mid_dip": -0.17,
+    "timing_error_hours": 0.04,
+    "flux": 0.9585,
+    "error": 0.0233,
+    "w1_flux": 0.9519,
+    "w1_error": 0.0267,
+    "w2_flux": 0.9799,
+    "w2_error": 0.0481
+   },
+   {
+    "bjd_tdb": 2460473.29199,
+    "hours_from_mid_dip": 0.18,
+    "timing_error_hours": 0.03,
+    "flux": 0.939,
+    "error": 0.0251,
+    "w1_flux": 0.8983,
+    "w1_error": 0.0295,
+    "w2_flux": 1.0476,
+    "w2_error": 0.0481
+   }
+  ]
+ }
+}
