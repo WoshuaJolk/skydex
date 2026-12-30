@@ -1,0 +1,13 @@
+# Two eclipse clocks
+
+The comparison period is VSX 0.0412112 days for 5198 and the DR4 vari_short_timescale frequency 39.86046219 per day for 6429. Gaia DR4 gives 54.60690308 per day for 5198. The original sample is [spike_stars.csv](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv). The comparison does not test whether other types of variability coexist. For 6429 the comparison stars in this table lie at about 8.7 and 9.4 arcsec. The fitted windows have half-widths of about three minutes.
+
+## Measurements and checks
+
+Xinghang Yu, Tianjin University. Gaia data from ESA, processed by DPAC. TESS data from NASA via [MAST TESSCut](https://mast.stsci.edu/tesscut/). Funding for TESS is provided by NASA's Science Mission Directorate. [Gaia acknowledgements](https://www.cosmos.esa.int/web/gaia-users/credits). See [box least squares](https://doi.org/10.1051/0004-6361:20020802).
+
+Coordinates are Gaia DR4 degrees. Times are BJD TDB minus 2457000. Gaia G times were converted from JD TCB using g_obs_time + 2455197.5. Retain positive flux visits with G flux/error above 3. A deep point exceeds the median by max(0.25 mag, 4.5 times the robust scatter). Scatter is the largest of 0.015 mag, the median propagated magnitude error and 1.4826 MAD. cut_mag records the applied threshold. The neighbour table lists lags in seconds and changes from each star's own median within 90 seconds. Empty entries mean no comparison. Source identifiers are decimal strings.
+
+For each listed TESS sector, use a 5 by 5 cutout centred on the catalogue position, quality zero and finite pixels. Subtract the median beyond two pixels and each pixel's centred 0.8-day rolling median, with at least ten samples. Sum within 0.79 pixel of the target. Divide by 1.4826 times the median absolute residual in that sector. Exclude nonfinite values and excursions above the larger of 12 such units and 70 electrons per second in absolute value. The light curves are reduced residuals in scatter units. Their depths depend on dilution.
+
+Search 0.4 to 18 cycles/day, spacing 0.00042, trial widths 5, 10, 18, 32 and 54 minutes. Depth/error describes the fitted contrast, without a trials or red-noise correction. Only recurring sector peaks enter the smooth box fit. Fit a common period, midpoint, width and edge scale with independent levels and depths per sector, then extrapolate to Gaia. The reference times and periods retain computational digits to allow folding. The shaded half-depth windows omit ephemeris uncertainty. These targets were selected after seeing Gaia dips. Counts in the windows are descriptive checks. The repetition time may differ from an orbital period.
