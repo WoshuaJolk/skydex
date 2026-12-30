@@ -1,0 +1,32 @@
+test,telescopes,star_list,positions,asteroids,part_missing,error,clock_error_s,its_error_s
+by star list,T05 T08,Gaia 1,57598,864,1.281,0.055
+by star list,T05 T08 M22 W68 R17,Gaia 2,864329,1321,0.962,0.007
+by star list,G96,Gaia 1,12391,797,1.223,0.078
+by star list,G96,Gaia 2,118732,1376,0.058,0.009
+by star list,F51 F52,Gaia 1,74631,1379,0.506,0.009
+by star list,F51 F52,Gaia 3,68972,1329,0.009,0.007
+by star list,V00,Gaia 2,5764,797,0.017,0.026
+"by star list, single telescope",F51,Gaia 1,38352,1352,0.413,0.012
+"by star list, single telescope",F52,Gaia 1,36279,1307,0.582,0.012
+"by star list, single telescope",F51,Gaia 3,34186,1294,-0.008,0.007
+"by star list, single telescope",F52,Gaia 3,34786,1273,0.027,0.009
+"by star list, single telescope",T05,Gaia 2,272044,1285,0.934,0.010
+"by star list, single telescope",T08,Gaia 2,266754,1287,0.967,0.010
+"by star list, single telescope",M22,Gaia 2,118319,1143,0.973,0.011
+"by star list, single telescope",W68,Gaia 2,160525,1146,0.983,0.011
+"by star list, single telescope",R17,Gaia 2,46687,877,0.929,0.013
+"by star list, counted from 2015.0",T05 T08,Gaia 1,57598,864,1.103,0.046
+"by star list, counted from 2015.0",G96,Gaia 1,12391,797,1.024,0.066
+"by star list, counted from 2015.0",F51 F52,Gaia 1,74631,1379,0.466,0.009
+"by star list, counted from 2015.0",F51,Gaia 1,38352,1352,0.377,0.011
+"by star list, counted from 2015.0",F52,Gaia 1,36279,1307,0.539,0.011
+clock error left free,T05,Gaia 2,272044,1285,0.934,0.010,0.09,0.03
+clock error left free,T08,Gaia 2,266754,1287,0.968,0.010,0.08,0.03
+clock error left free,M22,Gaia 2,118319,1143,0.974,0.011,0.06,0.04
+clock error left free,W68,Gaia 2,160525,1146,0.981,0.011,-0.09,0.04
+clock error left free,R17,Gaia 2,46687,877,0.929,0.013,0.03,0.05
+own shift for each telescope and year,T05 T08 M22 W68 R17,Gaia 2,864329,1321,0.968,0.007
+own shift for each telescope and part of the sky,T05 T08 M22 W68 R17,Gaia 2,864329,1321,0.896,0.016
+east only,T05 T08 M22 W68 R17,Gaia 2,864329,1321,0.985,0.008
+north only,T05 T08 M22 W68 R17,Gaia 2,864329,1321,0.881,0.012
+"until January 2020, while Gaia still measured the asteroids",T05 T08 M22 W68 R17,Gaia 2,75105,968,1.026,0.034

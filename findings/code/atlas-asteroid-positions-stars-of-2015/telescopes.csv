@@ -1,0 +1,10 @@
+station,name,positions,asteroids,part_missing,error,shift_east_mas,shift_north_mas,part_missing_second_program
+T05,ATLAS Haleakala (Hawaii),300319,1311,0.928,0.012,0.1,7.2,0.926
+T08,ATLAS Mauna Loa (Hawaii),296077,1316,0.956,0.012,1.9,5.5,0.952
+M22,ATLAS South Africa,118319,1143,0.975,0.014,1.5,-0.4,0.971
+W68,ATLAS Chile,160525,1146,0.988,0.013,0.2,-1.4,0.986
+R17,ATLAS Tenerife,46687,877,0.929,0.016,0.8,0.9,0.928
+G96,Mt. Lemmon (Catalina Sky Survey),131123,1389,0.027,0.010,-2.6,8.6,0.028
+F51,Pan-STARRS 1,72547,1380,0.029,0.007,4.1,27.2,0.026
+F52,Pan-STARRS 2,71065,1347,0.118,0.009,-3.5,22.1,0.104
+V00,Bok telescope on Kitt Peak,5764,797,0.003,0.030,13.7,11.0,0.000

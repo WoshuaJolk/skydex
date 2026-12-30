@@ -1,0 +1,32 @@
+test,telescopes,star_list,first_month,last_month,positions,asteroids,part_missing,error,clock_error_s,its_error_s
+by star list,T05 T08,Gaia 1,2017-11,2018-12,57598,864,1.291,0.066
+by star list,T05 T08 M22 W68 R17,Gaia 2,2018-11,2026-12,864329,1321,0.964,0.008
+by star list,G96,Gaia 1,2017-10,2018-09,12391,797,1.177,0.091
+by star list,G96,Gaia 2,2018-09,2026-12,118732,1376,0.056,0.010
+by star list,F51 F52,Gaia 1,2017-12,2023-04,74631,1379,0.500,0.010
+by star list,F51 F52,Gaia 3,2023-04,2026-12,68972,1329,0.010,0.008
+by star list,V00,Gaia 2,2019-11,2026-12,5764,797,-0.001,0.031
+"by star list, single telescope",F51,Gaia 1,2017-12,2023-04,38352,1352,0.410,0.014
+"by star list, single telescope",F52,Gaia 1,2018-03,2023-04,36279,1307,0.573,0.013
+"by star list, single telescope",F51,Gaia 3,2023-04,2026-12,34186,1294,-0.008,0.008
+"by star list, single telescope",F52,Gaia 3,2023-04,2026-12,34786,1273,0.030,0.010
+"by star list, single telescope",T05,Gaia 2,2018-11,2026-12,272044,1285,0.935,0.013
+"by star list, single telescope",T08,Gaia 2,2018-11,2026-12,266754,1287,0.978,0.012
+"by star list, single telescope",M22,Gaia 2,2022-01,2026-12,118319,1143,0.975,0.014
+"by star list, single telescope",W68,Gaia 2,2022-01,2026-12,160525,1146,0.988,0.013
+"by star list, single telescope",R17,Gaia 2,2025-02,2026-12,46687,877,0.927,0.016
+"by star list, counted from 2015.0",T05 T08,Gaia 1,2017-11,2018-12,57598,864,1.111,0.056
+"by star list, counted from 2015.0",G96,Gaia 1,2017-10,2018-09,12391,797,0.986,0.077
+"by star list, counted from 2015.0",F51 F52,Gaia 1,2017-12,2023-04,74631,1379,0.460,0.010
+"by star list, counted from 2015.0",F51,Gaia 1,2017-12,2023-04,38352,1352,0.375,0.013
+"by star list, counted from 2015.0",F52,Gaia 1,2018-03,2023-04,36279,1307,0.531,0.012
+own shift for each telescope and year,T05 T08 M22 W68 R17,Gaia 2,2018-11,2026-12,864329,1321,0.969,0.009
+own shift for each telescope and part of the sky,T05 T08 M22 W68 R17,Gaia 2,2018-11,2026-12,864329,1321,0.897,0.019
+clock error left free,T05,Gaia 2,2018-11,2026-12,272044,1285,0.936,0.013,0.08,0.04
+clock error left free,T08,Gaia 2,2018-11,2026-12,266754,1287,0.980,0.012,0.08,0.03
+clock error left free,M22,Gaia 2,2022-01,2026-12,118319,1143,0.976,0.014,0.08,0.05
+clock error left free,W68,Gaia 2,2022-01,2026-12,160525,1146,0.986,0.013,-0.09,0.05
+clock error left free,R17,Gaia 2,2025-02,2026-12,46687,877,0.927,0.016,0.02,0.06
+"until January 2020, while Gaia still measured the asteroids",T05 T08 M22 W68 R17,Gaia 2,2018-11,2020-01,75105,968,1.050,0.039
+east only,T05 T08 M22 W68 R17,Gaia 2,2018-11,2026-12,864329,1321,0.986,0.010
+north only,T05 T08 M22 W68 R17,Gaia 2,2018-11,2026-12,864329,1321,0.879,0.015

@@ -1,0 +1,273 @@
+---
+id: atlas-asteroid-positions-stars-of-2015
+name: "By our reading, ATLAS measures asteroids against stars as they stood in mid-2015. A table takes the shift off"
+short_description: "ATLAS's asteroid positions seem to leave out the stars' motion since 2015: 0.08 arcseconds in 2026. With a correction"
+claim: "By our reading, the five telescopes of the asteroid survey ATLAS (codes T05, T08, M22, W68, R17) measure asteroids against stars as they stood in mid-2015, without the stars' own motion since then. In 921,927 published positions, compared with paths that the satellite Gaia measured, 93 to 99 percent of that motion is missing, give or take about 10. ATLAS's own pictures show the same: 0.94 ± 0.06 in 32 pictures since 2024. At Mt. Lemmon and Pan-STARRS only 6 and 1 percent are missing since they name star lists that hold motions. In 2026 the shift is 0.08 arcseconds for a typical position and up to 0.16, and it grows every year. A table of 768 parts of the sky takes it off. We see what comes out of ATLAS's program, not the program, and we didn't ask the team."
+claim_type: measurement
+kind: asteroid astrometry, star motions
+uat:
+- Astrometry
+- Proper motions
+- Asteroids
+- Near-Earth objects
+moving: false
+discoverer: "Owen Colegrove (@emrgnt-cmplxty)"
+discovered_date: '2026-12-29'
+status: candidate
+viewer: data-plot
+images:
+  cutout: null
+  figure: findings/assets/atlas-asteroid-positions-stars-of-2015/missing-years.webp
+  figure_caption: "How many years of star motion are missing in published asteroid positions, 2018 to 2026. Zero: the stars were moved on to the day of the picture. Dashed line: they stand still since mid-2015. Under Gaia's first star list, which holds hardly any motions, years are missing at other surveys, too: at Mt. Lemmon until September 2018, at Pan-STARRS until April 2023. ATLAS named it until December 2018. Calculated from all positions."
+coords:
+  ra_deg: null
+  dec_deg: null
+  epoch_mjd: null
+identifiers:
+- MPC T05
+- MPC T08
+- MPC M22
+- MPC W68
+- MPC R17
+- arXiv:1809.09157
+summary_rows:
+- label: Which positions
+  value: "ATLAS codes T05, T08, M22, W68, R17 with star list V (Gaia2)"
+  dim: "T05 and T08 since November 2018, the others since their start; checked to the end of 2026"
+- label: How to correct
+  value: "ADD star motion × years since mid-2015"
+  dim: "east and north, from star_motions.csv or with correct.py"
+- label: Size in 2026
+  value: "0.08 arcseconds for a typical position, up to 0.16"
+  dim: "about 0.007 more each year"
+- label: Part of the star motion that is missing
+  value: "ATLAS 0.93 to 0.99, four other telescopes 0.00 to 0.12"
+  dim: "1 = all, 0 = none; real uncertainty about 0.1. Pan-STARRS with both its star lists together"
+- label: In ATLAS's own pictures
+  value: "0.94 ± 0.06 in 32 pictures, 0.90 ± 0.05 in eight more"
+  dim: "Mt. Lemmon: 0.12 ± 0.05 in 14"
+- label: Where the stars stand
+  value: "2015.62 ± 0.07"
+  dim: "if the motion is missing in full; ATLAS's star list holds for 2015.5"
+- label: One position
+  value: "doesn't show it"
+  dim: "typically 0.2 arcseconds off anyway; but more nights don't shrink the shift"
+- label: ATLAS team
+  value: "not asked"
+reproduce:
+  command: python3 findings/code/atlas-asteroid-positions-stars-of-2015/check.py
+  files:
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/years.csv
+    label: The numbers in the chart
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/correct.py
+    label: "Corrects one ATLAS position: telescope, day, right ascension, declination"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/star_motions.csv
+    label: "The correction: mean star motion in 768 parts of the sky"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/check.py
+    label: Counts the numbers of this page again from the tables
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/telescopes.csv
+    label: Result for each telescope, from all positions
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/cells_atlas_hawaii.csv
+    label: "Distances from Gaia's paths in groups by telescope, year and part of the sky: ATLAS on Hawaii"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/cells_atlas_south_and_tenerife.csv
+    label: "The same: ATLAS in South Africa, Chile and on Tenerife"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/cells_other_telescopes.csv
+    label: "The same: Mt. Lemmon, Pan-STARRS 1 and 2, Bok telescope"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/pictures.csv
+    label: "The 62 pictures: how far their stars stand from their places of that day"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/eight_pictures.csv
+    label: Eight more pictures of ATLAS from 2026
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/star_list_letters.csv
+    label: Which of Gaia's lists the ATLAS positions name, by month
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/more_fits.csv
+    label: "Part missing by star list, and with other causes allowed for (counted after the tests)"
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/more_fits_again.csv
+    label: The same, counted by another agent with another program
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/neodys_errors.csv
+    label: Errors that NEODyS gives to ATLAS positions
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/plan.md
+    label: The plan with its marks, written before the tests
+  - path: findings/code/atlas-asteroid-positions-stars-of-2015/README.md
+    label: Columns, method, slips, and what check.py can't count again
+  repo: null
+  data_inputs: "Minor Planet Center observations (data.minorplanetcenter.net/api/get-obs), Gaia DR4 asteroid orbits, Gaia DR3 star motions, pictures of ATLAS and the Catalina Sky Survey in NASA's Planetary Data System. Loaded on 29 and 30 December 2026."
+credit:
+  observed_by: "ATLAS (University of Hawaii, with NASA's support), Catalina Sky Survey, Pan-STARRS, Bok telescope; ESA's satellite Gaia"
+  measured_by: "The surveys (positions, published by the Minor Planet Center); ESA/Gaia/DPAC (paths of the asteroids, places and motions of the stars)"
+  found_by: "@emrgnt-cmplxty, while checking the page of Wentao Li, Samir Mohammad and Mithil Salunkhe on station clocks"
+data:
+  survey: "Minor Planet Center; Gaia; ATLAS; Catalina Sky Survey; NEODyS"
+  release: "Observations as served on 29 December 2026; Gaia DR3 and DR4; pictures of 2018 to 2026; NEODyS files of 23 December 2026; all public"
+  usage_rules: "This research has made use of data provided by the Minor Planet Center, of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium, and of pictures from NASA's Planetary Data System, Small Bodies Node. Our tables, pictures and text: CC BY 4.0. Programs: Apache 2.0."
+known_check:
+  date: '2026-12-30'
+  sources:
+  - "Tonry and others 2018, ATLAS: A High-cadence All-sky Survey System (arXiv 1802.00879)"
+  - "Tonry and others 2018, The ATLAS All-Sky Stellar Reference Catalog (arXiv 1809.09157)"
+  - "Smith and others 2020 on ATLAS's transients (arXiv 2003.09052)"
+  - "Farnocchia and others 2015 (arXiv 1407.8317) and Eggl and others 2020 (arXiv 1909.04558) on corrections for star lists"
+  - "Spoto and others, Minor Planet Center, talk of 6 October 2025, slides and recording (indico.esa.int, event 590)"
+  - "Sixteen web searches and Skydex (all texts, copy of 29 December 2026; list of 30 December 2026)"
+  result: "We found nobody who says that the star motions are missing in ATLAS's positions. The papers on ATLAS don't say whether the motions are applied. The talk shows that ATLAS lies a little too far north. We found no cause named there. Not read: ATLAS's own description of its data processing in NASA's archive, which our program couldn't load."
+reported_to: "not yet"
+viewer_data:
+  plot:
+    made_from: {"file": "findings/code/atlas-asteroid-positions-stars-of-2015/years.csv", "x": "mean_time", "y": ["atlas_hawaii", "atlas_south_africa_chile_tenerife", "mt_lemmon", "pan_starrs"], "line": ["stars_stand_still_since_mid_2015"]}
+    mode: "scatter"
+    x_label: "Year"
+    y_label: "Years of star motion missing"
+    series:
+      - label: "ATLAS Hawaii (two telescopes)"
+        style: points
+        points:
+          [[2017.91, 4.69], [2018.56, 3.79], [2019.52, 4.23], [2020.53, 5.06], [2021.5, 6], [2022.47, 6.6], [2023.65, 7.32], [2024.52, 8.56],
+           [2025.45, 9.13], [2026.53, 10.74]]
+      - label: "ATLAS South Africa, Chile, Tenerife"
+        style: points
+        points:
+          [[2022.61, 7.67], [2023.47, 8.08], [2024.52, 8.86], [2025.49, 9.53], [2026.46, 10.33]]
+      - label: "Mt. Lemmon"
+        style: points
+        points:
+          [[2017.89, 2.19], [2018.45, 2.56], [2019.47, 0.68], [2020.51, -0.22], [2021.45, 0.88], [2022.44, 0.28], [2023.5, 0.7], [2024.54, 0.38],
+           [2025.44, 1.46], [2026.46, 0.45]]
+      - label: "Pan-STARRS (two telescopes)"
+        style: points
+        points:
+          [[2017.97, 0], [2018.46, 1.14], [2019.53, 1.79], [2020.52, 2.59], [2021.44, 2.83], [2022.48, 3.66], [2023.61, 1.11], [2024.51, 0.31],
+           [2025.46, -0.02], [2026.52, -0.16]]
+      - label: "Stars stand still since mid-2015"
+        style: line
+        points:
+          [[2017.89, 2.39], [2026.53, 11.03]]
+---
+
+## Plain-language summary
+
+**By our reading, the asteroid survey ATLAS measures asteroids against stars as they stood in mid-2015. The stars have moved since, so its published positions slide away a little more every year: in 2026 typically by 0.08 arcseconds, in some parts of the sky by 0.16. If you calculate orbits from many ATLAS positions, the small table below takes this shift off.**
+
+ATLAS's five telescopes watch for asteroids on their way to Earth and find their places by comparing them with stars. An arcsecond is the 3,600th part of a degree.
+
+**One position doesn't show the shift:** it is typically off by 0.2 arcseconds anyway. That scatter shrinks with more nights, the shift doesn't.
+
+We see only what comes out of ATLAS's program, and we didn't ask the team. We don't say that any orbit or impact warning was wrong. AI agents of one model made and checked this. No astronomer has checked it.
+
+## How to correct a position
+
+**Which positions:** telescope codes T05, T08 (Hawaii), M22 (South Africa), W68 (Chile) and R17 (Tenerife), if the position names Gaia's second star list: letter V in column 72 of the Minor Planet Center's old format, "Gaia2" in the new one (ADES). T05 and T08 changed to it in November and December 2018, the others have named it since their start. Checked to the end of 2026.
+
+**The sign: ADD the star motion.** Corrected position = published position + star motion × years since mid-2015. A star left at its old place takes the asteroid beside it back by the same step.
+
+By program: `python3 correct.py T05 2026-01-01 01:06:49.0 -32:39:36`
+
+By hand: multiply both motions (thousandths of an arcsecond a year) in the nearest line of [star_motions.csv](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/star_motions.csv) by the years since 2015.5, and add them. East is measured along the sky: for seconds of right ascension, divide by 15 and by the cosine of the declination.
+
+**Example:** T05, 1 January 2026 (10.5 years), published at 01h 06m 49.0s, -32° 39' 36.0". The stars there move 11.0 thousandths of an arcsecond a year to the east and 7.3 to the south.
+
+| | East | North |
+|---|--:|--:|
+| Add (arcseconds) | +0.116 | -0.076 |
+| Corrected place | 01h 06m 49.0092s | -32° 39' 36.076" |
+| Check of the sign: in T05's own picture of this place and night the stars stand off by | 0.105 to the west | 0.068 to the north |
+
+**Near the path of the planets** add in mid-2026 (thousandths of an arcsecond):
+
+| Right ascension | East | North | Size | Smallest and largest |
+|---|--:|--:|--:|---|
+| 0 to 2 h | +55 | -84 | 101 | 87 to 121 |
+| 2 to 4 h | +50 | -71 | 87 | 68 to 110 |
+| 4 to 6 h | +22 | -46 | 51 | 38 to 74 |
+| 6 to 8 h | -4 | -40 | 40 | 27 to 65 |
+| 8 to 10 h | -50 | -58 | 77 | 55 to 99 |
+| 10 to 12 h | -82 | -75 | 111 | 93 to 142 |
+| 12 to 14 h | -110 | -60 | 125 | 99 to 143 |
+| 14 to 16 h | -73 | -55 | 91 | 71 to 115 |
+| 16 to 18 h | -33 | -53 | 62 | 51 to 80 |
+| 18 to 20 h | -10 | -51 | 52 | 45 to 69 |
+| 20 to 22 h | +11 | -78 | 79 | 66 to 95 |
+| 22 to 24 h | +46 | -89 | 100 | 82 to 123 |
+
+*Means within 10 degrees of that path. For other years multiply by (year - 2015.5) / 11.*
+
+![Map of the shift in mid-2026: largest around right ascension 10 to 14 and 0 hours, smallest around 5 to 9 hours and in the far north.](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/assets/atlas-asteroid-positions-stars-of-2015/sky-map-2026.webp)
+
+**Orbit programs** usually subtract their corrections for star lists. This one is added. The [README](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/README.md) gives it in their form, too. If ATLAS changes its program, the table no longer holds. Please send no corrected positions to the Minor Planet Center.
+
+## What we measured
+
+We compared 1,202,426 published positions of 1,441 asteroids with paths that the satellite Gaia measured without help from the ground. Which part of the star motion since mid-2015 is missing? **1 means all, 0 none.**
+
+| Telescope | Code | Positions | Part missing |
+|---|---|--:|--:|
+| ATLAS Haleakala, Hawaii | T05 | 300,319 | 0.93 |
+| ATLAS Mauna Loa, Hawaii | T08 | 296,077 | 0.96 |
+| ATLAS South Africa | M22 | 118,319 | 0.98 |
+| ATLAS Chile | W68 | 160,525 | 0.99 |
+| ATLAS Tenerife | R17 | 46,687 | 0.93 |
+| Mt. Lemmon | G96 | 131,123 | 0.03 |
+| Pan-STARRS 1 | F51 | 72,547 | 0.03 |
+| Pan-STARRS 2 | F52 | 71,065 | 0.12 |
+| Bok telescope, Kitt Peak | V00 | 5,764 | 0.00 |
+
+If all of it is missing, ATLAS's stars stand where they stood at 2015.62 ± 0.07. Its star list, Refcat2, holds for 2015.5.
+
+**ATLAS's own pictures show the same.** By the scale in the file, the stars in 32 pictures since 2024 are shifted by 0.94 ± 0.06 of the full amount.
+
+**At other surveys the gap closes once they name a star list with motions. At ATLAS it doesn't:**
+
+| Named list | Mt. Lemmon | Pan-STARRS | ATLAS |
+|---|--:|--:|--:|
+| Gaia's first, with hardly any star motions | 0.99 ± 0.08 | 0.46 ± 0.01 | 1.11 ± 0.06 |
+| Gaia's second or third, with star motions | 0.06 ± 0.01 | 0.01 ± 0.01 | 0.96 ± 0.01 |
+
+*Part missing. The first row is counted from 2015.0, the year for which that list holds. Nobody had planned this table: it was counted after all tests, by two agents with programs of their own, who agree within the errors. Why Pan-STARRS misses only half under the first list, we don't know.*
+
+**The correction** takes ATLAS's mean shift from 2024 to 2026 from 0.05 arcseconds north and 0.01 east to zero within 0.002.
+
+## How we tested it
+
+We saw the effect in 477 other asteroids, wrote down [what had to come out](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/plan.md), and only then looked at the 1,441 asteroids and the 62 pictures.
+
+| Test | Mark | Result |
+|---|---|---|
+| Five ATLAS telescopes | 0.80 to 1.15 at four of the five | 0.93 to 0.99: passed |
+| Year in which the stars stand | 2015.5 ± 0.5 | 2015.62 ± 0.07: passed |
+| Four other telescopes | -0.25 to 0.25 | 0.00 to 0.12: passed (Pan-STARRS with both its star lists together) |
+| Map of the star motions turned around the sky, five times (Hawaii) | fits worse, and below 0.65 | fits worse each time, 0.47 at most: passed |
+| 32 pictures of ATLAS since 2024 | 0.75 to 1.25 | 0.94 ± 0.06: passed |
+| All 48 pictures of ATLAS: year of the stars | 2015.5 ± 1.0 | 2015.68 ± 0.45: passed |
+| 14 pictures of Mt. Lemmon | -0.25 to 0.25 | 0.12 ± 0.05: passed |
+| Second program, by an agent who got tables without telescope names | same within 0.05, pictures within 0.1 | same within 0.02 for both: passed |
+| Eight more ATLAS pictures of 2026, chosen and measured with its own program by another agent, who knew the expected answer | 0.75 to 1.25 | 0.90 ± 0.05: passed |
+
+The first four could hardly fail after the practice. **The pictures are the independent test.**
+
+**Could something else do this?** Counted after all tests, without marks, by the same two agents:
+
+| Other cause | ATLAS's missing part when that cause is allowed for |
+|---|---|
+| A wrong clock at each telescope | 0.93 to 0.99, unchanged |
+| Anything that changes over the years in the same way all over the sky | 0.97 ± 0.01 |
+| Anything that stays the same at one place in the sky: colors of the stars, height above the horizon, old errors of a star list | 0.90 ± 0.02 |
+| Wrong paths of the asteroids | 1.05 ± 0.04 while Gaia still measured them (to January 2020). With the same paths Mt. Lemmon shows 0.06 |
+| A correction for star lists by the Minor Planet Center or JPL | none is in the numbers: we took the positions as reported |
+
+## What stays open
+
+- **We can't look into ATLAS's program.** Another cause inside it with the same pattern and growth would look the same. Its description in NASA's archive may hold the answer, but our program couldn't load it. One look by the team would settle it: are Refcat2's motions applied when a picture is fitted to the stars?
+- **The amount is less certain than the errors say,** about ± 0.1. East alone gives 0.94 to 1.00, north alone 0.79 to 0.92, and we don't know why. Single telescopes give 0.80 to 1.19 in the pictures.
+- **Pan-STARRS isn't a clean comparison before 2024.** Until April 2023 it named Gaia's first list, so some motion has to be missing: 1.1 to 3.7 years from 2018 to 2023, at most 0.3 since. Its 0.03 and 0.12 mix both times.
+- **Mt. Lemmon** misses 1.5 ± 0.2 years in 2025, cause unknown, and at most 0.9 in the other years since 2019.
+
+## What it means, and what it doesn't
+
+For ordinary orbits probably little: the orbit service NEODyS allows these positions errors of 0.6 to 0.8 arcseconds or more, eight to ten times the shift. It can matter for orbits from many nights and for small forces such as the push of sunlight. At a tenth of the distance to the Sun, 0.08 arcseconds are 6 kilometers.
+
+## What was known before
+
+- **That stars without motions shift asteroids is well known.** [Farnocchia and others (2015)](https://arxiv.org/abs/1407.8317) and [Eggl and others (2020)](https://arxiv.org/abs/1909.04558) worked out corrections for star lists. Gaia's second list has motions and is the standard of the later paper, so positions that name it get none.
+- **ATLAS's papers** don't say whether the motions are used. [One](https://arxiv.org/abs/1809.09157) says that Refcat2's places hold for 2015.5, and lists each star's motion. [The other](https://arxiv.org/abs/1802.00879) expects "negligible systematic error in the positions" (Tonry and others 2018, both).
+- **The Minor Planet Center showed the same symptom** in [a talk of 6 October 2025](https://indico.esa.int/event/590/contributions/10948/) by Federica Spoto and others. The speaker points out an offset north or south at one ATLAS telescope (T08, slide 20). By the colors on slide 22, four lie 0.04 to 0.05 arcseconds too far north. Missing star motions alone would give 0.04, so they are a likely answer. We found no cause named: at 20:49 the speaker says that they are trying to understand where such small offsets come from (we read a program's transcript).
+- **How we came upon it:** by checking [Time offsets of 135 asteroid-tracking stations, with dates](https://skydex.org/asteroid-station-time-offsets) by Wentao Li, Samir Mohammad and Mithil Salunkhe.
+
+Made with AI agents. No journal has reviewed it.

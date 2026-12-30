@@ -1,0 +1,9 @@
+source,time_utc,ra_deg,dec_deg,filter,stars,scatter_mas,stands_east_mas,stands_north_mas,star_motion_east_mas_per_year,star_motion_north_mas_per_year,years_since_2015.5,archive_id
+atlas_haleakela,2026-01-01 06:23:40,16.70418,-32.66023,o,2667,86.5,-104.8,67.6,10.019,-6.662,10.5007,urn:nasa:pds:gbo.ast.atlas.survey.320:61041:02a61041o0169o.fits
+atlas_haleakela,2026-01-03 14:07:59,198.13544,21.08696,o,2530,44.6,87.4,83.0,-10.0,-7.589,10.5071,urn:nasa:pds:gbo.ast.atlas.survey.320:61043:02a61043o0736o.fits
+atlas_haleakela,2026-04-25 14:24:16,329.98315,-20.9641,o,5095,62.8,-27.9,74.1,4.052,-8.739,10.8138,urn:nasa:pds:gbo.ast.atlas.survey.324:61155:02a61155o0791o.fits
+atlas_haleakela,2026-01-01 09:20:28,83.83315,-32.65683,o,8066,64.5,-24.6,-20.3,2.56,1.813,10.5011,urn:nasa:pds:gbo.ast.atlas.survey.320:61041:02a61041o0436o.fits
+atlas_rio_hurtado,2026-01-02 01:40:21,22.91668,-52.42603,o,3283,86.7,-123.1,42.1,10.507,-2.835,10.5029,urn:nasa:pds:gbo.ast.atlas.survey.320:61042:04a61042o0085o.fits
+atlas_rio_hurtado,2026-01-07 08:08:47,201.11378,6.12944,o,3044,83.5,77.6,64.6,-10.511,-7.205,10.5174,urn:nasa:pds:gbo.ast.atlas.survey.321:61047:04a61047o0649o.fits
+atlas_rio_hurtado,2026-01-01 00:53:44,14.46578,-11.67434,o,2713,72.9,-81.1,81.5,8.615,-8.887,10.5001,urn:nasa:pds:gbo.ast.atlas.survey.320:61041:04a61041o0017o.fits
+atlas_rio_hurtado,2026-01-02 04:25:16,86.88384,-41.92911,o,7848,62.9,-23.9,-53.6,2.023,3.91,10.5032,urn:nasa:pds:gbo.ast.atlas.survey.320:61042:04a61042o0323o.fits
