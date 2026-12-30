@@ -1,0 +1,16 @@
+SS 406 visits 10
+  best     111.63 days  chi2     2.1  K 84.5 km/s  mass function 6.99 Msun
+  half      55.82 days  chi2   897.0  K 42.0 km/s  mass function 0.43 Msun
+  double   223.26 days  chi2   724.5  K 52.2 km/s  mass function 3.29 Msun
+LS 1324 visits 16
+  best      57.59 days  chi2    40.6  K 80.3 km/s  mass function 3.08 Msun
+  half      28.80 days  chi2   772.9  K 41.5 km/s  mass function 0.21 Msun
+  double   115.18 days  chi2  1042.7  K 9.8 km/s  mass function 0.01 Msun
+TYC 6558-2721-1 visits 31
+  best      48.17 days  chi2    18.9  K 72.8 km/s  mass function 1.92 Msun
+  half      24.08 days  chi2  2790.6  K 14.9 km/s  mass function 0.01 Msun
+  double    96.34 days  chi2  2826.3  K 15.1 km/s  mass function 0.03 Msun
+TYC 9028-1282-1 visits 33
+  best      14.83 days  chi2   109.9  K 77.3 km/s  mass function 0.71 Msun
+  half       7.42 days  chi2  2641.7  K 8.6 km/s  mass function 0.00 Msun
+  double    29.67 days  chi2  2629.1  K 10.3 km/s  mass function 0.00 Msun
