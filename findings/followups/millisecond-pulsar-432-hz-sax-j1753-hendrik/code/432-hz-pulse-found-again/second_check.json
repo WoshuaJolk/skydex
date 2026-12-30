@@ -1,0 +1,402 @@
+{
+ "432": {
+  "bursts": 1,
+  "search": {
+   "pieces": 29,
+   "strong": 20,
+   "tried": [
+    {
+     "sine_period_s": 5653.988338,
+     "pieces_on_it": 15,
+     "power": 528.4296472,
+     "period_s": 5655.281591,
+     "size_lts": 0.07391168886
+    },
+    {
+     "sine_period_s": 5458.692187,
+     "pieces_on_it": 12,
+     "power": 330.8460463,
+     "period_s": 5460.260473,
+     "size_lts": 0.06874887442
+    },
+    {
+     "sine_period_s": 4524.354503,
+     "pieces_on_it": 13,
+     "power": 223.8276687,
+     "period_s": 4524.208937,
+     "size_lts": 0.0416379613
+    },
+    {
+     "sine_period_s": 5863.777257,
+     "pieces_on_it": 13,
+     "power": 208.6955242,
+     "period_s": 5865.405682,
+     "size_lts": 0.07980926778
+    },
+    {
+     "sine_period_s": 7543.073052,
+     "pieces_on_it": 14,
+     "power": 161.7123125,
+     "period_s": 7540.349167,
+     "size_lts": 0.1498073121
+    },
+    {
+     "sine_period_s": 7192.466742,
+     "pieces_on_it": 12,
+     "power": 140.6842055,
+     "period_s": 7197.537668,
+     "size_lts": 0.1235495672
+    },
+    {
+     "sine_period_s": 4657.699986,
+     "pieces_on_it": 11,
+     "power": 134.2872988,
+     "period_s": 4657.311268,
+     "size_lts": 0.04570035957
+    },
+    {
+     "sine_period_s": 7921.155964,
+     "pieces_on_it": 11,
+     "power": 116.0255994,
+     "period_s": 7917.301515,
+     "size_lts": 0.1551416011
+    },
+    {
+     "sine_period_s": 22597.56576,
+     "pieces_on_it": 9,
+     "power": 92.04803843,
+     "period_s": 22621.26917,
+     "size_lts": 1.965244145
+    },
+    {
+     "sine_period_s": 11310.64875,
+     "pieces_on_it": 14,
+     "power": 79.89254549,
+     "period_s": 11311.93121,
+     "size_lts": 0.372036322
+    }
+   ]
+  },
+  "fit": {
+   "spin_hz": 431.700823,
+   "spin_err": 3.374092584e-05,
+   "period_s": 5655.281591,
+   "period_err": 0.02112721234,
+   "size_lts": 0.07391168711,
+   "size_err": 8.412012467e-05,
+   "node_mjd_tdb": 55280.67986,
+   "power": 528.4296472,
+   "per_stretch": [
+    99.2,
+    27.8,
+    158.2,
+    60.3,
+    182.9
+   ]
+  },
+  "highest at 4000 other spins, same orbit": 27.42260004,
+  "at twice the spin": {
+   "power": 512.6,
+   "stretches": 5,
+   "log10_chance": -103.0,
+   "events": 668850
+  },
+  "detector 1": {
+   "power": 175.5,
+   "stretches": 2,
+   "log10_chance": -36.2,
+   "events": 233788
+  },
+  "detector 2": {
+   "power": 353.9,
+   "stretches": 5,
+   "log10_chance": -69.2,
+   "events": 435061
+  },
+  "2-6 keV": {
+   "power": 313.0,
+   "stretches": 5,
+   "log10_chance": -60.6,
+   "events": 332123
+  },
+  "6-16 keV": {
+   "power": 254.4,
+   "stretches": 5,
+   "log10_chance": -48.2,
+   "events": 336727
+  },
+  "above 30 keV": {
+   "power": 10.0,
+   "stretches": 5,
+   "log10_chance": -0.4,
+   "events": 305002
+  },
+  "share of RXTE's motion removed": {
+   "best": 0.9446344955,
+   "err": 0.04283215341,
+   "power_none": 385.3136977,
+   "size_none": 0.08453864043,
+   "power_all": 528.4296472,
+   "curve": {
+    "0.0": 385.3,
+    "0.05": 390.1,
+    "0.1": 395.0,
+    "0.15": 400.0,
+    "0.2": 405.4,
+    "0.25": 411.2,
+    "0.3": 418.0,
+    "0.35": 426.0,
+    "0.4": 435.4,
+    "0.45": 446.1,
+    "0.5": 457.6,
+    "0.55": 469.4,
+    "0.6": 481.0,
+    "0.65": 492.2,
+    "0.7": 502.5,
+    "0.75": 511.7,
+    "0.8": 519.4,
+    "0.85": 525.2,
+    "0.9": 528.8,
+    "0.95": 530.0,
+    "1.0": 528.4,
+    "1.05": 523.9,
+    "1.1": 516.3,
+    "1.15": 505.6,
+    "1.2": 491.9,
+    "1.25": 475.4,
+    "1.3": 456.5
+   }
+  },
+  "RXTE": {
+   "half_range_lts": 0.01645850909,
+   "period_toward_source_s": 5651.8
+  },
+  "halves": {
+   "strong_three_predict_weak_two": 88.06533578,
+   "weak_two_near_full_orbit": {
+    "power": 88.17732977,
+    "period_s": 5655.319543,
+    "predicts_strong_three": 436.9450893
+   }
+  }
+ },
+ "329": {
+  "bursts": 6,
+  "search": {
+   "pieces": 58,
+   "strong": 55,
+   "tried": [
+    {
+     "sine_period_s": 10041.11871,
+     "pieces_on_it": 43,
+     "power": 2115.202116,
+     "period_s": 9958.697176,
+     "size_lts": 0.2077687092
+    },
+    {
+     "sine_period_s": 9992.52054,
+     "pieces_on_it": 53,
+     "power": 2115.202116,
+     "period_s": 9958.697173,
+     "size_lts": 0.2077687095
+    },
+    {
+     "sine_period_s": 9896.721933,
+     "pieces_on_it": 48,
+     "power": 2115.202116,
+     "period_s": 9958.697178,
+     "size_lts": 0.2077687109
+    },
+    {
+     "sine_period_s": 9944.390524,
+     "pieces_on_it": 54,
+     "power": 2115.202116,
+     "period_s": 9958.697178,
+     "size_lts": 0.2077687095
+    },
+    {
+     "sine_period_s": 9849.508162,
+     "pieces_on_it": 43,
+     "power": 761.8365065,
+     "period_s": 9925.172969,
+     "size_lts": 0.2067032742
+    },
+    {
+     "sine_period_s": 10090.1919,
+     "pieces_on_it": 35,
+     "power": 574.9141187,
+     "period_s": 9998.735491,
+     "size_lts": 0.2096902048
+    },
+    {
+     "sine_period_s": 9802.742732,
+     "pieces_on_it": 37,
+     "power": 560.4078924,
+     "period_s": 9905.420522,
+     "size_lts": 0.2062185407
+    },
+    {
+     "sine_period_s": 9756.419288,
+     "pieces_on_it": 30,
+     "power": 414.5527063,
+     "period_s": 9853.515596,
+     "size_lts": 0.203677889
+    },
+    {
+     "sine_period_s": 9710.531594,
+     "pieces_on_it": 26,
+     "power": 378.2340168,
+     "period_s": 9791.745375,
+     "size_lts": 0.2016308146
+    },
+    {
+     "sine_period_s": 10139.74711,
+     "pieces_on_it": 31,
+     "power": 239.6915893,
+     "period_s": 10054.6614,
+     "size_lts": 0.2157658429
+    }
+   ]
+  },
+  "fit": {
+   "spin_hz": 329.063436,
+   "spin_err": 4.391380021e-06,
+   "period_s": 9958.697177,
+   "period_err": 0.1887915401,
+   "size_lts": 0.2077687097,
+   "size_err": 3.730593028e-05,
+   "node_mjd_tdb": 54381.36154,
+   "power": 2115.202116,
+   "per_stretch": [
+    229.7,
+    103.2,
+    67.5,
+    129.7,
+    254.8,
+    213.5,
+    286.1,
+    12.1,
+    265.8,
+    52.5,
+    132.9,
+    209.5,
+    110.9,
+    47.0
+   ]
+  },
+  "highest at 4000 other spins, same orbit": 58.70399014,
+  "at twice the spin": {
+   "power": 195.7,
+   "stretches": 14,
+   "log10_chance": -26.4,
+   "events": 12940875
+  },
+  "detector 0": {
+   "power": 722.3,
+   "stretches": 10,
+   "log10_chance": -139.4,
+   "events": 4542546
+  },
+  "detector 1": {
+   "power": 203.7,
+   "stretches": 4,
+   "log10_chance": -39.0,
+   "events": 1502506
+  },
+  "detector 2": {
+   "power": 860.7,
+   "stretches": 14,
+   "log10_chance": -162.4,
+   "events": 5071036
+  },
+  "detector 3": {
+   "power": 265.7,
+   "stretches": 5,
+   "log10_chance": -50.6,
+   "events": 1281442
+  },
+  "detector 4": {
+   "power": 100.5,
+   "stretches": 1,
+   "log10_chance": -21.8,
+   "events": 543344
+  },
+  "2-6 keV": {
+   "power": 723.3,
+   "stretches": 14,
+   "log10_chance": -133.6,
+   "events": 6444031
+  },
+  "6-16 keV": {
+   "power": 1533.3,
+   "stretches": 14,
+   "log10_chance": -305.2,
+   "events": 6496844
+  },
+  "above 30 keV": {
+   "power": 32.4,
+   "stretches": 14,
+   "log10_chance": -0.6,
+   "events": 1064125
+  },
+  "share of RXTE's motion removed": {
+   "best": 0.9963002327,
+   "err": 0.003165274481,
+   "power_none": 148.4108629,
+   "size_none": 0.1840319405,
+   "power_all": 2115.202116,
+   "curve": {
+    "0.0": 148.4,
+    "0.05": 153.5,
+    "0.1": 155.9,
+    "0.15": 166.0,
+    "0.2": 165.1,
+    "0.25": 113.4,
+    "0.3": 143.3,
+    "0.35": 177.8,
+    "0.4": 192.6,
+    "0.45": 222.3,
+    "0.5": 233.0,
+    "0.55": 254.1,
+    "0.6": 343.9,
+    "0.65": 486.7,
+    "0.7": 483.7,
+    "0.75": 517.8,
+    "0.8": 590.4,
+    "0.85": 696.5,
+    "0.9": 950.8,
+    "0.95": 1487.9,
+    "1.0": 2115.2,
+    "1.05": 1348.4,
+    "1.1": 835.9,
+    "1.15": 692.2,
+    "1.2": 621.4,
+    "1.25": 565.7,
+    "1.3": 498.8
+   }
+  },
+  "RXTE": {
+   "half_range_lts": 0.0186512454,
+   "period_toward_source_s": 5654.7
+  },
+  "later observations, orbit unchanged": {
+   "power": 610.2,
+   "stretches": 4,
+   "log10_chance": -125.8,
+   "events": 3409599,
+   "per_stretch": [
+    46.5,
+    25.7,
+    224.8,
+    313.2
+   ],
+   "starts_mjd": [
+    54381.817,
+    54382.02,
+    54382.603,
+    54382.668
+   ],
+   "highest_other_spin": 27.07981981
+  }
+ }
+}
