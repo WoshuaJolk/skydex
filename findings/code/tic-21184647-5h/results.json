@@ -1,0 +1,138 @@
+{
+ "fit": {
+  "period_days": 0.1937566,
+  "period_error": 4e-07,
+  "period_hours": 4.65016,
+  "mid_dip_bjd_tdb": 2459466.1997,
+  "mid_dip_error": 0.0007,
+  "deepest_part_hours": 0.25,
+  "whole_hours": 0.32,
+  "whole_error": 0.06,
+  "strength_sigma": 9.4
+ },
+ "depth": {
+  "mean": 0.0081,
+  "error": 0.0008,
+  "by_sector": {
+   "7": [
+    0.0066,
+    0.0028
+   ],
+   "34": [
+    0.0099,
+    0.0021
+   ],
+   "44": [
+    0.0138,
+    0.0022
+   ],
+   "45": [
+    0.0056,
+    0.0019
+   ],
+   "46": [
+    0.0073,
+    0.0018
+   ],
+   "72": [
+    0.0067,
+    0.0019
+   ]
+  },
+  "chi2_one_depth": 10.5,
+  "degrees_of_freedom": 5
+ },
+ "planet_shaped_dip": {
+  "whole_hours": 0.316,
+  "deepest_part_hours": 0.264,
+  "depth": 0.008,
+  "error": 0.0008,
+  "strength_sigma": 9.5,
+  "chi2_worse_than_free_shape": -0.1,
+  "period_days": 0.1937568,
+  "mid_dip_bjd_tdb": 2459466.1992,
+  "by_sector": {
+   "7": [
+    0.0069,
+    0.0027
+   ],
+   "34": [
+    0.0094,
+    0.0021
+   ],
+   "44": [
+    0.0136,
+    0.0021
+   ],
+   "45": [
+    0.0055,
+    0.0018
+   ],
+   "46": [
+    0.0072,
+    0.0017
+   ],
+   "72": [
+    0.0065,
+    0.0019
+   ]
+  },
+  "even_dips": [
+   0.0067,
+   0.0012
+  ],
+  "odd_dips": [
+   0.0092,
+   0.0011
+  ]
+ },
+ "even_dips": [
+  0.0068,
+  0.0012
+ ],
+ "odd_dips": [
+  0.0095,
+  0.0012
+ ],
+ "even_minus_odd_sigma": 1.6,
+ "half_an_orbit_later": [
+  0.0,
+  0.0008
+ ],
+ "same_test_at_other_times": {
+  "tried": 76,
+  "strongest_sigma": 1.0,
+  "scatter_sigma": 0.64
+ },
+ "same_test_at_400_other_periods": {
+  "strongest_sigma": 3.3,
+  "scatter_sigma": 1.09
+ },
+ "2019_to_2021_predicts_2023": {
+  "period_days": 0.1937568,
+  "strength_sigma": 8.9,
+  "later_depth": 0.0062,
+  "later_error": 0.0018,
+  "later_sigma": 3.4
+ },
+ "waves_outside_the_dip": {
+  "cos_1": [
+   0.00013,
+   0.00031
+  ],
+  "sin_1": [
+   -0.00011,
+   0.00025
+  ],
+  "cos_2": [
+   -7e-05,
+   0.0003
+  ],
+  "sin_2": [
+   -2e-05,
+   0.00025
+  ],
+  "orbit_in_dwarf_radii": 5.13,
+  "companion_mass_limit_3_sigma_jupiter": 12.0
+ }
+}

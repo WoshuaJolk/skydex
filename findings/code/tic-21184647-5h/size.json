@@ -1,0 +1,50 @@
+{
+ "chi2_gained": 82.1,
+ "unscaled_earth_radii_percentiles_16_50_84": [
+  1.12,
+  1.21,
+  1.29
+ ],
+ "every_size_equally_likely": {
+  "earth_radii_percentiles_2p5_16_50_84_97p5": [
+   1.14,
+   1.24,
+   1.32,
+   1.42,
+   1.54
+  ],
+  "share_below_4": 1.0,
+  "share_4_to_8": 0.0,
+  "share_above_8": 0.0
+ },
+ "weighted_with_how_common_each_size_is": {
+  "earth_radii_percentiles_2p5_16_50_84_97p5": [
+   1.14,
+   1.24,
+   1.32,
+   1.42,
+   1.53
+  ],
+  "share_below_4": 1.0,
+  "share_4_to_8": 0.0,
+  "share_above_8": 0.0
+ },
+ "best_full_crossing": {
+  "earth_radii": 1.29,
+  "closest_approach": 0.02,
+  "chi2_worse_than_best": 0.0
+ },
+ "sizes_allowed_if_its_centre_crosses_the_dwarf": [
+  1.17,
+  1.49
+ ],
+ "orbit": {
+  "distance_au": 0.0031,
+  "light_compared_with_earth": 101.1,
+  "density_needed_to_hold_together_g_cm3": [
+   5.9,
+   7.3
+  ],
+  "note": "dwarf at 2827 K (TESS Input Catalog); density: Rappaport et al. 2013, with and without a dense core"
+ }
+}

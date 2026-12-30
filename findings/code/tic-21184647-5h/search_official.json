@@ -1,0 +1,109 @@
+{
+ "best_periods": [
+  {
+   "period_days": 0.1937562,
+   "period_hours": 4.6501,
+   "mid_dip_bjd_tdb": 2459356.5326,
+   "hours": 0.22,
+   "depth": 0.0097,
+   "dips": 615,
+   "strength_without_best_sector": 9.62,
+   "strength": 10.02
+  },
+  {
+   "period_days": 0.3875136,
+   "period_hours": 9.3003,
+   "mid_dip_bjd_tdb": 2459356.7276,
+   "hours": 0.25,
+   "depth": 0.011,
+   "dips": 308,
+   "strength_without_best_sector": 8.34,
+   "strength": 8.56
+  },
+  {
+   "period_days": 0.4123493,
+   "period_hours": 9.8964,
+   "mid_dip_bjd_tdb": 2459356.6399,
+   "hours": 0.21,
+   "depth": 0.0087,
+   "dips": 290,
+   "strength_without_best_sector": 5.99,
+   "strength": 6.17
+  },
+  {
+   "period_days": 0.2906358,
+   "period_hours": 6.9753,
+   "mid_dip_bjd_tdb": 2459356.729,
+   "hours": 0.27,
+   "depth": 0.0065,
+   "dips": 422,
+   "strength_without_best_sector": 5.97,
+   "strength": 6.17
+  },
+  {
+   "period_days": 0.3832043,
+   "period_hours": 9.1969,
+   "mid_dip_bjd_tdb": 2459356.4967,
+   "hours": 0.38,
+   "depth": 0.0063,
+   "dips": 335,
+   "strength_without_best_sector": 5.69,
+   "strength": 6.18
+  },
+  {
+   "period_days": 0.2385787,
+   "period_hours": 5.7259,
+   "mid_dip_bjd_tdb": 2459356.534,
+   "hours": 0.47,
+   "depth": 0.0041,
+   "dips": 551,
+   "strength_without_best_sector": 5.33,
+   "strength": 5.64
+  }
+ ],
+ "after_cutting_out_the_dips_of_the_best_one": [
+  {
+   "period_days": 0.332264,
+   "period_hours": 7.9743,
+   "mid_dip_bjd_tdb": 2459355.7985,
+   "hours": 0.47,
+   "depth": 0.0057,
+   "dips": 379,
+   "strength_without_best_sector": 5.84,
+   "strength": 6.31
+  },
+  {
+   "period_days": 0.4123499,
+   "period_hours": 9.8964,
+   "mid_dip_bjd_tdb": 2459355.8152,
+   "hours": 0.27,
+   "depth": 0.0076,
+   "dips": 276,
+   "strength_without_best_sector": 5.61,
+   "strength": 5.75
+  },
+  {
+   "period_days": 0.3658267,
+   "period_hours": 8.7798,
+   "mid_dip_bjd_tdb": 2459355.6596,
+   "hours": 0.25,
+   "depth": 0.0076,
+   "dips": 304,
+   "strength_without_best_sector": 5.43,
+   "strength": 5.93
+  }
+ ],
+ "shuffled_copies": {
+  "number": 200,
+  "strongest": [
+   6.56,
+   6.51,
+   6.44,
+   6.43,
+   6.4
+  ],
+  "median": 5.73,
+  "as_strong_as_the_real_signal": 0,
+  "chance_for_one_dwarf_from_a_smooth_fit": 1.1e-09
+ }
+}

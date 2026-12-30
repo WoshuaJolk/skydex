@@ -1,0 +1,180 @@
+{
+ "sectors": 6,
+ "east_arcsec": 1.9,
+ "east_error": 2.0,
+ "north_arcsec": -4.3,
+ "north_error": 2.3,
+ "chi2": 543.6,
+ "degrees_of_freedom": 384,
+ "dwarf_chi2_worse_than_best": 3.6,
+ "light_missing_sigma": 9.7,
+ "without_the_shift": {
+  "east_arcsec": 4.2,
+  "east_error": 2.3,
+  "north_arcsec": -4.5,
+  "north_error": 2.5,
+  "chi2": 554.7,
+  "degrees_of_freedom": 384,
+  "dwarf_chi2_worse_than_best": 6.5
+ },
+ "steady_images": {
+  "7": {
+   "shift_pixels": [
+    -0.06,
+    -0.08
+   ],
+   "light_found_over_expected": 1.03,
+   "unexplained_share": 0.29
+  },
+  "34": {
+   "shift_pixels": [
+    -0.13,
+    -0.35
+   ],
+   "light_found_over_expected": 1.03,
+   "unexplained_share": 0.48
+  },
+  "44": {
+   "shift_pixels": [
+    -0.05,
+    -0.01
+   ],
+   "light_found_over_expected": 0.98,
+   "unexplained_share": 0.26
+  },
+  "45": {
+   "shift_pixels": [
+    0.08,
+    -0.12
+   ],
+   "light_found_over_expected": 1.01,
+   "unexplained_share": 0.27
+  },
+  "46": {
+   "shift_pixels": [
+    -0.14,
+    -0.13
+   ],
+   "light_found_over_expected": 1.07,
+   "unexplained_share": 0.26
+  },
+  "72": {
+   "shift_pixels": [
+    -0.1,
+    -0.18
+   ],
+   "light_found_over_expected": 0.95,
+   "unexplained_share": 0.32
+  }
+ },
+ "neighbours": [
+  {
+   "source_id": "602631843464842112",
+   "g_mag": "20.019",
+   "rp_mag": "19.0",
+   "east_arcsec": "23.17",
+   "north_arcsec": "-17.4",
+   "distance_arcsec": "28.98",
+   "chi2_worse_than_dwarf": "68.0"
+  },
+  {
+   "source_id": "602632981631717376",
+   "g_mag": "19.892",
+   "rp_mag": "18.686",
+   "east_arcsec": "22.55",
+   "north_arcsec": "23.32",
+   "distance_arcsec": "32.44",
+   "chi2_worse_than_dwarf": "83.2"
+  },
+  {
+   "source_id": "602632603674597120",
+   "g_mag": "19.425",
+   "rp_mag": "18.95",
+   "east_arcsec": "-18.84",
+   "north_arcsec": "-42.06",
+   "distance_arcsec": "46.09",
+   "chi2_worse_than_dwarf": "94.8"
+  },
+  {
+   "source_id": "602632672394720512",
+   "g_mag": "21.424",
+   "rp_mag": "17.962",
+   "east_arcsec": "-40.48",
+   "north_arcsec": "34.05",
+   "distance_arcsec": "52.9",
+   "chi2_worse_than_dwarf": "95.1"
+  },
+  {
+   "source_id": "602632569314858880",
+   "g_mag": "16.322",
+   "rp_mag": "15.754",
+   "east_arcsec": "-31.78",
+   "north_arcsec": "-46.94",
+   "distance_arcsec": "56.69",
+   "chi2_worse_than_dwarf": "95.5"
+  },
+  {
+   "source_id": "602632225717473408",
+   "g_mag": "16.97",
+   "rp_mag": "16.084",
+   "east_arcsec": "59.42",
+   "north_arcsec": "-4.89",
+   "distance_arcsec": "59.62",
+   "chi2_worse_than_dwarf": "85.1"
+  },
+  {
+   "source_id": "602631843464838144",
+   "g_mag": "16.945",
+   "rp_mag": "16.23",
+   "east_arcsec": "19.39",
+   "north_arcsec": "-57.14",
+   "distance_arcsec": "60.34",
+   "chi2_worse_than_dwarf": "95.9"
+  },
+  {
+   "source_id": "602633046055691264",
+   "g_mag": "21.707",
+   "rp_mag": "18.819",
+   "east_arcsec": "-13.14",
+   "north_arcsec": "60.86",
+   "distance_arcsec": "62.26",
+   "chi2_worse_than_dwarf": "91.1"
+  },
+  {
+   "source_id": "602633015991454336",
+   "g_mag": "16.909",
+   "rp_mag": "16.287",
+   "east_arcsec": "51.57",
+   "north_arcsec": "46.21",
+   "distance_arcsec": "69.24",
+   "chi2_worse_than_dwarf": "92.5"
+  },
+  {
+   "source_id": "602632221421963008",
+   "g_mag": "19.08",
+   "rp_mag": "18.571",
+   "east_arcsec": "63.35",
+   "north_arcsec": "-32.31",
+   "distance_arcsec": "71.11",
+   "chi2_worse_than_dwarf": "81.5"
+  },
+  {
+   "source_id": "602633046056952192",
+   "g_mag": "21.003",
+   "rp_mag": "19.878",
+   "east_arcsec": "-51.04",
+   "north_arcsec": "51.49",
+   "distance_arcsec": "72.5",
+   "chi2_worse_than_dwarf": "95.5"
+  },
+  {
+   "source_id": "602632260077211008",
+   "g_mag": "19.91",
+   "rp_mag": "18.904",
+   "east_arcsec": "72.31",
+   "north_arcsec": "15.03",
+   "distance_arcsec": "73.86",
+   "chi2_worse_than_dwarf": "92.0"
+  }
+ ]
+}

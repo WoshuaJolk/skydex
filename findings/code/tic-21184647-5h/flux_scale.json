@@ -1,0 +1,112 @@
+{
+ "sectors": [
+  {
+   "sector": 7,
+   "scale": 0.843,
+   "scale_smaller_area": 0.84,
+   "scale_larger_area": 0.864,
+   "shift_pixels": [
+    -0.03,
+    -0.07
+   ],
+   "unexplained_share": 0.283,
+   "best_spot_size": 0.69,
+   "depth": 0.0066,
+   "error": 0.0028,
+   "depth_rescaled": 0.008,
+   "error_rescaled": 0.003
+  },
+  {
+   "sector": 34,
+   "scale": 0.821,
+   "scale_smaller_area": 0.809,
+   "scale_larger_area": 0.815,
+   "shift_pixels": [
+    -0.08,
+    -0.35
+   ],
+   "unexplained_share": 0.444,
+   "best_spot_size": 0.73,
+   "depth": 0.0099,
+   "error": 0.0021,
+   "depth_rescaled": 0.012,
+   "error_rescaled": 0.003
+  },
+  {
+   "sector": 44,
+   "scale": 1.011,
+   "scale_smaller_area": 1.035,
+   "scale_larger_area": 0.991,
+   "shift_pixels": [
+    0.05,
+    0.03
+   ],
+   "unexplained_share": 0.379,
+   "best_spot_size": 0.56,
+   "depth": 0.0138,
+   "error": 0.0022,
+   "depth_rescaled": 0.014,
+   "error_rescaled": 0.002
+  },
+  {
+   "sector": 45,
+   "scale": 0.788,
+   "scale_smaller_area": 0.719,
+   "scale_larger_area": 0.816,
+   "shift_pixels": [
+    0.08,
+    -0.1
+   ],
+   "unexplained_share": 0.376,
+   "best_spot_size": 0.85,
+   "depth": 0.0056,
+   "error": 0.0019,
+   "depth_rescaled": 0.007,
+   "error_rescaled": 0.002
+  },
+  {
+   "sector": 46,
+   "scale": 0.862,
+   "scale_smaller_area": 0.863,
+   "scale_larger_area": 0.915,
+   "shift_pixels": [
+    -0.08,
+    -0.1
+   ],
+   "unexplained_share": 0.247,
+   "best_spot_size": 0.74,
+   "depth": 0.0073,
+   "error": 0.0018,
+   "depth_rescaled": 0.008,
+   "error_rescaled": 0.002
+  },
+  {
+   "sector": 72,
+   "scale": 0.753,
+   "scale_smaller_area": 0.737,
+   "scale_larger_area": 0.808,
+   "shift_pixels": [
+    -0.03,
+    -0.17
+   ],
+   "unexplained_share": 0.315,
+   "best_spot_size": 0.72,
+   "depth": 0.0067,
+   "error": 0.0019,
+   "depth_rescaled": 0.009,
+   "error_rescaled": 0.003
+  }
+ ],
+ "as_measured": {
+  "mean_depth": 0.008,
+  "error": 0.001,
+  "chi2_one_depth": 10.2,
+  "degrees_of_freedom": 5
+ },
+ "rescaled": {
+  "mean_depth": 0.01,
+  "error": 0.001,
+  "chi2_one_depth": 8.1,
+  "degrees_of_freedom": 5
+ }
+}
