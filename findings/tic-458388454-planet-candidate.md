@@ -4,7 +4,7 @@ name: TIC 458388454
 short_description: A possible giant planet on a three-day orbit around a faint orange star
 claim: The 3.1% dip every 3.05772 days on the K dwarf TIC 458388454 (Tmag 13.6), listed as an eclipsing binary by
   Kostov et al. (2025), fits a companion of about 1.2 Jupiter radii. Gaia DR4 spectra limit its mass to below about
-  50 Jupiters (3 sigma), so it isn't a star.
+  49 to 55 Jupiters (3 sigma), depending on the comparison star used, so it's very unlikely to be a star.
 claim_type: measurement
 status: candidate
 kind: exoplanet-transit-candidate
@@ -24,7 +24,7 @@ identifiers: [TIC 458388454, Gaia DR4 934288844400273024]
 summary_rows:
 - {label: companion, value: about 1.2 Jupiter radii, dim: for a star of 0.71 solar radii (TESS Input Catalog)}
 - {label: orbit, value: 3.05772 days, dim: mid-dip BJD 2458845.4505}
-- {label: mass limit, value: below about 50 Jupiters (3 sigma), dim: K = 0.3 +/- 2.7 km/s from Gaia DR4 epoch spectra;
+- {label: mass limit, value: below about 49 to 55 Jupiters (3 sigma), dim: range over the closest comparison spectra; K = 0.3 +/- 2.7 km/s from Gaia DR4 epoch spectra;
     a star of 80 Jupiters would give about 14 km/s}
 - {label: on the right star, value: ZTF dip 2.9 +/- 0.2%, dim: TESS dip 3.1%}
 - {label: second eclipse, value: 0.02 +/- 0.03%, dim: none seen}
@@ -108,9 +108,9 @@ reported_to: Nowhere else
 
 ## Plain-language summary
 
-A faint orange star about 890 light years away dims by 3% for about two hours every three days. Something about 1.2 times as wide as Jupiter seems to be passing in front of it. Gaia's measurements show it's too light to be a star. It may be a giant planet, or a brown dwarf, which is an object between a planet and a star.
+A faint orange star about 890 light years away dims by 3% for about two hours every three days. Something about 1.2 times as wide as Jupiter seems to be passing in front of it. Gaia's measurements show it's very unlikely to be heavy enough to be a star. It may be a giant planet, or a brown dwarf, which is an object between a planet and a star.
 
-The dips themselves were found first by Kostov and colleagues, who listed this star in 2025 as a pair of stars eclipsing each other. What we add is the weight limit, which says the companion isn't a star.
+The dips themselves were found first by Kostov and colleagues, who listed this star in 2025 as a pair of stars eclipsing each other. What we add is the weight limit, which says the companion is very unlikely to be a star.
 
 ## Methods
 
@@ -120,13 +120,16 @@ We measured about 1.6 million stars in TESS Sector 20 full-frame images and sear
 
 The dip appears in all three sectors, with a combined strength of about 94 sigma. Alternate dips match (2.70 and 2.78%, +/- 0.04). There's no second eclipse. The dip has a flat bottom, and a planet-sized body fits it much better than two equal stars at twice the period.
 
+We compared the Gaia spectra with spectra of 35 other real stars, because the limit depends on which star is used. The six closest matches give limits of 49 to 55 Jupiters, and the poorer matches go up to 87. All assume a star of 0.7 solar masses. This range covers only the choice of comparison star. A different way of analysing the spectra could give a looser limit.
+
 ## Discussion
 
-This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf of up to about 50 Jupiters is still possible. A few precise velocity measurements at opposite points of the orbit would settle it. The size depends on the catalogue's size for the star.
+This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf is still possible. A few precise velocity measurements at opposite points of the orbit would settle it. The size depends on the catalogue's size for the star.
 
-Kostov et al. (2025, ApJS 279, 50) list the star among 7,936 new eclipsing binaries, with the same period and no second eclipse. Their catalogue doesn't give a mass. The Gaia DR4 spectra don't allow a stellar companion on this orbit.
+Kostov et al. (2025, ApJS 279, 50) list the star among 7,936 new eclipsing binaries, with the same period and no second eclipse. Their catalogue doesn't give a mass. The Gaia DR4 spectra make a stellar companion on this orbit very unlikely.
 
 ## Corrections
 
 - 28th December 2026: the first version of this page said the star wasn't on any list we had checked, and called it a new discovery. It was already in the TESS Ten Thousand Catalog of eclipsing binaries (Kostov et al. 2025), which we hadn't checked. Credit for finding the dips belongs to them. The claim, the summary and the list of checks have been changed. The measurements haven't.
 - 29th December 2026: the mass limit has gone from about 43 to about 50 Jupiters. The first figure underestimated the noise in the spectra. The companion is still too light to be a star.
+- 30th December 2026: the page gave a single mass limit of about 50 Jupiters and said the companion isn't a star. That was too firm, because the limit depends on the comparison star used. The page now gives a range and says how it was worked out. The period, depth and size haven't changed.
