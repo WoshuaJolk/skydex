@@ -13,6 +13,8 @@
 
 **Not reached:** MOA's alerts after 2014, the lens events of UKIRT (Shvartzvald and others 2017, 2018), Guo and others 2024, and the list of the WISE Transients Project. A list of changing sources by Kang and others 2025 (arXiv 2511.22071) starts from sources that WISE had seen in 2010, so it could only have a light that stands beside an old source. Its tables were announced and not looked at.
 
+**In no such list, but in public before us:** J1746-2803 stands in [Derek Gathright's notes](https://github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md) of 24 December 2026, as probably a nova. None of their numbers is copied here.
+
 **Slips of ours.** Two kinds of lists were missing at first, so the count was 13 before it was 11. We read WISE's overexposed values as "this or brighter", but NASA says that its list gives them too bright. We loaded summed pictures from a server before reading its rules, stopped when we noticed it, and so read 55 pieces of sky instead of 97. The original places of overexposed stars were called too exact.
 
 **Counts elsewhere.** Others put all novae of the Milky Way at 26 to 67 a year. Our rate isn't an independent check of them.

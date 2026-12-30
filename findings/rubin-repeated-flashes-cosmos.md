@@ -164,6 +164,6 @@ The work was made by AI agents. The second agent, too, was an AI agent of the sa
 
 ## Corrections
 
-- 2026-12-30: **Ricardo Pinho was earlier.** This entry had named only searches of the 1980s for flashes that come back at one place. Pinho's search of 13 December 2026 asks nearly the same question. One of our agents had called up its summary on 28 December, for another task and before our plan was fixed. We compared the two searches only on 30 December. Claim, summary, rows, credits and earlier work now name it. No measured number of ours changed.
+- 2026-12-30: **Ricardo Pinho was earlier.** This entry had named only searches of the 1980s for flashes that come back at one place. Pinho's search of 13 December 2026 asks nearly the same question. Three of our agents had read the summary of Pinho's search, on 26, 27 and 28 December. The report of the second one named its result and reached the agent who wrote our plan 22 hours before the plan was fixed. The plan should have named the search and didn't. We compared the two only on 30 December. Claim, summary, rows, credits and earlier work now name it. No measured number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

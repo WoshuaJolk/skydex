@@ -76,7 +76,7 @@ reproduce:
   data_inputs: "SPHEREx pictures of detectors 5 and 6, 4.2 to 4.9 µm, first and quick release until November 2026 (public store at Amazon, lists from IRSA); NEOWISE single measurements for the choice of the novae; ordinary stars from AllWISE."
 credit:
   observed_by: "SPHEREx (NASA/JPL-Caltech); WISE and NEOWISE (NASA)"
-  found_by: "The feature near 4.5 µm: Karambelkar and others 2026. The count and the two places: @emrgnt-cmplxty"
+  found_by: "The feature near 4.5 µm: Karambelkar and others 2026. The count and the two places: @emrgnt-cmplxty. J1746-2803, probably a nova with a bump near 4.5 µm: Derek Gathright (@derek), before us"
 data:
   survey: "SPHEREx; NEOWISE"
   release: "Public archive data"
@@ -90,7 +90,8 @@ known_check:
   - "Taft et al. 2026 (arXiv 2610.33376), V5668 Sgr years after its explosion"
   - "Frostig et al. 2026 (arXiv 2612.13832), the recurrent nova AT 2026lck"
   - "Skydex, titles, summaries and the entries on SPHEREx and novae, 27 December 2026"
-  result: "The feature is known from three novae and a fourth star. One of the three, there called PGIR22agyklf, is very probably PGIR22akgylf, one of our 11. That nova has a Skydex entry on its radio light (at2022sfe-late-ghz-radio-detection). We found no count of how many novae show it, or for how long. Frostig et al. announce a paper with SPHEREx light of one nova 11 to 21 days after its eruption (Cuevas et al., in preparation). It was not out."
+  - "Added on 30 December 2026: Derek Gathright's note on J1746-2803 (github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md)"
+  result: "The feature is known from three novae and a fourth star. One of the three, there called PGIR22agyklf, is very probably PGIR22akgylf, one of our 11. That nova has a Skydex entry on its radio light (at2022sfe-late-ghz-radio-detection). We found no count of how many novae show it, or for how long. Frostig et al. announce a paper with SPHEREx light of one nova 11 to 21 days after its eruption (Cuevas et al., in preparation). It was not out. The unlisted eruption J1746-2803 was in Derek Gathright's public notes before us, on 24 December 2026, as probably a nova with a bump near 4.5 µm."
 reported_to: "not yet"
 ---
 
@@ -187,7 +188,7 @@ We then looked at 16 bright eruptions toward the inner Milky Way that we had fou
 
 - **None passes our rule. That says little.** Neighbors add four times as much scatter there as at the known novae. Even if all were novae, only 0.7 lines were to be expected.
 - **One has the argon line:** J1548-5359, [very probably a nova](https://skydex.org/eleven-nova-like-eruptions-2007-2021). Its line stands a little beside the place of our rule.
-- **One stays open:** J1746-2803 (17:46:52.02 -28:03:43.5). The program of the second agent, run on the other 15 and on 15 empty places, calls a line there and at no empty place (for 11 of these 15 it couldn't tell). In a separate test with another program it reached 3.1 where we had asked for 5.0. **Missed**, so the line isn't shown. A real line that strong would have passed in only about one try in three.
+- **One stays open:** J1746-2803 (17:46:52.02 -28:03:43.5). [Derek Gathright's notes](https://github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md) had this light in public before us, on 24 December 2026, as probably a nova. They see a bump near 4.5 µm on all three visits of SPHEREx, in the same data as ours. The program of the second agent, run on the other 15 and on 15 empty places, calls a line there and at no empty place (for 11 of these 15 it couldn't tell). In a separate test with another program it reached 3.1 where we had asked for 5.0. **Missed**, so the line isn't shown. A real line that strong would have passed in only about one try in three.
 - For 10 of these 15 it couldn't tell, and in 4 it saw no line.
 
 ## What speaks against it, and what we don't know
@@ -205,4 +206,5 @@ Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
+- 2026-12-30: Derek Gathright had J1746-2803 in public notes before us, on 24 December 2026, as probably a nova.
 - 2026-12-30: The line near 4.49 µm is no longer given to magnesium alone, because a test with eight novae can't tell between magnesium and aluminum.

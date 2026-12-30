@@ -3,7 +3,7 @@ id: bright-infrared-eruptions-in-no-list
 name: "Three in ten of the brightest infrared eruptions toward the inner Milky Way are in no list we asked: 11 of 35, with places for 13 such stars"
 batch_count: 13
 short_description: "11 of 35 very bright infrared eruptions of 2014 to 2024 are in no list we asked. What they are is open."
-claim: "In 185 square degrees of the inner Milky Way we counted 35 eruptions of magnitude 8.5 or brighter at 4.6 µm in WISE data of 2014 to 2024. 11 of them (31%, 95% range 17 to 49%) are in none of the lists we asked, which makes about 13 (7 to 25) after correction for missed ones. For 6 of the 11 no infrared list of eruptions we asked reaches their time. 24 were found by others first. We give places and light curves of 13 unlisted stars: the 11, and two that already shone half a year before their brightest visit. Candidates only: no spectrum of any of them is known to us, and we can't say what kind of eruption any of them is. A nova fits most. A list of 18 million changing WISE sources (De et al. 2026) is described in a paper, but NASA's archive did not have it on 27 December 2026. It may hold some or most of them."
+claim: "In 185 square degrees of the inner Milky Way we counted 35 eruptions of magnitude 8.5 or brighter at 4.6 µm in WISE data of 2014 to 2024. 11 of them (31%, 95% range 17 to 49%) are in none of the lists we asked, which makes about 13 (7 to 25) after correction for missed ones. For 6 of the 11 no infrared list of eruptions we asked reaches their time. 24 were found by others first. One of the 11, J1746-2803, was in public before us, too: Derek Gathright's notes described it on 24 December 2026, as probably a nova. We give places and light curves of 13 unlisted stars: the 11, and two that already shone half a year before their brightest visit. Candidates only: no spectrum of any of them is known to us, and we can't say what kind of eruption any of them is. A nova fits most. A list of 18 million changing WISE sources (De et al. 2026) is described in a paper, but NASA's archive did not have it on 27 December 2026. It may hold some or most of them."
 claim_type: measurement
 kind: unlisted-infrared-eruptions
 uat:
@@ -43,7 +43,7 @@ summary_rows:
   dim: "95% range 17 to 49%; corrected for missed ones about 13 (7 to 25)"
 - label: Found first by others
   value: "24"
-  dim: "nine of them are in the list of Zuckerman and others 2023"
+  dim: "nine of them are in the list of Zuckerman and others 2023; not counted here: J1746-2803, in Derek Gathright's notes before us"
 - label: Fell by 3 magnitudes within a year
   value: "9 of the 13 stars"
   dim: "many novae do that; it does not show that these are novae"
@@ -72,7 +72,7 @@ reproduce:
   data_inputs: "unWISE yearly sums (Meisner et al. 2022); NEOWISE single measurements (IRSA); Spitzer GLIMPSE, VISTA VVV and VIRAC2, 2MASS and Gaia lists (VizieR)."
 credit:
   observed_by: "WISE and NEOWISE (NASA); VISTA (ESO); Spitzer (NASA)"
-  found_by: "24 of the 35 by others, among them Zuckerman and others 2023. The count and the 13 stars: @emrgnt-cmplxty"
+  found_by: "24 of the 35 by others, among them Zuckerman and others 2023. The count and the 13 stars: @emrgnt-cmplxty. One of the 13, J1746-2803, was in public before us: Derek Gathright (@derek), 24 December 2026"
 data:
   survey: "NEOWISE; unWISE; VVV; GLIMPSE"
   release: "Public archive data"
@@ -85,13 +85,14 @@ known_check:
   - "Lens events of OGLE and KMTNet to 2025, MOA to 2014 (arXiv 2303.08279)"
   - "NASA's archive IRSA, asked on 27 December 2026 for the WISE Transients list (arXiv 2611.38160): not there"
   - "Skydex, all texts searched by place, 27 December 2026"
-  result: "None of the 13 is in a list we asked. On Skydex, J1756-2457 and J1758-2449 are among our own eleven nova-like eruptions, J1746-2803 is named in our entry on the line near 4.5 µm, the other 10 are in no entry. Most lists could not have had most of the stars, because they looked elsewhere or in other years."
+  - "Added on 30 December 2026: Derek Gathright's note on J1746-2803 (github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md)"
+  result: "None of the 13 is in a list we asked. But J1746-2803 was in public before us, in Derek Gathright's notes on GitHub of 24 December 2026, as probably a nova. On Skydex, J1756-2457 and J1758-2449 are among our own eleven nova-like eruptions, J1746-2803 is named in our entry on the line near 4.5 µm, the other 10 are in no entry. Most lists could not have had most of the stars, because they looked elsewhere or in other years."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-Toward the middle of the Milky Way dust hides most star eruptions from ordinary telescopes. Infrared light gets through. We counted the very brightest eruptions that the infrared satellite WISE saw there from 2014 to 2024. **We found 35, and 11 of them are in no list we asked.** That is three in ten, and anything from 17 to 49 in 100 fits.
+Toward the middle of the Milky Way dust hides most star eruptions from ordinary telescopes. Infrared light gets through. We counted the very brightest eruptions that the infrared satellite WISE saw there from 2014 to 2024. **We found 35, and 11 of them are in no list we asked.** That is three in ten, and anything from 17 to 49 in 100 fits. One of the 11, J1746-2803, was in public before us all the same: [Derek Gathright's notes](https://github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md) described it on 24 December 2026, as probably a nova.
 
 Most such lights are probably novae: explosions on the surface of a burnt-out star, which survives. But for these 11 we can't say it. We have only the light that came and went.
 
@@ -124,7 +125,7 @@ Magnitudes at 4.6 µm, smaller is brighter, 5 magnitudes are a factor of 100. "O
 The last column counts back from the first visit on which WISE lists the star at 8.7 or brighter. "Can't tell" means that a neighbor or the background hides fainter stars. Places are good to 0.2 to 0.4 arcseconds, for J1755-2517 and J1733-3252 only to about 2. Nine of the 13 lost at least 3 magnitudes within a year. Two are told in more detail among [our eleven nova-like eruptions](https://skydex.org/eleven-nova-like-eruptions-2007-2021): J1756-2457 as "Sagittarius, September 2014", there called "probably a nova", and J1758-2449 as "Sagittarius, March 2021", "behaves like a nova". VISTA still saw J1758-2449 in August 2021 and, fainter, in 2022, which speaks against a dwarf nova. Neither is proven.
 
 **What is worth a look**
-- **J1746-2803** fades slowly and was still 7.7 when WISE ended. SPHEREx saw it fade on until August 2026, to about a sixteenth of August 2023. One program sees [a line of hot gas](https://skydex.org/old-novae-line-near-4-5-microns) there as in old novae, a second one missed its limit. We can't tell.
+- **J1746-2803** was in public before us, in [Derek Gathright's notes](https://github.com/derek/starlord/blob/main/erupt/04-sagittarius-hidden-nova.md) of 24 December 2026, as probably a nova. They see a bump near 4.5 µm on all three visits of the satellite SPHEREx, in the same data as ours. The star fades slowly and was still 7.7 when WISE ended. SPHEREx saw it fade on until August 2026, to about a sixteenth of August 2023. One program sees [a line of hot gas](https://skydex.org/old-novae-line-near-4-5-microns) there as in old novae, a second one missed its limit. We can't tell.
 - **J1747-2823** is the odd one: more than 3 magnitudes fainter at 3.4 than at 4.6 µm, far redder than known novae. So it stands in very thick dust, or made its own, or is cool. It lies 4.9 arcminutes from the middle of the star-forming cloud Sagittarius B2, which doesn't prove that it belongs there. The Webb telescope photographed the field in September 2026. A second picture would show what has faded.
 - **J1754-2633:** a star of magnitude 13.2 stood within 0.7 arcseconds years before. By chance that happens at 8 of 100 places here.
 - **J1752-2611:** the telescope VISTA photographed the place on seven nights around the bright visit. We never looked, because two rehearsals with invented flares missed our limits.
@@ -147,6 +148,7 @@ The three in the second line are J1747-2823, J1749-2942 and J1548-5359, [very pr
 ## What was known before
 
 - **24 of the 35 were found by others first.** Nine of them stand in the list of [Zuckerman and others 2023](https://arxiv.org/abs/2303.08795), made from data of the same satellite, five of these in no other list we asked.
+- **One of the 11 was described before us:** J1746-2803, by Derek Gathright (above). Those notes aren't one of the lists we asked, so the count stays at 11.
 - **Two that we had counted as unlisted were not.** J1800-2255 is a "new nova candidate" of [Lucas and others 2024](https://arxiv.org/abs/2401.14471) and a possible lens event of [Navarro and others 2020](https://arxiv.org/abs/1907.04339). J1732-3326 is in the second list, too. So 13 became 11.
 - **The WISE Transients Project** ([De and others 2026](https://arxiv.org/abs/2611.38160)) describes a public list of 18 million changing sources from the same pictures. On 27 December 2026 NASA's archive didn't have it yet, and the paper names no other address. Some or most of the 13 may be in it.
 - Onuegbu and others ([2511.11541](https://arxiv.org/abs/2511.11541)) print 54 candidates without places. Some may be ours.
@@ -189,7 +191,7 @@ We could check this well only for J1752-2611, J1801-2320 and J1754-2633.
 
 ## What we don't know
 
-- What the 13 are, and whether really nobody named them.
+- What the 13 are, and whether others have named more of them than J1746-2803.
 - **How the rest of the sky looks.** We had planned 97 pieces and read 55, in order and not by lot.
 - **Two of the 11 are less sure.** One stands beside an old faint star, one beside a brighter neighbor.
 - Not seen at all are fainter eruptions and those that were bright only between two of WISE's visits, half a year apart.
