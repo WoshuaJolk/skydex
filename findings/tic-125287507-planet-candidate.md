@@ -130,7 +130,7 @@ The dip appears in all four TESS sectors, with 52 dips covered. Alternate dips m
 
 ## Discussion
 
-This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf is still possible. The limit is slightly above where ordinary stars begin, at about 80 Jupiters. We put the chance of the companion being that heavy at under 1%, from the spectra alone. The limit depends on the mass assumed for the star. A faint eclipsing pair hidden in this star's light could also imitate a planet, and wouldn't show up as motion. A few precise velocity measurements at opposite points of the orbit would help settle it.
+This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf is still possible. The limit is slightly above where ordinary stars begin, at about 80 Jupiters. We put the chance of the companion being that heavy at under 1%, from the spectra alone. An independent check by Avi Agola puts it at about 2%, with a limit of about 116 Jupiters. The limit depends on the mass assumed for the star. A faint eclipsing pair hidden in this star's light could also imitate a planet, and wouldn't show up as motion. A few precise velocity measurements at opposite points of the orbit would help settle it.
 
 ## Corrections
 

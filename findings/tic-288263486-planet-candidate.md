@@ -3,8 +3,9 @@ id: tic-288263486-planet-candidate
 name: TIC 288263486
 short_description: A possible giant planet on a two-day orbit around a Sun-like star in Canis Major
 claim: A 1.9% dip every 1.99065 days on TIC 288263486 (Tmag 13.9), seen in four TESS sectors from 2018 to 2026 and
-  in Gaia DR4 brightness measurements, fits a companion of about 1.4 Jupiter radii. Gaia DR4 spectra limit its mass
-  to below about 107 Jupiters (3 sigma), so a very small star isn't ruled out.
+  in Gaia DR4 brightness measurements, fits a companion of about 1.4 Jupiter radii. Our analysis of Gaia
+  DR4 spectra limits its mass to below about 107 Jupiters (3 sigma), but an independent one by Avi Agola allows up to
+  about 286, so a small red dwarf isn't ruled out.
 claim_type: new discovery
 status: candidate
 kind: exoplanet-transit-candidate
@@ -24,8 +25,8 @@ identifiers: [TIC 288263486, Gaia DR4 2951971159017818880, 2MASS 06341226-130851
 summary_rows:
 - {label: companion, value: about 1.4 Jupiter radii, dim: for a star of 1.07 solar radii (TESS Input Catalog)}
 - {label: orbit, value: 1.99065 days, dim: mid-dip BJD 2460150.311 (+/- 0.002)}
-- {label: mass limit, value: below about 107 Jupiters (3 sigma), dim: K = 3.6 +/- 3.8 km/s from Gaia DR4 epoch spectra;
-    a star of 80 Jupiters would give about 12 km/s}
+- {label: mass limit, value: 'below about 107 Jupiters in our analysis, 286 in an independent one (3 sigma)', dim: K = 3.6 +/- 3.8 km/s
+    in ours and 6 +/- 10.4 in Avi Agola's; a star of 80 Jupiters would give about 12 km/s}
 - {label: seen by Gaia, value: Gaia sees the dip on this star at 11 sigma, dim: 0.9 +/- 0.1 times the TESS depth}
 - {label: second eclipse, value: 0.01 +/- 0.04%, dim: none seen}
 viewer_data:
@@ -119,7 +120,7 @@ reported_to: Nowhere else
 
 ## Plain-language summary
 
-A star much like the Sun, about 3,100 light years away in Canis Major, dims by about 2% for a little under three hours every two days. Something wider than Jupiter seems to be passing in front of it. It may be a giant planet or a brown dwarf, which is an object between a planet and a star. A very small star is also still possible.
+A star much like the Sun, about 3,100 light years away in Canis Major, dims by about 2% for a little under three hours every two days. Something wider than Jupiter seems to be passing in front of it. It may be a giant planet or a brown dwarf, which is an object between a planet and a star. A small red dwarf star is also still possible.
 
 ## Methods
 
@@ -129,6 +130,12 @@ We measured 2.36 million stars in TESS images from November and December 2026 (s
 
 The dip appears in all four TESS sectors, with 43 dips covered. Alternate dips match (1.99 and 1.85%, +/- 0.06). A few bad stretches of data leave the brightness slightly uneven just after the dip. In the images the dip lies within about an arcsecond of this star, and the nearest other star Gaia lists is 20 arcseconds away. Gaia measured the star 87 times, and it was dimmer on seven of the eight visits near a predicted dip. The other came just outside the dip's edge. ZTF pictures show a dip of 1.4 +/- 0.3% at the same times. There's no second eclipse half an orbit later. A planet-sized object fits the shape of the dip clearly better than two equal stars eclipsing at twice the period.
 
+The mass limit depends on how the Gaia spectra are analysed. Ours compares them with spectra of similar real stars. Most of the 35 we tried give limits of 81 to 107 Jupiters, but the poorer matches go up to about 180. Avi Agola's follow-up uses a simpler comparison, with only the three strong calcium lines, and tests it on 300 wrong orbits. It finds a larger error and a limit of about 286 Jupiters.
+
 ## Discussion
 
-This is a candidate. Its mass hasn't been measured, only limited, and the limit still allows a brown dwarf or a very small star. A faint eclipsing pair hidden in this star's light could also imitate a planet. A few precise velocity measurements at opposite points of the orbit would help settle it.
+This is a candidate. Its mass hasn't been measured, only limited, and a brown dwarf or a small star is still possible. A red dwarf of about 0.13 solar masses would be about the right size, as Agola points out. A faint eclipsing pair hidden in this star's light could also imitate a planet. A few precise velocity measurements at opposite points of the orbit would help settle it.
+
+## Corrections
+
+- 30th December 2026: the first version gave only our own mass limit of about 107 Jupiters. Avi Agola's follow-up confirmed the dips and found a much looser limit of about 286. The page now gives both, and says that a small red dwarf is still possible. The period, depth and size haven't changed. Thank you to Avi Agola for checking.
