@@ -1,0 +1,18 @@
+{
+  "title": "TIC 336601627.01 | A 1.4817070-day super-Earth candidate in five TESS sectors",
+  "creators": [
+    {
+      "name": "Prakash, Saurabh",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Likely Planet, NOT statistically validated (TRICERATOPS FPP = 0.0455 ± 0.0031, NFPP = 0.000 without a contrast curve; validation requires FPP < 0.015 and high-resolution imaging). TIC 336601627.01 is a 1.81 ± 0.15 R⊕ (1.77 R⊕ excluding S109 Cycle 1966) super-Earth candidate orbiting a bright K dwarf every 1.4817070 d across TESS-SPOC Sectors 4, 31, 70, and 71 plus unseen Sector 109. Because no SPOC light curve exists for Sector 109, S109 was extracted via custom 2-px TESSCut photometry without crowding correction for the G = 11.95 neighbor 28.7″ away (TIC contamination ratio 0.39; ruled out as the transit source by 5-sector difference images). At the fixed hunt ephemeris, S109 measures 462 ± 67 ppm (6.8σ, 14 events; χ² = 0.38), or 363 ± 70 ppm (5.2σ, 13 events; χ² = 2.37) excluding discrepant Cycle 1966 (1752 ± 252 ppm). Includes reduced light curves, Gaia DR4 velocities, TRICERATOPS runs, 2027 forecast, figures, and offline verification script.",
+  "upload_type": "dataset",
+  "keywords": [
+    "TESS",
+    "Gaia",
+    "transit photometry",
+    "exoplanet candidate",
+    "TIC 336601627"
+  ]
+}
