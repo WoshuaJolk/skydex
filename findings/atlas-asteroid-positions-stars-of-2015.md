@@ -168,6 +168,8 @@ By program: `python3 correct.py T05 2026-01-01 01:06:49.0 -32:39:36`
 
 By hand: multiply both motions (thousandths of an arcsecond a year) in the nearest line of [star_motions_measured.csv](https://github.com/macrogrants/skydex/blob/main/findings/code/atlas-asteroid-positions-stars-of-2015/star_motions_measured.csv) by the years since 2015.5, and add them. East is measured along the sky: for seconds of right ascension, divide by 15 and by the cosine of the declination.
 
+**How exact:** to about a tenth. The table leaves out the few stars that move by more than 0.1 arcseconds a year to the east, west, north or south. With them the correction for early 2026 would be 0.004 to 0.012 arcseconds larger in the five parts of the sky that we looked at.
+
 **Changed on 30 December 2026:** if you loaded our first table, `star_motions.csv`, please take the new one. In 2026 they differ typically by 0.006 arcseconds, at most 0.06.
 
 **Example:** T05, 1 January 2026 (10.5 years), published at 01h 06m 49.0s, -32° 39' 36.0". The stars there move 9.3 thousandths of an arcsecond a year to the east and 7.4 to the south.
@@ -266,6 +268,7 @@ The first four could hardly fail after the practice. **The pictures are the inde
 
 - **We can't look into ATLAS's program.** Another cause inside it could look the same. Its description in NASA's archive may hold the answer, but our program couldn't load it. One look by the team would settle it: are Refcat2's motions applied when a picture is fitted to the stars?
 - **The amount is less certain than the errors say,** about ± 0.1. With the new table it is 0.89 to 0.91 with an own shift for each patch and 0.97 without. North alone gives 0.91, east alone 0.99. We know no cause. Single telescopes give 0.80 to 1.19 in the pictures.
+- **The few fastest stars count for much.** With the stars that the table leaves out, the mean motion would be 4 to 10 percent larger in the five parts of the sky that we looked at, and by our estimate the part missing would be nearer to 0.9 than to 0.97. We don't know whether ATLAS uses these stars.
 - **Two of the comparisons aren't clean.** Pan-STARRS named Gaia's first list until April 2023, so some motion has to be missing until then: 1.1 to 3.7 years, at most 0.3 since. Its 0.03 and 0.12 mix both times. Mt. Lemmon misses 1.5 ± 0.2 years in 2025, cause unknown, otherwise at most 0.9 since 2019.
 
 ## What it means, and what it doesn't

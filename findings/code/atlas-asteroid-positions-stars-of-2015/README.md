@@ -7,6 +7,8 @@ Only for the codes T05, T08, M22, W68 and R17, and only for positions that name 
 
 The program takes the part of the sky whose middle lies nearest. Our tests used the exact borders of the parts (HEALPix, 8 parts to a side, nested order, equator system). For 9 of 100 places that is a neighboring part. If your program knows HEALPix, look the part up by its number (column `cell`): the middles are mean places, up to 0.7 degrees from HEALPix's own centers. Neighboring parts typically differ by 0.01 arcseconds in 2026, one pair in ten by more than 0.02.
 
+**Good to about a tenth.** The table leaves out the few stars that move by more than 100 thousandths of an arcsecond a year to one side. With them the correction would be 4 to 10 percent larger in the five parts of the sky that were looked at. See "What the left-out stars do" below.
+
 **Two tables.** Until 30 December 2026 the correction came from `star_motions.csv`, whose values rest on few stars: in 386 of the 768 parts on fewer than 270. `star_motions_measured.csv` holds the mean of all Gaia stars between magnitude 15 and 17, at least 13,290 in each part. In 2026 the two differ typically by 0.006 arcseconds, in 34 of 100 parts by more than 0.01, and by 0.06 at most. The old file stays unchanged, because the tests and their marks were made with it. More under "The measured table" below.
 
 **Near the path of the planets** single parts of the sky differ from the means on the page by up to 26 thousandths of an arcsecond in 2026.
@@ -82,6 +84,18 @@ WHERE source_id BETWEEN C*9007199254740992 AND (C+1)*9007199254740992-1
   AND pmra BETWEEN -100 AND 100 AND pmdec BETWEEN -100 AND 100
 GROUP BY cell, mag
 ```
+
+- **What the left-out stars do.** They are only 0.3 to 1.0 in 100 of the stars of magnitude 15 to 17, but they pull at the mean. Two agents who checked the table asked for some parts with and without them. We don't know whether ATLAS uses these stars. If it does, the part missing would be nearer to 0.9 than to 0.97, estimated from these parts and not counted. `check.py` doesn't count this.
+
+| Part (`cell`) | Mean motion in the table, east and north | With the left-out stars | Larger by | Correction for 1 January 2026 larger by |
+|---|--:|--:|--:|--:|
+| 0 | 6.263, -6.865 | 6.923, -7.381 | 9 percent | 9 |
+| 166 | -7.877, -6.695 | -8.984, -7.013 | 10 percent | 12 |
+| 300 | 2.100, -7.547 | not kept | 5 percent | 4 |
+| 432 | -9.858, -7.114 | -10.636, -7.733 | 8 percent | 10 |
+| 700 | -6.867, -5.474 | -7.141, -5.688 | 4 percent | 4 |
+
+*Motions in thousandths of an arcsecond a year, the last column in thousandths of an arcsecond.*
 
 - **Which stars.** Faint stars are farther away and move less, so the brightness matters. All 48 ATLAS pictures name the star list "RC2/m17" in their headers, by its name Refcat2 to magnitude 17. The rules stood before the first question, see `programs/star_table.py`. Every second asteroid made the first half. There the stars of magnitude 15 to 17 fit best of ten ranges. All stars from 11 to 17 are 16.1 ± 3.0 behind, those from 11 to 13 477 ± 19.
 - **Why the first table gave less with larger patches:** chance scatter. It lies 1.05 to 1.07 times as far from the measured one as the number of its stars predicts. An error in one part grows with the years just as the shift does. In a patch of several parts it counts in full, while of the true motion only the growth and the small differences between neighbors are left.
