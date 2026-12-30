@@ -1,0 +1,105 @@
+{
+  "id": "roman-p1400-j021811-051710",
+  "name": "Roman J021811.76-051710.6",
+  "program": 1400,
+  "skycell": "035m06x51y58",
+  "ra_deg": 34.548985,
+  "dec_deg": -5.286272,
+  "epoch_mjd": 61398.5,
+  "observation_window_utc": [
+    "2026-12-23T08:34:15Z",
+    "2026-12-27T19:00:00Z"
+  ],
+  "baseline_days": 4.29,
+  "n_l4_exposures": 31,
+  "n_detectors": 8,
+  "detectors": [
+    "wfi01",
+    "wfi02",
+    "wfi03",
+    "wfi04",
+    "wfi05",
+    "wfi06",
+    "wfi08",
+    "wfi11"
+  ],
+  "sed_l4_median_ab": {
+    "F087": {
+      "wave_um": 0.87,
+      "mag": 22.614,
+      "n_exp": 6,
+      "snr_med": 85
+    },
+    "F106": {
+      "wave_um": 1.06,
+      "mag": 23.053,
+      "n_exp": 6,
+      "snr_med": 63
+    },
+    "F129": {
+      "wave_um": 1.29,
+      "mag": 23.526,
+      "n_exp": 6,
+      "snr_med": 49
+    },
+    "F146": {
+      "wave_um": 1.46,
+      "mag": 23.604,
+      "n_exp": 9,
+      "snr_med": 82
+    },
+    "F213": {
+      "wave_um": 2.13,
+      "mag": 24.469,
+      "n_exp": 4,
+      "snr_med": 10
+    }
+  },
+  "raw_asdf_audit": {
+    "f087_p2_file": "r01400_p_v01062001001027_035m06x51y58_f087_coadd.asdf",
+    "f087_raw_snr": 405.0,
+    "f087_n_nan": 0,
+    "f087_shifted_sky_null": "0/300",
+    "f146_p1_file": "r01400_p_v01061001002006_035m06x51y58_f146_coadd.asdf",
+    "f146_p1_raw_flux": 15.7471,
+    "f146_p1_snr": 261.4,
+    "f146_p3_file": "r01400_p_v01063001001027_035m06x51y58_f146_coadd.asdf",
+    "f146_p3_raw_flux": 13.9638,
+    "f146_p3_snr": 237.3,
+    "f146_raw_fade_mag": 0.1321,
+    "f146_ctrl_n_stars": 5,
+    "f146_ctrl_median_dm": 0.0048,
+    "f146_ctrl_mad_sigma": 0.0399,
+    "f146_zp_corrected_fade_mag": 0.1273,
+    "f146_fade_rate_mag_per_day": 0.0297,
+    "f146_ctrl_exceed": "0/5"
+  },
+  "archival_upper_limits_5sigma_ab": {
+    "HSC_DR3_g": {
+      "lim5": 24.86,
+      "target_1arcsec_snr": 1.29
+    },
+    "HSC_DR3_r": {
+      "lim5": 25.07,
+      "target_1arcsec_snr": -0.83
+    },
+    "HSC_DR3_i": {
+      "lim5": 24.76,
+      "target_1arcsec_snr": 0.87
+    },
+    "LS_DR10_g": {
+      "lim5": 23.87,
+      "target_1arcsec_snr": -1.55
+    },
+    "LS_DR10_r": {
+      "lim5": 24.88,
+      "target_1arcsec_snr": 1.06
+    },
+    "LS_DR10_z": {
+      "lim5": 23.87,
+      "target_1arcsec_snr": 0.0
+    }
+  },
+  "pm_wd_exclusion_arcsec": 30.0,
+  "nearest_skydex_arcsec": 140.1
+}
