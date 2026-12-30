@@ -1,0 +1,105 @@
+{
+  "id": "cd-46-2897-etv-triple-eclipsing-binary",
+  "name": "CD-46 2897",
+  "tic": "TIC 134172785",
+  "gaia_dr3": "5509913728999067264",
+  "ra_deg": 106.394289,
+  "dec_deg": -46.751897,
+  "G_mag": 10.448,
+  "T_mag": 10.252,
+  "ruwe": 2.888,
+  "inner_period_lin_d": 2.9391678,
+  "primary_depth_pct": 7.46,
+  "secondary_depth_pct": 3.33,
+  "secondary_phase": 0.49924,
+  "etv_peak_to_peak_min": 35.77,
+  "etv_chi2_const": 619.8,
+  "etv_dof": 8,
+  "n_primary_timings": 61,
+  "n_secondary_timings": 68,
+  "tess_sectors": [
+    6,
+    7,
+    8,
+    33,
+    34,
+    35,
+    61,
+    87,
+    88
+  ],
+  "etv_by_sector": {
+    "S6": {
+      "t_btjd": 1479.1,
+      "oc_I_min": -11.13,
+      "err_I_min": 1.83,
+      "oc_II_min": -0.43,
+      "err_II_min": 1.84
+    },
+    "S7": {
+      "t_btjd": 1504.0,
+      "oc_I_min": -10.91,
+      "err_I_min": 1.81,
+      "oc_II_min": -0.62,
+      "err_II_min": 1.81
+    },
+    "S8": {
+      "t_btjd": 1528.7,
+      "oc_I_min": -10.83,
+      "err_I_min": 2.2,
+      "oc_II_min": -0.69,
+      "err_II_min": 1.96
+    },
+    "S33": {
+      "t_btjd": 2214.5,
+      "oc_I_min": 3.08,
+      "err_I_min": 1.42,
+      "oc_II_min": 13.56,
+      "err_II_min": 1.3
+    },
+    "S34": {
+      "t_btjd": 2241.7,
+      "oc_I_min": 4.01,
+      "err_I_min": 1.29,
+      "oc_II_min": 14.12,
+      "err_II_min": 1.33
+    },
+    "S35": {
+      "t_btjd": 2266.9,
+      "oc_I_min": 4.49,
+      "err_I_min": 1.44,
+      "oc_II_min": 14.76,
+      "err_II_min": 1.58
+    },
+    "S61": {
+      "t_btjd": 2976.3,
+      "oc_I_min": 24.16,
+      "err_I_min": 1.26,
+      "oc_II_min": 35.27,
+      "err_II_min": 1.14
+    },
+    "S87": {
+      "t_btjd": 3676.7,
+      "oc_I_min": -10.22,
+      "err_I_min": 1.08,
+      "oc_II_min": -0.24,
+      "err_II_min": 0.98
+    },
+    "S88": {
+      "t_btjd": 3702.3,
+      "oc_I_min": -11.61,
+      "err_I_min": 1.81,
+      "oc_II_min": -1.42,
+      "err_II_min": 1.04
+    }
+  },
+  "gaia_dr4_prior_eb": {
+    "solution_type": "EclipsingSpectroSB1",
+    "period_d": 2.939109,
+    "gof": 17.44,
+    "K1_kms": 27.45,
+    "i_deg": 73.17
+  },
+  "neighbors_25arcsec_total_flux_pct": 0.025,
+  "audit_date": "2026-12-20"
+}
