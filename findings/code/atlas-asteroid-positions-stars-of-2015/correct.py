@@ -11,7 +11,7 @@ RA    right ascension, as hours:minutes:seconds or as decimal degrees
 DEC   declination, as degrees:minutes:seconds or as decimal degrees
 
 Only for positions that name Gaia's second star list (letter V in the Minor Planet Center's lists).
-Plain Python 3, no extra packages. Needs star_motions.csv beside it.
+Plain Python 3, no extra packages. Needs star_motions_measured.csv beside it. Until 30 December 2026 this program used star_motions.csv.
 """
 import csv
 import datetime
@@ -30,7 +30,7 @@ def direction(ra, dec):
     return math.cos(d) * math.cos(a), math.cos(d) * math.sin(a), math.sin(d)
 
 
-def load(path=os.path.join(HERE, "star_motions.csv")):
+def load(path=os.path.join(HERE, "star_motions_measured.csv")):
     """the 768 parts of the sky: number, middle (degrees), mean star motion east and north (thousandths of an arcsecond a year)"""
     with open(path, newline="") as f:
         rows = [[float(x) for x in r] for r in list(csv.reader(f))[1:]]

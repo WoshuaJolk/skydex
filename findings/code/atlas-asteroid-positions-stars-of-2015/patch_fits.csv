@@ -1,0 +1,59 @@
+positions_used,telescopes,star_list,own_shift_for,table,part_missing,error
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope,first,0.962,0.010
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope,measured,0.965,0.010
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 12 patches,first,0.828,0.014
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 12 patches,measured,0.922,0.014
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 48 patches,first,0.760,0.017
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 48 patches,measured,0.910,0.017
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 192 patches,first,0.730,0.019
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 192 patches,measured,0.905,0.021
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 768 patches,first,0.917,0.024
+second half,T05 T08 M22 W68 R17,Gaia 2,telescope and 768 patches,measured,0.910,0.023
+all,T05 T08 M22 W68 R17,Gaia 2,telescope,first,0.962,0.007
+all,T05 T08 M22 W68 R17,Gaia 2,telescope,measured,0.968,0.006
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 12 patches,first,0.807,0.010
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 12 patches,measured,0.909,0.010
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 48 patches,first,0.742,0.011
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 48 patches,measured,0.900,0.012
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 192 patches,first,0.708,0.013
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 192 patches,measured,0.891,0.014
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 768 patches,first,0.896,0.016
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and 768 patches,measured,0.890,0.016
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and year,first,0.968,0.007
+all,T05 T08 M22 W68 R17,Gaia 2,telescope and year,measured,0.975,0.007
+"all, east only",T05 T08 M22 W68 R17,Gaia 2,telescope,first,0.985,0.008
+"all, east only",T05 T08 M22 W68 R17,Gaia 2,telescope,measured,0.986,0.008
+"all, north only",T05 T08 M22 W68 R17,Gaia 2,telescope,first,0.881,0.012
+"all, north only",T05 T08 M22 W68 R17,Gaia 2,telescope,measured,0.905,0.012
+"all, until January 2020",T05 T08 M22 W68 R17,Gaia 2,telescope,first,1.026,0.034
+"all, until January 2020",T05 T08 M22 W68 R17,Gaia 2,telescope,measured,1.032,0.033
+all,M22,Gaia 2,telescope,first,0.973,0.011
+all,M22,Gaia 2,telescope,measured,0.986,0.011
+all,R17,Gaia 2,telescope,first,0.929,0.013
+all,R17,Gaia 2,telescope,measured,0.934,0.013
+all,T05,Gaia 2,telescope,first,0.934,0.010
+all,T05,Gaia 2,telescope,measured,0.934,0.010
+all,T08,Gaia 2,telescope,first,0.967,0.010
+all,T08,Gaia 2,telescope,measured,0.969,0.009
+all,W68,Gaia 2,telescope,first,0.983,0.011
+all,W68,Gaia 2,telescope,measured,0.993,0.010
+all,G96,Gaia 2,telescope,first,0.058,0.009
+all,G96,Gaia 2,telescope,measured,0.056,0.009
+all,G96,Gaia 2,telescope and 12 patches,first,0.004,0.013
+all,G96,Gaia 2,telescope and 12 patches,measured,0.003,0.013
+all,G96,Gaia 2,telescope and 48 patches,first,-0.014,0.014
+all,G96,Gaia 2,telescope and 48 patches,measured,-0.027,0.015
+all,G96,Gaia 2,telescope and 192 patches,first,-0.025,0.015
+all,G96,Gaia 2,telescope and 192 patches,measured,-0.029,0.016
+all,G96,Gaia 2,telescope and 768 patches,first,-0.035,0.017
+all,G96,Gaia 2,telescope and 768 patches,measured,-0.038,0.016
+all,F51 F52,Gaia 3,telescope,first,0.009,0.007
+all,F51 F52,Gaia 3,telescope,measured,0.011,0.007
+all,F51 F52,Gaia 3,telescope and 12 patches,first,-0.044,0.012
+all,F51 F52,Gaia 3,telescope and 12 patches,measured,-0.042,0.013
+all,F51 F52,Gaia 3,telescope and 48 patches,first,-0.039,0.015
+all,F51 F52,Gaia 3,telescope and 48 patches,measured,-0.043,0.018
+all,F51 F52,Gaia 3,telescope and 192 patches,first,-0.049,0.017
+all,F51 F52,Gaia 3,telescope and 192 patches,measured,-0.071,0.023
+all,F51 F52,Gaia 3,telescope and 768 patches,first,-0.064,0.029
+all,F51 F52,Gaia 3,telescope and 768 patches,measured,-0.075,0.028

@@ -49,8 +49,10 @@ def middle(pairs):
             return v
 
 
-SKY = correct.load()
+SKY = correct.load(os.path.join(HERE, "star_motions.csv"))   # the first table: the tests were made with it
 CELL = {c[0]: c for c in SKY}
+NEW = correct.load()                                         # the measured table of 30 December 2026: the correction
+GOOD = {c[0]: c for c in NEW}
 ROWS = [(r["station"], int(r["year"]), int(r["cell"]), int(r["positions"]), float(r["mean_time"]), float(r["east_mas"]), float(r["north_mas"]))
         for n in ("cells_atlas_hawaii.csv", "cells_atlas_south_and_tenerife.csv", "cells_other_telescopes.csv") for r in table(n)]
 
@@ -140,55 +142,56 @@ say("Pan-STARRS 2018 to 2023, least", min(years("pan_starrs", 2018, 2023)), 1, 1
 say("Pan-STARRS 2018 to 2023, most", max(years("pan_starrs", 2018, 2023)), 1, 3.7)
 say("Pan-STARRS since 2024, farthest from zero", max(map(abs, years("pan_starrs", 2024, 2026))), 1, .3)
 
-head("5. Size of the shift")
-now = [(math.hypot(*CELL[r[2]][3:5]) * (r[4] - 2015.5), r[3]) for r in at if r[1] == 2026]
+head("5. Size of the shift, from the measured table")
+now = [(math.hypot(*GOOD[r[2]][3:5]) * (r[4] - 2015.5), r[3]) for r in at if r[1] == 2026]
 say("typical ATLAS position of 2026, arcseconds", middle(now) / 1000, 2, .08)
-size = sorted((math.hypot(c[3], c[4]), c[0]) for c in SKY)
-say("largest of the 768 parts of the sky in mid-2026, arcseconds", size[-1][0] * 11 / 1000, 2, .16)
-print("  that part lies at right ascension %.1f, declination %.1f degrees" % CELL[size[-1][1]][1:3])
-say("smallest of the 768 parts of the sky in mid-2026, arcseconds", size[0][0] * 11 / 1000, 3, .004)
+size = sorted((math.hypot(c[3], c[4]), c[0]) for c in NEW)
+say("largest of the 768 parts of the sky in mid-2026, arcseconds", size[-1][0] * 11 / 1000, 2, .14)
+print("  that part lies at right ascension %.1f, declination %.1f degrees" % GOOD[size[-1][1]][1:3])
+say("smallest of the 768 parts of the sky in mid-2026, arcseconds", size[0][0] * 11 / 1000, 3, .003)
 say("middle star motion of the 768 parts, arcseconds a year", size[384][0] / 1000, 3, .007)
 say("0.08 arcseconds at a tenth of the distance to the Sun, kilometers", .08 / 206264.8 * 149597870.7 * .1, 0, 6)
 say("width of one of the 768 parts, degrees", math.sqrt(4 * math.pi / 768) * 180 / math.pi, 0, 7)
-w = [abs(math.hypot(CELL[c[0]][3] - n[3], CELL[c[0]][4] - n[4])) * 11 / 1000 for c in SKY for n in [sorted(SKY, key=lambda q: -sum(u * v for u, v in zip(q[5], c[5])))[1]]]
+w = [abs(math.hypot(GOOD[c[0]][3] - n[3], GOOD[c[0]][4] - n[4])) * 11 / 1000 for c in NEW for n in [sorted(NEW, key=lambda q: -sum(u * v for u, v in zip(q[5], c[5])))[1]]]
 w.sort()
 say("neighboring parts differ in 2026 by, middle, arcseconds", w[384], 2, .01)
-say("one in ten neighbors differs in 2026 by more than, arcseconds", w[int(.9 * 768)], 2, .03)
+say("one in ten neighbors differs in 2026 by more than, arcseconds", w[int(.9 * 768)], 2, .02)
 
 head("6. Mean shift of ATLAS from 2024 to 2026, arcseconds")
 new = [r for r in at if r[1] >= 2024]
 n = sum(r[3] for r in new)
 for j, name, before, after in ((0, "east", .01, 0.), (1, "north", .05, 0.)):
     say("to the " + name + ", as published", sum(r[3] * r[5 + j] for r in new) / n / 1000, 2, before)
-    left = sum(r[3] * (r[5 + j] + CELL[r[2]][3 + j] * (r[4] - 2015.5)) for r in new) / n / 1000
-    say("to the " + name + ", star motions put back", left, 2, after)
-    print("     that is %.4f, within the 0.002 of the page: %s" % (left, "yes" if abs(left) <= .002 else "NO"))
+    left = sum(r[3] * (r[5 + j] + GOOD[r[2]][3 + j] * (r[4] - 2015.5)) for r in new) / n / 1000
+    say("to the " + name + ", star motions put back (measured table)", left, 2, after)
+    print("     that is %.4f, within the 0.003 of the page: %s" % (left, "yes" if abs(left) <= .003 else "NO"))
 
 head("7. Near the ecliptic (within 10 degrees), mid-2026: what to ADD, in thousandths of an arcsecond")
 tilt, bins = math.radians(23.4393), defaultdict(list)
-for c in SKY:
+for c in NEW:
     ra, dec = math.radians(c[1]), math.radians(c[2])
     if abs(math.degrees(math.asin(math.sin(dec) * math.cos(tilt) - math.cos(dec) * math.sin(tilt) * math.sin(ra)))) < 10:
         bins[int(c[1] / 30)].append(c)
-page = ((55, -84, 101, 87, 121), (50, -71, 87, 68, 110), (22, -46, 51, 38, 74), (-4, -40, 40, 27, 65), (-50, -58, 77, 55, 99), (-82, -75, 111, 93, 142),
-        (-110, -60, 125, 99, 143), (-73, -55, 91, 71, 115), (-33, -53, 62, 51, 80), (-10, -51, 52, 45, 69), (11, -78, 79, 66, 95), (46, -89, 100, 82, 123))
+page = ((65, -88), (54, -70), (22, -44), (-2, -39), (-45, -65), (-94, -76), (-106, -64), (-74, -59), (-32, -50), (-11, -51), (11, -78), (47, -95))
+far = 0
 for i in range(12):
     e, no = (sum(c[j] for c in bins[i]) / len(bins[i]) * 11 for j in (3, 4))
-    one = [math.hypot(c[3], c[4]) * 11 for c in bins[i]]
-    for name, v, p in zip(("east", "north", "size", "smallest single part", "largest single part"), (e, no, math.hypot(e, no), min(one), max(one)), page[i]):
+    far = max(far, max(math.hypot(c[3] * 11 - e, c[4] * 11 - no) for c in bins[i]))
+    for name, v, p in zip(("east", "north"), (e, no), page[i]):
         say("right ascension %d to %d hours, %s" % (2 * i, 2 * i + 2, name), v, 0, p)
+say("single parts differ from these means by at most", far, 0, 26)
 
 head("8. The worked example")
 ra, dec = correct.degrees("01:06:49.0", True), correct.degrees("-32:39:36", False)
 year = correct.year_of("2026-01-01")
-e, no = correct.correction(SKY, ra, dec, year)
-c = correct.nearest(SKY, ra, dec)
+e, no = correct.correction(NEW, ra, dec, year)
+c = correct.nearest(NEW, ra, dec)
 say("years since mid-2015", year - 2015.5, 1, 10.5)
-say("star motion there to the east, thousandths of an arcsecond a year", c[3], 1, 11.)
-say("star motion there to the north", c[4], 1, -7.3)
-say("add to the east, arcseconds", e, 3, .116)
-say("add to the right ascension, seconds", e / 15 / math.cos(math.radians(dec)), 4, .0092)
-say("add to the north, arcseconds", no, 3, -.076)
+say("star motion there to the east, thousandths of an arcsecond a year", c[3], 1, 9.3)
+say("star motion there to the north", c[4], 1, -7.4)
+say("add to the east, arcseconds", e, 3, .098)
+say("add to the right ascension, seconds", e / 15 / math.cos(math.radians(dec)), 4, .0078)
+say("add to the north, arcseconds", no, 3, -.078)
 print("  published %s %s" % correct.written(ra, dec))
 print("  corrected %s %s" % correct.written(*correct.move(ra, dec, e, no)))
 E8 = table("eight_pictures.csv")
@@ -320,6 +323,79 @@ say("clock error left free, telescope with the most", max(clocks), 2, .99)
 r = MORE["until January 2020, while Gaia still measured the asteroids", A5, "Gaia 2"]
 say("until January 2020", float(r["part_missing"]), 2, 1.05)
 say("   its error", float(r["error"]), 2, .04)
+
+head("15. An own shift for each patch of the sky, with the first and the measured table (counted after all tests)")
+FITS = {(r["positions_used"], r["telescopes"], r["own_shift_for"], r["table"]): (float(r["part_missing"]), float(r["error"])) for r in table("patch_fits.csv")}
+
+
+def patches(own, sky, more=None):
+    """own: how many of the 768 parts make one patch. more: a second map fitted beside the first"""
+    return slopes([((r[0], r[2] // own, j), r[3], r[5 + j], -sky[r[2]][3 + j] * (r[4] - 2015.5)) + ((-more[r[2]][j] * (r[4] - 2015.5),) if more else ()) for r in late for j in (0, 1)])
+
+
+ERROR = {k: (CELL[k][3] - GOOD[k][3], CELL[k][4] - GOOD[k][4]) for k in CELL}   # how far the first table was off
+for n, one, two, here, here2 in ((768, .90, .89, .90, .89), (192, .71, .89, .71, .88), (48, .74, .90, .74, .90), (12, .81, .91, .81, .91)):
+    name = "telescope and %d patches" % n
+    say("%d patches, first table, all positions (copied from patch_fits.csv)" % n, FITS["all", A5, name, "first"][0], 2, one)
+    say("   counted here from the small tables", patches(768 // n, CELL)[0], 2, here)
+    say("%d patches, measured table, all positions" % n, FITS["all", A5, name, "measured"][0], 2, two)
+    say("   counted here from the small tables", patches(768 // n, GOOD)[0], 2, here2)
+    if n < 768:
+        print("     both at once: measured table %.2f, error of the first table %.2f" % patches(768 // n, GOOD, ERROR))
+others = [v[0] for k, v in FITS.items() if k[1] in ("G96", "F51 F52") and "patches" in k[2]]
+say("Mt. Lemmon and Pan-STARRS (Gaia's third list) with patches, least", min(others), 2, -.08)
+say("Mt. Lemmon and Pan-STARRS (Gaia's third list) with patches, most", max(others), 2, 0.)
+one = [FITS["all", s, "telescope", "measured"][0] for s in ATLAS]
+say("measured table, no patches, telescope with the least", min(one), 2, .93)
+say("measured table, no patches, telescope with the most", max(one), 2, .99)
+say("largest difference between the two tables for one telescope", max(abs(FITS["all", s, "telescope", "measured"][0] - FITS["all", s, "telescope", "first"][0]) for s in ATLAS), 2, .01)
+for what, p, q in (("all", .97, 2), ("all, east only", .99, 2), ("all, north only", .91, 2), ("all, until January 2020", 1.03, 2)):
+    say("measured table, five telescopes together, %s" % what, FITS[what, A5, "telescope", "measured"][0], q, p)
+say("year of the stars with the measured table, if the motion is missing in full", 2015.5 + slopes(points(at, "year", motion=lambda r: GOOD[r[2]][3:5]))[0], 1, 2015.6)
+
+head("16. The measured table itself")
+STARS = {int(r["cell"]): (int(r["stars"]), int(r["stars_in_first_table"])) for r in table("star_motions_measured.csv")}
+say("stars in it, millions", sum(n for n, _ in STARS.values()) / 1e6, 1, 119.8)
+say("fewest in one part", min(n for n, _ in STARS.values()), 0, 13290)
+say("parts of the first table with fewer than 270 stars", sum(n < 270 for _, n in STARS.values()), 0, 386)
+for low, high in ((0, 100), (100, 300), (300, 1200), (1200, 10 ** 9)):
+    v = sorted((math.hypot(*ERROR[k]), math.hypot(*ERROR[k]) * math.sqrt(n)) for k, (_, n) in STARS.items() if low <= n < high)
+    print("  first table, parts with %4s to %4s stars: %3d, off by %.2f (middle), times the square root of the number of stars %.0f" % (low, high if high < 10 ** 9 else "", len(v), v[len(v) // 2][0], sorted(q for _, q in v)[len(v) // 2]))
+change = sorted(math.hypot(*v) * 11 / 1000 for v in ERROR.values())
+say("the correction changes in 2026 by, middle, arcseconds", (change[383] + change[384]) / 2, 3, .006)
+say("of 100 parts change by more than 0.01 arcseconds in 2026", 100 * sum(v > .01 for v in change) / 768, 0, 34)
+say("largest change in 2026, arcseconds", change[-1], 2, .06)
+CHOICE = {(r["asteroids"], r["table"], r["compared_with"]): (float(r["gain"]), float(r["error"])) for r in table("brightness_choice.csv")}
+new, circles = "all stars of G 15 to 17", "first table averaged over circles of 15 degrees"
+say("first half of the asteroids: the best range gains", max(v[0] for k, v in CHOICE.items() if k[0] == "first half" and k[2] == "first table"), 1, 50.7)
+say("   that is G 15 to 17", CHOICE["first half", new, "first table"][0], 1, 50.7)
+say("   G 11 to 17 is behind by", -CHOICE["first half", "all stars of G 11 to 17", "the best range"][0], 1, 16.1)
+say("second half: measured against first table", CHOICE["second half", new, "first table"][0], 1, 41.1)
+say("second half: measured against the first table averaged over circles", CHOICE["second half", new, circles][0], 1, -4.)
+say("   its error", CHOICE["second half", new, circles][1], 1, 3.8)
+near, far = 0, []
+for r in table("pictures.csv") + E8:
+    p = correct.nearest(SKY, float(r.get("middle_ra_deg") or r["ra_deg"]), float(r.get("middle_dec_deg") or r["dec_deg"]))[0]
+    m = [float(r.get("motion_%s_mas_per_year" % j) or r["star_motion_%s_mas_per_year" % j]) for j in ("east", "north")]
+    d1, d2 = (math.hypot(m[0] - t[p][3], m[1] - t[p][4]) for t in (CELL, GOOD))
+    near += d2 < d1
+    far.append((d1 * 11 / 1000, d2 * 11 / 1000))
+say("of the 70 pictures, the mean motion of their own stars lies nearer to the measured table in", near, 0, 47)
+for i, name, a, b in ((0, "first", .012, .018), (1, "measured", .009, .010)):
+    say("   middle distance from the %s table, as a shift in 2026, arcseconds" % name, sorted(f[i] for f in far)[35], 3, a)
+    say("   root mean square distance", math.sqrt(sum(f[i] ** 2 for f in far) / 70), 3, b)
+
+for name, sky, page in (("first", CELL, 33.8), ("measured", GOOD, 29.1)):
+    rest = defaultdict(list)
+    for r in table("pictures.csv") + E8:
+        who = r.get("telescope") or r["source"]
+        if who.lower().startswith("atlas"):
+            p = correct.nearest(SKY, float(r.get("middle_ra_deg") or r["ra_deg"]), float(r.get("middle_dec_deg") or r["dec_deg"]))[0]
+            t = float(r["year"]) - 2015.5 if "year" in r else float(r["years_since_2015.5"])
+            for j, side in ((3, "east"), (4, "north")):
+                rest[who, side].append(float(r.get(side + "_mas") or r["stands_%s_mas" % side]) + sky[p][j] * t)
+    squares = [(v - sum(q) / len(q)) ** 2 for q in rest.values() for v in q]
+    say("stars in the %d ATLAS pictures, full motion of the %s table put back, stand off by" % (len(squares) // 2, name), math.sqrt(2 * sum(squares) / len(squares)), 1, page)
 
 print("\n%d numbers, %d not as on the page." % tuple(wrong))
 raise SystemExit(1 if wrong[1] else 0)
