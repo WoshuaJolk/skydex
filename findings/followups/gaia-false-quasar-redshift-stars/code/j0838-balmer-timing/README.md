@@ -1,0 +1,23 @@
+# J0838-5943 | TIC 808364853 | Gaia 5302515565071142400
+
+Xinghang Yu, Tianjin University. Position 129.724842, -59.727838 deg. The parent [table](https://github.com/WoshuaJolk/skydex/blob/main/findings/code/gaia-false-quasar-redshift-stars/spike_stars.csv) lists this star. The SDSS-V DR20 pipeline already assigns CV to both spectra. See also [Brink et al.](https://arxiv.org/abs/2607.27960) on the eROSITA-selected programme. I did not verify an individual entry in their full catalogue. The search by source identifiers, position and aliases found no earlier matching eclipse timing in the records checked. The Gaia DR4 classifier frequency corresponds to 751.6 min.
+
+Run check.py for the profiles and Gaia comparison, timing.py for the slower blind sector searches and cycle counts, then plot.py to draw profiles.webp in the working directory. The reduced inputs allow an offline rerun. Identifiers are decimal strings.
+
+## TESS and Gaia
+
+NASA [TESSCut at MAST](https://mast.stsci.edu/tesscut/), 5 by 5 pixels at the position above. Keep quality zero and finite pixels. Subtract the median outside radius 2 pixels and each pixel's centred 0.8-day rolling median with at least 10 samples. Sum residuals within 0.79 pixel. Divide by 1.4826 times the median absolute residual of that sector. Drop excursions above the larger of 12 such units and 70 electrons/s. Times are the delivered TIME values in days, nominal BJD TDB minus 2457000, with no extra position-dependent timing correction. The residual scale depends on dilution.
+
+[Box least squares](https://doi.org/10.1051/0004-6361:20020802) uses 0.4 to 18 cycles/day, step 0.00042, and widths of 5, 10, 18, 32 and 54 minutes. Fit peaks within 0.3 percent of 126.629 min with a common smoothed box and separate depths and baselines. Test seven cycle counts between the first and last matching sectors. The printed contrasts are descriptive, with no trials or noise calibration. The 126.64467 min alternative also recovers dips in several sectors but gives a weaker dip in sector 64 and no comparable Gaia contrast. The adopted epoch and period carry extra digits for folding.
+
+Pixel table for sectors 62-64 and 89-90 only. Clip each pixel residual at five times 1.4826 times its median absolute value. Tabulate the mean from 12 to 28 minutes either side minus the mean within 4.17 minutes of the predicted minimum. Offsets are detector pixel centres minus target position. These are reduced differences, not the original image cubes.
+
+Gaia DR4 G visits with flux/error above 3 and finite magnitudes. Convert g_obs_time + 2455197.5 from JD TCB to TDB and subtract 2457000. dG is relative to the median. Deep flags use a 0.9508 mag threshold. BP and RP are same-transit values when available. The sample was selected for Gaia fading. The 7, 8.34 and 10 minute half-windows are exploratory. Phase ranks among 1000 shifted windows are descriptive, not calibrated probabilities.
+
+## Spectra
+
+SDSS-V BOSS v6_2_1, programme mwm_erosita, SDSS ID 96248576. [Exposure 1](https://data.sdss.org/sas/dr20/spectro/boss/redux/v6_2_1/spectra/daily/full/108XXX/108155/60375/spec-108155-60375-63050395859875682.fits) and [exposure 2](https://data.sdss.org/sas/dr20/spectro/boss/redux/v6_2_1/spectra/daily/full/108XXX/108155/60376/spec-108155-60376-63050395859875682.fits). The individual spectra are HDU 5 using zero-based indexing. HDU 1 is a reduction of the same exposure. Each UTC midpoint comes from the average of TAI-BEG and TAI-END in seconds since MJD zero. Convert to TDB and add the barycentric light travel time with Astropy at Las Campanas (longitude -70.692 deg, latitude -29.015 deg, altitude 2380 m).
+
+Extract within 100 vacuum angstroms of each line. Flux units are 10^-17 erg/s/cm^2/angstrom. Use finite pixels with positive inverse variance and AND_MASK zero. Fit a weighted linear continuum 48 to 95 angstroms from line centre on either side. Integrate fractional pixels on each side, propagate independent pixel errors and continuum covariance through the ratio. Calibration, pixel correlations and intrinsic variability are outside those formal errors. Plotting uses one-pixel Gaussian smoothing only. The auxiliary two-Gaussian comparison allows separate offsets, amplitudes and backgrounds with shared width and spacing. Changing the red/blue peak ratio adds one parameter. These fits describe profile changes and do not give stellar velocities.
+
+Data credits: [SDSS-V](https://www.sdss.org/collaboration/citing-sdss/), [ESA Gaia and DPAC](https://www.cosmos.esa.int/web/gaia-users/credits) and NASA TESS, funded by NASA's Science Mission Directorate.
