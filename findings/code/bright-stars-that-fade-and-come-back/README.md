@@ -68,6 +68,7 @@ Its marks for Hubble: "changed" if in one filter the fainter of two pictures has
 
 ## What the program doesn't count again
 
+- The rate of the project [Oddsky](https://github.com/AlanShortz/oddsky/blob/main/hunts/H-0028/RESULTS.md) in the entry, about 6 falls a year among 100 million stars. It is that project's own number (section 5 of its page, stars brighter than magnitude 17, all kinds: 6.3 in 100 million, 3.7 to 10). For one star in a million years that is 0.063. Most of these spells last more than 100 days, because Gaia comes by too rarely to see shorter ones. For 200 to 800 days alone Oddsky gives 3.9 in 100 million.
 - The light in the pictures themselves, the fits and the made-up spells. The tables have their outcome.
 - The share of ends without a trace: a life of about a million years (Kochanek and others 2008) times 16 in 100, 4 to 39 (Neustadt and others 2021).
 - The 237 nights are counted galaxy by galaxy. Some nights served several galaxies: by the dates of the pictures they are 153 different nights.

@@ -74,7 +74,7 @@ reproduce:
   data_inputs: "Red and green pictures of the Large Binocular Telescope (archive https://archive.lbto.org, open to everybody), Hubble (MAST)"
 credit:
   observed_by: "Large Binocular Telescope: the survey for vanishing stars of Christopher Kochanek and others. Hubble (NASA, ESA), programs 9073 (Joel Bregman), 9788 (Luis Ho), 12331 and 12450 (Christopher Kochanek), 14786 (Benjamin Williams), 15216 (William Blair) and 15645 (David Sand). Gaia (ESA)"
-  found_by: "That such stars fade and come back: Gerke, Kochanek and Stanek 2015, Neustadt, Kochanek and others 2021, Jencson and others 2022, who also raised the question how frequent they are. The count and the star in NGC 6946: @emrgnt-cmplxty"
+  found_by: "That such stars fade and come back: Gerke, Kochanek and Stanek 2015, Neustadt, Kochanek and others 2021, Jencson and others 2022, who also raised the question how frequent they are. An earlier rate, for Gaia's stars of every kind: Alan Shortz's project Oddsky (5 December 2026). The count and the star in NGC 6946: @emrgnt-cmplxty"
 data:
   survey: "Large Binocular Telescope, Hubble, Gaia"
   release: "Public pictures of the archives as of 30 December 2026. The big telescope's pictures become public 12 months after the night"
@@ -86,7 +86,8 @@ known_check:
   - "The telescope team's papers: Kochanek 2008, Gerke 2015, Adams 2017 (two), Basinger 2021, Neustadt 2021. Also Reynolds 2015, Johnson 2023, Gilkis 2026 (two), by place"
   - "SIMBAD, Gaia, the variable star index VSX, 2MASS, AllWISE, Hubble's source catalog, a copy of the Transient Name Server's list, and two lists of infrared variable stars (Karambelkar 2019, Kasliwal 2017), by place"
   - "arXiv, by galaxy and by words for fading and returning stars"
-  result: "None names the star in NGC 6946 as changing, and we found no published rate for falls this deep. (Skydex has rates for milder ones of red supergiants.) Most of these lists are too shallow or too blurred for such a star, and the team's papers name only a few stars, mostly ones that looked gone, so their silence means little. SIMBAD has a star cluster and a radio source, which it classes as the remnant of a supernova, within an arcsecond."
+  - "Added later on 30 December 2026: Oddsky on GitHub (github.com/AlanShortz/oddsky), its search H-0028 for stars that fall and come back"
+  result: "None names the star in NGC 6946 as changing, and we found no published rate of such falls for stars this bright. For the stars that Gaia sees, of every kind, there was one: on 5 December 2026 Alan Shortz's project Oddsky gave about 6 a year among 100 million stars, for falls to a tenth of the light or less that last 50 to 800 days. We read it only on 30 December 2026. (Skydex has rates for milder falls of red supergiants.) Most of these lists are too shallow or too blurred for such a star, and the team's papers name only a few stars, mostly ones that looked gone, so their silence means little. SIMBAD has a star cluster and a radio source, which it classes as the remnant of a supernova, within an arcsecond."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -217,7 +218,12 @@ For the star: a spectrum, or sharp infrared pictures from the years when it was 
 
 - **The telescope's team** looks for stars that vanish. Its pictures carry this work. It has met at least three that came back: one in NGC 4248 ([Gerke and others 2015](https://arxiv.org/abs/1411.1761)), N925-OC1 and N4736-OC1 ([Neustadt and others 2021](https://arxiv.org/abs/2104.03318)). It also shows six bright stars that slowly change by factors of 3 to 10. It gives no rate and may well know our star.
 - **[Jencson and others 2022](https://arxiv.org/abs/2110.11376)** described the star M51-DS1 in Messier 51 and wrote that the frequency of such events is poorly understood. Their star is too faint in red for our rule.
+- **A rate for deep falls was published before ours, for other stars.** Alan Shortz's project Oddsky searched the light curves of Gaia's fourth release for stars that fall to a tenth of their light or less and come back. [Its page of 5 December 2026](https://github.com/AlanShortz/oddsky/blob/main/hunts/H-0028/RESULTS.md) says: among 100 million stars brighter than magnitude 17 about 6 do so in a year (4 to 10, 90 in 100 sure). For one star that is about 0.06 in a million years. **This doesn't contradict our limit of about 9 to 11,** which lies far above it. But the two can't be compared directly. Oddsky counts stars of every kind, and nearly all of its cases are kinds known for such falls, such as stars that hide in their own soot, young stars, and white dwarfs that draw gas from a partner. We count only very bright stars that are steady otherwise. Its falls last 50 to 800 days (those below about 100 days are assumed there, not counted), ours 1 to 4 years, and we ask for a fall to a quarter, not to a tenth. We read the page only on 30 December 2026.
 - **Milder falls have been counted,** on Skydex, too. For a red supergiant [SputnikKaputtnik](https://skydex.org/red-supergiant-fadings-harvard-plates) finds a fall to about half or less, in blue light, once in 1,000 to 2,000 years. See also [Joshua Wolk](https://skydex.org/rsg-five-galaxy-episodic-dimmings), [Bradley Scheve](https://skydex.org/rsg-dwarf-irregulars-dimming-null) and [SinatrasC](https://skydex.org/massive-star-episodic-ejections-cross-hr).
 - **Will DePue's [survey on Skydex](https://skydex.org/hst-f814w-faders-infrared-219)** found the light back at 35 of 110 places where Hubble had seen a star fade and looked again. It began with stars that had faded, so it gives no rate.
+
+## Corrections
+
+- 2026-12-30: **A rate for deep falls had been published before.** We had written that we found none for falls this deep. That went too far: Alan Shortz's project Oddsky had given one on 5 December 2026, for the stars that Gaia sees. We had asked arXiv, Skydex and lists of stars, but not GitHub, and read it only on 30 December. Our limit is for very bright stars, and the two don't contradict each other. No number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

@@ -45,6 +45,8 @@ The search in `search.py` is the program we used. We only replaced the names of 
 
 Eight more tracks of the search lie outside the area we had planned to open. They stay closed and aren't in these files.
 
+**Not counted again here:** the numbers of meizcorn's search [gaia_DR](https://github.com/meizcorn/gaia_DR) in the entry. They are that project's own. How far its 22 groups lie from tracks 3 and 4 we worked out from the places in its table ([vetting.md](https://github.com/meizcorn/gaia_DR/blob/main/docs/vetting.md)) and the middles and ends in `tracks.csv`: 5.3 degrees for the nearest one to track 3, with a motion that differs by 1.6 mas a year, and 16 degrees for track 4. We compared the middles of the groups. The nearest group is 4 degrees long, the next one, 8 degrees from the end of track 3, is 14 degrees long and moves like the Milky Way's disk by that page.
+
 ## Credits
 
 Tracks and tests are worked out from Gaia DR4: this work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement. Loaded through the data center GAVO in Heidelberg.

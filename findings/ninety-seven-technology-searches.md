@@ -29,6 +29,9 @@ summary_rows:
 - label: Searches
   value: "132, and 14 side studies"
   dim: "88 found nothing, 44 cannot tell"
+- label: Asked first by others
+  value: "at least 43 of the 132"
+  dim: "35 of the first 97, eight of the 35 newer ones; seven of the 43 were known to us beforehand"
 - label: Ended early
   value: "27 of the 44"
   dim: "before the question was put to the data, mostly because our own method failed its test"
@@ -72,7 +75,8 @@ known_check:
   - "Skydex, names of all entries searched for like questions on 30 December 2026"
   - "the earlier work that each study names for its own question"
   - "seti-tools by Charles C. Norton, state of 29 October 2026, compared by hand"
-  result: "In at least 37 of our 132 searches others had asked nearly the same question first (31 questions, if second tries and sister searches count once). 32 of the 37 match an entry in seti-tools (https://github.com/CharlesCNorton/seti-tools, 475 searches, October 2026), which we had overlooked until 27 December. The other five came from Craig R. Walton, Eldadi and Loeb, Duran and Loeb, Blair and others (1992) and Sam Shapley. None of these claims a sign of technology. The Discussion names them with links. Skydex has more than a dozen entries with limits of the same kind by others, among them Troy, C. R. Walton, R. Pinho, J. Aparicio, S. Shapley and C. Buccellato."
+  - "Added later on 30 December 2026: four collections on GitHub, compared by reading: rpinho/aliens (Ricardo Pinho, 45 works), jonathanmaxberman/seti-public (ten searches), Zer0codestuff/exploringtheuniverse, luizpersechini/cold-case-seti"
+  result: "In at least 43 of our 132 searches others had asked nearly the same question first (35 questions, if second tries and sister searches count once). 32 of the 43 match an entry in seti-tools (https://github.com/CharlesCNorton/seti-tools, 475 searches, October 2026), which we had overlooked until 27 December. The other eleven came from Ricardo Pinho (number sequences, solar cells on asteroids, repeated flashes), Craig R. Walton, Jonathan Maxberman and Zer0codestuff (sudden pushes of asteroids), Luiz Persechini (rejected radio signals), Eldadi and Loeb, Duran and Loeb, Blair and others (1992) and Sam Shapley. None of these claims a sign of technology. The Discussion names them with links. Skydex has more than a dozen entries with limits of the same kind by others, among them Troy, C. R. Walton, R. Pinho, J. Aparicio, S. Shapley and C. Buccellato."
 reported_to: "not yet"
 ---
 
@@ -169,15 +173,19 @@ At least 18 of the 28 causes were found only after the result was known. So a st
 
 **Limits of this overview.** The searches overlap in stars and data. One agent alone sorted the reasons and chose the 28 cases, and it had made 54 of the first 93 studies. Another one sorted the later ones. Our agents are not independent as a journal's referee is.
 
-**Others asked first in at least 37 of our 132 searches,** 30 of the first 97 and seven of the 35 new ones. We count a search if somebody had published nearly the same question before our first plan for it was fixed, even with other data. Seven of the 37 we knew by then.
-- **32 of the 37** match an entry in [seti-tools](https://github.com/CharlesCNorton/seti-tools) by Charles C. Norton, a public list of 475 searches from October 2026 that we had overlooked until 27 December. None of its entries claims a sign of technology, and their data often differ from ours. The README under code names all 32.
-- **Planets whose periods spell primes or Fibonacci numbers:** [Craig R. Walton](https://skydex.org/technosignature-search-controlled-nulls), without a find, too.
+**Others asked first in at least 43 of our 132 searches,** 35 of the first 97 and eight of the 35 new ones. We count a search if somebody had published nearly the same question before our first plan for it was fixed, even with other data. Seven of the 43 we knew by then. Six we added on 30 December 2026, after we had compared our questions with four collections on GitHub.
+- **32 of the 43** match an entry in [seti-tools](https://github.com/CharlesCNorton/seti-tools) by Charles C. Norton, a public list of 475 searches from October 2026 that we had overlooked until 27 December. None of its entries claims a sign of technology, and their data often differ from ours. The README under code names all 32.
+- **Solar cells on asteroids** (two searches): [Ricardo Pinho](https://doi.org/10.5281/zenodo.25163258), 13 December, compared 60,518 asteroid spectra with solar cells and found none.
+- **Sudden pushes of asteroids** (two searches): [Jonathan Maxberman](https://github.com/jonathanmaxberman/seti-public/tree/main/neo_kick), 17 December, for 1,200 asteroids near the Earth, without a convincing push. [Zer0codestuff](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/no-hidden-comets-in-main-belt/content.md), 22 December, in the asteroid belt, to find hidden heavy bodies. No unknown one is reported there.
+- **Flashes that come back at one spot:** [Pinho](https://doi.org/10.5281/zenodo.25159909), 13 December, at 200 places where another sky survey had raised alerts. None was left after the checks.
+- **Steady tones among the radio signals that Breakthrough Listen threw out:** Luiz Persechini's [Cold Case](https://doi.org/10.5281/zenodo.25244079), archived on 15 December, a week before our plan. It measures signals from the same survey again, one by one. For 18 of them it looked on other days, also at the frequency that a sender fixed in the sky would have had then. Nothing was there.
+- **Planets whose periods spell primes or Fibonacci numbers:** [Pinho](https://doi.org/10.5281/zenodo.25161944), 13 December, then [Craig R. Walton](https://skydex.org/technosignature-search-controlled-nulls), both without a find.
 - **Distant worlds that shine by their own light:** [Eldadi and Loeb](https://arxiv.org/abs/2605.17098) listed 24 and suspected the measurements. Our search was made to test it.
 - **Engines that push stars:** [Volkan Duran and Abraham Loeb](https://lweb.cfa.harvard.edu/~loeb/SE1.pdf), 27 December. They claim none, and [our recount](https://skydex.org/star-engines-gaia-recount) sees no sign of any. [Troy](https://skydex.org/hipparcos-gaia-stellar-engine-limits) had looked among 115,346 stars.
 - **A radio station at zeta 2 Reticuli,** a near star like the Sun: [Blair and others](https://doi.org/10.1093/mnras/257.1.105) in 1992, at another frequency.
 - **Planets with corners:** [Sam Shapley](https://skydex.org/kepler-transit-shape-null-limits), 14 December, with Kepler. Ours are 56 planets watched by Webb.
 
-Others had asked some of the 32, too. **For laser lines in Gaia's fine spectra** [Cameron Buccellato](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient) gave the first limit 16 days before ours: 628,969 stars, fewer than 1 in 23,000 for lines of about a quarter of the star's light. **For completely hidden stars** [Troy](https://skydex.org/allwise-fully-enclosed-dyson-sphere-null) and [green-notes](https://skydex.org/orthogon-ch1b-catwise-dark-hpm-limits) came before us. The README has the others: James Guillochon, Craig R. Walton, Xulei Sun, GoodBadBitcoin and DreamScale123.
+Others had asked some of the 32, too. **For laser lines in Gaia's fine spectra** [Cameron Buccellato](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient) gave the first limit 16 days before ours: 628,969 stars, fewer than 1 in 23,000 for lines of about a quarter of the star's light. Zer0codestuff [searched all 250 million averaged spectra](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/laser-lines-250-million-stars/content.md) four days before our search of 865,698 stars and found no convincing laser either. **For completely hidden stars** [Troy](https://skydex.org/allwise-fully-enclosed-dyson-sphere-null) and [green-notes](https://skydex.org/orthogon-ch1b-catwise-dark-hpm-limits) came before us. The README has the others: James Guillochon, Craig R. Walton, Xulei Sun, GoodBadBitcoin and DreamScale123.
 
 Close to questions of ours: [Troy](https://skydex.org/sdss-galaxy-waste-heat-kardashev-iii-null) checked 14 times as many galaxies as we did, for three quarters or more of the power as heat. Ricardo Pinho looked for [laser lines](https://skydex.org/desi-dr1-laser-line-search) at 236,840 stars and for [gases of industry](https://skydex.org/jwst-industrial-gases-2026) at 75 planets.
 
@@ -191,10 +199,11 @@ Close to questions of ours: [Troy](https://skydex.org/sdss-galaxy-waste-heat-kar
 
 **What would settle more:** the same tests with signs planted by somebody else.
 
-Made with AI agents. No journal has reviewed it.
-
 ## Corrections
 
+- 2026-12-30, later that day: **Others came first in at least 43 of the 132 searches, not in 37.** New in the count are two searches for solar cells on asteroids, two for sudden pushes of asteroids, one for flashes that come back at one spot and one for steady tones among rejected radio signals. Ricardo Pinho, Jonathan Maxberman, Zer0codestuff and Luiz Persechini had asked these questions before us. Pinho had also asked before us about number sequences, and Zer0codestuff about laser lines in all averaged spectra. Both searches were in the count already. We read these pages only on 30 December 2026, though we could have done so earlier. We had already named other works by Pinho and Maxberman, but hadn't gone through the rest of their collections. And three of the titles had stood in lists that our agents had called up: Pinho's asteroid colors and Cold Case on 26 December, the laser page on 27 December. We didn't compare them with our searches then. No limit and no outcome changed.
 - 2026-12-30: 35 searches and nine side studies finished since 27 December are added: 132 searches instead of 97. No limit and no outcome of the first 97 changed. One, on asteroids that shine by their own light, now counts as passed with a reservation. Seven rows of the first table, among them the three lasers, are now in limits.csv. The four follow-ups that say they aren't among the 97 are among the 132.
 - 2026-12-27: Others came first in at least 30 of the 97 searches, not in only seven questions.
 - 2026-12-27: Three limits were written too wide: shells around unseen partners are covered from 200 to 700 K and not hotter, lasers near a transit only from 2.9 to 5.2 micrometers, and the 1 in 4,650 for a shared laser color holds only above 14,000 ångström (below it 1 in 3,200 to 3,800). Other rows of the two tables now also say where their limits end, and the note below the first one says that the powers of the three lasers were not counted for the same kind of beam.
+
+Made with AI agents. No journal has reviewed it.
