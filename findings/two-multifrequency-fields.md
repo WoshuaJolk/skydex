@@ -1,8 +1,8 @@
 ---
 id: two-multifrequency-fields
 name: 2 multimode pulsator candidates with periods of 20.87–61.08 min
-short_description: TESS sees two cycles shift together. Extra far-UV light hints at a hot companion to TIC 310631509.
-claim: TESS recovers both periods of Gaia DR4 1302427052735398784 in two seasons. Both peaks shifted later, and GALEX found excess far-UV light. A third cycle improves predictions near DREAMS 56071821.
+short_description: Two pulses drift together over about 6.6 years. Could a hot white dwarf also explain the UV light?
+claim: Both pulses of Gaia DR4 1302427052735398784 show a similar timing drift. A hot companion could also explain the excess far-UV light. A third cycle improves predictions near DREAMS 56071821.
 claim_type: candidate sample
 kind: multifrequency variable candidates
 uat:
@@ -23,9 +23,9 @@ summary_rows:
 - label: Gaia 1302427052735398784
   value: 20.87 and 22.54 min
   dim: Both recur in TESS in 2022 and 2024
-- label: TESS timing shifts
-  value: +225 and +236 s
-  dim: 2024 versus 2022 at fixed periods
+- label: Timing cycles fitted separately
+  value: 6.59 and 6.71 years
+  dim: Gaia, ZTF and TESS together
 - label: GALEX far UV
   value: 18.97 and 18.82 AB mag
   dim: Brighter than the single-star fit
@@ -95,6 +95,16 @@ reproduce:
     label: Gaia along-scan positions averaged by transit
   - path: findings/code/two-multifrequency-fields/trial_orbits.csv
     label: Illustrative fits under a common light travel time hypothesis
+  - path: findings/code/two-multifrequency-fields/companion.py
+    label: Check both pulse timings, UV positions and illustrative models
+  - path: findings/code/two-multifrequency-fields/plot_clocks.py
+    label: Rebuild the shared timing curve figure
+  - path: findings/code/two-multifrequency-fields/uv_offsets.csv
+    label: GALEX offsets for the target and field stars
+  - path: findings/code/two-multifrequency-fields/orbit_examples.csv
+    label: Orbital and stellar parameters for four test cases
+  - path: findings/code/two-multifrequency-fields/model_flux.csv
+    label: Predicted primary and UV source fluxes for each case
   data_inputs: Attached tables. Python 3, NumPy, SciPy and Astropy. Plotting uses Matplotlib and Pillow.
 credit:
   observed_by: ESA Gaia / DPAC, ZTF, DREAMS, NASA TESS and GALEX
@@ -114,16 +124,13 @@ known_check:
 reported_to: not yet
 ---
 ## Plain-language summary
-TESS saw Gaia DR4 1302427052735398784 brighten every 20.87 and 22.54 minutes. From 2022 to 2024 both peaks shifted later by about four minutes relative to fixed periods. The star also gives off more far-ultraviolet light than our single-star model predicts. Could a hot, low-mass white dwarf companion explain both clues?
+TESS recovered two pulses in Gaia DR4 1302427052735398784 (TIC 310631509). Both peak early or late together. Could a hot, low-mass white dwarf explain the timing shifts and the extra ultraviolet light?
 
 In the crowded DREAMS field, a third cycle improves predictions on nine nights in each colour.
 
-## Introduction
-We tested whether uneven sampling or nearby stars could explain extra peaks.
-
 ## Two cycles in TESS and a possible companion
 
-In each season we removed the strongest signal and searched the remaining light curve.
+We searched each season separately, removed the strongest signal and searched again.
 
 | TESS sectors | Strongest peak (min) | Next peak (min) |
 |---|---:|---:|
@@ -134,12 +141,31 @@ Sector 25 sampled only every 30 minutes. Sector 51 alone has a competing peak. I
 
 ![TESS periods, shifts in peak timing and two GALEX measurements](https://raw.githubusercontent.com/WoshuaJolk/skydex/main/findings/assets/two-multifrequency-fields/timing.webp)
 
-At 20.87 and 22.54 minutes, the peaks shifted by +225 ± 31 and +236 ± 26 seconds, respectively, from 2022 to 2024. Independent ZTF measurements give shifts of 266 ± 37 and 241 ± 24 seconds, respectively.
+From 2022 to 2024 the peaks shifted later by 225 ± 31 and 236 ± 26 seconds at fixed periods. ZTF gives 266 ± 37 and 241 ± 24 seconds.
 
-GALEX measured far-ultraviolet magnitudes of 18.97 ± 0.12 in 2006 and 18.82 ± 0.17 in 2007. A single star fitted to the full data predicts 20.13 in one model grid. Adding a hot white dwarf gives 18.90. The advantage nearly disappears if we omit the far-ultraviolet band. [SDSS had already selected this target](https://sdss.org/dr20/mwm/programs/cb) using Gaia and GALEX.
+GALEX measured far-UV magnitudes of 18.97 in 2006 and 18.82 in 2007. Our single-star fit predicts 20.13. Without this band the hot companion barely improves the fit. [SDSS previously selected this source](https://sdss.org/dr20/mwm/programs/cb).
+
+## Do both pulses trace the same orbit?
+
+The two pulses give similar timing cycles when fitted separately across Gaia, ZTF and TESS. The 20.87-minute pulse gives 6.59 years and the 22.54-minute pulse gives 6.71 years.
+
+![Two pulse timings compared with the same fitted orbit](https://raw.githubusercontent.com/WoshuaJolk/skydex/main/findings/assets/two-multifrequency-fields/clocks.webp)
+
+The line shows a joint fit to both pulses and 174 Gaia positions. In a separate test, using one pulse to predict the other cut the error score from 247 to 19. Reversing the test cut it from 351 to 24. Using ZTF alone did not improve predictions for the other surveys.
+
+## Could the companion supply the ultraviolet light?
+
+Corrected GALEX offsets of 0.17 and 0.11 arcseconds cannot resolve the predicted separation of about 0.001 arcseconds. Two trial models let a helium-core white dwarf supply about 80% of the far-UV light.
+
+| Assumed distance | Primary mass (solar) | Companion mass (solar) | Temperature | Trial orbit |
+|---|---:|---:|---:|---:|
+| 2.35 kpc | 1.16 | 0.19 | 20,600 K | 6.57 years |
+| 2.71 kpc | 1.60 | 0.24 | 24,600 K | 6.52 years |
+
+A separate UV source fits equally well. The total scores change from 136.10 to 135.80 and from 135.85 to 135.70. We cannot yet link the UV source to the orbit.
 
 ## Candidate periods
-Gaia match compares each period with the [Gaia DR4 LS and hybrid searches](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_feature.html) within 0.1%. Both means both agree. Different means neither agrees. Missing denotes unavailable data. Scan flags a possible dependence on scan angle. Below means below our cut. Neither check establishes priority or confirms a period.
+Neither [Gaia search](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_feature.html) matches within 0.1%. Scan flags possible sensitivity to viewing angle.
 
 |Source|P (min)|P (s)|Candidate type|Evidence and limits|Gaia match|Scan|
 |---|---:|---:|---|---|---|---|
@@ -150,31 +176,33 @@ Gaia match compares each period with the [Gaia DR4 LS and hybrid searches](https
 |Gaia DR4 4056114166076610816|57.9308567948|3475.85140769|Additional cycle|Tested alongside the main cycle.|different|alert|
 
 ## Methods
-For Gaia DR4 1302427052735398784 we added a 22.54-minute term to a 20.87-minute fit. For DREAMS 56071821 we added 57.93 minutes to a fit with 50.68 and 61.08 minutes. We fixed frequencies selected from the full series, removed a weighted offset from each year or night, and fitted the sine and cosine coefficients using the other groups.
+We fixed periods from all observations, then left out each year or night in turn to test predictions.
 
 ## Results
-For the Gaia source the second term reduced summed prediction error by 15.5% in G, 14.5% in ZTF g and 5.4% in ZTF r. Omitting the noisiest Gaia visit leaves the rounded gain unchanged. The 20.87-minute term falls at 69.000049 cycles per day. Its proximity to an integer daily frequency led us to test both cycles with TESS.
+Adding 22.54 minutes reduced prediction error by 15.5% in Gaia G, 14.5% in ZTF g and 5.4% in r. TESS helps check the near-integer daily frequency of the other pulse.
 
 For DREAMS the third term reduced the error by 35.6% in z and 20.8% in r. It helped on 9 of 11 nights in z and 9 of 10 in r.
 
 The Gaia match for DREAMS 56071821 has a strong scan-angle warning (sig24 = 14.84) and a G correlation of −0.787 with the image model. These flags concern Gaia. They cannot establish the origin of the ground-based DREAMS signals.
 
 ## Discussion
-If the star orbits a companion, the extra distance its light travels could shift both peaks together. Fitting the timing and 174 Gaia position measurements gives one possible orbit of about 6.6 years. It favours a lower mass than the roughly 0.7 solar masses in the ultraviolet example. A low-mass white dwarf is one possibility. Gaia alone does not resolve the orbit. Changes in pulsation could also shift the peaks, and we have yet to link the ultraviolet source to the timing shifts.
+As a star orbits, its light travels a varying distance to Earth. Both pulses could also drift for reasons within the star. Gaia alone leaves the orbit uncertain. A [simple mass transfer model](https://doi.org/10.1088/0004-637X/699/1/40) suggests days to weeks for such low masses. Our examples span years. Spectra could test whether the hot source moves opposite the pulsator.
 
 For DREAMS 56071821 the comparison depends on the selected frequencies. An earlier test that estimated frequencies from only the first six nights gave worse later z predictions with the third term. Competing aliases around 61 minutes and a neighbour 0.72 arcseconds away leave the number of independent modes uncertain. Spatially resolved photometry could establish which star carries each period.
 
 Xinghang Yu, Tianjin University. Data from [ESA Gaia / DPAC](https://www.cosmos.esa.int/web/gaia/data-release-4), [ZTF via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html), [DREAMS DR1](https://doi.org/10.3847/1538-4365/ae8fd4).
 
 ## Measurements and credit
-For TIC 310631509 we used [TESSCut](https://mast.stsci.edu/tesscut/), [GALEX](https://galex.stsci.edu/GR6/?page=sqlform), Pan-STARRS, 2MASS, AllWISE, Gaia XP and the [Montréal white dwarf models](https://www.astro.umontreal.ca/~bergeron/CoolingModels/). The timing test follows the idea of [Murphy et al. (2014)](https://arxiv.org/abs/1404.5649).
+For TIC 310631509 we used [TESSCut](https://mast.stsci.edu/tesscut/), [GALEX](https://galex.stsci.edu/GR6/?page=sqlform), Pan-STARRS, 2MASS, AllWISE, Gaia XP and the [Montréal white dwarf models](https://www.astro.umontreal.ca/~bergeron/CoolingModels/). We combined [helium-core tracks from Althaus et al.](https://evolgroup.fcaglp.unlp.edu.ar/public/oldpage/TRACKS/tracks_heliumcore.html) with approximate hydrogen spectra scaled to each radius. The timing test follows the idea of [Murphy et al. (2014)](https://arxiv.org/abs/1404.5649).
 
 [Periods and evidence by source](https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/two-multifrequency-fields/periods.json). The digits reproduce the folds. Report history [#4179](https://github.com/macrogrants/skydex/pull/4179).
 
-The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_spursig/ssec_cu7var_spursig_intro.html) uses Gaia DR4 spurious_signal. We flag G ≥ 15 if phot_g_scanangle_sig24 exceeds 7.206. At brighter magnitudes we flag values above 7.984, or above 5.469 with astro_scanangle_sig35 above 3.715. The CSV gives catalogue periods in minutes. Blanks denote missing or unqueried values.
+Scan thresholds and the timing tests are in the attached README.
 
 ## Corrections
 
 2026-12-27. Flagged the scan-angle risk for the Gaia counterpart and the near-integer frequency in the other field.
 
-2026-12-30. Added the TESS, timing and far-ultraviolet tests for Gaia DR4 1302427052735398784. The listed folding periods and the DREAMS analysis are unchanged.
+2026-12-30. Added TESS and GALEX measurements.
+
+2026-12-30. Compared the two pulse timings of TIC 310631509 and tested whether the same companion could supply the ultraviolet light.

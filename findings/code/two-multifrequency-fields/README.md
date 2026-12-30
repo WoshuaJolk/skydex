@@ -35,3 +35,47 @@ GALEX GR6 coadd 6371443603749733260 includes both FUV visits. Use the coadd once
 photometry.csv combines GALEX, PS1 grizy, 2MASS JHKs, WISE W1/W2 and seven Gaia XP windows (390–430, 455–495, 515–560, 610–650, 700–740, 780–845, 880–930 nm). VizieR II/349, II/246, II/328. Errors include systematic floors. XP windows may be correlated. The scores are relative diagnostics.
 
 The two grid files give synthetic flux densities in Jy at 2352 pc for a one-solar-radius primary and a companion at its cooling-model radius. We used [Castelli–Kurucz](https://ssb.stsci.edu/trds/grid/ck04models/), [SVO response curves](https://svo2.cab.inta-csic.es/theory/fps/) and [Montréal synthetic photometry](https://www.astro.umontreal.ca/~bergeron/CoolingModels/), with CCM89 extinction E(B−V)=0.0505 and R_V=3.1. DA and DB denote hydrogen and helium grids. We interpolated the companion's small optical contribution between synthetic bands. The plotted example allows the primary radius to scale within a mass range of 0.65–2.1 solar masses. The fitted hydrogen example has a 55,000 K companion. A featureless hot component also fits. The unrestricted comparison with and without FUV illustrates why this band matters. These fits cannot establish a common origin for the extra UV and timing shifts.
+
+### TIC 310631509 / shared timing and UV tests
+
+Run check.py for all checks or companion.py for this extension. Run plot_clocks.py to write clocks.webp. These scripts reuse delays.csv and al.csv. The figure shows the shared ref fit after projecting out linear shifts in each frequency and a constant per mode and passband. The two panels share one joint fit. The separate prediction test uses sinusoidal timing curves.
+
+For each mode scan 1.5 to 18 years at 0.005-year spacing. Fit a sine and cosine, a linear term for each mode and a zero point per mode and instrument band. Transfer the sine and cosine unchanged and refit only slopes and zero points. Scores are weighted sums of squared residuals with 12 s and 0.075 mas added in quadrature. Shared cadence, phase unwrapping and the initial choice of pulse frequencies limit independence. The ZTF-only transfer changes the other surveys' score from 27.52 to 29.52.
+
+uv_offsets.csv gives east and north differences in arcsec between GALEX FUV and predicted Gaia positions. AIS_15_sg77 visits 3 and 5 are from 2006 and 2007. Propagate [Gaia DR3](https://dc.g-vo.org/tap) field stars with G < 20 and measured proper motion from 2016.0 to 2006.52 and 2007.54. Use the DR4 target position and motion separately. Match the merged source within 1.6 arcsec with the next reference beyond 6 arcsec. Require FUV 14 to 20.8, FUV error <0.35 mag, NUV error <0.12 mag, no FUV artifact and field radius <0.57 deg. Exclude the target from the median correction. With only the four references inside 1600 arcsec in each field the offsets become 0.33 and 0.24 arcsec. These offsets are not binary separations.
+
+orbit_examples.csv and model_flux.csv let readers score four specific examples without redownloading model grids. Distances d are kpc. The adopted parallax in mas is 1/d + bias. The ref and raw cases change both distance and assumed primary mass. P is in years, mean anomaly at BJD 2460000, w and node are radians, inclination is in degrees. M1 and M2 are the pulsator and timing companion masses in solar units. T1 and T2 are primary and UV-source temperatures in K, g1 and g2 are log surface gravities in cgs, MH is primary metallicity in dex and R1 and R2 are radii in solar units. uv_mass refers to the UV source. In the shared rows this equals M2.
+
+We scaled CK04 primary spectra to the fitted radius and interpolated surface gravity using the assumed mass. At E(B-V)=0.0505, for each [Althaus et al. 2013](https://evolgroup.fcaglp.unlp.edu.ar/public/oldpage/TRACKS/tracks_heliumcore.html) track we selected a photometric example before fitting a Keplerian orbit (3 to 80 years, eccentricity up to 0.97). The shared ref and raw examples use 01868.trk and 02390.trk. We interpolated Montreal DA surface fluxes in log temperature at log g=7 and scaled by track radius squared. The grid stops at 7, above both examples' gravities. These approximate colours do not determine atmospheric composition or establish an evolutionary path. We did not weight by time spent on each track.
+
+For a companion mass fraction k and optical flux fraction beta (mean of five XP windows starting at 455 through 780 nm), the shared photocentre coefficient is k-beta. In the separate example a dark timing companion moves the primary and a hot source at the same distance contributes steady light with only linear sky motion. Its dilution gives k*(1-beta). Its spectrum uses the Montreal DB grid. This tests whether the observations distinguish the sources, without modelling a physical triple. The script recomputes each score from component fluxes in Jy, transit positions and timing data at the supplied parameters. Small numerical differences reflect rounding. The sum excludes radial velocities and carries no model complexity penalty. Correlated flux errors, approximate atmosphere models and different model freedoms preclude interpreting score differences as probabilities.
+
+### Additional measurement notes
+
+In each season we removed the strongest signal and searched the remaining light curve.
+
+At 20.87 and 22.54 minutes, the peaks shifted by +225 ± 31 and +236 ± 26 seconds, respectively, from 2022 to 2024. Independent ZTF measurements give shifts of 266 ± 37 and 241 ± 24 seconds, respectively.
+
+GALEX measured far-ultraviolet magnitudes of 18.97 ± 0.12 in 2006 and 18.82 ± 0.17 in 2007. A single star fitted to the full data predicts 20.13 in one model grid. Adding a hot white dwarf gives 18.90. The advantage nearly disappears if we omit the far-ultraviolet band. [SDSS had already selected this target](https://sdss.org/dr20/mwm/programs/cb) using Gaia and GALEX.
+
+We fitted the peak times of each pulse separately across Gaia, ZTF and TESS. The 20.87-minute pulse drifted back and forth by about 153 seconds over a fitted cycle of 6.59 years. The 22.54-minute pulse gave 149 seconds and 6.71 years. These are half the full swings.
+
+The dark line shows one orbit fitted to both sets of times and 174 Gaia positions. We removed a separate timing offset for each passband and a steady drift for each pulse.
+
+We then used the timing curve from one pulse to predict the other. The error score fell from 247 to 19 in one direction and from 351 to 24 in reverse. A curve fitted to ZTF alone did not improve predictions for the other surveys.
+
+After calibration against nearby stars, the GALEX positions lie 0.17 and 0.11 arcseconds from the target. The fitted separation at those dates is about a thousandth of an arcsecond. GALEX cannot tell the stars apart.
+
+We tried two distances and primary masses. In each example a hot helium-core white dwarf could supply about 80% of the far-UV light and account for the timing shifts.
+
+Gaia match compares each period with the [Gaia DR4 LS and hybrid searches](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_variability/ssec_dm_vari_classifier_feature.html) within 0.1%. Both means both agree. Different means neither agrees. Missing denotes unavailable data. Scan flags a possible dependence on scan angle. Below means below our cut. Neither check establishes priority or confirms a period.
+
+For Gaia DR4 1302427052735398784 we added a 22.54-minute term to a 20.87-minute fit. For DREAMS 56071821 we added 57.93 minutes to a fit with 50.68 and 61.08 minutes. We fixed frequencies selected from the full series, removed a weighted offset from each year or night, and fitted the sine and cosine coefficients using the other groups.
+
+For the Gaia source the second term reduced summed prediction error by 15.5% in G, 14.5% in ZTF g and 5.4% in ZTF r. Omitting the noisiest Gaia visit leaves the rounded gain unchanged. The 20.87-minute term falls at 69.000049 cycles per day. Its proximity to an integer daily frequency led us to test both cycles with TESS.
+
+As a star moves around a companion, its light travels a changing distance to Earth. This could shift both pulses together. Gaia positions alone do not determine the orbit. Changes in the pulsations may also affect the timing.
+
+The proposed orbit poses a puzzle. Stable mass transfer can leave a [low-mass helium white dwarf in an orbit lasting days to weeks](https://doi.org/10.1088/0004-637X/699/1/40). Our examples span years. One way to test the link is to see whether lines from the hot source move in the opposite direction to the pulsating star as the timing curve predicts.
+
+The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_spursig/ssec_cu7var_spursig_intro.html) uses Gaia DR4 spurious_signal. We flag G ≥ 15 if phot_g_scanangle_sig24 exceeds 7.206. At brighter magnitudes we flag values above 7.984, or above 5.469 with astro_scanangle_sig35 above 3.715. The CSV gives catalogue periods in minutes. Blanks denote missing or unqueried values.
