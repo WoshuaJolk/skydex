@@ -1,8 +1,8 @@
 ---
 id: three-double-quasars-j1108-0516-j0002-0343-j1929-7001-hendrik
 name: 'Three known quasars split into two points of light, 93 to 164 milliarcseconds apart (lead: J1108-0516)'
-short_description: 'Raw Gaia DR4 scans show a second point next to three quasars; in J1108-0516 (z = 3.34) both vary together'
-claim: 'A fit of two points to raw Gaia DR4 scans shows that three known quasars are double: J1108-0516 (z = 3.34, 159 mas), J0002-0343 (z = 1.39, 93 mas) and J1929-7001 (z = 0.82, 164 mas). chi2 per degree of freedom falls from 2.4 to 3.0 with one point to 0.9 to 1.0 with two. Twelve random quasars need no second point. In J1108-0516 the points vary together (correlation 0.73) at a nearly fixed ratio, which favors a gravitational lens. The nature of the other two is open. No earlier mention of the second points was found.'
+short_description: 'Raw Gaia DR4 scans show a second point next to three known quasars; lens or pair is open for all three'
+claim: 'A fit of two points to raw Gaia DR4 scans shows that three known quasars are double: J1108-0516 (z = 3.34, 159 mas), J0002-0343 (z = 1.39, 93 mas) and J1929-7001 (z = 0.82, 164 mas). chi2 per degree of freedom falls from 2.4 to 3.0 with one point to 0.9 to 1.0 with two. Twelve random quasars need no second point. In J1108-0516 the points vary similarly (correlation 0.69), but that can be chance. Whether these are lenses or pairs is open. No earlier mention of the second points was found.'
 claim_type: discovery
 status: candidate
 kind: 'gravitationally lensed or dual quasar candidates'
@@ -37,10 +37,10 @@ identifiers:
 - 'Gaia DR4 6420510503004599040'
 summary_rows:
 - label: 'lead: J1108-0516'
-  value: '159 mas, brightness ratio 0.28, correlation 0.73'
+  value: '159 mas, brightness ratio 0.28, correlation 0.69'
   dim: 'RA 167.07160, Dec -5.26763; z = 3.34 from H-alpha at 2.85 microns in SPHEREx data'
 - label: 'J0002-0343'
-  value: '93 mas, brightness ratio 0.53, partly in step'
+  value: '93 mas, brightness ratio 0.53, no clear common change'
   dim: 'RA 0.71918, Dec -3.72919; z = 1.39 (SDSS); no star lines in the spectrum'
 - label: 'J1929-7001'
   value: '164 mas, brightness ratio 0.25, not in step'
@@ -88,7 +88,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-Three quasars that looked like single dots turn out to be two dots each. The raw data of the Gaia satellite separate them. In the brightest case both dots grow brighter and fainter together. Probably a galaxy in front bends the light of one quasar and makes it appear twice.
+Three quasars that looked like single dots turn out to be two dots each. The raw data of the Gaia satellite separate them. Either a galaxy in front bends the light of one quasar and makes it appear twice, or two quasars sit close together.
 
 ## Methods
 
@@ -98,14 +98,18 @@ I checked these three with separately written code. The profile of a single poin
 
 ## Results
 
-All three need a second point. For J1108-0516 a constant second point is ruled out (chi2 104 for 21 degrees of freedom), while a fixed ratio of both points nearly fits (chi2 37 for 21).
+All three need a second point. For J1108-0516 a constant second point is ruled out (chi2 203 for 21 degrees of freedom). A fixed ratio of both points does not fit well either (chi2 79 for 21).
 
 Gaia DR4 lists J1108-0516 at redshift 4.50 with a warning. H-alpha in SPHEREx data gives 3.34, and four lines in the Gaia spectrum agree. Its infrared luminosity is then about 1.7e47 erg/s at 3 microns rest frame, which a lens would partly explain.
 
 ## Discussion
 
-- **J1108-0516.** A lens is the simplest reading. It would need about 1e9 to 4e9 solar masses for a lens redshift of 0.5 to 1.5. Two quasars 1.2 kpc apart that vary alike by chance remain possible.
-- **J0002-0343.** The light curves agree in part (0.69 here, between 0 and 0.6 in the evaluations of the search). Lens, pair or a hot star without strong lines can't be told apart.
+- **J1108-0516.** A lens is possible. It would need about 1e9 to 4e9 solar masses for a lens redshift of 0.5 to 1.5. Two quasars 1.2 kpc apart are just as possible: unrelated quasars vary this similarly in up to 6 percent of simulations.
+- **J0002-0343.** The light curves show no clear common change (correlation 0.32). Lens, pair or a hot star without strong lines can't be told apart.
 - **J1929-7001.** The second point varies on its own, as a second quasar would. It may also move by about 1 mas per year (3.4 sigma), which would favor a variable star in front.
 
 The sample was picked for odd behavior, so the share of doubles in it says nothing about quasars in general. There are no separate spectra and no sharp images. Both would settle the question.
+
+## Corrections
+
+- **2026-12-30:** The first version tied the light curves to Gaia's G magnitudes and gave correlations of 0.73 for J1108-0516 and 0.69 for J0002-0343. G misses part of the light of a close double, depending on the scan angle, which made both points look more alike. The curves now come from the raw counts. A loss of light in the Gaia telescopes before June 2015, measured with 28 ordinary quasars, is divided out. The correlations fall to 0.69 and 0.32, so the preference for a lens in J1108-0516 is withdrawn. The second points themselves are not affected.

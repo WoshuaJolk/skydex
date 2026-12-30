@@ -22,6 +22,8 @@ images:
   cutout_label: 'J2246-3716 in the Legacy Surveys, north up, east left. The dot lies 0.7 arcseconds from the quasar'
   fov_arcsec: 60
   cutouts:
+  - src: findings/assets/three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik/j0908_vista_ks.webp
+    label: 'J0908-1804 in two VISTA Ks exposures: a second point B, 0.62 arcseconds from A'
   - src: findings/assets/three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik/figure_j2230.webp
     label: 'J2230+2734: H alpha line in SPHEREx data and luminosity'
   - src: findings/assets/three-hidden-quasars-j2246-3716-j0908-1804-j2230-2734-hendrik/context_j2230.jpg
@@ -104,8 +106,12 @@ J2246-3716 and J0908-1804 reach about 1e48 erg/s. Of the quasars compared, only 
 
 Reasons for caution:
 
-- **Lensing.** The visible source at J2246-3716 lies 0.75 arcseconds from the infrared position, far more than the position errors. It is probably another galaxy. At J2230+2734 the visible source is extended, with the colors of a galaxy at a redshift of roughly 0.4. The search found a faint source beside J0908-1804 as well, which I have not measured again. No available image is sharp enough to show several copies of a quasar.
+- **Lensing.** The visible source at J2246-3716 lies 0.75 arcseconds from the infrared position, far more than the position errors. It is probably another galaxy. At J2230+2734 the visible source is extended, with the colors of a galaxy at a redshift of roughly 0.4. J0908-1804 is double in the near infrared, see the note below. No available image is sharp enough to show several copies of a quasar.
 - **Luminosity.** The values come from single WISE measurements without a correction for dust. They depend on the wavelength at which quasars are compared. The masses of the black holes are unknown.
 - **Comparison.** Only selected well-known quasars were calculated, so this is no complete ranking.
 
 Sharp images would test for lenses. Infrared spectra could weigh the black holes.
+
+## Corrections
+
+- **2026-12-30:** J0908-1804 is double. Both VISTA Ks exposures of 5 January 2013 (VHS survey, image quality about 0.5 arcseconds) show a second point about half as bright, 0.62 arcseconds south-southeast of the first. Six neighboring stars served as templates for each exposure, and two points fit much better than one with all of them. This makes a gravitational lens likely, so J0908-1804 is probably no record for a single quasar. Two quasars side by side are not ruled out. J2246-3716 is a single point in the same survey, a second point with more than a tenth of its light would have shown up beyond 0.7 arcseconds.

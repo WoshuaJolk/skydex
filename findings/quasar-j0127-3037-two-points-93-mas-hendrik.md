@@ -40,11 +40,11 @@ summary_rows:
   value: 'chi2 per degree of freedom 3.36 with one point, 0.91 with two'
   dim: '982 CCD strips; eight ordinary quasars: 0.89 to 1.05 with one point'
 - label: 'variability'
-  value: 'correlation 0.86 over 20 epochs'
-  dim: 'each point scatters by 0.16 to 0.18 mag, their difference by 0.09 mag'
+  value: 'correlation 0.86 over 19 epochs'
+  dim: '0.79 for the 16 epochs after June 2015; points scatter by 0.17 and 0.13 mag, their difference by 0.09 mag'
 - label: 'steady star'
   value: 'ruled out'
-  dim: 'chi2 280 and 656 for 19 degrees of freedom if either point were constant'
+  dim: 'chi2 426 and 1828 for 18 degrees of freedom if either point were constant'
 reproduce:
   command: uv run --with numpy python findings/code/quasar-j0127-3037-two-points-93-mas-hendrik/reproduce.py
   files:
@@ -57,7 +57,7 @@ reproduce:
   - path: findings/code/quasar-j0127-3037-two-points-93-mas-hendrik/profile.csv
     label: 'Light profile of a single point, measured from eight ordinary quasars'
   - path: findings/code/quasar-j0127-3037-two-points-93-mas-hendrik/light_curves.csv
-    label: 'Brightness of both points at 20 epochs'
+    label: 'Brightness of both points at 19 epochs'
   repo: null
   data_inputs: 'Gaia DR4 epoch images (window samples) and epoch photometry'
 credit:
@@ -90,13 +90,13 @@ The search looked for quasars in Gaia DR4 whose position moves or shifts with br
 
 Gaia sends one-dimensional profiles, taken along many directions. I built the profile of a single point from eight ordinary quasars nearby. Then I fitted one and two points to every strip of J0127-3037, with free position, brightness and background each time. Only the separation and the ratio are common to all strips. The search itself used separate code and got 94 mas.
 
-For the light curves I used only scans along the line through both points, where they separate best. The sum was tied to Gaia's calibrated G magnitudes.
+For the light curves I used only scans along the line through both points, where they separate best. They come from the raw counts. A loss of light in the Gaia telescopes before June 2015, measured with 28 ordinary quasars, is divided out.
 
 ## Results
 
 One point fits badly. Two points fit down to the noise. The profile is widest when Gaia scans along the line through both points, and normal at right angles to it.
 
-Both light curves show the same drop in 2015 and the same recovery. The ratio drifts slowly by about a quarter.
+Both points brighten and fade together from late 2014 to 2019. The ratio drifts slowly by about a quarter.
 
 ## Discussion
 
@@ -107,3 +107,7 @@ Both light curves show the same drop in 2015 and the same recovery. The ratio dr
 Reasons for caution: there is no spectrum of each point, no sharp image and no sign yet of a galaxy in front. The errors of the light curves are estimates. One of the eight comparison quasars improves slightly with a second point 35 mas away, a gain of 1 percent of the one seen here.
 
 A single Hubble image would show both points. Spectra of each point would tell a lens from a pair.
+
+## Corrections
+
+- **2026-12-30:** The first version tied the light curves to Gaia's G magnitudes. G misses part of the light of a close double, depending on the scan angle. The curves now come from the raw counts, corrected for the loss of light in the Gaia telescopes before June 2015. One epoch in May 2015 is left out, because a single scan shows a sudden drop of 40 percent that was gone two weeks later. The correlation stays at 0.86. After June 2015 alone it is 0.79, which unrelated quasars reach in up to 3 percent of simulations. So a lens is still likely, but less certain than first stated.

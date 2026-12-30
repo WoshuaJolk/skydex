@@ -2,7 +2,7 @@
 id: six-luminous-quasars-misread-redshifts-hendrik
 name: 'J1506+2759 and five more luminous quasars cataloged at the wrong redshift'
 short_description: 'Cataloged at redshift 0.5 to 1.7; H alpha in SPHEREx gives 2.65 to 4.01, J1506+2759 rivals the brightest known'
-claim: 'Six cataloged objects are luminous quasars at much higher redshift than listed: J1506+2759 (3.11 instead of 0.96), J0235-6052 (4.01 instead of 0.58), J1300-0158 (2.65 instead of 1.26), J1433+0852 (3.77 instead of 1.69), J1231-0819 (3.12 instead of 0.49) and J1608-0000 (3.48 instead of 0.86). Each redshift rests on an H alpha line seen in two separate SPHEREx passes. J1506+2759 reaches about 3e47 erg/s at 5.4 micrometers rest wavelength, close to the most luminous quasars known, unless a lens magnifies it. The objects were known, these redshifts were not described as far as we found.'
+claim: 'Six cataloged objects are luminous quasars at much higher redshift than listed: J1506+2759 (3.11 instead of 0.96), J0235-6052 (4.01 instead of 0.58), J1300-0158 (2.65 instead of 1.26), J1433+0852 (3.77 instead of 1.69), J1231-0819 (3.12 instead of 0.49) and J1608-0000 (3.48 instead of 0.86). Each redshift rests on an H alpha line seen in two separate SPHEREx passes. J1506+2759 reaches about 3e47 erg/s at 5.4 micrometers rest wavelength, close to the most luminous quasars known, unless a lens magnifies it. The objects were known, the redshift of J1300-0158 was published in May 2026, the other five were not described as far as we found.'
 claim_type: discovery
 status: candidate
 kind: 'obscured and broad absorption line quasars'
@@ -96,7 +96,7 @@ known_check:
   - 'NED (redshift only for J1433+0852, 1.075)'
   - 'arXiv, OpenAlex, Zenodo'
   - 'DESI DR1 and SDSS-V redshift catalogs (values quoted in the claim)'
-  result: 'Objects known, correct redshifts not described as far as we found.'
+  result: 'Objects known. The redshift of J1300-0158 (2.68) was published by Stepney et al. in May 2026 (arXiv 2605.06791), the other five were not described as far as we found.'
 reported_to: not yet
 ---
 
@@ -128,3 +128,7 @@ Reasons for caution:
 - **Luminosity.** The values come from single WISE measurements without a correction for dust. The masses of the black holes are unknown.
 
 Sharp images would test for lenses. Infrared spectra could weigh the black holes.
+
+## Corrections
+
+- **2026-12-30:** J1300-0158 is not a new redshift. Stepney et al., "Hidden Monsters with SPHEREx I" (arXiv 2605.06791, May 2026), list it at 2.68 ± 0.01, also from SPHEREx data. Our value of 2.65 agrees within the resolution. The other five are not in their table.
