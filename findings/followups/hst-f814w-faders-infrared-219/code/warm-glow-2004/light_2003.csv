@@ -1,0 +1,20 @@
+date,telescope,micrometers,light_microjansky,error_microjansky,way
+2003-08,UKIRT,1.25,-1.3,2.6,9 and 15 August less Hubble 2025
+2003-08,UKIRT,1.65,-2.2,2.5,9 and 15 August less Hubble 2025
+2003-08,UKIRT,2.2,-4.2,3.0,9 and 15 August less Hubble 2025
+2003-11-15,UKIRT,1.25,18.9,2.4,"first, too low"
+2003-11-15,UKIRT,1.65,38.5,3.1,"first, too low"
+2003-11-15,UKIRT,2.2,96,7,"first, too low"
+2003-11-15,UKIRT,1.25,30.8,9.0,all 18 pictures
+2003-11-15,UKIRT,1.65,57.4,6.3,all 18 pictures
+2003-11-15,UKIRT,2.2,184.6,15.1,all 18 pictures
+2003-11-15,UKIRT,1.25,31.4,9.1,"four pictures, straight against the 2MASS star"
+2003-11-15,UKIRT,1.65,60.6,13.4,"four pictures, straight against the 2MASS star"
+2003-11-15,UKIRT,2.2,165.2,8.0,"four pictures, straight against the 2MASS star"
+2003-11-15,UKIRT,1.25,28.8,4.3,second agent without names
+2003-11-15,UKIRT,1.65,54.2,6.1,second agent without names
+2003-11-15,UKIRT,2.2,163.7,14.3,second agent without names
+2003-11-20,Hubble,0.43,1.32,0.04,
+2003-11-20,Hubble,0.54,4.58,0.14,
+2003-11-20,Hubble,0.80,14.77,0.44,
+2003-12-29,Hubble,0.54,2.25,0.07,

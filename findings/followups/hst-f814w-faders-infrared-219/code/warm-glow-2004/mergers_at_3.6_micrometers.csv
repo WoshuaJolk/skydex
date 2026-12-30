@@ -1,0 +1,58 @@
+name,modified_julian_day,magnitude,light_microjansky,telescope,source
+AT1997bs,53148.35,18.667,9.6,Spitzer,Reguitti and others 2026
+AT2007sv,55166.41,17.562,26.5,Spitzer,Reguitti and others 2026
+AT2007sv,55310.11,17.503,28.0,Spitzer,Reguitti and others 2026
+AT2011kp,56156.18,14.277,546.7,Spitzer,Reguitti and others 2026
+AT2011kp,56156.53,14.244,563.6,Spitzer,Reguitti and others 2026
+AT2011kp,56715.32,15.383,197.4,Spitzer,Reguitti and others 2026
+AT2011kp,56741.84,15.461,183.7,Spitzer,Reguitti and others 2026
+AT2011kp,57079.16,16.013,110.5,Spitzer,Reguitti and others 2026
+AT2011kp,57269.31,16.168,95.8,Spitzer,Reguitti and others 2026
+AT2011kp,57452.18,16.110,101.1,Spitzer,Reguitti and others 2026
+AT2011kp,57472.71,16.254,88.5,Spitzer,Reguitti and others 2026
+AT2011kp,57643.59,16.605,64.1,Spitzer,Reguitti and others 2026
+AT2011kp,57979.77,16.950,46.6,Spitzer,Reguitti and others 2026
+AT2011kp,58202.17,18.014,17.5,Spitzer,Reguitti and others 2026
+AT2011kp,58372.32,18.660,9.7,Spitzer,Reguitti and others 2026
+AT2013lw,56896.00,17.261,35.0,Spitzer,Reguitti and others 2026
+AT2015dl,57005.27,15.198,257.9,WISE,Reguitti and others 2026
+AT2015dl,57010.07,15.200,257.5,WISE,Reguitti and others 2026
+AT2015dl,57132.58,14.633,393.9,Spitzer,Reguitti and others 2026
+AT2015dl,57160.25,14.388,493.6,Spitzer,Reguitti and others 2026
+AT2015dl,57179.54,14.291,594.7,WISE,Reguitti and others 2026
+AT2015dl,57191.82,14.336,517.8,Spitzer,Reguitti and others 2026
+AT2015dl,57220.79,14.273,548.7,Spitzer,Reguitti and others 2026
+AT2015dl,57272.69,14.036,682.6,Spitzer,Reguitti and others 2026
+AT2015dl,57371.94,14.995,311.0,WISE,Reguitti and others 2026
+AT2015dl,57538.35,14.940,327.1,WISE,Reguitti and others 2026
+AT2015dl,57586.46,15.011,278.1,Spitzer,Reguitti and others 2026
+AT2015dl,57635.40,14.947,295.0,Spitzer,Reguitti and others 2026
+AT2015dl,57736.26,15.149,269.8,WISE,Reguitti and others 2026
+AT2015dl,57845.07,15.547,169.7,Spitzer,Reguitti and others 2026
+AT2015dl,57898.85,15.999,123.3,WISE,Reguitti and others 2026
+AT2015dl,57917.91,15.883,124.6,Spitzer,Reguitti and others 2026
+AT2015dl,57926.90,15.949,117.2,Spitzer,Reguitti and others 2026
+AT2015dl,58005.29,15.798,134.7,Spitzer,Reguitti and others 2026
+AT2015dl,58205.09,16.375,79.2,Spitzer,Reguitti and others 2026
+AT2015dl,58289.75,17.187,37.5,Spitzer,Reguitti and others 2026
+AT2015dl,58380.27,17.287,34.2,Spitzer,Reguitti and others 2026
+AT2015dl,58697.50,18.470,11.5,Spitzer,Reguitti and others 2026
+AT2015fx,57307.28,17.635,27.3,WISE,Reguitti and others 2026
+AT2019zhd,59049.87,15.466,201.5,WISE,Reguitti and others 2026
+AT2019zhd,59210.38,15.731,157.9,WISE,Reguitti and others 2026
+AT2020hat,58617.62,19.717,3.6,Spitzer,Reguitti and others 2026
+AT2020hat,58647.43,19.451,4.7,Spitzer,Reguitti and others 2026
+AT2020hat,58779.27,19.011,7.0,Spitzer,Reguitti and others 2026
+AT2020hat,58808.65,18.271,13.8,Spitzer,Reguitti and others 2026
+AT2020hat,59024.40,15.438,206.8,WISE,Reguitti and others 2026
+M31LRN 2015,57118.00,12.79,2150.6,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57125.00,12.82,2092.0,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57130.00,12.89,1961.3,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57135.00,12.99,1788.8,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57308.00,13.72,913.2,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57315.00,13.74,896.5,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57322.00,13.72,913.2,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57479.00,14.85,322.5,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57688.00,15.64,155.8,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57866.00,15.86,127.2,Spitzer,Blagorodnova and others 2020
+M31LRN 2015,57879.00,16.00,111.8,Spitzer,Blagorodnova and others 2020
