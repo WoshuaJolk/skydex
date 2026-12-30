@@ -30,14 +30,14 @@ def share(k, n):
     high = 1.0 if k == n else solve(lambda p: tail(k, n, p) - 0.025)
     return f"{k} of {n} = {100 * k / n:.0f} in 100 ({100 * low:.0f} to {100 * high:.0f})"
 
-lights, others, controls, look, kinds, second, brighter = (read(n + ".csv") for n in ("lights-298", "other-places", "controls", "nameless-look", "kinds-298", "second-measurement-101", "brighter-alerts"))
-kind = {r["ztf_name"]: r for r in kinds}
+lights, others, controls, look, kinds, second, brighter, photos, tests = (read(n + ".csv") for n in ("lights-298", "other-places", "controls", "nameless-look", "kinds-298", "second-measurement-101", "brighter-alerts", "third-telescope-74", "third-telescope-tests"))
+kind = {r["ztf_name"]: r for r in kinds}; photo = {r["ztf_name"]: r for r in photos}
 
 if len(sys.argv) == 3:
     a, d = float(sys.argv[1]), float(sys.argv[2])
     far = lambda r: 3600 * math.hypot(((float(r["ra_deg"]) - a + 180) % 360 - 180) * math.cos(math.radians(d)), float(r["dec_deg"]) - d)
     hit = [r for r in lights if far(r) <= 10]
-    for r in hit: print(f"{far(r):.1f} arcseconds away:", ", ".join(f"{k} {v}" for k, v in {**r, **kind[r["ztf_name"]]}.items() if v))
+    for r in hit: print(f"{far(r):.1f} arcseconds away:", ", ".join(f"{k} {v}" for k, v in {**r, **kind[r["ztf_name"]], "photo_of_the_third_telescope": photo.get(r["ztf_name"], {}).get("answer", "none")}.items() if v))
     if not hit: print("None of the 298 lights. That doesn't mean that nothing shone there.")
     sys.exit()
 
@@ -90,6 +90,42 @@ print("\nTHE SEARCHES COMPARED: what Gaia saw at the places of Lang and of Wasse
 for who, column, grades in (("Lang", "lang_grade", ("list", "less certain", "filed as stars")), ("Wasserbaech", "wasserbaech_grade", ("clear", "weaker", "known"))):
     for g in grades:
         k = sum(r[column] == g for r in lights); print(f"  {who}, {g}:", share(k, k + sum(r[column] == g for r in others)), "at the right time")
+
+print("\nPHOTOS OF A THIRD TELESCOPE (third-telescope-74.csv, third-telescope-tests.csv)")
+there = lambda R: [r for r in R if photo.get(r["ztf_name"], {}).get("answer") == "seen"]; asked = lambda R: [r for r in R if r["ztf_name"] in photo]
+word_of = lambda r: kind[r["ztf_name"]]["word"]
+for t, R in [("all", lights), ("in none of the lists asked", new), ("in another list", [r for r in lights if r not in new]), ("one day with Gaia", [r for r in lights if r["gaia_days_seen"] == "1"]), ("one day with Gaia, in none of the lists", [r for r in new if r["gaia_days_seen"] == "1"]), ("a single look, in none of the lists", [r for r in new if r["gaia_looks_seen"] == "1"])] + [(w, [r for r in lights if word_of(r) == w]) for w in dict.fromkeys(r["word"] for r in kinds)] + [("the twelve", [r for r in new if word_of(r) == "probably an exploding star"])]:
+    print(f"  {t}: {len(R)} lights, {len(asked(R))} with a photo, {len(there(R))} seen, {len(asked(R)) - len(there(R))} can't tell")
+print("  the twelve:", {r["ztf_name"]: photo.get(r["ztf_name"], {}).get("answer", "no photo") for r in new if word_of(r) == "probably an exploding star"})
+num = lambda r, *k: [float(r[x]) for x in k if r[x]]
+on = [r for r in photos if r["answer"] == "seen"]; off = [r for r in photos if r["answer"] != "seen"]; far_off = sorted(float(r["arcsec_from_gaia"]) for r in on); known = [r for r in tests if r["what"].startswith("known")]; bare = [r for r in tests if r["what"].startswith("empty")]
+print(f"  arcseconds from Gaia's place: middle {far_off[len(far_off) // 2]:.2f}, largest {far_off[-1]:.2f} | weakest {min(min(num(r, 'times_noise_1', 'times_noise_2')) for r in on)} times the noise | other years: highest {max(float(r['other_years_times_noise']) for r in on)}")
+best = [max(num(r, "times_noise_1", "times_noise_2"), default=None) for r in off]
+print("  can't tell:", len(off), "| 5 or more against one photo", sum(x is not None and x >= 5 for x in best), "| 3 to 5", sum(x is not None and 3 <= x < 5 for x in best), "| below 3", sum(x is not None and x < 3 for x in best), "| not measured", sum(x is None for x in best))
+for t, R in (("our lights", photos), ("known exploding stars", known)):
+    both = [r for r in R if len(num(r, "times_noise_1", "times_noise_2")) == 2]
+    print(f"  {t}: seen", share(sum(r["answer"] == "seen" for r in R), len(R)), "| measured against both photos:", share(sum(r["answer"] == "seen" for r in both), len(both)))
+    for m in (1, 1.5, 2):
+        D = [r for r in R if r["deeper_than_gaia_mag"] and float(r["deeper_than_gaia_mag"]) >= m]; print(f"     photo reaches at least {m} magnitudes fainter than Gaia's brightest look: seen {sum(r['answer'] == 'seen' for r in D)} of {len(D)} | not seen:", {r.get("ztf_name") or r["name"]: num(r, "times_noise_1", "times_noise_2") for r in D if r["answer"] != "seen"})
+top = {r["ztf_name"]: float(r["gaia_brightest_mag"]) for r in lights}; mid = lambda x: (sorted(x)[(len(x) - 1) // 2] + sorted(x)[len(x) // 2]) / 2; print(f"  Gaia's brightest look, middle: our {len(photos)} {mid([top[r['ztf_name']] for r in photos]):.2f}, known exploding stars {mid([float(r['gaia_brightest_mag']) for r in known]):.2f}")
+deep = lambda R, a, b: [r["answer"] == "seen" for r in R if len(num(r, "times_noise_1", "times_noise_2")) == 2 and a <= float(r["deeper_than_gaia_mag"]) < b]
+depths = [(deep(photos, *b), deep(known, *b)) for b in ((-9, 1), (1, 2), (2, 99))]; ways = {0: 1.0}
+for o, k in depths:      # how often chance alone gives so few of ours, if the answers are dealt out by lot among photos of like depth
+    n, s, m = len(o) + len(k), sum(o) + sum(k), len(o); more = Counter()
+    for a, p in ways.items():
+        for x in range(max(0, s - len(k)), min(s, m) + 1): more[a + x] += p * math.comb(s, x) * math.comb(n - s, m - x) / math.comb(n, m)
+    ways = more
+got = sum(sum(o) for o, k in depths); print("  at like depth (reaching less than 1, 1 to 2, 2 or more magnitudes fainter), measured against both photos: ours", [f"{sum(o)} of {len(o)}" for o, k in depths], "| known", [f"{sum(k)} of {len(k)}" for o, k in depths], f"| expected of ours {sum(len(o) * sum(k) / len(k) for o, k in depths):.0f} of {sum(len(o) for o, k in depths)}, seen {got}; chance alone gives so few in {100 * sum(p for a, p in ways.items() if a <= got):.0f} of 100 cases")
+print(f"  empty places: {len(bare)}, decided {sum(bool(r['answer'] in ('seen', 'nothing seen')) for r in bare)}, seen", sum(r["answer"] == "seen" for r in bare), "| with only the photos of other years:", sum("two other years" in r["kind"] and r["answer"] != "can't tell" for r in bare))
+k = [r for r in on if r["magnitude_second_measurement"]]; gap = sorted(float(r["magnitude_second_measurement"]) - float(r["magnitude"]) for r in k)
+print(f"  second measurement: a light in {len(k)} of {len(on)}, within 0.3 magnitudes {sum(abs(x) <= .3 for x in gap)}, farther {sum(abs(x) > .3 for x in gap)}, of these brighter {sum(x < -.3 for x in gap)}, by up to {-gap[0]:.2f}")
+from datetime import date
+apart = [abs((date.fromisoformat(r["other_year_1"]) - date.fromisoformat(r["other_year_2"])).days) for r in on]; print("  the two photos of other years less than 60 days apart:", sum(x < 60 for x in apart), "| less than 100:", sum(x < 100 for x in apart))
+days = {r["gaia_dr4_source_id"]: r for r in again}; quiet = []
+for r in there(lights):
+    d = days[r["gaia_dr4_source_id"]]; s = [float(x.split(":")[0]) for x in d["seen"].split()]; quiet.append(spells([x for x in map(float, d["empty"].split()) if x < min(s) - 100 or x > max(s) + 100]))
+print("  days on which Gaia looked at the", len(quiet), "places more than 100 days from the light and listed nothing:", sum(quiet), "| middle", sorted(quiet)[len(quiet) // 2])
+v = kind["ZTF18acvwayv"]; M = float(v["true_brightness"]) - float(v["light_mag"]) + float(photo["ZTF18acvwayv"]["magnitude"]); print(f"  ZTF18acvwayv on the photo: absolute {M:.1f}, {10 ** ((4.65 - M) / 2.5) / 1e6:.0f} million Suns; before, {10 ** ((4.65 - float(v['true_brightness'])) / 2.5) / 1e6:.0f}")
 
 print("\nHOW MANY STOOD IN NO OLDER LIST, among lights that Gaia saw at the right time")
 reported = [r for r in others if r["group"] == "reported" and r["what_gaia_saw"] == "then"]

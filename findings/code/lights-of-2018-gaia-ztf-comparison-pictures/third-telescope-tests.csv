@@ -1,0 +1,131 @@
+what,name,kind,filter,times_noise_1,times_noise_2,arcsec_from_place,gaia_brightest_mag,deeper_than_gaia_mag,answer
+known exploding star,SN 2018coq,SN II,z,278.1,352.9,0.00,16.82,4.81,seen
+known exploding star,SN 2018egh,SN II,g,23.4,9.7,0.09,19.59,1.21,seen
+known exploding star,SN 2018jq,SN Ib,z,,,,18.07,,can't tell
+known exploding star,SN 2018evk,SN II,r,9.0,6.6,0.11,20.03,0.35,seen
+known exploding star,SN 2018rz,SN IIP,z,130.7,207.0,0.00,18.40,2.90,seen
+known exploding star,SN 2018cbz,SN Ic,i,93.1,46.4,0.03,16.82,4.48,seen
+known exploding star,SN 2018fcx,SN IIb,r,146.3,143.8,0.04,18.45,4.60,seen
+known exploding star,SN 2018ajg,SN Ic,i,10.7,,0.14,20.02,0.37,can't tell
+known exploding star,SN 2018cwx,SN Ic,g,42.7,48.8,0.12,18.90,4.51,seen
+known exploding star,SN 2018eev,SN II,z,21.7,17.7,0.10,19.33,1.60,seen
+known exploding star,SN 2018cdg,SN II,g,0.8,,0.12,18.91,0.53,can't tell
+known exploding star,SN 2018fav,SN Ic,z,19.5,22.2,0.60,18.69,2.59,can't tell
+known exploding star,SN 2018bhs,SN Ia,g,333.9,240.6,0.14,19.27,3.57,seen
+known exploding star,SN 2018fgq,SN Ia-91T-like,g,248.4,11.5,0.09,18.90,0.76,seen
+known exploding star,SN 2018bak,SN Ia,g,,,,19.21,,can't tell
+known exploding star,SN 2018km,SN Ia,z,,,,19.04,,can't tell
+known exploding star,SN 2018bft,SN Ia,i,4.9,3.4,0.17,20.16,0.84,can't tell
+known exploding star,SN 2018baz,SN Ia-91bg-like,r,56.2,26.0,0.08,19.91,2.36,seen
+known exploding star,SN 2018cvh,SN Ia,r,201.8,142.9,0.09,17.35,5.17,seen
+known exploding star,SN 2018fdz,SN Ia,z,48.8,7.6,0.12,19.14,0.31,seen
+known exploding star,SN 2018ect,SN Ia,r,88.3,17.9,0.14,19.27,0.77,seen
+known exploding star,SN 2018awj,SN Ia,i,230.3,292.9,0.00,17.75,4.23,seen
+known exploding star,SN 2018fel,SN Ia,z,13.4,11.2,0.11,18.95,1.67,seen
+known exploding star,SN 2018hh,SN Ia,z,12.4,11.7,0.09,19.08,2.34,seen
+known exploding star,SN 2018awi,SN Ia-91bg-like,g,1.0,0.9,0.30,19.02,0.09,can't tell
+known exploding star,SN 2018ffn,SN Ia,r,156.5,154.9,0.10,20.15,2.69,seen
+known exploding star,SN 2018kd,SN Ia,z,73.8,68.6,0.41,18.50,3.89,seen
+known exploding star,SN 2018msy,SN Ia,z,19.8,20.4,0.03,20.49,1.24,seen
+known exploding star,SN 2018avu,SN Ia,g,67.4,36.2,0.08,18.84,3.32,seen
+known exploding star,SN 2018aqr,SN Ia,r,106.6,93.5,0.05,18.73,4.32,seen
+known exploding star,SN 2018auf,SN Ia,r,34.7,88.4,0.04,18.98,3.72,seen
+known exploding star,SN 2018agk,SN Ia,i,17.5,1.9,0.11,19.88,0.08,can't tell
+known exploding star,SN 2018fey,SN Ia,z,29.7,27.7,0.10,19.47,2.12,seen
+known exploding star,SN 2018fjx,SN Ia,r,,,,20.30,,can't tell
+known exploding star,SN 2018dje,SN Ia,g,14.1,55.3,0.11,18.69,1.21,seen
+known exploding star,SN 2018deq,SN Ia,r,2.7,40.5,0.07,18.97,0.31,can't tell
+known exploding star,SN 2018elm,SN Ia,g,,,,18.62,,can't tell
+known exploding star,SN 2018crk,SN Ia-91T-like,r,,13.0,0.08,18.24,2.71,can't tell
+known exploding star,SN 2018ahq,SN Ia,i,231.2,14.6,0.08,18.91,0.33,seen
+known exploding star,SN 2018bxs,SN Ia,g,,,,19.09,,can't tell
+empty place,beside SN 2018bft,other side of the galaxy,i,-0.5,-0.6,1.77,,,nothing seen
+empty place,beside SN 2018ahq,"other side of the galaxy, two other years",i,-2.0,,1.74,,,nothing seen
+empty place,beside SN 2018cbz,"other side of the galaxy, two other years",i,1.1,,0.55,,,nothing seen
+empty place,beside SN 2018agk,other side of the galaxy,i,0.6,0.0,1.28,,,nothing seen
+empty place,beside SN 2018cbz,"its place, two other years",i,0.9,,0.65,,,nothing seen
+empty place,beside SN 2018cwx,"its place, two other years",g,-0.2,,1.28,,,nothing seen
+empty place,beside SN 2018bhs,other side of the galaxy,g,-0.1,-0.2,1.65,,,nothing seen
+empty place,beside SN 2018awj,"other side of the galaxy, two other years",i,-0.1,,1.29,,,nothing seen
+empty place,beside SN 2018ffn,"its place, two other years",r,0.4,,1.18,,,nothing seen
+empty place,beside SN 2018auf,"its place, two other years",r,-0.2,,1.17,,,nothing seen
+empty place,beside SN 2018cvh,"its place, two other years",r,0.2,,0.63,,,nothing seen
+empty place,beside SN 2018ect,"its place, two other years",r,-0.0,,1.24,,,nothing seen
+empty place,beside SN 2018aqr,"its place, two other years",r,0.5,,1.38,,,nothing seen
+empty place,beside SN 2018fey,"its place, two other years",z,-0.0,,0.75,,,nothing seen
+empty place,beside SN 2018auf,"other side of the galaxy, two other years",r,0.2,,0.89,,,nothing seen
+empty place,beside SN 2018baz,"its place, two other years",r,-0.8,,0.79,,,nothing seen
+empty place,beside SN 2018deq,other side of the galaxy,r,-0.2,-0.9,1.70,,,nothing seen
+empty place,beside SN 2018fey,"other side of the galaxy, two other years",z,-0.7,,1.31,,,nothing seen
+empty place,beside SN 2018fey,other side of the galaxy,z,-2.0,-0.7,1.65,,,nothing seen
+empty place,beside SN 2018ajg,"its place, two other years",i,-1.2,,1.35,,,nothing seen
+empty place,beside SN 2018deq,"other side of the galaxy, two other years",r,0.3,,1.65,,,nothing seen
+empty place,beside SN 2018evk,"its place, two other years",r,0.5,,1.26,,,nothing seen
+empty place,beside SN 2018avu,other side of the galaxy,g,0.3,0.6,1.11,,,nothing seen
+empty place,beside SN 2018cwx,other side of the galaxy,g,1.0,0.2,1.30,,,nothing seen
+empty place,beside SN 2018ect,other side of the galaxy,r,0.7,-0.1,1.19,,,nothing seen
+empty place,beside SN 2018cvh,other side of the galaxy,r,0.3,0.2,1.32,,,nothing seen
+empty place,beside SN 2018fav,"its place, two other years",z,0.9,,0.56,,,nothing seen
+empty place,beside SN 2018fgq,other side of the galaxy,g,0.4,-0.5,1.35,,,nothing seen
+empty place,beside SN 2018bft,"its place, two other years",i,-0.0,,1.76,,,nothing seen
+empty place,beside SN 2018jq,"its place, two other years",z,,,,,,can't tell
+empty place,beside SN 2018hh,"its place, two other years",z,-0.5,,1.18,,,nothing seen
+empty place,beside SN 2018fdz,other side of the galaxy,z,0.2,0.5,1.12,,,nothing seen
+empty place,beside SN 2018bxs,"its place, two other years",g,0.3,,1.23,,,nothing seen
+empty place,beside SN 2018egh,other side of the galaxy,g,0.2,0.6,1.50,,,nothing seen
+empty place,beside SN 2018cwx,"other side of the galaxy, two other years",g,-0.8,,1.50,,,nothing seen
+empty place,beside SN 2018bak,"its place, two other years",g,,,,,,can't tell
+empty place,beside SN 2018fcx,other side of the galaxy,r,-0.6,-0.5,1.55,,,nothing seen
+empty place,beside SN 2018kd,other side of the galaxy,z,0.1,1.1,1.54,,,nothing seen
+empty place,beside SN 2018dje,"other side of the galaxy, two other years",g,-0.1,,1.65,,,nothing seen
+empty place,beside SN 2018avu,"other side of the galaxy, two other years",g,0.4,,1.24,,,nothing seen
+empty place,beside SN 2018fel,"its place, two other years",z,-0.6,,1.80,,,nothing seen
+empty place,beside SN 2018coq,"its place, two other years",z,-0.7,,1.36,,,nothing seen
+empty place,beside SN 2018avu,"its place, two other years",g,-0.4,,1.29,,,nothing seen
+empty place,beside SN 2018fjx,"its place, two other years",r,,,,,,can't tell
+empty place,beside SN 2018egh,"other side of the galaxy, two other years",g,0.8,,1.64,,,nothing seen
+empty place,beside SN 2018cbz,other side of the galaxy,i,-0.2,1.0,1.50,,,nothing seen
+empty place,beside SN 2018auf,other side of the galaxy,r,0.5,0.7,1.53,,,nothing seen
+empty place,beside SN 2018ajg,other side of the galaxy,i,,,,,,can't tell
+empty place,beside SN 2018dje,other side of the galaxy,g,-0.0,-0.1,1.35,,,nothing seen
+empty place,beside SN 2018fdz,"its place, two other years",z,1.6,,1.26,,,nothing seen
+empty place,beside SN 2018eev,"its place, two other years",z,-0.7,,1.49,,,nothing seen
+empty place,beside SN 2018awj,other side of the galaxy,i,0.3,0.1,0.24,,,nothing seen
+empty place,beside SN 2018fav,other side of the galaxy,z,-0.6,-0.2,1.65,,,nothing seen
+empty place,beside SN 2018bhs,"other side of the galaxy, two other years",g,-0.1,,1.63,,,nothing seen
+empty place,beside SN 2018rz,"other side of the galaxy, two other years",z,,,,,,can't tell
+empty place,beside SN 2018km,"its place, two other years",z,-0.2,,1.52,,,nothing seen
+empty place,beside SN 2018elm,"its place, two other years",g,,,,,,can't tell
+empty place,beside SN 2018fav,"other side of the galaxy, two other years",z,1.2,,0.78,,,nothing seen
+empty place,beside SN 2018kd,"other side of the galaxy, two other years",z,0.8,,1.28,,,nothing seen
+empty place,beside SN 2018coq,other side of the galaxy,z,0.0,-0.1,1.48,,,nothing seen
+empty place,beside SN 2018evk,"other side of the galaxy, two other years",r,,,,,,can't tell
+empty place,beside SN 2018awi,"other side of the galaxy, two other years",g,0.8,,0.47,,,nothing seen
+empty place,beside SN 2018rz,"its place, two other years",z,0.1,,1.20,,,nothing seen
+empty place,beside SN 2018ect,"other side of the galaxy, two other years",r,-0.2,,1.76,,,nothing seen
+empty place,beside SN 2018evk,other side of the galaxy,r,,,,,,can't tell
+empty place,beside SN 2018fgq,"other side of the galaxy, two other years",g,-0.4,,1.35,,,nothing seen
+empty place,beside SN 2018fcx,"other side of the galaxy, two other years",r,-0.1,,1.21,,,nothing seen
+empty place,beside SN 2018deq,"its place, two other years",r,0.1,,0.47,,,nothing seen
+empty place,beside SN 2018agk,"other side of the galaxy, two other years",i,0.0,,1.26,,,nothing seen
+empty place,beside SN 2018egh,"its place, two other years",g,,,,,,can't tell
+empty place,beside SN 2018cvh,"other side of the galaxy, two other years",r,0.2,,1.11,,,nothing seen
+empty place,beside SN 2018coq,"other side of the galaxy, two other years",z,-0.3,,1.47,,,nothing seen
+empty place,beside SN 2018dje,"its place, two other years",g,0.2,,1.31,,,nothing seen
+empty place,beside SN 2018bhs,"its place, two other years",g,-0.1,,1.29,,,nothing seen
+empty place,beside SN 2018rz,other side of the galaxy,z,0.6,,0.10,,,can't tell
+empty place,beside SN 2018fdz,"other side of the galaxy, two other years",z,0.4,,1.14,,,nothing seen
+empty place,beside SN 2018kd,"its place, two other years",z,0.4,,1.33,,,nothing seen
+empty place,beside SN 2018ahq,"its place, two other years",i,-0.8,,1.65,,,nothing seen
+empty place,beside SN 2018agk,"its place, two other years",i,0.2,,0.78,,,nothing seen
+empty place,beside SN 2018fgq,"its place, two other years",g,-0.5,,1.79,,,nothing seen
+empty place,beside SN 2018fcx,"its place, two other years",r,-0.1,,0.92,,,nothing seen
+empty place,beside SN 2018cdg,"its place, two other years",g,,,,,,can't tell
+empty place,beside SN 2018msy,"its place, two other years",z,0.4,,0.86,,,nothing seen
+empty place,beside SN 2018awi,"its place, two other years",g,0.0,,1.17,,,nothing seen
+empty place,beside SN 2018awi,other side of the galaxy,g,0.1,0.3,1.48,,,nothing seen
+empty place,beside SN 2018awj,"its place, two other years",i,-0.1,,1.28,,,nothing seen
+empty place,beside SN 2018ajg,"other side of the galaxy, two other years",i,-0.7,,1.60,,,nothing seen
+empty place,beside SN 2018ahq,other side of the galaxy,i,0.2,-1.8,1.74,,,nothing seen
+empty place,beside SN 2018crk,"its place, two other years",r,-0.4,,1.52,,,nothing seen
+empty place,beside SN 2018bft,"other side of the galaxy, two other years",i,0.0,,1.28,,,nothing seen

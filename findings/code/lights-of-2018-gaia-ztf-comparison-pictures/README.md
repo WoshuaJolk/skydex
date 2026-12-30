@@ -9,7 +9,7 @@ Haden Wasserbaech, too, searched for such lights before us. Their table and ligh
 
 ## lights-298.csv: 298 lights
 
-No light is proven to be an exploding star: we know of no spectrum. What each one probably was stands in `kinds-298.csv`. The safe part are the lights with two or more days in `gaia_days_seen` and nothing in `caution`: 30 of the 120 that stand in none of the lists. Don't use ZTF19aapvbxd. Lights from Gaia's release are being added to the name service this month, so ask there again before you use a row.
+No light is proven to be an exploding star: we know of no spectrum. What each one probably was stands in `kinds-298.csv`. The safe part are the lights with two or more days in `gaia_days_seen` and nothing in `caution`: 30 of the 120 that stand in none of the lists. A photo of a third telescope shows 7 of these 30 and 9 others of the 120 (`third-telescope-74.csv`). Don't use ZTF19aapvbxd. Lights from Gaia's release are being added to the name service this month, so ask there again before you use a row.
 
 Gaia's numbers have 19 digits. A spreadsheet rounds them, so open that column as text.
 
@@ -80,6 +80,46 @@ All alerts at the 298 places that say "brighter", under either name: 42 at five 
 
 **How much the time says.** The share of Gaia's days that fit the comparison picture anyway is 33 in 100 for ZTF18acvwnxa, 43 for ZTF20aaxgioi, and 26 for ZTF20aaizeox and ZTF18adofatc. For the others of the twelve it is 14 or less.
 
+## third-telescope-74.csv: photos of the Dark Energy Camera
+
+The Dark Energy Camera is on a 4-meter telescope in Chile. For 74 of the 298 places its archive has a photo that can decide. For each light one photo was chosen from the list of nights, before any was opened: the first night from Gaia's first look on, up to 60 days after its last, for which there are two photos of other years in the same color. Red goes before i, green and z, and the longest exposure first. The photos of other years were taken at least 300 days away. We subtracted each from the chosen photo and measured what is left exactly at Gaia's place. The noise is the scatter at up to 24 places nearby that are as bright.
+
+**What was decided on the way.** The rule for the photo, the measurement and all marks were fixed first. The plan began with the 30 lights of the 120 that had a word, and a draw of 30 of the others. Before any of the others was measured we changed that to all 63 with a photo. If a photo of another year couldn't be used, the next one took its place, whether or not a light had been seen, and the place was measured again. That happened at 4 of the 74 places. One of the 47, ZTF18actbihl, was decided only that way. The chosen photo was never exchanged. Of the twelve we had expected to see 7, and we saw 4. By the plan the word "probably" could have become stronger if the light had been found at half of the places where it had to show. Of the twelve only one place was of that kind (ZTF20aaizeox, seen), so we left the word alone. One of the 27, ZTF18adbdnys, gave us the idea: it stands as a green dot in the Legacy Surveys' public color picture.
+
+| Column | Meaning |
+|---|---|
+| `answer` | `seen`: at least 5 times the noise against both photos of other years, at most 0.5 arcseconds from Gaia's place, and as sharp as a star. Everything else is `can't tell`. The third answer, `not there`, needed a photo so deep that even the faintest kind of exploding star would have stood out by a magnitude. That was possible at only 2 of the 74 places, and both lights were seen |
+| `photo_day`, `filter`, `archive_file` | Day (UTC), color and file name of the photo in NOIRLab's Astro Data Archive |
+| `days_after_gaias_last_look` | Days from Gaia's last sighting to the photo. Negative: the photo lies between the first and the last |
+| `magnitude`, `magnitude_second_measurement` | Brightness on the photo, ours and that of the second measurement without names. At 8 of 46 lights they differ by more than 0.3 |
+| `times_noise_1`, `times_noise_2` | How far the light stands above the noise, against each of the two photos of other years. Empty: couldn't be measured |
+| `arcsec_from_gaia` | Distance of the light from Gaia's place |
+| `deeper_than_gaia_mag` | By how many magnitudes a light could have been fainter than at Gaia's brightest look (`gaia_brightest_mag`) and still have reached 5 times the noise, against the worse of the two photos |
+| `other_year_1`, `other_year_2` | Days of the two photos of other years |
+| `other_years_times_noise` | These two held against each other, in both orders, the higher value. The highest is 4.9 at ZTF18abwsffm, on a photo of October 2014. Derek Gathright measured that place on 8 nights from August to November 2014 and found nothing |
+
+**What the comparison with known exploding stars says.** Of all measured places 47 of 74 show our light, and 26 of 40 a known exploding star. That the two shares are alike is partly luck. At 9 of the 14 known ones without an answer at least one measurement failed, mostly because too few places nearby were as bright as their galaxy. At 22 of our 27 both measurements worked, but the light stood out too little. Where both measurements worked it is 47 of 69 and 26 of 31. The known ones were also brighter: 19.0 in the middle at Gaia's brightest look, ours 19.8. At like depth the known ones would let us expect about 59 of the 69. Chance alone gives as few as 47 in about 5 of 100 cases. The gap lies in the shallow photos: some lights may have faded faster than the known ones, and some may not be real. These photos can't tell.
+
+So we rest on the deeper photos, a count made afterward. `deeper_than_gaia_mag` is the measure:
+
+| Photo reaches fainter than Gaia's brightest look by at least | Our lights seen | Known exploding stars seen |
+|---|--:|--:|
+| 1 magnitude | 43 of 51 | 21 of 23 |
+| 1.5 magnitudes | 37 of 41 | 18 of 20 |
+| 2 magnitudes | 32 of 33 | 16 of 18 |
+
+Where the line is drawn matters: ZTF18abmxbuz, the only one of the 51 with no sign of a light, lies at 1.93. ZTF20abmryuk, the 33rd, misses our rule narrowly (3.9 and 5.7 times the noise). Of the known ones SN 2018fav stands out clearly, but 0.55 and 0.60 arcseconds from its place, so our rule for the place costs real lights, too.
+
+**ZTF18acvwayv.** Red magnitude 18.43 on 15 May 2018 (second measurement 18.25) means an absolute magnitude of -16.6, about 310 million Suns. `kinds-298.csv` keeps the value of our rule, -15.4.
+
+**Two lights that Derek Gathright had before.** ZTF18acebmdd is light 19-8 and ZTF18abwsffm light 19-23 in the tables of [decam-archival-supernova-candidates-2](https://skydex.org/decam-archival-supernova-candidates-2), with brightness on more nights: 7 November 2018, and nothing on 13 and 20 nights from August 2014 to February 2018. They belong to the 459 lights of that table that Gathright doesn't count as candidates, because they were seen on two nights only. As far as we know nobody has looked at a photo of a later year: our own two for each of them are from October 2014.
+
+**Credit text of the archive.** This research draws upon DECam data as distributed by the Astro Data Archive at NSF NOIRLab. NOIRLab is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. This project used data obtained with the Dark Energy Camera (DECam), which was constructed by the Dark Energy Survey (DES) collaboration. Funding for the DES Projects has been provided by the US Department of Energy, the US National Science Foundation, the Ministry of Science and Education of Spain, the Science and Technology Facilities Council of the United Kingdom, the Higher Education Funding Council for England, the National Center for Supercomputing Applications at the University of Illinois at Urbana-Champaign, the Kavli Institute for Cosmological Physics at the University of Chicago, Center for Cosmology and Astro-Particle Physics at the Ohio State University, the Mitchell Institute for Fundamental Physics and Astronomy at Texas A&M University, Financiadora de Estudos e Projetos, Fundação Carlos Chagas Filho de Amparo à Pesquisa do Estado do Rio de Janeiro, Conselho Nacional de Desenvolvimento Científico e Tecnológico and the Ministério da Ciência, Tecnologia e Inovação, the Deutsche Forschungsgemeinschaft and the Collaborating Institutions in the Dark Energy Survey. The Collaborating Institutions are Argonne National Laboratory, the University of California at Santa Cruz, the University of Cambridge, Centro de Investigaciones Enérgeticas, Medioambientales y Tecnológicas–Madrid, the University of Chicago, University College London, the DES-Brazil Consortium, the University of Edinburgh, the Eidgenössische Technische Hochschule (ETH) Zürich, Fermi National Accelerator Laboratory, the University of Illinois at Urbana-Champaign, the Institut de Ciències de l’Espai (IEEC/CSIC), the Institut de Física d’Altes Energies, Lawrence Berkeley National Laboratory, the Ludwig-Maximilians Universität München and the associated Excellence Cluster Universe, the University of Michigan, NSF NOIRLab, the University of Nottingham, the Ohio State University, the OzDES Membership Consortium, the University of Pennsylvania, the University of Portsmouth, SLAC National Accelerator Laboratory, Stanford University, the University of Sussex, and Texas A&M University. Based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. IDs 2012B-0001, 2012B-9999, 2013A-0719, 2013A-9999, 2013B-0438, 2013B-0453, 2014A-0306, 2014B-0404, 2015A-0608, 2016A-0190, 2016A-0196, 2016B-0909, 2017A-0260, 2017A-0388, 2018A-0386, 2018A-0911, 2019A-0305, 2019A-0308, 2020A-0058, 2021A-0124, 2021A-0149, 2021A-0275, 2021B-0909, 2022A-373735, 2023A-932453, 2023B-735801, 2023B-809270, 2025A-587063, 2026A-625308), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. The lists of nights came from the Legacy Surveys (legacysurvey.org).
+
+## third-telescope-tests.csv: 130 rows
+
+The same steps at 40 known exploding stars of 2018 and at 90 empty places in their fields (100 were planned). An empty place is either the star's own place on two photos of other years, or the place on the other side of its galaxy. The first kind, and part of the second, rests on one subtraction only, 57 of the 79 in all. The columns are as above. `gaia_brightest_mag` is Gaia's brightest measurement of the known star.
+
 ## second-measurement-101.csv
 
 Another AI session got 101 places and a brightness for each (`mag_given`), not what stands there: 41 lights with a word, 20 "can't tell" drawn by lot, 40 places where nothing was seen. Eleven of the 41 turned out later to stand in Lang's lists. The session used the Legacy Surveys (release 9), Sloan and HyperLEDA and set a limit of its own, 1 in 100 random places. `second_word` and the columns behind it are its answers. Of 17 "can't tell" lights it tied seven to a galaxy, five of them less than a factor of three beyond our limit. We don't change their word.
@@ -146,12 +186,19 @@ The magnitude is `missing_mag`. The 398 reported lights and our 298 are counted 
 | Known exploding stars tied to a galaxy | at least 40 in 100 | 84 in 100 (240 of 287) |
 | Our distance is the published one | at least 90 in 100 | 203 of 206 |
 | Known exploding stars come out bright enough | at least 80 in 100 | 181 of 206 |
+| **Photos of a third telescope:** known exploding stars seen, of those with a decision (a mark that could hardly fail) | at least 80 in 100 | 26 of 26 |
+| The other way to pass the same mark: of all 40 | 28 | 26 |
+| Known exploding stars called "not there" (possible at only 4 of the 40, so it could hardly fail) | at most 1 | 0 |
+| Empty places seen | at most 2 in 100 | 0 of 79 |
+| Another AI session, pictures without names: our lights seen | at least 80 in 100 | 46 of 47 |
+| Pairs of pictures without a light, called one | at most 1 in 20 | 0 of 47 |
+| Its brightness within 0.3 magnitudes of ours | at least 80 in 100 | 38 of 46 (one more than needed) |
 | **Second measurement without names:** lights with a word tied to a galaxy | at least 80 in 100 | 33 of 35 |
 | Empty places tied to a galaxy | at most 2 | 0 of 37 |
 | The same distance | at least 90 in 100 | 18 of 18 |
 | "Probably an exploding star": a galaxy, a distance, bright enough | at least 12 of 15 | 15 of 15 |
 
-The marks for the first eight were set before we looked at the 298, those for the words before the words were given, and those for the second measurement after the words, but before the other session measured. The first try at single lights had four marks of its own and missed two (see `kinds-298.csv` above). The test cases for the words were fresh: none of them had been used in the first try.
+The marks for the first eight were set before we looked at the 298, those for the words before the words were given, and those for the second measurement after the words, but before the other session measured. The marks for the photos of the third telescope were set before any of them was opened, those for the pictures without names when we knew the first seven of the 47. The first try at single lights had four marks of its own and missed two (see `kinds-298.csv` above). The test cases for the words were fresh: none of them had been used in the first try.
 
 ## Lists
 
@@ -190,7 +237,7 @@ By our plan's own count 236 lights stood in no list. It leaves out the 62 in Men
 
 **Wasserbaech's page** says that 303 of its 338 clear cases stood in no list they checked. It gives a distance for 142 of all 443 lights, and most of these were as bright as exploding stars. Its table gives Gaia's number, too, for 29 of the 113 lights, but not the days.
 
-**Gaia only before the first or after the last photo** of the comparison picture: 34 of the 120, and 117 of the 398 reported lights.
+**Gaia only before the first or after the last photo** of the comparison picture: 34 of the 120, and 117 of the 398 reported lights. Among the twelve these are ZTF18aahueei, ZTF18aamswwc, ZTF18adofatc, ZTF18aaijamo and ZTF18aahxpil (19 to 29 days).
 
 **ZTF20aajxdme** lies 1 arcsecond from the middle of a glowing gas cloud in NGC 4939. Gaia saw it on one day.
 
