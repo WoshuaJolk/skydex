@@ -20,9 +20,9 @@ Gaia's Cepheids and RR Lyrae stars with a mean magnitude G brighter than 13, out
 
 ASAS J171844-4041.4 passed the rule. But the rule asks only for a second light, not for the kind of the star. Checked on 30 December 2026, after the look:
 
-- **Too faint.** Its parallax in Gaia DR4 is 2.13 mas, that of the equally bright star 2.3 arcseconds away is 2.27 mas and very sure (`gaia-list-entries.csv`). That is 440 to 470 parsecs, about 1,500 light-years. The absolute magnitude is then 3.8 to 3.9, or 3.3 to 3.4 with the half magnitude of dust that Gaia gives for the neighbor. An RR Lyrae star has about 0.6, so it would be 11 to 21 times as bright.
+- **Too faint.** Its parallax in Gaia DR4 is 2.13 mas, that of the equally bright star 2.3 arcseconds away is 2.27 mas and very sure (`gaia-list-entries.csv`). That is 440 to 470 parsecs, about 1,500 light-years. The absolute magnitude is then 3.8 to 3.9, or 3.3 to 3.4 with the half magnitude of dust that Gaia gives for the neighbor. An RR Lyrae star has about 0.6, so it would be 19 to 21 times as bright, or 11 to 13 times with that dust. If all red color of the star came from dust, it would still be 5 to 6 times.
 - **ASAS-SN's list** (VizieR II/366, Jayasinghe and others 2018 to 2020) calls it type EW, two stars that touch and eclipse each other, with a period of 0.4712 days and a probability of 0.72. That is exactly twice the 0.2356 days of the lists that call it an RR Lyrae star (ASAS, VSX, Gaia DR3).
-- **Gaia DR4** has it in its general class table with 0.84 for eclipsing pairs and 0.003 for RR Lyrae stars, and no longer in its table of RR Lyrae stars. It isn't in its table of eclipsing pairs either.
+- **Gaia DR4's** general class table names no best class for it. One of the programs behind the table gives 0.84 for eclipsing pairs and 0.003 for RR Lyrae stars. It is no longer in the table of RR Lyrae stars. It isn't in its table of eclipsing pairs either.
 - **The neighbor probably belongs to it.** Both have nearly the same parallax, motion and speed along our line of sight (-67 with an error of 9, and -56 km/s).
 
 Gaia's own light curve is too disturbed by the lights nearby to tell the two periods apart. The second light at 0.18 arcseconds is far outside such an eclipsing pair, so it would be a further star.

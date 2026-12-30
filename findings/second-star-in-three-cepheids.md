@@ -3,7 +3,7 @@ id: second-star-in-three-cepheids
 name: "Three Cepheids among 2,082 distance yardstick stars share their point of light with a second star"
 batch_count: 4
 short_description: "Three Cepheids are two lights in one. A fourth such star is probably not the RR Lyrae star it was taken for."
-claim: "In the small pictures of Gaia's fourth data release we looked for a second light inside 2,082 bright stars listed as Cepheids or RR Lyrae stars. Three Cepheids show one 0.25 to 0.33 arcseconds away: RW Camelopardalis, EF Tauri and V1077 Cygni. It makes them look 0.05 to 0.10 magnitudes too bright. A fourth star, ASAS J171844-4041.4, shows one at 0.18 arcseconds. But it is probably not an RR Lyrae star: it is more than ten times too faint for one, and the ASAS-SN survey lists it as an eclipsing pair. In all four the star's measured place is pulled toward the second light, roughly as strongly as the pictures predict, and a second measurement without names found the same four. RW Camelopardalis is a known double, and Gaia's own list has two entries for EF Tauri. For V1077 Cygni we found no sign of a second star in the lists we asked on 30 December 2026. We had forecast 30 to 40 such stars. Three is a lower limit, because only the 203 stars with a warning sign were looked at. Whether the lights belong together isn't shown."
+claim: "In the small pictures of Gaia's fourth data release we looked for a second light inside 2,082 bright stars listed as Cepheids or RR Lyrae stars. Three Cepheids show one 0.25 to 0.33 arcseconds away: RW Camelopardalis, EF Tauri and V1077 Cygni. It makes them look 0.05 to 0.10 magnitudes too bright. A fourth star, ASAS J171844-4041.4, shows one at 0.18 arcseconds. But it is probably not an RR Lyrae star: it is about 20 times too faint for one, still 5 times if all its red color came from dust, and the ASAS-SN survey lists it as an eclipsing pair. In all four the star's measured place is pulled toward the second light, roughly as strongly as the pictures predict, and a second measurement without names found the same four. RW Camelopardalis is a known double, and Gaia's own list has two entries for EF Tauri. For V1077 Cygni we found no sign of a second star in the lists we asked on 30 December 2026. We had forecast 30 to 40 such stars. Three is a lower limit, because only the 203 stars with a warning sign were looked at. Whether the lights belong together isn't shown."
 claim_type: measurement
 kind: pulsating stars with a second star
 uat:
@@ -85,7 +85,7 @@ known_check:
   - "Raymond Flanagan's lists of sliding RR Lyrae stars (Zenodo 25106609) and Cepheids (Zenodo 25108165)"
   - "Brandon Lang's public collection missed-explosions, its list of folders"
   - "379 tables of the catalog service VizieR, by place, for V1077 Cygni and ASAS J171844-4041.4; ASAS-SN's list of variable stars; titles of the papers on V1077 Cygni in SIMBAD's South African copy (April 2026); one web search for each of the two"
-  result: "V1077 Cygni: no sign of a second star in any of these. ASAS J171844-4041.4: none shows the light at 0.18 arcseconds, but ASAS-SN lists the star itself as an eclipsing pair (type EW, 0.4712 days, probability 0.72), and Gaia DR4 gives that class 0.84. RW Camelopardalis is a known double (Hipparcos, 1991: 0.30 arcseconds). EF Tauri has two entries in Gaia DR4's main table, 0.33 arcseconds apart, and we found no paper that says so."
+  result: "V1077 Cygni: no sign of a second star in any of these. ASAS J171844-4041.4: none shows the light at 0.18 arcseconds, but ASAS-SN lists the star itself as an eclipsing pair (type EW, 0.4712 days, probability 0.72), and one of the programs behind Gaia DR4's class table gives that class 0.84 (the table names no best class for this star). RW Camelopardalis is a known double (Hipparcos, 1991: 0.30 arcseconds). EF Tauri has two entries in Gaia DR4's main table, 0.33 arcseconds apart, and we found no paper that says so."
 reported_to: "not yet"
 ---
 
@@ -110,7 +110,7 @@ RW Camelopardalis was a known double, and Gaia's own list has two entries for EF
 
 ## The fourth star
 
-At its distance, about 1,500 light-years, ASAS J171844-4041.4 is more than ten times too faint for an RR Lyrae star. The ASAS-SN survey takes it for two stars that eclipse each other, with exactly twice the period. Gaia's fourth release no longer lists it as an RR Lyrae star. The second light stands far outside such a pair.
+At its distance, about 1,500 light-years, ASAS J171844-4041.4 is about 20 times too faint for an RR Lyrae star. Dust in front would explain a part of that: with as much dust as Gaia gives for its neighbor it is 11 to 13 times, and even if all its red color came from dust, 5 to 6 times. The ASAS-SN survey takes it for two stars that eclipse each other, with exactly twice the period. Gaia's fourth release no longer lists it as an RR Lyrae star. The second light stands far outside such a pair.
 
 ## Why so few?
 
