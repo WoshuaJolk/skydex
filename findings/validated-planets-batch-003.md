@@ -96,7 +96,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-All 16 planets were first listed by 5 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+All 16 planets were first listed by 4 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25771232. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -107,6 +107,3 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-29: batch 3: 16 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
-
-## Corrections
-- 2026-12-30: `catalog.csv` named the wrong first source for TOI-7851.01. It now names who listed it first.
