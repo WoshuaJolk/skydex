@@ -1,0 +1,29 @@
+{
+  "id": "ucac4-805-020623-quadruple-candidate",
+  "source_id": "1076692848785487104",
+  "b_source_id": "1076692883146065024",
+  "verdict": "SURVIVES_FOR_DRAFT_SKYDEX",
+  "owed_checks": [],
+  "distance_pc": 160.46,
+  "primary_orbit": {
+    "period_days": 4258.0,
+    "e": 0.26,
+    "a0_mas": 3.34,
+    "inc_deg": 58.1,
+    "dbic_vs_single_or_jerk": 381.16,
+    "m_ac_msun": 0.1451
+  },
+  "inner_sb1": {
+    "period_days": 4.25881,
+    "k1_kms": 46.63,
+    "a0_mas": 0.1123,
+    "m_ab_msun": 0.428
+  },
+  "outer_binding": {
+    "sep_arcsec": 2.13,
+    "sep_au": 342.1,
+    "dv_tan_kms": 1.68,
+    "v_esc_kms": 3.13,
+    "chance_alignment_expected": 4.21e-08
+  }
+}
