@@ -1,0 +1,6 @@
+gaia_dr4_id,ztf_id,ra_deg,dec_deg,constellation,G,BP_RP,normal_r,gone_from,gone_until,light_left_percent,infrared,likely_cause
+2027448864086237312,ZTF20abxritj,300.143552,27.539793,Vulpecula,19.47,3.09,19.78,2021-02,2022-06,2 +- 2,"lost 69 +- 10 percent at 3.4 micron in October 2021, 30 +- 7 in April 2021, 26 +- 7 in April 2022",disc or dust cloud around an unseen companion
+457028122803996160,ZTF22aaaqkul,33.396211,56.538636,Perseus,19.80,2.33,19.91,2022-02,2023-06,-5 +- 1.5,"lost 10 to 20 percent at 3.4 micron, nothing at 4.6 micron",cloud of ordinary small dust around an unseen companion
+2953460752455463296,ZTF19abxwdfh,100.34481,-12.00863,Canis Major,18.98,2.86,19.46,2019-05,2019-11,3 +- 4,lost 86 +- 4 percent at 3.4 micron,large dust grains around an unseen companion
+2020753392332834816,ZTF19aatujcj,296.58119,24.513088,Vulpecula,19.89,3.13,20.28,2019-04,2019-05,under 5,"shone 2.6 times brighter than normal at 4.6 micron in April 2019, and also glowed in October 2016",young star hiding behind dust it threw out
+375404197783072128,ZTF19abixijb,12.290093,42.555079,Andromeda,20.32,1.27,20.16,2020-11,2021-11,-8 +- 3,lost most of its light at 3.4 micron (rough measurement),"open; if in M31, a supergiant"
