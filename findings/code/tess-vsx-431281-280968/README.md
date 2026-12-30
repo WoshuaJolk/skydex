@@ -1,0 +1,32 @@
+# Two stellar periods measured with TESS
+
+David Hodge, 2026-12-30 UTC. Both stars were known to vary. This is a reanalysis with Skyhunt and OpenAI Codex.
+
+## Repeat the fits
+
+Use Python 3, NumPy and SciPy. Run `python3 -B verify.py` in this directory.
+The fit uses the 7,097 unbinned samples in the 20 accepted eclipse windows. An independent fit to their local centers tests sensitivity to how the events are weighted. The second test scans the rotation data binned at 30 minutes and withholds consecutive fifths in turn. The published comparison in periods.csv used native cadence. The binned and native answers need not agree in their last digits.
+
+- catalog.csv identifies both stars. Positions are ICRS at Gaia epoch 2017.5. Read source identifiers as strings.
+- events.csv gives the event, timing, template depth and position of the missing light. Positive offsets point east and north of TIC 463343422. Cycle zero contains the reference primary and the next secondary. The noise estimate in electrons per second is 1.4826 times the median absolute deviation of consecutive flux differences, divided by the square root of two.
+- windows.csv gives BTJD (BJD on TDB minus 2457000) and the fitted stellar count rate minus each window's median. These rates are differences, so an absolute source magnitude or fractional eclipse depth cannot be inferred from this table.
+- phase.csv contains 320 median bins of all 58,199 good TESS cadences at the primary ephemeris. Phase runs from −0.125 to 0.875. The display alone uses a baseline interpolated from a running median spanning about 1.6 days, excluding ±11 hours around each eclipse. The outlying wing of a partially covered eclipse can affect a bin.
+- ground.csv gives offsets in magnitudes from the median more than ten hours from either predicted center, by passband. Positive values mean fainter. Treat ASAS-SN V HJD and BGDS DR2 r, i, z MJD as UTC and convert to BJD TDB. No fit of the timing to these points.
+- rotation.csv gives median changes in aperture rate relative to the sector median, with mean time and count in each 30-minute bin. The archive TESSCut time field is adequate for this broad modulation. The aperture includes pixel centers within 1.8 pixels of TIC 138798618. The sky is the frame median beyond 4.2 pixels.
+- periods.csv compares the 2.773 and 0.7337 day models at native cadence. R² is the fraction of squared residuals about a constant removed by one sine and cosine at the stated period. A separate search refines the strongest peak between 0.07 and 3.5 cycles per day. RMS is the square root of the average of the five test mean squared errors. For each block the rest of that sector is the training set. Tests share data. The final column excludes all S109 measurements, including the column-corrected series. The latter subtracts the median of the outer two rows at either edge per column. SAP and PDCSAP are from SPOC. Numbers following each sky method give the aperture radius in pixels.
+- seasons.csv compares the same periods in June–May seasons. ZTF g uses catflags zero, separate field means, at least 24 points and no weighting. The Gaia DR4 G comparison uses at least 10 visits. All its samples fail a stricter quality screen, so only the ZTF comparison is used as a ground-based check.
+
+## Reconstruct the extractions
+
+Obtain 11 by 11 pixel TESS full-frame cutouts using [MAST TESSCut](https://mast.stsci.edu/tesscut/) for (153.633153, −55.402237) in sectors 9, 10, 36, 37, 63, 64, 90, 99, 111 and (74.32218, −6.36626) in sectors 5, 32, 98, 109, 110. Retain quality zero with finite TIME and finite flux throughout the stamp. Use proper motions (−5.669, +3.368) and (+24.105, −96.682) mas/yr in east and north respectively. For the second target the aperture center uses the TIC solution propagated from J2000 (74.32205091, −6.36572597) with (+24.175, −96.785) mas/yr. Use finite quality-zero 2-minute SPOC light curves for the SAP checks in S5, S32, S98 and the excluded S109.
+
+For TIC 463343422 replace TIMECORR with the geometric delay toward the target using TESS barycentric vectors from [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) at three-hour intervals with cubic Hermite interpolation. Fit an interpolated TESS pixel response and a sky plane within 3.7 pixels. Estimate scatter per pixel from first differences, flooring it at 45% of the median. Select ±16 hours around BTJD 3053.993 and 3059.59 plus integer multiples of 21.199 days. Require at least two points and one hour of samples in each of the central ±3.8 hours, earlier than −7 and later than +7 hours. Two partial windows fail. Use exposure-averaged trapezoids of independent shape, one shared period and an intercept, slope and depth per eclipse. Refit each center separately at fixed shapes for the second check. The data determine approximate widths, not precise contact times. Phase II is the separation of the two reference times divided by the period.
+
+For the source check fit a constant, slope and the negative eclipse template per pixel. Locate a free pixel response plus sky plane in that image, within a fitting radius of 3.5 pixels. Stellar crowding, variable background, undersampling and response model errors limit the astrometry. The offset measurements in events.csv are outputs of that step. The script does not redownload images or reconstruct the position, sky or time corrections.
+
+## Observations and credit
+
+- NASA TESS (Ricker et al. 2014), SPOC, STScI MAST and TESSCut. TESS receives funding from the NASA Explorer Program. Data were obtained from MAST at STScI.
+- [Hackstein et al. 2015](https://ui.adsabs.harvard.edu/abs/2015AN....336..590H/abstract), [ASAS-SN](https://asas-sn.osu.edu/variables/7405db0b-d06f-5d62-9929-15530df81efc) (Kochanek et al. 2017), and [BGDS DR2](https://dc.g-vo.org/tableinfo/bgds2.lc_all) (Blex et al. 2026).
+- [Kiraga 2012](https://acta.astrouw.edu.pl/Vol62/n1/a_62_1_4.html) and [machine-readable table](https://acta.astrouw.edu.pl/acta/2012/kir_67/catalog.dat), row 045717-0621.6. The daily alias follows from 1/(1/0.7337 − 1/0.9972696) ≈ 2.776 days.
+- [ESA Gaia and DPAC](https://gea.esac.esa.int/archive/), Gaia DR3 eclipsing binaries and DR4 variability, AAVSO International Variable Star Index, CDS VizieR and SIMBAD, [ZTF public light curves at IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html) around (74.32218, −6.36626) within 0.00225 degrees. The tables here contain derived measurements and no sky images.

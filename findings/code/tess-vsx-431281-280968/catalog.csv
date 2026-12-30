@@ -1,0 +1,3 @@
+tic,vsx,name,gaia_dr4,ra_deg,dec_deg,ref_epoch,interpretation,period_d,primary_bjd_tdb,phase_2,prior
+463343422,431281,GDS_J1014319-552408,5355183241504224000,153.6331533,-55.4022367,2017.5,eclipsing binary,21.199533,2460053.943811,0.264171,Hackstein et al. 2015
+138798618,280968,ASAS J045717-0621.6,3187406182253440384,74.3221691,-6.3661964,2017.5,rotational modulation (approximate),2.77,,,Kiraga 2012
