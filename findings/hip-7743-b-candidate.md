@@ -85,9 +85,9 @@ viewer_data:
           - [2025.724, 19.3, 4.9]
 
 reproduce:
-  command: null
+  command: "pip install -r requirements.txt && ./run_all.sh"
   files: []
-  repo: null
+  repo: https://github.com/ohrwas/hip-7743-b/tree/eac700571a0e35b0d7c8639b23132f2154e8a2e4
   data_inputs: "HARPS-RVBank v2 (GJ65.2), public HARPS products in the ESO archive, and ESA Gaia DR4 epoch astrometry for source 4954335455582406528"
 
 credit:
@@ -131,3 +131,4 @@ One team ran every fit, so this is not independent confirmation. The mass assume
 
 ## Corrections
 - 2026-12-29: Removed the plain-language summary. No results changed.
+- 2026-12-30: Added a link to the analysis code. No results changed.
