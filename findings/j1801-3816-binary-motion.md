@@ -46,7 +46,7 @@ credit:
 data:
   survey: Gaia, LAMOST and ZTF
   release: Gaia DR4, LAMOST DR12 v2.0 and single exposures from SEDR5, ZTF public light curves from IRSA
-  usage_rules: Selected measurements and derived line profiles with archive links and credits in README.md
+  usage_rules: Selected measurements with archive links and credits in README.md
 known_check:
   date: '2026-12-30'
   sources:
@@ -57,7 +57,7 @@ known_check:
 reported_to: not yet
 reproduce:
   command: python3 findings/code/j1801-3816-binary-motion/check.py
-  data_inputs: Offline with NumPy, SciPy and Astropy. Run balmer.py for the spectra and plot.py with Matplotlib to draw the figure.
+  data_inputs: Offline with NumPy, SciPy and Astropy. Run plot.py with Matplotlib to draw the figure.
   files:
   - path: findings/code/j1801-3816-binary-motion/README.md
     label: Source queries, coordinates, assumptions and sensitivity tests
@@ -68,13 +68,7 @@ reproduce:
   - path: findings/code/j1801-3816-binary-motion/ztf_r.csv
     label: ZTF r photometry before quality cuts
   - path: findings/code/j1801-3816-binary-motion/exposures.csv
-    label: Three exposures, catalogue velocities and line fits
-  - path: findings/code/j1801-3816-binary-motion/windows.csv
-    label: Normalized hydrogen line profiles for all three exposures
-  - path: findings/code/j1801-3816-binary-motion/balmer.py
-    label: Four-line fit with and without outlier rejection
-  - path: findings/code/j1801-3816-binary-motion/balmer.csv
-    label: Individual and joint line measurements at three window widths
+    label: Exposure times and catalogue velocities
   - path: findings/code/j1801-3816-binary-motion/plot.py
     label: Rebuild the light curve and Galactic speed figure
 ---
@@ -89,7 +83,7 @@ How fast does a pair of stars travel together when each star also races around t
 
 ## Methods
 
-I used Gaia DR4 positions and motions to calculate the speed relative to the Galactic centre for every possible radial velocity of the pair. I varied the parallax and both components of proper motion together in 100,000 trials. I also fitted the known cycle to 1,427 ZTF red measurements and measured four hydrogen lines in each of three LAMOST exposures.
+I used Gaia DR4 positions and motions to calculate the speed relative to the Galactic centre for every possible radial velocity of the pair. I varied the parallax and both components of proper motion together in 100,000 trials. I also fitted the known cycle to 1,427 ZTF red measurements and used the fit to estimate the phase of each LAMOST exposure.
 
 ## Results
 
@@ -101,14 +95,18 @@ At the distance of 4.31 kpc from the corrected parallax, the pair moves across o
 | Gaia DR4 corrected parallax | 4.31 | 312.5 |
 | Gaia photometric estimate | 4.35 | 316 |
 
-The ZTF fit gives a cycle of 493.22829 minutes. All three exposures on 2013 May 20 fall near the same peak in orbital speed along our line of sight.
+The ZTF fit gives a cycle of 493.22829 minutes. All three exposures on 2013 May 20 sampled the same side of the orbit.
 
-| Exposure | Estimated phase | Catalogue (km/s) | Hydrogen lines (km/s) |
-|---|---:|---:|---:|
-| 1 | 0.231 | −519 ± 16 | −496 ± 19 |
-| 2 | 0.294 | −506 ± 15 | −491 ± 19 |
-| 3 | 0.366 | −445 ± 25 | −463 ± 29 |
+| Exposure | Estimated phase | Catalogue (km/s) |
+|---|---:|---:|
+| 1 | 0.231 | −519 ± 16 |
+| 2 | 0.294 | −506 ± 15 |
+| 3 | 0.366 | −445 ± 25 |
 
 ## Discussion
 
-The hydrogen lines confirm a large blueshift, but the apparent change over the night depends on how the lines are measured. Gaia flags its own radial velocity as invalid. Spectra near the opposite orbital phase would help separate the motion of the pair from the motion of its stars.
+The apparent change in velocity over one night depends on the measurement method. Gaia flags its own radial velocity as invalid. The speed bound uses neither spectroscopic velocity. Observations near the opposite phase could help measure the systemic velocity.
+
+## Corrections
+
+2026-12-30. The speed bound and phase test are unchanged. The table now lists catalogue velocities only.

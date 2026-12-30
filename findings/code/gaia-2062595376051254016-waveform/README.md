@@ -11,10 +11,10 @@ The two cycles repeat the same measurements. Phase zero is the first retained Ga
 ZTF g and r points show inverse-variance means in 18 phase bins. Bars give formal errors. Both ZTF panels use HJD 2459000 as their origin. The Gaia plot uses a separate origin.
 
 ### Measurement notes
-Gaia G uses TCB archive days, positive transit fluxes converted to mmag above the median and a half-median error floor. ZTF uses HJD minus 2459000, median minus magnitude in mmag, zero catflags, one point per exposure, errors below 0.18 mag plus a 10 mmag floor in quadrature and clipping beyond the larger of 200 mmag and seven scaled MADs. We used the most populated nearby g and r light curves (729111400058714, 729211400066108). Time origins are separate. The figure compares shapes. The separate timing check below uses a common time coordinate.
+Gaia G uses TCB archive days, positive transit fluxes converted to mmag above the median and a half-median error floor. ZTF uses HJD minus 2459000, median minus magnitude in mmag, zero catflags, one point per exposure, errors below 0.18 mag plus a 10 mmag floor in quadrature and clipping beyond the larger of 200 mmag and seven scaled MADs. We used the most populated nearby g and r light curves (729111400058714, 729211400066108). Time origins are separate. The figure compares shapes.
 
 ### Data and credit
 Xinghang Yu, Tianjin University. This work uses data from [ESA Gaia / DPAC](https://gaia.aip.de/files/cms/data/gdr4/) and [ZTF at Palomar via NASA/IPAC IRSA](https://irsa.ipac.caltech.edu/Missions/ztf.html).
 
 
-Run `python clock_check.py` with NumPy, pandas, SciPy and Astropy in this directory. This script uses measurements.csv and the selected IRSA rows in ztf_positions.csv. It prints the unadjusted and adjusted offsets, a fit using ZTF alone, and separate weighted period searches for each band. Phases refer to JD 2459000. The UTC interpretation of ZTF HJD is an assumption.
+Run `python clock_check.py` with NumPy, pandas, SciPy and Astropy in this directory. This script uses measurements.csv and the selected IRSA rows in ztf_positions.csv. It reports sky offsets, an independent weighted period search in each band and the rising fraction of each fitted waveform. For the period searches, Gaia TCB is converted to TDB and ZTF HJD is assumed to be UTC with a solar displacement correction. Compare the shapes using separate phase origins.

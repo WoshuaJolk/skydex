@@ -7,7 +7,6 @@ from astropy.coordinates import SkyCoord, EarthLocation
 from astropy.time import Time
 from astropy.utils import iers
 from scipy.optimize import minimize_scalar
-from scipy.stats import chi2
 
 HERE = Path(__file__).resolve().parent
 iers.conf.auto_download = False
@@ -92,11 +91,6 @@ def phases(freq,zero):
 
 data = np.genfromtxt(HERE/'exposures.csv',delimiter=',',names=True)
 duration = data['exptime_s']
-def scenario(phase,freq,k):
-    shift = -k*np.sin(2*np.pi*phase)*np.sinc(duration*freq/86400)
-    gamma = np.average(data['sexprv_rv']-shift,weights=data['sexprv_rverr']**-2)
-    return gamma,speed(dist,gamma)
-
 if __name__=='__main__':
     print('corrected parallax, distance, optimum RV, speed minimum',par,dist,optimum,speed(dist,optimum))
     propagate()
@@ -106,12 +100,5 @@ if __name__=='__main__':
     print('ZTF r and Gaia phases',zphase,gphase)
     assert len(y)==1427 and abs(1440/f-493.22829)<.0001
     assert abs(speed(dist,optimum)-312.5)<.1
-    for key,err in [('sexprv_rv','sexprv_rverr'),('balmer_rv','fit_scale')]:
-        v, e = data[key],data[err]
-        avg = np.average(v,weights=e**-2)
-        chi = np.sum(((v-avg)/e)**2)
-        print(key,'constant RV fit, chi2, p(df=2)',avg,chi,chi2.sf(chi,2))
-    for k in [0,100,200,250]:
-        print('K, gamma, Galactocentric speed',k,*scenario(zphase,f,k))
     for d in [4.13543945,col('distance_gspphot')/1000,dist,1/col('parallax')]:
-        print('distance, minimum speed, speed at -488.81', d,speed(d,optimum),speed(d,-488.81))
+        print('distance, minimum speed', d,speed(d,optimum))

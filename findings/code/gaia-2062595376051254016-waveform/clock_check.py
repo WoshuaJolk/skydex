@@ -1,8 +1,4 @@
-"""Compare timings at one local frequency. Run with Python, numpy, scipy, pandas and astropy.
-Gaia times are TCB. Treat IRSA HJD as UTC and approximate BJD_TDB
-by adding the projected barycentric position of the Sun in light seconds.
-Do not interpret the remaining differences as physical delays.
-"""
+"""Check position, period and rise fraction in each band separately."""
 from pathlib import Path
 import numpy as np,pandas as pd
 from astropy.time import Time
@@ -22,7 +18,7 @@ def fit(t,y,e,f):
  z=np.linalg.lstsq(x/e[:,None],y/e,rcond=None)[0]
  grid=2*np.pi*np.arange(5000)/5000
  model=z[1]*np.cos(grid)+z[2]*np.sin(grid)+z[3]*np.cos(2*grid)+z[4]*np.sin(2*grid)
- return np.sum(((y-x@z)/e)**2),np.arctan2(z[2],z[1])/2/np.pi%1,np.argmax(model)/5000,((np.argmax(model)-np.argmin(model))/5000)%1,np.ptp(model)
+ return ((np.argmax(model)-np.argmin(model))/5000)%1,np.ptp(model)
 D=[]
 for b,oid in zip(['G','g','r'],['','729111400058714','729211400066108']):
  q=data[data.band==b]
@@ -44,16 +40,6 @@ for b,oid in zip(['G','g','r'],['','729111400058714','729211400066108']):
  ls=LombScargle(raw,y,e)
  print('power rounded vs full',ls.power(86400/494.59),ls.power(174.689978))
  D.append((t,y,e,raw))
-def joint(indices,adjust):
- def cost(v):
-  return sum(fit(t if adjust else raw,y,e,174.69+v*1e-6)[0] for i,(t,y,e,raw) in enumerate(D) if i in indices)
- v=minimize_scalar(cost,bounds=(-85,85),method='bounded')
- f=174.69+v.x*1e-6
- s=np.array([fit(t if adjust else raw,y,e,f) for t,y,e,raw in D])
- print("Rows G g r. Fundamental maximum, waveform maximum, rise fraction and range.")
- print("Gaia fitted maximum near BJD 2459000",2459000+s[0,2]/f)
- print('joint' ,indices,adjust,86400/f,s[:,1:].round(5),'G-g seconds',((s[0,1:3]-s[1,1:3]+.5)%1-.5)*86400/f)
-joint([0,1,2],False);joint([0,1,2],True);joint([1,2],True)
 # Independent searches of each time-corrected series between 2 and 60 minutes.
 # Refine the highest sampled peak in each chunk, then compare exact powers.
 for band,(t,y,e,raw) in zip("Ggr",D):
@@ -69,4 +55,4 @@ for band,(t,y,e,raw) in zip("Ggr",D):
                        method="bounded",options={"xatol":1e-12})
   peaks.append((-best.fun,center+best.x))
  power,f=max(peaks)
- print(band,len(t),"peak seconds",86400/f,"power",power)
+ print(band,len(t),"peak seconds",86400/f,"power",power,"rise fraction and range",fit(t,y,e,f))

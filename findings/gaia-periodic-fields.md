@@ -81,8 +81,6 @@ reproduce:
     label: Check weighted powers in the full series and both halves
   - path: findings/code/gaia-periodic-fields/comparisons.csv
     label: Prior measurements and search peaks for comparison
-  - path: findings/code/gaia-periodic-fields/wdj0008_colours.py
-    label: Colour check using Wasserbaech’s table. Run with Python 3 in a SkyDex checkout.
 data:
   survey: Gaia and ZTF
   release: Gaia DR4 and ZTF
@@ -101,8 +99,6 @@ Two stars brighten and fade by more than a tenth of a magnitude in less than an 
 
 ## Results
 **WDJ000844.56−254142.62 (Gaia DR4 2335510753509244032)** varies every 36.4591 minutes in Gaia. ZTF alone favours other periods. In [a follow-up to this entry](https://skydex.org/gaia-periodic-fields#followup-wdj0008-2541-not-a-blap), Haden Wasserbaech recovered 36.4592 minutes by combining ZTF, Pan-STARRS, SkyMapper and DECam without Gaia. His comparison of ultraviolet and optical colours puts the star above about 60,000 K, well above the usual range for a blue large-amplitude pulsator. What drives the cycle remains open.
-
-**Does one survey drive the temperature result?** I repeated the colour fits using [Wasserbaech’s published photometry and models](https://github.com/macrogrants/skydex/blob/main/findings/followups/gaia-periodic-fields/code/wdj0008-2541-not-a-blap/colours.csv), leaving out GALEX, SkyMapper or Pan-STARRS in turn. Even without GALEX and assuming no reddening, the eight optical bands favour a hotter star. For the hydrogen atmosphere at log g = 7, the fit statistic χ² falls from 50.12 at 35,000 K to 3.13 at the upper grid edge of 150,000 K. That edge does not give a precise temperature. The [recalculation](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-periodic-fields/wdj0008_colours.py) uses the same observations and fits one brightness offset per model.
 
 **Gaia DR4 5915465191299488000** varies every 56.50 minutes. Its smooth wave still makes it a candidate for a spectroscopic test of the blue pulsator interpretation.
 
@@ -160,4 +156,6 @@ The [scan-angle screen](https://gea.esac.esa.int/archive/documentation/GDR4/Data
 
 2026-12-27. Identified the periods used in earlier TESS tests, corrected the green ZTF peak in the catalogue and added Gaia catalogue and scan checks. Removed 5 previously reported periods from the target list and count. The original measurements remain available as comparisons in the supporting data.
 
-2026-12-27. Updated the interpretation of WDJ0008−2541 after Wasserbaech’s follow-up and added a check that omits each survey in turn. The sample and periods are unchanged.
+2026-12-27. Updated the interpretation of WDJ0008−2541 after Wasserbaech’s follow-up. The sample and periods are unchanged.
+
+2026-12-30. The colour constraint is attributed to the linked follow-up. This report focuses on the period measurements.

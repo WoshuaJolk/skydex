@@ -4,7 +4,7 @@ Xinghang Yu, Tianjin University. The variable and its period were previously kno
 
 ## Offline reproduction
 
-From this directory run `python check.py`, `python balmer.py` and optionally `python plot.py`. Install NumPy, SciPy, Astropy and Matplotlib. The tests use the attached tables without network access. Small timing differences can arise from the local astrometry tables in Astropy.
+From this directory run `python check.py` and optionally `python plot.py`. Install NumPy, SciPy, Astropy and Matplotlib. The tests use the attached tables without network access. Small timing differences can arise from the local astrometry tables in Astropy.
 
 ## Sky motion
 
@@ -12,7 +12,7 @@ The [ESA Gaia Archive](https://gea.esac.esa.int/archive/) query key is source_id
 
 Let n point to the star. Let t be the transverse velocity from the corrected distance and proper motion. Adopt a solar velocity of (12.9, 245.6, 7.78) km/s toward the Galactic centre, Galactic rotation and the north Galactic pole, as in [the earlier orbit tests](https://skydex.org/two-variable-orbit-tests). The pair's Galactic velocity is t + v_sun + gamma n, where gamma is the unknown heliocentric systemic radial velocity. The minimum norm occurs at gamma = −n dot v_sun = −208.25 km/s. That minimizing value is a mathematical device. It does not measure gamma. The 312.5 km/s minimum is conditional on this distance and reference frame.
 
-The parallax and proper motion draws use the three Gaia correlations, Gaussian errors and a fixed tentative correction. The range excludes zero point model errors, photocentre bias and uncertainty in the Sun's velocity. As a sensitivity check, combining the raw inverse parallax with the DR12 spectrum as if it measured gamma gives 522 km/s. Correcting only the parallax gives 420 km/s. Neither estimate resolves the orbital motion. The [RVS quality flags](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_all--source_catalogues/ssec_dm_all_source_rvs.html) include bits 0 and 26. Gaia's invalid −409 km/s value is excluded.
+The parallax and proper motion draws use the three Gaia correlations, Gaussian errors and a fixed tentative correction. The range excludes zero point model errors, photocentre bias and uncertainty in the Sun's velocity. The [RVS quality flags](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_all--source_catalogues/ssec_dm_all_source_rvs.html) include bits 0 and 26. Gaia's invalid −409 km/s value is excluded.
 
 ## Ephemeris and spectroscopy
 
@@ -20,9 +20,7 @@ The public [ZTF light curve at IRSA](https://irsa.ipac.caltech.edu/cgi-bin/ZTF/n
 
 [LAMOST DR12 v2.0](https://www.lamost.org/dr12/v2.0/spectrum/view?obsid=154311158) and [SEDR5](https://nadc.china-vo.org/data/data/sedr5/f) share observation 154311158. The pointing matches to 0.16 arcsec. The SEDR5 file is 20130520_HD180353N355813M_11_158.fit. MJM is the beginning of the exposure in Beijing minutes since local MJD zero. The midpoint times are approximate. See [single-exposure reduction](https://doi.org/10.1088/1674-4527/21/10/249). The first four columns of exposures.csv are the SEDR5 catalogue fields. Exposure durations are seconds. Velocities and formal errors are km/s.
 
-For each of H alpha through H delta use heliocentric vacuum wavelengths from 10 to the power LOGLAM and discard masked pixels or nonpositive inverse variance. In windows.csv the coordinate is wavelength minus the laboratory wavelength in angstroms. Divide flux by the median at 0.78 to 1 times the half-width on both sides. Multiply that scale by the square root of inverse variance capped at twice its median. The joint fit uses ±40 angstroms and a separate continuum, depth, width and Gaussian/Lorentzian mix for each line. The third exposure has a large spike near 4860.47 angstroms. Run balmer.py to compare the fit before and after removing positive excursions above 1.6 times the normalization. Additional widths in balmer.csv show sensitivity to the window choice. Formal fit errors do not include blended components.
-
-Both analyses use the same exposures. Constant-velocity chi squared is 6.22 for the catalogue and 0.94 for the clipped line fits with two degrees of freedom. The illustrative orbital term is −K sin(2 pi phase), averaged across each exposure. K of 100 or 200 km/s gives fitted gamma near −407 or −314 km/s, respectively. These examples assume a circular orbit with the light dominated by one component. Neither is a measured orbit.
+The three catalogue velocities sample only one side of the orbit. Their differences are sensitive to the extraction procedure. The minimization uses only astrometry and the adopted reference frame.
 
 ## Provenance and scope
 

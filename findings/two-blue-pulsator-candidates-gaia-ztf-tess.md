@@ -1,7 +1,7 @@
 ---
 id: two-blue-pulsator-candidates-gaia-ztf-tess
 name: 2 blue pulsator candidates with a 55-minute pulse and three shorter cycles
-short_description: Eight ZTF seasons show a shift in pulse timing in one star and a switch in the strongest cycle in the other.
+short_description: TESS sees a sharp pulse every 55 minutes in one star. Both ZTF colours recover three close periods in the other field.
 claim: We recover a 55.18165-minute signal in Gaia DR4 4291239234350458624. In Gaia DR4 1617269522992413696, separate
   searches of ZTF g and r recover 36.7653, 38.4361 and 40.8240 minutes.
 claim_type: candidate sample
@@ -30,12 +30,6 @@ summary_rows:
 - label: B   TESS sectors 48 and 76
   value: 38.423 and 38.439 min
   dim: Both favour the middle period. Sector 50 does not recover it.
-- label: A   Pulse timing
-  value: Early, then late, then early
-  dim: Both ZTF bands show shifts relative to a fixed 55.18165-minute cycle.
-- label: B   Stronger cycle since 2021
-  value: 38.44 min
-  dim: It exceeds the 36.77-minute signal in both filters in all five later seasons.
 viewer: data-plot
 images:
   fov_arcsec: 60
@@ -46,10 +40,6 @@ images:
 reproduce:
   command: python3 findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/check.py
   files:
-  - path: findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/seasons.csv
-    label: Eight years of pulse arrival times, amplitudes and fit errors in ZTF g and r
-  - path: findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/seasons.py
-    label: Refit each year and redraw the timing and amplitude figure
   - path: findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/check.py
     label: Search each light curve and recover the three signals separately
   - path: findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/plot.py
@@ -103,7 +93,7 @@ viewer_data:
 ---
 ## Plain-language summary
 
-A brightens sharply every 55 minutes. Its pulses arrived late in 2021 and about 100 seconds early in 2025. In B, two of three overlapping cycles traded places. The 36.77-minute cycle led in 2018 and 2019. The 38.44-minute cycle led in both colours every year from 2021 through 2025.
+One star brightens sharply every 55 minutes. In the second field, three cycles overlap. Green and red observations recover the same three periods, although they disagree on which is strongest.
 
 ## Candidate periods
 
@@ -140,30 +130,12 @@ Each ZTF filter chose its own peaks as we removed successive signals.
 
 Both g and r recover 40.824 minutes after fitting the two stronger cycles. Only those two recur in i. Gaia G favours 36.765334 minutes, with a competing peak near 38.4735 minutes after subtraction. TESS sectors 48 and 76 favour 38.42293 and 38.43858 minutes. Sector 50 does not. Whether all three signals come from one star remains open.
 
-## What changed over eight ZTF seasons?
-
-![Pulse timing in A and the difference between the two strongest semi-amplitudes in B](findings/assets/two-blue-pulsator-candidates-gaia-ztf-tess/trends.webp)
-
-**A · Pulse timing.** Positive offsets indicate late arrivals relative to a 55.18165-minute template.
-
-| Season | ZTF g offset (s) | ZTF r offset (s) |
-| --- | ---: | ---: |
-| 2018 | −44 ± 15 | −41 ± 8 |
-| 2021 | +57 ± 7 | +38 ± 11 |
-| 2025 | −102 ± 9 | −94 ± 17 |
-
-Relative to the fixed template, pulses arrived early in 2018, late in 2021 and early again in 2025. A quadratic fit gives an apparent shortening of about 2 ms per year. That coefficient depends on the assumed model. These timing offsets alone do not establish a steady intrinsic period change. A light-travel-time explanation would predict a common delay across harmonics and radial velocities consistent with the time derivative of that delay. Changes in pulse shape and timing systematics also merit checks.
-
-**B · Which cycle dominates?** In 2018 the shorter cycle led by 13.0 ± 2.7 millimagnitudes in g and 12.5 ± 2.0 in r, comparing semi-amplitudes. In 2021 the longer cycle led by 17.1 ± 3.0 and 8.7 ± 2.7 respectively. The last r season has only 26 points. We fitted the three resolved cycles together each season. The amplitude reversal concerns the 36.77- and 38.44-minute components. Additional unresolved frequencies very close to either component could produce slow beating that mimics intrinsic amplitude changes.
-
 ## Methods and prior records
 
 We used floating-mean Lomb–Scargle searches from 1 to 100 cycles per day for Gaia and ZTF and from 1 to just below each TESS sector’s cadence Nyquist frequency. We refitted amplitudes and phases at all previous frequencies at each subtraction. Extra digits reproduce folds. We checked Gaia variability fields, archived VSX searches and Skydex reports.
 
-**28 December 2026 update.** For A, each year has a free shift, scale and baseline against a five-harmonic template per filter. A separate quadratic phase fit to all individual measurements gives the apparent drift. For B, we fitted three fixed periods together each year. Formal errors omit template uncertainty and shared systematics.
-
-Run `python3 findings/code/two-blue-pulsator-candidates-gaia-ztf-tess/seasons.py` to reproduce the seasonal table and figure. The original period searches and observations are unchanged.
-
 ## Corrections
 
-2026-12-28 — I replaced the implied steady period decrease in A with the measured pattern of timing offsets. For B, I clarified that slow beating would require additional close frequencies. The period measurements are unchanged.
+2026-12-28. The observations do not establish a steady period decrease in A. Unresolved close frequencies could affect the apparent amplitudes in B.
+
+2026-12-30. The report now presents the independent period searches and folded light curves for both fields.
