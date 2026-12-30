@@ -1,0 +1,22 @@
+model,redshift,images,times_brighter
+"Furtak and others 2024, rebuilt from the printed tables",2.4,1,2.96
+"Furtak and others 2024, rebuilt from the printed tables",2.9,1,3.15
+"Furtak and others 2024, rebuilt from the printed tables",3.1,1,3.21
+fitted again to 52 images,2.4,1,3.97
+fitted again to 52 images,2.9,1,4.34
+fitted again to 52 images,3.1,1,4.47
+"fitted again, 31 small galaxies with half the mass",2.4,1,3.48
+"fitted again, 31 small galaxies with half the mass",2.9,1,3.76
+"fitted again, 31 small galaxies with half the mass",3.1,1,3.86
+"fitted again, 31 small galaxies",2.4,1,3.18
+"fitted again, 31 small galaxies",2.9,1,3.41
+"fitted again, 31 small galaxies",3.1,1,3.49
+"fitted again, 31 small galaxies with 1.5 times the mass",2.4,1,2.82
+"fitted again, 31 small galaxies with 1.5 times the mass",2.9,1,3.00
+"fitted again, 31 small galaxies with 1.5 times the mass",3.1,1,3.06
+"RELICS, glafic v3",2.4,1,5.0
+"RELICS, glafic v3",2.9,1,5.7
+"RELICS, glafic v3",3.1,1,5.9
+"RELICS, lenstool v1",2.4,3,14.6
+"RELICS, lenstool v1",2.9,3,24.0
+"RELICS, lenstool v1",3.1,3,29.9

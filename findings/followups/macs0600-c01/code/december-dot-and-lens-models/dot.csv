@@ -1,0 +1,5 @@
+picture,filter,day_mjd,west_arcsec,north_arcsec,explosion_nJy,explosion_error,dot_nJy,dot_error,second_west_arcsec,second_north_arcsec,second_explosion_nJy,second_explosion_error,second_dot_nJy,second_dot_error
+January 2024,F200W,60324.10,0.089,0.065,5,2,27,2,0.096,0.066,4.8,1.5,24.9,1.5
+29 November 2025,F200W,61008.34,0.103,0.062,3,2,19,2,0.104,0.062,2.7,2.1,19.6,2.3
+29 November 2025,F210M,61008.30,0.079,0.062,3,5,47,5,0.086,0.063,2.7,5,43,5
+3 December 2026,F210M,61377.94,0.083,0.053,16,3,49,3,0.090,0.059,15.3,3.0,48.9,3.5

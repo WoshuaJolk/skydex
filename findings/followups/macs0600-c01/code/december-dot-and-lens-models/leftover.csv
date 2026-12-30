@@ -1,0 +1,7 @@
+filter,day,explosion_nJy,explosion_error,older_dot_nJy,older_dot_error,random_places,places_as_high
+F300M,2026-12,16.6,4.0,4.2,4.0,700,30
+F277W,2025-11,0.4,2.8,7.2,2.7,700,309
+F356W,2025-11,-0.7,3.0,7.4,2.9,700,416
+F410M,2025-11,-6.5,5.1,8.8,4.7,700,637
+F444W,2025-11,-1.0,4.2,9.7,4.2,700,428
+F300M minus the mean of F277W and F356W,2026-12 minus 2025-11,16.7,3.9,-3.1,3.7,700,10

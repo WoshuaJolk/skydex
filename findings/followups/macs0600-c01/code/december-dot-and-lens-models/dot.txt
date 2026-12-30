@@ -1,0 +1,21 @@
+compact objects in all pictures: 8
+('f200w', '2024-01') offset west -0.0104 north 0.0228 scatter 0.0050 0.0044 | flux against F200W Jan 2026: 0.99
+('f200w', '2025-11') offset west -0.0343 north -0.0035 scatter 0.0065 0.0038 | flux against F200W Jan 2026: 1.07
+('f200w', '2026-01') offset west 0.0000 north 0.0000 scatter 0.0000 0.0000 | flux against F200W Jan 2026: 1.00
+('f210m', '2025-11') offset west -0.0278 north -0.0043 scatter 0.0053 0.0066 | flux against F200W Jan 2026: 1.15
+('f210m', '2026-12') offset west -0.0271 north -0.0107 scatter 0.0038 0.0052 | flux against F200W Jan 2026: 1.14
+explosion, against 2024-01 : west -0.005 north -0.001 of the page place, 221 nJy, width 0.036
+explosion, against 2025-11 : west -0.005 north -0.001 of the page place, 226 nJy, width 0.036
+older dot, F200W January 2024: west 0.089 north 0.065 of the explosion, 27 nJy, width 0.046
+dot in ('f200w', '2025-11') : west 0.103 north 0.062 of the explosion, 18 nJy, width 0.042
+dot in ('f210m', '2025-11') : west 0.079 north 0.062 of the explosion, 52 nJy, width 0.049
+dot in ('f210m', '2026-12') : west 0.083 north 0.053 of the explosion, 42 nJy, width 0.040
+('f200w', '2024-01') covered 1.00 | explosion 5 +- 2 nJy | older dot 27 +- 2 | random places 900
+('f200w', '2025-11') covered 1.00 | explosion 3 +- 2 nJy | older dot 19 +- 2 | random places 900
+('f200w', '2026-01') covered 1.00 | explosion 299 +- 2 nJy | older dot 26 +- 2 | random places 900
+('f210m', '2025-11') covered 0.63 | explosion 3 +- 5 nJy | older dot 47 +- 5 | random places 615
+('f210m', '2026-12') covered 1.00 | explosion 16 +- 3 nJy | older dot 49 +- 3 | random places 900
+December minus November, both F210M, one star at the explosion: 13 +- 6 nJy (1014 empty places) ; at the older dot: 3
+39 nJy planted there come back as 39
+of the empty places at or above 39: 0 ; limit 95%: 22 nJy = 28.06 AB
+older dot F200W 27, F210M 47 nJy; page: 27.41 AB = 39 nJy

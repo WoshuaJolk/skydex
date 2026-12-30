@@ -1,0 +1,3 @@
+F200W: new light at the explosion 225 nJy; highest in the box 18 nJy, covered 1.00; scatter 4.6
+F150W: new light at the explosion 129 nJy; highest in the box 14 nJy, covered 1.00; scatter 5.7
+F277W: new light at the explosion 157 nJy; highest in the box 8 nJy, covered 1.00; scatter 2.5

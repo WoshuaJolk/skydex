@@ -1,0 +1,27 @@
+f300m 2026-12: shift west -0.033 north -0.009 arcsec from 10 objects, scatter 0.004 0.006
+f277w 2025-11: shift west -0.040 north -0.009 arcsec from 10 objects, scatter 0.003 0.003
+f277w 2026-01: shift west 0.007 north 0.003 arcsec from 14 objects, scatter 0.004 0.004
+f356w 2025-11: shift west -0.033 north -0.011 arcsec from 9 objects, scatter 0.002 0.002
+f356w 2026-01: shift west 0.003 north 0.002 arcsec from 13 objects, scatter 0.011 0.008
+f410m 2025-11: shift west -0.030 north -0.009 arcsec from 9 objects, scatter 0.008 0.003
+f410m 2026-01: shift west 0.001 north 0.011 arcsec from 11 objects, scatter 0.003 0.001
+f444w 2025-11: shift west -0.034 north -0.002 arcsec from 9 objects, scatter 0.002 0.002
+f444w 2026-01: shift west -0.001 north 0.010 arcsec from 12 objects, scatter 0.004 0.002
+circle 0.24, f300m 2026-12: explosion 16.6 +- 4.0 nJy, older dot 4.2 +- 4.0, 700 random places
+circle 0.24, f277w 2025-11: explosion 0.4 +- 2.8 nJy, older dot 7.2 +- 2.7, 700 random places
+circle 0.24, f356w 2025-11: explosion -0.7 +- 3.0 nJy, older dot 7.4 +- 2.9, 700 random places
+circle 0.24, f410m 2025-11: explosion -6.5 +- 5.1 nJy, older dot 8.8 +- 4.7, 700 random places
+circle 0.24, f444w 2025-11: explosion -1.0 +- 4.2 nJy, older dot 9.7 +- 4.2, 700 random places
+circle 0.24, F300M minus the mean of F277W and F356W: explosion 16.7 +- 3.9, older dot -3.1 +- 3.7; random places as high as the explosion: 10 of 700
+circle 0.20, f300m 2026-12: explosion 17.4 +- 3.9 nJy, older dot 5.1 +- 4.1, 700 random places
+circle 0.20, f277w 2025-11: explosion 0.5 +- 2.6 nJy, older dot 7.1 +- 2.7, 700 random places
+circle 0.20, f356w 2025-11: explosion -0.6 +- 3.0 nJy, older dot 7.3 +- 3.0, 700 random places
+circle 0.20, f410m 2025-11: explosion -5.1 +- 5.1 nJy, older dot 9.3 +- 4.7, 700 random places
+circle 0.20, f444w 2025-11: explosion -0.7 +- 4.1 nJy, older dot 9.6 +- 4.4, 700 random places
+circle 0.20, F300M minus the mean of F277W and F356W: explosion 17.4 +- 4.0, older dot -2.1 +- 3.8; random places as high as the explosion: 7 of 700
+circle 0.28, f300m 2026-12: explosion 16.2 +- 4.1 nJy, older dot 4.0 +- 4.1, 700 random places
+circle 0.28, f277w 2025-11: explosion 0.1 +- 2.8 nJy, older dot 7.2 +- 2.7, 700 random places
+circle 0.28, f356w 2025-11: explosion -1.2 +- 2.9 nJy, older dot 7.0 +- 2.9, 700 random places
+circle 0.28, f410m 2025-11: explosion -7.7 +- 5.0 nJy, older dot 8.4 +- 4.7, 700 random places
+circle 0.28, f444w 2025-11: explosion -1.5 +- 4.2 nJy, older dot 10.2 +- 4.2, 700 random places
+circle 0.28, F300M minus the mean of F277W and F356W: explosion 16.8 +- 3.8, older dot -3.1 +- 3.8; random places as high as the explosion: 9 of 700

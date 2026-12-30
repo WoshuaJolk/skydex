@@ -1,0 +1,36 @@
+nearest images of the paper to the explosion, arcsec: [19.1 19.3 20.4 20.9 27.8 30.2]
+small galaxies: none                                                    cost 40.5, miss 0.63 (median 0.44) arcsec, magnification at 2.4, 2.9, 3.1: [3.97, 4.34, 4.47] images [1, 1, 1]
+small galaxies: all 34                                                  cost 55.9, miss 0.78 (median 0.53) arcsec, magnification at 2.4, 2.9, 3.1: [3.39, 3.66, 3.75] images [1, 1, 1]
+small galaxies: all, without the three spirals                          cost 57.4, miss 0.78 (median 0.57) arcsec, magnification at 2.4, 2.9, 3.1: [3.18, 3.41, 3.49] images [1, 1, 1]
+small galaxies: without spirals, half the mass                          cost 33.6, miss 0.56 (median 0.44) arcsec, magnification at 2.4, 2.9, 3.1: [3.48, 3.76, 3.86] images [1, 1, 1]
+small galaxies: without spirals, 1.5 times the mass                     cost 111.0, miss 1.18 (median 0.85) arcsec, magnification at 2.4, 2.9, 3.1: [2.82, 3.0, 3.06] images [1, 1, 1]
+small galaxies: without spirals, and the near red galaxy as if a member cost 57.4, miss 0.78 (median 0.57) arcsec, magnification at 2.4, 2.9, 3.1: [3.24, 3.48, 3.56] images [1, 1, 1]
+from here on: all, without the three spirals
+without family 1 (3 images, nearest 75 arcsec): magnification 3.40
+without family 2 (2 images, nearest 19 arcsec): magnification 3.41
+without family 3 (2 images, nearest 19 arcsec): magnification 3.41
+without family 7 (5 images, nearest 30 arcsec): magnification 3.41
+without family 8 (3 images, nearest 33 arcsec): magnification 3.49
+without family 9 (4 images, nearest 34 arcsec): magnification 3.45
+without family 10 (3 images, nearest 34 arcsec): magnification 3.40
+without family 11 (2 images, nearest 53 arcsec): magnification 3.42
+without family 12 (2 images, nearest 60 arcsec): magnification 3.38
+without family 13 (2 images, nearest 36 arcsec): magnification 3.43
+without family 14 (2 images, nearest 28 arcsec): magnification 3.40
+without family 15 (3 images, nearest 42 arcsec): magnification 3.33
+without family 16 (2 images, nearest 49 arcsec): magnification 3.41
+without family 17 (3 images, nearest 35 arcsec): magnification 3.39
+without family 18 (2 images, nearest 37 arcsec): magnification 3.47
+without family 19 (2 images, nearest 54 arcsec): magnification 3.38
+without family 20 (2 images, nearest 37 arcsec): magnification 3.42
+without family 21 (3 images, nearest 38 arcsec): magnification 3.41
+without family 22 (3 images, nearest 42 arcsec): magnification 3.42
+without family 23 (2 images, nearest 78 arcsec): magnification 3.40
+jackknife: 3.33 to 3.49, error 0.14
+without all images within 25 arcsec (48 left): 3.40
+without all images within 40 arcsec (33 left): 3.63
+without all images within 60 arcsec (7 left): 5.23
+spread from the fit, 68 and 95 in 100: [3.38 3.49 3.62] [3.27 3.78]
+z 2.4 stretch along 2.73, across 1.16; long direction: angle from north to east 86 degrees
+z 2.9 stretch along 2.92, across 1.17; long direction: angle from north to east 86 degrees
+z 3.1 stretch along 2.98, across 1.17; long direction: angle from north to east 86 degrees
