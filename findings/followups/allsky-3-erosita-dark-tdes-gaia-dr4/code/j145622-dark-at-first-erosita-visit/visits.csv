@@ -1,0 +1,7 @@
+visit,day_mjd,date,days_after_peak_at_rest,light_1e-13,error,kind
+1,58894.6,2020-02-15,202.7,0.499,,"Not seen, upper limit (catalog)"
+1,58894.6,2020-02-15,202.7,0.61,,"Not seen, upper limit (our count)"
+2,59076.5,2020-08-15,369.2,6.098,0.651,Seen (catalog)
+3,59246.9,2021-02-01,525.1,0.515,0.254,Seen (catalog)
+4,59436.2,2021-08-10,698.3,1.038,,"Not seen, upper limit (catalog)"
+5,59618.2,2022-02-08,864.8,0.911,,"Not seen, upper limit (catalog)"

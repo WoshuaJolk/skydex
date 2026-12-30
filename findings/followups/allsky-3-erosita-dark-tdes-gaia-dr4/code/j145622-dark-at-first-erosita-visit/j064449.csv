@@ -1,0 +1,5 @@
+visit,day_mjd,date,light_1e-13,error,kind
+1,58974.3,2020-05-05,0.564,0.102,Seen (catalog)
+2,59158.2,2020-11-05,0.119,,"Not seen, upper limit (catalog)"
+3,59343.1,2021-05-09,0.208,,"Not seen, upper limit (catalog)"
+4,59525.4,2021-11-07,0.237,,"Not seen, upper limit (catalog)"
