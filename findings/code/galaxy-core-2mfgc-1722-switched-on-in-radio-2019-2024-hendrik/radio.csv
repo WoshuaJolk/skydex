@@ -1,0 +1,9 @@
+date,frequency_ghz,flux_mjy,error_mjy,method,survey
+2019-04-27,0.888,1.16,0.27,image value,RACS-low1
+2019-07-01,3.0,0.73,0.16,forced fit,VLASS 1.2
+2020-12-27,1.367,0.95,0.17,catalog peak,RACS-mid
+2022-01-21,1.655,2.00,0.26,catalog peak (date approximate),RACS-high
+2022-02-15,3.0,2.91,0.14,forced fit,VLASS 2.2
+2022-05-16,0.888,2.66,0.26,catalog peak (date approximate),RACS-low2
+2024-01-06,0.944,12.46,0.16,catalog peak,RACS-low3
+2024-10-03,3.0,12.22,0.13,forced fit,VLASS 3.2
