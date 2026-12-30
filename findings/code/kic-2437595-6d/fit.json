@@ -1,0 +1,64 @@
+{
+ "KIC 2437595": {
+  "best_chi2": "57.9 for 88 points",
+  "no_dip_chi2": 163.6,
+  "middle_low_high": {
+   "radius_ratio": [
+    0.0375,
+    0.035,
+    0.04
+   ],
+   "impact_parameter": [
+    0.48,
+    0.16,
+    0.72
+   ],
+   "radius_in_earth_radii": [
+    4.8723,
+    4.0125,
+    5.9542
+   ],
+   "orbit_in_star_radii": [
+    11.138,
+    9.858,
+    12.8
+   ]
+  }
+ },
+ "clock": {
+  "period_days": [
+   5.711646,
+   5.3e-05
+  ],
+  "mid_dip_bjd_tdb": [
+   2455735.5202,
+   0.0042
+  ]
+ },
+ "cluster member at 2.5 arcsec": {
+  "best_chi2": "58.2 for 88 points",
+  "no_dip_chi2": 163.6,
+  "middle_low_high": {
+   "radius_ratio": [
+    0.07,
+    0.065,
+    0.0725
+   ],
+   "impact_parameter": [
+    0.16,
+    0.0,
+    0.4
+   ],
+   "radius_in_earth_radii": [
+    6.6853,
+    6.2156,
+    7.1464
+   ],
+   "orbit_in_star_radii": [
+    14.4981,
+    13.9642,
+    15.0745
+   ]
+  }
+ }
+}

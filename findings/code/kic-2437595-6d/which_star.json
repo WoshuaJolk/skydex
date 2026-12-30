@@ -1,0 +1,345 @@
+{
+ "scatter_of_single_images": 1.0,
+ "stars": [
+  {
+   "sep": 0.0,
+   "G": 17.8,
+   "own_dip_percent": 0.148,
+   "error": 0.009,
+   "sigma": 16.7,
+   "chi2_worse": 0.0
+  },
+  {
+   "sep": 2.5,
+   "G": 19.1,
+   "own_dip_percent": 0.414,
+   "error": 0.032,
+   "sigma": 12.8,
+   "chi2_worse": 116.2
+  },
+  {
+   "sep": 13.4,
+   "G": 18.2,
+   "own_dip_percent": 0.044,
+   "error": 0.013,
+   "sigma": 3.4,
+   "chi2_worse": 268.3
+  },
+  {
+   "sep": 7.5,
+   "G": 17.79,
+   "own_dip_percent": 0.03,
+   "error": 0.01,
+   "sigma": 3.2,
+   "chi2_worse": 269.4
+  },
+  {
+   "sep": 6.9,
+   "G": 19.64,
+   "own_dip_percent": 0.169,
+   "error": 0.053,
+   "sigma": 3.2,
+   "chi2_worse": 269.5
+  },
+  {
+   "sep": 11.2,
+   "G": 18.21,
+   "own_dip_percent": 0.04,
+   "error": 0.015,
+   "sigma": 2.7,
+   "chi2_worse": 272.6
+  },
+  {
+   "sep": 9.7,
+   "G": 19.37,
+   "own_dip_percent": 0.09,
+   "error": 0.036,
+   "sigma": 2.5,
+   "chi2_worse": 273.5
+  },
+  {
+   "sep": 8.5,
+   "G": 18.45,
+   "own_dip_percent": 0.035,
+   "error": 0.017,
+   "sigma": 2.0,
+   "chi2_worse": 275.6
+  },
+  {
+   "sep": 7.3,
+   "G": 18.33,
+   "own_dip_percent": 0.031,
+   "error": 0.016,
+   "sigma": 1.9,
+   "chi2_worse": 275.9
+  },
+  {
+   "sep": 13.2,
+   "G": 19.11,
+   "own_dip_percent": 0.053,
+   "error": 0.032,
+   "sigma": 1.6,
+   "chi2_worse": 277.0
+  }
+ ],
+ "free_place": {
+  "east": 0.6,
+  "north": 0.2,
+  "chi2_better_than_target": 10.4
+ },
+ "quarters_drawn_again": {
+  "east": [
+   0.54,
+   0.18
+  ],
+  "north": [
+   0.25,
+   0.23
+  ],
+  "target_minus_near_star_chi2": [
+   24,
+   47,
+   115,
+   190
+  ]
+ },
+ "both_stars_at_once_percent": {
+  "this_star": [
+   0.135,
+   0.012
+  ],
+  "star_at_2_5_arcsec": [
+   0.068,
+   0.045
+  ]
+ },
+ "by_quarter": [
+  {
+   "quarter": 1,
+   "dips": 5,
+   "loss_ppm": [
+    2808,
+    352
+   ],
+   "target_better_than_near_star_by_chi2": 33.9
+  },
+  {
+   "quarter": 2,
+   "dips": 11,
+   "loss_ppm": [
+    1997,
+    537
+   ],
+   "target_better_than_near_star_by_chi2": 7.6
+  },
+  {
+   "quarter": 3,
+   "dips": 14,
+   "loss_ppm": [
+    2655,
+    506
+   ],
+   "target_better_than_near_star_by_chi2": 5.4
+  },
+  {
+   "quarter": 4,
+   "dips": 14,
+   "loss_ppm": [
+    1287,
+    364
+   ],
+   "target_better_than_near_star_by_chi2": -2.2
+  },
+  {
+   "quarter": 5,
+   "dips": 16,
+   "loss_ppm": [
+    1338,
+    233
+   ],
+   "target_better_than_near_star_by_chi2": 13.9
+  },
+  {
+   "quarter": 6,
+   "dips": 16,
+   "loss_ppm": [
+    1325,
+    390
+   ],
+   "target_better_than_near_star_by_chi2": 4.1
+  },
+  {
+   "quarter": 7,
+   "dips": 13,
+   "loss_ppm": [
+    1250,
+    533
+   ],
+   "target_better_than_near_star_by_chi2": 0.9
+  },
+  {
+   "quarter": 8,
+   "dips": 12,
+   "loss_ppm": [
+    1864,
+    376
+   ],
+   "target_better_than_near_star_by_chi2": 18.3
+  },
+  {
+   "quarter": 9,
+   "dips": 15,
+   "loss_ppm": [
+    1161,
+    277
+   ],
+   "target_better_than_near_star_by_chi2": 13.0
+  },
+  {
+   "quarter": 10,
+   "dips": 15,
+   "loss_ppm": [
+    1618,
+    380
+   ],
+   "target_better_than_near_star_by_chi2": 3.7
+  },
+  {
+   "quarter": 11,
+   "dips": 15,
+   "loss_ppm": [
+    2207,
+    504
+   ],
+   "target_better_than_near_star_by_chi2": 4.6
+  },
+  {
+   "quarter": 12,
+   "dips": 10,
+   "loss_ppm": [
+    1158,
+    417
+   ],
+   "target_better_than_near_star_by_chi2": -4.8
+  },
+  {
+   "quarter": 13,
+   "dips": 13,
+   "loss_ppm": [
+    2017,
+    290
+   ],
+   "target_better_than_near_star_by_chi2": 15.5
+  },
+  {
+   "quarter": 14,
+   "dips": 14,
+   "loss_ppm": [
+    183,
+    419
+   ],
+   "target_better_than_near_star_by_chi2": 0.2
+  },
+  {
+   "quarter": 15,
+   "dips": 14,
+   "loss_ppm": [
+    1220,
+    465
+   ],
+   "target_better_than_near_star_by_chi2": 3.4
+  },
+  {
+   "quarter": 16,
+   "dips": 12,
+   "loss_ppm": [
+    1102,
+    385
+   ],
+   "target_better_than_near_star_by_chi2": 6.5
+  },
+  {
+   "quarter": 17,
+   "dips": 4,
+   "loss_ppm": [
+    816,
+    313
+   ],
+   "target_better_than_near_star_by_chi2": 0.4
+  }
+ ],
+ "place_by_season": {
+  "season 0": {
+   "east": 1.0,
+   "north": 0.8,
+   "target_minus_near_star_chi2": 19.8
+  },
+  "season 1": {
+   "east": 0.8,
+   "north": -0.2,
+   "target_minus_near_star_chi2": 68.6
+  },
+  "season 2": {
+   "east": -0.2,
+   "north": -0.2,
+   "target_minus_near_star_chi2": 12.6
+  },
+  "season 3": {
+   "east": 0.6,
+   "north": 0.8,
+   "target_minus_near_star_chi2": 12.9
+  }
+ },
+ "trials": {
+  "dip put on this star": {
+   "trials": 28,
+   "true_place": [
+    0.0,
+    0.0
+   ],
+   "place_found_east": [
+    0.0,
+    0.21
+   ],
+   "place_found_north": [
+    -0.04,
+    0.21
+   ],
+   "furthest_arcsec": 0.57,
+   "target_minus_near_star_chi2": [
+    94,
+    132,
+    191
+   ]
+  },
+  "dip put on the star at 2.5 arcsec": {
+   "trials": 28,
+   "true_place": [
+    2.23,
+    -1.17
+   ],
+   "place_found_east": [
+    2.22,
+    0.24
+   ],
+   "place_found_north": [
+    -1.18,
+    0.19
+   ],
+   "furthest_arcsec": 0.57,
+   "target_minus_near_star_chi2": [
+    -127,
+    -81,
+    -43
+   ]
+  }
+ },
+ "seen_target_minus_near_star_chi2": 116.2,
+ "check_stars": {
+  "number": 89,
+  "east_median": -0.0,
+  "north_median": 0.0,
+  "east_scatter": 0.01,
+  "north_scatter": 0.0
+ }
+}

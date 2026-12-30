@@ -1,0 +1,6 @@
+KIC 2437595                  worse than KIC 2437595 by chi2    0.0 | loss  1480 ppm of the light of KIC 2437595
+cluster member, 2.5 arcsec   worse than KIC 2437595 by chi2   86.2 | loss  1237 ppm of the light of KIC 2437595
+Hubble star, 1.9 arcsec      worse than KIC 2437595 by chi2  108.2 | loss  1045 ppm of the light of KIC 2437595
+Hubble star, 3.7 arcsec      worse than KIC 2437595 by chi2  164.8 | loss   644 ppm of the light of KIC 2437595
+Hubble star, 4.2 arcsec      worse than KIC 2437595 by chi2  178.1 | loss   564 ppm of the light of KIC 2437595
+place 0.52 E 0.22 N          worse than KIC 2437595 by chi2   -6.6 | loss  1507 ppm of the light of KIC 2437595

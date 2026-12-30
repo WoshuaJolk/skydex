@@ -1,0 +1,11 @@
+all: place 0.4 E 0.2 N, better than this star by chi2 6.4; this star better than the near star by 86; loss 1480 +- 102 ppm
+28 trials, noise learned on the other half: dip strength scatter 1.27 (1 = honest) | place error 0.25 E 0.31 N | this star minus near star chi2 from 60, median 91
+trials with the place at least as far off as seen: 10 of 28
+without quarters 1 and 17  place 0.4 E 0.2 N (better by 5.6), minus near star 72, loss 1437 +- 106
+season 1                   place 0.6 E -0.4 N (better by 3.8), minus near star 50, loss 1539 +- 153
+season 2                   place -0.2 E -0.2 N (better by 0.1), minus near star 10, loss 1250 +- 232
+season 3                   place 0.6 E 0.8 N (better by 3.0), minus near star 11, loss 1802 +- 274
+season 0                   place 1.0 E 0.8 N (better by 6.9), minus near star 15, loss 1360 +- 219
+first half                 place 0.6 E 0.4 N (better by 5.5), minus near star 48, loss 1631 +- 149
+second half                place 0.4 E 0.2 N (better by 2.0), minus near star 38, loss 1347 +- 141
+quarters drawn again: E 0.52+-0.16 N 0.22+-0.24, minus near star: lowest 18, 2.5% 41

@@ -1,0 +1,195 @@
+{
+ "period_days": 5.71162,
+ "mid_dip_bjd_tdb": 2454964.44,
+ "dips_measured": 217,
+ "darker_than_average": 176,
+ "loss_ppm": [
+  1473,
+  147
+ ],
+ "strength_sigma": 10.0,
+ "errors_enlarged_by": 1.36,
+ "other_moments": {
+  "tried": 240,
+  "strongest_dip_sigma": 1.8,
+  "strongest_brightening_sigma": 3.0
+ },
+ "odd_dips_ppm": [
+  1664,
+  211
+ ],
+ "even_dips_ppm": [
+  1290,
+  206
+ ],
+ "half_an_orbit_later_ppm": [
+  -65,
+  146
+ ],
+ "faster_clocks_ppm": {
+  "2 times faster": [
+   -65,
+   146
+  ],
+  "3 times faster": [
+   37,
+   104
+  ],
+  "4 times faster": [
+   5,
+   84
+  ],
+  "5 times faster": [
+   -59,
+   73
+  ]
+ },
+ "slower_clock_3_groups_ppm": [
+  [
+   1389,
+   251
+  ],
+  [
+   1627,
+   258
+  ],
+  [
+   1408,
+   256
+  ]
+ ],
+ "by_quarter_ppm": {
+  "1": [
+   2795,
+   808
+  ],
+  "2": [
+   1669,
+   806
+  ],
+  "3": [
+   2569,
+   766
+  ],
+  "4": [
+   1222,
+   522
+  ],
+  "5": [
+   1329,
+   390
+  ],
+  "6": [
+   1300,
+   652
+  ],
+  "7": [
+   1208,
+   795
+  ],
+  "8": [
+   1942,
+   591
+  ],
+  "9": [
+   1111,
+   408
+  ],
+  "10": [
+   1620,
+   619
+  ],
+  "11": [
+   1960,
+   743
+  ],
+  "12": [
+   1388,
+   734
+  ],
+  "13": [
+   2000,
+   462
+  ],
+  "14": [
+   722,
+   651
+  ],
+  "15": [
+   897,
+   727
+  ],
+  "16": [
+   1061,
+   662
+  ],
+  "17": [
+   864,
+   1163
+  ]
+ },
+ "quarters_chi2": "11.2 for 16",
+ "by_position_on_the_detector_ppm": {
+  "quarters 1, 5, 9, 13, 17": [
+   1520,
+   226
+  ],
+  "quarters 2, 6, 10, 14": [
+   1304,
+   336
+  ],
+  "quarters 3, 7, 11, 15": [
+   1650,
+   378
+  ],
+  "quarters 4, 8, 12, 16": [
+   1410,
+   306
+  ]
+ },
+ "best_period_of_a_fine_search": 5.71162,
+ "search_0.8_to_30_days, strongest five (strength, period): dip": [
+  [
+   11.8,
+   5.7116
+  ],
+  [
+   10.4,
+   11.4231
+  ],
+  [
+   7.6,
+   17.135
+  ],
+  [
+   7.6,
+   2.8558
+  ],
+  [
+   7.4,
+   22.8462
+  ]
+ ],
+ "search_0.8_to_30_days, strongest five (strength, period): brightening": [
+  [
+   6.9,
+   0.8672
+  ],
+  [
+   6.6,
+   1.0443
+  ],
+  [
+   6.6,
+   0.9217
+  ],
+  [
+   6.5,
+   0.9553
+  ],
+  [
+   6.3,
+   0.8788
+  ]
+ ]
+}

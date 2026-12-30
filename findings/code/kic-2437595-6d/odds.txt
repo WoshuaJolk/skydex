@@ -1,0 +1,17 @@
+ 0.2,3.50
+ 0.25,4.00
+ 0.3,4.75
+ 0.35,4.76
+ 0.4,5.25
+ 0.5,6.25
+ 0.6,6.75
+ 0.8,7.50
+ 1.0,7.51
+ 1.3,8.00
+ 1.31,20.00
+ 5.0,20.00
+star radius 0.92, limit 1.29, 15 runs | not a planet on this star 0.104 (95% 0.099-0.110; thirds 0.105 0.099 0.108) | no planet at all 0.091 (95% 0.085-0.097) | TP 0.672 PTP 0.176 BEBx2P 0.079 DTP 0.048 STP 0.011 BEB 0.008 SEB 0.003 BTP 0.002
+star radius 0.92, limit hubble, 15 runs | not a planet on this star 0.025 (95% 0.023-0.027; thirds 0.024 0.023 0.027) | no planet at all 0.013 (95% 0.012-0.015) | TP 0.790 PTP 0.180 STP 0.011 BEBx2P 0.009 DTP 0.005 SEB 0.003
+star radius 1.23, limit 1.29, 30 runs | not a planet on this star 0.093 (95% 0.089-0.097; thirds 0.092 0.095 0.091) | no planet at all 0.076 (95% 0.073-0.080) | TP 0.675 PTP 0.186 BEBx2P 0.061 DTP 0.047 STP 0.015 BEB 0.009 SEB 0.004
+star radius 1.23, limit 1.49, 30 runs | not a planet on this star 0.112 (95% 0.108-0.117; thirds 0.112 0.114 0.111) | no planet at all 0.095 (95% 0.092-0.100) | TP 0.650 PTP 0.179 BEBx2P 0.078 DTP 0.060 STP 0.014 BEB 0.011 SEB 0.004 BTP 0.002
+star radius 1.23, limit hubble, 30 runs | not a planet on this star 0.029 (95% 0.026-0.032; thirds 0.029 0.031 0.026) | no planet at all 0.013 (95% 0.012-0.016) | TP 0.779 PTP 0.188 STP 0.015 BEBx2P 0.007 DTP 0.005 SEB 0.004
