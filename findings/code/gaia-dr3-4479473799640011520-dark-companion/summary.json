@@ -1,0 +1,143 @@
+{
+  "slug": "gaia-dr3-4479473799640011520-dark-companion",
+  "source_id": "4479473799640011520",
+  "identifiers": [
+    "Gaia DR3 4479473799640011520",
+    "TIC 379683132",
+    "2MASS J18384156+0857183",
+    "AllWISE J183841.56+085718.1"
+  ],
+  "ra_deg": 279.673164,
+  "dec_deg": 8.955009,
+  "gal_b_deg": 6.883,
+  "phot_g_mean_mag": 12.573,
+  "bp_rp": 1.266,
+  "parallax_mas": 2.2106,
+  "parallax_error_mas": 0.1166,
+  "distance_pc": 452.4,
+  "ruwe": 8.281,
+  "astrometric_excess_noise_mas": 0.966,
+  "astrometric_excess_noise_sig": 927.5,
+  "ipd_frac_multi_peak": 0,
+  "duplicated_source": false,
+  "nss_solution_type": "SB1",
+  "period_d": 325.006,
+  "period_error_d": 3.402,
+  "eccentricity": 0.2103,
+  "eccentricity_error": 0.0399,
+  "semi_amplitude_primary_kms": 30.302,
+  "semi_amplitude_primary_error_kms": 1.428,
+  "center_of_mass_velocity_kms": -12.35,
+  "rv_n_obs_primary": 13,
+  "rv_n_good_obs_primary": 13,
+  "rv_method_used": 1,
+  "rv_amplitude_robust_kms": 60.902,
+  "rv_expected_sig_to_noise": 23.22,
+  "significance": 21.23,
+  "goodness_of_fit": 0.125,
+  "efficiency": 0.497,
+  "conf_spectro_period": 0.996,
+  "mass_function_msun": 0.8743,
+  "mass_function_err_plus_msun": 0.1323,
+  "mass_function_err_minus_msun": 0.1205,
+  "m1_flame_msun": 0.95,
+  "m2_min_msun": 1.937,
+  "m2_min_err_plus_msun": 0.186,
+  "m2_min_err_minus_msun": 0.174,
+  "prob_m2_gt_chandrasekhar": 0.9995,
+  "a1_sini_au": 0.884,
+  "a1_sini_mas": 1.951,
+  "predicted_dark_al_rms_mas": 0.975,
+  "sed_h0_chi2_av045": 106.6,
+  "sed_h1_ms_dchi2_av045": 89215.4,
+  "sed_h2_triple_dchi2_av045": 18.4,
+  "sed_h2_triple_flux_ratio_G_av045": 5.64,
+  "ztf_zg_n": 533,
+  "ztf_zg_span_d": 2764.7,
+  "ztf_zg_med_mag": 13.3508,
+  "ztf_zg_mad_mag": 0.0225,
+  "tess_sector_80_n": 9225,
+  "tess_sector_80_binned_30min_std_ppt": 5.67,
+  "anti_duplicate": {
+    "skydex_upstream_hits": 0,
+    "nasa_ads_hits": 0,
+    "openalex_hits": 0,
+    "arxiv_hits": 0,
+    "simbad_hits": 0,
+    "vsx_hits": 0,
+    "shahaf_2023_2024_hits": 0,
+    "elbadry_2024_hits": 0,
+    "bashi_2022_hits": 0,
+    "xray_uv_detections": 0
+  },
+  "sed_viewer_points": [
+    {
+      "band": "Gaia_BP",
+      "lam_um": 0.5036,
+      "log10_lam_flam": -9.9331
+    },
+    {
+      "band": "Gaia_G",
+      "lam_um": 0.5822,
+      "log10_lam_flam": -9.8664
+    },
+    {
+      "band": "Gaia_RP",
+      "lam_um": 0.762,
+      "log10_lam_flam": -9.7672
+    },
+    {
+      "band": "2MASS_J",
+      "lam_um": 1.235,
+      "log10_lam_flam": -9.79
+    },
+    {
+      "band": "2MASS_H",
+      "lam_um": 1.662,
+      "log10_lam_flam": -9.9287
+    },
+    {
+      "band": "2MASS_K",
+      "lam_um": 2.159,
+      "log10_lam_flam": -10.1871
+    },
+    {
+      "band": "WISE_W1",
+      "lam_um": 3.3526,
+      "log10_lam_flam": -10.6747
+    },
+    {
+      "band": "WISE_W2",
+      "lam_um": 4.6028,
+      "log10_lam_flam": -11.0944
+    },
+    {
+      "band": "WISE_W3",
+      "lam_um": 11.5608,
+      "log10_lam_flam": -12.3604
+    }
+  ],
+  "gaia_dr4_nss": {
+    "solution_type": "SB1",
+    "period_d": 315.801,
+    "period_error_d": 1.033,
+    "eccentricity": 0.1811,
+    "eccentricity_error": 0.0256,
+    "semi_amplitude_primary_kms": 25.744,
+    "semi_amplitude_primary_error_kms": 0.682,
+    "center_of_mass_velocity_kms": -13.188,
+    "rv_n_obs_primary": 48,
+    "rv_n_good_obs_primary": 46,
+    "significance": 37.75,
+    "gof": 0.224,
+    "efficiency": 0.496,
+    "conf_spectro_period": 1.0,
+    "bootstrap_probability": 1.0,
+    "mass_function_msun": 0.5309,
+    "mass_function_err_msun": 0.0432,
+    "m2_min_msun": 1.45,
+    "m2_min_err_msun": 0.085,
+    "a1_sini_au": 0.735,
+    "a1_sini_mas": 1.622
+  }
+}
