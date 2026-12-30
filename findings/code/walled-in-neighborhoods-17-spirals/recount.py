@@ -35,6 +35,7 @@ print("The galaxies")
 say("galaxies", len(galaxies), 17)
 say("neighborhoods", sum(int(g["neighborhoods_400pc"]) for g in galaxies), 13897)
 say("outside the centers", total, 13565)
+say("squares with too little starlight around them", sum(int(g["cut_by_floor_of_starlight"]) for g in galaxies), 1365)
 say("suns' worth of stars in each, millions", round(1000 * sum(float(g["mass_of_stars_in_billion_suns"]) for g in galaxies) / 13897), 38)
 far = [ly(float(g["distance_Mpc"])) for g in galaxies]
 say("distance in millions of light-years", "%.0f to %.0f" % (min(far), max(far)), "17 to 64")
@@ -102,6 +103,21 @@ say("of them in sixteen.csv", sum((r["galaxy"], r["ra_deg"], r["dec_deg"]) in sa
 faint = [r for r in sixteen if r["cause"].startswith("faint edge")]
 say("faint outskirts", len(faint), 14)
 say("of them with starlight at 3.0 micrometers", sum(float(r["starlight_3.0um_MJy_sr"]) > 0 for r in faint), 13)
+
+
+def beyond(r):                            # warm light beyond soot at 21 micrometers, MJy/sr. 0.1536: what 1 sun of heat at 150 K per square parsec gives, 200 suns for 1 MJy/sr of starlight
+    q = float(r["share_beyond_soot"])
+    return q / (1 - q) * 0.1536 * 200 * max(float(r["starlight_3.6um_MJy_sr"]) - 0.02, 0.002)
+
+
+def moved(r):                             # the share if both zeros are off by the errors allowed for: 0.1 at 21, 0.02 at 3.6 micrometers
+    e = max(beyond(r) - 0.1, 0)
+    return e / (e + 0.1536 * 200 * max(float(r["starlight_3.6um_MJy_sr"]), 0.002))
+
+
+say("of them mostly soot", sum(beyond(r) < 0.5 * float(r["light_21um_MJy_sr"]) for r in faint), 12)
+say("of them below a fifth with both zeros moved", sum(moved(r) < 0.2 for r in faint), 14)
+say("the same for the asteroid and the glare", sum(moved(r) < 0.2 for r in sixteen if r not in faint), 0)
 say("the other two", ", ".join(r["galaxy"] for r in sixteen if r not in faint), "NGC 4303, NGC 4303")
 
 print("\nIf all warm light came from machines")
