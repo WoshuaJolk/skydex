@@ -1,0 +1,491 @@
+{
+  "study": "Independent NASA HEASARC X-Ray Timing Audit of 4 Skydex AMXP Candidates & Blind 100-1200 Hz Search of 8 NICER NS-LMXBs",
+  "date_utc": "2026-12-30",
+  "part1_independent_verification": {
+    "summary_verdict": "4/4 ASTROPHYSICAL PULSATIONS INDEPENDENTLY REPRODUCED (2/2 securely localized: MAXI J1807+132 & MXB 1658-298; 2/2 probable field associations in RXTE 1-deg FoV: SAX J1753.5-2349 & SAX J1747.0-2853)",
+    "candidates": [
+      {
+        "target": "MAXI J1807+132",
+        "instrument": "NASA NICER XTI (40 OBSIDs, Jul-Aug 2023)",
+        "spin_hz": 647.68721,
+        "porb_s": 7645.042504050445,
+        "asini_ltms": 34.870570138485185,
+        "n_photons": 11451165,
+        "metric": "Summed Z2_1 = 1979.15 (noise 494.0, 28.29 sigma exact Gaussian / 27.30 sigma post-1e12-trials)",
+        "exact_gaussian_sigma_single": 28.29,
+        "exact_gaussian_sigma_global_1e12": 27.3,
+        "log10_p_single": -175.7,
+        "log10_p_global": -163.7,
+        "antiphase_control": 498.33,
+        "rms_0p8_8keV_pct": 1.14,
+        "verdict": "INDEPENDENTLY CONFIRMED",
+        "notes": "Fastest known AMXP (beats 599 Hz); textbook hard energy spectrum (0.61%->2.17% rms); 25/40 OBSIDs p<0.01; resolves optical 2.129 h period as true Porb."
+      },
+      {
+        "target": "MXB 1658-298",
+        "instrument": "NASA RXTE PCA Layer 1 (3 OBSIDs, 2001)",
+        "spin_hz": 567.9334,
+        "porb_s": 25617.995,
+        "asini_ltms": 729.0,
+        "n_photons": 401403,
+        "metric": "Coherent Z2_1 = 93.52 (9.34 sigma exact; 2nd harm 22.59)",
+        "exact_gaussian_sigma_single": 9.34,
+        "log10_p_single": -20.3,
+        "antiphase_control": 15.69,
+        "in_eclipse_z2": 0.71,
+        "verdict": "INDEPENDENTLY CONFIRMED",
+        "notes": "Vanishes completely in eclipse (Z2=0.71); repeats at 567.9334 Hz on 60048-04-02-00 (Z2=27.9) and 567.9332 Hz on 60048-02-01-00 (Z2=32.3).",
+        "antiphase_trial_freqs": 601
+      },
+      {
+        "target": "SAX J1753.5-2349",
+        "instrument": "NASA RXTE PCA (5 OBSIDs, Mar 2010)",
+        "spin_hz": 431.70077,
+        "porb_s": 5655.35,
+        "asini_ltms": 74.1,
+        "n_photons": 1167320,
+        "metric": "Summed Z2_1(f)+Z2_1(2f) = 803.6 (noise 116, 21.55 sigma exact Gaussian)",
+        "exact_gaussian_sigma_single": 21.55,
+        "log10_p_single": -102.6,
+        "antiphase_control": 104.4,
+        "rxte_sat_period_control": 320.4,
+        "verdict": "INDEPENDENTLY CONFIRMED",
+        "notes": "Beats RXTE 5642.3 s satellite-orbit control (803.6 vs 320.4); non-imaging 1-deg RXTE FoV means source ID is probable pending imaging confirmation."
+      },
+      {
+        "target": "SAX J1747.0-2853",
+        "instrument": "NASA RXTE PCA (3 OBSIDs, Oct 2007)",
+        "spin_hz": 329.06355,
+        "porb_s": 9958.8,
+        "asini_ltms": 207.8,
+        "n_photons": 12511575,
+        "metric": "Coherent Z2_1 = 159.3 (12.35 sigma exact Gaussian, noise 2.0)",
+        "exact_gaussian_sigma_single": 12.35,
+        "log10_p_single": -34.6,
+        "antiphase_control": 17.3,
+        "verdict": "INDEPENDENTLY CONFIRMED",
+        "notes": "Coherent across 3 OBSIDs (12.5M photons); anti-phase collapses to 17.3; non-imaging 1-deg RXTE FoV near Galactic Center means source ID is probable.",
+        "antiphase_trial_freqs": 601
+      }
+    ],
+    "maxi_j1807_detail": {
+      "independent_orbital_fit": {
+        "n_strong_segments": 40,
+        "f0_hz": 647.6871195602852,
+        "f0_err_hz": 0.00013711913323729254,
+        "porb_s": 7645.042504050445,
+        "porb_err_s": 0.16535844742452208,
+        "asini_ltms": 34.870570138485185,
+        "asini_err_ltms": 0.3350973006208035,
+        "tasc_mjd": 60133.05992451156,
+        "tasc_err_d": 0.00027760610806680687,
+        "rms_resid_mhz": 0.7708007868218191
+      },
+      "energy_dependence": [
+        {
+          "band": "0.5-1.5 keV",
+          "n_seg": 244,
+          "n_phot": 13129367,
+          "z2_sum": 979.93,
+          "noise": 488,
+          "snr": 15.7,
+          "amp_sin_pct": 0.87,
+          "rms_pct": 0.61
+        },
+        {
+          "band": "1.5-3.0 keV",
+          "n_seg": 230,
+          "n_phot": 3385563,
+          "z2_sum": 1338.58,
+          "noise": 460,
+          "snr": 29.0,
+          "amp_sin_pct": 2.28,
+          "rms_pct": 1.61
+        },
+        {
+          "band": "3.0-6.0 keV",
+          "n_seg": 224,
+          "n_phot": 855347,
+          "z2_sum": 786.39,
+          "noise": 448,
+          "snr": 11.3,
+          "amp_sin_pct": 2.81,
+          "rms_pct": 1.99
+        },
+        {
+          "band": "6.0-10.0 keV",
+          "n_seg": 217,
+          "n_phot": 118889,
+          "z2_sum": 490.11,
+          "noise": 434,
+          "snr": 1.9,
+          "amp_sin_pct": 3.07,
+          "rms_pct": 2.17
+        },
+        {
+          "band": "0.8-8.0 keV (full)",
+          "n_seg": 247,
+          "n_phot": 11451165,
+          "z2_sum": 1979.15,
+          "noise": 494,
+          "snr": 47.2,
+          "amp_sin_pct": 1.61,
+          "rms_pct": 1.14
+        }
+      ],
+      "epoch_persistence": [
+        {
+          "epoch": "Days 0-8",
+          "n_seg": 112,
+          "z2_sum": 839.9,
+          "noise": 224,
+          "snr": 29.1
+        },
+        {
+          "epoch": "Days 8-14",
+          "n_seg": 57,
+          "z2_sum": 650.2,
+          "noise": 114,
+          "snr": 35.5
+        },
+        {
+          "epoch": "Days 14-35",
+          "n_seg": 59,
+          "z2_sum": 447.2,
+          "noise": 118,
+          "snr": 21.4
+        },
+        {
+          "epoch": "Pre-Day-0 & Post-Day-35 tail",
+          "n_seg": 19,
+          "note": "remainder of 247 total segments"
+        }
+      ],
+      "obsid_persistence": {
+        "sig_p01": 25,
+        "total": 40
+      },
+      "harmonics": {
+        "half_f_z2": 495.53,
+        "double_f_z2": 511.76
+      },
+      "control_100_freqs": {
+        "mean": 489.52,
+        "std": 32.16,
+        "max": 558.84
+      }
+    }
+  },
+  "part2_blind_nicer_hunt": {
+    "n_targets": 8,
+    "total_segments_256s": 265,
+    "total_exposure_s": 67840,
+    "total_photons_0p8_10keV": 41572174,
+    "n_new_candidates": 0,
+    "search_config": {
+      "freq_range_hz": [
+        100.0,
+        1200.0
+      ],
+      "seg_duration_s": 256.0,
+      "dt_s": 0.000244140625,
+      "nyquist_hz": 2048.0,
+      "z_grid": [
+        -16,
+        -14,
+        -12,
+        -10,
+        -8,
+        -6,
+        -4,
+        -2,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ],
+      "energy_band_keV": [
+        0.8,
+        10.0
+      ]
+    },
+    "targets": [
+      {
+        "target": "4U 1636-536",
+        "obsids": [
+          "1050080176",
+          "2050080212"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 3055045,
+        "mean_rate_cps": 298.3,
+        "f_burst_known_hz": 581.0,
+        "best_single_accel": {
+          "power": 40.57,
+          "freq_hz": 982.5742,
+          "z_drift": -8,
+          "obsid": "1050080176",
+          "n_trials": 191488000,
+          "p_global": 0.2965
+        },
+        "best_stack_z0": {
+          "power": 150.9,
+          "noise_2M": 80,
+          "freq_hz": 627.3281,
+          "p_global": 0.7969
+        },
+        "best_burst_band": {
+          "power": 26.04346573868162,
+          "freq_hz": 581.5546875,
+          "z": 16,
+          "p_global_burst_band": 1.0
+        },
+        "rms_ul95_single_pct": 2.95,
+        "rms_ul95_stack_pct": 0.61,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "4U 1728-34",
+        "obsids": [
+          "2587010101",
+          "2587010102"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 2785788,
+        "mean_rate_cps": 272.0,
+        "f_burst_known_hz": 363.0,
+        "best_single_accel": {
+          "power": 40.74,
+          "freq_hz": 155.2773,
+          "z_drift": -16,
+          "obsid": "2587010101",
+          "n_trials": 191488000,
+          "p_global": 0.2725
+        },
+        "best_stack_z0": {
+          "power": 163.7,
+          "noise_2M": 80,
+          "freq_hz": 705.8516,
+          "p_global": 0.02937
+        },
+        "best_burst_band": {
+          "power": 27.57047034939628,
+          "freq_hz": 359.17578125,
+          "z": -12,
+          "p_global_burst_band": 1.0
+        },
+        "rms_ul95_single_pct": 3.09,
+        "rms_ul95_stack_pct": 0.68,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "4U 1608-52",
+        "obsids": [
+          "1050070103",
+          "1050070109"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 1966343,
+        "mean_rate_cps": 192.0,
+        "f_burst_known_hz": 619.0,
+        "best_single_accel": {
+          "power": 36.26,
+          "freq_hz": 432.1367,
+          "z_drift": -8,
+          "obsid": "1050070103",
+          "n_trials": 191488000,
+          "p_global": 1.0
+        },
+        "best_stack_z0": {
+          "power": 152.4,
+          "noise_2M": 80,
+          "freq_hz": 1172.332,
+          "p_global": 0.5599
+        },
+        "best_burst_band": {
+          "power": 27.578188788521665,
+          "freq_hz": 616.53125,
+          "z": -2,
+          "p_global_burst_band": 1.0
+        },
+        "rms_ul95_single_pct": 3.51,
+        "rms_ul95_stack_pct": 0.77,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "4U 1702-429",
+        "obsids": [
+          "2587030102",
+          "2587030103"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 994594,
+        "mean_rate_cps": 97.1,
+        "f_burst_known_hz": 329.0,
+        "best_single_accel": {
+          "power": 37.35,
+          "freq_hz": 140.6875,
+          "z_drift": 0,
+          "obsid": "2587030102",
+          "n_trials": 191488000,
+          "p_global": 1.0
+        },
+        "best_stack_z0": {
+          "power": 152.9,
+          "noise_2M": 80,
+          "freq_hz": 439.8242,
+          "p_global": 0.4898
+        },
+        "best_burst_band": {
+          "power": 30.534352384025336,
+          "freq_hz": 329.94921875,
+          "z": 8,
+          "p_global_burst_band": 0.4077
+        },
+        "rms_ul95_single_pct": 4.99,
+        "rms_ul95_stack_pct": 1.09,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "GS 1826-238",
+        "obsids": [
+          "5050310101",
+          "5050310102"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 14470850,
+        "mean_rate_cps": 1413.2,
+        "f_burst_known_hz": 611.0,
+        "best_single_accel": {
+          "power": 40.94,
+          "freq_hz": 487.4102,
+          "z_drift": 16,
+          "obsid": "5050310101",
+          "n_trials": 191488000,
+          "p_global": 0.2463
+        },
+        "best_stack_z0": {
+          "power": 149.7,
+          "noise_2M": 80,
+          "freq_hz": 699.6367,
+          "p_global": 1.0
+        },
+        "best_burst_band": {
+          "power": 30.386576906243214,
+          "freq_hz": 613.73828125,
+          "z": 8,
+          "p_global_burst_band": 0.4389
+        },
+        "rms_ul95_single_pct": 1.36,
+        "rms_ul95_stack_pct": 0.28,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "4U 1735-44",
+        "obsids": [
+          "1050500102",
+          "4050500104"
+        ],
+        "n_segments_256s": 40,
+        "exposure_s": 10240,
+        "n_photons_0p8_10keV": 9102940,
+        "mean_rate_cps": 889.0,
+        "f_burst_known_hz": null,
+        "best_single_accel": {
+          "power": 35.1,
+          "freq_hz": 805.168,
+          "z_drift": 0,
+          "obsid": "1050500102",
+          "n_trials": 191488000,
+          "p_global": 1.0
+        },
+        "best_stack_z0": {
+          "power": 155.8,
+          "noise_2M": 80,
+          "freq_hz": 1023.5625,
+          "p_global": 0.2368
+        },
+        "best_burst_band": null,
+        "rms_ul95_single_pct": 1.61,
+        "rms_ul95_stack_pct": 0.36,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "Ser X-1",
+        "obsids": [
+          "7700020102"
+        ],
+        "n_segments_256s": 14,
+        "exposure_s": 3584,
+        "n_photons_0p8_10keV": 5020733,
+        "mean_rate_cps": 1400.9,
+        "f_burst_known_hz": null,
+        "best_single_accel": {
+          "power": 39.05,
+          "freq_hz": 540.2227,
+          "z_drift": 14,
+          "obsid": "7700020102",
+          "n_trials": 67020800,
+          "p_global": 0.2225
+        },
+        "best_stack_z0": {
+          "power": 77.6,
+          "noise_2M": 28,
+          "freq_hz": 945.8789,
+          "p_global": 0.4258
+        },
+        "best_burst_band": null,
+        "rms_ul95_single_pct": 1.34,
+        "rms_ul95_stack_pct": 0.41,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      },
+      {
+        "target": "4U 1820-30",
+        "obsids": [
+          "4680010119"
+        ],
+        "n_segments_256s": 11,
+        "exposure_s": 2816,
+        "n_photons_0p8_10keV": 4175881,
+        "mean_rate_cps": 1482.9,
+        "f_burst_known_hz": null,
+        "best_single_accel": {
+          "power": 34.75,
+          "freq_hz": 852.4492,
+          "z_drift": -14,
+          "obsid": "4680010119",
+          "n_trials": 52659200,
+          "p_global": 1.0
+        },
+        "best_stack_z0": {
+          "power": 67.2,
+          "noise_2M": 22,
+          "freq_hz": 1096.3633,
+          "p_global": 0.5186
+        },
+        "best_burst_band": null,
+        "rms_ul95_single_pct": 1.24,
+        "rms_ul95_stack_pct": 0.43,
+        "verdict": "NULL_UPPER_LIMIT",
+        "ul_method": "exact noncentral chi2 inversion (Groth 1975, ApJS 29, 285)"
+      }
+    ]
+  }
+}
