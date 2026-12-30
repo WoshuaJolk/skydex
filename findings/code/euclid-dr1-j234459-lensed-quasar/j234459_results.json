@@ -1,0 +1,289 @@
+{
+  "target": {
+    "jname": "J234459.37-593859.5",
+    "gaia_dr3_source_id": "6488505710812820864",
+    "ra_deg": 356.247392,
+    "dec_deg": -59.649848,
+    "euclid_survey": "WIDE",
+    "euclid_tile_index": 102011935,
+    "selection_channel": "CH2_PAIR",
+    "gaia_g_mag": 20.534,
+    "allwise_w1_w2": 0.751,
+    "gaia_qsoc_z": 3.828,
+    "grade": "SILVER",
+    "silver_caveat_reasons": [
+      "G_off_axis(t=0.20,d_perp=0.62)"
+    ]
+  },
+  "geometry_and_morphology": {
+    "separation_arcsec": 2.125,
+    "fwhm_A_vis_arcsec": 0.23,
+    "fwhm_B_vis_arcsec": 0.231,
+    "deflector_re_arcsec": 1.8,
+    "deflector_n_sersic": 0.94,
+    "deflector_t_proj": 0.203,
+    "deflector_d_perp_arcsec": 0.617,
+    "deflector_snr_nir_h": 181.84,
+    "deflector_vis_minus_h": 3.861,
+    "deflector_redness_vs_A_mag": 4.381,
+    "fitted_centroids_51px": {
+      "A": [
+        24.859,
+        25.154
+      ],
+      "B": [
+        27.576,
+        46.225
+      ],
+      "G": [
+        31.527,
+        28.65
+      ]
+    },
+    "fit_cutout_shape_px": [
+      51,
+      51
+    ],
+    "pixel_scale_arcsec": 0.1
+  },
+  "model_selection_vis_plus_nirh": {
+    "n_pixels_per_band": 1467,
+    "total_pixels_2band": 2934,
+    "models": {
+      "H0_binary_2psf": {
+        "free_params_k": 8,
+        "chi2": 84559.0,
+        "bic": 84622.8,
+        "dBIC_H_lens_minus_null": 32466.1
+      },
+      "H0_1psf_plus_galaxy": {
+        "free_params_k": 12,
+        "chi2": 114805.5,
+        "bic": 114901.3,
+        "dBIC_H_lens_minus_null": 62744.6
+      },
+      "H_lens_2psf_plus_sersic": {
+        "free_params_k": 16,
+        "chi2": 52029.0,
+        "bic": 52156.7,
+        "dBIC_H_lens_minus_null": 0.0
+      }
+    }
+  },
+  "achromaticity": {
+    "bands_available": [
+      "VIS",
+      "NIR_J",
+      "NIR_H"
+    ],
+    "nir_y_available": false,
+    "max_achrom_sigma": 0.1,
+    "color_comparisons": {
+      "NIR_J-NIR_H": {
+        "cA": -0.424,
+        "cB": -0.416,
+        "diff": -0.008,
+        "err": 0.08,
+        "sigma": 0.1
+      },
+      "VIS-NIR_H": {
+        "cA": -0.52,
+        "cB": -0.524,
+        "diff": 0.004,
+        "err": 0.089,
+        "sigma": 0.04
+      }
+    }
+  },
+  "photometry_ab": {
+    "VIS": {
+      "mags": {
+        "A": [
+          20.619,
+          0.048
+        ],
+        "B": [
+          20.859,
+          0.049
+        ],
+        "G": [
+          24.707,
+          0.366
+        ]
+      },
+      "snrs": {
+        "A": 42.12,
+        "B": 37.7,
+        "G": 2.99
+      }
+    },
+    "NIR_J": {
+      "mags": {
+        "A": [
+          20.715,
+          0.04
+        ],
+        "B": [
+          20.967,
+          0.04
+        ],
+        "G": [
+          21.221,
+          0.041
+        ]
+      },
+      "snrs": {
+        "A": 424.69,
+        "B": 377.02,
+        "G": 122.2
+      }
+    },
+    "NIR_H": {
+      "mags": {
+        "A": [
+          21.139,
+          0.04
+        ],
+        "B": [
+          21.383,
+          0.04
+        ],
+        "G": [
+          20.846,
+          0.04
+        ]
+      },
+      "snrs": {
+        "A": 325.85,
+        "B": 291.05,
+        "G": 181.84
+      }
+    }
+  },
+  "lenstronomy_sie_shear": {
+    "theta_E_arcsec": 1.356,
+    "ellip": 0.424,
+    "shear": 0.031,
+    "mu_A": -0.56,
+    "mu_B": 2.14,
+    "mu_tot": 2.7,
+    "opposite_parity": true,
+    "src_plane_rms_arcsec": 0.2517,
+    "mass_light_offset_arcsec": 0.078
+  },
+  "euclid_mer_counterparts": [
+    {
+      "object_id": -3562473846596498534,
+      "right_ascension": 356.2473846362921,
+      "declination": -59.64985341587032,
+      "flux_vis_psf": 17.316709518432617,
+      "flux_y_templfit": 25.03316879272461,
+      "flux_j_templfit": 25.05026626586914,
+      "flux_h_templfit": 20.30093765258789,
+      "point_like_prob": 0.9918771386146545,
+      "extended_prob": null,
+      "phz_median": 0.10000000149011612,
+      "phz_classification": 1
+    },
+    {
+      "object_id": -3562472335596492701,
+      "right_ascension": 356.247233505842,
+      "declination": -59.64927012597604,
+      "flux_vis_psf": 11.697755813598633,
+      "flux_y_templfit": 20.686357498168945,
+      "flux_j_templfit": 18.380754470825195,
+      "flux_h_templfit": 14.944374084472656,
+      "point_like_prob": 0.9883833527565002,
+      "extended_prob": null,
+      "phz_median": 0.09000000357627869,
+      "phz_classification": 1
+    },
+    {
+      "object_id": -3562489386596492759,
+      "right_ascension": 356.24893863713356,
+      "declination": -59.64927598907661,
+      "flux_vis_psf": 0.17269043624401093,
+      "flux_y_templfit": 0.6521924734115601,
+      "flux_j_templfit": 0.49894362688064575,
+      "flux_h_templfit": 0.49807479977607727,
+      "point_like_prob": 0.0027784716803580523,
+      "extended_prob": null,
+      "phz_median": 1.350000023841858,
+      "phz_classification": 2
+    },
+    {
+      "object_id": -3562489842596504909,
+      "right_ascension": 356.2489842281372,
+      "declination": -59.650490991113955,
+      "flux_vis_psf": 0.04120955616235733,
+      "flux_y_templfit": 0.3149302005767822,
+      "flux_j_templfit": 0.6886171698570251,
+      "flux_h_templfit": 0.9937741160392761,
+      "point_like_prob": 0.0003524854255374521,
+      "extended_prob": null,
+      "phz_median": 2.740000009536743,
+      "phz_classification": 2
+    }
+  ],
+  "novelty_checks": {
+    "nearest_known_lens_master_29465_arcsec": 137.7,
+    "lemon_2023_lensed_qso_matches": 0,
+    "vizier_lens_catalog_matches": 0,
+    "simbad_matches_within_30arcsec": [
+      {
+        "id": "UCAC4 152-215143",
+        "otype": "*",
+        "otype_txt": "*",
+        "z": 2.3920167353752575e-05,
+        "sep": 20.86
+      }
+    ],
+    "ned_matches_within_30arcsec": [
+      {
+        "name": "WISEA J234459.36-593859.9",
+        "type": "UvS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "WISEA J234459.11-593912.0",
+        "type": "IrS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "WISEA J234500.54-593849.7",
+        "type": "IrS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "WISEA J234501.49-593912.8",
+        "type": "UvS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "GALEXASC J234457.22-593841.7",
+        "type": "UvS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "WISEA J234501.34-593839.3",
+        "type": "UvS",
+        "z": "",
+        "sep_arcmin": ""
+      },
+      {
+        "name": "WISEA J234457.95-593922.7",
+        "type": "IrS",
+        "z": "",
+        "sep_arcmin": ""
+      }
+    ],
+    "nasa_ads_matches": 0,
+    "sdss_spec_matches": 0,
+    "desi_dr1_spec_matches": 0
+  }
+}
