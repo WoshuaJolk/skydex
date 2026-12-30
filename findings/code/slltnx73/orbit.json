@@ -1,0 +1,38 @@
+{
+ "object": "SLLTNX73",
+ "frame": "barycentric, ICRF equatorial, au and au/day",
+ "epoch_mjd_utc": 60161.584173,
+ "state": [
+  16.643846432084583,
+  -22.351327281479644,
+  -15.190081004394289,
+  0.003308662465937997,
+  0.0015792339518245738,
+  0.001379273911959435
+ ],
+ "a_au": 89.0296,
+ "a_formal_sigma": 0.6521,
+ "a_adopted_sigma": 1.5,
+ "e": 0.64355,
+ "e_formal_sigma": 0.00292,
+ "i_deg": 13.08513,
+ "node_deg": 345.9351,
+ "peri_deg": 316.785,
+ "mean_anomaly_deg": 359.769,
+ "q_au": 31.735,
+ "chi2": 7.5,
+ "dof": 10,
+ "note": "without the night of 11 June 2023 the semimajor axis is not determined",
+ "heliocentric_for_3d_view": {
+  "a": 89.92953,
+  "e": 0.647097,
+  "i": 13.06972,
+  "node": 346.01427,
+  "peri": 316.99914,
+  "M0": 359.72779,
+  "n": 0.001155715,
+  "epoch": 2460162.084173,
+  "label": "SLLTNX73",
+  "color": "#4f7391"
+ }
+}
