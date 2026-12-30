@@ -1,0 +1,7 @@
+year,date,survey,freq_ghz,flux_mjy,error_mjy,status
+1995.881,1995-11-18,FIRST,1.40,6.53,0.14,Detected
+2019.307,2019-04-22,RACS-low,0.89,0.80,,Not seen (3 sigma limit)
+2019.434,2019-06-08,VLASS 1.2,3.00,0.40,,Not seen (3 sigma limit)
+2021.005,2021-01-02,RACS-mid,1.37,0.60,,Not seen (3 sigma limit)
+2021.773,2021-10-10,VLASS 2.2,3.00,0.40,,Not seen (3 sigma limit)
+2024.533,2024-07-13,VLASS 3.2,3.00,0.40,,Not seen (3 sigma limit)

@@ -1,0 +1,6 @@
+date,source,band,magnitude,note
+1950s,POSS-I (USNO-B1),blue,18.8,ordinary faint galaxy
+1992-04-23 to 1992-04-27,POSS-II red plates 502 and 503,F,18.1,ordinary faint galaxy
+1994-01-16,POSS-II blue plate SJ05659 (40 min),B_J,14.1,star-like; same profile as stars of that magnitude; calibrated on APASS neighbours
+1995-04-22,POSS-II blue plate SJ06201,B_J,17.8,ordinary faint galaxy
+2004,SDSS,g,18.58,Petrosian magnitude; blue emission-line dwarf
