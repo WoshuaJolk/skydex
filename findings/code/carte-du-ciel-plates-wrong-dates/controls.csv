@@ -1,0 +1,5 @@
+test,motions_turned_by,plates,median_error_years,over_3_sigma,over_4_sigma,over_5_sigma,over_6_sigma,plates_with_100_stars,of_these_over_5_sigma,largest_of_these_in_sigma
+"zones -2 to +31, plate by plate",0,6227,0.84,20,8,7,5,5654,7,16.73
+"zones -2 to +31, plate by plate",90,6227,0.84,20,0,0,0,5653,0,3.9
+"AC 2000.2, whole sky",0,16957,1.59,111,17,5,4,11020,3,17.94
+"AC 2000.2, whole sky",90,16957,1.59,93,8,1,0,11021,0,4.9
