@@ -1,0 +1,8 @@
+galaxy,nights_planned,nights_used,years,followed_light_1_to_2,followed_light_2_to_5,followed_light_over_5,own_galaxy_left_out,fell_once_by_light_curve,turned_away_in_green,cant_tell_in_green,counted,swinging_by_light_curve,swinging_struck_place,swinging,empty_places,empty_places_called_dark,found_1_year_made_up,found_1_year_real,outcome
+Messier 51,35,32,16.079,466,2536,4695,28,1,0,1,0,4,1,3,7826,0,0.354,0.501,counted
+NGC 628,43,37,15.749,253,2275,2381,14,0,0,0,0,4,0,4,5051,1,0.374,0.434,counted
+NGC 4258,56,51,16.972,827,1262,1329,22,0,0,0,0,0,0,0,3457,0,0.453,0.489,counted
+Messier 81,65,57,16.969,1278,570,204,19,0,0,0,0,3,1,2,2118,0,0.631,0.678,counted
+NGC 6946,69,60,17.139,831,2926,3967,189,1,1,0,0,3,1,2,8813,0,0.609,0.704,counted
+NGC 4258 (first run),56,42,16.958,62,734,1009,19,0,0,0,0,0,0,0,1831,0,0.368,0.382,"told beside, not in the sum"
+NGC 2903,35,,,,,,,,,,,,,,1997,0,0.28,0.278,left out: 0.30 wanted

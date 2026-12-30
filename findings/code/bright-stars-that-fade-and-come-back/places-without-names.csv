@@ -1,0 +1,51 @@
+place,galaxy,light,what,answer,first_dark_day,last_dark_day,lowest_share,note
+P01,Messier 51,1.49,quiet beside a star,not,,,0.52,
+P02,Messier 51,2.13,swinging (struck before: the missing light is not at the star),not,,,0.52,
+P03,NGC 628,24.99,quiet beside a star,not,,,0.96,
+P04,NGC 628,9.94,swinging,can't tell,,,0.20,depends on the zero (back/not/not)
+P05,NGC 6946,1.82,quiet alone,not,,,0.65,
+P06,Messier 81,1.07,quiet alone,not,,,0.77,
+P07,NGC 628,2.46,quiet alone,not,,,0.53,
+P08,Messier 51,2.46,quiet beside a star,not,,,0.81,
+P09,Messier 81,1.79,quiet beside a star,not,,,0.69,
+P10,Messier 51,3.04,quiet beside a star,not,,,0.59,
+P11,Messier 51,2.25,quiet beside a star,not,,,0.78,
+P12,NGC 6946,8.20,the star in NGC 6946,not,,,0.38,the fit puts a second point within 2.2 pixels
+P13,NGC 6946,6.27,quiet alone,not,,,0.85,the fit puts a second point within 2.2 pixels
+P14,NGC 6946,14.34,swinging,not,,,0.32,the fit puts a second point within 2.2 pixels
+P15,NGC 6946,8.46,quiet beside a star,can't tell,,,,the place lies within 10 pixels of missing or overexposed pixels
+P16,NGC 628,21.41,swinging,back,2447.0,2500.0,0.20,
+P17,NGC 6946,8.68,quiet beside a star,not,,,0.55,
+P18,Messier 51,2.29,quiet alone,not,,,0.77,
+P19,NGC 6946,9.64,quiet alone,not,,,0.80,the fit puts a second point within 2.2 pixels
+P20,Messier 81,2.32,swinging (struck before: the missing light is not at the star),can't tell,,,,the place lies within 10 pixels of missing or overexposed pixels
+P21,Messier 51,2.48,quiet alone,not,,,0.81,
+P22,Messier 51,2.45,quiet alone,not,,,0.75,
+P23,Messier 51,4.66,quiet beside a star,not,,,0.86,
+P24,Messier 81,1.26,swinging,can't tell,,,,9 nights count; the fit puts a second point within 2.2 pixels
+P25,NGC 628,10.66,quiet beside a star,not,,,0.80,
+P26,Messier 51,4.74,swinging,back,3427.9,3714.0,-0.02,
+P27,Messier 51,2.02,quiet alone,not,,,0.80,
+P28,Messier 51,19.63,swinging,not,,,0.44,
+P29,NGC 628,2.71,swinging,can't tell,,,0.23,depends on the zero (back/not/not)
+P30,NGC 628,2.46,quiet alone,not,,,0.80,
+P31,NGC 6946,2.43,swinging,can't tell,,,-0.26,depends on the zero (back/not/not); the fit puts a second point within 2.2 pixels
+P32,NGC 6946,8.75,quiet alone,not,,,0.84,
+P33,NGC 628,2.80,swinging,back,3152.3,3265.0,0.17,
+P34,Messier 51,22.82,quiet alone,not,,,0.94,the fit puts a second point within 2.2 pixels
+P35,Messier 81,1.09,quiet alone,not,,,0.68,
+P36,NGC 6946,6.26,quiet beside a star,not,,,0.88,the fit puts a second point within 2.2 pixels
+P37,Messier 51,2.45,the star in Messier 51,not,,,0.33,
+P38,Messier 51,2.10,quiet alone,not,,,0.70,
+P39,Messier 81,1.17,swinging,back,4599.1,4724.2,0.05,
+P40,NGC 6946,2.92,swinging (struck before: the missing light is not at the star),can't tell,,,,6 nights count
+P41,NGC 6946,9.92,quiet alone,not,,,0.60,
+P42,NGC 6946,6.25,quiet alone,not,,,0.81,the fit puts a second point within 2.2 pixels
+P43,NGC 6946,9.10,quiet beside a star,not,,,0.79,
+P44,NGC 6946,3.13,quiet beside a star,not,,,0.72,
+P45,NGC 6946,6.99,quiet beside a star,not,,,0.67,
+P46,Messier 51,1.84,quiet beside a star,not,,,0.72,
+P47,Messier 51,1.31,swinging,can't tell,,,,the place lies within 10 pixels of missing or overexposed pixels
+P48,Messier 51,2.20,quiet alone,not,,,0.63,
+P49,Messier 51,2.50,quiet beside a star,not,,,0.74,
+P50,NGC 6946,13.81,quiet alone,not,,,0.90,

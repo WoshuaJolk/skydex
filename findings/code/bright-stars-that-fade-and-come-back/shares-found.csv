@@ -1,0 +1,121 @@
+galaxy,put_on,falls_to_percent,years,light_1_to_2,light_2_to_5,light_over_5
+Messier 51,real stars,10,0.25,0.0194,0.0386,0.0414
+Messier 51,real stars,10,0.5,0.1011,0.1414,0.2186
+Messier 51,real stars,10,1,0.3570,0.4543,0.5471
+Messier 51,real stars,10,2,0.5376,0.6571,0.7257
+Messier 51,real stars,10,4,0.5355,0.6271,0.6114
+Messier 51,real stars,20,0.25,0.0108,0.0286,0.0314
+Messier 51,real stars,20,0.5,0.0473,0.0900,0.1814
+Messier 51,real stars,20,1,0.1849,0.3029,0.4343
+Messier 51,real stars,20,2,0.4065,0.5586,0.7043
+Messier 51,real stars,20,4,0.4129,0.5600,0.5986
+Messier 51,made-up stars,10,0.25,0.0054,0.0304,0.0315
+Messier 51,made-up stars,10,0.5,0.0538,0.0984,0.1335
+Messier 51,made-up stars,10,1,0.1613,0.2842,0.3796
+Messier 51,made-up stars,10,2,0.2849,0.4496,0.5647
+Messier 51,made-up stars,10,4,0.2554,0.3966,0.4777
+Messier 51,made-up stars,20,0.25,0.0054,0.0172,0.0290
+Messier 51,made-up stars,20,0.5,0.0296,0.0562,0.1076
+Messier 51,made-up stars,20,1,0.0941,0.2131,0.3319
+Messier 51,made-up stars,20,2,0.1747,0.3505,0.5117
+Messier 51,made-up stars,20,4,0.1882,0.3294,0.4345
+NGC 628,real stars,10,0.25,0.0316,0.0514,0.0557
+NGC 628,real stars,10,0.5,0.1028,0.1371,0.1900
+NGC 628,real stars,10,1,0.3004,0.3929,0.4757
+NGC 628,real stars,10,2,0.5889,0.7243,0.7471
+NGC 628,real stars,10,4,0.4506,0.5443,0.6300
+NGC 628,real stars,20,0.25,0.0316,0.0257,0.0443
+NGC 628,real stars,20,0.5,0.0474,0.1157,0.1786
+NGC 628,real stars,20,1,0.1542,0.2671,0.4457
+NGC 628,real stars,20,2,0.4269,0.5957,0.7286
+NGC 628,real stars,20,4,0.3676,0.5371,0.6257
+NGC 628,made-up stars,10,0.25,0.0122,0.0357,0.0579
+NGC 628,made-up stars,10,0.5,0.0467,0.1197,0.1651
+NGC 628,made-up stars,10,1,0.1220,0.2920,0.4324
+NGC 628,made-up stars,10,2,0.2988,0.5652,0.6875
+NGC 628,made-up stars,10,4,0.2703,0.4618,0.5645
+NGC 628,made-up stars,20,0.25,0.0061,0.0219,0.0479
+NGC 628,made-up stars,20,0.5,0.0203,0.0752,0.1312
+NGC 628,made-up stars,20,1,0.0508,0.2256,0.3573
+NGC 628,made-up stars,20,2,0.1504,0.4361,0.5844
+NGC 628,made-up stars,20,4,0.1687,0.3954,0.5052
+NGC 4258,real stars,10,0.25,0.0557,0.0671,0.0829
+NGC 4258,real stars,10,0.5,0.1829,0.2657,0.2614
+NGC 4258,real stars,10,1,0.4114,0.4571,0.5200
+NGC 4258,real stars,10,2,0.5786,0.6971,0.7529
+NGC 4258,real stars,10,4,0.5971,0.6557,0.6671
+NGC 4258,real stars,20,0.25,0.0300,0.0443,0.0486
+NGC 4258,real stars,20,0.5,0.1257,0.1857,0.2257
+NGC 4258,real stars,20,1,0.2957,0.4086,0.4571
+NGC 4258,real stars,20,2,0.4643,0.5629,0.7271
+NGC 4258,real stars,20,4,0.4357,0.6114,0.6614
+NGC 4258,made-up stars,10,0.25,0.0267,0.0687,0.0641
+NGC 4258,made-up stars,10,0.5,0.1238,0.1889,0.2252
+NGC 4258,made-up stars,10,1,0.2729,0.4131,0.4817
+NGC 4258,made-up stars,10,2,0.4332,0.5859,0.6816
+NGC 4258,made-up stars,10,4,0.4754,0.5616,0.6324
+NGC 4258,made-up stars,20,0.25,0.0267,0.0394,0.0589
+NGC 4258,made-up stars,20,0.5,0.0703,0.1525,0.2155
+NGC 4258,made-up stars,20,1,0.1927,0.3253,0.4273
+NGC 4258,made-up stars,20,2,0.2714,0.4798,0.6174
+NGC 4258,made-up stars,20,4,0.2869,0.4758,0.6003
+Messier 81,real stars,10,0.25,0.0829,0.0756,0.1029
+Messier 81,real stars,10,0.5,0.2571,0.2601,0.2892
+Messier 81,real stars,10,1,0.6029,0.6714,0.6961
+Messier 81,real stars,10,2,0.7586,0.7698,0.7549
+Messier 81,real stars,10,4,0.6100,0.6819,0.6912
+Messier 81,real stars,20,0.25,0.0671,0.0808,0.0637
+Messier 81,real stars,20,0.5,0.2086,0.2847,0.3235
+Messier 81,real stars,20,1,0.5286,0.6134,0.6814
+Messier 81,real stars,20,2,0.7129,0.7698,0.7696
+Messier 81,real stars,20,4,0.5743,0.6749,0.7402
+Messier 81,made-up stars,10,0.25,0.0651,0.0642,0.1079
+Messier 81,made-up stars,10,0.5,0.1844,0.2582,0.2540
+Messier 81,made-up stars,10,1,0.5068,0.6009,0.6921
+Messier 81,made-up stars,10,2,0.6523,0.6964,0.7714
+Messier 81,made-up stars,10,4,0.5288,0.5947,0.6540
+Messier 81,made-up stars,20,0.25,0.0381,0.0626,0.0730
+Messier 81,made-up stars,20,0.5,0.1514,0.1784,0.2032
+Messier 81,made-up stars,20,1,0.3528,0.4820,0.6317
+Messier 81,made-up stars,20,2,0.4729,0.5649,0.7810
+Messier 81,made-up stars,20,4,0.4188,0.5149,0.6667
+NGC 6946,real stars,10,0.25,0.0286,0.0657,0.0571
+NGC 6946,real stars,10,0.5,0.1714,0.2143,0.2357
+NGC 6946,real stars,10,1,0.5757,0.6829,0.7243
+NGC 6946,real stars,10,2,0.7329,0.8129,0.7943
+NGC 6946,real stars,10,4,0.5271,0.6257,0.6829
+NGC 6946,real stars,20,0.25,0.0186,0.0329,0.0386
+NGC 6946,real stars,20,0.5,0.0857,0.1486,0.2286
+NGC 6946,real stars,20,1,0.3529,0.5529,0.7243
+NGC 6946,real stars,20,2,0.6029,0.7543,0.8186
+NGC 6946,real stars,20,4,0.4300,0.5686,0.6986
+NGC 6946,made-up stars,10,0.25,0.0163,0.0277,0.0433
+NGC 6946,made-up stars,10,0.5,0.0894,0.1641,0.2234
+NGC 6946,made-up stars,10,1,0.3157,0.5474,0.6478
+NGC 6946,made-up stars,10,2,0.4377,0.6373,0.7202
+NGC 6946,made-up stars,10,4,0.3564,0.5353,0.6389
+NGC 6946,made-up stars,20,0.25,0.0068,0.0277,0.0362
+NGC 6946,made-up stars,20,0.5,0.0434,0.1150,0.1705
+NGC 6946,made-up stars,20,1,0.1829,0.4072,0.5589
+NGC 6946,made-up stars,20,2,0.2764,0.5323,0.6433
+NGC 6946,made-up stars,20,4,0.2547,0.4626,0.5644
+NGC 4258 (first run),real stars,10,0.25,0.0645,0.0543,0.0543
+NGC 4258 (first run),real stars,10,0.5,0.1129,0.1329,0.1986
+NGC 4258 (first run),real stars,10,1,0.3226,0.3529,0.4114
+NGC 4258 (first run),real stars,10,2,0.2581,0.5314,0.6114
+NGC 4258 (first run),real stars,10,4,0.3387,0.6243,0.6543
+NGC 4258 (first run),real stars,20,0.25,0.0161,0.0271,0.0300
+NGC 4258 (first run),real stars,20,0.5,0.0968,0.0986,0.1671
+NGC 4258 (first run),real stars,20,1,0.2097,0.2714,0.3357
+NGC 4258 (first run),real stars,20,2,0.3871,0.4100,0.5057
+NGC 4258 (first run),real stars,20,4,0.3387,0.4600,0.5529
+NGC 4258 (first run),made-up stars,10,0.25,0.0000,0.0441,0.0603
+NGC 4258 (first run),made-up stars,10,0.5,0.0526,0.1494,0.2076
+NGC 4258 (first run),made-up stars,10,1,0.0526,0.3276,0.3896
+NGC 4258 (first run),made-up stars,10,2,0.2456,0.4693,0.5808
+NGC 4258 (first run),made-up stars,10,4,0.2281,0.5115,0.6288
+NGC 4258 (first run),made-up stars,20,0.25,0.0175,0.0153,0.0368
+NGC 4258 (first run),made-up stars,20,0.5,0.0000,0.0900,0.1513
+NGC 4258 (first run),made-up stars,20,1,0.0175,0.1992,0.3446
+NGC 4258 (first run),made-up stars,20,2,0.1053,0.3257,0.4969
+NGC 4258 (first run),made-up stars,20,4,0.0702,0.3812,0.5665

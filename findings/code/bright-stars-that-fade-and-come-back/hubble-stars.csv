@@ -1,0 +1,16 @@
+star,what,ra_deg,dec_deg,word,neighbors_fitted
+S01,the star in NGC 6946,308.763543,60.182043,changed,3
+S02,alone,308.770661,60.179651,steady,0
+S03,beside a star,308.762959,60.184043,changed,4
+S04,beside a star,308.764074,60.182515,can't tell,2
+S05,beside a star,308.762598,60.185376,steady,3
+S06,beside a star,308.768487,60.182471,steady,4
+S07,beside a star,308.768627,60.182374,steady,2
+S08,beside a star,308.768850,60.182082,can't tell,4
+S09,alone,308.767429,60.184527,can't tell,4
+S10,alone,308.765893,60.184639,steady,2
+S11,alone,308.756563,60.185003,steady,0
+S12,alone,308.758180,60.182558,steady,4
+S13,beside a star,308.760526,60.181946,steady,4
+S14,alone,308.770190,60.181985,steady,5
+S15,alone,308.770076,60.180262,steady,5
