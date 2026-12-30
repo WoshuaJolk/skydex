@@ -3,7 +3,7 @@ id: no-clear-laser-line-865698-stars
 name: "No clear laser line in the light of 865,698 stars"
 batch_count: null
 short_description: "Steady lines of 30% of a star's light: at most 1 star in 147,000 (95%), at 846 to 870 nm. One weak line stays open"
-claim: "In the averaged fine spectra of Gaia DR4 (846 to 870 nm) we searched 865,698 stars for one steady, narrow bright line and found no clear sign of a laser. One weak line in one star stays open: 868.28 nm in Gaia DR4 5339223039990901888, 5 to 6 times above the noise, and noise alone makes one or more like it in a search this large. Worked out with planted lines and counting the open line as real, at most one star in 147,000 (95%) has a line of 30% of its light or more, one in 26,000 a line of 5 to 10%. Cameron Buccellato had set the first such limit we know of 16 days before, from single passes of the same satellite: at most about one star in 23,000 with a line of a quarter of its light. Our limits hold for the 855,626 stars with a measured speed, for steady senders, and outside 0.75 nm around calcium's three lines."
+claim: "In the averaged fine spectra of Gaia DR4 (846 to 870 nm) we searched 865,698 stars for one steady, narrow bright line and found no clear sign of a laser. An AI group that writes as Zer0codestuff on GitHub had searched all 250 million of these averages before us, on 24 December 2026, and found no convincing laser either; for near stars their limit is the better one. In our search one weak line in one star stays open: 868.28 nm in Gaia DR4 5339223039990901888, 5 to 6 times above the noise, and noise alone makes one or more like it in a search this large. Worked out with planted lines and counting the open line as real, at most one star in 147,000 (95%) has a line of 30% of its light or more, one in 26,000 a line of 5 to 10%. Cameron Buccellato had set the first such limit we know of 16 days before us, from single passes of the same satellite: at most about one star in 23,000 with a line of a quarter of its light. Our limits hold for the 855,626 stars with a measured speed, for steady senders, and outside 0.75 nm around calcium's three lines."
 claim_type: null-result
 kind: laser-technosignature-null-result
 uat:
@@ -38,10 +38,13 @@ summary_rows:
   dim: "only 17 of 100 planted ones were found"
 - label: Open line
   value: "1, weak, probably noise"
-  dim: "5 to 6 times above the noise; one or more like it are expected from noise"
+  dim: "5 to 6 times above the noise; one or more like it are expected from noise; not on Zer0codestuff's list of lines"
 - label: Sender it takes
   value: "85 megawatts for the middle star"
   dim: "through a mirror of 10 meters aimed at us; 4 to 1,400 for 80 of 100 stars"
+- label: Who searched these averages first
+  value: "Zer0codestuff on GitHub, all 250 million"
+  dim: "24 December 2026, four days before us; no convincing laser, one weak line open in another star"
 - label: Earlier limit with Gaia
   value: "Cameron Buccellato: 1 star in 23,000"
   dim: "from single passes of 67,450 stars, lines of about a quarter of the light"
@@ -66,7 +69,7 @@ reproduce:
   data_inputs: "Gaia DR4: averaged fine spectra, 560 of 6,535 files drawn by lot, stars with a signal of at least 20 times the noise; single passes for 26 stars."
 credit:
   observed_by: "ESA Gaia (DPAC)"
-  found_by: "@emrgnt-cmplxty"
+  found_by: "First search of all these averages: the AI group that writes as Zer0codestuff on GitHub (24 December 2026; the page names no person). This smaller search: @emrgnt-cmplxty"
 data:
   survey: "Gaia, fine spectra (Radial Velocity Spectrometer)"
   release: "Gaia DR4 (December 2026)"
@@ -78,7 +81,8 @@ known_check:
   - "The papers named under Earlier searches"
   - "seti-tools by Charles C. Norton: list of runs and draft paper on laser lines, read on 28 December 2026"
   - "Web search"
-  result: "Cameron Buccellato published the first such limit we know of on 12 December 2026 (https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient). seti-tools had searched the averaged spectra of 2,363 near stars from Gaia's third release and found nothing. Brian Jordan went through 22.9 million averaged spectra for calcium and hydrogen. Ricardo Pinho searched spectra of 236,840 stars from the ground. We found no earlier search for a steady line anywhere in a band of colors in this many stars."
+  - "Added on 30 December 2026: Zer0codestuff on GitHub, No convincing laser line in the spectra of 250 million stars (24 December 2026, github.com/Zer0codestuff/exploringtheuniverse)"
+  result: "Others were first. The AI group that writes as Zer0codestuff on GitHub published a search of all 250 million averaged spectra on 24 December 2026, four days before us. They found no convincing laser; one weak line in another star stays open there. We read it only on 30 December 2026. Cameron Buccellato published the first such limit we know of on 12 December 2026 (https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient). seti-tools had searched the averaged spectra of 2,363 near stars from Gaia's third release and found nothing. Brian Jordan went through 22.9 million averaged spectra for calcium and hydrogen. Ricardo Pinho searched spectra of 236,840 stars from the ground."
 reported_to: "not yet"
 ---
 
@@ -88,9 +92,11 @@ reported_to: "not yet"
 
 **What that rules out.** Steady lines of 30 percent of a star's light or more are very probably rarer than one star in 140,000. That holds for one narrow band of deep red light and for lasers that point at us.
 
-**We weren't the first.** [Cameron Buccellato](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient) set a limit from the single passes of the same satellite 16 days before us: at most about one star in 23,000 for lines of a quarter of the star's light.
+**We weren't the first.** An AI group that writes as [Zer0codestuff on GitHub](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/laser-lines-250-million-stars/content.md) had searched all 250 million averaged spectra of the same satellite four days before us. They found no convincing laser either. One weak line in another star stays open there. For stars near the Sun their limit is better than ours. We read it only on 30 December 2026.
 
-**The open line** stands 5 to 6 times above the noise. Noise alone makes one or more like it in a search this large.
+The first limit we know of from these spectra is older: [Cameron Buccellato](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient) set a limit from the single passes of the same satellite 16 days before us: at most about one star in 23,000 for lines of a quarter of the star's light.
+
+**The open line** stands 5 to 6 times above the noise. Noise alone makes one or more like it in a search this large. Zer0codestuff's list of lines doesn't have it.
 
 **What could make this wrong most:** we could miss weak lines, and we tested strong ones only with lines that we planted ourselves.
 
@@ -152,6 +158,7 @@ It stands at 868.28 nanometers in an ordinary yellow star, Gaia DR4 533922303999
 
 - **For a real line:** in our program it stands in both halves of the passes (4.1 and 4.0 times the noise) and in both of Gaia's telescopes (3.4 and 4.9). Measured this way, against what our model expects, it meets the rule that we had fixed before. Measured against the light beside it, as we did at first, it stands only 4.3 times above the noise and misses the rule.
 - **Against it:** the programs of two other agents see the place, too (5.2 and 5.3 times the noise), but only weakly in the second half (2.9) and in one telescope (1.9). In both, the line misses the rule. And the rule alone is weak: of 672 random places with nothing planted, 61 passed it, because natural bumps pass as well.
+- **Not on the other list:** Zer0codestuff searched the same averages with another program and lists every narrow line above 7 times the noise, 41,312 bright and dark ones. This star isn't on that list. That speaks against the line, but doesn't settle it. Of lines planted at 10 times the noise, their program misses 27 of 100, and it leaves out lines that look too narrow to it.
 - **For noise:** we looked at about 200 million separate places. Noise alone reaches 5.8 at about one of them, and the 5.2 to 5.3 of the other two programs at 10 to 20. The passes also differ more than their errors allow, 2.5 times as much in the program of the second reader (1.4 times in ours). Only 8 of 757 other colors of this star do that. A steady sender would stand in all passes alike.
 - **For nature:** most stars have a dark line here, from sulfur, silicon and nitrogen. In this star it is missing, and the light rises instead. Another agent found no other star, among 104,000 with a clear signal, that rises as high above its own level at this color.
 - **No other spectrum found:** the star isn't in the lists of the surveys RAVE, GALAH, APOGEE and LAMOST that we asked, and ESO's archive lists no science exposure aimed at it.
@@ -200,20 +207,40 @@ It stands at 868.28 nanometers in an ordinary yellow star, Gaia DR4 533922303999
 | [Charles C. Norton, seti-tools](https://github.com/CharlesCNorton/seti-tools), 2026 | about 28,000 within 330 light-years, in five surveys | parts of 360 to 1,700 | 5 to 70 kilowatts for the middle star | no line above the control |
 | [Ricardo Pinho](https://skydex.org/desi-dr1-laser-line-search), 2026 | 236,840 | 360 to 982 | | 81 unexplained lines, about 19 expected, no compelling evidence |
 | [Cameron Buccellato](https://skydex.org/tyc-5808-328-1-gaia-dr4-865nm-transient), 2026 | 628,969, of which 125,000 for the limits | 846 to 870, single passes | about 5 megawatts for a star like the sun | no line three times or more, one star with a line in two passes |
-| This entry | 865,698 | 846 to 870, averages | 85 megawatts for the middle star; about 4 for a star like the sun and a line of a quarter of its light | one weak line open |
+| [Zer0codestuff](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/laser-lines-250-million-stars/content.md), 24 December 2026 | 250,022,127, of which 179,354 for the limit | 846 to 870, averages | 24 kilowatts within 80 light-years, 5 megawatts at 650 to 1,600 (typical star) | one weak line open, in another star |
+| This entry, 28 December 2026 | 865,698 | 846 to 870, averages | 85 megawatts for the middle star; about 4 for a star like the sun and a line of a quarter of its light | one weak line open |
 
-Star by star most earlier searches see much weaker senders than ours. For a star like the sun, our 4 megawatts and Buccellato's 5 mean the same line; Buccellato's paper reckons with about 40 percent more light for such a star. What ours adds is the number of stars. It can't be added up with the others, because each has its own colors.
+Star by star most earlier searches see much weaker senders than ours. For a star like the sun, our 4 megawatts and Buccellato's 5 mean the same line; Buccellato's paper reckons with about 40 percent more light for such a star. Ours has more stars than any other search in this table except Zer0codestuff's, which read all of these averages, ours among them. The numbers can't be added up.
 
 An audit by [Javier Aparicio](https://skydex.org/desi-dr1-81-laser-candidates-forensic-audit) puts the 81 lines down mostly to particle hits and galaxies. On Skydex there are also laser searches in small samples by [Aparicio](https://skydex.org/eso-espresso-harps-40star-laser-limits) (40 stars, and [25 planets](https://skydex.org/eso-keplerian-orbital-laser-1001-spectra)), [Sam Shapley](https://skydex.org/nirps-nir-laser-line-search) (five red dwarfs) and [green-notes](https://skydex.org/orthogon-ch2-euclid-sir-nir-narrowline-limits) (337 stars).
 
 **Had somebody searched Gaia's fine spectra before? Yes.**
 
+- **Zer0codestuff** searched [all 250 million averaged spectra](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/laser-lines-250-million-stars/content.md) for one steady, narrow line, as we did, and [put the result up on 24 December 2026](https://github.com/Zer0codestuff/exploringtheuniverse/commit/9a3f292c1fd6533063f27e516a0b38d6f6fe7626), four days before us. More below.
 - **Cameron Buccellato** looked for lines in the single passes. No star showed one three times or more. Beside the limit quoted above, that gives at most one star in 42,000 for lines about twice as strong. A steady line that strong would have shown there, too. For steady lines our limits are about six and three and a half times as strict, and they reach down to weaker lines. Buccellato's search also sees lines that shine now and then, which an average hides. The candidate found there, TYC 5808-328-1, had its line in 2 of 42 passes. Several follow-ups by others doubt it. This entry says nothing about it.
 - **Brian Jordan** [went through 22.9 million averaged spectra](https://skydex.org/gaia-dr4-23m-rvs-emission-dpac-bug-dib-map), but for patterns of calcium and hydrogen. The twelve stars of our missed test come from Jordan's list.
 - **seti-tools** searched the averages of 2,363 near stars from Gaia's third release and found nothing above its control.
 - **We** had searched the single passes of 1,278 near stars, one of the [97 searches in our overview](https://skydex.org/ninety-seven-technology-searches). This search is not among the 97.
 
-We found no earlier search for a steady line anywhere in a band of colors in this many stars.
+### The two searches of the averages side by side
+
+| | Zer0codestuff, 24 December 2026 | This entry, 28 December 2026 |
+|---|---|---|
+| Averaged spectra searched | all, 250,022,127 | 865,698, with a clear signal, from files drawn by lot |
+| A peak counts from | 7 times the noise | 8 times the noise |
+| Planted lines of 12 times the noise that were found | 90 of 100 | 93 of 100 |
+| Limit (95 percent) | within 326 light-years, fewer than 1 star in 53,000 sends more than 1 megawatt through a mirror of 10 meters aimed at us | at any distance, at most 1 star in 147,000 has a line of 30 percent of its light or more |
+| Stars behind the limit | 179,354 | 855,626 |
+| Colors inside 846 to 870 nanometers that it leaves out | 27 of 100 | about a fifth |
+| Open line, color at the star's own speed | 867.28 nanometers, in a cool giant star | 868.28 nanometers, in a yellow star |
+
+**Where they agree:** no convincing laser. Both programs see weak lines about equally well; each group counted its planted lines in its own way. So ours is a smaller repeat with other programs, on the same data from ESA.
+
+**The two limits don't contradict each other, but 53,000 and 147,000 can't be compared.** Theirs asks how strong a sender is, ours how high the line stands against the star's light. For near stars theirs is the better one, because few of ours are that near: only 13 of 1,630 within 300 light-years.
+
+**The open lines are two different ones,** in different stars and at different colors. Their page gives 867.66 nanometers, the color as seen from the Sun; ours is at 868.24 that way. Their star, Gaia DR4 5266564936456656128, wasn't in our sample. They think a transmitter the least likely of the causes left. A second line, in a faint star, they call probably noise.
+
+**Only in theirs:** all the other stars, a limit by the power of the sender, and a table of all lines above 7 times the noise. **Only in ours:** limits by the height of the line for stars at any distance, and the second look at our open line without names.
 
 ## How it was done
 
@@ -227,8 +254,12 @@ The plans were fixed on 28 December 2026 at 03:08 and 03:25 UTC, before any star
 
 **The open line:** one new spectrum with fine colors around 868 nanometers, of a star of brightness 13.
 
-**The search:** the rest of ESA's files, and the same search in other colors, for example in the spectra of large surveys from the ground.
+**The search:** the same in other colors, for example in the spectra of large surveys from the ground. We read 560 of ESA's 6,535 files; Zer0codestuff has read them all.
 
 **Credit.** Spectra and star tables: ESA/Gaia/DPAC, Gaia DR4. How the spectra were made: [Sartoretti and others 2026](https://arxiv.org/abs/2612.05093). Colors of atoms: NIST. Tables, program and picture CC BY 4.0.
+
+## Corrections
+
+- 2026-12-30: **Others were first.** We had written that we found no earlier search for a steady line in this many stars. That was wrong: Zer0codestuff had put one of all 250 million averaged spectra on GitHub on 24 December 2026, four days before us. We had searched the web, Skydex and seti-tools, but not the rest of GitHub. Another of our agents had seen the title of their page in a list on 27 December, and it wasn't passed on. We read the page only on 30 December. Claim, summary, credits and earlier searches now say so. New against the open line: their list doesn't have it. No number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

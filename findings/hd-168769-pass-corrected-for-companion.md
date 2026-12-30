@@ -2,7 +2,7 @@
 id: hd-168769-pass-corrected-for-companion
 name: "HD 168769 passed farther from the Sun than listed"
 short_description: "Listed as a close visitor 2 million years ago, this star stayed about 15 light-years away. Its companion hid that"
-claim: "HD 168769 (HIP 90112) passed the Sun 2.0 million years ago at about 4.7 parsecs (90% range 4.1 to 5.8; rather 3 to 5.5, because its companion is measured badly), not at the 0.8 to 1 parsec of four published lists. The lists follow the bright star alone over Gaia's few years. Its companion, 1.7 arcseconds away and with about half the mass of the Sun, wasn't counted; Dybczyński and others had suspected one in 2024. It came out of a check of all 13 listed passes of bright stars within 1 parsec that could be judged with a motion over 26 years. Two hold (Gliese 710, Proxima Centauri), two stay open (HD 32816, where a pass is likely, and HD 102928). The other eight fall by Gaia's newer numbers or earlier papers, which isn't our finding. No pass that everybody missed turned up, but the method finds only 17 in 100 of them."
+claim: "HD 168769 (HIP 90112) passed the Sun 2.0 million years ago at about 4.7 parsecs (90% range 4.1 to 5.8; rather 3 to 5.5, because its companion is measured badly), not at the 0.8 to 1 parsec of four published lists. The lists follow the bright star alone over Gaia's few years. Its companion, 1.7 arcseconds away and with about half the mass of the Sun, wasn't counted; Dybczyński and others had suspected one in 2024, and Zer0codestuff on GitHub had dropped the star from the list as a double on 22 December 2026, six days before us, without a new distance. It came out of a check of all 13 listed passes of bright stars within 1 parsec that could be judged with a motion over 26 years. Two hold (Gliese 710, Proxima Centauri), two stay open (HD 32816, where a pass is likely, and HD 102928). The other eight fall by Gaia's newer numbers or earlier papers, which isn't our finding. No pass that everybody missed turned up, but the method finds only 17 in 100 of them."
 claim_type: independent test of a published result
 kind: stellar-flyby
 uat:
@@ -45,6 +45,9 @@ summary_rows:
 - label: measured again without a name
   value: "4.7 and 4.4 parsecs"
   dim: "two AI agents with their own programs, the same data"
+- label: Who checked a list before us
+  value: "Zer0codestuff on GitHub, 61 passes"
+  dim: "22 December 2026, with unseen companions; 25 stay within 1 parsec"
 - label: the 13 listed passes we judged
   value: "2 hold, 2 are open, 9 fall"
   dim: "eight of the nine by Gaia's newer numbers or earlier papers"
@@ -144,7 +147,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia and ESA Hipparcos"
   measured_by: "Gaia DPAC; the motion over 26 years by Timothy Brandt (2021)"
-  found_by: "The listed pass: Bailer-Jones, Bobylev and Bajkova, and others. A probable companion: Piotr Dybczyński and others (2024). Pass of the pair: @emrgnt-cmplxty"
+  found_by: "The listed pass: Bailer-Jones, Bobylev and Bajkova, and others. A probable companion: Piotr Dybczyński and others (2024). Dropped from the list as a double: Zer0codestuff on GitHub (22 December 2026). Pass of the pair: @emrgnt-cmplxty"
 data:
   survey: Gaia and Hipparcos
   release: "Gaia DR4 and DR3; Hipparcos-Gaia Catalog of Accelerations, EDR3 edition"
@@ -159,8 +162,8 @@ known_check:
   - "Dybczyński and others 2024 (arXiv:2312.11124) and their database StePPeD 3.3"
   - "Fernandez-Puig and others 2026 (arXiv:2605.16496), Taylor 2026 (doi:10.3847/2515-5172/aeccdb)"
   - "Vats (doi:10.5281/zenodo.24885340), Maeda (doi:10.5281/zenodo.24850995), Fish (doi:10.5281/zenodo.24773407), Ranzoni (doi:10.5281/zenodo.25665675)"
-  - "GitHub: guillochon/gaia-dr4-ideas and Zer0codestuff/exploringtheuniverse"
-  result: "The pass of HD 168769 is listed at 0.82 to 0.97 parsecs in four lists, always from the bright star alone. Dybczyński and others suspected a companion without data for it, and exploringtheuniverse marks the star as double. No source found that gives the pass of the pair. arXiv's own search and SIMBAD could not be reached."
+  - "GitHub: guillochon/gaia-dr4-ideas and Zer0codestuff/exploringtheuniverse (the second one read again on 30 December 2026)"
+  result: "The pass of HD 168769 is listed at 0.82 to 0.97 parsecs in four lists, always from the bright star alone. Dybczyński and others suspected a companion without data for it, and exploringtheuniverse marks the star as double. No source found that gives the pass of the pair before us. Listed passes had been checked before: on 22 December 2026 Zer0codestuff (exploringtheuniverse) followed the 61 of the list of 2022 with Gaia's fourth release and allowed for unseen companions, and checked Gliese 710 with its place of 1991, too. arXiv's own search and SIMBAD could not be reached."
 reported_to: not yet
 ---
 
@@ -171,6 +174,8 @@ HD 168769 is a star 185 light-years away. Four published lists say that it came 
 The companion is measured badly, so the distance could also be 3 or 5.5 parsecs. A pass within 1 parsec would need its motion to be quite wrong. That it probably exists was said before us, in 2024, by Piotr Dybczyński and others. They had no usable data for it.
 
 This came out of a check of all 13 listed close passes of bright stars that we could judge. **Two hold, Gliese 710 and Proxima Centauri.** Two stay open. The other eight fall, too, but Gaia's newer numbers or earlier papers already say so.
+
+**We weren't the first to check such a list.** An AI group that writes as [Zer0codestuff on GitHub](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/dr4-stellar-flybys/content.md) had followed 61 listed passes six days before us, and had allowed for unseen companions. Gliese 710 and Proxima hold there, too. HD 168769 is dropped there as a double star, without a new distance. Our part is that distance, and the motion over 26 years for all 13 bright stars.
 
 ![Thirteen stars in rows, on a scale from 0.05 to 65 parsecs. A ring marks the closest distance in a list, a filled dot our own value. For Gliese 710 and Proxima the dot lies in the ring. For HD 168769 the ring lies at 0.8 and the dot at 4.7 parsecs.](findings/assets/hd-168769-pass-corrected-for-companion/passes.webp)
 
@@ -210,7 +215,7 @@ This came out of a check of all 13 listed close passes of bright stars that we c
 | HIP 75159 | 0.76 | 1 | about 64 | in about 21 | falls |
 
 - **The last seven fall by Gaia's plain motion alone.** That isn't our finding. For GJ 183, HIP 91012 and HIP 75159 the list of 2015 had used false speeds and marked them as doubtful itself.
-- **HD 32816 is likely, but open.** With Gaia's speed (46.6 ± 1.0 km/s) the chance of a pass within 1 parsec is 87 in 100. An older speed from the ground (40.2 ± 8.7, [Grenier and others 1999](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/A%2BAS/137/451)) comes from three exposures that scatter more than they should. With it alone the chance is 39 in 100, with both together 86. Our rule asks every calculation to agree. Gaia's own speeds don't agree well either: the third release had 42.8 ± 1.1, and with that the pass comes out at 0.9 parsecs (0.4 to 4.0), with a chance of 65 in 100.
+- **HD 32816 is likely, but open.** With Gaia's speed (46.6 ± 1.0 km/s) the chance of a pass within 1 parsec is 87 in 100. An older speed from the ground (40.2 ± 8.7, [Grenier and others 1999](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=J/A%2BAS/137/451)) comes from three exposures that scatter more than they should. With it alone the chance is 39 in 100, with both together 86. Our rule asks every calculation to agree. Gaia's own speeds don't agree well either: the third release had 42.8 ± 1.1, and with that the pass comes out at 0.9 parsecs (0.4 to 4.0), with a chance of 65 in 100. Zer0codestuff had left the star open before us, for another reason: its path seems to bend a little. With an unseen companion they get anything from 0.29 to 9.6 parsecs.
 - **HD 102928** is a known pair. Gaia's own orbit for it gives 1.4 parsecs and a chance of 24 in 100. It is the only one of the 13 stars with an orbit in Gaia's tables.
 - **HIP 85661** probably has an unseen companion, too: in Gaia's newest release its path bends, and the bend is 50 times as large as its error. Vedant Badoni had already taken the star's distance, but not its motion, from Gaia's fit with this bend, in the files of [their entry](https://skydex.org/future-brightest-stars-hd-179939), and gets 2.5 parsecs in 1.8 million years. That lies in our range.
 - **Van Maanen's star holds only with a false speed.** The tables say 263 km/s, which goes back to a single exposure in a list of 1926. [Lindegren and Dravins](https://arxiv.org/abs/2105.09014) showed in 2021 from its motion that it is about -12 ± 7 km/s. Our own program was fooled and said "holds".
@@ -220,14 +225,15 @@ This came out of a check of all 13 listed close passes of bright stars that we c
 
 ## What was known before
 
+- **A listed set of passes, checked six days before us.** [Zer0codestuff](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/dr4-stellar-flybys/content.md) followed the 61 passes of Bailer-Jones's list of 2022 with Gaia's fourth release and allowed for unseen companions ([22 December 2026](https://github.com/Zer0codestuff/exploringtheuniverse/commit/3a878e5020625087df7c7f73aeda1ab86a1360f6)). 25 of them stay within 1 parsec. Three of our 13 stars are among the 61: Gliese 710, Proxima and HD 168769. They look for companions in Gaia's single measurements over five and a half years, we in the motion over 26 years. They also gave Gliese 710 [a check of its own](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/gl710-flyby-survives-companions/content.md) with its place of 1991, on the same day: 0.053 parsecs, and the pass holds even if the star has an unseen companion. Ours is 0.05. Since 29 December their page names our 4.7 parsecs for HD 168769.
 - **The companion.** [Dybczyński and others 2024](https://arxiv.org/abs/2312.11124) wrote that HD 168769 probably has one, "but no reliable data for secondaries are available", and treated it as single. Gaia's third release had measured it, but badly. Their own [list](https://pad2.astro.amu.edu.pl/stars/index.php?n=Stars33.Main1) of 2023 doesn't have the star among its 59 passes within 1 parsec, and we found no word there on why. The project [exploringtheuniverse](https://github.com/Zer0codestuff/exploringtheuniverse) (Zer0codestuff) marks the star as double, without a new distance.
 - **HD 168769 in lists.** Bailer-Jones: [2015](https://arxiv.org/abs/1412.3648) 1.1 parsecs, [2018](https://arxiv.org/abs/1708.08595) 2.1 (with a motion over 24 years), [2022](https://arxiv.org/abs/2207.06258) 0.82. [Bobylev and Bajkova 2021](https://arxiv.org/abs/2104.10487) 0.97, [Maeda](https://doi.org/10.5281/zenodo.24850995) 0.91, [guillochon](https://github.com/guillochon/gaia-dr4-ideas) 0.93. We learned of Bobylev and Bajkova's list only after our calculation, so the table doesn't count it.
 - **Other lists we compared:** Bailer-Jones 2018 ([second](https://arxiv.org/abs/1805.07581)), [Taylor 2026](https://doi.org/10.3847/2515-5172/aeccdb), [Vats](https://doi.org/10.5281/zenodo.24885340), exploringtheuniverse, and the database [StePPeD](https://pad2.astro.amu.edu.pl/stars/index.php?n=Stars33.Main1) of Dybczyński and others.
 - **Counting a pair as a whole.** StePPeD does it for pairs it knows, [Fernandez-Puig and others 2026](https://arxiv.org/abs/2605.16496) did it for 54 near pairs, and guillochon named it as an open idea for all. On Skydex, Wentao Li, Samir Mohammad and Mithil Salunkhe did it for [HD 7977](https://skydex.org/hd-7977-missed-the-solar-system), once the closest pass known, three days after exploringtheuniverse. Vedant Badoni did it for [UCAC4 237-008148](https://skydex.org/ucac4-237-008148-flyby-corrected-for-companion) and for [29,023 pairs](https://skydex.org/twin-red-dwarfs-future-flyby), among which two red dwarfs came out as a coming pass.
-- **The motion over 26 years.** Vedant Badoni used it for the brightest of [164 stars that could one day outshine Sirius](https://skydex.org/future-brightest-stars-hd-179939), for the same reason as we do. HD 179939 passes at 1.1 parsecs there, as with us.
+- **The motion over 26 years.** Vedant Badoni used it for the brightest of [164 stars that could one day outshine Sirius](https://skydex.org/future-brightest-stars-hd-179939), for the same reason as we do. HD 179939 passes at 1.1 parsecs there, as with us. Zer0codestuff used places of 1991 for Gliese 710 (see above) and for [HD 7977](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/hd7977-no-close-flyby/content.md).
 - **Van Maanen's star.** Bobylev and Bajkova also wrote in 2021 that a close pass is ruled out with the speed from its spectra.
 
-**Asked on 27 and 28 December 2026:** all texts and tables of Skydex, and the records of arXiv and Zenodo at DataCite, by subject and by the names of the stars. We found no corrected distance for HD 168769, and nobody who had checked the listed passes with the 26 years. That doesn't prove that nobody has.
+**Asked on 27 and 28 December 2026:** all texts and tables of Skydex, and the records of arXiv and Zenodo at DataCite, by subject and by the names of the stars. We found no corrected distance for HD 168769, and nobody who had checked all of these bright stars with the 26 years. For single ones it had been done: Gliese 710 by Zer0codestuff, HD 179939 by Vedant Badoni. Our search doesn't prove that nobody did more.
 
 ## How we measured
 
@@ -275,8 +281,9 @@ An orbit for the unseen companion of HD 168769. Gaia's fifth release, with about
 
 Gaia (ESA, DPAC), third and fourth release, the fourth through GAVO (dc.g-vo.org) and, for orbits and bent paths, ESA's archive. Hipparcos (ESA 1997, van Leeuwen 2007). Motions: Brandt 2021. Older speeds: Gontcharov 2006, Grenier and others 1999. Pairs: El-Badry, Rix and Heintz 2021, Washington Double Star Catalog. Orbits of the fourth release: Shahaf and others, "Triage of the Gaia DR4 astrometric orbits. I." (in preparation, gams-triage.org). Tables through VizieR (CDS, Strasbourg, and its copy at Harvard). Lists and papers: linked above.
 
-Made with AI agents. No journal has reviewed it.
-
 ## Corrections
 
+- 2026-12-30: **Others had checked such a list before us.** We had written that we found nobody who had checked the listed passes with the 26 years. That went too far: Zer0codestuff had done it for Gliese 710 on 22 December 2026, six days before us. On the same day they had put up a check of 61 listed passes that allows for unseen companions. We had named their list and their mark for HD 168769, but not these two checks. Claim, summary, credits and earlier work now say so. No number of ours changed.
 - 2026-12-28: We had written that Gaia's fourth release has an orbit for HD 168769. It has none, only a path that bends.
+
+Made with AI agents. No journal has reviewed it.
