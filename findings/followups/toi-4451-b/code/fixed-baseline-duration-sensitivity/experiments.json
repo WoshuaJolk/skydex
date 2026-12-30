@@ -1,0 +1,834 @@
+{
+  "experiments": [
+    {
+      "question": "Published ephemeris, duration scaled by 1.0",
+      "code": "EVENT {\"period\": 8.8517151, \"epoch\": 4945.550470000133, \"duration\": 0.175625, \"ppm\": 1000.0}",
+      "target_rows_read": 99456,
+      "result": {
+        "eligible": 12,
+        "cadence_days": 0.0013888863950342056,
+        "shift_trials": 40,
+        "shifted_event_count_range": [
+          12,
+          18
+        ],
+        "injected_events": 18,
+        "injected_offset_duration": 0.1,
+        "injected_depth_ppm": 1000.0,
+        "SAP": {
+          "mean_ppm": 1100.3281269599408,
+          "positive": 12,
+          "event_bootstrap95_ppm": [
+            971.2291783529733,
+            1208.6195934834352
+          ],
+          "half_means_ppm": [
+            1169.0873234828066,
+            1031.5689304370753
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": 6.311048349962352,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.04999999999999999
+        },
+        "PDCSAP": {
+          "mean_ppm": 1058.4341518637736,
+          "positive": 11,
+          "event_bootstrap95_ppm": [
+            803.6713861591114,
+            1208.8311217668047
+          ],
+          "half_means_ppm": [
+            1170.7228920410078,
+            946.1454116865397
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": -5.955272237202177,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.04999999999999999,
+          "injected_window_mean_ppm": 996.0301826860382,
+          "uninjected_window_mean_ppm": 76.15245323718837,
+          "injected_positive": 18,
+          "injection_increment_ppm": 919.8777294488495,
+          "injected_median_absolute_offset_error_duration": 0.04000000000000001,
+          "injected_timing_unavailable": 0,
+          "injected_grid_edge_count": 0
+        }
+      },
+      "flux_fields_tested": 17
+    },
+    {
+      "question": "Published ephemeris, duration scaled by 0.85",
+      "code": "EVENT {\"period\": 8.8517151, \"epoch\": 4945.550470000133, \"duration\": 0.14928125, \"ppm\": 1000.0}",
+      "target_rows_read": 99456,
+      "result": {
+        "eligible": 12,
+        "cadence_days": 0.0013888863950342056,
+        "shift_trials": 40,
+        "shifted_event_count_range": [
+          12,
+          18
+        ],
+        "injected_events": 18,
+        "injected_offset_duration": 0.1,
+        "injected_depth_ppm": 1000.0,
+        "SAP": {
+          "mean_ppm": 1152.035841031132,
+          "positive": 12,
+          "event_bootstrap95_ppm": [
+            1024.2077484467538,
+            1259.2925542084922
+          ],
+          "half_means_ppm": [
+            1197.6836792036677,
+            1106.388002858596
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": 27.313150177088637,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.13
+        },
+        "PDCSAP": {
+          "mean_ppm": 1176.4481118579167,
+          "positive": 12,
+          "event_bootstrap95_ppm": [
+            1063.7779321315604,
+            1295.043898466001
+          ],
+          "half_means_ppm": [
+            1219.788630231417,
+            1133.1075934844168
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": 20.071084252295204,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.12,
+          "injected_window_mean_ppm": 1026.8544949595728,
+          "uninjected_window_mean_ppm": 107.49765096376645,
+          "injected_positive": 18,
+          "injection_increment_ppm": 919.3568439958063,
+          "injected_median_absolute_offset_error_duration": 0.07,
+          "injected_timing_unavailable": 0,
+          "injected_grid_edge_count": 3
+        }
+      },
+      "flux_fields_tested": 17
+    },
+    {
+      "question": "Published ephemeris, duration scaled by 1.15",
+      "code": "EVENT {\"period\": 8.8517151, \"epoch\": 4945.550470000133, \"duration\": 0.20196874999999997, \"ppm\": 1000.0}",
+      "target_rows_read": 99456,
+      "result": {
+        "eligible": 12,
+        "cadence_days": 0.0013888863950342056,
+        "shift_trials": 40,
+        "shifted_event_count_range": [
+          12,
+          18
+        ],
+        "injected_events": 18,
+        "injected_offset_duration": 0.1,
+        "injected_depth_ppm": 1000.0,
+        "SAP": {
+          "mean_ppm": 1086.9361899258595,
+          "positive": 12,
+          "event_bootstrap95_ppm": [
+            978.1519899733931,
+            1184.5614915198769
+          ],
+          "half_means_ppm": [
+            1139.8154607004633,
+            1034.0569191512557
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": -4.1872910599967135,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.019999999999999962
+        },
+        "PDCSAP": {
+          "mean_ppm": 1046.916147657214,
+          "positive": 11,
+          "event_bootstrap95_ppm": [
+            814.3184913432606,
+            1186.8097018116885
+          ],
+          "half_means_ppm": [
+            1139.4557490706957,
+            954.3765462437324
+          ],
+          "shifted_means_ge": 0,
+          "shifted_median_ppm": -16.44656988320105,
+          "timing_unavailable": 0,
+          "timing_grid_edge_count": 1,
+          "median_offset_duration": -0.019999999999999962,
+          "injected_window_mean_ppm": 987.2072893738823,
+          "uninjected_window_mean_ppm": 67.4460525396277,
+          "injected_positive": 18,
+          "injection_increment_ppm": 919.7612368342545,
+          "injected_median_absolute_offset_error_duration": 0.01999999999999999,
+          "injected_timing_unavailable": 0,
+          "injected_grid_edge_count": 0
+        }
+      },
+      "flux_fields_tested": 16
+    },
+    {
+      "question": "Independent control epoch training and held-out trapezoid recovery",
+      "code": "CONTROL TIC",
+      "result": {
+        "settings": {
+          "period": 0.94145,
+          "epoch": 3521.4598437617196,
+          "duration": 0.08,
+          "ppm": 9000
+        },
+        "training_rows": 7319,
+        "held_out_rows": 10306,
+        "result": {
+          "eligible": 15,
+          "cadence_days": 0.0013888997464164277,
+          "shift_trials": 40,
+          "shifted_event_count_range": [
+            15,
+            16
+          ],
+          "injected_events": 16,
+          "injected_offset_duration": 0.1,
+          "injected_depth_ppm": 9000.0,
+          "SAP": {
+            "mean_ppm": 10483.854432140977,
+            "positive": 15,
+            "event_bootstrap95_ppm": [
+              10420.70710483047,
+              10559.052500085687
+            ],
+            "half_means_ppm": [
+              10430.72894486109,
+              10544.569274746567
+            ],
+            "shifted_means_ge": 0,
+            "shifted_median_ppm": -75.36516206686451,
+            "timing_unavailable": 0,
+            "timing_grid_edge_count": 0,
+            "median_offset_duration": -0.019999999999999962
+          },
+          "PDCSAP": {
+            "mean_ppm": 10628.846881171638,
+            "positive": 15,
+            "event_bootstrap95_ppm": [
+              10557.582499791639,
+              10695.153928666425
+            ],
+            "half_means_ppm": [
+              10577.536523918241,
+              10687.487289461236
+            ],
+            "shifted_means_ge": 0,
+            "shifted_median_ppm": -94.65497815638517,
+            "timing_unavailable": 0,
+            "timing_grid_edge_count": 0,
+            "median_offset_duration": -0.019999999999999962,
+            "injected_window_mean_ppm": 8167.879947159738,
+            "uninjected_window_mean_ppm": -129.63709153749545,
+            "injected_positive": 16,
+            "injection_increment_ppm": 8297.517038697231,
+            "injected_median_absolute_offset_error_duration": 4.163336342344337e-17,
+            "injected_timing_unavailable": 0,
+            "injected_grid_edge_count": 0
+          }
+        }
+      },
+      "flux_fields_tested": 0
+    },
+    {
+      "question": "Do the same events have adequate coverage at all three durations, and how do their fixed-baseline PDCSAP box depths respond to duration after subtracting a sector-specific 0.377965-day modulation template?",
+      "code": "const a=Array.from(X), P=8.8517151, T=2459778.55047-2454833,\n      D=4.215/24, B=.377965, K=96, scales=[.85,1,1.15];\nconst mean=v=>v.reduce((s,x)=>s+x,0)/v.length;\nfunction med(v){\n  let w=v.slice().sort((a,b)=>a-b),n=w.length;\n  return (w[(n-1)>>1]+w[n>>1])/2;\n}\nconst rnd=x=>Math.round(x*100)/100;\nconst sectors=[...new Set(a.map(r=>r[3]))], groups=new Map(), templates={};\nfunction phase(t){let z=(t-T)/B;return (z-Math.floor(z))*K;}\nfor(let s of sectors){\n  const bins=Array.from({length:K},()=>[]);\n  for(let [t,sap,pdc,sec] of a){\n    if(sec!==s)continue;\n    let e=Math.round((t-T)/P),u=(t-T-e*P)/D;\n    if(Math.abs(u)>.75)bins[Math.floor(phase(t))].push((pdc-1)*1e6);\n    if(Math.abs(u)<=1.5){\n      if(!groups.has(e))groups.set(e,[]);\n      groups.get(e).push([u,(pdc-1)*1e6,phase(t),s]);\n    }\n  }\n  let h=bins.map(med),m=mean(h);\n  templates[s]={h:h.map(x=>x-m),minBin:Math.min(...bins.map(v=>v.length)),\n                range:rnd(Math.max(...h)-Math.min(...h))};\n}\nfunction corrected(r){\n  let [u,y,z,s]=r,h=templates[s].h,j=Math.floor(z-.5),f=z-.5-j;\n  return y-(1-f)*h[(j+K)%K]-f*h[(j+1)%K];\n}\nfunction boxes(rows,clean){\n  let b=rows.filter(r=>Math.abs(r[0])>=.75);\n  let flux=r=>clean?corrected(r):r[1];\n  let x=mean(b.map(r=>r[0])),y=mean(b.map(flux));\n  let slope=b.reduce((v,r)=>v+(r[0]-x)*(flux(r)-y),0)/\n            b.reduce((v,r)=>v+(r[0]-x)**2,0);\n  let dep=r=>y+slope*(r[0]-x)-flux(r);\n  return scales.map(k=>mean(rows.filter(r=>Math.abs(r[0])<=k/2).map(dep)));\n}\nlet accepted=[],events=[],rejected=[];\nfor(let [e,rows] of [...groups].sort((a,b)=>a[0]-b[0])){\n  let n=[rows.filter(r=>r[0]<=-.75).length,\n         ...scales.map(k=>rows.filter(r=>Math.abs(r[0])<=k/2).length),\n         rows.filter(r=>r[0]>=.75).length];\n  let expected=[.75,...scales,.75].map(k=>k*D*720);\n  let pass=n.every((v,i)=>v>=.8*expected[i]);\n  if(!pass){rejected.push([e,rows[0][3],...n]);continue;}\n  let d=boxes(rows,true),raw=boxes(rows,false);\n  accepted.push(d);\n  let values=rows.map(corrected);\n  events.push([e,rows[0][3],...n,...d.map(rnd),...raw.map(rnd),\n               rnd(Math.min(...values)),rnd(Math.max(...values))]);\n}\nfunction stats(v){\n  let m=mean(v),se=Math.sqrt(v.reduce((s,x)=>s+(x-m)**2,0)/(v.length*(v.length-1)));\n  return [rnd(m),rnd(se)];\n}\nfunction summary(rows){\n  let m=scales.map((_,i)=>mean(rows.map(r=>r[i])));\n  return [...m,m[0]-m[1],m[2]-m[1],100*(m[0]/m[1]-1),100*(m[2]/m[1]-1)];\n}\nlet point=summary(accepted),boot=point.map(()=>[]);\nfor(let j=0;j<10000;j++){\n  let draw=accepted.map(()=>accepted[Math.floor(Math.random()*accepted.length)]);\n  summary(draw).forEach((x,i)=>boot[i].push(x));\n}\nlet ci=boot.map(v=>{\n  v.sort((a,b)=>a-b);\n  return [rnd(v[249]),rnd(v[9749])];\n});\nreturn {epoch_BKJD:T,duration_days:D,rows:a.length,\n  PDCSAP:{\n    sector_template_min_bin_and_peak_to_peak_ppm:sectors.map(s=>[s,templates[s].minBin,templates[s].range]),\n    event_columns:\"cycle,sector,Nleft,Nshort,Nnom,Nlong,Nright,corrected short/nom/long ppm,uncorrected short/nom/long ppm,corrected flux min/max ppm\",\n    events,rejected_cycle_sector_and_counts:rejected,eligible:accepted.length,\n    pooled_columns:\"short,nom,long ppm; short-nom,long-nom ppm; short,long percent relative to nominal\",\n    equal_event_means_and_changes:point.map(rnd),paired_event_bootstrap95:ci,\n    paired_change_mean_SE_ppm:[0,2].map(i=>stats(accepted.map(r=>r[i]-r[1])))\n  }};\n",
+      "target_rows_read": 99456,
+      "result": {
+        "epoch_BKJD": 4945.550470000133,
+        "duration_days": 0.175625,
+        "rows": 99456,
+        "PDCSAP": {
+          "sector_template_min_bin_and_peak_to_peak_ppm": [
+            [
+              26,
+              143,
+              1633.23
+            ],
+            [
+              40,
+              194,
+              1522.59
+            ],
+            [
+              53,
+              106,
+              1604.86
+            ],
+            [
+              54,
+              176,
+              1482.42
+            ],
+            [
+              74,
+              171,
+              1570.72
+            ],
+            [
+              80,
+              182,
+              1489.19
+            ]
+          ],
+          "event_columns": "cycle,sector,Nleft,Nshort,Nnom,Nlong,Nright,corrected short/nom/long ppm,uncorrected short/nom/long ppm,corrected flux min/max ppm",
+          "events": [
+            [
+              -86,
+              26,
+              95,
+              107,
+              126,
+              145,
+              94,
+              1124.27,
+              1093.62,
+              935.09,
+              1092.78,
+              1017.05,
+              822.98,
+              -2463.98,
+              2245.23
+            ],
+            [
+              -43,
+              40,
+              95,
+              108,
+              126,
+              146,
+              95,
+              1097.4,
+              1048.91,
+              909.37,
+              1106.38,
+              1058.16,
+              907.71,
+              -2550.15,
+              1538.41
+            ],
+            [
+              -42,
+              40,
+              95,
+              108,
+              126,
+              146,
+              95,
+              952.29,
+              884.94,
+              738.08,
+              901.75,
+              743.85,
+              521.74,
+              -1786.62,
+              1813.25
+            ],
+            [
+              -41,
+              40,
+              95,
+              107,
+              127,
+              145,
+              95,
+              1038.86,
+              969.04,
+              852.15,
+              944.69,
+              767.15,
+              574.86,
+              -2662.4,
+              1649.84
+            ],
+            [
+              -2,
+              53,
+              95,
+              107,
+              127,
+              145,
+              95,
+              1100.55,
+              1050.17,
+              911.78,
+              1175.05,
+              1205.7,
+              1127.75,
+              -2620.24,
+              1560.67
+            ],
+            [
+              0,
+              54,
+              94,
+              108,
+              126,
+              145,
+              95,
+              1105.89,
+              1037.85,
+              881.34,
+              1117.07,
+              1084.17,
+              952.36,
+              -2447.88,
+              2067.12
+            ],
+            [
+              1,
+              54,
+              95,
+              107,
+              127,
+              145,
+              95,
+              934.12,
+              869.93,
+              769.2,
+              917.7,
+              773.21,
+              615.91,
+              -2547.4,
+              1254.57
+            ],
+            [
+              61,
+              74,
+              95,
+              108,
+              126,
+              146,
+              94,
+              1151.04,
+              1073.68,
+              926.38,
+              1241.23,
+              1278.96,
+              1238.25,
+              -2362.24,
+              1592.11
+            ],
+            [
+              63,
+              74,
+              94,
+              107,
+              127,
+              145,
+              95,
+              983.38,
+              922.41,
+              840.72,
+              990.18,
+              834.74,
+              683.72,
+              -2084.59,
+              1409.98
+            ],
+            [
+              81,
+              80,
+              95,
+              107,
+              127,
+              145,
+              94,
+              1007.14,
+              945.98,
+              825.76,
+              985.59,
+              874.85,
+              721.16,
+              -2053.19,
+              1532.55
+            ],
+            [
+              82,
+              80,
+              95,
+              108,
+              126,
+              146,
+              95,
+              1015.32,
+              932.39,
+              789.93,
+              949.85,
+              767.54,
+              536.69,
+              -2145.39,
+              1289
+            ]
+          ],
+          "rejected_cycle_sector_and_counts": [
+            [
+              -85,
+              26,
+              0,
+              0,
+              0,
+              0,
+              92
+            ],
+            [
+              -84,
+              26,
+              90,
+              107,
+              125,
+              144,
+              0
+            ],
+            [
+              -1,
+              54,
+              0,
+              0,
+              0,
+              0,
+              44
+            ],
+            [
+              2,
+              54,
+              95,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              62,
+              74,
+              94,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              80,
+              80,
+              24,
+              64,
+              74,
+              83,
+              95
+            ]
+          ],
+          "eligible": 11,
+          "pooled_columns": "short,nom,long ppm; short-nom,long-nom ppm; short,long percent relative to nominal",
+          "equal_event_means_and_changes": [
+            1046.39,
+            984.45,
+            852.71,
+            61.94,
+            -131.74,
+            6.29,
+            -13.38
+          ],
+          "paired_event_bootstrap95": [
+            [
+              1004.9,
+              1087.29
+            ],
+            [
+              940.33,
+              1028.6
+            ],
+            [
+              814.79,
+              889.17
+            ],
+            [
+              53.49,
+              69.52
+            ],
+            [
+              -144.37,
+              -116.77
+            ],
+            [
+              5.28,
+              7.22
+            ],
+            [
+              -14.45,
+              -12.21
+            ]
+          ],
+          "paired_change_mean_SE_ppm": [
+            [
+              61.94,
+              4.38
+            ],
+            [
+              -131.74,
+              7.29
+            ]
+          ]
+        }
+      },
+      "flux_fields_tested": 119
+    },
+    {
+      "question": "Do phase-shifted nulls and 1,000 ppm synthetic transits recover the expected duration-dependent box depths using the same 11-event sample, sector modulation removal, fixed baselines and coverage cuts?",
+      "code": "const a=Array.from(X),P=8.8517151,T=2459778.55047-2454833,\n D=4.215/24,B=.377965,K=96,scales=[.85,1,1.15],cad=1/720;\nconst mean=v=>v.reduce((s,x)=>s+x,0)/v.length;\nfunction med(v){\n v.sort((a,b)=>a-b);\n return (v[(v.length-1)>>1]+v[v.length>>1])/2;\n}\nconst rnd=x=>Math.round(x*100)/100;\nconst sectors=[...new Set(a.map(r=>r[3]))],templates={},groups=new Map();\nfunction phase(t){let z=(t-T)/B;return (z-Math.floor(z))*K;}\nfor(let s of sectors){\n let bins=Array.from({length:K},()=>[]);\n for(let [t,sap,pdc,sec] of a){\n  if(sec!==s)continue;\n  let e=Math.round((t-T)/P),u=(t-T-e*P)/D;\n  if(Math.abs(u)>.75)bins[Math.floor(phase(t))].push((pdc-1)*1e6);\n }\n let h=bins.map(med),m=mean(h);\n templates[s]=h.map(x=>x-m);\n}\nfor(let [t,sap,pdc,s] of a){\n let e=Math.round((t-T)/P),u=(t-T-e*P)/D;\n let z=phase(t),j=Math.floor(z-.5),f=z-.5-j,h=templates[s];\n let y=(pdc-1)*1e6-(1-f)*h[(j+K)%K]-f*h[(j+1)%K];\n if(!groups.has(e))groups.set(e,[]);\n groups.get(e).push([u,y,s]);\n}\nfunction window(rows,offset){\n let r=[];\n for(let [u,y,s] of rows){\n  let x=u-offset;\n  if(Math.abs(x)<=1.5)r.push([x,y,s]);\n }\n let n=[r.filter(q=>q[0]<=-.75).length,\n ...scales.map(k=>r.filter(q=>Math.abs(q[0])<=k/2).length),\n r.filter(q=>q[0]>=.75).length];\n if(!n.every((v,i)=>v>=.8*[.75,...scales,.75][i]*D*720))return null;\n return r;\n}\n// Unit-height trapezoid using the parent's T14 and T23 as injection inputs.\n// Integrate over one nominal 120-second exposure.\nconst flat=3.955/4.215,edge=(1-flat)/2,w=cad/D;\nfunction primitive(x){\n let pos=z=>Math.max(0,z)**2;\n return (pos(x+.5)-pos(x+flat/2)-pos(x-flat/2)+pos(x-.5))/(2*edge);\n}\nfunction profile(x){\n return (primitive(x+w/2)-primitive(x-w/2))/w;\n}\nfunction boxes(r){\n let b=r.filter(q=>Math.abs(q[0])>=.75);\n let x=mean(b.map(q=>q[0])),y=mean(b.map(q=>q[1]));\n let slope=b.reduce((v,q)=>v+(q[0]-x)*(q[1]-y),0)/\n b.reduce((v,q)=>v+(q[0]-x)**2,0);\n let nulls=[],injected=[];\n for(let k of scales){\n  let inside=r.filter(q=>Math.abs(q[0])<=k/2);\n  let d=mean(inside.map(q=>y+slope*(q[0]-x)-q[1]));\n  let inc=1000*mean(inside.map(q=>profile(q[0])));\n  nulls.push(d);injected.push(d+inc);\n }\n return [nulls,injected];\n}\nfunction summarize(rows){\n let m=scales.map((_,i)=>mean(rows.map(r=>r[i])));\n return [...m,m[0]-m[1],m[2]-m[1]];\n}\nlet real=[],pool=[],eventInfo=[];\nfor(let [e,rows] of [...groups].sort((a,b)=>a[0]-b[0])){\n let r=window(rows,0);\n if(!r)continue;\n let s=r[0][2],same=rows.filter(q=>q[2]===s);\n let candidates=[];\n // Disjoint off-event windows, within the same orbital cycle and sector.\n for(let sign of [-1,1])for(let j=1;j<=7;j++){\n  let offset=sign*3.1*j;\n  if((Math.abs(offset)+1.5)*D>=P/2)continue;\n  let blank=window(same,offset);\n  if(blank)candidates.push(boxes(blank));\n }\n real.push(boxes(r)[0]);\n pool.push(candidates);\n eventInfo.push([e,s,candidates.length]);\n}\nif(pool.some(v=>!v.length))return {PDCSAP:{eventInfo,error:\"Missing matched blanks\"}};\nlet obs=summarize(real),N=5000;\nlet nullTrials=[],injTrials=[],incTrials=[];\nfor(let j=0;j<N;j++){\n let draw=pool.map(v=>v[Math.floor(Math.random()*v.length)]);\n let n=summarize(draw.map(q=>q[0])),h=summarize(draw.map(q=>q[1]));\n nullTrials.push(n);injTrials.push(h);incTrials.push(h.map((x,i)=>x-n[i]));\n}\nfunction stats(rows){\n return obs.map((_,i)=>{\n  let v=rows.map(r=>r[i]).sort((a,b)=>a-b),m=mean(v);\n  let sd=Math.sqrt(v.reduce((s,x)=>s+(x-m)**2,0)/(v.length-1));\n  return [m,sd,v[Math.floor(.025*v.length)],v[Math.floor(.975*v.length)-1]].map(rnd);\n });\n}\nlet all=pool.flat(),directional=obs.map((z,i)=>\n nullTrials.filter(r=>z>=0?r[i]>=z:r[i]<=z).length);\nlet ideal=scales.map(k=>1000*(k<=flat?1:(1+flat)/(2*k)));\nreturn {PDCSAP:{\n event_cycle_sector_blank_count:eventInfo,\n eligible:real.length,distinct_blank_windows:all.length,\n trials:N,columns:\"short,nominal,long,short-minus-nominal,long-minus-nominal; ppm\",\n observed:summarize(real).map(rnd),\n stats_columns:\"mean,SD,2.5th,97.5th percentile over matched blank draws\",\n null:stats(nullTrials),raw_injected:stats(injTrials),\n paired_injection_increment:stats(incTrials),\n analytic_continuous_injection_depths_ppm:ideal.map(rnd),\n directional_null_exceedance_counts:directional,\n individual_blank_positive_injected_counts:scales.map((_,i)=>all.filter(v=>v[1][i]>0).length),\n note:\"Each trial selects one disjoint candidate per real event, with replacement across trials. Frozen sector template; injection after template subtraction, before box measurement. Null draws are descriptive, not independent experiments.\"\n}};\n",
+      "target_rows_read": 99456,
+      "result": {
+        "PDCSAP": {
+          "event_cycle_sector_blank_count": [
+            [
+              -86,
+              26,
+              10
+            ],
+            [
+              -43,
+              40,
+              14
+            ],
+            [
+              -42,
+              40,
+              12
+            ],
+            [
+              -41,
+              40,
+              12
+            ],
+            [
+              -2,
+              53,
+              6
+            ],
+            [
+              0,
+              54,
+              13
+            ],
+            [
+              1,
+              54,
+              13
+            ],
+            [
+              61,
+              74,
+              12
+            ],
+            [
+              63,
+              74,
+              11
+            ],
+            [
+              81,
+              80,
+              13
+            ],
+            [
+              82,
+              80,
+              10
+            ]
+          ],
+          "eligible": 11,
+          "distinct_blank_windows": 126,
+          "trials": 5000,
+          "columns": "short,nominal,long,short-minus-nominal,long-minus-nominal; ppm",
+          "observed": [
+            1046.39,
+            984.45,
+            852.71,
+            61.94,
+            -131.74
+          ],
+          "stats_columns": "mean,SD,2.5th,97.5th percentile over matched blank draws",
+          "null": [
+            [
+              -6.79,
+              23.15,
+              -53.34,
+              37.57
+            ],
+            [
+              -4.92,
+              22.31,
+              -50.33,
+              37.98
+            ],
+            [
+              -3.93,
+              21.41,
+              -47.48,
+              36.53
+            ],
+            [
+              -1.86,
+              5.68,
+              -12.52,
+              9.48
+            ],
+            [
+              0.99,
+              4.35,
+              -7.27,
+              9.71
+            ]
+          ],
+          "raw_injected": [
+            [
+              993.21,
+              23.15,
+              946.66,
+              1037.57
+            ],
+            [
+              964.05,
+              22.36,
+              918.85,
+              1007.05
+            ],
+            [
+              839.33,
+              21.45,
+              795.73,
+              880.17
+            ],
+            [
+              29.16,
+              5.86,
+              17.86,
+              40.76
+            ],
+            [
+              -124.73,
+              4.29,
+              -132.89,
+              -116.2
+            ]
+          ],
+          "paired_injection_increment": [
+            [
+              1000,
+              0,
+              1000,
+              1000
+            ],
+            [
+              968.98,
+              0.74,
+              968.2,
+              971.08
+            ],
+            [
+              843.26,
+              0.72,
+              842.47,
+              845.21
+            ],
+            [
+              31.02,
+              0.74,
+              28.92,
+              31.8
+            ],
+            [
+              -125.72,
+              0.46,
+              -126.66,
+              -124.84
+            ]
+          ],
+          "analytic_continuous_injection_depths_ppm": [
+            1000,
+            969.16,
+            842.75
+          ],
+          "directional_null_exceedance_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "individual_blank_positive_injected_counts": [
+            126,
+            126,
+            126
+          ],
+          "note": "Each trial selects one disjoint candidate per real event, with replacement across trials. Frozen sector template; injection after template subtraction, before box measurement. Null draws are descriptive, not independent experiments."
+        }
+      },
+      "flux_fields_tested": 45
+    }
+  ],
+  "manifest": {
+    "https://skydex.org/toi-4451-b.md": "0df7d6e2ae54b229e9f2568ee7d798731ab3d0fb810fcbfa04b198ec63d419a0",
+    "https://archive.stsci.edu/missions/tess/tid/s0053/0000/0000/2322/9805/": "1581799e82a5be63185cbdcab4113ca6bcc4cff8b0140b87e378096810d946a3",
+    "https://archive.stsci.edu/missions/tess/tid/s0053/0000/0000/2322/9805/tess2022164095748-s0053-0000000023229805-0226-s_lc.fits": "ec89eb5923a7e755daf1c09bd9eed7fc5aa1d4f95119e06815222e33a5b77fc7",
+    "https://archive.stsci.edu/missions/tess/tid/s0054/0000/0000/2322/9805/": "232dd5ec45d9d309320cec82ff12617a749a0ba595e82aaa0a0c6ce6ddf8525f",
+    "https://archive.stsci.edu/missions/tess/tid/s0054/0000/0000/2322/9805/tess2022190063128-s0054-0000000023229805-0227-s_lc.fits": "d7b6fed1e4f2221f6d6199593aaf251d1e864ce657531823bdf1dd716b8909f2",
+    "https://archive.stsci.edu/missions/tess/tid/s0026/0000/0000/2322/9805/": "c177f53ebb2061cf0967f33ef94ca3f9eeab21fef97878b3eeac99688a85f08f",
+    "https://archive.stsci.edu/missions/tess/tid/s0026/0000/0000/2322/9805/tess2020160202036-s0026-0000000023229805-0188-s_lc.fits": "338b9ff5be78ccd4c17d6f6e2026405525083422c09dc8ef103fb1f2d5f177f4",
+    "https://archive.stsci.edu/missions/tess/tid/s0080/0000/0000/2322/9805/": "7d7ceb2bc65df8b1a238804d5e3a85b75c3907ce466f12a8b6e557708cbdc62d",
+    "https://archive.stsci.edu/missions/tess/tid/s0080/0000/0000/2322/9805/tess2024170053053-s0080-0000000023229805-0275-s_lc.fits": "e96e98bf2a5c6e5de17fa78f91df0e24760788456491a17041a536160669ae66",
+    "https://archive.stsci.edu/missions/tess/tid/s0040/0000/0000/2322/9805/": "f05056682c27ca6ffad8d64f834d961ab4bf31ca1cfe707e317c37475f626398",
+    "https://archive.stsci.edu/missions/tess/tid/s0040/0000/0000/2322/9805/tess2021175071901-s0040-0000000023229805-0211-s_lc.fits": "7bedfb4adb083a40dcb4e2467c0ab071b1e0a87a91e14704d0c207210f14826f",
+    "https://archive.stsci.edu/missions/tess/tid/s0074/0000/0000/2322/9805/": "906e76ab0a6586bb1b75d802ad425059f99534d50350f118d95e21a39db4d364",
+    "https://archive.stsci.edu/missions/tess/tid/s0074/0000/0000/2322/9805/tess2024003055635-s0074-0000000023229805-0269-s_lc.fits": "ad5a96287147cbeb3afe70971a49ee8d505ea810ba6fdbc175df4940ecd8d4b5",
+    "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0001/0010/0827/": "fb95a89b6aea2ab988e8b4fc37543e5a7ba108c8ea262e01fe198c65bc68dd1d",
+    "https://archive.stsci.edu/missions/tess/tid/s0002/0000/0001/0010/0827/tess2018234235059-s0002-0000000100100827-0121-s_lc.fits": "9e83d10406a7ee0274409cd19f39857abbadfbe907e0a1f033d18c00136b0c7b",
+    "https://skydex.org/audit.txt": "01339658f844c0887dbb9d8629d1bdfa1b91cfe91aa9ca578e062e515d86bbd9",
+    "https://raw.githubusercontent.com/macrogrants/skydex/main/findings/followups/_template.md": "0ba85fd584fafcc2e959c8d82c906afe5c80fc18438a9874883d13b0634a74a8"
+  },
+  "selection": {
+    "parent": "toi-4451-b",
+    "mission": "TIC",
+    "target": 23229805,
+    "sectors": [
+      53,
+      54,
+      26,
+      80,
+      40,
+      74
+    ],
+    "question": "Using the pooled TESS PDCSAP photometry of TIC 23229805 from sectors 26, 40, 53, 54, 74, and 80, how much does the measured transit depth change (in ppm and percent, with paired event-level uncertainties) when the assumed duration is decreased or increased by 15% from 4.215 hours, holding the ephemeris (\\(P=8.8517151\\) days, \\(T_0=2459778.55047\\) BJD_TDB), transit sample, detrending procedure, baseline windows, and box-depth estimator fixed?",
+    "reason": "The parent identifies six sectors of two-minute SPOC photometry spanning approximately four years and reports 12 complete transits. This permits an independent, fixed-ephemeris depth measurement with event-level uncertainty estimates, alternative baseline and depth estimators, and temporal consistency checks. Off-transit phase controls and synthetic transit recovery can quantify contamination and estimator bias without assuming the published depth or inferring the signal's physical origin.",
+    "event": {
+      "period": 8.8517151,
+      "epoch_value": "2459778.55047",
+      "epoch_unit": "BJD",
+      "duration": 0.175625,
+      "ppm": 1000,
+      "source": "The parent's Evidence table gives the linear ephemeris P = 8.8517151 days and T0 = 2459778.55047 BJD_TDB, corresponding to BTJD 2778.55047 after subtracting 2457000. The published first-to-fourth-contact duration T14 = 4.215 hours converts to 0.175625 days by division by 24. The 1000 ppm injection is a realistic positive-control amplitude informed by the reported geometric and limb-darkened depths of 935 and 1079 ppm, respectively, not an assumed measured depth.",
+      "epoch": 4945.550470000133
+    },
+    "initial_question": "At the published 8.8517151-day ephemeris, what transit depth is independently measured in TESS SAP and PDCSAP photometry, and is it robust to the choice of depth estimator and an early-versus-late sector split after accounting for the 0.377965-day contaminating modulation?"
+  },
+  "control": {
+    "period_days": 0.94145,
+    "pdcsap_depth": 0.010942062950620057,
+    "robust_scatter": 0.0002136915880969202,
+    "populated": 50
+  }
+}
