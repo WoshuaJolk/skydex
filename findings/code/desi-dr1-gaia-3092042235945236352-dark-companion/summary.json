@@ -1,0 +1,165 @@
+{
+  "source_id": "3092042235945236352",
+  "slug": "desi-dr1-gaia-3092042235945236352-dark-companion",
+  "ra_deg": 126.129852,
+  "dec_deg": 3.374349,
+  "gaia_dr3": {
+    "G_mag": 17.19,
+    "BP_RP": 0.941,
+    "parallax_mas": 0.481,
+    "parallax_error_mas": 0.094,
+    "parallax_snr": 5.1,
+    "distance_pc": 2079.7,
+    "M_G": 5.6,
+    "dM_G_above_MS": -0.36,
+    "ruwe": 1.139,
+    "astrometric_excess_noise_sig": 2.9,
+    "ipd_frac_multi_peak": 0,
+    "non_single_star": 0,
+    "neighbors_within_5arcsec": 0
+  },
+  "desi_dr1": {
+    "n_clean_tiles": 2,
+    "delta_rv_kms": 82.2,
+    "significance_sigma": 80.4,
+    "k1_min_kms": 41.1,
+    "mjd_span_days": 82.8,
+    "max_sn_r": 51.4,
+    "tiles": [
+      {
+        "tileid": 7107,
+        "survey": "main",
+        "program": "dark",
+        "mjd": 59524.455,
+        "n_exp": 1,
+        "exptime_s": 1200.2,
+        "rv_redrock_kms": 68.68,
+        "rv_redrock_err_kms": 0.45,
+        "deltachi2": 42597.5
+      },
+      {
+        "tileid": 22938,
+        "survey": "main",
+        "program": "bright",
+        "mjd": 59607.2296,
+        "n_exp": 2,
+        "exptime_s": 2318.1,
+        "rv_redrock_kms": -13.57,
+        "rv_redrock_err_kms": 0.92,
+        "deltachi2": 8627.7
+      }
+    ],
+    "mws_coadds": [
+      {
+        "survey": "main",
+        "program": "dark",
+        "vrad_kms": 68.12,
+        "vrad_err_kms": 0.44,
+        "teff_K": 5507.0,
+        "logg": 4.23,
+        "feh": -0.56,
+        "vsini_kms": 0.01,
+        "sn_r": 51.4
+      },
+      {
+        "survey": "main",
+        "program": "bright",
+        "vrad_kms": -14.07,
+        "vrad_err_kms": 0.9,
+        "teff_K": 5408.0,
+        "logg": 3.92,
+        "feh": -0.57,
+        "vsini_kms": 0.01,
+        "sn_r": 30.9
+      }
+    ]
+  },
+  "sed_multiband": {
+    "n_bands": 8,
+    "bands": [
+      "BP",
+      "G",
+      "RP",
+      "J",
+      "H",
+      "Ks",
+      "W1",
+      "W2"
+    ],
+    "mags": {
+      "BP": 17.574,
+      "G": 17.19,
+      "RP": 16.633,
+      "J": 16.032,
+      "H": 15.563,
+      "Ks": 15.42,
+      "W1": 15.427,
+      "W2": 15.197
+    },
+    "R_fit_over_R_MS": 1.07,
+    "delta_chi2_twin_minus_single": 1726.0,
+    "tmass_id": "08243115+0322279",
+    "allwise_id": "J082431.19+032227.6"
+  },
+  "ztf_photometry": {
+    "zg": {
+      "n_epochs": 388,
+      "median_mag": 17.656,
+      "std_mag": 0.0611,
+      "dip99_mag": 0.1354,
+      "max_dip_mag": 0.1652,
+      "n_dips_gt_0p2": 0
+    },
+    "zr": {
+      "n_epochs": 956,
+      "median_mag": 17.089,
+      "std_mag": 0.0472,
+      "dip99_mag": 0.123,
+      "max_dip_mag": 0.1548,
+      "n_dips_gt_0p2": 0
+    },
+    "zi": {
+      "n_epochs": 74,
+      "median_mag": 16.955,
+      "std_mag": 0.0347,
+      "dip99_mag": 0.0891,
+      "max_dip_mag": 0.1007,
+      "n_dips_gt_0p2": 0
+    }
+  },
+  "orbital_bounds": {
+    "assumed_M1_Msun": 0.8,
+    "illustrative_M2_min_grid": {
+      "P_0.5d": {
+        "P_days": 0.5,
+        "f_M_Msun": 0.0036,
+        "M2_min_Msun": 0.148
+      },
+      "P_1.0d": {
+        "P_days": 1.0,
+        "f_M_Msun": 0.0072,
+        "M2_min_Msun": 0.192
+      },
+      "P_2.0d": {
+        "P_days": 2.0,
+        "f_M_Msun": 0.0144,
+        "M2_min_Msun": 0.251
+      },
+      "P_5.0d": {
+        "P_days": 5.0,
+        "f_M_Msun": 0.036,
+        "M2_min_Msun": 0.366
+      }
+    }
+  },
+  "anti_duplicate_2026_12_20": {
+    "skydex_upstream_hits": 0,
+    "ads_fulltext_hits": 0,
+    "openalex_hits": 0,
+    "simbad_hits": 0,
+    "vsx_hits": 0,
+    "galex_detected": false,
+    "xray_detected": false,
+    "external_rv_catalogs": []
+  }
+}
