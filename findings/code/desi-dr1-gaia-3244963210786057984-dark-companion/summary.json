@@ -1,0 +1,135 @@
+{
+  "id": "desi-dr1-gaia-3244963210786057984-dark-companion",
+  "source_id": "3244963210786057984",
+  "designation": "Gaia DR3 3244963210786057984",
+  "tmass_id": "03564104-0616203",
+  "allwise_id": "J035641.05-061620.6",
+  "desi_targetid": 39627634937694383,
+  "ra_deg": 59.171076,
+  "dec_deg": -6.272365,
+  "parallax_mas": 0.4895,
+  "parallax_error_mas": 0.0641,
+  "distance_pc": 2042.9,
+  "v_tan_kms": 110.3,
+  "ruwe": 1.072,
+  "ipd_frac_multi_peak": 0,
+  "photometry": {
+    "BP": 17.031387,
+    "G": 16.727194,
+    "RP": 16.235975,
+    "J": 15.632,
+    "H": 15.575,
+    "K": 15.273,
+    "W1": 15.19,
+    "W2": 15.188
+  },
+  "desi_mws_coadds": [
+    {
+      "survey": "main",
+      "program": "bright",
+      "healpix": 23056,
+      "vrad_kms": 22.0,
+      "vrad_err_kms": 1.67,
+      "rr_vrad_kms": 20.69,
+      "rvs_warn": 0,
+      "sn_b": 29.1,
+      "sn_r": 36.8,
+      "sn_z": 37.6,
+      "teff_k": 6151,
+      "logg": 4.44,
+      "feh": -1.79,
+      "vsini_kms": 0.0
+    },
+    {
+      "survey": "main",
+      "program": "dark",
+      "healpix": 23056,
+      "vrad_kms": -73.67,
+      "vrad_err_kms": 0.74,
+      "rr_vrad_kms": -76.48,
+      "rvs_warn": 0,
+      "sn_b": 85.1,
+      "sn_r": 100.1,
+      "sn_z": 104.1,
+      "teff_k": 6239,
+      "logg": 4.76,
+      "feh": -2.05,
+      "vsini_kms": 0.0
+    }
+  ],
+  "desi_ztile_epochs": [
+    {
+      "tileid": 2477,
+      "survey": "main",
+      "program": "dark",
+      "n_exp": 1,
+      "exptime_s": 1544,
+      "mean_mjd": 59531.3389,
+      "rv_kms": -100.85,
+      "rv_err_kms": 0.71,
+      "zwarn": 0,
+      "fiberstatus": 0,
+      "deltachi2": 53775
+    },
+    {
+      "tileid": 26134,
+      "survey": "main",
+      "program": "bright",
+      "n_exp": 1,
+      "exptime_s": 1212,
+      "mean_mjd": 59605.147,
+      "rv_kms": 20.69,
+      "rv_err_kms": 1.81,
+      "zwarn": 0,
+      "fiberstatus": 0,
+      "deltachi2": 9954
+    },
+    {
+      "tileid": 11828,
+      "survey": "main",
+      "program": "dark",
+      "n_exp": 3,
+      "exptime_s": 3490,
+      "mean_mjd": 59609.4416,
+      "rv_kms": -34.88,
+      "rv_err_kms": 1.14,
+      "zwarn": 0,
+      "fiberstatus": 0,
+      "deltachi2": 45357
+    }
+  ],
+  "rv_summary": {
+    "peak_to_peak_delta_rv_kms": 121.54,
+    "peak_to_peak_err_kms": 1.94,
+    "significance_sigma": 62.5,
+    "rapid_4p3d_swing_kms": -55.57,
+    "k1_lower_limit_kms": 60.77
+  },
+  "ztf_photometry": {
+    "n_zg": 912,
+    "std_zg": 0.0235,
+    "n_zr": 933,
+    "std_zr": 0.0171,
+    "n_zi": 87,
+    "std_zi": 0.0264,
+    "eclipses_detected": false,
+    "max_ls_power_r": 0.025
+  },
+  "sed_8band": {
+    "n_bands": 8,
+    "T1_fit_k": 5795.0,
+    "R1_fit_rsun": 0.797,
+    "R_ms_expected_rsun": 0.972,
+    "R_fit_over_R_ms": 0.82,
+    "dchi2_twin_minus_single": 11569.5
+  },
+  "dedup_2026_12_20": {
+    "skydex_upstream_main_hits": 0,
+    "nasa_ads_fulltext_hits": 0,
+    "simbad_hits": 0,
+    "vsx_hits": 0,
+    "external_rv_catalogs_hits": 0,
+    "xray_catalogs_hits": 0
+  },
+  "grade": "SILVER"
+}
