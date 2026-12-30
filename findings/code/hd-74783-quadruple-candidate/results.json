@@ -1,0 +1,28 @@
+{
+  "id": "hd-74783-quadruple-candidate",
+  "source_id": "5754165602840413440",
+  "verdict": "SURVIVES_FOR_DRAFT_SKYDEX",
+  "owed_checks": [],
+  "distance_pc": 66.72,
+  "primary_orbit": {
+    "period_days": 1729.7,
+    "e": 0.872,
+    "a0_mas": 7.41,
+    "inc_deg": 166.0,
+    "dbic_vs_single_or_jerk": 91945.0,
+    "k1_kms": 1.33
+  },
+  "b_pair": {
+    "sep_arcsec": 0.533,
+    "sep_au": 35.6,
+    "dv_tan_kms": 2.62,
+    "v_esc_kms": 6.47
+  },
+  "outer_binding": {
+    "sep_arcsec": 18.3,
+    "sep_au": 1223.0,
+    "dv_tan_kms": 0.95,
+    "v_esc_kms": 1.81,
+    "chance_alignment_expected": 1e-06
+  }
+}
