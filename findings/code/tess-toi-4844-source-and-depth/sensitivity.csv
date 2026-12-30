@@ -1,0 +1,16 @@
+sector,sample,tests,target_preferred,ties_or_reversals,equal_weight_misses
+61,all,90,90,0,0
+61,omit,450,450,0,0
+61,single,450,420,30,30
+62,all,90,90,0,0
+62,omit,450,450,0,0
+62,single,450,450,0,0
+88,all,90,90,0,0
+88,omit,450,450,0,0
+88,single,450,432,18,18
+89,all,90,90,0,0
+89,omit,540,540,0,0
+89,single,540,540,0,0
+110,all,90,90,0,0
+110,omit,360,360,0,0
+110,single,360,345,15,15
