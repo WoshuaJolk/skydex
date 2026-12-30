@@ -1,0 +1,14 @@
+{
+ "dips": 15,
+ "darker_than_average": 15,
+ "depth_ppm": 734,
+ "error_from_the_scatter_of_the_dips": 86,
+ "odd_ppm": [
+  727,
+  130
+ ],
+ "even_ppm": [
+  743,
+  120
+ ]
+}
