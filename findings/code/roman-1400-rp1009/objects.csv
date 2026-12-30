@@ -1,2 +1,2 @@
 object,internal_id,tile,ra_deg,dec_deg,epoch_mjd_utc,ab_mag,d_best_au,d_lo_95_au,d_hi_95_au,arc_days,n_positions,stack_J,holdback_sn,holdback_max_ctrl_sn,holdback_flux_ratio,holdback_rank,holdback_n_controls,holdback_n_usable
-RP1009,R1400P2-B1-009,T0288,35.7475605,-4.9196115,61397.67178120,27.54,68.80,66.41,72.14,3.863,6,10.39,4.15,2.63,0.579,1,100,3
+RP1009,R1400P2-B1-009,T0288,35.7475605,-4.9196115,61397.67178120,27.54,68.80,66.41,72.14,3.941,6,10.39,4.15,2.63,0.579,1,100,3
