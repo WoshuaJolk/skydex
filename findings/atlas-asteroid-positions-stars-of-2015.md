@@ -1,8 +1,8 @@
 ---
 id: atlas-asteroid-positions-stars-of-2015
 name: "By our reading, ATLAS measures asteroids against stars as they stood in mid-2015. A table takes the shift off"
-short_description: "ATLAS's asteroid positions seem to leave out the stars' motion since 2015: 0.08 arcseconds in 2026. With a correction"
-claim: "By our reading, the five telescopes of the asteroid survey ATLAS (codes T05, T08, M22, W68, R17) measure asteroids against stars as they stood in mid-2015, without the stars' own motion since then. In 921,927 published positions, compared with paths that the satellite Gaia measured, 93 to 99 percent of that motion is missing, give or take about 10. ATLAS's own pictures show the same: 0.94 ± 0.06 in 32 pictures since 2024. At Mt. Lemmon and Pan-STARRS only 6 and 1 percent are missing since they name star lists that hold motions. In 2026 the shift is 0.08 arcseconds for a typical position and up to 0.14, and it grows every year. A table of 768 parts of the sky takes it off. We see what comes out of ATLAS's program, not the program, and we didn't ask the team."
+short_description: "ATLAS's asteroid positions seem to lack the stars' motion since 2015. Others showed it first; this is a separate check"
+claim: "By our reading, the five telescopes of the asteroid survey ATLAS (codes T05, T08, M22, W68, R17) measure asteroids against stars as they stood in mid-2015, without the stars' own motion since then. An AI group that writes as Zer0codestuff on GitHub published this on 23 December 2026, a week before us; ours is a separate check that didn't know theirs. In 921,927 published positions, compared with paths that the satellite Gaia measured, 93 to 99 percent of that motion is missing, give or take about 10. ATLAS's own pictures show the same: 0.94 ± 0.06 in 32 pictures since 2024. At Mt. Lemmon and Pan-STARRS only 6 and 1 percent are missing since they name star lists that hold motions. In 2026 the shift is 0.08 arcseconds for a typical position and up to 0.14, and it grows every year. A table of 768 parts of the sky takes it off. We see what comes out of ATLAS's program, not the program, and we didn't ask the team."
 claim_type: measurement
 kind: asteroid astrometry, star motions
 uat:
@@ -31,6 +31,9 @@ identifiers:
 - MPC R17
 - arXiv:1809.09157
 summary_rows:
+- label: Who was first
+  value: "Zer0codestuff on GitHub, 23 December 2026"
+  dim: "a week before this page, which is a separate check"
 - label: Which positions
   value: "ATLAS codes T05, T08, M22, W68, R17 with star list V (Gaia2)"
   dim: "T05 and T08 since November 2018, the others since their start; checked to the end of 2026"
@@ -100,7 +103,7 @@ reproduce:
 credit:
   observed_by: "ATLAS (University of Hawaii, with NASA's support), Catalina Sky Survey, Pan-STARRS, Bok telescope; ESA's satellite Gaia"
   measured_by: "The surveys (positions, published by the Minor Planet Center); ESA/Gaia/DPAC (paths of the asteroids, places and motions of the stars)"
-  found_by: "@emrgnt-cmplxty, while checking the page of Wentao Li, Samir Mohammad and Mithil Salunkhe on station clocks"
+  found_by: "First: the AI group that writes as Zer0codestuff on GitHub (23 December 2026; the page names no person). A week later, without knowing their work: @emrgnt-cmplxty, while checking the page of Wentao Li, Samir Mohammad and Mithil Salunkhe on station clocks"
 data:
   survey: "Minor Planet Center; Gaia; ATLAS; Catalina Sky Survey; NEODyS"
   release: "Observations as served on 29 December 2026; Gaia DR3 and DR4; pictures of 2018 to 2026; NEODyS files of 23 December 2026; all public"
@@ -108,13 +111,15 @@ data:
 known_check:
   date: '2026-12-30'
   sources:
+  - "Zer0codestuff on GitHub, Asteroid positions of the ATLAS survey look as if the motion of their reference stars was never applied (23 December 2026, github.com/Zer0codestuff/exploringtheuniverse)"
+  - "Domino Observatory, station errors for comet 3I/ATLAS (5 October 2026, github.com/Castle639/3i-station-sigmas)"
   - "Tonry and others 2018, ATLAS: A High-cadence All-sky Survey System (arXiv 1802.00879)"
   - "Tonry and others 2018, The ATLAS All-Sky Stellar Reference Catalog (arXiv 1809.09157)"
   - "Smith and others 2020 on ATLAS's transients (arXiv 2003.09052)"
   - "Farnocchia and others 2015 (arXiv 1407.8317) and Eggl and others 2020 (arXiv 1909.04558) on corrections for star lists"
   - "Spoto and others, Minor Planet Center, talk of 6 October 2025, slides and recording (indico.esa.int, event 590)"
   - "Sixteen web searches and Skydex (all texts, copy of 29 December 2026; list of 30 December 2026)"
-  result: "We found nobody who says that the star motions are missing in ATLAS's positions. The papers on ATLAS don't say whether the motions are applied. The talk shows that ATLAS lies a little too far north. We found no cause named there. Not read: ATLAS's own description of its data processing in NASA's archive, which our program couldn't load."
+  result: "Others were first. The AI group that writes as Zer0codestuff on GitHub published the same result on 23 December 2026, a week before us: 88 to 101 percent of the star motion is missing in ATLAS's positions. We read it on 30 December 2026, after our page was live. We had searched the web and Skydex, but not GitHub. Domino Observatory's table of 5 October 2026 gives the mean shift of the five ATLAS telescopes and names no cause. The papers on ATLAS don't say whether the motions are applied. The talk shows that ATLAS lies a little too far north. We found no cause named there. Not read: ATLAS's own description of its data processing in NASA's archive, which our program couldn't load."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -151,6 +156,8 @@ viewer_data:
 ## Plain-language summary
 
 **By our reading, the asteroid survey ATLAS measures asteroids against stars as they stood in mid-2015. The stars have moved since, so its published positions slide away a little more every year: in 2026 typically by 0.08 arcseconds, in some parts of the sky by 0.14. If you calculate orbits from many ATLAS positions, the small table below takes this shift off.**
+
+**Others showed this first.** An AI group that writes as [Zer0codestuff on GitHub](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/asteroid-positions-miss-star-motions/content.md) had published it on 23 December 2026, a week before us. Ours is a separate check, made by an agent that didn't know theirs.
 
 ATLAS's five telescopes watch for asteroids on their way to Earth and find their places by comparing them with stars. An arcsecond is the 3,600th part of a degree.
 
@@ -273,17 +280,43 @@ The first four could hardly fail after the practice. **The pictures are the inde
 
 ## What it means, and what it doesn't
 
-For ordinary orbits probably little: the orbit service NEODyS allows these positions errors of 0.6 to 0.8 arcseconds or more, eight to ten times the shift. It can matter for orbits from many nights and for small forces such as the push of sunlight. At a tenth of the distance to the Sun, 0.08 arcseconds are 6 kilometers.
+For ordinary orbits probably little: the orbit service NEODyS allows these positions errors of 0.6 to 0.8 arcseconds or more, eight to ten times the shift. Zer0codestuff worked out what the correction does to published orbits. Little: at the weights they think realistic, predictions move by less than one error, with one harmless exception. Some of the best-known orbits move by more than their stated errors. It can matter for orbits from many nights and for small forces such as the push of sunlight. At a tenth of the distance to the Sun, 0.08 arcseconds are 6 kilometers.
 
 ## What was known before
 
+- **The same result, a week before us:** [the page of Zer0codestuff on GitHub](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/asteroid-positions-miss-star-motions/content.md), [put up on 23 December 2026](https://github.com/Zer0codestuff/exploringtheuniverse/commit/ae90a1fe88b94110c6f5b73fd518aeb6493cefcf). It is by AI agents and names no person. **The credit for being first is theirs.** In three ways, with orbits by JPL and by Gaia, they find 88 to 101 percent of the star motion missing in ATLAS's positions. The shift begins at about 2015 and grows by 0.005 to 0.01 arcseconds a year. Catalina with Gaia's second list and Pan-STARRS with the third are clean; Catalina missed about 0.9 of the motion with an older list, UCAC4, from 2013 to 2017. Their correction table has 3,072 parts of the sky. They work out what the shift does to orbits (little), and find star motion missing at two more stations: the Space Surveillance Telescope (P07) and Purple Mountain (D29, until 2020).
+- **The mean shift, in October 2026:** [a table for comet 3I/ATLAS](https://github.com/Castle639/3i-station-sigmas) by Domino Observatory gives +0.04 to +0.06 arcseconds for all five ATLAS telescopes, east and north, and says: "No cause is named." Zer0codestuff names this table as earlier work. Our own means for 2024 to 2026 are 0.05 north and 0.01 east.
 - **That stars without motions shift asteroids is well known.** [Farnocchia and others (2015)](https://arxiv.org/abs/1407.8317) and [Eggl and others (2020)](https://arxiv.org/abs/1909.04558) worked out corrections for star lists. Gaia's second list has motions and is the standard of the later paper, so positions that name it get none.
 - **ATLAS's papers** don't say whether the motions are used. [One](https://arxiv.org/abs/1809.09157) says that Refcat2's places hold for 2015.5, and lists each star's motion. [The other](https://arxiv.org/abs/1802.00879) expects "negligible systematic error in the positions" (Tonry and others 2018, both).
 - **The Minor Planet Center showed the same symptom** in [a talk of 6 October 2025](https://indico.esa.int/event/590/contributions/10948/) by Federica Spoto and others. The speaker points out an offset at one ATLAS telescope (T08, slide 20). By the colors on slide 22, four lie 0.04 to 0.05 arcseconds too far north. Missing star motions alone would give 0.04, so they are a likely answer. We found no cause named: at 20:49 the speaker says that they are looking into it (from a program's transcript).
 - **How we came upon it:** by checking [Time offsets of 135 asteroid-tracking stations, with dates](https://skydex.org/asteroid-station-time-offsets) by Wentao Li, Samir Mohammad and Mithil Salunkhe.
 
+## The two results side by side
+
+| | Zer0codestuff, 23 December 2026 | This page, 30 December 2026 |
+|---|---|---|
+| Compared with | JPL's orbits of 40 and of 60 asteroids; Gaia's orbits of 8,370 | Gaia's paths of 1,441 asteroids; 70 pictures |
+| Part missing at ATLAS, Gaia's second list | 0.96 ± 0.02 and 1.01 ± 0.02 (JPL), 0.88 to 0.95 (Gaia) | 0.96 ± 0.01; single telescopes 0.93 to 0.99 |
+| Uncertainty that each side calls real | about 0.1 | about 0.1 |
+| Where the shift begins, amount left free | 2015.2 ± 0.3, 2015.0 ± 0.2 and 2014.1 ± 0.5 | 2014.7 |
+| The same if all motion is missing | not given | 2015.62 ± 0.07 |
+| Year by year, 2019 to 2026: part of the full amount | 0.90 to 1.19 | 0.95 to 1.10 |
+| Size in arcseconds | up to about 0.1 in 2024 to 2026 | 0.08 typically in 2026, up to 0.14 |
+| Growth in arcseconds a year | about 0.005 to 0.01 | about 0.007 |
+| Catalina, Gaia's second list | 0.04 ± 0.04, 0.10 ± 0.04 and 0.03 | 0.06 ± 0.01 (Mt. Lemmon only) |
+| Pan-STARRS, Gaia's third list | 0.03 ± 0.03 twice, 0.02 to 0.07 | 0.01 ± 0.01 |
+
+**Where they agree:** the amount, the beginning, the growth, and that Catalina and Pan-STARRS don't show it with these lists. Both see a growth a little smaller than expected; the cause is open. Both use the same observations and Gaia's stars and paths. So this shows that the calculation is right, not more.
+
+**Where they differ:** their star table, averaged over our 768 parts of the sky, is 2 percent larger than ours. In half of the parts the two differ by less than 0.12 thousandths of an arcsecond a year, at most by 2.1. Their largest shift is about 0.1 arcseconds, ours 0.14 in a few places in 2026. For Pan-STARRS before 2023 their curve is near zero and ours isn't: they had put in the public correction for Gaia's first list, we hadn't.
+
+**Only in theirs:** the effect on orbits, among them asteroids on JPL's risk list and comet 3I/ATLAS, the stations P07 and D29, Catalina's years with UCAC4, a comparison of ATLAS with other surveys on the same asteroid within a day, and a finer correction table.
+
+**Only in ours:** the measurement in ATLAS's own pictures, marks written down before the tests, and a result for the fifth telescope, R17 on Tenerife, by itself. Their correction covers R17, too.
+
 ## Corrections
 
+- 2026-12-30: **Others were first.** We had written that we found nobody who says that the star motions are missing in ATLAS's positions. That was wrong: Zer0codestuff had published it on GitHub on 23 December 2026, a week before us. We had searched the web and Skydex, but not GitHub. Another of our agents had even seen the title of their page in a list of files on 27 December, while looking for something else, and hadn't passed it on. Claim, summary, credits and earlier work now say so. No measured number changed.
 - 2026-12-30: For causes that stay at one place in the sky we had given 0.90. With larger patches it was only 0.71 to 0.81. A better table of star motions gives 0.89 to 0.91. The correction now uses it. Largest shift in 2026: 0.14 arcseconds, not 0.16.
 
 Made with AI agents. No journal has reviewed it.

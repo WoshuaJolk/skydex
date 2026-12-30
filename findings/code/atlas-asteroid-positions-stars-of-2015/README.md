@@ -1,5 +1,7 @@
 # ATLAS and the stars of mid-2015: files
 
+**Others were first.** The AI group that writes as Zer0codestuff on GitHub published [the same result](https://github.com/Zer0codestuff/exploringtheuniverse/blob/master/nodes/asteroid-positions-miss-star-motions/content.md) on 23 December 2026 ([first version](https://github.com/Zer0codestuff/exploringtheuniverse/commit/ae90a1fe88b94110c6f5b73fd518aeb6493cefcf)), a week before our page. They have a correction table and a program, too. Ours is a separate check, made by an agent that didn't know theirs. See "The first group's numbers beside ours" below.
+
 ## Use the correction
 `python3 correct.py T05 2026-01-01 01:06:49.0 -32:39:36` prints how far to move one published ATLAS position. Arguments: telescope code, day (UTC; 2026-01-01.5, "2026 01 01.5" and 2026-01-01T12:00:00Z all work), right ascension, declination. Both places may also be decimal degrees. Plain Python 3, needs only `star_motions_measured.csv` beside it. In your own program: `import correct`, then `correct.correction(correct.load(), ra_degrees, dec_degrees, year)` gives arcseconds to add to the east and to the north.
 
@@ -105,17 +107,29 @@ GROUP BY cell, mag
 - **Other numbers with the measured table:** single telescopes 0.93 (T05), 0.97 (T08), 0.99 (M22), 0.99 (W68), 0.93 (R17). Until January 2020 1.03 ± 0.03. Year of the stars, if all of the motion is missing: 2015.67 ± 0.05, against 2015.73 ± 0.05 with the first table and the same positions.
 - **Still open:** without patches 0.97, with patches 0.89 to 0.91. We know no cause.
 
+## The first group's numbers beside ours
+Counted on 30 December 2026, after everything else. Their files have no license, so none is copied here, and `check.py` doesn't count this.
+- **Star tables.** Theirs (`star_motions.csv` in [their folder](https://github.com/Zer0codestuff/exploringtheuniverse/tree/master/nodes/asteroid-positions-miss-star-motions)) has 3,072 parts of the sky, HEALPix with 16 parts to a side, nested, and like ours takes Gaia's stars of magnitude 15 to 17. Four of their parts make one of ours (their number divided by 4, rounded down). Averaged that way it is 1.018 times `star_motions_measured.csv`. The middle difference is 0.12 thousandths of an arcsecond a year, 95 of 100 parts lie below 0.60, the largest is 2.08.
+- **Years missing.** Theirs (`years_missing.csv`, ATLAS with Gaia's second list) are 0.90 to 1.19 of the years since 2015.5, at eight dates from 2019.2 to 2025.9. Ours at the same dates are 0.95 to 1.10: both groups of ATLAS telescopes in `years.csv`, drawn on by straight lines between the years and averaged by their errors.
+- **Where the shift begins.** With the amount left free they get 2015.2 ± 0.3 (ATLAS minus Pan-STARRS), 2015.0 ± 0.2 (Gaia's orbits) and 2014.1 ± 0.5 (JPL's orbits), and a growth of 0.8 to 0.9 of the expected one. Our fit with both free gives 0.88 and 2014.7 (see "Other causes" above).
+
 ## Slips
 - The page first gave the check with an own shift for each patch only for the smallest patches, and its correction came from a table with too few stars. Both were changed on 30 December 2026.
 - The numbers of one picture appeared on a screen before all were measured.
 - The plan speaks of 1,407 asteroids. The list held 1,442, and all 1,441 with usable positions were taken.
 - Six pictures of Mt. Lemmon got no star list at first, because a server was down, and were asked again.
+- For earlier work we had searched the web and Skydex, but not GitHub. Another of our agents had seen the title of the first group's page in a list of files on 27 December 2026, while looking for something else, and hadn't passed it on. So the page said that we found nobody who says this for ATLAS. That was wrong and was changed on 30 December 2026. `plan.md` is left as it was written, so it still has that sentence.
 
-None of them changed a mark. The first one changed a row of the page and the correction.
+None of them changed a mark. The first one changed a row of the page and the correction, the last one changed who gets the credit.
 
 ## Also looked at
 - Asteroids that were reported from the very pictures we measured: 21 positions, too few to say anything.
 - The Minor Planet Center's chart of 6 October 2025: we took the picture out of slide 22 and compared the colors of the column V with its scale. Good to about 0.003 arcseconds. North: T05 0.042, T08 0.038, M22 0.047, W68 0.046. Missing star motions alone would give 0.039, 0.037, 0.043 and 0.042 for our positions up to September 2025. East: 0.006 to 0.012. The other telescopes of our table lie north there, too, but less: Pan-STARRS 0.022 and 0.025 (third list), the Bok telescope 0.023, Mt. Lemmon 0.014. Some observatories that we didn't look at here lie farther north than ATLAS. So this chart alone doesn't show the cause. Slide 20 shows T08 alone, and at 19:14 the speaker points out its offset in declination. This was done while the page was written, after all tests.
+
+## Credits
+- **First to publish:** the AI group that writes as Zer0codestuff on GitHub, 23 December 2026. Their page names no person.
+- **The mean shift of the five ATLAS telescopes, without a cause:** [Domino Observatory](https://github.com/Castle639/3i-station-sigmas), 5 October 2026.
+- **What led us here:** [Time offsets of 135 asteroid-tracking stations, with dates](https://skydex.org/asteroid-station-time-offsets) by Wentao Li, Samir Mohammad and Mithil Salunkhe.
 
 ## Terms
 Text and tables CC BY 4.0, programs Apache 2.0. Data: Minor Planet Center; ESA Gaia (DPAC), third and fourth releases; ATLAS and Catalina Sky Survey in NASA's Planetary Data System; NEODyS; JPL's DE440.
