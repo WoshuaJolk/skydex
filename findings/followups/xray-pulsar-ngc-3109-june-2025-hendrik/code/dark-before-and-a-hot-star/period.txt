@@ -1,0 +1,21 @@
+Period in the middle of the recording, its change (seconds per second), gain in power against a steady period
+  all, waves 1, 2 and 4: 46.66534 s  -8.54e-08  23.9
+  pn, waves 1, 2 and 4: 46.66516 s  -7.85e-08  11.6
+  MOS1 and MOS2, waves 1, 2 and 4: 46.66567 s  -1.03e-07  14.2
+  all, waves (2,): 46.66524 s  -9.49e-08  20.3
+  all, waves (4,): 46.66567 s  -6.41e-08  4.1
+  all, waves (1, 2): 46.66519 s  -9.54e-08  20.8
+  all, waves (1, 2, 3, 4): 46.66543 s  -9.16e-08  27.7
+  all, waves (1, 2, 3, 4, 5, 6): 46.66539 s  -8.99e-08  27.7
+  all, not moved: 46.66904 s  -7.94e-08  20.8
+  all, Earth's place only: 46.66535 s  -7.93e-08  20.7
+  ten pieces, steady: chi square 22.8 for 8
+  ten pieces, steady change: chi square 1.9 for 7, change -9.84e-08
+  ten pieces, one term more: chi square 1.5 for 6
+  photons in 20 equal pieces of time: [808, 812, 937, 879, 980, 963, 935, 896, 884, 916, 993, 913, 943, 984, 907, 956, 886, 944, 916, 847]
+  power beside the four waves (noise alone gives 2): 2.18 2.28 1.82 1.94
+Quick program, real photons: 46.66534 s  -8.57e-08  24.1
+5000 copies, steady: scatter of the period 0.00019, change on average -2.0e-11, its scatter 1.72e-08, as large as the real one 0, largest gain 13.7
+1000 copies, light doubles: scatter of the period 0.00020, change on average 8.2e-10, its scatter 1.67e-08, as large as the real one 0, largest gain 12.4
+1000 copies, one maximum grows, the other shrinks: scatter of the period 0.00022, change on average -8.4e-11, its scatter 1.68e-08, as large as the real one 0, largest gain 10.9
+1000 copies, change of -9e-8 put in: scatter of the period 0.00020, change on average -8.9e-08, its scatter 1.73e-08, as large as the real one 596, largest gain 67.9

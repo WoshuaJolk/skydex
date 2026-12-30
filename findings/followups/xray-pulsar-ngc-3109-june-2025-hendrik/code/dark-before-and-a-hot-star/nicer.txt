@@ -1,0 +1,10 @@
+19 visits with data on 17 dates
+2024-10-13: 2 visits, 8171 s, 6854 photons, highest power 21.1 at a period of 46.27 s; 97 other windows: middle 12.5, as high 0
+2024-11-13: 3 visits, 11014 s, 9689 photons, highest power 19.6 at a period of 46.28 s; 97 other windows: middle 14.4, as high 14
+2024-12-06: 1 visits, 1875 s, 2350 photons, highest power 7.6 at a period of 47.01 s; 97 other windows: middle 8.3, as high 53
+2025-02-02: 2 visits, 9821 s, 9841 photons, highest power 14.6 at a period of 46.35 s; 97 other windows: middle 12.3, as high 24
+2025-03-08: 3 visits, 11376 s, 17671 photons, highest power 27.2 at a period of 46.42 s; 97 other windows: middle 19.8, as high 19
+2025-03-30: 2 visits, 5515 s, 3651 photons, highest power 16.0 at a period of 46.39 s; 97 other windows: middle 9.6, as high 7
+2025-04-30: 2 visits, 9666 s, 14679 photons, highest power 18.5 at a period of 46.69 s; 97 other windows: middle 12.6, as high 12
+2025-05-27: 4 visits, 18270 s, 31900 photons, highest power 15.4 at a period of 47.16 s; 97 other windows: middle 20.1, as high 85
+June 2025's light would give NICER 0.127 photons per second in the middle of its view, 0.030 at 3.7 arcminutes (0.23 of it)

@@ -1,0 +1,4 @@
+filter,date,fainter_than_on_the_first_date,error_from_the_photons,scatter_of_stars_as_bright,stars_as_bright
+f814w,2024-11-09,-0.020,0.031,0.066,126
+f814w,2024-12-23,-0.021,0.030,0.071,126
+f555w,2024-12-23,-0.009,0.013,0.036,125

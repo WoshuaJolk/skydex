@@ -1,0 +1,13 @@
+71 good X-ray sources, 11 with a Gaia star; shift east 1.05, north -0.19, error of the shift 0.16, chi square 6.2 for 20
+place 150.76147 -26.14304; error in each direction 0.17 from the shift and the photons, 0.35 with ESA's 0.3 for a single source
+scatter of the four best pairs: east 0.32 divided by 2 = 0.16
+ESA's own corrected place 150.76162 -26.14296: 0.56 from ours, 0.57 from the hot star
+Hubble's list: 19731 stars, 1296 hot and bright ones, 23 of them within 15 arcseconds
+random places 3 to 15 arcseconds away with a hot bright star nearer than ...: {0.2: '0.004', 0.59: '0.031', 0.86: '0.066', 1.0: '0.088'}
+f814w first date 2020-11-03
+f555w first date 2024-11-09
+filter,date,fainter_than_on_the_first_date,error_from_the_photons,scatter_of_stars_as_bright,stars_as_bright
+f814w,2024-11-09,-0.020,0.031,0.066,126
+f814w,2024-12-23,-0.021,0.030,0.071,126
+f555w,2024-12-23,-0.009,0.013,0.036,125
+

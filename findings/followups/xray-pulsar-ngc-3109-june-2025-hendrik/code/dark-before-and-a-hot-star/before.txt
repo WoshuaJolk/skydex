@@ -1,0 +1,14 @@
+light of June 2025, erg per cm2 and s, five bands: 1.68e-14 4.71e-14 8.07e-14 2.60e-13 7.73e-13 together 1.18e-12
+0.2 to 2.3 keV, eROSITA's band: 1.76e-13
+Swift: 20.7 photons in 1,000 s, 15.5 of them within 20 arcseconds
+  25 visits, 27846 s, photons 2, expected 420, so at most 0.015 of June 2025's light
+  sky from the ring of 20 to 47 arcseconds: 3.5 photons
+  dates below 30 in 100: 16, below a third: 17
+  neighbor eRASSt J1003-2607: 727 photons within 20 arcseconds, 887 within 47, seen (3 photons or more) on 24 dates
+ROSAT: 10.4 photons in 1,000 s, 9.4 of them within 30 arcseconds
+  with 1e+21 more hydrogen atoms per cm2 in front: 0.78 of that
+  with 3e+21 more hydrogen atoms per cm2 in front: 0.53 of that
+  with 1e+22 more hydrogen atoms per cm2 in front: 0.21 of that
+  rp600174n0: photons 3, 36 circles beside it 4 (middle value), expected 169, at most 0.046, neighbor 373
+  rp600385n0: photons 2, 36 circles beside it 4 (middle value), expected 122, at most 0.052, neighbor 215
+  together: photons 5, expected 291, at most 0.036
