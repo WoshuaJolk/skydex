@@ -1,6 +1,6 @@
-model,class,redshift,n_bins,wave_range_um,chi2,delta_chi2_vs_best,notes
-"SN 2016X (+48 d, Type II)",Type II SN,2.61,196,0.85 to 3.70,224.89,0.0,Best common-window spectral fit on uncover-v4 PRISM spectrum
-"SN 1999em (+34 d, Type II)",Type II SN,2.6,196,0.85 to 3.70,230.67,5.78,Independent Type II template confirming z near 2.60
-Flexible galaxy continuum + lines,Galaxy,3.854,196,0.85 to 3.70,245.81,20.92,Best free-z galaxy model; steady galaxy also refuted by 4-band fade
-DJA grade-2 automated fit,Galaxy (DJA),3.7199,196,0.85 to 3.70,247.1,22.21,Disclosed DJA grade-2 redshift placing [O III] and H-alpha near features
-Published EAZY LBG (Wang et al. 2024),High-z LBG,11.41,196,0.85 to 3.70,324.5,99.61,Refuted by Delta chi2 = 99.6 and multi-band disappearance
+model,class,redshift,n_bins,wave_range_um,chi2,delta_chi2_vs_best,n_params,dof,notes
+"SN 2016X (+48 d, Type II)",Type II template (free phase),2.61,196,0.85 to 3.70,224.89,0.0,4,192,Historical free-phase fit; 75.61 d two-epoch link adds +48.02 penalty (231.07 to 279.08)
+"SN 1999em (+34 d, Type II)",Type II template (free phase),2.6,196,0.85 to 3.70,230.67,5.78,4,192,Historical free-phase fit; 75.61 d two-epoch link adds +67.31 penalty (237.89 to 305.19)
+Flexible galaxy continuum + lines,Galaxy,3.854,196,0.85 to 3.70,245.81,20.92,8,188,Historical free-z galaxy fit; nominal k=8 reconstructed convention
+DJA grade-2 automated fit,Galaxy (DJA),3.7199,196,0.85 to 3.70,247.1,22.21,7,189,Model at DJA catalog redshift placing [O III] and H-alpha near 2.36 and 3.08 um
+Published EAZY LBG (Wang et al. 2024),High-z LBG,11.41,196,0.85 to 3.70,324.5,99.61,2,194,Lyman-break model at Wang+24 z_EAZY=11.41; Wang+23 ApJL 957 L34 already disfavored z~11.4

@@ -1,22 +1,22 @@
 wavelength_um,filter,epoch_group,flux_njy,err_njy,snr
-1.989,F200W,Jan 2024 bright (0.125" ap),9.97,,
+1.988,F200W,Jan 2024 bright (0.125" ap),9.97,,
 2.762,F277W,Jan 2024 bright (0.125" ap),20.00,,
-2.996,F300M,Jan 2024 bright (0.125" ap),13.22,,
+2.989,F300M,Jan 2024 bright (0.125" ap),13.22,,
 3.362,F335M,Jan 2024 bright (0.125" ap),23.57,,
 3.568,F356W,Jan 2024 bright (0.125" ap),18.12,,
 4.082,F410M,Jan 2024 bright (0.125" ap),13.16,,
-4.421,F444W,Jan 2024 bright (0.125" ap),13.20,,
-1.989,F200W,Jan 2025 faded (0.125" ap),6.67,,
+4.404,F444W,Jan 2024 bright (0.125" ap),13.20,,
+1.988,F200W,Jan 2025 faded (0.125" ap),6.67,,
 2.762,F277W,Jan 2025 faded (0.125" ap),8.64,,
-2.996,F300M,Jan 2025 faded (0.125" ap),2.07,,
+2.989,F300M,Jan 2025 faded (0.125" ap),2.07,,
 3.362,F335M,Jan 2025 faded (0.125" ap),10.16,,
 3.568,F356W,Jan 2025 faded (0.125" ap),6.62,,
 4.082,F410M,Jan 2025 faded (0.125" ap),3.20,,
-4.421,F444W,Jan 2025 faded (0.125" ap),3.12,,
-1.989,F200W,Difference (2024 minus 2025),3.30,1.33,2.48
-2.762,F277W,Difference (2024 minus 2025),11.36,0.99,11.43
-2.996,F300M,Difference (2024 minus 2025),11.15,1.51,7.38
-3.362,F335M,Difference (2024 minus 2025),13.41,1.40,9.58
-3.568,F356W,Difference (2024 minus 2025),11.50,0.87,13.26
-4.082,F410M,Difference (2024 minus 2025),9.96,1.29,7.73
-4.421,F444W,Difference (2024 minus 2025),10.08,0.89,11.33
+4.404,F444W,Jan 2025 faded (0.125" ap),3.12,,
+1.988,F200W,Difference (2024 minus 2025),3.30,1.331,2.48
+2.762,F277W,Difference (2024 minus 2025),11.36,0.994,11.43
+2.989,F300M,Difference (2024 minus 2025),11.15,1.511,7.38
+3.362,F335M,Difference (2024 minus 2025),13.41,1.400,9.58
+3.568,F356W,Difference (2024 minus 2025),11.50,0.867,13.26
+4.082,F410M,Difference (2024 minus 2025),9.96,1.288,7.73
+4.404,F444W,Difference (2024 minus 2025),10.08,0.890,11.33
