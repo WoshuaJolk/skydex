@@ -1,0 +1,30 @@
+{
+  "object": "HD 73548",
+  "tic": 196463168,
+  "gaia_dr3": "5645264954711409536",
+  "ra_deg": 129.491799,
+  "dec_deg": -29.845082,
+  "period_d": 21.6154564,
+  "period_err_d": 9.44e-06,
+  "t0_bjd_tdb": 2459985.786992,
+  "t0_err_d": 0.00029,
+  "primary_depth_frac": 0.0453,
+  "delta_mag": 0.0504,
+  "fwhm_d": 0.21,
+  "t14_d": 0.65,
+  "heartbeat_peak_frac": 0.011,
+  "heartbeat_lag_d": 1.2,
+  "sectors": [
+    8,
+    34,
+    35,
+    61,
+    62,
+    88,
+    89
+  ],
+  "novelty_checked_utc": "2026-12-20",
+  "vsx_hits": 0,
+  "ads_eb_hits": 0,
+  "skydex_hits": 0
+}
