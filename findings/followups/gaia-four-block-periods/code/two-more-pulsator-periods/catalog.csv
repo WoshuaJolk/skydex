@@ -1,0 +1,3 @@
+label,source_id,role,ra_deg,dec_deg,period_min,gaia_ls_per_day,gaia_class,G_median,BP_RP,parallax_mas,parallax_error_mas,M_G_no_extinction,scan_screen
+J1126,789937153949115392,candidate,171.72661938,49.36388217,67.168039,9.453378,DSCT|SXPHE,20.536,-0.006761551,0.0838295652723899,0.55886126,,below flag threshold
+J2352,2327013865089111424,candidate,358.09985898,-29.92086539,67.6284,5.308364,DSCT|SXPHE,19.758,0.32000923,-0.1345611429067022,0.23251736,,missing
