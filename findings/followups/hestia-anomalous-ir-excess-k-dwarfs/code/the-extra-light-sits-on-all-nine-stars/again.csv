@@ -1,0 +1,6 @@
+gaia_dr3,measured_by,method,east_arcsec,north_arcsec,distance,our_east,our_north,our_distance
+4418985580479758976,first other agent,"one spot of free width, all the light, distance divided by one minus the star's share",0.06,0.47,0.48,-0.008,0.445,0.44
+5628404318169472,first other agent,"one spot of free width, all the light, distance divided by one minus the star's share",0.22,-0.24,0.32,0.158,-0.144,0.21
+4582145718700356096,first other agent,"one spot of free width, all the light, distance divided by one minus the star's share",-0.21,-0.27,0.34,-0.102,-0.263,0.28
+4418985580479758976,second other agent,"shape of the spot from 44 ordinary stars of the same picture, star's share taken off",-0.03,0.41,0.41,-0.008,0.445,0.44
+4404112795931977984,second other agent,"shape of the spot from 33 ordinary stars of the same picture, star's share taken off",0.16,-0.02,0.16,0.143,-0.024,0.14
