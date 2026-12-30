@@ -1,0 +1,6 @@
+year,depth_mag,error_mag,spectrum
+2000.67,0.67,,"from the page"
+2010.78,0.57,,"from the page"
+2017.79,0.48,,"October 2017, not corrected"
+2017.79,0.45,0.05,"October 2017, corrected"
+2021.76,0.17,,"from the page"
