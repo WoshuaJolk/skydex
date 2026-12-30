@@ -1,0 +1,31 @@
+{
+  "id": "gaia-dr3-945184931616864256-contact-eclipsing-binary",
+  "name": "Gaia DR3 945184931616864256",
+  "tic": "TIC 353870151",
+  "gaia_dr3": "945184931616864256",
+  "ra_deg": 99.901572,
+  "dec_deg": 39.941119,
+  "G_mag": 16.821,
+  "bp_rp": 0.885,
+  "ruwe": 1.134,
+  "period_d": 0.4347334,
+  "period_err_d": 5.35e-07,
+  "t0_hjd": 2458865.2213,
+  "t0_err_d": 0.0022,
+  "n_zg": 113,
+  "n_zr": 239,
+  "amp_zg_mag": 0.172,
+  "amp_zr_mag": 0.179,
+  "dchi2_zg": 888.9,
+  "dchi2_zr": 1897.9,
+  "ls_power_combined": 0.7191,
+  "ls_fap_combined": 1.42e-92,
+  "neighbor_4p6_zr_dchi2": 5.9,
+  "neighbor_7p4_zr_dchi2": 1.5,
+  "gaia_dr4_vari_classifier": {
+    "best_class": "ECL",
+    "prob": 0.78,
+    "in_vari_eb": false
+  },
+  "audit_date": "2026-12-20"
+}
