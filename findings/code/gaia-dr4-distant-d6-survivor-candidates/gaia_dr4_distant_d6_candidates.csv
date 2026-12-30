@@ -1,0 +1,3 @@
+candidate_id,gaia_dr4_source_id,ra_deg,dec_deg,g_mag,bp_minus_rp,pm_mas_yr,dr3_dr4_pm_chi,parallax_corr_mas,parallax_err_mas,ruwe,reduced_pm_H_G,wd_track_sigma_above,v_tan_1sig_lo_kms,v_tan_2sig_lo_kms,sed_T_BB_K,dss2_to_modern_motion_arcsec,modern_survey,epoch_phot_n,epoch_phot_rms_mag
+D6-Cand1,137358723484235648,44.962118,35.566461,20.32,0.24,42.8,2.3,0.236,0.432,1.018,18.47,5.04,304.0,184.0,10222,1.07,Pan-STARRS1 DR1,69,0.048
+D6-Cand2,1697453985428832128,234.358669,73.417402,20.28,-0.02,37.4,1.09,-0.143,0.301,1.012,18.15,5.83,1120.0,386.0,16113,0.93,Legacy Surveys DR10,66,0.061
