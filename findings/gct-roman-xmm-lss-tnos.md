@@ -261,3 +261,7 @@ These are candidates without orbits: four days fix the distance but not the orbi
 ## Updates
 - 2026-12-29: first version, 124 objects from 121 of the 131 parts of the field. GCS0261 to GCS0371 first appeared in four smaller entries: [eight](https://skydex.org/gct-roman-eight-distant), [forty](https://skydex.org/gct-roman-forty-tnos), [thirty-four](https://skydex.org/gct-roman-thirty-four-tnos) and [twenty-nine](https://skydex.org/gct-roman-twenty-nine-tnos).
 - 2026-12-29: GCS0385 to GCS0389 added from the last ten parts, with the depth. The search also finds 205 objects that others published.
+- 2026-12-30: GCS0293 is also in public Webb images of 25 January 2026, and now has an orbit: [follow-up](https://skydex.org/gct-roman-xmm-lss-tnos#followup-gcs0293-webb).
+
+## Corrections
+- 2026-12-30: sigma_ra_arcsec and sigma_dec_arcsec in astrometry.csv are the formal errors of each measurement, and they are too small. The scatter of the positions around the fitted paths is typically 1.6 times larger (median of the 129 objects) and 2.0 times larger for all rows taken together. The values in the file have not changed. The distances and ranges on this page do not use these errors. The attached script does use them, and enlarges the errors it prints by the scatter it finds.
