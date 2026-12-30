@@ -1,0 +1,599 @@
+{
+  "id": "savitr-cluster",
+  "name": "Savitr (GDR4 J0753-3305)",
+  "claim_classification": "candidate compact young (~1.4-2.8 Myr) pre-main-sequence embedded open cluster",
+  "pgcc_host_id": "PGCC G248.95-2.87",
+  "coordinates": {
+    "ra_deg": 118.32197,
+    "dec_deg": -33.09731,
+    "l_deg": 248.99,
+    "b_deg": -2.88,
+    "wave1_seed_ra_deg": 118.32013,
+    "wave1_seed_dec_deg": -33.09868
+  },
+  "host_molecular_cloud": {
+    "name": "PGCC G248.95-2.87",
+    "ra_deg": 118.308113,
+    "dec_deg": -33.060165,
+    "offset_arcmin": 2.34,
+    "major_arcmin": 10.37,
+    "minor_arcmin": 6.74,
+    "snr": 8.51,
+    "temperature_k": 13.92,
+    "nearby_iras": "IRAS 07514-3257 (1.11' offset; F60=5.91 Jy, F100=15.2 Jy; WB89 1072 / Avedisova 2092)",
+    "nearby_akari_ysoc": "AKARI 0753213-330504 (II/327/ysoc, 1.15' offset, min_sep=44.41\" from members)",
+    "yang2002_co": {
+      "iras": "07514-3257",
+      "offset_arcmin": 1.11,
+      "v_lsr_kms": 18.65,
+      "fwhm_kms": 4.17,
+      "v_helio_kms": 34.4,
+      "d_kin_kpc_yang02": 1.37,
+      "d_kin_kpc_wb89": 2.16
+    },
+    "sunada2007_h2o_maser": {
+      "seq": 815,
+      "status": "NON-DETECTION",
+      "table2_rows": 0,
+      "table3_rows": 0,
+      "epochs": [
+        "2004-09-20 (1sig=0.36 Jy)",
+        "2005-04-16 (1sig=0.20 Jy)"
+      ]
+    }
+  },
+  "archive_verification": {
+    "esa_dr4_cone_arcmin": 16.0,
+    "count_star": 13092,
+    "fetched_rows": 13092,
+    "truncated": false,
+    "q_strict_rows": 11897,
+    "med_tentative_parallax_bias_mas": -0.05861,
+    "gaia_dr3_cone_arcmin": 8.0,
+    "gaia_dr3_fetched_rows": 2981,
+    "gaia_dr3_truncated": false
+  },
+  "primary_membership": {
+    "definition": "r <= 2.10' core (13 spotless DR4 stars, 0 pairs < 2.0\", 0 raw-DR4 neighbors < 2.5\", 0 ipd>0, RUWE=0.97-1.05); best statistical aperture r <= 1.50' (12 spotless stars); kinematic halo r <= 3.50' (18 total, excl. parallax outlier 5594014273898836992 at plx_corr=0.136 mas); dPM <= 0.25 mas/yr around (-4.0375, +4.0339) mas/yr.",
+    "n_best_r1p5": 12,
+    "n_core_r2p1": 13,
+    "n_halo_total_r3p5": 18,
+    "excluded_halo_parallax_outlier": {
+      "source_id": "5594014273898836992",
+      "r_am": 2.3,
+      "dpm": 0.04,
+      "G": 19.16,
+      "plx_corr": 0.136,
+      "plx_err": 0.146
+    },
+    "r50_core_r2p1_arcmin": 0.97,
+    "r50_best_r1p5_arcmin": 0.93,
+    "r_gc_tilted_kpc": 8.92,
+    "z_tilted_pc": -62.6,
+    "z_planar_pc": -85.0,
+    "pm_ref_masyr": {
+      "pmra": -4.0375,
+      "pmdec": 4.0339
+    }
+  },
+  "statistical_tests": {
+    "n_lee_trials": 79600,
+    "n_lee_single": 39800,
+    "n_lee_conservative": 119400,
+    "quality_filter_baseline": "RUWE<1.4, vis>=14, astrometric_params>=31, unreliable_astrometry=False, unreliable_g_photometry=False (bg=4'-15', n_bg=32 full / 30 noBlend; vetter-2 good_astrometry_phot baseline n_bg=34 also archived below)",
+    "apertures_bg_4_15": {
+      "r0p75": {
+        "r_am": 0.75,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 5,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 17,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.002691387559808612,
+        "alpha_dust": 0.0019733023795705166,
+        "dfac_exact": 0.7331914619204232,
+        "mu_exp_geom": 0.08612440191387559,
+        "mu_exp_dust": 0.06314567614625653,
+        "z_raw": 5.483560019175108,
+        "z_dust": 5.754989131799349,
+        "p_bin_raw": 5.6537827380732873e-08,
+        "p_bin_raw_lee_dual": 0.004500411059506337,
+        "N_cone_hyp": 9802,
+        "K_clpm_hyp": 37,
+        "n_in_all_hyp": 24,
+        "p_hyp": 2.3354571708884996e-08,
+        "p_hyp_lee_dual": 0.0018590239080272456,
+        "p_prop_auditor_50k": 2.2107668802900365e-08,
+        "p_prop_lee_dual_50k": 0.001759770436710869
+      },
+      "r0p85": {
+        "r_am": 0.85,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 5,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 24,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.003456937799043062,
+        "alpha_dust": 0.0027858386535113177,
+        "dfac_exact": 0.8058688976939314,
+        "mu_exp_geom": 0.11062200956937798,
+        "mu_exp_dust": 0.08914683691236217,
+        "z_raw": 5.255724947661709,
+        "z_dust": 5.452658066792649,
+        "p_bin_raw": 1.92949839515624e-07,
+        "p_bin_raw_lee_dual": 0.01535880722544367,
+        "N_cone_hyp": 9810,
+        "K_clpm_hyp": 37,
+        "n_in_all_hyp": 32,
+        "p_hyp": 1.0782819444776036e-07,
+        "p_hyp_lee_dual": 0.008583124278041724,
+        "p_prop_auditor_50k": 1.0017902431860694e-07,
+        "p_prop_lee_dual_50k": 0.007974250335761112
+      },
+      "r1p00": {
+        "r_am": 1.0,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 7,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 33,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.004784688995215311,
+        "alpha_dust": 0.0038305281485780615,
+        "dfac_exact": 0.8005803830528149,
+        "mu_exp_geom": 0.15311004784688995,
+        "mu_exp_dust": 0.12257690075449797,
+        "z_raw": 6.2013729720166895,
+        "z_dust": 6.441799290619761,
+        "p_bin_raw": 7.472761403888527e-10,
+        "p_bin_raw_lee_dual": 5.948318077495268e-05,
+        "N_cone_hyp": 9822,
+        "K_clpm_hyp": 39,
+        "n_in_all_hyp": 44,
+        "p_hyp": 3.036903305960893e-10,
+        "p_hyp_lee_dual": 2.417375031544871e-05,
+        "p_prop_auditor_50k": 2.89181356357018e-10,
+        "p_prop_lee_dual_50k": 2.3018835966018633e-05
+      },
+      "r1p25": {
+        "r_am": 1.25,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 11,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 45,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.007476076555023923,
+        "alpha_dust": 0.00522344747533372,
+        "dfac_exact": 0.6986883343006385,
+        "mu_exp_geom": 0.23923444976076555,
+        "mu_exp_dust": 0.16715031921067905,
+        "z_raw": 7.710458628892934,
+        "z_dust": 8.19431386123577,
+        "p_bin_raw": 1.7372535485630076e-14,
+        "p_bin_raw_lee_dual": 1.382853824656154e-09,
+        "N_cone_hyp": 9843,
+        "K_clpm_hyp": 43,
+        "n_in_all_hyp": 65,
+        "p_hyp": 2.0924196856651476e-15,
+        "p_hyp_lee_dual": 1.6655660697894575e-10,
+        "p_prop_auditor_50k": 1.1439644918993421e-15,
+        "p_prop_lee_dual_50k": 9.105957355518764e-11
+      },
+      "r1p50": {
+        "r_am": 1.5,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 12,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 58,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.010765550239234449,
+        "alpha_dust": 0.006732443412652351,
+        "dfac_exact": 0.6253691881085962,
+        "mu_exp_geom": 0.34449760765550236,
+        "mu_exp_dust": 0.21543818920487523,
+        "z_raw": 7.624445665307653,
+        "z_dust": 8.309407349675164,
+        "p_bin_raw": 3.2774672074486525e-14,
+        "p_bin_raw_lee_dual": 2.6088638971291274e-09,
+        "N_cone_hyp": 9861,
+        "K_clpm_hyp": 44,
+        "n_in_all_hyp": 83,
+        "p_hyp": 9.408563821743497e-16,
+        "p_hyp_lee_dual": 7.489216802107824e-11,
+        "p_prop_auditor_50k": 3.6009701777831877e-16,
+        "p_prop_lee_dual_50k": 2.8663722615154173e-11
+      },
+      "r2p00": {
+        "r_am": 2.0,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 13,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 110,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.019138755980861243,
+        "alpha_dust": 0.012768427161926872,
+        "dfac_exact": 0.6671503192106791,
+        "mu_exp_geom": 0.6124401913875598,
+        "mu_exp_dust": 0.4085896691816599,
+        "z_raw": 7.103478471343239,
+        "z_dust": 7.772921920747528,
+        "p_bin_raw": 1.503416881346774e-12,
+        "p_bin_raw_lee_dual": 1.196719837552032e-07,
+        "N_cone_hyp": 9923,
+        "K_clpm_hyp": 45,
+        "n_in_all_hyp": 145,
+        "p_hyp": 3.931176651042364e-14,
+        "p_hyp_lee_dual": 3.129216614229722e-09,
+        "p_prop_auditor_50k": 1.6481721876525874e-14,
+        "p_prop_lee_dual_50k": 1.3119450613714596e-09
+      },
+      "r2p10": {
+        "r_am": 2.1,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 13,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 130,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.02110047846889952,
+        "alpha_dust": 0.015089959373186303,
+        "dfac_exact": 0.7151477344661991,
+        "mu_exp_geom": 0.6752153110047846,
+        "mu_exp_dust": 0.4828786999419617,
+        "z_raw": 6.935084049491203,
+        "z_dust": 7.502064823712326,
+        "p_bin_raw": 4.925391845570627e-12,
+        "p_bin_raw_lee_dual": 3.9206119090742196e-07,
+        "N_cone_hyp": 9946,
+        "K_clpm_hyp": 45,
+        "n_in_all_hyp": 168,
+        "p_hyp": 2.609913594734408e-13,
+        "p_hyp_lee_dual": 2.0774912214085887e-08,
+        "p_prop_auditor_50k": 1.2374622846940324e-13,
+        "p_prop_lee_dual_50k": 9.850199786164497e-09
+      },
+      "r2p50": {
+        "r_am": 2.5,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 16,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 194,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.029904306220095694,
+        "alpha_dust": 0.022518862449216484,
+        "dfac_exact": 0.7530307603017993,
+        "mu_exp_geom": 0.9569377990430622,
+        "mu_exp_dust": 0.7206035983749275,
+        "z_raw": 7.350881214899123,
+        "z_dust": 7.90071724026635,
+        "p_bin_raw": 2.3748682830242794e-13,
+        "p_bin_raw_lee_dual": 1.8903951532873264e-08,
+        "N_cone_hyp": 10022,
+        "K_clpm_hyp": 48,
+        "n_in_all_hyp": 244,
+        "p_hyp": 1.0511511303353326e-14,
+        "p_hyp_lee_dual": 8.367162997469248e-10,
+        "p_prop_auditor_50k": 5.147009640953932e-15,
+        "p_prop_lee_dual_50k": 4.0970196741993297e-10
+      },
+      "r3p00": {
+        "r_am": 3.0,
+        "bg_annulus": [
+          4.0,
+          15.0
+        ],
+        "n_systems": 17,
+        "n_bg_4_bg": 32,
+        "n_nonpm_in": 299,
+        "n_nonpm_bg": 8615,
+        "alpha_geom": 0.043062200956937795,
+        "alpha_dust": 0.0347069065583285,
+        "dfac_exact": 0.8059714967434063,
+        "mu_exp_geom": 1.3779904306220094,
+        "mu_exp_dust": 1.110621009866512,
+        "z_raw": 6.914003952877362,
+        "z_dust": 7.372198442597452,
+        "p_bin_raw": 5.36598066064391e-12,
+        "p_bin_raw_lee_dual": 4.2713206058725524e-07,
+        "N_cone_hyp": 10138,
+        "K_clpm_hyp": 49,
+        "n_in_all_hyp": 360,
+        "p_hyp": 3.597606050180098e-13,
+        "p_hyp_lee_dual": 2.8636944159433583e-08,
+        "p_prop_auditor_50k": 2.4377451120374847e-13,
+        "p_prop_lee_dual_50k": 1.940445109181838e-08
+      }
+    },
+    "r1p5_no_blend_lt2p5": {
+      "r_am": 1.5,
+      "bg_annulus": [
+        4.0,
+        15.0
+      ],
+      "n_systems": 12,
+      "n_bg_4_bg": 30,
+      "n_nonpm_in": 57,
+      "n_nonpm_bg": 7619,
+      "alpha_geom": 0.010765550239234449,
+      "alpha_dust": 0.007481296758104738,
+      "dfac_exact": 0.6949293433083957,
+      "mu_exp_geom": 0.32296650717703346,
+      "mu_exp_dust": 0.22443890274314213,
+      "z_raw": 7.707043831177401,
+      "z_dust": 8.237707432359214,
+      "p_bin_raw": 1.752648929957925e-14,
+      "p_bin_raw_lee_dual": 1.3951085482465083e-09,
+      "N_cone_hyp": 8729,
+      "K_clpm_hyp": 42,
+      "n_in_all_hyp": 82,
+      "p_hyp": 1.8071332118867743e-15,
+      "p_hyp_lee_dual": 1.4384780366618723e-10,
+      "p_prop_auditor_50k": 6.476567466719855e-16,
+      "p_prop_lee_dual_50k": 5.1553477035090045e-11
+    },
+    "vetter2_good_phot_r1p5_ref": {
+      "rad_arcmin": 1.5,
+      "n_on_sys": 12,
+      "n_on_raw": 12,
+      "n_pairs_lt2as": 0,
+      "n_bg_raw": 34,
+      "n_np_in": 58,
+      "n_np_bg": 9031,
+      "dfac_exact": 0.5966,
+      "mu_exp_geom": 0.366,
+      "mu_exp_dust": 0.218,
+      "z_raw": 7.545,
+      "z_dust": 8.303,
+      "p_hyp": 1.145646256342391e-15,
+      "p_hyp_lee_dual": 9.119344200485433e-11,
+      "p_prop": 3.725555041369857e-16,
+      "p_prop_lee_dual": 2.965541812930406e-11,
+      "p_prop_lee_single": 1.482770906465203e-11,
+      "p_prop_lee_cons": 4.448312719395609e-11
+    },
+    "grid_30": {
+      "n_lee_lt_0p05": 27,
+      "n_p_prop_lt_1e4": 30
+    },
+    "loo_r1p5_wide": {
+      "loo1_n11_p_prop_lee": 1.025e-09,
+      "loo1_noBlend_lee": 1.704e-09,
+      "loo2_n10_p_prop_lee": 3.37e-08
+    },
+    "center_shifts_8_r1p5": {
+      "range_p_lee_dual": [
+        2.01e-11,
+        1.06e-08
+      ],
+      "n_range": [
+        11,
+        12
+      ]
+    },
+    "pm_ring_8offset_1p5masyr": [
+      {
+        "ang": 0,
+        "pmra": -2.538,
+        "pmdec": 4.034,
+        "n_on": 0,
+        "n_bg": 100,
+        "z_raw": -1.463,
+        "z_dust": -1.281
+      },
+      {
+        "ang": 45,
+        "pmra": -2.977,
+        "pmdec": 5.095,
+        "n_on": 0,
+        "n_bg": 44,
+        "z_raw": -0.971,
+        "z_dust": -0.803
+      },
+      {
+        "ang": 90,
+        "pmra": -4.038,
+        "pmdec": 5.534,
+        "n_on": 0,
+        "n_bg": 20,
+        "z_raw": -0.654,
+        "z_dust": -0.526
+      },
+      {
+        "ang": 135,
+        "pmra": -5.098,
+        "pmdec": 5.095,
+        "n_on": 0,
+        "n_bg": 15,
+        "z_raw": -0.567,
+        "z_dust": -0.465
+      },
+      {
+        "ang": 180,
+        "pmra": -5.538,
+        "pmdec": 4.034,
+        "n_on": 0,
+        "n_bg": 9,
+        "z_raw": -0.439,
+        "z_dust": -0.366
+      },
+      {
+        "ang": 225,
+        "pmra": -5.098,
+        "pmdec": 2.973,
+        "n_on": 0,
+        "n_bg": 9,
+        "z_raw": -0.439,
+        "z_dust": -0.367
+      },
+      {
+        "ang": 270,
+        "pmra": -4.038,
+        "pmdec": 2.534,
+        "n_on": 0,
+        "n_bg": 16,
+        "z_raw": -0.585,
+        "z_dust": -0.495
+      },
+      {
+        "ang": 315,
+        "pmra": -2.977,
+        "pmdec": 2.973,
+        "n_on": 1,
+        "n_bg": 79,
+        "z_raw": 0.157,
+        "z_dust": 0.318
+      }
+    ],
+    "gaia_dr3_recovery_r8": {
+      "r2p0_n": 8,
+      "r2p0_bg": 9,
+      "z_raw": 4.3,
+      "z_dust": 4.76,
+      "r1p5_n": 6,
+      "r1p5_z_raw": 4.19,
+      "r1p5_z_dust": 4.67,
+      "core_matched": "13/13",
+      "plx_dr3_mas": 0.5588,
+      "plx_dr3_err": 0.025,
+      "plx_dr3_chi2_red": 0.74,
+      "d_dr3_kpc": 1.79
+    }
+  },
+  "dust_and_multiwavelength": {
+    "nonpm_r1p5_vs_bg": {
+      "ag": {
+        "n_in": 32,
+        "n_bg": 5450,
+        "med_in": 2.8162,
+        "med_bg": 2.1612,
+        "diff": 0.655,
+        "mw_p": 0.14885492282800514
+      },
+      "ebpminrp": {
+        "n_in": 32,
+        "n_bg": 5450,
+        "med_in": 1.4744,
+        "med_bg": 1.1124,
+        "diff": 0.362,
+        "mw_p": 0.14178254827854933
+      },
+      "bp_rp": {
+        "n_in": 58,
+        "n_bg": 8849,
+        "med_in": 2.5643,
+        "med_bg": 2.1472,
+        "diff": 0.4171,
+        "mw_p": 1.1064520208981186e-08
+      },
+      "plx_corr": {
+        "n_in": 58,
+        "n_bg": 9031,
+        "med_in": 0.291,
+        "med_bg": 0.3394,
+        "diff": -0.0484,
+        "mw_p": 0.7079301691398907
+      },
+      "phot_g_mean_mag": {
+        "n_in": 58,
+        "n_bg": 9031,
+        "med_in": 19.8774,
+        "med_bg": 19.6579,
+        "diff": 0.2195,
+        "mw_p": 0.547438015994762
+      }
+    },
+    "gaia_dust_vector_bpg_grp": {
+      "r": 0.9474,
+      "p": 8.93e-07,
+      "n": 13
+    },
+    "gaia_2mass_bprp_ks": {
+      "r": 0.8802,
+      "p": 7.19e-05,
+      "n": 13
+    },
+    "skymapper_gi_iz": {
+      "r": 0.926,
+      "p": 0.0239,
+      "n": 5
+    },
+    "skymapper_ri_iz": {
+      "r": 0.8624,
+      "p": 0.00586,
+      "n": 8
+    },
+    "twomass_nir_excess_hks_gt_0p3": {
+      "r1p5_z": 1.63,
+      "r2p0_z": 2.23,
+      "r2p5_z": 3.15,
+      "r2p5_obs": 99,
+      "r2p5_exp": 70.2
+    },
+    "allwise_ccf00_disclosure": {
+      "w1_w2_gt_0p35_n": 2,
+      "w1_w2_gt_0p35_z": 0.67,
+      "w1_w2_gt_0p35_p_bin": 0.341,
+      "kl14_n": 3,
+      "kl14_z": 1.58,
+      "kl14_p_bin": 0.088,
+      "note": "Unfiltered AllWISE Z=+5.47 is NOT claimed because 3/4 Marton+16 sources carry halo/diffraction flags (0h00/hh00/hh0d)."
+    },
+    "marton2016_yso": {
+      "id": "J075320.68-330507.8",
+      "r_am": 1.01,
+      "ccf": "0000",
+      "qph": "AAAA",
+      "ex": 3,
+      "w1_w2": 1.56,
+      "w2_w3": 2.56,
+      "w3_w4": 3.2,
+      "nearest_dr4_id": "5594014514415297536",
+      "sep_arcsec": 1.1,
+      "dr4_dpm_masyr": 0.55,
+      "dr4_dpm_sigma": 1.9,
+      "dr4_G": 20.1,
+      "dr4_plx_corr": 0.61,
+      "dr4_plx_err": 0.367
+    },
+    "mist_v1p2_pms": {
+      "core_13": "1.4 Myr, [Fe/H]=0.00, med A_V=1.25 (0.00-2.25), med chi2=1.33, mean=1.52",
+      "halo_18": "2.8 Myr, [Fe/H]=-0.25, med A_V=2.75 (0.50-3.50), med chi2=1.27",
+      "old_ms_ge100myr_18": "3.16 Gyr, A_V=4.50, med chi2=3.39 (2.7x worse)",
+      "raw_cmd_mc_p_iqr": 0.9998,
+      "raw_cmd_mc_note": "Patchy differential extinction (dA_V ~ 2-3 mag) broadens raw BP-RP; core is +0.76 mag redder than G-matched field."
+    }
+  },
+  "disclosures": {
+    "pma_binary_5594014346919550848": "G=17.82, PMa chi=3.14 (dPM43=0.265 mas/yr); removing it collapses raw pmdec chi2_red from 6.16 to 0.89 (MLE sigma_int=0.000 mas/yr).",
+    "pmra_internal_dispersion": "In dPM<=0.20, r<=1.50' (n=10): pmra chi2_red=2.54 (MLE sigma_int=0.0565 mas/yr ~ 0.45 km/s), drops to 1.07 on single-star LOO removing 5594014033378750464 (PMa chi=1.49).",
+    "peripheral_hot_star_5594010979665196416": "r=2.45' halo only (excluded from core n=12/13 stats), G=14.83, T_eff=10,448 K (B9/A0V), plx_corr=0.569+/-0.013, DR4 RVS=+169.63+/-6.89 km/s (SNR=5.27, [M/H]=-1.47); likely hot-star Paschen/SB1 template artifact.",
+    "gspphot_degeneracy": "DR4 GSP-Phot reports A_G=2.50-4.46 (T=5013-6530 K) at G=17.7-18.9 vs A_G=1.70-2.06 (T=3533-3944 K) on faint M-type PMS stars (classic T_eff-A_G degeneracy).",
+    "sai82_isolation": "SAI 82 (UCC2026 at 13.22', plx=0.3196 [3.13 kpc], dPM=0.565, Age=447 Myr) shows zero bridge: 1D +-3' corridor holds strictly 0 cluster-PM stars across +6' to +15'.",
+    "zhang2025_nonmember": "J/ApJS/281/64 Zhang+2025 WISEA J075312.08-330427.3 (single unTimely YSO, not a cluster) matches non-member 5594014411338733696 (dPM=2.57), min_sep=56.71\" from all 18/19 members.",
+    "simbad_outage": "Global CDS SIMBAD outage following the Dec 7, 2026 CDS Strasbourg cybersecurity incident; VizieR failed over to CFA Harvard / IDIA. Recheck post-outage."
+  },
+  "gate2_verdict": "PROMOTE",
+  "gate2_signoff_date": "2026-12-29"
+}
