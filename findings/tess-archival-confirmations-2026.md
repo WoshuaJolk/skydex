@@ -333,6 +333,9 @@ Promotion to official TOIs/CTOIs where absent, `TRICERATOPS` FPP calculation, hi
 Run `python3 findings/code/tess-archival-confirmations-2026/verify.py` (or `--all` / `--tic <ID>`).
 
 ## Corrections
+
 - 2026-12-13: Standardized prose to first-person singular.
 - 2026-12-13: Fixed `viewer_data.plot.series[*].label` key (was `name`) so compact homepage & mobile plot legends render cleanly.
 - 2026-12-13: Added archival characterization of retained unvalidated candidate TOI-2080 b (PC) (TOI-2080.02 / TIC 367739494, P = 29.335333 d, 1.97 R⊕, Teq = 440.4 K, unboosted M=1 WIYN 832 nm FPP = 0.01197 [max 0.0160]; Zenodo 10.5281/zenodo.25149969).
+- 2026-12-30: **TOI-2080.01** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-13, 10.5281/zenodo.25149969). Period 63.58313 d then, 63.58314 d now; radius 3.20 Earth radii then, 3.11 Earth radii now; FPP 0.2 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-2080_TIC-367739494
+- 2026-12-30: **TOI-2080.02** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-13, 10.5281/zenodo.25149969). Period 29.33533 d then, 29.33506 d now; radius 1.97 Earth radii then, 1.87 Earth radii now; FPP 0.76 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-2080_TIC-367739494

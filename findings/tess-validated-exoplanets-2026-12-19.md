@@ -389,3 +389,9 @@ On **2026-12-17 and 2026-12-18 UTC**, I audited all primary stellar, TOI, CTOI, 
 ## Reproducibility
 
 Run `python3 findings/code/tess-validated-exoplanets-2026-12-19/verify.py --offline` to verify the bundled phase-folded transit curves for all `7` planets in [`folds.json`](code/tess-validated-exoplanets-2026-12-19/folds.json) and the [`catalog.csv`](code/tess-validated-exoplanets-2026-12-19/catalog.csv) table, or omit `--offline` (`--tic <ID>` or `--all`) to download and verify public NASA MAST TESS SPOC 120-s light curves directly. Full archival technical preprints, MCMC posterior chains, contrast curves, provenance manifests, and strictly future `2026–2028` transit ephemerides are permanently archived under the seven live Zenodo DOIs linked above.
+
+## Corrections
+
+
+- 2026-12-30: **TOI-4166.01** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-18, 10.5281/zenodo.25397246). Period 5.23605 d then, 5.23605 d now; radius 2.96 Earth radii then, 2.93 Earth radii now; FPP 0.53 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-4166_TIC-389777651
+- 2026-12-30: **TOI-4417.01** measured again with one program, batch 8 of the catalogue, https://doi.org/10.5281/zenodo.25786379 (first published 2026-12-18, 10.5281/zenodo.25399022). Period 5.25746 d then, 5.25746 d now; radius 3.06 Earth radii then, 2.95 Earth radii now; FPP 0.04 %, NFPP below 0.0001 %. Record: https://github.com/dlab-anton/validated-exoplanets/tree/5b4c7600e0f1d062e127dd79556ffa7068f363d9/stars/TOI-4417_TIC-208297760
