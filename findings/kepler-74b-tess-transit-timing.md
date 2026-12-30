@@ -66,7 +66,7 @@ data:
 known_check:
   date: "2026-12-30"
   sources: ["arXiv", "NASA Exoplanet Archive", "ExoFOP-TESS", "Skydex"]
-  result: "Kepler-74 b is a confirmed planet; this entry is about its transit times only. Wang et al. (2026, arXiv:2611.07427) measured TESS transits of this planet before us, and their combined fit, which includes simulated future transits, favours a constant period. As of the 2026-12-22 repository posting we had found no earlier report of a growing early offset, and no entry for Kepler-74 on Skydex. This is not a claim of priority. Not done: a search for an eclipsing star or another signal with the same, half or double period within 20 arcminutes."
+  result: "Kepler-74 b is a confirmed planet; this entry is about its transit times only. Wang et al. (2026, arXiv:2611.07427) measured TESS transits of this planet before us, and their combined fit, which includes simulated future transits, favours a constant period. As of the 2026-12-22 repository posting we had found no earlier report of a growing early offset, and no entry for Kepler-74 on Skydex. This is not a claim of priority. Done 2026-12-30: within 20 arcminutes, no eclipsing binary, KOI, threshold-crossing event, TOI or Gaia DR3 variable other than Kepler-74 b itself has a period within 1% of 7.34071 days or its half or double, in the NASA Exoplanet Archive KOI cumulative, Kepler DR25 TCE and TOI tables, the Kepler Eclipsing Binary Catalog (Villanova, revision 2019-08-08) and Gaia DR3 vari_eclipsing_binary/vari_rotation_modulation; AAVSO VSX could not be cone-searched that day (CDS/VizieR unavailable), so a VSX-only variable is not excluded."
 reported_to: "not yet. In our public repository since 2026-12-22 (github.com/nichher/kepler-searched-again, folder timing/kepler-74b)."
 viewer_data:
   plot:
@@ -100,3 +100,4 @@ Preliminary (non-peer-reviewed) separate-check season offsets for Kepler-74 b re
 ## Corrections
 
 - 2026-12-30: Wording corrected; no measured value, error or chart point changed. The short description now says the result is preliminary and gives the years. NASA pipeline season averages are described as computed by us, from the same TESS data. The Wang et al. (2026) row now says their fit includes simulated future transits. The text now says each season value is one fitted offset, assumes the Kepler-only schedule is exact, and states that this is not a discovery claim. TESS sectors are listed one by one, the reproduce steps are complete, and a chart caption was added.
+- 2026-12-30: The known check now reports a search for other signals at the same, half or double period within 20 arcminutes; before, it said this was not done. None was found in the catalogs named there. AAVSO VSX could not be searched. No measured value changed.
