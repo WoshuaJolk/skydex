@@ -1,0 +1,36 @@
+{
+  "interval": {
+    "method": "variable-position cell bootstrap",
+    "cells": 38,
+    "draws": 6000,
+    "level": 0.95,
+    "lower_fraction": 0.22634325249907442,
+    "upper_fraction": 0.3782072368421052
+  },
+  "reported_net_visits": {
+    "maximum_size": [
+      16,
+      172
+    ],
+    "within_one_percent_cost": [
+      70,
+      104
+    ],
+    "decimal_calipers": [
+      15,
+      172
+    ],
+    "preserve_measured_bands": [
+      0,
+      187
+    ],
+    "replace_incomplete_dates": [
+      -26,
+      203
+    ]
+  },
+  "smaller_match": {
+    "pairs": 68,
+    "minimum_net_visits": -2
+  }
+}
