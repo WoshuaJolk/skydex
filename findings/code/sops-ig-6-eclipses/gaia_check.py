@@ -30,7 +30,8 @@ print(f"{len(t)} Gaia velocities: period {b[0]:.1f} d, K {b[2]:.2f} +- {np.std([
 print(f"giant in front JD {TG:.1f} +- {SG:.1f}; plates give {TM - 9 * P:.1f} +- 2.5")
 def cat(Q, tp, ec, w):
     A = np.array([np.ones_like(t), rv([Q, tp, 1, ec, np.radians(w), 0], t)]).T; k = np.linalg.lstsq(A, v, rcond=None)[0]; return (v - A @ k).std()
-print(f"catalogued Gaia orbit (P 388.79, e 0.107) leaves {cat(388.7862, 2457936.875 - 94.3395, .10697, 132.91):.2f} km/s scatter on the same velocities")
+for n, o in (("main Gaia orbit, nss_two_body_orbit SB1", (387.4961, 2457936.875 + 88.3193, .013107, 303.1637)), ("rougher Gaia orbit, rvs_two_body_orbit", (388.7862, 2457936.875 - 94.3395, .10697, 132.91))):
+    q = [o[0], o[1], 1, o[2], np.radians(o[3]), 0]; print(f"{n} (P {o[0]:.2f} d): giant in front JD {front(q):.1f}, scatter {cat(*o):.2f} km/s")
 # 2. colour in and out of eclipse
 R = [r for r in rd("gaia_photometry.csv") if r["BP"] and r["RP"]]
 T = np.array([float(r["jd"]) for r in R]); d = np.round(T); D = np.unique(d)

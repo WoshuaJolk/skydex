@@ -301,9 +301,12 @@ Our fit to the 48 Gaia velocities puts the giant in front on JD 2457990.4 ± 1, 
 
 ## Discussion
 - We found no earlier report of eclipses, but SIMBAD does not list every paper, and we could not open the 1972 survey.
-- Gaia's catalogued velocity orbit gives a date about 7 days earlier, but it fits Gaia's own velocities poorly (scatter 1.9 km/s, against 0.3 for our fit). We used our fit.
+- Gaia DR4 lists two velocity orbits. The main one (387.50 ± 0.14 d) agrees with our fit. A rougher one, from its table `rvs_two_body_orbit`, gives a date about 7 days earlier and fits the velocities poorly.
 - The dip sizes in Gaia's bands depend on how the slower wave is modelled. The colour change does not.
 - The giant also varies irregularly by several hundredths of a magnitude in TESS data, so TESS does not settle the shape of the eclipse.
 - The A type of the companion comes from an old survey classification. We have no new spectrum.
 - Brightness values come from the DASCH pipeline. Our own measurement on the plate images failed, because there were too few usable neighbours.
 - An eclipse centred on about 11 March 2027, deep in blue or ultraviolet light and shallow in red, would confirm this.
+
+## Corrections
+- 2026-12-30: An earlier version said that Gaia's catalogued velocity orbit disagrees with our fit. That is true only of the rougher of two orbits. Gaia's main orbit agrees, so the result is unchanged.

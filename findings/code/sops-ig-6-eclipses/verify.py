@@ -46,7 +46,7 @@ def conj(P, tp, e, w, ref=2457936.875):
 
 
 g = conj(388.7862, -94.3395, .10697, 132.910); c = T0 + p[1] + np.round((g - T0 - p[1]) / p[0]) * p[0]
-print(f"catalogued Gaia DR4 velocity orbit (see gaia_check.py for our better fit): giant in front JD {g:.1f}; nearest plate mid-eclipse JD {c:.1f}")
+print(f"rougher Gaia DR4 velocity orbit, rvs_two_body_orbit (the main one agrees with our fit, see gaia_check.py): giant in front JD {g:.1f}; nearest plate mid-eclipse JD {c:.1f}")
 o = np.argsort(x)
 with open(os.path.join(HERE, "folded.csv"), "w", newline="") as h:
     w = csv.writer(h); w.writerow(["days", "plate", "median"])
