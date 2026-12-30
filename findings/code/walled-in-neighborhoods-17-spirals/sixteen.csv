@@ -1,0 +1,17 @@
+number,galaxy,ra_deg,dec_deg,side_pc,share_beyond_soot,starlight_3.6um_MJy_sr,light_21um_MJy_sr,starlight_3.0um_MJy_sr,cause
+1,NGC 1087,41.62179,-0.49547,400,0.239,0.022,0.16,-0.015,faint edge of the galaxy: starlight lost in the uncertain zero of both pictures
+2,NGC 1385,54.35468,-24.50531,400,0.678,0.019,0.31,0.046,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+3,NGC 1385,54.36534,-24.51825,400,0.561,0.009,0.29,0.057,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+4,NGC 1385,54.36889,-24.5202,400,0.403,0.008,0.20,0.046,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+5,NGC 1385,54.35722,-24.49986,200,0.298,0.037,0.48,0.091,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+6,NGC 1385,54.38099,-24.4872,400,0.275,0.025,0.18,0.055,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+7,NGC 1385,54.35793,-24.49727,200,0.261,0.043,0.44,0.088,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+8,NGC 1385,54.35539,-24.50337,400,0.206,0.031,0.35,0.069,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+9,NGC 1566,65.0185,-54.96506,400,0.207,0.028,0.09,0.083,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+10,NGC 4254,184.7106,14.45404,400,0.435,0.011,0.19,0.041,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+11,NGC 4254,184.70793,14.45228,400,0.412,0.021,0.28,0.058,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+12,NGC 4303,185.49367,4.45733,200,0.499,0.070,2.15,,asteroid 2016 GT196 passing in front
+13,NGC 4303,185.48894,4.4504,400,0.478,0.002,0.28,0.056,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+14,NGC 4303,185.50777,4.48155,400,0.458,-0.012,0.26,0.063,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+15,NGC 4303,185.51055,4.47323,400,0.413,-0.000,0.17,0.057,"faint edge of the galaxy: starlight at 3.0 micrometers, at 3.6 lost in the uncertain zero of the picture"
+16,NGC 4303,185.45278,4.47933,200,0.263,0.269,5.60,,"glare of a bright knot of young stars about 1.6 arcsec beside it, just outside the area of the nebula list"
