@@ -1,0 +1,13 @@
+galaxy,group,kind,rosat_picture,date,arcmin_from_middle,photons,from_sky,share_of_1990_percent,note
+2MASS J04280912-5737397,bright,active,RP700034N00,1992-04-07,31.1,200,100,41,
+LEDA 40503,bright,active,RP701095N00,1992-12-24,46.0,527,406,15,edge of the picture: true share up to twice as large; seen only weakly (about 3 errors by the scatter of other circles)
+2MASX J04592888-2229546,bright,quiet,RP800146A01,1993-02-08,50.9,80,63,can't tell,"very edge of the picture; circles beside it hold 63 photons, give or take 14"
+2MASX J04592888-2229546,bright,quiet,RP701077N00,1993-03-06,55.4,492,231,80 to 100,71 without the correction for the edge
+PMN J1241-1456,bright,active,RP701547N00,1993-06-21,0.2,756,27,37,
+LEDA 435029,bright,unknown,RP201606N00,1993-09-28,51.6,191,218,at most 50,"not seen: 37 circles beside it hold 218 photons, give or take 24"
+LEDA 3455843,bright,active,RP701555N00,1993-11-08,29.5,258,108,26,
+LEDA 3096727,bright,active,RH702889A01,1997-05-07,0.3,202,6,27,other camera: share is rough
+LEDA 2106558,bright,active,RH801067N00,1998-04-06,15.5,204,83,45,other camera: share is rough
+2MASX J13172534+1706318,fainter,active,RP201372N00,1992-07-11,10.3,35,29,at most 18,not there
+galaxy without a name,fainter,unknown,RH600494N00,1994-07-20,16.5,302,95,32,other camera: share is rough
+galaxy without a name,fainter,unknown,RH600494A01,1995-06-24,16.5,99,88,at most 7,not there a year later
