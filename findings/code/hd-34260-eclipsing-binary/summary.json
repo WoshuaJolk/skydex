@@ -1,0 +1,33 @@
+{
+  "object": "HD 34260",
+  "tic": 5809203,
+  "hip": 24619,
+  "gaia_dr3": "3413777828068633344",
+  "ra_deg": 79.20569,
+  "dec_deg": 20.118296,
+  "period_d": 12.61035819,
+  "period_err_d": 5.81e-06,
+  "t0_bjd_tdb": 2459474.282419,
+  "t0_err_d": 0.000339,
+  "primary_depth_frac": 0.035,
+  "primary_min_depth_frac": 0.038,
+  "delta_mag": 0.042,
+  "t14_d": 0.23,
+  "odd_even_ratio": 1,
+  "secondary_upper_limit_frac": 0.001,
+  "sectors": [
+    43,
+    44,
+    45,
+    71,
+    1751
+  ],
+  "n_eclipses_q0": 5,
+  "centroid_offset_px": 0.36,
+  "distance_pc": 221.9,
+  "gaia_dup": 1,
+  "novelty_checked_utc": "2026-12-20",
+  "vsx_hits": 0,
+  "ads_eb_hits": 0,
+  "skydex_hits": 0
+}
