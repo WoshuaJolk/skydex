@@ -2,6 +2,8 @@
 
 `python3 recount.py` measures the slide of ten stars again from Gaia's positions and counts the numbers of the entry again (plain Python, no packages, a few seconds). All lengths are in thousandths of an arcsecond (mas), directions in degrees from north through east.
 
+**The eight closest had been tested before us.** [A record of 7 December 2026](https://github.com/ag8/sci-archive/tree/main/sci/publications/a6/a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271) in the public archive ag8/sci-archive, which names no author, looked for them in the same Gaia measurements (its test H9, part R6). None is detected. Six are "not detected", BH Pegasi and WZ Hydrae "inconclusive". Our words differ at three stars, because the marks differ: these two are "not there as reported" here, and IK Hydrae is "not detected" there but "can't tell" here. By its own words that rule can't tell a partner that isn't there from a slide that Gaia hides. [A second record](https://github.com/ag8/sci-archive/tree/main/sci/publications/b4/b4db4a704b55ec945297bebf84055762a7dc2467d03bfb9a70626baf2ab712eb) of 8 December has the angles to the line overhead, as in our `line-overhead.csv`. We read both only on 30 December 2026. Nothing from them is copied here or calculated again.
+
 ## The idea
 
 A second light with the steady strength C stands at the distance r from the star, too close for Gaia to separate. Gaia then measures the middle of the light: star + r x C / F, where F is all light of that moment. When F changes, the place slides along the line to the second light.

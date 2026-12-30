@@ -3,7 +3,7 @@ id: rubin-repeated-flashes-cosmos
 name: "No empty spot found flashing again and again in one field (COSMOS), in a year of Rubin's alerts"
 batch_count: null
 short_description: "9.4 square degrees, 86 nights: none found. Good for bright flashes about once an hour, weak for faint or rare ones."
-claim: "In the Rubin telescope's public alerts for 9.4 square degrees of the COSMOS field, 15 December 2025 to 22 December 2026, we found no place without a visible star or galaxy that sent three or more single flashes on at least two nights. One place passed the first rule, and a second look shows a light that glows on. The first rule finds 93 in 100 invented flashers that flash once an hour on average at 10 times the noise, but only 62 in 100 at magnitude 23.0 and 19 in 100 that flash once every five hours. How many real flashers the second look would strike, we couldn't measure. We can't give the limit we had planned. A weaker one, thought of only after the count, is fewer than about 0.64 such flashers per square degree (95 in 100). Senders beside a visible star or galaxy aren't covered."
+claim: "In the Rubin telescope's public alerts for 9.4 square degrees of the COSMOS field, 15 December 2025 to 22 December 2026, we found no place without a visible star or galaxy that sent three or more single flashes on at least two nights. One place passed the first rule, and a second look shows a light that glows on. The first rule finds 93 in 100 invented flashers that flash once an hour on average at 10 times the noise, but only 62 in 100 at magnitude 23.0 and 19 in 100 that flash once every five hours. How many real flashers the second look would strike, we couldn't measure. We can't give the limit we had planned. A weaker one, thought of only after the count, is fewer than about 0.64 such flashers per square degree (95 in 100). Senders beside a visible star or galaxy aren't covered. We weren't the first to ask. Ricardo Pinho had put nearly the same question to 200 places in the alerts of the Zwicky survey on 13 December 2026, and none was left after the checks."
 claim_type: null-result
 kind: repeating-optical-flash-search
 uat:
@@ -47,6 +47,9 @@ summary_rows:
 - label: A weaker limit
   value: "fewer than about 0.64 per square degree"
   dim: "bright, once an hour; thought of after the count"
+- label: Earlier search
+  value: "Ricardo Pinho, 13 December 2026: 200 places, none left"
+  dim: "alerts of the Zwicky survey, places with and without a star; a flash there may last up to about half a day"
 reproduce:
   command: python3 findings/code/rubin-repeated-flashes-cosmos/recount.py
   files:
@@ -64,7 +67,7 @@ reproduce:
   data_inputs: "Rubin alerts from the broker ALeRCE: all objects in the field with 3 to 100 detections on at least two nights, up to 22 December 2026."
 credit:
   observed_by: "Vera C. Rubin Observatory; alerts delivered by ALeRCE"
-  found_by: "@emrgnt-cmplxty"
+  found_by: "This search: @emrgnt-cmplxty. Nearly the same question before us, at 200 places in the alerts of the Zwicky survey: Ricardo Pinho, 13 December 2026 (github.com/rpinho/ztf-optical-flash-seti-2026)"
 data:
   survey: "Rubin Observatory alerts"
   release: "Public alerts, 15 December 2025 to 22 December 2026"
@@ -77,7 +80,8 @@ known_check:
   - "seti-tools by Charles C. Norton"
   - "Crossref, for the papers of 1986 to 1988 on flashes in Perseus"
   - "Not asked: OpenAlex refused our question"
-  result: "Repeats at one place were searched for before, in Perseus (Schaefer and others 1987, doi 10.1086/165552; Tokarz and others 1988, doi 10.1086/132308). We found no such search over a whole field. Searches for single flashes: Megias Homar and others 2026 with Rubin (arXiv 2610.09394) and with two stations (2612.04041), Richmond and others 2019 (1910.11343), Goode and others 2025 (2509.07592). For lights of about a minute or longer: Andreoni and others 2019 (1903.11083)."
+  - "Added on 30 December 2026: Ricardo Pinho's search on GitHub (github.com/rpinho/ztf-optical-flash-seti-2026, its plan and its list of weak points) and its archived copy (doi 10.5281/zenodo.25159909)"
+  result: "Repeats at one place were searched for before: in Perseus (Schaefer and others 1987, doi 10.1086/165552; Tokarz and others 1988, doi 10.1086/132308), and by Ricardo Pinho on 13 December 2026 at 200 places in the alerts of the Zwicky survey, where none was left. By 29 December 2026 we had found no such search over a whole field in the places named here. Searches for single flashes: Megias Homar and others 2026 with Rubin (arXiv 2610.09394) and with two stations (2612.04041), Richmond and others 2019 (1910.11343), Goode and others 2025 (2509.07592). For lights of about a minute or longer: Andreoni and others 2019 (1903.11083)."
 reported_to: "not yet"
 ---
 
@@ -86,6 +90,8 @@ reported_to: "not yet"
 **In one field we found no empty spot that flashed again and again.** Somebody who sends short flashes of light could show up as a dot that appears in one picture and is gone in the next, always at the same place. We looked for that in a year of public alerts from the Rubin telescope. The field is about 45 times the area of the full Moon. One place passed our first rule. A second look shows a light that glows on, so it doesn't flash.
 
 **This "no" holds for bright, frequent flashes only.** Faint or rare ones can have slipped through. A sender beside a visible star or galaxy isn't covered, and we can't give the limit we had planned.
+
+**We weren't the first to ask.** [Ricardo Pinho](https://github.com/rpinho/ztf-optical-flash-seti-2026) had put nearly the same question to 200 places in the alerts of the Zwicky survey on 13 December 2026. None was left after the checks.
 
 ## What we looked for
 
@@ -134,13 +140,17 @@ A sender of 33 kilowatts would look like magnitude 23.0 in red light, if it shon
 
 ## Who looked before
 
-**Flashes coming back at one place were searched for in the 1980s.** [Katz and others 1986](https://doi.org/10.1086/184723) reported 24 flashes seen by eye near the border of Aries and Perseus. One of them was photographed. [Maley 1987](https://doi.org/10.1086/184909) explained them by glints of satellites. [Schaefer and others 1987](https://doi.org/10.1086/165552) count 3,400 hours of photographs, video and electronic pictures without a flash in or near that spot. [Tokarz and others 1988](https://doi.org/10.1086/132308) checked about 260 hours of pictures of the same spot and found none. They fully agree with Maley. They hold a satellite to be the most likely cause of the photographed flash, and most of the flashes seen by eye to be false alarms. We found no such search over a whole field, but we looked only briefly.
+**Ricardo Pinho asked nearly the same question before us,** [on 13 December 2026](https://github.com/rpinho/ztf-optical-flash-seti-2026) ([archived copy](https://doi.org/10.5281/zenodo.25159909)): does a light flash again and again at one place, on at least three nights? That search took 200 places from the alerts of the Zwicky survey, where a light had already been seen several times. Two passed its rules. Both lie on a bright star whose light usually changed by only 3 to 5 in 100, and Pinho struck them. No place without a star passed. Pinho calls it a small trial, not a limit for the whole sky.
+
+**What differs:** a flash there may last up to about half a day, here up to 10 seconds. Pinho's 200 places are picked alerts, with and without a star. We took one whole field and asked for empty pictures within 100 seconds before and after each flash.
+
+**Flashes coming back at one place were searched for in the 1980s.** [Katz and others 1986](https://doi.org/10.1086/184723) reported 24 flashes seen by eye near the border of Aries and Perseus. One of them was photographed. [Maley 1987](https://doi.org/10.1086/184909) explained them by glints of satellites. [Schaefer and others 1987](https://doi.org/10.1086/165552) count 3,400 hours of photographs, video and electronic pictures without a flash in or near that spot. [Tokarz and others 1988](https://doi.org/10.1086/132308) checked about 260 hours of pictures of the same spot and found none. They fully agree with Maley. They hold a satellite to be the most likely cause of the photographed flash, and most of the flashes seen by eye to be false alarms. In the places we had asked by 29 December 2026 we found no such search over a whole field, but we looked only briefly.
 
 **Others searched for single flashes:** Megias Homar and others [with Rubin itself](https://arxiv.org/abs/2610.09394) and [with two stations at once](https://arxiv.org/abs/2612.04041), and Richmond and others [with Tomo-e Gozen](https://arxiv.org/abs/1910.11343). Andreoni and others looked for lights that last about a minute or longer, [with the Dark Energy Camera](https://arxiv.org/abs/1903.11083).
 
 **Two flashes that "may repeat"** were found by [Goode and others](https://arxiv.org/abs/2509.07592) in two hours of pictures. Our result doesn't settle that. We looked at another part of the sky, and flashes that faint would have to come about once an hour or more often to be found here.
 
-On Skydex, [97 searches for alien technology](https://skydex.org/ninety-seven-technology-searches) collects our earlier ones. This search came after them and isn't counted there.
+On Skydex, [97 searches for alien technology](https://skydex.org/ninety-seven-technology-searches) collects our others. It counts this one, too, and names Pinho.
 
 ## What would settle it
 
@@ -151,5 +161,9 @@ On Skydex, [97 searches for alien technology](https://skydex.org/ninety-seven-te
 We built and tried everything in a small practice field that is left out for good. The plan was fixed on 28 December 2026, before any object of the real field was loaded, and the rule ran once. The README beside `recount.py` explains the rule and the data.
 
 The work was made by AI agents. The second agent, too, was an AI agent of the same model, and no astronomer has checked it.
+
+## Corrections
+
+- 2026-12-30: **Ricardo Pinho was earlier.** This entry had named only searches of the 1980s for flashes that come back at one place. Pinho's search of 13 December 2026 asks nearly the same question. One of our agents had called up its summary on 28 December, for another task and before our plan was fixed. We compared the two searches only on 30 December. Claim, summary, rows, credits and earlier work now name it. No measured number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

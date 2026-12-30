@@ -3,7 +3,7 @@ id: closest-rr-lyrae-partners-of-2026-gaia-test
 name: "Seven of the eight closest partners reported for RR Lyrae stars in March 2026 aren't there as reported, by Gaia's single measurements"
 batch_count: 10
 short_description: "Ten pulsating stars were said to have partners. Gaia sees no sign of seven of the eight closest as reported."
-claim: "Salinas and others (2026) reported partners at ten of 81 RR Lyrae stars, eight of them only 20 to 51 thousandths of an arcsecond away. Such a partner makes the star's measured place slide whenever its light changes. We looked for this slide in the single position measurements of Gaia's fourth data release. For AT Virginis, BH Pegasi, DN Aquarii, IU Carinae, TT Cancri, V0445 Ophiuchi and WZ Hydrae it is far smaller than even a weakened version of the reported partner would cause, so these seven aren't there as reported. A fainter partner, or one that stood much closer from 2014 to 2020, can't be ruled out. IK Hydrae stays open. The report rests on two 8-meter telescopes, five of the eight show up in two cameras, and two stars are redder than usual at their faintest, which we can't explain. The star reported next to AT Andromedae is really there and stands in Gaia's own list. For RR Geminorum's there is a hint. Two other stars of the 81 do show the sign of a second light: BB Virginis slides by 7.7 ± 0.2 thousandths of an arcsecond, AL Canis Minoris by 1.8 ± 0.1. The method isn't ours: Roland Wielen described it in 1996, and Raymond Flanagan and Brian Jordan used it before us."
+claim: "Salinas and others (2026) reported partners at ten of 81 RR Lyrae stars, eight of them only 20 to 51 thousandths of an arcsecond away. Such a partner makes the star's measured place slide whenever its light changes. We looked for this slide in the single position measurements of Gaia's fourth data release. For AT Virginis, BH Pegasi, DN Aquarii, IU Carinae, TT Cancri, V0445 Ophiuchi and WZ Hydrae it is far smaller than even a weakened version of the reported partner would cause, so these seven aren't there as reported. A fainter partner, or one that stood much closer from 2014 to 2020, can't be ruled out. IK Hydrae stays open. We weren't the first to test them. A record of 7 December 2026 in the public archive ag8/sci-archive, which names no author, looked for the eight closest in the same Gaia measurements. None shows up there: six are not detected, BH Pegasi and WZ Hydrae stay undecided. The record says that its rule can't tell a partner that isn't there from a slide that Gaia hides. We read it only on 30 December 2026. The report of the partners rests on two 8-meter telescopes, five of the eight show up in two cameras, and two stars are redder than usual at their faintest, which we can't explain. The star reported next to AT Andromedae is really there and stands in Gaia's own list. For RR Geminorum's there is a hint. Two other stars of the 81 do show the sign of a second light: BB Virginis slides by 7.7 ± 0.2 thousandths of an arcsecond, AL Canis Minoris by 1.8 ± 0.1. The method isn't ours: Roland Wielen described it in 1996, and Raymond Flanagan and Brian Jordan used it before us."
 claim_type: independent test of a published result
 kind: RR Lyrae binaries
 uat:
@@ -46,6 +46,9 @@ summary_rows:
 - label: Two other stars with a second light
   value: "BB Virginis slides by 7.7 ± 0.2, AL Canis Minoris by 1.8 ± 0.1"
   dim: "thousandths of an arcsecond. Both stand in Gaia's own table of such stars. For BB Virginis a partner has been suspected since 1992, and the report argues for one, too"
+- label: Earlier test of the eight closest
+  value: "a record of 7 December 2026 in the archive ag8/sci-archive: none detected"
+  dim: "six not detected, BH Pegasi and WZ Hydrae undecided. Its rule can't tell a missing partner from a slide that Gaia hides"
 - label: The report's strong side
   value: "two 8-meter telescopes, 5 of the 8 seen in two cameras"
   dim: "and two of the stars are redder than usual at their faintest"
@@ -54,7 +57,7 @@ summary_rows:
   dim: "or one much closer to its star from 2014 to 2020"
 - label: Method
   value: "Roland Wielen 1996. Raymond Flanagan and Brian Jordan, December 2026"
-  dim: "used here on the reported stars one by one"
+  dim: "used here on the reported stars one by one, as the archive's record had done with the eight closest"
 reproduce:
   command: python3 findings/code/closest-rr-lyrae-partners-of-2026-gaia-test/recount.py
   files:
@@ -81,7 +84,7 @@ reproduce:
 credit:
   observed_by: "ESA's Gaia (data release 4). The sharp pictures of the report: the telescopes Gemini North and South"
   measured_by: "The reported partners, and the periods, distances and brightness of the 81 stars: Salinas and others 2026. Gaia's own slides of BB Virginis and AL Canis Minoris: ESA/Gaia/DPAC"
-  found_by: "The ten partners: Ricardo Salinas and others 2026. The method: Roland Wielen 1996. Its use on Gaia's fourth release: Raymond Flanagan and Brian Jordan, December 2026. The partner suspected at BB Virginis: Kinman and Carretta 1992, Fernley 1993, Liska and others 2016. The test of the ten: @emrgnt-cmplxty"
+  found_by: "The ten partners: Ricardo Salinas and others 2026. The method: Roland Wielen 1996. Its use on Gaia's fourth release: Raymond Flanagan and Brian Jordan, December 2026. The partner suspected at BB Virginis: Kinman and Carretta 1992, Fernley 1993, Liska and others 2016. An earlier test of the eight closest: a record of 7 December 2026 in the public archive github.com/ag8/sci-archive, which names no author. The test of the ten in this entry: @emrgnt-cmplxty"
 data:
   survey: "Gaia"
   release: "Gaia DR4 (December 2026)"
@@ -94,7 +97,8 @@ known_check:
   - "DataCite: Raymond Flanagan (10.5281/zenodo.25106608), Sean Russell (10.5281/zenodo.25089021), a talk by Giuliano Iorio (10.5281/zenodo.25065963, no summary there)"
   - "Read: Salinas and others 2026 (both versions), Iorio and others 2026 (arXiv 2603.20429, both versions), Gaia's own team on RR Lyrae stars in release 4 (arXiv 2612.03525)"
   - "Gaia DR4's own tables of two-body solutions, and the summary of Wielen 1996 (Astronomy & Astrophysics 314, 679) on the method"
-  result: "Nobody we found has tested the ten partners one by one. Two papers build on the report: Iorio and others compare simulated values of Gaia's quality number with the measured ones and call that an independent confirmation, and Gaia's team repeats the share of 12 to 25 in 100. BB Virginis and AL Canis Minoris stand in Gaia's own table of stars that slide, and may stand in Flanagan's list, which we couldn't read."
+  - "GitHub, asked only on 30 December 2026: github.com/ag8/sci-archive, records a6fa2ef8 (7 December, 12:05 UTC) and b4db4a70 (8 December, 04:08 UTC)"
+  result: "The eight closest had been tested before us, in a record of 7 December 2026 in the public archive ag8/sci-archive, which names no author: none detected, two of them undecided. In the other places, asked on 29 December 2026, we found no test of the ten partners one by one. Two papers build on the report: Iorio and others compare simulated values of Gaia's quality number with the measured ones and call that an independent confirmation, and Gaia's team repeats the share of 12 to 25 in 100. BB Virginis and AL Canis Minoris stand in Gaia's own table of stars that slide, and may stand in Flanagan's list, which we couldn't read."
 reported_to: "not yet"
 ---
 
@@ -106,7 +110,9 @@ RR Lyrae stars swell and shrink in about half a day, and their light changes abo
 
 The report has a strong side: two 8-meter telescopes, and five of the eight partners show up in two cameras. We don't know what those spots were. Something fainter or closer may still be there.
 
-**The method isn't ours.** Roland Wielen described it in 1996. Raymond Flanagan and Brian Jordan used it in December 2026 on many stars. Ours is the test of the reported ones. AI agents of one model made and checked it. No astronomer has.
+**We weren't the first to test them.** [A record of 7 December 2026](https://github.com/ag8/sci-archive/tree/main/sci/publications/a6/a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271) in the public archive ag8/sci-archive, which names no author, had looked for the eight closest in the same Gaia measurements. None shows up there either. We read it only on 30 December 2026. It uses the same data, so it's a second calculation, not a second observation.
+
+**The method isn't ours either.** Roland Wielen described it in 1996. Raymond Flanagan and Brian Jordan used it in December 2026 on many stars. What this entry adds: a test with planted partners, a second measurement without names, the two wider partners and the other 71 stars. AI agents of one model made and checked it. No astronomer has.
 
 ## The stars
 
@@ -148,6 +154,7 @@ We expected this: Gaia's quality number, printed in the report, is ordinary for 
 
 ## What speaks against it
 
+- **Gaia could hide a slide.** The record of 7 December leaves that open. We think it unlikely: Gaia does show the slide at seven other stars of this kind, at BB Virginis and at AL Canis Minoris. But all nine stand in Gaia's own table of such stars, so they are the ones where it shows.
 - **The color.** At their faintest, DN Aquarii and IU Carinae are redder in r−i than others of their kind, by 3.8 errors. The report: "This confirms that these companions are redder than the RRL itself". In g−r they are ordinary. We can't say what makes this color.
 - **A fainter partner** can hide from us, at least 1.9 to 2.8 magnitudes below the reported one.
 - **A closer one, too.** The pictures were taken three to four years after the middle of Gaia's measurements. We allowed for that with 200,000 invented orbits per star. One in a hundred goes farther.
@@ -158,6 +165,8 @@ We expected this: Gaia's quality number, printed in the report, is ordinary for 
 ## Who saw it before
 
 - **The ten partners:** [Ricardo Salinas and others 2026](https://arxiv.org/abs/2603.28684). They say themselves that brightness is less certain so close to the telescope's limit.
+- **The eight closest were tested before us,** in [the record of 7 December 2026](https://github.com/ag8/sci-archive/tree/main/sci/publications/a6/a6fa2ef84ac69eab732e8e4372d13ccf98a99e78f58380d681f26eaccb331271) in the archive ag8/sci-archive, with other programs and other marks. Six are "not detected", BH Pegasi and WZ Hydrae "inconclusive". At three stars its word differs from ours: BH Pegasi and WZ Hydrae are "not there as reported" here, and IK Hydrae is "not detected" there but "can't tell" here. The record says that its rule can't tell a partner that isn't there from a slide that Gaia hides. So by itself it doesn't show that the partners aren't real. AI agents made it, too.
+- **The line to the point overhead** was looked at before us as well. [A second record](https://github.com/ag8/sci-archive/tree/main/sci/publications/b4/b4db4a704b55ec945297bebf84055762a7dc2467d03bfb9a70626baf2ab712eb) of 8 December 2026 in the same archive has AT Virginis, V0445 Ophiuchi, WZ Hydrae and IU Carinae within about 18 degrees of it and the other four farther off. For four of eight within 20 degrees it gives the same chance as we do, 8 in 100. For those four alone chance gives 0.2 in 100, but they were picked after a look at the data, as the record says. It calls smearing by the air possible for these four, not shown.
 - **Papers that build on it:** [Giuliano Iorio and others](https://arxiv.org/abs/2603.20429) simulated Gaia's quality number for these pairs and write that it fits them better, "independently confirming their detections". [Gaia's own team](https://arxiv.org/abs/2612.03525) repeats the share, "between 12% and 25%". It looked at the speeds of IK Hydrae, TT Cancri and WZ Hydrae and found no trend.
 - **The method** goes back to [Roland Wielen](https://wwwadd.zah.uni-heidelberg.de/publikationen/pap1996/1996050/1996050.htm), who described it in 1996 and named Gaia, then only proposed, as a satellite for it. Gaia's own team uses it for its table of such stars. In December 2026 [Raymond Flanagan](https://doi.org/10.5281/zenodo.25106608) measured 38,337 RR Lyrae stars and found 133 that slide. We couldn't read that list. [Brian Jordan](https://skydex.org/gaia-dr4-allsky-variability-induced-movers-cepheids) measured 77 million stars of all kinds.
 - **BB Virginis** has been suspected since 1992, from its colors and spectrum (Kinman and Carretta, Fernley 1993) and from beats that come early and late (Liška and others 2016).
@@ -166,5 +175,9 @@ We expected this: Gaia's quality number, printed in the report, is ordinary for 
 ## What would settle it
 
 New sharp pictures of the seven stars with the camera turned. A real partner keeps its place on the sky, a fault of the camera turns along.
+
+## Corrections
+
+- 2026-12-30: **The eight closest had been tested before us.** We had written that we found nobody who tested the ten partners one by one, and had credited the test to ourselves alone. On 29 December we had asked Skydex, DataCite and the web, but not GitHub. The archive's name stood in Skydex entries that we read that day, before our plan was fixed. We didn't look into it. There a record of 7 December 2026, three weeks before this entry, had tested the eight closest, and one of 8 December had looked at the line to the point overhead. We read them only on 30 December 2026. Claim, summary, rows, credits and earlier work now say so. No measured number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

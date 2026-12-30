@@ -2,7 +2,7 @@
 id: star-engines-gaia-recount
 name: "Do engines push these stars? The counts of Duran and Loeb come out again, and steady engines would have left far more very fast stars"
 short_description: "Duran and Loeb's count of stars pushed forward holds. We see no sign of engines, which would leave more fast stars."
-claim: "Duran and Loeb (December 2026) studied 109,666 fast stars from Gaia's fourth release whose motion changes. Within 5 degrees of the direction of flight they found 255 ± 78 more stars pushed forward than backward. They call the evidence weak and claim no engines, and we agree. Our own program gives the same counts. We add three things. First, steady engines of the usual strength in this list would drive their stars beyond 150 km/s in little more than a century. If such engines made the 245 ± 74 extra stars between 80 and 150 km/s, some 260 to 530 more should stand between 150 and 300 km/s, depending on the case. We count 15 ± 23. So at most about 50 of the 245 can be engines that run for some 250 years or longer (95 in 100 sure, in the least favorable of eight cases). We thought of this step after we had seen the counts, and it holds for steady engines of that strength only. Second, on photographs of the 1950s 3 of 265 forward and 1 of 237 backward stars stood where a steady push would put them. Chance gives one or two, engines on all 255 about 37. So at most about 57 of the 255 have been pushed steadily since about 1972 or earlier, if they are like the paper's other stars (95 in 100 sure). Third, for 96 of 100 stars looked at, the infrared light seen by WISE leaves less than 1 part in 100,000 of the power such an engine would need as heat around the star. Heat that stays in the star or leaves with the jet isn't covered. We see no sign of engines in these stars. That doesn't prove that there are none."
+claim: "Duran and Loeb (December 2026) studied 109,666 fast stars from Gaia's fourth release whose motion changes. Within 5 degrees of the direction of flight they found 255 ± 78 more stars pushed forward than backward. They call the evidence weak and claim no engines, and we agree. Our own program gives the same counts. The question had been asked before: Charles C. Norton's seti-tools put it to Gaia's third release in October 2026. Of 334,107 stars, 4.53 in 100 are pushed within 8 degrees of their direction of flight and 4.54 in 100 against it; chance gives 4.44. We add three things. First, steady engines of the usual strength in this list would drive their stars beyond 150 km/s in little more than a century. If such engines made the 245 ± 74 extra stars between 80 and 150 km/s, some 260 to 530 more should stand between 150 and 300 km/s, depending on the case. We count 15 ± 23. So at most about 50 of the 245 can be engines that run for some 250 years or longer (95 in 100 sure, in the least favorable of eight cases). We thought of this step after we had seen the counts, and it holds for steady engines of that strength only. Second, on photographs of the 1950s 3 of 265 forward and 1 of 237 backward stars stood where a steady push would put them. Chance gives one or two, engines on all 255 about 37. So at most about 57 of the 255 have been pushed steadily since about 1972 or earlier, if they are like the paper's other stars (95 in 100 sure). Third, for 96 of 100 stars looked at, the infrared light seen by WISE leaves less than 1 part in 100,000 of the power such an engine would need as heat around the star. Heat that stays in the star or leaves with the jet isn't covered. We see no sign of engines in these stars. That doesn't prove that there are none."
 claim_type: null-result
 kind: technosignature-null-result
 uat:
@@ -41,9 +41,12 @@ summary_rows:
 - label: Heat around the star
   value: "below 1 part in 100,000 of the engine's power for 96 of 100 stars"
   dim: "WISE, 108,264 stars looked at; heat in the star or in the jet isn't covered"
-- label: Idea and counts
+- label: The paper and its counts
   value: "Volkan Duran and Abraham Loeb"
   dim: "27 December 2026; they claim no engines"
+- label: Asked before, with Gaia's third release
+  value: "Charles C. Norton's seti-tools, October 2026: no surplus forward"
+  dim: "334,107 stars: 4.53 in 100 pushed within 8 degrees of their flight, 4.54 against it; chance gives 4.44"
 reproduce:
   command: python3 findings/code/star-engines-gaia-recount/recount.py
   files:
@@ -71,7 +74,7 @@ reproduce:
   data_inputs: "Gaia's fourth release (ESA), table nss_acceleration_astro, solutions JerkColour, with Gaia's masses and sizes of stars; AllWISE and 2MASS through ESA's table service. Old places: USNO-A2.0 (VizieR I/252) through VizieR's copy in South Africa. Loaded on 29 December 2026."
 credit:
   observed_by: "Gaia (ESA), WISE (NASA), 2MASS, Palomar Observatory Sky Survey (through USNO-A2.0)"
-  found_by: "The idea, the choice of stars and the counts: Volkan Duran and Abraham Loeb 2026. The recount, the step about very fast stars, the look for heat and the test with old photographs: @emrgnt-cmplxty"
+  found_by: "The question, put to Gaia's third release: Charles C. Norton, seti-tools, October 2026 (github.com/CharlesCNorton/seti-tools). The paper on the fourth release, its choice of stars and its counts: Volkan Duran and Abraham Loeb 2026. The recount, the step about very fast stars, the look for heat and the test with old photographs: @emrgnt-cmplxty"
 data:
   survey: "Gaia, WISE, 2MASS, USNO-A2.0"
   release: "Gaia DR4, AllWISE, 2MASS, USNO-A2.0, all public"
@@ -85,13 +88,18 @@ known_check:
   - "El-Badry and others 2026 (arXiv 2612.41239); Khovritchev and Kulikova (arXiv 1604.08648)"
   - "Skydex, all entries by subject: hipparcos-gaia-stellar-engine-limits"
   - "A short search of the web and of papers"
-  result: "The question and the counts are Duran and Loeb's. Other searches for engines exist, also with infrared light. In our short search we found nobody who compares a star's heat with the power of its push, or who asked whether the pushes that Gaia lists were the same in the 1950s. No Skydex entry treats this paper."
+  - "Charles C. Norton's seti-tools, October 2026 (github.com/CharlesCNorton/seti-tools, LEDGER.md, row 'Stars accelerating along their own motion'), read on 29 December, named here only since 30 December 2026"
+  result: "Charles C. Norton's seti-tools had asked the question before, of Gaia's third release, and found no surplus forward. The counts in the fourth release are Duran and Loeb's. Other searches for engines exist, also with infrared light. In our short search of 29 December 2026, in the places named here, we found nobody who compares a star's heat with the power of its push, or who asked whether the pushes that Gaia lists were the same in the 1950s. On that day no Skydex entry treated this paper."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-**The counts in a paper about stars pushed by engines hold. We see no sign of engines in them, and the paper claims none.** [Volkan Duran and Abraham Loeb](https://lweb.cfa.harvard.edu/~loeb/SE1.pdf) had a clever idea. An engine that pushes one way for long makes the star fly that way, so push and flight line up. Unseen partner stars pull in all directions alike. Among 109,666 fast stars, 255 ± 78 more are pushed forward than backward, near the direction of flight. The authors call this weak, and we agree.
+**The counts in a paper about stars pushed by engines hold. We see no sign of engines in them, and the paper claims none.** [Volkan Duran and Abraham Loeb](https://lweb.cfa.harvard.edu/~loeb/SE1.pdf) use a clever idea. An engine that pushes one way for long makes the star fly that way, so push and flight line up. Unseen partner stars pull in all directions alike. Among 109,666 fast stars, 255 ± 78 more are pushed forward than backward, near the direction of flight. The authors call this weak, and we agree.
+
+**The question had been asked before.** Charles C. Norton's public collection [seti-tools](https://github.com/CharlesCNorton/seti-tools/blob/main/LEDGER.md) put it to Gaia's third release in October 2026. Of 334,107 stars, fast and slow, 4.53 in 100 are pushed within 8 degrees of their direction of flight and 4.54 in 100 against it. Chance gives 4.44. So there was no surplus forward. That doesn't contradict the paper: its surplus shows only among stars faster than 80 kilometers per second.
+
+**What this entry adds** is the argument about very fast stars, the look for heat and the test with old photographs.
 
 Our own program gives the same counts. **Running engines of this strength would soon drive their stars beyond 150 kilometers per second. There they would give some 260 to 530 extra stars, depending on the case. We find 15, give or take 23.** So at most about 50 of the 245 extra stars below that speed can be engines that run for some 250 years or longer. This doesn't show that the surplus stops at 150. We thought of this argument only after seeing the counts, and it holds for steady engines of the usual strength only.
 
@@ -148,5 +156,9 @@ The authors ask for an independent test with every limit fixed beforehand. We fo
 - **Or, for the same stars, another starting point than zero.** Most of these pushes are real and come from partner stars, so part of a lucky surplus would show again: about 60 extra stars within 2 degrees, by our sum. The authors expect about 287 if the surplus is real.
 
 The README has tests, objections and earlier work. Troy looked for engines among [115,346 stars](https://skydex.org/hipparcos-gaia-stellar-engine-limits) with other data.
+
+## Corrections
+
+- 2026-12-30: **Charles C. Norton's seti-tools had asked the question before.** We had written that the question and the idea were Duran and Loeb's. seti-tools had put the same question to Gaia's third release in October 2026, two months before their paper. We had read that line on 29 December, before our recount, but didn't name it here. It belonged here from the start. Claim, summary, rows, credits and earlier work now name it. No measured number of ours changed.
 
 Made with AI agents. No journal has reviewed it.

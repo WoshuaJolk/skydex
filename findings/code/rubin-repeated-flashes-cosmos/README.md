@@ -2,6 +2,8 @@
 
 `python3 recount.py` works out the numbers of the entry again from the tables here. It needs plain Python 3 and nothing else.
 
+**Ricardo Pinho asked nearly the same question before us.** [That search](https://github.com/rpinho/ztf-optical-flash-seti-2026) of 13 December 2026 ([archived copy](https://doi.org/10.5281/zenodo.25159909)) took 200 places from the alerts of the Zwicky survey and asked which of them flash again on at least three nights. None was left after the checks. A flash there may last up to about half a day, and a place may lie on a star. None of Pinho's files is copied here, and `recount.py` doesn't count those numbers again.
+
 - `steps.csv`: how many places are left after each step, without and with a visible star or galaxy. Neighboring places overlap: the 1,114 are about 800 different spots, the 1,188 about 990. From the third row on the numbers without a star or galaxy are the same either way.
 - `shares.csv`: the share of invented flashers that the first rule finds. The second look isn't in these numbers. The flashers flash at random times, once every so many hours on average, and are sent through the telescope's real exposures in this field. `SN10` means 10 times the noise in every color filter. The magnitudes are averages over the 30 seconds of an exposure. At one flash every 0.1 hours the bright ones drop out, because only objects with up to 100 detections were loaded.
 - `tests.csv`: the tests, what was asked beforehand, and what came out.
