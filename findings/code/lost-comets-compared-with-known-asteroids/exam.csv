@@ -1,0 +1,22 @@
+comet,name,year,group,own_difference,passed,nearest_other_body_difference,expected_back
+64P,Swift-Gehrels,1889,short,0.86,yes,5150,no
+113P,Spitaler,1890,short,0.49,yes,3678,no
+72P,Denning-Fujikawa,1881,short,73.07,yes,3888,no
+206P,Barnard-Boattini,1892,short,0.33,yes,1836,no
+17P,Holmes,1892,short,0.3,yes,3230,no
+54P,de Vico-Swift-NEAT,1894,short,71.72,yes,9610,no
+205P,Giacobini,1896,short,2.22,yes,3961,no
+97P,Metcalf-Brewington,1906,short,4.7,yes,6838,no
+11P,Tempel-Swift-LINEAR,1908,short,0.21,yes,10530,no
+69P,Taylor,1916,short,9.99,yes,5645,no
+66P,du Toit,1944,short,0.96,yes,10826,yes
+79P,du Toit-Hartley,1945,short,1.74,yes,5212,no
+289P,Blanpain,1819,short,3.21,yes,2425,no
+273P,Pons-Gambart,1827,long,6.47,yes,40519,no
+122P,de Vico,1846,long,0.46,yes,46815,no
+109P,Swift-Tuttle,1862,long,3405.07,no,231987,no
+55P,Tempel-Tuttle,1866,long,1.11,yes,201643,no
+12P,Pons-Brooks,1884,long,0.39,yes,20322,yes
+13P,Olbers,1887,long,2.56,yes,14720,yes
+177P,Barnard,1889,long,6.09,yes,7193,no
+23P,Brorsen-Metcalf,1919,long,1687559.94,no,9720,yes
