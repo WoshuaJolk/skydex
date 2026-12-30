@@ -1,0 +1,24 @@
+source,category,checked_date,coverage,matches_removed_from_95_gold,min_sep_to_42_stars_arcsec
+OGLE-IV LMC,classical_optical,2026-12-30,8181 rows across full 18-SCA Program 1018 box,0,5.53
+OGLE-III LMC,classical_optical,2026-12-30,17004 rows across full 18-SCA Program 1018 box,0,5.51
+ESO VMC DR7,classical_ir,2026-12-30,11303 varCat_V3 + typed RR Lyrae/Cepheid/ECL/AGB tables,0,5.63
+Gaia DR3 Variability,classical_optical,2026-12-30,9623 vari + 651 VizieR I/358/veb + I/357/tbooc in WFI13/WFI04,0,5.45
+Gaia DR4 TAP (VARIABLE),classical_optical,2026-12-30,"25007 VARIABLE rows across WFI13 (12177) + WFI04 (12830); 5 bright hits <=0.30"" removed",5,0.96
+AAVSO VSX,classical_optical,2026-12-30,2216 VizieR B/vsx/vsx rows across WFI13 (1155) + WFI04 (1061),0,>1.50
+SIMBAD (IDIA TAP),classical_database,2026-12-30,1588 rows across WFI13 (821) + WFI04 (767),0,>1.50
+MACHO Variables,classical_optical,2026-12-30,536 VizieR II/247/machovar rows across WFI13 (257) + WFI04 (279),0,>1.50
+EROS-2 Variables,classical_optical,2026-12-30,2386 rows (J/A+A/536/A60 & 566/A43) across WFI13 + WFI04,0,>1.50
+ASAS-SN Variables,classical_optical,2026-12-30,23 VizieR II/366/catv2021 rows across WFI13 + WFI04,0,>1.50
+NED (objdir TAP),classical_database,2026-12-30,4495 rows across WFI13 (2240) + WFI04 (2255),0,1.54
+JWST Wang et al. (2025),space_ir_pre_roman,2026-12-30,5304 rows (VizieR J/ApJS/279/56; footprint on WFI01 only),0,135.47
+Hubble Catalog of Variables (Bonanos+ 2019),space_optical_pre_roman,2026-12-30,758 variables (VizieR J/A+A/630/A92/tableb2; footprint on WFI01 only),0,154.63
+Skydex (all live LMC entries incl. PR #5511),roman_public,2026-12-30,"56397 LMC rows across 85 live slugs + PR #5511 (5 hits <=1.5"" removed)",5,1.86
+Skydex roman-lmc-wfi01-faint-eclipsing-binaries (ours),roman_public,2026-12-30,18 stars posted 2026-12-30 UTC on WFI01,0,63.31
+Cao et al. (Zenodo),roman_public,2026-12-30,zenodo.25146633 (45594 LMC rows) & 25148215 (22 rows),0,1.86
+Prashanth BN (Zenodo),roman_public,2026-12-30,25740149/25736734/25735643/25694611/25692374/25651786/25661008 + earlier (5 hits removed),5,3.12
+Nicholas Hernandez (Zenodo),roman_public,2026-12-30,"zenodo.25522371: candidates.csv (440 rows) and candidates_shape_cut.csv (433 rows; 1 hit at 0.02"" removed)",1,2.99
+vishnu597 (Hugging Face),roman_public_unvetted,2026-12-30,"4076 rows (CC0; 6 unvetted hits <=1.5"" removed)",6,1.99
+scope-ml/roman (GitHub),roman_public_unvetted,2026-12-30,"13295 in-memory LMC positions (positional overlap check only; 7 unvetted hits <=1.5"" removed)",7,1.98
+N. M. Kamat (Zenodo) & 25637048,roman_public,2026-12-30,zenodo.25114896 (ROUS-LMC-0001) + zenodo.25637048 observing list,0,>60.0
+pmcao/illinisky & aeterna-sky-monitor (GitHub),roman_public,2026-12-30,all tables with LMC coordinates,0,267.32
+DECam LMC variables (Franco et al. 2023),classical_optical,2026-12-30,"1266 rows (VizieR J/other/NewA/103.J2043); stars around WFI04, none near the south and west of WFI13, so WFI13 may not be fully covered",0,221.31
