@@ -1,0 +1,164 @@
+{
+ "light": "light_curve",
+ "range_days": [
+  8,
+  25
+ ],
+ "best_periods": [
+  {
+   "period_days": 21.13563,
+   "mid_dip_bjd_tdb": 2459793.2118,
+   "hours": 2.5,
+   "strength": 9.59,
+   "strength_of_each_dip": [
+    2.25,
+    2.38,
+    0.91,
+    0.49,
+    4.03,
+    2.78,
+    3.99,
+    2.47,
+    2.63,
+    6.62,
+    2.05
+   ]
+  },
+  {
+   "period_days": 10.5679,
+   "mid_dip_bjd_tdb": 2459782.6285,
+   "hours": 1.83,
+   "strength": 8.22,
+   "strength_of_each_dip": [
+    4.01,
+    -0.35,
+    2.33,
+    0.54,
+    1.61,
+    1.35,
+    1.66,
+    1.7,
+    0.39,
+    -1.17,
+    4.62,
+    -1.6,
+    -0.04,
+    3.04,
+    0.02,
+    4.9,
+    -0.28,
+    0.06,
+    2.77,
+    3.18,
+    0.03,
+    5.92,
+    3.43
+   ]
+  },
+  {
+   "period_days": 16.0399,
+   "mid_dip_bjd_tdb": 2459781.7153,
+   "hours": 3.33,
+   "strength": 7.68,
+   "strength_of_each_dip": [
+    0.9,
+    3.38,
+    0.42,
+    -0.27,
+    -0.7,
+    0.63,
+    2.62,
+    7.94,
+    1.11,
+    -0.31,
+    1.15,
+    5.0,
+    1.77
+   ]
+  },
+  {
+   "period_days": 13.36087,
+   "mid_dip_bjd_tdb": 2459791.0729,
+   "hours": 2.5,
+   "strength": 6.73,
+   "strength_of_each_dip": [
+    0.35,
+    -0.33,
+    2.44,
+    0.66,
+    2.51,
+    2.38,
+    0.97,
+    1.42,
+    0.25,
+    2.24,
+    1.12,
+    2.88,
+    4.18,
+    3.46,
+    0.38,
+    -1.1,
+    0.87,
+    1.41,
+    2.72,
+    0.99
+   ]
+  },
+  {
+   "period_days": 13.86334,
+   "mid_dip_bjd_tdb": 2459779.3507,
+   "hours": 2.5,
+   "strength": 6.42,
+   "strength_of_each_dip": [
+    1.81,
+    2.28,
+    1.52,
+    0.32,
+    2.55,
+    7.49,
+    0.94,
+    1.12,
+    1.3,
+    -0.11,
+    3.09,
+    2.3
+   ]
+  }
+ ],
+ "best_after_cutting_out_these_dips": [
+  {
+   "period_days": 13.86334,
+   "mid_dip_bjd_tdb": 2459779.3507,
+   "hours": 2.5,
+   "strength": 6.42,
+   "strength_of_each_dip": [
+    1.81,
+    2.28,
+    1.52,
+    0.32,
+    2.55,
+    7.49,
+    0.94,
+    1.12,
+    1.3,
+    -0.11,
+    3.09,
+    2.3
+   ]
+  }
+ ],
+ "copies": {
+  "dips_cut_out": {
+   "number": 80,
+   "median": 6.47,
+   "highest": 7.93,
+   "as_strong_as_the_signal": 0
+  },
+  "dips_left_in": {
+   "number": 80,
+   "median": 7.21,
+   "highest": 8.24,
+   "as_strong_as_the_signal": 0
+  }
+ }
+}

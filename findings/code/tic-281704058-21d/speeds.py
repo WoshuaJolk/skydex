@@ -1,0 +1,6 @@
+"""Gaia DR4 speeds of the star (gaia_speeds.csv, from the epoch data in the Gaia archive) tested for a wobble in step with the dips on a circular orbit.
+usage: python3 speeds.py        writes speeds.json. The speeds only show that no star or brown dwarf moves on this orbit; they do not weigh the planet."""
+import json, numpy as np, pandas as pd
+S = json.load(open("star.json")); F = json.load(open("fit.json"))["star"]; P, T = F["period_days"][0], F["mid_dip_bjd_tdb"][0]; D = pd.read_csv("gaia_speeds.csv"); t, v, w = D.bjd.values, D.speed_km_s.values, D.error_km_s.values**-2.
+m = (w * v).sum() / w.sum(); chi2 = (w * (v - m)**2).sum(); A = np.c_[np.ones(len(t)), -np.sin(2 * np.pi * (t - T) / P)]; C = np.linalg.inv((A * w[:, None]).T @ A); q = C @ ((A * w[:, None]).T @ v); f = max(1, chi2 / (len(t) - 1))**.5; J = .02843 * S["mass"]**(-2 / 3) * (P / 365.25)**(-1 / 3)          # speed caused by one Jupiter mass, km/s
+R = dict(speeds=len(t), days_covered=round(float(np.ptp(t))), mean_km_s=round(float(m), 2), chi2_constant=[round(float(chi2), 1), len(t) - 1], wobble_km_s=[round(float(q[1]), 2), round(float(f * C[1, 1]**.5), 2)], mass_below_jupiters_3_sigma=round(float((max(q[1], 0) + 3 * f * C[1, 1]**.5) / J), 1)); json.dump(R, open("speeds.json", "w"), indent=1); print(R)

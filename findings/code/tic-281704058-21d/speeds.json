@@ -1,0 +1,14 @@
+{
+ "speeds": 49,
+ "days_covered": 1909,
+ "mean_km_s": 14.0,
+ "chi2_constant": [
+  58.6,
+  48
+ ],
+ "wobble_km_s": [
+  0.07,
+  0.15
+ ],
+ "mass_below_jupiters_3_sigma": 6.0
+}

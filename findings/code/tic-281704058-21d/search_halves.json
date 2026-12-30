@@ -1,0 +1,107 @@
+{
+ "dips_as_long_as": "0.40 times those of search.json",
+ "sectors_before_100": {
+  "best_periods": [
+   {
+    "period_days": 21.13584,
+    "mid_dip_bjd_tdb": 2459645.2431,
+    "hours": 1.33,
+    "strength": 9.77,
+    "dips": 7
+   },
+   {
+    "period_days": 24.9337,
+    "mid_dip_bjd_tdb": 2459641.7812,
+    "hours": 1.83,
+    "strength": 7.38,
+    "dips": 7
+   },
+   {
+    "period_days": 19.6487,
+    "mid_dip_bjd_tdb": 2459630.9236,
+    "hours": 1.33,
+    "strength": 7.09,
+    "dips": 7
+   }
+  ],
+  "copies": {
+   "dips_cut_out": {
+    "number": 40,
+    "median": 6.99,
+    "highest": 8.39
+   },
+   "dips_left_in": {
+    "number": 40,
+    "median": 7.42,
+    "highest": 8.47
+   }
+  }
+ },
+ "sectors_from_100_on": {
+  "best_periods": [
+   {
+    "period_days": 21.13759,
+    "mid_dip_bjd_tdb": 2461209.3125,
+    "hours": 1.33,
+    "strength": 9.15,
+    "dips": 4
+   },
+   {
+    "period_days": 10.56814,
+    "mid_dip_bjd_tdb": 2461198.7431,
+    "hours": 1.33,
+    "strength": 7.74,
+    "dips": 6
+   }
+  ],
+  "copies": {
+   "dips_cut_out": {
+    "number": 40,
+    "median": 0.0,
+    "highest": 6.21
+   },
+   "dips_left_in": {
+    "number": 40,
+    "median": 5.38,
+    "highest": 8.44
+   }
+  }
+ },
+ "all_sectors": {
+  "best_periods": [
+   {
+    "period_days": 21.13605,
+    "mid_dip_bjd_tdb": 2459793.2014,
+    "hours": 1.33,
+    "strength": 13.2,
+    "dips": 11
+   },
+   {
+    "period_days": 10.56799,
+    "mid_dip_bjd_tdb": 2459782.6319,
+    "hours": 1.33,
+    "strength": 9.22,
+    "dips": 23
+   },
+   {
+    "period_days": 21.61276,
+    "mid_dip_bjd_tdb": 2459782.8681,
+    "hours": 1.33,
+    "strength": 7.0,
+    "dips": 11
+   }
+  ],
+  "copies": {
+   "dips_cut_out": {
+    "number": 40,
+    "median": 6.67,
+    "highest": 7.91
+   },
+   "dips_left_in": {
+    "number": 40,
+    "median": 7.24,
+    "highest": 8.02
+   }
+  }
+ }
+}

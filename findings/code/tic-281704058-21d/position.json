@@ -1,0 +1,33 @@
+{
+ "dips": 9,
+ "loss_in_raw_images_ppm": [
+  480,
+  50
+ ],
+ "missing_light_east_arcsec": [
+  -1.3,
+  3.8
+ ],
+ "missing_light_north_arcsec": [
+  2.5,
+  3.7
+ ],
+ "star_chi2_worse_than_best_place": 0.4,
+ "stars_that_could_cause_the_dips": [],
+ "brightest_others": [
+  {
+   "source_id": "4908247948234978560",
+   "g_mag": 15.462,
+   "distance_arcsec": 49.69,
+   "must_lose_percent": 9.7,
+   "chi2_worse_than_star": 39.5
+  },
+  {
+   "source_id": "4908247909578934528",
+   "g_mag": 17.159,
+   "distance_arcsec": 66.95,
+   "must_lose_percent": 50.3,
+   "chi2_worse_than_star": 44.6
+  }
+ ]
+}

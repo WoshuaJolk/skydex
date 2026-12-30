@@ -1,0 +1,43 @@
+{
+ "id": "tic-281704058-21d",
+ "name": "CD-57 141",
+ "tic": 281704058,
+ "gaia": "4908248016954426880",
+ "teff": 4829,
+ "radius": 0.758,
+ "radius_error": 0.05,
+ "mass": 0.78,
+ "luminosity": 0.282,
+ "tess_mag": 9.785,
+ "distance_pc": 68.8,
+ "sectors": [
+  1,
+  2,
+  28,
+  29,
+  68,
+  69,
+  95,
+  96,
+  103,
+  104,
+  105
+ ],
+ "search_range_days": [
+  8,
+  25
+ ],
+ "min_sectors": 2,
+ "ra": 10.72177303406,
+ "dec": -56.89872648936,
+ "pmra": 13.59,
+ "pmdec": 7.575,
+ "parallax": 14.5871,
+ "density_error_fraction": 0.27,
+ "limb_darkening": [
+  0.42,
+  0.22
+ ],
+ "epoch_of_position": 2016.0,
+ "source": "position and motion: Gaia DR3; temperature, radius, mass and brightness: TESS Input Catalog v8.2"
+}
