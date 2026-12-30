@@ -1,0 +1,22 @@
+source,category,checked_date,coverage,matches_in_84_within_0p5as,min_sep_to_18_stars_arcsec
+OGLE-IV LMC,classical_optical,2026-12-29,443 rows in WFI01 box (+773 VizieR),0,>5.08
+OGLE-III LMC,classical_optical,2026-12-29,907 rows in WFI01 box,0,>5.08
+ESO VMC DR7,classical_ir,2026-12-29,570 varCat_V3 + 15 Muraveva+ ecl,0,>5.08
+Gaia DR3 Variability,classical_optical,2026-12-29,2307 vclassre + 669 veb + tbooc/gaiadr3,0,>5.08
+Gaia DR4 TAP,classical_optical,2026-12-30,24353 West cone + 5000 box (East HTTP 503; all 18 below G~21),0,>5.08
+AAVSO VSX,classical_optical,2026-12-30,79 live API cones + 2321 VizieR B/vsx/vsx,0,>5.08
+SIMBAD (IDIA TAP),classical_database,2026-12-30,1370 rows in WFI01 box,0,>5.08
+MACHO Variables,classical_optical,2026-12-30,490 rows (VizieR II/247/machovar),0,>5.08
+EROS-2 Variables,classical_optical,2026-12-30,686 + 1494 rows (J/A+A/536/A60 & 566/A43),0,>5.08
+NED (NEDTAP.objdir),classical_database,2026-12-30,25317 rows in WFI01 box,0,>1.00
+JWST Wang et al. (2025),space_ir_pre_roman,2026-12-30,304 periodic variables (IDIA VizieR J/ApJS/279/56),17,4.86
+Hubble Catalog of Variables (Bonanos+ 2019),space_optical_pre_roman,2026-12-30,585 candidate variables in part of the field (VizieR J/A+A/630/A92/tableb2); lists Roman J052143.62-692845.6 which was removed,7,11.62
+Skydex (all prior LMC entries),roman_public,2026-12-30,8162 LMC rows across prior LMC entries,0,2.21
+Skydex roman-lmc-nineteen-variable-stars (ours),roman_public,2026-12-30,19 stars posted 2026-12-30 UTC (7 overlap our 84; 4 excluded from gold),8,9.76
+Cao et al. (Zenodo),roman_public,2026-12-30,zenodo.25146633 & 25148215 (26000+ rows),0,2.21
+Prashanth BN (Zenodo),roman_public,2026-12-30,newest versions 25740149/25736734/25735643/25694611/25692374/25651786 and earlier ones,5,2.21
+Nicholas Hernandez (Zenodo),roman_public,2026-12-30,zenodo.25522371 (440 + 433 rows),2,3.25
+vishnu597 (Hugging Face),roman_public,2026-12-30,4076 rows (CC0),11,2.22
+scope-ml/roman (GitHub),roman_public,2026-12-30,10867 rows (positional overlap check only; no rows copied),32,3.22
+N. M. Kamat (Zenodo) & arXiv,roman_public,2026-12-30,zenodo.25114896 (ROUS-LMC-0001) + arXiv Dec 2026,0,>60.0
+pmcao/illinisky and Aeterna-Data-AI-ML-Research/aeterna-sky-monitor (GitHub),roman_public,2026-12-30,all tables with positions,1,>2.5
