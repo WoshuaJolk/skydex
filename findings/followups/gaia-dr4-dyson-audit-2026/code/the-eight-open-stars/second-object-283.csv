@@ -1,0 +1,5 @@
+color,lone_stars,misfit_one_object,misfit_two_objects,second_object_east,second_object_north,star_magnitude,second_object_magnitude,share_of_the_star,distance_arcsec,lone_stars_misfit_one_middle,lone_stars_misfit_one_largest
+g,7,4.5,2.0,-0.82,0.59,21.10,22.54,0.265,1.01,10.6,35.3
+r,9,40.5,4.7,-1.11,0.64,19.32,21.47,0.139,1.28,7.2,34.2
+i,9,15.3,5.6,-0.48,0.42,17.31,19.89,0.093,0.63,2.8,5.6
+z,9,12.0,6.8,-0.77,0.51,16.19,20.78,0.015,0.92,2.6,11.1

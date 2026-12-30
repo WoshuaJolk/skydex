@@ -1,0 +1,8 @@
+kind,name,tile,east,north,distance,error,largest,strength,own_share,answer
+galaxy,Hephaistos G,3539p000_ac51,5.431,-0.483,5.452,0.507,6.265,15.7,0.13,beside
+galaxy,Hephaistos D,3524p045_ac51,0.69,0.9,1.134,0.458,1.814,16.2,0.05,can't tell
+open,Hephaistos F,0783m258_ac51,-1.027,1.781,2.056,1.364,3.964,4.8,0.41,can't tell
+galaxy,Hephaistos E,0599m107_ac51,-0.827,1.232,1.484,0.48,2.209,12.4,0.1,beside
+galaxy,Hephaistos A,1909m273_ac51,0.201,-0.56,0.595,0.262,0.98,23.0,0.16,can't tell
+galaxy,Hephaistos C,0741m743_ac51,0.75,3.367,3.45,0.342,3.997,13.4,0.04,beside
+galaxy,Hephaistos B,0593m409_ac51,3.103,0.034,3.103,0.231,3.475,26.1,0.05,beside
