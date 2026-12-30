@@ -1,0 +1,51 @@
+id  star        measured  secret shift  true speed  DESI   lines (sodium, potassium, hydrogen; shift taken off)
+01 1421417984      -175 +- 5.1     -185        +10       +7   +9 +15 -   no H-alpha emission at this speed (1.4 sigma); groups agree (largest difference 
+02 J1021            +10 +- 8.3     -378       +388     +377   +385 +408 +382   H-alpha emission (4 sigma); groups agree (largest difference 0.9 sigma); Ca II t
+03 8423766016      +484 +- 5.5     +473        +12       +7   +13 +10 -   no H-alpha emission at this speed (1.6 sigma); groups agree (largest difference 
+04 3164446848      -327 +- 4.1     -321         -6       -7   -4 -1 -9   H-alpha emission (20 sigma); groups agree (largest difference 0.8 sigma); Ca II 
+05 0901910656      +380 +- 5.5     +313        +66      +67   +64 +76 -   no H-alpha emission at this speed (1.6 sigma); groups agree (largest difference 
+06 1816760320      +477 +- 8.1     +408        +69      +65   +73 +67 +51   H-alpha emission (3 sigma); groups agree (largest difference 0.7 sigma); Ca II t
+07 2173398144       -91 +- 5.8      -87         -4       -6   -8 +3 -   no H-alpha emission at this speed (1.4 sigma); groups agree (largest difference 
+08 2015117440      -147 +- 4.7     -218        +71      +68   +69 +74 -   no H-alpha emission at this speed (2.4 sigma); groups agree (largest difference 
+09 2003087616      +195 +- 4.2     +174        +22      +17   +19 +23 +25   H-alpha emission (13 sigma); groups agree (largest difference 0.8 sigma); Ca II 
+10 9637515008      -354 +- 5.9     -418        +64      +62   +63 +69 -   no H-alpha emission at this speed (1.2 sigma); groups agree (largest difference 
+11 7831902848      +425 +- 6.0     +372        +53      +47   +52 +56 -   no H-alpha emission at this speed (1.5 sigma); groups agree (largest difference 
+12 6284308480      +233 +- 5.8     +168        +65      +60   +65 +65 -   no H-alpha emission at this speed (1.4 sigma); groups agree (largest difference 
+13 2077833728       -81 +- 6.1     -119        +37      +42   +35 +44 -   no H-alpha emission at this speed (1.5 sigma); groups agree (largest difference 
+14 0152450304      +434 +- 5.3     +475        -41      -41   -43 -37 -   no H-alpha emission at this speed (1.5 sigma); groups agree (largest difference 
+15 0871464960       +86 +- 5.2      +93         -7       -8   -7 -4 -   no H-alpha emission at this speed (2.2 sigma); groups agree (largest difference 
+16 9554970240      -325 +- 5.4     -323         -2       -5   -2 -1 -   no H-alpha emission at this speed (2.2 sigma); groups agree (largest difference 
+17 7171855360      -346 +- 5.0     -364        +18      +12   +20 +20 +9   H-alpha emission (8 sigma); groups agree (largest difference 1.0 sigma); Ca II t
+18 0473797120      -261 +- 6.9     -276        +14       +3   +15 +14 -   no H-alpha emission at this speed (1.6 sigma); groups agree (largest difference 
+19 1756224640       +77 +- 5.3      +56        +21      +15   +21 +20 -   no H-alpha emission at this speed (2.2 sigma); groups agree (largest difference 
+20 7860859136      -266 +- 5.1     -296        +30      +28   +30 +29 -   no H-alpha emission at this speed (2.8 sigma); groups agree (largest difference 
+19 ordinary ones: measured minus DESI: median +3, scatter 3 km/s, largest 11; in units of the given error: scatter 0.5
+A real J1518 cycle 71.437827, found 71.437821 +- 0.000017
+B made J1518 cycle 71.408598, found 71.408611 +- 0.000016
+    B1 phase 0.972 +- 0.0060, planted 0.977, off by -0.005
+    B2 phase 0.757 +- 0.0069, planted 0.764, off by -0.007
+    B3 phase 0.085 +- 0.0063, planted 0.091, off by -0.006
+    B4 phase 0.627 +- 0.0066, planted 0.634, off by -0.006
+C real J1021 cycle 68.854618, found 68.854601 +- 0.000029
+    DESI question C3 phase 0.991 +- 0.0164  <-- the one that matters (0 or 1 = maximum)
+D made J1021 cycle 68.695916, found 68.695908 +- 0.000028
+    D1 phase 0.407 +- 0.0116, planted 0.404, off by +0.003
+    D2 phase 0.947 +- 0.0155, planted 0.943, off by +0.004
+    D3 phase 0.894 +- 0.0132, planted 0.891, off by +0.003
+    D4 phase 0.315 +- 0.0115, planted 0.312, off by +0.003
+E made J1021 cycle 68.670365, found 68.670361 +- 0.000028
+    E1 phase 0.736 +- 0.0132, planted 0.729, off by +0.006
+    E2 phase 0.585 +- 0.0102, planted 0.579, off by +0.006
+    E3 phase 0.335 +- 0.0120, planted 0.329, off by +0.006
+    E4 phase 0.159 +- 0.0121, planted 0.153, off by +0.006
+F made J0655 cycle 91.156643, found 91.156654 +- 0.000040
+    F1 phase 0.082 +- 0.0127, planted 0.079, off by +0.003
+    F2 phase 0.994 +- 0.0095, planted 0.990, off by +0.004
+    F3 phase 0.064 +- 0.0104, planted 0.060, off by +0.004
+    F4 phase 0.991 +- 0.0135, planted 0.989, off by +0.003
+G made J1021 cycle 68.725370, found 68.725375 +- 0.000024
+    G1 phase 0.459 +- 0.0118, planted 0.464, off by -0.005
+    G2 phase 0.243 +- 0.0148, planted 0.249, off by -0.006
+    G3 phase 0.772 +- 0.0129, planted 0.778, off by -0.005
+    G4 phase 0.484 +- 0.0141, planted 0.490, off by -0.005
+H real J0655 cycle 90.893446, found 90.893434 +- 0.000037
