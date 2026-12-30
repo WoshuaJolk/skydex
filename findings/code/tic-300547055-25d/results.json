@@ -1,0 +1,272 @@
+{
+ "period_days": [
+  24.774768,
+  7.9e-05
+ ],
+ "mid_dip_bjd_tdb": [
+  2459947.3662,
+  0.0025
+ ],
+ "length_hours": 4.35,
+ "light_curve": {
+  "dips": 4,
+  "depth_in_the_middle_ppm": [
+   1092,
+   92
+  ],
+  "sigma": 11.9,
+  "all_dips_equal_chi2": [
+   3.3,
+   3
+  ],
+  "odd_dips_ppm": [
+   1043,
+   122
+  ],
+  "even_dips_ppm": [
+   1156,
+   139
+  ],
+  "halfway_ppm": [
+   24,
+   130,
+   2
+  ],
+  "halfway_one_by_one": [
+   {
+    "sector": 27,
+    "bjd_tdb": 2459043.087,
+    "loss_ppm": [
+     27,
+     176
+    ]
+   },
+   {
+    "sector": 105,
+    "bjd_tdb": 2461223.267,
+    "loss_ppm": [
+     21,
+     191
+    ]
+   }
+  ],
+  "other_phases": {
+   "number_with_3_or_more_moments": 312,
+   "highest_sigma": 3.3,
+   "at_phase": 0.082,
+   "scatter_sigma": 1.07
+  },
+  "line_through_the_times": {
+   "period_days": [
+    24.77474,
+    4.3e-05
+   ],
+   "mid_dip_bjd_tdb": [
+    2459947.3671,
+    0.0019
+   ],
+   "chi2": 0.3,
+   "degrees_of_freedom": 2
+  },
+  "strongest_dips_elsewhere": [
+   {
+    "sector": 13,
+    "bjd_tdb": 2458680.54,
+    "loss_ppm": 975,
+    "sigma": 4.3
+   },
+   {
+    "sector": 27,
+    "bjd_tdb": 2459057.04,
+    "loss_ppm": 724,
+    "sigma": 4.1
+   },
+   {
+    "sector": 105,
+    "bjd_tdb": 2461207.23,
+    "loss_ppm": 759,
+    "sigma": 4.0
+   },
+   {
+    "sector": 27,
+    "bjd_tdb": 2459057.49,
+    "loss_ppm": 622,
+    "sigma": 3.5
+   },
+   {
+    "sector": 27,
+    "bjd_tdb": 2459057.94,
+    "loss_ppm": 549,
+    "sigma": 3.1
+   }
+  ],
+  "days_of_light_searched_for_them": 70,
+  "later_dips_predicted_by_sectors_before_100": {
+   "period_from_the_older_sectors": [
+    24.77475,
+    6e-05
+   ],
+   "dips": [
+    {
+     "sector": 105,
+     "predicted": 2461210.8798,
+     "error": 0.0039,
+     "measured": 2461210.8785,
+     "measured_error": 0.0025,
+     "loss_ppm": [
+      1143,
+      191
+     ]
+    }
+   ],
+   "together_ppm": [
+    1143,
+    191
+   ]
+  }
+ },
+ "image_light": {
+  "dips": 4,
+  "depth_in_the_middle_ppm": [
+   1031,
+   104
+  ],
+  "sigma": 9.9,
+  "all_dips_equal_chi2": [
+   5.5,
+   3
+  ],
+  "odd_dips_ppm": [
+   1063,
+   141
+  ],
+  "even_dips_ppm": [
+   993,
+   154
+  ],
+  "halfway_ppm": [
+   161,
+   104,
+   4
+  ],
+  "halfway_one_by_one": [
+   {
+    "sector": 13,
+    "bjd_tdb": 2458671.466,
+    "loss_ppm": [
+     148,
+     237
+    ]
+   },
+   {
+    "sector": 27,
+    "bjd_tdb": 2459043.087,
+    "loss_ppm": [
+     -104,
+     200
+    ]
+   },
+   {
+    "sector": 94,
+    "bjd_tdb": 2460876.42,
+    "loss_ppm": [
+     411,
+     194
+    ]
+   },
+   {
+    "sector": 105,
+    "bjd_tdb": 2461223.267,
+    "loss_ppm": [
+     168,
+     209
+    ]
+   }
+  ],
+  "other_phases": {
+   "number_with_3_or_more_moments": 409,
+   "highest_sigma": 4.3,
+   "at_phase": 0.426,
+   "scatter_sigma": 1.16
+  },
+  "line_through_the_times": {
+   "period_days": [
+    24.774731,
+    5.7e-05
+   ],
+   "mid_dip_bjd_tdb": [
+    2459947.3673,
+    0.0026
+   ],
+   "chi2": 0.1,
+   "degrees_of_freedom": 2
+  },
+  "strongest_dips_elsewhere": [
+   {
+    "sector": 94,
+    "bjd_tdb": 2460874.57,
+    "loss_ppm": 1855,
+    "sigma": 8.5
+   },
+   {
+    "sector": 94,
+    "bjd_tdb": 2460874.06,
+    "loss_ppm": 1007,
+    "sigma": 5.3
+   },
+   {
+    "sector": 94,
+    "bjd_tdb": 2460875.47,
+    "loss_ppm": 1016,
+    "sigma": 4.6
+   },
+   {
+    "sector": 94,
+    "bjd_tdb": 2460880.3,
+    "loss_ppm": 853,
+    "sigma": 4.5
+   },
+   {
+    "sector": 27,
+    "bjd_tdb": 2459059.43,
+    "loss_ppm": 719,
+    "sigma": 3.6
+   }
+  ],
+  "days_of_light_searched_for_them": 76,
+  "later_dips_predicted_by_sectors_before_100": {
+   "period_from_the_older_sectors": [
+    24.77473,
+    8e-05
+   ],
+   "dips": [
+    {
+     "sector": 105,
+     "predicted": 2461210.8788,
+     "error": 0.005,
+     "measured": 2461210.8785,
+     "measured_error": 0.0029,
+     "loss_ppm": [
+      1173,
+      209
+     ]
+    }
+   ],
+   "together_ppm": [
+    1173,
+    209
+   ]
+  }
+ },
+ "next_dips_utc": [
+  "2027-01-03 13:57",
+  "2027-01-28 08:33",
+  "2027-02-22 03:07",
+  "2027-03-18 21:40",
+  "2027-04-12 16:13",
+  "2027-05-07 10:45",
+  "2027-06-01 05:18",
+  "2027-06-25 23:52"
+ ],
+ "next_dips_error_minutes": 8
+}

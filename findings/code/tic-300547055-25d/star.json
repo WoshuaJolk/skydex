@@ -1,0 +1,36 @@
+{
+ "id": "tic-300547055-25d",
+ "name": "TIC 300547055",
+ "tic": 300547055,
+ "gaia": "6687119910707714048",
+ "teff": 4198,
+ "radius": 0.701,
+ "radius_error": 0.065,
+ "mass": 0.66,
+ "luminosity": 0.138,
+ "tess_mag": 10.326,
+ "distance_pc": 58.3,
+ "sectors": [
+  13,
+  27,
+  94,
+  105
+ ],
+ "search_range_days": [
+  8,
+  25
+ ],
+ "min_sectors": 2,
+ "ra": 298.94229656711,
+ "dec": -41.47860550448,
+ "pmra": 46.014,
+ "pmdec": -94.185,
+ "parallax": 17.1301,
+ "density_error_fraction": 0.27,
+ "limb_darkening": [
+  0.42,
+  0.22
+ ],
+ "epoch_of_position": 2016.0,
+ "source": "position and motion: Gaia DR3; temperature, radius, mass and brightness: TESS Input Catalog v8.2"
+}

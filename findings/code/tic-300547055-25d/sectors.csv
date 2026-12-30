@@ -1,0 +1,5 @@
+sector,camera,ccd,minutes,points,points_used,error_ppm,light
+13,1,2,30,1004,972,363,TESS-SPOC full-frame light curve (PDCSAP)
+27,1,1,10,2658,2552,341,TESS-SPOC full-frame light curve (PDCSAP)
+94,1,2,10,3249,2547,479,"MIT Quick-Look Pipeline light curve, averaged over 10 minutes"
+105,1,4,10,3509,2973,549,"own light curve from the raw images, faults shared by the stars of the same chip taken out, averaged over 10 minutes"
