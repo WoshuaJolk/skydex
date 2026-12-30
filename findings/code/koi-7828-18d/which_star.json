@@ -1,0 +1,170 @@
+{
+ "kic": 7210749,
+ "sap": {
+  "dips": 77,
+  "dark": 61,
+  "depth_ppm": 470,
+  "error": 71,
+  "sigma": 6.6,
+  "strongest_other_moment": 2.3,
+  "deepest_brightening": -3.2,
+  "odd": [
+   472,
+   102
+  ],
+  "even": [
+   467,
+   100
+  ],
+  "half_an_orbit_later": -1.9,
+  "shifted_hours_depth": [
+   [
+    -6.3,
+    -106
+   ],
+   [
+    -4.2,
+    -238
+   ],
+   [
+    -2.1,
+    41
+   ],
+   [
+    0.0,
+    470
+   ],
+   [
+    2.1,
+    166
+   ],
+   [
+    4.2,
+    -330
+   ],
+   [
+    6.3,
+    -192
+   ]
+  ]
+ },
+ "pdc": {
+  "dips": 78,
+  "dark": 62,
+  "depth_ppm": 474,
+  "error": 71,
+  "sigma": 6.7,
+  "strongest_other_moment": 2.5,
+  "deepest_brightening": -2.7,
+  "odd": [
+   482,
+   101
+  ],
+  "even": [
+   467,
+   101
+  ],
+  "half_an_orbit_later": -1.8,
+  "shifted_hours_depth": [
+   [
+    -6.3,
+    -100
+   ],
+   [
+    -4.2,
+    -250
+   ],
+   [
+    -2.1,
+    39
+   ],
+   [
+    0.0,
+    474
+   ],
+   [
+    2.1,
+    153
+   ],
+   [
+    4.2,
+    -316
+   ],
+   [
+    6.3,
+    -196
+   ]
+  ]
+ },
+ "stars": [
+  {
+   "sep": 0.5,
+   "G": 17.23,
+   "loss_e_s": 1.05,
+   "error": 0.14,
+   "chi2_worse_than_target": 0.0
+  },
+  {
+   "sep": 17.2,
+   "G": 18.53,
+   "loss_e_s": 0.46,
+   "error": 0.86,
+   "chi2_worse_than_target": 58.5
+  },
+  {
+   "sep": 9.9,
+   "G": 14.03,
+   "loss_e_s": 0.04,
+   "error": 0.76,
+   "chi2_worse_than_target": 58.8
+  },
+  {
+   "sep": 16.5,
+   "G": 18.03,
+   "loss_e_s": -0.05,
+   "error": 0.66,
+   "chi2_worse_than_target": 58.8
+  },
+  {
+   "sep": 16.9,
+   "G": 16.36,
+   "loss_e_s": -1.2,
+   "error": 1.2,
+   "chi2_worse_than_target": 58.8
+  },
+  {
+   "sep": 21.9,
+   "G": 16.62,
+   "loss_e_s": -3.87,
+   "error": 25.5,
+   "chi2_worse_than_target": 58.8
+  }
+ ],
+ "together": {
+  "target": [
+   1.05,
+   0.14
+  ],
+  "neighbour": [
+   0.11,
+   0.76
+  ],
+  "neighbour_G": 14.02539,
+  "neighbour_sep": 9.909,
+  "target_light": 1860.1,
+  "true_depth_percent": 0.056
+ },
+ "free_place": {
+  "east": 0.0,
+  "north": -1.0,
+  "better_than_target": 6.7,
+  "east_range": [
+   -0.5,
+   0.0
+  ],
+  "north_range": [
+   -1.0,
+   -0.5
+  ]
+ }
+}
