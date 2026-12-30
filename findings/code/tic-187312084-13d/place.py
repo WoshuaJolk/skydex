@@ -1,0 +1,11 @@
+"""WHERE is the light lost? Both campaigns together, all dips at 13.4725 d: chi2 of a dip at every place on the sky around the star -> 3-sigma radius; and the light lost by this star, the Gaia neighbours and the target if all of them may lose light at once"""
+import os; [os.environ.setdefault(k, '1') for k in ('OMP_NUM_THREADS', 'MKL_NUM_THREADS', 'OPENBLAS_NUM_THREADS')]
+import sys, numpy as np; H = './'; sys.path[:0] = [H + 'faint', H]; import phot, vet, second, heads
+P, T0, d = 13.4725, 3379.332, 2.2 / 24; gaia, ra, dec, g = '3613987041375567232', 207.2374, -10.477922, 14.074; E = np.arange(-3.6, 3.61, .15); tot = np.zeros((len(E), len(E)))
+for c in (6, 17):
+    Z, O, off = second.cube(gaia, ra, dec, g, c, 212604839); S = phot.Star(Z, O, off); a, D, V, xx, yy = vet.pixels(Z, S, P, T0, d); Vi = np.linalg.inv(V); c0 = D @ Vi @ D; cd = np.array(heads.head(212604839, f'{c:02d}')['cd']) * 3600; inv = np.linalg.inv(cd); M = np.zeros_like(tot)
+    for i, e in enumerate(E):
+        for j, n in enumerate(E): x, y = inv @ [e, n]; q = phot.psf(xx[a], yy[a], S.x + x, S.y + y, S.w); A = (q @ Vi @ D) / (q @ Vi @ q); M[i, j] = c0 - max(A, 0) ** 2 * (q @ Vi @ q)
+    tot += M; i, j = np.unravel_index(np.argmin(M), M.shape); m0 = M[len(E) // 2, len(E) // 2]; print(f'C{c}: chi2 no dip {c0:.0f} for {a.sum()} pixels, dip on the star {m0:.1f}, best place {M.min():.1f} at {E[i]:+.2f}" east {E[j]:+.2f}" north')
+    dx, dy = S.x - Z['xy'][0], S.y - Z['xy'][1]; Q = [('this star', *Z['xy'])] + [(f'G {m:.1f}', x, y) for x, y, m in O if np.hypot(x + dx - S.x, y + dy - S.y) < 7.5]; A = np.stack([phot.psf(xx[a], yy[a], x + dx, y + dy, S.w) for _, x, y in Q], 1); N = np.linalg.inv(A.T @ Vi @ A); f = N @ (A.T @ Vi @ D); print('   all at once (e/s lost):', [(q[0], f'{u:.1f} +- {s:.1f}') for q, u, s in zip(Q, f, np.sqrt(np.diag(N)))])
+R = np.hypot(*np.meshgrid(E, E, indexing='ij')); i, j = np.unravel_index(np.argmin(tot), tot.shape); print(f'both: best place {E[i]:+.2f}" east {E[j]:+.2f}" north, chi2 {tot.min():.1f}, on the star {tot[len(E) // 2, len(E) // 2]:.1f}'); [print(f'   at {r:.2f}" from the star: chi2 above the best {min(tot[(R > r - .08) & (R < r + .08)]) - tot.min():.1f} (best direction)') for r in np.arange(.3, 3.4, .3)]

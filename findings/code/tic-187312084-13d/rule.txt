@@ -1,0 +1,9 @@
+Copied from the notes of the search (clock times: 30 December 2026).
+Test of TIC 187312084 in campaign 6, written BEFORE its campaign 6 light was made (rule 21:02, light 21:03). The star is on the pixels of EPIC 212604839 and 212604856 in campaign 6 too; nobody has searched that light. From campaign 17: all (P, T0) near 26.93 d within delta chi2 9 of the best. For these the strength S6 of the campaign 6 light alone is taken; the best one counts. Chance: the same with campaign 6 scrambled (7-day blocks slid round) 1,000 times.
+- RETURNED: at most 1% of the scrambles as strong, and depth equal within 2.5 sigma.
+- CONTRADICTED: every allowed (P, T0) with at least two watched dips gives less than half the depth at 3 sigma.
+- Otherwise undecided.
+
+Result (21:05): RETURNED. `second.py`, `second_test.py`. Campaign 17 (my light): S 10.06, 26.937 d, 1,078 +- 107 ppm. Campaign 6 alone, in the window allowed by campaign 17: S 10.72 (expected 10.0), 26.9450 d, 1,152 +- 107 ppm, three dips at 2409.31, 2436.26, 2463.20 (1,274 / 866 / 1,365, +- 190 ppm). 0 of 1,000 scrambles as strong (99% point 5.13, strongest 6.05).
+
+Note added later: "nobody has searched that light" means the light made from the pixels of the two neighbours. The star was itself a target in campaign 6 (EPIC 212604941), with public light curves.

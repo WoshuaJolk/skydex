@@ -1,0 +1,16 @@
+C6: chi2 no dip 223 for 45 pixels, dip on the star 59.6, best place 57.2 at +0.30" east +0.30" north
+   all at once (e/s lost): [('this star', '30.5 +- 2.4'), ('G 12.1', '478.7 +- 202.7'), ('G 13.9', '0.2 +- 2.4')]
+C17: chi2 no dip 180 for 59 pixels, dip on the star 90.2, best place 85.8 at -0.75" east -0.90" north
+   all at once (e/s lost): [('this star', '27.0 +- 2.8'), ('G 12.1', '-291.1 +- 187.8'), ('G 13.9', '3.2 +- 3.1')]
+both: best place -0.00" east +0.30" north, chi2 149.4, on the star 149.8
+   at 0.30" from the star: chi2 above the best 0.0 (best direction)
+   at 0.60" from the star: chi2 above the best 0.8 (best direction)
+   at 0.90" from the star: chi2 above the best 3.1 (best direction)
+   at 1.20" from the star: chi2 above the best 7.3 (best direction)
+   at 1.50" from the star: chi2 above the best 12.0 (best direction)
+   at 1.80" from the star: chi2 above the best 18.8 (best direction)
+   at 2.10" from the star: chi2 above the best 27.9 (best direction)
+   at 2.40" from the star: chi2 above the best 38.9 (best direction)
+   at 2.70" from the star: chi2 above the best 55.4 (best direction)
+   at 3.00" from the star: chi2 above the best 70.9 (best direction)
+   at 3.30" from the star: chi2 above the best 87.2 (best direction)

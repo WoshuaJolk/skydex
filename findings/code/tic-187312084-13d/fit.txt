@@ -1,0 +1,13 @@
+C6: light of the star in the weights 1.24 x Gaia (1.11 in the image fit)
+C17: light of the star in the weights 1.03 x Gaia (0.92 in the image fit)
+best [1.34722600e+01 3.37932217e+03 3.51700000e-02 7.74390000e-01
+ 1.55926000e+00] chi2 gained -392.0 C6 -262.4 C17 -129.6
+P (d): 13.472  (13.472 to 13.472)
+T0 (BJD_TDB): 2.4582e+06  (2.4582e+06 to 2.4582e+06)
+k: 0.034933  (0.033661 to 0.036204)
+b: 0.76956  (0.72832 to 0.80637)
+density (Suns): 1.6118  (1.3046 to 1.9174)
+length first to last contact (h): 2.5616  (2.4764 to 2.6498)
+size (Earth): 3.0513  (2.87 to 3.2431)
+light received (Earth = 1): 30.243  (30.243 to 30.243)
+deepest point (ppm): 1189.1  (1136.8 to 1249.4)

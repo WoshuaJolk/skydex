@@ -1,0 +1,41 @@
+{
+ "all": {
+  "dips": 9,
+  "depth_ppm": 1052,
+  "error_ppm": 48,
+  "chi2": 7.0
+ },
+ "campaign_6": {
+  "dips": 5,
+  "depth_ppm": 1078,
+  "error_ppm": 66,
+  "chi2": 3.6
+ },
+ "campaign_17": {
+  "dips": 4,
+  "depth_ppm": 1024,
+  "error_ppm": 69,
+  "chi2": 3.1
+ },
+ "even": {
+  "dips": 5,
+  "depth_ppm": 1063,
+  "error_ppm": 64,
+  "chi2": 5.0
+ },
+ "odd": {
+  "dips": 4,
+  "depth_ppm": 1039,
+  "error_ppm": 72,
+  "chi2": 1.9
+ },
+ "half_way_between": {
+  "dips": 11,
+  "depth_ppm": 64,
+  "error_ppm": 45,
+  "chi2": 17.5
+ },
+ "strength_here": 22.0,
+ "strongest_other_moment": 2.6,
+ "strongest_brightening": 2.7
+}

@@ -1,0 +1,16 @@
+C6: 175 firings, middle distance 0.2452 d
+   dip -73 at 2395.847: firing 15.8 h before and 7.8 h after
+   dip -72 at 2409.319: firing 9.6 h before and 2.2 h after
+   dip -71 at 2422.791: firing 9.3 h before and 14.3 h after
+   dip -70 at 2436.264: firing 3.1 h before and 8.7 h after
+   dip -69 at 2449.736: firing 8.7 h before and 3.1 h after
+   dip -68 at 2463.208: firing 2.5 h before and 3.9 h after
+C17: 167 firings, middle distance 0.2452 d
+   dip -2 at 3352.378: firing 0.5 h before and 11.3 h after
+   dip -1 at 3365.850: firing 0.1 h before and 5.7 h after
+   dip 0 at 3379.322: firing 11.6 h before and 6.1 h after
+   dip 1 at 3392.794: firing 11.2 h before and 0.6 h after
+   dip 2 at 3406.267: firing 4.9 h before and 0.9 h after
+place of the dips between two firings (0-1): [0.03 0.04 0.26 0.39 0.39 0.65 0.67 0.74 0.81 0.84 0.95]
+clock 13.4723 d, 250 phases: on the dip 19.4; elsewhere strongest 3.0, strongest upside down 3.4, scatter 1.09
+clock 13.4843 d, 250 phases: on the dip 5.0; elsewhere strongest 9.4, strongest upside down 3.6, scatter 1.30

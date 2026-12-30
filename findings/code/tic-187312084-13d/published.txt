@@ -1,0 +1,6 @@
+EVEREST 2: 3439 exposures, scatter 137 ppm; at the clock S 11.6, 317 ppm; other phases -4.3 to 3.4
+   single dips: [(-73, 301), (-72, 518), (-71, 273), (-70, 296), (-69, 359), (-68, 279)]
+   aperture pixels 27 Kp 13.568 CDPP 35.08824046726892
+['T', 'FRAW', 'FCOR', 'ARCLENGTH', 'MOVING', 'CADENCENO'] 8.0
+K2SFF: 3530 exposures, scatter 343 ppm; at the clock S 12.0, 820 ppm; other phases -4.5 to 4.8
+   single dips: [(-73, 404), (-72, 1851), (-71, 155), (-70, 869), (-69, 1063), (-68, 1196)]

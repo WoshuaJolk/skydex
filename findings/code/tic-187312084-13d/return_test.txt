@@ -1,0 +1,5 @@
+campaign 17: S 9.45, P 26.937 (26.927-26.957), T0 3379.322, 2.4 h, 1041 +- 110 ppm, 3 watched dips
+campaign 6: strongest S in the allowed window 10.72 at P 26.9450, T0 3379.332; depth 1152 +- 107 ppm; watched dips 3; expected S for the same depth 9.7; difference of depth 0.7 sigma
+   single dips (day, ppm, +-): [(np.float64(2409.31), 1274, 207), (np.float64(2436.26), 866, 174), (np.float64(2463.2), 1365, 181)]
+   allowed places with two or more watched dips: 29 of 29; of these less than half the depth at 3 sigma: 0.862
+   chance: 0.0000 of 1000 scrambles as strong (99% point 5.13, strongest 6.05); of upside-down scrambles 0.0000
