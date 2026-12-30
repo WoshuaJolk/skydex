@@ -49,8 +49,8 @@ summary_rows:
   value: at least 0.023 solar masses
   dim: for a neutron star of 1.4 solar masses
 - label: Pulse amplitude
-  value: about 1 to 4 percent
-  dim: stronger at higher energy
+  value: about 1 percent rms while bright, up to 7.7 percent while fading
+  dim: the highest value is at 3 to 4.5 keV
 viewer_data:
   export_pill: NICER
   plot:
@@ -581,7 +581,7 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-A neutron star is as small as a city and heavier than the Sun. This one turns around itself 648 times per second. It pulls gas from a very light companion, probably around 25 times as heavy as Jupiter. The gas falls onto the star, and the X-ray light gets slightly brighter and fainter with every turn. About two dozen neutron stars are known to do this. The fastest of them in the current list turns 599 times per second.
+A neutron star is as small as a city and heavier than the Sun. This one turns around itself 648 times per second. It pulls gas from a very light companion, probably around 25 times as heavy as Jupiter. The gas falls onto the star, and the X-ray light gets slightly brighter and fainter with every turn. About two dozen neutron stars are known to do this. The fastest of them in the current list turns 599 times per second. Four radio pulsars, which shine without falling gas, turn faster, up to 716 times per second.
 
 ## Evidence
 - **Clear signal.** Two separately written programs found the same frequency and the same orbit in 34 observations.
@@ -607,6 +607,8 @@ Output of the script:
 - The pulse phase wanders by up to half a turn over days. This is common in such stars, but it limits the accuracy of the frequency.
 - The errors are statistical. A position error of 0.1 arcsec changes the frequency by less than the last digit given.
 - The spin change during the outburst was not measured.
+- A paper on the same outburst (arXiv 2412.08171) infers a rotation period above 10.4 ms from a model of the disk. The pulse contradicts that.
+- No second telescope has seen the pulse yet. XMM-Newton (2017) and NuSTAR (2019) show nothing down to 3 to 6 percent, which does not contradict NICER.
 - The companion mass depends on the unknown mass of the neutron star and on the tilt of the orbit.
 
 ## Confidence
@@ -616,3 +618,9 @@ Output of the script:
 
 ## What would help now
 An independent analysis by an experienced X-ray timing group. Older observations with other X-ray telescopes could show whether the pulsation was there in 2017. In the next outburst, fast timing should start on the first day.
+
+## Corrections
+
+- **2026-12-30:** An independent analysis with newly written code, starting from the public event files, found the pulse and the orbit blind: 647.68720(4) Hz, 7645.070 s and 35.18(9) light-ms. With the orbit of 2023 unchanged, the 2019 outburst gives a summed power of 524 against 388 +- 28 from noise.
+- **2026-12-30:** The pulse amplitude was given as 1 to 4 percent. That is too low for the fading phase, where it reaches 7.7 percent rms at 3 to 4.5 keV. The limit of ATel 16125 is for July 2023, when the source was brighter.
+- **2026-12-30:** The record only holds for X-ray pulsars powered by falling gas. Unconfirmed hints from X-ray bursts exist at 716 Hz (4U 1820-30) and 1122 Hz (XTE J1739-285).

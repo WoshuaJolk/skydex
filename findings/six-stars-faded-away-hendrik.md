@@ -902,6 +902,7 @@ Two stars in nearby galaxies have nearly disappeared. NGC5585-V1 (RA 215.00873, 
 - There is no spectrum of any of the four stars, so the causes are not proven.
 - Gaia DR4 ends in January 2020, and there are gaps between the last Gaia visit and the first ZTF image.
 - The Aur star lies in the glare of a very bright star, which makes its ZTF points noisy. In 2019 a weak rest of light is possible.
+- In the infrared the CMa star has been coming back since 2023, see Corrections. In visible light it is still missing.
 - For the CMa star, ZTF cannot separate the pair well. The evidence is the last Gaia visit and the shape and position of the remaining light.
 
 ### Two stars that nearly vanished in visible light
@@ -935,3 +936,7 @@ Spectra of the two stars that are back, and a sharp near-infrared image of the C
 
 ## Reproduce
 - `python3 findings/code/six-stars-faded-away-hendrik/analyze.py` prints all measured numbers. They are also in `output.txt`.
+
+## Corrections
+
+- **2026-12-30:** The CMa star J070116.6-224702 is returning in the infrared. The pair measured about 14.7 mag at 3.4 micron (NEOWISE) before the fade, around 16 at its faintest, and 15.1 to 15.6 in 2023 and 2024. That supports a cloud of dust that is thinning out, and speaks against a star that is gone for good.

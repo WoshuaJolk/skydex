@@ -488,6 +488,7 @@ Output of measure.py:
 - The pulse is intermittent. We have not securely seen it in other years, nor with NICER up to 2025 or XMM-Newton in 2023.
 - The field of view of RXTE is wide. The match with the eclipses ties the pulse to GRS 1747-312.
 - The circular orbit is an assumption.
+- Terzan 6 hosts a second eclipsing neutron star (Terzan 6 X2, arXiv 2401.00727) that RXTE cannot separate. The orbital phase still ties the pulse to GRS 1747-312.
 - The 2006 observation lasts only 12 minutes. It limits a change of the spin to about 0.0005 Hz in five years.
 
 ## Confidence
@@ -497,3 +498,7 @@ Output of measure.py:
 
 ## What would help now
 A search on the same fixed orbit in newer data, and during the next outburst. The source flares up every few months.
+
+## Corrections
+
+- **2026-12-30:** An independent analysis with newly written code used all 33 RXTE observations of 2001 instead of the 23 selected here. With orbit and frequency fixed, the summed power is 291, noise alone gives 116 +- 15. With the phase left free, the best value again matches the eclipses, and nothing more than 0.06 cycles away exceeds 169. In the data of 31 July 2006, 31.670 Hz is the highest peak between 20 and 125 Hz.
