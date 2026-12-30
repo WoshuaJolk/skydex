@@ -1,0 +1,41 @@
+{
+ "all": {
+  "n_sector_forecasts": 119,
+  "n_systems": 77,
+  "within_2sigma": 0.83,
+  "within_3sigma": 0.93,
+  "sign_agrees": 0.82,
+  "median_meas_minus_pred_s": -14.1,
+  "median_abs_meas_minus_pred_s": 68.9,
+  "median_abs_null_resid_s": 248.3,
+  "model_closer_than_null": 97,
+  "corr_meas_pred": 0.706,
+  "slope_meas_on_pred": 1.029
+ },
+ "detect_sigma>=3": {
+  "n_sector_forecasts": 50,
+  "n_systems": 32,
+  "within_2sigma": 0.74,
+  "within_3sigma": 0.92,
+  "sign_agrees": 0.92,
+  "median_meas_minus_pred_s": -15.4,
+  "median_abs_meas_minus_pred_s": 68.6,
+  "median_abs_null_resid_s": 253.9,
+  "model_closer_than_null": 44,
+  "corr_meas_pred": 0.936,
+  "slope_meas_on_pred": 1.018
+ },
+ "detect_sigma>=5": {
+  "n_sector_forecasts": 34,
+  "n_systems": 22,
+  "within_2sigma": 0.82,
+  "within_3sigma": 0.94,
+  "sign_agrees": 0.94,
+  "median_meas_minus_pred_s": -22.7,
+  "median_abs_meas_minus_pred_s": 53.6,
+  "median_abs_null_resid_s": 231.8,
+  "model_closer_than_null": 31,
+  "corr_meas_pred": 0.966,
+  "slope_meas_on_pred": 1.025
+ }
+}
