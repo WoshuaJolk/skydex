@@ -1,0 +1,18 @@
+{
+  "title": "TIC 309149950.01 | Independent recovery of a 13.350360-day transit candidate",
+  "creators": [
+    {
+      "name": "Prakash, Saurabh",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Strong Planet Candidate — NOT statistically validated. TRICERATOPS FPP = 0.0397, NFPP = 0.0254. Both exceed the validation thresholds (FPP < 0.015, NFPP < 0.001). Independent recovery of TIC 309149950.01, reported by Marc Faschian on ExoFOP on 11 December 2026. In sectors unseen by this hunt, QLP gives 1,330 ± 93 ppm. Custom TESSCut photometry includes an anomalous S95 event at BTJD 3901.308 (4,579 ± 476 ppm). With all events the unseen pixel depth is 1,317 ± 80 ppm (16.4σ), the difference-image centroid (east, north) is (+1.1″, +4.7″) = 3.2σ and joint Rp is 3.34 ± 0.21 R⊕. Excluding that event gives 1,210 ± 81 ppm (14.9σ), (-1.4″, +0.5″) = 1.7σ and Rp = 3.31 ± 0.21 R⊕. High-resolution transit imaging is required to distinguish the target from 5 capable Gaia neighbors within 30″. 42 quiet Gaia DR4 RV epochs give K = 0.50 ± 0.41 km/s, DR4 RUWE = 0.99. Reduced photometry, Gaia velocities, model diagnostics and 2027 forecasts by Saurabh Prakash (Independent Researcher, GitHub @lightninGod100).",
+  "upload_type": "dataset",
+  "keywords": [
+    "TESS",
+    "Gaia",
+    "transit photometry",
+    "exoplanet candidate",
+    "TIC 309149950"
+  ]
+}
