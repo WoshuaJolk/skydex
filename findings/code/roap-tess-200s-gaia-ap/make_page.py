@@ -87,6 +87,13 @@ Period, amplitude and p are for the strongest frequency. p is the chance of so h
 - {nm(233273543)} failed its prediction test: 84.34 per day is absent from three unused sectors (p = {pt(233273543):.2f}).
 - {", ".join(nm(t) for t in OUT if t != 233273543)}: a neighbouring star fits the signal's position as well or better. The 132.95 per day signal of {nm(358406226)} did pass its prediction test (p = {e(pt(358406226))}).
 
+## Follow-up by others
+Owen Colegrove (@emrgnt-cmplxty) [found the signal of BD+30 4868 again](https://skydex.org/przybylski-pattern-stars-that-flicker) in the same TESS data (29 December 2026) and credits its discovery to this entry. We had set the star aside because of its position. Colegrove's test, with two frequencies in two sectors, puts the signal on the star and not on the faint neighbour; a second, simpler test there could not tell. We have not repeated either, so BD+30 4868 stays outside our seven, but it is a better candidate than we thought.
+
+TYC 9274-1775-1, one of our seven, has nearly the same frequency (132.30 per day against 132.28), which could mean a fault of the camera. The two stars were observed in different sectors, and Colegrove finds no excess at the two rates of BD+30 4868 in 262 ordinary stars.
+
+CD-27 15294 (TYC 6932-1079-1), in which we found no rapid pulsation, is one of [60 stars](https://skydex.org/sixty-stars-pattern-przybylskis-star) whose Gaia spectra show the pattern of Przybylski's Star, by the same author. The results above are unchanged and use our data only.
+
 ## Prior work
 No earlier report of rapid pulsation in {sim}VSX, the full texts of {len(RS["full_texts_read"])} roAp papers (listed in details.md), VizieR catalogues of peculiar stars, arXiv metadata, the Zenodo magnetic-star lists (by position), or Skydex with its open PRs (2026-12-20).{unr} Searches of Zenodo and GitHub by name were weak: the Zenodo control search also found nothing. VSX lists {nm(386748723)} as {VX["386748723"]["vsx_type"]}, copied from Gaia DR3's mixed class; that is not a report of rapid pulsation. Rolo et al. (2026, arXiv 2604.19255) searched the LAMOST Ap stars of Hümmerich et al. (2020) and Shi et al. (2020) in the same 200-second images and named four new roAp stars. Their full text names {"none of these seven" if not any(any(v.values()) for v in RS["stars"].values()) else "some of these seven"} and gives no target list. Our selection removed the Hümmerich stars; we did not check Shi et al. (2020). This search extends our entry roap-tess-200s-renson; other Skydex entries on roAp stars are credited in details.md.
 
