@@ -2,8 +2,8 @@
 id: gaia-dr4-at2017kjq-microlensing
 name: "AT 2017kjq (DR4-BH-5944): Archival Gaia DR4 Mass-Gap Microlensing Candidate"
 short_description: "Archival Gaia DR4 microlensing event AT 2017kjq (t_E=239 d, f_s,G=0.994, theta_E=1.64 mas)"
-claim: "We report the archival WIS-TNS registration (Report No. 338322) and multi-archive vetting of AT 2017kjq (DR4-BH-5944; Gaia DR4 5944287514233111296), a previously unalerted long-timescale gravitational microlensing candidate from gaiadr4.vari_microlensing. Across 70 clean G-band epochs (2014-2019), AT 2017kjq brightens symmetrically and achromatically by Delta G=0.55 mag (Delta[BP-RP]=+0.060 mag; t_E=238.98 +/- 18.20 d, f_s,G=0.994 +/- 0.101, theta_E=1.637 +/- 0.759 mas at 2.16 sigma, 0% multipeak/blended flags). Pairing theta_E with |pi_E|=0.0827 +/- 0.0434 gives a formal mass-gap point estimate M_L=2.43 M_sun, with a wide true joint uncertainty (~52% fractional error in pi_E). No outburst spectrum exists."
-claim_type: new discovery
+claim: "We report the archival WIS-TNS registration (Report No. 338322) and multi-archive vetting of AT 2017kjq (DR4-BH-5944; Gaia DR4 5944287514233111296), a long-timescale gravitational microlensing event in gaiadr4.vari_microlensing that Mroz et al. (2020) had already published as OGLE GD1112.22.37868. Across 70 clean G-band epochs (2014-2019), AT 2017kjq brightens symmetrically and achromatically by Delta G=0.55 mag (Delta[BP-RP]=+0.060 mag; t_E=238.98 +/- 18.20 d, f_s,G=0.994 +/- 0.101, theta_E=1.637 +/- 0.759 mas at 2.16 sigma, 0% multipeak/blended flags). Pairing theta_E with |pi_E|=0.0827 +/- 0.0434 gives a formal mass-gap point estimate M_L=2.43 M_sun, with a wide true joint uncertainty (~52% fractional error in pi_E). No outburst spectrum exists."
+claim_type: recovery
 status: candidate
 kind: microlensing-candidate
 uat:
@@ -21,6 +21,7 @@ identifiers:
   - "AT 2017kjq"
   - "DR4-BH-5944"
   - "Gaia DR4 5944287514233111296"
+  - "OGLE GD1112.22.37868"
 reported_to: "WIS-TNS (Report No. 338322; AstroNote 2026-398)"
 reproduce:
   data: "findings/code/gaia-dr4-at2017kjq-microlensing/at2017kjq_g_epochs.csv"
@@ -172,7 +173,9 @@ viewer_data:
           - [58780.00, 18.438]
 ---
 
-We document the archival registration and multi-archive vetting of **[AT 2017kjq](https://www.wis-tns.org/object/2017kjq)** (DR4-BH-5944; Gaia DR4 `5944287514233111296`; TNS Report No. 338322; [AstroNote 2026-398](https://www.wis-tns.org/astronotes/astronote/2026-398); Zenodo DOI [10.5281/zenodo.25458639](https://doi.org/10.5281/zenodo.25458639)), a previously unalerted long-timescale gravitational microlensing candidate from a 97-object audit of `gaiadr4.vari_microlensing`.
+We document the archival registration and multi-archive vetting of **[AT 2017kjq](https://www.wis-tns.org/object/2017kjq)** (DR4-BH-5944; Gaia DR4 `5944287514233111296`; TNS Report No. 338322; [AstroNote 2026-398](https://www.wis-tns.org/astronotes/astronote/2026-398); Zenodo DOI [10.5281/zenodo.25458639](https://doi.org/10.5281/zenodo.25458639)), a long-timescale gravitational microlensing event recovered in a 97-object audit of `gaiadr4.vari_microlensing`.
+
+**Correction (30 December 2026).** This event was discovered by [Mroz et al. (2020)](https://doi.org/10.3847/1538-4365/ab9366) as OGLE GD1112.22.37868, 0.13 arcsec from the Gaia position. Credit for the microlensing discovery is theirs. Hendrik (@Ginandstocks) pointed this out in a [follow-up](https://github.com/WoshuaJolk/skydex/pull/5175). What this entry adds is the Gaia DR4 photometry, astrometry and parallax.
 
 ## Verified Gaia DR4 Parameters
 
@@ -185,8 +188,9 @@ We document the archival registration and multi-archive vetting of **[AT 2017kjq
 
 ## Caveats and Follow-Up
 
-1. The astrometric Einstein-radius detection is marginal (`2.16 sigma`).
-2. Because `|pi_E|` carries ~52% fractional uncertainty, the true joint uncertainty on the formal mass-gap point estimate `M_L = 2.43 M_sun` is substantially wider than `+/- 1.70 M_sun`.
-3. Zero matches appear within 15 arcsec in VSX, eRASS1, SIMBAD, or prior WIS-TNS reports (checked to 30 arcsec), and no outburst spectrum exists. A faint main-sequence lens behind heavy Galactic dust cannot be excluded without high-resolution post-peak near-infrared imaging (AO/HST/JWST) and Gaia DR5 astrometry.
+1. The published OGLE `I`-band fit prefers a blended source (`f_s = 0.31 +0.20/-0.11`, `t_E = 407 +127/-92 d`), unlike Gaia's `f_s,G = 0.994 +/- 0.101` and `t_E = 239 d`. An unblended fit describes the OGLE data nearly as well, so the blending and timescale remain uncertain, and with them the lens interpretation.
+2. The astrometric Einstein-radius detection is marginal (`2.16 sigma`).
+3. Because `|pi_E|` carries ~52% fractional uncertainty, the true joint uncertainty on the formal mass-gap point estimate `M_L = 2.43 M_sun` is substantially wider than `+/- 1.70 M_sun`.
+4. Our original search found no match within 15 arcsec in VSX, eRASS1 or SIMBAD, or in prior WIS-TNS reports (checked to 30 arcsec), and missed the OGLE event. No outburst spectrum exists. A faint main-sequence lens behind heavy Galactic dust cannot be excluded without high-resolution post-peak near-infrared imaging (AO/HST/JWST) and Gaia DR5 astrometry.
 
 For context, the same audit recovered benchmark [AT 2018etg](https://www.wis-tns.org/object/2018etg) (Gaia18cbf) and reconciled DR4-BH-5867 (`5867828613838081408`) with the earlier GaiaAlerts report [AT 2019tcj](https://www.wis-tns.org/object/2019tcj) (Gaia19ere, `0.018 arcsec` offset).
