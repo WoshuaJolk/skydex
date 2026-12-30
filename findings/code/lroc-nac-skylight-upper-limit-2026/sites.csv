@@ -1,0 +1,15 @@
+site,dtm,channel,row,column,latitude_deg,east_deg,score,diameter_m,depth_m,drop_ratio,svf,wall_fraction,rim_good_pct,floor_bad_pct,center_code,atlas_id,nearest_atlas,distance_m,review
+mariuspit01,MARIUSPIT01,B,7260,1650,14.091912,303.230029,2.9559,56.9,15.78,0.184,0.6705,1.0,95.74,26.74,0,1,Marius Hills Pit,7.5,Known pit
+tranqpit1,TRANQPIT1,B,8004,1610,8.335523,33.221895,3.1795,113.5,127.03,0.1445,0.6152,0.9375,94.81,10.93,0,3,Mare Tranquillitatis Pit,3.2,Known pit
+ingeniipit,INGENIIPIT,B,6626,2072,-35.949425,166.055702,62.2889,94.2,87.84,0.8629,0.2424,1.0,89.8,13.22,14,6,Mare Ingenii Pit,4.9,Known pit
+reiner-2m-01,REINER_2M,A,9184,771,7.218365,301.175720,3.167,128.0,30.14,0.2354,0.616,1.0,97.26,36.11,13,2,West Marius Hills Pit,192995.7,Impact bowl
+sulpicius-01,SULPICIUS,A,10272,1410,19.840387,10.298718,2.9283,128.0,30.0,0.2343,0.63,1.0,94.61,38.3,14,42,Aristillus 4,484974.0,Impact bowl
+ingeniipit-01,INGENIIPIT,A,4677,2056,-35.820877,166.054397,2.0513,12.0,3.61,0.3004,0.4331,1.0,96.0,23.81,12,6,Mare Ingenii Pit,3897.4,Likely stereo spike
+ingeniipit-02,INGENIIPIT,A,5403,689,-35.868761,165.942952,2.0456,12.0,3.81,0.3171,0.458,1.0,93.0,42.86,13,6,Mare Ingenii Pit,3697.9,Likely stereo spike
+ingeniipit-03,INGENIIPIT,A,1302,2858,-35.598276,166.119781,1.7699,12.0,3.74,0.312,0.5125,1.0,95.0,33.33,12,6,Mare Ingenii Pit,10762.6,Likely stereo spike
+apollo17-2m-01,APOLLO17_2M,A,6034,4181,20.376475,30.584085,1.486,18.0,4.59,0.2552,0.5092,1.0,96.31,35.56,13,3,Mare Tranquillitatis Pit,373220.0,Impact bowl
+rumkerdome1-01,RUMKERDOME1,A,5706,2110,41.553621,301.120117,1.4461,40.0,9.36,0.2339,0.6152,1.0,92.33,40.44,14,10,North Procellarum 1 Pit,364745.1,Impact bowl
+veto-mariuspit01-01,MARIUSPIT01,A,9180,665,13.838642,303.096119,2.6736,24.0,7.66,0.3192,0.5077,1.0,40.0,76.19,14,1,Marius Hills Pit,8624.5,Veto sample
+veto-ingeniipit-01,INGENIIPIT,A,9655,1425,-36.149205,166.002955,2.7796,12.0,4.38,0.3652,0.3795,1.0,92.0,80.95,13,6,Mare Ingenii Pit,6196.2,Veto sample
+veto-marius-01,MARIUS,A,13971,202,13.274951,303.877389,2.3013,40.0,10.68,0.2669,0.5608,1.0,57.67,46.22,12,1,Marius Hills Pit,31261.8,Veto sample
+veto-inacalder2m-01,INACALDER2M,A,13867,1394,18.171178,5.322237,2.7273,40.0,10.69,0.2672,0.4638,1.0,62.93,78.67,3,42,Aristillus 4,479721.5,Veto sample

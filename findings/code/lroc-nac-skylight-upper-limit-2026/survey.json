@@ -1,0 +1,80 @@
+{
+  "valid_pixels": 1054341118,
+  "area_km2": 4554.77,
+  "dtm_count": 18,
+  "atlas_size": 278,
+  "atlas_radius_m": 250,
+  "moon_radius_m": 1737400,
+  "control_conf_histograms": {
+    "MARIUSPIT01": {
+      "0": 13616756,
+      "3": 1099874,
+      "10": 15752,
+      "11": 202206,
+      "12": 1674304,
+      "13": 9165840,
+      "14": 15959319,
+      "15": 48
+    },
+    "TRANQPIT1": {
+      "0": 2949188,
+      "3": 1931781,
+      "4": 25,
+      "10": 2776022,
+      "11": 6491047,
+      "12": 9574215,
+      "13": 8304701,
+      "14": 2101031,
+      "15": 326
+    },
+    "INGENIIPIT": {
+      "0": 9162590,
+      "3": 2677643,
+      "10": 1783803,
+      "11": 5218520,
+      "12": 11106082,
+      "13": 16324622,
+      "14": 9201645,
+      "15": 60
+    }
+  },
+  "control_names": {
+    "MARIUSPIT01": "Marius Hills Pit",
+    "TRANQPIT1": "Mare Tranquillitatis Pit",
+    "INGENIIPIT": "Mare Ingenii Pit"
+  },
+  "calibration": {
+    "n_synth_steep_pits": 100,
+    "n_synth_bowl_craters": 100,
+    "n_real_mare_bowls": 200,
+    "auroc_pit_score_vs_synth_bowls": 0.9974,
+    "auroc_pit_score_vs_real_bowls": 0.99795,
+    "frozen_cuts": {
+      "pit_score_min": 1.4,
+      "pit_dd_ratio_min": 0.23,
+      "svf_max": 0.72,
+      "pit_wall_frac_min": 0.875,
+      "pit_depth_min_m": 3.5,
+      "rim_good_frac_min": 0.85,
+      "rim_nodata_frac_max": 0.02,
+      "rim_bad_frac_max": 0.1,
+      "floor_bad_frac_max": 0.45
+    },
+    "synth_pit_recall_at_frozen": 1.0,
+    "synth_bowl_fpr_at_frozen": 0.19,
+    "recall_by_diam": {
+      "10-13m": {
+        "n": 25,
+        "recall": 1.0
+      },
+      "13-16m": {
+        "n": 29,
+        "recall": 1.0
+      },
+      "16-20m": {
+        "n": 46,
+        "recall": 1.0
+      }
+    }
+  }
+}
