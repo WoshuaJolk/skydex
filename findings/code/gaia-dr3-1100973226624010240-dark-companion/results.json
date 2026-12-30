@@ -1,0 +1,235 @@
+{
+  "finding_id": "gaia-dr3-1100973226624010240-dark-companion",
+  "author": "Samuel De Queiroz (@seryn33)",
+  "orcid": "0009-0003-7113-7784",
+  "date": "2026-12-20",
+  "campaign": "Gaia DR3 x DESI DR1 / Multi-band SED & ZTF Dark Companion Hunt",
+  "totals_scanned": {
+    "gaia_channel_a1_sb1": 2693,
+    "gaia_channel_a2_orbital_high_amrf": 954,
+    "clean_shortlist_vetted_ads_simbad_vizier": 55,
+    "known_in_ads_fulltext": 19,
+    "unpublished_zero_ads": 36,
+    "deep_vetted_finalists": 14,
+    "rejected_eclipsing_or_contradictory": 4,
+    "silver_strong_or_silver_candidates": 6
+  },
+  "target": {
+    "gaia_dr3_source_id": "1100973226624010240",
+    "aliases": [
+      "TIC 55646581",
+      "2MASS J06441373+6514023"
+    ],
+    "ra_deg": 101.0572572361213,
+    "dec_deg": 65.23402934156115,
+    "gal_b_deg": 23.72330095891862,
+    "phot_g_mean_mag": 14.701392,
+    "mg_abs": 6.769874888148288,
+    "bp_rp": 1.1849747,
+    "ruwe": 16.02388,
+    "significance": 25.194508,
+    "goodness_of_fit": -0.5247452,
+    "m1_msun": 0.6876150134222054,
+    "distance_pc": 385.74779933680713,
+    "gaia_nss_thiele_innes_mas": {
+      "A": 0.03894687597770691,
+      "B": 6.073180193748137,
+      "F": 2.049036209562979,
+      "G": -0.6226089264843379,
+      "period_error_d": 125.3871,
+      "eccentricity_error": 0.023954641
+    }
+  },
+  "dynamical": {
+    "n_solutions": 1,
+    "solutions": [
+      "Orbital"
+    ],
+    "primary_nss": "Orbital",
+    "plx_used": 2.5923673491313224,
+    "plx_err": 0.032514203,
+    "P": 1804.5285738102152,
+    "e": 0.6615673065833678,
+    "a0_mas": 6.116468510737599,
+    "a0_err": 0.2340269224133329,
+    "inc_deg": 109.47408845597724,
+    "inc_err": 1.524330633196099,
+    "amrf": 0.9235032758488586,
+    "amrf_err": 0.06829582975303784,
+    "m2_dark": 1.272754268345409,
+    "m2_dark_err": 0.15534586002704368
+  },
+  "sed": {
+    "n_bands": 9,
+    "bands": [
+      "Gaia_BP",
+      "Gaia_G",
+      "Gaia_RP",
+      "2MASS_J",
+      "2MASS_H",
+      "2MASS_K",
+      "WISE_W1",
+      "WISE_W2",
+      "WISE_W3"
+    ],
+    "obs_lams": [
+      5035.7,
+      5822.4,
+      7619.9,
+      12350,
+      16620,
+      21590,
+      33526,
+      46028,
+      115608
+    ],
+    "obs_flams": [
+      3.362403444346931e-15,
+      3.29141927934808e-15,
+      3.021476947745076e-15,
+      1.5658290193777463e-15,
+      9.050622345026143e-16,
+      3.710596828245165e-16,
+      7.648095525264743e-17,
+      2.1949031712440145e-17,
+      6.006861184398976e-19
+    ],
+    "obs_ferrs": [
+      1.3849703699184265e-16,
+      1.355732068541447e-16,
+      1.244543111878494e-16,
+      6.727433996427036e-17,
+      3.976859380340171e-17,
+      1.5769112888220112e-17,
+      3.285930788601322e-18,
+      9.430190672389293e-19,
+      2.747525977734357e-19
+    ],
+    "h0": {
+      "T1": 4852.573661348395,
+      "R1": 0.6081441733249029,
+      "Av": 0.2753523293089496,
+      "chi2": 51.25867751600034,
+      "bic": 57.850351248009,
+      "pred": [
+        3.086684378085615e-15,
+        3.5328887552324875e-15,
+        3.2668575228778968e-15,
+        1.5270340268229605e-15,
+        7.171852022096851e-16,
+        3.320632511887568e-16,
+        7.741181795945487e-17,
+        2.5072016045727973e-17,
+        7.790579614414187e-19
+      ]
+    },
+    "h1_ms2": {
+      "T1": 2800.0000027257706,
+      "R1": 0.9385324604890826,
+      "Av": 3.4811851517125474,
+      "chi2": 80530.70188354178,
+      "bic": 80537.29355727379,
+      "pred": [
+        2.8046496708370863e-15,
+        5.469773335548442e-15,
+        7.0077042071944145e-15,
+        6.9321963660310065e-15,
+        3.8905592447131915e-15,
+        2.1431549931678907e-15,
+        5.655197296087725e-16,
+        1.907901296359839e-16,
+        6.072859577881404e-18
+      ],
+      "delta_chi2": 80479.44320602578,
+      "flux_ratio_G": 18.218895362855935
+    },
+    "h2_triple": {
+      "T1": 2800.0001465514833,
+      "R1": 0.10000000186040074,
+      "Av": 0.19868948009733822,
+      "chi2": 826.1301026586895,
+      "bic": 832.7217763906981,
+      "pred": [
+        2.3556523798782672e-15,
+        3.055453639773056e-15,
+        3.440718411141001e-15,
+        2.0092037272950868e-15,
+        1.029000959126941e-15,
+        5.01911089304967e-16,
+        1.2406742279033962e-16,
+        4.1275783499853585e-17,
+        1.335744849763676e-18
+      ],
+      "delta_chi2": 774.8714251426891,
+      "flux_ratio_G": 0.814642523160899
+    },
+    "uv_excess": {
+      "GALEX_FUV": {
+        "mag": 21.8057,
+        "err": 0.4002,
+        "obs_flam": 8.836779012998886e-17,
+        "pred_flam": 1.0838175313087899e-18,
+        "obs_over_pred": 81.5338261074982,
+        "sigma": 2.666424091223281
+      },
+      "GALEX_NUV": {
+        "mag": 20.9823,
+        "err": 0.2104,
+        "obs_flam": 8.540168400869522e-17,
+        "pred_flam": 8.120244375214309e-17,
+        "obs_over_pred": 1.0517132251508294,
+        "sigma": 0.24927169501155258
+      }
+    }
+  },
+  "ztf": {
+    "n_pts": 1066,
+    "bands": {
+      "zg": {
+        "n": 510,
+        "med_mag": 15.383616,
+        "std_mag": 0.01439435262705325,
+        "med_err": 0.011517714750000001,
+        "ptp_98_02": 0.06021243200000015,
+        "max_dip": 0.07011740000000088
+      },
+      "zr": {
+        "n": 556,
+        "med_mag": 14.5933256,
+        "std_mag": 0.013391495620175185,
+        "med_err": 0.01037858895,
+        "ptp_98_02": 0.05463921000000127,
+        "max_dip": 0.05700970000000005
+      }
+    }
+  },
+  "flags": [
+    "VSX:Gaia DR3 1100973226624010240 Type=ROT P="
+  ],
+  "neighbors_5as": [],
+  "novelty_receipt": {
+    "ads_fulltext_hits": 0,
+    "vizier_compact_binary_hits": 0,
+    "skydex_origin_and_upstream_hits": 0,
+    "queries_checked": [
+      "1100973226624010240",
+      "TIC 55646581",
+      "2MASS J06441373+6514023",
+      "J064414"
+    ]
+  },
+  "verdict": {
+    "grade": "SILVER_STRONG (GOLD_CANDIDATE_PENDING_P_CONFIRMATION)",
+    "type_hypothesis": "Ultra-massive white dwarf (1.27 +/- 0.16 Msun, T_WD ~ 18,500 K matching 81.5x GALEX FUV excess) or dormant NS",
+    "key_strengths": [
+      "AMRF = 0.924 +/- 0.068 (> single-MS limit 0.58 and > hierarchical-triple limit 0.78)",
+      "SED crushes single MS companion (dchi2 = +80,479) AND hierarchical triple 2x0.64 Msun (dchi2 = +774.9, 27.8 sigma)",
+      "GALEX FUV = 21.81 (81.5x above K dwarf photosphere) matches a 1.27 Msun, T ~ 18,500 K WD at d = 386 pc",
+      "0 ADS hits (Gaia/TIC/2MASS), 0 VizieR compact-binary hits, 0 Skydex hits; 1066 ZTF epochs flat (std = 0.014 mag)"
+    ],
+    "caveats": [
+      "Orbital period P = 1804.5 +/- 125.4 d is 1.74x the Gaia DR3 1038-day baseline (requires RV follow-up / Gaia DR4 to confirm P and e=0.66)",
+      "GALEX FUV detection is 2.7 sigma above K-dwarf photosphere; chromospheric activity (VSX ROT flag) must be ruled out by UV/optical spectroscopy"
+    ]
+  }
+}
