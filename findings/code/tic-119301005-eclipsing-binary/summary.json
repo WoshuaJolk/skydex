@@ -1,0 +1,29 @@
+{
+  "object": "TIC 119301005",
+  "alt_name": "UCAC4 394-016428",
+  "tic": 119301005,
+  "gaia_dr3": "2954081396710806400",
+  "ra_deg": 100.499625,
+  "dec_deg": -11.331529,
+  "period_d": 8.2961961,
+  "period_err_d": 3.6e-06,
+  "t0_bjd_tdb": 2460304.65969,
+  "t0_err_d": 0.00036,
+  "primary_depth_frac": 0.0665,
+  "secondary_depth_frac": 0.0439,
+  "secondary_phase": 0.50005,
+  "duration_d": 0.62,
+  "sectors": [
+    6,
+    33,
+    87,
+    110
+  ],
+  "gaia_nss_model": "SB1",
+  "gaia_nss_period_d": 8.29593,
+  "background_contaminant": "ASASSN-V J064203.10-111918.5 (P = 1.22 d, off-target)",
+  "novelty_checked_utc": "2026-12-20",
+  "vsx_hits": 0,
+  "ads_eb_hits": 0,
+  "skydex_hits": 0
+}
