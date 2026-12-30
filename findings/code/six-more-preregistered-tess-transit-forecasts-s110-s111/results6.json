@@ -1,0 +1,268 @@
+{
+ "TIC 65973133": {
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 1769.5,
+  "err_ppm": 305.6,
+  "null_robust_sd_ppm": 509.4,
+  "snr_vs_null": 3.47,
+  "expected_ppm": 1704,
+  "expected_snr": 3.34,
+  "fap": 0.0195,
+  "per_transit": [
+   [
+    4349.5457,
+    2379.9,
+    475.3
+   ],
+   [
+    4366.3714,
+    1775.8,
+    479.6
+   ],
+   [
+    4383.197,
+    354.5,
+    719.9
+   ]
+  ],
+  "peak_shift_min": -2.7,
+  "peak_shift_err_min": 31.0,
+  "sectors": [
+   110,
+   111
+  ],
+  "T14_h": 3.36,
+  "depth_minus_expected_sigma": 0.13,
+  "verdict": "weak dip"
+ },
+ "TIC 66979777": {
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 1545.6,
+  "err_ppm": 384.2,
+  "null_robust_sd_ppm": 650.0,
+  "snr_vs_null": 2.38,
+  "expected_ppm": 2376,
+  "expected_snr": 3.66,
+  "fap": 0.0295,
+  "per_transit": [
+   [
+    4345.8872,
+    2201.5,
+    848.1
+   ],
+   [
+    4357.7913,
+    2621.9,
+    674.4
+   ],
+   [
+    4369.6953,
+    516.9,
+    560.2
+   ]
+  ],
+  "sectors": [
+   110
+  ],
+  "T14_h": 1.56,
+  "depth_minus_expected_sigma": -1.28,
+  "verdict": "undecided"
+ },
+ "TIC 49773023": {
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 924.8,
+  "err_ppm": 298.7,
+  "null_robust_sd_ppm": 580.6,
+  "snr_vs_null": 1.59,
+  "expected_ppm": 1432,
+  "expected_snr": 2.47,
+  "fap": 0.0825,
+  "per_transit": [
+   [
+    4346.9116,
+    419.7,
+    576.0
+   ],
+   [
+    4357.0132,
+    435.1,
+    486.9
+   ],
+   [
+    4367.1149,
+    1827.4,
+    501.6
+   ]
+  ],
+  "sectors": [
+   110
+  ],
+  "T14_h": 2.56,
+  "depth_minus_expected_sigma": -0.87,
+  "verdict": "undecided"
+ },
+ "TIC 50099421": {
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 532.1,
+  "err_ppm": 210.5,
+  "null_robust_sd_ppm": 293.1,
+  "snr_vs_null": 1.82,
+  "expected_ppm": 889.0,
+  "expected_snr": 3.03,
+  "fap": 0.0695,
+  "per_transit": [
+   [
+    4354.4482,
+    632.1,
+    305.3
+   ],
+   [
+    4359.9856,
+    12409.7,
+    3634.3
+   ],
+   [
+    4365.5231,
+    364.4,
+    291.6
+   ]
+  ],
+  "verdict": "neither (author rule): undecided",
+  "rule": "confirmed if SNR >= 5 and depth within 2 sigma of 889 ppm; refuted if the data reach the expected sensitivity and SNR < 2"
+ },
+ "TIC 458191673": {
+  "n_transits_with_data": 7,
+  "of": 8,
+  "depth_ppm": 735.9,
+  "err_ppm": 111.0,
+  "null_robust_sd_ppm": 185.9,
+  "snr_vs_null": 3.96,
+  "expected_ppm": 802.0,
+  "expected_snr": 4.31,
+  "fap": 0.0005,
+  "per_transit": [
+   [
+    4370.6908,
+    null,
+    null
+   ],
+   [
+    4373.2615,
+    565.5,
+    331.5
+   ],
+   [
+    4375.8322,
+    908.4,
+    289.0
+   ],
+   [
+    4378.4029,
+    1153.6,
+    219.3
+   ],
+   [
+    4380.9736,
+    648.3,
+    301.6
+   ],
+   [
+    4383.5443,
+    487.1,
+    343.7
+   ],
+   [
+    4386.115,
+    594.5,
+    274.4
+   ],
+   [
+    4388.6856,
+    89.0,
+    390.0
+   ]
+  ],
+  "peak_shift_min": -8.1,
+  "peak_shift_err_min": 6.0,
+  "verdict": "RECURS (author rule, S111 only)",
+  "interim": true,
+  "rule": "RECURS if depth >= 3 sigma (empirical error), scan peak within T14/2 + 3 sigma_t, depth within 2 sigma of 802 ppm; NOT SEEN if < 1 sigma while 802 ppm would give >= 3 sigma; combined Sectors 111-113"
+ },
+ "TOI-6284 S110 2-min": {
+  "n_transits_with_data": 1,
+  "of": 3,
+  "depth_ppm": 531.4,
+  "err_ppm": 133.7,
+  "null_robust_sd_ppm": 193.3,
+  "snr_vs_null": 2.75,
+  "expected_ppm": 401.2,
+  "expected_snr": 2.08,
+  "fap": 0.0075,
+  "per_transit": [
+   [
+    4351.9508,
+    531.4,
+    133.7
+   ],
+   [
+    4359.3002,
+    null,
+    null
+   ],
+   [
+    4366.6495,
+    null,
+    null
+   ]
+  ]
+ },
+ "TOI-6284 S111 FFI": {
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 270.6,
+  "err_ppm": 102.0,
+  "null_robust_sd_ppm": 181.2,
+  "snr_vs_null": 1.49,
+  "expected_ppm": 401.2,
+  "expected_snr": 2.21,
+  "fap": 0.044,
+  "per_transit": [
+   [
+    4373.9988,
+    177.6,
+    189.1
+   ],
+   [
+    4381.3481,
+    280.6,
+    158.7
+   ],
+   [
+    4388.6974,
+    348.0,
+    187.6
+   ]
+  ]
+ },
+ "TOI-6284 combined S110+S111 (interim)": {
+  "n_transits": 4,
+  "depth_ppm": 392.6,
+  "err_ppm": 132.2,
+  "snr": 2.97,
+  "predicted_k2_ppm": 401.2,
+  "predicted_mid_ppm": 528.4,
+  "depth_over_k2": 0.98,
+  "odd_even_S110": [
+   null,
+   null,
+   531.4,
+   133.7
+  ],
+  "fail_condition_met": false,
+  "note": "Box mean depth over T14 compared with (Rp/R*)^2; the author compares a limb-darkened model scale with 528 ppm at mid-transit. Official run after Sector 113."
+ }
+}
