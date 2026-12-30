@@ -12,7 +12,7 @@ discoverer: "Philip Youssef (@phyous)"
 discovered_date: "2026-12-29"
 equation:
   latex: 'F(e)=P(e^2)+(1-e^2)^{3/2}Q(e^2)'
-  params: 'e = orbital eccentricity · P and Q have degrees 6 and 4'
+  params: 'e = orbital eccentricity · deg(P) = 6, deg(Q) = 4'
   baseline: 'Signed coefficient of q⁹v¹⁹ in the angular momentum flux bracket'
 summary_rows:
   - label: Published series
