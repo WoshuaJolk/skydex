@@ -1,0 +1,48 @@
+{
+ "positions": 944332,
+ "computed": 934806,
+ "off": 28164,
+ "asteroids": 67869,
+ "cases": {
+  "several asteroids": [
+   102,
+   505
+  ],
+  "Odessa 1947": [
+   43,
+   106
+  ],
+  "plate log": [
+   29,
+   47
+  ],
+  "published twice": [
+   24,
+   27
+  ],
+  "other asteroid at the right time": [
+   20,
+   28
+  ],
+  "whole hours": [
+   125,
+   177
+  ],
+  "whole day": [
+   17,
+   18
+  ]
+ },
+ "left_out": {
+  "several asteroids: contradicted": 33,
+  "several asteroids: busy night": 1,
+  "Odessa 1947: positions that don't fit three hours earlier": 22,
+  "Odessa 1947: positions, contradicted": 3,
+  "plate log: contradicted": 1,
+  "other asteroid at the right time: contradicted": 11,
+  "whole hours: contradicted": 10,
+  "whole day: contradicted": 1,
+  "whole hours: in daylight": 1,
+  "whole hours: too faint": 1
+ }
+}
