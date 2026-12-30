@@ -1,0 +1,132 @@
+{
+ "TIC 143901397 S110 r<=1.5": {
+  "n": 8,
+  "depth": 86.9,
+  "err": 61.3,
+  "null_rsd": 69.7,
+  "snr_null": 1.25,
+  "peak_shift_min": [
+   -45.6,
+   16.0
+  ]
+ },
+ "TIC 143901397 S111 r<=1.5": {
+  "n": 6,
+  "depth": 109.8,
+  "err": 36.6,
+  "null_rsd": 60.0,
+  "snr_null": 1.83,
+  "peak_shift_min": [
+   48.3,
+   13.8
+  ]
+ },
+ "TIC 143901397 S110 r<=2.5": {
+  "n": 8,
+  "depth": 131.9,
+  "err": 29.0,
+  "null_rsd": 38.3,
+  "snr_null": 3.45,
+  "peak_shift_min": [
+   -21.0,
+   23.6
+  ]
+ },
+ "TIC 143901397 S111 r<=2.5": {
+  "n": 6,
+  "depth": 144.9,
+  "err": 25.9,
+  "null_rsd": 47.6,
+  "snr_null": 3.05,
+  "peak_shift_min": [
+   31.0,
+   11.3
+  ]
+ },
+ "TIC 143901397 S110 r<=3.5": {
+  "n": 8,
+  "depth": 145.0,
+  "err": 29.4,
+  "null_rsd": 51.8,
+  "snr_null": 2.8,
+  "peak_shift_min": [
+   -19.9,
+   29.2
+  ]
+ },
+ "TIC 143901397 S111 r<=3.5": {
+  "n": 6,
+  "depth": 156.9,
+  "err": 28.7,
+  "null_rsd": 55.8,
+  "snr_null": 2.81,
+  "peak_shift_min": [
+   28.1,
+   10.3
+  ]
+ },
+ "TIC 152439533 S110 r<=1.0": {
+  "n": 3,
+  "depth": 1519.2,
+  "err": 312.1,
+  "null_rsd": 503.6,
+  "snr_null": 3.02,
+  "expected": "1508"
+ },
+ "TIC 152439533 S110 r<=1.5": {
+  "n": 3,
+  "depth": 1130.4,
+  "err": 301.7,
+  "null_rsd": 434.1,
+  "snr_null": 2.6,
+  "expected": "1508"
+ },
+ "TIC 152439533 S110 r<=2.0": {
+  "n": 3,
+  "depth": 1139.8,
+  "err": 333.7,
+  "null_rsd": 413.7,
+  "snr_null": 2.75,
+  "expected": "1508"
+ },
+ "TIC 152439533 S110 r<=2.5": {
+  "n": 3,
+  "depth": 1293.3,
+  "err": 384.0,
+  "null_rsd": 522.4,
+  "snr_null": 2.48,
+  "expected": "1508"
+ },
+ "TIC 97797589 S110 r<=1.0": {
+  "n": 1,
+  "depth": 1023.4,
+  "err": 631.9,
+  "null_rsd": 776.6,
+  "snr_null": 1.32,
+  "expected": "1481"
+ },
+ "TIC 97797589 S110 r<=1.5": {
+  "n": 1,
+  "depth": 1478.0,
+  "err": 616.3,
+  "null_rsd": 848.5,
+  "snr_null": 1.74,
+  "expected": "1481"
+ },
+ "TIC 97797589 S110 r<=2.0": {
+  "n": 1,
+  "depth": 1322.1,
+  "err": 700.7,
+  "null_rsd": 931.5,
+  "snr_null": 1.42,
+  "expected": "1481"
+ },
+ "TIC 97797589 S110 r<=2.5": {
+  "n": 1,
+  "depth": 993.4,
+  "err": 946.4,
+  "null_rsd": 1120.3,
+  "snr_null": 0.89,
+  "expected": "1481"
+ }
+}

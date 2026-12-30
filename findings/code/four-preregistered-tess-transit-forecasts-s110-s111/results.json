@@ -1,0 +1,334 @@
+{
+ "TIC 143901397 S111 (aperture r<=1.5 px)": {
+  "expected_ppm": 163.7,
+  "n_transits_with_data": 6,
+  "depth_at_prediction_ppm": 109.8,
+  "err_ppm": 36.6,
+  "best_offset_min": 22.0,
+  "depth_at_best_ppm": 138.2,
+  "snr_at_best": 3.76,
+  "window_min": 89,
+  "sigma_compare_ppm": 44.2,
+  "null_p99_9_ppm": 179.5,
+  "null_robust_sd_ppm": 63.3,
+  "peak_shift_min": [
+   48.3,
+   13.8
+  ],
+  "odd_ppm": [
+   108.5,
+   56.6
+  ],
+  "even_ppm": [
+   110.7,
+   48.1
+  ],
+  "half_phase_ppm": [
+   -40.2,
+   35.2
+  ],
+  "conditions": {
+   "offset_in_window": true,
+   "depth_within_2sig": true,
+   "odd_even_ok": true,
+   "no_half_phase_dip": true
+  },
+  "outcome": "O1 recovered",
+  "per_transit": [
+   [
+    4373.2713,
+    232.2,
+    82.8
+   ],
+   [
+    4376.2006,
+    230.8,
+    101.5
+   ],
+   [
+    4379.13,
+    67.2,
+    75.4
+   ],
+   [
+    4382.0593,
+    97.0,
+    98.9
+   ],
+   [
+    4384.9887,
+    19.4,
+    95.1
+   ],
+   [
+    4387.918,
+    13.8,
+    94.1
+   ],
+   [
+    4390.8473,
+    null,
+    null
+   ],
+   [
+    4393.7767,
+    null,
+    null
+   ]
+  ]
+ },
+ "TIC 143901397 S111 (aperture r<=2.5 px)": {
+  "expected_ppm": 163.7,
+  "n_transits_with_data": 6,
+  "depth_at_prediction_ppm": 144.9,
+  "err_ppm": 25.9,
+  "best_offset_min": 22.0,
+  "depth_at_best_ppm": 161.9,
+  "snr_at_best": 6.17,
+  "window_min": 89,
+  "sigma_compare_ppm": 35.9,
+  "null_p99_9_ppm": 123.3,
+  "null_robust_sd_ppm": 46.7,
+  "peak_shift_min": [
+   31.0,
+   11.3
+  ],
+  "odd_ppm": [
+   143.0,
+   36.4
+  ],
+  "even_ppm": [
+   146.9,
+   36.9
+  ],
+  "half_phase_ppm": [
+   -46.9,
+   24.3
+  ],
+  "conditions": {
+   "offset_in_window": true,
+   "depth_within_2sig": true,
+   "odd_even_ok": true,
+   "no_half_phase_dip": true
+  },
+  "outcome": "O1 recovered",
+  "per_transit": [
+   [
+    4373.2713,
+    176.0,
+    61.8
+   ],
+   [
+    4376.2006,
+    154.6,
+    66.2
+   ],
+   [
+    4379.13,
+    197.2,
+    62.4
+   ],
+   [
+    4382.0593,
+    176.0,
+    73.8
+   ],
+   [
+    4384.9887,
+    51.3,
+    68.3
+   ],
+   [
+    4387.918,
+    117.6,
+    53.9
+   ],
+   [
+    4390.8473,
+    null,
+    null
+   ],
+   [
+    4393.7767,
+    null,
+    null
+   ]
+  ]
+ },
+ "TIC 4206066 signal A S110": {
+  "expected_ppm": [
+   442,
+   52
+  ],
+  "n_transits_with_data": 7,
+  "of": 9,
+  "depth_ppm": 371.7,
+  "err_ppm": 49.0,
+  "null_threshold_99_9_ppm": 351.3,
+  "null_robust_sd_ppm": 78.3,
+  "snr_vs_null": 4.75,
+  "allowed_ppm": [
+   254.0,
+   630.0
+  ],
+  "sensitivity": 0.879,
+  "timing_shift_min": 9.8,
+  "timing_err_min": 6.0,
+  "pred_sigma_min": 4.1,
+  "outcome_simplified": "O1 recovered",
+  "per_transit": [
+   [
+    4345.6583,
+    -84.2,
+    145.0
+   ],
+   [
+    4348.8411,
+    590.9,
+    131.5
+   ],
+   [
+    4352.0239,
+    442.0,
+    126.3
+   ],
+   [
+    4355.2067,
+    409.3,
+    129.3
+   ],
+   [
+    4358.3895,
+    null,
+    null
+   ],
+   [
+    4361.5723,
+    295.5,
+    123.7
+   ],
+   [
+    4364.755,
+    652.6,
+    124.8
+   ],
+   [
+    4367.9378,
+    191.8,
+    129.6
+   ],
+   [
+    4371.1206,
+    null,
+    null
+   ]
+  ]
+ },
+ "TIC 4206066 signal B S110": {
+  "expected_ppm": [
+   586,
+   137
+  ],
+  "n_transits_with_data": 3,
+  "of": 3,
+  "depth_ppm": 1172.0,
+  "err_ppm": 80.3,
+  "null_threshold_99_9_ppm": 563.2,
+  "null_robust_sd_ppm": 154.9,
+  "snr_vs_null": 7.57,
+  "allowed_ppm": [
+   172.4,
+   999.6
+  ],
+  "sensitivity": 0.517,
+  "timing_shift_min": 3.2,
+  "timing_err_min": 5.0,
+  "pred_sigma_min": 4.1,
+  "outcome_simplified": "O2 inconsistent",
+  "per_transit": [
+   [
+    4345.981,
+    1463.8,
+    139.9
+   ],
+   [
+    4357.1137,
+    1034.5,
+    137.5
+   ],
+   [
+    4368.2465,
+    1023.0,
+    139.7
+   ]
+  ]
+ },
+ "TIC 152439533 S110": {
+  "expected_ppm": [
+   1508.0,
+   186.0
+  ],
+  "predicted_times_btjd": [
+   4350.4899,
+   4358.0957,
+   4365.7014
+  ],
+  "pred_sigma_min": 6.6,
+  "n_transits_with_data": 3,
+  "depth_ppm": 1130.4,
+  "err_ppm": 301.7,
+  "null_threshold_robust_ppm": 1310.8,
+  "null_p99_9_raw_ppm": 21237.0,
+  "null_robust_sd_ppm": 424.2,
+  "snr_vs_null": 2.66,
+  "depth_minus_expected_sigma": -0.82,
+  "detected": false,
+  "timing_shift_min": null,
+  "timing_err_min": null,
+  "per_transit": [
+   [
+    4350.4899,
+    363.3,
+    600.0
+   ],
+   [
+    4358.0957,
+    1777.1,
+    465.5
+   ],
+   [
+    4365.7014,
+    893.2,
+    527.3
+   ]
+  ]
+ },
+ "TIC 97797589 S110": {
+  "expected_ppm": [
+   1481.0,
+   107.0
+  ],
+  "predicted_times_btjd": [
+   4358.1167
+  ],
+  "pred_sigma_min": 10.6,
+  "n_transits_with_data": 1,
+  "depth_ppm": 1478.0,
+  "err_ppm": 616.3,
+  "null_threshold_robust_ppm": 2497.8,
+  "null_p99_9_raw_ppm": 19230.0,
+  "null_robust_sd_ppm": 808.3,
+  "snr_vs_null": 1.83,
+  "depth_minus_expected_sigma": -0.0,
+  "detected": false,
+  "timing_shift_min": null,
+  "timing_err_min": null,
+  "per_transit": [
+   [
+    4358.1167,
+    1478.0,
+    616.3
+   ]
+  ]
+ }
+}
