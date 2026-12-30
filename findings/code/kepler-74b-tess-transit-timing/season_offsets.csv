@@ -1,0 +1,4 @@
+season_year,tess_sectors,n_transits,epoch_min,epoch_max,epoch_mean,oc_offset_min,oc_offset_err_min,oc_lower_min,oc_upper_min,series
+2021,"40;41",8,603,610,606.5,-24.1,4.0,-28.1,-20.1,separate_check
+2022,"54;55",6,655,661,658.3333,-33.8,3.8,-37.6,-30.0,separate_check
+2024,"74;75;81;82",12,729,761,747.1667,-43.3,2.5,-45.8,-40.8,separate_check

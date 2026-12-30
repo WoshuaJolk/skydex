@@ -37,7 +37,7 @@ summary_rows:
     dim: "Then 2027-04-13 06:06, 2027-07-21 15:44, 2027-10-29 01:22 (± 11 min)"
   - label: Depth
     value: "0.46 ± 0.04% at mid-transit"
-    dim: "Planet's share of the star's disk, (Rp/R*)^2: 0.39 ± 0.035%. Mid-transit depth 0.42% to 0.49% between four light curves. Plain average of the chart points within 2.5 h of the middle: 0.41 ± 0.01%"
+    dim: "Planet's share of the star's disk, (Rp/R*)^2: 0.39 ± 0.035%. Mid-transit depth 0.42% to 0.49% between four light curves. Plain average of the chart points within 2.5 h of the middle: 0.41 ± 0.02%"
   - label: Duration
     value: "7.5 ± 0.3 h"
     dim: "First to last contact. A circular orbit around this star fits; other orbits are not ruled out"
