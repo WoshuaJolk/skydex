@@ -122,4 +122,3 @@ if __name__ == '__main__':
     import runpy
     from pathlib import Path
     runpy.run_path(str(Path(__file__).with_name('verify1302.py')), run_name='__main__')
-    runpy.run_path(str(Path(__file__).with_name('companion.py')), run_name='__main__')

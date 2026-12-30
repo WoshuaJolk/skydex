@@ -9,7 +9,7 @@
     "1302427052735398784": {
       "designation": "Gaia DR4 1302427052735398784",
       "candidate_type": "Two-frequency pulsator candidate",
-      "evidence": "Gaia and ZTF prediction gains and TESS recovery in two seasons. The two pulse timings vary together on a roughly 6.6-year timescale. A hot low-mass white dwarf could explain both the timing and the far-UV excess. The available data also fit a separate UV source.",
+      "evidence": "Gaia and ZTF prediction gains and recovery of both periods in the 2022 and 2024 TESS seasons.",
       "report": "https://skydex.org/two-multifrequency-fields",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4179",
@@ -66,32 +66,7 @@
             22.53933,
             20.86908
           ]
-        },
-        "timing_order_min": [
-          20.87,
-          22.54
-        ],
-        "TESS_delay_change_s": [
-          225,
-          236
-        ],
-        "TESS_formal_error_s": [
-          31,
-          26
-        ],
-        "ZTF_delay_change_s": [
-          266,
-          241
-        ],
-        "ZTF_formal_error_s": [
-          37,
-          24
-        ],
-        "GALEX_FUV_AB": [
-          18.97045,
-          18.82293
-        ],
-        "interpretation": "Possible hot low-mass white dwarf companion. The orbit and the origin of the UV light are unresolved."
+        }
       }
     },
     "4056114166076610816": {
