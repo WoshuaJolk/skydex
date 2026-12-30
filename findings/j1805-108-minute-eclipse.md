@@ -1,8 +1,8 @@
 ---
 id: j1805-108-minute-eclipse
 name: A white dwarf candidate with possible eclipses every 108.58 minutes
-short_description: Gaia saw J1805+1239 fade twice. At the same phase, ZTF missed it on 80 visits over eight years.
-claim: I link two dips in Gaia DR4 4495636311329739648 to a recurring gap in ZTF detections at a photometric period of 108.581763 minutes.
+short_description: Gaia saw J1805+1239 fade twice. At the same phase, ZTF missed it on 80 visits from 2018 to 2025.
+claim: I link two dips in Gaia DR4 4495636311329739648 to a recurring gap in ZTF detections at a trial period of 108.58 minutes.
 claim_type: link
 kind: Possible eclipses of a white dwarf
 uat:
@@ -20,11 +20,11 @@ identifiers:
 - WDJ180551.47+123914.40
 summary_rows:
 - label: Photometric cycle
-  value: 108.581763 min
-  dim: Gaia G and ZTF r agree
+  value: 108.58 min
+  dim: Weighted Gaia G and unweighted ZTF r agree
 - label: Gaia fades
   value: 0.875 and 0.891 mag
-  dim: 315 cycles apart
+  dim: 23.75 days apart, consistent with 315 cycles
 - label: ZTF detections
   value: 0 of 80
   dim: 777 of 1,201 outside the seven-minute window
@@ -38,7 +38,7 @@ reproduce:
   command: python3 findings/code/j1805-108-minute-eclipse/verify.py
   files:
   - path: findings/code/j1805-108-minute-eclipse/verify.py
-    label: Recompute the timing tests and draw the figure
+    label: Recompute timing tests and optionally draw the figure with --plot
   - path: findings/code/j1805-108-minute-eclipse/README.md
     label: Data provenance and analysis choices
   - path: findings/code/j1805-108-minute-eclipse/photometry.csv
@@ -64,7 +64,7 @@ known_check:
   - Skydex repository and pull requests by Gaia ID and WDJ name stem
   - Web searches by Gaia ID and coordinate name
   - NED, ALeRCE and the SkyDex checker VSX query within 20 arcsec for VSX
-  result: NED lists GALEXASC J180551.45+123913.8 at 0.4 arcsec. Gaia DR3 measures proper motion of +5.55 and −13.75 mas/yr. No ALeRCE alert object was returned within 15 arcsec. No VSX match within 20 arcsec. The white dwarf candidate is catalogued. I found no previous report of this eclipse timing in the sources checked. SIMBAD, OpenAlex and some Gaia archive queries were incomplete. This report links archival measurements without claiming priority.
+  result: NED lists GALEXASC J180551.45+123913.8 at 0.4 arcsec. Gaia DR3 measures proper motion of +5.55 and −13.75 mas/yr. No ALeRCE alert object was returned within 15 arcsec. No VSX match within 20 arcsec. Gaia DR4 spurious_signal tabulates a peak at 13.26192 cycles per day, close to this trial period. That entry supplies a frequency, without identifying an eclipse. The white dwarf candidate is catalogued. I found no previous report of this eclipse timing in the sources checked. SIMBAD, OpenAlex and some Gaia archive queries were incomplete. This report links archival measurements without claiming priority.
 reported_to: not yet
 ---
 
@@ -82,7 +82,11 @@ I searched 71 Gaia G measurements and 509 ZTF r detections independently. I then
 
 ## Results
 
-The two Gaia visits show declines over about 34 seconds. Even after removing both dips, the strongest error-weighted Gaia peak remains at 108.58182 minutes. The strongest unweighted ZTF r peak is at 108.58176 minutes.
+The two Gaia visits were 23.75 days apart. Both show declines over about 34 seconds. The weighted Gaia G and unweighted ZTF r searches give 108.58176 minutes. I kept the full Gaia fit for folding. The last digits specify the calculation. Weighting the ZTF detections by their errors instead favours a peak near one day.
+
+With both deep points removed, the 69 remaining Gaia visits still give a peak near 108.58 minutes. Its significance depends strongly on the noise model. I do not count it as an independent detection.
+
+As a separate check, dividing the interval between the dips by 314, 315 or 316 gives the following results for the first seven minutes after the reference time. With 314 cycles ZTF detects the target on 50 of 81 visits. With 315 it detects the target on none of 79, and with 316 it does so on 61 of 83. The table uses the full Gaia fit, which places one additional visit inside the window.
 
 | ZTF filter | First seven minutes from the reference phase | Rest of the cycle |
 |---|---:|---:|
@@ -93,4 +97,8 @@ The gap occurs in every year from 2018 through 2025, in both odd and even cycles
 
 ## Discussion
 
-The repeated gap supports a short eclipse. Its duration and depth remain open because ZTF can omit faint or flagged measurements. Measuring the flux at the same position in the original ZTF images, including visits with no catalog detection, would test whether the star dims below the survey limit.
+The gap favours the 315-cycle interpretation among the three tested. The randomization tests the chosen period and does not include selection across the survey. The first Gaia dip marks a time during fading. We have no direct timing of mid-eclipse or egress. The repeated gap supports a short eclipse. Its duration and depth remain open because ZTF can omit faint or flagged measurements. Measuring the flux at the same position in the original ZTF images, including visits with no catalog detection, would test whether the star dims below the survey limit.
+
+## Corrections
+
+2026-12-30. Added the Gaia frequency record, the baseline between dips and adjacent cycle counts. Clarified the effect of weighting and the limits of the missing detections. The fold and original counts are unchanged.

@@ -13,6 +13,10 @@ Run `python3 findings/code/j1805-108-minute-eclipse/verify.py` from the reposito
 
 The search uses Astropy LombScargle from 0.05 to 100 cycles per day with five samples per peak and local refinement. The error-weighted Gaia period is 108.5817629 minutes. T0 = 58521.69617 MJD TDB marks a Gaia visit during fading, not mid-eclipse. The unweighted ZTF r result agrees. Weighting all r points gives a stronger peak near one sidereal day. With absolute dm below 0.5 mag the weighted peak returns to 108.58165 minutes. ZTF g has weak modulation outside the gap. A separate check of TESS sector 80 did not clearly recover the dip.
 
-For epochs.csv use the same SNAD service with a 15 arcsec radius. Use field 537, detector channel 38, and target IDs 537110300001504 (g) and 537210300032854 (r). The other IDs are controls about 8 to 14 arcsec away. Merge control detections within three seconds, then match the target within three seconds in that filter. An absent detection supplies neither flux nor an upper limit.
+For epochs.csv use the same SNAD service with a 15 arcsec radius. Use field 537, detector channel 38, and target IDs 537110300001504 (g) and 537210300032854 (r). Use the other object IDs as comparison sources without imposing a brightness cut. Merge control detections within three seconds, then match the target within three seconds in that filter. An absent detection supplies neither flux nor an upper limit.
 
 The randomization preserves groups within integer MJD days. The test statistic is the longest run of missing detections ordered by phase around a circle, allowing the gap to start anywhere. It tests a fixed period and does not account for selecting a target from a survey. The 93 opportunities use a freely placed interval, unlike the tabulated 80 in the seven-minute window.
+
+## Cycle counts
+
+Divide the measured interval between the two Gaia dips by each trial integer. Apply the original seven-minute test from the same reference time. The 315-cycle estimate (108.581727 min) differs slightly from the fit to all visits (108.581763 min). They give 79 and 80 opportunities respectively. These trials illustrate sensitivity to cycle count and do not exhaust all possible aliases. The same Gaia observations enter both analyses. The frequency in gaiadr4.spurious_signal for this source also comes from Gaia, so it adds no independent time series.

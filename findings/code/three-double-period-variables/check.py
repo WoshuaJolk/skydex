@@ -77,7 +77,7 @@ def measure(k, arr, blind):
     first = t < np.median(t)
     for label, mask in [('forward',first),('reverse',~first)]:
         result[label] = 1-rss(t,y,e,fs+[b],mask)/rss(t,y,e,fs,mask)
-    if blind and '_' in k:
+    if blind:
         limit = 70 if k.endswith('S52') else 100
         f1, p1 = search(t,y,e,limit)
         X = matrix(t,[f1])
@@ -91,4 +91,12 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--quick',action='store_true',help='Only test the Gaia frequencies')
     opt = parser.parse_args()
-    print(pd.DataFrame([measure(k,v,not opt.quick) for k,v in load().items()]).to_csv(index=False))
+    series = load()
+    out = pd.DataFrame([measure(k, v, not opt.quick) for k, v in series.items()])
+    if not opt.quick:
+        assert out[['first_min', 'residual_min']].notna().all().all()
+        for k in ('4607s53', '4607s79', '4607s80'):
+            row = out.loc[out.series == k].iloc[0]
+            span = np.ptp(series[k][0])
+            assert abs(1440 / row.residual_min - freq['4607'][1]) * span < 1
+    print(out.to_csv(index=False), end='')

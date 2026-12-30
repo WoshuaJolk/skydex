@@ -9,7 +9,7 @@
     "1816584798991898496": {
       "designation": "Gaia DR4 1816584798991898496",
       "candidate_type": "Catalogued eclipsing white dwarf binary with a reflection tag",
-      "evidence": "In ZTFJ2019+2007, a known eclipsing binary, we measure a red-to-green amplitude ratio of 2.20 in magnitudes and a peak offset of −0.008 cycle. The red enhancement persists across nights.",
+      "evidence": "In the known eclipsing binary ZTFJ2019+2007, the fitted red-to-green amplitude ratio is 2.20 in magnitudes. Excluding the busiest red night gives 1.99. The fitted maxima differ by −0.008 cycle.",
       "report": "https://skydex.org/j2019-2007-irradiation",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4170",
@@ -24,7 +24,8 @@
         "identifiers": [
           "Gaia DR4 1816584798991898496",
           "WDJ201951.33+200758.90",
-          "ZTFJ2019+2007"
+          "ZTFJ2019+2007",
+          "ZTF19aasmcgp"
         ],
         "measurements": [
           {
@@ -40,7 +41,7 @@
           {
             "label": "Without the busiest night",
             "value": 1.99,
-            "dim": "The red amplitude is 0.452 mag across the remaining 44 days of observations"
+            "dim": "A single fit to 52 red points on 44 sparse days gives 0.452 mag"
           },
           {
             "label": "Leave one more red day out",
@@ -53,7 +54,7 @@
             "dim": "Gaia fold across 131 visits, consistent with the earlier ZTF catalogue"
           }
         ],
-        "prior_work": "Jan van Roestel's [31 March 2026 table](https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js) lists ZTFJ2019+2007 with a period of 115.114750 minutes and the tags `eclipsing` and `reflection`. See also the [ZTF catalogue of eclipsing white dwarfs](https://doi.org/10.5281/zenodo.15007293).",
+        "prior_work": "The [ZTF SCoPe III catalogue](https://doi.org/10.3847/1538-4365/ad33c6) includes this source in [field 592](https://zenodo.org/records/18891510). The row for Gaia EDR3 1816584798991898496 lists an automated period of 0.07994075575161487 days (115.114688 minutes). This record predates the eclipse and reflection classification below. Jan van Roestel's [31 March 2026 table](https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js) lists ZTFJ2019+2007 with a period of 115.114750 minutes and the tags `eclipsing` and `reflection`. See also the [ZTF catalogue of eclipsing white dwarfs](https://doi.org/10.5281/zenodo.15007293).",
         "prior_catalogue": {
           "name": "ZTFJ2019+2007",
           "author": "Jan van Roestel",
@@ -65,6 +66,24 @@
           ],
           "table": "https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js",
           "doi": "https://doi.org/10.5281/zenodo.15007293"
+        },
+        "sparse_red_split": {
+          "days_per_group": 22,
+          "n": [
+            27,
+            25
+          ],
+          "ratio_to_full_g": [
+            2.15,
+            1.83
+          ]
+        },
+        "prior_period": {
+          "catalogue": "ZTF SCoPe III",
+          "record": "https://zenodo.org/records/18891510",
+          "field": 592,
+          "row_id": "10592361054116",
+          "period_d": "0.07994075575161487"
         }
       },
       "gaia_dr4_check": {

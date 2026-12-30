@@ -56,6 +56,14 @@ print(a.groupby(["band",q]).detected.agg(["sum","size"]))
 print(a[q].groupby(["year","parity"]).detected.agg(["sum","size"]))
 print("With at least two controls",sum(q&(a.n>=2)),sum(q&(a.n>=2)&a.detected))
 assert q.sum()==80 and not a.detected[q].any()
+assert (int(a.detected[~q].sum()), int((~q).sum())) == (777, 1201)
+dt_min = np.ptp(dips.t.to_numpy()) * 1440
+for cycles, expected in [(314, (50, 81)), (315, (0, 79)), (316, (61, 83))]:
+    trial = dt_min / cycles
+    inside = ((a.t - t0) * 1440 % trial) < 7
+    counts = (int(a.detected[inside].sum()), int(inside.sum()))
+    print("Trial cycles, minutes, detections and opportunities", cycles, trial, counts)
+    assert counts == expected
 def longest(x):
     ix = np.flatnonzero(a.detected.values[np.argsort(x)])
     return np.max(np.diff(np.r_[ix,ix[0]+len(x)]))-1

@@ -91,7 +91,7 @@ In the four faster sectors the half-frequency amplitude is 9.4–12.4% of the ma
 
 At the fixed trial frequency I held out consecutive groups of observations in turn. Adding the two terms reduced the pooled weighted prediction error by 1.90% in Gaia (10 groups) and by just 0.11–0.29% in the four faster TESS sectors (20 groups each). The Gaia result is sensitive to weighting. Equal weights for fitting and scoring give an 8.35% increase in prediction error. The inferred shape also varies. With brightness increasing in the same direction, the relative phase modulo 180 degrees is 42° in Gaia and 10°, 17°, 146° and 22° in those sectors. These checks give limited evidence for a stable difference between successive cycles.
 
-The chart shows sector 97 after subtracting the first model. Points are means in 48 time bins over a 124.12-minute cycle. Bars show within-bin standard errors. The line shows the difference between the two models. The chart renderer simplifies this line to 46 vertices. All 48 fitted values are in residual.csv. The chart renderer simplifies this line to 46 vertices. All 48 fitted values are in residual.csv. The chart renderer simplifies this line to 46 vertices. All 48 fitted values are in residual.csv. The chart renderer simplifies this line to 46 vertices. All 48 fitted values are in residual.csv.
+The chart shows sector 97 after subtracting the first model. Points are means in 48 time bins over a 124.12-minute cycle. Bars show within-bin standard errors. The line shows the difference between the two models. The chart renderer simplifies this line to 46 vertices. All 48 fitted values are in residual.csv.
 
 ## Discussion
 

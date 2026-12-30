@@ -41,6 +41,15 @@ def run(d):
  rc['exclude_mjd60496']=trimmed
  green=rc['g']['peak_to_peak_mag']
  trimmed['ratio_to_g']=trimmed['peak_to_peak_mag']/green
+ sparse_days=sorted(red_days-{60496})
+ assert len(sparse_days)==44 and trimmed['n']==52
+ rc['sparse_red_split']=[]
+ for days in (sparse_days[:22],sparse_days[22:]):
+  part=fit('r',omit=red_days-set(days),search=False)
+  part['ratio_to_full_g']=part['peak_to_peak_mag']/green
+  rc['sparse_red_split'].append(part)
+ assert [x['n'] for x in rc['sparse_red_split']]==[27,25]
+ assert [round(x['ratio_to_full_g'],2) for x in rc['sparse_red_split']]==[2.15,1.83]
  # Check whether another day dominates the remaining measurements.
  ratios=[fit('r',omit=(60496,day),search=False)['peak_to_peak_mag']/green
          for day in sorted(red_days-{60496})]

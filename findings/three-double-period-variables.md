@@ -1,8 +1,8 @@
 ---
 id: three-double-period-variables
-name: 3 candidate multimode pulsators with a second cycle of 48–49 minutes
+name: Three known variables with a second cycle near 49 minutes
 short_description: One star may be a close binary. Its second rhythm persists even after accounting for the proposed orbit.
-claim: I find secondary periods of 49.07679, 48.49400 and 48.35458 minutes in three known variables. ZTF recovers the first two in both colours and TESS recovers the third in two sectors.
+claim: I measure secondary cycles near 49 minutes in three known variables. ZTF supports two. TESS recovers the signal in three sectors for Gaia 4607 and two for Gaia 4567.
 claim_type: candidate
 kind: Short-period variables with two candidate pulsation frequencies
 uat:
@@ -23,7 +23,7 @@ identifiers:
 summary_rows:
 - label: Gaia 4607
   value: 45.81351 and 49.07679 min
-  dim: Both signals recur in 2,161 ZTF measurements
+  dim: Both ZTF bands and three TESS sectors recover both signals
 - label: Gaia 8588
   value: 43.67734 and 48.49400 min
   dim: The second signal survives a fit to the proposed 87.35-minute orbit
@@ -60,6 +60,7 @@ reproduce:
   files:
   - {path: findings/code/three-double-period-variables/catalog.csv, label: Positions and two-frequency Gaia fits for all three targets}
   - {path: findings/code/three-double-period-variables/results.csv, label: Independent peak searches and prediction tests by series}
+  - {path: findings/code/three-double-period-variables/verify_cutouts.py, label: Optional pixel check against six MAST TESS cutouts}
   - {path: findings/code/three-double-period-variables/check.py, label: Repeat the period searches and compare the models}
   - {path: findings/code/three-double-period-variables/README.md, label: Survey credits and measurement conventions}
   - {path: findings/code/three-double-period-variables/plot.py, label: Rebuild the nine folded light curves}
@@ -80,7 +81,7 @@ Three stars brighten and fade in less than an hour. After removing the strongest
 
 ## Introduction
 
-[Wang et al. (2023)](https://doi.org/10.1093/mnras/stad2120) list a 45.792-minute cycle for Gaia 4607. [Lin et al. (2026)](https://zenodo.org/records/21980866) interpret the 43.677-minute variation of Gaia 8588 as a possible double wave from an 87.355-minute binary orbit. For Gaia 4567, Gaia DR3 lists 45.705 and 73.776 minutes in different tables, with the longer value also in [VSX](https://www.aavso.org/vsx/index.php?view=detail.top&oid=6279487).
+[Wang et al. (2023)](https://doi.org/10.1093/mnras/stad2120) list a 45.792-minute cycle for Gaia 4607. Their value is close to our primary period of 45.81351 minutes. [Lin et al. (2026)](https://zenodo.org/records/21980866) interpret the 43.677-minute variation of Gaia 8588 as a possible double wave from an 87.355-minute binary orbit. For Gaia 4567, Gaia DR3 lists 45.705 and 73.776 minutes in different tables, with the longer value also in [VSX](https://www.aavso.org/vsx/index.php?view=detail.top&oid=6279487).
 
 ## Methods
 
@@ -94,10 +95,17 @@ I searched each Gaia G light curve for the strongest period, subtracted a sine w
 | 858872414137849088 | 43.67734 | 48.49400 | ZTF g 48.49408, r 48.49397 |
 | 4567959338644464640 | 45.70470 | 48.35458 | TESS S52 48.35679, S79 48.35513 |
 
+After subtracting each sector's own strongest sinusoid for Gaia 4607, the highest remaining peaks in TESS sectors 53, 79 and 80 occur at 49.07833, 49.07406 and 49.08299 minutes. The corresponding primary peaks are at 45.80681, 45.81272 and 45.81188 minutes. The three sectors support the ZTF result. They do not by themselves identify the star responsible within the TESS aperture.
+
 These are separate searches. The attached catalogue gives the joint Gaia fits. For Gaia 4607, the second cycle reduced the weighted squared prediction error by 31–33% in green and 13–25% in red. For Gaia 8588, the improvement was 6–12% across both colours and both time directions.
 
 ## Discussion
 
-The 48.494-minute signal in ZTFJ114409.79+603031.00 survives the orbital fit. Pulsation could accompany binary motion, and radial velocities could test the proposed orbit. The ZTF data overlap earlier work, while TESS gives little support for this signal.
+The 48.494-minute signal in ZTFJ114409.79+603031.00 survives the orbital fit. Pulsation could accompany binary motion, and radial velocities could test the proposed orbit. The ZTF data overlap earlier work, while the second frequency worsens predictions in both directions in TESS sectors 41, 48 and 75.
 
 For the bright A-type candidate Gaia 4567, both frequencies peak in the same TESS pixel in each sector. The second cycle improves predictions in both sectors even with the 73.776-minute signal included, but fails that test in ZTF. Fast imaging that separates nearby stars could establish whether each pair of cycles comes from a single star.
+
+
+## Corrections
+
+2026-12-30. The original script skipped blind searches for six TESS series whose names lacked an underscore. The updated script and table include all six. Three give additional support for Gaia 4607. The earlier fixed-frequency tests are unchanged. The physical origin of the cycles remains open.

@@ -1,9 +1,9 @@
 ---
 id: gaia-compact-star-dimming
-name: 83 white dwarf and hot subdwarf candidates with Gaia dimming events
+name: Faint Gaia visits to 83 white dwarf and hot subdwarf candidates
 batch_count: 83
-short_description: Gaia caught J1727−5909 fading twice in 39-second visits. Both declines exceed those in 57 other crossings.
-claim: I find two rapid declines in Gaia DR4 5912657107319406848 and compare 172 faint measurements across 83 fields with other visits to the same stars.
+short_description: Gaia recorded J1727−5909 faint twice. Only the first visit retains enough readings for a strict test of the decline.
+claim: I compare 172 faint Gaia visits across 83 fields. Under stricter quality cuts, J1727−5909 and J0518−4228 each retain one decline larger than any change in their comparison visits.
 claim_type: candidate
 kind: Dimming events in white dwarf and hot subdwarf candidates
 uat:
@@ -104,24 +104,24 @@ identifiers:
 summary_rows:
 - label: J1727−5909
   value: 0.35 and 0.75 mag
-  dim: The two Gaia visits were 8.83 days apart
+  dim: Visits 8.83 days apart. Only the first passes the strict reading count.
 - label: Eight profiles
   value: 53 fields pass the visit screen
   dim: 30 more retained for reinspection
 - label: Color information
   value: 18 fields
-  dim: At least one qualifying dip in all three bands
+  dim: 11 fields retain BP and RP signal-to-noise ratios of at least three
 viewer: figure
 images:
   fov_arcsec: 40
   survey: auto
   figure: findings/assets/gaia-compact-star-dimming/crossings.webp
-  figure_caption: J1727−5909 and three other candidates. Each line follows a single Gaia visit. The dashed line marks the usual flux.
+  figure_caption: J1727−5909 and three other candidates. Each line shows a visit before the extra quality cuts. The dashed line marks the usual flux.
 reproduce:
   command: python3 findings/code/gaia-compact-star-dimming/verify.py
   files:
   - path: findings/code/gaia-compact-star-dimming/verify.py
-    label: Recalculate the visit contrasts, sample counts and figure
+    label: Recalculate contrasts and quality checks. Add --plot to draw the original profiles.
   - path: findings/code/gaia-compact-star-dimming/README.md
     label: Methods, data sources and notes on eight targets
   - path: findings/code/gaia-compact-star-dimming/catalog.csv
@@ -132,6 +132,12 @@ reproduce:
     label: 1,175 individual detector readings and errors
   - path: findings/code/gaia-compact-star-dimming/comparison.csv
     label: 7,273 other visits for comparison within each star
+  - path: findings/code/gaia-compact-star-dimming/masks.csv
+    label: Selected detector masks and colour signal-to-noise ratios
+  - path: findings/code/gaia-compact-star-dimming/masked_control.csv
+    label: Comparison changes after each quality cut
+  - path: findings/code/gaia-compact-star-dimming/build_masks.py
+    label: Optional reconstruction from external Gaia exports
   - path: findings/code/gaia-compact-star-dimming/eight_stars.csv
     label: Gaia visit photometry for the eight stars discussed
   data_inputs: Gaia DR4 epoch photometry and individual astrometric detector measurements. See README for selection and archive identifiers.
@@ -155,7 +161,7 @@ reported_to: not yet
 
 ## Plain-language summary
 
-Gaia saw J1727−5909 fade twice as it crossed the camera. Each crossing lasted just 39 seconds. If a companion briefly blocks the star, fast imaging could catch the light falling and returning.
+Gaia measured J1727−5909 below its usual brightness on two visits. The first shows a drop as the star crossed the camera. Flagged readings make the second harder to interpret. The 39 seconds measure the span of each sequence. The duration of any eclipse remains unknown.
 
 ## Introduction
 
@@ -165,25 +171,33 @@ A single faint measurement can hide very different behavior. A star may fade dur
 
 I compared the median flux in the last three readings with the first three, after scaling each detector by its usual reading for that star. I used 7,273 other visits to see how often changes of similar size occur. The full catalog preserves 30 fields that did not pass the visit checks, alongside 53 with at least one qualifying measurement.
 
+I repeated the comparison after masking flagged CCD readings on both sides. The stricter cut removes prefiltered readings, source-accumulation outliers and readings with selected acquisition flags. Each comparison still requires six usable readings per visit. The [Gaia flag definitions](https://gea.esac.esa.int/archive/documentation/GDR4/Gaia_archive/chap_datamodel/sec_dm_photometry/ssec_dm_epoch_photometry_ccd.html) allow a real dip to trigger an outlier flag.
+
 ## Results
 
-WDJ172709.94−590934.65 had two dips 8.83 days apart. The light fell by 31.5% and 38.0% of the star's usual flux during those visits. Both changes exceed the absolute changes in all 57 comparison visits. Using two readings at each end gives the same direction both times.
+WDJ172709.94−590934.65 had two dips 8.83 days apart. Before masking, the two declines measure 31.5% and 38.0% of the star's usual flux during those visits. Both changes exceed the absolute changes in all 57 comparison visits. The first visit retains all nine readings. The second retains five after removing source-accumulation outliers and four under the stricter cut. It therefore lacks a second qualifying profile.
 
-| Gaia DR4 source ID | Deepest selected G fade (mag) | What Gaia saw |
+Of 89 visits meeting the original criteria, 56 fell and 33 rose during the crossing. Five falls and five rises exceeded every absolute change among the corresponding controls. The stricter cut leaves 32 testable visits. Only two falls still exceed every absolute comparison change, one each for J1727−5909 and J0518−4228. In the latter case the fall was 21.8% during the shallower 0.35 mag visit. No field repeats this result on two days under that cut.
+
+| Gaia DR4 source ID | Deepest selected G fade (mag) | Observations before additional quality cuts |
 |---|---:|---|
-| 5912657107319406848 | 0.75 | Two rapid declines, three nearby stars |
+| 5912657107319406848 | 0.75 | Two low visits, second profile sensitive to flags |
 | 4800748966970009600 | 1.02 | One decline and one low, nearly flat visit |
-| 5224315411888897152 | 0.78 | One decline larger than in all 73 other usable visits |
+| 5224315411888897152 | 0.78 | One apparent drop with too few readings after masking |
 | 6159061958064310656 | 0.60 | A rise and a fall, with conflicting blue light |
 | 1258222081091751040 | 1.17 | A decline in a possible cataclysmic variable |
 | 6117918164233320576 | 0.70 | Seven readings with a modest rise |
 | 5255150017231629312 | 1.05 | Three faint visits spanning six hours in a crowded field |
-| 5617529529081057664 | 0.49 | Repeated fades in all three bands |
+| 5617529529081057664 | 0.49 | Repeated low states, little change during each visit |
 
-Eighteen fields have a qualifying visit with both blue and red measurements fainter by more than 0.1 mag. Only four retain a strong contrast in both colors once measurement errors and ordinary scatter are included.
+Eighteen fields have a qualifying visit with both blue and red measurements fainter by more than 0.1 mag. Requiring signal-to-noise of at least three in both BP and RP leaves 11 fields, and a threshold of five leaves five. In a separate check, four of the original 18 retain a strong contrast in both colors once measurement errors and ordinary scatter are included.
 
 ## Discussion
 
-The two declines make J1727−5909 a priority for imaging that separates it from its neighbors. The time between visits does not establish an orbital period. Faint stars and crowded fields can mimic dips, and the comparison counts are descriptive because the visits were selected for faintness.
+Fast imaging could help separate J1727−5909 from its neighbors and test whether the decline recurs. The comparison visits generally have higher signal-to-noise for this star. The time between visits does not establish an orbital period. Faint stars and crowded fields can mimic dips, and the comparison counts are descriptive because the visits were selected for faintness.
 
-The [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-compact-star-dimming/catalog.csv) flags prior work, including [Hixson's eclipse search](https://skydex.org/wd-j1624-j1804-eclipse-candidates) and an [earlier TESS test](https://skydex.org/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf) of the last star.
+The [catalog](https://github.com/macrogrants/skydex/blob/main/findings/code/gaia-compact-star-dimming/catalog.csv) lists 15 earlier ID matches. A source may appear as a comparison or rejected candidate. These matches alone do not establish a prior report of a dip. Examples include [Hixson's eclipse search](https://skydex.org/wd-j1624-j1804-eclipse-candidates) and an [earlier TESS test](https://skydex.org/hot-subdwarf-binary-candidates-gaia-dr4-ztf#followup-tess-confirms-16-more-outside-ztf) of the last star.
+
+## Corrections
+
+2026-12-30. Separated a low visit from a decline during that visit. Added detector masks, matched control checks and colour quality thresholds. The original profiles remain visible for comparison. The second visit to J1727−5909 cannot establish a repeat under the stricter cut.

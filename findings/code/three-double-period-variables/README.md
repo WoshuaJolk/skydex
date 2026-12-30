@@ -31,10 +31,18 @@ weights. The two 4567 sectors in tess.csv enter the blind search. In
 centroid.csv, separation is the distance in pixels between each amplitude
 centroid and that of the primary. The first two rows per sector are the
 two modes under test. The third tests the longer catalogue period.
-The 4607s and 8588s labels denote additional sectors tested only at the
-Gaia frequencies. I summed pixels within 1.4 pixels of the target on
+The 4607s and 8588s labels denote three more sectors for each target.
+The earlier script skipped blind searches on these six series because
+their labels contain no underscore. The default now searches every series
+and retains the fixed-frequency checks, including weak or negative results.
+For the three 4607 sectors the regression test checks that the residual
+peak lies within 1/span of the reference secondary frequency. This check
+does not define the search grid or account for target selection. I summed pixels within 1.4 pixels of the target on
 7 by 7 cutouts with good quality flags and removed an 18-hour rolling
-median per pixel. The 8588 signal is weak in these apertures.
+median per pixel. For 8588, adding the secondary frequency worsens held-out
+predictions in all three apertures. Treat the reduced TESS series as
+a check of the frequencies. The pixel centroids are supplied summaries
+and cannot be reconstructed from aperture sums alone.
 https://mast.stsci.edu/tesscut/
 
 For each blind search I used a grid spacing of 1/(7 times the time span)
@@ -60,3 +68,17 @@ https://gea.esac.esa.int/archive/
 https://doi.org/10.1093/mnras/stad2120
 https://zenodo.org/records/21980866
 https://www.aavso.org/vsx/index.php?view=detail.top&oid=6279487
+
+Optional check from original TESS pixels
+----------------------------------------
+Run python verify_cutouts.py DIRECTORY with Astropy and the dependencies
+above. Obtain 7 by 7 pixel FITS cutouts from MAST TESSCut. Use centres
+(RA, Dec in degrees) of (267.076812, 34.326106) for 4607 sectors 53, 79,
+80 and (176.040792, 60.508611) for 8588 sectors 41, 48, 75. Save each as
+SERIES.fits, for example 4607s53.fits. The script uses the aperture HDU
+WCS, the fainter half of outer pixels for the background, an outlier
+screen on aperture flux and sky, and an 18-hour median at each pixel.
+It compares each time and flux to the corresponding reduced series
+at the stored precision. This optional test excludes the separate
+4567 aperture and centroid measurements. The centroid separations for
+its first two frequencies are 0.113 and 0.033 pixels in sectors 52 and 79.

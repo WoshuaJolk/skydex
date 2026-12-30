@@ -42,6 +42,52 @@ for tid,h in af.groupby("transit_id"):
         print(r.source_id,tid,"2 and 3 detector ends",round(change(x,2),3),round(diff,3),"other visits as extreme",k,len(comp))
 print("Screened visits exceeding all other comparison edges",sum(base&(e.as_large==0)))
 print("Selected visit times and counts are fixed inputs. No orbital periods are fitted.")
+# The original base list is fixed. Filter the same AF slots in each series
+# by the same flag rules, keeping each original normalization fixed.
+masks = read("masks").set_index("transit_id")
+assert masks.index.is_unique and set(masks.index) == set(e.index)
+masked = read("masked_control")
+assert set(masked.transit_id) == set(c.transit_id)
+controls = c.merge(masked, on="transit_id", validate="one_to_one")
+assert (masks.n128 > 0).sum() == 53
+assert (masks.n64_or_128 >= 3).sum() == 129
+for snr, expected in [(3, 11), (5, 5)]:
+    good = (masks.bp_snr >= snr) & (masks.rp_snr >= snr)
+    fields = e.loc[both & good, "source_id"].nunique()
+    print("BP and RP minimum S/N, fields", snr, fields)
+    assert fields == expected
+
+print("Mask, usable, falling, below all controls, exceeding all absolute changes, repeated days")
+for label, expected in [("input", (89, 56, 8, 5, 2)), ("A", (70, 48, 8, 5, 1)),
+                        ("B", (32, 22, 2, 2, 0))]:
+    col = "edge" if label == "input" else "edge_" + label
+    stats = controls.groupby("source_id")[col].agg(["min", "max"])
+    rows = []
+    for tid, h in af.groupby("transit_id"):
+        if not base.loc[tid]:
+            continue
+        if label != "input":
+            bits = int(masks.loc[tid, "mask_" + label])
+            h = h[[bool(bits & (1 << (int(i)-1))) for i in h.af]]
+        if len(h) < 6:
+            continue
+        sid = e.loc[tid, "source_id"]
+        lo, hi = stats.loc[sid]
+        assert np.isfinite([lo, hi]).all()
+        edge = round(change(h.ratio.to_numpy()), 6)
+        rows.append((sid, e.loc[tid, "day"], edge, edge < min(0, lo),
+                     edge < -max(abs(lo), abs(hi))))
+    subset = pd.DataFrame(rows, columns=["sid", "day", "edge", "below", "extreme"])
+    negative = subset[subset.below]
+    repeats = (negative.groupby("sid").day.nunique() >= 2).sum()
+    counts = (len(subset), (subset.edge < 0).sum(), len(negative), subset.extreme.sum(), repeats)
+    print(label, *counts)
+    assert counts == expected
+    if label == "B":
+        print("Strict mask, negative extremes")
+        print(negative.to_string(index=False))
+        assert set(negative.sid) == {"5912657107319406848", "4800748966970009600"}
+
 if "--plot" in sys.argv:
     import matplotlib
     matplotlib.use("Agg")

@@ -5,21 +5,28 @@ import numpy as np
 import pandas as pd
 root = Path(__file__).resolve().parent
 a = pd.read_csv(root/"photometry.csv")
-t = np.sort(a.t[a.dm>.6].values)
-assert len(t)==7
-base = t[-1]-t[0]
-freq = np.arange(int(base/10)+1,int(base*36)+1)/base
-phase = (np.outer(freq,t-t[0])+.5)%1-.5
-solutions=[]
-for f in freq[np.ptp(phase,axis=1)/freq*1440<12]:
-    n = np.rint((t-t[0])*f)
-    slope, t0 = np.polyfit(n,t,1)
-    p = 1440*slope
-    off = ((a.t-t0)*1440+p/2)%p-p/2
-    sel = off[a.dm>.6]
-    reject = (a.dm<.18)&(off>=sel.min())&(off<=sel.max())
-    if not reject.any():
-        solutions.append((np.ptp(sel),p,t0))
+def cycle_solutions(a):
+    t = np.sort(a.t[a.dm>.6].values)
+    base = t[-1]-t[0]
+    freq = np.arange(int(base/10)+1,int(base*36)+1)/base
+    phase = (np.outer(freq,t-t[0])+.5)%1-.5
+    solutions=[]
+    for f in freq[np.ptp(phase,axis=1)/freq*1440<12]:
+        n = np.rint((t-t[0])*f)
+        slope, t0 = np.polyfit(n,t,1)
+        p = 1440*slope
+        off = ((a.t-t0)*1440+p/2)%p-p/2
+        sel = off[a.dm>.6]
+        reject = (a.dm<.18)&(off>=sel.min())&(off<=sel.max())
+        if not reject.any():
+            solutions.append((np.ptp(sel),p,t0))
+    return solutions
+
+assert (a.dm>.6).sum()==7
+solutions=cycle_solutions(a)
+ztf_only=cycle_solutions(a[a.band!='G'])
+print("Passing ZTF-only solutions",len(ztf_only))
+assert len(solutions)==1 and len(ztf_only)==0
 width,p,t0=min(solutions)
 print("Number of passing cycle counts, span (min), period (min), reference MJD",len(solutions),width,p,t0)
 assert abs(p-97.576317752)<1e-6
@@ -35,6 +42,15 @@ rng=np.random.default_rng(415)
 shift=(rng.uniform(0,p,(50000,len(days)))[:,grp]+ps.dt.values+p/2)%p-p/2
 actual=sum(flag&(ps.dt.abs()<3))
 print("PS1 in window, number as large in 50000 day shifts",actual,sum(((abs(shift)<3)&flag.values).sum(axis=1)>=actual))
+# Integrate over a single random phase shift applied to all nights together.
+faint=ps.dt[flag].to_numpy()
+edges=np.sort(np.r_[0,p,(faint-3)%p,(faint+3)%p])
+centres=(edges[1:]+edges[:-1])/2
+k=(np.abs((faint-centres[:,None]+p/2)%p-p/2)<3).sum(axis=1)
+shared=np.diff(edges)[k>=actual].sum()/p
+gaia_dt=a.dt[(a.band=="G")&(a.dm>.6)].item()
+print("Common phase shift fraction, Gaia offset in minutes",shared,gaia_dt)
+assert actual==4 and abs(shared-.0374)<.00001 and abs(gaia_dt+3.55)<.01
 def depth(y,mask):
     inside,outside=y[mask],y[~mask]
     d=outside.mean()-inside.mean()
@@ -51,6 +67,9 @@ for sector,halfwidth in [(51,5),(91,3)]:
 rng=np.random.default_rng(414)
 idx=np.floor(z.t-z.t.min()).astype(int).values
 observed=depth(y,q)[2]
+shifted=depth(y,abs((x-gaia_dt+p/2)%p-p/2)<3)
+print("S91 window centred on Gaia visit",shifted)
+assert abs(observed-4.62)<.01 and abs(shifted[2]-2.03)<.01
 count=0
 for _ in range(3000):
     shuffled=(x+rng.uniform(0,p,idx.max()+1)[idx]+p/2)%p-p/2
