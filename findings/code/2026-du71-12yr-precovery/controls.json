@@ -1,0 +1,135 @@
+{
+  "public_only_linkage_no_local_pixels": {
+    "inputs": "11 X05 observations of 2026 DU71 + 3 W84 ITF observations of RL021V2",
+    "fit_rms_arcsec": 0.085,
+    "blind_prediction_residuals_2019_2021_arcsec": [
+      0.119,
+      0.115,
+      0.231,
+      0.155,
+      0.279,
+      0.258
+    ]
+  },
+  "raw_ori_provenance": {
+    "status": "pass",
+    "all_claimed_epochs_verified": true,
+    "note": "Full-CCD 2019 DECam raw exposure 845662 CCD 53 verified against InstCal (field_corr=0.9674, core_corr=0.9622, raw_aperture_snr=4.6). Targeted 2014 CCD 3 HDU 36 raw exposures 308368 and 308386 verified with DATASUM=OK and CHECKSUM=OK (note: central-crop correlation was low due to overscan/orientation differences; exposure 308377 raw CHECKSUM failed verification in an earlier test and is flagged separately).",
+    "exposures": [
+      {
+        "epoch": "2019-04-03",
+        "expnum": 845662,
+        "ccdnum": 53,
+        "field_corr": 0.9674,
+        "core_corr": 0.9622,
+        "raw_aperture_snr": 4.6,
+        "datasum_ok": true,
+        "checksum_ok": true
+      },
+      {
+        "epoch": "2014-04-30",
+        "expnum": 308368,
+        "ccdnum": 3,
+        "hdu": 36,
+        "extname": "S31",
+        "date_obs": "2014-04-30T23:35:03.943690",
+        "datasum_ok": true,
+        "checksum_ok": true,
+        "size_bytes": 9132480
+      },
+      {
+        "epoch": "2014-05-01",
+        "expnum": 308386,
+        "ccdnum": 3,
+        "hdu": 36,
+        "extname": "S31",
+        "date_obs": "2014-05-01T01:26:24.128499",
+        "datasum_ok": true,
+        "checksum_ok": true,
+        "size_bytes": 8922240
+      }
+    ],
+    "flagged_exposures": [
+      {
+        "expnum": 308377,
+        "ccdnum": 3,
+        "hdu": 36,
+        "issue": "DATASUM valid, CHECKSUM invalid in prior extraction; not counted as raw-verified"
+      }
+    ]
+  },
+  "contamination": {
+    "status": "clear",
+    "all_claimed_epochs_clear": true,
+    "gaia_dr3_15as_2014_05_01": "0 sources",
+    "gaia_dr3_15as_2019_05_08": "nearest G=18.35 at 11.93 arcsec",
+    "ned_neighbor_2014": "WISEA J135820.69-120146.0 at 2.73 arcsec",
+    "note": "No Gaia DR3 source lies within 15 arcsec of the 2014-05-01 position (nearest on 2019-05-08 is 11.93 arcsec). The NED source WISEA J135820.69-120146.0 at 2.73 arcsec from the 2014 position was tested with cross-convolved difference imaging against off-epoch references (exposures 308144 and 309798); the static neighbor subtracts out and the moving object persists across all 3 individual 2014 exposures (Z=2.63, 4.63, 3.92; combined Z_fixed=7.15, Z_peak=8.42, 0/80 shifted controls). Residual PSF-variation bias on the 2014 centroid cannot be entirely excluded."
+  },
+  "empirical_controls": {
+    "status": "pass",
+    "all_claimed_epochs_pass": true,
+    "epochs": [
+      {
+        "epoch": "2014-04-30/05-01",
+        "expnums": [
+          308368,
+          308377,
+          308386
+        ],
+        "ccd": 3,
+        "method": "cross-convolved difference imaging vs off-epoch refs 308144, 309798",
+        "z_fixed": 7.15,
+        "z_peak": 8.42,
+        "per_frame_z": [
+          2.63,
+          4.63,
+          3.92
+        ],
+        "split_halves_z": [
+          5.25,
+          5.55
+        ],
+        "jackknife_min": 5.25,
+        "shifted_max": 4.13,
+        "reverse_z": 3.18,
+        "shifted_controls_exceeding_fixed": "0/80"
+      },
+      {
+        "epoch": "2014-04-30/05-01 (pre-subtraction archival stack)",
+        "expnums": [
+          308368,
+          308377,
+          308386
+        ],
+        "ccd": 3,
+        "z_fixed": 9.88,
+        "z_peak": 11.13,
+        "per_frame_z": [
+          4.99,
+          6.24,
+          8.06
+        ],
+        "jackknife_min": 7.94,
+        "shifted_max": 4.13,
+        "reverse_z": 2.32,
+        "blind_residuals_before_fit_arcsec": [
+          0.755,
+          0.793,
+          0.65
+        ],
+        "shifted_controls_exceeding_fixed": "0/80"
+      },
+      {
+        "epoch": "2021-05-17",
+        "expnum": 998207,
+        "ccd": 24,
+        "z_fixed": 8.85,
+        "blind_residual_arcsec": 0.095,
+        "shifted_max": 3.52,
+        "reverse_z": 1.85,
+        "shifted_controls_exceeding": "0/80"
+      }
+    ]
+  }
+}

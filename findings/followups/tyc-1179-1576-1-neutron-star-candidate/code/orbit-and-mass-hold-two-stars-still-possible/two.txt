@@ -1,0 +1,100 @@
+ben correction 0.000 host 1.71 speeds 48 noise 0.022 mas 2.61 km/s: ratio 1.020 +- 0.082, dark costs 0.1 | dark: companion 1.64 K 20.52 P 301 e 0.24
+     two equal normal stars         against dark   +7.2 companion 1.73 host 1.56 ratio 0.862
+     three equal normal stars       against dark   +0.2 companion 1.68 host 1.71 ratio 0.979
+     one normal star                against dark  +90.7 companion 4.02 host 1.61 ratio 0.425
+     normal star + .6 white dwarf   against dark  +12.4 companion 1.48 host 1.52 ratio 0.918
+     normal star + .8 white dwarf   against dark   +2.6 companion 1.67 host 1.62 ratio 0.925
+     normal star + 1.0 white dwarf  against dark   +0.1 companion 1.66 host 1.70 ratio 0.984
+     dark companion 1.65 (68% 1.55-1.75, 95% 1.46-1.85), above 1.38: 100%
+ben correction 0.050 host 1.71 speeds 48 noise 0.022 mas 2.61 km/s: ratio 0.963 +- 0.079, dark costs 0.2 | dark: companion 1.54 K 19.77 P 301 e 0.24
+     two equal normal stars         against dark   +3.2 companion 1.57 host 1.58 ratio 0.896
+     three equal normal stars       against dark   -0.2 companion 1.57 host 1.71 ratio 0.982
+     one normal star                against dark  +93.6 companion 4.14 host 1.61 ratio 0.392
+     normal star + .6 white dwarf   against dark   +5.9 companion 1.48 host 1.52 ratio 0.908
+     normal star + .8 white dwarf   against dark   +0.1 companion 1.59 host 1.67 ratio 0.945
+     normal star + 1.0 white dwarf  against dark   -0.1 companion 1.56 host 1.71 ratio 0.992
+     dark companion 1.55 (68% 1.46-1.64, 95% 1.37-1.73), above 1.38: 97%
+ben correction 0.068 host 1.71 speeds 48 noise 0.022 mas 2.61 km/s: ratio 0.944 +- 0.080, dark costs 0.5 | dark: companion 1.51 K 19.51 P 301 e 0.24
+     two equal normal stars         against dark   +1.9 companion 1.57 host 1.60 ratio 0.893
+     three equal normal stars       against dark   -0.3 companion 1.54 host 1.71 ratio 0.983
+     one normal star                against dark  +94.4 companion 4.18 host 1.61 ratio 0.381
+     normal star + .6 white dwarf   against dark   +4.2 companion 1.48 host 1.54 ratio 0.905
+     normal star + .8 white dwarf   against dark   -0.5 companion 1.60 host 1.69 ratio 0.939
+     normal star + 1.0 white dwarf  against dark   -0.1 companion 1.52 host 1.71 ratio 0.994
+     dark companion 1.51 (68% 1.42-1.60, 95% 1.34-1.69), above 1.38: 93%
+ben correction 0.000 host 1.45 speeds 48 noise 0.022 mas 2.61 km/s: ratio 1.020 +- 0.082, dark costs 0.1 | dark: companion 1.51 K 20.52 P 301 e 0.24
+     two equal normal stars         against dark   +2.6 companion 1.56 host 1.37 ratio 0.917
+     three equal normal stars       against dark   +0.1 companion 1.53 host 1.45 ratio 0.987
+     one normal star                against dark  +69.6 companion 0.97 host 0.82 ratio 0.869
+     normal star + .6 white dwarf   against dark   +4.1 companion 1.48 host 1.31 ratio 0.924
+     normal star + .8 white dwarf   against dark   +0.5 companion 1.55 host 1.43 ratio 0.964
+     normal star + 1.0 white dwarf  against dark   +0.0 companion 1.52 host 1.45 ratio 0.995
+     dark companion 1.52 (68% 1.42-1.61, 95% 1.33-1.71), above 1.38: 92%
+ben correction 0.050 host 1.45 speeds 48 noise 0.022 mas 2.61 km/s: ratio 0.963 +- 0.079, dark costs 0.2 | dark: companion 1.42 K 19.77 P 301 e 0.24
+     two equal normal stars         against dark   +0.3 companion 1.54 host 1.42 ratio 0.911
+     three equal normal stars       against dark   -0.1 companion 1.44 host 1.45 ratio 0.987
+     one normal star                against dark  +84.0 companion 0.97 host 1.09 ratio 0.834
+     normal star + .6 white dwarf   against dark   +1.0 companion 1.48 host 1.37 ratio 0.913
+     normal star + .8 white dwarf   against dark   -0.1 companion 1.45 host 1.46 ratio 0.984
+     normal star + 1.0 white dwarf  against dark   -0.0 companion 1.42 host 1.45 ratio 0.997
+     dark companion 1.42 (68% 1.33-1.51, 95% 1.25-1.61), above 1.38: 67%
+ben correction 0.068 host 1.45 speeds 48 noise 0.022 mas 2.61 km/s: ratio 0.944 +- 0.080, dark costs 0.5 | dark: companion 1.39 K 19.51 P 301 e 0.24
+     two equal normal stars         against dark   -0.3 companion 1.52 host 1.43 ratio 0.912
+     three equal normal stars       against dark   -0.2 companion 1.41 host 1.45 ratio 0.987
+     one normal star                against dark  +65.5 companion 0.97 host 0.92 ratio 0.842
+     normal star + .6 white dwarf   against dark   +0.1 companion 1.48 host 1.40 ratio 0.909
+     normal star + .8 white dwarf   against dark   -0.2 companion 1.41 host 1.46 ratio 0.988
+     normal star + 1.0 white dwarf  against dark   -0.0 companion 1.39 host 1.45 ratio 0.998
+     dark companion 1.39 (68% 1.30-1.48, 95% 1.22-1.57), above 1.38: 54%
+tyc2 correction 0.000 host 1.19 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.983 +- 0.042, dark costs 0.2 | dark: companion 1.56 K 13.10 P 2234 e 0.38
+     two equal normal stars         against dark   +1.2 companion 1.71 host 1.15 ratio 0.937
+     three equal normal stars       against dark   -0.1 companion 1.58 host 1.19 ratio 0.993
+     one normal star                against dark  +51.8 companion 3.78 host 1.14 ratio 0.651
+     normal star + .6 white dwarf   against dark   +7.4 companion 1.57 host 1.03 ratio 0.936
+     normal star + .8 white dwarf   against dark   -0.1 companion 1.63 host 1.18 ratio 0.969
+     normal star + 1.0 white dwarf  against dark   -0.1 companion 1.57 host 1.19 ratio 0.996
+     dark companion 1.56 (68% 1.49-1.63, 95% 1.43-1.69), above 1.38: 100%
+tyc2 correction 0.050 host 1.19 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.940 +- 0.040, dark costs 2.2 | dark: companion 1.46 K 12.72 P 2200 e 0.39
+     two equal normal stars         against dark   -2.1 companion 1.59 host 1.20 ratio 0.948
+     three equal normal stars       against dark   -0.4 companion 1.47 host 1.19 ratio 0.994
+     one normal star                against dark  +48.5 companion 3.69 host 1.14 ratio 0.629
+     normal star + .6 white dwarf   against dark   -1.3 companion 1.54 host 1.10 ratio 0.940
+     normal star + .8 white dwarf   against dark   -0.8 companion 1.52 host 1.22 ratio 0.985
+     normal star + 1.0 white dwarf  against dark   -0.1 companion 1.46 host 1.19 ratio 0.998
+     dark companion 1.46 (68% 1.39-1.52, 95% 1.33-1.58), above 1.38: 88%
+tyc2 correction 0.064 host 1.19 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.929 +- 0.040, dark costs 3.2 | dark: companion 1.43 K 12.62 P 2191 e 0.40
+     two equal normal stars         against dark   -2.7 companion 1.57 host 1.23 ratio 0.951
+     three equal normal stars       against dark   -0.5 companion 1.45 host 1.19 ratio 0.994
+     one normal star                against dark  +47.2 companion 3.67 host 1.14 ratio 0.623
+     normal star + .6 white dwarf   against dark   -2.8 companion 1.57 host 1.14 ratio 0.927
+     normal star + .8 white dwarf   against dark   -0.7 companion 1.50 host 1.24 ratio 0.986
+     normal star + 1.0 white dwarf  against dark   -0.1 companion 1.44 host 1.19 ratio 0.999
+     dark companion 1.43 (68% 1.37-1.49, 95% 1.31-1.55), above 1.38: 79%
+tyc2 correction 0.000 host 1.40 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.983 +- 0.042, dark costs 0.2 | dark: companion 1.68 K 13.10 P 2234 e 0.38
+     two equal normal stars         against dark   +4.1 companion 1.76 host 1.22 ratio 0.928
+     three equal normal stars       against dark   -0.1 companion 1.71 host 1.40 ratio 0.989
+     one normal star                against dark  +53.6 companion 4.09 host 1.34 ratio 0.644
+     normal star + .6 white dwarf   against dark  +27.2 companion 1.57 host 1.14 ratio 0.934
+     normal star + .8 white dwarf   against dark   +1.9 companion 1.68 host 1.25 ratio 0.962
+     normal star + 1.0 white dwarf  against dark   -0.2 companion 1.73 host 1.40 ratio 0.984
+     dark companion 1.68 (68% 1.61-1.76, 95% 1.53-1.83), above 1.38: 100%
+tyc2 correction 0.050 host 1.40 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.940 +- 0.040, dark costs 2.2 | dark: companion 1.58 K 12.72 P 2200 e 0.39
+     two equal normal stars         against dark   -1.7 companion 1.76 host 1.35 ratio 0.919
+     three equal normal stars       against dark   -0.6 companion 1.60 host 1.41 ratio 0.991
+     one normal star                against dark  +50.4 companion 4.01 host 1.33 ratio 0.622
+     normal star + .6 white dwarf   against dark   +4.6 companion 1.57 host 1.15 ratio 0.928
+     normal star + .8 white dwarf   against dark   -2.2 companion 1.73 host 1.40 ratio 0.940
+     normal star + 1.0 white dwarf  against dark   -0.3 companion 1.60 host 1.41 ratio 0.995
+     dark companion 1.57 (68% 1.50-1.64, 95% 1.43-1.71), above 1.38: 100%
+tyc2 correction 0.064 host 1.40 speeds 25 noise 0.000 mas 0.00 km/s: ratio 0.929 +- 0.040, dark costs 3.2 | dark: companion 1.55 K 12.62 P 2191 e 0.40
+     two equal normal stars         against dark   -3.1 companion 1.75 host 1.38 ratio 0.919
+     three equal normal stars       against dark   -0.7 companion 1.57 host 1.41 ratio 0.992
+     one normal star                against dark  +49.2 companion 3.99 host 1.33 ratio 0.616
+     normal star + .6 white dwarf   against dark   +1.6 companion 1.57 host 1.17 ratio 0.926
+     normal star + .8 white dwarf   against dark   -3.1 companion 1.75 host 1.43 ratio 0.929
+     normal star + 1.0 white dwarf  against dark   -0.3 companion 1.56 host 1.41 ratio 0.996
+     dark companion 1.55 (68% 1.48-1.61, 95% 1.41-1.68), above 1.38: 99%
+planted ben dark ratio 1.016 scatter 0.081 | two normal stars against dark: median +4.5 (16-84% +1.7 to +8.6); real data +3.2
+planted ben pair ratio 0.911 scatter 0.073 | two normal stars against dark: median -0.4 (16-84% -4.3 to +2.2); real data +3.2
+planted tyc2 dark ratio 0.994 scatter 0.042 | two normal stars against dark: median +0.8 (16-84% -1.1 to +2.7); real data -2.1
+planted tyc2 pair ratio 0.941 scatter 0.042 | two normal stars against dark: median -2.2 (16-84% -4.7 to +0.1); real data -2.1

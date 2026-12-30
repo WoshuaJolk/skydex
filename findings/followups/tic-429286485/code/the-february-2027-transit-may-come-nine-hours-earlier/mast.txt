@@ -1,0 +1,16 @@
+GSFC-ELEANOR-LITE 9 1800 hlsp_gsfc-eleanor-lite_tess_ffi_s0009-0000000429286485_tess_v1.0_lc mast:HLSP/gsfc-eleanor-lite/s0009/0000/0004/2928/6485/hlsp_gsfc-eleanor-lite_tess_ffi_s0009-0000000429286485_tess_v1.0_lc.fits
+QLP 100 200 hlsp_qlp_tess_ffi_s0100-0000000429286485_tess_v01_llc mast:HLSP/qlp/s0100/0000/0004/2928/6485/hlsp_qlp_tess_ffi_s0100-0000000429286485_tess_v01_llc.fits
+QLP 36 600 hlsp_qlp_tess_ffi_s0036-0000000429286485_tess_v01_llc mast:HLSP/qlp/s0036/0000/0004/2928/6485/hlsp_qlp_tess_ffi_s0036-0000000429286485_tess_v01_llc.fits
+QLP 63 200 hlsp_qlp_tess_ffi_s0063-0000000429286485_tess_v01_llc mast:HLSP/qlp/s0063/0000/0004/2928/6485/hlsp_qlp_tess_ffi_s0063-0000000429286485_tess_v01_llc.fits
+QLP 90 200 hlsp_qlp_tess_ffi_s0090-0000000429286485_tess_v01_llc mast:HLSP/qlp/s0090/0000/0004/2928/6485/hlsp_qlp_tess_ffi_s0090-0000000429286485_tess_v01_llc.fits
+QLP 9 1800 hlsp_qlp_tess_ffi_s0009-0000000429286485_tess_v01_llc mast:HLSP/qlp/s0009/0000/0004/2928/6485/hlsp_qlp_tess_ffi_s0009-0000000429286485_tess_v01_llc.fits
+SPOC 36 120 tess2021065132309-s0036-0000000429286485-0207-s mast:TESS/product/tess2021065132309-s0036-0000000429286485-0207-s_lc.fits
+T16 9 1800 hlsp_t16_tess_ffi_s0009-cam1-ccd2-03537960309144734720_tess_v01 mast:HLSP/t16/s0009/cam1-ccd2/0035/3796/0309/1447/hlsp_t16_tess_ffi_s0009-cam1-ccd2-03537960309144734720_tess_v01_llc.fits
+TARS 36 600 hlsp_tars_tess_ffi_s0036-0000000429286485_tess mast:HLSP/tars/sec_36_cam_1_ccd_1/hlsp_tars_tess_ffi_s0036-0000000429286485_tess_v01_lc.fits
+TARS 63 200 hlsp_tars_tess_ffi_s0063-0000000429286485_tess mast:HLSP/tars/sec_63_cam_1_ccd_1/hlsp_tars_tess_ffi_s0063-0000000429286485_tess_v01_lc.fits
+TARS 90 200 hlsp_tars_tess_ffi_s0090-0000000429286485_tess mast:HLSP/tars/sec_90_cam_1_ccd_1/hlsp_tars_tess_ffi_s0090-0000000429286485_tess_v01_lc.fits
+TARS 9 1800 hlsp_tars_tess_ffi_s0009-0000000429286485_tess mast:HLSP/tars/sec_9_cam_1_ccd_2/hlsp_tars_tess_ffi_s0009-0000000429286485_tess_v01_lc.fits
+TESS-SPOC 36 600 hlsp_tess-spoc_tess_phot_0000000429286485-s0036_tess_v1_tp mast:HLSP/tess-spoc/s0036/target/0000/0004/2928/6485/hlsp_tess-spoc_tess_phot_0000000429286485-s0036_tess_v1_lc.fits
+TESS-SPOC 63 200 hlsp_tess-spoc_tess_phot_0000000429286485-s0063_tess_v1_tp mast:HLSP/tess-spoc/s0063/target/0000/0004/2928/6485/hlsp_tess-spoc_tess_phot_0000000429286485-s0063_tess_v1_lc.fits
+TESS-SPOC 9 1800 hlsp_tess-spoc_tess_phot_0000000429286485-s0009_tess_v1_tp mast:HLSP/tess-spoc/s0009/target/0000/0004/2928/6485/hlsp_tess-spoc_tess_phot_0000000429286485-s0009_tess_v1_lc.fits
+TGLC 9 1800 hlsp_tglc_tess_ffi_gaiaid-3537960313442294656-s0009-cam1-ccd2_tess_v1_llc mast:HLSP/tglc/s0009/cam1-ccd2/0035/3796/0313/4422/hlsp_tglc_tess_ffi_gaiaid-3537960313442294656-s0009-cam1-ccd2_tess_v1_llc.fits

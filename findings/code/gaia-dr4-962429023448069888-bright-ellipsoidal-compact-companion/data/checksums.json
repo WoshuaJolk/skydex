@@ -1,0 +1,7 @@
+{
+  "data/gaia_dr4_962429023448069888_rvs_epochs.csv": "8d56e55f2c23b009f59bbca6a3479e23be4d7080640e31c5cdaa3a912af9b713",
+  "data/gaia_dr4_962429023448069888_phase_photometry.csv": "a63c8c01590b5160abeff228b2e9df44d33c9a707e6865f1aadb756a36d57cd0",
+  "data/ellipsoidal_population_audit.csv": "d441ebe79c059ef8b384f4f74b01b6a2861dcbb7b406522b33e278fd015cde77",
+  "data/calibration_and_physics.json": "469488e902ea8e74c156300f6d24033d30f456e7af63bccc5940b86e251306f3",
+  "figure.webp": "a7616c066137ac264f0daa64e3f75ecf69d48d70016465e10e04fb2475b76e40"
+}

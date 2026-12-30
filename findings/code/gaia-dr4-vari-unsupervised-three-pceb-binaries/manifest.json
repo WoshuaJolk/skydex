@@ -1,0 +1,28 @@
+{
+  "finding_id": "gaia-dr4-vari-unsupervised-three-pceb-binaries",
+  "sha256": {
+    "confirmed_pceb_binaries.csv": "6fa6cbb27112fc7251a9218d351356aa23500a0176de362cf0f1ef58aaac2cfd",
+    "gaia_dr4_epoch_phot_3pceb.csv": "a991027190aab77265790139ef2f8daf5da948fd962918cca9d28efd87ba64a3",
+    "ztf_3040933293356229632_eclipse_proof.csv": "853ea79b1f5f956174c610dffc833423b5db7d732dadefb44ef66ab6002e1754"
+  },
+  "dpac_blindspot_audit": {
+    "n_pure_seeds_in_gaia": 1589,
+    "n_in_vari_unsupervised": 1284,
+    "n_caught_dpac_targeted": 1184,
+    "n_in_vu_missed_by_dpac": 186,
+    "n_union_vu_or_dpac": 1370,
+    "union_recall_boost": 1.157,
+    "ultracompact_vu_missed": 28,
+    "ultracompact_vu_total": 326,
+    "sdbv_zz_vu_missed": 158,
+    "sdbv_zz_vu_total": 958
+  },
+  "null_calibration_n287": {
+    "n_total": 287,
+    "fp_at_5pct_thr": 12,
+    "fp_at_1pct_thr": 2,
+    "vade_faint_oof_roc_auc": 0.9371,
+    "vade_bright_oof_roc_auc": 0.9029
+  },
+  "obmt_2228_2243_bit12_dropped": 0
+}

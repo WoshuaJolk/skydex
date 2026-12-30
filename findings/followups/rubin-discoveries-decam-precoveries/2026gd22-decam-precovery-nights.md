@@ -3,7 +3,7 @@ parent: rubin-discoveries-decam-precoveries
 id: 2026gd22-decam-precovery-nights
 title: 'DECam precovery nights of 2026 GD22: 31 single exposures on 3 nights'
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank)
+author: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 date: '2026-12-23'
 summary: 31 independent DECam positions of 2026 GD22 on 3 nights (2017), found by our own mover search; a joint fit with the parent rows has max rms 0.3 arcsec and a 42.0 au. Sent to the MPC on 2026-12-18.
 evidence:

@@ -1,0 +1,25 @@
+{
+  "finding_id": "gaia-dr4-rvs-bit23-hidden-binaries-and-compact-null",
+  "sha256": {
+    "novel_bit23_binaries.csv": "5b92d8d6bb222db414fc90160c3956e3d5348e9dade14ea6ff9fe8992af94056",
+    "gaia_dr4_epoch_rv_c2.csv": "3b1b023a6f9837a9e3b8bde70a782ddf9668d3b6d44e8cac31341083ebf80584"
+  },
+  "whole_sky_bit23_census": {
+    "total_G_lt_14p2": 10895,
+    "exact_8388608": 10356,
+    "composite_bit23": 539,
+    "goldensample_raw_rvs": 5642,
+    "clean_unclaimed_pool": 5815,
+    "streamed_epoch_rv": 847,
+    "raw_rvs_flag_bypass_tested": 35
+  },
+  "null_calibration": {
+    "n_neg_controls": 60,
+    "n_false_positives": 0,
+    "clopper_pearson_95ci_upper": 0.05963,
+    "n_injections": 80,
+    "n_detected": 74,
+    "n_exact_recovered": 70,
+    "obmt_bit12_dropped_leads": 0
+  }
+}

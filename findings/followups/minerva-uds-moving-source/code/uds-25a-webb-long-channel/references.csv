@@ -1,0 +1,10 @@
+filename,link,sha256
+sun2.fits,https://ssb.stsci.edu/trds/calspec/sun_mod_001.fits,2622479d6582669c5218a726b7d8ef1555a963a8ecc59bb86b454c737d90510f
+F140M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F140M,fceaf21c5dc16d3e3b203e408308429c22f107bd561cd9d3acddd270165f47e3
+F162M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F162M,25a6dbfaec1402be8040fce3a1ffddbeee2286a3468eab5babd7d6f6fe4f7a1e
+F182M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F182M,3268de1d48581ab962c3013bb423ea5b0b5082ce251e10f7ef551a3455a1f299
+F210M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F210M,cf07c8fab17942475692d0469284d3559a52532217a72872a4c9d93bede427bd
+F250M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F250M,07e3678763738b3938b8e7f3a510f73d920d40b7d24cc8f06475c2f7cb870cf4
+F300M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F300M,a2d57edb89db0a89743584584695b68a0a30ea7cae1bc13b15e2b5fffc4d0bc7
+F360M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F360M,83f703bd86c2dcc03b822cbc719a364760075dcd3f01bd4526ed5621160dcd4b
+F460M.xml,https://svo2.cab.inta-csic.es/theory/fps/fps.php?ID=JWST/NIRCam.F460M,3363d5e693042110506d8f08a8c0c7aa3feb2e3e0663cf3a44b0a43798dee534

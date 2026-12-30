@@ -1,4 +1,4 @@
-"""Which bound orbits fit the Roman positions of four slow bodies?  Python 3 with numpy; reads astrometry.csv beside this file.
+"""Which bound orbits fit the Roman positions of these slow bodies?  Python 3 with numpy; reads astrometry.csv beside this file.
 
 For every distance from Roman and every line-of-sight speed below escape speed, the place and the motion across the sky are fitted
 to the positions (two-body motion about the barycentre, Roman's own position from the image headers).  Orbits with chi-square within
@@ -66,7 +66,7 @@ class Track:
 
 def grid(track, step, n_v):
     rows, p = [], np.zeros(4)
-    for rho in np.arange(24.0, 62.0, step):
+    for rho in np.r_[np.arange(12.0, 24.0, step / 8), np.arange(24.0, 62.0, step)]:
         solve = np.linalg.pinv(track.jacobian(p, rho) * track.w[:, None])
         for v_los in np.linspace(-1, 1, n_v) * math.sqrt(2 * GM / rho):
             p, chi = track.fit(rho, v_los, p, solve)

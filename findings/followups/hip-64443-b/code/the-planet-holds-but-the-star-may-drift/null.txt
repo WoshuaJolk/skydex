@@ -1,0 +1,2 @@
+400 fakes, no drift: fitted free jump median 41.4, 16-84% 11.7 to 66.3; 96.5 or more: 9
+real: drift improves chi2 by 3.7, 2.82 +- 1.06 m/s/yr; fakes at least as good: 32, with positive drift: 11

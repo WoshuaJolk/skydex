@@ -1,0 +1,9 @@
+orbit from the speeds alone: P 12.6 yr, e 0.30, least mass 1.39 Jupiters
+sky path better by 8.2 with mass 1.43 Jupiters, tilt 104, node 105
+masses within 4 of the best: 1.39-1.68
+random noise, 20000 tries: as good 0.665% (95% of them below 1.7)
+real scatter of the visits shuffled, 20000 tries: as good 0.460%
+the same orbit at a wrong time (years shifted: gain): 0.0: 8.2; 1.1: 7.8; 2.1: 10.2; 3.2: 12.1; 4.2: 13.5; 5.3: 14.5; 6.3: 14.8; 7.4: 12.6; 8.4: 6.8; 9.5: 3.2; 10.5: 9.6; 11.6: 13.7;
+Gaia visits only: gain 3.8, mass 1.39
+without one visit: gain 5.0 to 13.1
+planted planets of 1.52 Jupiters: gain 32.4 (middle 68% 22.2-46.2), mass found 1.55 (1.41-1.76)

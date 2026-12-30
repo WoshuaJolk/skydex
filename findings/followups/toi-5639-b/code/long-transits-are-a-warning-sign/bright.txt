@@ -1,0 +1,2 @@
+as seen: M_G 6.65, colour 1.39; 71 stars, median 6.84, share as bright or brighter 0.056
+without dust: M_G 6.50, colour 1.32; 89 stars, median 6.65, share as bright or brighter 0.169

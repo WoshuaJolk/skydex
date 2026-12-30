@@ -1,0 +1,11 @@
+P 124.1 e 0.65 K 37.4 chi2 29 sky +3.0 | predicts for 2012 and 2013: [-62.8 -61. ], seen -54, -63.9
+P 41.0 e 0.64 K 42.8 chi2 40 sky -4.1 | predicts for 2012 and 2013: [-33.7 -32.6], seen -54, -63.9
+P 77.6 e 0.72 K 54.6 chi2 43 sky +6.1 | predicts for 2012 and 2013: [  1.5 -56.3], seen -54, -63.9
+P 10.6 e 0.80 K 40.5 chi2 50 sky -2.6 | predicts for 2012 and 2013: [-43.6 -51.9], seen -54, -63.9
+P 13.1 e 0.74 K 36.1 chi2 50 sky -1.5 | predicts for 2012 and 2013: [-32.5 -40.7], seen -54, -63.9
+P 348.4 e 0.80 K 51.9 chi2 51 sky +63.8 | predicts for 2012 and 2013: [-64.4 -67.6], seen -54, -63.9
+P 367.1 e 0.43 K 36.4 chi2 53 sky +108.4 | predicts for 2012 and 2013: [6.5 7.5], seen -54, -63.9
+P 32.3 e 0.70 K 40.1 chi2 55 sky -0.4 | predicts for 2012 and 2013: [-56.7  20. ], seen -54, -63.9
+P 120.6 e 0.80 K 76.0 chi2 57 sky +17.5 | predicts for 2012 and 2013: [-33.7 -26.4], seen -54, -63.9
+P 24.6 e 0.80 K 49.5 chi2 57 sky -3.8 | predicts for 2012 and 2013: [-59.7 -59.2], seen -54, -63.9
+P 367.1 e 0.43 K 36.4 chi2 53 sky +108.4 | predicts for 2012 and 2013: [6.5 7.5], seen -54, -63.9

@@ -1,0 +1,452 @@
+id,tier,evidence,H,D_km_low,D_km_high,arc_years,nights,a_au,e,i_deg,node_deg,peri_deg,true_anomaly_deg,epoch_mjd_tdb,mpc_designation_2026_12_29,mpc_separation_arcsec,earlier_or_other_finder,mathur_audit_verdict
+C009,firm,seen in another archive,6.18,244,345,11.12,14,43.986,0.0857,2.175,79.179,290.015,115.795,61365.001,,,,supported
+C010,firm,seen in another archive,6.8,183,259,7.34,12,44.622,0.0811,2.572,137.429,29.44,317.494,61365.001,,,,supported
+C011,firm,seen in another archive,6.3,231,327,3.31,7,43.826,0.0779,1.681,165.593,308.113,115.75,57163.623,,,,unconfirmed
+C012,firm,seen in another archive,7.63,125,177,10.97,19,149.165,0.7779,10.294,190.352,341.608,20.014,61365.001,,,,supported
+C013,firm,seen in another archive,6.69,193,273,4.35,13,50.666,0.2947,12.492,149.107,329.71,54.412,61365.001,2026 DP91,7.0,Cerati GCT:GCT0313,supported
+C014,firm,seen in another archive,7.45,136,192,2.27,16,39.387,0.1881,5.251,332.038,244.789,280.664,58144.286,2026 EN179,4.5,,supported
+C015,firm,seen in another archive,6.71,191,270,6.95,26,47.154,0.1649,37.137,34.335,163.273,18.292,61365.001,2026 DF90,11.5,Cerati GCT:GCT0333,unconfirmed
+C016,firm,seen in another archive,6.4,221,312,12.13,20,43.669,0.0496,16.661,40.928,70.887,99.304,61365.001,,,,unconfirmed
+C017,lead,seen once in another archive,7.06,163,230,1.19,23,41.748,0.0397,19.352,146.269,148.108,96.04,60934.306,,,Cerati GCT:GCT0122,supported
+C018,firm,seen in another archive,7.81,115,163,0.2,8,57.848,0.3962,17.575,139.288,249.285,2.266,60964.233,,,Cerati GCT:GCT0191,unconfirmed
+C019,firm,seen in another archive,7.81,115,163,1.49,9,43.916,0.2266,24.566,160.417,191.233,41.032,60556.372,,,Cerati GCT:GCT0219,supported
+C023,lead,seen once in another archive,7.42,138,195,0.33,13,39.528,0.197,3.687,238.994,119.533,58.191,61365.001,,,Cerati GCT:GCT0005,confirmed
+C024,lead,seen once in another archive,7.09,161,227,1.05,12,64.266,0.4209,4.458,163.445,252.0,2.964,61365.001,,,Cerati GCT:GCT0002,unconfirmed
+C025,firm,seen in another archive,6.91,174,247,9.26,13,46.905,0.1444,5.498,90.013,38.351,5.734,61365.001,,,,supported
+C026,firm,seen in another archive,8.15,99,139,1.26,7,83.891,0.6027,16.711,128.371,286.964,336.969,59926.091,,,,unconfirmed
+C028,firm,reported to the MPC,6.66,196,277,15.2,19,42.495,0.0262,2.741,17.215,272.243,115.943,61365.001,,,,probable
+C029,firm,reported to the MPC,7.09,161,227,0.25,8,41.728,0.0436,13.102,240.806,100.01,58.706,58408.198,,,,unconfirmed
+C030,firm,reported to the MPC,7.24,150,212,0.4,8,51.509,0.2282,8.025,26.758,16.884,355.436,58407.258,,,,unconfirmed
+C031,firm,reported to the MPC,7.59,128,180,0.18,10,48.127,0.3065,11.887,39.405,30.718,329.753,58398.2,,,Cerati GCT:GCT0094,unconfirmed
+C033,firm,reported to the MPC,7.97,107,151,1.04,7,43.071,0.1709,45.939,44.868,319.549,32.459,58341.341,,,,unconfirmed
+C035,firm,reported to the MPC,6.44,217,306,1.0,9,43.019,0.0427,2.478,113.408,205.94,78.086,61365.001,,,Cerati GCT:GCT0073,unconfirmed
+C038,firm,seen in another archive,6.22,240,339,8.94,15,47.041,0.0394,4.613,61.802,36.522,77.648,61365.001,,,Cerati GCT:GCT0288,supported
+C039,firm,seen in another archive,6.25,236,334,15.13,14,46.205,0.0317,4.628,112.23,280.071,132.556,61365.001,,,,probable
+C040,lead,"seen again, clean, short arc",6.26,235,333,0.01,5,35.481,0.7217,173.582,358.936,186.629,172.006,59163.169,,,,unconfirmed
+C042,lead,seen again on one night only,6.49,212,299,2.05,6,76.231,0.3311,15.039,200.692,291.127,33.981,61036.308,,,,unconfirmed
+C043,firm,seen in another archive,6.5,211,298,9.06,13,46.075,0.1383,27.227,289.173,324.457,238.214,61365.001,,,,unconfirmed
+C044,firm,"seen again, clean, multi-year arc",6.61,200,283,3.18,34,38.679,0.0416,33.064,174.127,194.621,314.432,60673.733,,,Cerati GCT:GCT0160,probable
+C045,firm,"seen again, clean, multi-year arc",6.67,195,275,2.08,6,42.939,0.0443,28.152,339.942,231.379,162.466,58203.706,,,,probable
+C047,firm,seen in another archive,7.58,128,181,10.13,13,47.877,0.2208,25.85,187.718,221.59,27.983,61365.001,,,,probable
+C048,lead,"seen again, clean, short arc",7.82,115,162,0.01,5,33.982,0.157,19.091,218.423,339.047,210.019,59607.049,,,,unconfirmed
+C050,firm,"seen again, clean, multi-year arc",8.14,99,140,1.44,10,45.802,0.1911,17.094,122.9,255.121,12.901,60259.209,,,Cerati GCT:GCT0418,unconfirmed
+C054,lead,"seen again, clean, short arc",6.53,208,294,0.24,5,39.372,0.1928,17.609,155.366,157.625,191.137,60764.087,,,,unconfirmed
+C055,firm,"seen again, clean, multi-year arc",6.92,174,245,3.9,19,41.301,0.0412,19.757,130.134,315.228,51.042,58144.242,,,,probable
+C056,lead,"seen again, clean, short arc",6.96,170,241,0.09,6,148.54,0.7613,28.458,124.458,30.973,30.746,59283.231,,,,unconfirmed
+C058,firm,seen in another archive,7.08,161,228,0.15,9,47.443,0.0635,17.483,104.1,242.201,43.454,59492.257,,,,unconfirmed
+C059,lead,seen once in another archive,7.14,157,222,0.93,20,45.896,0.2334,18.538,135.827,305.676,308.499,60922.276,,,Cerati GCT:GCT0209,unconfirmed
+C060,lead,"seen again, clean, short arc",7.47,135,191,0.14,8,41.935,0.1629,21.831,212.291,143.616,0.669,60169.291,,,,unconfirmed
+C061,lead,"seen again, clean, short arc",7.89,111,157,0.27,7,62.321,0.45,17.576,209.702,202.976,353.677,59530.257,,,,unconfirmed
+C063,firm,seen in another archive,8.28,93,131,0.22,10,55.326,0.3861,23.374,159.815,233.332,1.704,59559.683,,,,unconfirmed
+C064,lead,"seen again, clean, short arc",8.67,78,110,0.97,5,143.141,0.8276,68.205,35.784,324.369,39.102,58068.253,,,,unconfirmed
+C067,firm,seen in another archive,5.81,289,409,13.86,21,40.273,0.0407,17.392,88.519,214.268,60.202,61365.001,,,Cerati GCT:GCT0205,confirmed
+C068,firm,seen in another archive,6.23,239,337,5.29,11,44.344,0.1242,8.603,107.556,129.705,269.666,61365.001,,,Barbaste PB:PBFE26,probable
+C071,lead,"seen again, clean, short arc",6.67,195,275,0.19,10,51.395,0.3068,18.342,41.63,98.74,48.315,59708.19,2026 DA91,41.2,Cerati GCT:GCT0295,unconfirmed
+C072,firm,"seen again, clean, multi-year arc",6.82,182,257,2.08,14,47.658,0.2556,20.061,211.353,164.611,310.081,59862.048,,,Cerati GCT:GCT0178,unconfirmed
+C074,firm,seen in another archive,7.09,161,227,12.99,41,47.386,0.2026,17.356,245.039,285.515,337.776,61365.001,,,Cerati GCT:GCT0176,supported
+C077,lead,"seen again, clean, short arc",7.24,150,212,0.08,5,67.267,0.4584,25.78,19.578,158.337,1.219,57823.757,,,,unconfirmed
+C082,lead,"seen again, clean, short arc",7.86,113,159,0.97,8,43.885,0.0681,1.933,112.099,165.611,76.482,59140.162,,,,unconfirmed
+C083,lead,seen again on one night only,8.08,102,144,0.02,7,184.023,0.8068,19.663,29.035,137.934,20.22,58906.198,,,,unconfirmed
+C084,firm,seen in another archive,8.19,97,137,0.25,10,84.0,0.5794,22.656,88.479,304.066,357.645,59930.586,,,Cerati GCT:GCT0373,unconfirmed
+C085,lead,"seen again, clean, short arc",8.85,71,101,0.22,15,51.84,0.5953,23.004,32.813,131.442,21.407,60082.159,,,,unconfirmed
+C086,lead,"seen again, clean, short arc",9.27,59,83,0.11,6,37.944,0.4716,11.077,348.68,24.322,345.681,60236.657,,,Cerati GCT:GCT0078,unconfirmed
+C092,firm,seen in another archive,5.6,319,451,10.98,14,55.04,0.3851,44.455,164.574,79.624,259.484,61365.001,,,,probable
+C093,firm,"seen again, clean, multi-year arc",5.91,276,391,5.11,9,43.511,0.1828,23.941,129.315,183.434,212.995,61365.001,,,,probable
+C094,firm,seen in another archive,5.98,268,378,6.91,14,44.027,0.1971,42.976,140.812,142.677,276.82,61365.001,,,Cerati GCT:GCT0027,confirmed
+C095,firm,seen in another archive,6.09,254,360,8.99,10,51.46,0.2918,15.648,83.623,201.352,259.34,61365.001,,,Cerati GCT:GCT0109,supported
+C096,firm,seen in another archive,6.23,239,337,15.48,9,63.389,0.4032,26.902,136.354,89.977,310.766,61365.001,,,,probable
+C099,lead,"large, not yet tested in other images",6.34,227,321,0.28,5,55.29,0.3844,12.14,168.42,284.173,265.264,57999.202,,,,unconfirmed
+C100,firm,seen in another archive,6.48,213,301,9.28,11,45.132,0.1515,10.171,221.046,283.855,339.453,61365.001,,,,supported
+C101,firm,seen in another archive,6.48,213,301,13.11,9,45.05,0.1756,27.73,237.939,80.418,33.985,61365.001,,,,confirmed
+C102,firm,"seen again, clean, multi-year arc",6.49,212,299,5.22,9,87.286,0.5643,13.877,268.518,281.313,304.627,61365.001,,,,probable
+C105,lead,seen once in another archive,6.75,188,265,8.03,10,43.579,0.064,8.201,342.767,12.793,144.098,61365.001,,,,probable
+C115,firm,seen in another archive,7.14,157,222,7.02,22,75.976,0.4668,27.448,166.214,347.344,8.212,61365.001,,,Cerati GCT:GCT0430,supported
+C116,lead,"seen again, clean, short arc",6.22,240,339,0.11,9,43.64,0.1217,21.8,189.581,200.239,129.896,61085.172,,,,unconfirmed
+C118,firm,seen in another archive,6.3,231,327,13.09,20,182.795,0.7802,28.756,99.415,296.383,41.237,61365.001,,,,supported
+C122,firm,seen in another archive,6.54,207,292,15.04,13,46.364,0.1321,30.73,126.856,17.41,27.367,61365.001,,,,unconfirmed
+C125,lead,"seen again, clean, short arc",6.79,184,261,0.1,8,43.007,0.0366,1.169,31.518,4.341,204.041,57166.248,,,,unconfirmed
+C126,lead,"seen again, clean, short arc",6.84,180,255,0.2,11,47.248,0.1043,7.704,247.6,189.404,74.455,59307.131,2026 EB179,310.9,,unconfirmed
+C127,lead,"seen again, clean, short arc",6.87,178,251,0.01,6,42.729,0.5311,35.617,236.649,128.629,232.255,57165.298,,,,unconfirmed
+C128,firm,seen in another archive,6.89,176,249,8.01,11,42.961,0.1255,22.447,58.379,160.556,314.092,61365.001,,,,supported
+C134,lead,"seen again, clean, short arc",7.23,150,213,0.1,5,43.667,0.0525,4.517,60.032,187.506,352.445,57166.252,,,Cerati GCT:GCT0243,unconfirmed
+C135,firm,seen in another archive,7.29,146,207,5.99,12,76.061,0.4794,22.034,215.195,227.649,351.154,59252.087,,,,probable
+C136,lead,"seen again, clean, short arc",7.35,142,201,0.1,9,55.169,0.3142,1.686,141.864,98.408,359.984,57166.249,,,,unconfirmed
+C137,lead,"seen again, clean, short arc",7.36,142,200,1.04,5,45.162,0.1603,10.251,80.803,98.884,34.736,57511.291,2026 GU132,375.7,Cerati GCT:GCT0224,unconfirmed
+C138,lead,"seen again, needs a refit",,,,0.1,6,60.074,0.5823,1.13,350.609,155.082,92.582,57166.237,,,,unconfirmed
+C140,lead,"seen again, clean, short arc",7.52,132,186,0.1,7,53.55,0.4456,2.078,4.908,150.162,84.037,57166.239,,,,unconfirmed
+C141,firm,"seen again, clean, multi-year arc",7.52,132,186,1.87,6,43.549,0.037,11.285,356.321,58.891,155.372,57131.352,,,,unconfirmed
+C142,lead,"seen again, clean, short arc",7.58,128,181,0.54,26,42.367,0.1112,12.224,197.349,297.559,16.434,59310.084,,,,unconfirmed
+C144,firm,seen in another archive,7.75,118,168,1.24,20,110.868,0.6631,23.797,172.516,348.556,2.973,61365.001,,,,unconfirmed
+C146,lead,"seen again, clean, short arc",7.77,117,166,0.21,12,45.857,0.2177,23.25,312.77,200.148,0.013,60013.156,,,Cerati GCT:GCT0489,unconfirmed
+C147,lead,"seen again, clean, short arc",7.82,115,162,1.22,15,60.856,0.3769,12.324,190.626,345.173,333.894,59981.776,,,,unconfirmed
+C148,lead,"seen again, clean, short arc",7.84,114,161,0.23,6,55.577,0.3151,29.791,315.672,237.122,321.199,59316.017,,,,unconfirmed
+C150,firm,seen in another archive,7.97,107,151,3.04,10,34.918,0.0585,4.912,213.269,61.251,292.332,57131.322,2015 HO198,4.4,,probable
+C151,lead,"seen again, clean, short arc",8.03,104,147,0.18,5,38.254,0.1854,27.409,41.62,102.457,82.148,56772.337,,,,unconfirmed
+C152,firm,"seen again, clean, multi-year arc",8.04,104,147,1.44,13,104.214,0.6729,20.533,300.911,201.068,8.798,59602.317,,,Cerati GCT:GCT0185,probable
+C153,lead,"seen again, clean, short arc",8.07,102,145,0.3,14,63.702,0.4223,13.66,287.016,230.972,354.685,59313.089,,,,unconfirmed
+C154,firm,seen in another archive,8.1,101,143,2.03,10,39.277,0.1,12.058,240.81,225.191,103.823,57137.058,,,,supported
+C155,lead,"seen again, clean, short arc",8.18,97,137,0.08,8,53.367,0.4082,21.093,171.479,54.946,295.967,61365.001,,,,unconfirmed
+C157,lead,seen; others' unlinked MPC tracklets,10.21,38,54,0.32,11,20.293,0.3816,23.211,310.079,309.129,254.597,60373.21,,,,unconfirmed
+C158,lead,seen once in another archive,5.33,361,511,8.5,15,120.496,0.6631,28.762,126.68,0.114,298.865,61365.001,,,Cerati GCT:GCT0030,probable
+C159,firm,seen in another archive,6.83,181,256,8.06,17,40.446,0.1069,27.527,109.411,287.945,28.08,61365.001,,,Cerati GCT:GCT0045,confirmed
+C160,firm,seen in another archive,7.21,152,215,3.19,10,43.209,0.0743,30.462,106.926,352.536,313.181,58740.367,,,,supported
+C161,firm,seen in another archive,7.45,136,192,9.25,20,46.274,0.2184,21.324,149.693,197.408,80.357,61365.001,,,,probable
+C162,lead,"seen again, clean, short arc",7.45,136,192,0.01,7,41.665,0.0884,19.079,177.854,2.684,217.52,58489.097,,,,unconfirmed
+C164,lead,"seen again, clean, short arc",7.04,164,232,0.09,19,39.526,0.31,15.629,99.757,340.795,314.424,60614.742,2026 XB1,,Cerati GCT:GCT0204,known
+C166,firm,seen in another archive,6.83,181,256,8.13,21,46.009,0.2744,23.795,154.67,317.343,318.693,61365.001,,,Cerati GCT:GCT0264,confirmed
+C167,lead,"seen again, clean, short arc",7.56,129,183,0.01,4,24.027,0.9288,47.4,198.515,167.206,186.032,57132.076,,,,unconfirmed
+C169,firm,seen in another archive,7.06,163,230,11.14,23,96.974,0.5943,29.279,134.012,313.403,357.158,61365.001,,,,probable
+C170,lead,"seen again, clean, short arc",7.26,148,210,0.27,8,44.993,0.1773,25.909,311.816,19.207,4.607,59794.22,,,Cerati GCT:GCT0332,unconfirmed
+C171,firm,"seen again, clean, multi-year arc",7.41,139,196,1.37,17,40.365,0.0636,20.956,138.695,98.369,304.215,60739.247,,,Cerati GCT:GCT0220,unconfirmed
+C172,firm,seen in another archive,7.6,127,179,10.16,9,45.94,0.1938,27.12,182.147,264.76,359.8,61365.001,,,,supported
+C180,lead,seen again on one night only,6.15,247,350,0.95,6,58.826,0.3675,21.932,239.654,228.678,23.433,61365.001,,,Cerati GCT:GCT0349,confirmed
+C181,lead,"seen again, clean, short arc",6.83,181,256,0.14,6,39.591,0.1864,15.876,133.814,45.45,206.65,60578.753,,,,unconfirmed
+C182,lead,"seen again, clean, short arc",6.9,175,248,0.14,6,48.362,0.1916,14.993,286.176,104.377,304.81,59840.59,,,,unconfirmed
+C183,lead,"seen again, clean, short arc",7.0,167,237,0.08,5,44.125,0.2612,8.672,275.816,161.292,263.028,59805.224,,,,unconfirmed
+C187,lead,"seen again, clean, short arc",7.38,140,199,0.01,6,29.719,0.9686,25.85,358.408,179.047,174.37,59138.163,,,,unconfirmed
+C190,lead,"seen again, clean, short arc",7.63,125,177,3.05,3,33.246,0.6749,38.237,157.427,41.916,149.245,56873.317,,,,unconfirmed
+C191,firm,"seen again, clean, multi-year arc",7.79,116,164,1.3,10,38.446,0.0459,26.913,73.36,172.549,152.196,59881.231,,,Cerati GCT:GCT0096,probable
+C192,lead,"seen again, clean, short arc",,,,0.02,4,78.138,0.5964,7.199,251.084,343.288,299.984,58905.28,,,,unconfirmed
+C193,lead,"seen again, clean, short arc",7.98,107,151,3.03,5,64.111,0.5136,11.888,183.817,223.304,78.285,59608.152,,,,unconfirmed
+C195,lead,"seen again, clean, short arc",8.33,91,128,0.3,5,68.997,0.575,14.23,142.007,323.313,291.611,58490.058,,,,unconfirmed
+C199,lead,"seen again, clean, short arc",8.8,73,103,0.01,5,117.182,0.8314,13.004,146.604,167.515,83.459,58490.102,,,,unconfirmed
+C200,firm,seen in another archive,9.0,67,94,2.49,9,39.503,0.1742,22.645,127.582,260.563,25.671,58398.286,,,,supported
+C202,lead,"seen again, clean, short arc",9.33,57,81,0.22,18,32.927,0.4785,19.81,75.798,319.827,348.044,60580.212,,,,confirmed
+C207,lead,"seen again, clean, short arc",6.77,186,263,4.13,5,40.776,0.3297,36.494,357.983,130.734,216.252,56872.371,,,,unconfirmed
+C208,firm,seen in another archive,7.06,163,230,4.11,5,37.658,0.3717,8.804,40.024,154.453,151.803,56872.345,,,,unconfirmed
+C209,lead,"seen again, clean, short arc",7.16,155,220,0.02,6,55.867,0.4045,36.75,357.131,69.415,278.092,56872.379,,,,unconfirmed
+C213,firm,"seen again, clean, multi-year arc",7.02,166,234,1.95,6,43.243,0.0368,3.053,112.886,62.327,321.362,58143.748,,,,unconfirmed
+C215,lead,"seen again, clean, short arc",7.12,158,224,0.01,5,26.659,0.9993,102.349,137.018,181.37,179.076,59644.089,,,,unconfirmed
+C216,firm,"seen again, clean, multi-year arc",7.14,157,222,8.19,9,45.846,0.1674,12.596,245.541,207.795,267.691,60229.106,,,,unconfirmed
+C218,lead,"seen again, clean, short arc",7.85,113,160,0.01,5,35.947,0.1758,2.486,127.005,119.586,250.474,59644.077,,,,unconfirmed
+C219,lead,"seen again, clean, short arc",7.99,106,150,0.08,7,67.007,0.4391,24.851,322.079,168.776,20.99,58526.725,,,,unconfirmed
+C220,firm,"seen again, clean, multi-year arc",8.43,87,122,2.11,7,39.281,0.2122,5.085,131.909,103.601,331.635,57132.304,2026 JN48,91.4,,unconfirmed
+C223,lead,"seen again, clean, short arc",5.99,266,377,0.01,5,72.918,0.9826,138.117,349.252,7.6,166.766,60798.005,,,,unconfirmed
+C224,lead,seen once in another archive,6.12,251,355,3.14,7,70.465,0.5278,7.083,107.748,287.747,96.816,58144.734,,,,unconfirmed
+C226,lead,seen once in another archive,6.38,223,315,8.99,15,45.669,0.1249,4.241,304.447,20.324,155.274,58185.082,,,,supported
+C227,firm,seen in another archive,6.43,218,308,6.13,15,47.989,0.1147,20.703,105.487,339.196,40.988,61365.001,,,,confirmed
+C228,firm,seen in another archive,6.62,199,282,8.09,17,43.887,0.054,2.971,53.42,36.941,54.58,61365.001,,,Barbaste PB:PBFE27;Cerati GCT:GCT0308,supported
+C229,lead,"seen again, clean, short arc",6.63,198,281,0.01,5,32.376,0.4521,1.207,82.813,352.452,154.867,57163.09,,,,unconfirmed
+C230,firm,seen in another archive,6.64,197,279,7.27,10,44.283,0.055,3.81,79.227,100.741,359.312,61365.001,,,,supported
+C231,firm,"seen again, clean, multi-year arc",6.75,188,265,4.19,7,63.505,0.4059,8.988,279.973,130.263,344.507,58407.147,,,,unconfirmed
+C232,firm,"seen again, clean, multi-year arc",6.84,180,255,4.17,12,44.951,0.0889,2.096,61.793,148.983,283.147,58143.246,,,,probable
+C233,firm,"seen again, clean, multi-year arc",6.87,178,251,5.13,8,43.638,0.0482,1.423,93.497,71.919,309.724,58506.165,,,,supported
+C234,firm,"seen again, clean, multi-year arc",6.88,177,250,2.21,5,45.737,0.2025,18.818,94.178,75.333,230.156,58831.111,,,,unconfirmed
+C235,lead,seen once in another archive,6.89,176,249,2.01,7,111.794,0.6874,2.328,218.37,184.533,66.025,58925.11,,,,unconfirmed
+C237,firm,seen in another archive,6.97,170,240,6.14,10,44.005,0.0225,0.656,147.451,195.089,136.905,58911.142,,,,supported
+C238,lead,seen once in another archive,7.06,163,230,2.31,7,43.116,0.0481,6.019,285.336,266.597,280.158,58684.732,,,,supported
+C239,lead,"seen again, clean, short arc",7.06,163,230,0.1,4,44.679,0.1527,4.021,50.642,2.111,77.628,58515.187,,,,unconfirmed
+C240,firm,"seen again, clean, multi-year arc",7.09,161,227,1.07,6,44.655,0.1188,1.529,2.684,26.693,79.286,58467.219,,,,unconfirmed
+C242,firm,"seen again, clean, multi-year arc",7.17,155,219,2.06,18,53.054,0.2599,14.831,136.175,338.16,286.718,57695.11,,,,unconfirmed
+C243,firm,"seen again, clean, multi-year arc",7.17,155,219,2.48,6,45.466,0.1756,7.607,151.816,17.431,306.142,58514.69,,,,probable
+C244,firm,seen in another archive,7.18,154,218,3.3,11,43.312,0.0273,2.603,94.417,354.252,21.196,58481.245,,,,supported
+C245,firm,"seen again, clean, multi-year arc",7.2,153,216,9.13,13,44.604,0.0911,6.456,309.953,119.995,44.161,58485.205,,,,supported
+C246,lead,seen again on one night only,7.21,152,215,0.26,7,73.097,0.496,9.871,283.838,150.554,325.804,58396.271,,,,unconfirmed
+C247,firm,seen in another archive,7.25,149,211,6.11,12,45.81,0.2379,29.887,111.71,39.643,9.221,61365.001,,,,supported
+C248,firm,"seen again, clean, multi-year arc",7.25,149,211,1.05,5,43.877,0.1369,2.295,100.642,35.839,93.235,56972.155,,,,unconfirmed
+C249,lead,"seen again, clean, short arc",7.27,148,209,1.06,7,39.239,0.0697,3.397,234.464,23.645,333.239,57162.63,2025 MX398,85.1,,known
+C250,firm,"seen again, clean, multi-year arc",7.28,147,208,4.07,7,43.581,0.0401,5.756,34.541,185.013,164.618,61365.001,,,,unconfirmed
+C251,lead,seen once in another archive,7.37,141,200,2.09,8,65.232,0.4186,15.664,282.351,67.784,357.413,58065.025,,,,supported
+C252,firm,seen in another archive,7.41,139,196,6.91,13,45.547,0.1044,2.709,125.25,59.849,19.658,61365.001,,,,confirmed
+C254,firm,seen in another archive,7.52,132,186,4.3,12,39.338,0.2236,1.85,44.297,22.139,59.07,61365.001,,,Cerati GCT:GCT0004,probable
+C255,lead,"seen again, clean, short arc",7.52,132,186,0.06,5,40.728,0.0177,24.761,345.37,72.396,117.015,56718.691,,,,unconfirmed
+C256,lead,"seen again, clean, short arc",7.53,131,185,0.34,7,46.789,0.2289,13.186,98.375,61.132,316.724,58485.156,,,,unconfirmed
+C257,lead,"seen again, clean, short arc",7.66,123,175,1.08,6,39.689,0.2972,6.019,240.401,253.858,92.579,56781.276,,,Cerati GCT:GCT0241,unconfirmed
+C258,firm,seen in another archive,7.81,115,163,11.15,16,39.518,0.1769,8.709,185.252,167.904,59.731,61365.001,,,,unconfirmed
+C259,lead,seen once in another archive,7.81,115,163,4.3,10,39.569,0.2007,14.716,110.438,43.215,319.291,58852.286,,,,unconfirmed
+C260,lead,seen once in another archive,7.83,114,161,2.44,10,43.759,0.2423,5.578,146.739,262.39,353.988,58427.205,,,,unconfirmed
+C261,lead,"seen again, clean, short arc",7.93,109,154,0.14,6,42.423,0.0387,18.985,169.465,238.274,355.243,59550.094,,,,unconfirmed
+C262,firm,seen in another archive,7.94,109,153,3.01,9,39.38,0.1188,6.48,275.913,176.894,22.231,58905.067,,,,supported
+C265,firm,"seen again, clean, multi-year arc",8.08,102,144,1.22,6,42.907,0.191,21.312,293.838,190.071,348.483,58546.538,,,,unconfirmed
+C266,firm,seen in another archive,8.09,101,143,5.23,13,39.449,0.2918,6.988,105.489,266.791,47.651,61365.001,,,,probable
+C269,firm,"seen again, clean, multi-year arc",8.26,94,132,1.06,7,39.386,0.1717,2.575,71.273,219.111,298.622,56782.234,2025 MR444,536.2,,unconfirmed
+C271,lead,"seen again, clean, short arc",8.54,82,116,0.01,5,48.35,0.3613,6.522,75.395,297.644,34.269,59608.053,,,,unconfirmed
+C272,lead,"seen again, clean, short arc",8.73,75,107,0.16,7,39.604,0.1617,15.601,115.224,250.072,34.219,56956.145,,,,unconfirmed
+C273,lead,seen; others' unlinked MPC tracklets,9.79,46,65,0.8,10,56.623,0.5751,16.131,146.193,268.84,344.805,57660.213,,,,confirmed
+C277,firm,seen in another archive,6.25,236,334,9.21,11,44.337,0.0876,33.993,13.383,49.021,280.984,61365.001,,,,supported
+C278,lead,"seen again, clean, short arc",6.87,178,251,0.01,6,43.124,0.3878,11.443,255.163,47.801,248.371,57478.856,,,,unconfirmed
+C279,firm,"seen again, clean, multi-year arc",6.9,175,248,3.09,6,41.937,0.1492,19.949,105.825,334.538,104.844,57303.2,,,,unconfirmed
+C280,lead,"seen again, clean, short arc",6.95,171,242,0.13,8,58.304,0.3847,22.26,110.591,1.373,282.534,60616.167,,,,unconfirmed
+C281,lead,"seen again, clean, short arc",6.97,170,240,0.26,9,46.378,0.0924,3.234,148.239,326.92,221.701,58716.787,,,,unconfirmed
+C282,lead,"seen again, clean, short arc",6.99,168,238,0.27,5,28.146,0.7171,29.437,220.935,257.765,202.175,58695.705,,,,unconfirmed
+C286,lead,"seen again, clean, short arc",7.17,155,219,0.01,6,36.077,0.3597,12.413,205.595,127.374,225.017,57132.162,,,,unconfirmed
+C290,lead,seen once in another archive,7.48,134,190,1.06,5,54.997,0.3184,32.105,181.788,245.964,10.854,58880.141,,,,probable
+C291,firm,"seen again, clean, multi-year arc",7.49,134,189,4.15,9,40.807,0.1238,28.462,244.957,243.01,22.246,58134.325,,,,probable
+C292,lead,"seen again, clean, short arc",7.52,132,186,0.1,6,36.787,0.3612,0.573,103.667,3.923,228.954,58707.809,,,,unconfirmed
+C293,firm,seen in another archive,7.55,130,184,12.06,11,39.519,0.1772,26.035,191.69,269.708,350.595,61365.001,,,Cerati GCT:GCT0424,probable
+C294,firm,"seen again, clean, multi-year arc",7.59,128,180,2.03,5,46.308,0.0531,12.394,257.347,257.169,24.115,56738.239,,,,unconfirmed
+C295,lead,"seen again, clean, short arc",7.6,127,179,0.26,5,39.014,0.0669,12.756,339.157,86.836,117.102,57477.228,,,,unconfirmed
+C296,lead,"seen again, clean, short arc",7.66,123,175,0.1,6,38.609,0.0694,19.967,156.499,7.79,172.32,58715.332,,,,unconfirmed
+C297,firm,"seen again, clean, multi-year arc",7.7,121,171,3.04,12,53.038,0.3932,21.89,122.214,2.238,285.437,58406.207,,,,probable
+C298,lead,"seen again, clean, short arc",7.71,121,171,0.27,5,41.258,0.1292,30.298,249.621,86.097,348.1,58695.705,,,,unconfirmed
+C299,lead,"seen again, clean, short arc",7.72,120,170,0.01,5,29.802,0.0808,24.235,158.019,29.058,250.407,59173.245,,,Cerati GCT:GCT0339,unconfirmed
+C305,lead,"seen again, clean, short arc",8.02,105,148,0.06,5,55.032,0.4576,15.594,115.065,264.144,16.563,60625.136,,,,unconfirmed
+C306,lead,"seen again, needs a refit",8.05,103,146,0.1,5,73.787,0.5215,2.039,327.088,327.45,42.048,58715.296,,,,unconfirmed
+C307,lead,"seen again, clean, short arc",8.23,95,134,0.96,5,42.595,0.1864,14.614,108.642,52.41,39.999,59258.867,,,,unconfirmed
+C309,lead,"seen again, clean, short arc",8.34,90,128,0.31,20,53.88,0.4545,26.026,92.639,245.385,33.353,60934.26,,,Cerati GCT:GCT0110,unconfirmed
+C312,lead,"seen again, clean, short arc",8.77,74,105,0.17,6,39.36,0.1703,25.615,191.392,330.67,318.48,60359.252,,,,unconfirmed
+C313,lead,"seen again, clean, short arc",8.83,72,102,0.06,6,53.63,0.5769,33.791,195.381,5.019,314.105,59703.54,,,,unconfirmed
+C314,firm,"seen again, clean, multi-year arc",8.85,71,101,2.47,9,39.344,0.2756,19.541,139.875,265.027,19.429,58864.592,,,,probable
+C315,firm,seen in another archive,8.92,69,98,1.14,7,39.022,0.3587,19.657,169.302,149.474,15.222,58164.631,2025 OH908,84.7,,unconfirmed
+C318,firm,seen in another archive,9.59,51,72,5.17,25,51.409,0.6755,44.684,39.258,332.679,351.816,58087.561,,,Cerati GCT:GCT0085,confirmed
+C319,lead,"seen again, clean, short arc",9.94,43,61,0.1,5,20.818,0.4618,40.275,291.416,258.066,305.137,61136.047,,,,unconfirmed
+C321,firm,seen in another archive,6.4,221,312,8.33,11,50.755,0.2913,19.26,101.759,92.05,19.118,61365.001,,,,confirmed
+C322,firm,seen in another archive,7.45,136,192,9.03,12,45.699,0.2277,17.384,262.727,315.604,331.187,61365.001,2026 DF91,8.7,,probable
+C323,firm,seen in another archive,6.15,247,350,10.07,13,51.912,0.3243,32.636,211.933,236.992,60.27,61365.001,,,,unconfirmed
+C324,firm,"seen again, clean, multi-year arc",6.77,186,263,1.15,12,40.842,0.0432,18.143,124.627,175.032,268.332,59865.292,,,Cerati GCT:GCT0167,unconfirmed
+C326,firm,"seen again, clean, multi-year arc",6.92,174,245,1.09,8,59.25,0.3474,16.636,270.602,226.832,41.293,59643.107,2026 DF89,31.1,Cerati GCT:GCT0225,unconfirmed
+C327,lead,"seen again, clean, short arc",6.95,171,242,0.01,5,42.558,0.8435,16.074,258.442,72.875,207.829,57478.128,,,,unconfirmed
+C328,lead,"seen again, clean, short arc",7.0,167,237,0.09,6,43.974,0.0773,37.922,61.744,144.025,352.749,61170.709,,,,unconfirmed
+C330,firm,"seen again, clean, multi-year arc",7.02,166,234,2.84,22,55.607,0.2989,26.949,171.615,312.799,351.836,60739.122,,,Cerati GCT:GCT0106,unconfirmed
+C335,lead,"seen again, clean, short arc",7.46,135,191,0.39,10,150.109,0.746,37.235,144.271,267.028,328.434,60964.182,,,,unconfirmed
+C338,firm,"seen again, clean, multi-year arc",7.64,125,176,1.96,9,38.699,0.0223,20.326,304.939,27.647,207.838,59643.606,2026 EJ176,2.5,,probable
+C339,lead,"large, not yet tested in other images",7.65,124,175,0.13,5,38.287,0.0687,26.177,126.886,184.657,67.982,60988.152,,,Cerati GCT:GCT0172,unconfirmed
+C340,firm,"seen again, clean, multi-year arc",7.67,123,174,1.2,5,61.944,0.593,6.109,153.964,85.308,92.979,58718.277,,,,unconfirmed
+C341,lead,"seen again, clean, short arc",7.82,115,162,0.01,6,35.725,0.3938,41.721,350.668,64.984,127.456,57478.17,,,,unconfirmed
+C342,lead,"seen again, clean, short arc",7.85,113,160,0.92,7,41.726,0.1144,15.375,332.604,190.791,19.696,57478.665,,,,unconfirmed
+C343,lead,"seen again, clean, short arc",7.86,113,159,0.11,7,61.119,0.445,26.219,94.6,81.257,26.557,61145.227,,,,unconfirmed
+C345,lead,"seen again, clean, short arc",8.15,99,139,0.93,5,236.35,0.9147,108.241,350.121,260.487,305.217,58511.165,,,,unconfirmed
+C347,lead,"seen again, clean, short arc",8.47,85,120,1.02,7,126.599,0.7296,21.97,234.201,288.215,20.949,57832.747,,, Shapley MFTNO1 (first),confirmed
+C349,lead,"seen again, clean, short arc",9.97,43,60,0.07,5,26.581,0.3145,14.384,242.936,304.272,334.028,60322.313,,,,unconfirmed
+C350,lead,"seen again, clean, short arc",10.22,38,54,0.25,16,47.647,0.5897,26.95,328.43,214.892,349.189,59977.338,,,,unconfirmed
+C352,firm,"seen again, clean, multi-year arc",7.69,122,172,1.12,9,55.601,0.4078,49.623,220.028,250.945,357.552,58533.155,,,,unconfirmed
+C479,lead,seen once in another archive,5.74,299,423,2.12,9,45.893,0.1912,28.31,115.406,20.107,85.111,61365.001,2026 EX176,107.2,Cerati GCT:GCT0011,unconfirmed
+C483,lead,seen again on one night only,6.54,207,292,0.06,5,47.895,0.2047,17.846,232.051,283.95,4.384,56719.216,,,,unconfirmed
+C485,lead,"seen again, clean, short arc",7.7,121,171,4.91,6,71.3,0.4785,40.887,177.285,356.443,340.801,59607.174,,,Cerati GCT:GCT0217,supported
+C486,lead,"seen again, clean, short arc",8.93,69,97,0.03,7,40.511,0.5183,36.075,185.801,239.468,88.45,59700.971,,,,unconfirmed
+C495,lead,"seen again, clean, short arc",6.29,232,328,1.18,11,44.125,0.058,2.187,0.704,298.075,205.784,61365.001,,,,unconfirmed
+C496,firm,"seen again, clean, multi-year arc",7.76,118,167,5.24,14,47.793,0.2858,11.749,152.387,32.794,296.185,58504.228,,,,probable
+C498,lead,"seen again, clean, short arc",7.2,153,216,3.3,10,40.756,0.0394,20.723,165.074,172.923,83.237,59252.062,,,,unconfirmed
+C503,firm,"seen again, clean, multi-year arc",5.43,345,488,2.25,12,52.421,0.288,28.116,145.188,213.547,232.308,59697.795,,,Cerati GCT:GCT0414,unconfirmed
+C504,firm,seen in another archive,6.0,265,375,12.42,50,45.819,0.125,22.311,124.524,171.259,286.196,61365.001,2026 ED177,4.6,Cerati GCT:GCT0025,probable
+C506,lead,"seen again, clean, short arc",6.02,263,372,0.07,4,45.896,0.3632,38.919,161.321,322.416,111.702,61365.001,,,,unconfirmed
+C507,lead,"seen again, clean, short arc",6.43,218,308,0.01,4,41.631,0.15,26.559,203.641,255.095,126.889,56802.225,,,,unconfirmed
+C508,lead,"seen again, clean, short arc",7.98,107,151,0.01,3,191.719,0.9022,178.208,138.081,74.073,116.993,58723.981,,,,unconfirmed
+C509,lead,"seen again, clean, short arc",6.5,211,298,0.3,6,47.869,0.2163,27.77,15.322,157.763,75.368,61365.001,,,Cerati GCT:GCT0229,unconfirmed
+C510,firm,"seen again, clean, multi-year arc",6.51,210,297,5.05,11,45.115,0.1053,21.025,74.797,172.853,100.07,61365.001,,,,probable
+C511,lead,"seen again, clean, short arc",6.58,203,287,3.25,7,52.725,0.3346,19.943,68.889,89.0,63.607,56803.128,,,,unconfirmed
+C513,lead,"seen again, clean, short arc",6.68,194,274,0.18,14,46.514,0.0656,28.013,65.334,180.805,338.037,61365.001,2026 GY130,22.3,,unconfirmed
+C514,firm,seen in another archive,6.72,190,269,0.89,5,47.899,0.2246,9.653,79.946,316.44,282.621,61365.001,,,,unconfirmed
+C516,lead,"seen again, clean, short arc",7.3,146,206,0.09,6,99.486,0.5185,66.742,43.675,137.013,38.151,56786.66,,,,unconfirmed
+C517,lead,"seen again, clean, short arc",7.05,164,231,0.15,10,44.508,0.1053,8.877,43.993,133.608,145.16,61365.001,,,,unconfirmed
+C519,lead,"seen again, clean, short arc",7.18,154,218,0.09,8,69.47,0.5856,11.86,117.289,294.286,276.576,61365.001,,,,unconfirmed
+C520,lead,"seen again, clean, short arc",7.86,113,159,0.02,4,37.029,0.9276,3.031,116.618,23.404,165.696,59462.063,,,,unconfirmed
+C521,lead,"seen again, clean, short arc",7.22,151,214,0.26,5,62.14,0.4569,14.16,349.874,257.616,357.411,61365.001,,,Cerati GCT:GCT0062,unconfirmed
+C522,firm,"seen again, clean, multi-year arc",7.37,141,200,2.15,9,51.489,0.321,24.209,134.103,74.467,16.919,61365.001,,,Cerati GCT:GCT0439,unconfirmed
+C523,lead,"seen again, clean, short arc",7.6,127,179,0.01,3,49.995,0.6614,45.782,23.185,74.438,121.724,56776.022,,,,unconfirmed
+C524,firm,"seen again, clean, multi-year arc",7.39,140,198,5.11,13,80.641,0.5623,19.838,261.796,339.07,0.266,61365.001,,,Cerati GCT:GCT0437,probable
+C525,lead,"seen again, clean, short arc",7.41,139,196,2.26,7,44.465,0.0423,2.275,132.18,221.706,318.961,61365.001,,,,unconfirmed
+C526,lead,"seen again, clean, short arc",7.45,136,192,0.17,9,40.545,0.0454,17.816,77.73,11.601,134.36,61365.001,2026 ES176,4.4,Cerati GCT:GCT0395,unconfirmed
+C527,lead,"seen again, clean, short arc",8.13,99,141,0.01,3,35.633,0.9538,8.74,134.362,341.22,191.884,58723.137,,,,unconfirmed
+C528,lead,"seen again, clean, short arc",8.23,95,134,0.01,5,20.666,0.9225,4.893,158.29,251.786,183.65,57165.199,,,,unconfirmed
+C529,firm,"seen again, clean, multi-year arc",7.52,132,186,2.03,9,42.093,0.2071,28.014,202.082,92.048,294.683,61365.001,2026 EO177,17.0,,probable
+C530,lead,"seen again, clean, short arc",7.52,132,186,1.21,9,43.775,0.1862,2.836,136.702,20.754,67.693,61365.001,2015 HJ198,163.8,,unconfirmed
+C531,firm,"seen again, clean, multi-year arc",7.57,129,182,5.46,18,55.611,0.4375,8.035,12.307,248.732,65.93,61365.001,,,Cerati GCT:GCT0382,probable
+C533,lead,"seen again, clean, short arc",7.55,130,184,0.01,3,45.689,0.1512,15.721,275.897,278.607,20.951,56779.088,2026 DB90,550.8,,unconfirmed
+C534,lead,"seen again, clean, short arc",7.74,119,168,0.02,4,45.392,0.5629,26.055,20.254,322.976,247.131,56782.039,,,,unconfirmed
+C535,lead,"seen again, clean, short arc",7.68,122,173,2.17,5,43.939,0.0771,1.573,291.044,158.215,224.49,61365.001,,,,unconfirmed
+C536,firm,seen in another archive,7.63,125,177,0.02,5,52.37,0.3249,27.119,306.0,304.866,54.279,59462.05,,,,unconfirmed
+C537,firm,"seen again, clean, multi-year arc",7.83,114,161,4.33,9,45.4,0.2627,16.085,342.691,300.436,326.339,61365.001,,,Cerati GCT:GCT0050,unconfirmed
+C538,lead,"seen again, clean, short arc",7.86,113,159,0.18,5,43.735,0.0626,0.857,15.392,207.74,91.906,61365.001,,,,unconfirmed
+C539,lead,"seen again, clean, short arc",7.96,108,152,0.14,11,37.913,0.1936,6.975,89.939,342.759,254.523,61365.001,,,,unconfirmed
+C540,lead,"seen again, clean, short arc",8.14,99,140,0.22,5,45.636,0.1722,19.625,267.18,269.342,67.862,61365.001,,,,unconfirmed
+C603,lead,"seen again, needs a refit",6.91,174,247,1.33,7,43.991,0.1779,22.924,277.622,192.423,115.387,61365.0,,,,unconfirmed
+C606,firm,seen in another archive,6.47,214,302,9.88,10,41.092,0.0242,18.703,57.069,37.086,244.042,61365.001,,,Cerati GCT:GCT0322,unconfirmed
+C607,lead,"seen again, clean, short arc",6.93,173,244,1.01,6,42.845,0.1632,28.108,206.407,279.833,91.012,57512.224,2026 FT46,224.6,,unconfirmed
+C609,lead,"seen again, clean, short arc",7.66,123,175,3.45,7,57.754,0.371,31.794,218.675,303.153,16.863,60402.18,,,,probable
+C615,lead,"seen again, clean, short arc",7.58,128,181,1.32,5,52.082,0.2894,33.937,92.838,160.225,335.952,57186.157,,,,unconfirmed
+C617,lead,"seen again, clean, short arc",7.65,124,175,0.05,11,52.358,0.5284,6.282,272.948,58.142,277.209,58560.41,,,,unconfirmed
+C618,lead,"seen again, clean, short arc",7.91,110,156,3.45,6,39.324,0.186,15.033,176.466,115.54,328.821,58628.809,,,,unconfirmed
+C619,lead,"seen again, clean, short arc",7.99,106,150,0.17,7,86.439,0.6252,14.904,58.088,144.234,46.731,58560.402,,,,unconfirmed
+C620,lead,"seen again, clean, short arc",7.99,106,150,0.23,4,43.446,0.0697,2.904,97.009,177.963,43.14,61365.001,,,,unconfirmed
+C621,lead,"seen again, clean, short arc",8.08,102,144,0.17,6,50.593,0.3102,17.387,114.775,125.956,337.479,59343.226,,,,unconfirmed
+C623,lead,"seen again, clean, short arc",8.1,101,143,0.15,5,44.209,0.1527,25.794,125.858,178.22,4.333,58725.0,,,,unconfirmed
+C634,lead,"seen again, clean, short arc",6.38,223,315,6.11,10,47.364,0.0278,28.861,340.125,311.49,11.588,61365.0,,,,probable
+C635,lead,"seen again, clean, short arc",6.81,183,258,2.25,11,54.548,0.3138,25.386,231.708,33.316,283.705,61365.0,,,,probable
+C636,firm,"seen again, clean, multi-year arc",5.6,319,451,8.16,9,47.889,0.2446,14.969,23.087,57.115,234.031,61365.001,,,,probable
+C638,firm,seen in another archive,6.13,250,353,5.4,12,43.961,0.1758,16.237,244.04,98.426,263.967,57162.864,,,Cerati GCT:GCT0072,unconfirmed
+C639,firm,"seen again, clean, multi-year arc",6.23,239,337,5.04,10,88.212,0.7349,15.292,49.391,58.242,115.617,61365.001,,,Cerati GCT:GCT0300,probable
+C640,lead,"seen again, clean, short arc",6.42,219,309,1.08,10,45.484,0.0883,22.876,152.528,327.569,100.151,59726.273,,,Cerati GCT:GCT0149,unconfirmed
+C641,firm,"seen again, clean, multi-year arc",6.42,219,309,4.07,8,38.222,0.0564,27.807,29.04,318.32,260.833,61365.001,,,,probable
+C642,lead,"seen again, clean, short arc",6.42,219,309,1.06,5,39.298,0.0958,8.064,265.639,44.798,297.418,56986.212,,,,unconfirmed
+C643,firm,seen in another archive,6.6,201,284,8.04,11,44.236,0.0724,2.279,84.562,299.678,234.369,61365.001,,,,probable
+C644,lead,"seen again, clean, short arc",6.6,201,284,1.95,8,47.5,0.0822,13.821,250.799,13.648,333.262,57166.171,2026 GF132,13.5,,unconfirmed
+C645,lead,"seen again, clean, short arc",6.68,194,274,0.2,6,146.492,0.7795,22.05,148.882,191.837,324.003,59373.851,,,,unconfirmed
+C646,lead,"seen again, clean, short arc",6.73,189,268,2.91,10,39.451,0.1095,17.561,210.545,168.769,290.906,60800.378,,,,unconfirmed
+C649,lead,"seen again, clean, short arc",6.83,181,256,1.08,10,44.11,0.0516,1.91,110.016,316.617,156.543,56777.275,2026 EZ175,333.4,,unconfirmed
+C650,firm,"seen again, clean, multi-year arc",6.83,181,256,5.32,6,43.633,0.1461,6.73,65.44,16.351,148.715,61365.001,,,,unconfirmed
+C651,firm,"seen again, clean, multi-year arc",6.87,178,251,5.93,8,47.772,0.1106,8.745,192.406,21.438,108.934,61365.001,,,,unconfirmed
+C652,lead,"seen again, clean, short arc",6.88,177,250,0.18,10,93.395,0.6638,16.799,157.515,152.044,277.046,61145.322,,,Cerati GCT:GCT0186,unconfirmed
+C653,lead,"seen again, clean, short arc",6.88,177,250,5.15,9,43.722,0.0687,4.256,95.745,300.519,194.923,57165.144,,,,unconfirmed
+C654,lead,"seen again, clean, short arc",6.88,177,250,7.1,8,43.719,0.0982,3.612,122.651,299.32,165.062,57163.083,,,,probable
+C655,firm,"seen again, clean, multi-year arc",6.89,176,249,4.5,12,44.125,0.1379,14.043,30.948,335.75,326.02,61365.001,,,,probable
+C656,lead,"seen again, clean, short arc",6.91,174,247,0.9,5,29.876,0.5137,70.257,55.622,7.853,180.224,57163.171,,,,unconfirmed
+C657,lead,"seen again, clean, short arc",6.92,174,245,3.38,6,39.946,0.0582,28.419,149.812,323.662,189.586,59374.32,,,,unconfirmed
+C658,firm,seen in another archive,6.93,173,244,3.3,10,56.343,0.3707,6.401,342.504,304.551,308.874,57163.164,,,,probable
+C659,lead,"seen again, clean, short arc",6.98,169,239,5.28,9,43.834,0.0584,8.203,268.09,256.969,73.968,57165.24,2025 MP443,9.1,,unconfirmed
+C660,lead,"seen again, clean, short arc",6.98,169,239,2.24,8,55.171,0.3258,13.591,40.036,172.003,27.134,57165.239,,,,unconfirmed
+C661,lead,"seen again, clean, short arc",7.45,136,192,1.14,21,52.238,0.2317,35.886,59.959,122.931,31.435,60790.249,2026 EM179,0.8,Cerati GCT:GCT0177,unconfirmed
+C662,lead,"seen again, clean, short arc",7.01,167,236,1.84,6,41.042,0.0584,35.112,139.13,328.021,197.558,59372.373,,,,unconfirmed
+C663,lead,"seen again, clean, short arc",7.03,165,233,0.82,6,45.486,0.1422,9.007,31.775,220.59,347.923,57165.239,,,,unconfirmed
+C664,firm,"seen again, clean, multi-year arc",7.06,163,230,4.22,12,141.685,0.746,26.608,49.231,222.23,349.142,61365.001,,,,probable
+C665,lead,"seen again, clean, short arc",7.06,163,230,1.17,10,48.084,0.2698,11.127,216.897,260.386,103.187,56779.643,2014 HJ210,29.1,Cerati GCT:GCT0274,unconfirmed
+C666,firm,"seen again, clean, multi-year arc",7.06,163,230,1.85,8,44.274,0.0334,2.637,179.168,214.708,200.799,61365.001,2014 HG209,1.9,,unconfirmed
+C668,lead,"seen again, clean, short arc",7.07,162,229,2.87,7,43.827,0.19,6.519,90.502,42.554,98.011,57163.146,,,,unconfirmed
+C669,lead,"seen again, clean, short arc",7.07,162,229,4.94,7,25.754,0.9899,4.96,50.298,348.989,178.268,58576.257,,,,unconfirmed
+C670,lead,"seen again, clean, short arc",7.09,161,227,2.04,12,39.401,0.214,4.342,23.96,334.074,249.135,58559.406,,,Cerati GCT:GCT0251,unconfirmed
+C671,firm,"seen again, clean, multi-year arc",7.1,160,226,3.22,9,52.332,0.391,12.981,239.626,7.927,68.943,61365.001,,,Cerati GCT:GCT0326,unconfirmed
+C672,lead,"seen again, clean, short arc",7.1,160,226,2.94,7,47.558,0.215,9.972,300.166,301.058,354.704,57125.221,,,,unconfirmed
+C673,lead,"seen again, clean, short arc",7.1,160,226,2.21,7,36.955,0.2365,9.022,199.64,262.87,203.752,59374.351,,,,unconfirmed
+C674,lead,"seen again, clean, short arc",7.1,160,226,1.01,6,45.486,0.2015,23.101,224.728,228.081,123.619,56955.175,,,Cerati GCT:GCT0063,unconfirmed
+C675,lead,"seen again, clean, short arc",7.11,159,225,0.26,8,43.778,0.05,2.484,70.344,310.122,196.025,58608.095,,,,unconfirmed
+C676,firm,"seen again, clean, multi-year arc",7.12,158,224,5.31,9,57.38,0.3528,13.378,47.991,99.776,79.882,61365.001,,,,probable
+C677,lead,"seen again, clean, short arc",7.12,158,224,4.95,7,28.628,0.9619,117.194,35.239,1.389,175.448,56773.199,,,,unconfirmed
+C678,lead,"seen again, clean, short arc",7.14,157,222,3.29,5,47.033,0.1408,2.44,72.175,165.964,337.294,57511.271,,,,unconfirmed
+C680,lead,"seen again, clean, short arc",7.15,156,221,1.27,4,41.158,0.0674,12.378,241.004,79.068,256.061,57509.178,2015 HJ195,353.3,,unconfirmed
+C681,lead,"seen again, clean, short arc",7.16,155,220,0.29,9,43.744,0.0374,11.821,45.667,301.724,228.685,58608.141,,,,unconfirmed
+C682,lead,"seen again, clean, short arc",7.17,155,219,1.27,8,43.34,0.0968,7.272,337.847,338.338,257.054,57103.305,2026 FG47,9.1,,unconfirmed
+C683,lead,"seen again, clean, short arc",7.17,155,219,1.45,7,39.465,0.1154,13.41,330.533,274.257,349.223,57905.111,2026 HO29,6.5,,unconfirmed
+C684,lead,"seen again, clean, short arc",7.21,152,215,1.08,8,42.998,0.0624,2.805,107.714,80.237,37.065,57162.009,,,,unconfirmed
+C685,lead,"seen again, clean, short arc",7.21,152,215,0.98,6,41.472,0.4067,2.804,96.652,96.304,131.434,60553.066,,,,unconfirmed
+C686,lead,"seen again, clean, short arc",7.21,152,215,1.07,7,41.683,0.0651,15.704,260.543,89.399,242.053,57162.598,,,,unconfirmed
+C687,lead,"seen again, clean, short arc",7.21,152,215,2.98,6,23.613,0.7338,70.495,56.842,352.983,192.271,57165.222,,,,unconfirmed
+C688,lead,"seen again, clean, short arc",7.22,151,214,1.2,8,45.578,0.1682,10.093,74.139,171.536,338.636,59711.327,2026 EA177,4.1,Cerati GCT:GCT0340,probable
+C689,lead,"seen again, clean, short arc",7.22,151,214,2.02,6,44.115,0.0697,3.963,121.747,322.305,131.903,56772.709,2026 EP175,84.0,,unconfirmed
+C690,firm,"seen again, clean, multi-year arc",7.23,150,213,2.94,8,44.797,0.0638,2.876,8.983,162.212,80.576,61365.001,,,,probable
+C692,firm,"seen again, clean, multi-year arc",7.25,149,211,6.28,10,46.117,0.0736,4.908,85.018,163.906,353.945,61365.001,,,,unconfirmed
+C693,lead,"seen again, clean, short arc",7.26,148,210,1.06,5,44.78,0.0746,4.428,123.615,234.292,231.609,56781.795,,,,unconfirmed
+C694,lead,"seen again, clean, short arc",7.28,147,208,3.98,7,45.709,0.0523,15.331,325.577,345.407,290.133,58229.313,,,,unconfirmed
+C695,lead,"seen again, clean, short arc",7.34,143,202,0.94,15,41.526,0.113,17.108,98.906,231.829,252.301,61127.379,,,Cerati GCT:GCT0116,unconfirmed
+C696,lead,"seen again, clean, short arc",7.3,146,206,8.13,11,43.139,0.0669,12.227,22.107,144.852,155.978,60574.08,,,,probable
+C697,lead,"seen again, clean, short arc",7.3,146,206,1.14,6,38.91,0.1365,6.315,125.547,128.221,329.547,56803.046,,,,unconfirmed
+C698,firm,"seen again, clean, multi-year arc",7.31,145,205,3.39,10,51.81,0.3363,19.571,105.98,194.08,36.515,61365.001,,,,probable
+C700,lead,"seen again, clean, short arc",7.31,145,205,2.21,5,92.816,0.742,9.512,213.673,1.029,90.809,59373.307,,,,unconfirmed
+C702,lead,"seen again, clean, short arc",7.34,143,202,1.31,13,296.583,0.8757,19.591,179.77,62.322,333.552,59712.741,,,,unconfirmed
+C703,lead,"seen again, clean, short arc",7.34,143,202,0.22,6,69.539,0.4325,23.751,38.433,118.062,58.273,58575.374,,,,unconfirmed
+C704,lead,"seen again, clean, short arc",7.35,142,201,2.86,7,51.564,0.2931,12.634,73.087,131.542,26.11,57163.15,,,,unconfirmed
+C705,lead,"seen again, clean, short arc",7.35,142,201,1.2,8,43.452,0.0724,13.821,94.386,187.135,287.102,59297.788,2026 GL132,81.4,Cerati GCT:GCT0113,unconfirmed
+C706,lead,"seen again, clean, short arc",7.35,142,201,1.07,9,55.807,0.429,7.83,331.778,317.988,308.975,57163.168,,,Barbaste PB:PBFE43,unconfirmed
+C707,lead,"seen again, clean, short arc",7.35,142,201,3.03,7,40.419,0.1323,23.253,104.321,260.639,311.43,60142.33,,,,unconfirmed
+C708,lead,"seen again, clean, short arc",7.36,142,200,1.36,14,45.853,0.1102,4.26,75.547,187.612,60.512,60556.081,2025 NR670,143.9,,probable
+C709,lead,"seen again, clean, short arc",7.36,142,200,0.86,6,44.235,0.1776,29.965,33.836,82.868,125.688,56782.779,,,,unconfirmed
+C710,lead,"seen again, clean, short arc",7.37,141,200,0.47,28,41.944,0.1318,22.573,61.606,215.636,291.919,60785.285,,,Cerati GCT:GCT0112,unconfirmed
+C711,lead,"seen again, clean, short arc",7.37,141,200,1.23,15,41.562,0.0454,21.583,101.854,311.414,271.539,60557.078,,,,probable
+C712,lead,"seen again, clean, short arc",7.38,140,199,1.05,5,35.123,0.3817,52.099,53.206,52.976,122.227,57163.15,,,,unconfirmed
+C713,firm,"seen again, clean, multi-year arc",7.39,140,198,4.05,9,39.613,0.0935,11.634,270.458,259.249,82.987,61365.001,,,,probable
+C714,lead,"seen again, clean, short arc",7.41,139,196,0.1,7,41.542,0.1053,15.475,123.833,96.348,358.96,59350.648,,,Cerati GCT:GCT0119,unconfirmed
+C716,firm,"seen again, clean, multi-year arc",7.42,138,195,4.37,21,43.709,0.2126,20.293,273.604,336.977,66.093,61365.001,,,Cerati GCT:GCT0379,probable
+C717,lead,"seen again, clean, short arc",7.44,137,193,0.95,21,63.016,0.4471,34.156,64.885,199.861,314.254,61127.85,2026 FX46,11.8,Cerati GCT:GCT0162,probable
+C718,lead,"seen again, clean, short arc",7.44,137,193,1.07,8,55.244,0.347,12.22,3.307,169.843,61.23,56837.02,,,,unconfirmed
+C721,lead,"seen again, clean, short arc",7.45,136,192,0.78,6,69.318,0.4867,19.927,12.148,308.352,350.46,59831.548,,,Cerati GCT:GCT0410,unconfirmed
+C723,lead,"seen again, clean, short arc",7.46,135,191,3.01,6,226.841,0.9085,2.524,109.871,199.687,268.022,58577.314,,,,unconfirmed
+C725,lead,"seen again, clean, short arc",7.48,134,190,0.1,5,45.188,0.119,1.785,133.376,19.502,64.484,58608.098,,,Cerati GCT:GCT0434,unconfirmed
+C726,lead,"seen again, clean, short arc",7.49,134,189,1.29,13,60.461,0.425,11.811,107.981,50.67,53.765,59319.259,,,Cerati GCT:GCT0188,unconfirmed
+C728,lead,"seen again, clean, short arc",7.5,133,188,1.06,7,39.638,0.2194,8.51,273.925,346.472,336.041,57162.177,,,Cerati GCT:GCT0273,unconfirmed
+C729,lead,"seen again, clean, short arc",7.51,132,187,0.11,9,56.066,0.3914,11.621,129.952,138.203,304.353,60763.335,2026 ET179,24.5,Cerati GCT:GCT0114,unconfirmed
+C732,firm,"seen again, clean, multi-year arc",7.52,132,186,2.95,20,39.278,0.2727,14.086,32.59,227.69,67.156,61365.001,,,Cerati GCT:GCT0130,probable
+C733,firm,"seen again, clean, multi-year arc",7.52,132,186,4.54,8,43.59,0.1515,4.941,317.514,298.576,340.381,61365.001,,,Cerati GCT:GCT0271,unconfirmed
+C734,lead,"seen again, clean, short arc",7.53,131,185,1.07,5,38.727,0.1336,8.823,309.678,32.25,253.18,57162.099,,,,unconfirmed
+C735,lead,"seen again, clean, short arc",7.54,130,185,1.18,9,76.944,0.5331,16.406,103.884,104.413,6.264,59310.221,2026 EB176,258.1,Cerati GCT:GCT0126,unconfirmed
+C736,lead,"seen again, clean, short arc",7.54,130,185,0.1,5,32.836,0.7021,0.976,101.46,267.661,207.781,58608.078,,,,unconfirmed
+C737,lead,"seen again, clean, short arc",7.55,130,184,1.05,13,39.159,0.1021,6.209,273.251,319.327,15.708,58558.408,,,Cerati GCT:GCT0419,unconfirmed
+C738,lead,"seen again, clean, short arc",7.55,130,184,0.09,9,49.252,0.3092,21.137,94.129,199.518,287.846,61118.361,,,,unconfirmed
+C739,lead,"seen again, clean, short arc",7.55,130,184,3.19,7,55.45,0.3736,20.798,275.456,10.632,26.897,60113.773,,,,unconfirmed
+C740,lead,"seen again, clean, short arc",7.55,130,184,0.09,4,41.842,0.1493,19.466,45.414,89.033,83.372,58609.045,,,,unconfirmed
+C741,lead,"seen again, clean, short arc",7.57,129,182,2.4,9,101.856,0.7075,16.973,151.62,67.198,6.919,59697.865,,,,unconfirmed
+C743,lead,"seen again, clean, short arc",7.57,129,182,0.28,6,42.293,0.1064,23.197,41.182,264.851,271.581,58576.357,,,,unconfirmed
+C744,lead,"seen again, clean, short arc",7.57,129,182,3.99,4,146.051,0.7259,4.735,1.208,262.004,331.406,57164.197,,,,unconfirmed
+C745,lead,"seen again, clean, short arc",7.57,129,182,3.41,9,42.639,0.2542,16.193,87.996,235.643,342.673,59085.717,,,,unconfirmed
+C746,lead,"seen again, clean, short arc",7.58,128,181,1.17,7,43.494,0.0263,5.283,52.746,51.751,113.852,56779.641,,,,unconfirmed
+C747,lead,"seen again, clean, short arc",7.58,128,181,0.08,7,99.397,0.6413,18.58,66.553,171.786,329.715,60760.303,2026 GM134,29.7,,unconfirmed
+C748,lead,"seen again, clean, short arc",7.59,128,180,1.18,9,233.221,0.8443,12.65,81.787,213.385,29.681,60556.093,,,,unconfirmed
+C749,lead,"seen again, clean, short arc",7.59,128,180,3.17,6,42.578,0.0449,1.717,198.718,121.431,257.999,58576.28,,,,unconfirmed
+C750,lead,"seen again, clean, short arc",7.6,127,179,0.1,12,42.665,0.2225,18.788,105.21,178.534,297.346,61128.333,,,Cerati GCT:GCT0393,unconfirmed
+C751,lead,"seen again, clean, short arc",7.6,127,179,0.2,11,43.899,0.1327,18.26,90.089,194.962,292.889,59316.333,,,Cerati GCT:GCT0230,unconfirmed
+C752,lead,"seen again, clean, short arc",7.6,127,179,1.18,8,43.627,0.2819,16.552,146.318,343.228,85.071,59310.207,,,Cerati GCT:GCT0148,unconfirmed
+C753,lead,"seen again, clean, short arc",7.61,126,179,0.46,16,36.463,0.1174,14.766,106.355,256.231,211.966,60787.245,2017 FP262,1.6,Cerati GCT:GCT0168,confirmed
+C755,lead,"seen again, clean, short arc",7.62,126,178,0.18,14,41.929,0.0848,22.743,191.405,14.318,19.258,61138.369,2014 HU209,9.3,,unconfirmed
+C756,lead,"seen again, clean, short arc",7.62,126,178,1.36,7,100.096,0.6175,17.695,125.122,69.719,33.257,59793.083,,,,unconfirmed
+C757,lead,"seen again, clean, short arc",7.62,126,178,0.06,5,52.87,0.2801,12.209,123.532,102.588,357.96,57185.125,,,,unconfirmed
+C758,lead,"seen again, clean, short arc",7.63,125,177,3.36,9,39.393,0.2595,27.656,199.262,44.239,348.714,59296.36,2026 GX131,3.7,Cerati GCT:GCT0262,unconfirmed
+C759,firm,"seen again, clean, multi-year arc",7.64,125,176,3.12,9,41.706,0.0634,22.619,156.993,127.799,37.303,61365.001,,,Cerati GCT:GCT0383,probable
+C760,lead,"seen again, clean, short arc",7.64,125,176,1.17,9,656.698,0.9405,7.06,204.646,48.085,328.382,57137.349,,,,unconfirmed
+C761,lead,"seen again, clean, short arc",7.65,124,175,0.2,15,60.021,0.4199,12.648,57.673,221.826,43.406,60559.08,,,,unconfirmed
+C762,firm,"seen again, clean, multi-year arc",7.65,124,175,7.1,11,39.49,0.2002,7.574,70.094,57.014,115.881,61365.001,,,,probable
+C764,lead,"seen again, clean, short arc",7.68,122,173,0.07,7,45.105,0.1603,12.453,136.943,139.008,294.451,59310.271,,,,unconfirmed
+C765,lead,"seen again, clean, short arc",7.68,122,173,0.01,5,20.444,0.8266,66.195,58.326,13.891,168.927,57164.78,,,,unconfirmed
+C768,lead,"seen again, clean, short arc",7.75,118,168,1.93,9,40.909,0.055,16.113,172.037,95.343,52.836,60503.201,,,,unconfirmed
+C769,lead,"seen again, clean, short arc",7.75,118,168,0.9,7,39.232,0.1886,11.761,280.292,349.257,329.854,57163.793,,,,unconfirmed
+C770,lead,"seen again, clean, short arc",7.75,118,168,2.94,5,55.732,0.4285,8.38,27.92,185.626,23.601,57163.191,,,,unconfirmed
+C771,lead,"seen again, clean, short arc",7.76,118,167,0.04,5,75.43,0.5911,18.157,105.261,176.656,301.489,61138.342,,,,unconfirmed
+C772,firm,seen in another archive,7.77,117,166,0.02,5,142.028,0.8623,25.153,21.952,309.814,266.861,56779.372,,,,unconfirmed
+C773,firm,seen in another archive,7.78,117,165,2.2,6,39.472,0.2379,5.354,74.154,145.09,27.393,59419.04,,,,unconfirmed
+C774,lead,"seen again, clean, short arc",7.79,116,164,5.23,9,39.496,0.2642,12.924,65.093,84.237,83.638,58537.376,,,,probable
+C775,lead,"seen again, clean, short arc",7.81,115,163,0.07,7,42.473,0.3203,21.594,58.904,245.799,263.808,59311.751,,,,unconfirmed
+C776,lead,"seen again, clean, short arc",7.82,115,162,1.02,6,42.588,0.2046,14.516,81.63,86.593,43.902,59530.227,2026 EO179,83.4,Cerati GCT:GCT0164,unconfirmed
+C777,lead,"seen again, clean, short arc",7.82,115,162,4.32,6,682.926,0.9618,27.791,226.325,272.723,65.094,57133.741,,,,unconfirmed
+C778,lead,"seen again, clean, short arc",7.84,114,161,1.11,8,78.563,0.6269,17.737,84.752,65.674,60.642,59313.177,,,,unconfirmed
+C780,lead,"seen again, clean, short arc",7.85,113,160,1.06,5,43.485,0.0918,4.238,133.522,25.174,70.8,56781.384,,,,unconfirmed
+C781,lead,"seen again, clean, short arc",7.87,112,159,0.11,8,46.56,0.1863,3.177,46.57,330.006,306.075,60575.627,,,,unconfirmed
+C782,lead,"seen again, clean, short arc",7.87,112,159,3.17,7,46.089,0.226,0.766,61.169,235.726,280.6,58576.361,,,,unconfirmed
+C783,lead,"seen again, clean, short arc",7.88,112,158,1.27,5,108.034,0.649,25.374,229.06,335.832,13.661,57511.3,2026 HU27,78.5,,unconfirmed
+C784,lead,"seen again, clean, short arc",7.89,111,157,2.32,9,39.444,0.2971,36.905,244.892,305.775,40.38,57162.092,,,Cerati GCT:GCT0252,unconfirmed
+C785,lead,"seen again, clean, short arc",7.89,111,157,4.26,7,39.351,0.1948,5.315,119.34,112.068,6.906,57164.36,,,,unconfirmed
+C786,lead,"seen again, clean, short arc",7.89,111,157,0.11,7,50.658,0.3909,13.231,341.84,64.333,277.733,60535.154,,,,unconfirmed
+C787,lead,"seen again, clean, short arc",7.9,111,156,0.16,8,39.912,0.2347,13.238,89.072,36.947,87.032,59334.251,,,,unconfirmed
+C788,lead,"seen again, clean, short arc",7.9,111,156,0.24,5,42.72,0.1848,13.203,274.507,345.419,324.158,56863.559,,,,unconfirmed
+C789,lead,"seen again, clean, short arc",7.91,110,156,0.26,7,43.702,0.0838,2.914,80.239,151.843,343.913,58608.107,,,,unconfirmed
+C790,lead,"seen again, clean, short arc",7.91,110,156,0.17,6,48.889,0.1801,4.26,65.522,131.354,19.492,58608.058,,,,unconfirmed
+C791,lead,"seen again, clean, short arc",7.93,109,154,0.26,8,43.051,0.0819,2.049,73.738,161.783,341.065,58575.341,,,,confirmed
+C792,lead,"seen again, clean, short arc",7.94,109,153,0.2,6,50.473,0.2985,9.935,18.103,330.616,311.986,60161.004,,,,unconfirmed
+C793,lead,"seen again, clean, short arc",7.95,108,153,1.09,8,44.239,0.2076,29.476,65.188,215.631,294.392,59317.774,,,,probable
+C794,lead,"seen again, clean, short arc",7.96,108,152,1.19,20,47.086,0.2472,18.055,83.404,90.923,44.449,60955.763,,,Cerati GCT:GCT0133,probable
+C795,lead,"seen again, clean, short arc",7.96,108,152,0.19,9,69.359,0.5061,17.108,359.86,324.049,356.434,60574.086,,,Cerati GCT:GCT0384,unconfirmed
+C797,lead,"seen again, clean, short arc",7.99,106,150,1.01,7,43.228,0.0322,2.594,34.197,126.152,56.003,56959.118,,,,unconfirmed
+C798,lead,"seen again, clean, short arc",8.0,106,149,4.22,6,51.356,0.3047,21.062,50.302,155.402,31.552,57164.72,,,,unconfirmed
+C799,firm,"seen again, clean, multi-year arc",8.01,105,149,2.98,7,39.525,0.264,12.675,288.256,319.437,10.633,61365.001,,,,unconfirmed
+C800,lead,"seen again, clean, short arc",8.03,104,147,0.25,5,372.819,0.8974,21.51,249.777,317.98,13.603,56821.623,,,,unconfirmed
+C801,lead,"seen again, clean, short arc",8.04,104,147,3.83,5,527.056,0.9362,19.945,4.031,179.71,21.391,57133.194,,,,unconfirmed
+C803,lead,"seen again, clean, short arc",8.11,100,142,1.17,5,45.118,0.083,3.373,83.24,131.342,2.825,56773.18,,,,unconfirmed
+C805,lead,"seen again, clean, short arc",8.21,96,136,1.07,6,47.651,0.2677,8.879,322.127,224.313,50.222,56809.751,,,,unconfirmed
+C806,lead,"seen again, clean, short arc",8.21,96,136,1.28,7,179.174,0.7929,2.411,108.306,103.698,0.17,56772.626,,,,unconfirmed
+C807,lead,"seen again, clean, short arc",8.21,96,136,0.17,5,84.52,0.56,22.943,19.493,229.354,349.231,56782.13,,,,unconfirmed
+C808,lead,"seen again, clean, short arc",8.3,92,130,0.1,9,44.134,0.2746,31.922,337.339,317.14,22.874,60569.55,,,Cerati GCT:GCT0341,unconfirmed
+C810,lead,"seen again, clean, short arc",8.36,89,126,0.22,10,39.682,0.2233,17.83,171.461,99.196,305.278,59319.263,,,Cerati GCT:GCT0203,unconfirmed
+C811,lead,"seen again, clean, short arc",8.36,89,126,0.01,5,70.041,0.6593,16.092,61.163,246.712,286.72,57164.732,,,,unconfirmed
+C812,lead,"seen again, clean, short arc",8.38,89,125,1.06,5,39.661,0.1326,12.929,209.029,350.42,30.106,56782.238,,,,unconfirmed
+C813,lead,"seen again, clean, short arc",8.42,87,123,0.13,7,43.983,0.2029,12.293,335.911,5.539,340.749,60556.083,,,Cerati GCT:GCT0372,unconfirmed
+C814,lead,"seen again, clean, short arc",8.46,85,121,1.17,8,39.537,0.1303,4.789,55.142,187.468,336.769,56781.734,,,,unconfirmed
+C815,lead,"seen again, clean, short arc",8.51,83,118,2.56,7,32.712,0.1572,8.374,5.867,248.62,345.606,58619.093,,,,unconfirmed
+C816,lead,"seen again, clean, short arc",8.51,83,118,1.17,7,47.269,0.2029,6.615,194.75,26.278,359.189,56773.231,,,,unconfirmed
+C818,lead,"seen again, clean, short arc",8.54,82,116,1.06,5,38.96,0.2733,17.452,249.923,352.914,354.113,57163.186,,,,unconfirmed
+C819,lead,"seen again, clean, short arc",8.6,80,113,0.13,10,40.892,0.3584,6.306,195.85,167.949,309.459,60836.294,2025 OR908,25.3,Cerati GCT:GCT0101,unconfirmed
+C820,lead,"seen again, clean, short arc",8.63,79,112,0.25,7,43.3,0.3542,29.313,68.079,146.217,1.386,60799.239,2026 FJ47,7.1,Cerati GCT:GCT0117,unconfirmed
+C822,lead,"seen again, clean, short arc",8.65,78,111,0.1,6,33.328,0.0114,8.676,82.307,214.473,306.553,57170.314,,,,unconfirmed
+C823,lead,"seen again, clean, short arc",8.65,78,111,1.12,5,55.268,0.4051,30.434,19.523,191.47,6.999,56777.598,,,,unconfirmed
+C824,lead,"seen again, clean, short arc",8.73,75,107,0.22,5,39.965,0.2236,1.069,146.191,68.0,3.419,58611.088,,,,unconfirmed
+C825,lead,"seen again, clean, short arc",8.8,73,103,0.23,9,36.405,0.1795,8.912,135.773,40.482,36.357,60793.213,2026 GB134,15.2,,unconfirmed
+C826,lead,"seen again, clean, short arc",8.87,71,100,0.17,7,38.898,0.3013,12.157,7.815,252.641,336.552,56782.348,,,Cerati GCT:GCT0231,unconfirmed
+C827,lead,"seen again, clean, short arc",8.9,70,99,1.07,6,39.513,0.3092,13.168,8.075,238.438,349.624,57162.089,,,,unconfirmed
+C828,lead,"seen again, clean, short arc",8.91,69,98,0.32,6,40.595,0.2222,5.01,47.398,150.253,20.483,58611.104,,,,unconfirmed
+C829,lead,"seen again, clean, short arc",9.17,62,87,2.02,6,37.822,0.3043,11.76,197.192,309.718,67.061,56773.072,,,,unconfirmed
+C830,lead,"seen again, clean, short arc",10.21,38,54,1.3,8,131.009,0.8646,11.164,243.761,74.555,356.536,58369.08,,,Cerati GCT:GCT0061,unconfirmed
+C831,lead,"seen again, clean, short arc",10.42,35,49,0.39,6,41.449,0.5971,16.532,242.461,298.472,53.954,57164.26,,,,unconfirmed
+C832,lead,"seen again, clean, short arc",11.98,17,24,0.17,14,36.081,0.6747,28.444,48.895,136.176,20.986,60757.358,,,,unconfirmed
+C833,firm,"seen again, clean, multi-year arc",5.45,342,483,10.34,10,48.025,0.1861,25.685,298.06,180.268,200.404,57218.785,2026 KX9,3.8,,probable
+C834,lead,"seen again, clean, short arc",7.61,126,179,4.88,9,108.979,0.6338,27.336,52.919,213.02,331.739,57165.178,,,,unconfirmed
+C835,lead,seen again on one night only,7.74,119,168,0.15,8,42.507,0.0682,29.482,64.29,161.518,347.813,59319.208,,,,unconfirmed
+C836,lead,seen again on one night only,7.81,115,163,3.17,8,45.996,0.2758,0.761,41.663,79.295,97.106,58576.307,,,,unconfirmed
+C837,lead,"seen again, clean, short arc",7.9,111,156,1.05,6,37.499,0.2286,7.898,174.614,297.397,92.869,57131.295,,,,unconfirmed
+C838,lead,seen again on one night only,7.99,106,150,3.26,7,36.252,0.09,10.483,282.483,68.94,325.459,58367.541,,,,unconfirmed
+C839,lead,"seen again, clean, short arc",8.01,105,149,0.14,9,48.108,0.3093,12.58,91.458,265.14,326.022,60556.078,,,,unconfirmed
+C841,lead,"seen again, clean, short arc",8.46,85,121,0.24,5,28.267,0.2927,32.775,45.126,318.394,231.803,57163.656,,,,unconfirmed
+C992,lead,"seen again, clean, short arc",6.67,195,275,1.0,6,58.424,0.3523,43.932,317.734,236.646,11.37,56927.148,,,,unconfirmed
+C993,lead,"seen again, clean, short arc",6.64,197,279,3.54,4,43.518,0.0657,17.115,214.163,232.797,18.164,59172.344,,,,unconfirmed
+C995,lead,"seen again, clean, short arc",7.34,143,202,2.22,5,25.087,0.914,42.975,266.807,146.079,203.958,58239.267,,,,unconfirmed
+C996,lead,"seen again, clean, short arc",8.05,103,146,0.2,5,44.705,0.3439,37.321,275.308,332.741,280.679,58581.0,,,,unconfirmed
+C997,lead,"seen again, clean, short arc",8.43,87,122,2.24,6,37.302,0.1234,44.782,302.753,163.338,69.471,58580.997,,,,unconfirmed
+C998,lead,"seen again, clean, short arc",5.72,302,427,4.97,8,59.807,0.3358,34.413,341.772,288.374,322.623,58586.194,,,,unconfirmed
+C999,lead,"seen again, clean, short arc",7.29,146,207,1.21,8,47.257,0.2667,19.319,71.496,288.258,334.16,60229.06,,,Cerati GCT:GCT0210,probable
+C1000,lead,"seen again, clean, short arc",8.52,83,118,1.53,5,29.376,0.0337,35.004,183.145,191.41,253.012,59645.392,,,,unconfirmed
+C1001,firm,"seen again, clean, multi-year arc",6.6,201,284,3.91,8,42.882,0.1867,29.909,340.249,221.9,50.838,61365.001,,,,unconfirmed
+C1002,lead,"seen again, clean, short arc",7.52,132,186,1.14,5,43.286,0.0929,29.42,79.235,69.57,201.075,60210.361,,,,unconfirmed

@@ -1,7 +1,7 @@
 ---
 id: dso0123-tilted-scattered-tno-2015-2026
 name: DSO0123 (= Cerati GCT0651)
-short_description: Millennium-long orbit tilted 43°, caught as it passed its closest point to the Sun; also listed as GCT0651
+short_description: "Object on a 1,000-year orbit, 36 to 163 au, tilt 43° (also listed as GCT0651)"
 claim: 'Candidate high-inclination scattered or detached object DSO0123 (= Cerati GCT0651): a 99.6 au, e 0.640, i 42.65°, H_V about 7.7 (roughly 90-190 km), measured in 69 single archival exposures on 36 nights, 2015-06-12 to 2026-03-27 (10.8 years). No match in the MPC lists. It is the same object as GCT0651 in Cerati''s catalogue (Skydex gct-archive-407-tnos, 2026-12-24), found independently. Positions submitted to the MPC (2026-12-23T10:24:13.290_0000CReT), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-22'
 viewer: solar-orbit
 coords:
@@ -146,13 +146,9 @@ reported_to: MPC, submission 2026-12-23T10:24:13.290_0000CReT by F. Liao; not ye
 ---
 
 ## Plain-language summary
-This icy body needs about 1,000 years to go around the Sun, and we happened to catch it right at its closest point, which it passed around 2020. It is 36 au away now. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). Over the next five centuries it will climb to about 163 au, more than five times Neptune's distance, where telescopes like these could not see it.
+An object beyond Neptune, probably 90 to 190 km across. Only eight known objects have an average distance of 80 to 150 au, a tilt above 40° and a closest point beyond 35 au. This one moves between 35.8 and 163 au from the Sun, tilted 43°, in about 1,000 years. It was closest around 2020 and is 36 au away now. We measured it on 36 nights over almost 11 years. G. Cerati found the same object independently and lists it as GCT0651.
 
-Its path is also tipped 43 degrees from the plane of the planets, so for much of the lap it is far above or below everything else. It is probably 90 to 190 km across. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, only eight objects combine an orbit this large (80 to 150 au on average) with a tilt above 40 degrees and a closest point beyond 35 au.
-
-The path is known very well, because the object shows up in public images on 36 nights spread over almost 11 years.
-
-**Someone else found it too.** G. Cerati lists the same object as GCT0651 in the [GCT archive catalogue](https://skydex.org/gct-archive-407-tnos), published on Skydex on 2026-12-24. The two finds were made independently; our positions reached the MPC on 2026-12-23.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Objects on large, tilted orbits spend most of their time too far out to be seen. Only those near their closest point are within reach, so each one stands for many more that are hidden.
@@ -167,3 +163,4 @@ Sixty-nine exposures (33 from DECam, 36 from CFHT) on 36 nights fit one orbit wi
 GCT0651 in Cerati's table has a 99.564 au, e 0.6403, i 42.651° and node 17.740°; ours are 99.576 au, 0.6404, 42.651° and 17.741° (barycentric), so they are the same object. Cerati's table marks it as not submitted to the MPC. Credit for finding it should be shared unless the MPC decides otherwise. The positions were uploaded to the MPC by F. Liao (2026-12-23T10:24:13.290_0000CReT); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

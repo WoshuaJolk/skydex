@@ -1,0 +1,28 @@
+J0037 phase steps 424 scatter of dip 281 ppm, median error 222; largest z 4.0 at phase 0.641, most negative -4.8
+  transit: best in +-20 min: 755 +- 228 ppm at +1 min
+   share of all +-20 min windows with a dip as deep: 0.08 ; dips every 4 min: [-179, -63, -229, 144, 570, 755, 244, 36, -374, -554]
+  eclipse: best in +-20 min: 434 +- 235 ppm at +11 min
+   share of all +-20 min windows with a dip as deep: 0.42 ; dips every 4 min: [104, -8, -95, -67, 0, -305, -84, 434, 85, 250]
+J0925 phase steps 335 scatter of dip 183 ppm, median error 153; largest z 2.8 at phase 0.756, most negative -3.6
+  transit: best in +-20 min: 179 +- 148 ppm at -11 min
+   share of all +-20 min windows with a dip as deep: 0.84 ; dips every 4 min: [-26, 179, 179, 109, 33, -29, 16, 25, -85, 21]
+  eclipse: best in +-20 min: 396 +- 141 ppm at +8 min
+   share of all +-20 min windows with a dip as deep: 0.10 ; dips every 4 min: [-142, -222, -162, -65, 102, 410, 396, 142, 55, -90]
+J0037 phase 0.25 sector 3 poly 2 dip 777 +- 375 ppm, 15 orbits
+J0037 phase 0.25 sector 3 poly 3 dip 808 +- 308 ppm, 15 orbits
+J0037 phase 0.25 sector 3 poly 4 dip 453 +- 499 ppm, 15 orbits
+J0037 phase 0.25 sector 30 poly 2 dip 802 +- 273 ppm, 19 orbits
+J0037 phase 0.25 sector 30 poly 3 dip 709 +- 366 ppm, 19 orbits
+J0037 phase 0.25 sector 30 poly 4 dip 82 +- 552 ppm, 18 orbits
+J0037 phase 0.25 sector None poly 2 dip 791 +- 218 ppm, 34 orbits
+J0037 phase 0.25 sector None poly 3 dip 752 +- 258 ppm, 34 orbits
+J0037 phase 0.25 sector None poly 4 dip -93 +- 462 ppm, 34 orbits
+J0037 phase 0.75 sector 3 poly 2 dip 44 +- 374 ppm, 17 orbits
+J0037 phase 0.75 sector 3 poly 3 dip 54 +- 381 ppm, 17 orbits
+J0037 phase 0.75 sector 3 poly 4 dip -508 +- 489 ppm, 17 orbits
+J0037 phase 0.75 sector 30 poly 2 dip -222 +- 296 ppm, 19 orbits
+J0037 phase 0.75 sector 30 poly 3 dip -185 +- 289 ppm, 19 orbits
+J0037 phase 0.75 sector 30 poly 4 dip 342 +- 632 ppm, 19 orbits
+J0037 phase 0.75 sector None poly 2 dip -88 +- 226 ppm, 36 orbits
+J0037 phase 0.75 sector None poly 3 dip -60 +- 205 ppm, 36 orbits
+J0037 phase 0.75 sector None poly 4 dip -108 +- 358 ppm, 36 orbits

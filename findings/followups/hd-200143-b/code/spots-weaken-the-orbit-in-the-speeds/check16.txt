@@ -1,0 +1,4 @@
+2016.38 measured -12.9 (on the old scale, +- 15 from the fibres, its own error and spots)
+forecast of the entry orbits: 2.2, 95% -39.8 to 32.5
+forecast of a constant speed: -3.9
+forecast of a trend: -40.1

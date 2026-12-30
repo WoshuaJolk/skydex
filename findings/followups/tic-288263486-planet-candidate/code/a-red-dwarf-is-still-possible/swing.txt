@@ -1,0 +1,4 @@
+TIC 125287507 visits 36: swing -3 km/s, likelihood range -7.4 to 0.6, limits 95% 6 and 3 sigma 11 km/s = 37 and 72 Jupiter masses | 300 wrong orbits: scatter 5.9 km/s, 95% within 9 km/s, larger than 20 km/s: 0
+   a star of 80 Jupiter masses gives 11.8 km/s: 2.5 errors away (error 5.9); with the wrong orbits, 0.0% scatter that far
+TIC 288263486 visits 40: swing 6 km/s, likelihood range 0.5 to 9.7, limits 95% 13 and 3 sigma 20 km/s = 88 and 138 Jupiter masses | 300 wrong orbits: scatter 10.4 km/s, 95% within 17 km/s, larger than 20 km/s: 7
+   a star of 80 Jupiter masses gives 11.9 km/s: 0.6 errors away (error 10.4); with the wrong orbits, 28.0% scatter that far

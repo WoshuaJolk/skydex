@@ -1,0 +1,28 @@
+tic-115551601-01 all visits: swing -21, gain 7.6, visits 29
+  likelihood 2.5-97.5%: [-29.9 -20.9 -11.2]
+  first half                     swing -23 gain 5.0 | mean speed of these visits -4
+  second half                    swing -14 gain 0.6 | mean speed of these visits 14
+  even visits                    swing -24 gain 7.1 | mean speed of these visits 8
+  odd visits                     swing -20 gain 2.0 | mean speed of these visits 8
+  approaching half of the orbit  swing -50 gain 2.4 | mean speed of these visits 18
+  receding half                  swing -30 gain 2.2 | mean speed of these visits -4
+  leaving out one visit: -22 to -19
+  lines 0.50 times as wide: swing -22 gain 10.6 (fit 59)
+  lines 0.75 times as wide: swing -21 gain 9.7 (fit 69)
+  lines 1.50 times as wide: swing -18 gain 3.6 (fit 77)
+  lines 2.00 times as wide: swing -16 gain 1.9 (fit 78)
+  2000 wrong orbits: swing as large 0.0520, gain as large 0.0010
+tic-161663730-01 all visits: swing +12, gain 5.5, visits 68
+  likelihood 2.5-97.5%: [ 4.3 11.4 18.7]
+  first half                     swing +11 gain 2.6 | mean speed of these visits -46
+  second half                    swing +13 gain 2.6 | mean speed of these visits -52
+  even visits                    swing +23 gain 11.1 | mean speed of these visits -52
+  odd visits                     swing +2 gain 0.1 | mean speed of these visits -48
+  approaching half of the orbit  swing +18 gain 2.4 | mean speed of these visits -52
+  receding half                  swing +8 gain 0.0 | mean speed of these visits -38
+  leaving out one visit: 10 to 15
+  lines 0.50 times as wide: swing +8 gain 3.9 (fit 146)
+  lines 0.75 times as wide: swing +10 gain 5.1 (fit 176)
+  lines 1.50 times as wide: swing +13 gain 4.5 (fit 208)
+  lines 2.00 times as wide: swing +12 gain 2.9 (fit 210)
+  2000 wrong orbits: swing as large 0.0115, gain as large 0.0050

@@ -1,0 +1,7 @@
+date,source,band,magnitude,note
+1954-09-28,"Palomar sky survey plate (USNO-B1.0, field 117)",red,19.28,"catalogue 1431-0108403, 0.4 arcsec from the star"
+1993-12-10,"Palomar second survey plate (USNO-B1.0, field 154)",red,19.34,same entry
+1995-11-30,"Palomar second survey plate (USNO-B1.0, field 154)",near infrared,18.04,same entry
+1998-12-04,2MASS,J,16.586,"02593584+5310463, error 0.13"
+1998-12-04,2MASS,H,15.788,error 0.16
+1998-12-04,2MASS,Ks,15.473,error 0.17

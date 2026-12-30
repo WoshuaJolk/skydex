@@ -1,0 +1,3 @@
+source_id,tic_id,role,ra_deg,dec_deg,G,teff_K,ruwe,rv_invalid_reason,P_d,T_pri_tess_bjd,K1_kms,K_transfer_0param_kms,transfer_F,transfer_p,fM_Msun,plx_raw_mas,plx_bias_mas,plx_corr_mas,M2_min_raw_Msun,M2_min_corr_Msun,tess_pri_depth_mag,tess_sec_depth_mag,obmt_bit12_dropped,compact_companion_proven
+4521370660165991808,TIC 1812822184,NOVEL_ECLIPSING_TRIPLE_OR_QUAD_NON_COMPACT,286.694355,23.156734,13.251,6219,3.14,8388608,2.976849,2460485.39395,56.86,55.26,118.18,1.70e-17,0.0567,0.4412,-0.0538,0.495,0.587,0.587,0.1059,0.1012,0,False
+4054396557024651392,TIC 163984603,NOVEL_LONG_PERIOD_ASTROMETRIC_RV_GIANT_BINARY_PASS_SILVER,262.896512,-33.736061,13.381,6181,2.564,8388608,2545.9,,6.6,,455.93,4.66e-27,0.0815,0.3738,-0.0549,0.4287,1.4,2.3,,,0,False

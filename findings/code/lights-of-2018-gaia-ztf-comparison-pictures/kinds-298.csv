@@ -1,0 +1,299 @@
+ztf_name,word,chance_number,galaxy_ra,galaxy_dec,galaxy_pgc,galaxy_kind,arcsec_from_galaxy,galaxy_i_mag,redshift,redshift_from,light_mag,gaia_pair,true_brightness,ned_galaxy,second_measurement
+ZTF18abumbiw,can't tell,0.00290,0.59048,22.93637,,small,2.1,20.1,,,19.07,yes,,,not asked
+ZTF19abehglu,can't tell,0.00681,2.85443,-3.91388,,small,4.8,19.3,,,20.12,yes,,,not asked
+ZTF19abctypv,can't tell,0.00746,3.53055,21.96821,,small,4.0,19.8,,,19.94,yes,,,not asked
+ZTF19abizwvs,can't tell,0.43577,4.33719,-12.63080,,small,26.4,20.4,,,20.54,yes,,,not asked
+ZTF18acatdeu,can't tell,0.00272,4.38033,23.84154,,small,10.0,16.4,,,20.31,no,,,not asked
+ZTF19abuafzx,can't tell,1.00000,,,,none,,,,,20.81,no,,,not asked
+ZTF18abvuesy,can't tell,0.00180,4.84011,44.20870,,small,6.4,17.1,,,20.68,no,,,not asked
+ZTF18abtmqsi,can't tell,0.06322,5.11177,-13.62997,,small,24.9,18.3,,,20.13,yes,,,not asked
+ZTF18abxgjqx,can't tell,0.00136,6.16964,-0.50556,1548,large,14.7,,,,19.62,yes,,,not asked
+ZTF18abtyqxm,probably an exploding star,0.00045,7.82859,26.59391,,small,4.3,16.2,0.0841,DESI-DR1,20.32,no,-17.7,,not asked
+ZTF19abeztct,can't tell,0.00525,8.33799,10.06083,,small,6.7,18.4,,,19.96,yes,,,not asked
+ZTF18abtpvka,can't tell,0.00252,10.11641,18.28105,,small,3.0,19.3,,,20.17,yes,,,not asked
+ZTF18abnzohi,can't tell,0.00149,10.43107,38.77181,,small,6.2,17.0,,,20.88,no,,,not asked
+ZTF18abmonjs,can't tell,0.00162,10.52663,37.12423,,small,6.0,17.2,,,19.70,yes,,,not asked
+ZTF19abfhysj,can't tell,0.01015,11.68912,-0.34264,,small,10.5,18.1,,,20.49,no,,,not asked
+ZTF18abolmti,can't tell,1.00000,,,,none,,,,,19.94,yes,,,not asked
+ZTF18abvkpxn,can't tell,0.00692,12.78549,32.77421,,small,4.6,19.4,,,20.33,yes,,,not asked
+ZTF18abunncg,probably an exploding star,0.00001,13.05100,-1.11128,1126491,large,1.5,,0.0413,SDSS-DR17,19.11,yes,-17.3,,galaxy
+ZTF18abpenwu,can't tell,0.00438,15.27829,-3.35387,,small,8.0,17.8,,,20.60,no,,,not asked
+ZTF19ablqioi,can't tell,0.35422,16.88101,13.18508,,small,30.8,19.8,,,20.44,yes,,,not asked
+ZTF19aawtdzn,can't tell,0.00269,17.46120,45.10621,,small,4.9,18.4,,,20.04,yes,,,not asked
+ZTF18abncrmo,can't tell,0.01038,17.50470,17.59843,,small,16.5,17.0,,,20.25,no,,,not asked
+ZTF18abtrwix,"probably in that galaxy, distance unknown",0.00035,17.72215,41.54127,,small,1.5,18.7,,,19.72,yes,,,not asked
+ZTF19ablqnxi,can't tell,0.03519,18.39696,-5.61412,,small,12.7,19.1,,,19.95,yes,,,not asked
+ZTF18acckgxs,probably an exploding star,0.00086,19.17508,78.19606,2775840,large,15.8,,0.0437,HECATE,19.36,no,-17.9,,not asked
+ZTF19abjqbne,"probably in that galaxy, distance unknown",0.00094,20.29926,20.38880,,small,2.0,19.1,,,20.41,yes,,,galaxy
+ZTF18abtgmxd,probably an exploding star,0.00037,20.42574,0.07337,,small,3.0,17.0,0.0781,DESI-DR1,19.12,yes,-18.7,,not asked
+ZTF18acsyall,can't tell,0.00235,21.17329,10.45812,,small,4.7,18.3,,,20.39,no,,,not asked
+ZTF20abmdmmo,can't tell,0.00194,21.26720,28.37231,,small,8.8,16.3,,,20.83,no,,,not asked
+ZTF19aabkksm,can't tell,0.00834,22.30852,-10.14607,,small,10.3,17.9,,,20.01,no,,,not asked
+ZTF18adnhgyx,can't tell,0.00402,25.38590,28.34326,,small,4.2,19.1,,,19.51,no,,,not asked
+ZTF19aaagztc,can't tell,0.15085,27.10320,-4.14149,,small,29.4,18.9,,,20.72,no,,,not asked
+ZTF18acekoci,can't tell,0.00277,28.45451,-16.41874,,small,3.8,18.9,,,19.76,yes,,,not asked
+ZTF18actakso,can't tell,0.49490,29.10192,3.23327,,small,38.6,19.8,,,20.39,no,,,not asked
+ZTF19acfxnby,can't tell,0.00228,30.98684,42.66836,,small,7.7,17.0,,,20.64,no,,,not asked
+ZTF19abxuvln,"probably in that galaxy, distance unknown",0.00089,31.07103,41.17252,,small,1.9,19.2,,,20.71,no,,,not covered
+ZTF19ablqqdo,probably an exploding star,0.00050,31.21972,1.89491,7924,large,26.4,,0.0432,DESI-DR1,19.65,yes,-16.8,,not asked
+ZTF18abtgjdj,probably an exploding star,0.00067,33.58382,29.71156,,small,2.9,17.9,0.1110,DESI-DR1,20.06,no,-18.7,,not asked
+ZTF19abkhglo,"probably in that galaxy, distance unknown",0.00101,33.63565,33.94317,,small,1.3,20.0,,,20.75,no,,,not covered
+ZTF19abtsujb,can't tell,0.08183,34.07134,-27.00975,,small,20.4,19.0,,,18.89,yes,,,not asked
+ZTF19abfifrh,"probably in that galaxy, distance unknown",0.00025,34.90128,23.56793,,small,1.1,19.0,,,20.30,yes,,,galaxy
+ZTF19abfihss,probably an exploding star,0.00055,35.97354,42.20606,9101,large,15.9,,0.0435,HECATE,20.16,yes,-16.4,,not asked
+ZTF19aacpjis,can't tell,0.00111,36.22706,43.72466,,small,3.7,18.0,,,20.62,no,,,not asked
+ZTF18acamogy,"probably in that galaxy, distance unknown",0.00076,37.51192,32.82473,,small,3.2,17.9,,,20.56,no,,,not covered
+ZTF18abvldqm,"probably in that galaxy, distance unknown",0.00100,41.27506,-6.09438,,small,5.6,16.7,,,19.51,no,,,not asked
+ZTF19abpfwtz,can't tell,0.06516,41.39387,38.34259,,small,24.2,18.4,,,20.27,yes,,,not asked
+ZTF18acampko,can't tell,0.00180,41.95519,40.94077,,small,3.8,18.5,,,20.23,no,,,not asked
+ZTF19acdhfbz,can't tell,0.00606,42.21266,37.74376,,small,4.9,19.2,,,20.66,no,,,not asked
+ZTF18abxhfqy,"probably in that galaxy, distance unknown",0.00042,43.51960,11.00495,,small,3.5,16.8,,,20.75,no,,,not covered
+ZTF18abvfvgp,can't tell,0.00127,46.37188,-7.59782,,small,6.6,16.6,,,20.40,no,,,not asked
+ZTF18acuizeh,"probably in that galaxy, distance unknown",0.00090,46.58519,20.29635,,small,5.3,16.7,,,20.54,no,,,galaxy
+ZTF18acbyybn,can't tell,0.00175,48.11158,-27.13470,,small,9.6,15.6,,,19.76,yes,,,not asked
+ZTF18abwsffm,can't tell,0.01133,48.16084,-15.39807,,small,4.3,20.1,,,19.45,yes,,,not asked
+ZTF18acebmdd,"probably in that galaxy, distance unknown",0.00065,48.67490,-15.34776,,small,4.2,16.9,,,20.13,yes,,,not asked
+ZTF22abilrdw,"probably in that galaxy, distance unknown",0.00084,51.48390,17.24888,,small,2.9,18.2,,,20.70,yes,,,galaxy
+ZTF18aceafvq,can't tell,0.00174,51.66070,-3.68690,,small,7.4,16.7,,,20.31,yes,,,not asked
+ZTF18adnjmbk,can't tell,1.00000,,,,none,,,,,20.66,no,,,not asked
+ZTF20acmqldx,can't tell,0.00240,54.28131,-10.18126,,small,5.8,17.8,,,19.53,yes,,,not asked
+ZTF18abxheyn,probably an exploding star,0.00033,54.49531,-6.27073,13394,large,27.4,,0.0221,SDSS-DR17,19.39,yes,-15.6,,not asked
+ZTF18abytdjg,can't tell,1.00000,,,,none,,,,,19.97,no,,,not asked
+ZTF18abxiezi,can't tell,0.11002,56.12920,-14.62175,,small,35.6,18.1,,,19.60,yes,,,not asked
+ZTF19aaaicgn,can't tell,1.00000,,,,none,,,,,20.02,yes,,,not asked
+ZTF19abyemgl,can't tell,0.00253,62.19460,2.94759,,small,3.9,18.8,,,20.03,yes,,,not asked
+ZTF19adalqng,"probably in that galaxy, distance unknown",0.00088,64.53361,83.29190,,small,1.5,19.6,,,20.54,no,,,no galaxy tied to it
+ZTF18acecvuw,can't tell,0.00698,65.22539,16.72016,,small,18.5,15.7,,,20.33,no,,,not asked
+ZTF18abuiptp,probably an exploding star,0.00017,65.56571,-3.23716,,small,2.6,16.3,0.0961,DESI-DR1,19.07,yes,-19.2,,not asked
+ZTF18abxisbb,can't tell,0.00152,67.27609,-3.48578,,small,3.6,18.4,,,20.05,no,,,not asked
+ZTF18admssnb,can't tell,1.00000,,,,none,,,,,19.38,yes,,,not asked
+ZTF18acclacc,can't tell,0.00869,71.42134,-11.51924,,small,10.0,18.1,,,20.25,no,,,not asked
+ZTF19aaakdtw,can't tell,1.00000,,,,none,,,,,20.34,no,,,not asked
+ZTF18acmylzv,"probably in that galaxy, distance unknown",0.00105,72.37353,9.31716,,small,6.9,15.9,,,20.42,no,,WISEA J044929.54+091900.6 G z=0.037112 PUN 2014ApJS..210....9B,not asked
+ZTF18adbdnys,"probably in that galaxy, distance unknown",0.00041,73.34725,-9.18923,,small,3.6,16.7,,,19.32,yes,,,galaxy
+ZTF18actbihl,can't tell,0.20267,74.00002,-7.11959,,small,19.9,20.0,,,19.32,yes,,,not asked
+ZTF18abwblgn,can't tell,0.00219,74.52858,-4.35069,,small,5.0,18.1,,,18.99,no,,,not asked
+ZTF18abtmxqy,"probably in that galaxy, distance unknown",0.00080,76.86651,72.87532,,small,4.7,16.9,,,19.11,yes,,,not asked
+ZTF18acvryra,can't tell,0.01105,77.45924,8.61586,,small,3.9,20.3,,,19.70,yes,,,not asked
+ZTF19aabmfst,can't tell,0.00247,78.91023,-13.45701,,small,12.9,14.7,,,20.07,no,,,not asked
+ZTF20acmdrpx,can't tell,0.00861,79.58607,-5.74593,,small,7.0,18.9,,,19.64,yes,,,not asked
+ZTF20acjoxnt,can't tell,0.00137,80.26664,-8.67336,,small,4.2,17.9,,,19.80,yes,,,not covered
+ZTF19aabidyr,can't tell,0.00394,81.42872,80.23595,,small,10.0,17.0,,,19.99,yes,,,not asked
+ZTF20aclhizv,can't tell,0.02234,82.01065,-27.68868,,small,24.0,17.0,,,19.73,yes,,,not asked
+ZTF19abucvof,can't tell,0.11787,84.07988,-8.40793,,small,16.2,19.8,,,19.71,yes,,,not asked
+ZTF19aalwhwl,"probably in that galaxy, distance unknown",0.00030,84.31970,-1.73965,,small,3.7,16.1,,,20.37,yes,,WISEA J053716.72-014422.7 G z=0.125277 PUN 2014ApJS..210....9B,galaxy
+ZTF18acszilk,can't tell,0.00242,84.64120,-2.35097,,small,7.9,17.0,,,20.08,yes,,,not asked
+ZTF19acehpjz,"in that galaxy, but faint",0.00009,85.51998,69.37866,17625,large,49.6,,0.0131,HECATE,19.74,yes,-14.3,,galaxy
+ZTF18abuqjkc,can't tell,0.00182,87.63786,57.92038,,small,9.3,15.8,,,19.13,yes,,,not asked
+ZTF20aajluud,can't tell,0.00139,89.18030,-20.67801,,small,3.8,18.1,,,20.26,yes,,,not asked
+ZTF20aafzbcb,can't tell,0.00586,93.47239,51.36788,,small,19.9,14.7,,,19.90,yes,,,galaxy
+ZTF20acfkuwt,can't tell,0.10362,96.36584,63.80793,,small,26.1,18.8,,,20.24,yes,,,not asked
+ZTF20acjodvn,can't tell,0.06144,100.74568,67.65137,,small,24.8,18.2,,,19.89,yes,,,not asked
+ZTF18abpeyzl,can't tell,1.00000,,,,none,,,,,20.38,no,,,not asked
+ZTF18aaoathy,can't tell,0.00185,103.98087,42.69180,,small,2.8,19.2,,,19.49,yes,,,not asked
+ZTF18abqclbh,can't tell,0.13231,105.03926,48.62619,,small,30.3,18.7,,,19.80,no,,,not asked
+ZTF18abzjcwb,can't tell,0.00419,105.87142,36.27495,,small,14.7,15.6,,,20.44,yes,,,not asked
+ZTF18aahnroa,can't tell,0.00241,113.56251,17.85717,,small,3.6,18.9,,,20.35,yes,,,not asked
+ZTF20abxucat,can't tell,0.12123,116.79178,73.81095,,small,22.2,19.2,,,20.53,no,,,not asked
+ZTF18abyfank,can't tell,0.00471,117.90315,8.28283,,small,5.8,18.6,,,19.88,yes,,,no galaxy tied to it
+ZTF20aacnjgg,can't tell,0.06751,122.71164,-3.26113,,small,29.9,17.9,,,19.11,yes,,,not asked
+ZTF20aclhuui,can't tell,0.45593,123.14400,37.43896,,small,31.7,20.1,,,20.64,no,,,not asked
+ZTF18adovura,can't tell,0.00207,123.27258,52.82338,,small,5.1,18.0,,,20.59,no,,,not asked
+ZTF24aabeqbm,can't tell,0.62389,125.65262,67.08210,,small,34.6,20.4,,,20.30,yes,,,not asked
+ZTF18acvvufn,can't tell,0.11616,126.94825,3.46373,,small,15.1,19.9,,,19.95,yes,,,not asked
+ZTF19aanwgbg,can't tell,0.00169,135.34150,-16.73228,,small,7.4,16.7,,,19.43,yes,,,not asked
+ZTF20acxrlci,can't tell,0.00734,136.69591,30.12131,,small,18.7,15.8,,,20.20,yes,,,not asked
+ZTF20aageuxj,can't tell,0.05449,137.48697,-17.62155,,small,7.9,20.5,,,20.19,no,,,not asked
+ZTF19aahybgy,can't tell,0.71205,138.77913,3.93466,,small,39.0,20.4,,,19.78,yes,,,not asked
+ZTF20aaizeox,probably an exploding star,0.00032,138.82474,-5.33165,1046171,large,17.1,,0.0293,DESI-DR1,19.20,yes,-16.4,,galaxy
+ZTF20aacwhou,can't tell,0.00286,142.99050,73.94670,,small,5.0,18.4,,,20.53,no,,,not asked
+ZTF19aagobme,can't tell,0.00381,143.08787,-9.07480,,small,6.1,18.3,,,19.15,yes,,,not asked
+ZTF21aaiovqg,"probably in that galaxy, distance unknown",0.00073,143.37886,-20.53958,,small,3.2,17.8,,,19.93,yes,,,not asked
+ZTF21aajeqzj,can't tell,1.00000,,,,none,,,,,19.84,yes,,,not asked
+ZTF18acesjqx,"probably in that galaxy, distance unknown",0.00064,146.90952,-13.62244,,small,3.1,17.7,,,19.36,yes,,,not covered
+ZTF19aaaopnu,can't tell,0.00139,148.73757,-3.95165,,small,1.7,19.8,,,20.40,yes,,,not asked
+ZTF19aaoxjcy,can't tell,0.02197,151.31509,0.61032,,small,39.2,14.6,,,20.13,no,,,not asked
+ZTF20aavutiz,can't tell,0.00300,153.79107,-5.73741,,small,2.4,19.9,,,19.74,yes,,,not asked
+ZTF18aaqjitk,can't tell,0.02230,153.79078,59.80745,,small,15.7,18.1,,,20.16,no,,,not asked
+ZTF18aaqqhyj,can't tell,0.00188,155.85440,42.91852,,small,7.4,16.8,,,20.39,no,,,not asked
+ZTF18aavmzpg,can't tell,0.55947,157.12581,59.15607,,small,35.9,20.1,,,20.20,yes,,,not asked
+ZTF18aazwuqy,can't tell,0.00181,157.36184,56.23619,,small,7.5,16.7,,,19.96,no,,,not asked
+ZTF18adjkfgs,can't tell,0.14206,158.21535,65.45409,,small,23.7,19.3,,,19.48,yes,,,no galaxy tied to it
+ZTF18acnogiy,can't tell,0.02171,158.64048,39.58410,,small,5.5,20.2,,,19.18,yes,,,not asked
+ZTF18aaobdgz,probably an exploding star,0.00027,163.08918,55.34401,,small,3.6,15.7,0.0744,SDSS-DR17,19.31,yes,-18.3,,not asked
+ZTF20aaxgioi,probably an exploding star,0.00061,164.52934,7.36895,,small,2.9,17.8,0.0850,DESI-DR1,20.26,yes,-17.7,,galaxy
+ZTF19aaskpgh,can't tell,0.00503,165.31748,3.62810,33234,large,398.1,,,,19.71,yes,,,not asked
+ZTF18aakngsm,can't tell,0.00275,166.95825,38.95404,,small,2.0,20.2,,,19.87,yes,,,no galaxy tied to it
+ZTF18aakparq,probably an exploding star,0.00044,173.97862,64.27996,,small,4.1,16.4,0.0966,DESI-DR1,19.30,no,-19.0,,not asked
+ZTF18aauvcdq,can't tell,0.00147,174.23963,41.95887,,small,2.8,18.9,,,20.25,yes,,,not asked
+ZTF18aaqdroa,can't tell,0.00171,174.40325,31.06980,,small,6.6,17.0,,,20.57,yes,,,not asked
+ZTF18aatvysl,can't tell,0.01528,175.35930,61.25595,,small,4.3,20.4,,,20.67,yes,,,not asked
+ZTF18aaqdqdq,can't tell,0.01937,175.71504,31.91746,,small,15.8,17.9,,,20.49,no,,,not asked
+ZTF18aahswek,can't tell,0.00306,176.63456,9.60334,,small,11.9,15.9,,,19.99,no,,,not asked
+ZTF18aahsgwp,can't tell,0.00616,176.64683,32.67710,,small,4.0,19.6,,,19.59,yes,,,not asked
+ZTF18acvwayv,"in that galaxy, but faint",0.00021,177.85420,-5.69358,157045,large,13.2,,0.0223,DESI-DR1,19.62,yes,-15.4,,galaxy
+ZTF18aahsklf,probably an exploding star,0.00063,177.92700,27.68015,,small,4.6,16.6,0.0510,SDSS-DR17,19.16,yes,-17.7,,not asked
+ZTF18aahsyhs,"probably in that galaxy, distance unknown",0.00061,179.16861,10.21690,,small,3.1,17.6,,,19.18,yes,,,galaxy
+ZTF18adofatc,probably an exploding star,0.00050,181.10782,19.49242,,small,4.8,15.9,0.0688,SDSS-DR17,20.15,no,-17.4,,galaxy
+ZTF18aaryymn,can't tell,0.00165,181.19826,27.90112,,small,2.1,19.6,,,20.38,no,,,not asked
+ZTF19aalzded,can't tell,0.00432,182.32009,-18.60631,,small,11.5,16.8,,,19.17,yes,,,not asked
+ZTF18aawogsq,"probably in that galaxy, distance unknown",0.00067,182.88231,49.30671,,small,3.3,17.7,,,19.72,yes,,,not asked
+ZTF18aaxzkqv,can't tell,0.00222,183.02414,43.34720,,small,9.8,16.1,,,20.64,no,,,galaxy
+ZTF18aahvbis,can't tell,0.00197,183.33236,13.29513,,small,2.3,19.6,,,19.64,yes,,,not asked
+ZTF18aavhvdc,can't tell,1.00000,,,,none,,,,,20.27,no,,,not asked
+ZTF19aaslkuj,can't tell,0.00192,185.57117,-19.62146,,small,9.3,16.0,,,18.93,yes,,,not asked
+ZTF18aaqkvtt,can't tell,0.00294,186.51647,59.24789,,small,2.1,20.2,,,19.86,no,,,not asked
+ZTF18aaiggeg,can't tell,0.00354,186.91084,12.26180,,small,10.2,16.8,,,19.42,yes,,,not asked
+ZTF19aapvbxd,can't tell,1.00000,,,,none,,,,,19.95,no,,,no galaxy tied to it
+ZTF18aajnrph,can't tell,0.00113,187.99432,27.83391,4572782,large,22.0,,,,19.87,yes,,,not asked
+ZTF18aamswwc,probably an exploding star,0.00102,188.11228,40.11410,,small,5.6,16.8,0.0638,SDSS-DR17,20.52,no,-16.8,,galaxy
+ZTF18abhgsdy,can't tell,0.00352,188.18780,68.11542,,small,2.4,20.1,,,20.35,no,,,not asked
+ZTF19aaaqbvy,can't tell,0.00126,189.09818,-4.41100,,small,4.6,17.6,,,19.28,no,,,not asked
+ZTF18aaaohuc,can't tell,0.06707,189.21563,17.59269,,small,38.1,17.2,,,19.26,yes,,,no galaxy tied to it
+ZTF18aceyxxx,can't tell,0.00493,189.41375,59.45996,,small,4.3,19.2,,,20.05,no,,,not asked
+ZTF18aahhsvy,probably an exploding star,0.00076,189.46125,37.37528,,small,5.2,16.5,0.0915,SDSS-DR17,20.61,no,-17.5,,not asked
+ZTF18aahueei,probably an exploding star,0.00010,189.61841,16.54685,,small,1.5,17.2,0.0688,SDSS-DR17,19.37,no,-18.1,,galaxy
+ZTF18aahvcan,can't tell,0.00120,189.91977,9.04492,,small,2.7,18.8,,,20.04,no,,,not asked
+ZTF18aaaoqkx,"probably in that galaxy, distance unknown",0.00086,191.79832,29.49059,,small,1.2,20.0,,,21.00,no,,,galaxy
+ZTF18aaujjmd,probably an exploding star,0.00027,191.96709,58.14399,,small,1.8,18.0,0.1545,DESI-DR1,20.14,no,-19.2,,galaxy
+ZTF18abharvg,can't tell,0.00296,192.86344,67.83699,,small,5.4,18.2,,,20.17,yes,,,not asked
+ZTF19aawvfbo,can't tell,0.00309,193.48453,0.50833,,small,10.3,16.5,,,19.26,yes,,,no galaxy tied to it
+ZTF20aahrwda,can't tell,0.00190,193.79335,-2.16113,,small,11.5,14.5,,,20.61,no,,,galaxy
+ZTF20aajxdme,"in that galaxy, but faint",0.00001,196.05981,-10.33957,45170,large,21.3,,0.0104,HECATE,20.30,yes,-13.0,,galaxy
+ZTF17aaajnkw,can't tell,0.00468,197.73611,34.09870,,small,5.4,18.8,,,19.00,no,,,not asked
+ZTF18aaccdcr,can't tell,0.00269,197.95127,14.51631,,small,11.2,15.9,,,20.61,no,,,galaxy
+ZTF18aamtedi,can't tell,0.00114,200.07960,50.37389,,small,2.9,18.6,,,18.70,yes,,,not asked
+ZTF19aavygyd,can't tell,0.00182,200.51332,-20.45729,,small,5.4,17.6,,,19.84,yes,,,not asked
+ZTF19aaaphht,can't tell,0.00197,200.57351,-3.67668,,small,1.8,20.0,,,20.66,no,,,not asked
+ZTF18aaqlkdr,can't tell,0.56492,200.88976,62.91768,,small,32.7,20.3,,,20.53,no,,,not asked
+ZTF19aadgxdx,can't tell,1.00000,,,,none,,,,,20.45,no,,,not asked
+ZTF18aahxlow,can't tell,0.00693,201.90585,20.16410,,small,5.2,19.2,,,20.16,no,,,not asked
+ZTF20aadyygv,can't tell,1.00000,,,,none,,,,,20.56,no,,,not asked
+ZTF19aavxvnz,can't tell,0.00126,203.68736,-6.30363,,small,3.1,18.5,,,19.95,yes,,,not asked
+ZTF18abhbfbm,probably an exploding star,0.00050,205.41927,66.23292,,small,3.5,17.0,0.0672,SDSS-DR17,20.41,no,-17.0,,not asked
+ZTF19adcujlp,can't tell,0.06404,208.57596,8.16452,,small,15.8,19.2,,,20.56,no,,,galaxy
+ZTF18aaijamo,probably an exploding star,0.00073,208.79141,20.29217,,small,4.6,16.8,0.0689,SDSS-DR17,19.92,no,-17.6,,galaxy
+ZTF18aahxrlk,can't tell,0.10069,208.89963,31.68398,,small,26.6,18.7,,,19.56,yes,,,not asked
+ZTF18aaipjps,can't tell,0.01329,209.40528,38.75692,,small,28.0,15.3,,,19.12,yes,,,not asked
+ZTF19aasejyh,can't tell,0.00610,210.05945,25.66400,,small,9.2,17.8,,,20.47,yes,,,not asked
+ZTF18aaihrvh,can't tell,0.00116,211.37074,40.15086,,small,3.0,18.5,,,20.21,yes,,,galaxy
+ZTF18aahxpil,probably an exploding star,0.00080,212.90117,28.21602,,small,6.5,15.5,0.0727,DESI-DR1,19.50,no,-18.1,,galaxy
+ZTF18acvwnxa,probably an exploding star,0.00058,213.14037,-6.14927,,small,4.3,16.7,0.0583,DESI-DR1,20.01,no,-17.1,,galaxy
+ZTF18aajzirx,can't tell,0.29819,214.45842,38.39471,,small,25.1,20.0,,,20.24,yes,,,not asked
+ZTF18aalroha,can't tell,0.00978,217.05929,40.87221,,small,22.1,15.7,,,20.63,no,,,not asked
+ZTF18aascmee,probably an exploding star,0.00054,217.13436,41.11789,,small,5.0,15.9,0.0987,DESI-DR1,20.76,no,-17.5,,galaxy
+ZTF18aarzydc,can't tell,0.03312,217.49415,49.30708,,small,6.7,20.3,,,20.22,no,,,no galaxy tied to it
+ZTF18aauvzth,probably an exploding star,0.00022,218.39832,22.29440,1667249,large,7.6,,0.0424,SDSS-DR17,20.34,no,-16.1,,galaxy
+ZTF19aadgjmx,can't tell,0.01128,221.15412,63.87456,,small,9.4,18.5,,,20.44,yes,,,not asked
+ZTF19aavxpar,"probably in that galaxy, distance unknown",0.00080,221.59692,-11.15296,,small,5.3,16.5,,,20.46,no,,WISEA J144623.25-110911.6 G z=0.097656 PUN 2014ApJS..210....9B,not asked
+ZTF18aakvbaz,can't tell,0.00261,222.53157,40.24641,,small,5.4,18.1,,,20.27,no,,,not asked
+ZTF18aasbpnn,can't tell,0.00296,228.97315,56.32915,54470,large,740.6,,,,20.31,no,,,not asked
+ZTF19aashfua,can't tell,0.00392,230.68803,29.03923,,small,14.3,15.6,,,20.50,no,,,not asked
+ZTF19aashdof,"probably in that galaxy, distance unknown",0.00079,231.33609,36.29697,,small,2.5,18.5,,,20.54,no,,,galaxy
+ZTF18abjymdn,probably an exploding star,0.00002,231.34067,7.66757,5081628,large,3.4,,0.0457,SDSS-DR17,19.81,yes,-16.8,,not asked
+ZTF18aavskch,probably an exploding star,0.00066,231.90677,3.94156,,small,5.6,15.8,0.0513,SDSS-DR17,18.68,no,-18.2,,not asked
+ZTF18aakuqee,probably an exploding star,0.00011,232.01306,53.55661,,small,1.6,17.2,0.0551,SDSS-DR17,19.46,yes,-17.5,,not asked
+ZTF18abhbcue,can't tell,0.14627,232.50601,68.33033,,small,28.6,18.9,,,20.64,no,,,not asked
+ZTF18aawgejd,can't tell,0.04680,232.89860,28.95618,,small,13.8,19.2,,,20.41,no,,,not asked
+ZTF18aagslps,can't tell,0.00137,233.08139,30.69846,,small,2.5,19.0,,,19.73,no,,,not asked
+ZTF18aagrhpi,can't tell,0.47158,234.51061,38.23005,,small,28.0,20.4,,,20.23,no,,,not asked
+ZTF18aatbzry,probably an exploding star,0.00087,235.49980,47.59163,,small,5.9,16.2,0.0767,SDSS-DR17,19.40,no,-18.3,,not asked
+ZTF18abguszj,can't tell,0.00186,236.15490,30.48074,,small,1.9,19.9,,,20.61,no,,,not asked
+ZTF18aagskfj,probably an exploding star,0.00041,236.73517,36.27146,,small,2.0,18.3,0.0705,DESI-DR1,19.70,no,-17.9,,not asked
+ZTF18abeatsg,can't tell,0.13591,239.16100,76.82529,,small,19.9,19.6,,,19.86,yes,,,not asked
+ZTF18aakwhrg,can't tell,0.03366,240.26619,67.38580,,small,7.6,20.0,,,19.34,yes,,,not asked
+ZTF19aasgxsw,can't tell,0.00149,240.45962,25.88887,,small,7.5,16.4,,,19.44,yes,,,not asked
+ZTF18abmxbuz,can't tell,0.00239,241.27674,16.48538,,small,3.1,19.2,,,20.22,yes,,,not asked
+ZTF18aasbkcs,"probably in that galaxy, distance unknown",0.00058,246.12330,64.70167,,small,1.5,19.2,,,20.02,yes,,,not asked
+ZTF18aajrduw,can't tell,0.00116,246.62942,31.50949,,small,4.6,17.5,,,19.38,yes,,,not asked
+ZTF18aainqlr,can't tell,0.05152,246.74756,25.96640,,small,20.8,18.4,,,19.40,yes,,,not asked
+ZTF18aagrdtj,probably an exploding star,0.00041,246.96651,29.85177,,small,4.1,16.2,0.0532,SDSS-DR17,18.84,no,-18.1,,galaxy
+ZTF21aagdmtq,can't tell,0.09912,247.00194,62.41017,,small,24.6,18.8,,,20.82,yes,,,no galaxy tied to it
+ZTF24aamxnog,can't tell,0.00475,247.80031,9.09437,,small,14.9,15.8,,,20.45,no,,,not asked
+ZTF18aaltxke,can't tell,0.00221,248.15021,52.31355,,small,4.4,18.4,,,20.23,no,,,not asked
+ZTF18aaylkgk,"probably in that galaxy, distance unknown",0.00039,249.63982,64.77190,,small,3.3,16.9,,,20.45,no,,,galaxy
+ZTF18ablqkla,probably an exploding star,0.00047,250.33691,8.90913,58768,large,16.9,,0.0323,HECATE,20.08,yes,-15.8,,not asked
+ZTF19abettln,can't tell,0.00301,251.78937,9.34361,,small,5.4,18.3,,,17.66,yes,,,not asked
+ZTF18aarpjji,can't tell,0.12843,251.84177,41.81044,,small,38.3,18.1,,,20.75,no,,,not asked
+ZTF18aasdcts,can't tell,0.00904,252.83550,23.21538,,small,5.4,19.4,,,20.18,yes,,,not asked
+ZTF20ablqlek,can't tell,0.00918,253.33536,85.11593,,small,8.1,18.6,,,20.05,yes,,,not asked
+ZTF18aagrhvc,"probably in that galaxy, distance unknown",0.00070,253.40570,37.44509,,small,2.0,18.8,,,19.45,no,,,not asked
+ZTF18aavvsod,can't tell,1.00000,,,,none,,,,,20.60,no,,,not asked
+ZTF18aaunoff,can't tell,0.01095,254.52267,37.09272,,small,24.0,15.5,,,20.98,no,,,not asked
+ZTF18aartasc,can't tell,0.00148,254.55792,66.97880,,small,3.8,18.2,,,20.13,yes,,,galaxy
+ZTF18aalsbyu,can't tell,0.37555,254.78050,40.42316,,small,29.8,19.9,,,19.61,yes,,,not asked
+ZTF18aatbjwk,can't tell,0.03496,256.55288,44.83310,,small,13.2,19.0,,,20.79,no,,,not asked
+ZTF18aajtfbz,probably an exploding star,0.00107,256.94273,72.01293,,small,7.8,15.4,0.0505,DESI-DR1,20.00,no,-16.8,,not asked
+ZTF18aasnyal,probably an exploding star,0.00071,257.81724,61.22414,,small,5.2,16.3,0.1052,SDSS-DR17,19.91,no,-18.6,,galaxy
+ZTF18aaiobbd,"probably in that galaxy, distance unknown",0.00029,257.89271,43.78031,,small,3.6,16.0,,,19.86,yes,,WISEA J171134.26+434648.6 G z=0.062537 PUN 2014ApJS..210....9B,not asked
+ZTF19aavtllz,"probably in that galaxy, distance unknown",0.00100,258.15416,-5.94583,,small,6.0,16.5,,,19.89,yes,,WISEA J171237.02-055645.0 G z=0.06443 PUN 2014ApJS..210....9B,not asked
+ZTF18aaylrcw,can't tell,0.00161,258.29551,25.92723,,small,10.1,15.1,,,20.21,no,,,not asked
+ZTF18aakgwen,can't tell,1.00000,,,,none,,,,,18.92,no,,,not asked
+ZTF18aaxwryb,can't tell,0.09747,261.53091,22.61134,,small,28.4,18.5,,,20.23,yes,,,not asked
+ZTF18aamnquz,probably an exploding star,0.00024,263.06587,27.06469,,small,1.9,17.7,0.1104,DESI-DR1,19.45,yes,-19.2,,not asked
+ZTF18aampdyt,can't tell,0.05528,263.72274,54.47513,,small,30.1,17.6,,,20.66,no,,,not asked
+ZTF18aaztxiv,can't tell,0.00731,265.56241,51.14469,,small,3.4,20.1,,,20.20,yes,,,not asked
+ZTF18aakzlnq,probably an exploding star,0.00009,265.56979,25.61592,,small,1.6,16.9,0.0655,DESI-DR1,18.98,yes,-18.5,,not asked
+ZTF18aaovwdx,probably an exploding star,0.00049,266.51418,59.18393,,small,1.5,19.0,0.1335,DESI-DR1,19.78,no,-19.3,,not asked
+ZTF18aajefdi,can't tell,0.00176,267.09857,61.58051,,small,2.5,19.3,,,19.84,no,,,not asked
+ZTF18aampizl,"probably in that galaxy, distance unknown",0.00100,267.49991,49.48644,,small,3.6,17.9,,,20.01,no,,,not asked
+ZTF18aaslgeg,"probably in that galaxy, distance unknown",0.00091,267.77897,43.42484,,small,6.6,15.8,,,19.97,no,,WISEA J175106.96+432529.3 G z=0.076471 PUN 2014ApJS..210....9B,galaxy
+ZTF18aasezsn,"probably in that galaxy, distance unknown",0.00104,270.70212,20.71182,,small,2.6,18.7,,,20.59,no,,,not covered
+ZTF18abtujff,can't tell,0.14553,273.28794,35.40884,,small,22.1,19.4,,,19.31,yes,,,not asked
+ZTF18abgrbhm,probably an exploding star,0.00059,273.89488,59.35802,,small,5.0,16.1,0.0943,DESI-DR1,20.84,no,-17.4,,galaxy
+ZTF19aavmmxj,can't tell,0.03320,274.83031,33.67313,,small,10.7,19.3,,,20.33,yes,,,no galaxy tied to it
+ZTF18abaebad,can't tell,1.00000,,,,none,,,,,19.27,yes,,,not asked
+ZTF18aasllkh,"probably in that galaxy, distance unknown",0.00038,279.65826,42.87143,,small,3.1,17.0,,,20.45,no,,WISEA J183837.99+425216.9 G z=0.101137 PUN 2014ApJS..210....9B,not asked
+ZTF18aawlhzx,probably an exploding star,0.00053,281.30103,60.58520,,small,4.2,16.6,0.1221,DESI-DR1,19.96,no,-18.9,,not asked
+ZTF18aasnkwl,can't tell,0.00857,282.30215,44.27959,,small,3.4,20.3,,,20.61,no,,,not asked
+ZTF18abgzmop,probably an exploding star,0.00092,283.58653,79.20306,,small,7.8,14.8,0.0734,NED 2023ApJ...958...62S,19.93,yes,-17.9,WISEA J185420.75+791211.0 G z=0.0734 SUN 2023ApJ...958...62S; WHL J185420.7+791211 GClstr z=0.0734 PUN 2012ApJS..199...34W,not asked
+ZTF18aavputa,"probably in that galaxy, distance unknown",0.00028,284.57599,45.10835,,small,2.1,17.7,,,20.64,no,,,galaxy
+ZTF18aavlyiq,can't tell,0.12886,287.07477,43.97834,,small,25.9,19.0,,,20.00,yes,,,not asked
+ZTF19aasrgqa,can't tell,0.52051,288.55778,50.68740,,small,30.8,20.3,,,20.26,yes,,,not asked
+ZTF19abdpuuz,can't tell,0.00264,292.76282,60.85467,,small,7.3,17.3,,,19.15,yes,,,not asked
+ZTF19aayhsqa,can't tell,0.08920,293.03315,-21.12269,,small,14.6,19.7,,,19.44,yes,,,not asked
+ZTF19acvgpnf,can't tell,1.00000,,,,none,,,,,20.03,no,,,not asked
+ZTF19abjtuek,can't tell,0.01999,295.46940,-9.59699,,small,11.4,18.7,,,19.44,yes,,,not asked
+ZTF20abhtimo,can't tell,0.00186,295.70303,-24.64676,,small,5.3,17.7,,,19.90,yes,,,not asked
+ZTF18aaztgju,can't tell,0.00144,296.44416,63.44627,,small,7.4,16.4,,,20.67,no,,,not asked
+ZTF19addeape,can't tell,0.00194,300.92540,-25.09672,,small,4.9,17.9,,,18.27,yes,,,not asked
+ZTF18abmqtxw,can't tell,0.02195,302.46681,-8.79695,,small,24.2,17.0,,,19.71,no,,,not asked
+ZTF20aaxkszx,can't tell,0.00555,302.66533,81.65547,,small,3.0,20.1,,,20.23,yes,,,not asked
+ZTF18abaqmhh,can't tell,0.00281,302.77144,62.87534,,small,7.3,17.4,,,19.11,yes,,,not asked
+ZTF18abfkpxw,can't tell,0.00400,304.73004,7.85360,,small,3.9,19.2,,,19.27,no,,,not asked
+ZTF18aczyfhy,can't tell,0.00116,307.45944,10.87174,,small,4.7,17.4,,,19.26,no,,,not asked
+ZTF19abjfqam,can't tell,0.00444,308.00196,6.91784,,small,30.4,12.7,,,20.77,no,,,not asked
+ZTF18aboclga,can't tell,0.00792,313.96541,14.39267,,small,10.9,17.7,,,20.35,yes,,,not asked
+ZTF18abrnvuw,can't tell,0.00242,324.15474,30.64266,,small,10.2,16.1,,,19.47,yes,,,not asked
+ZTF18abtjaqq,can't tell,0.04577,325.58636,14.16303,,small,16.3,18.8,,,19.17,yes,,,not asked
+ZTF18abvbdan,probably an exploding star,0.00059,326.48356,-12.30559,,small,6.7,14.2,0.0597,DESI-DR1,19.80,yes,-17.4,,not asked
+ZTF18abascyv,"probably in that galaxy, distance unknown",0.00090,327.39628,19.63973,,small,1.6,19.5,,,20.04,no,,,not asked
+ZTF18abtjbde,"probably in that galaxy, distance unknown",0.00074,328.18289,27.79218,,small,5.8,16.0,,,20.90,no,,,no galaxy tied to it
+ZTF18abilbnd,can't tell,0.00134,328.55795,8.15891,,small,5.5,17.1,,,20.27,no,,,not asked
+ZTF18abmaqld,can't tell,0.00179,328.91078,32.79842,,small,5.5,17.6,,,19.03,yes,,,not asked
+ZTF18abgpnka,can't tell,0.07545,329.43713,15.28351,,small,18.8,19.1,,,20.36,no,,,not asked
+ZTF18abcxjml,can't tell,0.00150,331.70795,25.02322,,small,10.3,14.4,,,19.95,yes,,,not asked
+ZTF18abmadrf,"probably in that galaxy, distance unknown",0.00038,333.36665,22.71916,,small,3.4,16.7,,,19.69,yes,,,not asked
+ZTF19abcfaxg,can't tell,1.00000,,,,none,,,,,19.82,yes,,,not asked
+ZTF19abfhutc,can't tell,0.35493,335.32795,-22.97294,,small,38.6,19.3,,,18.95,yes,,,not asked
+ZTF18abtwgkz,probably an exploding star,0.00076,336.57876,13.89223,,small,3.8,17.4,0.0940,SDSS-DR17,20.32,yes,-18.0,,not asked
+ZTF19abbxxto,"probably in that galaxy, distance unknown",0.00063,337.48281,2.24130,,small,4.4,16.7,,,20.41,yes,,WISEA J222955.86+021428.7 G z=0.111251 PUN 2014ApJS..210....9B,not asked
+ZTF18acauooh,"probably in that galaxy, distance unknown",0.00087,337.89851,-11.93504,,small,3.0,18.2,,,19.45,yes,,,galaxy
+ZTF18admfats,can't tell,0.01098,338.54683,37.90376,,small,16.4,17.1,,,20.88,no,,,no galaxy tied to it
+ZTF18abjgyan,"probably in that galaxy, distance unknown",0.00024,340.91849,19.70801,,small,3.8,15.3,,,19.97,yes,,,not asked
+ZTF20abmryuk,probably an exploding star,0.00009,340.99669,-6.63600,164216,large,7.4,,0.0450,HECATE,19.41,yes,-17.2,,not asked
+ZTF18abgtcsd,"probably in that galaxy, distance unknown",0.00035,341.12610,16.42198,,small,3.0,16.9,,,20.02,no,,,galaxy
+ZTF18abcnnhg,"probably in that galaxy, distance unknown",0.00052,343.50881,30.09594,,small,1.9,18.7,,,19.76,no,,,not asked
+ZTF19abjnxht,can't tell,0.00227,344.27004,16.25762,,small,2.4,19.6,,,20.45,yes,,,not asked
+ZTF19abcexzc,can't tell,0.07986,344.41045,-8.09275,,small,20.1,19.0,,,19.84,yes,,,not asked
+ZTF19abahlar,can't tell,1.00000,,,,none,,,,,20.69,no,,,not asked
+ZTF18abmnmsw,can't tell,1.00000,,,,none,,,,,20.86,no,,,not covered
+ZTF18abvjyok,probably an exploding star,0.00016,346.44146,28.69828,70451,large,14.9,,0.0245,BOSS-DR17,19.28,yes,-16.1,,not asked
+ZTF19abceyov,can't tell,0.06709,348.05441,-16.20636,,small,34.2,17.6,,,20.38,yes,,,not covered
+ZTF18abvzkvu,probably an exploding star,0.00046,351.81615,32.02412,,small,4.0,16.5,0.0676,NED 2025ApJS..280...69L,19.53,yes,-18.2,WISEA J232715.87+320126.6 G z=0.0676 SUN 2025ApJS..280...69L,not asked
+ZTF19abxsmzj,can't tell,1.00000,,,,none,,,,,20.02,yes,,,not asked
+ZTF18acxgnsa,"probably in that galaxy, distance unknown",0.00068,353.68161,28.66299,,small,1.8,19.0,,,19.18,yes,,,not asked
+ZTF21abzigfs,can't tell,0.04558,353.72266,-20.73024,,small,8.2,20.2,,,20.28,yes,,,not asked
+ZTF18acekajp,can't tell,0.00143,354.45375,0.57028,,small,6.6,16.8,,,19.73,yes,,,not asked
+ZTF19abdbuqv,can't tell,0.03598,356.47310,17.36785,,small,14.4,18.8,,,20.66,no,,,not asked
+ZTF18abgucnq,"probably in that galaxy, distance unknown",0.00090,358.63752,32.98106,,small,2.6,18.6,,,20.36,yes,,,galaxy

@@ -1,0 +1,6 @@
+scatter below 10: 10 stars, median 47.4, spread 9.4, 62 or more:
+scatter below 15: 22 stars, median 46.3, spread 9.5, 62 or more:
+scatter below 20: 33 stars, median 46.0, spread 12.6, 62 or more:
+scatter below 25: 45 stars, median 48.6, spread 11.0, 62 or more: HD100508 63 HD77825 74 HD222237 121
+scatter below 30: 51 stars, median 47.7, spread 12.2, 62 or more: HD100508 63 HD77825 74 HD222237 121 HD8049 216
+scatter below 40: 56 stars, median 48.7, spread 12.4, 62 or more: HD100508 63 HD203413 74 HD77825 74 HD34865 114 HD222237 121 HD8049 216 HD30440 336

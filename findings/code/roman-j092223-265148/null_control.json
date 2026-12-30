@@ -1,0 +1,176 @@
+{
+  "target": "Roman J092223.03+265148.4",
+  "ra_deg": 140.595977,
+  "dec_deg": 26.863457,
+  "skycell": "142p27x42y34",
+  "skycell_xy": [
+    1794.84,
+    527.13
+  ],
+  "method": "300 random sky apertures (r=3.5 px, ann=10-22 px) per raw float32 LZ4 L3 coadd across all 14 Epoch 1 + Epoch 2 coadds",
+  "coadds": {
+    "F062_E1": {
+      "raw_snr": 423.4,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.31579,
+      "mad": 0.00788,
+      "peak": 2.4378
+    },
+    "F062_E2": {
+      "raw_snr": 273.6,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.28775,
+      "mad": 0.00929,
+      "peak": 1.587
+    },
+    "F087_E1": {
+      "raw_snr": 357.5,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.39547,
+      "mad": 0.01047,
+      "peak": 2.2203
+    },
+    "F087_E2": {
+      "raw_snr": 311.5,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.36555,
+      "mad": 0.01156,
+      "peak": 2.2863
+    },
+    "F106_E1": {
+      "raw_snr": 298.6,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.43586,
+      "mad": 0.01007,
+      "peak": 1.9486
+    },
+    "F106_E2": {
+      "raw_snr": 227.7,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.39096,
+      "mad": 0.01164,
+      "peak": 1.6802
+    },
+    "F129_E1": {
+      "raw_snr": 196.3,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.45481,
+      "mad": 0.01131,
+      "peak": 1.6496
+    },
+    "F129_E2": {
+      "raw_snr": 144.5,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.41514,
+      "mad": 0.01305,
+      "peak": 1.4103
+    },
+    "F158_E1": {
+      "raw_snr": 140.2,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.44354,
+      "mad": 0.01066,
+      "peak": 1.1256
+    },
+    "F158_E2": {
+      "raw_snr": 94.9,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.39744,
+      "mad": 0.0113,
+      "peak": 0.901
+    },
+    "F184_E1": {
+      "raw_snr": 78.0,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.43243,
+      "mad": 0.01235,
+      "peak": 0.8183
+    },
+    "F184_E2": {
+      "raw_snr": 58.0,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 0.3888,
+      "mad": 0.01301,
+      "peak": 0.6736
+    },
+    "F213_E1": {
+      "raw_snr": 36.8,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300,
+      "bg": 1.35128,
+      "mad": 0.02164,
+      "peak": 1.6349
+    },
+    "F213_E2": {
+      "raw_snr": 20.5,
+      "n_nan": 0,
+      "nulls_ge": 1,
+      "nulls_n": 300,
+      "bg": 1.32469,
+      "mad": 0.02375,
+      "peak": 1.51
+    }
+  },
+  "direct_e1_minus_e2_pixel_diff": {
+    "F062": {
+      "diff_snr": 63.8,
+      "f2_over_f1": 0.762,
+      "dm_pix": 0.295
+    },
+    "F087": {
+      "diff_snr": 9.9,
+      "f2_over_f1": 0.962,
+      "dm_pix": 0.042
+    },
+    "F106": {
+      "diff_snr": 22.8,
+      "f2_over_f1": 0.881,
+      "dm_pix": 0.138
+    },
+    "F129": {
+      "diff_snr": 20.8,
+      "f2_over_f1": 0.849,
+      "dm_pix": 0.178
+    },
+    "F158": {
+      "diff_snr": 27.1,
+      "f2_over_f1": 0.718,
+      "dm_pix": 0.36
+    },
+    "F184": {
+      "diff_snr": 11.6,
+      "f2_over_f1": 0.783,
+      "dm_pix": 0.266
+    },
+    "F213": {
+      "diff_snr": 10.0,
+      "f2_over_f1": 0.613,
+      "dm_pix": 0.532
+    }
+  }
+}

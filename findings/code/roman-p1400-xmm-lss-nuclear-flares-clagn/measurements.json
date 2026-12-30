@@ -1,0 +1,111 @@
+{
+  "slug": "roman-p1400-xmm-lss-nuclear-flares-clagn",
+  "survey": "NASA Roman Space Telescope Program 1400 (HLWAS, romancal 1.2.0, roman_0105.pmap) x ESO VISTA VIDEO DR5",
+  "footprint_tiles": 300,
+  "footprint_area_deg2": 1.8,
+  "matched_galaxies": 42682,
+  "verified_survivors": 10,
+  "groups": {
+    "A_Obscured_Host_Flare": 3,
+    "B_Highz_Xray_AGN": 2,
+    "C_Known_QSO_CLAGN": 5
+  },
+  "l2_exposures_verified": 80,
+  "injection_recovery": {
+    "n_total": 75,
+    "k_phot_recovered": 67,
+    "phot_completeness": 0.8933,
+    "phot_ci95": [
+      0.8006,
+      0.95281
+    ],
+    "k_morph_dbic20": 67,
+    "morph_completeness": 0.8933,
+    "morph_ci95": [
+      0.8006,
+      0.95281
+    ],
+    "k_joint_phot_and_dbic20": 62,
+    "joint_completeness": 0.8267,
+    "joint_ci95": [
+      0.72185,
+      0.90435
+    ],
+    "by_dks_bin": [
+      {
+        "dks_inj": 0.35,
+        "n": 20,
+        "k_phot": 12,
+        "phot_comp": 0.6,
+        "k_morph_dbic20": 16,
+        "morph_comp": 0.8,
+        "k_joint": 11,
+        "joint_comp": 0.55,
+        "joint_ci95_lo": 0.31528,
+        "joint_ci95_hi": 0.76942
+      },
+      {
+        "dks_inj": 0.5,
+        "n": 17,
+        "k_phot": 17,
+        "phot_comp": 1.0,
+        "k_morph_dbic20": 14,
+        "morph_comp": 0.8235,
+        "k_joint": 14,
+        "joint_comp": 0.8235,
+        "joint_ci95_lo": 0.56568,
+        "joint_ci95_hi": 0.96201
+      },
+      {
+        "dks_inj": 0.8,
+        "n": 19,
+        "k_phot": 19,
+        "phot_comp": 1.0,
+        "k_morph_dbic20": 19,
+        "morph_comp": 1.0,
+        "k_joint": 19,
+        "joint_comp": 1.0,
+        "joint_ci95_lo": 0.82353,
+        "joint_ci95_hi": 1.0
+      },
+      {
+        "dks_inj": 1.2,
+        "n": 19,
+        "k_phot": 19,
+        "phot_comp": 1.0,
+        "k_morph_dbic20": 18,
+        "morph_comp": 0.9474,
+        "k_joint": 18,
+        "joint_comp": 0.9474,
+        "joint_ci95_lo": 0.73972,
+        "joint_ci95_hi": 0.99867
+      }
+    ]
+  },
+  "static_galaxy_controls_2d": {
+    "n_controls": 58,
+    "k_dbic_gt20_fnuc_ge0p20": 4,
+    "morph_only_rate": 0.069,
+    "morph_only_ci95": [
+      0.01911,
+      0.16727
+    ],
+    "median_delta_bic_static_galaxy": 4.8,
+    "threshold_definition": "delta_bic > 20.0 AND f_nuc >= 0.20 (4/58 = 6.9%; 15/58 exceed delta_bic > 20 alone without f_nuc cut)"
+  },
+  "static_galaxy_phot_null": {
+    "n_static_galaxies": 10000,
+    "k_extreme_negative_outliers": 0,
+    "fpr": 0.0,
+    "ci95": [
+      0.0,
+      0.00037
+    ],
+    "joint_phot_x_morph_fpr_upper95": 6.2e-05
+  },
+  "sha256": {
+    "candidates.csv": "8e1e3ca1a4c2bd85ed942d0517e8c66f71129338c36da5018b88cbaa34031600",
+    "l2_verification.csv": "06e77e01deac5481a41351c120a51e4448b2b11146f7915252e9d2d49f6092a6",
+    "figure.webp": "841231b408e21d953e75d9056a735e2d0e027573984bc45deab548ca2b1fa9a1"
+  }
+}

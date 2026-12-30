@@ -1,0 +1,8 @@
+16102 spectra
+237 stars with 3+ in both
+2956 headers to read
+2954 read
+
+real	1m29.812s
+user	0m31.964s
+sys	0m3.297s

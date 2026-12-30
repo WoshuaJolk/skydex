@@ -1,0 +1,73 @@
+lens_map,frame,source_redshift,point,image_west_arcsec,image_north_arcsec,magnification
+glafic_v2,as it is,2.5,A,-0.06,-0.14,30.3
+glafic_v2,as it is,2.5,A,-0.72,-2.45,-27.1
+glafic_v2,as it is,2.5,B,0.40,1.71,12.7
+glafic_v2,as it is,2.5,B,-1.21,-4.01,-9.8
+glafic_v2,as it is,2.5,northern knot,0.31,2.26,10.8
+glafic_v2,as it is,2.5,northern knot,-1.58,-4.45,-8.2
+glafic_v2,as it is,2.5,southern knot,-0.80,-2.61,-23.3
+glafic_v2,as it is,2.5,southern knot,-0.05,0.04,26.5
+glafic_v2,as it is,2.58,A,-0.06,-0.14,35.0
+glafic_v2,as it is,2.58,A,-0.64,-2.17,-31.9
+glafic_v2,as it is,2.58,B,0.40,1.71,13.4
+glafic_v2,as it is,2.58,B,-1.15,-3.74,-10.6
+glafic_v2,as it is,2.58,northern knot,0.31,2.26,11.3
+glafic_v2,as it is,2.58,northern knot,-1.52,-4.19,-8.7
+glafic_v2,as it is,2.58,southern knot,-0.80,-2.61,-21.0
+glafic_v2,as it is,2.58,southern knot,0.04,0.36,24.1
+glafic_v2,as it is,2.65,A,-0.06,-0.14,40.2
+glafic_v2,as it is,2.65,A,-0.57,-1.92,-37.2
+glafic_v2,as it is,2.65,B,0.40,1.71,14.1
+glafic_v2,as it is,2.65,B,-1.10,-3.52,-11.3
+glafic_v2,as it is,2.65,northern knot,0.31,2.26,11.7
+glafic_v2,as it is,2.65,northern knot,-1.48,-3.97,-9.2
+glafic_v2,as it is,2.65,southern knot,-0.80,-2.61,-19.4
+glafic_v2,as it is,2.65,southern knot,0.13,0.63,22.4
+glafic_v2,moved,2.5,A,-0.06,-0.14,23.9
+glafic_v2,moved,2.5,A,-0.89,-3.08,-20.8
+glafic_v2,moved,2.5,B,0.40,1.71,13.2
+glafic_v2,moved,2.5,B,-1.37,-4.60,-8.8
+glafic_v2,moved,2.5,northern knot,0.31,2.26,9.9
+glafic_v2,moved,2.5,northern knot,-1.74,-5.06,-7.4
+glafic_v2,moved,2.5,southern knot,-0.80,-2.61,-32.2
+glafic_v2,moved,2.5,southern knot,-0.25,-0.66,35.3
+glafic_v2,moved,2.58,A,-0.06,-0.14,26.7
+glafic_v2,moved,2.58,A,-0.82,-2.80,-23.7
+glafic_v2,moved,2.58,B,0.40,1.71,13.9
+glafic_v2,moved,2.58,B,-1.32,-4.34,-9.4
+glafic_v2,moved,2.58,northern knot,0.31,2.26,10.3
+glafic_v2,moved,2.58,northern knot,-1.69,-4.80,-7.8
+glafic_v2,moved,2.58,southern knot,-0.80,-2.61,-27.9
+glafic_v2,moved,2.58,southern knot,-0.16,-0.35,31.0
+glafic_v2,moved,2.65,A,-0.06,-0.14,29.6
+glafic_v2,moved,2.65,A,-0.76,-2.56,-26.6
+glafic_v2,moved,2.65,B,0.40,1.71,14.6
+glafic_v2,moved,2.65,B,-1.27,-4.12,-9.9
+glafic_v2,moved,2.65,northern knot,0.31,2.26,10.7
+glafic_v2,moved,2.65,northern knot,-1.64,-4.58,-8.2
+glafic_v2,moved,2.65,southern knot,-0.80,-2.61,-25.2
+glafic_v2,moved,2.65,southern knot,-0.08,-0.08,28.2
+lenstool_v1,as it is,2.5,A,-0.06,-0.14,-3.0
+lenstool_v1,as it is,2.5,B,0.40,1.71,-3.4
+lenstool_v1,as it is,2.5,northern knot,0.31,2.26,-3.5
+lenstool_v1,as it is,2.5,southern knot,-0.80,-2.61,-3.0
+lenstool_v1,as it is,2.58,A,-0.06,-0.14,-2.9
+lenstool_v1,as it is,2.58,B,0.40,1.71,-3.3
+lenstool_v1,as it is,2.58,northern knot,0.31,2.26,-3.5
+lenstool_v1,as it is,2.58,southern knot,-0.80,-2.61,-2.9
+lenstool_v1,as it is,2.65,A,-0.06,-0.14,-2.9
+lenstool_v1,as it is,2.65,B,0.40,1.71,-3.3
+lenstool_v1,as it is,2.65,northern knot,0.31,2.26,-3.4
+lenstool_v1,as it is,2.65,southern knot,-0.80,-2.61,-2.9
+lenstool_v1,moved,2.5,A,-0.06,-0.14,-3.0
+lenstool_v1,moved,2.5,B,0.40,1.71,-3.5
+lenstool_v1,moved,2.5,northern knot,0.31,2.26,-3.7
+lenstool_v1,moved,2.5,southern knot,-0.80,-2.61,-2.9
+lenstool_v1,moved,2.58,A,-0.06,-0.14,-3.0
+lenstool_v1,moved,2.58,B,0.40,1.71,-3.4
+lenstool_v1,moved,2.58,northern knot,0.31,2.26,-3.6
+lenstool_v1,moved,2.58,southern knot,-0.80,-2.61,-2.9
+lenstool_v1,moved,2.65,A,-0.06,-0.14,-2.9
+lenstool_v1,moved,2.65,B,0.40,1.71,-3.3
+lenstool_v1,moved,2.65,northern knot,0.31,2.26,-3.5
+lenstool_v1,moved,2.65,southern knot,-0.80,-2.61,-2.9

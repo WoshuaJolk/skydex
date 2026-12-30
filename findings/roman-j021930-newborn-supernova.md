@@ -1,8 +1,8 @@
 ---
 id: roman-j021930-newborn-supernova
-name: "Roman J021930.20-040906.8"
+name: "AT 2026aqfv"
 short_description: "Probable supernova caught in its first day: not there on 23 December 2026, shining on the 24th, far brighter on the 25th"
-claim: "Roman images show a point source 1.0 arcsec from the centre of a galaxy at photometric redshift about 0.17 that was fainter than F087 magnitude 26.6 on 23 December 2026 at 06:22 UTC and at 24.18 +- 0.03 by 24 December 04:22 UTC; Rubin's public alert puts it at i = 22.47 +- 0.08 on 25 December 01:33 UTC. It is probably a supernova whose light first appeared within a 22-hour window."
+claim: "Roman images show AT 2026aqfv, a point source 1.0 arcsec from the centre of a galaxy at photometric redshift about 0.17 that was fainter than F087 magnitude 26.6 on 23 December 2026 at 06:22 UTC and at 24.18 +- 0.03 by 24 December 04:22 UTC; Rubin's public alert, which ALeRCE reported to the Transient Name Server, puts it at i = 22.47 +- 0.08 on 25 December 01:33 UTC, 21 hours later. It is probably a supernova whose light first appeared within a 22-hour window."
 claim_type: new discovery
 kind: supernova candidate
 uat:
@@ -26,6 +26,8 @@ coords:
   dec_deg: -4.15188
   epoch_mjd: 61398.18
 identifiers:
+  - "AT 2026aqfv"
+  - "Roman J021930.20-040906.8"
   - "Rubin diaObject 171387479750344832"
   - "Roman programme 1400"
 summary_rows:
@@ -41,7 +43,7 @@ summary_rows:
     dim: "public alert"
   - label: galaxy redshift
     value: "about 0.17"
-    dim: "photometric"
+    dim: "photometric; catalogues give 0.15 to 0.19"
 viewer_data:
   plot:
     mode: scatter
@@ -55,7 +57,7 @@ viewer_data:
       - label: "Roman F129"
         points: [[46.5, 1653], [49.8, 1735], [49.9, 1661], [68.0, 2325], [68.5, 2545]]
       - label: "Roman F146"
-        points: [[14.2, 106], [14.6, 100], [29.8, 552], [29.8, 553], [29.9, 536]]
+        points: [[14.2, 106], [14.6, 100], [29.8, 552], [29.8, 553], [29.9, 536], [115.4, 2845], [115.8, 2947], [115.9, 2931]]
       - label: "Rubin i (public alert)"
         points: [[49.6, 3727]]
 reproduce:
@@ -68,19 +70,20 @@ reproduce:
 credit:
   observed_by: "Nancy Grace Roman Space Telescope (NASA/STScI), programme 1400; NSF-DOE Vera C. Rubin Observatory (public alert)"
   measured_by: "Wentao Li, with Claude Opus 5.6 (Anthropic)"
-  found_by: "Wentao Li, with Claude Opus 5.6 (Anthropic); detected independently by Rubin's alert system"
+  found_by: "Wentao Li, with Claude Opus 5.6 (Anthropic) in Roman's images; detected independently by Rubin and reported to the Transient Name Server by ALeRCE"
 data:
   survey: "Roman High Latitude Wide Area Survey, deep tier; Rubin public alerts"
   release: "Roman level 2 images on MAST, 24 December 2026"
   usage_rules: "Public data."
 known_check:
-  date: "2026-12-25"
+  date: "2026-12-29"
   sources:
-    - Transient Name Server (field list of 06:45 UTC)
+    - Transient Name Server
+    - NASA/IPAC Extragalactic Database
     - Rubin public alerts (ALeRCE, Fink)
     - Skydex
-  result: "Rubin's public alert of 25 December 01:33 UTC is the only other detection found. The Transient Name Server list for this field, downloaded at 06:45 UTC, had nothing here; a later repeat was refused by the server, so an official name may exist by now."
-reported_to: "not yet"
+  result: "Listed on the Transient Name Server as AT 2026aqfv, without a type, reported by ALeRCE from Rubin's public alert of 25 December 01:33 UTC. The server's list for this field had nothing here on 25 December at 06:45 UTC, before this page went up. We know of no other detection and no spectrum."
+reported_to: "Transient Name Server: AT 2026aqfv, reported by ALeRCE from Rubin's alert. The Roman measurements have not been sent."
 ---
 
 ## Plain-language summary
@@ -106,10 +109,17 @@ We compared the F146 images of Roman's wide-area survey from 23 and 24 December 
 | 25 Dec 06:50 | Roman F106 | 2,796 ± 59 | 22.78 |
 | 25 Dec 19:59 to 20:34 | Roman F129 | 2,354 ± 50 | 22.97 |
 | 25 Dec 21:55 to 22:06 | Roman F106 | 3,179 ± 53 | 22.64 |
+| 27 Dec 19:23 to 19:57 | Roman F146 | 2,905 ± 23 | 22.74 |
 
-It stays at the same place in all six exposures of 24 December, spread over 97 minutes, and Rubin's position a day later agrees within 0.15 arcsec, so it is not a Solar System object. At redshift 0.17 the absolute magnitude is about −15.2 on 24 December and −16.9 on 25 December. Its colours on 25 December are blue, matching a surface near 20,000 K (16,000 to 30,000 K), and over the next 19 hours it kept rising but more slowly, by about a quarter in F106. Hot, blue early light like this is common when a massive star collapses.
+It stays at the same place in all six exposures of 24 December, spread over 97 minutes, and Rubin's position a day later agrees within 0.15 arcsec, so it is not a Solar System object. At redshift 0.17 the absolute magnitude is about −15.2 on 24 December and −16.9 on 25 December; redshifts of 0.15 to 0.19 change both by up to 0.3. Its colours on 25 December are blue, matching a surface near 20,000 K (16,000 to 30,000 K), and over the next 19 hours it kept rising but more slowly, by about a quarter in F106. Hot, blue early light like this is common when a massive star collapses.
+
+On 27 December it was 5.3 times brighter in F146 than on 24 December, so it is not a brief flash.
 
 ## Discussion
+Update, 29 December: this object is officially AT 2026aqfv, reported to the Transient Name Server by ALeRCE from Rubin's alert, so that discovery credit is theirs. What this page adds is the Roman light from 21 hours earlier and the Roman images without it from the day before.
+
+Update, 28 December: three F146 exposures of 27 December were added.
+
 Update, 26 December: ten newer Roman exposures were added. The first version listed Roman fluxes on the pipeline's own scale, 10 to 15% too low; the magnitudes were right and have not changed.
 
-The type is still unknown, and no spectrum exists that we know of. The temperature compares two telescopes and ignores dust, and the F106 and F129 flux scales are interpolated from our F087 and F146 calibration, good to about 5%. The galaxy's redshift is an estimate from its colours; a compact neighbour 2.4 arcsec away has a measured but not fully secure redshift of 0.178. The faint F146 signal on 23 December may be the first light of the explosion or a clump in the galaxy. A spectrum in the next few days would settle the type and distance.
+The type is still unknown, and no spectrum exists that we know of. The temperature compares two telescopes and ignores dust, and the F106 and F129 flux scales are interpolated from our F087 and F146 calibration, good to about 5%. The galaxy's redshift is an estimate from its colours: about 0.17 from the Subaru and CLAUDS catalogue, 0.19 ± 0.05 from the Legacy Surveys, and 0.153 from the SWIRE survey. The last is the value shown on the Transient Name Server; it is not from a spectrum either. A compact neighbour 2.4 arcsec away has a measured but not fully secure redshift of 0.178. The faint F146 signal on 23 December may be the first light of the explosion or a clump in the galaxy. A spectrum in the next few days would settle the type and distance.

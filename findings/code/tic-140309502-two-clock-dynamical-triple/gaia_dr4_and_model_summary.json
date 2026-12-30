@@ -1,0 +1,176 @@
+{
+  "target": {
+    "tic": 140309502,
+    "tyc": "TYC 7674-01413-1",
+    "gaia_dr4": "5522771525362039680",
+    "gaia_dr3": "5522771525362039680",
+    "tess_sectors": [
+      8,
+      9,
+      34,
+      35,
+      61,
+      62,
+      88,
+      89,
+      110,
+      111
+    ]
+  },
+  "gaia_dr4": {
+    "source_id": "5522771525362039680",
+    "tic_id": 140309502,
+    "tyc_id": "TYC 7674-01413-1",
+    "ref_epoch": 2017.5,
+    "ra_deg": 127.72292770028481,
+    "dec_deg": -44.975868530437936,
+    "parallax_mas": 0.642897,
+    "parallax_error_mas": 0.009783,
+    "tentative_parallax_bias_mas": -0.057371,
+    "parallax_zp_corrected_mas": 0.700268,
+    "distance_zp_pc": 1428.0,
+    "phot_g_mean_mag": 9.597,
+    "bp_rp": 0.744,
+    "ap_hot_teff_K": 24017.0,
+    "ap_hot_teff_err_K": 1043.0,
+    "ap_hot_logg": 3.8,
+    "ap_hot_vsini_kms": 202.0,
+    "ap_hot_ag_mag": 2.536,
+    "nss_solution_type": "Orbital",
+    "nss_subtype": "Elliptical",
+    "nss_significance": 55.94,
+    "nss_efficiency": 0.411,
+    "nss_tuwe": 0.997,
+    "period_d": 1299.982043,
+    "period_error_d": 4.773449,
+    "t_periastron_rel_j2017p5_d": -365.689104,
+    "t_periastron_btjd": 571.185896,
+    "t_periastron_error_d": 8.055139,
+    "eccentricity": 0.448413,
+    "eccentricity_error": 0.023009,
+    "inclination_deg": 88.545767,
+    "inclination_error_deg": 0.582716,
+    "arg_periastron_deg": 298.280696,
+    "arg_periastron_error_deg": 2.440733,
+    "pos_ascending_node_deg": 128.910222,
+    "semi_major_axis_mas": 1.214301,
+    "semi_major_axis_error_mas": 0.021706,
+    "nss_masses_m1_Msun": 3.545178,
+    "nss_masses_m2_Msun": 2.456322,
+    "nss_masses_fluxratio_lower": 0.0,
+    "nss_masses_fluxratio_upper": 0.0,
+    "nss_masses_combination_method": "ORBITAL_M1",
+    "orbital_K1_provided": false,
+    "gaia_rvs_mean_kms": 15.85,
+    "gaia_rvs_err_kms": 10.1,
+    "gaia_rvs_nb_transits": 22,
+    "gaia_rvs_note": "Mean RV only; Gaia DR4 provides no spectroscopic orbital K1 for this star."
+  },
+  "eclipse_timing": {
+    "n_accepted": 44,
+    "n_total_candidates": 47,
+    "P_in_d": 9.30175191,
+    "epoch_oc_peak_to_peak_min": 34.71,
+    "A_LTTE_min": 30.12,
+    "A_LTTE_err_min": 0.95,
+    "A_dyn_borkovits_min": 11.91,
+    "A_dyn_err_min": 0.76,
+    "delta_bic_vs_linear": 171,
+    "delta_bic_vs_ltte_only": 84,
+    "even_eclipse_depth_pct": 4.19,
+    "odd_eclipse_depth_pct": 4.43,
+    "retrospective_holdout_S110_111": {
+      "trained_sectors": [
+        8,
+        9,
+        34,
+        35,
+        61,
+        62,
+        88,
+        89
+      ],
+      "held_out_sectors": [
+        110,
+        111
+      ],
+      "n_held_out_eclipses": 9,
+      "model_mae_min": 1.83,
+      "constant_period_mae_min": 31.87,
+      "validation_type": "retrospective held-out validation"
+    }
+  },
+  "pulsation_timing_7p14_cd": {
+    "frequency_cd": 7.140125,
+    "K_puls_min": 24.45,
+    "K_puls_with_quad_drift_min": 22.99,
+    "model_free_5_epoch_pearson_r": -0.922,
+    "weaker_modes_confirm": false,
+    "weaker_modes_note": "Weaker modes at 3.853 and 9.774 c/d do not confirm the antiphase signal once frequency aliases are scanned.",
+    "hostile_alternative_tests_2min_sector_sigma": {
+      "antiphase_orbital_chi2": 16.84,
+      "same_sign_orbital_chi2": 253.34,
+      "constant_frequency_chi2": 609.9,
+      "quadratic_drift_alone_chi2": 151.97,
+      "close_mode_beating_joint_phase_amp_chi2": 78.45,
+      "orbital_modulation_joint_phase_amp_chi2": 20.63
+    },
+    "sector_amplitudes_ppm": [
+      3243.5,
+      3208.8,
+      3334.3,
+      3385.2,
+      3357.6,
+      3349.8,
+      3273.4,
+      3427.2,
+      3412.7,
+      3391.6
+    ]
+  },
+  "conditional_dynamical_masses": {
+    "m_pulsator_Msun": 12.32,
+    "m_EB_Msun": 10.0,
+    "m_total_Msun": 22.32,
+    "a_outer_AU": 6.564,
+    "gaia_dr4_catalog_masses_Msun": [
+      3.545,
+      2.456
+    ],
+    "independent_2mass_gaia_luminosity_Lsun": [
+      14500,
+      15800
+    ],
+    "caveat": "Dynamical masses are conditional on the fixed Gaia DR4 outer orbital geometry (P_out, e_out, omega_out, T_p, i_out) and the single 7.14 c/d pulsation clock; radial-velocity spectroscopy is required for independent confirmation."
+  },
+  "centroid_vetting": {
+    "spoc_weighted_offset_pix": 0.138,
+    "spoc_weighted_offset_arcsec": 2.89,
+    "ffi_10_sector_median_diff_minus_oot_arcsec": 0.96,
+    "ffi_10_sector_median_diff_minus_wcs_arcsec": 2.57,
+    "nearest_bright_neighbor_arcsec": 53.7,
+    "faint_gaia_source_0p62arcsec_G": 16.06,
+    "faint_source_flux_fraction": 0.0026
+  },
+  "prior_art": {
+    "known_inner_eb_and_beta_cep": [
+      "Labadie-Bartz et al. (2020)",
+      "Eze & Handler (2024, arXiv:2404.11178)",
+      "IJspeert et al. (2024, VizieR J/A+A/691/A242)"
+    ],
+    "skydex_status": "No prior triple or two-clock timing claim in Skydex; Gaia DR4 source_id appears only in an unrelated comparison CSV.",
+    "checked_sources": [
+      "Skydex",
+      "VizieR mirrors",
+      "arXiv",
+      "Zenodo",
+      "GitHub"
+    ],
+    "unavailable_or_limited_sources": [
+      "SIMBAD (unavailable during lookup)",
+      "OpenAlex (rate-limited during lookup)",
+      "ADS (returned application shell during lookup)"
+    ],
+    "priority_status": "provisional"
+  }
+}

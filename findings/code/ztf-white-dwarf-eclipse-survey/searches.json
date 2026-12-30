@@ -1,0 +1,55 @@
+{
+ "object": "307 listed white dwarfs of the ZTF eclipse search",
+ "searches": [
+  {
+   "where": "Public ZTF catalogue of eclipsing white dwarfs, doi:10.5281/zenodo.15007293 (version of 2 April 2026, 1,349 rows)",
+   "how": "position, 5 arcsec, and period",
+   "date": "2026-12-23, repeated 2026-12-25",
+   "result": "known systems marked in listed_stars.csv; WDJ083605.04+225818.10 is not in it"
+  },
+  {
+   "where": "VSX, copy of 18 October 2026",
+   "how": "position",
+   "date": "2026-12-21 to 2026-12-23",
+   "result": "known variables marked in listed_stars.csv"
+  },
+  {
+   "where": "Gaia DR4 tables of eclipsing binaries, compact companions and non-single stars",
+   "how": "Gaia number",
+   "date": "2026-12-21 to 2026-12-23",
+   "result": "known systems marked in listed_stars.csv"
+  },
+  {
+   "where": "arXiv tables: 2609.08923, 2608.19493, 2412.15153, 2607.22836, 2505.15580, 2302.02802, 2609.04314",
+   "how": "positions and names in the text",
+   "date": "2026-12-23",
+   "result": "known variables marked in listed_stars.csv"
+  },
+  {
+   "where": "arXiv, abstracts with white dwarf, eclipsing and Zwicky Transient Facility",
+   "how": "the newest 40 by date",
+   "date": "2026-12-25",
+   "result": "related searches cited in the entry"
+  },
+  {
+   "where": "Skydex, all text files of 25 December 2026 (17,464 files)",
+   "how": "Gaia number, and position",
+   "date": "2026-12-25, repeated 2026-12-26 for the files added since",
+   "control": "TYC 7662-1647-1 was found",
+   "result": "95 of the looked-up stars occur in some file. The unresolved ones among them (17) occur only as control stars or in sample lists; entries that report a signal of a listed star are marked in listed_stars.csv or named in the entry"
+  },
+  {
+   "where": "SIMBAD",
+   "how": "position",
+   "date": "2026-12-23 and 2026-12-25",
+   "result": "service not available (503, 404); not counted as a search"
+  },
+  {
+   "where": "NASA ADS",
+   "how": "full text by name: WDJ083605.04+225818.10, 666075283592407040, J083605.04+225818, J0836+2258, WDJ135024.28+052252.36, J1350+0522; abstracts and titles on eclipse searches of white dwarfs, 2005 to 2026 (newest 25 of each list read)",
+   "date": "2026-12-26",
+   "control": "Gaia BH1 was found (19 papers)",
+   "result": "no paper names either star; five earlier searches cited in the entry"
+  }
+ ]
+}

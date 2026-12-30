@@ -1,0 +1,16 @@
+c template t1 visits 24 S/N 5.8 depth 0.8 | K 23.8, error fit 1.7 leave-out 2.0 | mean speed 48 (at dark +: 48, dark -: 52) | costs: no swing 191.0, dark + (22.7) 0.6, dark - 615.3 | shuffled dates as good: 0 of 300 | even, odd visits 23 26
+c template t2 visits 24 S/N 5.8 depth 0.8 | K 24.0, error fit 1.7 leave-out 2.1 | mean speed 48 (at dark +: 48, dark -: 52) | costs: no swing 193.0, dark + (22.7) 0.7, dark - 613.9 | shuffled dates as good: 0 of 300 | even, odd visits 23 26
+h2 template t1 visits 43 S/N 0.5 depth 1.0 | K 9.3, error fit 7.6 leave-out 14.2 | mean speed 10 (at dark +: 8, dark -: 14) | costs: no swing 1.5, dark + (17.8) 1.2, dark - 10.0 | shuffled dates as good: 110 of 300 | even, odd visits 9 37
+    speed factor on the SDSS dates 1.06 0.97, mean over the Gaia visits 0.17
+    with SDSS (offset between surveys 1 km/s): K -15.3 +- 5.7, mean speed -4 | cost over the spectra alone: best 14.5, no swing 23.1, dark + 40.0, dark - 14.7
+    with SDSS (offset between surveys 3 km/s): K -13.4 +- 6.1, mean speed -2 | cost over the spectra alone: best 13.1, no swing 19.4, dark + 36.4, dark - 13.7
+h2 template t2 visits 43 S/N 0.5 depth 1.0 | K 9.3, error fit 8.3 leave-out 18.6 | mean speed 10 (at dark +: 8, dark -: 14) | costs: no swing 1.2, dark + (17.8) 1.1, dark - 8.7 | shuffled dates as good: 111 of 300 | even, odd visits 11 35
+    speed factor on the SDSS dates 1.06 0.97, mean over the Gaia visits 0.17
+    with SDSS (offset between surveys 1 km/s): K -18.1 +- 6.7, mean speed -2 | cost over the spectra alone: best 14.7, no swing 23.3, dark + 38.7, dark - 14.7
+    with SDSS (offset between surveys 3 km/s): K -15.8 +- 6.1, mean speed 0 | cost over the spectra alone: best 13.1, no swing 19.8, dark + 35.6, dark - 13.2
+h3 template t1 visits 43 S/N 0.4 depth 1.0 | K -34.4, error fit 9.9 leave-out 151.1 | mean speed 75 (at dark +: 103, dark -: 75) | costs: no swing 4.0, dark + (18.1) 1.0, dark - 2.2 | shuffled dates as good: 112 of 300 | even, odd visits 20 76
+h3 template t2 visits 43 S/N 0.4 depth 1.0 | K -33.8, error fit 8.6 leave-out 115.6 | mean speed 75 (at dark +: 103, dark -: 75) | costs: no swing 4.8, dark + (18.1) 2.0, dark - 2.7 | shuffled dates as good: 69 of 300 | even, odd visits 20 72
+h1 template t1 visits 46 S/N 1.4 depth 0.4 | K 12.4, error fit 7.0 leave-out 7.1 | mean speed 266 (at dark +: 266, dark -: 280) | costs: no swing 3.0, dark + (20.7) 1.8, dark - 14.6 | shuffled dates as good: 18 of 300 | even, odd visits 18 2
+h1 template t2 visits 46 S/N 1.4 depth 0.4 | K 12.0, error fit 7.3 leave-out 7.1 | mean speed 264 (at dark +: 264, dark -: 276) | costs: no swing 2.5, dark + (20.7) 1.6, dark - 13.1 | shuffled dates as good: 27 of 300 | even, odd visits 18 -0
+h4 template t1 visits 55 S/N 0.5 depth 0.4 | K 57.6, error fit 26.0 leave-out 17.6 | mean speed -150 (at dark +: -134, dark -: -186) | costs: no swing 5.7, dark + (15.7) 3.8, dark - 5.1 | shuffled dates as good: 28 of 300 | even, odd visits 7 46
+h4 template t2 visits 55 S/N 0.5 depth 0.4 | K 233.6, error fit 135.0 leave-out 8305.3 | mean speed -148 (at dark +: -134, dark -: -184) | costs: no swing 6.2, dark + (15.7) 4.2, dark - 5.5 | shuffled dates as good: 21 of 300 | even, odd visits -9 45

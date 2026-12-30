@@ -1,0 +1,20 @@
+Nov06 wd lines 26 of 30, rms 0.016 A = 0.7 km/s; dispersion 0.610; lamp drift (pix) [-0.01  0.   -0.33 -0.33 -0.33 -0.32]
+Nov13 wd lines 24 of 30, rms 0.017 A = 0.8 km/s; dispersion 0.610; lamp drift (pix) [ 0.   -0.01  0.    0.24]
+Nov13 cool lines 25 of 30, rms 0.025 A = 1.2 km/s; dispersion 0.610; lamp drift (pix) [ 0.01 -0.02 -0.01  0.23]
+{'key': '0132wd', 'night': 'Nov06', 'who': 'wd', 'bjd': 5871.635224, 'bary': -14.92, 'lamp': -0.008, 'fwhm': 1.3, 'flux': 816.0, 'sn': 42.7, 'airmass': 1.03}
+{'key': '0139wd', 'night': 'Nov06', 'who': 'wd', 'bjd': 5871.650548, 'bary': -14.95, 'lamp': -0.18, 'fwhm': 1.22, 'flux': 823.0, 'sn': 43.0, 'airmass': 1.03}
+{'key': '0146wd', 'night': 'Nov06', 'who': 'wd', 'bjd': 5871.664968, 'bary': -14.98, 'lamp': -0.328, 'fwhm': 1.36, 'flux': 1098.0, 'sn': 50.1, 'airmass': 1.04}
+{'key': '0368wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.822964, 'bary': -16.88, 'lamp': 0.043, 'fwhm': 2.42, 'flux': 594.0, 'sn': 31.8, 'airmass': 2.0}
+{'key': '0372wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.829099, 'bary': -16.88, 'lamp': 0.075, 'fwhm': 2.57, 'flux': 545.0, 'sn': 29.8, 'airmass': 2.1}
+{'key': '0376wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.835237, 'bary': -16.89, 'lamp': 0.107, 'fwhm': 2.58, 'flux': 546.0, 'sn': 29.7, 'airmass': 2.21}
+{'key': '0380wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.841372, 'bary': -16.89, 'lamp': 0.139, 'fwhm': 2.55, 'flux': 534.0, 'sn': 29.2, 'airmass': 2.33}
+{'key': '0384wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.847507, 'bary': -16.89, 'lamp': 0.172, 'fwhm': 2.45, 'flux': 551.0, 'sn': 29.9, 'airmass': 2.47}
+{'key': '0388wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.853645, 'bary': -16.89, 'lamp': 0.204, 'fwhm': 2.8, 'flux': 497.0, 'sn': 26.9, 'airmass': 2.63}
+{'key': '0392wd', 'night': 'Nov13', 'who': 'wd', 'bjd': 5878.859781, 'bary': -16.9, 'lamp': 0.236, 'fwhm': 2.61, 'flux': 499.0, 'sn': 27.1, 'airmass': 2.81}
+{'key': '0368cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.822964, 'bary': -16.88, 'lamp': 0.026, 'fwhm': 2.26, 'flux': 7510.0, 'sn': 136.8, 'airmass': 2.0}
+{'key': '0372cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.829099, 'bary': -16.88, 'lamp': 0.059, 'fwhm': 2.43, 'flux': 7003.0, 'sn': 131.8, 'airmass': 2.1}
+{'key': '0376cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.835237, 'bary': -16.89, 'lamp': 0.092, 'fwhm': 2.41, 'flux': 6945.0, 'sn': 130.8, 'airmass': 2.21}
+{'key': '0380cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.841372, 'bary': -16.89, 'lamp': 0.124, 'fwhm': 2.42, 'flux': 6848.0, 'sn': 130.1, 'airmass': 2.33}
+{'key': '0384cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.847507, 'bary': -16.89, 'lamp': 0.157, 'fwhm': 2.29, 'flux': 7043.0, 'sn': 132.2, 'airmass': 2.47}
+{'key': '0388cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.853645, 'bary': -16.89, 'lamp': 0.189, 'fwhm': 2.62, 'flux': 6539.0, 'sn': 126.7, 'airmass': 2.63}
+{'key': '0392cool', 'night': 'Nov13', 'who': 'cool', 'bjd': 5878.859781, 'bary': -16.9, 'lamp': 0.222, 'fwhm': 2.46, 'flux': 6626.0, 'sn': 127.5, 'airmass': 2.81}

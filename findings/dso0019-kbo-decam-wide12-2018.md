@@ -1,7 +1,7 @@
 ---
 id: dso0019-kbo-decam-wide12-2018
 name: DSO0019
-short_description: New Kuiper belt object, roughly 90-420 km, found in archival DECam images of 2018
+short_description: "Kuiper belt object 43 to 57 au from the Sun, seen for 5 days; orbit not yet known"
 claim: Candidate new trans-Neptunian object DSO0019 (H_V 6.0 to 7.5, 43 to 57 au (bound orbits)) measured in 24 single exposures on 6 nights, 2018-03-06 to 2018-03-11 (4.9 days); orbit open (5-day arc). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-18T10:14:00.183_0000CQaW), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-18'
 viewer: solar-orbit
 coords:
@@ -100,7 +100,9 @@ reported_to: MPC, submission 2026-12-18T10:14:00.183_0000CQaW by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the WIDE12 field (programme 2018A-0371) we found one that matches no known object: a Kuiper belt object, probably 90 to 420 km across depending on its unknown reflectivity.
+A Kuiper belt object somewhere between 43 and 57 au from the Sun when it was seen in 2018, and probably 90 to 420 km across. We followed it for 5 days, too short to know how close to the Sun it comes or how long a lap takes. The orbit drawn here is a placeholder.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0019 was found this way and followed to other nights.
@@ -115,3 +117,4 @@ DSO0019: 24 positions on 6 nights, 2018-03-06 to 2018-03-11 (4.9 days), median z
 With a 5-day arc only the sky motion is measured; distance and size are ranges. Another Skydex entry lists 2026 DD90 and 2026 DE65 in nearby sky in other years; joint orbit fits with their positions find no bound solution, so they are different objects. The positions were uploaded to the MPC by F. Liao (2026-12-18T10:14:00.183_0000CQaW). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

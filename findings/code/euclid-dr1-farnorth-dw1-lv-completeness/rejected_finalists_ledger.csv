@@ -1,0 +1,9 @@
+candidate_id,ra_deg,dec_deg,tile_index,stage1_z,ts_vis_or_rgb,raw_vis_fwhm_core_as,raw_vis_fwhm_field_as,ks_p,rejection_class,reason
+FAR_01,193.34047,78.2229,102164610,6.29,45.99,0.2583,0.3344,0.000196,H4_bright_star_spike,Bright-star diffraction spikes in VIS & MegaCam_r; negative VIS diffuse gradient (-1.27 sigma); zero HSC_g diffuse light (-0.01 sigma)
+FAR_07,201.85171,78.69083,102164766,5.71,31.43,0.3008,0.3672,0.0182,H4_ghost_arc_and_extended,Severe optical ghost ring & diffraction spike across MegaCam_r/HSC_z/VIS; VIS correlated noise 4.43x; extended FWHM 0.301 arcsec
+TUC_02,3.3687,-62.53863,102009456,5.66,31.8,0.2518,0.2692,0.0989,H2_central_elliptical_galaxy,Bright central background elliptical galaxy in raw VIS cutout; core FWHM indistinguishable from field (KS p=0.099)
+LVD_02,38.38978,-55.17595,102015145,5.81,17.7,0.2779,0.287,0.3368,H2_background_field_galaxies,Extended background galaxies in VIS cutout; KS p=0.337; low RGB Plummer TS=17.7
+FAR_V2,177.9029,74.8037,102163554,6.02,0.0,0.3051,0.3204,0.0025,H2_extended_galaxies,Secondary VIS-only peak; core raw VIS FWHM 0.305 arcsec (extended galaxies)
+FAR_V3,202.9915,78.1137,102164614,6.0,0.0,0.2687,0.3091,0.1196,H2_extended_galaxies,Secondary VIS-only peak; KS p=0.120; only 37.5% < 0.24 arcsec
+TUC_V1,4.6242,-63.5098,102008797,6.15,0.0,0.2901,0.2759,0.1374,H2_extended_galaxies,Secondary VIS-only peak; core broader than field (0.290 vs 0.276 arcsec)
+LVD_V1,44.7534,-54.0315,102015996,6.17,0.0,0.2205,0.2082,0.3089,H0_field_stellar_fluctuation,"Secondary VIS-only peak; core FWHM broader than local field (0.221 vs 0.208 arcsec, KS p=0.309)"

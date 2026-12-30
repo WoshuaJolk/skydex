@@ -1,0 +1,6 @@
+TIC 125287507 visits 36 extra Earth-motion term 0 best speed 50 km/s, ln L 178.9, next best away from it 76.3
+TIC 125287507 visits 36 extra Earth-motion term 1 best speed 52 km/s, ln L 165.9, next best away from it 69.1
+TIC 125287507 visits 36 extra Earth-motion term -1 best speed 62 km/s, ln L 143.1, next best away from it 83.9
+TIC 288263486 visits 40 extra Earth-motion term 0 best speed 62 km/s, ln L 117.8, next best away from it 48.4
+TIC 288263486 visits 40 extra Earth-motion term 1 best speed 44 km/s, ln L 101.3, next best away from it 66.2
+TIC 288263486 visits 40 extra Earth-motion term -1 best speed 58 km/s, ln L 113.3, next best away from it 46.6

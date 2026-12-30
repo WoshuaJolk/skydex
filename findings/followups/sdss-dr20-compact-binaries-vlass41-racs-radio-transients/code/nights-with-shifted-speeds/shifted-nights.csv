@@ -1,0 +1,28 @@
+field,mjd,observatory,date_utc,shift_vs_gaia_kms,n_gaia_stars,shift_vs_repeat_visits_kms,n_repeat_stars,sky_line_shift_kms,n_sky_spectra,sky_lines,held_by,remark
+110198,60310,LCO,2024-01-01,-503.21,14,-517.2,85,-518.5,8,agrees,both checks,
+110202,60673,LCO,2024-12-29,-470.15,2,-444.0,121,-400.9,8,agrees,one check: repeat visits,sky lines match the ordinary pattern only weakly
+100451,60214,APO,2023-09-27,431.08,20,443.6,162,464.2,8,agrees,both checks,
+109558,60654,LCO,2024-12-10,-404.22,26,,0,-374.5,8,agrees,one check: Gaia,
+110142,60666,LCO,2024-12-22,-384.51,15,-389.1,51,-365.5,8,agrees,both checks,
+110255,60575,LCO,2024-09-22,344.93,71,344.7,284,348.6,8,agrees,both checks,
+109937,60263,LCO,2023-11-15,-339.50,23,,0,-333.4,8,agrees,one check: Gaia,
+108135,60659,LCO,2024-12-15,330.14,29,327.2,85,332.5,8,agrees,both checks,
+110924,60643,LCO,2024-11-29,338.48,37,326.3,60,326.9,8,agrees,both checks,
+107103,60464,LCO,2024-06-03,-326.61,32,-315.2,7,-296.6,8,agrees,both checks,
+104676,60400,LCO,2024-03-31,-298.46,7,-300.2,73,-307.2,8,agrees,both checks,
+24905,60151,LCO,2023-07-26,-305.11,5,-293.1,138,-309.5,8,agrees,both checks,
+110280,60599,LCO,2024-10-16,-162.60,76,-193.7,271,-274.1,8,"shifted, size differs",both checks,"a mixture of shifted and unshifted spectra: leave these stars out, do not correct them"
+24763,60120,LCO,2023-06-25,-167.54,30,-154.2,74,-180.8,8,agrees,both checks,
+106747,60630,LCO,2024-11-16,-130.22,18,-141.9,256,-174.6,8,agrees,both checks,
+30784,60027,LCO,2023-03-24,-124.85,17,-126.1,120,-112.8,8,agrees,both checks,
+24944,60125,LCO,2023-06-30,-84.10,6,-84.2,73,-78.5,8,agrees,both checks,
+30784,60026,LCO,2023-03-23,-58.45,12,-71.5,183,-86.9,8,agrees,both checks,
+106484,60503,LCO,2024-07-12,68.25,19,71.2,128,214.5,8,"shifted, size differs",both checks,
+107948,60664,LCO,2024-12-20,41.80,24,56.1,46,112.1,8,"shifted, size differs",both checks,
+107393,60658,LCO,2024-12-14,-47.51,37,-55.1,98,-84.9,8,"shifted, size differs",both checks,
+102061,60598,APO,2024-10-15,54.52,21,52.1,42,57.7,8,agrees,both checks,sky lines match the ordinary pattern only weakly
+106003,60433,LCO,2024-05-03,,0,44.0,128,47.8,8,agrees,one check: repeat visits,
+110255,60548,LCO,2024-08-26,34.19,108,37.4,302,88.8,8,"shifted, size differs",both checks,
+110113,60572,LCO,2024-09-19,35.35,67,32.7,20,57.9,8,"shifted, size differs",both checks,
+105442,60569,LCO,2024-09-16,25.10,17,31.7,50,75.7,8,"shifted, size differs","both checks; 25 km/s against Gaia, over 30 km/s only on repeat visits",
+103804,59979,APO,2023-02-04,37.17,17,30.3,49,45.2,8,agrees,both checks,"sky shift differs from spectrum to spectrum: leave these stars out, do not correct them; sky lines match the ordinary pattern only weakly"

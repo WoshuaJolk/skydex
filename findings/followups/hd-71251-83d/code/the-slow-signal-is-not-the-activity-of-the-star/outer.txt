@@ -1,0 +1,19 @@
+Gaia visits 59, extra noise 0.023 mas; straight path chi2 63.0 (62-5 free)
+ 1.20 MJ  5.4 worse | P 12.8 yr e 0.32 tilt 99 | Gaia and Hipparcos 53.1 (straight 63.0) speeds 146.1
+ 1.30 MJ  3.3 worse | P 12.6 yr e 0.27 tilt 102 | Gaia and Hipparcos 52.7 (straight 63.0) speeds 144.4
+ 1.40 MJ  1.4 worse | P 11.8 yr e 0.11 tilt 103 | Gaia and Hipparcos 50.5 (straight 63.0) speeds 144.7
+ 1.45 MJ  0.7 worse | P 11.8 yr e 0.10 tilt 104 | Gaia and Hipparcos 50.2 (straight 63.0) speeds 144.3
+ 1.50 MJ  0.3 worse | P 11.7 yr e 0.09 tilt 107 | Gaia and Hipparcos 49.9 (straight 63.0) speeds 144.2
+ 1.60 MJ  0.0 worse | P 11.7 yr e 0.08 tilt 112 | Gaia and Hipparcos 49.6 (straight 63.0) speeds 144.2
+ 1.80 MJ  0.9 worse | P 11.7 yr e 0.09 tilt 121 | Gaia and Hipparcos 49.9 (straight 63.0) speeds 144.8
+ 2.00 MJ  3.1 worse | P 11.6 yr e 0.11 tilt 129 | Gaia and Hipparcos 51.3 (straight 63.0) speeds 145.6
+ 2.50 MJ  11.2 worse | P 11.6 yr e 0.17 tilt 141 | Gaia and Hipparcos 56.8 (straight 63.0) speeds 148.1
+ 3.00 MJ  21.5 worse | P 11.6 yr e 0.23 tilt 149 | Gaia and Hipparcos 63.4 (straight 63.0) speeds 151.9
+ 4.00 MJ  45.3 worse | P 11.6 yr e 0.34 tilt 158 | Gaia and Hipparcos 76.7 (straight 63.0) speeds 162.5
+ 5.00 MJ  70.8 worse | P 11.6 yr e 0.48 tilt 163 | Gaia and Hipparcos 84.8 (straight 63.0) speeds 179.8
+ 7.00 MJ  112.5 worse | P 12.3 yr e 0.60 tilt 169 | Gaia and Hipparcos 104.4 (straight 63.0) speeds 201.9
+10.00 MJ  165.6 worse | P 24.1 yr e 0.60 tilt 165 | Gaia and Hipparcos 93.4 (straight 63.0) speeds 266.0
+15.00 MJ  192.4 worse | P 52.4 yr e 0.60 tilt 93 | Gaia and Hipparcos 72.2 (straight 63.0) speeds 313.9
+25.00 MJ  374.1 worse | P 44.5 yr e 0.60 tilt 48 | Gaia and Hipparcos 228.3 (straight 63.0) speeds 339.6
+40.00 MJ  932.8 worse | P 33.4 yr e 0.60 tilt 4 | Gaia and Hipparcos 824.7 (straight 63.0) speeds 301.9
+a planet improves the sky path by 13.4; in 40 fake paths without wobble: median -4.4, 95% 7.0, as large: 0

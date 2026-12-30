@@ -1,7 +1,7 @@
 ---
 id: 2015-mb150-decam-recovery
 name: 2015 MB150
-short_description: Lost Neptune-resonant object found again in old DECam images, its orbit fixed for the first time
+short_description: "Lost object 2015 MB150 found again: 3:2 resonance with Neptune, 30 to 49 au, tilt 18°"
 claim: 'Recovery of the plutino 2015 MB150 (3:2 resonance with Neptune) in 22 DECam single exposures on 8 nights from 2014-03-29 to 2019-06-06, and its identification with isolated tracklet G5sI1MC (2015-06-24): an 11-day arc becomes a 5.2-year arc, barycentric a 39.34 au, e 0.241, i 17.66 deg. 18 positions new to the MPC.'
 claim_type: recovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Trans-Neptunian objects
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-16'
 viewer: solar-orbit
 coords:
@@ -90,7 +90,9 @@ reported_to: 'MPC, submitted 2026-12-17 by F. Liao (submission ID 2026-12-17T09:
 ---
 
 ## Plain-language summary
-2015 MB150 was spotted on two nights in 2015 and then lost, so nobody knew its orbit. We found it again in older and newer DECam images and showed it is locked in step with Neptune, like Pluto.
+2015 MB150 was seen for 11 days in 2015 and then lost. We found it in DECam images from 2014 to 2019, which fixes its orbit for the first time. It goes around the Sun twice while Neptune goes around three times, as Pluto does, and a two-million-year simulation shows that this holds. It moves between 29.9 and 48.8 au from the Sun, tilted 18°, in about 247 years.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many faint Kuiper belt objects have arcs of days and no usable orbit. Archival images can recover them without new telescope time. This is a recovery: discovery credit stays with the 2015 observers.
@@ -105,3 +107,4 @@ All 22 positions fit one N-body orbit with 0.032 arcsec rms (chi2 16.6 for 38 de
 The identification with G5sI1MC rests on two positions 0.4 arcsec from the prediction. An object in the Cerati catalogue (GCT0223, one opposition, positions not published) might be the same body; we could not test it. The MPC has not yet linked the submission.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

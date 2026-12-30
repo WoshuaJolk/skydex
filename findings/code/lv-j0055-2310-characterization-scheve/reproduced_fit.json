@@ -1,0 +1,24 @@
+{
+ "m0_ML": 23.790030750883773,
+ "params_ML": [
+  4.787633915318743,
+  23.790030750883773,
+  0.3246091692303394,
+  0.5909045756911494,
+  0.15619489036210055
+ ],
+ "n_in_fit_range": 479,
+ "colour0": 1.054261111111111,
+ "M_TRGB": -4.095147777777777,
+ "mu0": 27.860778528661548,
+ "bootstrap_median": 23.809150000000002,
+ "bootstrap_68": [
+  23.740745675,
+  23.869850865
+ ],
+ "n_boot": 1000,
+ "shipped_m0": 23.790030750883773,
+ "shipped_mu0": 27.860778528661548,
+ "shipped_n_fit": 479,
+ "note": "catalogue rounded to 3 decimals; difference to shipped values is the effect of that rounding and of the optimiser"
+}

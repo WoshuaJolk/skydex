@@ -1,0 +1,9 @@
+target_class,combined_live_ms,combined_live_days,rate95_50ms_ge20ph_day,rate95_50ms_ge35ph_day,rate95_50ms_ge60ph_day,rate95_250ms_ge60ph_day
+M_dwarf_UCD,1.427,16.5,0.543,0.279,0.251,0.271
+Active_Young_RSCVn,3.195,37.0,0.226,0.114,0.105,0.111
+Magnetar_Pulsar_INS,11.759,136.1,0.0284,0.0236,0.0231,0.0233
+FRB_Host_Field,0.612,7.1,0.442,0.425,0.424,0.424
+CV_WD,1.993,23.1,0.261,0.187,0.172,0.184
+Quiescent_Faint_XRB,3.515,40.7,0.126,0.093,0.0881,0.0916
+ULX_TDE_AGN,11.447,132.5,0.0352,0.0264,0.0254,0.026
+Pooled_All_Classes,33.946,392.9,0.0119,0.009,0.0086,0.0089

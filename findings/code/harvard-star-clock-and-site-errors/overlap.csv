@@ -1,0 +1,66 @@
+plate,exposure,our_table,guillochon_start_ut,guillochon_status,guillochon_note,exposure_min,our_mid_ut,our_status,ours_minus_his_mid_min
+ac08489,0,corrections.csv,1907-05-12T06:41,provisional,hour doubtful,103.0,1907-05-12T07:32,confirmed,-1
+ak00639,0,corrections.csv,1910-02-18T19:38,confirmed,,70.0,1910-02-18T19:51,confirmed,-22
+am02144,0,corrections.csv,1903-07-20T21:11,confirmed,,60.0,1903-07-21T08:04,confirmed,623
+am02145,0,corrections.csv,1903-07-20T23:30,confirmed,,58.0,1903-07-21T09:04,confirmed,545
+am02271,0,corrections.csv,1903-09-14T19:32,confirmed,,60.0,1903-09-15T03:17,confirmed,435
+am04646,0,corrections.csv,1906-10-16T07:34,provisional,hour doubtful,68.0,1906-10-16T08:08,confirmed,0
+am07271,0,corrections.csv,1910-09-05T08:04,provisional,hour doubtful,60.0,1910-09-05T08:34,confirmed,0
+mf06292,0,corrections.csv,1920-07-15T05:07,provisional,hour doubtful,10.0,1920-07-15T05:06,probable,-6
+mf09382,0,corrections.csv,1925-06-18T11:25,provisional,hour doubtful,15.0,1925-06-18T05:39,confirmed,-354
+dnb01406,0,corrections.csv,1976-05-31T02:42,confirmed,,36.0,1976-05-31T03:07,confirmed,7
+ax02343,0,corrections_jackets.csv,1928-05-12T19:23,confirmed,,20.0,1928-05-12T19:32,confirmed,-1
+ax02431,0,corrections_jackets.csv,1928-05-21T22:41,confirmed,,90.0,1928-05-22T00:03,confirmed,37
+ax02462,0,corrections_jackets.csv,1928-05-24T00:26,confirmed,,30.0,1928-05-24T00:46,confirmed,5
+ax03690,0,corrections_jackets.csv,1937-12-04T21:05,provisional,,25.0,,open,
+ax03847,0,corrections_jackets.csv,1938-11-20T18:01,confirmed,,180.0,,open,
+ax03849,0,corrections_jackets.csv,1938-11-21T17:52,confirmed,,180.0,,open,
+ax03858,0,corrections_jackets.csv,1938-12-21T22:28,confirmed,,15.0,,open,
+ax04091,0,corrections_jackets.csv,1941-08-24T22:50,confirmed,,180.0,,open,
+ay00878,0,corrections_jackets.csv,1925-11-19T20:28,provisional,hour doubtful,124.0,1925-11-20T05:00,confirmed,450
+ay00880,0,corrections_jackets.csv,1925-11-21T14:59,provisional,hour doubtful,63.0,1925-11-20T23:30,confirmed,-961
+ay00881,0,corrections_jackets.csv,1925-11-20T16:15,provisional,hour doubtful,66.0,1925-11-20T23:47,confirmed,419
+ay00882,0,corrections_jackets.csv,1925-11-20T17:46,provisional,hour doubtful,20.0,1925-11-21T01:55,confirmed,479
+dnb00009,0,corrections_jackets.csv,1962-07-26T00:00,provisional,no time recorded: date only,0.0,,open,
+dnb00010,0,corrections_jackets.csv,1962-07-26T00:00,provisional,no time recorded: date only,0.0,,open,
+dnb00011,0,corrections_jackets.csv,1962-07-27T00:00,provisional,no time recorded: date only,0.0,,date only,
+dnb00012,0,corrections_jackets.csv,1962-07-26T00:00,provisional,no time recorded: date only,0.0,,open,
+dnb00013,0,corrections_jackets.csv,1962-07-26T00:00,provisional,no time recorded: date only,0.0,,open,
+dnb01405,0,corrections_jackets.csv,1976-05-31T02:05,confirmed,,37.0,1976-05-31T02:21,confirmed,-2
+dnb01408,0,corrections_jackets.csv,1976-06-03T02:30,confirmed,,33.0,1976-06-03T03:01,confirmed,15
+dnb01409,0,corrections_jackets.csv,1976-06-03T03:00,confirmed,,35.0,1976-06-03T03:36,confirmed,18
+dnb01410,0,corrections_jackets.csv,1976-06-03T03:15,confirmed,,35.0,1976-06-03T04:21,confirmed,48
+dnb01411,0,corrections_jackets.csv,1976-06-03T03:29,confirmed,,37.0,1976-06-03T05:01,confirmed,73
+dnb01526,0,corrections_jackets.csv,1976-09-25T07:34,confirmed,,38.48,,open,
+dnb01776,0,corrections_jackets.csv,1977-06-13T06:33,confirmed,,36.0,1977-06-13T07:11,confirmed,20
+dnb01828,0,corrections_jackets.csv,1977-08-15T05:17,confirmed,,36.0,,open,
+dnb02083,0,corrections_jackets.csv,1978-06-10T06:05,confirmed,,38.0,1978-06-10T06:45,confirmed,21
+dnb02471,0,corrections_jackets.csv,1980-01-21T09:15,confirmed,,37.0,1980-01-21T09:53,confirmed,20
+dnb03868,0,corrections_jackets.csv,1983-12-04T04:17,confirmed,,35.0,1983-12-04T05:01,confirmed,26
+dnb05989,0,corrections_jackets.csv,1987-11-22T04:27,confirmed,,36.0,1987-11-22T05:10,confirmed,25
+mf09643,0,corrections_jackets.csv,1925-08-06T21:42,provisional,hour doubtful,30.0,1925-08-07T01:14,probable,197
+rh02098,0,corrections_jackets.csv,1930-04-23T16:42,provisional,hour doubtful,3.0,1930-04-24T00:46,probable,483
+rh02099,0,corrections_jackets.csv,1930-04-23T17:10,provisional,hour doubtful,3.0,1930-04-24T01:09,confirmed,477
+rh02100,0,corrections_jackets.csv,1930-04-23T17:53,provisional,hour doubtful,3.0,1930-04-24T01:55,probable,481
+rh02101,0,corrections_jackets.csv,1930-04-23T18:05,provisional,hour doubtful,3.0,1930-04-24T02:07,probable,481
+rh02102,0,corrections_jackets.csv,1930-04-23T19:25,provisional,hour doubtful,102.0,1930-04-24T04:25,confirmed,489
+rh02103,0,corrections_jackets.csv,1930-04-23T21:08,provisional,hour doubtful,60.0,1930-04-24T05:41,confirmed,483
+rh02104,0,corrections_jackets.csv,1930-04-23T22:09,provisional,hour doubtful,60.0,1930-04-24T06:46,confirmed,487
+ai03085,0,corrections_jackets.csv,1904-11-26T09:49,provisional,hour doubtful,65.0,1904-11-26T08:21,confirmed,-120
+ai03452,0,corrections_jackets.csv,1905-02-11T08:55,provisional,hour doubtful,65.0,,open,
+ai03467,0,corrections_jackets.csv,1905-02-12T10:06,provisional,hour doubtful,56.0,,open,
+ai04315,0,corrections_jackets.csv,1905-10-17T06:36,provisional,hour doubtful,59.0,,open,
+ak00386,0,corrections_jackets.csv,1909-07-08T17:06,confirmed,,110.0,1909-07-08T17:54,confirmed,-7
+am03430,0,corrections_jackets.csv,1905-04-02T09:34,provisional,hour doubtful,60.0,1905-04-02T07:11,confirmed,-173
+am04235,0,corrections_jackets.csv,1906-05-15T06:41,provisional,hour doubtful,64.0,,open,
+am04519,0,corrections_jackets.csv,1906-08-23T09:58,provisional,hour doubtful,60.0,,open,
+am04529,0,corrections_jackets.csv,1906-08-25T07:05,provisional,hour doubtful,60.0,1906-08-25T03:55,confirmed,-220
+am04645,0,corrections_jackets.csv,1906-10-16T06:31,provisional,hour doubtful,60.0,1906-10-16T07:05,confirmed,4
+am05489,0,corrections_jackets.csv,1908-05-22T07:04,provisional,hour doubtful,123.0,1908-05-22T05:04,confirmed,-181
+bi01969,0,corrections_jackets.csv,1945-06-05T02:58,provisional,hour doubtful,30.0,1945-06-11T18:44,confirmed,9571
+i06511,0,corrections_jackets.csv,1892-07-07T05:41,provisional,hour doubtful,13.0,,open,
+i09209,0,corrections_jackets.csv,1893-08-14T08:24,provisional,hour doubtful,20.0,,open,
+ir00361,0,corrections_jackets.csv,1935-02-12T08:22,provisional,hour doubtful,1385.0,,open,
+ir00362,1,corrections_jackets.csv,1935-02-12T08:45,provisional,hour doubtful,1385.0,,open,
+ir00362,2,corrections_jackets.csv,1935-02-12T08:50,provisional,hour doubtful,1381.5,,open,
+mf09428,0,corrections_jackets.csv,1925-06-23T06:13,provisional,hour doubtful,10.0,,open,

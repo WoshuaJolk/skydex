@@ -1,0 +1,12 @@
+== one 4523288483311597056 | host mass from the RVS spectrum 1.627 with a model star of 7223.9 K (measured 5076.7 K) | from colours 1.370 model 4854.5 K, 1.443
+   orbit of the star from speeds 1.928 au, from sky 1.767 au (ratio 0.917); with the parallax correction 1.682 au (ratio 0.873)
+   host 1.37: dark companion from speeds 1.71, from sky 1.49, from sky with the parallax correction 1.38
+   host 1.63: dark companion from speeds 1.86, from sky 1.62, from sky with the parallax correction 1.51
+== two 4248854126236360448 | host mass from the RVS spectrum 1.086 with a model star of 4813.3 K (measured 5028.9 K) | from colours 1.321 model 4867.2 K, 1.561
+   orbit of the star from speeds 2.590 au, from sky 2.654 au (ratio 1.025); with the parallax correction 2.522 au (ratio 0.974)
+   host 1.32: dark companion from speeds 1.59, from sky 1.65, from sky with the parallax correction 1.52
+   host 1.39: dark companion from speeds 1.63, from sky 1.69, from sky with the parallax correction 1.56
+== three 6557083934663290752 | host mass from the RVS spectrum 1.130 with a model star of 6076.8 K (measured 5739.7 K) | from colours 1.161 model 5796.1 K, 1.117
+   orbit of the star from speeds 2.236 au, from sky 2.308 au (ratio 1.032); with the parallax correction 2.236 au (ratio 1.000)
+   host 1.07: dark companion from speeds 1.34, from sky 1.41, from sky with the parallax correction 1.34
+   host 1.16: dark companion from speeds 1.39, from sky 1.46, from sky with the parallax correction 1.39

@@ -1,0 +1,5 @@
+target: UCAC mag 11.58 images 4 epoch 2000.341, parallax offset removed (-15.8, 14.9) mas catalogue error 19 18 mas
+neighbours mag 8-12.6: 114, median offset 4.1 5.4, robust scatter 9.7 9.9 mas, catalogue error 18 beyond 60 mas: 1
+neighbours mag 10.8-12.2: 65, median offset 4.8 5.2, robust scatter 9.2 8.8 mas, catalogue error 18 beyond 60 mas: 0
+neighbours mag 11.2-12: 41, median offset 5.4 4.9, robust scatter 13.2 9.3 mas, catalogue error 18 beyond 60 mas: 0
+target against its straight DR3 path: -12.6 -13.2 mas

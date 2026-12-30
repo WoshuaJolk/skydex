@@ -1,0 +1,16 @@
+all, free zero points                        lnL -192.56 slope 3.83 +- 0.62 m/s/yr  extra noise CORALIE 13.3 others 6.3
+all, tied                                    lnL -195.12 slope 2.96 +- 0.48 m/s/yr  extra noise CORALIE 14.0 others 6.7
+all, free, bend                              lnL -192.49 slope 3.79 +- 0.64 m/s/yr  bend 0.68 +- 1.92 m/s/yr per 10 yr  extra noise CORALIE 13.3 others 6.3
+all, tied, bend                              lnL -194.95 slope 3.03 +- 0.50 m/s/yr  bend -0.94 +- 1.60 m/s/yr per 10 yr  extra noise CORALIE 13.9 others 6.8
+all, tied, bend + activity                   lnL -194.68 slope 2.84 +- 0.55 m/s/yr  bend -0.84 +- 1.60 m/s/yr per 10 yr  S term 20 +- 27  extra noise CORALIE 13.8 others 6.8
+all, tied + activity                         lnL -194.81 slope 2.78 +- 0.53 m/s/yr  S term 21 +- 27  extra noise CORALIE 13.9 others 6.7
+all, free + activity                         lnL -192.55 slope 3.89 +- 0.79 m/s/yr  S term -4 +- 28  extra noise CORALIE 13.3 others 6.3
+CORALIE only, free                           lnL -146.48 slope 3.45 +- 1.78 m/s/yr  extra noise CORALIE 13.3 others 6.1
+CORALIE only, tied                           lnL -147.48 slope 2.20 +- 0.64 m/s/yr  extra noise CORALIE 13.7 others 5.4
+CORALIE only, tied, bend                     lnL -147.05 slope 2.28 +- 0.64 m/s/yr  bend -1.61 +- 1.73 m/s/yr per 10 yr  extra noise CORALIE 13.7 others 2.5
+HIRES only                                   lnL -39.71 slope 3.89 +- 0.68 m/s/yr  extra noise CORALIE 8.8 others 6.4
+HIRES only + activity                        lnL -39.69 slope 4.01 +- 0.90 m/s/yr  S term -6 +- 30  extra noise CORALIE 8.8 others 6.4
+all, tied, spread 6                          lnL -195.53 slope 2.85 +- 0.44 m/s/yr  extra noise CORALIE 14.3 others 6.9
+all, tied, spread 13                         lnL -194.62 slope 3.12 +- 0.51 m/s/yr  extra noise CORALIE 13.7 others 6.6
+all, tied, spread 18                         lnL -193.98 slope 3.34 +- 0.55 m/s/yr  extra noise CORALIE 13.5 others 6.5
+no change: free -202.94 tied -207.75

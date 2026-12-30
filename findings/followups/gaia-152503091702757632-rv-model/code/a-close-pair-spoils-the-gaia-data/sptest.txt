@@ -1,0 +1,10 @@
+===== f visits 22 S/N per pixel median 2.5
+   Gaia speeds, valid 20: constant chi2 342, published shape with free K 212 (K 104)
+   valid visits 20 K best -30 (Gaia 129); chi2 published K minus constant speed -3.1 (levels tuned to the published orbit -4.6); chi2/pixel 0.79 curve [132.0, 116.0, 106.0, 84.0, 57.0, 41.0, 27.0, 13.0, 0.0, 12.0, 22.0, 27.0, 37.0, 34.0, 31.0, 14.0, 14.0, 21.0, 19.0, 26.0, 40.0]
+   planted K 0: found 0 scatter 3; planted 129: found 130 scatter 3
+   all visits 22 K best -24 (Gaia 129); chi2 published K minus constant speed +29.8 (levels tuned to the published orbit +27.7); chi2/pixel 0.81 curve [115.0, 101.0, 87.0, 70.0, 46.0, 34.0, 28.0, 17.0, 0.0, 5.0, 12.0, 25.0, 41.0, 46.0, 43.0, 30.0, 31.0, 41.0, 42.0, 50.0, 64.0]
+===== g visits 37 S/N per pixel median 1.7
+   Gaia speeds, valid 25: constant chi2 136, published shape with free K 19 (K 36)
+   valid visits 25 K best 38 (Gaia 36); chi2 published K minus constant speed -42.0 (levels tuned to the published orbit -41.1); chi2/pixel 0.72 curve [108.0, 122.0, 103.0, 99.0, 75.0, 72.0, 59.0, 51.0, 43.0, 46.0, 25.0, 19.0, 0.0, 17.0, 47.0]
+   planted K 0: found 0 scatter 1; planted 36: found 37 scatter 2
+   all visits 37 K best 36 (Gaia 36); chi2 published K minus constant speed -70.2 (levels tuned to the published orbit -73.7); chi2/pixel 0.74 curve [146.0, 150.0, 133.0, 130.0, 106.0, 96.0, 81.0, 76.0, 67.0, 68.0, 36.0, 12.0, 0.0, 43.0, 81.0]

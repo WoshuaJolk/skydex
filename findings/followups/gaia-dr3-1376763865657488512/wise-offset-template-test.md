@@ -1,11 +1,11 @@
 ---
 parent: gaia-dr3-1376763865657488512
 id: wise-offset-template-test
-title: "The 12 μm light shifts toward the northeastern patch, but WISE cannot uniquely split the flux"
+title: "WISE places the 12 µm centroid 1.38″ from the M dwarf toward a faint optical source"
 kind: follow-up
 author: Tim Lehmann (@TiLe08)
 date: 2026-12-17
-summary: "The 12 μm centroid shifts 1.38″ toward the optical patch. A two-source fit assigns it 40% of the total W3 light. A single displaced, elongated profile leaves smaller residuals, leaving the flux split and the patch’s identity open."
+summary: "A model with two sources assigns 40% of the W3 light to the patch. A single elongated source fits better, so WISE alone cannot determine the flux split."
 evidence:
   - label: Optical position
     value: "Legacy g residual peak 3.17″ from the star at 51.7° east of north. Pan-STARRS1 g, r and i peaks at 3.34–3.37″."

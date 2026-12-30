@@ -1,0 +1,5 @@
+{"body": "2025 ND190", "p": 5, "q": 2,
+ "positions": "../../../../code/five-multifacility-detached-outer-tnos-w84-cfht-hsc/astrometry_5t52.csv",
+ "left_out": "2025-07-09T09:05:57.56Z",
+ "start_orbit": {"a_au": 55.379589, "e": 0.2617965, "inc_deg": 10.21007, "node_deg": 64.131357, "peri_deg": 224.444227, "M_deg": 10.720008, "epoch_tdb_jd": 2460860.889511},
+ "shifts_au": [-0.5, -0.3, -0.2, -0.1, -0.05, 0.05, 0.1, 0.2, 0.3, 0.5]}

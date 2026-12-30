@@ -69,7 +69,7 @@ viewer_data:
   # graph drawn from findings/code/roman-1400-xmm-lss-tnos/objects.csv
   plot:
     mode: "scatter"
-    x_label: "Distance from the Sun (au)"
+    x_label: "Distance from Roman (au)"
     y_label: "Median brightness (AB mag)"
     invert_y: true
     series:
@@ -167,7 +167,7 @@ Only one moving object from this Roman program had been published before: J02254
 No candidate matches an orbit in the Minor Planet Center's public files of 26 December 2026, compared offline (mpc_check/README.md). Its isolated tracklets since January 2024 show no match either, but almost all of them are too bright to tell; older ones, many of them fainter, were not tested, and MPChecker itself was not used. Not checked: other published Skydex objects with too few data for an orbit.
 
 ## Follow-up by others
-R1400-S059, the farthest candidate, was first published here on 25 December 2026. Joshua Wolk (@WoshuaJolk) found it independently in Roman's public catalogues and confirmed it on 28 December ([98au-object](https://skydex.org/98au-object)): later Roman exposures, up to 27 December, show it where our 16 detections predict. The longer arc of 4.4 days gives 98.5 au from the Sun (likely 97-101), inside our 93-113 au; 16 of its 23 detections are the ones used here, so this is not an independent measurement. There is still no orbit.
+R1400-S059, the farthest candidate, was first published here on 25 December 2026. Joshua Wolk (@WoshuaJolk) found it independently in Roman's public catalogues and confirmed it on 28 December ([98au-object](https://skydex.org/98au-object)): later Roman exposures, up to 27 December, show it where our 16 detections predict. The longer arc of 4.4 days gives 98.5 au from the Sun (likely 97-101), inside our 93-113 au (measured from Roman, about 0.5 au less than from the Sun); 16 of its 23 detections are the ones used here, so this is not an independent measurement. There is still no orbit.
 
 Wentao Li (@VictorLiwentao) reports longer arcs, all provisional, for R1400-S084 (909 days), R1400-S107 (338 days) and 2025 VG39 (12 years); see the follow-ups of this page. The counts, distances and tests on this page are unchanged and use our data only.
 

@@ -1,0 +1,8 @@
+year,survey,frequency_ghz,flux_mjy,error_mjy,note
+1995.6,NVSS,1.4,5.2,0.4,catalogue flux; mean epoch of 7 scans spread over 1455 days (Ofek & Frail 2011)
+1997.258,FIRST,1.4,5.54,0.144,catalogue peak; integrated 4.78; unresolved
+2021.11,RACS-mid,1.3675,1.143,0.348,catalogue total; peak 1.292 +/- 0.148; beam 44.1 x 11.3 arcsec
+2019.39,VLASS 1.2,3.0,0.763,0.188,forced value at the FIRST position
+2021.82,VLASS 2.2,3.0,0.185,0.160,forced value at the FIRST position
+2024.44,VLASS 3.2,3.0,0.248,0.167,forced value at the FIRST position
+,LoTSS DR3,0.144,1.961,0.202,catalogue total; deconvolved size 6.3 x 4.5 arcsec; epoch not listed here

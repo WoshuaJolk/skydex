@@ -1,0 +1,10 @@
+tied accept [0.03 0.03 0.03 0.03 0.02]
+period, years 24.56 29.26 41.61 164.11 816.24
+mass, Jupiters 1.52 2.14 2.95 10.25 203.56
+eccentricity 0.02 0.08 0.30 0.59 0.91
+below 13: 0.854
+  chain: period 52 mass 3.22 best lnL -89.56
+  chain: period 38 mass 2.84 best lnL -88.85
+  chain: period 39 mass 2.92 best lnL -88.65
+  chain: period 40 mass 2.83 best lnL -89.33
+  chain: period 53 mass 3.05 best lnL -89.57

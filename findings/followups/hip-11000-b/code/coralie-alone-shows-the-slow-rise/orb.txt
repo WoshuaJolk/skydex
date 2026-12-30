@@ -1,0 +1,14 @@
+ms per call 0.42
+free, entry peak: ours -83.1422 entry -83.1422
+free orbit lnL -83.14 P 25.0 yr M 3.62 e 0.51 jitter 9.2
+   line + acceleration        lnL -86.42 BIC(this)-BIC(orbit) -2.82
+   bent line + acceleration   lnL -86.33 BIC(this)-BIC(orbit) +1.69
+   cubic + acceleration       lnL -85.84 BIC(this)-BIC(orbit) +5.40
+   bent line + jerk           lnL -84.35 BIC(this)-BIC(orbit) +7.11
+   steady: +23.88
+tied orbit lnL -87.14 P 24.6 yr M 3.16 e 0.49 jitter 10.2
+   line + acceleration        lnL -90.23 BIC(this)-BIC(orbit) -3.19
+   bent line + acceleration   lnL -89.90 BIC(this)-BIC(orbit) +0.83
+   cubic + acceleration       lnL -89.03 BIC(this)-BIC(orbit) +3.78
+   bent line + jerk           lnL -87.91 BIC(this)-BIC(orbit) +6.25
+   steady: +28.85

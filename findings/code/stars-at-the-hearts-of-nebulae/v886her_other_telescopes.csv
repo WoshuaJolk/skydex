@@ -1,0 +1,10 @@
+source,year,B_mag,error,measurements,note
+Tycho-2,1991.4,11.414,0.05,,"B_T, Hipparcos satellite (VizieR I/259)"
+photoelectric 2000,2000.49,11.663,0.013,45,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2001,2001.44,11.668,0.014,28,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2002,2002.51,11.693,0.019,12,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2003,2003.53,11.69,0.016,20,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2004,2004.47,11.709,0.012,32,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2005,2005.5,11.724,0.011,26,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+photoelectric 2006,2006.46,11.767,0.011,57,"median B of the year, Arkhipova et al. 2007 (VizieR J/PAZh/33/679)"
+APASS,2012.3,11.871,0.129,4,"B, APASS DR9 (VizieR II/336)"

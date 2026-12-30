@@ -1,0 +1,3 @@
+star,solution,period_d,period_error_d,eccentricity,arg_periastron_deg,periastron_days_from_J2017.5,velocity_km_s,velocity_error_km_s,photocentre_mas,parallax_mas,inclination_deg
+TOI-3908,Orbital,248.4631,0.0734,0.2869,102.557,-90.9695,,,1.60881,3.66406,93.425
+TOI-3908,SB1,248.9599,0.3553,0.2326,96.664,-95.2591,25.196,0.645,,,

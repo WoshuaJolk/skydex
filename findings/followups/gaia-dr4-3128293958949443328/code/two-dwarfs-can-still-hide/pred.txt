@@ -1,0 +1,2 @@
+ben 2012-01-13 LAMOST 6.9 gamma 11.0 K 19.5 e 0.24 P 301.4
+tyc2 2017-12-21 LAMOST -7.0 gamma -15.4 K 12.6 e 0.40 P 2191.0

@@ -1,0 +1,19 @@
+Gaia + ZTF: rate -6.87 +- 0.47
+Pan-STARRS {'Ig': 8, 'Ir': 6, 'Ii': 18, 'Iz': 7} errors x 1.00
+ALL: rate -7.02 +- 0.41, chi2 1094.3 of 1165
+constant clock: chi2 +279.9
+with a change of the rate: chi2 0.0, rate -7.02 +- 0.44, cubic 0.0 +- 4.1 s at 8 years
+   rate fixed -4.81: chi2 +29.6
+   rate fixed -6.69: chi2 +0.6
+   rate fixed -8.08: chi2 +6.7
+   rate fixed -8.25: chi2 +9.0
+   rate fixed -3.96: chi2 +56.7
+   rate fixed -7.00: chi2 +0.0
+   constant clock + wide companion of 10 yr: chi2 +85.4, half swing 32 s
+   constant clock + wide companion of 12 yr: chi2 +46.9, half swing 41 s
+   constant clock + wide companion of 15 yr: chi2 +16.3, half swing 53 s
+   constant clock + wide companion of 20 yr: chi2 +3.1, half swing 78 s
+   constant clock + wide companion of 25 yr: chi2 +0.5, half swing 110 s
+   constant clock + wide companion of 30 yr: chi2 -0.2, half swing 149 s
+   constant clock + wide companion of 40 yr: chi2 -0.4, half swing 250 s
+   constant clock + wide companion of 60 yr: chi2 -0.1, half swing 536 s

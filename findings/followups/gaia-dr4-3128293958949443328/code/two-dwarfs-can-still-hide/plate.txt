@@ -1,0 +1,16 @@
+plate.tsv stars 2364 with Gaia speed 2096 target S/N g 4.1 i 15.1 LAMOST -8.9 +- 1.5
+   all                                    n 1756 LAMOST - Gaia -5.0, scatter 5.4, error of the offset 0.2
+   same spectrograph                      n  122 LAMOST - Gaia -4.3, scatter 9.4, error of the offset 1.1
+   same spectrograph, colour 1.0-2.2      n   57 LAMOST - Gaia -7.2, scatter 9.6, error of the offset 1.6
+   all, S/N i within a factor 1.6         n  164 LAMOST - Gaia -9.3, scatter 11.5, error of the offset 1.1
+   all, S/N g within a factor 1.8         n  188 LAMOST - Gaia -6.8, scatter 11.6, error of the offset 1.1
+   all, S/N g below 10, colour 1-2.2      n  270 LAMOST - Gaia -7.4, scatter 9.7, error of the offset 0.7
+   all S/N i>40                           n 1273 LAMOST - Gaia -4.5, scatter 4.4, error of the offset 0.2
+plate2.tsv stars 1413 with Gaia speed 1308 target S/N g 276.0 i 654.9 LAMOST -9.6 +- 3.3
+   all                                    n 1273 LAMOST - Gaia -4.1, scatter 4.0, error of the offset 0.1
+   same spectrograph                      n   88 LAMOST - Gaia -4.1, scatter 4.3, error of the offset 0.6
+   same spectrograph, colour 1.0-2.2      n   32 LAMOST - Gaia -3.0, scatter 3.6, error of the offset 0.8
+   all, S/N i within a factor 1.6         n  179 LAMOST - Gaia -4.4, scatter 3.6, error of the offset 0.3
+   all, S/N g within a factor 1.8         n  400 LAMOST - Gaia -4.3, scatter 3.8, error of the offset 0.2
+   all, S/N g below 10, colour 1-2.2      n   34 LAMOST - Gaia -3.2, scatter 13.8, error of the offset 3.0
+   all S/N i>40                           n 1169 LAMOST - Gaia -4.1, scatter 3.8, error of the offset 0.1

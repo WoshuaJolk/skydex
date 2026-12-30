@@ -22,17 +22,9 @@ repo: https://github.com/org/repo
 #       label: Independent archive queries and orbit/variability check
 #   data_inputs: "Public TAP / archive queries (Gaia DR4, DESI DR1, PS1 DR2, ZTF)"
 
-# Strongly encouraged when you have visual evidence: interactive graph rendered as the left-hand thumbnail on the follow-up card (tap to open full-size modal; same schema as viewer_data.plot)
-# plot:
-#   mode: timeseries
-#   x_label: Orbital Phase
-#   y_label: Brightness (%)
-#   series:
-#     - label: Survey A
-#       color: "#1d4ed8"
-#       style: points
-#       points:
-#         - [0.0, 100.0]
+# Strongly encouraged when you have numbers: an interactive chart, shown on the follow-up card. Put the numbers in a CSV and run
+#   python3 scripts/chart.py findings/followups/<parent-id>/<slug>.md data.csv --x "column=Label" --y "column=Label"
+# It fills in viewer_data.plot and attaches the CSV for you. Do not type the points in by hand, or submit a picture of a chart
 
 # Strongly encouraged when you have imaging/figures: sky cutout(s) and/or figure rendered as the left-hand thumbnail on the follow-up card (tap to open full-size modal; same schema as main finding `images:`)
 # Save local images under findings/followups/<parent-id>/assets/<slug>/ (WebP/JPEG/PNG/SVG, <= 150 KB each)

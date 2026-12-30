@@ -1,0 +1,8 @@
+published, own shift per night: K 158±10, mean Aug -86±8, Sep -81±4, chi2 37.0 for 9 dof
+   K held at 162: Aug mean, chi2, Sep mean, chi2 (5 dof each): [np.float64(-82.8), 31.7, np.float64(-81.2), 5.4]
+   K held at 203.8: Aug mean, chi2, Sep mean, chi2 (5 dof each): [np.float64(-51.3), 43.6, np.float64(-81.1), 12.8]
+   Aug against the SDSS orbit, chi2 79.6 for 6;  with 10 km/s added error 49.2
+re-reduced, own shift per night: K 154±12, mean Aug -120±10, Sep -116±5, chi2 4.7 for 9 dof
+   K held at 162: Aug mean, chi2, Sep mean, chi2 (5 dof each): [np.float64(-113.5), 3.4, np.float64(-114.6), 1.8]
+   K held at 203.8: Aug mean, chi2, Sep mean, chi2 (5 dof each): [np.float64(-79.4), 9.6, np.float64(-109.1), 13.2]
+   Aug against the SDSS orbit, chi2 16.4 for 6;  with 10 km/s added error 4.9

@@ -1,0 +1,8 @@
+[12836, 7245, 3553, 2904, 5289, 5245, 2945, 2092, 2483, 2416, 2984, 3685, 2691, 2398, 2244, 1388, 1479] 1188 stars with 3+ in the new and 3+ in an older period
+265 with a K line list
+6632 headers
+6632 read
+
+real	2m59.507s
+user	1m21.730s
+sys	0m8.239s

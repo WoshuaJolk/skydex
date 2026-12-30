@@ -1,0 +1,6 @@
+B band white dwarf Nov 13 against white dwarf Nov 6: shift -2.3 ± 0.2 km/s, chi2/n 8.6
+B band cool star Nov 13 against white dwarf Nov 6: shift -15.2 ± 0.2 km/s, chi2/n 9.6
+   per part, white dwarf against the cool star: Nov 6 [18.7, 13.4, 14.1]  Nov 13 [12.6, 12.7, 15.6, 14.6]
+red water+B white dwarf Nov 13 against white dwarf Nov 6: shift -0.8 ± 0.2 km/s, chi2/n 8.5
+red water+B cool star Nov 13 against white dwarf Nov 6: shift -14.6 ± 0.2 km/s, chi2/n 11.8
+   per part, white dwarf against the cool star: Nov 6 [18.1, 12.8, 13.0]  Nov 13 [12.9, 12.7, 15.8, 14.9]

@@ -1,0 +1,3 @@
+component,ra_deg,dec_deg,sep_arcsec,sep_kpc,arc_span_deg,area_arcsec2,mu_f129_2sersic_ab,caustic_drop_1sersic_sigma,caustic_drop_2sersic_sigma,shell_2sersic_snr,dr10_gr,dist_chip_gap_arcsec,l2_clean_dithers,l2_checked_dithers,l2_detectors,l2_2sersic_snr_range,l2_local_annulus_snr_range,roman_skycell
+PGC 073798 North Shell,18.021831,-33.79953,18.93,11.76,81.1,226.6,24.83,25.91,36.25,42.84,0.86,15.4,3,3,WFI04/WFI05/WFI06,31.7-34.2,14.4-18.8,r01400_p_v01140093001010_017m34x42y57_f129
+PGC 073798 South Counter-Shell,18.020208,-33.807507,11.52,7.16,112.4,142.9,24.02,53.24,51.44,64.04,0.79,4.4,2,3,WFI04/WFI05 (WFI06 edge seam),66.3-69.5,60.0-71.7,r01400_p_v01140093001010_017m34x42y57_f129

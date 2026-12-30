@@ -3,7 +3,7 @@ parent: tess-decam-dtn0001
 id: gp0001-vphas-2018-position
 title: 'DTN0001: one VST/VPHAS+ position from 2018-04-09'
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank)
+author: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 date: '2026-12-23'
 summary: A VST/OmegaCAM VPHAS+ position of DTN0001 from 2018-04-09, four months before the parent's first DECam row; sent to the MPC 2026-12-17 with NSC DR2 values for the parent's 6 DECam exposures.
 evidence:

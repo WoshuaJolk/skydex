@@ -1,0 +1,6 @@
+picture,program,program_leader,camera,filter,what,pivot_microns,width_angstrom,date,mjd,exposure_seconds,core_ujy,core_error
+ifab38020,17502,David Thilker,WFC3/UVIS,F657N,hydrogen H-alpha and nitrogen [N II],0.6567,121,2024-09-11,60564.86,2020,198.062,0.257
+ifab01070,17502,David Thilker,WFC3/UVIS,F555W,beside the line,0.5308,,2024-09-16,60569.749,625,9.297,0.062
+ifab01030,17502,David Thilker,WFC3/UVIS,F814W,beside the line,0.8029,,2024-09-16,60569.723,749,9.714,0.153
+j8mx02010,9788,Luis Ho,ACS/WFC,F658N,hydrogen H-alpha and nitrogen [N II],0.6584,78,2003-10-26,52938.97,700,0.71,0.411
+j8mx02fgq,9788,Luis Ho,ACS/WFC,F814W,beside the line,0.81,,2003-10-26,52938.97,120,0.374,0.159

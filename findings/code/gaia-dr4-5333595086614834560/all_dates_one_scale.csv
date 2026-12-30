@@ -1,0 +1,26 @@
+year,date,band,mag,low,high,with_neighbour,image,source,brighter_by,at_least,at_most
+1978.104,1978-02-07,B,18.14,18.08,18.71,1,UK Schmidt blue plate 3898,SuperCOSMOS scan,0.69,0.01,0.76
+1982.14,1982-02-19,R,15.97,15.95,16.42,1,ESO Schmidt red plate 4652,SuperCOSMOS scan,1.31,0.69,1.33
+1982.286,1982-04-13,I,15.47,15.47,15.94,1,UK Schmidt infrared plate 7661,SuperCOSMOS scan,1.12,0.29,1.12
+1987.262,1987-04,V,15.71,15.46,15.71,1,UK Schmidt yellow plate,"GSC 2.3 (15.46 in the catalogue, whose field stars read 0.25 too bright)",2.29,2.29,2.55
+1996.303,1996-04-19,R,14.41,14.32,15.5,1,UK Schmidt red plate 17051 (star nearly saturated),SuperCOSMOS scan,3.08,1.88,3.17
+1998.211,1998-03,R,14.59,14.47,14.59,1,UK Schmidt red plate,"GSC 2.3 (14.47 in the catalogue, field stars read 0.12 too bright)",2.89,2.89,3.02
+1998.232,1998-03,R,14.33,14.33,14.92,0,UCAC CCD images,"UCAC4 14.64 and UCAC5 14.92 in the catalogues' own band; 14.33 on the red scale of the field stars, from both",3.22,2.63,3.22
+1999.083,1999-01-31,I,14.01,14.01,14.1,0,DENIS,DENIS catalogue (error 0.03),3.03,2.94,3.03
+2000.172,2000-03-04,J,13.63,13.63,13.98,0,2MASS,2MASS catalogue (error 0.04); 13.98 if all the light of the neighbour is in it,2.68,2.33,2.68
+2006.182,2006-03-08,I,16.48,16.41,16.48,0,ESO/MPG 2.2 m WFI,raw 10 s images,0.56,0.56,0.63
+2006.313,2006-04-25,V,17.63,17.56,17.63,0,ESO/MPG 2.2 m WFI,raw 10 s images,0.44,0.44,0.51
+2013.139,2013-02-20,I,16.75,16.73,16.8,0,DECam,NOIRLab Source Catalog DR2 (i = 17.31; minus 0.55 to this I scale),0.29,0.24,0.31
+2013.34,2013-05-04,I,16.74,16.73,16.8,0,DECam,NOIRLab Source Catalog DR2 (i = 17.29; minus 0.55 to this I scale),0.3,0.24,0.31
+2016.227,2016-03-24,I,16.92,16.92,16.94,0,DECam,image_photometry.py,0.12,0.1,0.12
+2018.184,2018-03-09,I,15.65,15.65,15.72,0,DECam,image_photometry.py,1.39,1.32,1.39
+2020.005,2020-01-03,I,17.12,17.12,17.15,0,DECam,image_photometry.py,-0.08,-0.11,-0.08
+2020.079,2020-01-30,I,17.14,17.14,17.17,0,DECam,image_photometry.py,-0.1,-0.13,-0.1
+2021.059,2021-01-22,I,17.26,17.26,17.28,0,DECam,image_photometry.py,-0.22,-0.24,-0.22
+2021.149,2021-02-24,I,17.26,17.26,17.29,0,DECam,image_photometry.py,-0.22,-0.25,-0.22
+2021.976,2021-12-23,I,17.33,17.33,17.37,0,DECam,image_photometry.py,-0.29,-0.33,-0.29
+2023.326,2023-04-30,I,17.29,17.29,17.32,0,DECam,image_photometry.py,-0.25,-0.28,-0.25
+2024.082,2024-01-31,I,17.31,17.31,17.33,0,DECam,image_photometry.py,-0.27,-0.29,-0.27
+2024.377,2024-05-18,I,17.28,17.28,17.31,0,DECam,image_photometry.py,-0.24,-0.27,-0.24
+2024.96,2024-12-17,I,17.31,17.31,17.34,0,DECam,image_photometry.py,-0.27,-0.3,-0.27
+2025.461,2025-06-18,I,17.31,17.31,17.36,0,DECam,image_photometry.py,-0.27,-0.32,-0.27

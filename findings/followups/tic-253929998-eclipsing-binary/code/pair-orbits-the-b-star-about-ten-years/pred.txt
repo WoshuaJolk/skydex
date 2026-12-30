@@ -1,0 +1,24 @@
+2026.00 clock [-2.4 -2.3 -2.3] min; separation [39. 41. 43.] mas
+2026.25 clock [-3.  -2.9 -2.8] min; separation [40. 42. 44.] mas
+2026.50 clock [-3.5 -3.4 -3.3] min; separation [40. 42. 44.] mas
+2026.75 clock [-4.  -3.9 -3.8] min; separation [40. 42. 44.] mas
+2027.00 clock [-4.5 -4.3 -4.2] min; separation [40. 43. 45.] mas
+2027.25 clock [-4.9 -4.7 -4.5] min; separation [40. 43. 45.] mas
+2027.50 clock [-5.2 -5.  -4.8] min; separation [40. 42. 44.] mas
+2027.75 clock [-5.5 -5.3 -5. ] min; separation [40. 42. 44.] mas
+2028.00 clock [-5.8 -5.5 -5.2] min; separation [39. 42. 44.] mas
+2028.25 clock [-5.9 -5.7 -5.3] min; separation [39. 41. 43.] mas
+2028.50 clock [-6.1 -5.7 -5.4] min; separation [38. 40. 42.] mas
+2028.75 clock [-6.2 -5.8 -5.4] min; separation [37. 39. 41.] mas
+2029.00 clock [-6.2 -5.7 -5.3] min; separation [36. 38. 40.] mas
+2029.25 clock [-6.1 -5.6 -5.2] min; separation [35. 37. 39.] mas
+2029.50 clock [-5.9 -5.5 -5. ] min; separation [34. 36. 38.] mas
+2029.75 clock [-5.7 -5.2 -4.7] min; separation [32. 35. 37.] mas
+2030.00 clock [-5.4 -4.8 -4.3] min; separation [31. 33. 35.] mas
+2030.25 clock [-4.9 -4.4 -3.8] min; separation [29. 31. 33.] mas
+2030.50 clock [-4.4 -3.8 -3.2] min; separation [27. 29. 31.] mas
+2030.75 clock [-3.7 -3.  -2.5] min; separation [24. 27. 29.] mas
+2031.00 clock [-2.8 -2.2 -1.5] min; separation [22. 24. 26.] mas
+B star speed at X-shooter dates [[-3.4, -2.9, -2.5], [-3.6, -3.1, -2.6], [-3.7, -3.1, -2.7], [-10.8, -8.2, -4.7], [1.4, 1.7, 2.0]]
+best residuals clock [ 0.08 -0.3   0.02 -0.06  0.12 -0.53  0.22 -0.3   0.02 -0.48  0.04 -0.2 ] Hip [ 0.02 -0.16 -0.54 -0.14] gaia chi2 52.00477828970536 clock chi2 4.436762062746638 hip 0.5210034414469928 [ -7.79875129  13.44078312   4.62979511 -10.43131939   2.55549785
+  12.75570261  -0.22970184]

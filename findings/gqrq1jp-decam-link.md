@@ -1,8 +1,8 @@
 ---
 id: gqrq1jp-decam-link
 name: GqrQ1JP
-short_description: "A small icy world beyond Neptune, seen once in 2017 and lost, found again in 2019 and 2025 images"
-claim: 'Link of the isolated tracklet GqrQ1JP (DECam, 2017-03-23) to an object measured in DECam images on 2017-03-24, 2019-04-02 and four nights from 2025-02-01 to 2025-03-10. Seven nights over 8.0 years fit one low-eccentricity, low-inclination Kuiper belt orbit: barycentric a 42.66 +/- 0.01 au, e 0.038, i 2.214 deg. Candidate until the MPC confirms the link.'
+short_description: "Classical Kuiper belt object candidate with an eight-year observation arc and an estimated 280-year orbit"
+claim: "A candidate link between the 2017 DECam tracklet GqrQ1JP and detections in 2019 and 2025 gives a classical Kuiper belt orbit with semimajor axis 42.66 ± 0.01 au, eccentricity 0.038 and inclination 2.214°. The proposed link was submitted to the Minor Planet Center on 23 December 2026."
 claim_type: link
 status: candidate
 kind: trans-neptunian-object
@@ -100,7 +100,8 @@ reported_to: "MPC, 2026-12-23, submission 2026-12-23T17:30:12.739_0000CRhB"
 ---
 
 ## Plain-language summary
-In March 2017 a telescope in Chile caught a faint icy world beyond Neptune, but nobody could connect that sighting to an orbit and it was lost. We found it again in images from 2019 and 2025, and now know that it circles the Sun about once every 280 years on a nearly round path.
+
+Seven nights of DECam observations from 2017 to 2025 may trace a single classical Kuiper belt object, GqrQ1JP. The proposed orbit has a semimajor axis of 42.66 au and takes about 280 years to complete, while the observations span eight years.
 
 ## Introduction
 Many Kuiper belt objects are seen on one night and never linked to an orbit. This is a recovery, not a new discovery: the first record is tracklet GqrQ1JP, from images taken by Scott Sheppard's DECam program 2017A-0367 and reported to the Minor Planet Center under the program code of F. Valdes.

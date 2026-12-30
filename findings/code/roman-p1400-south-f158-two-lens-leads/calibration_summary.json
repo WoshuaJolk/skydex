@@ -1,0 +1,160 @@
+{
+  "survey": "NASA Roman WFI HLWAS Program 1400 (HLWAS-South-F158 & HLWAS-South-F129; romancal 1.2.0, roman_0105.pmap)",
+  "pixel_scale_arcsec": 0.055,
+  "footprint_scanned": {
+    "unique_skycells_f158": 11058,
+    "unique_skycells_f129": 1304,
+    "desi_dr1_galaxies_in_f158": 6271,
+    "virgin_deflectors_fitted_f158": 336,
+    "virgin_deflectors_fitted_f129": 59,
+    "virgin_deflectors_fitted_total": 395,
+    "positive_controls_fitted": 6,
+    "benchmark_lenses_verified": 2,
+    "quiet_lrg_hosts_fitted": 53,
+    "spiral_controls_fitted": 26
+  },
+  "empirical_psf": {
+    "F158": {
+      "n_stars_found": 11,
+      "n_stars_stacked": 8,
+      "fwhm_arcsec": 0.2143,
+      "ee_0p2arcsec": 0.7188,
+      "peak_frac": 0.0509
+    },
+    "F129": {
+      "n_stars": 24,
+      "fwhm_arcsec": 0.2143,
+      "ee_0p2arcsec": 0.791,
+      "peak_frac": 0.0679
+    }
+  },
+  "correlated_noise_caveat": {
+    "median_f_corr_f158": 1.94,
+    "iqr_f_corr_f158": [1.62, 2.19],
+    "variance_scaling_note": "Single-band pixel variance in the initial fit scaled linearly by f_corr rather than f_corr^2; raw dBIC magnitudes therefore reflect unscaled correlated-pixel chi2 differences rather than independent-pixel significance. Candidate grading prioritizes visual morphology, L2 dither repeatability, physical sigma_SIE vs sigma_FJ agreement, and the sign of M1 vs M3b."
+  },
+  "injection_recovery": {
+    "k_recovered": 34,
+    "n_total": 53,
+    "completeness": 0.6415,
+    "ci95_clopper_pearson": [0.498, 0.7686],
+    "median_abs_dtheta_e_arcsec": 0.0184,
+    "by_theta_e_arcsec": {
+      "0.40-0.80": {
+        "k": 9,
+        "n": 17,
+        "rate": 0.5294,
+        "ci95_cp": [0.2781, 0.7702]
+      },
+      "0.80-1.20": {
+        "k": 12,
+        "n": 17,
+        "rate": 0.7059,
+        "ci95_cp": [0.4404, 0.8969]
+      },
+      "1.20-1.80": {
+        "k": 13,
+        "n": 19,
+        "rate": 0.6842,
+        "ci95_cp": [0.4345, 0.8742]
+      }
+    },
+    "by_unlensed_m_f158": {
+      "21.5-22.5": {
+        "k": 17,
+        "n": 19,
+        "rate": 0.8947,
+        "ci95_cp": [0.6686, 0.987]
+      },
+      "22.5-23.5": {
+        "k": 10,
+        "n": 18,
+        "rate": 0.5556,
+        "ci95_cp": [0.3076, 0.7847]
+      },
+      "23.5-24.5": {
+        "k": 7,
+        "n": 16,
+        "rate": 0.4375,
+        "ci95_cp": [0.1975, 0.7012]
+      }
+    }
+  },
+  "negative_controls": {
+    "automated_fp": 3,
+    "n_total": 56,
+    "automated_fpr": 0.0536,
+    "automated_ci95_cp": [0.0112, 0.1487],
+    "post_visual_fp": 0,
+    "post_visual_ci95_upper": 0.0638,
+    "by_role": {
+      "ctrl_quiet_lrg": {
+        "fp": 2,
+        "n": 30,
+        "fpr": 0.0667,
+        "ci95_cp": [0.0082, 0.2207]
+      },
+      "ctrl_spiral": {
+        "fp": 1,
+        "n": 26,
+        "fpr": 0.0385,
+        "ci95_cp": [0.001, 0.1964]
+      }
+    }
+  },
+  "red_team_vetting_rejections": [
+    {
+      "name": "DESI J023606.30-091951.2",
+      "z_spec": 0.7343,
+      "rejection_reason": "Deflector core-subtraction residual: no visible arc in raw F158 or L2 dithers; same optical color; gamma_ext=0.234; sigma_SIE=179 vs sigma_FJ=298 km/s; beaten by M3b"
+    },
+    {
+      "name": "DESI J023849.56-074854.0",
+      "z_spec": 0.5862,
+      "rejection_reason": "Deflector core-subtraction residual: no visible arc in raw F158 or L2 dithers; concentric isophotal residual; q_lens=0.35 bound; sigma_SIE=205 vs sigma_FJ=284 km/s; beaten by M3b"
+    },
+    {
+      "name": "DESI J023053.17-085139.6",
+      "z_spec": 0.9980,
+      "rejection_reason": "Compact companion impostor: single round SW companion with no visible counter-image in raw F158 or L2; gamma_ext=0.225 at bound; beaten by M3b"
+    },
+    {
+      "name": "DESI J021728.35-165844.6",
+      "z_spec": 0.7777,
+      "rejection_reason": "Crowded galaxy group/merger impostor: aggressive neighbor masking, poor fit (rchi2=2.42), gamma_ext=0.220 at bound, strongly beaten by M3b"
+    }
+  ],
+  "prior_art_exclusions": {
+    "known_lens_catalogs_checked": [
+      "12 VizieR strong-lens catalogs (10 arcsec cone): Huang+20, Huang+21, Stein+22, Storfer+24, Rojas+22, Jacobs+19a/b, Savary+22, Sonnenfeld+20, Shu+22, Li+20, SL2S",
+      "lenscat (32,838 entries; 85 in-footprint excluded)",
+      "DESI DR1 Strong-Lensing VAC v1.0 (2,176 entries; 5 in-footprint excluded)",
+      "Euclid Q1 Strong Lensing (2,584 entries; 0 in-footprint) and Euclid DR1 ECLIPSE (26,662 entries; 0 in-footprint)",
+      "December 2026 Roman commissioning strong-lens papers (arXiv:2612.29317 Lines et al.; arXiv:2612.33956 Nagam & Kelly; COSMOS/Fornax fields, 0 overlaps within 60 arcsec)",
+      "Live Skydex prior Roman P1400 lens claims (J022010.8-173235, J022723.0-205813, J022151.0-223340; all >60 arcsec away, nearest 234.1 arcsec)",
+      "NED TAP (15 arcsec cone; ordinary WISEA galaxies only, 0 lens notes); SIMBAD TAP experienced a global outage on 2026-12-29 and remains queued for final check upon recovery"
+    ],
+    "prior_art_hits_on_two_leads": 0
+  },
+  "excluded_p1400_prior_claims_deg": [
+    {
+      "name": "J022010.8-173235",
+      "ra_deg": 35.04515,
+      "dec_deg": -17.54299
+    },
+    {
+      "name": "J022723.0-205813",
+      "ra_deg": 36.84583,
+      "dec_deg": -20.97028
+    },
+    {
+      "name": "J022151.0-223340",
+      "ra_deg": 35.4625,
+      "dec_deg": -22.56111
+    }
+  ],
+  "sealed_digests_sha256": {
+    "candidates_two_leads_table.csv": "fa3e2b64e09718121f7150ef3cdfcc4c3df1922a573c037861c32565d171db7d",
+    "figure.webp": "11cdbacadc9f29c5e987365005cfbc905298dbbbf5bda6f2cce873960c76f483"
+  }
+}

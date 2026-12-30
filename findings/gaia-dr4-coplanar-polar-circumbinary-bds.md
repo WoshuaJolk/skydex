@@ -29,7 +29,7 @@ uat:
 moving: false
 discoverer: '@pmcao, Ayan Mitra'
 discovered_date: '2026-12-25'
-reported_to: https://doi.org/10.5281/zenodo.25660388
+reported_to: "https://doi.org/10.5281/zenodo.25660388; Valency Hub 1.0.0 https://hub.valency.io/works/W_qkyuqsjy"
 viewer: data-plot
 images:
   cutout: null
@@ -108,3 +108,6 @@ From an epoch-level Gaia DR4 astrometric and radial-velocity audit of all 893 cl
 ## Data Release Note
 
 Full tables, posterior summaries, and analysis scripts will be released in a subsequent Zenodo version upon journal publication; `verify.py` validates the published Table 1 orbital parameters, substellar mass bounds, and Mardling-Aarseth stability criteria directly.
+
+## Published Paper (Valency Hub)
+The hardened full manuscript — *Coplanar and Strongly Misaligned Circumbinary Brown Dwarfs Resolved in Three Dimensions with Gaia DR4 Epoch Astrometry and Radial Velocities* (Mitra & Cao) — is published at [Valency Hub (`1.0.0`, 0 weaknesses / 3 strengths)](https://hub.valency.io/works/W_qkyuqsjy) alongside [Zenodo (10.5281/zenodo.25660388)](https://doi.org/10.5281/zenodo.25660388). Updates over the initial entry include 30-draw per-branch `REBOUND` dynamical verification for TIC 9530209 c (30/30 prograde draws survive 10 kyr and 5/5 survive 100 kyr vs. 30/30 retrograde draws colliding in 681–1,115 yr), pure astrometry-only physical mass–flux vetoes from the 0.075 $M_\odot$ hydrogen-burning limit (BHAC15) through 0.80 $M_\odot$ (Pecaut–Mamajek), Laplace determinant-reweighted posterior verification, and classifying TIC 281563420 c ($i_{\rm mut}=57.1^\circ$) as strongly misaligned rather than polar.

@@ -1,0 +1,31 @@
+passes 74 speeds 30 zp 0.06879191876837827 median errors 0.0313 mas 1.5 km/s
+dark: chi2 101.4 passes 67.1 speeds 34.3 | P 6.97 y e 0.297 tilt 64.2 K 15.06 companion 2.45 plx 0.5977 g 54.30
+speed residuals beyond 2.5 sigma []
+  P   4.0 chi2 +973.3 e 0.50 K 4.5 companion 0.55 tilt 34
+  P   4.5 chi2 +607.4 e 0.49 K 6.1 companion 0.70 tilt 41
+  P   5.0 chi2 +85.2 e 0.65 K 16.1 companion 1.62 tilt 61
+  P   5.5 chi2 +22.4 e 0.52 K 15.6 companion 1.90 tilt 63
+  P   6.0 chi2 +4.1 e 0.44 K 15.4 companion 2.12 tilt 64
+  P   6.5 chi2 +0.6 e 0.36 K 15.2 companion 2.30 tilt 64
+  P   7.0 chi2 +0.0 e 0.29 K 15.1 companion 2.46 tilt 64
+  P   7.5 chi2 +0.5 e 0.24 K 15.0 companion 2.62 tilt 65
+  P   8.0 chi2 +1.4 e 0.19 K 15.0 companion 2.76 tilt 65
+  P   9.0 chi2 +3.9 e 0.10 K 15.0 companion 3.02 tilt 65
+  P  10.0 chi2 +6.6 e 0.03 K 15.0 companion 3.25 tilt 65
+  P  12.0 chi2 +11.4 e 0.08 K 15.0 companion 3.63 tilt 66
+  P  15.0 chi2 +17.1 e 0.20 K 15.0 companion 4.08 tilt 66
+  sky/speed ratio 0.5 chi2 +17.3 P 6.0 companion 3.13 K 15.5
+  sky/speed ratio 0.6 chi2 +4.2 P 6.1 companion 2.77 K 15.3
+  sky/speed ratio 0.7 chi2 -1.4 P 6.2 companion 2.55 K 15.1
+  sky/speed ratio 0.8 chi2 -2.8 P 6.4 companion 2.44 K 15.0
+  sky/speed ratio 0.9 chi2 -1.9 P 6.6 companion 2.40 K 15.0
+  sky/speed ratio 1.0 chi2 -0.0 P 7.0 companion 2.45 K 15.1
+  sky/speed ratio 1.1 chi2 +2.1 P 7.5 companion 2.60 K 15.3
+  sky/speed ratio 1.2 chi2 +3.9 P 8.2 companion 2.85 K 15.7
+  sky/speed ratio 1.3 chi2 +5.4 P 8.9 companion 3.16 K 16.1
+  sky/speed ratio 1.5 chi2 +7.8 P 10.7 companion 4.03 K 17.2
+  two equal normal   chi2 -2.3 P 6.6 companion 2.44 star 1.27 ratio 0.87
+  three equal        chi2 -0.6 P 6.9 companion 2.46 star 1.26 ratio 0.97
+  one normal         chi2 -2.8 P 6.4 companion 2.42 star 1.25 ratio 0.82
+  normal+.6 WD       chi2 -2.8 P 6.4 companion 2.42 star 1.25 ratio 0.82
+  normal+1.0 WD      chi2 -2.4 P 6.6 companion 2.50 star 1.29 ratio 0.84

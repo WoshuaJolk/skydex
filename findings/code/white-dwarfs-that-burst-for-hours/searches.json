@@ -1,0 +1,34 @@
+{
+ "objects": "IGR J12123-5802, V1323 Her, HS 2205+0201, PU CMa",
+ "date": "2026-12-25",
+ "question": "Has anyone published these bursts, outbursts or flares?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "queries": [
+   {"query": "names and numbers of IGR J12123-5802, full text", "papers": 12, "which": "X-ray and optical identification (arXiv:1308.1230), X-ray surveys, white dwarf masses; none on optical bursts"},
+   {"query": "full:\"IGR J12123-5802\" with full:TESS", "papers": 0, "which": "none"},
+   {"query": "full:\"IGRJ12123-5802\" (without the space)", "papers": 3, "which": "arXiv:2607.08727 (orbit of 6.47 hours from TESS) and two observing proposals"},
+   {"query": "bibcode:2025ApJS..279...48B with J12123 in the full text", "papers": 0, "which": "none; control: the same search with J16167-4957 finds the paper"},
+   {"query": "bibcode:2025ApJS..279...48B with V1323 Her near burst", "papers": 1, "which": "Bruch 2025"},
+   {"query": "bibcode:2025ApJS..279...48B with erg in the full text", "papers": 0, "which": "the paper gives no burst energies"},
+   {"query": "arXiv:2607.08727 with IGRJ12123-5802 within 40 words of burst or outburst", "papers": 0, "which": "none"},
+   {"query": "names of V1323 Her with burst, outburst, flare or micronova in the abstract", "papers": 6, "which": "none on its outbursts of 2020, 2023 or 2024"},
+   {"query": "full:Gaia22abp", "papers": 1, "which": "the discovery report of the Gaia alert"},
+   {"query": "full:\"HS 2205+0201\"", "papers": 1, "which": "2012PASJ...64...63K, on colours"},
+   {"query": "full:\"PU CMa\" with TESS or magnetic gating, since 2018", "papers": 2, "which": "neither on flares of hours"},
+   {"query": "TIC numbers of the four stars, full text", "papers": 2, "which": "arXiv:2603.03539 (read: the orbit of V1323 Her, no bursts) and 2026ExA....61...23U (PU CMa as a PLATO target)"},
+   {"query": "full:\"V1323 Her\" with September 2023 or October 2024", "papers": 3, "which": "arXiv:2603.03539 (the date is that of its TESS data) and two on other subjects, by title"},
+   {"query": "bibcode:2025ApJS..279...48B with V1323 Her near micronova", "papers": 0, "which": "none; control: the same search with TV Col finds the paper"}
+  ]
+ },
+ "searches": [
+  {"service": "Papers searched", "query": "Bruch 2025, ApJS 279, 48 (TESS light curves of 121 intermediate polars and candidates): sections 1 to 3.3.48, tables 1 to 3 and 7", "result": "IGR J12123-5802 is in neither the tables nor the sections on single objects. V1323 Her: 18 short bursts in sectors 25, 26, 53 and 54 with times, rise and decline, no fluxes, amplitudes or energies; no longer outbursts. Section 4 could not be opened"},
+  {"service": "Papers read", "query": "arXiv:2607.08727 (photometric periods of 1,362 systems from TESS)", "result": "IGR J12123-5802: 23,295.1 seconds. Bursts in 226 stars are counted in the text; the full table was not reachable"},
+  {"service": "Papers read", "query": "arXiv:2604.26468 (outbursts of intermediate polars in ASAS-SN), arXiv:2612.31075 (list of known bursters), arXiv:2402.00553", "result": "none of the four stars"},
+  {"service": "Papers read", "query": "arXiv:1308.1230", "result": "IGR J12123-5802: no coherent pulsation; a magnetic system might be favoured"},
+  {"service": "VSX (copy in VizieR)", "query": "positions", "result": "IGR J12123-5802 type DQ: (uncertain), V1323 Her type DQ with maximum 15.9, HS 2205+0201 type UG, PU CMa type UGSU; no bursts mentioned"},
+  {"service": "Gaia Science Alerts", "query": "full list", "result": "V1323 Her: Gaia22abp = AT 2022bj, 4 January 2022, G 16.06. None for the other three"},
+  {"service": "Skydex", "query": "positions, names and catalogue numbers in entries and tables, 25 December 2026", "result": "V1323 Her, HS 2205+0201 and PU CMa only as rows in the table of known stars of m83-ngc-4449-stars-listed-as-quasars; no entry on bursts of any of the four. Controls are found"}
+ ],
+ "not_checked": ["SIMBAD", "TNS", "full table of arXiv:2607.08727", "section 4 of Bruch 2025"]
+}

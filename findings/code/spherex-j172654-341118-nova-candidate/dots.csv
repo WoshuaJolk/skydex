@@ -1,0 +1,5 @@
+light,wavelength_um,date,share_in_brightest_pixel,shares_of_stars_placed_alike,chi2_star,chi2_one_pixel,word,picture
+hydrogen,4.0376,2025-08-28,0.4,0.3 0.42 0.43 0.47 0.48,57.5,66.2,can't tell,level2_2025W35_1A_0596_1D5_spx_l2b-v27-2026-230.fits
+hydrogen,4.6495,2025-08-24,0.39,0.24 0.27 0.28 0.3 0.33 0.37 0.39 0.43,14.6,24.7,star-like,level2_2025W34_2B_0506_1D6_spx_l2b-v27-2026-229.fits
+magnesium,4.4718,2026-03-19,0.41,0.28 0.3 0.34 0.35 0.39 0.46 0.47 0.51,29.6,139.5,star-like,level2_2026W12_2A_0052_4D6_spx_l2b-v27-2026-235.fits
+magnesium,4.504,2026-03-22,0.39,0.32 0.32 0.4 0.41 0.43 0.47 0.48 0.5,55.2,73.4,star-like,level2_2026W12_2A_0470_1D6_spx_l2b-v27-2026-235.fits

@@ -1,0 +1,15 @@
+2027-01-15 orbit A (K -17.8): -18, orbit B (K +17.8): -22, both +- 0.9
+2027-02-15 orbit A (K -17.8): -20, orbit B (K +17.8): -20, both +- 0.4
+2027-03-15 orbit A (K -17.8): -21, orbit B (K +17.8): -19, both +- 0.4
+2027-08-15 orbit A (K -17.8): -15, orbit B (K +17.8): -25, both +- 1.0
+2027-09-15 orbit A (K -17.8): -13, orbit B (K +17.8): -26, both +- 1.0
+2027-10-15 orbit A (K -17.8): -11, orbit B (K +17.8): -28, both +- 1.0
+2027-11-15 orbit A (K -17.8): -10, orbit B (K +17.8): -30, both +- 1.0
+2027-12-15 orbit A (K -17.8): -8, orbit B (K +17.8): -31, both +- 1.0
+2028-01-15 orbit A (K -17.8): -6, orbit B (K +17.8): -33, both +- 1.0
+2028-02-15 orbit A (K -17.8): -5, orbit B (K +17.8): -35, both +- 1.0
+2028-03-15 orbit A (K -17.8): -3, orbit B (K +17.8): -36, both +- 1.0
+2028-04-15 orbit A (K -17.8): -1, orbit B (K +17.8): -38, both +- 1.0
+2028-08-15 orbit A (K -17.8): +5, orbit B (K +17.8): -44, both +- 1.0
+2028-09-15 orbit A (K -17.8): +6, orbit B (K +17.8): -46, both +- 1.0
+2028-10-15 orbit A (K -17.8): +8, orbit B (K +17.8): -47, both +- 1.0

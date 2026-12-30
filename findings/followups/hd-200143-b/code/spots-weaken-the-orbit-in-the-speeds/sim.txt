@@ -1,0 +1,6 @@
+trend used for the test: -3.35 m/s per year
+REAL speeds through the same short cut: simple noise 14.3, spot noise 2.5
+no      simple noise: median -5.7, as high as real 1.13% | spot noise: median -6.7, as high as real 0.20%
+line    simple noise: median -5.8, as high as real 1.60% | spot noise: median -6.9, as high as real 0.63%
+loud    simple noise: median -1.5, as high as real 14.60% | spot noise: median -6.0, as high as real 6.10%
+planet  simple noise: median 14.3, as high as real 50.03% | spot noise: median 2.5, as high as real 49.53%

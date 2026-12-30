@@ -1,0 +1,17 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Made by measure_moon.py.
+telescope,camera,program,file,mid_time_utc,mjd,color,east_arcsec,north_arcsec,place_error_arcsec,distance_arcsec,angle_deg,share_percent,share_error_percent,magnitudes_fainter,magnitude_error,signal_to_noise,other_worlds_with_a_point_as_strong,note
+Webb,"NIRSpec IFU, prism",2418,jw02418025001_02101_00001_nrs1_cal.fits,2022-11-28 17:54:51,59911.74643,0.95-2.65 um,-0.168,0.205,0.010,0.265,321,1.56,0.26,4.51,0.18,9.0,,
+Webb,"NIRSpec IFU, prism",2418,jw02418025001_02101_00002_nrs1_cal.fits,2022-11-28 18:03:51,59911.75268,0.95-2.65 um,-0.159,0.186,0.010,0.245,319,1.73,0.26,4.41,0.17,8.6,,
+Webb,"NIRSpec IFU, prism",2418,jw02418025001_02101_00003_nrs1_cal.fits,2022-11-28 18:13:06,59911.75910,0.95-2.65 um,-0.143,0.219,0.010,0.262,327,1.96,0.26,4.27,0.15,10.9,,
+Webb,"NIRSpec IFU, prism",2418,jw02418025001_02101_00004_nrs1_cal.fits,2022-11-28 18:22:05,59911.76535,0.95-2.65 um,-0.089,0.208,0.010,0.227,337,2.18,0.26,4.15,0.13,9.8,,
+Webb,"NIRSpec IFU, prism",2418,all together,2022-11-28 18:08:28,59911.75589,all,-0.152,0.211,0.005,0.260,324,1.76,0.13,4.39,0.08,18.4,0 of 12,
+Hubble,WFPC2/PC1,11113,u9yz3001m_c0m.fits,2008-05-05 23:27:27,54591.97740,F606W,0.103,-0.154,0.016,0.185,146,2.07,0.61,4.21,0.32,4.5,,
+Hubble,WFPC2/PC1,11113,u9yz3002m_c0m.fits,2008-05-05 23:36:27,54591.98365,F606W,0.126,-0.141,0.016,0.189,138,2.40,0.61,4.05,0.27,4.8,,
+Hubble,WFPC2/PC1,11113,u9yz3003m_c0m.fits,2008-05-05 23:45:27,54591.98990,F606W,0.110,-0.146,0.016,0.182,143,1.59,0.61,4.50,0.41,2.6,,
+Hubble,WFPC2/PC1,11113,u9yz3004m_c0m.fits,2008-05-05 23:54:27,54591.99615,F606W,0.114,-0.171,0.016,0.205,146,2.50,0.61,4.00,0.26,4.7,,
+Hubble,WFPC2/PC1,11113,all together,2008-05-05 23:40:57,54591.98678,all,0.111,-0.158,0.007,0.193,145,2.07,0.23,4.21,0.12,6.5,1 of 21,
+Hubble,WFC3/UVIS,11644,ib2k23qtq_flc.fits,2010-08-04 23:49:39,55412.99282,F606W,0.115,0.035,0.019,0.120,73,1.71,0.81,4.42,0.52,4.8,,not counted: this close to the world it cannot be told from leftovers of the image
+Hubble,WFC3/UVIS,11644,ib2k23quq_flc.fits,2010-08-04 23:53:05,55412.99521,F814W,0.091,0.083,0.019,0.123,48,3.01,0.81,3.80,0.29,6.4,,not counted: this close to the world it cannot be told from leftovers of the image
+Hubble,WFC3/UVIS,11644,ib2k23qvq_flc.fits,2010-08-04 23:57:08,55412.99802,F606W,0.108,0.031,0.019,0.112,74,2.00,0.81,4.25,0.44,5.2,,not counted: this close to the world it cannot be told from leftovers of the image
+Hubble,WFC3/UVIS,11644,ib2k23qwq_flc.fits,2010-08-05 00:00:34,55413.00040,F814W,0.120,0.046,0.019,0.128,69,2.36,0.81,4.07,0.37,5.1,,not counted: this close to the world it cannot be told from leftovers of the image
+Hubble,WFC3/UVIS,11644,all together,2010-08-04 23:55:07,55412.99661,all,0.116,0.040,0.011,0.123,71,1.95,0.71,4.27,0.39,8.9,2 of 24,not counted: this close to the world it cannot be told from leftovers of the image

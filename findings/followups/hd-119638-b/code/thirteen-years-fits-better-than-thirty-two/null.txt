@@ -1,0 +1,3 @@
+clean truth 100 yr: real data: 12.5/13.5 yr beats 32-100 yr by 14.6; 60 fakes: median -1.9, 5%-95% -7.8 to 6.9, largest 9.3, as large as real: 0
+clean truth 32 yr: real data: 12.5/13.5 yr beats 32-100 yr by 14.6; 60 fakes: median -0.9, 5%-95% -5.2 to 4.0, largest 9.9, as large as real: 0
+full truth 32 yr: real data: 12.5/13.5 yr beats 32-100 yr by 5.0; 60 fakes: median -0.8, 5%-95% -6.6 to 9.0, largest 11.3, as large as real: 12

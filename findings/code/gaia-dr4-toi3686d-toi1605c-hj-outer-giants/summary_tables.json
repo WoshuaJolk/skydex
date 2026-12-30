@@ -1,0 +1,496 @@
+{
+  "census": {
+    "confirmed_hj_and_lt250pc_transiting": 1707,
+    "additional_toi_cp_kp_pc": 3527,
+    "combined_unique_hosts": 5233,
+    "pre_excised_gec_and_prior_art": 461,
+    "strictly_unclaimed_screened": 4772
+  },
+  "toi1605_joint_3d_mcmc": {
+    "a_perp_ms_yr": 44.8,
+    "a_perp_err_ms_yr": 6.3,
+    "hires_dvdt_ms_yr": -108.84,
+    "hires_dvdt_err_ms_yr": 2.19,
+    "a_3d_ms_yr": 117.7,
+    "a_3d_err_ms_yr": 3.1,
+    "P_days_ci95": [
+      1622.0,
+      14111.0
+    ],
+    "P_yr_ci95": [
+      4.44,
+      38.64
+    ],
+    "a_au_ci95": [
+      2.75,
+      12.02
+    ],
+    "Mc_MJ_ci95_before_ao_cut": [
+      7.65,
+      124.6
+    ],
+    "inc_deg_median": 95.1,
+    "inc_deg_err_plus": 9.7,
+    "inc_deg_err_minus": 8.3,
+    "inc_deg_ci95": [
+      73.7,
+      126.2
+    ],
+    "ao_limit": "Keck/NIRC2 dJ=6.9 @ 0.03 arcsec, dBrg=6.8 @ 0.05 arcsec",
+    "Mc_MJ_median": 62.51,
+    "frac_Mc_gt_80MJ": 0.24
+  },
+  "positive_controls": {
+    "marquart_115p5mas_epoch_image": {
+      "source_id": 5482810698654924160,
+      "dvar_mas2": 1202.3,
+      "snr_2psi": 16.4,
+      "r2_2psi": 0.796
+    },
+    "gaia5b_alias_recovery": {
+      "source_id": 2074815898041643520,
+      "K1_alias_d": 75.8,
+      "K2_true_d": 358.9,
+      "Kep_P_d": 358.0,
+      "Mc_MJ": 21.7,
+      "cos_fov": 0.978
+    }
+  },
+  "null_calibration_n60": {
+    "n_controls": 60,
+    "max_dbic_75": 6.4,
+    "p95_dbic_75": 4.17,
+    "vetted_fp_count": 0,
+    "vetted_fpr": 0.0,
+    "clopper_pearson_95_ci": [
+      0.0,
+      0.0596
+    ],
+    "controls": [
+      {
+        "hostname": "TOI-7510",
+        "source_id": 6652378156475401216,
+        "dbic_75": -7.48,
+        "cos_fov_acc": 0.798,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-5210",
+        "source_id": 1838769198425933568,
+        "dbic_75": 4.1,
+        "cos_fov_acc": 0.901,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "XO-5",
+        "source_id": 920308932010648448,
+        "dbic_75": -8.43,
+        "cos_fov_acc": -0.617,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "HAT-P-46",
+        "source_id": 4177560894633502720,
+        "dbic_75": -5.35,
+        "cos_fov_acc": 0.983,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-169",
+        "source_id": 2599322178998513664,
+        "dbic_75": -7.3,
+        "cos_fov_acc": -0.939,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-148",
+        "source_id": 1358355738906114816,
+        "dbic_75": -7.98,
+        "cos_fov_acc": -0.652,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-3593",
+        "source_id": 1900293230549817856,
+        "dbic_75": 5.51,
+        "cos_fov_acc": 0.974,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-162",
+        "source_id": 3558354604869150208,
+        "dbic_75": -6.47,
+        "cos_fov_acc": 0.163,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-197",
+        "source_id": 3630460126445437440,
+        "dbic_75": -7.53,
+        "cos_fov_acc": 0.384,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "NGTS-30",
+        "source_id": 3533836281547278848,
+        "dbic_75": -7.06,
+        "cos_fov_acc": -0.427,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-65",
+        "source_id": 596931979481073152,
+        "dbic_75": -7.46,
+        "cos_fov_acc": -0.947,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-3862",
+        "source_id": 1547655215589870336,
+        "dbic_75": -7.27,
+        "cos_fov_acc": 0.378,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-168",
+        "source_id": 6826271727199243264,
+        "dbic_75": -7.09,
+        "cos_fov_acc": 0.488,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "HAT-P-21",
+        "source_id": 770622651659107712,
+        "dbic_75": -7.03,
+        "cos_fov_acc": -0.748,
+        "SL_alias_hit": true
+      },
+      {
+        "hostname": "TOI-4155",
+        "source_id": 2283857930619750144,
+        "dbic_75": -3.86,
+        "cos_fov_acc": 0.548,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-173",
+        "source_id": 39404267653786624,
+        "dbic_75": -6.16,
+        "cos_fov_acc": -0.556,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-4640",
+        "source_id": 23544671414999680,
+        "dbic_75": -6.74,
+        "cos_fov_acc": -0.43,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-4145 A",
+        "source_id": 568619413331898240,
+        "dbic_75": -7.24,
+        "cos_fov_acc": 1.0,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-4427",
+        "source_id": 1119137502311125248,
+        "dbic_75": -7.53,
+        "cos_fov_acc": -0.665,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-3856",
+        "source_id": 647864446160474624,
+        "dbic_75": -0.81,
+        "cos_fov_acc": 0.944,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-397",
+        "source_id": 3414370975935397888,
+        "dbic_75": -4.68,
+        "cos_fov_acc": 0.603,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-105",
+        "source_id": 651907079835937280,
+        "dbic_75": -7.87,
+        "cos_fov_acc": -0.926,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-178",
+        "source_id": 61624573016925824,
+        "dbic_75": 0.57,
+        "cos_fov_acc": 0.867,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-4515",
+        "source_id": 289464440515102976,
+        "dbic_75": -6.96,
+        "cos_fov_acc": -0.407,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-158",
+        "source_id": 3596003497911958528,
+        "dbic_75": 3.17,
+        "cos_fov_acc": 0.775,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TIC 86380416",
+        "source_id": 1065051803786451712,
+        "dbic_75": -8.85,
+        "cos_fov_acc": -0.928,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-1296",
+        "source_id": 1650851223740149504,
+        "dbic_75": -5.34,
+        "cos_fov_acc": 1.0,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "Kepler-447",
+        "source_id": 2131587531660567296,
+        "dbic_75": -6.25,
+        "cos_fov_acc": 0.827,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "Qatar-8",
+        "source_id": 1076515002779544960,
+        "dbic_75": -7.35,
+        "cos_fov_acc": -0.494,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-104",
+        "source_id": 3868603216762016256,
+        "dbic_75": -4.68,
+        "cos_fov_acc": 0.725,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-4087",
+        "source_id": 1725490333641502976,
+        "dbic_75": -8.2,
+        "cos_fov_acc": -0.397,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-2046",
+        "source_id": 538759464958942208,
+        "dbic_75": -6.3,
+        "cos_fov_acc": 0.976,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-336",
+        "source_id": 611580390645372672,
+        "dbic_75": -4.7,
+        "cos_fov_acc": 0.499,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-3682",
+        "source_id": 117190351631297152,
+        "dbic_75": -7.44,
+        "cos_fov_acc": -0.886,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "NGTS-11",
+        "source_id": 2453680078509741056,
+        "dbic_75": -5.06,
+        "cos_fov_acc": 0.725,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-180",
+        "source_id": 600750922666388992,
+        "dbic_75": 6.4,
+        "cos_fov_acc": 0.842,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "HAT-P-62",
+        "source_id": 255397142179844224,
+        "dbic_75": -4.17,
+        "cos_fov_acc": 0.086,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-348",
+        "source_id": 690310993768911104,
+        "dbic_75": -6.54,
+        "cos_fov_acc": 0.685,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-1246",
+        "source_id": 1650110904522335744,
+        "dbic_75": -7.65,
+        "cos_fov_acc": 0.89,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-1248",
+        "source_id": 1438888501713397760,
+        "dbic_75": -3.4,
+        "cos_fov_acc": 0.059,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-2025",
+        "source_id": 2296342614570999552,
+        "dbic_75": -7.03,
+        "cos_fov_acc": 0.537,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "HAT-P-15",
+        "source_id": 179498266829041664,
+        "dbic_75": -5.33,
+        "cos_fov_acc": 0.948,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-331",
+        "source_id": 608206676654888064,
+        "dbic_75": -7.21,
+        "cos_fov_acc": -0.985,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-28",
+        "source_id": 2641087471777046016,
+        "dbic_75": -5.96,
+        "cos_fov_acc": 0.042,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-1269",
+        "source_id": 1635108588053258752,
+        "dbic_75": -0.98,
+        "cos_fov_acc": 0.918,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-2796",
+        "source_id": 3222453935725951488,
+        "dbic_75": -6.58,
+        "cos_fov_acc": 0.876,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-126",
+        "source_id": 4666498154837086208,
+        "dbic_75": -8.68,
+        "cos_fov_acc": -0.811,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-6393",
+        "source_id": 1069571380692038400,
+        "dbic_75": -8.09,
+        "cos_fov_acc": 0.999,
+        "SL_alias_hit": true
+      },
+      {
+        "hostname": "TOI-3688 A",
+        "source_id": 454187981188647168,
+        "dbic_75": -5.73,
+        "cos_fov_acc": 0.985,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-176",
+        "source_id": 49842515651843200,
+        "dbic_75": -6.57,
+        "cos_fov_acc": -0.438,
+        "SL_alias_hit": true
+      },
+      {
+        "hostname": "TOI-938",
+        "source_id": 3189432444744896512,
+        "dbic_75": 3.56,
+        "cos_fov_acc": 0.996,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-80",
+        "source_id": 38723395078288256,
+        "dbic_75": -8.2,
+        "cos_fov_acc": -0.87,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-1853",
+        "source_id": 1233227944114002688,
+        "dbic_75": -6.79,
+        "cos_fov_acc": -0.935,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "CoRoT-7",
+        "source_id": 3107267177757848576,
+        "dbic_75": -6.98,
+        "cos_fov_acc": -0.799,
+        "SL_alias_hit": true
+      },
+      {
+        "hostname": "TOI-1199",
+        "source_id": 861975270310252416,
+        "dbic_75": -6.25,
+        "cos_fov_acc": 0.402,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-108",
+        "source_id": 6084610491000838144,
+        "dbic_75": 5.53,
+        "cos_fov_acc": 0.88,
+        "SL_alias_hit": true
+      },
+      {
+        "hostname": "Qatar-5",
+        "source_id": 382111248777193216,
+        "dbic_75": -4.22,
+        "cos_fov_acc": 0.556,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "TOI-3807",
+        "source_id": 1117620107545810944,
+        "dbic_75": -8.98,
+        "cos_fov_acc": -0.593,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "K2-263",
+        "source_id": 657756997089784960,
+        "dbic_75": -6.97,
+        "cos_fov_acc": -0.999,
+        "SL_alias_hit": false
+      },
+      {
+        "hostname": "WASP-60",
+        "source_id": 2868528637464028160,
+        "dbic_75": -3.78,
+        "cos_fov_acc": 0.95,
+        "SL_alias_hit": false
+      }
+    ]
+  },
+  "sha256": {
+    "transits_flagship.csv": "7f2fe30e6cd5af39bc15c1593245fbc5f23bd4df8a3249a98701a05e64590461",
+    "catalog.csv": "bdbe9f74fb37d3945f08471c77290ef18417f6e6e57b392d4f38da69eb5f8054"
+  }
+}

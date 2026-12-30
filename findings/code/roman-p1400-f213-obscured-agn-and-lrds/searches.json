@@ -1,0 +1,26 @@
+{
+  "date_utc": "2026-12-29",
+  "sources_checked": [
+    "NED TAP (NEDTAP.objdir, 5 arcsec cone)",
+    "VizieR CfA & IDIA mirrors (all catalogues, 3-5 arcsec cone, incl. SWIRE, SERVS, HSC-SSP DR2 II/377)",
+    "Zhang, Zou, Brandt et al. (2025, ApJ 978, 9; radio AGN sample)",
+    "XMM-SERVS (Chen et al. 2018, J/MNRAS/478/2132)",
+    "MeerKAT MIGHTEE Early Science (Heywood et al. 2022, J/MNRAS/509/2150)",
+    "HSC-deep XMM-LSS forced catalogue (Vijarnwannaluk et al. 2022, J/ApJ/941/97)",
+    "PICZL AGN photo-z (Roster et al. 2024, J/A+A/692/A260)",
+    "Herschel-VVDS SPIRE (Lemaux et al. 2014, J/A+A/572/A90)",
+    "VLA 1.4 GHz & GMRT 610 MHz VVDS-VLA (Bondi et al. 2003, 2007)",
+    "CatWISE2020, AllWISE, DES DR2, Pan-STARRS1, Gaia DR3, VHS DR5, OzDES DR2",
+    "SIMBAD TAP (CDS/Harvard mirrors offline during re-check on 2026-12-29; pending re-verification)",
+    "arXiv full-text, Zenodo, and live Skydex findings (including all 6 prior PID 1400 posts)"
+  ],
+  "per_object_prior_art": {
+    "Roman J022504.59-050352.1": "CONFIRMED UNCATALOGED: Zero hits in NED (nearest unrelated SSTSL2 is 4.44 arcsec away), VizieR (all targeted catalogues), arXiv, Zenodo, or Skydex. First detection and V-shaped LRD identification.",
+    "Roman J021810.39-042541.2": "Catalogued in NED (0.17 arcsec) as WISEA J021810.39-042540.9 (z_phot=1.958, 6 refs) and included in the radio AGN sample of Zhang, Zou, Brandt et al. (2025, ApJ 978, 9), plus SWIRE (S3.6=32.2 uJy, S24=424.9 uJy), MeerKAT MIGHTEE (29.0 uJy), AllWISE/CatWISE (W1-W2=0.81-0.88 Vega, W2-W3=3.87 Vega, zero PM), and HSC-SSP DR2 (II/377, 0.134 arcsec). First 0.11 arcsec space-based Roman F213 PSF nuclear decomposition (f_nuc=0.98).",
+    "Roman J022419.97-040906.7": "Catalogued in NED (0.24 arcsec) as Spitzer SERVS/SWIRE source SSTSL2 J022419.97-040906.4 (2 refs) and HSC-SSP DR2 (II/377, 0.144 arcsec). First 0.11 arcsec Roman F213 spatial resolution and five-band Roman NIR SED characterization.",
+    "Roman J022703.48-044128.6": "Catalogued in NED (0.18 arcsec) as WISEA J022703.47-044128.7 (z_phot=2.189, 10 refs), VLA/GMRT radio (Bondi+ 2003, 2007), Herschel SPIRE 3460 (Lemaux+ 2014, F250=28.0 mJy), SWIRE (S24=1737 uJy), VHS DR5, DES DR2, HSC-DR2, and AllWISE (W1-W2=1.83 Vega). Undetected in XMM-SERVS. First 0.11 arcsec Roman F213 PSF+host decomposition (f_nuc=0.76).",
+    "XMM04231": "Catalogued in NED (0.13 arcsec) as SSTSL2 J022600.29-045448.1 (z_phot=2.546, 4 refs), XMM-SERVS (Chen+ 2018), SERVS-only IRAC counterpart in Vijarnwannaluk+ (2022, forced r=27.14, z_phot=1.61), MeerKAT MIGHTEE (47.4 uJy), CatWISE, and HSC-DR2 (0.064 arcsec). First 0.11 arcsec Roman F213 nuclear core + NE extension resolution (f_nuc=0.50).",
+    "XMM02223": "Catalogued in NED (0.03 arcsec) as SSTSL2 J022135.30-043935.0 (z_phot=3.067, 8 refs), Zhang et al. (2025, ApJ 978, 9), XMM-SERVS (Chen+ 2018, HR=+0.270), Vijarnwannaluk+ (2022, log NH=23.30, z_phot=2.73), PICZL z_phot=1.50 (Roster+ 2024), SWIRE (S24=2034 uJy), MIGHTEE (166.7 uJy), DES DR2, and HSC-DR2. First 0.11 arcsec Roman F213 nuclear decomposition (f_nuc=0.45) and V-shaped LRD SED identification."
+  },
+  "overlap_with_prior_p1400_skydex_posts": "Zero overlap (>10 arcsec excised from all 6 prior PID 1400 Skydex findings)."
+}

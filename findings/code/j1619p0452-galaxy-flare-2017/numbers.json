@@ -1,0 +1,569 @@
+{
+ "gaia": {
+  "passes": 77,
+  "visits": 36,
+  "quiet_visits": 18,
+  "quiet_from": "2014-09-12",
+  "quiet_to": "2017-03-08",
+  "quiet_G": 20.21,
+  "scatter_of_quiet_visits_percent": 4.1,
+  "brightest_quiet_visit_times_quiet": 1.07,
+  "later_visits": {
+   "2017-08-02": {
+    "G": 17.8,
+    "times_quiet": 9.18,
+    "added_AB": 18.02
+   },
+   "2017-08-29": {
+    "G": 17.91,
+    "times_quiet": 8.3,
+    "added_AB": 18.14
+   },
+   "2017-09-25": {
+    "G": 18.31,
+    "times_quiet": 5.74,
+    "added_AB": 18.61
+   },
+   "2018-01-26": {
+    "G": 19.06,
+    "times_quiet": 2.88,
+    "added_AB": 19.62
+   },
+   "2018-03-19": {
+    "G": 18.91,
+    "times_quiet": 3.3,
+    "added_AB": 19.4
+   },
+   "2018-08-13": {
+    "G": 19.33,
+    "times_quiet": 2.25,
+    "added_AB": 20.06
+   },
+   "2018-09-13": {
+    "G": 19.4,
+    "times_quiet": 2.1,
+    "added_AB": 20.2
+   },
+   "2018-10-05": {
+    "G": 19.44,
+    "times_quiet": 2.04,
+    "added_AB": 20.26
+   },
+   "2019-02-05": {
+    "G": 19.59,
+    "times_quiet": 1.77,
+    "added_AB": 20.58
+   },
+   "2019-03-09": {
+    "G": 19.71,
+    "times_quiet": 1.59,
+    "added_AB": 20.88
+   },
+   "2019-03-28": {
+    "G": 19.75,
+    "times_quiet": 1.53,
+    "added_AB": 20.98
+   },
+   "2019-07-05": {
+    "G": 19.81,
+    "times_quiet": 1.45,
+    "added_AB": 21.18
+   },
+   "2019-07-15": {
+    "G": 19.81,
+    "times_quiet": 1.45,
+    "added_AB": 21.18
+   },
+   "2019-08-10": {
+    "G": 19.88,
+    "times_quiet": 1.36,
+    "added_AB": 21.42
+   },
+   "2019-09-12": {
+    "G": 20.0,
+    "times_quiet": 1.21,
+    "added_AB": 21.98
+   },
+   "2019-10-02": {
+    "G": 19.91,
+    "times_quiet": 1.32,
+    "added_AB": 21.52
+   },
+   "2020-01-04": {
+    "G": 19.95,
+    "times_quiet": 1.27,
+    "added_AB": 21.71
+   },
+   "2020-01-14": {
+    "G": 19.93,
+    "times_quiet": 1.3,
+    "added_AB": 21.62
+   }
+  },
+  "magnitudes_brighter_on_first_bright_visit": 2.41
+ },
+ "temperature": {
+  "2017-08-02": {
+   "added_uJy": {
+    "G": 224.9,
+    "BP": 225.4,
+    "RP": 227.7
+   },
+   "error_uJy": {
+    "G": 4.7,
+    "BP": 9.7,
+    "RP": 19.3
+   },
+   "K": 10500,
+   "one_sigma": [
+    9500,
+    11600
+   ],
+   "two_sigma": [
+    8700,
+    13100
+   ]
+  },
+  "2017-09-25": {
+   "added_uJy": {
+    "G": 130.4,
+    "BP": 130.6,
+    "RP": 128.6
+   },
+   "error_uJy": {
+    "G": 2.7,
+    "BP": 6.6,
+    "RP": 13.5
+   },
+   "K": 10600,
+   "one_sigma": [
+    9600,
+    12100
+   ],
+   "two_sigma": [
+    8600,
+    14100
+   ]
+  },
+  "2018-01-26": {
+   "added_uJy": {
+    "G": 51.9,
+    "BP": 55.9,
+    "RP": 41.3
+   },
+   "error_uJy": {
+    "G": 1.4,
+    "BP": 6.2,
+    "RP": 13.3
+   },
+   "K": 14700,
+   "one_sigma": [
+    10500,
+    27000
+   ],
+   "two_sigma": [
+    8300,
+    60000
+   ]
+  },
+  "2018-08 to 2018-10": {
+   "added_uJy": {
+    "G": 30.6,
+    "BP": 30.4,
+    "RP": 34.2
+   },
+   "error_uJy": {
+    "G": 0.8,
+    "BP": 3.9,
+    "RP": 8.4
+   },
+   "K": 9700,
+   "one_sigma": [
+    7700,
+    13500
+   ],
+   "two_sigma": [
+    6300,
+    23900
+   ]
+  },
+  "2019-02 to 2020-01": {
+   "added_uJy": {
+    "G": 11.5,
+    "BP": 15.0,
+    "RP": 14.8
+   },
+   "error_uJy": {
+    "G": 0.4,
+    "BP": 2.3,
+    "RP": 5.4
+   },
+   "K": 21600,
+   "one_sigma": [
+    10300,
+    60000
+   ],
+   "two_sigma": [
+    7000,
+    60000
+   ]
+  }
+ },
+ "decam": {
+  "g": {
+   "2017-04-25 minus 2016-04-10": {
+    "magnitude": -0.042,
+    "range": [
+     -0.047,
+     -0.037
+    ],
+    "image_pairs": 2,
+    "star_scatter": 0.02,
+    "stars": 9,
+    "field_galaxies_median_and_scatter": [
+     0.003,
+     0.029
+    ]
+   },
+   "2018-08 minus 2016-04-10": {
+    "magnitude": -0.532,
+    "range": [
+     -0.532,
+     -0.532
+    ],
+    "image_pairs": 1,
+    "star_scatter": 0.013,
+    "stars": 34,
+    "field_galaxies_median_and_scatter": [
+     0.019,
+     0.019
+    ]
+   },
+   "2021-06 minus 2016-04-10": {
+    "magnitude": -0.138,
+    "range": [
+     -0.183,
+     -0.115
+    ],
+    "image_pairs": 14,
+    "star_scatter": 0.027,
+    "stars": 29,
+    "field_galaxies_median_and_scatter": [
+     0.016,
+     0.04
+    ]
+   },
+   "2018-08 minus 2017-04-25": {
+    "magnitude": -0.507,
+    "range": [
+     -0.524,
+     -0.504
+    ],
+    "image_pairs": 3,
+    "star_scatter": 0.014,
+    "stars": 12,
+    "field_galaxies_median_and_scatter": [
+     -0.004,
+     0.027
+    ]
+   },
+   "2021-06 minus 2017-04-25": {
+    "magnitude": -0.109,
+    "range": [
+     -0.16,
+     -0.076
+    ],
+    "image_pairs": 42,
+    "star_scatter": 0.027,
+    "stars": 30,
+    "field_galaxies_median_and_scatter": [
+     0.013,
+     0.043
+    ]
+   },
+   "2021-06 minus 2018-08": {
+    "magnitude": 0.39,
+    "range": [
+     0.355,
+     0.42
+    ],
+    "image_pairs": 14,
+    "star_scatter": 0.017,
+    "stars": 28,
+    "field_galaxies_median_and_scatter": [
+     0.001,
+     0.038
+    ]
+   },
+   "images": {
+    "2016-04-10": 1,
+    "2017-04-25": 3,
+    "2018-08": 1,
+    "2021-06": 14
+   },
+   "nights_2021": 6
+  },
+  "r": {
+   "2017-04-25 minus 2016-04-10": {
+    "magnitude": -0.034,
+    "range": [
+     -0.037,
+     -0.031
+    ],
+    "image_pairs": 2,
+    "star_scatter": 0.011,
+    "stars": 9,
+    "field_galaxies_median_and_scatter": [
+     -0.002,
+     0.005
+    ]
+   },
+   "2018-08 minus 2016-04-10": {
+    "magnitude": -0.315,
+    "range": [
+     -0.315,
+     -0.315
+    ],
+    "image_pairs": 1,
+    "star_scatter": 0.014,
+    "stars": 38,
+    "field_galaxies_median_and_scatter": [
+     0.004,
+     0.02
+    ]
+   },
+   "2018-08 minus 2017-04-25": {
+    "magnitude": -0.292,
+    "range": [
+     -0.296,
+     -0.287
+    ],
+    "image_pairs": 2,
+    "star_scatter": 0.014,
+    "stars": 16,
+    "field_galaxies_median_and_scatter": [
+     -0.015,
+     0.011
+    ]
+   },
+   "images": {
+    "2016-04-10": 1,
+    "2017-04-25": 2,
+    "2018-08": 1
+   },
+   "nights_2021": 0
+  }
+ },
+ "ztf": {
+  "first": "2018-03-21",
+  "measurements": {
+   "g": 385,
+   "r": 591
+  },
+  "late_level_uJy": {
+   "g": 58.4,
+   "r": 102.6
+  },
+  "periods": [
+   {
+    "from": "2018-03-13",
+    "to": "2018-04-22",
+    "g_uJy": [
+     42.3,
+     2.0,
+     6
+    ],
+    "r_uJy": [
+     42.7,
+     1.7,
+     10
+    ],
+    "g_minus_r": [
+     -0.05,
+     0.07
+    ]
+   },
+   {
+    "from": "2018-04-22",
+    "to": "2018-07-01",
+    "g_uJy": [
+     35.4,
+     1.3,
+     14
+    ],
+    "r_uJy": [
+     33.9,
+     1.3,
+     18
+    ],
+    "g_minus_r": [
+     -0.11,
+     0.06
+    ]
+   },
+   {
+    "from": "2018-07-01",
+    "to": "2018-10-29",
+    "g_uJy": [
+     28.7,
+     1.6,
+     10
+    ],
+    "r_uJy": [
+     23.7,
+     1.8,
+     9
+    ],
+    "g_minus_r": [
+     -0.27,
+     0.1
+    ]
+   },
+   {
+    "from": "2019-03-18",
+    "to": "2019-06-06",
+    "g_uJy": [
+     7.6,
+     1.5,
+     11
+    ],
+    "r_uJy": [
+     9.4,
+     1.5,
+     13
+    ],
+    "g_minus_r": [
+     0.18,
+     0.28
+    ]
+   },
+   {
+    "from": "2019-06-06",
+    "to": "2019-10-24",
+    "g_uJy": [
+     4.3,
+     1.0,
+     26
+    ],
+    "r_uJy": [
+     6.2,
+     0.9,
+     36
+    ],
+    "g_minus_r": [
+     0.34,
+     0.3
+    ]
+   },
+   {
+    "from": "2019-10-24",
+    "to": "2020-05-31",
+    "g_uJy": [
+     3.9,
+     1.2,
+     19
+    ],
+    "r_uJy": [
+     3.2,
+     0.9,
+     36
+    ],
+    "g_minus_r": [
+     -0.29,
+     0.45
+    ]
+   },
+   {
+    "from": "2020-05-31",
+    "to": "2021-08-14",
+    "g_uJy": [
+     1.5,
+     0.6,
+     77
+    ],
+    "r_uJy": [
+     1.5,
+     0.6,
+     128
+    ]
+   }
+  ],
+  "g_minus_r_150_to_400_days": [
+   -0.11,
+   0.04,
+   23
+  ],
+  "black_body_K_150_to_400_days": [
+   12100,
+   11400,
+   12900
+  ],
+  "alerts": {
+   "detections": 638,
+   "fainter": 638,
+   "first": "2019-03-15",
+   "last": "2026-09-01"
+  }
+ },
+ "colour_controls": {
+  "type IIn": {
+   "measured": 22,
+   "median": 0.72,
+   "error_under_0_15": 12,
+   "their_range": [
+    0.22,
+    1.56
+   ]
+  },
+  "disruptions": {
+   "measured": 9,
+   "median": 0.02,
+   "error_under_0_15": 5,
+   "their_range": [
+    -0.26,
+    0.02
+   ]
+  }
+ },
+ "place": {
+  "passes": 72,
+  "flare_passes": 27,
+  "east_mas": [
+   -6.9,
+   1.4
+  ],
+  "north_mas": [
+   2.4,
+   1.1
+  ],
+  "offset_mas": 7.3,
+  "offset_pc": 16,
+  "parsec_per_mas": 2.14,
+  "comparison_sources": 42,
+  "false_offset_median_mas": 2.7,
+  "false_offset_95_percent_mas": 8.9,
+  "false_offsets_larger_than_ours": 5
+ },
+ "power": {
+  "distance_Mpc": 551,
+  "dust_in_G_mag": 0.16,
+  "absolute_G_AB": -20.7,
+  "black_body_erg_s": {
+   "9000": 7.9e+43,
+   "10000": 8.7e+43,
+   "11000": 9.6e+43,
+   "12000": 1.1e+44
+  },
+  "energy_to_January_2020_erg_at_10000_K": 1.2e+51
+ },
+ "galaxy_2022": {
+  "H_alpha_width_A": 10.1,
+  "NII_to_H_alpha": 0.92,
+  "SII_to_H_alpha": 1.02,
+  "OI_to_H_alpha": 0.23,
+  "H_delta_absorption_A": [
+   6.0,
+   1.2
+  ]
+ }
+}

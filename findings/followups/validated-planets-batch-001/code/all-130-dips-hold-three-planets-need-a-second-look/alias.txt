@@ -1,0 +1,52 @@
+sigma min 3.5 median 6.5; odd-even beyond 3: []; half phase beyond 3.5: []
+duration / longest possible > 1.1: [('TIC 262592239.01', np.float64(1.14), np.float64(0.94)), ('TIC 402128501.01', np.float64(1.14), np.float64(0.69)), ('TIC 91231965.01', np.float64(1.19), np.float64(0.24)), ('TOI-4172.01', np.float64(1.42), np.float64(0.74)), ('TOI-6459.01', np.float64(1.2), np.float64(1.1)), ('TOI-7047.01', np.float64(1.41), np.float64(0.77))]
+unclear period (gain below 9):
+  TOI-1449.91        P 38.74922 z 4.2 | other period 39.65231 z 5.1, dchi2 -8.9, sectors 9
+  TIC 18942729.02    P 23.11098 z 3.6 | other period 22.87636 z 4.7, dchi2 -8.8, sectors 5
+  TOI-5423.02        P 3.39319 z 3.8 | other period 3.42912 z 4.7, dchi2 -7.8, sectors 4
+  TOI-5715.01        P 6.28233 z 4.2 | other period 6.17151 z 4.9, dchi2 -6.3, sectors 9
+  TIC 176963071.01   P 5.45948 z 3.9 | other period 5.53262 z 4.5, dchi2 -5.4, sectors 2
+  TIC 52811061.01    P 12.77899 z 4.8 | other period 12.84382 z 5.2, dchi2 -4.5, sectors 4
+  TIC 457135306.01   P 9.32651 z 4.3 | other period 9.31253 z 4.7, dchi2 -3.8, sectors 3
+  TOI-2112.03        P 28.37145 z 3.8 | other period 27.82985 z 4.2, dchi2 -3.1, sectors 11
+  TOI-6640.91        P 47.51436 z 4.2 | other period 47.24279 z 4.5, dchi2 -2.9, sectors 41
+  TOI-7698.01        P 4.57013 z 3.7 | other period 4.49547 z 4.0, dchi2 -2.8, sectors 4
+  TIC 392319330.01   P 13.00044 z 4.0 | other period 13.31811 z 4.3, dchi2 -2.7, sectors 6
+  TIC 313303774.92   P 37.50043 z 3.7 | other period 38.24729 z 4.0, dchi2 -2.3, sectors 8
+  TIC 14440176.01    P 6.86072 z 5.0 | other period 7.00820 z 5.2, dchi2 -1.6, sectors 2
+  TIC 203367134.01   P 10.84561 z 6.8 | other period 10.89655 z 6.9, dchi2 -1.5, sectors 3
+  TIC 159744614.01   P 2.38383 z 4.7 | other period 2.40681 z 4.8, dchi2 -1.0, sectors 4
+  TIC 55122427.01    P 12.05754 z 3.8 | other period 12.25447 z 3.8, dchi2 -0.5, sectors 5
+  TOI-7698.02        P 14.71578 z 5.3 | other period 14.74494 z 5.3, dchi2 0.5, sectors 4
+  TIC 160271837.01   P 5.98826 z 5.2 | other period 5.98210 z 5.2, dchi2 0.5, sectors 4
+  TIC 18068144.01    P 7.12647 z 5.5 | other period 7.10069 z 5.4, dchi2 0.6, sectors 3
+  TIC 207202468.01   P 10.50837 z 4.2 | other period 10.57286 z 4.1, dchi2 0.9, sectors 7
+  TIC 231015381.91   P 16.10235 z 4.0 | other period 15.91197 z 3.8, dchi2 1.5, sectors 7
+  TIC 253041428.01   P 1.24383 z 4.2 | other period 1.24341 z 4.1, dchi2 1.5, sectors 2
+  TIC 139052254.01   P 5.44599 z 6.6 | other period 5.44078 z 6.5, dchi2 1.5, sectors 2
+  TIC 320929007.01   P 6.01324 z 3.8 | other period 5.88506 z 3.6, dchi2 1.7, sectors 5
+  TIC 138934602.01   P 1.17046 z 4.4 | other period 1.16858 z 4.2, dchi2 1.7, sectors 2
+  TIC 131330900.01   P 4.27100 z 8.3 | other period 4.26098 z 8.1, dchi2 1.9, sectors 2
+  TIC 363779498.91   P 9.24042 z 5.1 | other period 9.27164 z 4.8, dchi2 3.2, sectors 6
+  TIC 142589416.02   P 4.80493 z 5.6 | other period 4.89096 z 5.2, dchi2 4.3, sectors 10
+  TIC 211302379.02   P 4.23828 z 5.3 | other period 4.23963 z 4.9, dchi2 4.9, sectors 4
+  TIC 44741836.01    P 2.91498 z 6.1 | other period 2.91294 z 5.6, dchi2 4.9, sectors 3
+  TIC 356227008.02   P 8.26052 z 4.0 | other period 8.50493 z 3.3, dchi2 5.0, sectors 15
+  TIC 200325754.01   P 6.97825 z 4.2 | other period 7.16565 z 3.6, dchi2 5.1, sectors 6
+  TIC 398145396.01   P 7.80887 z 4.8 | other period 7.59677 z 4.2, dchi2 5.1, sectors 4
+  TIC 440769121.91   P 6.78273 z 4.5 | other period 6.80195 z 3.8, dchi2 5.5, sectors 5
+  TIC 270461000.01   P 8.63352 z 5.4 | other period 8.45210 z 4.9, dchi2 5.6, sectors 4
+  TIC 402128501.01   P 1.30920 z 5.1 | other period 1.31161 z 4.5, dchi2 5.7, sectors 3
+  TOI-7698.03        P 1.23772 z 3.7 | other period 1.22069 z 2.7, dchi2 6.4, sectors 4
+  TIC 466693177.01   P 39.05430 z 5.4 | other period 37.90195 z 4.8, dchi2 6.4, sectors 9
+  TIC 158578969.01   P 5.64743 z 4.1 | other period 5.67144 z 3.2, dchi2 6.7, sectors 7
+  TOI-7070.01        P 4.42963 z 5.5 | other period 4.45654 z 4.8, dchi2 6.9, sectors 2
+  TIC 440769121.92   P 10.17659 z 4.5 | other period 10.15203 z 3.4, dchi2 8.3, sectors 5
+  TIC 356345833.01   P 27.95445 z 4.9 | other period 27.23228 z 4.0, dchi2 8.4, sectors 17
+  TIC 176777022.01   P 1.48791 z 5.3 | other period 1.49052 z 4.5, dchi2 8.6, sectors 3
+  TIC 241175657.01   P 5.00171 z 5.4 | other period 4.98903 z 4.6, dchi2 8.8, sectors 3
+  TIC 136971390.01   P 2.15855 z 5.0 | other period 2.15877 z 4.0, dchi2 8.8, sectors 5
+
+real	0m36.579s
+user	3m31.242s
+sys	0m0.463s

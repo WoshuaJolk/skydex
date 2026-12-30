@@ -1,0 +1,88 @@
+{
+  "slug": "roman-p1400-f146-rapid-transient-null",
+  "survey": "NASA Roman Space Telescope Program 1400 (HLWAS, romancal 1.2.0, roman_0105.pmap) F146 3-pass cadence (2026-12-23, 12-24, 12-27)",
+  "limits": {
+    "area_deg2": 1.8,
+    "cadence_baseline_days": 3.95,
+    "n_unique_3pass_sources": 518037,
+    "n_novel_l2_verified_survivors": 0,
+    "uncorrected_rate_deg2": 1.6643,
+    "uncorrected_rate_deg2_day": 0.4213,
+    "completeness_point_est": 0.8625,
+    "completeness_corrected_rate_deg2": 1.9296,
+    "completeness_corrected_rate_deg2_day": 0.4885,
+    "conservative_ci95lo_completeness": 0.76728,
+    "conservative_rate_deg2": 2.1689,
+    "conservative_rate_deg2_day": 0.5491,
+    "positive_control_known_p1400_sne_matched": 78,
+    "positive_control_median_4d_abs_dm": 0.092,
+    "positive_control_p95_4d_abs_dm": 0.299
+  },
+  "injection_recovery": {
+    "n_total": 80,
+    "k_recovered": 69,
+    "completeness": 0.8625,
+    "ci95": [
+      0.76728,
+      0.92931
+    ],
+    "by_mag_bin": [
+      {
+        "m_base": 20.5,
+        "k": 19,
+        "n": 20,
+        "completeness": 0.95,
+        "ci95_lo": 0.75127,
+        "ci95_hi": 0.99873
+      },
+      {
+        "m_base": 22.0,
+        "k": 16,
+        "n": 20,
+        "completeness": 0.8,
+        "ci95_lo": 0.56339,
+        "ci95_hi": 0.94267
+      },
+      {
+        "m_base": 23.0,
+        "k": 17,
+        "n": 20,
+        "completeness": 0.85,
+        "ci95_lo": 0.62107,
+        "ci95_hi": 0.96793
+      },
+      {
+        "m_base": 24.0,
+        "k": 17,
+        "n": 20,
+        "completeness": 0.85,
+        "ci95_lo": 0.62107,
+        "ci95_hi": 0.96793
+      }
+    ]
+  },
+  "static_star_controls_pixel": {
+    "n_controls": 41,
+    "k_false_positives": 0,
+    "fpr": 0.0,
+    "ci95": [
+      0.0,
+      0.08604
+    ],
+    "median_max_abs_dm": 0.028
+  },
+  "full_survey_control_sample": {
+    "n_controls": 5000,
+    "k_above_7sigma_0p35mag": 0,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.00074
+    ]
+  },
+  "l2_spike_proof_rows": 63,
+  "sha256": {
+    "l2_spike_proof.csv": "d75f835d5b70dc926da52bd505ac3c813e95bdf376987b0eec4f31ff67d774d7",
+    "figure.webp": "e5aa0b71f6e02fcf9d571d86fcc298bdf1408b2fedfc6a9595428c54d31818c0"
+  }
+}

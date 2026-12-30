@@ -1,0 +1,24 @@
+one orbit, scan-angle terms () chi2(ja .1) 1890.6 P 1696.2 e 0.24 rms 0.815 size 5.07
+one orbit, scan-angle terms (1, 2) chi2(ja .1) 1381.7 P 1809.3 e 0.07 rms 0.714 size 5.12
+one orbit, scan-angle terms (1, 2, 3) chi2(ja .1) 1109.2 P 1782.6 e 0.04 rms 0.637 size 5.41
+two orbits, terms () chi2(ja .02) 40.3 passes 55 params 19 rms 0.088
+   chi2 40.3 P 1985.2 e 0.30 size 6.08 tilt 53 | P 162.6 e 0.12 size 2.07 tilt 60 plx 18.542
+   chi2 310.9 P 1619.6 e 0.31 size 5.28 tilt 51 | P 156.4 e 0.73 size 3.81 tilt 68 plx 18.311
+   chi2 486.6 P 1794.7 e 0.00 size 4.91 tilt 42 | P 155.9 e 0.47 size 3.09 tilt 69 plx 18.514
+   chi2 582.7 P 1918.6 e 0.48 size 6.12 tilt 55 | P 85.4 e 0.95 size 4.92 tilt 70 plx 18.889
+   chi2 598.4 P 1976.6 e 0.27 size 6.56 tilt 62 | P 207.3 e 0.80 size 3.32 tilt 80 plx 17.708
+   chi2 795.1 P 2080.2 e 0.14 size 6.64 tilt 64 | P 198.9 e 0.78 size 1.98 tilt 76 plx 17.793
+two orbits, terms (2,) chi2(ja .02) 39.1 passes 55 params 21 rms 0.087
+   chi2 39.1 P 1972.7 e 0.31 size 6.05 tilt 54 | P 162.5 e 0.13 size 2.06 tilt 56 plx 18.689
+   chi2 286.0 P 4320.7 e 0.54 size 10.82 tilt 85 | P 54.7 e 0.95 size 4.09 tilt 120 plx 22.817
+   chi2 286.5 P 5053.2 e 0.58 size 12.35 tilt 85 | P 54.6 e 0.95 size 4.03 tilt 121 plx 22.766
+   chi2 287.6 P 7614.4 e 0.68 size 17.27 tilt 85 | P 54.6 e 0.95 size 4.04 tilt 120 plx 22.711
+   chi2 289.8 P 2781.0 e 0.36 size 7.41 tilt 85 | P 54.7 e 0.95 size 4.09 tilt 121 plx 23.034
+   chi2 290.1 P 17876.3 e 0.82 size 33.17 tilt 85 | P 54.6 e 0.95 size 4.11 tilt 118 plx 22.554
+two orbits, terms (1, 2) chi2(ja .02) 39.1 passes 55 params 23 rms 0.087
+   chi2 39.1 P 1972.7 e 0.31 size 6.05 tilt 54 | P 162.5 e 0.13 size 2.06 tilt 56 plx 18.689
+   chi2 286.1 P 4315.4 e 0.53 size 10.82 tilt 85 | P 54.7 e 0.95 size 4.07 tilt 120 plx 22.816
+   chi2 286.6 P 5079.9 e 0.58 size 12.43 tilt 85 | P 54.6 e 0.95 size 4.06 tilt 120 plx 22.786
+   chi2 287.6 P 7613.0 e 0.68 size 17.27 tilt 85 | P 54.6 e 0.95 size 4.04 tilt 120 plx 22.711
+   chi2 289.5 P 16763.4 e 0.81 size 31.74 tilt 85 | P 54.6 e 0.95 size 4.05 tilt 120 plx 22.624
+   chi2 289.7 P 2782.7 e 0.36 size 7.42 tilt 85 | P 54.7 e 0.95 size 4.09 tilt 121 plx 23.034

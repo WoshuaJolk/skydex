@@ -1,0 +1,4 @@
+control, template t1 full quality: K 23.8 mean 48 no swing costs 191 wrong sign costs 615 more
+   as noisy as h2, 90 tries: K median 24.7, 68% 8 to 46 | mean speed 68% 40 to 58, furthest 58 km/s off | right sign preferred 80, by 7.5 or more 34 | wrong sign preferred by 7.5 or more 0 | no swing costs median 2.4
+control, template t2 full quality: K 24.0 mean 48 no swing costs 193 wrong sign costs 613 more
+   as noisy as h2, 90 tries: K median 25.4, 68% 5 to 47 | mean speed 68% 40 to 57, furthest 40 km/s off | right sign preferred 78, by 7.5 or more 32 | wrong sign preferred by 7.5 or more 0 | no swing costs median 2.5

@@ -1,0 +1,1173 @@
+{
+  "generated_utc": "2026-12-29T19:16:08Z",
+  "freeze_sha256_sweep_optical_wavelet": "47e2c71716363634142268ed2cc9decbee9577e69be5ac640000d2a5d5d94f53",
+  "survey_summary": {
+    "total_area_union_deg2": 18.61,
+    "total_tiles_requested": 882,
+    "total_tiles_ok": 882,
+    "total_tiles_failed": 0,
+    "track1a_ngc1052": {
+      "area_union_deg2": 6.59,
+      "n_skycells": 1252,
+      "n_tiles_ok": 307,
+      "n_pos_stage1": 1567,
+      "n_inv_null_stage1": 48,
+      "new_lsb_candidates": 1,
+      "killed_by_star_symmetry": 1,
+      "blind_known_controls": [
+        "NGC 1052-DF4",
+        "NGC 1052-DF5",
+        "NGC 1052-DF7",
+        "NGC 1052-DF1",
+        "RCP 14",
+        "RCP 28",
+        "Paudel23 023918-073213",
+        "SMDG 0234169-085941",
+        "Paudel23 023939-081343",
+        "SMDG 0239385-072825",
+        "Paudel23 023525-092759"
+      ]
+    },
+    "track1b_xmmlss": {
+      "area_union_deg2": 12.02,
+      "n_skycells": 2336,
+      "n_tiles_ok": 575,
+      "n_pos_stage1": 1860,
+      "n_inv_null_stage1": 1401,
+      "newly_cataloged_tidal_features": 5,
+      "prior_desmons25_tidal_features": 1,
+      "blind_known_controls": [
+        "HSC-UDG J022120",
+        "[GGS2018] 241",
+        "[GGS2018] 314",
+        "[GGS2018] 327",
+        "[TDW2021] 105477165"
+      ]
+    }
+  },
+  "df4_sky_preservation": {
+    "raw_zodiacal_sky_mjy_sr": 0.227,
+    "mosaic_coverage_frac": 0.9998,
+    "r_max_positive_arcsec": 40.5,
+    "radial_profile": [
+      {
+        "r_mid_arcsec": 1.5,
+        "flux_sub_mjy_sr": 0.08457,
+        "mu_f158": 23.15
+      },
+      {
+        "r_mid_arcsec": 4.5,
+        "flux_sub_mjy_sr": 0.0757,
+        "mu_f158": 23.27
+      },
+      {
+        "r_mid_arcsec": 7.5,
+        "flux_sub_mjy_sr": 0.06179,
+        "mu_f158": 23.49
+      },
+      {
+        "r_mid_arcsec": 10.5,
+        "flux_sub_mjy_sr": 0.04458,
+        "mu_f158": 23.85
+      },
+      {
+        "r_mid_arcsec": 13.5,
+        "flux_sub_mjy_sr": 0.03108,
+        "mu_f158": 24.24
+      },
+      {
+        "r_mid_arcsec": 16.5,
+        "flux_sub_mjy_sr": 0.02198,
+        "mu_f158": 24.62
+      },
+      {
+        "r_mid_arcsec": 19.5,
+        "flux_sub_mjy_sr": 0.01587,
+        "mu_f158": 24.97
+      },
+      {
+        "r_mid_arcsec": 22.5,
+        "flux_sub_mjy_sr": 0.01231,
+        "mu_f158": 25.25
+      },
+      {
+        "r_mid_arcsec": 25.5,
+        "flux_sub_mjy_sr": 0.00884,
+        "mu_f158": 25.61
+      },
+      {
+        "r_mid_arcsec": 28.5,
+        "flux_sub_mjy_sr": 0.00605,
+        "mu_f158": 26.02
+      },
+      {
+        "r_mid_arcsec": 31.5,
+        "flux_sub_mjy_sr": 0.00405,
+        "mu_f158": 26.45
+      },
+      {
+        "r_mid_arcsec": 34.5,
+        "flux_sub_mjy_sr": 0.00251,
+        "mu_f158": 26.97
+      },
+      {
+        "r_mid_arcsec": 37.5,
+        "flux_sub_mjy_sr": 0.00122,
+        "mu_f158": 27.76
+      },
+      {
+        "r_mid_arcsec": 40.5,
+        "flux_sub_mjy_sr": 0.00065,
+        "mu_f158": 28.45
+      }
+    ]
+  },
+  "gaia_wcs_checks": {
+    "038m09x27y70": {
+      "n_stars": 3,
+      "med_dx_px": -0.02,
+      "med_dy_px": -0.015,
+      "med_radial_px": 0.025,
+      "med_offset_mas": 1.4
+    },
+    "038m06x72y57": {
+      "n_stars": 7,
+      "med_dx_px": 0.039,
+      "med_dy_px": 0.119,
+      "med_radial_px": 0.125,
+      "med_offset_mas": 6.9
+    },
+    "035m06x32y60": {
+      "n_stars": 3,
+      "med_dx_px": 0.196,
+      "med_dy_px": -0.146,
+      "med_radial_px": 0.244,
+      "med_offset_mas": 13.4
+    },
+    "038m06x72y62": {
+      "n_stars": 4,
+      "med_dx_px": 0.004,
+      "med_dy_px": 0.072,
+      "med_radial_px": 0.072,
+      "med_offset_mas": 4.0
+    },
+    "035m06x51y43": {
+      "n_stars": 4,
+      "med_dx_px": -0.012,
+      "med_dy_px": -0.262,
+      "med_radial_px": 0.263,
+      "med_offset_mas": 14.4
+    },
+    "038m03x71y40": {
+      "n_stars": 4,
+      "med_dx_px": -0.166,
+      "med_dy_px": 0.105,
+      "med_radial_px": 0.196,
+      "med_offset_mas": 10.8
+    },
+    "035m06x31y65": {
+      "n_stars": 3,
+      "med_dx_px": 0.026,
+      "med_dy_px": -0.082,
+      "med_radial_px": 0.086,
+      "med_offset_mas": 4.7
+    },
+    "038m09x27y60": {
+      "n_stars": 2,
+      "med_dx_px": -0.172,
+      "med_dy_px": -0.103,
+      "med_radial_px": 0.2,
+      "med_offset_mas": 11.0
+    },
+    "038m09x29y63": {
+      "n_stars": 4,
+      "med_dx_px": 0.365,
+      "med_dy_px": -0.413,
+      "med_radial_px": 0.551,
+      "med_offset_mas": 30.3
+    },
+    "042m09x72y58": {
+      "n_stars": 1,
+      "med_dx_px": -0.053,
+      "med_dy_px": 0.021,
+      "med_radial_px": 0.057,
+      "med_offset_mas": 3.1
+    },
+    "035m06x40y56": {
+      "n_stars": 8,
+      "med_dx_px": -0.003,
+      "med_dy_px": -0.006,
+      "med_radial_px": 0.006,
+      "med_offset_mas": 0.4
+    }
+  },
+  "gate0_live_checks": {
+    "checked_utc": "2026-12-29T19:13:16Z",
+    "ned_25as_galaxy_hits": {
+      "ROMAN1400-LSB-1": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "SDSS J023901.48-072424.4",
+            "type": "G",
+            "sep_arcsec": 11.9
+          }
+        ]
+      },
+      "XMM-07": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "XMM:[RBO2008] ir 00148792",
+            "type": "G",
+            "sep_arcsec": 8.3
+          },
+          {
+            "name": "SSTSL2 J022554.24-052206.7",
+            "type": "G",
+            "sep_arcsec": 18.5
+          },
+          {
+            "name": "WISEA J022555.85-052143.3",
+            "type": "G",
+            "sep_arcsec": 21.6
+          }
+        ]
+      },
+      "1B-B6": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "WISEA J022344.93-051104.8",
+            "type": "G",
+            "sep_arcsec": 22.3
+          }
+        ]
+      },
+      "XMM-04": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "SSTSL2 J022544.89-050204.7",
+            "type": "G",
+            "sep_arcsec": 15.4
+          },
+          {
+            "name": "WISEA J022545.22-050216.0",
+            "type": "G",
+            "sep_arcsec": 22.2
+          }
+        ]
+      },
+      "XMM-06": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "XMM:[RBO2008] ir 00427892",
+            "type": "G",
+            "sep_arcsec": 17.0
+          },
+          {
+            "name": "WISEA J021803.49-062422.6",
+            "type": "G",
+            "sep_arcsec": 18.4
+          }
+        ]
+      },
+      "XMM-08": {
+        "status": "OK",
+        "hits": []
+      },
+      "XMM-10": {
+        "status": "OK",
+        "hits": [
+          {
+            "name": "SPIRE 17933",
+            "type": "G",
+            "sep_arcsec": 13.5
+          },
+          {
+            "name": "XMM:[RBO2008] ir 00179389",
+            "type": "G",
+            "sep_arcsec": 14.7
+          },
+          {
+            "name": "SSTSL2 J022358.14-044727.9",
+            "type": "G",
+            "sep_arcsec": 16.4
+          },
+          {
+            "name": "SSTSL2 J022358.32-044729.4",
+            "type": "G",
+            "sep_arcsec": 18.3
+          },
+          {
+            "name": "SPIRE 14994",
+            "type": "G",
+            "sep_arcsec": 20.5
+          },
+          {
+            "name": "SSTSL2 J022358.26-044717.6",
+            "type": "G",
+            "sep_arcsec": 24.4
+          }
+        ]
+      }
+    },
+    "vizier_cfa_6_working_catalogs": [
+      "Greco+18",
+      "SMUDGes23",
+      "Tanoglidis+21",
+      "Paudel+23",
+      "Atkinson+13",
+      "Bilek+20"
+    ],
+    "vizier_positive_controls_arcsec": {
+      "DF5_in_SMUDGes23": [
+        1.35
+      ],
+      "DF5_in_Paudel23": [
+        0.8
+      ],
+      "GGS314_in_Greco18": [
+        2.09
+      ],
+      "T1A02_in_Tanoglidis21": [
+        0.48
+      ]
+    },
+    "vizier_target_25as_hits": 0,
+    "vizier_host_90as_hits": 0,
+    "vizier_unavailable_on_mirror": [
+      "Kado-Fong+18 (J/ApJ/866/103)",
+      "Sola+22 (J/A+A/662/A124)"
+    ],
+    "sdss_dr16_spec_z_on_6_hosts": 1,
+    "desmons25_zenodo_15022908_tf_matches": [
+      {
+        "label": "XMM-04",
+        "sep_arcsec": 23.6,
+        "object_id": "37488969935508746",
+        "phot_z": 0.261,
+        "tail": 1,
+        "stream": 0,
+        "shell": 0
+      },
+      {
+        "label": "XMM-04_host",
+        "sep_arcsec": 3.4,
+        "object_id": "37488969935508746",
+        "phot_z": 0.261,
+        "tail": 1,
+        "stream": 0,
+        "shell": 0
+      }
+    ],
+    "huang22_hsc_tidal_etg_90as_hits": 0,
+    "arxiv_live_hits": {
+      "pgc_hosts": 0,
+      "roman_pid1400_topic": 0,
+      "n1_coords": 0
+    },
+    "simbad_mirror_status": "CLEAR via simbad.idia.ac.za (2026-12-29): 0 matches within 15\" on ROMAN1400-LSB-1, 1B-B6, XMM-06, XMM-08; 0 within 5\" on XMM-04; XMM-07 and XMM-10 match only ordinary VIDEO NIR galaxy catalog entries (VIDEO J022554.42-052151.14 @ 2.60\", VIDEO J022357.31-044737.91 @ 2.47\", 1 ref each: 2013MNRAS.428.1281J)"
+  },
+  "injection_completeness": {
+    "n_total_injections": 240,
+    "elapsed_s": 95.7,
+    "track1b_xmmlss": [
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 5.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 8,
+        "completeness": 0.8,
+        "median_dmu_g": 1.34
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 5.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.77
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 5.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 8,
+        "completeness": 0.8,
+        "median_dmu_g": 0.66
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 5.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 3,
+        "completeness": 0.3,
+        "median_dmu_g": 0.48
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 8.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.63
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 8.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.42
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 8.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.38
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 8.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 6,
+        "completeness": 0.6,
+        "median_dmu_g": 0.43
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 12.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.33
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 12.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.33
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 12.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 9,
+        "completeness": 0.9,
+        "median_dmu_g": 0.29
+      },
+      {
+        "track": "track1b_xmmlss",
+        "re_arcsec": 12.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 8,
+        "completeness": 0.8,
+        "median_dmu_g": 0.23
+      }
+    ],
+    "track1a_ngc1052": [
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 5.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 9,
+        "completeness": 0.9,
+        "median_dmu_g": 1.1
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 5.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.75
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 5.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 8,
+        "completeness": 0.8,
+        "median_dmu_g": 0.65
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 5.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 2,
+        "completeness": 0.2,
+        "median_dmu_g": 0.15
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 8.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 9,
+        "completeness": 0.9,
+        "median_dmu_g": 0.6
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 8.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.38
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 8.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.43
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 8.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 1,
+        "completeness": 0.1,
+        "median_dmu_g": 0.11
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 12.0,
+        "mu0_g": 25.5,
+        "n_inj": 10,
+        "n_rec": 10,
+        "completeness": 1.0,
+        "median_dmu_g": 0.35
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 12.0,
+        "mu0_g": 26.2,
+        "n_inj": 10,
+        "n_rec": 8,
+        "completeness": 0.8,
+        "median_dmu_g": 0.34
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 12.0,
+        "mu0_g": 26.8,
+        "n_inj": 10,
+        "n_rec": 9,
+        "completeness": 0.9,
+        "median_dmu_g": 0.37
+      },
+      {
+        "track": "track1a_ngc1052",
+        "re_arcsec": 12.0,
+        "mu0_g": 27.4,
+        "n_inj": 10,
+        "n_rec": 4,
+        "completeness": 0.4,
+        "median_dmu_g": 0.17
+      }
+    ]
+  },
+  "dropped_controls": [
+    {
+      "id": "T1A-25",
+      "ra": 39.9159,
+      "dec": -7.8928,
+      "field": "NGC 1052",
+      "reason": "Failed 4-quadrant star-halo symmetry control",
+      "roman_phot": {
+        "mu_core_r6": 26.56,
+        "mu_core_r6_err": 0.44,
+        "emp_snr_r6": 2.45,
+        "n_clean_bg": 74
+      },
+      "star_symmetry_control": {
+        "star_sep_arcsec": 17.4,
+        "median_flux_mjy_sr": {
+          "gal": 0.00217,
+          "opp_star": 0.00359,
+          "rot_p90": -0.00223,
+          "rot_m90": 0.0029
+        },
+        "n_pix": {
+          "gal": 37385,
+          "opp_star": 37385,
+          "rot_p90": 37385,
+          "rot_m90": 37385
+        },
+        "passed": false
+      }
+    },
+    {
+      "id": "XMM-11",
+      "ra": 37.2988,
+      "dec": -4.7771,
+      "field": "XMM-LSS",
+      "reason": "Dropped below 3 sigma after per-visit Roman sky matching",
+      "roman_phot": {
+        "mu_core_r6": 27.69,
+        "mu_core_r6_err": 1.06,
+        "emp_snr_r6": 1.02,
+        "n_clean_bg": 61
+      }
+    },
+    {
+      "id": "XMM-20",
+      "ra": 37.2354,
+      "dec": -4.567,
+      "field": "XMM-LSS",
+      "reason": "Dropped below 3 sigma after per-visit Roman sky matching",
+      "roman_phot": {
+        "mu_core_r6": 27.6,
+        "mu_core_r6_err": 0.62,
+        "emp_snr_r6": 1.74,
+        "n_clean_bg": 57
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "ROMAN1400-LSB-1",
+      "ra": 39.7535,
+      "dec": -7.4087,
+      "field": "NGC 1052",
+      "roman_class": "New LSB galaxy candidate",
+      "short_label": "LSB cand (0.31\" sigma)",
+      "morphology": "Detached smooth LSB galaxy candidate (distance UNDECIDED)",
+      "host_name": "NGC 1052 field (0.99 deg NW)",
+      "host_ra": 40.27,
+      "host_dec": -8.2558,
+      "host_z": null,
+      "host_z_type": null,
+      "opt_layer": "ls-dr10",
+      "ebv_sandf": 0.0195,
+      "iras_100um_mjy_sr": 1.14,
+      "host_sep_arcsec": 3563.7,
+      "host_sep_kpc": null,
+      "optical": {
+        "layer": "ls-dr10",
+        "mu0_g0": 26.44,
+        "mu0_g0_err": 0.08,
+        "g_minus_r0": 0.56,
+        "g_minus_r0_err": 0.11,
+        "emp_snr_r45": 13.8
+      },
+      "roman": {
+        "mu_core_r6": 25.85,
+        "mu_core_r6_err": 0.2,
+        "emp_snr_r6": 5.5,
+        "n_clean_bg": 92,
+        "band": "F158",
+        "skycell": "038m09x27y70",
+        "n_files_mosaicked": 5,
+        "primary_exp_s": 363.9,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      },
+      "optical_sersic": {
+        "g": {
+          "re_arcsec": 8.6,
+          "re_err": 0.57,
+          "n": 0.67,
+          "n_err": 0.07,
+          "q": 0.5,
+          "q_err": 0.03,
+          "mu0_0": 26.01,
+          "m_tot_0": 20.68
+        },
+        "r": {
+          "re_arcsec": 9.68,
+          "re_err": 0.67,
+          "n": 0.82,
+          "n_err": 0.07,
+          "q": 0.5,
+          "q_err": 0.02,
+          "mu0_0": 25.29,
+          "m_tot_0": 19.94
+        },
+        "g_plus_r": {
+          "re_arcsec": 9.34,
+          "re_err": 0.47,
+          "n": 0.77,
+          "n_err": 0.05,
+          "q": 0.5,
+          "q_err": 0.02,
+          "mu0_0": 25.59,
+          "m_tot_0": 20.22
+        }
+      },
+      "star_symmetry_control": {
+        "star_sep_arcsec": 19.1,
+        "median_flux_mjy_sr": {
+          "gal": 0.00622,
+          "opp_star": 0.00024,
+          "rot_p90": 0.00076,
+          "rot_m90": 0.00021
+        },
+        "n_pix": {
+          "gal": 37385,
+          "opp_star": 37369,
+          "rot_p90": 37385,
+          "rot_m90": 37385
+        },
+        "passed": true
+      }
+    },
+    {
+      "id": "XMM-07",
+      "ra": 36.4769,
+      "dec": -5.3635,
+      "field": "XMM-LSS",
+      "roman_class": "Newly cataloged tidal feature",
+      "short_label": "tidal loop (sep 89 kpc)",
+      "morphology": "Double-walled stellar tidal loop apex",
+      "host_name": "PGC 1046045",
+      "host_ra": 36.47547,
+      "host_dec": -5.34103,
+      "host_z": 0.05416,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0214,
+      "iras_100um_mjy_sr": 1.2,
+      "host_sep_arcsec": 81.1,
+      "host_sep_kpc": 88.6,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 27.29,
+        "mu0_g0_err": 0.41,
+        "g_minus_r0": 0.64,
+        "g_minus_r0_err": 0.6,
+        "emp_snr_r45": 2.4
+      },
+      "roman": {
+        "mu_core_r6": 25.01,
+        "mu_core_r6_err": 0.31,
+        "emp_snr_r6": 3.47,
+        "n_clean_bg": 86,
+        "band": "F146",
+        "skycell": "038m06x72y57",
+        "n_files_mosaicked": 2,
+        "primary_exp_s": 1264.0,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "1B-B6",
+      "ra": 35.9414,
+      "dec": -5.1801,
+      "field": "XMM-LSS",
+      "roman_class": "Newly cataloged tidal feature",
+      "short_label": "umbrella shell (sep 55 kpc)",
+      "morphology": "Stellar tidal umbrella shell",
+      "host_name": "PGC 1048394",
+      "host_ra": 35.92972,
+      "host_dec": -5.16793,
+      "host_z": 0.044,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0219,
+      "iras_100um_mjy_sr": 1.31,
+      "host_sep_arcsec": 60.6,
+      "host_sep_kpc": 54.5,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 27.08,
+        "mu0_g0_err": 0.2,
+        "g_minus_r0": 0.69,
+        "g_minus_r0_err": 0.28,
+        "emp_snr_r45": 5.6
+      },
+      "roman": {
+        "mu_core_r6": 25.58,
+        "mu_core_r6_err": 0.22,
+        "emp_snr_r6": 4.94,
+        "n_clean_bg": 77,
+        "band": "F146",
+        "skycell": "035m06x32y60",
+        "n_files_mosaicked": 3,
+        "primary_exp_s": 1006.9,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "XMM-04",
+      "ra": 36.4328,
+      "dec": -5.0353,
+      "field": "XMM-LSS",
+      "roman_class": "Prior tidal feature (Desmons+25)",
+      "short_label": "tidal bridge (Desmons+25)",
+      "morphology": "Linear stellar tidal bridge (prior tail flag in Desmons+25, Zenodo 15022908)",
+      "host_name": "GLADE+ 4983319",
+      "host_ra": 36.43845,
+      "host_dec": -5.0378,
+      "host_z": 0.09495,
+      "host_z_type": "photometric (0.095 GLADE+ / 0.261 Desmons+25)",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.025,
+      "iras_100um_mjy_sr": 1.45,
+      "host_sep_arcsec": 22.2,
+      "host_sep_kpc": 40.5,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 26.68,
+        "mu0_g0_err": 0.1,
+        "g_minus_r0": 0.49,
+        "g_minus_r0_err": 0.16,
+        "emp_snr_r45": 9.6
+      },
+      "roman": {
+        "mu_core_r6": 25.4,
+        "mu_core_r6_err": 0.06,
+        "emp_snr_r6": 18.63,
+        "n_clean_bg": 75,
+        "band": "F146",
+        "skycell": "038m06x72y62",
+        "n_files_mosaicked": 5,
+        "primary_exp_s": 1188.4,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "XMM-06",
+      "ra": 34.5185,
+      "dec": -6.4096,
+      "field": "XMM-LSS",
+      "roman_class": "Newly cataloged tidal feature",
+      "short_label": "tidal loop (sep 33 kpc)",
+      "morphology": "Curved stellar tidal loop",
+      "host_name": "WISEA J021803.49-062422.6",
+      "host_ra": 34.51457,
+      "host_dec": -6.40629,
+      "host_z": 0.0921,
+      "host_z_type": "spectroscopic (NED SUN)",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0238,
+      "iras_100um_mjy_sr": 1.5,
+      "host_sep_arcsec": 18.4,
+      "host_sep_kpc": 32.8,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 26.43,
+        "mu0_g0_err": 0.08,
+        "g_minus_r0": 0.52,
+        "g_minus_r0_err": 0.11,
+        "emp_snr_r45": 15.7
+      },
+      "roman": {
+        "mu_core_r6": 25.57,
+        "mu_core_r6_err": 0.1,
+        "emp_snr_r6": 10.66,
+        "n_clean_bg": 89,
+        "band": "F146",
+        "skycell": "035m06x51y43",
+        "n_files_mosaicked": 2,
+        "primary_exp_s": 813.9,
+        "mosaic_coverage_frac": 0.9217,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "XMM-08",
+      "ra": 36.5105,
+      "dec": -3.6661,
+      "field": "XMM-LSS",
+      "roman_class": "Newly cataloged tidal feature",
+      "short_label": "tidal plume (sep 33 kpc)",
+      "morphology": "Broad stellar tidal plume / loop",
+      "host_name": "PGC 1068430",
+      "host_ra": 36.51683,
+      "host_dec": -3.66054,
+      "host_z": 0.05329,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0221,
+      "iras_100um_mjy_sr": 1.34,
+      "host_sep_arcsec": 30.3,
+      "host_sep_kpc": 32.6,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 27.82,
+        "mu0_g0_err": 0.44,
+        "g_minus_r0": 0.76,
+        "g_minus_r0_err": 0.54,
+        "emp_snr_r45": 3.2
+      },
+      "roman": {
+        "mu_core_r6": 25.36,
+        "mu_core_r6_err": 0.11,
+        "emp_snr_r6": 10.15,
+        "n_clean_bg": 66,
+        "band": "F146",
+        "skycell": "038m03x71y40",
+        "n_files_mosaicked": 2,
+        "primary_exp_s": 973.8,
+        "mosaic_coverage_frac": 0.8997,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "XMM-10",
+      "ra": 35.9883,
+      "dec": -4.7934,
+      "field": "XMM-LSS",
+      "roman_class": "Newly cataloged tidal feature",
+      "short_label": "tidal shell (sep 33 kpc)",
+      "morphology": "Concentric stellar tidal shell",
+      "host_name": "PGC 1053379",
+      "host_ra": 35.9782,
+      "host_dec": -4.79425,
+      "host_z": 0.04453,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0233,
+      "iras_100um_mjy_sr": 1.42,
+      "host_sep_arcsec": 36.4,
+      "host_sep_kpc": 33.1,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 26.75,
+        "mu0_g0_err": 0.37,
+        "g_minus_r0": 0.64,
+        "g_minus_r0_err": 0.54,
+        "emp_snr_r45": 2.8
+      },
+      "roman": {
+        "mu_core_r6": 25.12,
+        "mu_core_r6_err": 0.16,
+        "emp_snr_r6": 6.75,
+        "n_clean_bg": 70,
+        "band": "F146",
+        "skycell": "035m06x31y65",
+        "n_files_mosaicked": 3,
+        "primary_exp_s": 1073.5,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "NGC 1052-DF4",
+      "ra": 39.8128,
+      "dec": -8.116,
+      "field": "NGC 1052",
+      "roman_class": "Known LSB/UDG control",
+      "short_label": "DF4 L3 sky benchmark",
+      "morphology": "Known DM-deficient UDG (D = 20.0 Mpc TRGB)",
+      "host_name": "NGC 1052",
+      "host_ra": 40.27,
+      "host_dec": -8.2558,
+      "host_z": 0.0049,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "ls-dr10",
+      "ebv_sandf": 0.0216,
+      "iras_100um_mjy_sr": 1.24,
+      "host_sep_arcsec": 1705.4,
+      "host_sep_kpc": 179.1,
+      "optical": {
+        "layer": "ls-dr10",
+        "mu0_g0": 24.7,
+        "mu0_g0_err": 0.04,
+        "g_minus_r0": 0.65,
+        "g_minus_r0_err": 0.05,
+        "emp_snr_r45": 29.0
+      },
+      "roman": {
+        "mu_core_r6": 23.27,
+        "mu_core_r6_err": 0.05,
+        "emp_snr_r6": 23.89,
+        "n_clean_bg": 82,
+        "band": "F158",
+        "skycell": "038m09x27y60",
+        "n_files_mosaicked": 3,
+        "primary_exp_s": 351.1,
+        "mosaic_coverage_frac": 0.9998,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "NGC 1052-DF5",
+      "ra": 39.8028,
+      "dec": -8.1408,
+      "field": "NGC 1052",
+      "roman_class": "Known LSB/UDG control",
+      "short_label": "DF5 control",
+      "morphology": "Known ultra-faint UDG (D = 20.0 Mpc)",
+      "host_name": "NGC 1052",
+      "host_ra": 40.27,
+      "host_dec": -8.2558,
+      "host_z": 0.0049,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "ls-dr10",
+      "ebv_sandf": 0.0217,
+      "iras_100um_mjy_sr": 1.24,
+      "host_sep_arcsec": 1715.7,
+      "host_sep_kpc": 180.2,
+      "optical": {
+        "layer": "ls-dr10",
+        "mu0_g0": 26.14,
+        "mu0_g0_err": 0.1,
+        "g_minus_r0": 0.42,
+        "g_minus_r0_err": 0.15,
+        "emp_snr_r45": 10.9
+      },
+      "roman": {
+        "mu_core_r6": 25.22,
+        "mu_core_r6_err": 0.1,
+        "emp_snr_r6": 10.84,
+        "n_clean_bg": 84,
+        "band": "F158",
+        "skycell": "038m09x27y60",
+        "n_files_mosaicked": 1,
+        "primary_exp_s": 351.1,
+        "mosaic_coverage_frac": 0.7335,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "NGC 1052-DF7",
+      "ra": 39.6238,
+      "dec": -7.9255,
+      "field": "NGC 1052",
+      "roman_class": "Known LSB/UDG control",
+      "short_label": "DF7 control",
+      "morphology": "Known elongated UDG (D = 20 Mpc)",
+      "host_name": "NGC 1052",
+      "host_ra": 40.27,
+      "host_dec": -8.2558,
+      "host_z": 0.0049,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "ls-dr10",
+      "ebv_sandf": 0.0221,
+      "iras_100um_mjy_sr": 1.25,
+      "host_sep_arcsec": 2592.8,
+      "host_sep_kpc": 272.3,
+      "optical": {
+        "layer": "ls-dr10",
+        "mu0_g0": 26.26,
+        "mu0_g0_err": 0.14,
+        "g_minus_r0": 0.59,
+        "g_minus_r0_err": 0.19,
+        "emp_snr_r45": 8.7
+      },
+      "roman": {
+        "mu_core_r6": 25.36,
+        "mu_core_r6_err": 0.11,
+        "emp_snr_r6": 10.27,
+        "n_clean_bg": 63,
+        "band": "F158",
+        "skycell": "038m09x29y63",
+        "n_files_mosaicked": 2,
+        "primary_exp_s": 334.3,
+        "mosaic_coverage_frac": 0.678,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "Paudel23 023939-081343",
+      "ra": 39.9133,
+      "dec": -8.2288,
+      "field": "NGC 1052",
+      "roman_class": "Known LSB/UDG control",
+      "short_label": "Paudel+23 control",
+      "morphology": "Cataloged NGC 1052-field LSB dwarf",
+      "host_name": "NGC 1052",
+      "host_ra": 40.27,
+      "host_dec": -8.2558,
+      "host_z": 0.0049,
+      "host_z_type": "spectroscopic",
+      "opt_layer": "ls-dr10",
+      "ebv_sandf": 0.0218,
+      "iras_100um_mjy_sr": 1.25,
+      "host_sep_arcsec": 1274.6,
+      "host_sep_kpc": 133.9,
+      "optical": {
+        "layer": "ls-dr10",
+        "mu0_g0": 25.46,
+        "mu0_g0_err": 0.04,
+        "g_minus_r0": 0.51,
+        "g_minus_r0_err": 0.06,
+        "emp_snr_r45": 28.5
+      },
+      "roman": {
+        "mu_core_r6": 24.38,
+        "mu_core_r6_err": 0.04,
+        "emp_snr_r6": 28.77,
+        "n_clean_bg": 61,
+        "band": "F158",
+        "skycell": "042m09x72y58",
+        "n_files_mosaicked": 2,
+        "primary_exp_s": 284.1,
+        "mosaic_coverage_frac": 0.6936,
+        "px_arcsec": 0.055
+      }
+    },
+    {
+      "id": "HSC-UDG J022120",
+      "ra": 35.336755,
+      "dec": -5.452211,
+      "field": "XMM-LSS",
+      "roman_class": "Known LSB/UDG control",
+      "short_label": "J022120 control",
+      "morphology": "Prior Skydex UDG (asymmetric N arc in Roman F146)",
+      "host_name": "NGC 895 / field",
+      "host_ra": 35.402,
+      "host_dec": -5.522,
+      "host_z": null,
+      "host_z_type": null,
+      "opt_layer": "hsc-dr3",
+      "ebv_sandf": 0.0217,
+      "iras_100um_mjy_sr": 1.38,
+      "host_sep_arcsec": 343.2,
+      "host_sep_kpc": null,
+      "optical": {
+        "layer": "hsc-dr3",
+        "mu0_g0": 26.37,
+        "mu0_g0_err": 0.08,
+        "g_minus_r0": 0.72,
+        "g_minus_r0_err": 0.13,
+        "emp_snr_r45": 11.7
+      },
+      "roman": {
+        "mu_core_r6": 24.83,
+        "mu_core_r6_err": 0.13,
+        "emp_snr_r6": 8.22,
+        "n_clean_bg": 79,
+        "band": "F146",
+        "skycell": "035m06x40y56",
+        "n_files_mosaicked": 1,
+        "primary_exp_s": 681.2,
+        "mosaic_coverage_frac": 1.0,
+        "px_arcsec": 0.055
+      }
+    }
+  ]
+}

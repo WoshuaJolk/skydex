@@ -1,0 +1,112 @@
+check,number,what,star_or_planted_ring,spectrum,answer,strength_angstrom,error_angstrom,width_km_s,shift_km_s
+1,000,ordinary star,,,no,1.66,2.70,2500,-200
+1,001,hit,WD J062500.08+413410.73,,yes,4.18,0.88,800,0
+1,002,ordinary star,,,can't tell,2.36,3.46,600,-40
+1,003,listed ring,WD J193037.65-502816.91,,yes,14.45,2.57,1750,40
+1,004,hit,WD J000545.13+580538.24,,yes,3.34,0.28,300,160
+1,005,ordinary star,,,can't tell,21.97,39.48,2250,200
+1,006,listed ring,WD J084602.47+570328.64,,yes,43.33,1.46,300,0
+1,007,ordinary star,,,no,0.27,0.76,300,-200
+1,008,ordinary star,,,no,0.20,0.63,1500,-80
+1,009,listed ring,WD J084539.18+225728.25,,yes,8.09,0.78,1100,80
+1,010,planted ring,"30 angstroms, 650 km/s",,yes,28.43,1.67,700,40
+1,011,ordinary star,,,no,0.59,0.79,400,120
+1,012,ordinary star,,,no,-0.73,3.18,2250,-80
+1,013,hit,WD J152045.95-035452.03,,yes,4.21,0.79,600,80
+1,014,ordinary star,,,no,0.15,1.19,400,-40
+1,015,hit,WD J224539.30+201633.35,,yes,9.23,0.53,300,80
+1,016,ordinary star,,,no,0.43,0.45,300,-120
+1,017,planted ring,"19 angstroms, 1360 km/s",,can't tell,16.79,5.30,1300,40
+1,018,hit,WD J215129.91-572926.49,,yes,15.71,2.61,300,160
+1,019,hit,WD J041326.55+072109.27,,yes,22.29,3.00,1300,0
+1,020,ordinary star,,,no,2.92,1.83,2500,200
+1,021,planted ring,"25 angstroms, 1110 km/s",,yes,23.20,1.39,1100,-40
+1,022,ordinary star,,,no,0.49,1.94,300,160
+1,023,planted ring,"36 angstroms, 630 km/s",,yes,37.36,1.98,700,40
+1,024,planted ring,"22 angstroms, 1360 km/s",,yes,24.31,0.97,1300,40
+1,025,ordinary star,,,can't tell,-3.97,4.57,800,40
+1,026,hit,WD J230752.92-000207.45,,can't tell,29.66,3.83,1300,-40
+1,027,ordinary star,,,can't tell,3.79,3.67,300,200
+1,028,planted ring,"28 angstroms, 630 km/s",,yes,26.23,2.97,600,-40
+1,029,planted ring,"22 angstroms, 1260 km/s",,yes,26.98,1.51,1300,-40
+1,030,hit,WD J174234.09+005824.24,,yes,23.36,3.06,800,0
+1,031,ordinary star,,,no,6.14,4.61,2000,120
+1,032,hit,WD J064438.09-004550.51,,yes,9.66,1.04,400,0
+1,033,listed ring,WD J085921.91+043812.35,,yes,15.32,2.01,800,-40
+1,034,planted ring,"17 angstroms, 630 km/s",,yes,12.11,2.29,700,40
+1,035,ordinary star,,,no,-2.78,2.89,2500,-200
+1,036,ordinary star,,,no,5.31,5.99,2500,120
+1,037,hit,WD J150933.34-094504.56,,yes,9.37,1.11,300,40
+1,038,planted ring,"18 angstroms, 630 km/s",,yes,19.68,1.61,600,40
+1,039,hit,WD J195913.04+220852.31,,yes,26.05,1.35,1100,80
+1,040,planted ring,"36 angstroms, 1900 km/s",,yes,40.43,2.62,1750,0
+1,041,hit,WD J213352.72+242747.79,,yes,4.02,0.33,300,40
+1,042,ordinary star,,,no,1.73,1.58,600,-80
+1,043,planted ring,"30 angstroms, 1900 km/s",,yes,38.05,2.10,2000,40
+1,044,planted ring,"38 angstroms, 1900 km/s",,yes,42.09,2.25,2000,0
+1,045,planted ring,"28 angstroms, 1900 km/s",,can't tell,30.86,11.76,1750,0
+1,046,planted ring,"37 angstroms, 1110 km/s",,yes,46.06,3.84,1100,-40
+1,047,hit,WD J220823.66-011534.09,,no,5.38,2.27,300,-40
+1,048,hit,WD J074138.13-130436.95,,yes,9.72,1.77,300,80
+1,049,planted ring,"27 angstroms, 1360 km/s",,yes,33.69,1.05,1300,-40
+1,050,ordinary star,,,can't tell,2.73,4.16,300,40
+1,051,planted ring,"15 angstroms, 1000 km/s",,yes,15.94,0.97,950,-40
+1,052,planted ring,"22 angstroms, 650 km/s",,yes,22.14,1.43,700,40
+1,053,ordinary star,,,can't tell,0.35,4.48,400,0
+1,054,hit,WD J003934.14-035647.20,,yes,27.91,2.45,300,0
+1,055,planted ring,"21 angstroms, 1900 km/s",,can't tell,20.46,6.14,2250,-160
+1,056,planted ring,"30 angstroms, 1000 km/s",,yes,27.77,1.83,950,-40
+2,000,hit,WD J152045.95-035452.03,"release 20, 025317-60078",no,0.44,0.59,800,-40
+2,001,hit,WD J062500.08+413410.73,"release 20, 015197-59245",yes,4.27,0.67,640,-40
+2,002,ordinary star,,,no,0.61,0.31,200,-80
+2,003,planted ring,24 angstroms 1260 km/s,,yes,24.06,2.85,1250,-40
+2,004,planted ring,22 angstroms 1110 km/s,,yes,21.05,3.28,1250,-80
+2,005,planted ring,9 angstroms 630 km/s,,yes,8.76,1.38,800,-40
+2,006,listed ring,WD J085921.91+043812.35,DESI-DR1,yes,15.56,1.57,800,-120
+2,007,listed ring,WD J085921.91+043812.35,"release 20, 104406-59904",yes,21.20,3.11,1000,-40
+2,008,ordinary star,,,no,0.71,0.53,360,-200
+2,009,ordinary star,,,no,0.23,1.16,200,-200
+2,010,planted ring,21 angstroms 910 km/s,,yes,23.55,0.70,1000,40
+2,011,hit,WD J000545.13+580538.24,"release 20, 100582-60251",no,1.55,0.64,800,-160
+2,012,ordinary star,,,no,-0.60,1.63,1250,40
+2,013,listed ring,WD J085921.91+043812.35,"release 20, 015259-59292",yes,20.78,4.38,800,0
+2,014,ordinary star,,,no,1.64,0.89,200,-160
+2,015,ordinary star,,,no,2.34,0.89,200,-160
+2,016,ordinary star,,,no,0.16,0.30,800,40
+2,017,ordinary star,,,no,1.46,1.06,2500,-160
+2,018,hit,WD J062500.08+413410.73,"release 20, 015288-59294",can't tell,2.83,0.69,360,-200
+2,019,planted ring,29 angstroms 650 km/s,,yes,27.23,0.87,800,-40
+2,020,planted ring,19 angstroms 630 km/s,,yes,15.24,1.57,640,40
+2,021,hit,WD J230752.92-000207.45,BOSS-DR17,yes,34.17,4.11,1250,0
+2,022,planted ring,36 angstroms 1360 km/s,,yes,31.19,1.71,1500,0
+2,023,ordinary star,,,no,4.19,2.77,1800,200
+2,024,hit,WD J000545.13+580538.24,"release 20, 100582-60222",can't tell,4.97,1.13,480,80
+2,025,ordinary star,,,no,-0.89,0.31,270,-200
+2,026,ordinary star,,,no,1.71,0.86,640,80
+2,027,hit,WD J195913.04+220852.31,"release 20, 102402-60532",yes,19.89,1.21,1250,0
+2,028,planted ring,38 angstroms 910 km/s,,yes,38.97,0.76,1000,0
+2,029,ordinary star,,,no,0.66,2.22,2150,-200
+2,030,ordinary star,,,no,1.68,1.24,270,200
+2,031,ordinary star,,,can't tell,-4.60,2.08,200,-120
+2,032,planted ring,22 angstroms 630 km/s,,yes,25.49,0.66,800,0
+2,033,listed ring,WD J085921.91+043812.35,"release 20, 104406-60270",yes,20.11,2.39,1000,-120
+2,034,planted ring,33 angstroms 1110 km/s,,yes,34.24,1.56,1250,40
+2,035,ordinary star,,,no,1.53,0.83,200,120
+2,036,planted ring,20 angstroms 1000 km/s,,yes,19.49,1.16,1000,-80
+2,037,hit,WD J213352.72+242747.79,"release 20, 102476-60591",no,0.88,0.49,480,-160
+2,038,planted ring,12 angstroms 1260 km/s,,yes,12.69,1.22,1250,0
+2,039,listed ring,WD J085921.91+043812.35,BOSS-DR17,no,2.05,1.70,200,-120
+2,040,planted ring,11 angstroms 1360 km/s,,yes,12.80,1.39,1500,40
+2,041,planted ring,31 angstroms 630 km/s,,yes,31.38,0.29,640,40
+2,042,hit,WD J230752.92-000207.45,DESI-DR1,yes,31.66,2.89,1250,0
+2,043,ordinary star,,,no,1.90,3.60,2500,-120
+2,044,planted ring,37 angstroms 650 km/s,,yes,31.62,1.60,640,-40
+2,045,ordinary star,,,no,1.30,1.74,2500,-40
+2,046,hit,WD J000545.13+580538.24,"release 20, 015076-59207",can't tell,5.61,1.33,1000,-200
+2,047,ordinary star,,,no,-7.31,1.48,1800,200
+2,048,hit,WD J000545.13+580538.24,"release 20, 015078-59204",yes,2.74,0.29,200,120
+2,049,listed ring,WD J085921.91+043812.35,"release 20, 015261-59306",yes,16.48,1.54,1000,-40
+2,050,planted ring,31 angstroms 1260 km/s,,yes,27.55,1.85,1250,-40
+2,051,planted ring,31 angstroms 650 km/s,,yes,34.34,2.07,800,40
+2,052,listed ring,WD J084539.18+225728.25,"release 20, 101969-60003",yes,14.59,2.56,1250,120
+2,053,planted ring,33 angstroms 650 km/s,,yes,35.83,0.66,800,-40

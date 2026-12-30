@@ -1,0 +1,14 @@
+control class A 46 right 45 [('TOI-4010.03', 5.4147, 1.34830750211922)]
+control class B 0 right 0 []
+control class C 5 right 3 [('WASP-107 b', 5.7067, 5.7214875), ('HATS-31 b', 3.3672, 3.37796)]
+passing 94
+class A different 47 not listed anywhere we looked 33
+class A same as Gaia 35 not listed anywhere we looked 24
+class B different 1 not listed anywhere we looked 1
+class C different 10 not listed anywhere we looked 7
+class C same as Gaia 1 not listed anywhere we looked 1
+class A 82 of which Gaia period right 35
+  listed points in transit 0-9: 19 stars, Gaia period right 1
+  listed points in transit 10-12: 26 stars, Gaia period right 6
+  listed points in transit 13-98: 37 stars, Gaia period right 28
+entry star {'P': 8.999208283701364, 'T0': 2460873.1802831353, 'depth': 8050.788763636936, 'z': 47.04540058301894, 'n': 16, 'oe': -1.8106263361224941, 'ng': np.int64(3), 'ag': np.float64(10606.585397171784), 'p': 0.0} class A

@@ -1,0 +1,7 @@
+reddening 0 factor B 1.994
+reddening 0.03 factor B 1.888
+reddening 0.05 factor B 1.817
+reddening 0.08 factor B 1.711
+black body at 630 nm, 8000/9000/10000/12000 K [3.03 2.76 2.54 2.24]
+spectrum tilted by -5% over the band 1.715
+spectrum tilted by +5% over the band 1.992

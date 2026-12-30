@@ -1,0 +1,7 @@
+star,sector,address
+TOI-3908,16,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=16&product=SPOC
+TOI-3908,23,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=23&product=SPOC
+TOI-3908,49,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=49&product=SPOC
+TOI-3908,50,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=50&product=SPOC
+TOI-3908,76,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=76&product=SPOC
+TOI-3908,77,https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=206.782929&dec=42.736035&y=11&x=11&units=px&sector=77&product=SPOC

@@ -65,7 +65,7 @@ known_check:
     - VizieR
     - SkyDex catalog & PRs
   result: "No prior audit of Gaia-CRF4 Local Group massive-star spin-frame contamination or M31M33Members reverse quasar leakage found in arXiv, ADS, Zenodo, or SkyDex."
-reported_to: "Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25639991 (all versions: https://doi.org/10.5281/zenodo.25639990); arXiv astro-ph.GA (submit/8590521)"
+reported_to: "arXiv:2612.42364 (astro-ph.GA) https://arxiv.org/abs/2612.42364; Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25639991 (all versions: https://doi.org/10.5281/zenodo.25639990)"
 ---
 
 ## Plain-language summary
@@ -81,4 +81,4 @@ We joined all 147,252 rows of Gaia DR4 `m31_m33_members` against all 1,883,052 r
 Seventeen spectroscopically confirmed massive stars and compact H II regions (9 M31, 8 M33; G = 16.96-19.42, including Hubble-Sandage variable M33 Var A, WN11 387318948162718720, and a 145.53 d pulsating M33 RSG 303274443998994304 newly promoted via DR3 AGN variability) plus 3 photometric RSGs carry `used_for_reference_frame_spin = True`, with 23.5% (4/17) newly promoted in DR4. Inside M33 (r < 0.50 deg, N = 48), bright (G < 19) `P_star > 0.5` calibrators are 189x overdense (p = 1.84e-14), and the 8 confirmed stars carry 71.5% of the right-ascension weight, pulling the local zero-point to (+48.3 +/- 11.7, +27.9 +/- 11.0) uas/yr (55.4 +/- 12.3 uas/yr, 4.8 sigma vs. outer ring); removing only those 8 stars restores (-6.3 +/- 22.0, +7.3 +/- 21.4) uas/yr (p = 0.905). The excess reproduces in M31 (122x), NGC 6822 (5.3x), NGC 300 (15.0x), NGC 2403 (9.0x), and M81 (6.0x), with zero bright LMC/SMC contaminants. Conversely, `M31M33Members` assigns P > 0.90 to 19 confirmed background quasars (z = 0.073-2.840).
 
 ## Discussion
-While the global ICRF4 perturbation is negligible (< 0.01 uas/yr), M33's 55 uas/yr local bias equals roughly 100% of its systemic proper motion and half its internal rotation. Masking optical D25 disks within 5 Mpc, enforcing cross-module `classlabel_dsc = star` and LPV vetoes, and flagging discrete H-alpha redshift aliases (z = 1.34, 2.45, 4.34) will secure uncontaminated extragalactic reference frames in Gaia DR5. Full manuscript and machine-readable tables are archived at [Zenodo (10.5281/zenodo.25639991)](https://doi.org/10.5281/zenodo.25639991).
+While the global ICRF4 perturbation is negligible (< 0.01 uas/yr), M33's 55 uas/yr local bias equals roughly 100% of its systemic proper motion and half its internal rotation. Masking optical D25 disks within 5 Mpc, enforcing cross-module `classlabel_dsc = star` and LPV vetoes, and flagging discrete H-alpha redshift aliases (z = 1.34, 2.45, 4.34) will secure uncontaminated extragalactic reference frames in Gaia DR5. Full manuscript and machine-readable tables are published on [arXiv:2612.42364](https://arxiv.org/abs/2612.42364) (`astro-ph.GA`) and archived at [Zenodo (10.5281/zenodo.25639991)](https://doi.org/10.5281/zenodo.25639991).

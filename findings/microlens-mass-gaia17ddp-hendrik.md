@@ -1,14 +1,13 @@
 ---
 id: microlens-mass-gaia17ddp-hendrik
-name: 'Gaia17ddp: the 2017 microlensing event has a lens of about 3 to 5 solar masses, possibly a black hole'
-short_description: Light curve and measured shift on the sky point to a dark lens above two solar masses
-claim: Gaia17ddp (AT 2017isp) was alerted in December 2017 as a brightening star and was later classified as a likely microlensing event. The new Gaia DR4 positions show that the star also shifted on the sky in the way a lens predicts. Light curve and shift together give a lens of about 3 to 5 solar masses at roughly 1 kpc. A normal star that heavy would be far brighter than the light seen there. The lens is probably a black hole or a very heavy neutron star.
+name: 'Gaia17ddp: the 2017 microlensing event has a measured shift on the sky, lens mass ambiguous (1 or 4 solar masses)'
+short_description: The star shifted on the sky as a lens predicts; the lens has about 1.1 or 3.8 solar masses, depending on a second star
+claim: Gaia17ddp (AT 2017isp) was alerted in December 2017 as a brightening star and was later classified as a likely microlensing event. The new Gaia DR4 positions show that the star also shifted on the sky in the way a lens predicts. The lens mass is ambiguous. It is about 3.8 solar masses if the extra light in the image is not magnified by the lens, and about 1.1 solar masses if it is. Both fit equally well, so a black hole is not established.
 claim_type: new measurement of a known object
 status: candidate
 kind: microlensing-event
 uat:
 - Gravitational microlensing
-- Stellar mass black holes
 - Astrometry
 moving: false
 discoverer: Hendrik (@Ginandstocks)
@@ -19,6 +18,8 @@ images:
   cutouts:
   - src: findings/assets/microlens-mass-gaia17ddp-hendrik/field.webp
     label: The star in the box, Pan-STARRS color image, 79 arcsec wide
+  figure: findings/assets/microlens-mass-gaia17ddp-hendrik/mass_two_models.png
+  figure_caption: Lens mass under the two assumptions about the second star. The data do not prefer either one.
   cutout_label: The star in the box, Pan-STARRS color image, 79 arcsec wide
   crosshair: true
   fov_arcsec: 79
@@ -36,11 +37,11 @@ summary_rows:
   value: peak December 2017, three times brighter, Einstein time about 85 days
   dim: Gaia and ZTF fitted together
 - label: Shift on the sky
-  value: Einstein radius 3.4 to 5.5 mas
+  value: Einstein radius about 1.7 or 4.1 mas, depending on the model
   dim: chi2 197 without lens, 94 with lens, 120 transits
 - label: Lens mass
-  value: 3 to 5 solar masses
-  dim: 95 percent range 1.8 to 7.7 over both models of the extra light
+  value: about 1.1 or 3.8 solar masses
+  dim: 95 percent ranges 0.65 to 2.1 and 1.8 to 8.3; the data prefer neither
 viewer_data:
   export_pill: Gaia DR4 light curve
   plot:
@@ -322,6 +323,14 @@ reproduce:
     label: Gaia DR4 epoch astrometry per transit
   - path: findings/code/microlens-mass-gaia17ddp-hendrik/README.md
     label: What each file contains
+  - path: findings/code/microlens-mass-gaia17ddp-hendrik/fit_two_blend_models.py
+    label: Fit of both blend models (needs numpy and scipy, about two minutes)
+  - path: findings/code/microlens-mass-gaia17ddp-hendrik/photometry.csv
+    label: Input light curve for that fit, per-visit averages
+  - path: findings/code/microlens-mass-gaia17ddp-hendrik/astrometry.csv
+    label: Input positions for that fit, per-visit averages
+  - path: findings/code/microlens-mass-gaia17ddp-hendrik/result_gaia17ddp.json
+    label: Result of that fit
   repo: null
   data_inputs: Gaia DR4 epoch photometry from the public LSDB mirror, epoch astrometry from the ESA Gaia archive, ZTF light curves from IRSA for the joint fit.
 credit:
@@ -347,11 +356,25 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-In December 2017 an ordinary star in Cygnus became three times brighter for a few weeks. Something had passed almost exactly in front of it and focused its light by gravity. While this happened, the star seemed to shift on the sky by about half a thousandth of an arcsecond, first one way and then the other. Gaia recorded that for five years. The size of the shift gives the mass of the thing in front: about 3 to 5 Suns. A normal star that heavy would outshine everything there, so it is probably a black hole or a very heavy neutron star.
+In December 2017 an ordinary star in Cygnus became three times brighter for a few weeks. Something had passed almost exactly in front of it and focused its light by gravity. While this happened, the star seemed to shift on the sky by about half a thousandth of an arcsecond, first one way and then the other. Gaia recorded that for five years. The size of the shift gives the mass of the thing in front, but there is a catch: a second star sits almost at the same spot. If the lens did not magnify that star, the mass is about 3.8 Suns, which would point to a black hole. If the lens magnified it too, the mass is only about 1.1 Suns. Then the lens could be something ordinary and faint, such as a white dwarf. The data fit both equally well.
 
 ## Evidence
+**Current result (corrected 2026-12-29).** A new joint fit of light curve and positions was run for two assumptions about the second star:
+
+| | second star not lensed | second star lensed too |
+|---|---|---|
+| Lens mass, median (95 percent range), solar masses | 3.8 (1.8 to 8.3) | 1.14 (0.65 to 2.1) |
+| Probability of more than 3 solar masses | 73 percent | 0.5 percent |
+| Best log posterior | 27.5 | 28.2 |
+| Light curve chi2, 129 points | 90.4 | 90.0 |
+| Gain in chi2 from the shift, 123 positions | 40 | 42 |
+| Offset of the second star, mas | 3.5 ± 0.7 | 5.5 ± 1.0 |
+
+With the positional residuals in random order, 16 trial fits (made with the first model) gain at most 1.6 in chi2.
+
+**First analysis (superseded for the mass).** It did not consider that the second star could be magnified as well.
 - **Shift in the predicted pattern.** Direction and timing come from the light curve, only the size is free. The fit improves by about 90 to 100 in chi squared. The same pattern moved in time gains far less.
-- **Two separate analyses.** A second fit with different code gave 3 to 4 solar masses.
+- **Two separate analyses.** A second fit with different code gave 3 to 4 solar masses, under the same assumption.
 - **Extra light tested.** About 70 percent of the light does not come from the lensed star. If it sits at the lens, the mass drops to about 3 solar masses (95 percent range 1.8 to 4.6). If it does not, the mass is about 4.6 (2.8 to 7.7). A fixed offset between the two lights does not explain the shift.
 
 Output of the script, using Gaia alone:
@@ -369,15 +392,20 @@ Output of the script, using Gaia alone:
 -   gain in chi2 if the lens pattern is moved in time: -600 d 6, -300 d 9, +0 d 88, +300 d 11, +500 d 13, +900 d 9
 
 ## Limits
-- **The extra light is the main weakness.** If it is allowed its own free motion on the sky, the gain drops to about 12 in chi squared, and tests with shifted times reach 8.
+- **The second star decides the mass.** Whether it was magnified as well cannot be told from these data.
+- **The extra light also weakens the shift in the first analysis.** If it is allowed its own free motion on the sky, the gain drops to about 12 in chi squared, and tests with shifted times reach 8.
 - Gaia saw the peak in a single visit, so the light curve near maximum is thin.
-- Double lenses and double sources have not been tested.
+- A binary lens has not been tested.
 - The mass error depends mostly on the parallax from the light curve, which is known to about 20 percent.
 
 ## Confidence
 - **Microlensing event:** very high.
-- **Dark lens above two solar masses:** likely.
-- **Black hole rather than neutron star:** open.
+- **Shift on the sky caused by the lens:** likely.
+- **Dark lens above two solar masses:** open. It holds only if the second star was not lensed.
+- **Black hole:** not established.
 
 ## What would help
 A sharp image to separate the extra light, a spectrum of the blend, and a joint fit with other photometry from late 2017.
+
+## Corrections
+- 2026-12-29: the title and claim gave 3 to 5 solar masses and called the lens probably a black hole or a very heavy neutron star. That assumed the second star in the image was not magnified. A model in which it is magnified fits equally well and gives about 1.1 solar masses. Title, claim, summary and confidence were changed, and the new fit was added. The microlensing event and the measured shift stand.

@@ -1,7 +1,7 @@
 ---
 id: dso0113-outer-kuiper-belt-tno-2013-2015
 name: DSO0113
-short_description: 'Icy body that stays beyond the main Kuiper belt: never closer than 46 au, out to 60 au, tilted 23°'
+short_description: "Kuiper belt object that never comes closer than 46 au: 46 to 60 au, tilt 23°"
 claim: 'Candidate outer Kuiper belt object DSO0113: a 53.0 au, e 0.133, i 23.23°, H_V about 7.3 (roughly 100-230 km), measured in 17 single archival exposures on 5 nights, 2013-05-09 to 2015-04-19 (1.9 years, two seasons). No match to a known object. The unidentified MPC tracklets K202213, S020273 and K543854 appear to be the same object. Positions submitted to the MPC (2026-12-23T10:15:07.675_0000CReQ), not yet designated.'
 claim_type: link
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-22'
 viewer: solar-orbit
 coords:
@@ -93,11 +93,9 @@ reported_to: MPC, submission 2026-12-23T10:15:07.675_0000CReQ by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Most Kuiper belt objects circle the Sun between about 39 and 48 au, and many of those farther out come back in close to Neptune's territory. This one does neither. It keeps its distance: never closer than 46 au, never farther than about 60 au, on a gently oval path tilted 23 degrees from the plane of the planets. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun).
+A Kuiper belt object, probably 100 to 230 km across, that never comes closer to the Sun than 46 au. That is rare: of the known objects with an average distance of 48.5 to 60 au, only eleven stay beyond 44 au. It goes out to about 60 au, tilted 23°, and one lap takes about 386 years. It is about 48 au away now.
 
-A lap takes about 386 years. It was at its closest around 1979 and is now about 48 au away. It is a mid-sized body, probably 100 to 230 km across.
-
-Orbits like this are scarce. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, only eleven average 48.5 to 60 au from the Sun and never come within 44 au. Neptune hardly touches such bodies today, so how they got there is a real question.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Bodies past the edge of the main belt that never approach Neptune are a small group, and they test ideas about how the outer Solar System was shaped.
@@ -112,3 +110,4 @@ Seventeen exposures on five nights in 2013 and 2015 fit one orbit with a typical
 The tracks we started from (K202213, S020273 and K543854, March and May 2013) were reported to the MPC by someone else and appear to be the same object, so credit for the discovery may go to that observer. They are not repeated in our file. Whether its orbit is tied to Neptune's by a resonance has not been tested. The positions were uploaded to the MPC by F. Liao (2026-12-23T10:15:07.675_0000CReQ); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

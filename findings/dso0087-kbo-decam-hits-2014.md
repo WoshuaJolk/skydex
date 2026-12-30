@@ -1,7 +1,7 @@
 ---
 id: dso0087-kbo-decam-hits-2014
 name: DSO0087
-short_description: New Kuiper belt object, roughly 70-330 km, found in archival DECam images of 2014
+short_description: "Kuiper belt object 32 to 48 au from the Sun, seen for 4 days; orbit not yet known"
 claim: Candidate new trans-Neptunian object DSO0087 (H_V 6.5 to 8.3, 32 to 48 au (bound orbits)) measured in 18 single exposures on 5 nights, 2014-03-01 to 2014-03-05 (4 days); orbit open (4-day arc). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-19T10:24:54.615_0000CQvu), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
@@ -94,7 +94,9 @@ reported_to: MPC, submission 2026-12-19T10:24:54.615_0000CQvu by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the HiTS survey fields (programme 2014A-0608) we found one that matches no known object: a Kuiper belt object, probably 70 to 330 km across depending on its unknown reflectivity.
+A Kuiper belt object somewhere between 32 and 48 au from the Sun when it was seen in 2014, and probably 70 to 330 km across. We followed it for 4 days, too short to know how close to the Sun it comes or how long a lap takes. The orbit drawn here is a placeholder.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0087 was found this way and followed to other nights.
@@ -109,3 +111,4 @@ DSO0087: 18 positions on 5 nights, 2014-03-01 to 2014-03-05 (4 days), median g 2
 A five-night record of one apparition; the MPC may file it for later linking. Giorgi (2026) lists seven of these detections inside an unnamed five-year link (NSC0632); our image test of that link's other years shows it is false, and those years are not this object. The positions were uploaded to the MPC by F. Liao (2026-12-19T10:24:54.615_0000CQvu). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

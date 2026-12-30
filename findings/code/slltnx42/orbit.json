@@ -1,0 +1,45 @@
+{
+ "object": "SLLTNX42",
+ "frame": "barycentric, ICRF equatorial, au and au/day",
+ "epoch_mjd_utc": 59817.559722,
+ "state": [
+  12.80460190858068,
+  -26.908363110193115,
+  -10.96792795146497,
+  0.0033335199992160823,
+  0.0009074529353220062,
+  0.002009370894262011
+ ],
+ "a_au": 110.1766,
+ "a_formal_sigma": 0.15,
+ "a_adopted_sigma": 0.3,
+ "e": 0.7121,
+ "e_adopted_sigma": 0.001,
+ "i_deg": 21.85562,
+ "node_deg": 290.9025,
+ "peri_deg": 7.202,
+ "mean_anomaly_deg": 359.516,
+ "q_au": 31.72,
+ "chi2": 4.6,
+ "dof": 12,
+ "orbit_without_june_2021": {
+  "a_au": 109.64,
+  "a_formal_sigma": 1.11,
+  "e": 0.71,
+  "i_deg": 21.863,
+  "chi2": 3.2,
+  "dof": 10
+ },
+ "heliocentric_for_3d_view": {
+  "a": 112.60094,
+  "e": 0.718288,
+  "i": 21.83365,
+  "node": 290.91468,
+  "peri": 7.42507,
+  "M0": 359.5072,
+  "n": 0.000824881,
+  "epoch": 2459818.059722,
+  "label": "SLLTNX42",
+  "color": "#4f7391"
+ }
+}

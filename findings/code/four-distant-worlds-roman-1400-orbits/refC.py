@@ -1,0 +1,2 @@
+import sys; from finB import *
+i=sys.argv[1]; o=objB(i); p0,_=pickle.load(open(f'final_{i}.pkl','rb')); A=load(o,files(i))+load(o,sorted(glob.glob(f'hold/{i}_*.npz')),static=False); p,P,b=fit(o,A,p0); print(i,'score %.2f Roman chi2 %.1f / %d'%(b[1],b[2],2*len(o.t)-6),'bary',bary(o,p).round(4),'+-',np.array([bary(o,q) for q in P[::3]]).std(0).round(4)); pickle.dump((p,P),open(f'froz_{i}.pkl','wb'))

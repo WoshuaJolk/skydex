@@ -1,0 +1,10 @@
+source,radius_arcsec,matches_at_target,detail
+SkyDex (all 3258 findings & open PRs),300,0,Nearest finding 625.7 arcsec (10.43 arcmin) away (roman-j033105-strong-lens-candidate)
+DESI Legacy DR10 FITS (g/r/i/z),1.0,0,"g SNR=-0.03 (5sig=25.83), r SNR=-1.16 (5sig=25.57), i SNR=+1.16 (5sig=25.54), z SNR=+2.60 (5sig=24.20)"
+DES DR2 (II/371/des_dr2),8.0,0,0 sources within 8 arcsec; 0/52 DES DR2 sources within 19.6 arcsec vanished in Roman F062 (rules out high-PM WD)
+VISTA VHS DR5 (II/367/vhs_dr5),5.0,0,0 matches within 5 arcsec (nearest 8.6 arcsec W red galaxy)
+CatWISE2020 (II/365/catwise),8.0,0,0 matches within 8 arcsec (nearest J033123.41-525157.2 at 9.7 arcsec W)
+Gaia DR3 (I/355/gaiadr3),60.0,0,0 matches; brightest Gaia star within 5 arcmin is G=13.39 at 182.9 arcsec (rules out ghosts/spikes)
+NED,25.0,0,0 matches within 25 arcsec (nearest WISEA J033121.90-525217.3 at 28.5 arcsec)
+SIMBAD,30.0,0,0 matches within 30 arcsec
+4XMM-DR13 & eRASS1,30.0,0,0 X-ray counterparts within 30 arcsec

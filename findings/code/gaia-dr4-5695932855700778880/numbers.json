@@ -1,0 +1,238 @@
+{
+ "gaia_G_full": 16.588,
+ "gaia_scatter_quiet": 0.0048,
+ "jan_visits": [
+  40,
+  36
+ ],
+ "jan_loss_all": [
+  0.222,
+  0.536
+ ],
+ "jan_loss_clean": [
+  0.222,
+  0.481
+ ],
+ "jan_loss_median": 0.408,
+ "quiet_visits": [
+  103,
+  0.969,
+  1.105
+ ],
+ "level_1_Nov_2017": [
+  1.015
+ ],
+ "level_2_Dec_2017": [
+  0.734
+ ],
+ "level_25_Mar_2018": [
+  0.92,
+  0.925
+ ],
+ "level_22_Apr_2018": [
+  0.979
+ ],
+ "level_21_May_2018": [
+  0.986
+ ],
+ "level_2_Jul_2018": [
+  0.997
+ ],
+ "fast_pairs": [
+  16,
+  7
+ ],
+ "fast_pairs_quiet": [
+  28,
+  0,
+  0.027
+ ],
+ "fastest": [
+  0.54,
+  0.699,
+  1.78
+ ],
+ "fastest_sky_mapper": [
+  0.541,
+  0.699
+ ],
+ "ccd_scatter": 0.009,
+ "ccd_range_fastest": [
+  [
+   0.53,
+   0.556
+  ],
+  [
+   0.684,
+   0.719
+  ]
+ ],
+ "rigid_screen_km_s": [
+  20,
+  22,
+  25
+ ],
+ "bp_loss": 0.29,
+ "rp_loss": 0.27,
+ "neighbour_jan": [
+  32,
+  0.9996,
+  1.0058
+ ],
+ "same_angle": [
+  18,
+  0.974
+ ],
+ "sm_g": {
+  "jan2": 0.097,
+  "err": 0.013,
+  "seeing": 3.0,
+  "others": 10,
+  "lowest": 0.134,
+  "median": 0.152,
+  "highest": 0.187
+ },
+ "sm_neighbour_g": [
+  0.009,
+  5,
+  0.012
+ ],
+ "sm_r": {
+  "jan2": 0.102,
+  "err": 0.008,
+  "seeing": 2.2,
+  "others": 9,
+  "lowest": 0.146,
+  "median": 0.171,
+  "highest": 0.21
+ },
+ "sm_neighbour_r": [
+  0.003,
+  5,
+  0.011
+ ],
+ "sm_i": {
+  "jan2": 0.139,
+  "err": 0.008,
+  "seeing": 2.1,
+  "others": 15,
+  "lowest": 0.164,
+  "median": 0.188,
+  "highest": 0.206
+ },
+ "sm_neighbour_i": [
+  0.03,
+  5,
+  0.014
+ ],
+ "sm_z": {
+  "jan2": 0.142,
+  "err": 0.009,
+  "seeing": 2.2,
+  "others": 14,
+  "lowest": 0.192,
+  "median": 0.206,
+  "highest": 0.244
+ },
+ "sm_neighbour_z": [
+  0.023,
+  5,
+  0.011
+ ],
+ "sm_loss as fitted riz": [
+  0.305,
+  0.047
+ ],
+ "sm_loss as fitted griz": [
+  0.313,
+  0.044
+ ],
+ "sm_loss false light removed riz": [
+  0.328,
+  0.037
+ ],
+ "sm_loss false light removed griz": [
+  0.368,
+  0.036
+ ],
+ "asassn_dec_to_feb": {
+  "centred on the star": [
+   0.046,
+   0.008,
+   5.3,
+   55
+  ],
+  "centred on the neighbour": [
+   0.036,
+   0.009,
+   3.8,
+   55
+  ]
+ },
+ "asassn_comp_dec_to_feb": [
+  10,
+  -0.012,
+  0.008
+ ],
+ "asassn_dec_to_mar": {
+  "centred on the star": [
+   0.038,
+   0.008,
+   4.6,
+   95
+  ],
+  "centred on the neighbour": [
+   0.021,
+   0.007,
+   2.7,
+   93
+  ]
+ },
+ "asassn_comp_dec_to_mar": [
+  10,
+  -0.011,
+  0.012
+ ],
+ "asassn_apr_may": {
+  "centred on the star": [
+   0.006,
+   0.012,
+   1.0,
+   30
+  ],
+  "centred on the neighbour": [
+   -0.004,
+   0.012,
+   0.1,
+   28
+  ]
+ },
+ "asassn_comp_apr_may": [
+  10,
+  -0.021,
+  0.012
+ ],
+ "blend_loss_expected": [
+  0.043,
+  0.057
+ ],
+ "asassn_cameras": {
+  "bg": 0.051,
+  "bh": 0.041
+ },
+ "asassn_90day_star": [
+  0.047,
+  0.017
+ ],
+ "asassn_90day_comp": 0.032,
+ "asassn_gap": [
+  [
+   58121,
+   58157
+  ],
+  [
+   58263,
+   58368
+  ]
+ ]
+}

@@ -1,0 +1,4 @@
+star,file,date,light,signal_to_noise_6700,lithium_6708_mA,photon_error,same_window_elsewhere_median,same_window_quartiles,limit_light_noise_only_mA,limit_empty_windows_median_off_mA,limit_empty_windows_mA,halpha_within_3A,halpha_error,calcium_6718_mA,speed_km_s,used,second_agent
+1227155036451758208,3107545i,2025-01-20,dark,37,14,5,11,3 to 22,28,48,59,0.57,0.02,297,2,yes,13 +- 4; made-up 50 gives 58; speed 0.9 km/s
+4404112795931977984,3107546i,2025-01-20,dark,33,29,5,11,3 to 21,43,57,68,0.50,0.02,273,-10,yes,20 +- 4; speed -10.7 km/s
+4404112795931977984,3107103i,2025-01-17,dawn,17,40,9,18,10 to 36,68,89,106,0.89,0.03,196,-10,no,

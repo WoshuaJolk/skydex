@@ -1,0 +1,12 @@
+template t1 knots 12 km/s: K 24.0
+template t1 knots 16 km/s: K 24.1
+template t1 knots 20 km/s: K 23.8
+template t1 knots 25 km/s: K 23.9
+template t1 knots 30 km/s: K 23.6
+template t1 knots 40 km/s: K 23.7
+template t2 knots 12 km/s: K 24.4
+template t2 knots 16 km/s: K 24.1
+template t2 knots 20 km/s: K 24.0
+template t2 knots 25 km/s: K 24.3
+template t2 knots 30 km/s: K 24.3
+template t2 knots 40 km/s: K 23.9

@@ -1,0 +1,474 @@
+{
+ "training": {
+  "groups": 45,
+  "stars": 117208,
+  "k (R + R0)": {
+   "constants": [
+    "4.292 +- 0.135",
+    "5.168 +- 0.286"
+   ],
+   "chi2": 141.3,
+   "rms_dex": 0.048
+  },
+  "floor k R0 in au": "0.1032 +- 0.0032",
+  "k R (tides alone, fixed a/R)": {
+   "constants": [
+    "10.064 +- 0.899"
+   ],
+   "chi2": 5414.5,
+   "rms_dex": 0.241
+  },
+  "A R^b": {
+   "constants": [
+    "20.375 +- 1.040",
+    "0.591 +- 0.023"
+   ],
+   "chi2": 661.4,
+   "rms_dex": 0.099
+  },
+  "fixed separation": {
+   "constants": [
+    "56.541 +- 7.070"
+   ],
+   "chi2": 10614.8,
+   "rms_dex": 0.378
+  },
+  "fixed period": {
+   "constants": [
+    "35.893 +- 6.889"
+   ],
+   "chi2": 11115.9,
+   "rms_dex": 0.39
+  },
+  "k (R^c + R0)": {
+   "constants": [
+    "3.909 +- 0.605",
+    "5.845 +- 1.196",
+    "1.026 +- 0.041"
+   ],
+   "chi2": 140.0,
+   "rms_dex": 0.047
+  },
+  "quadratic in log R": {
+   "constants": [
+    "3.279 +- 0.030",
+    "0.137 +- 0.036",
+    "0.108 +- 0.008"
+   ],
+   "chi2": 128.1,
+   "rms_dex": 0.046
+  },
+  "median departure in dex": {
+   "below 5000 K": 0.008,
+   "5000-6500 K": -0.003,
+   "above 6500 K": 0.003,
+   "mass below 1.1": -0.003,
+   "mass above 1.5": 0.001
+  },
+  "left out: red clump and M > 1.5 giants, step / law": [
+   0.92,
+   1.28,
+   7.96
+  ]
+ },
+ "Gaia, stars left out": {
+  "stars": 7460,
+  "k (R + R0)": {
+   "median_ratio": 1.06,
+   "rms_dex": 0.042,
+   "auc": 0.715,
+   "auc_minus_law": "+0.000 +- 0.000"
+  },
+  "k R (tides alone, fixed a/R)": {
+   "median_ratio": 0.57,
+   "rms_dex": 0.253,
+   "auc": 0.694,
+   "auc_minus_law": "-0.021 +- 0.003"
+  },
+  "A R^b": {
+   "median_ratio": 1.04,
+   "rms_dex": 0.08,
+   "auc": 0.712,
+   "auc_minus_law": "-0.003 +- 0.001"
+  },
+  "fixed separation": {
+   "median_ratio": 2.5,
+   "rms_dex": 0.479,
+   "auc": 0.656,
+   "auc_minus_law": "-0.059 +- 0.006"
+  },
+  "fixed period": {
+   "median_ratio": 2.47,
+   "rms_dex": 0.48,
+   "auc": 0.654,
+   "auc_minus_law": "-0.061 +- 0.006"
+  },
+  "refitted k, R0": [
+   "4.27 +- 0.26",
+   "5.72 +- 1.06"
+  ],
+  "dwarfs only, auc": {
+   "stars": 367,
+   "law": 0.872,
+   "bashi_2023": 0.855,
+   "fixed_period": 0.872
+  }
+ },
+ "APOGEE": {
+  "stars": 1419,
+  "k (R + R0)": {
+   "median_ratio": 1.09,
+   "rms_dex": 0.082,
+   "auc": 0.803,
+   "auc_minus_law": "+0.000 +- 0.000"
+  },
+  "k R (tides alone, fixed a/R)": {
+   "median_ratio": 2.21,
+   "rms_dex": 0.356,
+   "auc": 0.769,
+   "auc_minus_law": "-0.034 +- 0.007"
+  },
+  "A R^b": {
+   "median_ratio": 1.25,
+   "rms_dex": 0.11,
+   "auc": 0.802,
+   "auc_minus_law": "-0.002 +- 0.003"
+  },
+  "fixed separation": {
+   "median_ratio": 0.54,
+   "rms_dex": 0.269,
+   "auc": 0.783,
+   "auc_minus_law": "-0.019 +- 0.004"
+  },
+  "fixed period": {
+   "median_ratio": 0.57,
+   "rms_dex": 0.238,
+   "auc": 0.79,
+   "auc_minus_law": "-0.014 +- 0.004"
+  },
+  "refitted k, R0": [
+   "7.64 +- 1.21",
+   "2.59 +- 0.66"
+  ],
+  "dwarfs only, auc": {
+   "stars": 986,
+   "law": 0.805,
+   "bashi_2023": 0.793,
+   "fixed_period": 0.804
+  }
+ },
+ "SB9": {
+  "stars": 474,
+  "k (R + R0)": {
+   "median_ratio": 0.95,
+   "rms_dex": 0.132,
+   "auc": 0.648,
+   "auc_minus_law": "+0.000 +- 0.000"
+  },
+  "k R (tides alone, fixed a/R)": {
+   "median_ratio": 2.0,
+   "rms_dex": 0.288,
+   "auc": 0.649,
+   "auc_minus_law": "+0.003 +- 0.012"
+  },
+  "A R^b": {
+   "median_ratio": 1.14,
+   "rms_dex": 0.167,
+   "auc": 0.651,
+   "auc_minus_law": "+0.003 +- 0.004"
+  },
+  "fixed separation": {
+   "median_ratio": 0.47,
+   "rms_dex": 0.419,
+   "auc": 0.624,
+   "auc_minus_law": "-0.025 +- 0.016"
+  },
+  "fixed period": {
+   "median_ratio": 0.48,
+   "rms_dex": 0.414,
+   "auc": 0.627,
+   "auc_minus_law": "-0.021 +- 0.016"
+  },
+  "refitted k, R0": [
+   "4.64 +- 2.02",
+   "4.36 +- 2.88"
+  ],
+  "dwarfs only, auc": {
+   "stars": 308,
+   "law": 0.659,
+   "bashi_2023": 0.641,
+   "fixed_period": 0.66
+  }
+ },
+ "Gaia, eclipsing": {
+  "stars": 782,
+  "k (R + R0)": {
+   "median_ratio": 0.7,
+   "rms_dex": 0.173,
+   "auc": 0.666,
+   "auc_minus_law": "+0.000 +- 0.000"
+  },
+  "k R (tides alone, fixed a/R)": {
+   "median_ratio": 0.82,
+   "rms_dex": 0.185,
+   "auc": 0.63,
+   "auc_minus_law": "-0.036 +- 0.013"
+  },
+  "A R^b": {
+   "median_ratio": 0.63,
+   "rms_dex": 0.222,
+   "auc": 0.656,
+   "auc_minus_law": "-0.011 +- 0.006"
+  },
+  "fixed separation": {
+   "median_ratio": 0.43,
+   "rms_dex": 0.364,
+   "auc": 0.656,
+   "auc_minus_law": "-0.011 +- 0.014"
+  },
+  "fixed period": {
+   "median_ratio": 0.38,
+   "rms_dex": 0.417,
+   "auc": 0.656,
+   "auc_minus_law": "-0.011 +- 0.011"
+  },
+  "refitted k, R0": [
+   "0.31 +- 1.28",
+   "74.21 +- 316.01"
+  ],
+  "dwarfs only, auc": {
+   "stars": 382,
+   "law": 0.649,
+   "bashi_2023": 0.609,
+   "fixed_period": 0.638
+  }
+ },
+ "Gaia, astrometric giants": {
+  "stars": 1276,
+  "k (R + R0)": {
+   "median_ratio": 1.08,
+   "rms_dex": 0.223,
+   "auc": 0.522,
+   "auc_minus_law": "+0.000 +- 0.000"
+  },
+  "k R (tides alone, fixed a/R)": {
+   "median_ratio": 0.59,
+   "rms_dex": 0.255,
+   "auc": 0.524,
+   "auc_minus_law": "+0.002 +- 0.001"
+  },
+  "A R^b": {
+   "median_ratio": 1.15,
+   "rms_dex": 0.237,
+   "auc": 0.516,
+   "auc_minus_law": "-0.006 +- 0.003"
+  },
+  "fixed separation": {
+   "median_ratio": 4.27,
+   "rms_dex": 0.655,
+   "auc": 0.498,
+   "auc_minus_law": "-0.024 +- 0.017"
+  },
+  "fixed period": {
+   "median_ratio": 4.53,
+   "rms_dex": 0.675,
+   "auc": 0.492,
+   "auc_minus_law": "-0.030 +- 0.018"
+  },
+  "refitted k, R0": [
+   "4.75 +- 2.85",
+   "12.37 +- 27.21"
+  ]
+ },
+ "controls": {
+  "real orbits": {
+   "k": 4.72,
+   "R0": 4.55,
+   "steps": [
+    23.8,
+    27.6,
+    29.6,
+    27.6,
+    31.9,
+    36.9,
+    34.3,
+    53.0,
+    49.3,
+    109.6,
+    126.7,
+    146.5,
+    182.1,
+    435.4,
+    503.4
+   ]
+  },
+  "planted: k (R + R0)": {
+   "k": 4.91,
+   "R0": 5.17,
+   "steps": [
+    29.6,
+    31.9,
+    29.6,
+    34.3,
+    36.9,
+    34.3,
+    45.8,
+    49.3,
+    61.3,
+    136.2,
+    136.2,
+    169.4,
+    226.5,
+    350.2,
+    468.2
+   ]
+  },
+  "planted: k R (tides alone, fixed a/R)": {
+   "k": 9.85,
+   "R0": 0.19,
+   "steps": [
+    10.0,
+    10.0,
+    14.3,
+    19.2,
+    23.8,
+    31.9,
+    39.6,
+    57.0,
+    76.2,
+    210.6,
+    243.5,
+    325.6,
+    468.2,
+    673.1,
+    503.4
+   ]
+  },
+  "planted: A R^b": {
+   "k": 4.51,
+   "R0": 5.46,
+   "steps": [
+    20.6,
+    23.8,
+    25.6,
+    31.9,
+    39.6,
+    42.6,
+    45.8,
+    61.3,
+    88.1,
+    126.7,
+    146.5,
+    169.4,
+    195.9,
+    261.9,
+    302.8
+   ]
+  },
+  "planted: fixed separation": {
+   "k": 3.58,
+   "R0": 16.33,
+   "steps": [
+    65.9,
+    61.3,
+    61.3,
+    61.3,
+    70.9,
+    65.9,
+    76.2,
+    65.9,
+    65.9,
+    70.9,
+    723.8,
+    146.5,
+    169.4,
+    376.5,
+    210.6
+   ]
+  },
+  "planted: fixed period": {
+   "k": 3.07,
+   "R0": 17.85,
+   "steps": [
+    61.3,
+    61.3,
+    61.3,
+    57.0,
+    65.9,
+    65.9,
+    70.9,
+    65.9,
+    65.9,
+    65.9,
+    61.3,
+    673.1,
+    94.7,
+    626.0,
+    195.9
+   ]
+  },
+  "radii shuffled": {
+   "k": 0.03,
+   "R0": 954.63,
+   "steps": [
+    29.6,
+    23.8,
+    23.8,
+    23.8,
+    25.6,
+    34.3,
+    27.6,
+    25.6,
+    27.6,
+    23.8,
+    29.6,
+    22.2,
+    25.6,
+    34.3,
+    27.6
+   ]
+  },
+  "random half 1": {
+   "k": 4.76,
+   "R0": 4.23,
+   "steps": [
+    23.8,
+    27.6,
+    29.6,
+    27.6,
+    25.6,
+    31.9,
+    31.9,
+    57.0,
+    49.3,
+    109.6,
+    117.8,
+    157.5,
+    195.9,
+    404.9,
+    503.4
+   ]
+  },
+  "random half 2": {
+   "k": 4.47,
+   "R0": 4.95,
+   "steps": [
+    23.8,
+    25.6,
+    27.6,
+    25.6,
+    36.9,
+    39.6,
+    42.6,
+    49.3,
+    45.8,
+    109.6,
+    126.7,
+    136.2,
+    169.4,
+    376.5,
+    503.4
+   ]
+  }
+ }
+}

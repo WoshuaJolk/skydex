@@ -1,0 +1,13 @@
+all nights g plain real 0.20 | shuffled n=300 16/50/84 [-1.71 -1.18 -0.13] share>=real 0.110 | planted [-0.68  2.12  6.88] share<=real 0.307
+all nights g shape real 2.39 | shuffled n=300 16/50/84 [-1.78 -1.24 -0.28] share>=real 0.013 | planted [-0.65  2.38  7.57] share<=real 0.503
+all nights h plain real 0.08 | shuffled n=450 16/50/84 [-1.95 -1.43 -0.4 ] share>=real 0.098 | planted [-0.88  2.55  7.19] share<=real 0.260
+all nights h shape real 2.38 | shuffled n=450 16/50/84 [-2.02 -1.54 -0.42] share>=real 0.007 | planted [-0.89  3.15  7.78] share<=real 0.440
+without 2003 h plain real 0.11 | shuffled n=390 16/50/84 [-2.04 -1.54 -0.46] share>=real 0.097 | planted [-0.85  2.79  7.28] share<=real 0.259
+without 2003 h shape real 0.90 | shuffled n=390 16/50/84 [-2.2  -1.64 -0.42] share>=real 0.049 | planted [-0.78  3.53  8.45] share<=real 0.292
+correction none real 0.08 share of shuffles >= 0.072
+correction bis real 2.60 share of shuffles >= 0.003
+correction fwhm real -0.03 share of shuffles >= 0.095
+correction contrast real 0.17 share of shuffles >= 0.077
+correction halpha real 0.13 share of shuffles >= 0.072
+correction rhk real 0.16 share of shuffles >= 0.085
+best of six as good as the real best: 0.0077 of 390

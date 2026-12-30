@@ -1,0 +1,9 @@
+ASAS-SN at the TESS eclipse times: {'g': '0.5+-0.9 % (44 points, mag 15.56)'}
+  45 other phases: scatter {'g': '0.9 %, max 1.5 %'}
+  0.55 Msun, TESS depth read as I band: 4156 K (4019-4282); then expected g 1.1 %, V 1.1 %, NUV 29.3 (GALEX 22.3+-0.4)
+  0.55 Msun, TESS depth read as Gaia RP: 4371 K (4240-4490); then expected g 1.4 %, V 1.4 %, NUV 28.5 (GALEX 22.3+-0.4)
+  0.60 Msun, TESS depth read as I band: 4304 K (4167-4431); then expected g 1.2 %, V 1.2 %, NUV 28.9 (GALEX 22.3+-0.4)
+  0.60 Msun, TESS depth read as Gaia RP: 4514 K (4383-4626); then expected g 1.5 %, V 1.5 %, NUV 28.0 (GALEX 22.3+-0.4)
+white dwarf radius from its transit: 0.0141 (0.0129-0.0152) solar radii; 0.57 solar masses predict 0.0131; silhouette 1759 ppm, lensing returns 447 ppm
+longest eclipse 43.6 min, seen 34.4+-0.5; tilt 87.7 (radius 4% smaller/larger: 88.0 / 87.5)
+{'P': 1.4834019807986045, 'eP': 1.7317845e-05, 'e': 0.043507028629441245, 'Tfront': np.float64(935.7849396046224), 'Tbehind': np.float64(936.5307915846593), 'M': np.float64(0.31863322709823194), 'R': np.float64(0.33646268418790504), 'd': 55.66688933422401, 'K': 114.86740673126818, 'm2': np.float64(0.5668294664649086), 'a': np.float64(5.25615581340139), 'D': np.float64(0.03024647041523362)}

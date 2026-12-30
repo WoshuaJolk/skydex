@@ -1,0 +1,11 @@
+pts [[1691.7064757965675, 2.340454339981079, 0.19282549619674683, 1], [1691.8826433657953, 2.1969470977783203, 0.20808134973049164, 1]]
+HIP 15255 n 21 span d 1919 slope -90+-49 m/s/yr median err 338 m/s
+HIP 14614 n 48 span d 1955 slope -13+-20 m/s/yr median err 198 m/s
+HIP 4801 n 38 span d 1812 slope 31+-19 m/s/yr median err 153 m/s
+HIP 113161 n 49 span d 1879 slope 17+-111 m/s/yr median err 821 m/s
+TOI-1416 n 40 span d 1902 slope -38+-45 m/s/yr median err 425 m/s
+HD 31560 CORALIE n 16 scatter 11.3 range 39 m/s expected K 6552 m/s; largest K+3sigma allowed 32
+HD 9540 CORALIE n 16 scatter 20.3 range 84 m/s expected K 7215 m/s; largest K+3sigma allowed 101
+HIP 15255 Gaia minus long-term motion [ 1.632 -0.88 ] +- [0.033 0.035] direction 118 deg; Gaia curve direction 124 deg
+HIP 113161 Gaia minus long-term motion [-0.413 -0.103] +- [0.089 0.066] direction 256 deg; Gaia curve direction 238 deg
+HIP 4801 Gaia minus long-term motion [-0.115 -0.075] +- [0.044 0.036] direction 237 deg; Gaia curve direction 344 deg

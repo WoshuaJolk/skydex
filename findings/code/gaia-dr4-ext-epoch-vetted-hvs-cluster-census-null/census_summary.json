@@ -1,0 +1,64 @@
+{
+  "gaia_dr4_rvs_total": 84325724,
+  "gaia_dr4_clean_6d_poe4": 59624428,
+  "gaia_dr4_clean_6d_faint_g155": 22497040,
+  "gaia_dr4_highvel_clean_6d": 3196,
+  "external_highrv_harvest_total": 19009,
+  "external_gaia_dr4_matched": 13357,
+  "external_novel_clean_6d": 4440,
+  "prior_art_excluded_unique_gaia_ids": 1981,
+  "globular_clusters_6d": 165,
+  "open_clusters_6d": 3387,
+  "potentials": [
+    "MWPotential2014",
+    "McMillan2017",
+    "Irrgang2013_I",
+    "Moving_LMC"
+  ],
+  "symmetric_past_vs_future": {
+    "n_valid6d": 3196,
+    "sgra_lt1kpc_past": 458,
+    "sgra_lt1kpc_fut": 441,
+    "sgra_lt1kpc_unbound_past": 0,
+    "sgra_lt1kpc_unbound_fut": 1,
+    "lmc_lt5kpc_past": 2,
+    "lmc_lt5kpc_fut": 0,
+    "gc_lt3rt_past_outside": 260,
+    "gc_lt3rt_fut_outside": 236,
+    "oc_lt3rt_past_outside": 645,
+    "oc_lt3rt_fut_outside": 684
+  },
+  "gaia_rvs_finalists_vetted": 33,
+  "gaia_rvs_vetoed_raw_epoch_spec": 25,
+  "gaia_rvs_pass_raw_then_redteam_rejected_or_open": 8,
+  "external_leads_deep_vetted": 13,
+  "confirmed_new_discoveries": 0,
+  "open_followup_leads": [
+    {
+      "source_id": 1156797184311417856,
+      "target": "NGC_5904 (M5)",
+      "G": 15.01,
+      "rv_ext": 378.0,
+      "rv_gaia": 387.4,
+      "feh_ext": -1.34,
+      "t_myr": 3.5,
+      "P_gc_3rt_corr": 0.366,
+      "P_gc_3rt_raw": 0.006,
+      "P_gc_1rt": 0.0,
+      "v_over_vesc_mcm17": 0.816
+    },
+    {
+      "source_id": 6667180198617444992,
+      "target": "Bound halo lead",
+      "G": 13.97,
+      "rv_gaia": 99.7,
+      "v_gc_corr": 583.8,
+      "v_esc_mcm17": 589.0,
+      "P_unb_mcm17": 0.497,
+      "d_plx_corr_kpc": 9.28,
+      "d_bj_rpgeo_kpc": 5.62
+    }
+  ],
+  "n95_poisson_raw": 2.9957,
+  "sha256_finalists_csv": "a7e87025c2a58b17bdf9a90c4ec950e717126898766d0cd5dfd2781e85551600"
+}

@@ -1,0 +1,21 @@
+137 exposures, used 103 on 93 nights; spread star minus lamp 22.8, std 22.2
+correlation with Earth motion 0.38 slope 0.64 m/s per km/s
+same-night scatter 7.0 m/s from 7 nights
+  about BTJD 1337: 12 exposures, mean 19.7, std 11.5
+  about BTJD 1468: 1 exposures, mean 0.3, std 0.0
+  about BTJD 1535: 10 exposures, mean -30.5, std 21.1
+  about BTJD 1571: 7 exposures, mean -22.2, std 19.4
+  about BTJD 1662: 8 exposures, mean 7.4, std 23.5
+  about BTJD 1716: 7 exposures, mean -8.8, std 11.8
+  about BTJD 1789: 15 exposures, mean 9.1, std 11.6
+  about BTJD 1806: 5 exposures, mean -11.4, std 13.7
+  about BTJD 1876: 3 exposures, mean 22.8, std 15.6
+  about BTJD 1928: 1 exposures, mean -28.1, std 0.0
+  about BTJD 2205: 4 exposures, mean -8.6, std 8.6
+  about BTJD 2253: 9 exposures, mean -3.4, std 7.6
+  about BTJD 2439: 2 exposures, mean -32.8, std 0.5
+  about BTJD 2500: 4 exposures, mean -3.6, std 8.9
+  about BTJD 2541: 2 exposures, mean 16.8, std 0.1
+  about BTJD 2586: 1 exposures, mean -10.2, std 0.0
+  about BTJD 2650: 5 exposures, mean -7.3, std 20.4
+  about BTJD 2785: 7 exposures, mean 11.9, std 20.7

@@ -65,6 +65,14 @@ try:
 except ImportError:
     SSL_CTX = ssl.create_default_context()
 
+try:
+    import chart
+except ImportError:
+    try:
+        from scripts import chart
+    except ImportError:
+        chart = None
+
 REPO_ROOT = pathlib.Path(os.environ.get("SKYDEX_REPO_ROOT") or pathlib.Path(__file__).resolve().parent.parent).resolve()
 FINDINGS_DIR = REPO_ROOT / "findings"
 
@@ -198,6 +206,60 @@ def check_solar_orbit(data: dict[str, Any]) -> list[str]:
                 errors.append(f"invalid dots[{idx}] (expected [ra, dec, optional distance] or x/y/z)")
                 break
     return errors
+
+
+def check_map(data: Any, x: str, y: str) -> list[str]:
+    """The map draws nothing for a point or area with other field names, so say so here."""
+    number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)  # noqa: E731
+    if not isinstance(data, dict):
+        return ["must hold `points` or `footprints`"]
+    errs = []
+    for field, keys in (("points", (y, x)), ("footprints", (f"{y}_min", f"{y}_max", f"{x}_min", f"{x}_max"))):
+        rows = data.get(field) or []
+        if not isinstance(rows, list) or not all(isinstance(r, dict) and all(number(r.get(k)) for k in keys) for r in rows):
+            errs.append(f"every item in `{field}` needs numbers for `{'`, `'.join(keys)}`, spelled that way")
+    if not errs and not any(data.get(k) for k in ("points", "footprints", "polygons", "country")):
+        errs.append("needs at least one of `points` or `footprints`")
+    return errs
+
+
+# Charts in entries checked before this date may still have their points typed in by hand.
+CHARTS_NEED_A_FILE_FROM = "2027-01-01"
+
+
+def check_chart_source(meta: dict[str, Any], plot: dict[str, Any], hidden: bool = False) -> tuple[list[str], str]:
+    """Rebuild a chart from its attached CSV and compare every point."""
+    made = plot.get("made_from")
+    followup = bool(meta.get("parent"))
+    checked = meta.get("date") if followup else (meta.get("known_check") or {}).get("date") if isinstance(meta.get("known_check"), dict) else None
+    if made is None and not hidden and str(checked or "") >= CHARTS_NEED_A_FILE_FROM and ISO_DATE_RE.match(str(checked)):
+        return ["the chart has no data file. Put its numbers in a CSV and run `scripts/chart.py`, which attaches the file for you"], ""
+    if made is None:
+        return [], "not linked to an attached file, so its numbers were not checked (use `scripts/chart.py`)"
+    file = made.get("file") if isinstance(made, dict) else None
+    home = f"findings/followups/{meta.get('parent')}/code/{meta.get('id')}/" if followup else f"findings/code/{meta.get('id')}/"
+    if not isinstance(file, str) or not file.startswith(home) or ".." in file or not file.endswith(".csv"):
+        return [f"`plot.made_from.file` must be a CSV in `{home}`"], ""
+    files = (meta.get("reproduce") or {}).get("files") if isinstance(meta.get("reproduce"), dict) else None
+    if file not in [f.get("path") if isinstance(f, dict) else f for f in files or []]:
+        return [f"list `{file}` under `reproduce.files`, so readers can download the numbers in the chart"], ""
+    path = REPO_ROOT / file
+    if path.is_symlink() or not path.is_file():
+        return [f"the chart's file `{file}` is missing"], ""
+    if chart is None:
+        return [], "numbers not checked (chart.py is not available)"
+    if path.stat().st_size > 2_000_000:
+        return [f"`{file}` is over 2 MB. Attach only the numbers in the chart"], ""
+    try:
+        want = chart.rebuild(made, path)
+    except SystemExit as exc:
+        return [f"the chart cannot be rebuilt from `{file}`: {exc}"], ""
+    except Exception as exc:  # noqa: BLE001 - anything wrong in the file is the author's to fix
+        return [f"the chart cannot be rebuilt from `{file}` ({type(exc).__name__})"], ""
+    have = [s.get("points") for s in plot.get("series") or [] if isinstance(s, dict)]
+    if have != want:
+        return [f"the chart does not match `{file}`. Run `scripts/chart.py` again, and do not edit the points by hand"], ""
+    return [], f"every point matches `{file}`"
 
 
 def check_plot_series(series: list[Any], rel: str, prefix: str) -> list[str]:
@@ -1174,6 +1236,7 @@ def main() -> int:
                     )
                 else:
                     hard_errors.extend(check_plot_series(series, rel, "plot"))
+                    hard_errors.extend(f"`{rel}`: {problem}" for problem in check_chart_source(meta, fup_plot)[0])
                     n_pts = sum(len(s.get("points", [])) for s in series if isinstance(s, dict) and isinstance(s.get("points"), list))
                     fup_visual_bits.append(f"plot ({len(series)} series, {n_pts} pts)")
             if fup_img_refs:
@@ -1389,6 +1452,10 @@ def main() -> int:
                     fields = [k for k in ("el", "orbits", "orbits_file", "dots") if vdata.get(k) is not None]
                     viewer_check = ("Viewer schema", "FAIL" if problems else "CLEAR",
                                     "solar-orbit: " + ", ".join(problems or fields))
+                elif viewer == "sky-map":
+                    problems = check_map(vdata.get("sky_map") or meta.get("sky_map"), "ra", "dec")
+                    hard_errors.extend(f"`{rel}`: sky_map: {problem}" for problem in problems)
+                    viewer_check = ("Viewer schema", "FAIL" if problems else "CLEAR", problems[0] if problems else "`viewer: sky-map` validated")
                 elif viewer in ("data-plot", "graph"):
                     plot_obj = vdata.get("plot") or meta.get("plot")
                     series = plot_obj.get("series") if isinstance(plot_obj, dict) else None
@@ -1407,6 +1474,12 @@ def main() -> int:
                         else:
                             n_pts = sum(len(s.get("points", [])) for s in series if isinstance(s, dict) and isinstance(s.get("points"), list))
                             viewer_check = ("Viewer schema", "CLEAR", f"`viewer: {viewer}` ({len(series)} series, {n_pts} real points)")
+                            problems, note = check_chart_source(meta, plot_obj)
+                            if problems:
+                                hard_errors.extend(f"`{rel}`: {problem}" for problem in problems)
+                                viewer_check = ("Viewer schema", "FAIL", problems[0])
+                            elif note:
+                                viewer_check = (*viewer_check[:2], f"{viewer_check[2]}, {note}")
                 else:
                     viewer_check = ("Viewer schema", "CLEAR", f"`viewer: {viewer}` validated for `skydex.org/{meta.get('id')}`")
 

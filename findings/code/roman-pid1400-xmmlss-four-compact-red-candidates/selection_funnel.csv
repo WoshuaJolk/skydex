@@ -1,0 +1,84 @@
+ra_deg,dec_deg,f146_ab,f213_ab,f146_minus_f213,xmmi12_ch1_minus_ch2,dd_g_snr,dd_r_snr,dd_i_snr,dd_ch1_minus_ch2,funnel_step,outcome
+36.412405,-5.20893,24.983,23.209,1.77,,7.1,30.0,16.0,0.24,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.464332,-5.153313,25.712,23.826,1.89,,4.5,6.3,2.3,-0.44,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.845121,-4.418382,25.235,23.486,1.75,-0.19,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.19 < +0.15
+36.429978,-4.410637,25.115,23.753,1.36,,0.7,1.7,,0.05,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.798384,-5.252605,23.2,21.444,1.76,0.6,,2.3,3.2,0.54,Cut4_5XMM_detected,5XMM J021911.4-051508 + Ma+2026 z=2.685
+34.86301,-4.386749,25.481,23.97,1.51,-0.12,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.12 < +0.15
+34.899193,-4.912541,25.613,23.926,1.69,-0.22,1.0,12.9,27.9,-0.29,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.22 < +0.15
+36.348783,-5.396541,26.103,24.192,1.91,0.31,,,,,Cut5_stacked_PSF_WCS,"REJ-2: F213 z_pooled=-2.72sigma (local -3.63sigma), Gaia WCS unverified"
+35.038972,-4.77959,25.275,23.843,1.43,,9.6,19.5,21.3,0.47,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.96025,-5.319166,26.018,24.28,1.74,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.047699,-4.112189,25.88,24.357,1.52,-0.39,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.39 < +0.15
+35.125067,-4.714287,25.922,24.299,1.62,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.105723,-4.769353,24.514,22.947,1.57,0.45,15.0,20.0,21.2,0.39,Cut3_optical_gt_limit,deepdrillphot g=15.0s r=20.0s i=21.2s
+35.117213,-5.523791,25.442,23.635,1.81,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.520105,-4.440926,25.766,23.985,1.78,-0.08,9.5,24.1,28.5,-0.04,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.08 < +0.15
+34.489298,-5.2989,25.577,24.201,1.38,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.412763,-4.909088,25.795,23.944,1.85,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.270472,-4.084609,25.912,24.159,1.75,,1.8,13.4,4.8,-1.51,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.306177,-5.594021,25.781,23.71,2.07,0.0,2.6,7.2,3.4,0.0,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.00 < +0.15
+34.403093,-4.471295,25.96,24.0,1.96,,4.2,6.2,7.0,0.05,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.262741,-5.184522,25.069,23.282,1.79,0.09,4.1,3.1,6.6,-0.09,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.09 < +0.15
+34.244199,-5.245879,25.612,23.74,1.87,0.32,4.7,8.6,11.9,0.26,Cut3_optical_gt_limit,deepdrillphot g=4.7s r=8.6s i=11.9s (known JWST locus reference RUBIES-BLAGN-1)
+34.137068,-5.006897,26.029,24.197,1.83,0.68,3.1,14.4,16.2,0.6,Cut3_optical_gt_limit,deepdrillphot g=3.1s r=14.4s i=16.2s
+34.144564,-4.925972,25.646,24.255,1.39,0.0,,,1.8,-0.08,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.00 < +0.15
+37.076976,-4.160161,26.1,24.392,1.71,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.610635,-4.417711,23.663,21.966,1.7,-0.31,18.1,45.8,24.1,-0.34,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.31 < +0.15
+36.552596,-4.375996,24.478,22.783,1.7,,3.4,10.4,2.4,0.07,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.534472,-4.41336,25.934,23.928,2.01,,1.2,4.2,6.3,0.42,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.732487,-4.893849,26.056,24.194,1.86,0.04,0.5,,0.5,0.1,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.04 < +0.15
+36.612354,-4.556022,26.117,24.338,1.78,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.365175,-4.710341,25.458,24.101,1.36,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.183439,-5.475251,24.777,23.381,1.4,-0.35,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.35 < +0.15
+35.039487,-5.516147,25.368,23.865,1.5,,6.2,6.4,9.6,-0.24,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.331796,-4.507773,25.764,24.346,1.42,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.84449,-4.363451,25.396,23.797,1.6,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.126849,-4.848087,25.821,24.056,1.77,-0.34,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.34 < +0.15
+34.473976,-4.253402,26.136,24.256,1.88,0.59,,,,,SURVIVES,CRD-4 (Roman J021753.76-041512.2)
+34.655692,-4.123518,25.519,23.986,1.53,0.33,,,,,Cut5_stacked_PSF_WCS,"REJ-1: F213 z_pooled=-3.30sigma, F146=-11.18sigma, dusty_sb"
+35.673688,-4.488469,25.116,23.316,1.8,0.33,1.9,6.9,0.6,0.27,SURVIVES,CRD-1 (Roman J022241.69-042918.5)
+34.689241,-4.284573,25.144,23.297,1.85,-0.11,14.5,20.5,23.6,-0.07,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.11 < +0.15
+35.535531,-4.738431,25.924,24.001,1.92,,5.3,14.9,8.1,0.1,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.387582,-5.49852,26.564,23.587,2.98,0.21,,,1.0,0.2,Cut5_stacked_PSF_WCS,Edge-clipped and resolved in stacked F213 (z=-3.25sigma)
+35.398279,-5.49207,25.599,24.108,1.49,0.0,,,4.9,0.05,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.00 < +0.15
+35.391742,-5.545714,25.638,24.239,1.4,0.14,0.1,4.1,2.4,0.21,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.14 < +0.15
+35.144452,-4.308346,24.959,23.113,1.85,-0.27,,,9.1,-0.23,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.27 < +0.15
+35.337482,-5.152554,25.418,23.87,1.55,,,1.2,7.2,-2.03,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.307263,-5.461269,24.648,23.228,1.42,0.21,3.5,22.9,14.1,0.21,Cut3_optical_gt_limit,deepdrillphot g=3.5s r=22.9s i=14.1s
+36.979689,-4.723377,25.25,23.138,2.11,,5.7,6.5,2.4,0.26,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.149876,-4.130882,25.129,23.438,1.69,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.687762,-4.409812,25.95,24.228,1.72,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.233822,-4.036767,26.215,24.277,1.94,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.631766,-4.359082,25.895,24.293,1.6,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+37.13444,-4.095117,25.738,24.121,1.62,0.09,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.09 < +0.15
+34.519031,-4.279187,25.658,24.039,1.62,,10.3,15.5,19.7,-1.19,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.549363,-4.231486,25.798,23.746,2.05,,7.8,16.2,13.1,0.86,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.300963,-4.69482,24.16,22.316,1.84,0.05,20.6,39.0,47.5,-0.03,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.05 < +0.15
+34.332244,-5.519857,25.716,23.824,1.89,0.3,2.3,9.0,11.4,0.22,Cut3_optical_gt_limit,deepdrillphot g=2.3s r=9.0s i=11.4s
+35.302151,-5.165348,26.332,24.208,2.12,0.17,0.3,2.8,,-0.31,SURVIVES,CRD-3 (Roman J022112.52-050955.3)
+34.414817,-5.137351,24.4,22.645,1.75,-0.2,6.9,14.6,25.0,-0.29,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.20 < +0.15
+34.402784,-5.489033,25.584,23.968,1.62,0.57,,,,,Cut4_5XMM_detected,5XMM J021736.7-052920 + NED z=3.56
+34.441828,-5.535255,24.771,23.239,1.53,0.3,21.9,29.8,38.8,0.25,Cut3_optical_gt_limit,deepdrillphot g=21.9s r=29.8s i=38.8s
+36.144206,-4.497952,24.961,23.541,1.42,,9.7,12.0,6.3,-0.24,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.057075,-4.669728,23.491,21.871,1.62,0.33,2.6,15.4,12.0,0.28,Cut3_optical_gt_limit,deepdrillphot g=2.6s r=15.4s i=12.0s
+35.295211,-4.524931,25.56,24.014,1.55,0.1,13.3,26.7,46.1,0.0,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.10 < +0.15
+35.045781,-4.472692,25.998,24.361,1.64,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.741692,-5.003752,25.206,23.613,1.59,,8.9,16.6,6.8,0.7,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+36.028579,-4.220696,25.789,24.141,1.65,,2.1,8.6,3.1,-0.11,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.318487,-4.89829,28.024,24.155,3.87,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.270463,-4.02773,25.684,24.142,1.54,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.458328,-4.621941,25.066,23.685,1.38,0.07,3.3,8.5,3.8,-0.03,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.07 < +0.15
+35.07402,-5.62292,25.168,23.269,1.9,-0.39,,,,,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.39 < +0.15
+35.029187,-4.319628,25.184,23.821,1.36,-0.1,0.7,,5.6,-0.16,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.10 < +0.15
+35.08872,-5.000778,24.708,22.972,1.74,0.05,6.6,12.5,12.3,-0.1,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.05 < +0.15
+36.269126,-5.064473,24.711,22.811,1.9,0.39,3.0,9.0,5.4,0.09,Cut3_optical_gt_limit,deepdrillphot g=3.0s r=9.0s i=5.4s (Skydex PR #5276 lead)
+36.892098,-5.038022,25.758,24.162,1.6,,5.7,8.9,5.4,0.28,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.977122,-5.428881,25.009,23.607,1.4,0.03,1.0,6.7,7.3,0.13,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=+0.03 < +0.15
+34.805792,-4.65157,25.845,24.163,1.68,,6.8,11.9,8.3,-0.35,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+35.546102,-4.902206,25.843,23.995,1.85,0.31,0.3,7.7,4.3,0.21,SURVIVES,CRD-2 (Roman J022211.06-045408.0)
+34.793851,-5.440455,25.355,23.89,1.46,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.754508,-4.630149,24.295,22.936,1.36,-0.05,8.9,8.2,13.6,-0.13,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.05 < +0.15
+34.64565,-4.455194,25.021,23.425,1.6,-0.21,68.8,82.0,144.1,-0.3,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.21 < +0.15
+34.406287,-4.002371,25.312,23.743,1.57,,,,,,Cut1_no_deepdrillxmmi12,No Spitzer deepdrillxmmi12 match within 1.2 arcsec
+34.832701,-4.313031,24.527,22.509,2.02,-0.1,8.9,13.3,29.0,-0.09,Cut2_irac_lt_0.15,deepdrillxmmi12 [3.6]-[4.5]=-0.10 < +0.15

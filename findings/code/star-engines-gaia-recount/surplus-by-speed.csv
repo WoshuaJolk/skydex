@@ -1,0 +1,8 @@
+from_kms,to_kms,forward,backward,surplus,error,in_the_papers_sample,steady_engines_would_give_from,steady_engines_would_give_to
+60,70,2217,2276,-59,67,no,35,35
+70,80,1537,1543,-6,55,no,35,35
+80,90,1079,989,90,45,yes,35,35
+90,110,1122,1033,89,46,yes,70,70
+110,150,669,603,66,36,yes,140,140
+150,300,272,257,15,23,yes,260,530
+300,,34,39,-5,9,yes,,

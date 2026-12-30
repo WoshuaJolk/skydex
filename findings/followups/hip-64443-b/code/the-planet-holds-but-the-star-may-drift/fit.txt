@@ -1,0 +1,10 @@
+no orbit: sky chi2 191.7 for 71 visits
+sky only                           P 844+-17 e 0.60+-0.19 w 1 Om 207 i 133 m 3.34+-0.33 K 75 | chi2 sky 39.1 speeds 0.0 sum 39.1 | 0.0+-0.0
+entry: all header                  P 840+-10 e 0.30+-0.08 w 180 Om 41 i 133 m 3.16+-0.22 K 61 | chi2 sky 42.7 speeds 16.7 sum 59.3 | -3426.1+-6.8 -3329.7+-2.6
+2016-20 header                     P 832+-16 e 0.32+-0.08 w 177 Om 41 i 133 m 3.16+-0.22 K 60 | chi2 sky 43.0 speeds 6.5 sum 49.5 | -3329.6+-2.6
+all ours                           P 842+-10 e 0.30+-0.08 w 167 Om 41 i 131 m 3.21+-0.22 K 62 | chi2 sky 42.9 speeds 20.3 sum 63.2 | -43.2+-6.3 69.5+-2.3
+2016-20 ours                       P 830+-14 e 0.30+-0.07 w 167 Om 40 i 132 m 3.19+-0.22 K 62 | chi2 sky 43.4 speeds 10.0 sum 53.4 | 70.0+-2.3
+speeds only 2016-20 ours           P 811+-20 e 0.31+-0.07 w 172 Om 341 i 124 m 2.67+-0.04 K 59 | chi2 sky 0.0 speeds 9.1 sum 9.1 | 70.1+-2.3
+all header + drift                 P 840+-10 e 0.31+-0.08 w 183 Om 41 i 133 m 3.16+-0.22 K 60 | chi2 sky 42.6 speeds 16.7 sum 59.3 | -3434.4+-27.1 -3329.1+-2.7 -0.6+-2.2
+2016-20 ours + drift               P 830+-15 e 0.30+-0.07 w 167 Om 40 i 132 m 3.19+-0.22 K 62 | chi2 sky 43.4 speeds 10.0 sum 53.4 | 69.8+-2.5 0.1+-2.1
+2016-20 header + drift             P 832+-16 e 0.32+-0.08 w 178 Om 41 i 133 m 3.16+-0.22 K 60 | chi2 sky 43.0 speeds 6.5 sum 49.5 | -3329.3+-2.7 -0.3+-2.3

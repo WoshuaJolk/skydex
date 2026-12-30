@@ -1,0 +1,14 @@
+points 50 from 2280.9115 camera and CCD (1, 1)
+119 neighbours on the same detector
+with 2 shared trends:
+   1070 d pattern: depth found -2710 ppm (expected 1850); neighbours without transit -896 +- 1682, with a planted one 954; neighbours at or above our star 87%; share at or below when planted 6%
+   1358 d pattern: depth found -2009 ppm (expected 1850); neighbours without transit -619 +- 1978, with a planted one 1231; neighbours at or above our star 71%; share at or below when planted 6%
+   1581 d pattern: depth found -3139 ppm (expected 1850); neighbours without transit -610 +- 1799, with a planted one 1240; neighbours at or above our star 89%; share at or below when planted 3%
+with 4 shared trends:
+   1070 d pattern: depth found -2355 ppm (expected 1850); neighbours without transit -614 +- 1931, with a planted one 1236; neighbours at or above our star 83%; share at or below when planted 6%
+   1358 d pattern: depth found -1694 ppm (expected 1850); neighbours without transit -472 +- 1938, with a planted one 1378; neighbours at or above our star 72%; share at or below when planted 7%
+   1581 d pattern: depth found -2858 ppm (expected 1850); neighbours without transit -426 +- 2021, with a planted one 1424; neighbours at or above our star 90%; share at or below when planted 3%
+with 6 shared trends:
+   1070 d pattern: depth found -2364 ppm (expected 1850); neighbours without transit -531 +- 2024, with a planted one 1319; neighbours at or above our star 84%; share at or below when planted 5%
+   1358 d pattern: depth found -1430 ppm (expected 1850); neighbours without transit -435 +- 1800, with a planted one 1415; neighbours at or above our star 69%; share at or below when planted 6%
+   1581 d pattern: depth found -2597 ppm (expected 1850); neighbours without transit -307 +- 1833, with a planted one 1543; neighbours at or above our star 90%; share at or below when planted 3%

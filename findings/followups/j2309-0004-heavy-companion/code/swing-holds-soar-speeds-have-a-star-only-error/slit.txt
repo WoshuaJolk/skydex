@@ -1,0 +1,13 @@
+K 204 mean -71.4: re-reduced Aug left over [ -5  10   8  -7 -16 -16] chi2 without slit 16.4, with slit 28.2 for 6 points (direction -1, centred light 1.10 x best frame); model [-35 -28 -20 -12  -8 -10]
+K 204 mean -71.4: re-reduced Sep left over [-24 -40 -50 -76 -56 -73] chi2 without slit 81.9, with slit 9.6 for 6 points (direction -1, centred light 3.00 x best frame); model [-34 -36 -36 -42 -42 -43]
+K 204 mean -71.4: published  Aug left over [97 58 32 24  9  8] chi2 without slit 79.6, with slit 25.1 for 6 points (direction +1, centred light 1.30 x best frame); model [36 29 22 16 13 14]
+K 204 mean -71.4: published  Sep left over [  5  -9 -10 -29   0 -49] chi2 without slit 19.1, with slit 11.0 for 6 points (direction -1, centred light 1.00 x best frame); model [  0 -19 -25 -33 -34 -36]
+K 200 mean -71.4: re-reduced Aug left over [ -9   6   4 -11 -19 -18] chi2 without slit 21.8, with slit 23.9 for 6 points (direction -1, centred light 1.20 x best frame); model [-35 -28 -21 -14 -11 -12]
+K 200 mean -71.4: re-reduced Sep left over [-25 -40 -49 -75 -54 -71] chi2 without slit 82.0, with slit 8.3 for 6 points (direction -1, centred light 3.00 x best frame); model [-34 -36 -36 -42 -42 -43]
+K 200 mean -71.4: published  Aug left over [94 54 28 20  6  6] chi2 without slit 68.7, with slit 22.2 for 6 points (direction +1, centred light 1.10 x best frame); model [35 28 20 12  8 10]
+K 200 mean -71.4: published  Sep left over [  3  -9 -10 -28   2 -46] chi2 without slit 17.4, with slit 11.2 for 6 points (direction -1, centred light 1.00 x best frame); model [  0 -19 -25 -33 -34 -36]
+re-reduced, slit allowed: K 172, 68% 164-206, 95% 157-216
+re-reduced, no slit error: K 188, 68% 184-192, 95% 181-196
+published, slit allowed: K 197, 68% 191-203, 95% 186-208
+published, no slit error: K 165, 68% 160-171, 95% 155-176
+chi2 with the true order of light 37.8; shuffled order as good in 60 of 200 (median 44.0)

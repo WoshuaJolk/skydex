@@ -1,0 +1,10 @@
+archive,radius_arcsec,matches_within_2arcsec,nearest_sep_arcsec,notes
+DESI Legacy DR10 FITS (g/r/z),20.0,0,5.07,"Forced 1.0"" aperture: g SNR=+2.04 (5σ=25.18 AB), r SNR=-0.28 (5σ=24.46 AB), z SNR=+0.73 (5σ=23.53 AB); 100% covered"
+DESI Legacy DR9 (VII/292/south),15.0,0,5.07,"Nearest source is faint REX galaxy LS-DR9 8000-479669-4215 at 5.07"" SSW (z_phot=0.91±0.46); 6.50"" WNW REX z_phot=0.83±0.16; 12.2"" NW galaxy r=22.60 z_phot=0.60±0.07"
+SDSS DR17,20.0,0,12.29,"Zero detections <12""; nearest galaxy at 12.29"" NW (r=22.60, z_phot=0.638±0.074)"
+Pan-STARRS DR2 (MAST),10.0,0,2.96,"Zero multi-detection sources within 5"" (single-detection artifact at 2.96"", nDet=1)"
+Gaia DR3 (VizieR),15.0,0,>15.0,"Zero Gaia DR3 sources within 15"""
+TNS (Transient Name Server),15.0,0,>15.0,"Zero reported transients within 15"" (checked 2026-12-29)"
+ALeRCE / ZTF,10.0,0,>10.0,"Zero ZTF alert objects within 10"""
+NED & SIMBAD,20.0,0,>20.0,"Zero NED or SIMBAD cataloged objects within 20"""
+"SkyDex corpus (3,327 findings)",1800.0,0,519.1,"Nearest prior SkyDex entry is roman-1020-two-visit-object-52au at 519.1"" away"

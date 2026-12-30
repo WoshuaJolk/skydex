@@ -1,7 +1,7 @@
 ---
 id: dso0089-kbo-decam-2014-subaru-2016-2019
 name: DSO0089
-short_description: New Kuiper belt object, roughly 120-290 km, found in archival DECam images of 2014 and 2019
+short_description: "Kuiper belt object on a nearly circular orbit about 47 au from the Sun, tilt 6°"
 claim: Candidate new trans-Neptunian object DSO0089 (H_V 6.8 to 7.0, about 47.8 au) measured in 9 single exposures on 5 nights, 2014-03-01 to 2019 (one HSC row) (three oppositions with tracklet H345989); a about 47.1 au, i about 6.1 deg (with MPC tracklet H345989). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-19T10:19:17.446_0000CQvr), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
@@ -85,7 +85,9 @@ reported_to: MPC, submission 2026-12-19T10:19:17.446_0000CQvr by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the HiTS survey fields (programme 2014A-0608), with Subaru HSC-SSP 2019 we found one that matches no known object: a cold classical Kuiper belt object, probably 120 to 290 km across depending on its unknown reflectivity.
+A Kuiper belt object, probably 120 to 290 km across, near the outer edge of the main belt. Its orbit is nearly circular at about 47 au from the Sun, tilted 6°, and takes about 323 years. The orbit depends on two 2016 sightings that someone else reported, and our own 2014 detections are faint. It is the least certain of our multi-year finds.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0089 was found this way and followed to other nights.
@@ -100,3 +102,4 @@ DSO0089: 9 positions on 5 nights, 2014-03-01 to 2019 (one HSC row) (three opposi
 The orbit rests on tracklet H345989; without it the 2019 row leaves the orbit open. The MPC was asked to link it, and credit may go to that tracklet's reporter. This is the weakest of our multi-opposition records (faint 2014 rows). The positions were uploaded to the MPC by F. Liao (2026-12-19T10:19:17.446_0000CQvr). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

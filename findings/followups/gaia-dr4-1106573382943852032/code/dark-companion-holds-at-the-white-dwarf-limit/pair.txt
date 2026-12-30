@@ -1,0 +1,4 @@
+planted two equal normal stars         total 1.38, true ratio 0.52: ratio found 1.15 +- 0.03; its own model against dark -84.5 (-108.8 to -64.2), better than dark in 100%
+planted three equal normal stars       total 1.38, true ratio 0.86: ratio found 0.87 +- 0.04; its own model against dark -12.5 (-18.6 to -4.8), better than dark in 94%
+planted normal star + white dwarf .8   total 1.38, true ratio 0.88: ratio found 0.89 +- 0.04; its own model against dark -8.3 (-14.4 to -2.8), better than dark in 97%
+planted normal star + white dwarf 1.0  total 1.38, true ratio 0.98: ratio found 0.99 +- 0.04; its own model against dark -0.3 (-1.4 to +1.0), better than dark in 56%

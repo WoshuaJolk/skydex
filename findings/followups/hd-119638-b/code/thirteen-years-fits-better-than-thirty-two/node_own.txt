@@ -1,0 +1,9 @@
+P 13 speeds real      best chi2 62.2, node turned by 180 deg: worse by 83.2
+P 13 speeds reversed  best chi2 62.2, node turned by 180 deg: worse by 83.2
+P 16 speeds real      best chi2 71.9, node turned by 180 deg: worse by 85.3
+P 16 speeds reversed  best chi2 71.9, node turned by 180 deg: worse by 85.3
+P 20 speeds real      best chi2 81.4, node turned by 180 deg: worse by 22.0
+P 20 speeds reversed  best chi2 81.4, node turned by 180 deg: worse by 22.0
+P 32 speeds real      best chi2 77.7, node turned by 180 deg: worse by 27.8
+P 32 speeds reversed  best chi2 77.7, node turned by 180 deg: worse by 27.8
+40 shuffles of the speeds, P 16: node turned is worse by [36.1 49.8 72.5 72.7 74.2]

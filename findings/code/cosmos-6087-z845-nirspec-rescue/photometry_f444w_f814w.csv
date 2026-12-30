@@ -1,0 +1,8 @@
+instrument,filter,aperture_arcsec,flux_uJy,ab_mag,snr,note
+JWST_NIRCam,F444W,0.16,0.09884,26.41,50.0,raw_small_aperture
+JWST_NIRCam,F444W,0.25,0.11329,26.26,23.9,raw_uncorrected_aperture_26.29_AB_baseline
+JWST_NIRCam,F444W,0.35,0.12526,26.16,13.7,raw_medium_aperture
+JWST_NIRCam,F444W,0.50,0.13543,26.07,,raw_large_aperture_growth
+JWST_NIRCam,F444W,0.60,0.14022,26.03,,raw_outer_aperture_growth
+JWST_NIRCam,F444W,total_apcorr,0.15280,25.94,50.0,adopted_PSF_aperture_corrected_total_46pct_line_EW0_1000A
+HST_ACS,F814W,0.16,0.00000,>28.5,0.76,complete_dropout_below_Ly_alpha

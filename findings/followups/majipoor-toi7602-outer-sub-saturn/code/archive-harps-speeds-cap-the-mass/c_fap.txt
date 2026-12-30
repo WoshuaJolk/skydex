@@ -1,0 +1,2 @@
+inner planet removed: best other period 1.79 d, power 0.86, shuffles as good 0.138
+[(np.float64(1.79), 104), (np.float64(2.27), 112), (np.float64(2.85), 123), (np.float64(1.54), 123), (np.float64(3.15), 128), (np.float64(2.83), 130), (np.float64(1.46), 131), (np.float64(1.53), 132)] chi2 without 193

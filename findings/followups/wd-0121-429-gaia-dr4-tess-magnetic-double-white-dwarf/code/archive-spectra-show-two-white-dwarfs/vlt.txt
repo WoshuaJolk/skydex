@@ -1,0 +1,5 @@
+lamp beam o lines 27 of 29 rms 0.013 A = 0.6 km/s
+lamp beam e lines 25 of 29 rms 0.012 A = 0.5 km/s
+2024-10-08 16 spectra, bjd 10591.7196 bary -6.4 fwhm 1.1549999999999998 S/N each 83.0 phase from Gaia node 0.106
+2025-10-19 40 spectra, bjd 10967.6257 bary -9.8 fwhm 0.715 S/N each 52.0 phase from Gaia node 0.904
+2025-10-27 64 spectra, bjd 10975.7228 bary -12.4 fwhm 0.795 S/N each 49.0 phase from Gaia node 0.546

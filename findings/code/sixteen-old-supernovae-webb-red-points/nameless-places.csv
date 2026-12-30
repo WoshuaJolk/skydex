@@ -1,0 +1,49 @@
+number,what_it_was,supernova,word,our_word,long_ujy,long_error,short_ujy,short_error
+1,planted red point,SN 2019ehk,red,,1.3062,0.1078,0.0852,0.0754
+2,empty place near it,SN 2013dk,nothing,,0.0272,0.0796,-0.0011,0.0201
+3,planted red point,SN 2003gd,nothing,,1.5184,0.077,-0.0204,0.0102
+4,planted star,SN 2006ov,not red,,1.3466,0.1357,2.2194,0.139
+5,planted star,SN 2008ax,not red,,0.8062,0.1646,2.5713,0.1643
+6,empty place near it,SN 2018ivc,nothing,,0.9207,0.4394,-0.4629,0.2612
+7,planted red point,SN 2014bc,red,,9.1412,0.6176,0.1587,0.2717
+8,empty place near it,SN 2020jfo,nothing,,0.2642,0.0532,-0.0205,0.0366
+9,planted red point,SN 2013ej,red,,0.6822,0.0529,0.072,0.0175
+10,planted star,SN 2001du,not red,,0.9317,0.072,1.6621,0.0933
+11,planted star,SN 2018ivc,not red,,9.5499,0.5026,18.7347,0.9435
+12,empty place near it,SN 2008ax,nothing,,0.1971,0.164,-0.1279,0.0904
+13,place of the supernova,SN 2003gd,nothing,nothing,-0.0146,0.0182,0.0435,0.0122
+14,empty place near it,SN 2013ej,nothing,,0.026,0.0309,-0.0065,0.0134
+15,planted red point,SN 2005cs,red,,3.8527,0.2849,0.3655,0.1391
+16,empty place near it,SN 2020oi,nothing,,3.5706,0.8882,-0.9879,0.492
+17,place of the supernova,SN 2005cs,nothing,nothing,1.1414,0.2565,-0.1182,0.1339
+18,empty place near it,SN 2005cs,nothing,,0.5833,0.1395,-0.0392,0.0892
+19,place of the supernova,SN 1994I,nothing,nothing,0.8859,0.5624,0.074,0.3423
+20,place of the supernova,SN 2013ej,red,red,0.6397,0.0472,0.2313,0.0165
+21,place of the supernova,SN 2007it,nothing,nothing,0.2598,0.067,0.1176,0.0455
+22,planted red point,SN 2004gt,red,,4.1405,0.2182,0.0197,0.0159
+23,empty place near it,SN 1994I,nothing,,2.1965,0.6336,0.2915,0.3926
+24,planted star,SN 2017gax,not red,,1.5667,0.1081,2.9063,0.1613
+25,place of the supernova,SN 2013dk,nothing,nothing,0.6475,0.1183,-0.0705,0.0223
+26,empty place near it,SN 2017gax,nothing,,0.0811,0.0591,-0.0372,0.0441
+27,planted red point,SN 2007it,red,,1.0971,0.0815,0.0112,0.0388
+28,place of the supernova,SN 2019ehk,nothing,nothing,0.4995,0.0792,-0.0006,0.0587
+29,place of the supernova,SN 2014bc,nothing,nothing,2.9787,1.1449,-1.4193,0.7739
+30,place of the supernova,SN 2020oi,not red,not red,10.2184,0.7071,13.6208,0.7457
+31,empty place near it,SN 2003gd,nothing,,0.1217,0.0163,0.018,0.0081
+32,place of the supernova,SN 2004gt,nothing,nothing,0.4053,0.5994,-0.0516,0.0749
+33,planted star,SN 2013dk,not red,,2.9183,0.1786,3.9202,0.1974
+34,place of the supernova,SN 2018ivc,red,red,53.925,2.7373,5.6764,0.3933
+35,place of the supernova,SN 2008ax,nothing,nothing,0.1066,0.1444,-0.1613,0.0873
+36,empty place near it,SN 2019ehk,nothing,,0.3267,0.0938,0.3751,0.074
+37,planted star,SN 1994I,not red,,4.0401,0.4108,7.736,0.4383
+38,place of the supernova,SN 2017gax,nothing,nothing,1.5097,0.1,-0.0547,0.0561
+39,planted red point,SN 2020oi,red,,5.1594,0.5059,0.5763,0.282
+40,planted star,SN 2020jfo,not red,,0.5964,0.0731,1.2089,0.0724
+41,place of the supernova,SN 2006ov,nothing,nothing,0.3963,0.1692,0.1266,0.1193
+42,place of the supernova,SN 2020jfo,nothing,nothing,0.2267,0.0683,0.0724,0.0431
+43,empty place near it,SN 2006ov,nothing,,0.0768,0.1824,-0.0513,0.1081
+44,place of the supernova,SN 2001du,nothing,nothing,-0.1671,0.0791,-0.0603,0.0567
+45,empty place near it,SN 2001du,nothing,,0.0667,0.0572,0.1029,0.0358
+46,empty place near it,SN 2007it,nothing,,0.3501,0.0857,-0.0357,0.0528
+47,empty place near it,SN 2014bc,nothing,,0.4737,0.2792,0.6392,0.2154
+48,empty place near it,SN 2004gt,nothing,,0.2015,0.0618,0.0959,0.0135

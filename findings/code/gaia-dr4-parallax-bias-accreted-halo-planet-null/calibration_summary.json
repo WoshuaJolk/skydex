@@ -1,0 +1,194 @@
+{
+  "potential": {
+    "name": "MWPotential2014 (Bovy 2015)",
+    "R0_kpc": 8.0,
+    "z0_kpc": 0.0208,
+    "Vc_R0_kms": 220.0,
+    "solar_peculiar_kms": [
+      11.1,
+      12.24,
+      7.25
+    ],
+    "cross_verified_against": [
+      "Astropy Galactocentric (max |dv_phi| = 0.052 km/s)",
+      "3D Cartesian Symplectic Leapfrog (3 Gyr, 4000 steps)"
+    ]
+  },
+  "sample_denominators": {
+    "n_ps_total": 4877,
+    "n_ps_dr4_6d": 2662,
+    "n_ps_dr3_screen_6d": 1102,
+    "n_ps_combined_6d": 3764,
+    "n_ps_dr4_clean_6d": 2469,
+    "n_ps_dr3_clean_6d": 1009,
+    "n_ps_combined_clean_6d": 3478,
+    "n_toi_dr4_6d": 7166,
+    "n_toi_dr4_clean_6d": 5681,
+    "n_collision_field_stars_excised": 79
+  },
+  "kinematic_halo_census_genuine": {
+    "total_union_genuine_hosts": 53,
+    "pscomppars_confirmed_hosts": 10,
+    "toi_only_hosts": 43,
+    "halo_raw_count": 52,
+    "halo_bias_corrected_count": 44,
+    "raw_only_false_positives_from_parallax_bias": 9,
+    "raw_only_fp_fraction": 0.1731,
+    "raw_only_fp_ci95": [
+      0.082326,
+      0.30328
+    ],
+    "corr_only_crossings": 1,
+    "gse_box_boundary_crossings": 3,
+    "primary_model_counts": {
+      "M3+M4": 28,
+      "M2": 6,
+      "M4": 5,
+      "M2+M4": 4,
+      "M3": 3,
+      "M2_PC": 3,
+      "M4_disputed_prior_art": 2,
+      "M2+M4_brown_dwarf_prior_art": 1,
+      "M2_ambiguous_PC": 1
+    },
+    "surviving_unclaimed_M1_confirmed_planets": 0,
+    "surviving_total_undisputed_M1_confirmed_planets": 0
+  },
+  "galah_dr4_pure_gse_chem3": {
+    "features": [
+      "fe_h",
+      "mg_fe",
+      "al_fe"
+    ],
+    "n_pos": 148,
+    "n_neg": 400,
+    "roc_auc": 0.9792,
+    "metrics": {
+      "llr_gt_0": {
+        "threshold_llr": 0.0,
+        "tp": 138,
+        "fn": 10,
+        "fp": 18,
+        "tn": 382,
+        "tpr": 0.9324,
+        "tpr_ci95": [
+          0.879252,
+          0.967126
+        ],
+        "fpr": 0.045,
+        "fpr_ci95": [
+          0.026885,
+          0.070189
+        ],
+        "precision": 0.8846,
+        "precision_ci95": [
+          0.823783,
+          0.930163
+        ]
+      },
+      "llr_gt_2p3": {
+        "threshold_llr": 2.3026,
+        "tp": 113,
+        "fn": 35,
+        "fp": 12,
+        "tn": 388,
+        "tpr": 0.7635,
+        "tpr_ci95": [
+          0.686759,
+          0.829416
+        ],
+        "fpr": 0.03,
+        "fpr_ci95": [
+          0.015596,
+          0.051817
+        ],
+        "precision": 0.904,
+        "precision_ci95": [
+          0.838311,
+          0.949405
+        ]
+      }
+    }
+  },
+  "galah_dr4_pure_gse_chem2": {
+    "features": [
+      "fe_h",
+      "alpha_fe_proxy"
+    ],
+    "n_pos": 148,
+    "n_neg": 400,
+    "roc_auc": 0.9718,
+    "metrics": {
+      "llr_gt_0": {
+        "threshold_llr": 0.0,
+        "tp": 131,
+        "fn": 17,
+        "fp": 28,
+        "tn": 372,
+        "tpr": 0.8851,
+        "tpr_ci95": [
+          0.822469,
+          0.931645
+        ],
+        "fpr": 0.07,
+        "fpr_ci95": [
+          0.047015,
+          0.099583
+        ],
+        "precision": 0.8239,
+        "precision_ci95": [
+          0.755642,
+          0.879677
+        ]
+      },
+      "llr_gt_2p3": {
+        "threshold_llr": 2.3026,
+        "tp": 106,
+        "fn": 42,
+        "fp": 12,
+        "tn": 388,
+        "tpr": 0.7162,
+        "tpr_ci95": [
+          0.636352,
+          0.787206
+        ],
+        "fpr": 0.03,
+        "fpr_ci95": [
+          0.015596,
+          0.051817
+        ],
+        "precision": 0.8983,
+        "precision_ci95": [
+          0.829097,
+          0.946339
+        ]
+      }
+    }
+  },
+  "upper_limits": {
+    "k_undisputed_M1_confirmed_hosts": 0,
+    "N_ps_clean_6d": 3478,
+    "N_ps_all_6d": 3764,
+    "clopper_pearson_95pct_onesided_ul_clean6d": 0.000861,
+    "clopper_pearson_95pct_twosided_ci_clean6d": [
+      0.0,
+      0.00106
+    ],
+    "clopper_pearson_95pct_onesided_ul_all6d": 0.000796,
+    "completeness_corrected_95pct_onesided_ul_chem2_tpr": 0.000973,
+    "completeness_corrected_95pct_onesided_ul_chem3_tpr": 0.000923,
+    "sensitivity_if_k1_BD20_2457_counted": {
+      "point_estimate": 0.000288,
+      "clopper_pearson_95pct_ci": [
+        7e-06,
+        0.001601
+      ],
+      "note": "BD+20 2457 b,c have m sin i = 12.5 and 21.4 M_J (brown dwarf regime) and are dynamically unstable on <10 kyr timescales (Horner+2014), so excluded from undisputed M1 confirmed planets."
+    },
+    "unconfirmed_clean_gse_toi_pc_count": 1,
+    "unconfirmed_clean_gse_toi_pc_name": "TOI-5729.01 (Gaia DR4 1070290358217103104; 81 pc M0 subdwarf, Lz=+417, ecc=0.767, RUWE=1.000, 52/54 constant RVS epochs red_chi2=0.79, 2-psi LSF SNR=1.62; unconfirmed low-SNR duo-transit PC with high GSP-Spec [alpha/Fe]=+0.356 ambiguous between GSE and Splash)."
+  },
+  "sha256": {
+    "halo_hosts_dual_orbits.csv": "19137ced94ae3d4e19b254d41dbbdfe3dea799fb8009f683f77a4c1bed197492"
+  }
+}

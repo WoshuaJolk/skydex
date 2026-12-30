@@ -1,0 +1,18 @@
+# WDJ143301.30-065536.73 · Gaia DR4 6331368521196418304
+
+Run `python3 findings/code/j1433-97-minute-eclipse/verify.py` from the repository root with Python 3, NumPy, pandas, SciPy and Astropy. Add `--plot` with Matplotlib and Pillow to regenerate the figure. The checks use the supplied tables offline.
+
+## Measurements
+
+- [Gaia Archive](https://gea.esac.esa.int/archive/), ESA/Gaia/DPAC. Select DR4 epoch photometry for source 6331368521196418304. G transit times were converted from TCB to TDB. The approximate magnitude errors are 1.086 times the fractional flux errors. For each dip, ingress.csv lists the transit ID, sky-mapper time in Gaia days from JD 2455197.5 and individual AF fluxes and errors divided by the median for each detector over all visits. Blank detector entries are missing measurements.
+- [ZTF DR24 via SNAD](https://db.ztf.snad.space/api/v3/data/dr24/circle/full/json?ra=218.255426&dec=-6.926922&radius_arcsec=3). Keep light curves with centers inside one arcsecond. Treat the returned mjd as HJD UTC minus 2400000.5, convert to TDB and add the light travel correction from the Sun to the barycenter along this sightline. This convention is an assumption for timing comparisons. The ZTF data are credited to the Zwicky Transient Facility and its partners.
+- In photometry.csv, t is the approximate barycentric MJD TDB, dm is magnitude minus the median per Gaia band or ZTF object ID, err is the magnitude error, and oid is the ZTF identifier. Positive dm means fainter. The times and periods carry extra digits to reproduce phase folds.
+- [Gentile Fusillo et al. (2021)](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/MNRAS/508/3877) supply the catalog name and white dwarf probability. The probability concerns stellar identity alone.
+
+## Timing and external checks
+
+There are 48 G measurements and 499 ZTF detections. The program tests integer cycle counts between the earliest and latest deep points over 0.1 to 36 cycles per day. It keeps provisional folds narrower than 12 minutes, refits time versus rounded cycle number and rejects intervals containing a point with dm below 0.18. These cuts assume one narrow event per cycle. The fit gives 97.576317752 minutes at T0 = 58010.40759335 MJD TDB, a reference phase rather than an eclipse center. ZTF by itself does not uniquely predict the Gaia event.
+
+- [Pan-STARRS1 DR2 via MAST](https://catalogs.mast.stsci.edu/panstarrs/). Keep PSF detections inside one arcsecond with positive flux and error and signal-to-noise above four. Convert obsTime from UTC to approximate barycentric MJD TDB using the Earth's position. Subtract the median magnitude in each filter (ps1 through ps5 correspond to g, r, i, z, y). Faint points have dm above 0.4 mag and above four times the single-point error.
+- [NASA TESS via MAST Tesscut](https://mast.stsci.edu/tesscut/). Use 5 by 5 pixel cutouts centered at 218.255426, -6.926922 degrees in sectors 51 and 91. Keep zero-quality-flag cadences with finite cutouts. Subtract the median beyond two pixels from the target at each time, remove a running median of total width about 0.46 day and clip residuals at eight robust standard deviations. The CSV files give time in MJD TDB and residual flux in electrons per second at the pixel nearest the target. Report the mean outside minus the mean inside the window, with a nominal independent-point standard error. The half-width is three minutes for sector 91 and five for the slower sector 51.
+- Randomizations apply one independent phase offset per integer day, counting from the first TESS cadence for sector 91 and using MJD days for Pan-STARRS. They test a fixed ephemeris. These exploratory checks do not account for survey-wide target selection.

@@ -66,7 +66,7 @@ known_check:
     - Zenodo
     - SkyDex catalog & PRs
   result: "Individual outer companions in TOI-3362 and TOI-5027 appear in SkyDex (gaia-dr4-toi2158d-toi5027c-toi3362c-3d-orbits); no prior lossless 3,640-host Gaia DR4 NSS purity audit, SB1 gof=-2.0 cliff calibration, TIC 150070085 spot-mimic diagnosis, or TIC 437041147 b binary discovery found."
-reported_to: "Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25640099"
+reported_to: "Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25640099; Valency Hub 2.0.0 https://hub.valency.io/works/W_qv5drr76"
 ---
 
 ## Plain-language summary
@@ -83,3 +83,6 @@ Raw DR4 indicators flag 7.80% (284/3,640) of confirmed hosts, roughly four times
 
 ## Discussion
 Combining `gof >= -2.0` with TESS rotation checks eliminates 66.7% of raw orbital false positives while preserving physical binaries and outer perturbers. Full 9-page manuscript and all three machine-readable catalogs are archived at [Zenodo (10.5281/zenodo.25640099)](https://doi.org/10.5281/zenodo.25640099).
+
+## Published Paper (Valency Hub)
+The companion paper — *An Empirical Gaia DR4 Non-Single-Star Audit of 3,640 Confirmed Transiting Exoplanet Hosts: Pipeline False-Positive Diagnostics, 48 Astrometric Accelerators, and Hidden Companions in 2026 Validated Systems* (Mitra & Cao) — is published at [Valency Hub (`2.0.0`, 0 weaknesses / 3 strengths)](https://hub.valency.io/works/W_qv5drr76) alongside [Zenodo (10.5281/zenodo.25640099)](https://doi.org/10.5281/zenodo.25640099).

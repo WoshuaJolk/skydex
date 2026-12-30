@@ -1,0 +1,12 @@
+f catalogue errors passes 48 no orbit chi2 1292 best round orbits [(np.float64(182.5), 175), (np.float64(31.6), 217), (np.float64(91.3), 352), (np.float64(131.2), 414), (np.float64(77.2), 482)]
+    full fit P 183.3 d e 0.93 size 7.700 mas tilt 91 chi2 134
+    full fit P 31.6 d e 0.27 size 0.854 mas tilt 93 chi2 200
+    full fit P 91.8 d e 0.93 size 1.476 mas tilt 91 chi2 149
+    shuffled leftovers: best round orbit chi2 lowest 654, median 756
+    largest leftovers (sigma) [(np.float64(2015.79), np.float64(-14.8)), (np.float64(2015.66), np.float64(13.5)), (np.float64(2016.55), np.float64(-11.0)), (np.float64(2018.75), np.float64(-9.9)), (np.float64(2017.12), np.float64(-9.6)), (np.float64(2016.55), np.float64(-8.6))]
+g catalogue errors passes 58 no orbit chi2 74 best round orbits [(np.float64(12.7), 54), (np.float64(442.6), 58), (np.float64(52.3), 59), (np.float64(416.6), 60), (np.float64(23.1), 60)]
+    full fit P 12.7 d e 0.92 size 0.393 mas tilt 85 chi2 51
+    full fit P 439.3 d e 0.93 size 0.348 mas tilt 85 chi2 57
+    full fit P 52.2 d e 0.93 size 0.258 mas tilt 90 chi2 58
+    shuffled leftovers: best round orbit chi2 lowest 42, median 50
+    largest leftovers (sigma) [(np.float64(2016.7), np.float64(2.6)), (np.float64(2017.09), np.float64(-2.5)), (np.float64(2018.24), np.float64(2.2)), (np.float64(2016.84), np.float64(2.1)), (np.float64(2017.09), np.float64(-2.1)), (np.float64(2016.32), np.float64(2.1))]

@@ -1,0 +1,192 @@
+{
+ "Harvard 1897, plate: signal, blue magnitude, scatter": [
+  [
+   "a02484",
+   1897.46,
+   5.6,
+   16.9,
+   0.3
+  ]
+ ],
+ "Harvard 1902, plate: signal, blue magnitude, scatter": [
+  [
+   "a05824",
+   1902.32,
+   9.6,
+   16.4,
+   0.1
+  ]
+ ],
+ "Harvard 1904, plate: signal, blue magnitude, scatter": [
+  [
+   "a06715",
+   1904.34,
+   4.5,
+   17.6,
+   0.3
+  ]
+ ],
+ "Harvard 1924, plate: signal, blue magnitude, scatter": [
+  [
+   "mf08501",
+   1924.33,
+   6.1,
+   15.9,
+   0.2
+  ],
+  [
+   "mf08540",
+   1924.35,
+   5.8,
+   16.0,
+   0.3
+  ],
+  [
+   "a12983",
+   1924.43,
+   14.5,
+   15.8,
+   0.0
+  ]
+ ],
+ "Harvard 1925, plate: signal, blue magnitude, scatter": [
+  [
+   "mf09077",
+   1925.36,
+   4.2,
+   16.6,
+   0.6
+  ],
+  [
+   "mf09187",
+   1925.4,
+   5.3,
+   16.1,
+   0.3
+  ],
+  [
+   "a13263",
+   1925.4,
+   10.9,
+   16.4,
+   0.3
+  ],
+  [
+   "mf09189",
+   1925.4,
+   5.1,
+   16.1,
+   0.3
+  ],
+  [
+   "mf09327",
+   1925.44,
+   5.9,
+   15.8,
+   0.4
+  ]
+ ],
+ "Harvard 1926, plate: signal, blue magnitude, scatter": [
+  [
+   "mf10414",
+   1926.49,
+   4.9,
+   16.7,
+   0.3
+  ],
+  [
+   "mf10421",
+   1926.5,
+   6.1,
+   16.6,
+   0.3
+  ]
+ ],
+ "good plates 1931-1951": 81,
+ "first and last": [
+  1931.3,
+  1951.05
+ ],
+ "of these with the star over 3": 0,
+ "mean signal of the star, before 1927 and 1931-51": [
+  5.35,
+  0.46
+ ],
+ "all plates 1928-1951, highest signal of the star": [
+  146,
+  2.9
+ ],
+ "field stars as strong as the star before 1927": 106,
+ "their later/earlier signal: median, lowest; the star": [
+  0.99,
+  0.84,
+  0.09
+ ],
+ "share of the 1931-51 plates that show them: median, lowest": [
+  0.91,
+  0.6
+ ],
+ "share of field stars of blue 17.0-17.4 with a mean signal as low as the star, 1931-51": "0.000 of 96",
+ "share of field stars of blue 17.4-17.6 with a mean signal as low as the star, 1931-51": "0.015 of 65",
+ "share of field stars of blue 17.6-17.8 with a mean signal as low as the star, 1931-51": "0.000 of 66",
+ "share of field stars of blue 17.8-18.0 with a mean signal as low as the star, 1931-51": "0.042 of 71",
+ "share of field stars of blue 18.0-18.2 with a mean signal as low as the star, 1931-51": "0.013 of 80",
+ "thinner plates 1928-31: number, mean signal of the star, median and lowest of field stars of blue 16.0-16.6": [
+  13,
+  0.18,
+  2.6,
+  0.65
+ ],
+ "gsc_red_1998: stars, brighter than Gaia by (star), next largest, scatter": [
+  1383,
+  2.16,
+  1.75,
+  0.27
+ ],
+ "gsc_V: stars, brighter than Gaia by (star), next largest, scatter": [
+  1515,
+  1.68,
+  1.16,
+  0.18
+ ],
+ "date of the V plate, from field stars seen only on it": [
+  1987.262
+ ],
+ "Gaia faint level 2014.65-2015.34: G, BP, RP": [
+  17.8,
+  18.32,
+  17.18
+ ],
+ "peak near 2017.07: G, rise in G, BP, RP": [
+  16.09,
+  1.71,
+  1.76,
+  1.88
+ ],
+ "peak near 2018.26: G, rise in G, BP, RP": [
+  16.48,
+  1.25,
+  1.21,
+  1.37
+ ],
+ "faintest G between the two peaks": 17.06,
+ "last Gaia value": [
+  2019.94,
+  17.85
+ ],
+ "neighbour G, 5% to 95%": [
+  17.68,
+  17.93
+ ],
+ "level of 2014-15 in blue, V, red, I, J": [
+  18.98,
+  18.07,
+  17.55,
+  17.04,
+  16.31
+ ],
+ "fall in I from 1999-01-31 to 2006-03-08, and to the mean of 2021-12 to 2025-06": [
+  2.5,
+  3.3
+ ]
+}

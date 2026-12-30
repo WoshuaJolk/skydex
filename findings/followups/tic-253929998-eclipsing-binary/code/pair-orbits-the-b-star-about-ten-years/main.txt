@@ -1,0 +1,5 @@
+GEH MB=4.0     chi2 57.0  P 10.4 e 0.88 Tp 2021.91 i 165 MB 4.0 Mpair 3.0 plx 2.555  next: [np.float64(57.0), np.float64(57.0), np.float64(57.0)]
+GEH MB=None    chi2 55.8  P 10.5 e 0.91 Tp 2022.26 i 143 MB 0.8 Mpair 1.8 plx 2.548  next: [np.float64(55.8), np.float64(55.8), np.float64(55.8)]
+GE MB=4.0      chi2 54.3  P 12.8 e 0.58 Tp 2011.54 i 7 MB 4.0 Mpair 2.8 plx 2.037  next: [np.float64(54.3), np.float64(54.3), np.float64(54.3)]
+GH MB=4.0      chi2 50.6  P 10.6 e 0.97 Tp 2022.63 i 62 MB 4.0 Mpair 10.1 plx 2.539  next: [np.float64(50.6), np.float64(50.6), np.float64(50.6)]
+8 s

@@ -1,0 +1,6 @@
+J0037: 18 velocities; blind best period 1.17525 d chi2 6.2, next 0.09307 d chi2 304.7
+ dropped 0, kept 18;  circular: P 1.1752546+-0.0000032 d, receding fastest at BJD 2457000+631.92264+-0.00172, K 131.7+-1.9, v0 -29.2+-1.0, extra noise 2.0 km/s, rms 4.1 | ecc terms -0.009+-0.013 -0.010+-0.013
+J2150: 25 velocities; blind best period 0.31334 d chi2 103.9, next 0.10752 d chi2 1406.0
+ dropped 0, kept 25;  circular: P 0.3133419+-0.0000009 d, receding fastest at BJD 2457000+1015.43468+-0.00123, K 191.7+-5.5, v0 -32.3+-3.8, extra noise 15.9 km/s, rms 15.6 | ecc terms -0.037+-0.027 0.028+-0.032
+J0925: 43 velocities; blind best period 0.92982 d chi2 342.5, next 0.09305 d chi2 1705.3
+ dropped 1, kept 42;  circular: P 0.9298156+-0.0000038 d, receding fastest at BJD 2457000+1028.79233+-0.00215, K 109.1+-1.7, v0 5.5+-1.2, extra noise 4.1 km/s, rms 9.3 | ecc terms -0.017+-0.016 0.025+-0.015

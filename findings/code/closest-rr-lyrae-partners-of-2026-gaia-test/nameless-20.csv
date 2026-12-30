@@ -1,0 +1,21 @@
+file,what_it_was,report_of,first_word,first_mas,first_error_mas,second_word,second_mas,second_error_mas,weakest_mas
+1,the star's own,DN Aqr,not there,0.086,0.069,not there,0.067,0.083,1.02
+2,partner planted into another star,V0445 Oph,fits,5.343,0.053,fits,5.385,0.081,0.64
+3,partner planted into another star,DN Aqr,fits,4.125,0.052,fits,4.112,0.057,1.00
+4,the star's own,AT Vir,not there,0.076,0.091,not there,0.036,0.126,1.38
+5,the star's own,V0445 Oph,not there,0.120,0.079,not there,0.135,0.126,0.65
+6,partner planted into another star,WZ Hya,fits,1.257,0.080,fits,1.279,0.073,0.38
+7,partner planted into another star,TT Cnc,fits,3.016,0.061,fits,2.919,0.075,0.62
+8,the star's own,BH Peg,not there,0.018,0.069,not there,0.009,0.071,0.47
+9,partner planted into another star,BH Peg,fits,2.055,0.056,fits,2.091,0.076,0.45
+10,the star's own,IK Hya,can't tell,0.044,0.071,can't tell,0.066,0.09,0.23
+11,partner planted into another star,AT Vir,fits,16.595,0.088,fits,16.71,0.112,1.22
+12,the star's own,IU Car,not there,0.090,0.052,not there,0.059,0.075,1.00
+13,"another star, nothing planted",V0445 Oph,not there,0.054,0.037,not there,0.137,0.066,0.70
+14,partner planted into another star,IU Car,fits,3.416,0.092,fits,3.462,0.158,0.91
+15,"another star, nothing planted",BH Peg,not there,0.068,0.068,can't tell,0.087,0.077,0.45
+16,"another star, nothing planted",AT Vir,not there,0.080,0.045,not there,0.023,0.091,1.29
+17,the star's own,WZ Hya,not there,0.031,0.047,not there,0.021,0.061,0.40
+18,partner planted into another star,IK Hya,fits,2.772,0.037,fits,2.803,0.082,0.21
+19,the star's own,TT Cnc,not there,0.029,0.059,not there,0.099,0.064,0.65
+20,"another star, nothing planted",TT Cnc,not there,0.106,0.053,not there,0.177,0.067,0.59

@@ -1,0 +1,5 @@
+survey,peak_mJy_beam,local_noise_mJy_beam
+NVSS 1.4 GHz (1993-1996),1.26,0.48
+SUMSS 0.843 GHz (1997-2003),4.25,1.59
+RACS-low 0.8875 GHz (2019-2020),19.89,0.23
+RACS-mid 1.3675 GHz (2020-2022),25.51,0.14

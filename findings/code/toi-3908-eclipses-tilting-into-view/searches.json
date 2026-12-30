@@ -1,0 +1,33 @@
+{
+ "object": "TOI-3908 = TIC 165412561 = Gaia DR4 1500746446072739200 = 2MASS J13470791+4244099",
+ "date": "2026-12-25",
+ "question": "Has anyone reported that the dips deepen, or that a close pair of stars tilts into view?",
+ "nasa_ads_full_text": {
+  "TOI-3908": "no text by the TOI name",
+  "TIC 165412561": "arXiv:2610.42009 (read: chromatic blend, 5.67 ppt in g and 14.92 ppt in z; suspects the companion that disturbs Gaia's positions; no change with time)",
+  "eclipse or transit depths that change (titles and abstracts)": "39 papers, none on this star by title"
+ },
+ "exofop": "public follow-up notes, copy of 25 December 2026: retired in August 2022 as an ambiguous candidate; drift in four TRES velocities; MuSCAT2 on 10 April 2022: 5.67, 11.57 and 14.92 ppt in g, r, z; suspects a binary in a hierarchical triple; no remark on growing dips",
+ "arxiv": {
+  "2611.41608": "another star (Gaia DR3 3430035374498386432): a pair in a triple whose eclipses ended",
+  "2310.12380": "130 candidates rejected with Gaia DR3: not this star",
+  "2612.18653": "TIC 317801367, a triple whose transits are a passing phase",
+  "2110.13382": "TESS catalogue of eclipsing binaries: not listed (table read at VizieR, J/ApJS/258/16)"
+ },
+ "zenodo": {
+  "25640079 (25 December 2026)": "candidates with Gaia DR4 orbits: listed, without a remark on the dips",
+  "25579765 (23 December 2026)": "Gaia velocities at the TESS periods: nothing at the period of the dips",
+  "25590811 (24 December 2026)": "74 changing and 21 probably changing pairs: not listed",
+  "25503098, 23925509, 25292580, 25571914, 25586425, 25226268, 25451082, 25408167, 25430212, 25111993, 25078602, 25174899": "changing or new eclipsing pairs: not listed",
+  "25639700, 25632274, 25623037, 25600783, 25401404, 25294672, 25292737, 25289445": "lists of candidate triple stars: not listed",
+  "by name (TOI and TIC)": "no record"
+ },
+ "vizier": {
+  "server": "vizier.cfa.harvard.edu",
+  "B/vsx": "rotating variable, no period",
+  "I/355 (Gaia DR3)": "two other stars within 63 arcsec"
+ },
+ "simbad": "mirror at Harvard (CfA), asked on 25 December 2026: a star with one paper, not read",
+ "skydex": "copy of 25 December 2026: gaia-dr4-active-tois-multiplicity-triage lists the star as an ambiguous candidate with Gaia's 248.5-day orbit and a companion of 1.14 solar masses; no remark on changing dips",
+ "not_checked": "the large files of Zenodo 25013090, 25620521, 23351697 and 24340544"
+}

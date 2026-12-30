@@ -1,0 +1,7 @@
+name,mass_msun,tide_at_rplus_g,population
+GW150914 (LIGO),61.5,768000.0,LIGO/Virgo/KAGRA BBH
+GW190521 (LIGO),147.4,123000.0,LIGO/Virgo/KAGRA BBH
+Sgr A* (EHT),4297000.0,0.000277,EHT Supermassive BH
+M87* (EHT),6500000000.0,1.21e-10,EHT Supermassive BH
+Gargantua Movie (a*=0.60),100000000.0,2.59e-07,Interstellar Gargantua
+Gargantua Real (a*=0.999),100000000.0,1.33e-06,Interstellar Gargantua

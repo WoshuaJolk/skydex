@@ -1,0 +1,84 @@
+chain: p [0.0468 0.0477 0.0485] b [0.06 0.17 0.32] T14 h [7.95 8.07 8.2 ]
+chain: p [0.0469 0.0477 0.0486] b [0.07 0.18 0.33] T14 h [7.96 8.08 8.18]
+chain: p [0.047  0.0478 0.0486] b [0.07 0.18 0.33] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.34] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0477 0.0486] b [0.06 0.16 0.32] T14 h [7.94 8.06 8.17]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.33] T14 h [7.94 8.04 8.16]
+radius 5.66 +- 0.10 Earths limit [5.45 5.85]
+mid times (offset from the entry, min) [(np.float64(1.9), np.float64(4.6)), (np.float64(-7.0), np.float64(6.1)), (np.float64(-15.1), np.float64(8.5))]
+transit made longer by 1.0
+k  1 P  739.1 speed of a round orbit 2.83 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.001
+k  2 P  369.6 speed of a round orbit 3.57 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.005
+k  3 P  246.4 speed of a round orbit 4.09 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.009
+k  4 P  184.8 speed of a round orbit 4.50 R*/d | weight round 0.001 | with usual eccentricities and transit chance 0.017
+k  5 P  147.8 speed of a round orbit 4.84 R*/d | weight round 0.003 | with usual eccentricities and transit chance 0.025
+k  6 P  123.2 speed of a round orbit 5.15 R*/d | weight round 0.010 | with usual eccentricities and transit chance 0.037
+k  7 P  105.6 speed of a round orbit 5.42 R*/d | weight round 0.034 | with usual eccentricities and transit chance 0.056
+k  8 P   92.4 speed of a round orbit 5.67 R*/d | weight round 0.096 | with usual eccentricities and transit chance 0.079
+k  9 P   82.1 speed of a round orbit 5.89 R*/d | weight round 0.181 | with usual eccentricities and transit chance 0.103
+k 10 P   73.9 speed of a round orbit 6.10 R*/d | weight round 0.225 | with usual eccentricities and transit chance 0.118
+k 11 P   67.2 speed of a round orbit 6.30 R*/d | weight round 0.197 | with usual eccentricities and transit chance 0.114
+k 12 P   61.6 speed of a round orbit 6.49 R*/d | weight round 0.132 | with usual eccentricities and transit chance 0.098
+k 13 P   56.9 speed of a round orbit 6.66 R*/d | weight round 0.071 | with usual eccentricities and transit chance 0.082
+k 14 P   52.8 speed of a round orbit 6.83 R*/d | weight round 0.031 | with usual eccentricities and transit chance 0.069
+k 15 P   49.3 speed of a round orbit 6.99 R*/d | weight round 0.012 | with usual eccentricities and transit chance 0.056
+k 16 P   46.2 speed of a round orbit 7.14 R*/d | weight round 0.004 | with usual eccentricities and transit chance 0.049
+k 17 P   43.5 speed of a round orbit 7.28 R*/d | weight round 0.001 | with usual eccentricities and transit chance 0.043
+k 18 P   41.1 speed of a round orbit 7.42 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.038
+measured speed [5.4  5.91 6.13 6.26 6.36]
+chain: p [0.0468 0.0477 0.0485] b [0.06 0.17 0.32] T14 h [7.95 8.07 8.2 ]
+chain: p [0.0469 0.0477 0.0486] b [0.07 0.18 0.33] T14 h [7.96 8.08 8.18]
+chain: p [0.047  0.0478 0.0486] b [0.07 0.18 0.33] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.34] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0477 0.0486] b [0.06 0.16 0.32] T14 h [7.94 8.06 8.17]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.33] T14 h [7.94 8.04 8.16]
+radius 5.66 +- 0.10 Earths limit [5.45 5.85]
+mid times (offset from the entry, min) [(np.float64(1.9), np.float64(4.6)), (np.float64(-7.0), np.float64(6.1)), (np.float64(-15.1), np.float64(8.5))]
+transit made longer by 1.035
+k  1 P  739.1 speed of a round orbit 2.83 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.002
+k  2 P  369.6 speed of a round orbit 3.57 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.006
+k  3 P  246.4 speed of a round orbit 4.09 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.012
+k  4 P  184.8 speed of a round orbit 4.50 R*/d | weight round 0.002 | with usual eccentricities and transit chance 0.021
+k  5 P  147.8 speed of a round orbit 4.84 R*/d | weight round 0.006 | with usual eccentricities and transit chance 0.032
+k  6 P  123.2 speed of a round orbit 5.15 R*/d | weight round 0.025 | with usual eccentricities and transit chance 0.050
+k  7 P  105.6 speed of a round orbit 5.42 R*/d | weight round 0.086 | with usual eccentricities and transit chance 0.076
+k  8 P   92.4 speed of a round orbit 5.67 R*/d | weight round 0.190 | with usual eccentricities and transit chance 0.104
+k  9 P   82.1 speed of a round orbit 5.89 R*/d | weight round 0.249 | with usual eccentricities and transit chance 0.121
+k 10 P   73.9 speed of a round orbit 6.10 R*/d | weight round 0.214 | with usual eccentricities and transit chance 0.116
+k 11 P   67.2 speed of a round orbit 6.30 R*/d | weight round 0.131 | with usual eccentricities and transit chance 0.101
+k 12 P   61.6 speed of a round orbit 6.49 R*/d | weight round 0.062 | with usual eccentricities and transit chance 0.080
+k 13 P   56.9 speed of a round orbit 6.66 R*/d | weight round 0.024 | with usual eccentricities and transit chance 0.066
+k 14 P   52.8 speed of a round orbit 6.83 R*/d | weight round 0.008 | with usual eccentricities and transit chance 0.055
+k 15 P   49.3 speed of a round orbit 6.99 R*/d | weight round 0.002 | with usual eccentricities and transit chance 0.047
+k 16 P   46.2 speed of a round orbit 7.14 R*/d | weight round 0.001 | with usual eccentricities and transit chance 0.042
+k 17 P   43.5 speed of a round orbit 7.28 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.037
+k 18 P   41.1 speed of a round orbit 7.42 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.033
+measured speed [5.22 5.71 5.92 6.05 6.15]
+chain: p [0.0468 0.0477 0.0485] b [0.06 0.17 0.32] T14 h [7.95 8.07 8.2 ]
+chain: p [0.0469 0.0477 0.0486] b [0.07 0.18 0.33] T14 h [7.96 8.08 8.18]
+chain: p [0.047  0.0478 0.0486] b [0.07 0.18 0.33] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.34] T14 h [7.95 8.06 8.18]
+chain: p [0.0469 0.0477 0.0486] b [0.06 0.16 0.32] T14 h [7.94 8.06 8.17]
+chain: p [0.0469 0.0478 0.0487] b [0.07 0.18 0.33] T14 h [7.94 8.04 8.16]
+radius 5.66 +- 0.10 Earths limit [5.45 5.85]
+mid times (offset from the entry, min) [(np.float64(1.9), np.float64(4.6)), (np.float64(-7.0), np.float64(6.1)), (np.float64(-15.1), np.float64(8.5))]
+transit made longer by 1.15
+k  1 P  739.1 speed of a round orbit 2.83 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.004
+k  2 P  369.6 speed of a round orbit 3.57 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.012
+k  3 P  246.4 speed of a round orbit 4.09 R*/d | weight round 0.003 | with usual eccentricities and transit chance 0.026
+k  4 P  184.8 speed of a round orbit 4.50 R*/d | weight round 0.017 | with usual eccentricities and transit chance 0.048
+k  5 P  147.8 speed of a round orbit 4.84 R*/d | weight round 0.101 | with usual eccentricities and transit chance 0.083
+k  6 P  123.2 speed of a round orbit 5.15 R*/d | weight round 0.289 | with usual eccentricities and transit chance 0.131
+k  7 P  105.6 speed of a round orbit 5.42 R*/d | weight round 0.326 | with usual eccentricities and transit chance 0.141
+k  8 P   92.4 speed of a round orbit 5.67 R*/d | weight round 0.183 | with usual eccentricities and transit chance 0.117
+k  9 P   82.1 speed of a round orbit 5.89 R*/d | weight round 0.063 | with usual eccentricities and transit chance 0.090
+k 10 P   73.9 speed of a round orbit 6.10 R*/d | weight round 0.015 | with usual eccentricities and transit chance 0.067
+k 11 P   67.2 speed of a round orbit 6.30 R*/d | weight round 0.003 | with usual eccentricities and transit chance 0.055
+k 12 P   61.6 speed of a round orbit 6.49 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.046
+k 13 P   56.9 speed of a round orbit 6.66 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.039
+k 14 P   52.8 speed of a round orbit 6.83 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.036
+k 15 P   49.3 speed of a round orbit 6.99 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.031
+k 16 P   46.2 speed of a round orbit 7.14 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.028
+k 17 P   43.5 speed of a round orbit 7.28 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.025
+k 18 P   41.1 speed of a round orbit 7.42 R*/d | weight round 0.000 | with usual eccentricities and transit chance 0.023
+measured speed [4.69 5.14 5.33 5.45 5.53]

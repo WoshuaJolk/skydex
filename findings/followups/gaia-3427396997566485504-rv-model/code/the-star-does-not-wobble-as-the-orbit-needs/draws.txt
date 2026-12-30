@@ -1,0 +1,5 @@
+errors x1.0: cost of the wobble, lowest of 1200 +4, 1% +24, median +91
+   of these, 334 draws still fit the Gaia speeds (within 12 of the best): lowest cost +48, median +106
+errors x1.5: cost of the wobble, lowest of 1200 -1, 1% +3, median +76
+   of these, 154 draws still fit the Gaia speeds (within 12 of the best): lowest cost +29, median +108
+part of the wobble: 0.1: -7.1, 0.2: -5.7, 0.3: -0.9, 0.4: +5.9, 0.5: +16.1, 0.7: +44.3, 1.0: +109.8

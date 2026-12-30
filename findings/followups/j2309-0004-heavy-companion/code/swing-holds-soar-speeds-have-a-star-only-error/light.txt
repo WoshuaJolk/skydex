@@ -1,0 +1,9 @@
+waves in thousandths; phase zero = fastest approach of the entry; cos1 = Doppler part, sin1 = should be 0 or reflection
+simple aperture (SAP)    trend 1.5 d  n 1698 scatter 44.4  cos1 -3.17±3.60  sin1  2.08±3.06  cos2  4.80±2.51 sin2  8.30±2.49
+simple aperture (SAP)    trend 3.0 d  n 1698 scatter 47.0  cos1 -3.54±3.83  sin1  1.91±3.29  cos2  5.16±2.51 sin2  7.42±2.47
+Kepler pipeline (PDC)    trend 1.5 d  n 3333 scatter 13.1  cos1  0.86±0.65  sin1  0.08±0.68  cos2  6.52±0.59 sin2  0.50±0.72
+Kepler pipeline (PDC)    trend 3.0 d  n 3337 scatter 14.1  cos1  0.90±0.67  sin1  0.13±0.68  cos2  6.54±0.61 sin2  0.51±0.72
+EVEREST                  trend 1.5 d  n 3288 scatter 3.4  cos1  1.53±0.14  sin1 -0.26±0.12  cos2  4.32±0.14 sin2  0.08±0.14
+EVEREST                  trend 3.0 d  n 3286 scatter 3.5  cos1  1.56±0.14  sin1 -0.21±0.11  cos2  4.29±0.14 sin2  0.11±0.15
+K2SFF                    trend 1.5 d  n 3292 scatter 3.8  cos1  1.38±0.12  sin1 -0.01±0.10  cos2  3.95±0.12 sin2 -0.01±0.14
+K2SFF                    trend 3.0 d  n 3292 scatter 3.9  cos1  1.38±0.12  sin1 -0.01±0.11  cos2  3.98±0.12 sin2  0.01±0.13

@@ -1,0 +1,186 @@
+{
+  "parent_finding": "gaia-dr4-allsky-semi-relativistic-hvs-null",
+  "followup_id": "raw-epoch-rvs-veto-and-blind-cone",
+  "gaia_dr4_rvs_waterfall": {
+    "n_rvs_initial_pool": 46045,
+    "rej_bad_astrometry_or_blend": 11216,
+    "rej_parallax_bias_collapse": 3115,
+    "pass_astrometry_and_bias": 31714,
+    "rej_rv_single_outlier_prob": 27215,
+    "rej_low_rvs_snr": 4489,
+    "rej_sb2_or_few_transits": 2,
+    "rej_nss_binary": 1,
+    "rej_qso_galaxy": 0,
+    "strict_non_nss_survivors": 7,
+    "strict_including_nss_survivors": 8,
+    "snr5_audit_pool_total": 61,
+    "snr5_audit_pool_raw_audited": 26,
+    "snr5_audit_pool_unstreamed": 35,
+    "unstreamed_outp_range": [
+      0.17,
+      0.93
+    ]
+  },
+  "raw_epoch_audit": {
+    "n_rvs_audited": 26,
+    "n_rvs_strict_audited": 8,
+    "n_rvs_snr5_additional_audited": 18,
+    "n_rvs_rest_frame_confirmed": 0,
+    "n_rvs_epoch_rv_passed": 0,
+    "n_rvs_survivors": 0,
+    "failure_modes": {
+      "M3_rvs_zero_valid_transits": 19,
+      "M3_rvs_epoch_scatter_or_sb1": 4,
+      "M3_rvs_catastrophic_epoch_mismatch": 3
+    },
+    "no_rvs_vtan_gt1000_waterfall": {
+      "raw_poe4_candidates": 286,
+      "astrometrically_clean": 141,
+      "parallax_bias_corrected_survivors": 5
+    },
+    "known_d6_recovered": [
+      {
+        "name": "D6-1",
+        "alias": "D6-1",
+        "source_id": 5805243926609660032,
+        "G": 17.43,
+        "v_tan_corr_kms": 1693.6,
+        "v_tan_plus3sig_kms": 1351.8,
+        "r_gc_kpc": 7.06
+      },
+      {
+        "name": "D6-2",
+        "alias": "LP 398-9",
+        "source_id": 1798008584396457088,
+        "G": 16.99,
+        "v_tan_corr_kms": 1014.7,
+        "v_tan_plus3sig_kms": 914.0,
+        "r_gc_kpc": 7.99
+      },
+      {
+        "name": "D6-3",
+        "alias": "LSPM J1852+6202",
+        "source_id": 2156908318076164224,
+        "G": 18.28,
+        "v_tan_corr_kms": 2725.2,
+        "v_tan_plus3sig_kms": 1766.9,
+        "r_gc_kpc": 8.65
+      }
+    ],
+    "non_d6_no_rvs_vtan_gt1000": [
+      {
+        "source_id": 6808422839550344320,
+        "G": 17.4,
+        "v_tan_corr_kms": 1037.6,
+        "v_tan_plus1sig_kms": 859.2,
+        "dr3_gspphot_vtan_kms": 580.0,
+        "r_gc_kpc": 6.23,
+        "status": "open_followup_lead_needs_spectrum"
+      },
+      {
+        "source_id": 6080324938269559552,
+        "G": 17.55,
+        "v_tan_corr_kms": 1033.0,
+        "v_tan_plus1sig_kms": 859.0,
+        "dr3_gspphot_vtan_kms": 419.0,
+        "r_gc_kpc": 6.86,
+        "status": "M2_parallax_tail_halo_subdwarf"
+      }
+    ]
+  },
+  "in_box_completeness_1000_3000": {
+    "selection_box": "12.1 <= G <= 17.4, 1.8 <= d <= 7.9 kpc, parallax_corr/sigma >= 4, RUWE < 1.4, non-crowded sky",
+    "n_trials_total": 60,
+    "recovered_total": 50,
+    "mean_completeness": 0.8333,
+    "cp95_overall": [
+      0.7148,
+      0.9171
+    ],
+    "bins": {
+      "1000-1500": {
+        "n_trials": 20,
+        "recovered": 14,
+        "completeness": 0.7,
+        "cp95": [
+          0.4572,
+          0.8811
+        ]
+      },
+      "1500-2000": {
+        "n_trials": 20,
+        "recovered": 20,
+        "completeness": 1.0,
+        "cp95": [
+          0.8316,
+          1.0
+        ]
+      },
+      "2000-3000": {
+        "n_trials": 20,
+        "recovered": 16,
+        "completeness": 0.8,
+        "cp95": [
+          0.5634,
+          0.9427
+        ]
+      }
+    }
+  },
+  "real_sky_negative_controls": {
+    "n_controls": 111,
+    "v_gc_median_kms": 226.9,
+    "v_gc_range_kms": [
+      172.2,
+      288.5
+    ],
+    "false_positives_over1000": 0,
+    "cp95": [
+      0.0,
+      0.0327
+    ]
+  },
+  "qualified_upper_limit": {
+    "sky_area_deg2": 41252.96,
+    "n_new_confirmed_over1000": 0,
+    "n_new_vtan_plus1sig_over1000": 0,
+    "n_open_followup_leads": 1,
+    "n95_poisson_raw": 2.9957,
+    "n95_completeness_corrected": 3.595,
+    "sigma95_deg2_in_box": 8.7142e-05,
+    "parent_unqualified_sigma95_deg2": 7.27e-05
+  },
+  "analytic_rvs_blind_cone_visibility": {
+    "1100_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.9091,
+      "blind_cone_G_le_16": 0.0909,
+      "f_vis_G_gt_16_vtan_only": 0.4166
+    },
+    "1250_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.8,
+      "blind_cone_G_le_16": 0.2,
+      "f_vis_G_gt_16_vtan_only": 0.6
+    },
+    "1500_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.7454,
+      "blind_cone_G_le_16": 0.2546,
+      "f_vis_G_gt_16_vtan_only": 0.7454
+    },
+    "2000_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.866,
+      "blind_cone_G_le_16": 0.134,
+      "f_vis_G_gt_16_vtan_only": 0.866
+    },
+    "2500_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.9165,
+      "blind_cone_G_le_16": 0.0835,
+      "f_vis_G_gt_16_vtan_only": 0.9165
+    },
+    "3000_kms": {
+      "f_vis_G_le_16_rvs_plus_vtan": 0.9428,
+      "blind_cone_G_le_16": 0.0572,
+      "f_vis_G_gt_16_vtan_only": 0.9428
+    }
+  },
+  "sha256_audit_csv": "e19f24edd7f134d37c7609702233d0bdf970609fa79696b4b235d5a2c2d7dba7"
+}

@@ -1,0 +1,2 @@
+label,a_au,e,i_deg,node_deg,peri_deg,M0_deg,n_deg_per_day,epoch_jd_tdb,a_bary_au,e_bary,i_bary_deg,q_bary_au,r_bary_au,a_err,e_err,i_err,q_err,r_err,x_au,y_au,z_au,vx_au_d,vy_au_d,vz_au_d,years_since_perihelion,first_image_mjd,arc_years,images,nights,last_roman_mjd
+D031,241.646652,0.820263,23.922591,85.423708,296.951910,0.507232,0.00026238,2461398.80000,238.96464,0.81831,23.94246,43.41784,43.66912,0.06945,0.00005,0.00003,0.00042,0.00056,34.276749014970,26.754612882376,-4.035790363958,-0.001445506655,0.002555046358,0.001926896634,5.3,56982.1981,12.10,143,47,61401.5409

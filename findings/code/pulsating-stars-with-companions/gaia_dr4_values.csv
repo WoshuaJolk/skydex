@@ -1,0 +1,3 @@
+star,gaia_dr4,ra_deg,dec_deg,period_d,period_err,eccentricity,eccentricity_err,arg_periastron_deg,arg_periastron_err,t_periastron_d_after_2017_5,t_periastron_err,inclination_deg,inclination_err,semi_major_axis_mas,semi_major_axis_err,parallax_mas,parallax_err,tentative_parallax_bias_mas,companion_mass_lower,companion_mass_upper
+SB 796,4958223672295639040,30.6212193,-40.3739318,2010.44,187.55,0.3578,0.0731,165.57,8.30,851.48,41.88,41.03,7.39,0.5027,0.0533,0.23411,0.00916,-0.06812,1.08,3.18
+V1397 Cyg,1981006115714214912,327.3979965,52.3952240,967.46,5.49,0.4480,0.0342,48.40,4.22,-108.92,11.06,99.87,1.20,0.5532,0.0131,0.23434,0.00768,-0.05631,3.94,6.10

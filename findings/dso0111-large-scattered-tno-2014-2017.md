@@ -1,7 +1,7 @@
 ---
 id: dso0111-large-scattered-tno-2014-2017
 name: DSO0111
-short_description: Large distant world, perhaps 350-840 km wide, now 60 au out on a 382-year orbit and slowly coming closer
+short_description: "Large object beyond Neptune, 350-840 km wide, on a 382-year orbit from 39 to 67 au"
 claim: 'Candidate large scattered trans-Neptunian object DSO0111: a 52.63 au, e 0.265, i 14.17°, H_V 4.5 to 4.65 (roughly 350-840 km), measured in 11 single archival exposures on 5 nights, 2014-06-27 to 2017-04-30 (2.8 years, three seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:21:08.111_0000CSDj), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -87,11 +87,9 @@ reported_to: MPC, submission 2026-12-26T11:21:08.111_0000CSDj by F. Liao; not ye
 ---
 
 ## Plain-language summary
-This is one of the larger bodies we have found: probably 350 to 840 km across, depending on how dark its surface is. Pluto is 2,377 km. In the MPC list of distant objects, fewer than 100 of 8,758 are listed as this bright for their distance, so it belongs to the top few percent by likely size.
+A large object beyond Neptune, probably 350 to 840 km across. Fewer than 100 of the 8,758 objects in the MPC distant list are as bright for their distance. It moves between 38.7 and 66.6 au from the Sun, tilted 14°, in about 382 years. It is about 60 au away now and will be closest around 2144.
 
-It went unnoticed because it sits in front of the crowded star fields of the Milky Way, where one faint moving dot is easily lost, and because it is far away. It was 62 au from the Sun in 2014, about twice Neptune's distance. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun).
-
-One lap takes about 382 years, on an oval from 38.7 to 66.6 au that is tilted 14 degrees from the plane of the planets. It is on the inward half: about 60 au away today, and closest around the year 2144, when it will be several times brighter than now.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26.
 
 ## Introduction
 Most surveys for distant bodies avoid the Milky Way because of its star density, so bright objects can still hide there.
@@ -106,3 +104,4 @@ Eleven exposures on five nights in three seasons fit one orbit with a typical mi
 The weak points: the brightness is measured in a crowded, dusty field, and a faint red catalogue star lies 0.09 arcsec from the 2015 position (tests on the images argue against that star being what we see). The size assumes the surface reflects 4 to 20 percent of the light. A new image would settle the orbit; the place in 2027 is predicted to about 10 arcsec. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:21:08.111_0000CSDj); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

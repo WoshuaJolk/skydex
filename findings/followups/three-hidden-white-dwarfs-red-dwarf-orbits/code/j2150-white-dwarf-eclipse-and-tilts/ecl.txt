@@ -1,0 +1,14 @@
+J0037: longest dip 0.57 h, timing error 4-6 min; expected: silhouette 2119 ppm, lensing gives back 546, net 1573 ppm
+  transit b=0.0: 752 +- 258 ppm from 34 orbits | injected 500, 2000 ppm: found 500, 2000 | 24 phases round the orbit: median 19, rms 307, max 752, min -716
+  transit b=0.5: 747 +- 243 ppm from 33 orbits | injected 500, 2000 ppm: found 500, 2000
+  transit b=0.8: 558 +- 230 ppm from 33 orbits
+  eclipse b=0.0: -106 +- 218 ppm from 36 orbits | injected 500, 2000 ppm: found 500, 2000 | 24 phases round the orbit: median 40, rms 301, max 729, min -674
+  eclipse b=0.5: -144 +- 201 ppm from 36 orbits | injected 500, 2000 ppm: found 500, 2000
+  eclipse b=0.8: 134 +- 198 ppm from 34 orbits
+J0925: longest dip 0.60 h, timing error 5-14 min; expected: silhouette 3168 ppm, lensing gives back 256, net 2913 ppm
+  transit b=0.0: 79 +- 180 ppm from 211 orbits | injected 500, 2000 ppm: found 500, 2000 | 24 phases round the orbit: median 25, rms 171, max 408, min -251
+  transit b=0.5: 184 +- 180 ppm from 177 orbits | injected 500, 2000 ppm: found 500, 2000
+  transit b=0.8: 310 +- 225 ppm from 158 orbits
+  eclipse b=0.0: 124 +- 174 ppm from 213 orbits | injected 500, 2000 ppm: found 500, 2000 | 24 phases round the orbit: median 21, rms 166, max 383, min -246
+  eclipse b=0.5: 267 +- 185 ppm from 178 orbits | injected 500, 2000 ppm: found 500, 2000
+  eclipse b=0.8: -1 +- 178 ppm from 158 orbits

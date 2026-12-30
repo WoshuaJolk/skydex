@@ -1,0 +1,42 @@
+[
+  {
+    "file": "future",
+    "url": "https://ssd-api.jpl.nasa.gov/cad.api?date-min=2026-12-30&date-max=2050-01-01&dist-max=0.012&body=Earth&fullname=true",
+    "sha256": "c4468065ab4ca18b54929989fec1bf0936307ca33a3ae456f28acd223e7c8c39"
+  },
+  {
+    "file": "past",
+    "url": "https://ssd-api.jpl.nasa.gov/cad.api?date-min=1990-01-01&date-max=2026-12-29&dist-max=0.003&body=Earth&fullname=true",
+    "sha256": "3ff2849d73f7a3c31b19753f05957937ce6c50276b83acb1aa7c6a3d6cd4a057"
+  },
+  {
+    "file": "nea",
+    "url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?sb-group=neo&fields=pdes,epoch,e,q,tp,om,w,i,H,condition_code&full-prec=true",
+    "sha256": "bdfaef098c75e9913f0b230a00d8eec886ac310ab7bdabf9eba8f607410d4779"
+  },
+  {
+    "file": "sol0.json",
+    "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2024+XA&full-prec=true&cov=mat",
+    "sha256": "e7a3180543c1e7aec46bc578f97cc5e873fea46d757d997d9085340986a3659e"
+  },
+  {
+    "file": "sol1.json",
+    "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2025+TF&full-prec=true&cov=mat",
+    "sha256": "cecea794945c1267087f90ab5496d5e6f77b7e8cd1b815b58b651f733ba89523"
+  },
+  {
+    "file": "sol2.json",
+    "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2025+UW107&full-prec=true&cov=mat",
+    "sha256": "698791054c6d73f235ebc3836864381f0288411eacc48f4304fc18535959fd0e"
+  },
+  {
+    "file": "sol3.json",
+    "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2011+CQ1&full-prec=true&cov=mat",
+    "sha256": "f1cb606958278369b6640415b58884bdbbfa5e79a3807df7f6929405de213415"
+  },
+  {
+    "file": "de440s.bsp",
+    "url": "https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de440s.bsp",
+    "sha256": "c1c7feeab882263fc493a9d5a5b2ddd71b54826cdf65d8d17a76126b260a49f2"
+  }
+]

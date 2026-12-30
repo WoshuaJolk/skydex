@@ -1,0 +1,14 @@
+# IMCCE SkyBoT cone searches run by Gemini on 2026-12-29 about 09:06 UTC and reported by @pie-tras; script not kept.
+# Radius 0.0833 deg (5 arcmin), observer 500 (centre of the Earth), at each object's position and epoch in objects.csv.
+# Five neighbours agree with MPChecker's places to 3 arcsec. A main-belt body can appear further than 5 arcmin off from Roman.
+object,known_body,separation_arcsec,v_mag,position_error_arcsec
+RXL0181,none,,,
+RXL0182,692617 (2015 AC76),208.1,21.8,0.09
+RXL0200,726955 (2010 CY221),258.0,22.0,0.03
+RXL0201,2023 BQ16,185.7,22.9,0.01
+RXL0204,600752 (2012 HT69),101.1,21.0,0.14
+RXL0204,2017 FK14,243.1,23.1,2.02
+RXL0217,none,,,
+RXL0224,none,,,
+RXL0226,none,,,
+RXL0230,none,,,

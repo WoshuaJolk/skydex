@@ -1,0 +1,11 @@
+P out     best 1985.183 planted middle 1982.456 68% 1934.298 to 2039.385 spread 52.592
+e out     best 0.296 planted middle 0.298 68% 0.282 to 0.313 spread 0.016
+size out  best 6.081 planted middle 6.073 68% 5.959 to 6.217 spread 0.127
+tilt out  best 52.877 planted middle 52.987 68% 51.811 to 54.220 spread 1.127
+P in      best 162.588 planted middle 162.573 68% 162.345 to 162.823 spread 0.245
+e in      best 0.115 planted middle 0.124 68% 0.084 to 0.167 spread 0.042
+size in   best 2.065 planted middle 2.069 68% 2.021 to 2.118 spread 0.052
+tilt in   best 59.725 planted middle 59.690 68% 56.725 to 62.152 spread 2.722
+parallax  best 18.542 planted middle 18.543 68% 18.509 to 18.577 spread 0.035
+chi2      best 40.330 planted middle 36.279 68% 27.736 to 45.055 spread 8.738
+correlation of the two sizes 0.31

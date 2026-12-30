@@ -1,0 +1,20 @@
+header  all 24                       jump 96.5 +- 7.3 (P 840, mass 3.16)
+header  without 2006-02-22           jump 96.0 +- 7.6 (P 836, mass 3.17)
+header  old spectra with snr>12      jump 97.5 +- 7.5 (P 842, mass 3.16)
+header  only 2004 as old             jump 88.6 +- 12.4 (P 832, mass 3.16)
+header  only Feb 2006                jump 62.0 +- 9.7 (P 827, mass 3.15)
+header  only July 2006               jump 103.5 +- 17.6 (P 832, mass 3.16)
+header  without lowest (2006-02-07)  jump 97.8 +- 7.8 (P 843, mass 3.16)
+ours    all 24                       jump 112.7 +- 6.7 (P 842, mass 3.21)
+ours    without 2006-02-22           jump 112.9 +- 6.9 (P 845, mass 3.21)
+ours    old spectra with snr>12      jump 112.8 +- 6.9 (P 842, mass 3.21)
+ours    only 2004 as old             jump 104.7 +- 11.5 (P 830, mass 3.19)
+ours    only Feb 2006                jump 92.1 +- 9.0 (P 834, mass 3.20)
+ours    only July 2006               jump 107.7 +- 15.7 (P 830, mass 3.19)
+ours    without lowest (2006-02-07)  jump 111.0 +- 7.2 (P 838, mass 3.21)
+
+header jump 46 +- 10: no drift chi2 65.1, with drift 60.7 (better by 4.4); drift 2.92 +- 0.92 m/s/yr; P 836 e 0.31 mass 3.19
+header jump 46 +- 14: no drift chi2 64.1, with drift 60.7 (better by 3.5); drift 2.78 +- 1.11 m/s/yr; P 836 e 0.31 mass 3.19
+header jump 46 +- 20: no drift chi2 62.9, with drift 60.5 (better by 2.3); drift 2.53 +- 1.36 m/s/yr; P 836 e 0.31 mass 3.19
+normal jump, no drift              P 826+-6 e 0.35+-0.07 w 167 Om 39 i 136 m 3.16+-0.23 K 58 | chi2 sky 43.3 speeds 20.9 sum 64.1 | -3396.1+-6.2 -3332.2+-2.5
+acceleration on the sky: east 0.0072 +- 0.0085 north 0.0006 +- 0.0065 mas/yr2 = 2.2 +- 2.6 and 0.2 +- 2.0 m/s per year

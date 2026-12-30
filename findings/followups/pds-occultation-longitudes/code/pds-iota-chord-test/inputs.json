@@ -1,0 +1,45 @@
+[
+  {
+    "name": "all.zip",
+    "url": "https://sbnarchive.psi.edu/pds4/non_mission/smallbodiesoccultations_V4_0.zip",
+    "sha256": "751e562971b7f4ba5dd90880c305eef5737c7c173bfad7d66d56d0c50bbfc169"
+  },
+  {
+    "name": "older.zip",
+    "url": "https://occultations.org/sw/occult/Asteroid_Observations_preDoublesChange.zip",
+    "sha256": "70c87e98269c89b28537cd354356e02a2f9c726cd4a36e1c96a25b44175b8f6e"
+  },
+  {
+    "name": "iota.zip",
+    "url": "https://occultations.org/sw/occult/Asteroid_Observations.zip",
+    "sha256": "ab7f846c756da77c134e54177cdba6cadccb5f1349483d1f1a08b7ddd34dd01d"
+  },
+  {
+    "name": "rwo.txt",
+    "url": "https://neo.ssa.esa.int/PSDB-portlet/download?file=99942.rwo&tab=observations&fileType=RWO",
+    "sha256": "4914aef32fac616fa5ce83e2cd0b2315dc2961b9fd0269ffd6672f8d52e743bb"
+  },
+  {
+    "name": "apophis2.json",
+    "url": "https://data.minorplanetcenter.net/api/get-obs",
+    "sha256": "743bdbbbbd3ea2611bee9aa8be19bcd085d2273d06fc49efc7ea6d1df154e439",
+    "json": {
+      "desigs": [
+        "99942"
+      ],
+      "output_format": [
+        "OBS80"
+      ]
+    }
+  },
+  {
+    "name": "audit1.csv",
+    "url": "https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/pds-occultation-longitudes/audit1.csv",
+    "sha256": "1ac569940e8c40be188081cfaf1695551d97c8e81350c89be7c31b0ed634db0e"
+  },
+  {
+    "name": "audit2.csv",
+    "url": "https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/pds-occultation-longitudes/audit2.csv",
+    "sha256": "3f7442da8f5186363ea41d44491ab9257cf80747bac60d9efa3e227ef9595969"
+  }
+]

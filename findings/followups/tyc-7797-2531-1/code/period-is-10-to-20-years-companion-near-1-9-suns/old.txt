@@ -1,0 +1,55 @@
+extra speed noise 0.55
+1998 position False best chi2 80.3 P 13.34 e 0.34 companion 1.87 star 1.23
+   P   6.0 chi2 +133.4 companion 1.19 e 0.36 | motion 1998.5-2015 expected -14.50 2.51, seen -15.07 1.39
+   P   7.0 chi2  +54.1 companion 1.35 e 0.25 | motion 1998.5-2015 expected -14.51 2.11, seen -15.07 1.39
+   P   8.0 chi2  +24.9 companion 1.48 e 0.21 | motion 1998.5-2015 expected -14.50 2.16, seen -15.07 1.39
+   P   9.0 chi2  +11.6 companion 1.58 e 0.21 | motion 1998.5-2015 expected -14.54 1.98, seen -15.07 1.39
+   P  10.0 chi2   +5.2 companion 1.67 e 0.24 | motion 1998.5-2015 expected -14.56 1.68, seen -15.07 1.39
+   P  11.0 chi2   +2.0 companion 1.74 e 0.27 | motion 1998.5-2015 expected -14.54 1.57, seen -15.07 1.39
+   P  12.0 chi2   +0.5 companion 1.80 e 0.30 | motion 1998.5-2015 expected -14.52 1.64, seen -15.07 1.39
+   P  13.4 chi2   +0.0 companion 1.87 e 0.35 | motion 1998.5-2015 expected -14.52 1.69, seen -15.07 1.39
+   P  15.0 chi2   +0.5 companion 1.94 e 0.39 | motion 1998.5-2015 expected -14.54 1.66, seen -15.07 1.39
+   P  17.0 chi2   +1.7 companion 2.02 e 0.43 | motion 1998.5-2015 expected -14.57 1.51, seen -15.07 1.39
+   P  20.0 chi2   +4.0 companion 2.10 e 0.49 | motion 1998.5-2015 expected -14.62 1.06, seen -15.07 1.39
+   P  25.0 chi2   +7.6 companion 2.21 e 0.56 | motion 1998.5-2015 expected -14.56 0.99, seen -15.07 1.39
+   P  30.0 chi2  +10.6 companion 2.29 e 0.61 | motion 1998.5-2015 expected -14.52 1.13, seen -15.07 1.39
+   P  40.0 chi2  +15.1 companion 2.40 e 0.67 | motion 1998.5-2015 expected -14.48 1.30, seen -15.07 1.39
+   P  60.0 chi2  +20.6 companion 2.53 e 0.75 | motion 1998.5-2015 expected -14.46 1.46, seen -15.07 1.39
+   P 100.0 chi2  +25.9 companion 2.65 e 0.82 | motion 1998.5-2015 expected -14.44 1.57, seen -15.07 1.39
+   P 200.0 chi2  +30.9 companion 2.77 e 0.89 | motion 1998.5-2015 expected -14.43 1.67, seen -15.07 1.39
+   two equal normal stars         chi2 -0.9 P 12.1 companion 1.85 star 1.30
+   one normal star                chi2 +0.4 P 9.7 companion 1.43 star 0.90
+   normal star + white dwarf 0.6  chi2 -1.3 P 11.3 companion 1.79 star 1.29
+   normal star + white dwarf 1.0  chi2 -0.4 P 12.9 companion 1.90 star 1.31
+   all orbits: P 14.5 (68% 11.6 to 17.1, 95% 9.8 to 20.9)
+      companion 1.91 (68% 1.66 to 2.21, 95% 1.46 to 2.51) e 0.38 (68% 0.29 to 0.43, 95% 0.23 to 0.51)
+      companion / star 1.54 (68% 1.29 to 1.89, 95% 1.13 to 2.42) star 1.24 (68% 0.89 to 1.66, 95% 0.65 to 2.16) | chain spread 0.06, above 1.38: 99.3%, below 1.2: 0.0%, P above 20: 3.1%, companion lighter than the star: 0.0%
+1998 position True best chi2 81.7 P 13.31 e 0.34 companion 1.87 star 1.23
+   P   6.0 chi2 +139.2 companion 1.19 e 0.36 | motion 1998.5-2015 expected -14.50 2.51, seen -15.07 1.39
+   P   7.0 chi2  +56.3 companion 1.36 e 0.25 | motion 1998.5-2015 expected -14.51 2.11, seen -15.07 1.39
+   P   8.0 chi2  +27.4 companion 1.48 e 0.21 | motion 1998.5-2015 expected -14.50 2.16, seen -15.07 1.39
+   P   9.0 chi2  +12.8 companion 1.59 e 0.21 | motion 1998.5-2015 expected -14.54 1.98, seen -15.07 1.39
+   P  10.0 chi2   +5.0 companion 1.67 e 0.24 | motion 1998.5-2015 expected -14.57 1.67, seen -15.07 1.39
+   P  11.0 chi2   +1.6 companion 1.74 e 0.27 | motion 1998.5-2015 expected -14.54 1.57, seen -15.07 1.39
+   P  12.0 chi2   +0.4 companion 1.80 e 0.30 | motion 1998.5-2015 expected -14.52 1.64, seen -15.07 1.39
+   P  13.4 chi2   +0.0 companion 1.88 e 0.34 | motion 1998.5-2015 expected -14.52 1.69, seen -15.07 1.39
+   P  15.0 chi2   +0.3 companion 1.95 e 0.39 | motion 1998.5-2015 expected -14.54 1.66, seen -15.07 1.39
+   P  17.0 chi2   +1.2 companion 2.02 e 0.43 | motion 1998.5-2015 expected -14.57 1.51, seen -15.07 1.39
+   P  20.0 chi2   +3.7 companion 2.09 e 0.49 | motion 1998.5-2015 expected -14.62 1.07, seen -15.07 1.39
+   P  25.0 chi2   +7.8 companion 2.20 e 0.56 | motion 1998.5-2015 expected -14.56 1.00, seen -15.07 1.39
+   P  30.0 chi2  +10.5 companion 2.28 e 0.61 | motion 1998.5-2015 expected -14.52 1.14, seen -15.07 1.39
+   P  40.0 chi2  +14.8 companion 2.40 e 0.67 | motion 1998.5-2015 expected -14.49 1.30, seen -15.07 1.39
+   P  60.0 chi2  +20.4 companion 2.53 e 0.75 | motion 1998.5-2015 expected -14.46 1.45, seen -15.07 1.39
+   P 100.0 chi2  +25.9 companion 2.66 e 0.82 | motion 1998.5-2015 expected -14.44 1.57, seen -15.07 1.39
+   P 200.0 chi2  +31.2 companion 2.78 e 0.89 | motion 1998.5-2015 expected -14.43 1.66, seen -15.07 1.39
+   two equal normal stars         chi2 -0.8 P 11.8 companion 1.84 star 1.31
+   one normal star                chi2 +1.0 P 10.2 companion 1.40 star 0.81
+   normal star + white dwarf 0.6  chi2 -1.3 P 11.0 companion 1.79 star 1.30
+   normal star + white dwarf 1.0  chi2 -0.3 P 12.7 companion 1.90 star 1.31
+   all orbits: P 13.1 (68% 10.9 to 16.0, 95% 9.6 to 19.7)
+      companion 1.86 (68% 1.60 to 2.17, 95% 1.38 to 2.44) e 0.33 (68% 0.27 to 0.41, 95% 0.22 to 0.48)
+      companion / star 1.50 (68% 1.28 to 1.83, 95% 1.14 to 2.35) star 1.25 (68% 0.90 to 1.62, 95% 0.61 to 2.00) | chain spread 0.05, above 1.38: 97.4%, below 1.2: 0.1%, P above 20: 2.3%, companion lighter than the star: 0.3%
+
+real	0m32.413s
+user	4m12.178s
+sys	0m0.187s

@@ -1,0 +1,27 @@
+HD13724    jump 74 +- 16  HARPS slope -38.13 +- 0.58 m/s/yr scatter 5.8  drift expected over 12 yr -458
+HD117207   jump 72 +- 13  HARPS slope -8.36 +- 0.73 m/s/yr scatter 11.2  drift expected over 12 yr -100
+HD114386   jump 56 +- 24  HARPS slope -5.47 +- 1.44 m/s/yr scatter 13.1  drift expected over 12 yr -66
+HD207700   jump 11 +- 5  HARPS slope -3.41 +- 0.12 m/s/yr scatter 1.8  drift expected over 12 yr -41
+HD222595   jump 26 +- 8  HARPS slope -2.90 +- 1.05 m/s/yr scatter 6.0  drift expected over 12 yr -35
+HD145666   jump 57 +- 5  HARPS slope -2.08 +- 1.15 m/s/yr scatter 4.8  drift expected over 12 yr -25
+HD178787   jump 56 +- 7  HARPS slope -1.21 +- 0.49 m/s/yr scatter 3.6  drift expected over 12 yr -15
+HD144585   jump 51 +- 2  HARPS slope -0.58 +- 0.16 m/s/yr scatter 2.3  drift expected over 12 yr -7
+HD71479    jump 43 +- 6  HARPS slope -0.54 +- 0.15 m/s/yr scatter 2.4  drift expected over 12 yr -6
+HD100508   jump 72 +- 7  HARPS slope -0.36 +- 0.66 m/s/yr scatter 5.1  drift expected over 12 yr -4
+HD6348     jump 41 +- 9  HARPS slope -0.15 +- 0.15 m/s/yr scatter 1.8  drift expected over 12 yr -2
+HD108309   jump 62 +- 4  HARPS slope 0.03 +- 0.10 m/s/yr scatter 1.5  drift expected over 12 yr 0
+HD85390    jump 49 +- 2  HARPS slope 0.65 +- 0.09 m/s/yr scatter 3.1  drift expected over 12 yr 8
+HD114729   jump 46 +- 8  HARPS slope 0.96 +- 0.39 m/s/yr scatter 9.5  drift expected over 12 yr 12
+HD10647    jump 70 +- 8  HARPS slope 1.33 +- 0.63 m/s/yr scatter 10.1  drift expected over 12 yr 16
+HD185615   jump 60 +- 9  HARPS slope 1.75 +- 0.18 m/s/yr scatter 2.0  drift expected over 12 yr 21
+HD181433   jump 48 +- 7  HARPS slope 1.94 +- 0.34 m/s/yr scatter 12.6  drift expected over 12 yr 23
+HD45364    jump 79 +- 10  HARPS slope 2.09 +- 0.34 m/s/yr scatter 12.1  drift expected over 12 yr 25
+HD104263   jump 95 +- 12  HARPS slope 3.18 +- 0.13 m/s/yr scatter 1.3  drift expected over 12 yr 38
+HD63765    jump 64 +- 10  HARPS slope 3.55 +- 0.84 m/s/yr scatter 10.1  drift expected over 12 yr 43
+HD70642    jump 68 +- 7  HARPS slope 4.65 +- 0.51 m/s/yr scatter 4.4  drift expected over 12 yr 56
+HD97037    jump 177 +- 4  HARPS slope 10.31 +- 0.18 m/s/yr scatter 3.1  drift expected over 12 yr 124
+HD221146   jump 195 +- 7  HARPS slope 10.71 +- 0.13 m/s/yr scatter 2.3  drift expected over 12 yr 129
+HD7449     jump 299 +- 10  HARPS slope 12.10 +- 0.69 m/s/yr scatter 18.9  drift expected over 12 yr 145
+HD9796     jump 247 +- 9  HARPS slope 21.04 +- 0.20 m/s/yr scatter 2.8  drift expected over 12 yr 252
+flat in HARPS: 9 median jump 51.3, scatter 12.3 [np.float64(41.0), np.float64(43.0), np.float64(45.9), np.float64(49.1), np.float64(51.3), np.float64(55.6), np.float64(62.1), np.float64(70.0), np.float64(72.3)]
+correlation 0.5382969207682395

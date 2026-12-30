@@ -1,0 +1,94 @@
+{
+ "star": {
+  "ra_deg": 342.2681820769582,
+  "dec_deg": -18.451648000700025,
+  "epoch_mjd": 57936.375,
+  "G": 13.774,
+  "BP": 14.737,
+  "RP": 12.759,
+  "Tmag": 12.751,
+  "Ks": 10.556,
+  "teff_tic": 3798,
+  "distance_pc": 148.1,
+  "neighbour_G": 16.424
+ },
+ "earlier": {
+  "kostov": {
+   "doi": "10.3847/1538-4365/ade2d8"
+  },
+  "vsx": {
+   "name": "ASASSN-V J224904.36-182705.8",
+   "type": "ROT",
+   "period_d": 1.7068
+  },
+  "review": {
+   "id": "R8116",
+   "period_d": 1.7082837,
+   "period_err_d": 2.2e-06,
+   "gaia_period_d": 973.314,
+   "published_utc": "2026-12-29T08:26:44Z",
+   "commit": "2e5a173a",
+   "sectors_with_eclipses": 6,
+   "rival_chi2": 99,
+   "clock": "open"
+  }
+ },
+ "prior_art": [
+  [
+   "GitHub, code search by TIC, Gaia and ASAS-SN names",
+   "**The nearest earlier work.** Snowstar38, *eclipses-by-appointment*, review R8116 (commit 2e5a173a, 29 December 2026, 08:26 UTC) lists this star as a confirmed eclipsing system of 1.7082837 d with \"the wide companion\" of Gaia, 973.314 d. It says that its eclipse times are not precise enough to show whether the pair follows Gaia's orbit"
+  ],
+  [
+   "Gaia DR4 binary-star table",
+   "**The outer orbit is published here**, in two versions (Orbital and OrbitalAlternative). No word on an inner pair"
+  ],
+  [
+   "VizieR (CfA mirror), VSX",
+   "ASASSN-V J224904.36-182705.8, type **ROT** (rotation), 1.7068 d. Not listed as an eclipsing binary or a triple"
+  ],
+  [
+   "VizieR, Kostov et al. (2025), TESS Ten Thousand Catalog",
+   "Only in table 2, the machine-made list of about 900,000 unvetted targets, which gives no period. Not in table 3, the new eclipsing binaries, nor in table 4, the known ones"
+  ],
+  [
+   "Prša et al. (2022), TESS eclipsing binaries; ZTF periodic variables; WDS; Gaia DR3 variability tables (VizieR)",
+   "No match within 21″"
+  ],
+  [
+   "Oddo et al. (2025), eclipsing pairs of M dwarfs from TESS, full table",
+   "No row for this star"
+  ],
+  [
+   "ExoFOP-TESS",
+   "No TOI, no CTOI, no imaging, no spectra"
+  ],
+  [
+   "Skydex: the local copy, and the main branch on GitHub at commit 3e2c4157 (2026-12-29), all files; pull requests and issues",
+   "No entry and no table row by TIC, Gaia, 2MASS or ASAS-SN name"
+  ],
+  [
+   "Zenodo and DataCite, by four names",
+   "No record"
+  ],
+  [
+   "Zenodo, files inside the catalogues of triples: Boubée 25597508; Roberts 25600783, 25623996, 25704329 and 25668010",
+   "No row for this star. PDF files were not searched"
+  ],
+  [
+   "Pate, Zenodo 25662858 (version 1.4.0)",
+   "**Could not be checked: under embargo until 2030-12-17.** Its public description says that TESS eclipse times were compared with the Gaia DR4 orbits of 3,155 eclipsing binaries and follow them in 207 stars, which are not named there. This star could be among them"
+  ],
+  [
+   "arXiv and OpenAlex, by TIC and Gaia numbers",
+   "No paper. Such searches cover titles and abstracts, hardly ever tables"
+  ],
+  [
+   "SIMBAD",
+   "**No answer** on 2026-12-29: the servers in Strasbourg returned an error page, the CfA mirror timed out"
+  ],
+  [
+   "Not checked",
+   "SIMBAD, the files of Pate, ADS full text"
+  ]
+ ]
+}

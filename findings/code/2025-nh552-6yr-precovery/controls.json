@@ -1,0 +1,106 @@
+{
+  "raw_ori_provenance": {
+    "status": "pass",
+    "all_claimed_epochs_verified": true,
+    "note": "Targeted raw_ori verification passed for 3/3 2019 DECam CCD 15 HDU 25 exposures (871326, 871626, 891407; EXTNAME S16; DATASUM=OK, CHECKSUM=OK). Additionally, 19/19 August 2019 detections are independently cataloged in the public MPC ITF (RL00k68).",
+    "exposures": [
+      {
+        "epoch": "2019-07-08",
+        "expnum": 871326,
+        "ccdnum": 15,
+        "hdu": 25,
+        "extname": "S16",
+        "date_obs": "2019-07-08T07:30:41.784915",
+        "datasum_ok": true,
+        "checksum_ok": true,
+        "size_bytes": 7799040
+      },
+      {
+        "epoch": "2019-07-09",
+        "expnum": 871626,
+        "ccdnum": 15,
+        "hdu": 25,
+        "extname": "S16",
+        "date_obs": "2019-07-09T09:07:10.121750",
+        "datasum_ok": true,
+        "checksum_ok": true,
+        "size_bytes": 8058240
+      },
+      {
+        "epoch": "2019-08-29",
+        "expnum": 891407,
+        "ccdnum": 15,
+        "hdu": 25,
+        "extname": "S16",
+        "date_obs": "2019-08-29T02:59:11.843481",
+        "datasum_ok": true,
+        "checksum_ok": true,
+        "size_bytes": 7747200
+      }
+    ]
+  },
+  "contamination": {
+    "status": "clear",
+    "all_claimed_epochs_clear": true,
+    "gaia_dr3_15as_2019_07_08": "0 sources",
+    "gaia_dr3_15as_2019_08_29": "nearest G=16.50 at 6.88 arcsec",
+    "ned_15as_2019_07_08": "0 sources",
+    "note": "All fitted 2019 epochs are clear of static contaminants (0 Gaia DR3 and 0 NED sources within 15 arcsec on 2019-07-08; nearest Gaia DR3 star on 2019-08-29 is 6.88 arcsec away). The previously tested 2021-09-12/13 epoch (Gaia G=15.34 star halo at 3.69-7.35 arcsec) was refuted and completely removed from the fit and assets."
+  },
+  "empirical_controls": {
+    "status": "pass",
+    "all_claimed_epochs_pass": true,
+    "epochs": [
+      {
+        "epoch": "2019-08-29 (MPC ITF RL00k68, 19 obs)",
+        "source": "public MPC ITF tracklet RL00k68 (4 overlapping exposure timestamps deduplicated against local stack)",
+        "z_fixed": 13.12,
+        "z_peak": 27.98,
+        "split_halves_z": [
+          12.21,
+          11.12
+        ],
+        "jackknife_min": 11.55,
+        "shifted_max": 3.52,
+        "reverse_z": 1.93,
+        "note": "Independent MPC ITF tracklet confirms the moving source; 2019-08-29 stack was excluded from the fit to avoid double-counting with RL00k68."
+      },
+      {
+        "epoch": "2019-07-08 (2 half-night detections fitted)",
+        "source": "DECam VR archival stack",
+        "z_fixed": 6.52,
+        "shifted_max": 3.52,
+        "reverse_z": 1.93,
+        "note": "Two clean half-night positions (2019-07-08) included in the 31-observation fit; 7 July 2019 (Z=2.93) and noisy first half of 9 July 2019 (1.24 arcsec offset) were excluded."
+      }
+    ]
+  },
+  "excluded_refuted_2021_epoch": {
+    "nights": [
+      "2021-09-12",
+      "2021-09-13"
+    ],
+    "ccd": 19,
+    "status": "REFUTED_AND_DROPPED",
+    "gaia_star_blend": "G=15.34 at 3.69-7.35 arcsec",
+    "alard_lupton_far_subset": {
+      "n_exposures": 9,
+      "z_peak": 2.46,
+      "z_rev_max": 1.05,
+      "jackknife_min_z": 1.24,
+      "passed": false
+    },
+    "alard_lupton_all_subset": {
+      "n_exposures": 17,
+      "z_peak": 4.39,
+      "z_half1": 0.34,
+      "z_half2": 8.73,
+      "z_rev_max": 3.23,
+      "offset_as": [
+        -3.2,
+        3.7
+      ],
+      "passed": false
+    }
+  }
+}

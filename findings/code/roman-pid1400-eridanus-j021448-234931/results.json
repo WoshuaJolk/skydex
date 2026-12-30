@@ -1,0 +1,468 @@
+{
+  "finding_id": "roman-pid1400-eridanus-j021448-234931",
+  "generated_utc": "2026-12-29T18:45:03Z",
+  "cosmology": "FlatLambdaCDM(H0=70.0, Om0=0.3)",
+  "program": 1400,
+  "field": "Eridanus Wide Tier (F158, skycell 035m24x61y55; outside Euclid DR1 and Subaru HSC)",
+  "search_scope": {
+    "freeze_txt_sha256": "90035b93f005732ebeae3e3e5c5a9813fdf1331baa0bb7f6daf41376b53b8d8c",
+    "skycells_swept": 700,
+    "area_swept_deg2": 4.08,
+    "targets_attempted_total": 1725,
+    "targets_attempted_by_field": {
+      "3_Eridanus_Wide": 1336,
+      "4_Sculptor_Wide": 254,
+      "2_NGC1052_Cetus_Wide": 135
+    },
+    "targets_scored_ok": 1491,
+    "targets_scored_ok_by_field": {
+      "3_Eridanus_Wide": 1174,
+      "4_Sculptor_Wide": 219,
+      "2_NGC1052_Cetus_Wide": 98
+    },
+    "novel_targets_scored": 1468,
+    "prior_art_controls_in_footprint": 23,
+    "prior_art_controls_recovered_ge22": 4,
+    "prior_art_controls_recovered_ge20": 4,
+    "prior_art_controls_recovered_ge15": 12,
+    "prior_skydex_credit_note": "One other initially shortlisted Eridanus target (DESI J021728.35-165844.6, z_spec = 0.7777) was previously examined and rejected in Skydex PR #5275 (`roman-p1400-south-f158-two-lens-leads`) as a crowded galaxy group / merger companion blend beaten by a 3-blob model. Our own multi-start 3-blob fit independently confirmed that rejection, so J021728.35 was dropped from this submission (and swept tile 035m21x63y49 also overlaps PR #5275). Skycell 035m24x61y55 and Roman J021448.17-234931.4 have zero coordinate or J-name matches in Skydex."
+  },
+  "matched_controls": {
+    "selection_bar": "combined_score >= 22.0 AND res_peak_snr >= 12.0 AND delta_bic_eff_ring >= +50.0 AND delta_bic_eff_pair >= +10.0",
+    "n_controls": 4,
+    "n_skycells_covered": 1,
+    "n_lens_skycells": 1,
+    "n_full_bar_passes": 0,
+    "median_screener_score": 14.97,
+    "max_delta_bic_eff_ring": 85.0,
+    "sample_disclosure": "Because targets_wide_tier.csv contained no other massive W1 < 17.8 LS-DR10 DEV/SER galaxies on skycell 035m24x61y55, all 4 controls are bright isolated extended Roman F158 galaxies drawn directly from skycell 035m24x61y55 (z_phot = -1.0).",
+    "controls": [
+      {
+        "id": "ROMAN_CTRL_035m24x61y55_3394_3133",
+        "skycell": "035m24x61y55",
+        "same_skycell_as_lens": true,
+        "band": "F158",
+        "ra": 33.718591,
+        "dec": -23.842008,
+        "z_phot": -1.0,
+        "combined_score": 16.32,
+        "n_az_peaks": 4,
+        "tang_ratio": 1.18,
+        "res_peak_snr": 15.6,
+        "sie_rchi2": 1.819,
+        "delta_bic_eff_ring": 85.0,
+        "delta_bic_eff_pair": 7.2,
+        "passes_full_lens_bar": false
+      },
+      {
+        "id": "ROMAN_CTRL_035m24x61y55_241_2918",
+        "skycell": "035m24x61y55",
+        "same_skycell_as_lens": true,
+        "band": "F158",
+        "ra": 33.771222,
+        "dec": -23.845588,
+        "z_phot": -1.0,
+        "combined_score": 4.76,
+        "n_az_peaks": 2,
+        "tang_ratio": 0.67,
+        "res_peak_snr": 49.4,
+        "sie_rchi2": 2.087,
+        "delta_bic_eff_ring": -238.4,
+        "delta_bic_eff_pair": -266.6,
+        "passes_full_lens_bar": false
+      },
+      {
+        "id": "ROMAN_CTRL_035m24x61y55_2802_4663",
+        "skycell": "035m24x61y55",
+        "same_skycell_as_lens": true,
+        "band": "F158",
+        "ra": 33.728639,
+        "dec": -23.818694,
+        "z_phot": -1.0,
+        "combined_score": 16.55,
+        "n_az_peaks": 3,
+        "tang_ratio": 0.88,
+        "res_peak_snr": 16.3,
+        "sie_rchi2": 1.517,
+        "delta_bic_eff_ring": -71.0,
+        "delta_bic_eff_pair": -34.4,
+        "passes_full_lens_bar": false
+      },
+      {
+        "id": "ROMAN_CTRL_035m24x61y55_1464_3929",
+        "skycell": "035m24x61y55",
+        "same_skycell_as_lens": true,
+        "band": "F158",
+        "ra": 33.750903,
+        "dec": -23.830032,
+        "z_phot": -1.0,
+        "combined_score": 13.62,
+        "n_az_peaks": 2,
+        "tang_ratio": 0.81,
+        "res_peak_snr": 24.2,
+        "sie_rchi2": 1.936,
+        "delta_bic_eff_ring": -17.0,
+        "delta_bic_eff_pair": -195.1,
+        "passes_full_lens_bar": false
+      }
+    ]
+  },
+  "gate0_outages_disclosed": [
+    "ESA Gaia DR3 TAP was HTTP 503, so field-star Gaia DR3 WCS alignment was verified via Harvard CfA VizieR (`vizier.cfa.harvard.edu`, `I/355/gaiadr3`; 6 stars, median offset 0.0349\", CLEAR)."
+  ],
+  "system": {
+    "name": "Roman J021448.17-234931.4",
+    "ls_id": "10000_197485_5889",
+    "subfield": "3_Eridanus_Wide",
+    "skycell": "035m24x61y55",
+    "band": "F158",
+    "ra": 33.700718,
+    "dec": -23.825392,
+    "z_l": 0.9871,
+    "z_err": 0.07,
+    "screener_metrics": {
+      "combined_score": 28.66,
+      "n_az_peaks": 4,
+      "tang_ratio": 0.9,
+      "best_r_as": 1.1,
+      "ring_frac": 0.639
+    },
+    "nearest_prior_art": "lenscat:DESJ0213-2413 | J0213-2413",
+    "nearest_prior_art_arcsec": 1988.8,
+    "nearest_prior_art_meta": {
+      "source": "lenscat",
+      "name": "DESJ0213-2413 | J0213-2413",
+      "grade": "probable"
+    },
+    "n_visits": 2,
+    "visits": [
+      {
+        "fsn": "r01400_p_v01142036001013_035m24x61y55_f158",
+        "exp_s": 199.99,
+        "start_utc": "2026-12-28T05:24:55",
+        "sky_sig": 0.02117,
+        "detectors": [
+          "WFI07",
+          "WFI08",
+          "WFI09"
+        ],
+        "n_l2_exp": 4,
+        "roll_deg": 236.68,
+        "arc_snr": 121.1,
+        "ctr_snr": 29.8,
+        "target_detectors": [
+          "WFI07",
+          "WFI08",
+          "WFI09"
+        ]
+      },
+      {
+        "fsn": "r01400_p_v01142036001012_035m24x61y55_f158",
+        "exp_s": 131.11,
+        "start_utc": "2026-12-28T05:19:19",
+        "sky_sig": 0.02847,
+        "detectors": [
+          "WFI16",
+          "WFI17",
+          "WFI18"
+        ],
+        "n_l2_exp": 3,
+        "roll_deg": 236.68,
+        "arc_snr": 93.5,
+        "ctr_snr": 17.6,
+        "target_detectors": [
+          "WFI18"
+        ]
+      }
+    ],
+    "visit_timing": {
+      "min_gap_min": 5.6,
+      "total_span_min": 5.6,
+      "detectors_differ_across_visits": true,
+      "target_detectors_disjoint": true
+    },
+    "visit_corr": 0.982,
+    "psf_fwhm_px": 3.0,
+    "psf_nstars": 25,
+    "f_corr_var": 3.573,
+    "deflector": {
+      "x0": 0.0087,
+      "y0": -0.0217,
+      "re1_as": 0.338,
+      "n1": 3.37,
+      "q1": 0.839,
+      "phi1_deg": 71.5,
+      "re2_as": 1.401,
+      "n2": 0.5,
+      "q2": 0.727,
+      "phi2_deg": 70.9,
+      "def_total_ab": 19.274
+    },
+    "bar_ring_diagnostics": {
+      "inner_m2_amp": 0.051,
+      "inner_pa_deg": 65.3,
+      "primary_arc_pa_deg": 71.4,
+      "delta_pa_deg": 6.2,
+      "deflector_min_q": 0.727,
+      "strong_bar_flag": false
+    },
+    "roman_arc_ab": 22.759,
+    "roman_def_core_ab": 20.056,
+    "models": {
+      "n_pix": 2849,
+      "f_corr_var": 3.573,
+      "n_eff": 797.48,
+      "sie": {
+        "x_l": -0.0292,
+        "y_l": -0.1417,
+        "mass_light_offset_arcsec": 0.1258,
+        "theta_E_arcsec": 1.0111,
+        "q_l": 0.6837,
+        "phi_l_deg": 118.57,
+        "g1": -0.0112,
+        "g2": -0.0245,
+        "gamma_ext": 0.027,
+        "src_x": -0.0351,
+        "src_y": 0.1862,
+        "src_re": 0.0365,
+        "chi2": 9472.74,
+        "rchi2": 3.34,
+        "k": 13,
+        "bic": 9576.16,
+        "chi2_eff": 2651.56,
+        "bic_eff": 2738.42,
+        "bound_hits": [
+          "y_l=lo(-0.142)",
+          "src_q=lo(0.25)"
+        ]
+      },
+      "unlensed_ring": {
+        "r0_arcsec": 0.9764,
+        "q": 0.35,
+        "n_starts": 5,
+        "chi2": 34110.48,
+        "rchi2": 12.019,
+        "k": 11,
+        "bic": 34197.98,
+        "chi2_eff": 9546.73,
+        "bic_eff": 9620.23,
+        "delta_bic_sie_favored": 24621.82,
+        "delta_bic_eff_sie_favored": 6881.81,
+        "bound_hits": [
+          "xc=lo(-0.341)",
+          "yc=hi(0.328)",
+          "q=lo(0.35)",
+          "w_r=lo(0.04)",
+          "a1c=hi(1.5)"
+        ]
+      },
+      "unlensed_2comp_pair": {
+        "n_starts": 8,
+        "chi2": 9801.78,
+        "rchi2": 3.455,
+        "k": 12,
+        "bic": 9897.24,
+        "chi2_eff": 2743.29,
+        "bic_eff": 2823.47,
+        "delta_bic_eff_sie_favored": 85.05,
+        "delta_bic_sie_favored": 321.08
+      },
+      "unlensed_3comp_group": {
+        "n_starts": 8,
+        "chi2": 6438.02,
+        "rchi2": 2.274,
+        "k": 18,
+        "bic": 6581.2,
+        "chi2_eff": 1801.85,
+        "bic_eff": 1922.12,
+        "delta_bic_eff_sie_favored": -816.3,
+        "delta_bic_sie_favored": -2994.96
+      }
+    },
+    "blind_prediction": {
+      "obs_ctr_xy_as": [
+        0.22,
+        -0.88
+      ],
+      "pred_ctr_xy_as": [
+        -0.935,
+        0.22
+      ],
+      "offset_arcsec": 1.595,
+      "offset_roman_px": 29.0,
+      "pred_snr": 4.4,
+      "blind_theta_E": 1.5272
+    },
+    "decam_forced": {
+      "bands": {
+        "g": {
+          "snr_rot": 0.0,
+          "snr_asym": 0.88,
+          "arc_excess_ab": null,
+          "deflector_core_ab": 26.788
+        },
+        "r": {
+          "snr_rot": -0.23,
+          "snr_asym": -0.75,
+          "arc_excess_ab": null,
+          "deflector_core_ab": 24.112
+        },
+        "i": {
+          "snr_rot": 2.33,
+          "snr_asym": 2.99,
+          "arc_excess_ab": 25.655,
+          "deflector_core_ab": 22.704
+        },
+        "z": {
+          "snr_rot": 1.0,
+          "snr_asym": 1.75,
+          "arc_excess_ab": null,
+          "deflector_core_ab": 21.723
+        }
+      },
+      "colors": {
+        "def_g_r": 2.676,
+        "def_r_z": 2.389,
+        "def_g_z": 5.065,
+        "def_z_roman": 1.667
+      }
+    },
+    "cosmology": "FlatLambdaCDM(H0=70.0, Om0=0.3)",
+    "mass_table": [
+      {
+        "z_s": 1.5,
+        "M_E_1e11_Msun": 8.265,
+        "sigma_SIS_kms": 374.4
+      },
+      {
+        "z_s": 2.0,
+        "M_E_1e11_Msun": 5.614,
+        "sigma_SIS_kms": 308.5
+      },
+      {
+        "z_s": 2.5,
+        "M_E_1e11_Msun": 4.715,
+        "sigma_SIS_kms": 282.8
+      },
+      {
+        "z_s": 3.0,
+        "M_E_1e11_Msun": 4.261,
+        "sigma_SIS_kms": 268.8
+      }
+    ],
+    "elapsed_s": 48.0,
+    "gaia_dr3_wcs_check": {
+      "status": "CLEAR",
+      "source": "Gaia DR3 (I/355/gaiadr3 via vizier.cfa.harvard.edu)",
+      "n_gaia_queried": 23,
+      "n_matched": 6,
+      "median_dx_px": -0.435,
+      "median_dy_px": -0.461,
+      "median_offset_arcsec": 0.0349,
+      "rms_offset_arcsec": 0.0662
+    },
+    "grade": "Grade B",
+    "r_init_arcsec": 1.05,
+    "fit_config": {
+      "r_min_sie": 0.45,
+      "r_max_sie": 1.75,
+      "arc_masks": [
+        [
+          -0.9,
+          0.65,
+          0.45
+        ],
+        [
+          0.35,
+          0.95,
+          0.45
+        ],
+        [
+          0.2,
+          -1.0,
+          0.45
+        ]
+      ],
+      "ext_masks": [
+        [
+          -1.6,
+          -1.25,
+          0.7
+        ],
+        [
+          1.75,
+          1.95,
+          0.7
+        ]
+      ]
+    },
+    "gate0": {
+      "audit_utc": "2026-12-29T19:43:49Z",
+      "name": "Roman J021448.17-234931.4",
+      "id": "10000_197485_5889",
+      "ra": 33.700718,
+      "dec": -23.825392,
+      "lenscat_n_rows": 32843,
+      "lenscat_matches_15as": 0,
+      "lenscat_nearest": "lenscat:DESJ0213-2413 | J0213-2413",
+      "lenscat_nearest_arcsec": 1987.3,
+      "lines2026_n_rows": 579,
+      "lines2026_matches_15as": 0,
+      "lines2026_nearest": "lines2026:J032136.369-371017.41",
+      "lines2026_nearest_arcsec": 70655.0,
+      "skydex_origin_main_lens_entries_checked": 53038,
+      "skydex_matches_30as": 0,
+      "skydex_nearest_id": "at-2022lri-radio-brightening",
+      "skydex_nearest_arcsec": 5936.0,
+      "arxiv_papers_checked": 25,
+      "arxiv_matches": 0,
+      "nagam_kelly_2612_33956_checked": true,
+      "nagam_kelly_2612_33956_matches": 0,
+      "euclid_eclipse_papers_checked": 8,
+      "euclid_eclipse_matches": 0,
+      "openalex_hits": 0,
+      "ned_15as_objects": [
+        {
+          "name": "WISEA J021448.22-234930.2",
+          "otype": "Extragalactic",
+          "ra": 33.70093,
+          "dec": -23.825063,
+          "z": null,
+          "sep_arcsec": 1.37
+        },
+        {
+          "name": "WISEA J021447.39-234921.8",
+          "otype": "Extragalactic",
+          "ra": 33.69746,
+          "dec": -23.822731,
+          "z": null,
+          "sep_arcsec": 14.38
+        }
+      ],
+      "ned_lens_hits": 0,
+      "lenscat_clear": true,
+      "lines2026_clear": true,
+      "skydex_clear": true,
+      "arxiv_live_clear": true,
+      "nagam_kelly_2612_33956_clear": true,
+      "euclid_eclipse_clear": true,
+      "simbad_tap_status": "CLEAR via simbad.idia.ac.za (0 matches within 15\")",
+      "gaia_dr3_tap_status": "CLEAR via vizier.cfa.harvard.edu (6 stars, med_dx=-0.43 px, med_dy=-0.46 px)",
+      "euclid_eclipse_rows_checked": 29246,
+      "euclid_eclipse_nearest_arcsec": 21812.1,
+      "euclid_eclipse_nearest_id": "ECLIPSE-DR1:EUCL-DR1-L014112",
+      "nagam_kelly_2612_33956_fields_checked": 9,
+      "nagam_kelly_2612_33956_nearest_field": "COSMOS (117.58 deg)",
+      "nagam_kelly_2612_33956_table_rows_checked": 98,
+      "nagam_kelly_2612_33956_nearest_arcsec": 420955.5,
+      "euclid_eclipse_dr1_rows": 26662,
+      "euclid_eclipse_q1_rows": 2584,
+      "skydex_jname_matches": 0,
+      "skydex_jname_positive_control_j021728_hits": 2,
+      "simbad_audit_utc": "2026-12-29T23:24:30Z",
+      "simbad_15as_objects": [],
+      "simbad_lens_hits": 0,
+      "simbad_clear": true
+    }
+  }
+}

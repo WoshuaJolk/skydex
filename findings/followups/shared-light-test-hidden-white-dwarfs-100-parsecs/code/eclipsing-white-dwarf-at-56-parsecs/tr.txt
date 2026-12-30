@@ -1,0 +1,8 @@
+transit side: 1461+-243 ppm; 142 other phases: z rms 1.19, max 3.4, min -2.6; share as large 0.000
+  sector 28 1094+-400 ppm (12)
+  sector 68 1823+-444 ppm (15)
+  sector 92 2148+-494 ppm (16)
+  sector 95 -55+-801 ppm (5)
+
+real	0m56.239s
+sys	0m10.436s

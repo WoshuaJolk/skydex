@@ -1,9 +1,9 @@
 ---
 id: five-stars-temporary-infrared-glows
-name: Five stars with temporary infrared glows
+name: Five dwarf stars with temporary infrared excesses
 batch_count: 5
-short_description: "Five Sun-like stars that glowed in infrared for years, perhaps from warm dust"
-claim: "Five G and K dwarfs without excess at 3.4 and 4.6 micron in 2010 brightened by 15 to 39 % at 4.6 micron for about three years or more in NEOWISE. Warm dust near 1,000 K fits the colours. One star already had a strong 12 micron excess in 2010, one also brightened in visible light, and an unrelated red source is not excluded for any single star."
+short_description: "Five G and K dwarfs with infrared excesses lasting years and peak brightening of 15–39% at 4.6 µm"
+claim: "NEOWISE recorded 4.6 µm flux increases of 15–39% lasting about three years or longer in five G and K dwarfs. The colours are consistent with dust near 1,000 K, although a background source could contribute to any of the five measurements."
 claim_type: unconfirmed leads
 kind: temporary-infrared-excess
 uat:
@@ -38,138 +38,44 @@ summary_rows:
     value: "about 1,000 K"
     dim: "±150 K"
 viewer_data:
-  export_pill: "Five infrared glows"
   plot:
+    made_from: {"file": "findings/code/five-stars-temporary-infrared-glows/visits.csv", "x": "year", "y": ["p2"], "err": "pe2", "by": "star"}
     mode: timeseries
-    x_label: "Year"
-    y_label: "Change at 4.6 micron (%)"
     y_ref: 0
+    x_label: "Year"
+    y_label: "Change at 4.6 µm (%)"
     series:
       - label: "J1922"
-        color: "#2563eb"
         style: points
         points:
-          - [2014.31, 2.7, 1.1]
-          - [2014.80, 5.1, 0.7]
-          - [2015.30, 10.4, 0.4]
-          - [2015.79, 13.3, 1.7]
-          - [2016.30, 14.9, 0.9]
-          - [2016.77, 10.7, 0.6]
-          - [2017.30, 8.2, 0.6]
-          - [2017.76, 8.8, 0.7]
-          - [2018.30, 3.1, 1.1]
-          - [2018.75, 1.5, 0.7]
-          - [2019.30, 1.3, 0.7]
-          - [2019.75, 0.8, 1.0]
-          - [2020.30, 0.0, 1.1]
-          - [2020.75, -0.9, 1.3]
-          - [2021.30, -0.4, 1.2]
-          - [2021.75, -0.5, 1.8]
-          - [2022.30, 4.9, 0.7]
-          - [2022.75, -1.1, 1.7]
-          - [2023.30, 0.0, 0.6]
-          - [2023.75, -1.7, 0.9]
-          - [2024.30, -4.3, 1.0]
+          [[2014.312, 2.71, 1.11], [2014.803, 5.1, 0.72], [2015.302, 10.36, 0.44], [2015.786, 13.34, 1.74], [2016.299, 14.92, 0.92], [2016.771, 10.66, 0.62], [2017.303, 8.24, 0.61], [2017.764, 8.84, 0.73],
+           [2018.301, 3.09, 1.11], [2018.751, 1.48, 0.7], [2019.298, 1.34, 0.67], [2019.748, 0.79, 1], [2020.304, 0, 1.1], [2020.753, -0.92, 1.3], [2021.301, -0.37, 1.18], [2021.75, -0.46, 1.84],
+           [2022.298, 4.91, 0.7], [2022.747, -1.1, 1.7], [2023.303, 0, 0.55], [2023.752, -1.73, 0.89], [2024.3, -4.32, 0.98]]
       - label: "J1323"
-        color: "#dc2626"
         style: points
         points:
-          - [2014.09, 2.0, 0.7]
-          - [2014.58, 1.5, 0.9]
-          - [2015.08, 1.6, 1.2]
-          - [2015.57, -0.3, 3.3]
-          - [2016.08, 1.0, 1.4]
-          - [2016.55, 0.6, 1.4]
-          - [2017.09, 0.3, 0.8]
-          - [2017.54, -1.6, 7.8]
-          - [2018.08, 1.5, 1.0]
-          - [2018.53, -1.0, 1.0]
-          - [2019.09, -0.9, 0.9]
-          - [2019.53, -1.5, 0.7]
-          - [2020.08, -0.9, 1.0]
-          - [2020.53, -0.8, 1.7]
-          - [2021.08, 24.9, 1.3]
-          - [2021.52, 38.4, 1.1]
-          - [2022.09, 38.7, 1.1]
-          - [2022.53, 29.6, 6.5]
-          - [2023.08, 21.1, 1.3]
-          - [2023.53, 12.2, 3.7]
-          - [2024.08, -3.7, 6.8]
-          - [2024.52, -6.4, 2.2]
+          [[2014.092, 2.02, 0.75], [2014.579, 1.46, 0.93], [2015.084, 1.55, 1.21], [2015.569, -0.34, 3.26], [2016.083, 0.99, 1.42], [2016.552, 0.62, 1.41], [2017.085, 0.35, 0.76], [2017.539, -1.58, 7.81],
+           [2018.083, 1.46, 1.03], [2018.525, -1.03, 1.01], [2019.087, -0.89, 0.91], [2019.53, -1.49, 0.74], [2020.085, -0.94, 0.98], [2020.527, -0.76, 1.66], [2021.082, 24.94, 1.26], [2021.525, 38.39, 1.1],
+           [2022.086, 38.71, 1.14], [2022.529, 29.57, 6.46], [2023.084, 21.09, 1.28], [2023.526, 12.18, 3.72], [2024.082, -3.73, 6.83], [2024.524, -6.44, 2.24]]
       - label: "J2000"
-        color: "#d97706"
         style: points
         points:
-          - [2014.31, 0.0, 15.0]
-          - [2014.80, 0.1, 2.2]
-          - [2015.30, 0.3, 2.0]
-          - [2015.79, -2.2, 1.8]
-          - [2016.30, -1.4, 1.6]
-          - [2016.77, 16.6, 5.2]
-          - [2017.31, 11.7, 2.4]
-          - [2017.77, 12.7, 1.8]
-          - [2018.30, 14.2, 1.2]
-          - [2018.75, 16.1, 1.6]
-          - [2019.30, 8.6, 2.3]
-          - [2019.75, 7.5, 1.9]
-          - [2020.31, -0.1, 2.6]
-          - [2020.75, -4.9, 2.0]
-          - [2021.30, -3.9, 2.2]
-          - [2021.75, -5.8, 2.4]
-          - [2022.30, -1.6, 3.7]
-          - [2022.75, -3.9, 2.0]
-          - [2023.30, -5.9, 1.9]
-          - [2023.75, -5.6, 1.7]
-          - [2024.30, -2.7, 1.5]
+          [[2014.313, 0, 15.02], [2014.804, 0.09, 2.15], [2015.304, 0.28, 2.05], [2015.787, -2.19, 1.85], [2016.301, -1.42, 1.56], [2016.774, 16.57, 5.17], [2017.306, 11.69, 2.39], [2017.765, 12.72, 1.76],
+           [2018.303, 14.18, 1.2], [2018.753, 16.09, 1.58], [2019.3, 8.64, 2.27], [2019.749, 7.5, 1.9], [2020.305, -0.09, 2.6], [2020.755, -4.9, 1.95], [2021.303, -3.93, 2.18], [2021.752, -5.81, 2.37],
+           [2022.3, -1.55, 3.74], [2022.749, -3.93, 1.98], [2023.304, -5.9, 1.86], [2023.754, -5.55, 1.68], [2024.302, -2.73, 1.47]]
       - label: "J1648"
-        color: "#059669"
         style: points
         points:
-          - [2014.20, 0.4, 0.8]
-          - [2014.70, 0.9, 0.5]
-          - [2015.19, 1.3, 0.8]
-          - [2015.68, 0.3, 0.4]
-          - [2016.19, 0.6, 0.7]
-          - [2016.66, -0.4, 0.5]
-          - [2017.19, 1.5, 0.5]
-          - [2017.65, -1.6, 0.6]
-          - [2018.19, 1.4, 0.4]
-          - [2018.64, -0.4, 0.5]
-          - [2019.19, -0.3, 1.1]
-          - [2019.64, -0.9, 0.7]
-          - [2020.19, -1.8, 1.1]
-          - [2020.64, -0.3, 0.9]
-          - [2021.19, 14.8, 1.1]
-          - [2021.64, 14.8, 0.8]
-          - [2022.19, 11.4, 1.0]
-          - [2022.64, 10.2, 0.5]
-          - [2023.19, 9.0, 0.7]
-          - [2023.64, 6.8, 0.6]
-          - [2024.19, 6.8, 0.5]
+          [[2014.197, 0.39, 0.77], [2014.695, 0.86, 0.51], [2015.188, 1.32, 0.83], [2015.678, 0.35, 0.44], [2016.193, 0.58, 0.75], [2016.661, -0.39, 0.47], [2017.19, 1.51, 0.53], [2017.648, -1.62, 0.63],
+           [2018.195, 1.41, 0.42], [2018.643, -0.44, 0.51], [2019.192, -0.34, 1.1], [2019.64, -0.94, 0.72], [2020.189, -1.76, 1.12], [2020.637, -0.34, 0.86], [2021.194, 14.84, 1.07], [2021.642, 14.84, 0.81],
+           [2022.191, 11.35, 1], [2022.639, 10.18, 0.51], [2023.188, 9.02, 0.66], [2023.636, 6.78, 0.57], [2024.193, 6.78, 0.47]]
       - label: "J0843"
-        color: "#7c3aed"
         style: points
         points:
-          - [2014.83, 0.1, 3.6]
-          - [2015.28, 1.4, 2.4]
-          - [2015.82, 1.1, 4.3]
-          - [2016.27, -0.1, 2.4]
-          - [2016.82, -6.9, 2.2]
-          - [2017.26, -5.9, 2.3]
-          - [2017.82, 2.1, 2.1]
-          - [2018.25, -3.3, 5.5]
-          - [2018.82, 11.5, 3.2]
-          - [2019.25, 23.5, 3.7]
-          - [2019.82, 15.1, 2.7]
-          - [2020.24, 16.7, 2.9]
-          - [2020.82, 18.5, 3.3]
-          - [2021.25, 11.5, 2.3]
-          - [2021.82, 12.6, 4.4]
-          - [2022.25, 8.7, 2.6]
-          - [2022.82, 2.5, 3.7]
-          - [2023.25, 5.2, 4.7]
-          - [2023.82, -2.8, 2.2]
-          - [2024.25, 0.0, 2.4]
+          [[2014.826, 0.14, 3.64], [2015.285, 1.44, 2.39], [2015.817, 1.06, 4.25], [2016.267, -0.14, 2.37], [2016.822, -6.89, 2.15], [2017.261, -5.94, 2.3], [2017.819, 2.09, 2.08], [2018.25, -3.31, 5.52],
+           [2018.816, 11.53, 3.17], [2019.247, 23.48, 3.65], [2019.821, 15.13, 2.66], [2020.244, 16.73, 2.93], [2020.818, 18.52, 3.3], [2021.249, 11.53, 2.28], [2021.815, 12.56, 4.37], [2022.246, 8.69, 2.55],
+           [2022.82, 2.47, 3.73], [2023.251, 5.24, 4.67], [2023.817, -2.81, 2.2], [2024.248, 0.05, 2.43]]
+  export_pill: "Five infrared glows"
 reproduce:
   command: "python3 findings/code/five-stars-temporary-infrared-glows/recompute.py"
   files:
@@ -203,17 +109,22 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Five Sun-like stars glowed in infrared for years, then mostly faded. Warm dust or background objects could do this; one star was probably dusty already.
+
+Five G and K dwarf stars brightened by 15–39% at a wavelength of 4.6 micrometres over several years. Warm dust could explain their infrared excesses, though an unrelated source could contribute light in the same images.
 
 ## Introduction
-Rocky bodies breaking up can leave glowing dust, as proposed for ASASSN-21qj.
+
+Collisions between rocky bodies could produce warm dust, as proposed for ASASSN-21qj. We looked for stars where the infrared excess grew and then faded.
 
 ## Methods
-We searched 27.7 million stars without excess at 3.4 and 4.6 micron in 2010 for a reddening rise over three NEOWISE visits (2014 to 2024). Difference images placed the light on the star; a second measurement confirmed the rises, but not J0843's place. Before checks by eye, the search recovered 6 of 7 known events and 99.9 % of 2,010 planted glows (W2 below 12.5).
+
+We searched 27.7 million stars with no 3.4 or 4.6 µm excess in 2010 for a rise over three NEOWISE visits between 2014 and 2024. Before visual inspection, the search recovered six of seven known events and 99.9% of 2,010 injected events at W2 brighter than 12.5 mag, but missed most rises starting in 2014–15. We continued beyond the planned pause at 40 sources when the two samples yielded 134 and 149, limiting the second to five after inspection.
 
 ## Results
 
-| Star | Lead | Peak | 4.6 micron | 3.4 micron | Offset (arcsec) |
+A second measurement confirmed all five rises but left the position of J0843 uncertain. We excluded a sixth source for poor localisation and assigned the ratings after inspection.
+
+| Star | Lead | Peak | 4.6 µm | 3.4 µm | Offset (arcsec) |
 |---|---|---|---|---|---|
 | J192226.35+330930.4 | strong | 2016.3 | +15 ± 1 % | +7 ± 1 % | 0.02 ± 0.13 |
 | J132326.27-514533.7 | strong | 2022.1 | +39 ± 1 % | +18 ± 1 % | 0.22 ± 0.08 |
@@ -221,15 +132,12 @@ We searched 27.7 million stars without excess at 3.4 and 4.6 micron in 2010 for 
 | J164851.44-692507.1 | good | 2021.2 | +15 ± 1 % | +8 ± 1 % | 0.10 ± 0.13 |
 | J084321.09+371442.1 | possible | 2019.2 | +23 ± 4 % | +11 ± 1 % | 0.3 ± 0.4 |
 
-"Lead" is our judgement after seeing the data. A sixth star, place unproven, was set aside. Glows are near 1,000 K.
-
-- **J1922** was six times too bright at 12 micron in 2010, in all 22 exposures, but undetected at 22 micron. No single temperature fits; fine silicate dust could, but there is no spectrum. J1323 and J1648 had no such excess; J2000 and J0843 are unclear.
-- **Visible light** stayed steady for J1922, J1323 and J0843. J2000 was 1 to 5 % brighter. J1648 brightened by 3 to 4 % and stayed bright; taking that off leaves +11 % at 4.6 micron in 2021.
-- **No period found.** One slow glow beats repeating waves of 1 to 400 days for every star, but J1922 needs 2026 SPHEREx data for this, and J2000 must end 6 % fainter than it began. Repeats faster than 7.7 (J0843) to 12.8 years (J1648) are excluded, slower ones not.
+One gradual brightening fitted each source better than periods of 1–400 days. This comparison required 2026 SPHEREx data for J1922 and a 6% lower final baseline for J2000. Longer cycles remain possible.
 
 ## Discussion
-- **Background:** a galaxy is unlikely for J1922: dusty ones are normally at least as bright at 22 micron. For the others, the whole search should give 0.05 chance sources within 0.3 arcsec, 0.6 within 1. Neither explains J1648's visible step.
-- **Exceptions to our rules:** only J2000 and J0843 passed every rule as written. J1922 was not bare in 2010 and has one quiet visit before rising, not three. J1648 is in the young group UPK 612 (100 to 140 million years). J1323 has a companion at 0.14 arcsec.
-- **Overruns:** automatic checks left 134 and 149 stars; we had planned to pause above 40. We went on, with a new limit for the second half: five after checks by eye.
-- **Weak spot:** most glows starting in 2014 and 2015 were missed.
-- **Decisive test:** a spectrum near 10 micron for J1922, sharp infrared images for the others.
+
+Only J2000 and J0843 met every selection criterion. J1323 has a companion 0.14 arcseconds away, J1648 belongs to the young group UPK 612, and J1922 has just one quiet visit before brightening and a pre-existing 12 µm excess.
+
+J1648 retained an 11% excess at 4.6 µm after correction for its 3–4% optical rise. J2000 brightened by 1–5% in visible light while the other three stayed steady. We expect 0.05 chance alignments within 0.3 arcseconds and 0.6 within one arcsecond across the search.
+
+J1922 emitted six times its expected photospheric flux at 12 µm in 2010 but remained undetected at 22 µm. A spectrum around 10 µm could test for silicate dust in J1922, while sharper infrared images could locate the other excesses.

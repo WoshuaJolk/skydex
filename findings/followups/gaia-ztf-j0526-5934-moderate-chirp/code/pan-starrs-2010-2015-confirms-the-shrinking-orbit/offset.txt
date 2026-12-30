@@ -1,0 +1,10 @@
+same clock for all                       rate -6.79 +- 0.41, offset 0.0, drift 0.0 s/yr, chi2 1095.6; constant clock +275.0 (needs offset 0 s, drift 0 s/yr)
+ZTF with own offset                      rate -6.79 +- 0.44, offset 1.6, drift 0.0 s/yr, chi2 1095.4; constant clock +263.5 (needs offset 20 s, drift 0 s/yr)
+ZTF with own drift (zero at day 3000)    rate -6.27 +- 0.50, offset 0.0, drift -1.9 s/yr, chi2 1093.6; constant clock +149.8 (needs offset 0 s, drift -12 s/yr)
+ZTF with own offset and drift            rate -6.30 +- 0.51, offset -1.4, drift -2.0 s/yr, chi2 1093.3; constant clock +16.2 (needs offset -114 s, drift -30 s/yr)
+days -100 to 600, late against the final clock: G 42 points 0 +- 2 s
+days 600 to 1205, late against the final clock: G 29 points -6 +- 4 s
+days 1205 to 1860, late against the final clock: G 22 points 2 +- 5 s; zg 152 points 8 +- 6 s; zr 208 points 10 +- 5 s
+days 1860 to 2600, late against the final clock: zg 119 points -10 +- 7 s; zr 158 points -10 +- 5 s
+days 2600 to 3300, late against the final clock: zg 109 points -6 +- 6 s; zr 119 points 6 +- 6 s
+days 3300 to 4000, late against the final clock: zg 86 points -4 +- 7 s; zr 82 points 10 +- 8 s

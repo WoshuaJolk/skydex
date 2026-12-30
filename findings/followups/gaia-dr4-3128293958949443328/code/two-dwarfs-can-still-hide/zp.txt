@@ -1,0 +1,43 @@
+orbits 40500 giants kept 11215
+companion 0.00-0.20 suns                             n 1
+companion 0.20-0.35 suns                             n   514 measured correction 0.0594 +- 0.0021 | Gaia table 0.0569 | sky/speed ratio with the table 1.004
+companion 0.35-0.50 suns                             n  2637 measured correction 0.0534 +- 0.0009 | Gaia table 0.0573 | sky/speed ratio with the table 0.997
+companion 0.50-0.70 suns                             n  2485 measured correction 0.0486 +- 0.0007 | Gaia table 0.0577 | sky/speed ratio with the table 0.992
+companion 0.70-0.90 suns                             n  1634 measured correction 0.0410 +- 0.0010 | Gaia table 0.0580 | sky/speed ratio with the table 0.978
+companion 0.90-1.20 suns                             n  2370 measured correction 0.0146 +- 0.0016 | Gaia table 0.0585 | sky/speed ratio with the table 0.934
+companion 1.20-2.00 suns                             n  1340 measured correction -0.0248 +- 0.0037 | Gaia table 0.0582 | sky/speed ratio with the table 0.877
+--- companions below .7 suns
+G 8.0-10.0                                           n   850 measured correction 0.0495 +- 0.0015 | Gaia table 0.0578 | sky/speed ratio with the table 0.994
+G 10.0-11.0                                          n  1740 measured correction 0.0528 +- 0.0011 | Gaia table 0.0571 | sky/speed ratio with the table 0.996
+G 11.0-11.5                                          n   801 measured correction 0.0487 +- 0.0011 | Gaia table 0.0567 | sky/speed ratio with the table 0.991
+G 11.5-12.0                                          n   960 measured correction 0.0509 +- 0.0013 | Gaia table 0.0574 | sky/speed ratio with the table 0.994
+G 12.0-12.5                                          n   793 measured correction 0.0509 +- 0.0014 | Gaia table 0.0582 | sky/speed ratio with the table 0.993
+G 12.5-13.0                                          n   377 measured correction 0.0527 +- 0.0030 | Gaia table 0.0584 | sky/speed ratio with the table 0.994
+G 13.0-14.5                                          n   101 measured correction 0.0408 +- 0.0069 | Gaia table 0.0584 | sky/speed ratio with the table 0.986
+G 11-12.5 colour 0.90-1.10                           n    28 measured correction 0.0474 +- 0.0072 | Gaia table 0.0613 | sky/speed ratio with the table 0.989
+G 11-12.5 colour 1.10-1.20                           n   168 measured correction 0.0473 +- 0.0023 | Gaia table 0.0599 | sky/speed ratio with the table 0.984
+G 11-12.5 colour 1.20-1.30                           n   371 measured correction 0.0509 +- 0.0021 | Gaia table 0.0573 | sky/speed ratio with the table 0.992
+G 11-12.5 colour 1.30-1.45                           n   649 measured correction 0.0491 +- 0.0017 | Gaia table 0.0571 | sky/speed ratio with the table 0.990
+G 11-12.5 colour 1.45-1.60                           n   447 measured correction 0.0490 +- 0.0014 | Gaia table 0.0573 | sky/speed ratio with the table 0.990
+G 11-12.5 colour 1.60-1.85                           n   490 measured correction 0.0520 +- 0.0016 | Gaia table 0.0577 | sky/speed ratio with the table 0.994
+G 11-12.5 colour 1.85-3.00                           n   395 measured correction 0.0530 +- 0.0021 | Gaia table 0.0574 | sky/speed ratio with the table 0.998
+G 11-12.5 parallax 0.05-0.30                         n    32 measured correction 0.0509 +- 0.0045 | Gaia table 0.0582 | sky/speed ratio with the table 0.979
+G 11-12.5 parallax 0.30-0.45                         n   279 measured correction 0.0528 +- 0.0018 | Gaia table 0.0576 | sky/speed ratio with the table 0.991
+G 11-12.5 parallax 0.45-0.60                         n   761 measured correction 0.0521 +- 0.0017 | Gaia table 0.0576 | sky/speed ratio with the table 0.995
+G 11-12.5 parallax 0.60-0.80                         n   914 measured correction 0.0486 +- 0.0010 | Gaia table 0.0571 | sky/speed ratio with the table 0.990
+G 11-12.5 parallax 0.80-1.10                         n   508 measured correction 0.0465 +- 0.0021 | Gaia table 0.0577 | sky/speed ratio with the table 0.993
+G 11-12.5 parallax 1.10-1.50                         n    60 measured correction 0.0494 +- 0.0044 | Gaia table 0.0569 | sky/speed ratio with the table 0.998
+G 11-12.5 period 100-400                             n    15 measured correction 0.0465 +- 0.0145 | Gaia table 0.0559 | sky/speed ratio with the table 1.008
+G 11-12.5 period 400-800                             n   384 measured correction 0.0501 +- 0.0022 | Gaia table 0.0575 | sky/speed ratio with the table 0.992
+G 11-12.5 period 800-1300                            n  1246 measured correction 0.0513 +- 0.0009 | Gaia table 0.0575 | sky/speed ratio with the table 0.993
+G 11-12.5 period 1300-1900                           n   869 measured correction 0.0487 +- 0.0011 | Gaia table 0.0575 | sky/speed ratio with the table 0.992
+G 11-12.5 period 1900-3000                           n    40 measured correction 0.0405 +- 0.0047 | Gaia table 0.0571 | sky/speed ratio with the table 0.983
+G 13.0-13.4, stars brighter than M_G 3               n   153 measured correction 0.0461 +- 0.0053 | Gaia table 0.0596 | sky/speed ratio with the table 0.977
+G 13.4-13.8, stars brighter than M_G 3               n    46 measured correction 0.0419 +- 0.0105 | Gaia table 0.0569 | sky/speed ratio with the table 0.973
+G 13.8-14.5, stars brighter than M_G 3               n 4
+like 3128...: G 13-14.3 colour 1.4-1.9 M_G<3         n    72 measured correction 0.0535 +- 0.0066 | Gaia table 0.0584 | sky/speed ratio with the table 0.987
+  period 150-600                                     n 14
+  dusty (A_G above .7), G 12-14.5                    n  1017 measured correction 0.0488 +- 0.0013 | Gaia table 0.0584 | sky/speed ratio with the table 0.989
+like TYC 1179-1576-1: G 11-12 colour 1.2-1.45        n   760 measured correction 0.0492 +- 0.0016 | Gaia table 0.0567 | sky/speed ratio with the table 0.991
+  period above 1500                                  n   311 measured correction 0.0487 +- 0.0016 | Gaia table 0.0571 | sky/speed ratio with the table 0.991
+ecliptic latitude below 20, G 11-12.5                n   233 measured correction 0.0492 +- 0.0036 | Gaia table 0.0625 | sky/speed ratio with the table 0.995

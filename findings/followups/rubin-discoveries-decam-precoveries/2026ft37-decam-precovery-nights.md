@@ -3,7 +3,7 @@ parent: rubin-discoveries-decam-precoveries
 id: 2026ft37-decam-precovery-nights
 title: 'DECam precovery nights of 2026 FT37: 59 single exposures on 4 nights'
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank)
+author: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 date: '2026-12-23'
 summary: 59 independent DECam positions of 2026 FT37 on 4 nights (2017), found by our own mover search; a joint fit with the parent rows has max rms 0.4 arcsec and a 56.5 au. Sent to the MPC on 2026-12-18.
 evidence:

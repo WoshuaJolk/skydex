@@ -1,0 +1,83 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name J.-C. Cuillandre
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line All ten lines SENT on 2026-12-28.
+! line The headers name the observer only as QSO Team; the name is the programme PI.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0047|CCD|T14|2013-01-19T05:28:57.6Z|71.021914|+25.505873|0.066|0.066|Gaia3|21.5|0.1|G||single 60 s exposure, S/N 9.2, 1606139p
+zls0047|CCD|T14|2013-01-19T05:37:24.3Z|71.021806|+25.505845|0.212|0.212|Gaia3|22.1|0.2|G||single 60 s exposure, S/N 5.7, 1606143p
+zls0047|CCD|T14|2013-03-10T05:40:20.7Z|70.813038|+25.457581|0.081|0.081|Gaia3|22.4|0.1|G||single 60 s exposure, S/N 9.7, 1612405p
+zls0047|CCD|T14|2013-03-10T05:42:09.0Z|70.813029|+25.457600|0.042|0.042|Gaia3|22.1|0.1|G||single 60 s exposure, S/N 13.1, 1612406p
+zls0047|CCD|T14|2013-03-10T05:43:57.6Z|70.813059|+25.457594|0.043|0.043|Gaia3|22.0|0.1|G||single 60 s exposure, S/N 13.8, 1612407p
+zls0047|CCD|T14|2013-03-10T05:45:46.2Z|70.813101|+25.457570|0.051|0.051|Gaia3|22.2|0.1|G||single 60 s exposure, S/N 12.3, 1612408p
+zls0047|CCD|T14|2013-03-10T05:47:34.8Z|70.813103|+25.457575|0.062|0.062|Gaia3|21.9|0.1|G||single 60 s exposure, S/N 10.6, 1612409p
+zls0047|CCD|T14|2013-03-10T06:20:13.2Z|70.813388|+25.457615|0.070|0.070|Gaia3|22.2|0.1|G||single 60 s exposure, S/N 9.7, 1612419p
+zls0047|CCD|T14|2013-03-10T06:22:01.6Z|70.813364|+25.457605|0.069|0.069|Gaia3|22.2|0.1|G||single 60 s exposure, S/N 9.9, 1612420p
+zls0047|CCD|T14|2013-03-10T06:25:38.7Z|70.813402|+25.457640|0.063|0.063|Gaia3|22.2|0.1|G||single 60 s exposure, S/N 10.9, 1612422p
+# observatory
+! mpcCode T14
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name J.-C. Cuillandre
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT: a bright speck stands beside the body in this picture.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0047|CCD|T14|2013-01-19T05:35:36.0Z|71.021919|+25.505896|0.219|0.219|Gaia3|22.3|0.2|G||single 60 s exposure, S/N 5.6, 1606142p
+# observatory
+! mpcCode 695
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name A. Rest
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT: one picture on this night.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0047|CCD|695|2012-02-16T03:47:02.0Z|67.858846|+24.595439|0.056|0.056|Gaia3|22.3|0.1|G||single 200 s exposure, S/N 17.1, kp1524616
+# observatory
+! mpcCode 695
+# submitter
+! name PLACEHOLDER-NAME
+! institution PLACEHOLDER-INSTITUTION
+# observers
+! name G. Narayan
+# measurers
+! name PLACEHOLDER-NAME
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Candidate body beyond Neptune in public archival images.
+! line NOT SENT: one picture on this night.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|notes|remarks
+zls0047|CCD|695|2015-02-12T03:33:01.0Z|76.584335|+27.031623|0.032|0.032|Gaia3|22.1|0.1|G||single 200 s exposure, S/N 21.9, k4m_150212_033530_ori

@@ -1,0 +1,9 @@
+Gaia table, errors as listed                              joint K 48.95 companion 1.367 ratio 1.041 +- 0.038 chi2 speeds 88.7 of 78
+      speeds alone: K 40.24 +- 1.15 e 0.631
+Gaia table, all speeds within 3 errors                    joint K 48.69 companion 1.359 ratio 1.051 +- 0.038 chi2 speeds 69.6 of 77
+      speeds alone: K 40.58 +- 1.18 e 0.637
+Gaia table, all speeds within 2 errors                    joint K 48.47 companion 1.355 ratio 1.034 +- 0.041 chi2 speeds 49.8 of 73
+      speeds alone: K 46.69 +- 1.46 e 0.682
+raw spectra, S/N 3.6, knots 14 km/s: K 49.37 +- 1.53, leave-out error 5.39 (range 47.51 to 50.78) | planted 49.40: 49.45 +- 0.88
+raw spectra, knots 10 km/s: K 46.58 +- 1.09
+raw spectra, knots 20 km/s: K 49.82 +- 1.42

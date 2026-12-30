@@ -1,0 +1,50 @@
+{
+  "target": "Roman J210332.80-071708.2",
+  "ra_deg": 315.8866555,
+  "dec_deg": -7.2856198,
+  "skycell": "315m06x38y31",
+  "coadds": {
+    "F062": {
+      "raw_snr": 202.8,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F087": {
+      "raw_snr": 141.0,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F106": {
+      "raw_snr": 114.9,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F129": {
+      "raw_snr": 93.2,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F158": {
+      "raw_snr": 66.5,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F184": {
+      "raw_snr": 33.2,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    },
+    "F213": {
+      "raw_snr": 16.0,
+      "n_nan": 0,
+      "nulls_ge": 0,
+      "nulls_n": 300
+    }
+  }
+}

@@ -1,0 +1,6 @@
+f 152503091702757632 passes 48 extra noise 0.302 mas, G 13.7 | demanded orbit a sin i 0.230 AU = 0.242 mas | no wobble chi2 42.6; demanded wobble, best tilt 42.0 (-0.6), tilt 65; free size at that period 38.9
+   cost of a wobble of x times the demanded size: 0.0:+0.0 0.1:-2.3 0.2:-3.0 0.3:-2.7 0.4:-2.8 0.5:-2.5 0.6:-2.4 0.7:-2.0 0.8:-1.7 0.9:-1.2 1.0:-0.5 1.1:+0.1 1.2:+0.8 1.3:+1.7 1.4:+2.7 1.5:+3.6
+   planted demanded orbits: gain in chi2 median 11, smallest of 300 1; real data 3.7
+g 3427396997566485504 passes 58 extra noise 0.048 mas, G 14.5 | demanded orbit a sin i 1.107 AU = 0.590 mas | no wobble chi2 52.0; demanded wobble, best tilt 151.5 (+99.5), tilt 86; free size at that period 44.9
+   cost of a wobble of x times the demanded size: 0.0:+0.0 0.1:-7.1 0.2:-5.5 0.3:-0.8 0.4:+5.3 0.5:+14.7 0.6:+27.2 0.7:+42.9 0.8:+61.8 0.9:+83.4 1.0:+105.2 1.1:+129.6 1.2:+156.6 1.3:+186.0 1.4:+218.0 1.5:+252.5
+   planted demanded orbits: gain in chi2 median 659, smallest of 300 93; real data 7.1

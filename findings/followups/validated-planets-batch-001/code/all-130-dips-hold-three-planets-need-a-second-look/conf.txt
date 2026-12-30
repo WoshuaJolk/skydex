@@ -1,0 +1,28 @@
+TIC 141160020.01 sectors [22, 48, 49, 75, 76] dur 2.9 h; ExoFOP epoch 2459622.286
+  entry  P 12.94412 depth 2075, over scatter of other phases 9.4 | s22:2181+-260 s48:2303+-557 s49:1946+-479 s75:1680+-477 s76:0+-inf
+  ExoFOP P 12.93742 depth 571, over scatter of other phases 2.9 | s22:-183+-274 s48:2303+-557 s49:1836+-459 s75:227+-477 s76:0+-inf
+  best periods within 2%: 12.94386 (10.1) 12.99396 (9.9) 12.91670 (9.4) 12.87392 (9.3) 12.90316 (8.7)
+TIC 148835042.01 sectors [24, 50, 51, 77, 78] dur 3.1 h; ExoFOP epoch 2458954.402
+  entry  P 2.45579 depth 789, over scatter of other phases 6.5 | s24:936+-148 s50:829+-154 s51:630+-191 s77:680+-220 s78:653+-284
+  ExoFOP P 2.45823 depth 401, over scatter of other phases 3.5 | s24:931+-145 s50:74+-159 s51:188+-200 s77:-1+-273 s78:321+-228
+  best periods within 2%: 2.45579 (10.0) 2.46407 (8.5) 2.45828 (7.4) 2.47240 (6.6) 2.45777 (6.4)
+TIC 15853568.01 sectors [43, 44, 70, 71] dur 2.6 h; ExoFOP epoch 2459487.614
+  entry  P 3.80338 depth 1706, over scatter of other phases 5.8 | s43:1237+-500 s44:1649+-449 s70:2137+-592 s71:1977+-540
+  ExoFOP P 3.80553 depth 770, over scatter of other phases 2.6 | s43:1527+-500 s44:1665+-449 s70:-511+-643 s71:-388+-515
+  best periods within 2%: 3.76518 (6.6) 3.80333 (6.0) 3.74607 (5.9) 3.76388 (5.8) 3.75998 (5.7)
+TIC 241175657.01 sectors [20, 47, 60] dur 2.1 h; ExoFOP epoch 2458840.864
+  entry  P 5.00171 depth 1519, over scatter of other phases 6.8 | s20:1714+-255 s47:1971+-263 s60:560+-318
+  ExoFOP P 5.00508 depth 707, over scatter of other phases 3.1 | s20:1883+-273 s47:-62+-255 s60:354+-299
+  best periods within 2%: 5.00165 (9.7) 4.99654 (8.9) 5.04620 (8.5) 5.02609 (8.3) 4.99207 (8.2)
+TIC 331459722.01 sectors [16, 56, 76, 83] dur 4.8 h; ExoFOP epoch 2458760.670
+  entry  P 7.77137 depth 637, over scatter of other phases 5.3 | s16:604+-150 s56:476+-152 s76:708+-149 s83:737+-140
+  ExoFOP P 7.78219 depth 32, over scatter of other phases 0.3 | s16:400+-147 s56:-279+-132 s76:-56+-179 s83:96+-132
+  best periods within 2%: 7.77436 (7.2) 7.77107 (7.2) 7.81183 (5.4) 7.69083 (5.2) 7.80187 (5.2)
+TIC 464308305.01 sectors [13, 66, 93, 103, 104] dur 5.8 h; ExoFOP epoch 2458666.615
+  entry  P 13.90739 depth 909, over scatter of other phases 8.8 | s13:718+-187 s66:1039+-219 s93:658+-244 s103:855+-136 s104:1206+-173
+  ExoFOP P 13.90012 depth -67, over scatter of other phases -0.7 | s13:718+-187 s66:-61+-303 s93:-210+-195 s103:-344+-134 s104:-133+-140
+  best periods within 2%: 13.90835 (8.1) 13.89920 (7.6) 13.90530 (7.4) 13.90225 (7.3) 13.84452 (7.3)
+TOI-7070.01 sectors [55, 82] dur 3.7 h; ExoFOP epoch 2460555.634
+  entry  P 4.42963 depth 228, over scatter of other phases 6.6 | s55:278+-44 s82:176+-45
+  ExoFOP P 4.45638 depth 189, over scatter of other phases 6.1 | s55:228+-44 s82:151+-44
+  best periods within 2%: 4.42947 (6.6) 4.45624 (5.8) 4.43747 (5.7) 4.42217 (5.4) 4.43147 (5.0)

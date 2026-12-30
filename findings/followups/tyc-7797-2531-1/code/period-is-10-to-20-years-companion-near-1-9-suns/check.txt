@@ -1,0 +1,13 @@
+star mass, chi2, period, companion: 0.6 81.7 13.3 1.40 | 0.8 81.7 13.3 1.56 | 1.0 81.7 13.3 1.71 | 1.2 81.7 13.3 1.87 | 1.5 81.7 13.3 2.05 | 1.7 81.7 13.3 2.17 | 1.9 81.7 13.3 2.29 | 2.2 81.7 13.3 2.45 | 2.6 81.7 13.3 2.66
+sky/speed ratio free, chi2 above best: P 9: ratio up to 1 +1.6 (0.85), above 1 +20.1 (1.05) | P 10: ratio up to 1 +0.0 (0.90), above 1 +12.0 (1.05) | P 13.4: ratio up to 1 +0.7 (0.95), above 1 +3.2 (1.05) | P 17: ratio up to 1 +2.7 (1.00), above 1 +2.8 (1.05) | P 20: ratio up to 1 +5.0 (1.00), above 1 +3.9 (1.05) | P 30: ratio up to 1 +11.6 (1.00), above 1 +6.9 (1.10) | P 60: ratio up to 1 +21.5 (1.00), above 1 +10.1 (1.20) | P 200: ratio up to 1 +31.9 (1.00), above 1 +13.3 (1.30)
+planted P 10.0 companion 1.67: found P 10.2 (68% 9.1 to 11.2), companion 1.82 (1.45 to 2.21), cost of 30 years at or above 10.6: 98%
+planted P 13.4 companion 1.87: found P 13.8 (68% 11.4 to 15.8), companion 1.97 (1.60 to 2.47), cost of 30 years at or above 10.6: 39%
+planted P 30.0 companion 2.29: found P 31.6 (68% 20.4 to 44.9), companion 2.47 (2.03 to 2.93), cost of 30 years at or above 10.6: 0%
+speed in 2027.2: 12 (68% 11 to 15); periods below 11: 17, above 16: 14
+speed in 2028.2: 13 (68% 11 to 19); periods below 11: 25, above 16: 13
+speed in 2029.2: 13 (68% 12 to 27); periods below 11: 33, above 16: 12
+speed in 2031.2: 22 (68% 12 to 32); periods below 11: 25, above 16: 11
+
+real	0m9.559s
+user	0m56.938s
+sys	0m0.142s

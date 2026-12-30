@@ -1,0 +1,10 @@
+entry cycle numbers [-91, -90, -45, -1, 0, 44, 45, 64, 65]
+even spacing: chi2 2022 for 7, offsets in minutes [33.0, 39.0, -123.0, 138.0, 133.0, -78.0, -78.0, 45.0, 45.0] errors [7.0, 5.0, 5.0, 7.0, 8.0, 5.0, 5.0, 4.0, 6.0]
+one sine: best chi2 3.0 for 9 times and 5 numbers
+separate patterns within 9 of the best, size of the shifts below 10 h:
+  pattern   1069 d chi2 8.7 shifts up to 190 min | Feb 2027 at 2027-02-19 19:39 UTC, +- 8 min; -330 min against even spacing
+  pattern   1358 d chi2 3.0 shifts up to 126 min | Feb 2027 at 2027-02-20 04:26 UTC, +- 10 min; +196 min against even spacing
+  pattern   1583 d chi2 3.5 shifts up to 128 min | Feb 2027 at 2027-02-20 04:27 UTC, +- 6 min; +198 min against even spacing
+3 patterns; forecast from 2027-02-19 19:19 to 2027-02-20 04:35
+weighted by fit: middle 68% 2027-02-20 04:17 to 2027-02-20 04:34, 95% 2027-02-20 04:04 to 2027-02-20 04:43
+entry forecast 04:25 +- 25 min: share of our forecasts inside 98%

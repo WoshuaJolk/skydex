@@ -1,4 +1,4 @@
-"""Reproduce the independent searches and write j1929.webp offline."""
+"""Reproduce the independent searches and write fold.webp offline."""
 from pathlib import Path
 from io import BytesIO
 import numpy as np
@@ -79,6 +79,7 @@ for band in ("r", "i"):
     samples.append(("ZTF "+band, data.time.to_numpy(), data.mag.to_numpy(),
                     data.magerr.to_numpy(), data))
 curves = []
+i_times = z.loc[z.filtercode == "zi", "time"]
 for label, t, m, e, data in samples:
     peaks = search(t, m, e)
     print(label, len(t), "leading periods (min)", 1440/np.array(peaks[:2]))
@@ -93,6 +94,10 @@ for label, t, m, e, data in samples:
     b, _ = fit(ph, m, e)
     pp = amplitude(ph, m, e)
     print("Peak to peak", pp)
+    if label == "ZTF r":
+        keep = (t >= i_times.min()) & (t <= i_times.max())
+        print("r in i date range, count and peak to peak", keep.sum(),
+              amplitude(ph[keep], m[keep], e[keep]))
     if data is not None:
         print("Day bootstrap 95% interval", bootstrap(data, ph, m, e))
         dt = (data.mjd-57936.375)/365.25
@@ -145,4 +150,6 @@ fig.text(.055,.026,"Gaia G and ZTF i show single visits. ZTF r shows 20 bin mean
          fontsize=10,color="#415e73")
 buf = BytesIO()
 fig.savefig(buf, format="png", dpi=160)
-Image.open(buf).convert("RGB").save("j1929.webp", quality=89, method=6)
+output = Path(__file__).resolve().parents[2] / "assets" / Path(__file__).resolve().parent.name / "fold.webp"
+output.parent.mkdir(parents=True, exist_ok=True)
+Image.open(buf).convert("RGB").save(output, quality=89, method=6)

@@ -1,0 +1,54 @@
+number,area,ra_deg,dec_deg,kind,listed_as,change,program_says_new_since_2010,line_moved_by_um,taken_for_unlisted_at_first,outcome
+0052,main search,302.71848,37.41181,listed as something else,NGC 6881 PN,steady or unsure,yes,0.002,,
+0061,main search,308.4361,41.67405,unlisted,,steady or unsure,yes,-0.004,yes,was there in 2010 and is slightly wider than a star
+0114,main search,272.80232,-29.36678,listed as something else,PN K 6-41 PN,steady or unsure,no,0.000,,
+0116,main search,275.21791,-28.37002,listed nova,V5856 Sgr,steady or unsure,yes,-0.004,,
+0123,main search,267.408,-32.27443,listed as something else,PN G357.5-02.4 PN,steady or unsure,no,-0.002,,
+0133,main search,262.58884,-29.17028,listed as something else,PN Th 3-23 PN,steady or unsure,no,0.002,,
+0134,main search,260.26871,-29.04976,listed as something else,PN M 3-38 VAR; PN M 3-38 PN,steady or unsure,yes,0.000,,
+0135,main search,261.83422,-28.46422,listed as something else,PN M 3-10 PN,steady or unsure,no,0.000,,
+0143,main search,270.04946,-22.18018,listed as something else,Gaia DR3 4069560128043512448 YSO,steady or unsure,no,-0.002,,
+0192,main search,262.34732,-26.43478,listed as something else,PN H 1-16 PN,steady or unsure,yes,0.004,,
+0193,main search,263.99389,-24.42482,listed as something else,PN Th 3-27 PN,steady or unsure,yes,-0.004,,
+0233,main search,275.09279,-7.2036,listed as something else,Pa 47 (HASH),steady or unsure,no,0.000,yes,planetary nebula Pa 47 (HASH: likely)
+0256,main search,281.29991,-1.50861,listed as something else,MGE G030.8780+00.6993 bub,steady or unsure,no,0.002,,
+0267,main search,284.60933,-1.06271,listed as something else,PN M 1-66 PN,steady or unsure,yes,0.002,,
+0269,main search,284.94843,0.94663,unlisted,,steady or unsure,yes,0.004,yes,as bright in pictures of 2010 as its lines predict
+0303,main search,281.35226,2.02332,listed as something else,PN K 3-13 PN,steady or unsure,yes,0.000,,
+0361,main search,286.46215,6.3924,listed as something else,IRAS 19034+0618 PN?,steady or unsure,no,0.000,,
+0394,main search,288.51268,12.28928,unlisted,,steady or unsure,no,-0.010,yes,"wider than a star, a nebula"
+0404,main search,292.05994,12.32672,listed as something else,PN PB 10 PN,steady or unsure,yes,0.000,,
+0416,main search,288.87728,14.06381,listed as something else,PN K 3-29 PN,steady or unsure,no,0.002,,
+0419,main search,290.12515,16.39249,listed as something else,Pre 6 (HASH),steady or unsure,yes,0.000,yes,planetary nebula Pre 6 (HASH: likely)
+0442,main search,286.13305,17.95196,listed as something else,PN A66 52 PN,steady or unsure,yes,0.002,,
+0490,main search,141.55036,-49.95828,listed as something else,PreMo 1 (HASH),steady or unsure,yes,0.002,yes,planetary nebula PreMo 1 (HASH: possible)
+0504,main search,170.34047,-61.7685,listed as something else,PN G292.4-00.7 PN,steady or unsure,yes,0.000,,
+0505,main search,165.98395,-60.60104,listed as something else,PN Hf 48 PN,steady or unsure,yes,0.002,,
+0524,main search,157.88908,-55.34741,listed as something else,PN My 60 PN,steady or unsure,yes,0.000,,
+0529,main search,156.14116,-56.00982,listed as something else,PN G283.4+01.1 PN,fades,no,0.000,,
+0541,main search,153.31673,-50.33335,listed as something else,PN PB 6 PN,steady or unsure,yes,0.002,,
+0560,main search,240.24651,-55.09448,listed as something else,WRAY 16-200 PN,steady or unsure,yes,0.000,,
+0617,main search,225.36442,-58.53877,listed as something else,MGE 319.2193+00.1581 (HASH),steady or unsure,no,0.002,yes,planetary nebula MGE 319.2193+00.1581 (HASH: possible)
+0623,main search,230.74579,-57.4998,listed as something else,BMP J1522-5729 PN; HIGALBM G322.1986-00.4110 smm,steady or unsure,no,-0.002,,
+0624,main search,231.49754,-58.38404,listed as something else,PN G322.0-01.3 PN,steady or unsure,yes,-0.002,,
+0630,main search,235.81954,-53.7856,listed as something else,IRAS 15394-5337 Y*?,steady or unsure,no,-0.002,,
+0675,main search,244.29852,-49.54342,unlisted,,grows,yes,-0.012,yes,"error of measurement beside two very bright stars, taken away by eye"
+0694,main search,248.55509,-49.35358,listed as something else,WRAY 15-1508 PN,steady or unsure,no,-0.004,,
+0737,main search,254.58918,-40.22701,unlisted,,steady or unsure,no,0.000,yes,"wider than a star, a nebula"
+0759,main search,259.47551,-38.75472,unlisted,,steady or unsure,no,-0.002,yes,"as bright in pictures of 2010 as its lines predict, steady from 2014 to 2024"
+0762,main search,262.40659,-35.22923,listed as something else,AGAL G352.874-00.516 Y*O; IRAS 17262-3511 PN,steady or unsure,no,0.002,,
+0764,main search,261.72871,-34.18828,unlisted,,grows,no,-0.012,yes,"stays, a nova candidate"
+0767,main search,260.64735,-33.28752,listed as something else,PN G353.6+01.7 PN,steady or unsure,yes,0.004,,
+0778,main search,240.09197,-48.25958,listed as something else,WRAY 16-199 PN,steady or unsure,yes,0.004,,
+0786,main search,243.71813,-47.70313,listed as something else,PN G334.4+02.3 PN,steady or unsure,no,-0.006,,
+0791,main search,246.00304,-42.8814,listed as something else,PN G338.9+04.6 PN,steady or unsure,yes,0.002,,
+0834,main search,185.46598,-64.2183,listed as something else,[GM76] 1 PN,steady or unsure,yes,-0.006,,
+0002,practice sky,300.12192,34.88581,listed nova,PGIR22akgylf,fades,yes,0.004,,
+0005,practice sky,269.76789,-36.01837,listed nova,V7992 Sgr,fades,yes,0.000,,
+0008,practice sky,267.26135,-23.40162,listed nova,ASASSN-24fb,fades,yes,0.000,,
+0009,practice sky,279.74362,-3.86384,listed nova,V0691 Ser,steady or unsure,yes,-0.006,,
+0010,practice sky,280.79227,-4.86633,listed as something else,IRAS 18404-0455 PN,steady or unsure,no,0.000,,
+0012,practice sky,159.06429,-59.59828,listed nova,V0906 Car,steady or unsure,yes,0.000,,
+0018,practice sky,261.57512,-38.16013,listed nova,V1723 Sco,fades,yes,-0.002,,
+0020,practice sky,255.35298,-36.55053,listed nova,V1724 Sco,fades,yes,-0.002,,
+0022,practice sky,256.69373,-35.46863,listed nova,V1725 Sco,fades,yes,-0.002,,

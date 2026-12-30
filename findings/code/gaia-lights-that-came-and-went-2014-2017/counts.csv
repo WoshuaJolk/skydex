@@ -1,0 +1,24 @@
+part,what,count,of,mark
+sorting,one fading light,754,1692,
+sorting,came and went otherwise,102,1692,
+sorting,too little to tell,671,1692,
+sorting,"false: found only now and then",129,1692,
+sorting,first seen later after all,36,1692,
+label,known exploding stars with a short-lived entry that carry the label supernova,307,1495,
+label,the others that stand in Gaia's table of variable sources,219,1188,
+test 1,known exploding stars that get through the first selection,117,219,at least 45 in 100
+test 2,"of these: one fading light",86,117,at least 50 in 100
+test 3,known lookalikes that pass as one fading light,7,3404,at most 12
+test 3,of these lookalikes only those that reached a light curve,7,15,
+by brightness,"brighter than 18.5: through the first selection",98,169,
+by brightness,"brighter than 18.5: one fading light",83,98,
+by brightness,"18.5 to 19.5: through the first selection",119,191,
+by brightness,"18.5 to 19.5: one fading light",81,119,
+by brightness,"fainter than 19.5: through the first selection",34,95,
+by brightness,"fainter than 19.5: one fading light",19,34,
+pieces of the sky,"154 pieces with few stars: one fading light",261,154,
+pieces of the sky,"154 pieces with more stars: one fading light",256,154,
+pieces of the sky,"153 pieces with most stars: one fading light",237,153,
+pieces of the sky,"154 pieces with few stars: false",32,154,
+pieces of the sky,"154 pieces with more stars: false",22,154,
+pieces of the sky,"153 pieces with most stars: false",75,153,

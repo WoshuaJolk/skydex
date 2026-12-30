@@ -1,0 +1,5 @@
+none 0 no planet 16/50/84 [-2.1 -1.6 -0.8] planet [-1.   2.7  7.6] | share planet >3: 0.46, no planet < -3: 0.00, no planet >3 0.000
+feros 20 no planet 16/50/84 [-2.3 -1.8 -0.7] planet [0.6 4.  8.4] | share planet >3: 0.62, no planet < -3: 0.00, no planet >3 0.000
+n20 20 no planet 16/50/84 [-2.5 -2.  -1.1] planet [ 0.8  6.7 13. ] | share planet >3: 0.69, no planet < -3: 0.00, no planet >3 0.007
+n40 40 no planet 16/50/84 [-2.7 -2.3 -1.4] planet [ 0.2  7.3 18.8] | share planet >3: 0.70, no planet < -3: 0.04, no planet >3 0.000
+n60 60 no planet 16/50/84 [-3.4 -2.8 -1.5] planet [ 1.  14.2 29.1] | share planet >3: 0.81, no planet < -3: 0.43, no planet >3 0.000

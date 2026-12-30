@@ -1,0 +1,5 @@
+id,skycell,same_skycell_as_lens,band,ra,dec,z_phot,combined_score,n_az_peaks,tang_ratio,res_peak_snr,sie_rchi2,delta_bic_eff_ring,delta_bic_eff_pair,passes_full_lens_bar
+ROMAN_CTRL_035m24x61y55_3394_3133,035m24x61y55,True,F158,33.718591,-23.842008,-1.0,16.32,4,1.18,15.6,1.819,85.0,7.2,False
+ROMAN_CTRL_035m24x61y55_241_2918,035m24x61y55,True,F158,33.771222,-23.845588,-1.0,4.76,2,0.67,49.4,2.087,-238.4,-266.6,False
+ROMAN_CTRL_035m24x61y55_2802_4663,035m24x61y55,True,F158,33.728639,-23.818694,-1.0,16.55,3,0.88,16.3,1.517,-71.0,-34.4,False
+ROMAN_CTRL_035m24x61y55_1464_3929,035m24x61y55,True,F158,33.750903,-23.830032,-1.0,13.62,2,0.81,24.2,1.936,-17.0,-195.1,False

@@ -1,0 +1,65 @@
+days_from_flare,source,counts_per_1000s,error
+-230.37,AT 2024kmq,15.1,2.9
+-227.56,AT 2024kmq,6.0,1.9
+-225.98,AT 2024kmq,3.9,1.8
+-221.51,AT 2024kmq,25.6,6.0
+-220.39,AT 2024kmq,9.1,3.0
+-140.07,AT 2024kmq,23.9,3.4
+-131.29,AT 2024kmq,42.2,5.1
+-124.67,AT 2024kmq,9.4,2.4
+-116.75,AT 2024kmq,14.8,3.2
+-109.75,AT 2024kmq,53.1,5.8
+-85.10,AT 2024kmq,41.6,4.8
+-67.71,AT 2024kmq,35.7,4.4
+-56.59,AT 2024kmq,17.2,6.6
+-51.64,AT 2024kmq,26.6,4.6
+-33.17,AT 2024kmq,4.7,2.3
+-25.14,AT 2024kmq,7.6,2.8
+-23.64,AT 2024kmq,4.0,2.4
+-14.89,AT 2024kmq,1.2,1.9
+-8.57,AT 2024kmq,2.1,1.8
+-4.92,AT 2024kmq,3.3,1.5
+9.22,AT 2024kmq,3.7,1.3
+22.96,AT 2024kmq,2.3,2.4
+26.74,AT 2024kmq,4.3,2.0
+36.69,AT 2024kmq,1.3,0.9
+50.81,AT 2024kmq,1.8,1.0
+77.85,AT 2024kmq,0.6,1.8
+84.79,AT 2024kmq,1.9,1.9
+89.87,AT 2024kmq,5.1,8.1
+91.94,AT 2024kmq,4.8,1.4
+106.22,AT 2024kmq,3.9,1.3
+120.05,AT 2024kmq,1.9,1.1
+144.58,AT 2024kmq,1.8,1.0
+-230.37,The flaring star,21.1,3.3
+-227.56,The flaring star,110.8,7.7
+-225.98,The flaring star,27.1,4.2
+-221.51,The flaring star,12.9,4.4
+-220.39,The flaring star,32.4,5.4
+-140.07,The flaring star,96.1,6.7
+-131.29,The flaring star,15.2,3.1
+-124.67,The flaring star,19.6,3.4
+-116.75,The flaring star,15.7,3.2
+-109.75,The flaring star,43.5,5.3
+-85.10,The flaring star,16.2,3.1
+-67.71,The flaring star,21.3,3.4
+-56.59,The flaring star,26.3,8.0
+-51.64,The flaring star,10.4,3.0
+-33.17,The flaring star,27.8,5.0
+-25.14,The flaring star,11.5,3.4
+-23.64,The flaring star,23.0,5.1
+-14.89,The flaring star,27.0,6.3
+-8.57,The flaring star,25.1,4.9
+-4.92,The flaring star,20.9,3.4
+9.22,The flaring star,23.1,3.1
+22.96,The flaring star,2.4,2.4
+26.74,The flaring star,16.7,3.6
+36.69,The flaring star,28.1,3.4
+50.81,The flaring star,22.6,3.1
+77.85,The flaring star,24.9,5.8
+84.79,The flaring star,15.7,4.3
+89.87,The flaring star,9.5,9.9
+91.94,The flaring star,19.2,2.8
+106.22,The flaring star,16.4,2.5
+120.05,The flaring star,27.5,3.5
+144.58,The flaring star,13.8,2.5

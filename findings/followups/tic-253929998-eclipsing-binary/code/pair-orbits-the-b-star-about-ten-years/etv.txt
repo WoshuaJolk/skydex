@@ -1,0 +1,19 @@
+1 1259 clock change 3 s span 1325.3 1353.0
+28 2594 clock change 9 s span 2061.9 2084.5
+68 8112 clock change 12 s span 3154.9 3178.2
+95 8916 clock change 6 s span 3883.2 3906.9
+96 8630 clock change 9 s span 3909.4 3933.3
+106 8868 clock change -19 s span 4235.2 4261.9
+shape (np.float64(8.159355031474505e-06), 0.03, 3)
+{'sector': 1, 'which': 0, 'n': 21, 'E': np.float64(-1584.469), 'oc_min': np.float64(-3.401), 'err': np.float64(0.179), 'depth': np.float64(0.571), 't': np.float64(1337.422)}
+{'sector': 1, 'which': 1, 'n': 19, 'E': np.float64(-1584.619), 'oc_min': np.float64(-3.019), 'err': np.float64(0.446), 'depth': np.float64(0.172), 't': np.float64(1337.25)}
+{'sector': 28, 'which': 0, 'n': 16, 'E': np.float64(-944.168), 'oc_min': np.float64(0.31), 'err': np.float64(0.162), 'depth': np.float64(0.555), 't': np.float64(2072.148)}
+{'sector': 28, 'which': 1, 'n': 15, 'E': np.float64(-944.481), 'oc_min': np.float64(0.392), 'err': np.float64(0.442), 'depth': np.float64(0.173), 't': np.float64(2071.79)}
+{'sector': 68, 'which': 0, 'n': 15, 'E': np.float64(7.33), 'oc_min': np.float64(5.639), 'err': np.float64(0.147), 'depth': np.float64(0.556), 't': np.float64(3163.965)}
+{'sector': 68, 'which': 1, 'n': 15, 'E': np.float64(8.419), 'oc_min': np.float64(6.267), 'err': np.float64(0.459), 'depth': np.float64(0.17), 't': np.float64(3165.214)}
+{'sector': 95, 'which': 0, 'n': 18, 'E': np.float64(643.925), 'oc_min': np.float64(-1.534), 'err': np.float64(0.132), 'depth': np.float64(0.565), 't': np.float64(3894.439)}
+{'sector': 95, 'which': 1, 'n': 17, 'E': np.float64(644.289), 'oc_min': np.float64(-1.01), 'err': np.float64(0.447), 'depth': np.float64(0.173), 't': np.float64(3894.857)}
+{'sector': 96, 'which': 0, 'n': 13, 'E': np.float64(666.087), 'oc_min': np.float64(-1.514), 'err': np.float64(0.148), 'depth': np.float64(0.568), 't': np.float64(3919.869)}
+{'sector': 96, 'which': 1, 'n': 17, 'E': np.float64(664.885), 'oc_min': np.float64(-1.005), 'err': np.float64(0.407), 'depth': np.float64(0.178), 't': np.float64(3918.49)}
+{'sector': 106, 'which': 0, 'n': 17, 'E': np.float64(951.03), 'oc_min': np.float64(-3.578), 'err': np.float64(0.164), 'depth': np.float64(0.567), 't': np.float64(4246.833)}
+{'sector': 106, 'which': 1, 'n': 18, 'E': np.float64(952.596), 'oc_min': np.float64(-3.348), 'err': np.float64(0.403), 'depth': np.float64(0.183), 't': np.float64(4248.631)}

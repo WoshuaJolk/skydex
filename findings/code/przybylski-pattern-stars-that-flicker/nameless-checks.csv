@@ -1,0 +1,101 @@
+check,file,what,tic,group,true_or_our_beat_mhz,strength_millionths,answer_mhz,seen,how_sure,chance_in_noise
+first,1,laid in,455718668,ordinary,1.572,228,1.572,yes,sure,1e-40
+first,2,star,84431211,"pattern, weaker",2.3762,330,,no,,0.7
+first,3,ordinary,308787710,ordinary,,,,no,,1
+first,4,star,365835720,"pattern, one of the 60",1.7949,176,1.7949,yes,sure,3e-18
+first,5,ordinary,166823609,ordinary,,,,no,,0.1
+first,6,ordinary,2511499,ordinary,,,,no,,1
+first,7,ordinary,868284184,ordinary,,,,no,,0.6
+first,8,ordinary,80022186,ordinary,,,,no,,1
+first,9,laid in,392336771,ordinary,2.4302,46,,no,,0.02
+first,10,star,271621838,"pattern, one of the 60",1.6516,136,1.6517,yes,fairly sure,2e-05
+first,11,ordinary,266425454,ordinary,,,,no,,0.04
+first,12,star,118247716,"pattern, weaker",1.9709,142,1.971,yes,sure,4e-68
+first,13,ordinary,21039543,ordinary,,,,no,,1
+first,14,ordinary,260435009,ordinary,,,,no,,1
+first,15,ordinary,336632367,ordinary,,,,no,,0.7
+first,16,laid in,252691748,ordinary,2.009,258,,no,,0.08
+first,17,star,349945078,"pattern, one of the 60",2.1265,158,2.1265,yes,sure,1e-78
+first,18,laid in,413836252,ordinary,1.2315,71,,no,,0.7
+first,19,laid in,400739757,ordinary,1.9776,142,,no,,0.3
+first,20,star,410779158,"pattern, weaker",2.1458,258,2.1457,yes,sure,3e-52
+first,21,star,411432088,"pattern, weaker",1.7127,197,1.7081,as a second beat,fairly sure,6e-06
+first,22,laid in,371960106,ordinary,1.267,345,1.267,yes,sure,6e-69
+first,23,star,364166731,"pattern, weaker",1.4892,209,,no,,0.3
+first,24,star,156180719,"pattern, one of the 60",1.964,464,1.9642,yes,sure,7e-48
+first,25,star,418247527,"pattern, weaker",2.2542,259,2.2544,yes,sure,4e-17
+first,26,ordinary,185311028,ordinary,,,,no,,0.7
+first,27,star,212204633,ordinary,2.4445,947,,no,,0.5
+first,28,star,318007796,"pattern, weaker",2.2726,336,2.2726,yes,sure,9e-135
+first,29,star,305927289,"pattern, weaker",1.5311,46,,no,,0.001
+first,30,laid in,393414861,ordinary,2.0197,176,,no,,0.01
+first,31,star,151617593,"pattern, weaker",1.8189,509,1.819,yes,sure,5e-43
+first,32,star,335457083,"pattern, weaker",2.0843,71,2.0837,yes,sure,1e-10
+first,33,star,305680428,"pattern, weaker",2.0484,308,2.0484,yes,sure,6e-13
+first,34,star,101919830,"pattern, weaker",2.2528,203,2.2528,yes,sure,1e-13
+first,35,laid in,449458704,ordinary,2.2244,464,2.2243,yes,sure,7e-27
+first,36,star,458583155,"pattern, one of the 60",1.8146,345,1.8147,yes,sure,1e-86
+first,37,ordinary,358990311,ordinary,,,,no,,1
+first,38,ordinary,292155661,ordinary,,,,no,,1
+first,39,ordinary,364082439,ordinary,,,,no,,1
+first,40,ordinary,336746535,ordinary,,,,no,,0.7
+first,41,ordinary,428978834,ordinary,,,,no,,0.2
+first,42,star,422528693,"pattern, weaker",1.3913,178,1.3899,yes,sure,1e-09
+first,43,star,117951942,ordinary,1.8212,219,,no,,0.1
+first,44,laid in,416951659,ordinary,1.4862,336,1.4859,yes,sure,1e-07
+first,45,laid in,268433174,ordinary,2.2715,71,,no,,1
+first,46,star,252560309,"pattern, weaker",1.7397,275,1.7397,yes,sure,6e-24
+first,47,star,81712530,"pattern, weaker",1.4339,228,1.5538,as a second beat,sure,6e-15
+last,1,ordinary,358691978,ordinary,,,,no,unsure,6.0e-02
+last,2,ordinary,180429137,ordinary,,,,no,fairly sure,2.7e-01
+last,3,star,271621838,"pattern, one of the 60",1.6516,136,1.6516,yes,sure,3.3e-08
+last,4,star,410779158,"pattern, weaker",2.1458,258,2.1458,yes,sure,1.8e-93
+last,5,ordinary,310204391,ordinary,,,,no,fairly sure,2.4e-01
+last,6,ordinary,344547101,ordinary,,,,no,fairly sure,5.4e-01
+last,7,star,422528693,"pattern, weaker",1.3913,178,1.3913,yes,sure,6.1e-12
+last,8,ordinary,148538696,ordinary,,,,no,unsure,5.6e-02
+last,9,laid in,317680225,ordinary,2.3026,380,2.3025,yes,sure,4.3e-07
+last,10,ordinary,72924849,ordinary,,,,no,fairly sure,5.3e-01
+last,11,ordinary,247608202,ordinary,,,,no,fairly sure,6.9e-01
+last,12,laid in,278208025,ordinary,1.1585,195,1.1585,yes,sure,6.4e-08
+last,13,star,212204633,ordinary,2.4445,947,,no,unsure,7.6e-02
+last,14,star,418247527,"pattern, weaker",2.2542,259,2.2543,yes,sure,3.5e-25
+last,15,laid in,317258363,ordinary,1.9283,109,1.9283,yes,sure,9.0e-08
+last,16,laid in,774939767,ordinary,1.6278,151,1.6278,yes,likely,1.3e-03
+last,17,star,364166731,"pattern, weaker",1.4892,209,,no,fairly sure,1.6e-01
+last,18,ordinary,467651557,ordinary,,,,no,fairly sure,9.0e-01
+last,19,ordinary,143582600,ordinary,,,,no,unsure,3.9e-02
+last,20,laid in,253722642,ordinary,1.5513,71,,no,fairly sure,8.4e-01
+last,21,laid in,10873622,ordinary,1.3932,326,1.3932,yes,sure,3.1e-14
+last,22,ordinary,214068592,ordinary,,,,no,fairly sure,8.3e-01
+last,23,ordinary,252705502,ordinary,,,,no,fairly sure,9.3e-01
+last,24,ordinary,206993297,ordinary,,,,no,fairly sure,8.3e-01
+last,25,ordinary,122030096,ordinary,,,,no,fairly sure,1.4e-01
+last,26,star,84431211,"pattern, weaker",2.3762,330,2.3762,yes,fairly sure,1.8e-04
+last,27,ordinary,263954004,ordinary,,,,no,fairly sure,3.4e-01
+last,28,star,81712530,"pattern, weaker",1.4339,228,1.5537,as a second beat,sure,3.6e-21
+last,29,ordinary,444588355,ordinary,,,,no,fairly sure,7.4e-01
+last,30,ordinary,84473596,ordinary,,,,no,fairly sure,5.9e-01
+last,31,ordinary,445622514,ordinary,,,,no,fairly sure,8.6e-01
+last,32,star,365835720,"pattern, one of the 60",1.7949,176,1.7948,yes,sure,5.8e-32
+last,33,ordinary,409726698,ordinary,,,,no,fairly sure,2.5e-01
+last,34,ordinary,353171359,ordinary,,,,no,fairly sure,7.6e-01
+last,35,ordinary,64460290,ordinary,,,,no,fairly sure,5.7e-01
+last,36,star,101919830,"pattern, weaker",2.2528,203,2.2528,yes,sure,6.1e-19
+last,37,star,305680428,"pattern, weaker",2.0484,308,2.0483,yes,sure,3.8e-28
+last,38,ordinary,176976079,ordinary,,,,no,fairly sure,3.0e-01
+last,39,ordinary,308998288,ordinary,,,,no,fairly sure,5.1e-01
+last,40,star,411432088,"pattern, weaker",1.7127,197,1.7083,as a second beat,sure,4.9e-10
+last,41,laid in,283344125,ordinary,2.2618,275,2.2618,yes,likely,3.0e-03
+last,42,ordinary,259825579,ordinary,,,,no,fairly sure,1.5e-01
+last,43,ordinary,12833799,ordinary,,,,no,unsure,3.2e-02
+last,44,laid in,381070267,ordinary,2.4134,130,,no,fairly sure,5.8e-01
+last,45,ordinary,140922283,ordinary,,,,no,fairly sure,1.1e-01
+last,46,ordinary,293916411,ordinary,,,,no,fairly sure,8.5e-01
+last,47,star,305927289,"pattern, weaker",1.5311,46,1.5311,yes,fairly sure,6.9e-05
+last,48,ordinary,311461303,ordinary,,,,no,fairly sure,4.8e-01
+last,49,ordinary,51850814,ordinary,,,,no,fairly sure,6.6e-01
+last,50,ordinary,402779532,ordinary,,,,no,fairly sure,1.0e-01
+last,51,laid in,63534834,ordinary,2.4388,316,2.4388,yes,sure,4.1e-15
+last,52,ordinary,363063969,ordinary,,,,no,fairly sure,8.1e-01
+last,53,laid in,410215741,ordinary,2.0574,385,2.0574,yes,sure,1.3e-17

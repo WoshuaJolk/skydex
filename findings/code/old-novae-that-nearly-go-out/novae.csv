@@ -1,0 +1,66 @@
+nova,erupted,ra_deg,dec_deg,group,nights,usual_magnitude,series,state,planted_spells_found_of_100
+WY Sge,1783,293.18281,17.74850,counted before,862,17.88,red,judged,86
+V841 Oph,1848,254.87654,-12.89088,counted before,446,13.36,red,judged,93
+Q Cyg,1876,325.43305,42.84139,counted before,947,14.52,red,judged,98
+V Per,1888,30.47462,56.73429,counted before,655,18.12,red,too faint,
+V1059 Sgr,1898,285.46065,-13.16163,counted before,511,17.36,red,judged,98
+AT Sgr,1900,270.87911,-26.47475,counted before,0,,,too few nights,
+DM Gem,1903,101.05046,29.94495,counted before,573,17.31,red,judged,94
+V604 Aql,1905,285.52657,-4.44549,counted before,20,,,too few nights,
+V999 Sgr,1910,270.02372,-27.55384,counted before,109,17.17,green,judged,66
+DN Gem,1912,103.72645,32.14107,counted before,598,16.07,red,judged,93
+GI Mon,1918,111.69626,-6.67492,counted before,395,16.52,green,judged,92
+V603 Aql,1918,282.22770,0.58408,counted before,0,,,too few nights,
+HR Lyr,1919,283.35439,29.22710,counted before,752,15.63,red,judged,98
+FM Sgr,1926,274.32589,-23.64119,counted before,158,18.38,green,too faint,
+EL Aql,1927,284.00845,-3.32237,counted before,688,16.78,red,judged,93
+XX Tau,1927,79.85194,16.71678,counted before,467,18.96,red,too faint,
+BC Cas,1929,357.82259,60.30281,counted before,775,17.08,red,judged,97
+DQ Her,1934,271.87604,45.85910,counted before,81,,,too few nights,
+CP Lac,1936,333.92120,55.61702,counted before,791,16.01,green,judged,95
+V356 Aql,1936,289.30701,1.72269,counted before,834,18.08,red,too faint,
+V368 Aql,1936,291.64358,7.60383,counted before,910,15.91,red,judged,98
+V732 Sgr,1936,269.03130,-27.37142,counted before,371,17.52,green,judged,87
+BT Mon,1940,100.94683,-2.02053,counted before,442,15.25,red,judged,90
+V500 Aql,1943,298.11661,8.47969,counted before,690,19.05,red,too faint,
+DK Lac,1950,342.44553,53.28883,counted before,760,17.0,red,judged,99
+V841 Aql,1951,286.91680,10.49594,counted before,361,20.45,red,too faint,
+V908 Oph,1954,262.01908,-27.71790,counted before,0,,,too few nights,
+RW UMi,1956,251.97840,77.03667,counted before,31,,,too few nights,
+QZ Aur,1964,82.14199,33.30604,counted before,166,16.75,red,judged,76
+HR Del,1967,310.58477,19.16088,counted before,0,,,too few nights,
+LV Vul,1968,297.00300,27.17210,counted before,1010,16.68,green,judged,97
+V2109 Oph,1969,261.06680,-24.61391,counted before,194,18.08,red,too faint,
+FH Ser,1970,277.69601,2.61444,counted before,0,,,too few nights,
+V1330 Cyg,1970,313.18697,35.99105,counted before,755,17.19,red,judged,97
+V368 Sct,1970,281.43160,-8.55033,counted before,0,,,too few nights,
+IV Cep,1971,331.15379,53.50655,counted before,818,16.26,red,judged,100
+V400 Per,1974,46.90944,47.12764,counted before,633,19.63,red,too faint,
+V373 Sct,1975,283.86177,-7.71839,counted before,502,18.98,green,too faint,
+NQ Vul,1976,292.31148,20.46653,counted before,1103,17.23,red,judged,100
+HS Sge,1977,294.84213,18.13182,counted before,566,20.1,red,too faint,
+V4021 Sgr,1977,279.56202,-23.37981,counted before,277,18.48,green,too faint,
+V4065 Sgr,1980,274.90917,-24.73224,counted before,145,14.84,green,judged,85
+V1370 Aql,1982,290.83850,2.49061,counted before,836,18.15,red,too faint,
+PW Vul,1984,291.52104,27.36614,counted before,899,17.65,red,judged,99
+QU Vul,1985,306.69176,27.84531,counted before,580,19.58,red,too faint,
+OS And,1986,348.02472,47.47208,counted before,743,18.15,red,too faint,
+QV Vul,1987,286.16784,21.77058,counted before,899,18.44,red,too faint,
+V827 Her,1987,280.92711,15.32173,counted before,948,17.96,red,judged,93
+V444 Sct,1991,281.79166,-8.34810,counted before,160,19.21,red,too faint,
+V5627 Sgr,1991,270.48441,-27.38226,counted before,0,,,too few nights,
+V1974 Cyg,1992,307.63188,52.63076,counted before,1086,17.21,red,judged,100
+V705 Cas,1993,355.44679,57.51689,counted before,620,16.97,green,judged,96
+V4362 Sgr,1994,277.59627,-17.19914,counted before,438,17.95,red,judged,77
+V723 Cas,1995,16.27231,54.01117,counted before,684,16.29,red,judged,94
+BB Oph,1897,261.12559,-24.80174,added after the count,368,18.99,red,too faint,
+V849 Oph,1919,273.53043,11.61167,added after the count,747,18.3,red,too faint,
+V533 Her,1963,273.58536,41.85614,added after the count,1045,14.9,green,judged,99
+T Aur,1892,82.99633,30.44581,added after the count,111,15.22,red,judged,57
+V1148 Sgr,1943,272.27436,-25.98558,added after the count,155,15.12,green,judged,91
+FV Sct,1960,278.71532,-12.92401,added after the count,0,,,too few nights,
+T Sco,1860,244.26157,-22.97625,added after the count,0,,,too few nights,
+DI Lac,1911,338.95205,52.71656,added after the count,835,14.43,red,judged,93
+V1014 Sgr,1901,271.69095,-27.43802,added after the count,0,,,too few nights,
+V4444 Sgr,1999,271.90068,-27.33724,added after the count,0,,,too few nights,
+V1315 Aql,,288.47720,12.30090,eruption not seen,1038,14.1,red,judged,99

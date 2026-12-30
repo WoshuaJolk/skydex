@@ -1,0 +1,170 @@
+{
+ "F606W_r3": {
+  "first": 508.2,
+  "first_err": 12.4,
+  "second": 309.5,
+  "second_err": 11.9,
+  "ratio": 1.642,
+  "ratio_err": 0.075,
+  "comparison_n": 19,
+  "comparison_median": 1.005,
+  "comparison_scatter": 0.039,
+  "comparison_min": 0.9,
+  "comparison_max": 1.08,
+  "as_large": 0
+ },
+ "F606W_r4": {
+  "first": 542.4,
+  "first_err": 15.2,
+  "second": 339.6,
+  "second_err": 15.1,
+  "ratio": 1.597,
+  "ratio_err": 0.084,
+  "comparison_n": 23,
+  "comparison_median": 0.993,
+  "comparison_scatter": 0.05,
+  "comparison_min": 0.92,
+  "comparison_max": 1.16,
+  "as_large": 0
+ },
+ "F606W_r5": {
+  "first": 554.1,
+  "first_err": 18.1,
+  "second": 354.3,
+  "second_err": 18.4,
+  "ratio": 1.564,
+  "ratio_err": 0.096,
+  "comparison_n": 28,
+  "comparison_median": 1.0,
+  "comparison_scatter": 0.064,
+  "comparison_min": 0.89,
+  "comparison_max": 1.18,
+  "as_large": 0
+ },
+ "F435W_r3": {
+  "first": 265.6,
+  "first_err": 17.4,
+  "second": 191.2,
+  "second_err": 19.5,
+  "ratio": 1.389,
+  "ratio_err": 0.168,
+  "comparison_n": 21,
+  "comparison_median": 0.948,
+  "comparison_scatter": 0.38,
+  "comparison_min": 0.5,
+  "comparison_max": 1.9,
+  "as_large": 5
+ },
+ "F435W_r4": {
+  "first": 288.4,
+  "first_err": 22.2,
+  "second": 195.1,
+  "second_err": 25.3,
+  "ratio": 1.478,
+  "ratio_err": 0.223,
+  "comparison_n": 25,
+  "comparison_median": 0.921,
+  "comparison_scatter": 0.321,
+  "comparison_min": 0.5,
+  "comparison_max": 1.78,
+  "as_large": 2
+ },
+ "F435W_r5": {
+  "first": 258.2,
+  "first_err": 26.9,
+  "second": 194.6,
+  "second_err": 31.1,
+  "ratio": 1.327,
+  "ratio_err": 0.253,
+  "comparison_n": 29,
+  "comparison_median": 1.015,
+  "comparison_scatter": 0.405,
+  "comparison_min": 0.45,
+  "comparison_max": 1.75,
+  "as_large": 8
+ },
+ "archive_4_December": {
+  "transient": 0.3,
+  "galaxies": 0.61
+ },
+ "archive_17_December": {
+  "transient": 0.97,
+  "galaxies": 0.98
+ },
+ "Hubble_F098M": {
+  "nJy": 138.2,
+  "err": 23.3,
+  "mirror": 22.0
+ },
+ "Hubble_F098M_frame_1": {
+  "nJy": 158.3,
+  "err": 31.0,
+  "mirror": 4.4
+ },
+ "Hubble_F098M_frame_2": {
+  "nJy": 138.0,
+  "err": 35.9,
+  "mirror": 54.1
+ },
+ "Roman_F158": {
+  "nJy": -2.9,
+  "err": 31.9,
+  "mirror": -46.9
+ },
+ "Roman_F062": {
+  "nJy": 42.2,
+  "err": 28.9,
+  "mirror": 18.4
+ },
+ "roman_factor": 9.7,
+ "grism_3.95_4.15": {
+  "uJy": 5.29,
+  "err": 0.51,
+  "rows": 88,
+  "odd": 4.91,
+  "even": 5.6
+ },
+ "grism_4.20_4.85": {
+  "uJy": 4.88,
+  "err": 0.4,
+  "rows": 56,
+  "odd": 4.58,
+  "even": 4.98
+ },
+ "grism_3.95_4.85": {
+  "uJy": 5.0,
+  "err": 0.29,
+  "rows": 59,
+  "odd": 4.67,
+  "even": 5.15
+ },
+ "line_1.5": {
+  "best": 3.1,
+  "at": 4.676,
+  "empty_median": 3.1,
+  "empty_max": 3.9,
+  "limit5": 5e-18
+ },
+ "line_6": {
+  "best": 2.3,
+  "at": 4.145,
+  "empty_median": 2.5,
+  "empty_max": 4.4,
+  "limit5": 1.1e-17
+ },
+ "line_20": {
+  "best": 2.2,
+  "at": 4.14,
+  "empty_median": 1.9,
+  "empty_max": 2.9,
+  "limit5": 2.2e-17
+ },
+ "one_black_body_chi2": 299,
+ "two_bodies": {
+  "chi2": 0.2,
+  "K": [
+   6219,
+   1443
+  ]
+ }
+}

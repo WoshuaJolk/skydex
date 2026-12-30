@@ -1,0 +1,11 @@
+n 21 runs 7
+0 54580 5 rv 23214.5 sd 5.1 fwhm 7641 S 0.2642 bis -24.7
+1 54726 3 rv 23189.0 sd 2.4 fwhm 7605 S 0.2428 bis -28.7
+2 55190 3 rv 23176.6 sd 2.2 fwhm 7551 S 0.2098 bis -38.0
+3 55651 3 rv 23186.5 sd 7.1 fwhm 7570 S 0.2297 bis -37.7
+4 55885 2 rv 23183.2 sd 4.8 fwhm 7561 S 0.2147 bis -38.7
+5 55994 3 rv 23171.8 sd 1.3 fwhm 7552 S 0.2048 bis -38.1
+6 56065 2 rv 23184.1 sd 6.7 fwhm 7568 S 0.2132 bis -40.8
+fwhm all r 0.93 | run means r 0.95 p(shuffle) 0.0004 slope 0.3893+-0.06 | inside runs slope 0.2671+-0.12 | rms run means 12.7 -> 4.1
+S all r 0.92 | run means r 0.94 p(shuffle) 0.0008 slope 599.4+-98 | inside runs slope 777.5+-5.7e+02 | rms run means 12.7 -> 4.3
+bis all r 0.75 | run means r 0.82 p(shuffle) 0.0191 slope 1.857+-0.58 | inside runs slope 0.0009104+-0.42 | rms run means 12.7 -> 7.3

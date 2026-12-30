@@ -1,0 +1,16 @@
+L 64-33: visits 39 S/N 15 chi2 per pixel 0.75 error per visit 0.97 (Gaia table 1.20) mean speed 47.2
+L 64-33: K 1.40 +- 0.29, gain over no swing 23.3, extra noise 0.58
+40 normal dwarfs: mean K +0.002, scatter 0.301 (68% half-width 0.285), median formal error 0.260, largest 0.96; scatter/formal 1.10; as large as ours: 0
+our error with that factor: 0.32
+shuffled dates: scatter 0.39, as large 0 of 1000
+one visit left out: 1.31 to 1.57 | first, second half 1.30 1.44 | even, odd 1.19 1.63
+Gaia speed table: K 1.14 +- 0.33, gain 12.0
+   same table, normal dwarfs: scatter 0.27, formal 0.28
+planted 1.59 in the normal dwarfs: found 1.55 +- 0.32
+planted 3.00 in the normal dwarfs: found 2.91 +- 0.35
+misfits beyond 2.5 sigma []
+   measured  K 1.40: companion 33.4 Jupiters (star .336), light share if that is the true orbit -0.012
+   +1 error  K 1.72: companion 41.6 Jupiters (star .336), light share if that is the true orbit 0.008
+   -1 error  K 1.08: companion 25.5 Jupiters (star .336), light share if that is the true orbit -0.032
+   +2 errors K 2.04: companion 50.1 Jupiters (star .336), light share if that is the true orbit 0.027
+   dark      K 1.59: companion 38.3 Jupiters (star .336), light share if that is the true orbit 0.000

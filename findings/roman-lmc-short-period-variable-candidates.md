@@ -5867,7 +5867,7 @@ known_check:
     LMC were not queried. The full-field Gaia source table came back truncated and was not used'
   result: 490 of the 17,468 periodic stars have a catalogue counterpart and are listed with it; the other 16,978 have none in the catalogues above. Recovery of known variables is high where they are in
     range (OGLE-IV delta Scuti 188 of 202, RR Lyrae 173 of 187) and low for Gaia DR3 eclipsing and delta Scuti candidates, most of which are constant in these data.
-reported_to: not yet
+reported_to: "Valency Hub 1.0.0 (IlliniSky methods paper) https://hub.valency.io/works/W_fmfgfcev"
 ---
 
 ## Evidence
@@ -5956,3 +5956,6 @@ Tables, rules, scripts and logs are under `findings/code/roman-lmc-short-period-
 
 ## Corrections
 None yet.
+
+## Published Paper (Valency Hub)
+This entry serves as the headline Roman LMC case study in *IlliniSky: Astronomical Discovery through an Adversarially Vetted Multi-Agent Harness* (Mitra & Cao), published at [Valency Hub (`1.0.0`, 0 weaknesses / 2 strengths)](https://hub.valency.io/works/W_fmfgfcev).

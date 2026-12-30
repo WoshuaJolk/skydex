@@ -1,0 +1,6 @@
+valid visits 25 124 d K 33.0, chi2 against constant speed -24.8
+valid visits 25 published 369 d K 40.7, chi2 against constant speed -51.5
+   124 d better by -26.8
+all visits 36 124 d K 35.0, chi2 against constant speed -45.1
+all visits 36 published 369 d K 38.1, chi2 against constant speed -78.2
+   124 d better by -33.2

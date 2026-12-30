@@ -1,0 +1,16 @@
+Gaia G: entry planet 245.1, planet + parabola 81.5
+entry planet with a free Gaia clock offset: 118.1 (offset 27.7 s)
+   without the point of day -23: entry 189.3, with offset 103.3, planet + parabola 81.3
+   without the point of day 220: entry 206.2, with offset 115.4, planet + parabola 81.5
+   without the point of day 312: entry 223.3, with offset 109.1, planet + parabola 81.2
+   without the point of day 366: entry 230.0, with offset 113.1, planet + parabola 81.2
+   without the point of day 688: entry 231.5, with offset 117.4, planet + parabola 80.9
+   without the point of day 807: entry 231.2, with offset 115.1, planet + parabola 79.4
+   without all 4 eclipse points before day 500: entry 98.6, planet + parabola 80.7
+Gaia BP (86 points): entry 277.2, with offset 181.4, planet + parabola 128.8
+ASAS-3: entry planet               cost 0.1, shift in 2005 9 s
+ASAS-3: planet circle + parabola   cost 5.4, shift in 2005 181 s
+ASAS-3: planet circle 11 yr        cost 1.4, shift in 2005 78 s
+ASAS-3: planet ellipse 12 yr       cost 1.4, shift in 2005 85 s
+ASAS-3 planted shift 0 s: found 0 +- 71, below 60: 75%
+ASAS-3 planted shift 200 s: found 200 +- 66, below 60: 2%

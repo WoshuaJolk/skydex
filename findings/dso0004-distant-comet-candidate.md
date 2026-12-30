@@ -1,7 +1,7 @@
 ---
 id: dso0004-distant-comet-candidate
 name: DSO0004
-short_description: Candidate comet active 18 au from the Sun, far beyond Saturn, seen by TESS and DECam
+short_description: "Possible comet active 18 au from the Sun, where water ice stays frozen"
 claim: 'Candidate distant comet DSO0004: a diffuse moving source with a short tail, on a near-parabolic orbit with q about 17.9 au (e about 1.000, i 55.1 deg, perihelion 2021-09-30), seen in TESS stacks of 2019, 2021 and 2023 and in 12 DECam single exposures of 2017 to 2024. Independent red team (2026-12-17, before the 2017 and 2024 images): about 85% likely a real comet. No known comet or object matches.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Long period comets
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-17'
 viewer: solar-orbit
 coords:
@@ -157,7 +157,9 @@ reported_to: 'MPC, submitted 2026-12-17 by F. Liao (submission ID 2026-12-17T06:
 ---
 
 ## Plain-language summary
-We found what looks like a comet that was active about 18 times farther from the Sun than Earth is, well beyond Saturn, where water ice cannot evaporate. If confirmed it would have one of the largest perihelion distances of any known comet.
+A fuzzy object with a short tail, seen about 18 au from the Sun. Water ice does not evaporate that far out, so if this is a comet, something else drives it, such as carbon monoxide. The orbit is close to a parabola, tilted 55°, and was closest to the Sun at 17.9 au in September 2021. That would be among the most distant closest approaches known for a comet. We rated it about 85 percent likely to be a real comet before we added nine more images from 2017 and 2024, which show the same object.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Comets active beyond 15 au are rare and tell us which ices drive activity far from the Sun. The largest perihelion among known comets is about 14 au.
@@ -183,3 +185,4 @@ The red team rates it about 85% likely a real comet. That rating is from before 
 
 ## Corrections
 - 2026-12-28: Added DECam images and nine positions of 2017 and 2024. They show that the TESS offset is not constant: it grows from about 11 arcsec in 2019 to about 31 arcsec in late 2023. The predicted position for 2026-12-21 given here before was about 50 arcsec off and has been replaced.
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

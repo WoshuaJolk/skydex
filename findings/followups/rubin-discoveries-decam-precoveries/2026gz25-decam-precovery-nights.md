@@ -3,7 +3,7 @@ parent: rubin-discoveries-decam-precoveries
 id: 2026gz25-decam-precovery-nights
 title: 'DECam precovery nights of 2026 GZ25: 35 single exposures on 4 nights'
 kind: follow-up
-author: Frank Liao (@AMongolNamedFrank)
+author: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 date: '2026-12-23'
 summary: 35 independent DECam positions of 2026 GZ25 on 4 nights (2015), found by our own mover search; a joint fit with the parent rows has max rms 0.2 arcsec and a 46.6 au. Sent to the MPC on 2026-12-18.
 evidence:

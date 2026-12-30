@@ -1,0 +1,14 @@
+date,light,magnitude,error,source
+1999-08-04,J (1.2 microns),10.592,0.026,2MASS star list
+1999-08-04,H (1.6 microns),9.609,0.026,2MASS star list
+1999-08-04,Ks (2.2 microns),8.208,0.018,2MASS star list
+1999-08-09,J (1.2 microns),10.860,0.037,"2MASS, second scan (reject table)"
+1999-08-09,Ks (2.2 microns),8.362,0.023,"2MASS, second scan (reject table)"
+2000-05-09,red r' (AB scale),15.711,,"Carlsberg Meridian Catalog 15, one scan"
+2004-08-03,red r (Vega scale),19.85,0.04,IPHAS DR2
+2004-08-03,H-alpha,17.08,0.01,IPHAS DR2
+2007-07-03,H-alpha,17.99,0.04,our measurement: 17.08 + 0.91
+2008-07,red r (Vega scale),20.78,0.07,IGAPS (UVEX)
+2010,W1 (3.4 microns),,,"AllWISE picture: nothing, fainter than 13.5"
+2012-07-28,H-alpha,18.73,0.10,our measurement: 17.08 + 1.65
+2012.4 to 2013.6,red r (AB scale),21.37,0.10,"Pan-STARRS DR2, middle of five single measurements (21.04 to 21.57)"

@@ -1,0 +1,102 @@
+id,ra,dec,mag_given,what_it_is,our_word,our_redshift,second_word,second_galaxy_ra,second_galaxy_dec,second_redshift,second_source,second_absolute_mag,second_note
+P001,338.55008,37.90751,20.88,ZTF18admfats,can't tell,,can't tell,,,,,,no galaxy by my rule
+P002,80.26683,-8.67452,19.80,ZTF20acjoxnt,can't tell,,not covered,,,,,,
+P003,259.15275,64.48924,20.84,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P004,327.39618,19.80595,19.11,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P005,253.52432,85.28450,20.82,place where nothing was seen,,,not covered,,,,,,
+P006,31.07172,41.17261,20.71,ZTF19abxuvln,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P007,212.89934,28.21519,19.50,ZTF18aahxpil,probably an exploding star,0.0727,"galaxy, distance known",212.901171,28.216012,0.0727,DESI DR1,-18.05,
+P008,193.79620,-2.16258,20.61,ZTF20aahrwda,can't tell,,"galaxy, distance known",193.793350,-2.161137,0.05143,SDSS DR17,-16.18,
+P009,231.33540,36.29739,20.54,ZTF19aashdof,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",231.336076,36.297015,,,,
+P010,191.83054,29.65699,20.30,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P011,247.00355,62.41696,20.82,ZTF21aagdmtq,can't tell,,can't tell,,,,,,no galaxy by my rule
+P012,51.48307,17.24908,20.70,ZTF22abilrdw,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",51.483903,17.248895,,,,
+P013,73.34704,-9.19021,19.32,ZTF18adbdnys,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",73.347257,-9.189229,,,,
+P014,20.29886,20.38839,20.41,ZTF19abjqbne,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",20.299260,20.388793,,,,
+P015,236.75629,36.43857,20.02,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P016,337.89766,-11.93496,19.45,ZTF18acauooh,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",337.898501,-11.935042,,,,
+P017,217.11230,41.28317,20.71,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P018,246.96702,29.85281,18.84,ZTF18aagrdtj,probably an exploding star,0.0532,"galaxy, distance known",246.966514,29.851802,0.05323,"SDSS DR17, DESI DR1",-18.04,
+P019,183.02782,43.34765,20.64,ZTF18aaxzkqv,can't tell,,"galaxy, distance known",183.024162,43.347195,0.08594,SDSS DR17,-17.27,
+P020,337.89766,-11.74052,20.56,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P021,65.56501,-3.09844,20.76,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P022,73.96667,-6.95441,20.26,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P023,191.96624,58.14377,20.14,ZTF18aaujjmd,probably an exploding star,0.1545,"galaxy, distance known",191.967076,58.143996,0.15449,DESI DR1,-19.06,
+P024,117.90152,8.28280,19.88,ZTF18abyfank,can't tell,,can't tell,,,,,,no galaxy by my rule
+P025,166.95864,39.13784,20.34,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P026,51.65866,-3.53708,20.64,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P027,213.13943,-6.15000,20.01,ZTF18acvwnxa,probably an exploding star,0.0583,"galaxy, distance known",213.140388,-6.149261,0.05825,DESI DR1,-17.09,
+P028,179.16795,10.21748,19.18,ZTF18aahsyhs,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",179.168608,10.216907,,,,
+P029,246.96702,30.00281,19.32,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P030,267.15855,61.74688,20.71,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P031,7.82871,26.78716,20.61,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P032,348.04453,-16.20674,20.38,ZTF19abceyov,can't tell,,not covered,,,,,,
+P033,211.37029,40.34607,19.88,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P034,211.37029,40.15163,20.21,ZTF18aaihrvh,can't tell,,"galaxy, distance unknown",211.370697,40.150889,,,,
+P035,208.79110,20.29342,19.92,ZTF18aaijamo,probably an exploding star,0.0689,"galaxy, distance known",208.791394,20.292132,0.06892,SDSS DR17,-17.53,
+P036,84.31876,-1.73927,20.37,ZTF19aalwhwl,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",84.319719,-1.739650,,,,"only a redshift from colors (NED 0.125), not used"
+P037,34.90156,23.56809,20.30,ZTF19abfifrh,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",34.901395,23.567986,,,,
+P038,274.83332,33.67473,20.33,ZTF19aavmmxj,can't tell,,can't tell,,,,,,no galaxy by my rule
+P039,341.12524,16.42216,20.02,ZTF18abgtcsd,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",341.126104,16.421965,,,,
+P040,295.44430,-9.42940,20.71,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P041,166.95864,38.95450,19.87,ZTF18aakngsm,can't tell,,can't tell,166.958318,38.954003,,,,"galaxy a bit too faint or far for my limit (p 0.001451, limit 0.00109)"
+P042,65.24971,16.88439,20.22,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P043,267.78001,43.42650,19.97,ZTF18aaslgeg,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",267.778966,43.424829,,,,"only a redshift from colors (NED 0.076), not used"
+P044,51.46561,17.41575,19.50,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P045,284.57523,45.10813,20.64,ZTF18aavputa,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",284.576006,45.108390,,,,
+P046,358.63808,32.98160,20.36,ZTF18abgucnq,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",358.637533,32.981075,,,,
+P047,187.28257,-8.71872,19.95,ZTF19aapvbxd,can't tell,,can't tell,187.282699,-8.718589,,,,"galaxy a bit too faint or far for my limit (p 0.002422, limit 0.00109)"
+P048,188.11067,40.11504,20.52,ZTF18aamswwc,probably an exploding star,0.0638,"galaxy, distance known",188.112287,40.114123,0.06381,SDSS DR17,-16.74,
+P049,74.51319,-4.18362,20.13,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P050,43.51918,11.00582,20.75,ZTF18abxhfqy,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P051,184.05404,34.51285,19.74,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P052,328.18425,27.79113,20.90,ZTF18abtjbde,"probably in that galaxy, distance unknown",,can't tell,,,,,,no galaxy by my rule
+P053,17.70004,41.70754,20.37,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P054,196.06535,-10.33725,20.30,ZTF20aajxdme,"in that galaxy, but faint",0.0104,"galaxy, distance known",196.060417,-10.339167,0.01056,NED 2022ApJS..261....6K,-13.08,"big galaxy, HyperLEDA"
+P055,183.02782,43.49765,19.90,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P056,263.04688,27.23088,20.30,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P057,191.79857,29.49032,21.00,ZTF18aaaoqkx,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",191.798507,29.490406,,,,
+P058,189.61879,16.71372,20.45,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P059,33.63541,33.94347,20.75,ZTF19abkhglo,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P060,64.53711,83.29198,20.54,ZTF19adalqng,"probably in that galaxy, distance unknown",,can't tell,64.533272,83.291924,,,,"Sloan calls it a galaxy, but hardly anything is seen beside a bright star"
+P061,249.63877,64.77111,20.45,ZTF18aaylkgk,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",249.639806,64.771913,,,,
+P062,193.48180,0.50744,19.26,ZTF19aawvfbo,can't tell,,can't tell,193.484662,0.508332,,,,"galaxy a bit too faint or far for my limit (p 0.001645, limit 0.00109); its redshift is 0.0810"
+P063,344.64279,35.05140,20.86,ZTF18abmnmsw,can't tell,,not covered,,,,,,
+P064,327.37847,19.80595,20.82,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P065,146.91018,-13.62186,19.36,ZTF18acesjqx,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P066,37.51151,32.82391,20.56,ZTF18acamogy,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P067,189.61879,16.54705,19.37,ZTF18aahueei,probably an exploding star,0.0688,"galaxy, distance known",189.618443,16.546849,0.06883,SDSS DR17,-18.07,
+P068,41.29091,-5.92897,19.95,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P069,4.38230,24.03810,19.20,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P070,208.57921,8.16152,20.56,ZTF19adcujlp,can't tell,,"galaxy, distance unknown",208.579195,8.161462,,,,very faint smudge (r 22.3) right at the place
+P071,217.49133,49.47406,19.50,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P072,177.85736,-5.69548,19.62,ZTF18acvwayv,"in that galaxy, but faint",0.0223,"galaxy, distance known",177.854583,-5.693611,0.02234,"DESI DR1, NED",-15.38,
+P073,164.52949,7.36815,20.26,ZTF20aaxgioi,probably an exploding star,0.0850,"galaxy, distance known",164.529366,7.368882,0.08496,DESI DR1,-17.66,
+P074,218.39932,22.29631,20.34,ZTF18aauvzth,probably an exploding star,0.0424,"galaxy, distance known",218.398349,22.294530,0.04244,"SDSS DR17, DESI DR1",-16.04,
+P075,46.58596,20.29507,20.54,ZTF18acuizeh,"probably in that galaxy, distance unknown",,"galaxy, distance unknown",46.585200,20.296352,,,,
+P076,175.36058,61.43827,21.00,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P077,217.46568,49.47406,19.36,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P078,93.48126,51.36791,19.90,ZTF20aafzbcb,can't tell,,"galaxy, distance unknown",93.472917,51.368333,,,,"only a redshift from colors (NED 0.032), not used; Legacy picture in one color only"
+P079,257.82021,61.22436,19.91,ZTF18aasnyal,probably an exploding star,0.1052,"galaxy, distance known",257.817314,61.224181,0.10523,SDSS DR17,-18.47,
+P080,254.55990,66.97952,20.13,ZTF18aartasc,can't tell,,"galaxy, distance unknown",254.557941,66.978795,,,,
+P081,158.19955,65.45452,19.48,ZTF18adjkfgs,can't tell,,can't tell,,,,,,no galaxy by my rule
+P082,273.89514,59.35941,20.84,ZTF18abgrbhm,probably an exploding star,0.0943,"galaxy, distance known",273.894881,59.358003,0.09431,DESI DR1,-17.32,"NED has 0.0756 from colors, DESI measured 0.0943"
+P083,186.89650,12.42746,20.52,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P084,217.49133,49.30740,20.22,ZTF18aarzydc,can't tell,,can't tell,,,,,,no galaxy by my rule
+P085,329.46073,15.45158,19.92,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P086,295.18988,86.81545,20.82,place where nothing was seen,,,not covered,,,,,,
+P087,117.90152,8.43280,19.18,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P088,217.13448,41.11650,20.76,ZTF18aascmee,probably an exploding star,0.0987,"galaxy, distance known",217.134382,41.117892,0.09874,"SDSS DR17, DESI DR1",-17.45,
+P089,231.33540,36.46406,19.11,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P090,100.65418,67.81696,19.95,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P091,105.02631,48.79494,20.37,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P092,189.20453,17.59304,19.26,ZTF18aaaohuc,can't tell,,can't tell,,,,,,no galaxy by my rule
+P093,146.91018,-13.42741,19.95,place where nothing was seen,,,not covered,,,,,,
+P094,270.70276,20.71221,20.59,ZTF18aasezsn,"probably in that galaxy, distance unknown",,not covered,,,,,,
+P095,13.05065,-1.11151,19.11,ZTF18abunncg,probably an exploding star,0.0413,"galaxy, distance known",13.050991,-1.111289,0.04129,SDSS DR17,-17.27,
+P096,138.82149,-5.32818,19.20,ZTF20aaizeox,probably an exploding star,0.0293,"galaxy, distance known",138.824583,-5.331667,0.02932,"DESI DR1, NED",-16.40,
+P097,222.49513,40.41157,19.26,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P098,337.48190,2.38102,20.38,place where nothing was seen,,,can't tell,,,,,,no galaxy by my rule
+P099,197.95126,14.51941,20.61,ZTF18aaccdcr,can't tell,,"galaxy, distance known",197.951273,14.516299,0.08791,SDSS DR17,-17.37,
+P100,181.10670,19.49323,20.15,ZTF18adofatc,probably an exploding star,0.0688,"galaxy, distance known",181.107833,19.492410,0.06883,SDSS DR17,-17.30,
+P101,85.55412,69.37195,19.74,ZTF19acehpjz,"in that galaxy, but faint",0.0131,"galaxy, distance known",85.522917,69.378333,0.01312,NED 1992ApJS...83...29S,-14.30,"big galaxy, HyperLEDA"

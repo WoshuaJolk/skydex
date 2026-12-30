@@ -1,0 +1,8 @@
+category,pairs_ok,clean_ramp_hr,eff_exposure_deg2_day,n_events,rate_or_95cl_deg2_day,rate_type
+blank_sky_fast_ir_flash_all_sky,10563,334.289,0.013677,0,219.0,95cl_upper_limit
+blank_sky_fast_ir_flash_high_lat_ge20,6526,214.0,0.008526,0,351.4,95cl_upper_limit
+isolated_field_mlt_dwarf_galactic_lt20,4037,120.289,0.005152,0,581.5,95cl_upper_limit
+aggregate_solar_system_movers_beta_lt5,1236,45.99,0.001898,39,20553.0,aggregate_rate_movers_withheld
+aggregate_solar_system_movers_beta_5_15,1745,56.457,0.002315,14,6046.0,aggregate_rate_movers_withheld
+aggregate_solar_system_movers_beta_15_30,1719,55.532,0.002268,7,3087.0,aggregate_rate_movers_withheld
+aggregate_solar_system_movers_beta_ge30,5863,176.31,0.007196,1,139.0,aggregate_rate_movers_withheld

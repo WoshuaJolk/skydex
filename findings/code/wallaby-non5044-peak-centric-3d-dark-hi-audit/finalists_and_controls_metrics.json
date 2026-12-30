@@ -1,0 +1,1474 @@
+{
+  "audit_summary": {
+    "n_cubes_attempted": 820,
+    "n_cubes_ok": 820,
+    "n_cubes_with_nan_planes": 124,
+    "n_total_peaks_extracted": 1386,
+    "n_peaks_passing_3d_gates": 783,
+    "n_secondary_detached_peaks_passing_3d": 202,
+    "n_multi_peak_cubes": 169,
+    "offline_slab_null_passes": 2,
+    "offline_slab_null_tested": 820,
+    "neg_cube_inversion_passes": 0,
+    "elapsed_s": 392.3
+  },
+  "isolated_lsdr10_null": {
+    "n_isolated_ge_150kpc_zero_prior": 40,
+    "n_lsdr10_covered": 40,
+    "n_lsdr10_chip_gap_detached": 1,
+    "n_confirmed_starless_isolated": 0,
+    "upper_limit_95cl_exact_binomial_pct": 7.22,
+    "upper_limit_95cl_poisson_pct": 7.49,
+    "visual_pair_refutation": "WALLABY J103858-300500_p1 (Hydra_TR2) refuted visually as close interacting galaxy pair (~12\" NE galaxy inside 30\" HI beam, matching Westmeier comment)."
+  },
+  "j130810_sw_starless_cloud": {
+    "total_mask_flux_jy_kms": 2.037,
+    "ne_host_flux_jy_kms": 1.506,
+    "sw_detached_total_flux_jy_kms": 0.531,
+    "sw_flux_fraction": 0.26,
+    "dist_mpc_h70": 83.36,
+    "log_m_hi_ne_host": 9.392,
+    "log_m_hi_sw_total": 8.939,
+    "sep_p3_to_wisea_host_arcsec": 142.7,
+    "sep_p3_to_wisea_host_kpc": 57.7,
+    "p3_core_log_m_hi": 8.293,
+    "p3_core_mhi_lg0_3sig": 14.7,
+    "p3_core_mhi_lg0_50pct_1p5kpc": 13.2,
+    "sw_total_log_m_hi": 8.939,
+    "sw_total_mhi_lg0_3sig_if_unresolved_10as": 65.1,
+    "sw_total_mhi_lg0_50pct_1p5kpc": 58.4,
+    "p3_ra": 197.033887,
+    "p3_dec": 4.714861,
+    "p3_snr_mom0_30": 8.95,
+    "p3_snr_blue": 6.38,
+    "p3_snr_red": 5.49,
+    "p3_min_split": 5.49,
+    "p3_mirror_ratio": 2.551,
+    "p3_v_hel_kms": 5821.8,
+    "p3_dv_vs_ne_host_kms": -26.0,
+    "p3_w50_kms": 20.3,
+    "p3_fwhm_arcsec": 33.9,
+    "p3_beam_arcsec": 30.1,
+    "p3_snr_g10": -0.84,
+    "p3_snr_r10": 0.68,
+    "p3_mu_g0_3sig_10": 27.87,
+    "p3_mu0_50pct_1p5kpc": 25.5,
+    "p3_mu0_50pct_3p0kpc": 26.73,
+    "p2_optical": {
+      "p2_ra": 197.03226,
+      "p2_dec": 4.729867,
+      "p2_snr_g10": -1.45,
+      "p2_snr_r10": -1.37,
+      "p2_mu_g0_3sig_10": 29.23
+    },
+    "sw_extended_footprint_optical": {
+      "sw_mask_hi_pixels": 231,
+      "sw_area_arcsec2": 8316.0,
+      "sw_equiv_radius_arcsec": 51.4,
+      "n_sky_eq_aps": 36,
+      "rms_ext_nmgy": 1.6238,
+      "snr_g_ext_sw_clipped": -0.57,
+      "m_g0_3sig_ext_sw": 20.71,
+      "mu_g0_3sig_ext_sw": 30.51,
+      "mhi_lg0_ext_sw_3sig": 21.6,
+      "mhi_lg0_dual10_3sig": 108.0
+    },
+    "sw_ext_mhi_lg0_3sig": 21.6,
+    "ned_2p5m_vel_matches": 0,
+    "sdss_3m_vel_matches": 0,
+    "nvss_90s_mjy": 0.0,
+    "nvss_5p5m_mjy": 13.5,
+    "nvss_5p5m_source": "NVSS 130756+044000 (13.5 mJy at 4.12')",
+    "vlass_5p5m_mjy": 7.19,
+    "first_5p5m_mjy": 11.84
+  },
+  "isolated_lsb_hosts_2d_fits": {
+    "WALLABY_J104252-252014_p1": {
+      "xc_as": -9.82,
+      "yc_as": -7.36,
+      "off_hi_peak_as": 12.27,
+      "mu0_g0": 23.52,
+      "mu0_r0": 23.01,
+      "reff_as": 9.83,
+      "reff_kpc": 4.33,
+      "q_ba": 0.74,
+      "g0_tot": 18.01,
+      "r0_tot": 17.5,
+      "gr0": 0.51,
+      "M_g0": -16.78,
+      "mhi_lg0": 1.15,
+      "snr_g_corr": 80.9,
+      "snr_r_oos_corr": 77.9,
+      "is_classical_udg": false
+    },
+    "WALLABY_J101859-271349_p1": {
+      "xc_as": 1.5,
+      "yc_as": -6.73,
+      "off_hi_peak_as": 6.9,
+      "mu0_g0": 23.35,
+      "mu0_r0": 23.03,
+      "reff_as": 9.96,
+      "reff_kpc": 1.79,
+      "q_ba": 0.98,
+      "g0_tot": 17.51,
+      "r0_tot": 17.19,
+      "gr0": 0.32,
+      "M_g0": -15.33,
+      "mhi_lg0": 1.33,
+      "snr_g_corr": 66.1,
+      "snr_r_oos_corr": 39.6,
+      "is_classical_udg": false
+    },
+    "WALLABY_J130739+075909_p1": {
+      "xc_as": -6.36,
+      "yc_as": 5.35,
+      "off_hi_peak_as": 8.31,
+      "mu0_g0": 22.79,
+      "mu0_r0": 22.26,
+      "reff_as": 6.48,
+      "reff_kpc": 2.71,
+      "q_ba": 0.94,
+      "g0_tot": 17.93,
+      "r0_tot": 17.4,
+      "gr0": 0.52,
+      "M_g0": -16.75,
+      "mhi_lg0": 1.08,
+      "snr_g_corr": 174.6,
+      "snr_r_oos_corr": 165.0,
+      "is_classical_udg": false
+    }
+  },
+  "offline_null_2_forensics": [
+    {
+      "obs_id": "WALLABY_J103124-295706",
+      "field_tag": "Hydra_TR2",
+      "null_peak_xy": [
+        55,
+        18
+      ],
+      "src_centroid_xy": [
+        30.8,
+        32.2
+      ],
+      "dist_from_galaxy_arcsec": 168.1,
+      "inside_galaxy_2d_mask": false,
+      "explanation": "Off-source noise/neighbor"
+    },
+    {
+      "obs_id": "WALLABY_J103539-284606",
+      "field_tag": "Hydra_TR1",
+      "null_peak_xy": [
+        14,
+        18
+      ],
+      "src_centroid_xy": [
+        26.6,
+        20.0
+      ],
+      "dist_from_galaxy_arcsec": 76.4,
+      "inside_galaxy_2d_mask": true,
+      "explanation": "Unmasked high-velocity wing of host galaxy inside SoFiA spatial footprint"
+    }
+  ],
+  "prior_art_summary": {
+    "WALLABY_J130810+044441_p3": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J104252-252014_p1": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J101859-271349_p1": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J130739+075909_p1": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J103530-282232_p1": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J103858-300500_p1": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    },
+    "WALLABY_J124232-000459_p2": {
+      "vizier_smudges_45as": 0,
+      "vizier_tanoglidis21_45as": 0,
+      "vizier_alfalfa_90as": 0,
+      "vizier_kwon25_90as": 0,
+      "openalex_exact_n": 0,
+      "arxiv_exact_n": 0
+    }
+  },
+  "finalists_and_controls": [
+    {
+      "slug": "WALLABY_J130810+044441_p3",
+      "obs_id": "WALLABY_J130810+044441",
+      "field_tag": "NGC_4808_TR1",
+      "lane": "DETACHED_SECONDARY",
+      "peak_ra": 197.033887,
+      "peak_dec": 4.714861,
+      "off_cat_arcsec": 88.2,
+      "snr_mom0_30": 8.95,
+      "min_split": 5.49,
+      "mirror_ratio": 2.551,
+      "v_hel_kms": 5821.8,
+      "w50_kms": 20.3,
+      "dist_mpc": 83.17,
+      "log_m_hi": 8.293,
+      "iso_kpc_300": 45.6,
+      "ebv": 0.0232,
+      "a_g": 0.075,
+      "mu_g_3sig_10_raw": 27.94,
+      "mu_g0_3sig_10": 27.87,
+      "snr_g_10": -0.84,
+      "snr_r_10": 0.68,
+      "g_mag_10": 99.0,
+      "mhi_lg0_3sig_lim": 14.7,
+      "mhi_lg0_50pct_1p5kpc": 13.2,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.5436,
+        "a_g": 0.075,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 3.72,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              0.5,
+              0.167,
+              0.083,
+              0.042,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 25.5
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 7.44,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.708,
+              0.25,
+              0.125,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 26.73
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 13.5,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 2,
+        "max_mjy": 7.19,
+        "min_sep_as": 139.8
+      },
+      "first_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 11.84,
+        "min_sep_as": 247.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J103858-300500_p1",
+      "obs_id": "WALLABY_J103858-300500",
+      "field_tag": "Hydra_TR2",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 159.740078,
+      "peak_dec": -30.094086,
+      "off_cat_arcsec": 28.5,
+      "snr_mom0_30": 6.15,
+      "min_split": 4.2,
+      "mirror_ratio": 1.993,
+      "v_hel_kms": 3766.8,
+      "w50_kms": 28.1,
+      "dist_mpc": 53.81,
+      "log_m_hi": 8.041,
+      "iso_kpc_300": 200.1,
+      "ebv": 0.0438,
+      "a_g": 0.141,
+      "mu_g_3sig_10_raw": 27.47,
+      "mu_g0_3sig_10": 27.33,
+      "snr_g_10": 2.7,
+      "snr_r_10": 1.87,
+      "g_mag_10": 21.34,
+      "mhi_lg0_3sig_lim": 6.5,
+      "mhi_lg0_50pct_1p5kpc": 5.4,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 1.5406,
+        "a_g": 0.141,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 5.75,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              0.625,
+              0.25,
+              0.125,
+              0.083,
+              0.042,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 25.17
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 11.5,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.375,
+              0.167,
+              0.125,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 25.9
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 0.0,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 0,
+        "max_mjy": 0.0,
+        "min_sep_as": null
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J103858-300500_p2",
+      "obs_id": "WALLABY_J103858-300500",
+      "field_tag": "Hydra_TR2",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 159.742863,
+      "peak_dec": -30.075598,
+      "off_cat_arcsec": 39.2,
+      "snr_mom0_30": 7.24,
+      "min_split": 4.12,
+      "mirror_ratio": 2.258,
+      "v_hel_kms": 3778.1,
+      "w50_kms": 36.1,
+      "dist_mpc": 53.97,
+      "log_m_hi": 8.358,
+      "iso_kpc_300": 216.8,
+      "ebv": 0.0435,
+      "a_g": 0.14,
+      "mu_g_3sig_10_raw": 27.89,
+      "mu_g0_3sig_10": 27.75,
+      "snr_g_10": 56.04,
+      "snr_r_10": 50.0,
+      "g_mag_10": 18.46,
+      "mhi_lg0_3sig_lim": 28.0,
+      "mhi_lg0_50pct_1p5kpc": 22.1,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.7413,
+        "a_g": 0.14,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 5.73,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.375,
+              0.167,
+              0.125,
+              0.083,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 25.9
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 11.47,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.833,
+              0.333,
+              0.125,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 26.83
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 0.0,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 0,
+        "max_mjy": 0.0,
+        "min_sep_as": null
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J103530-282232_p1",
+      "obs_id": "WALLABY_J103530-282232",
+      "field_tag": "Hydra_TR1",
+      "lane": "COMPACT_GROUP_DARK",
+      "peak_ra": 158.885551,
+      "peak_dec": -28.375792,
+      "off_cat_arcsec": 36.2,
+      "snr_mom0_30": 6.25,
+      "min_split": 3.37,
+      "mirror_ratio": 1.392,
+      "v_hel_kms": 3546.6,
+      "w50_kms": 8.0,
+      "dist_mpc": 50.67,
+      "log_m_hi": 7.65,
+      "iso_kpc_300": 60.2,
+      "ebv": 0.0564,
+      "a_g": 0.181,
+      "mu_g_3sig_10_raw": 28.13,
+      "mu_g0_3sig_10": 27.95,
+      "snr_g_10": 2.4,
+      "snr_r_10": 4.74,
+      "g_mag_10": 22.13,
+      "mhi_lg0_3sig_lim": 8.1,
+      "mhi_lg0_50pct_1p5kpc": 6.8,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.5446,
+        "a_g": 0.181,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 6.11,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.958,
+              0.375,
+              0.292,
+              0.167,
+              0.167,
+              0.167
+            ],
+            "mu0_50pct_g0": 26.39
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 12.21,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.625,
+              0.375,
+              0.25,
+              0.167
+            ],
+            "mu0_50pct_g0": 27.25
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 168.8,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 24,
+        "max_mjy": 87.93,
+        "min_sep_as": 140.8
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J124232-000459_p2",
+      "obs_id": "WALLABY_J124232-000459",
+      "field_tag": "NGC_4636_TR1",
+      "lane": "DETACHED_SECONDARY",
+      "peak_ra": 190.621572,
+      "peak_dec": -0.114989,
+      "off_cat_arcsec": 115.4,
+      "snr_mom0_30": 22.18,
+      "min_split": 14.79,
+      "mirror_ratio": 6.247,
+      "v_hel_kms": 1648.9,
+      "w50_kms": 35.6,
+      "dist_mpc": 23.56,
+      "log_m_hi": 8.103,
+      "iso_kpc_300": 14.2,
+      "ebv": 0.0207,
+      "a_g": 0.067,
+      "mu_g_3sig_10_raw": 27.64,
+      "mu_g0_3sig_10": 27.57,
+      "snr_g_10": 2.23,
+      "snr_r_10": 0.39,
+      "g_mag_10": 21.72,
+      "mhi_lg0_3sig_lim": 48.0,
+      "mhi_lg0_50pct_1p5kpc": 18.6,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 1.3482,
+        "a_g": 0.067,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 13.13,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.875,
+              0.333,
+              0.125,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 26.35
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 20.0,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.625,
+              0.167,
+              0.083,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 26.64
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 37.1,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 0,
+        "max_mjy": 0.0,
+        "min_sep_as": null
+      },
+      "first_5p5m": {
+        "status": "ok",
+        "n": 2,
+        "max_mjy": 1.35,
+        "min_sep_as": 202.3
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J124232-000459_p3",
+      "obs_id": "WALLABY_J124232-000459",
+      "field_tag": "NGC_4636_TR1",
+      "lane": "DETACHED_SECONDARY",
+      "peak_ra": 190.629905,
+      "peak_dec": -0.049989,
+      "off_cat_arcsec": 134.2,
+      "snr_mom0_30": 13.76,
+      "min_split": 13.87,
+      "mirror_ratio": 3.686,
+      "v_hel_kms": 1798.0,
+      "w50_kms": 31.6,
+      "dist_mpc": 25.69,
+      "log_m_hi": 7.896,
+      "iso_kpc_300": 14.7,
+      "ebv": 0.0207,
+      "a_g": 0.067,
+      "mu_g_3sig_10_raw": 27.67,
+      "mu_g0_3sig_10": 27.6,
+      "snr_g_10": -0.03,
+      "snr_r_10": 0.82,
+      "g_mag_10": 99.0,
+      "mhi_lg0_3sig_lim": 21.0,
+      "mhi_lg0_50pct_1p5kpc": 8.4,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 1.6079,
+        "a_g": 0.067,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 12.04,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.5,
+              0.083,
+              0.042,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mu0_50pct_g0": 26.0
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 20.0,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.375,
+              0.042,
+              0.042,
+              0.0,
+              0.0
+            ],
+            "mu0_50pct_g0": 26.4
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 37.1,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 1.85,
+        "min_sep_as": 323.2
+      },
+      "first_5p5m": {
+        "status": "ok",
+        "n": 3,
+        "max_mjy": 2.91,
+        "min_sep_as": 144.8
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J104252-252014_p1",
+      "obs_id": "WALLABY_J104252-252014",
+      "field_tag": "Hydra_TR2",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 160.717925,
+      "peak_dec": -25.336329,
+      "off_cat_arcsec": 9.5,
+      "snr_mom0_30": 8.67,
+      "min_split": 6.48,
+      "mirror_ratio": 2.936,
+      "v_hel_kms": 6359.2,
+      "w50_kms": 77.4,
+      "dist_mpc": 90.85,
+      "log_m_hi": 8.816,
+      "iso_kpc_300": 9999.0,
+      "ebv": 0.0507,
+      "a_g": 0.163,
+      "mu_g_3sig_10_raw": 28.17,
+      "mu_g0_3sig_10": 28.01,
+      "snr_g_10": 25.0,
+      "snr_r_10": 20.88,
+      "g_mag_10": 19.62,
+      "mhi_lg0_3sig_lim": 29.2,
+      "mhi_lg0_50pct_1p5kpc": 27.6,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.7038,
+        "a_g": 0.163,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 3.41,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              0.5,
+              0.208,
+              0.125,
+              0.125,
+              0.083,
+              0.083,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 25.0
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 6.81,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.75,
+              0.333,
+              0.125,
+              0.125,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 26.3
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 7.0,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 2,
+        "max_mjy": 3.42,
+        "min_sep_as": 111.3
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J101859-271349_p1",
+      "obs_id": "WALLABY_J101859-271349",
+      "field_tag": "Hydra_TR2",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 154.747817,
+      "peak_dec": -27.228772,
+      "off_cat_arcsec": 6.0,
+      "snr_mom0_30": 17.81,
+      "min_split": 14.27,
+      "mirror_ratio": 7.509,
+      "v_hel_kms": 2591.7,
+      "w50_kms": 35.8,
+      "dist_mpc": 37.02,
+      "log_m_hi": 8.3,
+      "iso_kpc_300": 348.5,
+      "ebv": 0.0655,
+      "a_g": 0.211,
+      "mu_g_3sig_10_raw": 27.89,
+      "mu_g0_3sig_10": 27.68,
+      "snr_g_10": 48.61,
+      "snr_r_10": 33.83,
+      "g_mag_10": 18.63,
+      "mhi_lg0_3sig_lim": 35.1,
+      "mhi_lg0_50pct_1p5kpc": 20.4,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 1.0285,
+        "a_g": 0.211,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 8.36,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.458,
+              0.208,
+              0.208,
+              0.167,
+              0.125,
+              0.083
+            ],
+            "mu0_50pct_g0": 25.96
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 16.72,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.667,
+              0.208,
+              0.208,
+              0.167,
+              0.125
+            ],
+            "mu0_50pct_g0": 26.68
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 179.7,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 11,
+        "max_mjy": 108.52,
+        "min_sep_as": 257.0
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J130739+075909_p1",
+      "obs_id": "WALLABY_J130739+075909",
+      "field_tag": "NGC_4808_TR1",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 196.912726,
+      "peak_dec": 7.984823,
+      "off_cat_arcsec": 17.5,
+      "snr_mom0_30": 7.36,
+      "min_split": 4.74,
+      "mirror_ratio": 2.357,
+      "v_hel_kms": 6037.5,
+      "w50_kms": 81.3,
+      "dist_mpc": 86.25,
+      "log_m_hi": 8.777,
+      "iso_kpc_300": 1714.3,
+      "ebv": 0.0294,
+      "a_g": 0.094,
+      "mu_g_3sig_10_raw": 28.07,
+      "mu_g0_3sig_10": 27.98,
+      "snr_g_10": 50.18,
+      "snr_r_10": 52.4,
+      "g_mag_10": 18.77,
+      "mhi_lg0_3sig_lim": 45.4,
+      "mhi_lg0_50pct_1p5kpc": 42.7,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.4897,
+        "a_g": 0.094,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 3.59,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              0.542,
+              0.25,
+              0.167,
+              0.125,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 25.57
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 7.17,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              0.792,
+              0.292,
+              0.167,
+              0.125,
+              0.083
+            ],
+            "mu0_50pct_g0": 26.79
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 67.1,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 26.74,
+        "min_sep_as": 200.9
+      },
+      "first_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 64.29,
+        "min_sep_as": 201.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J101006-265322_p1",
+      "obs_id": "WALLABY_J101006-265322",
+      "field_tag": "Hydra_TR2",
+      "lane": "ISOLATED_DARK",
+      "peak_ra": 152.528951,
+      "peak_dec": -26.888822,
+      "off_cat_arcsec": 15.0,
+      "snr_mom0_30": 9.87,
+      "min_split": 7.5,
+      "mirror_ratio": 2.814,
+      "v_hel_kms": 8432.4,
+      "w50_kms": 78.5,
+      "dist_mpc": 120.46,
+      "log_m_hi": 9.084,
+      "iso_kpc_300": 1756.0,
+      "ebv": 0.0645,
+      "a_g": 0.207,
+      "mu_g_3sig_10_raw": 28.41,
+      "mu_g0_3sig_10": 28.2,
+      "snr_g_10": 61.1,
+      "snr_r_10": 54.65,
+      "g_mag_10": 18.89,
+      "mhi_lg0_3sig_lim": 36.1,
+      "mhi_lg0_50pct_1p5kpc": 35.8,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.5771,
+        "a_g": 0.207,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 2.57,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              0.583,
+              0.208,
+              0.167,
+              0.125,
+              0.083,
+              0.083,
+              0.083,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 24.61
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 5.14,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              0.875,
+              0.417,
+              0.208,
+              0.167,
+              0.125,
+              0.083,
+              0.083
+            ],
+            "mu0_50pct_g0": 25.91
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 2.3,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 2.21,
+        "min_sep_as": 203.5
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J132506-212109_p1",
+      "obs_id": "WALLABY_J132506-212109",
+      "field_tag": "NGC_5044_TR1",
+      "lane": "CONTROL_J132506",
+      "peak_ra": 201.278467,
+      "peak_dec": -21.353354,
+      "off_cat_arcsec": 12.0,
+      "snr_mom0_30": 4.77,
+      "min_split": 3.69,
+      "mirror_ratio": 1.62,
+      "v_hel_kms": 8125.8,
+      "w50_kms": 16.5,
+      "dist_mpc": 116.08,
+      "log_m_hi": 8.277,
+      "iso_kpc_300": 125.3,
+      "ebv": 0.0817,
+      "a_g": 0.263,
+      "mu_g_3sig_10_raw": 27.91,
+      "mu_g0_3sig_10": 27.65,
+      "snr_g_10": 1.63,
+      "snr_r_10": -0.18,
+      "g_mag_10": 22.33,
+      "mhi_lg0_3sig_lim": 7.9,
+      "mhi_lg0_50pct_1p5kpc": 7.6,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.423,
+        "a_g": 0.263,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 2.67,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              0.875,
+              0.458,
+              0.208,
+              0.125,
+              0.083,
+              0.042,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "mu0_50pct_g0": 24.95
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 5.33,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.792,
+              0.292,
+              0.208,
+              0.083,
+              0.083,
+              0.0
+            ],
+            "mu0_50pct_g0": 26.29
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 28.7,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 5,
+        "max_mjy": 7.59,
+        "min_sep_as": 143.1
+      },
+      "first_5p5m": {
+        "status": "outside_first",
+        "n": 0,
+        "max_mjy": 0.0
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    },
+    {
+      "slug": "WALLABY_J123905-022950_p1",
+      "obs_id": "WALLABY_J123905-022950",
+      "field_tag": "NGC_4636_TR1",
+      "lane": "EXTRA_COMPANION_OR_CTRL",
+      "peak_ra": 189.770394,
+      "peak_dec": -2.4841,
+      "off_cat_arcsec": 57.8,
+      "snr_mom0_30": 13.22,
+      "min_split": 8.85,
+      "mirror_ratio": 4.057,
+      "v_hel_kms": 6930.2,
+      "w50_kms": 139.1,
+      "dist_mpc": 99.0,
+      "log_m_hi": 9.037,
+      "iso_kpc_300": 23.9,
+      "ebv": 0.0273,
+      "a_g": 0.088,
+      "mu_g_3sig_10_raw": 28.15,
+      "mu_g0_3sig_10": 28.06,
+      "snr_g_10": 124.53,
+      "snr_r_10": 94.91,
+      "g_mag_10": 17.86,
+      "mhi_lg0_3sig_lim": 50.8,
+      "mhi_lg0_50pct_1p5kpc": 52.8,
+      "injections": {
+        "n_trials": 24,
+        "rms_ap10_nmgy": 0.6075,
+        "a_g": 0.088,
+        "curves": {
+          "re_1.5kpc": {
+            "re_arcsec": 3.13,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              0.625,
+              0.208,
+              0.125,
+              0.042,
+              0.042,
+              0.042,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 25.15
+          },
+          "re_3.0kpc": {
+            "re_arcsec": 6.25,
+            "mu_grid": [
+              24.5,
+              25.0,
+              25.5,
+              26.0,
+              26.5,
+              27.0,
+              27.5,
+              28.0,
+              28.5
+            ],
+            "recovery_3sig": [
+              1.0,
+              1.0,
+              1.0,
+              0.833,
+              0.375,
+              0.167,
+              0.083,
+              0.042,
+              0.042
+            ],
+            "mu0_50pct_g0": 26.36
+          }
+        }
+      },
+      "ps1": {
+        "ps1_status": "ok"
+      },
+      "nvss_5p5m_mjy": 3.8,
+      "sumss_5p5m_mjy": 0.0,
+      "vlass_5p5m": {
+        "status": "ok",
+        "n": 1,
+        "max_mjy": 2.86,
+        "min_sep_as": 224.7
+      },
+      "first_5p5m": {
+        "status": "ok",
+        "n": 0,
+        "max_mjy": 0.0,
+        "min_sep_as": null
+      },
+      "ned_vel_matches": [],
+      "desi_vel_matches": []
+    }
+  ]
+}

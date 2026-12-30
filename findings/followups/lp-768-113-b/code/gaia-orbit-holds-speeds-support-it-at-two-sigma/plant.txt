@@ -1,0 +1,1 @@
+stars 22 planted 110 | odds >= 4.6: 0.55, node >= 6.4: 0.45, both 0.44, node right (>0) 0.94 | medians 5.5 5.7 | same records without the planet: both 0.000

@@ -1,0 +1,8 @@
+g: 3712 points 1014-4401, typical error 3.8%; second wave (half height) 3.40%; eclipse 3.56 +- 0.29 % (246 points), transit phase -0.93 +- 0.29 %; other phases: scatter 0.78 %, z rms 2.48, max z 2.7; best phase overall 0.760 (4.05%, z 14.0)
+   shift (min): {-24: np.float64(-2.18), -20: np.float64(-0.98), -16: np.float64(0.14), -12: np.float64(0.85), -8: np.float64(1.39), -4: np.float64(2.34), 0: np.float64(3.56), 4: np.float64(4.04), 8: np.float64(3.69), 12: np.float64(3.01), 16: np.float64(2.34), 20: np.float64(1.49), 24: np.float64(0.75)}
+   planted 4%: found +3.47%
+   by width: {0.3: '2.87+-0.49', 0.5: '3.36+-0.37', 0.7: '3.19+-0.32', 0.9: '3.56+-0.29', 1.1: '3.50+-0.28', 1.3: '3.43+-0.28'} by camera: {'bB': '4.2+-0.8', 'bF': '2.2+-0.9', 'bj': '4.1+-0.6', 'bn': '4.1+-0.9', 'br': '3.5+-0.8', 'cB': '2.8+-0.7'}
+V: 1047 points -773-1452, typical error 2.8%; second wave (half height) 3.89%; eclipse 3.15 +- 0.44 % (73 points), transit phase -0.20 +- 0.40 %; other phases: scatter 1.01 %, z rms 2.06, max z 3.1; best phase overall 0.745 (3.45%, z 7.9)
+   shift (min): {-24: np.float64(-0.52), -20: np.float64(0.48), -16: np.float64(1.49), -12: np.float64(1.85), -8: np.float64(2.69), -4: np.float64(3.06), 0: np.float64(3.15), 4: np.float64(2.7), 8: np.float64(2.05), 12: np.float64(1.33), 16: np.float64(0.6), 20: np.float64(-0.08), 24: np.float64(0.29)}
+   planted 4%: found +3.62%
+   by width: {0.3: '3.55+-0.73', 0.5: '3.42+-0.57', 0.7: '3.08+-0.48', 0.9: '3.15+-0.44', 1.1: '3.12+-0.42', 1.3: '2.75+-0.41'} by camera: {'bb': '2.6+-0.5', 'bf': '4.4+-0.8'}

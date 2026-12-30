@@ -1,0 +1,28 @@
+{
+ "objects": "Gaia19edi (AT 2019qeq), Gaia20ees (AT 2020swk)",
+ "date": "2026-12-25",
+ "question": "Has anyone published the infrared depth, the cause or a study of these two fadings? Which giants are known to have been hidden for months?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "queries": [
+   {"query": "full text: Gaia19edi", "papers": 1, "which": "TNS discovery report, 2019"},
+   {"query": "full text: Gaia20ees, AT 2020swk", "papers": 1, "which": "TNS discovery report, 2020"}
+  ]
+ },
+ "searches": [
+  {"service": "Gaia Science Alerts", "query": "both names", "result": "Gaia19edi: '>3 mag dimming event in red Galactic bulge source' (16 September 2019); Gaia20ees: '~1 mag decline in Gaia source in the Bulge' (9 September 2020); class unknown for both"},
+  {"service": "VSX, copy of 18 October 2026 (VizieR, CfA)", "query": "by position", "result": "Gaia19edi DYPer:, 13.4 to 17.0 G; Gaia20ees UXOR, 15.0 to 16.3 G"},
+  {"service": "VizieR (CfA), all tables", "query": "by position; control KIC 8462852 found", "result": "general catalogues, VSX and copies of VSX only"},
+  {"service": "Gaia DR4", "query": "vari_classifier_result, vari_classifier_feature, vari_long_period_variable by source_id", "result": "both long-period variables; chemical type O for Gaia19edi, empty for Gaia20ees. Gaia DR3 vari_long_period_variable: isCstar = 0 for Gaia19edi"},
+  {"service": "SIMBAD", "query": "36 arcseconds around Gaia19edi", "result": "2MASS J17280237-2913412, type LP? (possible long-period variable), 1 reference. Gaia20ees: not checked"},
+  {"service": "arXiv listing", "query": "all: Gaia19edi, Gaia20ees, AT2019qeq, AT2020swk", "result": "no paper. Control: Gaia17bpp gives arXiv:2306.12409"},
+  {"service": "Zenodo", "query": "Gaia19edi, AT2019qeq, Gaia20ees, both Gaia numbers", "result": "no record. Control: Gaia17bpp gives 2 records, one of them doi:10.5281/zenodo.25246799 on another K giant (Gaia DR4 5272719079135450880)"},
+  {"service": "GitHub", "query": "both names in readme, name and description", "result": "no repository. Control: Gaia17bpp gives 5"},
+  {"service": "List of 76 long dimmings from Gaia DR4, doi:10.5281/zenodo.24943346", "query": "both Gaia numbers in the published tables", "result": "neither star"},
+  {"service": "Table of long dimmings in arXiv:2612.10405", "query": "read", "result": "nine events, neither star among them"},
+  {"service": "arXiv", "query": "deeply fading giants of the VVV survey, arXiv:2401.14471 (abstract and the authors' tables)", "result": "a group of late-type giants with deep dust fadings in the Nuclear Disc of the Milky Way. Our two stars lie 3 degrees above the plane; neither is in the paper's tables (222 and 105 objects; control VVV-WIT-08 found)"},
+  {"service": "Web search", "query": "names and 2MASS numbers of both", "result": "only the pages of Gaia Science Alerts, the TNS and lists of transients"},
+  {"service": "Skydex", "query": "by position and by all names, copy of 25 December 2026; control TYC 7662-1647-1 found", "result": "neither star. Similar: gaia-dr4-long-dimming-giant"}
+ ],
+ "not_checked": ["SIMBAD for Gaia20ees", "ASAS-SN light curves", "OGLE images"]
+}

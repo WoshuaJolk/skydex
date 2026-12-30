@@ -1,0 +1,27 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Strongest light left over 0.09 to 0.40 arcsec from each world that is there in all four exposures: our world and 22 worlds without a known companion, from half to twice as bright.
+# Hubble programs 11113 and 10800, WFPC2, F606W. Made by a separate analysis of the same public files, not by measure_moon.py, in coarse steps of 0.02 arcsec; finer fits of our world give 6 to 10 times the noise at 0.19 arcsec. The names are left out for now.
+# same_place: in at least three of the four single exposures within one pixel. as_sharp: fits a point better than a blurred one. Both were tested only where the light is as strong as beside our world; the rule about sharpness was added after the pictures had been seen.
+world,strongest_signal_to_noise,same_place,as_sharp
+2005 TB190 (our world),7.5,yes,yes
+world 1,41.3,no,no
+world 2,12.7,yes,no
+world 3,25.1,yes,yes
+world 4,4.0,,
+world 5,5.4,,
+world 6,3.8,,
+world 7,2.8,,
+world 8,9.5,no,no
+world 9,3.2,,
+world 10,1.8,,
+world 11,2.9,,
+world 12,3.3,,
+world 13,7.7,yes,no
+world 14,2.4,,
+world 15,2.6,,
+world 16,2.3,,
+world 17,2.7,,
+world 18,3.9,,
+world 19,2.3,,
+world 20,2.7,,
+world 21,2.4,,
+world 22,2.9,,

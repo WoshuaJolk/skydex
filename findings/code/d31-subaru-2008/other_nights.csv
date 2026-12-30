@@ -1,0 +1,42 @@
+UTC,facility,count,score,early,late,reverse,measurement,run,note
+1999-07-18,CFHT CFH12K,4,-1.8874,-1.1774,-1.4975,0.3494,sky-subtracted,additional,
+2000-08-05,CFHT CFH12K,3,-1.2268,-0.5098,-1.1224,-0.7916,sky-subtracted,additional,
+2000-08-06,CFHT CFH12K,3,0.5373,1.3579,-0.2769,-0.0617,sky-subtracted,additional,
+2001-07-22,CFHT CFH12K,1,0.4161,,0.4161,0.4161,direct only,additional,
+2001-07-24,CFHT CFH12K,3,1.2539,2.1905,-0.1531,0.1328,sky-subtracted,additional,
+2001-08-24,CFHT CFH12K,17,0.4193,-0.2553,0.8772,-0.8273,sky-subtracted,additional,
+2001-08-25,CFHT CFH12K,7,0.7979,,0.9668,1.4092,sky-subtracted,additional,7 of 14 usable at the target. Bad-column masks on the other 7.
+2002-08-14,CTIO Mosaic II,6,0.7043,,,,native forced,prior,
+2002-08-31,Subaru Suprime-Cam,5,0.0543,0.4639,-0.1866,,native forced,prior,
+2002-09-01,Subaru Suprime-Cam,12,-1.2142,-1.1181,-2.1146,,native forced,prior,
+2002-10-05,Subaru Suprime-Cam,8,-0.2604,-1.1112,0.4255,,native forced,prior,
+2002-10-06,Subaru Suprime-Cam,9,-2.2591,-2.9202,-0.9991,,native forced,prior,
+2003-08-20,CTIO Mosaic II,17,-0.9403,,,,native forced,prior,
+2003-08-29,Subaru Suprime-Cam,3,-1.5691,-0.8315,-1.6538,,native forced,prior,
+2003-08-30,Subaru Suprime-Cam,2,0.8539,0.7592,0.5339,,native forced,prior,
+2004-09-15,CFHT MegaCam,50,0.7292,1.0026,0.6841,0.4538,matched filter,replay,
+2004-09-16,CFHT MegaCam,46,-0.9348,-0.8064,-0.8246,0.867,matched filter,replay,
+2005-08-02,Subaru Suprime-Cam,8,-0.3817,0.2105,-1.2723,,native forced,prior,
+2005-08-03,Subaru Suprime-Cam,6,1.1866,0.7837,0.8871,,native forced,prior,
+2007-10-16,Subaru Suprime-Cam,18,0.5346,,,,native_all,prior,
+2007-10-17,Subaru Suprime-Cam,17,-0.3297,,,,native_all,prior,
+2013-08-07,CTIO DECam,4,-0.0418,0.1903,-0.2031,-1.4651,sky-subtracted,additional,4 of 8 pass Gaia calibration. Very poor sensitivity.
+2013-11-08,CTIO DECam,2,-1.4794,-2.1053,0.5593,-1.2382,direct only,additional,
+2014-10-21,CTIO DECam,2,0.2606,1.0417,-1.418,0.7741,direct only,additional,
+2014-10-27,CTIO DECam,1,-1.1599,,-1.1599,-1.1599,direct only,additional,
+2014-10-29,CTIO DECam,2,-1.4569,-1.0531,-1.4739,-0.7531,direct only,additional,
+2014-11-13,CTIO DECam,1,-0.2796,,-0.2796,-0.2796,direct only,additional,
+2015-06-20,CTIO DECam,1,-0.5855,,-0.5855,-0.5855,direct only,additional,
+2015-06-24,CTIO DECam,5,-2.5924,-2.3155,-0.0451,-1.7069,sky-subtracted,additional,Direct +2.14. Only 1.77 arcsec of motion. Seeing 1.81 arcsec. No differential recovery.
+2019-07-04,CTIO DECam,18,-0.0364,-0.2016,0.2168,0.6655,sky-subtracted,prior,
+2019-07-05,CTIO DECam,25,-0.0318,0.2842,-0.4036,1.342,sky-subtracted,prior,
+2019-07-06,CTIO DECam,25,-0.2085,-0.5827,0.2524,0.7409,sky-subtracted,prior,
+2019-09-01,CTIO DECam,20,0.7876,0.1978,0.838,0.4292,sky-subtracted,prior,
+2019-09-02,CTIO DECam,20,0.6177,1.3532,-0.6011,0.3868,sky-subtracted,prior,
+2021-09-08,Subaru HSC,12,-0.773,,,,registered field,prior,Count is scheduled exposures.
+2023-09-17,CTIO DECam,31,-0.6487,,,,registered field,prior,Count is scheduled exposures.
+2024-10-04,VST OmegaCAM,8,-1.3305,-0.37,-1.4378,-2.1273,sky-subtracted,replay,
+2024-10-05,VST OmegaCAM,8,0.5114,0.1223,0.6213,-0.4465,sky-subtracted,replay,
+2024-11-27,Subaru HSC,36,0.3648,0.583,-0.2835,-0.1857,all groups together,replay,Two interleaved groups are one night.
+2024-11-28,VST OmegaCAM,5,0.1721,-0.2771,0.4784,1.6867,sky-subtracted,replay,
+2024-11-29,VST OmegaCAM,5,0.0686,0.1441,0.026,0.3364,sky-subtracted,replay,

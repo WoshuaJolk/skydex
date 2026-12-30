@@ -1,0 +1,257 @@
+# Evidence for plan section 20 (Gaia foreground star, blue knot, second red source). Concatenated text outputs of the working scripts p4b_*.py
+
+##### p4b_sources.out
+Installed 12 packages in 8.70s
+pixel x +10 -> dRA*cosd = -2.62 arcsec (negative = pixel x increases to the WEST)
+Gaia foreground star: dx,dy = -15.06, -3.57  sep 15.47 arcsec
+gaia_star_ls {'ra': 13.7579, 'dec': -23.1698, 'dx': -14.9783, 'dy': -3.6395, 'g': np.float64(22.2677), 'r': np.float64(20.7859), 'z': np.float64(19.1089)}  g-r=1.48 r-z=1.68
+red2_ls {'ra': 13.7556, 'dec': -23.1674, 'dx': -7.3801, 'dy': 5.0064, 'g': np.float64(24.8272), 'r': np.float64(22.9682), 'z': np.float64(20.8965)}  g-r=1.86 r-z=2.07
+Gaia TAP status 503
+chip 1 positions need the chip-1 WCS; chip 1 is the control field (offset from the galaxy), skipped
+chip 2 DOLPHOT rows 45219  sky range RA 13.7306-13.7800 Dec -23.2012--23.1370
+--- HST objects within 1.5" of gaia star (sep, type, F606W, F814W, F606W-F814W, F814W0, sharp6/8, round, crowd, snr8, flags):
+  sep 0.05" type 1 m6 23.54 m8 23.37 col 0.17  sh6 0.26 sh8 -0.05 round 0.07 crowd 0.61/1.84 snr8 2.3 fl 2/0
+  sep 0.07" type 1 m6 25.44 m8 22.12 col 3.32  sh6 0.33 sh8 -0.19 round 0.25 crowd 1.44/1.22 snr8 6.5 fl 0/2
+  sep 0.08" type 1 m6 100.00 m8 100.00 col 0.00  sh6 0.03 sh8 0.00 round 0.01 crowd 0.05/0.00 snr8 0.0 fl 2/0
+  sep 0.33" type 2 m6 27.77 m8 27.03 col 0.74  sh6 -0.05 sh8 1.91 round 5.13 crowd 0.98/2.58 snr8 1.1 fl 0/0
+  sep 0.64" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.16 sh8 0.00 round 3.74 crowd 0.22/0.00 snr8 -0.8 fl 2/0
+  sep 0.65" type 2 m6 28.15 m8 27.61 col 0.54  sh6 0.55 sh8 0.28 round 8.32 crowd 0.45/0.83 snr8 1.8 fl 0/0
+  sep 0.67" type 2 m6 28.35 m8 28.53 col -0.18  sh6 0.15 sh8 0.62 round 6.87 crowd 0.22/2.17 snr8 0.8 fl 0/0
+  sep 0.71" type 1 m6 29.01 m8 26.54 col 2.47  sh6 0.17 sh8 0.05 round 1.13 crowd 0.18/0.23 snr8 5.2 fl 0/0
+  sep 0.83" type 2 m6 31.74 m8 27.09 col 4.65  sh6 0.78 sh8 0.14 round 5.33 crowd 0.14/0.17 snr8 3.2 fl 0/0
+  sep 0.86" type 4 m6 28.01 m8 28.11 col -0.10  sh6 0.20 sh8 0.19 round 5.73 crowd 0.04/0.07 snr8 0.7 fl 0/0
+  sep 0.90" type 2 m6 27.78 m8 28.24 col -0.47  sh6 0.20 sh8 -1.86 round 0.60 crowd 0.03/0.16 snr8 1.2 fl 0/0
+  sep 0.91" type 1 m6 24.20 m8 24.38 col -0.18  sh6 0.01 sh8 0.00 round 0.18 crowd 0.01/0.06 snr8 17.8 fl 2/2
+  sep 0.92" type 1 m6 27.98 m8 26.94 col 1.05  sh6 0.10 sh8 -0.55 round 2.41 crowd 0.77/0.65 snr8 3.6 fl 0/0
+  sep 1.00" type 1 m6 28.73 m8 26.84 col 1.89  sh6 -0.78 sh8 -0.15 round 1.55 crowd 0.07/0.16 snr8 4.0 fl 0/0
+  sep 1.02" type 2 m6 29.99 m8 26.99 col 3.00  sh6 -0.56 sh8 -0.08 round 3.10 crowd 0.40/0.33 snr8 3.3 fl 2/2
+  sep 1.16" type 2 m6 29.00 m8 26.85 col 2.15  sh6 -0.35 sh8 -0.07 round 1.50 crowd 0.19/0.17 snr8 3.3 fl 2/2
+  sep 1.17" type 1 m6 30.30 m8 27.06 col 3.24  sh6 0.57 sh8 -0.28 round 2.81 crowd 0.01/0.00 snr8 3.2 fl 0/0
+  sep 1.18" type 4 m6 100.00 m8 100.00 col 0.00  sh6 0.16 sh8 0.00 round 7.03 crowd 0.03/0.00 snr8 -0.7 fl 2/0
+  sep 1.28" type 2 m6 28.59 m8 27.99 col 0.60  sh6 0.64 sh8 0.03 round 1.62 crowd 0.15/0.10 snr8 1.4 fl 0/0
+  sep 1.28" type 2 m6 28.66 m8 26.75 col 1.91  sh6 0.32 sh8 -0.38 round 0.56 crowd 0.07/0.05 snr8 3.7 fl 2/2
+  sep 1.28" type 1 m6 28.57 m8 27.19 col 1.38  sh6 -0.16 sh8 0.00 round 2.38 crowd 0.01/0.07 snr8 2.9 fl 0/0
+  sep 1.33" type 2 m6 27.61 m8 28.37 col -0.76  sh6 0.27 sh8 0.24 round 2.10 crowd 0.13/0.10 snr8 1.0 fl 0/0
+  sep 1.34" type 1 m6 26.49 m8 25.60 col 0.89  sh6 -0.06 sh8 -0.08 round 0.26 crowd 0.02/0.02 snr8 10.7 fl 0/0
+  sep 1.36" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.05 sh8 0.00 round 0.86 crowd 0.00/0.00 snr8 -1.3 fl 2/0
+  sep 1.37" type 2 m6 27.92 m8 27.55 col 0.37  sh6 0.48 sh8 -0.28 round 1.24 crowd 0.01/0.03 snr8 2.2 fl 0/0
+  sep 1.40" type 2 m6 27.55 m8 28.14 col -0.60  sh6 -0.25 sh8 -0.15 round 3.06 crowd 0.06/0.14 snr8 1.1 fl 2/2
+  sep 1.42" type 1 m6 100.00 m8 100.00 col 0.00  sh6 0.00 sh8 -0.38 round 0.49 crowd 0.00/0.01 snr8 0.8 fl 0/2
+  sep 1.49" type 4 m6 27.44 m8 27.98 col -0.54  sh6 0.28 sh8 0.05 round 1.80 crowd 0.02/0.01 snr8 1.8 fl 0/0
+--- HST objects within 1.5" of red2 (LS peak) (sep, type, F606W, F814W, F606W-F814W, F814W0, sharp6/8, round, crowd, snr8, flags):
+  sep 0.10" type 1 m6 100.00 m8 100.00 col 0.00  sh6 0.00 sh8 -0.00 round 0.03 crowd 0.00/0.04 snr8 151.3 fl 0/2
+  sep 0.11" type 1 m6 26.78 m8 23.92 col 2.86  sh6 -0.01 sh8 -0.27 round 0.77 crowd 1.01/1.30 snr8 5.6 fl 2/0
+  sep 0.18" type 4 m6 100.00 m8 100.00 col 0.00  sh6 -0.57 sh8 -0.03 round 3.96 crowd 2.39/0.17 snr8 17.0 fl 2/0
+  sep 0.44" type 1 m6 26.66 m8 25.63 col 1.04  sh6 -0.01 sh8 -0.03 round 1.14 crowd 0.08/0.27 snr8 10.2 fl 0/0
+  sep 0.50" type 1 m6 27.29 m8 26.93 col 0.36  sh6 0.14 sh8 0.21 round 3.13 crowd 0.13/0.69 snr8 3.5 fl 0/0
+  sep 0.55" type 2 m6 28.87 m8 26.91 col 1.96  sh6 -0.12 sh8 -0.19 round 4.37 crowd 0.82/0.70 snr8 3.6 fl 0/0
+  sep 0.69" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.06 sh8 -0.96 round 2.79 crowd 0.11/1.67 snr8 -0.4 fl 2/0
+  sep 0.71" type 1 m6 100.00 m8 100.00 col 0.00  sh6 -0.20 sh8 -3.04 round 2.11 crowd 0.03/0.66 snr8 -0.7 fl 0/0
+  sep 0.86" type 1 m6 27.97 m8 26.66 col 1.31  sh6 0.01 sh8 -0.04 round 1.15 crowd 0.06/0.08 snr8 4.5 fl 0/0
+  sep 0.89" type 2 m6 29.63 m8 27.84 col 1.79  sh6 0.11 sh8 -0.37 round 2.67 crowd 0.28/0.11 snr8 1.2 fl 0/0
+  sep 0.89" type 1 m6 31.43 m8 28.20 col 3.23  sh6 0.05 sh8 -0.59 round 8.50 crowd 0.27/0.02 snr8 1.2 fl 0/0
+  sep 0.95" type 1 m6 28.19 m8 26.58 col 1.61  sh6 0.15 sh8 -0.01 round 1.29 crowd 0.11/0.10 snr8 5.0 fl 0/0
+  sep 0.95" type 2 m6 28.43 m8 27.41 col 1.02  sh6 -0.13 sh8 -0.18 round 0.18 crowd 0.08/0.04 snr8 2.5 fl 2/0
+  sep 0.97" type 2 m6 27.75 m8 27.55 col 0.20  sh6 0.50 sh8 -0.59 round 1.24 crowd 0.01/0.04 snr8 2.0 fl 2/0
+  sep 1.04" type 1 m6 100.00 m8 100.00 col 0.00  sh6 0.12 sh8 -0.36 round 0.25 crowd 0.09/0.29 snr8 -0.2 fl 0/0
+  sep 1.05" type 1 m6 27.83 m8 28.50 col -0.67  sh6 0.26 sh8 -0.03 round 3.21 crowd 0.65/0.40 snr8 0.7 fl 0/0
+  sep 1.09" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.00 sh8 0.00 round 0.34 crowd 0.00/0.00 snr8 -0.6 fl 0/0
+  sep 1.12" type 2 m6 28.22 m8 28.09 col 0.13  sh6 0.30 sh8 0.32 round 1.80 crowd 0.06/0.01 snr8 1.3 fl 0/0
+  sep 1.14" type 1 m6 26.80 m8 26.22 col 0.58  sh6 0.02 sh8 -0.01 round 0.89 crowd 0.02/0.04 snr8 6.1 fl 0/2
+  sep 1.19" type 1 m6 100.00 m8 100.00 col 0.00  sh6 0.05 sh8 0.00 round 3.65 crowd 0.31/0.00 snr8 -0.5 fl 0/0
+  sep 1.20" type 1 m6 26.95 m8 25.92 col 1.03  sh6 0.01 sh8 0.01 round 0.44 crowd 0.00/0.02 snr8 7.8 fl 0/0
+  sep 1.22" type 2 m6 28.24 m8 28.06 col 0.19  sh6 -0.27 sh8 0.48 round 4.26 crowd 0.01/0.00 snr8 1.3 fl 0/2
+  sep 1.23" type 2 m6 100.00 m8 100.00 col 0.00  sh6 -0.33 sh8 0.00 round 1.00 crowd 0.07/0.00 snr8 -1.1 fl 0/0
+  sep 1.28" type 4 m6 28.29 m8 30.32 col -2.03  sh6 -0.04 sh8 0.02 round 10.00 crowd 0.25/0.01 snr8 2.5 fl 0/0
+  sep 1.32" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.07 sh8 0.00 round 1.76 crowd 0.07/0.00 snr8 -0.5 fl 0/0
+  sep 1.36" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.00 sh8 0.87 round 0.79 crowd 0.00/0.03 snr8 0.4 fl 0/0
+  sep 1.40" type 2 m6 28.29 m8 27.28 col 1.01  sh6 0.08 sh8 0.27 round 1.00 crowd 0.03/0.03 snr8 2.1 fl 0/2
+  sep 1.44" type 1 m6 27.62 m8 27.84 col -0.21  sh6 0.22 sh8 -0.06 round 1.36 crowd 0.01/0.01 snr8 1.7 fl 0/0
+  sep 1.47" type 2 m6 28.66 m8 27.18 col 1.48  sh6 -0.27 sh8 0.22 round 1.63 crowd 0.01/0.01 snr8 3.0 fl 0/0
+  sep 1.47" type 1 m6 28.25 m8 26.67 col 1.58  sh6 0.06 sh8 0.36 round 2.16 crowd 0.03/0.00 snr8 4.1 fl 2/2
+  sep 1.48" type 4 m6 27.34 m8 29.04 col -1.70  sh6 -0.04 sh8 -0.02 round 10.00 crowd 0.01/0.00 snr8 4.3 fl 0/0
+  sep 1.49" type 2 m6 100.00 m8 100.00 col 0.00  sh6 0.22 sh8 -3.68 round 1.38 crowd 0.01/0.03 snr8 -0.2 fl 2/0
+
+##### p4b_hst.out
+je0y14010_drc.fits F606W EXPTIME 760.0
+  Gaia star  F606W peak 12.73 e/s  mags (Vega, 0.15/0.25/0.4"): [21.53, 21.39, 21.32]
+  red2       F606W peak 1.60 e/s  mags (Vega, 0.15/0.25/0.4"): [23.69, 23.5, 23.39]
+je0y14020_drc.fits F814W EXPTIME 760.0
+  Gaia star  F814W peak 32.93 e/s  mags (Vega, 0.15/0.25/0.4"): [19.67, 19.43, 19.33]
+  red2       F814W peak 6.83 e/s  mags (Vega, 0.15/0.25/0.4"): [21.32, 21.06, 20.97]
+
+##### p4b_hst_find.out
+galaxy centre in F814W drizzle pixel: 2102.0 3300.4 ; shape (4303, 4219)
+ref_wcs pixel of the centre (1-based): 2007.8 1098.8
+F814W-bright peaks within 16" of the centre (sm>1.0 e/s): F814W, F606W, F606W-F814W, dx(W+), dy, compactness(peak/flux0.25"), RA, Dec
+  F814W 19.31 F606W 21.27 col 1.96  dx -14.98 dy  -3.54  cmp 0.12  13.757919 -23.169738
+  F814W 20.94 F606W 23.39 col 2.45  dx  -7.38 dy   5.05  cmp 0.08  13.755623 -23.167351
+  F814W 20.98 F606W 21.21 col 0.23  dx  -7.15 dy  -1.79  cmp 0.07  13.755554 -23.169251
+  F814W 21.13 F606W 22.89 col 1.77  dx   0.49 dy   5.34  cmp 0.09  13.753246 -23.167269
+  F814W 21.70 F606W 22.83 col 1.13  dx  -0.86 dy   3.05  cmp 0.09  13.753653 -23.167906
+  F814W 21.84 F606W 27.55 col 5.71  dx  -1.94 dy  -0.80  cmp 0.29  13.753981 -23.168977
+  F814W 21.96 F606W 22.24 col 0.29  dx  -6.03 dy  -0.44  cmp 0.13  13.755214 -23.168876
+  F814W 21.99 F606W nan col nan  dx  -3.90 dy   0.22  cmp 0.50  13.754570 -23.168693
+
+##### p4b_red2_cmd.out
+nominal chip area 5.8 arcmin2, galaxy ellipse (a<60") 2.34 arcmin2
+F814W 20.0-22.0, F606W-F814W 1.8-3.0 (red2 box):
+   chip 2 inside a<60": 0 | chip 2 outside: 0 | chip 1 (control): 1  -> expected foreground inside the ellipse ~ 0.40 (from chip 1 density x ellipse area / chip area)
+F814W 19.0-22.0, F606W-F814W 1.5-3.0 (wider):
+   chip 2 inside a<60": 1 | chip 2 outside: 0 | chip 1 (control): 1  -> expected foreground inside the ellipse ~ 0.40 (from chip 1 density x ellipse area / chip area)
+F814W 20-22.5, colour 0.9-1.8 (red-supergiant / bright-AGB zone, bluer):
+   chip 2 inside a<60": 2 | chip 2 outside: 0 | chip 1 (control): 2  -> expected foreground inside the ellipse ~ 0.80 (from chip 1 density x ellipse area / chip area)
+chip 2 stars F814W 19-22.5, colour>1.3 inside a<60":
+   R=6.1"  F814W 20.83  F606W-F814W 1.72
+chip 1 control: same box
+   F814W 20.38  F606W-F814W 2.96
+   F814W 22.40  F606W-F814W 1.38
+   F814W 22.26  F606W-F814W 2.29
+
+##### p4b_red2_id.out
+keys ['x', 'y', 'typ', 'm6', 'e6', 's6', 'sh6', 'cr6', 'f6', 'm8', 'e8', 's8', 'sh8', 'cr8', 'f8']
+red2 (LS peak) nearest cut-catalogue stars:
+   sep 0.44"  F606W 26.42 F814W 25.64 col 0.78  snr8 10.2 sh6 -0.01 sh8 -0.03 crowd 0.08/0.27
+   sep 1.14"  F606W 26.68 F814W 26.23 col 0.45  snr8 6.1 sh6 0.02 sh8 -0.01 crowd 0.02/0.04
+   sep 1.20"  F606W 26.71 F814W 25.93 col 0.78  snr8 7.8 sh6 0.01 sh8 0.01 crowd 0.00/0.02
+   sep 1.63"  F606W 26.38 F814W 26.52 col -0.14  snr8 5.2 sh6 -0.06 sh8 0.04 crowd 0.01/0.01
+Gaia star nearest cut-catalogue stars:
+   sep 0.91"  F606W 24.22 F814W 24.38 col -0.16  snr8 17.8 sh6 0.01 sh8 0.00 crowd 0.01/0.06
+   sep 1.34"  F606W 26.29 F814W 25.61 col 0.68  snr8 10.7 sh6 -0.06 sh8 -0.08 crowd 0.02/0.02
+   sep 1.54"  F606W 26.34 F814W 25.84 col 0.50  snr8 8.9 sh6 0.09 sh8 0.05 crowd 0.01/0.01
+   sep 1.74"  F606W 26.03 F814W 25.70 col 0.33  snr8 9.3 sh6 0.09 sh8 -0.07 crowd 0.01/0.21
+red star in galaxy region: dx 0.5 dy 5.4  F606W 22.56 F814W 20.83 col 1.72
+
+##### p4b_parsec_test.out
+columns: ['Zini', 'MH', 'logAge', 'Mini', 'int_IMF', 'Mass', 'logL', 'logTe', 'logg', 'label', 'McoreTP', 'C_O', 'period0', 'period1', 'period2', 'period3', 'period4', 'pmode', 'Mloss', 'tau1m', 'X', 'Y', 'Xc', 'Xn', 'Xo', 'Cexcess', 'Z', 'mbolmag', 'F435Wmag', 'F475Wmag']
+available [M/H]: [-2.2 -2.  -1.8 -1.6 -1.4 -1.2 -1.  -0.8]  logAge range 7.0 10.0 N ages 31
+
+model stars with 20.3 < F814W_obs < 21.5: reddest observed F606W-F814W per (logAge, [M/H]); target star F814W ~ 20.9, colour ~ 2.4 (observed, before extinction correction)
+logAge    M/H        N  col_min  col_max
+  7.00   -2.0       16    -0.12    -0.01
+  7.10   -2.0        8    -0.09     0.02
+  7.20   -2.0       14    -0.04     0.14
+  7.30   -2.0       32     0.02     0.82
+  7.40   -2.0       39     0.07     0.97
+  7.50   -2.0       32     0.44     1.02
+  7.60   -2.0       22     0.55     1.06
+  7.70   -2.0        7     0.89     1.00
+  7.80   -2.0        6     0.91     0.99
+  7.90   -2.0        6     0.96     1.02
+  8.00   -2.0       15     0.98     1.17
+  8.10   -2.0      215     0.96     1.66
+  8.20   -2.0      237     0.92     1.76
+  8.30   -2.0      147     0.93     1.55
+  8.40   -2.0       63     0.96     1.40
+  8.50   -2.0       28     1.01     1.35
+  8.60   -2.0       10     1.06     1.37
+  8.70   -2.0        3     1.07     1.33
+  7.00   -1.8       15    -0.13    -0.01
+  7.10   -1.8       14    -0.09     0.03
+  7.20   -1.8       28    -0.05     0.16
+  7.30   -1.8       58     0.02     0.57
+  7.40   -1.8       56     0.07     1.00
+  7.50   -1.8       30     0.24     1.04
+  7.60   -1.8       15     0.67     1.09
+  7.70   -1.8        7     0.92     1.03
+  7.80   -1.8        5     0.95     1.01
+  7.90   -1.8        7     0.98     1.04
+  8.00   -1.8      296     1.01     1.72
+  8.10   -1.8      221     1.02     1.89
+  8.20   -1.8      249     1.02     2.11
+  8.30   -1.8      205     0.98     1.40
+  8.40   -1.8       74     1.01     1.40
+  8.50   -1.8       24     1.09     1.43
+  8.60   -1.8       14     1.13     1.43
+  8.70   -1.8        4     1.13     1.38
+  7.00   -1.6       15    -0.13    -0.03
+  7.10   -1.6       13    -0.09     0.03
+  7.20   -1.6       58    -0.05     0.15
+  7.30   -1.6       71     0.01     0.62
+  7.40   -1.6       75     0.05     1.02
+  7.50   -1.6       54     0.24     1.07
+  7.60   -1.6       26     0.65     1.12
+  7.70   -1.6        8     0.94     1.06
+  7.80   -1.6        6     0.97     1.05
+  7.90   -1.6        7     1.00     1.07
+  8.00   -1.6      333     1.04     2.62
+  8.10   -1.6      237     1.07     2.48
+  8.20   -1.6      259     1.11     2.09
+  8.30   -1.6      143     1.07     1.59
+  8.40   -1.6       70     1.11     1.60
+  8.50   -1.6       24     1.18     1.71
+  8.60   -1.6       14     1.22     1.68
+  8.70   -1.6        2     1.20     1.22
+  7.00   -1.4       24    -0.13    -0.03
+  7.10   -1.4       38    -0.09     0.03
+  7.20   -1.4       67    -0.05     0.16
+  7.30   -1.4       80    -0.00     0.97
+  7.40   -1.4       99     0.04     1.03
+  7.50   -1.4       59     0.16     1.10
+  7.60   -1.4       16     0.89     1.17
+  7.70   -1.4        4     0.97     1.08
+  7.80   -1.4        5     1.00     1.08
+  7.90   -1.4        6     1.03     1.10
+  8.00   -1.4      119     1.06     1.85
+  8.10   -1.4      125     1.13     1.89
+  8.20   -1.4      146     1.19     3.65
+  8.30   -1.4      108     1.14     1.84
+  8.40   -1.4       32     1.23     1.82
+  8.50   -1.4       11     1.49     1.94
+  8.60   -1.4        3     1.63     1.74
+  7.00   -1.2       27    -0.12    -0.03
+  7.10   -1.2       46    -0.09     0.03
+  7.20   -1.2       54    -0.05     0.84
+  7.30   -1.2       93     0.00     0.99
+  7.40   -1.2      101     0.05     1.10
+  7.50   -1.2       79     0.15     1.16
+  7.60   -1.2       23     0.90     1.19
+  7.70   -1.2        5     0.97     1.13
+  7.80   -1.2        4     1.03     1.12
+  7.90   -1.2        4     1.09     1.14
+  8.00   -1.2      105     1.12     2.06
+  8.10   -1.2      114     1.17     1.87
+  8.20   -1.2      106     1.25     1.90
+  8.30   -1.2      107     1.22     1.97
+  8.40   -1.2       27     1.35     2.02
+  7.00   -1.0       61    -0.12     0.01
+  7.10   -1.0       47    -0.09     0.13
+  7.20   -1.0       82    -0.05     0.41
+  7.30   -1.0      114     0.00     1.06
+  7.40   -1.0      116     0.04     1.12
+  7.50   -1.0       78     0.21     1.20
+  7.60   -1.0       27     0.75     1.23
+  7.70   -1.0        4     1.04     1.17
+  7.80   -1.0        4     1.09     1.16
+  7.90   -1.0        4     1.14     1.20
+  8.00   -1.0       76     1.17     2.10
+  8.10   -1.0       90     1.27     1.93
+  8.20   -1.0       87     1.34     2.04
+  8.30   -1.0       26     1.42     2.03
+
+Overall reddest colour reached by any model star in the box over all listed ages/metallicities: 3.65 (target 2.4)
+models with col_max >= 2.2: [(np.float64(8.0), np.float64(-1.6), np.float64(2.62)), (np.float64(8.1), np.float64(-1.6), np.float64(2.48)), (np.float64(8.2), np.float64(-1.4), np.float64(3.65))]
+
+Brightest F814W_obs among stars redder than 1.8 (model), by age, [M/H] = -1.8 and -1.4:
+  [M/H] -1.8 logAge 8.00: brightest F814W_obs 22.53  (reddest 20.84)
+  [M/H] -1.8 logAge 8.10: brightest F814W_obs 20.83  (reddest 22.19)
+  [M/H] -1.8 logAge 8.20: brightest F814W_obs 21.15  (reddest 14.02)
+  [M/H] -1.8 logAge 8.30: brightest F814W_obs 22.58  (reddest 11.65)
+  [M/H] -1.8 logAge 8.40: brightest F814W_obs 23.35  (reddest 7.77)
+  [M/H] -1.8 logAge 8.50: brightest F814W_obs 23.10  (reddest 6.27)
+  [M/H] -1.8 logAge 8.60: brightest F814W_obs 22.98  (reddest 10.47)
+  [M/H] -1.8 logAge 8.70: brightest F814W_obs 23.66  (reddest 2.08)
+  [M/H] -1.8 logAge 8.80: brightest F814W_obs 39.44  (reddest 2.12)
+  [M/H] -1.8 logAge 8.90: brightest F814W_obs 39.45  (reddest 2.20)
+  [M/H] -1.8 logAge 9.00: brightest F814W_obs 24.28  (reddest 2.37)
+  [M/H] -1.4 logAge 8.00: brightest F814W_obs 20.80  (reddest 10.11)
+  [M/H] -1.4 logAge 8.10: brightest F814W_obs 20.95  (reddest 7.29)
+  [M/H] -1.4 logAge 8.20: brightest F814W_obs 21.08  (reddest 11.77)
+  [M/H] -1.4 logAge 8.30: brightest F814W_obs 21.25  (reddest 4.33)
+  [M/H] -1.4 logAge 8.40: brightest F814W_obs 21.25  (reddest 2.11)
+  [M/H] -1.4 logAge 8.50: brightest F814W_obs 21.41  (reddest 2.22)
+  [M/H] -1.4 logAge 8.60: brightest F814W_obs 21.53  (reddest 2.34)
+  [M/H] -1.4 logAge 8.70: brightest F814W_obs 22.92  (reddest 2.45)
+  [M/H] -1.4 logAge 8.80: brightest F814W_obs 39.25  (reddest 2.54)
+  [M/H] -1.4 logAge 8.90: brightest F814W_obs 24.64  (reddest 2.61)
+  [M/H] -1.4 logAge 9.00: brightest F814W_obs 22.62  (reddest 3.43)

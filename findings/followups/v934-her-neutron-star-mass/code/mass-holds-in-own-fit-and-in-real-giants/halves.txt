@@ -1,0 +1,6 @@
+planted halves: first 1.64 +- 0.13, second 1.59 +- 0.13; difference -0.05 +- 0.20, as large as 0.28 in 21%
+with the 1991-2016 motion, error 0.03: chi2 330.9 P 12.26 orbit 7.100 parallax 1.791 neutron star 1.629
+with the 1991-2016 motion, error 0.06: chi2 330.3 P 12.23 orbit 7.058 parallax 1.790 neutron star 1.619
+with the 1991-2016 motion, error 0.10: chi2 329.9 P 12.21 orbit 7.032 parallax 1.790 neutron star 1.613
+its error from planted copies 0.031
+giant: neutron star 1.0: 1.281; 1.1: 1.340; 1.2: 1.397; 1.3: 1.452; 1.4: 1.505; 1.5: 1.557; 1.6: 1.608; 1.7: 1.658; 1.8: 1.706; 1.9: 1.754; 2.0: 1.800; 2.1: 1.846; 2.2: 1.891;

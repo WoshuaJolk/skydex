@@ -1,6 +1,6 @@
 # J2215−3152 · Reproducing the 64-minute period
 
-From the repository root, run `python3 findings/code/j2215-64-minute-pulsation/verify.py` with Python 3, numpy, scipy, pandas, astropy, matplotlib and Pillow. The script reads only the adjacent CSV files and saves j2215.webp in the current directory.
+From the repository root, run `python3 findings/code/j2215-64-minute-pulsation/verify.py` with Python 3, numpy, scipy, pandas, astropy, matplotlib and Pillow. The script reads only the adjacent CSV files and saves `findings/assets/j2215-64-minute-pulsation/fold.webp`.
 
 ## Archive inputs
 

@@ -1,0 +1,11 @@
+archive,check_date,status,details
+"SkyDex (3,493 findings, HEAD 5439dfa)",2026-12-29,0 matches,Nearest finding 798.5 arcsec away (roman-1020-lens-search-null)
+"IAU TNS (wis-tns.org, 10 arcsec)",2026-12-29,0 matches,Unreported transient
+DES DR2 (VizieR II/371/des_dr2),2026-12-29,Host DES J215444.30-475048.0,"sep=0.050 arcsec after tie; ClCoad=3, ClWavg=3 (extended galaxy); g=23.26±0.06, r=23.00±0.07, i=23.05±0.13, z=22.41±0.13, Y=22.35±0.35"
+Legacy Survey DR10 FITS (grz/i),2026-12-29,Host galaxy (3.0 arcsec / 1.8 arcsec),"3.0"": g=23.44, r=23.15, i=22.48, z=22.75; 1.8"": g=24.01, r=23.73, i=22.79, z=23.09; Legacy DR9 type=EXP"
+Milliquas v8 (VizieR VII/294),2026-12-29,0 matches,Not a previously cataloged QSO/AGN within 5 arcsec
+AllWISE & CatWISE2020 (5 arcsec),2026-12-29,0 matches at target,Nearest AllWISE source J215444.12-475044.1 is 4.4 arcsec NW (unrelated)
+Gaia DR3 (VizieR I/355),2026-12-29,0 matches,Not a Galactic star; 28 field stars tie WCS to +1.6/-2.3 mas
+VISTA VHS DR5 (VizieR II/367),2026-12-29,0 matches,Below pre-2026 VHS K_s detection limit
+4XMM-DR13 & eROSITA eRASS1,2026-12-29,0 matches,No archival X-ray AGN detection within 5 arcsec
+SkyMapper DR4 & ALeRCE/ZTF,2026-12-29,0 matches,No prior optical transient alert

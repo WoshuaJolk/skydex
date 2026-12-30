@@ -1,0 +1,6 @@
+{"file": "ref/ps1-2024-12-03-r.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1865/010/rings.v3.skycell.1865.010.stk.r.unconv.fits", "sha": "85a0a98c31dc111727302688a0107a20ba0d92d86228847a109e996e577487f9"}
+{"file": "ref/ps1-2020-01-03-r.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1780/089/rings.v3.skycell.1780.089.stk.r.unconv.fits", "sha": "55308704a11d181ecb6ac3d49a667f160760ede83dc57213b39788ac6ddfd21e"}
+{"file": "ref/ps1-2020-10-24-r.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1780/091/rings.v3.skycell.1780.091.stk.r.unconv.fits", "sha": "98ff7d057ae86229c63002060dea1869d2bda3417a81f8cb2a8be7ded33d0fc9"}
+{"file": "ref/ps1-2020-10-24-i.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1780/091/rings.v3.skycell.1780.091.stk.i.unconv.fits", "sha": "1193e0029bdabfae09f9a763f670258ed83c8252016205c3996b68ea8926ad1c"}
+{"file": "ref/ps1-2024-12-03-i.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1865/010/rings.v3.skycell.1865.010.stk.i.unconv.fits", "sha": "4908ac4e835bc958c48bf0b8a87d6939c90fd3d476eba5ebc4be87bddd061f5c"}
+{"file": "ref/ps1-2020-01-03-i.fits", "url": "https://ps1images.stsci.edu/rings.v3.skycell/1780/089/rings.v3.skycell.1780.089.stk.i.unconv.fits", "sha": "1ee7e31e4f963b452d791eba765f33bc3c96113d1257177fedeceaec7c4714a3"}

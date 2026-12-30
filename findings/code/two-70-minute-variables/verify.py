@@ -56,6 +56,13 @@ for i, (name, feature) in enumerate(objects):
             continue
         n = len(a)//2
         f = peak(a)
+        if name.startswith("J1210") and band == "zr":
+            reduced = a.drop(a.mag.idxmin())
+            print("Without brightest red point, N and peak in minutes",
+                  len(reduced), 1440/peak(reduced))
+        if name.startswith("J1210") and band == "zg":
+            print("Later green half, 0.5 to 80 cycles/day, peak in minutes",
+                  1440/peak(a.iloc[n:], lo=0.5))
         if j==0:
             ref = f
         b, power = fit(a, f)

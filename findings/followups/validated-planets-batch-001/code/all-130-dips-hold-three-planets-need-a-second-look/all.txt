@@ -1,0 +1,28 @@
+no data []
+130 above 5 sigma 110 3-5 20 below 3 0 median depth ratio 0.78
+weak or odd:
+TIC 3317218.01     P 2.7748 entry 171 here 136+-39 z 3.5, w/o deepest 3.3, n 64, odd-even -0.1 (132/139), chi2 9, wrong max 5.8 share 0.198 sectors 9
+TIC 320929007.01   P 6.0132 entry 420 here 311+-84 z 3.7, w/o deepest 3.2, n 15, odd-even 1.1 (434/236), chi2 14, wrong max 5.6 share 0.120 sectors 5
+TOI-5423.02        P 3.3932 entry 2025 here 976+-260 z 3.7, w/o deepest 3.3, n 24, odd-even -1.8 (487/1415), chi2 21, wrong max 7.6 share 0.623 sectors 4
+TOI-7698.03        P 1.2377 entry 203 here 163+-43 z 3.8, w/o deepest 3.5, n 81, odd-even 0.8 (196/127), chi2 26, wrong max 5.8 share 0.606 sectors 4
+TOI-7698.01        P 4.5701 entry 370 here 182+-47 z 3.8, w/o deepest 3.3, n 23, odd-even 1.6 (258/108), chi2 23, wrong max 15.9 share 0.253 sectors 4
+TOI-5715.01        P 6.2823 entry 646 here 291+-76 z 3.8, w/o deepest 3.3, n 33, odd-even 2.3 (477/121), chi2 30, wrong max 4.6 share 0.012 sectors 9
+TIC 138934602.01   P 1.1705 entry 521 here 406+-101 z 4.0, w/o deepest 3.8, n 33, odd-even -0.5 (355/456), chi2 14, wrong max 6.5 share 0.402 sectors 2
+TIC 284768551.01   P 6.8753 entry 1056 here 816+-202 z 4.0, w/o deepest 3.5, n 10, odd-even 1.0 (1084/651), chi2 7, wrong max 4.9 share 0.014 sectors 3
+TIC 200325754.01   P 6.9783 entry 956 here 726+-178 z 4.1, w/o deepest 3.6, n 19, odd-even -0.4 (611/764), chi2 11, wrong max 3.3 share 0.000 sectors 6
+TIC 457135306.01   P 9.3265 entry 1169 here 819+-201 z 4.1, w/o deepest 3.4, n 8, odd-even 0.9 (1011/631), chi2 6, wrong max 7.7 share 0.021 sectors 3
+TIC 176963071.01   P 5.4595 entry 2764 here 2136+-494 z 4.3, w/o deepest 3.1, n 6, odd-even 1.7 (3295/1524), chi2 3, wrong max 6.8 share 0.201 sectors 2
+TIC 440769121.91   P 6.7827 entry 524 here 402+-91 z 4.4, w/o deepest 4.0, n 14, odd-even 0.6 (472/362), chi2 4, wrong max 16.7 share 0.385 sectors 5
+TIC 136971390.01   P 2.1585 entry 916 here 683+-150 z 4.5, w/o deepest 4.3, n 47, odd-even -0.1 (671/692), chi2 32, wrong max 7.1 share 0.089 sectors 5
+TIC 356227008.02   P 8.2605 entry 898 here 652+-140 z 4.7, w/o deepest 4.4, n 44, odd-even 1.4 (845/463), chi2 22, wrong max 3.9 share 0.000 sectors 15
+TIC 253041428.01   P 1.2438 entry 2095 here 1628+-349 z 4.7, w/o deepest 4.2, n 35, odd-even 0.5 (1808/1435), chi2 33, wrong max 3.3 share 0.000 sectors 2
+TIC 158578969.01   P 5.6474 entry 509 here 405+-85 z 4.7, w/o deepest 4.3, n 26, odd-even -0.0 (402/407), chi2 15, wrong max 3.7 share 0.000 sectors 7
+TIC 440769121.92   P 10.1766 entry 560 here 496+-105 z 4.7, w/o deepest 3.9, n 9, odd-even 1.4 (711/399), chi2 6, wrong max 16.7 share 0.833 sectors 5
+TIC 392319330.01   P 13.0004 entry 621 here 472+-99 z 4.8, w/o deepest 3.6, n 10, odd-even 1.4 (608/322), chi2 14, wrong max 22.7 share 0.485 sectors 6
+TIC 402128501.01   P 1.3092 entry 2078 here 1500+-303 z 5.0, w/o deepest 4.7, n 56, odd-even -0.2 (1445/1555), chi2 33, wrong max 3.5 share 0.000 sectors 3
+TIC 363779498.91   P 9.2404 entry 730 here 482+-97 z 5.0, w/o deepest 3.9, n 15, odd-even 0.2 (503/459), chi2 23, wrong max 5.5 share 0.000 sectors 6
+TIC 231015381.91   P 16.1023 entry 1281 here 1317+-165 z 8.0, w/o deepest 5.4, n 9, odd-even -1.0 (1071/1437), chi2 54, wrong max 5.7 share 0.000 sectors 7
+TOI-5709.01        P 3.3811 entry 767 here 1017+-119 z 8.5, w/o deepest 6.4, n 30, odd-even -1.0 (911/1143), chi2 369, wrong max 7.9 share 0.000 sectors 5
+TIC 18942729.02    P 23.1110 entry 1786 here 2038+-194 z 10.5, w/o deepest 5.5, n 6, odd-even -5.7 (1092/3337), chi2 171, wrong max 16.9 share 0.075 sectors 5
+TOI-2112.01        P 14.0110 entry 643 here 726+-55 z 13.1, w/o deepest 9.4, n 16, odd-even 3.0 (906/571), chi2 65, wrong max 9.6 share 0.000 sectors 11
+TIC 18068144.01    P 7.1265 entry 760 here 1904+-138 z 13.8, w/o deepest 5.9, n 8, odd-even 7.7 (2966/823), chi2 713, wrong max 14.2 share 0.004 sectors 3

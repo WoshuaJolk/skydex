@@ -1,0 +1,39 @@
+speeds without the 83 days against activity (rank correlation, chance from shifting the activity series in time within states)
+S     all nights 0.16 (chance 4.0%); season medians 0.28 (18 seasons, p 0.26); inside seasons 0.15 (p 0.065); with the 83-day model 0.12
+Ha    all nights 0.18 (chance 5.3%); season medians 0.21 (18 seasons, p 0.40); inside seasons 0.29 (p 0.000); with the 83-day model -0.02
+Ha16  all nights 0.20 (chance 10.8%); season medians -0.12 (18 seasons, p 0.64); inside seasons 0.26 (p 0.001); with the 83-day model -0.02
+Na    all nights 0.11 (chance 42.4%); season medians -0.06 (18 seasons, p 0.82); inside seasons 0.26 (p 0.002); with the 83-day model -0.01
+He    all nights -0.08 (chance 48.5%); season medians -0.32 (18 seasons, p 0.19); inside seasons -0.03 (p 0.697); with the 83-day model -0.00
+S strongest ['1.7 d 0.12', '1.7 d 0.10', '3.0 d 0.10', '10.3 d 0.10', '4.4 d 0.09'] | at 83.18: 0.024, at 4230: 0.078, at 27.2: 0.075 | 300 shuffles: 99% 0.17
+Ha strongest ['5.1 d 0.16', '1193.2 d 0.14', '17.7 d 0.13', '2025.4 d 0.13', '26.0 d 0.12'] | at 83.18: 0.039, at 4230: 0.037, at 27.2: 0.043 | 300 shuffles: 99% 0.18
+Ha16 strongest ['2025.4 d 0.17', '1193.2 d 0.17', '309.7 d 0.13', '17.7 d 0.13', '3.0 d 0.13'] | at 83.18: 0.044, at 4230: 0.033, at 27.2: 0.040 | 300 shuffles: 99% 0.17
+83 d only       BIC 1034.5 noise [17.4 12.1 14.4]  83-day size 31.5
++S              BIC 1037.0 noise [17.7 11.1 14.4]  83-day size 31.2 activity term 1.7 m/s per scatter
++Ha             BIC 1032.6 noise [18.1 10.9 14. ]  83-day size 31.6 activity term 3.5 m/s per scatter
++Ha16           BIC 1030.5 noise [18.9 11.1 13.6]  83-day size 31.7 activity term 4.3 m/s per scatter
++slow sine      BIC 954.2 noise [15.7  8.1  9.2] slow period 4221 d 83-day size 29.1
++slow sine+S    BIC 956.2 noise [16.   7.6  9.1] slow period 4170 d 83-day size 28.9 activity term 1.5 m/s per scatter
++slow sine+Ha   BIC 947.2 noise [16.2  7.5  8.6] slow period 4187 d 83-day size 29.1 activity term 3.4 m/s per scatter
+season: nights, speed without 83 d, S, Ha (in units of scatter)
+2001 state 1 n  1 speed   14.8 slow model    7.9  S -4.00 Ha -1.71
+2003 state 1 n  2 speed  -31.9 slow model  -11.1  S -0.68 Ha -0.03
+2004 state 1 n  3 speed  -30.1 slow model  -18.7  S -0.66 Ha -1.45
+2005 state 1 n  1 speed  -38.6 slow model  -19.1  S -0.55 Ha  1.82
+2006 state 1 n 14 speed  -13.2 slow model  -14.4  S  0.45 Ha  0.87
+2007 state 1 n  9 speed   -5.9 slow model   -6.1  S  0.57 Ha -0.96
+2009 state 2 n  6 speed    7.7 slow model   12.7  S  0.72 Ha  1.01
+2010 state 2 n  1 speed   19.6 slow model   18.7  S  0.89 Ha  1.24
+2011 state 2 n  1 speed   42.1 slow model   18.4  S  1.19 Ha  1.23
+2013 state 2 n  2 speed   -4.5 slow model    3.2  S  0.27 Ha -0.45
+2014 state 2 n 13 speed   -3.5 slow model   -5.3  S -0.85 Ha -0.10
+2015 state 3 n  2 speed  -20.7 slow model  -16.1  S -0.08 Ha -0.84
+2016 state 3 n  3 speed   -7.6 slow model  -19.4  S  0.23 Ha  0.68
+2017 state 3 n  3 speed  -15.6 slow model  -18.5  S  0.22 Ha  0.56
+2018 state 3 n  7 speed   -8.0 slow model  -13.2  S  0.58 Ha  0.28
+2019 state 3 n  5 speed   -1.5 slow model   -0.6  S  0.34 Ha  0.83
+2020 state 3 n 25 speed    9.5 slow model    8.6  S -0.57 Ha -0.32
+2021 state 3 n 31 speed   20.9 slow model   17.1  S  0.43 Ha  0.19
+2022 state 3 n  7 speed   13.3 slow model   19.6  S -0.05 Ha  0.79
+2023 state 3 n  4 speed   13.5 slow model   16.7  S  0.95 Ha  0.51
+2024 state 3 n  8 speed    8.4 slow model    9.4  S -0.61 Ha -0.55
+2025 state 3 n  4 speed    3.0 slow model    0.6  S  0.09 Ha -0.21

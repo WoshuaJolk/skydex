@@ -1,0 +1,15 @@
+quantity,value,source
+right ascension and declination 2017.5 (deg),33.9206016 +57.3625612,Gaia DR4 gaia_source
+parallax (mas),0.578 +- 0.175,Gaia DR4 gaia_source
+proper motion east and north (mas/yr),-0.785 +- 0.071 and -1.216 +- 0.082,Gaia DR4 gaia_source
+extinction in G (mag),1.70,Gaia DR4 gaia_source (automatic estimate from the low-resolution spectrum)
+variability,phot_variable_flag VARIABLE; highest class probability 0.06 (eclipsing EA/EB); young star 0.014,Gaia DR4 gaia_source and vari_classifier_result
+VarWISE Extended Catalog,VarWISE J021540.96+572144.9; type lpv with confidence 0.4735; 312 exposures; W1 span 0.515 mag; W2 span 0.911 mag,Paz et al. 2026; IRSA table varwiseext (not in varwisepure)
+W1 and W2 in 2010 (mag),15.088 and 15.346,AllWISE
+W1 and W2 from images of 2010 to 2018 (mag),14.996 +- 0.019 and 15.167 +- 0.031,CatWISE2020 (II/365)
+chance of being a young star,0.136 with and 0.207 without the 12 and 22 micron values,Marton et al. 2019 (VizieR II/360)
+cluster membership probability,UBC 46 0.61; NGC 869 (h Persei) 0.07; UBC 86 0.06,van Groeningen et al. 2023 (VizieR J/A+A/675/A68)
+UBC 46,centre 33.672 +57.318; motion -0.824 -1.151 mas/yr; parallax 0.401 mas; log age 8.05,Cantat-Gaudin et al. 2020 (VizieR J/A+A/640/A1)
+NGC 869 (h Persei),centre 34.741 +57.134; motion -0.689 -1.082 mas/yr; parallax 0.399 mas; log age 7.18,Cantat-Gaudin et al. 2020 (VizieR J/A+A/640/A1)
+nearest sources (arcsec),3.56 (K 17.08 +- 0.11; not in Gaia) and 5.34 (K 17.20 +- 0.12; Gaia DR4 458580152186090368 G 19.59),UKIRT Hemisphere Survey DR3
+ZTF alerts,ZTF19abdbxdt; 165 detections from 2019-06-23 to 2026-01-19,ALeRCE

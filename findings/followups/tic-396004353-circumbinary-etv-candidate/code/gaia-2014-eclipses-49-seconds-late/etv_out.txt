@@ -1,0 +1,22 @@
+PDCSAP_FLUX
+  S11 BTJD 1612.59 primary -0.96 +- 0.66 secondary -0.18 +- 2.43 s
+  S12 BTJD 1640.72 primary -2.20 +- 0.65 secondary -2.85 +- 2.38 s
+  S38 BTJD 2347.22 primary 0.81 +- 0.56 secondary 0.64 +- 2.05 s
+  S39 BTJD 2375.74 primary 0.59 +- 0.53 secondary 2.71 +- 1.94 s
+  S65 BTJD 3082.61 primary 8.07 +- 0.62 secondary 7.58 +- 2.19 s
+  S66 BTJD 3110.61 primary 8.40 +- 0.64 secondary 8.24 +- 2.42 s
+  S93 BTJD 3842.82 primary -2.87 +- 0.62 secondary -4.31 +- 2.27 s
+  S99 BTJD 4059.37 primary -4.83 +- 0.70 secondary -6.36 +- 2.51 s
+  S100 BTJD 4086.74 primary -7.32 +- 0.52 secondary -6.08 +- 1.92 s
+  S101 BTJD 4113.29 primary -5.61 +- 0.62 secondary -3.54 +- 2.23 s
+SAP_FLUX
+  S11 BTJD 1612.59 primary -1.17 +- 0.64 secondary -0.84 +- 2.41 s
+  S12 BTJD 1640.72 primary -2.40 +- 0.64 secondary -2.76 +- 2.31 s
+  S38 BTJD 2347.22 primary 0.59 +- 0.55 secondary 0.19 +- 1.99 s
+  S39 BTJD 2375.74 primary 0.54 +- 0.55 secondary 2.20 +- 1.95 s
+  S65 BTJD 3082.61 primary 7.60 +- 0.54 secondary 7.37 +- 1.99 s
+  S66 BTJD 3110.61 primary 8.30 +- 0.67 secondary 8.64 +- 2.44 s
+  S93 BTJD 3842.82 primary -3.19 +- 0.59 secondary -4.21 +- 2.19 s
+  S99 BTJD 4059.37 primary -5.04 +- 0.65 secondary -6.51 +- 2.42 s
+  S100 BTJD 4086.74 primary -7.37 +- 0.51 secondary -5.58 +- 1.92 s
+  S101 BTJD 4113.29 primary -5.93 +- 0.60 secondary -3.54 +- 2.21 s

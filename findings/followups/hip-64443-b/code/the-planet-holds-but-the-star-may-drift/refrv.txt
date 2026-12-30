@@ -1,0 +1,3 @@
+HD110255: 7 old, 3 new spectra; jump in the header 44.5, ours 62.5 (blue 59.8 red 58.8); scatter ours old 9.8 new 3.0
+HD154540: 7 old, 3 new spectra; jump in the header 40.9, ours 34.2 (blue 34.4 red 44.4); scatter ours old 3.0 new 2.8
+HD218566: 5 old, 7 new spectra; jump in the header 58.0, ours 56.2 (blue 57.7 red 54.4); scatter ours old 18.0 new 4.7

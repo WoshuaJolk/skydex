@@ -1,0 +1,25 @@
+-- neighbour as the only companion (percentiles 2.5,16,50,84,97.5)
+entry mass Msun [0.122, 0.144, 0.164, 0.181, 0.205] below 0.10: 0.0061 P yr [299.798, 351.062, 441.001, 591.178, 1002.299] e [0.08, 0.349, 0.607, 0.816, 0.94] highest ln L 210.44
+dace mass Msun [0.109, 0.126, 0.144, 0.163, 0.188] below 0.10: 0.0095 P yr [301.405, 372.338, 499.906, 648.324, 818.094] e [0.055, 0.262, 0.579, 0.802, 0.935] highest ln L 203.92
+-- mass fixed: ln likelihood (with offsets) below the free fit
+entry 0.08 12.0
+entry 0.09 9.5
+entry 0.1 7.1
+entry 0.12 3.3
+entry 0.15 0.3
+dace 0.08 9.0
+dace 0.09 6.4
+dace 0.1 4.4
+dace 0.12 1.4
+dace 0.15 -0.1
+-- wrong angle, entry speeds: highest ln L
+45 189.6
+90 164.0
+135 159.8
+180 161.0
+225 160.1
+270 166.3
+315 193.4
+-- free unseen companion, entry speeds
+P<200 yr, e<0.45 mass MJ [6.848, 11.026, 18.287, 27.982, 39.711] above 13 MJ 0.75 highest ln L 210.74
+P<10000 yr, e<0.95 mass MJ [12.146, 32.307, 126.988, 393.558, 628.127] above 13 MJ 0.97 highest ln L 210.71

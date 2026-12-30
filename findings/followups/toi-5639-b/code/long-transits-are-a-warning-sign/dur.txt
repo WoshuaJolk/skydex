@@ -1,0 +1,6 @@
+QLP SAP             transits 50 | full duration 3.3 h (2 sigma 3.2-3.7), depth 1311, ramp 0.02, gain 240 | resampled 2.5/16/50/84/97.5%: [3.1 3.2 3.3 3.5 4.2], below 2.5 h: 0.000
+QLP small aperture  transits 50 | full duration 3.3 h (2 sigma 3.2-3.7), depth 1090, ramp 0.02, gain 366 | resampled 2.5/16/50/84/97.5%: [3.1 3.2 3.3 3.5 4.5], below 2.5 h: 0.000
+QLP large aperture  transits 50 | full duration 3.3 h (2 sigma 3.1-3.8), depth 1331, ramp 0.02, gain 169 | resampled 2.5/16/50/84/97.5%: [2.9 3.2 3.3 3.5 4.3], below 2.5 h: 0.000
+SPOC PDCSAP         transits 44 | full duration 3.5 h (2 sigma 3.2-3.9), depth 1282, ramp 0.10, gain 339 | resampled 2.5/16/50/84/97.5%: [3.  3.1 3.3 3.6 4. ], below 2.5 h: 0.000
+SPOC SAP            transits 44 | full duration 3.6 h (2 sigma 3.2-3.9), depth 1291, ramp 0.10, gain 331 | resampled 2.5/16/50/84/97.5%: [3.  3.2 3.4 3.6 4.1], below 2.5 h: 0.000
+planted 2.38 h transits: found median 2.4 h, 16-84% 2.3-2.7, longest 3.2; 3.2 h or longer: 1 of 60

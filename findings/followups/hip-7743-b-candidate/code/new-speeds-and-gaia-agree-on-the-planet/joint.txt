@@ -1,0 +1,7 @@
+Gaia: straight 157.3, bend 114.7, change of bend 58.0
+speed orbit P 4.331 e 0.16 imposed on Gaia: chi2 58.6
+periastron shifted by 0,.1,...,.9 of a turn: [58.6, 57.4, 56.6, 56.4, 56.8, 57.7, 58.8, 59.7, 60.1, 59.6]
+other periods: [(1.5, 154.4), (2, 148.3), (2.5, 140.0), (3, 100.5), (3.5, 72.1), (4, 60.4), (4.33, 57.4), (5, 55.4), (6, 55.2), (7, 55.7), (9, 56.4), (12, 57.1)]
+gain 98.7; shuffled visits: best gain 37.6 of 3000
+size ratio free chi2 82.3 (Gaia 58.7 of 86, speeds 23.6 of 22) P 4.342 e 0.17 tilt 71 a 0.113 mas K 29.1 ratio 1.11 plx 28.43
+tied chi2 82.8 (Gaia 59.1 of 86, speeds 23.7 of 22) P 4.342 e 0.17 tilt 74 a 0.120 mas K 28.3 ratio 1.00 plx 28.43

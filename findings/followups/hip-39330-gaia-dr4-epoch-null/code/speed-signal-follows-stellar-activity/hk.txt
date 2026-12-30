@@ -1,0 +1,8 @@
+25
+pre-2015 FWHMDRS pearson 0.89 spearman p 2.1e-07
+pre-2015 BIS pearson 0.73 spearman p 9.0e-04
+pre-2015 Contrast pearson -0.66 spearman p 6.3e-06
+pre-2015 dLW pearson 0.79 spearman p 2.9e-06
+pre-2015 CRX pearson -0.74 spearman p 2.1e-04
+pre-2015 Halpha pearson 0.78 spearman p 7.9e-05
+pre-2015 NaD1 pearson 0.18 spearman p 6.9e-01

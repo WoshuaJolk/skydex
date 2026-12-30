@@ -1,0 +1,11 @@
+calculator loads; stand-ins: ['pyopencl']
+== inner points 6194 acceptance 0.54 chain length/autocorrelation 13
+   period_d 4.88685 +1.8e-05 -1.8e-05
+   mid_time_bjd_tdb 2455664.72693 +- 0.00179
+   radius_ratio 0.0292647 +0.0011 -0.001
+   impact 0.529621 +0.078 -0.1
+   radius_earth 2.80725 +0.19 -0.19
+   depth_ppm_k2 856.422 +66 -58
+   duration_h 2.46954 +0.11 -0.1
+   a_over_R 13.3694 +0.55 -0.61
+   chi2 per point 1.063

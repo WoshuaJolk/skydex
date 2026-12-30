@@ -1,0 +1,15 @@
+P 7.0 chi2 58.2 e 0.93 tilt 37 Mpair 1.6 plx 2.57
+P 8.0 chi2 56.9 e 0.83 tilt 20 Mpair 1.8 plx 2.57
+P 9.0 chi2 55.6 e 0.78 tilt 13 Mpair 2.1 plx 2.56
+P 10.0 chi2 55.3 e 0.71 tilt 10 Mpair 2.3 plx 2.56
+P 10.4 chi2 55.4 e 0.66 tilt 9 Mpair 2.2 plx 2.56
+P 10.8 chi2 55.2 e 0.46 tilt 6 Mpair 1.8 plx 2.56
+P 11.2 chi2 54.9 e 0.45 tilt 6 Mpair 1.9 plx 2.55
+P 12.0 chi2 54.4 e 0.51 tilt 6 Mpair 2.3 plx 2.55
+P 12.8 chi2 54.3 e 0.58 tilt 7 Mpair 2.8 plx 2.55
+P 14.0 chi2 54.4 e 0.93 tilt 80 Mpair 94.5 plx 2.55
+P 16.0 chi2 55.2 e 0.75 tilt 10 Mpair 5.6 plx 2.55
+P 18.0 chi2 55.9 e 0.81 tilt 12 Mpair 7.5 plx 2.55
+P 21.0 chi2 56.6 e 0.87 tilt 16 Mpair 10.7 plx 2.55
+P 30.0 chi2 57.9 e 0.95 tilt 30 Mpair 20.2 plx 2.55
+P 60.0 chi2 59.3 e 0.97 tilt 41 Mpair 34.6 plx 2.55

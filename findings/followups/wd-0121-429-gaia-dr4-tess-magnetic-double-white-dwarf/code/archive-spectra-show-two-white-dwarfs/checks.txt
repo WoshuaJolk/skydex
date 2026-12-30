@@ -1,0 +1,51 @@
+8 Oct 2024 phase 0.11
+  all                        centre depth  19.7±0.2 %, red side   9.7 %
+  beam o                     centre depth  19.3±0.2 %, red side   9.6 %
+  beam e                     centre depth  20.1±0.2 %, red side   9.7 %
+  first half                 centre depth  19.6±0.2 %, red side   9.4 %
+  second half                centre depth  19.8±0.2 %, red side  10.0 %
+  spin 0.00-0.25             centre depth  20.1±0.2 %, red side  10.2 %
+  spin 0.25-0.50             no exposures
+  spin 0.50-0.75             centre depth  19.2±0.2 %, red side   9.2 %
+  spin 0.75-1.00             no exposures
+19 Oct 2025 phase 0.90
+  all                        centre depth  19.5±0.1 %, red side   9.4 %
+  beam o                     centre depth  19.4±0.2 %, red side   9.4 %
+  beam e                     centre depth  19.5±0.2 %, red side   9.4 %
+  first half                 centre depth  19.2±0.2 %, red side   9.3 %
+  second half                centre depth  19.7±0.2 %, red side   9.4 %
+  spin 0.00-0.25             centre depth  19.2±0.4 %, red side  10.2 %
+  spin 0.25-0.50             centre depth  18.9±0.2 %, red side   9.4 %
+  spin 0.50-0.75             centre depth  18.9±0.3 %, red side   9.5 %
+  spin 0.75-1.00             centre depth  20.4±0.2 %, red side   9.0 %
+27 Oct 2025 phase 0.55
+  all                        centre depth  14.5±0.1 %, red side  10.1 %
+  beam o                     centre depth  14.4±0.2 %, red side  10.3 %
+  beam e                     centre depth  14.6±0.2 %, red side   9.9 %
+  first half                 centre depth  14.4±0.2 %, red side  10.1 %
+  second half                centre depth  14.6±0.2 %, red side  10.1 %
+  spin 0.00-0.25             centre depth  15.6±0.3 %, red side  10.3 %
+  spin 0.25-0.50             centre depth  13.5±0.3 %, red side  10.0 %
+  spin 0.50-0.75             centre depth  13.5±0.3 %, red side   9.6 %
+  spin 0.75-1.00             centre depth  15.6±0.3 %, red side  10.6 %
+speeds held, VLT nights, Gauss cores, own wide parts:
+  K  0.0 and  0.0, clock Gaia: chi2 1559
+  K  1.9 and  0.0, clock Gaia: chi2 1499
+  K 20.0 and 20.0, clock Gaia: chi2 617
+  K 30.0 and 30.0, clock Gaia: chi2 499
+  K 33.0 and 33.0, clock Gaia: chi2 485
+  K 40.0 and 40.0, clock Gaia: chi2 450
+  K 50.0 and 50.0, clock Gaia: chi2 389
+  K 50.0 and 70.0, clock Gaia: chi2 376
+  K 45.0 and 30.0, clock Gaia: chi2 467
+  K 60.0 and 30.0, clock Gaia: chi2 449
+  K  0.0 and  0.0, clock free: chi2 1559
+  K  1.9 and  0.0, clock free: chi2 1496
+  K 20.0 and 20.0, clock free: chi2 601
+  K 30.0 and 30.0, clock free: chi2 486
+  K 33.0 and 33.0, clock free: chi2 471
+  K 40.0 and 40.0, clock free: chi2 426
+  K 50.0 and 50.0, clock free: chi2 361
+  K 50.0 and 70.0, clock free: chi2 349
+  K 45.0 and 30.0, clock free: chi2 438
+  K 60.0 and 30.0, clock free: chi2 424

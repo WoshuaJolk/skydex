@@ -1,0 +1,40 @@
+{
+ "object": "SLLTNZ3",
+ "status": "probable, not independently confirmed",
+ "positions": [
+  {
+   "obs_time_utc": "2005-06-03T12:37:26Z",
+   "mpc_station": "568",
+   "ra_deg_icrs": 265.272728,
+   "dec_deg_icrs": -28.268766,
+   "rms_arcsec": 0.25,
+   "note": "sum of 5 r and 5 i exposures of 131 to 150 s"
+  },
+  {
+   "obs_time_utc": "2005-06-15T09:41:45Z",
+   "mpc_station": "568",
+   "ra_deg_icrs": 265.02311,
+   "dec_deg_icrs": -28.25153,
+   "rms_arcsec": 0.25,
+   "note": "sum of 5 r and 5 i exposures of 131 to 150 s"
+  }
+ ],
+ "orbit_if_real": {
+  "epoch_mjd_utc": 58286.29677395349,
+  "state_barycentric_icrf_au_au_per_day": [
+   12.932226922609498,
+   -39.61183123658297,
+   -17.016458517152053,
+   0.0033420810060695834,
+   -0.00022552496751166977,
+   0.0007491608634256778
+  ],
+  "a_au": 213.98,
+  "a_formal_sigma": 0.89,
+  "e": 0.805,
+  "i_deg": 13.492,
+  "q_au": 41.72,
+  "chi2": 4.8,
+  "dof": 12
+ }
+}

@@ -1,0 +1,37 @@
+star speed about -20.7 km/s
+2004.39 rv   10.2 snr 33  S 0.497  Ha 0.5067 width 8.289 depth 0.671
+2004.39 rv    0.5 snr 39  S 0.455  Ha 0.4882 width 8.002 depth 0.671
+2004.40 rv    0.0 snr 31  S 0.466  Ha 0.4875 width 7.971 depth 0.669
+2004.40 rv  -17.9 snr 44  S 0.444  Ha 0.4749 width 7.985 depth 0.671
+2004.41 rv  -17.0 snr 32  S 0.354  Ha 0.4768 width 8.030 depth 0.668
+2004.42 rv   17.5 snr 29  S 0.424  Ha 0.4846 width 8.030 depth 0.666
+2004.42 rv    5.6 snr 38  S 0.465  Ha 0.4911 width 7.993 depth 0.672
+2004.54 rv    8.9 snr 22  S 0.474  Ha 0.4932 width 8.260 depth 0.656
+2004.54 rv   11.1 snr 39  S 0.475  Ha 0.4927 width 8.253 depth 0.674
+2004.54 rv  -10.1 snr 37  S 0.480  Ha 0.4922 width 8.087 depth 0.671
+2004.55 rv   -9.8 snr 39  S 0.447  Ha 0.4823 width 8.035 depth 0.673
+2004.61 rv   29.4 snr 31  S 0.475  Ha 0.4923 width 8.076 depth 0.667
+2004.71 rv    9.6 snr 42  S 0.455  Ha 0.4839 width 8.092 depth 0.670
+2004.71 rv   19.7 snr 41  S 0.460  Ha 0.4829 width 8.053 depth 0.676
+2004.71 rv   35.5 snr 36  S 0.500  Ha 0.4907 width 8.244 depth 0.670
+2004.72 rv   25.0 snr 36  S 0.505  Ha 0.4943 width 8.225 depth 0.666
+2004.72 rv   -2.9 snr 30  S 0.498  Ha 0.4996 width 8.219 depth 0.668
+2004.72 rv  -21.2 snr 23  S 0.508  Ha 0.4993 width 8.111 depth 0.663
+2004.73 rv   -7.5 snr 37  S 0.468  Ha 0.4910 width 8.057 depth 0.675
+2004.73 rv   10.1 snr 29  S 0.446  Ha 0.4885 width 8.113 depth 0.667
+2004.73 rv   15.7 snr 34  S 0.450  Ha 0.4915 width 8.011 depth 0.669
+2004.74 rv   -0.8 snr 28  S 0.462  Ha 0.4896 width 8.157 depth 0.670
+2004.93 rv    2.6 snr 38  S 0.495  Ha 0.4949 width 8.078 depth 0.673
+2004.93 rv  -13.5 snr 28  S 0.466  Ha 0.4948 width 8.158 depth 0.664
+2005.27 rv  -18.1 snr 34  S 0.490  Ha 0.4859 width 8.246 depth 0.666
+2005.49 rv    1.5 snr 51  S 0.473  Ha 0.4922 width 8.121 depth 0.668
+2006.35 rv  -42.1 snr 42  S 0.442  Ha 0.4840 width 8.037 depth 0.670
+2006.37 rv  -33.6 snr 38  S 0.437  Ha 0.4819 width 8.078 depth 0.669
+2013.57 rv  -10.0 snr 46  S 0.463  Ha 0.4866 width 8.061 depth 0.669
+2016.38 rv    1.7 snr 23  S 0.389  Ha 0.5004 width 8.070 depth 0.655
+S Spearman r 0.21 p 0.26 (all), nan p nan (after 2015)
+Halpha Spearman r 0.28 p 0.13 (all), nan p nan (after 2015)
+width Spearman r 0.18 p 0.35 (all), nan p nan (after 2015)
+depth Spearman r 0.06 p 0.75 (all), nan p nan (after 2015)
+colour slope r 0.10 p 0.59
+blue against red speeds, slope -0.21 after 2015

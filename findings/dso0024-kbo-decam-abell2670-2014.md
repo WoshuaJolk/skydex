@@ -1,7 +1,7 @@
 ---
 id: dso0024-kbo-decam-abell2670-2014
 name: DSO0024
-short_description: New Kuiper belt object, roughly 120-280 km, found in archival DECam images of 2014
+short_description: "Kuiper belt object probably 45.5 to 48 au from the Sun, seen for 2 days; orbit not yet known"
 claim: Candidate new trans-Neptunian object DSO0024 (H_V about 6.9, 45.5 to 48 au if e < 0.25) measured in 26 single exposures on 3 nights, 2014-08-20 to 2014-08-22 (2.0 days); orbit open (2-day arc). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-18T10:28:21.965_0000CQao), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-18'
 viewer: solar-orbit
 coords:
@@ -102,7 +102,9 @@ reported_to: MPC, submission 2026-12-18T10:28:21.965_0000CQao by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the Abell 2670 field (programme 2014B-0608) we found one that matches no known object: a Kuiper belt object, probably 120 to 280 km across depending on its unknown reflectivity.
+A Kuiper belt object probably 45.5 to 48 au from the Sun when it was seen in 2014, and probably 120 to 280 km across. We followed it for 2 days, too short to know how close to the Sun it comes or how long a lap takes. The orbit drawn here is a placeholder.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0024 was found this way and followed to other nights.
@@ -117,3 +119,4 @@ DSO0024: 26 positions on 3 nights, 2014-08-20 to 2014-08-22 (2.0 days), median r
 A three-night record: the distance rests on a low-eccentricity assumption, and the MPC may file it for later linking. DSO0023 was found in the same field. The positions were uploaded to the MPC by F. Liao (2026-12-18T10:28:21.965_0000CQao). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

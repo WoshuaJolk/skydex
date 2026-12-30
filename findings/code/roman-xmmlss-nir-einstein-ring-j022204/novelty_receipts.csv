@@ -1,0 +1,12 @@
+source_archive,scope_and_rows,t142_status,t142_nearest_or_note,t1588_status,t1588_nearest_or_note,check_date
+Skydex local index + live GitHub PRs,All findings/*.md + all open/merged PRs,CLEAR,0 hits (nearest strong-lenses-roman > 14 deg),CLEAR,0 hits (nearest strong-lenses-roman > 14 deg),2026-12-29
+lenscat strong-lens compilation,"32,838 rows (423 in XMM-LSS box)",CLEAR,0 hits within 60 arcsec (nearest 826.9 arcsec),CLEAR,0 hits within 60 arcsec (nearest 543.7 arcsec),2026-12-29
+"Lines et al. (2026, arXiv:2612.29317 / Zenodo 25235257)",579 early Roman strong-lens candidates,CLEAR,0 hits (nearest 36.06 deg),CLEAR,0 hits (nearest 36.41 deg),2026-12-29
+Euclid DR1 ECLIPSE (arXiv:2611.15883 / Zenodo 19654904),"26,662 Euclid strong-lens candidates",CLEAR,0 hits (nearest 23.47 deg),CLEAR,0 hits (nearest 23.43 deg),2026-12-29
+Euclid Q1 SLDE,"2,584 Euclid Q1 lens candidates",CLEAR,0 hits (nearest 27.35 deg),CLEAR,0 hits (nearest 27.65 deg),2026-12-29
+22 major VizieR strong-lens tables,"SuGOHI I-X, SL2S, CFHTLS, DES, DESI Legacy (30 arcsec)",CLEAR,0 data rows within 30 arcsec,CLEAR,0 data rows within 30 arcsec,2026-12-29
+Unfiltered All-VizieR metadata sweep,"150 catalogs examined (T142), 128 (T1588) at 10 arcsec",CLEAR,0 cluster BCG or strong-lens catalog hits,CLEAR,0 cluster BCG or strong-lens catalog hits,2026-12-29
+ESA Gaia DR3 TAP (10 arcsec),gaiadr3.gaia_source astrometry/NSS check,CLEAR,Gaia DR3 2490286531450135168 (G=21.05; non_single_star=0),CLEAR,0 Gaia DR3 sources within 10 arcsec,2026-12-29
+NED TAP (15 arcsec),NEDTAP.objdir extragalactic check,CLEAR,WISEA J022204.32-034019.2 (G; z=0.279; no lens claim),CLEAR,WISEA J022230.30-031508.7 (IR source; no lens claim),2026-12-29
+OpenAlex and arXiv literature search,"Coordinate aliases J022204, J022230, 022204-034019, 022230-031508",CLEAR,0 indexed works mentioning coordinate designation,CLEAR,0 indexed works mentioning coordinate designation,2026-12-29
+SIMBAD TAP and initial Gaia DR4/NED outages,Upstream remote services during 2026-12-29 audit,UNAVAILABLE,SIMBAD HTTP 404/timeout (NED/Gaia DR4 NSS recovered at PR check),UNAVAILABLE,SIMBAD HTTP 404/timeout (NED/Gaia DR4 NSS recovered at PR check),2026-12-29

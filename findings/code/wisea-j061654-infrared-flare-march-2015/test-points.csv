@@ -1,0 +1,11 @@
+point,what_it_was,flare_in_visit,w1_mag_true,w2_mag_true,answer,answer_visit,w1_mag_answer,w2_mag_answer
+P01,steady star,,14.78,14.865,steady,,14.83,14.95
+P02,planted flare,2,14.777,14.364,flare,2,14.78,14.48
+P03,empty place,,,,nothing,,,
+P04,planted steady light,,15.873,15.34,steady,,15.60,15.16
+P05,the source in Orion,3,13.24,12.44,flare,3,13.22,12.40
+P06,empty place,,,,nothing,,,
+P07,planted flare,20,13.832,13.292,flare,20,13.87,13.28
+P08,steady star,,14.703,14.877,steady,,14.75,14.61
+P09,planted slow rise,,16.325 to 15.225,15.857 to 14.757,changes,,15.53,15.06
+P10,planted flare,15,13.48,12.704,flare,15,13.49,12.71

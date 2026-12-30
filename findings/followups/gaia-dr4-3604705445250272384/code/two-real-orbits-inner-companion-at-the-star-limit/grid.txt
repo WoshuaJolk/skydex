@@ -1,0 +1,19 @@
+errors of the wobbles 0.049 0.129 correlation 0.31; from redrawn passes 0.102 0.256
+normal light | best chi2 4.7 at 0.174 0.076 0.046
+   visible [0.159 0.166 0.174 0.182 0.19 ] inner [0.07  0.072 0.075 0.077 0.081] outer [0.043 0.044 0.046 0.047 0.048]
+   inner above 0.075: 63%, above 0.09: 0.00% (extra chi2 27.8), at 0.12: extra chi2 66.5, twin of the visible star (within 20%): extra 143.7 | outer above 0.075: 0.00% (extra chi2 25.3)
+small stars 0.5 mag brighter | best chi2 5.4 at 0.174 0.074 0.046
+   visible [0.155 0.163 0.171 0.179 0.186] inner [0.069 0.071 0.073 0.075 0.076] outer [0.042 0.044 0.045 0.047 0.048]
+   inner above 0.075: 31%, above 0.09: 0.00% (extra chi2 82.3), at 0.12: extra chi2 231.3, twin of the visible star (within 20%): extra 72.7 | outer above 0.075: 0.86% (extra chi2 7.6)
+small stars 0.5 mag fainter | best chi2 0.8 at 0.186 0.088 0.050
+   visible [0.165 0.174 0.184 0.194 0.205] inner [0.074 0.08  0.088 0.105 0.112] outer [0.045 0.047 0.049 0.052 0.054]
+   inner above 0.075: 97%, above 0.09: 48.09% (extra chi2 1.3), at 0.12: extra chi2 12.7, twin of the visible star (within 20%): extra 128.0 | outer above 0.075: 0.00% (extra chi2 32.6)
+small stars 1 mag fainter | best chi2 0.2 at 0.190 0.086 0.050
+   visible [0.162 0.171 0.184 0.195 0.205] inner [0.075 0.082 0.091 0.122 0.129] outer [0.046 0.048 0.05  0.052 0.054]
+   inner above 0.075: 99%, above 0.09: 53.74% (extra chi2 0.2), at 0.12: extra chi2 1.7, twin of the visible star (within 20%): extra 5.1 | outer above 0.075: 0.00% (extra chi2 39.6)
+without the brightness | best chi2 0.0 at 0.146 0.078 0.044
+   visible [0.091 0.109 0.139 0.16  0.174] inner [0.051 0.058 0.07  0.077 0.078] outer [0.032 0.036 0.042 0.045 0.079]
+   inner above 0.075: 31%, above 0.09: 0.02% (extra chi2 14.9), at 0.12: extra chi2 38.9, twin of the visible star (within 20%): extra 6.4 | outer above 0.075: 3.13% (extra chi2 0.6)
+wobble errors twice as large | best chi2 1.7 at 0.186 0.076 0.048
+   visible [0.163 0.173 0.183 0.193 0.202] inner [0.068 0.072 0.076 0.083 0.088] outer [0.042 0.044 0.047 0.049 0.052]
+   inner above 0.075: 69%, above 0.09: 0.31% (extra chi2 10.7), at 0.12: extra chi2 35.7, twin of the visible star (within 20%): extra 121.6 | outer above 0.075: 0.40% (extra chi2 8.7)

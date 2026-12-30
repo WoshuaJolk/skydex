@@ -1,0 +1,18 @@
+extra scatter 0 min, times ours  pattern 1070 d: chi2 8.3; middle of the transit before sector 36: 2280.8674 +- 0.0025, so it ends 2280.9349; Feb 2027 2027-02-19 19:41
+extra scatter 0 min, times ours  pattern 1358 d: chi2 23.1; middle of the transit before sector 36: 2280.8593 +- 0.0020, so it ends 2280.9268; Feb 2027 2027-02-20 04:19
+extra scatter 0 min, times ours  pattern 1581 d: chi2 11.7; middle of the transit before sector 36: 2280.8543 +- 0.0023, so it ends 2280.9218; Feb 2027 2027-02-20 04:22
+extra scatter 0 min, times entry pattern 1070 d: chi2 8.9; middle of the transit before sector 36: 2280.8662 +- 0.0034, so it ends 2280.9337; Feb 2027 2027-02-19 19:44
+extra scatter 0 min, times entry pattern 1358 d: chi2 3.0; middle of the transit before sector 36: 2280.8603 +- 0.0027, so it ends 2280.9278; Feb 2027 2027-02-20 04:26
+extra scatter 0 min, times entry pattern 1581 d: chi2 3.5; middle of the transit before sector 36: 2280.8529 +- 0.0031, so it ends 2280.9204; Feb 2027 2027-02-20 04:27
+extra scatter 4 min, times ours  pattern 1070 d: chi2 3.8; middle of the transit before sector 36: 2280.8674 +- 0.0037, so it ends 2280.9349; Feb 2027 2027-02-19 19:42
+extra scatter 4 min, times ours  pattern 1358 d: chi2 9.5; middle of the transit before sector 36: 2280.8591 +- 0.0030, so it ends 2280.9266; Feb 2027 2027-02-20 04:16
+extra scatter 4 min, times ours  pattern 1581 d: chi2 5.0; middle of the transit before sector 36: 2280.8545 +- 0.0033, so it ends 2280.9220; Feb 2027 2027-02-20 04:21
+extra scatter 4 min, times entry pattern 1070 d: chi2 5.5; middle of the transit before sector 36: 2280.8663 +- 0.0044, so it ends 2280.9338; Feb 2027 2027-02-19 19:43
+extra scatter 4 min, times entry pattern 1358 d: chi2 2.0; middle of the transit before sector 36: 2280.8605 +- 0.0035, so it ends 2280.9280; Feb 2027 2027-02-20 04:25
+extra scatter 4 min, times entry pattern 1581 d: chi2 2.3; middle of the transit before sector 36: 2280.8527 +- 0.0039, so it ends 2280.9202; Feb 2027 2027-02-20 04:26
+SPOC 2 min first times and quality: [(2280.9087, 4096), (2280.9101, 4096), (2280.9115, 4096), (2280.9129, 4096), (2280.9143, 4096), (2280.9157, 4096), (2280.917, 4096), (2280.9184, 4096)]
+   flux in 29-min steps (ppm): [4437, 2840, 2268, 403, 119, 554, 2340, 1263, 668, -92, -1074, -1427, -2469, -4058, -4075, -1561, None, None, None, None, None, None, None, None, None, -1190, 634, -1868, 2428, 1422]
+TESS-SPOC 10 min first times and quality: [(2280.9115, 4104), (2280.9184, 4096), (2280.9254, 4096), (2280.9323, 4096), (2280.9393, 4096), (2280.9462, 4096), (2280.9532, 4096), (2280.9601, 4096)]
+   flux in 29-min steps (ppm): [3251, 3773, 1787, 1545, 1623, 441, 3109, 2920, 2575, 1623, 1571, 663, -1542, -2234, -1769, -1012, -2949, 81, None, None, None, None, -9077, -3564, -4692, -3292, -1511, -989, -1482, -1217]
+QLP 10 min first times and quality: [(2280.9115, 4096), (2280.9185, 4096), (2280.9254, 4096), (2280.9323, 4096), (2280.9393, 4096), (2280.9462, 4096), (2280.9532, 6144), (2280.9601, 4096)]
+   flux in 29-min steps (ppm): [-134388, -119783, -80347, -20155, 0, 15365, 37759, 100496, 153840, 156259, 151235, 120151, -52347, -168100, -196705, 100978, -400181, 1649829, 2409086, 3320029, 2879222, 2170840, 1360741, -659242, -274582, -414409, -424946, -597712, -547553, -687552]

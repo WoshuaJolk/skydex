@@ -1,0 +1,26 @@
+{
+ "objects": "Hen 2-70, UVQS J184722.00-412632.5, PPA J1809-3233, V886 Her",
+ "date": "2026-12-25",
+ "question": "Has anyone reported the fading of Hen 2-70, the dense knot of UVQS J1847, the brightening of PPA J1809-3233, or the maximum of V886 Her around 1930?",
+ "searches": [
+  {"where": "Skydex, by position, name and number (copy of 25 December 2026)", "result": "PPA J1809-3233 (Gaia DR4 4042752973769893504) is in tables of the entry gaia-dr4-ztf-pn-binary-central-stars of 14 December 2026: a Gaia-only period of 0.083308 d, unlisted elsewhere and explicitly not claimed there. The other three: none.", "control": "TYC 7662-1647-1 found under its own entry"},
+  {"where": "VizieR by position (3 to 6 arcsec), Harvard mirror", "result": "Hen 2-70: HASH true planetary nebula, bipolar; VSX type L, G 15.59 to 15.79; central star lists. UVQS J1847: J/AJ/152/25 table 5 (Galactic source), J/A+A/714/A90 (H-alpha emitter, 'Be?'), hot subdwarf candidate lists. PPA J1809-3233: HASH likely planetary nebula, central star lists; not in VSX. V886 Her: VSX type BE, 10.0 to 11.5 photographic; HASH post-AGB star; post-AGB catalogues."},
+  {"where": "SIMBAD by position", "result": "UVQS J1847: type 'hot subdwarf candidate'. PPA J1809-3233: the nebula only. V886 Her: 92 references. Hen 2-70: not checked."},
+  {"where": "HASH (VizieR V/163), 20 arcmin around UVQS J1847", "result": "nothing", "control": "EGB 6 found"},
+  {"where": "Gaia DR4 vari_classifier_result", "result": "Hen 2-70: LPV (0.89). UVQS J1847 and PPA J1809-3233: listed without a class. V886 Her: not asked. The table vari_classifier_feature did not answer."},
+  {"where": "TNS discoveries 2000 to 2026 (stored yearly lists, 209,408 positions)", "result": "nearest reports: Hen 2-70 59 arcmin, UVQS J1847 22 arcmin, PPA J1809-3233 17 arcmin, V886 Her 19 arcmin", "control": "SN 2011fe, SN 2014J, SN 2023ixf, AT 2024oth and one entry of 2025 found within 1 arcsec"},
+  {"where": "NASA ADS full text", "result": "UVQS J184722.00-412632.5: 0. PPA J1809-3233: none on a trend. Hen 2-70: the name cannot be searched; its number G293.6+01.2 gives only catalogues and atlases of nebulae. V886 Her (as IRAS 18062+2410): 48 papers, none with a plate light curve by title.", "control": "control query answered"},
+  {"where": "arXiv by name", "result": "Hen 2-70: 0 in abstracts. V886 Her, HDE 341617, IRAS 18062+2410: astro-ph/0604089, astro-ph/0402071, astro-ph/0103257, 0807.3684, 1011.0685 (glowing gas mass tripled in 8 years), 1411.6955 (Brackett gamma 5 times stronger in 14 years), 1703.06005, 2007.02241; no abstract mentions a plate light curve."}
+ ],
+ "read": [
+  "arXiv:2302.08008: lists the star of Hen 2-70 as variable, velocity 64.6 km/s from Gaia DR3; no fading",
+  "arXiv:2502.18651 (abstract): eleven central stars that vary over months to years",
+  "2026asi..confP..44D, Dutta, 'Century-long light curves of post-AGB stars from archival photographic plates' (abstract book of the Astronomical Society of India, 2026): 226 stars, DASCH and APPLAUSE, 20 with trends, 13 significant; names no star",
+  "arXiv:2612.05717 (introduction): quotes V886 Her as changed from A5 to early B with declining brightness, explained by heating at constant luminosity (Arkhipova et al. 1999, 2007)",
+  "Astronomy Letters 22, 470 (1996, abstract): V886 Her (HDE 341617) almost 1.5 mag brighter on Moscow sky patrol plates of the first half of the century; type B5 against A5 in the HD extension",
+  "arXiv:1410.3258: three other hot post-AGB stars that faded over a century",
+  "arXiv:1305.0583 and 2405.11087 (abstracts): EGB 6 (2.2 million per cm3) and Abell 57 (16 million per cm3, 4.5 au)",
+  "arXiv:1602.06255 (UVQS), arXiv:2606.21420 (Gaia-HELIX): abstracts and VizieR tables"
+ ],
+ "not_read": ["Astronomy Letters 22, 470 (1996), 25, 25 (1999) and 33, 604 (2007) on V886 Her: abstracts, tables on VizieR and later citations only"]
+}

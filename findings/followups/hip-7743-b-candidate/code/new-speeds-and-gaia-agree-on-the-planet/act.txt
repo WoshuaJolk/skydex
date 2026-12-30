@@ -1,0 +1,29 @@
+star speed about 37.3 km/s
+2004.62 rv  -11.8 snr 33  S 0.493  Ha 0.5476 width 7.615 depth 0.676
+2004.79 rv   -8.4 snr 28  S 0.547  Ha 0.5485 width 7.741 depth 0.682
+2004.80 rv   -7.9 snr 37  S 0.584  Ha 0.5507 width 7.620 depth 0.679
+2012.81 rv    1.6 snr 45  S 0.478  Ha 0.5426 width 7.555 depth 0.676
+2012.84 rv   14.5 snr 52  S 0.519  Ha 0.5451 width 7.614 depth 0.678
+2013.72 rv  -22.6 snr 31  S 0.578  Ha 0.5485 width 7.626 depth 0.672
+2016.65 rv   15.1 snr 33  S 0.458  Ha 0.5453 width 7.597 depth 0.683
+2018.43 rv  -23.2 snr 55  S 0.570  Ha 0.5468 width 7.687 depth 0.673
+2019.47 rv  -20.7 snr 31  S 0.504  Ha 0.5448 width 7.634 depth 0.678
+2019.68 rv  -16.7 snr 16  S 0.523  Ha 0.5371 width 7.565 depth 0.668
+2020.85 rv   13.8 snr 29  S 0.505  Ha 0.5420 width 7.586 depth 0.683
+2020.95 rv   21.3 snr 47  S 0.481  Ha 0.5438 width 7.670 depth 0.674
+2020.99 rv   19.6 snr 43  S 0.468  Ha 0.5455 width 7.687 depth 0.675
+2021.80 rv   15.7 snr 33  S 0.479  Ha 0.5514 width 7.667 depth 0.676
+2021.80 rv   17.0 snr 28  S 0.484  Ha 0.5586 width 7.685 depth 0.678
+2021.83 rv   14.2 snr 12  S 0.459  Ha 0.5593 width 7.573 depth 0.667
+2022.80 rv  -38.5 snr 21  S 0.490  Ha 0.5450 width 7.842 depth 0.669
+2022.82 rv  -34.2 snr 22  S 0.386  Ha 0.5480 width 7.607 depth 0.672
+2024.67 rv    1.0 snr 31  S 0.444  Ha 0.5393 width 7.584 depth 0.680
+2024.75 rv    5.6 snr 20  S 0.366  Ha 0.5391 width 7.463 depth 0.687
+2025.69 rv   30.4 snr 20  S 0.479  Ha 0.5478 width 7.667 depth 0.673
+2025.72 rv   14.2 snr 18  S 0.498  Ha 0.5493 width 7.732 depth 0.675
+S Spearman r -0.13 p 0.61 (all), -0.12 p 0.71 (after 2015)
+Halpha Spearman r 0.06 p 0.79 (all), 0.19 p 0.53 (after 2015)
+width Spearman r 0.07 p 0.79 (all), 0.10 p 0.73 (after 2015)
+depth Spearman r 0.19 p 0.43 (all), 0.17 p 0.58 (after 2015)
+colour slope r -0.18 p 0.43
+blue against red speeds, slope 1.04 after 2015

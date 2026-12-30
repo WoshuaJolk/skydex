@@ -1,0 +1,41 @@
+plate_label,plate_id,audit_tier,ast_num,ast_name,mv,trail_len_px,dt_roe_min,dt_stsci_min,snr_peak_2d,snr_roe0,max_15null,edge_t_start_min,edge_t_end_min,edge_mid_min,edge_dur_min,edge_pk_1d_sig,dss2_red_blink_med_sig,veto_status
+OR16650,A1TR,flagship_4,1236,Thais,15.3,32.4,-70.0,-73.55,85.9,0.9,1.8,-104,-38,-71.0,68,15.8,,multi_asteroid_confirmed
+OR16650,A1TR,flagship_4,2332,Kalm,16.0,18.9,-69.0,-72.55,58.5,2.4,2.9,-104,-34,-69.0,72,21.0,,multi_asteroid_confirmed
+OR16650,A1TR,flagship_4,1861,Komensky,16.6,11.8,-70.5,-74.05,56.6,1.5,1.7,,,,,,,multi_asteroid_confirmed
+OR16650,A1TR,flagship_4,2797,Teucer,16.7,13.0,-69.5,-73.05,54.8,0.4,0.7,,,,,,,multi_asteroid_confirmed
+OR16650,A1TR,flagship_4,10711,Pskov,17.0,17.5,-68.5,-72.05,23.6,0.3,2.0,,,,,,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,27,Euterpe,12.0,49.9,58.0,54.22,160.3,65.6,0.4,-4,124,60.0,130,25.9,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,772,Tanete,13.5,60.3,56.0,52.22,152.0,60.9,1.2,0,120,60.0,122,18.7,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,834,Burnhamia,14.3,61.9,63.0,59.22,78.6,33.9,1.5,0,122,61.0,124,13.5,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,1449,Virtanen,15.6,100.3,62.0,58.22,16.8,7.6,1.4,,,,,,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,1054,Forsytia,16.3,34.7,56.5,52.72,26.5,8.5,1.6,,,,,,,multi_asteroid_confirmed
+I12671,A43G,flagship_4,1855,Korolev,16.8,80.3,57.0,53.22,10.8,4.0,1.5,,,,,,,multi_asteroid_confirmed
+I14415,A43M,flagship_4,888,Parysatis,14.6,24.2,14.5,11.27,35.7,30.9,1.9,-32,68,18.0,102,21.5,,multi_asteroid_confirmed
+I14415,A43M,flagship_4,633,Zelima,14.8,20.0,19.0,15.77,66.6,56.8,1.2,-32,68,18.0,102,18.0,,multi_asteroid_confirmed
+I14415,A43M,flagship_4,3736,Rokoske,15.7,21.6,19.5,16.27,42.4,35.7,1.4,-30,66,18.0,98,15.5,,multi_asteroid_confirmed
+I14415,A43M,flagship_4,4873,Fukaya,16.8,21.2,20.0,16.77,16.1,13.4,1.2,,,,,,,multi_asteroid_confirmed
+J4461,006Q,flagship_4,732,Tjilaki,14.6,10.3,55.5,57.17,10.0,0.2,3.6,16,96,56.0,82,31.2,-0.3,blink_vetoed_moving_asteroid
+J4461,006Q,flagship_4,22985,1999 VY48,17.6,4.7,65.5,67.17,17.1,-2.9,1.9,40,96,68.0,58,11.8,+0.9,blink_vetoed_moving_asteroid
+OR14413,A054,extended_6,143,Adria,13.1,34.9,22.0,19.1,67.6,45.6,0.8,,,,,,,multi_asteroid_confirmed
+OR14413,A054,extended_6,642,Clara,15.3,28.5,19.0,16.1,51.9,34.5,1.2,,,,,,,multi_asteroid_confirmed
+OR14413,A054,extended_6,1929,Kollaa,16.3,38.0,21.5,18.6,10.7,6.8,2.7,,,,,,,multi_asteroid_confirmed
+OR14413,A054,extended_6,25620,Jayaprakash,16.3,37.7,23.5,20.6,11.5,6.8,2.9,,,,,,,multi_asteroid_confirmed
+I16270,A2S9,extended_6,278,Paulina,13.6,49.8,-59.5,-63.2,81.0,14.5,1.3,,,,,,,multi_asteroid_confirmed
+I16270,A2S9,extended_6,941,Murray,14.5,50.1,-58.0,-61.7,75.9,13.8,1.7,,,,,,,multi_asteroid_confirmed
+I16270,A2S9,extended_6,22078,2000 AF149,16.3,60.6,-61.5,-65.2,13.5,2.9,1.1,,,,,,,multi_asteroid_confirmed
+OR16762,A2AU,extended_6,928,Hildrun,15.5,38.5,17.5,13.9,84.2,63.8,1.1,,,,,,,multi_asteroid_confirmed
+OR16762,A2AU,extended_6,1090,Sumida,16.6,54.0,21.5,17.9,61.4,46.2,1.6,,,,,,,multi_asteroid_confirmed
+OR16762,A2AU,extended_6,18769,1999 JS24,16.9,38.9,19.0,15.4,44.1,32.8,2.5,,,,,,,multi_asteroid_confirmed
+OR16762,A2AU,extended_6,45279,2000 AS15,16.9,33.2,16.5,12.9,56.7,44.6,1.3,,,,,,,multi_asteroid_confirmed
+OR17036,A2EL,extended_6,927,Ratisbona,14.2,34.0,47.0,43.5,61.1,29.3,1.4,,,,,,,multi_asteroid_confirmed
+OR17036,A2EL,extended_6,3281,Maupertuis,15.8,38.6,46.0,42.5,12.4,5.6,2.0,,,,,,,multi_asteroid_confirmed
+OR17036,A2EL,extended_6,1224,Fantasia,15.9,37.6,47.5,44.0,9.3,3.7,1.9,,,,,,,multi_asteroid_confirmed
+I11500,A46P,extended_6,1614,Goldschmidt,15.4,44.5,39.0,39.47,14.8,7.8,1.0,,,,,,,multi_asteroid_confirmed
+I11500,A46P,extended_6,4833,Meges,16.0,33.9,38.0,38.47,39.7,21.8,1.1,,,,,,,multi_asteroid_confirmed
+I11500,A46P,extended_6,14465,1993 NB,16.3,58.1,37.0,37.47,16.1,10.4,0.7,,,,,,,multi_asteroid_confirmed
+I11500,A46P,extended_6,24859,1996 BP11,17.1,50.3,35.5,35.97,9.0,6.0,1.1,,,,,,,multi_asteroid_confirmed
+I11500,A46P,extended_6,14562,1997 YQ19,17.5,48.5,34.5,34.97,7.6,5.1,2.0,,,,,,,multi_asteroid_confirmed
+I12247,A42K,extended_6,217,Eudora,13.2,28.5,55.0,55.83,115.6,37.3,2.1,,,,,,,multi_asteroid_confirmed
+I12247,A42K,extended_6,953,Painleva,14.4,24.2,54.5,55.33,141.7,41.3,0.7,,,,,,,multi_asteroid_confirmed
+I12247,A42K,extended_6,3321,Dasha,16.1,26.2,55.5,56.33,39.4,11.9,1.5,,,,,,,multi_asteroid_confirmed
+I12247,A42K,extended_6,11269,Knyr,16.8,37.2,55.0,55.83,19.7,4.7,1.1,,,,,,,multi_asteroid_confirmed

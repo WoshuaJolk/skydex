@@ -1,0 +1,16 @@
+shape [0.901 0.845 0.743 0.638 0.56  0.53  0.563 0.646 0.752 0.851 0.902]
+g points 88 one shift: 35.7 s, cost 76.4 | 4 shifts: cost 55.4, chi2/n 1.00, depth power 0.726 width 1.036
+   group 0: days -23 to 499, points in the eclipse 4: shift 49.3 +- 5.2 s
+   group 1: days 524 to 880, points in the eclipse 2: shift 31.7 +- 7.0 s
+   group 2: days 903 to 1327, points in the eclipse 5: shift 21.1 +- 5.9 s
+   group 3: days 1360 to 1849, points in the eclipse 5: shift 11.6 +- 7.1 s
+bp points 86 one shift: 34.1 s, cost 179.3 | 4 shifts: cost 136.6, chi2/n 1.77, depth power 0.726 width 1.045
+   group 0: days -23 to 499, points in the eclipse 4: shift 56.2 +- 5.4 s
+   group 1: days 524 to 880, points in the eclipse 1: shift 19.8 +- 7.2 s
+   group 2: days 903 to 1327, points in the eclipse 4: shift 20.4 +- 5.9 s
+   group 3: days 1360 to 1849, points in the eclipse 4: shift 13.6 +- 11.8 s
+rp points 84 one shift: 32.1 s, cost 1112.1 | 4 shifts: cost 1054.1, chi2/n 14.05, depth power 0.773 width 1.015
+   group 0: days -23 to 499, points in the eclipse 4: shift 51.6 +- 18.5 s
+   group 1: days 524 to 880, points in the eclipse 1: shift 60.8 +- 25.0 s
+   group 2: days 903 to 1327, points in the eclipse 3: shift 12.7 +- 16.7 s
+   group 3: days 1360 to 1849, points in the eclipse 4: shift 3.7 +- 15.4 s

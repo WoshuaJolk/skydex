@@ -1,0 +1,7 @@
+{
+ "earth_bmjd": 61374.688215649265,
+ "spacecraft_bmjd": 61374.68820905405,
+ "alternating_s": -0.06963897192595493,
+ "equal_s": -0.034819485962977466,
+ "note": "epochs.csv uses the original near-Earth barycentric hours relative to earth_bmjd. For held.csv subtract spacecraft_bmjd from bmjd, multiply by 24 and add the matching adjustment in seconds divided by 3600 to the trial period in hours. The offset is the first-order correction for the difference in light travel time between visits."
+}

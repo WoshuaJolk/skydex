@@ -1,7 +1,7 @@
 ---
 id: dso0286-very-distant-tno-2014-2015
 name: DSO0286
-short_description: 'One of the more distant bodies known: 75.5 au from the Sun, 2.5 times as far as Neptune; full orbit still open'
+short_description: "Object 75.5 au from the Sun, 210-460 km wide; full orbit not yet known"
 claim: 'Candidate very distant trans-Neptunian object DSO0286: distance 75.5 au, i 15.1°; a 57 to 69 au, e 0.33 to 0.52, H_V about 5.8 (roughly 210-460 km), measured in 11 single archival exposures on 6 nights, 2014-04-24 to 2015-04-26 (1.0 year, two seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:31:39.810_0000CSDp), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -87,11 +87,9 @@ reported_to: MPC, submission 2026-12-26T11:31:39.810_0000CSDp by F. Liao; not ye
 ---
 
 ## Plain-language summary
-When these images were taken, this object was 75.5 au from the Sun, about two and a half times as far as Neptune. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). Sunlight takes more than ten hours to get there. Few bodies have been seen that far out: in the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, 39 of 4,681 are farther than 75 au today.
+An object beyond Neptune, probably 210 to 460 km across, that was 75.5 au from the Sun when it was imaged in 2014 and 2015. Only 39 known objects are farther than 75 au today. Its orbit is tilted 15°. We followed it for one year, too short to fix the rest: the average distance is 57 to 69 au, with a best fit near 59 au.
 
-To be visible at such a distance it has to be fairly big, probably 210 to 460 km across.
-
-What we know well is how far away it is and that its orbit is tilted 15 degrees from the plane of the planets. What we do not know yet is the full shape of the orbit, because it was followed for only one year out of a lap of several centuries. The best fit is an oval with an average distance of about 59 au (the data allow 57 to 69), which would mean that we see it near its far end. The orbit drawn here is that best fit, not a final answer.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 The farther a body is, the slower it seems to move. This one crept along at 1.8 arcsec per hour, about 40 percent slower than ordinary Kuiper belt objects in the same images.
@@ -106,3 +104,4 @@ The first orbit led to it in shallower images a week earlier, and it was found a
 Each single image is faint (5 to 10 times the noise), and the arc is one year. Images from any later year deep enough to reach magnitude 24.3 would settle the orbit. The size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:31:39.810_0000CSDp); no designation yet. The orbit drawn in the viewer is one of the orbits that fit, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

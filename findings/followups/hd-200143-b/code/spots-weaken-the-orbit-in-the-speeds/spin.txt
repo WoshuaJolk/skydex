@@ -1,0 +1,12 @@
+sector 1 SAP_FLUX: period 16.00 d, power 0.58, light range 1.50%
+sector 1 PDCSAP_FLUX: period 8.47 d, power 0.77, light range 0.54%
+sector 27 SAP_FLUX: period 16.00 d, power 0.55, light range 1.85%
+sector 27 PDCSAP_FLUX: period 16.00 d, power 0.55, light range 1.93%
+sector 28 SAP_FLUX: period 8.82 d, power 0.77, light range 1.38%
+sector 28 PDCSAP_FLUX: period 8.86 d, power 0.80, light range 1.40%
+sector 68 SAP_FLUX: period 16.00 d, power 0.56, light range 1.08%
+sector 68 PDCSAP_FLUX: period 8.29 d, power 0.66, light range 0.94%
+sector 95 SAP_FLUX: period 7.61 d, power 0.59, light range 1.15%
+speeds May-Aug 2004: 12 points, period 13.65 d, power 0.75, scatter 14.3 m/s
+speeds September 2004: 10 points, period 9.54 d, power 0.60, scatter 16.8 m/s
+speeds all 2004-05: 26 points, period 7.15 d, power 0.47, scatter 15.2 m/s

@@ -1,0 +1,111 @@
+{
+  "packet": {
+    "configuration": [
+      "PERTURBERS=7fe",
+      "OUTLIER_REJECTION_LIMIT=3"
+    ],
+    "argv": [
+      "fo64.exe",
+      "Find_Orb_input_review_only.psv",
+      "-c",
+      "-V",
+      "-h7",
+      "-tEjd2460646.863199941",
+      "-oD31n120",
+      "-vjd2460646.863199941,11.219859916045994,14.695879704614576,6.230026367494597,-0.0035193236835788433,0.0017467465273357098,0.00098388240268658519,eq",
+      "-y8",
+      "-D<environ.dat>",
+      "-x<working_directory>/",
+      "-Fcomputed.txt",
+      "EPHEM_STEPS=0",
+      "JPL_FILENAME=<DE440_file>"
+    ]
+  },
+  "native3": {
+    "configuration": [
+      "PERTURBERS=7fe",
+      "OUTLIER_REJECTION_LIMIT=3"
+    ],
+    "argv": [
+      "fo64.exe",
+      "Find_Orb_input_review_only.psv",
+      "-c",
+      "-V",
+      "-h7",
+      "-tEjd2460646.863199941",
+      "-oD31n120",
+      "-vjd2460646.863199941,11.219890405378983,14.695914854547516,6.2300403703125271,-0.0035191760293561891,0.0017467787341294443,0.00098453470790930931,eq",
+      "-y8",
+      "-D<environ.dat>",
+      "-x<working_directory>/",
+      "-Fcomputed.txt",
+      "EPHEM_STEPS=0",
+      "JPL_FILENAME=<DE440_file>"
+    ]
+  },
+  "fromCerati": {
+    "configuration": [
+      "PERTURBERS=7fe",
+      "OUTLIER_REJECTION_LIMIT=3"
+    ],
+    "argv": [
+      "fo64.exe",
+      "Find_Orb_input_review_only.psv",
+      "-c",
+      "-V",
+      "-h7",
+      "-tEjd2460646.863199941",
+      "-oD31n120",
+      "-vjd2460646.863199941,11.2198530487473,14.695876864033533,6.2300256531129481,-0.0035193094078426806,0.0017467573103521015,0.0009839164792112636,eq",
+      "-y8",
+      "-D<environ.dat>",
+      "-x<working_directory>/",
+      "-Fcomputed.txt",
+      "EPHEM_STEPS=0",
+      "JPL_FILENAME=<DE440_file>"
+    ]
+  },
+  "check": {
+    "configuration": [
+      "PERTURBERS=7fe",
+      "OUTLIER_REJECTION_LIMIT=3"
+    ],
+    "argv": [
+      "fo64.exe",
+      "Find_Orb_input_review_only.psv",
+      "-c",
+      "-V",
+      "-h7",
+      "-tEjd2460646.863199941",
+      "-oD31n120",
+      "-vjd2460646.863199941,11.219852978129,14.695876072934,6.2300250302759999,-0.0035193139695240002,0.0017467594978550001,0.00098389661236600008,eq",
+      "-y4",
+      "-D<environ.dat>",
+      "-x<working_directory>/",
+      "-Fcomputed.txt",
+      "EPHEM_STEPS=0",
+      "JPL_FILENAME=<DE440_file>"
+    ]
+  },
+  "unseeded3": {
+    "configuration": [
+      "PERTURBERS=7fe",
+      "OUTLIER_REJECTION_LIMIT=3"
+    ],
+    "argv": [
+      "fo64.exe",
+      "Find_Orb_input_review_only.psv",
+      "-c",
+      "-V",
+      "-h7",
+      "-tEjd2460646.863199941",
+      "-oD31n120",
+      "-y8",
+      "-D<environ.dat>",
+      "-x<working_directory>/",
+      "-Fcomputed.txt",
+      "EPHEM_STEPS=0",
+      "JPL_FILENAME=<DE440_file>"
+    ]
+  }
+}

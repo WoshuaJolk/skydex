@@ -1,0 +1,13 @@
+== VLT, three nights effective points 218
+one line, no motion: chi2 1594 [343. 269. 982.]
+one line, moving: chi2 1322, K 15.3 [238. 222. 863.]
+two lines, opposite: chi2 355 [118. 119. 118.] | K_A 50.5±1.8 K_B 61.8±5.1 sum 112.3; mean speeds A -110.8±1.8 B -43.9±3.0; clock shift -0.052±0.011
+   depths 0.085 0.050 widths 82 128 wide 0.057 346
+   8 Oct 2024 two free lines: -90±4 and -62±4, chi2 107 depths [0.077 0.065] widths [130.  68.]
+   19 Oct 2025 two free lines: -85±4 and -80±2, chi2 98 depths [0.066 0.092] widths [182.  81.]
+   27 Oct 2025 two free lines: -154±3 and -52±5, chi2 90 depths [0.046 0.067] widths [ 66. 189.]
+== SOAR, two nights effective points 171
+one line, no motion: chi2 638 [317. 320.]
+one line, moving: chi2 516, K 22.5 [255. 261.]
+two lines, opposite: chi2 442 [200. 242.] | K_A 71.3±7.6 K_B 27.8±16.8 sum 99.1; mean speeds A -64.3±3.6 B -28.3±4.2; clock shift -0.021±0.091
+   depths 0.066 0.066 widths 69 99 wide 0.062 250

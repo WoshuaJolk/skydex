@@ -1,0 +1,9 @@
+sample,rule frozen beforehand,result,passed
+APOGEE (1419 orbits),"S1: law sorts round from eccentric orbits better than every rival","AUC 0.803; power of R 0.802 (a tie), fixed a/R 0.769, fixed period 0.790, Bashi+ 2023 lower for dwarfs",yes
+APOGEE,"S2: median ratio 0.85 to 1.15 and least scatter","median 1.09 to 1.10; the power of R scatters less",no
+SB9 (474 orbits),S1,"AUC 0.648; power of R 0.651, fixed a/R 0.649",no
+SB9,S2,"median 0.95 to 0.98, least scatter",yes
+"Gaia astrometric orbits, first try","S4: median ratio 0.85 to 1.15 and lowest rms","no usable group: false long-period orbits dominate",not testable
+"Gaia astrometric giants, 40 to 1000 days (second look)",S4,"median 1.08 and lowest rms, but rms 0.22 dex: three of seven groups show no step",no verdict
+"Gaia eclipsing binaries (782, second look)",S4,"lowest rms (0.17 dex) and highest AUC, but median ratio 0.70",no
+"Gaia velocity orbits of 7460 stars left out of training","S5: median ratio 0.85 to 1.15 and lowest rms","median 1.06, rms 0.042 dex; next best 0.080",yes

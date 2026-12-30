@@ -1,0 +1,7 @@
+TIC 141160020.01   entry 12.94412 ExoFOP 12.93742, off by 22.1 h around 1 Jan 2027
+TIC 148835042.01   entry 2.45579 ExoFOP 2.45823, off by 1.0 h around 1 Jan 2027
+TIC 15853568.01    entry 3.80338 ExoFOP 3.80553, off by 25.8 h around 1 Jan 2027
+TIC 241175657.01   entry 5.00171 ExoFOP 5.00508, off by 41.3 h around 1 Jan 2027
+TIC 331459722.01   entry 7.77137 ExoFOP 7.78219, off by 89.3 h around 1 Jan 2027
+TIC 464308305.01   entry 13.90739 ExoFOP 13.90012, off by 34.3 h around 1 Jan 2027
+TOI-7070.01        entry 4.42963 ExoFOP 4.45638, off by 17.5 h around 1 Jan 2027

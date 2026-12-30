@@ -1,0 +1,7 @@
+sisters 33
+blue 4000-4600       target 44.9 | sisters: measured - Gaia -0.6, scatter 5.4, share beyond 20 km/s 0.06 | corrected target 45.4 +- 5.4
+4600-5700            target 47.2 | sisters: measured - Gaia 0.0, scatter 2.3, share beyond 20 km/s 0.03 | corrected target 47.1 +- 2.3
+5000-5400            target 47.0 | sisters: measured - Gaia -0.2, scatter 3.0, share beyond 20 km/s 0.03 | corrected target 47.3 +- 3.0
+red 6100-6800        target 48.7 | sisters: measured - Gaia 0.1, scatter 8.9, share beyond 20 km/s 0.03 | corrected target 48.6 +- 8.9
+calcium 8400-8800    target 45.8 | sisters: measured - Gaia 0.1, scatter 5.1, share beyond 20 km/s 0.03 | corrected target 45.8 +- 5.1
+blue + green         target 46.8 | sisters: measured - Gaia 0.2, scatter 2.2, share beyond 20 km/s 0.03 | corrected target 46.6 +- 2.2

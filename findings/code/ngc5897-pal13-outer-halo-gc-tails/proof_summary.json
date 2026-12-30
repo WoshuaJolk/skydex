@@ -1,0 +1,83 @@
+{
+  "slug": "ngc5897-pal13-outer-halo-gc-tails",
+  "global_37gc_null_500x": {
+    "tube_1p5_std": {
+      "obs": 11,
+      "null_mean": 1.91,
+      "null_std": 1.36,
+      "k_ge_obs": 0,
+      "p_global": 0.002,
+      "z_sigma": 6.7
+    },
+    "tube_1p5_gold": {
+      "obs": 3,
+      "null_mean": 0.238,
+      "null_std": 0.475,
+      "k_ge_obs": 0,
+      "p_global": 0.002,
+      "z_sigma": 5.8
+    },
+    "tube_2p5_std": {
+      "obs": 16,
+      "null_mean": 3.41,
+      "null_std": 1.83,
+      "k_ge_obs": 0,
+      "p_global": 0.002,
+      "z_sigma": 6.9
+    }
+  },
+  "ngc5897": {
+    "n_6d_rvs": 3,
+    "n_withheld_5d": 3,
+    "bilateral_span_deg": 20.1,
+    "rot_null_6d_250x": {
+      "k": 1,
+      "n_rot": 250,
+      "lam_pois": 0.004,
+      "lam_laplace": 0.005976,
+      "p": 0.004
+    },
+    "rot_null_5d_250x": {
+      "k": 1,
+      "n_rot": 250,
+      "lam_pois": 0.316,
+      "p": 0.008
+    },
+    "dbic_6d_pois": 32.63,
+    "dbic_6d_laplace": 30.22,
+    "dbic_rv_only": 16.02,
+    "dbic_5d_pois": 7.04,
+    "dbic_joint": 39.67,
+    "dbic_joint_laplace": 37.26,
+    "rejected_rrab_id": 4131311621635786752
+  },
+  "palomar13": {
+    "n_new_outer_anchors": 2,
+    "n_shipp2020_recoveries": 3,
+    "bilateral_span_deg": 26.0,
+    "new_trailing_rrab_id": 2654128749129869440,
+    "new_trailing_rrab_rot_k": 0,
+    "new_trailing_rrab_rot_n": 250,
+    "new_trailing_rrab_rot_p": 0.004,
+    "new_trailing_rrab_2dll_laplace": 9.06,
+    "new_trailing_rrab_daic_laplace": 7.06,
+    "new_trailing_rrab_2dll_jeffreys": 10.44,
+    "new_trailing_rrab_daic_jeffreys": 8.44,
+    "new_leading_6d_id": 2827193494250683136,
+    "new_leading_6d_rot_k_std": 2,
+    "new_leading_6d_rot_n": 250,
+    "new_leading_6d_rot_p_std": 0.012,
+    "new_only_joint_lam_std": 0.011984,
+    "new_only_joint_dbic_std": 15.80
+  },
+  "field_halo_nulls": {
+    "search_a_ump_precession_p": 0.538,
+    "search_a_vmp_precession_p": 0.653,
+    "apchem_200x_null_p": 0.214,
+    "ngc5694_tier_b_dbic": 4.95
+  },
+  "sha256": {
+    "ngc5897_bilateral_members.csv": "7b644eb1ced559412ea6700dcb904a52bac3a7c2d66b769383ca15758e08da3e",
+    "pal13_outer_anchors.csv": "e9f62a69b3d86798561ed9345dd4e43417d4509a89da97480d2712696517bbe5"
+  }
+}

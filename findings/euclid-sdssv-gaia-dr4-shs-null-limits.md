@@ -21,7 +21,7 @@ moving: false
 hunt: semi-relativistic-hvs
 discoverer: "Joshua Wolk (@woshuajolk)"
 discovered_date: "2026-12-15"
-viewer: figure
+viewer: data-plot
 coords: null
 identifiers:
   - "SDSS-V Field 104691 MJD 60491"
@@ -46,6 +46,8 @@ summary_rows:
 reproduce:
   command: "Run 10_euclid_dr1_sweep.py through 40_calibrate_and_plot.py (injection grids, outlier audits, and limits in results.json)"
   files:
+    - path: findings/code/euclid-sdssv-gaia-dr4-shs-null-limits/euclid_recovery.csv
+      label: The numbers in the chart
     - path: findings/code/euclid-sdssv-gaia-dr4-shs-null-limits/results.json
       label: Machine-readable Euclid DR1, SDSS-V DR20, and Gaia DR4 RVS metrics, injection grids, and vetted outlier audits
   repo: null
@@ -72,6 +74,29 @@ known_check:
     Zero genuine semi-relativistic hypervelocity stars found across the three archives; first live
     injection-calibrated Euclid DR1-Foundation NISP grism upper limit established as of 2026-12-15.
 reported_to: "not yet"
+viewer_data:
+  plot:
+    made_from: {"file": "findings/code/euclid-sdssv-gaia-dr4-shs-null-limits/euclid_recovery.csv", "x": "h_mag", "line": ["v3000", "v10000", "v30000", "v70000"]}
+    mode: "scatter"
+    x_label: "Brightness of the test star (Euclid H magnitude, fainter to the right)"
+    y_label: "Test stars recovered (%)"
+    series:
+      - label: "3,000 km/s"
+        style: line
+        points:
+          [[16.5, 95], [17, 100], [18.5, 100], [19, 80], [19.5, 15], [20, 0], [20.5, 0]]
+      - label: "10,000 km/s"
+        style: line
+        points:
+          [[16.5, 95], [17, 100], [18.5, 100], [19, 90], [19.5, 30], [20, 0], [20.5, 0]]
+      - label: "30,000 km/s"
+        style: line
+        points:
+          [[16.5, 95], [17, 100], [18.5, 100], [19, 85], [19.5, 5], [20, 0], [20.5, 0]]
+      - label: "70,000 km/s"
+        style: line
+        points:
+          [[16.5, 95], [17, 100], [18.5, 100], [19, 90], [19.5, 30], [20, 5], [20.5, 0]]
 ---
 
 ## Evidence
@@ -124,3 +149,4 @@ reported_to: "not yet"
 ## Corrections
 
 - 2026-12-15: First posted.
+- 2026-12-28: Added an interactive chart of the Euclid injection recovery (720 injections), taken from `results.json`. No result changed.

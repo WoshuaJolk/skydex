@@ -1,0 +1,64 @@
+{
+  "slug": "sutlej-twin-branch-6d-rvs-rrlyrae",
+  "stream": "Sutlej",
+  "n_rvs_total": 7,
+  "n_rvs_branch1": 4,
+  "n_rvs_branch2": 3,
+  "n_rgb_strict_non_ccats": 18,
+  "n_rrlyrae_total": 17,
+  "n_rrlyrae_strict_non_tuc3": 13,
+  "sigma_int_vgsr_kms": 8.0,
+  "weighted_mean_vgsr_kms": -157.4,
+  "weighted_err_vgsr_kms": 4.2,
+  "branch1_med_vgsr_kms": -156.3,
+  "branch2_med_vgsr_kms": -156.8,
+  "tuc3_core_vgsr_kms": -199.6,
+  "tuc3_tail_vgsr_kms": -207.2,
+  "rrl_shared_slope_kpc_per_deg": 0.674,
+  "rrl_b1_minus_b2_offset_kpc": 2.25,
+  "rrl_rms_kpc": 0.91,
+  "rrl_non_tuc3_slope_kpc_per_deg": 0.539,
+  "rrl_non_tuc3_b1_minus_b2_kpc": 1.57,
+  "rrl_non_tuc3_rms_kpc": 0.89,
+  "dbic_rvs_7_vs_halo": 39.37,
+  "dbic_rvs_5_cleanest_vs_halo": 30.22,
+  "dbic_rvs_vs_tuc3_core": 42.33,
+  "dbic_rvs_vs_tuc3_tail": 58.12,
+  "dbic_rrl_17_dist_vs_halo": 34.25,
+  "dbic_rrl_17_dist_feh_vs_halo": 66.93,
+  "dbic_joint_m1_vs_m2": 106.31,
+  "rgb_vel_perm_null": {
+    "n_realizations": 500,
+    "k_ge_obs": 0,
+    "p_global": 0.002
+  },
+  "rrl_velpca_null_600x": {
+    "shell_12_25": {
+      "fp": 0,
+      "n": 200,
+      "cp95_upper": 0.0183
+    },
+    "shell_25_50": {
+      "fp": 7,
+      "n": 200,
+      "cp95_upper": 0.0708,
+      "real_pass_count": 1,
+      "real_pass_id": "Sutlej"
+    },
+    "shell_50_120": {
+      "fp": 0,
+      "n": 200,
+      "cp95_upper": 0.0183
+    }
+  },
+  "gaia_dr4_forensic": {
+    "nss_hits": 0,
+    "unreliable_astrometry": 0,
+    "blended": 0,
+    "sb2_flags": 0
+  },
+  "sha256": {
+    "sutlej_6d_rvs_members.csv": "6f54d20c88dc4e6749cf99e7e7793a6a01f57c6976d0839b3e37b83c3d967181",
+    "sutlej_rrlyrae_members.csv": "bb90efd6cb4df3ace513861fea1373501d6039e381bc7f4e2e637ec1b9a67c84"
+  }
+}

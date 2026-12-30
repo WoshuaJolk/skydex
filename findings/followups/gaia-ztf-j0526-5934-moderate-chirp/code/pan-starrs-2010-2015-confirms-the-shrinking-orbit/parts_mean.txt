@@ -1,0 +1,14 @@
+## Pan-STARRS mean 49 points, mean day -622; no wave: chi2 182.1
+  clock of Gaia+ZTF, rate -6.87: chi2 at the forecast 29.7; Pan-STARRS late by -1 +- 10 s (chi2 29.7)
+  clock of Gaia+ZTF, rate 0.00: chi2 at the forecast 120.4; Pan-STARRS late by -89 +- 8 s (chi2 52.7)
+  clock of Gaia+ZTF, rate -4.00: chi2 at the forecast 44.2; Pan-STARRS late by -39 +- 9 s (chi2 31.1)
+  clock of Gaia+ZTF, rate -7.00: chi2 at the forecast 29.9; Pan-STARRS late by 1 +- 10 s (chi2 29.9)
+  clock of Gaia+ZTF, rate -8.25: chi2 at the forecast 34.6; Pan-STARRS late by 17 +- 10 s (chi2 32.5)
+  random shifts that fit as well as the forecast (rate -6.87): 1%
+  planted waves come back at 1 +- 11 s
+without Gaia: rate -6.81 +- 0.49
+without ZTF (Gaia + Pan-STARRS): rate -4.53 +- 0.72, chi2 120.3
+   rate held: 0: +10.9 -2: +3.4 -4: +0.2 -6.4: +1.7 -8.25: +6.6
+ZTF allowed to drift: rate -5.74 +- 0.64, drift -5.2 +- 2.7 s/yr
+  minimum near entry 31 Jan 2027: BJD(TDB) 2461436.503120 +- 8.9 s; +4.7 s against the entry; constant clock +127.5 s
+  minimum near entry 31 Mar 2027: BJD(TDB) 2461495.501231 +- 9.3 s; +4.9 s against the entry; constant clock +134.2 s

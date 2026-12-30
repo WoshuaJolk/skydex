@@ -1,0 +1,17 @@
+RXL0181: moves -1.5 east, +0.3 north arcsec/h; 44 known bodies within 45 arcmin
+    2015 TL427: 22.2W 7.9N arcmin away, moves +0 east, +4 north
+RXL0182: moves -1.4 east, +0.8 north arcsec/h; 48 known bodies within 45 arcmin
+    2015 TL427: 28.6E 5.0N arcmin away, moves +1 east, +4 north
+RXL0200: moves -1.5 east, +0.8 north arcsec/h; 48 known bodies within 45 arcmin
+    2015 TL427: 3.3E 7.5N arcmin away, moves +1 east, +4 north
+RXL0201: moves -1.5 east, +0.7 north arcsec/h; 44 known bodies within 45 arcmin
+RXL0204: moves -1.3 east, +1.0 north arcsec/h; 50 known bodies within 45 arcmin
+    2019 JO55: 3.5W 15.3S arcmin away, moves -3 east, +3 north
+RXL0217: moves -1.2 east, +0.3 north arcsec/h; 61 known bodies within 45 arcmin
+    2020 QB64: 33.3E 9.9S arcmin away, moves +2 east, +1 north
+RXL0224: moves -1.8 east, +1.2 north arcsec/h; 60 known bodies within 45 arcmin
+RXL0226: moves -1.0 east, +0.2 north arcsec/h; 54 known bodies within 45 arcmin
+    2020 QB64: 12.3W 6.0N arcmin away, moves +2 east, +1 north
+    2015 FY475: 6.1W 20.8S arcmin away, moves -4 east, -2 north
+    2025 VG39: 19.9E 24.6S arcmin away, moves -1 east, +0 north
+RXL0230: moves -1.3 east, +0.5 north arcsec/h; 54 known bodies within 45 arcmin

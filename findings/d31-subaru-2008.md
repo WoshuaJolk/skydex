@@ -2,13 +2,13 @@
 id: d31-subaru-2008
 discoverer: James Mifflin (@JM12344321)
 moving: true
-name: D31 in the September 2008 Subaru images of Uranus
-short_description: Three nights of Subaru imaging show a moving source distinct from D101. Its orbit remains open.
-claim: I trace D31 on three nights in September 2008 on a different detector from D101 and with different motion
-  relative to Uranus.
+name: D31, a candidate moon of Uranus
+short_description: Three possible matches in 2010 and 2024 put D31 on a 906-day orbit around Uranus.
+claim: A retrograde orbit around Uranus with a period of 905.81 days fits nine D31 positions over six nights at 0.193″
+  radial RMS. The link depends on three later matches.
 claim_type: link
 status: candidate
-kind: Unassigned moving object in the Uranus field
+kind: Uranian satellite candidate
 uat:
 - Astrometry
 - Orbit determination
@@ -16,97 +16,96 @@ uat:
 - Uranian satellites
 discovered_date: '2026-12-16'
 coords:
-  ra_deg: 352.162968248394
-  dec_deg: -4.231265659766
-  epoch_mjd: 54710.4470614924
+  ra_deg: 352.16306619074
+  dec_deg: -4.23122572502
+  epoch_mjd: 54710.44447356599
 identifiers:
 - D31
 viewer: data-plot
-viewer_data:
-  plot:
-    mode: scatter
-    x_label: East residual (arcsec)
-    y_label: North residual (arcsec)
-    series:
-    - label: Compact orbit
-      color: '#76ceff'
-      points:
-      - - -0.05555566653065432
-        - 0.03850158498048687
-      - - 0.14891279754990236
-        - -0.0682665691738779
-      - - -0.01177259015170498
-        - 0.04994892848356868
-      - - 0.021643771133581756
-        - -0.06934482884031083
-      - - -0.03724225553038614
-        - 0.04974266140852779
-      - - 0.09655736580590682
-        - -0.11457965122280717
-    - label: Passing object
-      color: '#ffbe57'
-      points:
-      - - -0.045953761441676
-        - 0.02371862841342223
-      - - 0.1554418501341407
-        - -0.07964827952480637
-      - - -0.022025450784838616
-        - 0.06416789644835481
-      - - 0.010028754201947418
-        - -0.05135388632687306
-      - - -0.03341673133381239
-        - 0.05099016666987384
-      - - 0.08798707335829242
-        - -0.12231807234445032
 summary_rows:
-- label: Dates
-  value: Sep 1, 2, 29 UT
-- label: Subaru exposures
-  value: '196'
-- label: Gap from D101
-  value: 11.8–13.2 arcmin
-- label: Identity
-  value: Unassigned
+- label: Arc
+  value: 2008–2024
+- label: Positions
+  value: 9 on 6 nights
+- label: Period
+  value: 905.81 days
+- label: Radial RMS
+  value: 0.193″
 reproduce:
-  data_inputs: Subaru Suprime-Cam W-J-VR images from the CADC Suprime-Cam Legacy Archive. Individual mosaic identifiers
-    and links appear in frames.csv. The signed maps and six correlated positions are included.
+  data_inputs: Subaru o08317, CFHT 10BD94 and Subaru o24280. Use arc.csv for the current fit. The earlier positions.csv
+    uses the same 2008 exposures.
   files:
+  - path: findings/code/d31-subaru-2008/arc.csv
+    label: Nine positions, fit weights and signed residuals in arcseconds
+  - path: findings/code/d31-subaru-2008/arc_frames.csv
+    label: 305 source frames and stack assignments
+  - path: findings/code/d31-subaru-2008/Find_Orb_input_review_only.psv
+    label: Nine-position input for orbit fitting
+  - path: findings/code/d31-subaru-2008/Find_Orb_settings.json
+    label: Find_Orb starting vectors and settings
+  - path: findings/code/d31-subaru-2008/Find_Orb_output.json
+    label: Native nine-position Find_Orb result
+  - path: findings/code/d31-subaru-2008/Find_Orb_runs.csv
+    label: Find_Orb solutions by starting state, weighting and rejection
+  - path: findings/code/d31-subaru-2008/uorb_solutions.csv
+    label: Local uorb fits with and without individual seasons
+  - path: findings/code/d31-subaru-2008/omitted_observations.csv
+    label: Prediction errors for observations excluded from each fit
+  - path: findings/code/d31-subaru-2008/examples_2008_only.csv
+    label: Satellite and flyby examples using the new 2008 measurements
+  - path: findings/code/d31-subaru-2008/energy_trials.csv
+    label: Nine-position bound and escape trials
+  - path: findings/code/d31-subaru-2008/CFHT_controls.csv
+    label: CFHT target and 410 comparison fields with selected refits
+  - path: findings/code/d31-subaru-2008/CFHT_search.csv
+    label: CFHT peak and central scores by exposure subset and search radius
+  - path: findings/code/d31-subaru-2008/December_mask.csv
+    label: December scores before and after masking foreground stars
+  - path: findings/code/d31-subaru-2008/other_nights.csv
+    label: 41 other nights tested at predicted positions
+  - path: findings/code/d31-subaru-2008/README.md
+    label: Stack times, orbit initialization, file columns and controls
+  - path: findings/code/d31-subaru-2008/verify_arc.py
+    label: Check the published arc and control counts with Python 3
   - path: findings/code/d31-subaru-2008/positions.csv
-    label: D31 positions derived from three nightly fits
+    label: Original 2008 analysis · D31 positions derived from three nightly fits
   - path: findings/code/d31-subaru-2008/covariance.csv
-    label: 12 by 12 covariance matrix, east and north in square arcseconds
+    label: Original 2008 analysis · 12 by 12 covariance matrix, east and north in square arcseconds
   - path: findings/code/d31-subaru-2008/frames.csv
-    label: 196 Subaru exposures, archive links, detectors and model predictions
+    label: Original 2008 analysis · 196 Subaru exposures, archive links, detectors and model predictions
   - path: findings/code/d31-subaru-2008/nightly.csv
-    label: Nightly motion and artificial-source checks
+    label: Original 2008 analysis · Nightly motion and artificial-source checks
   - path: findings/code/d31-subaru-2008/stacks.csv
-    label: Motion and reversed-motion contrasts
+    label: Original 2008 analysis · Motion and reversed-motion contrasts
   - path: findings/code/d31-subaru-2008/splits.csv
-    label: Alternating exposures, both directions and both signs
+    label: Original 2008 analysis · Alternating exposures, both directions and both signs
   - path: findings/code/d31-subaru-2008/held-date.csv
-    label: September 2 test using September 1 and 29
+    label: Original 2008 analysis · September 2 test using September 1 and 29
   - path: findings/code/d31-subaru-2008/orbits.csv
-    label: Five example trajectories using the 2008 data alone
+    label: Original 2008 analysis · Five example trajectories using the 2008 data alone
   - path: findings/code/d31-subaru-2008/residuals.csv
-    label: Signed offsets per trajectory and position
+    label: Original 2008 analysis · Signed offsets per trajectory and position
   - path: findings/code/d31-subaru-2008/moons.csv
-    label: Comparison with 29 nominal satellite paths
+    label: Original 2008 analysis · Comparison with 29 nominal satellite paths
   - path: findings/code/d31-subaru-2008/maps.csv
-    label: Measured Subaru response grids
+    label: Original 2008 analysis · Measured Subaru response grids
   - path: findings/code/d31-subaru-2008/controls.json
-    label: Control results, D101 comparison, weighting and omission tests
+    label: Original 2008 analysis · Control results, D101 comparison, weighting and omission tests
   - path: findings/code/d31-subaru-2008/check.py
-    label: Recalculate residuals, separations and split tests
-  command: python3 findings/code/d31-subaru-2008/check.py
+    label: Original 2008 analysis · Recalculate residuals, separations and split tests
+  command: python3 findings/code/d31-subaru-2008/verify_arc.py
 credit:
-  observed_by: D. Jewitt and R. Stevenson, Subaru Telescope, September 2008.
-  measured_by: James Mifflin (archival image analysis and astrometry).
-  found_by: James Mifflin (AI-assisted moving-source search and comparison with D101).
+  observed_by: D. Jewitt and R. Stevenson (Subaru, 2008), CFHT QSO Team (PI C. Veillet, 2010), D. Tholen and S. Sheppard
+    (Subaru, 2024).
+  measured_by: James Mifflin (AI-assisted archival search, astrometry and orbit fitting).
+  found_by: James Mifflin (D31 search and linkage).
 data:
-  survey: Subaru Suprime-Cam
-  release: CADC Suprime-Cam Legacy Archive, September 2008
-  usage_rules: Based on Subaru Telescope observations retrieved from STARS, operated by Subaru and ADC at NAOJ.
-    The CADC Suprime-Cam Legacy Archive processed the data in cooperation with Subaru and ADC/NAOJ (Gwyn 2020).
+  survey: Subaru Suprime-Cam, CFHT MegaCam and Subaru Hyper Suprime-Cam
+  release: Archival exposures from 2008, 2010 and 2024
+  usage_rules: Based on Subaru Telescope observations retrieved from STARS, operated by Subaru and ADC at NAOJ. The
+    CADC Suprime-Cam Legacy Archive processed the data in cooperation with Subaru and ADC/NAOJ (Gwyn 2020). The CFHT
+    data were obtained through CADC. The 2024 Subaru data come from program o24280. Only derived measurements and
+    observation identifiers are included in this update.
 known_check:
   date: '2026-12-20'
   sources:
@@ -114,47 +113,69 @@ known_check:
   - 29 archived satellite ephemerides
   - Nominal distant-object orbit screen
   - MPC isolated tracklets in the local comparison
-  result: I previously mentioned D31 in my u24108b comparison. No match in the three-night satellite check or the
-    main screen of 9,537 distant-object orbits. The nearest of 600 isolated-tracklet positions was about 285 arcsec
-    away.
-reported_to: D31 was discussed in my earlier Skydex Uranus report. The present analysis leaves it unassigned.
+  result: D31 is distinct from D101. The September 2008 motion did not match the 29 satellite paths or the main screen
+    of 9,537 distant-object orbits. The nearest of 600 isolated-tracklet positions was about 285 arcsec away.
+reported_to: I asked the Minor Planet Center about D31 in the earlier u24108b comparison. D101 is the match to u24108b.
 images:
   cutouts:
-  - src: "findings/assets/d31-subaru-2008/preview-stamp.webp"
-    label: "D31 in the Subaru images of 1 September 2008"
+  - src: findings/assets/d31-subaru-2008/preview-stamp.webp
+    label: D31 in the Subaru images of 1 September 2008
     crosshair: false
-  figure: "findings/assets/d31-subaru-2008/two-tracks.webp"
-  figure_caption: "Subaru · D101 above, D31 below · September 1, 2 and 29 UT"
+  figure: findings/assets/d31-subaru-2008/two-tracks.webp
+  figure_caption: Subaru · D101 above, D31 below · September 1, 2 and 29 UT
+viewer_data:
+  plot:
+    made_from: {"file": "findings/code/d31-subaru-2008/arc.csv", "x": "FO_OC_east_arcsec", "y": ["FO_OC_north_arcsec"], "by": "season"}
+    mode: "scatter"
+    x_label: "East residual (arcsec)"
+    y_label: "North residual (arcsec)"
+    series:
+      - label: "2008 Subaru"
+        style: points
+        points:
+          [[-0.258, -0.012], [-0.0539, -0.0654], [-0.214, -0.028], [-0.109, -0.115], [0.182, 0.087], [0.282, -0.05]]
+      - label: "2010 CFHT"
+        style: points
+        points:
+          [[0.172, 0.048]]
+      - label: "2024 Subaru"
+        style: points
+        points:
+          [[-0.046, 0.116], [-0.005, -0.139]]
 ---
 
 ## Plain-language summary
 
-Two faint objects move through the same Subaru images of Uranus. I previously discussed D31 as an alternative to D101 for a proposed match to a 2024 tracklet. Here I follow **D31 on its own**, using only September 2008 to measure its path.
+D31 may be a moon of Uranus. I found three possible matches in later images that put it on a 905.81-day orbit, moving in the opposite direction to the planet’s regular moons.
 
 ## Introduction
 
-In the [earlier comparison](https://skydex.org/uranus-subaru-2008-2024), D101 fit u24108b better under all 15 weighting choices. That left a separate question. Can we trace D31 from September 1 to 29 without assuming any 2024 identification?
+D31 and [D101](https://skydex.org/uranus-subaru-2008-2024) appear on different detectors in the same Subaru images. D101 is u24108b. For D31, the September 2008 measurements alone fit a flyby and a satellite orbit equally well.
 
 ## Methods
 
-I used 196 exposures from the [Suprime-Cam Legacy Archive](https://www2.cadc.hia.nrc.gc.ca/en/scla/). D101 shares 195 of them. D31 appears on CCD 2 and D101 on CCD 9. They drift in opposite directions relative to Uranus.
+I split each 2008 night into early and late exposures and measured D31’s position and motion separately in each half. I combined the six positions with two December 2024 Subaru matches and used that orbit to search 60 CFHT images from September 2010.
 
-I fitted D31's position and motion on alternating exposures and tested the result on the remaining exposures, then exchanged the sets. The six tabulated positions come from three nightly fits. Each pair shares a fitted rate, so I included the full covariance.
+The strongest CFHT peak lay 1.63″ from the prediction among 1,863 trial positions. Both halves of the night showed it. Of 410 comparison searches, one matched its strength, agreement between halves and orbit fit after shifting the comparison into the search area.
 
 ## Results
 
-| September 2008 UT | D31 exposures | Split contrasts | Median gap from D101 |
-| --- | ---: | ---: | ---: |
-| 1 | 69 | 5.08 and 6.36 | 11.79′ |
-| 2 | 68 | 8.62 and 5.74 | 11.84′ |
-| 29 | 59 | 4.93 and 5.04 | 13.20′ |
+| Dates (UT) | Camera | Exposures | Positions |
+| --- | --- | ---: | ---: |
+| 2008 Sep 1, 2, 29 | Subaru Suprime-Cam | 196 | 6 |
+| 2010 Sep 8 | CFHT MegaCam | 60 | 1 |
+| 2024 Dec 2, 3 | Subaru Hyper Suprime-Cam | 49 | 2 |
 
-Using September 1 and 29 to predict September 2, the two test stacks gave contrasts of **9.16 and 3.65** without recentering. These retrospective scores measure contrast against nearby tracks. The second figure shows D31 alongside Stephano and Trinculo in the same detector images.
+Starting near the fitted orbit, Find_Orb and my local run of Gioele Cerati’s uorb.py both give **0.193″ radial RMS** over 5,937 days. I used 0.20″ per coordinate. The best of nine trials at or above escape speed gave 66.58″ RMS on the same positions.
 
 ## Discussion
 
-A compact Uranian orbit gives 0.105″ radial RMS. An object passing Uranus gives 0.106″. Their predicted positions differ by at most 0.024″ over the 195 shared exposures. The plot shows observed minus computed offsets for both examples.
+The key question is whether all three later peaks belong to D31. Keeping either December night predicts the other within 0.28″, but leaving out both gives errors of 5.23″ and 5.45″. None of 41 other nights gave a clear detection at the predicted position.
 
-The images distinguish D31 from D101. To tell whether D31 orbits Uranus, I would look for another season where the two trajectories separate.
+An observation from another season at the predicted position and rate would test the link. The plot shows observed minus computed offsets for all nine positions.
 
-![Subaru · D31 and known satellites on CCD 2 · 23 shared exposures each night](findings/assets/d31-subaru-2008/same-ccd.webp)
+![D31, Stephano and Trinculo on Subaru CCD 2 in September 2008](findings/assets/d31-subaru-2008/same-ccd.webp)
+
+## Corrections
+
+2026-12-29 — Replaced the three shared nightly fits with six measurements from separate stacks of the same 2008 images. Added the 2010 and 2024 matches, the nine-position orbit and the prediction tests.

@@ -1,0 +1,20 @@
+FFI sector 105 aperture 3.5: 4205.4-4233.0 BTJD, 479 hourly positions tested of 655; spread 67 ppm; deepest 590 ppm at 4218.82 | the dip: 5085 ppm
+FFI sector 105 aperture 4.5: 4205.4-4233.0 BTJD, 479 hourly positions tested of 655; spread 67 ppm; deepest 540 ppm at 4218.82 | the dip: 5068 ppm
+FFI sector 105 aperture 6.0: 4205.4-4233.0 BTJD, 479 hourly positions tested of 655; spread 68 ppm; deepest 521 ppm at 4218.82 | the dip: 5055 ppm
+  background during the dip against around it: -0.3%
+SPOC sector 31: 2144.5-2169.9 BTJD, 543 hourly positions tested of 604; spread 463 ppm; deepest 2448 ppm at 2156.54
+   uncorrected 31: 2144.5-2169.9 BTJD, 543 hourly positions tested of 604; spread 84 ppm; deepest 470 ppm at 2165.33
+SPOC sector 97: 3935.9-3988.3 BTJD, 950 hourly positions tested of 1250; spread 67 ppm; deepest 673 ppm at 3967.21
+   uncorrected 97: 3935.9-3988.3 BTJD, 950 hourly positions tested of 1250; spread 54 ppm; deepest 613 ppm at 3940.96
+SPOC sector 105: 4207.2-4232.8 BTJD, 458 hourly positions tested of 607; spread 89 ppm; deepest 706 ppm at 4225.81 | the dip: 4966 ppm
+   uncorrected 105: 4207.2-4232.8 BTJD, 458 hourly positions tested of 607; spread 66 ppm; deepest 327 ppm at 4231.72 | the dip: 5207 ppm
+SPOC sector 106: 4235.5-4260.3 BTJD, 400 hourly positions tested of 591; spread 64 ppm; deepest 582 ppm at 4240.27
+   uncorrected 106: 4235.5-4260.3 BTJD, 400 hourly positions tested of 591; spread 40 ppm; deepest 231 ppm at 4240.02
+SPOC sector 107: 4264.9-4290.8 BTJD, 465 hourly positions tested of 615; spread 59 ppm; deepest 246 ppm at 4268.72
+   uncorrected 107: 4264.9-4290.8 BTJD, 465 hourly positions tested of 615; spread 45 ppm; deepest 114 ppm at 4275.09
+allowed periods, windows wider than 2 d: 99-103 104-108 109-114 116-118 144-147 149-158 160-171 173-187 189-205 208-228 231-236 246-250 260-264 274-277 288-293 297-342 347-411 416-514 520-685 693-1000
+allowed share 20-67 d: 3.4%
+allowed share 67-118 d: 49.6%
+allowed share 118-145 d: 19.8%
+allowed share 145-175 d: 82.5%
+allowed share 175-300 d: 59.6%

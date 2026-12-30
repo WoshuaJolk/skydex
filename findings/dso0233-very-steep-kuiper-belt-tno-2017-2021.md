@@ -1,7 +1,7 @@
 ---
 id: dso0233-very-steep-kuiper-belt-tno-2017-2021
 name: DSO0233
-short_description: 'One of the most steeply tilted Kuiper belt orbits known: 49° from the plane of the planets, 35 to 47 au'
+short_description: "Kuiper belt object with one of the steepest known orbits: tilt 49°, 35 to 47 au"
 claim: 'Candidate very high-inclination Kuiper belt object DSO0233: a 40.94 au, e 0.138, i 48.56°, H_V about 6.9 (roughly 120-280 km), measured in 11 single archival exposures on 8 nights, 2017-04-05 to 2021-04-19 (4.0 years, three seasons). No match to a known or posted object as of 2026-12-26. 7 CFHT and Mayall positions submitted to the MPC (2026-12-28T06:48:50.382_0000CSfG), not yet designated; the 4 Bok positions are not lodged there.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -97,11 +97,9 @@ reported_to: MPC, submission 2026-12-28T06:48:50.382_0000CSfG by F. Liao (7 of t
 ---
 
 ## Plain-language summary
-In size and distance this looks like an ordinary Kuiper belt object: probably 120 to 280 km across, on a mildly oval path between 35.3 and 46.6 au from the Sun, with a lap of 262 years. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). What sets it apart is the tilt. Its orbit is tipped 49 degrees from the plane of the planets, more than halfway to standing upright.
+A Kuiper belt object, probably 120 to 280 km across, on an orbit tilted 49°. Only five other known objects with an average distance of 36 to 50 au that never come inside 30 au are tilted more than 48°. It moves between 35.3 and 46.6 au from the Sun in about 262 years. It is 35.4 au away now and will be closest around 2035.
 
-Few known Kuiper belt orbits are steeper. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, only five others with an average distance of 36 to 50 au are tilted by more than 48 degrees.
-
-It is 35.4 au from the Sun now and will reach its closest point around 2035, so it stays well placed for study over the coming decades.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Neptune's gravity can tilt orbits, but models struggle to tilt many Kuiper belt orbits this far. Each well-measured case helps to say how common they are.
@@ -117,3 +115,4 @@ The orbit is well fixed: a is known to a few thousandths of an au. No simulation
 
 ## Corrections
 - 2026-12-28: The MPC refused the first upload (2026-12-26T11:43:13.694_0000CSDt) because it held 4 Bok positions from before 2019-08-12, when the Bok code V00 starts. The other 7 positions were submitted again without them (2026-12-28T06:48:50.382_0000CSfG). This entry now gives the new ID and says which positions are lodged. No measurement or orbit changed.
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged. The earlier summary counted five other known objects tilted by more than 48 degrees without saying that this covers only objects that never come inside 30 au.

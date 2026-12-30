@@ -1,0 +1,72 @@
+propagated to JD 2461200.5: a = 19.056943 au (JPL 19.056587)
+
+A. nominal + 200 clones, start 2004-01-06, heliocentric state kept
+all planets                            turn 201/201  and |angle|<90: 201  median t=  -295 yr angle= -47.6
+U mass x0                              turn 201/201  and |angle|<90: 201  median t=  -295 yr angle= -48.3
+U mass x3                              turn 201/201  and |angle|<90: 201  median t=  -295 yr angle= -46.2
+U mass x10                             turn 201/201  and |angle|<90: 201  median t= -1210 yr angle=  53.9
+S mass x0                              turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+S mass x0.25                           turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+S mass x0.5                            turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+S mass x0.75                           turn 201/201  and |angle|<90: 201  median t=  -305 yr angle= -48.1
+S mass x1.25                           turn 201/201  and |angle|<90: 201  median t=  -290 yr angle= -47.2
+J mass x0                              turn 201/201  and |angle|<90: 201  median t=  -675 yr angle= -69.1
+N mass x0                              turn 201/201  and |angle|<90: 201  median t=  -295 yr angle= -47.6
+all planets, nominal, BS integrator    turn   1/1  and |angle|<90:   1  median t=  -295 yr angle= -47.6
+
+B. planet removed at the parent epoch JD 2461200.5 (clones first carried there with all planets)
+J massless, helio state kept           turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+J massless, bary state kept            turn  43/201  and |angle|<90:  43  median t=  -355 yr angle= -44.3
+S massless, helio state kept           turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+S massless, bary state kept            turn   0/201  and |angle|<90:   0  median t=   nan yr angle=   nan
+U massless, helio state kept           turn 201/201  and |angle|<90: 201  median t=  -315 yr angle= -48.4
+U massless, bary state kept            turn 201/201  and |angle|<90: 201  median t=  -315 yr angle= -48.4
+
+C. Uranus displaced along its orbit in 10-deg steps, nominal orbit: full mass vs massless
+   0 deg  full  -295 yr   -47.6  massless  -295 yr   -48.3  max diff   2.5 deg  closest to Uranus 2.02 au at -1216 yr
+  10 deg  full  -295 yr   -57.3  massless  -295 yr   -58.1  max diff   3.6 deg  closest to Uranus 1.99 au at -1302 yr
+  20 deg  full  -295 yr   -66.9  massless  -290 yr   -67.7  max diff  21.3 deg  closest to Uranus 3.56 au at -325 yr
+  30 deg  full  -295 yr   -76.8  massless  -290 yr   -76.9  max diff   3.5 deg  closest to Uranus 2.41 au at -1389 yr
+  40 deg  full  -285 yr   -86.4  massless  -285 yr   -86.0  max diff   3.4 deg  closest to Uranus 3.37 au at -496 yr
+  50 deg  full  -285 yr   -94.9  massless  -285 yr   -94.8  max diff   1.5 deg  closest to Uranus 3.40 au at -582 yr
+  60 deg  full  -280 yr  -103.3  massless  -280 yr  -103.5  max diff   3.4 deg  closest to Uranus 3.38 au at -668 yr
+  70 deg  full  -275 yr  -111.7  massless  -275 yr  -112.0  max diff   4.2 deg  closest to Uranus 3.63 au at -755 yr
+  80 deg  full  -270 yr  -120.2  massless  -270 yr  -120.6  max diff   4.7 deg  closest to Uranus 3.34 au at -755 yr
+  90 deg  full  -265 yr  -128.7  massless  -265 yr  -129.1  max diff   4.5 deg  closest to Uranus 4.11 au at -755 yr
+ 100 deg  full  -260 yr  -137.4  massless  -260 yr  -137.8  max diff   3.4 deg  closest to Uranus 3.25 au at -843 yr
+ 110 deg  full  -255 yr  -146.2  massless  -255 yr  -146.5  max diff   2.5 deg  closest to Uranus 3.00 au at -843 yr
+ 120 deg  full  -250 yr  -155.1  massless  -250 yr  -155.4  max diff   2.0 deg  closest to Uranus 3.76 au at -844 yr
+ 130 deg  full          no turn  massless  -240 yr  -164.5  max diff   1.7 deg  closest to Uranus 3.25 au at -931 yr
+ 140 deg  full          no turn  massless          no turn  max diff   1.8 deg  closest to Uranus 2.61 au at -932 yr
+ 150 deg  full          no turn  massless          no turn  max diff   2.0 deg  closest to Uranus 3.64 au at -932 yr
+ 160 deg  full          no turn  massless          no turn  max diff   2.1 deg  closest to Uranus 2.39 au at -1019 yr
+ 170 deg  full          no turn  massless          no turn  max diff   2.1 deg  closest to Uranus 3.58 au at -1020 yr
+ 180 deg  full          no turn  massless          no turn  max diff   2.0 deg  closest to Uranus 2.21 au at -1106 yr
+ 190 deg  full          no turn  massless          no turn  max diff   1.7 deg  closest to Uranus 2.89 au at -1193 yr
+ 200 deg  full          no turn  massless          no turn  max diff   1.2 deg  closest to Uranus 2.54 au at -1194 yr
+ 210 deg  full          no turn  massless          no turn  max diff   0.7 deg  closest to Uranus 2.29 au at -1280 yr
+ 220 deg  full  -250 yr   104.8  massless  -250 yr   104.8  max diff   2.0 deg  closest to Uranus 2.00 au at -1366 yr
+ 230 deg  full  -255 yr    94.0  massless  -255 yr    93.9  max diff   6.1 deg  closest to Uranus 4.32 au at -1367 yr
+ 240 deg  full  -255 yr    83.4  massless  -255 yr    82.8  max diff  43.9 deg  closest to Uranus 3.38 au at -266 yr
+ 250 deg  full  -265 yr    72.2  massless  -260 yr    71.6  max diff  61.6 deg  closest to Uranus 2.37 au at -350 yr
+ 260 deg  full  -275 yr    58.9  massless  -265 yr    60.3  max diff  75.8 deg  closest to Uranus 2.46 au at -770 yr
+ 270 deg  full  -270 yr    48.0  massless  -270 yr    49.0  max diff  25.0 deg  closest to Uranus 2.47 au at -606 yr
+ 280 deg  full  -270 yr    37.1  massless  -275 yr    37.7  max diff   1.5 deg  closest to Uranus 2.66 au at -693 yr
+ 290 deg  full  -275 yr    26.0  massless  -275 yr    26.4  max diff   1.7 deg  closest to Uranus 2.30 au at -779 yr
+ 300 deg  full  -280 yr    15.1  massless  -280 yr    15.3  max diff   2.1 deg  closest to Uranus 2.92 au at -866 yr
+ 310 deg  full  -280 yr     4.2  massless  -285 yr     4.2  max diff   2.3 deg  closest to Uranus 2.62 au at -867 yr
+ 320 deg  full  -285 yr    -6.5  massless  -290 yr    -6.6  max diff   1.7 deg  closest to Uranus 2.06 au at -954 yr
+ 330 deg  full  -290 yr   -17.0  massless  -290 yr   -17.3  max diff   2.0 deg  closest to Uranus 1.86 au at -1041 yr
+ 340 deg  full  -290 yr   -27.3  massless  -290 yr   -27.7  max diff   2.4 deg  closest to Uranus 2.03 au at -1128 yr
+ 350 deg  full  -295 yr   -37.6  massless  -295 yr   -38.1  max diff   2.8 deg  closest to Uranus 2.70 au at -1215 yr
+turn: full mass 27/36, massless 28/36; max diff median 2.3 deg, >5 deg at 6 positions
+
+D. change of heliocentric a, by planet (work of direct + indirect acceleration, 2-d trapezoid)
+-0 to -1430 yr: da=+0.5419 sum=+0.5419  J=+0.1947 (36%) S=+0.3189 (59%) U=+0.0455 (8%) N=-0.0172 (-3%)
+-250 to -450 yr: da=+0.5656 sum=+0.5656  J=+0.2164 (38%) S=+0.3269 (58%) U=+0.0214 (4%) N=+0.0009 (0%)
+closest approaches (au, yr from 2004.0): {'J': (3.29, -423), 'S': (1.41, -334), 'U': (2.02, -1216), 'N': (7.63, -1408)}
+
+E. positive control: 2007 RW10 vs Neptune, 8 kyr back, nominal
+all         angle -30.0 to 27.2 deg
+N massless  angle 10.0 to 156.9 deg
+S massless  angle -27.9 to 26.2 deg

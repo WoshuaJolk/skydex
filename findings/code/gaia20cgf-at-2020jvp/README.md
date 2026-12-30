@@ -1,6 +1,6 @@
 # Gaia20cgf (AT 2020jvp): light and numbers
 
-`python3 numbers.py` recalculates the level part, the drop, the slow fade, the distance range and the gap to the galaxy. It needs Python 3 and nothing else.
+`python3 numbers.py` recalculates the level part, the drop, the slow fade, the distance range, the gap to the galaxy and how much fainter the light of 2024 is than the older pictures reach. It needs Python 3 and nothing else.
 
 **light.csv** (129 rows): Gaia's visits to two objects, as nightly means.
 - `object`: Gaia20cgf is the light in Crux. Gaia18axx is SN 2018amc, a known supernova of Type II. We picked it because its curve looks much like this one, so the likeness is an illustration and no evidence.
@@ -15,6 +15,7 @@ The rows are copied from a table of our study, which holds 184 more objects. We 
 - how often an unrelated galaxy lies so close
 - the tests with other objects (0 of 81, 1 of 27, 2 of 15, 3.5 of 100)
 - the speeds of the galaxy, which the program takes as given
+- everything about the pictures of 2024: the faint light, the practice places and planted stars, the shares of dwarf novae, and the second measurement
 
 **Smaller numbers that did not fit into the entry**
 
@@ -54,8 +55,21 @@ Five of the 40 young stars also had a level part, a drop and later points, but t
 - *The rise.* 4.8 magnitudes is the least for dust of 0 to 8 magnitudes in front. Behind 3 magnitudes or more it is at least 5.1.
 - *Order of the color test.* The file with the marks was on our disk 13 minutes before the plan, because the light curve came from it.
 
+**The pictures of 2024**
+- *What we found.* 20 pictures of 17 March to 11 May 2024 (Dark Energy Camera, filter i, 300 seconds each), lined up on Gaia's stars and added up. Our program finds a light of magnitude 24.4, 9.5 times the error of a lone star, 0.18 arcseconds west and 0.14 south of the place, together 0.23. Of planted stars as bright as this about 3 in 10 came out as far off or farther.
+- *Single months.* March alone shows a light of 24.5, 0.34 arcseconds away, April alone one of 24.7, 0.27 away. Both are just outside the 0.25 we allowed. One faint star would look like that. So some light is probably there; whether it is a star, and exactly at the place, stays open. The two pictures of May are too shallow. In red light (three pictures) no star was found; a lone one of 24.5 would show.
+- *The second measurement.* The agent wrote its own program, fixed its rules first and changed them once after a test beside the middles of the pictures. It found 11 of the 12 planted stars and called none of the 11 other places a star (one "can't tell"). At our place it gave the light to a faint point of about magnitude 24.9, 0.27 arcseconds off. With the crowd of neighbors counted in its error, only a star brighter than 23.3 would have counted there.
+- *Neighbors.* Two stars about 65 times as bright stand 2.0 and 2.1 arcseconds away, and their light had to be taken off first. That alone does not make false stars: at 300 other places with such a neighbor the program finds one in 5 of 100 cases. (Counted after the look.)
+- *The rule.* "A star fainter than 21.9 there takes 'very probably' back to 'probably'" went into the plan on 29 December 2026, after the practice and a few minutes before the place was opened at 05:11 UTC. A reader who was not involved had asked for it. What the second measurement says does not enter the rule, so its "no" does not bring the word back.
+- *Dwarf novae.* The shares come from 1,617 known ones (Kawash et al. 2021), for a peak between 17.0 and 17.9 in this light, which nobody measured.
+
+| A star there in 2024 | Dwarf novae that would leave one | Quiet places that have one by chance |
+|---|---:|---:|
+| any that is too faint for the pictures of 2016 and 2017 | 42 to 52 of 100 | 6 of 100 |
+| one of about this brightness, 23.9 to 24.9 (counted after the look) | 4 to 9 of 100 | 2 of 100 |
+
 **Which lists cover this place** (declination -59.7, galactic latitude +2.9). The Transient Name Server, Purdue's list of bright supernovae and the AAVSO's variable star index take reports from the whole sky, and all three have this light. The infrared catalog AllWISE covers the place and names nothing within 13 arcseconds, down to magnitude 14.5 at 3.4 micrometers and 15 at 4.6. The deep pictures of DECaPS2 cover it. Our notes show no question to a list of X-ray or radio sources.
 
 **Chart.** `light-curve.webp` is our own. It shows single measurements, the table nightly means, and it ends at day 300.
 
-**Credits.** We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). Gaia20cgf was found by S. T. Hodgkin and others for the Gaia Alerts team (Transient Name Server report 70607, 13 May 2020). The measuring was done with AI agents. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.
+**Credits.** We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). Gaia20cgf was found by S. T. Hodgkin and others for the Gaia Alerts team (Transient Name Server report 70607, 13 May 2020). Pictures of 2024: Dark Energy Camera at the Blanco telescope, Cerro Tololo, program 2024A-444496 of Medina Toledo, taken for a search in a star stream, from NOIRLab's Astro Data Archive. The measuring was done with AI agents. The observations belong to the surveys. Text and results CC BY 4.0, program Apache 2.0.

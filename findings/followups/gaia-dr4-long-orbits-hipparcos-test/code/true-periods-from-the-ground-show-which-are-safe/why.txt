@@ -1,0 +1,28 @@
+Gaia period 1500-2200 d, right = within 25%
+  all                                147 stars, right 125 (85%), true period longer 20
+  positions and speeds together       63 stars, right  63 (100%), true period longer 0
+  positions only                      84 stars, right  62 (74%), true period longer 20
+  positions only, error 0-1%          16 stars, right  16 (100%), true period longer 0
+  positions only, error 1-3%          17 stars, right  17 (100%), true period longer 0
+  positions only, error 3-6%          13 stars, right   9 (69%), true period longer 3
+  positions only, error 6-10%         15 stars, right   9 (60%), true period longer 6
+  positions only, error 10-20%        16 stars, right   8 (50%), true period longer 8
+  positions only, error 20-900%        7 stars, right   3 (43%), true period longer 3
+difference in units of the Gaia error, positions only: median size 1.5, share above 3: 30%; with speeds: 1.0, 14%
+entry sample 855 Counter({'Orbital': 542, 'OrbitalPoorlyConstrained': 257, 'OrbitalAlternative': 56})
+  period error 0-1%:  12 of the 855, entry rejects 25% | ground truth says wrong 0% (16 stars)
+  period error 1-3%: 100 of the 855, entry rejects 42% | ground truth says wrong 0% (17 stars)
+  period error 3-6%: 157 of the 855, entry rejects 41% | ground truth says wrong 31% (13 stars)
+  period error 6-10%: 186 of the 855, entry rejects 53% | ground truth says wrong 40% (15 stars)
+  period error 10-20%: 232 of the 855, entry rejects 57% | ground truth says wrong 50% (16 stars)
+  period error 20-900%: 168 of the 855, entry rejects 62% | ground truth says wrong 57% (7 stars)
+expected wrong in the entry sample from the ground-based shares: 335 of 855 (39%)
+stars of the entry with a ground period 23
+  new fit: right periods 15, rejected 2 | wrong periods 8, rejected 6
+  catalog values: right periods 15, rejected 2 | wrong periods 8, rejected 3
+  right but rejected: [('planet HD 191806 b', 1849, 1603), ('planet BD+63 1405 b', 1540, 1198)]
+  wrong but kept: [('SB9 1607', 2115, 1273), ('Feng HD 25015 b', 1955, 6134)]
+too short by a factor: median 2.1, range 1.3 to 4.2, n 20
+short control of the entry with ground period 8 right 8 rejected 0
+expected wrong, 95% range: 29% to 51%
+period error below 3%: 112 of the 855, entry rejects 45 (40%); ground truth 33 of 33 right, so at most 9% wrong (95%)

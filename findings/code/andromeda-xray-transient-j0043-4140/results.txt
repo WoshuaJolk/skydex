@@ -1,0 +1,20 @@
+2024: 24 visits, 30 counts, 39.3 expected from background, 45.6 ks (two telescopes added); rate < 0.19 per ks (95%)
+2025-08-07T22:01: 567 counts, 3.0 background, 219 per ks, 1162 x the 2024 limit
+2025-08-12T22:24: 418 counts, 2.3 background, 142 per ks, 753 x the 2024 limit
+2025-08-16T03:06: 439 counts, 2.5 background, 131 per ks, 693 x the 2024 limit
+single 2024 visits: limits 1.2-5.3 per ks; first 2025 visit is 41-179 x brighter
+
+spectra: 1553 counts, 110 bins, all visits together, one shape, absorption free
+  disc: fit statistic 97 for 105 degrees of freedom; parameter 0.66 (0.60-0.74), column 0.06 (0.04-0.08) (90%, two parameters)
+  power law: fit statistic 127 for 105 degrees of freedom; parameter 2.80 (2.60-3.00), column 0.28 (0.24-0.32) (90%, two parameters)
+  blackbody: fit statistic 113 for 105 degrees of freedom; parameter 0.40 (0.40-0.42), column 0.00 (0.00-0.00) (90%, two parameters)
+  bremsstrahlung: fit statistic 108 for 105 degrees of freedom; parameter 1.60 (1.40-1.90), column 0.16 (0.12-0.18) (90%, two parameters)
+
+disc fits per visit, column held at 0.07 (Milky Way foreground); radius for a face-on disc, 785 kpc
+  11900335744: kT 0.69 (0.63-0.76) keV; statistic 41/41; flux 0.5-10 keV 3.2e-12 observed, 3.6e-12 unabsorbed; L(0.5-10) 2.7e+38, L(disc) 3.3e+38 erg/s; radius 75 (63-89) km, corrected x1.19 = 89 (75-106) km = innermost stable orbit of a non-spinning 10 (8-12) solar-mass black hole
+  11916650711: kT 0.67 (0.61-0.75) keV; statistic 31/31; flux 0.5-10 keV 2.7e-12 observed, 3.1e-12 unabsorbed; L(0.5-10) 2.3e+38, L(disc) 2.8e+38 erg/s; radius 73 (60-88) km, corrected x1.19 = 87 (71-104) km = innermost stable orbit of a non-spinning 10 (8-12) solar-mass black hole
+  11916650753: kT 0.58 (0.53-0.64) keV; statistic 21/32; flux 0.5-10 keV 2.2e-12 observed, 2.5e-12 unabsorbed; L(0.5-10) 1.9e+38, L(disc) 2.4e+38 erg/s; radius 91 (75-108) km, corrected x1.19 = 108 (89-129) km = innermost stable orbit of a non-spinning 12 (10-15) solar-mass black hole
+
+2024 limit as flux, 0.5-10 keV: 2.8e-15 erg/s/cm2, L < 2.1e+35 erg/s, if the spectrum were the same
+Eddington limit: 1.8e+38 (1.4 solar masses, hydrogen), 1.3e+39 (10 solar masses)
+Hubble PHAT, within 5 arcsec: 31 stars with F475W < 25, brightest 23.6; blue ones (F475W-F814W < 0.3): 0

@@ -1,0 +1,2 @@
+TIC 125287507 swing -3+-5.9 km/s: below 10 km/s = 66 Jupiter masses (95%), 17 km/s = 116 (3 sigma); chance that the swing is above that of an 80 Jupiter mass star: 2.0%
+TIC 288263486 swing 6+-10.4 km/s: below 25 km/s = 174 Jupiter masses (95%), 38 km/s = 286 (3 sigma); chance that the swing is above that of an 80 Jupiter mass star: 39.5%

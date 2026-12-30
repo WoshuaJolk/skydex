@@ -1,0 +1,34 @@
+manual mask fraction 0.134 (baseline 0.154); inside 2.5Re: manual 0.083 vs baseline 0.245
+=== T2b by-eye mask (same mask used for g and r) ===
+manual mask, Sersic                            g=17.356 r=16.889 (g-r)0=0.450 V0=17.041 M_V=-10.820 Re_g=20.8 n_g=1.10 Re_r=22.7 n_r=1.07 chi2g/dof 41.9/11
+manual mask, exponential                       g=17.396 r=16.919 (g-r)0=0.460 V0=17.075 M_V=-10.786 Re_g=20.0 n_g=1.00 Re_r=22.0 n_r=1.00 chi2g/dof 44.8/12
+manual inside + thr5 outside                   g=17.396 r=16.919 (g-r)0=0.460 V0=17.074 M_V=-10.787 Re_g=20.2 n_g=1.07 Re_r=22.2 n_r=1.05 chi2g/dof 39.0/11
+NO mask inside 2.5Re (contaminated extreme)    g=17.272 r=16.802 (g-r)0=0.453 V0=16.954 M_V=-10.906 Re_g=22.7 n_g=1.19 Re_r=24.7 n_r=1.15 chi2g/dof 57.4/11
+=== T3b sky variants with the by-eye mask ===
+manual mask, sky R>120                         g=17.376 r=16.888 (g-r)0=0.471 V0=17.048 M_V=-10.813 Re_g=20.4 n_g=1.07 Re_r=22.6 n_r=1.07 chi2g/dof 39.9/11
+manual mask, sky R>150                         g=17.427 r=16.929 (g-r)0=0.480 V0=17.093 M_V=-10.767 Re_g=19.3 n_g=0.99 Re_r=21.7 n_r=1.01 chi2g/dof 31.5/11
+manual mask, sigma-clipped mean                g=17.370 r=16.896 (g-r)0=0.457 V0=17.050 M_V=-10.811 Re_g=20.6 n_g=1.08 Re_r=22.5 n_r=1.06 chi2g/dof 41.1/11
+manual mask, sky +1 sky_err                    g=17.381 r=16.923 (g-r)0=0.441 V0=17.071 M_V=-10.790 Re_g=20.4 n_g=1.07 Re_r=22.0 n_r=1.04 chi2g/dof 40.6/11
+manual mask, sky -1 sky_err                    g=17.330 r=16.854 (g-r)0=0.460 V0=17.009 M_V=-10.852 Re_g=21.3 n_g=1.12 Re_r=23.4 n_r=1.10 chi2g/dof 43.7/11
+manual mask, sky +2 sky_err                    g=17.405 r=16.956 (g-r)0=0.432 V0=17.100 M_V=-10.761 Re_g=20.0 n_g=1.05 Re_r=21.4 n_r=1.02 chi2g/dof 39.5/11
+manual mask, sky -2 sky_err                    g=17.304 r=16.817 (g-r)0=0.470 V0=16.977 M_V=-10.884 Re_g=21.8 n_g=1.15 Re_r=24.1 n_r=1.13 chi2g/dof 45.7/11
+manual mask, free sky offset                   g=17.374 r=16.899 (g-r)0=0.459 V0=17.054 M_V=-10.807 Re_g=20.5 n_g=1.08 Re_r=22.5 n_r=1.06 chi2g/dof 41.8/13
+manual mask, free sky offset, exp              g=17.414 r=16.933 (g-r)0=0.465 V0=17.090 M_V=-10.771 Re_g=19.7 n_g=1.00 Re_r=21.8 n_r=1.00 chi2g/dof 43.4/14
+=== T4b curve of growth, by-eye mask (masked pixels filled with band model) ===
+a<= 10.0" (0.41 Re): M_V -9.540   frac of g Sersic total 0.354  (g-r)0 0.186  masked 0.000
+a<= 15.0" (0.61 Re): M_V -9.980   frac of g Sersic total 0.514  (g-r)0 0.245  masked 0.000
+a<= 20.0" (0.81 Re): M_V -10.286   frac of g Sersic total 0.657  (g-r)0 0.316  masked 0.000
+a<= 25.0" (1.01 Re): M_V -10.454   frac of g Sersic total 0.758  (g-r)0 0.336  masked 0.011
+a<= 30.0" (1.22 Re): M_V -10.579   frac of g Sersic total 0.844  (g-r)0 0.353  masked 0.013
+a<= 35.0" (1.42 Re): M_V -10.685   frac of g Sersic total 0.922  (g-r)0 0.371  masked 0.043
+a<= 40.0" (1.62 Re): M_V -10.763   frac of g Sersic total 0.983  (g-r)0 0.384  masked 0.054
+a<= 50.0" (2.03 Re): M_V -10.873   frac of g Sersic total 1.080  (g-r)0 0.398  masked 0.080
+a<= 60.0" (2.43 Re): M_V -10.947   frac of g Sersic total 1.150  (g-r)0 0.407  masked 0.085
+a<= 70.0" (2.84 Re): M_V -10.978   frac of g Sersic total 1.181  (g-r)0 0.411  masked 0.095
+a<= 80.0" (3.25 Re): M_V -10.992   frac of g Sersic total 1.194  (g-r)0 0.414  masked 0.107
+a<= 90.0" (3.65 Re): M_V -10.999   frac of g Sersic total 1.201  (g-r)0 0.417  masked 0.107
+a<=100.0" (4.06 Re): M_V -10.997   frac of g Sersic total 1.200  (g-r)0 0.414  masked 0.115
+a<=115.0" (4.67 Re): M_V -10.992   frac of g Sersic total 1.191  (g-r)0 0.419  masked 0.117
+aperture a where M_V reaches -10.12 at mu=27.86: 16.8"
+aperture a where M_V reaches -10.12 at mu=27.79: 17.9"
+Carlsten+2022 (LVDB) V = 17.29 (extinction treatment unknown) -> M_V = -10.500 at mu 27.79 ; our manual-mask Sersic V0 = 17.041 (approx. observed V = V0 + A_V = 17.041)

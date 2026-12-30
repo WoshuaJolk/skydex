@@ -1,0 +1,13 @@
+everest: 33 control stars, 33 with scatter below twice the target (3.4)
+   target: once 1.55, twice 4.32
+   controls once: median 0.02, 90% below 0.18, largest 0.30; 0 of 33 reach the target
+   controls twice: median 0.02, 90% below 0.13, largest 0.39; 0 of 33 reach the target
+   target at 10 nearby frequencies: once, rms per component 0.16; twice 0.12
+   strongest twice-wave at 4.0900 per day (entry 4.0904), size 4.31
+k2sff: 33 control stars, 32 with scatter below twice the target (3.8)
+   target: once 1.38, twice 3.95
+   controls once: median 0.04, 90% below 0.24, largest 0.40; 0 of 32 reach the target
+   controls twice: median 0.04, 90% below 0.23, largest 0.34; 0 of 32 reach the target
+   target at 10 nearby frequencies: once, rms per component 0.15; twice 0.11
+   strongest twice-wave at 4.0900 per day (entry 4.0904), size 3.93
+pointing (pixels): strongest at 4.088 per day, size 0.135; at 4.090 0.135, at 2.045 0.0313; median 0.0107

@@ -51,6 +51,7 @@ jobs:
           cp scripts/check_pr_policy.py /tmp/trusted_scripts/check_pr_policy.py
           cp scripts/check_unchecked_prs.py /tmp/trusted_scripts/check_unchecked_prs.py
           cp scripts/verify_ades_sig.py /tmp/trusted_scripts/verify_ades_sig.py 2>/dev/null || true
+          cp scripts/chart.py /tmp/trusted_scripts/chart.py 2>/dev/null || true
           cp scripts/uat.py /tmp/trusted_scripts/uat.py 2>/dev/null || true
           cp scripts/uat_vocab.json /tmp/trusted_scripts/uat_vocab.json 2>/dev/null || true
           cp scripts/rubin_keys.json /tmp/trusted_scripts/rubin_keys.json 2>/dev/null || true

@@ -1,0 +1,4 @@
+star: best period 1371 d, chi2 54.1 for 60 visits; gain over line 90.1, bend 37.9, bend with change 18.4
+simulated straight line    : gain over that model, 95% 12.5, highest 30.5 of 20000; star 90.1; as good: 0
+simulated bend             : gain over that model, 95% 6.9, highest 23.7 of 20000; star 37.9; as good: 0
+simulated bend with change : gain over that model, 95% 2.8, highest 17.7 of 20000; star 18.4; as good: 0

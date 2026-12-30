@@ -1,0 +1,154 @@
+used_for,name,type,ztf_name,ra_deg,dec_deg,gaia_dr4_source_id,what_gaia_saw,long_comparison,share_of_days_in_window,galaxy_arcsec,beside_north,beside_east
+galaxies beside known supernovae,SN 2017ixz,SN IIb,ZTF17aaaipbw,116.762813,26.773835,,,,,,none,galaxy
+galaxies beside known supernovae,SN 2018iq,SN Ia,ZTF17aadtkxz,136.499090,35.373210,,,,,3.83,galaxy,none
+galaxies beside known supernovae,SN 2018gl,SN Ia,ZTF18aaacqmh,149.525528,10.359376,,,,,,none,galaxy
+galaxies beside known supernovae,SN 2018kq,SN Ic-BL,ZTF18aaagydv,141.238637,40.398815,,,,,3.79,none,not usable
+galaxies beside known supernovae,SN 2018kv,SN Ia,ZTF18aaajrso,205.999413,30.933621,,,,,5.73,none,none
+galaxies beside known supernovae,SN 2018pj,SN Ia,ZTF18aaaplgv,107.632256,32.645930,,,,,,none,galaxy
+galaxies beside known supernovae,SN 2018pc,SN Ia,ZTF18aaasvcd,142.229648,49.238122,,,,,3.06,none,none
+galaxies beside known supernovae,SN 2018oh,SN Ia,ZTF18aaasyae,136.664883,19.338095,,,,,4.26,none,none
+galaxies beside known supernovae,SN 2018pv,SN Ia,ZTF18aaauuyo,178.232309,36.986216,,,,,5.92,none,galaxy
+galaxies beside known supernovae,SN 2018iq,SN Ia,ZTF18aaaydjb,136.499089,35.373217,,,,,3.83,galaxy,none
+galaxies beside known supernovae,SN 2018yn,SN Ic,ZTF18aabcwtr,176.554113,20.388465,,,,,,none,none
+galaxies beside known supernovae,SN 2018aex,SN II,ZTF18aabssth,165.189095,22.287478,,,,,4.45,none,none
+galaxies beside known supernovae,SN 2018aic,SN Ia,ZTF18aabtaor,172.095221,44.748999,,,,,3.06,none,galaxy
+galaxies beside known supernovae,SN 2018ep,SN Ia,ZTF18aabtpcr,170.669695,12.025637,,,,,2.65,none,none
+galaxies beside known supernovae,SN 2018abj,SN Ia,ZTF18aabtwqb,112.585970,18.190680,,,,,2.71,none,none
+galaxies beside known supernovae,SN 2018acj,SN II,ZTF18aabybkt,207.169737,43.418383,,,,,8.45,none,none
+galaxies beside known supernovae,SN 2018aab,SN Ia,ZTF18aabyhlc,226.845152,38.416551,,,,,5.65,none,none
+galaxies beside known supernovae,SN 2018bbk,SN II,ZTF18aaewugy,118.112287,16.494050,,,,,4.49,galaxy,none
+galaxies beside known supernovae,SN 2018pn,SN IIP,ZTF18aagqecn,119.046876,45.526932,,,,,2.40,none,none
+galaxies beside known supernovae,SN 2018aej,SN Ia,ZTF18aagrcfl,236.095889,39.558100,,,,,3.04,none,none
+galaxies beside known supernovae,SN 2018amo,SN Ia,ZTF18aagrtxs,198.606085,50.977694,,,,,9.85,none,none
+galaxies beside known supernovae,SN 2018avp,SN Ia,ZTF18aahheaj,195.110499,18.619363,,,,,4.68,none,none
+galaxies beside known supernovae,SN 2018amb,SN II,ZTF18aahhqih,138.730123,46.902409,,,,,5.25,none,none
+galaxies beside known supernovae,SN 2018avy,SN Ib/c,ZTF18aahhzqn,178.754837,32.075363,,,,,8.02,galaxy,none
+galaxies beside known supernovae,SN 2018zc,SN Ia,ZTF18aaibcxu,239.746218,63.710507,,,,,9.70,none,none
+galaxies beside known supernovae,SN 2018bay,SN Ia,ZTF18aaimxdx,266.036890,39.355358,,,,,6.26,none,none
+galaxies beside known supernovae,SN 2018jo,SN II,ZTF18aainvic,256.520507,29.668298,,,,,2.21,galaxy,none
+galaxies beside known supernovae,SN 2018baq,SN Ia,ZTF18aairuad,177.939764,57.799480,,,,,4.93,none,none
+galaxies beside known supernovae,SN 2018avk,SN Ic,ZTF18aaisyyp,197.865707,65.638089,,,,,4.23,none,none
+galaxies beside known supernovae,SN 2018bbz,SN Ia,ZTF18aajtlbf,261.967639,60.095517,,,,,6.67,none,none
+galaxies beside known supernovae,SN 2018auh,SN I,ZTF18aakrzml,171.298466,69.658673,,,,,6.42,none,none
+galaxies beside known supernovae,SN 2018adj,SN Ia,ZTF18aaksugk,207.094988,14.879407,,,,,2.40,none,none
+galaxies beside known supernovae,SN 2018aye,SN Ia,ZTF18aamigmk,269.417702,50.038656,,,,,,none,none
+galaxies beside known supernovae,SN 2018ame,SN Ia-91bg-like,ZTF18aaoektp,227.356373,25.471551,,,,,2.88,none,none
+galaxies beside known supernovae,SN 2018bdg,SN Ia-91T-like,ZTF18aapictz,179.904195,27.530561,,,,,1.25,none,none
+galaxies beside known supernovae,SN 2018bdv,SN IIP,ZTF18aapifti,177.017649,30.360069,,,,,3.35,none,none
+galaxies beside known supernovae,SN 2018ajl,SN I,ZTF18aapnjqb,286.126811,46.900082,,,,,4.46,galaxy,none
+galaxies beside known supernovae,SN 2018bek,SN II,ZTF18aaqfqaa,233.006483,68.241927,,,,,8.24,none,none
+galaxies beside known supernovae,SN 2018bvw,SN Ic-BL,ZTF18aaqjovh,178.181744,25.675022,,,,,7.18,galaxy,none
+galaxies beside known supernovae,SN 2018bge,SN II,ZTF18aaqkoyr,166.066678,50.030626,,,,,,none,none
+galaxies beside known supernovae,SN 2018bio,SN Ia,ZTF18aaroihe,173.260514,62.743963,,,,,7.77,galaxy,galaxy
+galaxies beside known supernovae,SN 2018azu,SN Ia,ZTF18aarymnz,109.483050,40.985517,,,,,7.13,none,none
+galaxies beside known supernovae,SN 2017ivu,SN IIP,ZTF18aaylcqb,234.136290,16.605581,,,,,4.20,galaxy,galaxy
+galaxies beside known supernovae,SN 2018bfe,SN Ia,ZTF18aazgeqs,195.480708,7.601799,,,,,,none,none
+galaxies beside known supernovae,SN 2018cmk,SN Ia,ZTF18aazgfkq,174.623453,20.528733,,,,,3.06,none,none
+galaxies beside known supernovae,SN 2018ctr,SN II,ZTF18abaelhi,207.199250,6.355218,,,,,3.97,galaxy,none
+galaxies beside known supernovae,SN 2018cqp,SN II,ZTF18abbpxik,230.709657,8.080309,,,,,4.90,none,none
+galaxies beside known supernovae,SN 2018cqi,SN IIP,ZTF18abbpyvk,209.420466,17.508094,,,,,6.54,none,none
+galaxies beside known supernovae,SN 2018akb,SN Ia,ZTF18abcscfv,236.900171,-10.460716,,,,,4.37,none,none
+galaxies beside known supernovae,SN 2018btm,SN Ia,ZTF18abmrzun,349.935333,22.502342,,,,,4.60,none,none
+galaxies beside known supernovae,SN 2018cwx,SN Ic,ZTF18abnyqmj,345.301198,4.260109,,,,,4.81,none,none
+galaxies beside known supernovae,SN 2018cez,SN II,ZTF18aboebre,21.232878,-19.802922,,,,,3.54,none,none
+galaxies beside known supernovae,SN 2018cew,SN Ib,ZTF18absoocp,358.100781,28.775027,,,,,4.45,none,none
+galaxies beside known supernovae,SN 2018cvn,SN II,ZTF18abvdmfx,22.613287,-26.784952,,,,,,none,none
+galaxies beside known supernovae,SN 2018cnf,SN IIn,ZTF18abxyzhr,354.880137,-3.148614,,,,,4.96,none,galaxy
+galaxies beside known supernovae,SN 2018fy,SN II,ZTF18accdvpz,148.333486,-18.419275,,,,,4.31,galaxy,none
+galaxies beside known supernovae,SN 2018bfc,SN Ia,ZTF18acetunp,350.743713,-1.027527,,,,,1.82,galaxy,none
+galaxies beside known supernovae,SN 2017ivh,SN II,ZTF18acufsxn,204.901031,-11.482221,,,,,2.56,none,none
+galaxies beside known supernovae,SN 2018yu,SN Ia,ZTF18acuyoyf,80.634834,-11.487218,,,,,,none,galaxy
+galaxies beside known supernovae,SN 2018tt,SN Ia,ZTF18acwxwik,148.596707,-14.654200,,,,,7.13,none,none
+galaxies beside known supernovae,SN 2018cni,SN Ia-pec,ZTF18acwzdbb,225.345113,-10.180667,,,,,7.63,none,none
+galaxies beside known supernovae,SN 2018zc,SN Ia,ZTF18adirdhp,239.746218,63.710508,,,,,9.71,none,none
+galaxies beside known supernovae,SN 2018adj,SN Ia,ZTF18adiwvmk,207.094987,14.879408,,,,,2.40,none,none
+galaxies beside known supernovae,SN 2018ame,SN Ia-91bg-like,ZTF18adjbheu,227.356367,25.471560,,,,,2.92,none,none
+galaxies beside known supernovae,SN 2018bio,SN Ia,ZTF18adjkvrq,173.260507,62.743987,,,,,7.69,galaxy,galaxy
+galaxies beside known supernovae,SN 2018ctr,SN II,ZTF18adkhuoj,207.199251,6.355220,,,,,3.97,galaxy,none
+galaxies beside known supernovae,SN 2018cni,SN Ia-pec,ZTF18admhjej,225.345114,-10.180665,,,,,7.62,none,none
+galaxies beside known supernovae,SN 2018cwx,SN Ic,ZTF18admqhac,345.301206,4.260110,,,,,4.83,none,none
+galaxies beside known supernovae,SN 2018aej,SN Ia,ZTF18adqwjfw,236.095883,39.558100,,,,,3.04,none,none
+galaxies beside known supernovae,SN 2018btm,SN Ia,ZTF18adruudu,349.935332,22.502338,,,,,4.59,none,none
+galaxies beside known supernovae,SN 2018awt,SN Ia,ZTF19aapfdcz,177.188654,-18.409811,,,,,2.06,none,none
+galaxies beside known supernovae,SN 2018aok,SN I,ZTF19aawuhfo,209.966723,-14.913342,,,,,3.04,none,none
+galaxies beside known supernovae,SN 2018ame,SN Ia-91bg-like,ZTF20aaerpll,227.356419,25.471545,,,,,2.78,none,none
+rule on known supernovae,SN 2018alc,SN Ib,,218.333255,41.267308,1491322806790928000,then,no,0.115,,,
+rule on known supernovae,SN 2018ati,SN Ia,,153.103270,-15.181328,3752704074036546176,then,no,0.172,,,
+rule on known supernovae,SN 2018bxl,SN II,,215.649363,74.839547,1700091615041246208,then,no,0.19,,,
+rule on known supernovae,SN 2018ahq,SN Ia,,217.603752,11.932586,1179140944216560384,then,no,0.207,,,
+rule on known supernovae,SN 2018byi,SN Ia,,213.829741,16.892156,1232671355008806528,then,no,0.259,,,
+rule on known supernovae,SN 2018aup,SN Ia,,127.917389,-4.117862,3065791468849089536,then,no,0.217,,,
+rule on known supernovae,SN 2018awe,SN II,,210.517169,-25.661458,6273912445872781568,then,yes,0.613,,,
+rule on known supernovae,SN 2018aik,SN Ia,,190.458545,68.260565,1682351372883258368,then,no,0.13,,,
+rule on known supernovae,SN 2018zp,SN Ia,,250.915891,26.596229,1301446219644590848,then,no,0.098,,,
+rule on known supernovae,SN 2018bie,SN Ia-91T-like,,188.934682,-0.221243,3696073418411198592,then,no,0.286,,,
+rule on known supernovae,SN 2018anx,SN II,,245.782614,39.314930,1332439322127343872,then,no,0.122,,,
+rule on known supernovae,SN 2017iuu,SN Ia,,96.916938,47.495971,965991475482071168,then,yes,0.346,,,
+rule on known supernovae,SN 2018aca,SN Ia,,155.711509,14.054802,3887273130361030400,then,yes,0.462,,,
+rule on known supernovae,SN 2018bvi,SN Ib,,213.576752,10.678273,1225304661462225024,then,yes,0.385,,,
+rule on known supernovae,SN 2018gk,SN II,,248.975216,40.032802,1331934268333052160,then,no,0.102,,,
+rule on known supernovae,SN 2018anh,SN II,,243.753348,31.071996,1319296997079350272,then,no,0.115,,,
+rule on known supernovae,SN 2018amc,SN II,,164.503179,72.440715,1077115679727188736,then,no,0.143,,,
+rule on known supernovae,SN 2018bhp,SN Ia,,224.769042,19.587271,1237005732924737024,no measurements,no,,,,
+rule on known supernovae,SN 2018zs,SN Ia,,240.454263,47.390718,1398875078853042560,then,no,0.265,,,
+rule on known supernovae,SN 2018but,SN Ia,,218.695954,-19.425361,6283330965555473280,then,no,0.259,,,
+rule on known supernovae,SN 2018vx,SN Ia-91T-like,,220.793509,17.471340,1235004656122109568,then,no,0.206,,,
+rule on known supernovae,SN 2018aey,SN Ia,,162.818470,22.477556,3989699991472000640,then,yes,0.429,,,
+rule on known supernovae,SN 2018aaz,SN Ia,,153.451134,38.763123,802439498806770304,then,yes,0.412,,,
+rule on known supernovae,SN 2018ctb,SN Ia,,330.283792,20.051018,1779987902350997504,then,no,0.242,,,
+rule on known supernovae,SN 2018aqk,SN Ia,,181.242978,32.391358,4026906021847648896,then,yes,0.371,,,
+rule on known supernovae,SN 2018gj,SN II,,248.009459,78.211373,1706109517058014336,then,no,0.174,,,
+rule on known supernovae,SN 2018aoy,SN Ia,,222.699641,54.407910,1606439887512053248,then,no,0.104,,,
+rule on known supernovae,SN 2018aoq,SN II,,182.659242,39.396629,1535808428774202496,then,no,0.206,,,
+rule on known supernovae,SN 2017jbj,SN II,,12.022535,-2.789735,2529619846243897728,other time,no,0.107,,,
+rule on known supernovae,SN 2018zd,SN II,,94.513309,78.366943,1140869968111105792,more than 400 days,no,0.16,,,
+rule on known supernovae,SN 2018yo,SN IIP,,190.296525,-1.588837,3683306679663508608,then,no,0.292,,,
+rule on known supernovae,SN 2018ph,SN Ia,,122.760051,5.087204,3094805519122831872,then,no,0.259,,,
+rule on known supernovae,SN 2018cdy,SN Ia,,223.701665,5.507463,1158518263607099008,then,no,0.133,,,
+rule on known supernovae,SN 2018aks,SN Ib,,157.465095,9.012940,3864030107384976384,then,yes,0.308,,,
+rule on known supernovae,SN 2018loy,SN Ia,,154.314842,43.523393,805960650437522304,then,no,0.176,,,
+rule on known supernovae,SN 2018cti,SN Ia,,334.377962,11.721236,2724665993465643776,then,yes,0.321,,,
+rule on known supernovae,SN 2018ds,SN Ia,,222.223134,38.767556,1488440333978389760,then,no,0.115,,,
+rule on known supernovae,SN 2018aqf,SN Ib,,276.703571,51.140472,2124190464105096832,then,no,0.122,,,
+rule on known supernovae,SN 2018coq,SN II,,343.776128,11.257632,2718200315338549888,then,no,0.111,,,
+rule on known supernovae,SN 2018bcc,SN Ibn,,243.594365,35.917934,1329932229458151680,then,no,0.1,,,
+rule on known supernovae,SN 2018cnu,SN Ia,,32.509192,37.038418,331384322055594752,then,no,0.276,,,
+rule on known supernovae,SN 2018blb,SN IIP,,223.598237,73.178313,1700203662148080128,then,no,0.184,,,
+rule on known supernovae,SN 2018bsn,SN Ia,,224.369238,5.842316,1159988310653325568,no measurements,no,,,,
+rule on known supernovae,SN 2018any,SN Ia,,254.819666,1.367828,4381823908532068352,then,no,0.172,,,
+rule on known supernovae,SN 2018ko,SN Ia,,185.396779,15.985722,3945597652370394112,then,no,0.107,,,
+rule on known supernovae,SN 2018aqh,SN Ia,,181.361064,20.299093,3951316006187289856,then,no,0.24,,,
+rule on known supernovae,SN 2018awd,SN I,,192.619100,-22.676718,3502193681226236288,then,yes,0.36,,,
+rule on known supernovae,SN 2018avg,SN Ia,,193.455960,29.590760,1464949749086921216,too few looks after,no,0.0,,,
+rule on known supernovae,SN 2018aby,SN Ia,,211.750867,-15.259702,6300811585528705664,then,no,0.261,,,
+rule on known supernovae,SN 2018L,SN Ia,,155.788717,57.043123,854863079348078976,then,no,0.122,,,
+rule on known supernovae,SN 2018pi,SN IIP,,159.233145,0.230335,3806913020942306304,then,yes,0.464,,,
+rule on known supernovae,SN 2018ahe,SN IIP,,224.289638,19.699892,1237054455033721856,other time,no,0.125,,,
+rule on known supernovae,SN 2018bho,SN IIb,,222.796022,17.194207,1188229747849301120,then,no,0.214,,,
+rule on known supernovae,SN 2018bih,SN IIn,,277.682705,42.362308,2111697709911937792,then,no,0.163,,,
+rule on restless stars,,,ZTF20acwnlbz,124.913480,30.295144,708635381541138048,more than 400 days,no,0.296,,,
+rule on restless stars,,,ZTF22abzhrtd,129.156357,30.907279,709416962509417728,more than 400 days,no,0.148,,,
+rule on restless stars,,,ZTF19adarzrz,120.336382,32.696546,881211565541102208,more than 400 days,no,0.25,,,
+rule on restless stars,,,ZTF24abzzjor,122.712910,30.900754,877003597102493824,more than 400 days,no,0.154,,,
+rule on restless stars,,,ZTF18aaepcof,134.682385,30.771843,711666357141759104,more than 400 days,no,0.259,,,
+rule on restless stars,,,ZTF18aaebdjj,128.108095,30.251937,708060405678777216,more than 400 days,no,0.296,,,
+rule on restless stars,,,ZTF18aaayedu,120.482688,33.817309,905516308728086912,more than 400 days,no,0.125,,,
+rule on restless stars,,,ZTF18aacfkcs,139.693059,34.776226,714421733280898944,more than 400 days,no,0.308,,,
+rule on restless stars,,,ZTF20aapytzd,122.878106,31.790723,901131555140060544,more than 400 days,no,0.348,,,
+rule on restless stars,,,ZTF24abmeyun,125.146594,33.150383,901725600656675584,more than 400 days,no,0.259,,,
+rule on restless stars,,,ZTF20acpxioo,121.740392,34.890435,905878868391728128,more than 400 days,no,0.133,,,
+rule on restless stars,,,ZTF20aaoredi,122.459826,33.713797,902376820778359168,more than 400 days,no,0.242,,,
+rule on restless stars,,,ZTF20acwpock,139.597632,33.631858,701921213785607296,more than 400 days,no,0.143,,,
+rule on restless stars,,,ZTF19adceoxd,127.472295,32.770842,710780460006971392,more than 400 days,no,0.231,,,
+rule on restless stars,,,ZTF22aacolqx,129.370253,32.682321,709878173277672832,more than 400 days,no,0.172,,,
+rule on restless stars,,,ZTF18aaehlzg,121.511346,34.609384,905491118744442496,more than 400 days,no,0.258,,,
+rule on restless stars,,,ZTF18aagbczh,120.656329,30.309050,877661345573568128,more than 400 days,no,0.172,,,
+rule on restless stars,,,ZTF19adcbsem,128.486407,32.038976,710488780188076032,more than 400 days,no,0.28,,,
+rule on restless stars,,,ZTF18aadxasu,127.587142,33.073807,710793825945590272,more than 400 days,no,0.36,,,
+rule on restless stars,,,ZTF19adcdcgp,134.481065,33.148153,712953369862073728,more than 400 days,no,0.25,,,
+rule on restless stars,,,ZTF18aaedrww,125.190356,30.072863,708613872344999552,more than 400 days,no,0.292,,,
+rule on restless stars,,,ZTF20aaelzii,132.465648,30.426218,706538819024977408,more than 400 days,no,0.231,,,
+rule on restless stars,,,ZTF22ablbnqc,130.505470,32.064360,709963935184492672,more than 400 days,no,0.393,,,
+rule on restless stars,,,ZTF20aafxuih,134.295519,31.847606,711983875483622912,more than 400 days,no,0.077,,,
+rule on restless stars,,,ZTF20aapkuxi,128.131450,30.647997,708105038979145984,more than 400 days,no,0.15,,,
+rule on restless stars,,,ZTF18aaekplm,134.596633,33.123253,712952545228345600,more than 400 days,no,0.25,,,

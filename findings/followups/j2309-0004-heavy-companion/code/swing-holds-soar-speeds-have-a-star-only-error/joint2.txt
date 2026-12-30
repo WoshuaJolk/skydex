@@ -1,0 +1,13 @@
+one K and one mean speed for SDSS and SOAR; SOAR wavelength zero point free within the given range (km/s)
+  published  zero point ±   0.0: K 183.1±3.7 mean -71.8 SOAR shift -0.0  chi2 63.0 (SDSS 12.3, SOAR 50.7) for 16 dof
+  published  zero point ±   5.0: K 182.2±4.0 mean -70.4 SOAR shift -2.4  chi2 62.6 (SDSS 12.9, SOAR 49.5) for 16 dof
+  published  zero point ±  10.0: K 181.7±4.1 mean -69.6 SOAR shift -3.8  chi2 62.3 (SDSS 13.4, SOAR 48.8) for 16 dof
+  published  zero point ±  20.0: K 181.5±4.1 mean -69.1 SOAR shift -4.5  chi2 62.2 (SDSS 13.6, SOAR 48.5) for 16 dof
+  published  zero point ±1000.0: K 181.4±4.2 mean -69.0 SOAR shift -4.8  chi2 62.1 (SDSS 13.8, SOAR 48.3) for 16 dof
+  re-reduced zero point ±   0.0: K 197.6±3.7 mean -85.6 SOAR shift -0.0  chi2 64.3 (SDSS 17.0, SOAR 47.3) for 16 dof
+  re-reduced zero point ±   5.0: K 191.0±4.1 mean -78.3 SOAR shift -14.4  chi2 49.4 (SDSS 9.6, SOAR 31.4) for 16 dof
+  re-reduced zero point ±  10.0: K 186.2±4.3 mean -73.0 SOAR shift -24.6  chi2 38.7 (SDSS 9.6, SOAR 23.1) for 16 dof
+  re-reduced zero point ±  20.0: K 183.7±4.5 mean -70.3 SOAR shift -29.9  chi2 33.2 (SDSS 11.2, SOAR 19.7) for 16 dof
+  re-reduced zero point ±1000.0: K 182.6±4.5 mean -69.1 SOAR shift -32.3  chi2 30.8 (SDSS 12.3, SOAR 18.5) for 16 dof
+K held at 200, SOAR alone, mean free: published chi2, ours: [81.1, 44.7]
+our residuals for K 200: [ -9.   6.   4. -11. -19. -18. -25. -40. -49. -75. -54. -71.]

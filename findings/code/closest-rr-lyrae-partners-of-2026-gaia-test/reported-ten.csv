@@ -1,0 +1,18 @@
+star,camera_nm,toward_deg,distance_mas,fainter_by_mag,picture_year,orbit_closest,orbit_turn_deg,g_at_picture_minus_middle,would_slide_mas,weakest_mas,result
+AT And,562,75.3,221,2.50,2021.809,0.9870,0.8,,,,can't tell
+AT And,832,75.7,222,2.37,2021.809,0.9870,0.8,,,,can't tell
+AT Vir,562,220.1,37,0.0,2021.146,0.8342,9.6,0.136,16.33,1.38,not there as reported
+AT Vir,832,219.9,28,1.31,2021.146,0.8342,9.6,0.136,5.69,1.38,not there as reported
+BH Peg,562,196.4,39,2.79,2021.809,0.7768,12.9,0.145,2.43,0.47,not there as reported
+BH Peg,832,196.9,38,1.96,2021.809,0.7768,12.9,0.145,4.69,0.47,not there as reported
+DN Aqr,832,335.7,32,1.77,2021.552,0.8565,8.4,0.094,4.81,1.02,not there as reported
+IK Hya,562,99.5,20,1.73,2021.146,0.3166,39.0,0.107,3.06,0.23,can't tell
+IK Hya,832,102.8,24,1.92,2021.146,0.3166,39.0,0.107,3.17,0.23,can't tell
+IU Car,832,330.1,31,1.93,2021.714,0.9008,5.9,-0.441,6.73,1.00,not there as reported
+RR Gem,562,146.6,171,4.91,2021.805,0.9864,0.8,0.354,,,can't tell
+RR Gem,832,143.9,174,4.67,2021.805,0.9864,0.8,0.354,,,can't tell
+TT Cnc,562,22.2,31,2.20,2020.931,0.8591,8.2,0.112,3.26,0.65,not there as reported
+TT Cnc,832,17.0,37,2.35,2020.931,0.8591,8.2,0.112,3.44,0.65,not there as reported
+V0445 Oph,562,221.6,43,0.45,2021.155,0.4089,31.7,0.089,15.77,0.65,not there as reported
+V0445 Oph,832,221.6,27,1.23,2021.155,0.4089,31.7,0.089,6.06,0.65,not there as reported
+WZ Hya,832,136.0,51,3.41,2021.147,0.9054,5.6,0.155,1.83,0.40,not there as reported

@@ -1,0 +1,65 @@
+sheet,spectrum_of,line,what_it_was,planted_light,planted_width_kms,word,light,error,width_kms,width_lowest,width_highest
+01,2022-09-23,nitrogen 5755,the supernova,,,yes,219,21,0,0,361
+02,2022-09-23,helium 7065,planted beside the place,200,0,no,-11,9,,,
+03,2019-02-05,helium 7065,empty place,,,no,-4,3,,,
+04,2019-02-05,helium 7065,planted line,66,600,yes,54,7,700,557,849
+05,2019-02-05,helium 7065,planted line,46,1500,no,15,9,,,
+06,2022-09-27,nitrogen 5755,the supernova,,,yes,157,18,0,0,358
+07,2022-10-29,helium 7065,planted beside the place,211,0,no,2,8,,,
+08,2022-09-27,nitrogen 5755,planted beside the place,92,0,no,-2,7,,,
+09,2019-02-05,nitrogen 5755,planted line,199,1500,yes,174,21,1500,1324,1685
+10,2022-10-29,helium 7065,empty place,,,no,0,3,,,
+11,2019-02-05,helium 7065,planted beside the place,192,0,no,-3,4,,,
+12,2022-09-23,nitrogen 5755,planted line,84,0,yes,74,10,0,0,554
+13,2022-09-23,nitrogen 5755,planted line,95,300,yes,78,13,0,0,819
+14,2022-10-29,nitrogen 5755,planted line,101,1500,yes,97,10,1400,1231,1579
+15,2022-09-27,helium 7065,planted line,60,300,yes,60,10,0,0,818
+16,2022-09-27,nitrogen 5755,empty place,,,no,9,6,,,
+17,2019-02-05,helium 7065,planted line,79,300,yes,92,15,400,258,642
+18,2022-09-23,nitrogen 5755,planted beside the place,243,0,no,1,6,,,
+19,2019-02-05,nitrogen 5755,empty place,,,no,-11,8,,,
+20,2022-10-29,helium 7065,the supernova,,,yes,107,11,400,266,433
+21,2022-10-29,nitrogen 5755,the supernova,,,yes,139,12,300,266,332
+22,2022-10-29,helium 7065,planted line,39,0,yes,41,4,0,0,235
+23,2022-09-27,helium 7065,the supernova,,,unclear,51,17,0,0,358
+24,2022-09-27,helium 7065,empty place,,,no,-1,7,,,
+25,2022-10-29,helium 7065,planted line,60,300,yes,65,6,400,366,433
+26,2019-02-05,helium 7065,planted line,59,0,yes,57,5,0,0,163
+27,2019-02-05,nitrogen 5755,the supernova,,,yes,67,7,0,0,124
+28,2022-10-29,nitrogen 5755,planted line,250,600,yes,256,21,600,561,639
+29,2022-10-29,nitrogen 5755,planted line,112,300,yes,126,11,300,266,332
+30,2022-09-23,nitrogen 5755,empty place,,,no,-3,14,,,
+31,2022-09-27,helium 7065,planted line,251,600,yes,265,33,900,675,1109
+32,2019-02-05,nitrogen 5755,planted beside the place,207,0,no,-3,5,,,
+33,2022-09-23,helium 7065,planted line,76,300,yes,53,7,0,0,479
+34,2022-09-27,nitrogen 5755,empty place,,,no,7,7,,,
+35,2022-09-23,helium 7065,the supernova,,,yes,80,18,0,0,361
+36,2022-10-29,helium 7065,planted line,66,300,yes,70,6,400,366,433
+37,2022-09-27,helium 7065,planted line,76,0,yes,66,9,0,0,818
+38,2022-09-27,nitrogen 5755,planted line,53,300,yes,55,15,0,0,1310
+39,2022-09-23,helium 7065,planted line,198,600,yes,185,18,600,142,819
+40,2022-09-23,helium 7065,planted line,98,1500,no,39,20,,,
+41,2022-10-29,nitrogen 5755,planted line,39,300,yes,41,4,300,159,332
+42,2019-02-05,nitrogen 5755,planted line,73,0,yes,69,6,0,0,124
+43,2022-10-29,nitrogen 5755,planted beside the place,213,0,no,1,5,,,
+44,2022-09-23,helium 7065,planted line,97,0,yes,79,11,0,0,637
+45,2019-02-05,helium 7065,the supernova,,,yes,205,23,0,0,124
+46,2022-09-27,helium 7065,empty place,,,no,0,8,,,
+47,2019-02-05,helium 7065,empty place,,,no,-6,9,,,
+48,2019-02-05,nitrogen 5755,planted line,61,0,yes,55,5,0,0,163
+49,2019-02-05,nitrogen 5755,empty place,,,no,10,6,,,
+50,2022-09-27,nitrogen 5755,planted line,40,0,unclear,35,11,0,0,1011
+51,2022-09-23,nitrogen 5755,empty place,,,no,-15,11,,,
+52,2022-09-27,nitrogen 5755,planted line,37,1500,yes,30,12,0,0,1924
+53,2022-09-23,nitrogen 5755,planted line,45,1500,no,24,16,,,
+54,2022-09-23,nitrogen 5755,planted line,35,600,no,25,14,,,
+55,2022-10-29,nitrogen 5755,empty place,,,no,-1,2,,,
+56,2022-09-27,nitrogen 5755,planted line,40,0,yes,26,8,0,0,358
+57,2022-10-29,helium 7065,empty place,,,no,-12,7,,,
+58,2019-02-05,nitrogen 5755,planted line,97,600,yes,91,8,600,557,642
+59,2022-09-23,helium 7065,empty place,,,no,-5,8,,,
+60,2022-10-29,helium 7065,planted line,108,600,yes,110,10,700,657,743
+61,2022-09-23,helium 7065,empty place,,,no,7,7,,,
+62,2022-09-27,helium 7065,planted line,101,1500,yes,51,11,1000,450,1513
+63,2022-10-29,nitrogen 5755,empty place,,,no,-1,1,,,
+64,2022-09-27,helium 7065,planted at another color,213,0,no,-3,11,,,

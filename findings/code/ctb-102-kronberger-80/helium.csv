@@ -1,0 +1,52 @@
+star,ra_deg,dec_deg,k_mag,kind,member_share,in_marshall_2019_table_5,helium_word,helium_4763_percent,error_4763,helium_309_percent,error_309,line_4052_word,line_4052_percent,error_4052,second_agent_4763,second_error_4763,second_agent_309,second_error_309
+M01,317.782813,52.415418,7.700,member or marked star,1.00,,none,-0.5,1.3,,,none,2.4,2.0,,,,
+B,317.963285,52.379799,8.736,member or marked star,,yes,clear,70.7,1.9,56.0,4.0,clear,44.4,2.9,73.1,3.1,61.8,6.8
+M03,317.937340,52.375703,8.657,member or marked star,1.00,yes,none,7.2,1.1,,,too few,23.2,3.7,,,,
+M04,317.909185,52.596873,8.788,member or marked star,0.95,,none,0.3,1.6,,,none,3.1,2.0,,,,
+M05,318.105348,52.397769,9.009,member or marked star,1.00,yes,none,1.6,1.4,,,can't tell,7.4,2.2,,,,
+M06,318.702319,52.571419,9.171,member or marked star,,yes,none,-1.3,1.6,,,none,-2.8,1.8,,,,
+M07,318.015193,52.270578,9.582,member or marked star,1.00,yes,none,-0.3,1.6,,,none,2.2,3.6,,,,
+M08,318.275660,52.501445,9.631,member or marked star,1.00,,none,0.2,1.3,,,none,-6.9,3.2,,,,
+A,317.968753,52.363282,10.082,member or marked star,0.94,yes,clear,91.2,2.2,48.0,5.0,clear,28.8,3.6,106.6,4.9,48.8,4.9
+M10,317.949878,52.417630,9.962,member or marked star,1.00,,none,-2.2,1.2,,,none,1.1,2.7,,,,
+M11,317.806320,52.239235,10.232,member or marked star,0.87,,none,-1.4,1.5,,,none,1.4,1.9,,,,
+M12,317.994684,52.372649,10.419,member or marked star,1.00,,none,0.2,1.4,,,too few,2.1,5.5,,,,
+D,318.281658,52.426244,10.432,member or marked star,,,clear,116.0,3.5,68.0,8.0,clear,34.5,3.7,124.2,7.9,73.6,14.1
+M14,317.864592,52.347754,10.300,member or marked star,1.00,,none,-1.9,1.4,,,none,0.7,2.9,,,,
+M15,317.977882,52.473751,11.142,member or marked star,1.00,,none,-0.2,1.3,,,hint,15.7,4.2,,,,
+M16,318.231829,52.549337,10.783,member or marked star,1.00,,none,-0.4,1.9,,,none,1.8,3.0,,,,
+C,317.842664,52.362912,10.909,member or marked star,1.00,,clear,86.9,2.5,80.0,4.0,clear,30.9,4.9,,,,
+F01,319.685804,52.500636,7.079,other star 40 to 120 arcminutes away,,,none,-0.3,1.1,,,none,1.5,1.4,,,,
+F02,317.969727,53.083522,8.526,other star 40 to 120 arcminutes away,,,none,0.1,1.2,,,none,-4.7,1.6,,,,
+F03,315.268775,52.921883,8.373,other star 40 to 120 arcminutes away,,,none,-0.5,1.3,,,none,-0.7,1.0,,,,
+F04,318.384430,51.157833,8.339,other star 40 to 120 arcminutes away,,,none,-0.3,1.3,,,none,-0.4,1.0,,,,
+F05,316.588874,52.165751,8.762,other star 40 to 120 arcminutes away,,,none,-1.2,1.4,,,none,1.1,1.2,,,,
+F06,319.014651,54.044835,8.575,other star 40 to 120 arcminutes away,,,none,-1.2,1.3,,,none,-3.8,2.0,,,,
+F07,318.248631,51.704960,8.889,other star 40 to 120 arcminutes away,,,none,-0.5,1.2,,,none,0.3,1.1,,,,
+F08,316.938416,53.270198,9.267,other star 40 to 120 arcminutes away,,,none,-0.5,1.4,,,none,0.9,1.6,0.1,1.3,5.5,2.1
+F09,320.669009,53.294782,9.617,other star 40 to 120 arcminutes away,,,none,-1.1,1.3,,,none,0.1,1.2,,,,
+F10,320.409477,52.821791,10.020,other star 40 to 120 arcminutes away,,,none,0.0,1.3,,,none,0.1,1.6,0.1,1.2,2.1,1.9
+F11,316.152264,50.926475,10.050,other star 40 to 120 arcminutes away,,,none,-2.2,1.4,,,none,0.1,1.5,-2.9,1.5,4.3,2.1
+F12,317.381060,51.281215,10.028,other star 40 to 120 arcminutes away,,,none,-0.8,1.4,,,none,1.1,1.2,,,,
+F13,319.872256,53.543056,10.075,other star 40 to 120 arcminutes away,,,none,0.3,1.6,,,none,-0.2,1.7,,,,
+F14,320.225747,53.145167,10.317,other star 40 to 120 arcminutes away,,,none,2.7,1.6,,,none,-0.5,2.1,,,,
+F15,318.112100,51.349202,10.493,other star 40 to 120 arcminutes away,,,none,-0.7,1.5,,,none,0.4,1.2,-0.8,1.4,0.3,2.8
+F16,320.072835,53.120477,10.523,other star 40 to 120 arcminutes away,,,none,-2.4,1.5,,,none,-0.1,2.1,,,,
+F17,317.379091,54.108057,10.678,other star 40 to 120 arcminutes away,,,none,-2.4,1.5,,,none,-0.7,1.6,-2.3,1.7,-2.8,1.8
+N01,318.012283,52.434687,7.626,other star within 15 arcminutes,,,none,-2.0,1.1,,,none,-5.3,1.7,,,,
+N02,318.066708,52.153278,8.301,other star within 15 arcminutes,,,none,-1.0,1.2,,,none,-2.1,1.9,,,,
+N03,318.185892,52.450027,8.528,other star within 15 arcminutes,,,none,1.4,1.3,,,none,-3.9,1.6,,,,
+N04,317.949837,52.211883,8.643,other star within 15 arcminutes,,,none,-1.4,1.1,,,none,1.9,2.1,-2.1,0.8,-1.2,3.7
+N05,318.187247,52.479147,8.868,other star within 15 arcminutes,,,none,-0.9,1.2,,,none,-2.4,1.6,,,,
+N06,317.934938,52.144972,8.661,other star within 15 arcminutes,,,none,-0.8,1.2,,,none,0.7,1.8,,,,
+N07,317.963431,52.228300,9.418,other star within 15 arcminutes,,,none,-0.9,1.1,,,none,-2.2,1.7,,,,
+N08,317.605344,52.380921,9.857,other star within 15 arcminutes,,,none,-0.5,1.6,,,none,0.1,1.9,,,,
+N09,317.796917,52.261896,9.946,other star within 15 arcminutes,,,none,-0.4,1.3,,,none,-1.0,1.6,-0.2,1.1,0.5,1.9
+N10,317.754650,52.475344,10.120,other star within 15 arcminutes,,,none,0.1,1.4,,,none,-4.6,2.0,,,,
+N11,317.954752,52.387149,10.047,other star within 15 arcminutes,,,none,-0.6,1.8,,,none,-1.4,2.8,-0.2,1.3,3.2,2.3
+N12,317.866498,52.574045,10.100,other star within 15 arcminutes,,,none,-0.7,1.0,,,none,-1.1,1.5,,,,
+N13,317.856948,52.449897,9.998,other star within 15 arcminutes,,,none,-2.3,1.2,,,none,1.1,2.3,,,,
+N14,317.660021,52.398682,10.257,other star within 15 arcminutes,,,none,-1.3,1.3,,,none,-1.0,1.6,,,,
+N15,318.156190,52.439473,10.469,other star within 15 arcminutes,,,none,-0.2,1.6,,,none,-0.3,3.6,,,,
+N16,317.646736,52.305265,10.606,other star within 15 arcminutes,,,none,-0.0,3.0,,,can't tell,1.7,4.4,,,,
+N17,318.081145,52.161395,10.727,other star within 15 arcminutes,,,none,2.3,1.8,,,none,-8.3,2.9,1.5,1.8,-0.3,2.3

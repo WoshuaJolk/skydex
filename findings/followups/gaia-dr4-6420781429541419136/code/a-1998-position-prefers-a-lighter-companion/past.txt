@@ -1,0 +1,13 @@
+measured  UCAC5 8.4 -17.7 (+-1.0) | SPM4 7.5 -20.3 (+-1.2,1.3)
+P   7.0 chi2 192.6 companion 1.09 | UCAC interval 8.58 -16.92 cost 0.6 | SPM interval 8.54 -16.82 cost 7.8 | own motion 8.54 -16.87
+P   8.0 chi2 184.3 companion 1.25 | UCAC interval 8.72 -16.70 cost 1.1 | SPM interval 8.67 -16.82 cost 8.0 | own motion 8.67 -16.80
+P   9.0 chi2 182.0 companion 1.41 | UCAC interval 8.73 -16.91 cost 0.7 | SPM interval 8.74 -16.89 cost 7.9 | own motion 8.78 -16.74
+P  10.0 chi2 181.7 companion 1.57 | UCAC interval 8.92 -16.82 cost 1.0 | SPM interval 9.00 -16.50 cost 10.0 | own motion 8.88 -16.69
+P  11.0 chi2 182.1 companion 1.72 | UCAC interval 9.21 -16.49 cost 2.1 | SPM interval 8.97 -16.66 cost 9.2 | own motion 8.97 -16.65
+P  12.0 chi2 182.7 companion 1.86 | UCAC interval 9.40 -16.18 cost 3.3 | SPM interval 9.19 -16.42 cost 10.7 | own motion 9.05 -16.62
+P  13.3 chi2 183.7 companion 2.05 | UCAC interval 9.44 -16.07 cost 3.7 | SPM interval 9.18 -16.36 cost 11.0 | own motion 9.16 -16.59
+P  15.0 chi2 184.8 companion 2.26 | UCAC interval 9.38 -16.27 cost 3.0 | SPM interval 9.12 -16.74 cost 9.2 | own motion 9.26 -16.55
+P  18.0 chi2 186.6 companion 2.60 | UCAC interval 9.43 -16.65 cost 2.2 | SPM interval 9.39 -16.43 cost 11.2 | own motion 9.43 -16.50
+P  22.0 chi2 188.3 companion 2.99 | UCAC interval 10.04 -16.23 cost 4.8 | SPM interval 9.25 -17.11 cost 8.0 | own motion 9.60 -16.46
+P  30.0 chi2 190.5 companion 3.60 | UCAC interval 10.88 -14.97 cost 13.6 | SPM interval 9.94 -16.35 cost 13.1 | own motion 9.85 -16.41
+P  45.0 chi2 192.6 companion 4.37 | UCAC interval 11.28 -14.14 cost 21.0 | SPM interval 9.90 -17.25 cost 9.3 | own motion 10.13 -16.37

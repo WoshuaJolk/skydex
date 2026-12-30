@@ -1,0 +1,12 @@
+no change                              TESS chi2  368.2 (10) Gaia  247.5 (88) sum 615.8 [ 0.06 -3.01] | predicts 2015..2020: [9. 8. 7. 6. 4. 3.]
+steady change (parabola)               TESS chi2  309.1 (10) Gaia  298.0 (88) sum 607.1 [ 0.88 -3.11 -0.86] | predicts 2015..2020: [3. 3. 4. 4. 4. 3.]
+planet, circular, 3-12 yr              TESS chi2   27.9 (10) Gaia   86.4 (88) sum 114.3 [ -1.95 -14.17   0.    17.06  11.08   0.     5.     0.97] | predicts 2015..2020: [52. 39. 24. 11.  2. -2.]
+planet, any ellipse, 3-12 yr           TESS chi2   11.0 (10) Gaia   77.1 (88) sum 88.1 [-10.06 -15.35   0.    34.45  12.     0.9    5.66  -0.12] | predicts 2015..2020: [ 54.  44.  33.  20.   6. -10.]
+one companion, any ellipse, 3-60 yr    TESS chi2   10.9 (10) Gaia   77.2 (88) sum 88.1 [-10.7  -15.94   0.    47.82  12.65   0.95   5.84   0.88] | predicts 2015..2020: [ 54.  44.  33.  20.   5. -10.]
+planet, circular + parabola            TESS chi2    6.4 (10) Gaia   81.5 (88) sum 87.9 [-1.7  -2.44  4.62 10.38  7.32  0.    4.91  0.93] | predicts 2015..2020: [51. 45. 32. 16.  3. -4.]
+planet, ellipse + parabola             TESS chi2    6.1 (10) Gaia   78.4 (88) sum 84.5 [-3.02 -0.53  5.93 11.17  6.43  0.36 -1.95  0.96] | predicts 2015..2020: [50. 45. 37. 25.  7. -7.]
+one sudden change of period            TESS chi2  353.2 (10) Gaia   75.3 (88) sum 428.5 [-0.36 -2.06  1.61 31.05] | predicts 2015..2020: [56. 44. 32. 19.  7.  2.]
+TESS ONLY planet, circular             TESS chi2    6.2 (10) Gaia  245.1 (88) sum 251.3 [ 1.82 -1.47  0.    6.74  6.47  0.    3.6   0.06] | predicts 2015..2020: [ 4. 10. 12.  8.  1. -3.]
+TESS ONLY planet, ellipse              TESS chi2    5.8 (10) Gaia  275.0 (88) sum 280.7 [ 3.250e+00 -1.180e+00  0.000e+00  1.849e+01  6.140e+00  9.000e-01
+  3.180e+00  1.000e-02] | predicts 2015..2020: [ 2.  6. 10. 13. 12. -3.]
+TESS ONLY parabola                     TESS chi2  101.2 (10) Gaia  944.3 (88) sum 1045.5 [ 5.08 -1.61 -6.27] | predicts 2015..2020: [-43. -31. -21. -12.  -6.  -0.]

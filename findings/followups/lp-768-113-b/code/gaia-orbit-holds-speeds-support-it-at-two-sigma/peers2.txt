@@ -1,0 +1,5 @@
+LP 768-113: odds 4.60 node 6.37; correlated 0.94 3.71
+all                          stars 48, records 146 | odds >= star 14 (9.6%) | node >= star 5 (3.4%) | both 5 (3.4%) | correlated model: odds 18 (12.3%) node 8 (5.5%) | 95% of odds 13.0
+H-alpha above 1.1 (active)   stars 5, records 14 | odds >= star 0 (0.0%) | node >= star 0 (0.0%) | both 0 (0.0%) | correlated model: odds 2 (14.3%) node 1 (7.1%) | 95% of odds 3.3
+rotation under 40 d          stars 17, records 56 | odds >= star 6 (10.7%) | node >= star 2 (3.6%) | both 2 (3.6%) | correlated model: odds 8 (14.3%) node 3 (5.4%) | 95% of odds 6.5
+unscaled scatter over 5 m/s  stars 25, records 72 | odds >= star 12 (16.7%) | node >= star 4 (5.6%) | both 4 (5.6%) | correlated model: odds 16 (22.2%) node 7 (9.7%) | 95% of odds 18.0

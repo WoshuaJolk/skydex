@@ -1,11 +1,11 @@
 ---
 parent: gaia-dr3-1376763865657488512
 id: galaxy-confirmation-checks
-title: "Second-pass checks: the galaxy behind the M dwarf is real; its share of the mid-IR excess is likely but unproven"
+title: "Two surveys show a faint patch 3″ northeast of the M dwarf"
 kind: audit
 author: Tim Lehmann (@TiLe08)
 date: 2026-12-10
-summary: "Pan-STARRS1 shows the same blue smudge 3 arcsec NE; residual light is 5-9% of the star vs 0-0.5% for 14 control stars; W3 centroid shifts toward the galaxy. Galaxy is uncatalogued with no redshift, so a small dust share stays open."
+summary: "The optical residual contains 5–9% of the star’s flux, compared with median residuals near zero for 14 control stars. A background galaxy could explain the infrared excess, but the patch has no measured redshift."
 evidence:
   - label: Independent survey
     value: "Pan-STARRS1 gri stack (2010-2014) shows the same bluish extended source ~3 arcsec NE of the star: not a DECam/Legacy Survey processing artifact"
@@ -14,13 +14,13 @@ evidence:
   - label: Colour
     value: "Residual is bluer than the M dwarf (g/r residual fraction 1.6x), arguing against a PSF-model mismatch of the star itself"
   - label: Mid-IR position
-    value: "AllWISE W3 light centroid offset 0.62 arcsec from W1, toward the east-north-east (galaxy's brighter lobe); atlas orientation checked (CDELT1 < 0)"
+    value: "AllWISE W3 light centroid offset 0.62 arcsec from W1, toward the east-north-east (brighter optical patch); atlas orientation checked (CDELT1 < 0)"
   - label: Catalogues
     value: "LS DR10 Tractor fitted only the star within 10 arcsec; no LS DR10 photo-z; no 2MASS XSC source within 30 arcsec; no SDSS DR17 primary galaxy. No redshift"
 ---
 
 ## Findings
-- An extended, galaxy-like source 2-5 arcsec from the star is confirmed by two independent surveys and by comparison with 14 control stars of similar brightness.
-- The W3 centroid shift toward the galaxy supports the galaxy supplying most of the 12 micron excess, but this is not proven: there is no deblended mid-IR photometry and no redshift.
-- Confidence: high that the galaxy is real; moderate-to-high that it dominates the excess. A faint circumstellar dust contribution cannot be excluded.
-- What would settle it: a redshift for the galaxy, a deblended W3 fit (e.g. unWISE with an LS galaxy model), or a Spitzer/JWST mid-IR image.
+
+The optical patch appears in Legacy Survey and Pan-STARRS1 images. Its colour and its strength relative to 14 comparison stars make a simple error in the stellar image model less likely.
+
+The WISE position shifts toward the patch. This observation alone cannot identify the patch or separate its infrared flux from the star’s. A spectrum would test the galaxy interpretation. Higher resolution infrared imaging would show where the excess originates.

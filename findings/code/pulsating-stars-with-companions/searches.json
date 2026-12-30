@@ -1,0 +1,30 @@
+{
+ "objects": "SB 796 (ASASSN-V J020229.07-402226.1), V1397 Cyg",
+ "date": "2026-12-25",
+ "question": "Has anyone published a companion, an orbit or pulse timing for either star?",
+ "nasa_ads": {
+  "date": "2026-12-25",
+  "queries": [
+   {"query": "full:\"SB 796\" AND full:\"RR Lyrae\"", "papers": 1, "which": "2019MNRAS.482.5327G"},
+   {"query": "names of ASASSN-V J020229.07-402226.1, full text", "papers": 1, "which": "arXiv:2612.03525"},
+   {"query": "(full:\"V1397 Cyg\" OR full:\"V1397 Cygni\")", "papers": 1, "which": "2014A&A...566A..37G, on metal content"},
+   {"query": "RR Lyrae stars in binaries with light-travel time or O-C in the abstract", "papers": 153, "which": "among them 2026ApJ..1006..126L on IY Lyr"},
+   {"query": "full:\"4958223672295639040\" (SB 796)", "papers": 1, "which": "arXiv:2612.03525"},
+   {"query": "full:\"1981006115714214912\" (V1397 Cyg)", "papers": 0, "which": "none"},
+   {"query": "full:\"4373465352415301632\"", "papers": 19, "which": "control: Gaia BH1 is found"}
+  ]
+ },
+ "searches": [
+  {"service": "Papers read", "query": "arXiv:1810.09501 (SB 796)", "result": "type c RR Lyrae star, mean velocity 248.7 km/s from CORALIE (December 2017 to February 2018), period varies by about 3e-6 d; no companion named. Its table 6 gives Gaia source 4958223672295639040, the star of this entry"},
+  {"service": "Papers read", "query": "arXiv:2612.03525 (Gaia DR4, RR Lyrae stars)", "result": "SB 796 is one of 32 panels in figure C.1, velocity residuals of RR Lyrae stars that Gaia DR4 flags as non-single; only its Gaia number and signal to noise 0.6 (threshold 3.5) are printed. No orbit, companion mass or timing for it anywhere in the text or tables"},
+  {"service": "Papers read", "query": "arXiv:2605.05708, arXiv:1502.01318, arXiv:2105.03750; abstract of arXiv:2509.20473", "result": "neither star named"},
+  {"service": "Papers searched", "query": "both Gaia numbers and names in the text of arXiv:2612.03559 (Gaia DR4, Cepheids), 2612.03531, 2612.15890, 2612.30798, 2612.29369, 2612.21716, 2612.09075", "result": "neither star"},
+  {"service": "arXiv", "query": "all:\"SB 796\"; all:\"V1397 Cyg\"; Cepheids or RR Lyrae stars with light-travel time, pulsation timing or astrometric orbit in the abstract (21 papers)", "result": "only arXiv:1810.09501 for SB 796, nothing for V1397 Cyg"},
+  {"service": "Gaia DR4", "query": "nss_two_body_orbit, nss_masses, nss_multiple_orbits by source_id", "result": "sky orbits and masses of both stars; neither in nss_multiple_orbits"},
+  {"service": "Gaia DR4", "query": "vari_cepheid, bulk file for region 31233, row of V1397 Cyg", "result": "fundamental-mode Cepheid, 4.638589 d; the columns for a velocity orbit (period, eccentricity, amplitude, periastron) are empty"},
+  {"service": "VizieR (CfA)", "query": "2 and 3 arcseconds around both stars; the search in all tables stopped after 115 seconds and is incomplete", "result": "survey and variable-star tables; no orbit. VSX lists SB 796 as a contact binary of 0.5317 d. Control: TU UMa is found"},
+  {"service": "SIMBAD (CfA mirror)", "query": "SB 796 by name", "result": "RR Lyrae star at 30.62111, -40.37393. Control: RR Lyr is found. V1397 Cyg not checked"},
+  {"service": "Skydex", "query": "positions in entries and tables, 25 December 2026", "result": "neither star. Control: TYC 7662-1647-1 is found"}
+ ],
+ "not_checked": ["SIMBAD for V1397 Cyg", "online tables of the Gaia DR4 papers"]
+}

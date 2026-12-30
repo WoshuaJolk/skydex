@@ -1,0 +1,26 @@
+star,type,peak_erg_s,energy_erg,duration_d,source
+TV Col,micronova,0.8e34,1.2e38,0.52,arXiv:2402.00553
+EI UMa,micronova,1.9e34,2.6e38,0.36,arXiv:2402.00553
+ASASSN-19bh,micronova,3.4e34,11.6e38,6.96,arXiv:2402.00553
+CP Pup,micronova,0.32e34,0.6e38,0.8,arXiv:2402.00553
+PBC J0801.2-4625,micronova,2.94e34,3.3e39,2,arXiv:2612.31075 table 3
+DW Cnc,micronova,6.6e33,6.38e38,3,arXiv:2612.31075 table 3 (energy is a lower limit)
+V515 And,micronova,2.7e33,6.0e37,1.001,arXiv:2612.31075 table 3
+V515 And,micronova,1.9e33,2.9e37,1.019,arXiv:2612.31075 table 3
+IGR J17014-4306,micronova,9.3e33,3.25e38,1.56,arXiv:2612.31075 table 3
+CTCV J0333-4451,magnetic gating,0.9e32,13.2e35,0.58,arXiv:2402.00553
+TW Pic,magnetic gating,1.5e32,1.9e35,0.05,arXiv:2402.00553
+MV Lyr,magnetic gating,3.0e32,8.7e35,0.12,arXiv:2402.00553
+V1025 Cen,magnetic gating,0.9e32,4.6e35,0.36,arXiv:2402.00553
+PB 6108,magnetic gating,1.4e32,5.4e35,0.3,arXiv:2612.31075 table 3
+V1504 Cyg,dwarf nova,3.6e32,4.4e37,4.3,arXiv:2612.31075 table 3
+IX Dra,dwarf nova,2.2e32,2.5e37,3.9,arXiv:2612.31075 table 3
+WX Hyi,dwarf nova,1.5e32,1.3e37,2.8,arXiv:2612.31075 table 3
+SS UMi,dwarf nova,8.8e31,8.9e36,3.8,arXiv:2612.31075 table 3
+FS Aur,dwarf nova,1.3e32,2.0e37,5.7,arXiv:2612.31075 table 3
+YZ Cnc,dwarf nova,3.7e32,6.8e37,5.8,arXiv:2612.31075 table 3
+V485 Cen,dwarf nova,4.7e31,4.5e36,3.8,arXiv:2612.31075 table 3
+VW Hyi,dwarf nova,2.4e32,3.2e37,6.2,arXiv:2612.31075 table 3
+X Leo,dwarf nova,8.0e32,1.8e38,6.6,arXiv:2612.31075 table 3
+BI Ori,dwarf nova,3.7e32,8.5e37,7.0,arXiv:2612.31075 table 3
+AT Cnc,dwarf nova,6.9e32,2.1e38,7.7,arXiv:2612.31075 table 3

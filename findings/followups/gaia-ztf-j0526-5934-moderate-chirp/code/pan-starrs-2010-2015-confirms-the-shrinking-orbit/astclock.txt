@@ -1,0 +1,35 @@
+601 F51 observations before 2015
+asteroid 20000 MJD(UTC) 55203.51684 obsTime minus UTC 34.0 s, exposure 60 s, distance 0.03 arcsec, decimals 6
+asteroid 20000 MJD(UTC) 55284.36603 obsTime minus UTC 34.0 s, exposure 30 s, distance 0.07 arcsec, decimals 6
+asteroid 15000 MJD(UTC) 55413.51154 obsTime minus UTC 34.0 s, exposure 40 s, distance 0.13 arcsec, decimals 6
+asteroid 25000 MJD(UTC) 55413.56924 obsTime minus UTC 34.0 s, exposure 30 s, distance 0.21 arcsec, decimals 6
+asteroid 50000 MJD(UTC) 55432.30689 obsTime minus UTC 34.0 s, exposure 30 s, distance 0.07 arcsec, decimals 6
+asteroid 20000 MJD(UTC) 55585.51885 obsTime minus UTC 34.0 s, exposure 45 s, distance 0.06 arcsec, decimals 6
+asteroid 20000 MJD(UTC) 55590.31850 obsTime minus UTC 34.0 s, exposure 43 s, distance 0.05 arcsec, decimals 6
+asteroid 30000 MJD(UTC) 55723.60812 obsTime minus UTC 34.4 s, exposure 30 s, distance 0.15 arcsec, decimals 5
+asteroid 40000 MJD(UTC) 55745.36126 obsTime minus UTC 33.7 s, exposure 40 s, distance 0.14 arcsec, decimals 5
+asteroid 25000 MJD(UTC) 55903.49135 obsTime minus UTC 34.1 s, exposure 30 s, distance 0.16 arcsec, decimals 5
+asteroid 25000 MJD(UTC) 55967.29896 obsTime minus UTC 34.0 s, exposure 30 s, distance 0.06 arcsec, decimals 5
+asteroid 20000 MJD(UTC) 55969.24148 obsTime minus UTC 34.0 s, exposure 45 s, distance 0.04 arcsec, decimals 6
+asteroid 25000 MJD(UTC) 56033.25588 obsTime minus UTC 34.4 s, exposure 30 s, distance 0.09 arcsec, decimals 5
+asteroid 50000 MJD(UTC) 56176.25264 obsTime minus UTC 35.0 s, exposure 30 s, distance 0.03 arcsec, decimals 6
+asteroid 50000 MJD(UTC) 56176.26393 obsTime minus UTC 35.0 s, exposure 30 s, distance 0.03 arcsec, decimals 6
+asteroid 40000 MJD(UTC) 56224.60266 obsTime minus UTC 37.0 s, exposure 45 s, distance 0.04 arcsec, decimals 6
+asteroid 40000 MJD(UTC) 56243.38101 obsTime minus UTC 35.2 s, exposure 43 s, distance 0.07 arcsec, decimals 5
+asteroid 25000 MJD(UTC) 56292.58440 obsTime minus UTC 34.6 s, exposure 30 s, distance 0.13 arcsec, decimals 5
+asteroid 15000 MJD(UTC) 56351.29144 obsTime minus UTC 35.1 s, exposure 45 s, distance 0.04 arcsec, decimals 5
+asteroid 20000 MJD(UTC) 56360.37869 obsTime minus UTC 35.0 s, exposure 43 s, distance 0.01 arcsec, decimals 6
+asteroid 50000 MJD(UTC) 56477.42230 obsTime minus UTC 35.0 s, exposure 40 s, distance 0.22 arcsec, decimals 6
+asteroid 50000 MJD(UTC) 56489.36957 obsTime minus UTC 35.0 s, exposure 40 s, distance 0.07 arcsec, decimals 6
+asteroid 7000 MJD(UTC) 56676.44728 obsTime minus UTC 34.8 s, exposure 40 s, distance 0.17 arcsec, decimals 5
+asteroid 45000 MJD(UTC) 56715.28272 obsTime minus UTC 34.7 s, exposure 40 s, distance 0.07 arcsec, decimals 5
+asteroid 15000 MJD(UTC) 56732.63499 obsTime minus UTC 35.4 s, exposure 45 s, distance 0.04 arcsec, decimals 5
+asteroid 20000 MJD(UTC) 56734.29988 obsTime minus UTC 35.3 s, exposure 45 s, distance 0.07 arcsec, decimals 5
+asteroid 5000 MJD(UTC) 56784.34571 obsTime minus UTC 34.8 s, exposure 45 s, distance 0.20 arcsec, decimals 5
+asteroid 15000 MJD(UTC) 56811.37190 obsTime minus UTC 35.3 s, exposure 45 s, distance 0.14 arcsec, decimals 5
+asteroid 15000 MJD(UTC) 56811.38449 obsTime minus UTC 34.6 s, exposure 45 s, distance 0.14 arcsec, decimals 5
+asteroid 60000 MJD(UTC) 56882.30337 obsTime minus UTC 35.3 s, exposure 45 s, distance 0.19 arcsec, decimals 5
+asteroid 70000 MJD(UTC) 56884.45163 obsTime minus UTC 34.9 s, exposure 45 s, distance 0.09 arcsec, decimals 5
+asteroid 35000 MJD(UTC) 56999.43036 obsTime minus UTC 35.4 s, exposure 45 s, distance 0.08 arcsec, decimals 5
+asteroid 35000 MJD(UTC) 57001.46202 obsTime minus UTC 34.9 s, exposure 45 s, distance 0.11 arcsec, decimals 5
+median 34.801919711753726 33

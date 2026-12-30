@@ -1,0 +1,12 @@
+1998.9-1999.5 6 mean 15.8 sd 11.9
+1999.8-2000.6 7 mean 24.1 sd 15.7
+2000.8-2001.5 7 mean 3.4 sd 7.0
+2002.0-2003.5 6 mean 5.2 sd 5.8
+2003.9-2005.5 4 mean 4.2 sd 5.5
+2006.9-2007.5 2 mean 8.7 sd 10.3
+observed change -15.5
+P 4400 K 23.8 peak 2017.57, earlier peak 2005.53 | early speeds: predicted change 1999-2000 to 2002-05 35 m/s | amplitude found (1 = as predicted) -0.30+-0.14; lnL(orbit)-lnL(flat) -17.3; over the fit error -22.8 to -9.7
+P 4650 K 28.7 peak 2017.73, earlier peak 2005.00 | early speeds: predicted change 1999-2000 to 2002-05 44 m/s | amplitude found (1 = as predicted) -0.30+-0.12; lnL(orbit)-lnL(flat) -20.1; over the fit error -26.1 to -14.7
+P 4860 K 30.9 peak 2017.92, earlier peak 2004.61 | early speeds: predicted change 1999-2000 to 2002-05 46 m/s | amplitude found (1 = as predicted) -0.33+-0.12; lnL(orbit)-lnL(flat) -20.1; over the fit error -25.0 to -14.6
+with the published K 19.8
+P 4650 K 28.7 peak 2017.73, earlier peak 2005.00 | early speeds: predicted change 1999-2000 to 2002-05 44 m/s | amplitude found (1 = as predicted) -0.44+-0.17; lnL(orbit)-lnL(flat) -14.3; over the fit error -14.6 to -14.0

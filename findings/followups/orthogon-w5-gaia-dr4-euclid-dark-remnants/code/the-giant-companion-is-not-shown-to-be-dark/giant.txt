@@ -1,0 +1,77 @@
+correction 0.000 host 1.10: sky/speed ratio 1.101 +- 0.027, dark costs 16.0 | dark: companion 2.26, parallax 0.379, free: parallax 0.354
+     two equal normal stars         against dark  +15.2 companion 2.12 host 0.93 ratio 0.970
+     three equal normal stars       against dark   +2.5 companion 2.24 host 1.08 ratio 0.993
+     one normal star                against dark  +41.5 companion 2.25 host 1.05 ratio 0.922
+     normal star + .8 white dwarf   against dark  +18.4 companion 2.05 host 0.86 ratio 0.970
+     normal star + 1.2 white dwarf  against dark   +4.4 companion 2.17 host 1.00 ratio 0.991
+correction 0.000 host 1.46: sky/speed ratio 1.101 +- 0.027, dark costs 16.0 | dark: companion 2.53, parallax 0.379, free: parallax 0.354
+     two equal normal stars         against dark  +26.4 companion 2.36 host 1.22 ratio 0.954
+     three equal normal stars       against dark   +5.1 companion 2.51 host 1.42 ratio 0.987
+     one normal star                against dark  +45.0 companion 2.53 host 1.41 ratio 0.917
+     normal star + .8 white dwarf   against dark  +45.0 companion 2.53 host 1.41 ratio 0.917
+     normal star + 1.2 white dwarf  against dark  +13.5 companion 2.38 host 1.26 ratio 0.976
+correction 0.028 host 1.10: sky/speed ratio 1.020 +- 0.023, dark costs 0.7 | dark: companion 2.24, parallax 0.359, free: parallax 0.354
+     two equal normal stars         against dark   +6.8 companion 2.21 host 1.06 ratio 0.958
+     three equal normal stars       against dark   +0.7 companion 2.23 host 1.09 ratio 0.992
+     one normal star                against dark  +25.2 companion 2.24 host 1.06 ratio 0.909
+     normal star + .8 white dwarf   against dark   +9.7 companion 2.10 host 0.93 ratio 0.958
+     normal star + 1.2 white dwarf  against dark   +1.6 companion 2.21 host 1.06 ratio 0.986
+correction 0.028 host 1.46: sky/speed ratio 1.020 +- 0.023, dark costs 0.7 | dark: companion 2.51, parallax 0.359, free: parallax 0.354
+     two equal normal stars         against dark  +14.6 companion 2.36 host 1.25 ratio 0.946
+     three equal normal stars       against dark   +1.6 companion 2.51 host 1.44 ratio 0.985
+     one normal star                against dark  +28.1 companion 2.52 host 1.42 ratio 0.904
+     normal star + .8 white dwarf   against dark  +28.1 companion 2.52 host 1.42 ratio 0.904
+     normal star + 1.2 white dwarf  against dark   +6.6 companion 2.45 host 1.36 ratio 0.962
+correction 0.050 host 1.10: sky/speed ratio 0.964 +- 0.021, dark costs 2.8 | dark: companion 2.22, parallax 0.344, free: parallax 0.354
+     two equal normal stars         against dark   -2.5 companion 2.23 host 1.09 ratio 0.953
+     three equal normal stars       against dark   -1.1 companion 2.23 host 1.11 ratio 0.991
+     one normal star                against dark   +7.4 companion 2.23 host 1.07 ratio 0.899
+     normal star + .8 white dwarf   against dark   -1.0 companion 2.19 host 1.04 ratio 0.938
+     normal star + 1.2 white dwarf  against dark   -2.1 companion 2.25 host 1.13 ratio 0.981
+correction 0.050 host 1.46: sky/speed ratio 0.964 +- 0.021, dark costs 2.8 | dark: companion 2.49, parallax 0.344, free: parallax 0.354
+     two equal normal stars         against dark   +2.0 companion 2.46 host 1.38 ratio 0.921
+     three equal normal stars       against dark   -2.0 companion 2.50 host 1.46 ratio 0.983
+     one normal star                against dark   +9.5 companion 2.51 host 1.43 ratio 0.893
+     normal star + .8 white dwarf   against dark   +9.5 companion 2.51 host 1.43 ratio 0.893
+     normal star + 1.2 white dwarf  against dark   -2.4 companion 2.48 host 1.42 ratio 0.952
+correction 0.055 host 1.10: sky/speed ratio 0.953 +- 0.021, dark costs 4.9 | dark: companion 2.22, parallax 0.340, free: parallax 0.354
+     two equal normal stars         against dark   -5.0 companion 2.23 host 1.10 ratio 0.951
+     three equal normal stars       against dark   -1.6 companion 2.23 host 1.11 ratio 0.991
+     one normal star                against dark   +2.7 companion 2.23 host 1.07 ratio 0.896
+     normal star + .8 white dwarf   against dark   -4.2 companion 2.20 host 1.06 ratio 0.935
+     normal star + 1.2 white dwarf  against dark   -3.2 companion 2.28 host 1.16 ratio 0.976
+correction 0.055 host 1.46: sky/speed ratio 0.953 +- 0.021, dark costs 4.9 | dark: companion 2.49, parallax 0.340, free: parallax 0.354
+     two equal normal stars         against dark   -1.9 companion 2.46 host 1.39 ratio 0.919
+     three equal normal stars       against dark   -2.9 companion 2.50 host 1.47 ratio 0.982
+     one normal star                against dark   +4.6 companion 2.51 host 1.43 ratio 0.890
+     normal star + .8 white dwarf   against dark   +4.6 companion 2.51 host 1.43 ratio 0.890
+     normal star + 1.2 white dwarf  against dark   -4.9 companion 2.50 host 1.44 ratio 0.949
+correction 0.061 host 1.10: sky/speed ratio 0.938 +- 0.020, dark costs 8.8 | dark: companion 2.21, parallax 0.336, free: parallax 0.354
+     two equal normal stars         against dark   -8.4 companion 2.24 host 1.11 ratio 0.949
+     three equal normal stars       against dark   -2.3 companion 2.23 host 1.12 ratio 0.991
+     one normal star                against dark   -3.8 companion 2.23 host 1.08 ratio 0.893
+     normal star + .8 white dwarf   against dark   -8.7 companion 2.22 host 1.09 ratio 0.931
+     normal star + 1.2 white dwarf  against dark   -4.8 companion 2.28 host 1.17 ratio 0.976
+correction 0.061 host 1.46: sky/speed ratio 0.938 +- 0.020, dark costs 8.8 | dark: companion 2.48, parallax 0.336, free: parallax 0.354
+     two equal normal stars         against dark   -7.3 companion 2.48 host 1.41 ratio 0.915
+     three equal normal stars       against dark   -4.2 companion 2.50 host 1.48 ratio 0.982
+     one normal star                against dark   -2.2 companion 2.51 host 1.43 ratio 0.887
+     normal star + .8 white dwarf   against dark   -2.2 companion 2.51 host 1.43 ratio 0.887
+     normal star + 1.2 white dwarf  against dark   -8.6 companion 2.52 host 1.48 ratio 0.943
+correction 0.067 host 1.10: sky/speed ratio 0.926 +- 0.020, dark costs 12.9 | dark: companion 2.21, parallax 0.332, free: parallax 0.354
+     two equal normal stars         against dark  -11.5 companion 2.24 host 1.12 ratio 0.948
+     three equal normal stars       against dark   -2.8 companion 2.23 host 1.12 ratio 0.990
+     one normal star                against dark   -9.7 companion 2.23 host 1.08 ratio 0.890
+     normal star + .8 white dwarf   against dark  -12.8 companion 2.24 host 1.11 ratio 0.927
+     normal star + 1.2 white dwarf  against dark   -6.3 companion 2.28 host 1.18 ratio 0.975
+correction 0.067 host 1.46: sky/speed ratio 0.926 +- 0.020, dark costs 12.9 | dark: companion 2.48, parallax 0.332, free: parallax 0.354
+     two equal normal stars         against dark  -12.3 companion 2.49 host 1.43 ratio 0.911
+     three equal normal stars       against dark   -5.3 companion 2.50 host 1.48 ratio 0.981
+     one normal star                against dark   -8.4 companion 2.51 host 1.44 ratio 0.884
+     normal star + .8 white dwarf   against dark   -8.4 companion 2.51 host 1.44 ratio 0.884
+     normal star + 1.2 white dwarf  against dark  -12.2 companion 2.54 host 1.50 ratio 0.938
+drop one twelfth of the time: ratio [0.953, 0.953, 0.953, 0.968, 0.955, 0.95, 0.954, 0.945, 0.952, 0.948, 0.944, 0.942] leave-out error 0.021, dark costs 2.1 to 6.4
+planted dark ratio 1.001 scatter 0.022; dark costs as much as in the real data (4.9) with ratio below 1: 1 of 100
+planted pair ratio 0.955 scatter 0.021; dark costs as much as in the real data (4.9) with ratio below 1: 43 of 100
+ordinary giants with small companions (5947, same error of the ratio): scatter/error 0.96, share more than 2 sigma below 1: 0.020
+the giant from the Gaia table with .055: ratio 0.943 +- 0.030

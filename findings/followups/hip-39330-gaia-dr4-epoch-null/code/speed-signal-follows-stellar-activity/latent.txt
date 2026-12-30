@@ -1,0 +1,18 @@
+HARPS no activity | no planet dlnL 0.0
+   4650 d dlnL 4.9 K 39.4+-15.4 P 4650 peak 2017.4
+   best dlnL 4.9 K 43.0+-16.7 P 4935 peak 2017.8
+HARPS activity in speeds | no planet dlnL 11.7 speed per 20 m/s of width 8.1, slow time 452 d
+   4650 d dlnL 12.1 K 7.6+-8.4 P 4650 peak 2011.5 speed per 20 m/s of width 9.7, slow time 453 d
+   best dlnL 14.3 K 7.8+-2.1 P 2328 peak 2017.6 speed per 20 m/s of width 11.0, slow time 459 d
+paper no activity | no planet dlnL 0.0
+   4650 d dlnL 9.3 K 28.8+-5.8 P 4650 peak 2017.7
+   best dlnL 8.3 K 31.2+-7.0 P 4935 peak 2018.0
+paper activity in speeds | no planet dlnL 15.3 speed per 20 m/s of width 7.6, slow time 343 d
+   4650 d dlnL 16.0 K 9.8+-6.0 P 4650 peak 2017.2 speed per 20 m/s of width 6.4, slow time 352 d
+   best dlnL 17.8 K 5.3+-2.0 P 1099 peak 2016.9 speed per 20 m/s of width 6.5, slow time 370 d
+archive no activity | no planet dlnL 0.0
+   4650 d dlnL 2.7 K 8.9+-3.8 P 4650 peak 2022.1
+   best dlnL 6.4 K 10.0+-2.6 P 3654 peak 2018.6
+archive activity in speeds | no planet dlnL 8.5 speed per 20 m/s of width 8.1, slow time 313 d
+   4650 d dlnL 11.0 K 6.6+-3.0 P 4650 peak 2023.2 speed per 20 m/s of width 8.2, slow time 301 d
+   best dlnL 14.1 K 8.1+-1.7 P 2328 peak 2017.7 speed per 20 m/s of width 10.9, slow time 353 d

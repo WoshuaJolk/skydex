@@ -1,0 +1,10 @@
+UCAC5 all                         731 stars: old minus Gaia RA +0.06 scatter 0.79, Dec -0.24 scatter 0.73
+UCAC5 G 12.2-13.0                 211 stars: old minus Gaia RA +0.10 scatter 0.68, Dec -0.26 scatter 0.57
+UCAC5 and within 0.6 deg           62 stars: old minus Gaia RA +0.10 scatter 0.58, Dec -0.19 scatter 0.52
+UCAC5 and similar colour           71 stars: old minus Gaia RA +0.02 scatter 0.65, Dec -0.21 scatter 0.54
+UCAC5 and own errors like ours    152 stars: old minus Gaia RA +0.10 scatter 0.64, Dec -0.33 scatter 0.53
+SPM4 all                         699 stars: old minus Gaia RA -1.39 scatter 2.04, Dec +0.18 scatter 2.21
+SPM4 G 12.2-13.0                 220 stars: old minus Gaia RA -1.36 scatter 1.98, Dec -0.13 scatter 2.41
+SPM4 and within 0.6 deg           64 stars: old minus Gaia RA -1.76 scatter 1.91, Dec +0.23 scatter 2.68
+SPM4 and similar colour           75 stars: old minus Gaia RA -0.97 scatter 1.76, Dec -0.23 scatter 2.27
+SPM4 and own errors like ours    157 stars: old minus Gaia RA -1.45 scatter 1.89, Dec -0.23 scatter 2.44

@@ -1,0 +1,14 @@
+N2.20110830.50918.fits Kp + clear star 689.5 469.6 comp 995.6 245.8 sep 3.7737 PA 195.828 delta mag nan peak star 1613
+N2.20110830.50958.fits Kp + clear star 689.7 469.6 comp 992.8 242.0 sep 3.7726 PA 195.780 delta mag nan peak star 1526
+N2.20110830.51008.fits Kp + clear star 690.3 470.6 comp 989.2 237.8 sep 3.7703 PA 195.664 delta mag nan peak star 1233
+N2.20110830.51068.fits J + clear star 689.5 475.4 comp 984.6 236.7 sep 3.7772 PA 195.693 delta mag nan peak star 705
+N2.20110830.51117.fits J + clear star 690.5 474.6 comp 980.7 231.9 sep 3.7646 PA 195.665 delta mag nan peak star 480
+N2.20110830.51155.fits J + clear star 689.6 475.4 comp 977.7 228.8 sep 3.7740 PA 195.729 delta mag nan peak star 685
+N2.20141013.32900.fits PK50_1.5 + Kcont star 529.1 545.8 comp 628.8 189.5 sep 3.6827 PA 195.371 delta mag 4.82 peak star 229348
+N2.20141013.33016.fits PK50_1.5 + Kcont star 530.0 545.7 comp 629.6 189.3 sep 3.6831 PA 195.369 delta mag 4.79 peak star 234842
+N2.20141013.33098.fits PK50_1.5 + Kcont star 529.6 545.8 comp 629.2 189.3 sep 3.6834 PA 195.357 delta mag 4.98 peak star 210859
+N2.20141013.33176.fits PK50_1.5 + Kcont star 530.6 545.8 comp 630.2 189.5 sep 3.6824 PA 195.366 delta mag 4.98 peak star 215593
+2011.662 E -1.0224+-0.0044 N -3.6309+-0.0034 sep 3.7721 PA 195.726 dmag nan+-nan
+2014.783 E -0.9759+-0.0003 N -3.5512+-0.0004 sep 3.6829 PA 195.366 dmag 4.89+-0.09
+K of companion 10.42, absolute 9.38, mass (Mann et al. 2019) 0.1031 Msun
+background star at rest would sit in 2017.5 at an offset changed by E -1.54 N 1.24 since 2011.66

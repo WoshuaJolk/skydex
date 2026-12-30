@@ -1,0 +1,17 @@
+picture,day,light,brighter_by,error,against,neighbors_middle,neighbors_largest,neighbors,their_brighter_by,their_error,their_reference
+c4d_160628_040127_ooi_g_v1,2016-06-28,blue (g),0.068,0.015,the other pictures of June 2016,0.002,0.04,30,,,this is their reference
+c4d_160629_061726_ooi_g_v1,2016-06-29,blue (g),-0.065,0.015,the other pictures of June 2016,0.011,0.05,30,-0.044,0.035,c4d_160628_040127_ooi_g_v1
+c4d_170620_064738_ooi_g_vx,2017-06-20,blue (g),0.540,0.015,June 2016,0.001,-0.15,9,0.562,0.034,c4d_160628_040127_ooi_g_v1
+c4d_170620_065943_ooi_g_vx,2017-06-20,blue (g),0.555,0.015,June 2016,-0.012,-0.18,19,0.538,0.041,c4d_160628_040127_ooi_g_v1
+c4d_220510_084633_ooi_g_v1,2022-05-10,blue (g),0.619,0.023,June 2016,-0.006,0.20,25,0.605,0.035,c4d_160628_040127_ooi_g_v1
+c4d_250720_011622_ooi_g_v1,2025-07-20,blue (g),0.252,0.025,June 2016,0.005,0.48,29,0.272,0.035,c4d_160628_040127_ooi_g_v1
+c4d_160628_040325_ooi_r_v1,2016-06-28,red (r),-0.035,0.023,the other pictures of June and July 2016,0.003,0.08,31,-0.026,0.038,c4d_160629_061933_ooi_r_v1
+c4d_160629_061933_ooi_r_v1,2016-06-29,red (r),-0.015,0.025,the other pictures of June and July 2016,0.001,-0.08,36,,,this is their reference
+c4d_160718_041716_ooi_r_v1,2016-07-18,red (r),0.053,0.043,the other pictures of June and July 2016,-0.007,-0.12,25,0.026,0.048,c4d_160629_061933_ooi_r_v1
+c4d_170620_064940_ooi_r_vx,2017-06-20,red (r),0.194,0.023,June and July 2016,-0.004,-0.16,9,0.189,0.037,c4d_160629_061933_ooi_r_v1
+c4d_170620_070143_ooi_r_vx,2017-06-20,red (r),0.179,0.015,June and July 2016,0.004,-0.09,19,0.182,0.033,c4d_160629_061933_ooi_r_v1
+c4d_190915_011924_ooi_i_v1,2019-09-15,near infrared (i),,,this is our reference,,,,-0.013,0.035,c4d_201101_005222_ooi_i_v1
+c4d_201101_005222_ooi_i_v1,2020-11-01,near infrared (i),0.001,0.015,15 September 2019,0.000,0.07,25,,,this is their reference
+c4d_210523_055559_ooi_i_v1,2021-05-23,near infrared (i),0.089,0.017,15 September 2019,0.005,0.10,31,0.092,0.033,c4d_201101_005222_ooi_i_v1
+c4d_190518_074513_ooi_z_v1,2019-05-18,near infrared (z),,,this is our reference,,,,,,this is their reference
+c4d_190623_071847_ooi_z_v1,2019-06-23,near infrared (z),0.000,0.015,18 May 2019,0.002,0.07,25,-0.009,0.033,c4d_190518_074513_ooi_z_v1

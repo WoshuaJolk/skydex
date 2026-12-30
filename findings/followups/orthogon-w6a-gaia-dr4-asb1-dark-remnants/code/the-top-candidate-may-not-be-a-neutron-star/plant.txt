@@ -1,0 +1,15 @@
+one host 1.37+-0.11 (Gaia colours): dark companion 1.40 (68% 1.34-1.45, 95% 1.28-1.51), chance below 1.38: 0.40, below 1.44: 0.78
+one host 1.63+-0.11 (entry): dark companion 1.52 (68% 1.47-1.58, 95% 1.41-1.63), chance below 1.38: 0.01, below 1.44: 0.07
+two host 1.32+-0.19 (Gaia colours): dark companion 1.53 (68% 1.42-1.64, 95% 1.30-1.75), chance below 1.38: 0.09, below 1.44: 0.21
+two host 1.39+-0.11 (entry): dark companion 1.57 (68% 1.50-1.65, 95% 1.44-1.71), chance below 1.38: 0.00, below 1.44: 0.03
+three host 1.16+-0.06 (Gaia colours): dark companion 1.39 (68% 1.35-1.42, 95% 1.31-1.46), chance below 1.38: 0.41, below 1.44: 0.92
+three host 1.07+-0.11 (entry): dark companion 1.33 (68% 1.27-1.40, 95% 1.20-1.46), chance below 1.38: 0.76, below 1.44: 0.95
+planted one dark true ratio 1.000 found 1.018 scatter 0.063 | dark costs >=6.4 in 1/60 | star+white dwarf beats dark by >=6 in 0 | median cost of two normal stars +9.1, of star+white dwarf +0.3
+planted one wdms true ratio 0.878 found 0.893 scatter 0.050 | dark costs >=6.4 in 18/60 | star+white dwarf beats dark by >=6 in 17 | median cost of two normal stars +2.2, of star+white dwarf -4.2
+planted one pair true ratio 0.863 found 0.878 scatter 0.048 | dark costs >=6.4 in 26/60 | star+white dwarf beats dark by >=6 in 26 | median cost of two normal stars +0.3, of star+white dwarf -5.5
+planted two dark true ratio 1.000 found 0.999 scatter 0.060 | dark costs >=6.4 in 2/60 | star+white dwarf beats dark by >=6 in 0 | median cost of two normal stars +7.5, of star+white dwarf +1.5
+planted two wdms true ratio 0.963 found 0.962 scatter 0.056 | dark costs >=6.4 in 4/60 | star+white dwarf beats dark by >=6 in 2 | median cost of two normal stars +5.4, of star+white dwarf +0.4
+planted two pair true ratio 0.932 found 0.932 scatter 0.054 | dark costs >=6.4 in 10/60 | star+white dwarf beats dark by >=6 in 10 | median cost of two normal stars +3.4, of star+white dwarf -0.9
+planted three dark true ratio 1.000 found 0.997 scatter 0.046 | dark costs >=6.4 in 0/60 | star+white dwarf beats dark by >=6 in 0 | median cost of two normal stars +43.5, of star+white dwarf +1.3
+planted three wdms true ratio 0.961 found 0.958 scatter 0.043 | dark costs >=6.4 in 1/60 | star+white dwarf beats dark by >=6 in 0 | median cost of two normal stars +39.3, of star+white dwarf -0.2
+planted three pair true ratio 0.919 found 0.916 scatter 0.039 | dark costs >=6.4 in 17/60 | star+white dwarf beats dark by >=6 in 8 | median cost of two normal stars +30.9, of star+white dwarf -3.0

@@ -1,0 +1,13 @@
+orb6x ac7db7711d638f4d8bc47f9a876fb7294f25436d36942d74eb023aa42325824c https://www.astro.gsu.edu/wds/orb6/orb6orbits.txt
+orb6ep 4e7b6111422c7c7d7d5afc49c4de923f1f238a1ed586f551fce6bada095c23da https://www.astro.gsu.edu/wds/orb6/orb6ephem.txt
+arbsource 83ba3e417b451d65be9da9ab8d3c7cac4351fc00da8871151cbcad90302585bd https://arxiv.org/src/2210.16322
+vb 16f0b0f910222f8fff4d15953df9b31de0285c9e285f7f9eeeb4514f44361029 https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I/239/h_dm_com&HIP=37826,49669,36850,59803,60965,64962,47508,37740,33018,36046,51624,42911,36962,36366,37629,61174,49637,34693,55084,42806,56633,56127,31832,64166,39424,38538,32844,36429,36393,60221,37946,35907,37704,36896,34267,32740,66400,34722,29451,31173,28823,61951,28677,28861,28820,64603,64133,66398,67888,66679,65151,65257,65124,66796,65726,67419,67496,66797,67864,67140
+wds 8385520c96ebc04e8301b44bc68402381f3dee7aaadce9dc12e06dd7ab6dbf29 https://www.astro.gsu.edu/wds/Webtextfiles/wdsweb_summ2.txt
+ubad2 a36032a1f2ccc902ef7d9ad6e2ae4691e559d83c74b8c408adb3fc510740c295 https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/163/131&-c=113.649+31.888&-c.rs=20&-out.all
+castprev a52c0725428189863580a921a1f012da32dfba02532bdf8851efdd3a2b595882 https://api.openalex.org/works?search=castor%20apophis%20occultation%202029&per_page=12&select=title,doi
+cast4 e248e81e7f50ce436c32696392907a342aa9dbff43708514d9dc8d249e186632 https://api.openalex.org/works?search=Apophis%202029%20occultation&per_page=10&select=title,doi
+cast1 400cbb9ec0a65852fe7759676b5f6b70ff523b8aaa2b37016e9b3cc77601d470 https://api.openalex.org/works?search=Apophis%20stellar%20occultations&per_page=30&select=title,doi
+mu a8072ac69707fafeb1c80bb9c34deda78a338348453fdee50f37bae4befa0e34 https://arxiv.org/src/2202.08369
+chart.py 77fdd02ee79cdbf20389bcc516af2ac9615631968b25e530ec59b04c0cc59d82 https://raw.githubusercontent.com/macrogrants/skydex/main/scripts/chart.py
+parent.md 041b2c4c1a6217685279cef611a5780bc7008c9b280dd468c395b358e40ead09 https://skydex.org/apophis-2029-camera-spacing.md
+BrightSourceEpochAstrometry.parquet c5faccda667a5ab3a164a609ec0e7b6bd3da7a0210e6b20554401af75acffbca https://cdn.gea.esac.esa.int/Gaia/gdr4/Bright_stars/BrightSourceEpochAstrometry/data/BrightSourceEpochAstrometry_001.parquet

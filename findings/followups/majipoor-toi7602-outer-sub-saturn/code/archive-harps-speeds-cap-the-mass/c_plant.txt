@@ -1,0 +1,12 @@
+planted 50 Mearth k 5-7: recovered 1.00 +- 0.09, median 2.1 sigma, above 3 sigma 0.00
+planted 50 Mearth k 8-18: recovered 1.00 +- 0.31, median 2.8 sigma, above 3 sigma 0.39
+planted 50 Mearth k 2-4: recovered 1.00 +- 0.64, median 1.6 sigma, above 3 sigma 0.03
+planted 50 Mearth k 1-1: recovered 1.00 +- 1.17, median 0.7 sigma, above 3 sigma 0.17
+planted 100 Mearth k 5-7: recovered 1.00 +- 0.05, median 4.1 sigma, above 3 sigma 1.00
+planted 100 Mearth k 8-18: recovered 1.00 +- 0.15, median 5.6 sigma, above 3 sigma 1.00
+planted 100 Mearth k 2-4: recovered 1.00 +- 0.32, median 3.2 sigma, above 3 sigma 0.53
+planted 100 Mearth k 1-1: recovered 1.00 +- 0.58, median 1.6 sigma, above 3 sigma 0.33
+planted 150 Mearth k 5-7: recovered 1.00 +- 0.03, median 6.2 sigma, above 3 sigma 1.00
+planted 150 Mearth k 8-18: recovered 1.00 +- 0.10, median 8.4 sigma, above 3 sigma 1.00
+planted 150 Mearth k 2-4: recovered 1.00 +- 0.21, median 4.9 sigma, above 3 sigma 0.81
+planted 150 Mearth k 1-1: recovered 1.00 +- 0.39, median 2.7 sigma, above 3 sigma 0.42

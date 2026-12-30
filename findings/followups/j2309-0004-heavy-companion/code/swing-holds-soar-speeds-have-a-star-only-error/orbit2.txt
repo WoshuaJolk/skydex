@@ -1,0 +1,22 @@
+--- clock and phase of the entry held
+SDSS (entry)                                               K  203.7± 6.2  mean  -71.4± 3.8  chi2   0.6 / 7 points
+SOAR published                                             K  162.4± 5.7  mean  -81.9± 3.5  chi2  37.2 / 12 points
+SOAR re-reduced                                            K  158.2± 6.6  mean -116.1± 4.7  chi2   4.9 / 12 points
+SOAR re-reduced, only frames with > 40% of the light       K  161.1± 8.6  mean -114.7± 6.0  chi2   2.8 / 7 points
+   Aug: K with mean speed -71.4 held: [211.5   3.7]  published values: 174.7
+   Sep: K with mean speed -71.4 held: [204.7  13.6]  published values: 170.5
+--- phase free
+SOAR published: K 189, late by +27 min (±6), chi2 16.7
+SOAR re-reduced: K 163, late by +5 min (±7), chi2 4.5
+--- slit: star drifts off a 1.0 arcsec slit; peak light of each night taken as centred; sign fitted per night
+  km/s per arcsec 153
+  centred light = 1.0 x the best frame; largest false speed [34 27 18  9  0  6  0 19 25 33 34 36]
+    published chi2, sign Aug, sign Sep, K, err, mean: [(19.7, 1.0, 1.0, 146.0, 6.0, -102.0), (22.4, 1.0, -1.0, 198.0, 6.0, -63.0), (66.4, -1.0, 1.0, 127.0, 6.0, -101.0), (82.3, -1.0, -1.0, 178.0, 6.0, -62.0)]
+    re-reduced chi2, sign Aug, sign Sep, K, err, mean: [(3.0, 1.0, -1.0, 192.0, 7.0, -98.0), (15.9, 1.0, 1.0, 150.0, 7.0, -131.0), (19.7, -1.0, 1.0, 125.0, 7.0, -134.0), (24.5, -1.0, -1.0, 166.0, 7.0, -101.0)]
+  centred light = 1.1 x the best frame; largest false speed [35 28 20 12  8 10 11 22 26 34 35 37]
+    published chi2, sign Aug, sign Sep, K, err, mean: [(19.4, 1.0, 1.0, 149.0, 6.0, -105.0), (27.6, 1.0, -1.0, 203.0, 6.0, -62.0), (60.4, -1.0, 1.0, 122.0, 6.0, -102.0), (70.1, -1.0, -1.0, 176.0, 6.0, -59.0)]
+    re-reduced chi2, sign Aug, sign Sep, K, err, mean: [(6.1, 1.0, -1.0, 199.0, 7.0, -95.0), (9.0, 1.0, 1.0, 150.0, 7.0, -136.0), (14.1, -1.0, 1.0, 118.0, 7.0, -137.0), (16.2, -1.0, -1.0, 167.0, 7.0, -96.0)]
+  centred light = 1.3 x the best frame; largest false speed [36 29 22 16 13 14 18 25 28 36 36 38]
+    published chi2, sign Aug, sign Sep, K, err, mean: [(20.8, 1.0, 1.0, 150.0, 6.0, -108.0), (36.1, 1.0, -1.0, 208.0, 6.0, -60.0), (61.9, -1.0, 1.0, 116.0, 6.0, -104.0), (63.9, -1.0, -1.0, 175.0, 6.0, -56.0)]
+    re-reduced chi2, sign Aug, sign Sep, K, err, mean: [(6.8, 1.0, 1.0, 150.0, 7.0, -140.0), (13.0, 1.0, -1.0, 206.0, 7.0, -92.0), (13.2, -1.0, -1.0, 167.0, 7.0, -92.0), (16.1, -1.0, 1.0, 111.0, 7.0, -140.0)]
+--- all velocities, free period: re-reduced SOAR + SDSS, offset of SOAR free

@@ -1,0 +1,50 @@
+f positions: chi2 no pair 1292 | odd harmonics 3 172, 3+5 120, 3+5+7 114 (even 2+4+6 661) | passes 48
+   shuffled angles, 3+5+7: lowest of 300 713, median 1105
+   speeds 19: constant 330; published orbit shape 200 (2 numbers, 5 more fitted by Gaia); scan angle 1x 275 (3), 1x+2x 123 (5), 1x+2x+3x 100 (7)
+      angle   22  time 1914.1 speed -201.1 +- 15 orbit -1.25
+      angle   30  time 2219.8 speed  -92.8 +- 18 orbit -0.37
+      angle   32  time 3359.5 speed  -43.4 +- 19 orbit -0.06
+      angle   35  time 2599.9 speed  -91.5 +- 14 orbit 0.34
+      angle  129  time 3515.8 speed  136.6 +- 19 orbit 0.13
+      angle  136  time 2106.1 speed  -30.6 +- 43 orbit 0.38
+      angle  136  time 3567.4 speed   -2.8 +- 12 orbit 0.30
+      angle  173  time 2115.3 speed   -0.3 +- 27 orbit 0.26
+      angle  174  time 2115.3 speed  -16.0 +- 15 orbit 0.24
+      angle  198  time 2392.6 speed  -31.1 +- 17 orbit 0.10
+      angle  204  time 3194.6 speed  -59.1 +- 13 orbit -0.11
+      angle  208  time 2767.0 speed -112.6 +- 17 orbit 0.58
+      angle  212  time 3546.8 speed    9.7 +- 18 orbit 0.30
+      angle  213  time 3142.3 speed   86.0 +- 39 orbit 0.64
+      angle  214  time 2443.7 speed    3.8 +- 19 orbit 0.48
+      angle  216  time 2067.8 speed   43.9 +- 22 orbit 0.64
+      angle  306  time 2630.0 speed   15.9 +- 19 orbit 0.26
+      angle  309  time 3329.8 speed   -3.4 +- 22 orbit 0.32
+      angle  309  time 3329.9 speed   60.0 +- 19 orbit 0.30
+g positions: chi2 no pair 74 | odd harmonics 3 74, 3+5 68, 3+5+7 65 (even 2+4+6 66) | passes 58
+   shuffled angles, 3+5+7: lowest of 300 50, median 66
+   speeds 25: constant 136; published orbit shape 19 (2 numbers, 5 more fitted by Gaia); scan angle 1x 135 (3), 1x+2x 112 (5), 1x+2x+3x 98 (7)
+      angle    9  time 2589.6 speed  -24.9 +- 7 orbit 0.09
+      angle    9  time 2589.7 speed  -40.7 +- 10 orbit 0.09
+      angle   10  time 2589.9 speed  -29.6 +- 7 orbit 0.09
+      angle   10  time 2590.0 speed  -35.7 +- 5 orbit 0.09
+      angle   11  time 2590.1 speed  -45.9 +- 11 orbit 0.09
+      angle   11  time 2590.2 speed  -36.0 +- 5 orbit 0.09
+      angle   12  time 2590.5 speed  -40.5 +- 8 orbit 0.08
+      angle   13  time 2590.6 speed  -27.4 +- 8 orbit 0.08
+      angle   13  time 2590.7 speed  -53.8 +- 8 orbit 0.08
+      angle   14  time 2590.9 speed  -33.6 +- 7 orbit 0.08
+      angle   14  time 2591.0 speed  -40.3 +- 11 orbit 0.08
+      angle   28  time 2670.6 speed  -63.3 +- 9 orbit -0.45
+      angle   41  time 2288.6 speed  -46.6 +- 11 orbit -0.39
+      angle  137  time 3168.3 speed  -57.2 +- 6 orbit -0.45
+      angle  138  time 3570.8 speed  -40.5 +- 8 orbit 0.27
+      angle  145  time 3519.0 speed  -50.9 +- 9 orbit -0.58
+      angle  198  time 2497.1 speed    8.1 +- 6 orbit 1.34
+      angle  208  time 3148.5 speed  -66.6 +- 6 orbit -0.59
+      angle  208  time 3148.3 speed  -57.8 +- 18 orbit -0.59
+      angle  224  time 2824.0 speed  -33.8 +- 5 orbit 0.00
+      angle  314  time 2632.2 speed  -48.2 +- 7 orbit -0.24
+      angle  333  time 2306.9 speed  -55.1 +- 8 orbit -0.47
+      angle  336  time 2959.0 speed  -44.2 +- 6 orbit 0.09
+      angle  337  time 2959.1 speed  -40.7 +- 9 orbit 0.09
+      angle  354  time 2679.1 speed  -58.7 +- 6 orbit -0.49

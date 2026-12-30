@@ -1,0 +1,13 @@
+J2150: 44 of 44 visits, median error 0.033, extra noise 0.061 mas, a1 sin i from velocities 0.143+-0.004 mas
+  blind search 0.2-4 d (noise without orbit 0.106 mas): best 0.31333 d gain 28.5; next 0.27176 d gain 26.8; at the velocity period gain 28.5, rank 1 of independent peaks
+  phase from the sky minus phase from velocities: 5 deg, 68% -5 to 14
+  size and tilt free: size [0.116, 0.136, 0.158, 0.18, 0.203] tilt [58.789, 70.988, 79.929, 86.581, 89.418] chi2 0.3 (1 free) | size expected at that tilt 0.145
+  size tied to velocities, dark companion : tilt [63.186, 70.559, 78.89, 86.432, 89.397] side both companion mass [0.587, 0.617, 0.655, 0.707, 0.774] chi2 0.3 (2 free) | share that would pass in front 0.554
+  size tied to velocities, white dwarf light up to 3% : tilt [62.148, 69.637, 77.62, 85.843, 89.322] side both companion mass [0.586, 0.617, 0.657, 0.71, 0.789] chi2 0.5 (2 free) | share that would pass in front 0.493
+  300 resamplings of the visits: tilt [61.106, 68.331, 78.298, 82.939, 84.789]
+   first half vector [-0.046, -0.068, -0.053, -0.142] +- [0.025, 0.018, 0.028, 0.015]
+   second half vector [-0.007, 0.076, -0.056, -0.135] +- [0.046, 0.043, 0.048, 0.036]
+  planted tilt 30: found [27.114, 28.242, 29.778, 31.493, 33.088]
+  planted tilt 50: found [44.463, 46.562, 50.616, 55.721, 61.169]
+  planted tilt 70: found [61.544, 66.283, 74.941, 81.246, 84.989]
+  planted tilt 88: found [70.444, 78.017, 81.637, 83.958, 84.724]

@@ -1,0 +1,11 @@
+file,url,sha256
+har,https://dc.g-vo.org/tap/sync?request=doQuery&lang=ADQL&format=csv&query=select+instr_id%2Cwfpdbid%2Craj2000%2Cdej2000%2Ccoord_problem%2Cepoch%2Ctime_problem%2Cexptime%2Cnotes+from+wfpdb.main+where+instr_id+LIKE+%27HAR%25%27&MAXREC=1000000,84ab27d6c10fd0bf7d0c1352ed325d7e571b2ae934437719ea7fe203eb4b64cc
+dcat,https://dc.g-vo.org/tap/sync?request=doQuery&lang=ADQL&format=csv&query=select+dasch_id%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime+from+dasch.plates&MAXREC=1000000,f7aebeafe3b370976210475d085d2cd1624f758ff1c6ae040c73a4506f7a2ef8
+priorfix,https://raw.githubusercontent.com/macrogrants/skydex/main/findings/code/harvard-plate-dates-and-times/corrections.csv,733160d385c60247dc856120f34633586efc9b6217404a7d7ba66cacd2da4bc3
+mc10143.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mc10143,93a6e38b2665aa37283190dd88050b528f9744ee9b3a69882f989d987b7d67db
+mc27709.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mc27709,86af6d41ae4b1f6bfc881fc24202256bed7db2be220b96cd66218d1581da42ee
+mc29420.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mc29420,448d88cd05147dade1079ec7c329aa0e74e54ae86003a56575ffb7b0531c37ca
+mf07380.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mf07380,5c2b6136f659adec3b39d620b4a248c27e1741c99f70bd9a33355142d1c9d9f7
+mf07391.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mf07391,728595bba17885b43d7e94d3368bf018719ef41ec7b31fd1e31f37713e0d9c3a
+mf14169.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mf14169,3a0a478e66598f6e2375ee30fc4062659327d2f81c7495dd5d58651aa0d9891d
+mf15203.jpg,https://dc.g-vo.org/dasch/q/getprod/qp/jacket/mf15203,43722981e406b2375e0626cf30a3f972472c1de67fdb132d8d715c33cd02f13f

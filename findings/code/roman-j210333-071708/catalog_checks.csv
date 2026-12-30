@@ -1,0 +1,9 @@
+archive,radius_arcsec,matches_within_2arcsec,nearest_sep_arcsec,notes
+DESI Legacy DR10 FITS (g/r/z),20.0,0,7.68,"Forced 1.0"" aperture: g SNR=-0.31 (5σ=26.16 AB), r SNR=-1.26 (5σ=25.47 AB, Δr>2.78 mag), z SNR=-0.17 (5σ=24.12 AB); 100% covered"
+DESI Legacy DR9 (VII/292/south),15.0,0,7.68,"Nearest galaxies: LS-DR9 8000-289950-2347 (REX, z_phot=0.51±0.14) at 7.68"" SW; LS-DR9 8000-289950-2370 (REX, z_phot=0.85±0.27) at 7.7"" E"
+DES DR2,15.0,0,>15.0,"Zero DES DR2 matches within 15"""
+Gaia DR3 (VizieR),15.0,0,>15.0,"Zero Gaia DR3 sources within 15"""
+Pan-STARRS DR2 (MAST),10.0,0,2.83,"Zero sources within 2.8"" (2-det faint r=21.54 at 2.83"")"
+TNS (Transient Name Server),15.0,0,>15.0,"Zero reported transients within 15"" (checked 2026-12-29)"
+ALeRCE / ZTF,15.0,0,>15.0,"Zero ZTF alert objects within 15"""
+"SkyDex corpus (3,328 findings)",1800.0,0,1518.7,"Nearest prior SkyDex entry is roman-j210514-072018 at 1,518.7"" away"

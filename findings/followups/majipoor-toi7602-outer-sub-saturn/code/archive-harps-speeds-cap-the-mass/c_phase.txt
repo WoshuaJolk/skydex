@@ -1,0 +1,2 @@
+inner real 2.90 sigma; other periods 8-13 d with random times: share as good 0.005 best phase off by 0.88 d
+best alias 1.86 sigma; wrong times as good 0.130

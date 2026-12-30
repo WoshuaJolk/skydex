@@ -1,0 +1,17 @@
+[
+  {
+    "filename": "geo",
+    "url": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%2799942%3B%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&EPHEM_TYPE=%27OBSERVER%27&CENTER=%27500%40399%27&START_TIME=%272029-04-13+00%3A00%27&STOP_TIME=%272029-04-15+00%3A00%27&STEP_SIZE=%271+m%27&QUANTITIES=%271%2C3%2C9%2C20%2C23%2C36%27&CSV_FORMAT=%27YES%27&ANG_FORMAT=%27DEG%27&EXTRA_PREC=%27YES%27",
+    "sha256": "df1dce0ce0861a6b9c643bf5aa16b3013c211ec9a954c17c3d3b0afd07f272d3"
+  },
+  {
+    "filename": "country.json",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
+    "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb"
+  },
+  {
+    "filename": "hip-main",
+    "url": "https://heasarc.gsfc.nasa.gov/xamin/vo/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=votable&MAXREC=120000&QUERY=SELECT+TOP+120000+hip_number%2Chd_id%2Cra_deg%2Cdec_deg%2Cpm_ra%2Cpm_dec%2Cparallax%2Cvmag%2Cccdm_n_entries%2Chip_var_type+FROM+hipparcos+WHERE+vmag%3C%3D8.5",
+    "sha256": "693d606c8efebd1bb19defd25e409143e90a59c8edc488f7361a40d8dde6871a"
+  }
+]

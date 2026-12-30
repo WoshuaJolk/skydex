@@ -1,0 +1,4 @@
+sector,heartbeat_dx_px,heartbeat_dy_px,err_dx,err_dy,neighbour_dx_px,neighbour_dy_px
+20,0.063,0.115,0.014,0.027,-0.206,0.168
+47,-0.041,0.003,0.017,0.012,-0.202,0.181
+60,0.042,0.002,0.056,0.014,-0.205,0.168

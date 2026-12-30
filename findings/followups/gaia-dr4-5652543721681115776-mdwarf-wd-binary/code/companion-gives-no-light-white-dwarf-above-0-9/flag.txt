@@ -1,0 +1,1 @@
+star: amplitude 0.0109 phase 31.1 | 1556 neighbours: median 0.0095, 84% below 0.0156, 95% below 0.0244; neighbours above the star 39%

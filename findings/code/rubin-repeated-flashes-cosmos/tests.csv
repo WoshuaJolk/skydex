@@ -1,0 +1,10 @@
+test,asked,outcome,met
+"Object numbers loaded, of 63326",at least 99.5 in 100,63326,yes
+"Rows loaded, of 1747049",at least 99.5 in 100,1747049,yes
+Exposures never tested for missing lights,at most 10 in 100,3.7 in 100,yes
+Share of the field with at least 8 usable hours,at least 50 in 100,92 in 100,yes
+"Invented flashers that pass the first rule: one flash an hour on average, 10 times the noise",at least 90 in 100,93 in 100,yes
+"Starless repeaters after moving all lights of each night together by a random step, 20 times",at most 0.5 on average,0,yes
+"Starless repeaters in the practice field, where every light was loaded, after moving the lights of each night by a random step, 4,000 times",no mark,0,no mark
+Starless places by the rule,at most 20,1,yes
+"Single lights with the measurement needed to test the second look, of 9",at least 30,1,no: so the planned limit isn't given

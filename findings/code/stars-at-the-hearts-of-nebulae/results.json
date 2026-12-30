@@ -1,0 +1,26 @@
+{
+  "note": "Numbers used or mentioned in the entry that verify.py does not recompute from the shipped tables.",
+  "search": {"central_stars_compared_in_Gaia_DR3_and_DR4": 3070, "of_these_with_Gaia_DR4_light_curves_read": 788, "hot_star_catalogue": 61585, "with_WISE_counterpart": 8600},
+  "Hen 2-70": {
+    "Gaia_DR4_radial_velocity_km_s": [67.2, 6.1], "Gaia_DR4_parallax_mas": [0.084, 0.024], "Gaia_DR4_class": "LPV (0.89)",
+    "WISE": "Light of a steady star 7 arcsec to the east falls into the WISE beam; the measured position slides towards it as Hen 2-70 fades (0.27 to about 0.9 arcsec). With that light removed the fade at 3.4 micron is 1.3 to 1.7 mag.",
+    "SkyMapper_i": "+0.90 +- 0.08 (2020.4), +1.18 +- 0.11 (2021.3), below 14.90 in 2015",
+    "3.4_micron_to_i_ratio_for_interstellar_dust": "about 0.1",
+    "gaia_field_stars_with_a_G_trend_as_large": "0 of 210",
+    "chance_of_a_star_as_bright_and_red_within_1_arcsec": 0.001,
+    "distance_from_the_nebula_centre_of_symmetry_arcsec": "1.5 to 1.8 (DECam r), 2.1 to 2.7 (DECam g), star west of the centre",
+    "chance_pairs_expected_among_3070_nebulae": {"within_2_arcsec": 13.5, "within_2.5_arcsec": 21, "within_2.5_arcsec_and_varying_by_20_per_cent": 0.07},
+    "red_field_stars_varying_by_20_per_cent_in_Gaia_DR3": "8 of 2427 (G < 15.9, BP-RP > 1.8, 25 arcmin)",
+    "rough_absolute_K_magnitude": -3.3
+  },
+  "UVQS J184722.00-412632.5": {
+    "Gaia_DR4_parallax_mas": [0.121, 0.027], "distance_kpc": "about 6 (parallax plus 0.04 mas zero-point correction)",
+    "Gaia_DR4_G_scatter_mag": 0.006,
+    "lines_absent": "[O II] 3727, [N II], [S II]",
+    "SPHEREx_repeat_measurement_mJy": {"He I 1.083": [2.69, 0.18], "Brackett alpha": [[3.32, 0.12], [3.26, 0.16]]},
+    "infrared_hydrogen_lines": "Paschen alpha and Brackett alpha are 3.2 and 2.4 times stronger than H-beta of 2014 predicts for ordinary ionised gas (case B): a denser second component, or a change between 2014 and 2026; not explained",
+    "larger_nebula": "none seen in DSS2 and SkyMapper broad-band images (3 arcmin); no narrow-band image examined"
+  },
+  "PPA J1809-3233": {"gaia_error_with_3_day_blocks_mag_per_year": 0.0016, "gaia_field_stars_with_a_G_slope_as_large": "3 of 335", "nearest_star": "2.7 arcsec, about 2.8 mag fainter in G", "nebula_status_in_HASH": "likely planetary nebula, 8 arcsec"},
+  "V886 Her": {"nearest_neighbour": "G 15.3 at 14 arcsec", "VSX_photographic_range": "10.0 to 11.5"}
+}

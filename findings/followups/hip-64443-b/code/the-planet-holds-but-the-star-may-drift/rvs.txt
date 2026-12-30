@@ -1,0 +1,60 @@
+all round 0 change 107.1 pieces 96
+all round 1 change 1.7 pieces 96
+all round 2 change 0.2 pieces 96
+all round 3 change 0.0 pieces 96
+2453107.816 snr 16 header -3408.0 ours -10.9 +- 7.8 blue -7 red -16
+2453107.830 snr 18 header -3383.5 ours -1.6 +- 7.2 blue -13 red 14
+2453110.640 snr 18 header -3367.2 ours -4.1 +- 7.0 blue -7 red 0
+2453771.855 snr 16 header -3445.1 ours -34.7 +- 9.4 blue -36 red -34
+2453772.797 snr 14 header -3412.9 ours -18.3 +- 9.8 blue -0 red -35
+2453772.810 snr 13 header -3428.3 ours -1.8 +- 11.1 blue 3 red -6
+2453773.798 snr 11 header -3455.3 ours -45.5 +- 13.9 blue -15 red -70
+2453779.857 snr 18 header -3419.6 ours -45.8 +- 10.5 blue -32 red -58
+2453788.861 snr 13 header -3369.7 ours -78.0 +- 12.5 blue -105 red -61
+2453920.545 snr 13 header -3398.3 ours -14.5 +- 12.3 blue -21 red -9
+2453920.556 snr 12 header -3408.9 ours -9.6 +- 12.7 blue -27 red 5
+2457548.631 snr 25 header -3304.0 ours 100.6 +- 5.6 blue 99 red 102
+2457806.873 snr 36 header -3398.5 ours 0.7 +- 3.4 blue 3 red -2
+2457822.729 snr 32 header -3406.8 ours -1.5 +- 3.9 blue -2 red -1
+2457824.684 snr 27 header -3412.3 ours -15.8 +- 4.4 blue -17 red -14
+2457828.709 snr 30 header -3411.7 ours -9.5 +- 4.5 blue -2 red -18
+2457851.606 snr 32 header -3394.2 ours 9.7 +- 4.2 blue 14 red 5
+2457969.559 snr 17 header -3321.1 ours 65.6 +- 8.7 blue 63 red 68
+2458302.568 snr 14 header -3280.5 ours 115.2 +- 10.2 blue 110 red 119
+2458487.832 snr 15 header -3335.0 ours 58.3 +- 8.1 blue 49 red 66
+2458529.764 snr 29 header -3365.5 ours 34.1 +- 5.2 blue 28 red 40
+2458648.683 snr 14 header -3403.9 ours -23.7 +- 10.8 blue -11 red -33
+2458661.568 snr 19 header -3394.8 ours 12.2 +- 6.9 blue 5 red 18
+2458923.762 snr 21 header -3304.6 ours 99.7 +- 6.4 blue 94 red 105
+C98 round 0 change 136.1 pieces 96
+C98 round 1 change 11.7 pieces 96
+C98 round 2 change 2.7 pieces 96
+C98 round 3 change 1.7 pieces 96
+2453107.816 snr 16 header -3408.0 ours 15.3 +- 9.0 blue 18 red 13
+2453107.830 snr 18 header -3383.5 ours 38.5 +- 9.1 blue 19 red 57
+2453110.640 snr 18 header -3367.2 ours 17.2 +- 8.8 blue 2 red 34
+2453771.855 snr 16 header -3445.1 ours 17.5 +- 9.8 blue 23 red 10
+2453772.797 snr 14 header -3412.9 ours 65.4 +- 13.2 blue 115 red 5
+2453772.810 snr 13 header -3428.3 ours 78.5 +- 12.6 blue 101 red 51
+2453773.798 snr 11 header -3455.3 ours 50.6 +- 14.9 blue 103 red -0
+2453779.857 snr 18 header -3419.6 ours -24.6 +- 9.7 blue -25 red -25
+2453788.861 snr 13 header -3369.7 ours -69.6 +- 14.5 blue -118 red -35
+2453920.545 snr 13 header -3398.3 ours -9.8 +- 13.9 blue -33 red 11
+2453920.556 snr 12 header -3408.9 ours 12.4 +- 14.8 blue -42 red 56
+C14 round 0 change 16.1 pieces 96
+C14 round 1 change 0.6 pieces 96
+C14 round 2 change 0.1 pieces 96
+C14 round 3 change 0.0 pieces 96
+2457548.631 snr 25 header -3304.0 ours 93.2 +- 5.6 blue 94 red 92
+2457806.873 snr 36 header -3398.5 ours -6.6 +- 3.5 blue -4 red -10
+2457822.729 snr 32 header -3406.8 ours -10.0 +- 4.2 blue -10 red -10
+2457824.684 snr 27 header -3412.3 ours -22.8 +- 4.5 blue -24 red -21
+2457828.709 snr 30 header -3411.7 ours -17.1 +- 4.5 blue -12 red -24
+2457851.606 snr 32 header -3394.2 ours 3.0 +- 4.1 blue 7 red -2
+2457969.559 snr 17 header -3321.1 ours 58.1 +- 9.0 blue 54 red 62
+2458302.568 snr 14 header -3280.5 ours 105.4 +- 10.1 blue 102 red 108
+2458487.832 snr 15 header -3335.0 ours 49.8 +- 7.9 blue 41 red 57
+2458529.764 snr 29 header -3365.5 ours 26.7 +- 4.9 blue 21 red 33
+2458648.683 snr 14 header -3403.9 ours -27.3 +- 10.4 blue -16 red -36
+2458661.568 snr 19 header -3394.8 ours 2.2 +- 7.1 blue -4 red 8
+2458923.762 snr 21 header -3304.6 ours 91.9 +- 6.4 blue 86 red 98

@@ -1,0 +1,12 @@
+August 2004 left out P 4.31 e 0.17
+   2004.62 measured -11.8 forecast 0.5
+   chi2 forecast 7.9, constant speed 10.4, points 1
+2022 to 2025 left out P 4.34 e 0.11
+   2022.80 measured -38.5 forecast -23.1
+   2022.82 measured -34.2 forecast -23.5
+   2024.67 measured 1.0 forecast 2.6
+   2024.75 measured 5.6 forecast 4.8
+   2025.69 measured 30.4 forecast 21.5
+   2025.72 measured 14.2 forecast 21.5
+   chi2 forecast 20.2, constant speed 174.4, points 6
+without August 2004: P 4.308 e 0.17 K 28.3 chi2 17.3 for 21

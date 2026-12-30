@@ -1,0 +1,41 @@
+# FROZEN SELECTION & SWEEP SPECIFICATION — Lane 1 Roman PID 1400 LSB/UDG Hunt
+frozen_utc: 2026-12-29T15:02:48Z
+script: hunts/roman-pid1400/lane1-lsb/sweep_optical_wavelet.py
+sha256: 47e2c71716363634142268ed2cc9decbee9577e69be5ac640000d2a5d5d94f53
+manifest: data-cache/roman-pid1400/manifest_all_dec23_28.json
+
+tracks:
+  - track1a_ngc1052: 1,252 Roman F158 skycells (7.30 deg^2), LS-DR10 g+r multiscale wavelet sweep
+  - track1b_xmmlss : 2,336 Roman 5-band skycells (13.62 deg^2), HSC-DR3 g+r multiscale wavelet sweep
+
+frozen_stage1_cuts:
+  pixscale_arcsec: 0.786
+  tile_size_px: 768 (10.06' x 10.06', step 9.0')
+  z_wave_min: 7.0
+  z3_min: 3.0
+  z2_or_z4_min: 2.8
+  mu_g_core_range: [23.4, 28.2]
+  g_minus_r_range: [-0.20, 1.35]
+  ap10_snr_min: 6.0
+  monotonic_radial_decline: f(r<=4") > f(4"<r<=10") > f(16"<=r<=24")
+  max_mask_frac_8as: 0.72
+  null_control: identical cuts on sign-inverted (-inpainted) residual on every tile
+
+stage2_and_stage3_gates:
+  - Gate 0 prior-art dedup: SIMBAD, NED, SGA-2020, SMUDGes, Tanoglidis+21, Greco+18, Li+23, Cohen+18/van Dokkum+22 NGC 1052 list, live arXiv, live Skydex
+  - Independent dual-facility Roman WFI native (0.055"/px) verification:
+    * 2D elliptical Sersic fit (neighbor-masked) with positive diffuse S/N >= 10 sigma and symmetric inverted null
+    * Resolved GC excess inside 1.5*Re vs displaced sky annuli
+    * Empirical NIR SBF calibrated on in-footprint NGC 1052-DF4 & DF5 (D = 20.0 Mpc)
+    * Real-sky synthetic Sersic injection-recovery completeness check
+
+# DATED AMENDMENT LOG (per referee/core.md Section 4)
+amendment_1:
+  date_utc: 2026-12-29T17:45:00Z
+  prior_results_seen: "Track 1A (307/307 LS-DR10 tiles) and Track 1B (575/575 HSC-DR3 tiles) Stage-1 outputs and first-pass Roman F146/F158 visual inspection."
+  changes:
+    - "Stage-2 XMM-LSS optical funnel tightened from Stage-1 z_wave>=7.0, mu_g>=23.4 (1,860 pos / 1,401 inv_null) to z_wave>=9.0, mu_g>=25.0, core_to_mid<=2.6, 0<=g-r<=1.15, mask_frac_8<=0.45 + VizieR dedup (48 uncataloged) -> forced DECam LS-DR10 SNR>=6.0 & >=3/4 positive quadrants (26 dual-optical survivors) -> visual removal of chip-edge ghosts/spirals (6 clean diffuse candidates: XMM-04/06/07/08/10 + 1B-B6 from broadened c2m<=4.2 check, plus marginal XMM-11/XMM-20 tested and dropped)."
+    - "Stage-2 NGC 1052 funnel: 1,567 pos / 48 inv_null -> mu_g>=24.8, z_wave>=8.5, c2m<=2.8, mask_frac_8<=0.45 (53 pos / 21 inv_null) -> 11 known blind controls + visual/NED/VizieR triage -> 2 clean candidates inspected in Roman F158 (ROMAN1400-UDG-N1 passed 4-quadrant star-symmetry; T1A-25 failed star-symmetry and dropped)."
+    - "Stage-3 Roman gates amended: 6/6 XMM-LSS survivors were unmasked by wide Roman F146 mosaics as non-Sersic stellar tidal loops, bridges, shells, or a disrupting satellite dwarf, making single-component Sersic/GC/SBF gates physically inapplicable; replaced with unbiased symmetric 3-sigma-clipped r<=6\" empirical displaced-sky Roman photometry, symmetric inverted-image null check, unclipped adjacent-skycell mosaicking, and 4-quadrant star-symmetry controls. PSF-modeled Roman F158 NIR SBF deferred to a dedicated follow-up."
+    - "Upper-limit scope: 240-injection completeness (single seed per track, n=10/cell) measures Stage-1 optical recovery (z_wave>=7.0) and is explicitly reported as a Stage-1 optical completeness bound with 95% Wilson binomial uncertainty."
+

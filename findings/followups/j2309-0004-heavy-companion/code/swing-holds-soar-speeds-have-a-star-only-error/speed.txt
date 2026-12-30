@@ -1,0 +1,3 @@
+factor B: SDSS spectrum 1.84 (E(B-V) 0.04), SDSS colours 1.97; used 1.90 +- 0.12
+EVEREST: once-per-orbit wave in step with the approach 1.53 +- 0.20 thousandths -> K 242 +- 36 km/s; expected wave for K 162: 1.03, for K 200: 1.27
+K2SFF: once-per-orbit wave in step with the approach 1.38 +- 0.19 thousandths -> K 218 +- 33 km/s; expected wave for K 162: 1.03, for K 200: 1.27

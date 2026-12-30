@@ -1,7 +1,7 @@
 ---
 id: dso0235-polar-orbit-tno-2013-2022
 name: DSO0235
-short_description: Distant icy body circling the Sun at right angles to the planets, on a 1,085-year path from 32 to 179 au
+short_description: "Object on a near-polar orbit: tilt 96°, 32 to 179 au, 1,085 years per lap"
 claim: 'Candidate near-polar, slightly retrograde trans-Neptunian object DSO0235: a 105.59 au, e 0.696, i 95.74°, H_V about 7.0 (roughly 120-260 km), measured in 16 single archival exposures on 13 nights, 2013-04-13 to 2022-07-23 (9.3 years, five seasons). No match to a known or posted object as of 2026-12-26. 12 CFHT and Mayall positions submitted to the MPC (2026-12-28T06:46:40.556_0000CSfE), not yet designated; the 4 Bok positions are not lodged there.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -102,11 +102,9 @@ reported_to: MPC, submission 2026-12-28T06:46:40.556_0000CSfE by F. Liao (12 of 
 ---
 
 ## Plain-language summary
-Nearly everything in the Solar System orbits in roughly the same flat sheet and in the same direction. This object does not: its path stands almost straight up from that sheet (tilt 96 degrees), so it crosses the planets' plane at a right angle and goes very slightly backwards.
+An object beyond Neptune, probably 120 to 260 km across, whose orbit stands almost at a right angle to the planets’ (tilt 96°). No other known object that always stays beyond 25 au is tilted more than 80°. It moves between 32.1 and 179 au from the Sun in about 1,085 years. It was closest around 2002 and is 39 au away now.
 
-It is an icy body beyond Neptune, probably 120 to 260 km across. One lap takes about 1,085 years on a long oval that runs from 32 au, just outside Neptune's orbit, out to about 179 au. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). It was at its closest around 2002 and is now 39 au away and heading out.
-
-Orbits like this are very rare. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, no other object that always stays beyond 25 au is tilted by more than 80 degrees. The known near-polar bodies, such as 2008 KV42 ("Drac") and 2011 KT19 ("Niku"), come further in, to 21 to 24 au. How such orbits form is not settled, so each new one with a well-measured path is useful.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Objects on steep or backward orbits are hard to explain with the standard picture of a disk stirred by Neptune, and few are known. Searches near the plane of the planets mostly miss them, because they spend little time there. This one turned up in a search of the northern sky.
@@ -122,3 +120,4 @@ The orbit is well fixed: a is known to about 0.01 au. The size is an estimate fr
 
 ## Corrections
 - 2026-12-28: The MPC refused the first upload (2026-12-26T11:29:20.335_0000CSDn) because it held 4 Bok positions from before 2019-08-12, when the Bok code V00 starts. The other 12 positions were submitted again without them (2026-12-28T06:46:40.556_0000CSfE). This entry now gives the new ID and says which positions are lodged. No measurement or orbit changed.
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

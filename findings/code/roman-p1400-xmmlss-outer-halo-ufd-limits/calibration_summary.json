@@ -1,0 +1,86 @@
+{
+  "mosaic": {
+    "field": "XMM-LSS",
+    "n_skycells": 144,
+    "bands": [
+      "F087",
+      "F106",
+      "F129",
+      "F146",
+      "F213"
+    ],
+    "min_exptime_5band_s": 442.0,
+    "median_exptime_5band_s": 528.0,
+    "ra_range_deg": [
+      34.5032,
+      35.3914
+    ],
+    "dec_range_deg": [
+      -6.2184,
+      -5.3348
+    ],
+    "gross_area_deg2": 0.77829,
+    "bright_star_mask_deg2": 0.01131,
+    "prior_claim_mask_deg2": 0.00011,
+    "exact_unmasked_area_deg2": 0.76688
+  },
+  "stellar_calibration": {
+    "f146_5sig_ab": 26.825,
+    "f146_subdiff_spikes_removed": 74943,
+    "pure_5band_stars_17p5_26p2": 13046,
+    "halo_color_mf_stars_le_25p8": 9493,
+    "gaia_dr3_halo_star_recovery": 0.8593,
+    "gaia_dr3_all_star_recovery_pre_f213veto": 0.9341,
+    "f146_star_c24_med": 0.7753,
+    "f146_star_r50_arcsec": 0.1312
+  },
+  "look_elsewhere_null_n50": {
+    "n_scramble": 30,
+    "n_spatial": 20,
+    "scramble_med": 4.777,
+    "scramble_p95": 5.101,
+    "spatial_med": 4.737,
+    "spatial_p95": 5.014,
+    "combined_med": 4.765,
+    "combined_p95": 5.061,
+    "max_observed_s_lima": 4.788,
+    "p_global_scramble": 0.5161,
+    "p_global_combined": 0.4902,
+    "n_genuine_discoveries": 0
+  },
+  "injection_recovery_summary": {
+    "n_total": 240,
+    "overall_5sigma": {
+      "k": 181,
+      "n": 240,
+      "rate": 0.7542,
+      "ci95": [
+        0.6947,
+        0.8073
+      ]
+    },
+    "overall_4p5sigma": {
+      "k": 196,
+      "n": 240,
+      "rate": 0.8167,
+      "ci95": [
+        0.7618,
+        0.8635
+      ]
+    },
+    "mv_le_m4_50_200kpc": {
+      "k": 96,
+      "n": 96,
+      "rate": 1.0,
+      "ci95": [
+        0.9623,
+        1.0
+      ]
+    },
+    "poisson_95_upper_limit_deg2": 3.9064
+  },
+  "sha256": {
+    "figure.webp": "73681a05bfc8e0ef4175fa172ae0ecf541c6186a37dd822fa943381f7173dca2",
+    "ufd_completeness_grid_n240.csv": "ecc5116895935321b5c85581bb0a4c8b256cb6313460d7cb92965676808339c3"
+  }
+}

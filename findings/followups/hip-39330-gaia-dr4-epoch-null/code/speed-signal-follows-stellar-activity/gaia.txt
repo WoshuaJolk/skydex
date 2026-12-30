@@ -1,0 +1,9 @@
+visits 87 measurements 766
+P 4650 i 55: lnL(orbit)-lnL(none) best -3.9 at node 35 deg, mean over nodes -6.4, share of nodes above -3: 0.00
+P 4650 i 127: lnL(orbit)-lnL(none) best -3.0 at node 30 deg, mean over nodes -5.5, share of nodes above -3: 0.01
+P 4400 i 55: lnL(orbit)-lnL(none) best -7.0 at node 35 deg, mean over nodes -9.6, share of nodes above -3: 0.00
+P 4400 i 127: lnL(orbit)-lnL(none) best -5.9 at node 30 deg, mean over nodes -8.5, share of nodes above -3: 0.00
+P 4860 i 55: lnL(orbit)-lnL(none) best -1.9 at node 40 deg, mean over nodes -4.4, share of nodes above -3: 0.10
+P 4860 i 127: lnL(orbit)-lnL(none) best -1.0 at node 25 deg, mean over nodes -3.5, share of nodes above -3: 0.12
+any phase: best 2.6 (np.float64(9.5), 127, 120) average -1.4
+planted published orbit: lnL gain 5/50/95%: 6.0 11.6 16.5

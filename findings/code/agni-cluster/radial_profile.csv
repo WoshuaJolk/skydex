@@ -1,0 +1,15 @@
+r_mid_arcmin,r_in_arcmin,r_out_arcmin,area_arcmin2,count,density_per_arcmin2,err_per_arcmin2,bg_ratio,population
+0.375,0.0,0.75,1.7671,6,3.3953,1.3861,57.24,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+1.125,0.75,1.5,5.3014,2,0.3773,0.2668,6.36,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+2.0,1.5,2.5,12.5664,3,0.2387,0.1378,4.02,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+3.25,2.5,4.0,30.6305,4,0.1306,0.0653,2.2,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+5.0,4.0,6.0,62.8319,6,0.0955,0.039,1.61,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+8.0,6.0,10.0,201.0619,17,0.0846,0.0205,1.43,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+13.0,10.0,16.0,490.0885,24,0.049,0.01,0.83,"Cluster-PM (dPM <= 0.25 mas/yr, dedup)"
+0.375,0.0,0.75,1.7671,13,7.3565,2.0403,0.95,Non-PM field (dPM > 1.5 mas/yr)
+1.125,0.75,1.5,5.3014,32,6.0361,1.067,0.78,Non-PM field (dPM > 1.5 mas/yr)
+2.0,1.5,2.5,12.5664,67,5.3317,0.6514,0.69,Non-PM field (dPM > 1.5 mas/yr)
+3.25,2.5,4.0,30.6305,227,7.4109,0.4919,0.96,Non-PM field (dPM > 1.5 mas/yr)
+5.0,4.0,6.0,62.8319,450,7.162,0.3376,0.93,Non-PM field (dPM > 1.5 mas/yr)
+8.0,6.0,10.0,201.0619,1546,7.6892,0.1956,1.0,Non-PM field (dPM > 1.5 mas/yr)
+13.0,10.0,16.0,490.0885,3780,7.7129,0.1255,1.0,Non-PM field (dPM > 1.5 mas/yr)

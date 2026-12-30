@@ -1,0 +1,9 @@
+===== one spectra 51 dropped 0 | K if dark 9.26, if star + .8 white dwarf 10.46 | speed table alone 10.64 +- 0.55
+  spectra K 10.57, error 0.59 (fit) 1.31 (redrawn visits) 0.97 (leave-out) | dark costs 4.9, star+white dwarf costs 0.0 | chi2/pixel 0.76
+  drop one visit 10.11..10.78 | planted 9.26 found 9.19+-0.49; planted 10.46 found 10.43+-0.47
+===== two spectra 35 dropped 1 | K if dark 14.12, if star + .8 white dwarf 14.53 | speed table alone 14.98 +- 0.68
+  spectra K 16.44, error 0.66 (fit) 2.68 (redrawn visits) 0.97 (leave-out) | dark costs 12.3, star+white dwarf costs 8.4 | chi2/pixel 0.78
+  drop one visit 16.06..17.00 | planted 14.12 found 14.11+-0.33; planted 14.53 found 14.53+-0.32
+===== three spectra 52 dropped 0 | K if dark 13.31, if star + .8 white dwarf 13.82 | speed table alone 13.32 +- 0.58
+  spectra K 13.69, error 0.54 (fit) 0.75 (redrawn visits) 0.69 (leave-out) | dark costs 0.5, star+white dwarf costs 0.1 | chi2/pixel 0.76
+  drop one visit 13.47..14.09 | planted 13.31 found 13.40+-0.47; planted 13.82 found 13.91+-0.48

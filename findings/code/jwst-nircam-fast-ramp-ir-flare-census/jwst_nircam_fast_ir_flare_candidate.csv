@@ -1,0 +1,2 @@
+event_id,ra_deg,dec_deg,expstart_mjd,jwst_program,readpatt,ngroups,tgroup_s,sw_filter,lw_filter,sw_ab_mag,lw_ab_mag,snr_joint,snr_sw,snr_lw,r_psf_sw,r_psf_lw,sw_lw_sep_arcsec,counterpart_class
+JWST-NIRCAM-IRF-01,201.702715,-47.46249,59794.05279,1478,BRIGHT1,16,21.474,F115W,F277W,23.33,22.83,23.78,10.76,21.2,0.8965,0.9739,0.0077,globular_cluster_chandra_cv

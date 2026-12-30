@@ -1,0 +1,6 @@
+ZTF zg   n  515 scatter/error 1.27  cos1  1.29±1.31 sin1 -2.75±1.34 cos2  4.71±1.29 sin2 -0.78±1.36
+ZTF zr   n  538 scatter/error 1.05  cos1  1.69±1.24 sin1  0.10±1.26 cos2  5.84±1.29 sin2 -0.66±1.23
+ZTF zi   n  174 scatter/error 0.93  cos1  0.61±2.50 sin1  1.19±2.50 cos2  2.92±2.46 sin2  3.84±2.52
+Gaia g   n   90 scatter/error 3.79  cos1  4.00±2.20 sin1 -5.86±2.14 cos2  5.62±2.26 sin2  0.68±2.07
+Gaia bp  n   61 scatter/error 2.23  cos1  1.64±6.74 sin1 -7.81±5.79 cos2 14.78±6.47 sin2 -0.38±5.89
+Gaia rp  n   47 scatter/error 2.53  cos1 12.27±12.44 sin1  6.47±10.34 cos2  8.93±11.82 sin2  3.06±10.88

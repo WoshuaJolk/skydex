@@ -1,0 +1,14 @@
+-- red dwarf as the only companion (percentiles 2.5,16,50,84,97.5)
+teklu mass Msun [0.077, 0.092, 0.098, 0.104, 0.112] P yr [374.989, 452.78, 667.322, 922.802, 1090.68] e [0.017, 0.072, 0.189, 0.589, 0.939] i [96.268, 98.234, 100.248, 104.392, 132.69] highest ln L 12.35
+cls mass Msun [0.087, 0.101, 0.109, 0.118, 0.136] P yr [506.166, 685.287, 789.151, 856.795, 1005.034] e [0.005, 0.025, 0.072, 0.174, 0.915] i [96.811, 98.258, 99.629, 101.06, 135.304] highest ln L -18.29
+-- wrong angle: highest ln L of Gaia, motion and speeds
+45 -43.0
+90 -106.7
+180 -140.2
+270 -92.1
+315 -16.4
+-- no dwarf known, free companion
+P<300 yr, e<0.45, 59 speeds mass MJ [3.965, 6.449, 13.335, 25.066, 38.221] above 13 MJ 0.51 highest ln L 15.37
+P<300 yr, e<0.75, 59 speeds mass MJ [4.453, 8.042, 17.247, 33.12, 54.968] above 13 MJ 0.65 highest ln L 14.65
+P<10000 yr, e<0.95, 59 speeds mass MJ [5.626, 16.451, 83.719, 327.187, 610.795] above 13 MJ 0.88 highest ln L 14.82
+P<10000 yr, e<0.95, 68 CLS speeds mass MJ [3.815, 6.178, 39.419, 232.306, 572.47] above 13 MJ 0.72 highest ln L -7.90

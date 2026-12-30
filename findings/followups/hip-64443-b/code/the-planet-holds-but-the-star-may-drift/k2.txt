@@ -1,0 +1,8 @@
+[15757, 6286, 4245, 5891, 2227, 2988, 3696, 2693] 633 stars with 3+ in both
+120 with the K2 template and narrow lines
+2835 headers
+2834 read
+
+real	1m10.008s
+user	0m36.419s
+sys	0m3.721s

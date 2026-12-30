@@ -1,0 +1,6 @@
+TIC 262592239.01   P 4.574 measured 3.31 h, longest 3.49 h, ratio 0.95 | star R 1.05 logg 4.35 Teff 5304.14; R from depth 0.94; listed duration 3.07
+TIC 402128501.01   P 1.309 measured 1.77 h, longest 1.74 h, ratio 1.02 | star R 0.74 logg 4.54 Teff 4423; R from depth 0.69; listed duration 2.091400587552948
+TIC 91231965.01    P 2.634 measured 1.16 h, longest 1.13 h, ratio 1.02 | star R 0.25 logg 4.98 Teff 3199; R from depth 0.24; listed duration 1.312
+TOI-4172.01        P 4.192 measured 3.41 h, longest 2.54 h, ratio 1.34 | star R 0.79 logg 4.56 Teff 4996; R from depth 0.74; listed duration 3.187
+TOI-6459.01        P 5.149 measured 4.02 h, longest 3.81 h, ratio 1.05 | star R 1.13 logg 4.27 Teff 5588; R from depth 1.10; listed duration 3.67
+TOI-7047.01        P 5.273 measured 3.74 h, longest 2.74 h, ratio 1.36 | star R 0.81 logg 4.58 Teff 5294; R from depth 0.77; listed duration 3.738

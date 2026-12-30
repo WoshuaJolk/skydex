@@ -1,0 +1,393 @@
+{
+ "distance_Mpc": 273.3,
+ "light_travel_million_years": 816,
+ "gaia": {
+  "passes": 79,
+  "passes_before": 39,
+  "quiet_G": 19.88,
+  "quiet_scatter_percent": 6.9,
+  "quiet_range_G": [
+   19.61,
+   20.12
+  ],
+  "times_quiet": {
+   "4 Jul 2017": 1.31,
+   "5 Aug 2017": 4.24,
+   "12 Oct 2017": 7.82,
+   "17 Dec 2017": 8.86
+  },
+  "brightest_G": 17.51,
+  "brightest_mjd": 58104.5,
+  "brightest_over_quiet_for_other_quiet_levels": {
+   "median": 8.86,
+   "mean": 8.88,
+   "first_year": 9.75,
+   "february_to_june_2017": 8.46
+  },
+  "share_of_added_light": {
+   "58284": 0.53,
+   "58317": 0.5,
+   "58349": 0.57,
+   "58386": 0.44,
+   "58417": 0.39,
+   "58448": 0.37
+  },
+  "share_left_Nov_Dec_2019": 0.218,
+  "G_Nov_Dec_2019": 18.8,
+  "added_light_G": 17.64,
+  "added_light_absolute_G": -19.5,
+  "added_light_G_late_December_2018": 18.75
+ },
+ "ordinary_galaxies_brightness": {
+  "galaxies": 65,
+  "median": 1.0,
+  "range_68_percent": [
+   0.91,
+   1.13
+  ],
+  "largest": 1.64,
+  "same_statistic_for_our_galaxy": 8.1
+ },
+ "red_line": {
+  "place_nm": 696.5,
+  "redshift_if_H_alpha": 0.061,
+  "signal_to_noise": 16.0,
+  "sample_nm": 8.2,
+  "electron_per_second_in_1e14_erg": 0.056,
+  "flux_1e14_erg_s_cm2": {
+   "quiet, 2014 to June 2017": [
+    0.44,
+    0.09
+   ],
+   "4 Jul 2017": [
+    1.33,
+    0.36
+   ],
+   "5 Aug 2017": [
+    2.9,
+    0.58
+   ],
+   "12 Oct 2017": [
+    4.87,
+    0.58
+   ],
+   "17 Dec 2017 to 10 Jan 2018": [
+    7.86,
+    0.62
+   ],
+   "Mar to Jul 2018": [
+    6.48,
+    0.57
+   ],
+   "Aug to Dec 2018": [
+    5.77,
+    0.38
+   ],
+   "Jan to Jun 2019": [
+    5.3,
+    0.28
+   ],
+   "Jul to Dec 2019": [
+    4.19,
+    0.42
+   ]
+  },
+  "passes": {
+   "quiet, 2014 to June 2017": 34,
+   "4 Jul 2017": 2,
+   "5 Aug 2017": 1,
+   "12 Oct 2017": 2,
+   "17 Dec 2017 to 10 Jan 2018": 2,
+   "Mar to Jul 2018": 4,
+   "Aug to Dec 2018": 3,
+   "Jan to Jun 2019": 8,
+   "Jul to Dec 2019": 4
+  },
+  "growth": 17.8,
+  "left_at_end_over_peak": 0.53,
+  "peak_luminosity_1e41": 7.0,
+  "end_2019_luminosity_1e41": 3.7,
+  "strength_against_added_light_angstrom": {
+   "12 Oct 2017": 211,
+   "17 Dec 2017 to 10 Jan 2018": 309,
+   "Mar to Jul 2018": 390,
+   "Aug to Dec 2018": 458,
+   "Jan to Jun 2019": 872,
+   "Jul to Dec 2019": 610
+  }
+ },
+ "blue_line": {
+  "place_nm": 511.0,
+  "expected_H_beta_nm": 515.9,
+  "signal_to_noise": 3.2
+ },
+ "line_controls": {
+  "nuclei_with_clear_line": 83,
+  "after_over_before": [
+   0.24,
+   1.06,
+   2.23
+  ],
+  "galaxies": 49,
+  "galaxies_change_rms": 0.17,
+  "galaxies_largest_change": 0.36,
+  "false_quiet_line_scatter": 0.2,
+  "redshift_test_nuclei": 82,
+  "redshift_test_within_0p004": 82,
+  "redshift_test_scatter": 0.0009,
+  "redshift_test_median": -0.0003,
+  "redshift_test_worst": 0.0034
+ },
+ "place": {
+  "visits": 73,
+  "offset_mas": 3.0,
+  "formal_error_mas": 0.8,
+  "parsec_per_10_mas": 11.8
+ },
+ "infrared": {
+  "W1": {
+   "before_2017p5": [
+    13.79,
+    14.14
+   ],
+   "range_before": 0.35,
+   "last_before": 13.8,
+   "brightest": 12.35,
+   "brightest_year": 2018.4,
+   "rise": 1.44,
+   "at_2021p9": 13.93,
+   "at_2023p9": 13.73,
+   "field_sources": 195,
+   "field_largest_range_before": 0.27,
+   "field_largest_range_after": 0.14,
+   "field_median_range_before": 0.04,
+   "our_range_after": 0.223
+  },
+  "W2": {
+   "before_2017p5": [
+    13.22,
+    13.71
+   ],
+   "range_before": 0.49,
+   "last_before": 13.32,
+   "brightest": 11.64,
+   "brightest_year": 2018.4,
+   "rise": 1.68,
+   "at_2021p9": 13.15,
+   "at_2023p9": 12.81,
+   "field_sources": 195,
+   "field_largest_range_before": 0.43,
+   "field_largest_range_after": 0.32,
+   "field_median_range_before": 0.09,
+   "our_range_after": 0.339
+  },
+  "W1_minus_W2": {
+   "before": [
+    0.41,
+    0.59
+   ],
+   "since_2018p4": [
+    0.69,
+    0.93
+   ]
+  }
+ },
+ "decam": {
+  "radius_1.5_arcsec": {
+   "140820_093758": {
+    "brighter_mag": -0.01,
+    "stars": 34,
+    "star_scatter": 0.003,
+    "galaxies": 9,
+    "galaxies_median": 0.0
+   },
+   "141117_063818": {
+    "brighter_mag": -0.016,
+    "stars": 40,
+    "star_scatter": 0.003,
+    "galaxies": 13,
+    "galaxies_median": -0.0
+   },
+   "161106_071140": {
+    "brighter_mag": 0.025,
+    "stars": 25,
+    "star_scatter": 0.005,
+    "galaxies": 9,
+    "galaxies_median": 0.009
+   },
+   "181203_043722": {
+    "brighter_mag": 0.428,
+    "stars": 10,
+    "star_scatter": 0.013,
+    "galaxies": 2,
+    "galaxies_median": 0.017
+   },
+   "181228_025621": {
+    "brighter_mag": 0.426,
+    "stars": 40,
+    "star_scatter": 0.009,
+    "galaxies": 13,
+    "galaxies_median": 0.005
+   },
+   "181230_020019": {
+    "brighter_mag": 0.421,
+    "stars": 15,
+    "star_scatter": 0.008,
+    "galaxies": 4,
+    "galaxies_median": 0.01
+   },
+   "190104_022309": {
+    "brighter_mag": 0.419,
+    "stars": 15,
+    "star_scatter": 0.01,
+    "galaxies": 3,
+    "galaxies_median": -0.009
+   },
+   "190224_010059": {
+    "brighter_mag": 0.386,
+    "stars": 41,
+    "star_scatter": 0.006,
+    "galaxies": 13,
+    "galaxies_median": -0.0
+   },
+   "221207_022931": {
+    "brighter_mag": 0.046,
+    "stars": 27,
+    "star_scatter": 0.011,
+    "galaxies": 12,
+    "galaxies_median": -0.022
+   }
+  },
+  "radius_3_arcsec": {
+   "140820_093758": {
+    "brighter_mag": -0.006,
+    "stars": 34,
+    "star_scatter": 0.006,
+    "galaxies": 9,
+    "galaxies_median": 0.005
+   },
+   "141117_063818": {
+    "brighter_mag": -0.009,
+    "stars": 40,
+    "star_scatter": 0.004,
+    "galaxies": 13,
+    "galaxies_median": -0.006
+   },
+   "161106_071140": {
+    "brighter_mag": 0.015,
+    "stars": 25,
+    "star_scatter": 0.007,
+    "galaxies": 9,
+    "galaxies_median": 0.006
+   },
+   "181203_043722": {
+    "brighter_mag": 0.335,
+    "stars": 10,
+    "star_scatter": 0.012,
+    "galaxies": 2,
+    "galaxies_median": 0.017
+   },
+   "181228_025621": {
+    "brighter_mag": 0.328,
+    "stars": 40,
+    "star_scatter": 0.009,
+    "galaxies": 13,
+    "galaxies_median": -0.006
+   },
+   "181230_020019": {
+    "brighter_mag": 0.325,
+    "stars": 15,
+    "star_scatter": 0.014,
+    "galaxies": 4,
+    "galaxies_median": 0.003
+   },
+   "190104_022309": {
+    "brighter_mag": 0.347,
+    "stars": 15,
+    "star_scatter": 0.021,
+    "galaxies": 3,
+    "galaxies_median": -0.001
+   },
+   "190224_010059": {
+    "brighter_mag": 0.299,
+    "stars": 41,
+    "star_scatter": 0.008,
+    "galaxies": 13,
+    "galaxies_median": 0.011
+   },
+   "221207_022931": {
+    "brighter_mag": 0.054,
+    "stars": 27,
+    "star_scatter": 0.015,
+    "galaxies": 12,
+    "galaxies_median": -0.003
+   }
+  },
+  "radius_5_arcsec": {
+   "140820_093758": {
+    "brighter_mag": -0.005,
+    "stars": 34,
+    "star_scatter": 0.009,
+    "galaxies": 9,
+    "galaxies_median": 0.007
+   },
+   "141117_063818": {
+    "brighter_mag": -0.006,
+    "stars": 40,
+    "star_scatter": 0.007,
+    "galaxies": 13,
+    "galaxies_median": 0.0
+   },
+   "161106_071140": {
+    "brighter_mag": 0.01,
+    "stars": 25,
+    "star_scatter": 0.008,
+    "galaxies": 9,
+    "galaxies_median": 0.0
+   },
+   "181203_043722": {
+    "brighter_mag": 0.309,
+    "stars": 10,
+    "star_scatter": 0.018,
+    "galaxies": 2,
+    "galaxies_median": 0.016
+   },
+   "181228_025621": {
+    "brighter_mag": 0.304,
+    "stars": 40,
+    "star_scatter": 0.011,
+    "galaxies": 13,
+    "galaxies_median": -0.0
+   },
+   "181230_020019": {
+    "brighter_mag": 0.299,
+    "stars": 15,
+    "star_scatter": 0.014,
+    "galaxies": 4,
+    "galaxies_median": -0.002
+   },
+   "190104_022309": {
+    "brighter_mag": 0.33,
+    "stars": 15,
+    "star_scatter": 0.011,
+    "galaxies": 3,
+    "galaxies_median": 0.0
+   },
+   "190224_010059": {
+    "brighter_mag": 0.272,
+    "stars": 41,
+    "star_scatter": 0.011,
+    "galaxies": 13,
+    "galaxies_median": 0.002
+   },
+   "221207_022931": {
+    "brighter_mag": 0.054,
+    "stars": 27,
+    "star_scatter": 0.018,
+    "galaxies": 12,
+    "galaxies_median": -0.004
+   }
+  }
+ },
+ "xray_limit_1e41_erg_s": 2.9
+}

@@ -1,0 +1,3 @@
+259 area 6.35 density 40.8 max G 12.497691
+chance within 1 arcsec 9.9e-06
+chance within 5.4 arcsec 2.9e-04

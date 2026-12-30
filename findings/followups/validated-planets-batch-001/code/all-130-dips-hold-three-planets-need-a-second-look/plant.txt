@@ -1,0 +1,2 @@
+planted, true period known: alias wins 15, by more than 5: 8; gain below 9: 60 of 130
+validated planets: alias wins 4, by more than 5: 1; gain below 9: 42 of 130

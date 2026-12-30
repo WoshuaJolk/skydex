@@ -1,6 +1,6 @@
 # J1642-4247 · Period and alternating-cycle test
 
-Run `python3 findings/code/j1642-alternating-minima/verify.py` from the repository root. The script reads the three adjacent tables, prints the tests, and writes j1642.webp in the current directory. It uses Python 3, NumPy, SciPy, pandas, Astropy, Matplotlib and Pillow. Preserve source and transit IDs as integers or text.
+Run `python3 findings/code/j1642-alternating-minima/verify.py` from the repository root. The script reads the three adjacent tables, prints the tests, and writes `findings/assets/j1642-alternating-minima/fold.webp`. It uses Python 3, NumPy, SciPy, pandas, Astropy, Matplotlib and Pillow. Preserve source and transit IDs as integers or text.
 
 ## Observations
 

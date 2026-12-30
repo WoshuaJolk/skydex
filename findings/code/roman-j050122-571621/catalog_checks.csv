@@ -1,0 +1,8 @@
+archive,status,details
+"SkyDex (all 3,326 merged findings & open PRs)",0 matches,"Nearest finding 1,609.3 arcsec (26.82 arcmin) away"
+"IAU Transient Name Server (TNS, <60 arcsec)",0 matches,No AT/SN reported
+"DESI Legacy DR10 FITS (g,r,z at SN site)",No point source (host wing only),"r sky 5-sigma=25.76 AB; raw aperture m_r=25.3 (host outer wing), opposite-side halo-subtracted net SNR=-3.28 -> Delta r > 2.74 mag brightening"
+DES DR2 (<8 arcsec),Host galaxy 2.84 arcsec N,"DES J050122.56-571618.1 (g=21.20, r=20.39, i=20.15, z=19.89); 0 sources at SN position"
+Legacy DR9 (<8 arcsec),Host galaxy 2.84 arcsec N,"REX spiral galaxy at (75.34401, -57.27169); 0 sources at SN position"
+Gaia DR3 (<8 arcsec),0 matches,No foreground Galactic star
+SIMBAD (<5 arcsec),0 matches,No cataloged object

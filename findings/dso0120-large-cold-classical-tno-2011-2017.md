@@ -1,7 +1,7 @@
 ---
 id: dso0120-large-cold-classical-tno-2011-2017
 name: DSO0120
-short_description: 'Large member of the calmest part of the Kuiper belt: a flat, near-circular orbit at 41 to 46 au'
+short_description: "Large cold classical Kuiper belt object, 180-400 km wide, 41 to 46 au, tilt 1.4°"
 claim: 'Candidate cold classical Kuiper belt object DSO0120: a 43.42 au, e 0.055, i 1.36°, H_V about 6.1 (roughly 180-400 km), measured in 23 single archival exposures on 9 nights, 2011-05-30 to 2017-04-30 (5.9 years, four seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:34:48.359_0000CSDq), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-23'
 viewer: solar-orbit
 coords:
@@ -99,11 +99,9 @@ reported_to: MPC, submission 2026-12-26T11:34:48.359_0000CSDq by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Some Kuiper belt objects have hardly been disturbed since the Solar System formed. They are known as the "cold classicals": flat, nearly round orbits and a reddish colour. Arrokoth, the double-lobed body that New Horizons flew past in 2019, is the best-known example. This object fits the description.
+A “cold classical” Kuiper belt object: its flat, nearly circular orbit has probably changed little since the Solar System formed. It is large for this group, probably 180 to 400 km across. Only about 4 percent of its known members are as bright or brighter for their distance. It moves between 41.0 and 45.8 au from the Sun, tilted 1.4°, in about 286 years.
 
-Its orbit is tilted by only 1.4 degrees from the plane of the planets and stays between 41.0 and 45.8 au from the Sun, with a lap of about 286 years. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). It is about 41 au away now, near its closest.
-
-It is big for this group, probably 180 to 400 km across. Arrokoth is about 35 km long. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, 35 of about 1,000 objects on such orbits are listed as this bright or brighter for their distance. It was overlooked because it was passing in front of the crowded centre of the Milky Way.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Cold classical objects are thought to have formed where they are now, so the largest of them show how big bodies could grow that far out.
@@ -118,3 +116,4 @@ Twenty-three exposures on nine nights in four seasons fit one orbit with a typic
 The six Pan-STARRS1 positions are faint (4 to 6 times the noise each) and were accepted because the orbit from the other images predicts them. Without them the average distance is less certain (43.4 to 46.5 au). The size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:34:48.359_0000CSDq); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

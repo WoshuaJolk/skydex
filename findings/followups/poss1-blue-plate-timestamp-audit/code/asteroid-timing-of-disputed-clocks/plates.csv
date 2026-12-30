@@ -1,0 +1,33 @@
+region,plate,group,ra,dec,exposure_min,archive_timestamp,catalogue_start_ut,second_candidate,second_start_ut,recommended_source,recommended_start_ut,evidence,note
+XO827,O1199,disputed,14.524808,-23.382125,12.0,1954-09-04T10:52,1954-09-05T09:31:00,archive,1954-09-05T10:31:12,archive,1954-09-05T10:31:12,asteroids,matches handwritten hour angle; catalogue time overlaps the red exposure
+XO032,O866,disputed,72.255719,72.28045,12.0,1953-10-14T11:28,1953-10-14T12:17:00,archive,1953-10-14T11:16:48,archive,1953-10-14T11:16:48,metadata only,matches handwritten hour angle; blue is listed before red in the handwritten log
+XO079,O596,disputed,13.124818,60.848093,10.0,1952-09-15T07:47,1952-09-16T03:28:00,archive,1952-09-16T07:28:12,archive,1952-09-16T07:28:12,metadata only,matches hour angle and plate order; catalogue time overlaps O593
+XO098,O1425,disputed,221.00257,59.44427,12.0,1955-03-16T10:93,1955-05-17T06:56:00,archive,1955-05-17T10:55:48,catalogue,1955-05-17T06:56:00,metadata only,matches handwritten hour angle on the corrected date; archive clock fits hour angle on the wrong March date
+XO118,O846,disputed,69.372949,54.334787,12.0,1953-10-08T12:02,1953-10-08T09:01:00,archive,1953-10-08T12:01:12,archive,1953-10-08T12:01:12,asteroids,matches handwritten hour angle
+XO175,O1368,disputed,222.32536,47.221435,12.0,1955-03-24T09:13,1955-03-25T08:08:00,archive,1955-03-25T09:07:48,archive,1955-03-25T09:07:48,one asteroid,matches handwritten hour angle; catalogue time overlaps E1367
+XO388,O263,disputed,261.48073,23.850616,12.0,1951-07-04T05:92,1951-07-05T06:55:00,archive,1951-07-05T05:55:12,archive,1951-07-05T05:55:12,metadata only,matches hour angle; catalogue time overlaps E264
+XO394,O289,disputed,300.50023,24.411298,12.0,1951-07-13T10:25,1951-07-14T09:15:00,archive,1951-07-14T10:15:00,catalogue,1951-07-14T09:15:00,asteroids (exploratory),"hour angle favours archive, but archive time overlaps E290; hour angle likely 00:53W rather than 01:53W"
+XO498,O1079,disputed,205.75193,11.232718,13.0,1954-03-31T08:50,1954-06-01T04:30:00,archive,1954-06-01T08:30:00,catalogue,1954-06-01T04:30:00,asteroids,matches handwritten hour angle on the corrected date; archive clock fits hour angle on the wrong March date
+XO617,O1595,disputed,199.72276,-0.62668586,8.0,1956-04-08T09:48,1956-04-09T06:29:00,archive,1956-04-09T09:28:48,catalogue,1956-04-09T06:29:00,asteroids,handwritten log gives hour angle 22:35 (01:25E); catalogue lists 01:25W and archive clock follows that
+XO780,O894,disputed,91.502027,-18.008373,12.0,1953-11-12T11:32,1953-11-12T10:19:00,archive,1953-11-12T11:19:12,archive,1953-11-12T11:19:12,asteroids,matches handwritten hour angle; catalogue time overlaps the red exposure
+XO787,O1011,disputed,133.65821,-18.535872,12.0,1954-11-26T13:33,1954-03-27T05:20:00,archive,1954-03-27T13:19:48,catalogue,1954-03-27T05:20:00,asteroids,matches handwritten hour angle on the corrected date; archive clock fits hour angle on the wrong November date
+XO673,O1006,one day early,175.83088,-6.8190397,12.0,1954-03-06T08:38,1954-03-07T08:23:00,alternative,1954-03-06T08:23:00,catalogue,1954-03-07T08:23:00,asteroids,
+XO860,O1395,one day early,229.3098,-24.443919,12.0,1955-04-15T08:40,1955-04-16T08:24:00,alternative,1955-04-15T08:24:00,catalogue,1955-04-16T08:24:00,asteroids,
+XO741,O1394,one day early,217.97656,-12.667689,12.0,1955-04-15T07:20,1955-04-16T07:12:00,alternative,1955-04-15T07:12:00,catalogue,1955-04-16T07:12:00,asteroids,
+XO816,O1122,one day early,308.01747,-17.491951,12.0,1954-07-02T08:98,1954-07-03T08:59:00,alternative,1954-07-02T08:59:00,catalogue,1954-07-03T08:59:00,asteroids,
+XO700,O1142,one day early,337.93987,-5.286388,12.0,1954-07-09T09:98,1954-07-10T09:59:00,alternative,1954-07-09T09:59:00,catalogue,1954-07-10T09:59:00,asteroids,
+XO369,O237,one day early,138.60662,23.452687,12.0,1951-02-03T08:08,1951-02-04T08:05:00,alternative,1951-02-03T08:05:00,catalogue,1951-02-04T08:05:00,asteroids,
+XO555,O1560,one day early,187.88498,5.1729612,8.0,1956-03-09T08:78,1956-03-10T08:47:00,alternative,1956-03-09T08:47:00,catalogue,1956-03-10T08:47:00,asteroids,
+XO674,O1023,one day early,181.85127,-6.8188472,12.0,1954-04-01T07:45,1954-04-02T07:27:00,alternative,1954-04-01T07:27:00,catalogue,1954-04-02T07:27:00,asteroids,
+XO527,O1201,one day early,19.683681,6.6681596,13.0,1954-09-05T10:23,1954-09-06T10:14:00,alternative,1954-09-05T10:14:00,catalogue,1954-09-06T10:14:00,asteroids,
+XO420,O1470,one day early,98.075157,17.873275,8.0,1955-11-10T10:68,1955-11-11T10:41:00,alternative,1955-11-10T10:41:00,catalogue,1955-11-11T10:41:00,asteroids,
+XO426,O62,one day early,134.04325,17.416887,12.0,1950-03-21T05:05,1950-03-22T05:03:00,alternative,1950-03-21T05:03:00,catalogue,1950-03-22T05:03:00,asteroids,
+XO356,O441,one day early,54.184134,24.42868,10.0,1951-11-29T06:30,1951-11-30T06:18:00,alternative,1951-11-29T06:18:00,catalogue,1951-11-30T06:18:00,asteroids,
+XO548,O233,one day early,145.86663,5.3090689,12.0,1951-01-03T09:72,1951-01-04T09:43:00,alternative,1951-01-03T09:43:00,catalogue,1951-01-04T09:43:00,asteroids,
+XO868,O173,one day early,281.32235,-23.866658,12.0,1950-07-12T07:27,1950-07-13T07:16:00,alternative,1950-07-12T07:16:00,catalogue,1950-07-13T07:16:00,asteroids,
+XO418,O427,one day early,86.062766,18.080394,10.0,1951-11-27T07:50,1951-11-28T07:30:00,alternative,1951-11-27T07:30:00,,,no asteroids,
+XO528,O21,correct day,25.90113,6.7592231,12.0,1949-11-23T05:38,1949-11-23T05:23:00,alternative,1949-11-24T05:23:00,catalogue,1949-11-23T05:23:00,asteroids,
+XO307,O920,correct day,99.789955,29.873287,12.0,1953-12-07T10:65,1953-12-07T10:39:00,alternative,1953-12-08T10:39:00,catalogue,1953-12-07T10:39:00,asteroids,
+XO554,O1611,correct day,181.75669,5.2220997,8.0,1957-04-28T06:53,1957-04-28T06:32:00,alternative,1957-04-29T06:32:00,catalogue,1957-04-28T06:32:00,asteroids,
+XO309,O678,correct day,112.70057,29.670898,10.0,1953-02-15T05:20,1953-02-15T05:12:00,alternative,1953-02-16T05:12:00,catalogue,1953-02-15T05:12:00,asteroids,
+XO473,O940,correct day,55.967401,12.46263,12.0,1954-01-03T05:37,1954-01-03T05:22:00,alternative,1954-01-04T05:22:00,catalogue,1954-01-03T05:22:00,asteroids,

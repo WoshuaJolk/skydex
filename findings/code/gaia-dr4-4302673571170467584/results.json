@@ -1,0 +1,346 @@
+{
+ "V Gaia visits used; brightest and faintest visit group (G)": [
+  67,
+  15.844,
+  16.242
+ ],
+ "N Gaia visits used; brightest and faintest visit group (G)": [
+  71,
+  15.537,
+  15.588
+ ],
+ "Gaia alone: light lost by V (share of its bright light)": [
+  0.3,
+  0.004
+ ],
+ "Gaia alone: period (days), 16 to 84 %": [
+  1174.7,
+  [
+   1170.4,
+   1177.5
+  ]
+ ],
+ "Gaia alone: width at half depth (days), share of the cycle": [
+  396,
+  0.337
+ ],
+ "Gaia alone: minimum 2017 (MJD)": [
+  57873,
+  [
+   57871.1,
+   57875.0
+  ],
+  "2017-04-29"
+ ],
+ "Gaia alone: minimum 2020 (MJD)": [
+  59047,
+  [
+   59043.3,
+   59050.8
+  ],
+  "2020-07-17"
+ ],
+ "Gaia alone: minimum 2023 (MJD)": [
+  60222,
+  [
+   60213.4,
+   60228.3
+  ],
+  "2023-10-05"
+ ],
+ "Gaia alone: minimum 2026 (MJD)": [
+  61397,
+  [
+   61384.3,
+   61405.8
+  ],
+  "2026-12-22"
+ ],
+ "N: depth of the same pattern": [
+  0.0018,
+  0.0051
+ ],
+ "ZTF alerts in all; with less light than the reference; of these nearer to V than to N": [
+  259,
+  256,
+  251
+ ],
+ "alerts 2019-20: number, first and last day, median place from V and from N (arcsec)": [
+  85,
+  "2019-10-29",
+  "2021-03-07",
+  0.37,
+  1.57
+ ],
+ "alerts 2022-23: number, first and last day, median place from V and from N (arcsec)": [
+  82,
+  "2022-08-11",
+  "2024-06-18",
+  0.39,
+  1.6
+ ],
+ "alerts 2025-26: number, first and last day, median place from V and from N (arcsec)": [
+  89,
+  "2026-02-06",
+  "2026-11-25",
+  0.47,
+  1.6
+ ],
+ "alerts g 2020: light lost against the reference image (mJy), error; day of minimum, error": [
+  0.296,
+  0.003,
+  59038,
+  3
+ ],
+ "alerts g 2023: light lost against the reference image (mJy), error; day of minimum, error": [
+  0.299,
+  0.005,
+  60229,
+  6
+ ],
+ "alerts r 2020: light lost against the reference image (mJy), error; day of minimum, error": [
+  0.447,
+  0.008,
+  59038,
+  8
+ ],
+ "alerts r 2023: light lost against the reference image (mJy), error; day of minimum, error": [
+  0.441,
+  0.012,
+  60210,
+  12
+ ],
+ "all data before 2025: period (days), error; minima (MJD, error)": [
+  1172.0,
+  2.8,
+  [
+   [
+    57872,
+    2,
+    "2017-04-29"
+   ],
+   [
+    59044,
+    3,
+    "2020-07-14"
+   ],
+   [
+    60216,
+    6,
+    "2023-09-29"
+   ],
+   [
+    61388,
+    8,
+    "2026-12-14"
+   ]
+  ]
+ ],
+ "all data to November 2026: period (days), error; minima (MJD, error)": [
+  1171.0,
+  2.9,
+  [
+   [
+    57872,
+    2,
+    "2017-04-29"
+   ],
+   [
+    59043,
+    3,
+    "2020-07-13"
+   ],
+   [
+    60214,
+    6,
+    "2023-09-27"
+   ],
+   [
+    61385,
+    9,
+    "2026-12-11"
+   ]
+  ]
+ ],
+ "without Gaia: period (days), error; minima (MJD, error)": [
+  1170.3,
+  8.4,
+  [
+   [
+    57869,
+    13,
+    "2017-04-26"
+   ],
+   [
+    59040,
+    7,
+    "2020-07-09"
+   ],
+   [
+    60210,
+    8,
+    "2023-09-22"
+   ],
+   [
+    61380,
+    15,
+    "2026-12-06"
+   ]
+  ]
+ ],
+ "Gaia: minimum near 2017, day (MJD), 16 to 84 %": [
+  57871,
+  [
+   57868.9,
+   57871.7
+  ],
+  "2017-04-27"
+ ],
+ "ASAS-SN V: minimum near 2017, day (MJD), 16 to 84 %": [
+  57867,
+  [
+   57850.0,
+   57887.0
+  ],
+  "2017-04-23"
+ ],
+ "ZTF and ASAS-SN g: minimum near 2020, day (MJD), 16 to 84 %": [
+  59039,
+  [
+   59033.1,
+   59050.6
+  ],
+  "2020-07-08"
+ ],
+ "ZTF and ASAS-SN g: minimum near 2023, day (MJD), 16 to 84 %": [
+  60216,
+  [
+   60210.7,
+   60224.0
+  ],
+  "2023-09-28"
+ ],
+ "ZTF g light curve 2020: share of the pair's light lost, error, magnitudes": [
+  0.177,
+  0.009,
+  0.211
+ ],
+ "ZTF g light curve 2023: share of the pair's light lost, error, magnitudes": [
+  0.186,
+  0.009,
+  0.224
+ ],
+ "ZTF r light curve 2020: share of the pair's light lost, error, magnitudes": [
+  0.152,
+  0.01,
+  0.179
+ ],
+ "ZTF r light curve 2023: share of the pair's light lost, error, magnitudes": [
+  0.129,
+  0.009,
+  0.149
+ ],
+ "alerts g 2026: light lost, as a share of that in 2020 and 2023 at 30 to 150 days before the minimum (two choices of the day)": [
+  0.94,
+  0.96
+ ],
+ "alerts g from 26 October to 25 November 2026: number, median light lost as a share of the full depth of 2020 and 2023": [
+  7,
+  0.91
+ ],
+ "alerts r 2026: light lost, as a share of that in 2020 and 2023 at 30 to 150 days before the minimum (two choices of the day)": [
+  0.88,
+  0.91
+ ],
+ "alerts r from 26 October to 25 November 2026: number, median light lost as a share of the full depth of 2020 and 2023": [
+  5,
+  0.82
+ ],
+ "ASAS-SN g May to November 2020: pair against its bright level, error; 12 other stars: median, lowest, highest": [
+  0.908,
+  0.011,
+  1.0,
+  0.982,
+  1.023
+ ],
+ "ASAS-SN g June 2023 to January 2024: pair against its bright level, error; 12 other stars: median, lowest, highest": [
+  0.895,
+  0.009,
+  1.001,
+  0.996,
+  1.022
+ ],
+ "ASAS-SN g 2025: pair against its bright level, error; 12 other stars: median, lowest, highest": [
+  1.0,
+  0.008,
+  0.999,
+  0.985,
+  1.005
+ ],
+ "ASAS-SN g August to November 2026: pair against its bright level, error; 12 other stars: median, lowest, highest": [
+  0.867,
+  0.019,
+  0.984,
+  0.963,
+  1.011
+ ],
+ "pair: parallaxes with Gaia's own correction (mas)": [
+  [
+   0.374,
+   0.029
+  ],
+  [
+   0.401,
+   0.024
+  ]
+ ],
+ "pair: distance (parsecs), range": [
+  2561,
+  2446,
+  2689
+ ],
+ "pair: separation (arcsec, astronomical units)": [
+  1.72,
+  4402
+ ],
+ "pair: difference of motions (mas a year), errors": [
+  [
+   -0.022,
+   0.019
+  ],
+  [
+   -0.014,
+   0.016
+  ]
+ ],
+ "share of V in the pair's G light when bright": 0.435,
+ "positions: visits; gain from a 1,173-day circle; share of shuffled data that do as well": [
+  64,
+  4.8,
+  0.39
+ ],
+ "positions: dark companion of 0.3 Suns, star of 1.3: wobble (mas), share of planted ones found": [
+  0.186,
+  0.862
+ ],
+ "positions: dark companion of 0.4 Suns, star of 1.3: wobble (mas), share of planted ones found": [
+  0.239,
+  0.985
+ ],
+ "positions: dark companion of 0.5 Suns, star of 1.3: wobble (mas), share of planted ones found": [
+  0.287,
+  1.0
+ ],
+ "positions: dark companion of 0.3 Suns, star of 1.6: wobble (mas), share of planted ones found": [
+  0.166,
+  0.728
+ ],
+ "positions: dark companion of 0.4 Suns, star of 1.6: wobble (mas), share of planted ones found": [
+  0.214,
+  0.952
+ ],
+ "positions: dark companion of 0.5 Suns, star of 1.6: wobble (mas), share of planted ones found": [
+  0.259,
+  0.997
+ ]
+}

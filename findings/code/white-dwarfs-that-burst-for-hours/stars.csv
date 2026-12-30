@@ -1,0 +1,5 @@
+star,ra_deg,dec_deg,distance_pc,distance_low_pc,distance_high_pc,distance_from
+IGR J12123-5802,183.109205,-58.005699,2500,2300,2750,Gaia DR4 parallax 0.360 +- 0.035 mas with a zero point of -0.02 to -0.06 mas
+V1323 Her,270.91524,40.20558,1830,1695,2013,Bailer-Jones et al. 2021 from the Gaia DR3 parallax 0.512 +- 0.058 mas
+HS 2205+0201,332.03127,2.27191,3017,2620,3644,Bailer-Jones et al. 2021 from the Gaia DR3 parallax 0.292 +- 0.057 mas; DR4 has 0.192 +- 0.034 mas and so about 4300 pc
+PU CMa,100.19855,-24.38709,162.4,161.9,163.0,Gaia parallax 6.12 +- 0.02 mas (DR3 and DR4) with zero point

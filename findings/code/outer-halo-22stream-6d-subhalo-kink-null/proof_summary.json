@@ -1,0 +1,45 @@
+{
+  "slug": "outer-halo-22stream-6d-subhalo-kink-null",
+  "n_streams_censused": 36,
+  "n_non_benchmark_tracks_tabulated": 22,
+  "n_tested_non_benchmark_tracks": 20,
+  "n_unique_tested_non_benchmark_streams": 18,
+  "n_clean_target_tracks_tested": 19,
+  "n_unique_target_streams_tested": 17,
+  "n_sparse_untested_tracks": 2,
+  "sparse_untested_streams": [
+    "Scamander",
+    "Phoenix"
+  ],
+  "n_target_evaluations_4tests": 49,
+  "n_all_non_benchmark_evaluations_4tests": 53,
+  "ks_uniform_target_49": {
+    "D": 0.139,
+    "p_approx": 0.271
+  },
+  "n_mc_nulls_per_stream_per_test": 200,
+  "benchmark_aau_atlas_au": {
+    "kink_dbic": 4.29,
+    "kink_p": 0.01,
+    "rv_dbic": 2.19,
+    "rv_p": 0.0149
+  },
+  "novel_subhalo_hits_dbic_ge_6_p_le_001": 0,
+  "indus_smc_flag_artifact": {
+    "ra_deg": 358.0,
+    "dec_deg": -65.5,
+    "initial_dbic": 9.81,
+    "fixed_dbic": -13.39,
+    "fixed_p": 0.806,
+    "masked_real_stars": 23,
+    "euclid_dr1_sources": 181974,
+    "euclid_ebv": 0.0311
+  },
+  "euclid_dr1_covered_fields": 4,
+  "euclid_dr1_boxes_queried": 11,
+  "euclid_dr1_box_deg": "0.70x0.70",
+  "sha256": {
+    "outer_halo_22stream_audit.csv": "1aaed3654acecf321fa0896a385cbf1edbd2dc81de6f1b548f0a412269dfe10e",
+    "euclid_dr1_coverage.csv": "e810f814c560d06819da0c042e407090d5876eaf2253fbc7ec0463b644585b67"
+  }
+}

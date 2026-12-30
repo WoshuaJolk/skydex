@@ -1,0 +1,181 @@
+{
+  "slug": "applause-dr4-timing-transpose-midpoint-color-audit",
+  "applause_dr4_bulk_counts": {
+    "plates": 94090,
+    "exposures": 139539,
+    "solutions": 117854,
+    "phot_calib": 440935,
+    "archives": 26
+  },
+  "deduplication": {
+    "overlap_colegrove_corrected": 0,
+    "overlap_colegrove_left_out": 0,
+    "overlap_tartu_84889": 0,
+    "overlap_faye_401_timing": 0,
+    "overlap_mercer_timing_rows": 0,
+    "still_impossible_solved_total": 22,
+    "still_impossible_solved_timing": 18,
+    "still_impossible_solved_coord_error": 4,
+    "mercer_separate_1d_note_on_coord_row": "exposure_id=96953 (ES09296a, plate_id=64099) carries Mercer's -1d sidereal date note alongside our uncataloged 141.2deg great-circle catalog-RA error (02:30 vs 12:30 for object 1228+126)"
+  },
+  "timing_and_coord_batches": {
+    "total_verified_rows": 552,
+    "total_timing_rows": 548,
+    "total_coord_rows": 4,
+    "confirmed_rows": 361,
+    "provisional_rows": 191,
+    "A_bamberg_203_2x2_transpose": {
+      "n": 180,
+      "date_range": "1966-07-12 to 1966-07-19 (6 observing nights)",
+      "shift_min_range": [
+        -618.0,
+        -603.0
+      ],
+      "daylight_before": 132,
+      "daylight_after": 0,
+      "dark_lt_m10_after": 180,
+      "seasonal_zero_shift_excluded": 185
+    },
+    "B_bamberg_202_midpoint_as_start": {
+      "n": 139,
+      "n_30min_at_m15m": 136,
+      "n_60min_at_m30m": 2,
+      "n_15min_at_m7p5m": 1,
+      "date_range": "1971-11-07 to 1972-04-16",
+      "st_lst_median_30min_min": -14.97,
+      "st_lst_iqr_30min_min": 0.74,
+      "pixel_plates_night_confirmed": 8,
+      "pixel_plates_favoring_m15_over_rec": 7
+    },
+    "C_potsdam_1_blank_st_rollover": {
+      "n": 193,
+      "confirmed_logbook_rows": 2,
+      "provisional_batch_rows": 191,
+      "date_range": "1933-03-23 to 1939-09-29",
+      "median_shift_h": 10.62,
+      "daylight_before": 193,
+      "daylight_after": 0,
+      "dark_lt_m10_after": 190
+    },
+    "D1_still_impossible_bamberg": {
+      "n": 18,
+      "daylight_before": 18,
+      "daylight_after": 0,
+      "dark_lt_m10_after": 18
+    },
+    "D2_bamberg_clock_pixel_verified": {
+      "n": 18,
+      "nights": 4,
+      "pixel_plates_verified": 4
+    },
+    "D3_still_impossible_coord_error": {
+      "n": 4,
+      "sep_deg_range": [
+        108.2,
+        141.2
+      ],
+      "field_alt_new_range_deg": [
+        48.1,
+        72.2
+      ]
+    }
+  },
+  "color_filter_audit": {
+    "controls_total": 20,
+    "controls_gaia_matched": 20,
+    "controls_false_flags": 0,
+    "controls_synthetic_swap_recovered": 20,
+    "verified_swaps_total": 15,
+    "confirmed_swaps_n_ge_100": 9,
+    "provisional_swaps_uncertain_40_to_99": 6,
+    "phot_calib_outliers_vetoed_by_gaia_dr3": 4,
+    "vetoed_plate_ids": [
+      55750,
+      55751,
+      70964,
+      74448
+    ],
+    "archive_110_agfa_isopan_f_bimodal": {
+      "total": 240,
+      "blue_cluster_n": 131,
+      "vpan_cluster_n": 109,
+      "blue_med_ct": 1.941,
+      "vpan_med_ct": 0.746
+    }
+  },
+  "pixel_asteroid_verifications": {
+    "total_targets": 17,
+    "science_and_control_passes": 16,
+    "veto_controls_confirmed_ut": 1,
+    "direct_beats_recorded_ut_count": 14,
+    "blind_control_tartu_84889_snr": 57.71,
+    "blind_control_tartu_84889_dlnL_adj": 1665.03,
+    "veto_control_nz1566_dlnL_rec": -1041.71
+  },
+  "blind_controls": {
+    "archive_102": {
+      "name": "Hamburg Large Schmidt 1972-75",
+      "n_exposures": 686,
+      "impossible_as_recorded": 439,
+      "fits_recorded": 209,
+      "fits_corrected": 677,
+      "blind_recovered": true
+    },
+    "archive_110": {
+      "name": "Hamburg Small Schmidt Boyden SA 1962-68",
+      "n_exposures": 229,
+      "impossible_as_recorded": 182,
+      "fits_recorded": 14,
+      "fits_corrected": 228,
+      "blind_recovered": true
+    },
+    "archive_5": {
+      "name": "Potsdam Ross 1956",
+      "n_exposures": 52,
+      "impossible_as_recorded": 33,
+      "fits_recorded": 17,
+      "fits_corrected": 52,
+      "blind_recovered": true
+    },
+    "faye_401_twilight_dt_h": -1.1,
+    "faye_401_dar_dt_h": -0.78,
+    "dar_veto_202_pre1970_twi_dt_h": 0.1,
+    "dar_veto_208_twi_dt_h": 0.0
+  },
+  "passed_clean_controls": {
+    "shipped_stratified_rows": 2103,
+    "shipped_archives": 22,
+    "full_clean_census_exposures": 75111,
+    "clean_census_by_archive": {
+      "1": 167,
+      "4": 3,
+      "101": 12182,
+      "102": 4982,
+      "103": 4807,
+      "104": 3076,
+      "105": 1390,
+      "106": 4438,
+      "107": 1060,
+      "108": 501,
+      "109": 275,
+      "110": 449,
+      "111": 358,
+      "202": 2533,
+      "203": 12087,
+      "204": 4958,
+      "205": 328,
+      "206": 648,
+      "207": 675,
+      "208": 17379,
+      "301": 2640,
+      "501": 175
+    }
+  },
+  "auxiliary_pipeline_integrity_census": {
+    "exact_12h_jd_start_placeholder_rows": 3643,
+    "tartu_remaining_23h_rollovers_unverified_logbook": [
+      82836,
+      83714
+    ]
+  }
+}

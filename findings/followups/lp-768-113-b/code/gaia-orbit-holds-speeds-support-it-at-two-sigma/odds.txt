@@ -1,0 +1,11 @@
+24 speeds                      ln odds planet/no planet 4.60, right/opposite node 6.37 | K [ 8.07 10.41 13.04] P [3.76 4.12 5.02] m [0.24 0.27 0.31]
+correlated noise (half, 10 d)  ln odds planet/no planet 2.60, right/opposite node 5.41 | K [ 7.76 10.26 12.81] P [3.76 4.16 5.19] m [0.24 0.27 0.31]
+correlated noise (all, 10 d)   ln odds planet/no planet 0.94, right/opposite node 3.71 | K [ 6.98  9.93 12.69] P [3.77 4.25 5.52] m [0.24 0.27 0.31]
+with BIS slope                 ln odds planet/no planet 6.13, right/opposite node 6.80 | K [ 8.16 10.27 12.25] P [3.89 4.21 5.11] m [0.24 0.27 0.3 ]
+with H-alpha slope             ln odds planet/no planet 3.32, right/opposite node 5.93 | K [ 7.9  10.43 13.39] P [3.69 4.07 5.02] m [0.24 0.27 0.31]
+with dLW slope                 ln odds planet/no planet 4.27, right/opposite node 6.27 | K [ 8.12 10.49 13.07] P [3.77 4.15 5.03] m [0.24 0.27 0.31]
+without 2020                   ln odds planet/no planet 4.32, right/opposite node 6.22 | K [ 8.6  11.31 14.3 ] P [3.53 3.89 4.66] m [0.25 0.28 0.33]
+without 2020, correlated       ln odds planet/no planet 0.80, right/opposite node 3.39 | K [ 6.99 10.14 13.06] P [3.67 4.18 5.5 ] m [0.24 0.28 0.32]
+2016 2017.3 9 mean speed 7.3 sd 10.8 ccf_bis -0.004 halpha 1.976 dlw 6.424 ccf_fwhm 4.692 ccf_contrast 17.490
+2017.3 2018.2 14 mean speed -1.9 sd 3.0 ccf_bis -0.005 halpha 2.121 dlw 0.685 ccf_fwhm 4.682 ccf_contrast 17.518
+2018.2 2021 1 mean speed 13.4 sd 0.0 ccf_bis -0.000 halpha 1.657 dlw 51.881 ccf_fwhm 4.610 ccf_contrast 16.664

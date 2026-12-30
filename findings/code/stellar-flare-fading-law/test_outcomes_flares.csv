@@ -1,0 +1,12 @@
+test,rule frozen beforehand,result,passed
+"T1 power in H1 (first formula, power 2)",n within 0.2 of 2,n = 1.93 +- 0.08 (not corrected for the baseline step),yes
+"T2 first formula in H1, no refit",smaller rms than every published shape,"rms 0.0065 against 0.0163 to 0.0416; refitted two-exponential 0.0041",yes
+"T2 first formula in Kepler H2, first run (10 flares)",smaller rms than every published shape,worse than Tovar Mendoza+ 2022 and Seli+ 2025,no
+"T2 first formula in Kepler H2, gap limit corrected afterwards (82 flares)",smaller rms than every published shape,"rms 0.0143 against 0.0082 (Tovar Mendoza+ 2022) and 0.0116 (Davenport+ 2014)",no
+"T3 first formula, single flares in H1",better than Davenport+ 2014 and Seli+ 2025 for more than half,"59.1% and 73.4%; against Tovar Mendoza+ 2022 45.3%, refitted two-exponential 37.7%",yes
+"T5 power in H3 (second formula, power 7/4)",n within 0.15 of 1.75,n = 1.66 +- 0.09,yes
+"T6 second formula in H3",lowest chi-square of the published shapes,"72 against 509 to 2610 (30 degrees of freedom); refitted two-exponential 41",yes
+"T7 final law, new TESS stars (H4)",long flares steeper than short ones,"2.22 against 1.44, steeper in 98% of resamples",yes
+"T8 final law, new TESS stars (H4)",lowest chi-square of all,"31 against 45 to 959 (62 points)",yes
+"T7 final law, Kepler (H5)",long flares steeper than short ones,"2.14 against 1.35, steeper in all resamples",yes
+"T8 final law, Kepler (H5)",reported,"91 against 102 to 864 (61 points), the lowest",yes

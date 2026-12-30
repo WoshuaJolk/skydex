@@ -1,0 +1,4 @@
+TIC 396004353 835 points 2000.9 2009.8 median V 13.66
+  all          year 2005.8 shift -30 s (1 error -120 to 60, 2 errors -220 to 170), gain over worst 31, scatter 0.193
+  first half   year 2003.6 shift -150 s (1 error -300 to 30, 2 errors -470 to 310), gain over worst 13, scatter 0.193
+  second half  year 2007.9 shift 10 s (1 error -90 to 110, 2 errors -200 to 240), gain over worst 19, scatter 0.193

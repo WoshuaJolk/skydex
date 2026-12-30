@@ -1,0 +1,22 @@
+{
+  "n_headline_objects": 6,
+  "n_uncataloged_objects": 1,
+  "n_l2_dithers_checked": 18,
+  "n_l2_dithers_ok": 18,
+  "max_l2_med_dpos_mas": 19.9,
+  "min_l2_med_snr_emp": 25.8,
+  "f213_star_c24_med": 0.64203,
+  "f213_star_ee_aper04": 0.80679,
+  "f213_star_ee_psf": 0.94098,
+  "null_dark_xmm_compact_enrichment": 31.25,
+  "null_dark_xmm_dual_enrichment": 85.71,
+  "null_dark_radio_enrichment": 35.0,
+  "file_sha256": {
+    "targets.csv": "0abba6f51754819f2209510cfd0ff32ef95d5a554d501b2398dbd4082658745b",
+    "l2_dithers.csv": "b4c8f30010aba4f0c4abf1e3838eda7b979b3ea00c0647eabd36d686164c3cc0",
+    "calibration_and_null.json": "69ea079ac2857f615573b2fb5887815d87e7d5d64385ddb6116d490b17e432c2",
+    "searches.json": "4dd5f9259d8a128b74c4c713c6fc296d3fe148f607f6aa703d9f82616fcd2786",
+    "figure.webp": "e55d33feb5264069d32e9ab3b40f3b9a7a2f1057bb26f9e895c45adfabc96f6e"
+  },
+  "n_first_roman_f213_resolutions": 5
+}

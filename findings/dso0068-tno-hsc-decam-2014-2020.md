@@ -1,7 +1,7 @@
 ---
 id: dso0068-tno-hsc-decam-2014-2020
 name: DSO0068
-short_description: New Kuiper belt object, roughly 80-180 km, found in archival Subaru HSC and DECam images of 2014 to 2020
+short_description: "Kuiper belt object on a 286-year orbit, 38 to 49 au, tilt 25°"
 claim: Candidate new trans-Neptunian object DSO0068 (H_V 7.8 to 7.9, 42.6 au) measured in 14 single exposures on 7 nights, 2014-03-03 to 2020-01-30 (5.9 years (three oppositions with tracklet Gqxj1J3)); a 43.36 au, e 0.121, i 24.66 deg (all rows plus MPC tracklet Gqxj1J3). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-19T10:15:18.653_0000CQvp), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
@@ -90,7 +90,9 @@ reported_to: MPC, submission 2026-12-19T10:15:18.653_0000CQvp by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of Subaru HSC-SSP Wide images of 2019-2020 (PDR3), with DECam HiTS images of 2014 we found one that matches no known object: a hot classical Kuiper belt object, probably 80 to 180 km across depending on its unknown reflectivity.
+A Kuiper belt object, probably 80 to 180 km across. The orbit comes from combining DECam images of 2014 with Subaru images of 2019 and 2020. It moves between 38 and 49 au from the Sun, tilted 25°, in about 286 years. Two 2017 sightings that someone else sent to the MPC are the same object, so credit may be shared.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0068 was found this way and followed to other nights.
@@ -105,3 +107,4 @@ DSO0068: 14 positions on 7 nights, 2014-03-03 to 2020-01-30 (5.9 years (three op
 The MPC Helpdesk was asked to link Gqxj1J3, and the discovery may be credited to whoever reported that tracklet. Its 2014 rows are faint (S/N 6.7 and 6.6). The positions were uploaded to the MPC by F. Liao (2026-12-19T10:15:18.653_0000CQvp). The orbit shown in the viewer is a barycentric two-body fit to the uploaded rows, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

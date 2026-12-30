@@ -1,0 +1,10 @@
+no drift                           P 825+-6 e 0.36+-0.07 w 166 Om 38 i 136 m 3.15+-0.23 K 58 | chi2 sky 43.4 speeds 21.0 sum 64.4 | -3394.4+-6.1 -3332.4+-2.5
+drift                              P 836+-10 e 0.31+-0.08 w 164 Om 39 i 133 m 3.19+-0.23 K 61 | chi2 sky 42.9 speeds 17.7 sum 60.7 | -3383.0+-11.6 -3333.0+-2.5 2.8+-1.1
+entry                              P 840+-10 e 0.30+-0.08 w 180 Om 41 i 133 m 3.16+-0.22 K 61 | chi2 sky 42.7 speeds 16.7 sum 59.3 | -3426.1+-6.8 -3329.7+-2.6
+2027-02-01 no drift 30 +- 7 drift 53 +- 13 entry 31 +- 9
+2027-04-01 no drift 34 +- 6 drift 61 +- 14 entry 39 +- 7
+2027-06-01 no drift 36 +- 7 drift 66 +- 16 entry 42 +- 8
+2027-08-01 no drift 34 +- 7 drift 68 +- 19 entry 42 +- 9
+2028-02-01 no drift -14 +- 14 drift 35 +- 30 entry 11 +- 15
+2028-06-01 no drift -81 +- 6 drift -38 +- 37 entry -49 +- 27
+2029-03-01 no drift 20 +- 9 drift 42 +- 15 entry 10 +- 20

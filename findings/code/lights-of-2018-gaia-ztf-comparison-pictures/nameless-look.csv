@@ -1,0 +1,41 @@
+card,was,gaia_dr4_source_id,answer,brightest_day_agrees,reason
+01,restless star,1166340322469819392,no,,there all the time
+02,light in no older list,1369125386582133248,yes,yes,"one pass only, no other pass that day"
+03,known supernova,1158518263607099008,yes,yes,"one pass only, the other pass that day is empty; bright enough to be listed"
+04,light in no older list,1351325427199671552,can't tell,,"one pass near the limit, the other that day is empty"
+05,restless star,905878868391728128,no,,there all the time
+06,light in no older list,2829482505660559104,yes,yes,one pass only
+07,light in no older list,296656109850992768,yes,yes,one pass only
+08,light in no older list,4581837236972488448,yes,yes,"nine passes over 110 days, rises and fades"
+09,light in no older list,1578446080950243712,yes,yes,"one pass only, the other that day is empty"
+10,light in no older list,907866652272107136,yes,yes,"two passes, fading"
+11,light in no older list,4428189111280103168,yes,yes,"one pass only, the other that day is empty"
+12,known supernova,3945597652370394112,yes,yes,"two passes, fading by 2.4 mag in 141 days"
+13,light in no older list,3186313198976813440,yes,yes,both passes of one day
+14,restless star,706538819024977408,no,,"there nearly all the time, fades at the end"
+15,restless star,881211565541102208,no,,"there from the start, fades slowly and flickers"
+16,restless star,709416962509417728,no,,there all the time
+17,restless star,701921213785607296,no,,"comes and goes near the limit, there most of the time"
+18,light in no older list,1375144216311447680,can't tell,,"one pass near the limit, the other that day is empty"
+19,light in no older list,333991813880161920,yes,yes,both passes of one day
+20,known supernova,1488440333978389760,yes,yes,"two passes, fading by 2.6 mag in 53 days"
+21,restless star,1179096237900744576,no,,there all the time
+22,known supernova,1706109517058014336,yes,yes,fades by 5 mag in 282 days
+23,light in no older list,4575833010133856384,yes,yes,one pass only
+24,known supernova,3989699991472000640,yes,yes,two of three passes of one day; few passes in all
+25,light in no older list,2304831222295888768,yes,yes,"two passes, fading; the end rests on few days"
+26,light in no older list,1272153237017718912,can't tell,,"one pass near the limit, the other that day is empty"
+27,light in no older list,1364326705520977792,yes,yes,"one pass only, clearly bright"
+28,light in no older list,1578004317793953792,yes,yes,"two passes, but empty two hours after the first: weaker than the others"
+29,light in no older list,3682465278389977856,yes,yes,one pass only
+30,restless star,1180566559824120960,no,,"there all the time, wavers"
+31,known supernova,3864030107384976384,yes,yes,"six passes, fading"
+32,restless star,1185507838094250624,no,,there all the time
+33,restless star,1185129258201433088,no,,there all the time
+34,known supernova,3094805519122831872,yes,yes,"five passes, fading"
+35,known supernova,1225304661462225024,yes,yes,"five passes, fading; one empty pass in between"
+36,light in no older list,6325600487494018688,yes,yes,one of three passes that day: weak
+37,light in no older list,1242135985460884480,yes,yes,"two passes, fading"
+38,known supernova,802439498806770304,yes,yes,"four passes, fading"
+39,light in no older list,1761688936491243904,yes,yes,"rises and fades, four passes"
+40,known supernova,3887273130361030400,yes,yes,"four passes, fading"

@@ -1,0 +1,9 @@
+visits 37 S/N per pixel 1.1 (0.5 to 1.8) inner speed factor -1.03 to 0.89
+template m1 | K 1.0 error fit 3.0 leave-out 5.5 | mean speed 22 depth 1.0 | no swing costs 0.0, +6.5 costs 1.5, -6.5 costs 3.9 | +20: 17.0 -20: 21.2 | shuffled dates as good 200 of 200
+    control as noisy, planted 0.0: K -0.3, 68% -3.1 to 4.9, mean speed -4.2 +- 2.8
+    control as noisy, planted 6.5: K 6.9, 68% 0.9 to 11.8, mean speed -4.4 +- 3.0
+    control as noisy, planted 20.0: K 20.5, 68% 16.8 to 25.2, mean speed -4.2 +- 2.7
+template m2 | K 0.9 error fit 2.4 leave-out 7.2 | mean speed 22 depth 1.0 | no swing costs 0.0, +6.5 costs 1.0, -6.5 costs 4.9 | +20: 17.9 -20: 23.0 | shuffled dates as good 200 of 200
+    control as noisy, planted 0.0: K -0.2, 68% -3.9 to 4.5, mean speed -3.8 +- 2.8
+    control as noisy, planted 6.5: K 6.9, 68% 3.1 to 11.5, mean speed -3.9 +- 3.0
+    control as noisy, planted 20.0: K 20.7, 68% 16.8 to 25.9, mean speed -3.5 +- 2.8

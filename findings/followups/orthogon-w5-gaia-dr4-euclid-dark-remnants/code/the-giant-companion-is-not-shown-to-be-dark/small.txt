@@ -1,0 +1,33 @@
+small passes 145 extra noise 0.120 | no orbit chi2 2059, orbit 132.3 | P 1459 d e 0.409 size 2.866 mas tilt 119.7 parallax 1.3336 correction 0.0607 | mass function 0.544 companion 1.123 (without the correction 1.221)
+   round orbits: best periods [(1628.3, 203), (1729.0, 206), (1533.4, 208), (1836.0, 213), (1949.7, 223)]
+   redrawn passes: P 1458.576 (1430.780 to 1497.548; 95% 1400.527 to 1531.620) e 0.417 (0.369 to 0.465; 95% 0.328 to 0.509) size 2.859 (2.757 to 2.978; 95% 2.625 to 3.081) parallax 1.381 (1.308 to 1.462; 95% 1.235 to 1.541)
+      companion 1.146 (1.004 to 1.283; 95% 0.938 to 1.435) share above 1.38: 5%, above 1.44: 2%
+   other star masses: 0.40: 1.04 0.50: 1.13 0.56: 1.18 0.60: 1.21 0.65: 1.25 0.70: 1.29 0.80: 1.37 0.86: 1.41 0.95: 1.47
+   star 0.490: companion 1.12 (without the correction 1.22), redrawn 1.146 (1.004 to 1.283; 95% 0.938 to 1.435)
+      two equal normal stars     largest mass function 0.042 at 0.54 suns; measured 0.544, redrawn passes at or below: 0.0%
+      three equal normal stars   largest mass function 0.083 at 0.58 suns; measured 0.544, redrawn passes at or below: 0.0%
+      four equal normal stars    largest mass function 0.128 at 0.72 suns; measured 0.544, redrawn passes at or below: 0.0%
+      dwarf of 0.1 + white dwarf: needs a white dwarf of 1.04
+      dwarf of 0.2 + white dwarf: needs a white dwarf of 1.08
+      dwarf of 0.3 + white dwarf: needs a white dwarf of 1.28
+      dwarf of 0.4 + white dwarf: needs a white dwarf of 1.94
+   star 0.615: companion 1.23 (without the correction 1.33), redrawn 1.252 (1.101 to 1.395; 95% 1.031 to 1.554)
+      two equal normal stars     largest mass function 0.029 at 0.40 suns; measured 0.544, redrawn passes at or below: 0.0%
+      three equal normal stars   largest mass function 0.060 at 0.56 suns; measured 0.544, redrawn passes at or below: 0.0%
+      four equal normal stars    largest mass function 0.097 at 0.72 suns; measured 0.544, redrawn passes at or below: 0.0%
+      dwarf of 0.1 + white dwarf: needs a white dwarf of 1.15
+      dwarf of 0.2 + white dwarf: needs a white dwarf of 1.20
+      dwarf of 0.3 + white dwarf: needs a white dwarf of 1.43
+      dwarf of 0.4 + white dwarf: needs a white dwarf of 2.15
+   P 1100 chi2 +771.7 e 0.39 size 2.38 companion 1.24 (star .49) 1.35 (star .615)
+   P 1200 chi2 +249.6 e 0.95 size 4.88 companion 5.71 (star .49) 5.90 (star .615)
+   P 1300 chi2 +67.2 e 0.58 size 2.76 companion 1.24 (star .49) 1.35 (star .615)
+   P 1350 chi2 +24.7 e 0.50 size 2.73 companion 1.13 (star .49) 1.24 (star .615)
+   P 1400 chi2 +5.4 e 0.45 size 2.77 companion 1.10 (star .49) 1.21 (star .615)
+   P 1450 chi2 +0.0 e 0.41 size 2.85 companion 1.12 (star .49) 1.22 (star .615)
+   P 1500 chi2 +1.4 e 0.39 size 2.95 companion 1.15 (star .49) 1.26 (star .615)
+   P 1550 chi2 +5.3 e 0.37 size 3.05 companion 1.19 (star .49) 1.30 (star .615)
+   P 1600 chi2 +10.0 e 0.37 size 3.16 companion 1.23 (star .49) 1.33 (star .615)
+   P 1700 chi2 +19.0 e 0.36 size 3.37 companion 1.30 (star .49) 1.41 (star .615)
+   P 1900 chi2 +33.3 e 0.38 size 3.80 companion 1.42 (star .49) 1.54 (star .615)
+   P 2200 chi2 +47.0 e 0.41 size 4.44 companion 1.60 (star .49) 1.72 (star .615)

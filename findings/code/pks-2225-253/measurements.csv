@@ -1,0 +1,13 @@
+epoch,instrument,frequency_GHz,flux_mJy,error_mJy,error_type,method
+1974.0,Parkes,2.7,230,21,approximate historical,Wall et al. 1976
+1974.8,Parkes,5.009,130,20,approximate historical,Wall et al. 1976
+1990s,NVSS,1.4,11.4,0.6,catalogue,NVSS J222830-250755 integrated
+1999-07-28/29,ATCA C810,1.352,8.47,0.74,scan jackknife only,60 neighbouring sources
+1999-07-28/29,ATCA C810,1.416,8.48,1.39,scan jackknife only,60 neighbouring sources
+2003-01-25/26,ATCA C1135,4.8,1.523,0.0473,fit only,primary beam corrected compact point
+2003-01-25/26,ATCA C1135,8.64,0.5826,0.057,fit only,primary beam corrected compact point
+2020-12-25,RACS-mid,1.367,2.010,0.322,catalogue,integrated
+2018-02-17,VLASS,3.0,1.06133,0.11759,local map noise,Quick Look peak in mJy per beam assuming unresolved emission
+2020-10-25,VLASS,3.0,0.60575,0.14923,local map noise,Quick Look peak in mJy per beam assuming unresolved emission
+2023-06-08,VLASS,3.0,1.12414,0.13460,local map noise,Quick Look peak in mJy per beam assuming unresolved emission
+2026-02-07,VLASS,3.0,0.84348,0.15421,local map noise,Quick Look peak in mJy per beam assuming unresolved emission

@@ -1,0 +1,4 @@
+124 stars; median slope 0.14, robust spread 0.55 m/s/yr, median error 0.56
+size 2.2 or more: 2 (up 1, down 1)
+steep: HD13789 -3.3 HD222237 3.5
+extra noise: median 10.0, 13.7 or more: 29

@@ -2,7 +2,7 @@
 id: epic-212677089-planet-candidate
 name: "EPIC 212677089"
 short_description: "Possible planet 2.3 times as wide as Earth, seen crossing a Sun-like star in 2015 and again in 2018."
-claim: "K2 Campaigns 6 and 17 each show four transit-like dips of about 350 ppm in EPIC 212677089, on one 19.457-day ephemeris, which makes it a planet candidate of 2.28 (+0.21, -0.17) Earth radii. It is unconfirmed, with a false-positive probability of 1.7%, and no earlier published report was found."
+claim: "K2 Campaigns 6 and 17 each show four transit-like dips of about 350 ppm in EPIC 212677089, on one 19.457-day ephemeris, which makes it a planet candidate of 2.34 (+0.19, -0.14) Earth radii. It is unconfirmed: the false-positive probability is 0.8% with Gaia DR4 stellar parameters and 1.7% with those of the TESS Input Catalog, and no earlier published report was found."
 claim_type: candidate detection
 status: candidate
 kind: exoplanet-candidate
@@ -39,20 +39,20 @@ summary_rows:
     value: "5.17 (+0.23, -0.19) h"
     dim: "MCMC fit"
   - label: Radius
-    value: "2.28 (+0.21, -0.17) Earth radii"
-    dim: "Rp/Rs = 0.0184 (+0.0014, -0.0010); stellar radius 1.135 (TICv8) with an assumed error of 0.055"
+    value: "2.34 (+0.19, -0.14) Earth radii"
+    dim: "Rp/Rs = 0.0184 (+0.0014, -0.0010); stellar radius 1.168 (+0.035, -0.029) from Gaia DR4; 2.28 with the TICv8 radius"
   - label: Signal strength
     value: "S/N 11.8 (2015), 12.7 (2018)"
     dim: "Blind Box Least Squares, each campaign alone, EVEREST; inverted curves reach 6.7 and 5.5"
   - label: Equilibrium temperature
-    value: "731 (+19, -17) K"
-    dim: "Albedo 0.3, from the catalogue luminosity and mass"
+    value: "752 (+12, -13) K"
+    dim: "Albedo 0.3, from the Gaia DR4 luminosity and mass"
   - label: False-positive probability
-    value: "1.70 ± 0.23%"
-    dim: "TRICERATOPS with the 2016 speckle limits; validation needs less than 1.5%"
+    value: "0.84 ± 0.15%"
+    dim: "TRICERATOPS, 2016 speckle limits, Gaia DR4 star; 1.70 ± 0.23% with TICv8; validation needs less than 1.5%"
   - label: Host star
-    value: "G = 13.76, 5922 K, 1.13 solar radii"
-    dim: "Gaia DR3 and TICv8; RUWE 0.95, distance 764 ± 14 pc"
+    value: "G = 13.77, 5868 K, 1.17 solar radii"
+    dim: "Gaia DR4; 0.96 solar masses, RUWE 0.95, distance 757 ± 7 pc"
 viewer_data:
   plot:
     mode: phase
@@ -81,11 +81,11 @@ credit:
   found_by: "Nikolaj Gregorcic Möller, using Claude (Anthropic)"
 data:
   survey: "K2"
-  release: "EVEREST v2, K2SFF v1, Gaia DR3"
+  release: "EVEREST v2, K2SFF v1, Gaia DR3, Gaia DR4"
   usage_rules: "Public data from the Mikulski Archive for Space Telescopes (MAST)."
 known_check:
   date: "2026-12-28"
-  sources: ["NASA Exoplanet Archive (K2 planets and candidates, K2 names)", "ExoFOP", "International Variable Star Index", "Pope et al. 2016", "Barros et al. 2016", "Petigura et al. 2018", "Mayo et al. 2018", "Crossfield et al. 2018", "Kruse et al. 2019", "de Leon et al. 2021", "Christiansen et al. 2022", "web search", "Skydex"]
+  sources: ["NASA Exoplanet Archive (K2 planets and candidates, K2 names)", "ExoFOP", "International Variable Star Index", "Pope et al. 2016", "Barros et al. 2016", "Petigura et al. 2018", "Mayo et al. 2018", "Crossfield et al. 2018", "Kruse et al. 2019", "de Leon et al. 2021", "Christiansen et al. 2022", "occulta candidate catalogue (Aggarwal 2026, Zenodo 24440416)", "web search", "Skydex"]
   result: "No earlier report of a transit signal for this star was found in these sources. ExoFOP lists no candidate for it, but it holds WIYN/DSSI speckle images taken on 2016-04-22 (observer: Everett) with no companion detected, and Campaign 6 light-curve files uploaded by another team. Such imaging is usually taken for planet candidates, so another group probably flagged the star in 2016 without publishing. The full list of signals examined by Dattilo et al. 2019, SIMBAD and ADS full text were not searched."
 reported_to: null
 ---
@@ -115,10 +115,14 @@ Each campaign alone gives the same period as its strongest signal, in both light
 
 The shuffled data reach at most S/N 7.5 in Campaign 6 and 6.6 in Campaign 17. Alternate transits have the same depth within the errors (321 ± 29 and 375 ± 29 ppm in EVEREST). In both campaigns the light is lost in the pixels of the star, and no Gaia DR3 source lies within 51". Folded at the same times, 330 other stars of Campaign 17 reach at most 3.5 sigma, against 9.6 for this star; 110 of them observed in Campaign 6 reach at most 6.3, against 9.9.
 
-The false-positive probability is 1.70 ± 0.23%, nearly all of it for a planet that transits an unseen companion of the star. It rises to 2.6 ± 0.7% if the smaller stellar radius of the EPIC catalogue is used.
+The false-positive probability is 0.84 ± 0.15% with the stellar parameters of Gaia DR4, nearly all of it for a planet that transits an unseen companion of the star. The result depends mostly on the stellar mass: with the DR4 radius and the higher TICv8 mass it is 1.58 ± 0.19%, and with all the TICv8 values 1.70 ± 0.23%. It becomes 2.6 ± 0.7% with the EPIC catalogue, whose star is smaller. Gaia DR4 shows no sign of a second star: its astrometric error indicator (RUWE) is 0.95 and the source is not in the tables of non-single stars or eclipsing binaries.
 
 ## Discussion
 
-The repetition in two campaigns more than two years apart, with the star on different pixels, makes an instrumental origin unlikely. The false-positive probability is slightly above the 1.5% usually asked for validation, so this remains a candidate. The dips deepen through Campaign 6 (63 ± 26 ppm per transit in EVEREST, 104 ± 31 in K2SFF) for an unknown reason; Campaign 17 does not show this. The errors of the stellar radius, mass and luminosity are our assumption, because we did not have the catalogue's. New transits can be predicted to within about 40 minutes in 2027; one falls at BJD 2461533.857 ± 0.025 (2027 May 11, about 08:30 UT).
+The repetition in two campaigns more than two years apart, with the star on different pixels, makes an instrumental origin unlikely. With Gaia DR4 the false-positive probability is below the 1.5% usually asked for validation, but it crosses that limit when an older catalogue is used for the star, so this remains a candidate. The dips deepen through Campaign 6 (63 ± 26 ppm per transit in EVEREST, 104 ± 31 in K2SFF) for an unknown reason; Campaign 17 does not show this. The errors of the Gaia DR4 stellar parameters are the formal ones of the catalogue; those of the TICv8 radius, mass and luminosity are our assumption. New transits can be predicted to within about 40 minutes in 2027; one falls at BJD 2461533.857 ± 0.025 (2027 May 11, about 08:30 UT).
 
 **Use of AI:** N. Gregorcic Möller started the project, set its goal and directed it. Claude (Anthropic) designed and ran the search, wrote the code, carried out the analysis and checks, and drafted this text. The author takes responsibility for the content.
+
+## Corrections
+
+- 2026-12-28: stellar parameters changed from TICv8 to Gaia DR4. The radius goes from 2.28 to 2.34 Earth radii, the equilibrium temperature from 731 to 752 K, the distance from 764 to 757 pc, and the false-positive probability from 1.70% to 0.84%. The period, epoch, depth and duration did not change. The occulta catalogue was added to the literature check; the star is not in it.

@@ -1,0 +1,110 @@
+{
+ "sectors": [
+  {
+   "sector": 15,
+   "hours_late": -0.18,
+   "error": 0.12,
+   "depth": 0.372,
+   "depth_error": 0.122,
+   "depth_if_time_is_free": 0.41
+  },
+  {
+   "sector": 16,
+   "hours_late": 0.08,
+   "error": 0.06,
+   "depth": 0.574,
+   "depth_error": 0.108,
+   "depth_if_time_is_free": 0.585
+  },
+  {
+   "sector": 41,
+   "hours_late": -0.08,
+   "error": 0.04,
+   "depth": 0.433,
+   "depth_error": 0.064,
+   "depth_if_time_is_free": 0.444
+  },
+  {
+   "sector": 55,
+   "hours_late": 0.08,
+   "error": 0.04,
+   "depth": 0.409,
+   "depth_error": 0.057,
+   "depth_if_time_is_free": 0.417
+  },
+  {
+   "sector": 56,
+   "hours_late": 0.0,
+   "error": 0.03,
+   "depth": 0.462,
+   "depth_error": 0.064,
+   "depth_if_time_is_free": 0.462
+  },
+  {
+   "sector": 75,
+   "hours_late": 0.0,
+   "error": 0.03,
+   "depth": 0.631,
+   "depth_error": 0.062,
+   "depth_if_time_is_free": 0.631
+  },
+  {
+   "sector": 76,
+   "hours_late": -0.04,
+   "error": 0.04,
+   "depth": 0.526,
+   "depth_error": 0.073,
+   "depth_if_time_is_free": 0.529
+  },
+  {
+   "sector": 82,
+   "hours_late": 0.04,
+   "error": 0.03,
+   "depth": 0.59,
+   "depth_error": 0.05,
+   "depth_if_time_is_free": 0.592
+  },
+  {
+   "sector": 83,
+   "hours_late": -0.02,
+   "error": 0.03,
+   "depth": 0.521,
+   "depth_error": 0.057,
+   "depth_if_time_is_free": 0.522
+  }
+ ],
+ "mean_hours_late": [
+  0.001,
+  0.012
+ ],
+ "timing_chi2": 15.2,
+ "degrees_of_freedom": 8,
+ "depth_on_time": {
+  "before_2024": [
+   0.441,
+   0.032
+  ],
+  "in_2024": [
+   0.57,
+   0.029
+  ],
+  "sigma": 2.9
+ },
+ "depth_with_free_time": {
+  "before_2024": [
+   0.45,
+   0.032
+  ],
+  "in_2024": [
+   0.572,
+   0.029
+  ],
+  "sigma": 2.8
+ },
+ "strongest_split_sigma": 2.9,
+ "chance_of_such_a_split_with_a_constant_dip": {
+  "0% scatter of the brightness scale": 0.02,
+  "5% scatter of the brightness scale": 0.034,
+  "10% scatter of the brightness scale": 0.108
+ }
+}

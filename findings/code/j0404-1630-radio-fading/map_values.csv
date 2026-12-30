@@ -1,0 +1,4 @@
+survey,peak_mJy_beam,local_noise,at_45arcsec_mJy_beam,noise_45arcsec
+NVSS 1.4 GHz (1993-1996),26.87,0.6,,
+RACS-low 0.8875 GHz (2019-2020),2.27,0.31,1.52,0.44
+RACS-mid 1.3675 GHz (2020-2022),1.01,0.16,1.61,0.39

@@ -1,0 +1,13 @@
+id,g_minus_r0,mu0_g0,mu0_g0_err,roman_class
+ROMAN1400-LSB-1,0.56,26.44,0.08,New LSB galaxy candidate
+XMM-07,0.64,27.29,0.41,Newly cataloged tidal feature
+1B-B6,0.69,27.08,0.2,Newly cataloged tidal feature
+XMM-04,0.49,26.68,0.1,Prior tidal feature (Desmons+25)
+XMM-06,0.52,26.43,0.08,Newly cataloged tidal feature
+XMM-08,0.76,27.82,0.44,Newly cataloged tidal feature
+XMM-10,0.64,26.75,0.37,Newly cataloged tidal feature
+NGC 1052-DF4,0.65,24.7,0.04,Known LSB/UDG control
+NGC 1052-DF5,0.42,26.14,0.1,Known LSB/UDG control
+NGC 1052-DF7,0.59,26.26,0.14,Known LSB/UDG control
+Paudel23 023939-081343,0.51,25.46,0.04,Known LSB/UDG control
+HSC-UDG J022120,0.72,26.37,0.08,Known LSB/UDG control

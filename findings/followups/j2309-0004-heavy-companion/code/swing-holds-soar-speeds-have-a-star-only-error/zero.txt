@@ -1,0 +1,13 @@
+0200 Aug sky 6.5 km/s (match 0.99, sigma 0.8 A); blue half 7.9, red half 3.6
+0202 Aug sky 0.1 km/s (match 0.98, sigma 0.8 A); blue half 1.4, red half -1.9
+0204 Aug sky 3.0 km/s (match 0.98, sigma 0.8 A); blue half 3.3, red half 1.8
+0206 Aug sky -3.1 km/s (match 0.98, sigma 0.8 A); blue half -3.0, red half -3.2
+0208 Aug sky -2.1 km/s (match 0.98, sigma 0.8 A); blue half -0.7, red half -4.0
+0210 Aug sky 2.6 km/s (match 0.98, sigma 0.8 A); blue half 3.0, red half 1.2
+0186 Sep sky 8.0 km/s (match 0.99, sigma 1.0 A); blue half 9.0, red half 5.4
+0188 Sep sky -0.0 km/s (match 0.99, sigma 1.0 A); blue half 0.4, red half -0.9
+0190 Sep sky -3.6 km/s (match 0.99, sigma 0.8 A); blue half -2.5, red half -4.9
+0192 Sep sky -2.9 km/s (match 0.99, sigma 1.0 A); blue half -2.5, red half -3.7
+0194 Sep sky -2.6 km/s (match 0.99, sigma 0.8 A); blue half -1.9, red half -3.3
+0196 Sep sky -1.6 km/s (match 0.99, sigma 1.0 A); blue half -0.8, red half -4.3
+mean 0.3, scatter 3.7

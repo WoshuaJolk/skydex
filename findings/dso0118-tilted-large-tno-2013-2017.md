@@ -1,7 +1,7 @@
 ---
 id: dso0118-tilted-large-tno-2013-2017
 name: DSO0118
-short_description: Big, reddish Kuiper belt body on a steep 32° orbit, hidden until now in front of the Milky Way
+short_description: "Large Kuiper belt object, 240-530 km wide, 36.9 to 68.5 au, tilt 32°"
 claim: 'Candidate high-inclination scattered trans-Neptunian object DSO0118: a 52.7 au, e 0.300, i 32.1°, H_V about 5.5 (roughly 240-530 km), measured in 15 single archival exposures on 5 nights, 2013-05-04 to 2017-05-05 (4.0 years, three seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:22:02.188_0000CSDk), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-23'
 viewer: solar-orbit
 coords:
@@ -91,11 +91,9 @@ reported_to: MPC, submission 2026-12-26T11:22:02.188_0000CSDk by F. Liao; not ye
 ---
 
 ## Plain-language summary
-This is a sizeable, reddish icy body, probably 240 to 530 km across, on an orbit tipped 32 degrees from the plane of the planets. It moves between 36.9 and 68.5 au from the Sun and takes about 382 years per lap. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun).
+A reddish object, probably 240 to 530 km across, on a steep orbit. Only 32 known objects are at least this bright for their distance, tilted more than 30° and never closer than 30 au. It moves between 36.9 and 68.5 au from the Sun, tilted 32°, in about 382 years. It is about 41 au away now and will be closest around 2059.
 
-It is on its way in: about 41 au away today and closest around 2059. At red magnitude 21.5 it is bright for a new object at this distance. It was missed because it lies in front of the dense star fields of the Milky Way.
-
-Bodies this large on steep orbits are uncommon. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, 32 are at least this bright for their distance, tilted by more than 30 degrees and never closer than 30 au. The tilt suggests that it was thrown onto its present path when the giant planets moved around early in the Solar System's history, like the rest of the "hot" part of the Kuiper belt.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 The Kuiper belt has a flat, calm part and a "hot" part with tilted, stretched orbits. The large members of the hot part are easiest to study, and the Milky Way still hides some.
@@ -110,3 +108,4 @@ The object is there in 2015, and the 2015 and 2017 positions then pointed to it 
 Leaving out any one of 2013 or 2015, the rest predicts that year within its error. In 2017 May two faint stars sit close to the object, so those four positions carry larger errors. The size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:22:02.188_0000CSDk); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

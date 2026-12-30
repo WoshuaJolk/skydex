@@ -1,11 +1,11 @@
 ---
 parent: gaia-dr4-728670102601913728
 id: radio-xray-limits-and-spherex-reconfirmation
-title: "No radio (150 MHz-3 GHz) or eROSITA X-ray counterpart; independent SPHEREx DR1 re-extraction confirms the 2025-04-25 eclipse"
+title: "SPHEREx measured an 80–83% drop at 0.8 µm on 25 April 2025"
 kind: follow-up
 author: Tim Lehmann (@TiLe08)
 date: 2026-12-10
-summary: "No radio source in TGSS, RACS-low, NVSS, FIRST or VLASS and no eRASS1 X-rays at the star. An independent SPHEREx DR1 extraction with same-frame Gaia controls re-confirms the 25 Apr 2025 eclipse (17-20% of normal light at 0.8 um)."
+summary: "An independent extraction with comparison stars recovered the dip. We found no radio counterpart from 150 MHz to 3 GHz or X-ray counterpart in eRASS1."
 evidence:
   - label: Radio, 150 MHz (TGSS ADR1)
     value: "No source; pixel value at star 1.9 mJy/beam vs local rms 3.0 mJy/beam (< 9 mJy, 3 sigma)"

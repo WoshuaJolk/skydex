@@ -3,6 +3,7 @@
 Standard Python only, no network.
 """
 import csv
+import math
 import os
 import re
 
@@ -50,3 +51,43 @@ for outcome in ("passed", "in part", "missed", "can't tell", "withdrawn", "no ma
         for t in which:
             print(f"    {t['eruption']}: {t['test']}")
 print(f"lines in what_was_seen.csv: {len(read('what_was_seen.csv'))}")
+
+
+def word(r):
+    """The fixed rule for VISTA's pictures of 2021 and 2022, see README.md."""
+    if float(r["scale_scatter"]) > 0.12 or float(r["planted_mag15_found"]) < 0.8:
+        return "can't be used"
+    if not r["magnitude"] or float(r["strength"]) <= 3 or float(r["magnitude"]) >= float(r["limit_empty_places"]):
+        return "nothing new"
+    if r["star_before"] and float(r["star_before"]) - float(r["magnitude"]) < 1.0:
+        return "nothing new"
+    return "still there"
+
+
+def chance(a, n, b, m):
+    """One-sided exact test: a of n against b of m, or a larger difference."""
+    both = a + b
+    ways = sum(math.comb(n, i) * math.comb(m, both - i) for i in range(a, min(n, both) + 1))
+    return ways / math.comb(n + m, both)
+
+
+later = read("vista_later.csv")
+print(f"VISTA's later pictures: {len(later)}, of these with another word than the rule gives: {sum(word(r) != r['word'] for r in later)}")
+count = {}
+for group in ("known nova", "dwarf nova"):
+    which = [word(r) for r in later if r["group"] == group]
+    count[group] = [which.count(w) for w in ("still there", "nothing new", "can't be used")]
+    print(f"  {group}: {len(which)}, still there {count[group][0]}, nothing new {count[group][1]}, can't be used {count[group][2]}")
+known = [r for r in later if r["group"] != "ours"]
+usable = [r for r in known if word(r) != "can't be used"]
+print(f"  pictures that can be used: {len(usable)} of {len(known)}")
+print(f"  random places that pass, average: {100 * sum(float(r['random_places_passing']) for r in known) / len(known):.1f} of 100")
+(a, x, _), (b, y, _) = count["known nova"], count["dwarf nova"]
+print(f"  {a} of {a + x} novae against {b} of {b + y} dwarf novae: by chance 1 in {1 / chance(a, a + x, b, b + y):.0f}")
+print(f"  against the 10 or 11 dwarf novae with bright outbursts: 1 in {1 / chance(a, a + x, 1, 10):.0f} or {1 / chance(a, a + x, 1, 11):.0f}")
+for r in later:
+    if r["group"] == "ours":
+        gain = ""
+        if r["star_before"] and word(r) != "can't be used":
+            gain = f", {10 ** (0.4 * (float(r['star_before']) - float(r['magnitude']))):.1f} times the light of the old star"
+        print(f"  {r['name']}, {r['day']}, {r['light_um']} microns: {r['magnitude']}, {word(r)}{gain}")

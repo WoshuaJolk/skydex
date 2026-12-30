@@ -1,0 +1,6 @@
+box RA 149.659 to 150.770 Dec 1.992 to 2.894
+B seed 1: 250 copies, smallest rms scatter [1.761, 2.702, 4.162, 4.234, 4.551] arcsec, no fit 0, 407 s
+box RA 149.659 to 150.770 Dec 1.992 to 2.894
+A seed 1: 250 copies, smallest rms scatter [0.411, 0.571, 0.597, 0.691, 0.786] arcsec, no fit 0, 509 s
+B seed 2: 250 copies, smallest rms scatter [1.478, 3.368, 3.436, 3.902, 4.205] arcsec, no fit 0, 438 s
+A seed 2: 250 copies, smallest rms scatter [0.171, 0.272, 0.347, 0.351, 0.439] arcsec, no fit 0, 561 s

@@ -1,6 +1,6 @@
 # J1929+1353 · Independent period searches
 
-Run `python3 findings/code/j1929-49-minute-cycle/verify.py` from the repository root. The script reads three adjacent tables offline, prints the periods, amplitudes and model comparisons, and writes j1929.webp in the working directory. It uses Python 3, NumPy, SciPy, pandas, Astropy, Matplotlib and Pillow. Keep all identifiers as integers or strings.
+Run `python3 findings/code/j1929-49-minute-cycle/verify.py` from the repository root. The script reads three adjacent tables offline, prints the periods, amplitudes and model comparisons, and writes `findings/assets/j1929-49-minute-cycle/fold.webp`. It uses Python 3, NumPy, SciPy, pandas, Astropy, Matplotlib and Pillow. Keep all identifiers as integers or strings.
 
 ## Observations
 

@@ -1,0 +1,11 @@
+4735187463722707968 n81 published P 91.07 gain 87 | best short 93 (P 91.36 e 0.32) | best long 110 (P 2688 d e 0.95) | curve 105 jerk 106 | long minus short 17
+31251045334952960 n81 published P 29.22 gain 36 | best short 38 (P 29.25 e 0.85) | best long 47 (P 2174 d e 0.86) | curve 29 jerk 42 | long minus short 9
+1491634483976350720 n100 published P 12.50 gain 22 | best short 46 (P 99.87 e 0.95) | best long 51 (P 10957 d e 0.88) | curve 46 jerk 48 | long minus short 5
+2586715870164766464 n60 published P 52.29 gain 53 | best short 55 (P 52.45 e 0.33) | best long 53 (P 1736 d e 0.95) | curve 48 jerk 51 | long minus short -2
+2359289449102200192 n62 published P 51.32 gain 31 | best short 38 (P 160.28 e 0.95) | best long 32 (P 1475 d e 0.93) | curve 15 jerk 20 | long minus short -6
+6610000744953155456 n85 published P 14.04 gain 18 | best short 32 (P 5.03 e 0.21) | best long 17 (P 1679 d e 0.95) | curve 13 jerk 13 | long minus short -15
+1408047170490549888 n71 published P 90.28 gain 122 | best short 123 (P 90.58 e 0.50) | best long 21 (P 1715 d e 0.33) | curve 2 jerk 18 | long minus short -101
+1630671234001136128 n68 published P 91.69 gain 79 | best short 80 (P 90.59 e 0.72) | best long 33 (P 1947 d e 0.95) | curve 17 jerk 19 | long minus short -46
+3804464717784239488 n71 published P 52.44 gain 61 | best short 85 (P 48.63 e 0.95) | best long 86 (P 459 d e 0.95) | curve 1 jerk 2 | long minus short 1
+6055291188816721024 n102 published P 18.09 gain 54 | best short 55 (P 18.08 e 0.37) | best long 32 (P 295 d e 0.95) | curve 2 jerk 3 | long minus short -23
+5619019783959059584 n138 published P 9.95 gain 34 | best short 47 (P 173.27 e 0.95) | best long 33 (P 224 d e 0.95) | curve 1 jerk 10 | long minus short -13

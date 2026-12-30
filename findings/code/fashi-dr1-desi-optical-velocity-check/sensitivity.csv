@@ -1,0 +1,19 @@
+selection,tested,flagged
+baseline,1886,591
+rounded SDSS coordinates,1879,592
+restore two declination strips,1989,615
+1 arcsec,1774,585
+2 arcsec,1864,591
+no upper redshift cap,1929,634
+GALAXY only,1882,587
+delta chi2 at least 100,1773,580
+exclude repeated optical IDs in Table 6,1870,583
+main bright only,1746,537
+no clean SDSS galaxy spectrum,1654,363
+no SDSS primary spectrum of any kind,1641,358
+nearest regardless of agreement,1886,592
+one DESI target in aperture,1840,572
+tight positions and high quality,1615,542
+minimum threshold 1000 km/s,1886,590
+minimum threshold 2000 km/s,1886,580
+minimum threshold 5000 km/s,1886,529

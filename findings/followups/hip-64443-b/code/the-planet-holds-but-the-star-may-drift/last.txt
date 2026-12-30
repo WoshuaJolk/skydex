@@ -1,0 +1,6 @@
+all templates: 121 quiet stars, 97 with a jump of 5-95; slope with line depth 0.00 +- 0.31 m/s per %; at depth 44.6: 50.6
+depth 42-47: 21 stars, median 48.0, 16-84% 36 to 81, 96.4 or more: 3 of 21
+header steady 274.7, Gaia orbit 34.1, turned 1283.6; random phase and angle as good: 2.8%
+ours steady 340.7, Gaia orbit 50.9, turned 1578.5; random phase and angle as good: 3.1%
+header residuals old [-21.   4.  20. -19.  13.  -3. -30.   3.  50.  -9. -19.] rms 21.7 | new rms 7.0
+ours residuals old [ -8.   1.  -1.   7.  23.  39.  -5.  -7. -43.  -8.  -3.] rms 19.4 | new rms 8.2

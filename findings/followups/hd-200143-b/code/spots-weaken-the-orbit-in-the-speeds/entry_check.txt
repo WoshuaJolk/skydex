@@ -1,0 +1,5 @@
+transits 65 CCDs 576 | sky acceleration 2dlnL 47.4 for 2 parameters
+all     N_RV=29 lnL=368.472 P=12.70 yr M2=1.42 MJup | RV line +10.9; RV quadratic +2.9; RV cubic +5.9; RV quadratic + sky jerk +9.8
+no2006  N_RV=27 lnL=376.165 P=12.69 yr M2=1.39 MJup | RV line -0.2; RV quadratic +2.1; RV cubic +5.3; RV quadratic + sky jerk +9.0
+no2013  N_RV=28 lnL=372.402 P=12.56 yr M2=1.48 MJup | RV line -0.9; RV quadratic +2.9; RV cubic +6.3; RV quadratic + sky jerk +9.8
+norv    N_RV=0 lnL=476.466 P=13.15 yr M2=1.46 MJup | acceleration -6.4; acceleration + jerk -0.1

@@ -1,0 +1,247 @@
+{
+  "raw_ori_provenance": {
+    "status": "pass",
+    "all_claimed_epochs_verified": true,
+    "verified_count": 4,
+    "note": "4/4 May 2021 DECam raw ori exposures (CCD 33) pass full-CCD provenance verification (field_corr 0.934-0.945, core_corr 0.935-0.956). 2019 raw ori retrieve attempts timed out at NOIRLab archive.",
+    "exposures": [
+      {
+        "date": "2021-05-16",
+        "expnum": 997786,
+        "ccdnum": 33,
+        "field_corr": 0.9408,
+        "core_corr": 0.9369,
+        "raw_aperture_snr": 2.4,
+        "passed": true
+      },
+      {
+        "date": "2021-05-16",
+        "expnum": 997816,
+        "ccdnum": 33,
+        "field_corr": 0.9447,
+        "core_corr": 0.9555,
+        "raw_aperture_snr": 2.65,
+        "passed": true
+      },
+      {
+        "date": "2021-05-16",
+        "expnum": 997847,
+        "ccdnum": 33,
+        "field_corr": 0.9336,
+        "core_corr": 0.9526,
+        "raw_aperture_snr": 4.0,
+        "passed": true
+      },
+      {
+        "date": "2021-05-16",
+        "expnum": 997882,
+        "ccdnum": 33,
+        "field_corr": 0.9358,
+        "core_corr": 0.9352,
+        "raw_aperture_snr": 2.61,
+        "passed": true
+      }
+    ]
+  },
+  "empirical_controls": {
+    "status": "pass",
+    "all_claimed_epochs_pass": true,
+    "note": "All 4 held-out 2019 nights blindly recovered at frozen positions with alternating halves, jackknife, reverse-velocity controls, and 0/80 shifted sky control exceedances.",
+    "epochs": [
+      {
+        "date": "2019-04-02",
+        "n_frames": 5,
+        "z_fixed": 10.32,
+        "halves_z": [
+          9.43,
+          4.78
+        ],
+        "jackknife_min_z": 8.44,
+        "reverse_z": -0.46,
+        "blind_offset_arcsec": 0.187,
+        "passed": true
+      },
+      {
+        "date": "2019-04-04",
+        "n_frames": 12,
+        "z_fixed": 4.94,
+        "halves_z": [
+          3.13,
+          3.02
+        ],
+        "reverse_z": 1.77,
+        "shifted_max": 0,
+        "ctrl_exceed": "0/80",
+        "blind_offset_arcsec": 0.47,
+        "passed": true
+      },
+      {
+        "date": "2019-05-05",
+        "n_frames": 3,
+        "z_fixed": 4.63,
+        "z_peak": 5.14,
+        "halves_z": [
+          3.39,
+          3.21
+        ],
+        "jackknife_min_z": 3.25,
+        "reverse_z": 0.26,
+        "shifted_max": 0,
+        "ctrl_exceed": "0/80",
+        "blind_offset_arcsec": 0.141,
+        "passed": true
+      },
+      {
+        "date": "2019-05-06",
+        "n_frames": 3,
+        "z_fixed": 7.03,
+        "halves_z": [
+          5.86,
+          3.89
+        ],
+        "jackknife_min_z": 5.38,
+        "reverse_z": 0.48,
+        "shifted_max": 0,
+        "ctrl_exceed": "0/80",
+        "blind_offset_arcsec": 0.159,
+        "passed": true
+      }
+    ]
+  },
+  "contamination": {
+    "status": "clear",
+    "all_claimed_epochs_clear": true,
+    "cone_radius_arcsec": 15.0,
+    "note": "0 Gaia DR3 stars within 12.2 arcsec (two faint stars G=19.1-19.5 at 12.3-13.2 arcsec on 2019-05-05) and 0 NED extragalactic sources within 7.4 arcsec across all 7 nights (nearest WISEA J142317.49-135420.6 at 7.43 arcsec on 2019-04-03; all stationary background objects are well outside the ~1 arcsec PSF core and subtracted by static-sky templates). SIMBAD TAP unavailable.",
+    "epochs": [
+      {
+        "date": "2019-04-02",
+        "ra_deg": 215.835688,
+        "dec_deg": -13.910328,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "CLEAR",
+        "ned_within_15as": [],
+        "min_static_sep_arcsec": null,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2019-04-03",
+        "ra_deg": 215.820799,
+        "dec_deg": -13.905423,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "MATCH_FOUND",
+        "ned_within_15as": [
+          {
+            "name": "WISEA J142317.49-135420.6",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 7.43
+          },
+          {
+            "name": "WISEA J142317.46-135430.6",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 13.12
+          }
+        ],
+        "min_static_sep_arcsec": 7.43,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2019-04-04",
+        "ra_deg": 215.802596,
+        "dec_deg": -13.899371,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "MATCH_FOUND",
+        "ned_within_15as": [
+          {
+            "name": "WISEA J142311.71-135357.1",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 13.24
+          }
+        ],
+        "min_static_sep_arcsec": 13.24,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2019-05-05",
+        "ra_deg": 215.214882,
+        "dec_deg": -13.704889,
+        "gaia_dr3_status": "MATCH_FOUND",
+        "gaia_dr3_within_15as": [
+          {
+            "source_id": "6299941249059422464",
+            "g_mag": 19.51,
+            "sep_arcsec": 12.25
+          },
+          {
+            "source_id": "6299941283419162752",
+            "g_mag": 19.09,
+            "sep_arcsec": 13.18
+          }
+        ],
+        "ned_status": "MATCH_FOUND",
+        "ned_within_15as": [
+          {
+            "name": "WISEA J142051.07-134227.9",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 12.6
+          },
+          {
+            "name": "WISEA J142052.37-134211.3",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 13.28
+          }
+        ],
+        "min_static_sep_arcsec": 12.25,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2019-05-06",
+        "ra_deg": 215.198595,
+        "dec_deg": -13.699534,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "CLEAR",
+        "ned_within_15as": [],
+        "min_static_sep_arcsec": null,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2019-05-08",
+        "ra_deg": 215.159022,
+        "dec_deg": -13.686443,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "CLEAR",
+        "ned_within_15as": [],
+        "min_static_sep_arcsec": null,
+        "psf_blend_within_3as": false
+      },
+      {
+        "date": "2021-05-16",
+        "ra_deg": 217.66286,
+        "dec_deg": -14.543249,
+        "gaia_dr3_status": "CLEAR",
+        "gaia_dr3_within_15as": [],
+        "ned_status": "MATCH_FOUND",
+        "ned_within_15as": [
+          {
+            "name": "WISEA J143038.21-143232.9",
+            "ptype": "Extragalactic",
+            "sep_arcsec": 12.9
+          }
+        ],
+        "min_static_sep_arcsec": 12.9,
+        "psf_blend_within_3as": false
+      }
+    ]
+  },
+  "third_opposition_bounded_null": {
+    "epoch": "2016-05-01/03/04",
+    "frames": "9 x 40s DECam VR (lim5 ~ 23.5 mag/frame, ~24.7 mag stacked)",
+    "result": "No statistically clean 3rd-opposition recovery over +-1290 arcsec 3-sigma LOV (CCD 48 Z_clip=4.89, 20/80 controls; CCD 47 Z_clip=6.45, 60/80 controls).",
+    "archive_2022_2026_scan": "NOIRLab DECam 2022-2026 contains only sparse/shallow unrelated frames (1x90s 2022, 30-213s z/g/r 2023-2024, 35-40s r 2025, 30-33s r 2026); CADC CFHT 2014-2026 has 0 frames except 4x40s gri on 2020-06-25; MPC ITF (8.93M rows, 2026-12-23 dump) yields 0 exact matches within 180 arcsec across 2014-2026."
+  }
+}

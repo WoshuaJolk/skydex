@@ -1,0 +1,267 @@
+{
+  "total_injections": 200,
+  "unbiased_edge_sigmat_injections": 80,
+  "amplitude_preservation_median_ratio": {
+    "1000_ppm": 0.964,
+    "3000_ppm": 0.956,
+    "10000_ppm": 0.945
+  },
+  "grid_cells": [
+    {
+      "amp_ppm": 100,
+      "dur_hr": 2,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 100,
+      "dur_hr": 6,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 100,
+      "dur_hr": 12,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 100,
+      "dur_hr": 24,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 300,
+      "dur_hr": 2,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 300,
+      "dur_hr": 6,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 300,
+      "dur_hr": 12,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 300,
+      "dur_hr": 24,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 1000,
+      "dur_hr": 2,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 1000,
+      "dur_hr": 6,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 1000,
+      "dur_hr": 12,
+      "n_recovered": 1,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 1000,
+      "dur_hr": 24,
+      "n_recovered": 0,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 3000,
+      "dur_hr": 2,
+      "n_recovered": 3,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 3000,
+      "dur_hr": 6,
+      "n_recovered": 3,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 3000,
+      "dur_hr": 12,
+      "n_recovered": 2,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 3000,
+      "dur_hr": 24,
+      "n_recovered": 2,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 10000,
+      "dur_hr": 2,
+      "n_recovered": 3,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 10000,
+      "dur_hr": 6,
+      "n_recovered": 8,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 10000,
+      "dur_hr": 12,
+      "n_recovered": 6,
+      "n_trials": 10
+    },
+    {
+      "amp_ppm": 10000,
+      "dur_hr": 24,
+      "n_recovered": 7,
+      "n_trials": 10
+    }
+  ],
+  "by_amplitude": {
+    "100": {
+      "k": 0,
+      "n": 40,
+      "rate": 0.0,
+      "cp95": [
+        0.0,
+        0.08809730287880237
+      ]
+    },
+    "300": {
+      "k": 0,
+      "n": 40,
+      "rate": 0.0,
+      "cp95": [
+        0.0,
+        0.08809730287880237
+      ]
+    },
+    "1000": {
+      "k": 1,
+      "n": 40,
+      "rate": 0.025,
+      "cp95": [
+        0.000632744932049419,
+        0.13158585848276572
+      ]
+    },
+    "3000": {
+      "k": 10,
+      "n": 40,
+      "rate": 0.25,
+      "cp95": [
+        0.126914798932845,
+        0.4119619801514299
+      ]
+    },
+    "10000": {
+      "k": 24,
+      "n": 40,
+      "rate": 0.6,
+      "cp95": [
+        0.4332670521932967,
+        0.7513500134122562
+      ]
+    }
+  },
+  "unbiased_edge_sigmat_by_amplitude": {
+    "3000": {
+      "k": 8,
+      "n": 40,
+      "rate": 0.2,
+      "cp95": [
+        0.09052240939999068,
+        0.35647801867923473
+      ]
+    },
+    "10000": {
+      "k": 25,
+      "n": 40,
+      "rate": 0.625,
+      "cp95": [
+        0.45801475223261096,
+        0.7727372775181741
+      ]
+    }
+  },
+  "quiet_m4_subset_10000ppm": {
+    "k": 18,
+    "n": 28
+  },
+  "notable_verified_eclipses": [
+    {
+      "source_id": 5322402367464749440,
+      "tic_id": 89859352,
+      "period_d": 53.7524,
+      "m2_msun": 1.29,
+      "cycles": [
+        25,
+        38,
+        52
+      ],
+      "dt_days": [
+        -0.511,
+        -0.226,
+        -0.06
+      ],
+      "raw_depth_pct": [
+        21.0,
+        25.3
+      ],
+      "matched_snr": 183.8,
+      "status": "unflagged_hidden_eb"
+    },
+    {
+      "source_id": 241511371175703552,
+      "tic_id": 456194776,
+      "period_d": 93.857,
+      "m2_msun": 2.5,
+      "cycles": [
+        9
+      ],
+      "dt_days": [
+        2.432
+      ],
+      "dt_sigma": 0.289,
+      "raw_depth_pct": [
+        9.4
+      ],
+      "matched_snr": 19.6,
+      "status": "known_rappaport2026_triple"
+    }
+  ],
+  "off_target_pixel_refutation": {
+    "source_id": 5962301023742207104,
+    "tic_id": 465603640,
+    "bh_confidence": 3,
+    "m2_plxcorr_msun": 5.19,
+    "tesscut_sectors": [
+      "S12",
+      "S39",
+      "S93"
+    ],
+    "off_target_px": [
+      4.61,
+      5.02,
+      4.44
+    ],
+    "off_target_arcsec": [
+      94.1,
+      105.2,
+      92.9
+    ],
+    "s93_target_pixel_snr": -9.31,
+    "reclassified_verdict": "M3_FLARE_OR_ARTIFACT"
+  }
+}

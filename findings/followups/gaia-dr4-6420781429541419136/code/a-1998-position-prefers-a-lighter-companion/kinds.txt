@@ -1,0 +1,20 @@
+two odd speeds dropped, 1998 position used. dark: chi2 148.4 P 9.3 companion 1.44
+   one normal star                chi2 +115.4 P 6.2 companion 0.78 star 0.63
+   two equal normal stars         chi2 +4.5 P 7.9 companion 1.35 star 1.20
+   three equal normal stars       chi2 -0.1 P 9.4 companion 1.51 star 1.25
+   normal star + white dwarf 0.6  chi2 +3.8 P 8.0 companion 1.28 star 1.21
+   normal star + white dwarf 0.8  chi2 +0.1 P 9.0 companion 1.48 star 1.24
+   normal star + white dwarf 1.0  chi2 -0.0 P 9.4 companion 1.46 star 1.25
+   normal star + white dwarf 1.2  chi2 -0.0 P 9.3 companion 1.44 star 1.25
+   planted P 9.9 companion 1.52, 1998 position False: found 1.49, 68% 1.34 to 1.79
+   planted P 9.9 companion 1.52, 1998 position True: found 1.55, 68% 1.33 to 1.76
+   planted P 13.3 companion 1.95, 1998 position False: found 1.93, 68% 1.59 to 2.45
+   planted P 13.3 companion 1.95, 1998 position True: found 1.96, 68% 1.73 to 2.50
+  orbits Gaia only speed in 2027.3: -18 (68% -25 to -2, 95% -26 to -1) | companion above 1.9: -9, below: -25
+  orbits Gaia only speed in 2027.7: -19 (68% -25 to -2, 95% -26 to -0) | companion above 1.9: -11, below: -25
+  orbits Gaia only speed in 2028.3: -19 (68% -25 to -2, 95% -26 to -0) | companion above 1.9: -13, below: -24
+  orbits Gaia only speed in 2029.3: -19 (68% -25 to -3, 95% -26 to -0) | companion above 1.9: -18, below: -20
+  orbits with 1998, 2 dropped speed in 2027.3: -25 (68% -26 to -22, 95% -26 to -20) | companion above 1.9: -22, below: -25
+  orbits with 1998, 2 dropped speed in 2027.7: -24 (68% -26 to -21, 95% -26 to -17) | companion above 1.9: -23, below: -24
+  orbits with 1998, 2 dropped speed in 2028.3: -23 (68% -25 to -18, 95% -26 to -13) | companion above 1.9: -25, below: -23
+  orbits with 1998, 2 dropped speed in 2029.3: -18 (68% -23 to -12, 95% -25 to -7) | companion above 1.9: -25, below: -18

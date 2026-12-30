@@ -1,0 +1,13 @@
+v3.csv 5531 points; filters {'V': (639, 438, 1356), 'g': (4892, 1283, 4404)}
+  depth power [0.798 0.03  0.003 0.771 0.033 0.002]
+  day 534 (2016.4) shift 12.3 +- 18.0 s, points in the eclipse 10
+  day 861 (2017.3) shift 8.3 +- 14.6 s, points in the eclipse 14
+  day 1228 (2018.3) shift 2.9 +- 10.0 s, points in the eclipse 44
+  day 1610 (2019.3) shift -5.8 +- 6.9 s, points in the eclipse 58
+  day 1944 (2020.3) shift -0.1 +- 12.4 s, points in the eclipse 19
+  day 2328 (2021.3) shift 5.8 +- 8.1 s, points in the eclipse 52
+  day 2689 (2022.3) shift 15.3 +- 8.0 s, points in the eclipse 39
+  day 3049 (2023.3) shift 7.3 +- 8.4 s, points in the eclipse 47
+  day 3421 (2024.3) shift 1.8 +- 8.4 s, points in the eclipse 37
+  day 3784 (2025.3) shift -9.3 +- 7.0 s, points in the eclipse 58
+  day 4127 (2026.2) shift -1.6 +- 4.9 s, points in the eclipse 135

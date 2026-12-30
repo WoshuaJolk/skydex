@@ -1,0 +1,10 @@
+TIC 125287507 speeds used 5, typical error 10.0 km/s, K -10.4 (-22.8 to 2.4) km/s; limits 95% 21.3, 3 sigma 49.6 km/s = 150 and 390 Jupiter masses
+  period 1.757204+-0.000003 d, mid-dip 2459967.9509+-0.0019 BJD (entry 1.75721)
+  longest dip for this star on a round orbit 3.27 h
+  ramps 0.20 (typical): radius ratio at most 0.25, true depth at most 6.2%, so a hidden eclipsed star gives at least 11% of the light
+  ramps 0.30 (97.5%): radius ratio at most 0.43, true depth at most 18.4%, so a hidden eclipsed star gives at least 4% of the light
+TIC 288263486 speeds used 0, typical error nan km/s, K nan (nan to nan) km/s; limits 95% nan, 3 sigma nan km/s = nan and nan Jupiter masses
+  period 1.990652+-0.000002 d, mid-dip 2460665.8903+-0.0013 BJD (entry 1.99065)
+  longest dip for this star on a round orbit 2.76 h
+  ramps 0.20 (typical): radius ratio at most 0.25, true depth at most 6.2%, so a hidden eclipsed star gives at least 33% of the light
+  ramps 0.30 (97.5%): radius ratio at most 0.43, true depth at most 18.4%, so a hidden eclipsed star gives at least 11% of the light

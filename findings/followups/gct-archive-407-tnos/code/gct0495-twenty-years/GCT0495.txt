@@ -1,0 +1,103 @@
+# version=2017
+# observatory
+! mpcCode 568
+# submitter
+! name G. Cerati
+# observers
+! name CFHT QSO Team
+# measurers
+! name G. Cerati
+# telescope
+! name CFHT 3.6 m
+! design Reflector
+! aperture 3.58
+! detector CCD
+# comment
+! line queue-observed, CFHT run 04BL06, PI Very_Wide CFHTLS
+! line Archival CFHT MegaCam images (CADC). Positions measured by G. Cerati on each single
+! line exposure: PSF fits tied to Gaia DR3 field stars (astCat Gaia3).
+! line mid-exposure = MJD-OBS + EXPTIME/2 (shutter midpoint for 2017+ frames, differences <= 3 s).
+! line No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0495|CCD|568|2004-11-09T10:07:48.38Z|41.0356155|+16.4604557|0.150|0.150|Gaia3
+GCT0495|CCD|568|2004-11-09T10:45:12.06Z|41.0349960|+16.4602690|0.150|0.150|Gaia3
+GCT0495|CCD|568|2004-11-10T07:30:48.69Z|41.0148237|+16.4543248|0.150|0.150|Gaia3
+# observatory
+! mpcCode 568
+# submitter
+! name G. Cerati
+# observers
+! name CFHT QSO Team
+# measurers
+! name G. Cerati
+# telescope
+! name CFHT 3.6 m
+! design Reflector
+! aperture 3.58
+! detector CCD
+# comment
+! line queue-observed, CFHT run 06BF41, PI Jean-Marc Petit
+! line Archival CFHT MegaCam images (CADC). Positions measured by G. Cerati on each single
+! line exposure: PSF fits tied to Gaia DR3 field stars (astCat Gaia3).
+! line mid-exposure = MJD-OBS + EXPTIME/2 (shutter midpoint for 2017+ frames, differences <= 3 s).
+! line No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0495|CCD|568|2006-10-25T10:10:00.27Z|44.9034134|+17.7353258|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-25T11:06:35.51Z|44.9024998|+17.7351104|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-25T11:59:04.22Z|44.9016430|+17.7348764|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-26T09:01:56.38Z|44.8817557|+17.7295396|0.150|0.150|Gaia3
+# observatory
+! mpcCode 568
+# submitter
+! name G. Cerati
+# observers
+! name CFHT QSO Team
+# measurers
+! name G. Cerati
+# telescope
+! name CFHT 3.6 m
+! design Reflector
+! aperture 3.58
+! detector CCD
+# comment
+! line queue-observed, CFHT run 06BL03, PI Very_Wide CFHTLS
+! line Archival CFHT MegaCam images (CADC). Positions measured by G. Cerati on each single
+! line exposure: PSF fits tied to Gaia DR3 field stars (astCat Gaia3).
+! line mid-exposure = MJD-OBS + EXPTIME/2 (shutter midpoint for 2017+ frames, differences <= 3 s).
+! line No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0495|CCD|568|2006-10-26T09:48:40.14Z|44.8809850|+17.7293746|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-26T10:53:11.57Z|44.8799642|+17.7291121|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-26T14:48:26.34Z|44.8761782|+17.7280945|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-27T11:59:40.66Z|44.8559887|+17.7226911|0.150|0.150|Gaia3
+GCT0495|CCD|568|2006-10-27T13:08:21.31Z|44.8548977|+17.7224037|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-15T06:26:04.33Z|43.3969514|+17.3124801|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-15T07:37:29.54Z|43.3966504|+17.3123786|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-15T08:39:57.88Z|43.3964081|+17.3123293|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-16T06:24:34.38Z|43.3916138|+17.3108223|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-16T07:22:28.99Z|43.3914015|+17.3107430|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-01-16T08:19:53.60Z|43.3911819|+17.3106862|0.150|0.150|Gaia3
+# observatory
+! mpcCode 568
+# submitter
+! name G. Cerati
+# observers
+! name CFHT QSO Team
+# measurers
+! name G. Cerati
+# telescope
+! name CFHT 3.6 m
+! design Reflector
+! aperture 3.58
+! detector CCD
+# comment
+! line queue-observed, CFHT run 07BF06, PI Jean-Marc Petit
+! line Archival CFHT MegaCam images (CADC). Positions measured by G. Cerati on each single
+! line exposure: PSF fits tied to Gaia DR3 field stars (astCat Gaia3).
+! line mid-exposure = MJD-OBS + EXPTIME/2 (shutter midpoint for 2017+ frames, differences <= 3 s).
+! line No magnitudes reported.
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat
+GCT0495|CCD|568|2007-11-11T11:46:46.93Z|46.2732319|+18.1927126|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-11-11T12:31:39.10Z|46.2724724|+18.1924864|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-11-11T13:20:07.55Z|46.2716546|+18.1922753|0.150|0.150|Gaia3
+GCT0495|CCD|568|2007-11-12T12:05:29.37Z|46.2490726|+18.1863439|0.150|0.150|Gaia3

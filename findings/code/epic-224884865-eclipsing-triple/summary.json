@@ -1,0 +1,18 @@
+{
+ "clock": {
+  "steady_clock": {
+   "chi2": 38.9,
+   "points": 11,
+   "parameters": 2,
+   "period_d": 1.172756
+  },
+  "with_orbit": {
+   "chi2": 7.1,
+   "points": 11,
+   "parameters": 3,
+   "period_d": 1.172761,
+   "pair_orbit_au": 1.9,
+   "error_au": 0.34
+  }
+ }
+}

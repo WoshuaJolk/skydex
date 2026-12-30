@@ -1,0 +1,2 @@
+sky: L 64-33 extra noise 0.064 mas, best second period 21.4 d gain 6.5 | 24 normal dwarfs: extra noise median 0.060 (largest 0.076), gain median 8.3, as large as ours in 20
+speeds: L 64-33 extra noise 0.58 km/s, best second period 20.7 d gain 14.3 | 40 normal dwarfs: extra noise median 0.00, as large as ours in 2; gain median 11.1, as large as ours in 5

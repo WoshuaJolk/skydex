@@ -1,0 +1,21 @@
+passes 50 speeds 9 extra noise 0.000 chi2 passes 40.6 speeds 6.8 | P 190.86 e 0.69 K 35.5 companion 2.27 mean speed 19.0
+== Gaia only samples 32184 spread of chain means of the predicted speed 0.7
+   P 190.96 (68% 190.53 to 191.48, 95% 190.17 to 192.03)
+   e 0.68 (68% 0.62 to 0.73, 95% 0.54 to 0.77)
+   K 34.8 (68% 31.2 to 38.7, 95% 27.6 to 43.6)
+   companion 2.23 (68% 2.04 to 2.45, 95% 1.89 to 2.70) above 1.38: 100.0%
+   LAMOST speed -3.9 (68% -12.1 to 2.4, 95% -22.1 to 7.7)  best chi2 47.7
+   share of orbits that give -31.0 +- 4.4 or lower: 0.005
+   share of orbits that give -41.7 +- 6.3 or lower: 0.000
+== with LAMOST -31.0 +- 4.4 samples 32184 spread of chain means of the predicted speed 0.3
+   P 192.12 (68% 191.82 to 192.44, 95% 191.51 to 192.78)
+   e 0.56 (68% 0.50 to 0.61, 95% 0.45 to 0.67)
+   K 35.9 (68% 33.8 to 38.7, 95% 32.0 to 42.7)
+   companion 2.27 (68% 2.12 to 2.45, 95% 1.99 to 2.69) above 1.38: 100.0%
+   LAMOST speed -26.8 (68% -30.1 to -23.4, 95% -33.2 to -20.0)  best chi2 54.3
+== with the entry value -41.7 +- 6.3 samples 32184 spread of chain means of the predicted speed 0.2
+   P 192.26 (68% 191.96 to 192.57, 95% 191.65 to 192.87)
+   e 0.55 (68% 0.50 to 0.60, 95% 0.45 to 0.65)
+   K 36.8 (68% 34.7 to 39.4, 95% 32.8 to 42.7)
+   companion 2.34 (68% 2.18 to 2.51, 95% 2.04 to 2.72) above 1.38: 100.0%
+   LAMOST speed -30.9 (68% -35.0 to -26.6, 95% -38.9 to -21.9)  best chi2 58.2

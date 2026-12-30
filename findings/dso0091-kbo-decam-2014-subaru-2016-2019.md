@@ -1,7 +1,7 @@
 ---
 id: dso0091-kbo-decam-2014-subaru-2016-2019
 name: DSO0091
-short_description: New Kuiper belt object, roughly 90-190 km, found in archival DECam images of 2014 and 2019
+short_description: "Kuiper belt object on a steep orbit: tilt 36°, 40 to 54 au"
 claim: Candidate new trans-Neptunian object DSO0091 (H_V about 7.7, about 40.5 au) measured in 13 single exposures on 6 nights, 2014-03-01 to 2019 (three oppositions (2014, 2016, 2019)); a 47.59 au, i about 36 deg (6 DECam rows of 2014 and 7 HSC rows of 2019). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-19T10:05:30.124_0000CQvk), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
@@ -89,7 +89,9 @@ reported_to: MPC, submission 2026-12-19T10:05:30.124_0000CQvk by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the HiTS survey fields (programme 2014A-0608), with Subaru HSC-SSP 2019 we found one that matches no known object: a high-inclination Kuiper belt object, probably 90 to 190 km across depending on its unknown reflectivity.
+A Kuiper belt object, probably 90 to 190 km across, on an orbit tilted 36°. Only 54 of about 3,300 known objects at similar distances are tilted 35° or more. It moves between about 40 and 54 au from the Sun in about 328 years. Someone else reported it in 2016 without an orbit, so the first sighting may be theirs.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons that never come inside 30 au. "Similar distances" means an average distance of 36 to 50 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0091 was found this way and followed to other nights.
@@ -104,3 +106,4 @@ DSO0091: 13 positions on 6 nights, 2014-03-01 to 2019 (three oppositions (2014, 
 The MPC was asked to link H345983; credit may go to that tracklet's reporter. The positions were uploaded to the MPC by F. Liao (2026-12-19T10:05:30.124_0000CQvk). The orbit shown in the viewer is a barycentric two-body fit to the uploaded rows, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

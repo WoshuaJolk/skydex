@@ -1,0 +1,2 @@
+145-175 d: share of periods with 3 sigma limit below 15 m/s 85%, below 20 97%; 2 sigma limit median 0.18 MJ worst 0.43
+CORALIE level by period ['29643.7 +- 4.2', '29642.5 +- 6.8', '29642.4 +- 3.9']

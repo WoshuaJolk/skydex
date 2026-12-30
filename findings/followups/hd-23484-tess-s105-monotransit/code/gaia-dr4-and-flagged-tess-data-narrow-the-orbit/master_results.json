@@ -1,0 +1,1268 @@
+{
+  "target": "HD 23484 / TIC 129887847",
+  "generated": "2026-12-29",
+  "second_transit_detected": false,
+  "reference_event": {
+    "T0_btjd": 4223.88895,
+    "T0_err": 0.00036,
+    "depth_ppm": 6003.0,
+    "T14_h": 4.64,
+    "credit": "Wayde Lyle"
+  },
+  "track_a_photometry": {
+    "rule": "Tested period grid P >= 20 d for strictly periodic S105-like transits (6003 ppm, 4.64 h); epoch counts only if E_frac = sum(template^2)/E_full >= 0.35, peak template >= 0.5, and local flux rejects 6003 ppm; period excluded at completeness >= 0.95.",
+    "e_full": 12.6408,
+    "grid_step_d": 0.002,
+    "fine_grid_step_d": 0.0005,
+    "products": "PDCSAP (quality 0) + SAP with every flagged cadence + QLP S97 blk3 and blk4 only",
+    "min_surviving_period_d": 67.4025,
+    "first_island_fine": [
+      67.4025,
+      67.449
+    ],
+    "surviving_below_min": [],
+    "allowed_percent": {
+      "pdcsap": {
+        "20-67.4025": 2.418,
+        "67.4025-118": 49.439,
+        "118-145": 17.437,
+        "145-175": 83.733,
+        "175-300": 58.293,
+        "300-600": 95.666,
+        "600-1000": 98.243
+      },
+      "flagged": {
+        "20-67.4025": 0.16,
+        "67.4025-118": 41.786,
+        "118-145": 3.763,
+        "145-175": 81.033,
+        "175-300": 49.965,
+        "300-600": 95.056,
+        "600-1000": 97.996
+      },
+      "final": {
+        "20-67.4025": 0.0,
+        "67.4025-118": 41.541,
+        "118-145": 2.452,
+        "145-175": 81.033,
+        "175-300": 49.397,
+        "300-600": 95.056,
+        "600-1000": 97.996
+      },
+      "all_qlp": {
+        "20-67.4025": 0.0,
+        "67.4025-118": 40.869,
+        "118-145": 1.756,
+        "145-175": 81.033,
+        "175-300": 48.805,
+        "300-600": 95.056,
+        "600-1000": 97.996
+      }
+    },
+    "n_islands": 62,
+    "islands_d": [
+      [
+        67.4025,
+        67.449
+      ],
+      [
+        70.7415,
+        70.7905
+      ],
+      [
+        72.3195,
+        72.418
+      ],
+      [
+        72.559,
+        73.3545
+      ],
+      [
+        73.7515,
+        73.801
+      ],
+      [
+        74.264,
+        76.0715
+      ],
+      [
+        76.483,
+        76.534
+      ],
+      [
+        77.0145,
+        78.5295
+      ],
+      [
+        80.6235,
+        80.6855
+      ],
+      [
+        85.412,
+        85.4635
+      ],
+      [
+        87.714,
+        87.776
+      ],
+      [
+        91.926,
+        92.054
+      ],
+      [
+        92.273,
+        92.3385
+      ],
+      [
+        96.426,
+        96.557
+      ],
+      [
+        96.745,
+        97.806
+      ],
+      [
+        98.335,
+        98.401
+      ],
+      [
+        99.0185,
+        102.6965
+      ],
+      [
+        103.252,
+        103.3215
+      ],
+      [
+        103.969,
+        108.1015
+      ],
+      [
+        108.6865,
+        108.7595
+      ],
+      [
+        109.441,
+        114.107
+      ],
+      [
+        114.7245,
+        114.8015
+      ],
+      [
+        115.5215,
+        117.7945
+      ],
+      [
+        124.4615,
+        124.56
+      ],
+      [
+        128.1175,
+        128.1955
+      ],
+      [
+        131.571,
+        131.664
+      ],
+      [
+        134.805,
+        134.8985
+      ],
+      [
+        141.4825,
+        141.581
+      ],
+      [
+        144.6385,
+        144.836
+      ],
+      [
+        145.1175,
+        146.709
+      ],
+      [
+        147.5025,
+        147.602
+      ],
+      [
+        148.5275,
+        157.9945
+      ],
+      [
+        158.849,
+        158.956
+      ],
+      [
+        159.9525,
+        171.1605
+      ],
+      [
+        172.0865,
+        172.2025
+      ],
+      [
+        173.282,
+        186.7205
+      ],
+      [
+        187.7305,
+        187.857
+      ],
+      [
+        189.0345,
+        205.393
+      ],
+      [
+        206.5035,
+        206.643
+      ],
+      [
+        207.938,
+        228.2145
+      ],
+      [
+        229.4485,
+        229.603
+      ],
+      [
+        231.0425,
+        235.589
+      ],
+      [
+        241.8705,
+        242.0575
+      ],
+      [
+        248.9225,
+        249.12
+      ],
+      [
+        256.235,
+        256.391
+      ],
+      [
+        263.1415,
+        263.3285
+      ],
+      [
+        269.61,
+        269.797
+      ],
+      [
+        275.777,
+        276.162
+      ],
+      [
+        276.8185,
+        277.016
+      ],
+      [
+        282.9645,
+        283.162
+      ],
+      [
+        289.277,
+        289.672
+      ],
+      [
+        290.235,
+        293.4185
+      ],
+      [
+        295.005,
+        295.204
+      ],
+      [
+        297.0545,
+        342.3215
+      ],
+      [
+        344.1725,
+        344.405
+      ],
+      [
+        346.5635,
+        410.786
+      ],
+      [
+        413.007,
+        413.286
+      ],
+      [
+        415.876,
+        513.4825
+      ],
+      [
+        516.259,
+        516.6075
+      ],
+      [
+        519.845,
+        684.6435
+      ],
+      [
+        688.345,
+        688.81
+      ],
+      [
+        693.1265,
+        1000.0
+      ]
+    ],
+    "islands_wider_than_1d": [
+      [
+        74.264,
+        76.0715
+      ],
+      [
+        77.0145,
+        78.5295
+      ],
+      [
+        96.745,
+        97.806
+      ],
+      [
+        99.0185,
+        102.6965
+      ],
+      [
+        103.969,
+        108.1015
+      ],
+      [
+        109.441,
+        114.107
+      ],
+      [
+        115.5215,
+        117.7945
+      ],
+      [
+        145.1175,
+        146.709
+      ],
+      [
+        148.5275,
+        157.9945
+      ],
+      [
+        159.9525,
+        171.1605
+      ],
+      [
+        173.282,
+        186.7205
+      ],
+      [
+        189.0345,
+        205.393
+      ],
+      [
+        207.938,
+        228.2145
+      ],
+      [
+        231.0425,
+        235.589
+      ],
+      [
+        290.235,
+        293.4185
+      ],
+      [
+        297.0545,
+        342.3215
+      ],
+      [
+        346.5635,
+        410.786
+      ],
+      [
+        415.876,
+        513.4825
+      ],
+      [
+        519.845,
+        684.6435
+      ],
+      [
+        693.1265,
+        1000.0
+      ]
+    ],
+    "islands_145_187d": [
+      [
+        145.1175,
+        146.709
+      ],
+      [
+        147.5025,
+        147.602
+      ],
+      [
+        148.5275,
+        157.9945
+      ],
+      [
+        158.849,
+        158.956
+      ],
+      [
+        159.9525,
+        171.1605
+      ],
+      [
+        172.0865,
+        172.2025
+      ],
+      [
+        173.282,
+        186.7205
+      ]
+    ],
+    "reopened_by_dropping_blk1_blk2": [
+      [
+        72.32,
+        72.378
+      ],
+      [
+        72.386,
+        72.418
+      ],
+      [
+        91.926,
+        92.0
+      ],
+      [
+        92.01,
+        92.054
+      ],
+      [
+        96.426,
+        96.504
+      ],
+      [
+        96.514,
+        96.556
+      ],
+      [
+        144.64,
+        144.758
+      ],
+      [
+        144.77,
+        144.836
+      ],
+      [
+        275.778,
+        276.004
+      ],
+      [
+        276.028,
+        276.162
+      ],
+      [
+        289.278,
+        289.516
+      ],
+      [
+        289.538,
+        289.672
+      ]
+    ],
+    "sectors_that_matter_above_67p12d": [
+      31,
+      97
+    ],
+    "max_completeness_change_if_only_S31_S97": 0.0,
+    "offgrid_misclassified_fraction": 7e-05,
+    "s105_20s_stretch": {
+      "btjd": [
+        4233.08,
+        4233.152
+      ],
+      "outcome": "flat or rising, no dip",
+      "longest_period_it_can_test_d": 9.36,
+      "effect_on_grid_above_20d": 0.0
+    },
+    "flagged_sap_injections": "365 of 365 recovered across the 13 worst flagged SAP blocks, minimum SNR 10.88",
+    "qlp_blk3_injections": "34 of 34",
+    "qlp_blk4_injections": "31 of 31",
+    "candidate_dips": "14 rejected of 14; 6003 ppm rejected at 4.7 sigma or more at each",
+    "s04": "star at raw column 2129.4, last science column 2092 (36.9 px off silicon), 0.0 e/s",
+    "tess_future": "no visit through Sector 134 (mid-sector 2028-08-30) on preliminary tess-point pointings",
+    "external_surveys": [
+      {
+        "survey": "Gaia DR4 G epoch photometry",
+        "status": "resolved",
+        "data": "113 rows (21 duplicate-time pairs), 2014-2019, 5.8 mmag",
+        "value": "best external set; one point is 1.1 sigma against a 6.5 mmag dip"
+      },
+      {
+        "survey": "KELT-South",
+        "status": "resolved",
+        "data": "335 + 424 points, 2011-2015, 7.3 and 8.9 mmag",
+        "value": "below 1 sigma per point"
+      },
+      {
+        "survey": "Hipparcos",
+        "status": "resolved",
+        "data": "121 points, 1989-1993, 13.3 mmag",
+        "value": "0.5 sigma per point"
+      },
+      {
+        "survey": "ASAS-3 V",
+        "status": "resolved",
+        "data": "657 points, 2000-2009, 22 mmag",
+        "value": "0.3 sigma per point"
+      },
+      {
+        "survey": "ASAS-SN Sky Patrol v1",
+        "status": "resolved",
+        "data": "305 points, 2014-2018, 136 mmag",
+        "value": "saturated; the v2 server returned 404"
+      },
+      {
+        "survey": "DASCH plates",
+        "status": "resolved",
+        "data": "230 calibrated points, 1895-1989, 247 mmag",
+        "value": "far too noisy"
+      },
+      {
+        "survey": "SuperWASP",
+        "status": "resolved",
+        "data": "60 points, 2006-2008, 479 mmag",
+        "value": "saturated"
+      },
+      {
+        "survey": "CHEOPS",
+        "status": "resolved: no data",
+        "data": "0 visits through 2026-12-22",
+        "value": "never observed; nearest visit 3.5 deg away"
+      },
+      {
+        "survey": "NGTS",
+        "status": "resolved: no data",
+        "data": "0 sources in the field",
+        "value": "no coverage"
+      },
+      {
+        "survey": "MASCARA, bRing, Evryscope",
+        "status": "no public light curve found",
+        "data": "0 matches in published VizieR catalogues",
+        "value": "unpublished data could still exist"
+      },
+      {
+        "survey": "INTEGRAL OMC",
+        "status": "resolved: no usable data",
+        "data": "3 pointings, 23 min total, 2010-05-13",
+        "value": "no light curve"
+      },
+      {
+        "survey": "ATLAS",
+        "status": "NOT resolved",
+        "data": "login required, never queried",
+        "value": "unknown"
+      },
+      {
+        "survey": "AAVSO",
+        "status": "NOT resolved",
+        "data": "observation database blocks automated access; star not in VSX",
+        "value": "amateur data could still exist"
+      }
+    ],
+    "qlp_s97_policy": "Included flagged QLP S97 blocks 3 and 4 only (closing 52.46-52.51 d); omitted unvetted blocks 1 and 2."
+  },
+  "track_b_mass": {
+    "rv": {
+      "n_rv": 169,
+      "n_feros": 131,
+      "n_feros_new": 44,
+      "n_coralie": 38,
+      "span_yr": 25.34,
+      "gp_amplitude_ms": 18.7,
+      "gp_timescale_d": 2.6,
+      "nll": 702.89,
+      "final_window_fine_grid": {
+        "n_periods": 766,
+        "avi_definition_mj": {
+          "67.4025-118": [
+            0.219,
+            0.395
+          ],
+          "118-145": [
+            0.229,
+            0.387
+          ],
+          "145-175": [
+            0.249,
+            0.485
+          ],
+          "175-300": [
+            0.281,
+            0.406
+          ],
+          "300-600": [
+            0.372,
+            1.011
+          ],
+          "600-1000": [
+            0.455,
+            0.776
+          ]
+        },
+        "bayes_9973_mj": {
+          "67.4025-118": [
+            0.21,
+            0.377
+          ],
+          "118-145": [
+            0.185,
+            0.368
+          ],
+          "145-175": [
+            0.218,
+            0.463
+          ],
+          "175-300": [
+            0.254,
+            0.385
+          ],
+          "300-600": [
+            0.349,
+            0.97
+          ],
+          "600-1000": [
+            0.421,
+            0.739
+          ]
+        },
+        "k_ul_avi_ms": {
+          "67.4025-118": [
+            10.635,
+            18.052
+          ],
+          "118-145": [
+            9.807,
+            17.125
+          ],
+          "145-175": [
+            10.221,
+            19.571
+          ],
+          "175-300": [
+            10.517,
+            16.012
+          ],
+          "300-600": [
+            11.273,
+            30.926
+          ],
+          "600-1000": [
+            11.46,
+            19.739
+          ]
+        }
+      },
+      "definitions": "[median, worst] over surviving periods; avi = max(K,0)+3 sigma with 0.87 Msun; bayes = truncated 99.73 percent with 0.8588 Msun; circular orbits, S105 transit time fixed",
+      "test_169p1": {
+        "K_ms": 9.68,
+        "err_ms": 3.31,
+        "sigma": 2.93,
+        "K_new_feros_only_ms": 6.16,
+        "err_new_feros_only_ms": 9.81,
+        "sigma_new_feros_only": 0.63,
+        "best_period_d": 169.04,
+        "delta_chi2_1_period_range_d": [
+          168.75,
+          169.33
+        ],
+        "random_epoch_test": "14 of 400 wrong transit times match or exceed this amplitude (50 of 400 in Avi Agola's test)",
+        "status": "not a detection",
+        "sigma_range_across_noise_models": [
+          2.93,
+          4.09
+        ]
+      },
+      "reproduction_original_grid": {
+        "avi_definition_mj": [
+          0.25,
+          0.487
+        ],
+        "bayes_9973_mj": [
+          0.216,
+          0.465
+        ]
+      }
+    },
+    "gaia_dr4": {
+      "astrometry": {
+        "n_ccd": 784,
+        "n_transits": 90,
+        "fit_chi2_5param_wls": 1142.625,
+        "catalogue_chi2": 1142.366,
+        "parallax_mas": 61.78324,
+        "pmra_mas_yr": 209.02186,
+        "pmdec_mas_yr": 289.30287,
+        "extra_noise_ccd_mas": 0.07145,
+        "extra_noise_transit_mas": 0.02742,
+        "whitened_gls_chi2": 756.56,
+        "method": "131,072 scrambled Sobol draws (seed=124) over isotropic circular orientations (signed cos i, node, phase), M_star = 0.85879 M_sun, negligible companion flux, all 5 astrometric parameters including parallax projected out after noise whitening.",
+        "statistics": {
+          "sens1183": "2-parameter null-residual circular sensitivity sqrt(11.83)/||b||",
+          "profile9": "nonnegative residual-based profile upper endpoint (q + sqrt(9 + min(0,q)^2))/||b||"
+        },
+        "annual_parallax_resonance_notch": {
+          "profile9_p95_gt_1p2_mj_days": [
+            357,
+            375
+          ],
+          "sens1183_p95_gt_1p2_mj_days": [
+            357,
+            372
+          ],
+          "a_au_range": [
+            0.94,
+            0.97
+          ],
+          "at_365d_profile9_p95_mj": 1.424,
+          "at_365d_sens1183_p95_mj": 1.374,
+          "eigenvalues_at_365p25d": [
+            0.47,
+            12433.9
+          ],
+          "note": "Continuous 1.2 M_J exclusion across 0.74-5.5 AU does NOT hold across the 357-375 d annual parallax degeneracy notch."
+        },
+        "caps": [
+          {
+            "period_d": 145.0,
+            "a_au": 0.513,
+            "sens1183_median_mj": 0.969,
+            "sens1183_p95_mj": 1.191,
+            "profile9_median_mj": 0.86,
+            "profile9_p95_mj": 1.587
+          },
+          {
+            "period_d": 160.0,
+            "a_au": 0.548,
+            "sens1183_median_mj": 0.91,
+            "sens1183_p95_mj": 1.114,
+            "profile9_median_mj": 0.783,
+            "profile9_p95_mj": 1.315
+          },
+          {
+            "period_d": 175.0,
+            "a_au": 0.582,
+            "sens1183_median_mj": 0.886,
+            "sens1183_p95_mj": 1.08,
+            "profile9_median_mj": 0.745,
+            "profile9_p95_mj": 1.363
+          },
+          {
+            "period_d": 250.0,
+            "a_au": 0.738,
+            "sens1183_median_mj": 0.683,
+            "sens1183_p95_mj": 0.843,
+            "profile9_median_mj": 0.584,
+            "profile9_p95_mj": 1.036
+          },
+          {
+            "period_d": 300.0,
+            "a_au": 0.834,
+            "sens1183_median_mj": 0.597,
+            "sens1183_p95_mj": 0.741,
+            "profile9_median_mj": 0.523,
+            "profile9_p95_mj": 0.846
+          },
+          {
+            "period_d": 350.0,
+            "a_au": 0.924,
+            "sens1183_median_mj": 0.589,
+            "sens1183_p95_mj": 0.957,
+            "profile9_median_mj": 0.529,
+            "profile9_p95_mj": 1.001
+          },
+          {
+            "period_d": 365.0,
+            "a_au": 0.95,
+            "sens1183_median_mj": 0.575,
+            "sens1183_p95_mj": 1.374,
+            "profile9_median_mj": 0.526,
+            "profile9_p95_mj": 1.424
+          },
+          {
+            "period_d": 365.25,
+            "a_au": 0.951,
+            "sens1183_median_mj": 0.574,
+            "sens1183_p95_mj": 1.374,
+            "profile9_median_mj": 0.526,
+            "profile9_p95_mj": 1.425
+          },
+          {
+            "period_d": 400.0,
+            "a_au": 1.01,
+            "sens1183_median_mj": 0.524,
+            "sens1183_p95_mj": 0.662,
+            "profile9_median_mj": 0.457,
+            "profile9_p95_mj": 0.826
+          },
+          {
+            "period_d": 500.0,
+            "a_au": 1.172,
+            "sens1183_median_mj": 0.427,
+            "sens1183_p95_mj": 0.531,
+            "profile9_median_mj": 0.365,
+            "profile9_p95_mj": 0.617
+          },
+          {
+            "period_d": 1000.0,
+            "a_au": 1.86,
+            "sens1183_median_mj": 0.281,
+            "sens1183_p95_mj": 0.352,
+            "profile9_median_mj": 0.247,
+            "profile9_p95_mj": 0.374
+          },
+          {
+            "period_d": 1500.0,
+            "a_au": 2.438,
+            "sens1183_median_mj": 0.213,
+            "sens1183_p95_mj": 0.276,
+            "profile9_median_mj": 0.184,
+            "profile9_p95_mj": 0.286
+          },
+          {
+            "period_d": 2000.0,
+            "a_au": 2.953,
+            "sens1183_median_mj": 0.211,
+            "sens1183_p95_mj": 0.315,
+            "profile9_median_mj": 0.184,
+            "profile9_p95_mj": 0.303
+          },
+          {
+            "period_d": 3000.0,
+            "a_au": 3.869,
+            "sens1183_median_mj": 0.275,
+            "sens1183_p95_mj": 0.514,
+            "profile9_median_mj": 0.24,
+            "profile9_p95_mj": 0.449
+          },
+          {
+            "period_d": 4000.0,
+            "a_au": 4.688,
+            "sens1183_median_mj": 0.367,
+            "sens1183_p95_mj": 0.777,
+            "profile9_median_mj": 0.321,
+            "profile9_p95_mj": 0.675
+          },
+          {
+            "period_d": 5000.0,
+            "a_au": 5.439,
+            "sens1183_median_mj": 0.473,
+            "sens1183_p95_mj": 1.077,
+            "profile9_median_mj": 0.414,
+            "profile9_p95_mj": 0.935
+          },
+          {
+            "period_d": 10000.0,
+            "a_au": 8.634,
+            "sens1183_median_mj": 1.127,
+            "sens1183_p95_mj": 2.873,
+            "profile9_median_mj": 0.986,
+            "profile9_p95_mj": 2.51
+          }
+        ],
+        "eccentric_check_median_p95_mj": {
+          "1000": {
+            "e=0.0": [
+              0.31,
+              0.38
+            ],
+            "e=0.3": [
+              0.32,
+              0.4
+            ],
+            "e=0.6": [
+              0.37,
+              0.47
+            ]
+          },
+          "2000": {
+            "e=0.0": [
+              0.22,
+              0.32
+            ],
+            "e=0.3": [
+              0.23,
+              0.34
+            ],
+            "e=0.6": [
+              0.26,
+              0.41
+            ]
+          },
+          "3000": {
+            "e=0.0": [
+              0.29,
+              0.52
+            ],
+            "e=0.3": [
+              0.3,
+              0.63
+            ],
+            "e=0.6": [
+              0.34,
+              0.88
+            ]
+          },
+          "5000": {
+            "e=0.0": [
+              0.5,
+              1.09
+            ],
+            "e=0.3": [
+              0.55,
+              1.37
+            ],
+            "e=0.6": [
+              0.71,
+              1.97
+            ]
+          }
+        },
+        "s105_orbit_145_175d_mj": {
+          "median": 1.33,
+          "worst": 1.82
+        }
+      },
+      "epoch_rv": {
+        "n": 47,
+        "std_ms": 162.5,
+        "chi2": 48.8,
+        "dof": 46,
+        "p": 0.361,
+        "cap_145_175d_mj": {
+          "median": 2.5,
+          "worst": 3.71
+        }
+      },
+      "proper_motion_anomaly": {
+        "bright_star_spin_dr4_minus_dr3_uas_yr": [
+          -30.48,
+          -61.38,
+          14.93
+        ],
+        "n_stars_spin_fit": 18798,
+        "spin_projection_at_hd23484_uas_yr": [
+          -30.37,
+          9.01
+        ],
+        "hgca_extended_anomaly_uas_yr": [
+          22.0,
+          34.6
+        ],
+        "formal_2d_distance": 2.23,
+        "formal_p_value": 0.083,
+        "formal_two_sided_gaussian_sigma": 1.73,
+        "distance_with_20uas_yr_floor": 1.5,
+        "verdict": "not significant after DR4 bright-star frame spin correction on calibrated HGCA baseline"
+      }
+    },
+    "archive_census": {
+      "public_feros_phase3": 208,
+      "new_public_feros": 71,
+      "new_feros_passing_quality_cuts": 44,
+      "proprietary_2026_feros": 31,
+      "chiron_exofop": 2,
+      "hires_koa": 1,
+      "uves_raw": 2,
+      "harps_espresso_kpf": 0,
+      "coralie": 38,
+      "credit": "mass cap, drift correction and barycentric fix: Avi Agola",
+      "feros_wlc_reconciliation": "208 public ESO Phase 3 FEROS spectra = 137 used by Avi Agola + 71 strictly new beyond Avi. Among the 71 new spectra, 8 fail WLC QC FIB1 LINE RESIDRMS > 0.02 A (all in 2024 program 112.265E.001), 2 additional 112.265E.001 spectra fail FIB2 > 0.02 A (10 total WLC failures in 112.265E.001 under max(FIB1,FIB2) > 0.02 A), and 2 2018 new spectra fail FIB2 = 0.0215 A > 0.02 A (12 new WLC failures total). 15 additional new spectra fail post-extraction cuts (lamp blue-red diff >= 80 m/s, chunk error >= 20 m/s, or 4-sigma RV outlier), leaving 44 clean new FEROS RVs (+ 87 clean Avi-era FEROS = 131 clean FEROS + 38 CORALIE = 169 total). 31 proprietary 2026 raw FEROS science exposures (12 in 116.29FW.001, 19 in 117.2ASJ.001) release between Feb and Dec 2027."
+    },
+    "rotation": {
+      "tess_s97_d": 18.66,
+      "tess_s105_107_sap_d": 18.4,
+      "gaia_dr4_g_d": 19.16,
+      "note": "S97 spans fewer than 3 cycles; quasi-periodic, not a precise rotation period",
+      "gaia_vari_summary": {
+        "selected_g_transits": 70,
+        "trimmed_range_mmag": 27.1,
+        "skewness": -1.13,
+        "best_class": "solar-like, probability 0.73"
+      }
+    },
+    "imaging": {
+      "source": "Bonavita et al. 2022, MNRAS 513, 5588 (COPAINS survey)",
+      "survey_mean_ifs_limit_mj": "about 21 at 0.2 arcsec, 11 at 0.3 arcsec, 10 at 0.5 to 0.8 arcsec (read from their Fig. 2; survey mean, not this star)",
+      "star_specific": "authors state a 6 to 8 M_J planet at 60 to 80 AU would be below their detection limits for HD 23484"
+    }
+  },
+  "track_c": {
+    "posterior": {
+      "shape_16_50_84": {
+        "k": [
+          0.097,
+          0.102,
+          0.109
+        ],
+        "b": [
+          0.926,
+          0.943,
+          0.964
+        ],
+        "v_tr_rstar_per_d": [
+          5.722,
+          5.918,
+          6.081
+        ]
+      },
+      "chain_v_medians_three_seeds": [
+        5.922,
+        5.924,
+        5.908
+      ],
+      "density_g_cm3": {
+        "solution1": 2.286,
+        "solution2": 2.42,
+        "ratio": 1.059
+      },
+      "period": {
+        "DR4 FLAME solution 1 (0.8588 Msun, 0.8091 Rsun)": {
+          "circular": {
+            "P_median": 154.8,
+            "plus": 14.4,
+            "minus": 8.8,
+            "P_90pct": [
+              116.3,
+              182.1
+            ],
+            "prob_by_range": {
+              "67.4025-118": 0.075,
+              "118-145": 0.036,
+              "145-175": 0.781,
+              "175-300": 0.108,
+              "300-5000": 0.0
+            },
+            "prob_n1_still_ahead_P_gt_180p5": 0.06,
+            "e_median": 0.0,
+            "e_95": 0.0,
+            "i_p_deg": [
+              89.53,
+              89.62,
+              89.66
+            ],
+            "n_eff": 435183
+          },
+          "kipping": {
+            "P_median": 154.8,
+            "plus": 58.2,
+            "minus": 53.3,
+            "P_90pct": [
+              75.7,
+              381.8
+            ],
+            "prob_by_range": {
+              "67.4025-118": 0.378,
+              "118-145": 0.011,
+              "145-175": 0.277,
+              "175-300": 0.238,
+              "300-5000": 0.096
+            },
+            "prob_n1_still_ahead_P_gt_180p5": 0.294,
+            "e_median": 0.173,
+            "e_95": 0.55,
+            "i_p_deg": [
+              89.47,
+              89.6,
+              89.69
+            ],
+            "n_eff": 344992
+          }
+        },
+        "DR4 FLAME solution 2 (0.8707 Msun, 0.7975 Rsun)": {
+          "circular": {
+            "P_median": 160.4,
+            "plus": 17.0,
+            "minus": 10.8,
+            "P_90pct": [
+              145.3,
+              191.9
+            ],
+            "prob_by_range": {
+              "67.4025-118": 0.02,
+              "118-145": 0.021,
+              "145-175": 0.764,
+              "175-300": 0.195,
+              "300-5000": 0.0
+            },
+            "prob_n1_still_ahead_P_gt_180p5": 0.122,
+            "e_median": 0.0,
+            "e_95": 0.0,
+            "i_p_deg": [
+              89.6,
+              89.64,
+              89.68
+            ],
+            "n_eff": 576774
+          },
+          "kipping": {
+            "P_median": 160.2,
+            "plus": 56.6,
+            "minus": 57.7,
+            "P_90pct": [
+              76.0,
+              391.7
+            ],
+            "prob_by_range": {
+              "67.4025-118": 0.335,
+              "118-145": 0.01,
+              "145-175": 0.287,
+              "175-300": 0.265,
+              "300-5000": 0.103
+            },
+            "prob_n1_still_ahead_P_gt_180p5": 0.324,
+            "e_median": 0.171,
+            "e_95": 0.548,
+            "i_p_deg": [
+              89.49,
+              89.62,
+              89.71
+            ],
+            "n_eff": 360465
+          }
+        }
+      },
+      "prior": "Circular and Kipping Beta(1.12, 3.09) eccentricity (uniform omega, a(1-e) > 2.5 R_star, 20 < P < 5000 d), P^-1 occurrence times P^-1 single-transit catch probability times geometric transit probability (1/a) times speed Jacobian, k <= 0.15, quadratic limb-darkening priors u1 = 0.415 +/- 0.10 and u2 = 0.255 +/- 0.10, conditioned on the final TESS window. Posterior median and 90% interval are sensitive to period-prior weighting.",
+      "disk": {
+        "i_disk_deg": [
+          60,
+          82
+        ],
+        "i_planet_deg": 89.6,
+        "mutual_inclination_lower_bound_deg": 7.6,
+        "upper_bound": null,
+        "note": "Conditional lower bound only (nominal 89.6 deg planet inclination minus assumed 82 deg 3-sigma Herschel debris-disk inclination ceiling); orbital nodes are unknown so no upper bound exists."
+      }
+    },
+    "ephemeris_2027": {
+      "n_rows": 266,
+      "time_conversion": "JD_UTC at Earth = BJD_TDB - light time to barycentre - 69.184 s (no new leap second assumed before 2028)",
+      "conjunction_utc": "2027-04-29",
+      "conjunction_sep_deg": 55.8,
+      "opposition_utc": "2027-11-01",
+      "opposition_sep_deg": 124.2,
+      "cheops_window_115deg": {
+        "start": "2027-09-21 01:41 UTC",
+        "end": "2027-12-12 13:14 UTC",
+        "days": 82.48,
+        "n3_periods_d": [
+          148.6,
+          176.1
+        ],
+        "geometric_fraction_allowed_145_175d_115deg": 0.9292,
+        "geometric_fraction_allowed_145_175d_115p75deg": 0.903,
+        "note": "Geometric visibility of uniformly weighted surviving 145-175 d transit centers only; neither scheduled coverage nor detection probability (~50% per-orbit efficiency)."
+      },
+      "stage1_n2": {
+        "dates": [
+          "2027-04-18",
+          "2027-06-17"
+        ],
+        "dome_c_minutes_alt_gt_20": [
+          670,
+          1100
+        ],
+        "dome_c_minutes_alt_gt_30_airmass_lt_2": [
+          210,
+          615
+        ],
+        "coverage": {
+          "dome_c_full": 0.453,
+          "dome_c_at_least_half": 0.656,
+          "midlatitude_full": 0.0,
+          "midlatitude_at_least_half": 0.0,
+          "midlatitude_any": 0.102
+        },
+        "dome_c_threshold_note": "Coverage 45.3% full (65.6% at least half) uses Dome C star altitude > 20 deg and Sun < -12 deg. At altitude > 30 deg (airmass < 2), full coverage drops to 1.7% (29.2% at least half) and the June 169.1 d event is excluded."
+      },
+      "stage2_n3": {
+        "dates": [
+          "2027-09-10",
+          "2027-12-09"
+        ],
+        "nightly_hours_airmass_lt_2": {
+          "la_silla": [
+            5.6,
+            8.6
+          ],
+          "paranal": [
+            5.3,
+            8.8
+          ],
+          "siding_spring": [
+            5.8,
+            8.5
+          ],
+          "saao": [
+            5.8,
+            8.4
+          ]
+        },
+        "coverage": {
+          "dome_c_full": 0.009,
+          "dome_c_at_least_half": 0.043,
+          "midlatitude_full": 0.349,
+          "midlatitude_at_least_half": 0.888,
+          "midlatitude_any": 1.0
+        }
+      },
+      "p169p1": {
+        "n2": {
+          "mid_utc_earth": "2027-06-05 14:10:47",
+          "light_time_s": "-231.8",
+          "sun_separation_deg": "62.8",
+          "cheops_115deg": "no",
+          "tess_status": "allowed",
+          "frac_dome_c": "1.00",
+          "frac_la_silla": "0.00",
+          "frac_paranal": "0.00",
+          "frac_siding_spring": "0.00",
+          "frac_saao": "0.00"
+        },
+        "n3": {
+          "mid_utc_earth": "2027-11-21 16:26:36",
+          "light_time_s": "+259.6",
+          "sun_separation_deg": "121.8",
+          "cheops_115deg": "yes",
+          "tess_status": "allowed",
+          "frac_dome_c": "0.00",
+          "frac_la_silla": "0.00",
+          "frac_paranal": "0.00",
+          "frac_siding_spring": "0.80",
+          "frac_saao": "0.10"
+        },
+        "period_1sigma_range_d": [
+          168.75,
+          169.33
+        ],
+        "n2_utc_range": [
+          "2027-06-04 21:22",
+          "2027-06-06 01:13"
+        ],
+        "n3_utc_range": [
+          "2027-11-20 15:14",
+          "2027-11-22 09:00"
+        ]
+      },
+      "longer_periods": "for P above 180.5 d the FIRST repeat (n=1) is still ahead on 2026-12-29; P = 181 to 228 d puts it between 2026-12-30 and 2027-02-15",
+      "tess": "no visit through Sector 134 (mid-sector 2028-08-30) on preliminary tess-point pointings",
+      "p154p8_circular_median": {
+        "n2_mid_utc_earth": "2027-05-07 23:47:36",
+        "n3_mid_utc_earth": "2027-10-09 18:50:38"
+      }
+    }
+  }
+}

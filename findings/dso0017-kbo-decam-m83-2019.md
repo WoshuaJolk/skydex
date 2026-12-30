@@ -1,7 +1,7 @@
 ---
 id: dso0017-kbo-decam-m83-2019
 name: DSO0017
-short_description: New Kuiper belt object, roughly 70-160 km, found in archival DECam images of 2019
+short_description: "Kuiper belt object about 46 au from the Sun, tilt 18°, seen for 34 days; orbit not yet known"
 claim: Candidate new trans-Neptunian object DSO0017 (H_V about 8.1, about 45.7 au) measured in 33 single exposures on 5 nights, 2019-04-06 to 2019-05-10 (34 days); distance about 45.7 au, i 17.7 deg and node 315.4 deg fixed; a and e open. Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-18T09:58:34.740_0000CQaC), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-18'
 viewer: solar-orbit
 coords:
@@ -109,7 +109,9 @@ reported_to: MPC, submission 2026-12-18T09:58:34.740_0000CQaC by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the M83 deep field (programme 2017A-0281) we found one that matches no known object: a Kuiper belt object, probably 70 to 160 km across depending on its unknown reflectivity.
+A Kuiper belt object about 46 au from the Sun when it was seen in 2019, probably 70 to 160 km across. Its orbit is tilted 18°. We followed it for 34 days, too short to know how close to the Sun it comes or how long a lap takes. The orbit drawn here is a placeholder.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0017 was found this way and followed to other nights.
@@ -124,3 +126,4 @@ DSO0017: 33 positions on 5 nights, 2019-04-06 to 2019-05-10 (34 days), median r 
 The arc is one apparition and the object is faint, so the MPC may hold it until more data exist. Another Skydex entry lists a mover in the same field one year earlier (SFJC0026, 2018 May); our orbit family misses those positions by more than 1.7 deg even at 3 sigma, and no bound orbit fits both sets, so they are different objects. The positions were uploaded to the MPC by F. Liao (2026-12-18T09:58:34.740_0000CQaC). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

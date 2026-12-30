@@ -1,0 +1,3 @@
+star,ra_deg,dec_deg,tns_name,gaia_dr4,twomass,parallax_mas,parallax_error_mas,radial_velocity_km_s,gaia_teff_k,gaia_logg,ks_2mass,w1_allwise,w1_allwise_error,w2_allwise,spitzer_3p6,spitzer_3p6_error,spitzer_4p5,w3_allwise,w4_allwise,vsx_type,gaia_dr4_class,gaia_dr4_chemical_type
+Gaia19edi,262.009950,-29.228147,AT 2019qeq,4059484139162110720,17280237-2913412,0.146,0.018,85.7,3551,0.94,7.505,7.176,0.037,7.172,7.152,0.060,7.133,6.198,5.139,DYPer:,LPV,O
+Gaia20ees,268.015352,-21.085032,AT 2020swk,4118696409339686528,17520368-2105059,0.043,0.026,-76.2,3766,0.50,9.408,9.171,0.023,9.220,9.076,0.038,9.225,8.923,,UXOR,LPV,

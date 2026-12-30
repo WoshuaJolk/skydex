@@ -1,11 +1,11 @@
 ---
 parent: gaia-dr4-728670102601913728
 id: phase-drift-ir-and-twin-search
-title: The 109-day dips moved in phase in 2025-26; IR steady since 2010, old host, near-grey dust, no true twins
+title: "Dips in a variable star drifted outside their 109-day timing window in 2025–2026"
 kind: follow-up
 author: Tim Lehmann (@TiLe08)
 date: '2026-12-10'
-summary: ASAS-SN to Dec 2026 confirms the ~109 d dip clustering for 2005-2024 (202/224 dip nights in the active window) but 2025-26 dips sit at phase +0.3 to +0.5 (12/14 outside). WISE steady, host old, dimming near-grey, no twins.
+summary: "From 2005 through 2024, 202 of 224 nights with dips fell in the same part of a 109-day cycle. In 2025–2026, 12 of 14 fell outside it. WISE showed no corresponding long-term infrared change."
 reproduce:
   command: cd findings/followups/gaia-dr4-728670102601913728/code/phase-drift-ir-and-twin-search && python analysis.py
   files:

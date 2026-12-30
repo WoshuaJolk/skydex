@@ -3,7 +3,7 @@ id: eleven-nova-like-eruptions-2007-2021
 name: "Eleven eruptions of 2007 to 2021 that behave like novae and stand in no nova list we checked"
 batch_count: 11
 short_description: "Eleven lights flared up and faded without a name in any nova list we checked. A nova fits each best; none is proven."
-claim: "Candidates. Eleven eruptions, first seen between February 2007 and March 2021, behave like novae and stand in no nova list we checked. Our words run from 'very probably a nova' (J1548-5359 in Norma, 2020, whose spectrum shows a line at 4.528 µm that fits argon stripped of five electrons, as in three known novae) down to 'a nova, or less likely two stars that merged' (2010 in Scorpius). We know of no detailed spectrum of any of them."
+claim: "Candidates. Eleven eruptions, first seen between February 2007 and March 2021, behave like novae and stand in no nova list we checked. Our words run from 'very probably a nova' (J1548-5359 in Norma, 2020, whose spectrum shows a line at 4.528 µm that fits argon stripped of five electrons, as in three known novae) down to 'a nova, or less likely two stars that merged' (2010 in Scorpius). The telescope VISTA photographed eight of the places again in 2021 and 2022. Two still shone clearly (Sagittarius 2021 and Norma 2020), as 7 of 13 known novae did and 1 of 20 dwarf novae. That speaks against a dwarf nova but doesn't prove a nova. In Ara 2020 nothing new was left. We know of no detailed spectrum of any of the eleven. Brandon Lang published the one in Scutum as a probable nova six hours before us."
 claim_type: archival candidate
 kind: nova-candidates
 uat:
@@ -44,6 +44,9 @@ summary_rows:
 - label: Its line at 4.528 µm
   value: "6.2 ± 0.5 mJy, in all 3 visits"
   dim: "0 of 1,011 ordinary places show it, 3 of 30 known novae do"
+- label: Looked at again, 2021 and 2022
+  value: "Norma and Sagittarius 2021 still shone"
+  dim: "so did 7 of 13 known novae and 1 of 20 dwarf novae. No proof of a nova"
 - label: Against an ordinary nova
   value: "late radio light, argon line hardly fades"
 - label: Not known
@@ -85,7 +88,7 @@ reproduce:
   command: python3 findings/code/eleven-nova-like-eruptions-2007-2021/numbers.py
   files:
   - path: findings/code/eleven-nova-like-eruptions-2007-2021/numbers.py
-    label: Checks the counts, places and brightness changes quoted here
+    label: Checks the counts, places and brightness changes quoted here, and counts the shares in VISTA's later pictures
   - path: findings/code/eleven-nova-like-eruptions-2007-2021/eruptions.csv
     label: "The eleven: place, day, brightness, our word, what speaks against it, who listed it before"
   - path: findings/code/eleven-nova-like-eruptions-2007-2021/norma_2020_wise.csv
@@ -94,13 +97,15 @@ reproduce:
     label: "The tests of the ten eruptions without Pavo: mark, outcome, result, all the missed ones too"
   - path: findings/code/eleven-nova-like-eruptions-2007-2021/what_was_seen.csv
     label: "What each telescope saw and when, the empty pictures too"
+  - path: findings/code/eleven-nova-like-eruptions-2007-2021/vista_later.csv
+    label: "VISTA's pictures of 2021 and 2022: ours, 13 known novae and 20 dwarf novae"
   - path: findings/code/eleven-nova-like-eruptions-2007-2021/README.md
     label: Columns, origin of the numbers, credits
   repo: null
   data_inputs: "Public archives: WISE and NEOWISE, SPHEREx, VISTA (VVV, VVVX), ASAS-3, Gaia, TESS, GALEX, Pan-STARRS1, SkyMapper, ASKAP and MeerKAT radio surveys."
 credit:
-  observed_by: "WISE and NEOWISE, SPHEREx, VISTA (ESO surveys VVV and VVVX), ASAS-3, Gaia (ESA), TESS, GALEX, Pan-STARRS1, SkyMapper, ATLAS, ZTF, RACS and VAST (CSIRO), MeerKAT, VLASS, Spitzer, Webb, UKIDSS, DECam, NEWFIRM, CFHT, XMM-Newton, Chandra and Swift teams"
-  found_by: "@emrgnt-cmplxty"
+  observed_by: "WISE and NEOWISE, SPHEREx, VISTA (ESO surveys VVV and VVVX, program 104.20VA.001), ASAS-3, Gaia (ESA), TESS, GALEX, Pan-STARRS1, SkyMapper, ATLAS, ZTF, RACS and VAST (CSIRO), MeerKAT, VLASS, Spitzer, Webb, UKIDSS, DECam, NEWFIRM, CFHT, XMM-Newton, Chandra and Swift teams"
+  found_by: "@emrgnt-cmplxty. The one in Scutum was found separately by Brandon Lang, who published it first"
 data:
   survey: "WISE and NEOWISE; SPHEREx; VISTA; ASAS-3; Gaia; TESS; GALEX; Pan-STARRS1; SkyMapper; RACS; VAST; MeerKAT"
   release: "Public archive data"
@@ -115,7 +120,8 @@ known_check:
   - "Gaia's alerts and other lists of new lights"
   - "studies of variable stars and eruptions in the VISTA survey (Lucas et al. 2024 and others)"
   - "Skydex"
-  result: "Asked between 22 and 25 December 2026, not the same lists for each. None names an eruption at any of the eleven places. Many of these lists could not have had them, because of dust or because they did not watch the place or the year (see the README under code). Six of the sources stand in star catalogs, none as an eruption: Norma as a source without a kind, Pavo's star as an eclipsing pair, Scutum as a slow red variable star, the lights of 2010 in Ara and Scorpius as WISE sources, the light of 2014 in Sagittarius as a star with a motion that isn't real. Not to be checked: 54 infrared candidates published without places (arXiv:2511.11541) and the list of the WISE Transients Project (arXiv:2611.38160), which we couldn't get by 27 December 2026. The list of Zuckerman et al. 2023 (arXiv:2303.08795), asked on 23 and 27 December 2026, has none of the eleven. It takes lights first seen from January 2015 to July 2020, which fits Scorpius 2016 and Sagittarius 2016 only (its table has one of 30 September 2014, so Sagittarius 2014 is at the edge). By its rules it leaves out overexposed sources. The two of 2016 were overexposed and brighter than every peak in its table, so it could hardly have had them. In a local copy of 2,626 Skydex entries (26 December 2026, without their attached tables) none but our own entry on Pavo lies within 19 arcminutes of any of them."
+  - "Brandon Lang's collection missed-explosions on GitHub (29 December 2026)"
+  result: "Asked between 22 and 25 December 2026, not the same lists for each. None names an eruption at any of the eleven places. Many of these lists could not have had them, because of dust or because they did not watch the place or the year (see the README under code). Six of the sources stand in star catalogs, none as an eruption: Norma as a source without a kind, Pavo's star as an eclipsing pair, Scutum as a slow red variable star, the lights of 2010 in Ara and Scorpius as WISE sources, the light of 2014 in Sagittarius as a star with a motion that isn't real. Not to be checked: 54 infrared candidates published without places (arXiv:2511.11541) and the list of the WISE Transients Project (arXiv:2611.38160), which we couldn't get by 27 December 2026. The list of Zuckerman et al. 2023 (arXiv:2303.08795), asked on 23 and 27 December 2026, has none of the eleven. It takes lights first seen from January 2015 to July 2020, which fits Scorpius 2016 and Sagittarius 2016 only (its table has one of 30 September 2014, so Sagittarius 2014 is at the edge). By its rules it leaves out overexposed sources. The two of 2016 were overexposed and brighter than every peak in its table, so it could hardly have had them. In a local copy of 2,626 Skydex entries (26 December 2026, without their attached tables) none but our own entry on Pavo lies within 19 arcminutes of any of them. Only on 29 December 2026 did we ask Brandon Lang's public collection missed-explosions: it has had the eruption in Scutum as a probable nova since 25 December 2026, 12:21 UTC, six hours before our own first page on it. None of the other ten stands in its tables."
 reported_to: "not yet"
 ---
 
@@ -125,7 +131,9 @@ Eleven times between 2007 and 2021 a light flared up where nothing bright had be
 
 What speaks against it most: we know of no detailed spectrum of any of them. And we picked lights that fade fast, as novae do, so that they do so proves little.
 
-No list we could ask names one of these eruptions, though six of the sources stand in star catalogs.
+Two of them, Norma 2020 and Sagittarius 2021, still shone in later pictures, of 2021 and 2022. So do about half of known novae, but hardly any dwarf novae, their smaller relatives. That speaks against a dwarf nova. It doesn't prove a nova. In Ara 2020 nothing new was left, which speaks a little against one.
+
+No list we asked by 27 December 2026 names one of these eruptions, though six of the sources stand in star catalogs. But Brandon Lang published the one in Scutum as a probable nova on 25 December, six hours before us.
 
 **Papers (drafts, not peer reviewed):**
 
@@ -138,44 +146,56 @@ No list we could ask names one of these eruptions, though six of the sources sta
 
 | Where, first seen bright | What was seen | Our word |
 |---|---|---|
-| **Norma,** August 2020 | 8.05, then 7.40 in February 2021, 37 times fainter by February 2024 | very probably a nova |
+| **Norma,** August 2020 | 8.05, then 7.40 in February 2021, 37 times fainter by February 2024. Still there in August 2022 | very probably a nova |
 | **Pavo,** February 2007 | V 7.6, faded to 14.3 in 21 months. [Its own entry](https://skydex.org/asas-180735-5929-probable-nova-of-2007) | probably a nova |
 | **Serpens,** September 2009 | far red 15.7, at least 140 times fainter by the next summer; 6.2 in March 2010, 50 to 60 times fainter by September | probably a nova |
 | **Sagittarius,** September 2014 | 9.6 at 2.1 µm, up at least 250 times within 37 days, 350 times fainter a year later | probably a nova |
 | **Scorpius,** July 2016 | 7.9 at 2.1 µm, up at least 1,200 times; 6.3 in September, at least 430 times fainter a year later | probably a nova |
 | **Ara,** March 2010 | 7.7, a tenth of that in September, less than 1/450 in 2014 | most likely a nova, not proven |
-| **Scutum,** April 2014 | 6.8, five years of fading in visible light, strong hydrogen light | a nova fits best |
+| **Scutum,** April 2014 | 6.8, five years of fading in visible light, strong hydrogen light. Probably still something faint there in 2022. [Brandon Lang](https://github.com/yoitsblang/missed-explosions/blob/main/nova-scuti-2013-14/README.md) published it first | a nova fits best |
 | **Sagittarius,** March 2016 | 6.3 or brighter, at least 190 times fainter a year later | a nova fits best, not proven |
-| **Ara,** August 2020 | 6.7, up at least 270 times, at least 70 times fainter after half a year | behaves like a nova |
-| **Sagittarius,** March 2021 | 3.3 ± 0.3, up at least 900 times, 1,000 times fainter after a year | behaves like a nova |
+| **Ara,** August 2020 | 6.7, up at least 270 times, at least 70 times fainter after half a year. Nothing new left in August 2022 | behaves like a nova |
+| **Sagittarius,** March 2021 | 3.3 ± 0.3, up at least 900 times, 1,000 times fainter after a year. Still there in August 2021 and June 2022 | behaves like a nova |
 | **Scorpius,** March 2010 | 5.6, still 5.9 in September, at least 100 times fainter by 2014 | a nova, or less likely two stars that merged |
 
 Values are magnitudes (smaller is brighter), at 4.6 micrometers (µm) unless noted. Several overexposed the camera, hence rough values and "at least". `eruptions.csv` has the places, `what_was_seen.csv` the dates and values.
 
 **Norma has the strongest evidence.** The space telescope SPHEREx saw a line at 4.528 µm on three visits, 6.2 ± 0.5 millijanskys strong. We think it is argon that has lost five electrons, which takes very hot gas or hard radiation. A second line, at 3.934 µm, fits silicon that has lost eight.
 
+## What VISTA saw later
+
+VISTA, an infrared telescope in Chile, photographed eight of the eleven places again in 2021 and 2022. We put the raw pictures together ourselves.
+
+| Place | Day | At 2.1 µm | There before | Result |
+|---|---|---|---|---|
+| **Sagittarius 2021** | 15 August 2021 | **12.3** (15.5 in June 2022) | old star, 16.6 | **still there** |
+| **Norma 2020** | 2 August 2022 | **12.8** | old star, 16.5 | **still there** |
+| **Ara 2020** | 1 August 2022 | nothing down to 16.8 | nothing | **nothing new** |
+| Scutum 2014 | 22 May 2022 | roughly 17 | nothing listed | still there, but faint and less sure |
+
+Nothing new at Sagittarius 2014 (down to 16.1) and at Scorpius 2010 and 2016 (down to 15.6, which isn't deep). The picture of Sagittarius 2016 can't be used.
+
+**We tried the same rule on known eruptions first,** with marks fixed before. At least 6 of 13 known novae had to be still there: 7 were. At most 2 of 20 dwarf novae: 1 was. At most 4 of 100 random places: 2 were. A second agent got 12 pictures without names and gave the same word for all of them. A third did, too, but a fault in its program first made one known nova 1.35 magnitudes too bright and Norma 0.25.
+
+- **It speaks against a dwarf nova.** In pictures that can be used, 7 of 11 novae still shone and 1 of 18 dwarf novae. Chance alone gives that once in about 700 cases. Against only the dwarf novae with bright outbursts, the fairer comparison, it is once in 60 to 85.
+- **It doesn't prove a nova.** A young star or two merged stars could still shine as well. None were in the test.
+- **Ara 2020:** 4 of 13 known novae had nothing new either, and 17 of 20 dwarf novae. That speaks a little against a nova, no more.
+- **Was it the old star? We can't tell.** The light lies 0.14 arcseconds from it in Sagittarius 2021 and 0.09 to 0.12 in Norma. For yes it had to be at most 0.10, for no at least 0.20. These distances would speak for other stars, if the older list has the old ones in the right place. In such crowded fields it can be off.
+
+The exact rule, all tests, the sharper places of the two lights and what else the pictures say are in the code README, all 44 pictures in `vista_later.csv`.
+
 ## What was known before
 
+- **Brandon Lang published the eruption in Scutum before us.** Lang's public collection has called it [a probable nova](https://github.com/yoitsblang/missed-explosions/blob/main/nova-scuti-2013-14/README.md) since 25 December 2026, 12:21 UTC. Our first page on it went online at 18:33 UTC. We had the star on a list the day before, but as "probably no eruption". It is the same star in Gaia's data, and the last empty picture in Lang's table is the same as ours (10 September 2013). Lang gives about 88 in 100 for a nova and leaves open a pair with a giant star, a merger and a young star. So two separate searches both ended at a nova. That speaks for one only a little, because both used Gaia, Pan-STARRS and WISE and both were made with AI. We learned of Lang's page on 29 December.
 - **Six stand in catalogs, none as an eruption.** Norma as a source without a kind, Pavo's star as an eclipsing pair, Scutum's as a slow red variable. The lights themselves of Ara and Scorpius 2010 as WISE sources, of Sagittarius 2014 as a star with a motion that isn't real.
 - **The line near 4.5 µm** in novae was shown first by Karambelkar et al. (2026), who suggest magnesium, carbon or aluminum.
-- **No list names them, which says less than it sounds.** For each of the five lights of 2014 to 2021 in Sagittarius, Scorpius and Ara only 8 to 11 lists take in the place and the year. Most of these watch visible light, which dust hides. X-ray lists mostly hold what a telescope pointed at, years before or after (details in the README).
+- **No list we asked by 27 December 2026 names them, which says less than it sounds.** For each of the five lights of 2014 to 2021 in Sagittarius, Scorpius and Ara only 8 to 11 lists take in the place and the year. Most of these watch visible light, which dust hides. X-ray lists mostly hold what a telescope pointed at, years before or after (details in the README).
 - **Two lists we can't check:** 54 candidates printed without places (Onuegbu et al.), and the list of the WISE Transients Project (De et al.), which we couldn't get by 27 December 2026. It may well hold several of these.
 - **Left out:** two eruptions of 2015 that Zuckerman et al. (2023) had named as possible novae. Our word: for one a nova fits best, the other showed hydrogen light, as novae do.
 
-## The light we used
-
-| Source | Light | What for |
-|---|---|---|
-| WISE, two visits a year, 2010 and 2014 to 2024 | 3.4 and 4.6 µm | all eruptions but Pavo |
-| VISTA | 1.25 to 2.1 µm | before and after |
-| ASAS-3, Pan-STARRS1, SkyMapper, ZTF, ATLAS, Gaia | visible | rises, limits, Gaia's coarse spectra for Scutum |
-| SPHEREx, 2025 and 2026 | 2.4 to 5.0 µm | the lines in Norma |
-| ASKAP, MeerKAT, VLASS | radio | Norma. Nothing at Sagittarius 2014 and 2021, Scorpius 2016 and Ara 2020 |
-| Webb, 2022 | 2.0 to 4.4 µm | what is left in Serpens |
-
 ## How we measured
 
-- **Finding.** We searched public data, mostly infrared, for lights that appeared and faded.
+- **Finding.** We searched public data, mostly infrared, for lights that appeared and faded. The README lists the telescopes.
 - **Marks first.** For most we wrote down what a nova and its rivals must show before we opened the deciding data. That something had flared up we usually knew.
 - **Brightness.** Steady stars nearby set the scale. For overexposed stars we used NASA's correction, or the edge of the image.
 - **"Nothing seen":** lights planted in the same pictures were found again, mostly 95 in 100.
@@ -183,14 +203,12 @@ Values are magnitudes (smaller is brighter), at 4.6 micrometers (µm) unless not
 
 ## How we tested it
 
-An AI agent of the same model measured every eruption a second time, at least in part, with its own program. For seven it had pictures or spectra without names. The data were the same, so this checks our work and not the telescopes.
+An AI agent of the same model measured every eruption a second time, at least in part, with its own program. For seven it had pictures or spectra without names, VISTA's later ones not counted. The data were the same, so this checks our work and not the telescopes.
 
-`tests.csv` has 127 tests of the ten eruptions without Pavo: 86 passed, 18 missed, 11 can't tell. Here are all 29 that were missed or can't tell, and the weightiest others.
+`tests.csv` has the 127 tests of the ten eruptions without Pavo that were made before VISTA's later pictures: 86 passed, 18 missed, 11 can't tell. Here are all 29 that were missed or can't tell, and a few others.
 
 | Eruption | Test and mark | Outcome |
 |---|---|---|
-| Norma | line foretold for a third visit, 5 errors | Passed: 9.0, or 6.8 with the larger errors we use now. An agent with 16 nameless places found it, too |
-| Norma | same line in 3 known novae or more, in at most 1 of 200 ordinary places | Passed: 3 of 30, 0 of 1,011 |
 | Norma | radio light in 2026 (5 errors), a steady rest, its color | **Can't tell,** all three (3.5 errors) |
 | Norma | radio program on four other places | **Missed at first:** 2 failed, repaired before we opened the source |
 | Serpens | dust of 400 to 1,200 kelvins | **Missed in part:** 375 to 465. Second measurement 470 ± 40 |
@@ -207,14 +225,12 @@ An AI agent of the same model measured every eruption a second time, at least in
 | Ara 2010 | falls by 2.5 magnitudes in half a year, unlike a merger | **Missed by a hair:** 2.45 to 2.47 |
 | Ara 2010 | our program on 14 steady stars, 11 needed | **Missed at first:** 10. After one repair 14 |
 | Ara 2010 | X-ray star | **Can't tell:** unlikely, not out |
-| Scutum | hydrogen light twice that of any merger, on 2 passes | Passed on 9, on 8 of them only as a lower limit |
 | Scutum | infrared fall of 3 magnitudes in 3 years; an older mark, at most 0.3 redder | **Missed,** both: 1.8 and 0.33 |
 | Sagittarius 2016 | chance of two different stars under 1% | **Missed:** 1.3 to 22%. Corrected an hour before we opened the pictures: 0.5% |
 | Sagittarius 2016 | nothing left afterwards | **Passed at 4.6 µm only** |
 | Sagittarius 2016 | fall at 2.1 µm by 3.5 magnitudes | **Can't tell:** at least 2.8 |
 | Ara 2020 | is a faint star nearby the source? Was it a dwarf nova? | **Can't tell,** both |
 | Sagittarius 2021 | a faint star nearby, chance under 1 in 100 | **Missed:** 1.1, so "possible" |
-| Scorpius 2010 | no dust left from 2014 on | Passed: at least 5.1 magnitudes down |
 | Scorpius 2010 | fades faster than a merger at 2.1 µm | **Withdrawn,** the comparison was wrong |
 | Scorpius 2010 | no change in 2007 | **Can't tell** in one of two colors |
 
@@ -222,30 +238,33 @@ An AI agent of the same model measured every eruption a second time, at least in
 
 ## What speaks against it
 
-- **Norma would be an unusual nova.** Its radio light came late, has the wrong color for a thick cloud and, unless it is nearer than about 7,500 light-years, is stronger than in 13 comparable novae. The line hardly fades. The eruption and the first hint of the line were found with another AI program, and we knew them.
-- **Two merged stars** are not excluded for Ara 2010, Scutum, Sagittarius 2016 and Scorpius 2010. Only three to seven known mergers could be compared.
+- **Norma would be an unusual nova.** Its radio light came late, has the wrong color for a thick cloud and, unless it is nearer than about 7,500 light-years, is stronger than in 13 comparable novae. The line hardly fades. And in August 2022 it was brighter than expected: 12.8 at 2.1 µm, where two known novae of about the same age had 15.2 and 15.7 and a third nothing new. The eruption and the first hint of the line were found with another AI program, and we knew them.
+- **Two merged stars** are not excluded for Ara 2010, Scutum, Sagittarius 2016 and Scorpius 2010. Only three to seven known mergers could be compared. For Sagittarius 2016 a merger is less likely: three of four known ones in the Milky Way would have left a glow that we'd have seen there from 2019 to 2024.
 - **Scorpius 2010** kept its brightness for half a year, which 1 of 40 novae did. We can't explain that.
 - **A young star** is not excluded for Scorpius 2016, nor a dying star that flares up once more for Scutum.
 - **A supernova in a hidden galaxy, two young stars that collided, a lens of two stars:** not excluded for Sagittarius 2014, Scorpius 2016, Ara 2020 and Sagittarius 2021.
-- **Ara 2020 and Sagittarius 2021** were seen by one telescope. Sagittarius 2021 showed nothing in visible light, so it needs a lot of dust.
-- **Which star erupted?** For Pavo and Ara 2010 very probably a faint star that is still there, as Scutum's is. For Norma, Ara 2020 and Sagittarius 2021 one is possible, for Serpens one of two or neither. For the others in Sagittarius and both in Scorpius we can name none.
+- **Ara 2020** was seen by one telescope only, WISE, and nothing new was left two years later. **Sagittarius 2021** was seen at its brightest only by WISE. It showed nothing in visible light, so it needs a lot of dust.
+- **Which star erupted?** For Pavo and Ara 2010 very probably a faint star that is still there, as Scutum's is. For Norma, Ara 2020 and Sagittarius 2021 one is possible, for Serpens one of two or neither. VISTA's sharper pictures couldn't decide it for Norma and Sagittarius 2021. For the others in Sagittarius and both in Scorpius we can name none.
 
 No astronomer has checked this.
 
 ## What would settle it
 
-- **Norma:** a spectrum in the near infrared. An old picture that shows it bright years before 2020 would sink our answer.
+- **Norma and Sagittarius 2021:** a spectrum in the near infrared from a large telescope, and a sharper picture, which would show which star it was. For Norma, an old picture that shows it bright years before 2020 would sink our answer.
 - **A faint star is still there** for Pavo, Ara 2010, Scutum and perhaps Sagittarius 2021. A large telescope could take a spectrum.
 - **Pictures that open to everybody** in October 2027 (Ara 2020), November 2027 (Scorpius 2016) and December 2027 (Sagittarius 2021).
 - **Old reports or pictures** of any of them.
 
 ## Sources
 
-Karambelkar et al. 2026 (arXiv:2602.07129). Zuckerman et al. 2023 (arXiv:2303.08795). Onuegbu et al. 2026 (arXiv:2511.11541). De et al. 2026 (arXiv:2611.38160). Mergers: Blagorodnova et al. 2020 (arXiv:2004.04757).
+Karambelkar et al. 2026 (arXiv:2602.07129). Zuckerman et al. 2023 (arXiv:2303.08795). Onuegbu et al. 2026 (arXiv:2511.11541). De et al. 2026 (arXiv:2611.38160). Lang 2026 ([missed-explosions](https://github.com/yoitsblang/missed-explosions), GitHub). Mergers: Blagorodnova et al. 2020 (arXiv:2004.04757). Known novae in VISTA's earlier survey: [Saito et al. 2013](https://doi.org/10.1051/0004-6361/201321260). VISTA's pictures of 2021 and 2022: ESO programs 198.B-2004 (the survey VVVX, D. Minniti and P. Lucas) and 104.20VA.001.
 
 Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
+- 2026-12-29: Brandon Lang had published the eruption in Scutum as a probable nova six hours before our first page on it. We hadn't known that.
+- 2026-12-29: Sagittarius 2021 was seen by two telescopes, not one. VISTA saw it in 2021 and 2022.
+- 2026-12-29: The place of Sagittarius 2021 in `eruptions.csv` was 0.9 arcseconds off, that of Scorpius 2016 0.5. They are 17 58 26.44 -24 49 10.3 and 17 44 10.87 -31 06 31.3.
 - 2026-12-27: Six of the sources stand in catalogs, not five: Sagittarius 2014 was missing.
 - 2026-12-27: The list of the WISE Transients Project is called public by its paper. We had written that it wasn't.

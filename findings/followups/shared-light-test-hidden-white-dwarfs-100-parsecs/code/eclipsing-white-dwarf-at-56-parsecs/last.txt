@@ -1,0 +1,4 @@
+28 velocities at the eclipse period: swing 115.9+-3.4 km/s, extra noise 7.7; eclipse from velocities minus eclipse from TESS: 0+-11 min
+blind period from velocities alone 1.48337 d
+0.55 cooling age (Gyr) at 4200, 4400, 4600 K: [8.4 7.8 7.1]
+0.60 cooling age (Gyr) at 4200, 4400, 4600 K: [9.4 8.8 8.2]

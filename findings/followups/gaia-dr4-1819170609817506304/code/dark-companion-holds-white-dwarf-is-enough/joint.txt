@@ -1,0 +1,15 @@
+passes 92 speeds 46 chi2 before extra noise: passes 94.1 speeds 18.7
+extra noise 0.014 mas 0.00 km/s | P 44.4174 e 0.031 tilt 81.8 K 43.46 mean speed -3.28 parallax 4.133 companion 1.133 (star 0.80)
+parallax correction 0.000: companion 1.152, 68% 1.121-1.184, 95% 1.091-1.215, above 1.38: 0.00% | sky/speed ratio 0.980 +- 0.025
+parallax correction 0.040: companion 1.138, 68% 1.107-1.169, 95% 1.078-1.200, above 1.38: 0.00% | sky/speed ratio 0.972 +- 0.025
+parallax correction 0.055: companion 1.133, 68% 1.103-1.164, 95% 1.073-1.194, above 1.38: 0.00% | sky/speed ratio 0.968 +- 0.025
+parallax correction 0.070: companion 1.128, 68% 1.097-1.159, 95% 1.068-1.188, above 1.38: 0.00% | sky/speed ratio 0.965 +- 0.025
+   one normal star                chi2 +384.0 companion 1.50 star 1.36 ratio -0.83
+   two equal normal stars         chi2 +304.9 companion 1.00 star 0.52 ratio 0.77
+   three equal normal stars       chi2 +54.0 companion 1.11 star 0.62 ratio 0.88
+   normal star + white dwarf 0.6  chi2 +48.9 companion 1.02 star 0.60 ratio 0.93
+   normal star + white dwarf 0.8  chi2 -0.6 companion 1.17 star 0.77 ratio 0.95
+   normal star + white dwarf 1.0  chi2 -0.3 companion 1.14 star 0.80 ratio 1.00
+planted dark                        : dark fit gives 1.139 +- 0.021, ratio 1.004 +- 0.027; pair against dark +356.0 (+304.1 to +405.7); star + white dwarf .8 against dark +4.7 (+1.4 to +8.3)
+planted two normal stars            : dark fit gives 0.881 +- 0.017, ratio 0.743 +- 0.038; pair against dark -29.8 (-46.4 to -11.2); star + white dwarf .8 against dark -65.3 (-88.3 to -44.9)
+planted normal star + white dwarf .8: dark fit gives 1.124 +- 0.021, ratio 0.958 +- 0.026; pair against dark +346.8 (+288.2 to +419.3); star + white dwarf .8 against dark -2.2 (-6.3 to +1.1)

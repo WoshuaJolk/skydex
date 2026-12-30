@@ -1,7 +1,7 @@
 ---
 id: d17n31-kbo-decam-2017
 name: D17N31
-short_description: New Kuiper belt object, roughly 100-280 km, found in archival DECam images of 2017
+short_description: "Kuiper belt object on a 305-year orbit, 37 to 54 au, tilt 31° (orbit by Cerati)"
 claim: Candidate new trans-Neptunian object D17N31 (H_V 6.9 to 7.3, 41 to 45 au) measured in 19 single exposures on 4 nights, 2017-08-27 to 2017-08-31 (4.1 days); orbit open. Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-18T10:52:09.329_0000CQbF), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-18'
 viewer: solar-orbit
 coords:
@@ -95,7 +95,9 @@ reported_to: MPC, submission 2026-12-18T10:52:09.329_0000CQbF by F. Liao (decam2
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of DECam fields of August 2017 (programmes 2017B-0907 and 2017B-0253) we found one that matches no known object: a Kuiper belt object, probably 100 to 280 km across depending on its unknown reflectivity.
+A Kuiper belt object, probably 100 to 280 km across. We followed it for 4 days in 2017, too short for an orbit of our own. G. Cerati’s catalogue lists the same object as GCT0650 and gives a two-year orbit: 36.7 to 54.0 au from the Sun, tilted 31°, about 305 years per lap. The orbit drawn here is a placeholder from our 4 days.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. D17N31 was found this way and followed to other nights.
@@ -110,3 +112,4 @@ D17N31: 19 positions on 4 nights, 2017-08-27 to 2017-08-31 (4.1 days). Orbit ope
 Giorgi (2026) lists some of these detections inside an unnamed link (NSC0418) without claiming an object. A later check found the object on three more nights (2017 June and July), which extend the arc to 88 days (a about 45.6 au, i about 31 deg); those rows are a separate follow-up and not in this file. The positions were uploaded to the MPC by F. Liao (2026-12-18T10:52:09.329_0000CQbF) in the decam2017 batch (D17N31, D17S13, D17N11). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged. Added the orbit that G. Cerati published for the same object (GCT0650).

@@ -1,0 +1,13 @@
+noise factor (3900, 4200) 0.44
+noise factor (4200, 4500) 0.54
+noise factor (4500, 5000) 0.40
+noise factor (5000, 5600) 0.38
+giants 80 F dwarfs 12 | noise of the target per 50 km/s pixel by window ['0.086', '0.049', '0.016', '0.010']
+3900-4200 target f +0.114 (misfit 0.95) | plain giants -0.002 scatter 0.112 | two of 1.22: expected 0.222 found +0.228 | 1.8 + white dwarf: expected 0.402 found +0.410 | 1.45 + 1.0 white dwarf: expected 0.240 found +0.246 | three of .82: expected 0.027 found +0.040
+4200-4500 target f +0.310 (misfit 0.95) | plain giants -0.012 scatter 0.073 | two of 1.22: expected 0.168 found +0.163 | 1.8 + white dwarf: expected 0.330 found +0.333 | 1.45 + 1.0 white dwarf: expected 0.183 found +0.179 | three of .82: expected 0.024 found +0.016
+4500-5000 target f +0.091 (misfit 0.95) | plain giants +0.001 scatter 0.053 | two of 1.22: expected 0.137 found +0.139 | 1.8 + white dwarf: expected 0.267 found +0.274 | 1.45 + 1.0 white dwarf: expected 0.145 found +0.148 | three of .82: expected 0.022 found +0.022
+5000-5600 target f +0.075 (misfit 0.95) | plain giants +0.011 scatter 0.069 | two of 1.22: expected 0.109 found +0.118 | 1.8 + white dwarf: expected 0.199 found +0.208 | 1.45 + 1.0 white dwarf: expected 0.110 found +0.120 | three of .82: expected 0.020 found +0.030
+two of 1.22              all windows: target has 1.06 of the expected light, plain giants 0.02 +- 0.29, planted 1.01 +- 0.25; share of plain giants at or above target 0.02, share of planted at or below target 0.55
+1.8 + white dwarf        all windows: target has 0.57 of the expected light, plain giants 0.01 +- 0.14, planted 0.99 +- 0.10; share of plain giants at or above target 0.01, share of planted at or below target 0.00
+1.45 + 1.0 white dwarf   all windows: target has 1.00 of the expected light, plain giants 0.02 +- 0.26, planted 1.00 +- 0.22; share of plain giants at or above target 0.02, share of planted at or below target 0.50
+three of .82             all windows: target has 6.05 of the expected light, plain giants 0.06 +- 1.72, planted 0.99 +- 1.77; share of plain giants at or above target 0.03, share of planted at or below target 0.97

@@ -85,9 +85,9 @@ viewer_data:
           - [2025.724, 19.3, 4.9]
 
 reproduce:
-  command: null
+  command: "pip install -r requirements.txt && ./run_all.sh"
   files: []
-  repo: null
+  repo: https://github.com/ohrwas/hip-7743-b/tree/eac700571a0e35b0d7c8639b23132f2154e8a2e4
   data_inputs: "HARPS-RVBank v2 (GJ65.2), public HARPS products in the ESO archive, and ESA Gaia DR4 epoch astrometry for source 4954335455582406528"
 
 credit:
@@ -117,9 +117,6 @@ known_check:
 reported_to: "HARPS volume-limited survey team, by email, 2026-12-24 (no reply yet)"
 ---
 
-## Plain-language summary
-A nearby orange star, 115 light-years away, wobbles as if a planet slightly heavier than Jupiter circles it every 4.3 years. Two unrelated instruments see the wobble, but nobody outside this project has checked the result.
-
 ## Introduction
 Gaia DR4 lists HIP 7743 as a star with accelerating motion, without giving it an orbit or naming it a planet candidate. We tested whether archival HARPS velocities show the same companion.
 
@@ -131,3 +128,7 @@ The joint fit gives a period of 4.28 to 4.36 years, 1.2 to 1.5 Jupiter masses an
 
 ## Discussion
 One team ran every fit, so this is not independent confirmation. The mass assumes a star of 0.73 solar masses, estimated from brightness, and two velocities taken 13 days apart in 2025 differ by 17 m/s, more than their errors suggest. One HARPS spectrum from August 2004 was dropped as unusable. HARPS spectra from August and September 2026 become public in 2027; this orbit predicts velocities near its mean then (-12 to 9 m/s), which would be a direct test.
+
+## Corrections
+- 2026-12-29: Removed the plain-language summary. No results changed.
+- 2026-12-30: Added a link to the analysis code. No results changed.

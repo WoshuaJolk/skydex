@@ -1,0 +1,39 @@
+## single stars 200 passes median 93
+  gain with the shape SALT+C12                  HD 259440 24.3 | median 2.8, 95% 8.7, max 59.9; as high 1
+  gain with the shape SALT+M18                  HD 259440 23.0 | median 2.6, 95% 9.4, max 73.7; as high 1
+  circular gain near 311-317 d                  HD 259440 27.0 | median 3.7, 95% 11.0, max 48.0; as high 1
+  best circular gain at any period 40-2500 d    HD 259440 27.0 | median 12.4, 95% 50.5, max 279.1; as high 16
+  best period at 302-332 d with that gain: 0 | noise median 0 uas (HD 259440 30) | size without orbit planted: median 13, 84% 20, 95% 27 uas
+  planted 1.4 suns, SALT+C12: size 92 (16-84% 80 to 102) uas; as small as 95: 62%; best mass with K: median 1.4, at 2.5 or more 0%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 94% / 88%; rejected by 4: 98% / 100%
+  planted 3 suns, SALT+C12: size 184 (16-84% 174 to 195) uas; as small as 95: 0%; best mass with K: median 3.0, at 2.5 or more 100%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 0% / 0%; rejected by 4: 6% / 2%
+  planted 1.4 suns, SALT+M18: size 91 (16-84% 78 to 106) uas; as small as 162: 98%; best mass with K: median 1.4, at 2.5 or more 1%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 99% / 98%; rejected by 4: 98% / 98%
+  planted 3 suns, SALT+M18: size 187 (16-84% 175 to 201) uas; as small as 162: 4%; best mass with K: median 3.0, at 2.5 or more 100%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 46% / 1%; rejected by 4: 7% / 2%
+  calm ones (noise up to 45 uas): 186; gain as high as HD 259440: C12 shape 0, M18 shape 0, circular 0; planted 3 suns, size as small as 95: 0; 3 suns with K rejected by 4: C12 1, M18 2
+  of the stars with a best circular gain of 27: periods [  47   47   47   57   69   91   93   95   96   96  104  182  184  997
+ 2500 2500]
+## single stars with 30 uas of noise added 200 passes median 93
+  gain with the shape SALT+C12                  HD 259440 24.3 | median 3.3, 95% 10.4, max 52.0; as high 1
+  gain with the shape SALT+M18                  HD 259440 23.0 | median 3.4, 95% 10.5, max 67.0; as high 2
+  circular gain near 311-317 d                  HD 259440 27.0 | median 4.3, 95% 12.3, max 42.7; as high 1
+  best circular gain at any period 40-2500 d    HD 259440 27.0 | median 14.7, 95% 44.5, max 227.0; as high 19
+  best period at 302-332 d with that gain: 0 | noise median 25 uas (HD 259440 30) | size without orbit planted: median 17, 84% 25, 95% 38 uas
+  planted 1.4 suns, SALT+C12: size 93 (16-84% 79 to 104) uas; as small as 95: 60%; best mass with K: median 1.4, at 2.5 or more 0%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 92% / 70%; rejected by 4: 98% / 100%
+  planted 3 suns, SALT+C12: size 187 (16-84% 174 to 200) uas; as small as 95: 0%; best mass with K: median 3.0, at 2.5 or more 100%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 0% / 0%; rejected by 4: 8% / 2%
+  planted 1.4 suns, SALT+M18: size 91 (16-84% 75 to 109) uas; as small as 162: 98%; best mass with K: median 1.4, at 2.5 or more 1%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 98% / 98%; rejected by 4: 97% / 98%
+  planted 3 suns, SALT+M18: size 188 (16-84% 172 to 209) uas; as small as 162: 5%; best mass with K: median 3.0, at 2.5 or more 100%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 51% / 0%; rejected by 4: 8% / 5%
+  calm ones (noise up to 45 uas): 184; gain as high as HD 259440: C12 shape 0, M18 shape 1, circular 0; planted 3 suns, size as small as 95: 0; 3 suns with K rejected by 4: C12 1, M18 8
+  of the stars with a best circular gain of 27: periods [  43   47   47   47   47   57   69   91   94   95   95  104  182  186
+  224  336  997 2500 2500]
+## other Be stars 80 passes median 92
+  gain with the shape SALT+C12                  HD 259440 24.3 | median 3.5, 95% 17.9, max 41.8; as high 3
+  gain with the shape SALT+M18                  HD 259440 23.0 | median 3.8, 95% 23.4, max 50.8; as high 5
+  circular gain near 311-317 d                  HD 259440 27.0 | median 4.6, 95% 23.2, max 45.4; as high 4
+  best circular gain at any period 40-2500 d    HD 259440 27.0 | median 20.4, 95% 110.0, max 245.9; as high 27
+  best period at 302-332 d with that gain: 0 | noise median 35 uas (HD 259440 30) | size without orbit planted: median 21, 84% 60, 95% 103 uas
+  planted 1.4 suns, SALT+C12: size 93 (16-84% 77 to 111) uas; as small as 95: 56%; best mass with K: median 1.4, at 2.5 or more 1%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 74% / 36%; rejected by 4: 94% / 99%
+  planted 3 suns, SALT+C12: size 185 (16-84% 171 to 201) uas; as small as 95: 0%; best mass with K: median 3.0, at 2.5 or more 95%; 3 suns rejected as well as in HD 259440 (without / with K 20.1 / 98.4): 0% / 0%; rejected by 4: 6% / 8%
+  planted 1.4 suns, SALT+M18: size 96 (16-84% 72 to 126) uas; as small as 162: 94%; best mass with K: median 1.4, at 2.5 or more 4%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 94% / 90%; rejected by 4: 79% / 94%
+  planted 3 suns, SALT+M18: size 189 (16-84% 173 to 216) uas; as small as 162: 2%; best mass with K: median 3.0, at 2.5 or more 99%; 3 suns rejected as well as in HD 259440 (without / with K 0.6 / 6.7): 49% / 5%; rejected by 4: 11% / 6%
+  calm ones (noise up to 45 uas): 58; gain as high as HD 259440: C12 shape 1, M18 shape 1, circular 1; planted 3 suns, size as small as 95: 0; 3 suns with K rejected by 4: C12 2, M18 1
+  of the stars with a best circular gain of 27: periods [  47   47   64   79   86   93   95   96  109  112  154  158  182  186
+  190  256  349  356  363  370  370  442 2500 2500 2500 2500 2500]

@@ -1,0 +1,43 @@
+sheet,spectrum_of,what_it_was,planted_width_kms,planted_light,planted_nitrogen_over_hydrogen,planted_wide_part_ujy,source,word,width_kms,width_lowest,width_highest,nitrogen_6548,hydrogen_6563,nitrogen_6583,wide_part_seen
+01,2022-10-29,"planted, in between",2000,3827,1.5,,yes,between,2060,1950,2200,602,1261,1806,no
+02,2022-10-29,"planted, slow",600,7184,2.5,,yes,slow,560,500,650,1261,1450,3782,no
+03,2022-10-29,"planted, slow lines on a wide one",300,3246,1.0,63,yes,slow,160,0,260,315,1387,946,yes
+04,2023-07-21,"planted, in between",1500,2990,0.3,,yes,between,1830,1400,2000,0,2963,0,
+05,2023-07-21,empty place,,,,,no,none,,,,,,,
+06,2022-10-29,empty place,,,,,no,none,,,,,,,
+07,2022-10-29,empty place,,,,,no,none,,,,,,,
+08,2023-07-21,"planted, slow lines on a wide one",300,2884,0.6,63,yes,slow,255,120,330,290,1381,867,yes
+09,2023-07-21,empty place,,,,,no,none,,,,,,,
+10,2022-10-29,empty place,,,,,no,none,,,,,,,
+11,2023-07-21,"planted, fast",8000,17864,,,yes,fast,7960,7700,8250,0,15728,0,
+12,2023-07-21,"planted, slow lines on a wide one",0,4890,1.5,25,yes,slow,275,130,380,914,2679,2742,yes
+13,2022-10-29,"planted, slow",0,8341,1.0,,yes,slow,0,0,100,1160,3448,3480,no
+14,2023-07-21,empty place,,,,,no,none,,,,,,,
+15,2023-07-21,"planted, slow",600,11477,1.5,,yes,slow,605,550,660,1686,3357,5059,no
+16,2022-10-29,empty place,,,,,no,none,,,,,,,
+17,2022-10-29,empty place,,,,,no,none,,,,,,,
+18,2022-10-29,"planted, fast",3000,12001,,,yes,fast,3030,2700,3150,0,11915,0,
+19,2023-07-21,"planted, fast",4000,6524,,,yes,fast,3990,3800,4650,0,5768,0,
+20,2022-10-29,"planted, slow lines on a wide one",0,14186,0.6,25,yes,slow,0,0,100,1557,7716,4671,yes
+21,2023-07-21,"planted, in between",2000,14574,2.5,,yes,between,2028,1950,2100,2512,3221,7533,no
+22,2023-07-21,"planted, slow",0,6331,1.5,,yes,slow,0,0,150,933,1853,2796,no
+23,2023-07-21,"planted, fast",5000,3339,,,yes,fast,5350,4900,5800,0,2805,0,
+24,2022-10-29,"planted, slow",0,3887,1.5,,yes,slow,0,0,150,640,1135,1916,no
+25,2022-10-29,"planted, in between",1500,3267,2.5,,yes,slow,1520,1400,1620,640,763,1920,no
+26,2023-07-21,"planted, fast",3000,12799,,,yes,fast,2870,2650,3100,0,11946,0,
+27,2023-07-21,"planted, slow",300,5055,1.0,,yes,slow,290,230,350,652,2005,1957,no
+28,2022-10-29,"planted, slow",1000,4146,1.0,,yes,slow,1042,980,1100,596,1734,1787,no
+29,2023-07-21,empty place,,,,,no,none,,,,,,,
+30,2023-07-21,"planted, slow lines on a wide one",0,16414,2.5,13,yes,slow,0,0,130,2808,3420,8428,yes
+31,2023-07-21,"planted, slow",0,18147,1.0,,yes,slow,0,0,150,2575,7785,7722,no
+32,2023-07-21,the supernova,,,,,yes,slow,0,0,250,615,473,1844,no
+33,2022-10-29,"planted, fast",5000,6030,,,yes,fast,5000,4600,5400,0,5863,0,
+34,2023-07-21,"planted, slow",1000,7225,0.6,,yes,slow,975,920,1060,741,3625,2222,no
+35,2022-10-29,"planted, fast",8000,3107,,,yes,fast,7650,7000,8400,0,2947,0,
+36,2022-10-29,empty place,,,,,no,none,,,,,,,
+37,2022-10-29,"planted, fast",4000,6643,,,yes,fast,3850,3450,4350,0,6651,0,
+38,2022-10-29,"planted, slow",300,3098,1.0,,yes,slow,190,0,350,489,1103,1466,no
+39,2022-10-29,the supernova,,,,,yes,slow,0,0,480,1362,2774,4085,no
+40,2022-10-29,"planted, slow lines on a wide one",0,11984,0.3,13,yes,slow,0,0,100,845,8416,2537,yes
+41,2023-07-21,empty place,,,,,no,none,,,,,,,
+42,2023-07-21,empty place,,,,,no,none,,,,,,,

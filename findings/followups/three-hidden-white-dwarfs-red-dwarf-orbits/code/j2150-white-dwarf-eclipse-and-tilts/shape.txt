@@ -1,0 +1,16 @@
+g points 3712
+  waves up to 2 per orbit: chi2 4092.0; eclipse 3.56+-0.29 % (z 12.1); elsewhere z rms 2.43, max 2.7
+  waves up to 3 per orbit: chi2 4056.1; eclipse 3.41+-0.32 % (z 10.6); elsewhere z rms 2.59, max 4.0
+  waves up to 4 per orbit: chi2 4015.4; eclipse 3.20+-0.35 % (z 9.1); elsewhere z rms 2.65, max 4.2
+  waves up to 5 per orbit: chi2 3962.9; eclipse 2.63+-0.39 % (z 6.8); elsewhere z rms 1.99, max 3.6
+  waves up to 6 per orbit: chi2 3933.1; eclipse 2.22+-0.42 % (z 5.2); elsewhere z rms 1.77, max 3.2
+  waves up to 8 per orbit: chi2 3900.4; eclipse 1.68+-0.51 % (z 3.3); elsewhere z rms 1.44, max 4.3
+  eclipse alone: best chi2 3870.5 (gain 221.5, 3 numbers) shift 4 min, width 30 min; within 68%: shift 4 to 4, width 30 to 30
+V points 1047
+  waves up to 2 per orbit: chi2 1172.8; eclipse 3.15+-0.44 % (z 7.2); elsewhere z rms 2.04, max 3.0
+  waves up to 3 per orbit: chi2 1149.7; eclipse 2.91+-0.48 % (z 6.1); elsewhere z rms 1.90, max 3.6
+  waves up to 4 per orbit: chi2 1119.8; eclipse 2.23+-0.53 % (z 4.2); elsewhere z rms 1.61, max 3.7
+  waves up to 5 per orbit: chi2 1110.5; eclipse 1.91+-0.58 % (z 3.3); elsewhere z rms 1.51, max 3.7
+  waves up to 6 per orbit: chi2 1093.3; eclipse 1.71+-0.65 % (z 2.6); elsewhere z rms 1.01, max 2.3
+  waves up to 8 per orbit: chi2 1090.6; eclipse 1.65+-0.79 % (z 2.1); elsewhere z rms 1.17, max 2.2
+  eclipse alone: best chi2 1110.4 (gain 62.4, 3 numbers) shift -4 min, width 22 min; within 68%: shift -4 to -4, width 22 to 26

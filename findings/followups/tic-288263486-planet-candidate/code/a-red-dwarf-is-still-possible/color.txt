@@ -1,0 +1,8 @@
+TIC 125287507
+  g  visits 69 in dip 5, scatter 0.17%, depth 0.55+-0.08% each (hours, %): [(np.float64(-1.0), np.float64(0.43)), (np.float64(-0.74), np.float64(0.64)), (np.float64(-0.26), np.float64(0.37)), (np.float64(-0.24), np.float64(0.64)), (np.float64(1.03), np.float64(0.52)), (np.float64(1.54), np.float64(-0.1)), (np.float64(1.6), np.float64(0.05))]
+  bp visits 52 in dip 3, scatter 0.45%, depth 0.78+-0.26% each (hours, %):
+  rp visits 47 in dip 3, scatter 0.43%, depth 1.04+-0.25% each (hours, %):
+TIC 288263486
+  g  visits 86 in dip 4, scatter 0.34%, depth 1.57+-0.17% each (hours, %): [(np.float64(-1.38), np.float64(0.64)), (np.float64(-1.26), np.float64(1.3)), (np.float64(-0.68), np.float64(1.84)), (np.float64(-0.47), np.float64(1.48)), (np.float64(0.76), np.float64(1.62)), (np.float64(0.9), np.float64(1.24)), (np.float64(1.39), np.float64(-0.1)), (np.float64(1.47), np.float64(-0.35)), (np.float64(1.69), np.float64(0.03))]
+  bp visits 82 in dip 5, scatter 0.57%, depth 1.35+-0.25% each (hours, %):
+  rp visits 78 in dip 4, scatter 0.53%, depth 1.58+-0.26% each (hours, %):

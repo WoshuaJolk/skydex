@@ -1,7 +1,7 @@
 ---
 id: dso0230-tilted-kuiper-belt-tno-2012-2017
 name: DSO0230
-short_description: Mid-sized Kuiper belt body whose 312-year orbit carries it far above and below the planets (tilt 26°)
+short_description: "Kuiper belt object on a 312-year orbit, 39 to 53 au, tilt 26°"
 claim: 'Candidate hot classical Kuiper belt object DSO0230: a 46.02 au, e 0.146, i 26.11°, H_V about 6.3 (roughly 160-370 km), measured in 11 single archival exposures on 6 nights, 2012-08-26 to 2017-09-13 (5.0 years, three seasons). No match to a known or posted object as of 2026-12-26. Positions submitted to the MPC (2026-12-26T11:36:52.845_0000CSDr), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -95,11 +95,9 @@ reported_to: MPC, submission 2026-12-26T11:36:52.845_0000CSDr by F. Liao; not ye
 ---
 
 ## Plain-language summary
-This is a mid-sized icy body, probably 160 to 370 km across, in the "hot" part of the Kuiper belt. Hot has nothing to do with temperature. It means that the orbits there are tilted and stretched, as if something stirred them up.
+A Kuiper belt object, probably 160 to 370 km across. It belongs to the “hot” population, the part of the belt with tilted orbits. It moves between 39.3 and 52.7 au from the Sun, tilted 26°, in about 312 years. It is 42.6 au away now and will be closest around 2072.
 
-Its path is tipped 26 degrees from the plane of the planets, which carries it roughly 20 au above and below that plane during each 312-year lap. It moves between 39.3 and 52.7 au from the Sun. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). It is 42.6 au away now and will be closest around 2072.
-
-There is a small stroke of luck in how it was recorded. The images of 2012 and 2013 were taken to study a different Kuiper belt object, 2005 UQ513, and this one was in the same wide field by chance.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 The hot part of the Kuiper belt is thought to have been moved outward from nearer the Sun by the giant planets. Well-measured orbits of its members help to test that.
@@ -114,3 +112,4 @@ Eleven CFHT exposures in three seasons fit one orbit (largest miss 0.05 arcsec).
 The orbit is well fixed: a is known to a few thousandths of an au. 2005 UQ513 has a similar orbital plane but was 42 arcmin away on the sky and is a different object. The colour was not measured, and the size is an estimate from brightness alone. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:36:52.845_0000CSDr); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

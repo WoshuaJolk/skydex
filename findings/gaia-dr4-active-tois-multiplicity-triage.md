@@ -71,7 +71,7 @@ known_check:
     - Zenodo
     - SkyDex catalog & PRs
   result: "No prior full-catalog deduplicated Gaia DR4 multiplicity triage of all 5,126 active PC/APC TOI hosts found in arXiv, ADS, Zenodo, or SkyDex."
-reported_to: "Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25640079"
+reported_to: "Zenodo v1 (2026-12-25) https://doi.org/10.5281/zenodo.25640079; Valency Hub 1.0.0 https://hub.valency.io/works/W_qk2b9d5g"
 ---
 
 ## Plain-language summary
@@ -88,3 +88,6 @@ Gaia DR4 flags 30.7% (1,575/5,126) of active TOI hosts: 26.1% (1,204/4,620) of P
 
 ## Discussion
 SB1 fits provide minimum masses unless transits fix `i ~ 90 deg`, luminous companions can dilute astrometric photocenters, and unassociated background stars within TESS pixels require imaging checks. The full 7-page manuscript and all five machine-readable CSV catalogs are archived at [Zenodo (10.5281/zenodo.25640079)](https://doi.org/10.5281/zenodo.25640079).
+
+## Published Paper (Valency Hub)
+The companion paper — *Gaia DR4 Multiplicity Triage of 5,126 Active TESS Objects of Interest: Stratified Period Demographics, Substellar Companion Candidates, and Hierarchical Triple Screening* (Mitra & Cao) — is published at [Valency Hub (`1.0.0`)](https://hub.valency.io/works/W_qk2b9d5g) alongside [Zenodo (10.5281/zenodo.25640079)](https://doi.org/10.5281/zenodo.25640079).

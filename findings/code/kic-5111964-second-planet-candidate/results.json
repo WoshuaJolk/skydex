@@ -1,0 +1,60 @@
+{
+ "points": 51502,
+ "quarters": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  12,
+  13,
+  15,
+  16,
+  17
+ ],
+ "mean_dip_ppm": [
+  716,
+  52
+ ],
+ "scatter_at_600_other_phases_ppm": 49.3,
+ "deepest_at_other_phases_ppm": 182,
+ "strength_sigma": 14.5,
+ "odd": [
+  695,
+  74
+ ],
+ "even": [
+  739,
+  75
+ ],
+ "quarters_1_to_8": [
+  667,
+  77
+ ],
+ "quarters_9_to_17": [
+  760,
+  72
+ ],
+ "half_an_orbit_later": [
+  -12,
+  51
+ ],
+ "known_signal_ppm": [
+  892,
+  41
+ ],
+ "transits_measured": 101,
+ "without_the_five_strongest_ppm": 654,
+ "blind_search": {
+  "periods_tested": 88774,
+  "best_period_days": 10.1043,
+  "strength": 12.1,
+  "next_unrelated_period_days": 1.263,
+  "next_strength": 6.5,
+  "strongest_upside_down": 5.1
+ }
+}

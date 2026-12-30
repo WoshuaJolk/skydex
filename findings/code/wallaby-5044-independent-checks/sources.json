@@ -1,0 +1,42 @@
+{
+  "cat0": {
+    "url": "https://casda.csiro.au/casda_vo_tools/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10000+%2A+FROM+AS102.wallaby_pdr2_hr_catalogue_v01",
+    "sha256": "12e504bdc6408ea88035e25c6f7784a3bab5b92aa52abd67491b636993dae538"
+  },
+  "cat2": {
+    "url": "https://casda.csiro.au/casda_vo_tools/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+10000+%2A+FROM+AS102.wallaby_pdr2_sourcecatalogue_v01",
+    "sha256": "da69401f1e6df30b65a9d1f96bc634fcac2c5717240864a13d120654cb12ff84"
+  },
+  "v6b": {
+    "sha256": "af3056a832dd9f87acd739df01d28eae0169b0420954861b4cbf1762912a34ab",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VIII%2F73%2Fhicat&-c=202.5+-18&-c.bd=16x20&-out.max=30000&-out=%2A%2A&-out.add=_RAJ2000%2C_DEJ2000"
+  },
+  "v0b": {
+    "sha256": "811e497594478a2eead308a4d9e9b0e6c05a8570a2f5372f8faf432cf6c10e89",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F259%2F6dfgs&-c=202.5+-18&-c.bd=16x20&-out.max=30000&-out=%2A%2A&-out.add=_RAJ2000%2C_DEJ2000"
+  },
+  "J132402-243938.csv": {
+    "url": "https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+prefname%2Cra%2Cdec%2Cprefphytype%2Cz%2Czunc%2Cz_bibcode%2Czflag+FROM+NEDTAP.objdir+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C201.0114533%2C-24.6607113%2C0.08%29%29+AND+z%3E0",
+    "sha256": "15ec4a52ff2377821c3bc6b67e50f2416e18878abe146c9f152242fce981a8ad"
+  },
+  "J132018-242610.csv": {
+    "url": "https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+200+prefname%2Cra%2Cdec%2Cprefphytype%2Cz%2Czunc%2Cz_bibcode%2Czflag+FROM+NEDTAP.objdir+WHERE+1%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2Ccircle%28%27ICRS%27%2C200.0786910%2C-24.4363324%2C0.08%29%29+AND+z%3E0",
+    "sha256": "1823ff98c6e1a3626e6462bf0f32da8a8ef6226304fb5c4709c5ea8117b3e83c"
+  },
+  "cubekey": {
+    "url": "https://casda.csiro.au/casda_vo_tools/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+TOP+4000+filename%2Cobs_id%2Cs_ra%2Cs_dec%2Ct_min%2Ct_max%2Ct_exptime%2Caccess_estsize%2Cs_xel1%2Cs_xel2%2Cem_xel%2Cem_min%2Cem_max+FROM+ivoa.obscore+WHERE+filename+LIKE+%27WALLABY%25NGC_5044_TR%25cube.fits%27",
+    "sha256": "0bac6fc53a9c7c35ca912fb24616ccb5d6ff3b22ae6bc7907609b089db534945"
+  },
+  "galex.fits": {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=200.07869096&dec=-24.43633236&layer=galex&pixscale=1.5&size=180",
+    "sha256": "c8f239de1cdd4501c7bec01922efe0af49872908b6c1bef008211f61fc98ea94"
+  },
+  "wise.fits": {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=200.07869096&dec=-24.43633236&layer=unwise-neo7&pixscale=2.75&size=98",
+    "sha256": "ce3b19de9278dc4efc34a72bb9e3f82367af6699a53de233187c39630a810141"
+  },
+  "blue.fits": {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=200.07869096&dec=-24.43633236&layer=ls-dr10&pixscale=0.375&size=720&bands=griz",
+    "sha256": "dc46bfa12ab858bf89c28347907decae3be6d635c6493b07057200298179194b"
+  }
+}

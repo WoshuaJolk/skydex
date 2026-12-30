@@ -1,7 +1,7 @@
 ---
 id: slltnz3
 name: SLLTNZ3
-short_description: "A faint icy world whose long orbit goes out to almost 400 times the Earth-Sun distance, found in old telescope images"
+short_description: "A faint icy world, now 48 times farther from the Sun than Earth, on an orbit that goes out to about 380 times"
 claim: "SLLTNZ3 is an extreme trans-Neptunian object candidate in public DECam images, measured at 7 positions on 6 nights in June 2018, July 2019 and August 2021. One orbit fits them all: barycentric a = 212 ± 15 au, e = 0.80, i = 13.5°, perihelion 41.7 au. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -33,14 +33,14 @@ images:
     label: "2021-08-10 · around 04:54 UTC · 44 exposures of 120 s, DECam VR, stars removed"
     crosshair: [0.666, 0.517]
   - src: findings/assets/slltnz3/field.webp
-    label: "Where it passed · the same patch with its stars. Circles mark the three positions (UTC). The object itself is too faint to see here"
+    label: "The three positions together · SLLTNZ3 is the bright dot in each circle (times in UTC). Joined from the three images before, stars removed"
     crosshair: false
 summary_rows:
   - label: orbit
     value: "a 212 ± 15 au · e 0.80 · i 13.5°"
     dim: "barycentric · one turn takes about 3,000 years"
   - label: distance
-    value: "45 au from the Sun in 2018"
+    value: "about 48 au from the Sun now (45 au in 2018)"
     dim: "closest 41.7 au, farthest about 380 au"
   - label: size
     value: "about 60 to 140 km"
@@ -49,8 +49,8 @@ summary_rows:
     value: "7 positions on 6 nights, 2018 to 2021"
     dim: "3 oppositions · magnitude about 24.9"
   - label: MPC
-    value: "not submitted yet"
-    dim: "28 December 2026"
+    value: "submitted 28 December 2026"
+    dim: "receipt only, no designation yet"
 viewer_data:
   export_pill: "SLLTNZ3 · extreme trans-Neptunian candidate · archival DECam"
   el:
@@ -77,10 +77,12 @@ reproduce:
       label: "The 7 positions, with uncertainties"
     - path: findings/code/slltnz3/orbit.json
       label: "Orbit, uncertainties, state vector, and the fit quality at other orbit sizes"
+    - path: findings/code/slltnz3/probable_2005.json
+      label: "The two probable positions of June 2005, and the orbit if they are real"
   repo: null
-  data_inputs: "Public DECam images from the NOIRLab Astro Data Archive (programmes 2018A-0177, 2019A-0915 and 2021A-0062), Gaia DR3 and Pan-STARRS1"
+  data_inputs: "Public DECam images from the NOIRLab Astro Data Archive (programmes 2018A-0177, 2019A-0915 and 2021A-0062), public CFHT MegaCam images from CADC (programme 05AF14), Gaia DR3 and Pan-STARRS1"
 credit:
-  observed_by: "Observers and investigators of DECam programmes 2018A-0177, 2019A-0915 and 2021A-0062"
+  observed_by: "Observers and investigators of DECam programmes 2018A-0177, 2019A-0915 and 2021A-0062, and of CFHT programme 05AF14"
   measured_by: "Simonluca Landi, with Claude Code (Anthropic)"
   found_by: "Simonluca Landi (@simonlucalandi)"
 data:
@@ -94,12 +96,12 @@ known_check:
     - "Skydex positions, as of 28 December 2026"
     - "Published lists of Cerati, Giorgi and Huang et al."
   result: "No match found. No known object with a semi-major axis above 80 au has an orbital plane within 1.1° of this one."
-reported_to: "Not sent to the Minor Planet Center yet"
+reported_to: "The 7 positions of 2018 to 2021 were sent to the Minor Planet Center on 28 December 2026 (submission 2026-12-28T21:37:42.239_0000CSnV). Receipt only, no designation yet. The two probable positions of 2005 were not sent"
 ---
 
 ## Plain-language summary
 
-SLLTNZ3 is a faint icy body beyond Neptune, seen when it was 45 times farther from the Sun than Earth is. Its orbit is very long: at the far end it is almost 400 times farther than Earth, and one turn takes about 3,000 years. I found it in public images taken for other projects in 2018, 2019 and 2021.
+SLLTNZ3 is a faint icy body beyond Neptune, seen when it was 45 times farther from the Sun than Earth is. Today it is at about 48 times. Its orbit is very long: at the far end it will be about 380 times farther than Earth, and one turn takes about 3,000 years. I found it in public images taken for other projects in 2018, 2019 and 2021.
 
 ## Introduction
 
@@ -118,15 +120,21 @@ Two seasons are not enough to trust such a pair. In the whole comparison, about 
 - **Three more nights:** 14 exposures from 8, 10 and 11 August 2021 were not used for the orbit. At the place given by the orbit their sum has a signal of 4.2. Among 791 control places, 1 percent do as well.
 - **Orbit:** a 212 ± 15 au, e 0.80, i 13.49°, perihelion 41.7 au, chi-square 4.5 for 8 degrees of freedom. The formal error on a is 5 au. I quote a larger one to allow for small errors in the positions, up to 0.3 arcsec. An orbit of 160 au fits much worse (chi-square 183), and so does one of 300 au (138).
 
+- **June 2005, probable:** the orbit passes through CFHT images of 3 and 15 June 2005 (UTC), taken 13 years before the first DECam ones. Its predicted place was uncertain by 28 by 2 arcsec (1 sigma). On both nights there is a faint source 1.5 arcsec from the predicted centre, at 8 and 10 times the noise in the r and i images together. Between the two nights it moves by about 800 arcsec, as the orbit predicts within a few tenths of an arcsec. It also moves inside each night. On both nights the best speed is 1.0 to 1.25 times the predicted one, and a fixed source fits much worse. Among star residues of similar strength, 6 percent (first night) and 3 percent (second night) imitate this motion as well.
+- **Orbit with 2005:** if the 2005 source is SLLTNZ3, the orbit has a 214 ± 1 au (formal error), e 0.805 and perihelion 41.7 au, with chi-square 4.8 for 12 degrees of freedom. The values at the top of this page do not use 2005.
+- **Future of the orbit:** I followed 200 copies of the orbit, spread over its uncertainty, for one billion years with the Sun and the four giant planets. All of them stay bound to the Sun. The size of the orbit typically changes by 1 percent in 100 million years and by 4 percent in one billion, and by 78 percent in the most extreme copy.
+
 ## Discussion
 
 - **Weak points:** there are only 7 positions, and the July 2019 ones are faint. On 6 July 2019 one of four exposures had a bright streak across the object, so I left it out. Without that night the orbit is the same. The August 2021 position is essential: without it, the size of the orbit is almost unknown.
-- **Orbit class not settled:** I do not know whether Neptune still changes this orbit. That needs a long simulation, which I have not done.
+- **2005 is not certain:** I put the chance that the 2005 source is SLLTNZ3 at about 90 to 95 percent. This is my own estimate. On 3 June 2005 a bright star lies close to the predicted path, and what is left after removing it could imitate a source. I also chose some of the criteria after seeing the source. In the z images it is not clear: there is a weak signal on 3 June and none on 15 June.
+- **Neptune still acts, slowly:** in the simulation Neptune changes the orbit a little at a time. It does not explain how the object got there. I left out the pull of the Galaxy, passing stars and any unknown planet.
 - **Possible earlier reports:** the images were taken by teams that were looking for distant objects, so they may have seen it without publishing it. Some published lists do not give positions.
-- **Next test:** a new image. The orbit gives a small area of sky where to look.
+- **Next test:** a new deep image. If 2005 is right, the area of sky to search becomes much smaller.
 
 ## Corrections
 
-None.
+- **2026-12-29:** added the probable images of June 2005, the simulation of the orbit, and the submission to the Minor Planet Center. The orbit at the top and the 7 positions did not change.
+- **2026-12-29, second update:** the fourth image now shows the object in its three positions. Before, it showed the star field, where the object is too faint to see. The distance today was added.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.

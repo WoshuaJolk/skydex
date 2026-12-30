@@ -1,4 +1,4 @@
-"""Counts the numbers of the entry again from the two tables beside it. Python 3, nothing to install, a few seconds.
+"""Counts the numbers of the entry again from the three tables beside it. Python 3, nothing to install, a few seconds.
 
 What it does not do: the ranges (they need 1,000 rounds with drawn lights) and the reading of the spectra.
 Made by us; the text's numbers stand in brackets."""
@@ -95,3 +95,13 @@ print("    type Ia among those with a type:", f"{sum(k == 'type Ia' for k in typ
 print("3. The types we read from Gaia's small spectra")
 w = Counter(r["word_if_reported_without_a_type"] for r in lights if r["word_if_reported_without_a_type"])
 print("    reported without a type:", dict(w), "together", sum(w.values()), "  [263, 120, 19, 400; 802]")
+
+print("4. Known since 22 December 2026, and Brandon Lang's list and types")
+since = table("known-since.csv")
+new = [r for r in since if r["named_after_22_dec_2026"] == "yes"]
+print("    of the 553 named since:", len(new), dict(Counter(r["reported_by"] for r in new)), "  [118: 82, 23, 9, 3, 1]")
+print("    of the 553 in Lang's list of 211:", sum(r["in_langs_list"] == "yes" for r in since), "  [98]")
+typed = [r for r in since if r["group"] == "reported without a type"]
+print("    of the 802 with a type by Lang:", len(typed), "| official now:", sum(r["official_type_since_28_dec_2026"] == "yes" for r in typed), "  [173; 90]")
+both = [r for r in typed if r["our_word"] in ("type Ia", "core collapse")]
+print("    both name a type:", len(both), dict(Counter(r["our_word"] for r in both)), "| agree:", sum((r["our_word"] == "type Ia") == (r["langs_kind"] == "Ia") for r in both), "  [140: 97, 43; 140]")

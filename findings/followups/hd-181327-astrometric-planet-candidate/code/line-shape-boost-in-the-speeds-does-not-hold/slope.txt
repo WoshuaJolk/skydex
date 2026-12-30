@@ -1,0 +1,20 @@
+inside nights: 61 speeds in 23 nights, slope -0.09 +- 0.09
+between nights, no planet: slope -0.28 +- 0.12
+between nights, with the orbit: slope -0.37
+g fixed slope 0 (none)             0.00: odds 0.17  (no 2003 nights 0.14)  night scatter 15.7
+g fixed slope inside-night slope   -0.09: odds 0.48  (no 2003 nights 0.28)  night scatter 15.1
+g fixed slope inside + 1 sigma     -0.00: odds 0.17  (no 2003 nights 0.14)  night scatter 15.7
+g fixed slope inside - 1 sigma     -0.18: odds 0.89  (no 2003 nights 0.43)  night scatter 14.9
+g fixed slope -0.3                 -0.30: odds 1.52  (no 2003 nights 0.60)  night scatter 15.3
+g fixed slope -0.45                -0.45: odds 2.01  (no 2003 nights 0.69)  night scatter 16.9
+g fixed slope -0.6                 -0.60: odds 1.89  (no 2003 nights 0.59)  night scatter 19.4
+inside nights: 61 speeds in 23 nights, slope -0.09 +- 0.09
+between nights, no planet: slope -0.28 +- 0.12
+between nights, with the orbit: slope -0.38
+h fixed slope 0 (none)             0.00: odds 0.05  (no 2003 nights 0.09)  night scatter 15.7
+h fixed slope inside-night slope   -0.09: odds 0.46  (no 2003 nights 0.27)  night scatter 15.1
+h fixed slope inside + 1 sigma     -0.00: odds 0.05  (no 2003 nights 0.09)  night scatter 15.7
+h fixed slope inside - 1 sigma     -0.18: odds 1.02  (no 2003 nights 0.46)  night scatter 14.9
+h fixed slope -0.3                 -0.30: odds 1.83  (no 2003 nights 0.71)  night scatter 15.3
+h fixed slope -0.45                -0.45: odds 2.40  (no 2003 nights 0.88)  night scatter 16.9
+h fixed slope -0.6                 -0.60: odds 2.28  (no 2003 nights 0.82)  night scatter 19.4

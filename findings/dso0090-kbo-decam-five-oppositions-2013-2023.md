@@ -1,7 +1,7 @@
 ---
 id: dso0090-kbo-decam-five-oppositions-2013-2023
 name: DSO0090
-short_description: New Kuiper belt object, roughly 110-240 km, found in archival DECam images of 2013 to 2023
+short_description: "Kuiper belt object on a 274-year orbit, 40 to 44 au, tilt 26°, tracked for almost ten years"
 claim: Candidate new trans-Neptunian object DSO0090 (H_V about 7.2, 43.7 au) measured in 26 single exposures on 17 nights, 2013-05-07 to 2023-01-05 (five oppositions, about 10 years); a 42.158 au, e 0.055, i 26.10 deg (N-body fit, rms 0.10 arcsec over 3,582 days with tracklet S002892). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-19T10:07:04.198_0000CQvl), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-19'
 viewer: solar-orbit
 coords:
@@ -102,7 +102,9 @@ reported_to: MPC, submission 2026-12-19T10:07:04.198_0000CQvl by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the HiTS survey fields (programme 2014A-0608) and later DECam surveys we found one that matches no known object: a hot classical Kuiper belt object, probably 110 to 240 km across depending on its unknown reflectivity.
+A Kuiper belt object, probably 110 to 240 km across. It is one of our best-measured finds, with 26 images over almost ten years. It moves between about 40 and 44 au from the Sun, tilted 26°, in about 274 years.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0090 was found this way and followed to other nights.
@@ -117,3 +119,4 @@ DSO0090: 26 positions on 17 nights, 2013-05-07 to 2023-01-05 (five oppositions, 
 The MPC was asked to link S002892; credit may go to that tracklet's reporter. The 2017 and 2023 oppositions rest on single exposures (S/N 7.6, 7.1 and 5.6). The positions were uploaded to the MPC by F. Liao (2026-12-19T10:07:04.198_0000CQvl). The orbit shown in the viewer is a barycentric two-body fit to the uploaded rows, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

@@ -1,0 +1,52 @@
+130 planets 116 stars; no gaia [] no tic []
+['Stellar Distance (pc)', 'Stellar Distance (pc) err', 'Stellar Eff Temp (K)', 'Stellar Eff Temp (K) err', 'Stellar log(g) (cm/s^2)', 'Stellar log(g) (cm/s^2) err', 'Stellar Radius (R_Sun)', 'Stellar Radius (R_Sun) err', 'CTOI lastmod', 'User', 'Group', 'Tag', 'Paper', 'Notes']
+TIC 294394558.02 P10.900 R3.43 | 6484.01 P18.246 TFOP PC | TESS PC | im 0 sp 0 ts 4 | found in faint-star QLP search
+TOI-1449.01 P21.389 R2.62 | 1449.01 P21.389 TFOP PC | TESS PC | im 5 sp 2 ts 17 | originally released as a single transit at ~1713 TBJD; now have additional transits to constrain period to 21 days
+TOI-1449.01 P21.389 R2.62 | 1449.02 P2.369 TFOP PC | TESS PC | im 5 sp 2 ts 17 | potential multi
+TOI-1449.01 P21.389 R2.62 | 1449.03 P4.867 TFOP PC | TESS PC | im 5 sp 2 ts 17 | potential multi; near 2:1 resonance with TOI 1449.02
+TOI-1449.91 P38.749 R2.42 | 1449.01 P21.389 TFOP PC | TESS PC | im 5 sp 2 ts 17 | originally released as a single transit at ~1713 TBJD; now have additional transits to constrain period to 21 days
+TOI-1449.91 P38.749 R2.42 | 1449.02 P2.369 TFOP PC | TESS PC | im 5 sp 2 ts 17 | potential multi
+TOI-1449.91 P38.749 R2.42 | 1449.03 P4.867 TFOP PC | TESS PC | im 5 sp 2 ts 17 | potential multi; near 2:1 resonance with TOI 1449.02
+TOI-2081.02 P5.110 R1.29 | 2081.01 P10.505 TFOP CP | TESS CP | im 4 sp 5 ts 10 | TOI-2081 b
+TOI-2081.02 P5.110 R1.29 | 2081.02 P5.110 TFOP PC | TESS PC | im 4 sp 5 ts 10 | interior to TOI-2081 b; near 2:1 resonance; low MES
+TOI-2112.01 P14.011 R4.14 | 2112.01 P14.011 TFOP PC | TESS PC | im 5 sp 1 ts 0 | potential multi; bright pulsating host; potential TTVs
+TOI-2112.01 P14.011 R4.14 | 2112.02 P155.824 TFOP PC | TESS PC | im 5 sp 1 ts 0 | released as a single transit but now have additional transit for max period = 155.8237 d; potential multi; no new transits as of s86; variable star; TOI 2112.02
+TOI-2112.01 P14.011 R4.14 | 2112.03 P28.372 TFOP PC | TESS PC | im 5 sp 1 ts 0 | variable star; potential multi; match to CTOI .03 from Hugh Osborn
+TOI-2112.03 P28.371 R3.79 | 2112.01 P14.011 TFOP PC | TESS PC | im 5 sp 1 ts 0 | potential multi; bright pulsating host; potential TTVs
+TOI-2112.03 P28.371 R3.79 | 2112.02 P155.824 TFOP PC | TESS PC | im 5 sp 1 ts 0 | released as a single transit but now have additional transit for max period = 155.8237 d; potential multi; no new transits as of s86; variable star; TOI 2112.02
+TOI-2112.03 P28.371 R3.79 | 2112.03 P28.372 TFOP PC | TESS PC | im 5 sp 1 ts 0 | variable star; potential multi; match to CTOI .03 from Hugh Osborn
+TOI-2278.01 P1.466 R1.04 | 2278.01 P1.466 TFOP PC | TESS PC | im 5 sp 2 ts 5 | Crowded field; V-shaped
+TOI-4172.01 P4.192 R2.47 | 4172.01 P4.192 TFOP PC | TESS PC | im 5 sp 1 ts 5 | found in faint-star QLP search; possible stellar variability
+TOI-5423.02 P3.393 R3.39 | 5423.01 P5.719 TFOP PC | TESS PC | im 2 sp 0 ts 2 | found in faint-star QLP search; low SNR; potential multi
+TOI-5423.02 P3.393 R3.39 | 5423.02 P3.393 TFOP PC | TESS PC | im 2 sp 0 ts 2 | low SNR; potential multi
+TOI-5709.01 P3.381 R1.38 | 5709.01 P3.381 TFOP PC | TESS PC | im 4 sp 6 ts 3 | low SNR; potential L1 planet
+TOI-5715.01 P6.282 R1.28 | 5715.01 P6.282 TFOP PC | TESS PC | im 6 sp 4 ts 0 | low SNR
+TOI-6459.01 P5.149 R3.01 | 6459.01 P5.149 TFOP PC | TESS PC | im 2 sp 0 ts 0 | found in faint-star QLP search; possible centroid offset
+TOI-6529.01 P7.448 R2.37 | 6529.01 P7.448 TFOP PC | TESS PC | im 1 sp 0 ts 0 | found in faint-star QLP search
+TOI-6640.01 P16.936 R3.38 | 6640.01 P16.936 TFOP PC | TESS PC | im 0 sp 0 ts 4 | found in faint-star QLP search
+TOI-6640.91 P47.514 R2.83 | 6640.01 P16.936 TFOP PC | TESS PC | im 0 sp 0 ts 4 | found in faint-star QLP search
+TOI-6710.01 P2.067 R1.41 | 6710.01 P2.067 TFOP PC | TESS PC | im 4 sp 0 ts 7 | low SNR; variable host
+TOI-6826.01 P6.438 R2.17 | 6826.01 P6.438 TFOP PC | TESS PC | im 2 sp 0 ts 3 | found in faint-star QLP search
+TOI-6826.91 P12.688 R2.14 | 6826.01 P6.438 TFOP PC | TESS PC | im 2 sp 0 ts 3 | found in faint-star QLP search
+TOI-6851.01 P12.010 R2.24 | 6851.01 P12.010 TFOP PC | TESS PC | im 0 sp 0 ts 3 | found in faint-star QLP search
+TOI-6851.91 P4.739 R1.42 | 6851.01 P12.010 TFOP PC | TESS PC | im 0 sp 0 ts 3 | found in faint-star QLP search
+TOI-6880.01 P14.917 R2.10 | 6880.01 P14.917 TFOP PC | TESS PC | im 4 sp 5 ts 0 | ramp-like ingress; some transits near start of orbit
+TOI-6898.91 P5.469 R1.49 | 6898.01 P18.108 TFOP PC | TESS PC | im 2 sp 2 ts 5 | potential multi; also a CTOI from Planet Hunters TESS
+TOI-6898.91 P5.469 R1.49 | 6898.02 P43.868 TFOP PC | TESS PC | im 2 sp 2 ts 5 | potential multi; additional candidate in TOI 6898 system identified by Greg Srdoc (TFOP); first transit matches to CTOI 441158994.02 single transit candidate from Planet Hunters TESS
+TOI-6966.01 P2.166 R2.86 | 6966.01 P2.166 TFOP PC | TESS PC | im 3 sp 2 ts 0 | EPIC 210550063.01; low SNR; variable host
+TOI-7047.01 P5.273 R2.89 | 7047.01 P5.273 TFOP PC | TESS PC | im 0 sp 2 ts 1 | L1 candidate; some depth aperture correlation; CTOI from Marco Montalto
+TOI-7070.01 P4.430 R3.40 | 7070.01 P4.456 TFOP PC | TESS PC | im 1 sp 2 ts 0 | ambiguous difference image but fairly isolated star
+TOI-7378.01 P7.081 R1.98 | 7378.01 P7.081 TFOP PC | TESS PC | im 2 sp 2 ts 2 | found in faint-star QLP search; L1 candidate
+TOI-7570.01 P11.811 R3.62 | 7570.01 P11.811 TFOP PC | TESS PC | im 0 sp 0 ts 0 | found in faint-star QLP search
+TOI-761.02 P1.832 R1.19 | 761.01 P10.556 TFOP PC | TESS PC | im 5 sp 10 ts 7 | potential multi
+TOI-761.02 P1.832 R1.19 | 761.02 P1.832 TFOP PC | TESS PC | im 5 sp 10 ts 7 | centroid variation between sectors mostly centered around star; high proper motion star; low SNR; potential multi
+TOI-7698.01 P4.570 R1.74 | 7698.01 P4.570 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.01 P4.570 R1.74 | 7698.02 P14.716 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.01 P4.570 R1.74 | 7698.03 P1.238 TFOP PC | TESS PC | im 2 sp 2 ts 0 | period could be 2x; odd events clearer than even; low SNR; possible multi
+TOI-7698.02 P14.716 R2.12 | 7698.01 P4.570 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.02 P14.716 R2.12 | 7698.02 P14.716 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.02 P14.716 R2.12 | 7698.03 P1.238 TFOP PC | TESS PC | im 2 sp 2 ts 0 | period could be 2x; odd events clearer than even; low SNR; possible multi
+TOI-7698.03 P1.238 R1.29 | 7698.01 P4.570 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.03 P1.238 R1.29 | 7698.02 P14.716 TFOP PC | TESS PC | im 2 sp 2 ts 0 | potential multi
+TOI-7698.03 P1.238 R1.29 | 7698.03 P1.238 TFOP PC | TESS PC | im 2 sp 2 ts 0 | period could be 2x; odd events clearer than even; low SNR; possible multi
+TOI-7710.01 P3.846 R1.24 | 7710.01 P3.846 TFOP PC | TESS PC | im 0 sp 0 ts 0 | variable host

@@ -1,0 +1,7 @@
+measured -0.091; share of the inside-night shape changes that is noise 0.26; corrected slope -0.12
+true shape scatter inside nights 14.4 m/s; speed scatter 6.2
+true 0.00 -> measured 0.00 +- 0.06; share as flat as ours or flatter 0.933
+true -0.20 -> measured -0.15 +- 0.06; share as flat as ours or flatter 0.153
+true -0.30 -> measured -0.22 +- 0.05; share as flat as ours or flatter 0.005
+true -0.40 -> measured -0.30 +- 0.05; share as flat as ours or flatter 0.000
+true -0.45 -> measured -0.33 +- 0.05; share as flat as ours or flatter 0.000

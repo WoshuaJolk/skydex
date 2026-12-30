@@ -1,0 +1,70 @@
+kind,what,star,word,spectrum_number,gaia_dr4_source_id,desi_targetid,ra_deg,dec_deg,desi_spectype,listed_redshift,r_mag,gaia_G,bp_rp,arcsec_from_listed_place,motion_mas_yr,motion_in_errors,parallax_mas,parallax_in_errors,ruwe,other_gaia_sources_G_at_arcsec
+star,"a star, no quasar lines",J1137+0148,star,017,3799290858445023488,39627829930887397,174.342433,1.816347,GALAXY,1.636,18.41,18.20,0.84,0.14,68.2,1255,3.63,38.9,0.99,
+star,"a star, no quasar lines",J0219+0258,star,146,2514084532920584576,39627857789452582,34.753908,2.971642,QSO,1.404,18.44,18.41,0.69,0.01,6.5,119,0.74,6.2,0.98,
+star,"a star, no quasar lines",J0847+7221,star,125,1122189849668170240,39633507139455357,131.763651,72.350788,QSO,0.650,18.03,18.75,1.73,0.02,12.1,208,1.66,14.9,1.05,
+star,"a star, no quasar lines",J2301-0705,star,085,2610599972844275968,39627621696275132,345.433073,-7.097994,GALAXY,1.646,20.08,19.90,1.06,0.02,9.9,67,1.24,3.9,0.99,
+star,"a star, no quasar lines",J1710+1618,star,126,4547565317794407424,39628176703360267,257.641139,16.314547,GALAXY,0.510,20.18,20.02,0.51,0.05,25.8,194,2.20,9.8,1.00,
+star,"a star, no quasar lines",J0207-0141,star,082,2494386992562185088,39627742982965199,31.803016,-1.687848,QSO,1.538,20.55,20.06,0.89,0.02,11.1,48,2.31,4.6,0.99,
+taken back,"judged a star, taken back: leftover moonlight in the spectrum, can't tell",J1920+6158,star,021,2240341699938957824,39633411484160756,290.063424,61.970753,QSO,1.780,19.87,20.50,1.44,0.01,4.4,19,0.44,1.1,1.03,
+star,"a star, no quasar lines",J1012+4435,star,106,808936302560071040,39633157267394646,153.071755,44.591385,QSO,1.546,20.49,20.51,0.35,0.05,26.0,93,2.73,4.6,1.02,
+star,"a star, no quasar lines",J0452-0723,star,091,3186852230255752448,39627605162330463,73.100706,-7.392308,GALAXY,0.683,21.21,20.96,0.79,0.03,10.5,16,0.95,0.4,0.99,
+star,"a star, no quasar lines",J1556-0125,star,029,4409157389637060736,39627752499839164,239.007826,-1.418957,GALAXY,0.708,21.10,21.01,1.36,0.09,53.5,73,1.19,0.6,1.15,
+star,"a star, no quasar lines",J1123-0254,star,103,3790483770307489411,39627715116010727,170.913548,-2.900291,GALAXY,1.645,21.48,21.43,,0.05,24.3,81,2.85,10.4,,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,050,1004660199918771584,39633370858131485,94.903605,58.723171,STAR,1.475,17.98,18.32,1.12,0.01,3.3,105,0.63,6.5,,19.24@0.49
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,105,2781320696612070915,39628161087965799,10.794426,15.852559,QSO,1.620,18.18,19.29,,0.43,10.9,89,0.89,4.6,,18.51@0.00
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,139,4569328432480880256,39628341581448679,261.468778,23.406202,GALAXY,1.027,19.17,19.37,0.88,0.01,6.7,65,-0.16,-0.8,1.20,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,009,1267978631881791616,39628390512197655,225.415602,25.828290,QSO,1.267,18.86,19.47,0.90,0.13,9.8,80,1.47,6.9,,19.36@0.22
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,095,2759145131926047360,39628013377159700,358.506957,9.341580,QSO,1.330,19.65,19.65,1.88,0.01,4.0,11,-0.67,-1.7,1.17,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,066,671810404962399363,39628243577345789,117.071392,19.167517,QSO,3.069,18.57,19.71,,0.38,7.7,52,1.79,6.5,,19.03@0.02
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,122,1539683412691345792,39633174766028975,182.686751,45.458391,QSO,0.542,19.80,19.80,0.95,0.42,11.1,100,0.49,2.0,,20.01@0.01
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,096,131192769649998979,39628457570731640,37.766840,29.046131,QSO,1.267,18.97,19.94,,0.36,3.1,34,-0.65,-2.9,,19.41@0.10
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,070,6335868753569405568,39627679854500077,226.343781,-4.576688,STAR,1.097,19.92,20.11,1.24,0.02,8.0,58,0.16,0.4,0.98,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,130,3649442713663006336,39627740055341727,217.360256,-2.085799,QSO,1.458,19.38,20.21,0.97,0.03,15.0,58,0.48,1.3,,20.41@0.30
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,069,4566415860540870400,39628335898171033,253.006530,23.301460,STAR,1.437,20.04,20.43,1.29,0.01,7.5,56,1.65,3.7,1.16,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,112,2677265841032540160,39627772179513606,332.004281,-0.834134,STAR,1.534,20.25,20.50,0.77,0.01,4.4,13,0.18,0.3,1.03,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,084,4407687784970807808,39627782799493694,245.094370,-0.220057,STAR,2.271,20.19,20.51,1.18,0.01,5.4,18,1.45,1.9,1.22,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,039,682156873801035520,39628394375155895,121.017839,26.050860,STAR,1.879,20.30,20.51,1.04,0.02,7.4,38,-0.39,-0.6,0.98,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,025,2240138328937334272,39633405767323607,292.510383,61.534245,QSO,2.132,19.41,20.51,1.03,0.18,4.9,17,-1.18,-2.3,,20.21@0.15
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,042,4423968635895297664,39627836973124650,234.153743,2.112072,GALAXY,0.504,20.32,20.52,,0.01,5.1,14,0.10,0.1,0.97,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,083,4543243657281247488,39628135943112613,260.517371,14.489168,QSO,1.506,19.92,20.57,0.99,0.03,14.8,48,0.16,0.2,,21.12@0.17
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,104,3896870423761060224,39627896339301563,175.555704,4.524352,STAR,0.921,20.58,20.59,0.96,0.01,6.1,25,-0.08,-0.1,0.98,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,010,4540847202964749568,39628065201986970,256.728695,11.405576,GALAXY,1.343,20.50,20.84,0.95,0.02,6.5,15,-1.61,-1.2,1.30,
+both,star and quasar in one spectrum: a star in front of or beside a quasar,,both,034,871512739112863107,39628383344137650,112.780104,25.419642,STAR,1.064,19.54,21.60,,0.38,12.1,46,0.12,0.3,,19.93@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,097,4549200433325462144,39628165210973205,265.798171,15.829890,GALAXY,0.714,19.81,20.32,0.71,0.08,4.6,30,0.70,1.2,,21.10@0.13
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,149,2685809699215815683,39627753846215806,319.408035,-1.523806,QSO,0.337,18.85,20.41,,0.23,19.8,87,0.08,0.2,,20.45@0.23 19.88@0.02
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,026,1881387235486191107,39628403053167542,336.118884,26.239501,QSO,0.207,19.57,20.65,,0.41,10.7,23,-3.24,-14.3,,21.09@0.35
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,109,1729575912694098435,39627814185473100,315.903113,1.076304,QSO,1.961,19.22,20.99,,0.27,20.7,170,0.92,3.7,,19.41@0.02
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,032,2784185886475192195,39628196005544736,17.810064,17.224608,QSO,2.200,19.31,21.05,,0.21,9.5,53,-3.84,-12.7,,19.51@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,060,2655186788553525379,39627814630068231,342.387716,1.082139,QSO,0.265,18.26,21.20,,0.20,4.0,24,0.66,1.9,,19.87@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,150,4583516259947037955,39628445088484028,271.642006,28.318808,QSO,0.452,19.46,21.32,,0.22,7.9,58,0.32,1.2,,19.99@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,063,2248876731962236675,39633463686463860,294.532430,67.045424,QSO,0.665,18.80,21.39,,0.30,3.6,60,-0.58,-5.2,,18.89@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,043,654600574086272131,39628145346742946,119.601099,14.964567,QSO,2.583,19.07,21.41,,0.48,7.3,25,3.36,10.2,,21.01@0.03
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,115,1304896899450017667,39628444752939165,249.010338,28.287557,QSO,1.423,19.40,21.51,,0.38,3.5,29,0.65,2.6,,19.59@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,046,1472544797454820355,39633030003821266,205.327186,37.504981,QSO,2.091,18.85,21.55,,0.29,23.2,408,-2.13,-14.6,,18.99@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,015,1219757350424866435,39628374288633484,236.894355,24.961684,QSO,1.352,19.93,21.59,,0.28,4.3,25,1.86,1.0,,20.34@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,056,4598450239190114051,39628460871652814,262.374137,29.091424,QSO,1.342,19.45,21.60,,0.30,6.2,68,1.68,9.0,,19.94@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,138,4590586532029619203,39628471550348737,270.998068,29.601846,QSO,1.690,19.46,21.70,,0.40,3.2,22,0.16,0.8,,19.54@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,132,1326105551036417283,39632961808632094,246.356258,34.121355,QSO,1.442,19.79,21.72,,0.37,7.7,49,-0.37,-1.3,,20.13@0.01
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,007,1503988111292836355,39633196031151378,205.780371,46.781184,QSO,0.889,18.73,21.84,,0.29,8.5,166,-1.36,-11.6,,18.85@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,143,1155987905098221187,39627909291316889,229.877747,4.931157,QSO,1.832,18.99,22.06,,0.50,10.6,34,2.90,13.0,,18.91@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,144,2715907142103840387,39627995165495461,340.482237,8.457632,QSO,0.136,17.53,22.08,,0.48,37.0,209,41.00,101.8,,19.15@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,073,4439607539539614339,39627957672613083,247.160673,7.119975,QSO,1.107,18.16,22.46,,0.45,10.0,150,-0.61,-3.6,,18.33@0.00
+second source,"quasar; Gaia lists a second, moving source beside it, can't tell what that is",,quasar,004,1374712108240912899,39633015919346191,234.531613,36.811767,QSO,0.543,18.61,22.47,,0.44,14.2,64,3.37,9.3,,20.18@0.00
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,049,2861725267534431616,39628514562934107,3.597478,31.636345,QSO,0.256,18.08,19.89,1.09,0.00,3.1,11,-1.24,-2.8,1.33,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,142,1508644272455422976,39633256185859077,214.394832,50.465041,QSO,0.226,18.77,20.53,1.36,0.01,4.9,13,0.47,0.7,1.37,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,014,3895878625618816512,39627878287016189,177.758023,3.830526,QSO,1.336,20.47,20.72,1.53,0.01,14.0,13,-1.65,-0.9,1.25,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,035,4569258991448507392,39628336015607466,260.434149,23.166748,QSO,1.752,20.86,20.73,0.46,0.01,4.7,12,-1.65,-1.7,0.89,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,121,869002008606905216,39628394270300065,114.149209,25.878245,QSO,2.016,21.23,20.79,0.82,0.26,119.7,74,76.42,16.1,1.30,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,045,4458286210569833728,39628094503388971,241.268572,12.833408,QSO,1.370,20.95,20.86,-0.19,0.15,63.6,42,15.18,3.5,1.22,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,040,605341521152929024,39628098668334966,135.850877,13.111558,QSO,1.451,20.89,20.89,1.52,0.03,19.2,19,-2.49,-1.1,1.03,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,128,922874985990000896,39633139441598838,121.290203,43.474714,QSO,1.723,21.27,20.93,0.30,0.13,52.5,25,-4.95,-1.4,1.19,
+one source,"quasar, one source in Gaia: the motion is probably not real",,quasar,019,1585286894403575808,39633118524606744,224.928162,42.130380,QSO,0.550,21.05,21.01,0.89,0.05,23.9,46,1.71,1.4,0.97,
+not judged,not among the 60 drawn,,,,4383540207523830528,39627794929420592,248.070815,0.369150,STAR,1.194,20.09,19.49,1.05,0.47,24.4,307,0.38,1.5,,20.25@0.00
+not judged,not among the 60 drawn,,,,4450442264557361408,39627957601309324,242.873842,7.064847,GALAXY,2.851,19.47,19.84,1.18,0.02,12.5,101,-0.29,-1.1,,
+not judged,not among the 60 drawn,,,,4417909051221561984,39627824880944578,233.311822,1.425819,STAR,1.927,20.10,20.27,0.61,0.01,3.1,13,-2.19,-3.5,1.35,
+not judged,not among the 60 drawn,,,,2528110938332135936,39627682215891355,7.386155,-4.246882,GALAXY,0.516,20.34,20.44,,0.01,3.7,10,2.57,2.8,1.02,
+not judged,not among the 60 drawn,,,,3695142406940370048,39627769717461086,185.434626,-0.695616,QSO,2.223,20.03,20.60,0.71,0.01,3.6,13,-2.45,-3.5,,20.87@0.35
+not judged,not among the 60 drawn,,,,1306844615577685760,39628423433293812,254.863292,27.318334,QSO,0.489,20.80,20.88,1.05,0.01,6.5,13,1.29,1.4,1.06,
+not judged,not among the 60 drawn,,,,3895180577470666243,39627926559263163,182.641451,5.706319,QSO,1.069,19.34,21.13,,0.25,9.4,86,-3.47,-12.0,,19.65@0.01
+not judged,not among the 60 drawn,,,,5160379570940141312,39627497452606244,42.537785,-11.898829,QSO,1.159,21.29,21.18,0.05,0.07,40.7,11,-4.16,-1.1,1.25,
+not judged,not among the 60 drawn,,,,5115726513950921091,39627527324440832,57.169184,-10.769152,QSO,4.712,16.95,21.56,,0.43,32.6,274,93.80,505.3,,18.45@0.00

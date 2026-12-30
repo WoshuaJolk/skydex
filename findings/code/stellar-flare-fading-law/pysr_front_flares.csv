@@ -1,0 +1,79 @@
+search,complexity,chi2,equation
+"height against time and width, 186 points, extra operators ['exp']",1,416988.356921,0.16573094455247817
+"height against time and width, 186 points, extra operators ['exp']",3,11677.478835,0.4575140762898743 ^ x
+"height against time and width, 186 points, extra operators ['exp']",5,2542.294126,(x - -0.9486879683696617) ^ -1.309593272099158
+"height against time and width, 186 points, extra operators ['exp']",6,2434.338102,1.188488212939571 / exp(x ^ 0.5964144290077144)
+"height against time and width, 186 points, extra operators ['exp']",7,1245.127817,((x ^ 1.2222328023529316) - -1.0397519023229853) ^ -1.1734687315510506
+"height against time and width, 186 points, extra operators ['exp']",9,393.593173,-0.8116259813061526 / (-0.8686789379781545 - (x ^ (w ^ 0.16711646921099174)))
+"height against time and width, 186 points, extra operators ['exp']",11,327.602931,-1.1131622170094766 / (-1.1857989628745356 - ((x * 1.2815873867967917) ^ (w ^ 0.16200800416006333)))
+"height against time and width, 186 points, extra operators ['exp']",13,299.913810,(-0.8426102115740378 / (-0.8937026322976217 - (x ^ (w ^ 0.1528980342029192)))) ^ (1.005019667176791 ^ w)
+"height against time and width, 186 points, extra operators ['exp']",15,225.315124,-0.8249348763535309 / (-0.860759691964143 - ((x ^ (w ^ 0.11497393858190806)) / (0.9939943604507219 ^ (x * w))))
+"height against time and width, 186 points, extra operators ['exp']",17,224.353234,-0.8254373630896407 / (-0.861691824043363 - ((x ^ ((w - -0.14205867646701253) ^ 0.11366604531916272)) / (0.9940008403205314 ^ (x * w))))
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",1,416988.356921,0.16573094385530393
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",3,11677.478835,0.4575140761173754 ^ x
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",5,3681.422589,0.44817661014315724 ^ (x ^ 0.7214100618610064)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",6,2434.338102,1.1884882130016712 / exp(x ^ 0.5964144288463532)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",7,1721.077393,((0.017555153812540965 * x) ^ 0.20336995616845027) ^ x
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",8,1710.632103,(1.1309396350823815 / exp(x ^ 0.6596403401575406)) - -0.018228342844913564
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",9,1417.574378,(0.007924637277407063 - (x * -0.02108598434311389)) ^ (x * 0.2326624398009637)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",10,1086.280002,(1.1294636070189696 / exp(x ^ 0.6579249834135019)) - (-0.09355916823562765 / w)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",11,894.614484,((x * 0.011022719515669403) ^ (x * 0.1914488276655495)) - (-0.0854757920155016 / w)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",13,851.675080,(((x - -0.1545182722174778) * 0.013838979512354242) ^ (x * 0.20843330616055403)) - (-0.07734643826433221 / w)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",14,678.668605,((0.3817202717713063 ^ x) + (((w * -0.006088424898121421) + 0.46640547769319746) ^ sqrt(x))) * 0.5400213530844507
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",15,529.071766,(((w * (-0.028133629350898904 - (x * -0.04084813580077939))) - x) * -0.025954054391792672) ^ (x * 0.21925165721690085)
+"height against time and width, 186 points, extra operators ['exp', 'log', 'sqrt']",17,312.043369,(((((w * log(x)) * -0.006891721036945499) + 0.5208766791034944) ^ sqrt(x)) + (0.3297881636242044 ^ x)) * 0.5133246664474576
+"height against time and width, 186 points, extra operators []",1,416988.356921,0.16573094420357154
+"height against time and width, 186 points, extra operators []",3,11677.478835,0.45751407604710975 ^ x
+"height against time and width, 186 points, extra operators []",5,2542.294126,(x + 0.9486879689484536) ^ -1.3095932718523766
+"height against time and width, 186 points, extra operators []",7,1276.193621,(x + (0.741901021662937 ^ x)) ^ -1.496623813495522
+"height against time and width, 186 points, extra operators []",9,393.593176,0.8116251174600297 / ((x ^ (w ^ 0.16711332720601527)) + 0.8686765770244671)
+"height against time and width, 186 points, extra operators []",11,239.693969,1.5880636815304585 / ((x ^ (w ^ 0.2466668112256916)) + (x + 1.6460911294695408))
+"height against time and width, 186 points, extra operators []",13,232.357149,(1.5978922834150404 / (((x ^ (w ^ 0.23731623169269292)) + 1.649349828309364) + x)) + -0.0022792461545600327
+"height against time and width, 186 points, extra operators []",15,210.237543,1.6113779289388463 / ((((x - (w * -0.0043324054476060895)) ^ (w ^ 0.24852943361687135)) + x) + 1.6577069472563415)
+"height against time and width, 186 points, extra operators []",17,201.162075,(1.6223215018050052 / ((x + ((x - (w * -0.0044982339372154284)) ^ (w ^ 0.23828083179428414))) + 1.6601954694428718)) - 0.0025256438842113415
+"height against time, 31 points, [] pow 0 seed 1",1,135318.664150,0.16219666012308104
+"height against time, 31 points, [] pow 0 seed 1",3,74964.491876,0.12323560302115716 / t
+"height against time, 31 points, [] pow 0 seed 1",5,2419.164915,-0.6214061392722798 / (-0.5578524057012664 - t)
+"height against time, 31 points, [] pow 0 seed 1",7,405.626549,(-0.8220356058944549 / (-0.7569473559972648 - t)) - 0.04740097332831446
+"height against time, 31 points, [] pow 0 seed 1",9,30.750889,(3.7278759408083353 / (-1.9484023994877147 - t)) / (-1.9484023994877147 - t)
+"height against time, 31 points, [] pow 0 seed 1",11,30.702810,((3.703658734885394 / (-1.9435325256553098 - t)) + -0.003689524590280639) / (-1.9435325256553098 - t)
+"height against time, 31 points, [] pow 0 seed 1",13,30.015461,(3.6914699560273165 / (-1.932921735839973 - t)) / (((-0.0014919086301411106 / t) + -1.9329217961338987) - t)
+"height against time, 31 points, [] pow 0 seed 1",15,24.582907,(3.709757294742391 / (-1.9453370253150877 - t)) / (-1.9453370253150877 - ((0.001640585324839839 / (t - 0.9278917474604971)) + t))
+"height against time, 31 points, ['exp'] pow 1 seed 2",1,135318.664150,0.16219666019687756
+"height against time, 31 points, ['exp'] pow 1 seed 2",3,3002.621441,0.4462377737504999 ^ t
+"height against time, 31 points, ['exp'] pow 1 seed 2",5,651.390057,(t + 0.9557199403841915) ^ -1.3378918281710894
+"height against time, 31 points, ['exp'] pow 1 seed 2",6,279.690755,1.1643040138592156 / exp(t ^ 0.6138099861469826)
+"height against time, 31 points, ['exp'] pow 1 seed 2",7,30.750677,(1.9299206624325134 / (t + 1.9475135321235055)) ^ 1.9993944538468549
+"height against time, 31 points, ['exp'] pow 1 seed 2",9,30.162946,((1.982797647778967 / (t + 2.0198294220073456)) - -0.009205385170889698) ^ 2.0809210679661003
+"height against time, 31 points, ['exp'] pow 1 seed 2",10,29.213148,((exp(t * -0.3559000799848599) + 0.015282861565710926) + t) ^ -1.5660608589063398
+"height against time, 31 points, ['exp'] pow 1 seed 2",11,26.664461,(((2.0020171160471545 / (t + 2.2102166557293748)) + 0.08977391920799946) ^ 2.455450810123118) + -0.007882175639951078
+"height against time, 31 points, ['exp'] pow 1 seed 2",13,26.662154,((((2.0024422536359454 / (t + 2.210259420951414)) - 0.0016922963134010835) + 0.09132299637939473) ^ 2.455319099817311) + -0.007845136418412292
+"height against time, 31 points, ['exp'] pow 1 seed 2",14,25.291777,(t * -0.00015098002450457238) + ((t + (exp(t * -0.34089447235482484) + 0.013998213553516374)) ^ -1.5503372843849135)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",1,135318.664150,0.16219666004683497
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",3,74964.491876,0.12323560299703246 / t
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",4,3002.621441,exp(t * -0.8069033438895064)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",5,2419.164915,0.6214061375723372 / (t + 0.5578524032273594)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",6,30.750889,3.7278759467289833 / square(t + 1.9484024017282568)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",8,30.300499,3.645302341350965 / (square(t + 1.8852252975512374) - -0.16760519372009133)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",10,29.743647,(3.5674057637895427 / (square(t + 1.840962964058393) - -0.25722321269612863)) - -0.0007828167082026728
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",12,29.275550,(3.544564496584889 - (t * -0.014530490206389732)) / (square(t + 1.8378851498071356) - -0.2408533271624097)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",13,29.240652,(4.185844505229567 / ((square(t + 2.1251618113506794) + t) - sqrt(t))) - 0.0007178493376386818
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 3",15,27.761892,2.064078124945426 / ((t + 2.114581814824629) + (t / ((1.5437298385924916 / (t + 1.716186705754227)) - -0.021512004765938623)))
+"height against time, 31 points, [] pow 1 seed 4",1,135318.664150,0.16219666020546938
+"height against time, 31 points, [] pow 1 seed 4",3,3002.621441,0.4462377737498444 ^ t
+"height against time, 31 points, [] pow 1 seed 4",5,1887.728529,(0.5178031657829506 ^ t) * 0.8793230155492826
+"height against time, 31 points, [] pow 1 seed 4",7,103.411419,((t ^ 0.20163519019293005) * 0.43205694046957444) ^ t
+"height against time, 31 points, [] pow 1 seed 4",9,68.952790,(((t + 0.2154215315482007) ^ 0.22085717715978592) * 0.4126539245941264) ^ t
+"height against time, 31 points, [] pow 1 seed 4",11,61.559045,(((t ^ t) + 0.09148219510108024) ^ 0.2131823417835369) * (0.42247349889639907 ^ t)
+"height against time, 31 points, [] pow 1 seed 4",13,41.520252,(0.43648041028212436 ^ t) * ((((t ^ t) * 0.6343159389751246) + 0.3095581800579168) ^ 0.2042213727772329)
+"height against time, 31 points, [] pow 1 seed 4",15,23.183673,((((((t ^ 0.20472466555683927) * 0.4646715973155469) ^ t) ^ -0.21451983020605286) * 0.3757335851313544) ^ t) * 0.9712274432980335
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",1,135318.664150,0.16219666012513767
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",3,74964.491876,0.12323560309857039 / t
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",4,3002.621441,exp(t * -0.8069033440213195)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",5,2419.164915,0.6214061408432029 / (t + 0.557852407683701)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",6,30.750889,square(-1.9307708071893308 / (t + 1.9484023901740828))
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",8,30.703809,square((1.923684851949049 / (t + 1.9428115110868764)) - -0.0010516415015941472)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",9,30.300497,3.6454108470416324 / ((t * (t + 3.770618086101706)) + 3.721777046451323)
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",11,29.668332,(3.5005050329007643 / (((t + 3.591114239029704) * t) + 3.5839466695903477)) - -0.0010866277451418848
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",12,29.666908,(3.5032470491040177 / (((t * 3.594287150120265) + 3.5867360226220857) + square(t))) - -0.0010708252984271878
+"height against time, 31 points, ['exp', 'square', 'sqrt'] pow 0 seed 5",15,29.666809,(3.503290908292429 / ((t * 3.5934981464729003) + ((t * (t - -0.001193236625732799)) + 3.586690826203089))) - -0.0010730683864515122

@@ -1,0 +1,364 @@
+{
+ "satellite": "S/2021 J 8",
+ "status": "Proposed extension of a known orbit",
+ "model": "Jupiter Fitter P6",
+ "epoch_JD_TDB": 2460676.5,
+ "heliocentric_ICRS_au_au_per_day": [
+  1.1190475102819255,
+  4.479654277929501,
+  1.7963052714435659,
+  -0.00847469980981663,
+  0.001398115821581731,
+  0.0010347323526776963
+ ],
+ "formal_covariance_xyz_vxvyvz": [
+  [
+   2.6368052287613987e-11,
+   -1.1595931039473052e-12,
+   -6.146414984277342e-13,
+   1.082013934002323e-13,
+   -9.77648540704515e-14,
+   -1.0451285973848014e-13
+  ],
+  [
+   -1.1595931039473052e-12,
+   4.468895737361869e-12,
+   -1.0181235197890828e-12,
+   -1.4040882828111893e-14,
+   -6.650136221202886e-15,
+   1.5726545537454881e-15
+  ],
+  [
+   -6.146414984277342e-13,
+   -1.0181235197890828e-12,
+   1.6488948586797815e-12,
+   -8.192217196898943e-15,
+   -1.7133327882803642e-15,
+   -5.777205589189413e-15
+  ],
+  [
+   1.082013934002323e-13,
+   -1.4040882828111893e-14,
+   -8.192217196898943e-15,
+   5.521284028220956e-16,
+   -4.3800088877184963e-16,
+   -2.719933865870265e-16
+  ],
+  [
+   -9.77648540704515e-14,
+   -6.650136221202886e-15,
+   -1.7133327882803642e-15,
+   -4.3800088877184963e-16,
+   6.802026852979589e-16,
+   3.350923712081264e-16
+  ],
+  [
+   -1.0451285973848014e-13,
+   1.5726545537454881e-15,
+   -5.777205589189413e-15,
+   -2.719933865870265e-16,
+   3.350923712081264e-16,
+   1.0185132449875509e-15
+  ]
+ ],
+ "radial_rms_as": 0.31216122950513797,
+ "residuals": [
+  {
+   "utc": "2002-01-10T05:18:19.324800Z",
+   "station": "T09",
+   "east_as": 0.09988057870426449,
+   "north_as": 0.12424683930238688,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2002-01-10T05:49:46.905600Z",
+   "station": "T09",
+   "east_as": 0.023637707694948037,
+   "north_as": 0.08494629233329239,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2002-01-11T05:22:34.291200Z",
+   "station": "T09",
+   "east_as": -0.012801242927420067,
+   "north_as": -0.19876317888878428,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2002-01-11T06:25:18.220800Z",
+   "station": "T09",
+   "east_as": 0.2022599026736778,
+   "north_as": 0.003064782265876447,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2004-06-17T07:28:34.896Z",
+   "station": "T09",
+   "east_as": -0.3803213212900265,
+   "north_as": -0.15073594783486022,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2004-06-17T07:36:37.958400Z",
+   "station": "T09",
+   "east_as": 0.031605304566284416,
+   "north_as": -0.25069242752608834,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2004-06-17T07:44:42.748800Z",
+   "station": "T09",
+   "east_as": -0.041855388900402364,
+   "north_as": -0.12741053305879227,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-11T04:40:23.808Z",
+   "station": "304",
+   "east_as": -0.6434530420298472,
+   "north_as": 0.46462770007304727,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-11T05:16:51.456Z",
+   "station": "304",
+   "east_as": -0.6155164670452513,
+   "north_as": 0.5014037527407237,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-11T05:36:42.912Z",
+   "station": "304",
+   "east_as": -0.7220652619796208,
+   "north_as": 0.36746936437072875,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-12T03:34:47.424Z",
+   "station": "304",
+   "east_as": 0.013086380263643803,
+   "north_as": 0.009376576308518939,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-12T03:56:07.872Z",
+   "station": "304",
+   "east_as": -0.008896576948229972,
+   "north_as": -0.18623345985281836,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2010-09-12T04:26:51.648Z",
+   "station": "304",
+   "east_as": 0.18210421842259567,
+   "north_as": 0.18702699184172863,
+   "effective_east_sigma_as": 0.65,
+   "effective_north_sigma_as": 0.65,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2017-02-24T13:29:14.365000Z",
+   "station": "T09",
+   "east_as": 0.013155047452330718,
+   "north_as": -0.05622088292335312,
+   "effective_east_sigma_as": 0.2,
+   "effective_north_sigma_as": 0.20000000000000004,
+   "effective_corr": -0.10660999999999997
+  },
+  {
+   "utc": "2017-02-24T14:56:43.508000Z",
+   "station": "T09",
+   "east_as": -0.038636807551687836,
+   "north_as": -0.04322056805206148,
+   "effective_east_sigma_as": 0.2,
+   "effective_north_sigma_as": 0.2,
+   "effective_corr": -0.16137
+  },
+  {
+   "utc": "2017-03-26T05:25:11.020800Z",
+   "station": "W84",
+   "east_as": 0.004419941571095046,
+   "north_as": 0.03582677191480155,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2017-03-26T07:58:21.734400Z",
+   "station": "W84",
+   "east_as": -0.11503463827275569,
+   "north_as": -0.047690018038419636,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-08-17T04:43:22.569600Z",
+   "station": "W84",
+   "east_as": -0.07336306498833821,
+   "north_as": 0.033869438519975405,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-08-17T04:47:21.984Z",
+   "station": "W84",
+   "east_as": 0.23168167042675422,
+   "north_as": 0.1780893813691387,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-08-18T05:45:05.673600Z",
+   "station": "W84",
+   "east_as": -0.045844509523601584,
+   "north_as": 0.15111698668942675,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-08-18T05:47:04.560Z",
+   "station": "W84",
+   "east_as": -0.2593836459444632,
+   "north_as": 0.169089424511509,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-08-31T03:59:48.796800Z",
+   "station": "W84",
+   "east_as": 0.14702949778077812,
+   "north_as": 0.19690284747429646,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-09-05T11:12:44.352Z",
+   "station": "568",
+   "east_as": 0.08457109368390575,
+   "north_as": -0.02049174027978438,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-09-05T11:27:42.912Z",
+   "station": "568",
+   "east_as": 0.013794163994987192,
+   "north_as": 0.09220611039712209,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-09-06T10:39:35.424Z",
+   "station": "568",
+   "east_as": 0.1596455627715421,
+   "north_as": -0.10850636209945966,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-09-06T10:54:04.608Z",
+   "station": "568",
+   "east_as": 0.2148175062190488,
+   "north_as": -0.08346323000241775,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-09-22T03:22:00.796800Z",
+   "station": "W84",
+   "east_as": -0.08415051221629355,
+   "north_as": 0.05046139203671454,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-02T01:07:05.376Z",
+   "station": "304",
+   "east_as": -0.3608772860990392,
+   "north_as": -0.054096507805927035,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-02T01:50:50.208Z",
+   "station": "304",
+   "east_as": -0.12078760096946578,
+   "north_as": 0.09617018315606737,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-06T00:35:28.896Z",
+   "station": "304",
+   "east_as": 0.09770296558692108,
+   "north_as": 0.11467056590592115,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-11T00:41:03.264Z",
+   "station": "304",
+   "east_as": 0.1392412533853227,
+   "north_as": 0.10711199372270694,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-11T01:40:44.544Z",
+   "station": "304",
+   "east_as": 0.10359940704936832,
+   "north_as": 0.3990964989148936,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  },
+  {
+   "utc": "2021-10-12T00:58:49.440Z",
+   "station": "304",
+   "east_as": 0.0822249826877038,
+   "north_as": -0.1809238763403552,
+   "effective_east_sigma_as": 0.35,
+   "effective_north_sigma_as": 0.35,
+   "effective_corr": 0.0
+  }
+ ]
+}

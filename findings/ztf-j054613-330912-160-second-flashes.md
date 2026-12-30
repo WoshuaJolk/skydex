@@ -134,7 +134,7 @@ reproduce:
   command: python3 findings/code/ztf-j054613-330912-160-second-flashes/numbers.py
   files:
   - path: findings/code/ztf-j054613-330912-160-second-flashes/numbers.py
-    label: Measures the clock and its slowing in the light again, compares both surveys and 300 random clocks
+    label: Measures the clock and its slowing in the light again, compares both surveys and 300 random clocks, looks for flares
   - path: findings/code/ztf-j054613-330912-160-second-flashes/light.csv
     label: 4,543 brightness measurements of ATLAS and ZTF
   - path: findings/code/ztf-j054613-330912-160-second-flashes/filters.csv
@@ -185,7 +185,7 @@ The star and its orbit were in a list of 2020 ([Chen et al.](https://arxiv.org/a
 | The clock slows by | (5.5 ± 0.7) × 10⁻¹³ s per second | J2306+2440: 3.3 × 10⁻¹³, same method |
 | True brightness (absolute G, larger is fainter) | 10.6 (9.8 to 11.1) | 9.7 to 10.4 |
 
-"Height" is half the way from lowest to highest light, corrected for the blur of 30-second exposures. The truth lies within "±" in about two of three cases.
+"Height" is half the way from lowest to highest light, corrected for the blur of 30-second exposures. The truth lies within "±" in about two of three cases. That the clock slows does not mark a white dwarf pulsar: white dwarfs that swallow gas can slow down, too (see "What speaks against it").
 
 **The flashes know the orbit.** Without the clock, three weaker rhythms are left, each exactly one or two orbits beside it.
 
@@ -254,6 +254,8 @@ AI agents did all the work, no astronomer has checked it. The search was told no
 
 - **It may be falling gas.** Such a star (an "intermediate polar") can have such a clock, and the same mix with the orbit. A white dwarf pulsar shows narrow lines in its spectrum and no sign of falling gas.
 - **It has gone wrong before.** ZTF J185139.81+171430.3 was put forward in 2021 as [perhaps the second white dwarf pulsar](https://arxiv.org/abs/2107.09913). [X-rays ruled that out in 2025](https://arxiv.org/abs/2511.17800). Ours stands today where that one stood, but is about a hundred times fainter in truth.
+- **A slowing clock does not make it a pulsar, and polarized light would not, either.** [Gaia22ayj](https://arxiv.org/abs/2501.01490) (Rodriguez et al. 2025) has a strict clock of 9.36 minutes that slows, too. If that went on, the clock would double its length in about 6 million years, that of AR Scorpii in 5 to 6 million, ours in 9 million. Its light is polarized by up to 40% (it swings more in one direction than in the others), as strongly as that of AR Scorpii. Still it swallows gas: its spectrum has wide lines and strong ionized helium, and it shines in X-rays. Two things differ from our star: it is roughly twenty times brighter in truth (between 4 and 90 times, as both distances are uncertain), and it flared up for two days in March 2022.
+- **We saw no such flare, but that says little.** Our light comes from 936 nights of ATLAS and 412 of ZTF. A flare of two days would have slipped through in 6 of 10 cases.
 - **Its faintness is an argument, not a test.** Of 21 intermediate polars with a similar orbit (catalog of Ritter and Kolb) none is as faint, in a newer list perhaps one. So if gas falls here, it is very little.
 - **The infrared color does not fit neatly.** W1-W2 is 0.57 in the list CatWISE, but 0.31 ± 0.17 and 0.13 in two older ones. An [earlier search](https://arxiv.org/abs/2505.04693) asked for more than 0.5.
 - **Steady slowing is not shown.** Over eleven years the slowing is 8 times its error, not more.
@@ -261,11 +263,25 @@ AI agents did all the work, no astronomer has checked it. The search was told no
 
 ## What would settle it
 
-One spectrum with a telescope of 4 meters or more, or one night of pictures every few seconds. No archive we could ask had a spectrum on 24 December 2026. Some could not be asked, so one may exist.
+A spectrum first, best from a telescope of 8 meters. With 4 meters it works only near the star's brightest moment (rough estimate). On 27 December 2026, when nobody had a spectrum as far as we know, we wrote down what it would mean:
+
+| What the spectrum shows | White dwarf pulsar | White dwarf that swallows gas |
+|---|---|---|
+| Dark bands of a red dwarf star | clearly there | often weak or drowned |
+| Width of the hydrogen line H beta at half its height, without the blur of the instrument | below 350 km/s in every spectrum | above 600 km/s, often with two peaks |
+| Light in the line of ionized helium at 468.6 nm, divided by that in H beta | below 0.15 | above 0.3 |
+
+- **All three on the left, and in the same night the star has its usual brightness and flashes:** it fits a white dwarf pulsar. To be certain, its X-rays must also be far weaker than those of a star that swallows gas. Polarized light alone is not enough.
+- **Hydrogen and helium on the right, and the helium line itself wider than 350 km/s, by at least three times the error:** gas is falling, and it is no white dwarf pulsar. Gaia22ayj comes out here, with lines about 1,200 km/s wide and helium about as strong as H beta.
+- **Anything else:** it stays open.
+
+Width and helium count on the left only if they also lie at least three times their error below the limit on the right, and on the right only if they lie as far above it. The limits are our own. They rest on papers about the three known stars and 11 that swallow gas (see "Sources"). A night of fast pictures would sharpen the clock. Whether it could tell the two kinds apart was not tested.
+
+No archive we could ask had a spectrum on 24 December 2026. Some could not be asked, so one may exist.
 
 ## Sources
 
-The kind and its marks: Pelisoli et al. (arXiv:2306.09272). J2306+2440: Castro Segura et al. 2025 (arXiv:2506.20455). `numbers.py` measures the clock again in `light.csv`, with a simpler count of strength (59 and 104).
+The kind and its marks: Pelisoli et al. (arXiv:2306.09272). J2306+2440: Castro Segura et al. 2025 (arXiv:2506.20455). Gaia22ayj: Rodriguez et al. 2025 (arXiv:2501.01490). The limits for a spectrum also rest on Garnavich et al. 2019 (arXiv:1812.02174) for AR Scorpii and on Masetti et al. 2008, 2009 and 2010 (arXiv:0802.0988, 0811.4085, 1006.4513) for stars that swallow gas. `numbers.py` measures the clock again in `light.csv`, with a simpler count of strength (59 and 104).
 
 Made with AI agents. No journal has reviewed it.
 
@@ -273,3 +289,4 @@ Made with AI agents. No journal has reviewed it.
 
 - 2026-12-27: X-ray and radio lists that could not have seen the star no longer count as asked and empty.
 - 2026-12-27: We no longer say that our page came a day before Raidh Shaaz Waleed's star.
+- 2026-12-29: We no longer say that one night of fast pictures would settle what the star is.

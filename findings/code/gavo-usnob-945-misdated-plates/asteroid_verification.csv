@@ -1,0 +1,18 @@
+pipeline,plate,usnocode,region,yr_mod_4,asteroid,vmag,trail_arcsec,usnob_err_hr,snr_bycd_plus_E,snr_bycd_plus_halfE,snr_bycd,snr_recorded_usnob,max_neighbor_1d_snr,max_15x_scrambled_snr,dlnL_vs_neighbors,best_dt_min,role
+matched_filter_full_suite,AN17070,an,IS650,0,2377 Shcheglov (1978 QT1),16.24,49.0,34.2,101.1,,7.54,-0.15,1.92,3.22,5108.5,-3.0,on_plate_proof
+matched_filter_full_suite,AN15819,an,IS823,1,1729 Beryl (1963 SL),15.63,41.1,16.25,196.59,,6.43,-1.87,6.36,3.59,19303.0,3.0,on_plate_proof
+matched_filter_full_suite,AN16244,an,IS599,2,29 Amphitrite (A854 EB),9.31,54.4,22.85,2157.27,,180.46,-5.78,1.63,873.12,2326895.2,-3.0,on_plate_proof
+matched_filter_full_suite,AN16244,an,IS599,2,2901 Bagehot (1973 DP),15.84,48.4,22.85,127.4,,2.75,-1.87,-0.38,5.62,8115.4,-3.0,on_plate_proof
+matched_filter_full_suite,AN18564,an,IS672,3,2622 Bolzano (1981 CM),15.57,50.7,28.07,213.41,,8.11,1.29,3.38,113.69,22765.2,-3.0,on_plate_proof
+matched_filter_full_suite,AN19280,xn,XI688,1,871 Amneris (A917 JD),16.25,50.4,16.7,-0.46,,-1.72,-4.94,5.57,4.28,-15.5,72.0,wrong_year_null_control
+matched_filter_full_suite,AN19280,xn,XI688,1,4598 Coradini (1985 PG1),16.22,45.7,16.7,-0.15,,-1.0,4.41,4.14,18.56,-8.6,-57.0,wrong_year_null_control
+matched_filter_full_suite,PN07959,sn,XI715,0,1914 Hartbeespoortdam (1930 SB1),16.46,30.4,34.83,122.15,,5.49,0.01,3.53,15.5,7453.7,3.0,on_plate_proof
+matched_filter_full_suite,AN14861,an,IS651,0,1635 Bohrmann (A924 EV),15.51,28.6,34.72,300.92,,23.46,-2.24,2.92,9.18,45273.6,-3.0,on_plate_proof
+matched_filter_full_suite,AN13299,an,IS893,1,2697 Albina (1969 TC3),15.31,41.7,16.41,280.08,,6.52,-2.0,2.54,18.24,39218.8,-3.0,on_plate_proof
+matched_filter_full_suite,AN16299,an,IS669,2,969 Leocadia (A921 VC),15.76,17.9,22.33,178.59,,21.04,1.17,0.24,6.47,15947.6,-3.0,on_plate_proof
+matched_filter_full_suite,AN16713,an,IS598,3,2159 Kukkamaki (1941 UX),15.29,53.5,28.19,265.05,,11.27,-0.71,-0.58,50.45,35124.5,-3.0,on_plate_proof
+independent_boxcar_reaudit,AN17070,an,IS650,0,(2377) Shcheglov,16.24,49.0,34.25,93.95,54.34,6.55,-0.27,0.49,3.86,,0.0,independent_half_exposure_discrimination
+independent_boxcar_reaudit,AN15819,an,IS823,1,(1729) Beryl,15.63,41.1,16.25,183.77,92.85,5.75,-1.95,6.27,6.22,,0.0,independent_half_exposure_discrimination
+independent_boxcar_reaudit,AN16244,an,IS599,2,(29) Amphitrite,9.31,54.4,22.9,1780.45,976.11,151.59,-5.08,1.91,144.57,,-3.0,independent_half_exposure_discrimination
+independent_boxcar_reaudit,AN16244,an,IS599,2,(2901) Bagehot,15.84,48.4,22.9,118.92,69.12,1.42,-2.17,-2.12,6.87,,-3.0,independent_half_exposure_discrimination
+independent_boxcar_reaudit,PN07959,sn,XI715,0,(1914) Hartbeespoortdam,16.46,30.4,34.83,116.02,60.12,4.18,0.16,0.97,2.36,,3.0,independent_half_exposure_discrimination

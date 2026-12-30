@@ -1,0 +1,12 @@
+n 33 line slope -6.91 m/s/yr
+step 0 chi2 before 235 [(np.float64(35.57), 145), (np.float64(2.27), 147), (np.float64(3.48), 157), (np.float64(2.85), 158), (np.float64(1.54), 162), (np.float64(2.06), 165)]
+   take P 35.573 K 9.2 scatter left 8.1
+step 1 chi2 before 145 [(np.float64(4.04), 99), (np.float64(1.33), 101), (np.float64(1.25), 103), (np.float64(1.15), 103), (np.float64(1.23), 104), (np.float64(7.62), 106)]
+   take P 4.039 K 7.0 scatter left 6.6
+step 2 chi2 before 99 [(np.float64(1.19), 60), (np.float64(1.94), 63), (np.float64(4.16), 65), (np.float64(1.04), 66), (np.float64(23.84), 66), (np.float64(5.36), 66)]
+   take P 1.192 K 6.3 scatter left 5.0
+step 3 chi2 before 60 [(np.float64(1.59), 36), (np.float64(1.78), 37), (np.float64(1.48), 38), (np.float64(3.35), 38), (np.float64(9.14), 38), (np.float64(24.13), 39)]
+   take P 1.589 K 4.7 scatter left 3.9
+bis corr with speed -0.28
+fwhm corr with speed 0.08
+contrast corr with speed -0.25

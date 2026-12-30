@@ -1,0 +1,45 @@
+all: catalogue 44 points, late by 24 +- 13 s, chi2 22.8 | images 39 points, late by -10 +- 10 s, chi2 27.8
+g common 6 only in catalogue 0 only in images 2 | difference images-catalogue scatter 0.011
+   day -1102.0273 phase 0.58 model 0.980 catalogue 0.983 image 1.001
+   day -1102.0129 phase 0.59 model 0.984 catalogue 0.995 image 0.999
+   day -697.1637 phase 0.08 model 0.978 catalogue 1.007 image 1.001
+   day -697.1564 phase 0.59 model 0.984 catalogue 1.018 image 1.015
+   day -336.0333 phase 0.53 model 0.961 catalogue 0.986 image 0.995
+   day -336.0261 phase 0.03 model 0.961 catalogue 1.005 image 0.988
+r common 6 only in catalogue 2 only in images 0 | difference images-catalogue scatter 0.016
+   day -775.9425 phase 0.04 model 0.963 catalogue 0.993 image 0.982
+   day -708.1340 phase 0.72 model 1.037 catalogue 1.054 image 1.052
+   day -708.1270 phase 0.21 model 1.038 catalogue 1.040 image 1.079
+   day -325.1526 phase 0.60 model 0.987 catalogue 1.007 image 1.008
+   day -325.1457 phase 0.09 model 0.981 catalogue 0.993 image 0.992
+   day -322.1419 phase 0.02 model 0.959 catalogue 0.964 image 0.957
+i common 16 only in catalogue 0 only in images 2 | difference images-catalogue scatter 0.012
+   day -1452.0071 phase 0.17 model 1.021 catalogue 1.005 image 1.004
+   day -1118.9729 phase 0.62 model 0.999 catalogue 0.982 image 0.989
+   day -1118.9577 phase 0.69 model 1.029 catalogue 0.995 image 0.988
+   day -325.1385 phase 0.59 model 0.983 catalogue 0.980 image 0.983
+   day -325.1311 phase 0.11 model 0.993 catalogue 0.984 image 0.996
+   day -271.2504 phase 0.74 model 1.040 catalogue 1.027 image 1.006
+   day -271.2429 phase 0.27 model 1.043 catalogue 1.040 image 1.015
+   day -271.2352 phase 0.81 model 1.029 catalogue 1.015 image 1.005
+   day -271.2278 phase 0.33 model 1.023 catalogue 1.033 image 1.023
+   day 21.8361 phase 0.99 model 0.958 catalogue 0.967 image 0.935
+   day 21.8505 phase 1.00 model 0.958 catalogue 0.928 image 0.919
+   day 21.8652 phase 0.03 model 0.961 catalogue 0.942 image 0.938
+   day 21.8796 phase 0.04 model 0.963 catalogue 0.949 image 0.960
+   day 32.8761 phase 0.25 model 1.043 catalogue 1.059 image 1.040
+   day 32.8909 phase 0.28 model 1.040 catalogue 1.040 image 1.029
+   day 32.9056 phase 0.32 model 1.029 catalogue 1.037 image 1.039
+z common 6 only in catalogue 0 only in images 1 | difference images-catalogue scatter 0.009
+   day -1042.2087 phase 0.19 model 1.030 catalogue 1.032 image 1.051
+   day -1042.2010 phase 0.73 model 1.038 catalogue 1.024 image 1.020
+   day -325.1170 phase 0.10 model 0.987 catalogue 0.984 image 0.980
+   day -20.8474 phase 0.65 model 1.012 catalogue 1.016 image 1.026
+   day -16.8475 phase 0.53 model 0.962 catalogue 0.953 image 0.947
+   day -16.8402 phase 0.05 model 0.965 catalogue 0.973 image 0.970
+same exposures: catalogue 34 points, late by 22 +- 14 s, chi2 17.3 | images 34 points, late by -1 +- 13 s, chi2 21.9
+catalogue without y 36 points, late by 21 +- 14 s, chi2 18.3 ; y alone 8 points, late by 141 +- 42 s, chi2 2.4
+   g catalogue 6 points, late by 48 +- 120 s, chi2 3.6 images 6 points, late by 28 +- 111 s, chi2 0.6
+   r catalogue 6 points, late by -34 +- 52 s, chi2 2.2 images 6 points, late by -8 +- 30 s, chi2 4.0
+   i catalogue 16 points, late by 24 +- 15 s, chi2 9.3 images 16 points, late by 1 +- 16 s, chi2 14.0
+   z catalogue 6 points, late by -32 +- 55 s, chi2 0.4 images 6 points, late by -31 +- 43 s, chi2 2.5

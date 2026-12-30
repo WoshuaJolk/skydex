@@ -1,0 +1,22 @@
+[
+  {
+    "name": "all.zip",
+    "url": "https://sbnarchive.psi.edu/pds4/non_mission/smallbodiesoccultations_V4_0.zip",
+    "sha256": "751e562971b7f4ba5dd90880c305eef5737c7c173bfad7d66d56d0c50bbfc169"
+  },
+  {
+    "name": "history3.zip",
+    "url": "https://sbnarchive.psi.edu/pds4/non_mission/smallbodiesoccultations_V3_0.zip",
+    "sha256": "fec848b53bb6b3ec496db7445e3957bf45b4f5f063d7896849aebc24854aa48b"
+  },
+  {
+    "name": "history2.zip",
+    "url": "https://sbnarchive.psi.edu/pds4/non_mission/smallbodiesoccultations_V2_0.zip",
+    "sha256": "ed84b9db348064f0dc5b0a057f98d589284159b7ab96068ee74c9e6d45085449"
+  },
+  {
+    "name": "states.json",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_1_states_provinces.geojson",
+    "sha256": "69a0e06e640b2d505858ae1cb63034e4677f3000b35a98e16312932b98c426b9"
+  }
+]

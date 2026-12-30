@@ -1,0 +1,19 @@
+# TIC 1043031031
+
+Use Python 3 with numpy, pandas, scipy and astropy. Run python verify.py in this directory. Add --plot with matplotlib and Pillow to regenerate the figure. All five period searches use the included data without network access.
+
+## Photometry
+
+The three Gaia source IDs are stored as decimal strings. For each source select source_id, transit_id, g_obs_time, g_mag, g_flux and g_flux_error from gaiadr4.epoch_photometry in the [Gaia archive](https://gea.esac.esa.int/archive/). I used local copies of the epoch tables. For the time column use astropy.time.Time(g_obs_time + 2455197.5, format='jd', scale='tcb').tdb.jd - 2457000. I calculated magnitude errors from the flux errors. The nearest time in each comparison series must be within 10 seconds of the target. No transit is reused. Power is the standard normalized floating-mean Lomb–Scargle statistic, not a probability.
+
+The four sector tables are derived from NASA TESS full-frame images at [MAST](https://mast.stsci.edu/). Fetch each cutout at https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=215.976751&dec=-51.002507&x=7&y=7&units=px&sector=65 and replace 65 with 11, 101 or 102 for the other runs. Unzip and run python extract.py INPUT.fits OUTPUT.csv. Columns are TIME (BJD TDB minus 2457000) and three differential flux estimates in electrons per second. psf is a normalized spatial average with Gaussian weights, center uses the nearest pixel and raw uses the same weights before removing the four shared pixel trends. The flux scale is aperture-dependent. No correction was made for dilution or the longer 1800 s exposures in Sector 11. These are not intrinsic TESS amplitudes. The aperture and shared trends do not use the Gaia frequency.
+
+The period search covers 0.05–100 cycles/day in Gaia, and 3–150 cycles/day in TESS with an upper limit at half the median sampling frequency. The starting grid has ten samples per resolution element. I refine the best peak after checking the leading grid values by direct evaluation. Sampling and search windows differ. The reference maximum is the fitted peak closest to BJD TDB 2460000. A phase residual is wrapped to half a cycle. Treat the double-period F tests as exploratory comparisons of nested Fourier fits. The quoted period digits specify a folding ephemeris.
+
+## Colours
+
+centroids.csv contains 10 selected SkyMapper DR4 exposures of object 323390192. Query dr4.photometry by object_id and join dr4.images by image_id at https://api.skymapper.nci.org.au/public/tap/sync. I required flags and imaflags zero, e_mag_psf below 0.15 mag and at least three usable local reference stars. I subtracted the median reference-star displacement from catalogue positions in tangent-plane coordinates (dx, dy) and projected on the Gaia DR3 target-to-neighbour direction after propagating both proper motions to the exposure date. proj is positive toward TIC 332791999 in arcseconds. This measures a colour dependence, not a change with pulsation phase. Seeing, atmospheric refraction and blending can affect it.
+
+blue.csv summarizes the Gaia DR3 mean XP continuous spectrum for 5898939673264802304, calibrated with GaiaXPy at 340–1020 nm in 5 nm steps. Wavelength bins have edges 345, 365, 390, 425, 465, 510, 555, 605, 655, 700, 750, 810, 875, 925 nm. Fluxes and propagated errors are in units of 10^-18 W m^-2 nm^-1. Suffixes 0 and 1 denote full and truncated coefficients respectively. The errors use within-bin covariance and do not cover blending or calibration systematics. The blue end is particularly uncertain.
+
+This work uses ESA Gaia data processed by DPAC, NASA TESS data from MAST, the TESS Input Catalog and SkyMapper Southern Survey DR4. SkyMapper is operated by the Australian National University. Catalogue designations link the field to 2MASS. The nearby 2MASS J14235458-5100086 belongs to TIC 332791999 in the TIC crossmatch.

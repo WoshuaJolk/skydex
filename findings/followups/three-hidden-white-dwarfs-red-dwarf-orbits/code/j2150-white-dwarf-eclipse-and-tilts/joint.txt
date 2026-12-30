@@ -1,0 +1,15 @@
+half-orbit geometry: longest eclipse 30.8 min; timing error at BTJD 1300/2500: 2 / 6 min
+gain in chi2 312 for 7 bands; shift 5.0+-0.6 min at BTJD 3000, period change 0.35+-0.09 e-6 d, length 32.8+-1.1 min
+eclipse times: BJD 2460000.0675+-0.0004 + n x 0.3133423+-0.0000001 d; velocity-only prediction error there 8.2 min
+  ASAS-SN g   3712 points, depth 4.41 +- 0.29 %
+  ASAS-SN V   1047 points, depth 3.42 +- 0.44 %
+  ZTF g        205 points, depth 3.76 +- 1.23 %
+  ZTF r        267 points, depth 1.60 +- 0.60 %
+  Gaia G        45 points, depth 1.34 +- 0.79 %
+  Gaia BP       41 points, depth 3.45 +- 1.21 %
+  Gaia RP       40 points, depth -0.09 +- 0.63 %
+  same search at 60 other phases: largest gain 19, median 7; without ASAS-SN at the true phase 27
+  white dwarf 0.60: 5260 K (5180-5350), chi2 2.3 for 7 bands; expected depths {'ASAS-SN g': np.float64(4.36), 'ASAS-SN V': np.float64(3.2), 'ZTF g': np.float64(4.16), 'ZTF r': np.float64(1.98), 'Gaia BP': np.float64(3.28), 'Gaia G': np.float64(1.26), 'Gaia RP': np.float64(0.73)}; NUV mag then 23.99 (seen 19.93), age 4.7 Gyr
+  white dwarf 0.65: 5370 K (5290-5460), chi2 2.2 for 7 bands; expected depths {'ASAS-SN g': np.float64(4.39), 'ASAS-SN V': np.float64(3.15), 'ZTF g': np.float64(4.16), 'ZTF r': np.float64(1.92), 'Gaia BP': np.float64(3.25), 'Gaia G': np.float64(1.22), 'Gaia RP': np.float64(0.7)}; NUV mag then 23.80 (seen 19.93), age 5.1 Gyr
+  white dwarf 0.70: 5490 K (5400-5580), chi2 2.2 for 7 bands; expected depths {'ASAS-SN g': np.float64(4.46), 'ASAS-SN V': np.float64(3.12), 'ZTF g': np.float64(4.19), 'ZTF r': np.float64(1.88), 'Gaia BP': np.float64(3.24), 'Gaia G': np.float64(1.2), 'Gaia RP': np.float64(0.67)}; NUV mag then 23.59 (seen 19.93), age 5.2 Gyr
+  tilt [85.4, 87.0, 88.4, 89.5, 89.9] companion [0.573, 0.6, 0.628, 0.656, 0.684]

@@ -1,0 +1,129 @@
+name,gaia_dr4_source_id,score_here,who,date,where,what,period_d,mass_mjup,upper_limit_mjup,ln_likelihood_gain_from_gaia
+11 Com b,3946945413106333696,-0.984,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,325.0509,,,
+11 Com b,3946945413106333696,-0.984,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,323.210754,,,
+18 Del b,1756741374681702784,3.794,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,986.8895,,,
+18 Del b,1756741374681702784,3.794,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,982.869385,,,
+18 Del b,1756741374681702784,3.794,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: upper limit only, second run: upper limit only",,,,
+4 UMa b,1092230803512999424,0.839,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,270.272278,,,
+4 UMa b,1092230803512999424,0.839,"phillippro (GitHub), study of tau Ceti",2026-12-26,"github.com/phillippro/Gaia-DR4, tau-ceti rv_hosts.tsv",published orbit fitted as a check in a study of another star; does not clearly predict the positions better,270.27,,,
+6 Lyn b,1004358968092652544,-3.491,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,887.9333,,,
+6 Lyn b,1004358968092652544,-3.491,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,919.904053,,,
+6 Lyn b,1004358968092652544,-3.491,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",930.6,,,-1.71
+81 Cet b,2495420602212048640,-0.709,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,974.8043,,,
+81 Cet b,2495420602212048640,-0.709,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1005.591064,,,
+81 Cet b,2495420602212048640,-0.709,"MV2, Munim Inc.",2026-12-08,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; second run: upper limit only",,,,
+91 Aqr b,2630155547353593216,0.054,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,181.398636,,,
+91 Aqr b,2630155547353593216,0.054,"phillippro (GitHub), study of tau Ceti",2026-12-26,"github.com/phillippro/Gaia-DR4, tau-ceti rv_hosts.tsv",published orbit fitted as a check in a study of another star; does not clearly predict the positions better,181.4,,,
+HD 10442 b,2560311854337920000,-0.704,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1032.711426,,,
+HD 10442 b,2560311854337920000,-0.704,"Liu, Hu and Zhu",2026-12-23,"arXiv:2612.39291, Figure 8","published orbit kept, its tilt fitted to the Gaia positions; tilt open over a wide range",,1.5,,
+HD 10442 b,2560311854337920000,-0.704,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1052.9,,,1.70
+HD 104985 b,1693159194226600192,-2.836,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,199.6955,,,
+HD 104985 b,1693159194226600192,-2.836,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,199.680496,,,
+HD 110014 b,3676091134604409728,-2.879,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,834.696777,,,
+HD 110014 b,3676091134604409728,-2.879,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: upper limit only, second run: upper limit only",,,,
+HD 110014 b,3676091134604409728,-2.879,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, another period",18.5,,,0.81
+HD 111591 b,3955257343054729984,-5.187,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1054.964966,,,
+HD 111591 b,3955257343054729984,-5.187,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1057.6,,,0.63
+HD 112987 b,1686015735900416128,-0.476,Richard Atkinson,2026-12-15,Skydex gaia-dr4-known-planet-hosts-census,95 % upper mass limit,,,10.25,
+HD 11755 b,558504529130235136,1.483,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,433.519043,,,
+HD 11977 b,4697508196671120000,2.458,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,709.855103,,,
+HD 11977 b,4697508196671120000,2.458,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, another period",57.4,,,1.87
+HD 120084 b,1715055487257379968,1.991,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,2175.481,,,
+HD 120084 b,1715055487257379968,1.991,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,2141.950195,,,
+HD 125136 b,5797485811232714112,-2.674,Richard Atkinson,2026-12-15,Skydex gaia-dr4-known-planet-hosts-census,95 % upper mass limit,,,2.84,
+HD 125390 b,1484890423248544256,72.756,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1757.563721,,,
+HD 125390 b,1484890423248544256,72.756,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: wobble seen, does not agree with the velocities, second run: wobble seen, does not agree with the velocities",,,,
+HD 125390 b,1484890423248544256,72.756,TheWingTheWong (GitHub),2026-12-07,github.com/TheWingTheWong/wobble,"free orbit search, agrees with ESA's orbit",1673.1,,,
+HD 125390 b,1484890423248544256,72.756,"ESA, planet paper",2026-12-09,"arXiv:2612.15775, Table C.1",orbit from Gaia near the published period,,21.9,,
+HD 125390 b,1484890423248544256,72.756,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, another period",3.8,,,19.35
+HD 139357 b,1597757387783227008,21.083,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,1106.635,,,
+HD 139357 b,1597757387783227008,21.083,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1118.807739,,,
+HD 139357 b,1597757387783227008,21.083,TheWingTheWong (GitHub),2026-12-07,github.com/TheWingTheWong/wobble,"free orbit search, marked as a trend",1092.8,,,
+HD 139357 b,1597757387783227008,21.083,"ESA, planet paper",2026-12-09,"arXiv:2612.15775, Table C.1",orbit from Gaia near the published period,,17.0,,
+HD 139357 b,1597757387783227008,21.083,Finnegan Norris,2026-12-20,github.com/12fn/hr8799-gaia-dr4-companion-test,published orbit fitted as a control for another star; passes its rule,,,,
+HD 139357 b,1597757387783227008,21.083,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1096.9,,,31.28
+HD 1605 c,2862328869351558272,6.283,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,2149.522217,,,
+HD 1605 c,2862328869351558272,6.283,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: wobble seen, second run: upper limit only",,,,
+HD 1605 c,2862328869351558272,6.283,Siam Siraji,2026-12-15,Skydex hd-22781-b-and-six-gaia-dr4-true-masses,"strong signal, failed a check there, kept as provisional",,,,
+HD 1605 c,2862328869351558272,6.283,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt measured",2069,5.6,,
+HD 167042 b,2149564787289902848,2.031,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,417.668243,,,
+HD 180314 b,2042983077905233792,75.484,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,398.6286,,,
+HD 180314 b,2042983077905233792,75.484,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,394.731384,,,
+HD 180314 b,2042983077905233792,75.484,TheWingTheWong (GitHub),2026-12-07,github.com/TheWingTheWong/wobble,"free orbit search, agrees with ESA's orbit",398.5,,,
+HD 180314 b,2042983077905233792,75.484,"ESA, planet paper",2026-12-09,"arXiv:2612.15775, Table C.1",orbit from Gaia near the published period,,30.9,,
+HD 18742 b,5079636934554540160,0.323,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,765.103394,,,
+HD 18742 b,5079636934554540160,0.323,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",717.5,,,2.54
+HD 192699 b,4246124829130366848,-0.527,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,351.1807,,,
+HD 192699 b,4246124829130366848,-0.527,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,340.93338,,,
+HD 192699 b,4246124829130366848,-0.527,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",342.3,,,0.18
+HD 203387 b,6835905927256722688,-0.260,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,512.5352,,,
+HD 203387 b,6835905927256722688,-0.260,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, another period",1.1,,,-0.00
+HD 203387 b,6835905927256722688,-0.260,"phillippro (GitHub), study of tau Ceti",2026-12-26,"github.com/phillippro/Gaia-DR4, tau-ceti rv_hosts.tsv",published orbit fitted as a check in a study of another star; does not clearly predict the positions better,512.5352,,,
+HD 210702 b,1775004778213735168,1.870,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,350.2971,,,
+HD 210702 b,1775004778213735168,1.870,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,355.506683,,,
+HD 210702 b,1775004778213735168,1.870,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",354.2,,,4.47
+HD 222076 b,6386468454774591744,-3.703,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,872.014404,,,
+HD 222076 b,6386468454774591744,-3.703,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",827.6,,,0.37
+HD 29399 b,4675576135153914368,-5.285,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,892.783508,,,
+HD 40956 b,1008018211509401728,-2.415,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,578.941772,,,
+HD 40956 b,1008018211509401728,-2.415,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",575.4,,,0.72
+HD 4732 b,2345744256120965504,1.749,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,371.74,,,
+HD 4732 b,2345744256120965504,1.749,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt measured",372,2.9,,
+HD 4732 b,2345744256120965504,1.749,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",357.6,,,5.18
+HD 5608 b,362706006713454208,-1.157,"ESA, joint fits",2026-12-02,gaiadr4.rv_combined_orbital_solutions,joint fit of velocities and Gaia DR4 positions,774.2928,,,
+HD 5608 b,362706006713454208,-1.157,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,768.687317,,,
+HD 5608 b,362706006713454208,-1.157,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",781.6,,,0.64
+HD 59686 A b,3169225963647395712,1.559,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,299.36676,,,
+HD 64121 b,5488303966125344512,-1.355,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,623.118286,,,
+HD 69123 b,5544699390684005248,-3.728,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1193.19043,,,
+HD 72490 b,603329694046441472,-0.475,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,856.593567,,,
+HD 72490 b,603329694046441472,-0.475,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",862.3,,,1.90
+HD 86950 b,5673523262530712832,-0.453,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1266.720459,,,
+HD 86950 b,5673523262530712832,-0.453,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1244.3,,,1.95
+HD 87816 b,5404921677218538496,5.764,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,484.17,,,
+HD 94834 b,3995918691799173248,-1.894,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1574.472168,,,
+HD 94834 b,3995918691799173248,-1.894,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1544.3,,,1.04
+HD 94890 b,5394951821153092864,0.900,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,824.61,,,
+HD 94890 b,5394951821153092864,0.900,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: fitted together with the star's other planet, not graded, second run: fitted together with the star's other planet, not graded",824.61,,,
+HD 94890 b,5394951821153092864,0.900,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt set by the prior",829,2.2,,
+HD 95089 c,3808410933735817472,0.964,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,1786.429443,,,
+HIP 105854 b,6583094222249556224,-0.413,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,184.446579,,,
+HIP 114933 b,2386410312150368256,-2.157,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1488.768188,,,
+HIP 114933 b,2386410312150368256,-2.157,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1477.1,,,1.48
+HIP 18606 b,3245123980001812864,-1.158,Richard Atkinson,2026-12-15,Skydex gaia-dr4-known-planet-hosts-census,95 % upper mass limit,,,1.12,
+HIP 18606 b,3245123980001812864,-1.158,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",696.2,,,2.19
+HIP 63242 b,5858576597131420288,-2.458,Richard Atkinson,2026-12-15,Skydex gaia-dr4-known-planet-hosts-census,95 % upper mass limit,,,11.44,
+HIP 65891 b,5870273893372957440,-12.857,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1079.372192,,,
+HIP 65891 b,5870273893372957440,-12.857,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1076.8,,,-5.97
+HIP 74890 b,6004107513791584512,0.788,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,820.102783,,,
+HIP 75092 b,6214741299913205888,-2.888,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,928.855652,,,
+HIP 75092 b,6214741299913205888,-2.888,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",967.1,,,1.59
+HIP 8541 b,4912062772547406976,1.214,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,1863.673828,,,
+HIP 97233 b,4238527753544691712,68.447,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1052.00061,,,
+HIP 97233 b,4238527753544691712,68.447,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: wobble seen, does not agree with the velocities, second run: wobble seen, does not agree with the velocities",,,,
+HIP 97233 b,4238527753544691712,68.447,TheWingTheWong (GitHub),2026-12-07,github.com/TheWingTheWong/wobble,"free orbit search, agrees with ESA's orbit",1047.3,,,
+HIP 97233 b,4238527753544691712,68.447,"ESA, planet paper",2026-12-09,"arXiv:2612.15775, Table C.1",orbit from Gaia near the published period,,34.0,,
+HIP 97233 b,4238527753544691712,68.447,Finnegan Norris,2026-12-20,github.com/12fn/hr8799-gaia-dr4-companion-test,published orbit fitted as a control for another star; passes its rule,,,,
+eps Tau b,48026706558487040,-0.191,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,585.823486,,,
+eps Tau b,48026706558487040,-0.191,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: upper limit only, second run: upper limit only",,,,
+gam Cep b,2281778105594488192,0.421,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,912.964844,,,
+gam Cep b,2281778105594488192,0.421,Jack Wallner,2026-12-03,"doi:10.5281/zenodo.24774007, idea2 results.csv","published orbit fitted; not detected by its author's rule, whose calibration check failed",904.0,,,
+gam Cep b,2281778105594488192,0.421,"MV2, Munim Inc.",2026-12-08,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; second run: upper limit only",,,,
+gam Lib c,6265374394490973184,-1.085,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,966.512024,,,
+gam Lib c,6265374394490973184,-1.085,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: upper limit only, second run: upper limit only",,,,
+gam Lib c,6265374394490973184,-1.085,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt measured",967,5.9,,
+gam Psc b,2658974606111913600,-0.003,Richard Atkinson,2026-12-15,Skydex gaia-dr4-known-planet-hosts-census,95 % upper mass limit,,,3.14,
+iot Dra b,1614731957531452544,-1.558,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,510.854187,,,
+iot Dra b,1614731957531452544,-1.558,"MV2, Munim Inc.",2026-12-05,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; first run: upper limit only, second run: upper limit only",,,,
+iot Dra b,1614731957531452544,-1.558,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt set by the prior",510.87,12.0,,
+kap CrB b,1372702716380418688,0.487,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1253.657837,,,
+kap CrB b,1372702716380418688,0.487,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1237.1,,,-4.62
+mu Leo b,643819484617141504,1.716,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,357.762512,,,
+nu Oph b,4164319171172759040,-0.011,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_multiple_systems,fit tied to published velocities,529.93,,,
+nu Oph b,4164319171172759040,-0.011,"Lammers, Espinoza-Retamal and Winn",2026-12-03,"arXiv:2612.06296, Figure 4","joint fit of velocities and Gaia DR4 positions, 34 systems; only the angle between the star's two orbits is given",,,,
+nu Oph b,4164319171172759040,-0.011,Kalinowski and Albrecht,2026-12-09,arXiv:2612.15394,"joint fit, 39 systems; orbit not in the paper's tables",,,,
+nu Oph b,4164319171172759040,-0.011,Zhang et al.,2026-12-22,"arXiv:2612.36627, table of orbits","joint fit of velocities, Hipparcos and Gaia DR4; tilt measured",530.0,23.6,,
+nu Oph b,4164319171172759040,-0.011,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",529.0,,,2.86
+omi UMa b,1041808368494264576,-0.397,"ESA, velocity-tied fits",2026-12-02,gaiadr4.rv_constrained_single_systems,fit tied to published velocities,1569.626953,,,
+omi UMa b,1041808368494264576,-0.397,"MV2, Munim Inc.",2026-12-08,github.com/munimtechnologies/gaia-dr4-planet-yield,"published orbit fitted; called UNVALIDATED by its authors, no mass claimed; second run: upper limit only",,,,
+omi UMa b,1041808368494264576,-0.397,phillippro (GitHub),2026-12-25,"github.com/phillippro/Gaia-DR4, rv-archive screen.csv","velocities and Gaia fitted together, period within 10 % of the claimed one",1612.8,,,1.61

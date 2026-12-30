@@ -1,0 +1,186 @@
+object,spectrum,quantity,value,error
+GDN-SPURS-9214-2004,six,alpha: wide width,2924,92
+GDN-SPURS-9214-2004,six,alpha: better by,784.1,
+GDN-SPURS-9214-2004,six,alpha: chi2 per point,7.385,
+GDN-SPURS-9214-2004,six,alpha: narrow light,21.88,0.562
+GDN-SPURS-9214-2004,six,alpha: nitrogen light,0.3769,0.359
+GDN-SPURS-9214-2004,six,alpha: wide light,50.24,1.46
+GDN-SPURS-9214-2004,six,rival: better by,11.6,
+GDN-SPURS-9214-2004,six,rival: wide alpha,0,
+GDN-SPURS-9214-2004,six,rival: wide nitrogen,37.64,
+CANUCS-M1149-5205784,six,alpha: wide width,2784,185
+CANUCS-M1149-5205784,six,alpha: better by,187.7,
+CANUCS-M1149-5205784,six,alpha: chi2 per point,1.165,
+CANUCS-M1149-5205784,six,alpha: narrow light,11.58,0.588
+CANUCS-M1149-5205784,six,alpha: nitrogen light,-0.2559,0.327
+CANUCS-M1149-5205784,six,alpha: wide light,24.28,1.4
+CANUCS-M1149-5205784,six,rival: better by,-0.3252,
+CANUCS-M1149-5205784,six,rival: wide alpha,19.14,
+CANUCS-M1149-5205784,six,rival: wide nitrogen,3.471,
+EGS-8047-14115,six,alpha: wide width,1508,228
+EGS-8047-14115,six,alpha: better by,77.61,
+EGS-8047-14115,six,alpha: chi2 per point,0.3832,
+EGS-8047-14115,six,alpha: narrow light,3.24,0.088
+EGS-8047-14115,six,alpha: nitrogen light,0.06882,0.0616
+EGS-8047-14115,six,alpha: wide light,2.648,0.287
+EGS-8047-14115,six,rival: better by,2.205e-05,
+EGS-8047-14115,six,rival: wide alpha,2.645,
+EGS-8047-14115,six,rival: wide nitrogen,0.002674,
+CANUCS-M1149-5226816,six,alpha: wide width,1815,130
+CANUCS-M1149-5226816,six,alpha: better by,186.5,
+CANUCS-M1149-5226816,six,alpha: chi2 per point,1.046,
+CANUCS-M1149-5226816,six,alpha: narrow light,11.01,0.238
+CANUCS-M1149-5226816,six,alpha: nitrogen light,-0.1407,0.105
+CANUCS-M1149-5226816,six,alpha: wide light,6.259,0.38
+CANUCS-M1149-5226816,six,rival: better by,-1.462,
+CANUCS-M1149-5226816,six,rival: wide alpha,5.959,
+CANUCS-M1149-5226816,six,rival: wide nitrogen,0,
+EGS-4106-69562,six,alpha: wide width,2637,52.9
+EGS-4106-69562,six,alpha: better by,1018,
+EGS-4106-69562,six,alpha: chi2 per point,6.444,
+EGS-4106-69562,six,alpha: narrow light,15.02,0.353
+EGS-4106-69562,six,alpha: nitrogen light,0.7743,0.223
+EGS-4106-69562,six,alpha: wide light,35.72,0.721
+EGS-4106-69562,six,rival: better by,2.365,
+EGS-4106-69562,six,rival: wide alpha,29.89,
+EGS-4106-69562,six,rival: wide nitrogen,4.178,
+B335-5552-5119,six,alpha: wide width,1849,110
+B335-5552-5119,six,alpha: better by,31.9,
+B335-5552-5119,six,alpha: chi2 per point,0.7366,
+B335-5552-5119,six,alpha: narrow light,1.444,0.191
+B335-5552-5119,six,alpha: nitrogen light,-0.0328,0.149
+B335-5552-5119,six,alpha: wide light,10.65,0.498
+B335-5552-5119,six,rival: better by,2.66,
+B335-5552-5119,six,rival: wide alpha,8.219,
+B335-5552-5119,six,rival: wide nitrogen,1.89,
+THRILS-40467,known,alpha: wide width,1621,59.5
+THRILS-40467,known,alpha: better by,1045,
+THRILS-40467,known,alpha: chi2 per point,1.771,
+THRILS-40467,known,alpha: narrow light,11.75,0.0995
+THRILS-40467,known,alpha: nitrogen light,0.02147,0.0404
+THRILS-40467,known,alpha: wide light,5.434,0.151
+THRILS-49400,known,alpha: wide width,1924,62.1
+THRILS-49400,known,alpha: better by,900.5,
+THRILS-49400,known,alpha: chi2 per point,1.256,
+THRILS-49400,known,alpha: narrow light,4.982,0.0683
+THRILS-49400,known,alpha: nitrogen light,0.091,0.0442
+THRILS-49400,known,alpha: wide light,5.88,0.157
+THRILS-44774,known,alpha: wide width,1442,91.2
+THRILS-44774,known,alpha: better by,274.6,
+THRILS-44774,known,alpha: chi2 per point,1.152,
+THRILS-44774,known,alpha: narrow light,3.646,0.0647
+THRILS-44774,known,alpha: nitrogen light,-0.007725,0.0346
+THRILS-44774,known,alpha: wide light,2.719,0.12
+8047-23093,ordinary,alpha: wide width,1000,573
+8047-23093,ordinary,alpha: better by,2.283,
+8047-23093,ordinary,alpha: chi2 per point,0.6127,
+8047-23093,ordinary,alpha: narrow light,3.608,0.121
+8047-23093,ordinary,alpha: nitrogen light,0.1715,0.106
+8047-23093,ordinary,alpha: wide light,-0.4915,0.322
+9214-899,ordinary,alpha: wide width,5385,9.44e+03
+9214-899,ordinary,alpha: better by,0.5879,
+9214-899,ordinary,alpha: chi2 per point,0.7047,
+9214-899,ordinary,alpha: narrow light,2.737,0.111
+9214-899,ordinary,alpha: nitrogen light,0.03824,0.0795
+9214-899,ordinary,alpha: wide light,0.4025,0.515
+9214-404,ordinary,alpha: wide width,9000,9.43e+03
+9214-404,ordinary,alpha: better by,3.574,
+9214-404,ordinary,alpha: chi2 per point,0.4525,
+9214-404,ordinary,alpha: narrow light,2.44,0.0739
+9214-404,ordinary,alpha: nitrogen light,0.094,0.054
+9214-404,ordinary,alpha: wide light,-1.429,0.745
+8047-46718,ordinary,alpha: wide width,1000,680
+8047-46718,ordinary,alpha: better by,4.204,
+8047-46718,ordinary,alpha: chi2 per point,0.3613,
+8047-46718,ordinary,alpha: narrow light,2.141,0.0856
+8047-46718,ordinary,alpha: nitrogen light,0.09557,0.0727
+8047-46718,ordinary,alpha: wide light,-0.39,0.19
+4106-65086,ordinary,alpha: wide width,1000,443
+4106-65086,ordinary,alpha: better by,4.015,
+4106-65086,ordinary,alpha: chi2 per point,1.056,
+4106-65086,ordinary,alpha: narrow light,3.118,0.0685
+4106-65086,ordinary,alpha: nitrogen light,0.1361,0.0418
+4106-65086,ordinary,alpha: wide light,0.2714,0.112
+4527-5212418,ordinary,alpha: wide width,9000,1.45e+04
+4527-5212418,ordinary,alpha: better by,1.515,
+4527-5212418,ordinary,alpha: chi2 per point,0.8731,
+4527-5212418,ordinary,alpha: narrow light,6.266,0.175
+4527-5212418,ordinary,alpha: nitrogen light,0.4933,0.0939
+4527-5212418,ordinary,alpha: wide light,-1.387,1.11
+9214-473,ordinary,alpha: wide width,3829,4.45e+03
+9214-473,ordinary,alpha: better by,1.119,
+9214-473,ordinary,alpha: chi2 per point,0.5826,
+9214-473,ordinary,alpha: narrow light,2.209,0.0865
+9214-473,ordinary,alpha: nitrogen light,-0.07628,0.0714
+9214-473,ordinary,alpha: wide light,0.4104,0.383
+8047-34647,ordinary,alpha: wide width,9000,1.43e+04
+8047-34647,ordinary,alpha: better by,1.382,
+8047-34647,ordinary,alpha: chi2 per point,0.4397,
+8047-34647,ordinary,alpha: narrow light,6.36,0.149
+8047-34647,ordinary,alpha: nitrogen light,0.221,0.116
+8047-34647,ordinary,alpha: wide light,-2.331,1.96
+4106-85218,ordinary,alpha: wide width,1000,1.52e+03
+4106-85218,ordinary,alpha: better by,0.7242,
+4106-85218,ordinary,alpha: chi2 per point,0.9801,
+4106-85218,ordinary,alpha: narrow light,2.392,0.0381
+4106-85218,ordinary,alpha: nitrogen light,-0.01227,0.0225
+4106-85218,ordinary,alpha: wide light,-0.04664,0.0523
+4106-85551,ordinary,alpha: wide width,7619,3.39e+03
+4106-85551,ordinary,alpha: better by,12.8,
+4106-85551,ordinary,alpha: chi2 per point,5.813,
+4106-85551,ordinary,alpha: narrow light,10.29,0.369
+4106-85551,ordinary,alpha: nitrogen light,0.9148,0.269
+4106-85551,ordinary,alpha: wide light,-8.635,2.35
+GDN-SPURS-9214-2004,six,beta: wide light at alpha's width,6.389,0.35
+GDN-SPURS-9214-2004,six,beta: narrow light,3.779,0.125
+GDN-SPURS-9214-2004,six,beta: wide light over wide alpha,0.1272,0.00697
+GDN-SPURS-9214-2004,six,beta alone: wide width,3031,221
+GDN-SPURS-9214-2004,six,beta alone: wide light,6.533,0.356
+GDN-SPURS-9214-2004,six,beta alone: better by,293,
+GDN-SPURS-9214-2004,six,oxygen: wide light at alpha's width,2.873,0.727
+GDN-SPURS-9214-2004,six,oxygen: narrow light,25.92,0.398
+GDN-SPURS-9214-2004,six,oxygen: wide light over wide alpha,0.0572,0.0145
+CANUCS-M1149-5205784,six,beta: wide light at alpha's width,0.5636,0.763
+CANUCS-M1149-5205784,six,beta: narrow light,2.077,0.283
+CANUCS-M1149-5205784,six,beta: wide light over wide alpha,0.02321,0.0314
+CANUCS-M1149-5205784,six,oxygen: wide light at alpha's width,0.1886,0.814
+CANUCS-M1149-5205784,six,oxygen: narrow light,8.99,0.341
+CANUCS-M1149-5205784,six,oxygen: wide light over wide alpha,0.007764,0.0335
+EGS-8047-14115,six,beta: wide light at alpha's width,0.2581,0.167
+EGS-8047-14115,six,beta: narrow light,1.27,0.047
+EGS-8047-14115,six,beta: wide light over wide alpha,0.09747,0.0631
+EGS-8047-14115,six,oxygen: wide light at alpha's width,0.388,0.159
+EGS-8047-14115,six,oxygen: narrow light,6.54,0.067
+EGS-8047-14115,six,oxygen: wide light over wide alpha,0.1465,0.0602
+CANUCS-M1149-5226816,six,beta: wide light at alpha's width,-2.936,6.34
+CANUCS-M1149-5226816,six,beta: narrow light,4.907,2.05
+CANUCS-M1149-5226816,six,beta: wide light over wide alpha,-0.4691,1.01
+CANUCS-M1149-5226816,six,oxygen: wide light at alpha's width,2.332,0.716
+CANUCS-M1149-5226816,six,oxygen: narrow light,17.2,0.44
+CANUCS-M1149-5226816,six,oxygen: wide light over wide alpha,0.3726,0.114
+EGS-4106-69562,six,beta: wide light at alpha's width,5.806,13.8
+EGS-4106-69562,six,beta: narrow light,1.252,3.38
+EGS-4106-69562,six,beta: wide light over wide alpha,0.1625,0.385
+EGS-4106-69562,six,oxygen: wide light at alpha's width,1.27,0.541
+EGS-4106-69562,six,oxygen: narrow light,10.09,0.167
+EGS-4106-69562,six,oxygen: wide light over wide alpha,0.03555,0.0151
+GDN-SPURS-9214-2004,second,beta: wide light at alpha's width,7.526,0.399
+GDN-SPURS-9214-2004,second,beta: narrow light,3.624,0.0941
+GDN-SPURS-9214-2004,second,beta: wide light over wide alpha,0.1498,0.00794
+GDN-SPURS-9214-2004,second,beta alone: wide width,2710,190
+GDN-SPURS-9214-2004,second,beta alone: wide light,7.117,0.375
+GDN-SPURS-9214-2004,second,beta alone: better by,323.2,
+GDN-SPURS-9214-2004,second,oxygen: wide light at alpha's width,4.197,1.04
+GDN-SPURS-9214-2004,second,oxygen: narrow light,24.94,0.318
+GDN-SPURS-9214-2004,second,oxygen: wide light over wide alpha,0.08354,0.0206
+B335-5552-5119,second,beta: wide light at alpha's width,0.6408,0.929
+B335-5552-5119,second,beta: narrow light,0.8437,0.269
+B335-5552-5119,second,beta: wide light over wide alpha,0.06018,0.0872
+B335-5552-5119,second,oxygen: wide light at alpha's width,1.05,1.03
+B335-5552-5119,second,oxygen: narrow light,3.512,0.331
+B335-5552-5119,second,oxygen: wide light over wide alpha,0.09857,0.0968
+GDN-SPURS-9214-2004,six,wings: alpha over beta,7.061,0.351
+EGS-4106-69562,coarse,alpha: width as observed,2643,59.9
+EGS-4106-69562,coarse,alpha: width of the instrument,1102,
+EGS-4106-69562,coarse,alpha: light,52.88,1.16
+EGS-4106-69562,coarse,alpha: chi2 per point,20.59,

@@ -1,0 +1,10 @@
+own 45 floor 0 chi2 straight 65.9 bend 53.9 change of bend 43.0 | shuffles as good: bend 1.33%, change of bend 0.10%
+own 45 floor 0.02 chi2 straight 53.8 bend 43.7 change of bend 34.7 | shuffles as good: bend 1.10%, change of bend 0.07%
+own 45 floor 0.03 chi2 straight 44.1 bend 35.5 change of bend 28.0 | shuffles as good: bend 0.92%, change of bend 0.07%
+   gain without one visit: smallest [(np.float64(12.3), np.float64(2014.99)), (np.float64(13.9), np.float64(2017.17)), (np.float64(14.0), np.float64(2019.97)), (np.float64(14.1), np.float64(2017.14))] of 16.1
+own 45 floor 0.05 chi2 straight 28.2 bend 22.3 change of bend 17.4 | shuffles as good: bend 0.70%, change of bend 0.04%
+entry 58 floor 0 chi2 straight 112.8 bend 79.7 change of bend 64.3 | shuffles as good: bend 0.01%, change of bend 0.00%
+entry 58 floor 0.02 chi2 straight 88.5 bend 62.0 change of bend 50.3 | shuffles as good: bend 0.01%, change of bend 0.00%
+entry 58 floor 0.03 chi2 straight 69.9 bend 48.7 change of bend 39.5 | shuffles as good: bend 0.01%, change of bend 0.00%
+   gain without one visit: smallest [(np.float64(22.7), np.float64(2015.5)), (np.float64(26.2), np.float64(2014.99)), (np.float64(27.0), np.float64(2017.14)), (np.float64(27.0), np.float64(2019.97))] of 30.3
+entry 58 floor 0.05 chi2 straight 41.8 bend 28.9 change of bend 23.5 | shuffles as good: bend 0.01%, change of bend 0.00%

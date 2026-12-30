@@ -1,0 +1,11 @@
+median formal error of a pass 0.333 mas
+dropped 0 noise 0.670 worst -9.8 sigma | P 1448 e 0.37 size 2.73 parallax 1.152 companion 1.35 (star .49), 1.47 (star .615)
+dropped pass number 75
+dropped 1 noise 0.120 worst -2.5 sigma | P 1459 e 0.41 size 2.87 parallax 1.334 companion 1.12 (star .49), 1.23 (star .615)
+redrawn passes: parallax 1.317 +- 0.075
+  star 0.490: companion 1.15 (68% 1.01 to 1.29, 95% 0.94 to 1.47), below 1.38 in 95%
+  star 0.615: companion 1.25 (68% 1.11 to 1.40, 95% 1.03 to 1.59), below 1.38 in 79%
+Gaia orbit table, no correction: companion 1.25 (star .49), 1.36 (star .615)
+Gaia orbit table, table correction: companion 1.15 (star .49), 1.25 (star .615)
+Gaia orbit table, measured correction: companion 1.16 (star .49), 1.26 (star .615)
+two, three, four normal stars at most .16 mass function; share of redrawn fits below: 0.0%

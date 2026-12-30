@@ -1,9 +1,13 @@
 # Gaia DR4 1816584798991898496
 
-Gaia and ZTF show a 115.11-minute cycle in Gaia DR4 1816584798991898496. The strong red modulation suggests a white dwarf heating a cooler companion. A catalogue mass estimate of 0.24 ± 0.16 M☉ raises the possibility of an extremely low-mass white dwarf.
+Jan van Roestel's [31 March 2026 table](https://github.com/janvanroestel/eclipsingWD-explorer/blob/38fd2da2365337b9fe11635955832221f52b7b7d/data.js) lists ZTFJ2019+2007 with a period of 115.114750 minutes and the tags `eclipsing` and `reflection`. See also the [ZTF catalogue of eclipsing white dwarfs](https://doi.org/10.5281/zenodo.15007293).
+
+The entry in data.js is at zero-based index 1083 in the parallel arrays. Multiply the period in days by 1440 for minutes. Our contribution is an independent measurement of the colour contrast, the peak phases and the sensitivity to sampling.
 
 ## Reproduce
 Run python check.py in this folder. Run python plot.py to write preview.webp. The plot requires NumPy, Matplotlib and Pillow. The analysis dependencies are listed in the finding.
+
+The ratio uses the peak-to-peak amplitudes in magnitudes. After removing the densely sampled MJD 60496, the script omits each of the remaining 44 red observing days (integer MJD) in turn. Each fit uses the Gaia frequency, refits the per-object offsets and compares with the original green amplitude. The range is a sensitivity check.
 
 ## Figure notes
 The two cycles repeat the same measurements. Phase zero is the first retained Gaia observation. Points separate the earlier and later halves. The line fits a fundamental and its second harmonic with inverse-variance weights. Panel D shows the Gaia DR4 mean BP/RP spectrum calibrated with GaiaXPy and its marginal one-sigma errors. The orange line is a fifth-degree Chebyshev fit from 360 to 940 nm with inverse marginal variance weights. Adjacent samples are correlated. The fitted curve describes the continuum shape.

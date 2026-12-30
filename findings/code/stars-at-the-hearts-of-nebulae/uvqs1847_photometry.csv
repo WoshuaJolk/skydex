@@ -1,0 +1,12 @@
+band,wavelength_um,magnitude,error,system,source
+FUV,0.1535,14.236,0.15,AB,GALEX (error widened for the simple model)
+NUV,0.2301,14.555,0.10,AB,GALEX (error widened for the simple model)
+u,0.349,14.92,0.05,AB,SkyMapper DR4
+v,0.384,15.10,0.05,AB,SkyMapper DR4
+g,0.510,15.46,0.06,AB,SkyMapper DR4 (0.10 mag of line light taken out)
+r,0.617,15.82,0.06,AB,SkyMapper DR4 (0.09 mag of line light taken out)
+i,0.779,16.20,0.05,AB,SkyMapper DR4
+W1,3.35,13.216,,Vega,AllWISE
+W2,4.60,12.180,,Vega,AllWISE
+W3,11.6,8.026,,Vega,AllWISE
+W4,22.1,5.825,,Vega,AllWISE

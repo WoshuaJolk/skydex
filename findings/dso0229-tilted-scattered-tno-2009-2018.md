@@ -1,7 +1,7 @@
 ---
 id: dso0229-tilted-scattered-tno-2009-2018
 name: DSO0229
-short_description: Red, distant world on a steep 868-year orbit (tilt 43°) that never comes closer to the Sun than 39 au
+short_description: "Object on an 868-year orbit, 39.5 to 142.5 au, tilt 43°"
 claim: 'Candidate high-inclination scattered or detached object DSO0229: a 91.00 au, e 0.566, i 43.05°, H_V about 6.5 (roughly 150-330 km), measured in 21 single archival exposures on 14 nights, 2009-05-21 to 2018-03-15 (8.8 years, four seasons). No match to a known or posted object as of 2026-12-26. 19 CFHT and Mayall positions submitted to the MPC (2026-12-28T06:48:09.990_0000CSfF), not yet designated; the 2 Bok positions are not lodged there.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -107,11 +107,9 @@ reported_to: MPC, submission 2026-12-28T06:48:09.990_0000CSfF by F. Liao (19 of 
 ---
 
 ## Plain-language summary
-This is a reddish icy body, probably 150 to 330 km across, on a long and steeply tilted path beyond Neptune. It swings from 39.5 au out to about 142 au and back once every 868 years, on an orbit tipped 43 degrees from the plane of the planets. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun).
+A reddish object beyond Neptune, probably 150 to 330 km across. Only eight known objects have an average distance of 80 to 150 au, a tilt above 40° and a closest point beyond 35 au. This one moves between 39.5 and 142.5 au from the Sun, tilted 43°, in about 868 years. It was closest around 2006 and is 42 au away now.
 
-We are seeing it near the best moment: it made its closest approach to the Sun around 2006 and is now 42 au away, moving outward. For most of its lap it would be far too faint for this kind of search.
-
-What stands out is the mix of a big orbit, a steep tilt and a closest point well outside Neptune's reach. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, only eight objects have a similar combination (average distance 80 to 150 au, tilt above 40 degrees, never closer than 35 au). Close passes by Neptune alone do not easily produce such orbits, which is why astronomers collect them.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Bodies whose closest point lies well beyond Neptune (30 au) feel the planet only weakly today, so their stretched, tilted orbits are clues to what happened in the early Solar System.
@@ -127,3 +125,4 @@ The orbit is well fixed: a is known to about 0.01 au. Whether Neptune can still 
 
 ## Corrections
 - 2026-12-28: The MPC refused the first upload (2026-12-26T11:41:01.758_0000CSDs) because it held 2 Bok positions from before 2019-08-12, when the Bok code V00 starts. The other 19 positions were submitted again without them (2026-12-28T06:48:09.990_0000CSfF). This entry now gives the new ID and says which positions are lodged. No measurement or orbit changed.
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

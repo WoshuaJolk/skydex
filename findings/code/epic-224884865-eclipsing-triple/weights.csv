@@ -1,0 +1,5 @@
+giant_abs_mag_g,star_a_msun,star_b_msun,pair_msun_from_eclipses,pair_light_fraction,chi2,pair_msun_from_gaia_giant_1p0,pair_msun_from_gaia_giant_1p5,pair_orbit_au_giant_1p0,pair_orbit_au_giant_1p5
+0.0,1.26,1.00,2.26,0.049,59,1.98,2.37,1.03,1.30
+0.2,1.26,0.99,2.25,0.058,56,2.02,2.43,1.02,1.28
+0.5,1.30,1.00,2.29,0.083,57,2.18,2.61,0.99,1.24
+0.8,1.46,1.09,2.55,0.158,62,2.70,3.25,0.89,1.13

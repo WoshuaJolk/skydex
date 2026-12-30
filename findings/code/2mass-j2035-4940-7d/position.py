@@ -1,0 +1,14 @@
+"""Where on the sky the light is missing: one common position for all nine TESS sectors, compared with the dwarf and with every Gaia star within 45 arcsec. Reads results.json and neighbours.csv, writes position.json.
+usage: python3 position.py <folder with the TESScut files used by make_light_curve.py>"""
+import sys, glob, json, warnings; import numpy as np, pandas as pd; from astropy.io import fits; from astropy.wcs import WCS; from scipy.optimize import minimize
+warnings.filterwarnings("ignore"); RA, DEC = 308.836528, 49.673990; F = json.load(open("results.json"))["fit"]; P, T = F["period_days"], F["mid_dip_bjd_tdb"]; Z = []
+for f in sorted(glob.glob(sys.argv[1] + "/*_s*.fits")):
+    H = fits.open(f); d = H[1].data; g = (d["QUALITY"] == 0) & np.isfinite(d["TIME"]); t = d["TIME"][g] + 2457000; I = d["FLUX"][g].astype(float); w = WCS(H[2].header); x, y = [float(v) for v in w.all_world2pix(RA, DEC, 0)]; Y, X = np.mgrid[:I.shape[1], :I.shape[2]]; r = np.hypot(X - x, Y - y); I = I - np.nanmedian(I, 0); I = I - np.nanmedian(I[:, (r > 2.6) & (r < 5.5)], 1)[:, None, None]
+    h = ((t - T + P / 2) % P - P / 2) * 24; c = np.median(np.diff(t)) * 24; a = np.abs(h) < .35 + c / 2; o = (np.abs(h) > 1.3) & (np.abs(h) < 8); lost = np.nanmean(I[o], 0) - np.nanmean(I[a], 0); e = 1.4826 * np.nanmedian(np.abs(I[o] - np.nanmedian(I[o], 0)), 0) / np.sqrt(a.sum()); q = r < 2.6; Z.append((lost[q], e[q], X[q] - x, Y[q] - y, np.linalg.inv(w.pixel_scale_matrix * 3600)))
+def chi2(p):                                  # p: arcsec east and north of the dwarf; free brightness and background per sector
+    s = 0
+    for lost, e, X, Y, M in Z: u, v = M @ np.asarray(p); B = np.c_[np.exp(-((X - u)**2 + (Y - v)**2) / (2 * .75**2)), np.ones(len(X))] / e[:, None]; k = np.linalg.lstsq(B, lost / e, rcond=None)[0]; s += ((lost / e - B @ k)**2).sum()
+    return s
+b = min((minimize(chi2, p, method="Nelder-Mead") for p in ((0, 0), (9, 0), (-9, 0), (0, 9), (0, -9))), key=lambda b: b.fun); dof = sum(len(z[0]) - 2 for z in Z) - 2; f = max(1, b.fun / dof); g = np.arange(-12, 12.1, .5); C = np.array([[chi2((b.x[0] + e, b.x[1] + n)) for e in g] for n in g]); C = np.exp(-.5 * (C - b.fun) / f); C /= C.sum(); err = [np.sqrt((C.sum(k) * g**2).sum() - (C.sum(k) * g).sum()**2) for k in (0, 1)]
+N = pd.read_csv("neighbours.csv"); N["chi2_worse"] = [round((chi2((e, n)) - b.fun) / f, 1) for e, n in zip(N.east_arcsec, N.north_arcsec)]; near = N[N.chi2_worse < 25]
+R = dict(sectors=len(Z), east_arcsec=round(b.x[0], 1), east_error=round(err[0], 1), north_arcsec=round(b.x[1], 1), north_error=round(err[1], 1), chi2=round(b.fun, 1), degrees_of_freedom=dof, dwarf_chi2_worse=round((chi2((0, 0)) - b.fun) / f, 1), neighbours_checked=len(N), closest_calls=N.sort_values("chi2_worse").head(5).astype(str).to_dict("records")); json.dump(R, open("position.json", "w"), indent=1); print(json.dumps(R, indent=1))

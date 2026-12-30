@@ -1,0 +1,176 @@
+{
+  "target": {
+    "source_id": 962429023448069888,
+    "tyc_id": "TYC 3375-50-1",
+    "tic_id": 307518576,
+    "lamost_obsid": 191901246,
+    "simbad_otype": "Pe*",
+    "shang2022_spt": "kA5hA4mA9Si",
+    "shang2022_type": "CP1",
+    "vsx_type": "DSCT|GDOR|SXPHE",
+    "ra_deg": 93.915437,
+    "dec_deg": 45.131195,
+    "G_mag": 9.908,
+    "parallax_raw_mas": 3.5749,
+    "tentative_parallax_bias_mas": -0.05452,
+    "period_d": 1.539157,
+    "t_periastron_j2017_5": -0.008863,
+    "eccentricity": 0.00878,
+    "arg_periastron_deg": 239.334,
+    "K1_kms": 105.109,
+    "K1_err_kms": 0.669,
+    "f_M_msun": 0.18512,
+    "tess_crowdsap": 0.947,
+    "tess_s60_a2_ppm": -10498.0,
+    "tess_s73_a2_ppm": -9642.0,
+    "tess_combined_a2_ppm": -10244.0,
+    "tess_combined_dphi2_cyc": 0.0053,
+    "tess_binned_b1_wls_ppm": -839.2,
+    "tess_binned_b1_ols_ppm": -823.5,
+    "tess_beaming_pred_ppm": -947.0,
+    "gaia_ep_a2_g_wls_ppm": -12036.9,
+    "gaia_ep_a2_g_ols_ppm": -11143.9,
+    "gaia_ep_a2_bp_ppm": -13413.0,
+    "gaia_ep_a2_rp_ppm": -10273.0,
+    "gaia_ep_bp_over_rp": 1.31,
+    "espels_halpha_prob": 0.0,
+    "galex_nuv_mag": 13.76,
+    "galex_fuv_mag": 17.47,
+    "galex_dered_duv_mag": -0.38
+  },
+  "tesscut_localization": {
+    "S60": {
+      "dist_wcs_px": 0.32,
+      "dist_mean_px": 0.214,
+      "peak_snr": 11.2,
+      "off_target_frac": 0.135
+    },
+    "S73": {
+      "dist_wcs_px": 0.169,
+      "dist_mean_px": 0.149,
+      "peak_snr": 20.9,
+      "off_target_frac": 0.045
+    }
+  },
+  "grazing_eclipse_limits_ppm": {
+    "tess_phi0_gauss_ul3": 1585.0,
+    "tess_phi0_dbic": -8.51,
+    "tess_phi05_box_ul3": 2147.0,
+    "tess_phi05_gauss_ul3": 2671.0,
+    "tess_phi05_dbic_box": -1.34,
+    "tess_s60_phi05_gauss_ppm": 341.0,
+    "tess_s60_phi05_gauss_err_ppm": 593.0
+  },
+  "roche_3d_solutions": [
+    {
+      "label": "Gaia_FLAME_7170K_raw",
+      "primary_unflagged": true,
+      "teff_k": 7170,
+      "m1_msun": 1.602,
+      "r1_rsun": 1.747,
+      "beta_gd": 0.25,
+      "i_deg": 67.0,
+      "m2_msun": 1.243,
+      "f_rl": 0.548,
+      "vsync_sini_kms": 52.9,
+      "a2_max_f5v_ppm": -8375
+    },
+    {
+      "label": "Gaia_FLAME_7170K_plxcorr",
+      "primary_unflagged": true,
+      "teff_k": 7170,
+      "m1_msun": 1.602,
+      "r1_rsun": 1.721,
+      "beta_gd": 0.25,
+      "i_deg": 73.2,
+      "m2_msun": 1.177,
+      "f_rl": 0.538,
+      "vsync_sini_kms": 54.2,
+      "a2_max_f5v_ppm": -7994
+    },
+    {
+      "label": "Gaia_GSPPhot_7233K",
+      "primary_unflagged": true,
+      "teff_k": 7233,
+      "m1_msun": 1.556,
+      "r1_rsun": 1.748,
+      "beta_gd": 0.25,
+      "i_deg": 63.1,
+      "m2_msun": 1.281,
+      "f_rl": 0.556,
+      "vsync_sini_kms": 51.2,
+      "a2_max_f5v_ppm": -8704
+    },
+    {
+      "label": "LAMOST_7208K_radiative",
+      "primary_unflagged": true,
+      "teff_k": 7208,
+      "m1_msun": 1.5,
+      "r1_rsun": 1.721,
+      "beta_gd": 0.25,
+      "i_deg": 63.0,
+      "m2_msun": 1.258,
+      "f_rl": 0.555,
+      "vsync_sini_kms": 50.4,
+      "a2_max_f5v_ppm": -8710
+    },
+    {
+      "label": "ApRvs_6796K_flagged_sensitivity",
+      "primary_unflagged": false,
+      "flags_note": "flags_gspspec=19999900000000019999... (vbroad/vrad=9), alphafe=-0.374 Am Ca depletion",
+      "teff_k": 6796,
+      "m1_msun": 1.33,
+      "r1_rsun": 1.936,
+      "beta_gd": 0.12,
+      "i_deg": 42.8,
+      "m2_msun": 1.792,
+      "f_rl": 0.668,
+      "vsync_sini_kms": 43.2
+    }
+  ],
+  "inner_triple_k7v_m0v_caveat": {
+    "m_each_msun": [0.60, 0.63],
+    "p_in_contact_d": [0.200, 0.211],
+    "p_in_max_stable_d": [0.299, 0.301],
+    "detached_window_d": [0.090, 0.099],
+    "lum_ratio_pct": [1.9, 2.3]
+  },
+  "vbroad_phase_audit": {
+    "n_transits": 30,
+    "median_kms": 50.59,
+    "std_kms": 3.91,
+    "pearson_r_abs_sin2piphi": 0.2631,
+    "pearson_p": 0.1601,
+    "slope_kms": 3.15,
+    "quad_median_kms": 51.01,
+    "conj_median_kms": 48.78
+  },
+  "matched_controls_calibration": {
+    "ctrl_eb": {
+      "k_pass": 0,
+      "n": 42,
+      "cp95_upper": 0.0841
+    },
+    "ctrl_lowfm": {
+      "k_pass": 0,
+      "n": 42,
+      "cp95_upper": 0.0841
+    },
+    "combined": {
+      "k_pass": 0,
+      "n": 84,
+      "cp95_upper": 0.043
+    }
+  },
+  "positive_control_j1255": {
+    "source_id": 1577114915964797184,
+    "tess_a2_ppm": -4103.0,
+    "tess_snr": 153.7,
+    "dphi2_cyc": 0.0064,
+    "a2_bp_over_rp": 1.54,
+    "m2_ell_msun": [
+      1.44,
+      1.63
+    ]
+  }
+}

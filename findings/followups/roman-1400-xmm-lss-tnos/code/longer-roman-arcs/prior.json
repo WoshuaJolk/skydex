@@ -1,0 +1,5 @@
+{
+ "date": "2026-12-28",
+ "text": "@VictorLiwentao has proposed far longer arcs, still provisional, for S084 ({o84_pub} au from the barycentre; ours {o84} ± {o84_s}, 1 sigma) and S107 ({o107_pub} au; ours {o107} ± {o107_s}, 1 sigma, from only {o107_m} later matches). @sfjc found four more objects in this field, none of them ours, and in a blind test 33 of 34 published ones ([sfjc-roman-xmm-lss-tnos](https://skydex.org/sfjc-roman-xmm-lss-tnos)). We found no other longer arcs for these objects on Skydex, arXiv, Zenodo, Hugging Face (dataset names) or GitHub (repositories) on 28 December.",
+ "code_line": "The plan was committed (d624d32251c0856d5ce2e15cf6831c2f5ce262ac) before any catalogue was fetched for this work. {od_before} of the {od_named} catalogues in the passes it names were already here, from the main page's test and an unpublished step on 25 bright objects; they hold {od_m} of the {od_mall} matches.\n\nCode and history: https://github.com/lbillings-pixel/skydex/tree/0000000000000000000000000000000000000000/analysis/roman-1400-tno-longer-arcs"
+}

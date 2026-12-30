@@ -1,0 +1,5 @@
+2012 speed False | P 7.31 (68% 6.57 to 8.23, 95% 6.11 to 9.16) | companion 2.53 (68% 2.25 to 2.89, 95% 2.04 to 3.31) | chain spread 0.06 | below 2.2: 11%, below 1.4: 0.0%
+2012 speed True | P 6.68 (68% 6.41 to 7.06, 95% 6.17 to 8.85) | companion 2.36 (68% 2.17 to 2.59, 95% 1.98 to 2.96) | chain spread 0.03 | below 2.2: 20%, below 1.4: 0.0%
+with the final 2012 speed: dark chi2 100.1 P 6.58 companion 2.32 | two F stars chi2 97.4 P 6.48 companion 2.42 ratio 0.87
+planted dark: ratio found 1.01, 68% 0.90 to 1.12; cost of dark at or above 2.9: 11%
+planted two F stars: ratio found 0.87, 68% 0.79 to 0.96; cost of dark at or above 2.9: 28%

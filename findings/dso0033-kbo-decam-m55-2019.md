@@ -1,7 +1,7 @@
 ---
 id: dso0033-kbo-decam-m55-2019
 name: DSO0033
-short_description: New Kuiper belt object, roughly 70-240 km, found in archival DECam images of 2019
+short_description: "Kuiper belt object 36 to 54 au from the Sun, seen for 1 day; orbit not yet known"
 claim: Candidate new trans-Neptunian object DSO0033 (H_V 7.2 to 8.2, 36 to 54 au (bound orbits)) measured in 10 single exposures on 2 nights, 2019-08-05/06 and 2019-08-06/07 UT (1.0 day); orbit open (24-hour arc). Matched to no known or posted object on 2026-12-23; positions submitted to the MPC (2026-12-18T21:17:43.827_0000CQky), not yet designated.
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-18'
 viewer: solar-orbit
 coords:
@@ -86,7 +86,9 @@ reported_to: MPC, submission 2026-12-18T21:17:43.827_0000CQky by F. Liao; not ye
 ---
 
 ## Plain-language summary
-Old telescope images taken for other science also catch faint bodies beyond Neptune. In archival images of the field of the globular cluster M55 (NGC 6809, programme 2019B-1003) we found one that matches no known object: a Kuiper belt object, probably 70 to 240 km across depending on its unknown reflectivity.
+A Kuiper belt object somewhere between 36 and 54 au from the Sun when it was seen in 2019, and probably 70 to 240 km across. We followed it for 1 day, too short to know how close to the Sun it comes or how long a lap takes. The orbit drawn here is a placeholder.
+
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Many archival programmes took long sequences of one field per night. An object at 40 au moves a few arcseconds per hour, so it appears as a short straight track within a night, below the depth of single-night survey catalogues. DSO0033 was found this way and followed to other nights.
@@ -101,3 +103,4 @@ DSO0033: 10 positions on 2 nights, 2019-08-05/06 and 2019-08-06/07 UT (1.0 day),
 The arc is 24 hours, so the MPC may not designate it. Other groups have reported objects from these exposures (2019 PK99, PL99, PS99, PU99); our positions of those agree with theirs, and this one is not among them. The positions were uploaded to the MPC by F. Liao (2026-12-18T21:17:43.827_0000CQky). The orbit shown in the viewer is a near-circular barycentric orbit that fits the uploaded rows (a soft prior on e picks it from the open family), for display only.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

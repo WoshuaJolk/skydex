@@ -1,0 +1,31 @@
+685 orbits, 40 pass, 21 with periods below 25 days, 17 of them with a position orbit
+6843893501273424768 38.6 pc P 0.3133 d ratio 2.39 star 0.41 companion at least 0.65
+3719202126535830912 38.6 pc P 0.6616 d ratio 1.40 star 0.78 companion at least 0.89
+6674686147888434944 45.4 pc P 1.1619 d ratio 1.37 star 0.35 companion at least 0.39 | period differs -0.0027 %, tilt 54, true mass 0.54 (0.49-0.63), companion light -0.060 +- 0.082, dwarf pair would give 0.92 NEW
+6803255276634099456 55.7 pc P 1.4834 d ratio 3.17 star 0.32 companion at least 0.57 | period differs +0.0049 %, tilt 98, true mass 0.58 (0.55-0.61), companion light -0.022 +- 0.057, dwarf pair would give 1.11
+4261885091414286336 70.7 pc P 1.5131 d ratio 2.02 star 0.42 companion at least 0.59 | period differs -0.0035 %, tilt 94, true mass 0.59 (0.57-0.62), companion light -0.043 +- 0.044, dwarf pair would give 0.48
+6147690946248757120 60.1 pc P 1.8671 d ratio 1.29 star 0.47 companion at least 0.51 | period differs +0.0012 %, tilt 79, true mass 0.53 (0.51-0.55), companion light -0.032 +- 0.043, dwarf pair would give 0.41 NEW
+2595081092068004736 40.0 pc P 1.9700 d ratio 4.04 star 0.28 companion at least 0.54
+5111424640348386944 40.7 pc P 2.0498 d ratio 3.95 star 0.30 companion at least 0.57 | period differs -0.0029 %, tilt 71, true mass 0.63 (0.60-0.65), companion light +0.054 +- 0.031, dwarf pair would give 2.08
+2247529727138219008 83.7 pc P 2.0713 d ratio 1.41 star 0.65 companion at least 0.77 | period differs -0.0012 %, tilt 108, true mass 0.83 (0.80-0.86), companion light -0.014 +- 0.025, dwarf pair would give 0.30
+5687798496872251776 90.0 pc P 2.5895 d ratio 1.16 star 0.49 companion at least 0.56 | period differs +0.0092 %, tilt 84, true mass 0.57 (0.53-0.62), companion light -0.053 +- 0.063, dwarf pair would give 0.40
+4092911285484114944 46.3 pc P 2.8560 d ratio 1.84 star 0.39 companion at least 0.51
+2210745153315950464 57.5 pc P 3.4035 d ratio 1.19 star 0.44 companion at least 0.49 | period differs -0.0023 %, tilt 62, true mass 0.59 (0.55-0.65), companion light +0.048 +- 0.038, dwarf pair would give 0.65
+504299189994290816 70.6 pc P 3.7084 d ratio 1.00 star 0.60 companion at least 0.58 | period differs -0.0024 %, tilt 114, true mass 0.67 (0.65-0.69), companion light -0.017 +- 0.012, dwarf pair would give 0.23
+5471856680920486144 60.6 pc P 5.3413 d ratio 1.36 star 0.34 companion at least 0.41 | period differs +0.0001 %, tilt 123, true mass 0.53 (0.49-0.59), companion light +0.004 +- 0.047, dwarf pair would give 1.03 NEW
+5639282237067225856 41.1 pc P 6.8501 d ratio 1.26 star 0.47 companion at least 0.49 | period differs -0.0032 %, tilt 112, true mass 0.55 (0.54-0.56), companion light -0.009 +- 0.012, dwarf pair would give 0.47 NEW
+1691738453404634368 49.3 pc P 7.2175 d ratio 1.73 star 0.38 companion at least 0.47 | period differs +0.0035 %, tilt 65, true mass 0.56 (0.54-0.58), companion light +0.022 +- 0.016, dwarf pair would give 0.81
+1670356422578282880 56.3 pc P 9.6094 d ratio 1.52 star 0.44 companion at least 0.51 | period differs -0.0026 %, tilt 74, true mass 0.54 (0.53-0.55), companion light -0.006 +- 0.017, dwarf pair would give 0.48
+5236878917104677888 95.9 pc P 11.0606 d ratio 1.60 star 0.58 companion at least 0.82 | period differs +0.0029 %, tilt 82, true mass 0.83 (0.76-0.89), companion light -0.002 +- 0.030, dwarf pair would give 0.62
+4634034799149154816 90.9 pc P 13.0690 d ratio 1.40 star 0.45 companion at least 0.52 | period differs +0.0093 %, tilt 73, true mass 0.56 (0.54-0.59), companion light -0.009 +- 0.021, dwarf pair would give 0.48
+479062099605699200 64.4 pc P 19.7097 d ratio 2.12 star 0.42 companion at least 0.58 | period differs -0.0012 %, tilt 109, true mass 0.64 (0.62-0.65), companion light +0.014 +- 0.010, dwarf pair would give 0.76
+1363118410960782720 78.8 pc P 22.0807 d ratio 1.01 star 0.48 companion at least 0.49 | period differs +0.0028 %, tilt 68, true mass 0.55 (0.52-0.58), companion light +0.001 +- 0.022, dwarf pair would give 0.36
+mean companion light -0.0000 +- 0.0049; true masses 0.53 to 0.83, median 0.57
+largest period difference 0.0093 %
+J2033-4612 orbit 1.162 d; strongest TESS period and its share in percent per sector: [(np.float64(1.16), 89), (np.float64(1.16), 88)]
+  ultraviolet: absolute magnitude 18.1, white dwarf at most 6088 to 6202 K
+J1210-4250 orbit 1.867 d; strongest TESS period and its share in percent per sector: [(np.float64(1.87), 98), (np.float64(1.87), 65), (np.float64(1.87), 93), (np.float64(1.87), 53), (np.float64(1.87), 75)]
+  ultraviolet: absolute magnitude 14.3, white dwarf at most 8193 to 8448 K
+J1040-2225 orbit 5.341 d; strongest TESS period and its share in percent per sector: [(np.float64(6.39), 52), (np.float64(7.01), 56), (np.float64(6.82), 20), (np.float64(6.64), 89), (np.float64(6.82), 47)]
+  ultraviolet: absolute magnitude 19.0, white dwarf at most 5791 to 5890 K
+J0844-3303 orbit 6.850 d; strongest TESS period and its share in percent per sector: [(np.float64(8.14), 97), (np.float64(8.7), 71), (np.float64(8.27), 68), (np.float64(8.01), 69), (np.float64(8.14), 47)]

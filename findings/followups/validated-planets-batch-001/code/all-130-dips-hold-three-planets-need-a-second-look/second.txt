@@ -1,0 +1,17 @@
+TIC 176963071.01   SPOC z 9.1, sectors 2, runs 6.6 6.2 | alias 5.44270 gain 40.5 || QLP gain -5.2
+TOI-5423.02        SPOC z 6.5, sectors 2, runs  | alias 3.39319 gain 99.0 || QLP gain -2.0
+TIC 211302379.02   SPOC z 5.7, sectors 2, runs 5.5 2.5 | alias 4.23730 gain 5.4 || QLP gain -1.5
+TIC 363779498.91   SPOC z 5.2, sectors 3, runs 2.0 4.8 | alias 9.24166 gain -3.4 || QLP gain -1.2
+TIC 457135306.01   SPOC z 8.2, sectors 3, runs 4.7 4.5 5.2 | alias 9.32705 gain 21.9 || QLP gain 0.5
+TIC 320929007.01   SPOC z 8.4, sectors 5, runs 3.2 5.3 3.9 4.4 | alias 6.01365 gain 20.3 || QLP gain 0.6
+TIC 253041428.01   SPOC z 9.2, sectors 2, runs 7.1 5.8 | alias 1.24595 gain 20.9 || QLP gain 0.6
+TOI-5715.01        SPOC z 8.7, sectors 9, runs 3.0 4.5 3.6 4.2 4.1 | alias 6.28209 gain 21.3 || QLP gain 0.7
+TOI-1449.91        SPOC z 8.3, sectors 9, runs 0.0 4.3 7.5 5.2 0.1 | alias 38.75234 gain 26.6 || QLP gain 1.2
+TIC 44741836.01    SPOC z 7.9, sectors 3, runs 6.4 4.7 | alias 2.91330 gain 18.4 || QLP gain 1.4
+TIC 142589416.02   SPOC z 8.6, sectors 9, runs 1.2 3.5 5.3 5.2 3.4 | alias 4.80479 gain 16.1 || QLP gain 2.2
+TIC 138934602.01   SPOC z 7.0, sectors 2, runs 4.4 5.6 | alias 1.16862 gain 6.2 || QLP gain 2.4
+TIC 18068144.01    SPOC z 8.1, sectors 3, runs 4.8 4.9 4.4 | alias 7.12595 gain 36.1 || QLP gain 2.5
+TIC 136971390.01   SPOC z 8.6, sectors 5, runs 5.5 5.4 3.8 2.3 | alias 2.15848 gain 14.8 || QLP gain 3.1
+TIC 3317218.01     SPOC z 7.1, sectors 9, runs 2.6 4.9 2.3 3.3 2.1 | alias 2.77457 gain 16.1 || QLP gain 3.2
+TIC 219434595.01   SPOC z 11.2, sectors 12, runs 3.0 5.0 4.7 5.9 3.7 5.1 | alias 2.99602 gain 39.5 || QLP gain 3.3
+TOI-7070.01        SPOC z 10.5, sectors 2, runs 8.3 6.6 | alias 4.45637 gain 46.8 || QLP gain 11.4

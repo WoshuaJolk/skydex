@@ -1,0 +1,16 @@
+nights 28 speeds 66 | 2003: [[2452852.6, -313.3, 7.6, -22.0, 15.2, 1.0], [2452854.7, -273.5, 24.5, -133.9, 49.0, 1.0]]
+g all 28 nights                      plain     lnodds   0.17  K [ 9.  14.3 20.9] P [ 4.23  5.69 10.11] ess 1524
+g all 28 nights                      shape     lnodds   2.12  K [14.7 24.6 30.9] P [4.01 4.09 5.28] ess 25
+g without the 82 s exposure (3 Aug 03) plain     lnodds   0.25  K [ 9.4 14.7 21.9] P [ 4.18  5.67 10.18] ess 1203
+g without the 82 s exposure (3 Aug 03) shape     lnodds   1.59  K [13.7 22.5 28.9] P [4.03 4.12 5.68] ess 39
+g without either 2003 night          plain     lnodds   0.14  K [ 8.5 13.6 19.4] P [4.7  5.67 7.38] ess 3174
+g without either 2003 night          shape     lnodds   0.80  K [10.  15.5 21.5] P [4.29 5.29 6.26] ess 1101
+leave one out (shape): lowest [(-0.2, np.float64(57224.6), np.float64(-47.0)), (0.65, np.float64(52852.6), np.float64(-22.0)), (1.06, np.float64(57917.8), np.float64(-15.0)), (1.1, np.float64(58035.5), np.float64(-55.0))] highest [(2.25, np.float64(58038.5), np.float64(-60.0)), (2.47, np.float64(56773.9), np.float64(-0.0)), (2.53, np.float64(54942.8), np.float64(-24.0))]
+nights 28 speeds 66 | 2003: [[2452852.6, -313.3, 7.6, -22.0, 15.2, 1.0], [2452854.7, -273.5, 24.5, -133.9, 49.0, 1.0]]
+h all 28 nights                      plain     lnodds   0.05  K [ 9.6 16.3 23. ] P [4.11 4.53 5.82] ess 1251
+h all 28 nights                      shape     lnodds   2.52  K [17.7 20.8 30.6] P [3.99 4.07 4.16] ess 42
+h without the 82 s exposure (3 Aug 03) plain     lnodds   0.16  K [10.  17.1 24.4] P [4.09 4.38 5.76] ess 848
+h without the 82 s exposure (3 Aug 03) shape     lnodds   1.96  K [16.6 20.6 30.6] P [3.99 4.08 4.23] ess 55
+h without either 2003 night          plain     lnodds   0.09  K [ 8.9 14.5 20.4] P [4.44 5.16 6.03] ess 3133
+h without either 2003 night          shape     lnodds   0.96  K [11.1 17.4 24.3] P [4.22 4.65 5.65] ess 1122
+leave one out (shape): lowest [(0.22, np.float64(57224.6), np.float64(-47.0)), (0.86, np.float64(52852.6), np.float64(-22.0)), (2.06, np.float64(58035.5), np.float64(-55.0)), (2.09, np.float64(52854.7), np.float64(-134.0))] highest [(3.29, np.float64(55093.5), np.float64(-22.0)), (3.41, np.float64(58038.5), np.float64(-60.0)), (4.01, np.float64(54942.8), np.float64(-24.0))]

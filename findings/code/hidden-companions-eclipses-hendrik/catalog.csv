@@ -1,5 +1,5 @@
 object,gaia_dr3,ra_deg,dec_deg,eclipse_period_d,depth_percent,gaia_dr4_orbit_d,reading,caveat
 TIC 73630660,5445079277818511872,155.238998,-37.090811,13.314,1.8,1001.5,triple system,pair of M dwarfs of about 0.5 solar masses each fits; period could be 26.63 d
 TIC 30738202,5330408392662508928,134.530271,-46.234749,73.3438,3.5,73.44,companion of an M4 dwarf,brown dwarf or second red dwarf
-TIC 178148775,3060862392584047232,113.575061,-2.801124,1.8683893,0.9,1101.8,triple system,only three timing points; period could be 3.7368 d
+TIC 178148775,3060862392584047232,113.575061,-2.801124,1.8683893,0.9,1101.8,triple system,only three timing points; published period 3.736736 d (Kostov et al. 2025)
 TIC 4933150,3107705367506061696,107.387693,-3.634583,1.53127,1.0,149.69,triple system of red dwarfs,period probably 3.0625 d; timing not yet modelled

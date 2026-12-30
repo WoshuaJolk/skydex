@@ -87,7 +87,7 @@ All three agree on the first four. SDSS J141733.52+114436.9 is weaker than in 20
 - [Jordan (2026)](https://doi.org/10.5281/zenodo.25663960) had measured two of the five before us, from Sloan spectra of the same days: CGCG 039-121 still strong in January 2025, SDSS J141733.52+114436.9 still weak in March 2024. Our results go the same way.
 - [Pulatova et al. (2025)](https://arxiv.org/abs/2507.21632) list both broad lines of CGCG 035-084 from a newer Sloan spectrum, probably one of those of March 2022. They don't speak of a change.
 - The change of SDSS J115953.39+051329.9 was published by [Guo et al. (2025)](https://arxiv.org/abs/2408.00402). [An et al. (2026)](https://doi.org/10.5281/zenodo.20622969) had the one of SDSS J141733.52+114436.9 before us and blame starlight.
-- No earlier list we checked calls ten of the 13 switched, and both returning centers are among these ten. That says little. The main database SIMBAD has 28 papers on CGCG 035-084, and by its title none speaks of such a change. For SDSS J130007.29+084154.9 it hasn't answered yet, and we made no new search for reports of a return.
+- No earlier list we checked calls ten of the 13 switched, and both returning centers are among these ten. That says little. The main database SIMBAD has 28 papers on CGCG 035-084 and 20 on SDSS J130007.29+084154.9, and by its title none speaks of such a change. We made no new search for reports of a return.
 
 ## What would settle it
 

@@ -1,9 +1,9 @@
 ---
 id: decam-2025-four-distant-worlds
-name: "Four trans-Neptunian objects: new twotino candidate TNO-CAND-22, new candidate TNO-CAND-21, and recoveries of 2015 FJ401 and 2019 CZ30"
+name: Four trans-Neptunian objects in DECam images
 batch_count: 4
-short_description: "Two possibly new trans-Neptunian objects, one in Neptune's 2:1 resonance, and recoveries of 2015 FJ401 and 2019 CZ30"
-claim: "Four trans-Neptunian objects (TNOs) measured in public DECam images from 2025-02-01 to 2025-03-10. TNO-CAND-22 (a 47.63 au, e 0.141, i 11.9 deg; observation arc 11.0 years, 2014-2025) librates in Neptune's 2:1 resonance in 10-million-year integrations, so it is a twotino. TNO-CAND-21 (39.7 au from the Sun, i 22.6 deg) has an observation arc of only 37 days. Neither matches a known object or unlinked tracklet we could find, so both are discovery candidates. 2015 FJ401 (cold classical; observation arc extended from 11 days to 10.0 years, including the unlinked 2017 tracklet GqrQ1K4) and 2019 CZ30 (near the 5:3 resonance; from 59 days to 6.1 years) are recoveries."
+short_description: "Two Kuiper belt object candidates, one in Neptune’s 2:1 resonance, and two recoveries"
+claim: "TNO-CAND-22 has an 11-year observation arc and a semimajor axis of 47.63 au consistent with a twotino orbit, while TNO-CAND-21 has a 37-day arc and remains unclassified. DECam recoveries extend the observation arcs of 2015 FJ401 and 2019 CZ30 to 10.0 and 6.1 years respectively."
 claim_type: "discovery candidates and recoveries"
 status: candidate
 kind: trans-neptunian-object
@@ -94,7 +94,8 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-We found four faint trans-Neptunian objects (TNOs, icy bodies beyond Neptune) by adding up public telescope images along their motion. Two match nothing in public lists and may be new. One of these, TNO-CAND-22, is a twotino: it averages one orbit for every two of Neptune. The other two are 2015 FJ401 and 2019 CZ30, whose published observations ended in 2015 and 2019.
+
+DECam images show two Kuiper belt candidates and extend the known orbits of 2015 FJ401 and 2019 CZ30. An 11-year observation arc places TNO-CAND-22 in Neptune’s 2:1 resonance, meaning it completes one orbit for every two of Neptune, while TNO-CAND-21 has only 37 days of observations.
 
 ## Introduction
 Resonant TNOs record how Neptune moved outward early on, and twotinos are among the less common kinds. Many TNOs are effectively lost because a short observation arc leaves the orbit uncertain. 2015 FJ401 had an arc of 11 days and an MPC semimajor axis of 81.1 au, and 2019 CZ30 had 59 days and 52.5 au.

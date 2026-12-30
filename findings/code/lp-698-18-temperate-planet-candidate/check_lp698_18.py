@@ -11,7 +11,8 @@ Method
   Every pixel gives its own reading. The pixels are combined with the weights that give the least noise, learned from all the
   other readings of the same sector, so that sky glow and pointing errors, which hit many pixels at once, cancel out.
   The star's image is a round spot, fitted to the average picture of each sector. With NASA's own star-image model in its place
-  (tried on sectors 55 and 82) the crossings come out at 1.22 +- 0.16 % instead of the 1.29 +- 0.17 % that this file gives for the two.
+  the crossings of all three sectors come out at 1.18 +- 0.14 % instead of the 1.24 +- 0.15 % that this file gives.
+  The transit of 27 August 2024 is left out: asteroid 6989 Hoshinosato was two to three pixels from the star.
   Fixed rules: 5 x 5 pixels; stretches with more than twice the sector's lowest noise are left out; no single reading counts for
   more than 4.5 times its noise in the blind search.
 Steps
@@ -34,6 +35,7 @@ URL = "https://mast.stsci.edu/tesscut/api/v0.1/astrocut?ra=%.6f&dec=%.6f&y=13&x=
 BAD = 4 | 8 | 16 | 32 | 128 | 16384              # quality flags that rule a picture out
 IN, NEAR, FAR = 0.45 / 24, 0.75 / 24, 5.0 / 24   # inside the dip; surroundings from NEAR to FAR (days)
 STEP = 0.25 / 24
+ASTEROID = 3550.003                               # 27 August 2024: asteroid 6989 (V = 16.9) passed 61" from the star during a transit; 6 hours each side are left out
 
 
 def rstd(x):
@@ -101,7 +103,7 @@ class Sector:
         near = np.array([np.median(f[a:b]) for a, b in zip(np.searchsorted(self.t, self.t - 0.15), np.searchsorted(self.t, self.t + 0.15))])
         self.good = np.abs(f - near) < 4.5 * rstd(f - near)          # flares and cosmic rays: single 10-minute points, both signs
         X = np.vstack([p[:, use].T, bk]); self.X = X - np.median(X, axis=1, keepdims=True); self.pattern = np.r_[g[use], 0.0]
-        self.grid = np.arange(self.t[0], self.t[-1], STEP); W, self.ok = reading_weights(self.t, self.good, self.grid); self.G = W @ self.X.T
+        self.grid = np.arange(self.t[0], self.t[-1], STEP); W, self.ok = reading_weights(self.t, self.good, self.grid); self.G = W @ self.X.T; self.ok &= np.abs(self.grid - ASTEROID) > 6 / 24
 
     def learn(self, avoid=()):
         """weights of the pixels, learned from the readings at least an hour away from the moments under test"""

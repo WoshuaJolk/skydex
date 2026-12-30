@@ -1,0 +1,8 @@
+plate.tsv stars 2706 with Gaia speed 2337 target S/N g 25.7 i 160.3 LAMOST 39.4 +- 4.2
+   all                                    n 1938 LAMOST - Gaia -3.9, scatter 6.3, error of the offset 0.2
+   same spectrograph                      n  119 LAMOST - Gaia -7.7, scatter 5.2, error of the offset 0.6
+   same spectrograph, colour 1.0-2.2      n   42 LAMOST - Gaia -7.6, scatter 3.8, error of the offset 0.7
+   all, S/N i within a factor 1.6         n  395 LAMOST - Gaia -3.6, scatter 4.9, error of the offset 0.3
+   all, S/N g within a factor 1.8         n  710 LAMOST - Gaia -3.6, scatter 5.0, error of the offset 0.2
+   all, S/N g below 10, colour 1-2.2      n  401 LAMOST - Gaia -4.3, scatter 7.8, error of the offset 0.5
+   all S/N i>40                           n 1401 LAMOST - Gaia -3.6, scatter 5.3, error of the offset 0.2

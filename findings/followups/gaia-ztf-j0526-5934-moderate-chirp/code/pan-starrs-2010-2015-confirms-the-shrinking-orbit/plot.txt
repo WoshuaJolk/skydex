@@ -1,0 +1,12 @@
+pts_ps1.csv 2011.71 late by -180 s against the constant clock, -32 +- 33 s against the final clock, 22 points
+pts_ps1.csv 2014.48 late by -58 s against the constant clock, -10 +- 12 s against the final clock, 27 points
+pts_gaia.csv 2015.80 late by -16 s against the constant clock, +0 +- 2 s against the final clock, 42 points
+pts_gaia.csv 2017.48 late by 8 s against the constant clock, -4 +- 3 s against the final clock, 29 points
+pts_gaia.csv 2019.09 late by 24 s against the constant clock, +0 +- 4 s against the final clock, 22 points
+pts_ztf.csv 2019.40 late by 33 s against the constant clock, +8 +- 3 s against the final clock, 360 points
+pts_ztf.csv 2020.64 late by 14 s against the constant clock, -8 +- 5 s against the final clock, 145 points
+pts_ztf.csv 2021.48 late by 2 s against the constant clock, -14 +- 6 s against the final clock, 132 points
+pts_ztf.csv 2022.68 late by 2 s against the constant clock, +2 +- 5 s against the final clock, 117 points
+pts_ztf.csv 2023.61 late by -22 s against the constant clock, -4 +- 6 s against the final clock, 111 points
+pts_ztf.csv 2024.55 late by -37 s against the constant clock, +4 +- 7 s against the final clock, 95 points
+pts_ztf.csv 2025.24 late by -61 s against the constant clock, +0 +- 8 s against the final clock, 73 points

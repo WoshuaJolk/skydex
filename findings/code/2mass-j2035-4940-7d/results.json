@@ -1,0 +1,193 @@
+{
+ "blind_test": {
+  "sectors": [
+   15,
+   16,
+   41,
+   55
+  ],
+  "loss": 0.401,
+  "error": 0.035,
+  "sigma": 11.6,
+  "scatter_at_other_times": 0.038,
+  "sigma_from_scatter": 10.4,
+  "other_times_as_deep": 0,
+  "other_times": 319
+ },
+ "fit": {
+  "period_days": 6.759758,
+  "period_error": 7e-06,
+  "mid_dip_bjd_tdb": 2460353.889,
+  "mid_dip_error": 0.0006,
+  "flat_hours": 0.37,
+  "flat_error": 0.1,
+  "whole_hours": 1.03,
+  "whole_error": 0.07,
+  "strength_sigma": 23.8
+ },
+ "depth": {
+  "mean": 0.51,
+  "error": 0.022,
+  "by_sector": {
+   "15": [
+    0.349,
+    0.114
+   ],
+   "16": [
+    0.407,
+    0.077
+   ],
+   "41": [
+    0.41,
+    0.061
+   ],
+   "55": [
+    0.438,
+    0.061
+   ],
+   "56": [
+    0.46,
+    0.063
+   ],
+   "75": [
+    0.646,
+    0.063
+   ],
+   "76": [
+    0.525,
+    0.073
+   ],
+   "82": [
+    0.66,
+    0.056
+   ],
+   "83": [
+    0.529,
+    0.058
+   ]
+  },
+  "chi2_one_depth": 20.4,
+  "degrees_of_freedom": 8,
+  "scatter_beyond_errors": 0.08
+ },
+ "even_dips": [
+  0.472,
+  0.029
+ ],
+ "odd_dips": [
+  0.558,
+  0.033
+ ],
+ "half_an_orbit_later": [
+  0.017,
+  0.021
+ ],
+ "second_eclipse_anywhere": {
+  "largest_loss": 0.073,
+  "error": 0.021,
+  "sigma": 3.4,
+  "phase": 0.488,
+  "largest_brightening_sigma": 4.0,
+  "scatter": 0.025
+ },
+ "single_dips": {
+  "covered": 33,
+  "above_2_sigma": 31,
+  "weakest": [
+   2458745.0666,
+   0.151,
+   0.135
+  ],
+  "chi2_one_depth": 53.5
+ },
+ "gaia": {
+  "readings": 89,
+  "within_one_hour_of_a_dip": [
+   {
+    "bjd": 2457663.49999,
+    "hours_from_mid_dip": -0.13,
+    "uncertainty_hours": 0.07,
+    "g_flux": 0.4932,
+    "g_error": 0.0162,
+    "rp_flux": 0.4348,
+    "rp_error": 0.0298
+   },
+   {
+    "bjd": 2457683.74863,
+    "hours_from_mid_dip": -0.86,
+    "uncertainty_hours": 0.07,
+    "g_flux": 1.054,
+    "g_error": 0.0165,
+    "rp_flux": 0.9524,
+    "rp_error": 0.0476
+   }
+  ],
+  "faintest_others": [
+   0.7773,
+   0.9132,
+   0.929
+  ]
+ },
+ "neowise": {
+  "readings": 463,
+  "within_one_hour_of_a_dip": [
+   {
+    "bjd": 2456811.75276,
+    "hours_from_mid_dip": -0.55,
+    "uncertainty_hours": 0.09,
+    "w1_flux": 1.005,
+    "w1_error": 0.043,
+    "w2_flux": 0.969,
+    "w2_error": 0.102
+   },
+   {
+    "bjd": 2457710.81358,
+    "hours_from_mid_dip": -0.24,
+    "uncertainty_hours": 0.07,
+    "w1_flux": 0.805,
+    "w1_error": 0.045,
+    "w2_flux": 0.826,
+    "w2_error": 0.107
+   }
+  ],
+  "half_an_orbit_after_a_dip": [
+   {
+    "hours": 0.27,
+    "w1_flux": 1.126,
+    "w1_error": 0.057,
+    "w2_flux": 0.949,
+    "w2_error": 0.118
+   },
+   {
+    "hours": -0.47,
+    "w1_flux": 1.141,
+    "w1_error": 0.065,
+    "w2_flux": 0.877,
+    "w2_error": 0.141
+   },
+   {
+    "hours": 0.3,
+    "w1_flux": 0.93,
+    "w1_error": 0.048,
+    "w2_flux": 1.22,
+    "w2_error": 0.142
+   },
+   {
+    "hours": -0.28,
+    "w1_flux": 0.89,
+    "w1_error": 0.047,
+    "w2_flux": 1.008,
+    "w2_error": 0.135
+   }
+  ],
+  "usual_scatter_w1": 0.082
+ },
+ "next_dips_utc": [
+  "2027-01-02 21:51:00",
+  "2027-01-09 16:05:00",
+  "2027-01-16 10:19:00",
+  "2027-01-23 04:33:00",
+  "2027-01-29 22:47:00"
+ ],
+ "next_dip_error_minutes": 2.5
+}

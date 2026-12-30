@@ -1,0 +1,4 @@
+real: planet alone, activity alone, planet added to activity [ 9.3 15.3  0.6]
+indicators shifted 40 | medians 9.3 -0.4 9.3 | activity gain >= real: 0 | activity beats planet by the real margin (6): 0 | planet alone gain >= 9.3: 0 | planet on top <= 0.7: 0
+planet, no activity 40 | medians 9.9 -0.2 8.8 | activity gain >= real: 0 | activity beats planet by the real margin (6): 0 | planet alone gain >= 9.3: 22 | planet on top <= 0.7: 0
+activity, no planet 40 | medians 2.1 12.5 1.0 | activity gain >= real: 13 | activity beats planet by the real margin (6): 32 | planet alone gain >= 9.3: 2 | planet on top <= 0.7: 15

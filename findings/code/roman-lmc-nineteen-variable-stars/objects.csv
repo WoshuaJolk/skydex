@@ -1,0 +1,20 @@
+id,ra_deg,dec_deg,f146_flux_ujy_raw,f146_ab,range_mag,shape,minimum_spacing_h,orbit_h,orbit_basis,unused_images,repeat_corr,catalogue_images,catalogue_corr,already_listed_as
+RLMC-161248662054610,80.6243328,-69.4538994,11.4,20.99,0.57,single dip,,,,130,0.917,341,0.89,
+RLMC-161303882053074,80.6519489,-69.4692535,19.108,20.43,0.28,single dip,,,,130,0.958,243,0.52,
+RLMC-161232762049467,80.6163828,-69.5053288,26.299,20.08,0.22,smooth,11.91,,,130,0.914,1,,
+RLMC-160684682048459,80.3423483,-69.5154052,3.096,22.4,0.8,contact or eclipsing binary-like,4.98,9.95,minima of unequal depth,130,0.936,300,0.83,
+RLMC-160841242048338,80.4206274,-69.516618,2.201,22.78,0.75,contact or eclipsing binary-like,4.24,8.49,minima of unequal depth,130,0.915,0,,"Wang et al. 2025 (JWST) no. 71, EW, 4.2516 h"
+RLMC-160983362052887,80.4916855,-69.4711298,3.279,22.34,0.53,contact or eclipsing binary-like,4.13,8.26,assumed: two alike minima per orbit,130,0.923,282,0.84,"Wang et al. 2025 (JWST) no. 223, ROT, 6.7684 h"
+RLMC-161058222045408,80.5291142,-69.5459118,2.67,22.57,0.52,contact or eclipsing binary-like,4.12,8.24,assumed: two alike minima per orbit,130,0.941,76,0.47,
+RLMC-161252082044850,80.6260482,-69.5514918,2.447,22.66,0.53,contact or eclipsing binary-like,4.02,8.03,assumed: two alike minima per orbit,130,0.909,5,,
+RLMC-161157062054787,80.5785301,-69.4521286,1.44,23.24,0.77,contact or eclipsing binary-like,3.54,7.07,assumed: two alike minima per orbit,97,0.879,0,,
+RLMC-160668342046303,80.3341752,-69.5369658,3.261,22.35,0.47,contact or eclipsing binary-like,4.32,8.64,minima of unequal depth,130,0.929,122,0.74,
+RLMC-160622802046005,80.3114016,-69.5399428,9.111,21.23,0.17,dips,9.4,18.81,minima of unequal depth,130,0.877,648,0.9,
+RLMC-160990862055694,80.4954353,-69.4430566,2.832,22.5,0.48,dips,6.24,12.49,assumed: two alike minima per orbit,130,0.879,123,0.24,
+RLMC-160985342050332,80.4926711,-69.4966755,1.346,23.31,1.01,contact or eclipsing binary-like,3.59,7.18,assumed: two alike minima per orbit,78,0.86,0,,"Wang et al. 2025 (JWST) no. 58, EW, 3.5821 h"
+RLMC-161113142045113,80.5565773,-69.5488634,2.622,22.59,0.51,single dip,,,,130,0.942,3,,
+RLMC-160686002050023,80.3430095,-69.4997693,9.741,21.16,0.3,single dip,,,,130,0.966,204,0.37,
+RLMC-161004502054487,80.5022515,-69.4551224,0.823,23.84,1.24,dips,6.96,13.93,minima of unequal depth,130,0.928,0,,
+RLMC-161102902047015,80.5514539,-69.5298469,3.461,22.28,0.46,dips,10.01,20.03,assumed: two alike minima per orbit,105,0.954,353,0.67,
+RLMC-160901662049040,80.4508303,-69.5095974,3.647,22.23,0.36,single dip,,,,130,0.961,556,0.59,
+RLMC-161044822054403,80.522416,-69.4559652,2.778,22.52,0.41,dips,11.89,23.78,minima of unequal depth,130,0.928,144,0.31,

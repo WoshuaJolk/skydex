@@ -5,7 +5,7 @@ batch_count: null          # Optional integer >= 2 for catalog/batch submissions
 short_description: "Plain-English one-liner shown under the title (e.g. '600 km dwarf planet twice as far as Pluto')"
 claim: One-sentence statement of the finding
 claim_type: new discovery  # e.g. new discovery, link, recovery, precovery, confirmation, null-result
-kind: unknown              # completely open-ended: anything in astronomy
+kind: unknown              # pick one from "Which one fits your find" in report-astro-discovery.md, or write your own if none fits (leave out "candidate")
 # uat:                     # Optional (recommended): 1-4 Unified Astronomy Thesaurus (UAT) concepts or numeric IDs (https://vocabs.ardc.edu.au/viewById/119)
 #   - Trans-Neptunian objects
 #   - Dwarf planets
@@ -19,11 +19,12 @@ moving: false              # set true for Solar System bodies so dedup uses a wi
 discoverer: "Your Name (@github-handle)"
 discovered_date: "YYYY-MM-DD"
 
+# To make the graphic, copy a recipe from "Make the graphic" in report-astro-discovery.md.
 # Declare the right-hand panel for skydex.org/<id> (cutout goes on the left automatically):
 #   solar-orbit  -> 3D Solar System view: single orbit (viewer_data.el + obs_jd), multi-orbit batch (viewer_data.orbits or viewer_data.orbits_file CSV/JSON), unlinked dots (viewer_data.dots), or any combination
-#   data-plot    -> real measured graph: light curve, SED, spectrum, residuals (supply viewer_data.plot.series)
+#   data-plot    -> real measured graph: light curve, SED, spectrum, residuals (run scripts/chart.py, which fills in viewer_data.plot for you)
 #   sky-cutout   -> real telescope plate(s) only (auto-fetches PS1 / Legacy DR10 / DSS2 / unWISE from coords)
-#   sky-map      -> Mollweide all-sky footprints & points (supply viewer_data.sky_map)
+#   sky-map      -> Mollweide all-sky footprints & points (viewer_data.sky_map, with points as ra and dec)
 #   figure       -> author-supplied compressed PNG/WebP/SVG figure (supply images.figure <= 150 KB)
 viewer: data-plot
 

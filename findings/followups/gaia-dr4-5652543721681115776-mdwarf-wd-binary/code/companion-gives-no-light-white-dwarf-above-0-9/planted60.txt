@@ -1,0 +1,6 @@
+our star, passes alone, width 45: light 0.000 (0.000 to 0.011)
+true image width 60, planted light 0.00: found 0.000 (0.000 to 0.030), found below .003 in 58%, no light costs more than 4 in 2%
+true image width 60, planted light 0.03: found 0.020 (0.000 to 0.045), found below .003 in 36%, no light costs more than 4 in 9%
+true image width 60, planted light 0.05: found 0.030 (0.000 to 0.060), found below .003 in 29%, no light costs more than 4 in 9%
+true image width 60, planted light 0.08: found 0.045 (0.000 to 0.080), found below .003 in 22%, no light costs more than 4 in 16%
+true image width 60, planted light 0.12: found 0.060 (0.020 to 0.100), found below .003 in 9%, no light costs more than 4 in 31%

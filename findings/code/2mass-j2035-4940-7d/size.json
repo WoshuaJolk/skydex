@@ -1,0 +1,111 @@
+{
+ "note": "percentiles 2.5, 16, 50, 84, 97.5; circular orbit",
+ "light companion (total 0.085 solar masses)": {
+  "steps": [
+   2816,
+   2760
+  ],
+  "companion_radius_in_each_chain": [
+   [
+    0.662,
+    0.719,
+    0.852
+   ],
+   [
+    0.659,
+    0.719,
+    0.843
+   ]
+  ],
+  "size_ratio": [
+   0.667,
+   0.687,
+   0.747,
+   0.952,
+   1.229
+  ],
+  "closest_approach": [
+   0.014,
+   0.097,
+   0.36,
+   0.697,
+   1.04
+  ],
+  "dwarf_radius_sun": [
+   0.081,
+   0.09,
+   0.097,
+   0.102,
+   0.108
+  ],
+  "companion_radius_jupiter": [
+   0.625,
+   0.66,
+   0.719,
+   0.847,
+   1.008
+  ],
+  "first_to_last_contact_hours": [
+   1.194,
+   1.247,
+   1.304,
+   1.364,
+   1.425
+  ],
+  "sigma_too_short_for_this_dwarf": 2.6
+ },
+ "heavy companion (total 0.15 solar masses)": {
+  "steps": [
+   2716,
+   2673
+  ],
+  "companion_radius_in_each_chain": [
+   [
+    0.822,
+    1.027,
+    1.229
+   ],
+   [
+    0.846,
+    1.035,
+    1.245
+   ]
+  ],
+  "size_ratio": [
+   0.682,
+   0.769,
+   1.034,
+   1.357,
+   1.826
+  ],
+  "closest_approach": [
+   0.038,
+   0.357,
+   0.778,
+   1.154,
+   1.606
+  ],
+  "dwarf_radius_sun": [
+   0.082,
+   0.093,
+   0.103,
+   0.113,
+   0.121
+  ],
+  "companion_radius_jupiter": [
+   0.753,
+   0.833,
+   1.031,
+   1.237,
+   1.473
+  ],
+  "first_to_last_contact_hours": [
+   1.136,
+   1.194,
+   1.248,
+   1.303,
+   1.356
+  ],
+  "sigma_too_short_for_this_dwarf": 1.6
+ }
+}

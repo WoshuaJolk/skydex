@@ -1,0 +1,5 @@
+year,telescope,when,photons,flux,flux_error,times_2011_2013,times_error
+2012.52,XMM,30 April 2011 and 18 September 2013 joined,,1.08,0.22,1.00,0.20
+2020.27,eROSITA,7 and 8 April 2020 (first pass),7.7,5.71,2.30,5.3,2.1
+2020.77,eROSITA,"average of three passes, April 2020 to spring 2021",20.7,5.02,1.17,4.6,1.1
+2024.62,Einstein Probe,14 August 2024 20:06 UTC,60,52.9,7.2,49,6.6

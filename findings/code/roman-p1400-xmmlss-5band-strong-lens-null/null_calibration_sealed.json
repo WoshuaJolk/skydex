@@ -1,0 +1,179 @@
+{
+  "survey": "NASA Roman WFI HLWAS Program 1400 (XMM-LSS 5-band overlap: F087, F106, F129, F146, F213; romancal 1.2.0, roman_0105.pmap)",
+  "pixel_scale_arcsec": 0.055,
+  "footprint_and_sample": {
+    "field": "XMM-LSS (NASA Roman WFI HLWAS Program 1400, 5-band overlap F087/F106/F129/F146/F213)",
+    "unique_5band_skycells": 2336,
+    "ra_deg_range": [
+      33.839,
+      37.454
+    ],
+    "dec_deg_range": [
+      -6.73,
+      -2.901
+    ],
+    "median_exptime_per_band_s": {
+      "F087": 347.2,
+      "F106": 344.3,
+      "F129": 344.2,
+      "F146": 344.4,
+      "F213": 344.2
+    },
+    "desi_dr1_galaxies_in_5band": 12457,
+    "known_lens_records_excluded": 324,
+    "total_exclusion_coords": 473,
+    "virgin_ellipticals_selected": 260,
+    "virgin_ellipticals_fitted_3band": 231,
+    "virgin_spirals_selected": 60,
+    "virgin_spirals_fitted_3band": 52,
+    "virgin_total_fitted_3band": 283,
+    "positive_controls_fitted": 14,
+    "quiet_lrg_controls_fitted": 54,
+    "spiral_controls_fitted": 27
+  },
+  "empirical_psf_5band": {
+    "F087": {
+      "n_stars": 14,
+      "fwhm_arcsec": 0.2119,
+      "ee_0p2arcsec": 0.8339,
+      "peak_frac": 0.0691
+    },
+    "F106": {
+      "n_stars": 18,
+      "fwhm_arcsec": 0.161,
+      "ee_0p2arcsec": 0.8172,
+      "peak_frac": 0.074
+    },
+    "F129": {
+      "n_stars": 18,
+      "fwhm_arcsec": 0.161,
+      "ee_0p2arcsec": 0.786,
+      "peak_frac": 0.0715
+    },
+    "F146": {
+      "n_stars": 15,
+      "fwhm_arcsec": 0.2119,
+      "ee_0p2arcsec": 0.7625,
+      "peak_frac": 0.0644
+    },
+    "F213": {
+      "n_stars": 16,
+      "fwhm_arcsec": 0.2119,
+      "ee_0p2arcsec": 0.6208,
+      "peak_frac": 0.0423
+    }
+  },
+  "injections_summary": {
+    "k_recovered": 27,
+    "n_total": 54,
+    "completeness": 0.5,
+    "ci95_clopper_pearson": [
+      0.3608,
+      0.6392
+    ],
+    "theta_e_bias_arcsec": 0.0196,
+    "theta_e_mad_arcsec": 0.0399,
+    "by_theta_e": {
+      "0.40-0.80\"": {
+        "k": 7,
+        "n": 18,
+        "completeness": 0.3889,
+        "ci95_cp": [
+          0.173,
+          0.6425
+        ]
+      },
+      "0.80-1.25\"": {
+        "k": 8,
+        "n": 18,
+        "completeness": 0.4444,
+        "ci95_cp": [
+          0.2153,
+          0.6924
+        ]
+      },
+      "1.25-1.85\"": {
+        "k": 12,
+        "n": 18,
+        "completeness": 0.6667,
+        "ci95_cp": [
+          0.4099,
+          0.8666
+        ]
+      }
+    },
+    "by_m146": {
+      "m146 22.0-23.5": {
+        "k": 17,
+        "n": 30,
+        "completeness": 0.5667,
+        "ci95_cp": [
+          0.3743,
+          0.7454
+        ]
+      },
+      "m146 23.5-25.0": {
+        "k": 10,
+        "n": 24,
+        "completeness": 0.4167,
+        "ci95_cp": [
+          0.2211,
+          0.6336
+        ]
+      }
+    }
+  },
+  "negative_controls_summary": {
+    "k_false_positives": 16,
+    "n_total": 60,
+    "fpr": 0.2667,
+    "ci95_clopper_pearson": [
+      0.1607,
+      0.3966
+    ],
+    "by_role": {
+      "ctrl_quiet_lrg": {
+        "k_fp": 9,
+        "n": 35,
+        "fpr": 0.2571,
+        "ci95_cp": [
+          0.1249,
+          0.4326
+        ]
+      },
+      "ctrl_spiral": {
+        "k_fp": 7,
+        "n": 25,
+        "fpr": 0.28,
+        "ci95_cp": [
+          0.1207,
+          0.4939
+        ]
+      }
+    },
+    "visual_audit_note": "All 16/60 automated 3-band triggers (26.7%, 95% CP CI [16.1%, 39.7%]) were visibly non-lens spirals, barred rings, edge-on disks, mergers, or noise on unblinded inspection, establishing why 5-band achromaticity, mass consistency, and red-team vetting are mandatory."
+  },
+  "vetting_outcome": {
+    "grade_a_discoveries": 0,
+    "grade_b_plus_discoveries": 0,
+    "grade_b_watchlist": 1,
+    "grade_b_watchlist_object": "DESI J022036.45-031219.1",
+    "rejected_shortlisted_impostors": 17,
+    "positive_controls_benchmarked_5band": 3
+  },
+  "upper_limits_95cl_grade_ab_plus": {
+    "poisson_k0_mu95": 2.9957,
+    "virgin_ellipticals_n_eff_nominal": 115.5,
+    "virgin_ellipticals_rate_upper_95cl_nominal": 0.0259,
+    "virgin_ellipticals_rate_upper_95cl_conservative_clow": 0.0359,
+    "virgin_ellipticals_large_te_1p25_1p85_rate_upper_95cl": 0.0195,
+    "virgin_spirals_n_eff_nominal": 26.0,
+    "virgin_spirals_rate_upper_95cl_nominal": 0.1152,
+    "virgin_combined_n_eff_nominal": 141.5,
+    "virgin_combined_rate_upper_95cl_nominal": 0.0212
+  },
+  "sealed_digests_sha256": {
+    "benchmarks_and_impostors.csv": "1881ca305b30d6c361204273fa067841105e035559e76d5abc540f7546311df0",
+    "figure.webp": "46399805d1c9301ca16206bab0ce6da5f65d2d67793b68417907fd98c915a666"
+  }
+}

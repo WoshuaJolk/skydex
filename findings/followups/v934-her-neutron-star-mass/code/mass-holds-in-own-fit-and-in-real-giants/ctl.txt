@@ -1,0 +1,41 @@
+as published by Gaia       chi2 329.6 noise 0.048 P 12.20 y e 0.287 tilt 12.5 orbit 7.009 mas parallax 1.789 | neutron star 1.608
+parallax shift 0.000       chi2 316.3 noise 0.055 P 12.20 y e 0.288 tilt 12.1 orbit 6.995 mas parallax 1.738 | neutron star 1.675
+parallax shift 0.030       chi2 325.1 noise 0.051 P 12.20 y e 0.287 tilt 12.3 orbit 7.004 mas parallax 1.768 | neutron star 1.636
+parallax shift 0.080       chi2 325.0 noise 0.051 P 12.20 y e 0.288 tilt 12.7 orbit 7.010 mas parallax 1.817 | neutron star 1.571
+speed swing x 0.80         chi2 267.6 noise 0.048 P 12.21 y e 0.290 tilt 15.6 orbit 7.092 mas parallax 1.788 | neutron star 1.637
+speed swing x 0.90         chi2 308.1 noise 0.048 P 12.21 y e 0.288 tilt 14.0 orbit 7.046 mas parallax 1.788 | neutron star 1.620
+speed swing x 1.10         chi2 317.5 noise 0.048 P 12.19 y e 0.286 tilt 11.2 orbit 6.998 mas parallax 1.790 | neutron star 1.604
+speed swing x 1.20         chi2 301.6 noise 0.048 P 12.20 y e 0.284 tilt 10.1 orbit 6.995 mas parallax 1.790 | neutron star 1.602
+without Gaia speeds        chi2 253.0 noise 0.048 P 12.12 y e 0.281 tilt 10.2 orbit 6.981 mas parallax 1.791 | neutron star 1.607
+without CfA speeds         chi2 251.8 noise 0.048 P 11.87 y e 0.278 tilt 12.7 orbit 6.859 mas parallax 1.788 | neutron star 1.600
+first half of the passes   chi2 274.4 noise 0.033 P 12.20 y e 0.323 tilt 12.8 orbit 6.573 mas parallax 1.777 | neutron star 1.476
+second half                chi2 276.2 noise 0.066 P 12.20 y e 0.337 tilt 11.2 orbit 7.400 mas parallax 1.784 | neutron star 1.755
+plain noise: orbit 6.995 +- 0.085 mas, parallax 1.791 +- 0.015, mass 1.603 +- 0.033
+planted: P 12.20 orbit 7.009 parallax 1.789 tilt 12.49 mass 1.608
+  996955097308592128 passes 52 own parallax 1.86 own noise 0.042 mas, after planting 0.046 | P 12.24 orbit 7.061 parallax 1.787 tilt 12.4 mass 1.623
+  2291642889557107200 passes 41 own parallax 1.61 own noise 0.020 mas, after planting 0.016 | P 12.17 orbit 6.912 parallax 1.786 tilt 12.9 mass 1.583
+  843412009339989632 passes 81 own parallax 1.63 own noise 0.046 mas, after planting 0.046 | P 12.18 orbit 6.972 parallax 1.782 tilt 11.9 mass 1.608
+  1796428246887247744 passes 105 own parallax 1.86 own noise 0.186 mas, after planting 0.093 | P 12.15 orbit 9.957 parallax 1.806 tilt 8.9 mass 2.802
+  1598325216819835136 passes 61 own parallax 1.83 own noise 0.033 mas, after planting 0.034 | P 12.22 orbit 7.010 parallax 1.790 tilt 12.1 mass 1.605
+  1972914775277980288 passes 71 own parallax 1.52 own noise 0.026 mas, after planting 0.025 | P 12.37 orbit 7.027 parallax 1.791 tilt 12.4 mass 1.589
+  2863910894786954496 passes 58 own parallax 2.01 own noise 0.053 mas, after planting 0.053 | P 12.47 orbit 7.276 parallax 1.778 tilt 12.0 mass 1.680
+  3064013352388508288 passes 41 own parallax 1.76 own noise 0.039 mas, after planting 0.041 | P 12.16 orbit 6.938 parallax 1.790 tilt 13.0 mass 1.588
+  1259517786825961472 passes 91 own parallax 2.20 own noise 0.051 mas, after planting 0.051 | P 12.16 orbit 6.971 parallax 1.789 tilt 12.5 mass 1.600
+  346833250697120768 passes 43 own parallax 1.76 own noise 0.011 mas, after planting 0.014 | P 12.34 orbit 7.209 parallax 1.791 tilt 12.2 mass 1.655
+  3818414909000687488 passes 52 own parallax 1.83 own noise 0.023 mas, after planting 0.026 | P 12.15 orbit 7.010 parallax 1.788 tilt 12.4 mass 1.616
+  2118309313845624960 passes 48 own parallax 1.73 own noise 0.048 mas, after planting 0.051 | P 12.12 orbit 6.986 parallax 1.792 tilt 12.7 mass 1.607
+  2713885419393364096 passes 61 own parallax 2.18 own noise 0.046 mas, after planting 0.048 | P 12.07 orbit 6.977 parallax 1.788 tilt 12.6 mass 1.615
+  2295648444776621696 passes 50 own parallax 1.75 own noise 0.053 mas, after planting 0.051 | P 12.14 orbit 6.974 parallax 1.784 tilt 12.2 mass 1.610
+  2238173089345142144 passes 60 own parallax 2.00 own noise 0.042 mas, after planting 0.044 | P 12.20 orbit 7.030 parallax 1.786 tilt 12.3 mass 1.619
+  3231966193072146688 passes 50 own parallax 1.51 own noise 0.000 mas, after planting 0.000 | P 12.26 orbit 7.003 parallax 1.788 tilt 11.7 mass 1.600
+  1795909483555556608 passes 42 own parallax 1.55 own noise 0.010 mas, after planting 0.009 | P 12.28 orbit 7.259 parallax 1.797 tilt 12.3 mass 1.673
+  1248126124807870848 passes 47 own parallax 1.39 own noise 0.003 mas, after planting 0.007 | P 12.19 orbit 6.915 parallax 1.786 tilt 12.7 mass 1.580
+  1340879654417316096 passes 61 own parallax 1.68 own noise 0.037 mas, after planting 0.041 | P 12.23 orbit 7.034 parallax 1.790 tilt 12.4 mass 1.611
+  2100727362705844608 passes 73 own parallax 2.12 own noise 0.044 mas, after planting 0.046 | P 12.17 orbit 7.003 parallax 1.790 tilt 12.5 mass 1.609
+  924204158109552640 passes 44 own parallax 1.70 own noise 0.036 mas, after planting 0.039 | P 12.24 orbit 7.047 parallax 1.786 tilt 12.7 mass 1.619
+  957705349695457536 passes 46 own parallax 2.00 own noise 0.000 mas, after planting 0.000 | P 12.17 orbit 7.168 parallax 1.793 tilt 12.0 mass 1.661
+  4471572438501423488 passes 41 own parallax 1.80 own noise 0.000 mas, after planting 0.012 | P 12.15 orbit 7.122 parallax 1.793 tilt 12.3 mass 1.649
+   orbit     mean 7.168, median 7.010, scatter 0.616, 16-84% 6.972 to 7.188
+   parallax  mean 1.789, median 1.789, scatter 0.005, 16-84% 1.786 to 1.792
+   tilt      mean 12.227, median 12.381, scatter 0.786, 16-84% 12.003 to 12.707
+   mass      mean 1.670, median 1.611, scatter 0.248, 16-84% 1.595 to 1.658

@@ -1,0 +1,38 @@
+
+## HARPS n 25
+None | no planet: dlnL 0.0 noise(rot,H,C) [12.8  2.   5. ]
+    P=4650: dlnL 4.8 K 39.3+-15.7 P 4650 peak -20 noise(rot,H,C) [7.1 4.3 5. ]
+    best P: dlnL 4.8 K 43.6+-17.3 P 4992 peak 152 noise(rot,H,C) [7.  4.3 5. ]
+fwhm | no planet: dlnL 11.3 slope 0.377+-0.047 noise(rot,H,C) [4.  4.2 5. ]
+    P=4650: dlnL 11.3 slope 0.375+-0.086 K 0.1+-8.2 P 4650 peak 541 noise(rot,H,C) [4.  4.2 5. ]
+    best P: dlnL 13.6 slope 0.357+-0.046 K 5.2+-2.1 P 1182 peak -60 noise(rot,H,C) [2.7 4.2 5. ]
+S | no planet: dlnL 6.0 slope 515+-88 noise(rot,H,C) [4.9 4.8 5. ]
+    P=4650: dlnL 7.3 slope 380+-1.4e+02 K 21.9+-13.4 P 4650 peak -145 noise(rot,H,C) [4.7 4.7 5. ]
+    best P: dlnL 8.0 slope 530+-1.4e+02 K 5.9+-3.6 P 852 peak -57 noise(rot,H,C) [3.5 4.9 5. ]
+
+## paper data n 51
+None | no planet: dlnL 0.0 noise(rot,H,C) [10.2  3.2  2.8]
+    P=4650: dlnL 9.2 K 28.7+-5.9 P 4650 peak 84 noise(rot,H,C) [5.5 4.9 3.3]
+    best P: dlnL 9.2 K 29.1+-6.0 P 4676 peak 91 noise(rot,H,C) [5.5 4.9 3.3]
+fwhm | no planet: dlnL 1.9 slope 0.0344+-0.017 noise(rot,H,C) [9.  3.7 3.3]
+    P=4650: dlnL 10.2 slope 0.0224+-0.015 K 26.3+-5.9 P 4650 peak 88 noise(rot,H,C) [5.2 4.8 3.4]
+    best P: dlnL 10.2 slope 0.0224+-0.015 K 26.7+-6.0 P 4676 peak 95 noise(rot,H,C) [5.2 4.8 3.4]
+
+## archive (HARPS+CORALIE 1999-2024) n 67
+None | no planet: dlnL 0.0 noise(rot,H,C) [11.7  2.6  2.6]
+    P=4650: dlnL 2.7 K 8.9+-3.8 P 4650 peak 1680 noise(rot,H,C) [11.   2.8  2.7]
+    best P: dlnL 6.4 K 9.8+-2.5 P 3598 peak 332 noise(rot,H,C) [9.6 3.6 2.8]
+fwhm | no planet: dlnL 2.9 slope 0.121+-0.048 noise(rot,H,C) [10.9  2.4  3.3]
+    P=4650: dlnL 6.5 slope 0.137+-0.046 K 9.7+-3.5 P 4650 peak 1761 noise(rot,H,C) [9.8 2.7 3.8]
+    best P: dlnL 9.0 slope 0.104+-0.043 K 9.1+-2.4 P 3598 peak 257 noise(rot,H,C) [8.8 3.3 3.6]
+S | no planet: dlnL 0.4 slope 75.4+-57 noise(rot,H,C) [10.7  3.3  4.2]
+    P=4650: dlnL 3.0 slope 51+-56 K 8.4+-3.7 P 4650 peak 1713 noise(rot,H,C) [10.6  3.   3.3]
+    best P: dlnL 6.5 slope 28+-53 K 9.5+-2.6 P 3598 peak 335 noise(rot,H,C) [9.4 3.6 3.1]
+
+## all n 93
+None | no planet: dlnL 0.0 noise(rot,H,C) [10.8  3.1  3. ]
+    P=4650: dlnL 1.6 K 5.7+-3.3 P 4650 peak 1658 noise(rot,H,C) [10.4  3.3  2.5]
+    best P: dlnL 7.0 K 9.3+-2.3 P 3598 peak 250 noise(rot,H,C) [8.9 3.9 2.8]
+fwhm | no planet: dlnL 1.8 slope 0.0311+-0.016 noise(rot,H,C) [10.2  3.2  2.7]
+    P=4650: dlnL 3.6 slope 0.0341+-0.016 K 6.1+-3.2 P 4650 peak 1708 noise(rot,H,C) [9.8 3.3 2.8]
+    best P: dlnL 8.7 slope 0.0296+-0.015 K 9.0+-2.2 P 3598 peak 238 noise(rot,H,C) [8.3 4.  3.2]

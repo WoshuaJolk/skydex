@@ -1,7 +1,7 @@
 ---
 id: dso0242-outer-belt-low-tilt-tno-2004-2025
 name: DSO0242
-short_description: 'Rare calm orbit beyond the edge of the main Kuiper belt: 45 to 56 au, tilt under 5°, seen over 21 years'
+short_description: "Object beyond the main Kuiper belt on a flat, nearly circular orbit: 45 to 56 au, tilt 4.9°"
 claim: 'Candidate low-inclination object beyond the main Kuiper belt DSO0242: a 50.36 au, e 0.106, i 4.86°, H_V about 5.6 (roughly 230-500 km), measured in 7 single archival exposures on 3 nights, 2004-12-15 to 2025-12-21 (21.0 years, three seasons). No match to a known object. The unidentified MPC tracklet AC0180 (CFHT, 2004-12-15) belongs to it. Positions submitted to the MPC (2026-12-26T11:26:05.087_0000CSDl), not yet designated.'
 claim_type: new discovery
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-24'
 viewer: solar-orbit
 coords:
@@ -91,11 +91,9 @@ reported_to: MPC, submission 2026-12-26T11:26:05.087_0000CSDl by F. Liao; not ye
 ---
 
 ## Plain-language summary
-The main Kuiper belt thins out sharply near 48 au, and why it stops there is an open question. This object lives mostly past that edge, on a calm path: nearly circular, almost flat (tilt under 5 degrees) and never closer to the Sun than 45 au.
+An object that orbits mostly beyond the main Kuiper belt, which thins out near 48 au. It is probably 230 to 500 km across. Only one known object, 2014 UT228, has a similar orbit, and it is much fainter. This one moves between 45.0 and 55.7 au from the Sun, tilted 4.9°, in about 357 years. It is 47 au away now. The images span 21 years.
 
-It goes around once every 357 years between 45.0 and 55.7 au and is 47 au away now, slowly moving out. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). It is also fairly large, probably 230 to 500 km across, and reddish.
-
-Such orbits are almost unknown. In the MPC list of distant objects (2026-12-26), counting only those seen in at least two seasons, only one object, 2014 UT228, has a similar combination (average distance 48.5 to 55 au, never closer than 44 au, tilt under 8 degrees), and it is much fainter. Objects that stay this far out are never disturbed much by Neptune, so they may be close to where they formed.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au. Counts of known objects are from the MPC distant-object list of 2026-12-26, using only objects seen in at least two seasons.
 
 ## Introduction
 Whether the Kuiper belt really ends near 48 au, or only thins out, depends on the few objects known on quiet orbits beyond it.
@@ -110,3 +108,4 @@ Seven exposures from three telescopes, 21 years from first to last, fit one orbi
 The three-image tracklet AC0180 in the MPC's file of unidentified observations (CFHT, 2004-12-15, reported by someone else) is the same object, so credit for the first sighting may go to its reporter. Only three nights are in the file; the ZTF stacks support the link between them but are not included. The orbit is uncertain by about 0.08 au in a. The positions were uploaded to the MPC by F. Liao (2026-12-26T11:26:05.087_0000CSDl); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.

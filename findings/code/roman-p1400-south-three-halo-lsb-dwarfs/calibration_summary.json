@@ -1,0 +1,55 @@
+{
+  "hosts_scanned": {
+    "total": 76,
+    "f158": 64,
+    "f129": 12
+  },
+  "empirical_depth_3sig_10x10_f158": 26.943,
+  "moran_I_after_plane_median": 0.219,
+  "synthetic_udg_injection_recovery_n40": [
+    {
+      "sb_bin": "23.0-24.2",
+      "k": 7,
+      "n": 10,
+      "rate": 0.7,
+      "ci95": [
+        0.3475,
+        0.9333
+      ]
+    },
+    {
+      "sb_bin": "24.2-25.3",
+      "k": 5,
+      "n": 10,
+      "rate": 0.5,
+      "ci95": [
+        0.1871,
+        0.8129
+      ]
+    },
+    {
+      "sb_bin": "25.3-26.4",
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.3085
+      ]
+    },
+    {
+      "sb_bin": "26.4-27.5",
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.3085
+      ]
+    }
+  ],
+  "sha256": {
+    "figure.webp": "2a8d29d055e5af96cd8695e3a1b98c33a7816f2c766574995b4b4d3ea37d7693",
+    "three_halo_lsb_dwarfs.csv": "661963b95d32f97e0eabf579ad7e4058b5eba51594a35d6ccbc25c70013f762b"
+  }
+}

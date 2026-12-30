@@ -1,0 +1,15 @@
+TIC 125287507 s7 dips 13 | star expected 413 e/s, aperture holds 488 | missing light 3.2+-0.8 e/s = 0.78+-0.18% of the star | centre of missing light x 0.39 y 0.28
+   image (centre 5x5): [[5, 3, 3, 1, 3], [-6, 2, 26, 25, 8], [-7, 31, 79, 40, 9], [8, 49, 73, 64, 26], [39, 77, 96, 78, 27]]
+TIC 125287507 s34 dips 14 | star expected 413 e/s, aperture holds 436 | missing light 3.3+-1.0 e/s = 0.80+-0.24% of the star | centre of missing light x 0.26 y 0.52
+TIC 125287507 s61 dips 14 | star expected 413 e/s, aperture holds 329 | missing light 1.9+-0.8 e/s = 0.46+-0.18% of the star | centre of missing light x 0.88 y 0.96
+TIC 125287507 88 no data
+TIC 125287507 s111 dips 11 | star expected 413 e/s, aperture holds 569 | missing light 1.2+-0.8 e/s = 0.29+-0.18% of the star | centre of missing light x -0.14 y 0.04
+   image (centre 5x5): [[200, 117, 36, 1, -8], [78, 71, 62, 21, -6], [56, 81, 91, 49, 0], [18, 29, 40, 26, 5], [8, 3, 6, 4, 1]]
+TIC 288263486 s6 dips 9 | star expected 413 e/s, aperture holds 1078 | missing light 6.3+-0.9 e/s = 1.52+-0.21% of the star | centre of missing light x 0.61 y 0.99
+   image (centre 5x5): [[12, 10, 11, 1, -2], [19, 14, 10, 7, 7], [22, 27, 43, 63, 45], [15, 50, 161, 259, 120], [25, 126, 366, 589, 211]]
+TIC 288263486 s33 dips 12 | star expected 413 e/s, aperture holds 2547 | missing light 5.9+-0.9 e/s = 1.43+-0.22% of the star | centre of missing light x 0.67 y 0.35
+TIC 288263486 s87 dips 14 | star expected 413 e/s, aperture holds 2031 | missing light 6.2+-2.4 e/s = 1.50+-0.59% of the star | centre of missing light x 0.82 y 0.69
+TIC 288263486 s110 dips 12 | star expected 413 e/s, aperture holds 617 | missing light 0.6+-1.2 e/s = 0.15+-0.30% of the star | centre of missing light x 0.69 y 1.10
+   image (centre 5x5): [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [186, 242, 200, 172, 146], [0, 1, 2, 1, 0]]
+TIC 288263486 s111 dips 6 | star expected 413 e/s, aperture holds 6472 | missing light 6.6+-1.1 e/s = 1.59+-0.27% of the star | centre of missing light x 0.51 y 0.56
+   image (centre 5x5): [[306, 1634, 1573, 346, 100], [277, 1341, 1168, 370, 95], [82, 356, 548, 304, 88], [90, 149, 236, 181, 64], [388, 106, 80, 49, 21]]

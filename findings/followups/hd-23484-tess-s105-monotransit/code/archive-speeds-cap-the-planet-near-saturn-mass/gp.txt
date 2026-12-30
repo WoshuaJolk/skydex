@@ -1,0 +1,25 @@
+['CORALIE']  noise (size, days, white): {'CORALIE': [15.9, 34.2, 9.0]}
+  P 67-118: error 4.5, 3 sigma limit median 14.4 worst 31.6 m/s; mass median 0.30 worst 0.62 MJ; best 13.2 +- 4.9 at 100.3 d; share of periods with limit below 0.3 MJ 49%, 0.6 MJ 100%
+  P 145-175: error 5.0, 3 sigma limit median 15.9 worst 29.5 m/s; mass median 0.39 worst 0.73 MJ; best 14.7 +- 4.9 at 169.2 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 91%
+  P 175-300: error 5.2, 3 sigma limit median 16.7 worst 25.8 m/s; mass median 0.47 worst 0.69 MJ; best 10.5 +- 5.1 at 185.5 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 87%
+  P 300-600: error 5.6, 3 sigma limit median 17.9 worst 43.5 m/s; mass median 0.62 worst 1.39 MJ; best 14.8 +- 6.6 at 321.2 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 45%
+  P 600-1000: error 5.9, 3 sigma limit median 18.3 worst 29.1 m/s; mass median 0.78 worst 1.18 MJ; best 11.4 +- 5.8 at 612.2 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 2%
+['FEROS']  noise (size, days, white): {'FEROS': [17.4, 6.3, 8.8]}
+  P 67-118: error 4.8, 3 sigma limit median 16.0 worst 24.0 m/s; mass median 0.33 worst 0.48 MJ; best 9.5 +- 4.8 at 86.8 d; share of periods with limit below 0.3 MJ 24%, 0.6 MJ 100%
+  P 145-175: error 4.8, 3 sigma limit median 15.5 worst 24.1 m/s; mass median 0.38 worst 0.57 MJ; best 9.0 +- 5.0 at 151.1 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 100%
+  P 175-300: error 4.8, 3 sigma limit median 15.5 worst 27.4 m/s; mass median 0.43 worst 0.75 MJ; best 12.0 +- 5.1 at 231.0 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 96%
+  P 300-600: error 4.9, 3 sigma limit median 16.6 worst 24.6 m/s; mass median 0.57 worst 0.92 MJ; best 10.3 +- 4.5 at 462.0 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 60%
+  P 600-1000: error 4.9, 3 sigma limit median 15.9 worst 29.3 m/s; mass median 0.66 worst 1.30 MJ; best 9.6 +- 5.0 at 696.0 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 29%
+['CORALIE', 'FEROS']  noise (size, days, white): {'CORALIE': [15.9, 34.2, 9.0], 'FEROS': [17.4, 6.3, 8.8]}
+  P 67-118: error 3.3, 3 sigma limit median 10.5 worst 18.8 m/s; mass median 0.22 worst 0.39 MJ; best 8.6 +- 3.4 at 100.4 d; share of periods with limit below 0.3 MJ 91%, 0.6 MJ 100%
+  P 145-175: error 3.4, 3 sigma limit median 10.7 worst 20.9 m/s; mass median 0.26 worst 0.52 MJ; best 10.6 +- 3.4 at 169.1 d; share of periods with limit below 0.3 MJ 74%, 0.6 MJ 100%
+  P 175-300: error 3.5, 3 sigma limit median 11.0 worst 18.1 m/s; mass median 0.32 worst 0.50 MJ; best 7.0 +- 3.4 at 180.6 d; share of periods with limit below 0.3 MJ 42%, 0.6 MJ 100%
+  P 300-600: error 3.7, 3 sigma limit median 11.8 worst 20.4 m/s; mass median 0.41 worst 0.70 MJ; best 9.0 +- 3.5 at 458.8 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 89%
+  P 600-1000: error 3.8, 3 sigma limit median 12.3 worst 18.7 m/s; mass median 0.51 worst 0.75 MJ; best 6.6 +- 4.0 at 713.8 d; share of periods with limit below 0.3 MJ 0%, 0.6 MJ 63%
+145-175 d: best signal 3.1 sigma; wrong transit times as good: 50 of 400; pure noise: 12 of 400. 67-300 d: 3.1 sigma, wrong times 97 of 400
+planted 0.15 MJ: recovered size 1.01 +- 0.70, would be allowed by our limit 100%, seen above 3 sigma 18%
+planted 0.30 MJ: recovered size 1.02 +- 0.35, would be allowed by our limit 100%, seen above 3 sigma 70%
+planted 0.60 MJ: recovered size 0.98 +- 0.16, would be allowed by our limit 100%, seen above 3 sigma 100%
+eccentricity 0.2: 3 sigma mass limit, median 0.28, 95% of periods and angles below 0.43, worst 0.54 MJ
+eccentricity 0.4: 3 sigma mass limit, median 0.29, 95% of periods and angles below 0.43, worst 0.60 MJ
+eccentricity 0.6: 3 sigma mass limit, median 0.28, 95% of periods and angles below 0.42, worst 0.75 MJ

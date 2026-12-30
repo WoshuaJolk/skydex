@@ -1,0 +1,45 @@
+cand   tic-115551601-01           n 29 v0 8 lnL 66/25 | swing -21, formal 4.7, wrong orbits 8.9 (rms 9.9), share as large 0.04, gain 7.6
+cand   tic-129864050-01           n 34 v0 -56 lnL 78/30 | swing +5, formal 6.8, wrong orbits 11.9 (rms 11.4), share as large 0.74, gain 0.3
+cand   tic-1400897859-01          n 22 v0 -34 lnL 19/14 | swing -16, formal 23.5, wrong orbits 38.5 (rms 35.1), share as large 0.84, gain 0.6
+cand   tic-154488592-01           n 64 v0 2 lnL 120/43 | swing -4, formal 3.9, wrong orbits 5.9 (rms 6.4), share as large 0.62, gain 0.3
+cand   tic-161663730-01           n 68 v0 -48 lnL 187/71 | swing +12, formal 3.6, wrong orbits 3.0 (rms 4.4), share as large 0.01, gain 5.5
+cand   tic-184653008-01           n 37 v0 -44 lnL 146/56 | swing +2, formal 3.4, wrong orbits 5.9 (rms 5.4), share as large 0.88, gain 0.1
+cand   tic-229715396-01           n 41 v0 -54 lnL 12/4 | swing +14, formal 15.0, wrong orbits 16.3 (rms 20.2), share as large 0.41, gain 1.0
+cand   tic-244210624-01           n 31 v0 10 lnL 128/52 | swing -10, formal 4.5, wrong orbits 7.4 (rms 7.2), share as large 0.21, gain 2.5
+cand   tic-271902973-01           n 39 v0 32 lnL 21/7 | swing +7, formal 7.9, wrong orbits 11.9 (rms 13.5), share as large 0.56, gain 0.5
+cand   tic-285004850-01           n 25 v0 26 lnL 46/15 | swing -11, formal 6.3, wrong orbits 10.4 (rms 10.5), share as large 0.36, gain 1.7
+cand   tic-285094190-01           n 74 v0 4 lnL 334/108 | swing +0, formal 2.1, wrong orbits 3.0 (rms 3.4), share as large 1.00, gain 0.0
+cand   tic-302959238-01           n 39 v0 24 lnL 31/11 | swing +4, formal 8.2, wrong orbits 17.8 (rms 15.4), share as large 0.85, gain 0.1
+cand   tic-308025598-01           n 44 v0 -32 lnL 62/25 | swing +0, formal 8.0, wrong orbits 11.9 (rms 12.6), share as large 1.00, gain 0.0
+cand   tic-309964948-01           n 49 v0 -24 lnL 36/12 | swing +8, formal 7.0, wrong orbits 7.4 (rms 12.1), share as large 0.33, gain 0.6
+cand   tic-339398136-01           n 42 v0 16 lnL 999/340 | swing -2, formal 1.6, wrong orbits 0.0 (rms 1.8), share as large 0.45, gain 0.0
+cand   tic-377783607-01           n 46 v0 -64 lnL 221/74 | swing +5, formal 3.5, wrong orbits 4.4 (rms 4.4), share as large 0.24, gain 1.0
+cand   tic-397138827-01           n 44 v0 -64 lnL 221/77 | swing -2, formal 2.6, wrong orbits 3.0 (rms 3.1), share as large 0.76, gain 0.3
+cand   tic-405406938-01           n 29 v0 -12 lnL 107/64 | swing +5, formal 4.7, wrong orbits 8.9 (rms 9.1), share as large 0.61, gain 0.8
+cand   tic-405610537-01           n 40 v0 -28 lnL 44/22 | swing +0, formal 17.7, wrong orbits 8.9 (rms 14.3), share as large 1.00, gain 0.0
+cand   tic-459868484-01           n 47 v0 -10 lnL 366/126 | swing -5, formal 2.6, wrong orbits 3.0 (rms 3.5), share as large 0.22, gain 2.0
+cand   tic-72765965-01            n 47 v0 -6 lnL 360/132 | swing -4, formal 2.6, wrong orbits 4.4 (rms 3.8), share as large 0.38, gain 1.2
+cand   tic-77226882-01            n 35 v0 86 lnL 47/28 | swing -18, formal 6.5, wrong orbits 31.1 (rms 23.2), share as large 0.56, gain 3.5
+sb1    SB1 4135053813794341248    n 24 v0 -84 lnL 273/91 | swing +11, formal 2.5, wrong orbits 8.9 (rms 7.2), share as large 0.12, gain 8.1 | true 15.2, v -82
+sb1    SB1 6520000121882773888    n 68 v0 24 lnL 832/372 | swing +26, formal 1.8, wrong orbits 7.4 (rms 7.8), share as large 0.00, gain 85.7 | true 21.8, v 14
+sb1    SB1 5299400412425671680    n 42 v0 40 lnL 661/227 | swing +16, formal 1.9, wrong orbits 5.9 (rms 5.7), share as large 0.01, gain 34.9 | true 18.7, v 35
+sb1    SB1 2819183277163643520    n 36 v0 -16 lnL 460/241 | swing +30, formal 2.4, wrong orbits 11.9 (rms 10.0), share as large 0.00, gain 59.3 | true 33.9, v -22
+sb1    SB1 5856784775454549120    n 32 v0 12 lnL 467/138 | swing +7, formal 2.9, wrong orbits 3.0 (rms 2.5), share as large 0.01, gain 2.2 | true 11.6, v 16
+sb1    SB1 5832049852654543744    n 52 v0 -120 lnL 919/256 | swing +5, formal 1.7, wrong orbits 3.0 (rms 2.2), share as large 0.05, gain 3.5 | true 9.0, v -120
+sb1    SB1 197732911260808320     n 28 v0 28 lnL 645/201 | swing +9, formal 1.9, wrong orbits 3.0 (rms 3.1), share as large 0.00, gain 11.0 | true 12.1, v 28
+sb1    SB1 4937366589551665280    n 64 v0 0 lnL 463/218 | swing +15, formal 2.8, wrong orbits 5.9 (rms 6.2), share as large 0.03, gain 12.8 | true 19.7, v -1
+sb1    SB1 3444121286681333248    n 38 v0 12 lnL 593/224 | swing +16, formal 2.0, wrong orbits 8.9 (rms 6.9), share as large 0.01, gain 28.4 | true 17.0, v 11
+planet TOI-5205 b                 n 47 v0 -62 lnL 58/10 | swing +2, formal 4.4, wrong orbits 3.0 (rms 3.8), share as large 0.76, gain 0.1
+planet TOI-5293 A b               n 31 v0 8 lnL 114/52 | swing +3, formal 4.6, wrong orbits 4.4 (rms 5.4), share as large 0.58, gain 0.2
+planet TOI-3288 b                 n 29 v0 28 lnL 228/88 | swing +2, formal 4.4, wrong orbits 10.4 (rms 8.9), share as large 0.88, gain 0.1
+planet TOI-7189 b                 n 35 v0 8 lnL 148/32 | swing -7, formal 3.9, wrong orbits 4.4 (rms 4.0), share as large 0.10, gain 1.4
+planet TOI-3884 b                 n 44 v0 2 lnL 206/74 | swing +0, formal 3.2, wrong orbits 5.9 (rms 5.8), share as large 1.00, gain 0.0
+planet HATS-49 b                  n 49 v0 8 lnL 276/98 | swing +0, formal 3.0, wrong orbits 4.4 (rms 3.8), share as large 1.00, gain 0.0
+planet Kepler-82 e                n 44 v0 -36 lnL 128/58 | swing +3, formal 5.2, wrong orbits 5.9 (rms 5.3), share as large 0.62, gain 0.1
+planet TOI-3235 b                 n 26 v0 -14 lnL 173/42 | swing +2, formal 2.5, wrong orbits 3.0 (rms 3.8), share as large 0.76, gain 0.2
+planet Wendelstein-1 b            n 32 v0 -36 lnL 59/22 | swing -4, formal 8.9, wrong orbits 20.8 (rms 15.0), share as large 0.93, gain 0.1
+planet TOI-4201 b                 n 42 v0 48 lnL 335/132 | swing +4, formal 2.7, wrong orbits 5.9 (rms 5.7), share as large 0.65, gain 1.1
+planet HATS-8 b                   n 42 v0 16 lnL 177/62 | swing +0, formal 3.4, wrong orbits 5.9 (rms 5.8), share as large 1.00, gain 0.0
+planet NGTS-15 b                  n 56 v0 32 lnL 181/79 | swing -4, formal 4.0, wrong orbits 5.9 (rms 5.6), share as large 0.56, gain 0.7
+planet TOI-7394 B b               n 38 v0 -18 lnL 84/30 | swing -2, formal 5.0, wrong orbits 7.4 (rms 7.4), share as large 0.86, gain 0.1
+planet Kepler-176 b               n 51 v0 0 lnL 134/47 | swing +4, formal 4.2, wrong orbits 7.4 (rms 7.4), share as large 0.64, gain 0.5

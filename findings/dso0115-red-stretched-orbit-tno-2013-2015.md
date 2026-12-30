@@ -1,7 +1,7 @@
 ---
 id: dso0115-red-stretched-orbit-tno-2013-2015
 name: DSO0115
-short_description: 'Small, very red Kuiper belt object that may move in step with Neptune: one lap for every two of the planet'
+short_description: "Small Kuiper belt object near the 2:1 resonance with Neptune, 35 to 61 au, tilt 12°"
 claim: 'Candidate Kuiper belt object near the 2:1 resonance with Neptune DSO0115: a 47.68 au, e 0.271, i 12.25°, H_V about 8.5 (roughly 60-130 km), measured in 22 single archival exposures on 5 nights, 2013-02-07 to 2015-04-19 (2.2 years, two seasons). No match to a known object. The unidentified MPC tracklet F3TJ1JG (= K543811) appears to be the same object. Positions submitted to the MPC (2026-12-23T10:15:52.717_0000CReR), not yet designated.'
 claim_type: link
 status: candidate
@@ -11,7 +11,7 @@ uat:
 - Kuiper belt
 - Astrometry
 moving: true
-discoverer: Frank Liao (@AMongolNamedFrank)
+discoverer: Frank Liao (@AMongolNamedFrank, ORCID 0009-0006-5192-8716, Independent Researcher)
 discovered_date: '2026-12-22'
 viewer: solar-orbit
 coords:
@@ -98,11 +98,9 @@ reported_to: MPC, submission 2026-12-23T10:15:52.717_0000CReR by F. Liao; not ye
 ---
 
 ## Plain-language summary
-This is a small, strongly red icy body, probably 60 to 130 km across. Its orbit takes about 329 years, almost exactly twice as long as Neptune's 165. Objects in that rhythm can be locked to the planet: they meet it at the same points again and again and are kept safe from close passes. These "two-to-one" bodies are thought to have been swept up as Neptune moved outward long ago.
+A small, red Kuiper belt object, probably 60 to 130 km across. One lap takes about 329 years, almost exactly twice Neptune’s 165, so it may be locked in the 2:1 resonance. We have not shown that yet. It moves between 34.7 and 60.6 au from the Sun, tilted 12°, and is about 41 au away now.
 
-We cannot say yet that this one is truly locked. Its average distance, 47.7 au, is right where the lock works (47.8 au), but that needs a longer look at its motion.
-
-Its path is clearly stretched, from 34.7 au, not far outside Neptune, to about 60.6 au, and tilted 12 degrees from the plane of the planets. Neptune, for comparison, is 30 au out (1 au is the distance from the Earth to the Sun). It passed its closest point around 1984 and is now about 41 au away, moving out.
+One au is the distance from the Earth to the Sun, and Neptune is at 30 au.
 
 ## Introduction
 Counting the bodies locked in step with Neptune, and their colours, is one of the ways to work out how far and how fast the planet once moved.
@@ -117,3 +115,4 @@ Twenty-two exposures on five nights fit one orbit with a typical miss of 0.08 ar
 The track we started from (F3TJ1JG, also listed as K543811) was reported to the MPC by someone else, so credit for the discovery may go to that observer. It is not repeated in our file. The object is faint, about 6 to 9 times the noise in most single images. No resonance simulation was run. The positions were uploaded to the MPC by F. Liao (2026-12-23T10:15:52.717_0000CReR); no designation yet. The orbit drawn in the viewer is a simplified fit to the same positions, for display.
 
 ## Corrections
+- 2026-12-29: Title and plain-language summary rewritten in shorter, plainer words. The measurements and the orbit are unchanged.
