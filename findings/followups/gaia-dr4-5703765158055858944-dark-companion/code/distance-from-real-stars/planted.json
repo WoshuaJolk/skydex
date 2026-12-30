@@ -1,0 +1,43 @@
+{
+ "real_star_2p5_and_median": [
+  3.84,
+  7.09
+ ],
+ "trials_each": 60,
+ "true_1.4": {
+  "median_16_50_84": [
+   0.9,
+   1.5,
+   2.8
+  ],
+  "as_heavy_as_seen": 0,
+  "true_mass_inside_95": 58
+ },
+ "true_2.0": {
+  "median_16_50_84": [
+   1.5,
+   2.2,
+   3.1
+  ],
+  "as_heavy_as_seen": 0,
+  "true_mass_inside_95": 60
+ },
+ "true_3.0": {
+  "median_16_50_84": [
+   2.4,
+   3.4,
+   5.0
+  ],
+  "as_heavy_as_seen": 3,
+  "true_mass_inside_95": 57
+ },
+ "true_7.0": {
+  "median_16_50_84": [
+   4.8,
+   7.0,
+   13.0
+  ],
+  "as_heavy_as_seen": 29,
+  "true_mass_inside_95": 58
+ }
+}

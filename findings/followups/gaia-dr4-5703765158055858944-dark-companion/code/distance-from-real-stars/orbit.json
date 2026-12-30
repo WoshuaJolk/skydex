@@ -1,0 +1,89 @@
+{
+ "all_data_as_entry": {
+  "values": 357,
+  "chi2_straight": 957.0,
+  "chi2_orbit": 327.5,
+  "period_yr": 7.63,
+  "e": 0.603,
+  "size_mas": 2.45,
+  "inclination": 46.2,
+  "parallax": 0.456,
+  "parallax_error": 0.077
+ },
+ "all_data_rows_16_41_out": {
+  "values": 357,
+  "chi2_straight": 955.3,
+  "chi2_orbit": 316.9,
+  "period_yr": 7.64,
+  "e": 0.625,
+  "size_mas": 2.47,
+  "inclination": 43.6,
+  "parallax": 0.469,
+  "parallax_error": 0.078
+ },
+ "all_data_four_out": {
+  "values": 355,
+  "chi2_straight": 916.5,
+  "chi2_orbit": 300.8,
+  "period_yr": 7.59,
+  "e": 0.598,
+  "size_mas": 2.41,
+  "inclination": 44.3,
+  "parallax": 0.492,
+  "parallax_error": 0.079
+ },
+ "all_data_none_out": {
+  "values": 359,
+  "chi2_straight": 984.2,
+  "chi2_orbit": 344.3,
+  "period_yr": 7.6,
+  "e": 0.585,
+  "size_mas": 2.44,
+  "inclination": 47.3,
+  "parallax": 0.456,
+  "parallax_error": 0.077
+ },
+ "gaia_only": {
+  "values": 77,
+  "chi2_straight": 685.9,
+  "chi2_orbit": 70.5,
+  "period_yr": 200.0,
+  "e": 0.957,
+  "size_mas": 23.51,
+  "inclination": 40.1,
+  "parallax": 0.414,
+  "parallax_error": 0.077
+ },
+ "chi2_at_period_gaia_and_all": {
+  "5": [
+   81.2,
+   346.4
+  ],
+  "6": [
+   75.5,
+   333.5
+  ],
+  "7.4": [
+   73.1,
+   327.7
+  ],
+  "10": [
+   71.8,
+   338.8
+  ],
+  "20": [
+   70.8,
+   348.9
+  ],
+  "50": [
+   72.6,
+   352.8
+  ]
+ },
+ "scrambled": {
+  "trials": 300,
+  "real_chi2_same_grid": 72.9,
+  "lowest_scrambled": 383.2,
+  "median_scrambled": 523.6
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "parallax_2.5_16_50_84_97.5": {
+  "main": {
+   "stars": 2992,
+   "parallax": [
+    0.159,
+    0.237,
+    0.304,
+    0.354,
+    0.407
+   ]
+  },
+  "any_parallax_quality": {
+   "stars": 3101,
+   "parallax": [
+    0.159,
+    0.237,
+    0.304,
+    0.355,
+    0.418
+   ]
+  },
+  "far_sample": {
+   "stars": 5827,
+   "parallax": [
+    0.158,
+    0.234,
+    0.302,
+    0.359,
+    0.411
+   ]
+  },
+  "colour_0p03_bluer": {
+   "stars": 3078,
+   "parallax": [
+    0.154,
+    0.221,
+    0.284,
+    0.334,
+    0.384
+   ]
+  },
+  "colour_0p03_redder": {
+   "stars": 2908,
+   "parallax": [
+    0.165,
+    0.258,
+    0.325,
+    0.378,
+    0.434
+   ]
+  }
+ },
+ "main_sequence_median": 5.35,
+ "brightness_needed_at_0.56_mas": 6.63,
+ "share_that_faint": {
+  "parallax over error above 0": [
+   52,
+   3101
+  ],
+  "parallax over error above 10": [
+   16,
+   2992
+  ],
+  "parallax over error above 20": [
+   1,
+   2907
+  ]
+ },
+ "far_sample_faint_limit": [
+  5.79,
+  6.46
+ ],
+ "metal_poor_dwarf": [
+  0.375,
+  0.436,
+  0.509,
+  0.597,
+  0.694
+ ],
+ "centre_motion": {
+  "east": [
+   -4.207,
+   0.123
+  ],
+  "north": [
+   3.229,
+   0.1
+  ],
+  "difference_mas_yr": 0.194,
+  "chi2_2_values": 3.66
+ },
+ "unrelated_star_by_chance": {
+  "motion": 0.00065,
+  "motion_and_parallax": 0.00049
+ },
+ "pairs_6_to_12_arcsec": {
+  "motion differs by 0 to 0.15": {
+   "found": 47,
+   "by_chance": 6.4,
+   "share_real": 0.86
+  },
+  "motion differs by 0 to 0.2": {
+   "found": 63,
+   "by_chance": 11.4,
+   "share_real": 0.82
+  },
+  "motion differs by 0 to 0.3": {
+   "found": 83,
+   "by_chance": 23.5,
+   "share_real": 0.72
+  },
+  "motion differs by 0.08 to 0.26": {
+   "found": 26,
+   "by_chance": 9.5,
+   "share_real": 0.63
+  }
+ }
+}

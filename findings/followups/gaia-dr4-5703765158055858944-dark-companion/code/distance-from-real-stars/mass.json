@@ -1,0 +1,541 @@
+{
+ "percentiles": [
+  0.135,
+  2.5,
+  16,
+  50,
+  84,
+  97.5
+ ],
+ "as_entry": {
+  "positions_only": {
+   "mass": [
+    1.56,
+    2.09,
+    2.81,
+    4.13,
+    6.65,
+    12.64
+   ],
+   "below_2": 0.0177,
+   "below_3": 0.20922,
+   "below_3_if_heavier_are_100_times_rarer": 0.9636,
+   "parallax": [
+    0.363,
+    0.441,
+    0.519
+   ]
+  },
+  "brightness": {
+   "mass": [
+    2.38,
+    3.74,
+    5.2,
+    7.16,
+    10.07,
+    14.98
+   ],
+   "below_2": 0.00028,
+   "below_3": 0.00666,
+   "below_3_if_heavier_are_100_times_rarer": 0.4012,
+   "parallax": [
+    0.307,
+    0.349,
+    0.391
+   ]
+  },
+  "neighbour": {
+   "mass": [
+    3.51,
+    4.38,
+    5.43,
+    7.05,
+    9.25,
+    12.4
+   ],
+   "below_2": 0.0,
+   "below_3": 8e-05,
+   "below_3_if_heavier_are_100_times_rarer": 0.0081,
+   "parallax": [
+    0.32,
+    0.352,
+    0.383
+   ]
+  },
+  "both": {
+   "mass": [
+    4.01,
+    4.88,
+    5.98,
+    7.53,
+    9.7,
+    12.6
+   ],
+   "below_2": 0.0,
+   "below_3": 0.0,
+   "below_3_if_heavier_are_100_times_rarer": 0.0005,
+   "parallax": [
+    0.315,
+    0.341,
+    0.366
+   ]
+  },
+  "metal_poor_dwarf": {
+   "mass": [
+    1.67,
+    2.09,
+    2.62,
+    3.42,
+    4.56,
+    6.18
+   ],
+   "below_2": 0.01567,
+   "below_3": 0.31746,
+   "below_3_if_heavier_are_100_times_rarer": 0.979,
+   "parallax": [
+    0.428,
+    0.48,
+    0.534
+   ]
+  }
+ },
+ "rows_16_41_out": {
+  "positions_only": {
+   "mass": [
+    1.57,
+    2.05,
+    2.72,
+    3.95,
+    6.35,
+    11.72
+   ],
+   "below_2": 0.02016,
+   "below_3": 0.23908,
+   "below_3_if_heavier_are_100_times_rarer": 0.9692,
+   "parallax": [
+    0.372,
+    0.453,
+    0.533
+   ]
+  },
+  "brightness": {
+   "mass": [
+    2.28,
+    3.65,
+    5.25,
+    7.01,
+    9.97,
+    14.91
+   ],
+   "below_2": 0.00035,
+   "below_3": 0.008,
+   "below_3_if_heavier_are_100_times_rarer": 0.4466,
+   "parallax": [
+    0.316,
+    0.352,
+    0.394
+   ]
+  },
+  "neighbour": {
+   "mass": [
+    3.51,
+    4.34,
+    5.55,
+    6.99,
+    9.06,
+    12.44
+   ],
+   "below_2": 0.0,
+   "below_3": 3e-05,
+   "below_3_if_heavier_are_100_times_rarer": 0.003,
+   "parallax": [
+    0.325,
+    0.353,
+    0.382
+   ]
+  },
+  "both": {
+   "mass": [
+    4.01,
+    5.01,
+    6.13,
+    7.48,
+    9.63,
+    12.62
+   ],
+   "below_2": 0.0,
+   "below_3": 0.0,
+   "below_3_if_heavier_are_100_times_rarer": 0.0001,
+   "parallax": [
+    0.321,
+    0.343,
+    0.367
+   ]
+  },
+  "metal_poor_dwarf": {
+   "mass": [
+    1.68,
+    2.07,
+    2.59,
+    3.36,
+    4.48,
+    6.17
+   ],
+   "below_2": 0.01546,
+   "below_3": 0.33152,
+   "below_3_if_heavier_are_100_times_rarer": 0.9802,
+   "parallax": [
+    0.434,
+    0.485,
+    0.541
+   ]
+  }
+ },
+ "four_out": {
+  "positions_only": {
+   "mass": [
+    1.41,
+    1.79,
+    2.34,
+    3.32,
+    5.14,
+    9.01
+   ],
+   "below_2": 0.063,
+   "below_3": 0.39565,
+   "below_3_if_heavier_are_100_times_rarer": 0.985,
+   "parallax": [
+    0.4,
+    0.48,
+    0.562
+   ]
+  },
+  "brightness": {
+   "mass": [
+    1.95,
+    3.09,
+    4.61,
+    6.44,
+    9.22,
+    13.89
+   ],
+   "below_2": 0.00177,
+   "below_3": 0.021,
+   "below_3_if_heavier_are_100_times_rarer": 0.6821,
+   "parallax": [
+    0.321,
+    0.36,
+    0.406
+   ]
+  },
+  "neighbour": {
+   "mass": [
+    3.27,
+    4.12,
+    5.18,
+    6.55,
+    8.68,
+    11.43
+   ],
+   "below_2": 0.0,
+   "below_3": 0.00017,
+   "below_3_if_heavier_are_100_times_rarer": 0.0163,
+   "parallax": [
+    0.329,
+    0.357,
+    0.387
+   ]
+  },
+  "both": {
+   "mass": [
+    3.68,
+    4.6,
+    5.69,
+    7.12,
+    9.29,
+    11.55
+   ],
+   "below_2": 0.0,
+   "below_3": 1e-05,
+   "below_3_if_heavier_are_100_times_rarer": 0.0008,
+   "parallax": [
+    0.322,
+    0.345,
+    0.37
+   ]
+  },
+  "metal_poor_dwarf": {
+   "mass": [
+    1.56,
+    1.9,
+    2.37,
+    3.05,
+    4.06,
+    5.5
+   ],
+   "below_2": 0.04481,
+   "below_3": 0.47516,
+   "below_3_if_heavier_are_100_times_rarer": 0.9891,
+   "parallax": [
+    0.444,
+    0.498,
+    0.556
+   ]
+  }
+ },
+ "none_out": {
+  "positions_only": {
+   "mass": [
+    1.48,
+    2.08,
+    2.81,
+    4.11,
+    6.74,
+    12.15
+   ],
+   "below_2": 0.01809,
+   "below_3": 0.20928,
+   "below_3_if_heavier_are_100_times_rarer": 0.9636,
+   "parallax": [
+    0.364,
+    0.443,
+    0.521
+   ]
+  },
+  "brightness": {
+   "mass": [
+    2.38,
+    3.78,
+    5.3,
+    7.19,
+    10.24,
+    14.72
+   ],
+   "below_2": 0.00028,
+   "below_3": 0.00642,
+   "below_3_if_heavier_are_100_times_rarer": 0.3925,
+   "parallax": [
+    0.311,
+    0.35,
+    0.391
+   ]
+  },
+  "neighbour": {
+   "mass": [
+    3.58,
+    4.51,
+    5.6,
+    7.07,
+    9.32,
+    12.3
+   ],
+   "below_2": 0.0,
+   "below_3": 4e-05,
+   "below_3_if_heavier_are_100_times_rarer": 0.0043,
+   "parallax": [
+    0.323,
+    0.353,
+    0.382
+   ]
+  },
+  "both": {
+   "mass": [
+    4.0,
+    5.04,
+    6.11,
+    7.58,
+    9.84,
+    12.47
+   ],
+   "below_2": 0.0,
+   "below_3": 0.0,
+   "below_3_if_heavier_are_100_times_rarer": 0.0002,
+   "parallax": [
+    0.318,
+    0.342,
+    0.367
+   ]
+  },
+  "metal_poor_dwarf": {
+   "mass": [
+    1.62,
+    2.09,
+    2.63,
+    3.42,
+    4.57,
+    6.29
+   ],
+   "below_2": 0.01541,
+   "below_3": 0.31318,
+   "below_3_if_heavier_are_100_times_rarer": 0.9785,
+   "parallax": [
+    0.429,
+    0.48,
+    0.535
+   ]
+  }
+ },
+ "period_yr_16_50_84": [
+  6.82,
+  7.45,
+  7.97
+ ],
+ "e_16_50_84": [
+  0.52,
+  0.58,
+  0.64
+ ],
+ "star_of_0.7": {
+  "positions_only": [
+   1.49,
+   1.97,
+   2.72,
+   4.06,
+   6.6,
+   12.13
+  ],
+  "brightness": [
+   2.31,
+   3.71,
+   5.14,
+   6.97,
+   9.82,
+   14.77
+  ],
+  "both": [
+   3.87,
+   4.79,
+   5.84,
+   7.43,
+   9.4,
+   12.28
+  ]
+ },
+ "star_of_0.95": {
+  "positions_only": [
+   1.68,
+   2.2,
+   2.99,
+   4.38,
+   6.99,
+   12.69
+  ],
+  "brightness": [
+   2.56,
+   4.01,
+   5.49,
+   7.36,
+   10.25,
+   15.35
+  ],
+  "both": [
+   4.19,
+   5.14,
+   6.21,
+   7.82,
+   9.79,
+   12.69
+  ]
+ },
+ "part_odd_passes": {
+  "positions_only": [
+   1.71,
+   2.46,
+   4.05,
+   8.75,
+   32.62,
+   300.59
+  ],
+  "brightness": [
+   3.01,
+   4.58,
+   6.33,
+   9.69,
+   16.97,
+   39.14
+  ]
+ },
+ "part_even_passes": {
+  "positions_only": [
+   1.02,
+   1.38,
+   2.04,
+   3.27,
+   7.44,
+   28.15
+  ],
+  "brightness": [
+   1.79,
+   3.3,
+   4.96,
+   7.27,
+   11.62,
+   21.87
+  ]
+ },
+ "part_pan_starrs_only": {
+  "positions_only": [
+   1.68,
+   2.16,
+   2.98,
+   4.54,
+   7.71,
+   15.86
+  ],
+  "brightness": [
+   2.51,
+   3.94,
+   5.38,
+   7.47,
+   11.05,
+   17.38
+  ]
+ },
+ "part_decam_only": {
+  "positions_only": [
+   1.57,
+   2.04,
+   2.74,
+   3.99,
+   6.52,
+   12.1
+  ],
+  "brightness": [
+   2.29,
+   3.64,
+   5.03,
+   6.92,
+   10.07,
+   15.13
+  ]
+ },
+ "part_without_closest_approach": {
+  "positions_only": [
+   1.53,
+   2.02,
+   2.81,
+   4.33,
+   7.72,
+   16.55
+  ],
+  "brightness": [
+   2.38,
+   3.64,
+   5.14,
+   7.3,
+   10.75,
+   17.09
+  ]
+ },
+ "ordinary_stars_chi2_worse_by": {
+  "1 star(s), light ~ mass^4": 184.4,
+  "1 star(s), light ~ mass^6": 128.3,
+  "1 star(s), light ~ mass^8": 103.5,
+  "2 star(s), light ~ mass^4": 75.8,
+  "2 star(s), light ~ mass^6": 45.3,
+  "2 star(s), light ~ mass^8": 33.4,
+  "3 star(s), light ~ mass^4": 42.1,
+  "3 star(s), light ~ mass^6": 22.0,
+  "3 star(s), light ~ mass^8": 14.6
+ }
+}
