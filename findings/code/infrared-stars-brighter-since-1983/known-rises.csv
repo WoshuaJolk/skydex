@@ -1,0 +1,20 @@
+star,ra,dec,year_of_rise,what_and_paper,counts,note,akari9,akari18,wise12,passed
+V1280 Sco,254.42174,-32.34325,2007,nova with dust; Chesneau and others 2008 and 2012,yes,,23.00,6.99,26.49,yes
+V445 Pup,114.48700,-25.94968,2000,"helium nova with dust; Ashok and Banerjee 2003, Woudt and others 2009",yes,,,35.39,20.81,yes
+OGLE-2002-BLG-360,269.41238,-29.76800,2002,merger with dust; Tylenda and others 2013,yes,,,2.10,5.29,no
+V4334 Sgr,268.13622,-17.68556,1996,reborn star (Sakurai); Gandhi and others 2012,yes,named in our plan,13.26,53.01,27.08,yes
+V838 Mon,106.02009,-3.84740,2002,merger; Munari and others 2002,yes,named in our plan,20.11,29.90,35.83,yes
+WISE J180956.27-330500.2,272.48446,-33.08339,between 1983 and 2006,Gandhi and others 2012,yes,named in our plan,5.17,9.19,missing in AllWISE; 8.28 in the older All-Sky list II/311,yes
+FG Sge,302.98358,20.33456,1992,"reborn star, dust since 1992; Gehrz and others 2005",no,practice quarter,14.06,5.46,13.74,
+V2494 Cyg,314.58789,52.49102,1980s,Onozato and others 2015,no,practice quarter,8.73,23.29,18.26,
+V583 Cas,352.81761,61.53829,unknown,Onozato and others 2015,no,practice quarter,4.97,1.81,4.13,
+IRAS 22343+7501,338.85177,75.28437,2006 to 2009,Onozato and others 2015: several young stars together; by their account brighter only in the data of WISE,no,practice quarter,16.50,33.86,35.08,
+V496 Sct,280.93987,-7.61167,2009,nova with dust,no,rose after AKARI,,,10.63,
+V1647 Ori,86.55474,-0.10136,2003 and again 2008,young star,no,faint in 2006,0.47,1.22,5.91,
+V1309 Sco,269.38724,-30.71943,2008,merger,no,"rose after AKARI, below 3 Jy",,,2.56,
+V2492 Cyg,312.85932,44.08996,2009 to 2010,young star,no,rose after AKARI; practice quarter,1.96,3.88,5.11,
+V2775 Ori,85.70203,-8.27632,2005 to 2007,young star; Caratti o Garatti and others 2011,no,below 3 Jy in 2010,3.44,,1.92,
+V582 Aur,81.46656,34.87503,about 1985,young star; Samus 2009,no,below 3 Jy in 2010,3.24,2.96,1.30,
+V900 Mon,104.34260,-8.38825,before 2009,young star; Reipurth and others 2012,no,below 3 Jy,1.53,2.64,2.32,
+V4332 Sgr,282.65290,-21.39137,1994,merger; Martini and others 1999,no,below 3 Jy,0.51,,0.50,
+V346 Nor,248.13414,-44.92518,about 1980,young star; Graham and Frogel 1985,no,rose before or during 1983,6.79,13.88,18.18,

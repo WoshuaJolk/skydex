@@ -1,0 +1,10 @@
+test,mark,out_of,result,could_it_fail,map_of_1983_alone,whole_way_with_last_step
+known rises: pass,5,6,5,yes in the step for 1983; hardly in the later ones,,
+known rises: pass among the three our plan did not name,2,3,2,yes,,
+made-up rises more than 10 degrees from the middle line,425,500,477,yes,476,270
+made-up rises 5 to 10 degrees,350,500,438,yes,417,427
+made-up rises 2 to 5 degrees,400,500,484,yes,243,
+made-up rises within 2 degrees,400,500,489,yes,69,
+steady stars: map of 1983 within a factor of 1.5 of the list,360,400,385,hardly,,
+pictures of 1996: stars within a factor of 1.5,27,30,30,hardly,,
+pictures of 1996: empty places below a fifth,27,30,30,hardly,,
