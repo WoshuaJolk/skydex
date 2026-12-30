@@ -1,0 +1,9 @@
+Gaia DR4 4094164247651404928 visits 18
+  best      52.18 days  chi2   191.9  K 77.5 km/s  mass function 2.52 Msun
+  half      26.09 days  chi2  1294.8  K 31.8 km/s  mass function 0.09 Msun
+  double   104.35 days  chi2  1021.0  K 46.3 km/s  mass function 1.07 Msun
+  brightness gaia    best period 26.03 days, half amplitude 0.083 mag
+  brightness bp_mag  best period 26.02 days, half amplitude 0.081 mag
+  brightness rp_mag  best period 26.03 days, half amplitude 0.085 mag
+  brightness ztfg    best period 26.06 days, half amplitude 0.082 mag
+  brightness ztfr    best period 26.04 days, half amplitude 0.088 mag
