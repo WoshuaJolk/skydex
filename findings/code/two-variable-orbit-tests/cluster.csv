@@ -1,0 +1,2 @@
+name,ra,dec,distance,distance_error,rv,rv_error,pmra,pmra_error,pmdec,pmdec_error,corr
+NGC_6121,245.896744,-26.525749,1.85,0.02,71.22,0.13,-12.511,0.007,-19.017,0.007,-0.21
