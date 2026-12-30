@@ -1,0 +1,13 @@
+gaia_dr4_source_id,name_in_langs_table,lang_kind,lang_redshift,lang_doubt,official_type_since_28_december,table,our_word,our_word_from
+1587339102793552896,S136,type II,0.02,noisy,,supernovae/types.csv,unclear,gaia-supernovae-missed-or-untyped-2014-2020
+2914405691416068992,S98,type II,0.028,,yes,supernovae/types.csv,unclear,gaia-supernovae-missed-or-untyped-2014-2020
+2974679063426650496,2019xkm,type II,0.037,,,supernovae/register_types.csv,unclear,here
+4377514372703707136,2015hl,type II,0.02,,yes,supernovae/register_types.csv,core collapse,gaia-supernovae-missed-or-untyped-2014-2020
+4710311184944182144,S78,type II,0.033,,yes,supernovae/types.csv,core collapse,here
+4872027217719003776,S10,type Ia,0.028,,,supernovae/types.csv,type Ia,here
+5219682108544266240,S132,type Ia,0.041,noisy,,supernovae/types.csv,unclear,gaia-supernovae-missed-or-untyped-2014-2020
+5286115769324426752,2016jno,type II,0.028,,,supernovae/register_types.csv,core collapse,gaia-supernovae-missed-or-untyped-2014-2020
+5554161070494618496,2016jnl,type II,0.033,,,supernovae/register_types.csv,core collapse,gaia-supernovae-missed-or-untyped-2014-2020
+6420479063845526528,2015ia,type Ia,0.041,,yes,supernovae/register_types.csv,type Ia,gaia-supernovae-missed-or-untyped-2014-2020
+6471994757016597888,S196,type Ia,0.053,noisy,,supernovae/types.csv,unclear,here
+6828114959660620544,2015is,type Ia,0.041,,,supernovae/register_types.csv,type Ia,gaia-supernovae-missed-or-untyped-2014-2020
