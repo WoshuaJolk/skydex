@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name D. Stasiulis
+# measurers
+! name D. Stasiulis
+# telescope
+! name Blanco
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry Star Discovery AI
+! objectDetection Star Discovery AI
+# comment
+! line NEW TNO: five candidates in archival DECam images (NOIRLab Astro Data Archive)
+! line Why they matter: 4-5 season arcs of Kuiper belt objects fainter than VR 24.8
+! line Each position: shift-and-stack of one group of exposures along the motion (notes K)
+! line obsTime is the mid-time of one exposure of the group; InstCal images
+! line Archival submission; submitter verification: MPC Helpdesk ticket MPCHLP-7646
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|notes
+DTN0038|CCD|W84|2019-09-29T01:23:39.863Z|352.7078915|-4.4470766|0.183|0.221|-0.134|UNK|26.15|0.22|VR|Gaia3|K
+DTN0038|CCD|W84|2019-09-29T02:40:38.383Z|352.7069557|-4.4473777|0.192|0.190|-0.064|UNK|25.82|0.15|VR|Gaia3|K
+DTN0038|CCD|W84|2019-09-29T03:45:09.494Z|352.7061771|-4.4477265|0.200|0.188|-0.060|UNK|26.16|0.17|VR|Gaia3|K
+DTN0038|CCD|W84|2020-10-18T01:16:20.956Z|353.6457776|-4.0001454|0.151|0.182|-0.036|Gaia2|26.47|0.18|VR|Gaia3|K
+DTN0038|CCD|W84|2020-10-18T03:13:23.723Z|353.6444864|-4.0005981|0.154|0.183|-0.143|Gaia2|26.63|0.21|VR|Gaia3|K
+DTN0038|CCD|W84|2021-10-04T01:16:11.150Z|355.1473047|-3.3197213|0.156|0.179|-0.125|Gaia2|26.59|0.22|VR|Gaia3|K
+DTN0038|CCD|W84|2021-10-04T03:18:36.611Z|355.1457446|-3.3203798|0.146|0.168|-0.063|Gaia2|26.47|0.18|VR|Gaia3|K
+DTN0038|CCD|W84|2022-08-24T05:50:27.632Z|357.1466575|-2.4195150|0.155|0.165|-0.048|Gaia2|25.96|0.14|VR|Gaia3|K
+DTN0038|CCD|W84|2022-08-24T08:51:38.328Z|357.1445507|-2.4203481|0.136|0.145|-0.106|Gaia2|25.95|0.16|VR|Gaia3|K
+DTN0038|CCD|W84|2025-10-12T01:49:34.299Z|0.0318192|-1.0418326|0.273|0.284|-0.041|Gaia3|26.31|0.22|VR|Gaia3|K
+DTN0038|CCD|W84|2025-10-12T04:30:22.904Z|0.0297734|-1.0426166|0.239|0.253|-0.106|Gaia3|26.01|0.18|VR|Gaia3|K

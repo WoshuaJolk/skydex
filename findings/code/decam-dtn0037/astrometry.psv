@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name D. Stasiulis
+# measurers
+! name D. Stasiulis
+# telescope
+! name Blanco
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry Star Discovery AI
+! objectDetection Star Discovery AI
+# comment
+! line NEW TNO: five candidates in archival DECam images (NOIRLab Astro Data Archive)
+! line Why they matter: 4-5 season arcs of Kuiper belt objects fainter than VR 24.8
+! line Each position: shift-and-stack of one group of exposures along the motion (notes K)
+! line obsTime is the mid-time of one exposure of the group; InstCal images
+! line Archival submission; submitter verification: MPC Helpdesk ticket MPCHLP-7646
+trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsCorr|astCat|mag|rmsMag|band|photCat|notes
+DTN0037|CCD|W84|2019-08-30T05:40:06.660Z|352.9199721|-5.3823138|0.152|0.144|-0.186|UNK|26.10|0.15|VR|Gaia3|K
+DTN0037|CCD|W84|2019-08-30T06:47:05.343Z|352.9191558|-5.3827067|0.148|0.150|-0.227|UNK|26.53|0.21|VR|Gaia3|K
+DTN0037|CCD|W84|2019-08-30T08:14:04.070Z|352.9179348|-5.3831283|0.117|0.129|0.053|UNK|26.25|0.17|VR|Gaia3|K
+DTN0037|CCD|W84|2019-09-28T01:36:16.586Z|352.3742698|-5.6153736|0.361|0.317|-0.107|UNK|25.62|0.17|VR|Gaia3|K
+DTN0037|CCD|W84|2019-09-28T02:48:07.952Z|352.3733434|-5.6156263|0.356|0.361|-0.038|UNK|25.94|0.21|VR|Gaia3|K
+DTN0037|CCD|W84|2020-10-16T01:33:42.599Z|353.4324810|-5.1525483|0.177|0.160|-0.023|Gaia2|26.16|0.22|VR|Gaia3|K
+DTN0037|CCD|W84|2020-10-16T03:32:50.608Z|353.4310949|-5.1530246|0.152|0.189|-0.013|Gaia2|26.09|0.20|VR|Gaia3|K
+DTN0037|CCD|W84|2021-10-07T01:03:18.220Z|354.9668246|-4.4938033|0.185|0.207|-0.043|Gaia2|26.05|0.19|VR|Gaia3|K
+DTN0037|CCD|W84|2021-10-07T02:14:58.793Z|354.9658224|-4.4941862|0.228|0.215|-0.023|Gaia2|26.10|0.19|VR|Gaia3|K
+DTN0037|CCD|W84|2021-10-07T03:21:51.881Z|354.9649981|-4.4945098|0.189|0.195|-0.027|Gaia2|26.24|0.20|VR|Gaia3|K
+DTN0037|CCD|W84|2022-08-24T05:50:27.632Z|357.1473227|-3.5463749|0.170|0.173|-0.074|Gaia2|26.09|0.18|VR|Gaia3|K
+DTN0037|CCD|W84|2022-08-24T07:05:04.499Z|357.1465315|-3.5468176|0.192|0.191|-0.113|Gaia2|25.99|0.17|VR|Gaia3|K
