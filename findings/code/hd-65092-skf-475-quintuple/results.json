@@ -1,0 +1,28 @@
+{
+  "id": "hd-65092-skf-475-quintuple",
+  "source_id": "5531530887821946752",
+  "c_source_id": "5531530956541404672",
+  "verdict": "SURVIVES_FOR_DRAFT_SKYDEX",
+  "owed_checks": [],
+  "distance_pc": 166.6,
+  "primary_orbit": {
+    "period_days": 966.27,
+    "e": 0.7537,
+    "a0_mas": 2.791,
+    "inc_deg": 65.58,
+    "dbic_vs_single_or_jerk": 68790.0,
+    "k1_kms": 7.59
+  },
+  "b_pair": {
+    "sep_arcsec": 0.174,
+    "pa_deg": 75.0,
+    "multipeak_along": 26,
+    "multipeak_across": 0
+  },
+  "outer_binding": {
+    "sep_arcsec": 54.7,
+    "dv_tan_kms": 0.55,
+    "v_esc_kms": 1.4,
+    "chance_alignment_expected": 1e-05
+  }
+}
