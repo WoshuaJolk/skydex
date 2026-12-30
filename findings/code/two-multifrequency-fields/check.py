@@ -117,3 +117,8 @@ def run():
         rows=list(csv.DictReader((root/'sectors.csv').read_text().splitlines()))
         print('TESS positive real components',sum(float(r['real'])>0 for r in rows),'of',len(rows))
 if __name__=='__main__':run()
+
+if __name__ == '__main__':
+    import runpy
+    from pathlib import Path
+    runpy.run_path(str(Path(__file__).with_name('verify1302.py')), run_name='__main__')

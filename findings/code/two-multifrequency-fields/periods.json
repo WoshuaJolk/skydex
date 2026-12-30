@@ -9,7 +9,7 @@
     "1302427052735398784": {
       "designation": "Gaia DR4 1302427052735398784",
       "candidate_type": "Two-frequency pulsator candidate",
-      "evidence": "The second cycle improves predictions in Gaia and both ZTF colours.",
+      "evidence": "Gaia and ZTF prediction gains, TESS recovery in 2022 and 2024, similar timing shifts and a far-UV excess.",
       "report": "https://skydex.org/two-multifrequency-fields",
       "author": "Xinghang Yu (@bestdo77)",
       "entry_version": "https://github.com/macrogrants/skydex/pull/4179",
@@ -54,6 +54,44 @@
         "astro_scanangle_sig35": 2.5713646,
         "scan_flag": "below",
         "phot_g_corr_ipd": 0.14939319
+      },
+      "update_2026_12_30": {
+        "TIC": "310631509",
+        "TESS_blind_periods_min": {
+          "S51_S52": [
+            22.53907,
+            20.87005
+          ],
+          "S78_S79": [
+            22.53933,
+            20.86908
+          ]
+        },
+        "timing_order_min": [
+          20.87,
+          22.54
+        ],
+        "TESS_delay_change_s": [
+          225,
+          236
+        ],
+        "TESS_formal_error_s": [
+          31,
+          26
+        ],
+        "ZTF_delay_change_s": [
+          266,
+          241
+        ],
+        "ZTF_formal_error_s": [
+          37,
+          24
+        ],
+        "GALEX_FUV_AB": [
+          18.97045,
+          18.82293
+        ],
+        "interpretation": "Possible hot low-mass white dwarf companion. The orbit and the origin of the UV light are unresolved."
       }
     },
     "4056114166076610816": {
