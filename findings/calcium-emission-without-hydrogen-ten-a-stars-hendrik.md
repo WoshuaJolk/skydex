@@ -2,7 +2,7 @@
 id: calcium-emission-without-hydrogen-ten-a-stars-hendrik
 name: 'Ten known A-type stars that glow in calcium but not in hydrogen'
 short_description: 'Calcium triplet emission with H-alpha in absorption, from all 250 million Gaia RVS mean spectra'
-claim: 'Ten cataloged A-type stars show the Ca II triplet clearly in emission in Gaia DR4 RVS mean spectra while H-alpha is in absorption. This points to gas around the stars that is poor in hydrogen or in which hydrogen does not shine. For Gaia DR4 424540616522460800 a LAMOST spectrum of 2013 shows both properties independently. For the other nine, H-alpha comes only from low-resolution Gaia XP spectra, so weak emission in the line core remains possible. No earlier description of this property was found for any of the ten. The closest known relative is the young star HD 152384.'
+claim: 'Ten cataloged A-type stars show the Ca II triplet clearly in emission in Gaia DR4 RVS mean spectra while H-alpha is in absorption. Gas that is poor in hydrogen is one possible reason, but the simplest reading is young stars whose gas disks are almost used up. For Gaia DR4 424540616522460800 a LAMOST spectrum of 2013 shows both properties independently. For the other nine, H-alpha comes only from low-resolution Gaia XP spectra, so weak emission in the line core remains possible. No earlier description of this property was found for any of the ten. The closest known relative is the young star HD 152384.'
 claim_type: discovery
 status: candidate
 kind: 'group of A-type stars with calcium emission'
@@ -122,9 +122,14 @@ The calcium values are averages over the three lines from my own measurement. Se
 Reasons for caution:
 
 - **Hydrogen.** For nine stars H-alpha was measured only in low-resolution spectra. They rule out emission as strong as in AB Aurigae, but a few angstroms of emission inside the absorption line could stay hidden.
-- **Age.** It is unknown for most of the stars. Cluster membership is a probability.
+- **Age.** At least three stars are in very young clusters or are listed as candidates for young stars. It is unknown for most of the others. Cluster membership is a probability.
 - **Other explanations.** Some stars may have ordinary disks in their last phase. Others may be fast-rotating stars with a shell of gas, above all the two without secure warm dust.
 - **Comparison with HD 152384.** Its published optical lines are mostly from neutral iron and magnesium. The comparison rests on metal emission without hydrogen emission, not on identical spectra.
 - **Velocities.** The absolute wavelength scale of these Gaia spectra was not usable, so no radial velocities are given.
 
 A spectrum of H-alpha with a resolution above 5,000 would test each case. HD 244190 is bright enough (G = 11.5) for a small telescope.
+
+## Corrections
+
+- **2026-12-30:** An independent check confirms the calcium emission in all ten stars. The three lines have the right spacing to 4 km/s, the second Gaia instrument shows them too, and none of 33 neighboring stars does. Gas that is poor in hydrogen is now only called a possibility, because weak H-alpha emission could be hidden in nine of the ten stars.
+- **2026-12-30:** Known names added: Gaia DR4 2060856704578874880 is star 118 in the young cluster IC 4996, and 5966503043582557696 is 2MASS J16541533-4152540, an X-ray source near NGC 6231.

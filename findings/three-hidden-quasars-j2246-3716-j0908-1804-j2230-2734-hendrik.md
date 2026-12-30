@@ -82,7 +82,7 @@ known_check:
   - 'OpenAlex, Zenodo'
   - 'HST, JWST and ALMA archives (no observation within 11 to 36 arcseconds)'
   - 'Color-selected lists of active galaxies contain J2246-3716 without a redshift (Secrest et al. 2015, Assef et al. 2018)'
-  result: 'Sources known, redshifts not described as far as we found.'
+  result: 'Sources known, redshifts not described as far as we found. MORX v2 (V/158) lists J2230+2734 as a radio source and likely quasar at redshift 0.2, Barrows et al. 2021 (J/ApJ/922/179) estimate 1.14 from its colors, and a 2024 catalog (VII/300) gives color redshifts of 0.66 and 4.24 for J2246-3716. None of them matches the lines found here.'
 reported_to: not yet
 ---
 
@@ -115,3 +115,4 @@ Sharp images would test for lenses. Infrared spectra could weigh the black holes
 ## Corrections
 
 - **2026-12-30:** J0908-1804 is double. Both VISTA Ks exposures of 5 January 2013 (VHS survey, image quality about 0.5 arcseconds) show a second point about half as bright, 0.62 arcseconds south-southeast of the first. Six neighboring stars served as templates for each exposure, and two points fit much better than one with all of them. This makes a gravitational lens likely, so J0908-1804 is probably no record for a single quasar. Two quasars side by side are not ruled out. J2246-3716 is a single point in the same survey, a second point with more than a tenth of its light would have shown up beyond 0.7 arcseconds.
+- **2026-12-30:** Added earlier catalog values. MORX v2 (V/158) lists J2230+2734 as a radio source, 58 percent likely a quasar, with redshift 0.200, and Barrows et al. 2021 (J/ApJ/922/179) estimate 1.14 from its colors; the line here gives 3.48. The Legacy Surveys catalog of Li et al. 2024 (VII/300) gives 0.664 and 4.236 for J2246-3716; the lines here give 2.96.

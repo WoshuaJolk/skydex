@@ -52,7 +52,7 @@ summary_rows:
   dim: 7.9 million photons, 40 random frequencies reach at most 7
 - label: Pulse amplitude
   value: 1.4 %
-  dim: of all counts, background included
+  dim: of all counts, background included; roughly 4 to 11 percent of the light of the source itself
 viewer_data:
   export_pill: RXTE
   plot:
@@ -303,14 +303,14 @@ Output of fit_orbit.py and from_raw_data.py:
 - highest power at 40 random frequencies nearby 7.4
 
 ## Which source is it?
-RXTE was pointed at SAX J1747.0-2853, which was in outburst. The Earth moves around the Sun, so the arrival times over nine days depend on the direction of the source. The best direction lies about 1 arcmin from SAX J1747.0-2853 in ecliptic longitude. Other known X-ray sources nearby fit clearly worse. SAX J1747.0-2853 was also the only known source in the field that brightened strongly in October 2007. Phase noise makes this test uncertain, and weaker solutions exist about 5 and 40 arcmin away.
+RXTE was pointed at SAX J1747.0-2853, which was in outburst. The Earth moves around the Sun, so the arrival times over nine days depend on the direction of the source. The best direction lies about 1 to 4 arcmin from SAX J1747.0-2853 in ecliptic longitude, depending on the method. Other known X-ray sources nearby fit worse, but 1E 1743.1-2843, 13 arcmin away, is not excluded by this test. SAX J1747.0-2853 was also the only known source in the field that brightened strongly in October 2007. Phase noise makes this test uncertain, and weaker solutions exist about 5 and 40 arcmin away.
 
 ## Limits
 - RXTE does not make images. A neighbor in this crowded region is not fully excluded.
 - The orbit is assumed to be circular.
 - The orbital period from one day alone is 9953 s, slightly shorter than from nine days. Small changes of the pulse shape can cause this.
 - RXTE data from outbursts in 2000, 2001, 2004 and 2011 show no pulse. In 2007 it was also missing on 5 October. Such pulses are known to come and go.
-- NICER observed the source almost alone in 2022 and 2025. It shows no pulse, with a limit of about 1.5 percent in 2022 and 3 percent in 2025. Either the pulse is intermittent, or it belongs to another source.
+- NICER observed the source almost alone in 2022 and 2025. It shows no pulse, with a limit of about 1.5 percent in 2022 and 3 percent in 2025. That is well below the 4 to 11 percent estimated for the source itself in 2007 and is the strongest argument against the identification. Either the pulse is intermittent, or it belongs to another source.
 - 4U 1702-429 has burst oscillations near 329 Hz. It lies more than ten degrees away.
 
 ## Confidence
@@ -320,3 +320,8 @@ RXTE was pointed at SAX J1747.0-2853, which was in outburst. The Earth moves aro
 
 ## What would help now
 An observation with NICER or another fast X-ray telescope during the next outburst could confirm the source. The orbit measured here makes such a search much more sensitive.
+
+## Corrections
+
+- **2026-12-30:** Ricardo Pinho published an independent recalculation of four pulsars from the same public raw data (Zenodo, doi 10.5281/zenodo.25773559). Its report confirms this pulse at 329.06355 Hz. Significance there: 12.35 sigma across 3 observations; it calls the source "probable rather than final". It uses the same data, so it is not a detection with another telescope.
+- **2026-12-30:** We tested the pulse again with separate code. It holds in a blind search from 200 to 500 Hz, in all five detectors and in 17 of 18 observations from 6 to 15 October 2007. The identification is weaker than first written, roughly 90 percent: the position test is less sharp, and other steady sources add most of the counts, so the pulse amplitude of the source itself is higher than 1.4 percent. In favor: a Swift image of 9 October 2007 shows SAX J1747.0-2853 as the only bright source within 12 arcmin.

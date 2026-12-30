@@ -402,7 +402,7 @@ known_check:
   - web search
   - VizieR tables, including the Gaia quasar lists
   - OpenAlex full text
-  result: 'WISEA J111552.58+525311.8: No spectroscopic redshift found. The LoTSS catalog lists a photometric redshift of 0.95 for the faint optical source. SIMBAD could not be reached. Thirty-four dust-reddened quasars with first redshifts from SPHEREx, among them one of the most luminous in the infrared: No correct published redshift found for any of them. Some have color-based estimates. The automatic redshifts of J1133-0127 in DESI (1.640) and of J1107+3409 in SDSS (6.57) are wrong. SIMBAD could not be queried.'
+  result: 'WISEA J111552.58+525311.8: No spectroscopic redshift found. The LoTSS catalog lists a photometric redshift of 0.95 for the faint optical source. SIMBAD could not be reached. Thirty-four dust-reddened quasars with first redshifts from SPHEREx, among them one of the most luminous in the infrared: No correct published redshift found for any of them. Some have color-based estimates. The automatic redshifts of J1133-0127 in DESI (1.640) and of J1107+3409 in SDSS (6.57) are wrong. SIMBAD could not be queried. Lists of candidates for active galaxies chosen by infrared color have named WISEA J111552.58+525311.8 since 2015.'
 reported_to: not yet
 batch_count: 35
 ---
@@ -466,3 +466,7 @@ Optical or infrared spectra of the brightest ones, and sharp images of J1133-012
 
 ## Reproduce
 - `python3 findings/code/red-quasars-spherex-hendrik/analyze.py` prints all measured numbers. They are also in `output.txt`.
+
+## Corrections
+
+- **2026-12-30:** WISEA J111552.58+525311.8 was already named as a candidate for an active galaxy, without a redshift, by Secrest et al. 2015 (J/ApJS/221/12), Assef et al. 2018 (J/ApJS/234/23) and Liao et al. 2019.

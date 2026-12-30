@@ -1,7 +1,7 @@
 ---
 id: six-luminous-quasars-misread-redshifts-hendrik
 name: 'J1506+2759 and five more luminous quasars cataloged at the wrong redshift'
-short_description: 'Cataloged at redshift 0.5 to 1.7; H alpha in SPHEREx gives 2.65 to 4.01, J1506+2759 rivals the brightest known'
+short_description: 'Cataloged at redshift 0.5 to 1.7; H alpha in SPHEREx gives 2.65 to 4.01, J1506+2759 is among the brightest known'
 claim: 'Six cataloged objects are luminous quasars at much higher redshift than listed: J1506+2759 (3.11 instead of 0.96), J0235-6052 (4.01 instead of 0.58), J1300-0158 (2.65 instead of 1.26), J1433+0852 (3.77 instead of 1.69), J1231-0819 (3.12 instead of 0.49) and J1608-0000 (3.48 instead of 0.86). Each redshift rests on an H alpha line seen in two separate SPHEREx passes. J1506+2759 reaches about 3e47 erg/s at 5.4 micrometers rest wavelength, close to the most luminous quasars known, unless a lens magnifies it. The objects were known, the redshift of J1300-0158 was published in May 2026, the other five were not described as far as we found.'
 claim_type: discovery
 status: candidate
@@ -96,7 +96,7 @@ known_check:
   - 'NED (redshift only for J1433+0852, 1.075)'
   - 'arXiv, OpenAlex, Zenodo'
   - 'DESI DR1 and SDSS-V redshift catalogs (values quoted in the claim)'
-  result: 'Objects known. The redshift of J1300-0158 (2.68) was published by Stepney et al. in May 2026 (arXiv 2605.06791), the other five were not described as far as we found.'
+  result: 'Objects known. The redshift of J1300-0158 (2.68) was published by Stepney et al. in May 2026 (arXiv 2605.06791), the other five were not described as far as we found. For J0235-6052 Gaia DR4 gives an automatic redshift of 4.13 with low confidence, and the ESO archive holds an unpublished spectrum of 2021 by the QUBRICS team.'
 reported_to: not yet
 ---
 
@@ -124,7 +124,7 @@ Reasons for caution:
 
 - **Lensing.** A galaxy in front could magnify the light. The red neighbor 4 arcseconds from J1506+2759 is too faint for a strong effect. A lens hidden behind the glare is not ruled out for any of the six. J1231-0819 has a faint companion at 1.9 arcseconds.
 - **Other readings of the line.** For J1300-0158 a second redshift fits the line alone equally well. Helium, Paschen beta and two iron edges decide in favor of 2.65. For J1433+0852 the visible spectrum also allows 1.45, but the hydrogen line expected there is missing.
-- **Significance.** The line of J1231-0819 is only slightly stronger than the strongest chance peak in the blind search.
+- **Significance.** In the blind search the line of J1231-0819 was only slightly stronger than the strongest chance peak. A new measurement of all SPHEREx images gives 14 times the noise, the next peak has 4.6.
 - **Luminosity.** The values come from single WISE measurements without a correction for dust. The masses of the black holes are unknown.
 
 Sharp images would test for lenses. Infrared spectra could weigh the black holes.
@@ -132,3 +132,5 @@ Sharp images would test for lenses. Infrared spectra could weigh the black holes
 ## Corrections
 
 - **2026-12-30:** J1300-0158 is not a new redshift. Stepney et al., "Hidden Monsters with SPHEREx I" (arXiv 2605.06791, May 2026), list it at 2.68 ± 0.01, also from SPHEREx data. Our value of 2.65 agrees within the resolution. The other five are not in their table.
+- **2026-12-30:** An independent remeasurement with separate code confirms all six redshifts (4.03, 3.78, 3.46, 3.10, 3.11 and 2.63 to 2.65). The rank of J1506+2759 among the brightest holds at about 5 micrometers rest wavelength; at 3 micrometers it equals HS 1700+6416. The full QUBRICS table of December 2026 (arXiv 2612.18884) could not be checked yet and may contain J0235-6052.
+- **2026-12-30:** Added for J0235-6052: Gaia DR4 gives an automatic redshift of 4.131 with low confidence (zscore 0.08), and the QUBRICS team observed it with EFOSC on 14 November 2021 as a candidate for a distant quasar (program 108.22L1.001). No published result was found.

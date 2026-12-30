@@ -76,7 +76,7 @@ known_check:
   - 'OpenAlex, Zenodo, arXiv'
   - 'arXiv 2612.41471 (abstract only) applies a similar method to 240 ICRF quasars'
   - 'HST and JWST archives (no exposure of the target)'
-  result: 'Quasar known, second point not described as far as we found.'
+  result: 'Quasar known, second point not described as far as we found. The Gaia DR4 lens catalog lists a second component about 0.16 arcsec away, based on three detections only.'
 reported_to: not yet
 ---
 
@@ -111,3 +111,4 @@ A single Hubble image would show both points. Spectra of each point would tell a
 ## Corrections
 
 - **2026-12-30:** The first version tied the light curves to Gaia's G magnitudes. G misses part of the light of a close double, depending on the scan angle. The curves now come from the raw counts, corrected for the loss of light in the Gaia telescopes before June 2015. One epoch in May 2015 is left out, because a single scan shows a sudden drop of 40 percent that was gone two weeks later. The correlation stays at 0.86. After June 2015 alone it is 0.79, which unrelated quasars reach in up to 3 percent of simulations. So a lens is still likely, but less certain than first stated.
+- **2026-12-30:** The Gaia DR4 lens catalog (grav_lens_component, DR4Gaia012749.066-303746.03) already lists a second component about 0.16 arcsec to the east. It rests on three detections against 133 of the first; its authors call components with fewer than five mostly spurious. Its position agrees only roughly with the 93 mas found here.

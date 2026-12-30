@@ -37,7 +37,7 @@ summary_rows:
   value: 150.7612 -26.1430
   dim: about 1 to 2 arcsec
 - label: Period
-  value: 46.67 s
+  value: 46.665 s
   dim: two maxima per rotation
 - label: Photons
   value: 18,299 in 90,000 s
@@ -212,3 +212,8 @@ Output of the script:
 
 ## What would help now
 A short X-ray observation would show whether the pulsar is still active and whether its period has changed. A spectrum of the blue stars at the position could identify the companion.
+
+## Corrections
+
+- **2026-12-30:** Corrected to the center of the solar system the period is 46.6654 s. An independent check confirms 46.67 and not 23.33 s, because the two maxima differ clearly.
+- **2026-12-30:** 25 Swift observations of 2014 to 2022, together 28,000 s, show no source at this place (4 photons). At the brightness of 2025 several hundred would be expected.

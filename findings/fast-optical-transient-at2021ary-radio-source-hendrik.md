@@ -117,7 +117,7 @@ known_check:
   - Interplanetary Network list
   - OpenAlex
   - Zenodo
-  result: The flash is public as AT 2021ary, without a classification. We found no report of the radio source as its counterpart. No gamma-ray burst is listed between 08:03 and 12:17 UTC. TNS and SIMBAD could not be checked.
+  result: The flash is public as AT 2021ary, without a classification. We found no report of the radio source as its counterpart. No gamma-ray burst is listed between 08:03 and 12:17 UTC. TNS and SIMBAD could not be checked. VSX lists Gaia21ahd as a dwarf nova.
 reported_to: not yet
 ---
 
@@ -155,3 +155,7 @@ Output of the script:
 
 ## What would help now
 The radio source was still there in April 2025. A radio spectrum and a new measurement would show whether it fades. A spectrum of the host galaxy would give the distance.
+
+## Corrections
+
+- **2026-12-30:** The variable star index VSX lists the flash (Gaia21ahd) as a dwarf nova, type UG. The radio source is not mentioned there. No other explanation has been published as far as I found.

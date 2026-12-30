@@ -25,3 +25,11 @@ for mjd in np.unique(d[:, 0]):
 v, e = np.array(E).T
 m = np.average(v, weights=1 / e ** 2)
 print("constant line: chi2 %.0f for %d degrees of freedom" % ((((v - m) / e) ** 2).sum(), len(v) - 1))
+
+S = []
+for mjd in (59276, 59293):
+    w, y, v = d[d[:, 0] == mjd][:, 1:].T
+    v = np.where((abs(w - 6709.6) < 33) | (abs(w - 6564.6) < 33), 0, v)
+    S.append(width(w, y, v, 6415, 30, 120))
+a, e = np.array(S).T
+print("split hydrogen would absorb at 6415 too: %.1f +- %.1f Angstrom on the two strong nights" % (np.average(a, weights=1 / e ** 2), (1 / e ** 2).sum() ** -0.5))

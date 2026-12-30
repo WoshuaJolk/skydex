@@ -75,7 +75,7 @@ known_check:
   - 'Skydex main branch'
   - 'SIMBAD through a mirror and NED'
   - 'OpenAlex, arXiv and Zenodo'
-  result: 'Known quasar, second point not described as far as we found.'
+  result: 'Known quasar, second point not described as far as we found. DESI DR1 wrongly classifies it as a white dwarf.'
 reported_to: not yet
 ---
 
@@ -100,3 +100,7 @@ One point fails, two points fit down to the noise. The spectrum shows broad quas
 - **The gas proves nothing.** Magnesium absorption of this strength is common in front of quasars.
 
 There is no spectrum of each point and no sharp image yet. One Hubble image would show the lens galaxy or its absence.
+
+## Corrections
+
+- **2026-12-30:** DESI DR1 classifies this object automatically as a white dwarf (target 39628129395805454). That is wrong. In a check of the spectrum, Lyman alpha, Si IV, C IV and C III] stand at redshift 2.70.

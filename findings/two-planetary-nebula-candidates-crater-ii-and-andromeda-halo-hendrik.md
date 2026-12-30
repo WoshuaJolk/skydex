@@ -106,3 +106,7 @@ I calibrated the Gaia DR4 spectra with GaiaXPy and measured the peak of each lin
 - **Andromeda.** Apart from companion galaxies, the outermost nebulae of Andromeda we found in the literature lie less than half as far out. That J0001+3921 would also be among the brightest is a small argument against membership.
 
 A single spectrum with a 4 to 8 meter telescope would give the velocity and settle it for each.
+
+## Corrections
+
+- **2026-12-30:** Size test added. In the raw Gaia DR4 scans both sources are almost as small as stars (relative width 1.015 +- 0.007 for J0001+3921 and 1.017 +- 0.002 for J1148-1830; stars 1.009, a known nebula in Fornax 1.290). For J0001+3921 this argues against an ordinary nebula in the halo of the Milky Way. For J1148-1830 it means a very young and compact shell, at most about 0.016 pc, if it lies in Crater II.

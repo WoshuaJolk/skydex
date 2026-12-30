@@ -2,7 +2,7 @@
 id: asassn-15bl-year-long-outburst-hendrik
 name: 'Year-long outburst of ASASSN-15bl, listed as a dwarf nova'
 short_description: A faint star stayed bright for about a year instead of a few weeks
-claim: 'ASASSN-15bl, listed in VSX as a dwarf nova (type UG), was not visible on 8 January 2015 (fainter than about 19.5 mag), bright on 16 January, stayed near G = 17.0 for at least 340 days and then faded to g = 23.4 by February 2021. The object and its 2015 discovery are known; the new property is the length and depth of the event, which do not fit an ordinary dwarf nova outburst. The type of the system is open.'
+claim: 'ASASSN-15bl, listed in VSX as a dwarf nova (type UG), was not visible on 8 January 2015 (fainter than about 19.5 mag), bright on 16 January, stayed near G = 17.0 for at least 340 days and then faded to g = 23.4 by February 2021. The object and its 2015 discovery are known; the new property is the length and depth of the event, which do not fit an ordinary dwarf nova outburst. An unpublished ESO spectrum of 21 June 2015 shows strong emission of ionized iron, calcium, magnesium and silicon, and no hydrogen or helium. The type of the system is open.'
 claim_type: 'new property of a known object'
 status: candidate
 kind: 'variable star, type open'
@@ -17,6 +17,9 @@ viewer: data-plot
 images:
   cutout: findings/assets/asassn-15bl-year-long-outburst-hendrik/context.webp
   figure: findings/assets/asassn-15bl-year-long-outburst-hendrik/figure.webp
+  cutouts:
+  - src: findings/assets/asassn-15bl-year-long-outburst-hendrik/spectrum.webp
+    label: 'ESO spectrum of June 2015, compared with a model and a known helium binary'
   cutout_label: Legacy Survey, 60 arcsec wide, north up, east left
   fov_arcsec: 60
 coords:
@@ -45,6 +48,9 @@ summary_rows:
 - label: 'photographic plates'
   value: 'about 19.7 mag in the 1980s and 1995'
   dim: 'almost 4 mag brighter than in February 2021'
+- label: 'spectrum, 21 June 2015'
+  value: 'Fe II 5169 with 11 Angstrom equivalent width; He I 5876, 6678 and 7065 below 3; no H alpha'
+  dim: 'EFOSC2 at the NTT, program 095.D-0965 (Breedt et al.), public raw data, own reduction'
 - label: 'not checked'
   value: 'SIMBAD could not be checked'
   dim: 'Transient Name Server: no entry in a public copy of 29 December 2026 (20 arcsec)'
@@ -59,6 +65,10 @@ reproduce:
     label: 'neowise measurements'
   - path: findings/code/asassn-15bl-year-long-outburst-hendrik/skymapper_decam.csv
     label: 'skymapper and decam measurements'
+  - path: findings/code/asassn-15bl-year-long-outburst-hendrik/eso_spectrum_2015-06-21.csv
+    label: 'Reduced ESO spectrum'
+  - path: findings/code/asassn-15bl-year-long-outburst-hendrik/lines.py
+    label: 'Measures the line strengths in the spectrum'
   - path: findings/code/asassn-15bl-year-long-outburst-hendrik/output.txt
     label: Printed output of the script
   repo: null
@@ -127,9 +137,13 @@ The proper motion is measured at more than 100 sigma, so this is a star in the M
 
 Reasons for caution:
 
-- **No spectrum.** A very compact double white dwarf is possible, and a magnetic system is a serious alternative: two known variables in the same search stayed bright for similarly long times.
+- **A spectrum without hydrogen or helium.** The ESO archive holds an unpublished spectrum taken during the plateau. Iron, calcium, magnesium and silicon glow, hydrogen and helium do not. That rules out an ordinary dwarf nova. Known compact pairs with a helium donor show strong helium lines; ASASSN-14ei, observed with the same instrument, has 29 Angstrom at 5876. Helium could still be present: below about 8500 K it would stay invisible in this gas, and the best simple models lie at 7500 to 8500 K. A very compact pair of white dwarfs is the more likely reading. A second reduction gives limits of 2.2 to 3.0 Angstrom for helium and 3.8 for H alpha; the strengths of the metal lines are uncertain by about a third. X-ray binaries without visible hydrogen and helium are known, for example 4U 0614+09. Rock from a shattered body would give a similar mix, but it would have to fall in far faster than at any polluted white dwarf known to me, and the star was already brighter in the 1980s. A magnetic system is not excluded: two known variables in the same search stayed bright for similarly long times.
 - **Earlier brightness.** Photographic plates show the star almost 4 mag brighter than in February 2021, so it may change slowly between several states.
 - **Sparse coverage.** Gaia visited only 19 times; short dips or returns would have been missed.
 - **Unexplained colour.** On 31 January 2017 the star was 0.67 mag brighter in g than in r within two minutes, either very blue or rapidly variable.
 
-A deep spectrum, or fast photometry to find the orbital period, would decide between the types.
+A deep spectrum of the faint state, or fast photometry to find the orbital period, would decide between the types.
+
+## Corrections
+
+- **2026-12-30:** The first version said that there is no spectrum. An unpublished one exists in the ESO archive (EFOSC2, 1800 s, 21 June 2015, program 095.D-0965). It is now reduced and included.

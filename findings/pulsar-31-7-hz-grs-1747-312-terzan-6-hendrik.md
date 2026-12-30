@@ -454,7 +454,7 @@ known_check:
   - Skydex main and pull requests, by position and name
   - OpenAlex, by names
   - arXiv
-  result: No report of pulsations from GRS 1747-312 found. A radio pulsar in Terzan 6 published in 2024 (doi 10.3847/2041-8213/ad7a69) is a different object with a period of 5.33 ms. SIMBAD and the Astronomer's Telegram could not be checked.
+  result: No report of pulsations from GRS 1747-312 found. NICER proposal 6239 (Homan, cycle 5) mentions indications of X-ray pulsations from another source in the cluster, X2, without a frequency. A radio pulsar in Terzan 6 published in 2024 (doi 10.3847/2041-8213/ad7a69) is a different object with a period of 5.33 ms. SIMBAD and the Astronomer's Telegram could not be checked.
 reported_to: not yet
 ---
 
@@ -485,7 +485,7 @@ Output of measure.py:
 ## Limits
 - All detections come from one instrument.
 - The pulse of 2001 is weak. No single observation of that year would be convincing alone, the strongest has a power of 36.
-- The pulse is intermittent. We have not securely seen it in other years, nor with NICER up to 2025 or XMM-Newton in 2023.
+- The pulse is intermittent. In 23 million RXTE photons of February 2000 it is absent. We have not securely seen it in other years, nor with NICER up to 2025 or XMM-Newton in 2023.
 - The field of view of RXTE is wide. The match with the eclipses ties the pulse to GRS 1747-312.
 - The circular orbit is an assumption.
 - Terzan 6 hosts a second eclipsing neutron star (Terzan 6 X2, arXiv 2401.00727) that RXTE cannot separate. The orbital phase still ties the pulse to GRS 1747-312.
@@ -502,3 +502,5 @@ A search on the same fixed orbit in newer data, and during the next outburst. Th
 ## Corrections
 
 - **2026-12-30:** An independent analysis with newly written code used all 33 RXTE observations of 2001 instead of the 23 selected here. With orbit and frequency fixed, the summed power is 291, noise alone gives 116 +- 15. With the phase left free, the best value again matches the eclipses, and nothing more than 0.06 cycles away exceeds 169. In the data of 31 July 2006, 31.670 Hz is the highest peak between 20 and 125 Hz.
+- **2026-12-30:** A further independent check from the raw data finds the pulse in the summer and in the autumn of 2001 separately, and again on 31 July 2006. It adds a limit: in February 2000 the pulse is absent, weaker than about half of its mean amplitude of 2001. Averaged over all data of 2001 the amplitude is about 0.25 percent; the 0.9 percent in the claim is the strongest single observation.
+- **2026-12-30:** Added an earlier hint. The accepted NICER cycle 5 proposal 6239 by Jeroen Homan (2022) says that indications of X-ray pulsations were seen in a very short RXTE observation of Terzan 6 during an outburst state. It assigns them to X2, a candidate transitional millisecond pulsar, and gives no frequency. Whether it is the same signal is open. The pulsation reported here follows the orbit of GRS 1747-312.

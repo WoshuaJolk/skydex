@@ -86,7 +86,7 @@ known_check:
   - 'OpenAlex and Zenodo by names and Gaia numbers'
   - 'Gaia DR4 catalog of double stars and the DR4 list of OB stars with black hole candidates, arXiv 2612.10109'
   - 'Negueruela and Schurch 2006 (SS 406 suspected to contain a Be star and a B giant)'
-  result: 'All four stars are cataloged. No orbit was found for any of them.'
+  result: 'All four stars are cataloged. No orbit was found for any of them. For SS 406 the ASAS-SN catalog lists a brightness period of 55.93 days, half of the orbit.'
 reported_to: not yet
 ---
 
@@ -116,3 +116,7 @@ Reasons for caution:
 - **Velocities.** SS 406 has only ten usable visits. Emission from the disks can disturb the lines. For LS 1324 two methods gave 69 and 80 km/s, for TYC 6558-2721-1 65 to 74 km/s.
 
 Spectra in blue light could show the lines of the companions.
+
+## Corrections
+
+- **2026-12-30:** For SS 406 the ASAS-SN catalog of variable stars (II/366) already lists a period of 55.927 days, almost exactly half of the orbit of 111.6 days, as a semiregular variable and not as a binary.
