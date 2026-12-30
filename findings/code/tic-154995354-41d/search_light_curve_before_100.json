@@ -1,0 +1,67 @@
+{
+ "light": "light_curve",
+ "range_days": [
+  25,
+  200
+ ],
+ "best_periods": [
+  {
+   "period_days": 34.3104,
+   "mid_dip_bjd_tdb": 2459629.7222,
+   "hours": 3.33,
+   "strength": 9.96,
+   "strength_of_each_dip": [
+    6.77,
+    7.04,
+    1.65,
+    5.71
+   ]
+  },
+  {
+   "period_days": 68.62159,
+   "mid_dip_bjd_tdb": 2459664.0347,
+   "hours": 4.33,
+   "strength": 9.72,
+   "strength_of_each_dip": [
+    6.59,
+    7.14,
+    5.76
+   ]
+  },
+  {
+   "period_days": 41.43117,
+   "mid_dip_bjd_tdb": 2459616.1181,
+   "hours": 4.33,
+   "strength": 9.08,
+   "strength_of_each_dip": [
+    6.66,
+    2.9,
+    1.84,
+    5.55
+   ]
+  },
+  {
+   "period_days": 53.22871,
+   "mid_dip_bjd_tdb": 2459615.2778,
+   "hours": 3.33,
+   "strength": 8.6,
+   "strength_of_each_dip": [
+    6.81,
+    0.94,
+    5.71
+   ]
+  },
+  {
+   "period_days": 54.89626,
+   "mid_dip_bjd_tdb": 2459650.3125,
+   "hours": 3.33,
+   "strength": 8.6,
+   "strength_of_each_dip": [
+    6.53,
+    1.05,
+    5.73
+   ]
+  }
+ ],
+ "best_after_cutting_out_these_dips": []
+}

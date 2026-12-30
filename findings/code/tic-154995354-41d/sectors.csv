@@ -1,0 +1,9 @@
+sector,camera,ccd,minutes,points,points_used,error_ppm,light
+7,2,2,30,1085,1057,239,TESS-SPOC full-frame light curve (PDCSAP)
+8,2,1,10,2579,2427,357,"NASA two-minute light curve (SPOC, PDCSAP), averaged over 10 minutes"
+34,2,2,10,3381,3137,300,TESS-SPOC full-frame light curve (PDCSAP)
+61,2,2,10,3189,2787,339,TESS-SPOC full-frame light curve (PDCSAP)
+88,2,2,10,3908,3833,418,"MIT Quick-Look Pipeline light curve, averaged over 10 minutes"
+109,4,1,10,3748,3619,349,"own light curve from the raw images, faults shared by the stars of the same chip taken out, averaged over 10 minutes"
+110,3,4,10,3249,3181,354,"own light curve from the raw images, faults shared by the stars of the same chip taken out, averaged over 10 minutes"
+111,2,1,10,2284,2190,339,"own light curve from the raw images, faults shared by the stars of the same chip taken out, averaged over 10 minutes"

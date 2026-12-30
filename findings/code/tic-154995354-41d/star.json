@@ -1,0 +1,40 @@
+{
+ "id": "tic-154995354-41d",
+ "name": "CD-26 5653",
+ "tic": 154995354,
+ "gaia": "5693916385742190592",
+ "teff": 5223,
+ "radius": 0.764,
+ "radius_error": 0.05,
+ "mass": 0.89,
+ "luminosity": 0.391,
+ "tess_mag": 9.556,
+ "distance_pc": 73.2,
+ "sectors": [
+  7,
+  8,
+  34,
+  61,
+  88,
+  109,
+  110,
+  111
+ ],
+ "search_range_days": [
+  25,
+  200
+ ],
+ "min_sectors": 3,
+ "ra": 122.81758874683,
+ "dec": -27.1186297572,
+ "pmra": -75.542,
+ "pmdec": -19.849,
+ "parallax": 13.7146,
+ "density_error_fraction": 0.27,
+ "limb_darkening": [
+  0.42,
+  0.22
+ ],
+ "epoch_of_position": 2016.0,
+ "source": "position and motion: Gaia DR3; temperature, radius, mass and brightness: TESS Input Catalog v8.2"
+}
