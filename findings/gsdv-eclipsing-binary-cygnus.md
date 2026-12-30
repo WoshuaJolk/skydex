@@ -86,7 +86,7 @@ known_check:
     - "VizieR copies of the ZTF, ATLAS, ASAS-SN and Gaia DR3 variable star lists, plus a TESS list"
     - "Gaia DR4 (flagged NON_VARIABLE)"
     - "Skydex index"
-    - "SIMBAD: offline, NOT checked"
+    - "SIMBAD, South African mirror (simbad.idia.ac.za), checked 2026-12-29: no object within 2 arcmin, and Gaia DR3 ID not found. Main site offline; the date of the mirror's data is not known"
   result: "No earlier report as a variable star found in the sources that could be checked"
 
 reported_to: "not yet"
@@ -105,4 +105,7 @@ One ZTF DR24 r-band file (23,480 stars with at least 80 good points) was searche
 The dips repeat every 0.7648224 ± 0.0000002 d and are 0.42 ± 0.02 and 0.30 ± 0.01 mag deep in r, with roughly flat light between them, which suggests a detached pair with unequal surface temperatures. Against the ZTF prediction, the Gaia chi-square falls from 1004 (no dips) to 182, and random timings do as well 0.3% of the time. Three Gaia points near the middle of the main dip are about 0.35 mag fainter than normal.
 
 ## Discussion
-The star is faint, the ZTF g data are too noisy to show the dips, and one Gaia point outside eclipse (phase 0.26) is 0.2 mag faint and unexplained. The binary classification rests on the light curve alone, and SIMBAD was offline, so an earlier report could have been missed. A targeted light curve through both eclipses, in two filters, would be the most useful next test; spectra would be needed to measure masses.
+The star is faint, the ZTF g data are too noisy to show the dips, and one Gaia point outside eclipse (phase 0.26) is 0.2 mag faint and unexplained. The binary classification rests on the light curve alone. SIMBAD was checked through a mirror whose data may not be current, so a very recent report could have been missed. A targeted light curve through both eclipses, in two filters, would be the most useful next test; spectra would be needed to measure masses.
+
+## Corrections
+- 2026-12-29: SIMBAD, offline when this entry was first posted, has now been checked through its South African mirror. No match was found. No measurements changed.
