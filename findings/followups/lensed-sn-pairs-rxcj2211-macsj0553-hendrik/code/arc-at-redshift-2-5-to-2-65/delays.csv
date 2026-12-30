@@ -1,0 +1,43 @@
+lens_map,frame,source_redshift,first,second,second_west_arcsec,second_north_arcsec,days_first_before_second
+glafic_v2,as it is,2.5,A,B,0.40,1.71,-1.5
+glafic_v2,as it is,2.5,B,B's mirror place,-0.68,-2.06,10.8
+glafic_v2,as it is,2.5,northern knot,southern knot,-0.80,-2.61,22.8
+glafic_v2,as it is,2.5,B,B's second image in this map,-1.21,-4.01,41.2
+glafic_v2,as it is,2.58,A,B,0.40,1.71,-1.5
+glafic_v2,as it is,2.58,B,B's mirror place,-0.68,-2.06,10.8
+glafic_v2,as it is,2.58,northern knot,southern knot,-0.80,-2.61,22.8
+glafic_v2,as it is,2.58,B,B's second image in this map,-1.15,-3.74,35.2
+glafic_v2,as it is,2.65,A,B,0.40,1.71,-1.5
+glafic_v2,as it is,2.65,B,B's mirror place,-0.68,-2.06,10.8
+glafic_v2,as it is,2.65,northern knot,southern knot,-0.80,-2.61,22.8
+glafic_v2,as it is,2.65,B,B's second image in this map,-1.10,-3.52,30.7
+glafic_v2,moved,2.5,A,B,0.40,1.71,-1.4
+glafic_v2,moved,2.5,B,B's mirror place,-0.68,-2.06,10.3
+glafic_v2,moved,2.5,northern knot,southern knot,-0.80,-2.61,22.3
+glafic_v2,moved,2.5,B,B's second image in this map,-1.37,-4.60,54.8
+glafic_v2,moved,2.58,A,B,0.40,1.71,-1.4
+glafic_v2,moved,2.58,B,B's mirror place,-0.68,-2.06,10.3
+glafic_v2,moved,2.58,northern knot,southern knot,-0.80,-2.61,22.3
+glafic_v2,moved,2.58,B,B's second image in this map,-1.32,-4.34,47.4
+glafic_v2,moved,2.65,A,B,0.40,1.71,-1.4
+glafic_v2,moved,2.65,B,B's mirror place,-0.68,-2.06,10.3
+glafic_v2,moved,2.65,northern knot,southern knot,-0.80,-2.61,22.3
+glafic_v2,moved,2.65,B,B's second image in this map,-1.27,-4.12,41.9
+lenstool_v1,as it is,2.5,A,B,0.40,1.71,-1.3
+lenstool_v1,as it is,2.5,B,B's mirror place,-0.68,-2.06,8.5
+lenstool_v1,as it is,2.5,northern knot,southern knot,-0.80,-2.61,19.7
+lenstool_v1,as it is,2.58,A,B,0.40,1.71,-1.3
+lenstool_v1,as it is,2.58,B,B's mirror place,-0.68,-2.06,8.5
+lenstool_v1,as it is,2.58,northern knot,southern knot,-0.80,-2.61,19.7
+lenstool_v1,as it is,2.65,A,B,0.40,1.71,-1.3
+lenstool_v1,as it is,2.65,B,B's mirror place,-0.68,-2.06,8.5
+lenstool_v1,as it is,2.65,northern knot,southern knot,-0.80,-2.61,19.7
+lenstool_v1,moved,2.5,A,B,0.40,1.71,-1.4
+lenstool_v1,moved,2.5,B,B's mirror place,-0.68,-2.06,9.0
+lenstool_v1,moved,2.5,northern knot,southern knot,-0.80,-2.61,20.5
+lenstool_v1,moved,2.58,A,B,0.40,1.71,-1.4
+lenstool_v1,moved,2.58,B,B's mirror place,-0.68,-2.06,9.0
+lenstool_v1,moved,2.58,northern knot,southern knot,-0.80,-2.61,20.5
+lenstool_v1,moved,2.65,A,B,0.40,1.71,-1.4
+lenstool_v1,moved,2.65,B,B's mirror place,-0.68,-2.06,9.0
+lenstool_v1,moved,2.65,northern knot,southern knot,-0.80,-2.61,20.5

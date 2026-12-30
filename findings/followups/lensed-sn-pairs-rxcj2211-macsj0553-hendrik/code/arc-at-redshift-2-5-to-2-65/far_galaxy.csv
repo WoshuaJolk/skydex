@@ -1,0 +1,25 @@
+lens_map,frame,source_redshift,A_to_B_arcsec,end_knots_arcsec
+glafic_v2,as it is,2.0,0.24,0.49
+glafic_v2,as it is,2.5,0.16,0.32
+glafic_v2,as it is,2.58,0.15,0.31
+glafic_v2,as it is,2.65,0.15,0.30
+glafic_v2,as it is,3.0,0.12,0.26
+glafic_v2,as it is,3.25,0.11,0.26
+glafic_v2,moved,2.0,0.26,0.55
+glafic_v2,moved,2.5,0.18,0.37
+glafic_v2,moved,2.58,0.17,0.36
+glafic_v2,moved,2.65,0.17,0.34
+glafic_v2,moved,3.0,0.14,0.30
+glafic_v2,moved,3.25,0.12,0.28
+lenstool_v1,as it is,2.0,0.69,1.91
+lenstool_v1,as it is,2.5,0.82,2.25
+lenstool_v1,as it is,2.58,0.83,2.29
+lenstool_v1,as it is,2.65,0.84,2.33
+lenstool_v1,as it is,3.0,0.90,2.48
+lenstool_v1,as it is,3.25,0.93,2.56
+lenstool_v1,moved,2.0,0.67,1.86
+lenstool_v1,moved,2.5,0.79,2.20
+lenstool_v1,moved,2.58,0.81,2.24
+lenstool_v1,moved,2.65,0.82,2.27
+lenstool_v1,moved,3.0,0.87,2.42
+lenstool_v1,moved,3.25,0.91,2.51
