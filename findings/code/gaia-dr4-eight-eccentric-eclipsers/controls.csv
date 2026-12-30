@@ -1,0 +1,10 @@
+check,cases,result,applies_to
+"Right Gaia orbit called right by its velocities, blind (disguised cases)",10,10 called right,"the six ASAS-SN stars"
+"Wrong Gaia orbit called right by its velocities, blind",7,0 called right,"the six ASAS-SN stars"
+"Planted or known eclipses found in ASAS-SN light curves, blind",7,6 found,"the six ASAS-SN stars"
+"Light curves without an eclipse at the predicted times called eclipsing, blind",10,0 called eclipsing,"the six ASAS-SN stars"
+"Trials of each star's orbit on unrelated ASAS-SN light curves that do as well as the star",200000 per star (about),"0; at most 0.01 chance hits per star expected among the search's 1470 tests","the six ASAS-SN stars"
+"Comparison stars above the bar in the ATLAS test",254,0 above,"TYC 1013-1398-1 (67), Gaia DR3 4452565799466687104 (122), Gaia DR3 6797198754272830336 (65)"
+"Known eclipsing binaries above the bar in the ATLAS test",21,19 above,"the three ATLAS stars"
+"Stars with e of 0.80 or less passing the test for e above 0.80 (made-up orbits)",41,0 passed,"the six ASAS-SN stars"
+"Second blind look at the eclipses of BD+60 1178, with new controls, because the first judge had repaired its code after seeing the data: controls called right",13,13 right,BD+60 1178

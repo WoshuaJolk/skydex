@@ -1,0 +1,98 @@
+Catalogue: 8 stars; e from 0.814 to 0.942 ; 10 % points above 0.80: 8 ; periods 103.8486 to 1403.2983 d
+
+1  ASAS-SN visits inside the eclipses (fading in mag; sigma from the star's own scatter)
+  TYC 1013-1398-1: 1089 visits, 6 inside
+      BJD 2458277.878  2018-06-08 09:03 UTC  V  +0.025  +2.9 sigma  -1.20 d from the centre
+      BJD 2458279.932  2018-06-10 10:21 UTC  V  +0.080  +9.2 sigma  +0.86 d from the centre
+      BJD 2459408.585  2021-07-13 02:01 UTC  g  +0.101  +6.3 sigma  +0.53 d from the centre
+      BJD 2460537.740  2024-08-15 05:45 UTC  g  +0.088  +5.5 sigma  +0.71 d from the centre
+      BJD 2461100.943  2026-03-01 10:36 UTC  g  +0.133  +7.9 sigma  -0.58 d from the centre
+      BJD 2461101.953  2026-03-02 10:50 UTC  g  +0.073  +4.0 sigma  +0.43 d from the centre
+      joint 14.6 sigma; 0 of 19792 random shifts do as well; 4 of 1069 visits far from the eclipse are fainter by 4 sigma
+  BD+60 1178: 1225 visits, 2 inside
+      BJD 2458469.950  2018-12-17 10:46 UTC  g  +0.104  +9.8 sigma  -0.02 d from the centre
+      BJD 2459873.142  2022-10-20 15:22 UTC  g  +0.100  +8.1 sigma  -0.13 d from the centre
+      joint 12.6 sigma; 0 of 13919 random shifts do as well; 1 of 1220 visits far from the eclipse are fainter by 4 sigma
+  Gaia DR3 4452565799466687104: 1606 visits, 2 inside
+      BJD 2458013.721  2017-09-17 05:16 UTC  V  +0.203  +8.3 sigma  -0.03 d from the centre
+      BJD 2460487.715  2024-06-26 05:09 UTC  g  +0.211  +7.6 sigma  +0.02 d from the centre
+      joint 11.2 sigma; 0 of 9421 random shifts do as well; 0 of 1604 visits far from the eclipse are fainter by 4 sigma
+  Gaia DR3 6797198754272830336: 1364 visits, 8 inside
+      BJD 2458644.686  2019-06-10 04:26 UTC  g  +0.001  +0.1 sigma  -2.00 d from the centre
+      BJD 2458645.670  2019-06-11 04:02 UTC  g  +0.095  +7.4 sigma  -1.02 d from the centre
+      BJD 2458646.706  2019-06-12 04:55 UTC  g  +0.119  +9.9 sigma  +0.02 d from the centre
+      BJD 2458647.700  2019-06-13 04:46 UTC  g  +0.096  +7.6 sigma  +1.01 d from the centre
+      BJD 2458648.672  2019-06-14 04:07 UTC  g  +0.008  +0.6 sigma  +1.98 d from the centre
+      BJD 2460464.831  2024-06-03 07:55 UTC  g  -0.005  -0.4 sigma  -2.16 d from the centre
+      BJD 2460466.958  2024-06-05 10:58 UTC  g  +0.086  +4.0 sigma  -0.03 d from the centre
+      BJD 2460468.941  2024-06-07 10:33 UTC  g  +0.012  +1.0 sigma  +1.95 d from the centre
+      joint 10.7 sigma; 0 of 19929 random shifts do as well; 2 of 1344 visits far from the eclipse are fainter by 4 sigma
+  TYC 5317-2907-1: 1832 visits, 2 inside
+      BJD 2458103.447  2017-12-15 22:43 UTC  g  +0.224  +20.6 sigma  +0.01 d from the centre
+      BJD 2460317.702  2024-01-08 04:49 UTC  g  +0.328  +33.8 sigma  -0.01 d from the centre
+      joint 38.5 sigma; 0 of 16838 random shifts do as well; 2 of 1829 visits far from the eclipse are fainter by 4 sigma
+  Gaia DR3 6198951866261723648: 1499 visits, 8 inside
+      BJD 2457180.666  2015-06-07 03:57 UTC  V  +0.047  +5.7 sigma  +0.08 d from the centre
+      BJD 2457871.662  2017-04-28 03:51 UTC  V  +0.044  +6.6 sigma  +0.44 d from the centre
+      BJD 2458216.699  2018-04-08 04:45 UTC  g  +0.049  +4.9 sigma  +0.15 d from the centre
+      BJD 2458561.433  2019-03-18 22:23 UTC  g  +0.051  +4.8 sigma  -0.43 d from the centre
+      BJD 2458906.789  2020-02-27 06:55 UTC  g  +0.051  +4.5 sigma  -0.40 d from the centre
+      BJD 2458907.760  2020-02-28 06:13 UTC  g  +0.057  +4.9 sigma  +0.57 d from the centre
+      BJD 2459252.773  2021-02-07 06:32 UTC  g  +0.082  +4.3 sigma  +0.27 d from the centre
+      BJD 2459597.812  2022-01-18 07:28 UTC  g  +0.080  +4.9 sigma  -0.01 d from the centre
+      joint 14.4 sigma; 0 of 19987 random shifts do as well; 1 of 1478 visits far from the eclipse are fainter by 4 sigma
+
+2  ATLAS visits inside the eclipses
+  TYC 1013-1398-1: 2018-06-08 13:13 UTC  Mauna Loa o  +0.062 +- 0.017
+  TYC 1013-1398-1: 2018-06-10 13:12 UTC  Haleakela c  +0.061 +- 0.012
+  TYC 1013-1398-1: 2018-06-11 13:19 UTC  Mauna Loa o  +0.004 +- 0.010
+  TYC 1013-1398-1: 2021-07-11 08:16 UTC  Haleakela c  +0.038 +- 0.013
+  TYC 1013-1398-1: 2021-07-13 08:36 UTC  Mauna Loa o  +0.044 +- 0.010
+  TYC 1013-1398-1: 2026-03-03 02:33 UTC  Sutherland o  +0.033 +- 0.007
+  Gaia DR3 4452565799466687104: 2017-09-17 05:51 UTC  Mauna Loa o  +0.305 +- 0.005
+  Gaia DR3 4452565799466687104: 2024-06-26 04:55 UTC  Rio Hurtado o  +0.183 +- 0.029
+  Gaia DR3 6797198754272830336: 2019-06-11 13:18 UTC  Haleakela o  +0.065 +- 0.005
+  Gaia DR3 6797198754272830336: 2019-06-13 12:52 UTC  Mauna Loa o  +0.035 +- 0.006
+  Gaia DR3 6797198754272830336: 2024-06-05 13:14 UTC  Haleakela c  +0.088 +- 0.006
+
+3  TESS eclipses
+  BD-21 1389 primary, sector 33: depth 0.182 mag, centre BJD 2459203.988 (2020-12-20 11:42 UTC)
+  BD-21 1389 primary, sector 87: depth 0.179 mag, centre BJD 2460664.486 (2024-12-19 23:38 UTC)
+  BD-21 1389 primary, sector 109: depth 0.180 mag, centre BJD 2461338.560 (2026-10-25 01:24 UTC)
+      period from these centres 112.3459 d
+  TYC 4236-1985-1 primary, sector 15: depth 0.151 mag, centre BJD 2458735.575 (2019-09-09 01:46 UTC)
+  TYC 4236-1985-1 primary, sector 54: depth 0.150 mag, centre BJD 2459774.060 (2022-07-13 13:24 UTC)
+  TYC 4236-1985-1 primary, sector 57: depth 0.151 mag, centre BJD 2459877.909 (2022-10-25 09:47 UTC)
+  TYC 4236-1985-1 primary, sector 84: depth 0.149 mag, centre BJD 2460604.849 (2024-10-21 08:21 UTC)
+      period from these centres 103.8486 d
+  TYC 4236-1985-1 secondary, sector 15: depth 0.015 mag, centre BJD 2458721.752 (2019-08-26 06:01 UTC)
+  TYC 4236-1985-1 secondary, sector 76: depth 0.011 mag, centre BJD 2460383.231 (2024-03-13 17:31 UTC)
+  TYC 4236-1985-1 secondary, sector 84: depth 0.011 mag, centre BJD 2460591.016 (2024-10-07 12:21 UTC)
+
+3b SuperWASP and NEOWISE (frame_quality 0 marks a frame that NEOWISE itself rejects)
+  BD-21 1389, NEOWISE W1, eclipse of 2019-09-28 02:37 UTC: 1 points inside, median fading +0.248 mag, largest +0.248
+  BD-21 1389, NEOWISE W1, eclipse of 2023-09-27 14:22 UTC: 3 points inside, median fading +0.122 mag, largest +0.206
+      outside the eclipse: 34 points, median -0.002, scatter 0.009, largest +0.033
+      faintest frame rejected by the survey, outside the eclipse: +0.136 mag at +0.18 d (2023-09-27 18:49 UTC)
+  TYC 4236-1985-1, SuperWASP, eclipse of 2008-08-06 23:30 UTC: 76 points inside, median fading +0.137 mag, largest +0.181
+      outside the eclipse: 10 points, median -0.000, scatter 0.012, largest +0.018
+
+4  Eccentricity from Gaia's velocities and the eclipse times alone (90 % range; the errors are enlarged where the fit asks for it)
+  TYC 1013-1398-1: 20 velocities, e 0.805 (0.790 to 0.820); the best orbit with e of 0.80 or less is worse by 0.3 in chi-square, a circular one by 1243
+  BD-21 1389: 59 velocities, e 0.875 (0.870 to 0.885); the best orbit with e of 0.80 or less is worse by 190.5 in chi-square, a circular one by 3756
+  BD+60 1178: 31 velocities, e 0.950 (0.830 to 0.985); the best orbit with e of 0.80 or less is worse by 5.9 in chi-square, a circular one by 153
+  Gaia DR3 4452565799466687104: 41 velocities, e 0.830 (0.740 to 0.895); the best orbit with e of 0.80 or less is worse by 0.5 in chi-square, a circular one by 32
+  Gaia DR3 6797198754272830336: 29 velocities, e 0.855 (0.845 to 0.875); the best orbit with e of 0.80 or less is worse by 19.1 in chi-square, a circular one by 1260
+  TYC 5317-2907-1: 65 velocities, e 0.975 (0.655 to 0.985); the best orbit with e of 0.80 or less is worse by 0.4 in chi-square, a circular one by 84
+  Gaia DR3 6198951866261723648: 38 velocities, e 0.840 (0.840 to 0.840); the best orbit with e of 0.80 or less is worse by 524.6 in chi-square, a circular one by 11756
+  TYC 4236-1985-1: 42 velocities, e 0.830 (0.805 to 0.935); the best orbit with e of 0.80 or less is worse by 3.1 in chi-square, a circular one by 525
+
+5  Next eclipses after 2026-12-31 (UTC, at the Solar System barycentre)
+  TYC 1013-1398-1: 2027-09-17 12:19   (catalogue: 2027-09-17 12:22, +- 0.1 d)
+  BD-21 1389: 2027-02-14 09:42   (catalogue: 2027-02-14 09:42, +- 0.001 d)
+  BD+60 1178: 2030-06-27 08:48   (catalogue: 2030-06-27 08:48, +- 1.4 d)
+  Gaia DR3 4452565799466687104: 2027-03-12 18:32   (catalogue: 2027-03-12 17:18, +- 0.17 d)
+  Gaia DR3 6797198754272830336: 2029-05-30 18:45   (catalogue: 2029-05-30 20:05, +- 0.65 d)
+  TYC 5317-2907-1: 2027-01-19 08:27   (catalogue: 2027-01-19 08:27, +- 0.13 d)
+  Gaia DR3 6198951866261723648: 2027-09-21 05:58   (catalogue: 2027-09-21 05:58, +- 0.93 d)
+  TYC 4236-1985-1: 2027-01-30 03:17   (catalogue: 2027-01-30 03:17, +- 0.001 d)
