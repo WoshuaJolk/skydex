@@ -1,0 +1,15 @@
+{
+  "hollywood_gargantua_a060_i8656": {
+    "r_isco_rg": 3.829069, "g_min": 0.333547, "g_max": 1.553505, "bolometric_ratio_g4": 470.570,
+    "max_H_escaped_all_steps": 1.643785e-05, "max_H_all_rays": 1.191850e-03, "exhausted_rays": 960
+  },
+  "real_gargantua_a0999_i8656": {
+    "r_isco_rg": 1.181765, "g_min": 0.020800, "g_max": 1.753021, "bolometric_ratio_g4": 50457809.926,
+    "max_H_escaped_all_steps": 6.966840e-05, "max_H_all_rays": 1.137161e+01, "exhausted_rays": 1322
+  },
+  "painleve_gullstrand_shadow_half_angle_deg": {
+    "r_2.00M_numerical": 42.1038, "r_2.00M_analytic": 42.1034,
+    "r_1.25M_numerical": 49.8178, "r_1.25M_analytic": 49.8132,
+    "r_0.25M_numerical": 70.4538, "r_0.25M_analytic": 70.2728
+  }
+}
