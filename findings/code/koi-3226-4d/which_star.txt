@@ -1,0 +1,24 @@
+quarters missing: [(6, "<HTTPError 404: 'Not Found'>"), (10, "<HTTPError 404: 'Not Found'>"), (14, "<HTTPError 404: 'Not Found'>")]
+stars: 0: G 12.1 at -0.0 E 0.0 N | 1: G 16.6 at -7.6 E 4.4 N | 2: G 15.1 at 10.9 E 2.0 N | 3: G 16.5 at -13.2 E 0.8 N | 4: G 18.3 at -11.3 E 8.5 N | 5: G 20.5 at 8.5 E -13.3 N | 6: G 20.3 at -7.1 E 18.2 N | 7: G 19.5 at -16.6 E -12.4 N | 8: G 19.5 at -5.4 E 20.5 N | 9: G 19.8 at 2.0 E 21.2 N | 10: G 19.8 at -7.9 E -20.1 N
+Q1 width 0.54 shift -0.01 -0.04; brightness of the stars (e/s, peak): 86611 2513 5579 1447 0 934972 129659198 14171 0 0 0 | pixels in NASA mask 11
+Q2 width 0.62 shift -0.10 0.04; brightness of the stars (e/s, peak): 65593 2585 3965 1250 0 50390 0 66751 0 0 0 | pixels in NASA mask 12
+Q3 width 0.77 shift 0.04 0.19; brightness of the stars (e/s, peak): 27106 0 2189 532 2008 614 0 125015 0 0 0 | pixels in NASA mask 10
+Q4 width 0.60 shift -0.01 0.01; brightness of the stars (e/s, peak): 69060 2035 4864 0 0 46190 59119 0 0 0 0 | pixels in NASA mask 9
+Q5 width 0.55 shift -0.00 -0.03; brightness of the stars (e/s, peak): 80927 2430 5261 1470 0 496306 131989488 6194 0 0 0 | pixels in NASA mask 10
+Q7 width 0.78 shift 0.03 0.21; brightness of the stars (e/s, peak): 25518 0 2078 492 1934 662 0 43085 0 0 0 | pixels in NASA mask 10
+Q8 width 0.60 shift -0.01 0.01; brightness of the stars (e/s, peak): 67934 2019 4785 0 17 44186 60578 0 0 0 0 | pixels in NASA mask 8
+Q9 width 0.55 shift -0.02 -0.03; brightness of the stars (e/s, peak): 83507 2440 5360 1454 0 652191 115170591 30275 0 0 0 | pixels in NASA mask 9
+Q11 width 0.78 shift 0.02 0.21; brightness of the stars (e/s, peak): 25525 0 2068 489 1941 660 0 47180 0 0 0 | pixels in NASA mask 15
+Q12 width 0.61 shift -0.02 0.03; brightness of the stars (e/s, peak): 64711 1977 4506 0 107 37592 72131 0 0 0 0 | pixels in NASA mask 10
+Q13 width 0.54 shift -0.01 -0.03; brightness of the stars (e/s, peak): 84646 2453 5423 1447 0 738733 130480654 24709 0 0 0 | pixels in NASA mask 11
+Q15 width 0.77 shift 0.04 0.19; brightness of the stars (e/s, peak): 26719 0 2104 517 2001 593 0 118839 0 0 0 | pixels in NASA mask 11
+Q16 width 0.61 shift -0.02 0.02; brightness of the stars (e/s, peak): 62320 1920 4342 0 211 32688 77654 0 0 0 0 | pixels in NASA mask 9
+Q17 width 0.55 shift -0.01 -0.04; brightness of the stars (e/s, peak): 81842 2393 5282 1423 0 693826 95946682 42823 0 0 0 | pixels in NASA mask 6
+quarters used 14 | best place 0.0 E 0.0 N, depth 72 ppm, strength 6.4 | on the star: depth 72 ppm, strength 6.4 | mean place -0.2+-0.4 E -0.0+-0.3 N | loss of fit on the star: 0.0
+  star 0 (G 12.1, -0.0 E 0.0 N): loss of fit 0.0, needed dimming of that star 0.007 %
+  star 1 (G 16.6, -7.6 E 4.4 N): loss of fit 40.9, needed dimming of that star -0.002 %
+  star 2 (G 15.1, 10.9 E 2.0 N): loss of fit 40.9, needed dimming of that star 0.000 %
+  star 3 (G 16.5, -13.2 E 0.8 N): loss of fit 38.6, needed dimming of that star 0.018 %
+  star 4 (G 18.3, -11.3 E 8.5 N): loss of fit 40.9, needed dimming of that star -0.094 %
+  star 5 (G 20.5, 8.5 E -13.3 N): loss of fit 40.9, needed dimming of that star -0.034 %
+FAKE dips on the star at other times: loss of fit on the star, sorted: 9.3 5.4 4.7 4.3 3.3 3.1 2.6 1.8 1.6 1.5 1.5 1.3 | share larger than the real one 1.00 | distance found: median 0.5, 90% 0.7 arcsec (real 0.0) | depth found 68+-18, strength 5.8

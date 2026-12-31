@@ -1,0 +1,3 @@
+196 crossings, 66 +- 5 ppm (average over the dip), 13.1 sigma; dips at 79% of the crossings
+55 other moments of the orbit: scatter 0.92, highest 2.3, lowest -2.0 sigma
+strongest dip anywhere on 1445 random orbits: highest 4.9, typical 2.4 sigma

@@ -1,0 +1,4 @@
+TRICERATOPS, star of 1.457 solar radii, 1.375 solar masses, 6788 K; error per point 12 ppm; 8 runs of 200,000; sources beyond 2.5 arcsec excluded by the pixels
+runs 1-4: not a planet of this star 0.0572 (single runs 0.0514 to 0.0603) | no planet at all 0.0003 | TP 0.6581, PTP 0.1826, DTP 0.1021, STP 0.0567
+runs 5-8: not a planet of this star 0.0550 (single runs 0.0452 to 0.0671) | no planet at all 0.0003 | TP 0.6582, PTP 0.1873, DTP 0.0995, STP 0.0546
+one more run of odds.py exactly as published here: not a planet of this star 0.0674 | no planet at all 0.0000 | TP 0.6729, PTP 0.1625, DTP 0.0972, STP 0.0659, BTP 0.0014

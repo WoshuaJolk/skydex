@@ -1,0 +1,88 @@
+{
+ "crossings": 227,
+ "period_d": [
+  4.2939203,
+  1.1e-05
+ ],
+ "mid_bjd_tdb": [
+  2455662.1202069,
+  0.0011229
+ ],
+ "length_h": [
+  3.5169665,
+  3.4934083,
+  3.5673724
+ ],
+ "impact": [
+  0.42,
+  0.36,
+  0.48
+ ],
+ "radius_ratio": [
+  0.0091558,
+  0.0088907,
+  0.0094139
+ ],
+ "light_lost_ppm": [
+  98.8146709,
+  93.1754837,
+  104.4650565
+ ],
+ "radius_earth": [
+  1.4524466,
+  1.402195,
+  1.5066918
+ ],
+ "shape_used": {
+  "length_h": 3.5,
+  "impact": 0.4,
+  "light_lost_ppm": 98.5420974,
+  "error_ppm": 5.7580852,
+  "strength_sigma": 17.1136921
+ },
+ "share_of_crossings_with_a_dip": 0.8105727,
+ "scatter_of_crossings_in_errors": 1.342974,
+ "parts_ppm": {
+  "even": [
+   104.546519,
+   8.193259
+  ],
+  "odd": [
+   92.682317,
+   8.0939732
+  ],
+  "quarters 1-4": [
+   57.3292215,
+   10.845551
+  ],
+  "quarters 5-8": [
+   113.0199605,
+   12.0990568
+  ],
+  "quarters 9-12": [
+   109.3369089,
+   11.8339199
+  ],
+  "quarters 13-17": [
+   121.2270019,
+   11.4053844
+  ],
+  "detector position 1": [
+   102.1623727,
+   10.6930275
+  ],
+  "detector position 2": [
+   88.2646737,
+   10.2746344
+  ],
+  "detector position 3": [
+   52.8722529,
+   21.1013294
+  ],
+  "detector position 4": [
+   115.8943127,
+   10.1551997
+  ]
+ },
+ "strength_without_the_strongest_5_percent": 14.8723594
+}
