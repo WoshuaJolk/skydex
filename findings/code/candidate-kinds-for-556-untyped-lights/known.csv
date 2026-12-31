@@ -1,0 +1,1194 @@
+name,gaia_dr4_source_id,known_kind,known_from,brightest_G,nights_used,our_word,lead,redshift_from_the_spectra,galaxy_arcsec,galaxy_redshift_measured,true_brightness_by_galaxy
+AT 2014ej,6530163320170305536,rare kind,TNS: LRN,17.77,2,unclear,1.9,0.02,13.23,0.0043,-13.56
+AT 2015bw,1662147984161290880,type Ia,Gaia alerts: SN Ia; OSC: Ia,17.12,2,unclear,5.5,0.0406,,,
+AT 2015dl,1609279651165887104,rare kind,TNS: LRN,17.34,8,unclear,142.4,0.15,,,
+AT 2015fx,1125490343057668864,rare kind,TNS: LRN,18.59,5,unclear,16.3,0.15,,,
+AT 2016acw,3658319006610108544,type Ia,Gaia alerts: SN Ia; OSC: Ia,19.0,2,unclear,1.6,0.055,,,
+AT 2016aiq,958966867490782336,no supernova,TNS: Varstar,17.99,,unclear,,,,,
+AT 2016bke,1555243808624368000,collapsed star,Gaia alerts: SN Ib; OSC: Ib,18.99,2,unclear,9.7,0.075,,,
+AT 2016bkj,1203315665858551680,collapsed star,Gaia alerts: SN Ib; OSC: Ib,18.64,2,collapsed star,23.9,0.0339,,,
+AT 2016cdz,1351435275282083328,no supernova,Gaia alerts: CV,18.36,5,unclear,139.1,0.05,,,
+AT 2016dpo,3277879221666186624,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.22,2,type Ia,54.3,0.0403,,,
+AT 2016dpp,1563052815082673536,type Ia,Gaia alerts: SN Ia,18.92,2,unclear,6.6,0.06,,,
+AT 2016dsb,5018011197603160832,collapsed star,Gaia alerts: SN IIb; OSC: IIb,15.68,7,collapsed star,576.4,0.015,,,
+AT 2016dsr,4876586067805290880,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.73,2,unclear,15.3,0.08,,,
+AT 2016dsy,5555938980797771264,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.54,2,unclear,4.5,0.055,,,
+AT 2016dto,4390883472026461952,no supernova,TNS: Varstar,18.54,2,unclear,47.6,0.075,,,
+AT 2016dtw,5445238878804777216,no supernova,VSX: UG; list of cataclysmic stars,17.03,2,unclear,3.5,0.015,,,
+AT 2016dvv,1320111872632675072,no supernova,Gaia alerts: QSO,18.56,2,unclear,5.4,0.08,,,
+AT 2016dxe,1192155760276866816,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.36,2,type Ia,101.5,0.0734,,,
+AT 2016dxv,4591075711625122688,type Ia,Gaia alerts: SN Ia; OSC: Ia,16.87,3,type Ia,222.4,0.028,,,
+AT 2016ebs,1249447669065151616,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.61,2,type Ia,24.0,0.0486,,,
+AT 2016ecw,2620985757817375232,type Ia,Gaia alerts: SN Ia; OSC: Ia; OSC: Ia,17.92,2,type Ia,134.6,0.0559,,,
+AT 2016ecx,1752494236144070400,no supernova,list of cataclysmic stars,14.97,2,unclear,30.5,0.075,,,
+AT 2016eem,356502630831893376,collapsed star,Gaia alerts: SN IIn; OSC: IIn,18.11,2,unclear,26.1,0.12,,,
+AT 2016efy,143875773716726272,type Ia,Gaia alerts: SN Ia; OSC: Ia,17.96,,unclear,,,,,
+AT 2016ehq,5965001767843577728,no supernova,Gaia alerts: CV,16.92,2,unclear,1.9,0.025,,,
+AT 2016eii,4646428391138489344,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.54,2,unclear,9.9,0.035,,,
+AT 2016eki,4361116015770051712,no supernova,TNS: CV; Gaia alerts: CV,16.07,2,unclear,2.6,0.15,,,
+AT 2016eqd,2091235283125109248,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.64,2,unclear,30.6,0.05,,,
+AT 2016eqg,4481915200794883072,no supernova,TNS: CV; Gaia alerts: CV,17.83,2,unclear,3.7,0.15,,,
+AT 2016esi,5586705171574557440,no supernova,TNS: CV; Gaia alerts: CV,16.38,2,unclear,9.7,0.15,,,
+AT 2016exx,1865142363514007680,no supernova,Gaia alerts: CV,16.79,2,unclear,6.8,0.025,,,
+AT 2016ffg,4865385514651206016,no supernova,Gaia alerts: CV,15.76,2,unclear,39.0,0.055,,,
+AT 2016hsc,5266494949968716928,type Ia,Gaia alerts: SN Ia; OSC: Ia,15.16,7,type Ia,833.0,0.016,,,
+AT 2016iad,3588297295791511680,no supernova,TNS: CV,15.69,3,unclear,15.1,0.0,,,
+AT 2016ixg,6621661997774866048,no supernova,list of cataclysmic stars,18.97,2,unclear,16.3,0.105,,,
+AT 2016iyp,6076845739895351808,no supernova,TNS: Varstar; Gaia alerts: CV,16.07,2,unclear,26.5,0.0,,,
+AT 2016jah,176832019857094656,collapsed star,Gaia alerts: SN IIP; OSC: II P,18.8,3,unclear,29.5,0.02,8.18,0.0208,-15.98
+AT 2017aby,4110788141995042048,no supernova,Gaia alerts: XRB; OSC: XRB,16.38,6,smooth glow,189.8,0.05,,,
+AT 2017aod,6169812471660992896,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.12,2,type Ia,84.6,0.0476,,,
+AT 2017aye,6265457613777555840,no supernova,VSX: UG; list of cataclysmic stars,17.35,2,unclear,94.1,0.1,,,
+AT 2017bxs,5340624711145575552,no supernova,TNS: Varstar; Gaia alerts: CV,16.55,2,unclear,6.1,0.0,,,
+AT 2017cgr,3065803013720559616,type Ia,Gaia alerts: SN Ia; OSC: Ia; Lang: Ia,18.02,3,type Ia,25.3,0.0316,5.94,0.0306,-17.62
+AT 2017civ,5664067153294890752,collapsed star,Gaia alerts: SN Ib/c; OSC: IIn,17.86,3,unclear,0.2,0.05,,,
+AT 2017cog,6694387338970811776,no supernova,VSX: UG; list of cataclysmic stars,18.3,2,unclear,33.9,0.0,,,
+AT 2017dfc,1525844413885445504,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.17,2,unclear,4.2,0.0645,,,
+AT 2017djk,6418861476082864128,no supernova,TNS: Varstar,15.64,2,unclear,4.1,0.075,,,
+AT 2017edu,6077094951078011264,type Ia,Gaia alerts: SN Ia; OSC: Ia; Lang: Ia,18.3,3,unclear,0.1,0.02,,,
+AT 2017ego,2647649945583094400,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.29,2,unclear,19.7,0.07,,,
+AT 2017eve,6637712462364913152,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.39,3,type Ia,386.5,0.036,,,
+AT 2017ffq,5918883542888481280,collapsed star,Gaia alerts: SN II; OSC: II,15.89,6,collapsed star,258.9,0.0103,1.89,0.0127,-17.81
+AT 2017fyp,368851898757330944,no supernova,TNS: Nova; Gaia alerts: Nova,17.9,,unclear,,,,,
+AT 2017gev,4049033178010421376,no supernova,Gaia alerts: CV,18.92,,unclear,,,,,
+AT 2017ggo,381334413766503552,no supernova,TNS: Nova; Gaia alerts: Nova,16.37,4,unclear,7.7,0.005,,,
+AT 2017ghp,353234538677257984,no supernova,TNS: CV,17.1,,unclear,,,,,
+AT 2017gop,2196304408116905856,no supernova,TNS: CV,17.05,2,unclear,2.5,0.0,,,
+AT 2017gqq,3358496960407851648,no supernova,TNS: CV,16.89,2,unclear,3.6,0.02,,,
+AT 2017gwx,6825089481618080512,no supernova,TNS: CV; Gaia alerts: CV,17.57,2,unclear,5.5,0.1,,,
+AT 2017hid,1789165835148264576,no supernova,VSX: UG; list of cataclysmic stars,16.55,2,unclear,16.7,0.0,,,
+AT 2017hkm,1899745162668218880,no supernova,TNS: CV; Gaia alerts: CV,17.31,2,unclear,13.2,0.0,,,
+AT 2017hmj,1900566085534037248,no supernova,list of cataclysmic stars,15.94,2,unclear,8.1,0.025,,,
+AT 2017hna,3348136876516920448,no supernova,TNS: CV,17.82,2,unclear,0.4,0.075,,,
+AT 2017hxj,6533289918923969792,collapsed star,Gaia alerts: SN II; OSC: II,17.81,3,collapsed star,71.7,0.0172,8.48,0.0234,-17.24
+AT 2017ict,4998478957652253824,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.98,2,unclear,22.3,0.095,,,
+AT 2017yh,4577067864776175104,type Ia,Gaia alerts: SN Ia; OSC: Ia; Lang: Ia,16.44,5,type Ia,234.8,0.0225,12.19,0.0204,-18.30
+AT 2018ajb,6286660389843373184,no supernova,TNS: CV; Gaia alerts: CV,18.14,4,unclear,61.1,0.0,,,
+AT 2018awa,1563546633242743936,type Ia,ZTF type Ia sample,18.94,2,type Ia,24.9,0.0793,,,
+AT 2018bbl,6547850545252174848,collapsed star,Gaia alerts: SN II; OSC: II,17.46,3,collapsed star,132.0,0.0083,,,
+AT 2018bee,4493976121789946880,no supernova,TNS: Varstar,18.26,2,unclear,2.2,0.15,,,
+AT 2018bem,4199766360900585984,no supernova,TNS: Varstar; Gaia alerts: Varstar,18.32,2,unclear,1.2,0.135,,,
+AT 2018bgt,4073942957508977152,no supernova,TNS: Varstar; OSC: NLSy1,17.06,2,unclear,7.5,0.025,,,
+AT 2018bit,2096833480938390528,no supernova,list of cataclysmic stars,18.03,2,unclear,6.7,0.025,,,
+AT 2018bto,369259680137502208,no supernova,Gaia alerts: Nova,18.1,,unclear,,,,,
+AT 2018dcq,1778660345139760512,no supernova,TNS: CV; Gaia alerts: CV,17.14,2,unclear,11.0,0.1,,,
+AT 2018fcy,4121064315089998464,no supernova,Gaia alerts: XRB; OSC: XRB,17.23,3,unclear,12.5,0.0,,,
+AT 2018fea,4502985279552735488,no supernova,TNS: CV; Gaia alerts: CV,16.74,2,unclear,42.6,0.1,,,
+AT 2018fig,1964905451551279232,no supernova,TNS: CV; Gaia alerts: CV,17.45,2,unclear,1.6,0.0,,,
+AT 2018fii,1807529809661873280,no supernova,TNS: CV; Gaia alerts: CV,18.39,2,unclear,76.2,0.08,,,
+AT 2018fjw,387321117124463616,no supernova,TNS: CV; Gaia alerts: Nova; BTS: nova,18.62,2,unclear,72.9,0.0,,,
+AT 2018foj,554713997153506304,type Ia,ZTF type Ia sample,18.97,2,unclear,9.0,0.05,,,
+AT 2018fsy,369284625307851520,no supernova,Gaia alerts: Nova,17.64,2,unclear,63.3,0.005,,,
+AT 2018fwt,5101131012493042944,type Ia,ZTF type Ia sample,18.51,2,type Ia,27.9,0.0723,,,
+AT 2018hjy,2684950293441091328,no supernova,list of cataclysmic stars,17.77,,unclear,,,,,
+AT 2018huf,1917464685896342656,no supernova,VSX: UG; list of cataclysmic stars,15.98,,unclear,,,,,
+AT 2018ig,5047450106042776192,type Ia,Gaia alerts: SN Ia; OSC: Ia,18.46,2,unclear,0.9,0.05,,,
+AT 2018ila,964651205166567680,no supernova,VSX: CV; list of cataclysmic stars,17.28,2,unclear,9.3,0.05,,,
+AT 2018imn,2234422277228933120,no supernova,list of cataclysmic stars,15.54,2,unclear,10.7,0.0,,,
+AT 2018jy,5612733291873525248,collapsed star,Gaia alerts: SN II,18.96,3,unclear,26.3,0.01,3.98,0.0244,-16.17
+AT 2018leg,531000108325733632,no supernova,list of cataclysmic stars,18.08,,unclear,,,,,
+AT 2019aaxu,6088926108509214976,type Ia,OSC: Ia; Lang: Ia,16.7,6,type Ia,554.1,0.0149,,,
+AT 2019abn,1551988635731679232,rare kind,TNS: ILRT; BTS: ILRT,16.89,8,smooth glow,103.7,0.025,,,
+AT 2019ahd,3864408820421427712,rare kind,TNS: LBV; Gaia alerts: LBV; BTS: ILRT,18.84,2,unclear,7.8,0.025,,,
+AT 2019bma,4501374357576614912,no supernova,TNS: CV; Gaia alerts: CV,15.99,2,unclear,14.0,0.15,,,
+AT 2019eez,2937977983771629056,collapsed star,Gaia alerts: SN II; OSC: II; Lang: II,16.37,8,collapsed star,124.3,0.01,,,
+AT 2019fda,4551383066987523456,no supernova,TNS: Varstar; Gaia alerts: Varstar,15.89,2,unclear,8.7,0.05,,,
+AT 2019fez,5977130652474045184,no supernova,TNS: Nova,12.91,3,unclear,99.9,0.0,,,
+AT 2019fun,4585266373224831232,no supernova,VSX: UG; list of cataclysmic stars,16.37,2,unclear,7.8,0.05,,,
+AT 2019hco,2101930885565975168,no supernova,TNS: CV; Gaia alerts: CV,17.34,3,unclear,15.3,0.0,,,
+AT 2019owg,2028339472853378432,no supernova,TNS: Nova; Gaia alerts: Nova,13.52,5,unclear,157.9,0.0,,,
+AT 2019peg,4833718102303625600,no supernova,TNS: CV; Gaia alerts: CV,15.54,2,unclear,0.8,0.075,,,
+AT 2019qmj,4734269165355962240,type Ia,Gaia alerts: SN Ia; OSC: Ia,17.37,2,unclear,17.6,0.0525,,,
+AT 2019qwf,2165328691678653440,no supernova,Gaia alerts: Nova,12.65,3,unclear,151.4,0.125,,,
+AT 2019qzp,6202032457326956160,no supernova,Gaia alerts: CV,16.9,2,unclear,16.3,0.125,,,
+AT 2019rki,2023833949064044928,no supernova,TNS: CV,16.13,3,unclear,0.3,0.0,,,
+AT 2019sir,2000783993439289344,no supernova,list of cataclysmic stars,17.72,2,unclear,4.1,0.15,,,
+AT 2019srm,4053270867683878528,no supernova,Gaia alerts: Nova,10.16,,unclear,,,,,
+AT 2019stm,368712844896795776,no supernova,TNS: Nova; BTS: nova,18.74,2,unclear,136.6,0.0,,,
+AT 2019uwl,700905544217091712,no supernova,VSX: UG; list of cataclysmic stars,16.51,2,unclear,3.0,0.0,,,
+AT 2019vlc,1603866927223319424,type Ia,Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.42,2,unclear,10.5,0.0,,,
+AT 2019vww,1950927600739312512,no supernova,TNS: CV,16.07,2,unclear,4.3,0.08,,,
+AT 2019wkp,381134508794281344,no supernova,TNS: Nova; BTS: nova,18.75,,unclear,,,,,
+AT 2019wvf,381261674199447040,no supernova,BTS: nova,18.46,2,unclear,36.2,0.0,,,
+AT 2019xim,458556413914522752,no supernova,TNS: CV; Gaia alerts: CV,14.6,2,unclear,21.3,0.05,,,
+SN 2015an,5707844964671955456,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II Pec,15.49,8,collapsed star,411.5,0.0075,,,
+SN 2015bj,5222761771897010048,collapsed star,TNS: SN II; OSC: II,16.99,10,unclear,181.5,0.0125,,,
+SN 2015bq,4012362094351192448,type Ia,TNS: SN Ia-pec; OSC: Ia,18.66,3,type Ia,66.1,0.0317,,,
+SN 2015ch,3267033123573763584,collapsed star,TNS: SN II; OSC: II,18.31,3,collapsed star,44.7,0.03,,,
+SN 2015dj,2604760470884626816,collapsed star,TNS: SN Ib; OSC: Ib,18.91,2,collapsed star,35.0,0.0098,,,
+SN 2016M,1108248110952342144,collapsed star,TNS: SN IIb; OSC: IIb,18.97,2,unclear,20.6,0.035,,,
+SN 2016W,338778812628766464,type Ia,TNS: SN Ia; OSC: Ia,16.1,2,type Ia,264.0,0.0205,,,
+SN 2016aa,1084924617465533824,collapsed star,TNS: SN IIP; OSC: II P,18.2,2,collapsed star,68.5,0.0309,,,
+SN 2016aaj,3713922065540884864,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.74,2,unclear,6.0,0.01,,,
+SN 2016acx,1460707901946084864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.4,2,type Ia,76.0,0.0221,5.14,0.0201,-17.31
+SN 2016adg,3347265964526060672,collapsed star,TNS: SN IIP; OSC: II,18.0,3,collapsed star,40.8,0.0179,14.23,0.0132,-15.78
+SN 2016adj,6088704797422342016,collapsed star,TNS: SN Ib; OSC: IIb,14.12,4,unclear,33.3,0.025,,,
+SN 2016adn,2761462108713344,type Ia,TNS: SN Ia; OSC: Ia,16.9,2,type Ia,389.0,0.0246,,,
+SN 2016ado,2492309396622510336,type Ia,TNS: SN Ia; OSC: Ia,16.59,2,type Ia,64.5,0.0333,4.43,0.0425,-19.78
+SN 2016aez,2905889870778734592,type Ia,TNS: SN Ia; OSC: Ia,17.42,2,type Ia,137.2,0.0366,,,
+SN 2016afa,1197121635821993344,collapsed star,TNS: SN II; OSC: II,16.38,,unclear,,,14.79,0.0066,-15.87
+SN 2016ag,509839629091466496,type Ia,TNS: SN Ia; OSC: Ia; OSC: Ia,16.22,6,unclear,78.2,0.0176,,,
+SN 2016ahb,3604719257865173120,type Ia,TNS: SN Ia; OSC: Ia,17.15,3,type Ia,76.2,0.0211,,,
+SN 2016aqf,4792251086413416064,collapsed star,TNS: SN II; OSC: II,15.68,7,collapsed star,283.0,0.005,,,
+SN 2016aqp,3200583932192121216,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.07,4,collapsed star,89.9,0.0194,,,
+SN 2016aqv,1589035065120502528,collapsed star,TNS: SN IIn; OSC: IIn,17.05,3,unclear,8.5,0.145,,,
+SN 2016aqw,774776404725831424,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.64,2,unclear,3.9,0.1,,,
+SN 2016asf,888889700053356800,type Ia,TNS: SN Ia; OSC: Ia,16.26,3,type Ia,268.2,0.02,,,
+SN 2016ayf,1664166687510284928,type Ia,TNS: SN Ia; OSC: Ia,17.52,,unclear,,,0.37,0.0348,-18.40
+SN 2016ayg,871473642026776704,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.93,2,type Ia,84.2,0.0488,,,
+SN 2016bar,1573164508125710464,collapsed star,TNS: SN II,18.75,2,unclear,12.1,0.0,,,
+SN 2016bau,839766578539798784,collapsed star,TNS: SN Ib; OSC: Ib,15.6,6,collapsed star,148.8,0.0037,,,
+SN 2016bla,879088619042978304,collapsed star,TNS: SN IIP; OSC: II P,17.93,3,collapsed star,49.1,0.0214,,,
+SN 2016bll,662809905855260288,collapsed star,TNS: SN Ib; OSC: Ib,17.6,2,unclear,18.9,0.02,10.77,0.0193,-17.02
+SN 2016bly,4543152707053017216,collapsed star,TNS: SN IIn; OSC: IIn,17.72,2,unclear,9.3,0.005,,,
+SN 2016blz,4416882833212206720,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.2,3,collapsed star,191.8,0.01,,,
+SN 2016bma,1352765684352154880,collapsed star,TNS: SN II; OSC: II,18.75,2,unclear,14.9,0.04,,,
+SN 2016bmi,6637202873083949568,collapsed star,TNS: SN IIP; OSC: II P,16.83,7,collapsed star,28.9,0.0075,,,
+SN 2016bpq,2041913218730055168,collapsed star,TNS: SN II; OSC: II,18.76,4,collapsed star,208.5,0.0167,,,
+SN 2016brm,1495994803494814336,type Ia,TNS: SN Ia; OSC: Ia,18.34,3,unclear,4.1,0.0636,,,
+SN 2016brx,2650096771271344256,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia; OSC: Ia-91bg,17.8,3,unclear,55.2,0.0027,,,
+SN 2016cce,3714862491580150400,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,18.97,2,collapsed star,28.4,0.0252,,,
+SN 2016ccl,1526793120621079296,type Ia,TNS: SN Ia; OSC: Ia,17.46,2,type Ia,32.3,0.0284,12.78,0.0244,-17.67
+SN 2016ccm,1233397238840833024,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,16.36,2,collapsed star,225.9,0.0138,,,
+SN 2016cnp,1412263312253864448,collapsed star,TNS: SN II,18.85,3,unclear,17.9,0.015,,,
+SN 2016coi,1779097641529318912,collapsed star,TNS: SN Ic-BL; Gaia alerts: SN Ic-BL; OSC: Ic BL,14.15,4,unclear,1727.6,0.0,,,
+SN 2016coj,1585132726553731968,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,13.88,7,unclear,151.7,0.0051,11.99,0.0045,-17.56
+SN 2016cok,3964280038552004096,collapsed star,TNS: SN IIP; OSC: II P,15.8,4,collapsed star,75.5,0.0042,,,
+SN 2016cpw,6841802608116341376,type Ia,TNS: SN Ia; OSC: Ia,18.16,2,type Ia,27.4,0.0592,6.72,0.0606,-19.01
+SN 2016cqj,2641975881469195264,collapsed star,TNS: SN II; OSC: II,16.77,,unclear,,,4.49,0.0222,-18.15
+SN 2016csi,1325119495264183936,type Ia,TNS: SN Ia; OSC: Ia,17.36,3,type Ia,63.8,0.0322,3.03,0.0318,-18.36
+SN 2016csl,1300060422676695040,type Ia,TNS: SN Ia-pec; OSC: Ia Pec,18.04,3,type Ia,112.4,0.049,3.29,0.0544,-18.88
+SN 2016cuv,1380778560568083072,type Ia,TNS: SN Ia; OSC: Ia,18.65,,unclear,,,,,
+SN 2016cvj,1324338120453577728,type Ia,TNS: SN Ia; OSC: Ia,18.33,2,type Ia,28.5,0.0575,,,
+SN 2016cvm,2110630840035300224,type Ia,TNS: SN Ia; OSC: Ia,18.59,3,unclear,36.0,0.07,,,
+SN 2016cvv,2140095896233475072,type Ia,TNS: SN Ia; OSC: Ia,17.67,,unclear,,,,,
+SN 2016cxb,1760356328396652672,type Ia,TNS: SN Ia; OSC: Ia; OSC: Ia,16.63,2,type Ia,97.8,0.0289,,,
+SN 2016cyl,6066624439297688448,type Ia,TNS: SN Ia; OSC: Ia,17.99,2,type Ia,37.8,0.0175,,,
+SN 2016cym,6172906359942958848,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.89,,unclear,,,14.01,0.0233,-17.14
+SN 2016cyv,305574489181344640,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.92,,unclear,,,,,
+SN 2016cyz,4898750057558123520,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia; OSC: Ia,17.46,3,type Ia,25.1,0.032,,,
+SN 2016cza,4933431987192951040,type Ia,TNS: SN Ia; OSC: Ia; OSC: Ia,16.93,3,type Ia,55.9,0.0232,14.58,0.0225,-18.03
+SN 2016czc,1457911878237665536,type Ia,TNS: SN Ia; OSC: Ia-91T,17.4,2,unclear,37.6,0.055,,,
+SN 2016czr,4565842606959557120,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.74,3,unclear,4.5,0.035,,,
+SN 2016daj,94549757947334656,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia; OSC: Ia,17.47,,unclear,,,,,
+SN 2016ehv,6370266601185282432,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.18,2,unclear,1.6,0.15,,,
+SN 2016eig,4850735484283979136,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.77,2,unclear,26.5,0.04,,,
+SN 2016eiy,6191873553996258816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.3,4,type Ia,166.8,0.0114,,,
+SN 2016emk,2886018259691108864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.74,2,unclear,14.7,0.09,,,
+SN 2016emw,3009265713504710528,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.68,3,collapsed star,45.4,0.0264,,,
+SN 2016enk,1390811226214170496,collapsed star,TNS: SN II; Gaia alerts: SN IIP; OSC: II P,16.72,7,collapsed star,276.8,0.0075,,,
+SN 2016eny,4325394257374267008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.91,3,type Ia,89.2,0.0302,14.79,0.0271,-17.46
+SN 2016esh,1199245961008366720,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.45,2,type Ia,31.0,0.0486,,,
+SN 2016euq,1993193480546238976,collapsed star,TNS: SN II; Gaia alerts: SN II,17.68,2,collapsed star,77.4,0.0203,,,
+SN 2016exv,63425332545498624,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,17.63,2,unclear,28.5,0.02,,,
+SN 2016eyr,5157453289461996160,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.38,2,unclear,31.9,0.0,11.72,0.0289,-19.13
+SN 2016faa,1349205603140346752,type Ia,TNS: SN Ia; OSC: Ia,17.5,2,type Ia,28.2,0.0348,,,
+SN 2016fca,2580011907252267776,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.99,4,unclear,34.9,0.0,,,
+SN 2016ggp,6468134749648374400,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia; OSC: Ia,18.28,2,unclear,5.4,0.045,,,
+SN 2016gil,902389847415808384,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.05,2,unclear,23.5,0.02,,,
+SN 2016gio,6681268515982669056,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.84,2,type Ia,26.0,0.0783,,,
+SN 2016gjw,707967363803877888,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.77,2,unclear,2.5,0.075,4.46,0.0653,-18.57
+SN 2016gke,4981209924948304896,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.58,2,type Ia,69.3,0.0759,,,
+SN 2016gkg,5023138873158894336,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,16.27,8,collapsed star,115.4,0.0033,,,
+SN 2016gom,4737060138183861632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.57,2,type Ia,26.3,0.061,,,
+SN 2016gsb,2942047619898633088,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.18,5,type Ia,717.1,0.0103,,,
+SN 2016gsn,85739714871464960,type Ia,TNS: SN Ia; OSC: Ia,18.66,3,unclear,49.5,0.01,,,
+SN 2016gtr,6646247627529947776,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.68,2,type Ia,541.1,0.0177,,,
+SN 2016guc,2859207012244463360,type Ia,TNS: SN Ia; OSC: Ia,18.78,2,type Ia,35.4,0.0312,,,
+SN 2016gxp,392744836187776384,type Ia,TNS: SN Ia; Gaia alerts: SN Ia-pec; OSC: Ia-91T,16.17,6,unclear,24.8,0.0158,12.29,0.0179,-18.28
+SN 2016gxq,676404679938379648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.23,3,unclear,22.5,0.01,,,
+SN 2016haa,816612581645668224,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.14,2,type Ia,96.3,0.0394,9.61,0.0405,-19.12
+SN 2016hax,2688559887035096448,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.89,3,type Ia,56.6,0.0792,,,
+SN 2016hbb,4532160373924816128,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.66,5,collapsed star,221.6,0.0136,,,
+SN 2016hgd,827271900200318080,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.81,3,type Ia,59.4,0.0265,,,
+SN 2016hgf,206168742432092672,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,17.9,2,unclear,83.1,0.02,,,
+SN 2016hjg,5118333730898310016,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.68,4,collapsed star,101.2,0.0382,,,
+SN 2016hpe,631832918088541824,type Ia,TNS: SN Ia-91T-like; OSC: Ia-91T,16.88,,unclear,,,,,
+SN 2016hqf,2629709145633406208,type Ia,TNS: SN Ia; OSC: Ia,18.45,3,unclear,45.7,0.06,,,
+SN 2016huh,5704513856754561792,type Ia,TNS: SN Ia; OSC: Ia,17.44,3,type Ia,41.1,0.0186,,,
+SN 2016hwn,4000077766330713600,collapsed star,TNS: SN II; Gaia alerts: SN IIP; OSC: II,15.84,2,unclear,2.9,0.15,,,
+SN 2016iae,4882794838168896768,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,15.0,6,collapsed star,851.6,0.005,,,
+SN 2016ick,2364768452982504832,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.21,3,type Ia,41.2,0.0554,,,
+SN 2016ija,4882794941248378752,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: Ia-91T,18.17,6,unclear,0.5,0.115,,,
+SN 2016ijf,6460615567582704640,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.85,3,type Ia,81.7,0.0382,,,
+SN 2016ijk,324041645963695232,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.83,2,unclear,10.6,0.055,,,
+SN 2016ilg,2866560477291358464,collapsed star,TNS: SN Ic,18.64,3,unclear,6.5,0.035,,,
+SN 2016ino,1440032169901680896,collapsed star,TNS: SN Ic-BL; Gaia alerts: SN Ic-BL; OSC: Ic BL,18.19,3,collapsed star,41.8,0.0221,14.73,0.0283,-17.27
+SN 2016iog,808771654991287680,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.01,2,unclear,43.6,0.025,,,
+SN 2016ioq,5422124739209238144,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.91,3,type Ia,109.2,0.0239,8.71,0.0237,-18.16
+SN 2016ios,3576859557363202304,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.09,3,collapsed star,53.6,0.0198,7.62,0.0168,-16.23
+SN 2016irt,5002514268404690688,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.98,3,type Ia,126.2,0.0406,,,
+SN 2016iru,4690994724149794048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.31,5,type Ia,73.9,0.0225,,,
+SN 2016isd,6535820582373581056,type Ia,TNS: SN Ia; OSC: Ia,18.6,,unclear,,,9.88,0.0455,-17.92
+SN 2016ito,6157714717019439488,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.58,5,type Ia,226.5,0.0212,8.35,0.0199,-19.11
+SN 2016iuz,854713786284499968,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.72,2,type Ia,44.6,0.0506,,,
+SN 2016ivt,3911202557830186240,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.48,2,type Ia,92.0,0.031,6.41,0.0271,-18.89
+SN 2016iwk,3799213553329942656,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.58,2,type Ia,93.8,0.0547,,,
+SN 2016iwv,724881632209347840,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.33,2,type Ia,50.7,0.0513,,,
+SN 2016ixf,3886122044765142528,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.17,2,type Ia,67.4,0.0681,,,
+SN 2016iyc,1781660122097443712,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,18.16,2,unclear,36.8,0.025,,,
+SN 2016iye,5263545097709641600,collapsed star,TNS: SN IIb; OSC: IIb,18.68,3,collapsed star,30.1,0.0243,,,
+SN 2016iyf,629015694420026752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.94,2,type Ia,157.5,0.041,,,
+SN 2016iyl,3870101748031716864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.93,2,unclear,2.4,0.0781,,,
+SN 2016izv,3773584555761421184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.35,2,unclear,20.2,0.065,,,
+SN 2016izw,3823451428170365312,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.07,3,type Ia,248.9,0.0314,,,
+SN 2016jbs,5739833846729603712,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.23,2,type Ia,158.5,0.0578,,,
+SN 2016jdk,6551757969058308224,type Ia,TNS: SN Ia; OSC: Ia,16.9,3,unclear,17.2,0.0349,,,
+SN 2016jdv,3667742680254095232,type Ia,TNS: SN Ia; OSC: Ia,17.18,3,type Ia,54.1,0.0272,7.81,0.0269,-18.17
+SN 2016jel,5671057710785098112,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.89,2,type Ia,108.2,0.054,,,
+SN 2016jft,813642938178430208,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.32,2,collapsed star,36.5,0.0213,,,
+SN 2016jfu,1464068490516636672,collapsed star,TNS: SN IIP; OSC: II P,16.66,3,unclear,5.4,0.005,,,
+SN 2016jfy,5283762127248903552,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.34,2,unclear,17.7,0.04,,,
+SN 2016wd,2790182043073084416,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.4,2,type Ia,41.2,0.0713,,,
+SN 2016ys,3153415948515269632,type Ia,TNS: SN Ia; OSC: Ia,18.49,3,type Ia,53.3,0.0321,13.69,0.0283,-16.98
+SN 2017A,1320496976582523008,type Ia,TNS: SN Ia; OSC: Ia,17.36,,unclear,,,6.64,0.0328,-18.43
+SN 2017X,5556288866013831040,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,17.93,3,type Ia,51.0,0.0636,,,
+SN 2017aaa,3657343533638041088,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.41,2,type Ia,66.5,0.0464,,,
+SN 2017aac,3094999479843860608,type Ia,TNS: SN Ia; OSC: Ia,18.13,2,type Ia,62.6,0.0224,,,
+SN 2017acb,5834277875591489792,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.19,3,type Ia,267.0,0.0197,,,
+SN 2017acq,497344366635134080,type Ia,TNS: SN Ia; OSC: Ia,18.86,2,unclear,9.8,0.055,,,
+SN 2017adj,6292378949818590720,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.07,2,type Ia,135.1,0.0337,,,
+SN 2017ag,3819492877073106304,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.72,2,unclear,28.8,0.09,,,
+SN 2017ahn,5392175588656477184,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,15.94,5,unclear,17.0,0.0073,,,
+SN 2017ati,1069654565618967680,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,16.41,9,collapsed star,380.8,0.015,,,
+SN 2017atv,234651316267217536,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,16.62,2,type Ia,118.1,0.0175,,,
+SN 2017auf,3182287886907831168,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.36,4,unclear,115.2,0.0148,4.58,0.0131,-16.41
+SN 2017avl,3234689545936032512,type Ia,TNS: SN Ia; OSC: Ia,17.65,3,type Ia,82.1,0.0318,,,
+SN 2017axl,5496451312925552896,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.15,2,type Ia,30.0,0.0329,,,
+SN 2017ayk,4464134963892500480,type Ia,TNS: SN Ia; OSC: Ia,17.47,3,type Ia,134.9,0.0355,,,
+SN 2017ayp,6185903721253754880,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.72,2,type Ia,121.6,0.0788,,,
+SN 2017bel,705596919814682240,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.58,3,unclear,45.9,0.03,14.02,0.0331,-17.23
+SN 2017bem,103075645987446784,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.39,2,unclear,31.3,0.065,,,
+SN 2017ben,5738877958808596736,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,18.41,3,unclear,35.4,0.04,,,
+SN 2017bif,5912460024161956352,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.07,5,collapsed star,130.7,0.0191,,,
+SN 2017boa,1605296635936094208,type Ia,TNS: SN Ia; OSC: Ia,17.27,3,type Ia,113.7,0.043,10.44,0.0448,-19.22
+SN 2017byb,3063270769722893568,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.41,2,collapsed star,66.6,0.0237,12.13,0.0217,-17.47
+SN 2017byz,3591365757865653888,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.98,3,collapsed star,181.1,0.0163,,,
+SN 2017bzc,6530164763280080000,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,13.31,7,unclear,1296.5,0.005,,,
+SN 2017cff,1470950058918043520,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,17.67,4,collapsed star,370.0,0.0199,,,
+SN 2017cfq,682188248539488640,collapsed star,TNS: SN; OSC: II,16.87,3,unclear,5.5,0.1,3.52,0.0217,-18.01
+SN 2017cik,674205141287259776,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,17.01,3,unclear,8.1,0.015,,,
+SN 2017cir,5721315871899233920,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.93,2,unclear,11.2,0.06,,,
+SN 2017cjc,6679479404406132992,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.93,3,type Ia,140.7,0.0358,,,
+SN 2017cjt,3251125183185815424,type Ia,TNS: SN Ia; OSC: Ia,17.98,3,unclear,37.4,0.0,,,
+SN 2017cka,4443715143179008512,type Ia,TNS: SN Ia; OSC: Ia,17.7,3,unclear,12.4,0.045,,,
+SN 2017cnn,4790609343754285184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.52,2,type Ia,21.1,0.04,10.67,0.0403,-17.73
+SN 2017cqe,4842291784738428544,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.09,,unclear,,,,,
+SN 2017cuh,2968576430293692416,type Ia,TNS: SN Ia; OSC: Ia,18.1,,unclear,,,,,
+SN 2017dae,1012454397329638656,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.45,2,type Ia,30.0,0.0492,,,
+SN 2017dby,4191138527504773632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.46,2,unclear,1.6,0.045,8.55,0.0431,-17.94
+SN 2017dcf,1298207917381996800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.68,2,type Ia,34.3,0.0667,4.74,0.0603,-18.48
+SN 2017dcg,2983139874119945984,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.7,2,unclear,37.6,0.075,,,
+SN 2017dei,6805183098476969856,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.46,2,type Ia,217.9,0.0216,,,
+SN 2017dff,6799909359674798208,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.69,2,unclear,9.5,0.005,,,
+SN 2017dfn,6754970017347193728,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.8,2,type Ia,104.7,0.0471,,,
+SN 2017dfq,3868472237439741696,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.47,2,unclear,20.4,0.0243,3.77,0.0214,-16.37
+SN 2017dfv,4665348615431864192,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.83,2,type Ia,139.6,0.0321,,,
+SN 2017dgt,4917221887264026752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.1,2,type Ia,37.6,0.0647,7.33,0.0310,-17.57
+SN 2017dgu,6463700419253344512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.77,2,unclear,4.5,0.035,2.52,0.0617,-18.44
+SN 2017dgw,6719247537395991936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.79,2,unclear,3.5,0.025,1.82,0.0180,-15.67
+SN 2017dhu,3240804101896570368,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.28,,unclear,,,,,
+SN 2017dhw,6712550343350807808,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.63,2,unclear,16.6,0.085,,,
+SN 2017dkb,4529809789862204544,collapsed star,TNS: SN IIP; OSC: II P,18.12,3,collapsed star,123.6,0.0226,,,
+SN 2017dwq,5655349469194231680,collapsed star,TNS: SN IIn,16.46,4,unclear,10.3,0.02,1.86,0.0182,-18.03
+SN 2017eau,4008530777366113280,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.25,2,unclear,24.3,0.025,,,
+SN 2017eaz,3665724561021885184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.25,3,type Ia,55.7,0.0279,7.39,0.0235,-16.80
+SN 2017egm,810268124675477888,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; OSC: SLSN-I,16.39,6,unclear,6.9,0.0315,,,
+SN 2017ein,772975782637267840,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,16.26,8,unclear,736.2,0.0016,,,
+SN 2017eiy,2326647422774741248,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,18.93,3,unclear,1.6,0.085,11.2,0.0455,-17.59
+SN 2017ejb,6139935442200982912,type Ia,TNS: SN Ia-91bg-like; OSC: Ia-91bg,17.75,4,unclear,91.8,0.001,,,
+SN 2017epb,1226819204369712256,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.34,2,type Ia,126.2,0.0207,6.48,0.0248,-18.83
+SN 2017erp,6318645767211092608,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,14.61,5,unclear,94.5,0.0074,,,
+SN 2017ewv,1716676442275534336,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,17.7,2,collapsed star,59.2,0.0214,,,
+SN 2017exh,2651614784512691072,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.13,2,type Ia,34.4,0.0532,3.83,0.0543,-18.79
+SN 2017eym,2423586346474363392,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.04,2,type Ia,26.4,0.0643,,,
+SN 2017faf,4594085143670211072,collapsed star,TNS: SN II; OSC: II,17.88,6,collapsed star,181.9,0.0359,,,
+SN 2017fqo,2575556926655299712,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.32,3,collapsed star,77.3,0.0162,,,
+SN 2017frc,1381135111573226112,collapsed star,TNS: SN II; OSC: II,18.97,3,unclear,9.9,0.03,5.21,0.0279,-16.47
+SN 2017frj,1220104521222420096,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.37,3,type Ia,55.1,0.0369,,,
+SN 2017fut,2786243867301095040,type Ia,TNS: SN Ia; OSC: Ia,17.85,3,type Ia,50.9,0.0422,,,
+SN 2017fvf,5169223939394470784,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.01,3,unclear,9.1,0.025,9.32,0.0175,-16.39
+SN 2017fzw,2899384747674958208,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia; OSC: Ia-91bg,14.14,7,type Ia,37.8,0.01,,,
+SN 2017fzy,3236195258391474816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.44,3,type Ia,224.0,0.015,10.39,0.0133,-17.37
+SN 2017gap,1649059122867682048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.84,3,type Ia,33.1,0.0516,,,
+SN 2017gav,1358809493612135296,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.48,3,type Ia,146.8,0.0379,,,
+SN 2017gax,4774027815054782592,collapsed star,TNS: SN Ib/c; Gaia alerts: SN Ib/c; OSC: Ib/c,14.14,6,collapsed star,911.8,0.005,,,
+SN 2017gbk,2886774311375630080,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.74,5,type Ia,112.0,0.0303,,,
+SN 2017gbo,2945018019283967744,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.95,2,type Ia,54.4,0.0382,13.03,0.0354,-18.01
+SN 2017gea,139967490916103424,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.71,2,type Ia,101.1,0.0307,,,
+SN 2017gfj,1955454255750381056,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.29,3,type Ia,95.1,0.0741,,,
+SN 2017gga,2683142215287593728,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.57,3,unclear,9.0,0.075,,,
+SN 2017ghm,4275723819600348672,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.23,4,unclear,24.9,0.03,,,
+SN 2017ghu,3396264703785097728,type Ia,TNS: SN Ia; OSC: Ia,17.11,3,type Ia,75.0,0.0208,10.81,0.0175,-17.30
+SN 2017gjd,6750790155173466496,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.0,3,type Ia,89.3,0.0221,,,
+SN 2017gjp,5125850713942136064,collapsed star,TNS: SN II; OSC: II?,18.98,2,unclear,14.3,0.045,,,
+SN 2017gkk,1125490480497982720,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,16.17,7,collapsed star,349.9,0.0056,14.28,0.0048,-15.42
+SN 2017gkp,5627178916149891584,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.07,13,collapsed star,183.3,0.0125,,,
+SN 2017glk,5168679852939117440,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.96,2,unclear,16.7,0.075,,,
+SN 2017glu,2497153604336898048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.96,2,unclear,5.5,0.065,,,
+SN 2017glx,2138888323229780096,type Ia,TNS: SN Ia-91T-like; OSC: Ia,15.05,6,type Ia,86.9,0.0131,3.74,0.0113,-18.39
+SN 2017gtd,130905487877869568,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.64,2,unclear,74.9,0.0193,10.17,0.0170,-15.70
+SN 2017gua,2235710045862070784,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.74,3,unclear,18.5,0.03,,,
+SN 2017guv,4088005333267008128,type Ia,TNS: SN Ia; OSC: Ia,16.48,2,type Ia,25.0,0.0242,2.54,0.0238,-18.60
+SN 2017gww,2745905431378776320,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.95,2,collapsed star,122.0,0.0184,,,
+SN 2017gwy,2730626823956758144,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.15,2,type Ia,150.3,0.0312,,,
+SN 2017gxc,1700715656609248128,collapsed star,TNS: SN IIP; Gaia alerts: SN II; OSC: II,18.6,2,unclear,11.6,0.02,,,
+SN 2017hbg,896974271613305344,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.5,3,collapsed star,212.0,0.0168,,,
+SN 2017hbh,1793964619286194304,type Ia,TNS: SN Ia; OSC: Ia,18.58,3,type Ia,40.5,0.0511,,,
+SN 2017hbw,736328063651046144,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.68,3,unclear,2.8,0.095,,,
+SN 2017hcd,303668279616478720,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,17.14,5,unclear,231.2,0.03,,,
+SN 2017hce,2087363971405814912,type Ia,TNS: SN Ia; OSC: Ia,17.33,4,type Ia,110.1,0.0344,,,
+SN 2017hcx,4843156825512397056,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.9,2,type Ia,64.2,0.0583,,,
+SN 2017hcy,4947427533263820032,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.38,4,unclear,35.3,0.025,,,
+SN 2017hdt,2483371535320726656,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.15,2,type Ia,130.6,0.0271,,,
+SN 2017hef,4834930485672175872,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.01,2,type Ia,59.9,0.0657,,,
+SN 2017hfp,1756024115147083648,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.75,2,unclear,9.6,0.06,,,
+SN 2017hfv,671492096346194560,type Ia,TNS: SN Ia; OSC: Ia,17.08,3,type Ia,227.4,0.0312,14.66,0.0282,-18.38
+SN 2017hfw,2427176904773949696,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,18.66,3,collapsed star,88.5,0.0184,12.97,0.0180,-15.80
+SN 2017hho,2668458306218983040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.8,2,type Ia,31.0,0.0724,,,
+SN 2017hhx,6619508844771442560,collapsed star,TNS: SN IIP; OSC: II P,17.86,2,unclear,10.9,0.025,,,
+SN 2017hie,2073875609444515840,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.97,2,unclear,13.3,0.06,,,
+SN 2017hjw,497937587517854208,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.19,7,type Ia,565.2,0.0175,,,
+SN 2017hks,6576519967350379008,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,17.67,3,type Ia,83.8,0.0481,,,
+SN 2017hkz,864497824863524096,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.32,2,type Ia,30.9,0.0406,4.6,0.0435,-18.10
+SN 2017hmf,2700467048208556928,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.22,2,unclear,11.8,0.045,,,
+SN 2017hnb,2674761531502542336,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.09,2,type Ia,35.4,0.063,4.4,0.0601,-19.06
+SN 2017hnx,2666456026825858688,type Ia,TNS: SN Ia; OSC: Ia,18.14,,unclear,,,,,
+SN 2017hol,6800561610589577088,type Ia,TNS: SN Ia; OSC: Ia,18.72,,unclear,,,,,
+SN 2017hor,3138552509814191616,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.41,3,type Ia,62.5,0.0447,,,
+SN 2017hpa,3286121504428732288,type Ia,TNS: SN Ia; OSC: Ia,18.44,2,unclear,53.9,0.055,,,
+SN 2017hpi,5692672631937059840,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,15.38,9,unclear,1708.1,0.0,,,
+SN 2017hpj,2415169413164905856,type Ia,TNS: SN Ia; OSC: Ia,18.89,2,unclear,13.8,0.03,5.75,0.0372,-17.18
+SN 2017hpk,4956828117163737344,type Ia,TNS: SN Ia; OSC: Ia,18.34,2,unclear,0.6,0.055,,,
+SN 2017hpn,692087976358095232,collapsed star,TNS: SN IIP; OSC: II P,16.94,3,unclear,13.0,0.1,,,
+SN 2017hqc,2762708580390491008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.24,3,type Ia,30.5,0.0458,,,
+SN 2017hqe,5603554087760267648,type Ia,TNS: SN Ia; OSC: Ia,18.66,3,unclear,12.8,0.04,,,
+SN 2017hqf,592407729651697152,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,18.6,2,unclear,2.5,0.045,,,
+SN 2017hqj,1757001958938586624,collapsed star,TNS: SN IIP; OSC: II P,18.68,,unclear,,,,,
+SN 2017hql,2855440085407046400,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.72,3,type Ia,49.4,0.0363,,,
+SN 2017hrm,2927407278988550016,type Ia,TNS: SN Ia; OSC: Ia,18.12,,unclear,,,14.75,0.0267,-17.21
+SN 2017hrn,2759730106470865280,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; OSC: Ia Pec,18.8,3,unclear,24.9,0.0387,,,
+SN 2017hta,491709472624560256,collapsed star,TNS: SN II; Gaia alerts: SN II,18.3,3,unclear,129.1,0.0125,,,
+SN 2017hxt,4732298771800195072,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; OSC: Ib,18.85,2,unclear,11.4,0.045,,,
+SN 2017hxv,6785427932541253120,collapsed star,TNS: SN II; OSC: II,16.91,3,collapsed star,99.1,0.0168,,,
+SN 2017hyh,3152796373714628224,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,16.62,2,unclear,45.7,0.015,,,
+SN 2017iej,3385660670048897792,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.32,2,unclear,37.7,0.035,8.4,0.0328,-17.47
+SN 2017iez,2450615606460684928,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.53,2,unclear,53.9,0.055,,,
+SN 2017igf,1080797085175094272,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.83,6,type Ia,184.3,0.0073,,,
+SN 2017ij,1222254272611520512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.05,3,unclear,6.5,0.0315,,,
+SN 2017ijx,836334384274911872,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.02,3,type Ia,85.9,0.0301,8.78,0.0276,-17.39
+SN 2017ilt,2343770460951815040,type Ia,TNS: SN Ia; OSC: Ia,18.26,,unclear,,,,,
+SN 2017ilv,4999730098806444672,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.15,2,type Ia,42.0,0.0471,,,
+SN 2017imj,4996308521699050240,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.46,3,unclear,3.9,0.01,,,
+SN 2017ipa,2950491182006889600,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.46,3,collapsed star,91.2,0.0213,,,
+SN 2017isj,3815350604454832128,type Ia,TNS: SN Ia; OSC: Ia,16.12,3,unclear,26.7,0.016,6.18,0.0182,-18.37
+SN 2017it,2886577361352988160,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.98,4,unclear,0.8,0.035,,,
+SN 2017ito,3274230251811820800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.99,2,unclear,2.1,0.03,,,
+SN 2017itr,2889038789932473216,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.35,2,unclear,19.7,0.045,,,
+SN 2017itw,5462025466421661568,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.81,2,unclear,6.3,0.08,6.99,0.0795,-18.98
+SN 2017iub,482939974038978944,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.63,2,collapsed star,104.9,0.022,,,
+SN 2017iui,5674046045950776704,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.94,2,unclear,26.0,0.09,,,
+SN 2017iuk,3565784211097202688,collapsed star,TNS: SN Ic-BL; Gaia alerts: SN Ic; OSC: Ic BL,18.63,2,collapsed star,76.9,0.0411,7.16,0.0370,-17.43
+SN 2017iva,5024335588487059328,type Ia,TNS: SN Ia; OSC: Ia,18.48,,unclear,,,,,
+SN 2017ivb,6291933235293314688,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.86,3,type Ia,285.7,0.0326,14.96,0.0318,-18.86
+SN 2017ivn,2884855457426575232,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.4,2,unclear,8.4,0.035,,,
+SN 2017ivp,4826814234434044800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.82,2,unclear,13.5,0.105,,,
+SN 2017ivr,5450617861485476224,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.66,3,unclear,4.5,0.058,5.7,0.0601,-18.49
+SN 2017ivs,3514218490144327296,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.0,3,type Ia,75.9,0.0338,,,
+SN 2017ivu,1197121635821834496,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,16.43,5,collapsed star,72.6,0.0067,,,
+SN 2017ivz,4820807671130306048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.46,2,unclear,3.8,0.075,,,
+SN 2017iwe,3604713588509758720,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.31,3,collapsed star,82.4,0.0212,,,
+SN 2017iwy,3906281315583588864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.85,3,type Ia,50.6,0.0321,,,
+SN 2017ixe,341628334452230784,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.47,2,type Ia,62.0,0.0356,,,
+SN 2017ixg,2841072766968157952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.47,3,type Ia,270.9,0.0248,,,
+SN 2017ixl,2535989007865804928,type Ia,TNS: SN Ia; OSC: Ia,17.31,3,type Ia,81.4,0.051,,,
+SN 2017ixp,5129837543103256192,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.12,3,collapsed star,48.1,0.0329,,,
+SN 2017ixu,4858760544777573888,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.6,2,type Ia,20.0,0.0643,,,
+SN 2017ixw,4957134709108450048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.3,,unclear,,,,,
+SN 2017iya,2713832505396984448,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.85,2,type Ia,108.6,0.0549,,,
+SN 2017iye,3765027469079856384,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.3,2,type Ia,149.0,0.0468,12.61,0.0464,-18.27
+SN 2017iyl,2990814843240473856,type Ia,TNS: SN Ia; OSC: Ia,18.48,2,type Ia,59.1,0.0284,8.93,0.0278,-16.95
+SN 2017iyp,416686942403934720,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.58,2,unclear,27.7,0.045,,,
+SN 2017izl,6086674721000432384,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.16,3,collapsed star,53.4,0.013,,,
+SN 2017izn,344079455107251584,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.61,2,type Ia,44.1,0.0793,,,
+SN 2017jav,1099406594354035456,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.3,2,type Ia,50.2,0.0167,,,
+SN 2017jcu,3267365004287265280,collapsed star,TNS: SN II; OSC: II,18.01,2,unclear,24.5,0.02,6.35,0.0218,-16.88
+SN 2017jdb,1077401037354212992,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.26,2,type Ia,56.0,0.0477,,,
+SN 2017jdn,848759999539585920,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; OSC: IIb,18.49,3,unclear,24.5,0.03,,,
+SN 2017jfo,316326029275009024,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.81,2,unclear,1.4,0.09,,,
+SN 2017jfw,6182015229663208576,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia; OSC: Ia-91bg,17.51,3,unclear,38.6,0.015,7.26,0.0133,-16.29
+SN 2017jgf,3498031823556944000,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,17.41,2,unclear,25.3,0.045,,,
+SN 2017jgm,3760492808249483008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.51,2,type Ia,74.6,0.0328,,,
+SN 2017jhf,3513771126350235776,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.72,2,type Ia,110.9,0.0343,,,
+SN 2017jir,6149224253872846208,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.45,2,type Ia,57.4,0.0358,,,
+SN 2017jmj,3865502078576958336,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,17.47,2,collapsed star,63.4,0.0212,8.93,0.0275,-17.93
+SN 2017jmk,2659362080881736064,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.89,2,unclear,6.5,0.01,,,
+SN 2017jr,5695524318408805632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.79,2,unclear,6.4,0.06,,,
+SN 2017jyq,4850706656464336384,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.65,2,type Ia,47.7,0.0415,,,
+SN 2017jzp,1684559948146464384,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.54,2,unclear,18.1,0.055,,,
+SN 2017kam,6191147326566443904,collapsed star,TNS: SN II-pec; Gaia alerts: SN II; OSC: II,18.83,2,unclear,32.3,0.0237,5.51,0.0225,-16.13
+SN 2017lf,238732943947412992,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.87,3,unclear,22.5,0.015,8.19,0.0146,-16.14
+SN 2017ng,1155918502721420032,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.79,3,type Ia,110.8,0.0384,,,
+SN 2017ns,33216491089330048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.86,3,type Ia,107.8,0.0302,,,
+SN 2017on,150150377338763776,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.51,2,unclear,21.7,0.035,,,
+SN 2017wb,1072973372748253952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.62,2,type Ia,142.7,0.0275,,,
+SN 2017yi,33798304539010560,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.55,2,type Ia,62.3,0.0347,,,
+SN 2017zd,6195659000730910976,type Ia,TNS: SN Ia; OSC: Ia,16.96,4,type Ia,44.6,0.031,0.7,0.0295,-18.59
+SN 2018K,357151308333875840,type Ia,TNS: SN Ia; OSC: Ia-91T,18.04,4,type Ia,91.6,0.0225,,,
+SN 2018aay,3781636966606497664,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.87,2,unclear,43.5,0.025,1.54,0.0309,-16.79
+SN 2018abm,666107994063715328,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.95,2,unclear,16.4,0.05,,,
+SN 2018acj,1502287892657113984,collapsed star,TNS: SN II; OSC: II P,17.73,5,unclear,81.9,0.005,,,
+SN 2018aex,3988754926868279680,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.41,3,collapsed star,77.3,0.0243,,,
+SN 2018afb,3157419476513086592,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.23,3,unclear,58.8,0.005,,,
+SN 2018agb,4785375943284548992,type Ia,TNS: SN Ia; OSC: Ia,17.44,3,type Ia,98.2,0.0392,8.67,0.0420,-18.90
+SN 2018ahe,1237054455033721856,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: II P,18.34,3,unclear,53.7,0.02,,,
+SN 2018ahq,1179140944216560384,type Ia,TNS: SN Ia; OSC: Ia,18.91,2,unclear,2.6,0.035,,,
+SN 2018ajp,2923984464920665600,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.73,6,type Ia,179.2,0.0223,3.03,0.0242,-18.39
+SN 2018ajz,5370432746222373760,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.55,5,unclear,43.4,0.02,,,
+SN 2018akm,4527288025578405248,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; OSC: Ia Pec,18.58,2,unclear,2.9,0.0737,,,
+SN 2018aks,3864030107384976384,collapsed star,TNS: SN Ib; Gaia alerts: SN Ic; BTS: SN Ib; OSC: Ic,18.48,3,unclear,10.1,0.125,8.98,0.0479,-18.16
+SN 2018amb,1011323790138693504,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.02,3,collapsed star,52.2,0.0145,5.49,0.0142,-15.92
+SN 2018amc,1077115679727188736,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.99,10,collapsed star,119.0,0.01,,,
+SN 2018anh,1319296997079350272,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.07,3,collapsed star,54.0,0.0278,,,
+SN 2018ant,5747925427678671360,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.93,3,unclear,44.2,0.02,,,
+SN 2018anu,4550846814548304128,collapsed star,TNS: SN II; OSC: II,18.12,2,unclear,262.4,0.035,,,
+SN 2018aoq,1535808428774202496,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,15.48,9,collapsed star,50.8,0.0059,,,
+SN 2018aoy,1606439887512053248,type Ia,TNS: SN Ia; OSC: Ia,18.02,,unclear,,,,,
+SN 2018aoz,3480940018383733888,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.38,6,unclear,15.8,0.005,,,
+SN 2018apk,620704142429539840,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,17.09,3,type Ia,81.4,0.0307,,,
+SN 2018apn,1384171928330395648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.59,2,type Ia,131.6,0.037,,,
+SN 2018aqe,1480147714202780160,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.11,3,unclear,80.5,0.04,2.32,0.0445,-18.36
+SN 2018aqi,5470248095409963392,type Ia,TNS: SN Ia; OSC: Ia,17.86,2,unclear,7.5,0.0127,,,
+SN 2018aqm,1405183767335294976,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.45,2,unclear,2.2,0.035,2.57,0.0323,-17.31
+SN 2018aqr,5745807527764098688,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.73,2,type Ia,42.4,0.0596,,,
+SN 2018aqy,704543312798386432,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.51,2,type Ia,24.1,0.0592,,,
+SN 2018arl,976665328205538944,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.32,3,collapsed star,106.2,0.0252,,,
+SN 2018asj,587639800557061632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.88,2,unclear,6.6,0.09,,,
+SN 2018ast,4005221934560411904,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia; BTS: SN Ia-91bg; OSC: Ia-91bg,17.13,3,unclear,7.6,0.01,8.67,0.0120,-16.45
+SN 2018ati,3752704074036546176,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.66,2,type Ia,20.9,0.0744,,,
+SN 2018ats,810405838506762368,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.35,3,type Ia,46.6,0.038,6.78,0.0382,-17.78
+SN 2018auf,2627580559841826688,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.98,2,type Ia,30.1,0.0794,,,
+SN 2018auz,2707545910225966720,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.57,3,type Ia,98.5,0.0536,,,
+SN 2018avg,1464949749086921216,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.57,2,unclear,11.8,0.05,13.91,0.0463,-17.99
+SN 2018ayf,644628175419375232,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; BTS: SN Ia-pec; OSC: Ia Pec,18.26,2,unclear,13.1,0.0628,3.11,0.0699,-19.23
+SN 2018bac,724754295019143296,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.02,,unclear,,,,,
+SN 2018bbn,4611577033636326400,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.94,2,unclear,12.5,0.0751,,,
+SN 2018bcc,1329932229458151680,collapsed star,TNS: SN Ibn; Gaia alerts: SN Ibn,17.69,2,unclear,3.5,0.15,,,
+SN 2018bcm,4599356855246515968,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.67,2,unclear,17.6,0.065,,,
+SN 2018bde,2380138354228667520,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.53,2,type Ia,80.7,0.0483,,,
+SN 2018bdg,4007659036443787904,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.9,3,unclear,4.4,0.05,,,
+SN 2018bdm,4522205292565191424,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; OSC: Ia Pec,18.92,2,unclear,2.4,0.02,10.81,0.0350,-17.01
+SN 2018bdv,4021175710840854528,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.78,4,collapsed star,50.2,0.0216,11.5,0.0210,-16.02
+SN 2018beh,633047397400941568,collapsed star,TNS: SN Ib; BTS: SN Ib; OSC: Ib/c,17.49,3,unclear,15.0,0.15,,,
+SN 2018bek,1645759488472791040,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,16.59,3,unclear,15.4,0.02,,,
+SN 2018beq,747385542854622976,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.66,2,unclear,25.1,0.085,,,
+SN 2018bfh,3888505614175896448,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.74,,unclear,,,1.0,0.0445,-18.73
+SN 2018bgc,1033732455587788288,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.79,2,type Ia,116.0,0.0327,,,
+SN 2018bge,832857625428413056,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.24,2,unclear,36.1,0.025,,,
+SN 2018bgk,6754734790577474816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.87,2,unclear,31.6,0.085,,,
+SN 2018bhw,905847467887229056,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.33,2,unclear,26.5,0.07,,,
+SN 2018bif,3585682657141179776,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.35,3,collapsed star,76.8,0.0166,,,
+SN 2018bih,2111697709911937792,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.25,3,unclear,9.4,0.035,,,
+SN 2018bio,862953560783234048,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.79,2,unclear,4.5,0.03,,,
+SN 2018blb,1700203662148080128,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.04,4,collapsed star,35.0,0.0251,,,
+SN 2018bs,5099007821175850240,type Ia,TNS: SN Ia; OSC: Ia,18.21,2,unclear,6.3,0.07,,,
+SN 2018bsz,6036562966752233600,collapsed star,TNS: SN II; OSC: II,16.95,3,unclear,51.5,0.035,,,
+SN 2018btl,2096020770045292288,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.11,4,collapsed star,47.2,0.0252,,,
+SN 2018btn,6168534701710887936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,18.72,2,type Ia,30.0,0.0536,,,
+SN 2018buz,6470075387672777088,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.37,2,type Ia,180.4,0.051,,,
+SN 2018bvi,1225304661462225024,collapsed star,TNS: SN Ib; BTS: SN Ib; OSC: Ib,18.23,3,collapsed star,34.3,0.0307,,,
+SN 2018bwa,2126857638800353664,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.9,4,unclear,18.2,0.125,,,
+SN 2018bwb,1204418166784183552,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.77,3,unclear,18.8,0.0496,,,
+SN 2018bxl,1700091615041246208,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.73,4,unclear,21.8,0.04,6.17,0.0374,-17.35
+SN 2018byi,1232671355008806528,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.88,,unclear,,,,,
+SN 2018bym,2117496190639975168,rare kind,TNS: SLSN-I; BTS: SLSN-I; OSC: SLSN-I,18.69,3,unclear,4.1,0.015,,,
+SN 2018ccb,4588216259840873856,collapsed star,TNS: SN IIP; Gaia alerts: SN II; BTS: SN IIP; OSC: II,17.93,4,collapsed star,120.7,0.0154,11.06,0.0158,-16.25
+SN 2018cdg,1250157369461532288,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.91,3,unclear,7.2,0.07,,,
+SN 2018cew,2866749043536270848,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; OSC: Ib,17.63,3,collapsed star,33.1,0.0148,9.26,0.0226,-17.33
+SN 2018cfa,1407391689762663040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.02,3,type Ia,143.0,0.0326,,,
+SN 2018chl,6147732010435081728,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia,18.58,2,unclear,11.9,0.0145,10.75,0.0151,-15.50
+SN 2018cho,2796780177992582400,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,17.62,3,collapsed star,92.3,0.0165,10.52,0.0167,-16.68
+SN 2018cih,3707792528736627200,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.49,3,unclear,1.6,0.03,,,
+SN 2018cjd,6198935236150088192,type Ia,TNS: SN Ia; OSC: Ia,17.92,2,unclear,7.6,0.025,4.97,0.0261,-17.36
+SN 2018cjy,3497306798717831296,type Ia,TNS: SN Ia; OSC: Ia,18.31,3,unclear,1.6,0.01,,,
+SN 2018cne,1380492137789700224,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.78,3,type Ia,21.4,0.0763,,,
+SN 2018cno,2487547033805702784,type Ia,TNS: SN Ia; OSC: Ia,17.36,3,unclear,24.9,0.035,,,
+SN 2018cnx,3670192598319163264,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.72,2,type Ia,34.7,0.0765,,,
+SN 2018cow,1205529635601081856,collapsed star,TNS: SN Ic-BL; Gaia alerts: SN Ic-BL; OSC: Ic BL,15.18,3,unclear,25.9,0.125,5.49,0.0141,-18.74
+SN 2018crk,4598008029358542592,type Ia,TNS: SN Ia-91T-like; BTS: SN Ia-91T; OSC: Ia-91T,18.24,2,unclear,89.5,0.15,,,
+SN 2018crv,1843797750436935936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.35,2,type Ia,28.1,0.0491,,,
+SN 2018ctb,1779987902350997504,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.69,3,type Ia,109.0,0.0307,,,
+SN 2018cti,2724665993465643776,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.0,3,type Ia,90.1,0.0384,,,
+SN 2018ctr,3720385922603108352,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.95,2,unclear,19.5,0.025,12.76,0.0225,-16.01
+SN 2018cue,6441778631299287168,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.87,3,collapsed star,163.0,0.0164,,,
+SN 2018cuf,6401718062580424192,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.77,8,collapsed star,530.5,0.0099,,,
+SN 2018cur,1517398309158658816,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II,16.82,7,collapsed star,288.1,0.0077,,,
+SN 2018cvf,1576160333715063808,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.8,2,type Ia,44.4,0.0644,7.22,0.0638,-18.49
+SN 2018cvn,5036742649493910016,collapsed star,TNS: SN II; Gaia alerts: SN IIn; OSC: IIn,16.35,2,unclear,10.5,0.015,,,
+SN 2018cvq,1403392044417268096,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.82,,unclear,,,3.64,0.0668,-18.57
+SN 2018cvx,3942696350421254016,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.92,2,type Ia,62.3,0.0657,,,
+SN 2018cwx,2662894811741673728,collapsed star,TNS: SN Ic; OSC: Ic,18.9,2,unclear,19.2,0.045,,,
+SN 2018cyg,1601513697461808640,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.49,4,unclear,29.0,0.0193,,,
+SN 2018dbd,1413577129863433088,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.34,,unclear,,,,,
+SN 2018dbg,1259032077564891392,collapsed star,TNS: SN Ib/c; Gaia alerts: SN Ib/c; BTS: SN Ib/c; OSC: Ib/c,17.75,,unclear,,,2.27,0.0147,-16.28
+SN 2018dcm,4569403822046507008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.76,2,unclear,15.7,0.0694,,,
+SN 2018dcw,1473717770204562816,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II,17.93,2,unclear,24.8,0.02,,,
+SN 2018dda,6620265514928365312,type Ia,TNS: SN Ia; OSC: Ia,18.66,3,unclear,5.2,0.03,4.63,0.0182,-15.83
+SN 2018ddg,1667515112734324864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.9,3,type Ia,52.6,0.0776,,,
+SN 2018ddu,1653478712934675456,collapsed star,TNS: SN Ic; BTS: SN Ic; OSC: Ic,18.12,2,unclear,3.4,0.03,,,
+SN 2018deq,4590107419839895424,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.97,2,unclear,3.9,0.07,,,
+SN 2018dfy,1972965662055257088,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: IIn,17.38,5,collapsed star,27.2,0.01,6.54,0.0135,-16.46
+SN 2018dgx,1368633389488347136,collapsed star,TNS: SN Ic; BTS: SN Ic; OSC: Ic,18.11,4,unclear,16.0,0.025,,,
+SN 2018dhw,2263056514949368960,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.83,3,type Ia,77.5,0.033,,,
+SN 2018dje,4576874041491155072,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.69,4,unclear,9.9,0.0365,,,
+SN 2018dyo,2187574801190501376,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.73,2,unclear,5.1,0.1,,,
+SN 2018dyp,1357324190840813056,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.87,,unclear,,,0.32,0.0596,-18.26
+SN 2018dyq,1625239165524350848,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.64,2,unclear,9.6,0.085,,,
+SN 2018dyv,6641861847446302848,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,17.1,3,unclear,20.8,0.075,,,
+SN 2018dyz,1166872284235523712,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.84,3,type Ia,31.0,0.0475,13.24,0.0449,-18.65
+SN 2018dzc,4528844487376962560,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.33,2,unclear,59.6,0.02,,,
+SN 2018dzr,1433715166363169152,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.43,2,type Ia,41.6,0.0766,,,
+SN 2018dzy,1779832046578466816,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.07,2,unclear,5.5,0.02,,,
+SN 2018ebk,1832573970112943744,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.55,5,type Ia,270.8,0.0179,10.63,0.0139,-16.35
+SN 2018ebw,87977117955497728,type Ia,TNS: SN Ia; OSC: Ia,17.41,3,type Ia,84.8,0.0298,,,
+SN 2018ebx,4685583512063914112,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.88,4,type Ia,100.4,0.028,,,
+SN 2018efk,1545470490289601024,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.98,4,type Ia,46.9,0.0551,,,
+SN 2018efm,3718673570681720192,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia; OSC: Ia,16.68,,unclear,,,,,
+SN 2018eh,5662331402393996544,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.58,2,type Ia,111.8,0.0649,,,
+SN 2018emt,6618943180397344768,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.32,3,collapsed star,55.7,0.0287,,,
+SN 2018emv,1276179305001443328,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.71,3,unclear,6.0,0.0577,6.84,0.0569,-19.32
+SN 2018eov,5829825987298955648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.98,3,type Ia,168.4,0.0207,11.47,0.0164,-18.28
+SN 2018eru,1536487514643873408,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.37,4,unclear,69.2,0.125,10.56,0.0307,-17.27
+SN 2018eux,41423589478147968,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec,18.68,2,unclear,9.8,0.04,2.96,0.0339,-17.19
+SN 2018evy,4521848294885193472,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.04,6,collapsed star,106.0,0.0203,11.89,0.0176,-17.37
+SN 2018exc,6773553000803731456,type Ia,TNS: SN Ia; OSC: Ia,19.0,2,unclear,6.8,0.035,,,
+SN 2018eyg,1357205168708465664,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.16,4,collapsed star,34.2,0.032,6.29,0.0318,-17.56
+SN 2018ezz,2145476322023492096,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.9,,unclear,,,,,
+SN 2018faz,3285872705562174976,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.73,3,unclear,11.7,0.05,,,
+SN 2018fdt,1339796772904866432,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.5,3,unclear,0.9,0.075,,,
+SN 2018fec,2158903901618954496,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.43,2,type Ia,36.0,0.0706,,,
+SN 2018fel,4566509735641469824,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.95,2,unclear,17.1,0.0787,,,
+SN 2018fer,6856527027321833472,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; BTS: SN IIb; OSC: Ia,18.95,3,collapsed star,22.9,0.0242,,,
+SN 2018ffo,2577444341444023040,type Ia,TNS: SN Ia; OSC: Ia,17.92,,unclear,,,,,
+SN 2018fgj,3225939804200994432,type Ia,TNS: SN Ia; OSC: Ia,17.23,2,type Ia,80.4,0.0309,,,
+SN 2018fnd,1356674070231480064,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.73,,unclear,,,,,
+SN 2018fne,2120976316738346368,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.19,3,unclear,16.5,0.0393,,,
+SN 2018fpm,6601182665995044480,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,17.97,2,unclear,16.8,0.02,5.26,0.0109,-15.39
+SN 2018fqm,4876973920533570304,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II; OSC: II,18.27,5,unclear,46.0,0.035,,,
+SN 2018fqz,3385259485743885952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.2,2,unclear,12.0,0.0359,,,
+SN 2018fru,1672276135521915392,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,16.76,9,unclear,46.2,0.0099,,,
+SN 2018fsm,324346726081035264,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.31,3,unclear,81.6,0.05,,,
+SN 2018fso,1649301771339583488,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: II P,18.53,3,unclear,31.4,0.05,,,
+SN 2018fuk,4623203681904593280,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.02,4,type Ia,200.5,0.0178,,,
+SN 2018fvi,4697908968660804480,type Ia,TNS: SN Ia; OSC: Ia,18.31,4,type Ia,40.9,0.0398,13.61,0.0404,-17.95
+SN 2018fvj,3179108889555692928,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.56,2,type Ia,135.2,0.0551,,,
+SN 2018fvr,1218527237430738816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.92,2,type Ia,113.8,0.0506,,,
+SN 2018fvu,2247995954430971008,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.61,3,unclear,12.3,0.03,,,
+SN 2018fvx,2966553638137795456,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.5,2,collapsed star,56.4,0.0277,,,
+SN 2018fwn,5101665272060365568,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.85,2,type Ia,20.8,0.0428,4.31,0.0444,-17.62
+SN 2018fyg,337299660253026816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.63,2,type Ia,73.4,0.0383,5.17,0.0386,-18.53
+SN 2018fzm,6477048387336240512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.64,3,unclear,16.2,0.0485,2.98,0.0468,-17.95
+SN 2018fzn,2235931116417583232,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: IIb,18.98,2,unclear,10.0,0.03,,,
+SN 2018gec,987690955931193984,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.11,4,type Ia,51.2,0.0328,4.03,0.0371,-17.96
+SN 2018get,3138200940969542272,collapsed star,TNS: SN II; OSC: II,18.24,3,unclear,261.3,0.0003,,,
+SN 2018gho,1332200693744458880,collapsed star,TNS: SN IIn; Gaia alerts: SN; BTS: SN IIn,18.05,2,unclear,11.7,0.025,2.58,0.0330,-17.76
+SN 2018gif,12407958656202624,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.21,2,type Ia,35.6,0.0429,,,
+SN 2018giu,1752873808176306176,collapsed star,TNS: SN Ic-BL; OSC: Ic BL,18.44,,unclear,,,,,
+SN 2018gke,88493338664158848,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.93,2,unclear,19.0,0.0734,,,
+SN 2018gre,2158741345696505344,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.96,,unclear,,,,,
+SN 2018gru,661276190217320064,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.66,3,unclear,9.6,0.065,,,
+SN 2018gsk,3298592371468464128,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,16.73,3,collapsed star,61.5,0.0114,7.58,0.0111,-16.68
+SN 2018gts,1430066402666107264,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.57,2,unclear,4.3,0.08,,,
+SN 2018gva,1087823445512772864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.16,2,type Ia,127.8,0.0167,,,
+SN 2018gwa,948499894751307008,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.9,2,unclear,3.5,0.04,4.77,0.0659,-18.46
+SN 2018gwr,3267222686250722432,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.76,2,unclear,3.8,0.1,,,
+SN 2018gys,6536153322080228480,type Ia,TNS: SN Ia; OSC: Ia,18.02,2,unclear,6.0,0.1,,,
+SN 2018hay,817432473723677312,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.48,2,collapsed star,101.0,0.0155,,,
+SN 2018hbh,6614453290306198656,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.53,2,type Ia,33.7,0.0686,,,
+SN 2018hcp,683129533572411264,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: II P,17.98,,unclear,,,,,
+SN 2018hcq,5276130142163461120,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia; OSC: Ia-91T,17.54,3,type Ia,58.5,0.0358,4.59,0.0355,-18.43
+SN 2018hcr,2704204219511560832,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.08,3,type Ia,137.9,0.0345,,,
+SN 2018hde,2126865335382106496,collapsed star,TNS: SN IIP; OSC: II P,18.96,3,unclear,25.5,0.035,,,
+SN 2018hfc,782322593546453760,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,17.83,5,collapsed star,86.5,0.0249,4.46,0.0193,-16.78
+SN 2018hfg,913038102134810880,collapsed star,TNS: SN IIn; Gaia alerts: SN II; BTS: SN IIn; OSC: IIn,16.18,7,unclear,962.1,0.025,8.86,0.0239,-18.91
+SN 2018hfm,3852533098408864256,collapsed star,TNS: SN; Gaia alerts: SN II; OSC: II,15.15,4,unclear,166.7,0.0023,,,
+SN 2018hfp,6883209838061868800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.49,2,type Ia,198.1,0.0218,6.16,0.0291,-19.04
+SN 2018hia,753188662146955264,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.64,3,unclear,15.0,0.034,,,
+SN 2018hij,662523173840324480,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.37,4,unclear,69.4,0.02,,,
+SN 2018hju,1927479175245228288,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.68,2,type Ia,97.1,0.0426,,,
+SN 2018hls,1035223015398894592,type Ia,TNS: SN Ia; OSC: Ia,18.79,3,unclear,9.7,0.035,,,
+SN 2018hlv,1845396096746796672,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,18.75,3,unclear,8.3,0.045,,,
+SN 2018hna,1580865178330351488,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,14.16,10,unclear,687.8,0.0,,,
+SN 2018hne,2721806850916075648,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; BTS: SN Ia-pec; OSC: Ia Pec,18.12,2,unclear,9.8,0.05,,,
+SN 2018hnl,3781222278924727936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.03,3,type Ia,31.5,0.0417,,,
+SN 2018hoj,808380228852145536,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.44,,unclear,,,,,
+SN 2018hov,604456796544863232,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.19,6,unclear,19.9,0.05,,,
+SN 2018hpb,6826441296804787456,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,16.52,3,unclear,82.4,0.02,,,
+SN 2018hrn,1797233192479479680,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.14,,unclear,,,,,
+SN 2018hrr,1002690527916832512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.08,2,type Ia,34.8,0.0398,,,
+SN 2018hsa,6480169351092947456,type Ia,TNS: SN Ia; OSC: Ia,15.8,3,type Ia,30.2,0.0209,,,
+SN 2018hsv,3983868937712649088,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.61,2,unclear,1.5,0.055,6.57,0.0690,-18.85
+SN 2018hsy,631114421601488000,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.48,2,unclear,4.4,0.02,,,
+SN 2018htq,6909506239188962304,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.13,2,type Ia,106.4,0.0363,,,
+SN 2018hts,2817771676033718656,type Ia,TNS: SN Ia; OSC: Ia,18.77,3,type Ia,44.3,0.0368,,,
+SN 2018hug,2692240983245851008,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.18,3,unclear,5.4,0.0,0.61,0.0180,-16.29
+SN 2018huy,709674286887841024,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.79,2,unclear,19.7,0.085,,,
+SN 2018hwm,3090522096698058880,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.57,2,unclear,11.0,0.02,,,
+SN 2018hyy,2503406836201209472,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.96,3,unclear,15.9,0.0325,,,
+SN 2018hzn,621645908497894400,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.62,3,unclear,3.6,0.15,,,
+SN 2018icm,587719412070542976,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.83,2,unclear,0.2,0.1,,,
+SN 2018icr,3889159033320871936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.98,2,type Ia,88.1,0.0337,,,
+SN 2018ide,931340847568897280,type Ia,TNS: SN Ia-91T-like; BTS: SN Ia-91T; OSC: Ia-91T,18.61,,unclear,,,,,
+SN 2018ids,1746597108606235520,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.37,,unclear,,,,,
+SN 2018igt,1716913387031105408,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.48,3,unclear,3.2,0.0337,,,
+SN 2018ihe,1120254056370993024,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.85,,unclear,,,,,
+SN 2018ihm,2090178480654395520,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,17.62,3,unclear,11.1,0.05,,,
+SN 2018ihs,103248338033241856,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.52,3,type Ia,62.7,0.0325,,,
+SN 2018iis,1345141602007355776,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.83,3,unclear,25.4,0.045,,,
+SN 2018iko,877424233316650624,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.2,2,unclear,3.8,0.0516,3.25,0.0516,-18.61
+SN 2018ilf,603360480373340928,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.64,2,unclear,58.5,0.07,,,
+SN 2018imd,3676881511667934592,type Ia,TNS: SN Ia; OSC: Ia,16.48,2,unclear,52.5,0.115,,,
+SN 2018imf,3929167409597706752,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,16.94,5,unclear,105.5,0.005,,,
+SN 2018inm,968460944239327360,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.95,2,unclear,4.3,0.075,,,
+SN 2018iqo,1500984799580716032,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,17.96,2,type Ia,24.9,0.0655,,,
+SN 2018is,3511377901853407104,collapsed star,TNS: SN II; OSC: II,17.72,3,unclear,11.8,0.005,,,
+SN 2018itl,988039157520357376,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.07,2,unclear,3.6,0.125,,,
+SN 2018iun,1556518142600615680,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.26,4,unclear,9.6,0.01,2.29,0.0293,-17.28
+SN 2018ivc,2498700788996401280,collapsed star,TNS: SN II; BTS: SN II; OSC: II,15.99,3,unclear,8.2,0.0011,,,
+SN 2018iyw,2490673220241749376,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.9,2,unclear,12.0,0.095,,,
+SN 2018jai,3088159005694286848,type Ia,TNS: SN Ia-pec; Gaia alerts: SN Ia-pec; BTS: SN Ia-pec; OSC: Ia Pec,18.86,2,unclear,2.7,0.06,,,
+SN 2018jay,1456404653954733568,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.33,2,unclear,13.3,0.025,,,
+SN 2018jaz,1470828665963257216,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.74,3,type Ia,134.1,0.0248,,,
+SN 2018jbm,4955203176416937472,type Ia,TNS: SN Ia; OSC: Ia,18.0,2,unclear,17.5,0.07,,,
+SN 2018jdq,3591384518282928768,type Ia,TNS: SN Ia; Gaia alerts: SN Ia,16.39,4,unclear,12.6,0.05,,,
+SN 2018jfb,758919694707662336,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.69,3,type Ia,104.9,0.0493,,,
+SN 2018jfv,307613602215114624,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.82,,unclear,,,,,
+SN 2018jgs,2466873191547294976,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ib,18.88,2,unclear,21.5,0.075,12.1,0.0753,-18.78
+SN 2018jgy,5180162052866299264,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.51,3,unclear,35.2,0.025,5.18,0.0286,-16.98
+SN 2018jjl,2423379329050866304,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.88,,unclear,,,,,
+SN 2018jjn,2590930057716784512,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.55,3,unclear,17.5,0.06,5.0,0.0560,-18.44
+SN 2018jkq,308405010069002880,collapsed star,TNS: SLSN-II; Gaia alerts: SLSN; BTS: SLSN-II; OSC: SLSN-II,18.06,3,unclear,3.3,0.11,,,
+SN 2018jlo,5149381465366018176,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.28,,unclear,,,,,
+SN 2018jnf,4004631393737753344,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.65,3,type Ia,38.2,0.0516,,,
+SN 2018jof,4033887748884755840,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.35,3,unclear,6.7,0.0612,5.31,0.0647,-18.97
+SN 2018jpi,3591888025889665536,collapsed star,TNS: SN II,18.71,3,unclear,24.6,0.035,,,
+SN 2018jpl,3741113778371121792,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.67,3,unclear,14.8,0.041,,,
+SN 2018jpq,2488512233217326976,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.85,2,unclear,1.3,0.02,,,
+SN 2018jrn,3502339778833725440,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.04,3,type Ia,64.6,0.0241,7.58,0.0217,-17.83
+SN 2018jrp,1240470397144543488,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.38,3,type Ia,73.6,0.0506,,,
+SN 2018jsn,3602844899779032960,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.78,3,collapsed star,68.6,0.0221,13.64,0.0218,-17.10
+SN 2018jsu,3955913339181329024,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.9,2,unclear,26.3,0.075,,,
+SN 2018jtj,3710707849457249024,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.96,2,type Ia,31.2,0.0482,,,
+SN 2018jtk,3708867610590095488,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.47,2,unclear,5.5,0.06,,,
+SN 2018kav,2979482005092475904,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.47,2,type Ia,45.3,0.0366,,,
+SN 2018kax,5098875123867313792,type Ia,TNS: SN Ia-91T-like; BTS: SN Ia-91T; OSC: Ia-91T,17.47,2,unclear,16.1,0.04,,,
+SN 2018kbe,1668474505349183488,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.55,4,collapsed star,29.6,0.036,,,
+SN 2018kbh,1594003139691475968,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.18,3,type Ia,33.9,0.0255,,,
+SN 2018kdx,4033814012886717952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.55,2,type Ia,212.8,0.0379,,,
+SN 2018kfd,1471048396490331776,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.31,,unclear,,,,,
+SN 2018kfn,1192254407086170496,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.33,3,unclear,4.1,0.15,,,
+SN 2018kgv,2804813656621228928,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.66,2,unclear,0.3,0.03,,,
+SN 2018khh,6412699228802003840,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,17.37,8,unclear,311.7,0.02,,,
+SN 2018khk,3740929300934997632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.5,3,type Ia,34.1,0.0598,,,
+SN 2018kku,4031108011692069248,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.02,2,type Ia,41.2,0.0654,,,
+SN 2018klm,2548666033337416704,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.87,3,type Ia,20.8,0.0601,,,
+SN 2018ko,3945597652370394112,type Ia,TNS: SN Ia; OSC: Ia,18.18,,unclear,,,8.81,0.0333,-17.65
+SN 2018koy,3008601814640022400,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.39,4,unclear,27.7,0.04,,,
+SN 2018kp,3884950274608247040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.48,3,type Ia,151.0,0.0112,,,
+SN 2018kss,964345918891667328,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.83,2,unclear,0.1,0.14,2.35,0.0210,-15.98
+SN 2018ktp,3622479806628869120,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.31,3,collapsed star,76.0,0.0192,,,
+SN 2018kwt,35726195099388416,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia,18.91,3,unclear,1.2,0.065,,,
+SN 2018kxz,1576092507591734784,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.8,3,type Ia,165.4,0.0566,,,
+SN 2018kyf,1222267879068998400,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.76,2,unclear,2.1,0.035,6.68,0.0337,-17.09
+SN 2018kyi,883149596521509504,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.69,3,unclear,13.7,0.0265,,,
+SN 2018lab,2937977777613201280,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.35,3,collapsed star,59.1,0.0118,,,
+SN 2018lbh,6327653206983150080,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.81,,unclear,,,3.64,0.0426,-17.56
+SN 2018lbi,1233934625163179264,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.63,2,unclear,8.6,0.085,,,
+SN 2018ld,2927648106394174336,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,17.46,5,collapsed star,100.6,0.0052,,,
+SN 2018ldi,2376396750519983744,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.84,2,type Ia,43.8,0.0597,,,
+SN 2018les,3264775826202864384,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.83,3,unclear,13.2,0.03,8.73,0.0477,-17.80
+SN 2018lev,1392100094360963840,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.87,3,unclear,9.5,0.035,9.45,0.0290,-16.65
+SN 2018lfd,1942676109569886592,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; BTS: SLSN-I; OSC: SLSN-I,18.84,3,unclear,9.5,0.05,,,
+SN 2018liq,3289720790101903104,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; BTS: SN Ic; OSC: Ic,17.88,3,collapsed star,31.4,0.035,,,
+SN 2018loy,805960650437522304,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.33,,unclear,,,,,
+SN 2018nw,6088343745291672448,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.54,3,collapsed star,77.3,0.0317,13.69,0.0350,-17.39
+SN 2018oe,125411262635034624,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.91,2,unclear,2.4,0.06,,,
+SN 2018og,6128253509119454848,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.9,3,unclear,49.2,0.04,,,
+SN 2018pc,1017973533385045632,type Ia,TNS: SN Ia; OSC: Ia,17.46,3,type Ia,100.0,0.008,2.7,0.0091,-15.51
+SN 2018rw,2886745105598096512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.17,2,unclear,6.5,0.045,,,
+SN 2018rz,3649424610377761280,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II P,18.4,3,unclear,41.9,0.02,,,
+SN 2018vx,1235004656122109568,type Ia,TNS: SN Ia-91T-like; OSC: Ia-91T,17.89,,unclear,,,,,
+SN 2018wh,6343283177090780032,collapsed star,TNS: SN Ib/c; Gaia alerts: SN Ib/c; OSC: Ib/c,17.99,2,unclear,8.9,0.055,0.8,0.0502,-18.75
+SN 2018yh,6172856607042371456,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.53,2,type Ia,124.3,0.0232,5.75,0.0234,-17.52
+SN 2018zc,1641580863251100672,type Ia,TNS: SN Ia; OSC: Ia,18.63,,unclear,,,,,
+SN 2018zd,1140869968111105792,collapsed star,TNS: SN II; Gaia alerts: SN IIn; OSC: IIn,14.07,11,unclear,698.7,0.0025,,,
+SN 2018zs,1398875078853042560,type Ia,TNS: SN Ia; OSC: Ia,17.98,2,type Ia,25.5,0.0439,11.07,0.0430,-18.42
+SN 2019A,3541556850337095680,type Ia,TNS: SN Ia; OSC: Ia,18.7,2,type Ia,22.6,0.0758,10.9,0.0723,-18.87
+SN 2019aah,1156679227330355584,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.32,3,collapsed star,113.9,0.0326,,,
+SN 2019aai,4563681173258630912,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.19,2,unclear,36.9,0.01,,,
+SN 2019aax,3476133537661856128,collapsed star,TNS: SN II; OSC: II,17.42,2,collapsed star,43.9,0.0196,,,
+SN 2019abl,1370068904998552704,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.81,3,type Ia,44.9,0.0579,,,
+SN 2019abu,3262739049631692928,collapsed star,TNS: SN II; OSC: II,18.92,3,unclear,7.6,0.035,12.35,0.0365,-17.11
+SN 2019agh,1333042713493549568,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: Ia,18.65,,unclear,,,,,
+SN 2019agm,4563312836863117312,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.43,3,type Ia,53.9,0.0351,,,
+SN 2019aja,1200872722821720576,type Ia,TNS: SN Ia; OSC: Ia,18.68,2,unclear,12.5,0.055,,,
+SN 2019akl,3913003179920005888,type Ia,TNS: SN Ia; OSC: Ia,18.92,,unclear,,,,,
+SN 2019all,5261694276043715328,collapsed star,TNS: SN Ib/c; OSC: Ib/c,18.56,,unclear,,,5.98,0.0375,-17.53
+SN 2019amr,6096313005569814016,type Ia,TNS: SN Ia; OSC: Ia,16.91,3,type Ia,256.7,0.0367,11.07,0.0359,-19.08
+SN 2019aor,5612733291873525376,collapsed star,TNS: SN II; Gaia alerts: SN II,17.96,4,unclear,7.7,0.035,3.05,0.0244,-17.17
+SN 2019aos,6182645181106967168,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,16.96,2,unclear,7.3,0.05,,,
+SN 2019aqn,4417898232200440192,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.61,2,unclear,1.2,0.05,,,
+SN 2019asz,6311856970104965376,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.89,2,unclear,20.8,0.005,12.03,0.0246,-17.27
+SN 2019avx,1675941013935384064,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.64,2,type Ia,77.2,0.0452,,,
+SN 2019awc,1271896088736686464,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.99,2,unclear,25.2,0.075,,,
+SN 2019awq,3175224074456081408,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.42,2,unclear,2.9,0.06,7.55,0.0367,-18.62
+SN 2019aya,3199041489178411136,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia-91T,17.49,3,unclear,32.7,0.035,,,
+SN 2019ayb,4602718508970893184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.07,5,type Ia,217.9,0.0289,,,
+SN 2019bah,3254134924470940416,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.91,2,unclear,25.3,0.06,,,
+SN 2019bao,3862170901941997440,collapsed star,TNS: SN IIb; Gaia alerts: SN IIb; BTS: SN IIb; OSC: IIb,18.27,2,unclear,45.3,0.02,,,
+SN 2019bar,1299095051468887808,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.21,2,type Ia,54.1,0.0612,,,
+SN 2019bas,1317914189408769920,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.3,2,type Ia,84.2,0.0759,,,
+SN 2019bcf,6714646390470665344,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.97,2,type Ia,393.0,0.022,,,
+SN 2019bco,5095629880939161856,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.7,2,type Ia,48.6,0.0323,,,
+SN 2019bfj,1242600597842504192,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.66,2,unclear,2.8,0.07,,,
+SN 2019bgg,1349680798322333184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.38,3,type Ia,26.3,0.0435,,,
+SN 2019bgs,1316421327497887488,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.62,2,unclear,14.4,0.0751,,,
+SN 2019bhq,1657276426097522176,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.22,6,unclear,40.6,0.02,,,
+SN 2019bie,1607569498269994752,collapsed star,TNS: SLSN-II; Gaia alerts: SN IIn; BTS: SLSN-II; OSC: IIn,18.76,3,unclear,8.7,0.12,,,
+SN 2019big,1685471821242907648,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.36,3,type Ia,32.2,0.0564,,,
+SN 2019bip,3554880904040042496,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.31,7,collapsed star,533.9,0.018,,,
+SN 2019bkp,1012716012378611200,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.44,5,collapsed star,69.9,0.0385,,,
+SN 2019bky,1261605999926845568,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.15,2,type Ia,41.5,0.0633,,,
+SN 2019blp,4459230489200354816,type Ia,TNS: SN Ia; OSC: Ia,18.22,2,unclear,9.3,0.0493,,,
+SN 2019bmj,1487150366321821696,collapsed star,TNS: SN II; BTS: SN II,18.72,4,unclear,14.0,0.0,,,
+SN 2019bns,1565904913885184896,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.94,2,unclear,2.5,0.1,,,
+SN 2019boj,1169356355880640000,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.72,2,unclear,16.3,0.075,,,
+SN 2019bp,3433936102457308032,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.18,3,type Ia,65.3,0.0226,,,
+SN 2019bpb,4812244159177158784,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.55,3,type Ia,42.1,0.063,,,
+SN 2019bq,2526345981652470528,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.89,2,unclear,6.5,0.05,9.01,0.0442,-17.57
+SN 2019bqz,3239432736020134272,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.23,2,type Ia,34.3,0.0549,,,
+SN 2019brq,5812880485843888896,type Ia,TNS: SN Ia; OSC: Ia,17.38,2,type Ia,81.2,0.044,9.55,0.0401,-18.86
+SN 2019bse,633977893476871424,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.46,,unclear,,,,,
+SN 2019bso,2904728511622878208,type Ia,TNS: SN Ia; OSC: Ia,18.94,3,unclear,2.7,0.07,,,
+SN 2019bsr,1653800904202184704,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.93,,unclear,,,,,
+SN 2019btp,4473741603145793920,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.06,2,type Ia,42.2,0.0557,,,
+SN 2019bum,1606499295499795712,type Ia,TNS: SN Ia; OSC: Ia,17.4,4,unclear,15.0,0.0516,,,
+SN 2019bvs,1470247677147442944,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.89,2,unclear,23.0,0.005,5.53,0.0342,-17.00
+SN 2019bxe,139062764645100288,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.5,2,unclear,9.9,0.06,4.12,0.0460,-18.05
+SN 2019cag,455458093220774272,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.42,3,unclear,26.4,0.03,,,
+SN 2019cat,3183409423128372352,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.65,2,unclear,3.9,0.075,,,
+SN 2019cbc,2161610108972656128,collapsed star,TNS: SN II; Gaia alerts: SN IIn; BTS: SN II; OSC: IIn,16.12,2,unclear,14.2,0.025,,,
+SN 2019cct,1374983309657013248,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.49,4,collapsed star,65.7,0.0415,,,
+SN 2019cdt,1091999596835661184,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; BTS: SLSN-I; OSC: SLSN-I,18.62,2,unclear,2.5,0.15,,,
+SN 2019ces,652662994079976832,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.56,3,type Ia,33.0,0.0467,3.49,0.0428,-18.83
+SN 2019cew,5669380818114450560,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.99,3,unclear,9.9,0.0712,,,
+SN 2019cex,3772173538746272256,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.37,2,type Ia,57.5,0.0547,,,
+SN 2019cjx,1195211749765413120,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.68,3,unclear,36.6,0.04,,,
+SN 2019clp,3922349475432506112,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.75,4,collapsed star,192.3,0.0108,,,
+SN 2019cmj,805860388721134592,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.12,3,type Ia,42.9,0.0472,3.52,0.0440,-18.33
+SN 2019cmz,1294732670365134080,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia Pec,19.0,2,unclear,4.1,0.09,,,
+SN 2019cri,1230994462337542272,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; BTS: SN Ic; OSC: Ic,18.56,2,collapsed star,32.6,0.0431,,,
+SN 2019crk,3876890304620349696,collapsed star,TNS: SN II; TNS: SN Ic-BL; Gaia alerts: SN II; BTS: SN II; OSC: Ic BL,18.27,3,collapsed star,49.6,0.0322,6.71,0.0317,-17.44
+SN 2019cww,1690018507981785216,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.16,3,unclear,40.5,0.0328,,,
+SN 2019cxe,3918253382302968960,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.82,2,type Ia,30.3,0.0597,3.49,0.0616,-18.38
+SN 2019czy,1374071848876885760,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.67,3,type Ia,20.7,0.0532,,,
+SN 2019dez,6453536018370922240,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.13,3,collapsed star,96.8,0.0348,,,
+SN 2019dfa,626148958369181440,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.68,2,unclear,95.6,0.04,6.92,0.0254,-18.55
+SN 2019dfl,3752567700234329728,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.57,2,unclear,16.7,0.075,,,
+SN 2019dgu,2135640881279956608,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.63,2,unclear,4.1,0.085,,,
+SN 2019dkd,6452941697977482240,type Ia,TNS: SN Ia; OSC: Ia,17.34,3,type Ia,104.0,0.0466,,,
+SN 2019dku,1290115408722305280,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.77,2,unclear,15.1,0.0765,,,
+SN 2019dkv,1406612376536505472,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.32,2,type Ia,23.2,0.0625,,,
+SN 2019dkx,1294416148455347072,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.51,2,unclear,11.9,0.065,,,
+SN 2019dli,1472765730572823168,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.66,3,unclear,41.4,0.09,7.0,0.0843,-19.26
+SN 2019dna,1789497131744838528,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.38,3,collapsed star,24.8,0.0141,,,
+SN 2019dnz,4241729703211240960,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,17.0,3,unclear,8.7,0.025,,,
+SN 2019dps,6470188568651463808,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; OSC: Ic,18.24,3,unclear,14.2,0.035,14.65,0.0441,-18.21
+SN 2019dpx,3110532143175669504,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.35,2,type Ia,23.8,0.0414,,,
+SN 2019dsq,1077079808159794432,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.6,4,unclear,11.5,0.0348,,,
+SN 2019duf,1664049795680361728,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.19,3,unclear,36.3,0.0453,,,
+SN 2019dvd,3696605788197474816,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.6,2,unclear,31.6,0.025,,,
+SN 2019dvv,3951918401120049536,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.3,3,unclear,7.2,0.15,3.81,0.0305,-17.33
+SN 2019dvw,1373228867056439936,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.34,4,unclear,0.1,0.035,13.22,0.0311,-17.33
+SN 2019dwa,1601673848202678144,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; BTS: SN Ic; OSC: Ic,18.9,3,unclear,0.1,0.08,,,
+SN 2019dwd,3987865662480550656,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.6,3,unclear,78.3,0.05,5.97,0.0512,-19.19
+SN 2019dwp,1701519674487793920,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.56,,unclear,,,,,
+SN 2019dwq,1158316503223564928,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.62,2,unclear,6.2,0.09,,,
+SN 2019dxd,3550687263613353856,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.88,5,unclear,29.3,0.005,,,
+SN 2019ecx,635681002627867264,type Ia,TNS: SN Ia-91bg-like; OSC: Ia-91bg,18.75,2,unclear,3.9,0.035,10.22,0.0292,-16.78
+SN 2019edo,4001979028093928576,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.43,6,unclear,12.5,0.0106,,,
+SN 2019edy,3578951034638043136,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.77,2,unclear,19.1,0.045,8.56,0.0359,-17.22
+SN 2019eev,3877716999926273792,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: IIb,17.58,3,unclear,7.5,0.15,,,
+SN 2019ehk,3945577826801477120,collapsed star,TNS: SN Ib; BTS: SN Ib; OSC: Ib,15.8,5,unclear,90.0,0.005,,,
+SN 2019eho,2687927496051276032,type Ia,TNS: SN Ia; OSC: Ia,17.42,3,type Ia,59.4,0.033,8.98,0.0317,-18.30
+SN 2019eic,3067123217951625088,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.4,,unclear,,,,,
+SN 2019eid,4250745732907499648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.44,2,unclear,15.4,0.0506,,,
+SN 2019eim,6386800026250591488,type Ia,TNS: SN Ia; OSC: Ia Pec,18.48,4,unclear,37.6,0.05,,,
+SN 2019ein,1497116786393200896,type Ia,TNS: SN Ia; Gaia alerts: SN Ia-pec; BTS: SN Ia; OSC: Ia Pec,14.11,9,type Ia,428.1,0.0059,,,
+SN 2019eiy,1342976835410499072,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.54,3,type Ia,50.0,0.0469,,,
+SN 2019ejf,2604901448892356224,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.92,2,unclear,14.7,0.03,6.24,0.0252,-18.29
+SN 2019ejj,5693764928019169152,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.22,9,collapsed star,107.0,0.0095,,,
+SN 2019ekj,1424328223279691520,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.4,2,unclear,0.8,0.025,,,
+SN 2019eks,4531274751676779648,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.17,2,unclear,13.8,0.05,,,
+SN 2019ell,4232597090898470912,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.32,2,type Ia,41.0,0.0522,,,
+SN 2019elm,1740031821597845888,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.31,2,unclear,19.9,0.0691,,,
+SN 2019enn,6913595632170473728,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.57,3,unclear,27.0,0.075,,,
+SN 2019enz,1451229665038694912,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; OSC: SLSN-I,18.79,3,unclear,0.6,0.005,,,
+SN 2019esa,5213175473609535616,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,14.58,8,unclear,390.9,0.0,11.52,0.0059,-17.42
+SN 2019etc,1760234179527130624,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.47,2,type Ia,111.2,0.0336,,,
+SN 2019evg,754333081951849728,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.09,2,unclear,17.6,0.0581,4.87,0.0537,-18.80
+SN 2019evh,3731444432597609600,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.46,2,unclear,25.5,0.05,2.9,0.0501,-18.28
+SN 2019evl,1470093298842576640,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.94,2,unclear,10.2,0.0247,,,
+SN 2019eww,2619289280095849216,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.13,3,unclear,34.6,0.04,5.92,0.0282,-17.33
+SN 2019exg,2671530891462929152,type Ia,TNS: SN Ia; OSC: Ia,17.85,3,type Ia,103.6,0.0179,,,
+SN 2019fbv,1516739358095748736,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.49,3,unclear,24.7,0.025,13.5,0.0280,-16.95
+SN 2019fcb,2268695360331792128,collapsed star,TNS: SN Ibn; Gaia alerts: SN Ibn; BTS: SN Ibn,18.5,3,unclear,9.1,0.035,,,
+SN 2019fcf,4550466967639792128,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.26,3,type Ia,29.8,0.0587,,,
+SN 2019fcn,5693764928019169920,collapsed star,TNS: SN II; OSC: II,14.78,5,unclear,447.1,0.0026,,,
+SN 2019fco,833376835435709184,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: IIb,18.87,2,unclear,4.9,0.15,,,
+SN 2019fcp,1085628476707331968,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.53,2,type Ia,104.4,0.0422,8.68,0.0387,-17.63
+SN 2019fdc,1399966344142478080,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.19,3,type Ia,28.7,0.0451,2.93,0.0426,-19.19
+SN 2019fdf,1301291085427148800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.2,3,unclear,13.2,0.0466,,,
+SN 2019fem,2079702986702508800,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: II P,18.57,4,unclear,7.7,0.035,,,
+SN 2019fet,1692149052279056512,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.42,2,type Ia,44.5,0.0639,,,
+SN 2019ffi,3033563992778220800,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.42,2,unclear,4.3,0.02,,,
+SN 2019fif,1353586882099997824,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.22,5,collapsed star,96.4,0.0273,,,
+SN 2019fjp,6589263204038739712,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.27,2,unclear,23.5,0.02,,,
+SN 2019fjr,6786894612333737216,type Ia,TNS: SN Ia; OSC: Ia,18.21,2,unclear,16.0,0.0745,,,
+SN 2019fjt,830358298061826432,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.16,2,unclear,1.4,0.0577,8.98,0.0536,-18.73
+SN 2019fkq,2333165602583063808,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.11,3,unclear,8.1,0.04,,,
+SN 2019fxk,4904209373307207040,type Ia,TNS: SN Ia; OSC: Ia,16.95,5,unclear,10.5,0.1,,,
+SN 2019fxs,1709158565880727680,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.09,3,type Ia,33.0,0.0642,,,
+SN 2019fxu,2052440286658133632,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.47,4,type Ia,53.2,0.0387,,,
+SN 2019fya,2819222412906272896,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.47,4,unclear,6.9,0.0333,,,
+SN 2019fyw,3691235464169061632,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.28,2,collapsed star,50.1,0.0178,6.33,0.0194,-17.35
+SN 2019fzm,6340208358461701888,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.11,2,type Ia,61.1,0.0244,3.78,0.0233,-17.93
+SN 2019gbx,3525319537495341056,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,14.97,3,type Ia,348.3,0.0133,,,
+SN 2019gcg,2115620801757530496,type Ia,TNS: SN Ia; BTS: SN Ia,17.9,,unclear,,,,,
+SN 2019gcl,4000573199398895616,collapsed star,TNS: SN Ic-BL; BTS: SN Ic-BL; OSC: Ic BL,18.12,,unclear,,,,,
+SN 2019gfb,2643366935476213888,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.68,2,type Ia,79.0,0.03,1.9,0.0274,-18.71
+SN 2019giq,2409050424798794752,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.74,2,unclear,0.4,0.07,,,
+SN 2019gqp,2240651148037692672,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.86,3,unclear,29.7,0.056,,,
+SN 2019gwb,1285782920591466752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.65,,unclear,,,,,
+SN 2019gyx,2448876488304568576,collapsed star,TNS: SN Ib; BTS: SN Ib; OSC: Ib,18.47,2,unclear,3.9,0.02,,,
+SN 2019hav,2546618742685576064,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.74,2,unclear,20.2,0.09,,,
+SN 2019hbb,2762012245932513792,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.51,3,type Ia,57.0,0.0409,,,
+SN 2019hbt,1455635511211041024,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.7,,unclear,,,,,
+SN 2019hci,3791947293298833920,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.32,4,collapsed star,85.9,0.0292,,,
+SN 2019hgu,2376351704903175552,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.2,,unclear,,,,,
+SN 2019hgv,2372791623691164032,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.49,2,type Ia,64.9,0.0284,,,
+SN 2019hgw,4590611408480601472,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.46,2,type Ia,33.7,0.0446,,,
+SN 2019hib,1526717219961099776,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.85,3,type Ia,28.2,0.0603,,,
+SN 2019hkc,2485089900196184832,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.26,,unclear,,,,,
+SN 2019hkd,2581876438455870336,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.51,2,type Ia,32.1,0.0394,,,
+SN 2019hkj,396522758139668736,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.03,3,collapsed star,77.8,0.0192,,,
+SN 2019hnu,1468830269221124096,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.97,2,type Ia,75.7,0.0608,,,
+SN 2019hro,373435487857017600,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.38,2,collapsed star,53.1,0.0161,,,
+SN 2019huh,2665705988096772224,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.33,2,type Ia,123.8,0.0402,,,
+SN 2019hvj,1169533961368287872,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.54,2,unclear,25.4,0.085,5.18,0.0852,-19.41
+SN 2019hvu,305376233491981440,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.3,2,unclear,22.2,0.04,,,
+SN 2019hvv,2475408253636945664,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.12,3,type Ia,163.8,0.0223,,,
+SN 2019hwy,1245876455299335040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.87,2,type Ia,68.0,0.0629,,,
+SN 2019hxe,297607531005828480,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia; OSC: Ia,18.28,2,type Ia,99.4,0.0596,,,
+SN 2019hzd,6226897191236465408,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.22,3,type Ia,140.2,0.0522,9.63,0.0505,-18.54
+SN 2019ibe,3623319455555427072,type Ia,TNS: SN Ia; BTS: SN Ia,18.26,,unclear,,,6.46,0.0473,-18.35
+SN 2019ibk,5142493265536414336,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.75,2,unclear,38.9,0.06,,,
+SN 2019icx,6109049439028062080,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.46,2,unclear,15.7,0.04,3.34,0.0355,-17.51
+SN 2019iep,2850189230191066752,collapsed star,TNS: SN Ibn; BTS: SN Ibn; OSC: Ibn,18.93,,unclear,,,,,
+SN 2019ihw,6829996911251720832,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.27,,unclear,,,,,
+SN 2019iin,6182764337726464,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.69,2,unclear,4.4,0.15,,,
+SN 2019iip,6228913420677725440,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.95,3,unclear,8.4,0.035,1.71,0.0290,-16.57
+SN 2019im,3506136461204390272,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.5,2,type Ia,36.5,0.0423,11.28,0.0432,-18.91
+SN 2019ir,1916527352234354816,type Ia,TNS: SN Ia; OSC: Ia,18.59,2,type Ia,35.9,0.0743,,,
+SN 2019jwq,1555321805231872768,collapsed star,TNS: SN II; BTS: SN II; OSC: II P,18.91,4,unclear,23.9,0.05,,,
+SN 2019jys,2417095070343184640,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.22,7,unclear,166.3,0.09,,,
+SN 2019jyw,2532355259374431872,collapsed star,TNS: SN II; BTS: SN II; OSC: II,16.72,3,collapsed star,68.8,0.0134,14.27,0.0116,-16.79
+SN 2019kep,2471737362270214016,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.69,2,unclear,3.6,0.15,,,
+SN 2019klr,401933111263911296,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.72,,unclear,,,,,
+SN 2019krt,4564631769781227776,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.32,4,unclear,6.7,0.05,,,
+SN 2019kvq,4407861409028658560,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.39,3,type Ia,64.6,0.0612,,,
+SN 2019kyz,1709155610943351936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.02,2,type Ia,91.5,0.0653,,,
+SN 2019lbh,1429220156670444288,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.69,3,unclear,36.2,0.065,,,
+SN 2019lbi,3702335721247158272,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.16,3,collapsed star,60.2,0.0164,,,
+SN 2019lbv,3956716463704750464,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.15,3,unclear,21.8,0.03,,,
+SN 2019leu,2036910200313175552,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.21,3,unclear,15.4,0.02,,,
+SN 2019lfb,1557693176934250624,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.87,2,unclear,21.1,0.095,,,
+SN 2019lkr,1702493292033651968,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.02,3,unclear,3.7,0.035,,,
+SN 2019lkx,218272681823986048,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.56,3,collapsed star,232.5,0.0128,,,
+SN 2019lme,1422706546708790528,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.88,2,unclear,0.6,0.075,,,
+SN 2019lre,2462578396050405632,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.16,,unclear,,,7.97,0.0181,-16.31
+SN 2019lsq,384783238129147392,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; BTS: SLSN-I; OSC: SLSN-I,18.21,3,unclear,4.7,0.075,,,
+SN 2019lsu,2542660088508546304,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.28,,unclear,,,,,
+SN 2019ltz,2361851826591644416,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.34,3,unclear,66.7,0.05,,,
+SN 2019lvf,1936218368541505792,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.36,4,unclear,35.5,0.0446,5.95,0.0481,-18.29
+SN 2019lzq,1174341747759395072,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.81,3,collapsed star,168.5,0.0312,,,
+SN 2019mbi,1648322724955986688,type Ia,TNS: SN Ia; OSC: Ia,18.75,2,unclear,26.3,0.06,,,
+SN 2019mbq,2343904876248493056,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.3,7,unclear,32.3,0.105,,,
+SN 2019mbr,3253655674838407296,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.45,3,unclear,21.0,0.04,,,
+SN 2019mbs,12318657697541760,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.54,2,unclear,8.0,0.045,,,
+SN 2019mda,3203773237468506752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.45,2,unclear,42.1,0.065,,,
+SN 2019meo,2905655365565180160,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia,17.4,2,type Ia,52.0,0.0347,6.01,0.0366,-18.64
+SN 2019mhm,6639832526939350784,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; OSC: II,16.92,,unclear,,,,,
+SN 2019mju,4472965691535078784,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.82,2,unclear,9.1,0.08,,,
+SN 2019mkr,4393617201532894336,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.98,3,unclear,33.1,0.025,1.22,0.0218,-16.90
+SN 2019mor,1374714925740417792,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.18,4,unclear,2.0,0.15,4.98,0.0186,-16.36
+SN 2019mtk,377254263538051584,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.94,2,unclear,34.1,0.075,,,
+SN 2019mue,2135765194812853120,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.43,3,type Ia,80.5,0.0369,,,
+SN 2019muj,5175190576684039424,rare kind,TNS: SN Iax[02cx-like]; OSC: Ia-02cx,18.88,,unclear,,,,,
+SN 2019mzv,288984714144489728,collapsed star,TNS: SLSN-II; Gaia alerts: SLSN,18.89,2,unclear,11.9,0.09,,,
+SN 2019nhy,4580457830916929920,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.94,3,unclear,19.4,0.055,,,
+SN 2019nim,2936603010119046656,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.68,2,unclear,4.5,0.035,,,
+SN 2019njp,3267546148828395136,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.94,2,type Ia,27.5,0.0547,,,
+SN 2019nkd,1508627023867952896,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.55,3,unclear,27.3,0.05,,,
+SN 2019noj,3239916486777468672,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.76,3,unclear,5.4,0.04,,,
+SN 2019npx,6900680184475867264,collapsed star,TNS: SLSN-II; Gaia alerts: SN IIn; BTS: SLSN-II; OSC: IIn,17.5,3,unclear,46.2,0.045,,,
+SN 2019nrn,341180386542737024,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.84,3,unclear,3.3,0.15,,,
+SN 2019ntb,4277661846286314368,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.89,3,unclear,27.2,0.055,,,
+SN 2019nuc,243199469420262016,type Ia,TNS: SN Ia; BTS: SN Ia,18.38,3,type Ia,82.8,0.0438,,,
+SN 2019nvm,1435597324111354112,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.2,4,collapsed star,100.6,0.0128,,,
+SN 2019nvv,1382062721430284672,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.61,3,type Ia,94.8,0.0285,,,
+SN 2019nwn,1907593614103346816,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.98,2,unclear,2.7,0.08,,,
+SN 2019nxk,4137279431490401920,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.45,3,unclear,10.2,0.026,,,
+SN 2019nyr,6580122585919055616,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.35,2,type Ia,134.7,0.0454,4.87,0.0443,-18.11
+SN 2019nzx,6484447344678775552,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,18.13,3,type Ia,155.7,0.0659,,,
+SN 2019oba,2087117921321314304,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.95,2,unclear,9.4,0.11,,,
+SN 2019obe,890931355707486336,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.52,3,type Ia,42.3,0.0293,,,
+SN 2019obh,3185188329864177280,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: IIb,18.91,3,unclear,6.5,0.045,14.64,0.0352,-17.04
+SN 2019oci,224953589353287552,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.33,3,unclear,30.0,0.0389,,,
+SN 2019oez,2344942231109514368,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.92,3,unclear,44.6,0.0412,1.42,0.0398,-17.30
+SN 2019ofk,1200651446106681728,collapsed star,TNS: SN IIb; BTS: SN IIb; OSC: IIb,18.74,2,unclear,6.4,0.03,,,
+SN 2019oln,3237253813210397184,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.56,2,type Ia,46.7,0.0593,,,
+SN 2019omi,3269766887439462272,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.1,2,type Ia,81.1,0.0383,4.41,0.0358,-17.89
+SN 2019on,1011050492780339328,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.98,3,type Ia,57.4,0.039,,,
+SN 2019op,5118714299361745536,type Ia,TNS: SN Ia-91bg-like; OSC: Ia-91bg,19.0,2,unclear,2.4,0.045,,,
+SN 2019osl,3409740352653697280,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.82,,unclear,,,11.83,0.0109,-16.54
+SN 2019oua,3189231612075611008,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.12,2,unclear,16.6,0.02,,,
+SN 2019ovg,1161687399715432576,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.23,2,type Ia,80.6,0.0391,10.18,0.0380,-17.89
+SN 2019ovi,1349361733791936768,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.32,3,unclear,22.2,0.0623,,,
+SN 2019ovq,3305332068508671488,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.8,2,unclear,34.0,0.015,,,
+SN 2019ovr,896959393846772608,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.24,3,collapsed star,55.7,0.015,,,
+SN 2019owu,5088936363387026176,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.13,3,type Ia,115.4,0.0392,,,
+SN 2019oxi,5113042709147557120,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.67,2,unclear,14.3,0.04,8.91,0.0567,-18.35
+SN 2019oxn,1367747354915348992,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.86,5,unclear,15.5,0.03,,,
+SN 2019oys,889893519810548608,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; BTS: SN Ib; OSC: Ib,18.22,3,collapsed star,24.3,0.011,,,
+SN 2019oyt,1087011524896780416,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.43,,unclear,,,,,
+SN 2019pcr,4709174358640921856,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,18.23,4,collapsed star,133.4,0.0225,,,
+SN 2019pe,1192317560285544192,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.56,2,type Ia,75.6,0.0341,,,
+SN 2019pgv,231189744428871936,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.68,2,unclear,2.9,0.07,,,
+SN 2019phj,997753308393003520,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,15.23,2,type Ia,433.4,0.02,,,
+SN 2019phr,482986943802041088,collapsed star,TNS: SN II; Gaia alerts: SN II,18.76,2,unclear,30.3,0.02,,,
+SN 2019phs,1007186156086504192,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.87,2,type Ia,62.3,0.0347,,,
+SN 2019pia,4668033141789892736,type Ia,TNS: SN Ia; OSC: Ia,18.93,2,unclear,4.8,0.0,,,
+SN 2019pil,3275191946527952128,type Ia,TNS: SN Ia; OSC: Ia,18.22,2,unclear,2.0,0.045,0.61,0.0323,-17.54
+SN 2019piz,6852356270478358400,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.07,3,type Ia,59.9,0.0343,,,
+SN 2019pjs,4576344798445187840,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,16.83,6,collapsed star,694.6,0.01,,,
+SN 2019pkh,326128072357750656,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.88,2,unclear,26.8,0.03,,,
+SN 2019pmd,3262193107748356480,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.71,3,type Ia,71.2,0.0241,4.85,0.0220,-18.20
+SN 2019pnk,5103486338193710336,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.88,3,unclear,7.5,0.075,,,
+SN 2019pnl,3192594983785008256,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.27,2,unclear,10.1,0.12,,,
+SN 2019ppd,865438560141642240,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.85,3,unclear,4.8,0.02,,,
+SN 2019pph,1014974477979882752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.4,3,type Ia,41.3,0.0536,5.38,0.0542,-18.52
+SN 2019ppi,1014360641255695488,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.93,5,unclear,12.6,0.05,,,
+SN 2019ppk,1016909377928082560,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.2,3,unclear,41.3,0.065,,,
+SN 2019prt,1334205481399554816,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.82,2,unclear,0.9,0.045,,,
+SN 2019pud,6835748697094591232,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; BTS: SLSN-I; OSC: SLSN-I,18.81,3,unclear,20.0,0.115,,,
+SN 2019puv,4083971568701094528,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.5,2,unclear,32.2,0.025,,,
+SN 2019pxo,239771192163911936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,15.93,2,type Ia,341.7,0.0171,5.65,0.0176,-18.49
+SN 2019pzt,1696574208624693504,collapsed star,TNS: SN II; OSC: II,18.72,2,unclear,3.9,0.055,,,
+SN 2019qba,1217591793556688128,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.8,2,unclear,16.1,0.02,7.02,0.0172,-15.56
+SN 2019qch,2111118988838608768,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.26,3,unclear,19.4,0.06,,,
+SN 2019qdj,551680238414209536,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.81,,unclear,,,,,
+SN 2019qfb,6900304151497960832,collapsed star,TNS: SLSN-II; Gaia alerts: SLSN; BTS: SLSN-II; OSC: SLSN-II,18.41,3,unclear,0.3,0.15,,,
+SN 2019qgg,1385922247762169600,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.91,3,unclear,13.9,0.0563,,,
+SN 2019qhp,214509465838673152,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.78,,unclear,,,,,
+SN 2019qid,162750265198441600,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.24,2,unclear,6.1,0.13,,,
+SN 2019qie,283673591949419648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.74,2,unclear,17.1,0.075,,,
+SN 2019qif,4374000745860442240,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.59,2,unclear,19.3,0.06,,,
+SN 2019qij,915398169483757952,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.95,3,unclear,14.2,0.075,,,
+SN 2019qin,4456632927337429248,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.58,2,unclear,4.9,0.07,,,
+SN 2019qo,3894391093761295616,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.98,2,unclear,1.2,0.07,,,
+SN 2019qr,3792243233725456000,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.41,2,unclear,47.7,0.07,2.03,0.0538,-18.49
+SN 2019qsc,1612465245591745408,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.7,2,unclear,3.8,0.005,4.11,0.0292,-16.84
+SN 2019qt,1585712066103991552,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,16.44,8,unclear,186.8,0.035,,,
+SN 2019qwd,5505485656376561920,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.47,2,type Ia,25.0,0.033,,,
+SN 2019qwo,5078800652883072000,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; BTS: SN Ib; OSC: Ib,18.97,2,unclear,6.9,0.06,,,
+SN 2019rf,492550152342619392,collapsed star,TNS: SN; Gaia alerts: CCSN; OSC: CC,17.82,3,unclear,44.2,0.015,,,
+SN 2019rfi,2913773300436388608,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.64,4,unclear,0.1,0.15,,,
+SN 2019rjm,3299343028671787008,type Ia,TNS: SN Ia; OSC: Ia,17.2,,unclear,,,,,
+SN 2019rm,4650587671838973312,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.97,6,unclear,28.9,0.035,,,
+SN 2019rmq,1377501844119271040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.66,3,unclear,21.7,0.025,2.41,0.0291,-17.87
+SN 2019rms,684557799177001472,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.78,3,unclear,9.4,0.04,,,
+SN 2019roa,3148726256545778176,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II,18.43,3,unclear,29.6,0.035,,,
+SN 2019rom,2442246055231438336,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.73,3,unclear,88.1,0.025,,,
+SN 2019rpp,3989928105775426688,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.95,2,type Ia,29.5,0.0291,,,
+SN 2019rpr,1838836479093167104,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.63,3,type Ia,256.4,0.0281,,,
+SN 2019rri,4581668324498956672,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.73,3,unclear,26.2,0.045,,,
+SN 2019rrr,806017859401714688,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.29,3,collapsed star,32.5,0.0323,,,
+SN 2019ruh,1777269428570147584,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.5,3,unclear,2.8,0.05,,,
+SN 2019rwq,4696496852132687616,collapsed star,TNS: SN Ic; OSC: Ic,18.43,3,unclear,19.0,0.0288,,,
+SN 2019rx,3207345756905938944,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.67,2,type Ia,61.9,0.04,,,
+SN 2019sew,3094741369491413504,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.87,2,type Ia,28.5,0.0685,,,
+SN 2019sgp,1299072339681117952,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.92,2,collapsed star,33.4,0.0357,4.9,0.0388,-17.24
+SN 2019shq,5641110690547793664,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.26,4,type Ia,169.5,0.0159,,,
+SN 2019shw,3825774696240338944,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.38,3,unclear,4.0,0.02,,,
+SN 2019sik,1776731664305004032,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.71,2,type Ia,25.1,0.0782,,,
+SN 2019sks,646293385780432256,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.6,3,unclear,7.7,0.09,,,
+SN 2019sla,3090617857290189440,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.83,3,unclear,20.1,0.02,,,
+SN 2019slq,2612702827488823296,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.86,3,type Ia,121.1,0.0385,,,
+SN 2019slu,1308082081556097152,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.7,3,type Ia,169.2,0.0329,,,
+SN 2019smj,3137575147057724672,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,17.42,3,unclear,6.9,0.055,,,
+SN 2019smv,782033044031436928,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.54,3,unclear,0.4,0.01,2.9,0.0246,-16.61
+SN 2019smw,785106763147941248,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.56,3,unclear,1.4,0.035,,,
+SN 2019snv,1410512275561061504,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.18,3,type Ia,152.7,0.0363,,,
+SN 2019so,6152202865230620800,type Ia,TNS: SN Ia-91bg-like; Gaia alerts: SN Ia; OSC: Ia-91bg,17.88,2,unclear,13.7,0.0174,,,
+SN 2019sok,2338712673104656640,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.63,3,unclear,50.3,0.095,,,
+SN 2019sox,2691712393031496448,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,16.86,2,collapsed star,70.0,0.0107,13.68,0.0111,-16.54
+SN 2019spi,2693348913009274112,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.83,,unclear,,,,,
+SN 2019spk,3773434472425058560,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.96,3,unclear,72.6,0.015,,,
+SN 2019spu,6799477079807505280,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.73,2,unclear,18.6,0.0707,,,
+SN 2019ssg,2621725316826024704,collapsed star,TNS: SN IIn; OSC: IIn,18.87,3,unclear,2.2,0.0,,,
+SN 2019ssl,1913040800863186816,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.97,,unclear,,,,,
+SN 2019sss,4723453681791288064,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.63,2,type Ia,49.4,0.0477,,,
+SN 2019swh,5605810766664454912,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.35,4,type Ia,97.3,0.0129,,,
+SN 2019sxl,838496951849213568,collapsed star,TNS: SN II; BTS: SN II,18.52,3,unclear,42.8,0.03,10.16,0.0329,-17.28
+SN 2019sxv,1879807409077307520,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.61,4,unclear,7.3,0.125,,,
+SN 2019sye,2102202671095440256,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.53,3,type Ia,30.6,0.0553,,,
+SN 2019syx,2361762697430342784,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.76,2,unclear,17.3,0.02,,,
+SN 2019szc,4031063618909395200,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.24,2,type Ia,56.0,0.0651,,,
+SN 2019szf,3863844255560321280,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.61,3,unclear,5.1,0.075,5.36,0.0705,-18.90
+SN 2019szh,3819203087040013952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.42,2,unclear,2.2,0.03,,,
+SN 2019szt,4890074326701130496,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.78,3,unclear,33.1,0.065,,,
+SN 2019szu,2365693863816579200,rare kind,TNS: SLSN-I; BTS: SLSN-I; OSC: SLSN-I,18.78,3,unclear,11.1,0.15,,,
+SN 2019szv,5580706751525189632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.6,3,type Ia,129.1,0.0302,,,
+SN 2019taw,5733606419031547648,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.23,3,unclear,7.5,0.025,,,
+SN 2019tba,2980966208353127936,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.77,2,collapsed star,24.3,0.0238,5.24,0.0199,-15.91
+SN 2019tdf,4597705594941385344,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.67,3,type Ia,241.8,0.0137,,,
+SN 2019tek,2137614057974831232,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,18.32,2,unclear,15.8,0.0506,,,
+SN 2019teo,2616567129823070464,type Ia,TNS: SN Ia; OSC: Ia,17.32,3,type Ia,101.6,0.0381,,,
+SN 2019tfk,1721491719091280384,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.93,3,type Ia,130.0,0.0198,,,
+SN 2019tgg,614884049426056320,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.63,3,unclear,3.9,0.105,,,
+SN 2019tgm,1962386504767201408,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.37,3,type Ia,313.3,0.0133,,,
+SN 2019thi,3531363449835212160,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.37,,unclear,,,,,
+SN 2019thx,3788778328989500544,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.72,2,type Ia,197.4,0.0258,,,
+SN 2019tja,6395865602702498176,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,14.81,3,unclear,71.5,0.0014,,,
+SN 2019tjb,3869136308103964928,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.97,2,type Ia,26.7,0.0639,,,
+SN 2019tjc,623152136348593664,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.6,2,unclear,19.1,0.0675,,,
+SN 2019tjm,5030299511354577792,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,16.87,3,type Ia,134.7,0.0352,4.27,0.0367,-19.17
+SN 2019tjn,3982574159691851008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.76,3,unclear,19.1,0.0,,,
+SN 2019tjt,2863167178249879296,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.8,,unclear,,,,,
+SN 2019tjz,1416789456163205760,type Ia,TNS: SN Ia; OSC: Ia,18.32,2,unclear,31.8,0.0602,,,
+SN 2019tkb,6845415981282251520,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,15.57,,unclear,,,,,
+SN 2019tmp,1709379636437565952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.37,3,unclear,1.6,0.08,,,
+SN 2019tmq,4243405152760039680,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.05,,unclear,,,,,
+SN 2019tpp,3844671143594202112,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.49,,unclear,,,9.3,0.0697,-19.00
+SN 2019tqa,1327680876321361792,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.28,3,unclear,20.8,0.03,12.1,0.0376,-17.82
+SN 2019tqd,6888134413205263616,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.57,,unclear,,,8.21,0.0472,-18.03
+SN 2019tqr,3999097723513824128,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.19,,unclear,,,9.96,0.0489,-18.49
+SN 2019tqv,3780673038506182528,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.06,3,type Ia,40.4,0.0444,2.09,0.0490,-18.63
+SN 2019tsf,3758839829956622208,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; BTS: SN Ib; OSC: Ib,17.42,4,collapsed star,174.7,0.0319,,,
+SN 2019tua,1795551283285039872,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,15.88,3,unclear,32.0,0.0,,,
+SN 2019tue,3824835747670759680,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.6,,unclear,,,,,
+SN 2019tvv,4000628621656565376,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.5,3,type Ia,102.2,0.0234,,,
+SN 2019twk,353965095434288000,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.71,2,unclear,20.5,0.01,,,
+SN 2019tx,1306962916159193728,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,18.9,3,unclear,15.0,0.035,8.13,0.0343,-16.99
+SN 2019tym,1906767709071315456,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.15,2,unclear,5.1,0.015,,,
+SN 2019tza,1567041190432477184,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.18,3,unclear,57.4,0.03,,,
+SN 2019tzv,6834675779904467712,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.06,2,type Ia,36.4,0.0604,,,
+SN 2019uao,2366394424522265728,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.95,2,unclear,26.2,0.08,,,
+SN 2019uat,3922745265258416128,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,15.09,3,type Ia,51.4,0.0128,2.83,0.0137,-18.78
+SN 2019udk,2550624366625011968,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.66,,unclear,,,7.4,0.0179,-16.79
+SN 2019udy,1522657960469131008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.73,2,unclear,14.4,0.0794,,,
+SN 2019udz,1515765809268154112,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.84,3,unclear,7.8,0.03,,,
+SN 2019ueg,3151306432376867456,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.14,2,type Ia,88.3,0.063,,,
+SN 2019uff,2416971409644304128,collapsed star,TNS: SN Ib; Gaia alerts: SN Ib; BTS: SN Ib; OSC: Ib,18.21,3,unclear,15.8,0.0266,8.35,0.0266,-17.12
+SN 2019ugi,3757219699572094080,collapsed star,TNS: SLSN-II; BTS: SLSN-II; OSC: SLSN-II,18.43,4,unclear,34.4,0.05,,,
+SN 2019ugo,3925466384739365632,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.88,3,unclear,6.8,0.0559,,,
+SN 2019ugu,2115998037325431936,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.08,3,type Ia,25.2,0.0539,,,
+SN 2019uhl,905304858900006272,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.94,2,type Ia,35.6,0.0775,,,
+SN 2019uhm,5449116443998537856,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,16.86,2,collapsed star,94.3,0.0112,,,
+SN 2019uhz,2466091679298149376,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.75,2,unclear,18.1,0.0506,4.49,0.0511,-18.03
+SN 2019uit,3954804894020864768,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; OSC: IIn,18.64,3,unclear,48.2,0.07,,,
+SN 2019ujb,720211834529667840,rare kind,TNS: SLSN-I; Gaia alerts: SLSN; BTS: SLSN-I,18.71,2,unclear,2.0,0.02,,,
+SN 2019ujn,661331578114409344,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.45,2,unclear,16.5,0.0528,6.68,0.0552,-18.51
+SN 2019ujy,6868466143052401152,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.67,,unclear,,,0.62,0.0394,-18.53
+SN 2019ult,2771987908773733632,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.66,,unclear,,,,,
+SN 2019umb,6839205321133678464,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.64,,unclear,,,,,
+SN 2019umc,6883835528897752064,type Ia,TNS: SN Ia-91T-like; BTS: SN Ia-91T; OSC: Ia-91T,17.15,2,type Ia,122.1,0.0344,,,
+SN 2019umr,6618882913416417280,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.59,2,type Ia,173.5,0.0265,6.16,0.0234,-18.46
+SN 2019unb,3846222279622529152,rare kind,TNS: SLSN-I; BTS: SLSN-I; OSC: II,17.59,3,unclear,17.7,0.05,,,
+SN 2019uoo,5734561688476643584,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.03,,unclear,,,8.15,0.0142,-16.92
+SN 2019upq,1280538868602105344,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.36,2,collapsed star,282.5,0.0152,,,
+SN 2019upv,1464068456156898176,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.78,2,unclear,53.5,0.009,,,
+SN 2019upw,2799871454934392704,type Ia,TNS: SN Ia; OSC: Ia,16.65,2,unclear,26.0,0.035,14.99,0.0182,-17.84
+SN 2019uqp,1069398894806941952,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.68,2,unclear,7.1,0.045,,,
+SN 2019ur,3625748311100749056,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; BTS: SN Ia-91T; OSC: Ia-91T,17.92,2,unclear,9.6,0.0512,,,
+SN 2019ust,312834049064332288,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.49,2,unclear,34.8,0.03,,,
+SN 2019uwd,1463200116850499968,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: II P,18.31,3,collapsed star,38.1,0.0218,6.98,0.0189,-16.26
+SN 2019uxp,2528695431842557824,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.84,2,unclear,11.8,0.055,,,
+SN 2019va,1549979827988021504,collapsed star,TNS: SN IIP; Gaia alerts: SN IIP; BTS: SN IIP; OSC: II P,16.38,8,unclear,88.2,0.0124,,,
+SN 2019vas,4567200194587679232,collapsed star,TNS: SN IIn; Gaia alerts: SN IIn; BTS: SN IIn; OSC: IIn,18.27,4,unclear,0.6,0.15,,,
+SN 2019vbe,2108205042507138816,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,16.97,,unclear,,,,,
+SN 2019vdl,818077234214129408,collapsed star,TNS: SN II; BTS: SN II; OSC: II,18.67,2,unclear,18.3,0.025,7.64,0.0255,-16.56
+SN 2019vkz,719412936253091712,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.66,2,type Ia,91.0,0.0267,,,
+SN 2019vmr,1918645011631466752,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.42,2,type Ia,51.2,0.0692,,,
+SN 2019vnj,3563047114337967104,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,16.8,2,type Ia,75.6,0.0227,,,
+SN 2019voo,3577152886449436032,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.53,2,unclear,80.6,0.0147,5.04,0.0132,-16.25
+SN 2019vpk,3175141061327542784,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.26,2,unclear,3.3,0.075,,,
+SN 2019vpo,1110109103101835392,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.74,2,type Ia,57.4,0.0796,,,
+SN 2019vqb,2801403143351123328,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.99,,unclear,,,,,
+SN 2019vqc,4810344477962064896,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.74,2,unclear,15.8,0.04,1.63,0.0492,-18.96
+SN 2019vqf,5567329130988323328,type Ia,TNS: SN Ia; OSC: Ia,18.19,2,unclear,2.5,0.075,,,
+SN 2019vqm,3719556993915108864,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.72,2,unclear,9.8,0.02,,,
+SN 2019vrp,2582819785072517120,type Ia,TNS: SN Ia; OSC: Ia,17.74,2,type Ia,53.0,0.0412,,,
+SN 2019vrq,5153232092525970688,type Ia,TNS: SN Ia-91T-like; OSC: Ia-91T,15.11,,unclear,,,,,
+SN 2019vsa,3486407752269516160,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,15.08,,unclear,,,,,
+SN 2019vsr,352762264073078144,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.15,2,unclear,19.8,0.025,,,
+SN 2019vus,1120024464598620032,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.94,2,unclear,63.2,0.04,,,
+SN 2019vut,3172913244612220800,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.91,2,unclear,27.1,0.055,,,
+SN 2019vxm,2238116636297784192,collapsed star,TNS: SN II; OSC: IIn,14.69,2,unclear,36.6,0.02,,,
+SN 2019vzf,405957323821099648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia; OSC: Ia,18.25,2,type Ia,20.6,0.0572,,,
+SN 2019waa,377524228002834432,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.54,2,unclear,21.8,0.085,,,
+SN 2019wbt,5514015392710023168,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.21,2,unclear,13.0,0.02,8.9,0.0204,-16.53
+SN 2019wdr,1015291996322510336,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.02,2,unclear,18.1,0.055,,,
+SN 2019wkk,5103374737763417472,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.22,,unclear,,,8.19,0.0282,-19.24
+SN 2019wkl,2970372035861058944,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.76,2,unclear,35.4,0.043,5.41,0.0414,-17.55
+SN 2019wl,787738616029978752,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.47,2,type Ia,99.8,0.0544,,,
+SN 2019wla,556830419597317248,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.84,2,type Ia,70.0,0.056,,,
+SN 2019wli,3665426215412745216,type Ia,TNS: SN Ia-91T-like; BTS: SN Ia-91T; OSC: Ia-91T,17.32,,unclear,,,,,
+SN 2019wlx,3667967530381683840,collapsed star,TNS: SN II; OSC: II,18.13,,unclear,,,3.35,0.0258,-17.13
+SN 2019wmj,73626979384327936,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.25,,unclear,,,,,
+SN 2019wmx,139660692812843648,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.07,2,type Ia,456.3,0.0417,,,
+SN 2019wps,2869841763586666880,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.97,2,type Ia,59.3,0.0293,,,
+SN 2019wpy,2577738117207355264,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.4,2,unclear,2.2,0.05,,,
+SN 2019wqc,3614542122950000128,collapsed star,TNS: SN IIn; BTS: SN IIn; OSC: IIn,18.08,,unclear,,,,,
+SN 2019wqd,1171315479442950784,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,17.78,,unclear,,,,,
+SN 2019wqz,3480818281830987008,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.46,2,type Ia,320.4,0.0343,,,
+SN 2019wup,379165764504002688,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.45,2,unclear,8.1,0.0,,,
+SN 2019wvv,3193661956740181120,collapsed star,TNS: SN IIP; BTS: SN IIP; OSC: Ia,18.18,2,unclear,30.1,0.035,,,
+SN 2019wwk,2786960783242179328,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.58,2,type Ia,45.5,0.0589,,,
+SN 2019wzd,3717171156761678976,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.55,2,type Ia,28.6,0.0758,,,
+SN 2019wzh,3562647682380409472,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.7,2,unclear,7.5,0.025,12.86,0.0185,-15.83
+SN 2019wzj,133540948534467200,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; BTS: SN Ic; OSC: Ia,17.91,2,collapsed star,76.5,0.0184,,,
+SN 2019wzx,2515911238347300224,collapsed star,TNS: SN II; BTS: SN II; OSC: II,17.47,2,unclear,23.8,0.03,,,
+SN 2019xaq,1725757033932361600,rare kind,TNS: SLSN-I; Gaia alerts: SLSN,18.61,2,unclear,3.8,0.0,,,
+SN 2019xfi,6128068825527271808,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,16.38,2,type Ia,121.7,0.0201,10.48,0.0180,-18.08
+SN 2019xfs,2043234831711187840,collapsed star,TNS: SLSN-II; BTS: SLSN-II; OSC: SLSN-II,17.85,5,unclear,45.7,0.15,,,
+SN 2019xfx,5175035442463235840,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.0,2,unclear,34.3,0.055,,,
+SN 2019xgu,6193002271402808960,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.51,2,type Ia,181.9,0.0358,,,
+SN 2019xtm,6287679946359858560,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,18.9,2,unclear,17.1,0.0453,14.87,0.0425,-17.47
+SN 2019xua,2975041867903442304,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.62,2,unclear,7.6,0.025,7.07,0.0315,-17.08
+SN 2019xud,83230251380057600,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia,17.21,2,type Ia,110.3,0.0244,,,
+SN 2019xvx,3645945858666474752,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.36,2,type Ia,27.1,0.0546,,,
+SN 2019yvw,1194038983175516800,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.92,2,type Ia,64.2,0.0561,,,
+SN 2019ywf,136411635952004864,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,17.66,2,type Ia,47.1,0.0399,,,
+SN 2019yyf,2498380040838354176,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II Pec,18.42,2,unclear,8.2,0.055,,,
+SN 2019yz,4422820883197487360,collapsed star,TNS: SN Ic; Gaia alerts: SN Ic; BTS: SN Ic; OSC: Ic,15.92,8,unclear,5.4,0.005,,,
+SN 2019zg,1531086988410016256,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.13,4,type Ia,96.9,0.0516,13.3,0.0501,-18.61
+SN 2019zhl,3605809664163418112,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.93,2,type Ia,56.8,0.0572,,,
+SN 2020ad,6173813834993040128,collapsed star,TNS: SN II; Gaia alerts: SN II; OSC: II,17.04,2,collapsed star,184.7,0.0123,,,
+SN 2020af,4427738002275447040,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; OSC: Ia-91T,16.25,2,unclear,37.3,0.015,,,
+SN 2020ap,3271832182593341952,type Ia,TNS: SN Ia; Gaia alerts: SN Ia; BTS: SN Ia; OSC: Ia,18.24,2,unclear,2.6,0.045,,,
+SN 2020cw,2979213518098672384,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,18.39,2,unclear,5.1,0.025,,,
+SN 2020eh,1167594560295513344,type Ia,TNS: SN Ia; BTS: SN Ia; OSC: Ia,18.07,,unclear,,,2.76,0.0456,-18.46
+SN 2020gc,4433676189700842368,collapsed star,TNS: SN II; Gaia alerts: SN II; BTS: SN II; OSC: II,17.81,2,unclear,2.4,0.0,,,
+SN 2020pc,3203212349099900032,type Ia,TNS: SN Ia-91T-like; Gaia alerts: SN Ia; OSC: Ia-91T,18.89,2,unclear,14.1,0.095,,,
