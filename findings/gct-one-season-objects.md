@@ -3,7 +3,7 @@ id: gct-one-season-objects
 name: "GCS objects"
 batch_count: 76
 short_description: "76 distant Solar System objects, each seen in one season only"
-claim: "76 candidate distant objects found in public archival images (49 in Subaru HSC, 24 in CFHT MegaCam, 3 in DECam), each seen on 5 to 11 nights of a single season. Distance and tilt are known; the full orbits are not. I could not identify them with any object I could check."
+claim: "76 candidate distant objects found in public archival images (50 in Subaru HSC, 23 in CFHT MegaCam, 3 in DECam), each seen on 5 to 11 nights of a single season. Distance and tilt are known; the full orbits are not. I could not identify them with any object I could check."
 claim_type: candidate-detection
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -22,10 +22,10 @@ images:
 summary_rows:
   - label: objects
     value: "76, from 2009 to 2024"
-    dim: "Subaru HSC 49 · CFHT MegaCam 24 · DECam 3"
+    dim: "Subaru HSC 50 · CFHT MegaCam 23 · DECam 3"
   - label: nights
     value: "5 to 11 each, in one season"
-    dim: "arcs of 7 to 113 days"
+    dim: "arcs of 7 to 93 days"
   - label: distance
     value: "16 to 56 au from the Sun"
     dim: "73 beyond 30 au"
@@ -51,8 +51,8 @@ known_check:
   date: "2026-12-31"
   sources:
     - "MPC list of distant objects: joint fits with the known orbits that pass nearby, no match"
-    - "Positions published in Skydex findings, and the catalogues of F. M. Giorgi and Z. Huang: no match for the 44 objects from GCS0414 on"
-    - "The same comparison for the 32 older ones: still running, this page will be updated with the result"
+    - "Positions published in Skydex findings and the catalogue of F. M. Giorgi: no match for the 44 objects from GCS0414 on"
+    - "The same comparison for the 32 older ones, and the one with the catalogue of Z. Huang for all: still running, this page will be updated"
   result: "Not identified with any object I could check."
 reported_to: "MPC: not submitted yet."
 ---
@@ -88,5 +88,9 @@ The search and the checks were run with AI agents under my direction.
 
 Based in part on data collected at Subaru Telescope and obtained from the SMOKA, which is operated by the Astronomy Data Center, National Astronomical Observatory of Japan.
 
+## Corrections
+- 2026-12-31: GCS0238 removed. It is SLLTNP9 in the [survey of Simonluca Landi](https://skydex.org/decam-archive-32-tnos-landi), where it has positions in 2014, 2015 and 2016, and it was first published by Huang et al. as C001. The first version of this page listed it as not identified.
+
 ## Updates
+- 2026-12-31: GCS0061 added, after its comparison with 11 poorly observed MPC objects gave no match.
 - 2026-12-31: first version, 76 objects.
