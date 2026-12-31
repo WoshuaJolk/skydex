@@ -64,7 +64,7 @@ With the direction of motion turned by 90 degrees nothing is left: 0.1 seconds a
 - **Why the first test missed.** The star lists used then stand still in the year 2015, so asteroids seem to swing with the seasons. Without the swing five of the six half years would still have missed, because of the last second (below). One of the five misses came from a few long exposures that spoiled the expected value.
 - **The jump became the main question after the numbers of the first test had been read.** The new asteroids hadn't been looked at then.
 - **The mark for the level was 1.0 at first, without counting the error.** It was widened to 2.0 with the error counted, after practice with the old asteroids and before the look at the new ones. By the old mark the level before the change (16.31) would have missed, and the one after it (0.92) would just have passed.
-- **An earlier version asked every single year to lie within 1.0 second of 15 or of 0.** Test B took its place, also before the look. The years 2019 (16.37) and 2020 (16.32) would have missed it.
+- **An earlier version asked every single year to lie within 1.0 second of 15 or of 0.** Test B took its place, also before the look. The years 2019 (16.37) and 2020 (16.32) would have missed it, and 2021 by two thousandths of a second (1.002).
 - **In the last two programs Mt. Lemmon (G96) jumps by 0.6 ± 0.2 and 0.4 ± 0.2 seconds.** All other telescopes stay below 0.3.
 - The counts of the second set of asteroids in the list, the pauses, the single nights and the last two programs came after the result was known.
 
