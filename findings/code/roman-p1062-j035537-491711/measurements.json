@@ -1,0 +1,112 @@
+{
+  "designation": "Roman J035537.54-491711.5",
+  "ra_deg": 58.906409,
+  "dec_deg": -49.286541,
+  "program": "1062",
+  "skycell": "057m50x35y54",
+  "epoch_pre_mjd": 61312.2,
+  "epoch_det_mjd": 61324.8,
+  "baseline_days": 12.6,
+  "l4_sep29_nondet": 24,
+  "l4_oct11_det": 7,
+  "l4_dither_px": 100.2,
+  "planck_fit": {
+    "T_obs_K": 6270.0,
+    "T_err_K": 390.0,
+    "T_lo_K": 5900.0,
+    "T_hi_K": 6680.0,
+    "chi2": 33.95,
+    "dof": 4,
+    "bb_mags": {
+      "F062": 27.411,
+      "F087": 27.306,
+      "F106": 27.384,
+      "F129": 27.539,
+      "F158": 27.751,
+      "F184": 27.95
+    },
+    "control_galaxy_2p3_NNE": {
+      "F062": {
+        "ratio": 1.2647,
+        "dm": -0.255
+      },
+      "F087": {
+        "ratio": 0.9641,
+        "dm": 0.0397
+      },
+      "F106": {
+        "ratio": 0.9706,
+        "dm": 0.0324
+      },
+      "F129": {
+        "ratio": 0.9677,
+        "dm": 0.0357
+      },
+      "F158": {
+        "ratio": 0.9341,
+        "dm": 0.074
+      },
+      "F184": {
+        "ratio": 1.0312,
+        "dm": -0.0333
+      }
+    }
+  },
+  "dr10_audit": {
+    "g": {
+      "flux_nmgy": 0.00372,
+      "sigma_nmgy": 0.01005,
+      "snr": 0.33,
+      "lim3_ab": 26.3,
+      "lim5_ab": 25.75,
+      "n_null": 300
+    },
+    "r": {
+      "flux_nmgy": 0.0016,
+      "sigma_nmgy": 0.01453,
+      "snr": 0.14,
+      "lim3_ab": 25.9,
+      "lim5_ab": 25.35,
+      "n_null": 300
+    },
+    "i": {
+      "flux_nmgy": 0.00041,
+      "sigma_nmgy": 0.02115,
+      "snr": -0.01,
+      "lim3_ab": 25.49,
+      "lim5_ab": 24.94,
+      "n_null": 300
+    },
+    "z": {
+      "flux_nmgy": 0.03705,
+      "sigma_nmgy": 0.04035,
+      "snr": 0.82,
+      "lim3_ab": 24.79,
+      "lim5_ab": 24.24,
+      "n_null": 300
+    }
+  },
+  "zp_field_stars": {
+    "F087": {
+      "n_stars": 33,
+      "med_dm": 0.0233,
+      "mad_dm": 0.0304
+    },
+    "F106": {
+      "n_stars": 36,
+      "med_dm": 0.0071,
+      "mad_dm": 0.022
+    },
+    "F129": {
+      "n_stars": 37,
+      "med_dm": 0.0161,
+      "mad_dm": 0.031
+    },
+    "F158": {
+      "n_stars": 50,
+      "med_dm": -0.0056,
+      "mad_dm": 0.0408
+    }
+  },
+  "quadrature_diff_snr": 26.91
+}
