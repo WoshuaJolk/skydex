@@ -117,10 +117,13 @@ Both images show both streaks. In the spectra, nitrogen light on the streaks is 
 ## Discussion
 The gas is probably rich in nitrogen, like gas thrown off by old stars. A hot white dwarf 8' south of the southern streak could be the source: traced back 50,000 to 80,000 years, it passed near the center of the glow. But a random path would come just as close about one time in ten, so this is unproven. The gas could also be unrelated, or stirred up by 13 Lyn. Measuring how far away it is, from the absorption lines it leaves in the spectra of stars behind it, would help decide.
 
-## Data, code, and AI disclosure
-https://doi.org/10.5281/zenodo.25782568
+## Paper, data, code, and AI disclosure
+Paper (preprint): https://doi.org/10.5281/zenodo.25827435
+
+Data and code: https://doi.org/10.5281/zenodo.25782568
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
 
 ## Corrections
 - 2026-12-31: Rewrote the text in plainer, shorter English. No measured value changed; the full details are in the Zenodo record.
+- 2026-12-31: Added a link to the paper.
