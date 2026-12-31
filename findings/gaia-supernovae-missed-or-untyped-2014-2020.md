@@ -2,7 +2,7 @@
 id: gaia-supernovae-missed-or-untyped-2014-2020
 name: "How many supernovae the public lists missed, 2014 to 2020"
 short_description: "Of 100 supernovae that Gaia recognized, 20 stood in no list by the end of 2020. Most gaps are from 2014 and 2015."
-claim: "Of 100 supernovae that Gaia recognized from July 2014 to January 2020 down to magnitude 19, about 20 (95% range 17 to 23) stood in none of the public lists we checked by the end of 2020, not even among Gaia's own alerts: 53 in 2014 and 2015, about 3 from 2017 on. The count rests on 2,466 lights, 553 of them in no list. Of the reported ones 802 had no type in the big lists by 22 December 2026; two programs that read Gaia's small spectra give 383 of them a candidate type: 263 Ia, 120 core collapse."
+claim: "Of 100 supernovae that Gaia recognized from July 2014 to January 2020 down to magnitude 19, about 20 (95% range 17 to 23) stood in none of the public lists we checked by the end of 2020, not even among Gaia's own alerts: 53 in 2014 and 2015, about 3 from 2017 on. The count rests on 2,466 lights, 553 of them in no list. At least 802 of the reported ones had no type in the big lists by 22 December 2026; two programs that read Gaia's small spectra give 383 of them a candidate type: 263 Ia, 120 core collapse."
 claim_type: measurement
 kind: supernova-population
 uat:
@@ -78,6 +78,8 @@ reproduce:
     label: Counts the shares and groups quoted here again (without the ranges)
   - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/lights.csv
     label: "All 3,027 lights: brightness, year, who reported it, kind"
+  - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/beside-another.csv
+    label: "35 of the lights with another light beside them, and the nine types taken out because they belong to that other light"
   - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/known_lights.csv
     label: "357 lights of known kind and the word our method gives them"
   - path: findings/code/gaia-supernovae-missed-or-untyped-2014-2020/known-since.csv
@@ -138,13 +140,13 @@ We compared each light with eleven public lists and the Open Supernova Catalog. 
 
 | | Lights in no list | Supernovae counted | In no list, of 100 | Only in Gaia's alerts | Other telescopes |
 |---|--:|--:|--:|--:|--:|
-| **All** | 553 | 2,103 | **20** (17 to 23) | 21 | 59 |
+| **All** | 553 | 2,102 | **20** (17 to 23) | 21 | 59 |
 | July 2014 to 2015 | 404 | 589 | 53 (47 to 58) | 3 | 44 |
 | 2016 | 80 | 394 | 19 (14 to 20) | 29 | 52 |
 | 2017 | 30 | 386 | 3 (1 to 6) | 44 | 53 |
-| 2018 to January 2020 | 39 | 723 | 3 (1 to 5) | 19 | 78 |
+| 2018 to January 2020 | 39 | 722 | 3 (1 to 5) | 19 | 78 |
 | Brighter than magnitude 17 | 32 | 392 | 6 (4 to 8) | 7 | 87 |
-| Magnitude 18 to 19 | 371 | 989 | 29 (23 to 34) | 26 | 45 |
+| Magnitude 18 to 19 | 371 | 988 | 29 (23 to 34) | 26 | 45 |
 
 "Counted": reported and unreported supernovae together, with those that Gaia's program had learned from at half. Without halving it is about 2,170. Some lights have no year. From 2017 on the share rests on 69 lights, about 30 of them supernovae, 12 with a clear type.
 
@@ -161,11 +163,13 @@ The gap closed mostly because Gaia itself began to send alerts all the time in J
 | In no list by the end of 2020 | 544 | 48 to 72 |
 | All together | 2,214 | 55 to 66 |
 
-Three rows have only ranges: the spectra there were stronger than those of the known lights, so our plan allows no middle value. The 793 are the 802 without nine that Gaia's program had learned from. All together differ from the typed ones by -4 to +8 points. So the typed ones are a fair sample to within 8 points, but only just: the range ends right at that limit. It was a second look at the same types, with more known lights as the scale; the first one said "can't tell". For the 793 alone we still can't tell.
+Three rows have only ranges: the spectra there were stronger than those of the known lights, so our plan allows no middle value. The 793 are the 802 without nine that Gaia's program had learned from. Eight of the 877 had the type of another supernova beside them. Without the eight it is 58 in 100, too. All together differ from the typed ones by -4 to +8 points. So the typed ones are a fair sample to within 8 points, but only just: the range ends right at that limit. It was a second look at the same types, with more known lights as the scale; the first one said "can't tell". For the 793 alone we still can't tell.
 
 ## Discussion
 
 **What moves the number most.** Gaia's program had learned from reported supernovae, 132 of these lights. It may recognize lights like them more easily. Then unreported ones are missing from our count more often, and 20 is too low. Supernovae behind dust, in bright galaxy centers or gone within days are missing on both sides, which also points to a higher share.
+
+**We compared places, not days.** If two stars explode in one galaxy a few years apart and only one is reported, both can pass as reported. So we looked again at 180 doubtful cases, this time with the days. 29 have no report of their own in our lists, 21 of them down to magnitude 19. With these 21 it would be 20.1 to 20.8 of 100 instead of 19.9, depending on how many of them are supernovae. There are surely more such cases. How many, we can't tell. The 29 stand in `beside-another.csv` among the files. In our count above they are still where they were.
 
 Of the 553, 370 have unclear spectra. We work out how many are supernovae, we don't see it. Counting from type Ia alone gives 23. Later corrections move the 20 between 19 and 21.
 
@@ -186,3 +190,4 @@ Made with AI agents. No journal has reviewed it.
 ## Corrections
 
 - 2026-12-29: Brandon Lang had published 98 of the 553 lights, and a share of missed explosions for large galaxies, a day before this entry. We had written that nobody else gives a share.
+- 2026-12-31: Nine lights in our table had the type of another supernova, 1 to 5 arcseconds beside them and seen 3 to 11 years earlier or later. We had compared places, not days, and the text now says so. The types are out, and two lights move from "other telescopes" to "only in Gaia's alerts". No share changes, only three counts, by one each.

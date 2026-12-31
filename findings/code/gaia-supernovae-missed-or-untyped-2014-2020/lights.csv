@@ -268,7 +268,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 1181012656602855552,17.24,2015,north,others,supernova,,,,typed,core collapse
 1467039474013660160,18.6,2015,north,"nobody at the time, SkyDex in 2026",,,Ia,,in no list,type Ia
 1476492731393892096,17.23,2016,north,others,,,,unclear,"reported, no type",unclear
-1392140638851499904,17.61,2017,north,others,supernova,,,,typed,type Ia
+1392140638851499904,17.61,2017,north,others,,,,,typed,
 1283280432128506240,19.48,2016,north,others,other,,,,,
 1485503263542847616,19.02,2017.3,north,nobody,,,,,,
 1327023402726701184,18.26,2019,north,others,,,,unclear,"reported, no type",unclear
@@ -302,7 +302,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 1302154236413225728,18.42,2016,north,Gaia alone,,,,type Ia,"reported, no type",type Ia
 1305680129685040000,18.18,2017,north,others,,,,unclear,"reported, no type",unclear
 1267389396729361280,17.44,2018,north,others,supernova,,,,typed,type Ia
-1283727246163080704,17.94,2020,north,others,supernova,,,,typed,core collapse
+1283727246163080704,17.94,2020,north,others,,,,,typed,
 1286768942005946368,17.45,2017,north,Gaia alone,supernova,,,,typed,type Ia
 1142511951287469568,16.74,2015,north,others,,,,type Ia,"reported, no type",type Ia
 1111831453704584832,17.13,2016,north,others,supernova,yes,,,,
@@ -313,7 +313,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 1262779831668575872,17.51,2017,north,Gaia alone,,,,type Ia,"reported, no type",type Ia
 1268674554024168576,19.11,2019.59,north,nobody,,,,,,
 1207725635198191616,18.61,2018,north,others,supernova,,,,typed,core collapse
-1393134734801990656,18.07,2017,north,others,supernova,,,,typed,core collapse
+1393134734801990656,18.07,2017,north,others,,,,,typed,
 1359371859449558656,18.51,2018,north,others,supernova,,,,typed,core collapse
 1346201496854361088,16.21,2015,north,others,supernova,,,,typed,type Ia
 1279198014170327040,19.48,2014.69,north,nobody,,,,,,
@@ -456,7 +456,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 1061967501872761088,18.04,2018,north,others,supernova,,,,,
 902985232960791040,19.16,2014,north,others,supernova,,,,,
 949700733246991744,18.58,2015.67,north,nobody,,,unclear,,in no list,unclear
-666107994060115072,19.32,2018,north,others,supernova,,,,,
+666107994060115072,19.32,2018,north,others,,,,,,
 496854912162486016,17.47,2018,north,Gaia alone,,,,core collapse,"reported, no type",core collapse
 974461219709371264,18.6,2017,north,others,supernova,,,,typed,core collapse
 792023103603447168,19.67,2015,north,others,,,,,,
@@ -500,7 +500,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 624619262816621056,17.74,2016,north,Gaia alone,,,,type Ia,"reported, no type",type Ia
 885755232918144128,19.45,2014,north,others,,,,,,
 772975782637267840,16.26,2017,north,others,supernova,yes,,,,
-907780409327370624,18.03,,north,others,supernova,,,,typed,type Ia
+907780409327370624,18.03,,north,others,,,,,typed,
 963207477681719552,13.65,2016.83,north,nobody,,,,,,
 705403199609332224,18.31,2014,north,others,,,,unclear,"reported, no type",unclear
 134703475918982400,17.35,2015.5,north,nobody,,,unclear,,in no list,unclear
@@ -1114,7 +1114,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 2093434272022870912,16.54,2018,north,others,supernova,,,,typed,type Ia
 2096053755394394624,18.41,2018,north,Gaia alone,,,,unclear,"reported, no type",unclear
 2261063787562200576,18.56,2014.85,north,nobody,,,unclear,,in no list,unclear
-2268695360331182336,17.56,2016,north,others,supernova,,,,,
+2268695360331182336,17.56,2016,north,Gaia alone,supernova,,,,,
 2315139418681641600,19.39,2014.95,south,nobody,,,,,,
 2321211128050144896,17.97,2019,north,others,,,,type Ia,"reported, no type",type Ia
 1527467327408193152,18.93,2016,north,Gaia alone,,,,unclear,"reported, no type",unclear
@@ -1382,7 +1382,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 2915381885944287744,17.3,2018,north,others,supernova,,,,typed,type Ia
 2535120256239114240,16.42,2016,north,others,supernova,,,,typed,core collapse
 2547022332171216256,18.65,2015.38,north,nobody,,,unclear,,in no list,unclear
-2813614383916862976,17.86,,north,others,supernova,,,,typed,core collapse
+2813614383916862976,17.86,,north,others,,,,,typed,
 2820938368304526592,19.52,2015.11,north,nobody,,,,,,
 2941808373040939136,19.35,2019.53,north,nobody,,,,,,
 2919989217624902912,18.9,2019,north,Gaia alone,,,,unclear,"reported, no type",unclear
@@ -1488,7 +1488,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 3065822530052655616,18.84,2019,north,others,,,,unclear,"reported, no type",unclear
 3014506329519377024,18.15,2015.55,north,nobody,,,unclear,,in no list,unclear
 2956904667687947648,18.13,2019,north,others,supernova,,,,typed,core collapse
-2961182077157365376,17.9,2020,north,others,supernova,,,,typed,type Ia
+2961182077157365376,17.9,2020,north,others,,,,,typed,
 3083778310850149120,18.12,2018,north,Gaia alone,,,,unclear,"reported, no type",unclear
 2841924441803982208,18.18,2018,north,others,supernova,,,,typed,core collapse
 2937650123147266048,18.78,2019,north,Gaia alone,,,,unclear,"reported, no type",unclear
@@ -2045,7 +2045,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 5514429255755596416,17.75,2015.0,south,nobody,,,Ia,,in no list,type Ia
 5578393997536155648,17.41,2016,south,Gaia alone,,,,unclear,"reported, no type",unclear
 5633752312049036544,18.42,2015.87,north,nobody,,,Ia,,in no list,type Ia
-5391514163691934464,18.38,2016,south,Gaia alone,supernova,,,,typed,type Ia
+5391514163691934464,18.38,2016,south,Gaia alone,,,,,typed,
 5741418483502337280,18.84,2014.83,north,nobody,,,unclear,,in no list,unclear
 6193165411440316160,17.82,2017,north,Gaia alone,supernova,,,,typed,core collapse
 6133974371197163264,17.27,2018,south,others,supernova,,,,typed,core collapse
@@ -2320,7 +2320,7 @@ gaia_dr4_source_id,brightest_G,year,side_of_dec_-30,who_reported_it,kind_in_the_
 3722302440089466368,17.16,2017,north,others,supernova,,,,typed,core collapse
 3593869105323611904,16.99,2016,north,others,supernova,,,,typed,core collapse
 3472196152162661248,18.97,2017,north,Gaia alone,supernova,,,,typed,core collapse
-3761874104090481408,17.92,2017,north,others,supernova,,,,typed,type Ia
+3761874104090481408,17.92,2017,north,Gaia alone,,,,,typed,
 3894797054070983808,16.27,2019,north,others,supernova,,,,,
 4459110333194778880,16.88,2017,north,others,,,,unclear,"reported, no type",unclear
 3600696385338436992,18.53,2015.91,north,nobody,,,Ia,,in no list,type Ia
