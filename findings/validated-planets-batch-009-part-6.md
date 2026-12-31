@@ -87,7 +87,8 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-- TOI-7078.01, TOI-7699.01, TOI-7924.01, TOI-7957.01, TOI-875.01: first listed by TESS project.
+- TOI-7078.01, TOI-7699.01, TOI-7924.01, TOI-875.01: first listed by TESS project.
+- TOI-7957.01: first listed by eumemic/exoplanets on GitHub.
 - TOI-7825.01: first listed by ExoFOP user salinas.
 - TOI-7952.01: first listed by ExoFOP user eisner. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
@@ -100,3 +101,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-30: batch 9: 7 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
+
+## Corrections
+- 2026-12-31: The first source I named for TOI-7957.01 was wrong. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

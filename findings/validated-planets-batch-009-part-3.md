@@ -103,8 +103,8 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-2 of these 23 planets were first listed by 2 earlier sources; each is named in `catalog.csv`.
-My blind search found the remaining 21. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+21 of these 23 planets were first listed by 4 earlier sources; each is named in `catalog.csv`.
+My blind search found TIC 231909373.93, TIC 234442708.91, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25791362. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -115,3 +115,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-30: batch 9: 23 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
+
+## Corrections
+- 2026-12-31: I had presented 19 planets as found only by my search, but others had listed the signals earlier: TIC 220015296.91, TIC 220015296.92, TIC 231909373.91, TIC 231909373.92, TIC 232963309.91, TIC 237254473.91, TIC 255640417.91, TIC 260505562.91, TIC 262843927.91, TIC 262843927.92, TIC 262843927.93, TIC 279637084.91, TIC 290028359.91, TIC 30834954.91, TIC 312149811.91, TIC 312149811.92, TIC 31693627.91, TIC 320503836.91, TIC 320503836.92. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

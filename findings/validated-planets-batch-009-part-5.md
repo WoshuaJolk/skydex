@@ -104,8 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-18 of these 24 planets were first listed by 4 earlier sources; each is named in `catalog.csv`.
-My blind search found the remaining 6. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+All 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25791362. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -116,3 +115,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-30: batch 9: 24 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
+
+## Corrections
+- 2026-12-31: I had presented 6 planets as found only by my search, but others had listed the signals earlier: TIC 86267265.91, TIC 86267265.92, TIC 9159124.91, TIC 92350382.91, TIC 92350382.92, TIC 99900468.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

@@ -106,8 +106,8 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the K2, Kepler and TESS missions and Gaia.
-22 of these 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`.
-My blind search found the remaining 2. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+23 of these 24 planets were first listed by 8 earlier sources; each is named in `catalog.csv`.
+My blind search found EPIC 246061904.91, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25791362. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -121,3 +121,4 @@ Version 1.0.0, updated 2026-12-30: batch 9: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-31: **KOI-7764.01 is withdrawn.** My rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. The chance of such noise is 6.85 percent here, above my limit of 1 percent. KOI-7764.01 returns to candidate status and may well be a real planet. The summary, the claim and the counts at the top now leave it out; the sections below the table describe the 24 planets as first published. `catalog.csv` has a new column `status`. The numbers and the reason are in the [record of the star](https://github.com/dlab-anton/validated-exoplanets/tree/main/stars/KOI-7764_TIC-137408113).
+- 2026-12-31: I had presented 1 planet as found only by my search, but someone else had listed the signal earlier: EPIC 228872473.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
