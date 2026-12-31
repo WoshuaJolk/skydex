@@ -1,0 +1,12 @@
+link,labels,stations,reported_positions,T_single_orbit_leave_one_frame_out,T_orbit_family_where_run,a_au,e,i_deg,q_au,q_below_1.67,node_deg,peri_deg,frames_in_cutout,weakest_point
+1,C1P1JC2 C1RQER2 C3HEN3Z,G96,12,21.10,,2.574,0.210,30.0,2.03,no,294.746,239.101,54,check not fully blind
+2,C81Q4W2 P11zy4l P21xRFU,F51 F52 G96,12,19.40,,3.528,0.575,11.42,1.501,yes,279.280,150.908,84,check not fully blind
+3,CE5Z0W2 P12l8SG P12lFwV,F51 G96,12,16.85,,2.6447,0.2852,10.940,1.8904,no,284.794,242.870,56,public lists only partly comparable
+4,C1FAF92 P10T089 P20TZmb,F51 F52 G96,10,15.78,,2.752,0.284,26.4,1.97,no,213.698,244.758,56,only 36 of 57 frames could be checked against reference images
+5,C1ATJ92 P10Tl67 P10U82L,F51 G96,11,14.87,18.22,2.353,0.334,7.48,1.566,yes,61.074,10.864,32,identity rests on local files
+6,CDUTR52 P12gQPs P22h2rW,F51 F52 G96,11,14.87,,2.1684,0.2423,3.336,1.6429,yes,272.227,119.516,25,public lists only partly comparable
+7,C1WQ7N2 C22QE72 P10X3kv,F51 G96,12,14.63,,2.755,0.209,20.9,2.18,no,126.852,2.684,39,one tracklet at the limit of the consistency test; one night not counted
+8,CEWMFD2 P12qGmA P22qpfM,F51 F52 G96,11,14.01,,2.7097,0.2269,8.805,2.0950,no,151.107,209.040,80,public lists only partly comparable
+9,P12fZKO P22eHCx P22fiRP,F51 F52,11,13.10,,2.182,0.289,9.28,1.551,yes,65.085,263.194,36,identity index ends 14 April 2026; public lists only partly comparable
+10,C17UEE5 CDVTLG2 P22ixkl,F52 G96 V00,12,11.59,,2.563,0.377,24.08,1.596,yes,69.171,287.191,24,identity index ends 14 April 2026; public lists only partly comparable
+11,C8VKRR2 C8WP402 P21D8QF,F52 G96,12,10.18,,3.1672,0.2243,11.052,2.4567,no,115.210,18.297,14,one tracklet with residuals up to 0.64 arcsec

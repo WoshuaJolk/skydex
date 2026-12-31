@@ -1,0 +1,19 @@
+## Reported positions (MPC 80-column), by station T09, unchanged from the MPC Isolated Tracklet File
+     H504842*4C2017 01 23.51704 09 59 07.56 +01 04 50.2          25.9 i      T09
+     H504842 4C2017 01 23.52648 09 59 07.53 +01 04 50.6          26.4 i      T09
+     H504842 4C2017 01 23.58838 09 59 07.31 +01 04 51.2          26.4 i      T09
+     H504850*4C2017 03 22.25015 09 55 27.56 +01 25 07.0          25.7 g      T09
+     H504850 4C2017 03 22.29763 09 55 27.38 +01 25 08.1          25.9 g      T09
+     H504850 4C2017 03 22.31149 09 55 27.33 +01 25 08.7          26.2 g      T09
+     H504858*4C2017 03 04.29255 09 56 31.38 +01 17 45.8          25.5 z      T09
+     H504858 4C2017 03 04.31803 09 56 31.27 +01 17 46.2          25.6 z      T09
+     H504858 4C2017 03 04.45601 09 56 30.73 +01 17 49.9          26.2 i      T09
+
+## How to read the times. A position measured here comes either from one exposure (time = middle of the exposure) or from several exposures added along the motion; then the time is the reference time at which the added-up position is given, and may match no single exposure.
+## Positions measured here (ADES PSV); our measurements, not a submission
+# version=2022
+trkSub  |mode|stn |obsTime              |ra        |dec      |rmsRA|rmsDec|band|remarks
+H504842 |CCD |T09 |2017-02-02T13:58:42Z |149.623496 |+1.122314 |0.06 |0.08 |i   |our measurement, not a submission
+H504842 |CCD |T09 |2017-03-06T12:06:26Z |149.095481 |+1.310848 |0.05 |0.05 |r   |our measurement, not a submission
+H504842 |CCD |T09 |2017-03-06T12:26:18Z |149.095274 |+1.310959 |0.05 |0.05 |r   |our measurement, not a submission
+H504842 |CCD |T09 |2018-01-17T12:53:43Z |150.940083 |+0.628044 |0.05 |0.08 |i   |our measurement, not a submission

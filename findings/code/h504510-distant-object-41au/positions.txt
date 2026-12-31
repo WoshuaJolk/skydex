@@ -1,0 +1,21 @@
+## Reported positions (MPC 80-column), by station T09, unchanged from the MPC Isolated Tracklet File
+     H504510*4C2016 06 01.34188 13 45 26.52 -00 49 43.6          24.8 z      T09
+     H504510 4C2016 06 01.38372 13 45 26.36 -00 49 43.6          24.6 z      T09
+     H504510 4C2016 06 01.40260 13 45 26.30 -00 49 43.3          24.3 z      T09
+     H504517*4C2016 06 06.32796 13 45 10.57 -00 49 36.6          25.4 g      T09
+     H504517 4C2016 06 06.34724 13 45 10.53 -00 49 36.6          25.5 g      T09
+     H504517 4C2016 06 06.36216 13 45 10.46 -00 49 36.6          26.0 g      T09
+     H504517 4C2016 06 06.36638 13 45 10.46 -00 49 36.6          26.1 g      T09
+     H504844*4C2016 03 16.53265 13 51 05.64 -01 12 23.4          24.7 z      T09
+     H504844 4C2016 03 16.60708 13 51 05.35 -01 12 21.4          24.8 z      T09
+     H504844 4C2016 03 16.60979 13 51 05.33 -01 12 21.4          24.6 z      T09
+     H504844 4C2016 03 16.61250 13 51 05.33 -01 12 21.4          25.0 z      T09
+     H504844 4C2016 03 16.62060 13 51 05.28 -01 12 21.0          25.0 z      T09
+     H504844 4C2016 03 16.63481 13 51 05.24 -01 12 20.7          25.0 z      T09
+
+## How to read the times. A position measured here comes either from one exposure (time = middle of the exposure) or from several exposures added along the motion; then the time is the reference time at which the added-up position is given, and may match no single exposure.
+## Positions measured here (ADES PSV); our measurements, not a submission
+# version=2022
+trkSub  |mode|stn |obsTime              |ra        |dec      |rmsRA|rmsDec|band|remarks
+H504510 |CCD |T09 |2016-06-08T06:46:26Z |206.270043|-0.827128|0.07 |0.07  |i   |second program; night not fully blind
+H504510 |CCD |T09 |2016-07-03T06:25:57Z |206.070219|-0.882865|0.07 |0.07  |r   |first program; found by both programs

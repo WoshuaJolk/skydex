@@ -1,0 +1,23 @@
+## Reported positions (MPC 80-column), by station T09, unchanged from the MPC Isolated Tracklet File
+     H504851*4C2016 06 06.33937 13 48 31.66 +00 54 35.7          25.8 g      T09
+     H504851 4C2016 06 06.34225 13 48 31.66 +00 54 35.7          26.0 g      T09
+     H504851 4C2016 06 06.35147 13 48 31.64 +00 54 35.7          26.1 g      T09
+     H504851 4C2016 06 06.35573 13 48 31.64 +00 54 35.7          26.3 g      T09
+     H504851 4C2016 06 06.38554 13 48 31.57 +00 54 36.0          26.6 g      T09
+     H504860*4C2016 06 01.37290 13 48 43.98 +00 53 48.0          25.0 z      T09
+     H504860 4C2016 06 01.38102 13 48 43.96 +00 53 48.0          25.0 z      T09
+     H504860 4C2016 06 01.38643 13 48 43.94 +00 53 48.0          25.0 z      T09
+     H504860 4C2016 06 01.41338 13 48 43.87 +00 53 48.3          24.6 z      T09
+     H504865*4C2016 03 16.57367 13 53 12.46 +00 21 28.2          25.3 z      T09
+     H504865 4C2016 03 16.62402 13 53 12.33 +00 21 29.6          25.6 z      T09
+     H504865 4C2016 03 16.62672 13 53 12.30 +00 21 29.6          25.6 z      T09
+     H504865 4C2016 03 16.62942 13 53 12.28 +00 21 29.6          25.4 z      T09
+     H504865 4C2016 03 16.64140 13 53 12.26 +00 21 30.2          25.5 z      T09
+
+## How to read the times. A position measured here comes either from one exposure (time = middle of the exposure) or from several exposures added along the motion; then the time is the reference time at which the added-up position is given, and may match no single exposure.
+## Positions measured here (ADES PSV); our measurements, not a submission
+# version=2022
+trkSub  |mode|stn |obsTime                |ra        |dec      |rmsRA|rmsDec|band|remarks
+H504851 |CCD |T09 |2016-06-05T09:34:50Z   |207.141231|+0.907633|0.20 |0.20  |r   |3 exposures added along the motion; error assumed, not measured; one program only
+H504851 |CCD |T09 |2016-06-08T07:02:35Z   |207.113441|+0.914146|0.07 |0.10  |i   |9 exposures added along the motion; error from the blind second program, 0.12" away
+H504851 |CCD |T09 |2016-07-03T06:30:53Z   |206.969643|+0.920542|0.13 |0.13  |r   |5 exposures added along the motion; position predicted before the night was opened
