@@ -1,0 +1,40 @@
+{
+  "designation": "Roman J134729.81+493529.5",
+  "slug": "roman-p1023-j134729-493529",
+  "ra_deg": 206.874206,
+  "dec_deg": 49.591517,
+  "gal_l_deg": 101.051,
+  "gal_b_deg": 65.087,
+  "programs": [
+    "1023",
+    "1022"
+  ],
+  "skycell": "209p50x66y50",
+  "epoch_p1022_utc": "2026-09-21",
+  "epoch_p1023_utc": "2026-11-09",
+  "baseline_days": 48.9,
+  "l2_detections": 25,
+  "detectors": [
+    "wfi01",
+    "wfi05",
+    "wfi11",
+    "wfi14"
+  ],
+  "best_spt": "T4V",
+  "teff_k": 1150,
+  "dist_pc": 212.0,
+  "gal_z_pc": 192.2,
+  "chi2_t4v": 0.92,
+  "dof_t4v": 6,
+  "daicc_powerlaw": 509.5,
+  "daicc_blackbody": 345.1,
+  "r50_arcsec": 0.1155,
+  "psf_locus_r50_arcsec": 0.1155,
+  "ellipticity": 0.01,
+  "f129_ab": 22.056,
+  "f184_ab": 23.215,
+  "f213_ab": 22.65,
+  "j_minus_f184": -1.159,
+  "f184_minus_k": 0.565,
+  "f062_minus_f129_limit": 5.34
+}

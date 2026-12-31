@@ -1,0 +1,22 @@
+series,wavelength_um,band,abmag,abmag_err
+Roman J134729.81+493529.5 (P1023 PSF),0.869,F087,24.679,0.046
+Roman J134729.81+493529.5 (P1023 PSF),1.06,F106,22.447,0.012
+Roman J134729.81+493529.5 (P1023 PSF),1.293,F129,22.056,0.009
+Roman J134729.81+493529.5 (P1023 PSF),1.464,F146,22.373,0.007
+Roman J134729.81+493529.5 (P1023 PSF),1.577,F158,22.421,0.008
+Roman J134729.81+493529.5 (P1023 PSF),1.842,F184,23.215,0.025
+Roman J134729.81+493529.5 (P1023 PSF),2.125,F213,22.65,0.026
+"Empirical T4V Template (1,150 K, 212 pc)",0.869,F087,24.731,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",1.06,F106,22.461,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",1.293,F129,22.081,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",1.464,F146,22.381,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",1.577,F158,22.381,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",1.842,F184,23.181,0.08
+"Empirical T4V Template (1,150 K, 212 pc)",2.125,F213,22.631,0.08
+Best-Fit Blackbody (2609 K null),0.869,F087,23.702,0.0
+Best-Fit Blackbody (2609 K null),1.06,F106,23.103,0.0
+Best-Fit Blackbody (2609 K null),1.293,F129,22.723,0.0
+Best-Fit Blackbody (2609 K null),1.464,F146,22.577,0.0
+Best-Fit Blackbody (2609 K null),1.577,F158,22.518,0.0
+Best-Fit Blackbody (2609 K null),1.842,F184,22.455,0.0
+Best-Fit Blackbody (2609 K null),2.125,F213,22.459,0.0
