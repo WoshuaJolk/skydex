@@ -1,0 +1,36 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# observers
+! name R. Morgan
+! name S. Avila
+! name Q. Wang
+! name R. Kron
+! name A. Amon
+! name A. Troja
+! name T. Li
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to r and i).
+! line Archival DECam images (NOIRLab Astro Data Archive).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S06458B|CCD|W84|2018-12-14T01:01:33.154Z|64.519383|-24.863119|0.12|0.11|0.5|0.84|Gaia3|24.28|0.16|Pi|Gaia3|0.02|84|1.2|1080|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-14T01:22:05.534Z|64.519140|-24.863192|0.16|0.14|0.5|0.75|Gaia3|24.60|0.20|Pi|Gaia3|0.02|84|1.2|1080|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-17T03:31:54.558Z|64.463363|-24.855470|0.10|0.09|0.5|0.89|Gaia3|24.15|0.15|Pi|Gaia3|0.02|81|1.2|1080|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-17T03:56:31.428Z|64.463023|-24.855434|0.09|0.09|0.5|0.93|Gaia3|24.03|0.14|Pi|Gaia3|0.02|78|1.1|1080|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-29T03:55:46.779Z|64.260395|-24.801913|0.13|0.15|0.5|0.78|Gaia3|24.45|0.19|Pr|Gaia3|0.02|97|1.2|900|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-29T04:19:04.182Z|64.260189|-24.801800|0.10|0.09|0.5|0.94|Gaia3|24.35|0.13|Pr|Gaia3|0.02|96|1.2|1200|K|4 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-31T03:34:27.134Z|64.229569|-24.789575|0.09|0.09|0.5|1.00|Gaia3|24.31|0.11|Pr|Gaia3|0.02|92|1.2|900|K|3 exposures shifted along the motion and stacked
+||S06458B|CCD|W84|2018-12-31T03:59:45.175Z|64.229271|-24.789454|0.10|0.09|0.5|0.98|Gaia3|24.47|0.12|Pr|Gaia3|0.02|94|1.2|900|K|3 exposures shifted along the motion and stacked

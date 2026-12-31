@@ -1,9 +1,9 @@
 ---
 id: "sfjc-archival-tno-precoveries"
 name: "SDO Hunter Phoenix precoveries (lead: 2026 EB136)"
-batch_count: 41
-short_description: "Years-older sightings of 41 recently found bodies beyond Neptune, from public archives"
-claim: "Our archival positions (2009-2025) of 41 trans-Neptunian objects designated by others in 2006-2026; each link has a chance below 1%, passes the two-arc rule (when ours and theirs are single oppositions, one spans 2 weeks or more and our motion fits, chi2 <= 13.8) and extends the observed arc by years."
+batch_count: 42
+short_description: "Years-older sightings of 42 recently found bodies beyond Neptune, from public archives"
+claim: "Our archival positions (2009-2025) of 42 trans-Neptunian objects designated by others in 2006-2026; each link has a chance below 1%, passes the two-arc rule (when ours and theirs are single oppositions, one spans 2 weeks or more and our motion fits, chi2 <= 13.8) and extends the observed arc by years."
 claim_type: "precovery"
 kind: "trans-neptunian-object-precoveries"
 uat:
@@ -22,6 +22,7 @@ identifiers:
   - "2026 DP91"
   - "2017 SE279"
   - "2026 GE27"
+  - "2026 GY25"
   - "2026 EQ123"
   - "2026 EY139"
   - "2026 EN147"
@@ -62,16 +63,16 @@ identifiers:
   - "2026 DB67"
 summary_rows:
   - label: "bodies"
-    value: "41 designated TNOs"
+    value: "42 designated TNOs"
     dim: "our nights 2009-2025, designated 2006-2026"
   - label: "lead"
     value: "2026 EB136: arc now 27.1 years"
     dim: "2 of our nights, 2016-05-01"
   - label: "MPC"
-    value: "29 of 41 submitted"
+    value: "30 of 42 submitted"
     dim: "the MPC answered 'near-duplicate' for 4: it may already hold positions from the same archival images; 12 not sent"
 viewer_data:
-  export_pill: "41 TNO precoveries · archival DECam · SFJC"
+  export_pill: "42 TNO precoveries · archival DECam · SFJC"
   orbits_file: "findings/code/sfjc-archival-tno-precoveries/catalog.csv"
   el:
     a: 51.6394949
@@ -98,6 +99,8 @@ reproduce:
       label: "2017 SE279: our ADES 2022 positions (not submitted)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026GE27.psv"
       label: "2026 GE27: our ADES 2022 positions as submitted to the MPC (2026-12-16T15:07:20.905_0000CQ6r)"
+    - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026GY25.psv"
+      label: "2026 GY25: our ADES 2022 positions as submitted to the MPC (2026-12-31T09:14:52.282_0000CTUD)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026EQ123.psv"
       label: "2026 EQ123: our ADES 2022 positions as submitted to the MPC (2026-12-25T10:03:05.656_0000CRyT)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026EY139.psv"
@@ -190,28 +193,30 @@ reproduce:
       label: "Dated fingerprint list of 2026-12-29"
     - path: "findings/code/sfjc-archival-tno-precoveries/timestamps/2026-12-30_list.txt"
       label: "Dated fingerprint list of 2026-12-30"
+    - path: "findings/code/sfjc-archival-tno-precoveries/timestamps/2026-12-31_list.txt"
+      label: "Dated fingerprint list of 2026-12-31"
   repo: null
   data_inputs: "NOIRLab Astro Data Archive (DECam InstCal images) and NOIRLab Source Catalog DR2"
 credit:
   observed_by: "Archival public programmes on DECam/Blanco 4 m (W84); programme IDs per body in catalog.csv; the bodies were discovered and designated by others (MPC)"
-  measured_by: "J. Cody on stacked images (37 bodies); NOIRLab Source Catalog DR2 single-exposure positions (4 bodies)"
+  measured_by: "J. Cody on stacked images (38 bodies); NOIRLab Source Catalog DR2 single-exposure positions (4 bodies)"
   found_by: "J. Cody (SDO Hunter Phoenix: the link to the designated orbit)"
 data:
   survey: "Archival DECam images and NOIRLab Source Catalog DR2"
   release: "Public archive data as of 2026"
   usage_rules: "Public archival data; credit to the original programmes and NOIRLab"
 known_check:
-  date: "2026-12-30"
+  date: "2026-12-31"
   sources:
     - "MPC orbits (MPCORB) of the designated bodies"
     - "Skydex positions"
     - "GitHub, Zenodo, Hugging Face and arXiv postings"
   result: "Each body is designated by others; our positions are the earlier sightings. Bodies whose earlier positions another searcher posted first are left out, except 3 listed with that searcher's credit (catalog.csv, column credit)."
-reported_to: "MPC: 29 of 41 position sets submitted in December 2026 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 12 not sent."
+reported_to: "MPC: 30 of 42 position sets submitted in December 2026 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 12 not sent."
 ---
 
 ## Plain-language summary
-These are 41 small bodies beyond Neptune that others discovered in 2006-2026 and that we found again, years earlier, in public archive images. Our older sightings stretch each known orbit from a few weeks to several years.
+These are 42 small bodies beyond Neptune that others discovered in 2006-2026 and that we found again, years earlier, in public archive images. Our older sightings stretch each known orbit from a few weeks to several years.
 
 ## Introduction
 A newly found distant body has a loosely known orbit until it is seen again years apart. Archival images often caught it long before its discovery; these are such earlier sightings.
@@ -220,7 +225,7 @@ A newly found distant body has a loosely known orbit until it is seen again year
 Our search of archival DECam images (stacked along trial motions) and of the NOIRLab Source Catalog DR2 found these bodies without being told where to look. Each was then matched to a designated body by fitting one orbit through our positions and the published ones; a match is accepted only when chance gives it under 1%. When our arc and the published one are each a single opposition, one of them must also span two weeks or more and our motion must fit the orbit (chi2 <= 13.8); weaker links wait for a third arc and are not listed here.
 
 ## Results
-The 41 bodies were seen by us in 2009-2025; their designations date from 2006-2026. 37 sets were measured by us on stacked images and 4 come from NOIRLab Source Catalog DR2 single-exposure positions linked by us. Arcs and link chances are in catalog.csv, and positions in ades/.
+The 42 bodies were seen by us in 2009-2025; their designations date from 2006-2026. 38 sets were measured by us on stacked images and 4 come from NOIRLab Source Catalog DR2 single-exposure positions linked by us. Arcs and link chances are in catalog.csv, and positions in ades/.
 
 Listed with another searcher's credit: 2026 HB20, posted first by Gioele Cerati (SkyDex entry rubin-discoveries-decam-precoveries, 18 December 2026) from other nights (April 2015, February 2019 and May 2021), while our positions are from 31 May to 3 June 2015; 2026 DS70, posted first by Gioele Cerati (SkyDex entry rubin-discoveries-decam-precoveries, 18 December 2026) from other nights (June 2013 and 23 March 2017), while our positions are from 24 and 26 March 2017; 2025 NT668, posted first by Huang as candidate C292 (Hugging Face, 4 December 2026) from the same 2019 DECam images; listed here with that credit.
 
@@ -245,3 +250,4 @@ The link chances come from one orbit fitted through our positions and the publis
 - 2026-12-28: added 4 objects (2026DX70, 2026EJ134, 2026ET141, 2025NO547).
 - 2026-12-29: MPC state updated for 2026 EJ134; the principal investigators of survey teams' programmes are now named for 2025 NO547, 2025 OK697, 2026 DB67, 2026 DX70, 2026 EJ134, 2026 ET141.
 - 2026-12-30: added 18 objects (2026DP91, 2017SE279, 2026DM69, 2026HB20, 2026EB136, 2026DS70, 2026ED142, 2026EN176, 2026GA133, 2026HZ27, 2025NG550, 2025NW558, 2025MB395, 2025NG558, 2025NZ189, 2026GY22, 2016EC391, 2026DN92); the observers named in the image headers are now credited for 2006 QC181, 2025 NA562, 2025 NO547, 2025 NO563, 2025 NT560, 2025 NT668, 2025 OK697, 2025 OY697, 2026 DB67, 2026 DX70, 2026 EJ134, 2026 EQ123, 2026 ET141, 2026 EY139, 2026 FE35, 2026 FT37, 2026 GE27, 2026 GZ131, 2026 GZ25, 2026 HS21; catalogue values recomputed for 2025 NO547.
+- 2026-12-31: added 1 objects (2026GY25); Bitcoin dating updated for 2025 NG550, 2026 DM69, 2026 ED142, 2026 GA133; catalogue values recomputed for 2026 GZ131.
