@@ -207,3 +207,6 @@ All twelve are candidates until the Minor Planet Center confirms them. What is w
 - **Faint:** 12 of my 166 positions are less than 3.5 times as strong as the noise. On 96 more nights I measured an object and left it out, most often because it was too faint.
 
 In January 2027 the orbits give each place to 1 arcsec or better, so a large telescope could check all twelve in one night.
+
+## Corrections
+- December 31, 2026: added a weak point that was missing. Without their nights of 2018, other orbits would also fit the remaining positions of EMv40 and EMv41. No number and no conclusion changes.
