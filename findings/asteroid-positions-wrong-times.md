@@ -1,7 +1,6 @@
 ---
 id: asteroid-positions-wrong-times
 name: "Wrong times in the archive of old asteroid positions: 713 confirmed, 195 probable"
-batch_count: 908
 short_description: "Old measurements of asteroids are filed under a wrong time, often exactly one or two hours off"
 claim: "In the archive of the Minor Planet Center, 908 positions of 524 asteroids, measured from 1860 to 1992, fit today's orbits once the printed time is changed, often by exactly one or two hours. For 713 of them a second witness supports the change; 195 are probable. We list the time that fits for each one."
 claim_type: correction

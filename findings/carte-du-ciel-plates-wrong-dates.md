@@ -1,7 +1,6 @@
 ---
 id: carte-du-ciel-plates-wrong-dates
 name: "Ten plates of the Carte du Ciel listed under a wrong date"
-batch_count: 10
 short_description: "Moving stars show that ten photographs of the first great sky survey are listed under a wrong date, one by 22 years"
 claim: "Ten plates of the Astrographic Catalogue (Carte du Ciel, 1891 to 1950) are listed 3 to 22 years off: five in AC 2000.2, the version in general use, and seven in the plate-by-plate files of Roeser (1990), two of them in both. The motions of the stars give the right dates to about a year. Three of the five wrong dates in AC 2000.2 show in the star catalogue Tycho-2 as well: the stars of these fields move 4 to 9% too fast or too slowly there."
 claim_type: correction
@@ -10,7 +9,7 @@ hunt: misdated-historical-images
 uat:
   - Sky surveys
   - Photographic astrometry
-  - Proper motions
+  - Astrographic catalogs
   - Astronomy databases
 moving: false
 discoverer: "Maxime Alay-Eddine (@tarraschk)"
