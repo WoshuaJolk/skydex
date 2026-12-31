@@ -1,0 +1,101 @@
+{
+ "Gaia alone": {
+  "values": 108,
+  "chi2_straight": 769.9,
+  "chi2_orbit": 97.7,
+  "best_period_yr": 16.2,
+  "eccentricity": 0.474,
+  "chi2_and_parameters_smooth": {
+   "smooth curve, degree 2": [
+    130.3,
+    7
+   ],
+   "smooth curve, degree 3": [
+    100.0,
+    9
+   ],
+   "smooth curve, degree 4": [
+    97.2,
+    11
+   ],
+   "smooth curve, degree 5": [
+    97.0,
+    13
+   ],
+   "smooth curve, degree 6": [
+    93.8,
+    15
+   ]
+  },
+  "bic_best_smooth_minus_orbit": -11.7,
+  "chi2_at_period_yr": {
+   "4": 263.7,
+   "5": 103.7,
+   "6": 98.4,
+   "10": 97.7,
+   "20": 97.7,
+   "50": 97.7,
+   "200": 97.8
+  }
+ },
+ "Gaia and our CFHT position": {
+  "values": 112,
+  "chi2_straight": 785.5,
+  "chi2_orbit": 100.4,
+  "best_period_yr": 24.7,
+  "eccentricity": 0.577,
+  "chi2_and_parameters_smooth": {
+   "smooth curve, degree 2": [
+    146.5,
+    7
+   ],
+   "smooth curve, degree 3": [
+    116.4,
+    9
+   ],
+   "smooth curve, degree 4": [
+    103.9,
+    11
+   ],
+   "smooth curve, degree 5": [
+    99.8,
+    13
+   ],
+   "smooth curve, degree 6": [
+    99.5,
+    15
+   ]
+  },
+  "bic_best_smooth_minus_orbit": -1.2
+ },
+ "all images": {
+  "values": 140,
+  "chi2_straight": 829.8,
+  "chi2_orbit": 129.1,
+  "best_period_yr": 326.0,
+  "eccentricity": 0.905,
+  "chi2_and_parameters_smooth": {
+   "smooth curve, degree 2": [
+    201.0,
+    7
+   ],
+   "smooth curve, degree 3": [
+    169.8,
+    9
+   ],
+   "smooth curve, degree 4": [
+    137.7,
+    11
+   ],
+   "smooth curve, degree 5": [
+    130.3,
+    13
+   ],
+   "smooth curve, degree 6": [
+    128.9,
+    15
+   ]
+  },
+  "bic_best_smooth_minus_orbit": 3.6
+ }
+}

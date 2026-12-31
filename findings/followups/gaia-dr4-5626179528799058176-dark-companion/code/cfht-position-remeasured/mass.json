@@ -1,0 +1,881 @@
+{
+ "parallax_from_similar_stars_mas": {
+  "stars": 277,
+  "value": [
+   0.25,
+   0.355,
+   0.454
+  ],
+  "wider_choice": {
+   "stars": 763,
+   "value": [
+    0.25,
+    0.348,
+    0.442
+   ]
+  }
+ },
+ "mass": {
+  "Gaia alone": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 2.7,
+     "2.5%": 4.96,
+     "16%": 12.3,
+     "50%": 39.3,
+     "84%": 186.0,
+     "97.5%": 686.0
+    },
+    "percent_below_3": 0.29,
+    "percent_below_3_if_heavier_100_times_rarer": 23.0,
+    "period_yr": [
+     11.6,
+     20.1,
+     43.2
+    ],
+    "eccentricity": [
+     0.301,
+     0.547,
+     0.744
+    ],
+    "parallax_mas": [
+     0.265,
+     0.294,
+     0.326
+    ]
+   },
+   "similar": {
+    "companion_mass": {
+     "0.135%": 2.72,
+     "2.5%": 4.99,
+     "16%": 12.3,
+     "50%": 39.1,
+     "84%": 184.0,
+     "97.5%": 685.0
+    },
+    "percent_below_3": 0.28,
+    "percent_below_3_if_heavier_100_times_rarer": 22.0,
+    "period_yr": [
+     11.6,
+     20.1,
+     43.4
+    ],
+    "eccentricity": [
+     0.302,
+     0.547,
+     0.744
+    ],
+    "parallax_mas": [
+     0.268,
+     0.292,
+     0.324
+    ]
+   },
+   "entry": {
+    "companion_mass": {
+     "0.135%": 2.52,
+     "2.5%": 4.57,
+     "16%": 11.0,
+     "50%": 35.9,
+     "84%": 174.0,
+     "97.5%": 678.0
+    },
+    "percent_below_3": 0.45,
+    "percent_below_3_if_heavier_100_times_rarer": 31.0,
+    "period_yr": [
+     11.7,
+     20.1,
+     43.2
+    ],
+    "eccentricity": [
+     0.293,
+     0.547,
+     0.748
+    ],
+    "parallax_mas": [
+     0.284,
+     0.311,
+     0.339
+    ]
+   }
+  },
+  "Gaia and our CFHT position": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 3.28,
+     "2.5%": 5.4,
+     "16%": 9.39,
+     "50%": 17.3,
+     "84%": 36.0,
+     "97.5%": 93.9
+    },
+    "percent_below_3": 0.065,
+    "percent_below_3_if_heavier_100_times_rarer": 6.1,
+    "period_yr": [
+     10.4,
+     15.6,
+     32.5
+    ],
+    "eccentricity": [
+     0.362,
+     0.519,
+     0.675
+    ],
+    "parallax_mas": [
+     0.263,
+     0.294,
+     0.324
+    ]
+   },
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.3,
+     "2.5%": 5.42,
+     "16%": 9.44,
+     "50%": 17.3,
+     "84%": 35.6,
+     "97.5%": 91.8
+    },
+    "percent_below_3": 0.064,
+    "percent_below_3_if_heavier_100_times_rarer": 6.0,
+    "period_yr": [
+     10.4,
+     15.6,
+     32.5
+    ],
+    "eccentricity": [
+     0.362,
+     0.519,
+     0.675
+    ],
+    "parallax_mas": [
+     0.266,
+     0.291,
+     0.322
+    ]
+   },
+   "entry": {
+    "companion_mass": {
+     "0.135%": 3.05,
+     "2.5%": 4.91,
+     "16%": 8.39,
+     "50%": 15.3,
+     "84%": 31.2,
+     "97.5%": 82.9
+    },
+    "percent_below_3": 0.12,
+    "percent_below_3_if_heavier_100_times_rarer": 11.0,
+    "period_yr": [
+     10.3,
+     15.4,
+     31.8
+    ],
+    "eccentricity": [
+     0.36,
+     0.517,
+     0.675
+    ],
+    "parallax_mas": [
+     0.283,
+     0.309,
+     0.338
+    ]
+   }
+  },
+  "all images": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 4.8,
+     "2.5%": 7.58,
+     "16%": 11.7,
+     "50%": 19.9,
+     "84%": 35.5,
+     "97.5%": 66.7
+    },
+    "percent_below_3": 0.0012,
+    "percent_below_3_if_heavier_100_times_rarer": 0.12,
+    "period_yr": [
+     14.6,
+     21.5,
+     40.7
+    ],
+    "eccentricity": [
+     0.366,
+     0.497,
+     0.641
+    ],
+    "parallax_mas": [
+     0.262,
+     0.293,
+     0.323
+    ]
+   },
+   "similar": {
+    "companion_mass": {
+     "0.135%": 4.83,
+     "2.5%": 7.61,
+     "16%": 11.8,
+     "50%": 20.0,
+     "84%": 34.9,
+     "97.5%": 64.9
+    },
+    "percent_below_3": 0.0012,
+    "percent_below_3_if_heavier_100_times_rarer": 0.12,
+    "period_yr": [
+     14.7,
+     21.5,
+     40.7
+    ],
+    "eccentricity": [
+     0.367,
+     0.497,
+     0.639
+    ],
+    "parallax_mas": [
+     0.266,
+     0.291,
+     0.322
+    ]
+   },
+   "entry": {
+    "companion_mass": {
+     "0.135%": 4.37,
+     "2.5%": 6.78,
+     "16%": 10.6,
+     "50%": 17.1,
+     "84%": 29.6,
+     "97.5%": 55.1
+    },
+    "percent_below_3": 0.0024,
+    "percent_below_3_if_heavier_100_times_rarer": 0.24,
+    "period_yr": [
+     14.5,
+     21.2,
+     40.7
+    ],
+    "eccentricity": [
+     0.359,
+     0.494,
+     0.639
+    ],
+    "parallax_mas": [
+     0.283,
+     0.31,
+     0.337
+    ]
+   }
+  },
+  "Gaia, Las Cumbres and ATLAS, no CFHT": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 4.67,
+     "2.5%": 8.15,
+     "16%": 13.6,
+     "50%": 24.0,
+     "84%": 46.0,
+     "97.5%": 86.4
+    },
+    "percent_below_3": 0.0051,
+    "percent_below_3_if_heavier_100_times_rarer": 0.5,
+    "period_yr": [
+     14.6,
+     20.9,
+     38.4
+    ],
+    "eccentricity": [
+     0.359,
+     0.5,
+     0.643
+    ],
+    "parallax_mas": [
+     0.267,
+     0.292,
+     0.325
+    ]
+   }
+  },
+  "all images, doubted": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.53,
+     "2.5%": 5.98,
+     "16%": 10.5,
+     "50%": 19.3,
+     "84%": 38.6,
+     "97.5%": 80.5
+    },
+    "percent_below_3": 0.037,
+    "percent_below_3_if_heavier_100_times_rarer": 3.6,
+    "period_yr": [
+     12.9,
+     19.7,
+     40.5
+    ],
+    "eccentricity": [
+     0.324,
+     0.484,
+     0.645
+    ],
+    "parallax_mas": [
+     0.266,
+     0.292,
+     0.323
+    ]
+   }
+  },
+  "Gaia and our CFHT position, errors doubled": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 2.81,
+     "2.5%": 4.85,
+     "16%": 9.88,
+     "50%": 22.5,
+     "84%": 62.4,
+     "97.5%": 277.0
+    },
+    "percent_below_3": 0.22,
+    "percent_below_3_if_heavier_100_times_rarer": 18.0,
+    "period_yr": [
+     10.8,
+     17.4,
+     37.2
+    ],
+    "eccentricity": [
+     0.315,
+     0.519,
+     0.691
+    ],
+    "parallax_mas": [
+     0.266,
+     0.292,
+     0.324
+    ]
+   }
+  },
+  "Gaia and our CFHT position, image 1 only": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 2.96,
+     "2.5%": 4.79,
+     "16%": 8.3,
+     "50%": 16.4,
+     "84%": 37.5,
+     "97.5%": 120.0
+    },
+    "percent_below_3": 0.15,
+    "percent_below_3_if_heavier_100_times_rarer": 13.0,
+    "period_yr": [
+     10.4,
+     16.5,
+     36.6
+    ],
+    "eccentricity": [
+     0.299,
+     0.478,
+     0.648
+    ],
+    "parallax_mas": [
+     0.266,
+     0.292,
+     0.324
+    ]
+   }
+  },
+  "Gaia and our CFHT position, image 2 only": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.55,
+     "2.5%": 6.19,
+     "16%": 10.7,
+     "50%": 19.1,
+     "84%": 38.7,
+     "97.5%": 95.1
+    },
+    "percent_below_3": 0.032,
+    "percent_below_3_if_heavier_100_times_rarer": 3.1,
+    "period_yr": [
+     10.7,
+     15.3,
+     30.3
+    ],
+    "eccentricity": [
+     0.419,
+     0.559,
+     0.703
+    ],
+    "parallax_mas": [
+     0.267,
+     0.291,
+     0.323
+    ]
+   }
+  },
+  "Gaia and our CFHT position, odd Gaia passes": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 1.68,
+     "2.5%": 2.57,
+     "16%": 4.1,
+     "50%": 7.82,
+     "84%": 19.0,
+     "97.5%": 88.3
+    },
+    "percent_below_3": 5.1,
+    "percent_below_3_if_heavier_100_times_rarer": 84.0,
+    "period_yr": [
+     9.68,
+     14.3,
+     27.7
+    ],
+    "eccentricity": [
+     0.211,
+     0.407,
+     0.598
+    ],
+    "parallax_mas": [
+     0.334,
+     0.384,
+     0.423
+    ]
+   }
+  },
+  "Gaia and our CFHT position, even Gaia passes": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.8,
+     "2.5%": 6.93,
+     "16%": 13.9,
+     "50%": 32.9,
+     "84%": 95.5,
+     "97.5%": 369.0
+    },
+    "percent_below_3": 0.022,
+    "percent_below_3_if_heavier_100_times_rarer": 2.1,
+    "period_yr": [
+     10.6,
+     16.5,
+     36.3
+    ],
+    "eccentricity": [
+     0.358,
+     0.559,
+     0.747
+    ],
+    "parallax_mas": [
+     0.216,
+     0.247,
+     0.278
+    ]
+   }
+  },
+  "Gaia and our CFHT position, without the pass of December 2019": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 2.83,
+     "2.5%": 4.92,
+     "16%": 8.57,
+     "50%": 16.5,
+     "84%": 35.3,
+     "97.5%": 97.0
+    },
+    "percent_below_3": 0.2,
+    "percent_below_3_if_heavier_100_times_rarer": 16.0,
+    "period_yr": [
+     10.6,
+     16.2,
+     35.5
+    ],
+    "eccentricity": [
+     0.343,
+     0.504,
+     0.668
+    ],
+    "parallax_mas": [
+     0.268,
+     0.294,
+     0.328
+    ]
+   }
+  },
+  "Gaia and our CFHT position, star of 1.0 Suns": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.1,
+     "2.5%": 5.17,
+     "16%": 9.12,
+     "50%": 16.9,
+     "84%": 35.0,
+     "97.5%": 90.7
+    },
+    "percent_below_3": 0.11,
+    "percent_below_3_if_heavier_100_times_rarer": 9.6,
+    "period_yr": [
+     10.4,
+     15.6,
+     32.5
+    ],
+    "eccentricity": [
+     0.362,
+     0.519,
+     0.674
+    ],
+    "parallax_mas": [
+     0.266,
+     0.291,
+     0.322
+    ]
+   }
+  },
+  "Gaia and our CFHT position, star of 1.5 Suns": {
+   "similar": {
+    "companion_mass": {
+     "0.135%": 3.58,
+     "2.5%": 5.79,
+     "16%": 9.9,
+     "50%": 17.9,
+     "84%": 36.4,
+     "97.5%": 93.0
+    },
+    "percent_below_3": 0.03,
+    "percent_below_3_if_heavier_100_times_rarer": 2.9,
+    "period_yr": [
+     10.4,
+     15.6,
+     32.8
+    ],
+    "eccentricity": [
+     0.362,
+     0.519,
+     0.675
+    ],
+    "parallax_mas": [
+     0.266,
+     0.291,
+     0.322
+    ]
+   }
+  },
+  "Gaia and our CFHT position, parallax held at 0.25 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 4.98,
+     "2.5%": 8.1,
+     "16%": 13.6,
+     "50%": 24.3,
+     "84%": 47.7,
+     "97.5%": 115.0
+    },
+    "percent_below_3": 3.8e-05,
+    "percent_below_3_if_heavier_100_times_rarer": 0.0038,
+    "period_yr": [
+     10.3,
+     15.7,
+     32.6
+    ],
+    "eccentricity": [
+     0.371,
+     0.522,
+     0.673
+    ],
+    "parallax_mas": [
+     0.248,
+     0.25,
+     0.252
+    ]
+   }
+  },
+  "Gaia and our CFHT position, parallax held at 0.3 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 3.53,
+     "2.5%": 5.52,
+     "16%": 9.23,
+     "50%": 15.9,
+     "84%": 31.3,
+     "97.5%": 83.7
+    },
+    "percent_below_3": 0.029,
+    "percent_below_3_if_heavier_100_times_rarer": 2.8,
+    "period_yr": [
+     10.4,
+     15.6,
+     32.2
+    ],
+    "eccentricity": [
+     0.363,
+     0.522,
+     0.672
+    ],
+    "parallax_mas": [
+     0.298,
+     0.3,
+     0.302
+    ]
+   }
+  },
+  "Gaia and our CFHT position, parallax held at 0.355 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 2.62,
+     "2.5%": 4.05,
+     "16%": 6.44,
+     "50%": 11.2,
+     "84%": 22.7,
+     "97.5%": 64.9
+    },
+    "percent_below_3": 0.4,
+    "percent_below_3_if_heavier_100_times_rarer": 29.0,
+    "period_yr": [
+     10.2,
+     15.3,
+     31.8
+    ],
+    "eccentricity": [
+     0.36,
+     0.522,
+     0.684
+    ],
+    "parallax_mas": [
+     0.353,
+     0.355,
+     0.357
+    ]
+   }
+  },
+  "Gaia and our CFHT position, parallax held at 0.4 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 2.15,
+     "2.5%": 3.29,
+     "16%": 5.2,
+     "50%": 8.94,
+     "84%": 17.9,
+     "97.5%": 55.5
+    },
+    "percent_below_3": 1.5,
+    "percent_below_3_if_heavier_100_times_rarer": 60.0,
+    "period_yr": [
+     10.1,
+     15.3,
+     31.9
+    ],
+    "eccentricity": [
+     0.362,
+     0.524,
+     0.694
+    ],
+    "parallax_mas": [
+     0.398,
+     0.4,
+     0.401
+    ]
+   }
+  },
+  "Gaia and our CFHT position, parallax held at 0.435 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 1.9,
+     "2.5%": 2.88,
+     "16%": 4.45,
+     "50%": 7.77,
+     "84%": 15.7,
+     "97.5%": 51.4
+    },
+    "percent_below_3": 3.0,
+    "percent_below_3_if_heavier_100_times_rarer": 76.0,
+    "period_yr": [
+     10.1,
+     14.8,
+     31.7
+    ],
+    "eccentricity": [
+     0.359,
+     0.532,
+     0.695
+    ],
+    "parallax_mas": [
+     0.432,
+     0.434,
+     0.436
+    ]
+   }
+  },
+  "all images, parallax held at 0.25 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 7.67,
+     "2.5%": 11.9,
+     "16%": 18.2,
+     "50%": 29.1,
+     "84%": 47.5,
+     "97.5%": 86.5
+    },
+    "percent_below_3": 1.6e-08,
+    "percent_below_3_if_heavier_100_times_rarer": 1.6e-06,
+    "period_yr": [
+     14.7,
+     22.0,
+     42.1
+    ],
+    "eccentricity": [
+     0.368,
+     0.503,
+     0.654
+    ],
+    "parallax_mas": [
+     0.248,
+     0.25,
+     0.252
+    ]
+   }
+  },
+  "all images, parallax held at 0.3 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 5.21,
+     "2.5%": 7.94,
+     "16%": 11.8,
+     "50%": 18.7,
+     "84%": 30.4,
+     "97.5%": 53.5
+    },
+    "percent_below_3": 0.0002,
+    "percent_below_3_if_heavier_100_times_rarer": 0.02,
+    "period_yr": [
+     14.4,
+     21.2,
+     41.2
+    ],
+    "eccentricity": [
+     0.36,
+     0.494,
+     0.641
+    ],
+    "parallax_mas": [
+     0.298,
+     0.3,
+     0.302
+    ]
+   }
+  },
+  "all images, parallax held at 0.355 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 3.74,
+     "2.5%": 5.52,
+     "16%": 8.08,
+     "50%": 12.0,
+     "84%": 19.6,
+     "97.5%": 36.3
+    },
+    "percent_below_3": 0.013,
+    "percent_below_3_if_heavier_100_times_rarer": 1.3,
+    "period_yr": [
+     14.5,
+     20.1,
+     37.9
+    ],
+    "eccentricity": [
+     0.356,
+     0.486,
+     0.632
+    ],
+    "parallax_mas": [
+     0.353,
+     0.355,
+     0.357
+    ]
+   }
+  },
+  "all images, parallax held at 0.4 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 3.0,
+     "2.5%": 4.32,
+     "16%": 6.28,
+     "50%": 9.29,
+     "84%": 15.3,
+     "97.5%": 27.5
+    },
+    "percent_below_3": 0.14,
+    "percent_below_3_if_heavier_100_times_rarer": 12.0,
+    "period_yr": [
+     14.2,
+     20.0,
+     37.2
+    ],
+    "eccentricity": [
+     0.347,
+     0.473,
+     0.622
+    ],
+    "parallax_mas": [
+     0.398,
+     0.4,
+     0.402
+    ]
+   }
+  },
+  "all images, parallax held at 0.435 mas": {
+   "positions": {
+    "companion_mass": {
+     "0.135%": 2.64,
+     "2.5%": 3.72,
+     "16%": 5.37,
+     "50%": 7.82,
+     "84%": 12.9,
+     "97.5%": 23.3
+    },
+    "percent_below_3": 0.49,
+    "percent_below_3_if_heavier_100_times_rarer": 33.0,
+    "period_yr": [
+     14.2,
+     19.8,
+     36.1
+    ],
+    "eccentricity": [
+     0.34,
+     0.473,
+     0.616
+    ],
+    "parallax_mas": [
+     0.432,
+     0.434,
+     0.436
+    ]
+   }
+  }
+ },
+ "chi2_rise_for_a_dark_companion_of": {
+  "Gaia alone": {
+   "1.4": 15.7,
+   "2": 4.3,
+   "3": 0.5,
+   "5": 0.0
+  },
+  "Gaia and our CFHT position": {
+   "1.4": 27.0,
+   "2": 14.6,
+   "3": 7.3,
+   "5": 2.6
+  },
+  "all images": {
+   "1.4": 41.8,
+   "2": 26.7,
+   "3": 15.9,
+   "5": 7.6
+  }
+ },
+ "chi2_rise_for_ordinary_stars_instead": {
+  "Gaia and our CFHT position": {
+   "1 star": 147.5,
+   "2 stars": 57.4,
+   "3 stars": 31.1
+  },
+  "all images": {
+   "1 star": 142.0,
+   "2 stars": 72.3,
+   "3 stars": 45.9
+  }
+ }
+}

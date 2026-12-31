@@ -1,0 +1,111 @@
+{
+ "offset_from_gaia_straight_path_mas": {
+  "image_1": [
+   6.68,
+   3.01
+  ],
+  "image_2": [
+   8.56,
+   0.51
+  ],
+  "mean": [
+   7.62,
+   1.76
+  ]
+ },
+ "by_method_east_mas": {
+  "Moffat profile": 7.4,
+  "weighted mean": 7.85
+ },
+ "range_over_16_choices_mas": [
+  [
+   7.4,
+   -0.08
+  ],
+  [
+   8.46,
+   2.82
+  ]
+ ],
+ "reference_stars": [
+  140,
+  126
+ ],
+ "ordinary_stars": {
+  "n": 102,
+  "scatter_mas": [
+   1.22,
+   2.88
+  ],
+  "largest_east_mas": 4.85
+ },
+ "stars_with_a_neighbour_within_2_arcsec": [
+  {
+   "source_id": "5626176230264178432",
+   "nearest_gaia_star_arcsec": 0.62,
+   "east_moffat": -8.1,
+   "east_weighted": -5.96
+  },
+  {
+   "source_id": "5626179112181817344",
+   "nearest_gaia_star_arcsec": 1.32,
+   "east_moffat": -2.7,
+   "east_weighted": -0.42
+  },
+  {
+   "source_id": "5626181109346973184",
+   "nearest_gaia_star_arcsec": 1.79,
+   "east_moffat": -1.1,
+   "east_weighted": -0.46
+  },
+  {
+   "source_id": "5626182311937807616",
+   "nearest_gaia_star_arcsec": 1.3,
+   "east_moffat": -13.52,
+   "east_weighted": -6.48
+  },
+  {
+   "source_id": "5626181036322449024",
+   "nearest_gaia_star_arcsec": 1.75,
+   "east_moffat": -0.35,
+   "east_weighted": -0.74
+  },
+  {
+   "source_id": "5626229762737924096",
+   "nearest_gaia_star_arcsec": 1.6,
+   "east_moffat": -2.36,
+   "east_weighted": 0.17
+  }
+ ],
+ "equal_star_7_8_arcsec_away_mas": [
+  0.38,
+  -0.97
+ ],
+ "peak_counts": [
+  17081,
+  20901
+ ],
+ "saturation_counts": 63491,
+ "hidden_star_search": {
+  "largest_excess_sigma": 2.2,
+  "at_arcsec": 1.3,
+  "largest_light_percent_beyond_0_6_arcsec": 0.22
+ },
+ "expected_east_mas_from_gaia_alone_by_companion_mass": {
+  "1.2 to 2.2 Suns": [
+   0.5,
+   1.1,
+   1.8
+  ],
+  "3 to 5 Suns": [
+   1.6,
+   2.8,
+   4.0
+  ],
+  "10 to 30 Suns": [
+   5.0,
+   7.4,
+   10.1
+  ]
+ }
+}
