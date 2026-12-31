@@ -1,0 +1,31 @@
+what,ball_radius_million_light_years,region_radius_million_light_years,share_of_galaxies_changed_percent,starlight_turned_into_heat_percent,center,tries,ball_above_the_mark,and_at_least_half_a_percent,strength_read_percent
+same size,260,260,100,3,to 1.4 billion light-years,15,15,15,2.98
+same size,260,260,100,3,1.4 to 2.8 billion light-years,15,15,15,3.04
+larger region,260,520,100,3,to 1.4 billion light-years,15,15,15,2.70
+larger region,260,520,100,3,1.4 to 2.8 billion light-years,15,15,15,2.88
+larger region,260,1040,100,3,to 1.4 billion light-years,15,15,8,1.15
+larger region,260,1040,100,3,1.4 to 2.8 billion light-years,15,15,15,2.32
+larger region,520,780,100,3,to 1.4 billion light-years,15,15,14,2.83
+larger region,520,780,100,3,1.4 to 2.8 billion light-years,15,15,15,2.94
+larger region,520,1040,100,3,to 1.4 billion light-years,15,15,5,0.24
+larger region,520,1040,100,3,1.4 to 2.8 billion light-years,15,15,15,2.81
+larger region,520,1570,100,3,to 1.4 billion light-years,15,15,4,0.40
+larger region,520,1570,100,3,1.4 to 2.8 billion light-years,15,15,12,2.27
+larger region,520,2090,100,3,to 1.4 billion light-years,15,15,3,0.22
+larger region,520,2090,100,3,1.4 to 2.8 billion light-years,15,15,8,0.78
+near region,260,260,100,3,at the Milky Way,15,0,0,
+near region,260,260,100,3,200 million light-years away,15,0,0,
+near region,260,260,100,3,390 million light-years away,15,1,0,
+near region,260,260,100,3,590 million light-years away,15,15,15,2.80
+near region,520,520,100,3,at the Milky Way,15,0,0,
+near region,520,520,100,3,200 million light-years away,15,0,0,
+near region,520,520,100,3,390 million light-years away,15,12,6,0.19
+near region,520,520,100,3,590 million light-years away,15,13,13,1.91
+only some galaxies,260,260,50,6,to 1.4 billion light-years,15,14,14,2.85
+only some galaxies,260,260,33,9,to 1.4 billion light-years,15,14,10,0.67
+only some galaxies,260,260,33,3,to 1.4 billion light-years,15,9,8,0.53
+only some galaxies,260,260,10,30,to 1.4 billion light-years,15,0,0,
+only some galaxies,520,520,50,6,to 1.4 billion light-years,15,15,15,2.54
+only some galaxies,520,520,33,9,to 1.4 billion light-years,15,15,10,0.61
+only some galaxies,520,520,33,3,to 1.4 billion light-years,15,15,13,0.56
+only some galaxies,520,520,10,30,to 1.4 billion light-years,15,0,0,
