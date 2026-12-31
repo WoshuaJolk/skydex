@@ -96,7 +96,7 @@ data:
   usage_rules: "Roman images are public at MAST without login. This work is based in part on observations made with the NASA Nancy Grace Roman Space Telescope, obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-26555. Legacy Surveys / D. Lang (Perimeter Institute)."
 known_check:
   date: "2026-12-31"
-  sources: ["SIMBAD", "NED", "Skydex", "lenscat", "SuGOHI lists", "Euclid DR1 lens lists", "DESI lens lists", "arXiv:2612.29317", "arXiv:2612.33956 (field positions)", "OpenAlex", "arXiv", "Zenodo"]
+  sources: ["SIMBAD", "NED", "Skydex", "lenscat", "SuGOHI lists", "Euclid DR1 lens lists", "Euclid Q1 lens list (2,584 entries)", "DESI lens lists", "arXiv:2612.29317", "arXiv:2612.33956 (field positions)", "OpenAlex", "arXiv", "Zenodo"]
   result: "None of the four is listed as a lens within 25 arcsec. NED lists all four galaxies as infrared sources, and none as a lens. The nearest published lens candidate is 271 arcsec away (from N45). VizieR did not answer on 31 December, so its full catalog search was not done."
 reported_to: "not yet"
 ---
