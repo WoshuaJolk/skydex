@@ -1,4 +1,4 @@
-"""Recalculates the main numbers of the entry from pulse_times.csv. Python 3, nothing to install, about a second."""
+"""Recalculates the main numbers of the entry from the tables beside this file. Python 3, nothing to install, about a second."""
 import csv
 import math
 import pathlib
@@ -6,7 +6,24 @@ import pathlib
 F = 0.01084789977807714        # flashes per second on 27 January 2022 (paper, equation 1)
 D = -3.535423550858145e-17     # change of that rate, Hz per second (paper, equation 1)
 YEAR = 365.25 * 86400
-ROWS = list(csv.DictReader(open(pathlib.Path(__file__).with_name("pulse_times.csv"), encoding="utf-8")))
+ORBIT = 1 / (3.4939461 * 3600)  # orbits per second
+DAY = 1 / 86400                # one flash a day, in hertz
+
+
+def table(name):
+    """The rows of a table that lies beside this file."""
+    return list(csv.DictReader(open(pathlib.Path(__file__).with_name(name), encoding="utf-8")))
+
+
+ROWS = table("pulse_times.csv")
+
+
+def chance(misfit, free):
+    """How often chance alone gives a misfit (chi-square) at least this large."""
+    x = misfit / 2
+    if free % 2 == 0:
+        return math.exp(-x) * sum(x ** k / math.factorial(k) for k in range(free // 2))
+    return math.erfc(math.sqrt(x)) + math.exp(-x) * sum(x ** (k + 0.5) / math.gamma(k + 1.5) for k in range(free // 2))
 
 
 def wrap(x):
@@ -81,8 +98,60 @@ print(f"5. What this clock expects between the middles of 2013.5-2016.5 and 2022
       "(the paper gives 9.2 for the real dates, and 8.7 +- 0.7 as measured)")
 
 published = 92.28
-other = 1 / (F - 1 / 86164.0905)
-print(f"6. One flash fewer per turn of the Earth: {other:.4f} s. Published {published} +- 0.03 s, ours is {(published - 1 / F) / 0.03:.1f} of these errors away")
+other = 1 / (F - DAY)
+print(f"6. One flash a day fewer: {other:.4f} s. Published {published} +- 0.03 s, ours is {(published - 1 / F) / 0.03:.1f} of these errors away; "
+      f"in the published rate, 10.836 +- 0.003 mHz, it is {(F * 1e3 - 10.836) / 0.003:.1f}")
 
-page, page_error = -3.90, 0.33
-print(f"7. Visible light only, first fit: {page:.2f} +- {page_error}; the common clock's {D * 1e17:.2f} lies {abs(page - D * 1e17) / page_error:.1f} of its errors away")
+# --- the rate in blocks of years: no flash is counted from one block to the next ---
+seven = [r for r in table("rates.csv") if r["light"] == "all light"]
+x = [float(r["mean_year"]) for r in seven]
+y = [float(r["nHz_beside_10.8479_mHz"]) for r in seven]
+w = [float(r["error_nHz"]) ** -2 for r in seven]
+total = sum(w)
+mx, my = (sum(a * b for a, b in zip(w, v)) / total for v in (x, y))
+sxx = sum(a * (b - mx) ** 2 for a, b in zip(w, x))
+slope = sum(a * (b - mx) * (c - my) for a, b, c in zip(w, x, y)) / sxx
+line = sum(a * (c - my - slope * (b - mx)) ** 2 for a, b, c in zip(w, x, y))
+steady = sum(a * (c - my) ** 2 for a, c in zip(w, y))
+unit = 1e-9 / YEAR * 1e17
+print(f"7. {len(seven)} blocks of two years: a straight line falls by {-slope * unit:.2f} +- {unit / math.sqrt(sxx):.2f} (1e-17 Hz per second), "
+      f"misfit {line:.1f} for {len(seven) - 2}; a steady rate {steady:.0f} for {len(seven) - 1}")
+
+cuts = [(r["light"], -float(r["change_1e-17_Hz_per_s"]), float(r["error"]), float(r["misfit_line"]), int(r["rates_used"]) - 2) for r in table("rate_cuts.csv")]
+for light in ("all light", "without Gaia"):
+    v = [c[1] for c in cuts if c[0] == light]
+    mean = sum(v) / len(v)
+    scatter = math.sqrt(sum((a - mean) ** 2 for a in v) / (len(v) - 1))
+    print(f"8. {light}, {len(v)} cuts: the fall lies between {min(v):.2f} and {max(v):.2f}, mean {mean:.2f}, scatter {scatter:.2f}")
+poor = sum(chance(m, free) < 0.05 for _, _, _, m, free in cuts)
+wide = [v / e / max(1, math.sqrt(m / free)) for _, v, e, m, free in cuts]
+print(f"   All {len(cuts)} cuts: at least {min(v / e for _, v, e, _, _ in cuts):.1f} errors from zero; a straight line fits poorly in {poor} "
+      f"(chance below 5 in 100); with errors widened to match, {min(wide):.1f} to {max(wide):.0f} errors")
+
+# --- the four published rhythms: (times the clock, orbits beside it, mHz, error) ---
+LINES = ((1, 0, 10.836, 0.003), (2, 0, 21.685, 0.004), (2, 2, 21.853, 0.005), (3, 1, 32.62, 0.02))
+
+
+def misfit(f, wider=1):
+    """Misfit of the published rhythms to one clock with the rate f (mHz)."""
+    return sum(((p - k * ORBIT * 1e3 - m * f) / (wider * e)) ** 2 for m, k, p, e in LINES)
+
+
+a = sum((m / e) ** 2 for m, k, p, e in LINES)
+free = sum(m * (p - k * ORBIT * 1e3) / e ** 2 for m, k, p, e in LINES) / a
+ours, lower = F * 1e3, (F - DAY) * 1e3
+print(f"9. Four published rhythms: one free clock runs at {free:.4f} +- {a ** -0.5:.4f} mHz, misfit {misfit(free):.1f} for 3 (chance {100 * chance(misfit(free), 3):.0f} in 100), "
+      f"{(ours - free) * a ** 0.5:.1f} errors from ours and {(free - lower) * a ** 0.5:.1f} from one flash a day fewer")
+print(f"   At our rate {misfit(ours):.0f} for 4, at one flash a day fewer {misfit(lower):.0f}; with errors twice as large {misfit(ours, 2):.1f} at ours")
+
+# --- side waves ---
+gain = {(int(r["times_clock"]), int(r["orbits_beside"])): float(r["gain"]) for r in table("side_waves.csv")}
+fast, slow = (sum(gain[k] for k in ((1, s), (2, s), (2, 2 * s))) for s in (1, -1))
+print(f"10. Side waves: the three on the faster side gain {fast:.0f} together, the three on the slower side {slow:.0f}. "
+      f"If the clock is the beat, the white dwarf turns once in {1 / (F + ORBIT):.2f} s")
+test = table("nameless_test.csv")
+made = [r for r in test if r["planted_side"] != "real star"]
+real = [r for r in test if r["planted_side"] == "real star"][0]
+right = sum(r["planted_side"].split(",")[0] == r["answer"] for r in made)
+print(f"    Nameless test: {right} of {len(made)} made-up series named right; the real star was called \"{real['answer']}\", {float(real['difference_in_errors']):.1f} errors, "
+      f"slower side {float(real['gain_slower_side']):.0f} (chance reaches {float(real['limit_of_chance']):.0f})")

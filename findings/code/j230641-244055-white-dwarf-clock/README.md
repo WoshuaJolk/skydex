@@ -1,6 +1,6 @@
 # SDSS J230641.47+244055.8: flash times and numbers
 
-`python3 numbers.py` fits the slowing again to `pulse_times.csv` and recalculates the numbers quoted in the entry. It needs Python 3 and nothing else.
+`python3 numbers.py` recalculates the main numbers of the entry from the five tables beside it. It needs Python 3 and nothing else.
 
 **pulse_times.csv** (64 rows): how far the flashes of one piece of light lie from our common clock (one flash every 92.1837425 s on 27 January 2022, change of the rate -3.54e-17 Hz per second). ZTF, ATLAS and Gaia are averaged over half seasons, the infrared light of WISE and NEOWISE over a year.
 
@@ -16,14 +16,35 @@
 
 In the plot, delay = 3.54e-17 / 2 x seconds² x 92.18 minus the offset in seconds. Where two times are possible, the one nearer the clock has its survey's color, the other one is gray. In three pieces (infrared 2010.82, ZTF 2021.85, ATLAS 2021.86) the gray one fits slightly better.
 
-**Numbers in the entry that this script does not recalculate**, all from our study and its draft paper of 24 December 2026:
+**rates.csv** (10 rows, the picture): the rate in blocks of two years, in nHz (billionths of a hertz) beside 10.8479 mHz, with its error. No flash is counted from one block to the next. The three rows without Gaia's light end in 2020, because there is no such light later.
+
+**rate_cuts.csv** (24 rows): a straight line through the rates for twelve ways to cut the years, with and without Gaia. `change_1e-17_Hz_per_s` is its slope, `misfit_line` and `misfit_steady` are the chi-squares of the line and of a steady rate, `rates_used` is the number of blocks. Blocks whose light allows a second rate are left out.
+
+**side_waves.csv** (12 rows): gain of each wave at so many times the clock plus so many orbits, in all light, with the clock held fixed. Chance: 99 of 100 places between the whole orbits stay below 22, and 99 of 100 sums of three below 52.
+
+**nameless_test.csv** (8 rows): what was planted in each nameless light curve, what the reader answered, and the reader's numbers. The reader didn't see the second column. The seven made-up curves have the star's dates and errors and its leftover scatter, with the sign of every night thrown by lot.
+
+**Numbers in the entry that this script does not recalculate**, all from our study and its draft paper (version 3 of 24 December and version 4 of 30 December 2026):
 - the 95% range of the slowing (whole observing seasons drawn anew, 1,000 times)
 - 8.7 ± 0.7 nHz between two groups of years (2013.5 to 2016.5 and 2022.5 to 2025.5), and the simulated clocks
 - the values of single surveys, the gains, and the outcomes in the table of tests
 - clock noise (1.7 and 3.8 errors), the companion of 19 Jupiter masses, the forecast for 2027
 - the two values for visible light alone, from the single exposures of ZTF and ATLAS
+- the errors of the blocks, the last column of the table of cuts, and what each survey shows alone
+- Gaia's single peak (293 against at most 102), and 6.6 errors between the two sides
+- the practice with J1912-4410
 
 The single exposures and the programs that measured the flash times are not attached.
+
+## How the clock was fitted
+
+- **The flash** is a sum of sine waves at φ, 2φ, φ+ψ, 2φ+2ψ and 2φ+ψ, where φ is the phase of the clock and ψ that of the orbit (3.4939461 hours). For infrared light φ and 2φ are enough. Each survey and each infrared color has its own heights and phases.
+- **Taken off:** the mean of each group of exposures (same filter and instrument, same infrared visit, or same pass of Gaia), and slow waves of the orbit in ZTF and ATLAS (two in the common fit, three in the blocks).
+- **Left out:** flagged exposures of ZTF; 347 of 5,248 exposures of ATLAS (errors, shallow, outliers); 9 and 76 of 317 infrared exposures (poor pictures, star too faint); one pass of Gaia with too few points.
+
+## The error of the blocks
+
+The paper says ± 0.4: the scatter among the cuts, about the same as a second AI agent found by drawing whole nights anew and cutting the years at random (80 draws: 3.4 ± 0.4, without Gaia 3.6 ± 0.7 with wide wings). A third agent, who had no part in the paper, wrote another program for this page. It found the same seven rates within 0.1 nHz and a fall in all 24 cuts. Its 300 draws give 3.3 ± 0.5, and 3.5 ± 0.8 without Gaia, where 5 of 299 draws don't fall. So the ± 0.4 is rather a little small than too large.
 
 ## Visible light alone: two fits of the same 6,777 exposures
 
@@ -49,7 +70,30 @@ A group holds exposures with the same color, field or telescope, and set of refe
 
 So ZTF's value depends on the curves, ATLAS's on both choices, and the value for both surveys hardly on either. The small differences to the first fit (at most 0.02) come from the way the waves are fitted. With the better period alone, the first fit's own program gives -3.84 for both.
 
-## Smaller tests and nuances that the page leaves out
+## Tests that the page leaves out
+
+| Test | Mark | Outcome |
+|---|---|---|
+| Known star AO Piscium, which speeds up, second plan | 0.7 to 1.3 times the rise in its published periods | Passed, 0.95 times. The 7.51e-17 is our own straight line through those periods, not a published number |
+| Blind second measurement, with a fit added after the main run | none | 3.94e-17 ± 0.22e-17 |
+| Blind repeat of the infrared test: five nameless stars, four of them invented | the helpers' own | Passed: all five named correctly |
+| Other counts of flashes a day, 1,000 simulated stars on each | our lead by chance in at most 1 of 1,000, in Gaia's light 1 of 100 | Passed: none, in ZTF, ATLAS and Gaia, each alone |
+| Gaia: slowing against steady | as large a lead in fewer than 1 in 100 simulated steady stars | Passed: 168 against 11, none of 1,000. Added later: a steady clock that may choose its rate from Gaia's light is behind by only 23, which 1 to 3 of 10,000 reach |
+| 1,000 simulated steady clocks | slowing as large as ours in at most 1 | Passed: none |
+| 900 planted clocks as strong as this one | right count in 95 of 100, real scatter 0.8 to 1.25 times the stated error | Passed: 899 right, scatter 1.01 and 1.03 times. A first run missed (91 of 100) through a fault in our planting program |
+| Early against late years, each by itself (added last) | none | 8.7 nHz. Simulated slowing stars show 9.2 ± 0.7, steady ones 0.0 ± 0.5. Of 1,000 steady ones 6 reach 8.7, all by a wrong peak |
+| Was the late rate lower, even if the clock wanders? (added late) | none | By at least 9 errors since 2014, 12 with Gaia. Since 2011 by 7.5, but only 2.6 if a flash was perhaps miscounted in the empty years |
+| Does a neighbor star flash instead? | no other star within 40 arcseconds above chance | Passed for all nine |
+| Simulating the nights of the discovery paper | must look like its published figure | **Missed**, so we conclude nothing. A version changed afterwards leans against us: a figure like theirs comes out in 8 of 100 cases if our count is right, in 37 if theirs is |
+| Side waves of J1912-4410, practice on simulated stars | 80 of 100 right, none on the wrong side | **Missed**: 24, and 18 for the mirror image. None on the wrong side |
+
+**The nameless test of the side waves.** Its marks were fixed before the light curves were made: at least 6 of the 7 made-up ones right, none on the wrong side, and the one without side waves not called one-sided. "One-sided" means a difference of at least 3 errors. Whoever set the marks had seen the star's side waves before; the reader hadn't. In AR Scorpii, where the answer is known, the same program finds the side waves on the faster side in Gaia's light, by 3.2 errors.
+
+**What came late or was changed.** The blocks and the side waves were added when the slowing was known. The infrared test was our group's third on these pictures. Two earlier ones ended at AR Scorpii with "cannot tell". One mark of its first plan was replaced before the run and would have failed (64 of 100 instead of 90). The Gaia test was added when all other results were known. The tests with wandering and with steady stars were changed after a first output (see below).
+
+**Why AR Scorpii failed at first.** We had quoted only one of its two published values, and our model left out its second clock. We found that afterwards, so it stays a miss.
+
+## Nuances that the page leaves out
 
 - **Other light, same fit.** With Gaia's light added, the slowing stays -3.54e-17 and its 95% range narrows to -3.83e-17 to -3.40e-17. We keep the wider one, because it was fixed before Gaia's light was opened. Visible light and Gaia without infrared light give -3.63e-17.
 - **Infrared light alone.** Its best value is -2.11e-17 in NASA's list of brightnesses, which leaves out faint moments at 4.6 µm. Measured by us on the pictures it is -3.49e-17, but whole visits drawn anew allow -4.0e-17 to -1.7e-17. At 4.6 µm alone the flash is only a hint. In these pictures ten neighbor stars came out 0.22 mag fainter than in the catalog. We had asked for 0.05, so this is stated as an offset.
@@ -63,6 +107,6 @@ So ZTF's value depends on the curves, ATLAS's on both choices, and the value for
 - **The planted clocks** found a second fault, in a program that reads ZTF's raw rows: it took the middle of 74 long exposures wrongly. The light used here has the right times.
 - **The infrared test.** The AI agent who proposed it knew an earlier claim of ours that the clock is seen in these pictures. We were told only that it "is claimed to be seen".
 
-**Chart.** `which-count.webp` is Figure 1 of our draft paper. Its right half shows peak heights read from Figure 3 of Castro Segura et al. (2025, arXiv:2506.20455).
+**Pictures.** `rate-in-blocks.webp` is drawn from `rates.csv`. `which-count.webp`, which the page showed before, is a figure of version 3 of our draft paper: how much worse other counts of flashes a day fit. Its right half shows peak heights read from Figure 3 of Castro Segura et al. (2025, arXiv:2506.20455).
 
 **Credits.** Star and flashes: Castro Segura et al. (2025). Light: ZTF (Palomar Observatory, Caltech/IPAC and partners, supported by the National Science Foundation); ATLAS (University of Hawaii, funded by NASA); WISE and NEOWISE (NASA/JPL-Caltech, UCLA); Gaia (ESA/DPAC). The measuring was done with AI agents. The observations belong to the surveys. Tables and text CC BY 4.0, program Apache 2.0.

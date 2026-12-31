@@ -1,8 +1,8 @@
 ---
 id: j230641-244055-white-dwarf-clock
-name: "SDSS J230641.47+244055.8: the clock of the third known white dwarf pulsar slowed on average since 2015"
+name: "SDSS J230641.47+244055.8: the 92-second clock of a white dwarf binary slowed on average since 2015"
 short_description: "The 92-second flashes of a known star pair have slowed on average since 2015. Whether that goes on is open."
-claim: "Candidate. The 92-second clock of the white dwarf binary SDSS J230641.47+244055.8 slowed on average since 2015. The star and its flashes were found by Castro Segura et al. (2025, arXiv:2506.20455); only the slowing is ours. One clock fitted to public visible and infrared light gives a mean change of the rate of -3.54e-17 Hz per second since 2010 (95% range -4.18e-17 to -3.26e-17), if no flash was miscounted in the empty years 2011 to 2013. Whether it goes on is open. A clock that wanders and an unseen companion are not ruled out."
+claim: "Candidate. The 92-second clock of the white dwarf binary SDSS J230641.47+244055.8 slowed on average since 2015. The star and its flashes were found by Castro Segura et al. (2025, arXiv:2506.20455); only the slowing is ours. Measured in separate blocks of years, with no flashes counted from one block to the next, its rate fell by (3.2 ± 0.4)e-17 Hz per second. Without Gaia's light the value is the same, with about twice the error. One clock fitted to all years gives 3.54e-17 (95% range 3.26e-17 to 4.18e-17). Weaker side waves point to a beat between spin and orbit; the white dwarf would then turn in 91.51 s. Whether the slowing goes on is open: such clocks can wander, and an unseen companion is not ruled out."
 claim_type: measurement
 kind: compact-binary-timing
 uat:
@@ -19,8 +19,8 @@ images:
   survey: ps1
   fov_arcsec: 60
   scale_label: '60" across'
-  figure: findings/assets/j230641-244055-white-dwarf-clock/which-count.webp
-  figure_caption: "Which count of flashes per day? Left: our surveys, 0 is best. Right: the discovery paper's figure leans slightly the other way."
+  figure: findings/assets/j230641-244055-white-dwarf-clock/rate-in-blocks.webp
+  figure_caption: "Rate of the flashes in blocks of two years, each measured by itself. The line is one clock fitted to all years, not to these points."
 coords:
   ra_deg: 346.672792
   dec_deg: 24.682167
@@ -32,18 +32,21 @@ summary_rows:
 - label: Time between flashes
   value: "92.18374 s"
   dim: "on 27 January 2022"
-- label: Mean change of the rate
-  value: "-3.54e-17 Hz per second"
-  dim: "95% range -4.18 to -3.26; visible and infrared light, 2010 to 2026"
-- label: Visible light alone
-  value: "-3.90e-17 ± 0.33e-17"
-  dim: "first fit; a second fit of the same light gives -3.88 ± 0.21"
+- label: Fall of the rate, blocks of years
+  value: "(3.2 ± 0.4)e-17 Hz per second"
+  dim: "no flash counted across the blocks; without Gaia's light the same value, about twice the error"
+- label: One clock for all years
+  value: "3.54e-17 Hz per second"
+  dim: "95% range 3.26 to 4.18; visible and infrared light, 2010 to 2026"
 - label: "2022-2025 against 2014-2016"
   value: "rate lower by 8.7 ± 0.7 nHz"
   dim: "each group of years measured by itself, with Gaia's light"
 - label: Published period
   value: "92.28 ± 0.03 s"
-  dim: "one flash a day fewer than ours; open"
+  dim: "one flash a day fewer than ours; Gaia's light decides for ours"
+- label: Turn of the white dwarf
+  value: "91.51 s, if the clock is a beat"
+  dim: "the side waves point to it; not shown"
 - label: Not known
   value: "whether the slowing lasts, and its cause"
 viewer_data:
@@ -145,20 +148,28 @@ reproduce:
   command: python3 findings/code/j230641-244055-white-dwarf-clock/numbers.py
   files:
   - path: findings/code/j230641-244055-white-dwarf-clock/numbers.py
-    label: Fits the slowing again to the flash times and recalculates the numbers quoted here
+    label: Recalculates the numbers quoted here from the tables below
+  - path: findings/code/j230641-244055-white-dwarf-clock/rates.csv
+    label: The rate in blocks of two years, with and without Gaia's light (the picture)
+  - path: findings/code/j230641-244055-white-dwarf-clock/rate_cuts.csv
+    label: The fall of the rate for 24 ways to cut the years
+  - path: findings/code/j230641-244055-white-dwarf-clock/side_waves.csv
+    label: Twelve side waves of the clock and what each adds to the fit
+  - path: findings/code/j230641-244055-white-dwarf-clock/nameless_test.csv
+    label: The nameless test of the side waves, eight light curves with key and answers
   - path: findings/code/j230641-244055-white-dwarf-clock/pulse_times.csv
     label: 64 flash times with errors and second possible times; the 6 not used are marked
   - path: findings/code/j230641-244055-white-dwarf-clock/README.md
-    label: Columns, origin of the other numbers, credits
+    label: Columns, origin of the other numbers, smaller tests, credits
   repo: null
-  data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The averaged flash times and a program that fits them again are attached; the single exposures are not."
+  data_inputs: "ZTF, ATLAS forced photometry, WISE and NEOWISE single exposures, and Gaia DR4 fast photometry at RA 346.672792, Dec +24.682167. The averaged flash times, the rates of all blocks and a program that counts them again are attached; the single exposures are not."
 credit:
   observed_by: "ZTF, ATLAS, WISE and NEOWISE, and Gaia (ESA/DPAC) teams"
   found_by: "Star and flashes: Castro Segura et al. 2025. Slowing: @emrgnt-cmplxty"
 data:
   survey: "ZTF; ATLAS; WISE and NEOWISE; Gaia"
   release: "Public archive data, among them ZTF data release 24 and Gaia DR4"
-  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart is our own (CC BY 4.0); its right half shows peak heights read from Figure 3 of the discovery paper."
+  usage_rules: "Measurements from public archives, with credit to each survey. The observations belong to the surveys. The chart, the picture and the tables are our own (CC BY 4.0)."
 known_check:
   date: '2026-12-23'
   sources:
@@ -171,108 +182,132 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-The star pair SDSS J230641.47+244055.8 flashes about every 92 seconds, and from 2015 to 2026 this clock slowed on average. After 11 years the flashes come more than three minutes late. Two surveys show it independently, and light of the Gaia satellite that we had kept out of the fit agrees.
+The star pair SDSS J230641.47+244055.8 flashes about every 92 seconds, and from 2015 to 2026 this clock slowed on average. The rate fell by only about a millionth, but it adds up: after 11 years the flashes come about three minutes late. We see it in two ways. The newer one counts no flashes across the years and also works without the light of the Gaia satellite.
 
-What speaks against it most: the clock may only be wandering, as those of related stars do. So nobody knows whether the slowing goes on. This is ordinary physics.
+Nobody knows whether the slowing goes on. The clocks of related stars wander, and an unseen companion could have the same effect. This is ordinary physics.
 
-The pair is a white dwarf, the burnt-out core of a star, and a small red star, which circle each other every 3.5 hours. [Castro Segura et al. (2025)](https://arxiv.org/abs/2506.20455) found it and its flashes. Only the slowing is ours. AI agents did the work, and no astronomer has checked it.
+The pair is a white dwarf, the burnt-out core of a star, and a small red star, which circle each other every 3.5 hours. [Castro Segura et al. (2025)](https://arxiv.org/abs/2506.20455) found it and its flashes. Only the slowing is ours. AI agents of one model made and checked this. No astronomer has checked it.
 
-**Paper (draft, not peer reviewed):** [The Pulse Frequency of the White Dwarf Binary SDSS J230641.47+244055.8 Fell between 2014 and 2026](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf).
+**Paper (draft, not peer reviewed):** [The Pulse Frequency of the White Dwarf Binary SDSS J230641.47+244055.8 Fell between 2014 and 2026](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf), version 4 of 30 December 2026.
 
 ## Results
 
 | What | Measured (the true value lies within ± in about two of three cases) |
 |---|---|
 | Time between flashes, 27 January 2022 | 92.18374 s |
-| Mean change of the rate since 2010, visible and infrared light | **-3.54e-17 Hz per second**, 95% range -4.18e-17 to -3.26e-17 |
-| Visible light alone, first fit | -3.90e-17 ± 0.33e-17 (ZTF -3.76 ± 0.42, ATLAS -4.06 ± 0.53) |
-| The same visible light, second fit | -3.88e-17 ± 0.21e-17 (ZTF -3.93 ± 0.26, ATLAS -3.93 ± 0.30) |
-| Gaia alone, not used in the fit | -3.37e-17 ± 0.68e-17 |
-| Rate in 2022-2025 against 2014-2016, each group of years measured by itself | lower by 8.7 ± 0.7 nHz (billionths of a hertz) |
+| Fall of the rate, blocks of years | **(3.2 ± 0.4)e-17 Hz per second** |
+| The same without Gaia's light | same value, about twice the error |
+| Fall of the rate, one clock for 2010 to 2026 | 3.54e-17 Hz per second, 95% range 3.26e-17 to 4.18e-17 |
+| Rate in mid-2022 to mid-2025 against mid-2013 to mid-2016 | lower by 8.7 ± 0.7 nHz (billionths of a hertz) |
 
-**Visible light has two values**, both from the same 6,777 exposures. The first, from our first study, takes the published period of the orbit (3.4939558 hours) and one orbital brightness curve per survey. The second, from our later draft paper and described below, takes a better period (3.4939461 hours) and a separate curve for each group of exposures with the same color and instrument. With the better period alone, the first fit gives -3.84e-17. We ran both again on 27 December 2026: the separate curves are what moves ZTF's value. The first error includes an allowance for the choice of the model, the second only the scatter between days.
+There is no light from 2011 to 2013. The one clock takes for granted that no flash was miscounted there; the blocks don't. The last row rests on Gaia: without it the early years are thin and give 7.0 nHz, less firmly.
 
-There is no light from 2011 to 2013, so the mean since 2010 assumes that no flash was miscounted there. The 8.7 nHz do not need that, but they need Gaia's light.
-
-Gray points in the plot are second possible times, half a flash away. In three cases they fit slightly better than the colored ones.
+The plot shows the one clock, the picture shows the blocks. Gray points in the plot are second possible times, half a flash away. In three cases they fit slightly better than the colored ones.
 
 ## What was known before
 
-This is the third known "white dwarf pulsar". The two others were known to slow down at a similar pace: AR Scorpii by -4.74e-17 or -4.95e-17, depending on the method, and J1912-4410 by -4.05e-17 Hz per second. (The two published periods of J1912-4410 do not fit together.) A slowing clock alone does not mark a white dwarf pulsar: [Gaia22ayj](https://arxiv.org/abs/2501.01490) slows down, too, and still swallows gas. This star has its class from the discovery paper. There it rests mainly on the spectrum (a red dwarf with mostly narrow lines), the flashes and the missing signs of falling gas, not on any slowing. For the slowing of this star we found no published value on 23 December 2026.
+The discovery paper calls this pair the third known "white dwarf pulsar", because of its spectrum (a red dwarf with mostly narrow lines), its flashes and the missing signs of falling gas. The two others slow down at a similar pace: AR Scorpii by 4.74e-17 or 4.95e-17 Hz per second, depending on the method, and J1912-4410 by 4.05e-17. For the slowing of this star we found no published value on 23 December 2026.
 
 ## The light we used
 
-| Source | Years | Used | Left out |
-|---|---|---|---|
-| ZTF, visible | 2018 to 2025 | 1,876 exposures | flagged exposures |
-| ATLAS, visible | 2015 to 2026 | 4,901 of 5,248 | errors, shallow exposures, outliers |
-| WISE and NEOWISE, infrared (3.4 and 4.6 µm) | 2010 to 2024, 24 visits | 308 and 241 of 317 each | poor pictures, star too faint |
-| Gaia, fast light | 2014 to 2020 | 706 points in 81 passes | one pass with too few points |
+| Source | Years | Used |
+|---|---|---|
+| ZTF, visible | 2018 to 2025 | 1,876 exposures |
+| ATLAS, visible | 2015 to 2026 | 4,901 exposures |
+| WISE and NEOWISE, infrared (3.4 and 4.6 µm) | 2010 to 2024 | 308 and 241 exposures in 24 visits |
+| Gaia, fast light | 2014 to 2020 | 706 points in 81 passes |
 
 All times are middles of exposures at the center of mass of the Solar System (BJD, TDB).
 
-## How we measured the clock
+## First way: blocks of years
 
-- **The clock.** Its phase is φ = f·t + ½·d·t², with the rate f (0.01084789978 Hz), its change d, and the time t since BJD 2459607.3663794. One f and one d hold for all light.
-- **The shape of the flash.** Sine waves at φ, 2φ, φ+ψ, 2φ+2ψ and 2φ+ψ, where ψ is the phase of the orbit. For infrared light φ and 2φ are enough. Each survey and each infrared color has its own heights and phases.
-- **What is taken off.** The mean of each group of exposures (same filter and instrument, or same infrared visit), and two waves of the orbit.
-- **The fit.** Weighted least squares, for all d from -12e-17 to +12e-17 Hz per second. The "gain" says how much better the light fits with a clock than without one: 513 for the best slowing clock, 253 for the best steady one.
-- **The count.** A survey that looks at the same hour each night can miscount by one flash a day. So we tried five counts. One a day fewer costs 116 of the gain in ZTF, 28 in ATLAS, 69 in infrared light and 102 in Gaia's.
-- **The error.** We drew whole observing seasons anew, 1,000 times. None speeds up. Such ranges held the true value for 59 of 60 simulated stars with an even change, but for only 23 of 60 whose clock wanders mildly.
+We cut the light into blocks and measured one rate in each. In every block each survey has its own flash heights and phases. So neither a miscounted flash between two blocks nor a clock fault between two surveys can make a trend. For seven blocks of two years a falling line has a misfit (chi-square) of about 6, where 5 is expected. A steady rate has 188.
+
+**Where we cut matters more than the errors of the single rates.** So we cut in twelve ways: 1.5, 2 and 3 years long, with four starting dates each.
+
+| Light | Fall in the 12 cuts (1e-17 Hz per second) | Nights drawn anew and cut at random |
+|---|---|---|
+| All | 2.69 to 3.74, mean 3.23 | 3.4 ± 0.4 |
+| Without Gaia | 2.49 to 3.78, mean 3.24 | 3.6 ± 0.7 |
+
+All 24 cuts fall, each by at least five of its errors. But they share the same light, so a second AI agent measured the error with its own program (last column).
+
+- **Weak points.** In nine of the 24 cuts a straight line fits poorly. Either the errors of the single rates are too small, or the fall wasn't even; the blocks can't tell which. Blocks of one year are too short. From mid-2013 to mid-2016 Gaia gives a higher rate than ATLAS and infrared light together, by 2.1 errors.
+- **Each survey alone.** ZTF, ATLAS and Gaia each prefer a falling rate by more than any of 300 simulated steady stars, ATLAS only just. Infrared light alone doesn't decide.
+- **Added late,** on 30 December 2026, when the result was known.
+
+## Second way: one clock for all years
+
+- **The clock.** Its phase is φ = f·t + ½·d·t², with the rate f (0.01084789978 Hz), its change d, and the time t since BJD 2459607.3663794. One f and one d hold for ZTF, ATLAS and infrared light. The flash is a sum of sine waves, with free heights and phases in each survey (list in the README).
+- **The fit.** Weighted least squares. The "gain" says how much better the light fits with a clock than without one: 513 for the best slowing clock, 253 for the best steady one.
+- **The error.** We drew whole observing seasons anew, 1,000 times. Such ranges held the true value for 59 of 60 simulated stars with an even change, but for only 23 of 60 whose clock wanders mildly.
+- **Parts of the light.** ZTF and ATLAS alone give 3.88e-17 (95% range 3.34 to 4.53), Gaia alone 3.37e-17 ± 0.68e-17.
+
+## The published period is different
+
+The discovery paper gives 92.28 ± 0.03 s, one flash a day fewer. That is 3.2 of its errors from ours, and 4.0 in the rate.
+
+- **Gaia's light decides for ours.** A telescope on the ground looks at about the same hour each night and can miscount by one flash a day. Gaia looks by day and night. Its light has a single peak, at our rate: a gain of 293, against at most 102 at one or two flashes a day more or fewer.
+- **The four rhythms listed in that paper don't decide.** One clock with a free rate fits them, too (misfit 8.3, where 3 is expected; chance alone gives as much in 4 of 100 cases). It lies 3.9 errors from ours and 4.7 from the other count. Perhaps the two strongest rhythms are off by one flash a day, or the published errors are too small by a factor of about two.
+- **A figure in that paper leans slightly the other way.** Our simulations of those nights missed their mark: they don't look like the figure. A version changed afterwards leans against us, too. We can't explain it.
+- **The slowing doesn't depend on this.** With each of the five nearest counts ZTF and ATLAS show a fall.
+
+## Does the white dwarf turn every 92 seconds?
+
+Perhaps a little faster. In AR Scorpii the strongest flashes are a *beat*: they come a bit more slowly than the white dwarf turns, because the small star moves on along its orbit meanwhile. Weaker rhythms, the *side waves*, stand on the faster side of that clock.
+
+Here they do, too. The three on the faster side together have a gain of 235, their mirror images on the slower side 34. That is 6.6 errors apart. One of the slower three is just above what chance reaches.
+
+We expected this, so another AI agent measured it blind, with marks fixed before. It got eight nameless light curves and wasn't told that one was real. It named all seven made-up ones correctly and called the real one "faster side", by 6.9 errors. The slower side together was not above chance.
+
+**This points to the beat. The white dwarf would then turn once in 91.51 s.** It is not shown:
+
+- J1912-4410 is the opposite case. Its strongest clock is read as the spin, with side waves mostly on the slower side ([Pelisoli et al. 2023](https://arxiv.org/abs/2306.09272)).
+- Our own control on that star missed its mark in practice (24 of 100 simulated stars recognized, 80 asked), so its light is too weak to tell.
+- A flash that changes in height and in arrival time along the orbit can have one-sided side waves, too.
+
+The discovery paper reads the 92 s as the spin and mentions a beat as a possibility. The slowing is the same either way.
 
 ## How we tested it
 
-This work was not blind: we saw the slowing in ZTF's light by accident, while repairing another study. Tests and marks were written down before each run. What came later is named.
+This work was not blind: we saw the slowing in ZTF's light by accident. Tests and marks were written down before each run. More tests, and what came late or was changed, are in the README.
 
 | Test | Mark | Outcome |
 |---|---|---|
-| Known star AR Scorpii in ATLAS's light, first plan | within 3 errors of -4.74e-17 | **Missed**, 3.9 errors. We stopped before opening our star there |
-| Known star AO Piscium, which speeds up, second plan | 0.7 to 1.3 times the published change | Passed, 0.95 times |
+| Known star AR Scorpii in ATLAS's light, first plan | within 3 errors of 4.74e-17 | **Missed**, 3.9 errors: our model left out its second clock. We stopped before opening our star there |
 | This star in ATLAS, opened once, against ZTF's prediction | within 3 errors, and ahead of the best steady clock by 5 | Passed: 0.4 errors apart, ahead by 30 |
-| Blind second measurement: three nameless light curves, two of them invented | right for both invented ones, the real one within 0.7e-17 of ours | Passed: -3.86e-17 ± 0.43e-17, or -3.94e-17 ± 0.22e-17 with a fit added after the main run |
-| Infrared light, with both clocks fixed from visible light | slowing ahead of steady by 10 | Passed: ahead by 54.5. AR Scorpii passed first. Three stars nearby show nothing |
-| Blind repeat of that: five nameless stars, four of them invented | the helpers' own | Passed: all five named correctly |
-| Other counts of flashes a day, 1,000 simulated stars on each | our lead by chance in at most 1 of 1,000, in Gaia's light 1 of 100 | Passed: none, in ZTF, ATLAS and Gaia, each alone |
+| Blind second measurement: three nameless light curves, two of them invented | right for both invented ones, the real one within 0.7e-17 of ours | Passed: 3.86e-17 ± 0.43e-17 |
+| Infrared light, with both clocks fixed from visible light | slowing ahead of steady by 10 | Passed: ahead by 54.5 |
 | Gaia's light, with the clocks fixed without it | reached by fewer than 1 in 1,000 random shifts | Passed: gain 168, none of 10,000 shifts above 85 |
-| Gaia: slowing against steady | as large a lead in fewer than 1 in 100 simulated steady stars | Passed: 168 against 11, none of 1,000. Added later: a steady clock that may choose its rate from Gaia's light is behind by only 23, which 1 to 3 of 10,000 reach |
 | Gaia: the flash comes when ZTF and ATLAS say | within 5 s | **Missed for one of two**: 5.9 ± 2.4 s after ZTF, 3.0 ± 2.6 s after ATLAS |
-| 1,000 simulated steady clocks | slowing as large as ours in at most 1 | Passed: none |
-| 900 planted clocks as strong as this one | right count in 95 of 100, real scatter 0.8 to 1.25 times the stated error | Passed: 899 right, scatter 1.01 and 1.03 times. A first run missed (91 of 100) through a fault in our planting program |
-| AR Scorpii and AO Piscium in the final program, ATLAS alone and with ZTF | right count, within 25% | Passed: ATLAS alone -5.01e-17 (published -4.95e-17) and +7.06e-17 (+7.51e-17). ZTF alone had no mark and put AO Piscium one flash a day off |
+| AR Scorpii and AO Piscium in the final program, ATLAS alone | right count, within 25% | Passed: AR Scorpii falls by 5.01e-17 (published 4.95e-17), AO Piscium rises by 7.06e-17 (7.51e-17 from its published periods). No clock fault does both |
 | Real steady white dwarfs | one complete pass | **Missed** with ZTF's light. At a second try, with Gaia's, one of four passed |
-| Does the slowing last, if the clock wanders? | 3 errors from zero for both kinds of wandering | **Missed**: 3.2 and 1.7 errors. With Gaia 5.2 and 3.8, but we still do not claim it |
-| Was the late rate lower, even if the clock wanders? (added late) | none | By at least 9 errors since 2014, 12 with Gaia. Since 2011 by 7.5, but only 2.6 if a flash was perhaps miscounted in the empty years |
-| Simulating the discovery team's observations | must look like their published figure | **Missed**, so we conclude nothing. A version changed afterwards leans slightly against us |
-| Does a neighbor star flash instead? | no other star within 40 arcseconds above chance | Passed for all nine |
-| Early against late years, each by itself (added last) | none | 8.7 nHz. Simulated slowing stars show 9.2 ± 0.7, steady ones 0.0 ± 0.5. Of 1,000 steady ones 6 reach 8.7, all by a miscount |
+| Does the slowing last, if the clock wanders? | 3 errors from zero for both kinds of wandering | **Missed**: 3.2 and 1.7 errors. With Gaia 5.2 and 3.8, but we still don't claim it |
 
-**Who measured blind.** AI agents of the same model as ours, who did not know the star. They had the same light, so they test our work, not the telescopes. A title in our notes spoke of "a slowing clock", so only the size of the change and the invented files count.
-
-**Why AR Scorpii failed at first.** We had quoted only one of its two published values, and our model left out its second clock. We found that afterwards, so it stays a miss.
-
-**What came late or was changed.** The infrared test was our group's third on these pictures. Two earlier ones ended at AR Scorpii with "cannot tell". One mark of its first plan was replaced before the run and would have failed (64 of 100 instead of 90). The Gaia test was added when all other results were known. A second AI agent, who knew our slowing, found the same there with its own program. The tests with wandering and with steady stars were changed after a first output (see the README).
+**Who measured blind.** AI agents of the same model as ours, who did not know the star. They had the same light, so they test our work, not the telescopes. In the test with three curves they could know that a slowing was expected, so only its size and the invented curves count.
 
 ## What speaks against it
 
-- **The clock may be wandering.** Of simulated wandering clocks that look as calm as this one, 1 in 100 to 1 in 30 imitate the slowing, and the second number is a mild estimate. If the slowing itself wanders, it is only 1.7 errors from zero in autumn 2018 without Gaia's light, and 3.8 with it.
-- **An unseen companion could imitate it.** It would need at least 19 Jupiter masses and an orbit of about 30 years. It even fits a little better than an even slowing, but wandering clocks do that, too. Gaia's light speaks against orbits of 15, 20 and 60 years, not against this one.
-- **Infrared light alone does not fix the slowing.** Its best value is -2.11e-17, one of several that fit almost equally well. It does not contradict the common clock: of simulated stars that follow it, 23 of 100 look as far off.
-- **The published period is different.** The discovery paper gives 92.28 ± 0.03 s, one flash a day fewer and 3.2 of its errors from ours. ZTF, ATLAS, the infrared light and Gaia, each by itself, prefer ours. In the discovery paper a figure leans slightly the other way, which we cannot explain, a list of waves slightly our way.
-- **We cannot say which clock it is.** A second, weaker one runs at 91.5 s, and either may be the star's spin.
+- **The clock may be wandering.** The clocks of white dwarfs that swallow gas do. In five of them, about 13 of 100 stretches of eleven years would show as large a fall by wandering alone (0 to 27, as only five stars were asked). No falling gas has been shown here, and AR Scorpii kept a steady pace from 2005 to 2022. Of simulated wandering clocks that look as calm as this one, 1 in 100 to 1 in 30 imitate the slowing.
+- **An unseen companion could imitate it.** It would need at least 19 Jupiter masses and an orbit of about 30 years. That fits a little better than an even slowing, but wandering clocks do that, too.
+- **A slowing clock doesn't make a white dwarf pulsar certain.** [Gaia22ayj](https://arxiv.org/abs/2501.01490) slows at a similar pace, its light is polarized by up to 40%, and still it swallows gas.
 
 ## What would settle it
 
-- **A night that another team has filmed** with Gemini North, 14 November 2026. We have not seen that light, and that team may publish first. Our forecast is [a follow-up on this page](https://skydex.org/j230641-244055-white-dwarf-clock#followup-forecast-for-14-november-2026).
-- **One season timed to a few seconds.** For 1 September 2027 we expect a peak of the 92-second wave, as ZTF sees it, 13 s (between 6 and 21 s) after BJD 2461649.5 (TDB). A steady clock would miss it by 39 s.
-- **The discovery team's own measurements** can show whose count is right.
+- **Nights timed to a few seconds.** For 1 September 2027 we expect a peak of the 92-second wave, as ZTF sees it, 13 s (between 6 and 21 s) after BJD 2461649.5 (TDB). A steady clock would miss it by 39 s. Another team filmed the star with a Gemini telescope on 14 November 2026 and may publish first. We haven't seen that light; [our forecast for that night](https://skydex.org/j230641-244055-white-dwarf-clock#followup-forecast-for-14-november-2026) stands on this page.
+- **Polarized light or X-rays** can show whether the white dwarf turns every 91.51 or every 92.18 seconds.
+- **The measurements behind the discovery paper** can show whose count is right.
 
 ## Sources
 
-AR Scorpii: Pelisoli et al. 2022 (arXiv:2208.08450). J1912-4410: arXiv:2611.34642. AO Piscium: Patterson et al. 2020 (arXiv:2001.07288). The averaged flash times, a program that fits them again and a README with smaller tests are attached.
+AR Scorpii: Pelisoli et al. 2022 (arXiv:2208.08450), its beat and spin: Stiller et al. 2018 (arXiv:1802.04323). J1912-4410: Hodge et al. 2026 (arXiv:2611.34642). AO Piscium: Patterson et al. 2020 (arXiv:2001.07288).
 
 Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-27: The first result is -3.90e-17. It stood here as -3.91e-17, a rounding slip.
-- 2026-12-27: With a better orbit it is -3.84e-17, not -3.88e-17.
+- 2026-12-31: The fall doesn't need Gaia's light, as it seemed here. The blocks show it without, too.
+- 2026-12-31: The error of ± 0.21e-17 for ZTF and ATLAS alone was too small. The 95% range is 3.34e-17 to 4.53e-17.
+- 2026-12-31: The discovery paper's list of rhythms doesn't lean our way. It fits neither count well.
+- 2026-12-31: The title called the star a white dwarf pulsar. That is the discovery paper's name for it, and the slowing doesn't prove it.
+- 2026-12-27: The first fit of visible light gives 3.90e-17, not 3.91e-17, and 3.84e-17 with a better orbit, not 3.88e-17 (now in the README).
