@@ -244,7 +244,7 @@ Five more objects were added on 2026-12-31:
 - GCT0751: it is too faint for most single exposures outside 2017. The other years come from sums of many exposures; see its page (gct0751).
 - GCT0752: 23 of its 32 positions, those of 2022 and 2023, are values from source catalogues, not yet measured again on the images. No integration yet.
 - GCT0753: most positions are values from source catalogues; see its page (gct0753).
-- GCT0754: two oppositions, arc of 1.1 years. Each of its six DECam positions is the sum of one night.
+- GCT0754: two oppositions, arc of 1.1 years. Each of its six DECam positions is the sum of one night; see its page (gct0754).
 
 The identification check is a judgment based on counted orbit fits against the MPC catalogs. Some objects may have been designated by others after my check.
 
@@ -329,3 +329,5 @@ AI disclosure: the search, the fits and the checks were run with AI agents (Clau
 - 2026-12-31: credit to Zesen Huang for seven objects already in this catalogue, GCT0489 (C146), GCT0494 (C775), GCT0538 (C142), GCT0555 (C092), GCT0562 (C603), GCT0688 (C772) and GCT0715 (C148), which were public first in Huang's list (section Confidence and column also_reported_by).
 - 2026-12-31: +2 objects, total 590: GCT0750 (hot classical, high-inclination, a 38.03 AU, q 35.4 AU, i 39.4°, three oppositions) and GCT0751 (detached, a 88.1 AU, q 56.6 AU, i 38.0°, five oppositions), with its own page (gct0751). GCT0747 has been submitted to the MPC. Seven of the 17 positions of GCT0751 had been submitted on 11 Dec 2026 as GCD0004; the others follow; MPC count 566 of 590. No other row changed. Orbital elements only, no positions.
 - 2026-12-31: +3 objects, total 593: GCT0752 (Centaur, a 22.4 AU, q 13.7 AU, i 17.3°, three oppositions), GCT0753 (on an almost upright orbit, a 41.0 AU, q 11.7 AU, i 74.2°, four oppositions), with its own page (gct0753), and GCT0754 (plutino, a 39.3 AU, q 30.2 AU, i 46.6°, two oppositions; all 41 orbits I followed stay in the 3:2 resonance with Neptune for 10 million years). They are not submitted to the MPC yet; MPC count 566 of 593. Orbital elements only, no positions.
+- 2026-12-31: 33 rows of catalog.csv corrected; the number of nights does not change in any of them. In 17 rows H and the size change, because the DECam catalogue magnitudes, or the bands they were given in, have been corrected: GCT0174, 0287, 0294, 0301, 0424, 0426, 0431, 0434, 0461, 0490, 0514, 0516, 0517, 0520, 0521, 0522 and 0583. The pages of GCT0514, GCT0516 and GCT0517 now give the same values. In 17 rows the number of positions is lower, because I removed duplicate catalogue rows of the same exposures: GCT0030, 0053, 0057, 0058, 0065, 0066, 0070, 0072, 0075, 0095, 0117, 0189, 0240, 0280, 0431, 0441 and 0466. For GCT0466 this also changes the orbit slightly (a from 36.595 to 36.603 AU).
+- 2026-12-31: GCT0754 now has its own page (gct0754). Totals and MPC count do not change.
