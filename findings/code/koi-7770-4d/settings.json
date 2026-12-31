@@ -1,0 +1,15 @@
+{
+ "kic": 6198256,
+ "period_d": 3.548287,
+ "mid_bkjd": 131.83563,
+ "hours": 3.2,
+ "star_radius_sun": 1.428,
+ "star_radius_error": 0.102,
+ "star_density_sun": 0.45,
+ "star_density_error": 0.1,
+ "limb_darkening": [
+  0.31,
+  0.31
+ ],
+ "other_signals": []
+}
