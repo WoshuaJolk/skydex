@@ -1,0 +1,57 @@
+where,position,stars,by_chance
+"5 to 10 arcsec from a single position, within 45 degrees of the direction of the ecliptic, and of the direction across it",along,910,237.0
+"5 to 10 arcsec from a single position, within 45 degrees of the direction of the ecliptic, and of the direction across it",across,380,240.9
+"along the trail (0 first position, 1 last)",-2.0,17,10.8
+"along the trail (0 first position, 1 last)",-1.75,10,13.1
+"along the trail (0 first position, 1 last)",-1.5,15,13.5
+"along the trail (0 first position, 1 last)",-1.25,14,16.6
+"along the trail (0 first position, 1 last)",-1.0,12,17.1
+"along the trail (0 first position, 1 last)",-0.75,30,15.9
+"along the trail (0 first position, 1 last)",-0.5,29,17.3
+"along the trail (0 first position, 1 last)",-0.25,84,18.5
+"along the trail (0 first position, 1 last)",0.0,170,17.6
+"along the trail (0 first position, 1 last)",0.25,116,16.9
+"along the trail (0 first position, 1 last)",0.5,103,15.2
+"along the trail (0 first position, 1 last)",0.75,106,18.6
+"along the trail (0 first position, 1 last)",1.0,155,17.6
+"along the trail (0 first position, 1 last)",1.25,62,17.2
+"along the trail (0 first position, 1 last)",1.5,35,14.9
+"along the trail (0 first position, 1 last)",1.75,14,10.1
+"along the trail (0 first position, 1 last)",2.0,9,10.2
+"along the trail (0 first position, 1 last)",2.25,5,9.2
+"along the trail (0 first position, 1 last)",2.5,9,6.7
+"along the trail (0 first position, 1 last)",2.75,5,7.2
+"along the trail (0 first position, 1 last)",3.0,10,5.9
+across the trail (arcsec),-30,49,40.5
+across the trail (arcsec),-27,43,41.7
+across the trail (arcsec),-24,41,45.2
+across the trail (arcsec),-21,51,43.4
+across the trail (arcsec),-18,40,42.3
+across the trail (arcsec),-15,47,42.8
+across the trail (arcsec),-12,47,44.5
+across the trail (arcsec),-9,33,43.5
+across the trail (arcsec),-6,37,42.2
+across the trail (arcsec),-3,121,42.0
+across the trail (arcsec),0,465,45.9
+across the trail (arcsec),3,204,41.8
+across the trail (arcsec),6,53,46.4
+across the trail (arcsec),9,30,41.6
+across the trail (arcsec),12,38,45.4
+across the trail (arcsec),15,38,41.8
+across the trail (arcsec),18,38,43.7
+across the trail (arcsec),21,39,47.1
+across the trail (arcsec),24,43,38.2
+across the trail (arcsec),27,53,45.4
+across the trail (arcsec),30,52,42.3
+"another star at the other end, trail turned by (degrees)",0,34,
+"another star at the other end, trail turned by (degrees)",30,3,
+"another star at the other end, trail turned by (degrees)",60,3,
+"another star at the other end, trail turned by (degrees)",90,4,
+"another star at the other end, trail turned by (degrees)",120,6,
+"another star at the other end, trail turned by (degrees)",150,6,
+"another star at the other end, trail turned by (degrees)",180,2,
+"another star at the other end, trail turned by (degrees)",210,4,
+"another star at the other end, trail turned by (degrees)",240,3,
+"another star at the other end, trail turned by (degrees)",270,4,
+"another star at the other end, trail turned by (degrees)",300,3,
+"another star at the other end, trail turned by (degrees)",330,7,

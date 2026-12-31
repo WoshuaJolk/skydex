@@ -1,0 +1,8 @@
+group,objects,marks,marks_with_a_star,by_chance,positions,stars_within_3_arcsec,stars_by_chance
+"lost, one night, since 1930",6718,7000,1877,171.8,9766,1086,77.0
+"lost, two nights, since 1930",527,1061,164,27.1,1655,112,13.6
+"lost, three or more nights, since 1930",32,225,6,5.6,260,2,2.0
+"lost, before 1930",337,370,11,8.3,371,2,2.1
+"lost, but found among the known asteroids (left_out.csv)",162,300,4,7.4,455,1,4.0
+"first row, only objects with a noted daily motion",218,223,62,6.6,238,33,3.5
+numbered asteroids,7166,,,,12379,88,70.2

@@ -1,0 +1,72 @@
+{
+ "lost": 9144,
+ "left_out": 175,
+ "objects": 7614,
+ "of_one_night": 6718,
+ "positions": 12052,
+ "marks": 8656,
+ "trails": 2646,
+ "trails_with_a_star_at_an_end": 307,
+ "objects_above_09": 1539,
+ "wrong_ones_expected": 71,
+ "same_at_control_places": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "sum_of_probabilities": 2044,
+ "sum_at_control_places": [
+  46,
+  22,
+  28,
+  31,
+  38,
+  23,
+  38,
+  31,
+  46,
+  40,
+  24,
+  37
+ ],
+ "control_places_with_the_real_classes": [
+  59,
+  80,
+  64,
+  60,
+  54,
+  64,
+  78,
+  82,
+  73,
+  67,
+  70,
+  71
+ ],
+ "numbered_asteroids_that_would_be_named": 95,
+ "one_half_against_the_other": [
+  1478,
+  71,
+  67
+ ],
+ "excess_within_3_10_20_arcsec": [
+  1352,
+  3513,
+  4509
+ ],
+ "stars_that_moved": 984,
+ "star_minus_noted_median_quartiles": [
+  -0.6,
+  -1.2,
+  0.0
+ ]
+}
