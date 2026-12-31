@@ -1,0 +1,23 @@
+program,telescope,code,before,before_error,after,after_error,jump,jump_error
+first,ZTF,I41,16.31,0.08,0.92,0.08,15.39,0.11
+first,ATLAS Haleakala,T05,0.00,0.09,-0.03,0.11,0.02,0.14
+first,ATLAS Mauna Loa,T08,-0.04,0.09,0.14,0.10,-0.18,0.14
+first,Mt. Lemmon,G96,0.16,0.10,-0.03,0.13,0.19,0.17
+first,Pan-STARRS 1,F51,0.54,0.06,0.47,0.07,0.07,0.09
+first,Pan-STARRS 2,F52,0.65,0.07,0.42,0.07,0.23,0.10
+without names,ZTF,I41,16.14,0.12,0.93,0.11,15.21,0.16
+without names,ATLAS Haleakala,T05,-0.05,0.11,0.10,0.14,-0.14,0.18
+without names,Mt. Lemmon,G96,0.19,0.14,0.05,0.16,0.14,0.21
+without names,Pan-STARRS 1,F51,0.52,0.07,0.38,0.11,0.13,0.13
+"same exposure only, 1",ZTF,I41,16.07,0.06,1.05,0.07,15.01,0.09
+"same exposure only, 1",ATLAS Haleakala,T05,-0.03,0.07,0.03,0.08,-0.06,0.11
+"same exposure only, 1",ATLAS Mauna Loa,T08,0.14,0.07,0.20,0.09,-0.07,0.11
+"same exposure only, 1",Mt. Lemmon,G96,0.28,0.12,-0.33,0.13,0.61,0.18
+"same exposure only, 1",Pan-STARRS 1,F51,0.63,0.07,0.55,0.09,0.08,0.11
+"same exposure only, 1",Pan-STARRS 2,F52,0.66,0.09,0.38,0.07,0.28,0.12
+"same exposure only, 2",ZTF,I41,16.07,0.06,1.04,0.07,15.03,0.09
+"same exposure only, 2",ATLAS Haleakala,T05,-0.05,0.07,0.03,0.08,-0.08,0.10
+"same exposure only, 2",ATLAS Mauna Loa,T08,0.09,0.07,0.21,0.09,-0.12,0.11
+"same exposure only, 2",Mt. Lemmon,G96,0.19,0.11,-0.20,0.11,0.40,0.16
+"same exposure only, 2",Pan-STARRS 1,F51,0.65,0.06,0.51,0.07,0.14,0.09
+"same exposure only, 2",Pan-STARRS 2,F52,0.61,0.07,0.32,0.06,0.29,0.10
