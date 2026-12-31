@@ -1,0 +1,103 @@
+{
+ "object": "EUCL J094009.25+683858.3",
+ "z_lens": 0.6212,
+ "z_source": 1.4426,
+ "imaging": {
+  "galaxy_centre_pixel": [
+   47.063,
+   44.708
+  ],
+  "image_A_xy_arcsec": [
+   -0.755,
+   0.047
+  ],
+  "image_B_xy_arcsec": [
+   1.617,
+   -0.15
+  ],
+  "r_A_arcsec": 0.757,
+  "r_B_arcsec": 1.624,
+  "angle_AGB_deg": 178.3,
+  "separation_arcsec": 2.381,
+  "light_PA_deg": 172.7,
+  "vis_reduced_chi2": 0.71
+ },
+ "flux_ratio_A_over_B": {
+  "Y": {
+   "A_over_B": 1.21,
+   "clone_mean": 1.0,
+   "clone_scatter": 0.02
+  },
+  "J": {
+   "A_over_B": 1.12,
+   "clone_mean": 1.01,
+   "clone_scatter": 0.05
+  },
+  "H": {
+   "A_over_B": 0.97,
+   "clone_mean": 1.0,
+   "clone_scatter": 0.03
+  },
+  "VIS": {
+   "A_over_B": 1.17
+  }
+ },
+ "lens_model": {
+  "note": "Exact solution, not a test: as many parameters as measurements.",
+  "b_arcsec": 1.148,
+  "b_err": 0.008,
+  "axis_ratio": 0.78,
+  "axis_ratio_err": 0.02,
+  "mass_PA_deg": 173.5,
+  "mass_PA_err": 0.9,
+  "angle_from_west_rad": 1.4571,
+  "flux_ratio_used": 1.12,
+  "magnification_A": 3.0,
+  "magnification_B": 2.7,
+  "source_xy_arcsec": [
+   0.432,
+   -0.036
+  ],
+  "half_separation_arcsec": 1.191,
+  "Dls_over_Ds": 0.466,
+  "sigma_SIS_from_half_separation_kms": 298,
+  "round_lens_flux_ratio": 0.47,
+  "sigma_below_which_B_has_no_counter_image_kms": 246
+ },
+ "emission_line": {
+  "outer_image_B_combined": {
+   "centre_A": 16036.6,
+   "centre_err_A": 1.9,
+   "sigma_A": 48.1,
+   "SN": 29.7,
+   "error_scale": 1.12,
+   "EW_obs_A": 264
+  },
+  "outer_image_B_direction_000": {
+   "centre_A": 16034.3,
+   "centre_err_A": 3.5,
+   "sigma_A": 48.7,
+   "SN": 15.5,
+   "error_scale": 1.44,
+   "EW_obs_A": 283
+  },
+  "outer_image_B_direction_180": {
+   "centre_A": 16036.6,
+   "centre_err_A": 2.1,
+   "sigma_A": 46.4,
+   "SN": 26.4,
+   "error_scale": 1.06,
+   "EW_obs_A": 256
+  },
+  "lens_galaxy_extraction": {
+   "centre_A": 16030.0,
+   "centre_err_A": 8.7,
+   "sigma_A": 80.8,
+   "SN": 6.7,
+   "error_scale": 1.31,
+   "EW_obs_A": 48
+  },
+  "redshift_if_Halpha_NII_centroid": 1.443,
+  "rest_wavelength_at_lens_redshift_A": 9892
+ }
+}

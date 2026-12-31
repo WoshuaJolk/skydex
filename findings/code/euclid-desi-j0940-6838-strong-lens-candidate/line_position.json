@@ -1,0 +1,158 @@
+{
+ "exposures": [
+  {
+   "spectrum": "b",
+   "direction": "000",
+   "angle_deg": 32.4
+  },
+  {
+   "spectrum": "b",
+   "direction": "000",
+   "angle_deg": 26.8
+  },
+  {
+   "spectrum": "b",
+   "direction": "180",
+   "angle_deg": 22.7
+  },
+  {
+   "spectrum": "b",
+   "direction": "000",
+   "angle_deg": 30.6
+  },
+  {
+   "spectrum": "b",
+   "direction": "180",
+   "angle_deg": 26.6
+  },
+  {
+   "spectrum": "b",
+   "direction": "180",
+   "angle_deg": 23.4
+  },
+  {
+   "spectrum": "b",
+   "direction": "180",
+   "angle_deg": 27.3
+  },
+  {
+   "spectrum": "target",
+   "direction": "000",
+   "angle_deg": 32.4
+  },
+  {
+   "spectrum": "target",
+   "direction": "000",
+   "angle_deg": 26.8
+  },
+  {
+   "spectrum": "target",
+   "direction": "180",
+   "angle_deg": 22.7
+  },
+  {
+   "spectrum": "target",
+   "direction": "000",
+   "angle_deg": 30.6
+  },
+  {
+   "spectrum": "target",
+   "direction": "180",
+   "angle_deg": 26.6
+  },
+  {
+   "spectrum": "target",
+   "direction": "180",
+   "angle_deg": 23.4
+  },
+  {
+   "spectrum": "target",
+   "direction": "180",
+   "angle_deg": 27.3
+  }
+ ],
+ "models": {
+  "no_line_in_target": {
+   "sign_plus": {
+    "chi2": 1505.5,
+    "n": 1284,
+    "line_A": 16035.7,
+    "sigma_A": 47.1,
+    "flux_ratio_to_B": []
+   },
+   "sign_minus": {
+    "chi2": 1505.5,
+    "n": 1284,
+    "line_A": 16035.7,
+    "sigma_A": 47.1,
+    "flux_ratio_to_B": []
+   }
+  },
+  "leak_from_B_only": {
+   "sign_plus": {
+    "chi2": 1374.1,
+    "n": 1284,
+    "line_A": 16036.1,
+    "sigma_A": 49.0,
+    "flux_ratio_to_B": [
+     0.51
+    ]
+   },
+   "sign_minus": {
+    "chi2": 1373.1,
+    "n": 1284,
+    "line_A": 16035.4,
+    "sigma_A": 49.0,
+    "flux_ratio_to_B": [
+     0.58
+    ]
+   }
+  },
+  "inner_image_A_only": {
+   "sign_plus": {
+    "chi2": 1268.0,
+    "n": 1284,
+    "line_A": 16036.2,
+    "sigma_A": 48.4,
+    "flux_ratio_to_B": [
+     0.83
+    ]
+   },
+   "sign_minus": {
+    "chi2": 1281.9,
+    "n": 1284,
+    "line_A": 16036.4,
+    "sigma_A": 49.0,
+    "flux_ratio_to_B": [
+     0.75
+    ]
+   }
+  },
+  "galaxy_centre_only": {
+   "sign_plus": {
+    "chi2": 1269.9,
+    "n": 1284,
+    "line_A": 16036.6,
+    "sigma_A": 48.8,
+    "flux_ratio_to_B": [
+     0.79
+    ]
+   },
+   "sign_minus": {
+    "chi2": 1262.7,
+    "n": 1284,
+    "line_A": 16036.2,
+    "sigma_A": 48.5,
+    "flux_ratio_to_B": [
+     0.83
+    ]
+   }
+  }
+ },
+ "leak_from_B_if_angles_were_wrong": {
+  "0": 1264.7,
+  "27": 1373.1,
+  "60": 1452.5,
+  "90": 1465.1
+ }
+}
