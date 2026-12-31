@@ -1,0 +1,4 @@
+real light: 10.53 (card search 10.53) | the 40 copies, ten strongest: here [7.44, 7.47, 7.48, 7.51, 7.63, 7.68, 7.8, 8.53, 8.6, 8.66] card search [7.64, 7.66, 7.7, 7.7, 7.87, 7.95, 8.18, 8.53, 8.6, 8.66] | 4 s
+HIP 98645 strongest dips (sector, time, sigma): [(56, 2847.14, 5.0), (75, 3354.61, 5.0), (57, 2858.03, 5.0), (83, 3567.36, 5.0), (55, 2820.61, 5.0), (41, 2432.38, 5.0), (56, 2837.63, 4.5), (77, 3405.65, 4.4), (75, 3346.08, 4.0), (56, 2852.57, 3.8), (76, 3373.48, 3.8), (56, 2830.45, 3.7)] | dips used 56
+907726 shifts, 0 at least as strong as the real signal (10.53): chance 0.0e+00, 95 % upper limit 3.3e-06 | times 15,000 stars: 0.000, upper limit 0.050 -> LIMIT MET | 58 s
+shifts above the real strength minus x: [(1, 58), (0.8, 29), (0.6, 13), (0.4, 2), (0.2, 0), (0, 0)]

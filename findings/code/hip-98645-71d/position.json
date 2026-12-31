@@ -1,0 +1,180 @@
+{
+ "sectors": [
+  {
+   "sector": 41,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.6,
+   "best_neighbour": [
+    0.1,
+    "Gaia DR3 2234479761066796544"
+   ]
+  },
+  {
+   "sector": 54,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.2,
+   "best_neighbour": [
+    -0.7,
+    "Gaia DR3 2234479761066799360"
+   ]
+  },
+  {
+   "sector": 57,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 7.6,
+   "best_neighbour": [
+    -2.2,
+    "Gaia DR3 2234479761066799360"
+   ]
+  },
+  {
+   "sector": 75,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 7.3,
+   "best_neighbour": [
+    0.8,
+    "Gaia DR3 2234479761066796544"
+   ]
+  },
+  {
+   "sector": 83,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 6.4,
+   "best_neighbour": [
+    1.3,
+    "Gaia DR3 2234479761066796544"
+   ]
+  }
+ ],
+ "on_the_star_sigma": 13.3,
+ "missing_light_east_north_arcsec": [
+  0.4,
+  0.0
+ ],
+ "errors_arcsec": [
+  1.9,
+  2.5
+ ],
+ "neighbours": [
+  {
+   "name": "Gaia DR3 2234479761066796544",
+   "distance_arcsec": 1.7,
+   "G": 11.5,
+   "delta_chi2_against_star": 0.7
+  },
+  {
+   "name": "Gaia DR3 2234479761066799360",
+   "distance_arcsec": 4.8,
+   "G": 19.35,
+   "delta_chi2_against_star": 4.6
+  },
+  {
+   "name": "neighbour 3",
+   "distance_arcsec": 30.2,
+   "G": 18.18,
+   "delta_chi2_against_star": 146.6
+  },
+  {
+   "name": "neighbour 4",
+   "distance_arcsec": 34.6,
+   "G": 17.46,
+   "delta_chi2_against_star": 153.8
+  },
+  {
+   "name": "neighbour 5",
+   "distance_arcsec": 37.1,
+   "G": 17.18,
+   "delta_chi2_against_star": 174.1
+  },
+  {
+   "name": "neighbour 6",
+   "distance_arcsec": 38.2,
+   "G": 17.14,
+   "delta_chi2_against_star": 162.8
+  },
+  {
+   "name": "neighbour 7",
+   "distance_arcsec": 38.6,
+   "G": 16.14,
+   "delta_chi2_against_star": 173.2
+  },
+  {
+   "name": "neighbour 8",
+   "distance_arcsec": 42.9,
+   "G": 17.91,
+   "delta_chi2_against_star": 163.2
+  },
+  {
+   "name": "neighbour 9",
+   "distance_arcsec": 43.5,
+   "G": 18.07,
+   "delta_chi2_against_star": 163.8
+  },
+  {
+   "name": "neighbour 10",
+   "distance_arcsec": 50.3,
+   "G": 17.78,
+   "delta_chi2_against_star": 164.9
+  },
+  {
+   "name": "neighbour 11",
+   "distance_arcsec": 51.7,
+   "G": 15.0,
+   "delta_chi2_against_star": 159.7
+  },
+  {
+   "name": "neighbour 12",
+   "distance_arcsec": 55.4,
+   "G": 16.35,
+   "delta_chi2_against_star": 170.0
+  },
+  {
+   "name": "neighbour 13",
+   "distance_arcsec": 55.7,
+   "G": 17.74,
+   "delta_chi2_against_star": 158.3
+  },
+  {
+   "name": "neighbour 14",
+   "distance_arcsec": 56.1,
+   "G": 17.83,
+   "delta_chi2_against_star": 173.6
+  },
+  {
+   "name": "neighbour 15",
+   "distance_arcsec": 57.0,
+   "G": 17.63,
+   "delta_chi2_against_star": 173.3
+  },
+  {
+   "name": "neighbour 16",
+   "distance_arcsec": 57.7,
+   "G": 15.65,
+   "delta_chi2_against_star": 159.5
+  },
+  {
+   "name": "neighbour 17",
+   "distance_arcsec": 57.9,
+   "G": 17.01,
+   "delta_chi2_against_star": 158.0
+  },
+  {
+   "name": "neighbour 18",
+   "distance_arcsec": 58.8,
+   "G": 18.3,
+   "delta_chi2_against_star": 172.6
+  },
+  {
+   "name": "neighbour 19",
+   "distance_arcsec": 60.1,
+   "G": 14.81,
+   "delta_chi2_against_star": 162.4
+  },
+  {
+   "name": "neighbour 20",
+   "distance_arcsec": 62.3,
+   "G": 18.43,
+   "delta_chi2_against_star": 173.5
+  }
+ ]
+}

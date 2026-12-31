@@ -1,0 +1,5 @@
+6 runs of 200000
+light and sky only: planet of A 0.9865, planet of B 0.0067, planet of an unseen star 0.0068, no planet 0.0000 | not a planet of A: single runs 0.0070 to 0.0233
+   cases above 0.0005: TP 0.6063, DTP 0.2705, PTP 0.1097, STP 0.0068, NTP 0.0067
+with Gaia speeds: planet of A 0.9865, planet of B 0.0067, planet of an unseen star 0.0068, no planet 0.0000 | not a planet of A: single runs 0.0070 to 0.0233
+   cases above 0.0005: TP 0.6063, DTP 0.2705, PTP 0.1097, STP 0.0068, NTP 0.0067
