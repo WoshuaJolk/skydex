@@ -1,0 +1,23 @@
+247 drifts in 2020; 156 on the JPL list now, 91 not, of which ESA has 6
+  2020 drift/error 0 to 2: 39 of 92 listed (42 percent); median p 5e-03
+  2020 drift/error 2 to 3: 41 of 71 listed (58 percent); median p 1e-05
+  2020 drift/error 3 to 4: 27 of 31 listed (87 percent); median p 2e-09
+  2020 drift/error 4 to 1000000000.0: 49 of 53 listed (92 percent); median p 1e-16
+  2020 drift/error 0 to 3: 80 of 163 listed (49 percent); median p 1e-03
+  2020 drift/error 3 to 1000000000.0: 76 of 84 listed (90 percent); median p 2e-15
+test on listed ones: 40 refits; within 2 errors of JPL 37 ; largest 3.0 ; median ratio to 2020 1.04 ; over 3 errors, same sign 34
+missing, all: 91; over 3 errors with the 2020 sign 10; 2 to 3 19; under 2 or other sign 62; median ratio 0.44; 2020 value off by over 3 of today's errors 26; drift/error expected if the 2020 value held 3.1, seen 1.5
+missing, optical claim at p<=0.05: 84; over 3 errors with the 2020 sign 10; 2 to 3 19; under 2 or other sign 55; median ratio 0.45; 2020 value off by over 3 of today's errors 26; drift/error expected if the 2020 value held 3.3, seen 1.7
+outcome of the 91 (not seen = the 2020 value would now stand over 3 errors and does not show): seen 10, between 19, not seen 28, cannot tell 34
+  80 with positions 4 or more years after the 2020 study: seen 9, between 19, not seen 28, cannot tell 24; median ratio 0.41
+  9 with no later positions: 3362, 164202, 190491, 326302, 461353, 461852, 513126, 2004 BG41, 2004 SC56
+efficiency warning in the 2020 paper: 19 ; on the JPL list 0 ; seen 2, between 4, not seen 9, cannot tell 4
+missing with 2020 drift/error of 3 or more: 7336 (seen), 101955 (seen), 136793 (between), 138404 (seen), 153814 (seen), 252399 (seen), 358453 (seen), 503941 (cannot tell)
+chance that a listed one outranks a missing one: by drift/error 0.734, by p-value 0.728
+if all were real (exponential, gain of the missing): 41 percent under 3 errors now, median ratio 0.55; of 84 strong ones 2.7
+if all were real (exponential, own gain): 32 percent under 3 errors now, median ratio 0.51; of 84 strong ones 1.9
+if all were real (half-normal, gain of the missing): 38 percent under 3 errors now, median ratio 0.58; of 84 strong ones 3.1
+if all were real (half-normal, own gain): 29 percent under 3 errors now, median ratio 0.58; of 84 strong ones 1.9
+if all were real (uniform, gain of the missing): 32 percent under 3 errors now, median ratio 0.60; of 84 strong ones 3.2
+if all were real (uniform, own gain): 25 percent under 3 errors now, median ratio 0.66; of 84 strong ones 2.1
+seen: 36 percent of optical claims not listed; 8 strong ones missing
