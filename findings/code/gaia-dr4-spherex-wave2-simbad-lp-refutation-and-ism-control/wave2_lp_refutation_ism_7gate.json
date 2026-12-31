@@ -1,0 +1,382 @@
+{
+  "version": "wave2-v1.0",
+  "branch": "wave2/southern-sky-unsupervised",
+  "bundle_id": "gaia-dr4-spherex-wave2-simbad-lp-refutation-and-ism-control",
+  "n_stars": 2,
+  "stars": [
+    {
+      "source_id": 5534852134489437952,
+      "designation_2mass": "2MASS J08052175-3910087",
+      "ra_deg": 121.340585,
+      "dec_deg": -39.169096,
+      "l_deg": 255.449,
+      "b_deg": -3.973,
+      "parallax_mas": 1.0676,
+      "parallax_over_error": 39.13,
+      "distance_pc": 936.7,
+      "ruwe": 1.1363,
+      "g_mag": 16.25,
+      "bp_rp": 2.053,
+      "abs_mag_g": 6.392,
+      "abs_mag_g0_ccm89": 1.908,
+      "abs_mag_k0_ccm89": 0.455,
+      "teff_gaia_k": 10382.8,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.55,
+        "skewness_mag_g_fov": 1.816,
+        "abbe_mag_g_fov": 0.4,
+        "classifier_best_class": "YSO"
+      },
+      "simbad_10arcsec": [
+        [
+          "Gaia DR3 5534852134489437952",
+          "LP?",
+          121.34061398245836,
+          -39.169119008467774,
+          0.11577656201255616
+        ],
+        [
+          "BRAN 103",
+          "RNe",
+          121.34041666666667,
+          -39.16916666666666,
+          0.5342777135144027
+        ]
+      ],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {},
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 10,
+          "baseline_mag": 17.132,
+          "d2_mag": 0.214,
+          "dmax_mag": 0.314,
+          "deepest_mjd": 58120.0
+        },
+        "i": {
+          "n_epochs": 11,
+          "baseline_mag": 15.485,
+          "d2_mag": 0.172,
+          "dmax_mag": 0.173,
+          "deepest_mjd": 58120.0
+        },
+        "r": {
+          "n_epochs": 10,
+          "baseline_mag": 16.303,
+          "d2_mag": 0.282,
+          "dmax_mag": 0.341,
+          "deepest_mjd": 58120.0
+        },
+        "z": {
+          "n_epochs": 11,
+          "baseline_mag": 14.879,
+          "d2_mag": 0.145,
+          "dmax_mag": 0.148,
+          "deepest_mjd": 56761.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 21,
+        "w1_d2_mag": 0.046,
+        "w1_dmax_mag": 0.046,
+        "w2_dmax_mag": 0.061,
+        "w1_w2_med": 0.48
+      },
+      "tess_mast": {
+        "n_sectors": 0,
+        "n_binned_epochs": 0,
+        "d2_mag": null,
+        "dmax_mag": null
+      },
+      "ir_photometry": {
+        "j_mag": 13.057,
+        "h_mag": 11.862,
+        "ks_mag": 10.961,
+        "catwise_w1_w2": 0.481,
+        "allwise_w1_w3": 1.443,
+        "allwise_w1_w4": 3.481
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 343,
+        "n_valid_channels": 71,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            1.69,
+            2.01
+          ],
+          "centroid_px": [
+            1.69,
+            2.05
+          ],
+          "centroid_offset_arcsec": 0.24,
+          "brightest_pixel_offset_arcsec": 1.92,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 969.4013674154639,
+          "t_dust_k": 1799.999999999993,
+          "f_dust_3p5_ratio": 5.208036009983668,
+          "tau_305": 0.0,
+          "z_305": 0.0,
+          "z_pah_329": -0.22036920380852262,
+          "tau_427": 0.030158400818232754,
+          "z_427": 0.49295252432568765,
+          "teff_fit_k": 10162.270656123808,
+          "teff_h0_k": 2200.0000661678678,
+          "teff_h1_k": 10162.270656123808,
+          "av_fit_h0": 1.921145940409688,
+          "av_fit_h1": 5.682732847395104,
+          "a_star_h0": 32.6395683005087,
+          "a_star_h1": 23.791611952089855,
+          "a_dust_h1": 23.613474351001724,
+          "chi2_h0": 1019.6786068239364,
+          "chi2_h1": 41.92846486868112
+        },
+        "sed_noav": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 1719.3778007808417,
+          "t_dust_k": 1766.8362762858012,
+          "f_dust_3p5_ratio": 159.9992599136972,
+          "tau_305": 0.0,
+          "z_305": 0.0,
+          "z_pah_329": -0.22036920380852262,
+          "tau_427": -0.018092940587538926,
+          "z_427": -0.3028164871285563,
+          "teff_fit_k": 10167.803167405978,
+          "teff_h0_k": 2200.000002899354,
+          "teff_h1_k": 10167.803167405978,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 23.15826180621445,
+          "a_star_h1": 0.6860681401278035,
+          "a_dust_h1": 20.015780665057108,
+          "chi2_h0": 1826.8904889956154,
+          "chi2_h1": 99.16391367498255
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": 7.151
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 15,
+        "n_with_dip_overlap": 15,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.0389,
+        "spherex_ism_controls_dense_d4": []
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_05_5534852134489437952_simbad_lp_refutation_bran103.jpg"
+    },
+    {
+      "source_id": 5525357782860223232,
+      "designation_2mass": "2MASS J08491277-4134184",
+      "ra_deg": 132.303169,
+      "dec_deg": -41.571741,
+      "l_deg": 262.262,
+      "b_deg": 1.417,
+      "parallax_mas": 0.9982,
+      "parallax_over_error": 74.64,
+      "distance_pc": 1001.8,
+      "ruwe": null,
+      "g_mag": 14.587,
+      "bp_rp": 1.673,
+      "abs_mag_g": 4.583,
+      "abs_mag_g0_ccm89": 3.22,
+      "abs_mag_k0_ccm89": 0.509,
+      "teff_gaia_k": 5143.1,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.586,
+        "skewness_mag_g_fov": 1.616,
+        "abbe_mag_g_fov": 0.406,
+        "classifier_best_class": "YSO"
+      },
+      "simbad_10arcsec": [
+        [
+          "2MASS J08491277-4134184",
+          "Or*",
+          132.30320668495,
+          -41.57176193269,
+          0.126412116038574
+        ]
+      ],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {},
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 15,
+          "baseline_mag": 15.366,
+          "d2_mag": 0.276,
+          "dmax_mag": 0.374,
+          "deepest_mjd": 57366.0
+        },
+        "i": {
+          "n_epochs": 15,
+          "baseline_mag": 13.997,
+          "d2_mag": 0.139,
+          "dmax_mag": 0.23,
+          "deepest_mjd": 57366.0
+        },
+        "r": {
+          "n_epochs": 15,
+          "baseline_mag": 14.609,
+          "d2_mag": 0.247,
+          "dmax_mag": 0.289,
+          "deepest_mjd": 57366.0
+        },
+        "u": {
+          "n_epochs": 3,
+          "baseline_mag": 17.556,
+          "d2_mag": 0.105,
+          "dmax_mag": 0.521,
+          "deepest_mjd": 59267.0
+        },
+        "v": {
+          "n_epochs": 4,
+          "baseline_mag": 17.414,
+          "d2_mag": 0.061,
+          "dmax_mag": 0.296,
+          "deepest_mjd": 59267.0
+        },
+        "z": {
+          "n_epochs": 16,
+          "baseline_mag": 13.608,
+          "d2_mag": 0.114,
+          "dmax_mag": 0.171,
+          "deepest_mjd": 57366.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 21,
+        "w1_d2_mag": 0.242,
+        "w1_dmax_mag": 0.248,
+        "w2_dmax_mag": 0.266,
+        "w1_w2_med": 0.399
+      },
+      "tess_mast": {
+        "n_sectors": 0,
+        "n_binned_epochs": 0,
+        "d2_mag": null,
+        "dmax_mag": null
+      },
+      "ir_photometry": {
+        "j_mag": 12.113,
+        "h_mag": 11.288,
+        "ks_mag": 10.71,
+        "catwise_w1_w2": 0.395,
+        "allwise_w1_w3": 2.621,
+        "allwise_w1_w4": 4.955
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 307,
+        "n_valid_channels": 71,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            2.31,
+            2.39
+          ],
+          "centroid_px": [
+            2.34,
+            2.38
+          ],
+          "centroid_offset_arcsec": 0.23,
+          "brightest_pixel_offset_arcsec": 3.01,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 297.95476697904166,
+          "t_dust_k": 1799.9999999999877,
+          "f_dust_3p5_ratio": 2.3614056852643834,
+          "tau_305": -0.009067983656579973,
+          "z_305": -0.18181686014415688,
+          "z_pah_329": 4.333031179685335,
+          "tau_427": 0.0038815036385576093,
+          "z_427": 0.0639479439102503,
+          "teff_fit_k": 4938.176782131395,
+          "teff_h0_k": 2510.632131599752,
+          "teff_h1_k": 4938.176782131395,
+          "av_fit_h0": 8.008902621635116e-13,
+          "av_fit_h1": 1.7281767878813388,
+          "a_star_h0": 30.38052272660026,
+          "a_star_h1": 20.754467465926005,
+          "a_dust_h1": 12.788076936214388,
+          "chi2_h0": 510.7924291959565,
+          "chi2_h1": 204.6489730924706
+        },
+        "sed_noav": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 286.1430480076396,
+          "t_dust_k": 1799.999999989893,
+          "f_dust_3p5_ratio": 3.214343957266263,
+          "tau_305": -0.009067983656579973,
+          "z_305": -0.18181686014415688,
+          "z_pah_329": 4.333031179685335,
+          "tau_427": -0.0013299715452826594,
+          "z_427": -0.021966303797529695,
+          "teff_fit_k": 3882.8186105168916,
+          "teff_h0_k": 2510.6321069798796,
+          "teff_h1_k": 3882.8186105168916,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 30.38052534859928,
+          "a_star_h1": 12.661791191128108,
+          "a_dust_h1": 12.771809275078404,
+          "chi2_h0": 510.792429195718,
+          "chi2_h1": 216.46069206363418
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": null
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 15,
+        "n_with_dip_overlap": 15,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.0396,
+        "spherex_ism_controls_dense_d4": [
+          {
+            "source_id": 5525357782860224512,
+            "sep_arcmin": 0.519,
+            "n_d4_pts": 13,
+            "n305": 6,
+            "n329": 1,
+            "tau_305": -0.0518,
+            "z_305": -1.06,
+            "z_pah_329": 26.59
+          },
+          {
+            "source_id": 5525362936821047424,
+            "sep_arcmin": 1.397,
+            "n_d4_pts": 20,
+            "n305": 8,
+            "n329": 3,
+            "tau_305": 0.207,
+            "z_305": 3.72,
+            "z_pah_329": 1.92
+          },
+          {
+            "source_id": 5525356855147289600,
+            "sep_arcmin": 1.632,
+            "n_d4_pts": 19,
+            "n305": 9,
+            "n329": 1,
+            "tau_305": -0.2795,
+            "z_305": -6.13,
+            "z_pah_329": 24.91
+          }
+        ]
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_06_5525357782860223232_vela_disk_ism_pah_control.jpg"
+    }
+  ]
+}
