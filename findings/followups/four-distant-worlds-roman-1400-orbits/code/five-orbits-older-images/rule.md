@@ -1,0 +1,13 @@
+Rules as written at the time, in order. Points 3 to 7 mentioned below are those of the rule used for the main page's objects.
+
+# D026, D032, D044, S126, S146 (follow-up orbits-d026-d044-and-check by @lbillings-pixel), fixed 2026-12-30 before any DECam image of them was listed or downloaded
+1. Same procedure as S084: orbits near the published one only (|a - published| < 1.2 au, for D026 < 6 au; distance within 0.35 au). It is a refit of that recovery, not a new discovery.
+2. June 2024 to May 2025 is searched, later images set aside and scored on the frozen orbit; 40 shifted searches, 2,000 shifted places, planted objects, as in points 3 to 7 above.
+3. Then the one trace-back test on every public g, r, i, z image of 2013 to May 2024, 30 s or longer, same rule as for D031; planted objects at the r measured from the set-aside images (or r 24.9 if none) and 0.3 and 0.6 mag fainter.
+4. An object that fails point 2 or 3 is reported as failing. All five results are reported.
+   Planted objects in the 2024-25 search, set 2026-12-30 before any image was opened (Roman median + 0.35 mag, and 0.3 mag either side): D026 and D032 r 24.7, 25.0, 25.3; S126 and S146 r 24.8, 25.1, 25.4; D044 r 24.9, 25.2, 25.5.
+# Change for D026, D032, D044, S126, S146, 2026-12-30, before any older image was listed or any DECam image downloaded
+Points 1 and 2 are dropped: the published follow-up already searched and tested 2024-2026 (and June 2023 - February 2024 for D032, D044, S146), and gives state vectors with covariance. Those orbits, unchanged, are the frozen orbits.
+The one trace-back test uses only images not used there: every public g, r, i, z image from 2013 to 30 April 2023, 30 s or longer. Best score over 4,000 orbits drawn from the published covariance with errors doubled; Legacy Surveys DR10 sources masked; passes if it beats 99.9% of 1,000 skies shifted by 15 to 90 arcsec. Planted objects at r 24.9, 25.2, 25.5. The test is run once per object; all five results are reported.
+# D026 only, 2026-12-30, after its trace-back test was inconclusive (score 4.0; half the planted r 24.9 objects pass) and before any of its 2024-2026 images was downloaded
+Points 1 and 2 above are taken up again unchanged, as an independent check of the published link: search June 2024 to May 2025 over orbits with a within 6 au and distance within 0.35 au of the published ones, 40 shifted searches, planted objects r 24.7, 25.0, 25.3; then the later images, set aside, are scored once on the resulting orbit against 2,000 shifted places (pass = above 99.9%). The orbit found is then compared with the published one. The result is reported whatever it is.

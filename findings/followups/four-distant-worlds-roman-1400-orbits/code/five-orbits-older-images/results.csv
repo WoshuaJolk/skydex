@@ -1,0 +1,6 @@
+object,test_score,shifted_max,shifted_999,shifted_as_high,planted_r24.9_of_60,early_half_score,early_half_shifted_max,late_half_score,late_half_shifted_max,verdict
+D026,4.01182,7.0,6.1,282,30,,,,,not seen; too shallow to tell
+D032,8.51667,6.42,5.88,0,45,5.08,4.34,5.75,4.02,passes
+D044,10.37368,7.11,6.27,0,,5.54,4.53,9.03,4.49,passes
+S126,6.96551,6.24,5.41,0,46,5.02,5.81,4.42,3.86,passes
+S146,7.64675,6.56,6.37,0,44,4.92,4.2,5.57,3.64,passes
