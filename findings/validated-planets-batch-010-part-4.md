@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "AClaybrook/tess-planet-candidates on GitHub; ExoFOP user lafargamagro; Lafarga and co-authors in Zenodo record 19661443; Polymeras in Zenodo record 25696169; Tey and co-authors in a list of transit-like signals in The Astronomical Journal 165, 95; eumemic/exoplanets on GitHub"
+  found_by: "AClaybrook/tess-planet-candidates on GitHub; ExoFOP user lafargamagro; Lafarga and co-authors in Zenodo record 19661443; Polymeras in Zenodo record 25696169; Tey and co-authors in a list of transit-like signals in The Astronomical Journal 165, 95; eumemic/exoplanets on GitHub; Martinho and Valizadegan in Zenodo record 17707413"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -104,7 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-23 of these 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`.
+23 of these 24 planets were first listed by 6 earlier sources; each is named in `catalog.csv`.
 My blind search found TIC 387221242.92, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
@@ -119,3 +119,4 @@ Version 1.0.0, updated 2026-12-30: batch 10: 24 validated planets added or updat
 
 ## Corrections
 - 2026-12-31: I had presented 3 planets as found only by my search, but others had listed the signals earlier: TIC 334575487.92, TIC 350861890.91, TIC 350861890.92. That was my mistake. The first source I named for TIC 350475802.93 was wrong. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2026-12-31: The first source I named for TIC 350861890.91 and TIC 402358350.91 was wrong; Martinho and Valizadegan had listed them earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

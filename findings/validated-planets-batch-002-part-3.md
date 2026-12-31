@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "ExoFOP user lafargamagro; ExoFOP user tuson; Brown; Lafarga and co-authors; eumemic/exoplanets on GitHub"
+  found_by: "ExoFOP user lafargamagro; ExoFOP user tuson; Brown; Lafarga and co-authors; eumemic/exoplanets on GitHub; Martinho and Valizadegan in Zenodo record 17707413"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -118,3 +118,4 @@ Version 2.0.0, updated 2026-12-29: batch 2: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-30: This page first said that my search alone had found TIC 32152429.91, TIC 363779498.91, TIC 440769121.91, TIC 440769121.92, TIC 462551899.91. Public works had listed them before.
+- 2026-12-31: The first source I named for TIC 56889563.01 was wrong; Martinho and Valizadegan had listed it earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

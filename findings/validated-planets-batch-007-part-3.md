@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "TESS project"
+  found_by: "TESS project; Martinho and Valizadegan in Zenodo record 17707413"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -107,3 +107,4 @@ Version 1.0.0, updated 2026-12-30: batch 7: 13 validated planets added or update
 
 ## Corrections
 - 2026-12-31: The first source I named for TOI-7822.01 was wrong; Lafarga and co-authors in Zenodo record 19661443 listed it earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2026-12-31: The first source I named for TOI-7822.01 was wrong; Martinho and Valizadegan had listed it earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

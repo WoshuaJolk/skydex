@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "ExoFOP user knguyen; ExoFOP user lafargamagro; ExoFOP user montalto; ExoFOP user rrodrigues; ExoFOP user skinner; ExoFOP user spencer"
+  found_by: "ExoFOP user knguyen; ExoFOP user lafargamagro; ExoFOP user montalto; ExoFOP user rrodrigues; ExoFOP user skinner; ExoFOP user spencer; Martinho and Valizadegan in Zenodo record 17707413"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -104,7 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-All 24 planets were first listed by 6 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+All 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are in the linked repository. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -115,3 +115,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 2.0.0, updated 2026-12-29: batch 2: 24 validated planets added or updated. Earlier versions remain in the repository log and under their Zenodo DOIs.
+
+## Corrections
+- 2026-12-31: The first source I named for TIC 131330900.01, TIC 15853568.01 and TIC 171398153.01 was wrong; Martinho and Valizadegan had listed them earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

@@ -54,7 +54,7 @@ reproduce:
 credit:
   observed_by: "TESS mission; Gaia"
   measured_by: "Anton Wilhelm Doos"
-  found_by: "ExoFOP user kunimoto"
+  found_by: "ExoFOP user kunimoto; Martinho and Valizadegan in Zenodo record 17707413"
 data:
   survey: "TESS (MAST); Gaia DR4"
   release: "public"
@@ -104,8 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-23 of these 24 planets were first listed by 4 earlier sources; each is named in `catalog.csv`.
-My blind search found TIC 350770275.91, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+All 24 planets were first listed by 4 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25791362. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -119,3 +118,4 @@ Version 1.0.0, updated 2026-12-30: batch 9: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-31: I had presented 22 planets as found only by my search, but others had listed the signals earlier: TIC 322307413.91, TIC 322307413.92, TIC 323689090.91, TIC 327937530.91, TIC 354519949.91, TIC 363011774.91, TIC 382328577.91, TIC 411123239.91, TIC 419667529.91, TIC 428636457.91, TIC 436546497.91, TIC 44005127.91, TIC 44669885.91, TIC 469489006.91, TIC 470367291.91, TIC 50099421.92, TIC 53208818.91, TIC 54752743.91, TIC 70557792.91, TIC 71503196.91, TIC 72572087.91, TIC 7780510.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2026-12-31: I had presented TIC 350770275.91 as found only by my search, but Martinho and Valizadegan had listed it on 2025-12-10 in Zenodo record 17707413. That was my mistake. The first source I named for TIC 322307413.91, TIC 363011774.91, TIC 428636457.91, TIC 54752743.91, TIC 71503196.91 and TIC 72572087.91 was wrong; Martinho and Valizadegan had listed them earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
