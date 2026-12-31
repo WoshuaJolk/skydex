@@ -79,7 +79,7 @@ known_check:
   - "Urban and others 1998 (AJ 115, 1212) and the notes of AC 2000.2 at VizieR"
   - "Skydex: live index and 12,888 collected texts of Skydex and other open archives, by subject and by the five names"
   - "Web, 12 searches by subject and by observatory; GitHub, 4 searches"
-  result: "We found no list of asteroids among the stars of the Astrographic Catalogue. The makers of the list marked all 102 as unverified, but their paper has no word on asteroids. The Minor Planet Center has no measurement of the five on or before these dates. Its list isn't complete for that time, and we couldn't read the observatories' own journals. We didn't ask NASA ADS. On Skydex, lost-asteroids-that-are-stars is about the reverse, stars taken for asteroids."
+  result: "We found no list of asteroids among the stars of the Astrographic Catalogue. The makers of the list marked all 102 as unverified, but their paper has no word on asteroids. The Minor Planet Center has no measurement of the five on or before these dates. Its list isn't complete for that time, and we couldn't read the observatories' own journals. We didn't ask NASA ADS. On Skydex, lost-asteroids-that-are-stars is about the reverse, stars taken for asteroids. Asteroids on other old photographs before their discovery: Perlbarg and others 2023, Qianghao Wu 2026, and on Skydex near-earth-asteroids-harvard-plates-before-discovery (31 December 2026)."
 reported_to: "not yet"
 ---
 
@@ -147,6 +147,8 @@ The first two tries with made-up asteroids (207 and 228) showed two mistakes in 
 ## Who looked before
 
 Sean Urban and others checked bright single dots for misprints and galaxies ([1998](https://doi.org/10.1086/300264)). Maxime Alay-Eddine found [plates with wrong dates](https://skydex.org/carte-du-ciel-plates-wrong-dates) in this list; we left out 273 dots on doubtful ones. [Erik Høg and George Kaplan](https://arxiv.org/abs/1408.3302) wrote in 2014 that old photographs, measured again with Gaia's stars, can sharpen orbits. We found no earlier list of asteroids among these stars.
+
+**Asteroids on other old photographs before their discovery.** Perlbarg and others ([2023](https://doi.org/10.1051/0004-6361/202347100)) searched plates from Palomar, ESO and France for near-Earth asteroids. Qianghao Wu found Ganymed on Harvard's plates of [1898](https://doi.org/10.5281/zenodo.24600764) and candidates for Ivar of [1901](https://doi.org/10.5281/zenodo.24691137). On the same day as this entry Matt showed [18 more near-Earth asteroids](https://skydex.org/near-earth-asteroids-harvard-plates-before-discovery) there. They searched the pictures, we a list of dots that others had measured. None of the 20 on Harvard's plates is one of ours.
 
 ## What would settle it
 
