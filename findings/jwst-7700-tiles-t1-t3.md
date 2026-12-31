@@ -2,7 +2,7 @@
 id: jwst-7700-tiles-t1-t3
 name: 'Nine candidate TNOs in two more tiles of public JWST GO 7700 images'
 short_description: 'Nine unconfirmed slow movers near AB 27.6-29.9 in three epochs of public JWST NIRCam images; 4-day arcs'
-claim: '9 candidate trans-Neptunian objects, not matched to any catalogued object we checked, in two tiles of public JWST GO 7700 images. 4-day arcs: distances are approximate and the orbits are not secure. F150W2 magnitudes 27.6-29.9 (AB), matched-filter S/N 14-130. Fitted distances from JWST are 41-46 au for seven, and about 61 and 85 au for two. Whether T3-1 is one of two known objects (JPB40, JPB33) cannot be tested. The Minor Planet Center was not checked. The observations belong to the GO 7700 team (PI D. Trilling).'
+claim: '9 candidate trans-Neptunian objects, not matched to any catalogued object we checked, in two tiles of public JWST GO 7700 images. 4-day arcs: distances are approximate and the orbits are not secure. F150W2 magnitudes 27.6-29.9 (AB), matched-filter S/N 14-130. Fitted distances from JWST are 41-46 au for seven, and about 61 and 85 au for two. None matches an object in the Minor Planet Center files of 29 and 30 December 2026. The observations belong to the GO 7700 team (PI D. Trilling).'
 claim_type: candidate-detection
 status: candidate
 kind: tno
@@ -27,8 +27,8 @@ summary_rows:
   value: '9: AB 27.6-29.9, 41-85 au'
   dim: 'S/N 14.3-129.5 (matched filter), 14.1-126.9 (forced photometry)'
 - label: Known object
-  value: 'T1-1 is consistent with JPB16: a probable recovery, not counted'
-  dim: 'joint orbit fit chi2 1.7 for 12 degrees of freedom; 12 of 80 random shifts of the position also fit (chi2 up to 10)'
+  value: 'T1-1 is 2023 BD23 (JPB16): recovered, not counted'
+  dim: 'one orbit fits its positions of 2023 and 2026 within 0.003 arcsec (follow-up of 31 December)'
 - label: False-alarm test
   value: '1 false link in 124 displaced-epoch trials at the cut of S/N 12: 0.008 per tile (below 0.04 at 95%)'
   dim: 'cut fixed beforehand; highest false link 12.05, weakest candidate 14.3'
@@ -55,7 +55,7 @@ Nine sources move in all three epochs on paths that fit one bound orbit beyond N
 
 | # | detectors | MJD (UTC) | RA, Dec (deg) | AB mag (F150W2), mean | au from JWST | S/N filter / forced | F322W2 S/N |
 |---|---|---|---|---|---|---|---|
-| T1-1 (JPB16?) | nrca1 | 61235.93015 | 210.965497, -11.596959 | 27.24 | 42.4 (42.2-42.6) | 182.7 / 190.0 | 17.4 |
+| T1-1 (2023 BD23) | nrca1 | 61235.93015 | 210.965497, -11.596959 | 27.24 | 42.4 (42.2-42.6) | 182.7 / 190.0 | 17.4 |
 | T1-2 | nrca4 | 61235.93015 | 210.990854, -11.594932 | 28.89 | 84.8 (83.9-85.5) | 42.2 / 40.3 | 5.8 |
 | T1-3 | nrcb1 | 61235.93015 | 211.020822, -11.542514 | 29.05 | 41.6 (41.4-41.8) | 33.2 / 31.6 | 4.9 |
 | T1-4 | nrcb2 | 61235.93015 | 210.992689, -11.528914 | 29.53 | 41.6 (41.4-41.8) | 22.8 / 22.4 | 3.5 (no detection) |
@@ -74,8 +74,8 @@ Nine sources move in all three epochs on paths that fit one bound orbit beyond N
 - Injection: many bright fakes are lost because the object is off a detector, or in too few exposures, in one epoch, or fails the held-out test. Of objects with at least 8 exposures in every epoch, half are recovered at AB 29.7 (T1) and 29.6 (T3). Of 316 linked fakes with S/N 12-35, only 73% pass the held-out test (an orbit from two epochs must predict the third within 0.3 arcsec); the rest count as not recovered.
 
 ## Known objects
-- **T1-1 and JPB16.** The published JPB16 orbit and T1-1 fit one orbit (chi2 1.7 for 12 degrees of freedom, 44.4 au) and the magnitudes agree (27.27 published, 27.24 here). The fits give each of our positions an error of 0.1 arcsec, far above their real scatter, so a low chi2 alone proves little. JPB16's radial velocity is also unmeasured: 12 of 80 random shifts of 20-120 arcsec also fit with chi2 up to 10 (0 as well as the real position). JPB40 and JPB33, each seen in one 2023 epoch, fit too. The neighbouring tile's entry reported JPB16 as not recovered there.
-- **T3-1** fits JPB40 and JPB33 (chi2 4.6 and 5.9 for 4 degrees of freedom), but by the same criterion so do 50 and 50 of 50 random shifts: the test cannot tell. The published magnitudes are 27.87 and 28.93, against 27.64 here, which speaks against JPB33.
+- **T1-1 is JPB16**, listed as 2023 BD23 (updated 31 December 2026). One orbit fits its positions of 2023 and 2026 within 0.003 arcsec: see the [follow-up](https://skydex.org/jwst-7700-tiles-t1-t3#followup-t1-1-is-2023-bd23).
+- **T3-1** fits none of the 55 objects of the 2023 survey, JPB40 and JPB33 included. An earlier version of this page could not tell, because it allowed errors of 0.1 arcsec; the real scatter is below 0.005.
 - The other candidates fit none of the published JPB orbits. None of the links is one of the seven movers of the neighbouring tile. JPL and SkyBoT list only fast-moving asteroids within 60 arcsec.
 
 ## One link that fails a rule
@@ -86,7 +86,7 @@ A source in T3 (nrca1; MJD 61236.55739, RA 210.904595, Dec -11.577831; AB 29.3; 
 - All three epochs come from one telescope with nearly repeated dithers. No independent second observation exists.
 - T1-5 lies at a detector edge, with 3 usable exposures in epoch 3 on the search grid (12 unresampled). T1-6 crosses from one detector to another. T3-2 passes a stationary source in epoch 2 (6.8 sigma).
 - These tiles were dithered in the opposite direction from the tile on which the grid was tested, so a strip of about 120 columns on one side of each detector was searched only in part. Objects there can be missed.
-- **Not checked:** the Minor Planet Center and its Isolated Tracklet File (not reachable from this workflow), SIMBAD, VizieR, GitHub code search, DPS 2026 abstracts; the fourth tile.
+- **Not checked:** SIMBAD, VizieR, GitHub code search, DPS 2026 abstracts; the fourth tile.
 
 ## Pre-registration and amendments
 The pre-registration was committed before any image of these tiles was opened (hash below). Amendments A1-A4 are in attachments/prereg.md. A1 fixed a crash in the injection code and A2 settled the F322W2 measurement, both after the T1 links had been seen. A3, after the links of both tiles, records the dither direction, quotes the completeness for objects on a detector, and adds the unresampled photometry and distance ranges. A4, after an independent review, corrected the per-epoch errors (two epochs had been given too small an error) and restored the completeness for all injected objects, which the pre-registration had promised and a draft had left out. No amendment changed a cut or gained or lost a link.

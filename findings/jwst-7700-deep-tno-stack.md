@@ -2,7 +2,7 @@
 id: jwst-7700-deep-tno-stack
 name: 'Five candidate faint TNOs in one tile of public JWST GO 7700 images'
 short_description: 'Five unconfirmed slow movers near AB 29.3-29.8 in three epochs of public JWST NIRCam images; 4-day arcs'
-claim: '5 candidate trans-Neptunian objects, not matched to any catalogued object we checked, in one tile of public JWST GO 7700 images. 4-day arcs: distances are approximate and the orbits are not secure. F150W2 magnitudes 29.3-29.8 (AB), fitted distances from JWST 34-46 au, matched-filter S/N 15-28 over three epochs. Not checked against the Minor Planet Center. No known object was recovered as a control. The observations belong to the GO 7700 team (PI D. Trilling), whose planned survey this tile is part of.'
+claim: '5 candidate trans-Neptunian objects, not matched to any catalogued object we checked, in one tile of public JWST GO 7700 images. 4-day arcs: distances are approximate and the orbits are not secure. F150W2 magnitudes 29.3-29.8 (AB), fitted distances from JWST 34-46 au, matched-filter S/N 15-28 over three epochs. None matches an object in the Minor Planet Center files of 29 and 30 December 2026. No known object was recovered as a control. The observations belong to the GO 7700 team (PI D. Trilling), whose planned survey this tile is part of.'
 claim_type: candidate-detection
 status: candidate
 kind: tno
@@ -37,7 +37,7 @@ summary_rows:
   dim: '1200 injected; about 58% of objects on a detector at mid-time stay on it; includes the final cuts, not the image check'
 - label: Known objects
   value: 'No match in JPL or SkyBoT, or to the published JPB orbits'
-  dim: 'Minor Planet Center not checked; known object JPB16 not recovered'
+  dim: 'nor to an object in the Minor Planet Center files of 29 and 30 December 2026; known object JPB16 not recovered on this tile'
 credit:
   found_by: '@lbillings-pixel with Claude (Anthropic)'
   measured_by: '@lbillings-pixel with Claude (Anthropic), on the public calibrated exposures'
@@ -91,16 +91,16 @@ Both cross a detector edge in one epoch, so they fall outside the pre-registered
 | mover 2 | nrcb1 | 61237.93799 | 210.982955, -11.525550 | 28.04 | 40.3 (16) |
 
 - Mover 1, about 44 au: found in epoch 3 at S/N 39.9 in 8 exposures, with the distance free within 15% (displaced searches reach 3.5). No match to a known object.
-- Mover 2, about 45 au: epoch 1 is weak evidence (S/N 19.6 in 7 exposures, but displaced searches reach 15.2). It may be JPB33 or JPB40, each detected in a single 2023 epoch: JPB33 fits (chi2 3.5 for 2 degrees of freedom) and JPB40 is marginal (12.0), but most random shifts of its position fit as well.
+- Mover 2, about 45 au: epoch 1 is weak evidence (S/N 19.6 in 7 exposures, but displaced searches reach 15.2). It was compared with JPB33 and JPB40, each detected in a single 2023 epoch. An earlier version of this page allowed larger position errors and could not exclude them; with errors of 0.010 arcsec neither fits (chi2 109 and 47 for 2 degrees of freedom, [follow-up](https://skydex.org/jwst-7700-tiles-t1-t3#followup-t1-1-is-2023-bd23)). It has only two secure positions, so its errors cannot be checked.
 
 ## Caveats
 - The arc is 3.8 days. Distance comes mainly from parallax; inclination, eccentricity and period are not given because they are not constrained.
-- All three epochs come from one telescope, one filter and nearly repeated dithers. No independent second observation exists. The F322W2 images taken at the same time were not examined.
+- All three epochs come from one telescope, one filter and nearly repeated dithers. No independent second observation exists. The F322W2 images taken at the same time show candidates 1 and 2 but not 3, 4 and 5 ([checked on 31 December 2026](https://skydex.org/jwst-7700-tiles-t1-t3#followup-t1-1-is-2023-bd23)).
 - The S/N cut was raised from 10 to 12 knowing both the null links and the five candidates (amendment A5). None of the five is lost at either cut.
 - The held-out test is weak: of 146 injected objects with S/N 12-35, 84% pass it, and with epoch 1 left out 5% miss by more than 0.51 arcsec. Candidate 5 has the largest miss, 0.293 arcsec. Candidate 5 lies near the edge of the dither pattern, with 8-12 usable exposures per epoch (the others have at least 14). Candidate 3 passes a faint stationary source in epoch 2 (4.7 sigma).
-- No known object was recovered. JPB16 (AB 27.28) was expected near this tile, but its radial velocity is unmeasured, so its 2026 position can be off by more than a detector width. A search of the unresampled exposures, which recovers 4605 of 4800 fakes of that brightness, finds only the two brighter objects, apart from 37 residuals on bright stationary sources. Injection is therefore the only recovery test.
+- No known object was recovered. JPB16 (AB 27.28) was expected near this tile, but its radial velocity is unmeasured, so its 2026 position can be off by more than a detector width. A search of the unresampled exposures, which recovers 4605 of 4800 fakes of that brightness, finds only the two brighter objects, apart from 37 residuals on bright stationary sources. Injection is therefore the only recovery test on this tile; JPB16 was found on the [neighbouring one](https://skydex.org/jwst-7700-tiles-t1-t3).
 - Completeness is lower near bright movers (a faint track close to a much brighter one is dropped), and objects that cross a detector edge can be missed.
-- **Not checked:** the Minor Planet Center and its Isolated Tracklet File (not reachable from this workflow), SIMBAD, VizieR, GitHub code search, DPS 2026 abstracts; the other three tiles.
+- **Not checked:** SIMBAD, VizieR, GitHub code search, DPS 2026 abstracts; the other three tiles.
 
 ## Pre-registration and amendments
 Committed before any image was opened. Amendments A1-A8 are in attachments/prereg.md. The text of A1-A4 was written after the first two real links were seen, A5 after all five, A6 after the known-object check, and A7 after an independent review. A1 changed the S/N scale by about 1.2 after a first list of real tracks had been seen. The go/no-go test on the first detector passed narrowly (54% of injected objects recovered; 50% needed). A7 corrected JWST's position (distances fell by about 2%), the magnitude zero point and the completeness, and A8 the trailing of the sources during each exposure, after two further reviews; no candidate was gained or lost.
