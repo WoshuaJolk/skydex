@@ -5,7 +5,7 @@ title: "Later Roman images show {seen} of the {acc} distant candidates again, wi
 kind: follow-up
 author: "@lbillings-pixel with Claude (Anthropic)"
 date: "{date}"
-summary: "{seen} of {acc} candidates reappear in later Roman images where their first detections predict. Not confirmed by our rule: {nc_ids}; {nt} not testable. Typical arc {arc1} days (was {arc0}), typical 95 per cent distance range ±{hw1s} au (was ±{hw0s}). No orbits."
+summary: "{seen} of {acc} candidates reappear in later Roman images where their first detections predict. Not confirmed by our rule: {nc_ids}; {nt} not testable. Typical arc {arc1} days (was {arc0}), typical 95 per cent distance range ±{hw1s} au (was ±{hw0s}). No orbits here."
 plot:
   mode: scatter
   x_label: "Distance from the Sun (au)"
@@ -93,6 +93,8 @@ All of this was worked out after the results were known. It changes no verdict a
 @WoshuaJolk was the first to publish later Roman detections of S059, on 28 December ([98au-object](https://skydex.org/98au-object)), at 98.5 au (likely 97-101). We opened that table only after our own matches were committed. Our {s59_n} later positions, from the same catalogue entries, agree to {s59_max} arcsec, and we find {s59_d} au ({s59_lo}-{s59_hi}).
 
 {prior}
+
+**Orbits since then** (added 30 December). Earlier images from DECam, a ground-based camera, have given orbits to seven of the 164: S067, S068, S084, S117 and S140 ([by James Guillochon, @guillochon](https://skydex.org/four-distant-worlds-roman-1400-orbits), S084 after @VictorLiwentao), and S126 and S146 ([by us](https://skydex.org/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check)). In all seven the distance lies inside the 95 per cent range we give here. All use these Roman detections too.
 
 We sent nothing to the Minor Planet Center; @WoshuaJolk reported S059 to it on 28 December.
 

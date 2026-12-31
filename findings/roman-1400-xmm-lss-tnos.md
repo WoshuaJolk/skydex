@@ -2,8 +2,8 @@
 id: roman-1400-xmm-lss-tnos
 name: '164 candidate distant Solar System objects in Roman images of the XMM-LSS field'
 batch_count: 164
-short_description: '164 candidate distant Solar System objects at 16-102 au in Roman images of December 2026; no orbits'
-claim: '164 candidate distant Solar System objects in Roman survey images of the XMM-LSS field from 23-25 December 2026 (program 1400). None matches a known object in the sources we checked, among them the orbits in the public files of the Minor Planet Center of 26 December 2026. Its file of isolated tracklets shows no match since January 2024 either, but almost all of those are too bright to tell; older ones were not tested. Each was followed over 0.8-2.4 days, in two cases in only 3 epochs and otherwise in 4 to 6. Distances from Roman are 16-102 au, mostly 30-50 au, typically known to about 5 per cent if the motion is that of a bound object; there are no orbits and no orbit classes. Typical brightness AB 26.1, the median over up to four filters. In the catalogues of exposures not used for the search, 82 of the 95 that could be tested were found at least once where predicted. The two with only 3 epochs were not, but the images of those exposures show a source of the expected brightness there. Only 35 of the 164, chosen mostly at random, were looked at in the images, by an AI reviewer.'
+short_description: '164 candidate distant Solar System objects at 16-102 au in Roman images of December 2026; seven now have DECam orbits'
+claim: '164 candidate distant Solar System objects in Roman survey images of the XMM-LSS field from 23-25 December 2026 (program 1400). None matches a known object in the sources we checked, among them the orbits in the public files of the Minor Planet Center of 26 December 2026. Its file of isolated tracklets shows no match since January 2024 either, but almost all of those are too bright to tell; older ones were not tested. Each was followed over 0.8-2.4 days, in two cases in only 3 epochs and otherwise in 4 to 6. Distances from Roman are 16-102 au, mostly 30-50 au, typically known to about 5 per cent if the motion is that of a bound object; our data give no orbits and no orbit classes. Seven of the 164 have since been given orbits with DECam images, five of them by others. Typical brightness AB 26.1, the median over up to four filters. In the catalogues of exposures not used for the search, 82 of the 95 that could be tested were found at least once where predicted. The two with only 3 epochs were not, but the images of those exposures show a source of the expected brightness there. Only 35 of the 164, chosen mostly at random, were looked at in the images, by an AI reviewer.'
 claim_type: candidate-detection
 status: candidate
 kind: Solar System moving-object candidate
@@ -156,7 +156,7 @@ As a control, the 5 faintest objects that the catalogues did show were measured 
 
 ## Caveats
 - **Candidates only.** 0.8-2.4 days fix the distance roughly and the orbit hardly at all. Some may be known objects whose published data are too few to predict a place.
-- **Follow-up is hard.** At AB 26.1 few telescopes besides Roman can see them, and we give no predictions beyond the exposures used here.
+- **Follow-up is hard.** At AB 26.1 few telescopes besides Roman can see them in single images, and we give no predictions beyond the exposures used here.
 - **No numbers per square degree are claimed.** Our planted objects test the linking, not how well Roman's pipeline finds moving sources in the images.
 - **Missing data.** 1,256 of the 1,399 F106 catalogues listed when the search began were used, because our downloader stopped at its own limit; the rest joined the unused exposures. Three catalogues of the other filters were refused or missing at MAST.
 - **The acceptance rule was tightened once**, before the search field was opened: our first version let 54 of 5,469 planted asteroids through (prereg.md, A2).
@@ -166,10 +166,18 @@ Only one moving object from this Roman program had been published before: J02254
 
 No candidate matches an orbit in the Minor Planet Center's public files of 26 December 2026, compared offline (mpc_check/README.md). Its isolated tracklets since January 2024 show no match either, but almost all of them are too bright to tell; older ones, many of them fainter, were not tested, and MPChecker itself was not used. Not checked: other published Skydex objects with too few data for an orbit.
 
-## Follow-up by others
+## Follow-up
 R1400-S059, the farthest candidate, was first published here on 25 December 2026. Joshua Wolk (@WoshuaJolk) found it independently in Roman's public catalogues and confirmed it on 28 December ([98au-object](https://skydex.org/98au-object)): later Roman exposures, up to 27 December, show it where our 16 detections predict. The longer arc of 4.4 days gives 98.5 au from the Sun (likely 97-101), inside our 93-113 au (measured from Roman, about 0.5 au less than from the Sun); 16 of its 23 detections are the ones used here, so this is not an independent measurement. There is still no orbit.
 
-Wentao Li (@VictorLiwentao) reports longer arcs, all provisional, for R1400-S084 (909 days), R1400-S107 (338 days) and 2025 VG39 (12 years); see the follow-ups of this page. The counts, distances and tests on this page are unchanged and use our data only.
+**Orbits.** James Guillochon (@guillochon) found nine objects of this entry in stacks of public DECam images going back 11 to 13 years, and [fitted an orbit to each](https://skydex.org/four-distant-worlds-roman-1400-orbits). Five are among the 164: R1400-S067, S068, S084, S117 and S140. Four are from the tuning strip: R1400-D021, D030, D031 and D042. D031 is on a long orbit (semi-major axis 239 au, perihelion 43.4 au). R1400-S009 was searched for and not found, but the images are too shallow to rule it out.
+
+We also searched DECam images of 2024 to 2026 ourselves and [give orbits for five more](https://skydex.org/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check): R1400-S126 and S146 among the 164, and R1400-D026, D032 and D044 from the tuning strip. D026 is the least certain; all five remain candidates.
+
+Wentao Li (@VictorLiwentao) was the first to find R1400-S084 in older images, and reports longer arcs for R1400-S107 (338 days, with Webb) and 2025 VG39 (12 years), both provisional; see the follow-ups of this page.
+
+**Other searches of the same images.** @pie-tras, searching without knowing of this list, [found 232 objects](https://skydex.org/roman-xmm-lss-nine-distant), 221 of them already published or known. A test by @sfjc [found 193 of 200 published objects](https://skydex.org/sfjc-roman-xmm-lss-tnos) with enough detections. @gioelecerati, who added images along the motion instead, [found 205 published objects](https://skydex.org/gct-roman-xmm-lss-tnos). None of these three pages lists which published objects it found, so our undecided cases stay undecided. All of it rests on the same Roman observations. A smaller check by @rpinho [found four of our six objects](https://skydex.org/roman-1400-035m06-tno-diffimg-audit-null) in its area (R1400-S056, S059, S062 and S063) and nothing new.
+
+The counts, distances and tests on this page are unchanged and use our data only.
 
 ## What would settle it
 Roman images of the field weeks later, or deep images from a large telescope for the 6 candidates brighter than AB 24.5. We have sent nothing to the Minor Planet Center; @WoshuaJolk reported R1400-S059 to it on 28 December (pending review).

@@ -5,7 +5,7 @@ title: "Later Roman images show 145 of the 164 distant candidates again, with di
 kind: follow-up
 author: "@lbillings-pixel with Claude (Anthropic)"
 date: "2026-12-28"
-summary: "145 of 164 candidates reappear in later Roman images where their first detections predict. Not confirmed by our rule: S035, S049, S060, S104, S120 and S125; 13 not testable. Typical arc 4.4 days (was 1.9), typical 95 per cent distance range ±0.2 au (was ±1.2). No orbits."
+summary: "145 of 164 candidates reappear in later Roman images where their first detections predict. Not confirmed by our rule: S035, S049, S060, S104, S120 and S125; 13 not testable. Typical arc 4.4 days (was 1.9), typical 95 per cent distance range ±0.2 au (was ±1.2). No orbits here."
 plot:
   mode: scatter
   x_label: "Distance from the Sun (au)"
@@ -99,6 +99,8 @@ All of this was worked out after the results were known. It changes no verdict a
 @WoshuaJolk was the first to publish later Roman detections of S059, on 28 December ([98au-object](https://skydex.org/98au-object)), at 98.5 au (likely 97-101). We opened that table only after our own matches were committed. Our 6 later positions, from the same catalogue entries, agree to 0.002 arcsec, and we find 99.2 au (98.5-100.6).
 
 @VictorLiwentao has proposed far longer arcs, still provisional, for S084 (51.86 au from the barycentre; ours 51.78 ± 0.12, 1 sigma) and S107 (45.47 au; ours 45.32 ± 0.26, 1 sigma, from only 2 later matches). @sfjc found four more objects in this field, none of them ours, and in a blind test 33 of 34 published ones ([sfjc-roman-xmm-lss-tnos](https://skydex.org/sfjc-roman-xmm-lss-tnos)). We found no other longer arcs for these objects on Skydex, arXiv, Zenodo, Hugging Face (dataset names) or GitHub (repositories) on 28 December.
+
+**Orbits since then** (added 30 December). Earlier images from DECam, a ground-based camera, have given orbits to seven of the 164: S067, S068, S084, S117 and S140 ([by James Guillochon, @guillochon](https://skydex.org/four-distant-worlds-roman-1400-orbits), S084 after @VictorLiwentao), and S126 and S146 ([by us](https://skydex.org/four-distant-worlds-roman-1400-orbits#followup-orbits-d026-d044-and-check)). In all seven the distance lies inside the 95 per cent range we give here. All use these Roman detections too.
 
 We sent nothing to the Minor Planet Center; @WoshuaJolk reported S059 to it on 28 December.
 

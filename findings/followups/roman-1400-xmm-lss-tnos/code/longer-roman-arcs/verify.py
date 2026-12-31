@@ -2,7 +2,7 @@
 Computed here from the tables: false-match rates and verdicts, the counts, all orbit fits (own code: straight path plus the Sun's pull, light time, Roman's place), ranges with any one pass left out, perihelion limits, the poor fits, S049, the
 comparison for S059. The numbers go into the page's template, and the page must then agree with it line by line, front matter and body apart.
 Taken over from other_numbers.json, not recomputed: false places per brightness bin, neighbours of the missed places, motion during an exposure, distances of known objects, published distances of others, the JPL and SkyBoT comparison, the catalogues already on disk, the search circle of P007, the distance of 2025 VG39 from another orbit, the share of faint sources lost beside brighter ones (after4.py).
-Typed into the template from other pages: 98.5 au (97-101), 33 of 34, 5 arcsec from a very bright star, the image test's results, S059 reported to the Minor Planet Center. The two commit hashes are not checked."""
+Typed into the template from other pages: 98.5 au (97-101), 33 of 34, 5 arcsec from a very bright star, the image test's results, S059 reported to the Minor Planet Center, the paragraph on orbits since then. The two commit hashes are not checked."""
 import csv, json, math, random, re, sys
 from operator import mul
 from pathlib import Path
