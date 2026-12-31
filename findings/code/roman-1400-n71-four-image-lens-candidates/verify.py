@@ -11,6 +11,7 @@ Positions are in arcsec from the galaxy: x to the west, y to the north."""
 import csv, sys
 from pathlib import Path
 import numpy as np
+from scipy.integrate import quad
 from scipy.optimize import least_squares
 
 HERE = Path(__file__).resolve().parent
@@ -79,6 +80,18 @@ def group(name, key):
     return {k: np.array(v) for k, v in g.items()}
 
 
+def masses():
+    """Speed of stars and mass inside the ring that a lens would need. Flat universe, H0 = 70, matter 0.3."""
+    c = 299792.458
+    chi = lambda z: c / 70 * quad(lambda x: 1 / np.sqrt(0.3 * (1 + x) ** 3 + 0.7), 0, z)[0]
+    print("If the source is at redshift 2: sigma (km/s) and mass inside the ring (solar masses)")
+    for r in rows("candidates.csv"):
+        zl, t = float(r["photo_z"]), float(r["ring_radius_arcsec"]) / 206265
+        a, b = chi(zl), chi(2)
+        dl, ds, dls = a / (1 + zl), b / 3, (b - a) / 3
+        print(f"  {r['candidate']:5s} {c * np.sqrt(t / (4 * np.pi) * ds / dls):.0f}  {c ** 2 / (4 * 4.30091e-9) * t ** 2 * dl * ds / dls:.1e}")
+
+
 def main():
     out = []
     print("Candidates: ring radius, miss, miss/ring, axis ratio, angle (degrees from west to north), miss without linearizing")
@@ -93,6 +106,7 @@ def main():
         f.append(100 * m / np.hypot(*P.T).mean())
         out.append(("Proven lenses (Hubble)", k, p[0], f[-1]))
     print(f"Proven lenses: {len(f)}, miss/ring from {min(f):.1f}% to {max(f):.0f}%, median {np.median(f):.1f}%")
+    masses()
     n = {}
     for r in rows("review_counts.csv"):
         a = n.setdefault(r["kind"], [0, 0])
