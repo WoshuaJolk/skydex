@@ -71,7 +71,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia (DPAC); Zwicky Transient Facility; NASA TESS; ASAS-SN"
   measured_by: "Misha Sychoff with Claude (Anthropic)"
-  found_by: "Misha Sychoff with Claude (Anthropic); errors searched for with Google Gemini. Single events were noticed earlier: ASASSN-20da (Aydi et al. 2020), ASASSN-21gk (Isogai et al. 2021), and T. Kato compared these two with ASASSN-21tp (vsnet-alert 26342)"
+  found_by: "Misha Sychoff with Claude (Anthropic); errors searched for with Google Gemini. Single events were noticed earlier: ASASSN-20da (Aydi et al. 2020), ASASSN-21gk (Isogai et al. 2021), and T. Kato compared these two with ASASSN-21tp (vsnet-alert 26342). Haden Wasserbaech described nine stars of this kind on Skydex on 28 December 2026, one day before this entry (nine-stars-months-of-flicker); two of them are in this list"
 data:
   survey: "Gaia epoch photometry and epoch spectra; ZTF light curves and alerts (ALeRCE); TESS full-frame images; ASAS-SN"
   release: "Gaia DR4; ZTF DR23 and DR24; TESS sectors 1-111"
@@ -79,7 +79,7 @@ data:
 known_check:
   date: "2026-12-29"
   sources: ["arXiv, OpenAlex and Crossref search", "web search", "ASAS-SN transients list", "VSX (VizieR copy)", "Skydex entries"]
-  result: "No paper that describes the class found. Twelve long brightenings in the ASAS-SN transients list are stars of this kind (four of them in our sample), filed as candidate cataclysmic variables or as outbursts of blue, red or constant stars. VSX lists ZTF26acirskp and ZTF26ackrfqb only as pulsating stars from Gaia DR3 (DSCT|GDOR|SXPHE) and has no entry for ZTF21aagihgy."
+  result: "On Skydex, nine-stars-months-of-flicker by Haden Wasserbaech (28 December 2026) describes nine stars with one spell of 6 to 9 months; Gaia DR4 2030119577834775168 and 1887459528970229504 are in both lists. No paper that describes the class found. Twelve long brightenings in the ASAS-SN transients list are stars of this kind (four of them in our sample), filed as candidate cataclysmic variables or as outbursts of blue, red or constant stars. VSX lists ZTF26acirskp and ZTF26ackrfqb only as pulsating stars from Gaia DR3 (DSCT|GDOR|SXPHE) and has no entry for ZTF21aagihgy."
 reported_to: "Zenodo, 10.5281/zenodo.25762752, 2026-12-29"
 viewer: data-plot
 viewer_data:
@@ -126,7 +126,7 @@ viewer_data:
 Some ordinary stars, a little heavier and hotter than the Sun, pulsate gently. About once in ten thousand years such a star brightens for a few months and then almost stops pulsating: we found 529 of these outbursts, and three are going on right now.
 
 ## Introduction
-Stars like these are among the steadiest known. Pulsating white dwarfs are known to burst, and ASASSN-20da and ASASSN-21gk hinted that ordinary F stars can do it too.
+Stars like these are among the steadiest known. Pulsating white dwarfs are known to burst, and ASASSN-20da and ASASSN-21gk hinted that ordinary F stars can do it too. One day before this entry Haden Wasserbaech posted [nine such stars](https://skydex.org/nine-stars-months-of-flicker), found in Gaia and ZTF data; two of them are in our list.
 
 ## Methods
 We searched Gaia DR4 light curves of 19.8 million stars and ZTF light curves of 5.7 million stars for a sudden brightening with a slow decay, and ran the same search backward in time as a control. The ZTF rule was written down before we looked at the data. Two neural networks trained on planted outbursts extended the sample, and every candidate was checked by eye. TESS shows the pulsations before, during and after.
@@ -146,3 +146,6 @@ The stars vary about five times more than matched stars before the outburst. In 
 We suggest that the stars store energy in gravity modes and release it near the surface, but no simple trigger that we computed works, so the cause is open. 56 of the 529 events come from a less clean search with about ten chance findings, and a few of the strongest events may be other kinds of star. The search for current outbursts had no rule written down beforehand. No professional astronomer has checked this work yet.
 
 The decisive test can be done now: a spectrum of ZTF26acirskp, ZTF26ackrfqb or ZTF21aagihgy in January 2027 (R of about 5000 or better) and another one a year later. We expect lines 30-50 % broader during the outburst, with the same strength and no emission. The search, the analysis and this text were made by the author together with Claude, an AI model.
+
+## Corrections
+2026-12-31: credit added. The first version of this entry missed the record [nine-stars-months-of-flicker](https://skydex.org/nine-stars-months-of-flicker), posted one day earlier. Two of its stars, Gaia DR4 2030119577834775168 and 1887459528970229504, are in our list too.
