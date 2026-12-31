@@ -19,6 +19,8 @@ images:
   cutout_label: "Euclid VIS, Y and H color image (N up, E left)"
   fov_arcsec: 26
   scale_label: '5" (~30 kpc at z = 0.472)'
+  figure: findings/assets/euclid-dr1-j1209-hei10830-quasar-wind/trough_and_controls.webp
+  figure_caption: "Left: the trough in velocity. Right: light missing at the same wavelengths in other objects. Data: Euclid DR1."
 coords:
   ra_deg: 182.36468
   dec_deg: 69.40691
@@ -132,7 +134,7 @@ The trough is 35% deep near −3,400 km/s, with a shallower shelf from about −
 | RGS000, tilt −4° | 29.6 ± 2.1 | 26.1% |
 | RGS180, tilt 0° | 38.2 ± 2.4 | 28.9% |
 
-The controls average 0.8%. Three single control exposures reach the quasar's depth, but none is confirmed by a second exposure. Among 804 controls observed at least twice, the weakest exposure never exceeds 9.1%; the quasar's weakest is 26.1%.
+The controls average 0.8%. Three single control exposures reach the quasar's depth, but none is confirmed by a second exposure. Among 804 controls observed at least twice, the weakest exposure never exceeds 9.1%; the quasar's weakest is 26.1%. The figure shows both tests beside the trough. Its gray band is the 1-sigma error of the average, and one control at an unphysical 194% lies off the scale.
 
 ## Discussion
 - **Identification:** it rests on one transition at low resolution. DESI is too noisy at Mg II to show whether the wind is hidden at visible wavelengths.
@@ -140,3 +142,6 @@ The controls average 0.8%. Three single control exposures reach the quasar's dep
 - **Neighbor:** a galaxy 5.8″ away has 19% of the quasar's H-band flux. It is unlikely to cause a trough that agrees in opposite dispersion directions, but I have not inspected the raw 2D frames.
 - **Search limits:** no known wind quasar had usable data, so recovery was tested only with injected troughs (87% at 50% depth).
 - **Next test:** a ground-based spectrum at 1.55–1.61 µm with a resolving power of 2,000 or more, plus a deeper blue spectrum of Mg II near 4,080 Å.
+
+## Corrections
+- 2026-12-31: added a figure with the trough in velocity and the control measurements. No measurement or claim changed.
