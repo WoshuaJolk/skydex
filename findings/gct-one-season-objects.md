@@ -1,9 +1,9 @@
 ---
 id: gct-one-season-objects
 name: "GCS objects"
-batch_count: 76
-short_description: "76 distant Solar System objects, each seen in one season only"
-claim: "76 candidate distant objects found in public archival images (50 in Subaru HSC, 23 in CFHT MegaCam, 3 in DECam), each seen on 5 to 11 nights of a single season. Distance and tilt are known; the full orbits are not. I could not identify them with any object I could check."
+batch_count: 80
+short_description: "80 distant Solar System objects, each seen in one season only"
+claim: "80 candidate distant objects found in public archival images (54 in Subaru HSC, 23 in CFHT MegaCam, 3 in DECam), each seen on 5 to 11 nights of a single season. Distance and tilt are known; the full orbits are not. I could not identify them with any object I could check."
 claim_type: candidate-detection
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -18,17 +18,17 @@ identifiers:
   - "GCS survey numbers, listed in catalog.csv"
 images:
   figure: findings/assets/gct-one-season-objects/figure.webp
-  figure_caption: "Distance and tilt of the 76 objects. Thin vertical lines: uncertainty of the distance, where it is large enough to see."
+  figure_caption: "Distance and tilt of the 80 objects. Thin vertical lines: uncertainty of the distance, where it is large enough to see."
 summary_rows:
   - label: objects
-    value: "76, from 2009 to 2024"
-    dim: "Subaru HSC 50 · CFHT MegaCam 23 · DECam 3"
+    value: "80, from 2009 to 2024"
+    dim: "Subaru HSC 54 · CFHT MegaCam 23 · DECam 3"
   - label: nights
     value: "5 to 11 each, in one season"
     dim: "arcs of 7 to 93 days"
   - label: distance
     value: "16 to 56 au from the Sun"
-    dim: "73 beyond 30 au"
+    dim: "77 beyond 30 au"
   - label: size
     value: "21 to 472 km"
     dim: "for albedo 0.15 to 0.05"
@@ -36,7 +36,7 @@ reproduce:
   command: null
   files:
     - path: findings/code/gct-one-season-objects/catalog.csv
-      label: "The 76 objects: telescope, year, nights, distance, tilt, H, size, and the SHA-256 of each file of positions"
+      label: "The 80 objects: telescope, year, nights, distance, tilt, H, size, and the SHA-256 of each file of positions"
   repo: "https://github.com/gioelecerati/OrbitSift"
   data_inputs: "Public images and catalogues of Subaru HSC, CFHT MegaCam and DECam; Gaia DR3; JPL DE440"
 credit:
@@ -48,17 +48,17 @@ data:
   release: "Public archives: HSC-SSP and SMOKA, CADC, NOIRLab Astro Data Archive"
   usage_rules: "Distance, tilt and size only; no positions in this entry."
 known_check:
-  date: "2026-12-31"
+  date: "2027-01-01"
   sources:
     - "MPC list of distant objects: joint fits with the known orbits that pass nearby, no match"
-    - "Positions published in Skydex findings and the catalogue of F. M. Giorgi: no match for the 44 objects from GCS0414 on"
-    - "The same comparison for the 32 older ones, and the one with the catalogue of Z. Huang for all: still running, this page will be updated"
+    - "Positions published in Skydex findings and the catalogue of F. M. Giorgi: joint fits with the objects that pass nearby, no match; some published objects could not be tested"
+    - "Catalogue of Huang et al.: no match among 494 of its 510 bodies; I have no positions for the other 16, so those are not checked"
   result: "Not identified with any object I could check."
 reported_to: "MPC: not submitted yet."
 ---
 
 ## Plain-language summary
-These are 76 small icy worlds, almost all beyond Neptune. I have seen each of them on at least five nights, but only within a few months of one year. That is enough to tell how far away they are and how tilted their orbits are. It is not enough to know the whole orbit, or to find them again years later without searching for them.
+These are 80 small icy worlds, almost all beyond Neptune. I have seen each of them on at least five nights, but only within a few months of one year. That is enough to tell how far away they are and how tilted their orbits are. It is not enough to know the whole orbit, or to find them again years later without searching for them.
 
 ## Introduction
 My [main survey](https://skydex.org/gct-archive-407-tnos) lists objects followed over at least two seasons, with precise orbits. The objects here have not reached that point. I list them so that there is a dated record, and I will move them to the survey if I find them in other years.
@@ -70,7 +70,7 @@ I linked sources in catalogues made from public images, night by night, keeping 
 - The largest is GCS0059, 273 to 472 km across, 42 au away.
 - The farthest is GCS0132, about 55 au away, on an orbit tilted by 33 degrees.
 - The steepest orbit is that of GCS0021, 42.5 degrees. It is also the nearest, at 16 au, between Saturn and Uranus.
-- 42 of the 76 have orbits tilted by less than 5 degrees, like most of the known Kuiper belt.
+- 44 of the 80 have orbits tilted by less than 5 degrees, like most of the known Kuiper belt.
 
 The full list is in catalog.csv. For each object the list also gives a fingerprint (hash) of my file of positions. If I publish the positions later, anyone can check that the file has not changed since this date.
 
@@ -92,5 +92,6 @@ Based in part on data collected at Subaru Telescope and obtained from the SMOKA,
 - 2026-12-31: GCS0238 removed. It is SLLTNP9 in the [survey of Simonluca Landi](https://skydex.org/decam-archive-32-tnos-landi), where it has positions in 2014, 2015 and 2016, and it was first published by Huang et al. as C001. The first version of this page listed it as not identified.
 
 ## Updates
+- 2027-01-01: GCS0467, GCS0468, GCS0469 and GCS0470 added, all from Subaru images of 2019-2020. The comparisons with Skydex, Giorgi and Huang et al. are finished for the whole list. The only match was GCS0238, already removed.
 - 2026-12-31: GCS0061 added, after its comparison with 11 poorly observed MPC objects gave no match.
 - 2026-12-31: first version, 76 objects.
