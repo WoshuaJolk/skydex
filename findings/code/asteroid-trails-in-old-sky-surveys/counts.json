@@ -1,0 +1,137 @@
+{
+ "photographs_searched": 6576,
+ "photographs_with_measured_middle": 3479,
+ "photographs_with_sightings": 3478,
+ "pairs_searched": 680996,
+ "asteroids_searched": 273002,
+ "pairs_on_timed_photographs": 649184,
+ "sightings": 231285,
+ "sightings_by_chance": 559.2,
+ "several_pieces": 136802,
+ "several_by_chance": 98.0,
+ "one_object": 94483,
+ "one_by_chance": 461.2,
+ "whole_trails": 59886,
+ "one_object_other_brightness_not_counted": 71730,
+ "other_by_chance": 4464.5,
+ "asteroids": 135909,
+ "objects_of_the_archive_on_these_tracks": 474604,
+ "objects_on_two_tracks": 17,
+ "measured_before_by_others": 15206,
+ "sightings_before_first_known": 153228,
+ "before_first_known_by_chance": 442.2,
+ "asteroids_before_first_known": 106847,
+ "median_years_before": 11.7,
+ "at_least_years": {
+  "1": 103985,
+  "5": 89187,
+  "10": 62125,
+  "20": 25498,
+  "25": 16961,
+  "30": 13082,
+  "40": 8562
+ },
+ "by_telescope": {
+  "Palomar, first survey": {
+   "photographs": 464,
+   "years": [
+    1949,
+    1957
+   ],
+   "sightings": 21945,
+   "by_chance": 33.2,
+   "before_first_known": 17066
+  },
+  "Siding Spring": {
+   "photographs": 1533,
+   "years": [
+    1974,
+    2002
+   ],
+   "sightings": 106358,
+   "by_chance": 255.0,
+   "before_first_known": 74050
+  },
+  "ESO, La Silla": {
+   "photographs": 226,
+   "years": [
+    1979,
+    1990
+   ],
+   "sightings": 6451,
+   "by_chance": 51.2,
+   "before_first_known": 4522
+  },
+  "Palomar, second survey": {
+   "photographs": 1255,
+   "years": [
+    1985,
+    2000
+   ],
+   "sightings": 96531,
+   "by_chance": 219.8,
+   "before_first_known": 57590
+  }
+ },
+ "by_survey": {
+  "blue, Siding Spring": 58065,
+  "red, Siding Spring": 39066,
+  "infrared, Siding Spring": 8632,
+  "red, ESO": 6451,
+  "red, first Palomar (north)": 15916,
+  "blue, second Palomar": 54282,
+  "red, second Palomar": 34314,
+  "infrared, second Palomar": 8530,
+  "red, first Palomar (south)": 6029
+ },
+ "usual_magnitude_difference": {
+  "1": 0.431115,
+  "2": -0.227204,
+  "3": -0.356409,
+  "4": -0.490295,
+  "5": -0.137271,
+  "6": 0.440723,
+  "7": -0.247757,
+  "8": -0.388432,
+  "9": -0.257289
+ },
+ "middle_error_min_percentiles_50_90": [
+  1.06,
+  2.12
+ ],
+ "photographs_with_40_objects": 2209,
+ "their_middle_error_min_percentiles_50_90": [
+  0.69,
+  1.48
+ ],
+ "their_minutes_from_the_list_percentiles_50_90": [
+  0.68,
+  2.32
+ ],
+ "listed_middle_more_than_10_minutes_off": 39,
+ "about_an_hour_off": 7,
+ "photographs_longer_than_listed": 176,
+ "blue_photographs": 4,
+ "photographs_interrupted": 13,
+ "whole_trails_arcsec_along_the_path_from_the_place_at_the_middle_percentiles_50_90": [
+  0.28,
+  0.83
+ ],
+ "objects_by_arcsec_beside_the_path": [
+  545549,
+  24459,
+  4905,
+  3793,
+  4252,
+  4466,
+  4769,
+  4971,
+  4913,
+  4995,
+  4962,
+  5065
+ ],
+ "median_arcsec_beside_the_path": 0.18,
+ "oldest": "1949-11-19",
+ "latest": "2002-03-17"
+}
