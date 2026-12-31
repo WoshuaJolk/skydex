@@ -114,3 +114,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-31: batch 11: 23 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
+
+## Corrections
+- 2026-12-31: The first source I named for EPIC 249865296.01 was wrong; Dattilo et al. 2019 listed it earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
