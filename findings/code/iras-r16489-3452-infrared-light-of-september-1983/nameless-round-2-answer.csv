@@ -1,0 +1,86 @@
+place,visit,light_jy,error_jy,visit_state,word,brightest_visit,warning
+00,A,1.720,0.183,light,changed,A,only one visit is low: B; light on 2 visits
+00,B,0.500,0.161,dark,changed,A,only one visit is low: B; light on 2 visits
+00,C,1.600,0.179,light,changed,A,only one visit is low: B; light on 2 visits
+01,A,0.205,0.103,dark,changed,E,
+01,B,0.240,0.100,dark,changed,E,
+01,C,0.130,0.052,dark,changed,E,
+01,D,0.180,0.048,dark,changed,E,
+01,E,1.940,0.172,light,changed,E,
+02,A,0.165,0.040,dark,nothing there,C,
+02,B,0.225,0.054,dark,nothing there,C,
+02,C,0.260,0.068,dark,nothing there,C,
+02,D,0.260,0.113,dark,nothing there,C,
+03,A,-0.055,0.165,dark,nothing there,C,
+03,B,-0.270,0.247,dark,nothing there,C,
+03,C,0.250,0.229,dark,nothing there,C,
+03,D,-0.110,0.348,dark,nothing there,C,
+04,A,1.610,0.159,light,changed,A,
+04,B,0.255,0.055,dark,changed,A,
+04,C,0.290,0.100,dark,changed,A,
+04,D,0.245,0.078,dark,changed,A,
+05,A,1.960,0.174,light,steady,B,B: light changes within the visit
+05,B,2.370,0.758,light,steady,B,B: light changes within the visit
+05,C,2.160,0.181,light,steady,B,B: light changes within the visit
+06,A,2.160,0.186,light,steady,A,
+06,B,2.100,0.195,light,steady,A,
+06,C,0.120,0.180,silent,steady,A,
+06,D,1.920,0.177,light,steady,A,
+06,E,2.045,0.190,light,steady,A,
+07,A,0.190,0.088,dark,changed,C,
+07,B,0.165,0.093,silent,changed,C,
+07,C,2.220,0.198,light,changed,C,
+07,D,0.210,0.094,dark,changed,C,
+08,A,0.195,0.055,dark,can't tell,C,light on some visits; the others neither show it nor exclude it
+08,B,0.145,0.028,dark,can't tell,C,light on some visits; the others neither show it nor exclude it
+08,C,0.370,0.122,light,can't tell,C,light on some visits; the others neither show it nor exclude it
+09,A,1.290,0.158,silent,steady,E,
+09,B,1.260,0.125,light,steady,E,
+09,C,1.380,0.117,light,steady,E,
+09,D,1.340,0.122,light,steady,E,
+09,E,1.570,0.456,light,steady,E,
+10,A,1.205,0.112,light,steady,C,
+10,B,1.350,0.183,light,steady,C,
+10,C,1.370,0.133,light,steady,C,
+11,A,3.730,0.321,light,changed,C,only one visit is low: B; light on 3 visits
+11,B,1.405,0.159,light,changed,C,only one visit is low: B; light on 3 visits
+11,C,4.200,0.393,light,changed,C,only one visit is low: B; light on 3 visits
+12,A,6.790,0.632,light,steady,C,C: light changes within the visit
+12,B,1.850,0.269,light,steady,C,C: light changes within the visit
+12,C,6.820,1.655,light,steady,C,C: light changes within the visit
+12,D,1.970,0.261,light,steady,C,C: light changes within the visit
+13,A,21.475,2.014,light,changed,C,only one visit is low: B; light on 3 visits
+13,B,2.430,0.259,light,changed,C,only one visit is low: B; light on 3 visits
+13,C,25.600,2.050,light,changed,C,only one visit is low: B; light on 3 visits
+14,A,1.350,0.288,dark,can't tell,C,light on some visits; the others neither show it nor exclude it
+14,B,1.230,0.114,light,can't tell,C,light on some visits; the others neither show it nor exclude it
+14,C,1.250,0.112,light,can't tell,C,light on some visits; the others neither show it nor exclude it
+15,A,0.120,0.033,dark,can't tell,C,"no visit with a light, but some half shown"
+15,B,0.350,0.121,dark,can't tell,C,"no visit with a light, but some half shown"
+15,C,0.530,0.591,unclear,can't tell,C,"no visit with a light, but some half shown"
+16,A,2.755,0.300,light,can't tell,A,light on some visits; the others neither show it nor exclude it
+16,B,2.085,0.616,dark,can't tell,A,light on some visits; the others neither show it nor exclude it
+16,C,1.270,0.333,unclear,can't tell,A,light on some visits; the others neither show it nor exclude it
+17,A,1.450,0.121,light,steady,D,B: light changes within the visit
+17,B,1.310,0.242,light,steady,D,B: light changes within the visit
+17,C,1.390,0.125,light,steady,D,B: light changes within the visit
+17,D,1.510,0.158,light,steady,D,B: light changes within the visit
+18,A,2.835,0.269,light,changed,A,
+18,B,0.245,0.078,dark,changed,A,
+18,C,0.255,0.055,dark,changed,A,
+18,D,0.290,0.100,dark,changed,A,
+19,A,0.150,0.067,dark,can't tell,D,D: light changes within the visit; light on some visits; the others neither show it nor exclude it
+19,B,0.160,0.033,dark,can't tell,D,D: light changes within the visit; light on some visits; the others neither show it nor exclude it
+19,C,0.090,0.072,dark,can't tell,D,D: light changes within the visit; light on some visits; the others neither show it nor exclude it
+19,D,1.100,0.786,light,can't tell,D,D: light changes within the visit; light on some visits; the others neither show it nor exclude it
+20,A,0.110,0.047,dark,changed,C,
+20,B,0.220,0.048,dark,changed,C,
+20,C,2.450,0.259,light,changed,C,
+20,D,0.240,0.081,dark,changed,C,
+20,E,0.190,0.054,dark,changed,C,
+21,A,0.610,0.110,dark,nothing there,C,
+21,B,0.505,0.139,dark,nothing there,C,
+21,C,0.775,0.390,dark,nothing there,C,
+22,A,0.525,0.234,dark,nothing there,A,
+22,B,0.410,0.296,dark,nothing there,A,
+22,C,0.450,0.196,dark,nothing there,A,

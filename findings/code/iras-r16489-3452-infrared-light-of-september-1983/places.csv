@@ -1,0 +1,69 @@
+place,kind,known_before,ra,dec,listed_jy,iras_name,bright_visit_in_list,word
+v0,steady star,,60.30367,72.05936,1.38,03556+7155,,no change
+v1,steady star,,338.63818,58.16351,2.63,22326+5754,,no change
+v2,steady star,,23.90422,52.16383,1.41,01324+5154,,no change
+v3,steady star,,137.68738,72.25148,1.04,09058+7227,,no change
+v4,steady star,,326.02029,53.70328,1.51,21423+5328,,no change
+v5,steady star,,324.62280,49.96187,1.09,21366+4944,,no change
+v6,steady star,,336.43265,56.16882,1.11,22238+5554,,no change
+v7,steady star,,334.93463,52.87996,1.05,22178+5237,,no change
+v8,steady star,,7.61042,67.00191,1.06,00275+6643,,no change
+v9,steady star,,19.04341,87.14458,1.45,01070+8652,,no change
+v10,steady star,,300.99625,21.61917,2.82,20018+2128,,no change
+v11,steady star,,292.57941,57.17967,1.51,19293+5704,,no change
+v12,steady star,,326.66809,52.96919,1.61,21449+5244,,no change
+v13,steady star,,352.46713,51.18074,1.71,23274+5054,,no change
+v14,steady star,,288.66083,42.45593,1.32,19130+4222,,no change
+v15,steady star,,316.51117,24.53742,1.65,21038+2420,,no change
+v16,steady star,,336.87445,59.43358,2.32,22256+5910,,no change
+v17,steady star,,328.89780,53.24304,1.31,21537+5300,,no change
+v18,steady star,,299.51599,45.11380,2.10,19564+4458,,no change
+v19,steady star,,334.48618,54.76181,1.64,22160+5430,,no change
+v20,steady star,,29.73301,60.99939,2.73,01553+6045,,no change
+v21,steady star,,29.64211,49.20452,1.98,01553+4857,,no change
+v22,steady star,,302.16101,29.68658,1.25,20066+2932,,no change
+v23,steady star,,328.26797,55.94341,2.50,21513+5542,,no change
+v24,steady star,,75.76803,70.57669,2.08,04574+7030,,no change
+g0,false signal,,1.47888,47.58161,1.68,00033+4718,,not seen twice
+g1,false signal,,211.42650,72.25088,1.14,14049+7229,,not seen twice
+g2,false signal,,334.50570,56.12850,2.27,R22161+5552,,not seen twice
+g3,false signal,,317.21033,52.33778,2.53,21072+5208,,not seen twice
+g4,false signal,,338.04788,56.31632,3.23,22302+5603,,not seen twice
+g5,false signal,,347.78595,59.67036,1.19,23089+5923,,not seen twice
+g6,false signal,,319.33414,74.62946,4.34,21173+7425,,not seen twice
+g7,false signal,,287.49237,44.96447,1.91,19084+4452,,not seen twice
+g8,false signal,,284.88986,37.38385,1.38,18578+3718,,not seen twice
+g9,false signal,,9.52564,52.85115,1.33,00353+5234,,not seen twice
+g10,false signal,,35.48262,61.01403,1.51,02182+6047,,not seen twice
+g11,false signal,,217.05432,61.18712,1.83,14268+6124,,not seen twice
+g12,false signal,,132.81017,86.89532,1.78,08325+8704,,not seen twice
+g13,false signal,,354.31009,-12.35616,2.80,23346-1237,,not seen twice
+g14,false signal,,267.09027,56.18423,1.52,17474+5611,,not seen twice
+g15,false signal,,51.14240,50.19159,1.93,03209+5000,,not seen twice
+g16,false signal,,348.80344,58.11637,1.61,23130+5750,,not seen twice
+g17,false signal,,338.55325,64.93173,2.59,22325+6440,,not seen twice
+g18,false signal,,303.00070,34.98925,4.23,20100+3450,,not seen twice
+g19,false signal,,11.63261,67.44185,2.13,00434+6710,,not seen twice
+o0,opening,yes,278.66534,-26.43437,23.89,18315-2628,1983-03-25T21:52,changed
+o1,opening,,268.28980,-33.90530,7.30,R17498-3353,,not seen twice
+o2,opening,yes,285.89407,-1.02499,6.70,19009-0105,1983-10-17T12:29,changed
+o3,opening,,269.51431,-18.72804,5.12,17551-1843,1983-03-29T13:31,changed
+o4,opening,,324.19460,-6.00630,4.89,R21341-0613,,not seen twice
+o5,opening,,262.17242,-27.36648,4.45,17255-2719,1983-03-11T22:50,changed
+o6,opening,,260.45720,-27.37780,4.32,R17186-2719,,not seen twice
+o7,opening,,280.52710,-3.12650,3.99,R18394-0310,,not seen twice
+o8,opening,,265.36190,-23.81830,3.92,R17383-2347,,not seen twice
+o9,opening,yes,280.90103,-13.95848,3.59,18407-1400,1983-03-27T05:02,changed
+o10,opening,yes,258.71503,-27.64108,3.50,17117-2735,1983-03-17T19:42,changed
+o11,opening,,265.90860,-26.62700,3.01,R17405-2636,,not seen twice
+o12,opening,,249.79970,-44.17570,3.00,R16356-4404,,not seen twice
+o13,opening,,277.35580,-10.40300,2.62,R18266-1026,,not seen twice
+o14,opening,,269.14940,-19.74760,2.46,R17536-1944,,not seen twice
+o15,opening,,253.05380,-34.96530,2.12,R16489-3452,,changed
+o16,opening,,300.52420,-9.10890,2.10,R19593-0914,,not seen twice
+o17,opening,,258.34061,-31.15930,1.99,17101-3106,1983-03-17T19:41,changed
+o18,opening,,280.63986,-8.60494,1.54,18398-0839,1983-04-07T12:32,not seen twice
+o19,opening,,263.09900,-30.86540,1.42,R17291-3049,,not seen twice
+o20,opening,,260.39560,-24.86660,1.15,R17185-2449,,not seen twice
+o21,opening,,145.61948,62.44771,1.11,09386+6240,1983-05-02T14:18,not seen twice
+o22,opening,,267.55740,-34.16780,1.07,R17469-3409,,not seen twice
