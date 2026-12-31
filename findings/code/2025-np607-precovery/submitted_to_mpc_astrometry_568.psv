@@ -1,0 +1,50 @@
+# version=2022
+# observatory
+! mpcCode 568
+# submitter
+! name C. Kissane
+# observers
+! name CFHT QSO Team
+# measurers
+! name C. Kissane
+# telescope
+! name CFHT
+! aperture 3.6
+! design Reflector
+! detector CCD
+# comment
+! line Archival CFHT MegaCam images from the Canadian Astronomy Data Centre, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 20BH23 (PI Richard Wainscoat).
+! line Exposures in the wide gri filter(s) are calibrated to PS1 r and reported as band r.
+! line Rows with photCat ATLAS2: no Pan-STARRS1 coverage there; calibrated to ATLAS-RefCat2 (PS1 system).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C11AU   | CCD|568 |2020-08-15T08:55:41.8Z  |297.5250472|-33.8043253| 0.08|  0.08| Gaia3|21.87|  0.12|   r| ATLAS2| 0.941|MegaCam gri filter; mag calibrated to PS1 r
+C11AU   | CCD|568 |2020-08-15T08:57:03.6Z  |297.5250094|-33.8043068| 0.06|  0.06| Gaia3|21.89|  0.09|   r| ATLAS2| 1.066|MegaCam gri filter; mag calibrated to PS1 r
+C11AU   | CCD|568 |2020-08-15T08:58:25.4Z  |297.5249883|-33.8042680| 0.05|  0.05| Gaia3|21.85|  0.08|   r| ATLAS2| 1.152|MegaCam gri filter; mag calibrated to PS1 r
+C11AU   | CCD|568 |2020-08-15T08:59:47.6Z  |297.5249288|-33.8042614| 0.05|  0.05| Gaia3|21.87|  0.07|   r| ATLAS2| 1.186|MegaCam gri filter; mag calibrated to PS1 r
+# observatory
+! mpcCode 568
+# submitter
+! name C. Kissane
+# observers
+! name CFHT QSO Team
+# measurers
+! name C. Kissane
+# telescope
+! name CFHT
+! aperture 3.6
+! design Reflector
+! detector CCD
+# comment
+! line Archival CFHT MegaCam images from the Canadian Astronomy Data Centre, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 22AH32 (PI David Tholen).
+! line Exposures in the wide gri filter(s) are calibrated to PS1 r and reported as band r.
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C11AU   | CCD|568 |2022-06-27T10:01:05.3Z  |317.9082890|-27.8334313| 0.05|  0.05| Gaia3|21.66|  0.04|   r|PS1_DR2| 1.429|MegaCam gri filter; mag calibrated to PS1 r
+C11AU   | CCD|568 |2022-06-27T10:03:29.7Z  |317.9082013|-27.8334503| 0.05|  0.05| Gaia3|21.55|  0.03|   r|PS1_DR2| 1.538|MegaCam gri filter; mag calibrated to PS1 r

@@ -1,0 +1,117 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# observers
+! name S. Mau
+! name W. Cerny
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 2019A-0305 (PI Drlica-Wagner).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C16AU   | CCD|W84 |2021-08-18T05:11:03.1Z  |332.1607422|-18.9921556| 0.09|  0.09| Gaia3|22.14|  0.13|   i|PS1_DR2| 0.913|
+C16AU   | CCD|W84 |2021-08-18T08:40:32.4Z  |332.1536500|-18.9943879| 0.05|  0.05| Gaia3|22.94|  0.09|   g|PS1_DR2| 1.099|
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# observers
+! name C. Tolley
+! name N. El-Falous
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 2014B-0404 (PI Schlegel).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C16AU   | CCD|W84 |2023-07-31T05:46:03.4Z  |345.0329163|-12.5413278| 0.08|  0.08| Gaia3|22.11|  0.16|   z|PS1_DR2| 0.838|
+C16AU   | CCD|W84 |2023-07-31T06:28:23.5Z  |345.0318757|-12.5417573| 0.07|  0.07| Gaia3|22.27|  0.14|   z|PS1_DR2| 0.882|
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# observers
+! name A. Wasserman
+! name N. Kane
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 2023B-735801 (PI Palmese Wang).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C16AU   | CCD|W84 |2023-10-12T01:13:04.4Z  |342.0401708|-13.5657300| 0.07|  0.07| Gaia3|23.06|  0.13|   g|PS1_DR2| 0.916|
+C16AU   | CCD|W84 |2023-10-12T01:14:44.1Z  |342.0401590|-13.5656975| 0.05|  0.05| Gaia3|22.46|  0.11|   i|PS1_DR2| 1.016|
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# observers
+! name D. Brout
+! name M. Acevedo
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 2023B-809270 (PI Kleyna).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C16AU   | CCD|W84 |2023-12-14T01:03:10.6Z  |341.7756854|-13.1898963| 0.09|  0.09| Gaia3|22.86|  0.17|   r|PS1_DR2| 0.798|
+C16AU   | CCD|W84 |2023-12-14T01:19:47.9Z  |341.7760309|-13.1897277| 0.12|  0.12| Gaia3|22.99|  0.20|   r|PS1_DR2| 0.743|
+C16AU   | CCD|W84 |2023-12-14T01:36:23.5Z  |341.7762848|-13.1894562| 0.08|  0.08| Gaia3|22.79|  0.14|   r|PS1_DR2| 0.878|
+C16AU   | CCD|W84 |2023-12-14T01:53:19.7Z  |341.7765880|-13.1892789| 0.08|  0.08| Gaia3|22.73|  0.15|   r|PS1_DR2| 0.873|
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# observers
+! name J. Carballo-Bello
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no
+! line colour terms.
+! line Programme ID 2019A-0305 (PI Drlica-Wagner).
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C16AU   | CCD|W84 |2024-09-04T04:14:56.7Z  |349.1683800| -9.9972612| 0.10|  0.10| Gaia3|22.31|  0.12|   r|PS1_DR2| 0.946|
+C16AU   | CCD|W84 |2024-09-04T04:16:58.6Z  |349.1683727| -9.9972866| 0.07|  0.07| Gaia3|22.33|  0.10|   r|PS1_DR2| 1.038|

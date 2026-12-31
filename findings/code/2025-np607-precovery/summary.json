@@ -1,0 +1,105 @@
+{
+ "finding": "2025-np607-precovery",
+ "checked": "2026-12-31",
+ "designations": [
+  "2025 NP607"
+ ],
+ "public_only_orbit": {
+  "elements_heliocentric_ecliptic_J2000": {
+   "epoch": 2460885.9271334233,
+   "a": 16.707057284427425,
+   "e": 0.296685154226988,
+   "i": 12.504676856144235,
+   "node": 5.361519655156242,
+   "peri": 4.828353491349066,
+   "M": 341.4737096817152,
+   "q": 11.750321417317952,
+   "Tp": 2462169.516562465
+  },
+  "n_obs": 24,
+  "nights": 13,
+  "arc_years": 7.266,
+  "reduced_chi2": 0.77,
+  "rms_arcsec_by_station": {
+   "W84": 0.148,
+   "568": 0.095,
+   "F51": 0.144,
+   "G96": 0.478
+  },
+  "n_by_station": {
+   "W84": 11,
+   "568": 6,
+   "F51": 3,
+   "G96": 4
+  },
+  "worst_arcsec": 0.61
+ },
+ "blind_prediction_of_rubin_detections": {
+  "n": 35,
+  "rms_arcsec": 0.092,
+  "worst_arcsec": 0.203,
+  "note": "Orbit never saw these; only the statistics are given (Rubin DP2 rows are proprietary)."
+ },
+ "jpl_horizons_offsets_arcsec_from_our_W84_positions": {
+  "2025 NP607": [
+   {
+    "date": "2019-06-01",
+    "sep_arcsec": 244.0,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2019-06-06",
+    "sep_arcsec": 245.3,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2021-09-21",
+    "sep_arcsec": 139.4,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2021-09-25",
+    "sep_arcsec": 138.5,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-07-13",
+    "sep_arcsec": 45.9,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-07-22",
+    "sep_arcsec": 46.2,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-07-28",
+    "sep_arcsec": 47.0,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-23",
+    "sep_arcsec": 48.5,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2024-06-03",
+    "sep_arcsec": 14.6,
+    "sigma3_smaa": NaN
+   }
+  ]
+ },
+ "mpc_known_check": {
+  "date": "2026-12-30",
+  "files": "MPCORB.DAT and itf.txt downloaded 2026-12-30",
+  "published_orbits": 1604187,
+  "unlinked_observations": 8889353,
+  "control": "(2060) Chiron recovered by the same query path"
+ },
+ "absolute_magnitude_r": 10.83,
+ "measured_mags": {
+  "r": 21.55266912938601,
+  "g": 22.146400265021132,
+  "z": 20.672474647875514
+ }
+}

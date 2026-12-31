@@ -1,0 +1,25 @@
+# version=2017
+# observatory
+! mpcCode 568
+# submitter
+! name C. Kissane
+# measurers
+! name C. Kissane
+# telescope
+! name CFHT
+! aperture 3.6
+! design Reflector
+! detector CCD
+# comment
+! line Archival CFHT MegaCam images from the Canadian Astronomy Data Centre, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no colour terms.
+! line Programme IDs: 20BH23, 22AH32
+! line Exposures in the wide gri filter(s) are calibrated to PS1 r and reported as band r.
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C885562 | CCD|568 |2020-08-15T08:55:41.8Z  |297.5250472|-33.8043253| 0.08|  0.08| Gaia3|     |      |    |       | 0.941|
+C885562 | CCD|568 |2020-08-15T08:57:03.6Z  |297.5250094|-33.8043068| 0.06|  0.06| Gaia3|     |      |    |       | 1.066|
+C885562 | CCD|568 |2020-08-15T08:58:25.4Z  |297.5249883|-33.8042680| 0.05|  0.05| Gaia3|     |      |    |       | 1.152|
+C885562 | CCD|568 |2020-08-15T08:59:47.6Z  |297.5249288|-33.8042614| 0.05|  0.05| Gaia3|     |      |    |       | 1.186|
+C885562 | CCD|568 |2022-06-27T10:01:05.3Z  |317.9082890|-27.8334313| 0.05|  0.05| Gaia3|21.66|  0.04|   r|PS1_DR2| 1.429|MegaCam gri filter; mag calibrated to PS1 r
+C885562 | CCD|568 |2022-06-27T10:03:29.7Z  |317.9082013|-27.8334503| 0.05|  0.05| Gaia3|21.55|  0.03|   r|PS1_DR2| 1.538|MegaCam gri filter; mag calibrated to PS1 r

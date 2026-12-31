@@ -1,0 +1,29 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no colour terms.
+! line Programme IDs: 2014B-0404, 2019A-0305
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C885562 | CCD|W84 |2019-06-01T09:07:46.6Z  |293.2983445|-34.8209286| 0.10|  0.10| Gaia3|     |      |    |       | 0.869|
+C885562 | CCD|W84 |2019-06-06T08:53:47.5Z  |293.0864616|-34.8923998| 0.07|  0.07| Gaia3|     |      |    |       | 0.928|
+C885562 | CCD|W84 |2021-09-21T03:35:00.6Z  |304.6977922|-31.4657111| 0.08|  0.08| Gaia3|     |      |    |       | 0.977|
+C885562 | CCD|W84 |2021-09-25T03:17:44.4Z  |304.6140505|-31.4214917| 0.05|  0.05| Gaia3|     |      |    |       | 1.267|
+C885562 | CCD|W84 |2023-07-13T08:41:26.7Z  |325.9964266|-24.1901393| 0.05|  0.05| Gaia3|21.51|  0.04|   r|PS1_DR2| 1.424|
+C885562 | CCD|W84 |2023-07-22T06:47:18.1Z  |325.5574160|-24.3527599| 0.16|  0.16| Gaia3|22.15|  0.18|   g|PS1_DR2| 0.784|
+C885562 | CCD|W84 |2023-07-28T07:38:20.7Z  |325.2295558|-24.4613161| 0.05|  0.05| Gaia3|21.23|  0.02|   r|PS1_DR2| 1.676|
+C885562 | CCD|W84 |2023-07-28T08:56:38.6Z  |325.2264504|-24.4622710| 0.05|  0.05| Gaia3|21.40|  0.04|   r|PS1_DR2| 1.535|
+C885562 | CCD|W84 |2023-08-23T03:11:22.9Z  |323.6929607|-24.8546333| 0.05|  0.05| Gaia3|20.67|  0.04|   z|PS1_DR2| 1.480|
+C885562 | CCD|W84 |2024-06-03T07:54:00.2Z  |335.2825254|-19.1237714| 0.05|  0.05| Gaia3|21.73|  0.03|   r|PS1_DR2| 1.550|
+C885562 | CCD|W84 |2024-06-03T08:06:25.9Z  |335.2826020|-19.1237920| 0.05|  0.05| Gaia3|21.76|  0.03|   r|PS1_DR2| 1.564|

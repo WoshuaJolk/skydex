@@ -1,0 +1,142 @@
+{
+ "finding": "2006-bg305-2025-ol834-link",
+ "checked": "2026-12-31",
+ "designations": [
+  "2006 BG305",
+  "2025 OL834"
+ ],
+ "public_only_orbit": {
+  "elements_heliocentric_ecliptic_J2000": {
+   "epoch": 2460890.2675371114,
+   "a": 11.811501540131033,
+   "e": 0.10020099230259563,
+   "i": 31.651158249801217,
+   "node": 170.13331409159315,
+   "peri": 15.01577614497368,
+   "M": 160.614200326997,
+   "q": 10.627977365226267,
+   "Tp": 2454275.2754352936
+  },
+  "n_obs": 43,
+  "nights": 18,
+  "arc_years": 18.74,
+  "reduced_chi2": 0.97,
+  "rms_arcsec_by_station": {
+   "W84": 0.181,
+   "691": 0.534,
+   "G96": 0.628
+  },
+  "n_by_station": {
+   "W84": 21,
+   "691": 6,
+   "G96": 16
+  },
+  "worst_arcsec": 1.75
+ },
+ "blind_prediction_of_rubin_detections": {
+  "n": 29,
+  "rms_arcsec": 0.16,
+  "worst_arcsec": 0.323,
+  "note": "Orbit never saw these; only the statistics are given (Rubin DP2 rows are proprietary)."
+ },
+ "jpl_horizons_offsets_arcsec_from_our_W84_positions": {
+  "2006 BG305": [
+   {
+    "date": "2017-07-02",
+    "sep_arcsec": 19.4,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2021-10-23",
+    "sep_arcsec": 31.4,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-04",
+    "sep_arcsec": 40.3,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-13",
+    "sep_arcsec": 40.2,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-22",
+    "sep_arcsec": 40.6,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-25",
+    "sep_arcsec": 40.1,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2024-10-18",
+    "sep_arcsec": 42.2,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2024-10-27",
+    "sep_arcsec": 42.2,
+    "sigma3_smaa": NaN
+   }
+  ],
+  "2025 OL834": [
+   {
+    "date": "2017-07-02",
+    "sep_arcsec": 10906.3,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2021-10-23",
+    "sep_arcsec": 2894.3,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-04",
+    "sep_arcsec": 826.2,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-13",
+    "sep_arcsec": 841.3,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-22",
+    "sep_arcsec": 855.0,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2023-08-25",
+    "sep_arcsec": 859.8,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2024-10-18",
+    "sep_arcsec": 286.0,
+    "sigma3_smaa": NaN
+   },
+   {
+    "date": "2024-10-27",
+    "sep_arcsec": 281.4,
+    "sigma3_smaa": NaN
+   }
+  ]
+ },
+ "mpc_known_check": {
+  "date": "2026-12-30",
+  "files": "MPCORB.DAT and itf.txt downloaded 2026-12-30",
+  "published_orbits": 1604187,
+  "unlinked_observations": 8889353,
+  "control": "(2060) Chiron recovered by the same query path"
+ },
+ "absolute_magnitude_r": 11.26,
+ "measured_mags": {
+  "r": 22.240646747292853,
+  "z": 21.929554427899056,
+  "g": 22.74345298935716,
+  "i": 22.121439904246323
+ }
+}

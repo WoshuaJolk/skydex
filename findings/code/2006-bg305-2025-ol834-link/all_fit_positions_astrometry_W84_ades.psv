@@ -1,0 +1,40 @@
+# version=2017
+# observatory
+! mpcCode W84
+# submitter
+! name C. Kissane
+# measurers
+! name C. Kissane
+# telescope
+! name Blanco
+! aperture 4.0
+! design Reflector
+! detector CCD
+# comment
+! line Archival DECam images from the NOIRLab Astro Data Archive, remeasured by the submitter.
+! line Positions: Gaussian fit, referenced to Gaia DR3 stars propagated to the epoch of each image.
+! line Magnitudes: fitted flux calibrated to Pan-STARRS1 DR2 mean PSF magnitudes in the same image; no colour terms.
+! line Programme IDs: 2017A-0389, 2021A-0275, 2023B-735801, 2024B-763968
+! line Exposures in the wide VR filter(s) are calibrated to PS1 r and reported as band r.
+trkSub  |mode|stn |obsTime                 |ra         |dec        |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|remarks
+C652157 | CCD|W84 |2017-07-02T03:21:46.0Z  |287.1933842| +8.5315582| 0.07|  0.07| Gaia3|22.20|  0.10|   r|PS1_DR2| 1.032|DECam VR filter; mag calibrated to PS1 r
+C652157 | CCD|W84 |2017-07-02T03:24:44.5Z  |287.1932616| +8.5315381| 0.05|  0.05| Gaia3|22.08|  0.05|   r|PS1_DR2| 1.377|DECam VR filter; mag calibrated to PS1 r
+C652157 | CCD|W84 |2021-10-17T00:51:01.5Z  |317.6893051| +0.0367701| 0.11|  0.11| Gaia3|21.98|  0.23|   z|PS1_DR2| 0.678|
+C652157 | CCD|W84 |2021-10-23T00:56:57.1Z  |317.6783408| -0.1560064| 0.09|  0.09| Gaia3|22.76|  0.15|   g|PS1_DR2| 0.872|
+C652157 | CCD|W84 |2021-10-23T00:58:15.6Z  |317.6783304| -0.1559932| 0.07|  0.07| Gaia3|22.45|  0.11|   r|PS1_DR2| 0.979|
+C652157 | CCD|W84 |2023-08-04T05:37:20.1Z  |337.0078762| -0.1056605| 0.13|  0.13| Gaia3|22.03|  0.22|   r|PS1_DR2| 0.687|
+C652157 | CCD|W84 |2023-08-04T05:38:54.6Z  |337.0077616| -0.1057816| 0.15|  0.15| Gaia3|21.93|  0.28|   z|PS1_DR2| 0.585|
+C652157 | CCD|W84 |2023-08-13T07:43:33.7Z  |336.5514458| -0.3526826| 0.07|  0.07| Gaia3|22.73|  0.11|   g|PS1_DR2| 0.988|
+C652157 | CCD|W84 |2023-08-13T07:45:02.2Z  |336.5514021| -0.3527160| 0.05|  0.05| Gaia3|22.39|  0.06|   r|PS1_DR2| 1.272|
+C652157 | CCD|W84 |2023-08-22T05:00:14.4Z  |336.0755322| -0.6239243| 0.17|  0.17| Gaia3|22.77|  0.21|   g|PS1_DR2| 0.720|
+C652157 | CCD|W84 |2023-08-22T05:02:04.5Z  |336.0753335| -0.6239807| 0.09|  0.09| Gaia3|21.92|  0.13|   z|PS1_DR2| 0.939|
+C652157 | CCD|W84 |2023-08-25T04:40:00.7Z  |335.9119731| -0.7205320| 0.17|  0.17| Gaia3|22.42|  0.23|   g|PS1_DR2| 0.669|
+C652157 | CCD|W84 |2023-08-25T04:41:29.3Z  |335.9119223| -0.7205455| 0.08|  0.08| Gaia3|22.24|  0.11|   r|PS1_DR2| 0.983|
+C652157 | CCD|W84 |2023-08-28T04:32:29.4Z  |335.7475539| -0.8196252| 0.13|  0.13| Gaia3|22.26|  0.18|   r|PS1_DR2| 0.774|
+C652157 | CCD|W84 |2023-10-21T00:30:57.5Z  |333.4381338| -2.6462704| 0.17|  0.17| Gaia3|22.88|  0.23|   g|PS1_DR2| 0.674|
+C652157 | CCD|W84 |2024-10-18T01:56:38.5Z  |341.2907493| -3.8384581| 0.19|  0.19| Gaia3|22.24|  0.33|   r|PS1_DR2| 0.513|
+C652157 | CCD|W84 |2024-10-18T01:57:30.2Z  |341.2907418| -3.8384570| 0.14|  0.14| Gaia3|22.14|  0.27|   i|PS1_DR2| 0.610|
+C652157 | CCD|W84 |2024-10-21T02:36:21.2Z  |341.2010671| -3.9238417| 0.18|  0.18| Gaia3|22.17|  0.23|   r|PS1_DR2| 0.681|
+C652157 | CCD|W84 |2024-10-27T02:30:24.6Z  |341.0514781| -4.0825521| 0.13|  0.13| Gaia3|22.72|  0.22|   g|PS1_DR2| 0.695|
+C652157 | CCD|W84 |2024-10-27T02:31:18.0Z  |341.0513775| -4.0825638| 0.09|  0.09| Gaia3|22.46|  0.15|   r|PS1_DR2| 0.858|
+C652157 | CCD|W84 |2024-10-27T02:32:10.2Z  |341.0514075| -4.0825888| 0.08|  0.08| Gaia3|22.11|  0.15|   i|PS1_DR2| 0.850|
