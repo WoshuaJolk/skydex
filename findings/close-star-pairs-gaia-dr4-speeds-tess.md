@@ -1,0 +1,336 @@
+---
+id: close-star-pairs-gaia-dr4-speeds-tess
+name: "15 close star pairs from Gaia speeds"
+batch_count: 15
+short_description: "Each star swings to and fro in 0.64 to 9.2 days, pulled by a partner we do not see; TESS sees the star stretched"
+subtitle: "lead star: Gaia DR3 5824946904442769664, G = 12.36"
+claim: "15 stars are very likely close pairs. Gaia's own dated speeds show each star swinging to and fro with one period between 0.64 and 9.2 days, and TESS brightness, measured separately, has the same period and is darkest when the two stars line up. Two of them also show eclipses. The partner is not seen; it may be a faint ordinary star."
+claim_type: new candidate
+kind: binary-star
+uat:
+  - Close binary stars
+  - Spectroscopic binary stars
+  - Ellipsoidal variable stars
+moving: false
+discoverer: "Danielius Stasiulis (@xndanius)"
+discovered_date: "2026-12-31"
+viewer: data-plot
+coords:
+  ra_deg: 229.691738
+  dec_deg: -65.446233
+  epoch_mjd: 57936.5
+identifiers:
+  - "Gaia DR3 5824946904442769664"
+  - "Gaia DR3 6171357800893623168"
+  - "Gaia DR3 5714104793610052992"
+  - "Gaia DR3 3478609874069522176"
+  - "Gaia DR3 5597895584301822592"
+  - "Gaia DR3 1865081134457291520"
+  - "Gaia DR3 3177320018494843136"
+  - "Gaia DR3 5600910655656483200"
+  - "Gaia DR3 5847441159984444672"
+  - "Gaia DR3 461443903241329280"
+  - "Gaia DR3 529719074198782464"
+  - "Gaia DR3 5341205386387230464"
+  - "Gaia DR3 5630938489997362688"
+  - "Gaia DR3 6397807649472535552"
+  - "Gaia DR3 5830892822804847104"
+summary_rows:
+  - label: pairs
+    value: "15"
+    dim: "from a search of Gaia DR4 speeds; each checked by itself"
+  - label: periods
+    value: "0.64 to 9.2 days"
+    dim: "speeds and light fitted together"
+  - label: speed swing (K)
+    value: "26 to 73 km/s"
+    dim: "659 Gaia speeds in all"
+  - label: TESS months measured
+    value: "97"
+    dim: "2018 to 2026, our own measurement"
+  - label: eclipses
+    value: "2 of 15"
+    dim: "no. 1 (0.54 percent, once a cycle) and no. 6 (1.3 and 1.6 percent)"
+viewer_data:
+  export_pill: "Gaia DR3 5824946904442769664"
+  plot:
+    mode: timeseries
+    x_label: "Orbits since the visible star was farthest away"
+    y_label: "Brightness change (percent)"
+    series:
+      - label: "No. 1, TESS, 8 months on one clock of 2.00640 days"
+        color: "#2563eb"
+        style: points
+        points:
+          - [0.005, -1.366]
+          - [0.015, -1.24]
+          - [0.025, -0.957]
+          - [0.035, -0.735]
+          - [0.045, -0.658]
+          - [0.055, -0.597]
+          - [0.065, -0.539]
+          - [0.075, -0.459]
+          - [0.085, -0.38]
+          - [0.095, -0.33]
+          - [0.105, -0.249]
+          - [0.115, -0.107]
+          - [0.125, -0.029]
+          - [0.135, 0.087]
+          - [0.145, 0.151]
+          - [0.155, 0.295]
+          - [0.165, 0.338]
+          - [0.175, 0.425]
+          - [0.185, 0.514]
+          - [0.195, 0.54]
+          - [0.205, 0.601]
+          - [0.215, 0.695]
+          - [0.225, 0.718]
+          - [0.235, 0.782]
+          - [0.245, 0.745]
+          - [0.255, 0.741]
+          - [0.265, 0.761]
+          - [0.275, 0.76]
+          - [0.285, 0.706]
+          - [0.295, 0.613]
+          - [0.305, 0.603]
+          - [0.315, 0.526]
+          - [0.325, 0.457]
+          - [0.335, 0.418]
+          - [0.345, 0.324]
+          - [0.355, 0.233]
+          - [0.365, 0.207]
+          - [0.375, 0.067]
+          - [0.385, 0.015]
+          - [0.395, -0.053]
+          - [0.405, -0.11]
+          - [0.415, -0.174]
+          - [0.425, -0.226]
+          - [0.435, -0.282]
+          - [0.445, -0.303]
+          - [0.455, -0.378]
+          - [0.465, -0.407]
+          - [0.475, -0.512]
+          - [0.485, -0.531]
+          - [0.495, -0.566]
+          - [0.505, -0.56]
+          - [0.515, -0.516]
+          - [0.525, -0.48]
+          - [0.535, -0.426]
+          - [0.545, -0.403]
+          - [0.555, -0.386]
+          - [0.565, -0.31]
+          - [0.575, -0.287]
+          - [0.585, -0.255]
+          - [0.595, -0.17]
+          - [0.605, -0.093]
+          - [0.615, -0.072]
+          - [0.625, 0.026]
+          - [0.635, 0.094]
+          - [0.645, 0.161]
+          - [0.655, 0.229]
+          - [0.665, 0.306]
+          - [0.675, 0.398]
+          - [0.685, 0.419]
+          - [0.695, 0.545]
+          - [0.705, 0.571]
+          - [0.715, 0.637]
+          - [0.725, 0.655]
+          - [0.735, 0.679]
+          - [0.745, 0.674]
+          - [0.755, 0.698]
+          - [0.765, 0.667]
+          - [0.775, 0.621]
+          - [0.785, 0.619]
+          - [0.795, 0.569]
+          - [0.805, 0.507]
+          - [0.815, 0.404]
+          - [0.825, 0.323]
+          - [0.835, 0.272]
+          - [0.845, 0.193]
+          - [0.855, 0.069]
+          - [0.865, 0.005]
+          - [0.875, -0.105]
+          - [0.885, -0.198]
+          - [0.895, -0.251]
+          - [0.905, -0.373]
+          - [0.915, -0.471]
+          - [0.925, -0.486]
+          - [0.935, -0.55]
+          - [0.945, -0.62]
+          - [0.955, -0.665]
+          - [0.965, -0.779]
+          - [0.975, -1.025]
+          - [0.985, -1.253]
+          - [0.995, -1.363]
+          - [1.005, -1.366]
+          - [1.015, -1.24]
+          - [1.025, -0.957]
+          - [1.035, -0.735]
+          - [1.045, -0.658]
+          - [1.055, -0.597]
+          - [1.065, -0.539]
+          - [1.075, -0.459]
+          - [1.085, -0.38]
+          - [1.095, -0.33]
+          - [1.105, -0.249]
+          - [1.115, -0.107]
+          - [1.125, -0.029]
+          - [1.135, 0.087]
+          - [1.145, 0.151]
+          - [1.155, 0.295]
+          - [1.165, 0.338]
+          - [1.175, 0.425]
+          - [1.185, 0.514]
+          - [1.195, 0.54]
+          - [1.205, 0.601]
+          - [1.215, 0.695]
+          - [1.225, 0.718]
+          - [1.235, 0.782]
+          - [1.245, 0.745]
+          - [1.255, 0.741]
+          - [1.265, 0.761]
+          - [1.275, 0.76]
+          - [1.285, 0.706]
+          - [1.295, 0.613]
+          - [1.305, 0.603]
+          - [1.315, 0.526]
+          - [1.325, 0.457]
+          - [1.335, 0.418]
+          - [1.345, 0.324]
+          - [1.355, 0.233]
+          - [1.365, 0.207]
+          - [1.375, 0.067]
+          - [1.385, 0.015]
+          - [1.395, -0.053]
+          - [1.405, -0.11]
+          - [1.415, -0.174]
+          - [1.425, -0.226]
+          - [1.435, -0.282]
+          - [1.445, -0.303]
+          - [1.455, -0.378]
+          - [1.465, -0.407]
+          - [1.475, -0.512]
+          - [1.485, -0.531]
+          - [1.495, -0.566]
+          - [1.505, -0.56]
+          - [1.515, -0.516]
+          - [1.525, -0.48]
+          - [1.535, -0.426]
+          - [1.545, -0.403]
+          - [1.555, -0.386]
+          - [1.565, -0.31]
+          - [1.575, -0.287]
+          - [1.585, -0.255]
+          - [1.595, -0.17]
+          - [1.605, -0.093]
+          - [1.615, -0.072]
+          - [1.625, 0.026]
+          - [1.635, 0.094]
+          - [1.645, 0.161]
+          - [1.655, 0.229]
+          - [1.665, 0.306]
+          - [1.675, 0.398]
+          - [1.685, 0.419]
+          - [1.695, 0.545]
+          - [1.705, 0.571]
+          - [1.715, 0.637]
+          - [1.725, 0.655]
+          - [1.735, 0.679]
+          - [1.745, 0.674]
+          - [1.755, 0.698]
+          - [1.765, 0.667]
+          - [1.775, 0.621]
+          - [1.785, 0.619]
+          - [1.795, 0.569]
+          - [1.805, 0.507]
+          - [1.815, 0.404]
+          - [1.825, 0.323]
+          - [1.835, 0.272]
+          - [1.845, 0.193]
+          - [1.855, 0.069]
+          - [1.865, 0.005]
+          - [1.875, -0.105]
+          - [1.885, -0.198]
+          - [1.895, -0.251]
+          - [1.905, -0.373]
+          - [1.915, -0.471]
+          - [1.925, -0.486]
+          - [1.935, -0.55]
+          - [1.945, -0.62]
+          - [1.955, -0.665]
+          - [1.965, -0.779]
+          - [1.975, -1.025]
+          - [1.985, -1.253]
+          - [1.995, -1.363]
+reproduce:
+  files:
+    - path: findings/code/close-star-pairs-gaia-dr4-speeds-tess/catalog.csv
+      label: "All 15 pairs: places, periods, swings, light waves"
+    - path: findings/code/close-star-pairs-gaia-dr4-speeds-tess/speeds.csv
+      label: "The 659 Gaia speeds behind them, with phases"
+credits:
+  measured_by: "Danielius Stasiulis with Claude (Anthropic)"
+  found_by: "Danielius Stasiulis with Claude (Anthropic); the speeds are from Gaia DR4, the images from NASA TESS"
+data:
+  survey: "Gaia; TESS"
+  release: "Gaia DR4 epoch speeds and brightness; TESS full-frame images"
+  usage_rules: "Public data"
+known_check:
+  date: "2026-12-31"
+  sources:
+    - "All VizieR tables by position for each star (South African mirror, 5 arcseconds)"
+    - "SIMBAD by position (South African mirror) and today's VSX by position"
+    - "Gaia DR4 and DR3 orbit, eclipse and period tables, OpenOrbit (El-Badry et al. 2026), SB9, whole ASAS-SN variable list, IJspeert et al. 2024, Prsa et al. 2022, Czavalinga et al. 2023, Kostov et al. 2025, Green et al. 2023, GALAH and APOGEE double-star lists"
+    - "Skydex by number and place"
+  result: "We found no earlier report of these 15 as pairs with these periods. Earlier hints that others published are named below. Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
+---
+
+## Plain-language summary
+Gaia measured the speed of each of these stars again and again for years. Each star comes towards us and goes away from us in a steady rhythm, as a star does when a close partner pulls it around. The partner is not seen. NASA's TESS shows the brightness changing in step: the pull stretches the star, so it looks a little fainter twice per orbit, when the two stars line up. In two of the pairs one star also passes in front of the other.
+
+## The pairs
+| No. | Gaia DR3 | G | Period, days | Speed swing K, km/s | Light wave, half size, percent | TESS months with the wave |
+|---|---|---|---|---|---|---|
+| 1 | 5824946904442769664 | 12.36 | 2.00640 | 46.7 ± 4.7 | 0.72 | 8 of 8 |
+| 2 | 6171357800893623168 | 12.70 | 9.21070 | 53.8 ± 6.3 | 2.78 | 4 of 4 |
+| 3 | 5714104793610052992 | 11.28 | 3.16585 | 68.2 ± 5.8 | 0.14 | 6 of 6 |
+| 4 | 3478609874069522176 | 11.81 | 0.64269 | 55.1 ± 8.7 | 1.14 | 5 of 5 |
+| 5 | 5597895584301822592 | 12.08 | 6.97602 | 62.3 ± 8.6 | 0.16 | 6 of 7 |
+| 6 | 1865081134457291520 | 11.91 | 3.23519 | 49.8 ± 7.0 | 0.77 | 3 of 3 |
+| 7 | 3177320018494843136 | 11.61 | 5.58888 | 57.6 ± 4.9 | 0.07 | 5 of 6 |
+| 8 | 5600910655656483200 | 13.23 | 3.99555 | 67.4 ± 11.0 | 0.64 | 8 of 8 |
+| 9 | 5847441159984444672 | 11.19 | 1.54238 | 43.8 ± 3.3 | 0.10 | 9 of 9 |
+| 10 | 461443903241329280 | 11.61 | 0.73133 | 34.1 ± 2.5 | 0.27 | 5 of 5 |
+| 11 | 529719074198782464 | 13.06 | 1.00584 | 63.1 ± 8.5 | 0.47 | 5 of 5 |
+| 12 | 5341205386387230464 | 12.99 | 2.09745 | 72.7 ± 13.5 | 0.37 | 9 of 9 |
+| 13 | 5630938489997362688 | 11.01 | 1.89128 | 39.1 ± 3.2 | 1.00 | 6 of 6 |
+| 14 | 6397807649472535552 | 12.28 | 3.45527 | 38.9 ± 7.7 | 1.36 | 11 of 11 |
+| 15 | 5830892822804847104 | 12.35 | 1.50344 | 26.0 ± 5.7 | 0.14 | 5 of 5 |
+
+## Evidence
+- **Speeds.** For every star the listed period was the best one between 0.25 and 300 days. In 1,000 shuffles of the speeds of each star none did as well. The first and the second half of the years give the same period and swing.
+- **Light, measured apart.** The TESS light alone gives the same period as the speeds alone, and it is darkest at the line-up moments that the speeds foretell. A pulsating star would show one wave per cycle, brightest near its fastest approach.
+- **The right star.** TESS pixels are large, so we looked for neighbors. For each star either Gaia, which sees sharper, shows the same wave in the star itself, or no neighbor within 25 arcseconds changes or shines enough to do it.
+- **How sure.** We tested 30 pairs this way. Left out here: five that failed a test, three that others had already reported, one star that others see as pulsating, and six whose search for earlier reports is not finished. One or two of the 15 could still have another cause.
+
+## What is not ours, and what others saw before
+- The speeds were measured by Gaia and the images by NASA TESS. We add the periods, the match of speeds and light, and the checks.
+- No. 2: the NGTS survey (Briegal et al. 2022) lists a light rhythm of 4.588 days, half of our orbit, as the turning of a star. ATLAS (Heinze et al. 2018) also lists it as an irregular variable.
+- No. 4: ATLAS lists it as an irregular variable. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are.
+- X-ray sources seen by eROSITA have been matched by others with nos. 9, 13 and 14.
+- Nos. 5 and 13: in the list of large-amplitude variables from Gaia DR2 (Mowlavi et al. 2021), without a period.
+- Nos. 5 and 6: listed by ATLAS as candidate variables of class "dubious".
+- Green et al. 2023 searched nos. 4, 6, 8, 9, 10, 11, 13 and 14 for the same kind of light wave and their best period agrees with ours within 1 percent, but they did not choose them as candidates.
+- No. 1 has a neighbor 2.0 arcseconds away with the same distance and motion, already in a list of wide pairs (Hwang et al. 2022). So the system very likely has three stars.
+- No. 7: Gaia published in 2022 a much wider orbit of 665.5 days for this star. Our speeds show both: with that orbit added they fit clearly better (none of 4,000 shuffles does as well). So it is very likely a close pair with a third star far out. The wide orbit is Gaia's, the 5.59-day pair is ours.
+- Kostov et al. 2025 list nos. 1 and 6 among their targets not yet examined.
+- No. 12: the automatic classes of Gaia DR3 (2022) call it a pulsating star, without a period. Its light is darkest at both line-ups of the orbit, which a pulsation would not follow.
+- For nos. 5, 7 and 15 the best light period of Green et al. 2023 is about half of ours; they did not choose them as candidates either.
+
+## Limitations
+- We give no masses and no sizes. The unseen partner may be a faint ordinary star in every pair.
+- The speeds scatter around each orbit more than Gaia's listed errors say. The errors of K given here include that scatter.
+- The light wave can include spots or heating next to the stretching.
+
+## Our own scores
+Depth of checking 6 of 10. Strength of evidence 9 of 10 for nos. 1, 2, 3, 4, 5, 6, 8, 10, 12 and 13, and 8 of 10 for the others. These are our own AI estimates.
