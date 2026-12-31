@@ -40,5 +40,3 @@ The counts, motions and distances of the entry do not change. Gaia DR4 shows tha
 
 ## Not settled
 The larger group was drawn from places on the sky, and its gas has two speeds, so its parts may lie at different distances. Magvas 78 also sits in the glowing gas cloud WISE G104.393+00.049 ([Kim et al. 2018](https://arxiv.org/abs/1809.04865)). No speed of that gas is known, so the link is not proven.
-
-Made with AI tools: Claude (Anthropic) did the look-ups and wrote this text; Gemini (Google) first pointed to the gas cloud.

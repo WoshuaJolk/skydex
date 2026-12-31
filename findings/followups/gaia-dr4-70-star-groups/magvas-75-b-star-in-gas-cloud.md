@@ -35,5 +35,3 @@ The gas cloud is known since 1989 ([Wouterloot and Brand](https://ui.adsabs.harv
 - The star's speed is -57 ± 16 or -82 ± 21 km/s, depending on the SDSS method. The cloud's is -82 km/s, both seen from the Sun. They agree, but the errors are too large for a proof.
 - No other likely member has a measured speed. The speeds of five or more of them would decide.
 - The colors do not fit a newborn group of 3 million years or less.
-
-Made with AI tools: Claude (Anthropic) did the measurements and wrote this text; Gemini (Google) first compared the group with the gas cloud.

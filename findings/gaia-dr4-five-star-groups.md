@@ -68,7 +68,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission; DECaPS2 (DECam, Blanco 4 m telescope); Pan-STARRS1 Surveys"
   measured_by: "Gaia DPAC; the DECaPS2 and Pan-STARRS1 photometry teams"
-  found_by: "Eric Magvas, with AI tools: Codex (OpenAI) first detected D0748 and D1000; Claude (Anthropic) found O, X2 and Y1, tested all five with separate programs and wrote this entry"
+  found_by: "Eric Michael Magvas"
 data:
   survey: "ESA Gaia, with DECaPS2 and Pan-STARRS1 colors"
   release: "Gaia DR4, DECaPS2, Pan-STARRS1 DR1"

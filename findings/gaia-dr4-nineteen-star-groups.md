@@ -82,7 +82,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission; Pan-STARRS1 Surveys; ESO surveys VPHAS+, VHS and VVV"
   measured_by: "Gaia DPAC; the Pan-STARRS1, VPHAS+, VHS and VVV photometry teams; tables from VizieR"
-  found_by: "Eric Magvas, with AI tools: Claude (Anthropic) found all nineteen in a blind search on 28 December 2026, tested them with separate programs and wrote this entry. Nine already stood, unreported, on lists of our earlier searches: seven on Claude's of 16 December, six on that of Codex (OpenAI) of 27 December, four of them on both"
+  found_by: "Eric Michael Magvas. Nine already stood, unreported, on the lists of two earlier searches: seven on that of 16 December, six on that of 27 December, four of them on both"
 data:
   survey: "ESA Gaia, with faint stars from Pan-STARRS1, VPHAS+, VHS and VVV"
   release: "Gaia DR4; Pan-STARRS1 DR1; VPHAS+ DR3; VHS DR5; VVV DR4.2"

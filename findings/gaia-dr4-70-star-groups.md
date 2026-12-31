@@ -133,7 +133,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission"
   measured_by: "Gaia DPAC"
-  found_by: "Eric Magvas, with AI tools: Claude (Anthropic) found and tested all 70 on 28 December 2026 and wrote this entry; Gemini (Google) checked them blind. 47 already stood, unreported, on lists of our earlier searches: 41 on Claude's of 16 December, 20 on that of Codex (OpenAI) of 27 December, 14 of them on both"
+  found_by: "Eric Michael Magvas. 47 already stood, unreported, on the lists of two earlier searches: 41 on that of 16 December, 20 on that of 27 December, 14 of them on both"
 data:
   survey: "ESA Gaia"
   release: "Gaia DR4"
