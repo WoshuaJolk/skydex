@@ -4,3 +4,5 @@ CWISE J120710.48-354521.2,"Gaia DR4 parallax -0.55 +/- 0.48 mas: distant backgro
 CWISE J124251.44-352530.8,Gaia DR4 parallax -1.76 +/- 1.16 mas: inconsistent with a nearby dwarf at W2 13.3
 CWISE J204759.74+034208.9,"T-like W1-W2 but Gaia DR4 parallax -1.35 +/- 2.40 mas, >10 sigma below what a T dwarf at W2 15.5 needs; possible mismatch, needs its own check"
 CWISE J004147.77+412319.1,"0.2 deg from the M31 centre, 10"" from an XMM M31 X-ray source; probably a blend in the M31 disc"
+CWISE J122344.86-343742.4,Removed 2026-12-31: lies on the disc of a spiral galaxy (Legacy Surveys DR10 image; extended in SPHEREx images)
+CWISE J024936.98-363005.9,Removed 2026-12-31: a small galaxy (extended Sersic source in Legacy Surveys DR10; SPHEREx spectrum matches no dwarf)

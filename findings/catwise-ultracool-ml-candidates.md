@@ -1,14 +1,14 @@
 ---
 id: catwise-ultracool-ml-candidates
 name: CWISE J143102.58+742901.5
-batch_count: 36
-short_description: 36 nearby ultracool dwarf candidates near the M/L boundary, picked out by motion in WISE
-subtitle: CatWISE2020 motion + colour search · 36 unlisted candidates · lead at ~48 pc (Gaia DR4) · 5 more since typed L1.5–L6
+batch_count: 34
+short_description: 34 nearby ultracool dwarf candidates near the M/L boundary, picked out by motion in WISE
+subtitle: CatWISE2020 motion + colour search · 34 unlisted candidates · lead ~L2.5 at ~48 pc (Gaia DR4) · 5 more since typed L1.5–L6
   by Backyard Worlds
-claim: 'Candidate list: 36 CatWISE2020 moving sources with late-M/early-L colours, found by a preregistered motion and colour
+claim: 'Candidate list: 34 CatWISE2020 moving sources with late-M/early-L colours, found by a preregistered motion and colour
   search and not found in SIMBAD, UltracoolSheet v2.1.0, Backyard Worlds (Schneider et al. 2026; Honaker et al. 2026), MOCAdb
   or 183 VizieR ultracool-dwarf catalogues; the lead, CWISE J143102.58+742901.5, has a Gaia DR4 parallax of 20.7 ± 1.3 mas
-  (~48 pc). None is a confirmed brown dwarf.'
+  (~48 pc). SPHEREx spectra match 33 of them to dwarfs of type M7 to L5 (about 1 subtype error). None is a confirmed brown dwarf.'
 claim_type: new discovery
 status: candidate
 kind: ultracool-dwarf-candidates
@@ -39,25 +39,28 @@ identifiers:
 - Gaia DR3 1700007536759680640
 summary_rows:
 - label: candidates
-  value: 36 not found in any list checked
+  value: 34 not found in any list checked
   dim: 3 with Gaia DR4 parallax S/N ≥ 5 (48–129 pc)
 - label: lead
   value: CWISE J143102.58+742901.5
   dim: plx 20.7 ± 1.3 mas (Gaia DR4) · ~48 pc
 - label: lead photometry
   value: W2 = 13.77 · W1−W2 = 0.27 · J−W2 = 2.23
-  dim: M_W2 = 10.35 (≈ L0–L2 if single)
+  dim: M_W2 = 10.35 · SPHEREx type L2.5 ± 1
 - label: colours
-  value: W1−W2 0.16–0.36 (one at 1.54) · J−W2 1.6–4.0
+  value: W1−W2 0.16–0.36 (one at 1.54) · J−W2 1.6–2.7
   dim: late-M to early-L, not T/Y
 - label: method check
   value: 70 of 84 known L/T recovered on held-out fields
   dim: v5 frozen cuts, 12 fields never used for tuning
+- label: SPHEREx types
+  value: 21 L0.5–L5 · 12 M7–M9.5 · 1 too faint
+  dim: 93% of 67 known dwarfs typed within 2 subtypes the same way
 - label: spectroscopic check
   value: 5 of the first 41 posted are L1.5–L6γ dwarfs
   dim: Honaker et al. 2026 (Backyard Worlds); flagged by J. Gagné
 viewer_data:
-  export_pill: 36 ultracool dwarf candidates · CatWISE2020 motion search · lead ~48 pc
+  export_pill: 34 ultracool dwarf candidates · CatWISE2020 motion search · lead ~48 pc
   plot:
     mode: scatter
     x_label: W1 − W2 (CatWISE2020, Vega mag)
@@ -184,7 +187,7 @@ viewer_data:
         - 2.505
       - - 0.258
         - 2.342
-    - label: Unlisted candidates (30 with 2MASS J)
+    - label: Unlisted candidates (28 with 2MASS J)
       color: '#1d4ed8'
       style: points
       points:
@@ -200,8 +203,6 @@ viewer_data:
         - 1.672
       - - 0.163
         - 2.562
-      - - 0.209
-        - 2.439
       - - 0.287
         - 2.416
       - - 0.238
@@ -232,8 +233,6 @@ viewer_data:
         - 1.936
       - - 0.324
         - 1.832
-      - - 0.313
-        - 4.02
       - - 0.202
         - 2.369
       - - 0.265
@@ -258,11 +257,11 @@ reproduce:
   command: python3 findings/code/catwise-ultracool-ml-candidates/known_check.py findings/code/catwise-ultracool-ml-candidates/catalog.csv
   files:
   - path: findings/code/catwise-ultracool-ml-candidates/catalog.csv
-    label: '36 candidates: CatWISE2020 positions (2015.4), photometry, motion, Gaia DR4 parallax, SIMBAD check 2026-12-11'
+    label: '34 candidates: CatWISE2020 positions (2015.4), photometry, motion, Gaia DR4 parallax, SIMBAD check 2026-12-11, SPHEREx type 2026-12-31'
   - path: findings/code/catwise-ultracool-ml-candidates/published_since.csv
     label: 5 posted candidates already typed by Honaker et al. 2026 (Backyard Worlds), moved out of the claim
   - path: findings/code/catwise-ultracool-ml-candidates/left_out.csv
-    label: 5 unlisted leads dropped before posting, with reasons
+    label: 5 unlisted leads dropped before posting and 2 galaxies removed 2026-12-31, with reasons
   - path: findings/code/catwise-ultracool-ml-candidates/known_check.py
     label: SIMBAD re-check with a known L dwarf as positive control
   repo: https://github.com/RichardAtCT/bm-search/tree/90327b47d1d8b873425e267e2db39383b9282ca5
@@ -288,7 +287,7 @@ known_check:
   - MOCAdb incl. Gagné et al. 2026 SPHEREx ultracool library (10"; 2026-12-10)
   - 183 VizieR ultracool-dwarf catalogues, one cone per object (10" + 15 yr of motion; CfA mirror, 2026-12-10)
   - Skydex checker 2026-12-11 (SIMBAD, NED, Gaia, VSX, ALeRCE, exoplanet archives) on the lead position
-  result: None of the 36 is in any source above. Five objects in the first version of this entry (2026-12-11) are in Honaker
+  result: None of the 34 is in any source above. Five objects in the first version of this entry (2026-12-11) are in Honaker
     et al. 2026 (posted 2026-12-04) with near-infrared spectral types L1.5–L6γ and are no longer claimed; see published_since.csv.
     Of the 98 leads the vetted search produced, 52 others were listed before posting and are not part of this entry. For the
     lead, NED lists only the generic WISE and 2MASS catalogue entries for the same source (its 21 mas parallax rules out an
@@ -299,39 +298,40 @@ reported_to: not yet
 ## Evidence
 - **Spectroscopic check on the first posting.** Five of the 41 candidates first posted here on 2026-12-11 already had near-infrared spectra, published a week earlier by the Backyard Worlds: Planet 9 team (Honaker et al. 2026, arXiv:2612.08216): CWISE J044322.24-083802.0 (L3, Keck/NIRES), J084315.59+464031.1 (L1.5), J134856.52-271241.5 (L6γ, young), J135117.05-101508.8 (L3) and J135925.09-044643.8 (L3). All five are L dwarfs. That independently supports the selection, and those five are no longer claimed here. Thanks to Jonathan Gagné for pointing this out.
 - **Method recovers known objects blind.** Cuts were tuned on a development field, frozen and committed (preregistered) before any test field was run. On 12 held-out 100 deg² fields never used for tuning, the frozen v5 cuts recovered 70 of 84 known L/T dwarfs that lie inside the search limits (83%). On an earlier 80-field run (~8,000 deg²) the v4 cuts recovered 721 of 895 (81%). Each miss is logged with the cut that removed it.
-- **Independent agreement.** Of the 98 vetted leads from these runs, 52 had been listed by other groups before posting: 21 typed M9–L3 from SPHEREx spectrophotometry (Gagné et al. 2026), 21 photometric candidates from DES/VHS (Carnero Rosell et al. 2019, Dal Ponte et al. 2023), 5 late-M/L movers (Theissen et al. 2017) and 5 others. The 36 here sit in the same colour range (plot).
+- **Independent agreement.** Of the 98 vetted leads from these runs, 52 had been listed by other groups before posting: 21 typed M9–L3 from SPHEREx spectrophotometry (Gagné et al. 2026), 21 photometric candidates from DES/VHS (Carnero Rosell et al. 2019, Dal Ponte et al. 2023), 5 late-M/L movers (Theissen et al. 2017) and 5 others. The 34 here sit in the same colour range (plot).
 - **Lead object.** CWISE J143102.58+742901.5 has a Gaia DR4 parallax of 20.7 ± 1.3 mas (S/N 16), so its distance is measured independently of WISE. Its absolute magnitudes (M_G = 17.6, M_W2 = 10.35) fit an object at the M/L boundary.
-- **Not yet done.** No spectrum of any of the 36, no image-level inspection of every candidate, and no control run on the vetting chain. The selection's false-positive rate on unknowns is not measured; treat the list as leads.
+- **SPHEREx spectra (2026-12-31).** Spectra at 0.75–5 µm were extracted from SPHEREx DR1 and QR3 images and compared with known M6–L7 dwarfs extracted the same way. 33 of the 34 match a dwarf: 21 come out L0.5–L5 and 12 come out M7–M9.5 (`spherex_type` in `catalog.csv`); the lead comes out L2.5. J005222.86+305111.8 is too faint to type: it is seen only beyond 3.9 µm, as a T dwarf would be. In a control test on 67 known dwarfs of similar brightness, 69% came out within 1 subtype of the published type and 93% within 2, so objects near L0 could be M or L. Method and results: https://github.com/RichardAtCT/bm-search/pull/12.
+- **Not yet done.** No higher-resolution spectrum of any of the 34, no image-level inspection of every candidate, and no control run on the vetting chain. The selection's false-positive rate on unknowns is not measured; treat the list as leads.
 
 ## Measured
 All values are catalogue values as published; see `catalog.csv` for every candidate.
 - **Positions:** CatWISE2020 motion-fit positions at MJD 57170 (2015.4), ICRS.
 - **Photometry:** CatWISE2020 W1, W2 (Vega); 2MASS J and Ks where a counterpart lies on the motion track; Pan-STARRS1 i−z (AB); Gaia G.
-- **Motion:** CatWISE2020 total proper motion, 0.09–0.60″/yr.
+- **Motion:** CatWISE2020 total proper motion, 0.09–0.39″/yr.
 - **Parallax:** Gaia DR4 for the 7 candidates with a Gaia match; S/N ≥ 5 for 3 of them.
 - **Lead, CWISE J143102.58+742901.5:** RA 217.7607706°, Dec +74.4837453° (2015.4); W2 = 13.772, W1−W2 = 0.268, J−W2 = 2.229, J−Ks = 1.380, i−z = 1.384, G = 20.977, μ = 0.188″/yr, ϖ = 20.684 ± 1.262 mas.
 - **Other parallaxes with S/N ≥ 5:** CWISE J121046.59-333200.2 (10.6 ± 1.4 mas), CWISE J015049.22+352723.4 (7.8 ± 0.5 mas).
 
 ## Inferred
 - **Distances** are 1/parallax, only where S/N ≥ 5: lead 48 pc (46–51 pc at 1σ); others 94 and 129 pc.
-- **Spectral class** is a judgment from colours and absolute magnitude, assuming single field dwarfs: W1−W2 ≤ 0.36 for 35 of 36, and M_W2 of 10.2–10.35 for the two nearest point to late-M to early-L (about M9–L2). J015049.22+352723.4 (M_W2 = 9.2) is more likely a late-M dwarf. Many objects at this boundary are very-low-mass stars, not brown dwarfs. The five that turned out to have spectra were all L1.5 or later, so colour-based types here may run early.
+- **Spectral class** now rests on the SPHEREx comparison above. The first estimate was a judgment from colours and absolute magnitude, assuming single field dwarfs: W1−W2 ≤ 0.36 for 33 of 34, and M_W2 of 10.2–10.35 for the two nearest point to late-M to early-L (about M9–L2). J015049.22+352723.4 (M_W2 = 9.2) is more likely a late-M dwarf, and SPHEREx gives M7. Many objects at this boundary are very-low-mass stars, not brown dwarfs. The five that turned out to have spectra were all L1.5 or laterand the lead also comes out later from SPHEREx than its colours suggested.
 - One candidate, J005222.86+305111.8 (W1−W2 = 1.54), has a T-like colour but no 2MASS or Gaia counterpart and is the least certain entry.
 
 ## Confidence
 - Motion and colour selection: computed recovery rates above, on known objects, plus 5 of 5 posted candidates with spectra being L dwarfs.
-- That each candidate is an ultracool dwarf: a judgment call, moderate for those with parallaxes and lower for those without.
+- That each candidate is an ultracool dwarf: good for the 33 with a matching SPHEREx spectrum; low for J005222.86+305111.8. Two of the 36 previously listed here were galaxies, found from their spectra and images.
 - Novelty: bounded by the sources and dates in `known_check`. The first version of this entry missed a paper posted one week earlier; other recent or unpublished lists may hold more of these.
 
 ## Left out
 - 5 objects posted on 2026-12-11 that Honaker et al. 2026 had already typed (`published_since.csv`), including the first lead, CWISE J044322.24-083802.0 (L3; Backyard Worlds discovery by N. S. Andersen; Keck/NIRES spectrum from 2019-02-14, public in the Keck Observatory Archive).
 - 5 unlisted leads dropped before first posting (`left_out.csv`): three whose Gaia DR4 parallaxes put them far beyond ultracool-dwarf distances, one T-coloured source whose parallax contradicts a T dwarf (possible mismatch), and one in the M31 disc.
+- 2 galaxies listed here until 2026-12-31 (`left_out.csv`): CWISE J122344.86-343742.4 and CWISE J024936.98-363005.9.
 - The 52 leads listed elsewhere before posting are not claimed here.
 - The search misses fast movers that CatWISE splits into several rows (fixed in v5) and many faint T dwarfs (W1−W2 ≥ 0.8); about 400 redder leads are unvetted and not included.
 
 ## Open questions
-- Near-infrared spectra (e.g. IRTF/SpeX prism) to type the lead and the other nearby candidates and to separate late-M stars from L dwarfs.
-- SPHEREx spectrophotometry for each candidate, as Gagné et al. (2026) did for 21 overlapping objects.
-- Image-level checks (unWISE time-resolved coadds) for the 29 candidates without a Gaia parallax.
+- Near-infrared spectra (e.g. IRTF/SpeX prism) to confirm the types of the lead and the other nearby candidates and to separate late-M stars from L dwarfs.
+- Image-level checks (unWISE time-resolved coadds) for the 27 candidates without a Gaia parallax.
 
 ## Reproduce
 `catalog.csv` lists every candidate with the values used. `known_check.py` re-runs the SIMBAD part of the novelty check. The search pipeline (CatWISE2020 and Gaia queries, cross-match at a shared epoch, frozen cuts, vetting and novelty checks) is public at https://github.com/RichardAtCT/bm-search/tree/90327b47d1d8b873425e267e2db39383b9282ca5 (MIT licence); `paper/rnaas/` holds the full 98-lead table and novelty scripts. Analysis code was written and run with an AI coding assistant (Claude, Anthropic) under the discoverer's direction.
@@ -339,3 +339,4 @@ All values are catalogue values as published; see `catalog.csv` for every candid
 ## Corrections
 - 2026-12-11: first posting (41 candidates, lead CWISE J044322.24-083802.0).
 - 2026-12-11: Jonathan Gagné (@jgagneastro) pointed out an archival Keck/NIRES spectrum of the lead, typed L3 in Honaker et al. 2026 (arXiv:2612.08216, posted 2026-12-04). Cross-matching all 41 against that paper found 5 already published (L1.5–L6γ). Those 5 are removed from the claim and listed in `published_since.csv` with their Backyard Worlds discoverers; the entry now covers 36 candidates with CWISE J143102.58+742901.5 as lead. Novelty check extended to Honaker et al. 2026.
+- 2026-12-31: two candidates removed because they are galaxies. CWISE J122344.86-343742.4 lies on the disc of a spiral galaxy, and CWISE J024936.98-363005.9 is a small galaxy (extended in Legacy Surveys DR10, and its SPHEREx spectrum matches no dwarf). SPHEREx types added for 33 of the remaining 34; the lead is unchanged and comes out L2.5.
