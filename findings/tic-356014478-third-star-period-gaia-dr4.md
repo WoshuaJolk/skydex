@@ -21,6 +21,7 @@ identifiers:
   - "Gaia DR4 1636535307469148544"
   - "2MASS J16571368+6657199"
   - "Borkovits et al. 2026 (arXiv:2604.04004)"
+  - "Mitnyan et al. 2024 (arXiv:2402.01486)"
 summary_rows:
   - label: "Orbital period from Gaia"
     value: "248.4 +/- 0.8 d"
@@ -66,8 +67,8 @@ known_check:
     - "Skydex findings on GitHub by TIC and Gaia number (commit 26525d715), 2026-12-31"
     - "SIMBAD (mirror simbad.idia.ac.za), 2026-12-31"
     - "Gaia DR4 orbit table (nss_two_body_orbit) and mass table (nss_masses), 2026-12-31"
-    - "Text of arXiv:2604.04004, 2026-12-31"
-  result: "No earlier report found that tests the 328.6 d orbit against Gaia. Gaia DR4 itself tabulates the 248.6 d orbit. The published paper flags its own third-body mass as unrealistically large and suggests the third body may be another binary."
+    - "Text of arXiv:2604.04004 and arXiv:2402.01486, 2026-12-31"
+  result: "The disagreement between the two periods is not new. Mitnyan et al. 2024 (A&A 685, A43, arXiv:2402.01486) list 328 d from eclipse times beside 250 d from Gaia DR3 for this star, without discussing the difference. The first version of this entry missed that table. What is added here is the test of the 328.6 d orbit with the individual Gaia DR4 positions. Gaia DR4 itself tabulates the 248.6 d orbit. The published paper flags its own third-body mass as unrealistically large and suggests the third body may be another binary."
 reported_to: "not yet"
 viewer: data-plot
 viewer_data:
@@ -177,7 +178,7 @@ viewer_data:
 TIC 356014478 is a pair of stars that eclipse each other every 9.5 days. Small shifts in the times of the eclipses were read as the pull of a third body of nearly 10 solar masses, circling every 329 days. A body that heavy would swing the pair visibly on the sky. Gaia does not see that swing. It sees a smaller one that repeats every 248 days, which fits an ordinary small third star.
 
 ## Introduction
-Borkovits and co-workers (2026, arXiv:2604.04004) fitted the eclipse times of many TESS triple-star candidates. For TIC 356014478 they give an outer period of 328.6 +/- 0.8 d, an eccentricity of 0.19, an outer semimajor axis of 458 +/- 38 solar radii and a third body of 9.58 +/- 2.87 solar masses, with 80 percent of the total mass. Their table marks the mass as unrealistically large. Gaia DR4 now gives the position of the star at each visit.
+Borkovits and co-workers (2026, arXiv:2604.04004) fitted the eclipse times of many TESS triple-star candidates. For TIC 356014478 they give an outer period of 328.6 +/- 0.8 d, an eccentricity of 0.19, an outer semimajor axis of 458 +/- 38 solar radii and a third body of 9.58 +/- 2.87 solar masses, with 80 percent of the total mass. Their table marks the mass as unrealistically large. Mitnyan and co-workers (2024, arXiv:2402.01486) had found 328 +/- 1 d and a third body of 4.85 +/- 0.67 solar masses from fewer eclipse times. Their table also lists the Gaia DR3 orbit of 250 +/- 1 d for the same star, so the disagreement between the two periods was already on record. Gaia DR4 now gives the position of the star at each visit.
 
 ## Methods
 We averaged the Gaia DR4 positions within each of 66 visits and fitted a position, a straight motion, a parallax and one orbit, searching all periods from 10 to 4000 d. An extra error of 0.048 mas was added to each visit so that chi-square equals its expected value. Gaia's own orbit solution was not used as input. We then held the published period, and finally fitted two orbits at once: ours and a second one with the published period and eccentricity.
