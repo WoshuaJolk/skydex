@@ -3,7 +3,7 @@ id: sdss5-dr20-84-changing-look-agns
 name: "84 Changing-Look Active Galaxies in SDSS-V DR20, SDSS DR17 and DESI DR1"
 batch_count: 84
 short_description: "84 feeding black holes whose broad hydrogen lines strongly brightened or faded between two spectra"
-claim: "We compared 26,922 pairs of public spectra taken at least 1.5 years apart and list 84 active galaxies (z = 0.021 to 0.716) whose broad H beta or H alpha emission changed strongly: 59 faded and 25 brightened. For 6 of the 84 we found an earlier report of a type or broad-line change; for the other 78 we found none."
+claim: "We compared 26,922 pairs of public spectra taken at least 1.5 years apart and list 84 active galaxies (z = 0.021 to 0.716) whose broad H beta or H alpha emission changed strongly: 59 faded and 25 brightened. For 7 of the 84 we found an earlier report of a type or broad-line change; for the other 77 we found none."
 claim_type: new discovery
 kind: quasar
 uat:
@@ -35,6 +35,8 @@ images:
   crosshair: true
   fov_arcsec: 36
   scale_label: '36" field'
+  figure: findings/assets/sdss5-dr20-84-changing-look-agns/six_changes_and_dust.webp
+  figure_caption: "Three faded and three brightened: earlier (blue) and later (orange) spectra, with dust light below."
 coords:
   ra_deg: 227.086541
   dec_deg: 1.349099
@@ -134,7 +136,7 @@ summary_rows:
     value: "62 of 67 moved the same way as the lines"
     dim: "17 could not be measured"
   - label: Reported before
-    value: "6 of 84"
+    value: "7 of 84"
     dim: "marked in the catalog"
 reproduce:
   command: "python3 findings/code/sdss5-dr20-84-changing-look-agns/verify.py"
@@ -145,6 +147,8 @@ reproduce:
       label: "WISE brightness at each visit, all 84"
     - path: findings/code/sdss5-dr20-84-changing-look-agns/lead_spectrum.csv
       label: "The two spectra of SDSS J150820.77+012056.8"
+    - path: findings/code/sdss5-dr20-84-changing-look-agns/figure_spectra.csv
+      label: "The twelve spectra in the figure, as plotted"
     - path: findings/code/sdss5-dr20-84-changing-look-agns/verify.py
       label: "Recomputes the counts quoted here"
   data_inputs: "Public spectra from SDSS-V DR20, SDSS DR17 and DESI DR1; AllWISE and NEOWISE-R photometry from IRSA; ZTF DR23."
@@ -161,10 +165,10 @@ known_check:
   date: "2026-12-31"
   sources:
     - "SIMBAD (5 arcsec, mirror with content to about April 2026)"
-    - "Source text of 240 arXiv papers on changing-look and variable active galaxies"
+    - "Text of 245 arXiv papers on changing-look and variable active galaxies"
     - "An et al. 2026 list of SDSS and DESI differences (10.5281/zenodo.20622969)"
     - "Skydex (all findings, follow-ups and tables on main, 2026-12-31)"
-  result: "6 of the 84 have an earlier report of a change: two on Skydex (galaxy-center-flare-and-switch-rates), two in Runco et al. 2016, one in Lopez-Navas et al. 2023 and one in Wang et al. 2026. 79 of the 84 are already listed in SIMBAD as objects, so the galaxies are known; only the changes are reported here. Machine-readable tables hosted only by journals were not all checked."
+  result: "7 of the 84 have an earlier report of a change: two on Skydex (galaxy-center-flare-and-switch-rates), two in Runco et al. 2016 and one each in Lopez-Navas et al. 2023, Zhang et al. 2025 and Wang et al. 2026. 79 of the 84 are already listed in SIMBAD as objects, so the galaxies are known; only the changes are reported here. Machine-readable tables hosted only by journals were not all checked."
 paper: "https://doi.org/10.5281/zenodo.25663960"
 ---
 
@@ -188,14 +192,20 @@ The dust supports the catalog as a group: 3.4 µm light moved the same way as th
 | J110325.64+424047.3 | 0.126 | 2004, 2023 | off | Hβ ×5.3 | +0.50 / +0.49 |
 | J144841.35+021233.2 | 0.212 | 2001, 2023 | off | Hβ ×3.1 | +0.52 / +0.70 |
 | J082305.45+064644.0 | 0.515 | 2011, 2024 | on | Hβ ×5.1 | −1.00 / −0.93 |
-| J022202.77-050944.5 | 0.276 | 2022, 2023 | on | Hβ ×4.9 | −0.56 / −0.76 |
+| J040226.73-062902.5 | 0.196 | 2000, 2024 | on | Hβ ×6.4 | −0.32 / −0.33 |
 | J231028.24+031151.0 | 0.408 | 2018, 2022 | on | Hβ ×3.2 | −0.54 / −0.49 |
 | J090743.48+013327.9 | 0.163 | 2001, 2022 | off | Hβ ×4.2 | −0.45 / −0.39 |
 
 Positive WISE values mean fainter. The first six are clear examples picked by eye, the last is the exception. All 84 are in the catalog.
 
+The figure shows the first six. Each pair of spectra is scaled to the same [O III] light, with zero at the base line, and some narrow peaks run off the top. Three narrow spikes that we judged to be bad pixels are left out. Below each pair, upright lines mark the dates of the two spectra; an arrow means the first one was taken before 2010.
+
 ## Discussion
-- **Reported before.** SDSS J111943.95+073529.0 and SDSS J141733.52+114437.0 are in `galaxy-center-flare-and-switch-rates` by Owen Colegrove (@emrgnt-cmplxty), posted shortly before our catalog; An et al. (2026) blame starlight for the second. [Wang et al. (2026)](https://arxiv.org/abs/2603.21767) published the fading of SDSS J080643.26+153815.2, [López-Navas et al. (2023)](https://arxiv.org/abs/2306.13808) list SDSS J082250.42+154025.8, and [Runco et al. (2016)](https://arxiv.org/abs/1603.00035) report type changes in SDSS J141630.82+013708.1 and SDSS J083107.63+052105.9.
+- **Reported before.** SDSS J111943.95+073529.0 and SDSS J141733.52+114437.0 are in `galaxy-center-flare-and-switch-rates` by Owen Colegrove (@emrgnt-cmplxty), posted shortly before our catalog; An et al. (2026) blame starlight for the second. [Wang et al. (2026)](https://arxiv.org/abs/2603.21767) published the fading of SDSS J080643.26+153815.2, [Zhang et al. (2025)](https://arxiv.org/abs/2502.20556) confirmed SDSS J022202.77-050944.5 as changing-look, [López-Navas et al. (2023)](https://arxiv.org/abs/2306.13808) list SDSS J082250.42+154025.8, and [Runco et al. (2016)](https://arxiv.org/abs/1603.00035) report type changes in SDSS J141630.82+013708.1 and SDSS J083107.63+052105.9.
 - **Dust timing.** For first spectra taken before 2010, the reference is the 2010 WISE brightness, often years later. All 16 measured galaxies with a first spectrum from 2010 on moved the same way.
 - **Weaker cases.** Four carry a specific warning in the catalog, such as a close galaxy pair. Four others are listed as blazar-like, so a jet may add to the infrared change.
 - **Not settled.** Two spectra cannot show whether a change lasted, or tell a drop in feeding from passing dust. New spectra would. The catalog is not peer reviewed, and AI tools helped with the analysis and writing.
+
+## Corrections
+- 2026-12-31: SDSS J022202.77-050944.5 was already reported as changing-look by Zhang et al. (2025, arXiv:2502.20556). We had missed this, so the count of earlier reports is now 7 of 84, not 6. SDSS J040226.73-062902.5 takes its place in the example table.
+- 2026-12-31: added a figure with the spectra and dust light of six galaxies, and the plotted spectra as a file.
