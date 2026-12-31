@@ -1,0 +1,13 @@
+# version=2017
+# 2025 LT7: our archival positions. Blocks: (1) arXiv:2611.38833 ancillary file archival_positions_ades.psv, (2) rows sent to the MPC, one block per submission, exactly as sent, (3) our other rows, not sent.
+# (3) our other rows of this object, never sent to the MPC
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+2025 LT7|CCD|W84|2015-09-29T23:39:18.766Z|298.2094923|-21.9446578|0.089|0.089|Gaia3|23.58|0.24|r
+2025 LT7|CCD|W84|2015-09-30T00:33:35.389Z|298.2092036|-21.9446731|0.089|0.089|Gaia3|23.37|0.18|r
+2025 LT7|CCD|W84|2019-06-26T07:34:21.745Z|309.1001851|-19.1923377|0.098|0.098|Gaia3|22.85|0.19|i
+2025 LT7|CCD|W84|2023-08-23T02:25:41.036Z|315.7319418|-16.9096137|0.117|0.117|Gaia3|22.45|0.24|z
+2025 LT7|CCD|W84|2024-08-11T03:49:16.020Z|318.0464274|-16.1121510|0.136|0.136|Gaia3|23.28|0.25|r

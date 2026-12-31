@@ -2,14 +2,20 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 HE111,X05 2025-04-28,,arXiv:2611.38833 secure,2013-05-07,2017-03-01,2,0,0,406,4779,0.122,43.2823,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 HF111,X05 2025-04-28,,arXiv:2611.38833 secure,2016-04-03,2018-05-04,3,0,0,380,3692,0.097,69.0157,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 HU113,X05 2025-04-22,GCP0037 (ex GCT0462),registry,2023-01-03,2026-07-08,0,9,25,12,1282,,,,,311/317,34/34,0.137,47.403,2023-01-03 2026-07-08,0000COdr 2026-12-11 (9 rows),,psv/2025_HU113.psv
+2025 LB3,X05 2025-06-05,GCP0055 (ex GCT0699),registry,2023-06-15,2026-09-02,0,0,12,109,1175,,,,,40/40,12/12,0.133,43.906,2023-06-15 2026-09-02,not sent,,psv/2025_LB3.psv
 2025 LC3,X05 2025-06-05,,arXiv:2611.38833 probable,2019-08-28,2022-09-15,2,0,0,103,2210,0.087,42.6676,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 LF6,X05 2025-06-05,,arXiv:2611.38833 probable,2019-07-07,2019-07-09,2,0,0,33,2193,0.103,42.2729,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 LM2,X05 2025-06-05,,arXiv:2611.38833 secure,2021-07-19,2024-08-11,4,0,0,49,1466,0.093,41.3056,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 LM3,X05 2025-06-05,,arXiv:2611.38833 secure,2021-08-28,2025-10-01,3,0,0,109,1495,0.139,43.9232,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 LP6,X05 2025-06-10,,arXiv:2611.38833 probable,2022-08-30,2025-05-06,3,0,0,42,1057,0.131,43.7327,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 LT7,X05 2025-06-05,GCP0046 (ex GCT0681),registry,2015-09-29,2024-08-11,0,0,5,2263,3639,,,,,66/66,5/5,0.1,24.148,2015-09-29 2025-09-16,not sent,,psv/2025_LT7.psv
 2025 LU2,X05 2025-06-09,,arXiv:2611.38833 probable,2021-04-23,2023-06-15,2,0,0,109,1613,0.138,42.9884,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 LV2,X05 2025-06-10,GCP0054 (ex GCT0698),registry,2023-06-15,2026-09-02,0,0,26,109,1175,,,,,73/74,26/26,0.145,43.734,2023-06-15 2026-09-02,not sent,,psv/2025_LV2.psv
 2025 MA349,X05 2025-06-22,,arXiv:2611.38833 secure,2019-08-22,2024-04-25,2,0,0,384,2515,0.088,34.8066,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MA351,X05 2025-06-21,,arXiv:2611.38833 secure,2021-07-19,2025-09-13,4,0,0,93,1526,0.079,39.4804,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 MA397,X05 2025-06-21,GCP0056 (ex GCT0700),registry,2022-08-30,2025-10-28,0,0,15,38,1155,,,,,27/27,15/15,0.098,43.607,2022-08-30 2025-10-28,not sent,,psv/2025_MA397.psv
+2025 MB351,X05 2025-06-21,GCP0045 (ex GCT0680),registry,2023-07-28,2024-11-23,0,0,11,38,732,,,,,28/28,11/11,0.103,48.038,2023-07-28 2025-07-29,not sent,,psv/2025_MB351.psv
+2025 MB397,X05 2025-06-21,GCP0048 (ex GCT0686),registry,2021-06-05,2021-06-10,0,0,14,38,1515,,,,,24/24,14/14,0.077,41.37,2021-06-05 2025-07-29,not sent,,psv/2025_MB397.psv
 2025 MC351,X05 2025-06-21,,arXiv:2611.38833 probable,2019-06-01,2021-04-23,2,0,0,29,2241,0.096,42.2311,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MC352,X05 2025-06-21,,arXiv:2611.38833 secure,2019-02-28,2024-05-17,2,0,0,23,2328,0.123,39.3085,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MD348,X05 2025-06-21,,arXiv:2611.38833 secure,2014-04-23,2016-03-07,3,0,0,27,4105,0.089,39.5300,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -22,11 +28,13 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 ME403,X05 2025-06-21,,arXiv:2611.38833 probable,2021-08-17,2022-08-30,2,0,0,31,1435,0.172,86.7061,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MF350,X05 2025-06-21,,arXiv:2611.38833 secure,2018-09-08,2024-09-08,3,0,0,68,2546,0.071,46.2126,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MF351,X05 2025-06-25,,arXiv:2611.38833 secure,2014-05-02,2017-04-07,3,0,0,25,4097,0.083,41.6861,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 MF443,X05 2025-06-21,GCP0059 (ex GCT0703),registry,2022-09-15,2024-11-23,0,0,8,68,1078,,,,,20/20,8/8,0.118,46.503,2022-09-15 2025-08-28,not sent,,psv/2025_MF443.psv
 2025 MG351,X05 2025-06-21,,arXiv:2611.38833 secure,2015-05-24,2023-04-19,3,0,0,29,3710,0.037,44.1758,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MG388,X05 2025-06-21,,arXiv:2611.38833 secure,2015-04-13,2020-02-04,3,0,0,29,3751,0.045,69.4835,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MG403,X05 2025-06-21,,arXiv:2611.38833 probable,2015-06-13,2021-08-17,3,0,0,33,3694,0.088,45.4387,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MH387,X05 2025-06-21,,arXiv:2611.38833 probable,2019-06-02,2023-07-17,2,0,0,78,2289,0.104,46.9221,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MH398,X05 2025-06-21,,arXiv:2611.38833 probable,2019-08-22,2023-07-16,3,0,0,29,2159,0.107,62.4033,incomplete,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 MH402,X05 2025-06-21,GCP0057 (ex GCT0701),registry,2024-08-10,2024-10-03,0,0,7,68,383,,,,,20/21,7/7,0.103,45.717,2024-08-10 2025-08-28,not sent,,psv/2025_MH402.psv
 2025 MJ387,X05 2025-06-21,,arXiv:2611.38833 secure,2021-03-27,2023-04-20,2,0,0,29,1576,0.099,43.2741,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MJ398,X05 2025-06-21,,arXiv:2611.38833 secure,2016-08-03,2026-09-05,4,0,0,31,3685,0.121,39.4430,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MJ403,X05 2025-06-21,,arXiv:2611.38833 secure,2021-08-17,2022-09-04,2,0,0,30,1434,0.057,59.8239,incomplete,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -38,6 +46,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 ML403,X05 2025-06-25,,arXiv:2611.38833 secure,2017-08-25,2022-08-16,3,0,0,25,2886,0.066,39.5522,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MM349,X05 2025-06-21,,arXiv:2611.38833 probable,2023-05-14,2023-05-16,2,0,0,93,862,0.137,54.9301,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MM394,X05 2025-06-21,,arXiv:2611.38833 secure,2014-04-28,2017-01-26,3,0,0,29,4101,0.062,43.4769,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 MM402,X05 2025-06-21,GCP0058 (ex GCT0702),registry,2024-08-10,2024-10-03,0,0,9,68,383,,,,,21/21,9/9,0.134,45.636,2024-08-10 2025-08-28,not sent,,psv/2025_MM402.psv
 2025 MN387,X05 2025-06-21,,arXiv:2611.38833 secure,2019-06-02,2023-07-15,3,0,0,29,2240,0.075,40.8377,clean,2000 JH81 (possible),,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MO350,X05 2025-06-22,,arXiv:2611.38833 secure,2014-05-05,2017-03-12,3,0,0,28,4094,0.092,42.3947,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MP185,X05 2025-06-21,,arXiv:2611.38833 secure,2019-03-02,2023-04-14,4,0,0,23,2326,0.064,48.6505,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -68,8 +77,10 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 MY398,X05 2025-06-21,,arXiv:2611.38833 secure,2019-03-01,2023-04-13,4,0,0,29,2333,0.089,39.3228,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 MZ401,X05 2025-06-21,,arXiv:2611.38833 probable,2021-08-17,2024-08-09,2,0,0,67,1471,0.109,45.8332,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NA549,X05 2025-07-01,,arXiv:2611.38833 secure,2021-07-18,2023-07-28,2,0,0,57,1501,0.044,40.5469,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NA550,X05 2025-07-04,GCP0061 (ex GCT0705),registry,2023-07-13,2024-11-26,0,0,18,34,756,,,,,31/31,18/18,0.07,41.786,2023-07-13 2025-08-07,not sent,,psv/2025_NA550.psv
 2025 NA563,X05 2025-07-01,,arXiv:2611.38833 secure,2017-09-22,2023-09-21,3,0,0,75,2914,0.088,43.4235,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NB549,X05 2025-07-04,,arXiv:2611.38833 secure,2013-09-13,2025-09-30,4,0,0,19,4400,0.085,36.4374,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NB550,X05 2025-07-07,GCP0044 (ex GCT0679),registry,2017-08-18,2024-12-20,0,0,10,51,2931,,,,,21/21,10/10,0.114,65.873,2017-08-18 2025-08-27,not sent,,psv/2025_NB550.psv
 2025 NB560,X05 2025-07-02,,arXiv:2611.38833 probable,2019-08-09,2021-11-17,2,0,0,36,2190,0.062,364.0127,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NB562,X05 2025-07-04,,arXiv:2611.38833 probable,2017-09-20,2021-08-29,3,0,0,72,2916,0.116,45.7597,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NB563,X05 2025-07-01,,arXiv:2611.38833 secure,2017-09-17,2024-11-26,4,0,0,59,2903,0.104,44.3417,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -90,6 +101,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 NH189,X05 2025-07-04,T3 field 328084 link 409659,T3 2024,2024-08-10,2024-11-23,0,0,11,72,400,,,,,31/31,11/11,0.194,43.626,2024-08-10 2025-09-14,not sent,,psv/2025_NH189.psv
 2025 NH191,X05 2025-07-01,,arXiv:2611.38833 secure,2019-06-02,2023-05-14,3,0,0,47,2268,0.107,43.0954,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NH194,X05 2025-07-04,,arXiv:2611.38833 secure,2016-07-24,2019-09-08,4,0,0,20,3287,0.084,127.2306,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NH550,X05 2025-07-03,GCP0062 (ex GCT0706),registry,2022-08-17,2022-08-31,0,0,6,56,1107,,,,,18/18,6/6,0.105,43.09,2022-08-17 2025-08-28,not sent,,psv/2025_NH550.psv
 2025 NH562,X05 2025-07-04,,arXiv:2611.38833 secure,2019-08-22,2022-08-30,3,0,0,54,2197,0.124,40.5469,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NJ192,X05 2025-07-11,,arXiv:2611.38833 probable,2018-09-05,2023-12-11,3,0,0,65,2566,0.176,43.6633,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NJ193,X05 2025-07-11,,arXiv:2611.38833 secure,2016-09-29,2023-07-20,4,0,0,128,3328,0.102,39.3075,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -107,8 +119,10 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 NL190,X05 2025-07-02,,arXiv:2611.38833 secure,2019-08-08,2024-09-21,3,0,0,67,2211,0.110,47.6108,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NL191,X05 2025-07-02,,arXiv:2611.38833 secure,2017-07-22,2026-09-05,3,0,0,56,3332,0.119,41.5234,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NL546,X05 2025-07-11,,arXiv:2611.38833 probable,2019-08-08,2024-06-03,3,0,0,48,2212,0.056,42.6677,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NL551,X05 2025-07-08,GCP0063 (ex GCT0707),registry,2021-07-19,2024-10-21,0,0,15,21,1471,,,,,25/25,15/15,0.115,43.439,2021-07-19 2025-07-29,not sent,,psv/2025_NL551.psv
 2025 NM189,X05 2025-07-02,,arXiv:2611.38833 secure,2023-07-30,2024-06-30,2,0,0,57,760,0.162,46.5787,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NM190,X05 2025-07-02,,arXiv:2611.38833 secure,2017-07-19,2026-09-02,4,0,0,85,3332,0.078,47.0791,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NM548,X05 2025-07-07,GCP0043 (ex GCT0678),registry,2021-07-16,2026-06-25,0,0,18,31,1805,,,,,31/31,18/18,0.123,67.974,2021-07-16 2026-06-25,not sent,,psv/2025_NM548.psv
 2025 NM562,X05 2025-07-01,,arXiv:2611.38833 secure,2023-08-13,2025-11-24,3,0,0,75,834,0.105,44.2934,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NN559,X05 2025-07-01,T3 field 328084 link 114969,T3 2024,2024-08-10,2024-10-03,0,0,9,58,383,,,,,21/21,9/9,0.11,42.718,2024-08-10 2025-08-28,not sent,,psv/2025_NN559.psv
 2025 NN563,X05 2025-07-02,,arXiv:2611.38833 secure,2022-08-25,2023-09-15,2,0,0,74,1116,0.096,47.2437,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -119,6 +133,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 NP549,X05 2025-07-02,,arXiv:2611.38833 secure,2014-07-20,2016-08-12,3,0,0,74,4074,0.095,86.6553,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NP550,X05 2025-07-05,,arXiv:2611.38833 secure,2016-08-12,2018-09-05,2,0,0,55,3304,0.116,42.6129,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NP551,X05 2025-07-01,,arXiv:2611.38833 secure,2017-09-17,2022-08-25,3,0,0,22,2866,0.089,43.5234,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NQ190,X05 2025-07-04,GCP0060 (ex GCT0704),registry,2021-07-19,2024-11-26,0,0,26,34,1480,,,,,49/49,26/26,0.074,47.846,2021-07-19 2025-08-07,not sent,lost-icy-28,psv/2025_NQ190.psv
 2025 NQ549,X05 2025-07-01,GCP0001 (ex GCT0012),arXiv:2611.38833 probable; registry,2018-08-09,2018-09-08,2,5,1,22,2540,0.069,55.1533,clean,,19/19,7/7,0.068,55.146,2018-08-09 2025-07-23,0000CHsZ 2026-10-27 (5 rows),,psv/2025_NQ549.psv
 2025 NR189,X05 2025-07-02,,arXiv:2611.38833 secure,2018-09-03,2024-09-05,4,0,0,74,2568,0.084,45.2134,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NR192,X05 2025-07-01,,arXiv:2611.38833 secure,2017-09-20,2026-09-05,3,0,0,75,3272,0.112,43.6259,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -134,7 +149,9 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 NU190,X05 2025-07-02,,arXiv:2611.38833 secure,2013-04-16,2022-09-02,4,0,0,22,4482,0.082,40.1341,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NU192,X05 2025-07-07,,arXiv:2611.38833 secure,2019-08-10,2025-09-28,3,0,0,73,2241,0.165,44.6407,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NU548,X05 2025-07-03,,arXiv:2611.38833 probable,2022-09-19,2023-08-23,2,0,0,26,1044,0.050,43.2576,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NU551,X05 2025-07-02,GCP0064 (ex GCT0708),registry,2021-08-18,2024-11-26,0,0,17,27,1441,,,,,34/34,17/17,0.099,41.862,2021-08-18 2025-07-29,not sent,,psv/2025_NU551.psv
 2025 NV189,X05 2025-07-01,,arXiv:2611.38833 secure,2017-07-30,2025-01-01,4,0,0,131,3024,0.105,43.6662,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2025 NV551,X05 2025-07-01,GCP0065 (ex GCT0709),registry,2021-06-12,2021-08-12,0,0,28,22,1502,,,,,41/41,28/28,0.093,52.664,2021-06-12 2025-07-23,not sent,,psv/2025_NV551.psv
 2025 NV562,X05 2025-07-01,,arXiv:2611.38833 secure,2018-09-09,2022-09-15,2,0,0,75,2562,0.103,65.1158,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NW189,X05 2025-07-01,,arXiv:2611.38833 secure,2013-08-16,2023-08-29,3,0,0,75,4412,0.097,43.8062,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 NW190,X05 2025-07-02,,arXiv:2611.38833 secure,2016-08-12,2018-09-06,2,0,0,138,3384,0.152,45.5674,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -158,6 +175,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 OL345,X05 2025-07-19,,arXiv:2611.38833 secure,2021-08-16,2022-09-05,2,0,0,41,1474,0.071,39.9342,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 OM344,X05 2025-07-19,,arXiv:2611.38833 secure,2018-09-07,2023-08-25,3,0,0,57,2564,0.115,43.4479,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 ON345,X05 2025-07-18,GCP0015 (ex GCT0194),arXiv:2611.38833 secure; registry,2016-08-12,2023-08-13,3,6,5,58,3320,0.115,57.4278,clean,,36/36,11/11,0.112,57.513,2018-07-25 2025-09-14,0000COyR 2026-12-13 (6 rows),,psv/2025_ON345.psv
+2025 OP737,X05 2025-07-18,GCP0066 (ex GCT0710),registry,2021-07-19,2024-10-03,0,0,11,47,1507,,,,,23/23,11/11,0.099,43.886,2021-07-19 2025-09-03,not sent,,psv/2025_OP737.psv
 2025 OQ343,X05 2025-07-18,,arXiv:2611.38833 secure,2018-09-12,2025-09-10,3,0,0,133,2623,0.130,58.1633,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 OR344,X05 2025-07-19,,arXiv:2611.38833 secure,2017-07-25,2022-08-25,3,0,0,72,2973,0.106,48.4094,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 OS344,X05 2025-07-18,,arXiv:2611.38833 secure,2017-09-20,2018-09-05,2,0,0,41,2899,0.109,43.9227,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -323,6 +341,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2026 ER137,X05 2026-03-10,,arXiv:2611.38833 secure,2016-03-29,2021-03-26,3,0,0,33,3666,0.046,56.9049,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 ER139,X05 2026-03-09,,arXiv:2611.38833 secure,2017-03-03,2019-02-06,2,0,0,109,3403,0.068,42.5948,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 ER140,X05 2026-03-09,,arXiv:2611.38833 probable,2016-03-29,2020-03-05,2,0,0,102,3735,0.084,47.0364,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2026 ER144,X05 2026-03-01,GCP0067 (ex GCT0711),registry,2021-03-24,2021-06-08,0,0,14,105,1908,,,,,24/24,14/14,0.098,43.578,2021-03-24 2026-06-14,not sent,,psv/2026_ER144.psv
 2026 ES136,X05 2026-03-06,,arXiv:2611.38833 secure,2016-03-05,2026-01-10,3,0,0,39,3692,0.039,52.6507,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 ES139,X05 2026-03-09,,arXiv:2611.38833 probable,2017-01-26,2018-03-18,2,0,0,109,3439,0.087,42.7524,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 ES145,X05 2026-03-01,,arXiv:2611.38833 secure,2015-06-06,2021-05-15,3,0,0,105,4026,0.051,38.7517,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -499,6 +518,8 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2026 HN21,X05 2026-04-21,,arXiv:2611.38833 secure,2014-05-01,2023-04-23,3,0,0,68,4441,0.071,50.8603,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HP17,X05 2026-04-22,,arXiv:2611.38833 secure,2015-05-19,2024-01-14,4,0,0,82,4073,0.052,43.9018,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HP22,X05 2026-04-24,,arXiv:2611.38833 secure,2024-09-02,2025-05-24,2,0,0,45,644,0.025,39.3777,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2026 HQ26,X05 2026-04-24,GCP0070 (ex GCT0748),registry,2014-02-28,2016-05-04,0,0,11,49,4487,,,,,20/20,11/11,0.094,65.947,2014-02-28 2026-06-12,not sent,,psv/2026_HQ26.psv
+2026 HQ29,X05 2026-04-16,GCP0047 (ex GCT0685),registry,2013-04-19,2023-07-16,0,0,19,57,4802,,,,,27/27,19/19,0.065,76.15,2013-04-19 2026-06-12,not sent,,psv/2026_HQ29.psv
 2026 HR19,X05 2026-04-30,GCP0009 (ex GCT0135),arXiv:2611.38833 secure; registry,2016-01-13,2026-04-18,4,59,12,18,3779,0.093,43.1535,strong,,79/84,66/71,0.102,43.31,2016-01-13 2026-05-18,0000CObS 2026-12-10 (26 rows); 0000CObT 2026-12-10 (33 rows),,psv/2026_HR19.psv
 2026 HS17,X05 2026-04-24,,arXiv:2611.38833 secure,2023-05-13,2025-05-21,2,0,0,49,1126,0.060,47.5959,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HT19,X05 2026-04-21,,arXiv:2611.38833 secure,2013-05-05,2017-04-06,2,0,0,83,4817,0.038,44.2726,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
@@ -507,6 +528,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2026 HV19,X05 2026-04-21,,arXiv:2611.38833 probable,2021-03-17,2023-04-01,2,0,0,54,1915,0.044,72.6664,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HV22,X05 2026-04-16,,arXiv:2611.38833 secure,2021-07-23,2023-05-13,2,0,0,53,1781,0.079,47.7626,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HW17,X05 2026-04-21,,arXiv:2611.38833 probable,2013-03-22,2018-04-15,3,0,0,83,4861,0.046,380.1749,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
+2026 HW26,X05 2026-04-21,GCP0068 (ex GCT0712),registry,2013-04-16,2016-05-01,0,0,8,80,4833,,,,,21/21,8/8,0.087,42.228,2013-04-16 2026-07-10,not sent,,psv/2026_HW26.psv
 2026 HX17,X05 2026-04-21,,arXiv:2611.38833 secure,2021-02-02,2025-01-01,3,0,0,28,1933,0.056,54.2227,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HX18,X05 2026-04-19,,arXiv:2611.38833 secure,2014-04-24,2021-04-12,2,0,0,79,4457,0.059,112.1465,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2026 HY17,X05 2026-04-19,,arXiv:2611.38833 secure,2019-03-01,2023-03-25,3,0,0,78,2684,0.064,39.4455,clean,,,,,,,not sent,,psv/archival_positions_ades.psv

@@ -1,0 +1,16 @@
+# version=2017
+# 2025 MF443: our archival positions. Blocks: (1) arXiv:2611.38833 ancillary file archival_positions_ades.psv, (2) rows sent to the MPC, one block per submission, exactly as sent, (3) our other rows, not sent.
+# (3) our other rows of this object, never sent to the MPC
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+2025 MF443|CCD|W84|2022-09-15T06:12:45.039Z|323.1194967|-15.5689440|0.10|0.10|Gaia2|23.02|0.23|i
+2025 MF443|CCD|W84|2024-08-10T03:20:16.819Z|326.1573485|-14.6267697|0.10|0.10|Gaia2|||
+2025 MF443|CCD|W84|2024-08-28T03:48:58.132Z|325.8322604|-14.7377056|0.10|0.10|Gaia2|23.56|0.18|r
+2025 MF443|CCD|W84|2024-09-03T02:02:00.359Z|325.7288644|-14.7724426|0.10|0.10|Gaia2|23.75|0.22|r
+2025 MF443|CCD|W84|2024-09-21T01:04:08.365Z|325.4448284|-14.8660067|0.15|0.15|Gaia2|23.87|0.33|i
+2025 MF443|CCD|W84|2024-09-30T00:21:51.917Z|325.3271714|-14.9037668|0.13|0.13|Gaia2|24.20|0.30|r
+2025 MF443|CCD|W84|2024-10-03T01:45:41.089Z|325.2917884|-14.9150128|0.11|0.11|Gaia2|24.05|0.24|r
+2025 MF443|CCD|W84|2024-11-23T00:37:04.785Z|325.1527895|-14.9468080|0.10|0.10|Gaia2|23.35|0.20|r

@@ -1,0 +1,16 @@
+# version=2017
+# 2026 HW26: our archival positions. Blocks: (1) arXiv:2611.38833 ancillary file archival_positions_ades.psv, (2) rows sent to the MPC, one block per submission, exactly as sent, (3) our other rows, not sent.
+# (3) our other rows of this object, never sent to the MPC
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band
+2026 HW26|CCD|W84|2013-04-16T03:44:19.548Z|205.7712931|-17.0470353|0.10|0.10|Gaia2|23.13|0.10|r
+2026 HW26|CCD|W84|2014-04-24T02:50:55.397Z|206.9402752|-17.4481559|0.10|0.10|Gaia2|23.48|0.10|VR
+2026 HW26|CCD|W84|2014-04-25T03:08:19.732Z|206.9204091|-17.4407429|0.10|0.10|Gaia2|23.39|0.10|VR
+2026 HW26|CCD|W84|2015-01-27T08:20:08.677Z|209.3492655|-18.1488962|0.10|0.10|Gaia2|23.92|0.10|VR
+2026 HW26|CCD|W84|2015-04-25T01:03:42.973Z|208.2583727|-17.8934111|0.10|0.10|Gaia2|23.89|0.10|VR
+2026 HW26|CCD|W84|2015-04-26T03:26:06.130Z|208.2366655|-17.8855032|0.10|0.10|Gaia2|23.53|0.10|VR
+2026 HW26|CCD|W84|2016-03-06T06:38:03.192Z|210.4566788|-18.5883057|0.10|0.10|Gaia2|23.68|0.10|VR
+2026 HW26|CCD|W84|2016-05-01T02:36:48.535Z|209.4667947|-18.2874567|0.10|0.10|Gaia2|23.31|0.10|VR
