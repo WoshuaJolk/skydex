@@ -19,6 +19,8 @@ images:
   fov_arcsec: 6.4
   scale_label: '2.4" between the two blue sources'
   crosshair: false
+  figure: findings/assets/euclid-desi-j0940-6838-strong-lens-candidate/lens_model_and_spectrum.webp
+  figure_caption: "Left: Euclid visible image with the galaxy subtracted. Right: DESI spectrum of the galaxy at z = 0.621."
 coords:
   ra_deg: 145.03852932864166
   dec_deg: 68.64954015862554
@@ -533,6 +535,8 @@ We searched Euclid DR1 near-infrared spectra of about 27,000 massive galaxies wi
 ## Results
 The sources lie 0.76 and 1.62 arcsec from the galaxy centre, 178 degrees apart. The outer one has a line at 16,037 +/- 2 Angstrom with S/N between 16 and 30, which gives z = 1.443 as H-alpha blended with [N II]. The same line appears in the lens-galaxy spectrum, and light leaking from the outer source fits it much worse than a line at the inner source or the galaxy centre (chi-squared higher by about 100).
 
+The figure shows the two sources with the galaxy subtracted, and the DESI spectrum that gives the galaxy's redshift, smoothed with a 12 Angstrom Gaussian. The dashed curve and the cross come from the lens model, not from the image; dark patches in the middle are imperfect subtraction. The unlabelled bump near 0.911 microns is where [O II] from z = 1.443 would fall, but at about 4 sigma it is only weak support.
+
 | Quantity | Value |
 |---|---|
 | Einstein radius | 1.15 +/- 0.01 arcsec |
@@ -542,3 +546,6 @@ The sources lie 0.76 and 1.62 arcsec from the galaxy centre, 178 degrees apart. 
 
 ## Discussion
 The lens fit has as many free parameters as measurements, so it shows that lensing works, not that it is required. The line in the lens-galaxy spectrum could come from the inner source or from the galaxy centre, many pixels in its core are flagged, and the leak test relies on the dispersion angles in the frame headers. An unrelated blue galaxy beside the lens is not excluded, and the outer line could instead be [O II] at z = 3.30, which would still be behind the lens. A spectrum of the inner source alone would settle it: a line at 1.604 microns confirms the lens, and a redshift of 0.62 rules it out.
+
+## Corrections
+- 2026-12-31: added a figure with the galaxy-subtracted image, the lens model and the DESI spectrum, and a note on a weak bump in that spectrum. The claim is unchanged: this is still a candidate.
