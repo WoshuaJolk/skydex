@@ -28,8 +28,8 @@ summary_rows:
     value: "564 of 588 submitted (Oct–Dec 2026)"
     dim: "71 with an MPC designation (catalog.csv, column mpc_designation)"
   - label: overlap
-    value: "37 also posted here by others · 29 in Wenhan Peng's Euclid list · 77 with nights in F. M. Giorgi's catalogue"
-    dim: "124 different objects, listed in catalog.csv, column also_reported_by"
+    value: "41 also posted here by others · 29 in Wenhan Peng's Euclid list · 77 with nights in F. M. Giorgi's catalogue"
+    dim: "128 different objects, listed in catalog.csv, column also_reported_by"
 viewer_data:
   export_pill: "588 TNOs and Centaurs · archival DECam, CFHT, HSC, Euclid · lead GCT0136 retrograde"
   orbits_file: findings/code/gct-archive-407-tnos/catalog.csv
@@ -203,7 +203,7 @@ data:
 known_check:
   date: "2026-12-31"
   sources: ["MPCORB.DAT and Distant.txt (MPC), MPC comet list, checked per object at registration (Oct–Dec 2026) with orbit fits counted", "MPC Distant.txt of 22 Dec 2026: joint Find_Orb fits with the published MPC positions", "Skydex findings (orbit and same-exposure position match, up to 2026-12-24; orbit match for the objects added on 2026-12-26)", "Euclid track list of Wenhan Peng, GitHub Atlantis138/euclid-ees-tno, 11 Dec 2026 (position match, 2026-12-22)", "Catalogue of F. M. Giorgi, Zenodo 25157200, 13 Dec 2026 (nights and orbits, 2026-12-24)", "Objects added on 2026-12-31: MPC orbit files, published positions and Skydex findings, checked per object between 2026-12-26 and 2026-12-31 (orbit fits counted for 23 of the 26)"]
-  result: "No identification with known numbered or designated objects at registration. 71 of the 588 have an MPC designation as of 24 Dec 2026: none of the 65 designations added on 22 Dec was in the MPC files I had up to 11 Dec 2026. GCT0556 is an exception: 2001 XU254 was already known and I had missed it because of one wrong position. 37 objects match candidates posted on Skydex by others, before or after mine, and 29 of my Euclid objects are in Wenhan Peng's earlier public list (see catalog.csv). 77 objects have nights that F. M. Giorgi linked first or also linked (Zenodo 25157200, 13 Dec 2026)."
+  result: "No identification with known numbered or designated objects at registration. 71 of the 588 have an MPC designation as of 24 Dec 2026: none of the 65 designations added on 22 Dec was in the MPC files I had up to 11 Dec 2026. GCT0556 is an exception: 2001 XU254 was already known and I had missed it because of one wrong position. 41 objects match candidates posted on Skydex by others, before or after mine, and 29 of my Euclid objects are in Wenhan Peng's earlier public list (see catalog.csv). 77 objects have nights that F. M. Giorgi linked first or also linked (Zenodo 25157200, 13 Dec 2026)."
 reported_to: "MPC: 564 of 588 submitted, Oct–Dec 2026 (71 of the 588 have an MPC designation, see catalog.csv). The other 24, added on 31 Dec 2026, not yet."
 ---
 
@@ -246,7 +246,7 @@ The identification check is a judgment based on counted orbit fits against the M
 - 9 more came from my own check of the whole catalog, with the same fit: GCT0042 = 2026 EU176, GCT0099 = 2026 KV9, GCT0100 = 2026 KF10, GCT0181 = 2026 EF176, GCT0214 = 2026 EZ178, GCT0249 = 2026 GP131, GCT0312 = 2026 EE178, GCT0314 = 2025 KK71, GCT0377 = 2026 GW131.
 The designation and the discovery credit are those recorded by the MPC. For GCT0168, GCT0274 and GCT0445 the MPC discovery exposure is earlier than my first one.
 
-Seventeen objects of this catalog were found independently by others, who published them or reported them to the MPC first or on the same day; they should be credited to them:
+Twenty-one objects of this catalog were found independently by others, who published them or reported them to the MPC first or on the same day; they should be credited to them:
 - Paul Barbaste ([decam-archive-tnos-mpc-2026-11-15](https://skydex.org/decam-archive-tnos-mpc-2026-11-15) and later findings): GCT0438 = PBT08 (MPC 2026-11-07), GCT0124 = PBFP08, GCT0261 = PBFE61, GCT0308 = PBFE27 (MPC 2026-11-15), GCT0253 = PBQ3P13, GCT0254 = PBQ3P08 (MPC 2026-11-17).
 - Nassim Louissi: GCT0463 = VRG52A (MPC 2026-12-10).
 - Marce Coll: GCT0280 = MC-KBO01, linked from isolated tracklets and sent to the MPC on 2026-12-10, the same day as my positions.
@@ -254,7 +254,7 @@ Seventeen objects of this catalog were found independently by others, who publis
 - Jinshuo Zhang and Jinbo Zhang ([decam-n1-nr22](https://skydex.org/decam-n1-nr22)): GCT0192 = NR22, published on 2026-12-13, the day I sent my positions to the MPC. 11 exposures are in common.
 - F. M. Giorgi: GCT0656 = FMG1071, first published in Giorgi's catalogue (Zenodo 25157200, 13 Dec 2026). Frank Liao also found it ([dso0035-fmg1071-hsc-decam-2016-2020](https://skydex.org/dso0035-fmg1071-hsc-decam-2016-2020), MPC 2026-12-18): 9 of my 11 positions are the same detections as Liao's.
 - Frank Liao ([d17n31-kbo-decam-2017](https://skydex.org/d17n31-kbo-decam-2017)): GCT0650 = D17N31 (MPC 2026-12-18). 19 of my 24 positions are the same detections of August 2017; those of June 2015 and June–July 2017 and the two-season orbit are mine.
-- Zesen Huang ([huang-decam-distant-body-candidates](https://skydex.org/huang-decam-distant-body-candidates)): GCT0538 = C142, GCT0555 = C092, GCT0715 = C148, GCT0719 = C030 and GCT0720 = C692. Huang's list was public first.
+- Zesen Huang ([huang-decam-distant-body-candidates](https://skydex.org/huang-decam-distant-body-candidates)): GCT0489 = C146, GCT0494 = C775, GCT0538 = C142, GCT0555 = C092, GCT0562 = C603, GCT0688 = C772, GCT0715 = C148, GCT0719 = C030 and GCT0720 = C692. Huang's list was public first.
 I have now compared the whole list with Giorgi's catalogue, which covers the same public DECam and Subaru images. 77 objects of mine have nights in it. For many of them I had only part of the orbit, and I extended it with my own measurements on nights that Giorgi had linked first: those extensions should be credited to Giorgi. The column also_reported_by gives Giorgi's identifier for each object.
 
 Each of the other matches was checked position by position (same-night rows within 5″). My later report of GCT0124 added its 2020–2024 DECam positions.
@@ -319,4 +319,4 @@ AI disclosure: the search, the fits and the checks were run with AI agents (Clau
 - 2026-12-28: +1 object, total 561: GCT0737, an extreme TNO (a ≈ 1,090 AU, uncertain, between 850 and 1,700; q 44.3 AU, i 2.4°), with its own page (gct0737). 18 of its 23 positions were submitted to the MPC today (submission 2026-12-28T09:47:38.823_0000CShe, accepted for processing). Orbital elements only, no positions.
 - 2026-12-29: +1 object, total 562: GCT0741, a Neptune Trojan at L4 (a 30.00 AU, e 0.072, i 29.8°), found in archival CFHT images of 2022 and then in Subaru images of 2014. The seven Neptune Trojans of the survey have their own page (gct-neptune-trojans-l4). All 44 positions were submitted to the MPC today (submission 2026-12-29T01:29:57.478_0000CSqT, accepted for processing). Orbital elements only, no positions.
 - 2026-12-31: +26 objects with orbits from 2 or more oppositions, total 588: GCT0713, GCT0716–GCT0734, GCT0738–GCT0740, GCT0746, GCT0747 and GCT0749; elements, arcs and number of positions are in catalog.csv. The most unusual are the detached objects GCT0713 (a 132.2 AU, q 40.5 AU, i 23.0°) and GCT0739 (a 123.5 AU, q 38.3 AU, i 29.6°); the largest is GCT0747 (H 5.2). GCT0723 (7:4), GCT0724 (4:3), GCT0731 (3:2) and GCT0749 (5:3) are in resonance with Neptune. GCT0719 and GCT0720 were published first by Zesen Huang (C030 and C692). The page said that all objects had been submitted to the MPC: of the 26 new ones only GCT0713 and GCT0716 have been, so the count is now 564 of 588. The row of GCT0741 is refreshed (47 positions on 13 nights, three oppositions; 44 of them were submitted). Apart from the credits below, no other row changed. Orbital elements only, no positions.
-- 2026-12-31: credit to Zesen Huang for three objects already in this catalogue, GCT0538 (C142), GCT0555 (C092) and GCT0715 (C148), which were public first in Huang's list (section Confidence and column also_reported_by).
+- 2026-12-31: credit to Zesen Huang for seven objects already in this catalogue, GCT0489 (C146), GCT0494 (C775), GCT0538 (C142), GCT0555 (C092), GCT0562 (C603), GCT0688 (C772) and GCT0715 (C148), which were public first in Huang's list (section Confidence and column also_reported_by).
