@@ -426,7 +426,7 @@ known_check:
     - "Web search for published lists of wrong plate classes"
   result: "No list of wrong colours found. Color Blind Date++ had already found five of these plates (mc00796, mc00827, mc00897, mc05116, mc40483) from their envelopes; they are marked in the table. Harvard's own comment field mentions a colour, filter or plate type for six more, quoted in the table."
 
-reported_to: "not yet"
+reported_to: "Emailed to the Harvard Plate Stacks on 2026-12-31; no answer yet."
 ---
 
 ## Plain-language summary
