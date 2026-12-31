@@ -1,9 +1,9 @@
 ---
 id: young-stars-long-eruptions-harvard
-name: "Long eruptions of four young stars on Harvard plates, 1917 to 1941"
+name: "Long eruptions of four young stars on Harvard plates, 1913 to 1941"
 batch_count: 4
-short_description: "Four young stars flared for years between 1917 and 1941, and one of them has stayed bright ever since"
-claim: "Harvard plates show long brightenings of four young stars, 0.7 to 0.9 kpc away. HBC 684 rose from about g 17 to 12.7 in 1938 to 1939 and faded over a decade. Gaia DR4 5326828382799152512 rose by more than 4 magnitudes in 1928 and faded over five years. CO Cas, listed as an irregular variable, was bright from 1917 to about 1936. IRAS 02224+7227, already a candidate FU Orionis star with an unknown start, brightened from g 16.6 in 1933 to 13.3 in 1941 and stayed bright. All four are candidate accretion outbursts; none has been confirmed as one."
+short_description: "Four young stars flared for years between 1913 and 1941, and one of them has stayed bright ever since"
+claim: "Harvard plates show long brightenings of four young stars, 0.7 to 0.9 kpc away. HBC 684 rose from about g 16.7 to 12.7 in 1938 to 1939 and faded over a decade. Gaia DR4 5326828382799152512 rose by more than 4 magnitudes in 1928 and faded over five years. CO Cas, listed as an irregular variable, was bright from 1913 or earlier to about 1936; the 1913 plates are from Heidelberg. IRAS 02224+7227, already a candidate FU Orionis star with an unknown start, brightened from g 16.6 in 1933 to 13.3 in 1941 and stayed bright. All four are candidate accretion outbursts; none has been confirmed as one."
 claim_type: new candidates
 kind: young-stellar-object-variable-event
 uat:
@@ -19,15 +19,15 @@ images:
   cutout: null
   cutouts:
     - src: findings/assets/young-stars-long-eruptions-harvard/a-hbc684-1936-08-10.webp
-      label: "HBC 684, 1936-08-10, below g 17.5"
+      label: "HBC 684, 1936-08-10, before the eruption"
     - src: findings/assets/young-stars-long-eruptions-harvard/b-hbc684-1939-05-23.webp
       label: "HBC 684, 1939-05-23, g 12.8"
     - src: findings/assets/young-stars-long-eruptions-harvard/c-vela-1928-03-20.webp
-      label: "Vela star, 1928-03-20, below g 17.3"
+      label: "Vela star, 1928-03-20, not seen, limit g 16.8"
     - src: findings/assets/young-stars-long-eruptions-harvard/d-vela-1929-03-29.webp
       label: "Vela star, 1929-03-29, g 12.8"
     - src: findings/assets/young-stars-long-eruptions-harvard/e-iras02224-1917-11-15.webp
-      label: "IRAS 02224+7227, 1917-11-15, below g 17.0"
+      label: "IRAS 02224+7227, 1917-11-15, not seen, limit g 16.7"
     - src: findings/assets/young-stars-long-eruptions-harvard/f-iras02224-1941-12-08.webp
       label: "IRAS 02224+7227, 1941-12-08, g 13.2"
     - src: findings/assets/young-stars-long-eruptions-harvard/g-cocas-1926-09-15.webp
@@ -51,16 +51,16 @@ identifiers:
 summary_rows:
   - label: "HBC 684"
     value: "g 14.5 on 24 June 1938, 12.8 in mid 1939, 14.5 in 1944 to 1946"
-    dim: "RA 286.79110, Dec +5.21967; absent on 27 deep plates of 1925 to 1937, g 16.8 on one"
+    dim: "RA 286.79110, Dec +5.21967; not catalogued on 27 deep plates of 1925 to 1937, g 16.8 on one; at about g 16.7 when plates are combined"
   - label: "Vela star, Gaia DR4 5326828382799152512"
     value: "g 14.1 on 13 December 1928, 12.8 on 29 March 1929, 17.5 in 1936"
-    dim: "RA 137.72749, Dec -48.18081; absent February to May 1928, limits to g 17.3"
+    dim: "RA 137.72749, Dec -48.18081; not seen on single plates of February to May 1928, limits about g 16.8"
   - label: "CO Cas"
-    value: "g 12.3 to 12.9 in November 1917, 11.1 on 15 September 1926, 15.5 in late 1936"
-    dim: "RA 35.59489, Dec +68.51309; the start is not covered well"
+    value: "g 12.6 on 3 December 1913, 12.3 to 12.9 in November 1917, 11.1 on 15 September 1926, 15.5 in late 1936"
+    dim: "RA 35.59489, Dec +68.51309; not seen in December 1902, limit about g 15.2; the start in between is not covered"
   - label: "IRAS 02224+7227"
     value: "g 16.6 on 11 December 1933, 14.2 in late 1938, 13.3 in late 1941"
-    dim: "RA 36.77310, Dec +72.68799; absent on 15 November 1917, limit g 17.0"
+    dim: "RA 36.77310, Dec +72.68799; not seen on 15 November 1917, limit about g 16.7"
   - label: "comparison stars"
     value: "56, median change at most 0.05 mag for each group of 14"
     dim: "bright years against quiet years; largest single change 0.15"
@@ -77,17 +77,23 @@ reproduce:
       label: "The 56 comparison stars in quiet and bright years"
     - path: findings/code/young-stars-long-eruptions-harvard/stars.csv
       label: "Positions and settings"
+    - path: findings/code/young-stars-long-eruptions-harvard/combined_plates.csv
+      label: "HBC 684 and the Vela star on the plates that were combined"
+    - path: findings/code/young-stars-long-eruptions-harvard/heidelberg_plates.csv
+      label: "CO Cas on two Heidelberg plates of 1913"
+    - path: findings/code/young-stars-long-eruptions-harvard/limits.csv
+      label: "Limits measured again, with each star's color taken into account"
     - path: findings/code/young-stars-long-eruptions-harvard/measure.py
       label: "Downloads the measurements and makes the tables"
-  data_inputs: "DASCH Data Release 7 (Harvard plates), ATLAS-REFCAT2 calibration; Gaia DR3 and DR4"
+  data_inputs: "DASCH Data Release 7 (Harvard plates), ATLAS-REFCAT2 calibration; Heidelberg Digitized Astronomical Plates (HDAP); Gaia DR3 and DR4"
 credit:
-  observed_by: "Harvard College Observatory (plates), digitised by DASCH"
+  observed_by: "Harvard College Observatory (plates), digitised by DASCH; Landessternwarte Heidelberg-Königstuhl (two plates of 1913), digitised by HDAP"
   measured_by: "DASCH pipeline; images inspected by an AI agent (Claude) working with Matt"
   found_by: "Eruptions: Matt, with an AI agent (Claude). CO Cas as a variable star: Hoffmeister (1936). IRAS 02224+7227 as an FU Orionis candidate: Kun et al. (2014)"
 data:
   survey: DASCH
   release: "DASCH DR7; Gaia DR3 and DR4"
-  usage_rules: "Public data. This work has made use of data provided by Digital Access to a Sky Century @ Harvard (DASCH), which has been partially supported by NSF grants AST-0407380, AST-0909073, and AST-1313370. Work on DASCH Data Release 7 received support from the Smithsonian American Women's History Initiative Pool. We acknowledge ESA Gaia and DPAC."
+  usage_rules: "Public data. This work has made use of data provided by Digital Access to a Sky Century @ Harvard (DASCH), which has been partially supported by NSF grants AST-0407380, AST-0909073, and AST-1313370. Work on DASCH Data Release 7 received support from the Smithsonian American Women's History Initiative Pool. This work made use of the HDAP which was produced at Landessternwarte Heidelberg-Königstuhl under grant No. 00.071.2005 of the Klaus-Tschira-Foundation. We acknowledge ESA Gaia and DPAC."
 known_check:
   date: "2026-12-31"
   sources:
@@ -129,16 +135,16 @@ viewer_data:
       - label: "CO Cas"
         style: points
         points:
-          [[1917.87, 12.29, 0.18], [1917.87, 12.58, 0.13], [1917.87, 12.94, 0.1], [1921.9, 14.67, 0.12], [1924.84, 12.23, 0.1], [1924.9, 13.02, 0.12], [1924.9, 13.05, 0.1], [1924.96, 12.59, 0.15],
-           [1924.96, 12.34, 0.16], [1925.76, 12.27, 0.25], [1925.8, 12.42, 0.31], [1925.8, 12.7, 0.1], [1925.95, 11.77, 0.11], [1925.95, 11.7, 0.1], [1925.95, 11.72, 0.18], [1926.7, 11.14, 0.24],
-           [1926.96, 13.08, 0.18], [1926.98, 13.15, 0.15], [1927.69, 13.41, 0.11], [1927.81, 13.21, 0.14], [1927.87, 12.84, 0.12], [1928.01, 12.7, 0.29], [1928.46, 13.3, 0.13], [1928.72, 13.74, 0.21],
-           [1928.72, 13.6, 0.13], [1928.72, 13.63, 0.1], [1928.77, 13.83, 0.17], [1928.86, 13.46, 0.11], [1928.86, 13.42, 0.14], [1928.87, 13.75, 0.29], [1928.87, 13.19, 0.11], [1929.01, 13.72, 0.1],
-           [1929.01, 13.68, 0.11], [1929.67, 12.64, 0.2], [1929.67, 12.5, 0.1], [1929.7, 12.18, 0.14], [1929.78, 12.63, 0.21], [1929.82, 12.75, 0.19], [1929.98, 12.91, 0.11], [1929.98, 13.07, 0.24],
-           [1930.72, 14.29, 0.14], [1930.77, 13.75, 0.42], [1930.8, 14, 0.15], [1931.71, 14.5, 0.35], [1931.86, 14.21, 0.16], [1931.99, 14.85, 0.22], [1932.74, 14.29, 0.3], [1933.73, 14.58, 0.1],
-           [1935.03, 14.53, 0.46], [1935.66, 14.26, 0.14], [1935.68, 14.46, 0.1], [1935.68, 14.22, 0.14], [1935.68, 14.15, 0.18], [1935.72, 14.32, 0.17], [1935.77, 13.46, 0.12], [1935.79, 13.77, 0.26],
-           [1935.9, 14.67, 0.15], [1935.97, 14.71, 0.18], [1936.8, 15.45, 0.18], [1936.95, 15.49, 0.15], [1938.82, 14.71, 0.23], [1938.98, 14.32, 0.22], [1941.74, 15.15, 0.18], [1941.74, 14.82, 0.17],
-           [1941.78, 15.48, 0.18], [1941.93, 15.37, 0.15], [1941.97, 15.03, 0.24], [1941.98, 15.26, 0.19], [1941.98, 14.83, 0.14], [1942.91, 15.41, 0.27], [1942.92, 15.21, 0.25], [1942.93, 15.43, 0.16],
-           [1942.93, 15.47, 0.14], [1943.9, 15.09, 0.12], [1944.63, 16.03, 0.2], [1944.73, 15.68, 0.13], [1944.74, 15.83, 0.37]]
+          [[1913.92, 12.63, 0.21], [1913.92, 12.61, 0.12], [1917.87, 12.29, 0.18], [1917.87, 12.58, 0.13], [1917.87, 12.94, 0.1], [1921.9, 14.67, 0.12], [1924.84, 12.23, 0.1], [1924.9, 13.02, 0.12],
+           [1924.9, 13.05, 0.1], [1924.96, 12.59, 0.15], [1924.96, 12.34, 0.16], [1925.76, 12.27, 0.25], [1925.8, 12.42, 0.31], [1925.8, 12.7, 0.1], [1925.95, 11.77, 0.11], [1925.95, 11.7, 0.1],
+           [1925.95, 11.72, 0.18], [1926.7, 11.14, 0.24], [1926.96, 13.08, 0.18], [1926.98, 13.15, 0.15], [1927.69, 13.41, 0.11], [1927.81, 13.21, 0.14], [1927.87, 12.84, 0.12], [1928.01, 12.7, 0.29],
+           [1928.46, 13.3, 0.13], [1928.72, 13.74, 0.21], [1928.72, 13.6, 0.13], [1928.72, 13.63, 0.1], [1928.77, 13.83, 0.17], [1928.86, 13.46, 0.11], [1928.86, 13.42, 0.14], [1928.87, 13.75, 0.29],
+           [1928.87, 13.19, 0.11], [1929.01, 13.72, 0.1], [1929.01, 13.68, 0.11], [1929.67, 12.64, 0.2], [1929.67, 12.5, 0.1], [1929.7, 12.18, 0.14], [1929.78, 12.63, 0.21], [1929.82, 12.75, 0.19],
+           [1929.98, 12.91, 0.11], [1929.98, 13.07, 0.24], [1930.72, 14.29, 0.14], [1930.77, 13.75, 0.42], [1930.8, 14, 0.15], [1931.71, 14.5, 0.35], [1931.86, 14.21, 0.16], [1931.99, 14.85, 0.22],
+           [1932.74, 14.29, 0.3], [1933.73, 14.58, 0.1], [1935.03, 14.53, 0.46], [1935.66, 14.26, 0.14], [1935.68, 14.46, 0.1], [1935.68, 14.22, 0.14], [1935.68, 14.15, 0.18], [1935.72, 14.32, 0.17],
+           [1935.77, 13.46, 0.12], [1935.79, 13.77, 0.26], [1935.9, 14.67, 0.15], [1935.97, 14.71, 0.18], [1936.8, 15.45, 0.18], [1936.95, 15.49, 0.15], [1938.82, 14.71, 0.23], [1938.98, 14.32, 0.22],
+           [1941.74, 15.15, 0.18], [1941.74, 14.82, 0.17], [1941.78, 15.48, 0.18], [1941.93, 15.37, 0.15], [1941.97, 15.03, 0.24], [1941.98, 15.26, 0.19], [1941.98, 14.83, 0.14], [1942.91, 15.41, 0.27],
+           [1942.92, 15.21, 0.25], [1942.93, 15.43, 0.16], [1942.93, 15.47, 0.14], [1943.9, 15.09, 0.12], [1944.63, 16.03, 0.2], [1944.73, 15.68, 0.13], [1944.74, 15.83, 0.37]]
       - label: "IRAS 02224+7227"
         style: points
         points:
@@ -152,25 +158,32 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Young stars sometimes swallow a burst of gas from the disk around them and shine many times brighter for months or decades. On Harvard's old sky photographs we found four young stars that did something like this between 1917 and 1941; one of them is still bright.
+Young stars sometimes swallow a burst of gas from the disk around them and shine many times brighter for months or decades. On Harvard's old sky photographs we found four young stars that did something like this between 1913 and 1941; one of them is still bright.
 
 ## Introduction
 FU Orionis outbursts last decades and EX Lupi outbursts months to a few years. Few of either kind are known, and few were recorded from start to finish, so dated old ones help show how often they happen.
 
 ## Methods
-We searched the DASCH light curves of 56,847 known and candidate young stars from SIMBAD, VSX and Gaia DR4 for stretches of at least 60 days when a star was far brighter than on other deep plates. The search finds known cases such as FU Ori, V1057 Cyg and EX Lup. We checked the strongest hits on the plate images, and 14 comparison stars around each find: they change by at most 0.05 mag in the median between quiet and bright years.
+We searched the DASCH light curves of 56,847 known and candidate young stars from SIMBAD, VSX and Gaia DR4 for stretches of at least 60 days when a star was far brighter than on other deep plates. The search finds known cases such as FU Ori, V1057 Cyg and EX Lup. We checked the strongest hits on the plate images, and 14 comparison stars around each find: they change by at most 0.05 mag in the median between quiet and bright years. For HBC 684 and the Vela star we also added plates together to look for the stars before they erupted, and we measured CO Cas on two plates from Heidelberg.
 
 ## Results
 | Star | Before | Brightest | After |
 |---|---|---|---|
-| HBC 684 | 16.8 or fainter, 1925 to 1937 | about 12.7, 1939 | 14.5 in 1944 to 1946 |
-| Gaia DR4 5326828382799152512 | below 17.3, spring 1928 | 12.8, 29 March 1929 | 14.4 in 1931, 15.4 in 1932, 17.5 in 1936 |
-| CO Cas | below 15.3, 1902 | 11.1, 15 September 1926 | 15.5 in late 1936 |
+| HBC 684 | about 16.7, 1914 to 1937 | about 12.7, 1939 | 14.5 in 1944 to 1946 |
+| Gaia DR4 5326828382799152512 | not seen to about 16.8, spring 1928 | 12.8, 29 March 1929 | 14.4 in 1931, 15.4 in 1932, 17.5 in 1936 |
+| CO Cas | not seen to about 15.2, 1902 | 11.1, 15 September 1926 | 15.5 in late 1936 |
 | IRAS 02224+7227 | 16.6, 11 December 1933 | about 13, from the 1940s on | still bright in 1989 |
+
+Combining plates shows two of the stars outside their eruptions. HBC 684 was at g 16.6 ± 0.25 on 21 plates of 1914 to 1929 and g 16.7 ± 0.15 on 10 plates of 1935 to August 1937, close to its modern g 16.5. So it was not yet rising ten months before it was first seen bright. The Vela star may be present on 29 plates of 1923 to early 1928, at g 17.5 to 17.8 depending on how the plates are averaged, but only at 3 to 4 sigma. It is clearly seen at g 17.5 ± 0.15 on 25 plates of 1938 to 1941, after the eruption.
+
+CO Cas was already at g 12.6 ± 0.2 on 3 December 1913, on two Heidelberg plates exposed at the same time through two lenses. It was not seen in December 1902, to about g 15.2, so the brightening began between those dates.
 
 HBC 684 has a peculiar spectrum (Rice et al. 2006, Prato et al. 2008), taken decades after the eruption. CO Cas also varied strongly while bright: it was at 14.7 in November 1921. At a Gaia distance of about 750 pc it is too faint for a pulsating giant.
 
 ## Discussion
 Brightness alone does not prove an accretion outburst. Clearing dust could explain part of the changes, above all in CO Cas, and for the three stars that faded we know of no spectrum from the bright years. Spectra of the Vela star and CO Cas today would be the best next test.
 
-Limits: g magnitudes are good to about 0.2. Plates before 1917 are too shallow to date the start of the CO Cas eruption, and a star 21 arcseconds from it blends with it on coarse plates. On the plate of 24 June 1938 every star, HBC 684 included, has a double image. Weaker cases were left out, among them Haro 4-456 (1914) and IRAS 18440+0052 (1930, 1938).
+Limits: g magnitudes are good to about 0.2. The limits listed in the archive do not allow for the color of a star, so they are too deep for red ones: by about 0.9 mag for HBC 684, 0.5 for the Vela star and 0.3 for IRAS 02224+7227. Harvard plates before 1917 are too shallow to date the start of the CO Cas eruption, and a star 21 arcseconds from it blends with it on coarse plates. On the plate of 24 June 1938 every star, HBC 684 included, has a double image. Weaker cases were left out, among them Haro 4-456 (1914) and IRAS 18440+0052 (1930, 1938).
+
+## Corrections
+- 2026-12-31: HBC 684 was visible before its eruption, at about g 16.7. The first version called it absent on 27 plates and "below g 17.5" on 10 August 1936, which was wrong: we had used the archive's plate limits, which do not allow for how red the star is. The limits for the other three stars were measured again and are now 0.1 to 0.5 mag brighter. Also added: CO Cas was already bright on 3 December 1913, four years earlier than we first reported, and the Vela star's brightness after its eruption.
