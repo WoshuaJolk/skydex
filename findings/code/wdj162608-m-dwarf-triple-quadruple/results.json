@@ -1,0 +1,37 @@
+{
+  "id": "wdj162608-m-dwarf-triple-quadruple",
+  "wd_source_id": "4438653541403499776",
+  "a_source_id": "4438653541403500416",
+  "verdict": "SURVIVES_FOR_DRAFT_SKYDEX",
+  "owed_checks": [],
+  "distance_pc": 84.5,
+  "outer_orbit": {
+    "period_days": 2345.0,
+    "e": 0.24,
+    "a0_mas": 4.09,
+    "dbic_vs_single": 10092.0,
+    "dbic_vs_jerk": 764.0
+  },
+  "inner_orbit": {
+    "period_days": 216.7,
+    "a0_mas": 0.406,
+    "dbic_vs_outer_only": 102.5,
+    "blind_dchi2": 133.2,
+    "null_max_dchi2_300": 29.4
+  },
+  "light_budget": {
+    "over_luminosity_mag": 1.18,
+    "p_both_dark": 0.007,
+    "p_ac_brown_dwarf_range": [
+      0.12,
+      0.17
+    ]
+  },
+  "outer_binding": {
+    "sep_arcsec": 9.258,
+    "sep_au": 784.0,
+    "dv_tan_kms": 0.56,
+    "v_esc_kms": 1.78,
+    "chance_alignment_expected": 1.55e-05
+  }
+}
