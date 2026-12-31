@@ -1,0 +1,10 @@
+source,checked_date_utc,rows_compared,radius_arcsec,matches_among_40
+"Skydex, all entries and follow-ups",2026-12-31,every file with a position in the field,1.5,0
+"Gaia DR4, sources flagged VARIABLE",2026-12-31,37029,0.5,0
+"OGLE-III, OGLE-IV, ESO VMC DR7 and Gaia DR3 variables",2026-12-30,49983,1.5,0
+"AAVSO VSX, MACHO, EROS-2, ASAS-SN, SIMBAD and Hubble Catalog of Variables",2026-12-30,26159,1.5,0
+"NED",2026-12-30,27990,0.5,0
+"DECam LMC variables (Franco et al. 2023), full list",2026-12-31,1266,1.5,0
+"Zenodo: Cao et al., Prashanth BN, N. Hernandez (both tables)",2026-12-31,52506,1.5,0
+"GitHub: scope-ml/roman, pmcao/illinisky, Aeterna sky monitor, roman-lmc-eclipses",2026-12-31,all tables with positions in the field,1.5,0
+"Hugging Face: vishnu597/roman-wfi-lmc-timeseries-variables (unvetted)",2026-12-30,4076,1.5,0
