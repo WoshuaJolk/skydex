@@ -106,7 +106,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the K2, Kepler and TESS missions and Gaia.
-23 of these 24 planets were first listed by 8 earlier sources; each is named in `catalog.csv`.
+23 of these 24 planets were first listed by 9 earlier sources; each is named in `catalog.csv`.
 My blind search found EPIC 246061904.91, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
@@ -123,3 +123,4 @@ Version 1.0.0, updated 2026-12-30: batch 9: 24 validated planets added or update
 - 2026-12-31: **KOI-7764.01 is withdrawn.** My rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. The chance of such noise is 6.85 percent here, above my limit of 1 percent. KOI-7764.01 returns to candidate status and may well be a real planet. The summary, the claim and the counts at the top now leave it out; the sections below the table describe the 24 planets as first published. `catalog.csv` has a new column `status`. The numbers and the reason are in the [record of the star](https://github.com/dlab-anton/validated-exoplanets/tree/main/stars/KOI-7764_TIC-137408113).
 - 2026-12-31: I had presented 1 planet as found only by my search, but someone else had listed the signal earlier: EPIC 228872473.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
 - 2026-12-31: The first source I named for EPIC 246061904.01, EPIC 246088339.01, EPIC 248018863.01, EPIC 248782482.01 and EPIC 249599275.01 was wrong; Dattilo et al. 2019 listed them earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2026-12-31: The first source I named for EPIC 210495066.01 was wrong; Rodríguez Martínez et al. 2019 (arXiv:1808.03652) listed it earlier. The first source I named for EPIC 248740571.01 was wrong; Dattilo et al. 2019 listed it earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

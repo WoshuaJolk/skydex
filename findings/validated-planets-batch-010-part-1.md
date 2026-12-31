@@ -119,3 +119,4 @@ Version 1.0.0, updated 2026-12-30: batch 10: 24 validated planets added or updat
 ## Corrections
 - 2026-12-31: I had presented 1 planet as found only by my search, but someone else had listed the signal earlier: EPIC 249476992.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
 - 2026-12-31: The first source I named for EPIC 245928102.01, EPIC 246290342.01, EPIC 246366798.01, EPIC 248740016.01, EPIC 248865761.01, EPIC 249401939.01 and EPIC 249731291.01 was wrong; Dattilo et al. 2019 listed them earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2026-12-31: The first source I named for EPIC 201639576.01, EPIC 220260084.01, EPIC 220400100.01 and EPIC 220616148.01 was wrong; Dattilo et al. 2019 listed them earlier. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
