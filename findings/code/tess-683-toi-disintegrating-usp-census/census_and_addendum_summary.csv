@@ -1,0 +1,9 @@
+section,key,n_tois,veto_free,tier_a_fwd,tier_a_rev,tier_a_inv,tier_b_fwd,tier_b_rev,tier_b_inv,pre_veto_shape,vetted_n,dust_tail_survivors,metric_z_asym,metric_dbic,metric_v_depth,metric_z_cent,note
+census,pass1_preregistered,683,380,0,2,0,38,33,34,3,44,0,,,,,Pre-registered catalog periods and durations; 56/683 geometry-guaranteed <15-stencil white-noise fallbacks
+census,pass2_posthoc_corrected,683,386,0,0,2,22,19,32,0,22,0,,,,,Post-hoc dur_h_hint=None + local linear P refinement + T0 re-anchoring; TOI-5367.01 inconclusive on S71 variability (joint Z=0.00)
+addendum,bd05_4868_ab_s55_s82,1,1,1,0,0,1,,,1,1,1,10.28,513.21,94.833,0.36,"Strictly separated positive benchmark (Hon et al. 2025, TIC 466376085, S55+S82 TESS-SPOC FFI); time-reversed Z=-9.97"
+addendum,toi1733_01_s20_s47_s60,1,0,0,0,0,0,,,0,1,0,0.29,-1.13,1.777,5.99,Strictly separated off-target FP confirmation (TFOP SG1 2020 file 55536; Hedges 2021 file 206553; Cacciapuoti et al. 2022)
+addendum,tic432012467_4sector_mixed,1,1,0,0,0,1,,,0,1,0,-0.56,-20.40,4.354,,Strictly separated external benchmark (Montalto 2022; 2026-12-27 Skydex posts); S61/S88 QLP lack centroids
+addendum,tic432012467_spoc_only_s7_s34,1,1,0,0,0,1,,,0,1,0,-0.89,,5.878,1.57,Strictly separated SPOC-only S7+S34 centroid check for TIC 432012467
+kepler_benchmark,kepler_1_of_277_gt1500ppm,277,,1,,,,,,,,,0.361,32.95,26.49,,Observed Kepler dwarf KOI fraction (>1500 ppm) stored in metric_z_asym (%); p(0) at non-FP N_eff=307 in metric_dbic (%); p(0) at all-683 N_eff=367.33 in metric_v_depth (%)
+kepler_benchmark,kepler_2_of_277_all,277,,2,,,,,,,,,0.722,10.81,6.98,,Observed Kepler dwarf KOI fraction (all) stored in metric_z_asym (%); p(0) at non-FP N_eff=307 in metric_dbic (%); p(0) at all-683 N_eff=367.33 in metric_v_depth (%)

@@ -1,0 +1,7 @@
+bound_id,chain,disclosure_status,subset,n_tois,neff,p5_neff,ul95_eff_pct,ul95_prod_pct,ul95_p5_pct,ul90_eff_pct
+pass1_prereg_all_683,pass1_preregistered,pre_registered,all_683,683,67.000000,25.5,4.372755,4.432135,11.084144,3.378311
+pass2_corrected_non_fp_566,pass2_posthoc_corrected,post_hoc_preferred_non_fp,non_FP,566,307.000000,247.0,0.971063,0.972119,1.205522,0.747222
+pass2_corrected_all_683,pass2_posthoc_corrected,post_hoc,all_683,683,367.333333,299.0,0.812219,0.812942,0.996915,0.624878
+pass2_corrected_fp_fa_117,pass2_posthoc_corrected,post_hoc,FP_FA,117,60.333333,50.0,4.844046,4.867118,5.815508,3.744531
+pass2_corrected_bright_183,pass2_posthoc_corrected,post_hoc,bright_T<=12.5_snr>=20,183,140.333333,125.5,2.112102,2.114758,2.358773,1.627409
+pass2_no_dur_hint_all_683,pass2_no_dur_hint_unrefined,post_hoc_unrefined,all_683,683,384.333333,315.5,0.776432,0.777057,0.945000,0.597320

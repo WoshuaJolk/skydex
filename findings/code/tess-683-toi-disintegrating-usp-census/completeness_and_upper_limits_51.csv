@@ -1,0 +1,52 @@
+signal_key,signal_label,chain_key,chain_label,injected_depth_ppm,tau_out,var_frac,vetofree_k,vetofree_n,vetofree_recovery_pct,vetoed_k,vetoed_n,pooled_k,pooled_n,pooled_recovery_pct,neff_all683,ul95_eff_pct
+bd05_twin,"BD+05 4868 Ab twin (14,000 ppm, tau=0.060, var=0.40)",pass1,Pass 1 pre-registered (census_hint),14000,0.060,0.40,3,36,8.3333,4,36,7,72,9.7222,67.000000,4.372755
+bd05_twin,"BD+05 4868 Ab twin (14,000 ppm, tau=0.060, var=0.40)",no_hint,Pass 2 no_dur_hint (unrefined),14000,0.060,0.40,21,36,58.3333,19,36,40,72,55.5556,384.333333,0.776432
+bd05_twin,"BD+05 4868 Ab twin (14,000 ppm, tau=0.060, var=0.40)",corrected,Pass 2 corrected chain,14000,0.060,0.40,19,36,52.7778,19,36,38,72,52.7778,367.333333,0.812219
+12000_0.030,"12,000 ppm, tau=0.030, var=0.35",pass1,Pass 1 pre-registered (census_hint),12000,0.030,0.35,9,36,25.0000,9,36,18,72,25.0000,153.666667,1.930621
+12000_0.030,"12,000 ppm, tau=0.030, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),12000,0.030,0.35,5,36,13.8889,7,36,12,72,16.6667,107.333333,2.752465
+12000_0.030,"12,000 ppm, tau=0.030, var=0.35",corrected,Pass 2 corrected chain,12000,0.030,0.35,5,36,13.8889,8,36,13,72,18.0556,124.333333,2.380641
+12000_0.055,"12,000 ppm, tau=0.055, var=0.35",pass1,Pass 1 pre-registered (census_hint),12000,0.055,0.35,1,36,2.7778,4,36,5,72,6.9444,39.666667,7.274128
+12000_0.055,"12,000 ppm, tau=0.055, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),12000,0.055,0.35,16,36,44.4444,13,36,29,72,40.2778,292.333333,1.019533
+12000_0.055,"12,000 ppm, tau=0.055, var=0.35",corrected,Pass 2 corrected chain,12000,0.055,0.35,15,36,41.6667,15,36,30,72,41.6667,282.333333,1.055453
+12000_0.085,"12,000 ppm, tau=0.085, var=0.35",pass1,Pass 1 pre-registered (census_hint),12000,0.085,0.35,24,36,66.6667,19,36,43,72,59.7222,452.000000,0.660581
+12000_0.085,"12,000 ppm, tau=0.085, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),12000,0.085,0.35,22,36,61.1111,21,36,43,72,59.7222,396.333333,0.753012
+12000_0.085,"12,000 ppm, tau=0.085, var=0.35",corrected,Pass 2 corrected chain,12000,0.085,0.35,22,36,61.1111,21,36,43,72,59.7222,396.333333,0.753012
+12000_pooled,"12,000 ppm, pooled 3-tau average",pass1,Pass 1 pre-registered (census_hint),12000,pooled,0.35,34,108,31.4815,32,108,66,216,30.5556,215.111111,1.382992
+12000_pooled,"12,000 ppm, pooled 3-tau average",no_hint,Pass 2 no_dur_hint (unrefined),12000,pooled,0.35,43,108,39.8148,41,108,84,216,38.8889,265.333333,1.122695
+12000_pooled,"12,000 ppm, pooled 3-tau average",corrected,Pass 2 corrected chain,12000,pooled,0.35,42,108,38.8889,44,108,86,216,39.8148,267.666667,1.112963
+6000_0.030,"6,000 ppm, tau=0.030, var=0.35",pass1,Pass 1 pre-registered (census_hint),6000,0.030,0.35,2,36,5.5556,2,36,4,72,5.5556,36.666667,7.845327
+6000_0.030,"6,000 ppm, tau=0.030, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),6000,0.030,0.35,2,36,5.5556,1,36,3,72,4.1667,28.000000,10.146574
+6000_0.030,"6,000 ppm, tau=0.030, var=0.35",corrected,Pass 2 corrected chain,6000,0.030,0.35,2,36,5.5556,1,36,3,72,4.1667,28.000000,10.146574
+6000_0.055,"6,000 ppm, tau=0.055, var=0.35",pass1,Pass 1 pre-registered (census_hint),6000,0.055,0.35,0,36,0.0000,0,36,0,72,0.0000,0.000000,
+6000_0.055,"6,000 ppm, tau=0.055, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),6000,0.055,0.35,9,36,25.0000,5,36,14,72,19.4444,152.333333,1.947353
+6000_0.055,"6,000 ppm, tau=0.055, var=0.35",corrected,Pass 2 corrected chain,6000,0.055,0.35,9,36,25.0000,5,36,14,72,19.4444,150.000000,1.977344
+6000_0.085,"6,000 ppm, tau=0.085, var=0.35",pass1,Pass 1 pre-registered (census_hint),6000,0.085,0.35,19,36,52.7778,15,36,34,72,47.2222,353.000000,0.845059
+6000_0.085,"6,000 ppm, tau=0.085, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),6000,0.085,0.35,15,36,41.6667,12,36,27,72,37.5000,297.000000,1.003594
+6000_0.085,"6,000 ppm, tau=0.085, var=0.35",corrected,Pass 2 corrected chain,6000,0.085,0.35,15,36,41.6667,13,36,28,72,38.8889,291.000000,1.024180
+6000_pooled,"6,000 ppm, pooled 3-tau average",pass1,Pass 1 pre-registered (census_hint),6000,pooled,0.35,21,108,19.4444,17,108,38,216,17.5926,129.888889,2.279987
+6000_pooled,"6,000 ppm, pooled 3-tau average",no_hint,Pass 2 no_dur_hint (unrefined),6000,pooled,0.35,26,108,24.0741,18,108,44,216,20.3704,159.111111,1.865179
+6000_pooled,"6,000 ppm, pooled 3-tau average",corrected,Pass 2 corrected chain,6000,pooled,0.35,26,108,24.0741,19,108,45,216,20.8333,156.333333,1.898003
+3000_0.030,"3,000 ppm, tau=0.030, var=0.35",pass1,Pass 1 pre-registered (census_hint),3000,0.030,0.35,1,36,2.7778,0,36,1,72,1.3889,17.000000,16.156611
+3000_0.030,"3,000 ppm, tau=0.030, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),3000,0.030,0.35,1,36,2.7778,1,36,2,72,2.7778,7.333333,33.535947
+3000_0.030,"3,000 ppm, tau=0.030, var=0.35",corrected,Pass 2 corrected chain,3000,0.030,0.35,1,36,2.7778,0,36,1,72,1.3889,1.333333,89.426287
+3000_0.055,"3,000 ppm, tau=0.055, var=0.35",pass1,Pass 1 pre-registered (census_hint),3000,0.055,0.35,0,36,0.0000,0,36,0,72,0.0000,0.000000,
+3000_0.055,"3,000 ppm, tau=0.055, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),3000,0.055,0.35,3,36,8.3333,3,36,6,72,8.3333,43.666667,6.630417
+3000_0.055,"3,000 ppm, tau=0.055, var=0.35",corrected,Pass 2 corrected chain,3000,0.055,0.35,3,36,8.3333,3,36,6,72,8.3333,43.666667,6.630417
+3000_0.085,"3,000 ppm, tau=0.085, var=0.35",pass1,Pass 1 pre-registered (census_hint),3000,0.085,0.35,13,36,36.1111,9,36,22,72,30.5556,209.333333,1.420891
+3000_0.085,"3,000 ppm, tau=0.085, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),3000,0.085,0.35,9,36,25.0000,8,36,17,72,23.6111,162.666667,1.824784
+3000_0.085,"3,000 ppm, tau=0.085, var=0.35",corrected,Pass 2 corrected chain,3000,0.085,0.35,10,36,27.7778,8,36,18,72,25.0000,166.333333,1.784920
+3000_pooled,"3,000 ppm, pooled 3-tau average",pass1,Pass 1 pre-registered (census_hint),3000,pooled,0.35,14,108,12.9630,9,108,23,216,10.6481,75.444444,3.892977
+3000_pooled,"3,000 ppm, pooled 3-tau average",no_hint,Pass 2 no_dur_hint (unrefined),3000,pooled,0.35,13,108,12.0370,12,108,25,216,11.5741,71.222222,4.118944
+3000_pooled,"3,000 ppm, pooled 3-tau average",corrected,Pass 2 corrected chain,3000,pooled,0.35,14,108,12.9630,11,108,25,216,11.5741,70.444444,4.163461
+1500_0.030,"1,500 ppm, tau=0.030, var=0.35",pass1,Pass 1 pre-registered (census_hint),1500,0.030,0.35,0,36,0.0000,0,36,0,72,0.0000,0.000000,
+1500_0.030,"1,500 ppm, tau=0.030, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),1500,0.030,0.35,0,36,0.0000,1,36,1,72,1.3889,8.666667,29.224792
+1500_0.030,"1,500 ppm, tau=0.030, var=0.35",corrected,Pass 2 corrected chain,1500,0.030,0.35,0,36,0.0000,0,36,0,72,0.0000,0.000000,
+1500_0.055,"1,500 ppm, tau=0.055, var=0.35",pass1,Pass 1 pre-registered (census_hint),1500,0.055,0.35,0,36,0.0000,0,36,0,72,0.0000,0.000000,
+1500_0.055,"1,500 ppm, tau=0.055, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),1500,0.055,0.35,0,36,0.0000,3,36,3,72,4.1667,19.000000,14.586850
+1500_0.055,"1,500 ppm, tau=0.055, var=0.35",corrected,Pass 2 corrected chain,1500,0.055,0.35,0,36,0.0000,3,36,3,72,4.1667,19.000000,14.586850
+1500_0.085,"1,500 ppm, tau=0.085, var=0.35",pass1,Pass 1 pre-registered (census_hint),1500,0.085,0.35,3,36,8.3333,5,36,8,72,11.1111,85.666667,3.436527
+1500_0.085,"1,500 ppm, tau=0.085, var=0.35",no_hint,Pass 2 no_dur_hint (unrefined),1500,0.085,0.35,3,36,8.3333,4,36,7,72,9.7222,51.000000,5.704795
+1500_0.085,"1,500 ppm, tau=0.085, var=0.35",corrected,Pass 2 corrected chain,1500,0.085,0.35,2,36,5.5556,4,36,6,72,8.3333,49.666667,5.853373
+1500_pooled,"1,500 ppm, pooled 3-tau average",pass1,Pass 1 pre-registered (census_hint),1500,pooled,0.35,3,108,2.7778,5,108,8,216,3.7037,28.555556,9.959347
+1500_pooled,"1,500 ppm, pooled 3-tau average",no_hint,Pass 2 no_dur_hint (unrefined),1500,pooled,0.35,3,108,2.7778,8,108,11,216,5.0926,26.222222,10.795975
+1500_pooled,"1,500 ppm, pooled 3-tau average",corrected,Pass 2 corrected chain,1500,pooled,0.35,2,108,1.8519,7,108,9,216,4.1667,22.888889,12.267828
