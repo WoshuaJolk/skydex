@@ -4,7 +4,7 @@ name: Gaia DR4 companion search of 1542 LIFE M dwarfs within 20 pc, with mass li
 short_description: Gaia DR4 search for unseen companions of the 1542 LIFE target-list M dwarfs within 20 pc, with limits for 1197
 claim: Gaia DR4 epoch astrometry would have detected, with 90% completeness, a dark companion (e up to 0.5, isotropic
   orientation) above a median 1.0 M_J at 243 d and 0.51 M_J at 854 d around the 1197 LIFE M-dwarf targets within 20 pc
-  without a detection above our thresholds (0.52 M_J and at most 0.3 M_J for the 139 within 10 pc). None of the 17 vetted detections not already
+  without a detection above our thresholds (0.52 M_J and at most 0.3 M_J for the 139 within 10 pc). None of the 12 vetted detections not already
   known as DR4 solutions, flagged binaries, blends or pair members, or DR4 nearby-star accelerators is a new companion with a
   constrained orbit.
 claim_type: null-result
@@ -39,11 +39,11 @@ summary_rows:
   value: 1.0 / 0.51 M_J
   dim: 'Within 10 pc: 0.52 / at most 0.3 M_J (grid floor); dark companion, e up to 0.5; amendment 3 post hoc'
 - label: Detections
-  value: '345 (191 with DR4 non-single-star solutions)'
+  value: '345 (216 in the DR4 tables of orbits, accelerations or multiple motions; corrected 31 December 2026)'
   dim: '289 pass vetting; perspective acceleration explains 10 (Barnard, Kapteyn, Teegarden...)'
 - label: New companions
   value: none claimed
-  dim: 'Unexplained signals: G 205-47, StM 193, V1274 Her (unconstrained orbits), suspected binaries LP 440-17 and LEHPM 3115, six possible blends and 15 quick-checked binaries with unmatched orbit fits; false alarms up to about 1% per star'
+  dim: 'Unexplained signals: G 205-47, StM 193, V1274 Her (unconstrained orbits), suspected binaries LP 440-17 (DR4 lists a weak orbit) and LEHPM 3115, six possible blends (DR4 lists four as bound pairs) and 9 quick-checked binaries with unmatched orbit fits; false alarms up to about 1% per star'
 reproduce:
   command: python3 findings/code/gaia-dr4-life-m-dwarf-companion-limits/verify.py findings/code/gaia-dr4-life-m-dwarf-companion-limits findings/gaia-dr4-life-m-dwarf-companion-limits.md
   files:
@@ -53,8 +53,12 @@ reproduce:
     label: Per-star M90 and M50 on the 30-3000 d period grid
   - path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/vetting.csv
     label: Vetting of all 345 detections
+  - path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/nss_multiple_orbits.csv
+    label: The 44 sample stars in DR4's tables of multiple solutions (correction)
+  - path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/nss_other_tables.csv
+    label: The 59 other detections in DR4's tables of resolved pairs and velocity trends (correction)
   data_inputs: LIFE target database (Menti et al. 2024, arXiv 2410.23892; life_td.star_basic, GAVO TAP); Gaia DR4 EPOCH_ASTROMETRY from the Gaia DataLink
-    service; DR4 gaia_source, nss_two_body_orbit, nss_acceleration_astro and nearest_stars_dynamics.
+    service; DR4 gaia_source, nss_two_body_orbit, nss_acceleration_astro, nss_multiple_orbits, nss_resolved_pair (each with its supplement), nss_non_linear_spectro, nss_vim_fl and nearest_stars_dynamics.
 credit:
   observed_by: ESA Gaia Mission (DR4)
   measured_by: AI-assisted archival analysis (Claude)
@@ -77,13 +81,24 @@ known_check:
   - Ghavami 2026 (Zenodo 10.5281/zenodo.25138179), DR4 orbit search of 26,588 stars within 50 pc (36 signals not in DR4 tables; in this sample only GJ 3512 b, none of the 17) and the DR4 error excess of red dwarfs after mid-2018
   - 'Skydex companion entries for sample stars (gaia-dr4-fifteen-exoplanet-astrometric-orbits, gj-1128-gaia-dr4-cold-jupiter, lp-368-128-gaia-carmenes-jwst, lp-768-113-b, upm-j1358-2752, elg-25-j103239): all six stars are detected here with DR4 non-single-star solutions, none among the 17'
   - For the 17 fully checked detections, SIMBAD and VizieR (CfA mirrors), Gaia DR3, arXiv and the NASA Exoplanet Archive
-  result: No per-star DR4 detection limits for the LIFE M dwarfs found, except the TRAPPIST-1 entry and the census entry's limits for four known planets. Of the 17 fully checked detections, 12 are known
+  result: No per-star DR4 detection limits for the LIFE M dwarfs found, except the TRAPPIST-1 entry and the census entry's limits for four known planets. Of the 17 fully checked detections (5 have DR4 solutions, see Correction), 12 are known
     binaries or companion hosts, 2 are suspected binaries, and 3 (G 205-47, StM 193, V1274 Her) have no confirmed
     companion.
 reported_to: not yet
 ---
 
 ## Evidence
+
+**Correction (31 December 2026).** We had not queried all of DR4's non-single-star tables. Those of stars
+with more than one motion (nss_multiple_orbits and its supplement) list 25 of the 154 detections that we had given as
+having no DR4 solution, and six stars without a detection (nss_multiple_orbits.csv). The counts below now include them;
+"non-single-star solution" below means an entry in the tables of two-body orbits, accelerations or multiple motions.
+We also looked up the other 129 detections in DR4's remaining tables: 57 are in those of resolved pairs and two in that
+of velocity trends (nss_other_tables.csv);
+G 205-47, StM 193 and V1274 Her, the three without a confirmed companion, are in none of them. The limits, the thresholds and the conclusion are unchanged. Of the orbits with multiple motions, 14 are strong
+(significance above 20, periods of 30-3000 d); our search had detected all 14 stars, each at a period within 10% of
+DR4's. The others have lower significance (down to 0.7) or periods of 1-18 d, so a listing does not always explain our
+signal.
 
 **Sample and search.** The LIFE target database lists 1558 M dwarfs within 20 pc with G 6-16 and a Gaia DR3
 identifier; 1546 have a DR4 source and 1542 have the 20 transits needed. For each star the DR4 along-scan epochs were
@@ -100,41 +115,44 @@ than about 41 transits could not be detected by it. It was replaced, after the r
 taken from the controls (amendment 3); the superseded run had 283 detections. The pre-registered acceleration check
 failed (49 of 68 agree, against the DR4 acceleration-only model); it now compares against the DR4 model with jerk, the
 same model as ours (amendment 4). The pre-registered split-halves test, with formal errors, passed only 27 of 65 stars
-with DR4 orbits (236 detections vetted, 105 of them without a DR4 non-single-star solution); its errors are now scaled
+with orbits in DR4's two-body tables (236 detections vetted, 90 of them without a DR4 non-single-star solution); its errors are now scaled
 to the residuals of each half (amendment 6).
 
 **Calibration.** 1 of 364 control M dwarfs at 20-30 pc exceeds a threshold, the most the pre-registered check allows;
 false alarms are therefore bounded at about 1% per star, not zero, and the controls are cleaner (RUWE below 1.4) than
-the targets. All 48 targets with a significant DR4 orbit at 30-3000 d are detected, 46 at a period within 10% of
-DR4's. For 60 of 68 stars within 10 pc with a significant DR4 acceleration (Gaia Collaboration, Kervella et al.
+the targets. All 48 targets with a significant orbit at 30-3000 d in DR4's two-body tables are detected, 46 at a
+period within 10% of DR4's; so are ten more that have one only in the multiple-motion tables, all within 10%. For 60 of 68 stars within 10 pc with a significant DR4 acceleration (Gaia Collaboration, Kervella et al.
 2026), our acceleration agrees within 3 sigma.
 
 **Limits.** For every star, 1920 simulated dark companions (12 periods from 30 to 3000 d x 10 masses, 0.3-80 M_J, e
 up to 0.5) were added to its real data and searched with the same rule. At each period, M90 is the mass at which 90% are detected. For
-the 1197 stars without a detection (60 of them have DR4 non-single-star solutions our thresholds did not reach) the
+the 1197 stars without a detection (66 of them have DR4 non-single-star solutions that we did not detect) the
 median M90 is 1.0 M_J at 243 d and 0.51 M_J at 854 d (the grid periods); within
 10 pc it is 0.52 M_J and the 0.3 M_J grid floor. Sensitivity drops near a one-year period, where an orbit mimics
 parallax. Stars with and without a LIFE binary flag have the same medians (1.01 / 0.50 and 1.00 / 0.51 M_J); 38% and 11% of
 them are detected. Per-star limits on the full period grid are in limits_grid.csv.
 
-**Detections.** 345 stars pass a threshold; 191 have DR4 non-single-star solutions. Vetting used a time-block
+**Detections.** 345 stars pass a threshold; 216 have DR4 non-single-star solutions. Vetting used a time-block
 jackknife, a scan-angle model, split halves and perspective acceleration from the DR4 radial velocity; 289 pass.
-Perspective acceleration explains 10, among them Barnard's, Kapteyn's and Teegarden's stars. Of the 122 vetted
-detections without a DR4 non-single-star solution, the 17 not already flagged as binaries, blends, pair members or DR4
-nearby-star accelerators were checked against the literature in full. Twelve are known binaries or companion hosts (G 250-34
-only through astrometric acceleration, e.g. Brandt 2021); RX J0448.7+1003 (981 d against a published 983 d) and GJ 649 (595 d against the 598-605 d of its radial-velocity planet,
+Perspective acceleration explains 10, among them Barnard's, Kapteyn's and Teegarden's stars. Of the 99 vetted
+detections without a DR4 non-single-star solution, 12 are not already flagged as binaries, blends, pair members or DR4
+nearby-star accelerators. These 12, and five more that do have DR4 solutions (LP 440-17, RX J0448.7+1003, L 106-15,
+LP 716-10 and LSR J1809-0219), were checked against the literature in full. Of the 17, twelve are known binaries or companion hosts (G 250-34
+only through astrometric acceleration, e.g. Brandt 2021); RX J0448.7+1003 (981 d against a published 983 d; DR4 gives 913 +- 12 d) and GJ 649 (595 d against the 598-605 d of its radial-velocity planet,
 which also has an ESA DR4 known-system fit; our e is at the bound) are recovered at their known periods. LP 440-17 and LEHPM 3115 are
-suspected binaries. G 205-47, StM 193 and V1274 Her have no confirmed companion; their orbits are unconstrained (e at
+suspected binaries; for LP 440-17 DR4 lists a weak 83-d orbit (significance 5.1, eccentricity not measured) with a
+changing acceleration. G 205-47, StM 193 and V1274 Her have no confirmed companion; their orbits are unconstrained (e at
 the 0.95 bound, periods beyond each star's data span) and they are not claimed as companions.
 Notes on individual fits are in prior_claims.md.
 
-**Not fully checked.** The other 105 vetted detections got only a quick check (a known binary, blend, pair or DR4
+**Not fully checked.** The other 87 vetted detections got only a quick check (a known binary, blend, pair or DR4
 nearby-star acceleration).
 That does not exclude an inner companion: for some, the known companion is too wide to give the fitted orbit (e.g.
-CD-42 15640A, 461 d, with its companion at 3.0"). Six have only a second DR4 source within 2" and no literature
+FBS 0444-113B, 169 d, with its companion at 1.5"). For 14 of the 87, DR4's pair model leaves an acceleration that the
+visible pair does not explain, which DR4 reads as a likely third body. Six have only a second DR4 source within 2" and no literature
 companion: UPM J0151+4652, L 744-10, LP 846-7, L 108-87, L 159-126 and PM J21142-7633; their signals may come from the
-blend. In all, 15 quick-checked detections have fits with periods below 1800 d and e below 0.95 that were not
-compared with a published orbit. The 32 detections without a DR4 solution that fail vetting were not checked against
+blend, but DR4 lists four of them (all except L 108-87 and L 159-126) as bound pairs. In all, 7 quick-checked detections have fits with periods below 1800 d and e below 0.95 that were not
+compared with a published orbit; two with DR4 orbits (G 165-61 and G 78-28) have fits that differ from DR4's by more than 10%. The 30 detections without a DR4 solution that fail vetting were not checked against
 the literature. See prior_claims.md.
 
 **Caveats.** Companions are assumed dark, so limits and masses are underestimates for luminous companions. Injected

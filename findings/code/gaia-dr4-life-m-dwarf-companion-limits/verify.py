@@ -16,9 +16,18 @@ FM, BODY = norm(fm), norm(body)
 fails = 0
 
 
+with open(os.path.join(att, "nss_multiple_orbits.csv"), newline="", encoding="utf-8") as _f:
+    MULT = {r["source_id"]: r for r in csv.DictReader(_f)}  # DR4 tables not queried at first (correction of 2026-12-31)
+
+
 def rows(name):
+    """The bundled tables hold the DR4 status of 2026-12-16; stars of the two later tables are marked here."""
     with open(os.path.join(att, name), newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        out = list(csv.DictReader(f))
+    for r in out:
+        if r.get("nss_types") == "" and r["source_id"] in MULT:
+            r["nss_types"] = "multiple"
+    return out
 
 
 def check(label, ok, detail):
@@ -59,7 +68,7 @@ check("claim type and status", fmfield("claim_type") == "null-result" and fmfiel
 c1 = ("claim: Gaia DR4 epoch astrometry would have detected, with 90% completeness, a dark companion (e up to 0.5, isotropic "
       "orientation) above a median 1.0 M_J at 243 d and 0.51 M_J at 854 d around the 1197 LIFE M-dwarf targets within 20 pc "
       "without a detection above our thresholds (0.52 M_J and at most 0.3 M_J for the 139 within 10 pc).")
-c2 = ("None of the 17 vetted detections not already known as DR4 solutions, flagged binaries, blends or pair members, or DR4 nearby-star "
+c2 = ("None of the 12 vetted detections not already known as DR4 solutions, flagged binaries, blends or pair members, or DR4 nearby-star "
       "accelerators is a new companion with a constrained orbit.")
 
 # sample
@@ -85,7 +94,7 @@ check("K0", (k0["n_controls"], k0["exceed"], k0["max_allowed"], k0["passed"]) ==
               "false alarms are therefore bounded at about 1% per star, not zero, and the controls are cleaner (RUWE below 1.4) than the targets.")
       and inf("false alarms up to about 1% per star"), f"{k0['exceed']}/{k0['n_controls']}")
 check("PC1", (p1["n"], p1["detected"], p1["P_within10"]) == (48, 48, 46)
-      and inb("All 48 targets with a significant DR4 orbit at 30-3000 d are detected, 46 at a period within 10% of DR4's."), "48/48, 46")
+      and inb("All 48 targets with a significant orbit at 30-3000 d in DR4's two-body tables are detected, 46 at a period within 10% of DR4's; so are ten more that have one only in the multiple-motion tables, all within 10%."), "48/48, 46")
 pm = rows("pc2_models.csv")
 n_acc = sum(F(r["z_accjerk_vs_acc"]) <= 3 for r in pm)
 n_jrk = sum(F(r["z_accjerk_vs_jrk"]) <= 3 for r in pm)
@@ -128,7 +137,7 @@ b1, b2 = med([F(r["M90_P243_MJ"]) for r in nd10]), med([F(r["M90_P854_MJ"]) for 
 check("limits: counts and medians", same and (len(nd), len(nd10)) == (1197, 139) and round(a1, 1) == 1.0 and round(a2, 2) == 0.51
       and round(b1, 2) == 0.52 and b2 <= 0.3 + 1e-6 and inf(c1) and inf("- label: Median M90 at 243 d / 854 d", "value: 1.0 / 0.51 M_J",
       "dim: 'Within 10 pc: 0.52 / at most 0.3 M_J (grid floor); dark companion, e up to 0.5; amendment 3 post hoc'")
-      and inb("For the 1197 stars without a detection (60 of them have DR4 non-single-star solutions our thresholds did not reach) the median M90 is 1.0 M_J at 243 d and 0.51 M_J at 854 d (the grid periods); within 10 pc it is 0.52 M_J and the 0.3 M_J grid floor."),
+      and inb("For the 1197 stars without a detection (66 of them have DR4 non-single-star solutions that we did not detect) the median M90 is 1.0 M_J at 243 d and 0.51 M_J at 854 d (the grid periods); within 10 pc it is 0.52 M_J and the 0.3 M_J grid floor."),
       f"{a1:.3f}/{a2:.3f}; within 10 pc {b1:.3f}/{b2:.3f}")
 ok = True
 # each series: its label line, then style, then its points line; the label names the stratum the points must match
@@ -163,7 +172,7 @@ def strat(flag):
     return (round(med([F(r["M90_P243_MJ"]) for r in n_]), 2), round(med([F(r["M90_P854_MJ"]) for r in n_]), 2),
             round(100 * sum(T(r["detected"]) for r in s) / len(s)))
 sT, sF = strat(True), strat(False)
-check("NSS among non-detections; binary-flag strata", nd_nss == 60 and sT == (1.01, 0.50, 38) and sF == (1.0, 0.51, 11)
+check("NSS among non-detections; binary-flag strata", nd_nss == 66 and sT == (1.01, 0.50, 38) and sF == (1.0, 0.51, 11)
       and inb("Stars with and without a LIFE binary flag have the same medians (1.01 / 0.50 and 1.00 / 0.51 M_J); 38% and 11% of them are detected."),
       f"{nd_nss}; flag {sT}, no flag {sF}")
 # flag rule (diag/curv_trigger.py): for either statistic, real S >= 0.85 T and >= 10% of the small short-period injections pass
@@ -191,19 +200,21 @@ nv, nv_w = sum(vet(r, "K2b_p") for r in v), sum(vet(r, "K2b_p_formal") for r in 
 nv_w_non = sum(vet(r, "K2b_p_formal") and r["nss_types"] == "" for r in v)
 orbn = [r for r in v if "Orbital" in r["nss_types"] and r["K2b_p"] != ""]
 k6 = [r["name"] for r in v if r["K6"] == "FAIL"]
-check("detections and vetting", (fin["n_detections"], fin["n_detections_with_nss"], len(v), nv) == (345, 191, 345, 289)
-      and inb("345 stars pass a threshold; 191 have DR4 non-single-star solutions.", "split halves and perspective acceleration from the DR4 radial velocity; 289 pass.")
-      and inf("value: '345 (191 with DR4 non-single-star solutions)'", "dim: '289 pass vetting; perspective acceleration explains 10 (Barnard, Kapteyn, Teegarden...)'"),
+check("detections and vetting", (fin["n_detections"], fin["n_detections_with_nss"], sum(r["nss_types"] != "" for r in v), len(v), nv) == (345, 191, 216, 345, 289)
+      and inb("345 stars pass a threshold; 216 have DR4 non-single-star solutions.", "split halves and perspective acceleration from the DR4 radial velocity; 289 pass.")
+      and inf("value: '345 (216 in the DR4 tables of orbits, accelerations or multiple motions; corrected 31 December 2026)'", "dim: '289 pass vetting; perspective acceleration explains 10 (Barnard, Kapteyn, Teegarden...)'"),
       f"{fin['n_detections']}, {fin['n_detections_with_nss']}, vetted {nv}")
 check("perspective", len(k6) == 10 and any("Barnard" in n for n in k6) and "HD  33793" in k6 and any("Teegarden" in n for n in k6)
       and inb("Perspective acceleration explains 10, among them Barnard's, Kapteyn's and Teegarden's stars."), "10 (Kapteyn's star = HD 33793)")
 nf, ns_ = sum(F(r["K2b_p_formal"]) > 0.0027 for r in orbn), sum(F(r["K2b_p"]) > 0.0027 for r in orbn)
-check("split halves as pre-registered", (nf, ns_, len(orbn), nv_w, nv_w_non) == (27, 60, 65, 236, 105)
-      and inb("The pre-registered split-halves test, with formal errors, passed only 27 of 65 stars with DR4 orbits (236 detections vetted, 105 of them without a DR4 non-single-star solution);"),
+check("split halves as pre-registered", (nf, ns_, len(orbn), nv_w, nv_w_non) == (27, 60, 65, 236, 90)
+      and inb("The pre-registered split-halves test, with formal errors, passed only 27 of 65 stars with orbits in DR4's two-body tables (236 detections vetted, 90 of them without a DR4 non-single-star solution);"),
       f"formal {nf}/65, scaled {ns_}/65; written rule vetted {nv_w} ({nv_w_non} non-NSS)")
 c = rows("candidates.csv")
-cs = [r for r in c if T(r["vet_scaled"])]
-full = [r for r in cs if r["cls"] in ("clean", "unconstrained_fit")]
+cs0 = [r for r in c if T(r["vet_scaled"])]  # as of 2026-12-16
+cs = [r for r in cs0 if r["source_id"] not in MULT]
+full0 = [r for r in cs0 if r["cls"] in ("clean", "unconstrained_fit")]  # the 17 checked in full
+full = [r for r in full0 if r["source_id"] not in MULT]
 sim = {r["source_id"]: r for r in rows("prior_simbad_status.csv")}
 def simbad_mult(sid):  # SIMBAD multiplicity support, as in the quick check (prior_claims.md)
     r = sim[sid]
@@ -212,11 +223,12 @@ def simbad_mult(sid):  # SIMBAD multiplicity support, as in the quick check (pri
 blend = sorted(r["name"] for r in cs if r["cls"] == "flagged_binary_or_blend" and not T(r["binary_flag"]) and T(r["blend_flag"])
                and not simbad_mult(r["source_id"]))
 det_nonss = sum(r["nss_types"] == "" for r in rows("detections.csv"))
-check("non-NSS detections failing vetting", det_nonss - len(cs) == 32
-      and inb("The 32 detections without a DR4 solution that fail vetting were not checked against the literature."), f"{det_nonss} - {len(cs)}")
-check("vetted without NSS solution", (len(cs), len(full), len(cs) - len(full)) == (122, 17, 105) and inf(c2)
-      and inb("Of the 122 vetted detections without a DR4 non-single-star solution, the 17 not already flagged as binaries, blends, pair members or DR4 nearby-star accelerators were checked against the literature in full.",
-              "The other 105 vetted detections got only a quick check"), f"{len(cs)}, full {len(full)}, quick {len(cs) - len(full)}")
+check("non-NSS detections failing vetting", det_nonss - len(cs) == 30
+      and inb("The 30 detections without a DR4 solution that fail vetting were not checked against the literature."), f"{det_nonss} - {len(cs)}")
+check("vetted without NSS solution", (len(cs), len(full), len(cs) - len(full), len(cs0), len(full0)) == (99, 12, 87, 122, 17) and inf(c2)
+      and sorted(" ".join(r["name"].split()) for r in full0 if r["source_id"] in MULT) == ["L 106-15", "LP 440-17", "LP 716-10", "LSR J1809-0219", "RX J0448.7+1003"]
+      and inb("Of the 99 vetted detections without a DR4 non-single-star solution, 12 are not already flagged as binaries, blends, pair members or DR4 nearby-star accelerators. These 12, and five more that do have DR4 solutions (LP 440-17, RX J0448.7+1003, L 106-15, LP 716-10 and LSR J1809-0219), were checked against the literature in full.",
+              "The other 87 vetted detections got only a quick check"), f"{len(cs)}, full {len(full)}, quick {len(cs) - len(full)}")
 pc = open(os.path.join(att, "prior_claims.md"), encoding="utf-8").read()
 tab = [l.split("|") for l in pc.splitlines() if l.startswith("| ") and not l.startswith("| Star")]
 verd = {x[1].strip(): x[4].strip() for x in tab}
@@ -226,15 +238,15 @@ none = sorted(k for k, x in verd.items() if x.startswith("no "))
 g250 = [x for x in tab if x[1].strip() == "G 250-34"]
 check("G 250-34 known only by acceleration", len(g250) == 1 and "HGCA accelerator (Brandt 2021)" in g250[0][3] and g250[0][4].strip() == "known", "")
 check("prior-claim verdicts", (len(verd), len(known), len(susp)) == (17, 12, 2) and sorted(susp) == ["LEHPM 3115", "LP 440-17"] and none == ["G 205-47", "StM 193", "V* V1274 Her"]
-      and inb("Twelve are known binaries or companion hosts (G 250-34 only through astrometric acceleration, e.g. Brandt 2021);", "LP 440-17 and LEHPM 3115 are suspected binaries.", "G 205-47, StM 193 and V1274 Her have no confirmed companion;", "Notes on individual fits are in prior_claims.md.")
-      and inf("result: No per-star DR4 detection limits for the LIFE M dwarfs found, except the TRAPPIST-1 entry and the census entry's limits for four known planets. Of the 17 fully checked detections, 12 are known binaries or companion hosts, 2 are suspected binaries, and 3 (G 205-47, StM 193, V1274 Her) have no confirmed companion."),
+      and inb("Of the 17, twelve are known binaries or companion hosts (G 250-34 only through astrometric acceleration, e.g. Brandt 2021);", "LP 440-17 and LEHPM 3115 are suspected binaries; for LP 440-17 DR4 lists a weak 83-d orbit (significance 5.1, eccentricity not measured) with a changing acceleration.", "G 205-47, StM 193 and V1274 Her have no confirmed companion;", "Notes on individual fits are in prior_claims.md.")
+      and inf("result: No per-star DR4 detection limits for the LIFE M dwarfs found, except the TRAPPIST-1 entry and the census entry's limits for four known planets. Of the 17 fully checked detections (5 have DR4 solutions, see Correction), 12 are known binaries or companion hosts, 2 are suspected binaries, and 3 (G 205-47, StM 193, V1274 Her) have no confirmed companion."),
       f"{len(known)} known, {len(susp)} suspected, none: {none}")
 gec = rows("prior_dr4_gec.csv")
-fullids = {x["source_id"] for x in full}
+fullids = {x["source_id"] for x in full0}
 check("blend-only stars named; DR4 exoplanet table", len(blend) == 6 and all(" ".join(n.split()) in BODY for n in blend)
       and not any(r["source_id"] in fullids for r in gec) and len(gec) == 24
       and inb("Six have only a second DR4 source within 2\" and no literature companion:", "they are not claimed as companions.")
-      and inf("- label: New companions value: none claimed dim: 'Unexplained signals: G 205-47, StM 193, V1274 Her (unconstrained orbits), suspected binaries LP 440-17 and LEHPM 3115, six possible blends and 15 quick-checked binaries with unmatched orbit fits; false alarms up to about 1% per star'"),
+      and inf("- label: New companions value: none claimed dim: 'Unexplained signals: G 205-47, StM 193, V1274 Her (unconstrained orbits), suspected binaries LP 440-17 (DR4 lists a weak orbit) and LEHPM 3115, six possible blends (DR4 lists four as bound pairs) and 9 quick-checked binaries with unmatched orbit fits; false alarms up to about 1% per star'"),
       f"{blend}; GEC rows {len(gec)}, none among the 17")
 byn = {r["name"]: r for r in v}
 rx, gj = byn["RX J0448.7+1003"], byn["BD+25  3173"]
@@ -267,16 +279,19 @@ check("notes on individual fits (prior_claims.md)", round(F(g1["P"])) == 52 and 
           "The 52-d fit of G 154-43 (not its known 19.7-yr orbit) would need a dark companion of 11872 M_J, so it is not a physical orbit.",
           "LEHPM 3115's 99-d fit would need a dark companion of 1.4-2.2 M_sun at the parallaxes DR4 and the fit itself give (27-33 mas); the published 57.5 mas (Finch et al. 2018, giving 441 M_J) is inconsistent with the DR4 epochs, which an unresolved companion may have corrupted, so the fit is unreliable (it passes vetting only under the post hoc split-halves rule).")),
       f"G 154-43 {mg[0]:.0f} M_J; LEHPM 3115 {m_dr4:.0f} M_J at {plx_lo:.1f} mas (DR4), {m_fit:.0f} at {plx_hi:.1f} +- {F(lp['plx_orbit_err_scaled']):.1f} mas (fit), {m_pub:.0f} at 57.5 mas")
-qb = [r for r in cs if r["cls"] not in ("clean", "unconstrained_fit") and F(r["P"]) < 1800 and F(r["e"]) < 0.949]
-check("quick-checked bounded fits", len(qb) == 15
-      and inb("In all, 15 quick-checked detections have fits with periods below 1800 d and e below 0.95 that were not compared with a published orbit.",
-              "The other 105 vetted detections got only a quick check (a known binary, blend, pair or DR4 nearby-star acceleration).",
-              "That does not exclude an inner companion: for some, the known companion is too wide to give the fitted orbit (e.g. CD-42 15640A, 461 d, with its companion at 3.0\").",
-              "their signals may come from the blend.")
-      and inf("six possible blends and 15 quick-checked binaries with unmatched orbit fits"), f"{len(qb)}")
+qb0 = [r for r in cs0 if r["cls"] not in ("clean", "unconstrained_fit") and F(r["P"]) < 1800 and F(r["e"]) < 0.949]
+qb = [r for r in qb0 if r["source_id"] not in MULT]
+off = sorted(" ".join(r["name"].split()) for r in qb0 if r["source_id"] in MULT and abs(F(MULT[r["source_id"]]["period_d"]) / F(r["P"]) - 1) > 0.1)
+fbs = {r["name"]: r for r in cs}["FBS 0444-113B"]
+check("quick-checked bounded fits", (len(qb0), len(qb), off) == (15, 7, ["G 165-61", "G 78-28"]) and round(F(fbs["P"])) == 169
+      and inb("In all, 7 quick-checked detections have fits with periods below 1800 d and e below 0.95 that were not compared with a published orbit; two with DR4 orbits (G 165-61 and G 78-28) have fits that differ from DR4's by more than 10%.",
+              "The other 87 vetted detections got only a quick check (a known binary, blend, pair or DR4 nearby-star acceleration).",
+              "That does not exclude an inner companion: for some, the known companion is too wide to give the fitted orbit (e.g. FBS 0444-113B, 169 d, with its companion at 1.5\").",
+              "their signals may come from the blend, but DR4 lists four of them (all except L 108-87 and L 159-126) as bound pairs.")
+      and inf("six possible blends (DR4 lists four as bound pairs) and 9 quick-checked binaries with unmatched orbit fits"), f"{len(qb)}")
 check("recovered periods", round(F(rx["P"])) == 981 and abs(F(rx["P"]) / 983 - 1) < 0.005 and round(F(gj["P"])) == 595
       and abs(F(gj["P"]) / 598.3 - 1) < 0.01 and F(gj["e"]) >= 0.949
-      and inb("RX J0448.7+1003 (981 d against a published 983 d)", "GJ 649 (595 d against the 598-605 d of its radial-velocity planet, which also has an ESA DR4 known-system fit; our e is at the bound)"),
+      and inb("RX J0448.7+1003 (981 d against a published 983 d; DR4 gives 913 +- 12 d)", "GJ 649 (595 d against the 598-605 d of its radial-velocity planet, which also has an ESA DR4 known-system fit; our e is at the bound)"),
       f"{F(rx['P']):.1f} d, {F(gj['P']):.1f} d (e {F(gj['e']):.2f})")
 spans = {r["source_id"]: F(r["span_d"]) for r in ls}
 msp = med(list(spans.values()))
@@ -287,6 +302,31 @@ for n in ("G 205-47", "StM 193", "V* V1274 Her"):
     span = spans[r["source_id"]]
     check(f"{n} unconstrained", F(r["e"]) >= 0.949 and F(r["P"]) > span and r["nss_types"] == "",
           f"P {F(r['P']):.0f} d (span {span:.0f} d), e {F(r['e']):.2f}, S {F(r['S']):.0f} vs T {F(r['T']):.1f}")
+
+# the correction of 2026-12-31
+gone = [r for r in v if r["nss_types"] == "multiple"]
+strong = [r for r in MULT.values() if F(r["significance"]) > 20 and 30 < F(r["period_d"]) < 3000]
+weak = min(F(r["significance"]) for r in MULT.values())
+short = sorted(F(MULT[r["source_id"]]["period_d"]) for r in gone if F(MULT[r["source_id"]]["period_d"]) < 30)
+oth = rows("nss_other_tables.csv")
+pairs, trend = {r["source_id"] for r in oth if "ResolvedPair" in r["table"]}, {r["source_id"] for r in oth if r["table"] == "NssNonLinearSpectro"}
+div = {i for i in pairs if all(r["solution_type"].startswith("Diverse") for r in oth if r["source_id"] == i and "ResolvedPair" in r["table"])}
+left = {r["source_id"] for r in v if r["nss_types"] == ""}
+bl = [r for r in cs if " ".join(r["name"].split()) in ("UPM J0151+4652", "L 744-10", "LP 846-7", "L 108-87", "L 159-126", "PM J21142-7633")]
+check("other DR4 tables", (len(left), len(pairs), len(trend), len(pairs | trend)) == (129, 57, 2, 59) and pairs | trend <= left and len(bl) == 6
+      and sum(r["source_id"] in div for r in cs if r not in full) == 14
+      and inb("For 14 of the 87, DR4's pair model leaves an acceleration that the visible pair does not explain, which DR4 reads as a likely third body.")
+      and sorted(" ".join(r["name"].split()) for r in bl if r["source_id"] not in pairs) == ["L 108-87", "L 159-126"]
+      and not pairs & {r["source_id"] for r in full} and all(byn[n]["source_id"] in left - pairs - trend for n in ("G 205-47", "StM 193", "V* V1274 Her"))
+      and inb("their signals may come from the blend, but DR4 lists four of them (all except L 108-87 and L 159-126) as bound pairs."),
+      f"{len(pairs)} in pairs, {len(trend)} trends, of {len(left)}")
+lpq, rxq = next(r for r in MULT.values() if r["name"] == "LP 440-17"), MULT[rx["source_id"]]
+check("correction", (len(MULT), len(gone), len(gone) + sum(r["nss_types"] == "" for r in v), sum(tnss[r["source_id"]] == "multiple" for r in nd)) == (44, 25, 154, 6)
+      and len(strong) == 14 and sum(not T(tgn[r["source_id"]]["pc1"]) for r in strong) == 10 and all(T(r["detected"]) and abs(F(r["our_period_d"]) / F(r["period_d"]) - 1) < 0.1 for r in strong)
+      and round(weak, 1) == 0.7 and (round(short[0]), round(short[-1])) == (1, 18) and (lpq["significance"], lpq["period_d"][:2], int(lpq["flags"]) >> 40 & 1) == ("5.12", "83", 1)
+      and (rxq["period_d"][:5], rxq["period_error_d"]) == ("912.9", "11.9")
+      and inb("We had not queried all of DR4's non-single-star tables. Those of stars with more than one motion (nss_multiple_orbits and its supplement) list 25 of the 154 detections that we had given as having no DR4 solution, and six stars without a detection (nss_multiple_orbits.csv). The counts below now include them; \"non-single-star solution\" below means an entry in the tables of two-body orbits, accelerations or multiple motions. We also looked up the other 129 detections in DR4's remaining tables: 57 are in those of resolved pairs and two in that of velocity trends (nss_other_tables.csv); G 205-47, StM 193 and V1274 Her, the three without a confirmed companion, are in none of them. The limits, the thresholds and the conclusion are unchanged. Of the orbits with multiple motions, 14 are strong (significance above 20, periods of 30-3000 d); our search had detected all 14 stars, each at a period within 10% of DR4's. The others have lower significance (down to 0.7) or periods of 1-18 d, so a listing does not always explain our signal."),
+      f"{len(MULT)} stars, {len(gone)} detections, {len(strong)} strong orbits, weakest {weak}, short periods {short}")
 
 # prior work: every known_check source line, whole (dropping or changing a credit must fail)
 src = [l.strip() for l in fm.split("  sources:\n", 1)[1].split("  result:", 1)[0].splitlines()]
@@ -335,7 +375,8 @@ check("injection sentences", len(gridcols) == 12 and inb("were added to its real
       "At each period, M90 is the mass at which 90% are detected.", "Per-star limits on the full period grid are in limits_grid.csv.")
       and all(("M50_" + c[4:]) in grid[0] for c in gridcols), f"{len(gridcols)} grid periods")
 vt = rows("vetting.csv")
-check("file labels", len(vt) == 345 and inf("label: Vetting of all 345 detections", "label: Per-star M90 and M50 on the 30-3000 d period grid",
+check("file labels", len(vt) == 345 and inf("label: Vetting of all 345 detections", "- path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/nss_multiple_orbits.csv", "label: The 44 sample stars in DR4's tables of multiple solutions (correction)",
+      "- path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/nss_other_tables.csv", "label: The 59 other detections in DR4's tables of resolved pairs and velocity trends (correction)", "label: Per-star M90 and M50 on the 30-3000 d period grid",
       "label: Recomputes the headline numbers from the bundled tables"), f"{len(vt)} vetting rows")
 
 import re
@@ -343,9 +384,9 @@ src_c = open(os.path.join(att, "code", "search_c.py"), encoding="utf-8").read()
 ok_txt = inb("The LIFE target database lists 1558 M dwarfs within 20 pc with G 6-16 and a Gaia DR3 identifier; 1546 have a DR4 source and 1542 have the 20 transits needed.",
               "For every star, 1920 simulated dark companions (12 periods from 30 to 3000 d x 10 masses, 0.3-80 M_J, e up to 0.5) were added to its real data and searched with the same rule.",
               "Vetting used a time-block jackknife, a scan-angle model, split halves and perspective acceleration from the DR4 radial velocity; 289 pass.",
-              "Twelve are known binaries or companion hosts (G 250-34 only through astrometric acceleration, e.g. Brandt 2021); RX J0448.7+1003 (981 d against a published 983 d) and GJ 649 (595 d against the 598-605 d of its radial-velocity planet, which also has an ESA DR4 known-system fit; our e is at the bound) are recovered at their known periods.",
-              "Six have only a second DR4 source within 2\" and no literature companion: UPM J0151+4652, L 744-10, LP 846-7, L 108-87, L 159-126 and PM J21142-7633; their signals may come from the blend.",
-              "that were not compared with a published orbit. The 32 detections without a DR4 solution that fail vetting were not checked against the literature. See prior_claims.md.")
+              "twelve are known binaries or companion hosts (G 250-34 only through astrometric acceleration, e.g. Brandt 2021); RX J0448.7+1003 (981 d against a published 983 d; DR4 gives 913 +- 12 d) and GJ 649 (595 d against the 598-605 d of its radial-velocity planet, which also has an ESA DR4 known-system fit; our e is at the bound) are recovered at their known periods.",
+              "Six have only a second DR4 source within 2\" and no literature companion: UPM J0151+4652, L 744-10, LP 846-7, L 108-87, L 159-126 and PM J21142-7633; their signals may come from the blend, but DR4 lists four of them (all except L 108-87 and L 159-126) as bound pairs.",
+              "differ from DR4's by more than 10%. The 30 detections without a DR4 solution that fail vetting were not checked against the literature. See prior_claims.md.")
 check("injected orbits: e uniform 0-0.5, isotropic", "e = rng.uniform(0, 0.5, k)" in src_c and "np.arccos(rng.uniform(-1, 1, k))" in src_c, "search_c.py")
 check("remaining sentences", ok_txt and "np.log(30), np.log(3000), 12)" in src_c and "np.log(0.3), np.log(80), 10)" in src_c
       and re.search(r"^ND = 16\s*$", src_c, re.M) is not None and len(gridcols) * 10 * 16 == 1920, "1920 = 12 x 10 x 16")
@@ -354,8 +395,8 @@ check("remaining sentences", ok_txt and "np.log(30), np.log(3000), 12)" in src_c
 import re
 ev = body.split("## Evidence", 1)[1]
 heads = re.findall(r"\*\*[^*]+\*\*", ev)
-check("section headings", heads == ["**Sample and search.**", "**Post hoc changes.**", "**Calibration.**", "**Limits.**",
-      "**Detections.**", "**Not fully checked.**", "**Caveats.**"] and norm(body).startswith("## Evidence **Sample and search.**"), str(len(heads)))
+check("section headings", heads == ["**Correction (31 December 2026).**", "**Sample and search.**", "**Post hoc changes.**", "**Calibration.**", "**Limits.**",
+      "**Detections.**", "**Not fully checked.**", "**Caveats.**"] and norm(body).startswith("## Evidence **Correction (31 December 2026).**"), str(len(heads)))
 plain = re.sub(r"\*\*[^*]+\*\*", " ", ev)
 pieces = [norm(x) for x in re.split(r"(?<=[.;:])\s+", plain) if norm(x)]
 miss = [x for x in pieces if not any(x in a for a in ANCH)]
@@ -385,7 +426,7 @@ META = [  # descriptive metadata lines, checked as text
     "command: python3 findings/code/gaia-dr4-life-m-dwarf-companion-limits/verify.py findings/code/gaia-dr4-life-m-dwarf-companion-limits findings/gaia-dr4-life-m-dwarf-companion-limits.md",
     "files:", "- path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/verify.py", "- path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/limits_grid.csv",
     "- path: findings/code/gaia-dr4-life-m-dwarf-companion-limits/vetting.csv",
-    "data_inputs: LIFE target database (Menti et al. 2024, arXiv 2410.23892; life_td.star_basic, GAVO TAP); Gaia DR4 EPOCH_ASTROMETRY from the Gaia DataLink service; DR4 gaia_source, nss_two_body_orbit, nss_acceleration_astro and nearest_stars_dynamics.",
+    "data_inputs: LIFE target database (Menti et al. 2024, arXiv 2410.23892; life_td.star_basic, GAVO TAP); Gaia DR4 EPOCH_ASTROMETRY from the Gaia DataLink service; DR4 gaia_source, nss_two_body_orbit, nss_acceleration_astro, nss_multiple_orbits, nss_resolved_pair (each with its supplement), nss_non_linear_spectro, nss_vim_fl and nearest_stars_dynamics.",
     "credit:", "observed_by: ESA Gaia Mission (DR4)", "measured_by: AI-assisted archival analysis (Claude)", "found_by: '@lbillings-pixel with Claude (Anthropic)'",
     "data:", "survey: Gaia DR4", "release: Gaia DR4 epoch astrometry and non-single-star tables",
     "usage_rules: Public archive data (ESA Gaia Archive); LIFE target database (GAVO)", "known_check:", "date: '2026-12-16'", "sources:",

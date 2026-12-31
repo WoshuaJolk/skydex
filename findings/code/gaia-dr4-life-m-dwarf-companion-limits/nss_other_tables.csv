@@ -1,0 +1,62 @@
+source_id,name,table,solution_type,separation_arcsec
+1102868303634261632,G 250-34,NssNonLinearSpectro,TrendSB1,
+6539544319023472000,L 358-24,NssNonLinearSpectro,TrendSB1ScanAngleK1,
+5809399363316630912,2MASS J16334976-6808488,NssResolvedPair,DiverseJerk,3.88
+5110641302736199424,2MASSI J0354200-143738,NssResolvedPair,ResolvedPairJerk,0.20
+3329959136109041536,BD+10 1032,NssResolvedPair,DiverseJerk,0.55
+676689831406224384,BD+21 1764B,NssResolvedPair,DiverseJerk,0.52
+527956488340229632,BD+66 34A,NssResolvedPair,DiverseJerk,0.41
+527956488340229632,BD+66 34A,NssResolvedPair,DiverseJerk,3.66
+5605469402662210688,CD-29 4446,NssResolvedPair,ResolvedPairJerk,0.47
+5559035514776717312,CD-44 3045B,NssResolvedPair,ResolvedPairJerk,2.51
+5522248295268279424,CD-44 4756,NssResolvedPair,ResolvedPairJerk,0.40
+6371169987426204928,CD-72 1700,NssResolvedPair,ResolvedPairJerk,0.66
+3181197137010596608,FBS 0444-113A,NssResolvedPair,ResolvedPairAcceleration,1.52
+3181197137010596480,FBS 0444-113B,NssResolvedPair,ResolvedPairAcceleration,1.52
+3428755925216353280,G 100-28,NssResolvedPair,DiverseJerk,0.45
+3693059553959836032,G 13-33,NssResolvedPair,DiverseJerk,0.19
+391750774595180032,G 172-1,NssResolvedPair,ResolvedPairAcceleration,0.24
+1017783146073299328,G 194-47,NssResolvedPair,ResolvedPairAcceleration,0.49
+1644116440141321344,G 224-57,NssResolvedPair,ResolvedPairJerk,0.37
+1669449084967779584,G 239-25B,NssResolvedPair,ResolvedPairJerk,2.23
+558611490995613056,G 245-40,NssResolvedPair,ResolvedPairAcceleration,0.49
+503707412219024384,G 248-32,NssResolvedPair,ResolvedPairJerk,0.27
+1003752587430126464,G 250-29,NssResolvedPair,DiverseJerk,0.22
+157915536473892224,G 39-29A,NssResolvedPair,ResolvedPairJerk,1.22
+157915472050611456,G 39-29B,NssResolvedPair,ResolvedPairJerk,1.22
+4634528720390511232,HD 1237B,NssResolvedPair,ResolvedPairLinear,4.00
+5970971561918864768,HD 150848,NssResolvedPair,DiverseJerk,0.67
+2007876324466455040,HD 239960A,NssResolvedPair,ResolvedPairJerk,1.57
+2007876324472098432,HD 239960B,NssResolvedPair,ResolvedPairJerk,1.57
+2913411183147100416,HD 43162B,NssResolvedPair,DiverseJerk,0.30
+4941699593078093952,L 294-92,NssResolvedPair,ResolvedPairAcceleration,0.59
+6532612963359014144,L 433-153,NssResolvedPair,DiverseJerk,0.27
+3026511175437908096,L 744-10,NssResolvedPair,ResolvedPairJerk,0.54
+3026511175437908096,L 744-10,NssResolvedPair,DiverseJerk,3.37
+1310513342280949376,LP 331-57 B,NssResolvedPair,ResolvedPairLinear,1.41
+1097353325108836096,LP 35-347,NssResolvedPair,ResolvedPairAcceleration,0.28
+4434686984483336960,LP 566-4,NssResolvedPair,ResolvedPairJerk,0.17
+3523602753165287552,LP 796-1,NssResolvedPair,ResolvedPairJerk,0.34
+5662393657942798464,LP 846-7,NssResolvedPair,ResolvedPairAcceleration,0.40
+6768500538717144064,LP 869-26,NssResolvedPair,DiverseJerk,0.53
+4071372539868192512,LP 923-15,NssResolvedPair,DiverseJerk,0.25
+207033680125046016,LSPM J0505+4648,NssResolvedPair,ResolvedPairAcceleration,0.38
+434690036555954304,MCC 99,NssResolvedPair,DiverseJerk,0.49
+5153091836072107008,NAME BD-17 588BC,NssResolvedPair,DiverseJerk,0.71
+3793898411042666240,PM J11422-0122,NssResolvedPair,DiverseJerk,0.30
+4229940258487455616,PM J20300+0023,NssResolvedPair,ResolvedPairJerk,0.33
+6368299918479525632,PM J21142-7633,NssResolvedPair,ResolvedPairAcceleration,0.66
+4872659471264137472,RX J0429.3-3124,NssResolvedPair,DiverseJerk,0.49
+2028065934962125184,Ross 165A,NssResolvedPair,ResolvedPairAcceleration,2.33
+2028065934962124928,Ross 165B,NssResolvedPair,ResolvedPairAcceleration,2.33
+3578493912677730048,Ross 948A,NssResolvedPair,ResolvedPairAcceleration,3.78
+3578493912678529152,Ross 948B,NssResolvedPair,ResolvedPairAcceleration,3.78
+5302788969816553600,SCR J0838-5855,NssResolvedPair,ResolvedPairJerk,0.46
+356923468907448320,UPM J0151+4652,NssResolvedPair,ResolvedPairAcceleration,0.27
+6792436799477051904,V* AT Mic B,NssResolvedPair,ResolvedPairJerk,2.00
+3762231926406584960,WT 1827,NssResolvedPair,ResolvedPairJerk,0.49
+1901773452377248512,Wolf 1225 B,NssResolvedPair,ResolvedPairAcceleration,1.20
+3665076433275547904,Wolf 1495 A,NssResolvedPair,DiverseAcceleration,0.63
+3902745286187581312,Wolf 414,NssResolvedPair,DiverseJerk,0.30
+1099288633074163328,G 250-31A,NssResolvedPairSupp,ResolvedPairAcceleration,1.22
+1099288637370627072,G 250-31B,NssResolvedPairSupp,ResolvedPairAcceleration,1.22

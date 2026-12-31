@@ -58,3 +58,21 @@ hosts are without a detection here (prior_census_limits.csv).
 - The 52-d fit of G 154-43 (not its known 19.7-yr orbit) would need a dark companion of 11872 M_J, so it is not a physical orbit.
 - LEHPM 3115's 99-d fit would need a dark companion of 1.4-2.2 M_sun at the parallaxes DR4 and the fit itself give (27-33 mas); the published 57.5 mas (Finch et al. 2018, giving 441 M_J) is inconsistent with the DR4 epochs, which an unresolved companion may have corrupted, so the fit is unreliable (it passes vetting only under the post hoc split-halves rule). (diag/lehpm_plx.py, attached lehpm_plx.csv; the 441 M_J uses the published parallax.)
 - StM 193's signal is strong (S 869 against a threshold of 41) and V1274 Her has a DR4 RUWE of 62.
+
+**Correction, 2026-12-31.** DR4's nss_multiple_orbits and nss_multiple_orbits_supp had not been queried. Counts above are
+those of 2026-12-16; "no NSS-table row" there means none in nss_two_body_orbit(_supp) or nss_acceleration_astro. The two
+tables hold 44 of the 1,546 targets, 25 of them detections without another NSS row (nss_multiple_orbits.csv; query and
+table: code/diag/nss_multiple.py). Of the 129 other detections, 57 are in nss_resolved_pair(_supp) and two in
+nss_non_linear_spectro (G 250-34, L 358-24), none in nss_acceleration_astro_supp or nss_vim_fl (nss_other_tables.csv,
+code/diag/nss_bulk.py). Four of the six blend-only stars are there as bound pairs: UPM J0151+4652 (0.27"), L 744-10 (0.54"),
+LP 846-7 (0.40") and PM J21142-7633 (0.66"). None of the 12 fully checked stars without another solution is in the pair tables.
+The trend listed for G 250-34 is not
+significant (both derivatives are smaller than their errors). Of the 17 fully checked stars:
+- L 106-15: 972 d, e 0.71, significance 202; our fit gives the same (972 d, 0.71). It is now a known orbit.
+- RX J0448.7+1003: 913 +- 12 d, e 0.62; ours is 981 d with e 0, the SOAR orbit 983 d with e 0.20.
+- LSR J1809-0219: two orbits (OrbitalAlternativeMultiple), the first of 1805 +- 53 d, significance 3.1; ours 1994 d.
+- LP 716-10: 103 d plus jerk, significance 3.3; ours 2188 d.
+- LP 440-17: 83 d plus jerk, significance 5.1. DR4 could not measure the eccentricity (set to 0, error replaced, flag bit 40).
+Of the 15 quick-checked fits below 1800 d and e below 0.95, eight have orbits there: BD+16 2708B, CD-42 15640A, LP 331-57 A,
+LP 756-19, Ross 188 and Ross 776 within 10% of our period; G 165-61 (DR4 861 d, ours 1130 d) and G 78-28 (DR4 1895 +- 272 d,
+significance 2.1, ours 1556 d) not. CD-42 15640A's 461 d, given above as unexplained by its wide companion, is DR4's 464-d orbit.

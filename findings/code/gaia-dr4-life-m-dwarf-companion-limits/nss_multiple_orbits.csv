@@ -1,0 +1,45 @@
+source_id,name,table,solution_type,period_d,period_error_d,eccentricity,significance,flags,other_nss_types,detected,our_period_d
+5851167679807239808,L 106-15,nss_multiple_orbits,OrbitalAlternativeAcceleration,972.023,0.856,0.710,201.85,0,,True,971.62
+5225863906515477376,UPM J1055-7356,nss_multiple_orbits,OrbitalAlternativeAcceleration,785.606,1.11,0.254,110.08,0,Orbital,True,784.52
+1310513342280948480,LP 331-57 A,nss_multiple_orbits,OrbitalAlternativeAcceleration,310.899,0.204,0.277,105.86,0,,True,310.54
+1518564478676515712,G 123-45,nss_multiple_orbits,OrbitalAlternativeAcceleration,34.7512,0.00289,0.382,101.39,0,AstroSpectroSB1,True,34.758
+6572227714472220416,CD-42 15640A,nss_multiple_orbits,OrbitalAlternativeAcceleration,464.046,0.625,0.118,87.98,0,,True,461.02
+4055584308787727488,CD-32 13298,nss_multiple_orbits,OrbitalAlternativeAcceleration,136.549,0.0566,0.262,67.06,0,SB1,True,136.54
+5925209583053212800,CD-51 10924,nss_multiple_orbits,OrbitalAlternativeAcceleration,1035.78,6.99,0.323,51.03,0,,True,973.06
+2400808142038361088,V* FK Aqr,nss_multiple_orbits,OrbitalAlternativeAcceleration,4.08322,0.000133,0.035,45.56,0,SB2,True,464.1
+6196627086360009600,PM J13306-2039,nss_multiple_orbits_supp,OrbitalAlternativeAcceleration,461.601,1.09,0.392,44.79,0,Orbital;OrbitalAlternative,True,464.38
+1851868127125091840,Ross 776,nss_multiple_orbits,OrbitalAlternativeAcceleration,899.744,3.9,0.250,41.05,0,,True,907.36
+4540984195244025088,G 139-17,nss_multiple_orbits,OrbitalAlternativeAcceleration,1625.82,46.6,0.630,39.81,0,Orbital,True,1592.2
+1187851653286799488,BD+16 2708B,nss_multiple_orbits,OrbitalAlternativeAcceleration,861.48,3.92,0.192,36.96,0,,True,864.2
+6137710099384586240,WT 392,nss_multiple_orbits,OrbitalAlternativeJerk,364.795,0.0908,0.228,33.11,0,,True,364.9
+2064100569188230144,Ross 188,nss_multiple_orbits,OrbitalAlternativeJerk,672.042,2.74,0.634,30.95,0,,True,677.26
+2400808245117576704,V* FL Aqr,nss_multiple_orbits,OrbitalAlternativeAcceleration,1.79445,5.8e-05,0.051,29.65,0,SB1,True,68.917
+4704272495284592512,CD-68 47,nss_multiple_orbits,OrbitalAlternativeJerk,418.635,2.01,0.105,22.32,0,SB1,True,417.13
+1873073175244118784,BD+40 883A,nss_multiple_orbits,OrbitalAlternativeJerk,3.2762,0.000213,0.160,18.71,0,,True,4382.4
+1477446592088962688,G 165-61,nss_multiple_orbits,OrbitalAlternativeAcceleration,860.841,15.3,0.538,17.58,0,,True,1129.9
+6887029163498137856,LP 756-19,nss_multiple_orbits,OrbitalAlternativeJerk,679.493,4.42,0.299,16.14,0,,True,664.05
+5701750715316821248,L 675-81,nss_multiple_orbits,OrbitalAlternativeAcceleration,706.144,10,0.000,15.63,1099511627776,Orbital,True,732.24
+3293154736711966976,RX J0448.7+1003,nss_multiple_orbits,OrbitalAlternativeAcceleration,912.916,11.9,0.622,13.91,0,,True,980.53
+2202703050388170880,IRAS 21500+5903,nss_multiple_orbits,OrbitalAlternativeAcceleration,2659.26,127,0.121,11.53,0,,True,3582.2
+2534338503471881728,G 70-55A,nss_multiple_orbits,OrbitalAlternativeJerk,3.76884,0.000741,0.234,7.56,0,,False,
+2653762577398782464,HD 214100,nss_multiple_orbits,OrbitalAlternativeJerk,4.95205,0.000585,0.672,7.35,0,,True,3.2935e+05
+1706907487621403648,Ross 1057,nss_multiple_orbits,OrbitalAlternativeAcceleration,2.70152,0.000227,0.192,6.33,0,,True,6302.7
+6612817835477756160,LP 930-69,nss_multiple_orbits,OrbitalAlternativeAcceleration,1682.43,144,0.238,6.31,0,,True,1826.5
+6109949904688706560,WT 460,nss_multiple_orbits,OrbitalAlternativeJerk,2.28635,0.000215,0.426,5.96,0,,True,2618.4
+662732046689438464,V* CU Cnc,nss_multiple_orbits,OrbitalAlternativeAcceleration,2.39419,0.000224,0.515,5.31,0,,False,
+1228555023991501184,LP 440-17,nss_multiple_orbits,OrbitalAlternativeJerk,83.0814,0.275,0.000,5.12,1099511627776,,True,3.1109e+05
+3449170488894369792,G 98-7,nss_multiple_orbits,OrbitalAlternativeAcceleration,4.90233,0.000614,0.834,4.97,0,,False,
+5951165616635298816,* 41 Ara B,nss_multiple_orbits,OrbitalAlternativeAcceleration,88.0327,0.0339,0.893,4.68,0,SB1,True,87.984
+1901773448080491392,Wolf 1225 A,nss_multiple_orbits,OrbitalAlternativeAcceleration,18.1437,0.0116,0.389,4.44,0,,True,11420
+628865130046268672,G 54-19,nss_multiple_orbits,OrbitalAlternativeAcceleration,1702.5,141,0.155,4.23,0,Orbital,True,1458
+1118916397393675648,HD 75632B,nss_multiple_orbits,OrbitalAlternativeJerk,1.4793,8.77e-05,0.478,3.37,0,JerkColour,True,6949.6
+3181367767473561088,LP 716-10,nss_multiple_orbits,OrbitalAlternativeJerk,103.482,0.14,0.759,3.31,0,,True,2187.5
+4177855052651068928,LSR J1809-0219,nss_multiple_orbits,OrbitalAlternativeMultiple,1805.07,52.8,0.308,3.08,0,,True,1993.7
+3338162729799839104,Ross 42,nss_multiple_orbits,OrbitalAlternativeAcceleration,6.84896,0.0029,0.694,2.98,0,,False,
+2881313793031884544,RX J2354.8+3831,nss_multiple_orbits,OrbitalAlternativeAcceleration,5.09076,0.00111,0.754,2.74,0,,False,
+5140693571158739840,G 272-61A,nss_multiple_orbits,OrbitalAlternativeJerk,1312.45,100,0.326,2.71,0,,True,2401.1
+646076953786745472,LP 370-26,nss_multiple_orbits,OrbitalAlternativeAcceleration,2.61068,0.00139,0.281,2.64,0,,False,
+242513339807684992,G 78-28,nss_multiple_orbits,OrbitalAlternativeAcceleration,1895.11,272,0.173,2.14,0,,True,1555.7
+4303294035005560704,* omi Aql B,nss_multiple_orbits_supp,OrbitalAlternativeAcceleration,54.9112,0.134,0.688,1.86,0,,True,1949.9
+3745619095985423616,G 63-36A,nss_multiple_orbits,OrbitalAlternativeAcceleration,1.33366,3.28e-05,0.902,1.12,0,JerkColour,True,5.0143e+05
+3969483511689636864,G 56-11,nss_multiple_orbits_supp,OrbitalAlternativeJerk,1.28589,7.63e-05,0.940,0.70,0,,True,2259.4
