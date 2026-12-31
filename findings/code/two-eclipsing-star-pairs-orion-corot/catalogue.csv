@@ -1,3 +1,3 @@
 star,gaia_dr3_source_id,tic,ra_deg,dec_deg,gaia_g_mag,period_days,mid_eclipse_bjd,main_dip,second_dip,second_dip_phase,corot_record,corot_run
-A,3317763731089139584,232452956,93.39616,4.38733,15.77,1.466718,2460500.499,"1.5% in CoRoT, about 1.9% in TESS","about 0.1%, weak",0.5,102382122,LRa03
-B,3319100389334765056,229200498,92.30625,6.47239,16.39,7.058593,2460498.889,about 6% of the star's own light,about two thirds of the main dip,0.53,605095089 (target is the neighbouring star),LRa04
+A,3317763731089139584,232452956,93.39616,4.38733,15.77,1.46673,2456770.613,"1.5% in CoRoT, about 1.9% in TESS, 1.7% in Gaia (Agola)","about 0.1%, weak",0.5,102382122,LRa03
+B,3319100389334765056,229200498,92.30625,6.47239,16.39,7.05857,2458254.251,roughly 6 to 10% of the star's own light,about 40 to 65% of the main dip,0.53,605095089 (target is the neighbouring star),LRa04
