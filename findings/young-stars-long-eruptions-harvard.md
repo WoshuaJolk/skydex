@@ -94,6 +94,7 @@ known_check:
     - "SIMBAD: titles of the papers linked to each star"
     - "AAVSO index (VSX), by position"
     - "Rice et al. 2006, Prato et al. 2008 (HBC 684), Kun et al. 2014 (IRAS 02224+7227), Lopez et al. 2021 (CO Cas): arXiv versions, checked for any mention of an outburst"
+    - "arXiv search, by the names and Gaia numbers of all four stars"
     - "Skydex, by name and position"
     - "web search"
   result: "No earlier report of these brightenings found. VSX lists CO Cas as type L, range 12.5 to 15.0, so its bright state was seen before, without dates that we could find. Kun et al. knew IRAS 02224+7227 was bright by 1954. Not opened: Hoffmeister 1936. Not reachable: OpenAlex, Zenodo search, NASA ADS."
