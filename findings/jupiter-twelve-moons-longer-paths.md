@@ -103,8 +103,8 @@ reproduce:
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
   observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03AH55, 03ALP3, 03BC10, 09BD94, 10AD95, 10BD94, 11AD91, 11BD92, 16BP06, h43a. Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
-  measured_by: "Computer programs run by Eric Michael Magvas"
-  found_by: "First published by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Michael Magvas, with computer programs. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
+  measured_by: "Eric Michael Magvas"
+  found_by: "First published by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Michael Magvas. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -172,7 +172,7 @@ Sam Deen, Maia K, K Ly, Aditya Singh, Anton Sibilev and Paul Friend published th
 A moon that was seen in only one year is soon lost again. A path over many years keeps it findable. And when different people find the same object with different programs, a mistake is unlikely.
 
 ## Methods
-The images come from the Blanco telescope in Chile (2017 to 2022), the Canada-France-Hawaii Telescope (2001 to 2017) and the Subaru Telescope (2002 to 2009). Computer programs measured two positions per night against Gaia stars and fitted one orbit to all my positions of each object. As a first test, I left out one season at a time and compared it with the orbit from the others. As a second test, I compared the orbits with the 96 positions that others had published. None of those went into an orbit.
+The images come from the Blanco telescope in Chile (2017 to 2022), the Canada-France-Hawaii Telescope (2001 to 2017) and the Subaru Telescope (2002 to 2009). Two positions per night were measured against Gaia stars, and one orbit was fitted to all my positions of each object. As a first test, I left out one season at a time and compared it with the orbit from the others. As a second test, I compared the orbits with the 96 positions that others had published. None of those went into an orbit.
 
 ## Results
 |Object|Published as|Their years|My years|Nights|Size of orbit, million km|e|Tilt|Misfit, arcsec|Their positions, arcsec from my path|

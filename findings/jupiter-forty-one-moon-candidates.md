@@ -158,8 +158,8 @@ reproduce:
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
   observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03AH55, 03ALP3, 09BD94, 10AD95, 10BD94, 11AD91, 16BP06, h43a. Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
-  measured_by: "Computer programs run by Eric Michael Magvas"
-  found_by: "Eric Michael Magvas, with computer programs. For 18 of the 41, his first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 57 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By its label, JMRDS07 (EMv53) is a sighting by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
+  measured_by: "Eric Michael Magvas"
+  found_by: "Eric Michael Magvas. For 18 of the 41, his first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 57 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By its label, JMRDS07 (EMv53) is a sighting by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -260,7 +260,7 @@ Observers have often seen a faint dot near Jupiter for a few nights and then los
 A moon seen in only one year is soon lost. A path over many years keeps it findable.
 
 ## Methods
-The images come from the Blanco (2017 to 2022), Canada-France-Hawaii (2001 to 2017) and Subaru (2002 to 2009) telescopes. Computer programs measured two positions per night against Gaia stars and fitted one orbit to all positions of each object. As a test, I left out one season at a time and compared it with the orbit from the others. No position by others is in an orbit.
+The images come from the Blanco (2017 to 2022), Canada-France-Hawaii (2001 to 2017) and Subaru (2002 to 2009) telescopes. Two positions per night were measured against Gaia stars, and one orbit was fitted to all positions of each object. As a test, I left out one season at a time and compared it with the orbit from the others. No position by others is in an orbit.
 
 ## Results
 |Object|Years|Nights|Size of orbit, million km|e|Tilt|Group|Misfit, arcsec|Tracklets by others on its path (observatory code)|

@@ -70,8 +70,8 @@ reproduce:
   data_inputs: "Public files from MAST: Webb program 2418, observation 25 (NIRSpec IFU, prism); Hubble program 11113, U9YZ3001M to U9YZ3004M (WFPC2); Hubble program 11644, IB2K23QTQ, IB2K23QUQ, IB2K23QVQ, IB2K23QWQ (WFC3/UVIS)"
 credit:
   observed_by: "NASA/ESA/CSA James Webb Space Telescope, program 2418, \"DiSCo-TNOs: Discovering the composition of the trans-Neptunian objects, icy embryos for planet formation\" (principal investigator Noemí Pinilla-Alonso). NASA/ESA Hubble Space Telescope, program 11113, \"Binaries in the Kuiper Belt: Probes of Solar System Formation and Evolution\" (Keith S. Noll), and program 11644, \"A dynamical-compositional survey of the Kuiper belt: a new window into the formation of the outer solar system\" (Michael E. Brown). Comparison worlds and stars: Webb programs 1231 (Guilbert-Lepoutre), 1364 (Bentz), 1538 (Gordon), 2550 (Markwardt), 3991 (Grundy), 4665 (Holler), 5940 (Wong) and 8976 (Belyakov); Hubble program 10800 (Noll)"
-  measured_by: "Computer programs run by Eric Michael Magvas"
-  found_by: "Eric Michael Magvas, with computer programs. The idea came from Krishiv Thakuria's candidate moon of 2004 NT33; Thakuria's public programs had listed this world as one to look at again on 15 December 2026"
+  measured_by: "Eric Michael Magvas"
+  found_by: "Eric Michael Magvas. The idea came from Krishiv Thakuria's candidate moon of 2004 NT33; Thakuria's public programs had listed this world as one to look at again on 15 December 2026"
 data:
   survey: "JWST NIRSpec IFU, HST WFPC2 and HST WFC3/UVIS"
   release: "Public MAST data: Webb jw02418-o025; Hubble U9YZ30 and IB2K23"
@@ -128,7 +128,7 @@ Beside an icy world about 460 km wide, 46 times as far from us as the Sun, a fai
 (145480) 2005 TB190 is 464 ± 62 km wide ([Santos-Sanz et al. 2012](https://doi.org/10.1051/0004-6361/201118541)) and never comes closer to the Sun than 46 au. The idea for this search came from [Krishiv Thakuria's candidate moon of 2004 NT33](https://skydex.org/2004-nt33-companion). Thakuria's [public programs](https://github.com/Krishiv-Thakuria/wonder/blob/af7c13ef9b4f1c0a0c35fb416c132de10667e20c/discover-a-previously-unknown-moon-orbiting-a-dwarf-planet-o/leads.py) of 15 December 2026 already single out this world, among six, for a second look; they state no result and claim no moon.
 
 ## Methods
-The pictures are public, planned by other teams: Webb program 2418 (Noemí Pinilla-Alonso; NIRSpec prism, four exposures of 350 s), Hubble program 11113 (Keith S. Noll; WFPC2, four of 260 s) and Hubble program 11644 (Michael E. Brown; WFC3, four of 129 s). From each exposure the world's own light, modeled on other worlds, was taken away, and computer programs searched the rest.
+The pictures are public, planned by other teams: Webb program 2418 (Noemí Pinilla-Alonso; NIRSpec prism, four exposures of 350 s), Hubble program 11113 (Keith S. Noll; WFPC2, four of 260 s) and Hubble program 11644 (Michael E. Brown; WFC3, four of 129 s). From each exposure the world's own light, modeled on other worlds, was taken away, and the rest was searched.
 
 **Webb.** On 16 December 2026 a blind search of 92 coded visits gave 13 finds: eleven of the 19 worlds with a known moon, Thakuria's candidate and this one, the weakest. A dozen more analyses of the same four exposures followed. One tried only to refute the moon: none of 16 other explanations written down first fits, but one visit cannot exclude a rare reflection that follows the world, or a flaw nobody thought of.
 
