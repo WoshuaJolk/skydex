@@ -88,8 +88,8 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv (abstract search) and Zenodo by star name, 2026-12-30"
     - "Local copy of Skydex findings, text and data tables, by name and Gaia number, 2026-12-31 02:41 UTC; titles of later commits to 03:49 UTC"
-    - "SIMBAD: not reached"
-  result: "No earlier report found that applies Gaia DR4 orbits to these three partners. Gaia DR4 itself tabulates the orbits. The names are absent from the text of Chen et al. 2026 (arXiv:2612.42178) and Dimoff et al. 2024 (arXiv:2409.16761). A 2026 catalogue by Escorza et al. (J/A+A/712/A111) could not be opened."
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
+  result: "No earlier report found that applies Gaia DR4 orbits to these three partners. Gaia DR4 itself tabulates the orbits, and its table of masses gives the partners of HD 91208 and HD 49641 0.55 and 0.61 solar masses. The names are absent from the text of Chen et al. 2026 (arXiv:2612.42178) and Dimoff et al. 2024 (arXiv:2409.16761). A 2026 catalogue by Escorza et al. (J/A+A/712/A111) could not be opened."
 reported_to: "not yet"
 ---
 
@@ -133,5 +133,7 @@ Gaia alone gives periods of 1,733, 1,691 and 1,704 days, 2 to 6 percent shorter 
 The masses of the giants are now the main uncertainty. Across the published range, the white dwarf of HD 49641 has 0.40 to 0.73 solar masses and that of HD 200063 has 0.51 to 0.98. The published masses of these two stars also carry wide errors, so the change is clearer in the tilts than in the masses.
 
 For HD 49641 the measured orbit is 10 percent smaller than the speeds require, and the combined fit is the least comfortable of the three: chi-square rises by 16 for five added values. The mass function is printed to one digit only, which allows a difference of 6 percent. The other stars of the 2023 paper stand outside this entry.
+
+Gaia DR4's own table of masses gives white dwarfs of 0.55 solar masses for HD 91208, beside a giant of 1.96, and 0.61 for HD 49641, beside a giant of 3.04. For HD 200063 it gives only a range, 0.70 to 4.18.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*

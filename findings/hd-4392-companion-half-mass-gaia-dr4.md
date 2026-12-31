@@ -78,8 +78,8 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv (abstract search) and Zenodo by star name, 2026-12-30"
     - "Local copy of Skydex findings, text and data tables, by name and Gaia number, 2026-12-31 02:41 UTC; titles of later commits to 03:49 UTC"
-    - "SIMBAD: not reached"
-  result: "No earlier report found that revises this companion's mass. The orbit itself is not new. Gaia DR3 (2022) already listed one from a targeted search, with a tilt of 27.9 deg, and Gaia DR4 lists it again. The 2023 paper cites DR3 orbits for four other stars and does not mention the one for HD 4392."
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
+  result: "No earlier report found that revises this companion's mass. The orbit itself is not new. Gaia DR3 (2022) already listed one from a targeted search, with a tilt of 27.9 deg, and Gaia DR4 lists it again, with a companion of 0.29 solar masses beside a star of 0.94 in its table of masses. The 2023 paper cites DR3 orbits for four other stars and does not mention the one for HD 4392."
 reported_to: "not yet"
 ---
 
@@ -104,6 +104,6 @@ For a star of 0.92 solar masses, the value used in 2023, the companion has 0.273
 With the published speeds included, the tilt is 28.2 +/- 0.1 degrees and the companion has 0.266 solar masses. Chi-square rises by 4.1 for four added values. A tilt of 15.2 degrees raises it by 73,000.
 
 ## Discussion
-The two separate masses differ by 3 percent, and the combined fit settles between them. A dwarf of 0.27 solar masses gives well under 1 percent of the light. That could still shrink the measured orbit by a percent or two, which is too little to change the result. This result concerns one star and does not test the other tilts in the 2023 paper.
+The two separate masses differ by 3 percent, and the combined fit settles between them. A dwarf of 0.27 solar masses gives well under 1 percent of the light. That could still shrink the measured orbit by a percent or two, which is too little to change the result. Gaia DR4's own table of masses gives the companion 0.29 (0.27 to 0.30) solar masses beside a star of 0.94. This result concerns one star and does not test the other tilts in the 2023 paper.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*

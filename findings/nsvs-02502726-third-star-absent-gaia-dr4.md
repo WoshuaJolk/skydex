@@ -77,7 +77,7 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv (abstract search) and Zenodo by star name, 2026-12-30"
     - "Local copy of Skydex findings, text and data tables, by name and Gaia number, 2026-12-31 02:41 UTC; titles of later commits to 03:49 UTC"
-    - "SIMBAD: not reached"
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
     - "Zenodo record 25704062 (Gaia tests of eclipse-timing claims): star not listed"
   result: "No earlier test of this third star with Gaia positions found."
 reported_to: "not yet"

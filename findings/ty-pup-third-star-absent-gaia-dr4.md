@@ -85,7 +85,7 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv and Zenodo, 2026-12-30"
     - "Skydex findings on GitHub, 2026-12-30"
-    - "SIMBAD: not reached"
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
   result: "No earlier test of this third star with Gaia positions found. Zenodo record 25704062 tests many contact binaries in the same way but does not list TY Puppis under any of its names."
 reported_to: "not yet"
 ---

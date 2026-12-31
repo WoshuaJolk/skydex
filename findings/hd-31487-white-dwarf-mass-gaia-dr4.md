@@ -81,8 +81,8 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv and Zenodo, 2026-12-30; Crossref and GitHub, 2026-12-28"
     - "Skydex findings on GitHub, 2026-12-30"
-    - "SIMBAD: not reached"
-  result: "No earlier report found that applies the Gaia DR4 orbit to this star's partner. Gaia DR4 itself tabulates the orbit. Dimoff et al. 2024 (arXiv:2409.16761) had already found a lower mass, 0.73 +/- 0.33, from speeds and an assumed range of tilts. Chen et al. 2026 (arXiv:2612.42178) fit Gaia DR4 speeds of 1,140 barium stars; this star is not among the rows printed in the paper, and we have not seen their full table."
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
+  result: "No earlier report found that applies the Gaia DR4 orbit to this star's partner. Gaia DR4 itself tabulates the orbit, and its table of masses gives the partner 0.53 solar masses beside a giant of 1.40. Dimoff et al. 2024 (arXiv:2409.16761) had already found a lower mass, 0.73 +/- 0.33, from speeds and an assumed range of tilts. Chen et al. 2026 (arXiv:2612.42178) fit Gaia DR4 speeds of 1,140 barium stars; this star is not among the rows printed in the paper, and we have not seen their full table."
 reported_to: "not yet"
 ---
 
@@ -107,6 +107,8 @@ The partner has 0.66, 0.76 or 0.85 solar masses for a giant of 2.0, 2.5 or 3.0. 
 The straight-line fit to the 34 early visits gives a motion of -4.18 and -0.21 mas per year in right ascension and declination. Gaia EDR3 published -4.09 and -0.06. The long-term motion from our orbit is -5.62 and -3.75, close to the Hipparcos-Gaia average of -5.71 and -3.80. The new orbit thus accounts for the change in motion without another body.
 
 ## Discussion
-The mass of the giant is now the main uncertainty. The mass quoted for the partner also assumes that it gives no light, which the matching orbit sizes support. We have not repeated the 2023 fit, so we cannot say why it settled on a low tilt. Its eccentricity also differs from the 0.04 found here and the 0.05 of Jorissen et al. A partner made of two stars, which the 2023 authors suggested, is no longer needed. The result concerns this star only and does not test the other masses in that paper.
+The mass of the giant is now the main uncertainty. The mass quoted for the partner also assumes that it gives no light, which the matching orbit sizes support. We have not repeated the 2023 fit, so we cannot say why it settled on a low tilt. Its eccentricity also differs from the 0.04 found here and the 0.05 of Jorissen et al. Gaia DR4's own table of masses gives the partner 0.53 (0.52 to 0.55) solar masses beside a giant of 1.40, which is lighter than the giants considered here and agrees with our tilt.
+
+A partner made of two stars, which the 2023 authors suggested, is no longer needed. The result concerns this star only and does not test the other masses in that paper.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*

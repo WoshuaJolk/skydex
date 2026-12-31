@@ -78,8 +78,8 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv (abstract search) and Zenodo by star name, 2026-12-30"
     - "Local copy of Skydex findings, text and data tables, by name and Gaia number, 2026-12-31 02:41 UTC; titles of later commits to 03:49 UTC"
-    - "SIMBAD: not reached"
-  result: "No earlier report found that revises this companion's mass. Gaia DR4 itself tabulates an orbit with the same tilt. Gaia DR3 listed only an orbit from speeds."
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
+  result: "No earlier report found that revises this companion's mass. Gaia DR4 itself tabulates an orbit with the same tilt, and its table of masses gives the companion 0.23 solar masses beside a giant of 2.31. Gaia DR3 listed only an orbit from speeds."
 reported_to: "not yet"
 ---
 
@@ -107,5 +107,7 @@ For a giant of 2.79 solar masses, the value used in 2022 (the same paper also gi
 
 ## Discussion
 A companion that gave part of the light would make the measured orbit smaller, so the size sets a lower limit in that case. A dwarf of 0.3 solar masses beside a giant gives no light that matters here. We have not repeated the 2022 calculation. Its method compares two average motions, and this orbit lasts about as long as the time over which Gaia EDR3 averaged. We do not know whether that is the reason for the difference.
+
+Gaia DR4's own table of masses gives the companion 0.23 (0.18 to 0.28) solar masses beside a lighter giant of 2.31.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (including Claude, Anthropic and Gemini, Google) under the author's direction; the author takes responsibility for all claims.*

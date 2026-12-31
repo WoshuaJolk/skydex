@@ -75,7 +75,7 @@ known_check:
     - "Zenodo by star name and Skydex findings by star name and Gaia number (commit 9c956ee79), 2026-12-31"
     - "arXiv and Zenodo, 2026-12-30"
     - "Skydex findings on GitHub, 2026-12-30"
-    - "SIMBAD: not reached"
+    - "SIMBAD (mirror simbad.idia.ac.za), papers listed for each star since 2015, 2026-12-31"
   result: "No earlier report found that combines the Gaia tilt with the published speeds. Gaia DR4 itself tabulates the orbit. The Skydex findings gaia-dr4-spherex-channel0-cl2-falsification-audit and gaia-dr4-wave2-uv-giant-audit-and-rvs-refutations by Naman Dhakad list the star, the first with a companion of 4.02 solar masses."
 reported_to: "not yet"
 ---
