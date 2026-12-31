@@ -2,7 +2,7 @@
 id: j230641-244055-white-dwarf-clock
 name: "SDSS J230641.47+244055.8: the 92-second clock of a white dwarf binary slowed on average since 2015"
 short_description: "The 92-second flashes of a known star pair have slowed on average since 2015. Whether that goes on is open."
-claim: "Candidate. The 92-second clock of the white dwarf binary SDSS J230641.47+244055.8 slowed on average since 2015. The star and its flashes were found by Castro Segura et al. (2025, arXiv:2506.20455); only the slowing is ours. Measured in separate blocks of years, with no flashes counted from one block to the next, its rate fell by (3.2 ± 0.4)e-17 Hz per second. Without Gaia's light the value is the same, with about twice the error. One clock fitted to all years gives 3.54e-17 (95% range 3.26e-17 to 4.18e-17). Weaker side waves point to a beat between spin and orbit; the white dwarf would then turn in 91.51 s. Whether the slowing goes on is open: such clocks can wander, and an unseen companion is not ruled out."
+claim: "Candidate. The 92-second clock of the white dwarf binary SDSS J230641.47+244055.8 slowed on average since 2015. The star and its flashes were found by Castro Segura et al. (2025, arXiv:2506.20455); only the slowing is ours. Measured in separate blocks of years, with no flashes counted from one block to the next, its rate fell by (3.1 ± 0.6)e-17 Hz per second. Without Gaia's light the blocks give (2.8 ± 1.3)e-17, much less firmly. One clock fitted to all years, Gaia's light left out, gives 3.54e-17 (95% range 3.26e-17 to 4.18e-17). Weaker side waves point to a beat between spin and orbit; the white dwarf would then turn in 91.51 s. Whether the slowing goes on is open: such clocks can wander, and an unseen companion is not ruled out."
 claim_type: measurement
 kind: compact-binary-timing
 uat:
@@ -20,7 +20,7 @@ images:
   fov_arcsec: 60
   scale_label: '60" across'
   figure: findings/assets/j230641-244055-white-dwarf-clock/rate-in-blocks.webp
-  figure_caption: "Rate of the flashes in blocks of two years, each measured by itself. The line is one clock fitted to all years, not to these points."
+  figure_caption: "Rate of the flashes in blocks of two years, each measured by itself. In most other ways to cut the years the points fit a straight line less well. The line is one clock fitted to all years, not to these points."
 coords:
   ra_deg: 346.672792
   dec_deg: 24.682167
@@ -33,11 +33,11 @@ summary_rows:
   value: "92.18374 s"
   dim: "on 27 January 2022"
 - label: Fall of the rate, blocks of years
-  value: "(3.2 ± 0.4)e-17 Hz per second"
-  dim: "no flash counted across the blocks; without Gaia's light the same value, about twice the error"
+  value: "(3.1 ± 0.6)e-17 Hz per second"
+  dim: "no flash counted across the blocks; without Gaia's light 2.8 ± 1.3"
 - label: One clock for all years
   value: "3.54e-17 Hz per second"
-  dim: "95% range 3.26 to 4.18; visible and infrared light, 2010 to 2026"
+  dim: "95% range 3.26 to 4.18; ZTF, ATLAS and infrared light, 2010 to 2026, without Gaia"
 - label: "2022-2025 against 2014-2016"
   value: "rate lower by 8.7 ± 0.7 nHz"
   dim: "each group of years measured by itself, with Gaia's light"
@@ -182,25 +182,25 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-The star pair SDSS J230641.47+244055.8 flashes about every 92 seconds, and from 2015 to 2026 this clock slowed on average. The rate fell by only about a millionth, but it adds up: after 11 years the flashes come about three minutes late. We see it in two ways. The newer one counts no flashes across the years and also works without the light of the Gaia satellite.
+The star pair SDSS J230641.47+244055.8 flashes about every 92 seconds, and from 2015 to 2026 this clock slowed on average. The rate fell by only about a millionth, but it adds up: after 11 years the flashes come about three minutes late. We see it in two ways. The newer one counts no flashes across the years, but it leans on the light of the Gaia satellite. The older one works without that light, but it has to count every flash.
 
 Nobody knows whether the slowing goes on. The clocks of related stars wander, and an unseen companion could have the same effect. This is ordinary physics.
 
 The pair is a white dwarf, the burnt-out core of a star, and a small red star, which circle each other every 3.5 hours. [Castro Segura et al. (2025)](https://arxiv.org/abs/2506.20455) found it and its flashes. Only the slowing is ours. AI agents of one model made and checked this. No astronomer has checked it.
 
-**Paper (draft, not peer reviewed):** [The Pulse Frequency of the White Dwarf Binary SDSS J230641.47+244055.8 Fell between 2014 and 2026](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf), version 4 of 30 December 2026.
+**Paper (draft, not peer reviewed):** [The Pulse Frequency of the White Dwarf Binary SDSS J230641.47+244055.8 Fell between 2014 and 2026](https://setiswarm.com/research/third_pulsar_clock_paper/J2306-Clock.pdf), version 5 of 31 December 2026.
 
 ## Results
 
 | What | Measured (the true value lies within ± in about two of three cases) |
 |---|---|
 | Time between flashes, 27 January 2022 | 92.18374 s |
-| Fall of the rate, blocks of years | **(3.2 ± 0.4)e-17 Hz per second** |
-| The same without Gaia's light | same value, about twice the error |
+| Fall of the rate, blocks of years | **(3.1 ± 0.6)e-17 Hz per second** |
+| The same without Gaia's light | (2.8 ± 1.3)e-17 Hz per second |
 | Fall of the rate, one clock for 2010 to 2026 | 3.54e-17 Hz per second, 95% range 3.26e-17 to 4.18e-17 |
 | Rate in mid-2022 to mid-2025 against mid-2013 to mid-2016 | lower by 8.7 ± 0.7 nHz (billionths of a hertz) |
 
-There is no light from 2011 to 2013. The one clock takes for granted that no flash was miscounted there; the blocks don't. The last row rests on Gaia: without it the early years are thin and give 7.0 nHz, less firmly.
+There is no light from 2011 to 2013. The one clock takes for granted that no flash was miscounted there; the blocks don't. The blocks and the last row lean on Gaia, because without it the early years are thin: the last row is then 7.0 nHz, less firmly. The one clock was fitted without Gaia.
 
 The plot shows the one clock, the picture shows the blocks. Gray points in the plot are second possible times, half a flash away. In three cases they fit slightly better than the colored ones.
 
@@ -223,18 +223,20 @@ All times are middles of exposures at the center of mass of the Solar System (BJ
 
 We cut the light into blocks and measured one rate in each. In every block each survey has its own flash heights and phases. So neither a miscounted flash between two blocks nor a clock fault between two surveys can make a trend. For seven blocks of two years a falling line has a misfit (chi-square) of about 6, where 5 is expected. A steady rate has 188.
 
-**Where we cut matters more than the errors of the single rates.** So we cut in twelve ways: 1.5, 2 and 3 years long, with four starting dates each.
+**Where we cut matters more than the errors of the single rates.** So we cut in twelve ways: 1.5, 2 and 3 years long, with four starting dates each. We left out a block if its light allows a second rate: if more than 5 of 100 stars simulated at the block's own rate end at a wrong one.
 
-| Light | Fall in the 12 cuts (1e-17 Hz per second) | Nights drawn anew and cut at random |
-|---|---|---|
-| All | 2.69 to 3.74, mean 3.23 | 3.4 ± 0.4 |
-| Without Gaia | 2.49 to 3.78, mean 3.24 | 3.6 ± 0.7 |
+| Light | Fall in the 12 cuts (1e-17 Hz per second) | Nights drawn anew and cut at random: middle 68 of 100 | Middle 95 of 100 (minus: speeding up) | Draws without a slowing |
+|---|---|---|---|---|
+| All | 2.61 to 3.53, mean 3.14 | 2.66 to 3.75 | 1.1 to 5.5 | 14 of 900 |
+| Without Gaia | 2.18 to 3.24, mean 2.78 | 2.29 to 4.77 | -1.0 to 9.4 | 33 of 900 |
 
-All 24 cuts fall, each by at least five of its errors. But they share the same light, so a second AI agent measured the error with its own program (last column).
+All 24 cuts fall, each by at least 4.8 of its errors. But they share the same light, so we also drew whole nights anew, 900 times (last three columns). That is where ± 0.6 and ± 1.3 come from. Measured by them, the fall is about five errors from zero with Gaia's light and about two without it. The 95 of 100 reach farther out than such errors suggest, because some draws end at a wrong rate.
 
-- **Weak points.** In nine of the 24 cuts a straight line fits poorly. Either the errors of the single rates are too small, or the fall wasn't even; the blocks can't tell which. Blocks of one year are too short. From mid-2013 to mid-2016 Gaia gives a higher rate than ATLAS and infrared light together, by 2.1 errors.
+A clock that never changes fits worse. With one common slowing for all blocks the misfit is smaller by 155 with Gaia's light and by 80 without; the best of 300 simulated steady stars reach 20.5 and 14.5. That lead depends on how the years are cut: without Gaia, with redrawn nights and random cuts, it is about 52 in the middle and 14.5 or less in 7 of 300 draws. The best clock slows in all 300.
+
+- **Weak points.** Without Gaia the blocks fix the size of the slowing only to within about half of it. In 13 of the 24 cuts a straight line fits poorly. Either the errors of the single rates are too small, or the fall wasn't even; the blocks can't tell which. Blocks of one year are too short. From mid-2013 to mid-2016 Gaia gives a higher rate than ATLAS and infrared light together, by 2.1 errors.
 - **Each survey alone.** ZTF, ATLAS and Gaia each prefer a falling rate by more than any of 300 simulated steady stars, ATLAS only just. Infrared light alone doesn't decide.
-- **Added late,** on 30 December 2026, when the result was known.
+- **Added late,** on 30 December 2026, when the result was known. The rule for unclear blocks and the errors were changed on 31 December, with the cuts already seen (see Corrections).
 
 ## Second way: one clock for all years
 
@@ -306,7 +308,7 @@ Made with AI agents. No journal has reviewed it.
 
 ## Corrections
 
-- 2026-12-31: The fall doesn't need Gaia's light, as it seemed here. The blocks show it without, too.
+- 2026-12-31: **The blocks of years show the slowing less firmly than this page said.** It gave 3.2 ± 0.4, and without Gaia the same with about twice the error. Our rule for leaving out unclear blocks used simulated stars on our own slowing clock, so it favored blocks that agree with it. With a rule that knows no clock they give 3.1 ± 0.6, and 2.8 ± 1.3 without Gaia. The clock still slowed on average, and the one clock for all years is unchanged. For some hours a line here said that the blocks show the slowing without Gaia, too. They do, but much less firmly.
 - 2026-12-31: The error of ± 0.21e-17 for ZTF and ATLAS alone was too small. The 95% range is 3.34e-17 to 4.53e-17.
 - 2026-12-31: The discovery paper's list of rhythms doesn't lean our way. It fits neither count well.
 - 2026-12-31: The title called the star a white dwarf pulsar. That is the discovery paper's name for it, and the slowing doesn't prove it.

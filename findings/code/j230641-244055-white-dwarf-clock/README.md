@@ -16,21 +16,21 @@
 
 In the plot, delay = 3.54e-17 / 2 x seconds² x 92.18 minus the offset in seconds. Where two times are possible, the one nearer the clock has its survey's color, the other one is gray. In three pieces (infrared 2010.82, ZTF 2021.85, ATLAS 2021.86) the gray one fits slightly better.
 
-**rates.csv** (10 rows, the picture): the rate in blocks of two years, in nHz (billionths of a hertz) beside 10.8479 mHz, with its error. No flash is counted from one block to the next. The three rows without Gaia's light end in 2020, because there is no such light later.
+**rates.csv** (10 rows, the picture): the rate in blocks of two years, in nHz (billionths of a hertz) beside 10.8479 mHz, with its error. No flash is counted from one block to the next. The errors come from simulated stars, once at the block's own rate and once on the slowing clock, and the larger one stands here. The last block (2026) is short: 8 of 100 simulated stars end at a wrong rate, so the rule for the cuts below would leave it out. The three rows without Gaia's light end in 2020, because there is no such light later.
 
-**rate_cuts.csv** (24 rows): a straight line through the rates for twelve ways to cut the years, with and without Gaia. `change_1e-17_Hz_per_s` is its slope, `misfit_line` and `misfit_steady` are the chi-squares of the line and of a steady rate, `rates_used` is the number of blocks. Blocks whose light allows a second rate are left out.
+**rate_cuts.csv** (24 rows): a straight line through the rates for twelve ways to cut the years, with and without Gaia. `change_1e-17_Hz_per_s` is its slope, `misfit_line` and `misfit_steady` are the chi-squares of the line and of a steady rate, `rates_used` is the number of blocks. Blocks whose light allows a second rate are left out; that is judged with simulated stars at the block's own rate.
 
 **side_waves.csv** (12 rows): gain of each wave at so many times the clock plus so many orbits, in all light, with the clock held fixed. Chance: 99 of 100 places between the whole orbits stay below 22, and 99 of 100 sums of three below 52.
 
 **nameless_test.csv** (8 rows): what was planted in each nameless light curve, what the reader answered, and the reader's numbers. The reader didn't see the second column. The seven made-up curves have the star's dates and errors and its leftover scatter, with the sign of every night thrown by lot.
 
-**Numbers in the entry that this script does not recalculate**, all from our study and its draft paper (version 3 of 24 December and version 4 of 30 December 2026):
+**Numbers in the entry that this script does not recalculate**, all from our study and its draft paper (version 3 of 24 December, version 5 of 31 December 2026):
 - the 95% range of the slowing (whole observing seasons drawn anew, 1,000 times)
 - 8.7 ± 0.7 nHz between two groups of years (2013.5 to 2016.5 and 2022.5 to 2025.5), and the simulated clocks
 - the values of single surveys, the gains, and the outcomes in the table of tests
 - clock noise (1.7 and 3.8 errors), the companion of 19 Jupiter masses, the forecast for 2027
 - the two values for visible light alone, from the single exposures of ZTF and ATLAS
-- the errors of the blocks, the last column of the table of cuts, and what each survey shows alone
+- the errors of the blocks, the last three columns of the table of cuts, the lead over a steady clock, and what each survey shows alone
 - Gaia's single peak (293 against at most 102), and 6.6 errors between the two sides
 - the practice with J1912-4410
 
@@ -44,7 +44,13 @@ The single exposures and the programs that measured the flash times are not atta
 
 ## The error of the blocks
 
-The paper says ± 0.4: the scatter among the cuts, about the same as a second AI agent found by drawing whole nights anew and cutting the years at random (80 draws: 3.4 ± 0.4, without Gaia 3.6 ± 0.7 with wide wings). A third agent, who had no part in the paper, wrote another program for this page. It found the same seven rates within 0.1 nHz and a fall in all 24 cuts. Its 300 draws give 3.3 ± 0.5, and 3.5 ± 0.8 without Gaia, where 5 of 299 draws don't fall. So the ± 0.4 is rather a little small than too large.
+The errors come from 900 draws of whole nights, with the years cut at random each time and everything else repeated: 0.54 with all light and 1.24 without Gaia (half of the range that holds the middle 68 of 100), rounded up. A block is left out if more than 5 of 100 simulated stars at the block's own rate end at a wrong one. That mark is a choice, and without Gaia it matters, as the first and fourth bullets show.
+
+- **Every block kept.** Then the errors are 0.6 and 2.5. In this one comparison the errors of the single rates still come from stars on the slowing clock.
+- **The old rule,** used here until 31 December 2026, simulated its stars on our own slowing clock. It gave 2.69 to 3.74 (mean 3.23), and 2.49 to 3.78 (mean 3.24) without Gaia.
+- **Two other AI agents,** with their own programs, without that rule and with a narrower search, found 3.3 ± 0.5 with all light, and 3.4 ± 1.0 and 3.5 ± 0.8 without Gaia.
+- **Another AI agent,** who had no part in the paper, wrote one more program for this correction. With the new rule its twelve cuts give 3.2 in the mean, and 2.9 without Gaia. Its redrawn nights give ± 0.5, and ± 1.2 to 1.3 without Gaia. Of 900 draws with all light 14 show no slowing; without Gaia it is 15 or 44 of 600, depending on how the leftover scatter is treated. If every block stays, but an unclear one gets a large error, the outcome is 3.2 ± 0.5, and 3.1 ± 1.1 without Gaia. With this star's scatter, simulated steady stars come back within 0.2 of zero on average, and stars that slow by 3.54 at 3.45. So the new rule doesn't make a slowing.
+- **Against a steady clock** that program finds the same leads, 155 and 81 without Gaia (300 simulated steady stars reach 14 and 16). In 40 random cuts without Gaia the lead lies between 21 and 111. One of 800 steady stars reaches 25.
 
 ## Visible light alone: two fits of the same 6,777 exposures
 
