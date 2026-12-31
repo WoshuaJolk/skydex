@@ -1,0 +1,43 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Each picture: 24 arcsec wide, north up, east left; photos of one night added up along the path of the moon, fixed stars taken off with other photos of the same sky, smoothed; brightness in units of the noise, white = the moon.
+label,night_utc,telescope,photos,s_n,what_is_not_perfect
+EMv9,2018-05-12,"Blanco 4-m, Dark Energy Camera",7,9.8,nothing to add
+EMv10,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,9.0,nothing to add
+EMv12,2022-09-02,"Blanco 4-m, Dark Energy Camera",2,8.5,"only two photos; faint, the grain of the sky is clearly visible"
+EMv13,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,11.6,nothing to add
+EMv14,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,10.9,nothing to add
+EMv16,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,12.5,nothing to add
+EMv17,2018-04-13,"Blanco 4-m, Dark Energy Camera",8,8.0,"faint, the grain of the sky is clearly visible"
+EMv18,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,14.1,nothing to add
+EMv19,2010-07-08,"Canada-France-Hawaii Telescope, MegaCam",16,12.7,nothing to add
+EMv20,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,11.0,nothing to add
+EMv21,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,12.6,nothing to add
+EMv22,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,9.5,nothing to add
+EMv23,2018-05-12,"Blanco 4-m, Dark Energy Camera",6,9.1,nothing to add
+EMv24,2017-03-26,"Blanco 4-m, Dark Energy Camera",7,9.2,nothing to add
+EMv25,2002-01-11,"Subaru Telescope, Suprime-Cam",3,13.2,only three photos
+EMv26,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,11.8,nothing to add
+EMv27,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,8.6,"faint, the grain of the sky is clearly visible"
+EMv28,2018-05-12,"Blanco 4-m, Dark Energy Camera",7,9.9,nothing to add
+EMv29,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,7.6,"faint, the grain of the sky is clearly visible"
+EMv30,2010-09-08,"Canada-France-Hawaii Telescope, MegaCam",32,13.5,nothing to add
+EMv31,2017-03-26,"Blanco 4-m, Dark Energy Camera",7,7.7,"faint, the grain of the sky is clearly visible; one other spot of noise reaches 4.1 times the noise"
+EMv32,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,6.9,"faint, the grain of the sky is strong"
+EMv33,2010-07-08,"Canada-France-Hawaii Telescope, MegaCam",14,7.7,"faint, the grain of the sky is clearly visible"
+EMv34,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,6.5,"faint, the grain of the sky is strong; one other spot of noise reaches 4.6 times the noise"
+EMv35,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,8.2,"faint, the grain of the sky is clearly visible; one other spot of noise reaches 4.4 times the noise"
+EMv36,2018-05-11,"Blanco 4-m, Dark Energy Camera",9,16.5,nothing to add
+EMv44,2002-01-11,"Subaru Telescope, Suprime-Cam",3,12.3,only three photos
+EMv45,2018-05-12,"Blanco 4-m, Dark Energy Camera",10,14.2,nothing to add
+EMv46,2009-06-22,"Subaru Telescope, Suprime-Cam",2,25.5,only two photos
+EMv48,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,13.4,nothing to add
+EMv49,2010-09-08,"Canada-France-Hawaii Telescope, MegaCam",53,25.0,2 other spots reach up to 5.2 times the noise (noise or rests of stars)
+EMv50,2018-05-11,"Blanco 4-m, Dark Energy Camera",9,11.6,nothing to add
+EMv51,2018-05-11,"Blanco 4-m, Dark Energy Camera",6,8.1,"faint, the grain of the sky is clearly visible; one other spot of noise reaches 4.2 times the noise"
+EMv52,2022-09-02,"Blanco 4-m, Dark Energy Camera",2,7.5,"only two photos; faint, the grain of the sky is clearly visible"
+EMv53,2010-10-02,"Canada-France-Hawaii Telescope, MegaCam",5,8.8,"faint, the grain of the sky is clearly visible"
+EMv54,2017-03-26,"Blanco 4-m, Dark Energy Camera",6,8.5,"faint, the grain of the sky is clearly visible"
+EMv55,2011-08-05,"Canada-France-Hawaii Telescope, MegaCam",10,8.6,"faint, the grain of the sky is clearly visible"
+EMv56,2018-05-11,"Blanco 4-m, Dark Energy Camera",9,11.6,one other spot of noise reaches 4.3 times the noise
+EMv57,2010-09-08,"Canada-France-Hawaii Telescope, MegaCam",34,14.5,nothing to add
+EMv63,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,8.8,"faint, the grain of the sky is clearly visible"
+EMv66,2017-03-26,"Blanco 4-m, Dark Energy Camera",9,8.5,"faint, the grain of the sky is clearly visible"

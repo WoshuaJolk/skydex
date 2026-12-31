@@ -1,0 +1,747 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0.
+# Python 3.11.2, numpy 2.4.6, scipy 1.17.1, astropy 8.0.3, planet file de440s.bsp
+
+$ python fit_orbits.py
+
+One orbit for each object, through all its positions (476 in all)
+
+object  positions  nights  years      size        e      tilt    period  rms     misfit       r     width  S/N
+                              million km               deg     days    arcsec                    km
+EMv9        12       6  2010-2019   23.65    0.264   165.8    742.9   0.11   20.2 for 18   24.3   2.2  3.5-14.5
+EMv10        12       6  2010-2022   22.44    0.347   165.7    686.9   0.11   16.0 for 18   24.3   2.1  4.2-14.5
+EMv12        14       7  2003-2022   23.26    0.197   165.9    724.6   0.11   20.3 for 22   23.8   2.8  4.3-7.9
+EMv13        14       7  2001-2018   11.95    0.100    29.3    267.0   0.13   23.2 for 22   23.9   2.7  3.5-8.3
+EMv14        14       7  2003-2018   22.14    0.397   166.5    673.0   0.10   16.0 for 22   24.0   2.8  4.4-9.3
+EMv16        14       7  2001-2022   24.15    0.436   153.9    766.6   0.11   16.5 for 22   24.0   2.6  3.7-8.9
+EMv17        12       6  2017-2019   21.18    0.281   147.8    629.6   0.18   33.4 for 18   24.2   2.5  4.1-6.2
+EMv18        16       8  2005-2022   22.34    0.266   165.9    682.3   0.10   23.1 for 26   24.3   2.4  4.5-9.3
+EMv19        16       8  2003-2022   22.51    0.325   161.6    690.0   0.09   21.3 for 26   24.1   2.7  4.0-8.7
+EMv20        14       7  2002-2018   24.51    0.169   146.5    784.1   0.11   24.1 for 22   24.2   2.2  3.8-8.3
+EMv21        12       6  2001-2018   23.20    0.241   143.8    721.8   0.09   11.3 for 18   24.1   2.4  3.2-9.5
+EMv22        10       5  2009-2018   21.28    0.274   149.7    634.3   0.09    9.5 for 14   24.3   2.1  3.7-6.8
+EMv23        10       5  2011-2018   22.97    0.268   164.7    711.4   0.13   12.9 for 14   24.5   2.3  3.5-6.9
+EMv24        10       5  2017-2022   22.96    0.262   163.9    710.5   0.13   10.1 for 14   24.2   2.2  3.6-7.9
+EMv25        10       5  2002-2017   20.44    0.179   145.7    597.0   0.06    5.2 for 14   24.2   2.5  3.7-10.7
+EMv26         8       4  2009-2019   23.00    0.182   161.5    712.8   0.08    5.5 for 10   24.4   2.3  3.5-8.3
+EMv27         8       4  2011-2022   21.10    0.140   146.1    626.1   0.13   10.8 for 10   24.6   2.0  3.8-5.8
+EMv28        12       6  2003-2018   21.27    0.232   149.5    633.6   0.09   11.2 for 18   24.5   2.1  3.3-7.1
+EMv29        12       6  2001-2017   18.88    0.348    43.2    529.9   0.12   16.7 for 18   24.2   2.4  3.3-7.1
+EMv30        10       5  2010-2018   22.70    0.309   165.0    698.9   0.12   13.0 for 14   24.7   1.6  3.4-8.7
+EMv31         8       4  2003-2022   24.66    0.518   157.5    791.3   0.08    6.3 for 10   24.5   2.0  3.1-6.8
+EMv32        10       5  2010-2018   22.96    0.263   162.1    710.7   0.13    7.8 for 14   24.7   2.1  3.0-5.2
+EMv33        12       6  2003-2019   23.18    0.278   166.0    721.0   0.17   19.7 for 18   24.7   2.4  3.1-5.2
+EMv34         8       4  2003-2022   22.96    0.362   165.2    710.9   0.15   12.3 for 10   24.5   2.0  3.6-4.8
+EMv35        10       5  2001-2019   23.81    0.252   161.8    750.6   0.19   16.8 for 14   24.4   2.3  3.1-6.9
+EMv36        18       9  2001-2022   22.54    0.352   164.3    691.4   0.13   48.6 for 30   23.5   3.3  3.0-11.5
+EMv44         8       4  2002-2022   18.81    0.369    44.7    527.0   0.12    6.8 for 10   24.1   2.3  3.1-9.5
+EMv45        14       7  2001-2019   22.70    0.335   151.1    698.6   0.10   23.0 for 22   24.2   2.4  3.3-10.0
+EMv46        14       7  2003-2017   23.38    0.333   150.5    730.2   0.09   19.0 for 22   23.9   3.1  3.5-14.1
+EMv48        10       5  2001-2022   23.39    0.526   153.6    730.8   0.13   18.3 for 14   24.1   2.5  3.9-9.1
+EMv49        12       6  2005-2022   22.14    0.212   163.7    672.8   0.16   22.2 for 18   24.5   1.9  3.2-19.5
+EMv50        12       6  2001-2018   24.38    0.574   150.6    777.9   0.08   14.3 for 18   24.1   2.4  3.5-10.2
+EMv51        10       5  2001-2018   22.17    0.276   165.6    674.2   0.13   12.9 for 14   24.5   2.0  3.3-5.5
+EMv52        14       7  2003-2022   22.38    0.222   164.1    684.1   0.11   15.3 for 22   24.3   2.3  3.5-5.9
+EMv53        12       6  2010-2022   22.78    0.232   166.4    702.6   0.11   19.8 for 18   24.2   2.2  4.6-7.2
+EMv54        10       5  2002-2019   23.92    0.294   145.1    755.9   0.10   10.9 for 14   24.3   2.9  3.0-6.5
+EMv55         8       4  2001-2022   25.28    0.312   151.6    821.0   0.09    8.6 for 10   24.3   2.3  4.5-24.5
+EMv56        12       6  2003-2022   22.65    0.326   161.2    696.3   0.10   13.4 for 18   24.2   2.4  3.3-8.1
+EMv57         8       4  2010-2018   22.84    0.201   165.3    705.1   0.09    7.2 for 10   24.6   1.7  3.7-10.2
+EMv63        12       6  2002-2019   22.16    0.300   164.4    673.7   0.20   20.9 for 18   24.3   2.2  3.2-6.8
+EMv66        14       7  2017-2019   20.58    0.340   151.3    603.1   0.13   13.5 for 22   24.5   2.2  3.1-6.5
+
+size: half the long axis of the orbit. tilt: to the ecliptic; more than 90 degrees means backwards.
+rms: distance from the orbit in each coordinate, root mean square.
+misfit: sum of (distance / error)^2, and how large it should be about.
+r: mean brightness. width: if the surface reflects 4% of the light. S/N: signal-to-noise of single positions.
+
+Every position minus its orbit, arcsec
+  EMv9a  2010-09-08T11:55  T14  east -0.07  north -0.04  error 0.05  S/N 13.8
+  EMv9a  2010-09-08T12:32  T14  east +0.07  north +0.06  error 0.05  S/N 14.5
+  EMv9b  2010-10-09T06:37  T14  east -0.02  north -0.13  error 0.12  S/N 5.2
+  EMv9b  2010-10-09T06:49  T14  east +0.08  north +0.05  error 0.15  S/N 3.8
+  EMv9c  2017-03-26T06:49  W84  east -0.18  north +0.17  error 0.20  S/N 3.5
+  EMv9c  2017-03-26T07:51  W84  east +0.02  north -0.30  error 0.15  S/N 4.9
+  EMv9d  2018-05-11T03:44  W84  east +0.05  north -0.16  error 0.12  S/N 6.5
+  EMv9d  2018-05-11T04:31  W84  east +0.06  north -0.17  error 0.13  S/N 6.5
+  EMv9e  2018-05-12T03:33  W84  east +0.11  north +0.02  error 0.10  S/N 7.1
+  EMv9e  2018-05-12T04:01  W84  east -0.09  north -0.05  error 0.11  S/N 6.3
+  EMv9f  2019-08-31T23:42  W84  east -0.11  north -0.01  error 0.12  S/N 4.6
+  EMv9f  2019-09-01T00:26  W84  east -0.03  north +0.06  error 0.14  S/N 4.1
+  EMv10a  2010-09-08T10:45  T14  east -0.03  north +0.02  error 0.04  S/N 13.8
+  EMv10a  2010-09-08T11:33  T14  east +0.03  north -0.00  error 0.04  S/N 14.5
+  EMv10b  2017-03-26T06:26  W84  east -0.03  north -0.05  error 0.13  S/N 6.0
+  EMv10b  2017-03-26T07:40  W84  east +0.02  north -0.03  error 0.11  S/N 6.8
+  EMv10c  2018-05-11T03:44  W84  east +0.11  north -0.18  error 0.11  S/N 6.8
+  EMv10c  2018-05-11T04:31  W84  east +0.05  north +0.03  error 0.12  S/N 6.6
+  EMv10d  2018-05-12T03:36  W84  east +0.02  north -0.00  error 0.10  S/N 6.8
+  EMv10d  2018-05-12T04:07  W84  east -0.12  north +0.01  error 0.09  S/N 7.8
+  EMv10e  2022-08-30T04:18  W84  east -0.08  north -0.04  error 0.12  S/N 5.2
+  EMv10e  2022-08-30T04:32  W84  east +0.06  north -0.06  error 0.15  S/N 4.8
+  EMv10f  2022-09-02T04:19  W84  east +0.21  north +0.14  error 0.14  S/N 5.2
+  EMv10f  2022-09-02T04:36  W84  east -0.39  north +0.07  error 0.19  S/N 4.2
+  EMv12a  2003-02-24T10:47  T14  east -0.15  north +0.05  error 0.13  S/N 4.7
+  EMv12a  2003-02-24T11:02  T14  east +0.06  north -0.04  error 0.11  S/N 5.8
+  EMv12b  2009-08-22T07:43  T14  east +0.07  north -0.02  error 0.07  S/N 7.9
+  EMv12b  2009-08-22T07:55  T14  east -0.07  north -0.01  error 0.08  S/N 7.6
+  EMv12c  2010-07-12T12:59  T14  east -0.04  north -0.07  error 0.11  S/N 6.2
+  EMv12c  2010-07-12T13:41  T14  east -0.08  north -0.02  error 0.15  S/N 4.3
+  EMv12d  2018-04-12T04:08  W84  east -0.12  north -0.08  error 0.18  S/N 5.2
+  EMv12d  2018-04-12T04:37  W84  east -0.06  north -0.26  error 0.18  S/N 5.1
+  EMv12e  2018-05-12T03:17  W84  east -0.17  north -0.07  error 0.12  S/N 6.2
+  EMv12e  2018-05-12T03:26  W84  east +0.13  north +0.12  error 0.11  S/N 6.0
+  EMv12f  2022-08-30T04:18  W84  east -0.23  north -0.03  error 0.12  S/N 5.2
+  EMv12f  2022-08-30T04:32  W84  east -0.05  north -0.01  error 0.15  S/N 4.4
+  EMv12g  2022-09-02T04:19  W84  east +0.11  north -0.10  error 0.10  S/N 7.4
+  EMv12g  2022-09-02T04:36  W84  east +0.14  north +0.03  error 0.12  S/N 6.2
+  EMv13g  2001-12-11T12:57  T14  east -0.21  north +0.03  error 0.17  S/N 3.9
+  EMv13g  2001-12-11T14:04  T14  east +0.33  north +0.04  error 0.21  S/N 3.5
+  EMv13a  2003-02-27T08:08  T14  east +0.09  north +0.06  error 0.13  S/N 3.7
+  EMv13a  2003-02-27T08:30  T14  east -0.11  north -0.10  error 0.12  S/N 4.4
+  EMv13b  2010-11-01T05:08  T14  east -0.19  north -0.04  error 0.09  S/N 6.2
+  EMv13b  2010-11-01T05:18  T14  east +0.00  north -0.07  error 0.09  S/N 5.8
+  EMv13c  2017-03-26T06:49  W84  east +0.07  north +0.01  error 0.11  S/N 7.2
+  EMv13c  2017-03-26T07:51  W84  east -0.06  north -0.07  error 0.08  S/N 8.3
+  EMv13d  2018-04-13T04:24  W84  east +0.11  north +0.22  error 0.13  S/N 5.5
+  EMv13d  2018-04-13T04:28  W84  east -0.20  north +0.32  error 0.18  S/N 3.9
+  EMv13e  2018-05-11T03:44  W84  east +0.01  north -0.03  error 0.11  S/N 6.5
+  EMv13e  2018-05-11T04:31  W84  east -0.07  north -0.05  error 0.10  S/N 7.8
+  EMv13f  2018-05-12T03:36  W84  east -0.06  north -0.03  error 0.08  S/N 7.8
+  EMv13f  2018-05-12T04:07  W84  east +0.01  north -0.06  error 0.08  S/N 8.3
+  EMv14a  2003-02-28T10:19  T14  east +0.02  north +0.07  error 0.10  S/N 5.4
+  EMv14a  2003-02-28T10:40  T14  east -0.05  north +0.01  error 0.08  S/N 6.5
+  EMv14b  2009-08-22T07:43  T14  east +0.01  north -0.00  error 0.07  S/N 7.6
+  EMv14b  2009-08-22T07:47  T14  east -0.07  north -0.05  error 0.08  S/N 6.5
+  EMv14c  2009-09-15T08:12  T14  east +0.02  north -0.03  error 0.07  S/N 7.8
+  EMv14c  2009-09-15T08:20  T14  east +0.03  north +0.00  error 0.06  S/N 9.3
+  EMv14d  2010-07-08T12:41  T14  east -0.07  north +0.03  error 0.13  S/N 5.5
+  EMv14d  2010-07-08T13:52  T14  east -0.21  north -0.05  error 0.14  S/N 5.0
+  EMv14e  2010-07-12T13:07  T14  east +0.11  north -0.20  error 0.15  S/N 4.4
+  EMv14e  2010-07-12T14:04  T14  east -0.06  north +0.03  error 0.14  S/N 4.6
+  EMv14f  2018-04-13T04:06  W84  east +0.13  north -0.23  error 0.12  S/N 6.5
+  EMv14f  2018-04-13T04:33  W84  east -0.26  north -0.06  error 0.16  S/N 5.0
+  EMv14g  2018-05-12T03:23  W84  east -0.00  north -0.02  error 0.07  S/N 9.1
+  EMv14g  2018-05-12T03:51  W84  east -0.02  north -0.02  error 0.09  S/N 7.1
+  EMv16a  2001-12-09T13:40  T14  east -0.29  north +0.06  error 0.21  S/N 4.0
+  EMv16a  2001-12-09T14:29  T14  east +0.34  north -0.06  error 0.15  S/N 5.2
+  EMv16b  2003-02-27T08:12  T14  east -0.00  north +0.00  error 0.13  S/N 4.3
+  EMv16b  2003-02-27T08:59  T14  east -0.06  north +0.02  error 0.09  S/N 5.5
+  EMv16c  2017-03-24T06:28  W84  east +0.10  north +0.10  error 0.15  S/N 6.5
+  EMv16c  2017-03-24T07:32  W84  east -0.04  north +0.02  error 0.11  S/N 8.7
+  EMv16d  2017-03-25T05:26  W84  east -0.00  north -0.22  error 0.24  S/N 3.7
+  EMv16d  2017-03-25T05:41  W84  east -0.12  north -0.09  error 0.20  S/N 4.6
+  EMv16e  2017-03-26T06:26  W84  east -0.05  north +0.06  error 0.09  S/N 8.9
+  EMv16e  2017-03-26T07:40  W84  east +0.11  north -0.05  error 0.09  S/N 8.3
+  EMv16f  2022-08-30T04:21  W84  east +0.07  north +0.01  error 0.10  S/N 6.2
+  EMv16f  2022-08-30T04:36  W84  east -0.15  north +0.07  error 0.12  S/N 5.8
+  EMv16g  2022-09-02T04:22  W84  east +0.01  north -0.08  error 0.09  S/N 7.8
+  EMv16g  2022-09-02T04:39  W84  east +0.04  north +0.04  error 0.12  S/N 5.6
+  EMv17a  2017-03-24T06:37  W84  east -0.45  north +0.05  error 0.15  S/N 6.2
+  EMv17a  2017-03-24T07:36  W84  east +0.22  north -0.13  error 0.22  S/N 4.1
+  EMv17b  2017-03-26T06:26  W84  east +0.12  north -0.06  error 0.13  S/N 6.2
+  EMv17b  2017-03-26T07:40  W84  east +0.08  north +0.04  error 0.14  S/N 5.0
+  EMv17c  2018-04-13T04:06  W84  east +0.28  north -0.01  error 0.16  S/N 5.2
+  EMv17c  2018-04-13T04:33  W84  east -0.12  north +0.24  error 0.13  S/N 6.0
+  EMv17d  2018-05-11T03:29  W84  east -0.32  north -0.06  error 0.18  S/N 5.4
+  EMv17d  2018-05-11T04:05  W84  east -0.09  north -0.22  error 0.18  S/N 5.2
+  EMv17e  2018-05-12T03:17  W84  east +0.16  north -0.16  error 0.16  S/N 4.1
+  EMv17e  2018-05-12T03:26  W84  east +0.02  north +0.00  error 0.12  S/N 5.2
+  EMv17f  2019-09-01T23:38  W84  east +0.03  north +0.27  error 0.12  S/N 4.7
+  EMv17f  2019-09-02T00:01  W84  east -0.04  north -0.17  error 0.10  S/N 6.2
+  EMv18h  2005-03-11T14:03  T09  east +0.10  north +0.04  error 0.09  S/N 7.4
+  EMv18h  2005-03-11T14:40  T09  east +0.37  north +0.07  error 0.15  S/N 4.5
+  EMv18a  2010-07-08T13:00  T14  east +0.09  north -0.05  error 0.08  S/N 7.9
+  EMv18a  2010-07-08T14:04  T14  east -0.06  north +0.02  error 0.11  S/N 5.4
+  EMv18b  2017-03-23T06:02  W84  east +0.05  north +0.10  error 0.14  S/N 4.5
+  EMv18b  2017-03-23T06:34  W84  east +0.05  north -0.07  error 0.13  S/N 4.6
+  EMv18c  2017-03-24T06:33  W84  east -0.02  north -0.01  error 0.16  S/N 6.5
+  EMv18c  2017-03-24T07:32  W84  east -0.04  north -0.16  error 0.14  S/N 6.5
+  EMv18d  2017-03-26T06:26  W84  east +0.01  north +0.04  error 0.09  S/N 8.9
+  EMv18d  2017-03-26T07:40  W84  east -0.12  north +0.01  error 0.08  S/N 9.3
+  EMv18e  2018-04-13T04:01  W84  east -0.02  north +0.16  error 0.13  S/N 6.8
+  EMv18e  2018-04-13T04:33  W84  east +0.02  north -0.08  error 0.14  S/N 5.8
+  EMv18f  2018-05-12T03:20  W84  east -0.02  north -0.12  error 0.09  S/N 6.8
+  EMv18f  2018-05-12T03:51  W84  east +0.03  north +0.01  error 0.08  S/N 8.3
+  EMv18g  2022-08-30T04:18  W84  east +0.17  north -0.02  error 0.11  S/N 6.2
+  EMv18g  2022-08-30T04:32  W84  east +0.05  north -0.19  error 0.13  S/N 5.0
+  EMv19a  2003-02-27T08:30  T14  east -0.02  north +0.00  error 0.07  S/N 7.2
+  EMv19a  2003-02-27T09:35  T14  east +0.07  north +0.01  error 0.09  S/N 5.5
+  EMv19b  2010-07-08T12:53  T14  east +0.07  north -0.02  error 0.07  S/N 8.7
+  EMv19b  2010-07-08T13:56  T14  east -0.12  north +0.05  error 0.07  S/N 8.3
+  EMv19c  2010-07-10T12:48  T14  east +0.06  north +0.03  error 0.15  S/N 4.3
+  EMv19c  2010-07-10T12:55  T14  east -0.02  north -0.02  error 0.10  S/N 6.2
+  EMv19d  2010-07-12T12:59  T14  east -0.01  north +0.16  error 0.13  S/N 5.0
+  EMv19d  2010-07-12T13:41  T14  east -0.01  north +0.15  error 0.12  S/N 5.0
+  EMv19e  2018-04-12T04:04  W84  east +0.18  north -0.18  error 0.17  S/N 6.0
+  EMv19e  2018-04-12T04:37  W84  east -0.11  north -0.08  error 0.19  S/N 4.9
+  EMv19f  2018-05-11T03:29  W84  east -0.03  north -0.08  error 0.17  S/N 5.0
+  EMv19f  2018-05-11T04:05  W84  east +0.11  north +0.04  error 0.20  S/N 4.8
+  EMv19g  2018-05-12T03:20  W84  east +0.07  north -0.14  error 0.08  S/N 8.1
+  EMv19g  2018-05-12T03:51  W84  east -0.15  north +0.06  error 0.08  S/N 7.6
+  EMv19h  2022-08-30T04:21  W84  east +0.04  north +0.07  error 0.09  S/N 6.9
+  EMv19h  2022-08-30T04:36  W84  east -0.10  north -0.12  error 0.16  S/N 4.0
+  EMv20g  2002-01-11T08:26  T09  east -0.08  north +0.12  error 0.15  S/N 4.2
+  EMv20g  2002-01-11T09:16  T09  east +0.05  north -0.20  error 0.15  S/N 4.4
+  EMv20a  2009-08-22T07:43  T14  east +0.09  north -0.04  error 0.08  S/N 7.8
+  EMv20a  2009-08-22T07:55  T14  east +0.17  north +0.08  error 0.11  S/N 5.1
+  EMv20b  2009-09-15T08:08  T14  east -0.05  north +0.10  error 0.07  S/N 7.2
+  EMv20b  2009-09-15T08:20  T14  east -0.13  north -0.12  error 0.07  S/N 7.8
+  EMv20c  2017-03-23T06:02  W84  east +0.20  north -0.12  error 0.15  S/N 4.4
+  EMv20c  2017-03-23T06:34  W84  east -0.10  north -0.08  error 0.15  S/N 3.9
+  EMv20d  2017-03-24T07:32  W84  east +0.08  north -0.17  error 0.28  S/N 3.8
+  EMv20d  2017-03-24T07:40  W84  east +0.06  north -0.24  error 0.24  S/N 4.0
+  EMv20e  2017-03-26T06:34  W84  east +0.03  north -0.04  error 0.10  S/N 7.8
+  EMv20e  2017-03-26T07:40  W84  east -0.07  north +0.10  error 0.09  S/N 8.3
+  EMv20f  2018-05-12T03:20  W84  east -0.01  north -0.03  error 0.08  S/N 7.9
+  EMv20f  2018-05-12T03:51  W84  east +0.02  north -0.01  error 0.09  S/N 7.1
+  EMv21a  2001-12-09T14:04  T14  east +0.11  north -0.09  error 0.25  S/N 3.2
+  EMv21a  2001-12-09T14:54  T14  east -0.01  north -0.01  error 0.15  S/N 5.1
+  EMv21b  2003-02-26T09:35  T14  east +0.01  north -0.01  error 0.09  S/N 6.2
+  EMv21b  2003-02-26T09:52  T14  east -0.02  north -0.02  error 0.16  S/N 3.4
+  EMv21c  2017-03-23T06:02  W84  east -0.18  north -0.06  error 0.16  S/N 3.7
+  EMv21c  2017-03-23T06:34  W84  east +0.12  north -0.05  error 0.13  S/N 4.7
+  EMv21d  2017-03-24T06:37  W84  east -0.08  north -0.20  error 0.14  S/N 6.9
+  EMv21d  2017-03-24T07:32  W84  east -0.18  north +0.16  error 0.14  S/N 6.3
+  EMv21e  2017-03-26T06:26  W84  east +0.14  north -0.04  error 0.10  S/N 7.4
+  EMv21e  2017-03-26T07:40  W84  east -0.03  north +0.06  error 0.08  S/N 9.5
+  EMv21f  2018-05-12T03:13  W84  east +0.01  north -0.04  error 0.09  S/N 6.5
+  EMv21f  2018-05-12T03:45  W84  east +0.04  north +0.02  error 0.09  S/N 6.2
+  EMv22a  2009-08-22T07:43  T14  east -0.08  north +0.13  error 0.16  S/N 3.7
+  EMv22a  2009-08-22T07:55  T14  east +0.10  north -0.09  error 0.10  S/N 6.2
+  EMv22b  2009-09-15T08:12  T14  east -0.02  north -0.03  error 0.08  S/N 6.3
+  EMv22b  2009-09-15T08:16  T14  east -0.01  north +0.06  error 0.07  S/N 6.6
+  EMv22c  2017-03-24T06:37  W84  east -0.02  north +0.19  error 0.18  S/N 5.4
+  EMv22c  2017-03-24T07:36  W84  east +0.08  north +0.00  error 0.26  S/N 3.9
+  EMv22d  2017-03-26T06:26  W84  east -0.10  north +0.17  error 0.13  S/N 5.8
+  EMv22d  2017-03-26T07:40  W84  east +0.06  north -0.14  error 0.11  S/N 6.8
+  EMv22e  2018-05-12T03:20  W84  east +0.00  north -0.06  error 0.14  S/N 4.3
+  EMv22e  2018-05-12T03:51  W84  east -0.01  north +0.05  error 0.10  S/N 5.8
+  EMv23a  2011-08-04T13:23  T14  east -0.05  north +0.06  error 0.18  S/N 3.5
+  EMv23a  2011-08-04T13:51  T14  east -0.12  north +0.21  error 0.14  S/N 4.2
+  EMv23b  2011-08-05T13:26  T14  east +0.16  north +0.00  error 0.10  S/N 5.9
+  EMv23b  2011-08-05T14:29  T14  east -0.15  north -0.20  error 0.13  S/N 4.1
+  EMv23c  2017-03-24T06:33  W84  east +0.08  north +0.02  error 0.26  S/N 4.0
+  EMv23c  2017-03-24T07:32  W84  east -0.08  north -0.03  error 0.26  S/N 3.6
+  EMv23d  2018-05-11T03:29  W84  east +0.04  north -0.15  error 0.17  S/N 5.1
+  EMv23d  2018-05-11T04:02  W84  east -0.17  north +0.31  error 0.26  S/N 3.8
+  EMv23e  2018-05-12T03:20  W84  east +0.06  north +0.02  error 0.09  S/N 6.9
+  EMv23e  2018-05-12T03:51  W84  east -0.05  north -0.02  error 0.10  S/N 6.3
+  EMv24a  2017-03-24T06:19  W84  east +0.28  north -0.33  error 0.20  S/N 5.5
+  EMv24a  2017-03-24T07:45  W84  east -0.13  north +0.11  error 0.27  S/N 3.6
+  EMv24b  2017-03-26T06:49  W84  east +0.02  north +0.04  error 0.14  S/N 5.2
+  EMv24b  2017-03-26T07:51  W84  east -0.06  north +0.04  error 0.09  S/N 7.6
+  EMv24c  2018-05-11T03:44  W84  east -0.10  north +0.23  error 0.16  S/N 4.8
+  EMv24c  2018-05-11T04:31  W84  east -0.09  north +0.03  error 0.21  S/N 4.1
+  EMv24d  2018-05-12T03:33  W84  east +0.08  north -0.10  error 0.11  S/N 5.8
+  EMv24d  2018-05-12T04:01  W84  east -0.01  north -0.05  error 0.17  S/N 5.6
+  EMv24e  2022-08-30T04:18  W84  east +0.02  north -0.02  error 0.08  S/N 7.9
+  EMv24e  2022-08-30T04:32  W84  east -0.03  north +0.04  error 0.11  S/N 6.0
+  EMv25e  2002-01-11T08:58  T09  east +0.04  north -0.01  error 0.07  S/N 10.7
+  EMv25e  2002-01-11T09:24  T09  east -0.08  north +0.05  error 0.09  S/N 7.6
+  EMv25a  2003-02-24T10:08  T14  east -0.08  north -0.01  error 0.17  S/N 3.7
+  EMv25a  2003-02-24T10:28  T14  east +0.05  north -0.02  error 0.15  S/N 4.3
+  EMv25b  2010-07-08T13:04  T14  east -0.04  north -0.06  error 0.14  S/N 5.0
+  EMv25b  2010-07-08T13:52  T14  east +0.07  north -0.08  error 0.12  S/N 5.8
+  EMv25c  2017-03-23T05:57  W84  east +0.16  north -0.03  error 0.13  S/N 5.8
+  EMv25c  2017-03-23T06:30  W84  east +0.02  north +0.05  error 0.10  S/N 6.2
+  EMv25d  2017-03-26T06:49  W84  east -0.04  north -0.02  error 0.13  S/N 5.6
+  EMv25d  2017-03-26T07:51  W84  east -0.06  north +0.04  error 0.11  S/N 6.5
+  EMv26a  2009-08-22T07:43  T14  east -0.23  north -0.04  error 0.16  S/N 3.5
+  EMv26a  2009-08-22T07:55  T14  east +0.09  north +0.01  error 0.10  S/N 6.6
+  EMv26b  2017-03-23T06:02  W84  east -0.10  north +0.08  error 0.18  S/N 3.5
+  EMv26b  2017-03-23T06:34  W84  east -0.04  north +0.09  error 0.14  S/N 4.5
+  EMv26c  2017-03-26T06:26  W84  east -0.01  north -0.07  error 0.09  S/N 8.3
+  EMv26c  2017-03-26T07:40  W84  east +0.06  north +0.02  error 0.09  S/N 7.8
+  EMv26d  2019-08-31T23:42  W84  east -0.05  north -0.02  error 0.12  S/N 4.6
+  EMv26d  2019-09-01T00:33  W84  east +0.05  north +0.04  error 0.13  S/N 4.2
+  EMv27a  2011-08-05T13:20  T14  east +0.06  north -0.05  error 0.11  S/N 4.4
+  EMv27a  2011-08-05T14:14  T14  east -0.06  north +0.05  error 0.11  S/N 4.3
+  EMv27b  2018-05-11T03:40  W84  east -0.38  north -0.10  error 0.17  S/N 4.9
+  EMv27b  2018-05-11T03:54  W84  east +0.15  north +0.14  error 0.19  S/N 4.3
+  EMv27c  2018-05-12T03:36  W84  east +0.00  north +0.13  error 0.13  S/N 4.9
+  EMv27c  2018-05-12T04:07  W84  east +0.13  north -0.11  error 0.12  S/N 5.8
+  EMv27d  2022-08-30T04:21  W84  east -0.01  north -0.03  error 0.15  S/N 4.4
+  EMv27d  2022-08-30T04:36  W84  east +0.02  north +0.04  error 0.19  S/N 3.8
+  EMv28f  2003-02-06T09:33  T09  east -0.04  north -0.02  error 0.11  S/N 6.5
+  EMv28f  2003-02-06T09:47  T09  east -0.01  north -0.01  error 0.14  S/N 4.7
+  EMv28a  2003-02-27T10:14  T14  east -0.10  north -0.06  error 0.14  S/N 4.0
+  EMv28a  2003-02-27T10:57  T14  east +0.24  north -0.02  error 0.17  S/N 3.8
+  EMv28b  2011-08-05T13:20  T14  east -0.08  north +0.00  error 0.10  S/N 5.2
+  EMv28b  2011-08-05T14:14  T14  east +0.01  north +0.11  error 0.10  S/N 5.1
+  EMv28c  2017-03-25T05:26  W84  east -0.08  north +0.17  error 0.28  S/N 3.3
+  EMv28c  2017-03-25T05:30  W84  east +0.08  north -0.06  error 0.24  S/N 3.6
+  EMv28d  2018-05-11T03:44  W84  east +0.07  north -0.17  error 0.11  S/N 7.1
+  EMv28d  2018-05-11T04:31  W84  east +0.02  north -0.04  error 0.13  S/N 5.8
+  EMv28e  2018-05-12T03:33  W84  east -0.04  north +0.15  error 0.10  S/N 6.2
+  EMv28e  2018-05-12T04:04  W84  east -0.06  north -0.05  error 0.10  S/N 7.1
+  EMv29a  2001-12-11T12:53  T14  east +0.06  north -0.11  error 0.27  S/N 3.3
+  EMv29a  2001-12-11T13:26  T14  east +0.16  north -0.08  error 0.15  S/N 5.6
+  EMv29f  2002-01-11T07:21  T09  east -0.24  north +0.05  error 0.17  S/N 4.3
+  EMv29f  2002-01-11T08:09  T09  east -0.00  north +0.04  error 0.10  S/N 6.9
+  EMv29b  2003-02-26T09:15  T14  east +0.06  north -0.12  error 0.13  S/N 4.1
+  EMv29b  2003-02-26T09:48  T14  east +0.05  north -0.00  error 0.10  S/N 6.2
+  EMv29c  2003-02-27T10:22  T14  east +0.05  north -0.04  error 0.13  S/N 4.1
+  EMv29c  2003-02-27T10:43  T14  east -0.10  north +0.10  error 0.09  S/N 5.8
+  EMv29d  2017-03-24T06:37  W84  east +0.06  north +0.08  error 0.14  S/N 7.1
+  EMv29d  2017-03-24T07:32  W84  east -0.24  north +0.07  error 0.16  S/N 5.8
+  EMv29e  2017-03-26T06:26  W84  east +0.00  north -0.27  error 0.13  S/N 5.8
+  EMv29e  2017-03-26T07:40  W84  east +0.09  north +0.11  error 0.11  S/N 6.2
+  EMv30a  2010-09-08T10:58  T14  east +0.08  north +0.00  error 0.07  S/N 8.1
+  EMv30a  2010-09-08T12:13  T14  east -0.08  north -0.05  error 0.07  S/N 8.7
+  EMv30b  2010-10-02T09:01  T14  east -0.03  north +0.00  error 0.17  S/N 3.6
+  EMv30b  2010-10-02T09:10  T14  east +0.00  north +0.26  error 0.14  S/N 4.2
+  EMv30c  2017-03-26T06:34  W84  east +0.20  north +0.05  error 0.23  S/N 3.4
+  EMv30c  2017-03-26T07:40  W84  east -0.12  north -0.07  error 0.15  S/N 4.8
+  EMv30d  2018-05-11T03:47  W84  east -0.17  north -0.04  error 0.23  S/N 3.5
+  EMv30d  2018-05-11T04:31  W84  east -0.24  north -0.23  error 0.21  S/N 3.8
+  EMv30e  2018-05-12T03:33  W84  east +0.12  north +0.00  error 0.12  S/N 5.8
+  EMv30e  2018-05-12T04:07  W84  east -0.02  north +0.11  error 0.17  S/N 4.0
+  EMv31a  2003-02-27T08:30  T14  east +0.01  north +0.00  error 0.14  S/N 4.1
+  EMv31a  2003-02-27T09:35  T14  east -0.01  north -0.01  error 0.17  S/N 3.1
+  EMv31b  2017-03-26T06:52  W84  east -0.03  north -0.08  error 0.11  S/N 6.8
+  EMv31b  2017-03-26T07:54  W84  east +0.08  north +0.20  error 0.17  S/N 4.5
+  EMv31c  2018-05-12T03:20  W84  east -0.13  north +0.03  error 0.10  S/N 6.3
+  EMv31c  2018-05-12T03:51  W84  east +0.17  north -0.04  error 0.12  S/N 5.4
+  EMv31d  2022-08-30T04:21  W84  east +0.03  north +0.00  error 0.15  S/N 4.4
+  EMv31d  2022-08-30T04:36  W84  east -0.03  north +0.01  error 0.19  S/N 3.6
+  EMv32a  2010-07-08T13:12  T14  east -0.09  north -0.03  error 0.21  S/N 3.5
+  EMv32a  2010-07-08T14:00  T14  east +0.00  north -0.11  error 0.15  S/N 4.4
+  EMv32b  2011-08-05T13:20  T14  east -0.02  north -0.14  error 0.15  S/N 3.3
+  EMv32b  2011-08-05T14:24  T14  east +0.10  north +0.03  error 0.12  S/N 3.9
+  EMv32c  2017-03-24T06:33  W84  east -0.03  north +0.39  error 0.25  S/N 4.1
+  EMv32c  2017-03-24T07:32  W84  east +0.08  north -0.17  error 0.20  S/N 4.8
+  EMv32d  2017-03-26T06:26  W84  east -0.02  north +0.10  error 0.15  S/N 5.2
+  EMv32d  2017-03-26T06:41  W84  east -0.02  north -0.18  error 0.15  S/N 4.8
+  EMv32e  2018-05-11T03:29  W84  east -0.14  north +0.00  error 0.29  S/N 3.0
+  EMv32e  2018-05-11T04:05  W84  east +0.16  north +0.01  error 0.31  S/N 3.3
+  EMv33a  2003-02-24T10:47  T14  east -0.05  north +0.12  error 0.22  S/N 3.2
+  EMv33a  2003-02-24T11:02  T14  east -0.10  north +0.07  error 0.24  S/N 3.1
+  EMv33f  2005-03-11T14:07  T09  east -0.25  north -0.22  error 0.22  S/N 3.2
+  EMv33f  2005-03-11T14:44  T09  east -0.03  north -0.18  error 0.18  S/N 4.0
+  EMv33b  2010-07-08T12:53  T14  east +0.04  north +0.17  error 0.15  S/N 3.9
+  EMv33b  2010-07-08T13:56  T14  east +0.01  north -0.19  error 0.11  S/N 5.2
+  EMv33c  2017-03-24T06:28  W84  east +0.13  north -0.17  error 0.25  S/N 4.9
+  EMv33c  2017-03-24T07:32  W84  east -0.35  north -0.38  error 0.28  S/N 3.6
+  EMv33d  2019-08-31T23:42  W84  east -0.06  north -0.12  error 0.11  S/N 5.1
+  EMv33d  2019-09-01T00:33  W84  east -0.00  north +0.08  error 0.12  S/N 4.4
+  EMv33e  2019-09-01T23:38  W84  east +0.19  north +0.17  error 0.14  S/N 4.2
+  EMv33e  2019-09-02T00:01  W84  east -0.12  north -0.13  error 0.14  S/N 4.3
+  EMv34a  2003-02-27T08:12  T14  east -0.27  north -0.02  error 0.15  S/N 3.6
+  EMv34a  2003-02-27T08:34  T14  east +0.18  north +0.01  error 0.13  S/N 4.4
+  EMv34b  2017-03-26T06:26  W84  east -0.05  north -0.12  error 0.17  S/N 4.8
+  EMv34b  2017-03-26T07:40  W84  east +0.07  north +0.19  error 0.20  S/N 3.7
+  EMv34c  2022-08-30T04:21  W84  east +0.18  north +0.12  error 0.16  S/N 4.2
+  EMv34c  2022-08-30T04:36  W84  east -0.20  north -0.25  error 0.19  S/N 4.2
+  EMv34d  2022-09-02T04:22  W84  east +0.06  north +0.11  error 0.21  S/N 3.7
+  EMv34d  2022-09-02T04:39  W84  east -0.16  north +0.00  error 0.23  S/N 3.6
+  EMv35e  2001-12-10T13:42  T14  east +0.01  north +0.12  error 0.23  S/N 3.1
+  EMv35e  2001-12-10T14:16  T14  east +0.12  north +0.12  error 0.17  S/N 4.3
+  EMv35a  2010-11-01T04:56  T14  east +0.08  north +0.09  error 0.17  S/N 3.1
+  EMv35a  2010-11-01T05:05  T14  east -0.10  north -0.14  error 0.13  S/N 3.9
+  EMv35b  2017-03-24T06:28  W84  east +0.03  north +0.62  error 0.24  S/N 4.4
+  EMv35b  2017-03-24T07:32  W84  east -0.22  north -0.32  error 0.27  S/N 3.7
+  EMv35c  2018-05-12T03:20  W84  east +0.02  north -0.06  error 0.13  S/N 5.2
+  EMv35c  2018-05-12T03:51  W84  east -0.03  north -0.00  error 0.10  S/N 6.9
+  EMv35d  2019-08-31T23:42  W84  east -0.07  north +0.07  error 0.11  S/N 5.1
+  EMv35d  2019-09-01T00:33  W84  east +0.18  north -0.11  error 0.12  S/N 4.6
+  EMv36i  2001-12-10T13:42  T14  east -0.15  north -0.13  error 0.15  S/N 5.0
+  EMv36i  2001-12-10T14:16  T14  east +0.16  north -0.12  error 0.09  S/N 8.7
+  EMv36a  2003-02-25T10:55  T14  east +0.08  north +0.27  error 0.21  S/N 3.0
+  EMv36a  2003-02-25T11:25  T14  east +0.06  north +0.16  error 0.13  S/N 5.0
+  EMv36b  2011-08-05T13:26  T14  east -0.02  north -0.08  error 0.07  S/N 7.9
+  EMv36b  2011-08-05T14:29  T14  east +0.00  north +0.03  error 0.05  S/N 11.2
+  EMv36c  2018-04-13T04:24  W84  east +0.20  north -0.04  error 0.13  S/N 5.8
+  EMv36c  2018-04-13T04:28  W84  east +0.40  north -0.02  error 0.14  S/N 5.1
+  EMv36d  2018-05-11T03:44  W84  east -0.19  north -0.05  error 0.07  S/N 11.5
+  EMv36d  2018-05-11T04:27  W84  east -0.06  north +0.05  error 0.07  S/N 11.5
+  EMv36e  2018-05-12T03:36  W84  east -0.01  north -0.07  error 0.06  S/N 11.2
+  EMv36e  2018-05-12T04:07  W84  east +0.13  north +0.02  error 0.06  S/N 11.0
+  EMv36f  2019-07-04T23:21  W84  east -0.07  north -0.07  error 0.14  S/N 6.2
+  EMv36f  2019-07-04T23:37  W84  east +0.14  north +0.18  error 0.15  S/N 5.5
+  EMv36g  2022-08-30T04:18  W84  east +0.12  north +0.02  error 0.08  S/N 7.8
+  EMv36g  2022-08-30T04:32  W84  east -0.12  north -0.17  error 0.09  S/N 7.4
+  EMv36h  2022-09-02T04:19  W84  east +0.04  north -0.08  error 0.11  S/N 6.6
+  EMv36h  2022-09-02T04:36  W84  east +0.06  north -0.02  error 0.13  S/N 5.9
+  EMv44a  2002-01-11T08:54  T09  east -0.02  north +0.02  error 0.07  S/N 9.5
+  EMv44a  2002-01-11T09:20  T09  east +0.06  north -0.13  error 0.19  S/N 7.9
+  EMv44b  2003-02-28T11:21  T14  east -0.21  north +0.08  error 0.21  S/N 3.5
+  EMv44b  2003-02-28T11:43  T14  east +0.31  north -0.19  error 0.25  S/N 3.1
+  EMv44c  2018-05-12T03:36  W84  east -0.03  north +0.03  error 0.17  S/N 3.8
+  EMv44c  2018-05-12T04:07  W84  east +0.11  north +0.05  error 0.11  S/N 5.9
+  EMv44d  2022-08-30T04:18  W84  east +0.00  north -0.03  error 0.12  S/N 5.2
+  EMv44d  2022-08-30T04:32  W84  east +0.16  north +0.01  error 0.13  S/N 5.2
+  EMv45a  2001-12-09T10:59  T14  east -0.08  north +0.27  error 0.15  S/N 4.2
+  EMv45a  2001-12-09T11:34  T14  east +0.02  north -0.22  error 0.15  S/N 4.2
+  EMv45b  2003-02-24T10:47  T14  east +0.09  north +0.08  error 0.20  S/N 3.3
+  EMv45b  2003-02-24T11:02  T14  east -0.12  north +0.08  error 0.12  S/N 5.2
+  EMv45c  2005-03-11T14:15  T09  east +0.10  north -0.06  error 0.09  S/N 7.1
+  EMv45c  2005-03-11T15:28  T09  east -0.10  north +0.07  error 0.08  S/N 8.3
+  EMv45d  2010-10-02T09:01  T14  east -0.21  north -0.04  error 0.09  S/N 6.2
+  EMv45d  2010-10-02T09:10  T14  east +0.11  north +0.01  error 0.09  S/N 6.8
+  EMv45e  2018-05-11T03:44  W84  east -0.03  north +0.01  error 0.09  S/N 8.5
+  EMv45e  2018-05-11T04:31  W84  east +0.11  north -0.06  error 0.08  S/N 9.5
+  EMv45f  2018-05-12T03:36  W84  east -0.03  north +0.01  error 0.07  S/N 10.0
+  EMv45f  2018-05-12T04:07  W84  east -0.05  north -0.01  error 0.08  S/N 8.3
+  EMv45g  2019-09-01T23:38  W84  east +0.06  north +0.13  error 0.17  S/N 3.3
+  EMv45g  2019-09-02T00:01  W84  east -0.10  north -0.04  error 0.14  S/N 4.0
+  EMv46a  2003-02-28T10:04  T14  east -0.08  north +0.04  error 0.07  S/N 7.6
+  EMv46a  2003-02-28T10:26  T14  east +0.10  north -0.06  error 0.08  S/N 6.3
+  EMv46b  2003-03-25T07:53  T14  east -0.05  north +0.14  error 0.14  S/N 4.4
+  EMv46b  2003-03-25T08:44  T14  east +0.16  north -0.09  error 0.19  S/N 3.5
+  EMv46c  2009-06-21T13:46  T09  east -0.15  north +0.04  error 0.10  S/N 7.4
+  EMv46c  2009-06-21T14:37  T09  east -0.02  north -0.14  error 0.11  S/N 5.8
+  EMv46g  2009-06-22T14:06  T09  east +0.15  north +0.09  error 0.10  S/N 14.1
+  EMv46g  2009-06-22T14:30  T09  east +0.08  north +0.04  error 0.10  S/N 14.1
+  EMv46d  2009-09-15T08:16  T14  east -0.01  north -0.01  error 0.05  S/N 11.7
+  EMv46d  2009-09-15T08:20  T14  east -0.06  north +0.02  error 0.08  S/N 5.9
+  EMv46e  2017-03-24T06:19  W84  east +0.11  north +0.08  error 0.15  S/N 6.8
+  EMv46e  2017-03-24T07:49  W84  east +0.07  north -0.02  error 0.13  S/N 7.2
+  EMv46f  2017-03-26T06:45  W84  east -0.11  north +0.13  error 0.10  S/N 7.6
+  EMv46f  2017-03-26T06:56  W84  east +0.04  north -0.09  error 0.09  S/N 7.9
+  EMv48a  2001-12-09T13:40  T14  east +0.06  north -0.30  error 0.17  S/N 4.0
+  EMv48a  2001-12-09T14:29  T14  east -0.05  north +0.25  error 0.16  S/N 4.6
+  EMv48b  2017-03-24T06:33  W84  east +0.03  north -0.04  error 0.12  S/N 8.3
+  EMv48b  2017-03-24T07:32  W84  east -0.07  north +0.17  error 0.15  S/N 6.3
+  EMv48c  2017-03-26T06:26  W84  east -0.12  north -0.10  error 0.09  S/N 8.1
+  EMv48c  2017-03-26T07:40  W84  east +0.09  north +0.04  error 0.08  S/N 9.1
+  EMv48d  2022-08-30T04:21  W84  east +0.12  north +0.12  error 0.13  S/N 5.0
+  EMv48d  2022-08-30T04:36  W84  east +0.11  north -0.23  error 0.17  S/N 3.9
+  EMv48e  2022-09-02T04:22  W84  east -0.08  north +0.10  error 0.10  S/N 6.8
+  EMv48e  2022-09-02T04:39  W84  east -0.06  north -0.12  error 0.12  S/N 6.2
+  EMv49a  2005-03-11T13:47  T09  east -0.17  north +0.07  error 0.15  S/N 3.9
+  EMv49a  2005-03-11T14:24  T09  east +0.22  north -0.12  error 0.16  S/N 3.8
+  EMv49b  2010-09-08T10:52  T14  east -0.00  north +0.03  error 0.04  S/N 19.5
+  EMv49b  2010-09-08T12:17  T14  east -0.02  north -0.00  error 0.04  S/N 19.5
+  EMv49c  2017-03-26T06:49  W84  east -0.19  north -0.03  error 0.15  S/N 5.1
+  EMv49c  2017-03-26T06:56  W84  east +0.34  north +0.15  error 0.18  S/N 4.2
+  EMv49d  2018-05-11T03:37  W84  east -0.26  north -0.02  error 0.21  S/N 4.0
+  EMv49d  2018-05-11T03:47  W84  east +0.00  north +0.02  error 0.23  S/N 3.6
+  EMv49e  2018-05-12T03:33  W84  east +0.20  north -0.23  error 0.12  S/N 5.6
+  EMv49e  2018-05-12T04:04  W84  east -0.11  north -0.02  error 0.14  S/N 4.5
+  EMv49f  2022-08-30T04:18  W84  east +0.36  north -0.00  error 0.24  S/N 3.2
+  EMv49f  2022-08-30T04:32  W84  east -0.07  north -0.04  error 0.17  S/N 4.8
+  EMv50a  2001-12-11T12:53  T14  east +0.08  north +0.08  error 0.22  S/N 3.5
+  EMv50a  2001-12-11T13:26  T14  east -0.09  north -0.05  error 0.17  S/N 4.5
+  EMv50b  2003-02-27T08:34  T14  east +0.14  north +0.01  error 0.09  S/N 5.5
+  EMv50b  2003-02-27T08:59  T14  east -0.06  north +0.04  error 0.08  S/N 6.6
+  EMv50c  2003-02-28T10:22  T14  east +0.13  north -0.09  error 0.13  S/N 4.6
+  EMv50c  2003-02-28T10:44  T14  east -0.14  north +0.02  error 0.09  S/N 6.2
+  EMv50d  2005-03-11T14:52  T09  east -0.04  north -0.02  error 0.08  S/N 7.8
+  EMv50d  2005-03-11T15:28  T09  east +0.05  north +0.01  error 0.10  S/N 6.5
+  EMv50e  2018-05-11T03:40  W84  east +0.02  north +0.13  error 0.08  S/N 9.8
+  EMv50e  2018-05-11T04:31  W84  east -0.04  north +0.02  error 0.11  S/N 7.2
+  EMv50f  2018-05-12T03:33  W84  east +0.04  north -0.06  error 0.07  S/N 10.2
+  EMv50f  2018-05-12T04:04  W84  east -0.12  north -0.11  error 0.11  S/N 5.6
+  EMv51a  2001-12-09T11:39  T14  east +0.02  north -0.09  error 0.10  S/N 5.4
+  EMv51a  2001-12-09T13:09  T14  east -0.01  north -0.02  error 0.20  S/N 3.3
+  EMv51b  2005-03-11T14:03  T09  east +0.13  north -0.08  error 0.14  S/N 4.7
+  EMv51b  2005-03-11T14:40  T09  east -0.25  north +0.03  error 0.18  S/N 3.7
+  EMv51c  2017-03-26T06:30  W84  east +0.20  north -0.10  error 0.15  S/N 5.2
+  EMv51c  2017-03-26T07:40  W84  east -0.11  north +0.20  error 0.16  S/N 4.5
+  EMv51d  2018-05-11T03:29  W84  east -0.04  north -0.06  error 0.19  S/N 5.5
+  EMv51d  2018-05-11T04:05  W84  east -0.04  north +0.28  error 0.21  S/N 4.8
+  EMv51e  2018-05-12T03:20  W84  east -0.11  north -0.08  error 0.14  S/N 4.6
+  EMv51e  2018-05-12T03:26  W84  east +0.09  north -0.16  error 0.14  S/N 4.5
+  EMv52a  2003-02-24T10:32  T14  east -0.21  north +0.01  error 0.15  S/N 4.1
+  EMv52a  2003-02-24T11:06  T14  east -0.09  north -0.18  error 0.19  S/N 3.5
+  EMv52b  2010-10-09T06:37  T14  east -0.10  north -0.17  error 0.14  S/N 3.8
+  EMv52b  2010-10-09T06:49  T14  east -0.04  north +0.21  error 0.14  S/N 4.2
+  EMv52c  2011-08-05T13:15  T14  east +0.05  north -0.02  error 0.13  S/N 4.4
+  EMv52c  2011-08-05T13:49  T14  east +0.00  north +0.03  error 0.11  S/N 5.0
+  EMv52d  2017-03-23T05:57  W84  east +0.12  north +0.04  error 0.17  S/N 4.1
+  EMv52d  2017-03-23T06:30  W84  east -0.01  north +0.01  error 0.12  S/N 5.8
+  EMv52e  2017-03-26T06:56  W84  east +0.19  north -0.16  error 0.18  S/N 3.7
+  EMv52e  2017-03-26T07:54  W84  east +0.00  north +0.09  error 0.14  S/N 5.4
+  EMv52f  2022-08-30T04:18  W84  east +0.04  north +0.06  error 0.12  S/N 5.2
+  EMv52f  2022-08-30T04:32  W84  east +0.15  north -0.18  error 0.14  S/N 4.6
+  EMv52g  2022-09-02T04:19  W84  east -0.06  north +0.15  error 0.12  S/N 5.9
+  EMv52g  2022-09-02T04:36  W84  east +0.05  north -0.04  error 0.14  S/N 5.8
+  EMv53a  2010-10-02T09:01  T14  east -0.05  north +0.01  error 0.08  S/N 7.2
+  EMv53a  2010-10-02T09:10  T14  east +0.01  north -0.13  error 0.09  S/N 5.8
+  EMv53b  2010-10-09T06:40  T14  east +0.13  north +0.04  error 0.10  S/N 5.5
+  EMv53b  2010-10-09T06:46  T14  east -0.05  north +0.09  error 0.12  S/N 5.2
+  EMv53c  2017-02-24T15:03  T14  east +0.08  north +0.01  error 0.09  S/N 5.8
+  EMv53c  2017-02-24T15:19  T14  east -0.05  north +0.07  error 0.11  S/N 4.8
+  EMv53d  2018-05-11T03:29  W84  east +0.28  north -0.13  error 0.18  S/N 4.9
+  EMv53d  2018-05-11T04:05  W84  east -0.14  north +0.16  error 0.21  S/N 4.6
+  EMv53e  2018-05-12T03:20  W84  east -0.12  north +0.20  error 0.10  S/N 6.6
+  EMv53e  2018-05-12T03:51  W84  east +0.06  north -0.21  error 0.12  S/N 5.1
+  EMv53f  2022-09-02T04:22  W84  east -0.03  north +0.03  error 0.13  S/N 5.0
+  EMv53f  2022-09-02T04:39  W84  east -0.06  north +0.02  error 0.13  S/N 5.2
+  EMv54a  2002-01-10T06:00  T09  east +0.02  north -0.03  error 0.13  S/N 5.2
+  EMv54a  2002-01-10T06:31  T09  east +0.12  north -0.09  error 0.11  S/N 6.5
+  EMv54b  2003-03-27T07:32  T14  east -0.24  north +0.01  error 0.21  S/N 3.0
+  EMv54b  2003-03-27T07:59  T14  east -0.05  north +0.12  error 0.18  S/N 3.6
+  EMv54c  2017-03-26T06:26  W84  east +0.12  north -0.04  error 0.12  S/N 6.5
+  EMv54c  2017-03-26T06:38  W84  east -0.11  north +0.04  error 0.12  S/N 5.9
+  EMv54d  2019-08-31T23:32  W84  east +0.08  north -0.13  error 0.11  S/N 5.1
+  EMv54d  2019-09-01T00:14  W84  east +0.00  north -0.02  error 0.10  S/N 5.2
+  EMv54e  2019-09-01T23:38  W84  east -0.22  north +0.04  error 0.14  S/N 4.1
+  EMv54e  2019-09-02T00:01  W84  east +0.04  north +0.03  error 0.10  S/N 5.8
+  EMv55a  2001-12-11T12:48  T14  east -0.05  north -0.05  error 0.13  S/N 5.4
+  EMv55a  2001-12-11T13:21  T14  east +0.07  north -0.18  error 0.13  S/N 5.6
+  EMv55b  2010-09-08T10:45  T14  east +0.00  north +0.00  error 0.04  S/N 24.5
+  EMv55b  2010-09-08T12:13  T14  east -0.01  north -0.02  error 0.04  S/N 20.4
+  EMv55c  2011-08-05T13:38  T14  east +0.08  north -0.06  error 0.09  S/N 6.0
+  EMv55c  2011-08-05T14:29  T14  east -0.02  north -0.10  error 0.09  S/N 5.4
+  EMv55d  2022-08-30T04:21  W84  east -0.08  north -0.22  error 0.14  S/N 4.6
+  EMv55d  2022-08-30T04:36  W84  east +0.07  north -0.08  error 0.15  S/N 4.5
+  EMv56a  2003-02-26T09:23  T14  east +0.05  north -0.02  error 0.16  S/N 3.7
+  EMv56a  2003-02-26T09:39  T14  east +0.06  north +0.16  error 0.16  S/N 3.4
+  EMv56b  2003-03-27T06:06  T14  east -0.18  north +0.13  error 0.16  S/N 3.3
+  EMv56b  2003-03-27T06:33  T14  east +0.05  north -0.06  error 0.15  S/N 3.4
+  EMv56c  2018-05-11T03:47  W84  east -0.06  north +0.10  error 0.10  S/N 7.6
+  EMv56c  2018-05-11T04:31  W84  east +0.12  north -0.08  error 0.09  S/N 8.1
+  EMv56d  2018-05-12T03:36  W84  east +0.02  north +0.07  error 0.09  S/N 7.4
+  EMv56d  2018-05-12T04:07  W84  east -0.03  north +0.02  error 0.11  S/N 5.5
+  EMv56e  2022-08-30T04:18  W84  east +0.01  north -0.11  error 0.09  S/N 7.2
+  EMv56e  2022-08-30T04:32  W84  east -0.09  north -0.05  error 0.10  S/N 6.5
+  EMv56f  2022-09-02T04:19  W84  east +0.14  north +0.12  error 0.16  S/N 4.4
+  EMv56f  2022-09-02T04:36  W84  east +0.09  north +0.18  error 0.16  S/N 5.1
+  EMv57a  2010-09-08T10:58  T14  east -0.06  north +0.02  error 0.06  S/N 8.9
+  EMv57a  2010-09-08T12:20  T14  east +0.04  north -0.01  error 0.06  S/N 10.2
+  EMv57b  2010-10-02T09:01  T14  east +0.17  north -0.10  error 0.12  S/N 5.1
+  EMv57b  2010-10-02T09:10  T14  east -0.07  north +0.05  error 0.12  S/N 4.7
+  EMv57c  2017-03-26T06:26  W84  east -0.10  north +0.12  error 0.17  S/N 4.6
+  EMv57c  2017-03-26T07:40  W84  east +0.09  north -0.20  error 0.20  S/N 3.7
+  EMv57d  2018-05-12T03:17  W84  east -0.02  north -0.03  error 0.16  S/N 4.5
+  EMv57d  2018-05-12T03:23  W84  east +0.00  north -0.03  error 0.11  S/N 5.8
+  EMv63a  2002-01-10T05:49  T09  east +0.13  north +0.07  error 0.11  S/N 5.8
+  EMv63a  2002-01-10T06:27  T09  east -0.07  north +0.27  error 0.18  S/N 3.6
+  EMv63b  2002-01-11T05:22  T09  east +0.20  north +0.27  error 0.29  S/N 4.2
+  EMv63b  2002-01-11T06:25  T09  east -0.58  north -0.04  error 0.39  S/N 3.2
+  EMv63c  2017-03-26T06:45  W84  east -0.16  north -0.12  error 0.12  S/N 6.8
+  EMv63c  2017-03-26T07:51  W84  east +0.02  north -0.04  error 0.13  S/N 6.0
+  EMv63d  2018-04-13T04:10  W84  east -0.34  north +0.22  error 0.22  S/N 3.9
+  EMv63d  2018-04-13T04:37  W84  east +0.13  north -0.27  error 0.18  S/N 4.3
+  EMv63e  2018-05-12T03:26  W84  east +0.14  north +0.04  error 0.13  S/N 5.4
+  EMv63e  2018-05-12T03:58  W84  east -0.17  north -0.07  error 0.15  S/N 4.8
+  EMv63f  2019-07-05T00:30  W84  east -0.02  north -0.09  error 0.20  S/N 3.5
+  EMv63f  2019-07-05T00:40  W84  east +0.17  north -0.01  error 0.15  S/N 4.4
+  EMv66a  2017-02-24T14:58  T14  east +0.05  north -0.24  error 0.16  S/N 3.1
+  EMv66a  2017-02-24T15:14  T14  east -0.04  north -0.01  error 0.14  S/N 3.3
+  EMv66b  2017-03-24T06:33  W84  east +0.09  north -0.02  error 0.19  S/N 4.9
+  EMv66b  2017-03-24T07:32  W84  east -0.05  north +0.25  error 0.21  S/N 4.4
+  EMv66c  2017-03-26T06:26  W84  east +0.02  north +0.09  error 0.13  S/N 5.8
+  EMv66c  2017-03-26T07:40  W84  east -0.02  north -0.04  error 0.14  S/N 5.2
+  EMv66d  2018-04-12T04:08  W84  east +0.05  north -0.33  error 0.26  S/N 3.5
+  EMv66d  2018-04-12T04:37  W84  east +0.12  north -0.01  error 0.28  S/N 3.3
+  EMv66e  2018-04-13T04:10  W84  east +0.26  north -0.20  error 0.21  S/N 3.8
+  EMv66e  2018-04-13T04:37  W84  east +0.05  north +0.02  error 0.12  S/N 6.5
+  EMv66f  2018-05-12T03:26  W84  east -0.09  north +0.04  error 0.14  S/N 4.0
+  EMv66f  2018-05-12T03:58  W84  east -0.11  north +0.22  error 0.16  S/N 3.8
+  EMv66g  2019-07-05T23:26  W84  east -0.10  north +0.07  error 0.16  S/N 4.8
+  EMv66g  2019-07-05T23:55  W84  east -0.01  north -0.12  error 0.17  S/N 4.7
+
+Places on 2027-01-15 00:00 UTC from the center of the Earth, J2000
+  EMv9  right ascension 149.02067  declination +13.23047  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv10  right ascension 149.40365  declination +13.33035  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv12  right ascension 149.49783  declination +13.39866  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv13  right ascension 148.26574  declination +14.22773  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv14  right ascension 148.57678  declination +14.25048  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv16  right ascension 145.74543  declination +15.59427  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv17  right ascension 146.16867  declination +13.90585  uncertain by 0.9 arcsec (1 sigma, longest axis)
+  EMv18  right ascension 149.38897  declination +12.96822  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv19  right ascension 147.54526  declination +13.90787  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv20  right ascension 145.15191  declination +14.89610  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv21  right ascension 146.55444  declination +15.53390  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv22  right ascension 147.20264  declination +13.29133  uncertain by 1.8 arcsec (1 sigma, longest axis)
+  EMv23  right ascension 148.40733  declination +13.45063  uncertain by 1.0 arcsec (1 sigma, longest axis)
+  EMv24  right ascension 149.32525  declination +14.12416  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv25  right ascension 148.19007  declination +13.03366  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv26  right ascension 145.67085  declination +14.19626  uncertain by 2.4 arcsec (1 sigma, longest axis)
+  EMv27  right ascension 147.42496  declination +14.89682  uncertain by 15.4 arcsec (1 sigma, longest axis)
+  EMv28  right ascension 147.89092  declination +14.30368  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv29  right ascension 147.73136  declination +14.83787  uncertain by 0.7 arcsec (1 sigma, longest axis)
+  EMv30  right ascension 149.40150  declination +13.10646  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv31  right ascension 146.21246  declination +15.11481  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv32  right ascension 146.89993  declination +14.43587  uncertain by 1.3 arcsec (1 sigma, longest axis)
+  EMv33  right ascension 148.23460  declination +13.49154  uncertain by 0.4 arcsec (1 sigma, longest axis)
+  EMv34  right ascension 146.48245  declination +14.30141  uncertain by 6.0 arcsec (1 sigma, longest axis)
+  EMv35  right ascension 144.72861  declination +14.37418  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv36  right ascension 147.84305  declination +13.53382  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv44  right ascension 148.73338  declination +14.19678  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv45  right ascension 149.78169  declination +13.43111  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv46  right ascension 149.40858  declination +12.33703  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv48  right ascension 146.12577  declination +14.91236  uncertain by 0.4 arcsec (1 sigma, longest axis)
+  EMv49  right ascension 145.81351  declination +14.11152  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv50  right ascension 147.65837  declination +13.60688  uncertain by 0.5 arcsec (1 sigma, longest axis)
+  EMv51  right ascension 149.12561  declination +14.21050  uncertain by 1.0 arcsec (1 sigma, longest axis)
+  EMv52  right ascension 147.16332  declination +13.84446  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv53  right ascension 146.19207  declination +14.65756  uncertain by 0.2 arcsec (1 sigma, longest axis)
+  EMv54  right ascension 149.92781  declination +13.52654  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv55  right ascension 147.61472  declination +14.75160  uncertain by 0.3 arcsec (1 sigma, longest axis)
+  EMv56  right ascension 148.50822  declination +14.17075  uncertain by 0.7 arcsec (1 sigma, longest axis)
+  EMv57  right ascension 146.13264  declination +14.55312  uncertain by 1.2 arcsec (1 sigma, longest axis)
+  EMv63  right ascension 145.63758  declination +15.23077  uncertain by 0.1 arcsec (1 sigma, longest axis)
+  EMv66  right ascension 146.09727  declination +14.84781  uncertain by 3.3 arcsec (1 sigma, longest axis)
+
+$ python leave_one_season_out.py
+
+One season left out, the orbit fitted to the other positions of the same object
+
+object  season  positions  distance from that orbit  place known to (1 sigma, longest axis)  chance
+EMv9    2010       4       0.12 to 0.92 arcsec         0.42 arcsec                         0.16
+EMv9    2017       2       0.14 to 0.62 arcsec         0.63 arcsec                         0.15
+EMv9    2018       4       0.17 to 0.30 arcsec         0.14 arcsec                         0.35
+EMv9    2019       2       0.20 to 0.26 arcsec         0.12 arcsec                         0.64
+EMv10    2010       2       0.91 to 0.96 arcsec         1.43 arcsec                         0.80
+EMv10    2017       2       0.77 to 0.81 arcsec         1.27 arcsec                         0.94
+EMv10    2018       4       0.84 to 1.11 arcsec         2.48 arcsec                         0.62
+EMv10    2022       4      33.31 to 33.89 arcsec        27.68 arcsec                         0.25
+EMv12    2003       2       0.19 to 0.41 arcsec         0.27 arcsec                         0.59
+EMv12    2009       2       0.15 to 0.29 arcsec         0.28 arcsec                         0.62
+EMv12    2010       2       0.12 to 0.13 arcsec         0.07 arcsec                         0.86
+EMv12    2018       4       0.12 to 0.32 arcsec         0.12 arcsec                         0.38
+EMv12    2022       4       0.13 to 0.49 arcsec         0.41 arcsec                         0.37
+EMv13    2001       2       0.22 to 0.33 arcsec         0.14 arcsec                         0.41
+EMv13    2003       2       0.07 to 0.21 arcsec         0.19 arcsec                         0.65
+EMv13    2010       2       0.21 to 0.28 arcsec         0.09 arcsec                         0.08
+EMv13    2017       2       0.09 to 0.23 arcsec         0.15 arcsec                         0.58
+EMv13    2018       6       0.17 to 0.34 arcsec         0.16 arcsec                         0.46
+EMv14    2003       2       0.55 to 0.62 arcsec         0.48 arcsec                         0.49
+EMv14    2009       4       0.23 to 0.25 arcsec         0.55 arcsec                         0.78
+EMv14    2010       4       0.21 to 0.39 arcsec         0.12 arcsec                         0.48
+EMv14    2018       4       0.46 to 0.83 arcsec         0.84 arcsec                         0.29
+EMv16    2001       2       0.28 to 0.41 arcsec         0.37 arcsec                         0.10
+EMv16    2003       2       1.11 to 1.12 arcsec         1.90 arcsec                         0.82
+EMv16    2017       6       0.68 to 0.95 arcsec         0.72 arcsec                         0.89
+EMv16    2022       4       0.71 to 0.87 arcsec         0.65 arcsec                         0.74
+EMv17    2017       4      12.60 to 13.16 arcsec         7.94 arcsec                         0.06
+EMv17    2018       6      34.56 to 35.52 arcsec        19.89 arcsec                         0.09
+EMv17    2019       2       1.39 to 1.41 arcsec         0.81 arcsec                         0.02
+EMv18    2005       2       0.26 to 0.49 arcsec         0.10 arcsec                         0.03
+EMv18    2010       2       0.06 to 0.17 arcsec         0.12 arcsec                         0.60
+EMv18    2017       6       0.50 to 0.71 arcsec         0.21 arcsec                         0.32
+EMv18    2018       4       0.40 to 0.54 arcsec         0.32 arcsec                         0.62
+EMv18    2022       2       0.45 to 0.61 arcsec         0.47 arcsec                         0.11
+EMv19    2003       2       0.84 to 0.91 arcsec         0.52 arcsec                         0.47
+EMv19    2010       6       0.03 to 0.22 arcsec         0.23 arcsec                         0.70
+EMv19    2018       6       0.03 to 0.40 arcsec         0.26 arcsec                         0.38
+EMv19    2022       2       0.11 to 0.32 arcsec         0.31 arcsec                         0.68
+EMv20    2002       2       1.12 to 1.16 arcsec         0.59 arcsec                         0.17
+EMv20    2009       4       0.08 to 0.24 arcsec         0.19 arcsec                         0.07
+EMv20    2017       6       0.09 to 0.39 arcsec         0.33 arcsec                         0.82
+EMv20    2018       2       0.28 to 0.31 arcsec         0.27 arcsec                         0.85
+EMv21    2001       2       0.75 to 0.75 arcsec         1.36 arcsec                         0.94
+EMv21    2003       2       0.79 to 0.81 arcsec         2.12 arcsec                         0.99
+EMv21    2017       6       0.15 to 0.46 arcsec         0.44 arcsec                         0.55
+EMv21    2018       2       0.05 to 0.10 arcsec         0.42 arcsec                         0.97
+EMv22    2009       4      no test: without this season the place is only known to about 2 arcmin
+EMv22    2017       4       0.09 to 0.43 arcsec         1.57 arcsec                         0.61
+EMv22    2018       2       2.50 to 2.51 arcsec         2.86 arcsec                         0.84
+EMv23    2011       4      no test: without this season the place is only known to about 6 arcmin
+EMv23    2017       2      no test: without this season the place is only known to about 1 arcmin
+EMv23    2018       4      no test: without this season the place is only known to about 4 arcmin
+EMv24    2017       4      no test: without this season the place is only known to about 5 arcmin
+EMv24    2018       4      22.85 to 23.14 arcsec        44.92 arcsec                         0.72
+EMv24    2022       2      no test: without this season the place is only known to about 2 arcmin
+EMv25    2002       2       1.22 to 1.35 arcsec         1.70 arcsec                         0.63
+EMv25    2003       2       0.88 to 0.89 arcsec         0.90 arcsec                         0.85
+EMv25    2010       2       0.08 to 0.13 arcsec         0.06 arcsec                         0.87
+EMv25    2017       4       0.14 to 0.21 arcsec         0.24 arcsec                         0.93
+EMv26    2009       2      13.18 to 13.50 arcsec        27.98 arcsec                         0.38
+EMv26    2017       4      no test: without this season the place is only known to about 37 arcmin
+EMv26    2019       2       4.42 to 4.49 arcsec         6.97 arcsec                         0.78
+EMv27    2011       2      no test: without this season the place is only known to about 1 arcmin
+EMv27    2018       4      no test: without this season the place is only known to about 11 arcmin
+EMv27    2022       2      no test: without this season the place is only known to about 2 arcmin
+EMv28    2003       4       1.08 to 1.60 arcsec         8.29 arcsec                         0.85
+EMv28    2011       2       0.10 to 0.13 arcsec         0.08 arcsec                         0.66
+EMv28    2017       2       0.77 to 0.84 arcsec         1.13 arcsec                         0.89
+EMv28    2018       4       0.14 to 0.31 arcsec         0.18 arcsec                         0.53
+EMv29    2001       4       2.40 to 3.17 arcsec        39.38 arcsec                         0.81
+EMv29    2003       4       2.31 to 2.47 arcsec         2.49 arcsec                         0.54
+EMv29    2017       4       8.75 to 9.10 arcsec        32.48 arcsec                         0.30
+EMv30    2010       4      no test: without this season the place is only known to about 74 arcmin
+EMv30    2017       2      10.37 to 10.62 arcsec         8.86 arcsec                         0.34
+EMv30    2018       4      11.24 to 11.50 arcsec         7.34 arcsec                         0.55
+EMv31    2003       2       0.03 to 0.03 arcsec         0.55 arcsec                         1.00
+EMv31    2017       2       0.16 to 0.30 arcsec         1.67 arcsec                         0.65
+EMv31    2018       2       0.12 to 0.18 arcsec         0.27 arcsec                         0.43
+EMv31    2022       2       0.02 to 0.03 arcsec         0.14 arcsec                         1.00
+EMv32    2010       2       0.14 to 0.22 arcsec         0.31 arcsec                         0.87
+EMv32    2011       2       0.15 to 0.23 arcsec         0.37 arcsec                         0.72
+EMv32    2017       4       0.41 to 0.78 arcsec         0.66 arcsec                         0.64
+EMv32    2018       2       3.11 to 3.14 arcsec         4.75 arcsec                         0.92
+EMv33    2003       2       0.27 to 0.28 arcsec         0.18 arcsec                         0.86
+EMv33    2005       2       0.27 to 0.47 arcsec         0.20 arcsec                         0.38
+EMv33    2010       2       0.39 to 0.73 arcsec         0.26 arcsec                         0.06
+EMv33    2017       2       0.29 to 0.52 arcsec         0.95 arcsec                         0.34
+EMv33    2019       4       0.05 to 0.23 arcsec         0.18 arcsec                         0.50
+EMv34    2003       2       3.56 to 4.01 arcsec         7.46 arcsec                         0.26
+EMv34    2017       2       4.02 to 4.33 arcsec        44.79 arcsec                         0.79
+EMv34    2022       4      no test: without this season the place is only known to about 11 arcmin
+EMv35    2001       2       0.22 to 0.33 arcsec         0.57 arcsec                         0.80
+EMv35    2010       2       0.18 to 0.47 arcsec         0.22 arcsec                         0.38
+EMv35    2017       2       0.38 to 0.68 arcsec         0.12 arcsec                         0.06
+EMv35    2018       2       0.74 to 0.80 arcsec         1.09 arcsec                         0.88
+EMv35    2019       2       0.16 to 0.47 arcsec         0.23 arcsec                         0.18
+EMv36    2001       2       0.15 to 0.27 arcsec         0.09 arcsec                         0.09
+EMv36    2003       2       0.34 to 0.43 arcsec         0.21 arcsec                         0.28
+EMv36    2011       2       0.03 to 0.10 arcsec         0.09 arcsec                         0.75
+EMv36    2018       6       0.04 to 0.43 arcsec         0.06 arcsec                         0.01
+EMv36    2019       2       0.09 to 0.23 arcsec         0.07 arcsec                         0.62
+EMv36    2022       4       0.21 to 0.36 arcsec         0.09 arcsec                         0.11
+EMv44    2002       2       1.02 to 1.10 arcsec         0.87 arcsec                         0.68
+EMv44    2003       2       1.13 to 1.36 arcsec         0.94 arcsec                         0.31
+EMv44    2018       2       0.40 to 0.50 arcsec         1.00 arcsec                         0.72
+EMv44    2022       2       0.47 to 0.48 arcsec         1.47 arcsec                         0.66
+EMv45    2001       2       0.13 to 0.37 arcsec         0.29 arcsec                         0.24
+EMv45    2003       2       0.09 to 0.21 arcsec         0.12 arcsec                         0.67
+EMv45    2005       2       0.10 to 0.14 arcsec         0.07 arcsec                         0.37
+EMv45    2010       2       0.05 to 0.28 arcsec         0.08 arcsec                         0.09
+EMv45    2018       4       0.08 to 0.14 arcsec         0.18 arcsec                         0.92
+EMv45    2019       2       0.11 to 0.14 arcsec         0.12 arcsec                         0.85
+EMv46    2003       4       0.22 to 0.46 arcsec         0.45 arcsec                         0.65
+EMv46    2009       6       0.27 to 0.58 arcsec         0.86 arcsec                         0.74
+EMv46    2017       4       0.10 to 0.25 arcsec         0.25 arcsec                         0.66
+EMv48    2001       2      19.38 to 19.39 arcsec        18.52 arcsec                         0.14
+EMv48    2017       4      14.01 to 14.23 arcsec        10.45 arcsec                         0.41
+EMv48    2022       4      no test: without this season the place is only known to about 1 arcmin
+EMv49    2005       2       0.17 to 0.27 arcsec         0.15 arcsec                         0.41
+EMv49    2010       2       0.11 to 0.13 arcsec         0.07 arcsec                         0.48
+EMv49    2017       2       0.19 to 0.38 arcsec         0.17 arcsec                         0.20
+EMv49    2018       4       0.07 to 0.38 arcsec         0.14 arcsec                         0.27
+EMv49    2022       2       0.19 to 0.63 arcsec         0.28 arcsec                         0.47
+EMv50    2001       2       0.13 to 0.20 arcsec         0.69 arcsec                         0.95
+EMv50    2003       4       0.05 to 0.19 arcsec         0.17 arcsec                         0.52
+EMv50    2005       2       0.01 to 0.09 arcsec         0.16 arcsec                         0.95
+EMv50    2018       4      no test: without this season the place is only known to about 2 arcmin
+EMv51    2001       2       0.14 to 0.21 arcsec         0.34 arcsec                         0.76
+EMv51    2005       2       0.55 to 0.58 arcsec         1.16 arcsec                         0.34
+EMv51    2017       2       0.28 to 0.50 arcsec         0.26 arcsec                         0.21
+EMv51    2018       4       1.55 to 1.76 arcsec         1.79 arcsec                         0.66
+EMv52    2003       2       0.26 to 0.33 arcsec         0.15 arcsec                         0.36
+EMv52    2010       2       0.40 to 0.48 arcsec         0.20 arcsec                         0.15
+EMv52    2011       2       0.26 to 0.29 arcsec         0.27 arcsec                         0.90
+EMv52    2017       4       0.05 to 0.29 arcsec         0.11 arcsec                         0.91
+EMv52    2022       4       0.24 to 0.35 arcsec         0.19 arcsec                         0.56
+EMv53    2010       4       1.12 to 1.37 arcsec         1.54 arcsec                         0.65
+EMv53    2017       2       0.10 to 0.14 arcsec         0.27 arcsec                         0.78
+EMv53    2018       4       0.58 to 0.93 arcsec         0.73 arcsec                         0.07
+EMv53    2022       2       0.31 to 0.34 arcsec         0.41 arcsec                         0.90
+EMv54    2002       2       7.98 to 8.00 arcsec        11.73 arcsec                         0.43
+EMv54    2003       2       0.39 to 0.42 arcsec         0.21 arcsec                         0.49
+EMv54    2017       2       1.97 to 2.21 arcsec         1.37 arcsec                         0.34
+EMv54    2019       4       0.49 to 0.70 arcsec         0.45 arcsec                         0.47
+EMv55    2001       2       3.03 to 3.11 arcsec         1.74 arcsec                         0.16
+EMv55    2010       2       1.14 to 1.16 arcsec         0.57 arcsec                         0.20
+EMv55    2011       2       6.32 to 6.43 arcsec         4.99 arcsec                         0.18
+EMv55    2022       2       3.59 to 3.75 arcsec         2.07 arcsec                         0.15
+EMv56    2003       4       2.78 to 3.67 arcsec        32.16 arcsec                         0.85
+EMv56    2018       4       1.10 to 1.35 arcsec         1.70 arcsec                         0.68
+EMv56    2022       4       4.33 to 4.71 arcsec        17.88 arcsec                         0.57
+EMv57    2010       4      no test: without this season the place is only known to about 129 arcmin
+EMv57    2017       2       1.39 to 1.74 arcsec         2.13 arcsec                         0.57
+EMv57    2018       2       1.05 to 1.08 arcsec         3.13 arcsec                         0.94
+EMv63    2002       4       0.75 to 1.30 arcsec         1.12 arcsec                         0.26
+EMv63    2017       2       0.25 to 0.44 arcsec         0.20 arcsec                         0.15
+EMv63    2018       4       3.96 to 4.82 arcsec         2.06 arcsec                         0.08
+EMv63    2019       2       0.63 to 0.82 arcsec         0.32 arcsec                         0.22
+EMv66    2017       6       0.07 to 0.94 arcsec         1.37 arcsec                         0.70
+EMv66    2018       6       0.03 to 0.48 arcsec         0.38 arcsec                         0.67
+EMv66    2019       2       0.20 to 0.22 arcsec         0.21 arcsec                         0.78
+
+chance: how often a true orbit would miss the season by this much or more, with the errors of the positions included
+146 of 161 seasons tested. The smallest chance is 0.01 (EMv36 in 2018).
+Of 424 positions, 284 lie closer than expected (root mean square), 140 farther, 12 more than twice as far.
