@@ -71,14 +71,17 @@ class Data:
 def residuals(p, D, t0):
     """measured minus fitted, arcsec east and north"""
     y0 = np.r_[p[:3] * 1e-3, p[3:] * 1e-5]
-    te = D.t - D.lt
-    X = np.empty((3, len(te)))
-    for q in (te >= t0, te < t0):
-        if q.any():
-            k = np.flatnonzero(q)[np.argsort(abs(te[q] - t0))]
-            end = te[k[-1]]
-            sol = solve_ivp(rhs, (t0, end + math.copysign(1, end - t0)), y0, "DOP853", t_eval=te[k], rtol=1e-9, atol=1e-12)
-            X[:, k] = sol.y[:3]
+    lt = D.lt  # start from Jupiter's light time, then use the moon's own
+    for _ in range(3):
+        te = D.t - lt
+        X = np.empty((3, len(te)))
+        for q in (te >= t0, te < t0):
+            if q.any():
+                k = np.flatnonzero(q)[np.argsort(abs(te[q] - t0))]
+                end = te[k[-1]]
+                sol = solve_ivp(rhs, (t0, end + math.copysign(1, end - t0)), y0, "DOP853", t_eval=te[k], rtol=1e-9, atol=1e-12)
+                X[:, k] = sol.y[:3]
+        lt = np.linalg.norm(X + body(5, te) - D.obs, axis=0) / C
     z = X + body(5, te) - D.obs
     z = z / np.linalg.norm(z, axis=0)
     return -(z * D.e).sum(0) * ARC, -(z * D.n).sum(0) * ARC
