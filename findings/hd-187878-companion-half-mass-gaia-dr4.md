@@ -52,7 +52,7 @@ viewer_data:
         style: line
         points: [[2, 0.41], [2.1, 0.422], [2.2, 0.435], [2.3, 0.447], [2.4, 0.459], [2.5, 0.471], [2.6, 0.483], [2.7, 0.494], [2.8, 0.506], [2.9, 0.517], [3, 0.528], [3.1, 0.539], [3.2, 0.55], [3.3, 0.561], [3.4, 0.572], [3.5, 0.582], [3.6, 0.593]]
       - label: "published 2022"
-        color: "#111827"
+        color: "#a855f7"
         points: [[2.789, 0.51]]
 reproduce:
   command: "python3 findings/code/hd-187878-companion-half-mass-gaia-dr4/check_hd187878.py"
