@@ -119,7 +119,7 @@ def main():
     print("%d positions, chi2 %.1f for %d degrees of freedom" % (len(R), 2 * s.cost, 2 * len(R) - 6))
     print("osculating at JD %.2f TDB: a %.3f million km, e %.4f, i %.2f deg (ecliptic)" % ((T0,) + elements(s.x)))
     show(R, dx, dy)
-    for y, Y in (("2003", ("2003",)),("2017", ("2017",)),("2018", ("2018",))):
+    for y, Y in (("2003", ("2003",)),("2009", ("2009",)),("2017", ("2017",)),("2018", ("2018",))):
         keep, test = Data([r for r in R if r["date_utc"][:4] not in Y]), Data([r for r in R if r["date_utc"][:4] in Y])
         h = fit(keep, s.x, T0)
         dx, dy = residuals(h.x, test, T0)

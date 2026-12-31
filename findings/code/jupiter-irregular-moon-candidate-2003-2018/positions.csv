@@ -2,6 +2,8 @@ date_utc,jd_utc,ra_deg,dec_deg,sigma_arcsec,station,exposures_stacked,signal_to_
 2003-02-28 10:40,2452698.944862,131.207653,18.612014,.15,T14,3,8.3,yes,measured here from added-up images
 2003-03-25 09:36,2452723.900343,129.458523,19.109619,.25,T14,3,4.7,yes,measured here from added-up images
 2003-03-27 10:09,2452725.923336,129.408413,19.127706,.25,T14,3,3.7,yes,measured here from added-up images
+2009-08-22 07:49,2455065.825955,321.886799,-15.439646,.1,T14,4,21.6,yes,"measured by Owen Colegrove (@emrgnt-cmplxty) in the follow-up seen-in-2009, checked here"
+2009-09-15 08:14,2455089.843320,319.041533,-16.314170,.1,T14,4,18.4,yes,"measured by Owen Colegrove (@emrgnt-cmplxty) in the follow-up seen-in-2009, checked here"
 2017-03-24 07:08,2457836.797872,199.864963,-6.350242,.12,W84,9,7.5,yes,measured here from added-up images
 2017-03-26 06:54,2457838.788184,199.676770,-6.261730,.12,W84,9,17.7,yes,measured here from added-up images
 2018-04-12 04:37,2458220.692400,227.456025,-16.648272,.3,807,1,,yes,"MPC tracklet jw8120c, not measured here"
