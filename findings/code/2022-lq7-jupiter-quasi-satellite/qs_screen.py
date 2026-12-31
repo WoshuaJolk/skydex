@@ -40,7 +40,9 @@ def meanlon(P, V):
     return np.degrees(Om+w+M), a
 
 def add(s, a, e, i, Om, w, M):
-    s.add(primary=s.particles[0].copy(), m=0, a=a, e=e, inc=i, Omega=Om, omega=w, M=M)
+    # the elements are for the Sun alone, so use its mass here even when the model Sun also holds the inner planets
+    sun = s.particles[0].copy(); sun.m = 1.
+    s.add(primary=sun, m=0, a=a, e=e, inc=i, Omega=Om, omega=w, M=M)
 
 def track(pl, ep, els, yrs, dt, samp, integrator='whfast'):
     """relative mean longitude (unwrapped, deg), shape (n, times); times run -yrs..yrs"""

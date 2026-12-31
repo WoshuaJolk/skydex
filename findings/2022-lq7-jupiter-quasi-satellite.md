@@ -2,7 +2,7 @@
 id: 2022-lq7-jupiter-quasi-satellite
 name: "A candidate quasi-moon of Jupiter: 2022 LQ7"
 short_description: "A known asteroid turns out to loop around Jupiter while it orbits the Sun"
-claim: "The asteroid 2022 LQ7, already known, is a candidate current quasi-satellite of Jupiter. All 200 covariance clones are in the state now, and stay in it until at least 9,900 years from now."
+claim: "The asteroid 2022 LQ7, already known, is a candidate current quasi-satellite of Jupiter. All 200 covariance clones are in the state now and stay in it until the 10,000-year runs end. Older sightings found by Owen Colegrove stretch its track back to October 2011, and with them all copies have been in the state for at least about 3,700 years."
 claim_type: new dynamical classification
 kind: co-orbital body of Jupiter
 uat:
@@ -28,14 +28,14 @@ summary_rows:
     value: "-52 to +55 deg"
     dim: "Best orbit, about 1,500 years either side of now"
   - label: Been there for
-    value: "At least 4,000 yr"
-    dim: "95% of copies; gravity only"
+    value: "At least about 3,700 yr"
+    dim: "All copies of Owen Colegrove's longer orbit; gravity only"
   - label: Nearest to Jupiter
     value: "1.6 au"
     dim: "Best orbit, within 3,000 years either side"
   - label: Tracked for
-    value: "147 days in 2022"
-    dim: "51 observations"
+    value: "October 2011 to October 2022"
+    dim: "2011, and probably May 2021, found by Owen Colegrove"
 viewer_data:
   export_pill: "2022 LQ7, candidate quasi-moon of Jupiter"
   orbits:
@@ -49,13 +49,17 @@ reproduce:
       label: "Catalogue screen and quasi-satellite test"
     - path: findings/code/2022-lq7-jupiter-quasi-satellite/results.json
       label: "Every number from the clone runs"
+    - path: findings/code/2022-lq7-jupiter-quasi-satellite/inner_planets.py
+      label: "The state's age with the inner planets as separate bodies, for three orbits"
+    - path: findings/code/2022-lq7-jupiter-quasi-satellite/inner_planets.json
+      label: "Its results"
     - path: findings/code/2022-lq7-jupiter-quasi-satellite/2022_LQ7.json
       label: "JPL orbit and covariance, 2022 LQ7"
   data_inputs: "JPL Small-Body Database (query and orbit APIs, 28 December 2026); JPL DE440"
 credit:
-  observed_by: "Pan-STARRS 2 and the follow-up observers listed at the Minor Planet Center"
+  observed_by: "Pan-STARRS 2 and the follow-up observers listed at the Minor Planet Center; CFHT, Pan-STARRS 1 and the Dark Energy Camera for the older pictures"
   measured_by: "Paul Friend, with AI help (Claude)"
-  found_by: "The asteroid: its discoverers. Its quasi-satellite motion: Paul Friend, with AI help (Claude)"
+  found_by: "The asteroid: its discoverers. Its quasi-satellite motion: Paul Friend, with AI help (Claude). The sightings of 2011 and 2021, and the slip in our program: Owen Colegrove (@emrgnt-cmplxty)"
 data:
   survey: "JPL Small-Body Database; Minor Planet Center"
   release: "28 December 2026"
@@ -69,7 +73,7 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-Quasi-moons orbit the Sun, but keep in step with a planet so closely that they seem to circle it. The known asteroid 2022 LQ7 appears to be doing this with Jupiter.
+Quasi-moons orbit the Sun, but keep in step with a planet so closely that they seem to circle it. The known asteroid 2022 LQ7 appears to be doing this with Jupiter, and has been for at least about 3,700 years.
 
 ## Introduction
 
@@ -81,14 +85,15 @@ We followed 17,464 catalogued bodies with orbits between 4.6 and 5.8 au for 1,50
 
 ## Results
 
-| | 2022 LQ7 |
-|---|---|
-| Copies that are quasi-satellites now | 200 of 200 |
-| In the state since (5%, median, 95%) | 4,055 / 5,478 / over 9,900 yr ago |
-| Swings through Jupiter's longitude in 2,950 yr | 27 |
-| Same, with Jupiter's gravity off | 1 |
+| | Orbit of 2022 | Longer orbit, 2011 only | Longer orbit, 2011 and 2021 |
+|---|---|---|---|
+| Copies that are quasi-satellites now | 200 of 200 | 200 of 200 | 200 of 200 |
+| Shortest time in the state so far | 3,570 yr | 3,686 yr | 3,909 yr |
+| Middle copy | 5,514 yr | 4,012 yr | 8,700 yr |
 
-It stays in the state until the 10,000-year runs end.
+All copies stay in the state until the 10,000-year runs end. The longer orbits are [Owen Colegrove's](https://skydex.org/2022-lq7-jupiter-quasi-satellite#followup-older-sightings), and we ran them ourselves with the inner planets as separate bodies. Many copies were already in the state 10,000 years ago, so its full age is open.
+
+With the orbit of 2022, it swings through Jupiter's longitude 27 times in 2,950 years. With Jupiter's gravity off, it does so once.
 
 ![150 years of the path, turning with Jupiter](findings/assets/2022-lq7-jupiter-quasi-satellite/figure.webp)
 
@@ -96,6 +101,12 @@ It stays in the state until the 10,000-year runs end.
 
 With Jupiter's gravity off, 2022 LQ7 still passes the simple flag, because its year is so close to Jupiter's that it only drifts slowly. The regular swinging, 27 passes against 1, is what shows Jupiter's hold.
 
-It was seen for only 147 days in 2022, so new or archival sightings would be the best test. Ding et al. (2023, MNRAS 526, 600) counted 22 bodies that switch between quasi-satellite and Trojan motion at Jupiter. The article does not name them and we could not open its supplementary data, so 2022 LQ7 may already be on that list.
+Our first version rested on 147 days of sightings in 2022, and asked for older ones. Colegrove found them: a clear one in a CFHT picture of 24 October 2011, backed by Pan-STARRS pictures of that autumn, and a probable one of 2 May 2021. We measured the CFHT picture ourselves. There is a light at the stated place, about 8 times stronger than the noise. We haven't measured the others. Colegrove also finds that the asteroid probably moved like a Trojan behind Jupiter before this. We haven't checked that part.
+
+Ding et al. (2023, MNRAS 526, 600) counted 22 bodies that switch between quasi-satellite and Trojan motion at Jupiter. The article does not name them and we could not open its supplementary data, so 2022 LQ7 may already be on that list.
 
 A specialist's own integration would settle the classification.
+
+## Corrections
+
+- 2026-12-31: updated after Owen Colegrove's [follow-up](https://skydex.org/2022-lq7-jupiter-quasi-satellite#followup-older-sightings). Added the older sightings. Changed the time in the state from "at least 4,000 years" to "at least about 3,700 years". Fixed a slip in our program that Colegrove found: it set the starting speed with the inner planets' mass added to the Sun's, which made it three millionths too high. The main result is unchanged.
