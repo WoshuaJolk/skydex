@@ -407,3 +407,16 @@ First I looked for five of the ten new objects of August 2021 in 21 DECam exposu
 With June and August together I compared these three with my tracks of 2018, 2019 and 2022. Only SLLTNG44 has a match, SLLTNZ9 of July 2019. One orbit fits the 10 positions of the two years, with a chi squared of 8.2 for 14 degrees of freedom and typical differences of 0.1 arcseconds. As a control I moved the 2019 tracks by 2 to 25 arcminutes in 1600 different ways: none fits as well, and 11 come close. The semi-major axis is 42.96 ± 0.03 au and the eccentricity between 0.02 and 0.08, an ordinary orbit of the main Kuiper belt.
 
 The known object 2018 MF13 passes 85 to 91 arcseconds from SLLTNZ9 in July 2019. No single orbit can join its published positions to mine: it is another object.
+
+
+## Added on 31 December 2026, fifteenth update
+
+**SLLTNG53** is new. It is in DECam images of 15, 16 and 17 June 2018 (UT dates 16 to 18 June), programme 2018A-0177, found by adding the three nights together. At magnitude about 22.5 it is bright enough to be seen in all the 20 single images I looked at. My first search missed it because it moves at 4.8 arcseconds per hour, just above the limit of that search.
+
+One orbit fits its positions within 0.1 arcseconds. With three consecutive nights only the present distance can be estimated, about 22 to 30 au from the Sun. So it could be a Centaur, or an object with a longer orbit now close to its nearest point to the Sun. I cannot tell the two cases apart yet.
+
+As a control, I repeated the whole sum in nine displaced skies. None gives a signal above 7.7, the threshold fixed before looking; SLLTNG53 has 9.05. Two weaker signals of the same field also passed that threshold, but their positions, measured on the single nights, are disturbed by stars. I do not list them.
+
+I found no match in the MPC orbit catalogue, in the isolated tracklets, in the MPC service for near duplicates, in the lists of Huang et al. or in the tables on Skydex, checked again on 31 December. The comparison with objects whose orbits are poorly known is limited by their large uncertainties.
+
+The MPC submission ID is added to the three positions of June 2021 of SLLTNZ9, SLLTNG45 and SLLTNG46.
