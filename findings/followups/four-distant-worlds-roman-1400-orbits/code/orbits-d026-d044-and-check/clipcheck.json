@@ -1,0 +1,72 @@
+{
+"R1400-D021": {
+"seasons": {
+"2024": {
+"nights": 22,
+"nights_above_5": 4
+},
+"2025": {
+"nights": 7,
+"nights_above_5": 4
+}
+},
+"clipped": 7.287716653747182,
+"plain": -14.267117223700552
+},
+"R1400-D030": {
+"seasons": {
+"2024": {
+"nights": 39,
+"nights_above_5": 4
+},
+"2025": {
+"nights": 10,
+"nights_above_5": 0
+}
+},
+"clipped": -0.09505286330863782,
+"plain": -0.38843652208566937
+},
+"R1400-D031": {
+"seasons": {
+"2024": {
+"nights": 14,
+"nights_above_5": 1
+},
+"2025": {
+"nights": 7,
+"nights_above_5": 1
+}
+},
+"clipped": 1.1437337386809787,
+"plain": 1.1210684741956385
+},
+"R1400-S117": {
+"seasons": {
+"2024": {
+"nights": 21,
+"nights_above_5": 1
+},
+"2025": {
+"nights": 18,
+"nights_above_5": 1
+}
+},
+"clipped": 3.624077941959854,
+"plain": 1.3202440454761017
+},
+"R1400-S140": {
+"seasons": {
+"2024": {
+"nights": 32,
+"nights_above_5": 4
+},
+"2025": {
+"nights": 22,
+"nights_above_5": 2
+}
+},
+"clipped": 1.3001249529811503,
+"plain": 0.07989925940606213
+}
+}

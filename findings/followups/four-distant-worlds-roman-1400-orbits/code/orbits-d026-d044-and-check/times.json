@@ -1,0 +1,12 @@
+{
+ "our_paths_2025": {
+  "commit": "155b1a0ec",
+  "utc": "2026-12-28 23:31",
+  "subject": "Target S068 opened in 2025: 10 best peaks; all 17 testable targets are now opened in 2025"
+ },
+ "first_page": {
+  "commit": "6abb46d89",
+  "utc": "2026-12-29 00:57",
+  "subject": "Add DECam follow-up of S140, S068 and S117 to roman-1400-xmm-lss-tnos (#4964)"
+ }
+}

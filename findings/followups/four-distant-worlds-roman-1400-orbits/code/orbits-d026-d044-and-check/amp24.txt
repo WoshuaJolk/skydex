@@ -1,0 +1,18 @@
+R1400-D014 F146 24.78 | planted amplitude median 1.13 (n=12)
+R1400-D021 F146 24.07 | planted amplitude median 0.96 (n=30) | LINK amplitude 1.30, colour bands ['g 6.8', 'r 14.9', 'i 11.2'], move in 2025 median 0.19 largest 0.26 arcsec, region 2024 [2.79, 0.55]
+R1400-D026 F146 24.58 | planted amplitude median 1.11 (n=20) | LINK amplitude 1.45, colour bands ['g 4.8', 'r 9.8', 'i 6.4'], move in 2025 median 0.15 largest 0.19 arcsec, region 2024 [3.46, 0.45]
+R1400-D030 F146 24.32 | planted amplitude median 0.98 (n=18) | LINK amplitude 1.31, colour bands ['g 6.8', 'r 12.1', 'i 11.1'], move in 2025 median 0.04 largest 0.22 arcsec, region 2024 [1.84, 0.5]
+R1400-D031 F146 24.30 | planted amplitude median 0.95 (n=30) | LINK amplitude 1.53, colour bands ['g 6.3', 'r 9.1', 'i 8.7'], move in 2025 median 0.10 largest 0.19 arcsec, region 2024 [1.77, 0.57]
+R1400-D032 F146 24.62 | planted amplitude median 1.02 (n=15) | LINK amplitude 1.33, colour bands ['g 4.3', 'r 10.1', 'i 10.5'], move in 2025 median 0.13 largest 0.26 arcsec, region 2024 [1.79, 0.45]
+R1400-D044 F146 25.01 | planted amplitude median 1.04 (n=4) | LINK amplitude 1.69, colour bands ['g 5.6', 'r 9.7', 'i 11.0'], move in 2025 median 0.12 largest 0.17 arcsec, region 2024 [2.12, 0.56]
+R1400-S013 F146 25.01 | planted amplitude median 1.38 (n=8)
+R1400-S019 F146 24.76 | planted amplitude median 1.08 (n=26)
+R1400-S041 F146 24.62 | planted amplitude median 1.01 (n=32)
+R1400-S054 F146 24.53 | planted amplitude median 1.03 (n=19) | LINK amplitude 1.21, colour bands ['g 3.6', 'r 8.5', 'i 7.5'], move in 2025 median 0.16 largest 0.37 arcsec, region 2024 [2.81, 1.03]
+R1400-S056 F146 24.98 | planted amplitude median 1.32 (n=2)
+R1400-S068 F146 24.02 | planted amplitude median 1.01 (n=38)
+R1400-S117 F146 24.19 | planted amplitude median 0.95 (n=39) | LINK amplitude 1.38, colour bands ['g 8.1', 'r 10.0', 'i 13.7'], move in 2025 median 0.08 largest 0.09 arcsec, region 2024 [1.39, 0.33]
+R1400-S126 F146 24.79 | planted amplitude median 1.07 (n=17) | LINK amplitude 1.68, colour bands ['g 6.4', 'r 12.0', 'i 9.0'], move in 2025 median 0.09 largest 0.22 arcsec, region 2024 [1.37, 0.38]
+R1400-S140 F146 24.30 | planted amplitude median 0.93 (n=40) | LINK amplitude 1.39, colour bands ['g 8.8', 'r 15.0', 'i 13.8'], move in 2025 median 0.07 largest 0.12 arcsec, region 2024 [1.25, 0.26]
+R1400-S146 F146 24.80 | planted amplitude median 1.01 (n=29) | LINK amplitude 1.45, colour bands ['g 4.9', 'r 10.8', 'i 8.2'], move in 2025 median 0.20 largest 0.29 arcsec, region 2024 [1.81, 0.49]
+closest pairs of links in 2024 (arcsec): [(385, 'S140', 'S054'), (623, 'S126', 'S054'), (909, 'D026', 'D021'), (1007, 'S140', 'S126')]

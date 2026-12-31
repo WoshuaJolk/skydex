@@ -1,0 +1,1341 @@
+{
+"MPCORB.DAT.gz": {
+"beyond_25_au": 9216,
+"without_a_date": 0,
+"last_seen_before_1990": 0,
+"targets": {
+"R1400-D021": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2017 RZ137",
+"arcsec": [
+1546.2,
+1729.75
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+2171.11,
+2508.2
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2025 VG39",
+"arcsec": [
+3343.98,
+2916.39
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D026": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2017 RZ137",
+"arcsec": [
+1219.08,
+1265.8
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+},
+{
+"name": "2015 TP362",
+"arcsec": [
+2961.94,
+2847.68
+],
+"last": "20260120",
+"arc": "2013-2026",
+"oppositions": 8
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+2895.97,
+2932.26
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D030": {
+"compared": 9202,
+"match": [],
+"nearest": [
+{
+"name": "(523629) 2008 SP266",
+"arcsec": [
+3791.71,
+3699.38
+],
+"last": "20261103",
+"arc": "2006-2026",
+"oppositions": 18
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+4422.64,
+4093.48
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2025 VJ39",
+"arcsec": [
+4156.71,
+4224.93
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D031": {
+"compared": 9195,
+"match": [],
+"nearest": [
+{
+"name": "2015 TQ454",
+"arcsec": [
+4715.58,
+4767.56
+],
+"last": "20171211",
+"arc": "2015-2017",
+"oppositions": 3
+},
+{
+"name": "(523629) 2008 SP266",
+"arcsec": [
+5374.71,
+4866.82
+],
+"last": "20261103",
+"arc": "2006-2026",
+"oppositions": 18
+},
+{
+"name": "2025 VJ39",
+"arcsec": [
+6152.77,
+5731.51
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D032": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 WX46",
+"arcsec": [
+755.65,
+979.19
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+1384.4,
+1493.49
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2017 RZ137",
+"arcsec": [
+2952.22,
+3164.07
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+}
+]
+},
+"R1400-D044": {
+"compared": 9013,
+"match": [],
+"nearest": [
+{
+"name": "2013 TJ229",
+"arcsec": [
+134.73,
+403.81
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+1618.04,
+1614.28
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2013 VZ71",
+"arcsec": [
+3239.28,
+3217.15
+],
+"last": "20251225",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S117": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2014 SN363",
+"arcsec": [
+1486.18,
+1246.0
+],
+"last": "20211126",
+"arc": "2014-2021",
+"oppositions": 6
+},
+{
+"name": "2013 RH124",
+"arcsec": [
+3403.9,
+3309.66
+],
+"last": "20241222",
+"arc": "2013-2024",
+"oppositions": 6
+},
+{
+"name": "2025 VG39",
+"arcsec": [
+5188.63,
+5439.62
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S126": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+2130.92,
+2156.38
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2003 QY91",
+"arcsec": [
+5028.64,
+5030.28
+],
+"last": "20030824",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+5235.75,
+5154.4
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S140": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+1724.65,
+1359.85
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2003 QY91",
+"arcsec": [
+3248.66,
+3256.36
+],
+"last": "20030824",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+4442.31,
+4350.17
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S146": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+2383.01,
+2194.03
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2014 QV495",
+"arcsec": [
+2541.94,
+2530.48
+],
+"last": "20200118",
+"arc": "2014-2020",
+"oppositions": 5
+},
+{
+"name": "2017 RZ137",
+"arcsec": [
+2723.25,
+2724.17
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+}
+]
+},
+"R1400-S084": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+4466.33,
+4509.82
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+6724.22,
+6237.36
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2015 QW33",
+"arcsec": [
+7232.59,
+7302.45
+],
+"last": "20211201",
+"arc": "2014-2021",
+"oppositions": 5
+}
+]
+},
+"R1400-K004": {
+"compared": 9202,
+"match": [
+{
+"name": "2025 VG39",
+"arcsec": [
+0.09,
+0.09
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+0.09,
+0.09
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2016 WB75",
+"arcsec": [
+3113.47,
+2949.94
+],
+"last": "20211105",
+"arc": "2015-2021",
+"oppositions": 5
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+3103.54,
+3082.99
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+}
+}
+},
+"Distant.txt": {
+"beyond_25_au": 9216,
+"without_a_date": 0,
+"last_seen_before_1990": 0,
+"targets": {
+"R1400-D021": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2017 RZ137",
+"arcsec": [
+1546.2,
+1729.75
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+2171.11,
+2508.2
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2025 VG39",
+"arcsec": [
+3343.98,
+2916.39
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D026": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2017 RZ137",
+"arcsec": [
+1219.08,
+1265.8
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+},
+{
+"name": "2015 TP362",
+"arcsec": [
+2961.94,
+2847.68
+],
+"last": "20260120",
+"arc": "2013-2026",
+"oppositions": 8
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+2895.97,
+2932.26
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D030": {
+"compared": 9202,
+"match": [],
+"nearest": [
+{
+"name": "(523629) 2008 SP266",
+"arcsec": [
+3791.71,
+3699.38
+],
+"last": "20261103",
+"arc": "2006-2026",
+"oppositions": 18
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+4422.64,
+4093.48
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2025 VJ39",
+"arcsec": [
+4156.71,
+4224.93
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D031": {
+"compared": 9195,
+"match": [],
+"nearest": [
+{
+"name": "2015 TQ454",
+"arcsec": [
+4715.58,
+4767.56
+],
+"last": "20171211",
+"arc": "2015-2017",
+"oppositions": 3
+},
+{
+"name": "(523629) 2008 SP266",
+"arcsec": [
+5374.71,
+4866.82
+],
+"last": "20261103",
+"arc": "2006-2026",
+"oppositions": 18
+},
+{
+"name": "2025 VJ39",
+"arcsec": [
+6152.77,
+5731.51
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D032": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 WX46",
+"arcsec": [
+755.65,
+979.19
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+1384.4,
+1493.49
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2017 RZ137",
+"arcsec": [
+2952.22,
+3164.07
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+}
+]
+},
+"R1400-D044": {
+"compared": 9013,
+"match": [],
+"nearest": [
+{
+"name": "2013 TJ229",
+"arcsec": [
+134.73,
+403.81
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2025 WX46",
+"arcsec": [
+1618.04,
+1614.28
+],
+"last": "20260111",
+"arc": "49 days",
+"oppositions": 1
+},
+{
+"name": "2013 VZ71",
+"arcsec": [
+3239.28,
+3217.15
+],
+"last": "20251225",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S117": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2014 SN363",
+"arcsec": [
+1486.18,
+1246.0
+],
+"last": "20211126",
+"arc": "2014-2021",
+"oppositions": 6
+},
+{
+"name": "2013 RH124",
+"arcsec": [
+3403.9,
+3309.66
+],
+"last": "20241222",
+"arc": "2013-2024",
+"oppositions": 6
+},
+{
+"name": "2025 VG39",
+"arcsec": [
+5188.63,
+5439.62
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S126": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+2130.92,
+2156.38
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2003 QY91",
+"arcsec": [
+5028.64,
+5030.28
+],
+"last": "20030824",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+5235.75,
+5154.4
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S140": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+1724.65,
+1359.85
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2003 QY91",
+"arcsec": [
+3248.66,
+3256.36
+],
+"last": "20030824",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+4442.31,
+4350.17
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+},
+"R1400-S146": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+2383.01,
+2194.03
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2014 QV495",
+"arcsec": [
+2541.94,
+2530.48
+],
+"last": "20200118",
+"arc": "2014-2020",
+"oppositions": 5
+},
+{
+"name": "2017 RZ137",
+"arcsec": [
+2723.25,
+2724.17
+],
+"last": "20251217",
+"arc": "2017-2025",
+"oppositions": 4
+}
+]
+},
+"R1400-S084": {
+"compared": 9216,
+"match": [],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+4466.33,
+4509.82
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+6724.22,
+6237.36
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+},
+{
+"name": "2015 QW33",
+"arcsec": [
+7232.59,
+7302.45
+],
+"last": "20211201",
+"arc": "2014-2021",
+"oppositions": 5
+}
+]
+},
+"R1400-K004": {
+"compared": 9202,
+"match": [
+{
+"name": "2025 VG39",
+"arcsec": [
+0.09,
+0.09
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+}
+],
+"nearest": [
+{
+"name": "2025 VG39",
+"arcsec": [
+0.09,
+0.09
+],
+"last": "20251217",
+"arc": "38 days",
+"oppositions": 1
+},
+{
+"name": "2016 WB75",
+"arcsec": [
+3113.47,
+2949.94
+],
+"last": "20211105",
+"arc": "2015-2021",
+"oppositions": 5
+},
+{
+"name": "2013 TJ229",
+"arcsec": [
+3103.54,
+3082.99
+],
+"last": "20251217",
+"arc": "2013-2025",
+"oppositions": 7
+}
+]
+}
+}
+},
+"Unusual.txt": {
+"beyond_25_au": 3,
+"without_a_date": 0,
+"last_seen_before_1990": 0,
+"targets": {
+"R1400-D021": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+70220.02,
+71501.82
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+309451.74,
+310641.54
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+317668.3,
+313256.25
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D026": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+75101.01,
+76377.52
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+306144.14,
+307349.93
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+315954.67,
+308447.77
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D030": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+79715.15,
+80518.86
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+280765.6,
+282093.03
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+352654.07,
+343694.55
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D031": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+95252.98,
+95855.82
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+265107.91,
+266498.39
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+362259.85,
+350498.23
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D032": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+87350.62,
+88623.16
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+312050.91,
+303868.57
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+306844.03,
+308050.61
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+}
+]
+},
+"R1400-D044": {
+"compared": 2,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+69375.04,
+70397.32
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+293917.73,
+295186.26
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+Infinity,
+Infinity
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S117": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+53679.9,
+54652.25
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+295662.97,
+296903.78
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+339688.48,
+335593.02
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S126": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+59609.72,
+60841.93
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+306062.24,
+307262.73
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+325934.88,
+322895.37
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S140": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+63369.89,
+64590.75
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+304429.54,
+305639.98
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+325607.8,
+320969.0
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S146": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+82346.73,
+83116.68
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+278496.76,
+279835.11
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+354948.32,
+344763.84
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+},
+"R1400-S084": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+105160.4,
+106368.27
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+311658.7,
+297251.53
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+296950.07,
+298200.66
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+}
+]
+},
+"R1400-K004": {
+"compared": 3,
+"match": [],
+"nearest": [
+{
+"name": "2009 SY63",
+"arcsec": [
+111152.77,
+111670.36
+],
+"last": "20090919",
+"arc": "2 days",
+"oppositions": 1
+},
+{
+"name": "2010 DG77",
+"arcsec": [
+254591.6,
+256036.65
+],
+"last": "20100220",
+"arc": "1 days",
+"oppositions": 1
+},
+{
+"name": "1999 XS35",
+"arcsec": [
+374855.42,
+360604.11
+],
+"last": "20000228",
+"arc": "88 days",
+"oppositions": 1
+}
+]
+}
+}
+}
+}

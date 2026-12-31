@@ -1,0 +1,18 @@
+{
+ "MPCORB.DAT.gz": {
+  "utc": "2026-12-29 17:05",
+  "sha256": "0174305f79ca4010c895d8a142cdb1e8bd5dd2f36a4ae89319246004cbe66133"
+ },
+ "Distant.txt": {
+  "utc": "2026-12-29 17:05",
+  "sha256": "48bc7cc38338617c053ff9703c28341b1fbf7838d75a833de6ee20d8af14e24b"
+ },
+ "Unusual.txt": {
+  "utc": "2026-12-29 17:05",
+  "sha256": "b31fc34cf812ff6b1cbbde17c44ac2c5a5cc64ebdbfb7a681ce196b1a5ee8af9"
+ },
+ "itf.txt.gz": {
+  "utc": "2026-12-30 15:27",
+  "sha256": "1c4cb3e2dc8c470e36a88ea388afc67c3d1716f0e30645836d3ae78df0798feb"
+ }
+}
