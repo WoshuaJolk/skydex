@@ -1,0 +1,4 @@
+star,visits,chi2,tilt_deg,tilt_low_3sigma,tilt_high_3sigma,companion_msun,low_from_tilt,high_from_tilt,low_all,high_all,orbit_gaia_au,orbit_speeds_au,fitted_parallax_mas,tilt_low_6sigma,tilt_high_6sigma
+FO Car,82,48.7,54.0,46.0,61.0,4.63,4.16,5.48,3.67,6.05,2.56,2.62,0.183,36.0,67.0
+IT Car,87,58.1,66.0,59.0,72.0,1.54,1.47,1.66,1.28,1.87,0.91,0.91,0.558,48.0,78.0
+SY Nor,101,64.0,134.0,126.0,146.0,4.02,3.44,5.68,3.02,6.29,0.99,1.08,0.377,119.0,174.0
