@@ -327,3 +327,6 @@ All 41 are candidates until the Minor Planet Center confirms them. What is weak:
 - **Faint:** 41 of my 476 positions are less than 3.5 times as strong as the noise. On 307 more nights I left an object out, mostly as too faint.
 
 In January 2027 the orbits give 34 places to about 1 arcsec and the others to 16, enough for a large telescope.
+
+## Corrections
+- December 31, 2026: both positions of EMv44 on February 28, 2003 are uncertain. A faint stationary source is under the first one; without its light, the object is about 4 times as strong as the noise. The second one rests on one of its two images; in the other, the object does not show. Without this night, the other six positions give the same orbit, but the place in January 2027 is known to 1.3 arcsec instead of 0.3. Both positions of EMv53 on October 2, 2010 may be 0.1 arcsec too far south, because the object stood at the edge of the detector. The first position of EMv66 on April 13, 2018 is uncertain, because another source is only 2 to 3 arcsec away. No other number changes.

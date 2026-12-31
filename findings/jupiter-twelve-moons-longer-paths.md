@@ -210,3 +210,4 @@ In January 2027 the orbits give each place to 1 arcsec or better, so a large tel
 
 ## Corrections
 - December 31, 2026: added a weak point that was missing. Without their nights of 2018, other orbits would also fit the remaining positions of EMv40 and EMv41. No number and no conclusion changes.
+- December 31, 2026: both positions of EMv60 on September 1, 2019 are less certain than first stated, because stars are close. No other number and no conclusion changes.
