@@ -84,22 +84,24 @@ P023 is the firmest: with any one detection left out it stays beyond 47.4 au. P0
 - **Not searched:** another 0.50 sq deg needs the shallow F213 images. There only 56 per cent of the bright planted objects came back (80 required). Before opening it we cut it to the 0.19 sq deg where 96 per cent did, and found RXL0204 (@pie-tras) and 2025 WX46 (found in these images by @sfjc), nothing new. 0.31 sq deg remain unsearched; RXL0181, RXL0182 and SFJC-R30 lie there.
 
 ## A test in January
-Roman should return to this field from 5 January 2027, 17:45 UTC (passes 67 and 68). These are our places for it, J2000 as seen from Roman:
+**Corrected on 31 December 2026, before these images were taken:** the places first given here were wrong, by 34 arcsec for E1 and 58 for E2. JPL's file of Roman's own position, as we fetched it on 30 December, was wrong from 28 December, 12:00 UTC, on, and we had not checked it. JPL has since replaced it. The detections, distances and tests above use images taken up to 27 December, 20:32 UTC, and are unchanged.
+
+Roman should return to this field from 5 January 2027, about 18:00 UTC (passes 67 and 68). These are our places for it, J2000 as seen from Roman (JPL's prediction of 31 December):
 
 | | MJD (UTC) | RA | Dec | 1-sigma error (arcsec) |
 |---|---|---|---|---|
-| E1 | 61410.74 | 33.87361 | -5.54146 | 4.4 x 0.07 |
-| E1 | 61411.13 | 33.87188 | -5.53996 | 4.6 x 0.07 |
-| E1 | 61411.52 | 33.87020 | -5.53844 | 4.9 x 0.07 |
-| E1 | 61411.90 | 33.86860 | -5.53695 | 5.1 x 0.08 |
-| E1 | 61412.29 | 33.86700 | -5.53539 | 5.4 x 0.08 |
-| E2 | 61410.74 | 34.66579 | -3.03341 | 0.7 x 0.19 |
-| E2 | 61411.13 | 34.66365 | -3.03085 | 0.8 x 0.20 |
-| E2 | 61411.52 | 34.66158 | -3.02825 | 0.8 x 0.21 |
-| E2 | 61411.90 | 34.65964 | -3.02569 | 0.9 x 0.23 |
-| E2 | 61412.29 | 34.65771 | -3.02303 | 0.9 x 0.24 |
+| E1 | 61410.74 | 33.86468 | -5.54449 | 2.7 x 0.07 |
+| E1 | 61411.13 | 33.86294 | -5.54295 | 2.9 x 0.07 |
+| E1 | 61411.52 | 33.86123 | -5.54139 | 3.2 x 0.08 |
+| E1 | 61411.90 | 33.85961 | -5.53986 | 3.4 x 0.08 |
+| E1 | 61412.29 | 33.85799 | -5.53826 | 3.6 x 0.09 |
+| E2 | 61410.74 | 34.65053 | -3.03878 | 0.5 x 0.20 |
+| E2 | 61411.13 | 34.64835 | -3.03615 | 0.5 x 0.21 |
+| E2 | 61411.52 | 34.64625 | -3.03349 | 0.5 x 0.23 |
+| E2 | 61411.90 | 34.64427 | -3.03087 | 0.6 x 0.24 |
+| E2 | 61412.29 | 34.64232 | -3.02815 | 0.6 x 0.26 |
 
-The camera angle is not public, so either object may fall outside the images. What counts as "seen again" is fixed in prereg.md.
+The camera angle is not public, so either object may fall outside the images. What counts as "seen again" is fixed in prereg.md and has not changed.
 
 ## Caveats
 - Same telescope and same kind of catalogue throughout. The arcs give a distance range, no orbit and no class, and bound motion is assumed.

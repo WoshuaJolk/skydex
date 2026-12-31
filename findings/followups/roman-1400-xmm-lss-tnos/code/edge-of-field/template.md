@@ -84,14 +84,16 @@ P023 is the firmest: with any one detection left out it stays beyond {p23_one} a
 - **Not searched:** another {area_b} sq deg needs the shallow F213 images. There only 56 per cent of the bright planted objects came back (80 required). Before opening it we cut it to the {area_b1} sq deg where 96 per cent did, and found RXL0204 (@pie-tras) and 2025 WX46 (found in these images by @sfjc), nothing new. {area_no} sq deg remain unsearched; RXL0181, RXL0182 and SFJC-R30 lie there.
 
 ## A test in January
-Roman should return to this field from 5 January 2027, 17:45 UTC (passes 67 and 68). These are our places for it, J2000 as seen from Roman:
+**Corrected on 31 December 2026, before these images were taken:** the places first given here were wrong, by 34 arcsec for E1 and 58 for E2. JPL's file of Roman's own position, as we fetched it on 30 December, was wrong from 28 December, 12:00 UTC, on, and we had not checked it. JPL has since replaced it. The detections, distances and tests above use images taken up to 27 December, 20:32 UTC, and are unchanged.
+
+Roman should return to this field from 5 January 2027, about 18:00 UTC (passes 67 and 68). These are our places for it, J2000 as seen from Roman (JPL's prediction of 31 December):
 
 | | MJD (UTC) | RA | Dec | 1-sigma error (arcsec) |
 |---|---|---|---|---|
 {jan_e1}
 {jan_e2}
 
-The camera angle is not public, so either object may fall outside the images. What counts as "seen again" is fixed in prereg.md.
+The camera angle is not public, so either object may fall outside the images. What counts as "seen again" is fixed in prereg.md and has not changed.
 
 ## Caveats
 - Same telescope and same kind of catalogue throughout. The arcs give a distance range, no orbit and no class, and bound motion is assumed.

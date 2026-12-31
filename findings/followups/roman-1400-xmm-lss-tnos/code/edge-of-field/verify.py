@@ -82,6 +82,8 @@ for n, k in (("e1", "R1400-E1"), ("e2", "R1400-E2"), ("c", "RXL0217")): b = f2[k
 ok(F(V["f_e1"]) >= 4 > F(V["f_e2"]) and F(V["f_c"]) >= 4, "F213 test: E1 and the control pass, E2 does not")
 # ---- January
 JA = rd("january.csv")
+sd = [math.sqrt(dot(r[1:], r[1:])) for r in RO[-5:]]  # the Earth is at 0.9833 au then, Roman near L2, about 0.01 au farther out; the first version of roman_xyz.csv had the Earth's own place here
+ok(all(.007 < d - .9833 < .012 for d in sd), "Roman's place in January lies %.4f to %.4f au farther from the Sun than the Earth" % (min(sd) - .9833, max(sd) - .9833))
 for r in JA:
     x, y = TR[r["object"]].at(F(r["mjd_utc"]) - MJD0); u, v = (ARC * c for c in tan(F(r["ra_deg"]), F(r["dec_deg"]))); p = math.radians(F(r["long_axis_deg_east_of_north"])); dx, dy = u - x, v - y; r["off"] = (dx * math.sin(p) + dy * math.cos(p), dx * math.cos(p) - dy * math.sin(p))
 ok(all(abs(r["off"][0]) < 1.5 * F(r["sigma_long_arcsec"]) and abs(r["off"][1]) < .3 for r in JA), "January places agree with a second path: at most %.1f sigma along the long axis and %.2f arcsec across" % (max(abs(r["off"][0]) / F(r["sigma_long_arcsec"]) for r in JA), max(abs(r["off"][1]) for r in JA)))
