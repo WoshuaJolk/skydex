@@ -1,9 +1,9 @@
 ---
 id: red-giant-eclipses-harvard-plates-tess
-name: "Fifteen eclipsing red giants"
-batch_count: 15
-short_description: "Fifteen red giants that hide a hotter companion every 19 to 338 days, seen by TESS on the date Gaia predicts"
-claim: "Fifteen red giants with Gaia DR4 orbits of 18.6 to 338 days are candidate new eclipsing binaries: TESS shows a dip of 0.03 to 0.14 mag within 1.2 days of the date on which each Gaia orbit puts the giant in front. Harvard plates show the same eclipses clearly in 11 of them, up to a century earlier."
+name: "Twenty-three eclipsing red giants"
+batch_count: 23
+short_description: "Twenty-three red giants that hide a hotter companion every 19 to 338 days, seen by TESS on the date Gaia predicts"
+claim: "Twenty-three red giants with Gaia DR4 orbits of 18.6 to 338 days are candidate new eclipsing binaries: TESS shows a dip of 0.03 to 0.18 mag within 2.2 days of the date on which each Gaia orbit puts the giant in front. Harvard plates show the same eclipses clearly in 15 of them, up to a century earlier."
 claim_type: new candidate objects
 status: candidate
 kind: eclipsing-binary
@@ -33,11 +33,11 @@ summary_rows:
     value: "GSC 03672-00715, every 105.065 d"
     dim: "eclipse about 4.3 days long; 0.41 mag on blue plates, 0.08 mag in TESS"
   - label: "TESS date minus Gaia date"
-    value: "within 1.2 days in all 15"
-    dim: "within 0.7 days in 13"
+    value: "within 2.2 days in all 23"
+    dim: "within 1.2 days in 21"
   - label: "Seen clearly on the old plates too"
-    value: "11 of 15"
-    dim: "1 weak; 3 not above the best control"
+    value: "15 of 23"
+    dim: "4 weak; 4 not above the best control"
   - label: "Longest"
     value: "V1540 Cyg, about 19 days"
     dim: "every 289.6 d; the orbit was already published by Gaia"
@@ -204,17 +204,21 @@ reproduce:
   command: "python3 findings/code/red-giant-eclipses-harvard-plates-tess/verify.py"
   files:
     - path: findings/code/red-giant-eclipses-harvard-plates-tess/catalog.csv
-      label: "All 15 stars: names, positions, periods, dates, depths, lengths and controls"
+      label: "All 23 stars: names, positions, periods, dates, depths, lengths and controls"
     - path: findings/code/red-giant-eclipses-harvard-plates-tess/verify.py
       label: "Recomputes the quoted numbers and the chart data (needs numpy)"
     - path: findings/code/red-giant-eclipses-harvard-plates-tess/plates.csv
-      label: "Harvard brightness of all 15 stars, after removing differences between telescopes and slow trends"
+      label: "Harvard brightness of stars 1 to 15, after removing differences between telescopes and slow trends"
+    - path: findings/code/red-giant-eclipses-harvard-plates-tess/plates_2.csv
+      label: "The same for stars 16 to 23"
     - path: findings/code/red-giant-eclipses-harvard-plates-tess/tess.csv
-      label: "TESS brightness around the eclipses used"
+      label: "TESS brightness around the eclipses used, stars 1 to 15"
+    - path: findings/code/red-giant-eclipses-harvard-plates-tess/tess_2.csv
+      label: "The same for stars 16 to 23"
     - path: findings/code/red-giant-eclipses-harvard-plates-tess/lead_star.csv
       label: "The numbers in the chart"
   repo: null
-  data_inputs: "DASCH DR7 light curves, Gaia DR4 orbits (nss_two_body_orbit) and TESS full-frame cutouts from MAST, read 2026-12-30"
+  data_inputs: "DASCH DR7 light curves, Gaia DR4 orbits (nss_two_body_orbit) and TESS full-frame cutouts from MAST, read 2026-12-30 and 2026-12-31"
 credit:
   observed_by: "Harvard College Observatory (plates digitized by DASCH); ESA Gaia; NASA TESS"
   measured_by: "Matt (@millarm) with Claude (Anthropic)"
@@ -224,23 +228,23 @@ data:
   release: "DR7, DR4, full-frame images"
   usage_rules: "Public data; cite Grindlay et al. (2012), arXiv:1211.1051, and acknowledge NSF grants AST-0407380, AST-0909073 and AST-1313370; acknowledge ESA/Gaia/DPAC and NASA TESS/MAST"
 known_check:
-  date: "2026-12-30"
+  date: "2026-12-31"
   sources: ["VSX", "SIMBAD (South African mirror)", "Gaia DR4 eclipsing binary table", "VizieR eclipsing binary catalogues", "Zenodo", "Skydex", "Eclipses by Appointment (GitHub)"]
-  result: "None of the 15 is listed as eclipsing in what we checked. Gaia's 2022 paper on orbits (arXiv:2206.05595) discusses V1540 Cyg as a stretched star with a 289 d orbit, not as eclipsing. V1540 Cyg and GSC 03672-00715 also appear in Skydex tables of Gaia orbits, without eclipses. We left out 20 further stars from the same search because others had reported them first. We could not search the full text of papers, ADS or arXiv, and did not check ExoFOP or OpenAlex."
+  result: "None of the 23 is listed as eclipsing in what we checked. Gaia's 2022 paper on orbits (arXiv:2206.05595) discusses V1540 Cyg as a stretched star with a 289 d orbit, not as eclipsing. V1540 Cyg and GSC 03672-00715 also appear in Skydex tables of Gaia orbits, without eclipses. NSVS 4925874 is in a Zenodo list of stretched giants (25489027), not as eclipsing. We left out 25 further stars from the same search because others had reported them first. We could not search the full text of papers, ADS or arXiv, and did not check ExoFOP or OpenAlex."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Fifteen swollen red stars each have a smaller, hotter partner that they hide for between one and nineteen days on every orbit. The TESS satellite saw each star fade when Gaia's orbit says it should, and glass photographs up to a century old show the same fades in most of them.
+Twenty-three swollen red stars each have a smaller, hotter partner that they hide for between one and nineteen days on every orbit. The TESS satellite saw each star fade when Gaia's orbit says it should, and glass photographs up to a century old show the same fades in most of them.
 
 ## Introduction
 Gaia DR4 gives orbits for thousands of red giants but does not say which of them eclipse. Patrick Novak published this approach first, folding Harvard plates on Gaia orbits to list 169 eclipsing giants ([Zenodo, 28 December 2026](https://doi.org/10.5281/zenodo.25701939)). We ran our own search before we knew of that list, and report only stars that are not in it.
 
 ## Methods
-We folded [DASCH](https://arxiv.org/abs/1211.1051) light curves of 1,701 giants on their Gaia periods. That gave 97 dips not in the standard catalogues, and 61 of those stars had TESS data near an eclipse date. TESS showed a dip in 50; we removed 22 already known and kept the 15 clearest of the other 28. As controls we fitted the same eclipse shape to TESS data from other parts of each orbit, and repeated the plate test at 30 other places in the orbit. We did the analysis with Claude (Anthropic).
+We folded [DASCH](https://arxiv.org/abs/1211.1051) light curves of 3,350 giants on their Gaia periods. That gave 132 dips not in the standard catalogues, and 89 of those stars had TESS data near an eclipse date. TESS showed a dip in 67; we removed 27 already known and kept the 23 clearest that carry no earlier hint. As controls we fitted the same eclipse shape to TESS data from other parts of each orbit, and repeated the plate test at 30 other places in the orbit. We did the analysis with Claude (Anthropic).
 
 ## Results
-The TESS dips are 0.03 to 0.14 mag deep. The fitted eclipse explains 69 to 99% of the TESS variation near the date, and 3 to 43% in the controls. All 15 mid-eclipses fall within 1.2 days of Gaia's date for the giant being in front. The TESS fit could move 3 to 8 days either way from the date seen on the plates.
+The TESS dips are 0.03 to 0.18 mag deep. The fitted eclipse explains 69 to 99% of the TESS variation near the date, and 3 to 43% in the controls. All 23 mid-eclipses fall within 2.2 days of Gaia's date for the giant being in front. The TESS fit could move 3 to 8 days either way from the date seen on the plates.
 
 | Star | Period (d) | Length (d) | TESS depth | Plate depth | Plates agree |
 |---|---|---|---|---|---|
@@ -259,12 +263,23 @@ The TESS dips are 0.03 to 0.14 mag deep. The fitted eclipse explains 69 to 99% o
 | TYC 3258-1235-1 | 36.078 | 2.5 | 0.082 | 0.27 | yes |
 | BD+00 691 | 20.714 | 1.3 | 0.058 | 0.15 | yes |
 | BD+53 506 | 18.642 | 2.5 | 0.071 | 0.14 | no |
+| TYC 3148-963-1 | 110.723 | 9.0 | 0.079 | 0.17 | yes |
+| CD-33 4651 | 100.525 | 3.6 | 0.056 | 0.23 | no |
+| HD 304776 | 95.652 | 7.5 | 0.046 | 0.08 | weak |
+| TYC 6874-1299-1 | 76.609 | 6.2 | 0.072 | 0.18 | weak |
+| TYC 5719-530-1 | 70.857 | 3.0 | 0.054 | 0.13 | weak |
+| TYC 6510-1535-1 | 45.551 | 2.5 | 0.184 | 0.23 | yes |
+| NSVS 4925874 | 42.887 | 2.0 | 0.058 | 0.17 | yes |
+| TYC 7110-3226-1 | 34.244 | 2.5 | 0.070 | 0.16 | yes |
 
 The eclipses are deeper on the blue plates than in the red light of TESS, as expected when a hot star is hidden. Exact positions, dates and errors are in the attached table.
 
 ## Discussion
-- The plates do not confirm HD 297152, TYC 8364-1556-1 or BD+53 506, where another part of the orbit scores as high or nearly so. TYC 6560-136-1 is weak: 5 plates and one TESS eclipse. These four rest mainly on TESS and Gaia.
+- The plates do not confirm HD 297152, TYC 8364-1556-1, BD+53 506 or CD-33 4651, where another part of the orbit scores as high or nearly so. TYC 6560-136-1, HD 304776, TYC 6874-1299-1 and TYC 5719-530-1 are weak. These eight rest mainly on TESS and Gaia.
 - The stars were chosen for their plate dips, so the plate scores are not an independent test. TESS and the Gaia date are.
-- Six stars have only one TESS eclipse, and for three of the longest (TYC 9377-23-1, TYC 3648-1751-1, GSC 03672-00715) TESS caught only one side of it, so their lengths are rough.
-- TESS pixels are 21 arcsec wide. The lost light comes from within 10 arcsec of each star, but could not be located for TYC 6560-136-1. A faint neighbour is unlikely, because it would have to share Gaia's period and date.
+- Nine stars have only one TESS eclipse. For six of them (TYC 9377-23-1, TYC 3648-1751-1, GSC 03672-00715, HD 304776, TYC 6874-1299-1, TYC 5719-530-1) TESS caught only one side of it, so their lengths and mid-eclipse dates are rough.
+- TESS pixels are 21 arcsec wide. The lost light comes from within 15 arcsec of each star, but could not be located for TYC 6560-136-1. A faint neighbour is unlikely, because it would have to share Gaia's period and date.
 - V1540 Cyg is dimmed on only a handful of plates, so its 0.8 mag blue depth is uncertain. Its next mid-eclipse is due about 20 January 2027, give or take 2 days, and blue photometry then would test this.
+
+## Corrections
+- 2026-12-31: Added eight stars (numbers 16 to 23) from the second half of the same search. The first fifteen are unchanged.

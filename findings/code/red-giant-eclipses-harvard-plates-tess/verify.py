@@ -1,4 +1,4 @@
-"""Recomputes the numbers in catalog.csv from plates.csv and tess.csv, and writes lead_star.csv for the chart. Needs numpy. About a minute.
+"""Recomputes the numbers in catalog.csv from the plates and tess files, and writes lead_star.csv for the chart. Needs numpy. About a minute.
 
 1. TESS: refit the eclipse depth at the catalogued date and length, with a separate quadratic for each stretch of data.
 2. Gaia: date on which the orbit puts the giant in front, carried to the TESS date, against the eclipse seen by TESS.
@@ -9,7 +9,7 @@ import numpy as np
 
 H = os.path.dirname(os.path.abspath(__file__))
 rd = lambda f: list(csv.DictReader(open(os.path.join(H, f))))
-cat = rd("catalog.csv"); pl = rd("plates.csv"); te = rd("tess.csv")
+cat = rd("catalog.csv"); pl = rd("plates.csv") + rd("plates_2.csv"); te = rd("tess.csv") + rd("tess_2.csv")   # stars 16 to 23 are in the _2 files
 shape = lambda x, T, e: np.clip((T / 2 - abs(x)) / e, 0, 1)
 
 
