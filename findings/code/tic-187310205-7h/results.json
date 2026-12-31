@@ -1,0 +1,80 @@
+{
+ "campaign 6 (2015)": {
+  "depth_ppm": 72.7,
+  "error_ppm": 11.3,
+  "strength": 6.4,
+  "points_in_dip": 338,
+  "strongest_period_d": 0.29278,
+  "its_strength": 7.0,
+  "strongest_elsewhere": 5.4
+ },
+ "campaign 17 (2018)": {
+  "depth_ppm": 86.5,
+  "error_ppm": 11.8,
+  "strength": 7.3,
+  "points_in_dip": 294,
+  "strongest_period_d": 0.29283,
+  "its_strength": 8.2,
+  "strongest_elsewhere": 6.0
+ },
+ "both": {
+  "depth_ppm": 79.3,
+  "error_ppm": 8.2,
+  "strength": 9.7,
+  "points_in_dip": 632,
+  "cycles_with_data": 459,
+  "odd_ppm": [
+   89.2,
+   11.5
+  ],
+  "even_ppm": [
+   69.2,
+   11.6
+  ],
+  "strongest_at_other_phases": 1.5,
+  "strength_with_wrong_period": {
+   "-0.2%": -1.8,
+   "-0.1%": -1.0,
+   "+0.1%": -1.2,
+   "+0.2%": 0.4
+  },
+  "depth_with_exposure_time_ppm": 96.4
+ },
+ "number_of_orbits_between": {
+  "-3": {
+   "period_d": 0.293086,
+   "strength": 6.3,
+   "chi2_worse_by": 87.4
+  },
+  "-2": {
+   "period_d": 0.293006,
+   "strength": 8.3,
+   "chi2_worse_by": 58.3
+  },
+  "-1": {
+   "period_d": 0.292917,
+   "strength": 10.5,
+   "chi2_worse_by": 17.6
+  },
+  "+0": {
+   "period_d": 0.292827,
+   "strength": 11.3,
+   "chi2_worse_by": 0.0
+  },
+  "+1": {
+   "period_d": 0.292739,
+   "strength": 10.7,
+   "chi2_worse_by": 13.5
+  },
+  "+2": {
+   "period_d": 0.29265,
+   "strength": 9.3,
+   "chi2_worse_by": 40.8
+  },
+  "+3": {
+   "period_d": 0.292562,
+   "strength": 7.8,
+   "chi2_worse_by": 66.4
+  }
+ }
+}

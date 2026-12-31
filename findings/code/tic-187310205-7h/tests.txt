@@ -1,0 +1,59 @@
+Results of the tests of TIC 187310205 = EPIC 212675239. S = strength (dip divided by its error); times in BJD_TDB - 2454833.
+
+== The two campaigns separately and together
+periods of the joint light (coarse): [(0.2928277, 10.74), (0.2927389, 10.03), (0.2929155, 9.5), (0.2928804, 5.42), (0.2927887, 5.33)]
+joint: S 11.10, P 0.2928270 +- 0.0000005 d, T0 2874.42010 +- 0.00116 (BJD - 2454833, length 0.70 h +- 0.07, depth 101.6 +- 9.2 ppm
+  C6: S 7.27, depth 92 +- 13 ppm; K2SFF 107 +- 16; EVEREST 83 +- 12; 
+  C17: S 8.46, depth 112 +- 13 ppm; K2SFF 102 +- 17; EVEREST 110 +- 12; 
+  odd/even ['97 +- 13', '106 +- 13']
+  every 3rd ['96 +- 16', '114 +- 16', '96 +- 16']
+  elsewhere (dip of the same length at other phases, S): [-0.6, -0.5, -1.0, -1.3, -1.3, -3.3, -3.6, -1.8]  half phase -2.2
+  folded, ppm in 24 bins (dip in the middle): [15, 3, 2, 13, 41, 18, 16, 9, 8, 21, -31, -72, -84, -21, 0, 15, 0, -9, 7, 3, 16, -2, -1, 14] error 11.3
+  longest possible dip for this star (h): 0.82
+
+== Planet fit (star: 0.527 +- 0.016 solar radii, 0.524 +- 0.020 solar masses)
+P: 0.2928272 -0.0000008 +0.0000008
+T0: 2874.4201456 -0.0013379 +0.0012900
+k: 0.0093726 -0.0005117 +0.0005995
+b: 0.2843535 -0.1940157 +0.2184683
+rho: 3.5588146 -0.3557354 +0.3499406
+radius (Earth): 0.539 (0.505 to 0.577) | 95% of the odds below 0.609 | a/R 2.833 (2.735 to 2.923) | impact 0.284 (0.090 to 0.503) | length first to last contact (h) 0.778 (0.714 to 0.818) | orbit (AU) 0.00693 (0.00662 to 0.00725) | light (Earth's) 1034 (971 to 1109) | temperature if no heat is carried round, midday (K) 2232
+P 0.2928272 +- 0.0000008 d; best known moment BJD_TDB 2457749.00160 +- 0.00131 (cycle +142)
+scatter of the folded light outside the dip 21.6 ppm, expected 21.1
+
+== How much of a dip the cleaning leaves
+FAKE dips of the same size at 24 other phases: share of the depth that is left after the cleaning 0.973 +- 0.001 (scatter 0.007)
+
+== Seen again in campaign 6: chance
+campaign 6 alone, within 0.002 per day of the campaign 17 frequency: S 7.27; 4000 scrambled clocks: middle 2.69, strongest 5.04, as strong 0; strongest tenth falls by a factor e per 0.32 -> chance 7.2e-07  (36 s)
+
+== Which star loses the light (all K2 pixels around the star)
+EPIC 212675239 c17: 88 pixels, 2953 exposures, target G 13.73 at x 4.50 y 4.11, light 0.91 of Gaia, width 0.56 | chi2 without dip 137.2
+   chi2  118.5  TARGET    0.0" away  dip   4.3 sigma = 139 +- 32 ppm of its light  Gaia 3617439366152665216
+   chi2  136.0  G 18.9   20.4" away  dip  -1.1 sigma = -1784 +- 1651 ppm of its light  Gaia 3617442321090164992
+   best free place 108.7 at +2.0" east +2.5" north
+EPIC 212675239 c06: 42 pixels, 3507 exposures, target G 13.73 at x 3.55 y 1.84, light 1.07 of Gaia, width 0.49 | chi2 without dip 63.9
+   chi2   42.9  TARGET    0.0" away  dip   4.6 sigma = 123 +- 27 ppm of its light  Gaia 3617439366152665216
+   chi2   57.4  G 18.9   20.2" away  dip  -2.6 sigma = -35631 +- 13905 ppm of its light  Gaia 3617442321090164992
+   best free place 42.0 at -0.5" east -1.0" north
+together: chi2 without dip 201.1, at the target 161.4, best free place 159.3 at +0.5" east -1.0" north; places within 2.3 / 6.2 / 11.8 of the best: up to 2.5" / 3.5" / 4.0" from the target
+
+== Thruster firings of the telescope
+C6 180 flagged firings | all: 3511 exposures, depth 92 +- 13 ppm, S 7.3
+C6 180 flagged firings | without firing exposures and their neighbours: 3184 exposures, depth 87 +- 13 ppm, S 6.6
+C6 180 flagged firings | only those: 327 exposures, depth 145 +- 43 ppm, S 3.3
+   time since the last firing (d), dips per 0.05 d: [26, 35, 25, 38, 23, 18, 9, 17]
+C17 174 flagged firings | all: 2932 exposures, depth 112 +- 13 ppm, S 8.5
+C17 174 flagged firings | without firing exposures and their neighbours: 2628 exposures, depth 108 +- 14 ppm, S 7.7
+C17 174 flagged firings | only those: 304 exposures, depth 143 +- 40 ppm, S 3.6
+   time since the last firing (d), dips per 0.05 d: [27, 27, 31, 27, 20, 13, 8, 12]
+
+== Other stars on the same clock
+C6: 11707 other stars on the same clock (K2SFF): strength middle 95% -2.0 to 2.4; above 5: 1, above 6: 1 | opposite sign below -6: [] (37 s)
+C17: 9891 other stars on the same clock (K2SFF): strength middle 95% -2.5 to 2.3; above 5: 0, above 6: 0 | opposite sign below -6: [] (57 s)
+The one star above 6 (S 8.0 in campaign 6): RR Lyrae star 4.8 degrees away, period 0.5862 d (strengths at 1/2, 1/3, 1/4 of it); its half period 0.29308 d differs from ours by 0.09% (10 errors in C17 alone), it only is not resolved in 78 days. Not the same clock.
+Known variable stars (VSX) within 8 degrees with 1/4, 1/3, 1/2, 1, 2, 3 or 4 times this period to 3e-4: two (0.585575 d at 5.9 degrees, 0.292764 d at 5 degrees), both off by 0.5 cycle or more between the campaigns: no match.
+
+== Odds (TRICERATOPS; TP planet of this star, PTP the same with an unseen companion star, STP planet of that companion)
+513 background stars + 261 invented; error per bin 22 ppm; 6 runs, 55 s | not a planet on this star 0.0372 | no planet at all 0.0012 | TP 0.8176 PTP 0.1402 STP 0.0341 DTP 0.0049 BTP 0.0019 BEBx2P 0.0012
+   single runs: [0.0397, 0.0371, 0.0362, 0.0352, 0.0383, 0.0368]
