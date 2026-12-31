@@ -1,0 +1,229 @@
+{
+ "dips": 26,
+ "left_out": [
+  {
+   "sector": 58,
+   "mid_btjd": 2909.691,
+   "depth_ppm": -25758
+  }
+ ],
+ "depth_on_the_star_ppm": [
+  619,
+  61
+ ],
+ "on_the_star_sigma": 10.1,
+ "missing_light_east_north_arcsec": [
+  -0.7,
+  0.4
+ ],
+ "errors_arcsec": [
+  1.8,
+  2.2
+ ],
+ "chi2_on_the_star": [
+  88.9,
+  77
+ ],
+ "neighbours": [
+  {
+   "name": "Gaia DR3 563135014972219136",
+   "distance_arcsec": 42.5,
+   "G": 17.87,
+   "delta_chi2_against_star": 90.1,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "Gaia DR3 563135912623905408",
+   "distance_arcsec": 44.2,
+   "G": 13.3,
+   "delta_chi2_against_star": 29.4,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "Gaia DR3 563135912623400960",
+   "distance_arcsec": 44.4,
+   "G": 13.03,
+   "delta_chi2_against_star": 29.6,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "Gaia DR3 563135809544186752",
+   "distance_arcsec": 46.2,
+   "G": 16.74,
+   "delta_chi2_against_star": 89.1,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "Gaia DR3 563135908325425792",
+   "distance_arcsec": 56.5,
+   "G": 18.24,
+   "delta_chi2_against_star": 78.1,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "Gaia DR3 563135775184448128",
+   "distance_arcsec": 63.9,
+   "G": 17.66,
+   "delta_chi2_against_star": 84.0,
+   "brighter_during_the_dips": true
+  }
+ ],
+ "single_dips": [
+  {
+   "sector": 18,
+   "mid_btjd": 1798.976,
+   "depth_ppm": 55,
+   "error_ppm": 366
+  },
+  {
+   "sector": 18,
+   "mid_btjd": 1808.232,
+   "depth_ppm": 1300,
+   "error_ppm": 366
+  },
+  {
+   "sector": 19,
+   "mid_btjd": 1817.488,
+   "depth_ppm": 846,
+   "error_ppm": 333
+  },
+  {
+   "sector": 19,
+   "mid_btjd": 1826.744,
+   "depth_ppm": 96,
+   "error_ppm": 333
+  },
+  {
+   "sector": 19,
+   "mid_btjd": 1836.0,
+   "depth_ppm": 713,
+   "error_ppm": 333
+  },
+  {
+   "sector": 25,
+   "mid_btjd": 1984.095,
+   "depth_ppm": 1367,
+   "error_ppm": 361
+  },
+  {
+   "sector": 25,
+   "mid_btjd": 1993.351,
+   "depth_ppm": 86,
+   "error_ppm": 361
+  },
+  {
+   "sector": 25,
+   "mid_btjd": 2002.607,
+   "depth_ppm": 642,
+   "error_ppm": 361
+  },
+  {
+   "sector": 52,
+   "mid_btjd": 2724.572,
+   "depth_ppm": 25,
+   "error_ppm": 304
+  },
+  {
+   "sector": 52,
+   "mid_btjd": 2733.828,
+   "depth_ppm": 375,
+   "error_ppm": 304
+  },
+  {
+   "sector": 58,
+   "mid_btjd": 2891.179,
+   "depth_ppm": 617,
+   "error_ppm": 231
+  },
+  {
+   "sector": 58,
+   "mid_btjd": 2900.435,
+   "depth_ppm": 722,
+   "error_ppm": 231
+  },
+  {
+   "sector": 59,
+   "mid_btjd": 2918.947,
+   "depth_ppm": 192,
+   "error_ppm": 267
+  },
+  {
+   "sector": 59,
+   "mid_btjd": 2928.203,
+   "depth_ppm": 588,
+   "error_ppm": 267
+  },
+  {
+   "sector": 73,
+   "mid_btjd": 3289.185,
+   "depth_ppm": 803,
+   "error_ppm": 304
+  },
+  {
+   "sector": 73,
+   "mid_btjd": 3298.441,
+   "depth_ppm": 895,
+   "error_ppm": 304
+  },
+  {
+   "sector": 73,
+   "mid_btjd": 3307.697,
+   "depth_ppm": 1043,
+   "error_ppm": 304
+  },
+  {
+   "sector": 79,
+   "mid_btjd": 3455.793,
+   "depth_ppm": 473,
+   "error_ppm": 354
+  },
+  {
+   "sector": 79,
+   "mid_btjd": 3465.048,
+   "depth_ppm": 855,
+   "error_ppm": 354
+  },
+  {
+   "sector": 79,
+   "mid_btjd": 3474.304,
+   "depth_ppm": 596,
+   "error_ppm": 354
+  },
+  {
+   "sector": 85,
+   "mid_btjd": 3613.144,
+   "depth_ppm": 593,
+   "error_ppm": 327
+  },
+  {
+   "sector": 85,
+   "mid_btjd": 3622.4,
+   "depth_ppm": 996,
+   "error_ppm": 327
+  },
+  {
+   "sector": 85,
+   "mid_btjd": 3631.656,
+   "depth_ppm": 299,
+   "error_ppm": 327
+  },
+  {
+   "sector": 86,
+   "mid_btjd": 3640.912,
+   "depth_ppm": 833,
+   "error_ppm": 420
+  },
+  {
+   "sector": 86,
+   "mid_btjd": 3650.168,
+   "depth_ppm": 1054,
+   "error_ppm": 420
+  },
+  {
+   "sector": 86,
+   "mid_btjd": 3659.424,
+   "depth_ppm": 775,
+   "error_ppm": 420
+  }
+ ]
+}

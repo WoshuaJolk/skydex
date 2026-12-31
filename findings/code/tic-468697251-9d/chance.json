@@ -1,0 +1,79 @@
+[
+ {
+  "strength": 7.0,
+  "light": "with the dips",
+  "periods_sampled": 600,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.345,
+  "upper_95": 0.373,
+  "expected_in_15000_stars": 5180.0,
+  "upper_95_in_15000_stars": 5600.0,
+  "share_of_strongest_period": 0.02,
+  "seconds": 650
+ },
+ {
+  "strength": 10.16,
+  "light": "with the dips",
+  "periods_sampled": 900,
+  "near_multiples_of_the_real_period": 1.48e-11,
+  "draws": 180,
+  "expected_chance_signals_per_star": 1.54e-11,
+  "upper_95": 2.09e-11,
+  "expected_in_15000_stars": 2.31e-07,
+  "upper_95_in_15000_stars": 3.14e-07,
+  "share_of_strongest_period": 0.081,
+  "seconds": 813
+ },
+ {
+  "strength": 7.5,
+  "light": "with the dips",
+  "periods_sampled": 900,
+  "near_multiples_of_the_real_period": 0.000924,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.046,
+  "upper_95": 0.05,
+  "expected_in_15000_stars": 690.0,
+  "upper_95_in_15000_stars": 750.0,
+  "share_of_strongest_period": 0.008,
+  "seconds": 978
+ },
+ {
+  "strength": 7.0,
+  "light": "without the dips",
+  "periods_sampled": 900,
+  "near_multiples_of_the_real_period": 0.00289,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.273,
+  "upper_95": 0.315,
+  "expected_in_15000_stars": 4090.0,
+  "upper_95_in_15000_stars": 4720.0,
+  "share_of_strongest_period": 0.068,
+  "seconds": 829
+ },
+ {
+  "strength": 10.16,
+  "light": "without the dips",
+  "periods_sampled": 900,
+  "near_multiples_of_the_real_period": 3.84e-16,
+  "draws": 180,
+  "expected_chance_signals_per_star": 3.08e-14,
+  "upper_95": 3.86e-14,
+  "expected_in_15000_stars": 4.63e-10,
+  "upper_95_in_15000_stars": 5.79e-10,
+  "share_of_strongest_period": 0.084,
+  "seconds": 505
+ },
+ {
+  "strength": 7.5,
+  "light": "without the dips",
+  "periods_sampled": 900,
+  "near_multiples_of_the_real_period": 0.000444,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.0395,
+  "upper_95": 0.043,
+  "expected_in_15000_stars": 593.0,
+  "upper_95_in_15000_stars": 645.0,
+  "share_of_strongest_period": 0.009,
+  "seconds": 474
+ }
+]

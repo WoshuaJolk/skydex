@@ -1,0 +1,45 @@
+{
+ "dips_of_the_first_search": [
+  10,
+  807,
+  112,
+  7.2
+ ],
+ "dips_that_played_no_part": [
+  16,
+  653,
+  88,
+  7.4
+ ],
+ "straight_line": [
+  26,
+  820,
+  81,
+  10.2
+ ],
+ "parabola": [
+  26,
+  834,
+  80,
+  10.4
+ ],
+ "star_getting_brighter": [
+  13,
+  778,
+  118,
+  6.6
+ ],
+ "star_getting_fainter": [
+  13,
+  881,
+  108,
+  8.1
+ ],
+ "third_order": [
+  26,
+  777,
+  80,
+  9.7
+ ],
+ "meaning": "number of dips, depth in ppm, error, sigma"
+}

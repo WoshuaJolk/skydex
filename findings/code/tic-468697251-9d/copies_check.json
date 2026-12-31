@@ -1,0 +1,37 @@
+{
+ "copies_of_each_kind": 520,
+ "random_seeds": 5,
+ "predicted_above_7.0": 276.0,
+ "seen_above_7.0": 245,
+ "details": {
+  "with the dips, above 7.0": {
+   "copies": 520,
+   "seen": 146,
+   "predicted": 151.7,
+   "error": 10.4,
+   "agrees": true
+  },
+  "with the dips, above 7.5": {
+   "copies": 520,
+   "seen": 20,
+   "predicted": 23.4,
+   "error": 4.7,
+   "agrees": true
+  },
+  "without the dips, above 7.0": {
+   "copies": 520,
+   "seen": 99,
+   "predicted": 124.2,
+   "error": 9.7,
+   "agrees": true
+  },
+  "without the dips, above 7.5": {
+   "copies": 520,
+   "seen": 19,
+   "predicted": 20.1,
+   "error": 4.4,
+   "agrees": true
+  }
+ },
+ "valid": true
+}
