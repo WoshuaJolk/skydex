@@ -1,10 +1,12 @@
 ---
 id: hip-93326-two-transits
 name: HIP 93326, two transits 356.9 days apart
-short_description: "Possible planet about three times as wide as Earth, seen twice by TESS in front of the bright orange dwarf HIP 93326"
-claim: "The bright orange dwarf HIP 93326 dimmed by about 0.11% for nearly four hours on 21 July 2021 and again on 13 July 2022. The two dips agree in depth and length and come from the star itself. If one planet causes both, it is about 3.0 Earth radii across. Its period is not known: 356.90 days, or that number divided by 2 to 7, is left. We found no earlier report of the signal. Its mass is unknown."
+short_description: "Withdrawn: the kwarves survey listed the same two dips of HIP 93326 first (December 2026)."
+claim: "The bright orange dwarf HIP 93326 dimmed by about 0.11% for nearly four hours on 21 July 2021 and again on 13 July 2022. The two dips agree in depth and length and come from the star itself. If one planet causes both, it is about 3.0 Earth radii across. Its period is not known: 356.90 days, or that number divided by 2 to 7, is left. The kwarves survey of K dwarfs (CitizenSky/kwarves on GitHub) listed both dips first, by 19 December 2026. Its mass is unknown."
 claim_type: candidate detection
 kind: exoplanet-candidate
+status: withdrawn
+withdrawn: true
 uat:
 - Exoplanet astronomy
 - Transit photometry
@@ -226,13 +228,13 @@ reproduce:
 credit:
   observed_by: "NASA TESS mission, ESA Gaia mission"
   measured_by: Nickolas Oberg with an AI-assisted search pipeline (Claude Code)
-  found_by: Nickolas Oberg
+  found_by: "kwarves survey (CitizenSky/kwarves on GitHub, December 2026)"
 data:
   survey: "TESS"
   release: "Public full-frame images at MAST; Gaia DR4"
   usage_rules: Public NASA and ESA archive data
 known_check:
-  date: "2026-12-27"
+  date: "2026-12-31"
   sources:
   - ExoFOP page of the star, and the TOI and community TOI lists
   - NASA Exoplanet Archive, Kepler and K2 candidate lists
@@ -243,7 +245,8 @@ known_check:
   - Forums of Planet Hunters TESS and Eclipsing Binary Patrol
   - ESO and CHEOPS archives
   - Web search
-  result: "No planet, candidate or dip of this star is reported in any of these places. ESO and CHEOPS have no observations of it. SIMBAD could not be checked because of an outage."
+  - Candidate lists of the kwarves survey on GitHub (31 December 2026)
+  result: "Not new: the kwarves survey lists the same two dips of TIC 350883383 (HIP 93326), at BTJD 2416.7648 and 2773.6454. It had the star as a double transit online by 15 December 2026, 12 days before this page. No planet, candidate or dip of this star is reported in the other places. ESO and CHEOPS have no observations of it. SIMBAD could not be checked because of an outage."
 reported_to: "not yet"
 ---
 
@@ -303,3 +306,6 @@ This is a candidate, not a confirmed planet. Only two dips are certain, and two 
 | 1 June 2027, 15:59 ± 55 min | any of the seven |
 
 A dip lasts about 3.9 hours. The one in June happens at night in East Asia and Australia.
+
+## Corrections
+- **2026-12-31:** Withdrawn, not a new detection. The kwarves survey of K dwarfs (CitizenSky/kwarves on GitHub) has the same signal of TIC 350883383, which is HIP 93326. Its [list of 15 December 2026](https://github.com/CitizenSky/kwarves/blob/f92c993d/dashboard/data/hz-deep-search/survey_gap_check.json) has the star as a double transit with the dip of July 2021, 12 days before this page. Its [candidate table of 19 December](https://github.com/CitizenSky/kwarves/tree/a887ce09/dashboard) gives both dips and six of the seven periods on this page, and calls the star a strong planet candidate with a concern about artifacts. We found the signal independently, but our check of 27 December had missed the survey.
