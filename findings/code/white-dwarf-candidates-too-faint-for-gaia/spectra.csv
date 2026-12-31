@@ -1,0 +1,72 @@
+number,what_it_was,name,survey,light_over_error,word_without_names,word_of_the_surveys_own_program
+1,one of ours,J212146.54-004825.9,DESI-DR1,4.3,too faint to tell,only with a warning
+2,known quasar,,DESI-DR1,22.7,galaxy or quasar,
+3,known quasar,,BOSS-DR17,6.4,galaxy or quasar,
+4,known ordinary star,,SDSS-DR17,6.5,ordinary star,
+5,one of ours,J142643.11-011820.8,DESI-DR1,8.9,white dwarf,galaxy and star
+6,one of ours,J010542.62-045901.5,BOSS-DR17,4.1,too faint to tell,only with a warning
+7,known ordinary star,,BOSS-DR17,7.2,ordinary star,
+8,known ordinary star,,SDSS-DR17,8.7,ordinary star,
+9,known white dwarf,,SDSS-DR17,3.9,white dwarf,
+10,one of ours,J012540.33+002954.0,DESI-DR1,5.9,too faint to tell,only with a warning
+11,known ordinary star,,BOSS-DR17,6.1,ordinary star,
+12,one of ours,J023421.57-024923.8,DESI-EDR,6.9,too faint to tell,galaxy
+13,one of ours,J012457.15+023758.5,BOSS-DR17,3.6,too faint to tell,only with a warning
+14,one of ours,J104642.08-022633.6,DESI-DR1,5.9,too faint to tell,star
+15,one of ours,J092841.46+045617.8,BOSS-DR17,2.9,too faint to tell,star
+16,one of ours,J143534.69+013809.7,DESI-DR1,5.9,too faint to tell,only with a warning
+17,known white dwarf,,BOSS-DR17,5.0,white dwarf,
+18,known white dwarf,,BOSS-DR17,3.5,white dwarf,
+19,one of ours,J011622.66-020418.0,DESI-DR1,5.3,too faint to tell,galaxy
+20,one of ours,J085220.38+070809.2,DESI-DR1,4.3,too faint to tell,only with a warning
+21,one of ours,J102235.21-003634.8,DESI-DR1,3.5,too faint to tell,only with a warning
+22,one of ours,J011717.64-045906.1,DESI-DR1,5.7,too faint to tell,only with a warning
+23,known white dwarf,,BOSS-DR17,8.0,ordinary star,
+24,known ordinary star,,SDSS-DR17,5.5,ordinary star,
+25,one of ours,J155733.59+061000.8,DESI-DR1,4.2,white dwarf,only with a warning
+26,one of ours,J093456.41-015948.6,DESI-DR1,8.0,too faint to tell,galaxy
+27,known white dwarf,,BOSS-DR17,7.2,ordinary star,
+28,known white dwarf,,BOSS-DR17,6.3,too faint to tell,
+29,one of ours,J022905.76-011113.9,BOSS-DR17,0.1,too faint to tell,only with a warning
+30,known quasar,,DESI-DR1,12.2,galaxy or quasar,
+31,one of ours,J233818.59-004147.9,DESI-DR1,6.4,white dwarf,only with a warning
+32,known ordinary star,,BOSS-DR17,4.4,ordinary star,
+33,known quasar,,BOSS-DR17,6.5,galaxy or quasar,
+34,one of ours,J022215.09+014506.7,DESI-DR1,3.0,too faint to tell,only with a warning
+35,known white dwarf,,BOSS-DR17,7.0,white dwarf,
+36,one of ours,J130149.47-012415.8,BOSS-DR17,1.3,white dwarf,only with a warning
+37,one of ours,J134446.05+111304.8,BOSS-DR17,0.6,too faint to tell,only with a warning
+38,known ordinary star,,SDSS-DR17,3.6,ordinary star,
+39,one of ours,J012747.54+000247.8,DESI-DR1,7.1,white dwarf,only with a warning
+40,known ordinary star,,SDSS-DR17,4.4,ordinary star,
+41,one of ours,J002109.94-005923.7,BOSS-DR17,1.4,too faint to tell,only with a warning
+42,known ordinary star,,BOSS-DR17,3.8,ordinary star,
+43,one of ours,J010415.01+002248.0,BOSS-DR17,2.1,too faint to tell,only with a warning
+44,one of ours,J001900.85+011754.4,DESI-DR1,4.5,white dwarf,only with a warning
+45,one of ours,J122925.62+023548.5,DESI-DR1,6.4,too faint to tell,star
+46,known white dwarf,,BOSS-DR17,6.7,white dwarf,
+47,one of ours,J105023.85+102121.1,DESI-DR1,1.7,too faint to tell,only with a warning
+48,one of ours,J115703.37+005012.8,DESI-DR1,3.9,too faint to tell,only with a warning
+49,one of ours,J151328.19+013802.4,DESI-DR1,7.1,too faint to tell,star
+50,one of ours,J095654.89+034420.8,DESI-DR1,3.8,too faint to tell,only with a warning
+51,one of ours,J132251.15-005236.2,DESI-DR1,7.5,white dwarf,star
+52,one of ours,J155531.82+060041.9,DESI-DR1,4.2,too faint to tell,only with a warning
+53,one of ours,J104345.05-010658.2,DESI-DR1,6.4,too faint to tell,only with a warning
+54,one of ours,J100310.76-001726.1,DESI-DR1,2.7,too faint to tell,only with a warning
+55,one of ours,J105839.78+022815.8,DESI-DR1,6.6,white dwarf,only with a warning
+56,one of ours,J013101.78-004733.9,DESI-DR1,3.8,too faint to tell,galaxy
+57,known quasar,,DESI-DR1,19.4,galaxy or quasar,
+58,one of ours,J003854.26+002212.7,BOSS-DR17,1.5,too faint to tell,only with a warning
+59,one of ours,J013647.59+022953.3,BOSS-DR17,3.0,white dwarf,only with a warning
+60,known white dwarf,,BOSS-DR17,7.4,white dwarf,
+61,one of ours,J023602.62+004421.9,BOSS-DR17,4.5,too faint to tell,only with a warning
+62,one of ours,J231334.18-000957.4,BOSS-DR17,3.6,too faint to tell,only with a warning
+63,one of ours,J011735.32+060001.4,DESI-DR1,8.5,white dwarf,star
+64,one of ours,J125517.34-011823.5,DESI-DR1,4.0,too faint to tell,only with a warning
+65,one of ours,J130124.53-004926.6,DESI-DR1,6.5,too faint to tell,only with a warning
+66,one of ours,J120252.67+004609.7,DESI-EDR,12.0,white dwarf,galaxy and star
+67,one of ours,J095408.37+031906.1,DESI-DR1,8.8,too faint to tell,only with a warning
+68,known ordinary star,,BOSS-DR17,6.4,ordinary star,
+69,one of ours,J020508.19+002458.7,DESI-DR1,5.0,too faint to tell,only with a warning
+70,known quasar,,DESI-DR1,8.4,galaxy or quasar,
+71,known white dwarf,,BOSS-DR17,8.4,white dwarf,
