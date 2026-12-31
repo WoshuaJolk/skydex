@@ -1,0 +1,15 @@
+{
+ "witness_on_another_date_by_chance": 0.0,
+ "lost": 9144,
+ "linked_since": 17,
+ "designations": 7786,
+ "units": 8482,
+ "positions": 12525,
+ "asteroids_printed_date": 1319372,
+ "asteroids_other_dates": 562439,
+ "dates": 363172,
+ "redated_objects_with_a_plate_list": 20,
+ "with_a_plate_on_another_date_by_chance": 0.054,
+ "palomar_units": 32,
+ "palomar_units_by_chance": 0.1
+}
