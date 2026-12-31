@@ -78,10 +78,11 @@ known_check:
     - "SIMBAD paper lists since 2019 for all seven stars (mirror simbad.idia.ac.za), 2026-12-31"
     - "arXiv abstracts on Gaia DR4 and Hipparcos-Gaia orbits, 2026-12-31"
     - "Zenodo and the Skydex repository by star name, 2026-12-31"
-    - "Text of arXiv:1909.00739, 2208.12720, 2303.12409, 2303.16717, 2310.02758, 2403.13055 and 2508.08374, 2026-12-31; the full online table of 2303.16717 was not available and may hold a second tilt for HD 154697, and the full table of 2208.12720, which may hold one for HIP 39064, was not seen"
+    - "Text of arXiv:1909.00739, 2208.12720, 2303.12409, 2303.16717, 2310.02758, 2403.13055 and 2508.08374, 2026-12-31; the full online table of 2303.16717 was not available and may hold a second tilt for HD 154697"
+    - "Online table of 2208.12720 (VizieR J/ApJS/262/21), 2026-12-31: a second tilt for HIP 39064, none for the other five"
     - "Gaia DR3 and DR4 orbit tables and the DR4 mass table, 2026-12-31"
-  result: "The DR4 tilts are public: Gaia DR4 lists 71.4, 146.0, 126.7, 63.7, 62.3 and 62.1 deg for the six stars, in the order of the table above, and companion masses for five of them. No text found that compares them with the published values. For HD 87899 an estimate of 67 to 80 deg from Gaia DR1 scatter (arXiv:1909.00739) already agreed with the DR4 tilt. A seventh star, HD 17155, was left out of the claim because arXiv:2310.02758 and arXiv:2403.13055 had already revised its tilt."
-reported_to: "not yet"
+  result: "The DR4 tilts are public: Gaia DR4 lists 71.4, 146.0, 126.7, 63.7, 62.3 and 62.1 deg for the six stars, in the order of the table above, and companion masses for five of them. No text found that compares them with the published values. For HD 87899 an estimate of 67 to 80 deg from Gaia DR1 scatter (arXiv:1909.00739) already agreed with the DR4 tilt. For HIP 39064 a second published tilt exists, 73.1 +1.6/-1.1 deg (arXiv:2208.12720), and DR4 lies between the two. A seventh star, HD 17155, was left out of the claim because arXiv:2310.02758 and arXiv:2403.13055 had already revised its tilt."
+reported_to: "Zenodo doi:10.5281/zenodo.25839623; no journal submission yet"
 viewer: data-plot
 viewer_data:
   plot:
@@ -116,7 +117,9 @@ The fitted tilts, with 99.7 percent ranges, are in the table above. They agree w
 
 Gaia orbits near the length of its own data can come out with the wrong period (see the Skydex entry gaia-dr4-long-orbits-hipparcos-test). Here the periods are known from the radial velocities. With the published period and eccentricity held, the tilts are 70.7, 146.1, 127.0, 63.7, 62.9 and 62.0 deg in the order of the table, and the disagreements are 43, 8.3, 6.3, 5.0, 3.8 and 3.5 sigma. For HD 87899 this raises chi-square from 36 to 112, so its published period of 1513 d does not fit the positions well either; the free fit gives 1536 d.
 
-For HD 87899 the published orbit is seen almost edge-on, and the positions exclude that at any period or eccentricity we tried. Our tilt agrees with an earlier estimate: Kiefer and co-workers (2019, arXiv:1909.00739) derived 67 to 80 deg (1 sigma) from the scatter of the Gaia DR1 positions, while their fit to the Hipparcos positions gave 137 deg, which they advised using with caution. HD 225155 and HD 11131 are weaker cases, at 3.8 and 3.3 sigma. In 125 comparisons about 0.1 would be expected beyond 3.3 sigma by chance if the published errors were normal.
+For HD 87899 the published orbit is seen almost edge-on, and the positions exclude that at any period or eccentricity we tried. Our tilt agrees with an earlier estimate: Kiefer and co-workers (2019, arXiv:1909.00739) derived 67 to 80 deg (1 sigma) from the scatter of the Gaia DR1 positions, while their fit to the Hipparcos positions gave 137 deg, which they advised using with caution. For HIP 39064 (HD 65430) there are two published tilts. The one in the table, 57.2 deg, is from An and co-workers. Feng and co-workers (2022, arXiv:2208.12720), also using Hipparcos and Gaia, gave 73.1 (+1.6/-1.1) deg. Our range of 61.3 to 65.9 deg lies between the two and includes neither.
+
+HD 225155 and HD 11131 are weaker cases, at 3.8 and 3.3 sigma. In 125 comparisons about 0.1 would be expected beyond 3.3 sigma by chance if the published errors were normal.
 
 HD 17155 served as a test of the method. Its 2023 tilt of 66.2 +/- 1.3 deg is 4.3 sigma from our 71.9 deg. The companion has since been resolved with the GRAVITY instrument, which with Gaia DR3 gave 71.5 +/- 0.4 deg (arXiv:2403.13055), in agreement with our fit.
 
