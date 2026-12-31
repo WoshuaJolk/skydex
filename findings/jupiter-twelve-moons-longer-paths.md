@@ -1,9 +1,9 @@
 ---
 # Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Michael Magvas. Code: MIT.
 id: jupiter-twelve-moons-longer-paths
-name: "Twelve candidate moons of Jupiter, checked independently and followed over 16 to 21 years"
+name: "12 candidate moons of Jupiter"
 batch_count: 12
-short_description: "Twelve faint candidate moons of Jupiter that others had published, found again and followed over 16 to 21 years"
+short_description: "Twelve candidate moons of Jupiter that others published first, now followed for up to 21 years"
 claim: "Twelve published candidate satellites of Jupiter (r = 23.6 to 24.5), found independently in public DECam and CFHT images and then measured in Subaru images too: 166 positions from 2001 to 2022 give each one orbit over 16 to 21 years, with an rms of 0.07 to 0.18 arcsec per coordinate. None of the 96 positions that others had published is in these orbits: 91 lie within 1 arcsec of them, and five from February 12, 2003 do not fit. JMRD206 and JMRD251 are one object, and so are JMRD216 and JMRD304."
 claim_type: confirmation
 kind: Irregular satellite of Jupiter

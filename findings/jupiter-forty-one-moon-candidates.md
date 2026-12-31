@@ -1,9 +1,9 @@
 ---
 # Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Michael Magvas. Code: MIT.
 id: jupiter-forty-one-moon-candidates
-name: "41 candidate moons of Jupiter, each on one orbit for up to 21 years"
+name: "41 candidate moons of Jupiter"
 batch_count: 41
-short_description: "57 single sightings by other observers belong to 41 candidate moons of Jupiter, each followed on one orbit"
+short_description: "41 possible new moons of Jupiter, found in old telescope photos and followed for up to 21 years"
 claim: "41 candidate satellites of Jupiter (r = 23.5 to 24.7) in public DECam, CFHT and Subaru images: 476 positions from 2001 to 2022, on 4 to 9 nights per object, give each one orbit over 2 to 21 years, with an rms of 0.06 to 0.20 arcsec per coordinate. On the path of each lies at least one isolated tracklet by other observers from the Minor Planet Center's public file: 57 tracklets with 218 positions. They led to 18 of the first orbits, but none of them is in the orbits given here."
 claim_type: candidate
 kind: Irregular satellite of Jupiter
