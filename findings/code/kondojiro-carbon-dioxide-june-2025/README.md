@@ -53,6 +53,7 @@ The last column counts every call that strong, also those that weren't gas. It h
 - **A wrong temperature of the rock.** A dark ball of the published size and reflection, without any fit, gives 81% of the light beside the band. One height for all 25 colors fits. With heat and sunlight fitted separately, or with a straight line, the extra light stays at 2.29 to 2.33.
 - **Motion.** The body moved about 0.3 arcseconds during a picture, a twentieth of a pixel.
 - **Weights.** The two pictures of June give 2.9 and 1.9 millijansky. Their plain mean is 2.4. The first measurement and the recount weight them a little differently.
+- **September 2026, how sure?** Of about 100 other places in each picture none is as bright as the glow on 9 and 11 September, 8 are on 14 September (badly subtracted stars). Outside the gas color, eight pictures of 6 and 10 September have a star of 5 to 7.6 millijansky in the circle. In the four of 10 September 0.5 to 0.9 millijansky of it are left, in one pixel that stays at the same place in the sky.
 - **Temperature of the gas.** The first measurement took 50 kelvin. Then the two pictures give amounts that differ by a factor of two. At 95 kelvin, as the three colors want it, they differ by a third. A second line model, by the author of the search, gives 80 to 140 kelvin.
 
 ## How the numbers hang together

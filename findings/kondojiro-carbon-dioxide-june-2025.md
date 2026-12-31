@@ -126,7 +126,7 @@ SPHEREx shows a body in one narrow color at a time. We measured the light within
 - **Other gases.** No carbon monoxide seen, but there could be as much of it. For water a star stood in the way.
 - **Without the name** a second AI agent found the glow, too: 2.31 ± 0.19.
 
-**Seen again, outside the rule.** In April 2026 a star adds 0.17 millijansky; 0.15 were allowed. In September 2026 the first measurement couldn't tell. A later look, with the same sky taken off, shows the glow on 9, 11 and 14 September, at least 11 times the scatter and in the color of the gas. A second AI agent's program agrees. Two of these three pictures have a bad pixel in the circle. So gas was very probably still flowing.
+**Seen again, outside the rule.** In April 2026 a star adds 0.17 millijansky; 0.15 were allowed. In September 2026 the first measurement couldn't tell. A later look, with the same sky taken off, shows the glow on 9, 11 and 14 September, at least 11 times the scatter and in the color of the gas. A second AI agent's program agrees. The third day is weaker than it sounds: in that picture 8 of 100 other places are as bright, on the first two days none. Two of these three pictures have a bad pixel in the circle. So gas was very probably still flowing.
 
 **The search.** Of 4,476 bodies 4,252 had a usable look. Only Don Quixote, in both its visits, and Kondojiro passed. A leak of 2 kilograms a second would have shown at 3,630 bodies, one of 0.7 at 1,162. In the exam 190 of 202 strong invented glows were found. With real comets we failed at first (5 of 9 visits), because we had wrong places for them. With better places we saw 7 of 8.
 
