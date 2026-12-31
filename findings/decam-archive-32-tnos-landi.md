@@ -359,6 +359,8 @@ Five other objects were published first by [Huang et al.](https://huggingface.co
 
 ### All the candidates
 
+Small images of every candidate, up to three nights each, are in the [evidence gallery](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md). SLLTNG40 and SLLTNZ5 are weak: only one night is clear in those images, and both need a new measurement.
+
 **The 62 with an orbit.** The closest distance is the perihelion of the orbit. Elements are barycentric. The errors come from the fit alone: for SLLTNU14, for example, the semi-major axis could be anywhere from 43 to 53 au.
 
 | Object | Magnitude | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) | Nights | Seen |
@@ -607,6 +609,7 @@ Search software, measurements and text were produced with the AI assistant Claud
 
 ## Corrections
 
+- **2026-12-31, sixteenth update:** images of all the candidates added in an evidence gallery. SLLTNG40 and SLLTNZ5 are marked as weak. No position or orbit has changed.
 - **2026-12-31, fifteenth update:** one new candidate, SLLTNG53, in DECam images of June 2018, seen on three nights, also in the single images. The three positions of June 2021 were sent to the MPC on 31 December and received.
 - **2026-12-31, fourteenth update:** SLLTNG44 is the same object as SLLTNZ9, seen in July 2019. It keeps the name SLLTNZ9 and now has an orbit. SLLTNG45 and SLLTNG46 are found in June 2021 too. The positions of the thirteenth update were sent to the MPC on 31 December and received.
 - **2026-12-31, thirteenth update:** ten new candidates, SLLTNG43 to SLLTNG52, in DECam images of August 2021, found by adding five nights together. SLLTNX25 is found in the same images, at a place allowed by its published orbit: it now has three years of positions and a much better orbit. The positions of the eleventh and twelfth updates were sent to the MPC on 31 December and received.
