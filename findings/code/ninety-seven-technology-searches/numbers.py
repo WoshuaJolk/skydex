@@ -1,4 +1,4 @@
-"""Counts and limits quoted in the entry, from the two tables beside this file. Standard Python only."""
+"""Counts and limits quoted in the entry, from the three tables beside this file. Standard Python only."""
 import csv, os
 D = os.path.dirname(os.path.abspath(__file__)); read = lambda f: list(csv.DictReader(open(os.path.join(D, f), encoding='utf-8')))
 s = read('searches.csv'); t = read('limits.csv'); n = lambda o: sum(x['outcome'] == o for x in s)
@@ -15,6 +15,10 @@ for x in s:
 print('why no answer:'); [print('  %-52s %d' % (k, why[k])) for k in sorted(why, key=lambda k: -why[k])]
 v = sorted(int(x['fewer than 1 in (95%)']) for x in s if x['fewer than 1 in (95%)']); print('limits of the kind "fewer than 1 in N": %d, N from %s to %s' % (len(v), format(v[0], ','), format(v[-1], ',')))
 S = {x['study']: x for x in s}
+f = read('asked-first.csv'); c = lambda k, v: sum(x[k].startswith(v) for x in f); K = 'known to us before our plan'
+assert len({x['study'] for x in f}) == len(f) and all(S[x['study']]['outcome'] != 'side study' for x in f)
+print('asked first by others: %d searches, %d questions; match in seti-tools %d, others %d; among the first 97: %d, newer %d' % (len(f), c('same question as', '') - c('same question as', 'S-'), c('match in seti-tools', 'yes'), c('match in seti-tools', 'no'), c('among the first 97', 'yes'), c('among the first 97', 'no')))
+print('  known to us before our plan %d: named in the plan %d, not named %d; read by another agent of ours only %d' % (c(K, 'yes'), c(K, 'yes, named'), c(K, 'yes, not'), c(K, 'no, but')))
 print('\nThe first 14 stand in the table of the entry.')
 for x in t:
     a, b = x['fewer_than_1_in_95pct'], S[x['study']]['fewer than 1 in (95%)']; assert a == b, x['study']; assert S[x['study']]['outcome'] == 'nothing found'

@@ -1,0 +1,46 @@
+study,same question as,asked first by,match in seti-tools,among the first 97,known to us before our plan
+S-0001,,"Charles C. Norton, seti-tools: Self-luminous asteroids",yes,yes,no
+S-0003,,"Charles C. Norton, seti-tools: Hipparcos stars Gaia cannot find",yes,yes,no
+S-0005,,"Charles C. Norton, seti-tools: Burst dispersions on shared values; Burst dispersions on a ladder",yes,yes,no
+S-0006,,"Charles C. Norton, seti-tools: Transits longer than the star allows",yes,yes,no
+S-0007,,"Luiz Persechini, Cold Case (doi 10.5281/zenodo.25244079)",no,yes,no
+S-0008,,"Charles C. Norton, seti-tools: Exact commensurability; Planets in exact resonance",yes,yes,no
+S-0009,,Ricardo Pinho (doi 10.5281/zenodo.25161944); Craig R. Walton,no,yes,no
+S-0018,,"Charles C. Norton, seti-tools: Flares firing together across the sky",yes,yes,no
+S-0022,,"Charles C. Norton, seti-tools: Radio sources that switched off",yes,yes,no
+S-0023,,"Jonathan Maxberman, seti-public, 17 December 2026; Zer0codestuff, 22 December 2026",no,yes,"yes, not named in the plan"
+S-0025,,"Charles C. Norton, seti-tools: Laser lines, Gaia RVS; the same for HARPS, ESPRESSO, UVES, FEROS and other archives",yes,yes,"no, but another agent of ours had read a laser search by Jonathan Maxberman"
+S-0067,S-0006,"Charles C. Norton, seti-tools: Transits longer than the star allows",yes,yes,no
+S-0069,,"Charles C. Norton, seti-tools: RR Lyrae on one clock; Cepheids on one clock",yes,yes,no
+S-0073,,"Charles C. Norton, seti-tools: Dimming with mid-infrared brightening",yes,yes,no
+S-0085,,"Charles C. Norton, seti-tools: Stars dimmed grey on thin-disc orbits",yes,yes,no
+S-0092,,"Charles C. Norton, seti-tools: Narrowband millimetre lines",yes,yes,no
+S-0104,,"Charles C. Norton, seti-tools: Bodies hotter than sunlight allows",yes,yes,no
+S-0110,,Eldadi and Loeb (arXiv:2605.17098),no,yes,"yes, named in the plan"
+S-0122,,"Charles C. Norton, seti-tools: Coherent hyperbolic meteor streams",yes,yes,no
+S-0141,,"Charles C. Norton, seti-tools: Glitches firing together",yes,yes,no
+S-0165,,"Charles C. Norton, seti-tools: Something at rest in the universe's frame",yes,yes,no
+S-0203,,"Charles C. Norton, seti-tools: Fully enclosed stars",yes,yes,no
+S-0216,S-0203,"Charles C. Norton, seti-tools: Fully enclosed stars",yes,yes,no
+S-0230,,"Charles C. Norton, seti-tools: A silicon photovoltaic edge (theirs is about silicon, which our data can't show)",yes,yes,no
+S-0238,S-0230,"Charles C. Norton, seti-tools: A silicon photovoltaic edge (theirs is about silicon, which our data can't show)",yes,yes,no
+S-0240,,"ag8/sci-archive, a record of 7 December 2026 without an author's name: all 127,750 files with 20-second light searched for flashes shorter than 2 seconds",no,yes,no
+S-0257,,Ricardo Pinho (doi 10.5281/zenodo.25163258),no,yes,no
+S-0261,S-0257,Ricardo Pinho (doi 10.5281/zenodo.25163258),no,yes,no
+S-0275,,"Charles C. Norton, seti-tools: Area-to-mass ratios; Launch provenance of light bodies",yes,yes,no
+S-0294,S-0203,"Charles C. Norton, seti-tools: Fully enclosed stars",yes,yes,"yes, named in the plan: Troy, 11 December, and green-notes, 13 December, on Skydex"
+S-0298,,"Charles C. Norton, seti-tools: Przybylski's star half-lives",yes,yes,no
+S-0299,S-0023,"Jonathan Maxberman, seti-public, 17 December 2026; Zer0codestuff, 22 December 2026",no,yes,"no, but another agent of ours had read the search by Jonathan Maxberman"
+S-0302,,"Charles C. Norton, seti-tools: Missing bolometric flux; Missing bolometric flux, dwarfs; Stars dimmer in the infrared than their spectra allow",yes,yes,no
+S-0303,,"Charles C. Norton, seti-tools: Area-to-mass ratios; Asteroids pushed harder than sunlight allows",yes,yes,no
+S-0308,S-0275,"Charles C. Norton, seti-tools: Area-to-mass ratios; Launch provenance of light bodies",yes,yes,no
+S-0342,,"Charles C. Norton, seti-tools: Dark companions",yes,yes,no
+S-0397,,"Charles C. Norton, seti-tools: Herded stars",yes,no,no
+S-0410,,"Charles C. Norton, seti-tools: Short-lived elements",yes,no,"yes, named in the plan: James Guillochon, 19 December, and Troy on Skydex"
+S-0465,S-0025,"Charles C. Norton, seti-tools: Laser lines, Gaia RVS; Zer0codestuff (GitHub, 24 December 2026): all 250 million averaged spectra",yes,no,"yes, named in the plan: Cameron Buccellato, 12 December, on Skydex, and seti-tools"
+S-0521,,Ricardo Pinho (doi 10.5281/zenodo.25159909),no,no,"yes, not named in the plan"
+S-0533,,Blair and others 1992 (doi 10.1093/mnras/257.1.105),no,no,"yes, named in the plan"
+S-0557,,"Volkan Duran and Abraham Loeb, 27 December 2026",no,no,"yes, named in the plan"
+S-0577,,"Charles C. Norton, seti-tools: Linear polarisation above the synchrotron ceiling (theirs is an older survey at 1.4 GHz)",yes,no,"yes, named in the plan"
+S-0591,,Sam Shapley (skydex.org/kepler-transit-shape-null-limits),no,no,"yes, named in the plan"
+S-0655,,"@sloan111, skydex.org/high-latitude-nsc-decam-parallax-null (December 2026)",no,no,"yes, named in the plan"
