@@ -1,0 +1,19 @@
+series,filter,wavelength_um,abmag,abmag_err
+Roman J034418.68-470503.5,F087,0.869,26.177,0.129
+Roman J034418.68-470503.5,F106,1.06,23.497,0.032
+Roman J034418.68-470503.5,F129,1.293,23.081,0.022
+Roman J034418.68-470503.5,F158,1.577,23.49,0.023
+Roman J034418.68-470503.5,F184,1.842,24.244,0.085
+Roman J034418.68-470503.5,F213,2.125,23.841,0.107
+"Empirical T5V Template (1,050 K)",F087,0.869,25.828,0.08
+"Empirical T5V Template (1,050 K)",F106,1.06,23.518,0.08
+"Empirical T5V Template (1,050 K)",F129,1.293,23.078,0.08
+"Empirical T5V Template (1,050 K)",F158,1.577,23.478,0.08
+"Empirical T5V Template (1,050 K)",F184,1.842,24.378,0.08
+"Empirical T5V Template (1,050 K)",F213,2.125,23.928,0.08
+Best-Fit Blackbody Null,F087,0.869,24.484,0.0
+Best-Fit Blackbody Null,F106,1.06,23.969,0.0
+Best-Fit Blackbody Null,F129,1.293,23.656,0.0
+Best-Fit Blackbody Null,F158,1.577,23.503,0.0
+Best-Fit Blackbody Null,F184,1.842,23.474,0.0
+Best-Fit Blackbody Null,F213,2.125,23.504,0.0
