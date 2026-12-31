@@ -1,0 +1,27 @@
+batch,kind,pictures,graded_possible_or_strong
+b1,"published lens candidates, first time shown",9,7
+b1,"published lens candidates, shown before",12,5
+b1,ordinary galaxies,27,1
+b2,"published lens candidates, first time shown",13,9
+b2,"published lens candidates, shown before",12,9
+b2,ordinary galaxies,35,0
+b3,"published lens candidates, first time shown",4,3
+b3,"published lens candidates, shown before",12,10
+b3,ordinary galaxies,30,0
+b4,"published lens candidates, first time shown",6,5
+b4,"published lens candidates, shown before",12,9
+b4,ordinary galaxies,31,1
+b5,"published lens candidates, first time shown",3,3
+b5,"published lens candidates, shown before",12,9
+b5,ordinary galaxies,28,0
+b6,"published lens candidates, first time shown",8,5
+b6,"published lens candidates, shown before",12,9
+b6,ordinary galaxies,30,0
+b7,"published lens candidates, first time shown",3,3
+b7,"published lens candidates, shown before",12,10
+b7,ordinary galaxies,12,1
+b8,"published lens candidates, first time shown",4,2
+b8,"published lens candidates, shown before",12,5
+b8,ordinary galaxies,22,0
+w1,"published lens candidates, first time shown",1,1
+w1,ordinary galaxies,12,0
