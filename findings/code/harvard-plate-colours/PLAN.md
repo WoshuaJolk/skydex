@@ -146,9 +146,12 @@ So the main guess going in is: **most wrong labels come from a lost raised digit
 - **2026-12-31, after a review by a second AI (OpenAI's Codex) and before publishing.** It reproduced the counts and found
   fourteen weak points. The frozen rules and the 2,968 plates they flag did not change. What did:
   - **Is it the right envelope?** Codex found a photo that shows another plate's envelope. So the plate number was read on
-    all 3,128 photos, and on ten of them it is another plate's (`second_look.csv`). Antigravity read all 3,128 again without
-    knowing the expected numbers. It found the same ten and no others. The ten now count as no envelope: nine flagged plates are provisional, and
-    one control is left out. MC 36766 kept its photo: the number on it is one off, but the date and field are its own.
+    all 3,128 photos, and on ten of them it is another plate's (`second_look.csv`). Antigravity read all 3,128 again, from
+    small cuts and without knowing the expected numbers (`number_readers.csv`). It read 2,950 the same. Claude looked at the other 178 again
+    at a larger size and, where that was not enough, compared the date and field on the form. The same ten show another plate's envelope.
+    On 167 it is the plate's own, with an oddly written letter or digit, a corrected number, or a number outside the small cut. The photo
+    of MF 40791 shows no number. The ten now count as no envelope: nine flagged plates are provisional, and one control is left out.
+    MC 36766 kept its photo: the number on it is one off, but the date and field are its own.
   - **What confirms claim C:** the envelope must carry a code for a blue plate (such as `L` or `M`) or name a blue plate type. A
     blank line, a stroke or "0 prisms" is not enough any more.
   - **Before 1910:** 107 plates from 1896 to 1906 are filed with a 1 or 2 and look blue. The first run of yellow plates in this
@@ -217,6 +220,11 @@ So the main guess going in is: **most wrong labels come from a lost raised digit
   - **85 plates were missing from the plate list** (A 26172 to A 26271, April and May 1948). They had been counted among the plates that
     were not tested, without saying so. Harvard's own service files all 85 as yellow (L1G). The stars call 83 of them not blue and do
     not settle 2, so no wrong label is hidden there.
+
+- **2026-12-31, after publishing.** No plate, status or count changed.
+  - **How the plate numbers were checked.** This file said that Antigravity "found the same ten and no others". That left out that its blind
+    reading differed on 178 photos, and that Claude, not Antigravity, settled the other 168. All 178 were looked at once more. The text
+    above now says how it went, and the readings are attached (`number_readers.csv`).
 
 ## How the checks came out
 

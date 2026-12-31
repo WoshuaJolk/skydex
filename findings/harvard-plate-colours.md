@@ -349,6 +349,8 @@ reproduce:
       label: "Colour measured again from raw star brightnesses"
     - path: findings/code/harvard-plate-colours/second_readers.csv
       label: "60 envelopes as read by three AIs"
+    - path: findings/code/harvard-plate-colours/number_readers.csv
+      label: "Plate numbers on 3,128 envelope photos as read blind by a second AI, and what a second look showed"
     - path: findings/code/harvard-plate-colours/damon_names.csv
       label: "42 Damon plates that do not match the colour in their camera's name"
     - path: findings/code/harvard-plate-colours/chart_ac.csv
@@ -458,3 +460,7 @@ Flagged plates come in stretches, as the chart shows for the AC camera (with 1,5
 One of our two false-alarm checks missed the mark we had set: 18 of 9,028 plates from cameras named "blue" were flagged. The 14 that the second measurement could decide really are not blue, but we learned that afterwards, so each confirmed row rests on its own envelope.
 
 We left out the 163 disputed plates, and 107 from before 1910 whose digit on file may not have meant a colour. More wrong labels are probably hidden among the 28,852 plates whose stars do not settle the colour. The decisive next test for provisional and disputed plates is the glass itself or the observing logbook.
+
+## Corrections
+
+- 2026-12-31: `PLAN.md` said that a second AI, reading the plate numbers on all 3,128 envelope photos blind, found the same ten photos of another plate's envelope and no others. In fact 178 of its readings differed from the expected number. Claude settled them by looking again: ten are those photos, 167 show the plate's own envelope, and one shows no number. The readings are now attached (`number_readers.csv`). No plate, status or count changed.
