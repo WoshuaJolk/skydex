@@ -396,3 +396,14 @@ If the orbits are close to circular, the distances go from about 35 to 45 au, wi
 The positions were compared with the MPC observation database, the isolated tracklet file, the positions on Skydex, the orbits of Huang et al., the uncertain orbits of the MPC catalogue and all its distant orbits computed at the time of each observation. No match.
 
 **SLLTNX25.** The orbit published in the eleventh update came from 2018 and 2019. It predicted the place of August 2021 inside a strip 40 arcseconds long and only 0.1 wide (one sigma). The object is there, 20 arcseconds from the centre along the strip. I use the four positions of the two long nights. The position of 10 August is left out: it is about one arcsecond away from the orbit, and it comes from a short night. With three years the semi-major axis is 62.2 ± 0.1 au, instead of 63 ± 3, with a chi squared of 28.7 for 28 degrees of freedom. The closest distance to the Sun is 32.7 au and the farthest about 92.
+
+
+## Added on 31 December 2026, fourteenth update
+
+**SLLTNG44 and SLLTNZ9 are the same object.** I had listed them separately, from August 2021 and from July 2019. It keeps the older name, SLLTNZ9. The positions of August 2021 were sent to the MPC as SLLTNG44.
+
+First I looked for five of the ten new objects of August 2021 in 21 DECam exposures of 14 June 2021, from the same programme. The cleaning of the stars was adjusted only on three objects already on this page: two of the three came out as the strongest source at the right place, and SLLTNV2 did not. With the settings fixed, three of the five new ones were found: SLLTNG44, SLLTNG45 and SLLTNG46. The same search in displaced places gives a source as strong in 1 of 219 trials for the first, and in none of about 310 for each of the other two. SLLTNG47 and SLLTNG50 gave no clear result, and the other five were outside the images, or almost.
+
+With June and August together I compared these three with my tracks of 2018, 2019 and 2022. Only SLLTNG44 has a match, SLLTNZ9 of July 2019. One orbit fits the 10 positions of the two years, with a chi squared of 8.2 for 14 degrees of freedom and typical differences of 0.1 arcseconds. As a control I moved the 2019 tracks by 2 to 25 arcminutes in 1600 different ways: none fits as well, and 11 come close. The semi-major axis is 42.96 ± 0.03 au and the eccentricity between 0.02 and 0.08, an ordinary orbit of the main Kuiper belt.
+
+The known object 2018 MF13 passes 85 to 91 arcseconds from SLLTNZ9 in July 2019. No single orbit can join its published positions to mine: it is another object.
