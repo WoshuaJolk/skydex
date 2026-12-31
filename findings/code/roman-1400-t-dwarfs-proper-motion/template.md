@@ -29,6 +29,9 @@ summary_rows:
 - label: Found after two corrections
   value: '{nx} more, not counted in the {n}'
   dim: '{xk1}, {xk2} and {xnew}; {xexp} were expected'
+- label: Spitzer check (added 30 December 2026)
+  value: '{sp_clear} sources clearly pass, {sp_marg} is marginal, {sp_rest} were not measured'
+  dim: 'colours of T dwarfs at 3.6 and 4.5 microns in archival images; not spectra'
 - label: Ordinary stars expected to pass
   value: '{leak} (95 per cent upper bound {leaku})'
   dim: 'late M, L, thick-disc and halo stars; image faults and rare types not included; limit set in advance: 2.0'
@@ -44,7 +47,7 @@ summary_rows:
 credit:
   found_by: '@lbillings-pixel with Claude (Anthropic)'
   measured_by: '@lbillings-pixel with Claude (Anthropic), on the public source catalogues'
-  observed_by: 'Nancy Grace Roman Space Telescope, Wide Field Instrument, program 1400; VISTA VIDEO survey (ESO)'
+  observed_by: 'Nancy Grace Roman Space Telescope, Wide Field Instrument, program 1400; VISTA VIDEO survey (ESO); Spitzer DeepDrill survey (Lacy+2021)'
 data:
   survey: Roman WFI program 1400 (F087, F106, F129, F146, F213); VISTA VIDEO XMM tiles
   release: 'MAST public detector catalogues as of 2026-12-27; VIDEO DR5 at ESO'
@@ -71,6 +74,12 @@ reproduce:
     label: Rules of the extra pass (amendment A8), written before it was run
   - path: findings/code/roman-1400-t-dwarfs-proper-motion/photoz.csv
     label: Automatic galaxy redshifts of the listed sources in survey catalogues
+  - path: findings/code/roman-1400-t-dwarfs-proper-motion/spitzer/README.md
+    label: Spitzer check, list of its files (code and tables)
+  - path: findings/code/roman-1400-t-dwarfs-proper-motion/spitzer/RULES.md
+    label: Spitzer check, rules with every change
+  - path: findings/code/roman-1400-t-dwarfs-proper-motion/spitzer/tables/result.csv
+    label: Spitzer check, the five sources measured
 ---
 
 ## Result
@@ -116,6 +125,15 @@ They are candidates like the {n}, but not counted with them. {xk1} and {xk2} wer
 **Images.** AI reviewers judged numbered pictures without knowing which were candidates. In the first round {mcok} of {nmc} moving controls and {scbad} of {nsc} still controls were judged to have moved; only {bigm} of the moving ones had shifts above 0.5 arcsec. One candidate had been drawn from an empty part of an image. After a fix (A5) a second reviewer judged it again with the two least certain ones and {nmc2} moving and {nsc2} still controls; all nine controls were judged correctly. In the end {moved} of {n} moved and 1 is undecided.
 
 **Direction.** {along} of the {n} move within 90 degrees of the direction in which nearby stars should drift, where {half} would by chance; {against} do not. This was looked at afterwards.
+
+## Spitzer check
+Added on 30 December 2026. We chose {sp_seven} of the {nall} sources above in advance to test in archival Spitzer images at 3.6 and 4.5 microns (DeepDrill, Lacy+2021). Only {sp_four} proved testable. Our rules said to stop below five; we waived that, and had also revised the noise estimate, before measuring any source.
+
+{sp_clearnames} clearly have the colours expected of T dwarfs. **{sp_m} is marginal:** it passes with the revised noise estimate ({sp_new} sigma at 3.6 microns) but falls below our limit of 5 with the first one ({sp_old}). For the {sp_four}, [3.6]-[4.5] is {sp_c1} to {sp_c2} mag (Vega), and they are {sp_d1} to {sp_d2} mag (AB) fainter at 3.6 microns than in J. {sp_b} is blended with another source about 2 arcsec away; its light was fitted separately.
+
+Around the places measured, {sp_gp} of {sp_gn} galaxies of similar J brightness pass the same test ({sp_gr} per cent), but {sp_hp} of these are among the {sp_hn} around {sp_h} ({sp_hr} per cent). At most 1 per cent of simulated ordinary red stars pass. VIDEO 581947 (02:21:21.42 -04:53:18.7), which has T colours but moved too little for our list, passes too, so a pass is support, not proof. The other {sp_rest} sources were not measured, and there are still no spectra.
+
+Published forced photometry of the same images (Nyland+2023) already lists {sp_k} of the {sp_four} at both wavelengths, with colours that pass as well; we looked at their values only afterwards.
 
 ## Expected number
 | VIDEO tile | Years to Roman | Expected (corrected) | Found |
