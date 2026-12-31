@@ -1,0 +1,14 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Each picture: 24 arcsec wide, north up, east left; photos of one night added up along the path of the moon, fixed stars taken off with other photos of the same sky, smoothed; brightness in units of the noise, white = the moon.
+label,night_utc,telescope,photos,s_n,what_is_not_perfect
+EMv37,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,12.0,nothing to add
+EMv38,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,12.2,nothing to add
+EMv39,2017-03-26,"Blanco 4-m, Dark Energy Camera",8,15.4,nothing to add
+EMv40,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,8.6,"faint, the grain of the sky is clearly visible"
+EMv41,2018-04-12,"Blanco 4-m, Dark Energy Camera",6,7.0,"the faintest of the set in its picture, the grain of the sky is strong"
+EMv15,2018-05-11,"Blanco 4-m, Dark Energy Camera",10,11.2,nothing to add
+EMv47,2010-09-08,"Canada-France-Hawaii Telescope, MegaCam",47,30.0,nothing to add
+EMv60,2010-09-08,"Canada-France-Hawaii Telescope, MegaCam",41,77.8,nothing to add
+EMv61,2003-02-06,"Subaru Telescope, Suprime-Cam",2,10.8,only two photos
+EMv67,2018-05-12,"Blanco 4-m, Dark Energy Camera",10,10.1,nothing to add
+EMv64,2005-03-11,"Subaru Telescope, Suprime-Cam",3,11.6,only three photos
+EMv11,2009-09-15,"Canada-France-Hawaii Telescope, MegaCam",4,18.0,nothing to add
