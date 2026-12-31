@@ -1,0 +1,43 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name D. Stasiulis
+# observers
+! name CFHT QSO Team
+# measurers
+! name D. Stasiulis
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line TNOs in public archival CFHT MegaCam images (CADC), CFHTLS field D4
+! line One faint TNO (r about 25.1), measured in two seasons, for a new two-season orbit
+! line Positions are from short stacks (note K); obsTime is the mid-time of one of the exposures
+trkSub|mode|stn|obsTime               |ra        |dec      |rmsRA|rmsDec|astCat|mag |rmsMag|band|photCat|notes|remarks
+D4TNOJ|CCD |T14|2006-07-19T12:18:07.3Z|334.191617|-17.555103|0.136|0.136|Gaia3|    |   |  |     |K|12-image stack, r and i together
+D4TNOJ|CCD |T14|2006-07-23T12:03:21.9Z|334.130648|-17.587890|0.090|0.090|Gaia3|25.0|0.2|Sr|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-07-27T10:14:40.1Z|334.067274|-17.620704|0.090|0.090|Gaia3|25.0|0.3|Si|Gaia3|K|4-image stack
+D4TNOJ|CCD |T14|2006-07-27T10:43:10.0Z|334.067014|-17.620829|0.083|0.083|Gaia3|24.6|0.2|Si|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2006-07-27T12:00:53.2Z|334.066072|-17.621348|0.126|0.126|Gaia3|25.2|0.3|Sr|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-07-30T11:10:26.3Z|334.016179|-17.646398|0.100|0.100|Gaia3|25.2|0.2|Sr|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2006-07-30T11:28:07.3Z|334.016006|-17.646492|0.089|0.089|Gaia3|25.2|0.2|Sr|Gaia3|K|2-image stack
+D4TNOJ|CCD |T14|2006-08-16T09:34:56.0Z|333.707792|-17.790307|0.091|0.091|Gaia3|24.8|0.2|Si|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-08-16T10:30:08.8Z|333.707029|-17.790624|0.100|0.100|Gaia3|24.9|0.2|Sr|Gaia3|K|4-image stack
+D4TNOJ|CCD |T14|2006-08-20T09:23:52.6Z|333.631277|-17.823540|0.075|0.075|Gaia3|24.6|0.2|Si|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-08-20T09:57:02.1Z|333.630786|-17.823708|0.080|0.080|Gaia3|25.0|0.2|Sr|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-08-23T08:51:41.2Z|333.573790|-17.847896|0.077|0.077|Gaia3|24.6|0.2|Si|Gaia3|K|4-image stack
+D4TNOJ|CCD |T14|2006-08-23T09:20:08.5Z|333.573419|-17.848106|0.100|0.100|Gaia3|24.9|0.3|Si|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2006-08-23T09:50:18.5Z|333.572948|-17.848232|0.111|0.111|Gaia3|25.5|0.3|Sr|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2006-08-28T10:02:24.3Z|333.476193|-17.888276|0.080|0.080|Gaia3|24.9|0.2|Sr|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2006-09-01T09:29:05.4Z|333.399791|-17.919045|0.083|0.083|Gaia3|24.9|0.2|Sr|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2006-09-01T09:46:41.6Z|333.399581|-17.919169|0.083|0.083|Gaia3|24.8|0.2|Sr|Gaia3|K|2-image stack
+D4TNOJ|CCD |T14|2007-10-16T05:55:30.0Z|334.152069|-18.041218|0.118|0.118|Gaia3|25.4|0.3|Sr|Gaia3|K|7-image stack
+D4TNOJ|CCD |T14|2007-10-19T07:37:53.9Z|334.120731|-18.048445|0.098|0.098|Gaia3|24.8|0.2|Sr|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2007-10-19T08:09:12.4Z|334.120468|-18.048512|0.128|0.128|Gaia3|25.3|0.3|Sr|Gaia3|K|4-image stack
+D4TNOJ|CCD |T14|2007-11-03T06:49:48.7Z|334.014700|-18.063431|0.116|0.116|Gaia3|25.1|0.3|Sr|Gaia3|K|5-image stack
+D4TNOJ|CCD |T14|2007-11-09T07:16:47.7Z|333.995385|-18.059661|0.093|0.093|Gaia3|24.7|0.2|Sr|Gaia3|K|2-image stack
+D4TNOJ|CCD |T14|2007-11-09T07:22:36.3Z|333.995389|-18.059726|0.115|0.115|Gaia3|25.1|0.3|Sr|Gaia3|K|3-image stack
+D4TNOJ|CCD |T14|2007-11-13T05:54:39.7Z|333.990522|-18.054174|0.139|0.139|Gaia3|25.5|0.3|Sr|Gaia3|K|6-image stack
+D4TNOJ|CCD |T14|2007-11-15T06:11:40.7Z|333.990413|-18.050456|0.146|0.146|Gaia3|25.4|0.3|Sr|Gaia3|K|11-image stack
