@@ -1,0 +1,29 @@
+page_middle,year,edge,not_before_day,not_after_day,not_before,not_after,day,plus_minus,telescope
+2020-05-11,2020.36,Light falls below half,,-15.3,,2020-04-26,,,ZTF (the page's table)
+2020-05-11,2020.36,Light is back,-4.4,-1.3,2020-05-07,2020-05-10,-2.9,1.5,ZTF (the page's table)
+2020-11-10,2020.86,Light falls below half,-38.8,-37.8,2020-10-02,2020-10-03,-38.3,0.5,ZTF (the page's table)
+2020-11-10,2020.86,Light is back,21.0,,2020-12-01,,,,ZTF (the page's table)
+2021-05-11,2021.36,Light falls below half,-23.9,-5.9,2021-04-17,2021-05-05,-14.9,9.0,ZTF (the page's table)
+2021-05-11,2021.36,Light is back,41.0,48.0,2021-06-21,2021-06-28,44.5,3.5,ZTF (the page's table)
+2021-11-09,2021.86,Light falls below half,-7.5,-3.6,2021-11-02,2021-11-06,-5.6,1.9,ZTF (the page's table)
+2021-11-09,2021.86,Light is back,3.4,,2021-11-13,,,,ZTF (the page's table)
+2022-05-11,2022.36,Light falls below half,-14.5,-7.6,2022-04-26,2022-05-03,-11.1,3.5,ZTF (the page's table)
+2022-05-11,2022.36,Light is back,45.4,63.4,2022-06-25,2022-07-13,54.4,9.0,ZTF (the page's table)
+2022-11-09,2022.86,Light falls below half,-25.1,-18.2,2022-10-15,2022-10-22,-21.6,3.5,ZTF (the page's table)
+2022-11-09,2022.86,Light is back,13.8,,2022-11-23,,,,ZTF (the page's table)
+2023-05-10,2023.35,Light falls below half,-32.2,-30.2,2023-04-08,2023-04-10,-31.2,1.0,ZTF (the page's table)
+2023-05-10,2023.35,Light is back,23.8,35.8,2023-06-03,2023-06-15,29.8,6.0,ZTF (the page's table)
+2023-11-08,2023.85,Light falls below half,-41.7,-39.7,2023-09-28,2023-09-30,-40.7,1.0,ZTF (the page's table)
+2023-11-08,2023.85,Light is back,28.2,,2023-12-07,,,,ZTF (the page's table)
+2024-05-09,2024.35,Light falls below half,-49.7,-31.7,2024-03-20,2024-04-07,-40.7,9.0,ZTF (the page's table)
+2024-05-09,2024.35,Light is back,40.2,49.2,2024-06-18,2024-06-27,44.7,4.5,ZTF (the page's table)
+2024-11-07,2024.85,Light falls below half,-49.3,-28.3,2024-09-19,2024-10-10,-38.8,10.5,ZTF (the page's table)
+2024-11-07,2024.85,Light is back,29.6,46.6,2024-12-07,2024-12-24,38.1,8.5,ZTF (the page's table)
+2025-05-08,2025.35,Light falls below half,-53.3,-45.3,2025-03-16,2025-03-24,-49.3,4.0,ZTF (the page's table)
+2025-05-08,2025.35,Light is back,19.6,27.6,2025-05-28,2025-06-05,23.6,4.0,ZTF (the page's table)
+2025-11-07,2025.85,Light falls below half,-66.6,-62.8,2025-09-01,2025-09-05,-64.7,1.9,ZTF and ATLAS
+2025-11-07,2025.85,Light is back,-37.9,2.4,2025-09-30,2025-11-09,-17.7,20.1,ZTF and ATLAS
+2026-05-08,2026.35,Light falls below half,,-33.9,,2026-04-04,,,ATLAS
+2026-05-08,2026.35,Light is back,-33.9,-14.9,2026-04-04,2026-04-23,-24.4,9.5,ATLAS
+2026-11-06,2026.85,Light falls below half,-91.2,-67.2,2026-08-07,2026-08-31,-79.2,12.0,ATLAS
+2026-11-06,2026.85,Light is back,-37.2,-28.2,2026-09-30,2026-10-09,-32.7,4.5,ATLAS
