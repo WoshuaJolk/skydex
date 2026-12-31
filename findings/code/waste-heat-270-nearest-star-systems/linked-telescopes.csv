@@ -1,0 +1,10 @@
+star,telescope,light_years,light_in_suns,limit_million,errors_above_nothing,limit_by_brightness_million,brightness_forecast_too_high
+61 Cygni A,LBTI,11.4,0.137,62,0.9,1653,
+Tau Ceti,LBTI,11.9,0.441,67,-0.2,460,yes
+Groombridge 1618,LBTI,15.9,0.1,82,-1.4,209,
+Sigma Draconis,LBTI,18.8,0.424,90,0.5,1479,
+Lalande 21185,Keck,8.3,0.025,115,-0.2,59,
+Epsilon Eridani,LBTI,10.5,0.307,166,3.6,353,yes
+107 Piscium,LBTI,24.6,0.459,187,-0.3,446,
+Gliese 105 A,LBTI,23.4,0.275,491,-0.9,298,
+Pi3 Orionis,LBTI,26.3,2.737,675,1.1,1579,yes
