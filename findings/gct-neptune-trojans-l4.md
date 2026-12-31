@@ -80,7 +80,7 @@ known_check:
   date: "2026-12-29"
   sources: ["MPC list of distant objects", "GCT survey page", "Skydex"]
   result: "Apart from GCT0044 = 2026 WM7, none of them matches a designated object. Six of them are already on the GCT survey page; GCT0741 is added here."
-reported_to: "GCT0741 was submitted to the Minor Planet Center on 2026-12-29 and accepted for processing. No new astrometry of the others in this entry."
+reported_to: "GCT0741 was submitted to the Minor Planet Center on 2026-12-29 and accepted for processing (44 positions; the three of 2017 were found later and are not in that submission). No new astrometry of the others in this entry."
 ---
 
 ## Plain-language summary
@@ -100,7 +100,7 @@ For the comparison I took every object of the MPC list with a semimajor axis clo
 
 | object | inclination | eccentricity | swing around L4 | H | size | observed for | orbits still at L4 after 1 billion years |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| GCT0741 | 29.8° | 0.072 | ±18° | 8.8 | 60–103 km | 8 years, 11 nights | 24 of 24 |
+| GCT0741 | 29.8° | 0.072 | ±18° | 8.8 | 60–103 km | 8 years, 13 nights | 24 of 24 |
 | GCT0015 | 25.1° | 0.080 | ±11° | 7.8 | 95–165 km | 25 years, 29 nights | 24 of 25 |
 | GCT0339 | 24.2° | 0.074 | ±21° | 7.8 | 97–168 km | 9 years, 11 nights | 17 of 25 |
 | GCT0014 | 22.8° | 0.043 | ±18° | 7.7 | 101–175 km | 19 years, 23 nights | 25 of 25 |
@@ -115,7 +115,7 @@ The swing is measured on the best orbit over the first million years.
 - 6 of the 7 are inclined by more than 20°. Among the known Trojans at L4 they are 15 of 31.
 
 ### GCT0741
-GCT0741 was not on the survey page before. I found it in public CFHT images of June and July 2022. From that orbit I predicted where it had to be in September 2014 and looked there in public Subaru images: it is in all ten exposures that cover the place, on two nights. The orbit now rests on 44 positions over almost eight years. It is the most inclined of the seven, at 29.8°, and moves around L4 with the same swing as GCT0014.
+GCT0741 was not on the survey page before. I found it in public CFHT images of June and July 2022. From that orbit I predicted where it had to be in September 2014 and looked there in public Subaru images: it is in all ten exposures that cover the place, on two nights. Three public CFHT images of 2017 show it again, within 0.3″ of the prediction (S/N 22 together), and that is a third opposition. I have no image of those places on other dates to exclude a fixed source directly; the chance of a false source, from displaced places, is 0.075 %. The orbit now rests on 47 positions on 13 nights over almost eight years. It is the most inclined of the seven, at 29.8°, and moves around L4 with the same swing as GCT0014.
 
 ## Discussion
 One billion years is about a fifth of the age of the Solar System. The result says that these orbits are long-lived; it does not prove that the objects have been there since the beginning. The integrations go forward in time and have only the Sun and the four giant planets.
@@ -126,3 +126,4 @@ The MPC orbit of 2026 WM7 (GCT0044) still uses only the eight days of its discov
 
 ## Corrections
 - 2026-12-29: shorter title.
+- 2026-12-31: GCT0741 now has 47 positions on 13 nights in three oppositions (44, 11 and two before). The orbit and the result of the long integration do not change. The long integration was run with the orbit from the first 44 positions.
