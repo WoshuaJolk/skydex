@@ -323,7 +323,7 @@ The orbits rest on 824 positions. Seventeen objects were seen in three or four o
 | SLLTNN26 | 45.081 ± 0.002 | 0.12 | 7.2 | The best measured: 42 positions on 25 nights |
 | SLLTNU30 | not determined | not determined | 23 to 129 | Moves almost across the plane of the planets, in three nights of data |
 | SLLTNX29 | not determined | not determined | not determined | Moves two to three times faster than the others: perhaps a Centaur, closer than Neptune |
-| SLLTNG53 | not determined | not determined | not determined | Bright (22.5) and about 22 to 30 au away now: a Centaur, or a longer orbit near its closest point to the Sun |
+| SLLTNG53 | not determined | not determined | not determined | Bright (22.5) and about 20 to 35 au away now: a Centaur, or a longer orbit near its closest point to the Sun |
 
 The uncertainties come from the fit alone. They assume that all the positions belong to the same object.
 
