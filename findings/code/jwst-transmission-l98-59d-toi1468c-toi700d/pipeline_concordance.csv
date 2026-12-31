@@ -1,0 +1,5 @@
+target,role,usable_visits,pipeline_a_lnB,pipeline_b_lnB,pipeline_c_lnB,key_species_a,key_species_b,key_species_c,verdict
+L 98-59 d,lead,3," -0.540","-0.875","-1.274","H2S -0.986; SO2 -0.935","H2S +0.189; SO2 +0.348","H2S -0.995; SO2 -1.077",CALIBRATED_NULL_VERIFIED
+TOI-1468 c,lead,3,"+0.328","-0.802","-0.205","CH4 -0.018; DMS -0.342","CH4 -0.066; DMS -0.136","CH4 -0.229; DMS -0.781",CALIBRATED_NULL_VERIFIED
+TOI-700 d,lead,1,"+0.869","-0.130","+0.012","CH4 -0.006 (v2 +0.795)","CH4 -0.119 (v2 -0.125)","CH4 -0.129 (v2 +0.012)",CALIBRATED_NULL_VERIFIED
+WASP-39 b,positive_control,2,"+194.367","+61.994","+9.494","CO2 19.07s; H2O 6.65s","CO2 9.5s; H2O 2.4s (fail)","local CO2 11.21s; H2O 13.86s",POSITIVE_CONTROL_A_PASS_B_H2O_CAVEAT

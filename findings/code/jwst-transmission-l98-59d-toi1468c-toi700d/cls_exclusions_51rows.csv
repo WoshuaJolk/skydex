@@ -1,0 +1,52 @@
+case_id,target,mass_earth,composition,p_cloud_bar,mu,opacity,n_sims,CLs,CLs_mc_err,excluded_95,added_after_first_results
+toi700d_clear_1pct_ch4_mu4p34_v2,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,4.33591,v2,20000,0.0382836,0.0028661,True,False
+toi700d_clear_1pct_ch4_mu4p78_v2,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,4.77623,v2,20000,0.0533390,0.0034209,False,False
+toi700d_m2p4_clear_1pct_ch4_mu2p72_v2,TOI-700 d,2.4,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,2.71697,v2,20000,0.0311656,0.0025651,True,False
+toi700d_m2p4_clear_1pct_ch4_mu3p24_v2,TOI-700 d,2.4,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,3.24451,v2,20000,0.0598216,0.0036652,False,False
+toi700d_ch4only_solar_pc0p1bar_v2,TOI-700 d,1.58,CH4-only solar (CH4/H2He = 5e-4),0.1,2.32085,v2,20000,0.0292955,0.0026315,True,False
+toi700d_ch4only_solar_pc0p06bar_v2,TOI-700 d,1.58,CH4-only solar (CH4/H2He = 5e-4),0.0562341,2.32085,v2,20000,0.0432099,0.0034513,True,False
+toi700d_clear_1pct_ch4_mu4p34_v3_ch4fixed,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,4.33591,,20000,0.0740492,0.0041526,False,False
+toi700d_clear_1pct_ch4_mu4p78_v3_ch4fixed,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,4.77623,,20000,0.1027060,0.0050143,False,False
+toi700d_m2p4_clear_1pct_ch4_mu2p72_v3_ch4fixed,TOI-700 d,2.4,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,2.71697,,20000,0.0573555,0.0035982,False,False
+toi700d_m2p4_clear_1pct_ch4_mu3p24_v3_ch4fixed,TOI-700 d,2.4,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,3.24451,,20000,0.1009370,0.0050683,False,False
+toi700d_ch4only_solar_pc0p1bar_v3_ch4fixed,TOI-700 d,1.58,CH4-only solar (CH4/H2He = 5e-4),0.1,2.32085,,20000,0.0393185,0.0029617,True,False
+toi700d_ch4only_solar_pc0p06bar_v3_ch4fixed,TOI-700 d,1.58,CH4-only solar (CH4/H2He = 5e-4),0.0562341,2.32085,,20000,0.0610909,0.0039168,False,False
+toi700d_clear_solar_v3_ch4fixed,TOI-700 d,1.58,solar H2O+CH4+NH3 in H2/He,10.0,2.33843,,20000,0.0763291,0.0034084,False,False
+toi700d_clear_100xsolar_v3_ch4fixed,TOI-700 d,1.58,100x solar H2O+CH4+NH3 in H2/He,10.0,4.41864,,20000,0.2524350,0.0059842,False,False
+toi1468c_m4p1_solar_pc1mbar_v3_ch4fixed,TOI-1468 c,4.1,solar H2O+CH4+NH3 in H2/He,0.001,2.33843,,20000,0.0051604,0.0007226,True,False
+toi1468c_m4p1_solar_pc0p1mbar_v3_ch4fixed,TOI-1468 c,4.1,solar H2O+CH4+NH3 in H2/He,0.0001,2.33843,,20000,0.0644745,0.0024302,False,False
+toi1468c_m4p1_100xsolar_pc0p1mbar_v3_ch4fixed,TOI-1468 c,4.1,100x solar H2O+CH4+NH3 in H2/He,0.0001,4.41864,,20000,0.0142033,0.0012321,True,False
+toi1468c_m4p1_100xsolar_pc0p01mbar_v3_ch4fixed,TOI-1468 c,4.1,100x solar H2O+CH4+NH3 in H2/He,1e-05,4.41864,,20000,0.1433960,0.0036090,False,False
+toi1468c_m4p1_clear_1pct_ch4_mu15p2_v2,TOI-1468 c,4.1,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,15.17550,v2,20000,0.0103180,0.0012094,True,False
+toi1468c_m4p1_clear_1pct_ch4_mu15p2_v3_ch4fixed,TOI-1468 c,4.1,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,15.17550,,20000,0.0223479,0.0017837,True,False
+toi1468c_m4p1_clear_1pct_ch4_mu21p8_v2,TOI-1468 c,4.1,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,21.77830,v2,20000,0.0611580,0.0030391,False,False
+toi1468c_m4p1_clear_1pct_ch4_mu21p8_v3_ch4fixed,TOI-1468 c,4.1,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,21.77830,,20000,0.0952449,0.0037462,False,False
+toi1468c_m4p1_cloud1mbar_dms1em4_v3_ch4fixed,TOI-1468 c,4.1,DMS 1e-4 in H2/He,0.001,2.31997,,20000,0.0003679,0.0003680,True,False
+toi1468c_m6p64_solar_pc3mbar_v3_ch4fixed,TOI-1468 c,6.64,solar H2O+CH4+NH3 in H2/He,0.00316228,2.33843,,20000,0.0182498,0.0014398,True,False
+toi1468c_m6p64_solar_pc1mbar_v3_ch4fixed,TOI-1468 c,6.64,solar H2O+CH4+NH3 in H2/He,0.001,2.33843,,20000,0.0720205,0.0026643,False,False
+toi1468c_m6p64_100xsolar_pc1mbar_v3_ch4fixed,TOI-1468 c,6.64,100x solar H2O+CH4+NH3 in H2/He,0.001,4.41864,,20000,0.0185575,0.0015179,True,False
+toi1468c_m6p64_100xsolar_pc0p1mbar_v3_ch4fixed,TOI-1468 c,6.64,100x solar H2O+CH4+NH3 in H2/He,0.0001,4.41864,,20000,0.1459230,0.0039765,False,False
+toi1468c_m6p64_clear_1pct_ch4_mu11p6_v2,TOI-1468 c,6.64,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,11.61500,v2,20000,0.0339373,0.0022205,True,False
+toi1468c_m6p64_clear_1pct_ch4_mu11p6_v3_ch4fixed,TOI-1468 c,6.64,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,11.61500,,20000,0.0610740,0.0029398,False,False
+toi1468c_m6p64_clear_1pct_ch4_mu15p2_v2,TOI-1468 c,6.64,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,15.17550,v2,20000,0.0947384,0.0037988,False,False
+toi1468c_m6p64_clear_1pct_ch4_mu15p2_v3_ch4fixed,TOI-1468 c,6.64,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,15.17550,,20000,0.1477190,0.0046649,False,False
+toi1468c_m6p64_cloud1mbar_dms1em4_v3_ch4fixed,TOI-1468 c,6.64,DMS 1e-4 in H2/He,0.001,2.31997,,20000,0.0002241,0.0002241,True,False
+l9859d_g395h_v1v2_solar_pc1em5bar,L 98-59 d,1.64,solar H2O+CH4 in H2/He,1e-05,2.33652,,20000,0.0394941,0.0029921,True,False
+l9859d_g395h_v1v2_solar_pc1em6bar,L 98-59 d,1.64,solar H2O+CH4 in H2/He,1e-06,2.33652,,20000,0.2119480,0.0051731,False,False
+l9859d_g395h_v1v2_clear_h2he_h2o_1em7,L 98-59 d,1.64,H2O 1e-07 in H2/He,10.0,2.31399,,20000,0.0162099,0.0013765,True,False
+l9859d_g395h_v1v2_clear_h2he_h2o_1em3,L 98-59 d,1.64,H2O 1e-03 in H2/He,10.0,2.32969,,20000,0.0001171,0.0001171,True,False
+l9859d_g395h_v1v2_clear_h2he_co2_1em7,L 98-59 d,1.64,CO2 1e-07 in H2/He,10.0,2.31399,,20000,0.0000950,0.0000950,True,False
+l9859d_g395h_v1v2_clear_h2he_co2_1em3,L 98-59 d,1.64,CO2 1e-03 in H2/He,10.0,2.35569,,20000,0.0000767,0.0000767,True,False
+l9859d_g395h_v1v2_clear_h2he_ch4_1em7,L 98-59 d,1.64,CH4 1e-07 in H2/He,10.0,2.31399,,20000,0.0006198,0.0003099,True,False
+l9859d_g395h_v1v2_clear_h2he_ch4_1em3,L 98-59 d,1.64,CH4 1e-03 in H2/He,10.0,2.32772,,20000,0.0003305,0.0003305,True,False
+l9859d_g395h_v1v2_clear_h2he_h2s_1em7,L 98-59 d,1.64,H2S 1e-07 in H2/He,10.0,2.31399,,20000,0.0171268,0.0014823,True,False
+l9859d_g395h_v1v2_clear_h2he_h2s_1em3,L 98-59 d,1.64,H2S 1e-03 in H2/He,10.0,2.34576,,20000,0.0000609,0.0000609,True,False
+l9859d_g395h_v1v2_clear_h2he_so2_1em7,L 98-59 d,1.64,SO2 1e-07 in H2/He,10.0,2.31400,,20000,0.0005088,0.0001799,True,False
+l9859d_g395h_v1v2_clear_h2he_so2_1em3,L 98-59 d,1.64,SO2 1e-03 in H2/He,10.0,2.37575,,20000,0.0000687,0.0000687,True,False
+l9859d_g395h_v1v2_clear_h2s_so2_1pct_mu12,L 98-59 d,1.64,"1% H2S + 1% SO2, H2/He diluted by N2",10.0,12.00000,,20000,0.0000533,0.0000533,True,False
+l9859d_g395h_v1v2_clear_h2s_so2_1pct_mu18,L 98-59 d,1.64,"1% H2S + 1% SO2, H2/He diluted by N2",10.0,18.00000,,20000,0.0054274,0.0005309,True,False
+l9859d_g395h_v1v2_clear_h2s_so2_1pct_mu28,L 98-59 d,1.64,"1% H2S + 1% SO2, H2/He diluted by N2",10.0,28.00000,,20000,0.1679630,0.0027120,False,False
+toi700d_clear_1pct_ch4_mu3p24_v3_ch4fixed,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,3.24451,,20000,0.0309181,0.0024393,True,True
+toi700d_clear_1pct_ch4_mu3p82_v3_ch4fixed,TOI-700 d,1.58,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,3.81867,,20000,0.0506912,0.0033014,False,True
+toi700d_m2p4_clear_1pct_ch4_mu2p47_v3_ch4fixed,TOI-700 d,2.4,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,2.46529,,20000,0.0520963,0.0033324,False,True
+toi1468c_m6p64_clear_1pct_ch4_mu8p6_v3_ch4fixed,TOI-1468 c,6.64,"1% CH4 + 0.1% H2O, H2/He diluted by N2",10.0,8.57261,,20000,0.0151661,0.0014490,True,True
