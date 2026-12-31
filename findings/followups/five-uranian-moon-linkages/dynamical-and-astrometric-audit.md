@@ -1,18 +1,18 @@
 ---
 parent: five-uranian-moon-linkages
 id: dynamical-and-astrometric-audit
-title: "Dynamical and astrometric audit: M2 is unbound, M1/M3/M4 are unphysical 2-opp fits, and M12 is suspect"
+title: "Dynamical and astrometric audit: M2 is unbound, M1/M3/M4 are suspect 2-opp fits, and M12 has a 0.55″ jump"
 kind: correction
 author: "Maia K (@thunkii)"
 date: "2026-12-31"
-summary: "REBOUND IAS15 integrations of the five MPC-submitted Uranus linkages show M2 (F2Y058) escapes Uranus in -335/+2,468 yr, M1/M3/M4 are degenerate 2-opp fits with extreme Kozai/Hill excursions (M3 crosses Oberon/Titania), and M12 has a 0.55″ overnight jump."
+summary: "REBOUND IAS15 integrations of the five MPC-submitted Uranus linkages show M2 (F2Y058) escapes Uranus in -335/+2,468 yr, M1/M3/M4 are degenerate 2-opp fits with extreme Kozai/Hill excursions (M3 crosses Oberon), and M12 has a 0.55″ overnight jump."
 evidence:
   - label: "M2 (F2Y058)"
     value: "Unbound: crosses R_H (70.1 Gm) at -323/+2,453 yr; e >= 1 at -335/+2,468 yr; r > 1 AU at -338/+2,472 yr"
   - label: "M3 (E3Y093)"
-    value: "2-opp Kozai desert (i = 77.7°): e_max = 0.9725, q_min = 0.472 Gm (crosses Oberon 0.583 Gm & Titania 0.436 Gm)"
+    value: "2-opp Kozai desert (i = 77.7°): e_max = 0.9725, q_min = 0.472 Gm (crosses Oberon at 0.583 Gm; approaches Titania at 0.436 Gm)"
   - label: "M1 (F1Y074) & M4 (F4Y026)"
-    value: "2-opp fits beyond stability limits: Q_max = 0.72 R_H,peri (M1) and 0.58 R_H,peri prograde (M4); M4 alt Y071 beats Y026 RMS"
+    value: "2-opp fits with extreme apocenters: Q_max = 0.72 R_H,peri (M1) and 0.58 R_H,peri prograde (M4); M4 alt Y071 beats Y026 RMS"
   - label: "M12 (M12C10)"
     value: "3-opp stable orbit, but 0.55″ overnight Subaru East jump (2008-09-01 vs 09-02) and weak 2004/2010 anchors"
 plot:
@@ -40,16 +40,16 @@ reproduce:
 
 ## Summary
 
-An independent astrometric and N-body dynamical audit indicates that all five MPC-submitted linkages in this finding are suspect and none should be treated as confirmed Uranian satellites on the current evidence: **one is clearly unbound (`M2` / `F2Y058`), three make no physical sense as degenerate 2-opposition fits (`M1` / `F1Y074`, `M3` / `E3Y093`, `M4` / `F4Y026`), and one is dynamically stable but astrometrically sketchy (`M12` / `M12C10`)**.
+An independent astrometric and N-body dynamical audit indicates that all five MPC-submitted linkages in this finding are suspect and none should be treated as confirmed Uranian satellites on the current evidence: **one is clearly unbound (`M2` / `F2Y058`), three are highly physically suspect as degenerate 2-opposition fits (`M1` / `F1Y074`, `M3` / `E3Y093`, `M4` / `F4Y026`), and one is dynamically stable but astrometrically sketchy (`M12` / `M12C10`)**.
 
 All integrations below start from the parent finding's exact Uranus-centric J2000 equatorial state vectors (`*-elements.txt`), propagated in REBOUND IAS15 (`ε = 10⁻⁹`) with Sun+inner planets, Jupiter, Saturn, Uranus, and Neptune to `2025-01-01 TDB` (`JD 2460676.5`). For reference, Uranus's Hill radius is **`R_H,mean = 70.10 Gm`** (`a = 19.19 AU`) and **`R_H,peri = 66.79 Gm`** (`q = 18.29 AU`).
 
 | Track | Solution | Opp / Obs | Fit RMS | `a_mean` (Gm) | `e_mean` (`e_max`) | `q_min` (Gm) | `Q_max` (Gm) | `Q_max / R_H,peri` | `i_ecl` range (°) | 100 kyr result |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | `M2` | `F2Y058` | 2 / 6 | 0.019″ | — | — | — | — | > 1.0 | — | **Escapes (`-335` / `+2,468 yr`)** |
-| `M3` | `E3Y093` | 2 / 6 | 0.102″ | 17.14 | 0.825 (0.9725) | **0.472** | 33.82 | 0.51 | 55.0–78.8 | Kozai desert; crosses Oberon & Titania |
-| `M1` | `F1Y074` | 2 / 6 | 0.039″ | 23.99 | 0.666 (0.9479) | 1.222 | **47.96** | **0.72** | 111.7–151.5 | Beyond `~0.5 R_H` retrograde limit |
-| `M4` | `F4Y026` | 2 / 6 | 0.078″ | 21.19 | 0.584 (0.8076) | 3.972 | **38.90** | **0.58** | 30.5–54.7 | Beyond `~0.36–0.40 R_H` prograde limit |
+| `M3` | `E3Y093` | 2 / 6 | 0.102″ | 17.14 | 0.825 (0.9725) | **0.472** | 33.82 | 0.51 | 55.0–78.8 | Kozai desert; crosses Oberon (approaches Titania) |
+| `M1` | `F1Y074` | 2 / 6 | 0.039″ | 23.99 | 0.666 (0.9479) | 1.222 | **47.96** | **0.72** | 111.7–151.5 | Extreme `Q_max` (`0.72 R_H,peri`); physically suspect |
+| `M4` | `F4Y026` | 2 / 6 | 0.078″ | 21.19 | 0.584 (0.8076) | 3.972 | **38.90** | **0.58** | 30.5–54.7 | Extreme prograde `Q_max` (`0.58 R_H,peri`); suspect |
 | `M12` | `M12C10` | 3 / 12 | 0.234″ | 11.26 | 0.443 (0.5202) | 5.385 | 17.13 | 0.26 | 21.6–31.2 | Stable, but 0.55″ overnight jump |
 
 ## 1. `M2` (`F2Y058`) is clearly unbound
@@ -61,14 +61,16 @@ Integrating the nominal `F2Y058` state backward and forward from `2025-01-01 TDB
 
 Total residence inside Uranus's Hill sphere is under `2,800 yr` — consistent with a false 2-opposition linkage rather than a long-lived irregular moon.
 
-## 2. `M1` (`F1Y074`), `M3` (`E3Y093`), and `M4` (`F4Y026`) make no physical sense
+## 2. `M1` (`F1Y074`), `M3` (`E3Y093`), and `M4` (`F4Y026`) are degenerate and physically suspect
 
 All four 2021–2024 tracks (`M1`–`M4`) share the same structural weakness: a **single night** in Sep 2021 (two sub-stacks separated by 33 minutes) linked to **two consecutive nights** in Dec 2024, drawn from a pool of ~100 faint 2021 shift-and-stack detections (`Y001`–`Y093`) with **no photometry** to test brightness consistency across epochs. With only ~8 effective position/rate constraints for a 6-parameter orbit, unrelated faint detections easily fit to `< 0.1″`. As *Minor Planet Circular* 9121 warned about sparse multi-year identifications, a short-arc linkage to a single distant epoch is far too underconstrained to be trusted without independent recovery.
 
 - **Explicit degeneracy in `comparisons.csv`:** For `M4`, pairing the exact same Dec 2024 tracklet with a *different* 2021 source (`Y071`) yields a **lower** Find_Orb radial RMS (`0.0766″`, `P = 4,129.9 d`, `e = 0.754`, `i = 19.97°`) than the submitted `Y026` (`0.0782″`, `P = 2,867.0 d`, `e = 0.612`, `i = 48.53°`). A third source (`Y063`) also fits at `0.1341″`.
-- **`M3` (`E3Y093`):** Sits squarely in the high-inclination Kozai instability desert (`i = 77.7°`). Over 100 kyr its eccentricity climbs to **`e_max = 0.9725`**, driving periuranus down to **`q_min = 0.472 Gm`** (yr 96,509) — **crossing the orbits of Oberon (`0.583 Gm`) and Titania (`0.436 Gm`)**.
-- **`M1` (`F1Y074`):** Huge uncertainty (`σ_i = ±11°`, `U = 9.3`) with `e_max = 0.9479` and **`Q_max = 47.96 Gm` (`0.72 R_H,peri`, `0.68 R_H,mean`)**, well outside the `~0.5 R_H` retrograde Hill stability limit.
-- **`M4` (`F4Y026`):** Huge period uncertainty (`σ_P = ±628 d`, `U = 10.5`) on a prograde orbit reaching `e_max = 0.8076` and **`Q_max = 38.90 Gm` (`0.58 R_H,peri`, `0.55 R_H,mean`)**, far beyond the `~0.36–0.40 R_H` prograde stability limit.
+- **`M3` (`E3Y093`):** Sits squarely in the high-inclination Kozai instability desert (`i = 77.7°`). Over 100 kyr its eccentricity climbs to **`e_max = 0.9725`**, driving periuranus down to **`q_min = 0.472 Gm`** (yr 96,509) — **crossing the orbit of Oberon (`0.583 Gm`)** and approaching Titania (`0.436 Gm`).
+- **`M1` (`F1Y074`):** Huge uncertainty (`σ_i = ±11°`, `U = 9.3`) with `e_max = 0.9479` and **`Q_max = 47.96 Gm` (`0.72 R_H,peri`, `0.68 R_H,mean`)**, well outside the `~0.5 R_H` retrograde Hill-stability rule of thumb.
+- **`M4` (`F4Y026`):** Huge period uncertainty (`σ_P = ±628 d`, `U = 10.5`) on a prograde orbit reaching `e_max = 0.8076` and **`Q_max = 38.90 Gm` (`0.58 R_H,peri`, `0.55 R_H,mean`)**, far beyond the `~0.36–0.40 R_H` prograde Hill-stability rule of thumb.
+
+Note that the `~0.5 R_H` (retrograde) and `~0.36–0.40 R_H` (prograde) Hill-stability boundaries are empirical long-term rules of thumb rather than absolute cutoffs. Those apocenter excursions do not categorically rule out `M1` or `M4` on their own, but combined with the 2-opposition degeneracy and large formal uncertainties they render both orbits extremely physically suspect.
 
 ## 3. `M12` (`M12C10`) is dynamically plausible but astrometrically sketchy
 
