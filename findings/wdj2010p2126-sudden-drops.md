@@ -1,8 +1,8 @@
 ---
 id: wdj2010p2126-sudden-drops
 name: "WDJ2010+2126: a very hot white dwarf that keeps dropping by about 14%"
-short_description: "A very hot dead star that has suddenly lost about 14% of its light three times since 2021"
-claim: "The hot white dwarf candidate WDJ201058.62+212600.99 (Gaia DR4 1829649475346614400, G 18.5) dropped by about 0.12 to 0.17 mag, each time within about two weeks or less, at the start of November 2021, in early July 2023 and in early June 2024, and recovered each time (ZTF, g and r). Gaia DR4 shows an earlier fade of about 0.17 mag between February and May 2015. Gaia DR4 already flags the star as variable, without describing how. The cause is unknown."
+short_description: "A hot dead star that keeps switching between two brightness levels, with four sudden 14% drops since 2021"
+claim: "The hot white dwarf candidate WDJ201058.62+212600.99 (Gaia DR4 1829649475346614400, G 18.5) switches between two brightness levels about 0.16 mag apart in g and 0.12 in r. It dropped suddenly at the start of November 2021, in November 2022, in early July 2023 and in early June 2024, and climbed back more slowly each time (ZTF). Gaia DR4 shows an earlier rise and fall of about 0.14 mag, ending in spring 2015. Avi Agola found the November 2022 drop, another in July 2013 (Pan-STARRS), and the pattern of two levels. Gaia DR4 already flags the star as variable, without describing how. The cause is unknown."
 claim_type: "measurement: new behaviour of a catalogued star (no prior report found as of 2026-12-30)"
 status: candidate
 kind: white-dwarf
@@ -21,8 +21,9 @@ identifiers:
   - WDJ201058.62+212600.99
   - ZTF22aaswldw
 summary_rows:
-  - {label: Three sudden drops, value: "2nd November 2021, early July 2023, early June 2024", dim: "0.15 to 0.17 mag in g, 0.12 to 0.14 in r, against neighbours"}
-  - {label: Earlier fade, value: "February to May 2015", dim: "Gaia G 18.36 to 18.53"}
+  - {label: Four sudden drops, value: "November 2021, November 2022, July 2023, June 2024", dim: "0.15 to 0.18 mag in g, 0.12 to 0.15 in r; November 2022 found by Avi Agola"}
+  - {label: Two levels, value: "g 18.22 and 18.38, r 18.68 and 18.80", dim: "each repeats to within about 0.02 mag; pattern found by Avi Agola"}
+  - {label: Earlier changes, value: "drops in July 2013 and spring 2015", dim: "2013: Pan-STARRS, found by Avi Agola; 2015: Gaia, about 0.14 mag"}
   - {label: Neighbours, value: "at most 2 of 153 to 260 change as much", dim: "stars of similar brightness within 2 arcminutes, same images"}
   - {label: The star, value: "about 37,000 K, 640 parsecs", dim: "from colours and parallax only; no spectrum of its type published that we found"}
 reproduce:
@@ -34,13 +35,15 @@ reproduce:
     - {path: findings/code/wdj2010p2126-sudden-drops/gaia_dr4_transits.csv, label: "Gaia DR4 brightness, 2014 to 2019"}
     - {path: findings/code/wdj2010p2126-sudden-drops/recheck_catalogue.csv, label: "Recheck: change and ZTF fit quality of the star and its nearest neighbours"}
     - {path: findings/code/wdj2010p2126-sudden-drops/recheck_images.csv, label: "Recheck: change in circles of four sizes on the ZTF images"}
-    - {path: findings/code/wdj2010p2126-sudden-drops/quoted.py, label: "Prints every number quoted here"}
+    - {path: findings/code/wdj2010p2126-sudden-drops/levels.py, label: "Prints the two levels and the November 2022 drop"}
+    - {path: findings/code/wdj2010p2126-sudden-drops/gaia_neighbour_check.csv, label: "Gaia: the star against 58 neighbours, visit by visit"}
+    - {path: findings/code/wdj2010p2126-sudden-drops/quoted.py, label: "Prints the numbers for the 2021, 2023 and 2024 drops"}
     - {path: findings/code/wdj2010p2126-sudden-drops/measure.py, label: "How the ZTF table was made"}
   data_inputs: "ZTF DR24 light curves, public HATS files (Norder 6, Npix 13000); Gaia DR4 epoch photometry from the Gaia archive"
 credit:
   observed_by: "Zwicky Transient Facility (ZTF); Gaia (ESA/DPAC)"
   measured_by: "Claude (Anthropic), from public ZTF and Gaia light curves"
-  found_by: "Paul Friend, with search and analysis by Claude (Anthropic). The white dwarf itself was catalogued by Gentile Fusillo et al. 2021"
+  found_by: "Paul Friend, with search and analysis by Claude (Anthropic). The drops of July 2013 and November 2022, and the pattern of two fixed levels, were found by Avi Agola (@Phytonking), with Claude (Anthropic). The white dwarf itself was catalogued by Gentile Fusillo et al. 2021"
 data:
   survey: "ZTF, Gaia"
   release: "ZTF Data Release 24; Gaia DR4 epoch photometry"
@@ -110,7 +113,7 @@ viewer_data:
 
 ## Plain-language summary
 
-This is the hot core left behind by a dead star. Three times since 2021 it has lost about a seventh of its light within days or a couple of weeks, stayed faint for months, then recovered. Nobody knows for certain why a few very hot white dwarfs do this.
+This is the hot core left behind by a dead star. It keeps switching between the same two brightness levels. Four times since 2021 it has lost about a seventh of its light within days or a few weeks, then climbed back more slowly. Nobody knows for certain why a few very hot white dwarfs do this.
 
 ## Introduction
 
@@ -127,23 +130,29 @@ It isn't enough by itself. On 30th December Avi Agola [showed](https://skydex.or
 | Drop | Green (g) | Red (r) |
 | --- | --- | --- |
 | About 2nd November 2021 | 0.17 ± 0.03 mag | 0.12 ± 0.03 mag |
+| Between 7th and 14th November 2022 | 0.18 ± 0.01 | 0.15 ± 0.02 |
 | Early July 2023 | 0.17 ± 0.01 | 0.14 ± 0.02 |
 | Early June 2024 | 0.15 ± 0.01 | 0.12 ± 0.01 |
 
-The star was already faint when ZTF began in 2018 and brightened in spring 2020. The latest brightening, in the middle of 2025, was still under way when the data end that October.
+We missed the November 2022 drop. Avi Agola found it, and our own measurements show it too. It was shorter than the others: by late December the star was already part of the way back in red.
 
-Gaia saw an earlier fade. The star went from G 18.36 to 18.42 within 11 days in February and March 2015, and was at 18.53 in May. It then stayed within a few hundredths of that level until Gaia's data end in 2019.
+**The star moves between two levels.** Agola's [follow-up](https://skydex.org/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops) pointed this out, and our data agree. In the five bright spells since 2020 it was at about 18.22 in green and 18.68 in red. In the five faint ones since 2018 it was at about 18.38 and 18.80. Each level repeats to within about 0.02 mag. The latest climb, in 2025, had brought it back to the bright level by the time the data end that October.
+
+**The 2015 change was a rise and then a fall.** Gaia caught the star brightening from October 2014, to a peak about 0.14 mag above its later level in February 2015. By 18th April it had dropped again, and it stayed low until Gaia's data end in 2019. We'd first given the size as 0.17 mag. That was too big, because a faint source beside the star adds some light when Gaia scans in certain directions.
+
+Agola also reports a drop in July 2013, from Pan-STARRS images. We haven't checked that one ourselves.
 
 **The stricter tests agree that the drops are real.** The four nearest stars brighter than magnitude 18.5, all within 22″, change by less than 0.02 mag in every drop. About 25″ away, one star varies all the time and a close pair gets muddled together on some nights, but neither follows this star's drops. The fit score doesn't rise in the 2023 and 2024 drops. In 2021 it rises in green (0.78 to 1.05, from only seven images) but hardly in red. On the images, the star is fainter by about the same amount in circles of 1.5, 2.5 and 4 pixels, while a smeared star would look normal in the larger ones. ZTF also saw the star on a different part of its camera (field 1637), which shows the same faint level in 2018 and 2019, the same bright level in 2020 and 2021, and the same faint level after the 2023 and 2024 drops.
 
-We haven't been able to compare the 2015 fade with neighbouring stars in Gaia's data.
+The 2015 change is real too. We compared the star with 58 neighbours in Gaia's data. Of the 52 steady ones, none was more than 0.02 mag brighter on average over the five visits when this star was up by 0.11 mag. Agola found the same with 118 neighbours.
 
 ## Discussion
 
-Clumps of rubble crossing the star, or a change on its own surface, could both explain this. We can't tell which. The fades are slightly deeper in green than in red, which fits some dust but isn't proof of it.
+Clumps of rubble crossing the star, or a change on its own surface, could both explain this. We can't tell which. The drops are shallower in red, at about 0.8 times their depth in green. Agola points out that something blocking all colours equally doesn't fit that, and that random clumps of rubble wouldn't easily give the same depth every time.
 
-The temperature comes from colours, so it's uncertain, and the only published spectral type is an unsure one. A Gaia source of G 22.1 lies 0.6″ away, but it's too faint to cause a 14% change. A spectrum is the obvious next step.
+The temperature comes from colours, so it's uncertain, and the only published spectral type is an unsure one. A Gaia source of G 22.1 lies 0.39″ away, but it's too faint to cause a 14% change. A spectrum is the obvious next step.
 
 ## Corrections
 
 - 2026-12-30: added stricter checks for camera effects, after Avi Agola's follow-up on another of our pages. The results on this page are unchanged.
+- 2026-12-31: updated after Avi Agola's [follow-up](https://skydex.org/wdj2010p2126-sudden-drops#followup-two-fixed-levels-and-two-more-drops). Added the November 2022 drop, which we'd missed, the two brightness levels and the July 2013 drop, all found by Agola. Corrected the size of the 2015 change from about 0.17 to about 0.14 mag, and the distance of the faint neighbour from 0.6″ to 0.39″. Added our own check of the 2015 change against neighbouring stars.
