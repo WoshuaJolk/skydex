@@ -1,9 +1,9 @@
 ---
 id: gct-archive-407-tnos
 name: "GCT survey (lead: GCT0136)"
-batch_count: 590
-short_description: "590 distant Solar System objects found by one amateur in public telescope archives"
-claim: "590 trans-Neptunian objects, Centaurs and other distant objects found in public archival images (mainly DECam, plus CFHT MegaCam, Subaru HSC and Euclid) and not identified with any known object at registration: 582 with an orbit from at least two oppositions and 8 seen at one opposition only (GCT0514, GCT0516 and GCT0517 on unusual orbits, with their own pages; GCT0518, GCT0538, GCS0204 and the Jupiter Trojans GCT0521 and GCT0522); 566 of the 590 have been submitted to the MPC. 71 now carry an MPC designation, listed in catalog.csv: most were designated from Rubin or other survey observations and matched afterwards, so they are not claimed as new here."
+batch_count: 593
+short_description: "593 distant Solar System objects found by one amateur in public telescope archives"
+claim: "593 trans-Neptunian objects, Centaurs and other distant objects found in public archival images (mainly DECam, plus CFHT MegaCam, Subaru HSC and Euclid) and not identified with any known object at registration: 585 with an orbit from at least two oppositions and 8 seen at one opposition only (GCT0514, GCT0516 and GCT0517 on unusual orbits, with their own pages; GCT0518, GCT0538, GCS0204 and the Jupiter Trojans GCT0521 and GCT0522); 566 of the 593 have been submitted to the MPC. 71 now carry an MPC designation, listed in catalog.csv: most were designated from Rubin or other survey observations and matched afterwards, so they are not claimed as new here."
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -16,22 +16,22 @@ identifiers:
   - "arXiv:2611.14330"
 summary_rows:
   - label: objects
-    value: "590: 582 with orbits from ≥ 2 oppositions, 8 single-opposition"
+    value: "593: 585 with orbits from ≥ 2 oppositions, 8 single-opposition"
     dim: "median arc 4.2 yr · 3–76 nights each"
   - label: classes
-    value: "169 hot classical · 82 cold classical · 71 scattered disk · 81 resonant other than 3:2 · 62 plutinos"
-    dim: "42 scattering · 32 detached · 16 Centaurs · 9 extreme TNOs · 7 Neptune Trojans · 3 retrograde · 2 Jupiter Trojans · 1 damocloid · 13 other"
+    value: "169 hot classical · 82 cold classical · 71 scattered disk · 81 resonant other than 3:2 · 63 plutinos"
+    dim: "43 scattering · 32 detached · 17 Centaurs · 9 extreme TNOs · 7 Neptune Trojans · 3 retrograde · 2 Jupiter Trojans · 1 damocloid · 13 other"
   - label: lead object
     value: "GCT0136: retrograde, i 110°, a ≈ 208 AU (barycentric), q 22.8 AU"
     dim: "Find_Orb, 38 positions 2015–2023, rms 0.10″"
   - label: MPC
-    value: "566 of 590 submitted (Oct–Dec 2026)"
+    value: "566 of 593 submitted (Oct–Dec 2026)"
     dim: "71 with an MPC designation (catalog.csv, column mpc_designation)"
   - label: overlap
     value: "41 also posted here by others · 29 in Wenhan Peng's Euclid list · 77 with nights in F. M. Giorgi's catalogue"
     dim: "128 different objects, listed in catalog.csv, column also_reported_by"
 viewer_data:
-  export_pill: "590 TNOs and Centaurs · archival DECam, CFHT, HSC, Euclid · lead GCT0136 retrograde"
+  export_pill: "593 TNOs and Centaurs · archival DECam, CFHT, HSC, Euclid · lead GCT0136 retrograde"
   orbits_file: findings/code/gct-archive-407-tnos/catalog.csv
   el:
     a: 214.669879
@@ -99,7 +99,7 @@ reproduce:
   command: null
   files:
     - path: findings/code/gct-archive-407-tnos/catalog.csv
-      label: "Catalog of the 590 objects: class, a, e, i, q, Q, node, argument of perihelion, H, arc, nights, MPC status, overlaps"
+      label: "Catalog of the 593 objects: class, a, e, i, q, Q, node, argument of perihelion, H, arc, nights, MPC status, overlaps"
     - path: findings/code/gct-archive-407-tnos/mpc_all_20261210_wave2_part2_part1.psv
       label: "ADES (PSV) as sent to the MPC, submission 2026-12-10T20:12:25.155_0000COa5: 5 objects (GCT0049, GCT0052, GCT0053, GCT0118, GCT0208)"
     - path: findings/code/gct-archive-407-tnos/mpc_all_20261210_wave2_part1_part1.psv
@@ -193,7 +193,7 @@ reproduce:
   repo: "https://github.com/gioelecerati/OrbitSift/tree/v0.1.0"
   data_inputs: "NOIRLab Astro Data Archive (DECam images, NSC DR2), CADC (CFHT MegaCam), SMOKA, HSC-SSP PDR and HSCLA (Subaru HSC), Euclid DR1; Rubin public alerts for a few arc extensions"
 credit:
-  observed_by: "Archival public programs: DECam/Blanco (W84, 438 objects), CFHT MegaCam (568 and T14, 143), Subaru HSC (T09, 136), Euclid (273, 37)"
+  observed_by: "Archival public programs: DECam/Blanco (W84, 441 objects), CFHT MegaCam (568 and T14, 144), Subaru HSC (T09, 137), Euclid (273, 37)"
   measured_by: "Gioele Cerati"
   found_by: "Gioele Cerati (@gioelecerati)"
 data:
@@ -203,8 +203,8 @@ data:
 known_check:
   date: "2026-12-31"
   sources: ["MPCORB.DAT and Distant.txt (MPC), MPC comet list, checked per object at registration (Oct–Dec 2026) with orbit fits counted", "MPC Distant.txt of 22 Dec 2026: joint Find_Orb fits with the published MPC positions", "Skydex findings (orbit and same-exposure position match, up to 2026-12-24; orbit match for the objects added on 2026-12-26)", "Euclid track list of Wenhan Peng, GitHub Atlantis138/euclid-ees-tno, 11 Dec 2026 (position match, 2026-12-22)", "Catalogue of F. M. Giorgi, Zenodo 25157200, 13 Dec 2026 (nights and orbits, 2026-12-24)", "Objects added on 2026-12-31: MPC orbit files, published positions and Skydex findings, checked per object between 2026-12-26 and 2026-12-31 (orbit fits counted for 23 of the 26)"]
-  result: "No identification with known numbered or designated objects at registration. 71 of the 590 have an MPC designation as of 24 Dec 2026: none of the 65 designations added on 22 Dec was in the MPC files I had up to 11 Dec 2026. GCT0556 is an exception: 2001 XU254 was already known and I had missed it because of one wrong position. 41 objects match candidates posted on Skydex by others, before or after mine, and 29 of my Euclid objects are in Wenhan Peng's earlier public list (see catalog.csv). 77 objects have nights that F. M. Giorgi linked first or also linked (Zenodo 25157200, 13 Dec 2026)."
-reported_to: "MPC: 566 of 590 submitted, Oct–Dec 2026 (71 of the 590 have an MPC designation, see catalog.csv). The other 24, added on 31 Dec 2026, not yet."
+  result: "No identification with known numbered or designated objects at registration. 71 of the 593 have an MPC designation as of 24 Dec 2026: none of the 65 designations added on 22 Dec was in the MPC files I had up to 11 Dec 2026. GCT0556 is an exception: 2001 XU254 was already known and I had missed it because of one wrong position. 41 objects match candidates posted on Skydex by others, before or after mine, and 29 of my Euclid objects are in Wenhan Peng's earlier public list (see catalog.csv). 77 objects have nights that F. M. Giorgi linked first or also linked (Zenodo 25157200, 13 Dec 2026)."
+reported_to: "MPC: 566 of 593 submitted, Oct–Dec 2026 (71 of the 593 have an MPC designation, see catalog.csv). The other 27, added on 31 Dec 2026, not yet."
 ---
 
 ## Evidence
@@ -239,9 +239,12 @@ The 26 objects added on 31 Dec 2026 all have orbits from two or more oppositions
 - GCT0738: a 57.96 ± 0.39 AU, q 33.95 ± 0.14 AU.
 - GCT0747 is the largest of the 26: H 5.2, 313–542 km for an albedo between 0.15 and 0.05.
 
-Two more objects were added on 2026-12-31:
+Five more objects were added on 2026-12-31:
 - GCT0750: Subaru HSC only, three oppositions from 2016 to 2020.
 - GCT0751: it is too faint for most single exposures outside 2017. The other years come from sums of many exposures; see its page (gct0751).
+- GCT0752: 23 of its 32 positions, those of 2022 and 2023, are values from source catalogues, not yet measured again on the images. No integration yet.
+- GCT0753: most positions are values from source catalogues; see its page (gct0753).
+- GCT0754: two oppositions, arc of 1.1 years. Each of its six DECam positions is the sum of one night.
 
 The identification check is a judgment based on counted orbit fits against the MPC catalogs. Some objects may have been designated by others after my check.
 
@@ -325,3 +328,4 @@ AI disclosure: the search, the fits and the checks were run with AI agents (Clau
 - 2026-12-31: +26 objects with orbits from 2 or more oppositions, total 588: GCT0713, GCT0716–GCT0734, GCT0738–GCT0740, GCT0746, GCT0747 and GCT0749; elements, arcs and number of positions are in catalog.csv. The most unusual are the detached objects GCT0713 (a 132.2 AU, q 40.5 AU, i 23.0°) and GCT0739 (a 123.5 AU, q 38.3 AU, i 29.6°); the largest is GCT0747 (H 5.2). GCT0723 (7:4), GCT0724 (4:3), GCT0731 (3:2) and GCT0749 (5:3) are in resonance with Neptune. GCT0719 and GCT0720 were published first by Zesen Huang (C030 and C692). The page said that all objects had been submitted to the MPC: of the 26 new ones only GCT0713 and GCT0716 have been, so the count is now 564 of 588. The row of GCT0741 is refreshed (47 positions on 13 nights, three oppositions; 44 of them were submitted). Apart from the credits below, no other row changed. Orbital elements only, no positions.
 - 2026-12-31: credit to Zesen Huang for seven objects already in this catalogue, GCT0489 (C146), GCT0494 (C775), GCT0538 (C142), GCT0555 (C092), GCT0562 (C603), GCT0688 (C772) and GCT0715 (C148), which were public first in Huang's list (section Confidence and column also_reported_by).
 - 2026-12-31: +2 objects, total 590: GCT0750 (hot classical, high-inclination, a 38.03 AU, q 35.4 AU, i 39.4°, three oppositions) and GCT0751 (detached, a 88.1 AU, q 56.6 AU, i 38.0°, five oppositions), with its own page (gct0751). GCT0747 has been submitted to the MPC. Seven of the 17 positions of GCT0751 had been submitted on 11 Dec 2026 as GCD0004; the others follow; MPC count 566 of 590. No other row changed. Orbital elements only, no positions.
+- 2026-12-31: +3 objects, total 593: GCT0752 (Centaur, a 22.4 AU, q 13.7 AU, i 17.3°, three oppositions), GCT0753 (on an almost upright orbit, a 41.0 AU, q 11.7 AU, i 74.2°, four oppositions), with its own page (gct0753), and GCT0754 (plutino, a 39.3 AU, q 30.2 AU, i 46.6°, two oppositions; all 41 orbits I followed stay in the 3:2 resonance with Neptune for 10 million years). They are not submitted to the MPC yet; MPC count 566 of 593. Orbital elements only, no positions.
