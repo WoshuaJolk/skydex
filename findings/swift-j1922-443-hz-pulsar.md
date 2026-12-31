@@ -56,6 +56,10 @@ reproduce:
       label: "What the script prints"
     - path: findings/code/swift-j1922-443-hz-pulsar/j1922_result.json
       label: "Ephemeris, daily phases, amplitudes by energy and brightness, pulse profile"
+    - path: findings/code/swift-j1922-443-hz-pulsar/pint_check.py
+      label: "Our barycentre times against the timing package PINT, photon by photon"
+    - path: findings/code/swift-j1922-443-hz-pulsar/pint_check.txt
+      label: "What that comparison prints"
   repo: null
   data_inputs: "NICER observations 6204180101-102 and 7204180101-145, RXTE observation 91430-01-02-00, from the public HEASARC copy on AWS"
 credit:
@@ -106,25 +110,25 @@ A neutron star squeezes more than the mass of the Sun into a ball the size of a 
 
 ## Introduction
 
-Swift J1922.7-1716 lights up in X-rays for months at a time, in 2005, 2011 and 2024. X-ray bursts in 2011 showed that it holds a neutron star (Degenaar et al. 2012, ApJ 759, 8), but its spin and orbit were unknown.
+Swift J1922.7-1716 lights up in X-rays for months at a time, among others in 2005, 2011 and 2024. X-ray bursts in 2011 showed that it holds a neutron star (Degenaar et al. 2012, ApJ 759, 8), but its spin and orbit were unknown.
 
 ## Methods
 
-We added power spectra of NICER data for 67 neutron-star and unclassified X-ray binaries. This star showed an excess at 443.05-443.08 Hz (p = 2e-13 for one channel), so we searched circular orbits of 25 minutes to 14 hours (2e8 trials) and then joined the pulse phases over longer and longer gaps. Photon times were moved to the solar-system barycentre with our own code (JPL DE421). Controls: orbit from one half of the observations, tested on the other; the same orbit at 160 other frequencies; RXTE data taken 18 years earlier, with only the orbital phase and a tiny frequency shift left free.
+We added power spectra of NICER data for 67 neutron-star and unclassified X-ray binaries. This star showed an excess at 443.05-443.08 Hz (p = 2e-13 before counting trials), so we searched circular orbits of 25 minutes to 14 hours (2e8 trials) and then joined the pulse phases over longer and longer gaps. Photon times were moved to the solar-system barycentre with our own code (JPL DE421); it agrees with the timing package PINT to 2.5 microseconds, a thousandth of a turn, on four NICER and two RXTE files. Controls: orbit from one half of the observations, tested on the other; the same orbit at 160 other frequencies; RXTE data taken 18 years earlier, with only the orbital phase and a tiny frequency shift left free.
 
 ## Results
 
-| Test | Pulsar | Noise |
+| Test (power Z2 of the fundamental) | Pulsar | Noise |
 |---|---|---|
 | NICER, 87 pieces, power added without phases | 643 | 174 +- 18, highest of 160 frequencies 228 |
 | NICER, orbit from the other half | 353 and 291 | 90 and 84 |
 | NICER, one phase for the 58 days of the outburst | 400 | 2 |
 | RXTE, 3555 s | 103 | at most 20 at 16 other frequencies |
-| RXTE, orbit removed with size 0 | 4 | |
+| RXTE, no orbit removed | 4 | |
 | RXTE, next 337 s, nothing fitted | 20 | 2 |
 
-The pulsed count rate rises and falls with the star's brightness and is zero (-0.03 +- 0.02 per second) after the outburst, so the pulse belongs to this star and not to a neighbour. The semi-amplitude is 2.4 % of all counts, 3.2 % at 1.2-1.6 keV. The second harmonic is 0.6 %, and there is nothing at half the frequency. Between 2005 and 2024 the star made 59,674 orbits (59,673.94 +- 0.05 counted with the NICER period); a constant period would then be 9747.4620 +- 0.0005 s.
+The pulsed count rate rises and falls with the star's brightness and is gone (-0.03 +- 0.02 per second) after the outburst, so the pulse belongs to this star and not to a neighbour. The semi-amplitude is 2.4 % of all counts, 3.2 % at 1.2-1.6 keV. The second harmonic is 0.6 %, and there is nothing at half the frequency. Between 2005 and 2024 the star made 59,674 orbits (59,673.94 +- 0.05 counted with the NICER period); a constant period would then be 9747.462 +- 0.001 s.
 
 ## Discussion
 
-The orbit has room for a brown-dwarf or stripped companion, like SAX J1808.4-3658 and the later "black widow" pulsars. Eccentricity is below 0.007. The frequency error of about 1e-7 Hz comes mostly from the position of the star, and for the same reason we claim no change of the spin. The RXTE frequency alone is 1.7e-4 Hz higher (2.6 sigma), which we also do not read as a change. An X-ray burst on 7 April 2024 shows no significant oscillation near 443 Hz. The barycentre code was not compared with NASA's barycorr, and that comparison by an experienced timing group is the decisive next test. In the next outburst, optical photometry should show the same 2.7-hour period.
+The mass function is 8.7e-6 solar masses. Unless we see the orbit almost face-on, the companion is a brown dwarf or a stripped star, as in SAX J1808.4-3658, and such pairs may later become "black widow" pulsars. Eccentricity is below 0.007 (99 %). A position error of 0.6 arcsec moves the frequency by up to 3e-8 Hz and imitates a spin change of 2e-14 Hz/s, so we claim no change of the spin. The RXTE frequency alone is 1.7e-4 Hz higher (2.6 sigma), which trades off against the orbital phase in 0.36 of an orbit; we do not read it as a change. An X-ray burst on 7 April 2024 shows no significant oscillation near 443 Hz. An independent analysis of the same public files by a timing group is the decisive next test, and optical photometry can look for the same 2.7-hour period.
