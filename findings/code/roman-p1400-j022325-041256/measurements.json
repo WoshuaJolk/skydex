@@ -1,0 +1,199 @@
+{
+  "designation": "Roman J022325.83-041256.6",
+  "skycell": "035m03x33y33",
+  "program": "NASA Roman Program 1400 (HLWAS XMM-LSS)",
+  "ra_deg": 35.8576444,
+  "dec_deg": -4.2157213,
+  "astrometric_rms_mas": 18.07,
+  "baseline_days": 4.43,
+  "n_l3_visits": 10,
+  "n_l4_exposures": 10,
+  "independent_detectors": [
+    "wfi12",
+    "wfi13",
+    "wfi14",
+    "wfi15",
+    "wfi17"
+  ],
+  "weighted_mean_sed": {
+    "F087": {
+      "wavelength_um": 0.869,
+      "abmag": 23.493,
+      "err": 0.02,
+      "n_l3": 1,
+      "n_l4": 3,
+      "l4_median": 23.402
+    },
+    "F106": {
+      "wavelength_um": 1.06,
+      "abmag": 23.502,
+      "err": 0.015,
+      "n_l3": 2,
+      "n_l4": 2,
+      "l4_median": 23.451
+    },
+    "F146": {
+      "wavelength_um": 1.464,
+      "abmag": 23.771,
+      "err": 0.012,
+      "n_l3": 3,
+      "n_l4": 2,
+      "l4_median": 23.716
+    },
+    "F213": {
+      "wavelength_um": 2.125,
+      "abmag": 24.209,
+      "err": 0.039,
+      "n_l3": 4,
+      "n_l4": 3,
+      "l4_median": 24.229
+    }
+  },
+  "blackbody_fit": {
+    "T_obs_K": 5820,
+    "T_obs_1sigma_K": [
+      5720,
+      5930
+    ],
+    "chi2": 2.84,
+    "dof": 2
+  },
+  "raw_coadd_audit": [
+    {
+      "filter": "F087",
+      "oid": "r01400_p_v01061001001014_035m03x33y33_f087",
+      "time_first": "2026-12-23T04:49:20.603",
+      "mag": 23.493,
+      "err": 0.013,
+      "emp_snr": 141.3,
+      "null_exceed": "0/300",
+      "nan_core": 0,
+      "zeroW_core": 0,
+      "peak": 1.3983,
+      "src_flux": 13.332
+    },
+    {
+      "filter": "F106",
+      "oid": "r01400_p_v01073001002019_035m03x33y33_f106",
+      "time_first": "2026-12-26T02:20:43.718",
+      "mag": 23.536,
+      "err": 0.017,
+      "emp_snr": 93.7,
+      "null_exceed": "0/300",
+      "nan_core": 0,
+      "zeroW_core": 0,
+      "peak": 1.2104,
+      "src_flux": 11.6159
+    },
+    {
+      "filter": "F146",
+      "oid": "r01400_p_v01063001001014_035m03x33y33_f146",
+      "time_first": "2026-12-27T15:03:58.430",
+      "mag": 23.813,
+      "err": 0.012,
+      "emp_snr": 134.4,
+      "null_exceed": "0/300",
+      "nan_core": 0,
+      "zeroW_core": 0,
+      "peak": 0.941,
+      "src_flux": 8.1757
+    },
+    {
+      "filter": "F213",
+      "oid": "r01400_p_v01075001002019_035m03x33y33_f213",
+      "time_first": "2026-12-26T21:30:06.156",
+      "mag": 24.321,
+      "err": 0.069,
+      "emp_snr": 19.8,
+      "null_exceed": "0/300",
+      "nan_core": 0,
+      "zeroW_core": 0,
+      "peak": 0.3777,
+      "src_flux": 4.1727
+    }
+  ],
+  "archival_limits": {
+    "subaru_hsc_pdr3_calibrated": {
+      "g": {
+        "snr": 0.07,
+        "lim_3sigma_ab": 27.55,
+        "lim_5sigma_ab": 27.0,
+        "zp": 27.1
+      },
+      "r": {
+        "snr": -0.16,
+        "lim_3sigma_ab": 26.41,
+        "lim_5sigma_ab": 25.86,
+        "zp": 26.96
+      },
+      "z": {
+        "snr": 0.66,
+        "lim_3sigma_ab": 25.97,
+        "lim_5sigma_ab": 25.41,
+        "zp": 27.05
+      }
+    },
+    "desi_dr10": {
+      "g": {
+        "snr": 0.35,
+        "lim_3sigma_ab": 26.42,
+        "lim_5sigma_ab": 25.87
+      },
+      "r": {
+        "snr": 0.31,
+        "lim_3sigma_ab": 26.26,
+        "lim_5sigma_ab": 25.7
+      },
+      "i": {
+        "snr": 0.63,
+        "lim_3sigma_ab": 25.76,
+        "lim_5sigma_ab": 25.2
+      },
+      "z": {
+        "snr": 0.78,
+        "lim_3sigma_ab": 25.25,
+        "lim_5sigma_ab": 24.69
+      }
+    }
+  },
+  "nearby_galaxies": [
+    {
+      "offset_arcsec": 2.66,
+      "dra_arcsec": -2.06,
+      "ddec_arcsec": 1.69,
+      "f146_kron": 27.48,
+      "ra": 35.857071,
+      "dec": -4.215251,
+      "note": "Ultra-faint extended dwarf in Roman F146"
+    },
+    {
+      "offset_arcsec": 4.71,
+      "dra_arcsec": -0.33,
+      "ddec_arcsec": -4.7,
+      "f146_kron": 22.95,
+      "dr10_griz": [
+        23.99,
+        23.62,
+        23.27,
+        23.1
+      ],
+      "ra": 35.857552,
+      "dec": -4.217027,
+      "note": "Blue star-forming galaxy S"
+    },
+    {
+      "offset_arcsec": 7.07,
+      "dra_arcsec": 6.1,
+      "ddec_arcsec": -3.58,
+      "f146_kron": 20.86,
+      "dr10_grz": [
+        22.67,
+        21.65,
+        21.15
+      ],
+      "ra": 35.859343,
+      "dec": -4.216715,
+      "note": "Spiral galaxy SE"
+    }
+  ]
+}
