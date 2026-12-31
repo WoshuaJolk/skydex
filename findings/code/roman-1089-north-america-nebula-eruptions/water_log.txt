@@ -1,0 +1,50 @@
+## 500 resamples, as fixed before (A14)
+2MASS J20570733+4337043 check K(2000) 10.03: 367 values
+   water 1.4: depth +0.081 +- 0.025 (3.3 sigma), values [10, 10, 14] | 10 per cent and 5 sigma: False
+   water 1.9: depth -0.061 +- 0.016 (-3.8 sigma), values [12, 18, 11] | 10 per cent and 5 sigma: False
+   water ice 3.05: depth +0.271 +- 0.017 (16.3 sigma), values [13, 10, 8] | 10 per cent and 5 sigma: True
+   CO2 ice 4.25: depth +0.238 +- 0.062 (3.9 sigma), values [16, 8, 8] | 10 per cent and 5 sigma: False
+2MASS J20570733+4337043 star K(2000) 13.25: 293 values
+   water 1.4: depth +0.208 +- 0.042 (4.9 sigma), values [10, 12, 14] | 10 per cent and 5 sigma: False
+   water 1.9: depth +0.147 +- 0.014 (10.4 sigma), values [14, 17, 9] | 10 per cent and 5 sigma: True
+   water ice 3.05: too few values [12, 9, 0]
+   CO2 ice 4.25: depth +0.641 +- 0.111 (5.8 sigma), values [11, 9, 9] | 10 per cent and 5 sigma: True
+HBC722 check K(2000) 8.84: 27 values
+   water 1.4: too few values [4, 0, 3]
+   water 1.9: too few values [5, 4, 2]
+   water ice 3.05: too few values [3, 0, 0]
+   CO2 ice 4.25: too few values [0, 0, 0]
+
+## 30000 resamples (A16)
+2MASS J20570733+4337043 check K(2000) 10.03: 367 values
+   water 1.4: depth +0.081 +- 0.024 (3.4 sigma), values [10, 10, 14] | 10 per cent and 5 sigma: False
+   water 1.9: depth -0.061 +- 0.016 (-3.9 sigma), values [12, 18, 11] | 10 per cent and 5 sigma: False
+   water ice 3.05: depth +0.271 +- 0.016 (17.0 sigma), values [13, 10, 8] | 10 per cent and 5 sigma: True
+   CO2 ice 4.25: depth +0.238 +- 0.063 (3.8 sigma), values [16, 8, 8] | 10 per cent and 5 sigma: False
+2MASS J20570733+4337043 star K(2000) 13.25: 293 values
+   water 1.4: depth +0.208 +- 0.039 (5.3 sigma), values [10, 12, 14] | 10 per cent and 5 sigma: True
+   water 1.9: depth +0.147 +- 0.015 (10.0 sigma), values [14, 17, 9] | 10 per cent and 5 sigma: True
+   water ice 3.05: too few values [12, 9, 0]
+   CO2 ice 4.25: depth +0.641 +- 0.111 (5.8 sigma), values [11, 9, 9] | 10 per cent and 5 sigma: True
+
+## 30000 resamples, overflow values kept (A16)
+2MASS J20570733+4337043 check K(2000) 10.03: 367 values
+   water 1.4: depth +0.081 +- 0.024 (3.4 sigma), values [10, 10, 14] | 10 per cent and 5 sigma: False
+   water 1.9: depth -0.061 +- 0.016 (-3.9 sigma), values [12, 18, 11] | 10 per cent and 5 sigma: False
+   water ice 3.05: depth +0.271 +- 0.016 (17.0 sigma), values [13, 10, 8] | 10 per cent and 5 sigma: True
+   CO2 ice 4.25: depth +0.238 +- 0.063 (3.8 sigma), values [16, 8, 8] | 10 per cent and 5 sigma: False
+2MASS J20570733+4337043 star K(2000) 13.25: 372 values
+   water 1.4: depth +0.208 +- 0.039 (5.3 sigma), values [10, 12, 14] | 10 per cent and 5 sigma: True
+   water 1.9: depth +0.155 +- 0.014 (11.0 sigma), values [14, 17, 11] | 10 per cent and 5 sigma: True
+   water ice 3.05: depth +0.738 +- 0.015 (48.1 sigma), values [14, 9, 9] | 10 per cent and 5 sigma: True
+   CO2 ice 4.25: depth +0.644 +- 0.111 (5.8 sigma), values [16, 9, 9] | 10 per cent and 5 sigma: True
+HBC722 check K(2000) 8.84: 48 values
+   water 1.4: too few values [4, 1, 3]
+   water 1.9: depth -0.030 +- 0.040 (-0.7 sigma), values [6, 8, 6] | 10 per cent and 5 sigma: False
+   water ice 3.05: too few values [8, 0, 0]
+   CO2 ice 4.25: too few values [0, 0, 0]
+HBC722 star K(2000) 11.46: 167 values
+   water 1.4: depth +0.262 +- 0.029 (9.1 sigma), values [11, 12, 14] | 10 per cent and 5 sigma: True
+   water 1.9: depth +0.282 +- 0.036 (7.8 sigma), values [12, 23, 15] | 10 per cent and 5 sigma: True
+   water ice 3.05: too few values [23, 0, 0]
+   CO2 ice 4.25: too few values [0, 0, 0]

@@ -1,0 +1,28 @@
+G1 known 15: valid 13 | epoch 1 to 2 change found 12 | also changed against Roman 10 | clear of halos 12 -> PASS
+                        name  rows  valid  change12  roman  clear
+0   UGPS J204746.20+434254.4     0  False     False  False  False
+1   UGPS J204853.71+425536.9     0  False     False  False  False
+2   UGPS J205009.39+442652.5     2   True     False   True   True
+3   UGPS J205053.85+441749.3     1   True      True  False   True
+4   UGPS J205148.84+445303.9     1   True      True   True   True
+5   UGPS J205228.76+450810.3     1   True      True   True   True
+6   UGPS J205241.37+431356.7     1   True      True   True   True
+7   UGPS J205248.22+443518.3     1   True      True  False   True
+8   UGPS J205330.46+442643.5     1   True      True   True   True
+9   UGPS J205352.33+440147.5     1   True      True   True   True
+10  UGPS J205429.76+445429.4     2   True      True  False  False
+11  UGPS J205635.46+441540.1     1   True      True   True   True
+12  UGPS J205649.38+434827.6     1   True      True   True   True
+13  UGPS J205652.62+434646.4     1   True      True   True   True
+14  UGPS J205719.18+435224.6     1   True      True   True   True
+G2 epoch 1: ordinary 369208 changed 2 (up 0, down 2); within 60 arcsec of listed young stars 51348 changed 1
+G2 epoch 2: ordinary 358689 changed 2 (up 0, down 2); within 60 arcsec of listed young stars 45697 changed 1
+red sources (H-K 0.6 or more) far from listed young stars, epoch 1, tier A: 29142 changed 20 (up 0, down 20)
+red sources (H-K 0.6 or more) far from listed young stars, epoch 1, tier B: 10946 changed 43 (up 0, down 43)
+red sources (H-K 0.6 or more) far from listed young stars, epoch 2, tier A: 28305 changed 5 (up 0, down 5)
+red sources (H-K 0.6 or more) far from listed young stars, epoch 2, tier B: 11312 changed 46 (up 0, down 46)
+G2 rate 5.50e-06 of 727897 -> PASS
+movers set aside: 12 | control: Gaia stars of 65 to 180 mas/yr 65 recognised 0 left as a change 0
+G3 planted at 1751 young stars: brighter found 0.48, fainter found 0.74, mean 0.61 -> FAIL {(1, 'halo'): 231, (-1, 'halo'): 231, (-1, 'blend'): 105, (1, 'too bright'): 551, (1, 'UKIDSS flag'): 115, (-1, 'UKIDSS flag'): 115, (1, 'other (group, scatter)'): 2, (1, 'no Roman source'): 3, (-1, 'no Roman source'): 3}
+seen in K once and not at all by Roman (listed apart): 119
+counts only: sources 3424284 changed: tier A 86 any tier 368

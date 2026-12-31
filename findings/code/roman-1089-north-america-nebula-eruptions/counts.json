@@ -1,0 +1,25 @@
+{
+ "opened": 622,
+ "set_aside_gaps": 231,
+ "main_list": 391,
+ "movers": 8,
+ "images": 60,
+ "not_looked_at": 323,
+ "seen_once": 119,
+ "rebull2011": {
+  "number": "1029",
+  "cls": "I",
+  "cluster": "Gulf",
+  "twomass": "20570733+4337043"
+ },
+ "hbc722_cluster": "Gulf",
+ "varwise": {
+  "varwise": "VarWISE J205707.32+433704.4",
+  "varwise_w1_amp": "0.550",
+  "varwise_period_d": "190.000000"
+ },
+ "too_bright": {
+  "ukidss_stars": 893725,
+  "left": 1
+ }
+}

@@ -1,0 +1,121 @@
+item,kind,id,catalogue,chosen_as,answer,dmag_image,missing_core,note
+1,control,C1119466,unchanged,control,same,-0.115,0,
+2,control,C2996372,unchanged,control,same,-0.039,0,
+3,candidate,N200,fainter,likely young,same,0.546,0,
+4,control,C899787,unchanged,control,same,-0.208,0,second fainter star beside it in unblurred image
+5,candidate,N019,brighter,likely young,brighter,-2.224,0,
+6,candidate,N212,fainter,likely young,same,-0.26,0,
+7,candidate,N075,fainter,likely young,fainter,1.049,0,
+8,candidate,N024,appeared,"appeared, point source",brighter,-6.51,0,nothing seen in OLD
+9,candidate,N182,fainter,likely young,fainter,0.951,0,
+10,candidate,N435,appeared,"appeared, point source",cannot_tell,-0.275,0,extremely faint dot on this scale; glare of bright neighbour
+11,candidate,N178,fainter,likely young,fainter,0.874,0,
+12,control,C1932007,unchanged,control,same,-0.047,0,
+13,control,C1428496,unchanged,control,same,-0.071,0,
+14,candidate,N169,fainter,likely young,fainter,1.439,0,
+15,candidate,N095,fainter,likely young,fainter,1.022,0,
+16,candidate,N074,fainter,likely young,fainter,0.959,0,
+17,control,C2080391,unchanged,control,same,-0.061,0,
+18,candidate,N035,appeared,"appeared, point source",same,-0.089,0,very faint on this scale
+19,control,C1948834,unchanged,control,cannot_tell,0.394,24,blue in core
+20,control,C2565950,unchanged,control,same,0.014,0,
+21,candidate,N484,appeared,"appeared, point source",same,-0.048,0,neighbour just outside circle
+22,control,C1207664,unchanged,control,same,-0.102,0,
+23,candidate,N467,appeared,"appeared, point source",same,-0.177,0,very faint on this scale; glare of bright neighbour
+24,control,C1114701,unchanged,control,same,-0.17,0,
+25,candidate,N115,appeared,"appeared, point source",same,-0.198,0,very faint on this scale; glare of bright neighbour
+26,control,C1665059,unchanged,control,same,-0.065,0,
+27,control,C1862742,unchanged,control,same,-0.134,0,
+28,control,C1487932,unchanged,control,same,-0.038,0,
+29,control,C1089977,unchanged,control,same,-0.066,0,
+30,control,C1783451,unchanged,control,same,-0.145,0,
+31,control,C3324077,unchanged,control,same,-0.157,0,second fainter star at lower edge of circle
+32,candidate,N189,fainter,likely young,brighter,-1.545,54,blue in core but clearly brighter
+33,control,C2447817,unchanged,control,same,-0.054,0,
+34,control,C1790387,unchanged,control,same,-0.028,0,
+35,candidate,N218,brighter,likely young,brighter,-1.791,0,
+36,control,C2591896,unchanged,control,same,-0.041,0,
+37,control,C1662095,unchanged,control,same,-0.051,0,
+38,control,C2148529,unchanged,control,same,0.057,0,
+39,control,C989140,unchanged,control,same,-0.077,0,
+40,candidate,N131,fainter,likely young,fainter,0.925,0,
+41,control,C2560852,unchanged,control,same,-0.062,0,
+42,control,C1079599,unchanged,control,same,-0.118,0,bright star with blue core 1.7 arcsec above in NEW only; absent in OLD
+43,candidate,N210,brighter,likely young,brighter,-1.418,0,
+44,control,C871172,unchanged,control,same,-0.125,0,
+45,candidate,N036,fainter,likely young,fainter,1.569,0,
+46,candidate,N234,fainter,likely young,fainter,1.306,0,
+47,candidate,N034,fainter,likely young,fainter,1.122,0,
+48,candidate,N401,appeared,"appeared, point source",cannot_tell,-0.287,0,extremely faint dot on this scale; glare of bright neighbour
+49,candidate,N172,brighter,likely young,brighter,-2.516,0,
+50,control,C2104848,unchanged,control,same,0.186,0,second fainter star 0.8 arcsec below
+51,control,C2247073,unchanged,control,same,-0.02,0,
+52,candidate,N059,brighter,likely young,brighter,-1.435,0,
+53,control,C2260528,unchanged,control,same,-0.084,0,
+54,control,C989272,unchanged,control,same,-0.051,0,
+55,control,C869044,unchanged,control,same,-0.075,0,star shifted about 0.3 arcsec in NEW
+56,candidate,N142,fainter,likely young,same,0.107,0,star 0.6 arcsec above centre on a diffuse fan
+57,control,C1118177,unchanged,control,same,-0.092,0,
+58,control,C320160,unchanged,control,same,-0.163,0,
+59,control,C1520300,unchanged,control,same,-0.076,0,
+60,candidate,N119,fainter,likely young,fainter,2.077,0,
+61,control,C1115243,unchanged,control,same,-0.065,0,
+62,candidate,N133,fainter,likely young,fainter,2.001,0,
+63,control,C1621395,unchanged,control,same,-0.111,0,
+64,control,C1514617,unchanged,control,same,-0.118,0,
+65,candidate,N248,fainter,likely young,fainter,1.406,0,
+66,candidate,N041,fainter,likely young,fainter,1.089,0,
+67,candidate,N052,appeared,"appeared, point source",same,0.05,0,streaks from bright star below
+68,candidate,N099,fainter,likely young,fainter,0.976,0,
+69,candidate,N031,fainter,likely young,fainter,1.421,0,
+70,control,C2812112,unchanged,control,same,-0.155,0,
+71,control,C760836,unchanged,control,same,-0.078,0,
+72,candidate,N592,appeared,"appeared, point source",same,0.218,0,very faint; neighbour's glare; faint diagonal streak in OLD
+73,candidate,N084,fainter,likely young,fainter,1.36,0,
+74,candidate,N433,appeared,"appeared, point source",same,-0.242,0,faint; neighbour's glare
+75,control,C2714358,unchanged,control,same,0.133,0,all stars shifted about 0.4 arcsec in NEW
+76,control,C1089069,unchanged,control,same,-0.045,0,
+77,control,C1110407,unchanged,control,same,-0.077,0,
+78,control,C761972,unchanged,control,same,-0.123,0,two stars in both dates
+79,candidate,N254,appeared,"appeared, point source",cannot_tell,-0.13,0,extremely faint dot on this scale; glare of bright neighbour
+80,candidate,N044,brighter,likely young,brighter,-1.301,0,
+81,control,C3084422,unchanged,control,same,-0.189,0,elongated in OLD
+82,candidate,N013,fainter,likely young,fainter,1.313,0,
+83,control,C1674995,unchanged,control,same,-0.069,0,
+84,control,C1389324,unchanged,control,same,-0.046,0,
+85,candidate,N534,appeared,"appeared, point source",same,-0.083,0,broad bright streak nearby in OLD
+86,candidate,N033,fainter,likely young,fainter,1.123,0,
+87,control,C2269402,unchanged,control,same,-0.078,0,
+88,control,C1994869,unchanged,control,same,-0.067,0,second fainter star 0.8 arcsec below
+89,control,C1252126,unchanged,control,same,-0.142,0,
+90,candidate,N114,fainter,likely young,fainter,1.049,0,central star faded; second star at upper edge of circle
+91,candidate,N015,fainter,likely young,fainter,2.472,0,
+92,control,C869157,unchanged,control,same,-0.046,0,
+93,control,C414555,unchanged,control,same,-0.12,0,
+94,candidate,N187,fainter,likely young,fainter,0.956,0,
+95,candidate,N057,appeared,"appeared, point source",cannot_tell,-0.237,0,extremely faint dot on this scale; glare of bright neighbour
+96,control,C1784702,unchanged,control,same,-0.03,0,second faint star 0.8 arcsec below
+97,candidate,N297,fainter,likely young,fainter,1.047,0,
+98,candidate,N152,fainter,likely young,fainter,2.028,0,
+99,control,C871461,unchanged,control,same,-0.028,0,
+100,control,C867126,unchanged,control,same,-0.037,0,
+101,candidate,N053,fainter,likely young,fainter,1.024,0,
+102,candidate,N030,fainter,likely young,fainter,1.097,0,
+103,candidate,N481,appeared,"appeared, point source",brighter,-4.086,0,nothing seen in OLD
+104,control,C1117980,unchanged,control,same,-0.058,0,
+105,candidate,N018,brighter,likely young,brighter,-1.666,0,
+106,candidate,N190,fainter,likely young,fainter,1.15,0,faint star on a small diffuse patch in NEW
+107,candidate,N016,appeared,"appeared, point source",brighter,-3.468,0,almost nothing seen in OLD
+108,candidate,N237,fainter,likely young,fainter,1.238,0,faint star on a small diffuse patch in NEW
+109,candidate,N174,fainter,likely young,fainter,1.151,0,
+110,candidate,N077,fainter,likely young,same,0.61,0,star at tip of a diffuse nebula; star and nebula both look somewhat weaker in NEW
+111,control,C286495,unchanged,control,same,-0.086,0,second fainter star at upper right
+112,control,C1437438,unchanged,control,same,-0.098,0,
+113,candidate,N179,fainter,likely young,fainter,0.953,0,faint diffuse tail below in NEW
+114,control,C1114820,unchanged,control,same,-0.047,0,
+115,candidate,N039,fainter,likely young,fainter,1.042,0,bright neighbour 1.5 arcsec to the left
+116,control,C2260915,unchanged,control,same,-0.047,0,
+117,candidate,N173,fainter,likely young,same,0.27,0,
+118,control,C2857569,unchanged,control,same,-0.074,0,
+119,control,C1924075,unchanged,control,same,-0.055,0,
+120,candidate,N156,fainter,likely young,same,0.551,0,faint diffuse light around it

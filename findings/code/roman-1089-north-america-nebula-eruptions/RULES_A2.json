@@ -1,0 +1,9 @@
+{
+ "cloud": {"radius_arcmin": 8.0, "min_young": 10},
+ "reddening": {"jh_over_hk": 1.73, "hk_over_k36": 1.49, "hk_over_k45": 1.17},
+ "spitzer_max_36": 14.5,
+ "wise": {"w1w2_min": 0.5, "kw2_min": 0.5, "beam_radius_arcsec": 6.0, "others_flux_share_max": 0.5, "position_max_arcsec": 1.5},
+ "period": {"min_points": 15, "min_err": 0.02, "share_min": 0.7, "half_amplitude_min": 0.15, "false_alarm_max": 0.01, "shuffles": 200, "slow_days": [1000, 10000], "slow_margin": 0.1},
+ "long_change": {"wise_mag": 0.7, "min_years": 2.0, "min_before": 3, "share_of_visits": 1.0, "faint_level_min": {"w1": 7.0, "w2": 6.0}},
+ "gaia": {"radius_arcsec": 1.0, "pm_max_mas_yr": 100.0}
+}
