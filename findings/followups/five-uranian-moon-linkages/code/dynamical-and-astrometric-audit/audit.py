@@ -51,8 +51,9 @@ def check_astrometry():
             )
 
 
-def parse_rel_state(name):
-    txt = (PARENT_CODE / f"{name}-elements.txt").read_text(encoding="utf-8")
+def parse_rel_state(name, subdir=None):
+    base = PARENT_CODE / subdir if subdir else PARENT_CODE
+    txt = (base / f"{name}-elements.txt").read_text(encoding="utf-8")
     ep = float(re.search(r"Epoch .*?JDT\s+([0-9.]+)", txt).group(1))
     m_rel = re.search(
         r"State vector relative to central body:\s*\n#\s*([0-9.eE+-]+)\s+([0-9.eE+-]+)\s+([0-9.eE+-]+)\s+AU"
@@ -64,10 +65,10 @@ def parse_rel_state(name):
     return ep, r_rel, v_rel
 
 
-def build_sim_2025(system, name):
+def build_sim_2025(system, name, subdir=None):
     import rebound
 
-    ep, r_rel, v_rel = parse_rel_state(name)
+    ep, r_rel, v_rel = parse_rel_state(name, subdir=subdir)
     sim = rebound.Simulation()
     sim.G = 86400**2 / AU_KM**3
     sim.integrator = "ias15"
@@ -94,7 +95,48 @@ def build_sim_2025(system, name):
     return sim, host
 
 
-def run_nbody(years=100000, emit_f2_plot=False):
+def audit_appendix(system, rh_mean, rh_peri, years=20000):
+    import numpy as np
+
+    print(f"\n=== Appendix tracks (M5 & M6), ±{years:,}-yr integration ===")
+    ecl = np.array([0.0, -math.sin(OBLIQUITY), math.cos(OBLIQUITY)])
+    for name in ("E5Y001", "F6Y076", "F6Y088"):
+        for direction in (-1, 1):
+            sim, host = build_sim_2025(system, name, subdir="appendix")
+            mu = sim.G * sim.particles[host].m
+            esc = None
+            q_min, Q_max, e_max = 1e9, 0.0, 0.0
+            i_min, i_max = 180.0, 0.0
+            for yr in range(1, years + 1):
+                sim.integrate(direction * yr * 365.25)
+                u = sim.particles[host]
+                m = sim.particles[-1]
+                dr = np.array([m.x - u.x, m.y - u.y, m.z - u.z])
+                dv = np.array([m.vx - u.vx, m.vy - u.vy, m.vz - u.vz])
+                r = float(np.linalg.norm(dr))
+                r_gm = r * AU_KM / 1e6
+                inv_a = 2.0 / r - float(np.dot(dv, dv)) / mu
+                h = np.cross(dr, dv)
+                e = float(np.linalg.norm(np.cross(dv, h) / mu - dr / r))
+                if inv_a <= 0.0 or e >= 1.0 or r_gm > rh_mean:
+                    esc = (direction * yr, r_gm, e)
+                    break
+                a_gm = (1.0 / inv_a) * AU_KM / 1e6
+                inc = math.degrees(math.acos(float(np.clip(np.dot(h / np.linalg.norm(h), ecl), -1.0, 1.0))))
+                q_min = min(q_min, a_gm * (1.0 - e))
+                Q_max = max(Q_max, a_gm * (1.0 + e))
+                e_max = max(e_max, e)
+                i_min = min(i_min, inc)
+                i_max = max(i_max, inc)
+            esc_str = f"{esc[0]:+d} yr (r={esc[1]:.1f} Gm, e={esc[2]:.3f})" if esc else "None"
+            print(
+                f"  {name:6s} dir={direction:+d}: esc={esc_str}  "
+                f"q_min={q_min:.3f} Gm  Q_max={Q_max:.2f} Gm ({Q_max / rh_peri:.2f} R_H_peri)  "
+                f"e_max={e_max:.4f}  i_ecl=[{i_min:.1f}, {i_max:.1f}] deg"
+            )
+
+
+def run_nbody(years=100000, emit_f2_plot=False, appendix_only=False):
     import numpy as np
 
     system = json.loads(SYSTEM_JSON.read_text(encoding="utf-8"))
@@ -104,6 +146,10 @@ def run_nbody(years=100000, emit_f2_plot=False):
     rh_peri = URANUS_A_PERI_AU * AU_KM / 1e6 * (gm_ura / (3.0 * gm_sun)) ** (1.0 / 3.0)
     print(f"\n=== Uranus Hill radius ===")
     print(f"  mean R_H = {rh_mean:.2f} Gm, perihelion R_H = {rh_peri:.2f} Gm (half = {rh_peri / 2:.2f} Gm)")
+
+    if appendix_only:
+        audit_appendix(system, rh_mean, rh_peri)
+        return
 
     print("\n=== F2Y058 (M2) escape trace from 2025-01-01 TDB (0.25-yr steps) ===")
     plot_points = []
@@ -194,16 +240,19 @@ def run_nbody(years=100000, emit_f2_plot=False):
             f"i_ecl=[{i_min:.1f}, {i_max:.1f}] deg"
         )
 
+    audit_appendix(system, rh_mean, rh_peri)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--years", type=int, default=100000, help="Forward integration span in years")
     parser.add_argument("--f2-plot", action="store_true", help="Print sampled F2Y058 distance series for plot YAML")
+    parser.add_argument("--appendix-only", action="store_true", help="Run only ±20,000-yr appendix checks (M5 & M6)")
     parser.add_argument("--csv-only", action="store_true", help="Run only astrometry/comparison checks (no REBOUND)")
     args = parser.parse_args()
     check_astrometry()
     if not args.csv_only:
-        run_nbody(years=args.years, emit_f2_plot=args.f2_plot)
+        run_nbody(years=args.years, emit_f2_plot=args.f2_plot, appendix_only=args.appendix_only)
 
 
 if __name__ == "__main__":

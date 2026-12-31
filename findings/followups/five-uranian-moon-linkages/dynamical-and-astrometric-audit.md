@@ -93,6 +93,14 @@ All four 2021–2024 tracks (`M1`–`M4`) share the same structural weakness: a 
 | `2008-09-29T12:04:01.479Z` | `T09` | 0.17″, 0.18″ | +0.022″ | -0.103″ | 0.105″ |
 | `2010-09-08T11:37:43.697Z` | `568` | 0.45″, 0.45″ | +0.053″ | +0.213″ | 0.219″ |
 
+## 4. Appendix tracks (`M5` and `M6`)
+
+The unsubmitted appendix tracks show the same 2-opposition linkage degeneracy (1 night in Sep 2021 + 2 nights in Dec 2024, no photometry). Running `±20,000 yr` REBOUND IAS15 integrations from `2025-01-01 TDB` (`R_Uranus = 0.0254 Gm`) gives:
+
+- **`M5` (`E5Y001`, 2-opp, 6 obs, `a = 31.3 Gm`, `e = 0.788`, `i = 97.8°`):** reaches `e_max = 0.9998` and **`q_min = 0.007 Gm`** (`< R_Uranus`, planetary impact) while exiting Uranus's Hill sphere at **`-136 yr`** backward and **`+1,798 yr`** forward. An alternate 2021 pairing (`Y019`) also fits at `0.178″` RMS.
+- **`M6` (`F6Y088`, the pairing-preferred match at `674/720` pairings; `a = 26.6 Gm`, `e = 0.890`, `i = 146.4°`):** reaches `e_max = 0.9994`, **`q_min = 0.017 Gm`** (`< R_Uranus`, planetary impact), and `Q_max = 59.02 Gm` (`0.88 R_H,peri`).
+- **`M6` (`F6Y076`, alternate match; `a = 17.9 Gm`, `e = 0.784`, `i = 135.6°`):** remains outside `R_Uranus` over `±20 kyr` (`q_min = 3.13 Gm`, `Q_max = 32.52 Gm = 0.49 R_H,peri`, `e_max = 0.822`), but passes only **`14/720`** exposure pairings in the parent finding's own split test.
+
 ## Recommendation
 
 Before treating any of these five tracks as real Uranian satellites, `M1`–`M4` need independent third- and fourth-opposition recoveries with consistent photometry (and `M2` is dynamically ruled out as a permanent moon). `M12` needs Gaia-calibrated remeasurement explaining the `2008-09-01`/`09-02` East residual step, verified photometry, and an additional opposition recovery (e.g., 2021 or 2024 HSC).
