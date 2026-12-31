@@ -206,7 +206,7 @@ data:
   release: "Public archive data as of 2026"
   usage_rules: "Public archival data; credit to the original programmes and NOIRLab"
 known_check:
-  date: "2026-12-31"
+  date: "2027-01-01"
   sources:
     - "MPC orbits (MPCORB) of the designated bodies"
     - "Skydex positions"
@@ -251,3 +251,4 @@ The link chances come from one orbit fitted through our positions and the publis
 - 2026-12-29: MPC state updated for 2026 EJ134; the principal investigators of survey teams' programmes are now named for 2025 NO547, 2025 OK697, 2026 DB67, 2026 DX70, 2026 EJ134, 2026 ET141.
 - 2026-12-30: added 18 objects (2026DP91, 2017SE279, 2026DM69, 2026HB20, 2026EB136, 2026DS70, 2026ED142, 2026EN176, 2026GA133, 2026HZ27, 2025NG550, 2025NW558, 2025MB395, 2025NG558, 2025NZ189, 2026GY22, 2016EC391, 2026DN92); the observers named in the image headers are now credited for 2006 QC181, 2025 NA562, 2025 NO547, 2025 NO563, 2025 NT560, 2025 NT668, 2025 OK697, 2025 OY697, 2026 DB67, 2026 DX70, 2026 EJ134, 2026 EQ123, 2026 ET141, 2026 EY139, 2026 FE35, 2026 FT37, 2026 GE27, 2026 GZ131, 2026 GZ25, 2026 HS21; catalogue values recomputed for 2025 NO547.
 - 2026-12-31: added 1 objects (2026GY25); Bitcoin dating updated for 2025 NG550, 2026 DM69, 2026 ED142, 2026 GA133; catalogue values recomputed for 2026 GZ131.
+- 2027-01-01: new positions for 2017SE279 (longer arcs or re-measured); MPC state updated for 2026 GY25; catalogue values recomputed for 2026 HB20.

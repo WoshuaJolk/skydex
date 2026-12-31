@@ -1,0 +1,34 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name L. Wells
+! name C. Wipper
+! name C. Crowder
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3.
+! line Archival CFHT MegaCam images (CADC).
+! line CFHT programmes: 20AC33 (PI Edward Ashton), 27-28 Jun 2020; 20AF20 (PI Jean-Marc Petit),
+! line (continued) 23-24 Jul 2020. Observers as in the image headers: L. Wells, C. Wipper, C. Crowder.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S30119C|CCD|T14|2020-06-27T12:13:01.552Z|301.761736|-20.497866|0.05|0.05|0.5|1.18|Gaia3|||||0.05|349|0.7|2461|K|12 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-06-27T13:21:41.923Z|301.760922|-20.498024|0.05|0.05|0.5|1.17|Gaia3|||||0.05|362|0.8|3077|K|15 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-06-28T11:53:03.195Z|301.745139|-20.501206|0.05|0.05|0.5|1.16|Gaia3|||||0.05|366|0.7|2256|K|11 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-06-28T13:09:13.184Z|301.744239|-20.501381|0.05|0.05|0.5|1.23|Gaia3|||||0.05|364|0.7|2051|K|10 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-07-23T08:49:36.230Z|301.295284|-20.590336|0.08|0.09|0.5|0.98|Gaia3|||||0.06|370|0.7|615|K|3 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-07-23T09:05:17.513Z|301.295104|-20.590337|0.09|0.10|0.5|0.83|Gaia3|||||0.05|393|0.9|615|K|3 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-07-24T09:08:29.619Z|301.276396|-20.594022|0.07|0.07|0.5|0.94|Gaia3|||||0.05|383|0.8|2871|K|14 exposures shifted along the motion and stacked
+||S30119C|CCD|T14|2020-07-24T10:07:24.244Z|301.275638|-20.594164|0.06|0.06|0.5|0.91|Gaia3|||||0.05|377|0.8|3076|K|15 exposures shifted along the motion and stacked

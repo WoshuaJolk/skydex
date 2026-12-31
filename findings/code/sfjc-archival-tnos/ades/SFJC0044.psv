@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# observers
+! name A. Leauthaud
+! name E. Kado-Fong
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3.
+! line Archival DECam images (NOIRLab Astro Data Archive).
+! line DECam programme 2020B-0288, PI Alexie Leauthaud.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S21910A|CCD|W84|2023-04-22T03:43:05.301Z|219.350080|3.968036|0.10|0.09|0.5|1.06|Gaia3|||||0.06|144|1.7|1050|K|12 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-04-22T04:15:01.149Z|219.349672|3.968240|0.11|0.11|0.5|1.00|Gaia3|||||0.06|142|1.8|1350|K|15 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-19T03:05:26.406Z|218.757212|4.200892|0.11|0.13|0.5|0.99|Gaia3|||||0.05|140|1.3|870|K|10 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-19T04:34:36.242Z|218.755845|4.201183|0.11|0.12|0.5|1.03|Gaia3|||||0.04|144|1.3|540|K|6 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-20T01:56:28.842Z|218.737192|4.206511|0.10|0.11|0.5|1.00|Gaia3|||||0.05|141|1.2|630|K|7 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-20T02:11:23.519Z|218.736923|4.206610|0.12|0.16|0.5|0.90|Gaia3|||||0.04|143|1.1|540|K|6 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-24T01:49:10.569Z|218.654841|4.228411|0.10|0.10|0.5|1.04|Gaia3|||||0.05|146|1.4|1170|K|13 exposures shifted along the motion and stacked
+||S21910A|CCD|W84|2023-05-24T02:25:35.864Z|218.654326|4.228474|0.11|0.11|0.5|1.01|Gaia3|||||0.04|144|1.4|1080|K|12 exposures shifted along the motion and stacked

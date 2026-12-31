@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name L. Wells
+! name C. Wipper
+! name C. Crowder
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3.
+! line Archival CFHT MegaCam images (CADC).
+! line CFHT programmes: 20AC33 (PI Edward Ashton), 27-28 Jun 2020; 20AF20 (PI Jean-Marc Petit),
+! line (continued) 23-24 Jul 2020. Observers as in the image headers: L. Wells, C. Wipper, C. Crowder.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S30127I|CCD|T14|2020-06-27T12:43:53.833Z|301.891577|-20.701582|0.05|0.05|0.5|1.20|Gaia3|||||0.04|350|0.7|2051|K|10 exposures shifted along the motion and stacked
+||S30127I|CCD|T14|2020-06-27T13:35:07.027Z|301.890918|-20.701727|0.05|0.05|0.5|1.12|Gaia3|||||0.05|359|0.8|2051|K|10 exposures shifted along the motion and stacked
+||S30127I|CCD|T14|2020-06-28T11:50:55.622Z|301.874337|-20.705174|0.05|0.05|0.5|1.22|Gaia3|||||0.04|351|0.7|2666|K|13 exposures shifted along the motion and stacked
+||S30127I|CCD|T14|2020-06-28T13:04:27.801Z|301.873416|-20.705375|0.05|0.05|0.5|1.30|Gaia3|||||0.05|351|0.7|2461|K|12 exposures shifted along the motion and stacked
+||S30127I|CCD|T14|2020-07-24T09:08:18.812Z|301.374914|-20.807224|0.06|0.06|0.5|0.84|Gaia3|||||0.05|379|0.8|2871|K|14 exposures shifted along the motion and stacked
+||S30127I|CCD|T14|2020-07-24T10:07:12.151Z|301.374079|-20.807372|0.05|0.05|0.5|0.92|Gaia3|||||0.04|372|0.8|3076|K|15 exposures shifted along the motion and stacked
