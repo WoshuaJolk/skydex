@@ -1,9 +1,9 @@
 ---
 id: "validated-planets-batch-008"
-name: "Batch 8: 6 earlier planets measured again"
-batch_count: 6
-short_description: "Batch 8: 6 earlier planets measured again from public K2, Kepler and TESS light"
-claim: "I first published these 6 planets around 5 stars one by one in December 2026 (DOIs in catalog.csv); here I measure them again with one program as planets of 1.50 to 3.10 Earth radii on orbits of 0.80 to 265.70 days (FPP below 1.5 percent, NFPP below 0.1 percent); nothing here is a new discovery."
+name: "Batch 8: 5 earlier planets measured again, 1 withdrawn"
+batch_count: 5
+short_description: "Batch 8: 5 earlier planets measured again, 1 withdrawn, from public K2, Kepler and TESS light"
+claim: "I first published these 5 planets around 4 stars one by one in December 2026 (DOIs in catalog.csv); here I measure them again with one program as planets of 1.50 to 3.10 Earth radii on orbits of 0.80 to 13.90 days (FPP below 1.5 percent, NFPP below 0.1 percent); nothing here is a new discovery."
 claim_type: "confirmation"
 kind: "exoplanet"
 uat: ["Exoplanets", "Transit photometry"]
@@ -22,7 +22,9 @@ coords:
 identifiers: ["TOI-6062.01", "EPIC 201239401.01", "EPIC 249901311.01", "KOI-5336.01", "TOI-1225.01", "TOI-1225.02", "TIC 122629761", "TIC 173147407", "TIC 297305079", "TIC 158316820", "TIC 150428703", "TIC 122629761.01", "TIC 173147407.01", "TIC 297305079.01", "KIC 6934045.01", "TIC 158316820.01", "TIC 150428703.01", "TIC 150428703.02", "2MASS J05084074+3625002", "APASS 49844019", "Gaia DR2 185714080940210816", "Gaia DR3 185714080940210816", "Gaia DR4 185714080940210816", "HD 280475", "TOI-6062", "TYC 2401-00640-1", "TYC 2401-640-1", "UCAC4 633-022912", "WISE J050840.75+362500.2", "2MASS J11321270-0322128", "APASS 2313810", "EPIC 201239401", "Gaia DR2 3793161154135363072", "Gaia DR3 3793161154135363072", "Gaia DR4 3793161154135363072", "SDSS DR9 1237650369405190149", "UCAC4 434-055380", "WISE J113212.69-032213.0", "2MASS J15321486-1637226", "APASS 8771847", "EPIC 249901311", "Gaia DR2 6264577729596323200", "Gaia DR3 6264577729596323200", "Gaia DR4 6264577729596323200", "UCAC4 367-068655", "WISE J153214.81-163722.4", "2MASS J19071141+4225152", "APASS 52411383", "Gaia DR2 2105474061782186112", "Gaia DR3 2105474061782186112", "Gaia DR4 2105474061782186112", "KIC 6934045", "KOI-5336", "UCAC4 663-072693", "WISE J190711.41+422515.1", "2MASS J06283997-6435471", "AP J06283997-6435471", "APASS 29873680", "GALAH 170114003101107", "Gaia DR2 5284806938171432832", "Gaia DR3 5284806938171432832", "Gaia DR4 5284806938171432832", "TOI-1225", "UCAC4 128-008816", "WISE J062839.93-643547.1", "WISE J062839.93-643547.2", "WISEA J062839.93-643547.1"]
 summary_rows:
   - label: "planets"
-    value: "6"
+    value: "5"
+  - label: "withdrawn"
+    value: "KOI-5336.01"
   - label: "shown here"
     value: "TOI-6062.01"
   - label: "its period"
@@ -67,13 +69,13 @@ reported_to: "Zenodo, https://doi.org/10.5281/zenodo.25786379"
 ---
 
 ## Summary
-I first published these 6 exoplanets around 5 stars one by one in December 2026 (DOI per planet below). Here I measure them again with one program on public light curves from K2, Kepler and the Transiting Exoplanet Survey Satellite (TESS) and Gaia data. Nothing here is a new discovery. Each has false-positive probability (FPP) below 1.5 percent and nearby false-positive probability (NFPP) below 0.1 percent. The plot shows TOI-6062.01, and `catalog.csv` lists all values.
+I first published these 5 exoplanets around 4 stars one by one in December 2026 (DOI per planet below). Here I measure them again with one program on public light curves from K2, Kepler and the Transiting Exoplanet Survey Satellite (TESS) and Gaia data. Nothing here is a new discovery. Each has false-positive probability (FPP) below 1.5 percent and nearby false-positive probability (NFPP) below 0.1 percent. The plot shows TOI-6062.01, and `catalog.csv` lists all values. KOI-5336.01 was withdrawn on 2026-12-31 (see Corrections).
 
 | Planet | Period (days) | Radius (Earth radii) | FPP | NFPP | First DOI |
 |---|---|---|---|---|---|
 | EPIC 201239401.01 | 0.90564 | 1.50 | 0.83 % | below 0.0001 % | [10.5281/zenodo.25493489](https://doi.org/10.5281/zenodo.25493489) |
 | EPIC 249901311.01 | 0.80180 | 1.65 | 1.2 % | below 0.0001 % | [10.5281/zenodo.25501910](https://doi.org/10.5281/zenodo.25501910) |
-| KOI-5336.01 | 265.69688 | 2.83 | 0.23 % | below 0.0001 % | [10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059) |
+| KOI-5336.01 (withdrawn) | 265.69688 | 2.83 | 0.23 % | below 0.0001 % | [10.5281/zenodo.25510059](https://doi.org/10.5281/zenodo.25510059) |
 | TOI-1225.01 | 13.89644 | 2.35 | 0.53 % | below 0.0001 % | [10.5281/zenodo.25489909](https://doi.org/10.5281/zenodo.25489909) |
 | TOI-1225.02 | 8.12136 | 2.17 | 0.57 % | below 0.0001 % | [10.5281/zenodo.25489909](https://doi.org/10.5281/zenodo.25489909) |
 | TOI-6062.01 | 8.21255 | 3.10 | 0.13 % | below 0.0001 % | [10.5281/zenodo.25510534](https://doi.org/10.5281/zenodo.25510534) |
@@ -100,3 +102,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-30: batch 8: 6 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
+
+## Corrections
+- 2026-12-31: **KOI-5336.01 is withdrawn.** My rules lacked a test for instrumental noise in Kepler light (Burke et al. 2019). My earlier tests used planted planets, so they could not show how often noise imitates one. The chance of such noise is 18.7 percent here, above my limit of 1 percent. KOI-5336.01 returns to candidate status and may well be a real planet. The summary, the claim and the counts at the top now leave it out; the sections below the table describe the 6 planets as first published. `catalog.csv` has a new column `status`. The numbers and the reason are in the [record of the star](https://github.com/dlab-anton/validated-exoplanets/tree/main/stars/KOI-5336_TIC-158316820).
