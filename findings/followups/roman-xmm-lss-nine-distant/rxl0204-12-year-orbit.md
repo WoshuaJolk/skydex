@@ -48,6 +48,12 @@ reproduce:
       label: The 25 positions in the fit, with residuals
     - path: findings/followups/roman-xmm-lss-nine-distant/code/rxl0204-12-year-orbit/orbit.csv
       label: State vector and elements
+    - path: findings/followups/roman-xmm-lss-nine-distant/code/rxl0204-12-year-orbit/d026_check.py
+      label: Recomputes the R1400-D026 scores in the correction
+    - path: findings/followups/roman-xmm-lss-nine-distant/code/rxl0204-12-year-orbit/d026_nights.csv
+      label: "R1400-D026: signal on the published orbit, night by night"
+    - path: findings/followups/roman-xmm-lss-nine-distant/code/rxl0204-12-year-orbit/d026_controls.csv
+      label: "R1400-D026: scores of the shifted paths"
     - path: findings/followups/roman-xmm-lss-nine-distant/code/rxl0204-12-year-orbit/rules.md
       label: Rules written before each step, and later changes
   data_inputs: "Roman positions from this finding; public Rubin alerts, checked with the Fink broker; public DECam images (NOIRLab Astro Data Archive); JPL Horizons vectors"
@@ -91,6 +97,16 @@ The pictures are signal-to-noise maps: each adds DECam exposures along the final
 - The fit has chi-squared 109 for 44 degrees of freedom, so my position errors are too small. I scaled the orbit errors to match, but shared errors between nights could make them larger still.
 - DECam positions come from nightly stacks guided by the orbit. They should not be sent to the Minor Planet Center as measured positions.
 - No known distant object in the Minor Planet Center's orbit catalogue comes within 1.8 degrees of its place on 25 December 2026. The Center's file of unlinked detections (29 December) has none within 60 arcsec of the path since 2010; the nearest is 206 arcsec away. Unpublished surveys may still have seen it.
-- I also searched DECam images from September 2025 to February 2026 for R1400-D026, from [another finding](https://skydex.org/roman-1400-xmm-lss-tnos), and did not find it. The search recovers most objects at r 25.0 but few at 25.3, near its expected brightness, so this does not count against it.
+- R1400-D026, from [another finding](https://skydex.org/roman-1400-xmm-lss-tnos), was first reported here as not found in DECam images from September 2025 to February 2026. That is corrected below: it is in those images.
+
+### Corrections
+
+**31 December 2026, R1400-D026.** This page said that D026 was not found in DECam images from September 2025 to February 2026, and that the search recovers most objects at r 25.0. D026 is in those images, and the stated recovery was too high.
+
+- **Original approach.** The images were stacked along 30,000 sampled orbits. These were too widely spaced: the closest one lay up to 2.0 arcsec from the orbit @lbillings-pixel [has since published](https://skydex.org/four-distant-worlds-roman-1400-orbits). The planted objects were placed on the sampled orbits themselves, which overstated the recovery rate.
+- **Corrected recovery.** With objects planted on orbits outside the sample, 40 per cent are recovered at r 25.0 and 65 per cent at r 24.8 (40 objects each).
+- **Corrected result.** Stacked along the published orbit, with no refit, the same images show D026. On 23 nights that are not in the published fit it scores 8.9; the best of 1,000 shifted paths scores 4.9. Images from 2024, which are in that fit, give 10.4 against 6.4.
+
+This supports the published orbit. The earlier non-detection should not be counted against it. The orbit of RXL0204 is not affected.
 
 Credit for the discovery belongs to @pie-tras. Claude (Anthropic) did the analysis and drafted this text. Nothing was sent to the Minor Planet Center.
