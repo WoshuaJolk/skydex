@@ -1,0 +1,17 @@
+object,field,program,time_utc,ra_deg,dec_deg,rate_ra_arcsec_h,rate_dec_arcsec_h,mag_ab,distance_au,distance_low_au,distance_high_au,distance_method,arc_days,detections_15_to_17_dec
+RD-01,Helix Nebula,1089,2026-12-17T14:46:48,337.61358,-20.806067,1.898,1.164,25.1,38.4,35.3,41.3,"from rate, assuming a near-circular orbit",0.08,18
+RD-02,Helix Nebula,1089,2026-12-17T14:46:48,337.60357,-21.044961,1.319,1.116,23.3,47.4,42.5,52.7,"from rate, assuming a near-circular orbit",0.08,9
+RD-03,Helix Nebula,1089,2026-12-17T14:46:48,337.332081,-20.595055,2.078,1.848,25.6,27.9,25.2,33.9,"from rate, assuming a near-circular orbit",0.08,8
+RD-04,Helix Nebula,1089,2026-12-17T14:46:48,336.973758,-20.802013,1.378,1.07,24.9,48.3,43.2,52.7,"from rate, assuming a near-circular orbit",0.08,5
+RD-05,Helix Nebula,1089,2026-12-17T14:46:48,337.576921,-21.17005,1.342,1.084,24.6,48.7,43.6,53.0,"from rate, assuming a near-circular orbit",0.08,5
+RD-06,Antennae galaxies,1089,2026-12-16T03:43:35,180.449506,-19.018529,0.721,-1.455,26.1,42.7,37.8,48.1,"from rate, assuming a near-circular orbit",0.08,9
+RD-07,Antennae galaxies,1089,2026-12-16T03:43:35,179.978729,-18.95567,1.008,-1.811,24.8,34.5,29.9,38.6,"from rate, assuming a near-circular orbit",0.08,4
+RD-08,Antennae galaxies,1089,2026-12-16T03:43:35,180.867297,-19.06599,1.144,-1.517,25.9,37.0,33.2,40.7,"from rate, assuming a near-circular orbit",0.08,5
+RD-09,Antennae galaxies,1089,2026-12-16T03:43:35,180.357287,-18.519061,1.352,-1.932,26.0,30.3,26.4,33.8,"from rate, assuming a near-circular orbit",0.08,4
+RD-12,COSMOS,1091 and 1049,2026-12-15T08:03:37,149.808523,2.828527,-0.856,-0.13,25.1,,,,none (field near stationary point),0.2,17
+RD-19,COSMOS,1091 and 1049,2026-12-15T08:03:37,150.141053,3.151112,-1.039,-0.094,23.8,,,,none (field near stationary point),0.2,7
+RD-20,COSMOS,1091 and 1049,2026-12-15T08:03:37,150.261265,1.69016,-0.948,-0.394,24.6,,,,none (field near stationary point),0.2,7
+RD-21,COSMOS,1091 and 1049,2026-12-15T08:03:37,149.726797,2.864968,-0.961,-0.171,25.3,,,,none (field near stationary point),0.2,6
+RD-22,COSMOS,1091 and 1049,2026-12-15T08:03:37,149.915648,3.029983,-0.92,-0.092,24.9,,,,none (field near stationary point),0.2,6
+RD-24,COSMOS,1091 and 1049,2026-12-15T08:03:37,150.351332,1.561967,-0.944,-0.192,25.4,,,,none (field near stationary point),0.2,5
+RD-25,COSMOS,1091 and 1049,2026-12-15T08:03:37,150.790154,2.209539,-0.963,-0.335,25.4,45.7,43.8,47.7,parallax over 8 days,8,5
