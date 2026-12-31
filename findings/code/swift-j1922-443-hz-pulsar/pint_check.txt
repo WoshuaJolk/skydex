@@ -1,0 +1,7 @@
+PINT 1.1.8
+NICER 6204180101: 3363 photons, PINT minus ours: median +0.73, smallest +0.69, largest +0.76 microseconds
+NICER 7204180101: 3138 photons, PINT minus ours: median +0.75, smallest +0.42, largest +0.99 microseconds
+NICER 7204180120: 3102 photons, PINT minus ours: median +0.89, smallest +0.22, largest +1.74 microseconds
+NICER 7204180138: 633 photons, PINT minus ours: median +2.44, smallest +2.40, largest +2.48 microseconds
+RXTE SE7_1633f050-1633fe33: 3012 photons, PINT minus ours: median -1.22, smallest -2.08, largest +0.78 microseconds
+RXTE SE7_16340680-163407d1: 3110 photons, PINT minus ours: median +0.41, smallest +0.07, largest +0.76 microseconds
