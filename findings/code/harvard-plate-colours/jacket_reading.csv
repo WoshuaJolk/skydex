@@ -1,0 +1,239 @@
+tile,class_written,colour_words,says,later_look
+1,L,,silent,same
+2,L,,silent,same
+3,L2g,Red Patrol,not blue,
+4,L2g,,not blue,
+5,L,,silent,same
+6,L1,YELLOW (stamp),not blue,
+7,L,Experimental - Blue plate taken w yellow corr. camera; IIa-O,blue,
+8,L1,YELLOW (stamp),not blue,
+9,L1g,,not blue,
+10,L,,silent,same
+11,L,Isoc. plate + screen A,not blue,
+12,L,Eryth? Yes,not blue,
+13,F3,,not blue,
+14,L1,Yellow,not blue,
+15,L1g,YELLOW (stamp),not blue,
+16,F,IIa-O,blue,
+17,L,103a-O,blue,
+18,L1,y,not blue,
+19,L,,silent,same
+20,L,Supplementary? B4,silent,same
+21,Lg,,silent,same
+22,L,IIa-D,not blue,
+23,L1g,YELLOW (stamp),not blue,
+24,L,yellow?,not blue,
+25,L2,103a-E + R filter; Red emul.,not blue,
+26,L,,silent,same
+27,L,,silent,same
+28,M,Without screen / screen A / screen B / Without screen (over objective: wire screens),silent,same
+29,L,,silent,same
+30,L1,Yellow,not blue,
+31,L2,,not blue,
+32,L1g,,not blue,
+33,L1g,YELLOW (stamp),not blue,
+34,L2,103a-E + R filter,not blue,
+35,L,Hi Speed Spec,silent,same
+36,L1g,,not blue,
+37,L,Blue Plate,blue,
+38,L1,Yellow,not blue,
+39,L2,RED (stamp),not blue,
+40,L,103a-O,blue,
+41,C1g,YELLOW (stamp),not blue,
+42,L,,silent,same
+43,0 prisms,,silent,same
+44,L,,silent,same
+45,L1,YELLOW (stamp),not blue,
+46,L2,103a-E red + interference filter,not blue,
+47,T,,silent,not blue: IIa D + #20
+48,Lg,103a-E,not blue,
+49,L,,silent,same
+50,L1,,not blue,
+51,L1,YELLOW (stamp),not blue,
+52,L,,silent,same
+53,M,,silent,same
+54,Lg,103a-O,blue,
+55,L1,YELLOW (stamp),not blue,
+56,L,,silent,same
+57,L,103a-O,blue,
+58,L,,silent,same
+59,L1g,,not blue,
+60,L1,,not blue,
+61,Lg,,silent,same
+62,L,IIa-O,blue,
+63,L,For Color Index,silent,same
+64,L1g,,not blue,
+65,L,103a-O,blue,
+66,L with a blotted raised digit (1 or 2),,not blue,
+67,Lg,,silent,same
+68,M1,,not blue,
+69,L1,YELLOW (stamp),not blue,
+70,L1,yellow,not blue,
+71,M,Isoc. plate yellow screen A,not blue,
+72,L1,YELLOW (stamp),not blue,
+73,L1,Iso inst.; Yellow,not blue,
+74,,103a-F(H2) + Red,not blue,
+75,L1,YELLOW (stamp),not blue,
+76,,103a-F(H2) + Red,not blue,
+77,L,,silent,same
+78,L,,silent,same
+79,M,Focus,silent,same
+80,L1,yellow,not blue,
+81,Lg,103a-O,blue,
+82,L,,silent,same
+83,L,Hi Speed,silent,same
+84,L1,yellow,not blue,
+85,L1,YELLOW (stamp),not blue,
+86,L2g,RED (stamp),not blue,
+87,L,,silent,same
+88,L,103a-O,blue,
+89,L1,Screen M,not blue,
+90,L,,silent,same
+91,L1,YELLOW (stamp); I-G,not blue,
+92,Lg,,silent,same
+93,L2g (crossed out),No; 103a-E; For panchromatic counts,not blue,"not blue: 103a-E; class and RED stamp both crossed out, with No and Panchromatic beside them; For panchromatic counts"
+94,,103a-F H2 + Red,not blue,
+95,L2g,,not blue,
+96,L,Testing Hi Speed vs 103a-O,silent,same
+97,L,,silent,same
+98,L2,103a-E w Red filter,not blue,
+99,L,Hi Sp.,silent,same
+100,L,,silent,same
+101,C2,,not blue,
+102,M,Hi Speed,silent,same
+103,L,"Iso plate, Screen K",not blue,
+104,L,,silent,same
+105,L,,silent,same
+106,L2,103a-E + R filter,not blue,
+107,L1g,,not blue,
+108,M,,silent,same
+109,C,,silent,same
+110,L,Hi Speed Spec,silent,same
+111,L,Speedway,silent,same
+112,L,,silent,same
+113,L,,silent,same
+114,L1,Yellow,not blue,
+115,L,,silent,same
+116,L,,silent,same
+117,L1g,,not blue,
+118,L,,silent,same
+119,L1g,,not blue,
+120,L,,silent,same
+121,L,,silent,same
+122,L1g,,not blue,
+123,L1g,,not blue,
+124,L1,YELLOW (stamp),not blue,
+125,L1,YELLOW (stamp),not blue,
+126,L2,103a-E red + interference,not blue,
+127,L,,silent,same
+128,M,,silent,same
+129,L1,YELLOW (stamp),not blue,
+130,L,,silent,same
+131,L,,silent,same
+132,L,Iso Presto; YELLOW (stamp),not blue,
+133,L2g,R. filter,not blue,
+134,L,,silent,same
+135,M,,silent,same
+136,L,,silent,same
+137,L,IIa-D,not blue,
+138,L,103a-E,not blue,
+139,L,,silent,same
+140,Lg,IIa-O,blue,
+141,L,,silent,same
+142,L,,silent,same
+143,L,Hi Speed,silent,same
+144,M,,silent,same
+145,L2,RED (stamp),not blue,
+146,L,,silent,same
+147,LM,,silent,same
+148,L,,silent,same
+149,L,,silent,same
+150,L,Flyspanker,silent,same
+151,L1,yellow,not blue,
+152,L,,silent,same
+153,L1,,not blue,
+154,L,,silent,same
+155,C2,Red,not blue,
+156,M,Isoc. Plate with screen,not blue,
+157,L,Hi Sp.,silent,same
+158,L1g,,not blue,
+159,Lg,,silent,same
+160,L,,silent,same
+161,L,,silent,same
+162,Lg,,silent,same
+163,C2,,not blue,
+164,L,"Isoc. plate, screen",not blue,
+165,L,,silent,same
+166,Lg,103a-O,blue,
+167,L,,silent,same
+168,M,,silent,same
+169,L1g,,not blue,
+170,L1,YELLOW (stamp),not blue,
+171,L1g,,not blue,
+172,L,,silent,same
+173,L1g,,not blue,
+174,C2g,,not blue,
+175,L,,silent,same
+176,L,,silent,same
+177,Tikhov,,silent,same
+178,M,Isoc. Plate with Screen A,not blue,
+179,L1,,not blue,
+180,L,,silent,same
+181,L,,silent,same
+182,Lg,,silent,same
+183,L,,silent,same
+184,L,,silent,same
+185,L1g,,not blue,
+186,L,,silent,same
+187,L2g,,not blue,
+188,L,,silent,same
+189,Lg,103a-E; Red Search,not blue,
+190,L,,silent,same
+191,Lg,,silent,same
+192,M,"Isoc. plate, screens F + H",not blue,
+193,L2g,103a-E + R.F.,not blue,
+194,L1,YELLOW (stamp),not blue,
+195,L2,103a-E + Red + interference,not blue,
+196,Mg,Hi Sp,silent,same
+197,L1,YELLOW (stamp),not blue,
+198,L,,silent,same
+199,L,,silent,same
+200,L,,silent,same
+201,Lg,103a-E; Red Filter,not blue,
+202,L,yellow; YELLOW (stamp),not blue,
+203,L1,Yellow,not blue,
+204,L,Flyspanker,silent,same
+205,,Iso Presto; YELLOW (stamp),not blue,
+206,L1g,,not blue,
+207,Mg,103a-O,blue,
+208,Lg,,silent,same
+209,L1,yellow,not blue,
+210,L1,yellow,not blue,
+211,L1,YELLOW (stamp),not blue,
+212,L,"R (single letter, meaning unclear)",silent,same
+213,L,,silent,same
+214,L,,silent,same
+215,,103a-F(H2) + R,not blue,
+216,L,yellow,not blue,
+217,L1,,not blue,
+218,L1g,,not blue,
+219,L2g,103a-E; R. filter,not blue,
+220,L,,silent,same
+221,L1g,,not blue,
+222,L,,silent,same
+223,L2,,not blue,
+224,L,103a-O,blue,
+225,L,,silent,same
+226,L2,,not blue,
+227,L,Red,not blue,
+228,L1,yellow,not blue,
+229,L,,silent,same
+230,L,103a-O,blue,
+231,L,Spec. Reg.,silent,same
+232,L,,silent,same
+233,-,Cramer isoc. plate with color screen A,not blue,
+234,Lg,103a-O,blue,
+235,L1,yellow,not blue,
+236,,103a-F,not blue,
+237,C,,silent,same
+238,Lg,,silent,same

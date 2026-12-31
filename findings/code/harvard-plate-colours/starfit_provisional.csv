@@ -1,0 +1,153 @@
+plate,stars,k,err,says,leans,failed
+a21716,0,,,too few stars,,0
+a22284,329,1.4,0.16,blue,blue,0
+a23590,671,1.3,0.04,blue,blue,0
+a26146,1983,0.16,0.02,not blue,not blue,0
+a26455,279,0.06,0.05,not blue,not blue,0
+a26456,280,0.06,0.09,not blue,not blue,0
+a26458,367,0.04,0.05,not blue,not blue,0
+a26462,401,-0.04,0.04,not blue,not blue,0
+a26727,257,1.52,0.06,blue,blue,0
+a26734,1436,0.16,0.02,not blue,not blue,0
+ac15584,56,0.5,0.1,uncertain,not blue,0
+ac15629,39,,,too few stars,,0
+ac15649,42,0.58,0.14,uncertain,not blue,0
+ac16005,52,0.72,0.14,uncertain,uncertain,0
+ai42262,53,0.7,0.08,uncertain,not blue,0
+am11639,356,1.54,0.06,blue,blue,0
+am13911,27,,,too few stars,,0
+am14307,51,0.46,0.29,uncertain,uncertain,0
+b44462,26,,,too few stars,,0
+b44514,141,0.34,0.05,not blue,not blue,0
+b44920,309,0.38,0.04,not blue,not blue,0
+b49828,274,1.48,0.14,blue,blue,0
+bm00051,0,,,too few stars,,0
+dnr00033,71,-0.3,0.27,uncertain,not blue,0
+dny00005,106,0.42,0.09,not blue,not blue,0
+dny00043,457,0.26,0.06,not blue,not blue,0
+fa11303,17,,,too few stars,,0
+fa13209,17,,,too few stars,,0
+ir01807,376,0.36,0.03,not blue,not blue,0
+ir06733,229,0.06,0.11,not blue,not blue,0
+ir07621,52,0.46,0.06,uncertain,not blue,0
+ir12144,35,,,too few stars,,0
+j02566,1855,0.08,0.03,not blue,not blue,0
+j02667,2357,0.0,0.02,not blue,not blue,0
+j04219,452,1.64,0.05,blue,blue,0
+kb01148,83,0.7,0.08,uncertain,not blue,0
+kc00564,54,0.32,0.12,uncertain,not blue,0
+kc00565,39,,,too few stars,,0
+kc00566,19,,,too few stars,,0
+kc00571,46,0.62,0.19,uncertain,uncertain,0
+kc00572,0,,,too few stars,,0
+kc00573,28,,,too few stars,,0
+kc00574,11,,,too few stars,,0
+kc00575,15,,,too few stars,,0
+kc00576,18,,,too few stars,,0
+kc00577,3,,,too few stars,,0
+kc00616,1,,,too few stars,,0
+kc00721,0,,,too few stars,,0
+kd00398,6,,,too few stars,,0
+kd00665,14,,,too few stars,,0
+ma07468,0,,,too few stars,,0
+mc00267,330,0.4,0.08,not blue,not blue,0
+mc00590,0,,,too few stars,,0
+mc00801,309,0.38,0.08,not blue,not blue,0
+mc00829,71,0.48,0.15,uncertain,not blue,0
+mc00898,827,0.32,0.05,not blue,not blue,0
+mc00984,287,0.44,0.06,not blue,not blue,0
+mc01240,0,,,too few stars,,0
+mc01261,481,0.32,0.06,not blue,not blue,0
+mc01573,789,0.34,0.04,not blue,not blue,0
+mc01621,134,0.18,0.09,not blue,not blue,0
+mc01622,165,0.28,0.15,not blue,not blue,0
+mc01633,173,0.42,0.16,not blue,not blue,0
+mc01753,761,0.26,0.05,not blue,not blue,0
+mc01799,250,0.46,0.08,not blue,not blue,0
+mc01813,161,0.44,0.19,not blue,not blue,0
+mc01952,491,0.5,0.04,not blue,not blue,0
+mc01953,135,0.52,0.09,not blue,not blue,0
+mc01959,278,0.34,0.03,not blue,not blue,0
+mc01960,65,0.24,0.12,uncertain,not blue,0
+mc04581,114,0.36,0.11,not blue,not blue,0
+mc15592,171,1.42,0.17,blue,blue,0
+mc22788,2696,1.38,0.02,blue,blue,0
+mc28228,0,,,too few stars,,0
+mc30805,305,1.36,0.09,blue,blue,0
+mc38616,909,1.44,0.04,blue,blue,0
+mc38617,2235,1.36,0.02,blue,blue,0
+mc39172,870,1.26,0.04,blue,blue,0
+md01630,153,0.38,0.07,not blue,not blue,0
+md01671,56,0.42,0.4,uncertain,uncertain,0
+md01686,103,0.48,0.16,not blue,not blue,0
+md01689,52,0.36,0.25,uncertain,not blue,0
+md01691,31,,,too few stars,,0
+md01753,53,0.42,0.13,uncertain,not blue,0
+md01755,36,,,too few stars,,0
+md02755,54,1.46,0.18,uncertain,blue,0
+md02837,99,1.26,0.18,uncertain,uncertain,0
+md02991,62,1.32,0.19,uncertain,uncertain,0
+md02996,47,1.48,0.19,uncertain,blue,0
+md02997,37,,,too few stars,,0
+md03012,57,1.32,0.1,uncertain,blue,0
+md03498,39,,,too few stars,,0
+md03832,82,1.08,0.19,uncertain,uncertain,0
+md03892,32,,,too few stars,,0
+md10827,134,1.08,0.08,uncertain,uncertain,0
+md11146,147,1.14,0.07,blue,blue,0
+mf00787,87,1.34,0.22,uncertain,uncertain,0
+mf21571,51,0.28,0.08,uncertain,not blue,0
+mf21572,43,0.46,0.3,uncertain,uncertain,0
+mf21573,59,0.3,0.12,uncertain,not blue,0
+mf21575,75,0.18,0.1,uncertain,not blue,0
+mf21576,110,0.46,0.13,not blue,not blue,0
+mf21963,953,1.48,0.03,blue,blue,0
+mf22744,31,,,too few stars,,0
+mf22745,48,0.62,0.57,uncertain,uncertain,0
+mf22746,33,,,too few stars,,0
+mf22747,30,,,too few stars,,0
+mf22748,33,,,too few stars,,0
+mf22750,28,,,too few stars,,0
+mf22751,42,0.18,0.32,uncertain,not blue,0
+mf22752,34,,,too few stars,,0
+mf22753,21,,,too few stars,,0
+mf22754,59,0.5,0.09,uncertain,not blue,0
+mf23037,107,0.42,0.13,not blue,not blue,0
+mf23038,52,0.4,0.22,uncertain,not blue,0
+mf23039,85,0.36,0.24,uncertain,not blue,0
+mf23040,54,0.3,0.25,uncertain,not blue,0
+mf23041,24,,,too few stars,,0
+mf23042,53,0.24,0.14,uncertain,not blue,0
+mf23043,53,0.34,0.09,uncertain,not blue,0
+mf23044,123,0.48,0.16,not blue,not blue,0
+mf23113,1298,1.54,0.06,blue,blue,0
+mf23201,138,0.34,0.05,not blue,not blue,0
+mf23202,145,0.3,0.1,not blue,not blue,0
+mf23203,203,0.28,0.08,not blue,not blue,0
+mf23204,178,0.28,0.08,not blue,not blue,0
+mf23205,21,,,too few stars,,0
+mf23206,191,0.42,0.05,not blue,not blue,0
+mf23207,175,0.4,0.12,not blue,not blue,0
+mf28629,341,0.1,0.04,not blue,not blue,0
+mf30534,530,0.16,0.04,not blue,not blue,0
+mf30869,826,0.02,0.06,not blue,not blue,0
+mf30870,416,0.02,0.05,not blue,not blue,0
+mf30871,371,0.16,0.03,not blue,not blue,0
+mf30872,93,-0.1,0.08,uncertain,not blue,0
+mf32709,489,1.4,0.06,blue,blue,0
+mf32710,266,1.34,0.1,blue,blue,0
+mf32711,485,1.4,0.07,blue,blue,0
+mf32712,264,1.24,0.12,blue,blue,0
+mf32713,201,1.36,0.07,blue,blue,0
+mf32714,472,1.38,0.05,blue,blue,0
+mf32730,1075,0.18,0.03,not blue,not blue,0
+mf32731,425,0.04,0.06,not blue,not blue,0
+mf32732,190,0.1,0.06,not blue,not blue,0
+mf33194,317,1.34,0.05,blue,blue,0
+mf33196,319,1.44,0.1,blue,blue,0
+mf33198,257,1.32,0.08,blue,blue,0
+mf40788,283,1.5,0.04,blue,blue,0
+mf40791,750,1.6,0.03,blue,blue,0
+mf40833,642,1.46,0.04,blue,blue,0
+mf40834,823,1.5,0.04,blue,blue,0
+rh16179,648,0.6,0.08,not blue,not blue,0

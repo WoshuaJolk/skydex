@@ -1,0 +1,43 @@
+plate,date,colour_in_camera_name,recorded_class,stars_colour,apass_term,atlas_term,star_check,sister_plates_same_night_and_number
+dnb00148,1964-06-13,blue,L,red,-1.357,-1.040,,
+dnb00210,1968-09-21,blue,,yellow,-0.882,-0.468,0.38+-0.07 not blue,
+dnb00827,1974-11-10,blue,,yellow,-0.766,-0.477,0.5+-0.08 not blue,
+dnb01035,1975-05-11,blue,,yellow,-0.618,-0.268,0.62+-0.08 not blue,
+dnb01087,1975-08-06,blue,L,yellow,-0.611,-0.136,0.6+-0.07 not blue,
+dnb01088,1975-08-06,blue,,yellow,-0.636,-0.145,0.68+-0.06 not blue,
+dnb01851,1977-09-09,blue,,red,-1.224,-1.166,-0.08+-0.07 not blue,
+dnb02346,1979-06-27,blue,,red,-1.449,-1.062,-0.1+-0.03 not blue,
+dnb02802,1981-06-02,blue,,yellow,-0.951,-0.536,0.36+-0.19 not blue,
+dnb04379,1984-10-18,blue,,yellow,-0.565,-0.239,,
+dnb04386,1984-10-19,blue,,yellow,-0.674,-0.342,,
+dnb07008,1973-07-31,blue,,yellow,-0.737,-0.344,0.62+-0.05 not blue,
+dnr00343,1973-01-07,red,,blue,-0.096,0.498,,
+dnr00912,1977-09-09,red,,blue,-0.104,0.296,,
+dny00002,1962-07-05,yellow,,blue,-0.058,0.613,,
+dny00004,1962-07-04,yellow,,blue,0.008,0.673,,
+dny00337,1973-08-06,yellow,L,blue,-0.107,0.403,1.18+-0.06 blue,
+dny00338,1973-08-07,yellow,L,blue,-0.311,0.270,,
+dny00339,1973-08-07,yellow,L,blue,-0.204,0.286,0.94+-0.12 uncertain,
+dny00340,1973-08-07,yellow,L,blue,-0.175,0.347,,
+dny00342,1973-08-13,yellow,L,blue,-0.218,0.272,,
+dny00344,1973-08-13,yellow,,blue,-0.266,0.286,,
+dny00345,1973-08-20,yellow,,blue,-0.162,0.333,,
+dny00346,1973-08-21,yellow,L1,blue,-0.181,0.264,,
+dny00347,1973-08-21,yellow,,blue,-0.191,0.331,,
+dny00348,1973-08-28,yellow,,blue,-0.204,0.312,,
+dny00349,1973-08-31,yellow,,blue,-0.208,0.312,,
+dny00350,1973-08-31,yellow,,blue,-0.158,0.378,,
+dny00351,1973-08-31,yellow,,blue,-0.133,0.409,,
+dny00352,1973-09-09,yellow,,blue,-0.191,0.245,,
+dny00353,1973-09-09,yellow,,blue,-0.209,0.317,,
+dny00354,1973-09-09,yellow,,blue,-0.145,0.393,,
+dny00415,1982-02-24,yellow,,blue,-0.144,0.272,,
+dny00427,1982-02-26,yellow,,blue,-0.131,0.399,,
+dsb00059,1970-06-28,blue,L,red,-1.233,-1.125,-0.12+-0.06 uncertain,dsy00059 measures yellow; dsr00059 measures blue
+dsb00109,1970-08-20,blue,,yellow,-1.099,-0.656,0.4+-0.03 not blue,dsr00109 measures red
+dsb00278,1971-07-27,blue,,yellow,-1.032,-0.591,0.4+-0.06 not blue,dsy00278 measures blue; dsr00278 measures red
+dsb00384,1972-08-28,blue,,yellow,-0.676,-0.179,0.56+-0.05 not blue,dsr00384 measures red
+dsb00385,1972-08-29,blue,L,yellow,-0.753,-0.284,0.62+-0.1 not blue,dsy00385 measures yellow; dsr00385 measures red
+dsb00386,1972-08-30,blue,,red,-1.384,-1.085,-0.02+-0.05 not blue,dsy00386 measures yellow
+dsr00059,1970-06-28,red,,blue,-0.030,0.528,1.28+-0.03 blue,dsb00059 measures red; dsy00059 measures yellow
+dsy00278,1971-07-27,yellow,,blue,0.008,0.598,1.44+-0.05 blue,dsb00278 measures yellow; dsr00278 measures red

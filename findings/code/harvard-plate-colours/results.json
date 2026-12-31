@@ -1,0 +1,811 @@
+{
+ "flagged": 2968,
+ "before 1910, not counted": 107,
+ "counted": 2861,
+ "status": {
+  "disputed": 163,
+  "confirmed": 2532,
+  "provisional": 166
+ },
+ "read on": [
+  "2026-12-31"
+ ],
+ "passed": 305069,
+ "claim x status": {
+  "A": {
+   "confirmed": 1236,
+   "provisional": 108,
+   "disputed": 78
+  },
+  "B": {
+   "confirmed": 402,
+   "provisional": 4,
+   "disputed": 8
+  },
+  "C": {
+   "disputed": 77,
+   "confirmed": 894,
+   "provisional": 54
+  }
+ },
+ "claim A without named cameras": {
+  "confirmed": 1183,
+  "provisional": 104,
+  "disputed": 74
+ },
+ "what a confirmed row rests on": {
+  "A: the envelope says yellow; the stars agree": 867,
+  "A: the envelope says red; the stars agree": 294,
+  "A: the envelope says red; the stars agree it is not blue, but do not settle which colour": 27,
+  "A: the envelope says red; the stars agree it is not blue, but look yellow": 20,
+  "A: the envelope says not blue; which colour, from the stars alone": 16,
+  "A: the envelope says yellow; the stars agree it is not blue, but do not settle which colour": 9,
+  "A: the envelope says yellow; the stars agree it is not blue, but look red": 3,
+  "B: the envelope says yellow; the stars agree": 248,
+  "B: the envelope says red; the stars agree": 128,
+  "B: the envelope says not blue; which colour, from the stars alone": 12,
+  "B: the envelope says yellow; the stars agree it is not blue, but look red": 8,
+  "B: the envelope says yellow; the stars agree it is not blue, but do not settle which colour": 4,
+  "B: the envelope says red; the stars agree it is not blue, but look yellow": 2,
+  "C: the envelope has the plain code of a blue plate; the stars agree": 856,
+  "C: the envelope names a blue plate; the stars agree": 36,
+  "C: the envelope names an ultraviolet plate; the stars only show that it is not yellow or red": 2
+ },
+ "provisional and disputed: why": {
+  "disputed, A: the envelope has the plain code of a blue plate": 71,
+  "disputed, A: the envelope names a blue plate": 7,
+  "disputed, B: the envelope has the plain code of a blue plate": 7,
+  "disputed, B: the envelope names a blue plate": 1,
+  "disputed, C: the envelope says yellow or red too": 77,
+  "provisional, A: a word on the envelope is hard to read": 6,
+  "provisional, A: no photo of the envelope": 73,
+  "provisional, A: photo shows another plate's envelope": 3,
+  "provisional, A: the envelope gives no colour code": 1,
+  "provisional, A: the envelope is from before the colour digit came into use": 25,
+  "provisional, B: no photo of the envelope": 3,
+  "provisional, B: the envelope gives no colour code": 1,
+  "provisional, C: a word on the envelope is hard to read": 3,
+  "provisional, C: no photo of the envelope": 29,
+  "provisional, C: photo shows another plate's envelope": 6,
+  "provisional, C: the envelope gives no colour code": 7,
+  "provisional, C: the envelope's class is not the one on file": 9
+ },
+ "confirmed: recorded -> corrected": {
+  "blue -> yellow": 894,
+  "yellow -> blue": 801,
+  "blue -> red": 342,
+  "none -> yellow": 272,
+  "none -> red": 130,
+  "red -> blue": 91,
+  "red -> ultraviolet": 2
+ },
+ "envelopes, by group": {
+  "A": {
+   "blue code": 68,
+   "not blue": 1164,
+   "nothing": 25,
+   "doubtful": 6,
+   "other plate": 2,
+   "blue": 4
+  },
+  "B": {
+   "not blue": 363,
+   "blue code": 6,
+   "nothing": 1,
+   "blue": 1
+  },
+  "C": {
+   "blue": 36,
+   "blue code": 822,
+   "not blue": 74,
+   "nothing": 7,
+   "other colour": 9,
+   "other plate": 6,
+   "doubtful": 3,
+   "ultraviolet": 2
+  },
+  "before 1910": {
+   "nothing": 102,
+   "not blue": 2,
+   "doubtful": 1
+  },
+  "decoy A": {
+   "blue code": 80,
+   "nothing": 19,
+   "blue": 10,
+   "doubtful": 1
+  },
+  "decoy C": {
+   "not blue": 72,
+   "other plate": 1,
+   "blue code": 1
+  },
+  "sample A": {
+   "not blue": 72,
+   "blue": 3,
+   "blue code": 3,
+   "other plate": 1,
+   "nothing": 1
+  },
+  "sample B": {
+   "not blue": 39,
+   "blue code": 1
+  },
+  "sample C": {
+   "blue code": 34,
+   "not blue": 3
+  },
+  "sample partner": {
+   "blue code": 56,
+   "blue": 14,
+   "nothing": 8
+  }
+ },
+ "confirmed: how the envelope gives the colour": {
+  "A, class 3": 1,
+  "A, digit in the class": 915,
+  "A, words only": 320,
+  "B, digit in the class": 333,
+  "B, words only": 69
+ },
+ "class digit on the envelope x colour from the stars": {
+  "yellow, stars yellow": 853,
+  "red, stars red": 343,
+  "red, stars yellow or red": 24,
+  "red, stars yellow": 19,
+  "yellow, stars yellow or red": 6,
+  "yellow, stars red": 2,
+  "blotted, stars yellow": 1
+ },
+ "controls filed and measured blue whose envelope says not blue": {
+  "found": 0,
+  "of": 188,
+  "upper95": 0.0158
+ },
+ "envelopes read": {
+  "all": 3123,
+  "of flagged plates": 2861,
+  "of controls": 262,
+  "photo shows another plate's envelope": 10
+ },
+ "check 4, uncertain only because of 40 to 99 stars: which way they lean": {
+  "blind sample, filed blue": {
+   "not blue": 19
+  },
+  "blind sample, control": {
+   "blue": 10
+  },
+  "blind sample, filed yellow or red": {
+   "blue": 1
+  },
+  "blind sample, no colour on file": {
+   "not blue": 1
+  },
+  "disputed, first measured blue": {
+   "blue": 9
+  },
+  "disputed, first measured not blue": {
+   "not blue": 14
+  },
+  "provisional, first measured not blue": {
+   "not blue": 22
+  },
+  "provisional, first measured blue": {
+   "blue": 3
+  },
+  "camera named blue, flagged": {
+   "not blue": 1
+  }
+ },
+ "check 4, colour measured again from raw brightnesses": {
+  "blind sample, control": {
+   "blue": 50,
+   "too few stars": 12,
+   "uncertain": 16
+  },
+  "blind sample, filed blue": {
+   "not blue": 42,
+   "too few stars": 13,
+   "uncertain": 25
+  },
+  "blind sample, before 1910": {
+   "uncertain": 1,
+   "blue": 2
+  },
+  "blind sample, filed yellow or red": {
+   "uncertain": 11,
+   "blue": 17,
+   "too few stars": 9
+  },
+  "blind sample, no colour on file": {
+   "not blue": 38,
+   "too few stars": 1,
+   "uncertain": 1
+  },
+  "disputed, first measured blue": {
+   "blue": 34,
+   "too few stars": 9,
+   "uncertain": 34
+  },
+  "disputed, first measured not blue": {
+   "too few stars": 24,
+   "not blue": 35,
+   "uncertain": 17,
+   "blue": 2
+  },
+  "before 1910, not counted": {
+   "too few stars": 1,
+   "blue": 1,
+   "uncertain": 1
+  },
+  "provisional, first measured blue": {
+   "uncertain": 9,
+   "blue": 29,
+   "too few stars": 7
+  },
+  "looks ultraviolet": {
+   "blue": 16
+  },
+  "provisional, first measured not blue": {
+   "not blue": 50,
+   "uncertain": 28,
+   "too few stars": 31
+  },
+  "camera named blue, flagged": {
+   "too few stars": 3,
+   "not blue": 14,
+   "uncertain": 1
+  },
+  "neighbour of a flagged Damon plate": {
+   "blue": 5
+  }
+ },
+ "disputed with a partner that fits the label": 6,
+ "second measurement of flagged plates, by status": {
+  "confirmed, A": {
+   "not measured": 1163,
+   "leans the same way": 17,
+   "too few stars": 12,
+   "cannot decide": 6,
+   "agrees": 38
+  },
+  "confirmed, B": {
+   "not measured": 363,
+   "agrees": 37,
+   "leans the same way": 1,
+   "too few stars": 1
+  },
+  "confirmed, C": {
+   "not measured": 858,
+   "agrees": 19,
+   "too few stars": 8,
+   "cannot decide": 8,
+   "leans the same way": 1
+  },
+  "provisional, A": {
+   "agrees": 48,
+   "leans the same way": 23,
+   "too few stars": 31,
+   "cannot decide": 6
+  },
+  "provisional, B": {
+   "agrees": 4
+  },
+  "provisional, C": {
+   "too few stars": 7,
+   "agrees": 38,
+   "cannot decide": 6,
+   "leans the same way": 3
+  },
+  "disputed, A": {
+   "cannot decide": 2,
+   "leans the same way": 16,
+   "agrees": 35,
+   "too few stars": 23,
+   "contradicts": 2
+  },
+  "disputed, B": {
+   "agrees": 5,
+   "too few stars": 2,
+   "cannot decide": 1
+  },
+  "disputed, C": {
+   "agrees": 34,
+   "too few stars": 9,
+   "leans the same way": 9,
+   "cannot decide": 25
+  }
+ },
+ "Harvard's own comment mentions a colour, filter or plate type": {
+  "ac15090": "confirmed: posssibly yellow filter",
+  "mc00302": "confirmed: screen A filter",
+  "mc00964": "confirmed: screen A",
+  "mc01090": "confirmed: 5 exp with screen A, Sequence on Plate, Evelyn Leland",
+  "mc01960": "provisional: Screen F with Iso plate",
+  "md01681": "confirmed: isochromatic"
+ },
+ "plates that look ultraviolet, by recorded colour": {
+  "special": 81,
+  "blue": 5,
+  "red": 11,
+  "other": 12
+ },
+ "rows in corrections.csv": 2698,
+ "unbroken runs of not-blue plates all filed blue": [
+  {
+   "camera": "ac",
+   "plates": 185,
+   "first": "ac16770",
+   "first_date": "1915-09-24",
+   "last": "ac18850",
+   "last_date": "1917-05-18",
+   "confirmed": 185
+  },
+  {
+   "camera": "ac",
+   "plates": 142,
+   "first": "ac14667",
+   "first_date": "1913-12-15",
+   "last": "ac15708",
+   "last_date": "1914-11-12",
+   "confirmed": 139
+  },
+  {
+   "camera": "mc",
+   "plates": 112,
+   "first": "mc00172",
+   "first_date": "1910-01-13",
+   "last": "mc01678",
+   "last_date": "1912-02-29",
+   "confirmed": 100
+  },
+  {
+   "camera": "am",
+   "plates": 72,
+   "first": "am13778",
+   "first_date": "1918-02-24",
+   "last": "am14533",
+   "last_date": "1918-10-22",
+   "confirmed": 70
+  },
+  {
+   "camera": "ax",
+   "plates": 51,
+   "first": "ax04682",
+   "first_date": "1952-03-16",
+   "last": "ax04818",
+   "last_date": "1953-03-08",
+   "confirmed": 51
+  },
+  {
+   "camera": "j",
+   "plates": 47,
+   "first": "j01169",
+   "first_date": "1946-10-23",
+   "last": "j01321",
+   "last_date": "1947-01-13",
+   "confirmed": 47
+  },
+  {
+   "camera": "mc",
+   "plates": 39,
+   "first": "mc38733",
+   "first_date": "1962-08-15",
+   "last": "mc39036",
+   "last_date": "1963-10-17",
+   "confirmed": 37
+  },
+  {
+   "camera": "mc",
+   "plates": 37,
+   "first": "mc01755",
+   "first_date": "1912-03-31",
+   "last": "mc02092",
+   "last_date": "1912-11-03",
+   "confirmed": 31
+  },
+  {
+   "camera": "b",
+   "plates": 31,
+   "first": "b44454",
+   "first_date": "1914-05-09",
+   "last": "b45315",
+   "last_date": "1915-07-21",
+   "confirmed": 21
+  },
+  {
+   "camera": "dnr",
+   "plates": 28,
+   "first": "dnr00021",
+   "first_date": "1964-07-28",
+   "last": "dnr00056",
+   "last_date": "1967-07-07",
+   "confirmed": 26
+  },
+  {
+   "camera": "dny",
+   "plates": 23,
+   "first": "dny00005",
+   "first_date": "1962-07-06",
+   "last": "dny00047",
+   "last_date": "1964-08-06",
+   "confirmed": 20
+  },
+  {
+   "camera": "md",
+   "plates": 23,
+   "first": "md01630",
+   "first_date": "1912-02-11",
+   "last": "md02060",
+   "last_date": "1912-10-17",
+   "confirmed": 15
+  },
+  {
+   "camera": "kc",
+   "plates": 22,
+   "first": "kc00564",
+   "first_date": "1949-10-22",
+   "last": "kc00626",
+   "last_date": "1949-11-14",
+   "confirmed": 0
+  },
+  {
+   "camera": "ac",
+   "plates": 19,
+   "first": "ac16482",
+   "first_date": "1915-05-20",
+   "last": "ac16550",
+   "last_date": "1915-06-29",
+   "confirmed": 19
+  },
+  {
+   "camera": "mc",
+   "plates": 19,
+   "first": "mc06543",
+   "first_date": "1914-10-03",
+   "last": "mc06573",
+   "last_date": "1914-10-04",
+   "confirmed": 19
+  },
+  {
+   "camera": "mf",
+   "plates": 19,
+   "first": "mf21516",
+   "first_date": "1936-03-22",
+   "last": "mf21577",
+   "last_date": "1936-04-15",
+   "confirmed": 14
+  },
+  {
+   "camera": "mc",
+   "plates": 17,
+   "first": "mc04570",
+   "first_date": "1914-01-06",
+   "last": "mc04708",
+   "last_date": "1914-02-08",
+   "confirmed": 16
+  },
+  {
+   "camera": "ir",
+   "plates": 16,
+   "first": "ir09776",
+   "first_date": "1947-02-27",
+   "last": "ir09807",
+   "last_date": "1947-03-13",
+   "confirmed": 16
+  },
+  {
+   "camera": "i",
+   "plates": 15,
+   "first": "i38987",
+   "first_date": "1914-12-23",
+   "last": "i51064",
+   "last_date": "1932-07-07",
+   "confirmed": 13
+  },
+  {
+   "camera": "kc",
+   "plates": 15,
+   "first": "kc00721",
+   "first_date": "1949-12-13",
+   "last": "kc00746",
+   "last_date": "1949-12-14",
+   "confirmed": 0
+  },
+  {
+   "camera": "mc",
+   "plates": 15,
+   "first": "mc05038",
+   "first_date": "1914-03-14",
+   "last": "mc05263",
+   "last_date": "1914-04-06",
+   "confirmed": 15
+  }
+ ],
+ "AC camera, plates that look yellow or red, per month: [filed yellow, filed blue]": {
+  "1912-11": [
+   1,
+   0
+  ],
+  "1913-02": [
+   2,
+   0
+  ],
+  "1913-03": [
+   3,
+   0
+  ],
+  "1913-04": [
+   2,
+   0
+  ],
+  "1913-09": [
+   14,
+   0
+  ],
+  "1913-12": [
+   0,
+   10
+  ],
+  "1914-02": [
+   0,
+   9
+  ],
+  "1914-03": [
+   0,
+   7
+  ],
+  "1914-04": [
+   0,
+   28
+  ],
+  "1914-05": [
+   0,
+   3
+  ],
+  "1914-06": [
+   0,
+   4
+  ],
+  "1914-08": [
+   0,
+   1
+  ],
+  "1914-09": [
+   0,
+   6
+  ],
+  "1914-10": [
+   0,
+   50
+  ],
+  "1914-11": [
+   0,
+   24
+  ],
+  "1914-12": [
+   42,
+   0
+  ],
+  "1915-01": [
+   6,
+   2
+  ],
+  "1915-02": [
+   30,
+   1
+  ],
+  "1915-03": [
+   55,
+   1
+  ],
+  "1915-04": [
+   1,
+   0
+  ],
+  "1915-05": [
+   0,
+   10
+  ],
+  "1915-06": [
+   0,
+   9
+  ],
+  "1915-09": [
+   5,
+   10
+  ],
+  "1915-10": [
+   0,
+   18
+  ],
+  "1915-11": [
+   0,
+   24
+  ],
+  "1915-12": [
+   0,
+   7
+  ],
+  "1916-01": [
+   0,
+   15
+  ],
+  "1916-02": [
+   0,
+   33
+  ],
+  "1916-03": [
+   0,
+   16
+  ],
+  "1916-04": [
+   0,
+   8
+  ],
+  "1916-05": [
+   0,
+   10
+  ],
+  "1916-11": [
+   0,
+   19
+  ],
+  "1917-01": [
+   0,
+   8
+  ],
+  "1917-03": [
+   0,
+   15
+  ],
+  "1917-05": [
+   0,
+   2
+  ],
+  "1917-07": [
+   2,
+   0
+  ],
+  "1917-08": [
+   3,
+   0
+  ],
+  "1917-10": [
+   19,
+   0
+  ],
+  "1917-11": [
+   23,
+   0
+  ],
+  "1917-12": [
+   8,
+   0
+  ],
+  "1918-01": [
+   11,
+   1
+  ],
+  "1918-02": [
+   12,
+   0
+  ],
+  "1918-03": [
+   14,
+   1
+  ],
+  "1918-04": [
+   2,
+   0
+  ],
+  "1918-05": [
+   0,
+   3
+  ],
+  "1918-06": [
+   0,
+   1
+  ],
+  "1918-08": [
+   0,
+   6
+  ],
+  "1919-01": [
+   12,
+   0
+  ],
+  "1919-02": [
+   35,
+   1
+  ],
+  "1919-06": [
+   8,
+   3
+  ]
+ },
+ "MC plate beside an MD plate filed yellow or red that looks blue": {
+  "unclear": 146,
+  "no such plate": 310,
+  "not blue": 111,
+  "blue": 4
+ },
+ "MD plates filed yellow or red, 21 January to 15 June 1913": {
+  "all": 254,
+  "stars": {
+   "blue": 239,
+   "unclear": 15
+  },
+  "status of the blue ones": {
+   "confirmed": 206,
+   "disputed": 26,
+   "provisional": 7
+  },
+  "MC plate beside the blue ones": {
+   "unclear": 35,
+   "no such plate": 189,
+   "not blue": 15
+  }
+ },
+ "MC plate beside an MD plate filed blue that looks blue, 1912 to 1916": {
+  "blue": 1161,
+  "no such plate": 463,
+  "unclear": 563,
+  "not blue": 542
+ },
+ "Damon plates whose camera name disagrees with the stars": 42,
+ "plates filed yellow or red, outside the practice field: what the stars say": {
+  "yellow": {
+   "blue": 975,
+   "unclear": 2959,
+   "not blue": 6363
+  },
+  "red": {
+   "not blue": 8638,
+   "unclear": 1609,
+   "blue": 156
+  }
+ },
+ "plates filed yellow or red: what the stars say": {
+  "yellow": {
+   "blue": 975,
+   "unclear": 2966,
+   "not blue": 6390
+  },
+  "red": {
+   "not blue": 8684,
+   "unclear": 1618,
+   "blue": 157
+  }
+ },
+ "confirmed, plate type without a filter: colour from the stars": 13,
+ "passed, but the stars lean to the other of yellow and red": {
+  "filed yellow, look red": 274,
+  "filed red, look yellow": 92,
+  "of": 15074
+ },
+ "passed on the camera's name, no class on file": 10265,
+ "every measured plate": {
+  "total": 374820,
+  "passed": 305069,
+  "corrected": 2698,
+  "disputed": 163,
+  "colour digit on file from before 1910 (not counted)": 107,
+  "filed blue, look ultraviolet (noted, not counted)": 5,
+  "colour on file, or none, but the stars are unclear": 28852,
+  "no colour on file, stars say blue (left alone)": 25075,
+  "spectra, tests, special filters and other codes, and plates missing from the plate list (not tested)": 12819,
+  "no class, and the Damon camera's name disagrees with the stars (noted, not counted)": 32
+ },
+ "plates missing from the plate list": {
+  "all": 85,
+  "stars": {
+   "not blue": 83,
+   "unclear": 2
+  }
+ },
+ "share, of the plates the stars could decide": {
+  "measure yellow or red, not marked so": 0.0966,
+  "marked yellow or red by their class, measure blue (without the plates from before 1910)": 0.0637
+ }
+}
