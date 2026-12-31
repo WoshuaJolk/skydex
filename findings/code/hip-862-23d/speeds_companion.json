@@ -1,0 +1,19 @@
+{
+ "speeds": 55,
+ "first_and_last_year": [
+  2014.7,
+  2019.9
+ ],
+ "typical_error_km_s": 1.8,
+ "scatter_km_s": 2.63,
+ "chi2_constant": [
+  82.7,
+  54
+ ],
+ "swing_km_s": [
+  0.33,
+  0.47
+ ],
+ "swing_of_one_jupiter_mass_km_s": 0.095,
+ "mass_limit_3_sigma_jupiter": 18.3
+}
