@@ -1,0 +1,10 @@
+row_in_star_list,listed_date,observatory,measured_ra_deg,measured_dec_deg,listed_blue_magnitude,asteroid_number,asteroid_name,computed_ra_deg,computed_dec_deg,distance_arcsec,time_ut,hours_from_listed_date,expected_blue_magnitude,distance_with_pisa_orbit,discovered,why_not_among_the_102
+462293,1909.956,Bordeaux,50.762483,12.782086,12.37,694,Ekard,50.762644,12.781975,0.69,1909-12-15 21:50,-0.5,13.45,1.01,1909-11-07,"first program gave 2.52 arcseconds, 2.5 allowed"
+874089,1901.816,Oxford,39.323062,28.396611,12.81,686,Gersuind,39.322922,28.396814,0.86,1901-10-25 20:53,1.8,13.14,1.55,1909-08-15,"first program gave 2.72 arcseconds, 2.5 allowed"
+943856,1903.169,Oxford,139.788750,29.508664,12.75,98,Ianthe,139.788970,29.508487,0.94,1903-03-03 23:07,-0.3,12.78,0.22,1868-04-18,"first program gave 2.67 arcseconds, 2.5 allowed"
+2597758,1906.797,Tacubaya (Mexico),345.082658,-8.425139,12.68,126,Velleda,345.082612,-8.425205,0.29,1906-10-19 04:26,1.9,13.34,0.16,1872-11-05,first program took San Fernando instead of Tacubaya
+2844628,1916.431,Hyderabad,304.641696,-17.817647,12.56,270,Anahita,304.641709,-17.817656,0.06,1916-06-06 21:33,-0.6,12.46,0.08,1887-10-08,"first program gave 2.52 arcseconds, 2.5 allowed"
+2847460,1919.814,Hyderabad,307.741079,-18.683072,12.16,16,Psyche,307.741158,-18.683136,0.35,1919-10-25 13:39,0.1,12.05,0.33,1852-03-17,"two rows of one date for one asteroid, by the rule none counts"
+2847461,1919.814,Hyderabad,307.741979,-18.683136,12.65,16,Psyche,307.741933,-18.683001,0.51,1919-10-25 13:44,0.2,12.05,0.51,1852-03-17,"two rows of one date for one asteroid, by the rule none counts"
+2496608,1906.403,Tacubaya (Mexico),222.104800,-11.274889,12.79,65,Cybele,222.104843,-11.274798,0.36,1906-05-28 05:28,0.8,12.34,0.40,1861-03-08,"two rows of one date for one asteroid, by the rule none counts"
+2496610,1906.403,Tacubaya (Mexico),222.105483,-11.275078,12.79,65,Cybele,222.105472,-11.274954,0.45,1906-05-28 05:22,0.7,12.34,0.45,1861-03-08,"two rows of one date for one asteroid, by the rule none counts"
