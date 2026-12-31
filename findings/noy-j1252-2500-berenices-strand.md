@@ -108,9 +108,9 @@ DESI shows both oxygen lines (5007 and 4959 Å) along the filament, and the stro
 What made the filament is open. It has the same velocity as the planetary nebula LoTr 5, 1.1° away, but so does ordinary gas that travels with the Sun's neighborhood, so the match proves nothing. One puzzle is its width: 29' in the NSNS image but only 19' in DESI, for a reason I have not found; a deeper oxygen image would help. About 15% of the area has no DESI spectra and is seen in the image alone.
 
 ## Paper, data, code, and AI disclosure
-Paper (preprint): https://doi.org/10.5281/zenodo.25827422
+Paper (preprint): [doi:10.5281/zenodo.25827422](https://doi.org/10.5281/zenodo.25827422)
 
-Data and code: https://doi.org/10.5281/zenodo.25782577
+Data and code: [doi:10.5281/zenodo.25782577](https://doi.org/10.5281/zenodo.25782577)
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
 

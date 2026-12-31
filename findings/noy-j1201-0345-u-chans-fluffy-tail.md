@@ -118,9 +118,9 @@ DESI shows oxygen light within 12' of the star, about twice as bright as at any 
 The glow could be a very old planetary nebula, interstellar gas that this star lights up, or gas that only lies in the same direction. For a planetary nebula it would be unusually large, thin, and dim. Its velocity matches the star, but ordinary gas south of the star moves at nearly the same speed, so that settles nothing. A deep image in oxygen light, showing its shape, would be the next step.
 
 ## Paper, data, code, and AI disclosure
-Paper (preprint): https://doi.org/10.5281/zenodo.25827430
+Paper (preprint): [doi:10.5281/zenodo.25827430](https://doi.org/10.5281/zenodo.25827430)
 
-Data and code: https://doi.org/10.5281/zenodo.25782573
+Data and code: [doi:10.5281/zenodo.25782573](https://doi.org/10.5281/zenodo.25782573)
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
 
