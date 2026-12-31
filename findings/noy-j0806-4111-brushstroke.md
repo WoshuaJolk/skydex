@@ -1,8 +1,8 @@
 ---
 id: noy-j0806-4111-brushstroke
 name: "The Brushstroke (NOY J0806.6+4111), beside KUV 08026+4118 in Lynx"
-short_description: "The band of Hα emission is thickest and brightest beside the star and fades toward the northeast"
-claim: "NOY J0806.6+4111 is diffuse ionized gas seen close to its white dwarf in projection on the sky; its distance and origin are not known, and a link with the star is not established."
+short_description: "A faint band of glowing hydrogen beside a hot white dwarf in Lynx"
+claim: "A band of Hα light about 40' long has its brightest end beside the hot white dwarf KUV 08026+4118. DESI spectra show it, and an NSNS image shows its brighter part, but a link with the star is not established."
 claim_type: new discovery
 status: candidate
 kind: emission-nebula
@@ -92,23 +92,24 @@ reported_to: "Zenodo, 2026-12-31, doi:10.5281/zenodo.25818252"
 ---
 
 ## Plain-language summary
-In the constellation Lynx, a faint band of glowing hydrogen gas begins beside a hot white dwarf, the core left behind by a dead star, and stretches away to the northeast. The gas may have nothing to do with the star: the two could simply lie in the same direction on the sky. NOY J0806.6+4111 is nicknamed "the Brushstroke" because, on the map, the band of Hα emission is thickest and brightest beside the star and fades toward the northeast, like a stroke made with an ink brush.
+In the constellation Lynx, a faint band of glowing hydrogen gas begins beside a hot white dwarf, the core left behind by a dead star, and stretches away to the northeast. The gas may have nothing to do with the star: the two could simply lie in the same direction on the sky.
 
 ## Introduction
-Faint diffuse ionized gas near two white dwarfs was measured in public data: NOY J0811.9+1435 (nicknamed "the Paper Lantern") around SDSS J081157.13+143533.0 in Cancer and NOY J0806.6+4111 (nicknamed "the Brushstroke") beside KUV 08026+4118 in Lynx; neither appears in the catalogs checked. Measurements use Dark Energy Spectroscopic Instrument (DESI) DR1 spectra, with emission also seen in Northern Sky Narrowband Survey (NSNS) DR0.2 images and, for NOY J0806.6+4111, the MDW H-alpha Sky Survey DR1 image, where the measurement is 2.3 times the image scatter, below the preset threshold of 3. All five emission regions near hot stars were identified earlier in searches of thousands of positions in the same DESI data and NSNS images. The tests evaluate a single position and do not account for the number of positions searched; among so many positions, chance coincidences between diffuse emission and a hot star are to be expected.
+Hot white dwarfs can light up ordinary gas around them ([Frew & Parker 2010](https://doi.org/10.1071/AS09040)), so I looked for faint glows near such stars. On the map, this one is thickest and brightest beside the star and fades away to the northeast, like a stroke of an ink brush, which gave it its nickname.
 
 ## Methods
-Surface brightness is reported in rayleigh (R), where 1 R = 7.4 × 10⁻¹⁸ erg cm⁻² s⁻¹ arcsec⁻² at 5007 Å and 5.7 × 10⁻¹⁸ erg cm⁻² s⁻¹ arcsec⁻² at Hα. Here [O III] without a wavelength denotes both [O III] 4959 and 5007 combined on the λ5007 scale. All values are contrasts with the comparison ring. Around each line, a cubic continuum is subtracted and the line strength is measured with a matched filter combining the instrumental profile and an intrinsic Gaussian σ of 20 km s⁻¹ at 0 km s⁻¹, fixed in advance. For NOY J0806.6+4111, the circle center was taken from the NSNS image (found in NSNS, tested with DESI). The same circle and comparison ring are placed at random positions on the same DESI tiles, requiring at least half as many fibers as in the target circle and less than 1.7 times its uncertainty, while excluding fibers within 25' of NOY J0811.9+1435 or 20' of NOY J0806.6+4111.
+I spotted the band in an image from the Northern Sky Narrowband Survey (NSNS) and tested it with public DESI spectra. I compared a circle at its bright end, 8' in radius, with a ring around it, and repeated that at 600 random places. The MDW Hα image served as a third look. Brightness on this page is in rayleighs (R), a unit for faint glows.
 
 ## Results
-The Hα emission forms the brightest end of a band extending about 40' to the northeast in DESI, with [N II] 6583 confined to within about 10' of the star; in the NSNS image, the band is clear out to 16' (0.92 ± 0.20 R), weak at 24' and 32' (0.53 ± 0.20 R), and not significant at 40' (0.33 ± 0.20 R). Most of the emission lies northeast of the star: within 8' of the star, Hα is 1.02 ± 0.06 R in the northeastern half and 0.18 ± 0.05 R in the southwestern half, and [N II] 6583 is 0.43 ± 0.05 R and 0.22 ± 0.04 R, respectively (1σ noise uncertainties). The MDW image, which played no part in choosing the circle, does not reach the threshold (2.3 times the scatter).
+DESI confirms the hydrogen light. The bright end outshines all 600 random places, though the brightest of them comes close, and the band fades out over about 40'. Nitrogen light appears only within about 10' of the star, and oxygen light is not detected. In the MDW image the patch is visible but falls short of the limit I set in advance (2.3 times the scatter, where I asked for 3).
 
 ## Discussion
-NOY J0806.6+4111: a link with the star is not established. In addition, [O III] is not detected, and the Hα velocity of the emission (+6 km s⁻¹) is one that ordinary gas near the Sun also has, so it gives no evidence for a link. The only hint favoring a link is that [N II] 6583 is confined to the part near the star; a chance alignment remains possible. With 59 fibers in the circle and patchy emission, the measured value depends on which fibers are used. No fiber is rejected for being bright, because in the separate check, rejecting fibers more than 4σ from the petal median removes the brightest part of the emission (in NOY J0806.6+4111, reducing Hα from 0.65 R to 0.35 R). This record does not claim that either object is a planetary nebula; nothing measured here shows that the gas was ejected by the star.
+The only hint of a link is that the nitrogen light stays close to the star. The velocity, +6 km/s, is one that ordinary gas near the Sun also has, and I searched thousands of places, so some chance matches are to be expected. The glow is patchy, so its brightness depends on which spectra are used. Knowing how far away the gas is would help show whether the two belong together. Three other glows measured the same way did not pass all my tests; their numbers are in the Zenodo record.
 
 ## Data, code, and AI disclosure
 https://doi.org/10.5281/zenodo.25818252
 
-The deposit contains hotstars.py (MIT), check-nsns.png (CC BY-NC-SA 4.0), and CC BY 4.0 tables, spectra, figures, and results.json, including values for three more objects near hot stars measured the same way, though all tests were run on only one; none passed all tests.
-
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
+
+## Corrections
+- 2026-12-31: Rewrote the text in plainer, shorter English. No measured value changed; the full details are in the Zenodo record.

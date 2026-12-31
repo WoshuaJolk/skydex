@@ -2,7 +2,7 @@
 id: noy-j1252-2500-berenices-strand
 name: "Berenice's Strand (NOY J1252.8+2500), near the North Galactic Pole"
 short_description: "A long thin filament of gas in Coma Berenices"
-claim: "I report the discovery of NOY J1252.8+2500 (nicknamed \"Berenice's Strand\"), an uncataloged faint [O III] filament at b = +88° (R.A. 12h52m51s, decl. +25°00', J2000), in two independent surveys: Dark Energy Spectroscopic Instrument (DESI) Data Release 1 spectra and the Northern Sky Narrowband Survey (NSNS) [O III] image. Its [O III] λ5007 surface brightness is 0.2–0.3 rayleigh (R; 0.19 R in DESI, 0.31 R in NSNS), positive in 21 of 22 DESI tiles of one field."
+claim: "A faint [O III] filament about 1.5° long lies near the North Galactic Pole (b = +88°) and is in none of the catalogs I checked. DESI spectra and an NSNS image show it independently, and its velocity of -8 ± 2 km/s puts it inside the Milky Way."
 claim_type: new discovery
 status: candidate
 kind: emission-nebula
@@ -93,21 +93,24 @@ reported_to: "Zenodo, 2026-12-30, doi:10.5281/zenodo.25782577"
 ---
 
 ## Plain-language summary
-In the constellation Coma Berenices, far from the band of the Milky Way, there is a long, very faint strand of gas that glows in the light of oxygen. It is about three times as long as the full Moon is wide, and it lies inside our galaxy, but what made it is not known. The author also gives it the unofficial nickname "Berenice's Strand", from the constellation Coma Berenices ("Berenice's Hair"), because the filament looks like a single strand.
+In the constellation Coma Berenices, far from the band of the Milky Way, there is a long, very faint strand of gas that glows in the light of oxygen. It is about three times as long as the full Moon is wide, and it lies inside our galaxy, but what made it is not known.
 
 ## Introduction
-Amateur astronomers discovered degree-scale [O III]-bright, Hα-faint nebulae, notably a 1.5° arc projected near M31 (Drechsler et al. 2023), attributed to M31 halo gas (Fesen et al. 2023), a Milky Way filament (Lumbreras-Calle et al. 2025), or a shocked, evolved planetary nebula (Ogle et al. 2026). Another, the Silk Nebula (Wu et al. 2026), was studied with public data including Dark Energy Spectroscopic Instrument (DESI) spectra and the Northern Sky Narrowband Survey (NSNS) [O III] image (Wang 2026).
+In the last few years, amateur astronomers have found large oxygen glows that hardly show in hydrogen light, including a 1.5° arc beside the Andromeda Galaxy ([Drechsler et al. 2023](https://doi.org/10.3847/2515-5172/acaf7e)). This filament is about as long as that arc. Coma Berenices means "Berenice's Hair", so I nicknamed it "Berenice's Strand".
 
 ## Methods
-I analyzed the NSNS DR0.2 [O III] image (Ziegenbalg 2025) and DESI DR1 spectra (DESI Collaboration et al. 2026) from all 22 tiles of one One-Percent Survey field, covering most of the filament, and three first-phase Survey Validation tiles, reaching the northwestern end. Using NSNS alone, I masked LoTr 5, NGC 4725, and NGC 4747, smoothed the image to 6' FWHM, subtracted the median, and defined the filament spectra by the connected area above half the peak (95' long). The comparison region lies 15'–60' outside. Placing the outline at 267 overlapping random off-filament positions (about 10–15 independent) yields 0.03 R scatter about zero (never exceeding 0.07 R), setting the uncertainty on 0.191 R.
+I drew the outline of the filament from the oxygen image of the Northern Sky Narrowband Survey (NSNS) alone. I then averaged thousands of public DESI spectra inside that outline and compared them with the sky around it. To see what chance can do, I moved the same outline to 267 random places in the same field. Brightness on this page is in rayleighs (R), a unit for faint glows.
 
 ## Results
-It is about 1.5° long, about 19' wide in DESI and about 29' in NSNS (FWHM), with one end projected near the galaxy NGC 4725. Across the filament spectra, the mean surface brightness is 0.191 ± 0.009 rayleigh (R) in [O III] λ5007 (3775 spectra) and 0.071 ± 0.007 R in λ4959 (3571 spectra). Jointly fitting both [O III] lines gives -8.0 ± 1.8 km s⁻¹ (barycentric).
+DESI shows both oxygen lines (5007 and 4959 Å) along the filament, and the stronger one is about three times as bright as at any of the random places. The two lines give a velocity of -8.0 ± 1.8 km/s. The galaxy NGC 4725, near one end of the filament, recedes at about 1200 km/s, so the gas is not part of it and belongs to the Milky Way. Hydrogen light is not detected.
 
 ## Discussion
-Its origin remains uncertain: the planetary nebula LoTr 5 (1.1° away) and gas stationary in the local standard of rest share this velocity, so kinematics cannot establish an association. Its [O III]/Hβ lower limit is compatible with the Silk Nebula's (> 11), matched by Wang (2026) with an edge-on incomplete radiative shock. Processed identically at the same fibers, NSNS gives 0.31 R (30% calibration uncertainty) and a broader profile (FWHM 29' versus 19'); thus DESI sky subtraction cannot explain the narrower width, whose cause is unknown. Across all 25 tiles combined, about 15% of the area inside the outline has no DESI spectra, lying between decl. +25°05' and +25°32' west of a line running from R.A. 12h51m30s (southern end) to 12h52m05s (northern end). That portion is seen in the NSNS image only.
+What made the filament is open. It has the same velocity as the planetary nebula LoTr 5, 1.1° away, but so does ordinary gas that travels with the Sun's neighborhood, so the match proves nothing. One puzzle is its width: 29' in the NSNS image but only 19' in DESI, for a reason I have not found; a deeper oxygen image would help. About 15% of the area has no DESI spectra and is seen in the image alone.
 
 ## Data, code, and AI disclosure
 https://doi.org/10.5281/zenodo.25782577
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
+
+## Corrections
+- 2026-12-31: Rewrote the text in plainer, shorter English. No measured value changed; the full details are in the Zenodo record.

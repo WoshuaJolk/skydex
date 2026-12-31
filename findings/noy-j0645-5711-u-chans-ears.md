@@ -1,8 +1,8 @@
 ---
 id: noy-j0645-5711-u-chans-ears
 name: "U-chan's Ears (NOY J0645.2+5711), beside 13 Lyn"
-short_description: "Two faint narrow streaks of ionized gas beside 13 Lyn"
-claim: "I report the discovery of NOY J0645.2+5711 (nicknamed \"U-chan's Ears\"), two faint narrow ionized-gas streaks beside the K giant 13 Lyn (northern streak midpoint: R.A. 06h45m14s, decl. +57°11'49\", J2000). Two independent Hα images show both streaks, 1'–1.7' wide and about 16' long. Dark Energy Spectroscopic Instrument (DESI) spectra confirm part of the northern streak and fainter emission around both."
+short_description: "Two thin, faint streaks of glowing gas beside the bright star 13 Lyn"
+claim: "Two thin, faint streaks of ionized gas, each 10' to 16' long, run side by side next to the giant star 13 Lyn. Two independent Hα images show both, and DESI spectra confirm part of the northern one. The gas does not move with the star."
 claim_type: new discovery
 status: candidate
 kind: emission-nebula
@@ -106,18 +106,21 @@ reported_to: "Zenodo, 2026-12-30, doi:10.5281/zenodo.25782568"
 Beside the bright star 13 Lyn, two thin, faint streaks of glowing gas run side by side like a pair of long ears. It is not known where the gas came from, how far away it is, or whether it has anything to do with the star.
 
 ## Introduction
-A narrow Hα filament first attributed to ionization by a passing star is part of a 30° arc, which Bracco et al. (2020) interpreted as an interstellar shock. I report NOY J0645.2+5711, found in public spectra: two narrow ionized-gas streaks running side by side from 13 Lyn (HD 48432), opening slightly like long ears; I nickname it "U-chan's Ears" after my plush rabbit.
+Another thin streak of glowing gas was once put down to a passing star, but it proved to be part of a 30° arc, which [Bracco et al. (2020)](https://doi.org/10.1051/0004-6361/202037975) interpreted as a shock wave. These two start beside 13 Lyn and open slightly, like long ears on a head, so I named them after my plush rabbit, U-chan.
 
 ## Methods
-I used Dark Energy Spectroscopic Instrument (DESI) Data Release 1 spectra (DESI Collaboration et al. 2026), which also record diffuse Galactic light, and Hα images from two telescopes: the Mittelman–di Cicco–Walker Hα Sky Survey (MDW; Aftab et al. 2026) and the Northern Sky Narrowband Survey (NSNS; Ziegenbalg 2025). I defined the streak positions from MDW alone using the two strongest straight ridges 6'–20' west of 13 Lyn. Fibers within 0.75' of a ridge line lie on a streak; those 1.5'–6' from the nearer line form the comparison region.
+I found the gas in public DESI spectra, then drew the two streaks from the MDW Hα image alone, so that the spectra could test them. I compared spectra taken on the streaks with spectra taken a few arcminutes away and repeated the comparison at 1000 random places. A second Hα image, from the Northern Sky Narrowband Survey (NSNS), comes from another telescope. Brightness on this page is in rayleighs (R), a unit for faint glows.
 
 ## Results
-In DESI, [N II] λ6583 is 3.56 ± 0.20 rayleigh (R) in 7 streak fibers and 1.27 ± 0.08 R in 37 comparison fibers (statistical errors). Scatter among the streak fibers makes the difference uncertain by 0.75 R; at 1000 random positions, the same pattern never exceeds 0.67 R. Three fibers confirm the northern streak 8'–11' west of 13 Lyn; one fiber farther west is insufficient. The southern streak rests on the images.
+Both images show both streaks. In the spectra, nitrogen light on the streaks is nearly three times as bright as beside them, a larger jump than at any of the random places. Three spectra confirm part of the northern streak; the southern one rests on the images. A wider, fainter glow surrounds both. Along our line of sight the gas hardly moves (+0.2 ± 1.9 km/s), while 13 Lyn recedes at 18.4 km/s.
 
 ## Discussion
-The gas does not move with 13 Lyn; its velocity matches the local standard of rest (+2.8 km s⁻¹ here), so it could be unrelated to or disturbed by the star. [N II] 6583 is stronger than Hα, and [O II] 3727 is weak. In the emission as a whole, this excludes gas with interstellar abundances at a single temperature if nitrogen and oxygen are equally ionized, so the gas as a whole is probably rich in nitrogen. Deciding the origin requires measuring the gas distance from absorption lines in stellar spectra.
+The gas is probably rich in nitrogen, like gas thrown off by old stars. A hot white dwarf 8' south of the southern streak could be the source: traced back 50,000 to 80,000 years, it passed near the center of the glow. But a random path would come just as close about one time in ten, so this is unproven. The gas could also be unrelated, or stirred up by 13 Lyn. Measuring how far away it is, from the absorption lines it leaves in the spectra of stars behind it, would help decide.
 
 ## Data, code, and AI disclosure
 https://doi.org/10.5281/zenodo.25782568
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
+
+## Corrections
+- 2026-12-31: Rewrote the text in plainer, shorter English. No measured value changed; the full details are in the Zenodo record.

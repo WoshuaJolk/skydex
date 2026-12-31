@@ -2,7 +2,7 @@
 id: noy-j1201-0345-u-chans-fluffy-tail
 name: "U-chan's Fluffy Tail (NOY J1201.7-0345), around PG 1159-035"
 short_description: "A faint glow around a very hot star in Virgo"
-claim: "Using public Dark Energy Spectroscopic Instrument (DESI) Data Release 1 spectra, I measure faint [O III] and H-alpha emission, designated NOY J1201.7-0345 and nicknamed \"U-chan's Fluffy Tail\", within about 12 arcmin (2 pc) of the hot star PG 1159-035 (GW Vir) in Virgo; archival Keck Cosmic Web Imager spectra 9.3 arcmin northwest independently confirm only [O III], whereas H-alpha rests on DESI alone and is much less certain."
+claim: "A faint oxygen glow surrounds the hot star PG 1159-035 on the sky, about 4 pc across if it lies at the star's distance. DESI spectra show it, and a Keck spectrum confirms it at one spot. Hydrogen light shows up only in DESI and is much less certain."
 claim_type: new discovery
 status: candidate
 kind: emission-nebula
@@ -106,18 +106,21 @@ reported_to: "Zenodo, 2026-12-30, doi:10.5281/zenodo.25782573"
 PG 1159-035 is a very hot star in the constellation Virgo, and there is a faint glow of oxygen gas around it that earlier searches did not find. It is not known whether the star threw off this gas, lights up gas that was already there, or only happens to lie in the same direction.
 
 ## Introduction
-PG 1159-035 (GW Vir) is the prototype hydrogen-deficient PG 1159 star, at 140,000 K and 592 ± 21 pc (Oliveira da Rosa et al. 2022). Although some PG 1159 stars have planetary nebulae, three earlier searches around it found none (Méndez et al. 1988; Tweedy & Kwitter 1994; Frew 2008). I report NOY J1201.7-0345, faint, round, diffuse [O III] and Hα emission around it, which I nickname "U-chan's Fluffy Tail" after my plush rabbit's round, fluffy tail.
+PG 1159-035 (GW Vir) gave its name to a class of very hot stars with little or no hydrogen, and some of those stars still sit inside the gas they threw off. Three earlier searches around this one found none (Méndez et al. 1988; [Tweedy & Kwitter 1994](https://doi.org/10.1086/187556); [Frew 2008](http://hdl.handle.net/1959.14/76728)). I nicknamed the glow after the round, fluffy tail of my plush rabbit, U-chan.
 
 ## Methods
-I analyzed all 22 Dark Energy Spectroscopic Instrument (DESI) Data Release 1 tiles centered within 2.6° of the star (DESI Collaboration et al. 2026); nine have ≥ 10 usable fibers within 12'. Found by testing 1429 hot white dwarfs and subdwarfs, this emission requires independent confirmation. Because DESI models the sky per focal-plane petal (Guy et al. 2023), I subtracted a 20'–60' ring from the 12' circle per petal, choosing 12' after seeing [O III]. For confirmation, I used an archival 660 s Keck Cosmic Web Imager (KCWI; Morrissey et al. 2018) blank-sky exposure 9.3' northwest (program U118, PI V. U), sky-subtracted with four other blank fields.
+The glow turned up when I checked public DESI spectra around 1429 hot stars, so I wanted a second, independent measurement. In DESI, I compared the light within 12' of the star with a ring farther out, and repeated that at 600 random places. For the second measurement I used a public Keck exposure of blank sky 9' northwest of the star. Brightness on this page is in rayleighs (R), a unit for faint glows.
 
 ## Results
-Within 12', combined [O III] scaled to λ5007 is 0.139 ± 0.022 rayleigh (R), positive in all nine tiles; no random position exceeds 0.07 R. Hα is 0.141 ± 0.037 R. Some random positions are as bright in Hα, but have bright [N II] and [S II], undetected here at +50 km s⁻¹; Hα lies 0.11 ± 0.04 R above their prediction, exceeding all random positions. However, Hα tracks Earth's motion (+48 ± 8 km s⁻¹ in December–February, +28 ± 9 km s⁻¹ in March), so residual night-sky emission cannot be excluded; fitting geocoronal Hα jointly leaves 0.11 ± 0.04 R at +50 km s⁻¹. KCWI confirms only [O III]: λ5007 at 0.22 ± 0.04 R (calibration included; 14.5σ with all eight sky exposures, 4–16σ and 0.16–0.27 R for other choices) and λ4959 at 4.6σ. The [O III] velocity is +50 ± 8 (KCWI) and +52 ± 15 km s⁻¹ (DESI); DESI Hα is +39 ± 10 km s⁻¹.
+DESI shows oxygen light within 12' of the star, about twice as bright as at any of the random places. Keck shows the same line at the same velocity, about +50 km/s. DESI also shows hydrogen light of similar brightness, but I cannot rule out that it is leftover glow from Earth's own atmosphere.
 
 ## Discussion
-Velocity does not tie the gas to the star: The ordinary ionized gas south of the star has nearly the same radial velocity (+47 ± 8 km s⁻¹ in Hα) as the emission around PG 1159-035 and as the star itself. The nature of NOY J1201.7-0345 remains uncertain; velocity alone cannot link it to the star given the similar southern-gas velocity. Possibly centered on the star, with [O III] as strong as Hα, it is a candidate planetary nebula. Against this (Frew & Parker 2010), Hα is 9 times below the empirical lower planetary-nebula surface-brightness limit, its radius is 2.1 pc (most are < 1.5 pc), and its uniform-sphere electron density is 0.4 cm⁻³ (typically > 1 cm⁻³). Alternatively, it may be star-ionized interstellar gas, as around other hot white dwarfs (Frew & Parker 2010); the star emits more than 100 times the ionizing photons needed.
+The glow could be a very old planetary nebula, interstellar gas that this star lights up, or gas that only lies in the same direction. For a planetary nebula it would be unusually large, thin, and dim. Its velocity matches the star, but ordinary gas south of the star moves at nearly the same speed, so that settles nothing. A deep image in oxygen light, showing its shape, would be the next step.
 
 ## Data, code, and AI disclosure
 https://doi.org/10.5281/zenodo.25782573
 
 AI tools (Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon) were used for data search, analysis, code, figures and tables, and English text. The author conceived the study, directed their use, and takes full responsibility for its content.
+
+## Corrections
+- 2026-12-31: Rewrote the text in plainer, shorter English. No measured value changed; the full details are in the Zenodo record.
