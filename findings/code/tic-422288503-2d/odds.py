@@ -1,0 +1,16 @@
+"""False-planet odds of TIC 422288503 with TRICERATOPS (Giacalone et al. 2021, "pip install triceratops").   odds.py [RUNS] [FIRST SEED] [N]
+Reads folded_light_curve.csv (light of this star alone), settings.json, stars.csv (TESS Input Catalog) and background.csv (Gaia stars within 0.18 degrees plus an invented fainter tail, because the TRILEGAL model of the sky did not answer).
+The pixels exclude any source further than 1.5 arcsec from the star; closer in, the Pan-STARRS i-band limits count (0.5 magnitudes taken off, to be on the safe side)."""
+import os; os.environ.setdefault('NUMBA_NUM_THREADS', '2')
+import csv, json, sys, warnings, numpy as np, pandas as pd; warnings.filterwarnings('ignore'); from scipy.special import logsumexp; import triceratops.triceratops as tr; from pytransit import QuadraticModel
+if not hasattr(QuadraticModel, 'evaluate_pv'): QuadraticModel.evaluate_pv = lambda s, p, ldc, copy=True: s.evaluate(p[:, 0].copy(), ldc, *[p[:, i].copy() for i in range(1, 7)])          # renamed in newer PyTransit
+D = os.path.dirname(os.path.abspath(__file__)); os.chdir(D); Q = json.load(open('settings.json')); a = [int(x) for x in sys.argv[1:]] + [6, 0, 200000][len(sys.argv) - 1:]; runs, first, N = a
+L = list(csv.DictReader(open('folded_light_curve.csv'))); x, y, e = (np.array([float(r[k]) for r in L]) for k in ('hours', 'flux_change_ppm', 'error_ppm')); x, y = x / 24, 1 + 1e-6 * y
+out = abs(x) > 1.5 * Q['hours'] / 24; s = 1e-6 * max(np.median(e), 1e6 * y[out].std()); i = abs(x) < min(.25, Q['P'] * .45); x, y = x[i], y[i]
+r3 = Q['r3']; q = [(r, m) for r, m in Q['limit'] if r < r3]; open('limit.txt', 'w').write('0.0,0.0\n0.5,0.0\n' + ''.join(f'{r},{m}\n' for r, m in q) + f'{r3},{q[-1][1]}\n{r3 + .01},20\n6.0,20\n')
+T = tr.target.__new__(tr.target); S = pd.read_csv('stars.csv'); S['fluxratio'] = 0.; S['tdepth'] = 0.; S.loc[0, 'fluxratio'] = 1.; S.loc[0, 'tdepth'] = float(1 - np.sort(y)[:3].mean()); S.loc[0, ['mass', 'rad']] = [Q['M'], Q['R']]; S.loc[0, 'Teff'] = Q['Teff']
+for k, v in dict(ID=Q['tic'], mission='Kepler', sectors=np.array([]), search_radius=8, N_pix=18, background_population_source='gaia', trilegal_fname='background.csv', trilegal_url=None, stars=S, TESS_images=[], col0s=[], row0s=[], pix_coords=[]).items(): setattr(T, k, v)
+Z = []
+for seed in range(first, first + runs): np.random.seed(seed); T.calc_probs(time=x, flux_0=y, flux_err_0=s, P_orb=Q['P'], contrast_curve_file='limit.txt', filt='TESS', N=N, parallel=True, verbose=0, exptime=.0204335, nsamples=7); Z.append(T.lnZ.copy())
+Z = np.array(Z); K = T.probs.scenario.values.astype(str); own = np.isin(K, ['TP', 'PTP', 'DTP']); any_ = own | np.isin(K, ['STP', 'BTP']); A = logsumexp(Z, axis=0); p = np.exp(A - logsumexp(A)); one = np.array([1 - np.exp(logsumexp(z[own]) - logsumexp(z)) for z in Z])
+print(f'{runs} runs of {N}; error per bin {1e6 * s:.0f} ppm; pixels exclude sources beyond {r3} arcsec'); print(f'not a planet of this star: {1 - p[own].sum():.4f}; single runs {one.min():.4f} to {one.max():.4f}'); print(f'no planet at all: {1 - p[any_].sum():.4f}'); print('cases above 0.0005:', ', '.join(f'{b} {v:.4f}' for v, b in sorted(zip(p, K), reverse=True) if v > 5e-4)); print('lnZ of the first run:', dict(zip(K, Z[0].round(4).tolist())))

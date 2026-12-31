@@ -1,0 +1,21 @@
+candidate: {'first': (11.13, 2.42657, 11.55, 1.0), 'second': (11.88, 2.42727, 11.2, 1.0), 'same': True, 'PASS': True}
+
+FAKE planets (S 10 to 20, 1.5 to 6 d): 120 tested, light made again as in the search for 120; pass 110 of 120 = 92% (95% range 85 to 96%)
+   S 10 to 12: pass 26 of 33 = 79% (95% range 61 to 91%); same period in both halves 30
+   S 12 to 14: pass 35 of 36 = 97% (95% range 85 to 100%); same period in both halves 35
+   S 14 to 17.5: pass 32 of 34 = 94% (95% range 80 to 99%); same period in both halves 32
+   S 17.5 to 20.1: pass 17 of 17 = 100% (95% range 80 to 100%); same period in both halves 17
+
+down: 2825 light curves, 2825 different; pass 61, on quiet stars 2 | strongest blind signal in one half, quiet stars [17.58, 14.89, 11.83, 10.18] | strongest at predicted times [9.06, 8.49, 8.38, 8.15]
+mix0: 2825 light curves, 2825 different; pass 0, on quiet stars 0 | strongest blind signal in one half, quiet stars [147.12, 94.13, 79.6, 59.38] | strongest at predicted times [4.75, 4.28, 4.15, 3.95]
+mix1: 2825 light curves, 2825 different; pass 0, on quiet stars 0 | strongest blind signal in one half, quiet stars [151.09, 89.49, 88.55, 55.78] | strongest at predicted times [5.35, 4.77, 4.7, 4.64]
+real: 2825 light curves, 2825 different; pass 71, on quiet stars 8 | strongest blind signal in one half, quiet stars [138.8, 95.03, 94.09, 60.11] | strongest at predicted times [20.88, 20.57, 15.16, 13.75]
+      3610124216509094528 C 17 blind [11.13, 2.42657, 11.55] [11.88, 2.42727, 11.2] own S 15.932 other sign 5.18 quiet   (this candidate)
+
+Noise chance of the whole search (2825 light curves; 3.00 searches of chance light):
+   found in the first half, repeated in the second: blind S 11.13 or more 105 times (all stars 168), upper end 41.16 per search; S 11.55 or more at the predicted times 20 of 8475, upper end 3.4e-03; product, upper end 1.4e-01 chance signals per search
+      the same with quiet stars in both factors (a noisy star can never become a candidate): S 11.55 or more at the predicted times 0 of 7054, upper end 4.2e-04; product, upper end 1.7e-02
+   found in the second half, repeated in the first: blind S 11.88 or more 29 times (all stars 77), upper end 13.18 per search; S 11.2 or more at the predicted times 22 of 8475, upper end 3.7e-03; product, upper end 4.9e-02 chance signals per search
+      the same with quiet stars in both factors (a noisy star can never become a candidate): S 11.2 or more at the predicted times 0 of 7018, upper end 4.3e-04; product, upper end 5.6e-03
+Second way, whole campaign at once (S 15.932): upside-down light gives 16 clean signals of 5 and more dips on quiet stars above S 8, strongest 9.58; they fall by a factor e every 0.75 (upper end 1.19); carried on to S 15.932: 3.9e-04, upper end 3.1e-02 chance signals per search. Scrambled light, ten searches: strongest 0.00
+The other stars are counted here but not named.

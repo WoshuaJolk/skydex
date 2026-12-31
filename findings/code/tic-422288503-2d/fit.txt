@@ -1,0 +1,12 @@
+best [2.42763000e+00 3.34878704e+03 7.55000000e-02 0.00000000e+00
+ 7.83483000e+00] chi2 gained -262.6
+P (d): 2.42768  (2.42748 to 2.42787)
+T0 (BJD_TDB - 2457000): 1181.79  (1181.78 to 1181.79)
+size ratio: 0.075727  (0.0728893 to 0.0784588)
+impact b: 0.191149  (0.05625 to 0.355836)
+density (Suns): 7.53012  (6.54761 to 8.52993)
+first to last contact (h): 1.30649  (1.24908 to 1.36604)
+size (Earth): 2.82643  (2.67165 to 2.98388)
+light received (Earth = 1): 19.1056  (19.1036 to 19.1077)
+orbit / star radius: 14.8991  (14.2203 to 15.5315)
+light of the star in the weights 1.06 x Gaia; 0.9 in the image fit; density expected 8.1 +- 1.2

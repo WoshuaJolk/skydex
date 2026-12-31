@@ -1,0 +1,3 @@
+C17: 541 other stars on this clock: strongest [(3.2, 'another star'), (3.1, 'another star'), (3.1, 'another star'), (2.9, 'another star')], above 4: 0, scatter 0.96; this star 16.1
+   same clock at other phases in this star: strongest 2.5, upside down 2.8
+   dips (day, hours after the firing before, hours before the next): [(3348.79, 2.6, 3.3), (3351.21, 2.0, 3.9), (3353.64, 1.4, 4.5), (3356.07, 0.8, 5.0), (3358.5, 0.3, 5.6), (3360.93, 5.6, 0.3), (3363.35, 5.0, 6.8), (3365.78, 10.3, 1.5), (3368.21, 3.8, 25.6), (3370.64, 15.0, 20.3), (3373.06, 20.3, 15.1), (3375.49, 37.3, 9.8), (3377.92, 1.4, 22.1), (3380.35, 0.8, 5.0)]

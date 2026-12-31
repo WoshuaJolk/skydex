@@ -1,0 +1,7 @@
+Light of all pixels around the star, made with the program of an earlier search (SFF and EVEREST type), at the times of the dips:
+other effort's program, 1.5 h: dip 4624 (its own units), S 13.6, dips 26
+other effort's program, 2.4 h: dip 3043 (its own units), S 11.1, dips 27
+other effort's program, 3.6 h: dip 2079 (its own units), S 9.0, dips 27
+other effort's program, 5.0 h: dip 1348 (its own units), S 6.7, dips 27
+SFF type: in the dips -5007 +- 298 ppm of all light in the aperture (16.8 sigma); other phases -2.7 to 1.5
+EVEREST type: in the dips -4866 +- 254 ppm of all light in the aperture (19.1 sigma); other phases -2.7 to 2.4

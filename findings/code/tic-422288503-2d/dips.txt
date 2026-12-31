@@ -1,0 +1,9 @@
+Gaia DR3 3610124216509094528 C17: G 17.12, 0.32 Suns, 196 pc, RUWE 1.03, BP-RP 2.93; target EPIC 212512256 Kp 13.8 at 17.8"; own light found 0.90 of Gaia's, all light in the weights 1.06
+dips (day, ppm, +-): [(3348.79, 6439, 2103), (3351.21, 7667, 2221), (3353.64, 6972, 2209), (3356.07, 2654, 2047), (3358.5, 7345, 2891), (3360.93, 6874, 2823), (3363.35, 7916, 2251), (3365.78, 1495, 2318), (3368.21, 8445, 2125), (3370.64, 3968, 2053), (3373.06, 10887, 2220), (3375.49, 10384, 2465), (3377.92, 10843, 2305), (3380.35, 8737, 2023), (3382.78, 10248, 2901), (3385.2, 4433, 3037)]
+mean depth 7057 +- 440 | even, odd [(7597, 615), (6492, 629)] | strength at 1, 1.5, 2.4, 3.6 h [16.1, 15.4, 12.7, 9.7]
+strongest other dip in phase: 0.76 S 2.6 ; at half phase -1.8
+which star loses the light (43 pixels, chi2 without dip 335; best free place 48 at 0.6" from the star):
+   chi2 59.9 THIS STAR 0.0" away, light lost 12.0 +- 0.7 e/s = 0.72% of its light
+   chi2 331.0 G 15.0 17.4" away, light lost -0.9 +- 0.5 e/s = -0.01% of its light
+   chi2 331.3 G 14.2 18.0" away, light lost -1.2 +- 0.7 e/s = -0.0% of its light
+size about 2.6 Earth radii (light of the neighbours already taken out), light received 18.38 x Earth, central crossing 1.2 h, dip 1.0 h

@@ -1,0 +1,7 @@
+   TIC 422288503 r: average leftover within 4 arcsec 0.0283 of the peak; the clean comparison stars 0.0072 to 0.0140
+TIC 422288503 r: 10 comparison stars; width of the image 1.32"; star 0.37" from the given place; left over (east, north, sigma, magnitudes fainter): [] | neighbour seen at 3 sigma if at most so many mag fainter: [(0.7, 2.8), (1.0, 2.9), (1.3, 3.5), (1.7, 3.8), (2.2, 4.1), (3.0, 4.2)]
+   TIC 422288503 i: average leftover within 4 arcsec 0.0040 of the peak; the clean comparison stars 0.0046 to 0.0079
+TIC 422288503 i: 10 comparison stars; width of the image 1.29"; star 0.39" from the given place; left over (east, north, sigma, magnitudes fainter): [] | neighbour seen at 3 sigma if at most so many mag fainter: [(0.7, 3.0), (1.0, 3.1), (1.3, 3.8), (1.7, 4.5), (2.2, 5.3), (3.0, 5.6)]
+   TIC 422288503 z: average leftover within 4 arcsec 0.0426 of the peak; the clean comparison stars 0.0037 to 0.0090
+TIC 422288503 z: 10 comparison stars; width of the image 1.02"; star 0.39" from the given place; left over (east, north, sigma, magnitudes fainter): [] | neighbour seen at 3 sigma if at most so many mag fainter: [(0.7, 3.0), (1.0, 3.7), (1.3, 4.3), (1.7, 5.0), (2.2, 5.5), (3.0, 5.8)]
+Middle of the star image after the subtraction: at most 4% (r), 3% (i) and 6% (z) of the peak is left, without a separate source. In z the image of the star is evenly somewhat broader than the comparison stars (centre too low, ring at 0.5" too high); in i it has the same shape as they have.

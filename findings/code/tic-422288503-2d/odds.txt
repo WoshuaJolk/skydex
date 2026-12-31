@@ -1,0 +1,10 @@
+6 runs of 200000; error per bin 767 ppm; pixels exclude sources beyond 1.5 arcsec
+not a planet of this star: 0.0077; single runs 0.0050 to 0.0105
+no planet at all: 0.0006
+cases above 0.0005: TP 0.9013, PTP 0.0894, STP 0.0072, DTP 0.0016
+lnZ of the first run: {'TP': -32.5062, 'EB': -88.54, 'EBx2P': -41.5607, 'PTP': -34.7289, 'PEB': -83.634, 'PEBx2P': -48.6559, 'STP': -37.068, 'SEB': -93.3271, 'SEBx2P': -48.4171, 'DTP': -38.8384, 'DEB': -98.98, 'DEBx2P': -62.5585, 'BTP': -43.9146, 'BEB': -45.4893, 'BEBx2P': -41.4722}
+2 runs of 600000; error per bin 767 ppm; pixels exclude sources beyond 1.5 arcsec
+not a planet of this star: 0.0079; single runs 0.0077 to 0.0080
+no planet at all: 0.0004
+cases above 0.0005: TP 0.8958, PTP 0.0947, STP 0.0075, DTP 0.0016
+lnZ of the first run: {'TP': -32.4057, 'EB': -91.8518, 'EBx2P': -41.8649, 'PTP': -34.6537, 'PEB': -88.7701, 'PEBx2P': -43.6578, 'STP': -37.1724, 'SEB': -89.6577, 'SEBx2P': -40.6972, 'DTP': -38.7507, 'DEB': -97.7311, 'DEBx2P': -48.2834, 'BTP': -43.9791, 'BEB': -43.6331, 'BEBx2P': -41.7528}
