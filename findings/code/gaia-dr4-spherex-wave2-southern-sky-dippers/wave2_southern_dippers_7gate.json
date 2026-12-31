@@ -1,0 +1,722 @@
+{
+  "version": "wave2-v1.0",
+  "branch": "wave2/southern-sky-unsupervised",
+  "bundle_id": "gaia-dr4-spherex-wave2-southern-sky-dippers",
+  "n_stars": 4,
+  "stars": [
+    {
+      "source_id": 5540986034983495040,
+      "designation_2mass": "2MASS J08095200-3822390",
+      "ra_deg": 122.466635,
+      "dec_deg": -38.377493,
+      "l_deg": 255.254,
+      "b_deg": -2.807,
+      "parallax_mas": 0.6942,
+      "parallax_over_error": 26.55,
+      "distance_pc": 1440.5,
+      "ruwe": 1.02,
+      "g_mag": 16.38,
+      "bp_rp": 2.033,
+      "abs_mag_g": 5.587,
+      "abs_mag_g0_ccm89": 1.959,
+      "abs_mag_k0_ccm89": 1.105,
+      "teff_gaia_k": 5086.5,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.995,
+        "skewness_mag_g_fov": 2.281,
+        "abbe_mag_g_fov": 0.098,
+        "classifier_best_class": "YSO"
+      },
+      "simbad_10arcsec": [],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {
+        "anti_correlated_seesaw_variability": {
+          "optical_plunge_mjd": 58834.0,
+          "optical_plunge_g_mag": 1.58,
+          "neowise_pre_dip_w1_mag": 12.155,
+          "neowise_pre_dip_w2_mag": 11.795,
+          "neowise_bright_peak_w1_mag": 11.622,
+          "neowise_bright_peak_w1_mjd": 58798.9,
+          "neowise_bright_peak_w2_mag": 11.078,
+          "neowise_bright_peak_w2_mjd": 58956.3,
+          "w1_brightening_mag": 0.533,
+          "w2_brightening_mag": 0.717,
+          "interpretation": "Classic anti-correlated optical-fading / mid-IR brightening ('seesaw') inner-disk wall scale-height puffing."
+        }
+      },
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 7,
+          "baseline_mag": 17.436,
+          "d2_mag": 1.561,
+          "dmax_mag": 1.58,
+          "deepest_mjd": 58836.0
+        },
+        "i": {
+          "n_epochs": 12,
+          "baseline_mag": 15.697,
+          "d2_mag": 1.138,
+          "dmax_mag": 1.407,
+          "deepest_mjd": 59119.0
+        },
+        "r": {
+          "n_epochs": 11,
+          "baseline_mag": 16.524,
+          "d2_mag": 1.356,
+          "dmax_mag": 1.379,
+          "deepest_mjd": 58836.0
+        },
+        "z": {
+          "n_epochs": 11,
+          "baseline_mag": 15.2,
+          "d2_mag": 0.928,
+          "dmax_mag": 1.199,
+          "deepest_mjd": 59119.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 21,
+        "w1_d2_mag": 0.353,
+        "w1_dmax_mag": 0.357,
+        "w2_dmax_mag": 0.5,
+        "w1_w2_med": 0.418
+      },
+      "tess_mast": {
+        "n_sectors": 0,
+        "n_binned_epochs": 0,
+        "d2_mag": null,
+        "dmax_mag": null
+      },
+      "ir_photometry": {
+        "j_mag": 13.673,
+        "h_mag": 12.824,
+        "ks_mag": 12.422,
+        "catwise_w1_w2": 0.371,
+        "allwise_w1_w3": 2.819,
+        "allwise_w1_w4": 4.577
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 415,
+        "n_valid_channels": 68,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            2.1,
+            1.78
+          ],
+          "centroid_px": [
+            2.06,
+            1.86
+          ],
+          "centroid_offset_arcsec": 0.54,
+          "brightest_pixel_offset_arcsec": 1.52,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 307.45896848374423,
+          "t_dust_k": 950.2628237502022,
+          "f_dust_3p5_ratio": 0.5435227521835823,
+          "tau_305": -0.00425813721258478,
+          "z_305": -0.0846348687806183,
+          "z_pah_329": -1.4452937603745832,
+          "tau_427": -0.026781973911284045,
+          "z_427": -0.4419562954033822,
+          "teff_fit_k": 4994.230765994174,
+          "teff_h0_k": 2342.206054114092,
+          "teff_h1_k": 4994.230765994174,
+          "av_fit_h0": 5.828968143602911e-13,
+          "av_fit_h1": 4.5979578933315945,
+          "a_star_h0": 5.9700874326353865,
+          "a_star_h1": 11.408617858530638,
+          "a_dust_h1": 0.17736702265981638,
+          "chi2_h0": 474.2730780158279,
+          "chi2_h1": 158.59236180373705
+        },
+        "sed_noav": {
+          "n_sed_pts": 73,
+          "delta_bic_dust": 268.8707039080005,
+          "t_dust_k": 769.2832146158464,
+          "f_dust_3p5_ratio": 0.3285647222948872,
+          "tau_305": -0.00425813721258478,
+          "z_305": -0.0846348687806183,
+          "z_pah_329": -1.4452937603745832,
+          "tau_427": -0.029876437625860737,
+          "z_427": -0.49371825226623267,
+          "teff_fit_k": 2569.582488389061,
+          "teff_h0_k": 2342.20607864227,
+          "teff_h1_k": 2569.582488389061,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 5.9700874613898876,
+          "a_star_h1": 5.336977464602037,
+          "a_dust_h1": 0.03176420127419553,
+          "chi2_h0": 474.27307801580747,
+          "chi2_h1": 197.1806263794603
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": 5.092
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 13,
+        "n_with_dip_overlap": 13,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.0417,
+        "spherex_ism_controls_dense_d4": []
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_01_5540986034983495040_uncatalogued_deep_dipper.jpg"
+    },
+    {
+      "source_id": 5875610269978669952,
+      "designation_2mass": "2MASS J15244505-6101328",
+      "ra_deg": 231.187688,
+      "dec_deg": -61.025813,
+      "l_deg": 320.448,
+      "b_deg": -3.48,
+      "parallax_mas": 1.1368,
+      "parallax_over_error": 129.81,
+      "distance_pc": 879.7,
+      "ruwe": 1.0213,
+      "g_mag": 13.502,
+      "bp_rp": 1.427,
+      "abs_mag_g": 3.78,
+      "abs_mag_g0_ccm89": 2.329,
+      "abs_mag_k0_ccm89": 0.215,
+      "teff_gaia_k": 5167.8,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.474,
+        "skewness_mag_g_fov": 1.274,
+        "abbe_mag_g_fov": 0.387,
+        "classifier_best_class": "None"
+      },
+      "simbad_10arcsec": [
+        [
+          "UCAC4 145-173360",
+          "*",
+          231.18770990098375,
+          -61.025793153869714,
+          0.08101388601901818
+        ]
+      ],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {
+        "faint_neighbor_and_mir_offset_note": "Closest Gaia neighbor lies at 1.93 arcsec (Gaia DR4 5875610269965353984, G=20.79, delta_G=7.29 mag; 0 bright neighbors <6 arcsec). The 0.40 mag mid-IR variability (W1_dmax=0.399, W2_dmax=0.415 mag) accounts for the epoch flux offset between AllWISE (2010) and SPHEREx DR1 (2025-2026)."
+      },
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 5,
+          "baseline_mag": 14.147,
+          "d2_mag": 0.049,
+          "dmax_mag": 0.193,
+          "deepest_mjd": 58238.0
+        },
+        "i": {
+          "n_epochs": 3,
+          "baseline_mag": 13.011,
+          "d2_mag": 0.049,
+          "dmax_mag": 0.07,
+          "deepest_mjd": 59303.0
+        },
+        "u": {
+          "n_epochs": 8,
+          "baseline_mag": 16.341,
+          "d2_mag": 0.368,
+          "dmax_mag": 0.386,
+          "deepest_mjd": 59313.0
+        },
+        "v": {
+          "n_epochs": 8,
+          "baseline_mag": 15.977,
+          "d2_mag": 0.384,
+          "dmax_mag": 0.454,
+          "deepest_mjd": 59313.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 21,
+        "w1_d2_mag": 0.203,
+        "w1_dmax_mag": 0.399,
+        "w2_dmax_mag": 0.415,
+        "w1_w2_med": 0.382
+      },
+      "tess_mast": {
+        "n_sectors": 2,
+        "n_binned_epochs": 190,
+        "d2_mag": 0.099,
+        "dmax_mag": 0.104
+      },
+      "ir_photometry": {
+        "j_mag": 11.473,
+        "h_mag": 10.691,
+        "ks_mag": 10.146,
+        "catwise_w1_w2": 0.319,
+        "allwise_w1_w3": 2.123,
+        "allwise_w1_w4": 3.735
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 291,
+        "n_valid_channels": 71,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            1.7,
+            1.6
+          ],
+          "centroid_px": [
+            1.71,
+            1.63
+          ],
+          "centroid_offset_arcsec": 0.22,
+          "brightest_pixel_offset_arcsec": 3.01,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 76,
+          "delta_bic_dust": 342.2385719100447,
+          "t_dust_k": 1615.453760947108,
+          "f_dust_3p5_ratio": 1.2134719203243418,
+          "tau_305": -0.020537324737433037,
+          "z_305": -0.4140035584041693,
+          "z_pah_329": 0.16515989007576126,
+          "tau_427": 0.026645099783595208,
+          "z_427": 0.4363795751888635,
+          "teff_fit_k": 5015.705112256174,
+          "teff_h0_k": 2763.6471338696283,
+          "teff_h1_k": 5015.705112256174,
+          "av_fit_h0": 5.982550205014492e-14,
+          "av_fit_h1": 1.8392277302107614,
+          "a_star_h0": 54.24155213892055,
+          "a_star_h1": 50.154609844978005,
+          "a_dust_h1": 11.998658917282366,
+          "chi2_h0": 502.5402654595002,
+          "chi2_h1": 151.8923083106736
+        },
+        "sed_noav": {
+          "n_sed_pts": 76,
+          "delta_bic_dust": 327.96024894615607,
+          "t_dust_k": 1486.534033112215,
+          "f_dust_3p5_ratio": 0.9924786598529637,
+          "tau_305": -0.020537324737433037,
+          "z_305": -0.4140035584041693,
+          "z_pah_329": 0.16515989007576126,
+          "tau_427": 0.026420125623303137,
+          "z_427": 0.43274270899201495,
+          "teff_fit_k": 3507.2619713024196,
+          "teff_h0_k": 2763.6471098116326,
+          "teff_h1_k": 3507.2619713024196,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 54.241552720384426,
+          "a_star_h1": 37.97983431002407,
+          "a_dust_h1": 7.882886665180619,
+          "chi2_h0": 502.5402654594935,
+          "chi2_h1": 166.17063127455546
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": 1.927
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 14,
+        "n_with_dip_overlap": 14,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.034,
+        "spherex_ism_controls_dense_d4": []
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_02_5875610269978669952_quadruple_archive_unclass.jpg"
+    },
+    {
+      "source_id": 6731268601100885888,
+      "designation_2mass": "2MASS J19000157-3637054",
+      "ra_deg": 285.006583,
+      "dec_deg": -36.61833,
+      "l_deg": 0.119,
+      "b_deg": -17.382,
+      "parallax_mas": 6.4345,
+      "parallax_over_error": 675.3,
+      "distance_pc": 155.4,
+      "ruwe": 1.0241,
+      "g_mag": 12.997,
+      "bp_rp": 2.226,
+      "abs_mag_g": 7.039,
+      "abs_mag_g0_ccm89": 3.505,
+      "abs_mag_k0_ccm89": 2.981,
+      "teff_gaia_k": 6304.5,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.473,
+        "skewness_mag_g_fov": 1.962,
+        "abbe_mag_g_fov": 0.317,
+        "classifier_best_class": "YSO"
+      },
+      "simbad_10arcsec": [
+        [
+          "2MASS J19000157-3637054",
+          "TT*",
+          285.00655982849,
+          -36.61819729296,
+          0.4824140687848255
+        ]
+      ],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {
+        "framing": "First quadruple-archive (Gaia DR4 + SkyMapper DR4 + MAST TESS + NEOWISE-R) optical/IR dipper & SPHEREx DR1 characterization of ALMA Class II disk CrA-52",
+        "prior_art_alma_disk": {
+          "citation": "Cazzoletti et al. (2019, A&A 626, A11, DOI: 10.1051/0004-6361/201935273, arXiv:1904.02409)",
+          "designation": "CrA-52",
+          "spectral_type": "M1",
+          "teff_spec_k_approx": 3700,
+          "alma_1p3mm_flux_mjy": 1.95,
+          "alma_1p3mm_flux_err_mjy": 0.17,
+          "dust_mass_mearth": 1.43,
+          "dust_mass_err_mearth": 0.12,
+          "disk_major_minor_arcsec": "0.404 +/- 0.023 x 0.29 +/- 0.012",
+          "disk_pa_deg": 70.0
+        },
+        "teff_av_degeneracy_and_steam_caveat": "Gaia GSP-Phot teff_gaia_k=6304.5 K overestimates the spectroscopic M1 temperature (~3,700 K) due to optical Teff-Av degeneracy; ALMA 1.3 mm continuum (1.95 +/- 0.17 mJy) proves the Class II disk independently of Av, while M1 photospheric H2O steam near 2.7-3.0 um may contribute to the tentative 2.41 sigma 3.05 um dip (driven heavily by one low channel at 2.947 um: 51.91 +/- 0.23 mJy)."
+      },
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 10,
+          "baseline_mag": 14.196,
+          "d2_mag": 0.14,
+          "dmax_mag": 0.407,
+          "deepest_mjd": 58997.0
+        },
+        "i": {
+          "n_epochs": 9,
+          "baseline_mag": 12.222,
+          "d2_mag": 0.162,
+          "dmax_mag": 0.318,
+          "deepest_mjd": 58997.0
+        },
+        "r": {
+          "n_epochs": 13,
+          "baseline_mag": 13.282,
+          "d2_mag": 0.347,
+          "dmax_mag": 0.477,
+          "deepest_mjd": 58748.0
+        },
+        "u": {
+          "n_epochs": 13,
+          "baseline_mag": 16.193,
+          "d2_mag": 0.595,
+          "dmax_mag": 0.639,
+          "deepest_mjd": 59317.0
+        },
+        "v": {
+          "n_epochs": 12,
+          "baseline_mag": 16.02,
+          "d2_mag": 0.374,
+          "dmax_mag": 0.598,
+          "deepest_mjd": 59317.0
+        },
+        "z": {
+          "n_epochs": 10,
+          "baseline_mag": 11.771,
+          "d2_mag": 0.095,
+          "dmax_mag": 0.263,
+          "deepest_mjd": 58997.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 20,
+        "w1_d2_mag": 0.152,
+        "w1_dmax_mag": 0.152,
+        "w2_dmax_mag": 0.178,
+        "w1_w2_med": 0.377
+      },
+      "tess_mast": {
+        "n_sectors": 2,
+        "n_binned_epochs": 176,
+        "d2_mag": 0.321,
+        "dmax_mag": 0.33
+      },
+      "ir_photometry": {
+        "j_mag": 10.82,
+        "h_mag": 9.993,
+        "ks_mag": 9.449,
+        "catwise_w1_w2": 0.426,
+        "allwise_w1_w3": 2.643,
+        "allwise_w1_w4": 4.478
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 241,
+        "n_valid_channels": 66,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            2.46,
+            1.99
+          ],
+          "centroid_px": [
+            2.4,
+            2.04
+          ],
+          "centroid_offset_arcsec": 0.48,
+          "brightest_pixel_offset_arcsec": 2.81,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 68,
+          "delta_bic_dust": 71.37636761586006,
+          "t_dust_k": 654.6252286634979,
+          "f_dust_3p5_ratio": 0.08122682851022982,
+          "tau_305": 0.12825622399971456,
+          "z_305": 2.4055717079803207,
+          "z_pah_329": -0.6863482422485595,
+          "tau_427": -0.008217229009030526,
+          "z_427": -0.13725779858331058,
+          "teff_fit_k": 6425.249632196195,
+          "teff_h0_k": 5328.418853828498,
+          "teff_h1_k": 6425.249632196195,
+          "av_fit_h0": 4.142117339429102,
+          "av_fit_h1": 4.478852651676993,
+          "a_star_h0": 224.46306637800424,
+          "a_star_h1": 224.28209717238227,
+          "a_dust_h1": 0.05125208751334747,
+          "chi2_h0": 301.83520206575,
+          "chi2_h1": 222.444168079425
+        },
+        "sed_noav": {
+          "n_sed_pts": 68,
+          "delta_bic_dust": 11.957251987618235,
+          "t_dust_k": 440.3027959778364,
+          "f_dust_3p5_ratio": 0.01835887747048498,
+          "tau_305": 0.12825622399971456,
+          "z_305": 2.4055717079803207,
+          "z_pah_329": -0.6863482422485595,
+          "tau_427": -0.006861191330326233,
+          "z_427": -0.11452981594377278,
+          "teff_fit_k": 2910.1871844348434,
+          "teff_h0_k": 2859.5635940367642,
+          "teff_h1_k": 2910.1871844348434,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 105.27445516895945,
+          "a_star_h1": 102.59833013557964,
+          "a_dust_h1": 0.0003277457880811239,
+          "chi2_h0": 352.855253569884,
+          "chi2_h1": 332.88333521180084
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": 7.353
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 14,
+        "n_with_dip_overlap": 13,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.0874,
+        "spherex_ism_controls_dense_d4": [
+          {
+            "source_id": 6731268493720814976,
+            "sep_arcmin": 0.96,
+            "n_d4_pts": 22,
+            "n305": 3,
+            "n329": 3,
+            "tau_305": -0.0424,
+            "z_305": -0.87,
+            "z_pah_329": 0.72
+          },
+          {
+            "source_id": 6731269077836385664,
+            "sep_arcmin": 2.043,
+            "n_d4_pts": 21,
+            "n305": 3,
+            "n329": 5,
+            "tau_305": -0.007,
+            "z_305": -0.14,
+            "z_pah_329": 0.2
+          },
+          {
+            "source_id": 6731268974757174400,
+            "sep_arcmin": 2.717,
+            "n_d4_pts": 22,
+            "n305": 5,
+            "n329": 4,
+            "tau_305": 0.0075,
+            "z_305": 0.15,
+            "z_pah_329": -0.36
+          }
+        ]
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_03_6731268601100885888_cra_h2o_ice_dipper.jpg"
+    },
+    {
+      "source_id": 5543419872695742208,
+      "designation_2mass": "2MASS J08281193-3454018",
+      "ra_deg": 127.049709,
+      "dec_deg": -34.900439,
+      "l_deg": 254.456,
+      "b_deg": 2.19,
+      "parallax_mas": 2.7438,
+      "parallax_over_error": 97.13,
+      "distance_pc": 364.5,
+      "ruwe": 0.9955,
+      "g_mag": 16.318,
+      "bp_rp": 2.895,
+      "abs_mag_g": 8.51,
+      "abs_mag_g0_ccm89": 4.891,
+      "abs_mag_k0_ccm89": 3.813,
+      "teff_gaia_k": 6704.8,
+      "gaia_variability": {
+        "range_mag_g_fov": 0.84,
+        "skewness_mag_g_fov": 3.199,
+        "abbe_mag_g_fov": 0.455,
+        "classifier_best_class": "YSO"
+      },
+      "simbad_10arcsec": [
+        [
+          "Gaia DR3 5543419872695742208",
+          "Y*?",
+          127.04975163606,
+          -34.90049132647,
+          0.22656587207702894
+        ]
+      ],
+      "prior_art_dec2026_hits": 0,
+      "referee_notes": {
+        "teff_av_degeneracy_note": "Gaia GSP-Phot teff_gaia_k=6704.8 K is Teff-Av degenerate against its cool red-dwarf CMD locus (M_G=8.51, BP-RP=2.90); the unreddened SPHEREx fit yields delta_bic_noAv=+457.0, proving the warm circumstellar disk is intrinsic regardless of Av."
+      },
+      "skymapper_dr4": {
+        "g": {
+          "n_epochs": 5,
+          "baseline_mag": 17.902,
+          "d2_mag": 0.161,
+          "dmax_mag": 0.427,
+          "deepest_mjd": 58835.0
+        },
+        "i": {
+          "n_epochs": 8,
+          "baseline_mag": 15.374,
+          "d2_mag": 0.232,
+          "dmax_mag": 0.846,
+          "deepest_mjd": 58855.0
+        },
+        "r": {
+          "n_epochs": 8,
+          "baseline_mag": 17.015,
+          "d2_mag": 0.251,
+          "dmax_mag": 0.337,
+          "deepest_mjd": 58835.0
+        },
+        "z": {
+          "n_epochs": 9,
+          "baseline_mag": 14.711,
+          "d2_mag": 0.212,
+          "dmax_mag": 0.759,
+          "deepest_mjd": 58855.0
+        }
+      },
+      "neowise_r": {
+        "n_visits": 21,
+        "w1_d2_mag": 0.162,
+        "w1_dmax_mag": 0.163,
+        "w2_dmax_mag": 0.251,
+        "w1_w2_med": 0.48
+      },
+      "tess_mast": {
+        "n_sectors": 0,
+        "n_binned_epochs": 0,
+        "d2_mag": null,
+        "dmax_mag": null
+      },
+      "ir_photometry": {
+        "j_mag": 13.242,
+        "h_mag": 12.522,
+        "ks_mag": 12.144,
+        "catwise_w1_w2": 0.496,
+        "allwise_w1_w3": 1.924,
+        "allwise_w1_w4": 4.133
+      },
+      "spherex_dr1": {
+        "n_exposures_total": 400,
+        "n_valid_channels": 73,
+        "wcs_centroid": {
+          "status": "ok",
+          "target_px": [
+            2.1,
+            2.05
+          ],
+          "centroid_px": [
+            2.07,
+            2.06
+          ],
+          "centroid_offset_arcsec": 0.24,
+          "brightest_pixel_offset_arcsec": 0.71,
+          "center_to_brightest_ratio": 1.0,
+          "peak_on_target": true
+        },
+        "sed_ccm89": {
+          "n_sed_pts": 75,
+          "delta_bic_dust": 553.0008147259787,
+          "t_dust_k": 930.1861126785964,
+          "f_dust_3p5_ratio": 0.6776005187883432,
+          "tau_305": 0.056671637084834095,
+          "z_305": 1.0736870135939904,
+          "z_pah_329": -0.8128121857132544,
+          "tau_427": -0.06024118423945715,
+          "z_427": -1.0113972858686862,
+          "teff_fit_k": 6657.39929346098,
+          "teff_h0_k": 2530.9074731345527,
+          "teff_h1_k": 6657.39929346098,
+          "av_fit_h0": 4.746905226057198e-13,
+          "av_fit_h1": 4.586577185770235,
+          "a_star_h0": 9.103486449823599,
+          "a_star_h1": 16.686541088080933,
+          "a_dust_h1": 0.2493689134008165,
+          "chi2_h0": 745.0501120786527,
+          "chi2_h1": 183.7005228128827
+        },
+        "sed_noav": {
+          "n_sed_pts": 75,
+          "delta_bic_dust": 457.00779464839644,
+          "t_dust_k": 769.4264133497793,
+          "f_dust_3p5_ratio": 0.4343866930858009,
+          "tau_305": 0.056671637084834095,
+          "z_305": 1.0736870135939904,
+          "z_pah_329": -0.8128121857132544,
+          "tau_427": -0.06331669742976333,
+          "z_427": -1.0645379602148106,
+          "teff_fit_k": 2860.988362811755,
+          "teff_h0_k": 2530.907464310689,
+          "teff_h1_k": 2860.988362811755,
+          "av_fit_h0": 0.0,
+          "av_fit_h1": 0.0,
+          "a_star_h0": 9.103486206051452,
+          "a_star_h1": 7.827557409900632,
+          "a_dust_h1": 0.05300062225724067,
+          "chi2_h0": 745.050112078644,
+          "chi2_h1": 279.69354289045634
+        }
+      },
+      "blends_20arcsec": {
+        "is_ir_contaminated_15arcsec": false,
+        "n_gaia_6arcsec_bright": 0,
+        "closest_gaia_sep_arcsec": 12.818
+      },
+      "field_controls_15": {
+        "archive": "SkyMapper_DR4",
+        "n_valid_lc": 13,
+        "n_with_dip_overlap": 13,
+        "n_coincident_dips": 0,
+        "median_control_p98_dm": 0.0331,
+        "spherex_ism_controls_dense_d4": []
+      },
+      "proof_plate": "findings_wave2/assets/wave2_proof_04_5543419872695742208_365pc_red_dwarf_disk.jpg"
+    }
+  ]
+}
