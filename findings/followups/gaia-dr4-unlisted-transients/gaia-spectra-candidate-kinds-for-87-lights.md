@@ -16,14 +16,14 @@ evidence:
   - label: Distances
     value: "28 of 28 agree with a measured galaxy beside the light. By chance it would be 12"
   - label: Could be something else
-    value: "Up to 46 of the 87 by this test alone. The distances speak against so many"
-  - label: Not explained
-    value: "34 look like type Ia among the 93 lights seen on two nights. By the test it should be about 14"
+    value: "Up to about 27 of the 87 by the tests alone. The distances speak against so many"
+  - label: Mostly explained
+    value: "34 look like type Ia among the 93 lights seen on two nights. A larger test on known lights gives about 36 if all were type Ia"
   - label: For the page's lists
     value: "Two dropped lights back in, probably a third. One of the 163 was reported in 2019. 461 more pass the name server check"
 reproduce:
   command: python3 findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/recount.py
-  data_inputs: "The attached tables and the entry's own catalog and logs are enough to count again. The spectra are public in Gaia DR4 (xp_epoch_spectra), the alerts at ALeRCE"
+  data_inputs: "The attached tables, the entry's own catalog and logs, and one table of our entry on 556 other lights are enough to count again. The spectra are public in Gaia DR4 (xp_epoch_spectra), the alerts at ALeRCE"
   files:
     - path: findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/galaxies.csv
       label: The numbers in the chart
@@ -43,6 +43,8 @@ reproduce:
       label: All ZTF alerts at six of the dropped lights, with their sign
     - path: findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/test.csv
       label: The test, 353 known lights and our word for each
+    - path: findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/two_nights.csv
+      label: Lights seen on two nights only, ours and the known ones of the larger test
     - path: findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/known-brightness.csv
       label: True brightness of known supernovae
     - path: findings/followups/gaia-dr4-unlisted-transients/code/gaia-spectra-candidate-kinds-for-87-lights/programs/rule.py
@@ -116,8 +118,8 @@ The programs, the rule and the marks were fixed before we read the first of thes
 
 ## What this can't show
 
-- **By the test alone, up to 46 of the 87 could be something else.** None of the 17 other lights that we could read passed as a supernova. That still allows up to 16 in 100, and 16 in 100 of 288 lights are 46. The distances speak against so many: 28 of 28 agree, and by chance it would be 12.
-- **There are more type Ia than our test can explain.** Of the 93 lights that Gaia saw on two nights only, 34 look like type Ia and none like core collapse. By the test we would expect about 14, even if all 93 were type Ia. We know only part of the reason: the real nights lie closer together, and less light of the galaxy mixes in. The distances agree for 11 of 11, and 7 of these 11 reach -18.5. So it's unlikely that all 34 are core collapses, but some could be: by their brightness up to about four in ten.
+- **By the tests alone, up to about 27 of the 87 could be something else.** In [a later, larger test](https://skydex.org/candidate-kinds-for-556-untyped-lights) with the same programs we read 57 more lights that are known to be no supernovae. None of them passed as a supernova. But 44 of the 57 were brighter than magnitude 18, and most lights here are fainter. Of the known ones that faint we could read 30, 13 there and 17 in our own test, and none passed. That still allows up to 9.5 in 100, and 9.5 in 100 of 288 lights are 27. The distances speak against so many: 28 of 28 agree, and by chance it would be 12. Seven doubtful lights of the larger test aren't counted here. A star list calls them variable stars, but they did pass as supernovae. Two of them lie inside a galaxy, so there the list is probably wrong. Counting the three faint ones among the seven would change the number only a little, to about 25 or 30. (Until 31 December 2026 this point said up to 46.)
+- **The many type Ia are mostly explained.** Of the 93 lights that Gaia saw on two nights only, 34 look like type Ia and none like core collapse. By our first test we expected about 14, even if all 93 were type Ia. That test was too hard, because we had dimmed the known lights. In the larger one they were left as Gaia saw them. By it, about 36 of the 93 would look like type Ia if all of them were. If we match our lights with the known ones by brightness alone, it is 27. But Gaia passed more often over ours. That makes their spectra clearer, and the 36 count it in. We made this comparison after we knew the answer. The distances agree for 11 of 11, and 7 of these 11 reach -18.5. So it's unlikely that all 34 are core collapses, but some could be: by their brightness up to 38 in 100.
 - **201 lights stay unclear, and that says nothing against them.** In the test three of four known supernovae stayed unclear, too.
 - **418 of the 794 are fainter than magnitude 19.** We didn't read them here.
 - One of the nine core collapse candidates may be a type Ia. In the test that happened to one of 150, and its distance still agreed.

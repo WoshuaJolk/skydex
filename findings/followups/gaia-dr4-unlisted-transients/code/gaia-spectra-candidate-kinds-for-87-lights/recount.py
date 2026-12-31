@@ -1,9 +1,11 @@
-"""Counts every number of the follow-up again from the tables in this folder and from the entry's own catalog and logs.
-Plain Python 3, a few seconds:  python3 recount.py"""
+"""Counts every number of the follow-up again from the tables in this folder, from the entry's own catalog and logs,
+and from one table of our entry candidate-kinds-for-556-untyped-lights (the larger test).
+Plain Python 3, some seconds:  python3 recount.py"""
 import collections, csv, datetime, math, os, random
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE = os.path.join(HERE, '..', '..', '..', '..', 'code', 'gaia-dr4-unlisted-transients')
+LARGER = os.path.join(HERE, '..', '..', '..', '..', 'code', 'candidate-kinds-for-556-untyped-lights')
 
 
 def read(name, folder=HERE):
@@ -79,6 +81,18 @@ assert all(r['our_word'] == 'unclear' for r in other)
 for text, n in (('that could be read', sum(not r['not_read_because'] for r in other)), ('with those that could not be read', len(other))):
     top = 1 - .05 ** (1 / n)
     print(f'   0 of {n} others {text} called a supernova: up to {100 * top:.1f} in 100 can hide behind that (95 percent), of 288 lights up to {int(288 * top)}')
+larger = read('known.csv', LARGER)
+assert not {r['gaia_dr4_source_id'] for r in larger} & {r['gaia_dr4_source_id'] for r in test}, 'a light is in both tests'
+more = [r for r in larger if r['known_kind'] == 'no supernova' and r['nights_used']]
+assert not any(r['our_word'] in ('type Ia', 'collapsed star') for r in more)
+faint = [r for r in more if float(r['brightest_G']) >= 18]
+print('   the larger test, others that could be read:', len(more), '| called a supernova: 0 | brighter than 18:', len(more) - len(faint), '| fainter:', len(faint))
+near = [r for r in other if not r['not_read_because']]
+assert all(float(r['dimmed_to_G']) >= 18 for r in near)
+n = len(near) + len(faint)
+top = 1 - .05 ** (1 / n)
+print(f'   0 of {n} others fainter than 18, both tests together: up to {100 * top:.1f} in 100, of 288 lights up to {int(288 * top)}')
+print('   of the 288 lights, fainter than 18:', sum(float(r['G']) >= 18 for r in answer if r['gaia_dr4_source_id'] != LEAD))
 
 print('4. DISTANCES')
 g = read('galaxies.csv')
@@ -114,13 +128,80 @@ def chance(share):
     return sum(math.comb(11, j) * p ** j * (1 - p) ** (11 - j) for j in range(7, 12))
 
 
-print('   7 or more of 11 still happens in 5 of 100 cases if this share of them are core collapses: %.2f' % max(s / 100 for s in range(101) if chance(s / 100) >= .05))
+print('   7 or more of 11 still happens in 5 of 100 cases if this share of them are core collapses: %.3f' % max(s / 1000 for s in range(1001) if chance(s / 1000) >= .05))
 
 print('6. LIGHTS SEEN ON TWO NIGHTS')
 t = [r for r in answer if r['nights'] == '2' and r['gaia_dr4_source_id'] != LEAD]
 ia = [r for r in test if r['nights'] == '2' and r['known_kind'] == 'type Ia']
 share = sum(r['our_word'] == 'type Ia' for r in ia) / len(ia)
-print('   read:', len(t), dict(collections.Counter(r['word'] for r in t)), f'| if all were type Ia, the test expects {share * len(t):.0f}')
+print('   read:', len(t), dict(collections.Counter(r['word'] for r in t)), f'| if all were type Ia, the test with dimmed lights expects {share * len(t):.0f}')
+print('   the larger test, known lights as Gaia saw them (two_nights.csv):')
+two = read('two_nights.csv')
+COLUMNS = ('brightest_G', 'signal', 'days_between', 'stray_share', 'got_the_word')
+group = {k: [[float(r[c]) for c in COLUMNS] for r in two if r['group'] == k] for k in ('one of the 93', 'type Ia', 'core collapse')}
+usable = {r['gaia_dr4_source_id'] for r in two if r['group'] == 'one of the 93'}
+print('     ', {k: f'{len(v)} lights, {sum(r[4] for r in v):.0f} with the word' for k, v in group.items()},
+      '| of the 93 without a usable spectrum:', [r['gaia_dr4_source_id'] for r in t if r['gaia_dr4_source_id'] not in usable])
+for k in group:
+    passes = [int(r['passes_used']) for r in two if r['group'] == k]
+    print(f'      {k}: {sum(passes) / len(passes):.1f} usable spectra each')
+
+
+def terms(r, use):
+    "brightness, signal, days between the nights and stray light, each with its square"
+    v = (r[0] - 18.3, math.log10(r[1] / 40), math.log10(max(r[2], .5) / 20), math.log10(max(r[3], .01) / .15))
+    return [1.] + [x for c in use for x in (v[c], v[c] ** 2)]
+
+
+def p(b, x):
+    return 1 / (1 + math.exp(-max(-30, min(30, sum(map(lambda u, w: u * w, b, x))))))
+
+
+def solve(a, y):
+    a = [r[:] + [v] for r, v in zip(a, y)]
+    n = len(a)
+    for i in range(n):
+        k = max(range(i, n), key=lambda j: abs(a[j][i]))
+        a[i], a[k] = a[k], a[i]
+        for j in range(i + 1, n):
+            f = a[j][i] / a[i][i]
+            a[j] = [u - f * w for u, w in zip(a[j], a[i])]
+    out = [0.] * n
+    for i in reversed(range(n)):
+        out[i] = (a[i][n] - sum(a[i][j] * out[j] for j in range(i + 1, n))) / a[i][i]
+    return out
+
+
+def curve(rows, start=None):
+    "a smooth (logistic) curve for the chance to get the word: rows of (terms, got the word)"
+    n = len(rows[0][0])
+    b = start or [0.] * n
+    for _ in range(50):
+        slope, bend = [-.01 * v for v in b], [[.01 * (i == j) for j in range(n)] for i in range(n)]
+        for x, y in rows:
+            q = p(b, x)
+            w = q * (1 - q)
+            for i in range(n):
+                slope[i] += x[i] * (y - q)
+                f = w * x[i]
+                row_i = bend[i]
+                for j in range(i, n):
+                    row_i[j] += f * x[j]
+        step = solve([[bend[min(i, j)][max(i, j)] for j in range(n)] for i in range(n)], slope)
+        b = [u + v for u, v in zip(b, step)]
+        if max(map(abs, step)) < 1e-6:
+            break
+    return b
+
+
+random.seed(93)
+for text, use in (('by brightness alone', (0,)), ('by brightness, signal, days and stray light', (0, 1, 2, 3))):
+    asked = [terms(r, use) for r in group['one of the 93']]
+    for k in ('type Ia', 'core collapse'):
+        known = [(terms(r, use), r[4]) for r in group[k]]
+        b = curve(known)
+        many = sorted(sum(p(c, x) for x in asked) for c in (curve(random.choices(known, k=len(known)), b) for _ in range(200)))
+        print(f'      {text}: if all were {k}, {sum(p(b, x) for x in asked):.0f} with that word (95 in 100: about {many[4]:.0f} to {many[-5]:.0f})')
 
 print('7. ALERTS OF ZTF AT SIX DROPPED LIGHTS')
 alerts = read('ztf-alerts.csv')
