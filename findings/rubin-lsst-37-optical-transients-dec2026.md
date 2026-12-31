@@ -26,6 +26,8 @@ images:
     - src: findings/assets/rubin-lsst-37-optical-transients-dec2026/host_euclid.webp
       label: "The host galaxy, sharper · Euclid DR1 VIS, own brightness scale (N up, E left)"
   fov_arcsec: 5.0
+  figure: findings/assets/rubin-lsst-37-optical-transients-dec2026/before_during_grid.webp
+  figure_caption: "All 37 before (left) and during (right). Rubin alert images, 5.6 arcsec wide, lightly smoothed."
 coords:
   ra_deg: 63.675671
   dec_deg: -48.035194
@@ -158,6 +160,8 @@ We kept stationary sources detected on at least two nights, then removed known v
 ## Results
 The attached catalogue lists all 37. The one shown here, AT 2026aqmy, was already at its brightest in i when Rubin first detected it on 26 June 2026. By late October to mid-November it had faded about 16 times in i, 10 times in r and 5 times in g.
 
+The figure shows all 37, each from its alert with the highest signal-to-noise. The filter and magnitude printed there belong to that image, so they can differ from the brightest values in the catalogue. The "before" image of AT 2026aqru already contains the transient.
+
 | Setting | Objects |
 | --- | --- |
 | No host galaxy seen | 11 |
@@ -171,3 +175,6 @@ None of the 37 has a spectrum, so none is a confirmed supernova. The 11 central 
 AT 2026aqmy was not observed for 108 days in the middle of its fade. One g-band night is left off the plot because its two exposures disagree. The Zenodo record covers the first 31 objects only. That record and the registry remark give the wrong direction for AT 2026aqni, which lies south-west of its galaxy, not east. AT 2026aqnu was also found independently by Hendrik, whose [SkyDex page](https://skydex.org/rubin-long-plateau-hendrik) shows its flat light curve in more detail.
 
 A spectrum of any object that is still bright would settle its type.
+
+## Corrections
+- 2026-12-31: added a figure with before and during images of all 37 transients. No measurement or claim changed.
