@@ -4,7 +4,7 @@ id: jupiter-forty-one-moon-candidates
 name: "41 candidate moons of Jupiter"
 batch_count: 41
 short_description: "41 possible new moons of Jupiter, found in old telescope photos and followed for up to 21 years"
-claim: "41 candidate satellites of Jupiter (r = 23.5 to 24.7) in public DECam, CFHT and Subaru images: 476 positions from 2001 to 2022, on 4 to 9 nights per object, give each one orbit over 2 to 21 years, with an rms of 0.06 to 0.20 arcsec per coordinate. On the path of each lies at least one isolated tracklet by other observers from the Minor Planet Center's public file: 57 tracklets with 218 positions. They led to 18 of the first orbits, but none of them is in the orbits given here."
+claim: "41 candidate satellites of Jupiter (r = 23.5 to 24.7) in public DECam, CFHT and Subaru images: 476 positions from 2001 to 2022, on 4 to 9 nights per object, give each one orbit over 2 to 21 years, with an rms of 0.06 to 0.20 arcsec per coordinate. On the path of each lies at least one isolated tracklet by other observers from the Minor Planet Center's public file: 58 tracklets with 223 positions. They led to 18 of the first orbits, but none of them is in the orbits given here."
 claim_type: candidate
 kind: Irregular satellite of Jupiter
 uat: ["Jovian satellites", "Irregular satellites", "Orbit determination", "Astrometry"]
@@ -107,14 +107,17 @@ coords:
   ra_deg: 358.6707404
   dec_deg: -1.7774975
   epoch_mjd: 55447.49654
-identifiers: ["EMv9", "EMv10", "EMv12", "EMv13", "EMv14", "EMv16", "EMv17", "EMv18", "EMv19", "EMv20", "EMv21", "EMv22", "EMv23", "EMv24", "EMv25", "EMv26", "EMv27", "EMv28", "EMv29", "EMv30", "EMv31", "EMv32", "EMv33", "EMv34", "EMv35", "EMv36", "EMv44", "EMv45", "EMv46", "EMv48", "EMv49", "EMv50", "EMv51", "EMv52", "EMv53", "EMv54", "EMv55", "EMv56", "EMv57", "EMv63", "EMv66", "j2c0091", "j4c036c", "as11c7a", "EJc0059", "j1c110a", "j4c032a", "j2145c8", "j2067c4", "K540424", "j3c112a", "j1c1441", "p100010", "jcc8sep", "j2139c8", "j1069c3", "j4c005a", "j4c1551", "j3c039a", "j4c1121", "j4c116a", "K705520", "j3c145b", "j4c124b", "j18W28c", "j4c100b", "j3135c1", "j4c0161", "j4c022b", "j3c132a", "j4c119a", "j4c113a", "j4c036a", "j4c105b", "LyJ1801", "118a12", "j1c101a", "j1134c1", "j1c1131", "j4c040a", "S339822", "j1c144c", "j2c045d", "j2116c3", "j1c132c", "K1047c8", "j3c103a", "j1c017a", "j3c025a", "JMRDS07", "j3c0451", "j4c006a", "S119926", "j3c024b", "j1c034a", "j3c030a", "j1c130a", "j2c016b"]
+identifiers: ["EMv9", "EMv10", "EMv12", "EMv13", "EMv14", "EMv16", "EMv17", "EMv18", "EMv19", "EMv20", "EMv21", "EMv22", "EMv23", "EMv24", "EMv25", "EMv26", "EMv27", "EMv28", "EMv29", "EMv30", "EMv31", "EMv32", "EMv33", "EMv34", "EMv35", "EMv36", "EMv44", "EMv45", "EMv46", "EMv48", "EMv49", "EMv50", "EMv51", "EMv52", "EMv53", "EMv54", "EMv55", "EMv56", "EMv57", "EMv63", "EMv66", "j2c0091", "j4c036c", "as11c7a", "EJc0059", "j1c110a", "j4c032a", "j2145c8", "j2067c4", "K540424", "j3c112a", "j1c1441", "p100010", "jcc8sep", "j2139c8", "j1069c3", "j4c005a", "j4c1551", "j3c039a", "j4c1121", "j4c116a", "K705520", "j3c145b", "j4c124b", "j18W28c", "j4c100b", "j3135c1", "j4c0161", "j4c022b", "j3c132a", "j4c119a", "j4c113a", "j4c036a", "j4c105b", "LyJ1801", "118a12", "j1c101a", "j1134c1", "j1c1131", "j4c040a", "S339822", "j1c144c", "j2c045d", "j2116c3", "j1c132c", "K1047c8", "j3c103a", "j1c017a", "JMRDS27", "j10r113a22", "j29r112a25", "j33r98a22", "j11r99a26", "j27r118a26", "D170019", "DW70010", "DW70005", "U110016", "D170025", "j3c025a", "JMRDS07", "j3c0451", "j4c006a", "S119926", "j3c024b", "j1c034a", "j3c030a", "j1c130a", "j2c016b"]
 summary_rows:
   - label: "Positions"
     value: "476, two per night"
     dim: "4 to 9 nights for each object, over 2 to 21 years"
   - label: "Sightings by others"
-    value: "57 tracklets, none of them in an orbit"
+    value: "58 tracklets, none of them used in an orbit"
     dim: "at least one lies on each of the 41 paths"
+  - label: "Published by others, too"
+    value: "10 of the 41"
+    dim: "five published first in 2020 by Ashton, Beaudoin and Gladman, five found independently by Anton Sibilev"
   - label: "One season left out"
     value: "146 of 161 seasons tested"
     dim: "least well EMv36 in 2018: a miss that large happens by chance in 1 of 100 cases"
@@ -136,7 +139,7 @@ reproduce:
     - path: findings/code/jupiter-forty-one-moon-candidates/positions_subaru.psv
       label: "The 32 positions from the Subaru Telescope (ADES)"
     - path: findings/code/jupiter-forty-one-moon-candidates/tracklets.csv
-      label: "The 57 tracklets of other observers, compared with the orbits"
+      label: "The 58 tracklets of other observers, compared with the orbits"
     - path: findings/code/jupiter-forty-one-moon-candidates/images.csv
       label: "The names of the 470 exposures behind the positions"
     - path: findings/code/jupiter-forty-one-moon-candidates/fit_orbits.py
@@ -157,9 +160,9 @@ reproduce:
       label: "Acknowledgments that the archives ask for"
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
-  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03AH55, 03ALP3, 09BD94, 10AD95, 10BD94, 11AD91, 16BP06, h43a. Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
+  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94 and 11AD91 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
   measured_by: "Eric Michael Magvas"
-  found_by: "Eric Michael Magvas. For 18 of the 41, his first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 57 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By its label, JMRDS07 (EMv53) is a sighting by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
+  found_by: "Eric Michael Magvas. EMv10, EMv30, EMv49, EMv55 and EMv57 were published first by Edward Ashton, Matthew Beaudoin and Brett Gladman, in 2020. Anton Sibilev found EMv21, EMv25, EMv26, EMv36 and EMv46 independently. For 18 of the 41, Eric Michael Magvas's first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 58 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By their labels, JMRDS07 (EMv53) and JMRDS27 (EMv45) are sightings by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates, and S339822 (EMv49) and S119926 (EMv55) are sightings by Ashton, Beaudoin and Gladman. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -170,7 +173,8 @@ known_check:
     - "JPL's 115 known moons of Jupiter, December 30, 2026"
     - "The Minor Planet Center's file of isolated tracklets, December 30, 2026"
     - "Candidate moons that others had published on skydex.org and GitHub by December 31, 2026"
-  result: "None of the 41 is a known moon, and none of the published candidates is on one of the 41 paths."
+    - "Ashton, Beaudoin and Gladman 2020, PSJ 1, 52 (https://doi.org/10.3847/PSJ/abad95): 52 detections in images of September 8, 2010, without orbits"
+  result: "None of the 41 is a known moon, and when this entry went out, no candidate that others had published with an orbit was on one of the 41 paths. Five are among the 52 single-night detections of Ashton, Beaudoin and Gladman (2020): EMv10 (j10r113a22), EMv30 (j29r112a25), EMv49 (j33r98a22), EMv55 (j11r99a26) and EMv57 (j27r118a26). Hours after this entry went out, Anton Sibilev published orbits for EMv21 (D170019), EMv25 (DW70010), EMv26 (DW70005), EMv36 (U110016) and EMv46 (D170025)."
 reported_to: "Minor Planet Center, December 30 and 31, 2026: tickets MPCHLP-7940 to 7943, 7948, 7949, 7961, 7964, 7965, 7971, 7973, 7976, 7986, 7988 and 7994. Waiting for review"
 viewer_data:
   plot:
@@ -254,7 +258,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Observers have often seen a faint dot near Jupiter for a few nights and then lost it. The Minor Planet Center keeps such sightings in a public file. I found 41 objects in public telescope images and followed each on one path around Jupiter. Others had seen every one of them before: 57 such sightings lie on the paths, and 18 of my orbits began with them. All are candidates for new moons; as far as I know, nobody has published them.
+Observers have often seen a faint dot near Jupiter for a few nights and then lost it. The Minor Planet Center keeps such sightings in a public file. I found 41 objects in public telescope images and followed each on one path around Jupiter. Others had seen every one of them before: 58 such sightings lie on the paths, and 18 of my orbits began with them. All are candidates, and five of them had already been published in 2020: Ashton, Beaudoin and Gladman found 52 moons, 45 of them unknown until then, in images from one night in 2010. One night is too short for an orbit. As far as I know, nobody had published an orbit for any of the 41 before.
 
 ## Introduction
 A moon seen in only one year is soon lost. A path over many years keeps it findable.
@@ -292,7 +296,7 @@ The images come from the Blanco (2017 to 2022), Canada-France-Hawaii (2001 to 20
 |EMv35|2001 to 2019|5|23.81|0.252|161.8°|Carme|0.19|j4c105b (T09)|
 |EMv36*|2001 to 2022|9|22.54|0.352|164.3°|Carme|0.13|LyJ1801 (W84), 118a12 (568)|
 |EMv44|2002 to 2022|4|18.81|0.369|44.7°|none|0.12|j1c101a (T09)|
-|EMv45*|2001 to 2019|7|22.70|0.335|151.1°|Pasiphae|0.10|j1134c1 (269)|
+|EMv45*|2001 to 2019|7|22.70|0.335|151.1°|Pasiphae|0.10|j1134c1 (269), JMRDS27 (T14)|
 |EMv46*|2003 to 2017|7|23.38|0.333|150.5°|Pasiphae|0.09|j1c1131 (568)|
 |EMv48*|2001 to 2022|5|23.39|0.526|153.6°|Pasiphae|0.13|j4c040a (T09)|
 |EMv49|2005 to 2022|6|22.14|0.212|163.7°|Carme|0.16|S339822 (568), j1c144c (T09), j2c045d (T09)|
@@ -311,7 +315,9 @@ Misfit: rms distance from the orbit in each coordinate. Asterisk: see Discussion
 
 **One orbit fits each object.** The positions span 2 to 21 years, 15 or more for 27. In all 146 seasons I could test, the object is where the other seasons put it, within the errors.
 
-**The sightings by others belong to these objects.** They come from Cerro Tololo (codes 807, W84), Las Campanas (269, 304) and Maunakea (568, T09, T14). All but two of their 218 positions lie within 2.2 arcsec of the paths. EMv36 had been followed on four nights of 2018 (LyJ1801). By its name, JMRDS07 (EMv53) comes from the JMRD team.
+**The sightings by others belong to these objects.** They come from Cerro Tololo (codes 807, W84), Las Campanas (269, 304) and Maunakea (568, T09, T14). By their program codes, 44 of them, on 38 of the paths, seem to come from Scott Sheppard's surveys. All but two of their 223 positions lie within 2.2 arcsec of the paths. EMv36 had been followed on four nights of 2018 (LyJ1801). By their labels, JMRDS07 (EMv53) and JMRDS27 (EMv45) come from the JMRD team, and S339822 (EMv49) and S119926 (EMv55) from Ashton, Beaudoin and Gladman.
+
+**Five of the 41 had been published before, and five more were found independently.** EMv10, EMv30, EMv49, EMv55 and EMv57 are among the 52 detections of [Ashton, Beaudoin and Gladman (2020)](https://doi.org/10.3847/PSJ/abad95), in the same images of September 8, 2010 that I measured: chip, speed, direction and brightness agree, and their positions lie within 1.3 arcsec of my paths. Anton Sibilev's own search led to EMv21, EMv25, EMv26, EMv36 and EMv46, with [37 positions from other nights](https://skydex.org/jupiter-forty-one-moon-candidates#followup-moonsearch-five-jupiter-arcs). My published positions alone predict 30 of them to half an arcsecond. The other seven, all of EMv26, lie 2 to 8 arcsec off, within the errors of its loose orbit. With them, EMv26 is followed from 2003 to 2024 instead of 2009 to 2019. None of the 37 is in the orbits given here.
 
 38 of the 41 move backwards around Jupiter. EMv13 would belong to the Himalia group. EMv29 and EMv44 also move forward, but farther out, where only three known moons do so.
 
@@ -319,14 +325,20 @@ Misfit: rms distance from the orbit in each coordinate. Asterisk: see Discussion
 All 41 are candidates until the Minor Planet Center confirms them. What is weak:
 
 - **Help from others:** the 18 objects with an asterisk got their first orbit over several years with such sightings. For 18 more, the sightings only helped to look for further nights. EMv49, EMv52, EMv55 and EMv57 were found without them, EMv63 both ways.
-- **Same images:** six of the sightings come at least partly from images that I measured too.
+- **Same images:** seven of the sightings come at least partly from images that I measured too.
 - **Weakest fits:** EMv17 and EMv36; misfits this large happen by chance in 1.5 and 1.7 of 100 cases.
+- **EMv55:** a sighting by others on December 2, 2024 (j3c024b) lies 0.6 arcsec from the path, where 0.1 is expected. It and my night of December 11, 2001 don't fit one orbit well (chance 0.1 in 100). Without that night, everything else does, and the path would be 12 years long, not 21. Light on ten nights that I didn't use speaks for the orbit in the table: 6.4 times the noise there, 3.7 on the other.
 - **Every year counts:** for 14 objects, other orbits would also fit if one of their years were missing.
-- **Two positions do not fit:** jcc8sep on September 3, 2021 (42 arcsec from EMv17) probably shows something else.
+- **Two positions do not fit EMv17:** jcc8sep on September 3, 2021 is 42 arcsec away. It fits JMRD241 instead, a candidate of Sam Deen's team, as [Anton Sibilev](https://skydex.org/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep) had found on December 25.
 - **Short paths:** EMv17 and EMv66, only 2017 to 2019.
 - **Faint:** 41 of my 476 positions are less than 3.5 times as strong as the noise. On 307 more nights I left an object out, mostly as too faint.
 
 In January 2027 the orbits give 34 places to about 1 arcsec and the others to 16, enough for a large telescope.
 
 ## Corrections
-- December 31, 2026: both positions of EMv44 on February 28, 2003 are uncertain. A faint stationary source is under the first one; without its light, the object is about 4 times as strong as the noise. The second one rests on one of its two images; in the other, the object does not show. Without this night, the other six positions give the same orbit, but the place in January 2027 is known to 1.3 arcsec instead of 0.3. Both positions of EMv53 on October 2, 2010 may be 0.1 arcsec too far south, because the object stood at the edge of the detector. The first position of EMv66 on April 13, 2018 is uncertain, because another source is only 2 to 3 arcsec away. No other number changes.
+- December 31, 2026: both positions of EMv44 on February 28, 2003 are uncertain. A faint stationary source is under the first one; without its light, the object is about 4 times as strong as the noise. The second one rests on one of its two images; in the other, the object does not show. Without this night, the other six positions give the same orbit within the errors, but the place in mid-January 2027 moves by 1.0 arcsec and is known to 0.8 arcsec instead of 0.2. Both positions of EMv53 on October 2, 2010 may be 0.1 arcsec too far south, because the object stood at the edge of the detector. The first position of EMv66 on April 13, 2018 is uncertain, because another source is only 2 to 3 arcsec away. No other number changes.
+- January 1, 2027: for EMv44, the line above and the README first said 1.3 and 0.3 arcsec where they now say 0.8 and 0.2. The old numbers are right for mid-February 2027, not for January. New in both: without that night, the place moves by 1.0 arcsec. The first position of EMv49 on May 12, 2018 is uncertain, too: a faint stationary source is under it, so its error should be 0.3 arcsec, not the 0.12 in the position file. `acknowledgments.txt` left out program 2019A-0915 and the camera CFH12K and now names both. No orbit changes.
+- January 1, 2027: this page first said that, as far as I know, nobody had published the 41. That was wrong for five of them: Ashton, Beaudoin and Gladman (2020) had published EMv10, EMv30, EMv49, EMv55 and EMv57. I had not compared the 41 with papers. The [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt) had already matched three of the five (EMv10, EMv30 and EMv57), and the other two were in my own table as S339822 and S119926, without the names of their finders. In `positions_cfht.psv`, the discovery asterisks of EMv49, EMv55 and EMv57 stand on that same night. They mark my own first sighting, not the first one.
+- January 1, 2027: the tracklet JMRDS27 on the path of EMv45 was missing; the Jovian Moon Hunt had listed it on December 31. With it, there are 58 tracklets with 223 positions, not 57 with 218.
+- January 1, 2027: the page now also names Anton Sibilev, who found five others of the 41 independently, and the leaders of the programs at the Canada-France-Hawaii Telescope. New, too: most of the sightings by others seem to come from Scott Sheppard's surveys, and jcc8sep of September 3, 2021 fits JMRD241, as Anton Sibilev had found. No position and no orbit changes.
+- January 1, 2027: added a weak point that was missing, for EMv55 (see the Discussion). I had told the Minor Planet Center, but this page did not say so. No position and no orbit changes.

@@ -49,7 +49,7 @@ coords:
   ra_deg: 134.9672818
   dec_deg: 18.8655217
   epoch_mjd: 52694.42469
-identifiers: ["EMv11", "EMv15", "EMv37", "EMv38", "EMv39", "EMv40", "EMv41", "EMv47", "EMv60", "EMv61", "EMv64", "EMv67", "JMRD302", "JMRD203", "JMRD251", "JMRD206", "S03B008", "JMRD303", "JMRD201", "JUL0005", "JMRDS49", "JMRD214", "S02B003", "JMRD231", "S03B005", "JMRD243", "JMRD216", "JMRD304", "jw8120c"]
+identifiers: ["EMv11", "EMv15", "EMv37", "EMv38", "EMv39", "EMv40", "EMv41", "EMv47", "EMv60", "EMv61", "EMv64", "EMv67", "JMRD302", "JMRD203", "JMRD251", "JMRD206", "S03B008", "JMRD303", "JMRD201", "JUL0005", "JMRDS49", "JMRD214", "S02B003", "JMRD231", "S03B005", "JMRD243", "JMRD216", "JMRD304", "jw8120c", "j20r112a25", "j35r115a26"]
 summary_rows:
   - label: "Positions"
     value: "166, two per night"
@@ -102,9 +102,9 @@ reproduce:
       label: "Acknowledgments that the archives ask for"
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
-  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03AH55, 03ALP3, 03BC10, 09BD94, 10AD95, 10BD94, 11AD91, 11BD92, 16BP06, h43a. Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
+  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03BC10, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94, 11AD91 and 11BD92 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
   measured_by: "Eric Michael Magvas"
-  found_by: "First published by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Michael Magvas. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
+  found_by: "EMv47 and EMv60 were published first in 2020, by Edward Ashton, Matthew Beaudoin and Brett Gladman. All twelve were published in December 2026 by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Michael Magvas. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -115,6 +115,7 @@ known_check:
     - "JPL's 115 known moons of Jupiter, December 30, 2026"
     - "The Minor Planet Center's file of isolated tracklets, December 30, 2026"
     - "Candidate moons that others had published on skydex.org and GitHub by December 31, 2026"
+    - "Ashton, Beaudoin and Gladman 2020, PSJ 1, 52 (https://doi.org/10.3847/PSJ/abad95): 52 detections in images of September 8, 2010, without orbits"
   result: "None of the twelve is a known moon. Others published all twelve: eleven before I reported them, and jw8120c about four hours after."
 reported_to: "Minor Planet Center, December 30 and 31, 2026: tickets MPCHLP-7941, MPCHLP-7979, MPCHLP-7985 and MPCHLP-7986, and submissions 2026-12-31T16:02:40.365_0000CTiy, 2026-12-31T16:02:45.713_0000CTiz, 2026-12-31T16:03:33.813_0000CTj4, 2026-12-31T16:03:39.053_0000CTj5 and 2026-12-31T16:03:44.278_0000CTj7. Waiting for review"
 viewer_data:
@@ -166,7 +167,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Sam Deen, Maia K, K Ly, Aditya Singh, Anton Sibilev and Paul Friend published these twelve candidate moons of Jupiter in December 2026, most of them from images of a single year. I found the same twelve in public images, noticed only afterwards that others had published them, and followed each of them over 16 to 21 years.
+Sam Deen, Maia K, K Ly, Aditya Singh, Anton Sibilev and Paul Friend published these twelve candidate moons of Jupiter in December 2026, most of them from images of a single year. Ashton, Beaudoin and Gladman had already published two of them, EMv47 and EMv60, in 2020, from one night in 2010. I found the same twelve in public images, noticed only afterwards that others had published them, and followed each of them over 16 to 21 years.
 
 ## Introduction
 A moon that was seen in only one year is soon lost again. A path over many years keeps it findable. And when different people find the same object with different programs, a mistake is unlikely.
@@ -190,7 +191,7 @@ The images come from the Blanco telescope in Chile (2017 to 2022), the Canada-Fr
 |EMv64|JMRD216, JMRD304|2002 and 2005|2002 to 2018|5|23.95|0.173|163.9°|0.12|0.15 / 0.11|
 |EMv67|JMRD243|2003|2003 to 2019|6|23.02|0.227|145.7°|0.12|0.19|
 
-The misfit is the rms distance from the orbit in each coordinate. The last column is the median, in the order of the names. All twelve move backwards around Jupiter.
+The misfit is the rms distance from the orbit in each coordinate. The last column is the median, in the order of the names. EMv47 and EMv60 were published first in 2020, as j20r112a25 and j35r115a26 ([Ashton, Beaudoin and Gladman](https://doi.org/10.3847/PSJ/abad95)). Their positions lie about 1 arcsec from my paths and are not among the 96. All twelve move backwards around Jupiter.
 
 **The published positions lie on the paths.** Of the 96, 91 are within 1 arcsec. The other five, from February 12, 2003 (two of JMRD231, three of JMRD243), are 11 to 16 arcsec away and probably show something else. The rest of both candidates fits well. In all 60 seasons that I could test, the object is where the other seasons put it, within the errors.
 
@@ -199,7 +200,7 @@ The misfit is the rms distance from the orbit in each coordinate. The last colum
 ## Discussion
 All twelve are candidates until the Minor Planet Center confirms them. What is weak or needs to be known:
 
-- **Same images:** for nine of the twelve, some of my images are also behind the published positions, and for EMv47 they are from the same night. I measured them myself, but those from Subaru only after I had seen the published candidates.
+- **Same images:** for ten of the twelve, some of my images are also behind the published positions. For EMv47 and EMv60, they include the images of September 8, 2010 that Ashton, Beaudoin and Gladman used. I measured them myself, but those from Subaru only after I had seen the published candidates.
 - **Help from others:** for EMv11, EMv39, EMv47, EMv64 and EMv67, my first orbit over several years needed other people's isolated observations from the Minor Planet Center's public file. That file also helped me to find five others in more years. Some of its observations are the same sightings as the published ones, for example all of JMRD201.
 - **EMv64:** its orbit fits less well than it should. A misfit this large happens by chance in 1.6 of 100 cases.
 - **EMv41:** the six positions of JMRD201 are 0.8 to 0.9 arcsec from the orbit, where 0.3 is expected.
@@ -211,3 +212,5 @@ In January 2027 the orbits give each place to 1 arcsec or better, so a large tel
 ## Corrections
 - December 31, 2026: added a weak point that was missing. Without their nights of 2018, other orbits would also fit the remaining positions of EMv40 and EMv41. No number and no conclusion changes.
 - December 31, 2026: both positions of EMv60 on September 1, 2019 are less certain than first stated, because stars are close. No other number and no conclusion changes.
+- January 1, 2027: `acknowledgments.txt` left out the camera CFH12K, which took the images of December 2001, and now names it. In each of the three position files, two comment lines were longer than the 100 characters that the ADES format allows. They now break at another place. No position, no number and no conclusion changes.
+- January 1, 2027: Ashton, Beaudoin and Gladman (2020) had already published EMv47 and EMv60, as j20r112a25 and j35r115a26, from images of September 8, 2010. The page now says so. The [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt) had already matched both. The page also names the leaders of the programs at the Canada-France-Hawaii Telescope. No position and no orbit changes.

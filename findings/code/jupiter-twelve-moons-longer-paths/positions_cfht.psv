@@ -16,12 +16,12 @@
 ! fRatio 4.1
 # comment
 ! line Copyright (c) 2026 Mars Projects LLC. CC BY 4.0.
-! line Twelve candidate satellites of Jupiter that others have published too. The rows are unchanged from the files
-! line that went to the Minor Planet Center on December 30 and 31, 2026.
+! line Twelve candidate satellites of Jupiter that others have published too. The rows are unchanged from
+! line the files that went to the Minor Planet Center on December 30 and 31, 2026.
 ! line Images: Canadian Astronomy Data Centre. Other observers took them; their programs are in images.csv.
 ! line The last letter of a label is the night.
-! line Note K: exposures stacked along the motion of the object. The time is the mid-time of the exposure named
-! line in obsSubID, and the position is for that time. +5 means five more exposures in the stack.
+! line Note K: exposures stacked along the motion of the object. The time is the mid-time of the exposure
+! line named in obsSubID, and the position is for that time. +5 means five more exposures in the stack.
 permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|fltr|photCat|logSNR|seeing|exp|rmsFit|nStars|disc|notes
 |EMv37a|691371p+2|CCD|T14|2003-02-24T10:11:33.922Z|134.9672818|18.8655217|0.097|0.097|Gaia3|24.20|0.18|Sr|Sr|Gaia3|0.80|0.92|420|0.008|54||K
 |EMv37a|691382p+1|CCD|T14|2003-02-24T10:51:29.086Z|134.9638272|18.8661997|0.125|0.125|Gaia3|24.28|0.23|Sr|Sr|Gaia3|0.69|1.01|320|0.008|72||K
