@@ -70,8 +70,8 @@ not go looking for reasons to hold a finding back.
 Pause only if **all three** are clearly true:
 
 1. A team requested this observation of this specific target, such as through director's discretionary time.
-2. Their public title or abstract asks the same question your finding answers.
-3. The data has been public for less than 30 days.
+2. Their public title or abstract sets out to make the same measurement or answer the same question as your finding.
+3. The newest data your finding depends on has been public for less than 30 days.
 
 If so, tell the user before opening a PR. Suggest contacting the team and waiting until they reply, publish, or the
 30 days are up. The user decides.
