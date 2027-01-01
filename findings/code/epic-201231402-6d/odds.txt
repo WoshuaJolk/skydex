@@ -1,0 +1,8 @@
+python3 odds.py 4 0
+4 runs of 200000
+light and sky only: planet of this star 0.9875, planet of an unseen star 0.0125, no planet 0.0000 | not a planet of this star: single runs 0.0112 to 0.0153
+   cases above 0.0005: TP 0.7915, PTP 0.1933, STP 0.0125, DTP 0.0026
+python3 odds.py 4 4
+4 runs of 200000
+light and sky only: planet of this star 0.9858, planet of an unseen star 0.0142, no planet 0.0000 | not a planet of this star: single runs 0.0105 to 0.0168
+   cases above 0.0005: TP 0.7898, PTP 0.1932, STP 0.0142, DTP 0.0029

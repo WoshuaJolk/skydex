@@ -1,0 +1,14 @@
+Tests made with other programs of ours, on the average of K2SFF and EVEREST 2 and on NASA's pixels (1 January 2027)
+1 CHANCE    strength of the signal 10.4; 10.2 after an allowance for the noise of this star; limit for this number of dips 8.0, set before any real signal was looked at.
+            Expected from noise in the whole search of 36,100 light curves, from 40 searches of scrambled light: less than 0.0001 signals as strong as this one; 0.054 (95% upper end 0.099) above the limits.
+2 POSITION  centre of light of the star, freed from the motion of the telescope with 26 bright stars nearby: it does not move during the dips. 39% of artificial dips put on the star land as far off; the lost light comes from within 2.0 arcsec of the star (95%).
+3 THRUSTER  K2 fired its thrusters about every 5.9 hours. Share of the dips that the firings can explain: 0 +- 2%. Light at the same roll phase beside the dips: -5 +- 8, -5 +- 8, -14 +- 8 ppm.
+4 CLOCK     no known planet, candidate or eclipsing pair with this period within 2 degrees.
+5 PUBLISHED LIGHT CURVES, each alone, errors from 300 other phases: EVEREST 2 392 +- 38 ppm, K2SFF 432 +- 61 ppm. Dips of the average: 519 302 522 538 355 419 393 517 356 ppm, each +- 99.
+6 OUR OWN LIGHT, rule written before its dips were looked at: at least 4 sigma and deeper than all 300 other phases in both versions. Result: results.json (own_A, own_B).
+            Settings chosen by noise and by artificial dips at other phases only.
+            A first version, which joined its windows with small steps in level (up to 0.14%), passed too: 6.2 and 6.3 sigma.
+7 COMPANION Gaia DR4 (nss_acceleration_astro): the path of the star is curved, significance 6.3; RUWE 2.64. So there is an unseen companion on an orbit of years. Chance that the planet circles the fainter star, companion taken as certain:
+            TRICERATOPS, 8 runs: 0.048 0.058 0.045 0.064 0.066 0.081 0.077 0.081. companion.py, 3 runs: 0.034 0.020 0.021 (all mass ratios alike).
+8 SPECTRUM  GALAH DR4: one set of lines, no second star found; 5,597 K, log g 4.19, 19.0 km/s (Gaia DR3: 17.8 km/s).
+9 ZTF       662 good images since 2018 show a steady star (scatter 1 to 2%, the measuring error).
