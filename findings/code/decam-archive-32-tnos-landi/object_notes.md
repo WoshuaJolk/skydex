@@ -40,7 +40,7 @@ SLLTNV1 to SLLTNV3 are too faint for single exposures. I subtracted the stars fr
 | One season, 3 nights over 3 days, DECam 2019 (SLLTNZ7 to SLLTNZ10) | 4 | 20 | Distance not determined, orbit not determined |
 | One season, 3 nights in a row, DECam 2018 (SLLTNZ1, SLLTNZ4 to SLLTNZ6) | 4 | 22 | Distance about 40 to 47 au if the orbit is nearly circular, orbit not determined |
 | One season, 3 nights over 58 days (SLLTNV1 to SLLTNV3) | 3 | 18 | Distance about 40 to 43 au, orbit not determined |
-| One season, 3 nights over 58 days, second look (SLLTNV6 and SLLTNV7) | 2 | 11 | Distance about 30 to 34 au if the object is bound to the Sun, orbit not determined |
+| One season, 3 nights over 58 days, second look (SLLTNV7; SLLTNV6 now has an orbit, see the twenty-fourth update) | 1 | 5 | Distance about 30 to 34 au if the object is bound to the Sun, orbit not determined |
 | One season, 4 nights over 62 days (SLLTNX1 to SLLTNX5, SLLTNX7 to SLLTNX13) | 12 | 86 | Distance about 29 to 49 au, orbit only sketched |
 | One season, 3 or 4 nights over 2 to 3 days, DECam 2019 (SLLTNX15 to SLLTNX19, SLLTNX21 to SLLTNX25, SLLTNX27 and SLLTNX28) | 12 | 82 | Distance about 26 to 53 au if the object is bound to the Sun and goes round it in the usual direction, orbit not determined |
 | One season, 3 nights over 3 days, faster motion (SLLTNX29) | 1 | 6 | Distance about 10 to 18 au if the object is bound to the Sun, orbit not determined |
@@ -566,3 +566,22 @@ I found no match in the isolated tracklets of the MPC (within one arcminute of t
 **SLLTNG74** was searched in the same way in DECam images of 2021 to 2024 and not found: its orbit is still open.
 
 **Station code.** The VST positions of SLLTNG73 and SLLTNG74 were sent to the MPC under code 309, Cerro Paranal. The telescope has its own code, X11. The tables here now use X11. The effect on the positions is negligible.
+
+## Added on 1 January 2027, twenty-fourth update
+
+**SLLTNV6 has an orbit.** It was known only from three nights between June and August 2021. I looked for it in public DECam images of other years.
+
+- **June 2018.** The positions of 2021 allow a strip about 2 degrees long and 2 arcminutes wide. I added the images of 16, 17 and 18 June along the orbits allowed by that strip. A source with the brightness expected (magnitude 24.0 to 24.4) is there on all three nights, at 15, 10 and 18 times the noise, in each of the 12 images good enough to show it. This was not the highest score in the strip, and it did not pass the selection threshold I had set in advance: defects present on a single night scored higher, also in the searches with the wrong motion. I chose it because it is the only one of the 40 highest peaks clearly present on all three nights, so this step alone was not a proof.
+- **July 2019, the test.** The orbit from 2018 and 2021 predicts the place in July 2019 within 2 arcseconds along one line and 0.04 across it. I then downloaded 43 images of 3 to 6 July 2019 that I had never used for this object. The source is there on all four nights, with a combined detection score of 17.6, 3 arcseconds from the prediction along the line and less than 0.2 across it. The next highest point has 7.3. Searches with the wrong motion give nothing above 4.
+- **A second test, in another filter.** I then measured 48 images of 4 to 6 July 2019 in the i band, also never used before, only within a radius of 0.5 arcseconds around the predicted position, fixed in advance. The object is there at 29 times the noise, within 0.15 arcseconds on every night, and on each of the three nights (19, 19 and 13). The highest of 48 comparison points around it has 5.0. The orbit already included the r positions of the same nights, so this confirms the source and its motion, not the orbit of the other years.
+- **One year left out at a time.** Without 2019 or without 2021, the mean offset of the missing positions along the main direction of uncertainty is at most 1.4 times the predicted one. Without 2018 the difference is 10 arcseconds along the line, 2.4 times the predicted uncertainty.
+
+| Fit | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) |
+|---|---|---|---|---|
+| 2018 to 2021 | 42.138 ± 0.003 | 0.23234 ± 0.00004 | 5.10 | 32.3476 ± 0.0009 |
+
+The elements are barycentric, at epoch 15 June 2021. The orbit rests on 15 positions on 9 nights in three oppositions: chi-square 30.4 for 24 degrees of freedom. The errors above are formal and have been multiplied by 1.13; systematic errors in the positions are still possible. One weak position, from a single image of 3 July 2019, is left out. At that epoch the object was 32.55 au from the barycentre of the Solar System, close to its closest point. DECam programmes: 2018A-0177 and 2019A-0915.
+
+I found no match in MPCORB, in the isolated tracklets of the MPC, in the MPC service for near duplicates on the nights used, or in the lists on Skydex. The nine new positions have not been sent to the MPC yet.
+
+**SLLTNG73.** Six of its 12 DECam positions have now been sent to the MPC. The other six are weaker and I keep them back.

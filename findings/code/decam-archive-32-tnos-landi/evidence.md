@@ -10,7 +10,7 @@ One card for each of the 243 candidates listed on https://skydex.org/decam-archi
 | [Taurus, autumn 2014 and 2015](evidence/2015-autumn.md) | 31 | 2 |
 | [Sagittarius, June 2018](evidence/2018-june.md) | 27 | 12 |
 | [Sagittarius, July 2019](evidence/2019-july.md) | 22 | 2 |
-| [Sagittarius, summer 2021](evidence/2021-summer.md) | 41 | 14 |
+| [Sagittarius, summer 2021](evidence/2021-summer.md) | 41 | 15 |
 | [Cancer, January 2022](evidence/2022-january.md) | 11 | 0 |
 | [Aquarius, August 2022](evidence/2022-august.md) | 24 | 14 |
 | [Taurus, October 2022](evidence/2022-october.md) | 27 | 6 |

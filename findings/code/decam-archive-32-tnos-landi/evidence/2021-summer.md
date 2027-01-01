@@ -1,6 +1,6 @@
 # Sagittarius, summer 2021
 
-41 objects, 14 with an orbit. [All campaigns](../evidence.md)
+41 objects, 15 with an orbit. [All campaigns](../evidence.md)
 
 ## With an orbit
 
@@ -18,6 +18,7 @@
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNX42.webp" width="400" alt="SLLTNX42">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNX43.webp" width="400" alt="SLLTNX43">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNX44.webp" width="400" alt="SLLTNX44">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV6.webp" width="400" alt="SLLTNV6">
 
 ## Orbit still open
 
@@ -33,7 +34,6 @@
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV1.webp" width="400" alt="SLLTNV1">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV2.webp" width="400" alt="SLLTNV2">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV3.webp" width="400" alt="SLLTNV3">
-<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV6.webp" width="400" alt="SLLTNV6">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV7.webp" width="400" alt="SLLTNV7">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNX1.webp" width="400" alt="SLLTNX1">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNX2.webp" width="400" alt="SLLTNX2">
