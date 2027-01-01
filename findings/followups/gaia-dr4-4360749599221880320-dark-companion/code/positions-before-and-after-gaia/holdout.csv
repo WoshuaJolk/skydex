@@ -1,0 +1,21 @@
+data,values,model,chi2_of_median_prediction,chi2_best_16pct,chi2_best_draw,ln_predictive
+VISTA+DECam,26,straight,115.2,110.4,98.4,-54.8
+VISTA+DECam,26,acceleration,429.7,385.1,269.2,-143.3
+VISTA+DECam,26,sudden,102.9,96.6,77.2,-46.4
+VISTA+DECam,26,orbit,50.6,36.1,25.1,-16.6
+VISTA+DECam before 2016,8,straight,18.9,17.8,15.7,-9.3
+VISTA+DECam before 2016,8,acceleration,284.0,259.9,196.0,-106.5
+VISTA+DECam before 2016,8,sudden,75.1,69.5,57.3,-34.0
+VISTA+DECam before 2016,8,orbit,15.3,11.5,8.1,-6.5
+DECam after 2020,14,straight,80.7,77.3,68.6,-38.9
+DECam after 2020,14,acceleration,135.7,113.7,58.8,-38.0
+DECam after 2020,14,sudden,16.1,13.7,8.6,-7.4
+DECam after 2020,14,orbit,24.5,11.2,5.6,-6.3
+my PS1 2010-13,8,straight,9.7,9.1,7.7,-4.8
+my PS1 2010-13,8,acceleration,225.7,205.4,152.3,-84.5
+my PS1 2010-13,8,sudden,51.6,47.2,37.5,-23.6
+my PS1 2010-13,8,orbit,7.2,6.3,3.7,-4.0
+all,34,straight,125.0,119.5,106.3,-59.1
+all,34,acceleration,655.5,590.3,423.7,-220.6
+all,34,sudden,154.4,144.1,116.7,-66.3
+all,34,orbit,57.9,45.4,31.1,-19.9

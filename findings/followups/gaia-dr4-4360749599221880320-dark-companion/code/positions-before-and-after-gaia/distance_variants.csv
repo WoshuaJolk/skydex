@@ -1,0 +1,5 @@
+assumed_star,mass_p2_5,mass_p16,mass_p50,mass_p84,mass_p97_5,distance_kpc_p16,distance_kpc_p50,distance_kpc_p84
+as assumed,19.1,27.6,41.5,63.9,103.1,1.74,1.95,2.17
+0.5 mag fainter,11.7,16.7,24.3,36.9,58.8,1.45,1.62,1.79
+0.5 mag brighter,33.5,49.8,77.0,120.8,195.2,2.12,2.38,2.67
+brightness ignored,29.9,85.6,303.0,722.9,952.6,2.5,3.8,5.13
