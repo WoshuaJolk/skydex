@@ -1,7 +1,7 @@
 ---
 id: gonggong-system-mass
 name: "(225088) Gonggong and Xiangliu may be 20% more massive than estimated in 2019"
-short_description: "Needs audit — independent Hubble measurements requested to check the filter-dependent mass estimate."
+short_description: "Gonggong and Xiangliu may be 20% more massive than previously estimated"
 claim: "Gonggong is a trans-Neptunian object in Neptune’s 10:3 resonance (barycentric a = 67.07 au, e = 0.503, i = 30.8°). Nine Hubble visits from 2009 to 2019 give a candidate system mass of (2.11 ± 0.05) × 10²¹ kg from Xiangliu’s orbit. The uncertainty is formal. Separate filter fits give 1.92 and 2.15 × 10²¹ kg."
 claim_type: measurement
 status: candidate
@@ -132,3 +132,5 @@ Our retrograde fit gives the same mass (χ² = 9.1). Omitting each of our seven 
 The largest concern is the difference between filters. Keeping the two earliest positions in both fits, we obtain (2.15 ± 0.06) × 10²¹ kg with F350LP and (1.92 ± 0.09) × 10²¹ kg with F606W and F814W. We also measure Xiangliu to be 0.25–0.74 magnitudes fainter than reported in the same filters in 2017.
 
 The formal errors omit possible systematic shifts. We allow an additional 0.10 × 10²¹ kg by judgment. The two studies share observations, so we cannot treat the two estimates as independent when assessing the significance of the difference. The proposed revision awaits independent confirmation.
+
+We invite an independent audit of the Hubble astrometry, particularly the difference between the filter-specific mass estimates.
