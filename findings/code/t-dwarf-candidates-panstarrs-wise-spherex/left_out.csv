@@ -1,0 +1,6 @@
+name,ra_deg,dec_deg,W2,margin,spherex_over_wise_w2,reason
+WISEA J182204.35+472839.1,275.51819,47.47773,15.612,158.0,0.46,SPHEREx light at 4.1 to 5 microns is half or less of WISE's W2
+WISEA J092225.56-155205.8,140.60645,-15.86827,15.236,116.0,0.5,SPHEREx light at 4.1 to 5 microns is half or less of WISE's W2
+WISEA J005242.08-163851.6,13.17536,-16.64741,15.287,67.0,0.48,SPHEREx light at 4.1 to 5 microns is half or less of WISE's W2
+WISEA J144429.01+033803.7,221.12059,3.63447,15.066,282.2,0.86,Margin falls to 3.5 if the light of two faint catalogued sources 1.7 and 1.8 arcsec away is left free
+WISEA J011940.61+055532.1,19.91901,5.92535,15.22,69.4,0.94,Catalogued motion disagrees with where the SPHEREx light sits; a neighbour lies 3.6 arcsec away
