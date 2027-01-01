@@ -1,0 +1,18 @@
+test,what,found,planted
+first-65-3e-4-0,"first count, radius 65, every star, 3 in 10,000, nearer than 160 light-years",40,40
+first-65-3e-4-50,"first count, radius 65, every star, 3 in 10,000, 160 to 330 light-years",40,40
+first-65-3e-4-100,"first count, radius 65, every star, 3 in 10,000, 330 to 490 light-years",38,40
+first-65-3e-4-150,"first count, radius 65, every star, 3 in 10,000, 490 to 815 light-years",37,40
+first-65-3e-4-anywhere,"first count, the same, anywhere nearer than 815 light-years, judged or not (mark from skies without the region)",105,150
+first-65-1e-4-50,"first count, radius 65, every star, 1 in 10,000, 160 to 330 light-years",24,25
+first-65-1e-4-100,"first count, radius 65, every star, 1 in 10,000, 330 to 490 light-years",21,25
+first-130-1e-4-50,"first count, radius 130, every star, 1 in 10,000, 160 to 330 light-years",28,30
+first-130-1e-4-100,"first count, radius 130, every star, 1 in 10,000, 330 to 490 light-years",29,30
+first-130-1e-4-150,"first count, radius 130, every star, 1 in 10,000, 490 to 815 light-years",27,30
+second-130-50,"second count, radius 130, one star in five, 1 in 1,000, 160 to 330 light-years",30,30
+second-130-100,"second count, radius 130, one star in five, 1 in 1,000, 330 to 490 light-years",30,30
+second-130-150,"second count, radius 130, one star in five, 1 in 1,000, 490 to 815 light-years",30,30
+second-130-anywhere,"second count, the same, anywhere from 160 to 815 light-years, judged or not",183,200
+second-65-0,"second count, radius 65, one star in five, 3 in 1,000, nearer than 160 light-years",15,15
+second-65-50,"second count, radius 65, one star in five, 3 in 1,000, 160 to 330 light-years",15,15
+second-65-100,"second count, radius 65, one star in five, 3 in 1,000, 330 to 490 light-years",13,15
