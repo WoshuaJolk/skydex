@@ -1,0 +1,3 @@
+tns_name,ztf_id,tns_type,ra_deg,dec_deg,first_utc,peak_mag_ab,bogus_score,drb,notes
+AT 2026arbo,ZTF26acobpja,Other,123.424351,-12.179509,2026-12-20 08:00:30,18.653,0.94,0.9998,Blue hostless ePESSTO+ target (+1.7 mag rise); bogus score triggered by 11.84 arcsec r=14.10 star
+AT 2026arbp,ZTF26acowhbi,PSN,104.449866,32.280805,2026-12-27 08:11:45,19.461,0.65,0.9996,"2.74 arcsec off-nuclear on z_phot=0.108 spiral; independently confirmed by WFST, PS2, and ATLAS"
