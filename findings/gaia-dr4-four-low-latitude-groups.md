@@ -1,6 +1,6 @@
 ---
 id: gaia-dr4-four-low-latitude-groups
-name: "Four candidate stellar groups near the Galactic plane"
+name: "4 candidate stellar groups near the Galactic plane"
 batch_count: 4
 short_description: "In four patches of sky, small groups of stars move together"
 claim: "Four candidate co-moving groups in Gaia DR4 have 12 to 22 stars within fixed sky and kinematic windows, against local expectations of 0.97 to 7.63. No group has two recurrent members with usable radial velocities."
