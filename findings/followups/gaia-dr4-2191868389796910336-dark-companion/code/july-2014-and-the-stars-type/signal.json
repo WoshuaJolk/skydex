@@ -1,0 +1,128 @@
+{
+ "Gaia passes": {
+  "used": 82,
+  "july_2014": 14,
+  "chi2_straight": 534.8,
+  "chi2_scan_angle_error": 240.2,
+  "chi2_orbit": 93.1,
+  "best_period_years": 26.3
+ },
+ "with July 2014": {
+  "chi2_straight": 624.0,
+  "chi2_scan_angle_error": 289.4,
+  "chi2_orbit": 109.5
+ },
+ "chi2 cost of a period, Gaia": {
+  "4": 83.5,
+  "5": 8.2,
+  "6": 3.2,
+  "8": 1.0,
+  "100": 0.1
+ },
+ "July 2014, measured minus predicted from the other passes (mas)": {
+  "straight_path": 2.38,
+  "scan_angle_error": 1.64,
+  "orbit": -0.17
+ },
+ "the same for neighbours (median, scatter)": {
+  "stars": 110,
+  "straight_path": [
+   0.09,
+   0.28
+  ],
+  "scan_angle_error": [
+   0.09,
+   0.28
+  ],
+  "farther_than_1_3": 3
+ },
+ "smooth curves of order 3 to 7: chi2 Gaia, miss in July 2014 (mas)": {
+  "3": [
+   155.6,
+   -1.61
+  ],
+  "4": [
+   114.0,
+   -1.02
+  ],
+  "5": [
+   104.0,
+   0.02
+  ],
+  "6": [
+   97.9,
+   1.47
+  ],
+  "7": [
+   88.3,
+   0.22
+  ]
+ },
+ "part of the signal a scan-angle error of 5 times the angle can copy": {
+  "this_star": 0.6,
+  "true_orbits_median": 0.6,
+  "true_orbits_at_least_as_much": 0.48,
+  "orbits": 413
+ },
+ "false scan-angle signals: chi2 of that error minus chi2 of an orbit": {
+  "real_star": 179.9,
+  "largest_of_100_simulated": -24.4
+ },
+ "scrambled data, lowest orbit chi2 of 100": 352.4,
+ "dark object passing in front, by closest distance in Einstein radii": {
+  "1": {
+   "chi2": 131.7,
+   "closest_in_2015": 2015.87,
+   "brightening_mmag": 319.0,
+   "part_seen": [
+    0.0,
+    0.01
+   ]
+  },
+  "1.5": {
+   "chi2": 120.8,
+   "closest_in_2015": 2015.89,
+   "brightening_mmag": 136.0,
+   "part_seen": [
+    0.01,
+    0.02
+   ]
+  },
+  "2": {
+   "chi2": 117.1,
+   "closest_in_2015": 2015.89,
+   "brightening_mmag": 64.0,
+   "part_seen": [
+    0.02,
+    0.03
+   ]
+  },
+  "3": {
+   "chi2": 115.1,
+   "closest_in_2015": 2015.87,
+   "brightening_mmag": 18.0,
+   "part_seen": [
+    0.06,
+    0.12
+   ]
+  },
+  "5": {
+   "chi2": 114.5,
+   "closest_in_2015": 2015.85,
+   "brightening_mmag": 3.0,
+   "part_seen": [
+    0.38,
+    0.75
+   ]
+  }
+ },
+ "dark object passing in front, by its mass: chi2 above the orbit": {
+  "1.4": 83.0,
+  "3": 42.0,
+  "5": 25.0,
+  "8": 15.0,
+  "12": 11.0,
+  "20": 8.0,
+  "40": 6.0
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "comparison_stars": {
+  "spectra": 402,
+  "colours": 2171,
+  "dust": 180
+ },
+ "spectrum, 12+12 numbers": {
+  "best": [
+   7350,
+   3.45,
+   4.4
+  ],
+  "temperature": [
+   6806.0,
+   7158.0,
+   7325.0
+  ],
+  "dust_A0": [
+   3.16,
+   3.34,
+   3.43
+  ],
+  "hotter_than_6000_percent": 94.0,
+  "extra_chi2": {
+   "cool_swollen": 6.0,
+   "cool_dwarf": 11.8,
+   "hot": 0.0
+  }
+ },
+ "all three, 12+12 numbers": {
+  "best": [
+   5150,
+   2.15,
+   2.5
+  ],
+  "temperature": [
+   5137.0,
+   5382.0,
+   6067.0
+  ],
+  "dust_A0": [
+   2.13,
+   2.32,
+   2.75
+  ],
+  "hotter_than_6000_percent": 17.0,
+  "extra_chi2": {
+   "cool_swollen": 0.0,
+   "cool_dwarf": 7.2,
+   "hot": 4.1
+  }
+ },
+ "spectrum, 20+20 numbers": {
+  "best": [
+   7350,
+   3.45,
+   4.6
+  ],
+  "temperature": [
+   6638.0,
+   7079.0,
+   7294.0
+  ],
+  "dust_A0": [
+   3.08,
+   3.3,
+   3.41
+  ],
+  "hotter_than_6000_percent": 93.0,
+  "extra_chi2": {
+   "cool_swollen": 5.6,
+   "cool_dwarf": 9.6,
+   "hot": 0.0
+  }
+ },
+ "all three, 20+20 numbers": {
+  "best": [
+   5350,
+   2.3,
+   3.0
+  ],
+  "temperature": [
+   5232.0,
+   5511.0,
+   6551.0
+  ],
+  "dust_A0": [
+   2.2,
+   2.41,
+   3.01
+  ],
+  "hotter_than_6000_percent": 24.0,
+  "extra_chi2": {
+   "cool_swollen": 0.0,
+   "cool_dwarf": 5.3,
+   "hot": 3.5
+  }
+ },
+ "spectrum, 30+30 numbers": {
+  "best": [
+   7250,
+   3.4,
+   4.4
+  ],
+  "temperature": [
+   5626.0,
+   6827.0,
+   7210.0
+  ],
+  "dust_A0": [
+   2.49,
+   3.17,
+   3.37
+  ],
+  "hotter_than_6000_percent": 74.0,
+  "extra_chi2": {
+   "cool_swollen": 1.9,
+   "cool_dwarf": 5.5,
+   "hot": 0.0
+  }
+ },
+ "all three, 30+30 numbers": {
+  "best": [
+   5350,
+   2.3,
+   3.0
+  ],
+  "temperature": [
+   5232.0,
+   5464.0,
+   5813.0
+  ],
+  "dust_A0": [
+   2.2,
+   2.37,
+   2.6
+  ],
+  "hotter_than_6000_percent": 11.0,
+  "extra_chi2": {
+   "cool_swollen": 0.0,
+   "cool_dwarf": 4.5,
+   "hot": 6.0
+  }
+ },
+ "colours": {
+  "best": [
+   5000,
+   2.0,
+   2.5
+  ],
+  "temperature": [
+   5001.0,
+   5410.0,
+   6118.0
+  ],
+  "dust_A0": [
+   1.97,
+   2.3,
+   2.77
+  ],
+  "hotter_than_6000_percent": 19.0,
+  "extra_chi2": {
+   "cool_swollen": 0.0,
+   "cool_dwarf": 2.3,
+   "hot": 2.7
+  }
+ },
+ "dust A0 beside the star (16, 50, 84%)": [
+  1.98,
+  2.35,
+  2.75
+ ],
+ "neighbours with A0 above 3.0 and 3.2 (percent)": [
+  8.0,
+  3.0
+ ],
+ "swollen or dwarf, 12+12 numbers: chi2 of the best cool dwarf minus the best cool swollen star": {
+  "this_star": 5.8,
+  "swollen": {
+   "stars": 74,
+   "tries": 888,
+   "at_least_as_large": 117,
+   "from_stars": 39,
+   "largest": 16.1
+  },
+  "dwarf": {
+   "stars": 29,
+   "tries": 348,
+   "at_least_as_large": 3,
+   "from_stars": 1,
+   "largest": 7.1
+  }
+ },
+ "swollen or dwarf, 20+20 numbers: chi2 of the best cool dwarf minus the best cool swollen star": {
+  "this_star": 4.1,
+  "swollen": {
+   "stars": 74,
+   "tries": 888,
+   "at_least_as_large": 229,
+   "from_stars": 52,
+   "largest": 17.6
+  },
+  "dwarf": {
+   "stars": 29,
+   "tries": 348,
+   "at_least_as_large": 5,
+   "from_stars": 3,
+   "largest": 7.7
+  }
+ },
+ "swollen or dwarf, 30+30 numbers: chi2 of the best cool dwarf minus the best cool swollen star": {
+  "this_star": 3.6,
+  "swollen": {
+   "stars": 74,
+   "tries": 888,
+   "at_least_as_large": 277,
+   "from_stars": 57,
+   "largest": 19.7
+  },
+  "dwarf": {
+   "stars": 29,
+   "tries": 348,
+   "at_least_as_large": 7,
+   "from_stars": 3,
+   "largest": 8.3
+  }
+ },
+ "equally faint cool stars": {
+  "stars": 1875,
+  "parallax": [
+   0.27,
+   0.45,
+   0.66
+  ]
+ },
+ "equally faint hot stars": {
+  "stars": 355,
+  "parallax": [
+   0.21,
+   0.3,
+   0.41
+  ]
+ }
+}
