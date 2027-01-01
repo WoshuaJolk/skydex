@@ -8,7 +8,7 @@ claim_type: "new discovery"
 kind: "binary asteroid candidate"
 uat: ["Asteroid satellites", "Main belt asteroids", "Eclipses", "Light curves"]
 moving: true
-discoverer: "Balachandar Ganesh (@0x101), Claude (Anthropic)"
+discoverer: "Balachandar Ganesh (@0x101)"
 discovered_date: "2026-12-31"
 viewer: data-plot
 images:
