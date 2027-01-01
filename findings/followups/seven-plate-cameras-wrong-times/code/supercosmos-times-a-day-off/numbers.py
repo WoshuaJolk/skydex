@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); FILES = ('siding-spring', 'es
 def table(n): return list(csv.DictReader(open(os.path.join(HERE, n + '.csv'), encoding='utf-8')))
 if len(sys.argv) == 3:
     for r in table(sys.argv[1]):
-        if r['plate'] == sys.argv[2]: print(r['survey'], 'plate', r['plate'], 'field', r['field'], '| the archive says', r['archive_mjd'], '| right:', r['right_mjd'] or 'not known', r['right_middle_UT'], '|', r.get('where_from') or r['how_sure'])
+        if r['plate'] == sys.argv[2]: print(r['survey'], 'plate', r['plate'], 'field', r['field'], '| the archive says', r['archive_mjd'], '| right:', r['right_mjd'] or 'not known', r['right_middle_UT'], '|', r['where_from'] or r['how_sure'])
     sys.exit()
 T = {n: table(n) for n in FILES}; day = lambda s: dt.date.fromisoformat(s[:10]); mjd = lambda d: (d - dt.date(1858, 11, 17)).days; STAR_DAY = .9972696
 def once(n):
@@ -26,7 +26,7 @@ for n in FILES:
     if n != 'palomar-second': three.update(c)
     print('  %-15s %4d photographs (%d rows):' % (n, len(R), len(T[n])), dict(c))
 judged = S['photographs'] - S['cannot tell']; print('  together', dict(S), '| judged', judged, '| more than half an hour off', judged - S['right to half an hour'], '| without the second Palomar survey: judged', sum(three.values()) - three['cannot tell'], 'a day or more off', three['more than 12 hours off'])
-own = [sum(bool(r['right_mjd']) for r in T[n]) for n in FILES[:2]]; print('  right times of our own: Siding Spring', own[0], '+ ESO', own[1], '=', sum(own))
+own = [sum(bool(r['right_mjd']) for r in T[n]) for n in FILES[:2]]; print('  right times for Siding Spring', own[0], '+ ESO', own[1], '=', sum(own))
 print('  days that the archive is early, first three tables:', {n: dict(collections.Counter(r['archive_is_early_by_days'] or 'cannot tell' for r in once(n))) for n in FILES[:3]})
 
 # 2. first cause: a step left out
@@ -50,10 +50,10 @@ for n in FILES[:3]:
     print('  %-15s' % n, dict(c))
 
 # 4. the second Palomar survey, with Thomas Coffy's list
-P = T['palomar-second']; J = [r for r in P if r['right_mjd']]; sky = 0
+P = T['palomar-second']; J = [r for r in P if r['start_UT_coffy']]; sky = 0
 for r in P:
     h, k = r['star_time'].split(':'); ra = float(r['ra_degrees']) / 15; sky += min(abs((int(h) + int(k) / q - ra + 12) % 24 - 12) for q in (60, 100)) * 60 <= 1.5
-print('SECOND PALOMAR SURVEY: star time is the place of the field on', sky, 'of', len(P), '| time in Coffy\'s list', len(J), '| archive\'s day the same', sum(r['day_agrees'] == 'yes' for r in J), 'other', sum(r['day_agrees'] == 'no' for r in J), '| no time', collections.Counter(r['how_sure'] for r in P if not r['right_mjd']))
+print('SECOND PALOMAR SURVEY: star time is the place of the field on', sky, 'of', len(P), '| time in Coffy\'s list', len(J), '| archive\'s day the same', sum(r['day_agrees'] == 'yes' for r in J), 'other', sum(r['day_agrees'] == 'no' for r in J), '|', dict(collections.Counter(r['how_sure'] for r in P if not r['start_UT_coffy'])), '| of these with a time from Alay-Eddine', sum(bool(r['right_mjd']) and not r['start_UT_coffy'] for r in P), 'open', sum(not r['right_mjd'] for r in P))
 G = sorted((int(r['plate']), r['archive_day']) for r in J if r['day_agrees'] == 'yes'); N = [g[0] for g in G]
 def outside(n, d, own=False):
     "days by which a date lies outside the dates of the nearest plate numbers below and above"
@@ -68,4 +68,11 @@ A = table('coffy-asteroids'); print('  asteroid trails in Coffy\'s test:', len(A
 
 # 5. wrong years, months and days
 W = {('first Palomar' if 'first' in r['survey'] else r['survey'], r['plate']): r for r in table('wrong-dates')}.values()
-print('WRONG DATES:', len(W), 'photographs, probably wrong:', dict(collections.Counter(r['probably_wrong'] for r in W)), '| found:', dict(collections.Counter(r['found'] for r in W)))
+print('WRONG DATES:', len(W), 'photographs, probably wrong:', dict(collections.Counter(r['probably_wrong'] for r in W)), '| found:', dict(collections.Counter(r['found'] for r in W)), '| with a day from Alay-Eddine\'s asteroid trails:', sum(bool(r['day_by_asteroid_trails']) for r in W))
+
+# 6. what changed since our first version, of 28 December 2026
+Z = table('changed-times'); print('CHANGED TIMES:', len(Z), 'photographs')
+for w, k in collections.Counter(r['why'] for r in Z).most_common():
+    m = sorted(abs(int(r['minutes'])) for r in Z if r['why'] == w and r['minutes']); print('  %-75s' % w, k, '| minutes %d to %d, middle one %g' % (m[0], m[-1], (m[len(m) // 2] + m[(len(m) - 1) // 2]) / 2) if m else '', dict(collections.Counter(n for n in FILES for r in Z if r['why'] == w and (r['survey'], r['plateID']) in {(x['survey'], x['plateID']) for x in T[n]})))
+M = [abs(int(r['minutes'])) for r in Z if r['minutes'] and 'mistake' not in r['why']]; print('  times moved, without our mix-up:', len(M), '| by ten minutes or more', sum(m >= 10 for m in M), '| time taken away', sum(not r['new_middle_UT'] for r in Z))
+print('  time or hour from Alay-Eddine, photographs:', {n: sum('Alay-Eddine' in r['where_from'].split('; asteroid trails')[0] and not r['where_from'].startswith('archive') for r in once(n)) for n in FILES}, '| another time by Alay-Eddine in the note, not taken over', sum('not taken over' in r['where_from'] for n in FILES for r in once(n)))

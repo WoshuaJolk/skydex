@@ -1,72 +1,69 @@
-survey,plateID,plate,field,archive_day,archive_epoch,observatory_list,picture_header,year_by_the_stars,right_day,about_the_day,probably_wrong,witnesses,found
-"blue, Siding Spring",65571,1965,35,1975-12-11,1975.12,1975-12-11,,,1975-12-11,,epoch,"archive day + list: second listed date, plate number",first search
-"blue, Siding Spring",65607,2289,71,1976-05-04,1976.26,1976-05-04,,,1976-05-04,,epoch,"archive day + list: second listed date, plate number",first search
-"blue, Siding Spring",65637,1659,101,1975-07-10,1977.53,1975-07-10,,1975.50 1975.51,1975-07-10,,epoch,"archive day + list: second listed date, plate number, asteroid, stars",first search
-"blue, Siding Spring",65682,6201,146,1980-08-05,1980.35,1980-08-05,,,1980-08-05,,epoch,"list + archive day: second listed date, plate number",first search
-"blue, Siding Spring",65707,2355,171,1977-05-31,1977.42,1976-05-31,,1975.23 1976.53,,,cannot tell,list: plate number; archive day + epoch: second listed date,first search
-"blue, Siding Spring",65732,5467,196,1979-11-17,1979.18,1979-11-17,,,1979-11-17,,epoch,"archive day + list: second listed date, plate number",first search
-"blue, Siding Spring",65783,1929,247,1976-11-27,1975.91,1975-11-27,,,1975-11-27,,day,"list + epoch: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",65811,4406,275,1975-07-31,1978.58,1978-07-31,,1975.83 1981.42,1978-07-31,,day,"list + epoch: second listed date, plate number",first search
-"blue, Siding Spring",65887,8046,351,1982-08-22,1982.73,1982-08-22,,,1982-08-22,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",65943,6468,407,1980-10-05,1980.85,1980-10-05,,,1980-10-05,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",65947,4606,411,1978-10-25,1978.9,1978-10-25,,,1978-10-25,,epoch,"archive day + list: second listed date, plate number",first search
-"blue, Siding Spring",65990,2360,454,1976-05-31,1976.5,1976-05-31,,,1976-05-31,,epoch,"archive day + list: second listed date, plate number",first search
-"blue, Siding Spring",66150,9749,614,1982-11-17,1984.88,1984-11-17,,1985.11 1985.03,1984-11-17,,day,"list + epoch: second listed date, plate number, stars",first search
-"blue, Siding Spring",66217,8233,681,1982-11-14,1982.76,1982-11-14,,,1982-11-14,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",66316,8567,780,1983-05-11,1983.34,1983-05-11,,,1983-05-11,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",66370,9597,834,1984-09-22,1984.67,1984-09-22,,,1984-09-22,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"blue, Siding Spring",66384,8465,848,1983-01-15,1983.04,1983-04-05,,,,,cannot tell,"archive day + epoch: second listed date, asteroid; list: plate number",first search
-"red, Siding Spring",131100,12146,28,1989-09-15,1989.71,1987-09-15,,1987.95 1987.94,1987-09-15,,day and epoch,"list: plate number, stars; archive day + epoch: second listed date",first search
-"red, Siding Spring",131119,15013,47,1992-06-04,1992.26,1992-06-04,,,1992-06-04,,epoch,"archive day + list: second listed date, plate number",first search
-"red, Siding Spring",131198,14721,126,1991-01-10,1992.03,1992-01-10,,1995.24 1993.23,1992-01-10,,day,"list + epoch: second listed date, plate number",first search
-"red, Siding Spring",131387,14338,315,1991-05-06,1991.43,1991-05-06,,,1991-05-06,,epoch,"archive day + list: second listed date, plate number",first search
-"red, Siding Spring",131408,13771,336,1990-07-21,1990.63,1990-07-21,,,1990-07-21,,epoch,"list + archive day: second listed date, plate number, asteroid",first search
-"red, Siding Spring",131779,14268,707,1991-04-06,1991.43,1991-04-06,,,1991-04-06,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"red, Siding Spring",131890,12145,818,1987-09-15,1987.88,1987-09-15,,,1987-09-15,,epoch,"archive day + list: second listed date, plate number, asteroid",first search
-"infrared, Siding Spring",196642,11584,34,1988-01-09,1987.02,1987-01-09,,1987.38 1987.34,1987-01-09,,day,"list + epoch: second listed date, plate number",first search
-"infrared, Siding Spring",197256,17442,648,1993-03-03,1997.18,,,1996.98 1997.07,1997-03-07,,day,epoch: stars,first search
-"infrared, Siding Spring",197421,16314,813,1998-09-22,1994.73,,,1994.74 1994.68,1994-09-24,,day,epoch: stars,first search
-"red, first Palomar (north)",328149,469,66005,1952-01-31,1953.0,,1952-01-31,,1952-02-01,day from Hill,epoch,header + archive day: second listed date,first search
-"red, first Palomar (north)",328316,636,66172,1951-12-14,1952.95,,1952-12-13,,1952-12-14,day from Hill,day,header + epoch: second listed date,first search
-"red, first Palomar (north)",328649,969,66505,1954-01-27,1954.01,,1954-01-27,,1954-01-28,day from Hill,epoch,header + archive day: second listed date,first search
-"red, first Palomar (north)",328747,1067,66603,1954-05-25,1954.37,,1954-05-24,,1954-05-25,day from Hill,epoch,header + archive day: second listed date,first search
-"blue, second Palomar",393986,5017,131842,1992-01-24,1993.06,,1993-01-24,,1993-01-24,Coffy's list,day,header + epoch: second listed date,first search
-"red, second Palomar",459153,4637,131473,1992-06-30,1993.5,,1992-06-29,,1992-06-30,Coffy's list,epoch,header + archive day: second listed date,first search
-"red, second Palomar",459167,2864,131487,1989-10-29,1989.74,,1989-10-29,,1989-10-29,Coffy's list,epoch,header + archive day: second listed date,first search
-"red, second Palomar",459225,7719,131545,1999-11-11,1998.86,,,,1998-11-11,Coffy's list,day,,first search said: cannot tell
-"red, second Palomar",459369,4268,131689,1991-10-06,1991.08,,1991-10-05,,1991-10-06,Coffy's list,epoch,header + archive day: second listed date,first search
-"red, second Palomar",459537,6735,131857,1996-04-10,1996.76,,1996-04-09,,1996-04-10,Coffy's list,epoch,header + archive day: second listed date,first search
-"infrared, second Palomar",524304,7769,131088,1999-01-13,1999.06,,1999-01-22,,1999-01-23,Coffy's list,day,header + epoch: second listed date,first search
-"infrared, second Palomar",524315,6925,131099,1996-06-17,1996.46,,1996-07-16,,1996-07-17,Coffy's list,day and epoch,archive day + epoch: second listed date,first search said: picture header
-"infrared, second Palomar",524382,7829,131166,1999-04-20,1999.39,,1999-05-19,,1999-05-20,Coffy's list,day,header + epoch: second listed date,first search
-"infrared, second Palomar",524476,5861,131260,1994-06-10,1994.44,,1994-06-19,,1994-06-20,Coffy's list,day and epoch,archive day + epoch: second listed date,first search said: picture header
-"red, first Palomar (south)",590293,469,66005,1952-01-31,1953.0,,1952-01-31,,1952-02-01,day from Hill,epoch,header + archive day: second listed date,first search
-"red, first Palomar (south)",590793,969,66505,1954-01-27,1954.01,,1954-01-27,,1954-01-28,day from Hill,epoch,header + archive day: second listed date,first search
-"red, ESO",262147,8775,3,1990-08-23,1990.65,1990-10-11,,1990.55 1990.61,,,cannot tell,archive day + epoch: second listed date; list: plate number,first search
-"red, ESO",262150,6720,6,1988-01-01,1987.0,1987-01-01,,1986.89 1987.28,1987-01-01,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, ESO",262157,8303,13,1989-11-22,1989.98,1989-11-22,,,1989-11-22,evening's date; after 0 h Universal Time it is the day after,epoch,"archive day + list: second listed date, plate number",first search
-"red, ESO",262176,7638,32,1989-10-14,1988.79,1988-10-14,,1988.88 1988.81,1988-10-14,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, ESO",262252,5771,108,1984-09-02,1984.67,1984-09-27,,1984.84 1984.73,,,cannot tell,archive day + epoch: second listed date; list: plate number,first search
-"red, ESO",262253,8133,109,1988-07-07,1989.52,1989-07-07,,1989.67 1989.42,1989-07-07,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, ESO",262365,4753,221,1983-04-18,1982.3,1982-04-18,,1982.48 1982.53,1982-04-18,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, ESO",262376,7574,232,1988-09-07,1988.88,1988-09-07,,,1988-09-07,evening's date; after 0 h Universal Time it is the day after,epoch,"archive day + list: second listed date, plate number",first search
-"red, ESO",262491,8121,347,1988-07-02,1989.51,1989-07-02,,1989.62 1989.50,1989-07-02,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, ESO",262552,8138,408,1989-01-31,1989.08,1989-07-13,,1989.40 1989.63,1989-07-13,evening's date; after 0 h Universal Time it is the day after,day and epoch,"archive day + epoch: second listed date; list: plate number, Sun, stars",first search
-"red, ESO",262620,8779,476,1990-12-31,1991.0,1990-10-12,,1990.79 1990.67,1990-10-12,evening's date; after 0 h Universal Time it is the day after,day and epoch,"list: plate number, Sun; archive day + epoch: second listed date",first search
-"red, ESO",262673,8178,529,1988-08-28,1989.66,1989-08-28,,1989.64 1989.77,1989-08-28,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search
-"red, second Palomar",459108,2158,131428,1986-09-18,1986.72,,1988-09-17,,1988-09-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524682,4646,131466,1992-06-06,1992.43,,1992-07-05,,1992-07-06,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",525023,5294,131807,1993-07-08,1993.52,,1993-07-14,,1993-07-14,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524817,5331,131601,1993-07-08,1993.52,,1993-07-28,,1993-07-28,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524435,5364,131219,1993-08-10,1993.61,,1993-08-16,,1993-08-16,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",525027,6305,131811,1995-06-23,1995.48,,1995-07-22,,1995-07-23,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524985,6527,131769,1992-12-20,1992.97,,1995-10-20,,1995-10-21,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524344,7051,131128,1996-10-20,1996.8,,1996-10-01,,1996-10-02,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524342,7053,131126,1996-10-30,1996.83,,1996-10-02,,1996-10-03,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524408,7146,131192,1996-12-10,1996.94,,1996-11-30,,1996-12-01,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524413,7147,131197,1996-12-10,1996.94,,1996-11-30,,1996-12-01,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524384,7330,131168,1993-03-19,1993.22,,1997-03-20,,1997-03-20,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"blue, second Palomar",393223,7639,131079,1998-03-18,1998.21,,1998-04-17,,1998-04-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524719,7780,131503,1999-03-19,1999.22,,1999-02-23,,1999-02-24,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"infrared, second Palomar",524856,7781,131640,1999-03-19,1999.22,,1999-02-23,,1999-02-24,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
-"blue, second Palomar",393253,7814,131109,1999-04-03,1999.26,,1999-04-17,,1999-04-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list
+survey,plateID,plate,field,archive_day,archive_epoch,observatory_list,picture_header,year_by_the_stars,right_day,about_the_day,probably_wrong,witnesses,found,day_by_asteroid_trails
+"blue, Siding Spring",65571,1965,35,1975-12-11,1975.12,1975-12-11,,,1975-12-11,,epoch,"archive day + list: second listed date, plate number",first search,
+"blue, Siding Spring",65607,2289,71,1976-05-04,1976.26,1976-05-04,,,1976-05-04,,epoch,"archive day + list: second listed date, plate number",first search,
+"blue, Siding Spring",65637,1659,101,1975-07-10,1977.53,1975-07-10,,1975.50 1975.51,1975-07-10,,epoch,"archive day + list: second listed date, plate number, asteroid, stars",first search,
+"blue, Siding Spring",65682,6201,146,1980-08-05,1980.35,1980-08-05,,,1980-08-05,,epoch,"list + archive day: second listed date, plate number",first search,1980-08-05
+"blue, Siding Spring",65707,2355,171,1977-05-31,1977.42,1976-05-31,,1975.23 1976.53,,,cannot tell,list: plate number; archive day + epoch: second listed date,first search,
+"blue, Siding Spring",65732,5467,196,1979-11-17,1979.18,1979-11-17,,,1979-11-17,,epoch,"archive day + list: second listed date, plate number",first search,
+"blue, Siding Spring",65783,1929,247,1976-11-27,1975.91,1975-11-27,,,1975-11-27,,day,"list + epoch: second listed date, plate number, asteroid",first search,
+"blue, Siding Spring",65811,4406,275,1975-07-31,1978.58,1978-07-31,,1975.83 1981.42,1978-07-31,,day,"list + epoch: second listed date, plate number",first search,
+"blue, Siding Spring",65887,8046,351,1982-08-22,1982.73,1982-08-22,,,1982-08-22,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1982-08-22
+"blue, Siding Spring",65943,6468,407,1980-10-05,1980.85,1980-10-05,,,1980-10-05,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1980-10-05
+"blue, Siding Spring",65947,4606,411,1978-10-25,1978.9,1978-10-25,,,1978-10-25,,epoch,"archive day + list: second listed date, plate number",first search,1978-10-25
+"blue, Siding Spring",65990,2360,454,1976-05-31,1976.5,1976-05-31,,,1976-05-31,,epoch,"archive day + list: second listed date, plate number",first search,1976-05-31
+"blue, Siding Spring",66150,9749,614,1982-11-17,1984.88,1984-11-17,,1985.11 1985.03,1984-11-17,,day,"list + epoch: second listed date, plate number, stars",first search,
+"blue, Siding Spring",66217,8233,681,1982-11-14,1982.76,1982-11-14,,,1982-11-14,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1982-11-14
+"blue, Siding Spring",66316,8567,780,1983-05-11,1983.34,1983-05-11,,,1983-05-11,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1983-05-11
+"blue, Siding Spring",66370,9597,834,1984-09-22,1984.67,1984-09-22,,,1984-09-22,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1984-09-22
+"blue, Siding Spring",66384,8465,848,1983-01-15,1983.04,1983-04-05,,,1983-01-15,,observatory's list,"archive day + epoch: second listed date, asteroid; list: plate number; asteroid trails (Alay-Eddine), our own reading agrees: the archive's date is right",first search,1983-01-15
+"red, Siding Spring",131100,12146,28,1989-09-15,1989.71,1987-09-15,,1987.95 1987.94,1987-09-15,,day and epoch,"list: plate number, stars; archive day + epoch: second listed date",first search,
+"red, Siding Spring",131119,15013,47,1992-06-04,1992.26,1992-06-04,,,1992-06-04,,epoch,"archive day + list: second listed date, plate number",first search,
+"red, Siding Spring",131198,14721,126,1991-01-10,1992.03,1992-01-10,,1995.24 1993.23,1992-01-10,,day,"list + epoch: second listed date, plate number",first search,
+"red, Siding Spring",131387,14338,315,1991-05-06,1991.43,1991-05-06,,,1991-05-06,,epoch,"archive day + list: second listed date, plate number",first search,
+"red, Siding Spring",131408,13771,336,1990-07-21,1990.63,1990-07-21,,,1990-07-21,,epoch,"list + archive day: second listed date, plate number, asteroid",first search,1990-07-21
+"red, Siding Spring",131779,14268,707,1991-04-06,1991.43,1991-04-06,,,1991-04-06,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1991-04-06
+"red, Siding Spring",131890,12145,818,1987-09-15,1987.88,1987-09-15,,,1987-09-15,,epoch,"archive day + list: second listed date, plate number, asteroid",first search,1987-09-15
+"infrared, Siding Spring",196642,11584,34,1988-01-09,1987.02,1987-01-09,,1987.38 1987.34,1987-01-09,,day,"list + epoch: second listed date, plate number",first search,
+"infrared, Siding Spring",197256,17442,648,1993-03-03,1997.18,,,1996.98 1997.07,1997-03-03,,day,"epoch: stars; day from asteroid trails (Alay-Eddine), our own reading agrees",first search,1997-03-03
+"infrared, Siding Spring",197421,16314,813,1998-09-22,1994.73,,,1994.74 1994.68,1994-09-24,,day,epoch: stars,first search,
+"red, first Palomar (north)",328149,469,66005,1952-01-31,1953.0,,1952-01-31,,1952-02-01,day from Hill,epoch,header + archive day: second listed date,first search,
+"red, first Palomar (north)",328316,636,66172,1951-12-14,1952.95,,1952-12-13,,1952-12-14,day from Hill,day,header + epoch: second listed date,first search,
+"red, first Palomar (north)",328649,969,66505,1954-01-27,1954.01,,1954-01-27,,1954-01-28,day from Hill,epoch,header + archive day: second listed date,first search,
+"red, first Palomar (north)",328747,1067,66603,1954-05-25,1954.37,,1954-05-24,,1954-05-25,day from Hill,epoch,header + archive day: second listed date,first search,
+"blue, second Palomar",393986,5017,131842,1992-01-24,1993.06,,1993-01-24,,1993-01-24,Coffy's list,day,header + epoch: second listed date,first search,1993-01-24
+"red, second Palomar",459153,4637,131473,1992-06-30,1993.5,,1992-06-29,,1992-06-30,Coffy's list,epoch,header + archive day: second listed date,first search,
+"red, second Palomar",459167,2864,131487,1989-10-29,1989.74,,1989-10-29,,1989-10-29,Coffy's list,epoch,header + archive day: second listed date,first search,1989-10-29
+"red, second Palomar",459225,7719,131545,1999-11-11,1998.86,,,,1998-11-11,Coffy's list,day,,first search said: cannot tell,1998-11-11
+"red, second Palomar",459369,4268,131689,1991-10-06,1991.08,,1991-10-05,,1991-10-06,Coffy's list,epoch,header + archive day: second listed date,first search,1991-10-06
+"red, second Palomar",459537,6735,131857,1996-04-10,1996.76,,1996-04-09,,1996-04-10,Coffy's list,epoch,header + archive day: second listed date,first search,1996-04-10
+"infrared, second Palomar",524304,7769,131088,1999-01-13,1999.06,,1999-01-22,,1999-01-23,Coffy's list,day,header + epoch: second listed date,first search,
+"infrared, second Palomar",524315,6925,131099,1996-06-17,1996.46,,1996-07-16,,1996-07-17,Coffy's list,day and epoch,archive day + epoch: second listed date,first search said: picture header,
+"infrared, second Palomar",524382,7829,131166,1999-04-20,1999.39,,1999-05-19,,1999-05-20,Coffy's list,day,header + epoch: second listed date,first search,
+"infrared, second Palomar",524476,5861,131260,1994-06-10,1994.44,,1994-06-19,,1994-06-20,Coffy's list,day and epoch,archive day + epoch: second listed date,first search said: picture header,
+"red, first Palomar (south)",590293,469,66005,1952-01-31,1953.0,,1952-01-31,,1952-02-01,day from Hill,epoch,header + archive day: second listed date,first search,
+"red, first Palomar (south)",590793,969,66505,1954-01-27,1954.01,,1954-01-27,,1954-01-28,day from Hill,epoch,header + archive day: second listed date,first search,
+"red, ESO",262147,8775,3,1990-08-23,1990.65,1990-10-11,,1990.55 1990.61,,,cannot tell,archive day + epoch: second listed date; list: plate number,first search,
+"red, ESO",262150,6720,6,1988-01-01,1987.0,1987-01-01,,1986.89 1987.28,1987-01-01,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,
+"red, ESO",262157,8303,13,1989-11-22,1989.98,1989-11-22,,,1989-11-22,evening's date; after 0 h Universal Time it is the day after,epoch,"archive day + list: second listed date, plate number",first search,
+"red, ESO",262176,7638,32,1989-10-14,1988.79,1988-10-14,,1988.88 1988.81,1988-10-14,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,
+"red, ESO",262252,5771,108,1984-09-02,1984.67,1984-09-27,,1984.84 1984.73,,,cannot tell,archive day + epoch: second listed date; list: plate number,first search,
+"red, ESO",262253,8133,109,1988-07-07,1989.52,1989-07-07,,1989.67 1989.42,1989-07-07,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,
+"red, ESO",262365,4753,221,1983-04-18,1982.3,1982-04-18,,1982.48 1982.53,1982-04-18,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,
+"red, ESO",262376,7574,232,1988-09-07,1988.88,1988-09-07,,,1988-09-07,evening's date; after 0 h Universal Time it is the day after,epoch,"archive day + list: second listed date, plate number",first search,
+"red, ESO",262491,8121,347,1988-07-02,1989.51,1989-07-02,,1989.62 1989.50,1989-07-02,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,
+"red, ESO",262552,8138,408,1989-01-31,1989.08,1989-07-13,,1989.40 1989.63,1989-07-13,evening's date; after 0 h Universal Time it is the day after,day and epoch,"archive day + epoch: second listed date; list: plate number, Sun, stars",first search,
+"red, ESO",262620,8779,476,1990-12-31,1991.0,1990-10-12,,1990.79 1990.67,1990-10-12,evening's date; after 0 h Universal Time it is the day after,day and epoch,"list: plate number, Sun; archive day + epoch: second listed date",first search,
+"red, ESO",262673,8178,529,1988-08-28,1989.66,1989-08-28,,1989.64 1989.77,1989-08-28,evening's date; after 0 h Universal Time it is the day after,day,"list + epoch: second listed date, plate number, stars",first search,1989-08-29
+"red, second Palomar",459108,2158,131428,1986-09-18,1986.72,,1988-09-17,,1988-09-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,1988-09-18
+"infrared, second Palomar",524682,4646,131466,1992-06-06,1992.43,,1992-07-05,,1992-07-06,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524817,5331,131601,1993-07-08,1993.52,,1993-07-28,,1993-07-28,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524435,5364,131219,1993-08-10,1993.61,,1993-08-16,,1993-08-16,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",525027,6305,131811,1995-06-23,1995.48,,1995-07-22,,1995-07-23,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524985,6527,131769,1992-12-20,1992.97,,1995-10-20,,1995-10-21,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,1995-10-21
+"infrared, second Palomar",524344,7051,131128,1996-10-20,1996.8,,1996-10-01,,1996-10-02,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524342,7053,131126,1996-10-30,1996.83,,1996-10-02,,1996-10-03,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524408,7146,131192,1996-12-10,1996.94,,1996-11-30,,1996-12-01,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524413,7147,131197,1996-12-10,1996.94,,1996-11-30,,1996-12-01,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"infrared, second Palomar",524384,7330,131168,1993-03-19,1993.22,,1997-03-20,,1997-03-20,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"blue, second Palomar",393223,7639,131079,1998-03-18,1998.21,,1998-04-17,,1998-04-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,
+"blue, second Palomar",393253,7814,131109,1999-04-03,1999.26,,1999-04-17,,1999-04-18,Coffy's list,day and epoch,"Coffy's list, plate number",with Coffy's list,

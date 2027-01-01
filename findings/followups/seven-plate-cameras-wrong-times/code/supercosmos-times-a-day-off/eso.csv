@@ -353,7 +353,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, ESO",262196,6181,52,1985-08-14,00:44,120,46290.3750,46292.3696,1985-08-15T08:52,2,"archive's day is the evening's, one day added"
 "red, ESO",262599,6185,455,1985-08-16,16:37,120,46293.0300,46294.0269,1985-08-17T00:39,1,archive's day
 "red, ESO",262750,6187,606,1985-08-16,22:40,120,46293.2810,46294.2783,1985-08-17T06:41,1,"archive's day is the evening's, one day added"
-"red, ESO",262540,6191,396,1985-08-18,17:35,120,46295.0640,46296.0616,1985-08-19T01:29,1,"archive's day is the evening's, one day added"
+"red, ESO",262540,6191,396,1985-08-18,17:35,120,46295.0640,46296.0616,1985-08-19T01:29,1,"archive's day is the evening's, one day added; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 01:47 UT, not taken over: uncertain there"
 "red, ESO",262744,6192,600,1985-08-18,20:40,120,46295.1920,46296.1897,1985-08-19T04:33,1,"archive's day is the evening's, one day added"
 "red, ESO",262488,6200,344,1985-09-04,21:12,120,46312.1680,46313.1655,1985-09-05T03:58,1,"archive's day is the evening's, one day added"
 "red, ESO",262544,6202,400,1985-09-05,19:15,120,46313.0840,46314.0817,1985-09-06T01:58,1,"archive's day is the evening's, one day added"
@@ -485,7 +485,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, ESO",262285,6899,141,1987-05-08,18:00,120,46923.3610,46924.3588,1987-05-09T08:37,1,"archive's day is the evening's, one day added"
 "red, ESO",262738,6921,594,1987-06-19,18:35,120,46965.2710,46966.2683,1987-06-20T06:26,1,"archive's day is the evening's, one day added"
 "red, ESO",262152,6931,8,1987-06-23,13:30,120,46969.0490,46970.0462,1987-06-24T01:06,1,"archive's day is the evening's, one day added"
-"red, ESO",262529,6935,385,1987-06-25,14:55,120,46971.1020,46972.0996,1987-06-26T02:23,1,"archive's day is the evening's, one day added"
+"red, ESO",262529,6935,385,1987-06-25,14:55,120,46971.1020,46972.0996,1987-06-26T02:23,1,"archive's day is the evening's, one day added; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 00:56 UT, not taken over: we couldn't test it: too few asteroids"
 "red, ESO",262539,6936,395,1987-06-25,17:15,120,46971.1990,46972.1965,1987-06-26T04:43,1,"archive's day is the evening's, one day added"
 "red, ESO",262743,6938,599,1987-06-25,20:15,120,46971.3240,46972.3212,1987-06-26T07:42,1,"archive's day is the evening's, one day added"
 "red, ESO",262468,6939,324,1987-06-26,12:40,120,46972.0060,46973.0033,1987-06-27T00:05,1,archive's day
@@ -579,7 +579,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, ESO",262168,8151,24,1989-08-05,17:00,120,47743.0750,47744.0728,1989-08-06T01:45,1,"archive's day is the evening's, one day added"
 "red, ESO",262293,8154,149,1989-08-05,23:02,120,47743.3260,47744.3235,1989-08-06T07:46,1,"archive's day is the evening's, one day added"
 "red, ESO",262223,8157,79,1989-08-09,23:45,120,47747.3450,47748.3423,1989-08-10T08:13,1,"archive's day is the evening's, one day added"
-"red, ESO",262673,8178,529,1988-08-28,19:50,120,47401.1300,,,,"day probably wrong, see wrong-dates.csv"
+"red, ESO",262673,8178,529,1988-08-28,19:50,120,47401.1300,47767.1271,1989-08-29T03:03,366,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading decides nothing"
 "red, ESO",262560,8226,416,1989-09-24,01:40,120,47793.2990,47794.2964,1989-09-25T07:07,1,"archive's day is the evening's, one day added"
 "red, ESO",262170,8227,26,1989-09-25,20:08,120,47795.0640,47795.0637,1989-09-26T01:32,0,"archive's day is the evening's, one day added"
 "red, ESO",262431,8231,287,1989-09-26,20:31,120,47796.0770,47796.0769,1989-09-27T01:51,0,"archive's day is the evening's, one day added"

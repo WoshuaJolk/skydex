@@ -217,7 +217,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",65770,2525,234,1976-08-19,19:50,60,43008.5250,43009.5221,1976-08-19T12:32,1,archive's day
 "blue, Siding Spring",65717,2529,181,1976-08-20,16:55,60,43009.4010,43010.3982,1976-08-20T09:33,1,archive's day
 "blue, Siding Spring",65766,2530,230,1976-08-20,18:20,60,43009.4600,43010.4571,1976-08-20T10:58,1,archive's day
-"blue, Siding Spring",65940,2532,404,1976-08-20,21:15,60,43009.5810,43010.5783,1976-08-20T13:53,1,archive's day
+"blue, Siding Spring",65940,2532,404,1976-08-20,21:15,60,43009.5810,43010.5748,1976-08-20T13:48,1,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "blue, Siding Spring",65827,2533,291,1976-08-20,22:32,60,43009.6340,43010.6316,1976-08-20T15:10,1,archive's day
 "blue, Siding Spring",65872,2538,336,1976-08-21,18:13,60,43010.4520,43011.4495,1976-08-21T10:47,1,archive's day
 "blue, Siding Spring",65642,2539,106,1976-08-21,20:04,60,43010.5290,43011.5264,1976-08-21T12:38,1,archive's day
@@ -243,7 +243,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",65695,2673,159,1976-10-28,04:55,70,43078.7150,43079.7119,1976-10-28T17:05,1,archive's day
 "blue, Siding Spring",65656,2677,120,1976-10-29,05:19,60,43079.7250,43080.7223,1976-10-29T17:20,1,archive's day
 "blue, Siding Spring",66142,2684,606,1976-11-16,23:47,60,43098.4430,43098.4433,1976-11-16T10:38,0,archive's day
-"blue, Siding Spring",65945,2693,409,1976-11-17,23:55,60,43099.4460,43099.4461,1976-11-17T10:42,0,archive's day
+"blue, Siding Spring",65945,2693,409,1976-11-17,23:55,60,43099.4460,43099.4426,1976-11-17T10:37,0,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "blue, Siding Spring",65946,2696,410,1976-11-18,00:02,55,43099.4490,43100.4465,1976-11-18T10:43,1,archive's day
 "blue, Siding Spring",65894,2698,358,1976-11-18,02:21,60,43099.5470,43100.5445,1976-11-18T13:04,1,archive's day
 "blue, Siding Spring",65955,2699,419,1976-11-18,03:38,60,43099.6010,43100.5978,1976-11-18T14:21,1,archive's day
@@ -474,7 +474,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",65636,5088,100,1979-06-16,15:20,50,44039.5110,44040.5084,1979-06-16T12:12,1,archive's day
 "blue, Siding Spring",66399,5099,863,1979-06-24,12:45,75.9,44047.3910,44048.3882,1979-06-24T09:19,1,archive's day
 "blue, Siding Spring",66193,5101,657,1979-06-24,16:21,75,44047.5400,44048.5375,1979-06-24T12:54,1,archive's day
-"blue, Siding Spring",66002,5113,466,1979-06-25,21:46,70,44048.7610,44049.7581,1979-06-25T18:12,1,archive's day
+"blue, Siding Spring",66002,5113,466,1979-06-25,21:46,70,44048.7610,44049.7539,1979-06-25T18:06,1,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "blue, Siding Spring",65684,5152,148,1979-07-06,22:36,75,44059.7670,44060.7644,1979-07-06T18:21,1,archive's day
 "blue, Siding Spring",66405,5193,869,1979-07-18,14:44,75,44071.4080,44072.4048,1979-07-18T09:43,1,archive's day
 "blue, Siding Spring",66134,5276,598,1979-08-14,20:39,65,44098.5760,44099.5734,1979-08-14T13:46,1,archive's day
@@ -518,7 +518,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",65853,5632,317,1980-01-24,10:00,68,44261.6870,44262.6842,1980-01-24T16:25,1,archive's day
 "blue, Siding Spring",66023,5643,487,1980-02-08,05:32,65,44276.4590,44277.4566,1980-02-08T10:58,1,archive's day
 "blue, Siding Spring",65659,5644,123,1980-02-08,07:12,65,44276.5290,44277.5258,1980-02-08T12:37,1,archive's day
-"blue, Siding Spring",66035,5653,499,1980-02-12,08:52,65,44280.5870,44281.5841,1980-02-12T14:01,1,archive's day
+"blue, Siding Spring",66035,5653,499,1980-02-12,08:52,65,44280.5870,44281.5876,1980-02-12T14:06,1,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "blue, Siding Spring",65792,5658,256,1980-02-13,06:29,64,44281.4850,44282.4820,1980-02-13T11:34,1,archive's day
 "blue, Siding Spring",65975,5697,439,1980-02-20,11:21,65,44288.6680,44289.6655,1980-02-20T15:58,1,archive's day
 "blue, Siding Spring",66094,5737,558,1980-03-14,07:06,55,44311.4250,44312.4226,1980-03-14T10:09,1,archive's day
@@ -553,7 +553,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",66409,6192,873,1980-08-04,15:49,65,44454.4010,44455.3978,1980-08-04T09:33,1,archive's day
 "blue, Siding Spring",65682,6201,146,1980-08-05,21:40,65,44455.6410,44456.6382,1980-08-05T15:19,1,archive's day
 "blue, Siding Spring",65941,6231,405,1980-08-09,21:35,65,44459.6270,44460.6238,1980-08-09T14:58,1,archive's day
-"blue, Siding Spring",66415,6237,879,1980-08-10,18:14,60,44460.4830,44461.4801,1980-08-10T11:31,1,archive's day
+"blue, Siding Spring",66415,6237,879,1980-08-10,18:14,60,44460.4830,44461.4829,1980-08-10T11:35,1,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "blue, Siding Spring",66010,6277,474,1980-08-18,23:59,65,44468.7020,44469.6990,1980-08-18T16:47,1,archive's day
 "blue, Siding Spring",66083,6385,547,1980-09-16,01:47,65,44496.7000,44498.6946,1980-09-16T16:40,2,archive's day
 "blue, Siding Spring",66004,6436,468,1980-09-30,22:24,65,44512.5160,44512.5158,1980-09-30T12:23,0,archive's day
@@ -677,7 +677,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "blue, Siding Spring",66312,8444,776,1983-03-11,08:27,60,45403.4930,45404.4906,1983-03-11T11:46,1,archive's day
 "blue, Siding Spring",66255,8452,719,1983-03-12,12:41,60,45404.6670,45405.6638,1983-03-12T15:56,1,archive's day
 "blue, Siding Spring",66243,8454,707,1983-03-13,09:00,60,45405.5110,45406.5080,1983-03-13T12:12,1,archive's day
-"blue, Siding Spring",66384,8465,848,1983-01-15,09:15,60,45348.6770,,,,"day open, see wrong-dates.csv"
+"blue, Siding Spring",66384,8465,848,1983-01-15,09:15,60,45348.6770,45349.6736,1983-01-15T16:10,1,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "blue, Siding Spring",66385,8475,849,1983-04-14,08:41,60,45437.4100,45438.4075,1983-04-14T09:47,1,archive's day
 "blue, Siding Spring",66248,8481,712,1983-04-15,10:40,60,45438.4900,45439.4872,1983-04-15T11:42,1,archive's day
 "blue, Siding Spring",66392,8487,856,1983-04-17,10:26,60,45440.4750,45441.4720,1983-04-17T11:20,1,archive's day
@@ -1089,7 +1089,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131471,13842,399,1990-09-19,19:06,60,48152.4110,48153.4081,1990-09-19T09:48,1,archive's day
 "red, Siding Spring",131415,13844,343,1990-09-20,21:15,60,48153.4970,48154.4947,1990-09-20T11:52,1,archive's day
 "red, Siding Spring",131417,13849,345,1990-09-21,22:10,75,48154.5380,48155.5353,1990-09-21T12:51,1,archive's day
-"red, Siding Spring",131305,13854,233,1990-09-22,19:20,75,48156.4150,48156.4148,1990-09-22T09:57,0,archive's day
+"red, Siding Spring",131305,13854,233,1990-09-22,19:20,75,48156.4150,48156.4204,1990-09-22T10:05,0,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "red, Siding Spring",131749,13856,677,1990-09-22,22:28,75,48156.5450,48156.5450,1990-09-22T13:05,0,archive's day
 "red, Siding Spring",131319,13858,247,1990-09-22,02:15,75,48155.7050,48156.7022,1990-09-22T16:51,1,archive's day
 "red, Siding Spring",131669,13861,597,1990-09-23,19:35,65,48157.4190,48157.4190,1990-09-23T10:03,0,archive's day
@@ -1152,7 +1152,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131923,14219,851,1991-03-18,09:00,65,48332.4990,48333.4959,1991-03-18T11:54,1,archive's day
 "red, Siding Spring",131927,14220,855,1991-03-18,10:23,65,48332.5560,48333.5534,1991-03-18T13:17,1,archive's day
 "red, Siding Spring",131515,14222,443,1991-03-18,13:03,65,48332.6670,48333.6642,1991-03-18T15:56,1,archive's day
-"red, Siding Spring",131797,14226,725,1991-03-19,15:00,63.6,48333.7450,48334.7420,1991-03-19T17:48,1,archive's day
+"red, Siding Spring",131797,14226,725,1991-03-19,15:00,63.6,48333.7450,48334.7538,1991-03-19T18:05,1,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "red, Siding Spring",131250,14233,178,1991-03-21,15:56,45,48335.7720,48336.7689,1991-03-21T18:27,1,archive's day
 "red, Siding Spring",131656,14242,584,1991-03-23,15:20,60,48337.7460,48338.7437,1991-03-23T17:51,1,archive's day
 "red, Siding Spring",131342,14247,270,1991-03-24,12:58,50,48338.6420,48339.6392,1991-03-24T15:20,1,archive's day
@@ -1195,7 +1195,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131387,14338,315,1991-05-06,09:40,55,48381.3890,48382.3864,1991-05-06T09:16,1,archive's day
 "red, Siding Spring",131452,14340,380,1991-05-06,12:10,60,48381.4950,48382.4920,1991-05-06T11:48,1,archive's day
 "red, Siding Spring",131786,14342,714,1991-05-07,11:06,60,48382.4480,48383.4449,1991-05-07T10:41,1,archive's day
-"red, Siding Spring",131291,14347,219,1991-05-11,13:29,180,48386.5770,48387.5747,1991-05-11T13:48,1,archive's day
+"red, Siding Spring",131291,14347,219,1991-05-11,13:29,180,48386.5770,48387.5330,1991-05-11T12:48,0.96,length of the exposure is wrong in the observatory's log (180 for 60 minutes): Maxime Alay-Eddine
 "red, Siding Spring",131340,14361,268,1991-06-01,10:58,55,48407.3720,48408.3694,1991-06-01T08:52,1,archive's day
 "red, Siding Spring",131204,14362,132,1991-06-01,12:09,40,48407.4160,48408.4134,1991-06-01T09:55,1,archive's day
 "red, Siding Spring",131459,14364,387,1991-06-14,14:27,55,48420.4810,48421.4786,1991-06-14T11:29,1,archive's day
@@ -1203,7 +1203,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131170,14405,98,1991-07-17,19:22,40,48453.5900,48454.5876,1991-07-17T14:06,1,archive's day
 "red, Siding Spring",131747,14407,675,1991-07-17,20:54,60,48453.6610,48454.6583,1991-07-17T15:48,1,archive's day
 "red, Siding Spring",131819,14408,747,1991-07-17,22:13,60,48453.7160,48454.7130,1991-07-17T17:07,1,archive's day
-"red, Siding Spring",131533,14413,461,1991-07-18,20:24,60,48454.6380,48455.6348,1991-07-18T15:14,1,archive's day
+"red, Siding Spring",131533,14413,461,1991-07-18,20:24,60,48454.6380,48455.6494,1991-07-18T15:35,1,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "red, Siding Spring",131658,14431,586,1991-08-02,16:00,58,48469.4130,48470.4103,1991-08-02T09:51,1,archive's day
 "red, Siding Spring",131661,14432,589,1991-08-02,17:19,48,48469.4640,48470.4615,1991-08-02T11:05,1,archive's day
 "red, Siding Spring",131664,14433,592,1991-08-02,18:25,44,48469.5090,48470.5059,1991-08-02T12:08,1,archive's day
@@ -1218,7 +1218,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131304,14453,232,1991-08-08,19:10,55,48475.5270,48476.5245,1991-08-08T12:35,1,archive's day
 "red, Siding Spring",131655,14455,583,1991-08-11,15:57,65,48478.3890,48479.3861,1991-08-11T09:16,1,archive's day
 "red, Siding Spring",131592,14456,520,1991-08-11,17:38,50,48478.4540,48479.4508,1991-08-11T10:49,1,archive's day
-"red, Siding Spring",131256,14457,184,1991-08-11,19:18,65,48478.5280,48479.5253,1991-08-11T12:36,1,archive's day
+"red, Siding Spring",131256,14457,184,1991-08-11,19:18,65,48478.5280,48479.5107,1991-08-11T12:15,1,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "red, Siding Spring",131299,14458,227,1991-08-12,16:07,45,48479.3860,48480.3833,1991-08-12T09:12,1,archive's day
 "red, Siding Spring",131596,14464,524,1991-08-13,18:39,45,48480.4890,48481.4859,1991-08-13T11:40,1,archive's day
 "red, Siding Spring",131085,14482,13,1991-08-18,01:12,65,48484.7570,48486.7513,1991-08-18T18:02,2,archive's day
@@ -1248,7 +1248,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131681,14539,609,1991-09-06,00:09,60,48503.6600,48505.6541,1991-09-06T15:42,2,archive's day
 "red, Siding Spring",131684,14540,612,1991-09-06,01:28,60,48503.7140,48505.7088,1991-09-06T17:01,2,archive's day
 "red, Siding Spring",131593,14542,521,1991-09-07,18:09,40,48505.3980,48506.3951,1991-09-07T09:29,1,archive's day
-"red, Siding Spring",131363,14553,291,1991-09-13,23:26,60,48511.6080,48512.6052,1991-09-13T14:31,1,archive's day
+"red, Siding Spring",131363,14553,291,1991-09-13,23:26,60,48511.6080,48512.6253,1991-09-13T15:00,1,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "red, Siding Spring",131757,14554,685,1991-09-13,01:18,65,48510.6900,48512.6845,1991-09-13T16:26,2,archive's day
 "red, Siding Spring",131430,14555,358,1991-09-13,03:15,60,48510.7690,48512.7638,1991-09-13T18:20,2,archive's day
 "red, Siding Spring",131534,14562,462,1991-09-27,20:12,60,48526.4330,48526.4326,1991-09-27T10:23,0,archive's day
@@ -1361,7 +1361,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131801,15031,729,1992-06-23,17:25,60,48795.5800,48796.5770,1992-06-23T13:51,1,archive's day
 "red, Siding Spring",131249,15056,177,1992-07-21,16:10,50,48823.4480,48824.4451,1992-07-21T10:41,1,archive's day
 "red, Siding Spring",131526,15057,454,1992-07-21,17:28,45,48823.5000,48824.4974,1992-07-21T11:56,1,archive's day
-"red, Siding Spring",131530,15058,458,1992-07-21,18:53,40,48823.5570,48824.5546,1992-07-21T13:19,1,archive's day
+"red, Siding Spring",131530,15058,458,1992-07-21,18:53,40,48823.5570,48824.5504,1992-07-21T13:13,1,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "red, Siding Spring",131660,15063,588,1992-07-22,17:17,45,48824.4900,48825.4871,1992-07-22T11:41,1,archive's day
 "red, Siding Spring",131352,15064,280,1992-07-22,18:29,45,48824.5400,48825.5369,1992-07-22T12:53,1,archive's day
 "red, Siding Spring",131665,15065,593,1992-07-22,19:37,45,48824.5870,48825.5840,1992-07-22T14:01,1,archive's day
@@ -1402,7 +1402,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131498,15271,426,1992-12-27,06:46,60,48982.6240,48983.6211,1992-12-27T14:54,1,archive's day
 "red, Siding Spring",131499,15272,427,1992-12-27,08:12,60,48982.6830,48983.6807,1992-12-27T16:20,1,archive's day
 "red, Siding Spring",131104,15291,32,1993-01-17,06:10,60,49003.5420,49004.5389,1993-01-17T12:56,1,archive's day
-"red, Siding Spring",131697,15295,625,1993-01-19,05:12,65,49005.4980,49006.4950,1993-01-19T11:53,1,archive's day
+"red, Siding Spring",131697,15295,625,1993-01-19,05:12,65,49005.4980,49006.5013,1993-01-19T12:02,1,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "red, Siding Spring",131573,15311,501,1993-01-31,09:00,65,49017.6230,49018.6201,1993-01-31T14:53,1,archive's day
 "red, Siding Spring",131713,15312,641,1993-01-31,10:26,65,49017.6820,49018.6797,1993-01-31T16:19,1,archive's day
 "red, Siding Spring",131339,15313,267,1993-01-31,11:51,60,49017.7400,49018.7368,1993-01-31T17:41,1,archive's day
@@ -1450,7 +1450,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131347,15529,275,1993-04-28,15:57,50,49104.6690,49105.6662,1993-04-28T15:59,1,archive's day
 "red, Siding Spring",131668,15554,596,1993-05-20,18:59,60,49126.7380,49127.7356,1993-05-20T17:39,1,archive's day
 "red, Siding Spring",131513,15555,441,1993-05-23,11:50,60,49129.4330,49130.4303,1993-05-23T10:20,1,archive's day
-"red, Siding Spring",131654,15557,582,1993-05-23,15:26,60,49129.5830,49130.5799,1993-05-23T13:55,1,archive's day
+"red, Siding Spring",131654,15557,582,1993-05-23,15:26,60,49129.5830,49130.5618,1993-05-23T13:29,0.98,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "red, Siding Spring",131581,15559,509,1993-05-24,13:03,55,49130.4790,49131.4764,1993-05-24T11:26,1,archive's day
 "red, Siding Spring",131722,15560,650,1993-05-24,14:18,55,49130.5310,49131.5283,1993-05-24T12:41,1,archive's day
 "red, Siding Spring",131412,15584,340,1993-05-28,20:21,60,49134.7730,49135.7705,1993-05-28T18:30,1,archive's day
@@ -1540,7 +1540,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131494,16367,422,1994-10-14,04:24,60,49638.7290,49639.7262,1994-10-14T17:26,1,archive's day
 "red, Siding Spring",131475,16376,403,1994-10-24,22:18,60,49649.4450,49649.4454,1994-10-24T10:41,0,archive's day
 "red, Siding Spring",131380,16408,308,1994-11-11,05:53,58,49666.7130,49667.7107,1994-11-11T17:03,1,archive's day
-"red, Siding Spring",131486,16412,414,1994-11-22,02:14,60,49677.5320,49678.5297,1994-11-22T12:43,1,archive's day
+"red, Siding Spring",131486,16412,414,1994-11-22,02:14,60,49677.5320,49678.4846,1994-11-22T11:38,0.95,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "red, Siding Spring",131551,16430,479,1994-12-03,02:33,65,49688.5170,49689.5145,1994-12-03T12:21,1,archive's day
 "red, Siding Spring",131756,16431,684,1994-12-04,01:11,70,49689.4590,49690.4567,1994-12-04T10:58,1,archive's day
 "red, Siding Spring",131488,16432,416,1994-12-04,02:42,75,49689.5240,49690.5215,1994-12-04T12:31,1,archive's day
@@ -1557,7 +1557,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131436,16481,364,1994-12-31,04:47,70,49716.5350,49717.5326,1994-12-31T12:47,1,archive's day
 "red, Siding Spring",131497,16487,425,1995-01-24,04:52,75,49740.4750,49741.4723,1995-01-24T11:20,1,archive's day
 "red, Siding Spring",131327,16488,255,1995-01-24,06:27,80,49740.5430,49741.5398,1995-01-24T12:57,1,archive's day
-"red, Siding Spring",131193,16489,121,1995-01-25,04:55,60,49741.4690,49742.4664,1995-01-25T11:12,1,archive's day
+"red, Siding Spring",131193,16489,121,1995-01-25,04:55,60,49741.4690,49742.4713,1995-01-25T11:19,1,"hour of the observatory's log, from Maxime Alay-Eddine's table; Edinburgh's archive has another one"
 "red, Siding Spring",131381,16490,309,1995-01-25,06:34,70,49741.5410,49742.5385,1995-01-25T12:55,1,archive's day
 "red, Siding Spring",131631,16494,559,1995-01-29,06:34,63,49745.5280,49746.5251,1995-01-29T12:36,1,archive's day
 "red, Siding Spring",131565,16496,493,1995-02-01,07:58,57,49748.5760,49749.5730,1995-02-01T13:45,1,archive's day
@@ -1590,7 +1590,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131356,16633,284,1995-05-31,18:45,80,49867.7070,49868.7041,1995-05-31T16:54,1,archive's day
 "red, Siding Spring",131537,16634,465,1995-05-31,20:35,90,49867.7870,49868.7838,1995-05-31T18:49,1,archive's day
 "red, Siding Spring",131404,16643,332,1995-06-04,17:12,50,49871.6210,49872.6184,1995-06-04T14:50,1,archive's day
-"red, Siding Spring",131473,16650,401,1995-06-05,20:51,65,49872.7750,49873.7725,1995-06-05T18:32,1,archive's day
+"red, Siding Spring",131473,16650,401,1995-06-05,20:51,65,49872.7750,49873.7239,1995-06-05T17:22,0.95,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "red, Siding Spring",131672,16651,600,1995-06-05,21:15,64,49872.7920,49873.7888,1995-06-05T18:56,1,archive's day
 "red, Siding Spring",131398,16667,326,1995-06-23,14:15,70,49890.4540,49891.4509,1995-06-23T10:49,1,archive's day
 "red, Siding Spring",131514,16674,442,1995-07-03,13:33,59,49900.3930,49901.3907,1995-07-03T09:23,1,archive's day
@@ -1608,9 +1608,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131254,16752,182,1995-08-28,17:20,70,49956.4020,49957.3988,1995-08-28T09:34,1,archive's day
 "red, Siding Spring",131176,16753,104,1995-08-28,18:50,80,49956.4670,49957.4646,1995-08-28T11:09,1,archive's day
 "red, Siding Spring",131219,16755,147,1995-08-28,22:12,80,49956.6070,49957.6045,1995-08-28T14:30,1,archive's day
-"red, Siding Spring",131902,16757,830,1995-08-28,02:33,80,49955.7910,49957.7852,1995-08-28T18:51,2,archive's day
+"red, Siding Spring",131902,16757,830,1995-08-28,02:33,80,49955.7910,49957.7526,1995-08-28T18:04,1.96,"hour of the observatory's log, from Maxime Alay-Eddine's table; Edinburgh's archive has another one, eight asteroids of ours speak for the log"
 "red, Siding Spring",131605,16761,533,1995-08-29,21:32,80,49957.5770,49958.5741,1995-08-29T13:47,1,archive's day
-"red, Siding Spring",131679,16762,607,1995-08-29,23:00,80,49957.6380,49958.6350,1995-08-29T15:14,1,archive's day
+"red, Siding Spring",131679,16762,607,1995-08-29,23:00,80,49957.6380,49958.6489,1995-08-29T15:34,1,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "red, Siding Spring",131477,16785,405,1995-09-22,21:32,80,49982.5090,49982.5085,1995-09-22T12:12,0,archive's day
 "red, Siding Spring",131540,16810,468,1995-10-12,20:47,80,50002.4230,50002.4228,1995-10-12T10:09,0,archive's day
 "red, Siding Spring",131606,16822,534,1995-10-16,22:01,80,50006.4630,50006.4631,1995-10-16T11:07,0,archive's day
@@ -1650,7 +1650,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131796,17017,724,1996-03-25,14:56,75,50166.7270,50167.7247,1996-03-25T17:24,1,archive's day
 "red, Siding Spring",131516,17021,444,1996-03-26,13:11,60,50167.6470,50168.6440,1996-03-26T15:27,1,archive's day
 "red, Siding Spring",131137,17035,65,1996-04-15,13:08,55,50187.5880,50188.5856,1996-04-15T14:03,1,archive's day
-"red, Siding Spring",131584,17036,512,1996-04-15,14:59,70,50187.6700,50188.6677,1996-04-15T16:01,1,archive's day
+"red, Siding Spring",131584,17036,512,1996-04-15,14:59,70,50187.6700,50188.6941,1996-04-15T16:39,1.02,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 16:20 UT, not taken over: interrupted exposure, our hour comes from its pieces in the picture"
 "red, Siding Spring",131867,17047,795,1996-04-18,14:52,60,50190.6540,50191.6512,1996-04-18T15:38,1,archive's day
 "red, Siding Spring",131657,17048,585,1996-04-18,16:18,55,50190.7120,50191.7090,1996-04-18T17:01,1,archive's day
 "red, Siding Spring",131081,17049,9,1996-04-18,17:38,50,50190.7650,50191.7627,1996-04-18T18:18,1,archive's day
@@ -1694,9 +1694,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131617,17321,545,1996-10-18,02:16,60,50373.6280,50374.6252,1996-10-18T15:00,1,archive's day
 "red, Siding Spring",131557,17322,485,1996-10-18,03:59,60,50373.6990,50374.6965,1996-10-18T16:43,1,archive's day
 "red, Siding Spring",131221,17336,149,1996-11-01,00:12,75,50387.5090,50388.5063,1996-11-01T12:09,1,archive's day
-"red, Siding Spring",131752,17339,680,1996-11-02,00:23,75,50388.5140,50389.5112,1996-11-02T12:16,1,archive's day
+"red, Siding Spring",131752,17339,680,1996-11-02,00:23,75,50388.5140,50389.5140,1996-11-02T12:20,1,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "red, Siding Spring",131431,17343,359,1996-11-08,03:48,75,50394.6400,50395.6368,1996-11-08T15:17,1,archive's day
-"red, Siding Spring",131626,17344,554,1996-11-08,05:31,65,50394.7070,50395.7046,1996-11-08T16:55,1,archive's day
+"red, Siding Spring",131626,17344,554,1996-11-08,05:31,65,50394.7070,50395.7108,1996-11-08T17:04,1,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "red, Siding Spring",131365,17347,293,1996-11-12,23:50,60,50399.4560,50399.4558,1996-11-12T10:56,0,archive's day
 "red, Siding Spring",131547,17348,475,1996-11-12,01:09,60,50398.5130,50399.5105,1996-11-12T12:15,1,archive's day
 "red, Siding Spring",131154,17349,82,1996-11-12,02:32,60,50398.5710,50399.5680,1996-11-12T13:38,1,archive's day
@@ -1752,7 +1752,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, Siding Spring",131272,18189,200,1998-12-11,02:47,60,51157.5030,51158.5006,1998-12-11T12:01,1,archive's day
 "red, Siding Spring",131275,18190,203,1998-12-11,04:38,60,51157.5800,51158.5774,1998-12-11T13:51,1,archive's day
 "red, Siding Spring",131230,18193,158,1998-12-12,04:24,60,51158.5680,51159.5650,1998-12-12T13:34,1,archive's day
-"red, Siding Spring",131833,18204,761,1998-12-19,02:25,51,51165.4630,51166.4603,1998-12-19T11:03,1,archive's day
+"red, Siding Spring",131833,18204,761,1998-12-19,02:25,51,51165.4630,51166.4846,1998-12-19T11:38,1.02,"hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 11:04 UT, not taken over: interrupted exposure, our hour comes from its pieces in the picture"
 "red, Siding Spring",131762,18205,690,1998-12-21,02:41,60,51167.4720,51168.4691,1998-12-21T11:16,1,archive's day
 "red, Siding Spring",131377,18210,305,1998-12-22,04:43,60,51168.5540,51169.5509,1998-12-22T13:13,1,archive's day
 "red, Siding Spring",131751,18531,679,1999-08-10,23:40,72,51399.7140,51400.7117,1999-08-10T17:05,1,archive's day
@@ -1921,7 +1921,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197040,6938,432,1981-04-22,08:50,85,44715.4020,44716.3992,1981-04-22T09:35,1,archive's day
 "infrared, Siding Spring",196940,6945,332,1981-04-23,16:08,90,44716.7040,44717.7016,1981-04-23T16:50,1,archive's day
 "infrared, Siding Spring",196944,6953,336,1981-04-25,17:45,90,44718.7660,44719.7633,1981-04-25T18:19,1,archive's day
-"infrared, Siding Spring",196888,6958,280,1981-04-26,17:52,90,44719.7680,44720.7654,1981-04-26T18:22,1,archive's day
+"infrared, Siding Spring",196888,6958,280,1981-04-26,17:52,90,44719.7680,44720.7237,1981-04-26T17:22,0.96,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "infrared, Siding Spring",197003,7026,395,1981-05-13,17:09,90,44736.6920,44737.6892,1981-05-13T16:32,1,archive's day
 "infrared, Siding Spring",197478,7037,870,1981-06-08,14:44,90,44762.5210,44763.5178,1981-06-08T12:26,1,archive's day
 "infrared, Siding Spring",197001,7084,393,1981-07-19,15:38,90,44803.4460,44804.4432,1981-07-19T10:38,1,archive's day
@@ -2067,9 +2067,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197200,11367,592,1986-09-09,18:06,66.9,46681.3990,46682.3963,1986-09-09T09:31,1,archive's day
 "infrared, Siding Spring",197441,11437,833,1986-10-12,02:35,90,46714.6690,46715.6667,1986-10-12T16:00,1,archive's day
 "infrared, Siding Spring",196857,11447,249,1986-10-21,02:52,75,46723.6510,46724.6487,1986-10-21T15:34,1,archive's day
-"infrared, Siding Spring",197446,11500,838,1986-11-22,05:19,90,46755.6710,46756.6684,1986-11-22T16:02,1,archive's day
-"infrared, Siding Spring",197442,11503,834,1986-11-23,03:28,90,46756.5910,46757.5888,1986-11-23T14:08,1,archive's day
-"infrared, Siding Spring",197447,11504,839,1986-11-23,05:13,90,46756.6640,46757.6615,1986-11-23T15:53,1,archive's day
+"infrared, Siding Spring",197446,11500,838,1986-11-22,05:19,90,46755.6710,46756.6927,1986-11-22T16:37,1.02,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; not tested by us"
+"infrared, Siding Spring",197442,11503,834,1986-11-23,03:28,90,46756.5910,46757.6145,1986-11-23T14:45,1.02,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
+"infrared, Siding Spring",197447,11504,839,1986-11-23,05:13,90,46756.6640,46757.6879,1986-11-23T16:31,1.02,hour from asteroid trails: Maxime Alay-Eddine; not tested by us
 "infrared, Siding Spring",197439,11526,831,1986-12-08,02:28,60,46771.4990,46772.4958,1986-12-08T11:54,1,archive's day
 "infrared, Siding Spring",197223,11530,615,1986-12-09,01:47,90,46772.4780,46773.4751,1986-12-09T11:24,1,archive's day
 "infrared, Siding Spring",197372,11531,764,1986-12-09,04:10,90,46772.5770,46773.5742,1986-12-09T13:47,1,archive's day
@@ -2094,7 +2094,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197297,12159,689,1987-09-17,02:48,90,47053.7500,47055.7447,1987-09-17T17:52,2,archive's day
 "infrared, Siding Spring",197278,12194,670,1987-09-26,19:47,90,47064.4290,47064.4285,1987-09-26T10:17,0,archive's day
 "infrared, Siding Spring",197132,12196,524,1987-09-27,19:28,90,47065.4130,47065.4126,1987-09-27T09:54,0,archive's day
-"infrared, Siding Spring",197283,12247,675,1987-10-27,22:01,90,47095.4370,47095.4367,1987-10-27T10:29,0,archive's day
+"infrared, Siding Spring",197283,12247,675,1987-10-27,22:01,90,47095.4370,47095.4700,1987-10-27T11:17,0.03,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "infrared, Siding Spring",196687,12248,79,1987-10-27,00:41,90,47094.5500,47095.5475,1987-10-27T13:08,1,archive's day
 "infrared, Siding Spring",197437,12254,829,1987-10-29,01:25,90,47096.5750,47097.5725,1987-10-29T13:44,1,archive's day
 "infrared, Siding Spring",197302,12269,694,1987-11-12,04:10,90,47110.6510,47111.6486,1987-11-12T15:34,1,archive's day
@@ -2121,7 +2121,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197477,12470,869,1988-03-14,14:45,90,47233.7550,47234.7525,1988-03-14T18:04,1,archive's day
 "infrared, Siding Spring",197464,12557,856,1988-04-23,10:56,90,47273.4870,47274.4847,1988-04-23T11:38,1,archive's day
 "infrared, Siding Spring",197472,12562,864,1988-04-24,10:55,90,47274.4840,47275.4812,1988-04-24T11:33,1,archive's day
-"infrared, Siding Spring",197330,12671,722,1988-07-19,14:45,120,47360.4190,47361.4161,1988-07-19T09:59,1,archive's day
+"infrared, Siding Spring",197330,12671,722,1988-07-19,14:45,120,47360.4190,47361.4578,1988-07-19T10:59,1.04,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "infrared, Siding Spring",196747,12714,139,1988-08-17,18:23,90,47389.4800,47390.4775,1988-08-17T11:28,1,archive's day
 "infrared, Siding Spring",197066,12717,458,1988-08-19,18:20,90,47391.4730,47392.4700,1988-08-19T11:17,1,archive's day
 "infrared, Siding Spring",196789,12724,181,1988-08-20,17:37,90,47392.4400,47393.4375,1988-08-20T10:30,1,archive's day
@@ -2188,9 +2188,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",196679,14337,71,1991-05-05,17:23,90,48380.7250,48381.7219,1991-05-05T17:20,1,archive's day
 "infrared, Siding Spring",197057,14369,449,1991-06-16,13:51,60.3,48422.4530,48423.4501,1991-06-16T10:48,1,archive's day
 "infrared, Siding Spring",197482,14400,874,1991-07-16,16:37,90,48452.4960,48453.4935,1991-07-16T11:51,1,archive's day
-"infrared, Siding Spring",196993,14410,385,1991-07-18,14:11,90,48454.3900,48455.3869,1991-07-18T09:17,1,archive's day
-"infrared, Siding Spring",197336,14415,728,1991-07-19,16:33,90,48455.4850,48456.4825,1991-07-19T11:35,1,archive's day
-"infrared, Siding Spring",196891,14416,283,1991-07-19,18:42,90,48455.5750,48456.5718,1991-07-19T13:43,1,archive's day
+"infrared, Siding Spring",196993,14410,385,1991-07-18,14:11,90,48454.3900,48455.4001,1991-07-18T09:36,1,"hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 09:18 UT, not taken over: we couldn't test it: too few asteroids"
+"infrared, Siding Spring",197336,14415,728,1991-07-19,16:33,90,48455.4850,48456.4950,1991-07-19T11:53,1,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
+"infrared, Siding Spring",196891,14416,283,1991-07-19,18:42,90,48455.5750,48456.5718,1991-07-19T13:43,1,"archive's hour, doubtful: the trails (Maxime Alay-Eddine) say 14:04 UT, our own reading decides nothing; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 14:02 UT, not taken over: we couldn't test it: too few asteroids"
 "infrared, Siding Spring",196848,14442,240,1991-08-03,22:36,90,48470.6960,48471.6929,1991-08-03T16:38,1,archive's day
 "infrared, Siding Spring",196960,14443,352,1991-08-03,00:25,90,48469.7740,48471.7684,1991-08-03T18:26,2,archive's day
 "infrared, Siding Spring",196746,14462,138,1991-08-13,16:16,90,48480.4050,48481.4025,1991-08-13T09:40,1,archive's day
@@ -2264,9 +2264,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197048,15455,440,1993-04-01,11:35,90,49077.5750,49078.5723,1993-04-01T13:44,1,archive's day
 "infrared, Siding Spring",196614,15459,6,1993-04-02,08:29,80,49078.4400,49079.4373,1993-04-02T10:30,1,archive's day
 "infrared, Siding Spring",196930,15460,322,1993-04-02,11:06,90,49078.5520,49079.5495,1993-04-02T13:11,1,archive's day
-"infrared, Siding Spring",197399,15461,791,1993-04-02,12:56,90,49078.6280,49079.6257,1993-04-02T15:01,1,archive's day
+"infrared, Siding Spring",197399,15461,791,1993-04-02,12:56,90,49078.6280,49079.6306,1993-04-02T15:08,1,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "infrared, Siding Spring",197185,15467,577,1993-04-12,12:38,90,49088.5890,49089.5859,1993-04-12T14:04,1,archive's day
-"infrared, Siding Spring",197122,15468,514,1993-04-12,15:56,90,49088.7260,49089.7230,1993-04-12T17:21,1,archive's day
+"infrared, Siding Spring",197122,15468,514,1993-04-12,15:56,90,49088.7260,49089.6813,1993-04-12T16:21,0.96,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees
 "infrared, Siding Spring",196652,15469,44,1993-04-12,16:58,85,49088.7670,49089.7642,1993-04-12T18:20,1,archive's day
 "infrared, Siding Spring",197262,15480,654,1993-04-16,15:16,120,49092.6980,49093.6948,1993-04-16T16:41,1,archive's day
 "infrared, Siding Spring",197322,15522,714,1993-04-27,11:09,90.2,49103.4860,49104.4834,1993-04-27T11:36,1,archive's day
@@ -2293,7 +2293,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",196904,15677,296,1993-08-09,00:07,120,49206.7540,49208.7486,1993-08-09T17:58,2,archive's day
 "infrared, Siding Spring",197080,15686,472,1993-08-11,23:24,120,49209.7160,49210.7133,1993-08-11T17:07,1,archive's day
 "infrared, Siding Spring",197359,15694,751,1993-08-12,00:24,90,49209.7470,49211.7417,1993-08-12T17:48,2,archive's day
-"infrared, Siding Spring",197338,15716,730,1993-08-20,17:09,90,49218.4210,49219.4186,1993-08-20T10:03,1,archive's day
+"infrared, Siding Spring",197338,15716,730,1993-08-20,17:09,90,49218.4210,49219.4137,1993-08-20T09:56,1,"hour from asteroid trails: Maxime Alay-Eddine; our own reading decides nothing; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 09:43 UT, not taken over: uncertain there"
 "infrared, Siding Spring",197483,15722,875,1993-08-21,16:36,90,49219.3960,49220.3931,1993-08-21T09:26,1,archive's day
 "infrared, Siding Spring",197419,15723,811,1993-08-21,18:21,90,49219.4690,49220.4658,1993-08-21T11:11,1,archive's day
 "infrared, Siding Spring",197267,15729,659,1993-08-22,17:00,90,49220.4100,49221.4069,1993-08-22T09:46,1,archive's day
@@ -2313,7 +2313,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197152,15802,544,1993-10-07,01:17,90,49266.6280,49267.6255,1993-10-07T15:01,1,archive's day
 "infrared, Siding Spring",197371,15803,763,1993-10-07,03:23,90,49266.7160,49267.7128,1993-10-07T17:06,1,archive's day
 "infrared, Siding Spring",197025,15808,417,1993-10-08,02:14,90,49267.6650,49268.6623,1993-10-08T15:54,1,archive's day
-"infrared, Siding Spring",197139,15818,531,1993-10-21,21:40,90,49281.4370,49281.4370,1993-10-21T10:29,0,archive's day
+"infrared, Siding Spring",197139,15818,531,1993-10-21,21:40,90,49281.4370,49281.4307,1993-10-21T10:20,0,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "infrared, Siding Spring",197431,15819,823,1993-10-21,23:24,90,49281.5090,49281.5091,1993-10-21T12:13,0,archive's day
 "infrared, Siding Spring",197361,15827,753,1993-10-23,23:45,90,49283.5180,49283.5181,1993-10-23T12:26,0,archive's day
 "infrared, Siding Spring",197159,15838,551,1993-11-05,02:49,90,49295.6130,49296.6101,1993-11-05T14:39,1,archive's day
@@ -2358,7 +2358,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",196927,16091,319,1994-05-15,10:58,90,49486.4300,49487.4272,1994-05-15T10:15,1,archive's day
 "infrared, Siding Spring",196841,16094,233,1994-05-15,19:36,90,49486.7890,49487.7860,1994-05-15T18:52,1,archive's day
 "infrared, Siding Spring",197108,16103,500,1994-05-17,10:07,90,49488.3890,49489.3864,1994-05-17T09:16,1,archive's day
-"infrared, Siding Spring",197181,16106,573,1994-05-18,10:43,90,49489.4110,49490.4086,1994-05-18T09:48,1,archive's day
+"infrared, Siding Spring",197181,16106,573,1994-05-18,10:43,90,49489.4110,49490.4239,1994-05-18T10:10,1,"hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees; asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 09:48 UT, not taken over: interrupted exposure, our hour comes from its pieces in the picture"
 "infrared, Siding Spring",196932,16107,324,1994-05-18,14:17,90,49489.5600,49490.5568,1994-05-18T13:22,1,archive's day
 "infrared, Siding Spring",197133,16110,525,1994-05-20,18:55,90,49491.7470,49492.7439,1994-05-20T17:51,1,archive's day
 "infrared, Siding Spring",197264,16114,656,1994-05-29,15:27,67,49500.5700,49501.5673,1994-05-29T13:37,1,archive's day
@@ -2394,7 +2394,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",196755,16264,147,1994-08-26,22:30,90,49589.6280,49590.6252,1994-08-26T15:00,1,archive's day
 "infrared, Siding Spring",196620,16265,12,1994-08-26,00:37,90,49588.7190,49590.7132,1994-08-26T17:07,2,archive's day
 "infrared, Siding Spring",196682,16268,74,1994-08-27,18:50,90,49590.4730,49591.4701,1994-08-27T11:17,1,archive's day
-"infrared, Siding Spring",197211,16270,603,1994-08-27,23:05,90,49590.6490,49591.6467,1994-08-27T15:31,1,archive's day
+"infrared, Siding Spring",197211,16270,603,1994-08-27,23:05,90,49590.6490,49591.6050,1994-08-27T14:31,0.96,"hour from asteroid trails: Maxime Alay-Eddine and, first, Wayde Lyle; our own reading of the plate agrees"
 "infrared, Siding Spring",196901,16271,293,1994-08-27,00:31,90,49589.7120,49591.7063,1994-08-27T16:57,2,archive's day
 "infrared, Siding Spring",197493,16274,885,1994-08-28,18:48,90,49591.4690,49592.4660,1994-08-28T11:11,1,archive's day
 "infrared, Siding Spring",197077,16276,469,1994-08-28,22:17,90,49591.6130,49592.6108,1994-08-28T14:40,1,archive's day
@@ -2547,7 +2547,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",196613,17437,5,1997-03-01,07:38,90,50507.4950,50508.4927,1997-03-01T11:49,1,archive's day
 "infrared, Siding Spring",196813,17440,205,1997-03-03,06:55,90,50509.4600,50510.4575,1997-03-03T10:59,1,archive's day
 "infrared, Siding Spring",197321,17441,713,1997-03-03,09:52,90,50509.5830,50510.5801,1997-03-03T13:55,1,archive's day
-"infrared, Siding Spring",197256,17442,648,1993-03-03,12:20,90,49048.6850,,,,"day probably wrong, see wrong-dates.csv"
+"infrared, Siding Spring",197256,17442,648,1993-03-03,12:20,90,49048.6850,50510.6826,1997-03-03T16:23,1462,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "infrared, Siding Spring",197184,17450,576,1997-03-04,13:18,90,50510.7230,50511.7200,1997-03-04T17:17,1,archive's day
 "infrared, Siding Spring",197463,17460,855,1997-03-16,09:40,90,50522.5390,50523.5363,1997-03-16T12:52,1,archive's day
 "infrared, Siding Spring",197047,17463,439,1997-03-18,09:58,90,50524.5460,50525.5433,1997-03-18T13:02,1,archive's day
@@ -2612,7 +2612,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197215,18629,607,1999-10-17,23:59,90,51468.5450,51468.5455,1999-10-17T13:06,0,archive's day
 "infrared, Siding Spring",197294,18630,686,1999-10-17,02:04,90,51467.6350,51468.6320,1999-10-17T15:10,1,archive's day
 "infrared, Siding Spring",196847,18633,239,1999-10-28,22:10,90,51479.4400,51479.4399,1999-10-28T10:33,0,archive's day
-"infrared, Siding Spring",197216,18653,608,1999-11-14,23:50,90,51496.4630,51496.4628,1999-11-14T11:06,0,archive's day
+"infrared, Siding Spring",197216,18653,608,1999-11-14,23:50,90,51496.4630,51496.4663,1999-11-14T11:11,0,hour from asteroid trails: Maxime Alay-Eddine; too close to the archive's hour for our own reading to decide
 "infrared, Siding Spring",197153,18654,545,1999-11-14,01:50,90,51495.5490,51496.5459,1999-11-14T13:06,1,archive's day
 "infrared, Siding Spring",197154,18657,546,1999-11-16,02:12,90,51497.5580,51498.5557,1999-11-16T13:20,1,archive's day
 "infrared, Siding Spring",196688,18658,80,1999-11-28,01:00,90,51509.4760,51510.4730,1999-11-28T11:21,1,archive's day
@@ -2681,28 +2681,28 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "infrared, Siding Spring",197375,19330,767,2002-01-12,03:58,90,52285.4750,52286.4720,2002-01-12T11:20,1,archive's day
 "infrared, Siding Spring",197254,19364,646,2002-03-06,12:40,90,52338.6920,52339.6888,2002-03-06T16:32,1,archive's day
 "infrared, Siding Spring",196609,19408,1,2002-11-11,06:21,45,52588.7280,52589.7254,2002-11-11T17:25,1,archive's day
-"infrared, second Palomar",524991,6682,131775,1981-01-14,08:00,90,44617.6370,44618.6339,1981-01-14T15:13,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
+"infrared, second Palomar",524991,6682,131775,1981-01-14,08:00,90,44617.6370,44618.5847,1981-01-14T14:02,0.95,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; this plate of the Palomar survey was taken at Siding Spring"
 "infrared, second Palomar",525067,19086,131851,2001-01-21,08:30,90,51929.6380,51930.6352,2001-01-21T15:15,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525072,19087,131856,2001-01-21,10:21,90,51929.7150,51930.7120,2001-01-21T17:05,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525068,19089,131852,2001-01-22,09:08,90,51930.6610,51931.6587,2001-01-22T15:49,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524997,19097,131781,2001-01-24,08:42,90,51932.6380,51933.6353,2001-01-24T15:15,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525070,19100,131854,2001-01-25,09:00,90,51933.6480,51934.6450,2001-01-25T15:29,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525001,19119,131785,2001-02-23,10:02,90,51962.6110,51963.6088,2001-02-23T14:37,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
-"infrared, second Palomar",524976,19280,131760,2001-10-17,03:00,90,52198.6720,52199.6694,2001-10-17T16:04,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
+"infrared, second Palomar",524976,19280,131760,2001-10-17,03:00,90,52198.6720,52199.6493,2001-10-17T15:35,0.98,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; this plate of the Palomar survey was taken at Siding Spring"
 "infrared, second Palomar",525065,19312,131849,2001-12-13,07:14,90,52255.6920,52256.6897,2001-12-13T16:33,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525064,19328,131848,2002-01-11,07:40,90,52284.6310,52285.6285,2002-01-11T15:05,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524925,19329,131709,2002-01-11,10:00,90,52284.7280,52285.7255,2002-01-11T17:25,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525059,19331,131843,2002-01-12,05:52,90,52285.5540,52286.5510,2002-01-12T13:13,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
-"infrared, second Palomar",524989,19332,131773,2002-01-13,07:20,90,52286.6120,52287.6092,2002-01-13T14:37,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
+"infrared, second Palomar",524989,19332,131773,2002-01-13,07:20,90,52286.6120,52287.5661,2002-01-13T13:35,0.95,"hour of the observatory's log, from Maxime Alay-Eddine's table; Edinburgh's archive has another one, five asteroids of ours speak for the log (this plate of the Palomar survey was taken at Siding Spring)"
 "infrared, second Palomar",524921,19333,131705,2002-01-13,08:10,90,52286.6470,52287.6438,2002-01-13T15:27,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524853,19334,131637,2002-01-14,08:27,90,52288.3920,52288.6529,2002-01-14T15:40,0.26,archive's day (this plate of the Palomar survey was taken at Siding Spring)
-"infrared, second Palomar",524924,19341,131708,2002-02-09,09:40,90,52313.6350,52314.6324,2002-02-09T15:11,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
+"infrared, second Palomar",524924,19341,131708,2002-02-09,09:40,90,52313.6350,52314.6032,2002-02-09T14:29,0.97,"hour of the observatory's log, from Maxime Alay-Eddine's table; Edinburgh's archive has another one, four asteroids of ours speak for the log (this plate of the Palomar survey was taken at Siding Spring)"
 "infrared, second Palomar",524929,19342,131713,2002-02-09,11:20,90,52313.7040,52314.7017,2002-02-09T16:50,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524855,19344,131639,2002-02-11,09:29,90,52315.6220,52316.6193,2002-02-11T14:52,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524857,19348,131641,2002-02-12,09:40,90,52316.6270,52317.6242,2002-02-12T14:59,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524996,19355,131780,2002-02-19,09:48,90,52323.6130,52324.6107,2002-02-19T14:39,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524918,19362,131702,2002-03-06,07:02,90,52338.4570,52339.4547,2002-03-06T10:55,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
-"infrared, second Palomar",524992,19363,131776,2002-03-06,08:20,90,52338.5110,52339.5088,2002-03-06T12:13,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
-"infrared, second Palomar",524848,19365,131632,2002-03-07,07:07,90,52340.1950,52340.4555,2002-03-07T10:56,0.26,archive's day (this plate of the Palomar survey was taken at Siding Spring)
+"infrared, second Palomar",524992,19363,131776,2002-03-06,08:20,90,52338.5110,52339.5333,2002-03-06T12:48,1.02,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; this plate of the Palomar survey was taken at Siding Spring"
+"infrared, second Palomar",524848,19365,131632,2002-03-07,07:07,90,52340.1950,52340.4638,2002-03-07T11:08,0.27,hour from asteroid trails: Maxime Alay-Eddine; our own reading of the plate agrees (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",525084,19368,131868,2002-03-07,14:06,90,52339.7480,52340.7456,2002-03-07T17:54,1,archive's day (this plate of the Palomar survey was taken at Siding Spring)
 "infrared, second Palomar",524847,19370,131631,2002-03-17,07:54,90,52350.2000,52350.4607,2002-03-17T11:03,0.26,archive's day (this plate of the Palomar survey was taken at Siding Spring)

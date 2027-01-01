@@ -86,7 +86,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",327880,200,65736,1950-08-09,20:23,45,33502.3080,33503.3057,1950-08-10T07:20,1,day from Hill (Palomar log)
 "red, first Palomar (north)",327882,202,65738,1950-08-12,19:49,45,33505.2770,33505.2767,1950-08-12T06:38,0,day from Hill (Palomar log)
 "red, first Palomar (north)",327884,204,65740,1950-08-12,22:23,45,33505.3830,33505.3833,1950-08-12T09:12,0,day from Hill (Palomar log)
-"red, first Palomar (north)",327885,205,65741,1950-08-11,23:58,45,33504.4520,33505.4492,1950-08-12T10:47,1,day from Hill (Palomar log)
+"red, first Palomar (north)",327885,205,65741,1950-08-11,23:58,45,33504.4520,33505.4492,1950-08-12T10:47,1,"day from Hill (Palomar log); asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 11:00 UT, not taken over: we couldn't test it: too few asteroids"
 "red, first Palomar (north)",327889,209,65745,1950-08-14,00:07,45,33506.4530,33507.4499,1950-08-14T10:48,1,day from Hill (Palomar log)
 "red, first Palomar (north)",327902,222,65758,1950-12-09,01:11,45,33624.1750,33624.1748,1950-12-09T04:12,0,day from Hill (Palomar log)
 "red, first Palomar (north)",327903,223,65759,1950-12-08,02:50,45,33623.2460,33624.2434,1950-12-09T05:50,1,day from Hill (asteroids)
@@ -126,7 +126,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",327985,305,65841,1951-08-05,20:58,50,33863.3460,33864.3433,1951-08-06T08:14,1,day from Hill (asteroids)
 "red, first Palomar (north)",327993,313,65849,1951-08-08,21:59,50,33866.3800,33866.3800,1951-08-08T09:07,0,day from Hill (Palomar log)
 "red, first Palomar (north)",327995,315,65851,1951-08-10,19:55,50,33868.2890,33868.2887,1951-08-10T06:56,0,day from Hill (Palomar log)
-"red, first Palomar (north)",327996,316,65852,1951-08-10,22:59,50,33868.4160,33868.4161,1951-08-10T09:59,0,day from Hill (Palomar log)
+"red, first Palomar (north)",327996,316,65852,1951-08-10,22:59,50,33868.4160,33868.3931,1951-08-10T09:26,-0.02,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; exposure about 10 minutes, listed 50; the archive used the blue photograph of this field"
 "red, first Palomar (north)",327998,318,65854,1951-08-11,22:39,50,33869.4000,33869.3995,1951-08-11T09:35,0,day from Hill (Palomar log)
 "red, first Palomar (north)",327999,319,65855,1951-08-10,23:46,50,33868.4490,33869.4460,1951-08-11T10:42,1,day from Hill (Palomar log)
 "red, first Palomar (north)",328000,320,65856,1951-08-13,22:43,50,33871.3970,33871.3969,1951-08-13T09:32,0,day from Hill (Palomar log)
@@ -153,7 +153,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",328097,417,65953,1951-11-08,06:08,50,33958.4670,33958.4675,1951-11-08T11:13,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328105,425,65961,1951-11-28,01:47,50,33978.2320,33978.2321,1951-11-28T05:34,0,day from Hill (asteroids)
 "red, first Palomar (north)",328107,427,65963,1951-11-28,04:25,50,33978.3420,33978.3416,1951-11-28T08:12,0,day from Hill (Palomar log)
-"red, first Palomar (north)",328108,428,65964,1951-11-28,06:42,50,33978.4360,33978.4364,1951-11-28T10:28,0,day from Hill (Palomar log)
+"red, first Palomar (north)",328108,428,65964,1951-11-28,06:42,50,33978.4360,33978.3938,1951-11-28T09:27,-0.04,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",328110,430,65966,1951-11-27,08:14,50,33977.5030,33978.5002,1951-11-28T12:00,1,day from Hill (Palomar log)
 "red, first Palomar (north)",328111,431,65967,1951-11-28,23:38,50,33979.1400,33979.1401,1951-11-29T03:22,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328115,435,65971,1951-11-28,04:51,50,33978.3600,33979.3569,1951-11-29T08:34,1,day from Hill (Palomar log)
@@ -224,9 +224,9 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",328322,642,66178,1953-01-09,07:14,40,34386.3380,34386.3384,1953-01-09T08:07,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328323,643,66179,1953-01-10,01:59,40,34387.1170,34387.1175,1953-01-10T02:49,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328324,644,66180,1953-01-10,03:03,40,34387.1620,34387.1618,1953-01-10T03:53,0,day from Hill (Palomar log)
-"red, first Palomar (north)",328325,645,66181,1953-01-10,04:09,40,34387.2080,,,,open: not in Hill's list
+"red, first Palomar (north)",328325,645,66181,1953-01-10,04:09,40,34387.2080,34387.2063,1953-01-10T04:57,0,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",328328,648,66184,1953-01-10,07:25,40,34387.3430,34387.3433,1953-01-10T08:14,0,day from Hill (asteroids)
-"red, first Palomar (north)",328331,651,66187,1953-01-12,01:07,40,34389.0760,,,,"open: the hour can't be right, the Sun stood at -7 degrees"
+"red, first Palomar (north)",328331,651,66187,1953-01-12,01:07,40,34389.0760,34389.1174,1953-01-12T02:49,0.04,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",328341,661,66197,1953-02-08,09:39,40,34416.3570,34416.3569,1953-02-08T08:34,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328342,662,66198,1953-02-08,11:00,40,34416.4130,34416.4130,1953-02-08T09:55,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328343,663,66199,1953-02-11,04:36,40,34419.1390,34419.1388,1953-02-11T03:20,0,day from Hill (Palomar log)
@@ -301,7 +301,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",328469,789,66325,1953-08-15,18:43,45,34604.2220,34604.2220,1953-08-15T05:20,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328473,793,66329,1953-08-15,19:12,45,34604.2420,34605.2394,1953-08-16T05:45,1,day from Hill (Palomar log)
 "red, first Palomar (north)",328474,794,66330,1953-08-15,20:20,45,34604.2890,34605.2865,1953-08-16T06:53,1,day from Hill (Palomar log)
-"red, first Palomar (north)",328475,795,66331,1953-08-16,22:14,45,34605.3650,34605.3654,1953-08-16T08:46,0,day from Hill (Palomar log)
+"red, first Palomar (north)",328475,795,66331,1953-08-16,22:14,45,34605.3650,34605.3654,1953-08-16T08:46,0,"day from Hill (Palomar log); asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 09:21 UT, not taken over: we couldn't test it: too few asteroids"
 "red, first Palomar (north)",328476,796,66332,1953-08-16,23:43,45,34605.4270,34605.4271,1953-08-16T10:15,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328479,799,66335,1953-08-19,21:31,45,34608.3270,34608.3275,1953-08-19T07:52,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328480,800,66336,1953-08-19,23:25,45,34608.4060,34608.4064,1953-08-19T09:45,0,day from Hill (asteroids)
@@ -398,7 +398,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",328736,1056,66592,1954-05-06,16:22,45,34868.4010,34868.4008,1954-05-06T09:37,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328747,1067,66603,1954-05-25,15:45,45,34887.3230,34887.3233,1954-05-25T07:46,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328749,1069,66605,1954-05-27,16:21,45,34889.3430,34889.3428,1954-05-27T08:14,0,day from Hill (Palomar log)
-"red, first Palomar (north)",328759,1079,66615,1954-06-01,13:36,45,34894.2150,34894.2149,1954-06-01T05:09,0,day from Hill (label)
+"red, first Palomar (north)",328759,1079,66615,1954-06-01,13:36,45,34894.2150,34894.1910,1954-06-01T04:35,-0.02,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; exposure about 13 minutes, listed 45; the archive used the blue photograph of this field"
 "red, first Palomar (north)",328762,1082,66618,1954-06-02,15:13,45,34895.2790,34895.2793,1954-06-02T06:42,0,day from Hill (asteroids)
 "red, first Palomar (north)",328764,1084,66620,1954-06-01,18:01,45,34894.3980,34895.3957,1954-06-02T09:30,1,day from Hill (Palomar log)
 "red, first Palomar (north)",328767,1087,66623,1954-06-03,15:10,50,34896.2760,34896.2762,1954-06-03T06:38,0,day from Hill (Palomar log)
@@ -482,7 +482,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",328955,1275,66811,1954-11-23,01:19,45,35069.2240,35069.2239,1954-11-23T05:22,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328956,1276,66812,1954-11-22,02:28,45,35068.2740,35069.2717,1954-11-23T06:31,1,day from Hill (asteroids)
 "red, first Palomar (north)",328957,1277,66813,1954-11-23,03:41,45,35069.3220,35069.3222,1954-11-23T07:44,0,day from Hill (Palomar log)
-"red, first Palomar (north)",328958,1278,66814,1954-11-23,05:24,45,35069.3940,35069.3936,1954-11-23T09:27,0,day from Hill (Palomar log)
+"red, first Palomar (north)",328958,1278,66814,1954-11-23,05:24,45,35069.3940,35069.4076,1954-11-23T09:47,0,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",328962,1282,66818,1954-11-24,01:39,45,35070.2350,35070.2350,1954-11-24T05:38,0,day from Hill (Palomar log)
 "red, first Palomar (north)",328963,1283,66819,1954-11-23,02:46,45,35069.2840,35070.2815,1954-11-24T06:45,1,day from Hill (Palomar log)
 "red, first Palomar (north)",328966,1286,66822,1954-11-24,07:42,45,35070.4860,35070.4864,1954-11-24T11:40,0,day from Hill (Palomar log)
@@ -539,7 +539,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",329039,1359,66895,1955-03-24,10:22,50,35190.2710,35190.2713,1955-03-24T06:31,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329043,1363,66899,1955-03-24,15:29,50,35190.4840,35190.4839,1955-03-24T11:37,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329044,1364,66900,1955-03-25,07:39,50,35191.1560,35191.1557,1955-03-25T03:44,0,day from Hill (Palomar log)
-"red, first Palomar (north)",329045,1365,66901,1955-03-25,09:02,50,35191.2130,35191.2132,1955-03-25T05:07,0,day from Hill (Palomar log)
+"red, first Palomar (north)",329045,1365,66901,1955-03-25,09:02,50,35191.2130,35191.2278,1955-03-25T05:28,0,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",329046,1366,66902,1955-03-25,10:36,50,35191.2780,35191.2783,1955-03-25T06:41,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329047,1367,66903,1955-03-25,11:48,50,35191.3280,35191.3281,1955-03-25T07:52,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329048,1368,66904,1955-03-25,13:45,50,35191.4090,35191.4092,1955-03-25T09:49,0,day from Hill (Palomar log)
@@ -553,7 +553,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (north)",329057,1377,66913,1955-04-01,16:20,50,35198.4970,35198.4974,1955-04-01T11:56,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329059,1379,66915,1955-04-12,11:00,50,35209.2460,35209.2458,1955-04-12T05:54,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329060,1380,66916,1955-04-13,09:50,50,35210.1950,35210.1945,1955-04-13T04:40,0,day from Hill (Palomar log)
-"red, first Palomar (north)",329065,1385,66921,1955-04-14,12:48,50,35211.3150,35211.3151,1955-04-14T07:34,0,day from Hill (Palomar log)
+"red, first Palomar (north)",329065,1385,66921,1955-04-14,12:48,50,35211.3150,35211.2736,1955-04-14T06:34,-0.04,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (north)",329066,1386,66922,1955-04-14,13:01,50,35211.3240,35211.3241,1955-04-14T07:47,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329067,1387,66923,1955-04-15,09:38,50,35212.1810,35212.1808,1955-04-15T04:20,0,day from Hill (Palomar log)
 "red, first Palomar (north)",329069,1389,66925,1955-04-15,12:01,50,35212.2800,35212.2798,1955-04-15T06:43,0,day from Hill (Palomar log)
@@ -671,7 +671,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",590147,323,65859,1951-08-23,18:15,50,33881.1840,33882.1812,1951-08-24T04:21,1,day from Hill (Palomar log)
 "red, first Palomar (south)",590151,327,65863,1951-08-25,15:05,50,33883.0470,,,,"open: the hour can't be right, the Sun stood at +21 degrees"
 "red, first Palomar (south)",590155,331,65867,1951-08-31,18:31,50,33889.1730,33890.1705,1951-09-01T04:05,1,day from Hill (block rule)
-"red, first Palomar (south)",590158,334,65870,1951-08-31,23:41,50,33889.3880,,,,open: not in Hill's list
+"red, first Palomar (south)",590158,334,65870,1951-08-31,23:41,50,33889.3880,33890.3861,1951-09-01T09:16,1,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",590173,349,65885,1951-09-03,23:51,60,33892.3900,33893.3874,1951-09-04T09:18,1,day from Hill (block rule)
 "red, first Palomar (south)",590186,362,65898,1951-09-07,00:49,60,33895.4220,33897.4166,1951-09-08T10:00,2,day from Hill (Palomar log)
 "red, first Palomar (south)",590187,363,65899,1951-09-07,02:12,60,33895.4800,33897.4741,1951-09-08T11:23,2,day from Hill (Palomar log)
@@ -689,8 +689,8 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",590293,469,66005,1952-01-31,08:18,60,34042.3320,34043.3289,1952-02-01T07:54,1,day from Hill (Palomar log)
 "red, first Palomar (south)",590294,470,66006,1952-01-31,09:42,60,34042.3900,34043.3871,1952-02-01T09:17,1,day from Hill (asteroids)
 "red, first Palomar (south)",590295,471,66007,1952-01-31,11:04,60,34042.4470,34043.4439,1952-02-01T10:39,1,day from Hill (Palomar log)
-"red, first Palomar (south)",590324,500,66036,1952-05-23,13:22,70,34155.2370,34156.2344,1952-05-24T05:37,1,day from Hill (Palomar log)
-"red, first Palomar (south)",590327,503,66039,1952-05-23,19:00,70,34155.4710,34156.4685,1952-05-24T11:15,1,day from Hill (block rule)
+"red, first Palomar (south)",590324,500,66036,1952-05-23,13:22,70,34155.2370,34156.2042,1952-05-24T04:54,0.97,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees; exposure about 10 minutes, listed 70; the archive used the blue photograph of this field"
+"red, first Palomar (south)",590327,503,66039,1952-05-23,19:00,70,34155.4710,34156.4685,1952-05-24T11:15,1,"day from Hill (block rule); asteroid trails (Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys) say 10:14 UT, not taken over: we couldn't test it: too few asteroids"
 "red, first Palomar (south)",590393,569,66105,1952-08-22,18:28,50,34246.1940,34247.1909,1952-08-23T04:35,1,day from Hill (block rule)
 "red, first Palomar (south)",590399,575,66111,1952-08-23,21:17,50,34247.3080,34248.3052,1952-08-24T07:19,1,day from Hill (asteroids)
 "red, first Palomar (south)",590415,591,66127,1952-09-14,22:27,50,34269.2960,34270.2936,1952-09-15T07:03,1,day from Hill (asteroids)
@@ -699,7 +699,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",590477,653,66189,1953-01-16,07:28,40,34393.3290,34394.3263,1953-01-17T07:50,1,day from Hill (Palomar log)
 "red, first Palomar (south)",590507,683,66219,1953-03-06,07:34,40,34442.1990,34443.1966,1953-03-07T04:43,1,day from Hill (block rule)
 "red, first Palomar (south)",590513,689,66225,1953-03-07,09:50,40,34443.2910,34444.2881,1953-03-08T06:55,1,day from Hill (block rule)
-"red, first Palomar (south)",590518,694,66230,1953-03-08,10:59,45,34444.3380,,,,open: not in Hill's list
+"red, first Palomar (south)",590518,694,66230,1953-03-08,10:59,45,34444.3380,34445.3354,1953-03-09T08:03,1,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",590526,702,66238,1953-03-13,08:31,45,34449.2210,34450.2187,1953-03-14T05:15,1,day from Hill (Palomar log)
 "red, first Palomar (south)",590561,737,66273,1953-05-10,13:21,45,34507.2640,34508.2612,1953-05-11T06:16,1,day from Hill (block rule)
 "red, first Palomar (south)",590575,751,66287,1953-06-13,15:02,45,34541.2410,34542.2383,1953-06-14T05:43,1,day from Hill (Palomar log)
@@ -796,7 +796,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",590995,1171,66707,1954-08-07,21:04,50,34961.3440,,,,open: not in Hill's list
 "red, first Palomar (south)",591004,1180,66716,1954-08-26,21:25,50,34980.3070,34981.3039,1954-08-27T07:18,1,day from Hill (block rule)
 "red, first Palomar (south)",591007,1183,66719,1954-08-26,01:36,50,34979.4830,34981.4777,1954-08-27T11:28,2,day from Hill (Palomar log)
-"red, first Palomar (south)",591014,1190,66726,1954-09-01,22:36,50,34986.3390,,,,open: not in Hill's list
+"red, first Palomar (south)",591014,1190,66726,1954-09-01,22:36,50,34986.3390,34987.3375,1954-09-02T08:06,1,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",591017,1193,66729,1954-09-02,23:42,50,34987.3820,34988.3797,1954-09-03T09:07,1,day from Hill (Palomar log)
 "red, first Palomar (south)",591018,1194,66730,1954-09-02,00:55,50,34986.4360,34988.4302,1954-09-03T10:19,2,day from Hill (block rule)
 "red, first Palomar (south)",591020,1196,66732,1954-09-03,00:22,50,34987.4100,34989.4046,1954-09-04T09:43,2,day from Hill (Palomar log)
@@ -805,10 +805,10 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",591028,1204,66740,1954-09-06,00:42,50,34990.4160,34992.4103,1954-09-07T09:51,2,day from Hill (Palomar log)
 "red, first Palomar (south)",591030,1206,66742,1954-09-07,00:12,50,34991.3920,34993.3868,1954-09-08T09:17,2,day from Hill (Palomar log)
 "red, first Palomar (south)",591031,1207,66743,1954-09-07,01:27,50,34991.4440,34993.4387,1954-09-08T10:32,2,day from Hill (Palomar log)
-"red, first Palomar (south)",591052,1228,66764,1954-09-27,22:50,50,35013.2750,,,,open: not in Hill's list
+"red, first Palomar (south)",591052,1228,66764,1954-09-27,22:50,50,35013.2750,35013.2771,1954-09-28T06:39,0,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",591083,1259,66795,1954-10-30,01:09,50,35045.2840,35046.2815,1954-10-31T06:45,1,day from Hill (asteroids)
 "red, first Palomar (south)",591096,1272,66808,1954-11-19,00:59,45,35065.2210,35066.2183,1954-11-20T05:14,1,day from Hill (Palomar log)
-"red, first Palomar (south)",591105,1281,66817,1954-11-23,01:47,45,35069.2430,35070.2406,1954-11-24T05:46,1,day from Hill (Palomar log)
+"red, first Palomar (south)",591105,1281,66817,1954-11-23,01:47,45,35069.2430,35070.1993,1954-11-24T04:47,0.96,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",591107,1283,66819,1954-11-23,02:46,45,35069.2840,35070.2815,1954-11-24T06:45,1,day from Hill (Palomar log)
 "red, first Palomar (south)",591116,1292,66828,1954-11-26,01:57,45,35072.2420,35073.2393,1954-11-27T05:45,1,day from Hill (Palomar log)
 "red, first Palomar (south)",591122,1298,66834,1954-12-04,07:47,45,35080.4630,35081.4599,1954-12-05T11:02,1,day from Hill (Palomar log)
@@ -830,7 +830,7 @@ survey,plateID,plate,field,archive_day,star_time,exposure_minutes,archive_mjd,ri
 "red, first Palomar (south)",591261,1437,66973,1955-05-21,15:05,50,35248.3090,35249.3062,1955-05-22T07:21,1,day from Hill (block rule)
 "red, first Palomar (south)",591263,1439,66975,1955-05-22,13:10,50,35249.2270,35250.2239,1955-05-23T05:22,1,day from Hill (block rule)
 "red, first Palomar (south)",591264,1440,66976,1955-05-22,14:20,50,35249.2750,35250.2723,1955-05-23T06:32,1,day from Hill (Palomar log)
-"red, first Palomar (south)",591272,1448,66984,1955-07-23,21:32,50,35311.4050,,,,open: not in Hill's list
+"red, first Palomar (south)",591272,1448,66984,1955-07-23,21:32,50,35311.4050,35312.4014,1955-07-24T09:38,1,"middle of the exposure from asteroid trails: Maxime Alay-Eddine, asteroid-trails-in-old-sky-surveys; our own reading agrees"
 "red, first Palomar (south)",591276,1452,66988,1955-10-22,01:20,50,35402.3140,35403.3117,1955-10-23T07:29,1,day from Hill (Palomar log)
 "red, first Palomar (south)",591277,1453,66989,1955-10-22,02:18,50,35402.3550,35403.3518,1955-10-23T08:27,1,day from Hill (asteroids)
 "red, first Palomar (south)",591280,1456,66992,1955-10-23,02:40,50,35403.3670,35404.3643,1955-10-24T08:45,1,day from Hill (Palomar log)
