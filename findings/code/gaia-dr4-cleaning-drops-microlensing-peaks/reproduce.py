@@ -19,3 +19,9 @@ for lo, hi in ((0, 17), (17, 18), (18, 19)):
     print(f"G {lo or 'under'}-{hi}: {100 * s[0]:.0f} % against {100 * s[1]:.0f} %")
 one = {r["gaia_dr4_source_id"]: r for r in OUT}
 print(f"not in the table: {len(one)} different Gaia stars; each star once: {sum(n(r, D) for r in one.values())} of {sum(n(r, B) for r in one.values())} bright peak visits dropped")
+other = [r for r in OUT if r["plainly_another_star"] == "True"]; good = [r for r in OUT if r not in other]
+print(f"plainly matched to another star: {len(other)} of {len(OUT)} not in the table, {sum(r['plainly_another_star'] == 'True' for r in CUT)} of {len(CUT)} in the same range; without them {sum(n(r, D) for r in good)} of {sum(n(r, B) for r in good)} bright peak visits dropped")
+L = lambda g: (sum(n(r, "bright_run_before_cleaning") >= 3 > n(r, "bright_run_after_cleaning") for r in g), sum(n(r, "bright_run_before_cleaning") >= 3 for r in g))
+print("no run of three bright visits left after the cleaning: not in the table %d of %d, in the table %d of %d, in the same range %d of %d" % (*L(OUT), *L(IN), *L(CUT)))
+S = lambda g: [r for r in g if float(r["distance_arcsec"]) <= .2 and abs(float(r["brightness_difference_mag"])) <= .3]
+for name, g in (("not in the table", S(OUT)), ("same range", S(CUT))): print(f"securely matched, {name}: {len(g)} events, {sum(n(r, D) for r in g)} of {sum(n(r, B) for r in g)}")
