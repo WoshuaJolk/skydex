@@ -72,7 +72,7 @@ known_check:
     - "IMCCE SkyBoT (asteroids, both dates)"
     - "Solano et al. 2022 list of vanished sources"
     - "Skydex, by name and position"
-  result: "No earlier report found. Both objects are listed as ordinary sources in USNO-A2.0, a separate scan of the same plates. The Skydex entry ngc3344-lbv-eruption is a different star, 3.8 arcminutes away. Not checked: Transient Name Server, SIMBAD, NASA ADS."
+  result: "No earlier report found. Both objects are listed as ordinary sources in USNO-A2.0, a separate scan of the same plates. The Skydex entry ngc3344-lbv-eruption is a different star, 3.8 arcminutes away. SIMBAD (read 2026-12-30) has nothing within 30 arcseconds of either object, and no paper title on the two galaxies names a supernova of 1954 or 1955. Not checked: Transient Name Server, NASA ADS."
 reported_to: "not yet"
 ---
 
@@ -98,3 +98,6 @@ A group of young stars lies at the NGC 337A place today. At the NGC 3344 place, 
 
 ## Discussion
 The control predicts about 0.25 unrelated lookalikes in the galaxy area. So one of the two could be chance (about 1 in 5), but both being chance is unlikely (about 1 in 40). It does not cover lookalikes found only inside galaxies: NGC 337A could be a stellar merger, and NGC 3344 an outburst of a massive star. NGC 337A was seen on one night only. A spectrum or hydrogen-alpha image showing a young remnant would be the best test. A weaker third candidate, in NGC 1325A, is left out.
+
+## Corrections
+- 2027-01-01: Checked SIMBAD (South African copy, read 2026-12-30), which was not readable before. It has nothing within 30 arcseconds of either object. The result does not change.

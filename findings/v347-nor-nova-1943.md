@@ -89,7 +89,7 @@ known_check:
     - "Skydex, by name and position"
     - "S. Premkrishna's list of eruptions on Harvard plates (GitHub)"
     - "web search"
-  result: "No report of an eruption in 1943 found. The symbiotic star database leaves the outburst fields empty, and the three reviews do not name the star. Santander-Garcia et al. (2007) infer a nova about 200 years ago from the expansion of the nebula. Of the 93 papers in SIMBAD only that one was read. Not readable: NASA ADS. Not checked: old Harvard announcement cards, AAVSO records."
+  result: "No report of an eruption in 1943 found. The symbiotic star database leaves the outburst fields empty, and the three reviews do not name the star. Santander-Garcia et al. (2007) infer a nova about 200 years ago from the expansion of the nebula. Of the 93 papers in SIMBAD only that one was read. Not readable: NASA ADS. The AAVSO index (read 2027-01-01) has it as a Mira and symbiotic star, type M+ZAND, with a period of 373 days and no eruption noted in the values it gives. Not checked: old Harvard announcement cards, AAVSO observations."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -153,3 +153,6 @@ At 2.9 kpc and with the published dust reddening of 0.43, the nova reached an ab
 If the ring does come from an eruption about 200 years ago, V347 Nor has erupted at least twice. The ring's age should be worked out again with 1943 in mind.
 
 Limits: we know of no spectrum from 1943. The value of 5.8 lies beyond the brightest comparison star on its plate, and 6.5 comes from a small-scale plate, so the peak is uncertain by about half a magnitude and may fall between plates. One plate of 26 February, mf31350, gives 11.7 where two others of that night give 8.3 and 8.4. Its colour response is unusual, and we left it out. From 1946 on, a star of g 16.4 only 6.5 arcseconds away may add to the light. Reports from 1943 may exist in records we could not read.
+
+## Corrections
+- 2027-01-01: Checked the AAVSO index (VSX), which was not checked before. It lists the star as type M+ZAND and gives no sign of an eruption in 1943. The result does not change.

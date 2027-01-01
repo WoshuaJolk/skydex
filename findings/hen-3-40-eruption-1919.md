@@ -81,7 +81,7 @@ known_check:
     - "Skydex, by name and position"
     - "S. Premkrishna's list of eruptions on Harvard plates (GitHub)"
     - "web search"
-  result: "No report of the 1919 eruption found. The symbiotic star database lists the star as suspected and records no outburst. The AAVSO index lists it as ASAS J073141-4135.3, type MISC, 94-day period. Not readable: SIMBAD, NASA ADS."
+  result: "No report of the 1919 eruption found. The symbiotic star database lists the star as suspected and records no outburst. The AAVSO index lists it as ASAS J073141-4135.3; we read type MISC with a 94-day period on 2026-12-29, and type UXOR: (uncertain) with a range of V 11.6 to 13.3 on 2027-01-01. SIMBAD (read 2026-12-30) has it as WRAY 15-30 with 12 papers, none about an eruption by title. Not readable: NASA ADS."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -216,3 +216,6 @@ No plate outside 1919 and 1920 shows it brighter than g 10.9.
 At 3.5 to 5 kpc, g 8.7 means an absolute magnitude of about -4.0 to -4.7, before correcting for dust, which would make it brighter still. A pulsing red giant does not brighten this much in blue light within months, but a hot companion can. Ordinary outbursts of symbiotic stars reach 2 or 3 magnitudes (Munari 2019). This one reached about 3 above April 1918 and 4 above the level of 1895 to 1903. It could be a strong outburst of that kind or a nova. We cannot tell which.
 
 Limits: no spectrum from 1919 is known to us. There are no plates between October 1918 and February 1919, so the start and the true peak may be missed. The plates of 1919 come from one telescope series, but nearby stars on them are normal. The star is red, and an eruption is bluer, so magnitudes on the two scales may differ by a few tenths. A modern spectrum showing highly ionised lines would confirm the hot companion.
+
+## Corrections
+- 2027-01-01: Checked SIMBAD (South African copy, read 2026-12-30), which was not readable before. It lists 12 papers on the star, none about an eruption by title. Also updated the type that the AAVSO index gives. The result does not change.

@@ -85,7 +85,7 @@ known_check:
     - "Skydex, by name and position"
     - "S. Premkrishna's list of eruptions on Harvard plates (GitHub)"
     - "web search"
-  result: "No nova or eruption is recorded at this place. The known recurrent nova V394 CrA (1949 and 1987) lies in the same constellation, more than 1 degree away, and is a different star. Not readable: NASA ADS. Not checked: old Harvard announcement cards, AAVSO records."
+  result: "No nova or eruption is recorded at this place. The known recurrent nova V394 CrA (1949 and 1987) lies in the same constellation, more than 1 degree away, and is a different star. Not readable: NASA ADS. The AAVSO index (read 2027-01-01) has nothing within 20 arcseconds. Not checked: old Harvard announcement cards, AAVSO observations."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -138,3 +138,6 @@ Both eruptions fall on the same star within the errors. On the DECaPS colour ima
 At more than about 4.6 kpc, the star reached an absolute magnitude brighter than about -4. A dwarf nova outburst peaks near +4, so it is ruled out. Two nova eruptions 43 years apart are the simplest reading. In 1905 it lost two magnitudes in five days, which is typical of recurrent novae. More eruptions may have been missed, since the star was bright for only days each time.
 
 Limits: we know of no spectrum. The bright stage of 1948 is on one plate, supported by the star's presence on 24 later plates. The fall from 12.8 to 14.1 between 3 and 7 April 1948 is steep for so late a stage, and may mean that the star brightened again in March. An X-ray nova, with a black hole or neutron star in place of the white dwarf, would be unusually bright at this distance but is not excluded. The values of 1949 may contain light of faint neighbours. A fainter Gaia star (G 20.2) lies only 0.8 arcseconds away, so the plates alone cannot tell the two apart; colour favours the brighter one.
+
+## Corrections
+- 2027-01-01: Checked the AAVSO index (VSX), which was not checked before. It has nothing within 20 arcseconds of this star. The result does not change.

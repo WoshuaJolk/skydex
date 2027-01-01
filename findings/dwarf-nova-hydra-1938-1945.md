@@ -81,7 +81,7 @@ known_check:
     - "Gaia DR4 classification table and science alerts"
     - "Skydex, by name and position"
     - "web search"
-  result: "Gaia DR4 classifies the star as a cataclysmic variable (probability 0.9999). It is in none of the variable star catalogues searched, and we found no report of an outburst. Not readable: SIMBAD, NASA ADS."
+  result: "Gaia DR4 classifies the star as a cataclysmic variable (probability 0.9999). It is in none of the variable star catalogues searched, and we found no report of an outburst. SIMBAD (read 2026-12-30) has no entry for the star; an X-ray source, 1RXS J101941.7-263207, lies 39 arcseconds away. Not readable: NASA ADS."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -126,3 +126,6 @@ On the other 50 plates that show it, the star is at g 16.3 to 17.2 (median 16.7)
 At about 1,400 pc, g 12.4 means an absolute magnitude of about 1.6 before correcting for dust. That is bright for a dwarf nova, and suggests a long orbital period, but we have not measured the period.
 
 Limits: the plates are too sparse to say how often it erupts, and we measured all three outbursts on one telescope series. Pan-STARRS images from 13 nights in 2010 to 2014 show it faint. We did not check whether other modern surveys have recorded outbursts. A spectrum with hydrogen emission lines, or a new outburst, would confirm the type.
+
+## Corrections
+- 2027-01-01: Checked SIMBAD (South African copy, read 2026-12-30), which was not readable before. It has no entry for this star. The result does not change.

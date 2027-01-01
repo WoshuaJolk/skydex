@@ -109,7 +109,7 @@ known_check:
     - "Skydex, by name and position"
     - "S. Premkrishna's list of eruptions on Harvard plates (GitHub)"
     - "web search"
-  result: "No earlier report of the 1939 eruption found. The AAVSO index lists the star as a dwarf nova (type UG); the nova and cataclysmic variable catalogues do not have it. Not readable: SIMBAD, NASA ADS, Transient Name Server. Harvard announcement cards of 1939 and 1940 were not found online."
+  result: "No earlier report of the 1939 eruption found. The AAVSO index lists the star as a dwarf nova (type UG); the nova and cataclysmic variable catalogues do not have it. SIMBAD (read 2026-12-30) has it as JL 223 with one paper, a 1974 list of faint violet stars. Not readable: NASA ADS, Transient Name Server. Harvard announcement cards of 1939 and 1940 were not found online."
 reported_to: "not yet"
 ---
 
@@ -142,3 +142,6 @@ As a control, of 519 plates of other years that reach B 13.5, two have a bright 
 
 ## Discussion
 No spectrum of the star, old or new, is known to us, so this stays a candidate. Different plates of one night disagree by up to 0.8 magnitudes near the peak, and on 7 December 1939 by 1.2; one of those plates has a scratch touching the star. The 1939 record rests on Harvard plates alone, though from several telescopes. A spectrum today, or a plate of November 1939 from another observatory, would be the best test.
+
+## Corrections
+- 2027-01-01: Checked SIMBAD (South African copy, read 2026-12-30), which was not readable before. It has the star as JL 223 with one paper, a 1974 list of faint violet stars. The result does not change.

@@ -31,7 +31,7 @@ identifiers:
 summary_rows:
   - label: "Lead star"
     value: "GSC 03672-00715, every 105.065 d"
-    dim: "eclipse about 4.3 days long; 0.41 mag on blue plates, 0.08 mag in TESS"
+    dim: "eclipse about 5 days long; 0.41 mag on blue plates, 0.08 mag in TESS"
   - label: "TESS date minus Gaia date"
     value: "within 2.2 days in all 23"
     dim: "within 1.2 days in 21"
@@ -252,9 +252,9 @@ The TESS dips are 0.03 to 0.18 mag deep. The fitted eclipse explains 69 to 99% o
 | TYC 3648-1751-1 | 304.288 | 9.0 | 0.027 | 0.19 | yes |
 | V1540 Cyg | 289.611 | 19.0 | 0.120 | 0.78 | yes |
 | TYC 4313-1117-1 | 112.728 | 3.6 | 0.061 | 0.23 | yes |
-| GSC 03672-00715 | 105.065 | 4.3 | 0.078 | 0.41 | yes |
+| GSC 03672-00715 | 105.065 | 5.0 (ASAS-SN; TESS fit 4.3) | 0.078 | 0.41 | yes |
 | HD 297152 | 71.259 | 0.8 | 0.046 | 0.11 | no |
-| TYC 6560-136-1 | 68.064 | 1.3 | 0.141 | 0.39 | weak |
+| TYC 6560-136-1 | 68.064 | 2.4 (ASAS-SN; TESS fit 1.3) | 0.141 | 0.39 | weak |
 | TYC 3732-223-1 | 61.899 | 3.6 | 0.043 | 0.16 | yes |
 | GSC 09037-02148 | 60.746 | 5.2 | 0.031 | 0.16 | yes |
 | TYC 8364-1556-1 | 50.038 | 4.3 | 0.111 | 0.13 | no |
@@ -275,11 +275,12 @@ The TESS dips are 0.03 to 0.18 mag deep. The fitted eclipse explains 69 to 99% o
 The eclipses are deeper on the blue plates than in the red light of TESS, as expected when a hot star is hidden. Exact positions, dates and errors are in the attached table.
 
 ## Discussion
-- The plates do not confirm HD 297152, TYC 8364-1556-1, BD+53 506 or CD-33 4651, where another part of the orbit scores as high or nearly so. TYC 6560-136-1, HD 304776, TYC 6874-1299-1 and TYC 5719-530-1 are weak. These eight rest mainly on TESS and Gaia.
+- The plates do not confirm HD 297152, TYC 8364-1556-1, BD+53 506 or CD-33 4651, where another part of the orbit scores as high or nearly so. TYC 6560-136-1, HD 304776, TYC 6874-1299-1 and TYC 5719-530-1 are weak. These eight rest mainly on TESS and Gaia. The follow-up finds all of the first fifteen stars fading in ASAS-SN, including HD 297152, TYC 8364-1556-1, BD+53 506 and TYC 6560-136-1.
 - The stars were chosen for their plate dips, so the plate scores are not an independent test. TESS and the Gaia date are.
-- Nine stars have only one TESS eclipse. For six of them (TYC 9377-23-1, TYC 3648-1751-1, GSC 03672-00715, HD 304776, TYC 6874-1299-1, TYC 5719-530-1) TESS caught only one side of it, so their lengths and mid-eclipse dates are rough.
+- Nine stars have only one TESS eclipse. For six of them (TYC 9377-23-1, TYC 3648-1751-1, GSC 03672-00715, HD 304776, TYC 6874-1299-1, TYC 5719-530-1) TESS caught only one side of it, so their lengths and mid-eclipse dates are rough. TESS also has gaps in the eclipse of TYC 6560-136-1. ASAS-SN data, in a follow-up by Avi Agola, put the middle of that eclipse 0.65 days earlier than our TESS fit, and the middle for GSC 03672-00715 0.63 days later. The attached catalog and the chart keep the TESS values.
 - TESS pixels are 21 arcsec wide. The lost light comes from within 15 arcsec of each star, but could not be located for TYC 6560-136-1. A faint neighbour is unlikely, because it would have to share Gaia's period and date.
 - V1540 Cyg is dimmed on only a handful of plates, so its 0.8 mag blue depth is uncertain. Its next mid-eclipse is due about 20 January 2027, give or take 2 days, and blue photometry then would test this.
 
 ## Corrections
 - 2026-12-31: Added eight stars (numbers 16 to 23) from the second half of the same search. The first fifteen are unchanged.
+- 2027-01-01: The eclipse lengths of TYC 6560-136-1 (1.3 days) and GSC 03672-00715 (4.3 days) were too short and their mid-eclipse dates were off by about 0.6 days, because TESS has gaps there. Avi Agola (@Phytonking) found this with ASAS-SN in the follow-up "asas-sn-shows-all-fifteen-eclipses"; our own TESS points fit the new lengths. Next mid-eclipses from that work: 25 January 2027, 09:00 UT, and 8 April 2027, 14:00 UT.
