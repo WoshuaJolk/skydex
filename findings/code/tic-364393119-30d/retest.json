@@ -1,0 +1,68 @@
+{
+ "their_way": {
+  "depth_ppm": 312,
+  "noise_per_10_minutes_ppm": 706,
+  "slow_noise_per_dip_ppm": 173,
+  "sig_pri": 8.89,
+  "scatter_elsewhere": 1.52,
+  "sig_ter": 2.59,
+  "sig_pos": 2.51,
+  "dips": 36,
+  "strength": 8.7,
+  "scatter_of_the_single_dips": 1.77,
+  "tests": {
+   "above_the_scatter": {
+    "value": 0.74,
+    "limit": 0.2,
+    "passed": true
+   },
+   "above_the_third_dip": {
+    "value": 3.61,
+    "limit": 0.8,
+    "passed": true
+   },
+   "above_the_brightenings": {
+    "value": 3.69,
+    "limit": 0.8,
+    "passed": true
+   },
+   "CHI": {
+    "value": 5.84,
+    "limit": 7.8,
+    "passed": false
+   }
+  }
+ },
+ "our_noise_model": {
+  "depth_ppm": 412,
+  "sig_pri": 11.3,
+  "scatter_elsewhere": 0.97,
+  "sig_ter": 3.0,
+  "sig_pos": 3.74,
+  "dips": 35,
+  "strength": 11.5,
+  "scatter_of_the_single_dips": 0.98,
+  "tests": {
+   "above_the_scatter": {
+    "value": 6.56,
+    "limit": 0.2,
+    "passed": true
+   },
+   "above_the_third_dip": {
+    "value": 5.64,
+    "limit": 0.8,
+    "passed": true
+   },
+   "above_the_brightenings": {
+    "value": 4.89,
+    "limit": 0.8,
+    "passed": true
+   },
+   "CHI": {
+    "value": 16.35,
+    "limit": 7.8,
+    "passed": true
+   }
+  }
+ }
+}

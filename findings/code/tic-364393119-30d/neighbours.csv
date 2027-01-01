@@ -1,0 +1,8 @@
+name,distance_arcsec,east_arcsec,north_arcsec,G,parallax_mas
+neighbour 1 (29 arcsec, G 18.1),29.3,-11.9,26.8,18.12,0.70
+neighbour 2 (39 arcsec, G 15.9),39.3,38.8,-6.6,15.90,0.23
+neighbour 3 (47 arcsec, G 18.3),47.4,-36.6,-30.0,18.28,0.24
+neighbour 4 (50 arcsec, G 17.0),50.3,24.6,43.9,17.04,2.82
+neighbour 5 (58 arcsec, G 18.3),57.6,-47.8,32.1,18.31,0.35
+neighbour 6 (61 arcsec, G 17.9),61.4,-0.8,-61.4,17.87,0.50
+neighbour 7 (64 arcsec, G 13.4),64.3,61.9,17.4,13.43,1.05

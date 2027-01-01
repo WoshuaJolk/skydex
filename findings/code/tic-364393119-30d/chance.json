@@ -1,0 +1,56 @@
+[
+ {
+  "strength": 11.49,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 3.96e-13,
+  "draws": 180,
+  "expected_chance_signals_per_star": 2.16e-11,
+  "upper_95": 2.79e-11,
+  "expected_in_24467_stars": 5.28e-07,
+  "upper_95_in_24467_stars": 6.82e-07,
+  "share_of_strongest_period": 0.063,
+  "seconds": 555,
+  "calculated_on": "graphics card"
+ },
+ {
+  "strength": 11.49,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 3.38e-13,
+  "draws": 180,
+  "expected_chance_signals_per_star": 1.76e-11,
+  "upper_95": 2.28e-11,
+  "expected_in_24467_stars": 4.31e-07,
+  "upper_95_in_24467_stars": 5.57e-07,
+  "share_of_strongest_period": 0.077,
+  "seconds": 544,
+  "calculated_on": "graphics card"
+ },
+ {
+  "strength": 7.2,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.00253,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.133,
+  "upper_95": 0.162,
+  "expected_in_24467_stars": 3250.0,
+  "upper_95_in_24467_stars": 3970.0,
+  "share_of_strongest_period": 0.049,
+  "seconds": 498,
+  "calculated_on": "graphics card"
+ }
+]

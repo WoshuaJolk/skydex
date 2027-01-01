@@ -1,0 +1,153 @@
+{
+ "dips": [
+  {
+   "sector": 61,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 2966.634,
+   "depth_ppm": 172,
+   "error_ppm": 196,
+   "other_moments": 269
+  },
+  {
+   "sector": 62,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 2996.589,
+   "depth_ppm": 482,
+   "error_ppm": 158,
+   "other_moments": 275
+  },
+  {
+   "sector": 63,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3026.544,
+   "depth_ppm": 313,
+   "error_ppm": 157,
+   "other_moments": 284
+  },
+  {
+   "sector": 64,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3056.498,
+   "depth_ppm": 262,
+   "error_ppm": 211,
+   "other_moments": 296
+  },
+  {
+   "sector": 65,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3086.453,
+   "depth_ppm": 399,
+   "error_ppm": 237,
+   "other_moments": 306
+  },
+  {
+   "sector": 66,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3116.408,
+   "depth_ppm": 353,
+   "error_ppm": 289,
+   "other_moments": 294
+  },
+  {
+   "sector": 68,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3176.317,
+   "depth_ppm": 621,
+   "error_ppm": 235,
+   "other_moments": 310
+  },
+  {
+   "sector": 69,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3206.272,
+   "depth_ppm": 1037,
+   "error_ppm": 213,
+   "other_moments": 242
+  },
+  {
+   "sector": 87,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3685.546,
+   "depth_ppm": 437,
+   "error_ppm": 164,
+   "other_moments": 295
+  },
+  {
+   "sector": 88,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3715.501,
+   "depth_ppm": 467,
+   "error_ppm": 211,
+   "other_moments": 307
+  },
+  {
+   "sector": 89,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3745.456,
+   "depth_ppm": 220,
+   "error_ppm": 144,
+   "other_moments": 293
+  },
+  {
+   "sector": 93,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3835.32,
+   "depth_ppm": 553,
+   "error_ppm": 241,
+   "other_moments": 290
+  },
+  {
+   "sector": 94,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3865.274,
+   "depth_ppm": 361,
+   "error_ppm": 218,
+   "other_moments": 279
+  },
+  {
+   "sector": 96,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3925.184,
+   "depth_ppm": 419,
+   "error_ppm": 184,
+   "other_moments": 277
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3955.138,
+   "depth_ppm": 292,
+   "error_ppm": 185,
+   "other_moments": 614
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3985.093,
+   "depth_ppm": 286,
+   "error_ppm": 185,
+   "other_moments": 614
+  },
+  {
+   "sector": 98,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 4015.048,
+   "depth_ppm": 212,
+   "error_ppm": 217,
+   "other_moments": 651
+  },
+  {
+   "sector": 98,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 4045.002,
+   "depth_ppm": 276,
+   "error_ppm": 217,
+   "other_moments": 651
+  }
+ ],
+ "depth_ppm": 382,
+ "error_ppm": 46,
+ "sigma": 8.3,
+ "chi2": 16.0,
+ "degrees_of_freedom": 17
+}

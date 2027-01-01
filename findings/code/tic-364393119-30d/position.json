@@ -1,0 +1,165 @@
+{
+ "sectors": [
+  {
+   "sector": 28,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 4.5,
+   "best_neighbour": [
+    -0.7,
+    "neighbour 3 (47 arcsec, G 18.3)"
+   ]
+  },
+  {
+   "sector": 29,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.7,
+   "best_neighbour": [
+    4.9,
+    "neighbour 6 (61 arcsec, G 17.9)"
+   ]
+  },
+  {
+   "sector": 32,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.1,
+   "best_neighbour": [
+    0.4,
+    "neighbour 1 (29 arcsec, G 18.1)"
+   ]
+  },
+  {
+   "sector": 33,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.0,
+   "best_neighbour": [
+    7.0,
+    "neighbour 1 (29 arcsec, G 18.1)"
+   ]
+  },
+  {
+   "sector": 62,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 5.6,
+   "best_neighbour": [
+    22.7,
+    "neighbour 4 (50 arcsec, G 17.0)"
+   ]
+  },
+  {
+   "sector": 63,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 0.3,
+   "best_neighbour": [
+    -4.7,
+    "neighbour 6 (61 arcsec, G 17.9)"
+   ]
+  },
+  {
+   "sector": 64,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 1.6,
+   "best_neighbour": [
+    -14.6,
+    "neighbour 5 (58 arcsec, G 18.3)"
+   ]
+  },
+  {
+   "sector": 65,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 0.9,
+   "best_neighbour": [
+    -4.9,
+    "neighbour 6 (61 arcsec, G 17.9)"
+   ]
+  },
+  {
+   "sector": 67,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 3.6,
+   "best_neighbour": [
+    1.6,
+    "neighbour 1 (29 arcsec, G 18.1)"
+   ]
+  },
+  {
+   "sector": 68,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 2.8,
+   "best_neighbour": [
+    5.6,
+    "neighbour 5 (58 arcsec, G 18.3)"
+   ]
+  },
+  {
+   "sector": 96,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 1.8,
+   "best_neighbour": [
+    0.6,
+    "neighbour 2 (39 arcsec, G 15.9)"
+   ]
+  },
+  {
+   "sector": 98,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 3.4,
+   "best_neighbour": [
+    6.3,
+    "neighbour 1 (29 arcsec, G 18.1)"
+   ]
+  }
+ ],
+ "on_the_star_sigma": 11.1,
+ "missing_light_east_north_arcsec": [
+  -0.6,
+  -0.5
+ ],
+ "errors_arcsec": [
+  2.0,
+  2.7
+ ],
+ "neighbours": [
+  {
+   "name": "neighbour 1 (29 arcsec, G 18.1)",
+   "distance_arcsec": 29.3,
+   "G": 18.12,
+   "delta_chi2_against_star": 84.7
+  },
+  {
+   "name": "neighbour 2 (39 arcsec, G 15.9)",
+   "distance_arcsec": 39.3,
+   "G": 15.9,
+   "delta_chi2_against_star": 115.4
+  },
+  {
+   "name": "neighbour 3 (47 arcsec, G 18.3)",
+   "distance_arcsec": 47.4,
+   "G": 18.28,
+   "delta_chi2_against_star": 90.0
+  },
+  {
+   "name": "neighbour 4 (50 arcsec, G 17.0)",
+   "distance_arcsec": 50.3,
+   "G": 17.04,
+   "delta_chi2_against_star": 98.1
+  },
+  {
+   "name": "neighbour 5 (58 arcsec, G 18.3)",
+   "distance_arcsec": 57.6,
+   "G": 18.31,
+   "delta_chi2_against_star": 92.6
+  },
+  {
+   "name": "neighbour 6 (61 arcsec, G 17.9)",
+   "distance_arcsec": 61.4,
+   "G": 17.87,
+   "delta_chi2_against_star": 95.0
+  },
+  {
+   "name": "neighbour 7 (64 arcsec, G 13.4)",
+   "distance_arcsec": 64.3,
+   "G": 13.43,
+   "delta_chi2_against_star": 114.4
+  }
+ ]
+}

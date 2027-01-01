@@ -1,0 +1,201 @@
+{
+ "dips": 31,
+ "turns_per_orbit": 3.67,
+ "one_place": {
+  "bunching": 0.05,
+  "chance": 0.934
+ },
+ "two_opposite_places": {
+  "bunching": 0.2,
+  "chance": 0.289
+ },
+ "nearer_to_the_brightest_moment": 17,
+ "places": [
+  {
+   "sector": 7,
+   "mid_btjd": 1498.86,
+   "place": 0.17,
+   "wave_ppt": 7.1
+  },
+  {
+   "sector": 9,
+   "mid_btjd": 1558.77,
+   "place": 0.56,
+   "wave_ppt": 5.4
+  },
+  {
+   "sector": 10,
+   "mid_btjd": 1588.72,
+   "place": 0.07,
+   "wave_ppt": 7.9
+  },
+  {
+   "sector": 11,
+   "mid_btjd": 1618.67,
+   "place": 0.78,
+   "wave_ppt": 4.8
+  },
+  {
+   "sector": 12,
+   "mid_btjd": 1648.63,
+   "place": 0.23,
+   "wave_ppt": 2.9
+  },
+  {
+   "sector": 13,
+   "mid_btjd": 1678.58,
+   "place": 0.84,
+   "wave_ppt": 7.3
+  },
+  {
+   "sector": 27,
+   "mid_btjd": 2038.04,
+   "place": 0.68,
+   "wave_ppt": 4.7
+  },
+  {
+   "sector": 28,
+   "mid_btjd": 2067.99,
+   "place": 0.32,
+   "wave_ppt": 7.6
+  },
+  {
+   "sector": 29,
+   "mid_btjd": 2097.95,
+   "place": 0.09,
+   "wave_ppt": 8.4
+  },
+  {
+   "sector": 32,
+   "mid_btjd": 2187.81,
+   "place": 0.4,
+   "wave_ppt": 1.5
+  },
+  {
+   "sector": 33,
+   "mid_btjd": 2217.77,
+   "place": 0.66,
+   "wave_ppt": 4.1
+  },
+  {
+   "sector": 34,
+   "mid_btjd": 2247.72,
+   "place": 0.16,
+   "wave_ppt": 4.8
+  },
+  {
+   "sector": 35,
+   "mid_btjd": 2277.68,
+   "place": 0.09,
+   "wave_ppt": 4.6
+  },
+  {
+   "sector": 38,
+   "mid_btjd": 2337.59,
+   "place": 0.41,
+   "wave_ppt": 4.0
+  },
+  {
+   "sector": 39,
+   "mid_btjd": 2367.54,
+   "place": 0.08,
+   "wave_ppt": 4.0
+  },
+  {
+   "sector": 61,
+   "mid_btjd": 2966.63,
+   "place": 0.58,
+   "wave_ppt": 8.3
+  },
+  {
+   "sector": 62,
+   "mid_btjd": 2996.59,
+   "place": 0.9,
+   "wave_ppt": 5.9
+  },
+  {
+   "sector": 63,
+   "mid_btjd": 3026.54,
+   "place": 0.53,
+   "wave_ppt": 5.6
+  },
+  {
+   "sector": 64,
+   "mid_btjd": 3056.5,
+   "place": 0.54,
+   "wave_ppt": 11.9
+  },
+  {
+   "sector": 65,
+   "mid_btjd": 3086.45,
+   "place": 0.04,
+   "wave_ppt": 7.6
+  },
+  {
+   "sector": 66,
+   "mid_btjd": 3116.41,
+   "place": 0.66,
+   "wave_ppt": 4.6
+  },
+  {
+   "sector": 67,
+   "mid_btjd": 3146.36,
+   "place": 0.24,
+   "wave_ppt": 9.2
+  },
+  {
+   "sector": 68,
+   "mid_btjd": 3176.32,
+   "place": 0.08,
+   "wave_ppt": 5.6
+  },
+  {
+   "sector": 87,
+   "mid_btjd": 3685.55,
+   "place": 0.84,
+   "wave_ppt": 2.3
+  },
+  {
+   "sector": 88,
+   "mid_btjd": 3715.5,
+   "place": 0.57,
+   "wave_ppt": 3.2
+  },
+  {
+   "sector": 89,
+   "mid_btjd": 3745.46,
+   "place": 0.99,
+   "wave_ppt": 6.6
+  },
+  {
+   "sector": 93,
+   "mid_btjd": 3835.32,
+   "place": 0.21,
+   "wave_ppt": 4.6
+  },
+  {
+   "sector": 94,
+   "mid_btjd": 3865.27,
+   "place": 0.76,
+   "wave_ppt": 3.6
+  },
+  {
+   "sector": 96,
+   "mid_btjd": 3925.18,
+   "place": 0.41,
+   "wave_ppt": 3.6
+  },
+  {
+   "sector": 97,
+   "mid_btjd": 3955.14,
+   "place": 0.63,
+   "wave_ppt": 4.9
+  },
+  {
+   "sector": 97,
+   "mid_btjd": 3985.09,
+   "place": 0.36,
+   "wave_ppt": 4.2
+  }
+ ]
+}
