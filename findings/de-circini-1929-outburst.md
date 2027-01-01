@@ -1,7 +1,7 @@
 ---
 id: de-circini-1929-outburst
-name: DE Circini and the 1929 outburst on Harvard plates
-short_description: A 1929 outburst on Harvard plates could make DE Circini the Milky Way’s 12th known recurrent nova
+name: DE Circini, a candidate recurrent nova in the Milky Way
+short_description: Discovery of a 1929 outburst strengthens the case for DE Circini as a recurrent nova
 claim: Three April 1929 plates place the outburst 0.33″ from DE Circini’s proposed counterpart, making it a candidate earlier eruption. Monard’s published position for the 2003 nova favors a neighboring star.
 claim_type: precovery
 kind: Candidate recurrent nova
@@ -111,11 +111,13 @@ reported_to: Zenodo preprint and supplement, 2026-12-17, doi:10.5281/zenodo.2532
 
 ## Plain-language summary
 
-I identified a March 1929 outburst near DE Circini on Harvard plates, 74.6 years before the 2003 nova. If the same system produced both nova eruptions, DE Circini would be the Milky Way’s 12th known recurrent nova by [Frostig and colleagues’ December 2026 count](https://arxiv.org/abs/2612.13832).
+I found a previously overlooked outburst near DE Circini on Harvard plates from March 1929. If it was an earlier eruption of Nova Circini 2003, DE Circini is a recurrent nova with eruptions 74.6 years apart.
 
 ## Introduction
 
-William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Conflicting positions for the 2003 nova leave the identification open. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. Frostig and colleagues reported AT 2026lck as the eleventh observationally confirmed Galactic recurrent nova. My [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the [1929 plate measurements](https://joshuawicoff.com/de-circini/).
+William Liller [discovered Nova Circini 2003](https://www.cbat.eps.harvard.edu/iauc/08200/08219.html) on October 9. An [October 11 spectrum](https://www.cbat.eps.harvard.edu/iauc/08200/08221.html) showed broad Hα emission. [Pagnotta and Schaefer](https://doi.org/10.1088/0004-637X/788/2/164) identified DE Cir as a recurrence candidate. Conflicting 2003 positions leave the identification open. Earlier searches by [Pagnotta](https://pos.sissa.it/255/065/a3.pdf#page=10) and [Schaefer](https://arxiv.org/pdf/2511.04787#page=28) reported no prior eruption. My [preprint and data](https://doi.org/10.5281/zenodo.25320973) document the [1929 plate measurements](https://joshuawicoff.com/de-circini/).
+
+[Frostig and colleagues](https://arxiv.org/abs/2612.13832) reported AT 2026lck as the eleventh observationally confirmed Galactic recurrent nova. If confirmed, DE Cir would be the 12th by that December 2026 count.
 
 ## Methods
 
@@ -139,4 +141,4 @@ The script takes the measured display offset as input. It appears in the first d
 
 ## Corrections
 
-- 2027-01-01: Added the December 2026 count. Measurements and candidate status are unchanged.
+- 2027-01-01: Clarified the evidence for recurrence and added the December 2026 count. Measurements and candidate status are unchanged.
