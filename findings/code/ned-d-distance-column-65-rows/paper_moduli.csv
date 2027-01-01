@@ -1,0 +1,89 @@
+class,galaxy,sn_id,refcode,arxiv,file_m_M,paper_m_M,status
+divided_twice,UGC 00595,SN 2007nq,2013ApJ...773...53F,1305.6997,36.12,,not found in the arXiv text
+not_divided,SDSS J010159.73+004058.2,SN 2007nr,2017MNRAS.472.4233D,1709.01513,39.25,39.25,found in the paper
+not_divided,2MASX J01061153-0037012,SN 2007ky,2017MNRAS.472.4233D,1709.01513,37.45,37.45,found in the paper
+not_divided,SDSS J014055.58+001307.0,SN 2007ny,2017MNRAS.472.4233D,1709.01513,39.11,39.11,found in the paper
+divided_twice,WISP 173_0205,,2015MNRAS.451.3001T,1505.04376,44.95,,not tabulated in the paper
+not_divided,SDSS J015529.39+010935.9,SDSS-II SN 18321,2017MNRAS.472.4233D,1709.01513,38.83,38.83,found in the paper
+h0_factor,GRB 000210,,2006astro.ph..9262M,astro-ph/0609262,43.9,43.90,found in the paper
+divided_twice,PKS 0201+113 oB013,,2015MNRAS.451.3001T,1505.04376,46.04,,not tabulated in the paper
+divided_twice,WISP 096_0158,,2015MNRAS.451.3001T,1505.04376,46.11,,not tabulated in the paper
+divided_twice,ESO 544- G 031,SN 2006ot,2013ApJ...773...53F,1305.6997,36.85,,not found in the arXiv text
+h0_factor,GRB 000911,,2006astro.ph..9262M,astro-ph/0609262,44,44.00,found in the paper
+not_divided,SNLS 06D1jx,SNLS 06D1jx,2017MNRAS.472.4233D,1709.01513,39.23,39.23,found in the paper
+divided_twice,[HSP2005] J022553.48-042703.75,SNLS 04D1ln,2009ApJ...694.1067P,0810.4923,39.43,39.43,found in the paper
+divided_twice,XMDS J022649.3-041154,SNLS 04D1pj,2009ApJ...694.1067P,0810.4923,39.28,39.28,found in the paper
+not_divided,XMDS J022649.3-041154,SNLS 04D1pj,2017MNRAS.472.4233D,1709.01513,39.64,39.64,found in the paper
+divided_twice,DEEP2 41040416,,2015MNRAS.451.3001T,1505.04376,42.94,,not tabulated in the paper
+divided_twice,CGCG 391-014,SN 2007jh,2013ApJ...773...53F,1305.6997,36.06,,not found in the arXiv text
+not_divided,2MASX J03360435-0011592,SN 2007kz,2017MNRAS.472.4233D,1709.01513,38.7,38.70,found in the paper
+divided_twice,2MASX J03363839-1821123,SN 1992bp,2007ApJ...659..122J,astro-ph/0612666,37.79,37.793,found in the paper
+not_divided,SDSS J034909.44-004408.4,SN 2007lb,2017MNRAS.472.4233D,1709.01513,35.91,35.91,found in the paper
+h0_factor,PKS 0347-383 C05,,2005MNRAS.356.1117S,astro-ph/0410612,47.12,47.12,found in the paper
+divided_twice,WISP 070_0253,,2015MNRAS.451.3001T,1505.04376,46.09,,not tabulated in the paper
+h0_factor,GRB 990705,,2006astro.ph..9262M,astro-ph/0609262,43.98,43.98,found in the paper
+h0_factor,GRB 000131,,2006astro.ph..9262M,astro-ph/0609262,47.06,47.06,found in the paper
+h0_factor,GRB 970508,,2006astro.ph..9262M,astro-ph/0609262,45.1,45.10,found in the paper
+divided_twice,WISP 022_0216,,2015MNRAS.451.3001T,1505.04376,45.13,,not tabulated in the paper
+h0_factor,B2 0902+343 C012,,2005MNRAS.356.1117S,astro-ph/0410612,46.96,46.96,found in the paper
+divided_twice,2MASX J09151727-2536001,SN 2006lu,2013ApJ...773...53F,1305.6997,36.67,,not found in the arXiv text
+not_divided,SDSS J095854.29+020127.1,SN 2016fvh,2017MNRAS.472.4233D,1709.01513,41.07,41.07,found in the paper
+not_divided,SNLS 06D2bt,SNLS 06D2bt,2017MNRAS.472.4233D,1709.01513,37.95,37.95,found in the paper
+divided_twice,NMBS COSMOS 11627,,2015MNRAS.451.3001T,1505.04376,44.89,,not tabulated in the paper
+divided_twice,2MASX J10033546-3527410,SN 1993ag,2007ApJ...659..122J,astro-ph/0612666,37.04,37.041,found in the paper
+h0_factor,1SAX J1017.9+7127,,2006astro.ph..9262M,astro-ph/0609262,47.03,47.03,found in the paper
+divided_twice,WISP 206_0261,,2015MNRAS.451.3001T,1505.04376,46.21,,not tabulated in the paper
+divided_twice,[SPH95a] J105047.00-091507.4,SN 1995K,1998ApJ...493L..53G,astro-ph/9710123,42.25,,not found in the arXiv text
+divided_twice,[SPH95a] J105047.00-091507.4,SN 1995K,1998ApJ...507...46S,astro-ph/9805200,42.31,42.31,found in the paper
+divided_twice,[SPH95a] J105047.00-091507.4,SN 1995K,1998ApJ...493L..53G,astro-ph/9710123,42.4,42.40,found in the paper
+divided_twice,[SPH95a] J105047.00-091507.4,SN 1995K,1998ApJ...507...46S,astro-ph/9805200,42.4,42.40,found in the paper
+divided_twice,SCP J110136.37-060631.6,SN 1999aw,2007ApJ...659..122J,astro-ph/0612666,36.55,36.555,found in the paper
+h0_factor,GRB 011211,,2006astro.ph..9262M,astro-ph/0609262,47.54,47.54,found in the paper
+divided_twice,WISP 204_0133,,2015MNRAS.451.3001T,1505.04376,46.06,,not tabulated in the paper
+h0_factor,GRB 971214,,2006astro.ph..9262M,astro-ph/0609262,47.83,47.83,found in the paper
+divided_twice,H-ZSNS J123704.27+622624.9,SN 1997cj,1998ApJ...493L..53G,astro-ph/9710123,42.48,42.48,found in the paper
+divided_twice,H-ZSNS J123704.27+622624.9,SN 1997cj,1998ApJ...493L..53G,astro-ph/9710123,42.59,42.59,found in the paper
+divided_twice,GOODS J123718.61+620956.2,,2015MNRAS.451.3001T,1505.04376,46.16,,not tabulated in the paper
+divided_twice,2MASX J13310895-3312576,SN 1993O,2007ApJ...659..122J,astro-ph/0612666,37.14,37.140,found in the paper
+h0_factor,1SAX J1338.1-8030,,2006astro.ph..9262M,astro-ph/0609262,47.13,47.13,found in the paper
+h0_factor,GRB 020405,,2006astro.ph..9262M,astro-ph/0609262,43.99,43.99,found in the paper
+h0_factor,[PBW92] B1422+231 D081,,2005MNRAS.356.1117S,astro-ph/0410612,48.81,48.81,found in the paper
+divided_twice,WISP 064_0210,,2015MNRAS.451.3001T,1505.04376,46.05,,not tabulated in the paper
+divided_twice,WISP 064_2056,,2015MNRAS.451.3001T,1505.04376,45.24,,not tabulated in the paper
+h0_factor,SMM J14522+4301,,2006astro.ph..9262M,astro-ph/0609262,45.28,45.28,found in the paper
+divided_twice,[M96b] J152109.75+275508,SN 1996ab,2007ApJ...659..122J,astro-ph/0612666,38.93,38.934,found in the paper
+h0_factor,VLA J152530.3+444559,,2006astro.ph..9262M,astro-ph/0609262,44,44.00,found in the paper
+divided_twice,WISP 138_0173,,2015MNRAS.451.3001T,1505.04376,46.03,,not tabulated in the paper
+divided_twice,WISP 138_0160,,2015MNRAS.451.3001T,1505.04376,46.15,,not tabulated in the paper
+h0_factor,GRB 000301C,,2006astro.ph..9262M,astro-ph/0609262,46.3,46.30,found in the paper
+divided_twice,PKS 1623+26:[ESS2006] BX0215,,2015MNRAS.451.3001T,1505.04376,46.05,,not tabulated in the paper
+divided_twice,PKS 1623+26:[SSP2004] BX0453,,2015MNRAS.451.3001T,1505.04376,46.05,,not tabulated in the paper
+divided_twice,H-ZSNS J165300.27+350346.4,SN 1997ck,1998ApJ...493L..53G,astro-ph/9710123,44.06,44.06,found in the paper
+divided_twice,H-ZSNS J165300.27+350346.4,SN 1997ck,1998ApJ...493L..53G,astro-ph/9710123,44.15,44.15,found in the paper
+divided_twice,H-ZSNS J170748.26+440126.2,SN 1997ce,1998ApJ...493L..53G,astro-ph/9710123,41.83,41.83,found in the paper
+divided_twice,H-ZSNS J170748.26+440126.2,SN 1997ce,1998ApJ...493L..53G,astro-ph/9710123,42.06,42.06,found in the paper
+h0_factor,GRB 970828:[DFK2001] A,,2006astro.ph..9262M,astro-ph/0609262,43.86,43.86,found in the paper
+not_divided,UGC 11149,SN 1998dx,2006A&A...447...31A,astro-ph/0510447,36.61,36.606,found in the paper
+divided_twice,UGC 11149,SN 1998dx,2007ApJ...659..122J,astro-ph/0612666,36.92,36.917,found in the paper
+divided_twice,WISP 159_0134,,2015MNRAS.451.3001T,1505.04376,44.67,,not tabulated in the paper
+not_divided,SDSS J205805.22+005401.7,SN 2006kn,2017MNRAS.472.4233D,1709.01513,38.27,38.27,found in the paper
+divided_twice,2MASX J21283758+0113490,SN 2006eq,2013ApJ...773...53F,1305.6997,36.54,,not found in the arXiv text
+divided_twice,APMUKS(BJ) B221128.89-174722.6,SNLS 04D4fu,2009ApJ...694.1067P,0810.4923,38.85,38.85,found in the paper
+not_divided,APMUKS(BJ) B221128.89-174722.6,SNLS 04D4fu,2017MNRAS.472.4233D,1709.01513,39.46,39.46,found in the paper
+not_divided,SNLS 05D4dn,SNLS 05D4dn,2017MNRAS.472.4233D,1709.01513,40.36,40.36,found in the paper
+h0_factor,SSA 22a MD46,,2005MNRAS.356.1117S,astro-ph/0410612,46.76,46.76,found in the paper
+h0_factor,LAB 30,,2005MNRAS.356.1117S,astro-ph/0410612,49.71,49.71,found in the paper
+h0_factor,GRB 990712,,2006astro.ph..9262M,astro-ph/0609262,42.13,42.13,found in the paper
+divided_twice,WISP 046_0075,,2015MNRAS.451.3001T,1505.04376,45.06,,not tabulated in the paper
+h0_factor,DSF 2237+116a C002,,2005MNRAS.356.1117S,astro-ph/0410612,47.73,47.73,found in the paper
+divided_twice,SDSS J224142.04-000812.9,SN 2006py,2013ApJ...773...53F,1305.6997,36.94,,not found in the arXiv text
+h0_factor,GRB 010921,,2006astro.ph..9262M,astro-ph/0609262,41.71,41.71,found in the paper
+divided_twice,APMUKS(BJ) B230147.96-373644.6,SN 1992aq,2007ApJ...659..122J,astro-ph/0612666,38.65,38.651,found in the paper
+divided_twice,DEEP2 32034223,,2015MNRAS.451.3001T,1505.04376,42.76,,not tabulated in the paper
+divided_twice,DEEP2 32039400,,2015MNRAS.451.3001T,1505.04376,43.53,,not tabulated in the paper
+divided_twice,[HB89] 2343+125:BM0133,,2015MNRAS.451.3001T,1505.04376,45.01,,not tabulated in the paper
+divided_twice,[HB89] 2343+125:BX0418,,2015MNRAS.451.3001T,1505.04376,46.2,,not tabulated in the paper
+divided_twice,[HB89] 2343+125:BX0660,,2015MNRAS.451.3001T,1505.04376,46.04,,not tabulated in the paper
+divided_twice,[HB89] 2345+000:BX0405,,2015MNRAS.451.3001T,1505.04376,45.86,,not tabulated in the paper
+divided_twice,[HB89] 2345+000:BX0120,,2015MNRAS.451.3001T,1505.04376,46.15,,not tabulated in the paper
+h0_factor,1SAX J2359.1+0835,,2006astro.ph..9262M,astro-ph/0609262,44.31,44.31,found in the paper
