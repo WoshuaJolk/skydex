@@ -1,0 +1,16 @@
+time,band,flux,fluxerr,zp,zpsys,sub_method
+61316.916,f129,6.47,13.39,31.4,ab,exact_pre_template_diff
+61316.961,f184,9.69,18.44,31.4,ab,exact_pre_template_diff
+61318.748,f158,19.73,12.37,31.4,ab,exact_pre_template_diff
+61320.037,f129,-21.67,12.89,31.4,ab,exact_pre_template_diff
+61320.082,f184,-16.42,17.64,31.4,ab,exact_pre_template_diff
+61320.144,f158,-9.71,9.34,31.4,ab,exact_pre_template_diff
+61350.254,f158,-24.25,12.10,31.4,ab,exact_pre_template_diff
+61375.137,f106,1270.57,149.28,31.4,ab,d4000_host_sed_sub
+61375.174,f129,646.34,23.45,31.4,ab,exact_pre_template_diff
+61375.235,f184,304.58,20.97,31.4,ab,exact_pre_template_diff
+61380.853,f087,1160.91,124.47,31.4,ab,d4000_host_sed_sub
+61381.040,f158,482.81,18.87,31.4,ab,exact_pre_template_diff
+61396.536,f062,492.94,60.13,31.4,ab,d4000_host_sed_sub
+61396.638,f087,884.47,120.77,31.4,ab,d4000_host_sed_sub
+61396.708,f158,309.38,13.26,31.4,ab,exact_pre_template_diff
