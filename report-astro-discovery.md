@@ -62,6 +62,24 @@ The examples are real cases with the details removed. They are there to show wha
 - **Write down which sources you checked and when.** "Not found" only means not found in those sources on that
   date.
 
+**A rare exception: a team already waiting on this exact result**
+
+This will not apply to most findings. Public data is open to everyone, and you do not need permission to use it. Do
+not go looking for reasons to hold a finding back.
+
+Pause only if **all three** are clearly true:
+
+1. A team requested this observation of this specific target, such as through director's discretionary time.
+2. Their public title or abstract asks the same question your finding answers.
+3. The data has been public for less than 30 days.
+
+If so, tell the user before opening a PR. Suggest contacting the team and waiting until they reply, publish, or the
+30 days are up. The user decides.
+
+**If any of the three is false or unclear, go ahead and publish.** One quick look at the program's public page is
+enough. These are not reasons to pause: a survey's broad goals, a similar topic, something else found in the same
+data, or a feeling that someone might be working on it. Either way, credit the program and its lead scientist (PI).
+
 ## 2. Is it real?
 
 **Check the inputs**
