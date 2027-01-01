@@ -1,0 +1,13 @@
+sid,verdict,note
+79735,FAIL,minC stamps at detector edge (y_psf ~5 px; stamp half off-detector) so the min-colour epoch flux is edge-truncated; maxC stamps clean point source
+48960,UNCLEAR,centre point-like in all stamps but diffuse extended structure and bright neighbours within the stamp; possible blend (nn_med 0.79 arcsec)
+143140,FAIL,minC stamps at detector edge (x_psf ~0 px; stamp half off-detector); maxC stamps crossed by bright satellite trails
+546474,UNCLEAR,centre source elongated/double in minC and maxC stamps with bright neighbours within ~5 arcsec; not a clean isolated point source
+10249,PASS,on-centre point-like source in all four stamps (minC/maxC x F158/F213); no spike/trail through centre; neighbours >~5 arcsec away
+44924,FAIL,bright saturated neighbour with diffraction spikes dominates all stamps; centre source faint against spike complex
+537009,PASS,on-centre point-like source in all four stamps; isolated; no spike/trail through centre
+191268,UNCLEAR,centre is one member of a close triplet (companions within ~1-2 arcsec in all stamps); blend cannot be excluded
+44753,UNCLEAR,close double at centre in all stamps (second bright component ~1-2 arcsec away); blend cannot be excluded
+62464,PASS,bright on-centre point source in all four stamps; isolated; core bright but point-like with no trail through centre
+64845,FAIL,very bright saturated star with diffraction spikes in all stamps (sat_frac_f158 0.41)
+59199,PASS,bright on-centre point-like source in all four stamps; isolated apart from small spikes that do not cross the centre

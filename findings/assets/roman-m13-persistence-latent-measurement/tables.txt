@@ -1,0 +1,359 @@
+# M13 persistence measurement tables (program 1055 F146; Samples A/B/C) 2026-12-13, frozen rules
+targets total 5936 (A 5776, C 160); measurements 53424
+Paired flux per lag: Fcorr = F_centre(lag) - mean(shiftA,shiftB at same lag); raw centre medians in T1raw.
+
+### T1_lag1_by_sat_ABbin_SampleA_clean_paired
+A sat=True <15 n=327 median_Fcorr=-0.88 p16=-62.45 p84=128.62 median_R=-1.289e-07 raw_centre_med=1.5
+A sat=True 15-16 n=469 median_Fcorr=63.89 p16=-13.80 p84=142.95 median_R=3.295e-05 raw_centre_med=69.7
+A sat=True 16-17 n=527 median_Fcorr=49.83 p16=-11.28 p84=115.09 median_R=5.216e-05 raw_centre_med=53.5
+A sat=True 17-18 n=301 median_Fcorr=21.38 p16=-41.64 p84=65.85 median_R=5.177e-05 raw_centre_med=24.4
+A sat=True 18-19 n=10 median_Fcorr=4.31 p16=-25.23 p84=11.60 median_R=2.974e-05 raw_centre_med=5.7
+A sat=True 19-20 n=1 median_Fcorr=56.49 p16=56.49 p84=56.49 median_R=7.325e-04 raw_centre_med=53.3
+A sat=True 20-21 n=0 median_Fcorr=nan p16=nan p84=nan median_R=nan raw_centre_med=nan
+A sat=False <15 n=52 median_Fcorr=-2.79 p16=-43.76 p84=49.29 median_R=-2.023e-07 raw_centre_med=-0.3
+A sat=False 15-16 n=105 median_Fcorr=10.22 p16=-57.19 p84=228.98 median_R=4.570e-06 raw_centre_med=13.8
+A sat=False 16-17 n=132 median_Fcorr=4.99 p16=-45.91 p84=73.01 median_R=4.755e-06 raw_centre_med=3.3
+A sat=False 17-18 n=377 median_Fcorr=2.05 p16=-59.84 p84=49.93 median_R=7.985e-06 raw_centre_med=4.0
+A sat=False 18-19 n=640 median_Fcorr=-0.72 p16=-55.25 p84=48.74 median_R=-5.880e-06 raw_centre_med=5.1
+A sat=False 19-20 n=657 median_Fcorr=-1.34 p16=-50.94 p84=45.18 median_R=-2.435e-05 raw_centre_med=2.8
+A sat=False 20-21 n=652 median_Fcorr=-1.08 p16=-60.44 p84=40.99 median_R=-5.088e-05 raw_centre_med=0.7
+
+### T1b_lag1_by_block_sat_ABbin_SampleA_clean_paired
+A oct sat=True <15 n=169 median_Fcorr=2.13 median_R=2.232e-07
+A oct sat=True 15-16 n=194 median_Fcorr=65.35 median_R=3.645e-05
+A oct sat=True 16-17 n=261 median_Fcorr=62.27 median_R=7.351e-05
+A oct sat=True 17-18 n=195 median_Fcorr=21.50 median_R=5.614e-05
+A oct sat=True 18-19 n=9 median_Fcorr=5.55 median_R=2.907e-05
+A oct sat=False <15 n=33 median_Fcorr=0.33 median_R=2.719e-08
+A oct sat=False 15-16 n=83 median_Fcorr=14.74 median_R=5.154e-06
+A oct sat=False 16-17 n=77 median_Fcorr=9.33 median_R=1.113e-05
+A oct sat=False 17-18 n=150 median_Fcorr=5.11 median_R=1.925e-05
+A oct sat=False 18-19 n=323 median_Fcorr=5.15 median_R=3.695e-05
+A oct sat=False 19-20 n=333 median_Fcorr=-3.71 median_R=-5.728e-05
+A oct sat=False 20-21 n=323 median_Fcorr=-1.23 median_R=-6.780e-05
+A nov sat=True <15 n=158 median_Fcorr=-3.63 median_R=-4.632e-07
+A nov sat=True 15-16 n=275 median_Fcorr=63.82 median_R=3.087e-05
+A nov sat=True 16-17 n=266 median_Fcorr=32.88 median_R=3.721e-05
+A nov sat=True 17-18 n=106 median_Fcorr=20.39 median_R=4.609e-05
+A nov sat=True 18-19 n=1 median_Fcorr=3.06 median_R=3.041e-05
+A nov sat=True 19-20 n=1 median_Fcorr=56.49 median_R=7.325e-04
+A nov sat=False <15 n=19 median_Fcorr=-7.75 median_R=-2.689e-07
+A nov sat=False 15-16 n=22 median_Fcorr=1.34 median_R=9.175e-07
+A nov sat=False 16-17 n=55 median_Fcorr=-3.66 median_R=-5.670e-06
+A nov sat=False 17-18 n=227 median_Fcorr=-2.39 median_R=-9.234e-06
+A nov sat=False 18-19 n=317 median_Fcorr=-6.00 median_R=-3.195e-05
+A nov sat=False 19-20 n=324 median_Fcorr=1.20 median_R=2.512e-05
+A nov sat=False 20-21 n=329 median_Fcorr=-0.90 median_R=-4.748e-05
+
+### T2_decay_saturated_AB16-19_and_ABlt17_SampleA_clean_paired
+sat1619 lag1 n=838 median_Fcorr=37.31 p16=-23.26 p84=99.78
+sat1619 lag2 n=833 median_Fcorr=11.24 p16=-42.43 p84=61.84
+sat1619 lag3 n=831 median_Fcorr=4.21 p16=-47.03 p84=47.58
+sat1619 paired lag2/lag1 median (all) 0.4533 n=827; (F1corr>30nJy) 0.3959 n=442; lag3/lag1 paired 0.2045 n=817
+sat1619 ratio of medians lag2/lag1 0.3014 lag3/lag1 0.1129
+satlt17 lag1 n=1323 median_Fcorr=44.26 p16=-34.25 p84=125.11
+satlt17 lag2 n=1311 median_Fcorr=16.09 p16=-44.86 p84=77.68
+satlt17 lag3 n=1311 median_Fcorr=6.13 p16=-47.80 p84=58.82
+satlt17 paired lag2/lag1 median (all) 0.5007 n=1301; (F1corr>30nJy) 0.4385 n=736; lag3/lag1 paired 0.2507 n=1283
+satlt17 ratio of medians lag2/lag1 0.3636 lag3/lag1 0.1385
+alllt17 lag1 n=1612 median_Fcorr=34.42 p16=-37.69 p84=123.55
+alllt17 lag2 n=1574 median_Fcorr=13.56 p16=-47.30 p84=72.27
+alllt17 lag3 n=1573 median_Fcorr=3.64 p16=-46.84 p84=56.16
+alllt17 paired lag2/lag1 median (all) 0.5137 n=1562; (F1corr>30nJy) 0.4423 n=807; lag3/lag1 paired 0.2567 n=1539
+alllt17 ratio of medians lag2/lag1 0.3939 lag3/lag1 0.1058
+
+### T3_per_detector_lag1_SampleA_clean_paired
+wfi01 sat1619 n=39 median_Fcorr=36.60 median_R=5.423e-05; alllt17 n=95 median_Fcorr=26.13
+wfi02 sat1619 n=40 median_Fcorr=5.13 median_R=6.780e-06; alllt17 n=87 median_Fcorr=31.57
+wfi03 sat1619 n=61 median_Fcorr=31.41 median_R=4.661e-05; alllt17 n=84 median_Fcorr=42.30
+wfi04 sat1619 n=47 median_Fcorr=56.29 median_R=9.474e-05; alllt17 n=103 median_Fcorr=81.15
+wfi05 sat1619 n=51 median_Fcorr=16.01 median_R=1.771e-05; alllt17 n=77 median_Fcorr=18.68
+wfi06 sat1619 n=50 median_Fcorr=43.31 median_R=5.056e-05; alllt17 n=93 median_Fcorr=24.70
+wfi07 sat1619 n=48 median_Fcorr=30.90 median_R=4.662e-05; alllt17 n=68 median_Fcorr=45.83
+wfi08 sat1619 n=54 median_Fcorr=50.85 median_R=6.849e-05; alllt17 n=61 median_Fcorr=66.14
+wfi09 sat1619 n=33 median_Fcorr=45.01 median_R=6.155e-05; alllt17 n=117 median_Fcorr=35.64
+wfi10 sat1619 n=29 median_Fcorr=62.25 median_R=7.526e-05; alllt17 n=96 median_Fcorr=19.14
+wfi11 sat1619 n=56 median_Fcorr=29.66 median_R=4.228e-05; alllt17 n=96 median_Fcorr=36.02
+wfi12 sat1619 n=45 median_Fcorr=75.24 median_R=1.160e-04; alllt17 n=75 median_Fcorr=89.55
+wfi13 sat1619 n=51 median_Fcorr=38.86 median_R=5.776e-05; alllt17 n=80 median_Fcorr=34.17
+wfi14 sat1619 n=47 median_Fcorr=28.63 median_R=4.440e-05; alllt17 n=87 median_Fcorr=39.40
+wfi15 sat1619 n=56 median_Fcorr=10.67 median_R=1.914e-05; alllt17 n=82 median_Fcorr=38.21
+wfi16 sat1619 n=52 median_Fcorr=33.58 median_R=5.100e-05; alllt17 n=89 median_Fcorr=30.44
+wfi17 sat1619 n=49 median_Fcorr=35.78 median_R=6.021e-05; alllt17 n=107 median_Fcorr=10.89
+wfi18 sat1619 n=30 median_Fcorr=44.55 median_R=5.763e-05; alllt17 n=115 median_Fcorr=19.32
+
+### T4_shifted_controls_raw_by_lag_SampleA_ndq0
+lag1 shiftA n=5069 median_raw=-0.81 p16=-31.87 p84=38.32
+lag1 shiftB n=5133 median_raw=-1.71 p16=-33.21 p84=36.03
+lag2 shiftA n=5077 median_raw=-0.91 p16=-32.18 p84=38.60
+lag2 shiftB n=5135 median_raw=-1.88 p16=-32.43 p84=34.02
+lag3 shiftA n=5074 median_raw=-0.27 p16=-31.84 p84=37.32
+lag3 shiftB n=5141 median_raw=-0.00 p16=-32.02 p84=38.02
+
+### T5_positive_control_catalogue_detected_SampleA_lag1
+A catalogue candidates n=64 recovered>3sigma(paired) 53 frac=0.828 median Fcorr/succ_aper02=0.942
+
+### T6_planted_proof
+planted n=12 median recovered/expected=0.934 p16=0.895 p84=0.959
+
+### T7_SampleC_stare_diagnostic_centre_on_star
+C oct <15 n=6 centre_med=10753.5 shift_med=5.3 centre/kron=0.0013 paired/kron=0.0017
+C oct 15-16 n=3 centre_med=7925.4 shift_med=-35.7 centre/kron=0.0026 paired/kron=0.0017
+C oct 17-18 n=4 centre_med=10585.0 shift_med=3.8 centre/kron=0.0295 paired/kron=0.0294
+C oct 18-19 n=5 centre_med=3156.3 shift_med=-4.7 centre/kron=0.0190 paired/kron=0.0188
+C oct 19-20 n=6 centre_med=525.8 shift_med=0.9 centre/kron=0.0131 paired/kron=0.0134
+C oct 20-21 n=7 centre_med=1905.9 shift_med=-6.3 centre/kron=0.0841 paired/kron=0.0852
+C nov 16-17 n=4 centre_med=1415.4 shift_med=282.5 centre/kron=0.0017 paired/kron=0.0013
+C nov 17-18 n=3 centre_med=7693.1 shift_med=-57.6 centre/kron=0.0145 paired/kron=0.0146
+C nov 18-19 n=6 centre_med=4822.0 shift_med=-40.7 centre/kron=0.0264 paired/kron=0.0267
+C nov 19-20 n=10 centre_med=9215.2 shift_med=1.2 centre/kron=0.2043 paired/kron=0.1927
+C nov 20-21 n=9 centre_med=5176.6 shift_med=-23.1 centre/kron=0.2540 paired/kron=0.2543
+C oct pooledAB<19 n=20 centre_med=6854.3 shift_med=-8.1 centre/pred_aper02=0.876
+C nov pooledAB<19 n=15 centre_med=5047.1 shift_med=-57.6 centre/pred_aper02=0.977
+
+### T8_drift1055_catalogue
+oct wfi01 lag_exp=1 lag_s=82 nmatch=1032 med_absdisp_pix=1.110 p84=1.127 med_dx=-0.469 med_dy=1.007
+oct wfi01 lag_exp=2 lag_s=164 nmatch=1030 med_absdisp_pix=1.558 p84=1.575 med_dx=-1.163 med_dy=1.037
+oct wfi01 lag_exp=3 lag_s=246 nmatch=1032 med_absdisp_pix=1.520 p84=1.543 med_dx=-1.486 med_dy=-0.314
+oct wfi01 lag_exp=5 lag_s=410 nmatch=1032 med_absdisp_pix=1.004 p84=1.021 med_dx=1.004 med_dy=0.016
+oct wfi01 lag_exp=10 lag_s=821 nmatch=1033 med_absdisp_pix=1.114 p84=1.148 med_dx=0.119 med_dy=-1.107
+oct wfi01 lag_exp=21 lag_s=1723 nmatch=1033 med_absdisp_pix=2.199 p84=2.222 med_dx=-1.749 med_dy=-1.331
+oct wfi01 lag_exp=43 lag_s=3529 nmatch=1032 med_absdisp_pix=4.016 p84=4.037 med_dx=3.269 med_dy=2.333
+oct wfi01 lag_exp=86 lag_s=7057 nmatch=1036 med_absdisp_pix=0.387 p84=0.415 med_dx=-0.145 med_dy=-0.358
+oct wfi09 lag_exp=1 lag_s=82 nmatch=479 med_absdisp_pix=1.169 p84=1.643 med_dx=-0.485 med_dy=1.024
+oct wfi09 lag_exp=2 lag_s=164 nmatch=445 med_absdisp_pix=1.622 p84=2.147 med_dx=-1.149 med_dy=1.060
+oct wfi09 lag_exp=3 lag_s=246 nmatch=434 med_absdisp_pix=1.543 p84=2.058 med_dx=-1.500 med_dy=-0.230
+oct wfi09 lag_exp=5 lag_s=410 nmatch=448 med_absdisp_pix=1.034 p84=1.967 med_dx=0.999 med_dy=-0.005
+oct wfi09 lag_exp=10 lag_s=821 nmatch=478 med_absdisp_pix=1.150 p84=2.025 med_dx=0.110 med_dy=-1.083
+oct wfi09 lag_exp=21 lag_s=1723 nmatch=395 med_absdisp_pix=2.215 p84=2.773 med_dx=-1.767 med_dy=-1.320
+oct wfi09 lag_exp=43 lag_s=3529 nmatch=321 med_absdisp_pix=4.052 p84=4.419 med_dx=3.281 med_dy=2.334
+oct wfi09 lag_exp=86 lag_s=7057 nmatch=511 med_absdisp_pix=0.759 p84=1.501 med_dx=-0.114 med_dy=-0.339
+oct wfi18 lag_exp=1 lag_s=82 nmatch=268 med_absdisp_pix=1.134 p84=1.339 med_dx=-0.451 med_dy=1.023
+oct wfi18 lag_exp=2 lag_s=164 nmatch=283 med_absdisp_pix=1.566 p84=1.872 med_dx=-1.150 med_dy=1.032
+oct wfi18 lag_exp=3 lag_s=246 nmatch=259 med_absdisp_pix=1.571 p84=1.812 med_dx=-1.526 med_dy=-0.327
+oct wfi18 lag_exp=5 lag_s=410 nmatch=270 med_absdisp_pix=1.020 p84=1.104 med_dx=1.013 med_dy=0.032
+oct wfi18 lag_exp=10 lag_s=821 nmatch=271 med_absdisp_pix=1.123 p84=1.321 med_dx=0.067 med_dy=-1.108
+oct wfi18 lag_exp=21 lag_s=1723 nmatch=253 med_absdisp_pix=2.295 p84=2.496 med_dx=-1.830 med_dy=-1.406
+oct wfi18 lag_exp=43 lag_s=3529 nmatch=226 med_absdisp_pix=4.201 p84=4.417 med_dx=3.377 med_dy=2.485
+oct wfi18 lag_exp=86 lag_s=7057 nmatch=277 med_absdisp_pix=0.410 p84=1.023 med_dx=-0.150 med_dy=-0.338
+nov wfi01 lag_exp=1 lag_s=82 nmatch=451 med_absdisp_pix=0.045 p84=1.023 med_dx=-0.005 med_dy=-0.006
+nov wfi01 lag_exp=2 lag_s=164 nmatch=465 med_absdisp_pix=0.061 p84=1.094 med_dx=0.011 med_dy=-0.000
+nov wfi01 lag_exp=3 lag_s=246 nmatch=464 med_absdisp_pix=0.067 p84=1.116 med_dx=0.010 med_dy=-0.006
+nov wfi01 lag_exp=5 lag_s=410 nmatch=467 med_absdisp_pix=0.067 p84=1.026 med_dx=0.008 med_dy=-0.017
+nov wfi01 lag_exp=10 lag_s=821 nmatch=472 med_absdisp_pix=0.053 p84=1.052 med_dx=0.002 med_dy=0.005
+nov wfi01 lag_exp=21 lag_s=1723 nmatch=458 med_absdisp_pix=0.045 p84=1.065 med_dx=0.001 med_dy=-0.005
+nov wfi01 lag_exp=43 lag_s=3529 nmatch=442 med_absdisp_pix=0.050 p84=1.115 med_dx=0.005 med_dy=-0.015
+nov wfi01 lag_exp=86 lag_s=7057 nmatch=480 med_absdisp_pix=0.054 p84=1.202 med_dx=0.012 med_dy=0.001
+nov wfi09 lag_exp=1 lag_s=82 nmatch=165 med_absdisp_pix=0.029 p84=0.070 med_dx=-0.008 med_dy=-0.007
+nov wfi09 lag_exp=2 lag_s=164 nmatch=160 med_absdisp_pix=0.042 p84=0.080 med_dx=0.018 med_dy=0.008
+nov wfi09 lag_exp=3 lag_s=246 nmatch=162 med_absdisp_pix=0.041 p84=0.081 med_dx=0.021 med_dy=-0.006
+nov wfi09 lag_exp=5 lag_s=410 nmatch=162 med_absdisp_pix=0.042 p84=0.097 med_dx=0.007 med_dy=-0.014
+nov wfi09 lag_exp=10 lag_s=821 nmatch=164 med_absdisp_pix=0.027 p84=0.066 med_dx=0.005 med_dy=0.008
+nov wfi09 lag_exp=21 lag_s=1723 nmatch=163 med_absdisp_pix=0.024 p84=0.072 med_dx=0.002 med_dy=-0.010
+nov wfi09 lag_exp=43 lag_s=3529 nmatch=161 med_absdisp_pix=0.029 p84=0.070 med_dx=0.008 med_dy=-0.022
+nov wfi09 lag_exp=86 lag_s=7057 nmatch=162 med_absdisp_pix=0.032 p84=0.075 med_dx=0.023 med_dy=0.000
+nov wfi18 lag_exp=1 lag_s=82 nmatch=1123 med_absdisp_pix=0.017 p84=0.048 med_dx=-0.005 med_dy=-0.010
+nov wfi18 lag_exp=2 lag_s=164 nmatch=1119 med_absdisp_pix=0.036 p84=0.066 med_dx=0.023 med_dy=-0.001
+nov wfi18 lag_exp=3 lag_s=246 nmatch=1117 med_absdisp_pix=0.032 p84=0.066 med_dx=0.025 med_dy=-0.003
+nov wfi18 lag_exp=5 lag_s=410 nmatch=1128 med_absdisp_pix=0.044 p84=0.082 med_dx=0.016 med_dy=-0.027
+nov wfi18 lag_exp=10 lag_s=821 nmatch=1131 med_absdisp_pix=0.016 p84=0.045 med_dx=0.002 med_dy=0.010
+nov wfi18 lag_exp=21 lag_s=1723 nmatch=1128 med_absdisp_pix=0.017 p84=0.040 med_dx=0.009 med_dy=-0.009
+nov wfi18 lag_exp=43 lag_s=3529 nmatch=1127 med_absdisp_pix=0.021 p84=0.051 med_dx=0.000 med_dy=-0.018
+nov wfi18 lag_exp=86 lag_s=7057 nmatch=1118 med_absdisp_pix=0.022 p84=0.041 med_dx=0.018 med_dy=0.003
+
+### T9_outlier_prelim_SampleA_lag1_frozen_gates_part1
+outliers passing part-1 gates: 191
+ target_row pred_id block prog filt  det           x           y         kron        ab   sat        flux02       err02        R  group_median_R  ratio_to_median   succ1_ra  succ1_dec  succ1_dist  succ1_aper04
+       3173 A_oct_5   oct 1055 f146    9 3708.650391 1912.496704 2.474164e+06 15.416429 False    379.893258   28.796977 0.000154    4.569611e-06        33.601129        NaN        NaN         NaN           NaN
+       3457 A_oct_5   oct 1055 f146   18 3439.437500 2112.357910 2.426008e+06 15.437770 False    189.849128   26.379950 0.000078    4.569611e-06        17.125262        NaN        NaN         NaN           NaN
+       4733 A_oct_8   oct 1055 f146    4 2204.395508  378.599976 1.915671e+06 15.694198 False   1096.649158   42.511643 0.000572    4.569611e-06       125.275919        NaN        NaN         NaN           NaN
+       4883 A_oct_8   oct 1055 f146    9 2088.781494 1891.928223 3.274322e+06 15.112197 False 120589.992344 1589.757300 0.036829    4.569611e-06      8059.548734        NaN        NaN         NaN           NaN
+       4918 A_oct_8   oct 1055 f146   10  280.559692 2147.416992 1.713068e+06 15.815563 False    300.780550   33.382055 0.000176    4.569611e-06        38.423406 250.191743  36.308330    2.244290    780.449524
+       4919 A_oct_8   oct 1055 f146   10  477.382507 1934.435913 2.852066e+06 15.262101 False   4645.058426  193.239139 0.001629    4.569611e-06       356.412147        NaN        NaN         NaN           NaN
+       5171 A_oct_8   oct 1055 f146   18 1598.447632 2077.508789 1.459161e+06 15.989742 False   1549.241094  214.896881 0.001062    4.569611e-06       232.346772        NaN        NaN         NaN           NaN
+       5173 A_oct_8   oct 1055 f146   18 1490.374634 1851.546875 3.161803e+06 15.150163 False   2146.646713  398.963607 0.000679    4.569611e-06       148.575276        NaN        NaN         NaN           NaN
+       5301 A_oct_9   oct 1055 f146    4 1905.690430   50.594280 3.134103e+06 15.159717 False    514.125822   54.724805 0.000164    4.569611e-06        35.898557 250.588702  36.350910    1.145980   3009.104980
+       5302 A_oct_9   oct 1055 f146    4 2038.570190  376.490387 1.882844e+06 15.712964 False   2530.153549  122.323526 0.001344    4.569611e-06       294.071800        NaN        NaN         NaN           NaN
+       5303 A_oct_9   oct 1055 f146    4 2178.530029  143.460251 2.081021e+06 15.604309 False   1914.098563  231.318052 0.000920    4.569611e-06       201.283694        NaN        NaN         NaN           NaN
+       5456 A_oct_9   oct 1055 f146    9 2357.536377 1880.448364 2.980806e+06 15.214166 False  76916.059828 1715.312118 0.025804    4.569611e-06      5646.823335        NaN        NaN         NaN           NaN
+       5457 A_oct_9   oct 1055 f146    9 2393.553711 1811.514526 1.871347e+06 15.719614 False  81350.795744 1373.591601 0.043472    4.569611e-06      9513.236449        NaN        NaN         NaN           NaN
+       5458 A_oct_9   oct 1055 f146    9 2612.570068 1930.392944 2.562150e+06 15.378489 False  11382.054690   60.371478 0.004442    4.569611e-06       972.158068        NaN        NaN         NaN           NaN
+       5494 A_oct_9   oct 1055 f146   10  470.596222 1939.607056 1.689060e+06 15.830887 False   4035.309988  114.288449 0.002389    4.569611e-06       522.820456        NaN        NaN         NaN           NaN
+       5749 A_oct_9   oct 1055 f146   18 1613.296143 1689.385742 3.109755e+06 15.168185 False   1369.392828   36.180656 0.000440    4.569611e-06        96.365753        NaN        NaN         NaN           NaN
+       5750 A_oct_9   oct 1055 f146   18 1423.528809 1980.650269 1.540265e+06 15.931011 False   9619.391066 1366.502860 0.006245    4.569611e-06      1366.699326        NaN        NaN         NaN           NaN
+       1228 A_nov_2   nov 1055 f146    3 1571.538818  817.485840 2.658224e+06 15.338521 False    290.127542   37.110381 0.000109    4.569611e-06        23.884608        NaN        NaN         NaN           NaN
+       2390 A_oct_4   oct 1055 f146    2 1995.424194 2233.647949 6.298652e+05 16.901881 False   2183.186487   48.255393 0.003466    4.754656e-06       728.994186        NaN        NaN         NaN           NaN
+       4535 A_oct_7   oct 1055 f146   16 1306.299194  147.583557 5.809614e+05 16.989632 False    162.972376   25.739112 0.000281    4.754656e-06        58.999403        NaN        NaN         NaN           NaN
+       4736 A_oct_8   oct 1055 f146    4 2116.464111  149.456100 6.237196e+05 16.912526 False   6267.001141 1002.013218 0.010048    4.754656e-06      2113.251780        NaN        NaN         NaN           NaN
+       4889 A_oct_8   oct 1055 f146    9 1820.560913 2292.512207 1.325067e+06 16.094405 False   4670.962738  146.467644 0.003525    4.754656e-06       741.394642        NaN        NaN         NaN           NaN
+       4890 A_oct_8   oct 1055 f146    9 2902.609375 1987.454834 7.019379e+05 16.784253 False   5383.353078   35.143474 0.007669    4.754656e-06      1613.002598        NaN        NaN         NaN           NaN
+       5141 A_oct_8   oct 1055 f146   17 1734.526245 1452.504150 9.367199e+05 16.470976 False    348.635067   28.192693 0.000372    4.754656e-06        78.278444        NaN        NaN         NaN           NaN
+       5310 A_oct_9   oct 1055 f146    4 2091.461182   93.584930 6.695118e+05 16.835604 False   1095.894657  111.696923 0.001637    4.754656e-06       344.263868        NaN        NaN         NaN           NaN
+       5460 A_oct_9   oct 1055 f146    9 1824.504517 1961.397705 8.622671e+05 16.560896 False  11764.550673  102.446082 0.013644    4.754656e-06      2869.554163        NaN        NaN         NaN           NaN
+       5461 A_oct_9   oct 1055 f146    9 1719.534546 1988.552490 9.622348e+05 16.441797 False   9165.078707   55.478165 0.009525    4.754656e-06      2003.254102        NaN        NaN         NaN           NaN
+       5463 A_oct_9   oct 1055 f146    9 1543.579224 2035.347534 6.040678e+05 16.947286 False   3540.056502   33.210618 0.005860    4.754656e-06      1232.552487        NaN        NaN         NaN           NaN
+       5464 A_oct_9   oct 1055 f146    9 2054.513428 1900.585815 8.618372e+05 16.561437 False  73546.585458  723.262137 0.085337    4.754656e-06     17948.086903        NaN        NaN         NaN           NaN
+       5716 A_oct_9   oct 1055 f146   17 1630.400391 1515.643677 7.050378e+05 16.779469 False   1465.205444  138.603428 0.002078    4.754656e-06       437.086136        NaN        NaN         NaN           NaN
+       5717 A_oct_9   oct 1055 f146   17 1567.391968 1601.422119 5.924054e+05 16.968452 False    637.870774   55.141297 0.001077    4.754656e-06       226.461587        NaN        NaN         NaN           NaN
+       5754 A_oct_9   oct 1055 f146   18 1480.416504 2121.448975 1.392956e+06 16.040156 False   3636.300232  119.325139 0.002610    4.754656e-06       549.038926        NaN        NaN         NaN           NaN
+       1628 A_nov_2   nov 1055 f146   15 3030.571289 2213.439209 9.294146e+05 16.479476 False   1119.581675   45.589705 0.001205    4.754656e-06       253.353663 250.406199  36.535316    1.158956   1988.542358
+       2391 A_oct_4   oct 1055 f146    2  161.802292 1061.401978 2.573290e+05 17.873778 False    160.427619   28.553198 0.000623    7.984650e-06        78.079046        NaN        NaN         NaN           NaN
+       2965 A_oct_5   oct 1055 f146    2 3826.089111 2323.366211 4.044663e+05 17.382794 False   3328.804032  116.482677 0.008230    7.984650e-06      1030.741961        NaN        NaN         NaN           NaN
+       3398 A_oct_5   oct 1055 f146   16 2057.360107 2307.645020 5.229396e+05 17.103871 False    600.036091   26.887169 0.001147    7.984650e-06       143.704375        NaN        NaN         NaN           NaN
+       5114 A_oct_8   oct 1055 f146   16 3061.252686 3533.631836 3.415738e+05 17.566289 False   2396.299578  128.668193 0.007015    7.984650e-06       878.619142        NaN        NaN         NaN           NaN
+       5149 A_oct_8   oct 1055 f146   17 1455.477295 1472.468140 4.258261e+05 17.326919 False   3237.160187  341.497121 0.007602    7.984650e-06       952.085618        NaN        NaN         NaN           NaN
+       5465 A_oct_9   oct 1055 f146    9 2390.474609 2364.487305 4.677577e+05 17.224948 False  10093.971285   43.055816 0.021579    7.984650e-06      2702.621627        NaN        NaN         NaN           NaN
+       5500 A_oct_9   oct 1055 f146   10 1443.441162 1889.537964 5.496731e+05 17.049739 False    845.305037   31.420387 0.001538    7.984650e-06       192.598597        NaN        NaN         NaN           NaN
+       5625 A_oct_9   oct 1055 f146   14 1773.652710 1323.435059 2.478900e+05 17.914353 False    684.660024   61.515922 0.002762    7.984650e-06       345.907646        NaN        NaN         NaN           NaN
+       5692 A_oct_9   oct 1055 f146   16 3057.531494 3536.446533 2.822463e+05 17.773429 False   2947.753824  157.866018 0.010444    7.984650e-06      1307.997914        NaN        NaN         NaN           NaN
+       5724 A_oct_9   oct 1055 f146   17 1658.394531 1347.504395 4.295680e+05 17.317420 False    663.782748   49.478169 0.001545    7.984650e-06       193.525467        NaN        NaN         NaN           NaN
+       5725 A_oct_9   oct 1055 f146   17 1573.537964 1348.446045 5.235061e+05 17.102696 False    827.181731   52.710741 0.001580    7.984650e-06       197.889754        NaN        NaN         NaN           NaN
+       5756 A_oct_9   oct 1055 f146   18 2052.656006  670.377014 3.156066e+05 17.652135 False   6225.200890  187.848485 0.019725    7.984650e-06      2470.309545        NaN        NaN         NaN           NaN
+       5760 A_oct_9   oct 1055 f146   18 1158.333252 1860.616333 2.872210e+05 17.754460 False    666.067801   26.035309 0.002319    7.984650e-06       290.433303        NaN        NaN         NaN           NaN
+         17 A_nov_0   nov 1055 f146    1 3908.509521 3712.357178 2.612963e+05 17.857167 False    382.392886   47.279337 0.001463    7.984650e-06       183.282348        NaN        NaN         NaN           NaN
+        589 A_nov_1   nov 1055 f146    1 3236.523682 1327.455811 4.924902e+05 17.169006 False    572.694602   87.790495 0.001163    7.984650e-06       145.636305        NaN        NaN         NaN           NaN
+       1498 A_nov_2   nov 1055 f146   11  845.482727  606.299500 3.982968e+05 17.399483 False    260.087407   43.308702 0.000653    7.984650e-06        81.781796 250.517881  36.527202    1.764523    901.997742
+       1595 A_nov_2   nov 1055 f146   14 3641.447021  859.680969 2.365729e+05 17.965087 False   1713.869846   85.108457 0.007245    7.984650e-06       907.312615        NaN        NaN         NaN           NaN
+       2157 A_nov_3   nov 1055 f146   13 3833.245850 3519.903320 3.040709e+05 17.692563 False    219.004440   32.846964 0.000720    7.984650e-06        90.203246        NaN        NaN         NaN           NaN
+       2396 A_oct_4   oct 1055 f146    2 1560.452393 1381.650757 1.331774e+05 18.588924 False    237.173039   46.269682 0.001781   -5.879636e-06      -302.889663        NaN        NaN         NaN           NaN
+       2492 A_oct_4   oct 1055 f146    5 1802.206299 1850.628906 1.389322e+05 18.542993 False    256.484278   27.302216 0.001846   -5.879636e-06      -313.983957        NaN        NaN         NaN           NaN
+       2653 A_oct_4   oct 1055 f146   10  771.705200 1026.328125 9.676130e+04 18.935746 False    157.670686   28.482953 0.001629   -5.879636e-06      -277.139744        NaN        NaN         NaN           NaN
+       2998 A_oct_5   oct 1055 f146    3 3682.028076 2743.477783 9.403512e+04 18.966775 False   1097.240233   58.289799 0.011668   -5.879636e-06     -1984.545915        NaN        NaN         NaN           NaN
+       3000 A_oct_5   oct 1055 f146    3 3622.316406 3627.449463 9.576401e+04 18.946994 False   3558.974978  200.748298 0.037164   -5.879636e-06     -6320.801550        NaN        NaN         NaN           NaN
+       3096 A_oct_5   oct 1055 f146    6 1103.886963 3640.250488 1.301520e+05 18.613873 False   1099.703507   51.610798 0.008449   -5.879636e-06     -1437.058349        NaN        NaN         NaN           NaN
+       3541 A_oct_6   oct 1055 f146    2  892.113953  294.802124 1.163791e+05 18.735313 False   3040.863774  261.839667 0.026129   -5.879636e-06     -4443.975681        NaN        NaN         NaN           NaN
+       3852 A_oct_6   oct 1055 f146   12  161.155014 3317.884277 1.974248e+05 18.161496 False    154.468542   22.776065 0.000782   -5.879636e-06      -133.072377        NaN        NaN         NaN           NaN
+       3882 A_oct_6   oct 1055 f146   13 1566.155884 2310.228516 1.018431e+05 18.880171 False    401.497172   31.412930 0.003942   -5.879636e-06      -670.502818        NaN        NaN         NaN           NaN
+       4007 A_oct_6   oct 1055 f146   17 1817.902954  455.894440 1.617676e+05 18.377771 False    401.808719   39.977461 0.002484   -5.879636e-06      -422.451872        NaN        NaN         NaN           NaN
+       4583 A_oct_7   oct 1055 f146   17 1800.963501 3568.545410 1.157769e+05 18.740945 False    681.378055   45.411616 0.005885   -5.879636e-06     -1000.957793        NaN        NaN         NaN           NaN
+       4618 A_oct_7   oct 1055 f146   18 1743.300537 2173.407959 9.190617e+04 18.991638 False    592.253342   81.431423 0.006444   -5.879636e-06     -1096.004600        NaN        NaN         NaN           NaN
+       4899 A_oct_8   oct 1055 f146    9 1777.631104 3135.512451 1.574220e+05 18.407337 False    939.482922   33.080666 0.005968   -5.879636e-06     -1015.016358        NaN        NaN         NaN           NaN
+       4933 A_oct_8   oct 1055 f146   10 1411.458740 1658.422241 1.095760e+05 18.800711 False   2903.526035   52.621386 0.026498   -5.879636e-06     -4506.710501        NaN        NaN         NaN           NaN
+       5154 A_oct_8   oct 1055 f146   17 3556.323730 1364.382812 1.038434e+05 18.859053 False    157.907671   28.246282 0.001521   -5.879636e-06      -258.626965        NaN        NaN         NaN           NaN
+       5188 A_oct_8   oct 1055 f146   18 1645.427612 1587.434570 1.229627e+05 18.675566 False    723.184289   30.879487 0.005881   -5.879636e-06     -1000.288066        NaN        NaN         NaN           NaN
+       5348 A_oct_9   oct 1055 f146    5  725.372986   72.292603 1.926847e+05 18.187882 False   4617.033449  373.275522 0.023962   -5.879636e-06     -4075.354781        NaN        NaN         NaN           NaN
+       5540 A_oct_9   oct 1055 f146   11 1068.525391 2253.372559 1.027781e+05 18.870249 False    884.368197   33.633031 0.008605   -5.879636e-06     -1463.464274        NaN        NaN         NaN           NaN
+       1007 A_nov_1   nov 1055 f146   14  756.591980  121.832802 9.669800e+04 18.936456 False    454.161095   44.105271 0.004697   -5.879636e-06      -798.807199        NaN        NaN         NaN           NaN
+       1041 A_nov_1   nov 1055 f146   15 3895.364258 2339.183838 1.074081e+05 18.822407 False    312.532996   38.650037 0.002910   -5.879636e-06      -494.889467        NaN        NaN         NaN           NaN
+       1043 A_nov_1   nov 1055 f146   15 1029.483154 2771.219727 1.548457e+05 18.425252 False    219.995081   34.985071 0.001421   -5.879636e-06      -241.636999        NaN        NaN         NaN           NaN
+       1432 A_nov_2   nov 1055 f146    9  875.965637 1860.733276 1.514441e+05 18.449369 False    754.540747   33.580826 0.004982   -5.879636e-06      -847.383106        NaN        NaN         NaN           NaN
+       2092 A_nov_3   nov 1055 f146   11  843.603943 1538.509766 2.087938e+05 18.100706 False    465.228156   43.082089 0.002228   -5.879636e-06      -378.964036        NaN        NaN         NaN           NaN
+       2231 A_nov_3   nov 1055 f146   15 2459.688721 2810.000732 1.563590e+05 18.414693 False    479.675683   32.708044 0.003068   -5.879636e-06      -521.764342        NaN        NaN         NaN           NaN
+       2499 A_oct_4   oct 1055 f146    5 2370.576660 2091.858887 8.337552e+04 19.097404 False    218.986387   33.643410 0.002627   -2.434898e-05      -107.869268        NaN        NaN         NaN           NaN
+       2905 A_oct_4   oct 1055 f146   18 1665.490112 1979.462769 7.289273e+04 19.243290 False    228.151741   34.326069 0.003130   -2.434898e-05      -128.546062        NaN        NaN         NaN           NaN
+       2975 A_oct_5   oct 1055 f146    2 2976.265137 1975.521484 5.547023e+04 19.539850 False   2432.877141   39.537458 0.043859   -2.434898e-05     -1801.272266        NaN        NaN         NaN           NaN
+       3261 A_oct_5   oct 1055 f146   11 3254.875244 3501.488037 4.651215e+04 19.731084 False    384.583269   68.523917 0.008268   -2.434898e-05      -339.580835        NaN        NaN         NaN           NaN
+       3831 A_oct_6   oct 1055 f146   11  551.946106 3428.708984 3.889996e+04 19.925127 False   1644.319316  284.618211 0.042270   -2.434898e-05     -1736.025640        NaN        NaN         NaN           NaN
+       3855 A_oct_6   oct 1055 f146   12 4033.493164 3383.240479 4.426782e+04 19.784780 False   3448.282853  209.427057 0.077896   -2.434898e-05     -3199.144752        NaN        NaN         NaN           NaN
+       4176 A_oct_7   oct 1055 f146    4  106.080307 2449.793457 5.240197e+04 19.601631 False   1255.650226   86.470879 0.023962   -2.434898e-05      -984.102331        NaN        NaN         NaN           NaN
+       4466 A_oct_7   oct 1055 f146   13 2533.247559 1445.579712 7.473396e+04 19.216205 False    917.275211   73.628134 0.012274   -2.434898e-05      -504.081596        NaN        NaN         NaN           NaN
+       4523 A_oct_7   oct 1055 f146   15 1547.707275  151.916061 6.358589e+04 19.391598 False    247.168711   23.626368 0.003887   -2.434898e-05      -159.643759        NaN        NaN         NaN           NaN
+       5156 A_oct_8   oct 1055 f146   17 3514.522461 1218.621338 7.928824e+04 19.151978 False    430.551758   55.353701 0.005430   -2.434898e-05      -223.015866        NaN        NaN         NaN           NaN
+       5160 A_oct_8   oct 1055 f146   17 3667.430176 1315.401733 6.230519e+04 19.413689 False    254.067550   30.166263 0.004078   -2.434898e-05      -167.472749        NaN        NaN         NaN           NaN
+       5701 A_oct_9   oct 1055 f146   16  740.309265  399.597382 8.206220e+04 19.114642 False    623.428622   37.127889 0.007597   -2.434898e-05      -312.005859        NaN        NaN         NaN           NaN
+       5769 A_oct_9   oct 1055 f146   18  208.484161 2663.471924 8.836098e+04 19.034349 False    237.739934   34.764550 0.002691   -2.434898e-05      -110.499618        NaN        NaN         NaN           NaN
+       1074 A_nov_1   nov 1055 f146   16 3525.424561 3964.437012 4.103896e+04 19.867009 False    203.457077   37.095448 0.004958   -2.434898e-05      -203.608352        NaN        NaN         NaN           NaN
+       1245 A_nov_2   nov 1055 f146    3 3692.644775   63.237011 4.511298e+04 19.764246 False    227.766314   36.865191 0.005049   -2.434898e-05      -207.351507        NaN        NaN         NaN           NaN
+       1540 A_nov_2   nov 1055 f146   12   79.989021 3950.336914 4.912196e+04 19.671811 False    225.422308   37.039000 0.004589   -2.434898e-05      -188.469197        NaN        NaN         NaN           NaN
+       1607 A_nov_2   nov 1055 f146   14 1428.668701 2379.358887 6.573360e+04 19.355531 False   2126.631278  161.504698 0.032352   -2.434898e-05     -1328.690881        NaN        NaN         NaN           NaN
+       1609 A_nov_2   nov 1055 f146   14 3310.735107  658.015686 3.647157e+04 19.995114 False   1000.503222  142.611340 0.027432   -2.434898e-05     -1126.634816        NaN        NaN         NaN           NaN
+       1711 A_nov_2   nov 1055 f146   17 3992.532715  728.022766 5.225414e+04 19.604698 False    373.893995   39.453769 0.007155   -2.434898e-05      -293.864393        NaN        NaN         NaN           NaN
+       2627 A_oct_4   oct 1055 f146    9 2553.809814 1611.437866 3.113099e+04 20.167018 False   2344.717646  136.307938 0.075318   -5.087703e-05     -1480.389351        NaN        NaN         NaN           NaN
+       3232 A_oct_5   oct 1055 f146   10 2920.357178 3554.487549 3.000779e+04 20.206915 False    385.185797   69.553029 0.012836   -5.087703e-05      -252.298397        NaN        NaN         NaN           NaN
+       3581 A_oct_6   oct 1055 f146    3 2165.198730 2282.163086 2.885695e+04 20.249374 False    551.170296   33.734850 0.019100   -5.087703e-05      -375.416822        NaN        NaN         NaN           NaN
+       3684 A_oct_6   oct 1055 f146    6 1513.060181 3782.888428 2.072570e+04 20.608727 False    348.491331   33.775702 0.016814   -5.087703e-05      -330.492090        NaN        NaN         NaN           NaN
+       4083 A_oct_7   oct 1055 f146    1 1678.505371 2658.593262 1.497229e+04 20.961780 False    577.250905   49.711381 0.038555   -5.087703e-05      -757.800272        NaN        NaN         NaN           NaN
+       5037 A_oct_8   oct 1055 f146   13 3943.498291 1920.551392 1.568532e+04 20.911267 False    245.159532   31.909881 0.015630   -5.087703e-05      -307.208892        NaN        NaN         NaN           NaN
+       5129 A_oct_8   oct 1055 f146   16  496.574524  101.494148 2.405663e+04 20.446913 False    314.845263   36.541401 0.013088   -5.087703e-05      -257.241288        NaN        NaN         NaN           NaN
+       5132 A_oct_8   oct 1055 f146   16 3246.419678 2781.464844 2.349392e+04 20.472611 False   1161.854334   34.777842 0.049453   -5.087703e-05      -972.018466        NaN        NaN         NaN           NaN
+       5264 A_oct_9   oct 1055 f146    2 1116.782593 2009.031860 3.450897e+04 20.055170 False   9926.132022  343.254036 0.287639   -5.087703e-05     -5653.615878        NaN        NaN         NaN           NaN
+         62 A_nov_0   nov 1055 f146    2  228.353653  640.636230 3.370712e+04 20.080696 False    419.974538   41.375296 0.012460   -5.087703e-05      -244.894838        NaN        NaN         NaN           NaN
+        402 A_nov_0   nov 1055 f146   13 2429.357666  391.008362 2.054924e+04 20.618010 False   1112.865288   38.433421 0.054156   -5.087703e-05     -1064.449511        NaN        NaN         NaN           NaN
+        852 A_nov_1   nov 1055 f146    9 2642.492920  206.299667 1.564630e+04 20.913971 False    399.542741   35.209310 0.025536   -5.087703e-05      -501.914626        NaN        NaN         NaN           NaN
+       1083 A_nov_1   nov 1055 f146   16 2955.564941 2286.645264 1.875633e+04 20.717130 False    245.062061   37.388153 0.013066   -5.087703e-05      -256.806760        NaN        NaN         NaN           NaN
+       1752 A_nov_2   nov 1055 f146   18 2738.085938  963.189514 1.828181e+04 20.744952 False   4336.159840   49.112953 0.237184   -5.087703e-05     -4661.914599        NaN        NaN         NaN           NaN
+       2071 A_nov_3   nov 1055 f146   10  746.525269  931.298340 1.957796e+04 20.670582 False    829.563709   42.152915 0.042372   -5.087703e-05      -832.838317        NaN        NaN         NaN           NaN
+       2210 A_nov_3   nov 1055 f146   14 4011.227295  704.450806 2.067448e+04 20.611414 False   1554.800019   40.151631 0.075204   -5.087703e-05     -1478.149138        NaN        NaN         NaN           NaN
+       4880 A_oct_8   oct 1055 f146    9 2337.483398 1753.257690 1.210637e+07 13.692465 False  16446.723569 3055.734497 0.001359   -2.022823e-07     -6715.953542        NaN        NaN         NaN           NaN
+       4882 A_oct_8   oct 1055 f146    9 2014.433594 1809.639526 3.680776e+06 14.985152 False  37846.645799  587.937071 0.010282   -2.022823e-07    -50831.180758        NaN        NaN         NaN           NaN
+       5169 A_oct_8   oct 1055 f146   18 1872.279907 2049.659668 1.002107e+07 13.897715 False    823.463126   28.529553 0.000082   -2.022823e-07      -406.230134        NaN        NaN         NaN           NaN
+       5170 A_oct_8   oct 1055 f146   18 1343.478271 1997.320679 7.050490e+06 14.279452 False   2416.845077   89.142504 0.000343   -2.022823e-07     -1694.617445        NaN        NaN         NaN           NaN
+       5454 A_oct_9   oct 1055 f146    9 2152.809814 2076.546875 4.216482e+06 14.837624 False  27645.191526  222.283595 0.006556   -2.022823e-07    -32412.420328        NaN        NaN         NaN           NaN
+       2478 A_oct_4   oct 1055 f146    5 1041.464478  278.775299 1.981611e+06 15.657454  True    865.191331   53.272162 0.000437    3.294541e-05        13.252530        NaN        NaN         NaN           NaN
+       2479 A_oct_4   oct 1055 f146    5 2512.642578 2113.207520 1.574506e+06 15.907139  True    471.538269   28.942998 0.000299    3.294541e-05         9.090287        NaN        NaN         NaN           NaN
+       2917 A_oct_5   oct 1055 f146    1 3411.532959 2401.015869 1.631625e+06 15.868449  True   1409.127376   98.938136 0.000864    3.294541e-05        26.214098        NaN        NaN         NaN           NaN
+       2955 A_oct_5   oct 1055 f146    2 3658.595215 2302.684814 1.461549e+06 15.987967  True    978.821373   33.960853 0.000670    3.294541e-05        20.328025        NaN        NaN         NaN           NaN
+       3084 A_oct_5   oct 1055 f146    6 2202.318848 1647.492798 1.923946e+06 15.689518  True    619.457585   62.482081 0.000322    3.294541e-05         9.772907        NaN        NaN         NaN           NaN
+       3522 A_oct_6   oct 1055 f146    2 2259.050049 1315.760864 1.908215e+06 15.698432  True   1598.833294  124.864649 0.000838    3.294541e-05        25.432021        NaN        NaN         NaN           NaN
+       3524 A_oct_6   oct 1055 f146    2 3766.871338 1653.716309 2.080098e+06 15.604791  True    823.228099  113.250555 0.000396    3.294541e-05        12.012723        NaN        NaN         NaN           NaN
+       3592 A_oct_6   oct 1055 f146    4 2561.742188 3465.766357 1.587278e+06 15.898367  True    433.047286   25.849946 0.000273    3.294541e-05         8.281086 250.618067  36.191478    0.325202    602.934753
+        993 A_nov_1   nov 1055 f146   14 3367.369873 1710.508301 2.920308e+06 15.236428  True   2682.018051   68.064222 0.000918    3.294541e-05        27.876493        NaN        NaN         NaN           NaN
+        994 A_nov_1   nov 1055 f146   14 3840.530029 2103.164551 2.465070e+06 15.420427  True   3773.520223   46.471571 0.001531    3.294541e-05        46.464640        NaN        NaN         NaN           NaN
+       1454 A_nov_2   nov 1055 f146   10  375.880035  552.893311 1.852712e+06 15.730480  True   4566.967583   35.787749 0.002465    3.294541e-05        74.821254        NaN        NaN         NaN           NaN
+       1522 A_nov_2   nov 1055 f146   12 1326.376343 2629.494141 1.530882e+06 15.937645  True   2239.964105   36.059627 0.001463    3.294541e-05        44.412402        NaN        NaN         NaN           NaN
+       1586 A_nov_2   nov 1055 f146   14 3060.429443 2969.885010 1.800260e+06 15.761662  True    790.743046   82.832543 0.000439    3.294541e-05        13.332303        NaN        NaN         NaN           NaN
+       2045 A_nov_3   nov 1055 f146   10 1582.112549  754.469421 1.555789e+06 15.920123  True    599.635317   49.236961 0.000385    3.294541e-05        11.698808        NaN        NaN         NaN           NaN
+       2183 A_nov_3   nov 1055 f146   14  248.087494 2137.220703 1.726170e+06 15.807291  True    595.246483   67.909762 0.000345    3.294541e-05        10.466908        NaN        NaN         NaN           NaN
+       2455 A_oct_4   oct 1055 f146    4 3482.217041 1505.006836 7.897962e+05 16.656212  True    392.139310   25.646575 0.000497    5.215800e-05         9.519287 250.578807  36.306414    0.805282    585.151794
+       3564 A_oct_6   oct 1055 f146    3 2007.212280 1654.545166 7.673388e+05 16.687532  True    572.641389   30.461176 0.000746    5.215800e-05        14.307861 250.420179  36.546299    1.024068    996.271118
+       4095 A_oct_7   oct 1055 f146    2 1375.018311  158.069168 8.105119e+05 16.628101  True    984.794232   39.169002 0.001215    5.215800e-05        23.295132 250.396693  36.516318    2.092489   1976.161133
+       4418 A_oct_7   oct 1055 f146   12 2785.071045 2028.508545 8.994131e+05 16.515102  True   1265.581551   45.265690 0.001407    5.215800e-05        26.978016        NaN        NaN         NaN           NaN
+        350 A_nov_0   nov 1055 f146   12   66.862602 3904.524658 1.029079e+06 16.368878  True   1117.502179   37.762455 0.001086    5.215800e-05        20.819903        NaN        NaN         NaN           NaN
+        417 A_nov_0   nov 1055 f146   14   83.541954 3432.686279 1.113343e+06 16.283428  True    659.004602   42.839518 0.000592    5.215800e-05        11.348505        NaN        NaN         NaN           NaN
+        419 A_nov_0   nov 1055 f146   14 2234.646729 2456.758057 1.130451e+06 16.266871  True   1168.262841  220.632488 0.001033    5.215800e-05        19.813804        NaN        NaN         NaN           NaN
+        513 A_nov_0   nov 1055 f146   17 1844.597534 2734.749268 6.643838e+05 16.843952  True    335.988171   32.678874 0.000506    5.215800e-05         9.695809        NaN        NaN         NaN           NaN
+        549 A_nov_0   nov 1055 f146   18 3778.491211  177.317032 7.800158e+05 16.669742  True    338.061412   40.565688 0.000433    5.215800e-05         8.309432        NaN        NaN         NaN           NaN
+        831 A_nov_1   nov 1055 f146    9 1840.665405 2919.539307 7.336042e+05 16.736345  True    680.716528   32.155782 0.000928    5.215800e-05        17.790313        NaN        NaN         NaN           NaN
+       1032 A_nov_1   nov 1055 f146   15 2819.135986 3174.166016 6.360832e+05 16.891215  True   2235.834761  173.953839 0.003515    5.215800e-05        67.391462        NaN        NaN         NaN           NaN
+       2151 A_nov_3   nov 1055 f146   13 2214.664551  365.231903 9.543754e+05 16.450702  True    645.606908   60.627825 0.000676    5.215800e-05        12.969643 250.496025  36.385394    2.078979   2587.896729
+       2324 A_nov_3   nov 1055 f146   18 3665.938232 3631.188232 1.057373e+06 16.339430  True  14665.286751   57.499449 0.013870    5.215800e-05       265.914237        NaN        NaN         NaN           NaN
+       2423 A_oct_4   oct 1055 f146    3  491.057922 2788.718506 5.607424e+05 17.028091  True    245.215688   38.492456 0.000437    5.177256e-05         8.446664        NaN        NaN         NaN           NaN
+       2523 A_oct_4   oct 1055 f146    6  337.426849 3701.801270 2.548875e+05 17.884128  True    524.932583   28.098789 0.002059    5.177256e-05        39.779132        NaN        NaN         NaN           NaN
+       2609 A_oct_4   oct 1055 f146    9 3517.590332 2205.781738 4.190896e+05 17.344233  True    250.160954   24.220143 0.000597    5.177256e-05        11.529569 250.744743  36.498127    1.680174    942.495789
+       2707 A_oct_4   oct 1055 f146   12 1737.331665 2574.686279 3.464593e+05 17.550869  True    179.673418   29.600354 0.000519    5.177256e-05        10.016869        NaN        NaN         NaN           NaN
+       2736 A_oct_4   oct 1055 f146   13 1819.284302  724.902710 3.580505e+05 17.515139  True    904.713032   34.310331 0.002527    5.177256e-05        48.805292        NaN        NaN         NaN           NaN
+       2861 A_oct_4   oct 1055 f146   17 3344.594971 1297.982544 2.313896e+05 17.989140  True    128.965292   25.277580 0.000557    5.177256e-05        10.765380        NaN        NaN         NaN           NaN
+       3969 A_oct_6   oct 1055 f146   16  568.261292  601.288940 3.847211e+05 17.437135  True    400.145330   52.557964 0.001040    5.177256e-05        20.089638        NaN        NaN         NaN           NaN
+       4395 A_oct_7   oct 1055 f146   11 3159.179932 4029.395508 3.537617e+05 17.528223  True    490.385574   23.735085 0.001386    5.177256e-05        26.774862        NaN        NaN         NaN           NaN
+        552 A_nov_0   nov 1055 f146   18  532.205261 2720.040527 5.008110e+05 17.150815  True    918.721758   31.710419 0.001834    5.177256e-05        35.433215        NaN        NaN         NaN           NaN
+        969 A_nov_1   nov 1055 f146   13 3261.017822 1956.834106 4.561309e+05 17.252276  True    532.259016   39.786796 0.001167    5.177256e-05        22.538961        NaN        NaN         NaN           NaN
+       2947 A_oct_5   oct 1055 f146    2 3811.806396 2260.667480 1.568910e+07 13.411005  True    542.591094   46.170227 0.000035   -1.288770e-07      -268.348524 250.421301  36.397546    2.319579   2326.719727
+       3236 A_oct_5   oct 1055 f146   11 3751.611328 1713.529053 9.311795e+06 13.977416  True    208.380004   28.337655 0.000022   -1.288770e-07      -173.638920        NaN        NaN         NaN           NaN
+       3419 A_oct_5   oct 1055 f146   17 2632.843262 2079.385010 4.095394e+06 14.869261  True    176.698944   22.005188 0.000043   -1.288770e-07      -334.782509 249.873932  36.301750    2.363214    637.831238
+       3520 A_oct_6   oct 1055 f146    2 2865.652100 1762.226685 5.552646e+06 14.538750  True  25207.924074  565.720747 0.004540   -1.288770e-07    -35225.851400        NaN        NaN         NaN           NaN
+       3552 A_oct_6   oct 1055 f146    3 3141.308838 3116.308594 6.395016e+06 14.385396  True   1489.665392   64.219763 0.000233   -1.288770e-07     -1807.471821 250.464021  36.504776    1.978377   5570.440918
+       3587 A_oct_6   oct 1055 f146    4 2457.958496  238.293045 6.888201e+06 14.304735  True    130.768780   24.929017 0.000019   -1.288770e-07      -147.306769        NaN        NaN         NaN           NaN
+       3653 A_oct_6   oct 1055 f146    6  156.027069 2438.270508 3.747665e+06 14.965598  True    180.357956   29.865850 0.000048   -1.288770e-07      -373.421187        NaN        NaN         NaN           NaN
+       3742 A_oct_6   oct 1055 f146    9 3946.457764  450.378937 5.935494e+06 14.466358  True    139.852454   25.520221 0.000024   -1.288770e-07      -182.825877 250.830371  36.492748    2.138528    395.472076
+       4085 A_oct_7   oct 1055 f146    2   71.405380 1292.631592 3.893824e+06 14.924059  True    730.743974   37.555086 0.000188   -1.288770e-07     -1456.174131 250.348281  36.482488    1.627284    773.187744
+       4086 A_oct_7   oct 1055 f146    2  142.214920 1162.760864 1.013487e+07 13.885455  True    531.783513   99.383781 0.000052   -1.288770e-07      -407.137602        NaN        NaN         NaN           NaN
+       4253 A_oct_7   oct 1055 f146    7 2764.937012 1320.223999 4.825496e+06 14.691145  True    163.278110   25.235606 0.000034   -1.288770e-07      -262.549048        NaN        NaN         NaN           NaN
+       4881 A_oct_8   oct 1055 f146    9 2151.516602 1938.431152 1.082622e+07 13.813807  True 217024.562913 7122.605282 0.020046   -1.288770e-07   -155545.096227        NaN        NaN         NaN           NaN
+       4913 A_oct_8   oct 1055 f146   10 3981.617188  691.532593 6.614469e+06 14.348763  True 137625.044149 3970.043625 0.020807   -1.288770e-07   -161445.865750        NaN        NaN         NaN           NaN
+       5041 A_oct_8   oct 1055 f146   14 3945.528320 3582.561279 6.702358e+06 14.334431  True  51965.348171 3529.580304 0.007753   -1.288770e-07    -60160.388176        NaN        NaN         NaN           NaN
+       5043 A_oct_8   oct 1055 f146   14 3972.293457 3566.472900 7.174528e+06 14.260517  True 105287.113188 4341.480729 0.014675   -1.288770e-07   -113869.206787        NaN        NaN         NaN           NaN
+       5101 A_oct_8   oct 1055 f146   16  696.361084  289.328430 8.113957e+06 14.126918  True  40743.361086 4487.276213 0.005021   -1.288770e-07    -38962.659520        NaN        NaN         NaN           NaN
+       5235 A_oct_9   oct 1055 f146    2 1808.490601 2351.364990 4.443469e+06 14.780695  True 136862.981979 5325.503227 0.030801   -1.288770e-07   -238994.708714        NaN        NaN         NaN           NaN
+       5486 A_oct_9   oct 1055 f146   10 1252.349365 1718.314941 7.861371e+06 14.161254  True  46186.549990 5023.160760 0.005875   -1.288770e-07    -45587.069262        NaN        NaN         NaN           NaN
+       5741 A_oct_9   oct 1055 f146   18 1566.291870 1996.601685 9.122263e+06 13.999744  True  48396.344276 4288.981753 0.005305   -1.288770e-07    -41165.596306        NaN        NaN         NaN           NaN
+        410 A_nov_0   nov 1055 f146   14 2022.172363 3201.368408 1.007696e+07 13.891676  True    237.233570   47.063291 0.000024   -1.288770e-07      -182.671645        NaN        NaN         NaN           NaN
+        606 A_nov_1   nov 1055 f146    2 2432.243652 3081.267334 1.235316e+07 13.670555  True    256.564330   36.691381 0.000021   -1.288770e-07      -161.154554 250.699288  36.537851    0.353324    581.336060
+        668 A_nov_1   nov 1055 f146    4 3131.342529 3574.695557 4.546692e+06 14.755761  True    367.711223   41.487370 0.000081   -1.288770e-07      -627.531947        NaN        NaN         NaN           NaN
+        892 A_nov_1   nov 1055 f146   11  248.645416 3383.739990 3.785852e+06 14.954591  True   1368.548062   42.386022 0.000361   -1.288770e-07     -2804.922487 250.497037  36.416905    1.119479   2401.786621
+       1021 A_nov_1   nov 1055 f146   15  225.389709 3614.349854 8.475826e+06 14.079545  True    232.638529   41.356696 0.000027   -1.288770e-07      -212.972757        NaN        NaN         NaN           NaN
+       1123 A_nov_1   nov 1055 f146   18 3604.439209 1233.397461 5.397926e+06 14.569433  True    809.041449   34.143224 0.000150   -1.288770e-07     -1162.969293        NaN        NaN         NaN           NaN
+       1190 A_nov_2   nov 1055 f146    2  521.399597 2852.537842 9.689195e+06 13.934281  True   1720.050631   35.087960 0.000178   -1.288770e-07     -1377.456767        NaN        NaN         NaN           NaN
+       1254 A_nov_2   nov 1055 f146    4 3050.235352 2668.707764 5.270344e+06 14.595403  True    357.132796   38.519036 0.000068   -1.288770e-07      -525.793501        NaN        NaN         NaN           NaN
+       1255 A_nov_2   nov 1055 f146    4 3135.358154 1682.789795 4.742566e+06 14.709967  True    205.415607   39.556204 0.000043   -1.288770e-07      -336.081414        NaN        NaN         NaN           NaN
+       1486 A_nov_2   nov 1055 f146   11  218.332169 1445.613647 8.824972e+06 14.035717  True   2093.652053   60.376694 0.000237   -1.288770e-07     -1840.838181        NaN        NaN         NaN           NaN
+       1580 A_nov_2   nov 1055 f146   14 3761.464600  532.462524 2.127495e+07 13.080329  True   3144.975604   85.146503 0.000148   -1.288770e-07     -1147.025985        NaN        NaN         NaN           NaN
+       1581 A_nov_2   nov 1055 f146   14 3449.346191  477.452637 8.080024e+06 14.131468  True   4725.669524   78.441365 0.000585   -1.288770e-07     -4538.111537 250.475390  36.477103    1.160400   6312.550781
+       1617 A_nov_2   nov 1055 f146   15 2694.586914 3492.331299 5.366409e+06 14.575791  True   3522.523256   96.987698 0.000656   -1.288770e-07     -5093.244702 250.421157  36.498766    2.402041  25250.613281
+       1949 A_nov_3   nov 1055 f146    7 1950.599731 2028.510376 8.231808e+06 14.111262  True    204.444372   38.789489 0.000025   -1.288770e-07      -192.710052        NaN        NaN         NaN           NaN
+       1952 A_nov_3   nov 1055 f146    7 1973.514526 2025.453003 7.621279e+06 14.194930  True    204.744386   33.558011 0.000027   -1.288770e-07      -208.453209        NaN        NaN         NaN           NaN
+       2180 A_nov_3   nov 1055 f146   14 2804.192383  576.318909 1.047405e+07 13.849713  True   6972.194769   80.617962 0.000666   -1.288770e-07     -5165.107344 250.417411  36.510499    1.822786   7517.431152
+       2279 A_nov_3   nov 1055 f146   17  663.361694  320.063782 1.070565e+07 13.825967  True   3726.204516  268.191387 0.000348   -1.288770e-07     -2700.710346        NaN        NaN         NaN           NaN
+       2311 A_nov_3   nov 1055 f146   18 2573.552490 3942.532959 4.228596e+06 14.834509  True    208.637577   37.853308 0.000049   -1.288770e-07      -382.843013 250.291690  36.400729    1.578888    109.201286
+       2315 A_nov_3   nov 1055 f146   18  705.593140 2717.519287 6.217462e+06 14.415967  True   1458.572021   41.946655 0.000235   -1.288770e-07     -1820.284269        NaN        NaN         NaN           NaN
+
+counts {'n_targets': 5936, 'n_A': 5776, 'n_C': 160, 'n_measurements': 53424, 'n_A_lag1_clean': 4250}
