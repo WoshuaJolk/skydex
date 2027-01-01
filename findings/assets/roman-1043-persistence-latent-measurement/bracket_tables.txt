@@ -1,0 +1,103 @@
+Program 1043 persistence bracket tables (frozen RULES.md; clipped-mean sky; psf_flux/aper02 estimators)
+targets=4284 lag1 rows=4284 clean1=3856  (A targets=3024, B targets=1260)
+
+### pairs (elapsed times)
+samp pair_id epoch_block                  pred_exp pred_filt                 succ1_exp succ1_filt                 succ2_exp succ2_filt                                         dets     dt1_min   dt2_min  dt_lasttile_end_to_succstart_min             last_tile_exp
+   A      A1          E2 r0104304001001005001_0004      f158 r0104304002001001001_0001       f062 r0104304002001002001_0001       f062 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18   34.986725 36.725208                          9.685350 r0104304001001009001_0004
+   A      A2          E3 r0104305001001005001_0004      f158 r0104305002001001001_0001       f062 r0104305002001002001_0001       f062 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18   35.102500 36.997092                          8.852767 r0104305001001009001_0004
+   A      A3          E3 r0104306001001005001_0004      f158 r0104306002001001001_0001       f062 r0104306002001002001_0001       f062 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18   34.518400 36.204842                          8.488500 r0104306001001009001_0004
+   B  B1f062          E1 r0104302002001001001_0004      f062 r0104303001001001001_0001       f062                       NaN        NaN                                  1,2,3,4,5,6 9733.453567       NaN                       9691.401217 r0104302002001008001_0004
+   B  B1f158          E1 r0104302002001004001_0004      f158 r0104303001001004001_0001       f158                       NaN        NaN                               7,8,9,10,11,12 9734.461758       NaN                       9710.018950 r0104302002001008001_0004
+   B  B2f062          E2 r0104304001001002001_0004      f062 r0104304003001001001_0001       f062                       NaN        NaN                            13,14,15,16,17,18 8025.906925       NaN                       7982.300033 r0104304001001009001_0004
+   B  B2f158          E2 r0104304001001005001_0004      f158 r0104304003001005001_0001       f158                       NaN        NaN                                  1,2,3,4,5,6 8028.541725       NaN                       8003.240350 r0104304001001009001_0004
+   B  B3f062          E3 r0104305001001002001_0004      f062 r0104305003001001001_0001       f062                       NaN        NaN                               7,8,9,10,11,12 4955.273517       NaN                       4909.985850 r0104305001001009001_0004
+   B  B3f158          E3 r0104305001001005001_0004      f158 r0104305003001005001_0001       f158                       NaN        NaN                            13,14,15,16,17,18 4957.112175       NaN                       4930.862433 r0104305001001009001_0004
+
+### Lag-1 brackets by (sample x saturation x AB bin), clean rows
+key | n | centre_med | shift_med | DOM | SE_DOM | PDmed | DOM_sym(n_sym) | detected
+A|True|<15 | n=385 | 20.1 | 0.2 | DOM=19.9 | SE=3.4 | PD=18.3 | DOMsym=19.3 (n=375) | det=True
+A|True|15-16 | n=397 | 9.7 | -0.3 | DOM=10.0 | SE=2.7 | PD=5.2 | DOMsym=10.4 (n=383) | det=True
+A|True|16-17 | n=266 | 2.1 | -0.5 | DOM=2.6 | SE=3.5 | PD=-0.2 | DOMsym=2.9 (n=260) | det=False
+A|True|17-18 | n=5 | 9.6 | 16.2 | DOM=-6.6 | SE=19.5 | PD=1.0 | DOMsym=-14.3 (n=4) | det=False
+A|True|18-19 | n=4 | -8.8 | -17.3 | DOM=8.5 | SE=nan | PD=9.5 | DOMsym=8.5 (n=4) | det=False
+A|False|16-17 | n=125 | 1.7 | -1.3 | DOM=2.9 | SE=6.5 | PD=5.5 | DOMsym=2.4 (n=124) | det=False
+A|False|17-18 | n=392 | -1.7 | 2.1 | DOM=-3.8 | SE=3.0 | PD=-5.8 | DOMsym=-3.4 (n=383) | det=False
+A|False|18-19 | n=390 | 1.4 | -1.7 | DOM=3.1 | SE=3.4 | PD=5.4 | DOMsym=3.7 (n=382) | det=False
+A|False|19-20 | n=383 | -5.2 | -0.1 | DOM=-5.1 | SE=3.2 | PD=-7.9 | DOMsym=-4.8 (n=370) | det=False
+A|False|20-21 | n=381 | -2.3 | 1.1 | DOM=-3.4 | SE=3.5 | PD=-2.2 | DOMsym=-3.3 (n=371) | det=False
+B|True|<15 | n=160 | 0.7 | -3.6 | DOM=4.2 | SE=5.0 | PD=2.9 | DOMsym=4.2 (n=158) | det=False
+B|True|15-16 | n=161 | 0.2 | -1.6 | DOM=1.7 | SE=7.5 | PD=-3.4 | DOMsym=2.8 (n=154) | det=False
+B|True|16-17 | n=143 | -13.0 | 0.5 | DOM=-13.5 | SE=7.8 | PD=-10.9 | DOMsym=-13.6 (n=140) | det=False
+B|True|17-18 | n=14 | 4.4 | 4.2 | DOM=0.1 | SE=13.1 | PD=-18.0 | DOMsym=-3.8 (n=13) | det=False
+B|True|18-19 | n=1 | 23.4 | 2.9 | DOM=20.5 | SE=nan | PD=20.5 | DOMsym=20.5 (n=1) | det=False
+B|True|19-20 | n=1 | 43.1 | -56.0 | DOM=99.2 | SE=nan | PD=99.2 | DOMsym=99.2 (n=1) | det=False
+B|False|16-17 | n=19 | -0.8 | 13.6 | DOM=-14.4 | SE=19.3 | PD=-4.8 | DOMsym=-0.5 (n=18) | det=False
+B|False|17-18 | n=149 | 7.2 | 6.5 | DOM=0.7 | SE=7.3 | PD=-8.4 | DOMsym=0.9 (n=145) | det=False
+B|False|18-19 | n=161 | -0.8 | -2.1 | DOM=1.2 | SE=6.3 | PD=1.1 | DOMsym=0.8 (n=160) | det=False
+B|False|19-20 | n=165 | -0.8 | 2.4 | DOM=-3.3 | SE=5.9 | PD=-6.0 | DOMsym=-4.1 (n=160) | det=False
+B|False|20-21 | n=154 | -2.4 | 6.9 | DOM=-9.3 | SE=7.5 | PD=-7.4 | DOMsym=-10.6 (n=151) | det=False
+
+### Sample A decay (centre medians by lag, clean rows; lag-1 shift median subtracted in ratio only for detected groups)
+A|True|<15 lag1 centre_med=20.1 (n=385) lag2 centre_med=17.3 (n=388) shift_med=0.2 ratio=0.8592575461460044
+A|True|15-16 lag1 centre_med=9.7 (n=397) lag2 centre_med=9.9 (n=399) shift_med=-0.3 ratio=1.0232467018730356
+A|True|16-17 lag1 centre_med=2.1 (n=266) lag2 centre_med=4.3 (n=267) shift_med=-0.5 ratio=nan
+A|True|17-18 lag1 centre_med=9.6 (n=5) lag2 centre_med=-7.9 (n=5) shift_med=16.2 ratio=nan
+A|True|18-19 lag1 centre_med=-8.8 (n=4) lag2 centre_med=-31.8 (n=4) shift_med=-17.3 ratio=nan
+A|False|16-17 lag1 centre_med=1.7 (n=125) lag2 centre_med=5.3 (n=125) shift_med=-1.3 ratio=nan
+A|False|17-18 lag1 centre_med=-1.7 (n=392) lag2 centre_med=4.6 (n=389) shift_med=2.1 ratio=nan
+A|False|18-19 lag1 centre_med=1.4 (n=390) lag2 centre_med=2.9 (n=391) shift_med=-1.7 ratio=nan
+
+### Per-detector Sample A (saturated AB<18, clean1)
+wfi01 n=48 DOM=8.7 +/- 11.1 PD=-1.2 symDOM=8.4 (n=47)
+wfi02 n=51 DOM=-6.6 +/- 5.6 PD=-2.6 symDOM=-5.8 (n=48)
+wfi03 n=51 DOM=6.2 +/- 7.6 PD=2.9 symDOM=6.2 (n=51)
+wfi04 n=58 DOM=19.4 +/- 8.7 PD=18.3 symDOM=19.7 (n=54)
+wfi05 n=62 DOM=0.9 +/- 8.9 PD=-7.2 symDOM=-0.4 (n=61)
+wfi06 n=57 DOM=13.3 +/- 9.2 PD=-1.6 symDOM=14.0 (n=56)
+wfi07 n=55 DOM=9.4 +/- 9.1 PD=15.4 symDOM=16.4 (n=52)
+wfi08 n=63 DOM=24.8 +/- 10.6 PD=22.2 symDOM=24.9 (n=60)
+wfi09 n=64 DOM=18.4 +/- 7.3 PD=18.4 symDOM=17.9 (n=62)
+wfi10 n=56 DOM=5.2 +/- 10.6 PD=2.0 symDOM=6.6 (n=54)
+wfi11 n=60 DOM=16.7 +/- 6.8 PD=11.1 symDOM=16.9 (n=58)
+wfi12 n=58 DOM=29.5 +/- 8.8 PD=24.3 symDOM=29.5 (n=58)
+wfi13 n=60 DOM=27.9 +/- 6.6 PD=21.9 symDOM=26.9 (n=58)
+wfi14 n=55 DOM=3.1 +/- 9.2 PD=-4.3 symDOM=5.9 (n=54)
+wfi15 n=62 DOM=7.9 +/- 6.8 PD=7.8 symDOM=7.9 (n=62)
+wfi16 n=62 DOM=10.5 +/- 6.4 PD=8.6 symDOM=10.5 (n=62)
+wfi17 n=68 DOM=-4.0 +/- 6.9 PD=-1.3 symDOM=-7.4 (n=65)
+wfi18 n=63 DOM=15.6 +/- 10.4 PD=1.1 symDOM=15.3 (n=60)
+
+### Per-pair Sample A (saturated AB<18, clean1) and per-filter Sample B (saturated AB<18, clean1)
+A1 n=351 DOM=8.8 +/- 3.4 PD=12.1 symDOM=9.4 det=True
+A2 n=357 DOM=13.8 +/- 3.3 PD=6.5 symDOM=14.0 det=True
+A3 n=345 DOM=9.7 +/- 2.9 PD=11.6 symDOM=10.3 det=True
+B f062 n=254 DOM=-2.4 +/- 3.9 PD=-1.6 symDOM=-1.6 det=False
+B f158 n=224 DOM=-1.2 +/- 7.7 PD=-9.1 symDOM=0.7 det=False
+B B1f062 n=83 DOM=-13.2 +/- 7.1 PD=-9.4 symDOM=-12.4 det=False
+B B1f158 n=77 DOM=11.7 +/- 11.7 PD=-5.1 symDOM=11.7 det=False
+B B2f062 n=85 DOM=5.4 +/- 8.0 PD=-0.5 symDOM=5.6 det=False
+B B2f158 n=68 DOM=8.0 +/- 15.3 PD=2.7 symDOM=11.7 det=False
+B B3f062 n=86 DOM=4.1 +/- 5.6 PD=6.8 symDOM=5.8 det=False
+B B3f158 n=79 DOM=-21.7 +/- 11.0 PD=-34.4 symDOM=-22.0 det=False
+
+### Shifted controls (clean1 targets, lag1): median shiftA / shiftB flux02 by sample x AB bin
+A|<15 n=385 shiftA_med=-1.6 shiftB_med=3.8
+A|15-16 n=397 shiftA_med=-2.0 shiftB_med=-0.8
+A|16-17 n=391 shiftA_med=-2.0 shiftB_med=0.7
+A|17-18 n=397 shiftA_med=0.6 shiftB_med=2.7
+A|18-19 n=394 shiftA_med=-1.7 shiftB_med=-1.0
+A|19-20 n=383 shiftA_med=-1.4 shiftB_med=0.8
+A|20-21 n=381 shiftA_med=1.9 shiftB_med=0.1
+B|<15 n=160 shiftA_med=0.1 shiftB_med=-3.1
+B|15-16 n=161 shiftA_med=-0.1 shiftB_med=-1.2
+B|16-17 n=162 shiftA_med=2.6 shiftB_med=1.0
+B|17-18 n=163 shiftA_med=1.9 shiftB_med=-3.7
+B|18-19 n=162 shiftA_med=-9.0 shiftB_med=-4.9
+B|19-20 n=166 shiftA_med=-0.8 shiftB_med=-4.5
+B|20-21 n=154 shiftA_med=6.5 shiftB_med=4.6
+
+### Positive control (lag1 successor catalogue source within 1.5 px, aper02 S/N>5, aper02/pred<0.005, not contaminated)
+A: candidates=4 recovered>3sigma=4 median PD/cat_ratio=0.8364604893684154
+B: candidates=3 recovered>3sigma=3 median PD/cat_ratio=1.0215716485846034
+
+### Planted stamps: n=12 median ratio=1.016 (16-84%: 0.985-1.021)

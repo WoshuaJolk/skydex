@@ -1,0 +1,253 @@
+# Ecliptic persistence fits (programs 1020/1083) targets=7721 measurements=36493
+Headline per group: bracket = diff-of-medians (bootstrap SE) and median paired difference F_corr; detection gate frozen in RULES.md.
+
+### bracket_S120_lag1_clean
+sample sat ab_bin n centre_med shift_med DOM se_DOM paired_med sym_n sym_DOM DETECTION
+S120 True <15 131 170.1 -4.1 174.2 17.5 174.0 85 124.0 True
+S120 True 15-16 239 149.5 3.6 146.0 6.7 152.4 175 129.6 True
+S120 True 16-17 206 78.4 -4.4 82.7 4.7 84.8 191 76.9 True
+S120 True 17-18 88 39.2 5.5 33.6 4.9 39.1 85 33.4 True
+S120 True 18-19 0
+S120 True 19-20 0
+S120 True 20-21 0
+S120 False <15 12 -1.2 -24.9 23.7 18.1 2.0 12 23.7 False
+S120 False 15-16 24 -6.9 -0.4 -6.5 11.0 -8.3 24 -6.5 False
+S120 False 16-17 90 8.9 -0.9 9.8 8.5 7.4 88 8.4 False
+S120 False 17-18 221 11.7 0.4 11.3 4.4 8.6 217 12.3 True
+S120 False 18-19 306 9.9 -1.4 11.3 3.2 12.8 301 11.7 True
+S120 False 19-20 297 -0.3 1.3 -1.6 4.5 -0.3 290 -0.9 False
+S120 False 20-21 297 -0.9 -1.0 0.1 4.1 -0.2 290 0.2 False
+
+### bracket_S294_lag1_clean
+sample sat ab_bin n centre_med shift_med DOM se_DOM paired_med sym_n sym_DOM DETECTION
+S294 True <15 121 125.8 0.2 125.6 9.9 129.4 50 25.5 True
+S294 True 15-16 172 112.3 -0.2 112.5 7.3 113.6 77 58.8 True
+S294 True 16-17 160 98.2 -0.9 99.1 5.4 99.5 83 66.1 True
+S294 True 17-18 120 59.9 2.4 57.6 3.1 57.8 88 50.9 True
+S294 True 18-19 56 38.2 0.5 37.7 4.8 33.4 45 31.5 True
+S294 True 19-20 11 10.0 3.5 6.5 8.1 4.7 11 6.5 False
+S294 True 20-21 0
+S294 False <15 11 8.2 2.0 6.2 9.3 5.2 10 7.0 False
+S294 False 15-16 17 -4.4 3.2 -7.7 12.0 -11.1 17 -7.7 False
+S294 False 16-17 37 8.7 2.1 6.6 6.4 0.5 37 6.6 False
+S294 False 17-18 85 13.2 2.4 10.8 5.8 8.5 84 10.0 False
+S294 False 18-19 154 7.9 -1.7 9.6 4.0 13.8 153 8.8 True
+S294 False 19-20 195 7.6 0.3 7.2 2.6 5.5 194 7.2 True
+S294 False 20-21 201 3.3 -1.1 4.5 2.6 2.8 201 4.5 False
+
+### bracket_S307_lag1_clean
+sample sat ab_bin n centre_med shift_med DOM se_DOM paired_med sym_n sym_DOM DETECTION
+S307 True <15 127 202.5 -0.5 203.0 11.4 204.6 29 54.4 True
+S307 True 15-16 165 207.9 0.8 207.0 5.7 205.7 41 139.7 True
+S307 True 16-17 209 156.4 -1.4 157.8 6.3 161.7 88 105.2 True
+S307 True 17-18 154 97.4 0.0 97.3 4.6 97.2 103 78.7 True
+S307 True 18-19 45 71.8 0.1 71.6 11.8 73.8 35 55.0 True
+S307 True 19-20 1 33.6 34.3 -0.7 nan -0.7 1 -0.7 False
+S307 True 20-21 1 1.1 5.1 -4.1 nan -4.1 1 -4.1 False
+S307 False <15 11 13.6 -2.8 16.4 17.0 -2.6 11 16.4 False
+S307 False 15-16 27 29.1 4.5 24.7 14.2 37.3 27 24.7 False
+S307 False 16-17 40 8.7 3.5 5.2 7.7 10.0 40 5.2 False
+S307 False 17-18 120 23.3 2.3 21.0 5.7 21.5 116 20.8 True
+S307 False 18-19 245 24.4 -0.8 25.2 4.2 23.8 236 24.4 True
+S307 False 19-20 295 11.6 0.5 11.1 2.9 10.7 288 10.3 True
+S307 False 20-21 295 3.5 -1.0 4.6 2.9 2.9 294 4.7 False
+
+### bracket_S307Q_lag1_clean
+sample sat ab_bin n centre_med shift_med DOM se_DOM paired_med sym_n sym_DOM DETECTION
+S307Q True <15 97 122.7 0.9 121.8 14.5 109.7 54 76.8 True
+S307Q True 15-16 123 125.3 4.3 121.0 11.1 118.2 72 99.6 True
+S307Q True 16-17 161 98.5 -3.1 101.7 5.2 103.8 136 93.5 True
+S307Q True 17-18 143 58.7 -4.8 63.5 6.2 63.8 138 59.9 True
+S307Q True 18-19 55 28.1 -5.5 33.6 7.1 31.7 54 33.8 True
+S307Q True 19-20 0
+S307Q True 20-21 1 -29.1 -24.3 -4.8 nan -4.8 1 -4.8 False
+S307Q False <15 12 33.9 10.0 23.9 93.3 30.8 12 23.9 False
+S307Q False 15-16 48 18.7 -4.2 22.9 8.9 19.2 46 21.0 True
+S307Q False 16-17 82 -8.2 0.4 -8.6 7.8 0.1 78 -8.3 False
+S307Q False 17-18 155 11.6 0.1 11.5 4.8 12.7 152 12.0 True
+S307Q False 18-19 242 5.4 -0.6 6.0 3.0 6.0 238 6.2 True
+S307Q False 19-20 301 5.1 0.9 4.2 3.0 5.9 294 4.4 False
+S307Q False 20-21 304 2.4 1.3 1.2 3.6 0.4 298 1.5 False
+
+detected groups: ['S120|True|<15', 'S120|True|15-16', 'S120|True|16-17', 'S120|True|17-18', 'S120|False|17-18', 'S120|False|18-19', 'S294|True|<15', 'S294|True|15-16', 'S294|True|16-17', 'S294|True|17-18', 'S294|True|18-19', 'S294|False|18-19', 'S294|False|19-20', 'S307|True|<15', 'S307|True|15-16', 'S307|True|16-17', 'S307|True|17-18', 'S307|True|18-19', 'S307|False|17-18', 'S307|False|18-19', 'S307|False|19-20', 'S307Q|True|<15', 'S307Q|True|15-16', 'S307Q|True|16-17', 'S307Q|True|17-18', 'S307Q|True|18-19', 'S307Q|False|15-16', 'S307Q|False|17-18', 'S307Q|False|18-19']
+decay S120|True|<15: {'lag1_centre_med': 167.11718892342253, 'lag1_DOM': 174.36910019242723, 'lag1_n': 132, 'lag2_centre_med': 16.743204733582672, 'lag2_DOM': 23.995116002587373, 'lag2_n': 131, 'lag3_centre_med': 15.072612286055367, 'lag3_DOM': 22.32452355506007, 'lag3_n': 129, 'ratio2': 0.1376110559503218, 'ratio3': 0.12803027331346872}
+decay S120|True|15-16: {'lag1_centre_med': 149.6702071918374, 'lag1_DOM': 146.25854874388406, 'lag1_n': 240, 'lag2_centre_med': 18.756348201660888, 'lag2_DOM': 15.34468975370756, 'lag2_n': 243, 'lag3_centre_med': 14.931762564188103, 'lag3_DOM': 11.520104116234775, 'lag3_n': 241, 'ratio2': 0.10491482300004164, 'ratio3': 0.07876533860873892}
+decay S120|True|16-17: {'lag1_centre_med': 78.37194442625739, 'lag1_DOM': 82.60505184550796, 'lag1_n': 206, 'lag2_centre_med': 7.846308180241742, 'lag2_DOM': 12.079415599492314, 'lag2_n': 209, 'lag3_centre_med': 13.939625692777463, 'lag3_DOM': 18.172733112028034, 'lag3_n': 209, 'ratio2': 0.1462309547615058, 'ratio3': 0.21999542044977557}
+decay S120|True|17-18: {'lag1_centre_med': 39.16734490129072, 'lag1_DOM': 33.79540224860385, 'lag1_n': 88, 'lag2_centre_med': -8.625436832479961, 'lag2_DOM': -13.997379485166833, 'lag2_n': 82, 'lag3_centre_med': 1.404603462556014, 'lag3_DOM': -3.9673391901308586, 'lag3_n': 87, 'ratio2': -0.4141799935446867, 'ratio3': -0.11739286785067803}
+decay S120|False|17-18: {'lag1_centre_med': 11.750726305014169, 'lag1_DOM': 12.198189871138563, 'lag1_n': 222, 'lag2_centre_med': 4.229617923927576, 'lag2_DOM': 4.677081490051971, 'lag2_n': 220, 'lag3_centre_med': 0.6080463099998008, 'lag3_DOM': 1.0555098761241952, 'lag3_n': 223, 'ratio2': 0.38342422436939966, 'ratio3': 0.08653004152866783}
+decay S120|False|18-19: {'lag1_centre_med': 9.945867811618164, 'lag1_DOM': 12.932360288768724, 'lag1_n': 306, 'lag2_centre_med': 1.8087259870380945, 'lag2_DOM': 4.795218464188654, 'lag2_n': 299, 'lag3_centre_med': 1.9723257866082031, 'lag3_DOM': 4.958818263758762, 'lag3_n': 300, 'ratio2': 0.3707922109433592, 'ratio3': 0.3834426317418107}
+decay S294|True|<15: {'lag1_centre_med': 125.8034745410142, 'lag1_DOM': 125.42896365950536, 'lag1_n': 121, 'lag2_centre_med': 20.604604890418365, 'lag2_DOM': 20.230094008909525, 'lag2_n': 138, 'lag3_centre_med': 13.39434933763802, 'lag3_DOM': 13.01983845612918, 'lag3_n': 136, 'ratio2': 0.1612872610813159, 'ratio3': 0.10380248768915425}
+decay S294|True|15-16: {'lag1_centre_med': 112.33843140811426, 'lag1_DOM': 112.4429733590611, 'lag1_n': 172, 'lag2_centre_med': 21.167877963709486, 'lag2_DOM': 21.272419914656325, 'lag2_n': 183, 'lag3_centre_med': 12.94903516430566, 'lag3_DOM': 13.053577115252498, 'lag3_n': 189, 'ratio2': 0.18918407508424456, 'ratio3': 0.11609064333054289}
+decay S294|True|16-17: {'lag1_centre_med': 98.19077250202892, 'lag1_DOM': 99.11905117367395, 'lag1_n': 160, 'lag2_centre_med': 19.49738299273871, 'lag2_DOM': 20.425661664383746, 'lag2_n': 164, 'lag3_centre_med': 8.042457019013462, 'lag3_DOM': 8.970735690658499, 'lag3_n': 162, 'ratio2': 0.2060720055581889, 'ratio3': 0.09050465661682129}
+decay S294|True|17-18: {'lag1_centre_med': 59.9136538277469, 'lag1_DOM': 57.76400492380542, 'lag1_n': 120, 'lag2_centre_med': 11.68583968557283, 'lag2_DOM': 9.536190781631356, 'lag2_n': 124, 'lag3_centre_med': 6.449770651416863, 'lag3_DOM': 4.300121747475389, 'lag3_n': 124, 'ratio2': 0.16508880909850743, 'ratio3': 0.07444292952241688}
+decay S294|True|18-19: {'lag1_centre_med': 38.16317900115891, 'lag1_DOM': 37.633984717592035, 'lag1_n': 56, 'lag2_centre_med': 5.9131651718629445, 'lag2_DOM': 5.383970888296073, 'lag2_n': 57, 'lag3_centre_med': 8.701780150798427, 'lag3_DOM': 8.172585867231556, 'lag3_n': 54, 'ratio2': 0.14306140922088784, 'ratio3': 0.2171597275324203}
+decay S294|False|18-19: {'lag1_centre_med': 7.872410074232971, 'lag1_DOM': 10.322719204219242, 'lag1_n': 154, 'lag2_centre_med': -3.6205855937931553, 'lag2_DOM': -1.1702764638068848, 'lag2_n': 152, 'lag3_centre_med': 0.06544773624010214, 'lag3_DOM': 2.5157568662263725, 'lag3_n': 152, 'ratio2': -0.11336901068940765, 'ratio3': 0.24371067510952912}
+decay S294|False|19-20: {'lag1_centre_med': 7.567476909766084, 'lag1_DOM': 7.00209226770024, 'lag1_n': 195, 'lag2_centre_med': 0.1439686697753079, 'lag2_DOM': -0.4214159722905356, 'lag2_n': 198, 'lag3_centre_med': -0.6022972145047546, 'lag3_DOM': -1.167681856570598, 'lag3_n': 193, 'ratio2': -0.06018429294833401, 'ratio3': -0.16676184944848066}
+decay S307|True|<15: {'lag1_centre_med': 200.48287952118767, 'lag1_DOM': 200.85548574669195, 'lag1_n': 129, 'lag2_centre_med': 52.05127578226167, 'lag2_DOM': 52.42388200776594, 'lag2_n': 165, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.261002988356913, 'ratio3': nan}
+decay S307|True|15-16: {'lag1_centre_med': 207.72782420455718, 'lag1_DOM': 206.90644305834195, 'lag1_n': 166, 'lag2_centre_med': 41.0060011764701, 'lag2_DOM': 40.184620030254884, 'lag2_n': 213, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.1942163783605517, 'ratio3': nan}
+decay S307|True|16-17: {'lag1_centre_med': 155.7661485509746, 'lag1_DOM': 159.9046131091689, 'lag1_n': 211, 'lag2_centre_med': 30.114354173062644, 'lag2_DOM': 34.25281873125694, 'lag2_n': 245, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.21420782093304652, 'ratio3': nan}
+decay S307|True|17-18: {'lag1_centre_med': 97.37459477695847, 'lag1_DOM': 97.24658208947436, 'lag1_n': 154, 'lag2_centre_med': 17.306812427919876, 'lag2_DOM': 17.178799740435757, 'lag2_n': 176, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.17665196422667004, 'ratio3': nan}
+decay S307|True|18-19: {'lag1_centre_med': 71.75559522533253, 'lag1_DOM': 74.35262563267388, 'lag1_n': 45, 'lag2_centre_med': 7.136400589115595, 'lag2_DOM': 9.733430996456946, 'lag2_n': 46, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.13090904206319837, 'ratio3': nan}
+decay S307|False|17-18: {'lag1_centre_med': 23.258854313496876, 'lag1_DOM': 20.5781232737153, 'lag1_n': 120, 'lag2_centre_med': 2.955815870649733, 'lag2_DOM': 0.27508483086815794, 'lag2_n': 123, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.013367828893295013, 'ratio3': nan}
+decay S307|False|18-19: {'lag1_centre_med': 24.59821951379051, 'lag1_DOM': 25.015953812800717, 'lag1_n': 246, 'lag2_centre_med': 3.0167672144325524, 'lag2_DOM': 3.4345015134427603, 'lag2_n': 254, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.13729244701776347, 'ratio3': nan}
+decay S307|False|19-20: {'lag1_centre_med': 11.566406113056548, 'lag1_DOM': 12.317191996297696, 'lag1_n': 297, 'lag2_centre_med': 2.6501508907867395, 'lag2_DOM': 3.400936774027888, 'lag2_n': 295, 'lag3_centre_med': nan, 'lag3_DOM': nan, 'lag3_n': 0, 'ratio2': 0.27611299515751175, 'ratio3': nan}
+decay S307Q|True|<15: {'lag1_centre_med': 122.68004908060256, 'lag1_DOM': 122.18057024373, 'lag1_n': 97, 'lag2_centre_med': 28.21990560595124, 'lag2_DOM': 27.720426769078685, 'lag2_n': 101, 'lag3_centre_med': 16.089649328441315, 'lag3_DOM': 15.590170491568758, 'lag3_n': 95, 'ratio2': 0.2268808102121395, 'ratio3': 0.12759942485510545}
+decay S307Q|True|15-16: {'lag1_centre_med': 125.3160281644641, 'lag1_DOM': 120.94406789470804, 'lag1_n': 123, 'lag2_centre_med': 23.694508241689128, 'lag2_DOM': 19.32254797193307, 'lag2_n': 130, 'lag3_centre_med': 17.48885048080273, 'lag3_DOM': 13.116890211046671, 'lag3_n': 131, 'ratio2': 0.15976432997734927, 'ratio3': 0.10845418414788252}
+decay S307Q|True|16-17: {'lag1_centre_med': 98.5358339729382, 'lag1_DOM': 101.05496093132716, 'lag1_n': 161, 'lag2_centre_med': 19.331161896518353, 'lag2_DOM': 21.850288854907305, 'lag2_n': 162, 'lag3_centre_med': 14.931343006912009, 'lag3_DOM': 17.45046996530096, 'lag3_n': 159, 'ratio2': 0.2162218326892024, 'ratio3': 0.17268296187022023}
+decay S307Q|True|17-18: {'lag1_centre_med': 58.365991406182076, 'lag1_DOM': 63.22423753231735, 'lag1_n': 144, 'lag2_centre_med': 13.096503694256066, 'lag2_DOM': 17.954749820391346, 'lag2_n': 143, 'lag3_centre_med': 1.927603134299296, 'lag3_DOM': 6.785849260434574, 'lag3_n': 143, 'ratio2': 0.28398523289764777, 'ratio3': 0.10732987103191172}
+decay S307Q|True|18-19: {'lag1_centre_med': 28.07969660680248, 'lag1_DOM': 33.35801378177331, 'lag1_n': 55, 'lag2_centre_med': 4.929366664756818, 'lag2_DOM': 10.207683839727649, 'lag2_n': 53, 'lag3_centre_med': 3.6587753121120654, 'lag3_DOM': 8.937092487082896, 'lag3_n': 55, 'ratio2': 0.3060039457536614, 'ratio3': 0.2679144071811041}
+decay S307Q|False|15-16: {'lag1_centre_med': 18.65276855839263, 'lag1_DOM': 24.420952756194847, 'lag1_n': 48, 'lag2_centre_med': 6.689849960020893, 'lag2_DOM': 12.45803415782311, 'lag2_n': 49, 'lag3_centre_med': -4.343186303929463, 'lag3_DOM': 1.4249978938727539, 'lag3_n': 49, 'ratio2': 0.5101371057139812, 'ratio3': 0.05835144550252142}
+decay S307Q|False|17-18: {'lag1_centre_med': 11.59363290712744, 'lag1_DOM': 10.31800595516224, 'lag1_n': 155, 'lag2_centre_med': 4.883432480718567, 'lag2_DOM': 3.607805528753368, 'lag2_n': 152, 'lag3_centre_med': 1.304120538798406, 'lag3_DOM': 0.02849358683320702, 'lag3_n': 154, 'ratio2': 0.34966112099870744, 'ratio3': 0.0027615400647206727}
+decay S307Q|False|18-19: {'lag1_centre_med': 5.396813577382394, 'lag1_DOM': 5.188754430545344, 'lag1_n': 242, 'lag2_centre_med': 0.9235278927196485, 'lag2_DOM': 0.715468745882598, 'lag2_n': 240, 'lag3_centre_med': 1.1528036024071444, 'lag3_DOM': 0.9447444555700939, 'lag3_n': 238, 'ratio2': 0.1378883420789296, 'ratio3': 0.18207538402830142}
+
+### raw_centre_medians_by_lag_saturated_ABlt19_by_sample
+S120 lag1 n=666 centre_med=110.3 p16=30.4 p84=220.4
+S120 lag2 n=666 centre_med=9.4 p16=-28.0 p84=64.0
+S120 lag3 n=667 centre_med=13.2 p16=-29.6 p84=54.5
+S294 lag1 n=629 centre_med=87.6 p16=23.1 p84=169.4
+S294 lag2 n=666 centre_med=15.7 p16=-9.5 p84=51.9
+S294 lag3 n=665 centre_med=9.3 p16=-20.4 p84=48.1
+S307 lag1 n=705 centre_med=149.9 p16=66.9 p84=247.3
+S307 lag2 n=845 centre_med=32.9 p16=-3.1 p84=78.0
+S307 lag3 n=0 centre_med=nan p16=nan p84=nan
+S307Q lag1 n=580 centre_med=88.2 p16=21.4 p84=178.4
+S307Q lag2 n=589 centre_med=18.0 p16=-19.9 p84=62.2
+S307Q lag3 n=583 centre_med=10.3 p16=-27.8 p84=44.0
+
+### per_detector_S120_satABlt19
+wfi01 n=36 DOM=69.0 se=18.2 paired=62.2 centre=88.3
+wfi02 n=44 DOM=143.9 se=19.9 paired=151.5 centre=137.6
+wfi03 n=66 DOM=106.9 se=17.7 paired=120.9 centre=109.5
+wfi04 n=51 DOM=231.2 se=34.0 paired=235.0 centre=228.5
+wfi05 n=52 DOM=67.2 se=10.0 paired=59.3 centre=72.0
+wfi06 n=54 DOM=136.8 se=21.5 paired=117.0 centre=136.6
+wfi07 n=24 DOM=43.3 se=13.1 paired=37.9 centre=40.0
+wfi08 n=37 DOM=118.8 se=32.1 paired=114.1 centre=116.5
+wfi09 n=19 DOM=88.5 se=22.5 paired=87.3 centre=90.6
+wfi10 n=30 DOM=135.4 se=16.3 paired=121.0 centre=124.8
+wfi11 n=24 DOM=123.8 se=17.9 paired=107.0 centre=117.9
+wfi12 n=25 DOM=67.7 se=81.9 paired=80.1 centre=62.1
+wfi13 n=37 DOM=118.0 se=20.0 paired=101.9 centre=113.6
+wfi14 n=31 DOM=86.4 se=12.3 paired=93.7 centre=82.2
+wfi15 n=41 DOM=90.7 se=16.2 paired=84.5 centre=91.0
+wfi16 n=34 DOM=110.7 se=16.3 paired=120.9 centre=113.8
+wfi17 n=34 DOM=96.8 se=19.9 paired=109.3 centre=99.2
+wfi18 n=25 DOM=144.7 se=32.5 paired=132.0 centre=149.4
+
+### per_filter_S120_satABlt19
+f062 n=108 DOM=72.2 se=9.9 paired=79.0 centre=73.2
+f087 n=102 DOM=94.5 se=10.3 paired=105.8 centre=95.7
+f106 n=100 DOM=112.5 se=12.8 paired=110.6 centre=111.2
+f129 n=114 DOM=94.0 se=14.5 paired=79.8 centre=94.2
+f158 n=123 DOM=110.6 se=13.3 paired=107.2 centre=116.0
+f184 n=51 DOM=179.5 se=18.4 paired=173.9 centre=165.9
+f213 n=66 DOM=196.4 se=24.5 paired=180.7 centre=187.8
+
+### per_detector_S294_satABlt19
+wfi01 n=29 DOM=89.8 se=9.7 paired=96.1 centre=91.1
+wfi02 n=45 DOM=172.3 se=17.0 paired=172.3 centre=173.0
+wfi03 n=47 DOM=131.1 se=7.9 paired=135.7 centre=131.4
+wfi04 n=34 DOM=138.9 se=67.7 paired=163.4 centre=143.5
+wfi05 n=50 DOM=95.2 se=11.5 paired=104.2 centre=98.6
+wfi06 n=36 DOM=118.4 se=19.8 paired=108.8 centre=117.4
+wfi07 n=32 DOM=28.3 se=8.6 paired=31.9 centre=29.6
+wfi08 n=49 DOM=71.3 se=7.5 paired=78.0 centre=71.8
+wfi09 n=43 DOM=55.1 se=5.6 paired=51.5 centre=55.2
+wfi10 n=30 DOM=55.2 se=7.5 paired=49.5 centre=54.3
+wfi11 n=52 DOM=58.8 se=5.3 paired=59.3 centre=58.5
+wfi12 n=41 DOM=28.4 se=18.1 paired=28.7 centre=28.7
+wfi13 n=19 DOM=123.9 se=27.6 paired=101.8 centre=120.3
+wfi14 n=28 DOM=91.2 se=12.2 paired=99.1 centre=97.9
+wfi15 n=27 DOM=105.4 se=14.0 paired=98.4 centre=103.1
+wfi16 n=19 DOM=97.5 se=32.5 paired=91.6 centre=105.2
+wfi17 n=20 DOM=105.2 se=20.4 paired=109.9 centre=99.1
+wfi18 n=28 DOM=108.7 se=14.1 paired=111.7 centre=108.7
+
+### per_filter_S294_satABlt19
+f062 n=105 DOM=97.1 se=11.9 paired=96.6 centre=96.9
+f106 n=141 DOM=103.6 se=5.7 paired=101.8 centre=103.1
+f146 n=142 DOM=41.7 se=3.3 paired=34.6 centre=42.1
+f158 n=132 DOM=112.4 se=8.2 paired=120.5 centre=112.7
+f213 n=109 DOM=132.7 se=15.2 paired=134.5 centre=137.1
+
+### per_detector_S307_satABlt19
+wfi01 n=46 DOM=110.6 se=12.7 paired=102.8 centre=107.1
+wfi02 n=45 DOM=204.4 se=23.4 paired=204.4 centre=196.6
+wfi03 n=58 DOM=158.8 se=8.5 paired=159.2 centre=155.7
+wfi04 n=39 DOM=80.3 se=38.7 paired=103.2 centre=85.4
+wfi05 n=46 DOM=123.8 se=9.9 paired=116.4 centre=125.8
+wfi06 n=54 DOM=198.1 se=25.1 paired=190.1 centre=197.6
+wfi07 n=43 DOM=121.8 se=8.7 paired=134.0 centre=117.6
+wfi08 n=38 DOM=149.9 se=18.6 paired=163.0 centre=148.4
+wfi09 n=42 DOM=203.3 se=15.9 paired=209.8 centre=203.3
+wfi10 n=36 DOM=210.0 se=17.0 paired=223.0 centre=214.8
+wfi11 n=41 DOM=164.7 se=12.5 paired=163.1 centre=159.0
+wfi12 n=10 DOM=92.5 se=74.3 paired=78.9 centre=81.1
+wfi13 n=27 DOM=163.5 se=19.6 paired=155.3 centre=167.9
+wfi14 n=37 DOM=131.4 se=12.5 paired=129.9 centre=134.0
+wfi15 n=32 DOM=137.6 se=15.2 paired=136.7 centre=138.0
+wfi16 n=33 DOM=174.9 se=18.3 paired=174.6 centre=173.5
+wfi17 n=47 DOM=160.6 se=32.4 paired=155.0 centre=160.8
+wfi18 n=26 DOM=176.6 se=28.4 paired=191.4 centre=180.8
+
+### per_filter_S307_satABlt19
+f062 n=100 DOM=111.3 se=7.8 paired=112.7 centre=112.5
+f087 n=112 DOM=168.9 se=13.2 paired=176.4 centre=169.4
+f106 n=123 DOM=141.7 se=9.3 paired=138.6 centre=143.7
+f129 n=113 DOM=137.2 se=10.7 paired=137.7 centre=132.9
+f158 n=98 DOM=157.8 se=10.5 paired=167.4 centre=153.7
+f184 n=79 DOM=184.9 se=17.2 paired=190.6 centre=185.9
+f213 n=75 DOM=229.3 se=16.4 paired=224.4 centre=222.1
+
+### per_detector_S307Q_satABlt19
+wfi01 n=48 DOM=63.3 se=9.1 paired=60.7 centre=57.5
+wfi02 n=52 DOM=133.9 se=20.3 paired=125.6 centre=129.9
+wfi03 n=44 DOM=100.3 se=14.2 paired=105.7 centre=101.8
+wfi04 n=23 DOM=27.6 se=27.1 paired=50.3 centre=54.8
+wfi05 n=38 DOM=64.7 se=12.0 paired=54.6 centre=67.8
+wfi06 n=47 DOM=83.1 se=12.2 paired=77.5 centre=87.9
+wfi07 n=18 DOM=27.6 se=16.2 paired=28.3 centre=28.9
+wfi08 n=34 DOM=89.4 se=10.3 paired=84.4 centre=86.4
+wfi09 n=34 DOM=104.9 se=17.3 paired=116.8 centre=99.7
+wfi10 n=27 DOM=118.6 se=20.5 paired=113.4 centre=112.1
+wfi11 n=26 DOM=74.4 se=16.9 paired=62.8 centre=80.0
+wfi12 n=40 DOM=102.0 se=25.5 paired=97.3 centre=97.7
+wfi13 n=25 DOM=177.9 se=44.3 paired=175.5 centre=175.7
+wfi14 n=25 DOM=79.2 se=28.5 paired=78.6 centre=85.1
+wfi15 n=23 DOM=90.3 se=21.4 paired=84.4 centre=74.1
+wfi16 n=22 DOM=106.7 se=19.7 paired=117.9 centre=104.5
+wfi17 n=33 DOM=89.9 se=19.7 paired=69.7 centre=85.4
+wfi18 n=20 DOM=99.0 se=13.7 paired=96.4 centre=97.8
+
+### per_filter_S307Q_satABlt19
+f062 n=86 DOM=79.7 se=7.1 paired=76.5 centre=78.0
+f087 n=91 DOM=77.3 se=8.2 paired=83.9 centre=75.9
+f106 n=91 DOM=86.5 se=7.4 paired=76.4 centre=81.2
+f129 n=93 DOM=72.8 se=9.6 paired=63.8 centre=74.7
+f158 n=93 DOM=114.4 se=12.8 paired=106.1 centre=111.1
+f184 n=57 DOM=137.8 se=20.4 paired=136.9 centre=146.8
+f213 n=68 DOM=108.9 se=14.4 paired=104.8 centre=114.4
+
+### shifted_controls_lag1_raw_by_sample
+S120 shiftA n=1908 median=-0.4 p16=-43.4 p84=44.7
+S120 shiftB n=1903 median=-1.8 p16=-41.6 p84=44.8
+S294 shiftA n=1352 median=0.4 p16=-21.3 p84=23.5
+S294 shiftB n=1383 median=-0.2 p16=-21.2 p84=23.2
+S307 shiftA n=1836 median=-0.7 p16=-31.0 p84=30.3
+S307 shiftB n=1831 median=-1.2 p16=-29.9 p84=28.7
+S307Q shiftA n=1695 median=-2.3 p16=-39.3 p84=37.5
+S307Q shiftB n=1748 median=0.9 p16=-35.1 p84=39.4
+
+### positive_control_catalogue_detected_by_sample
+S120 n=68 recovered>3sigma 62 frac=0.912 median corr/succ_aper02=0.958
+S294 n=159 recovered>3sigma 157 frac=0.987 median corr/succ_aper02=0.912
+S307 n=257 recovered>3sigma 252 frac=0.981 median corr/succ_aper02=0.962
+S307Q n=69 recovered>3sigma 63 frac=0.913 median corr/succ_aper02=0.932
+
+### planted_proof
+planted n=12 median=0.977 p16=0.962 p84=0.993
+
+outliers part-1 gates: 70
+outliers after centre dc>3: 53
+
+counts {'n_targets': 7721, 'n_measurements': 36493, 'by_sample': {'S120': 2125, 'S307': 2112, 'S307Q': 1925, 'S294': 1559}}
