@@ -1,0 +1,243 @@
+{
+ "hours_from_the_middle_ppm": {
+  "-10": 18,
+  "-9": -56,
+  "-8": 26,
+  "-7": 31,
+  "-6": 54,
+  "-5": 59,
+  "-4": -45,
+  "-3": -40,
+  "-2": -317,
+  "-1": -331,
+  "+0": -406,
+  "+1": -331,
+  "+2": -358,
+  "+3": -53,
+  "+4": 78,
+  "+5": -17,
+  "+6": -71,
+  "+7": -38,
+  "+8": -53,
+  "+9": -64,
+  "+10": 1
+ },
+ "without_the_noise_model": {
+  "depth_ppm": 352,
+  "error_ppm": 27,
+  "sigma": 12.9,
+  "chi2": 11.0,
+  "degrees_of_freedom": 11,
+  "dips": [
+   {
+    "sector": 3,
+    "light": "official",
+    "mid_btjd": 1394.037,
+    "measured": false
+   },
+   {
+    "sector": 30,
+    "light": "official",
+    "mid_btjd": 2126.878,
+    "measured": false
+   },
+   {
+    "sector": 30,
+    "light": "official",
+    "mid_btjd": 2139.299,
+    "measured": true,
+    "depth_ppm": 340,
+    "error_ppm": 83,
+    "other_moments": 188
+   },
+   {
+    "sector": 97,
+    "light": "raw images",
+    "mid_btjd": 3940.35,
+    "measured": true,
+    "depth_ppm": 295,
+    "error_ppm": 118,
+    "other_moments": 370
+   },
+   {
+    "sector": 97,
+    "light": "raw images",
+    "mid_btjd": 3952.771,
+    "measured": true,
+    "depth_ppm": 469,
+    "error_ppm": 118,
+    "other_moments": 370
+   },
+   {
+    "sector": 97,
+    "light": "raw images",
+    "mid_btjd": 3965.192,
+    "measured": true,
+    "depth_ppm": 406,
+    "error_ppm": 118,
+    "other_moments": 370
+   },
+   {
+    "sector": 97,
+    "light": "raw images",
+    "mid_btjd": 3977.613,
+    "measured": true,
+    "depth_ppm": 191,
+    "error_ppm": 118,
+    "other_moments": 370
+   },
+   {
+    "sector": 104,
+    "light": "raw images",
+    "mid_btjd": 4188.771,
+    "measured": true,
+    "depth_ppm": 297,
+    "error_ppm": 109,
+    "other_moments": 190
+   },
+   {
+    "sector": 104,
+    "light": "raw images",
+    "mid_btjd": 4201.192,
+    "measured": true,
+    "depth_ppm": 389,
+    "error_ppm": 109,
+    "other_moments": 190
+   },
+   {
+    "sector": 105,
+    "light": "raw images",
+    "mid_btjd": 4213.613,
+    "measured": true,
+    "depth_ppm": 306,
+    "error_ppm": 97,
+    "other_moments": 171
+   },
+   {
+    "sector": 105,
+    "light": "raw images",
+    "mid_btjd": 4226.034,
+    "measured": false
+   },
+   {
+    "sector": 106,
+    "light": "raw images",
+    "mid_btjd": 4238.455,
+    "measured": true,
+    "depth_ppm": 339,
+    "error_ppm": 71,
+    "other_moments": 167
+   },
+   {
+    "sector": 106,
+    "light": "raw images",
+    "mid_btjd": 4250.876,
+    "measured": true,
+    "depth_ppm": 329,
+    "error_ppm": 71,
+    "other_moments": 167
+   },
+   {
+    "sector": 107,
+    "light": "raw images",
+    "mid_btjd": 4275.718,
+    "measured": true,
+    "depth_ppm": 576,
+    "error_ppm": 90,
+    "other_moments": 195
+   },
+   {
+    "sector": 107,
+    "light": "raw images",
+    "mid_btjd": 4288.139,
+    "measured": true,
+    "depth_ppm": 275,
+    "error_ppm": 90,
+    "other_moments": 195
+   }
+  ]
+ },
+ "first_half_predicts": {
+  "searched_sectors": [
+   3,
+   30,
+   97
+  ],
+  "periods": 280607,
+  "strongest_sigma": 7.59,
+  "period_d": 26.4008,
+  "dips": 3,
+  "clock_period_d": [
+   26.40036,
+   0.00043
+  ],
+  "asked_sectors": [
+   104,
+   105,
+   106,
+   107
+  ],
+  "not_asked_clock_too_vague": [],
+  "errors_of_the_prediction_minutes": [
+   54,
+   55
+  ],
+  "sigma_exactly_at_the_prediction": 0.01,
+  "sigma_at_the_prediction": 0.29,
+  "off_by_errors": 0.6,
+  "depth_ppm": 20,
+  "error_ppm": 70,
+  "predicted_dips": 2,
+  "sigma_of_each": [
+   0.4,
+   0.1
+  ],
+  "other_phases": 236,
+  "other_phases_highest": 3.59,
+  "other_phases_as_strong": 174
+ },
+ "second_half_predicts": {
+  "searched_sectors": [
+   104,
+   105,
+   106,
+   107
+  ],
+  "periods": 11910,
+  "strongest_sigma": 8.4,
+  "period_d": 12.4186,
+  "dips": 7,
+  "clock_period_d": [
+   12.42112,
+   0.00216
+  ],
+  "asked_sectors": [
+   97
+  ],
+  "not_asked_clock_too_vague": [
+   3,
+   30
+  ],
+  "errors_of_the_prediction_minutes": [
+   77,
+   74,
+   71,
+   68
+  ],
+  "sigma_exactly_at_the_prediction": 3.3,
+  "sigma_at_the_prediction": 3.86,
+  "off_by_errors": -0.4,
+  "depth_ppm": 299,
+  "error_ppm": 77,
+  "predicted_dips": 4,
+  "sigma_of_each": [
+   2.7,
+   1.7,
+   2.1,
+   1.1
+  ],
+  "other_phases": 236,
+  "other_phases_highest": 2.82,
+  "other_phases_as_strong": 0
+ }
+}

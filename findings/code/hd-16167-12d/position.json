@@ -1,0 +1,84 @@
+{
+ "sectors": [
+  {
+   "sector": 3,
+   "dips": 1,
+   "missing_light_on_the_star_sigma": 4.2,
+   "best_neighbour": [
+    13.3,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 30,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 3.2,
+   "best_neighbour": [
+    9.0,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 97,
+   "dips": 4,
+   "missing_light_on_the_star_sigma": 6.5,
+   "best_neighbour": [
+    31.3,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 104,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 4.8,
+   "best_neighbour": [
+    8.4,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 105,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 2.1,
+   "best_neighbour": [
+    1.3,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 106,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 3.9,
+   "best_neighbour": [
+    9.5,
+    "Gaia DR3 4953007726571843968"
+   ]
+  },
+  {
+   "sector": 107,
+   "dips": 2,
+   "missing_light_on_the_star_sigma": 5.5,
+   "best_neighbour": [
+    24.0,
+    "Gaia DR3 4953007726571843968"
+   ]
+  }
+ ],
+ "on_the_star_sigma": 11.9,
+ "missing_light_east_north_arcsec": [
+  -3.2,
+  2.7
+ ],
+ "errors_arcsec": [
+  2.8,
+  2.4
+ ],
+ "neighbours": [
+  {
+   "name": "Gaia DR3 4953007726571843968",
+   "distance_arcsec": 25.8,
+   "G": 17.17,
+   "delta_chi2_against_star": 96.7
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "strength": 10.2,
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 3.59e-15,
+  "draws": 180,
+  "expected_chance_signals_per_star": 2.79e-12,
+  "upper_95": 4.8e-12,
+  "expected_in_18250_stars": 5.1e-08,
+  "upper_95_in_18250_stars": 8.76e-08,
+  "share_of_strongest_period": 0.366,
+  "seconds": 245
+ },
+ {
+  "strength": 10.2,
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 1.99e-07,
+  "draws": 180,
+  "expected_chance_signals_per_star": 2.54e-07,
+  "upper_95": 3.44e-07,
+  "expected_in_18250_stars": 0.00464,
+  "upper_95_in_18250_stars": 0.00629,
+  "share_of_strongest_period": 0.089,
+  "seconds": 175
+ },
+ {
+  "strength": 7.5,
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.00279,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.147,
+  "upper_95": 0.166,
+  "expected_in_18250_stars": 2690.0,
+  "upper_95_in_18250_stars": 3030.0,
+  "share_of_strongest_period": 0.018,
+  "seconds": 447
+ },
+ {
+  "strength": 8.0,
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.00483,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.183,
+  "upper_95": 0.205,
+  "expected_in_18250_stars": 3330.0,
+  "upper_95_in_18250_stars": 3750.0,
+  "share_of_strongest_period": 0.043,
+  "seconds": 523
+ }
+]

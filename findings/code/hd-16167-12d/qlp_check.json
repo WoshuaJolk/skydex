@@ -1,0 +1,65 @@
+{
+ "dips": [
+  {
+   "sector": 3,
+   "column": "SAP_FLUX",
+   "mid_btjd": 1393.999,
+   "depth_ppm": 104,
+   "error_ppm": 125,
+   "other_moments": 265
+  },
+  {
+   "sector": 30,
+   "column": "SAP_FLUX",
+   "mid_btjd": 2126.851,
+   "depth_ppm": 427,
+   "error_ppm": 127,
+   "other_moments": 336
+  },
+  {
+   "sector": 30,
+   "column": "SAP_FLUX",
+   "mid_btjd": 2139.272,
+   "depth_ppm": 490,
+   "error_ppm": 127,
+   "other_moments": 336
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3940.348,
+   "depth_ppm": 201,
+   "error_ppm": 88,
+   "other_moments": 587
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3952.769,
+   "depth_ppm": 391,
+   "error_ppm": 88,
+   "other_moments": 587
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3965.19,
+   "depth_ppm": 298,
+   "error_ppm": 88,
+   "other_moments": 587
+  },
+  {
+   "sector": 97,
+   "column": "SYS_RM_FLUX",
+   "mid_btjd": 3977.611,
+   "depth_ppm": 202,
+   "error_ppm": 88,
+   "other_moments": 587
+  }
+ ],
+ "depth_ppm": 290,
+ "error_ppm": 38,
+ "sigma": 7.7,
+ "chi2": 9.2,
+ "degrees_of_freedom": 6
+}
