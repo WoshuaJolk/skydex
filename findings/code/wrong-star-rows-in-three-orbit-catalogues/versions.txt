@@ -1,0 +1,10 @@
+ORB6 orbit file, http://www.astro.gsu.edu/wds/orb6/orb6orbits.txt
+Current copy read 2027-01-01 (1,075,370 bytes).
+Earlier copies from the Internet Archive (web.archive.org/web/<timestamp>id_/ followed by the address above, with or without "www."):
+20200813021228
+20220127165217
+20230209211952
+20240301100547
+20251019094807
+20260827223934
+The "history" column of rows.csv says, for each copy, whether the row then held the same number ("same"), the right one ("right") or was not there ("absent"; rows are matched by WDS designation and discoverer code).
