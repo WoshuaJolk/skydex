@@ -254,6 +254,8 @@ reported_to: "Minor Planet Center, 25 to 31 December 2026 (submission IDs in pos
 
 ## Plain-language summary
 
+**[See the image evidence for all 222 candidates](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md)**
+
 Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 222 candidates with no earlier report that I could find. For 62 of them, images from different years are linked by a single orbit. The same search also found 17 objects that already had an official designation, without knowing about them. For 13 of these, my positions extend the published observations to other years.
 
 ## Introduction
