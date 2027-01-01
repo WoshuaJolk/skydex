@@ -189,4 +189,6 @@ for lab, k, dk in (("straight trend", *size_error(old | ~old, False)[:2]), ("cur
         m2 = (fm * (m1 + m2) ** 2) ** (1 / 3)
     r, q = size / par * AU_S * np.sin(inc) / swing, m2 / m1
     light = q * (1 - r) / (1 + q * r); light = light[light >= 0]; light = light / (1 + light)
-    print(f"   light of the partner ({lab}): below {100 * np.percentile(light, 95):.1f}% (95 percent limit)")
+    print(f"   light of the partner ({lab}): below {100 * np.percentile(light, 95):.1f}% (95 percent limit), if the light centre is on the pulsating star's side")
+    b = q * (1 + r) / (1 - q * r); b = b / (1 + b)      # the light centre on the partner's side gives an orbit of the same size
+    print(f"   or {100 * np.median(b):.0f}% ({100 * np.percentile(b, 2.5):.0f} to {100 * np.percentile(b, 97.5):.0f}), if it is on the partner's side")

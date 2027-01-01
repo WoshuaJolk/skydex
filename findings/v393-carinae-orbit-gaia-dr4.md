@@ -23,7 +23,7 @@ identifiers:
   - "TIC 364399376"
   - "Gaia DR4 5289885273142588928"
   - "Vaulato, Nascimbeni and Piotto 2022 (arXiv:2209.01220)"
-  - "Research note, doi:10.5281/zenodo.25833604"
+  - "Research note, doi:10.5281/zenodo.25848238"
 summary_rows:
   - label: "Orbital period"
     value: "1288.7 +/- 2.1 d"
@@ -109,7 +109,7 @@ known_check:
     - "SIMBAD paper list for the star, 2026-12-31"
     - "Gaia DR4 mass table (nss_masses), 2026-12-31"
   result: "No earlier report found that links the Gaia DR4 orbit to the pulse times. Gaia DR4 itself tabulates the orbit and a partner of 0.45 solar masses (0.42 to 0.48) for a star of 1.97. The partner was discovered in arXiv:2209.01220; a note in that paper says that D. Hey found a solution similar to the 1071.5 d orbit."
-reported_to: "Zenodo doi:10.5281/zenodo.25833604; no journal submission yet"
+reported_to: "Zenodo doi:10.5281/zenodo.25833604 (2026-12-31), version 2 in doi:10.5281/zenodo.25848238 (2026-12-31); no journal submission yet"
 ---
 
 ## Plain-language summary
@@ -137,7 +137,7 @@ We also made 300 sets of false pulse times from Gaia's orbit with the dates of t
 Gaia DR4 lists 1.97 solar masses (1.91 to 2.03) for the pulsating star. With that value the partner has 0.44 solar masses from the positions and 0.45 from the pulse times with Gaia's tilt. Gaia's own table gives 0.45.
 
 ## Discussion
-The type of partner remains open. A red dwarf and a white dwarf both fit the mass, and the two measurements together allow the partner at most 1.5 percent of the light (95 percent limit). The mass of the pulsating star is the main uncertainty: from 1.6 to 2.2 solar masses it moves the partner from 0.38 to 0.49.
+The type of partner remains open. A red dwarf and a white dwarf both fit the mass. If the partner is the fainter star, the two measurements together allow it at most 1.5 percent of the light (95 percent limit). The same two measurements would also fit a partner that gives about 37 percent of the light, because the centre of light would then trace an orbit of the same size on the other side. The phase of the orbit cannot rule this out, since the positions alone do not show which of the two sides is which. We set it aside because a red dwarf or a normal white dwarf of 0.44 solar masses is far too faint. The mass of the pulsating star is the main uncertainty: from 1.6 to 2.2 solar masses it moves the partner from 0.38 to 0.49.
 
 The pulse times scatter by about 5 seconds around the orbit, far more than their formal errors of 0.2 seconds. The later times also drift by up to 21 seconds from the forward fit, which a very small change in the assumed pulsation period would explain. If the pulsation period is allowed to change slowly, the pulse times alone scatter by only 2 seconds around their own orbit. Ultraviolet observations could show whether the partner is a white dwarf.
 
