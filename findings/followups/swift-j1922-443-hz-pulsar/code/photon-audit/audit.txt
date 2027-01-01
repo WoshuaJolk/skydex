@@ -1,0 +1,78 @@
+== 1. The bright event of 7 April 2024
+12-15 keV rate: up to 2322 /s in the event, 0.05 /s in quiet time of the same day
+overshoots per detector: up to 26 /s against 0.4; cutoff rigidity in the event 0.49-0.72 GeV/c; station latitude -51.5 to -50.3
+two peaks: MJD 60407.6829 (9502 /s) and 60407.8138 (2481 /s), 3.14 h apart = 2.03 station orbits
+  counts at 2.35-2.55 keV over 1.95-2.15 keV (gold edge of the mirrors between them), event: 0.948 +- 0.009
+  counts at 2.35-2.55 keV over 1.95-2.15 keV (gold edge of the mirrors between them), star, 1-24 March: 0.412 +- 0.004
+
+== 2. The finding's selection, with our photon times
+87 pieces, 1410907 events (finding: 87 and 1410907); outburst power at its ephemeris 399.8 (finding 399.7)
+pieces above 95 /s: 2, all from observation {7204180115}, 132185 events; without them the power is 434.8 (predicted 435)
+
+== 3. Blind search in each half (flares and light leaks removed)
+good time 31192 s, kept 23497 s; outburst 87 pieces, 1100092 events, 18427 s; later 7595 events, 4738 s
+half A: 8.3e+08 orbits tried; best P = 2157.7 s, f = 443.0633 Hz, summed power 232 for 82, log10 p = -6.6 after trials
+  after climbing from its 8 best periods: P = 9747.40 s, f = 443.06201 Hz, A = 48.1 light-ms, excess 193 (next period 142)
+  the other half, nothing fitted: 320 for 46 pieces (noise 92), log10 p = -26.2
+half B: 8.7e+08 orbits tried; best P = 9746.9 s, f = 443.0622 Hz, summed power 302 for 92, log10 p = -14.5 after trials
+  after climbing from its 8 best periods: P = 9747.35 s, f = 443.06183 Hz, A = 46.6 light-ms, excess 235 (next period 185)
+  the other half, nothing fitted: 269 for 41 pieces (noise 82), log10 p = -21.1
+same blind search of half B around 10 other frequencies: excess 87 to 108
+
+== 4. One phase for the whole outburst, starting from the blind orbit
+  gaps below      12000 s joined:  26 groups, power  484.3, noise 52, f 443.0618148 P 9747.462 A 0.046907
+  gaps below      30000 s joined:  24 groups, power  483.3, noise 48, f 443.0618142 P 9747.461 A 0.046907
+  gaps below      90000 s joined:  17 groups, power  467.7, noise 34, f 443.0618137 P 9747.463 A 0.046939
+  gaps below     300000 s joined:   5 groups, power  433.9, noise 10, f 443.0618143 P 9747.473 A 0.046910
+  gaps below 1000000000 s joined:   1 groups, power  426.8, noise 2, f 443.0618143 P 9747.474 A 0.046907
+f = 443.061814308 +- 6.0e-09 Hz, P = 9747.4743 +- 0.0063 s, A = 46.907 +- 0.028 light-ms, Tasc = MJD 60396.725606 +- 0.85 s
+ours minus the finding, in our errors: [0.54, 0.45, 0.33, 0.58] ; bias of refitted made-up data, in errors: [-0.04, -0.06, 0.03, -0.0]
+power 426.8, semi-amplitude 2.78 %, second harmonic 31.6, half frequency 3.9
+finding's errors over ours (f, P, A, Tasc): [1.06, 1.24, 1.03, 1.35]
+daily phases: chi2 29.0 for 15, p = 0.016: scatter 1.4 times photon noise, so the errors above should be multiplied by that
+eccentricity if free 0.0043 +- 0.0012; made-up circular orbits do as well 0.18 % of the time, 3.4 % with the errors scaled
+spin change if free -2.3e-14 +- 1.3e-14 Hz/s, power +3.2
+  screen: overshoots < 5.0, 12-15 keV < 10.0 /s: 1261092 events, power at our ephemeris 431.2
+  screen: overshoots < 1.5, 12-15 keV < 2.0 /s: 1100092 events, power at our ephemeris 426.8
+  screen: overshoots < 1.0, 12-15 keV < 1.0 /s: 1012935 events, power at our ephemeris 382.9
+
+== 5. Pulse strength without the flare
+by day: mean 2.79 %, chi2 17.7 for 23, p = 0.77
+7 April, flare removed: ['MJD 60407.73: 2.51 +- 0.75 % of 35552 events']
+by brightness (rate, pulsed rate, error): [(29.1, 1.07, 0.46), (37.9, 1.08, 0.11), (50.51, 1.44, 0.29), (60.42, 1.86, 0.24), (69.22, 1.65, 0.18), (81.18, 2.39, 0.18)]
+  pulsed rate = 2.79 % of the rate: chi2 3.8 for 5; a constant pulsed rate: chi2 40.7
+flare data the finding kept: 132185 events, pulsed rate 0.55 +- 1.01 /s
+  0.3-0.8 keV: 1.94 +- 0.30 %
+  0.8-1.2 keV: 2.39 +- 0.26 %
+  1.2-1.6 keV: 3.49 +- 0.28 %
+  1.6-2.2 keV: 2.73 +- 0.30 %
+  2.2-3.5 keV: 3.00 +- 0.40 %
+  3.5-7.0 keV: 3.26 +- 0.54 %
+
+== 6. After the outburst, phase and frequency left free
+MJD 60454-60488, 7595 events at 1.6 /s: highest power 11.0 over 240 frequencies; phase fixed: 2.2
+  3-sigma limit 9.7 % of all counts, or 0.16 pulsed counts per second (outburst: 1.66)
+
+== 7. Position from the pulse phases, orbit refitted at each step, constant spin
+offset from the UVOT star along ecliptic longitude -0.56 +- 0.33 arcsec (power 430.0, 426.8 at the star)
+
+== 8. RXTE, 21 October 2005
+232779 events; best power 102.3, p = 1.3e-19 after 2196 trials; frequency +2.0e-04 Hz; semi-amplitude 2.9 % of all counts
+frequency fixed at NICER's: 96.0; next 337 s, nothing fitted: 20.1
+orbit size changed (light-ms, power): [(0.0, 4.5), (30.0, 11.0), (40.0, 37.2), (46.9, 102.3), (54.0, 17.6), (64.0, 12.6)]
+same search at 200 other frequencies: median 14.2, highest 26.8
+orbits between the ascending nodes: 59673.925 +- 0.038; constant period 9747.4621 s
+as in 2006 (detector unit 2, all channels, no orbit): highest power at 400-500 Hz 24.1, noise expects 25.6; within 20 mHz of 443.062 Hz 7.0
+  the same photons with the orbit removed: power 5.4, semi-amplitude 0.7 %; a steady tone would need 2.3 % to be found there
+
+== 9. Frequency along the orbit, no orbit removed
+NICER: 10 of 16 parts of the orbit have a peak with a chance below 1 %; 6 do not
+  RXTE part: +13.2 mHz, chance 1.4e-06
+  RXTE part: +12.6 mHz, chance 3.8e-02
+  RXTE part: +9.7 mHz, chance 4.6e-02
+  RXTE part: +5.1 mHz, chance 2.6e-02
+  RXTE part: -1.4 mHz, chance 8.0e-02
+  RXTE part: -3.2 mHz, chance 2.1e-06
+  RXTE part: -12.5 mHz, chance 6.1e-04
+NICER, 2024: half-range 13.4 mHz from 10 points, chi2 19 for 7; the orbit gives 13.4
+RXTE, 2005: half-range 13.5 mHz from 7 points, chi2 3 for 4; the orbit gives 13.4

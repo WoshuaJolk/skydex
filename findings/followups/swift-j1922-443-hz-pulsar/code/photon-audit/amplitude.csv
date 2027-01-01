@@ -1,0 +1,8 @@
+rate_per_s,pulsed_rate_per_s,error_per_s,events,group
+29.10,1.068,0.460,8003,"Star, flares removed"
+37.90,1.075,0.115,217557,"Star, flares removed"
+50.51,1.436,0.287,61953,"Star, flares removed"
+60.42,1.856,0.238,128363,"Star, flares removed"
+69.22,1.650,0.180,297084,"Star, flares removed"
+81.18,2.389,0.185,387132,"Star, flares removed"
+258.68,0.554,1.006,132185,Flare data the finding kept
