@@ -1,0 +1,7 @@
+visit,moon,size_km,x_first,y_first,right_first,up_first,x_second,y_second,right_second,up_second,height_over_rest,radius_arcsec
+first,Helene,35.2,618,571,15.4,-22.7,617,570,15.4,-22.7,5,0.003
+second,Helene,35.2,845,652,16.1,-22.3,845,650,16.5,-22.9,3,0.003
+first,Enceladus,504.2,351,1158,14.2,-20.0,350,1158,14.0,-20.1,29,0.037
+second,Enceladus,504.2,430,1453,14.3,-18.6,431,1451,14.6,-19.0,24,0.037
+first,Tethys,1062,508,1246,14.5,-20.8,508,1243,14.7,-20.0,28,0.079
+second,Dione,1122.8,566,774,14.6,-22.8,566,774,15.0,-22.0,34,0.083
