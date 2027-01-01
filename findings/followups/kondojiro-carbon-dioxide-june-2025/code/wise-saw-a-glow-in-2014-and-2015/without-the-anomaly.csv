@@ -1,0 +1,13 @@
+program,passage,pictures,number,cloud_mJy,cloud_error,mJy_per_kg_s
+fit,2014-05-15,all,11,0.1531,0.0666,0.03076
+fit,2015-02-20,all,12,0.2292,0.0938,0.03898
+fit,2015-08-13,all,14,0.3249,0.0675,0.03375
+fit,2014-05-15,outside the anomaly,11,0.1531,0.0666,0.03076
+fit,2015-02-20,outside the anomaly,11,0.2156,0.0959,0.03898
+fit,2015-08-13,outside the anomaly,10,0.2862,0.0738,0.03375
+rings,2014-05-15,all,11,0.1508,0.0481,0.0315
+rings,2015-02-20,all,12,0.2293,0.0790,0.0399
+rings,2015-08-13,all,14,0.3926,0.0689,0.0345
+rings,2014-05-15,outside the anomaly,11,0.1508,0.0481,0.0315
+rings,2015-02-20,outside the anomaly,11,0.2235,0.0916,0.0399
+rings,2015-08-13,outside the anomaly,10,0.3555,0.0914,0.0345

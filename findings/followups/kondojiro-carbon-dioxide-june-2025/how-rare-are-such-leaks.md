@@ -42,7 +42,7 @@ reproduce:
 
 **By our data such leaks are rare among the asteroids we asked: 8,700 to 8,900 would have shown one like Kondojiro's, two did. Among its own kind, big bodies on comet-like paths, we can't tell: only 9 to 18 were asked well enough.**
 
-The other one is Don Quixote, [known since 2014](https://arxiv.org/abs/1312.0673). After the 4,252 bodies of our first search we asked 5,093 more, most in the outer asteroid belt, with NASA's space telescope SPHEREx. No leak showed. The inner and middle belt wasn't asked.
+The other one is Don Quixote, [known since 2014](https://arxiv.org/abs/1312.0673). After the 4,250 bodies of our first search we asked 5,093 more, most in the outer asteroid belt, with NASA's space telescope SPHEREx. No leak showed. The inner and middle belt wasn't asked.
 
 | | Would have shown 5 kilograms a second | did | Would have shown 1.5 times Kondojiro's leak for its size | did |
 |---|--:|--:|--:|--:|
@@ -55,7 +55,7 @@ The other one is Don Quixote, [known since 2014](https://arxiv.org/abs/1312.0673
 - **Is the belt different?** By kilograms no: chance alone gives such a split in one of four cases. By size it looks poorer, with fewer than 1 in 450 leaking (95 in 100 sure). But one of 9 to 18 can mean anything from 0.1 to 48 in 100, and Kondojiro itself gave us the question.
 - **How we counted.** Every look has its own error. Planted glows tell how often a leak of a given size over that error is found. We join the chances of a body's looks and add up the bodies.
 - **Tests.** 173 of 185 strong planted glows were found. Of 57,170 looks at empty places five gave a false call, each time a star. Sixteen looks at asteroids were bright enough, but failed the rule: 14 single bright pixels, a crowded place, a star.
-- **Changed after the plan was fixed.** Our pattern of the gas's lines was wrong: as gas swallows light, not as it glows. The search stayed as it was, the counting was repeated. A second AI agent measured every look again with the right lines: the lower numbers. Counting in kilograms wasn't planned.
+- **Changed after the plan was fixed.** Our pattern of the gas's lines was wrong: as gas swallows light, not as it glows. The search stayed as it was, the counting was repeated. A second AI agent measured every look again with the right lines: the lower numbers. Counting in kilograms wasn't planned. Two bodies with wrongly read paths were taken out of the first search on 1 January 2027; no rate here changed.
 - **Weak points.** One to three short looks for nearly every body, and a leak can sleep. 2 kilograms would have shown at only 2,200 to 2,800 of the belt's 4,331, 1 kilogram at 240 to 460. Very big bodies outshine their gas. The color alone can't name the gas.
 
 **Earlier work.** We know of no earlier search for this gas at thousands of ordinary asteroids. [Webb found none](https://arxiv.org/abs/2604.22932) at the small comets of the belt it looked at. [Zer0codestuff](https://github.com/Zer0codestuff/exploringtheuniverse/tree/HEAD/nodes/no-hidden-comets-in-main-belt) looked for the push of escaping gas at 195,239 belt asteroids and found no convincing case. [Smith, Fernández and Schambeau](https://fsi.ucf.edu/wp-content/uploads/sites/4/2025/11/UCF_Daejhanae_Smith.pdf) had the idea of asking thousands of sleeping comets before us.

@@ -8,7 +8,7 @@ One row is one look: all pictures of an asteroid within a few days that hold the
 
 - `belt.csv`: 4,070 asteroids, 2.83 to 3.28 au from the Sun on average.
 - `others.csv`: 261 Cybeles (3.28 to 3.7 au; counted with the outer belt in the text), 518 on comet-like paths that the first search had left out, 223 near the Earth, 21 beyond 4 au.
-- `first-search.csv`: 4,252 on comet-like paths. Kondojiro is 6144, Don Quixote 3552.
+- `first-search.csv`: 4,250 on comet-like paths. Two more, (668643) 2012 DR30 and (709487) 2013 BL76, were taken out on 1 January 2027: our program had lost the first digit of their very long paths, so we had looked at empty sky. Counts over both searches fell by two, the sums for 2.7 to 3.5 au stayed. Kondojiro is 6144, Don Quixote 3552.
 - `planted.csv`: 600 glows planted on 300 practice asteroids. "test": the 300 whose marks were fixed before. "extra": 300 more for the curve of chances.
 
 | Column | Meaning |
@@ -35,13 +35,13 @@ One row is one look: all pictures of an asteroid within a few days that hold the
 
 | Would have shown it | search's count | author, right lines, 50 and 100 kelvin | second measurement, 50 and 100 kelvin |
 |---|--:|--:|--:|
-| 5 kilograms a second, both searches | 8,860 | 8,869; 8,813 | 8,735; 8,663 |
+| 5 kilograms a second, both searches | 8,858 | 8,867; 8,811 | 8,733; 8,661 |
 | 1.5 times Kondojiro's leak for its size, belt | 1,792 | 1,786; 1,554 | 1,575; 1,342 |
 | the same, comet-like paths | 18.2 | 18.7; 13.7 | 11.4; 8.9 |
 
 ## Limits
 
-- None among 4,600 to 4,730 in the new search: fewer than 1 in 1,500 of such bodies leaked 5 kilograms a second when we looked (95 in 100 sure). Two among 8,860: between 1 in 1,200 and 1 in 37,000. But Don Quixote was on the first list with its gas known, and Kondojiro is why we asked.
+- None among 4,600 to 4,730 in the new search: fewer than 1 in 1,500 of such bodies leaked 5 kilograms a second when we looked (95 in 100 sure). Two among 8,858: between 1 in 1,200 and 1 in 37,000. But Don Quixote was on the first list with its gas known, and Kondojiro is why we asked.
 - Strong planted glows with a picture beside the band: 136 of 137 found. Without one: 37 of 48.
 
 ## Not counted again by check.py

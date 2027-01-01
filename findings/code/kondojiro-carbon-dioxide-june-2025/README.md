@@ -7,7 +7,7 @@
 - `first-measurement.csv`: light of the body in 51 pictures from 4.00 to 4.43 micrometers, as the find was made. `with_body_mJy`: circle of 2 pixels (12.3 arcseconds) less the middle value of the ring from 5 to 9 pixels. `without_body_mJy`: the same circle at the same place in the sky, from up to eight pictures (`sky_pictures`) taken at least ten days away. `light_mJy` is the difference. `rock_model_mJy`: warm rock for the listed brightness; only its shape counts, its height is fitted. `left_out`: why a picture doesn't count.
 - `recount.csv`: the same pictures and 17 more from 4.45 to 4.94 micrometers, measured by another agent with another program. `light_mjy` is not yet less `same_place_without_mjy`. `error_mjy` is the scatter of the same circle at empty places of the picture. `difference_mjy`: here the same sky was taken off pixel by pixel first; `empty_middle_mjy`, `empty_scatter_mjy`: the same at `empty_places` places of the same picture; `empty_places_brighter`: how many of them were brighter than the body (badly subtracted stars).
 - `pictures.json`: twenty small pictures, 19 by 19 pixels, with the body and of the same place without it.
-- `visits.csv`: all 9,736 looks of the search. The bodies carry numbers drawn by lot, no names. An empty line of numbers: no usable picture. `called_and_then`: the look passed the rule, and the place in the sky at other times is free, taken (a fixed light) or open.
+- `visits.csv`: all 9,731 looks of the search. The bodies carry numbers drawn by lot, no names. Two numbers are missing, 1359 and 3794 (see "Two bodies taken out"). An empty line of numbers: no usable picture. `called_and_then`: the look passed the rule, and the place in the sky at other times is free, taken (a fixed light) or open.
 - `planted.csv`: 620 invented glows (320 in practice, 300 in the exam), their strength in errors, and whether rule and place test found them.
 
 ## Which pictures count
@@ -25,7 +25,7 @@ The search itself had one picture beside the band in June 2025 and gave 14.7 err
 | The same with better places, same pictures | 7 of 8 | passed: 7. Middle of our amount over the published one: 1.23 |
 | 300 invented glows | 90 in 100 of the strong ones (8 errors or more) | passed: 190 of 202 |
 | Empty places beside the bodies, 47,741 usable | below 1 false find in the search | 5 called, all taken off by the look at the same place at other times. Below 0.5 with 95% certainty |
-| The bodies in two false colors, 4,722 usable looks | the same | 0 called. With 95% certainty that still allows about 5 in the 7,965 looks in the true color. Only a quarter of the looks were usable |
+| The bodies in two false colors, 4,719 usable looks | the same | 0 called. With 95% certainty that still allows about 5 in the 7,961 looks in the true color. Only a quarter of the looks were usable |
 | Other known asteroids within 60 arcseconds, June 2025 | none | none (SkyBoT) |
 | A second agent, 14 numbered places without names | 5 errors at the body; planted glows found, nothing at empty places | passed: 11.9 errors at Kondojiro (2.31 ± 0.19, ours by the same rule 2.18), 4 of 4 planted glows, nothing at 8 places without one. The planted glows had no warm body in the middle, so the test was easier than it sounds |
 | Is the glow wider than a point? (added later) | none | June 2025: a cloud fits better than a point, by 65 and 42 in the sum of squared misfits. 15 to 37 arcseconds: 2.3 ± 0.35 millijansky in the band, 0.5 ± 0.15 beside it |
@@ -36,14 +36,27 @@ One of the six called looks can't be judged, because another light passed throug
 
 ## How strong a leak would have shown
 
-| Leak, molecules a second | Kilograms a second | Bodies of 4,476 that would have shown it | Such leaks at most (95% certainty) |
+| Leak, molecules a second | Kilograms a second | Bodies of 4,474 that would have shown it | Such leaks at most (95% certainty) |
 |--:|--:|--:|--:|
-| 3 × 10^24 | 0.2 | 106 | 8.6 in 100 |
-| 10^25 | 0.7 | 1,162 | 0.67 in 100 |
-| 3 × 10^25 | 2 | 3,630 | 0.17 in 100 |
-| 10^26 | 7 | 4,179 | 0.11 in 100 |
+| 3 × 10^24 | 0.2 | 103 | 8.9 in 100 |
+| 10^25 | 0.7 | 1,158 | 0.67 in 100 |
+| 3 × 10^25 | 2 | 3,636 | 0.17 in 100 |
+| 10^26 | 7 | 4,176 | 0.11 in 100 |
 
 The last column counts every call that strong, also those that weren't gas. It holds for the days of the pictures. A strong glow that changes during a visit can be lost by the rule; one comet of the exam was.
+
+## Two bodies taken out on 1 January 2027
+
+In Lowell Observatory's list the half axis of a path begins one column earlier than our program read. So paths of 1,000 au or more lost their first digit. That happened to nine of the 1,605,158 rows, and two of them came into our search: (668643) 2012 DR30 (1,020 au, read as 20) and (709487) 2013 BL76 (1,221 au, read as 221). They never come nearer to the Sun than 14.5 and 8.4 au, and the search asked for bodies that come nearer than 4. We had looked at empty sky: five looks, four of them usable, none called.
+
+| | Before | Now |
+|---|--:|--:|
+| Bodies in the list | 4,476 | 4,474 |
+| with a usable look | 4,252 | 4,250 |
+| Looks, usable looks | 9,736; 7,965 | 9,731; 7,961 |
+| Would have shown 0.2, 0.7, 2, 7 kilograms a second | 106; 1,162; 3,630; 4,179 | 103; 1,158; 3,636; 4,176 |
+
+The last row comes from planted glows drawn by lot, so a count can also rise by a few. Of the four limits only the one for the weakest leak moved, from 8.6 to 8.9 in 100. The 47,741 empty places still hold those beside the two bodies.
 
 ## Doubts we looked into
 

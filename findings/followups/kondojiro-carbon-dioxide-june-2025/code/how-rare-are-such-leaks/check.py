@@ -69,7 +69,7 @@ if __name__ == '__main__':
     print('Bodies that would have shown 5 kilograms a second'); E = (('search, lines as planned', 'error_kg_s'), ('second agent, right lines, 50 kelvin', 'second_error_50K'), ('second agent, right lines, 100 kelvin', 'second_error_100K')); five = {}
     for name, e in E: v = [would_show(L, kilograms(5), e) for L in (belt, rest, FIRST)]; five[e] = sum(v); print('   %-38s belt %.0f, others %.0f, first search %.0f, together %.0f' % (name, *v, sum(v)))
     v = [would_show(L, kilograms(5)) for L in (belt, rest, FIRST)]
-    for what, t, h in zip(('belt', 'others of this search', 'first search, comet-like paths', 'together'), (4021, 709, 4130, 8860), v + [sum(v)]): tell(what, t, h, 1.5)
+    for what, t, h in zip(('belt', 'others of this search', 'first search, comet-like paths', 'together'), (4021, 709, 4128, 8858), v + [sum(v)]): tell(what, t, h, 1.5)
     tell('together, second agent, 50 kelvin', 8730, five['second_error_50K'], 15); tell('together, second agent, 100 kelvin', 8660, five['second_error_100K'], 15)
     for kg, low, high in ((5, 3900, 4000), (2, 2200, 2800), (1, 240, 460)): v = [would_show(belt, kilograms(kg), e) for _, e in E]; tell('belt, %d kilograms, lowest' % kg, low, min(v), 40 if kg > 1 else 5); tell('   highest', high, max(v), 40 if kg > 1 else 5)
     tell('first search, lowest', 4100, would_show(FIRST, kilograms(5), 'second_error_100K'), 50)
@@ -84,6 +84,6 @@ if __name__ == '__main__':
     tell('belt, by size: fewer than 1 in (95 in 100 sure), lowest count', 450, 1 / k(min(s[0] for s in size.values())), 10)
     lo, hi = between(1, 18)[0], between(1, 9)[1]; tell('1 of 9 to 18: least, in 100', .1, 100 * lo, .06); tell('   most, in 100', 48, 100 * hi, 1)
     tell('new search alone, 5 kilograms: fewer than 1 in, lowest count', 1500, 1 / k(min(would_show(NEW, kilograms(5), e) for _, e in E)), 50)
-    lo, hi = between(2, 8860); tell('2 of 8,860: at least 1 in', 37000, 1 / lo, 800); tell('   at most 1 in', 1200, 1 / hi, 50)
-    tell('two among the 4,130 and none among the 4,021 by chance, one case in', 4, 1 / (math.comb(4130, 2) / math.comb(4130 + 4021, 2)), .15)
+    lo, hi = between(2, 8858); tell('2 of 8,858: at least 1 in', 37000, 1 / lo, 800); tell('   at most 1 in', 1200, 1 / hi, 50)
+    tell('two among the 4,128 and none among the 4,021 by chance, one case in', 4, 1 / (math.comb(4128, 2) / math.comb(4128 + 4021, 2)), .15)
     print('\n%d of %d agree' % (good, good + bad))

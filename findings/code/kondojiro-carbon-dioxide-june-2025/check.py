@@ -191,8 +191,8 @@ def main():
     print("7. The search")
     V = table("visits.csv")
     U = [r for r in V if r["leak_over_error"]]
-    say("bodies", len({r["body"] for r in V}), 4476, 0), say("bodies with a usable look", len({r["body"] for r in U}), 4252, 0)
-    say("looks", len(V), 9736, 0), say("usable looks", len(U), 7965, 0)
+    say("bodies", len({r["body"] for r in V}), 4474, 0), say("bodies with a usable look", len({r["body"] for r in U}), 4250, 0)
+    say("looks", len(V), 9731, 0), say("usable looks", len(U), 7961, 0)
     calls = [r["called_and_then"] for r in U if r["called_and_then"]]
     say("calls", len(calls), 6, 0), say("calls at an empty place in the sky", calls.count("free"), 3, 0)
     P = [(float(r["strength_in_errors"]), r["found_again"] == "yes", r["part"], r["light_found_over_planted"]) for r in table("planted.csv")]
@@ -202,7 +202,7 @@ def main():
     steps = [(4, 5), (5, 6), (6, 7), (7, 8), (8, 10), (10, 99)]
     chance = {s: sum(p[1] for p in P if s[0] <= p[0] < s[1]) / sum(1 for p in P if s[0] <= p[0] < s[1]) for s in steps}
     print("  bodies that would have shown a leak: a rough count here (chance by strength only) and the full one of the entry")
-    for q, full, seen, share in ((3, 106, 4, 8.6), (10, 1162, 3, 0.67), (30, 3630, 2, 0.17), (100, 4179, 1, 0.11)):
+    for q, full, seen, share in ((3, 103, 4, 8.9), (10, 1158, 3, 0.67), (30, 3636, 2, 0.17), (100, 4176, 1, 0.11)):
         miss = {}
         for r in U:
             z = q / float(r["error_1e24_per_s"])
