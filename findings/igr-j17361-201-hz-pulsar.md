@@ -128,10 +128,13 @@ Z2 is the power of the fundamental; noise gives 2.
 | Detector columns away from the star (Z2) | 2.2 | 2 |
 | Earth and spacecraft motion left in (Z2) | 24 at best | about 20 for so many trials |
 
-The semi-amplitude is 5.3 +- 0.4 % of the star's light at 0.5-2.5 keV and 0.0 +- 0.5 % at 2.5-10 keV. It falls from 5.9 to 4.6 % in the second half, which alone is too weak for a blind search and lands on a wrong orbit. The phase is steady over 16 time segments (chi2 = 15.1, 11 degrees of freedom). No other point source in the MOS images has more than 2 % of the star's light.
+The semi-amplitude is 5.3 +- 0.4 % of the star's light at 0.5-2.5 keV and 0.0 +- 0.5 % at 2.5-10 keV. It falls from 5.9 to 4.6 % in the second half, where our own blind search lands on the wrong orbit; the more direct search by Avi Agola finds the right one there. The phase is steady over 16 time segments (chi2 = 15.1, 11 degrees of freedom). No other point source in the MOS images has more than 2 % of the star's light.
 
 ## Discussion
 
-The companion has at least 0.0063 solar masses, and less than 0.0145 in nine random orbits out of ten (for a neutron star of 1.4). To feed the star from so small an orbit it must be about ten times denser than gold, so it is probably the stripped core of a star. Close relatives are XTE J1807-294 (191 Hz, 40 minutes) and NGC 6440 X-2 (206 Hz, 57 minutes, also in a globular cluster). The cool glow (0.08 keV, as if from a surface 1,300 km in radius) still needs an explanation; we have not refitted the spectrum.
+The companion has at least 0.0063 solar masses, and less than 0.0145 in nine random orbits out of ten (for a 1.4-solar-mass neutron star). To feed the star from so small an orbit it must be about ten times denser than gold, so it is probably the stripped core of a star. Close relatives are XTE J1807-294 (191 Hz, 40 minutes) and NGC 6440 X-2 (206 Hz, 57 minutes, also in a globular cluster). The cool glow (0.08 keV, as if from a surface 1,300 km in radius) still needs an explanation; we have not refitted the spectrum.
 
-All of this rests on one observation. In 2011 Chandra read out its camera every 1.5 s, and the fast Swift exposures contain too few photons. We know of no later outburst. An independent analysis of the same public file (XMM-Newton 0679380301) is the next test; a radio search of NGC 6388 at 4.979 ms would be another.
+All of this rests on one observation. In 2011 Chandra read out its camera every 1.5 s, and the fast Swift exposures contain too few photons. We know of no later outburst. RXTE looked at the star for 1.6 ks on 17 August 2011, but only above 2 keV, and we see no pulse above 2.5 keV. Avi Agola has since searched the same XMM-Newton file (0679380301) with separate code and finds the same spin and orbit (follow-up [own-code-finds-the-same-pulsar](https://skydex.org/igr-j17361-201-hz-pulsar/own-code-finds-the-same-pulsar)). A radio search of NGC 6388 at 4.979 ms is the next test.
+
+## Corrections
+2027-01-01: the independent analysis by Avi Agola is now named in the discussion, with the RXTE observation that he pointed out. His search also finds the orbit from the second half of the data alone, where ours had landed on the wrong one; the results now say so. No number has changed.

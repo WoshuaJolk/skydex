@@ -137,4 +137,7 @@ The pulse sits only in the detector columns where the star falls, and no other s
 
 The mass function is 1.04e-7 solar masses. Only a dense companion with little hydrogen fits into so small an orbit, so it is probably the stripped core of a star. The shortest orbit in the October 2026 table is that of IGR J17062-6143, 37.97 minutes (Strohmayer et al. 2018), another faint and long-lasting source. Our orbit disagrees with the hours estimated from the infrared star at this position (Shaw et al. 2017), so that light may come from a jet or from another star.
 
-All of this rests on one observation. The long burst of 2017 in INTEGRAL data shows no oscillation at 177 Hz (below 5 %), which neither confirms nor excludes the pulsar. An independent analysis of the same public file is the next test. The star has been quiescent since 2017 (Heinke et al. 2025), so new data need its next bright phase.
+All of this rests on one observation. The long burst of 2017 in INTEGRAL data shows no oscillation at 177 Hz (below 5 %), which neither confirms nor excludes the pulsar. Avi Agola has since searched the same file with separate code and finds the same spin and orbit, in each half of the data on its own (follow-up [own-code-finds-the-same-pulsar](https://skydex.org/ax-j1754-177-hz-pulsar/own-code-finds-the-same-pulsar)). The star has been quiescent since 2017 (Heinke et al. 2025), so new data must wait for its next bright phase.
+
+## Corrections
+2027-01-01: the independent analysis by Avi Agola is now named in the discussion. No number has changed.
