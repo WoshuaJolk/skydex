@@ -1,0 +1,4 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. The only earlier report of this object: two positions by other observers, as they stand in the Minor Planet Center's public file of isolated tracklets (January 1, 2027). They are not mine and not in my orbit. east, north, distance: their position minus the place that my orbit gives, arcsec; place_known_to_arcsec: 1 sigma, longest axis.
+tracklet,station,telescope,program_code,time_utc,ra_deg,dec_deg,east_arcsec,north_arcsec,distance_arcsec,place_known_to_arcsec
+j3124c3,269,Magellan Baade Telescope,7,2026-01-21T03:04:06Z,108.741788,+22.815942,-0.48,+0.29,0.56,0.36
+j3124c3,269,Magellan Baade Telescope,7,2026-01-21T03:18:23Z,108.740479,+22.816006,-0.55,+0.27,0.61,0.36

@@ -1,0 +1,25 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. The 23 exposures behind the 10 positions. The images themselves are in the public archives of NOIRLab (c4d_...) and CADC (...o and ...p).
+label,position_of_the_night,station,telescope,image_in_the_archive,extension,ccd_name,mid_exposure_utc,exposure_s,filter,program,x_pixel,y_pixel,ra_deg_j2000,dec_deg_j2000,position_is_given_for_this_exposure
+EMv81a,1,T14,"Canada-France-Hawaii Telescope, MegaCam",692008o.fits.fz,41,amp40,2003-02-27T08:12:19.810Z,140.1,r,03AC17,413.1,1359.6,131.827869,19.421682,yes
+EMv81a,2,T14,"Canada-France-Hawaii Telescope, MegaCam",692014o.fits.fz,41,amp40,2003-02-27T08:34:04.742Z,140.104,r,03AC17,446.8,1406.7,131.826040,19.422188,yes
+EMv81a,2,T14,"Canada-France-Hawaii Telescope, MegaCam",692020o.fits.fz,41,amp40,2003-02-27T08:59:02.117Z,140.114,r,03AC17,476.5,1413.4,131.824026,19.422639,
+EMv81b,1,T14,"Canada-France-Hawaii Telescope, MegaCam",692321p.fits.fz,21,ccd20,2003-02-28T10:22:34.929Z,140.078,r,03AC17,740.9,1395.0,131.706160,19.449552,yes
+EMv81b,2,T14,"Canada-France-Hawaii Telescope, MegaCam",692327p.fits.fz,21,ccd20,2003-02-28T10:44:12.123Z,140.107,r,03AC17,774.6,1395.3,131.704436,19.449900,yes
+EMv81b,2,T14,"Canada-France-Hawaii Telescope, MegaCam",692333p.fits.fz,21,ccd20,2003-02-28T11:05:47.005Z,140.111,r,03AC17,778.6,1422.6,131.702748,19.450264,
+EMv81c,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_064756_ooi_VR_v1.fits.fz,38,N7,2017-03-26T06:45:33.969Z,190.0,VR,2017A-0367,260.0,2032.9,198.307785,-5.722104,
+EMv81c,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_065135_ooi_VR_vx.fits.fz,38,N7,2017-03-26T06:49:13.349Z,190.0,VR,2017A-0367,257.6,2030.5,198.307441,-5.721988,
+EMv81c,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_065512_ooi_VR_vx.fits.fz,38,N7,2017-03-26T06:52:51.129Z,190.0,VR,2017A-0367,256.4,2028.7,198.307099,-5.721873,yes
+EMv81c,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_065851_ooi_VR_v1.fits.fz,38,N7,2017-03-26T06:56:29.869Z,190.0,VR,2017A-0367,255.2,2023.9,198.306755,-5.721758,
+EMv81c,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_075325_ooi_VR_vx.fits.fz,38,N7,2017-03-26T07:51:03.379Z,190.0,VR,2017A-0367,238.2,1959.7,198.301506,-5.719965,
+EMv81c,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_075705_ooi_VR_v1.fits.fz,38,N7,2017-03-26T07:54:41.649Z,190.0,VR,2017A-0367,231.2,1958.3,198.301164,-5.719850,yes
+EMv81c,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_170326_080044_ooi_VR_vx.fits.fz,38,N7,2017-03-26T07:58:21.549Z,190.0,VR,2017A-0367,234.4,1965.5,198.300819,-5.719734,
+EMv81d,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_032831_ooi_VR_v1.fits.fz,20,S9,2018-05-12T03:29:51.471Z,160.0,VR,2018A-0393,75.9,3630.9,226.473014,-15.899596,
+EMv81d,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_033140_ooi_VR_v1.fits.fz,20,S9,2018-05-12T03:33:00.421Z,160.0,VR,2018A-0393,76.3,3641.3,226.472773,-15.899510,
+EMv81d,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_033449_ooi_VR_v1.fits.fz,20,S9,2018-05-12T03:36:09.383Z,160.0,VR,2018A-0393,74.6,3639.4,226.472531,-15.899424,yes
+EMv81d,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_034107_ooi_VR_v1.fits.fz,52,N21,2018-05-12T03:42:27.531Z,160.0,VR,2018A-0393,900.6,1538.8,226.472047,-15.899251,
+EMv81d,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_040006_ooi_VR_v1.fits.fz,20,S9,2018-05-12T04:01:26.823Z,160.0,VR,2018A-0393,89.3,3608.3,226.470515,-15.898769,
+EMv81d,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_040314_ooi_VR_v1.fits.fz,20,S9,2018-05-12T04:04:34.941Z,160.0,VR,2018A-0393,84.7,3603.2,226.470274,-15.898683,
+EMv81d,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_040624_ooi_VR_v1.fits.fz,20,S9,2018-05-12T04:07:44.431Z,160.0,VR,2018A-0393,90.8,3606.2,226.470031,-15.898596,yes
+EMv81d,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_180512_041242_ooi_VR_v1.fits.fz,52,N21,2018-05-12T04:14:02.561Z,160.0,VR,2018A-0393,900.5,1485.7,226.469547,-15.898424,
+EMv81e,1,W84,"Blanco 4-m, Dark Energy Camera",c4d_220830_041655_ooi_VR_v1.fits.fz,38,N7,2022-08-30T04:18:20.894Z,170.0,VR,2022A-246202,589.4,2480.5,6.527223,0.845246,yes
+EMv81e,2,W84,"Blanco 4-m, Dark Energy Camera",c4d_220830_043133_ooi_VR_v1.fits.fz,38,N7,2022-08-30T04:32:58.394Z,170.0,VR,2022A-246202,589.3,2467.2,6.525910,0.844763,yes

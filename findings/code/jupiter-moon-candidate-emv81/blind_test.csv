@@ -1,0 +1,9 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. The blind test. Separate programs got three paths, each of them 20 to 80 arcsec off: one was that of EMv81, two belonged to invented moons. They searched the images of seven nights around all three without knowing which was which. Around the first path they found an object, around the others nothing. This table: how far the path given to them was off, how strong the light was that they found, and how far their path lies from my orbit.
+night_utc,given_path_off_arcsec,signal_found,found_path_from_mine_arcsec
+2003-02-26,47,4.0,0.07
+2003-02-27,47,6.4,0.08
+2003-02-28,46,5.2,0.08
+2017-03-26,23,4.2,0.24
+2018-05-12,49,7.0,0.12
+2019-09-01,26,4.1,0.09
+2019-09-02,27,3.9,0.10

@@ -1,0 +1,14 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. Made by mean_orbits.py: the Himalia group in mean_orbits.csv, for the chart of the page.
+kind,name,mean_a_million_km,mean_i_deg,mean_e
+Known moons (JPL),Himalia,11.44,29.0,0.159
+Known moons (JPL),Elara,11.71,28.9,0.210
+Known moons (JPL),Lysithea,11.70,27.2,0.118
+Known moons (JPL),Leda,11.14,28.0,0.163
+Known moons (JPL),Dia,12.26,28.1,0.235
+Known moons (JPL),Pandia,11.48,28.1,0.178
+Known moons (JPL),Ersa,11.40,30.1,0.118
+Known moons (JPL),S/2011 J3,11.72,28.7,0.191
+Known moons (JPL),S/2018 J2,11.42,29.3,0.153
+Known moons (JPL),S/2011 J4,11.10,27.8,0.127
+Known moons (JPL),S/2017 J17,11.78,28.1,0.163
+Candidate (this entry),EMv81,11.99,28.1,0.208

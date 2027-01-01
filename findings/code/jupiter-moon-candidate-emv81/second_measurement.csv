@@ -1,0 +1,12 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. The 10 positions measured again by separate programs, with their own fits to the stars, in the same exposures. east, north: second position minus the one in my files, arcsec. signal: light divided by its noise; other_places_as_bright_percent: so many of 100 random places in the same images are as bright. How the static sky (stars, galaxies) was subtracted was chosen before the measurement; the last two columns give a second way where there is one.
+label,time_utc,east_arcsec,north_arcsec,error_arcsec,signal,other_places_as_bright_percent,second_way_signal,second_way_percent
+EMv81a,2003-02-27T08:12:19.810Z,-0.08,-0.09,0.07,6.0,0.0,5.7,0.0
+EMv81a,2003-02-27T08:34:04.742Z,+0.08,-0.03,0.05,8.3,0.0,7.7,0.0
+EMv81b,2003-02-28T10:22:34.929Z,-0.11,-0.01,0.11,3.7,0.0,3.7,0.3
+EMv81b,2003-02-28T10:44:12.123Z,-0.14,+0.04,0.11,3.7,0.0,4.2,0.0
+EMv81c,2017-03-26T06:52:51.129Z,+0.01,+0.02,0.14,4.0,0.0,3.5,0.5
+EMv81c,2017-03-26T07:54:41.649Z,+0.00,-0.11,0.25,2.5,7.0,3.1,3.8
+EMv81d,2018-05-12T03:36:09.383Z,+0.02,+0.11,0.18,3.1,8.1,4.3,0.0
+EMv81d,2018-05-12T04:07:44.431Z,+0.09,+0.09,0.08,7.3,0.0,6.3,0.0
+EMv81e,2022-08-30T04:18:20.894Z,+0.02,+0.13,0.13,4.2,0.9,,
+EMv81e,2022-08-30T04:32:58.394Z,+0.10,-0.05,0.14,3.8,0.0,,

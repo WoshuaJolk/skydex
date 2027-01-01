@@ -1,0 +1,3 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. Rough starting point for the fit: place (au) and speed (au per day) relative to the Jupiter system, ICRF axes.
+object,epoch_jd_tdb,x,y,z,vx,vy,vz
+EMv81,2458249.500,0.01380,-0.07607,-0.01381,0.0017157,-0.0002974,0.0007962

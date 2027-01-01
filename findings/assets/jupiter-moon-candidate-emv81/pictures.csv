@@ -1,0 +1,11 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. The windows of six-nights.webp, from the top left, 12 arcsec wide, north up, east left, each centered where the orbit puts the object (or 18 arcsec beside it: control). Images of one night added up along its path, static sky subtracted where possible, smoothed; brightness in units of the noise. In added-up.webp and added-up-beside.webp, every night has the weight of its strength and counts with at most 7 times its noise, so that one bright star does not cover the rest.
+window,night_utc,telescope,images,beside_arcsec_east
+1,2003-02-27,"Canada-France-Hawaii Telescope, MegaCam",3,0
+2,2003-02-28,"Canada-France-Hawaii Telescope, MegaCam",3,0
+3,2017-03-26,"Blanco 4-m, Dark Energy Camera",7,0
+4,2018-05-12,"Blanco 4-m, Dark Energy Camera",8,0
+5,2022-08-30,"Blanco 4-m, Dark Energy Camera",2,0
+6,2003-02-08,"Canada-France-Hawaii Telescope, MegaCam",3,0
+7,2003-02-27,"Canada-France-Hawaii Telescope, MegaCam",3,-18
+8,2003-02-28,"Canada-France-Hawaii Telescope, MegaCam",3,-18
+9,2017-03-26,"Blanco 4-m, Dark Energy Camera",7,+18

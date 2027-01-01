@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name E. M. Magvas
+# observers
+! name E. M. Magvas
+# measurers
+! name E. M. Magvas
+# telescope
+! name Canada-France-Hawaii Telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.1
+! pixelScale 0.19
+# comment
+! line Copyright (c) 2027 Mars Projects LLC. CC BY 4.0.
+! line EMv81, a candidate satellite of Jupiter. The rows are unchanged from the file that went
+! line to the Minor Planet Center on January 1, 2027.
+! line Images: Canadian Astronomy Data Centre, program 03AC17.
+! line Other observers took them. The last letter of a label is the night.
+! line Note K: exposures stacked along the motion of the object. The time is the mid-time of the
+! line exposure named in obsSubID, and the position is for that time. +3 means three more exposures.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|fltr|photCat|logSNR|seeing|exp|rmsFit|nStars|disc|notes
+|EMv81a|692008o|CCD|T14|2003-02-27T08:12:19.810Z|131.8278692|19.4216818|0.129|0.129|Gaia3|24.28|0.30|Sr|Sr|Gaia3|0.57|0.75|140|0.006|94|*|
+|EMv81a|692014o+1|CCD|T14|2003-02-27T08:34:04.742Z|131.8260406|19.4221876|0.090|0.090|Gaia3|24.20|0.21|Sr|Sr|Gaia3|0.73|0.71|280|0.006|93||K
+|EMv81b|692321p|CCD|T14|2003-02-28T10:22:34.929Z|131.7061604|19.4495520|0.162|0.162|Gaia3|24.35|0.34|Sr|Sr|Gaia3|0.51|0.68|140|0.007|76||
+|EMv81b|692327p+1|CCD|T14|2003-02-28T10:44:12.123Z|131.7044363|19.4498999|0.146|0.146|Gaia3|24.51|0.30|Sr|Sr|Gaia3|0.57|0.84|280|0.009|82||K

@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name E. M. Magvas
+# observers
+! name E. M. Magvas
+# measurers
+! name E. M. Magvas
+# telescope
+! name Victor M. Blanco 4-m Telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.26
+# comment
+! line Copyright (c) 2027 Mars Projects LLC. CC BY 4.0.
+! line EMv81, a candidate satellite of Jupiter. The rows are unchanged from the file that went
+! line to the Minor Planet Center on January 1, 2027.
+! line Images: NOIRLab Astro Data Archive, programs 2017A-0367, 2018A-0393, 2022A-246202.
+! line Other observers took them. The last letter of a label is the night.
+! line Note K: exposures stacked along the motion of the object. The time is the mid-time of the
+! line exposure named in obsSubID, and the position is for that time. +3 means three more exposures.
+permID|trkSub|obsSubID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|fltr|photCat|logSNR|seeing|exp|rmsFit|nStars|notes
+|EMv81c|c4d_170326_065512_ooi_VR_vx+3|CCD|W84|2017-03-26T06:52:51.129Z|198.3070988|-5.7218733|0.198|0.198|Gaia3|24.46|0.31|Sr|VR|Gaia3|0.56|1.16|760|0.014|134|K
+|EMv81c|c4d_170326_075705_ooi_VR_v1+2|CCD|W84|2017-03-26T07:54:41.649Z|198.3011635|-5.7198500|0.198|0.198|Gaia3|24.42|0.30|Sr|VR|Gaia3|0.56|1.12|570|0.013|127|K
+|EMv81d|c4d_180512_033449_ooi_VR_v1+3|CCD|W84|2018-05-12T03:36:09.383Z|226.4725310|-15.8994235|0.168|0.168|Gaia3|24.65|0.30|Sr|VR|Gaia3|0.57|0.97|640|0.010|309|K
+|EMv81d|c4d_180512_040624_ooi_VR_v1+3|CCD|W84|2018-05-12T04:07:44.431Z|226.4700313|-15.8985965|0.098|0.098|Gaia3|24.04|0.17|Sr|VR|Gaia3|0.82|1.07|640|0.009|314|K
+|EMv81e|c4d_220830_041655_ooi_VR_v1|CCD|W84|2022-08-30T04:18:20.894Z|6.5272228|0.8452458|0.147|0.147|Gaia3|23.74|0.24|Sr|VR|Gaia3|0.66|1.12|170|0.029|71|
+|EMv81e|c4d_220830_043133_ooi_VR_v1|CCD|W84|2022-08-30T04:32:58.394Z|6.5259095|0.8447633|0.199|0.199|Gaia3|23.90|0.30|Sr|VR|Gaia3|0.57|1.16|170|0.029|72|

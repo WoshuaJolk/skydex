@@ -1,0 +1,30 @@
+# Copyright (c) 2027 Mars Projects LLC. CC BY 4.0. Light exactly where the orbit puts the object, without searching, on all other nights whose public images I have and that show this place. Measured by separate programs, with an orbit from seven nights (February 26, 27 and 28, 2003, March 26, 2017, May 12, 2018, September 1 and 2, 2019). signal: light divided by its noise, expected from the brightness and found. own: the same with the programs behind my positions and the orbit of this page, where I have it. helped_to_find: yes if light on this night had helped me to find the object. counted: yes if the night is in the sum of the text.
+night_utc,telescope,filter,images,place_known_to_arcsec,signal_expected,signal_found,own_expected,own_found,helped_to_find,counted,remark
+2001-12-09,Canada-France-Hawaii Telescope,R,2,1.8,0.1,0.2,,,no,yes,
+2003-02-08,Canada-France-Hawaii Telescope,r,3,0.2,,,4.6,4.3,no,no,"the place that I had written down beforehand (predictions.csv), here with the orbit of this page"
+2003-02-26,Canada-France-Hawaii Telescope,r,3,0.1,,,6.3,4.4,yes,no,its two positions disagree by 1.1 arcsec; not used
+2003-03-25,Canada-France-Hawaii Telescope,r,3,0.7,2.1,1.1,,,no,yes,
+2003-03-27,Canada-France-Hawaii Telescope,r,3,0.8,2.1,1.3,,,no,yes,
+2003-04-30,Canada-France-Hawaii Telescope,r,6,1.8,,,,,no,no,a star or a gap covers the place
+2003-12-24,Canada-France-Hawaii Telescope,r,3,0.6,2.4,3.3,,,no,yes,
+2003-12-25,Canada-France-Hawaii Telescope,r,3,0.6,2.7,0.6,,,no,yes,
+2007-07-28,Canada-France-Hawaii Telescope,r,1,0.7,,,,,no,no,a star or a gap covers the place
+2007-07-30,Canada-France-Hawaii Telescope,r,3,0.8,1.2,1.3,,,no,yes,
+2007-08-11,Canada-France-Hawaii Telescope,g,1,0.9,0.5,1.1,,,no,no,a star of magnitude 20.7 is 4.6 arcsec away
+2007-08-13,Canada-France-Hawaii Telescope,g,2,1.0,0.6,1.0,,,no,yes,
+2017-03-23,"Blanco 4-m, Dark Energy Camera",VR,2,0.2,2.5,0.5,4.5,0.3,no,yes,
+2017-03-24,"Blanco 4-m, Dark Energy Camera",VR,5,0.2,2.9,2.8,3.6,2.6,no,yes,
+2017-03-25,"Blanco 4-m, Dark Energy Camera",VR,1,0.2,1.9,2.4,,,no,yes,
+2018-05-11,"Blanco 4-m, Dark Energy Camera",VR,10,0.2,,,,,no,no,a star or a gap covers the place
+2019-05-02,"Blanco 4-m, Dark Energy Camera",g,1,0.3,,,,,no,no,a star or a gap covers the place
+2019-09-01,"Blanco 4-m, Dark Energy Camera",i,31,0.1,,,,,yes,no,crowded field: 9 to 21 of 100 random places are as bright as the dot; not used
+2019-09-02,"Blanco 4-m, Dark Energy Camera",i,19,0.1,,,,,yes,no,crowded field: 9 to 21 of 100 random places are as bright as the dot; not used
+2021-08-18,"Blanco 4-m, Dark Energy Camera",i,1,0.6,2.3,1.5,,,no,yes,
+2022-09-02,"Blanco 4-m, Dark Energy Camera",VR,2,0.3,2.5,2.8,4.4,4.8,no,yes,
+2022-10-02,"Blanco 4-m, Dark Energy Camera",r,1,0.3,1.7,1.9,,,no,no,a star of magnitude 20.3 is 3.2 arcsec away
+2022-10-06,"Blanco 4-m, Dark Energy Camera",i,1,0.4,0.8,1.1,,,no,yes,
+2022-10-11,"Blanco 4-m, Dark Energy Camera",i,1,0.4,0.9,-0.7,,,no,yes,
+2022-10-14,"Blanco 4-m, Dark Energy Camera",r,1,0.5,,,,,no,no,a star or a gap covers the place
+2022-11-10,"Blanco 4-m, Dark Energy Camera",r,1,0.8,0.5,0.0,,,no,yes,
+2023-10-25,"Blanco 4-m, Dark Energy Camera",i,1,0.9,1.2,-0.6,,,no,yes,
+2023-11-03,"Blanco 4-m, Dark Energy Camera",i,1,0.9,0.8,0.1,,,no,yes,
