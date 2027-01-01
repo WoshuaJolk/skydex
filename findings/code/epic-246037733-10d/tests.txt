@@ -1,0 +1,24 @@
+Tests made with other programs of ours, on the average of K2SFF and EVEREST 2 and on NASA's pixels (1 January 2027)
+1 CHANCE    strength of the signal 9.5; limit for this number of dips 8.6, set before any real signal was looked at.
+            Expected from noise in the whole search of 36,100 light curves, from 40 searches of scrambled light: 0.0002 signals as strong as this one (95% upper end 0.0006); 0.054 (0.099) above the limits.
+            The same search in 3,000 copies of this star's light with the six dips cut out, the two other dips of point 10 left in, and pieces of two days in random order: none as strong as the signal (9.51); strongest 7.33. Limit, written down before the run: at most 3 of 3,000. In 24 copies something as strong (up to 11.21) broke a rule of the search, for example with fewer than three dips or with one dip that gave most of it.
+            The same search in 1,000 copies with the six dips left in and the second half slid by 4 to 25 days: none as strong; strongest 8.92.
+            The simpler search of analyze.py, for which two dips are enough, in 1,000 copies with pieces of two days in random order: 3 as strong as the signal (8.68), strongest 9.95; with the six dips cut out also 3, strongest 9.12. All of them contain one or both of the two other dips of point 10.
+2 POSITION  centre of light of the star, freed from the motion of the telescope with 26 bright stars nearby: it does not move during the dips. 76% of artificial dips put on the star land as far off; the lost light comes from within 5.8 arcsec of the star (95%).
+3 THRUSTER  K2 fired its thrusters about every 5.9 hours. Share of the dips that the firings can explain: 0 +- 3%. Light at the same roll phase beside the dips: -36 +- 15, -40 +- 15, 25 +- 15 ppm.
+4 CLOCK     no known planet, candidate or eclipsing pair with this period within 2 degrees.
+5 PUBLISHED LIGHT CURVES, each alone, errors from 300 other phases: EVEREST 2 567 +- 88 ppm (strongest other phase 356), K2SFF 713 +- 75 ppm (236).
+6 OUR OWN LIGHT, rule written before its dips were looked at: at least 4 sigma and deeper than all 300 other phases in both versions. Settings chosen by noise and by artificial dips at other phases only.
+            First version: passed (4.7 and 6.3 sigma), but one of its dips read 4508 ppm. Cause: the program joined its windows of ten days with steps in level. We repaired it, left out the moments when many stars of this campaign jump at once (a list made from thousands of other stars), and wrote a new rule before we looked at its result.
+            Second version: second way passed (8.2 sigma); first way 6.3 sigma, but one of the 300 other phases reached 799 ppm: failed.
+            Cause: one exposure at BJD 2457785.411, 2.1% too faint in the first way, taken right after an exposure that K2 marked as a correction of the pointing (quality flag 32800). It lies in none of the dips.
+            Left out after this was seen; nothing else changed: 8.6 and 8.2 sigma, strongest other phases 249 and 327 ppm: passed. Both results are in results.json.
+7 SECOND SIGNAL of Exoplanet Explorers (246037733.01, 19.5174 days): three dips, the first almost missing (88 to 180 ppm); together 3.4 sigma (K2SFF 3.5, EVEREST 2 2.5). Not confirmed.
+8 CAMPAIGN 19 (September 2018, seven good days, one dip due): 411 +- 185 and 363 +- 222 ppm in two versions. No answer.
+9 ZTF       892 good images since 2018 show a steady star (scatter 1 to 2%, the measuring error).
+10 TWO OTHER DIPS in the light, outside the period, depth in 4-hour boxes (public light; own light, first and second way): BJD 2457781.83 775, 345 and 581 ppm; BJD 2457793.11 1005, 901 and 1096 ppm (each +- 154 to 180).
+            Do other stars dip at the same moments? 249 stars of this campaign within 1.7 degrees; share with a dip beyond 3 sigma (usual: 0.8% of the stars, average of 200 random moments):
+            within 0.5 degrees (21 stars): first 24%, second 0%, each of the six dips of the signal 0%; within 1 degree (85 stars): 13%, 1%, and at most 1%.
+            Stars with a dip beyond 4 sigma anywhere in the first 1.5 days after the gap: 5% of these 249 (usual 1.2% in 1.5 days, median of 44 such periods); around another star almost three degrees away 50% of 249 (usual 1.8%).
+            In the restless days 2457780.8 to 2457783.0: 28% of the 249.
+            So the first is a fault of the telescope, the second probably too. Single dips are common in this campaign: 57% of the 249 stars have at least one beyond 5 sigma. The count of chance signals in point 1 was made with the light of all stars, so it includes them.

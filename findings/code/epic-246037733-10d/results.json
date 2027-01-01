@@ -1,0 +1,94 @@
+{
+ "published": {
+  "mean_depth_ppm": 696,
+  "error_ppm": 85,
+  "sigma": 8.2,
+  "strongest_of_300_other_phases_ppm": 291,
+  "error_of_one_dip_ppm": 197,
+  "chi2_equal_depth": 4.7,
+  "dips": 6,
+  "odd_ppm": 752,
+  "even_ppm": 640,
+  "error_odd_even_ppm": 114,
+  "half_an_orbit_later_ppm": -79
+ },
+ "own_A": {
+  "mean_depth_ppm": 716,
+  "error_ppm": 83,
+  "sigma": 8.6,
+  "strongest_of_300_other_phases_ppm": 249,
+  "error_of_one_dip_ppm": 219,
+  "chi2_equal_depth": 2.1,
+  "dips": 6,
+  "odd_ppm": 717,
+  "even_ppm": 702,
+  "error_odd_even_ppm": 126,
+  "half_an_orbit_later_ppm": -58
+ },
+ "own_B": {
+  "mean_depth_ppm": 735,
+  "error_ppm": 90,
+  "sigma": 8.2,
+  "strongest_of_300_other_phases_ppm": 327,
+  "error_of_one_dip_ppm": 199,
+  "chi2_equal_depth": 1.4,
+  "dips": 6,
+  "odd_ppm": 761,
+  "even_ppm": 703,
+  "error_odd_even_ppm": 115,
+  "half_an_orbit_later_ppm": -154
+ },
+ "own_A_with_the_bad_exposure": {
+  "mean_depth_ppm": 716,
+  "error_ppm": 113,
+  "sigma": 6.3,
+  "strongest_of_300_other_phases_ppm": 799,
+  "error_of_one_dip_ppm": 222,
+  "chi2_equal_depth": 2.1,
+  "dips": 6,
+  "odd_ppm": 717,
+  "even_ppm": 702,
+  "error_odd_even_ppm": 128,
+  "half_an_orbit_later_ppm": -58
+ },
+ "own_B_with_the_bad_exposure": {
+  "mean_depth_ppm": 735,
+  "error_ppm": 90,
+  "sigma": 8.2,
+  "strongest_of_300_other_phases_ppm": 327,
+  "error_of_one_dip_ppm": 197,
+  "chi2_equal_depth": 1.5,
+  "dips": 6,
+  "odd_ppm": 761,
+  "even_ppm": 703,
+  "error_odd_even_ppm": 114,
+  "half_an_orbit_later_ppm": -154
+ },
+ "blind_search": {
+  "periods_days": [
+   1,
+   18
+  ],
+  "strength": 8.7,
+  "period_d": 10.21,
+  "upside_down_strength": 5.7,
+  "scrambled": 100,
+  "scrambled_strongest": 8.9,
+  "scrambled_median": 6.2,
+  "scrambled_as_strong_as_the_signal": 1,
+  "without_the_dips": 4.7,
+  "scrambled_without_the_dips_strongest": 8.5
+ },
+ "second_half_alone": {
+  "strength": 5.9,
+  "period_d": 11.325,
+  "other_half_at_the_predicted_times": -0.7,
+  "strongest_of_400_other_phases": 3.3
+ },
+ "first_half_alone": {
+  "strength": 7.4,
+  "period_d": 10.22,
+  "other_half_at_the_predicted_times": 4.9,
+  "strongest_of_400_other_phases": 4.3
+ }
+}
