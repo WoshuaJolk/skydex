@@ -1,0 +1,5 @@
+tns_name,band,wavelength_um,pre_flux_uJy,pre_err_uJy,post_flux_uJy,post_err_uJy,ref10_scale,corr_delta_uJy,significance_sigma,upper_limit_3sigma_uJy
+AT 2025aney,SPHEREx-D3,1.6-2.4,243.9,15.1,265.2,14.4,1.067,4.5,0.22,65
+AT 2025aney,SPHEREx-D4,2.4-3.8,200.6,37.7,202.2,9.9,0.989,3.9,0.1,115
+AT 2025aney,SPHEREx-D5,3.8-4.4,162.5,36.2,202.9,50.7,0.996,41.3,0.66,190
+AT 2026apms,SPHEREx-D3,1.6-2.4,301.0,,303.7,,1.0,2.7,,
