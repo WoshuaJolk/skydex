@@ -98,7 +98,7 @@ reproduce:
     - path: findings/code/shcg009-subaru-decam-detached-tno/positions.csv
       label: "All positions, with errors, residuals, image names and the ones left out"
     - path: findings/code/shcg009-subaru-decam-detached-tno/shcg009.psv
-      label: "ADES file of the 8 new positions"
+      label: "ADES file exactly as sent to the MPC: the 8 new positions"
     - path: findings/code/shcg009-subaru-decam-detached-tno/orbit_and_checks.json
       label: "Orbit, tests, brightness and known-object check"
     - path: findings/code/shcg009-subaru-decam-detached-tno/dynamics.csv
@@ -126,7 +126,7 @@ known_check:
     - "IMCCE SkyBoT, 10 of 12 dates, 1 January 2027 (no answer for 4 January 2019 and 25 February 2020)"
     - "SkyDex main, 1 January 2027, 14:42 UTC"
   result: "No known object matches. The nearest distant object, 2024 WE113, is 4–5′ away in March 2022 and moves differently. The two COIAS tracklets are unlinked at the MPC."
-reported_to: "not yet"
+reported_to: "Minor Planet Center, 1 January 2027, submission 2027-01-01T15:13:10.613_0000CU6s (the 8 new positions). Received, not reviewed."
 ---
 
 ## Plain-language summary
@@ -154,3 +154,6 @@ SHCG009 stays a candidate until someone independent confirms it. Its weak points
 - **The class is close to a border:** q is below the 38 to 40 au that some authors ask of detached objects.
 
 We left out 12 December 2018, a single position that fits the orbit, and seven nights of 2020 and 2022 that were too faint or hidden by a star. The decisive test is a new image: on 15 February 2027 at 12:00 UTC the object should be at RA 147.578°, Dec +2.215°, within about 3″ (1σ), at r ≈ 25.5.
+
+## Corrections
+- 2027-01-01: added the Minor Planet Center submission ID. No position or orbit has changed.
