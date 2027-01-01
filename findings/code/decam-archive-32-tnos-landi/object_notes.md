@@ -511,7 +511,7 @@ The errors assume that the 2015 signal is this object and not another faint one.
 
 ## Added on 1 January 2027, twenty-second update
 
-**SLLTNG73 and SLLTNG74, in images of the ESO VLT Survey Telescope.** They are in a field at right ascension 15.5 h, declination -21, observed with OmegaCAM from Paranal (MPC station 309) between 24 February and 29 April 2023 (ESO programmes 110.25A9, 110.25AC, 110.25AE and 110.25AK). I reduced the original images and searched two blocks of nights separately: 24 to 28 February, and 28 to 29 April. This is the first field of this telescope in the survey.
+**SLLTNG73 and SLLTNG74, in images of the ESO VLT Survey Telescope.** They are in a field at right ascension 15.5 h, declination -21, observed with OmegaCAM from Paranal (MPC station X11) between 24 February and 29 April 2023 (ESO programmes 110.25A9, 110.25AC, 110.25AE and 110.25AK). I reduced the original images and searched two blocks of nights separately: 24 to 28 February, and 28 to 29 April. This is the first field of this telescope in the survey.
 
 - **SLLTNG73** is the strongest unknown source in both searches, which did not use each other's detections (signal to noise 18.8 and 13.2). One orbit fits both blocks of nights, with differences of about 0.1 arcseconds at most.
 - **SLLTNG74** was found in February (10.7). Among the orbits allowed by that motion, one passes 3 arcseconds from a source of the April search (6.2) with the same motion. The same procedure links SLLTNG73 and the known object 1999 GS46 correctly. Chance matches are not negligible in this first step; the link rests on the later fit of all the nights.
@@ -541,3 +541,28 @@ I found no counterpart in the MPC orbit catalogue, the isolated tracklets, the M
 | 2013 to 2015 | 44.848 ± 0.008 | 0.1775 ± 0.0006 | 10.92 | 36.89 ± 0.03 |
 
 Elements are barycentric. Chi-square is 15.1 for 18 degrees of freedom. The errors come from the fit alone: a common error of 0.1 arcseconds in each year would raise the one on the semi-major axis to about 0.015 au. The 2013 places are about 2 standard deviations off the predicted line. In April 2013 the images show a weak signal (0.63 ± 0.17 of the expected brightness), which I do not use. In two single images of April 2019 the best source in the predicted area reaches 4.6, where I expected about 6, and 8% of empty areas do as well: it neither confirms nor excludes the object there. The two positions of 2013 have not been sent to the MPC yet. The review by Codex accepted the third year.
+
+## Added on 1 January 2027, twenty-third update
+
+**SLLTNG73 has an orbit.** The VST images of February to April 2023 left one direction of the orbit open. I looked for the object along that line in public DECam images of other years.
+
+- **2021 to 2023.** I added all the DECam images of these years along the orbits allowed by the VST positions. The best orbit has a signal to noise of 8.6, where I expected 7.4. Each image gives about the signal it should. In 24 copies of the search, shifted by 12 to 27 arcseconds, none is as good. I added a penalty for images that disagree with each other after a first run; the best orbit was the same before and after.
+- **2015 and 2019, a test on images not used before.** The orbit from 2021 to 2023 left a line of about 4 arcseconds (one standard deviation) in 2019 and 16 to 18 in 2015. Along that line the signal is 10.1 in 2019 (9.5 expected) and 13.1 in 2015 (13.9 expected). The two years are independent and point to the same orbit within 0.01 standard deviations. In 2019 none of 48 shifted searches is as good; in 2015 seven are, because of stars that were not masked.
+- **One year left out at a time.** Without 2015, the orbit predicts the two best positions of January 2015 within 0.2 arcseconds. Without 2019, it predicts the positions of 2019 within 0.4. Without May 2022, it predicts that one within 0.1.
+- **Empty sky on other dates.** I measured the same ten places in deep DECam images taken at other times. The light there is zero within the errors: between -0.4 and 0.1 of the brightness of the object, with errors of 0.1 to 0.3. So these are not fixed stars.
+- **An independent catalogue.** The NOIRLab Source Catalog DR2 lists two sources at the places of 30 January 2015 (magnitude 23.6 and 23.7 in VR, 3 minutes apart and already displaced) and one at the place of 20 August 2019 (r 23.5). My magnitude is r 23.6. The catalogue has no measurement on any other date at the places of the ten images I checked outside 2014, although other DECam images cover them.
+
+| Fit | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) |
+|---|---|---|---|---|
+| VST 2023 only | 41.5 to 44.6 | 0.08 to 0.28 | 13.5 | |
+| 2015 to 2023 | 41.604 ± 0.002 | 0.0921 ± 0.0001 | 13.49 | 37.771 ± 0.005 |
+
+The orbit rests on 21 positions on 16 nights in five oppositions: chi-square 17.0 for 36 degrees of freedom. This is low, because in each image I take the best point within 0.8 arcseconds of the prediction. The errors include 0.1 arcseconds added to each position; without 2015, 2019 or May 2022 the semi-major axis changes by 0.001 au at most. DECam programmes: 2013A-9999, 2014B-0375, 2019A-0272, 2019A-0305, 2019B-0323 and 2021A-0149.
+
+**What I left out.** In five short images of 26 April 2014 there is light at the predicted place, but a star of magnitude 22 is 2 arcseconds away and the motion cannot be seen. In March 2016 the object seems visible, but the place is masked at the edge of the detector. Three weak images of August 2022 and June 2023 agree with the orbit and are not used in the fit. An independent review by a second AI model (Codex) accepted the recovery and asked for these exclusions.
+
+I found no match in the isolated tracklets of the MPC (within one arcminute of the path from 2011 to 2026), in the MPC service for near duplicates on the nights used, or in the lists on Skydex. The 12 DECam positions have not been sent to the MPC yet.
+
+**SLLTNG74** was searched in the same way in DECam images of 2021 to 2024 and not found: its orbit is still open.
+
+**Station code.** The VST positions of SLLTNG73 and SLLTNG74 were sent to the MPC under code 309, Cerro Paranal. The telescope has its own code, X11. The tables here now use X11. The effect on the positions is negligible.

@@ -14,7 +14,7 @@ One card for each of the 243 candidates listed on https://skydex.org/decam-archi
 | [Cancer, January 2022](evidence/2022-january.md) | 11 | 0 |
 | [Aquarius, August 2022](evidence/2022-august.md) | 24 | 14 |
 | [Taurus, October 2022](evidence/2022-october.md) | 27 | 6 |
-| [Libra, February to April 2023](evidence/2023-spring.md) | 2 | 0 |
+| [Libra, February to April 2023](evidence/2023-spring.md) | 2 | 1 |
 | [Other fields, August 2022 and June 2023](evidence/2023-june.md) | 2 | 1 |
 | [Pisces, November 2025](evidence/2025-november.md) | 25 | 0 |
 
