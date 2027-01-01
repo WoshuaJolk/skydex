@@ -634,6 +634,7 @@ New observations are welcome as a follow-up to this entry, above all images at t
 
 ## Corrections
 
+- **2027-01-01, nineteenth update:** after an independent review, SLLTNG58 and SLLTNG59 are marked as weak in the notes. SLLTNG59 could be a Centaur instead of a TNO. The notes on the checks, positions and distances of SLLTNG54 to SLLTNG66 are more cautious. No position has changed.
 - **2027-01-01, eighteenth update:** 13 new candidates, SLLTNG54 to SLLTNG66, in two DECam fields of March 2014, each measured on three nights. None has an orbit yet. The same search found 11 objects already known or reported by others, seven of them by Cerati: they are listed in the notes and not counted.
 - **2027-01-01, seventeenth update:** the evidence gallery now has one card per candidate, grouped by observing campaign, in place of the ten sheets. A faint second night, 17 June 2018, is added for SLLTNZ5, which stays marked as weak. No position or orbit has changed.
 - **2026-12-31, sixteenth update:** images of all the candidates added in an evidence gallery. SLLTNG40 and SLLTNZ5 are marked as weak. No position or orbit has changed.

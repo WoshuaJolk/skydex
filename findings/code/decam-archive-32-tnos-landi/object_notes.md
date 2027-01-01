@@ -426,7 +426,9 @@ The MPC submission ID is added to the three positions of June 2021 of SLLTNZ9, S
 
 **Two DECam fields of March 2014 (SLLTNG54 to SLLTNG66).** The images belong to programme 2014A-0313 (PI Vivas), made for another purpose: 155 exposures, mostly in the g and r filters, on the nights of 7, 8 and 9 March 2014 (Chilean dates), at right ascension 152.3, declination -2.4 and right ascension 154.3, declination -0.8. I added the images of each night along the possible motions, then kept the motions that one orbit can explain on all three nights.
 
-Each field gave 13 tracks above the limit that I use for these fields. In 24 copies of the sky, where the nights are shifted and no real link can exist, 0.2 and 0.3 tracks are expected by chance. All 26 appear as points in the images when I follow their motion, and disappear when I add the same images without following it. In a few cases one night is weak.
+Each field gave 13 tracks above the limit that I use for these fields. In 24 copies of the sky, where the nights are shifted and no real link can exist, 0.2 and 0.3 tracks are expected by chance. All 26 appear as points in the images when I follow their motion, and are weaker or absent when I add the same images without following it. In a few cases one night is weak. This check uses mostly the same exposures as the search, so it is not an independent detection.
+
+**Two weak cases.** SLLTNG58 and SLLTNG59 have the lowest linking scores of the 13 (13.2 and 11.4, where the limit is 10), in the range where a chance link is less unlikely. For SLLTNG58, one night is faint and the signal of the last night is 1.6 arcseconds from the place that the search gave. SLLTNG59 is a moving object of the outer Solar System, but its distance is so uncertain that it could be a Centaur, inside the orbit of Neptune on average, and not a TNO. Both need another date.
 
 **Objects that are not mine.** Eleven of the 26 are already known or reported:
 
@@ -437,9 +439,9 @@ Each field gave 13 tracks above the limit that I use for these fields. In 24 cop
 
 Two more tracks are kept aside, because I could measure their positions on two nights only. The other 13 are listed here.
 
-**Positions.** I measured each object again on the exposures, in two halves of each night when it is bright enough. The coordinates of the images agree with Gaia DR3 within 0.01 arcseconds. For the three objects with a designation, the differences from an orbit that does not use the MPC positions of those nights, fitted together with mine, are 0.04 to 0.08 arcseconds. Three half nights, one each for SLLTNG57, SLLTNG59 and SLLTNG60, are not used: a star or a galaxy disturbs them, and no orbit can explain them together with the others.
+**Positions.** I measured each object again on the exposures, in two halves of each night when it is bright enough. The coordinates of the images agree with Gaia DR3 within 0.01 arcseconds. For the three objects with a designation, the differences from an orbit that does not use the MPC positions of those nights, fitted together with mine, are 0.04 to 0.08 arcseconds. Three half nights, one each for SLLTNG57, SLLTNG59 and SLLTNG60, are not used: no orbit can explain them together with the others, and a star or a galaxy lies close to each. I chose them after seeing the misfit, so the small residuals of these three objects are partly a result of that choice. The agreement with Gaia is measured on stars; faint objects have larger errors, about 0.1 arcseconds or more.
 
-**Distances.** Three nights cannot give an orbit. They only limit the distance from the Sun in March 2014, if the object is bound to the Sun (eccentricity below 0.95). The last column is the signal to noise on the three nights, for the better half of the night when there are two.
+**Distances.** Three nights cannot give an orbit. They only limit the distance from the Sun in March 2014, if the object is bound to the Sun (eccentricity below 0.95). These are the limits of the orbits that I tried, not confidence intervals. The last column is the signal to noise on the three nights, for the better half of the night when there are two.
 
 | Object | Magnitude | Distance from the Sun (au) | Signal to noise |
 |---|---|---|---|
@@ -447,8 +449,8 @@ Two more tracks are kept aside, because I could measure their positions on two n
 | SLLTNG55 | 25.5 | 50 to 72 | 5 / 7 / 6 |
 | SLLTNG56 | 25.1 | 38 to 58 | 7 / 7 / 6 |
 | SLLTNG57 | 25.1 | 36 to 54 | 7 / 6 / 6 |
-| SLLTNG58 | 25.4 | 40 to 60 | 6 / 5 / 6 |
-| SLLTNG59 | 25.0 | 23 to 40 | 6 / 6 / 8 |
+| SLLTNG58 (weak) | 25.4 | 40 to 60 | 6 / 5 / 6 |
+| SLLTNG59 (weak) | 25.0 | 23 to 40 | 6 / 6 / 8 |
 | SLLTNG60 | 24.6 | 43 to 64 | 6 / 12 / 12 |
 | SLLTNG61 | 24.6 | 32 to 50 | 8 / 18 / 11 |
 | SLLTNG62 | 25.0 | 40 to 60 | 7 / 8 / 8 |
