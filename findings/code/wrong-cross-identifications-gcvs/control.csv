@@ -1,0 +1,14 @@
+check,names,agree
+BD zone,11709,11689
+CPD zone,6397,6397
+CoD zone,6534,6533
+GSC region,38850,38834
+HD,13151,13151
+HIP,11349,11345
+HR,3212,3211
+IRAS,14013,14002
+SAO,12854,12853
+name,3788,3778
+BD in SIMBAD,11162,11146
+all identifier rows in crossid.txt,232524,
+control: 50 random BD rows in SIMBAD,50,50
