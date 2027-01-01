@@ -71,8 +71,8 @@ summary_rows:
     value: "2026 EB136: arc now 27.1 years"
     dim: "2 of our nights, 2016-05-01"
   - label: "MPC"
-    value: "30 of 44 submitted"
-    dim: "the MPC answered 'near-duplicate' for 4: it may already hold positions from the same archival images; 14 not sent"
+    value: "31 of 44 submitted"
+    dim: "the MPC answered 'near-duplicate' for 4: it may already hold positions from the same archival images; 13 not sent"
 viewer_data:
   export_pill: "44 TNO precoveries · archival DECam · SFJC"
   orbits_file: "findings/code/sfjc-archival-tno-precoveries/catalog.csv"
@@ -114,7 +114,7 @@ reproduce:
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025NP549.psv"
       label: "2025 NP549: our ADES 2022 positions as submitted to the MPC (2026-12-13T18:15:24.272_0000CP3B)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2025OC345.psv"
-      label: "2025 OC345: our ADES 2022 positions (not submitted)"
+      label: "2025 OC345: our ADES 2022 positions as submitted to the MPC (2027-01-01T08:44:21.788_0000CU0W)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026HS21.psv"
       label: "2026 HS21: our ADES 2022 positions as submitted to the MPC (2026-12-18T10:11:09.165_0000CQaU)"
     - path: "findings/code/sfjc-archival-tno-precoveries/ades/2026DM69.psv"
@@ -220,7 +220,7 @@ known_check:
     - "Skydex positions"
     - "GitHub, Zenodo, Hugging Face and arXiv postings"
   result: "Each body is designated by others; our positions are the earlier sightings. Bodies whose earlier positions another searcher posted first are left out, except 3 listed with that searcher's credit (catalog.csv, column credit)."
-reported_to: "MPC: 30 of 44 position sets submitted in December 2026 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 14 not sent."
+reported_to: "MPC: 31 of 44 position sets submitted in December 2026 to January 2027 (IDs in catalog.csv); for 4 the MPC answered that it already holds nearly identical positions, likely from the same archival images; 13 not sent."
 ---
 
 ## Plain-language summary
@@ -262,3 +262,4 @@ The link chances come from one orbit fitted through our positions and the publis
 - 2027-01-01: new positions for 2017SE279 (longer arcs or re-measured); MPC state updated for 2026 GY25; catalogue values recomputed for 2026 HB20.
 - 2027-01-01: Bitcoin dating updated for 2017 SE279, 2026 GY25.
 - 2027-01-01: added 2 objects (2026DF65, 2025OC345).
+- 2027-01-01: MPC state updated for 2025 OC345.
