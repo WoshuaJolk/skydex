@@ -607,6 +607,15 @@ In the 3D view, red is SLLTNN26, amber marks four orbits near resonances with Ne
 
 Search software, measurements and text were produced with the AI assistant Claude Code (Anthropic).
 
+## Names and citation
+Each object has an internal name, SLLTN plus a letter and a number, which is also the tracking name used in the reports to the Minor Planet Center. The full list is in catalog.csv and objects_group_B.csv, with the image cards in the [evidence gallery](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md).
+
+To cite this entry: Landi, S. (2026), "Landi survey: candidate Kuiper belt objects found in archival telescope images", Skydex, https://skydex.org/decam-archive-32-tnos-landi
+
+To cite the data: [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry, above all images at the predicted places of the objects that have an orbit.
+
 ## Corrections
 
 - **2027-01-01, seventeenth update:** the evidence gallery now has one card per candidate, grouped by observing campaign, in place of the ten sheets. A faint second night, 17 June 2018, is added for SLLTNZ5, which stays marked as weak. No position or orbit has changed.
