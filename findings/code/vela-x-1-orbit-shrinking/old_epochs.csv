@@ -1,0 +1,25 @@
+kind,mjd,err_d,mission,reference
+T90,42611.23,0.06,SAS-3,Rappaport et al. 1976
+T90,42727.750,0.024,COS-B,van der Klis & Bonnet-Bidaud 1984
+T90,42996.628,0.019,COS-B,van der Klis & Bonnet-Bidaud 1984
+T90,43821.34,0.13,SAS-3,Rappaport et al. 1980
+T90,44170.937,0.021,COS-B,van der Klis & Bonnet-Bidaud 1984
+T90,44278.5466,0.0036,several,Deeter et al. 1987 (as listed by van Kerkwijk et al. 1995)
+T90,44305.44,0.07,Hakucho,Nagase et al. 1981
+T90,45408.056,0.013,Hakucho,Nagase et al. 1983
+T90,48895.2186,0.0012,BATSE,Bildsten et al. 1997
+T90,52974.008,0.008,INTEGRAL,"Staubert et al., in preparation, as quoted by Kreykenbohm et al. 2008"
+eclipse,41446.04,0.07,Uhuru,Forman et al. 1973
+eclipse,42449.97,0.02,Copernicus,Charles et al. 1978
+eclipse,42620.32,0.03,Ariel V,Watson & Griffiths 1977
+eclipse,42727.93,0.03,COS-B,Ogelman et al. 1977
+eclipse,43651.11,0.07,OSO-8,Deeter et al. 1987
+eclipse,44314.57,0.05,Hakucho,Nagase et al. 1983
+eclipse,50777.947,0.016,RXTE/ASM,Falanga et al. 2015
+eclipse,52176.395,0.016,RXTE/ASM,Falanga et al. 2015
+eclipse,52803.90,0.02,INTEGRAL,Falanga et al. 2015
+eclipse,52812.88,0.02,INTEGRAL,Falanga et al. 2015
+eclipse,52974.225,0.003,INTEGRAL,Falanga et al. 2015
+eclipse,52983.17,0.03,INTEGRAL,Falanga et al. 2015
+eclipse,53574.834,0.016,RXTE/ASM,Falanga et al. 2015
+eclipse,54964.333,0.016,RXTE/ASM,Falanga et al. 2015

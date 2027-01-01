@@ -1,0 +1,12 @@
+kind,mjd,err_d,mission,reference
+T90,42727.750,0.024,COS-B,van der Klis & Bonnet-Bidaud 1984 (Table 1; their time of mean longitude 0 plus a quarter orbit)
+T90,42996.628,0.019,COS-B,van der Klis & Bonnet-Bidaud 1984 (same)
+T90,43821.3604,0.0056,SAS-3 and HEAO 1,Boynton et al. 1986 (mean orbit 1 in Table VI of Deeter et al. 1987)
+T90,44170.937,0.021,COS-B,van der Klis & Bonnet-Bidaud 1984 (same)
+T90,44314.400,0.011,Hakucho,Deeter et al. 1987 (Table V)
+T90,44592.342,0.025,Hakucho,Deeter et al. 1987 (Table V)
+T90,44619.195,0.018,Hakucho,Deeter et al. 1987 (Table V)
+T90,44672.976,0.013,Hakucho,Deeter et al. 1987 (Table V)
+T90,45004.659,0.010,Hakucho,Deeter et al. 1987 (Table V)
+T90,45031.580,0.017,Hakucho,Deeter et al. 1987 (Table V)
+T90,45408.070,0.013,Tenma,Deeter et al. 1987 (Table V)
