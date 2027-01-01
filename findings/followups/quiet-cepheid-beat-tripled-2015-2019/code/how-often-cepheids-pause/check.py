@@ -100,6 +100,56 @@ def long_ones(O, turned):
     return n, total
 
 
+def nineties(line=3, leave_out=(), neighbors=False):
+    """MACHO's years 1993 to 1999, the repaired rule: star -> [(year, height as a share of the full height, asleep)]. A year is asleep if it is in every color good enough to count"""
+    O, D = {}, {}
+    for color in ("red", "blue"):
+        for r in csv.DictReader(open(os.path.join(HERE, f"years-macho-{color}.csv"))):
+            if r["star"] in leave_out or (r["use"] != "counted" and not neighbors):
+                continue
+            R, strong = int(r["full_height"]) / 1e6, int(r["usual_spread"]) / 1e6
+            for y in range(1993, 2000):
+                if r[f"M{y}"]:
+                    h, e, s = (int(x) / 1e5 for x in r[f"M{y}"].split("/"))
+                    if e <= R / 12:
+                        D.setdefault((r["star"], y), []).append((h / R, e / R, h + 2 * e <= R / line and s <= .5 * strong))
+    for (star, y), v in sorted(D.items()):
+        w = [max(e, 1e-9) ** -2 for _, e, _ in v]
+        O.setdefault(star, []).append((y, sum(a * b[0] for a, b in zip(w, v)) / sum(w), all(z for _, _, z in v)))
+    return O
+
+
+def heights_again(S):
+    """full height of the stars in MACHO's tables, worked out again from all their years: largest difference from the column, as a share"""
+    M, column, worst = {}, {}, 0
+    for color in ("red", "blue"):
+        for r in csv.DictReader(open(os.path.join(HERE, f"years-macho-{color}.csv"))):
+            column[r["star"]] = int(r["full_height"]) / 1e6
+            for y in range(1993, 2000):
+                if r[f"M{y}"]:
+                    h, e, _ = (int(x) / 1e5 for x in r[f"M{y}"].split("/"))
+                    M.setdefault(r["star"], {}).setdefault(y, []).append((h, max(e, 1e-5)))
+    for star, want in column.items():
+        R = 1e9
+        for _ in range(31):                    # rounds as in our program: two stars swing for ever between two values 3 percent apart
+            v = [y[2] for y in S[star]["years"] if y[3] <= R / 12]
+            for q in M.get(star, {}).values():
+                q = [(h, e ** -2) for h, e in q if e <= R / 12]  # the two colors make one year, weighted by their errors
+                if q:
+                    v.append(sum(h * w for h, w in q) / sum(w for _, w in q))
+            new = sorted(v)[-2]
+            if new == R:
+                break
+            R = new
+        worst = max(worst, abs(R / want - 1))
+    return worst
+
+
+def tally(O):
+    k, n = sum(z for Y in O.values() for _, _, z in Y), sum(len(Y) for Y in O.values())
+    return k, n, round(n / k)
+
+
 bad = 0
 
 
@@ -141,6 +191,19 @@ for name, turned in (("falls", False), ("wakes", True)):
     n, years = long_ones(mended, turned)
     check(f"long {name}, star-years", (n, round(years, -3)), (1, 31000))
     print(f"       one per {years / n:,.0f} years; 95 percent: {years / 5.572:,.0f} to {years / .02532:,.0f}")
+
+print("\nThe 1990s, MACHO's light, repaired rule")
+M = nineties()
+check("asleep, good star-years, one in", tally(M), (7, 11492, 1642))
+check("full heights worked out again from the years: differences below a thousandth", heights_again(S) < .001, True)
+check("stars asleep", sorted(n for n, Y in M.items() if any(z for _, _, z in Y)), ["LMC-1231", "LMC-3588", "SMC-0782"])
+check("at most a half, a quarter of the full height", tuple(tally(nineties(line=x))[2] for x in (2, 4)), (1045, 2298))
+check("without LMC-3588", tally(nineties(leave_out=("LMC-3588",)))[:2], (2, 11487))
+check("without the two stars with a quarter of the height left", tally(M)[0] - sum(z for n in ("LMC-1231", "SMC-0782") for _, _, z in M[n]), 5)
+check("without SMC-0702, probably no Cepheid", tally(nineties(leave_out=("SMC-0702",)))[:2], (7, 11487))
+check("the four stars beside a like neighbor counted as asleep", (tally(M)[0] + sum(len(Y) for n, Y in nineties(neighbors=True).items() if n not in M), tally(nineties(neighbors=True))[1]), (28, 11513))
+for name in ("LMC-1231", "LMC-3588", "SMC-0782"):
+    print(" ", name, " ".join(f"{y} {100 * h:.0f}%" + "*" * z for y, h, z in M[name]))
 
 print("\nSingle stars: height in magnitudes of OGLE's light, * asleep, ? too rough")
 for name in asleep(mended):
