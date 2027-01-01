@@ -37,7 +37,7 @@ identifiers: ["RXL0181", "RXL0182", "RXL0200", "RXL0201", "RXL0204", "RXL0217", 
 summary_rows:
   - label: distances
     value: "39.0, 39.7, 42.8, 41.0, 38.9, 53.5, 26.8, 69.2 and 49.7 au"
-    dim: "in the order of the names; formal errors 0.1-0.8 au"
+    dim: "in the order of the names; errors 0.2-2.5 au, three times the formal ones (see Corrections)"
   - label: brightness
     value: "AB 23.7-26.9 in F146"
   - label: arcs
@@ -65,7 +65,9 @@ reproduce:
     - path: findings/code/roman-xmm-lss-nine-distant/images.csv
       label: Signal-to-noise at each predicted place, at blank places beside it and on other dates
     - path: findings/code/roman-xmm-lss-nine-distant/objects.csv
-      label: Position, distance and brightness of the nine
+      label: Position, distance (with the formal error) and brightness of the nine
+    - path: findings/code/roman-xmm-lss-nine-distant/distance_check.csv
+      label: Distances from a few days against those from orbits, seven bodies (added in the correction)
     - path: findings/code/roman-xmm-lss-nine-distant/astrometry.csv
       label: The linked single-exposure positions with exposure names and Roman's location
     - path: findings/code/roman-xmm-lss-nine-distant/known_objects.py
@@ -105,15 +107,32 @@ All nine show in unused images: 48 of 62 are above S/N 3, against 3.4 percent (1
 
 | Object | F146 (AB) | Distance (au) | Arc (days) | Unused images above S/N 3 |
 |---|---|---|---|---|
-| RXL0181 | 25.9 | 39.0 | 4.4 | 2 of 2 |
-| RXL0182 | 24.5 | 39.7 | 4.0 | 1 of 1 |
-| RXL0200 | 26.0 | 42.8 | 3.6 | 2 of 2 |
-| RXL0201 | 26.7 | 41.0 | 4.2 | 13 of 16 |
-| RXL0204 | 23.7 | 38.9 | 2.0 | 1 of 1 |
-| RXL0217 | 25.2 | 53.5 | 2.6 | 5 of 5 |
-| RXL0224 | 26.3 | 26.8 | 1.7 | 5 of 5 |
-| RXL0226 | 26.7 | 69.2 | 4.1 | 8 of 11 |
-| RXL0230 | 26.9 | 49.7 | 3.9 | 11 of 19 |
+| RXL0181 | 25.9 | 39.0 ± 0.3 | 4.4 | 2 of 2 |
+| RXL0182 | 24.5 | 39.7 ± 0.2 | 4.0 | 1 of 1 |
+| RXL0200 | 26.0 | 42.8 ± 0.6 | 3.6 | 2 of 2 |
+| RXL0201 | 26.7 | 41.0 ± 0.5 | 4.2 | 13 of 16 |
+| RXL0204 | 23.7 | 38.9 ± 2.0 | 2.0 | 1 of 1 |
+| RXL0217 | 25.2 | 53.5 ± 1.1 | 2.6 | 5 of 5 |
+| RXL0224 | 26.3 | 26.8 ± 1.7 | 1.7 | 5 of 5 |
+| RXL0226 | 26.7 | 69.2 ± 2.5 | 4.1 | 8 of 11 |
+| RXL0230 | 26.9 | 49.7 ± 1.1 | 3.9 | 11 of 19 |
 
 ## Discussion
-These are candidates without orbits: a few days fix the distance roughly and the orbit hardly at all. The distances assume a bound orbit and their errors are formal. RXL0182 and RXL0204 have only one unused image each. RXL0204 was seen on two dates only, so it is the least certain to be distant; the unused images of RXL0224 stretch its record from 1.7 to 3.6 days on three dates. Two further groups were left out because the test could not decide them. Roman images of the field weeks later would settle all nine.
+These are candidates without orbits: a few days fix the distance roughly and the orbit hardly at all. The distances assume a bound orbit. Their errors in the table are three times the formal ones, for the reason given under Corrections. RXL0182 and RXL0204 have only one unused image each. RXL0204 was seen on two dates only, so it is the least certain to be distant; the unused images of RXL0224 stretch its record from 1.7 to 3.6 days on three dates. Two further groups were left out because the test could not decide them. Roman images of the field weeks later would settle all nine.
+
+## Corrections
+2027-01-01: the distance errors first given here were too small. They were formal errors of 0.1-0.8 au, from fits to a few days of images. Seven bodies from the same search now have orbits from more data, so their distances can be checked:
+
+| Body | Few days of Roman images (au) | Formal error (au) | From the orbit (au) | Miss, in formal errors |
+|---|---|---|---|---|
+| 2015 TP362 | 40.80 | 0.05 | 40.81 | 0.1 |
+| 2017 RZ137 | 38.81 | 0.07 | 38.77 | 0.6 |
+| 2025 VG39 | 39.80 | 0.04 | 39.70 | 2.4 |
+| 2025 WX46 | 46.13 | 0.48 | 45.78 | 0.7 |
+| RXL0158 | 56.20 | 1.97 | 52.12 | 2.1 |
+| RXL0182 | 39.74 | 0.08 | 39.91 | 2.2 |
+| RXL0204 | 38.91 | 0.68 | 37.15 | 2.6 |
+
+The misses are about 1.8 formal errors (root mean square), so the formal errors are too small by about that factor. The errors above are now three times the formal ones, which covers all seven bodies; seven are few, so this is a rough rule. The orbits of 2025 VG39 and 2025 WX46 rest on only 38 and 49 days. The first four orbits are JPL's. The orbit of RXL0158 is a [follow-up to another entry](https://skydex.org/roman-1400-xmm-lss-tnos#followup-e1-rxl0158-13-year-orbit).
+
+RXL0182 and RXL0204 have orbits by now, in the follow-ups below: they were 39.9 and 37.1 au from the Sun. The distances in the table stay as first measured. The positions, the brightnesses and the test on unused images do not change.
