@@ -1,0 +1,48 @@
+object,quantity,page_shows,paper_prints,paper,status
+Swift J1753.5-0127,orbital period h,3.26 0.02,3.26 0.02,arXiv:2501.12463,agrees
+Swift J1753.5-0127,mass function,7.8 1.0,7.8 1.0,arXiv:2501.12463,agrees
+Swift J1753.5-0127,black hole mass,8.8 1.3,8.8 1.3,arXiv:2501.12463,agrees
+Swift J1753.5-0127,mass ratio,0.023 0.006,0.023 0.006,arXiv:2501.12463,agrees
+Swift J1753.5-0127,inclination,79 5,79 5,arXiv:2501.12463,agrees
+Swift J1753.5-0127,mass function,0.69 0.04,0.69 0.04,arXiv:1409.4423,agrees
+Swift J1753.5-0127,companion speed km/s,820,820 36,arXiv:2501.12463,differs: error missing
+Swift J1753.5-0127,companion speed km/s,692 36,>692 20,arXiv:1608.04969,differs: error and limit sign
+Swift J1753.5-0127,black hole mass,7.4 1.2,>7.4 1.2,arXiv:1608.04969,differs: limit sign
+Swift J1753.5-0127,inclination,\gtrsim 40,>=40,arXiv:1409.4423,differs: display of the sign
+V4641 Sgr,black hole mass,6.4 0.6,6.4 0.6,arXiv:1401.4190,agrees
+V4641 Sgr,inclination,72 4,72.3 4.1,arXiv:1401.4190,agrees
+V4641 Sgr,rotation km/s,100.9 0.8,100.9 0.8,arXiv:1401.4190,agrees
+V4641 Sgr,distance kpc,6.2 0.7,6.2 0.7,arXiv:1401.4190,agrees
+V4641 Sgr,mass function,2.7 0.1,2.74 0.12,arXiv:astro-ph/0103045,agrees
+V4641 Sgr,mass ratio,0.63-0.70,1/(2.2 0.2),arXiv:1401.4190,differs: value from Orosz et al. 2001
+GRS 1124-684,companion speed km/s,407 3,406.8 2.7,arXiv:1501.00982,agrees
+GRS 1124-684,mass function,3.02 0.06,3.02 0.06,arXiv:1501.00982,agrees
+GRS 1124-684,mass ratio,0.079 0.007,0.079 0.007,arXiv:1501.00982,agrees
+GRS 1124-684,rotation km/s,85 3,85.0 2.6,arXiv:1501.00982,agrees
+GRS 1124-684,black hole mass,11.0 +2.1-1.4,11.0 +2.1-1.4,arXiv:1601.00616,agrees
+GRS 1124-684,inclination,43.2 +2.1-2.7,43.2 +2.1-2.7,arXiv:1601.00616,agrees
+GRS 1124-684,distance kpc,4.95 +0.69-0.65,4.95 +0.69-0.65,arXiv:1601.00616,agrees
+3A 1524-617,companion speed km/s,501 52,501 52,arXiv:2311.08480,agrees
+3A 1524-617,mass function,3 1,3.2 1.0,arXiv:2311.08480,agrees
+3A 1524-617,black hole mass,5.8 +3.0-2.4,5.8 +3.0-2.4,arXiv:2311.08480,agrees
+3A 1524-617,mass ratio,<=0.31,<=0.31,arXiv:2311.08480,agrees
+3A 1524-617,inclination,57 13,57 13,arXiv:2311.08480,agrees
+MAXI J1820+070,orbital period h,16.4518 0.0002,0.68549 d,arXiv:1907.00938,agrees
+MAXI J1820+070,companion speed km/s,418 4,417.7 3.9,arXiv:1907.00938,agrees
+MAXI J1820+070,mass function,5.2 0.2,5.18 0.15,arXiv:1907.00938,agrees
+MAXI J1820+070,mass ratio,0.07 0.01,0.072 0.012,arXiv:2003.02360,agrees
+MAXI J1820+070,rotation km/s,84 5,84 5,arXiv:2003.02360,agrees
+MAXI J1820+070,black hole mass,5.71-8.10,5.71-8.10 (version 1; version 2 has 5.73-8.34),arXiv:2003.02360,agrees
+GRO J0422+32,orbital period h,5.091850,0.2121600 d,arXiv:astro-ph/0308490,agrees
+GRO J0422+32,companion speed km/s,378 16,378 16,arXiv:astro-ph/0004235,agrees
+GRO J0422+32,mass function,1.19 0.02,1.191 0.021,arXiv:astro-ph/0004235,agrees
+XTE J1859+226,orbital period h,6.58 0.05,6.58 0.05,arXiv:1102.0654,agrees
+XTE J1859+226,companion speed km/s,541 70,541 70,arXiv:1102.0654,agrees
+XTE J1859+226,mass function,4.5 0.6,4.5 0.6,arXiv:1102.0654,agrees
+XTE J1859+226,black hole mass,>5.42,>5.42,arXiv:1102.0654,agrees
+XTE J1859+226,orbital period h,6.624 0.072,0.276 0.003 d,arXiv:2209.10395,agrees
+XTE J1859+226,companion speed km/s,562 40,562 40,arXiv:2209.10395,agrees
+XTE J1859+226,mass function,5 1,5.2 1.1,arXiv:2209.10395,agrees
+XTE J1859+226,black hole mass,8 2,7.8,arXiv:2209.10395,agrees
+XTE J1859+226,mass ratio,0.07 0.01,0.07 0.01,arXiv:2209.10395,agrees
+XTE J1859+226,inclination,67 4,66.6 4.3,arXiv:2209.10395,agrees

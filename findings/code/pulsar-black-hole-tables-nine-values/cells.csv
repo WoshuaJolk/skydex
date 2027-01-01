@@ -1,0 +1,10 @@
+pulsar,cluster,table,cell,unit,table_value,value_from_papers,slip_began_in,basis
+B1620-26,M4,Freire list,period derivative,1e-20,-5.4693,67.09,table,Thorsett et al. 1999: spin frequency 90.287332005426 Hz and its derivative -5.4693e-15 Hz/s; the list holds the frequency derivative
+J1835-3259B,NGC 6652,Freire list,period derivative,1e-20,6.65,4.342,table,Gautam et al. 2022: spin frequency 546.36058616286 Hz and its derivative -1.2962e-14 Hz/s; 6.65 is the paper's maximum intrinsic value
+J0514-4002E,NGC 1851,ATNF 2.9.0,frequency derivative F1,Hz/s,7.3e-26,-6.1727e-15,table,Barr et al. 2024: the second frequency derivative is 7.3e-26 Hz/s^2
+J1641+3627A,M13,ATNF 2.9.0,frequency derivative F1,Hz/s,6.75e-16,7.1851e-17,paper,Wang et al. 2020 table: 0.675e-15 Hz/s beside a period derivative of -7.3e-21; arXiv:2612.37356 gives 7.1851e-17
+J1748-2446aw,Terzan 5,ATNF 2.9.0,frequency derivative F1,Hz/s,-7.67252e-14,-7.67252e-15,paper,Padmanabh et al. 2024 table: -7.67252e-14 Hz/s beside a period derivative of 1.306465e-18
+J1701-3006E,M62,ATNF 2.9.0,orbit size A1,light-seconds,0.0573450,0.07015,paper,Vleeschower et al. 2024 table: mass function 1.47578e-5; Lynch et al. 2012 give 0.0701589; 0.0573449 belongs to M62 F
+V4641 Sgr,,BlackCAT,mass ratio q = M2/M1,,0.63-0.70,0.45 (0.42-0.50),table,MacDonald et al. 2014 is named and prints M1/M2 = 2.2 +- 0.2; 0.63-0.70 is 1/(1.50 +- 0.08) of Orosz et al. 2001
+Swift J1753.5-0127,,BlackCAT,companion speed K2 (Shaw et al. 2016),km/s,692 +- 36,lower limit 692 +- 20,table,Shaw et al. 2016; the 36 belongs to 820 +- 36 of Yanes-Rizo et al. 2025 one line above
+Swift J1753.5-0127,,BlackCAT,black hole mass (Shaw et al. 2016),solar masses,7.4 +- 1.2,>7.4 +- 1.2,table,Shaw et al. 2016 abstract and conclusions
