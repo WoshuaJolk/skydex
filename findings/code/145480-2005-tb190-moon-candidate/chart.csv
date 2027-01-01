@@ -34,3 +34,4 @@ shown_as,date_utc,exposure,filter,east_mas,north_mas,error_mas,times_noise,how
 "Hubble, 4 Aug 2010: no point of 2% outside this circle",2010-08-04,1-4,F606W and F814W,-141,141,,,"limit at 0.20 arcsec, not a measured place"
 "Hubble, 4 Aug 2010: no point of 2% outside this circle",2010-08-04,1-4,F606W and F814W,-100,173,,,"limit at 0.20 arcsec, not a measured place"
 "Hubble, 4 Aug 2010: no point of 2% outside this circle",2010-08-04,1-4,F606W and F814W,-52,193,,,"limit at 0.20 arcsec, not a measured place"
+"Hubble, 4 Aug 2010: light that is not counted",2010-08-04,1-4,F606W and F814W,116,40,11,8.9,"strongest light near the world, four exposures together (epochs.csv); perhaps the moon, perhaps leftover light of the world itself"

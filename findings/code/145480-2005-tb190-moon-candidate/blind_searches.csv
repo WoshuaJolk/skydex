@@ -1,0 +1,23 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Twenty searches of 29 December 2026, each with its own program, all from the same tables of pixels. All worlds, (145480) 2005 TB190 among them, had numbers instead of names.
+# Each line: the strongest light beside this world, how far that is from the place in epochs.csv, and how many of the other worlds show light as strong or stronger. The counts do not cover every world searched; with all of them, no share would rise by more than a few points. The names were opened afterwards; known pairs as in Johnston's list of 24 December 2026.
+pictures,search,distance_arcsec,angle_deg,share_percent,off_the_place_in_epochs_csv_arcsec,other_worlds,as_strong_or_stronger,of_these_known_pairs,of_these_other_candidates,of_these_disturbed_pictures,other_worlds_without_known_pairs_candidate_disturbed,note
+"Webb, November 2022",1,0.211,327,2.3,0.05,69,18,9,1,2,50,
+"Webb, November 2022",2,0.251,324,2.5,0.009,50,8,5,1,0,38,
+"Webb, November 2022",3,0.24,324,2.4,0.02,40,6,5,0,0,33,
+"Webb, November 2022",4,0.253,326,2.8,0.009,79,11,9,1,1,58,
+"Webb, November 2022",5,0.244,325,2.4,0.016,36,6,3,0,0,30,
+"Webb, November 2022",6,0.254,325,1.9,0.007,41,6,4,0,1,32,
+"Webb, November 2022",7,0.258,325,2.2,0.006,66,14,8,1,2,48,
+"Webb, November 2022",8,0.251,325,2.0,0.009,50,9,5,1,0,38,
+"Webb, November 2022",9,0.275,325,1.9,0.016,53,5,4,1,0,40,
+"Webb, November 2022",10,0.244,325,2.1,0.016,46,4,4,0,0,35,
+"Hubble, May 2008",1,0.191,145,2.0,0.002,128,27,15,0,0,110,
+"Hubble, May 2008",2,0.044,244,10.2,0.205,42,13,8,0,0,33,the strongest light stands elsewhere
+"Hubble, May 2008",3,,,,,,,,,,,this world was not among those searched
+"Hubble, May 2008",4,0.195,145,1.9,0.002,128,27,14,0,0,112,
+"Hubble, May 2008",5,,,,,,,,,,,this world was not among those searched
+"Hubble, May 2008",6,0.193,144,1.9,0.002,67,16,9,0,0,58,
+"Hubble, May 2008",7,0.023,215,27.9,0.187,81,14,4,0,0,74,the strongest light stands elsewhere
+"Hubble, May 2008",8,0.192,145,1.7,0.002,42,16,9,0,0,33,
+"Hubble, May 2008",9,0.19,146,1.6,0.006,67,15,9,0,0,58,
+"Hubble, May 2008",10,,,,,,,,,,,this world was not among those searched

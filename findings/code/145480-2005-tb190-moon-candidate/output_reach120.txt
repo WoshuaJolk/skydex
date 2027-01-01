@@ -1,0 +1,99 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Printed by measure_moon.py on 1 January 2027, with one change: find_world looks within 120 pixels of the aim instead of 60.
+The two Hubble parts of measure_moon.py again. With 60 pixels, as in output.txt, the program misses the world in 28 of its 109 visits to other worlds; with 120 it finds them all. The table at the end of each part holds the numbers that the program writes into controls.csv.
+
+======================================================================================================================
+
+Hubble, WFPC2/PC1, program 11113, 05 May 2008. Other worlds: 49; controls: 21 of them.
+Strongest point left over between 0.09 and 0.32 arcsec from our world:
+  picture                      UTC       arcsec east, north      arcsec  angle  % of light     mag fainter     signal/noise
+  u9yz3001m                    23:27:27  +0.103 -0.154 +-0.017   0.185  146   2.18 +-0.61   4.15 +-0.30     4.6
+  u9yz3002m                    23:36:27  +0.126 -0.141 +-0.017   0.189  138   2.53 +-0.61   3.99 +-0.26     4.8
+  u9yz3003m                    23:45:27  +0.109 -0.146 +-0.017   0.182  143   1.69 +-0.61   4.43 +-0.39     2.7
+  u9yz3004m                    23:54:27  +0.110 -0.170 +-0.017   0.203  147   2.64 +-0.61   3.95 +-0.25     4.7
+  all together                 23:40:57  +0.110 -0.157 +-0.007   0.191  145   2.19 +-0.25   4.15 +-0.12     6.5
+  In each color, all pictures together:
+    F606W          +0.110 -0.157   distance 0.191 arcsec, 2.19 % of the light, 4.15 magnitudes fainter
+  From picture to picture the place changes by 0.011 arcsec (scatter per axis). Against the stars the world moved by 0.90 arcsec from the first to the last picture, as seen from the center of the Earth (Hubble's own orbit changes this by some tenths).
+  Errors come from 64 artificial points at about the same distance, one picture each: 0 lost, the others found with 127 % of their light (this loss is corrected above).
+Controls, treated in the same way:
+  Same offset in the camera: the other worlds show +0.18 % of their light on average, scatter 0.38 %, highest 1.27 % (05CA79); ours, measured the same way, 2.80 %.
+  Strongest false point anywhere in the ring: signal/noise 2.4 in the middle world, highest 6.8 (40314), 6.4 (05CA79), 5.2 (07UM126), 5.2 (145451); ours 6.5.
+  Other worlds with a false point as strong as ours: 1 of 21. (All strengths are divided by 1.50, the usual scatter in the rings of the other worlds.)
+
+  All controls: world; electrons per picture; strongest point left over: signal/noise, % of the light (not corrected for the loss), arcsec from the world
+  (145480) 2005 TB190, our world       6010    6.5     2.80   0.19
+  145451                              22764    5.2     2.57   0.10
+  145453                              21007    1.9     0.22   0.33
+  95626                               18646    2.9     2.37   0.07
+  32532                               16550    4.1     2.29   0.08
+  05CB79                              10769    2.6     1.58   0.10
+  07UM126                             10345    5.2     4.14   0.08
+  07JK43                               8683    3.8     3.36   0.10
+  05CA79                               5897    6.4     7.16   0.09
+  26181                                7168    2.4     3.50   0.07
+  03WU172                              6173    2.2     0.82   0.27
+  05RS43                               6165    1.7     0.63   0.24
+  07RH283                              6242    1.8     0.71   0.17
+  78799                                5811    2.2     0.86   0.18
+  40314                                5891    6.8    10.38   0.07
+  127546                               5392    1.4     0.99   0.12
+  120181                               3840    2.0     2.18   0.12
+  05RO43                               4203    2.4     5.09   0.07
+  03UT292                              3823    2.0     1.07   0.21
+  15875                                3388    2.4     1.70   0.27
+  119878                               3422    2.3     2.96   0.12
+  04PT107                              3055    3.6     2.39   0.18
+
+======================================================================================================================
+
+Hubble, WFC3/UVIS, program 11644, 04 August 2010. Other worlds: 60; controls: 24 of them.
+Strongest point left over between 0.09 and 0.32 arcsec from our world (not counted: this close to the world it cannot be told from leftovers of the image):
+  picture                      UTC       arcsec east, north      arcsec  angle  % of light     mag fainter     signal/noise
+  ib2k23qtq                    23:49:39  +0.118 +0.034 +-0.020   0.123   74   1.39 +-0.59   4.64 +-0.46     4.3
+  ib2k23quq                    23:53:05  +0.087 +0.083 +-0.020   0.121   46   2.29 +-0.59   4.10 +-0.28     4.9
+  ib2k23qvq                    23:57:08  +0.109 +0.025 +-0.020   0.111   77   1.68 +-0.59   4.43 +-0.38     4.4
+  ib2k23qwq                    00:00:34  +0.121 +0.044 +-0.020   0.129   70   1.71 +-0.59   4.42 +-0.38     3.9
+  all together                 23:55:07  +0.119 +0.037 +-0.011   0.125   73   1.48 +-0.42   4.57 +-0.31     7.2
+  In each color, all pictures together:
+    F606W          +0.114 +0.031   distance 0.118 arcsec, 1.51 % of the light, 4.55 magnitudes fainter
+    F814W          +0.120 +0.047   distance 0.129 arcsec, 1.71 % of the light, 4.42 magnitudes fainter
+  From picture to picture the place changes by 0.021 arcsec (scatter per axis). Against the stars the world moved by 0.40 arcsec from the first to the last picture, as seen from the center of the Earth (Hubble's own orbit changes this by some tenths).
+  Errors come from 64 artificial points at about the same distance, one picture each: 0 lost, the others found with 131 % of their light (this loss is corrected above).
+Controls, treated in the same way:
+  Same offset in the camera: the other worlds show -0.11 % of their light on average, scatter 0.49 %, highest 1.10 % (2007JK43); ours, measured the same way, 1.89 %.
+  Strongest false point anywhere in the ring: signal/noise 2.8 in the middle world, highest 9.9 (2005RN43), 9.3 (2002GO9), 5.0 (2003WU172), 4.8 (2005RO43); ours 7.0.
+  Other worlds with a false point as strong as ours: 2 of 24. (All strengths are divided by 1.24, the usual scatter in the rings of the other worlds.)
+What these pictures would show: 8 artificial points with 2 % of the light at each distance. Seen = signal/noise of 5 or more within 0.03 arcsec of the place.
+  0.10 arcsec: 6 of 8 seen, signal/noise  7.4 (2.0 to 8.8). Strongest light that our pictures really show at this distance: 6.2
+  0.13 arcsec: 7 of 8 seen, signal/noise  8.3 (4.1 to 10.0). Strongest light that our pictures really show at this distance: 6.8
+  0.16 arcsec: 8 of 8 seen, signal/noise 10.4 (5.2 to 11.8). Strongest light that our pictures really show at this distance: 5.1
+  0.20 arcsec: 8 of 8 seen, signal/noise 10.6 (8.3 to 13.0). Strongest light that our pictures really show at this distance: 3.3
+  0.25 arcsec: 8 of 8 seen, signal/noise 11.8 (9.5 to 13.7). Strongest light that our pictures really show at this distance: 1.8
+  0.30 arcsec: 8 of 8 seen, signal/noise 11.3 (8.6 to 12.7). Strongest light that our pictures really show at this distance: 1.5
+
+  All controls: world; electrons per picture; strongest point left over: signal/noise, % of the light (not corrected for the loss), arcsec from the world
+  (145480) 2005 TB190, our world       8926    7.0     1.89   0.12
+  2005RN43                            26027    9.9     1.81   0.12
+  2004GV9                             24190    3.3     0.18   0.33
+  2007JG43                            10514    2.0     0.95   0.09
+  2007JK43                             9213    4.5     1.96   0.09
+  2002GO9                             10851    9.3     2.24   0.34
+  2005CA79                             9489    2.3     0.32   0.30
+  2003WU172                            8985    5.0     1.83   0.11
+  2007RH283                            7889    2.1     0.34   0.26
+  2003UZ117                            7670    3.1     0.92   0.15
+  1999KR16                             7587    2.8     1.00   0.10
+  2005RS43                             6028    2.9     0.62   0.34
+  2005RO43                             6636    4.8     2.18   0.10
+  2006SQ372                            5429    3.8     1.88   0.13
+  1999TD10                             4687    2.3     0.63   0.23
+  2001SQ73                             4712    1.8     0.48   0.33
+  2005VJ119                            4249    2.8     1.45   0.12
+  2001YJ140                            4020    2.2     0.68   0.27
+  2001CZ31                             3931    1.9     0.67   0.18
+  2004XR190                            4027    2.8     1.38   0.13
+  2003FF128                            3738    2.7     0.95   0.34
+  1999UG5                              3517    2.4     1.17   0.14
+  2006QP180                            2884    2.7     1.92   0.11
+  1998TF35                             3600    1.8     0.68   0.19
+  2005GE187                            3245    3.3     1.65   0.17
