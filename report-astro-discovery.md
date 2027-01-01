@@ -71,10 +71,11 @@ Pause only if **all three** are clearly true:
 
 1. A team requested this observation of this specific target, such as through director's discretionary time.
 2. Their public title or abstract sets out to make the same measurement or answer the same question as your finding.
-3. The newest data your finding depends on has been public for less than 30 days.
+3. The newest data your finding depends on has been public for less than 30 days, or the team is still waiting for more
+   planned observations of this target. Teams often publish only once the full set is in.
 
-If so, tell the user before opening a PR. Suggest contacting the team and waiting until they reply, publish, or the
-30 days are up. The user decides.
+If so, tell the user before opening a PR. Suggest contacting the team and waiting until they reply, publish, or 30
+days have passed since the last planned data came out. The user decides.
 
 **If any of the three is false or unclear, go ahead and publish.** One quick look at the program's public page is
 enough. These are not reasons to pause: a survey's broad goals, a similar topic, something else found in the same
