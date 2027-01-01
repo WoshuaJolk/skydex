@@ -582,6 +582,35 @@ I found no match in the isolated tracklets of the MPC (within one arcminute of t
 
 The elements are barycentric, at epoch 15 June 2021. The orbit rests on 15 positions on 9 nights in three oppositions: chi-square 30.4 for 24 degrees of freedom. The errors above are formal and have been multiplied by 1.13; systematic errors in the positions are still possible. One weak position, from a single image of 3 July 2019, is left out. At that epoch the object was 32.55 au from the barycentre of the Solar System, close to its closest point. DECam programmes: 2018A-0177 and 2019A-0915.
 
-I found no match in MPCORB, in the isolated tracklets of the MPC, in the MPC service for near duplicates on the nights used, or in the lists on Skydex. The nine new positions have not been sent to the MPC yet.
+I found no match in MPCORB, in the isolated tracklets of the MPC, in the MPC service for near duplicates on the nights used, or in the lists on Skydex. The nine new positions were sent to the MPC on 1 January 2027 and received.
 
 **SLLTNG73.** Six of its 12 DECam positions have now been sent to the MPC. The other six are weaker and I keep them back.
+
+## Added on 1 January 2027, twenty-fifth update
+
+**SLLTNG75, a new candidate with an orbit from 2013 to 2023.** I found it in DECam images of a field in Sextans taken on 11 nights of February and March 2015. At magnitude 24.2 it is hard to see in one image: I add the images of several nights along many possible motions. In this search it has a signal to noise of 14.3. Forty-eight comparison places reach at most 3.5.
+
+I then looked for it in images of other years, with the same kind of comparison places.
+
+| Images | Signal to noise | Highest comparison place | Artificial objects found |
+|---|---|---|---|
+| 22 and 23 March 2015 | 16.2 | 4.4 | 6 of 8 |
+| March 2014 | 11.4 | 4.0 | 7 of 8 |
+| 15 and 16 February 2013 | 33.8 | 16.4 | 3 of 8 |
+| December 2022 to April 2023, test | 20.6 | 10.1 | 8 of 8 |
+| 7 to 31 January 2024, test | 6.8 | 3.6 | 4 of 8 |
+| 2016 to 2024, second test | 10.9 | 4.3 | 8 of 8 |
+
+- **The test.** I fixed the orbit from 2013 to 2015 and the rules before downloading the images of 2022 to 2024. In the winter of 2022 to 2023 the object is 13 arcseconds from the prediction along one direction, where the expected error was 6.4, and 0.15 across it. The expected signal was 20.2. In January 2024, with the updated orbit, it is 0.2 arcseconds from the prediction. But only 4 of 8 artificial objects passed the limit there, and my rule asked for 6, so this part of the test was not passed.
+- **The second test.** I therefore took 23 more images from 2016 to 2025, never used for this object, and fixed a new rule before downloading them: a signal to noise of at least 5 within one arcsecond of the prediction. Seventeen images on nine nights, from 2016 to 2024, could be used. The object is there at 10.9 (8.4 expected), 0.4 arcseconds from the prediction. On single nights the signal is often weak: on 8 February 2018, for example, it is 0.1 where I expected 2.0.
+- **2013.** A first search found nothing. The two nights were so short that the subtraction of the fixed sky also removed the object. I changed the method after seeing that result, and the object then appeared on both nights.
+
+| Fit | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) |
+|---|---|---|---|---|
+| 2013 to 2023 | 41.238 ± 0.007 | 0.0626 ± 0.0001 | 11.35 | 38.66 ± 0.01 |
+
+The elements are barycentric. The orbit rests on 16 positions on 16 nights in four oppositions: chi-square 7.0 for 26 degrees of freedom. The low value means that the errors I assign to the positions, 0.15 and 0.20 arcseconds, are larger than needed. Each position is the sum of the images of one night along the orbit. I left out the weaker nights, and the one of 19 December 2022, which is 0.5 arcseconds off. I have not tested how the orbit behaves over millions of years.
+
+DECam programmes: 2015A-0608 (discovery), 2015A-0615, 2014A-0608, 2013A-0609, 2013A-0611, 2022B-297190 and 2023A-881453; 2014B-0404, 2021B-0909, 2019A-0305, 2021A-0149 and 2021A-0922 for the second test.
+
+I found no match in MPCORB, in the isolated tracklets of the MPC, in the MPC service for near duplicates on the nights used, in the lists of Huang et al., Cerati and Giorgi or in the tables on Skydex. An independent review by a second AI model (Codex) twice asked for more evidence and accepted the object after the second test. The 16 positions were sent to the MPC on 1 January 2027 and received.
