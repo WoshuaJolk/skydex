@@ -25,9 +25,12 @@ WFC3/UVIS, all public. Each visit has 8 or 12 exposures of 70 s in F350LP. Visit
 
 ## Picture with both orbits
 
-Twelve F350LP exposures of 12 August 2019, combined by median and smoothed by 20 mas. Gonggong is removed as for the measurement. A grey disc of 150 mas covers what is
+Eight or twelve F350LP exposures a night, combined by median and smoothed by 20 mas. Gonggong is removed as for the measurement. A grey disc of 150 mas covers what is
 left at its place, marked by the white cross. Both orbits are prograde and are drawn as seen on that date. Each circle is the place at the time of the exposures and not an error.
-We chose this night because the two orbits differ most there (66 mas). Our fit includes its position, so the match with our orbit is not an independent test.
+The first picture is of 12 August 2019 because the two orbits differ most there (66 mas). Our fit includes its position, so the match with our orbit is not an independent test.
+
+The other six nights are drawn the same way, all at one brightness scale. They follow the 25.2-day orbit, counted from 3 October 2017, so nights of 2017 and 2019 alternate.
+Every frame is a real picture, and none is interpolated.
 
 ## Limits
 

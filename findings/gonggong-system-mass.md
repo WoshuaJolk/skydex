@@ -17,18 +17,33 @@ affiliation: "Independent researcher"
 discovered_date: "2027-01-01"
 viewer: data-plot
 images:
-  cutout: findings/assets/gonggong-system-mass/2019-08-12-orbits.webp
-  cutout_label: "Xiangliu on 2019-08-12, Gonggong's light removed. Blue: our orbit. Orange: 2019 orbit. Circles: predicted places"
+  cutout: findings/assets/gonggong-system-mass/orbit-2019-08-12.webp
+  cutout_label: "Xiangliu on 2019-08-12, Gonggong's light removed. Red: our orbit. Blue: 2019 orbit. Circles: predicted places"
   cutouts:
-    - src: findings/assets/gonggong-system-mass/2019-08-12-orbits.webp
-      label: "Xiangliu on 2019-08-12, Gonggong's light removed. Blue: our orbit. Orange: 2019 orbit. Circles: predicted places"
+    - src: findings/assets/gonggong-system-mass/orbit-2019-08-12.webp
+      label: "Day 22 of the 25-day orbit · 2019-08-12 · red: our orbit, blue: 2019 orbit"
       crosshair: false
-    - src: findings/assets/gonggong-system-mass/2019-07-30-close.webp
-      label: "Gonggong, with faint Xiangliu 0.5 arcsec below it, on 2019-07-30"
+    - src: findings/assets/gonggong-system-mass/orbit-2017-10-03.webp
+      label: "Day 0 of the 25-day orbit · 2017-10-03 · red: our orbit, blue: 2019 orbit"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/orbit-2019-07-24.webp
+      label: "Day 3 of the 25-day orbit · 2019-07-24 · red: our orbit, blue: 2019 orbit"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/orbit-2017-10-11.webp
+      label: "Day 8 of the 25-day orbit · 2017-10-11 · red: our orbit, blue: 2019 orbit"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/orbit-2019-07-30.webp
+      label: "Day 9 of the 25-day orbit · 2019-07-30 · red: our orbit, blue: 2019 orbit"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/orbit-2017-12-05.webp
+      label: "Day 12 of the 25-day orbit · 2017-12-05 · red: our orbit, blue: 2019 orbit"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/orbit-2017-10-18.webp
+      label: "Day 15 of the 25-day orbit · 2017-10-18 · red: our orbit, blue: 2019 orbit"
       crosshair: false
   crosshair: false
-  fov_arcsec: 1.2
-  scale_label: "Hubble F350LP, 1.2 arcsec field, north up, east left"
+  fov_arcsec: 1.8
+  scale_label: "Hubble F350LP, 1.8 arcsec field, north up, east left"
 coords:
   ra_deg: 336.54915
   dec_deg: -11.85307
@@ -146,3 +161,4 @@ We invite an independent audit of the Hubble astrometry, particularly the differ
 ## Corrections
 - 2027-01-01: Added the light lost in our fit to the brightness comparison. The notes had put this loss at 0.25 magnitudes at most, from artificial moons brighter than Xiangliu. At its real brightness the loss reaches 0.33 magnitudes. The largest difference is now rounded to 0.75, not 0.74. Positions, orbit and mass are unchanged.
 - 2027-01-01: Added a picture with both orbits and brought the earlier one to the same scale.
+- 2027-01-01: Extended it to all seven nights, in the order of the orbit and not of the dates. The colours now match the chart. The picture of 30 July 2019 without orbits was removed.
