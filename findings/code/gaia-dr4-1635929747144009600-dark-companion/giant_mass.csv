@@ -1,0 +1,6 @@
+route,giant,error_down,error_up,note
+adopted,1.03,0.08,0.155,"gravity of the APOGEE spectrum and radius, old enough to be a giant; upper error widened for the temperature"
+APOGEE gravity and radius,0.84,0.13,0.17,"gravity 3.36 +- 0.08, radius 3.11 +- 0.06 solar radii"
+"Gaia DR4 gravity, recalibrated, and radius",1.06,0.28,0.39,gravity 3.42 +- 0.15
+"stellar models: temperature, brightness, metals",1.24,0.12,0.13,"temperature 5002 K, [Fe/H] 0.14"
+"temperature, gravity, metals and models, no distance",1.39,0.19,0.18,
