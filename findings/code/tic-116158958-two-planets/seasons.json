@@ -1,0 +1,115 @@
+{
+ "all seasons": {
+  "strength": 13.03,
+  "period_d": 17.75303,
+  "mid_time_btjd": 2694.015,
+  "change_minutes_per_orbit2": -0.1086,
+  "each_orbit_longer_by_seconds": -13.0,
+  "sigma_without_cap": 16.46,
+  "depth_ppm": [
+   1753,
+   106
+  ],
+  "chi2_of_single_depths": [
+   11.5,
+   8
+  ],
+  "dips": [
+   [
+    -39,
+    2001.532,
+    4.9
+   ],
+   [
+    -38,
+    2019.291,
+    3.2
+   ],
+   [
+    -16,
+    2409.947,
+    8.6
+   ],
+   [
+    2,
+    2729.521,
+    8.6
+   ],
+   [
+    3,
+    2747.274,
+    3.6
+   ],
+   [
+    4,
+    2765.026,
+    3.4
+   ],
+   [
+    43,
+    3457.256,
+    4.1
+   ],
+   [
+    44,
+    3475.003,
+    5.5
+   ],
+   [
+    45,
+    3492.749,
+    5.4
+   ]
+  ]
+ },
+ "2020 (sectors 25 and 26)": {
+  "strength_of_the_other_three": 11.8,
+  "period_d": 17.7544,
+  "mid_time_btjd": 2694.015,
+  "change_minutes_per_orbit2": -0.153,
+  "predicted_btjd": [
+   2001.43,
+   2019.2
+  ],
+  "sigma_exactly_there": -2.6
+ },
+ "2021 (sector 40)": {
+  "strength_of_the_other_three": 12.04,
+  "period_d": 17.753,
+  "mid_time_btjd": 2694.015,
+  "change_minutes_per_orbit2": -0.109,
+  "predicted_btjd": [
+   2409.95
+  ],
+  "sigma_exactly_there": 8.6
+ },
+ "2022 (sectors 52 and 53)": {
+  "strength_of_the_other_three": 11.09,
+  "period_d": 17.7529,
+  "mid_time_btjd": 2694.029,
+  "change_minutes_per_orbit2": -0.119,
+  "predicted_btjd": [
+   2729.53,
+   2747.29,
+   2765.04
+  ],
+  "sigma_exactly_there": 8.8
+ },
+ "2024 (sectors 79 and 80)": {
+  "strength_of_the_other_three": 10.44,
+  "period_d": 17.7559,
+  "mid_time_btjd": 2694.008,
+  "change_minutes_per_orbit2": 0.0,
+  "predicted_btjd": [
+   3457.51,
+   3475.27,
+   3493.02
+  ],
+  "sigma_exactly_there": -1.0
+ },
+ "all four predictions together": {
+  "sigma_exactly_there": 6.99,
+  "share_of_400_random_shifts_as_strong": 0.0,
+  "strongest_random_shift": 2.92
+ }
+}

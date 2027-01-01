@@ -1,0 +1,38 @@
+[
+ {
+  "strength": 12.96,
+  "range_days": [
+   8.0,
+   30.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 1.08e-15,
+  "draws": 180,
+  "expected_chance_signals_per_star": 1.53e-15,
+  "upper_95": 2.44e-15,
+  "expected_in_61798_stars": 9.42e-11,
+  "upper_95_in_61798_stars": 1.51e-10,
+  "share_of_strongest_period": 0.291,
+  "seconds": 169,
+  "note": "for one clock; times 49 if the period may change steadily (8 hours between middle and ends, steps of 20 minutes), times 2401 if every year may be shifted on its own by up to 8 hours"
+ },
+ {
+  "strength": 12.96,
+  "range_days": [
+   8.0,
+   30.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.0,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.0,
+  "upper_95": 0.0,
+  "expected_in_61798_stars": 0.0,
+  "upper_95_in_61798_stars": 0.0,
+  "share_of_strongest_period": 0,
+  "seconds": 301,
+  "note": "for one clock; times 49 if the period may change steadily (8 hours between middle and ends, steps of 20 minutes), times 2401 if every year may be shifted on its own by up to 8 hours"
+ }
+]
