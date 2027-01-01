@@ -1,0 +1,11 @@
+simulated data sets 24 controls 4320 Quaoar controls 3000
+strongest moonless peak per set: mean 3.54 max 4.90; Gumbel .9995 5.98; Quaoar max 4.38
+TA TB 1.77 5.99
+
+Quaoar nulls 3000 SA,SB .99 [-0.33908705  4.37895823] .999 [1.30632351 4.37895823]
+simulated nulls 4320 SA,SB .99 [0.02137589 4.89616083] .999 [2.03186559 4.89616083] max [3.89522266 5.         4.89616083 2.        ]
+sim false: A 3, B 0, either 3 of 4320
+quaoar false: A 2, B 0, either 2 of 3000
+thresholds used 1.77 5.99
+mag 5.0 n 96: door A 0.78, door B any 0.66, B with 2+ visits 0.60, RECOVERED 0.88 +- 0.03, recovered or seen once 0.90; recovered by median sep <.15/.15-.25/>.25 [(11, 0.55), (41, 0.93), (44, 0.91)]
+mag 5.6 n 192: door A 0.48, door B any 0.20, B with 2+ visits 0.16, RECOVERED 0.50 +- 0.04, recovered or seen once 0.51; recovered by median sep <.15/.15-.25/>.25 [(25, 0.04), (92, 0.43), (75, 0.73)]
