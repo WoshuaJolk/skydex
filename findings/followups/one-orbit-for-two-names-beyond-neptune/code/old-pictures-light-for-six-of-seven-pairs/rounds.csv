@@ -1,0 +1,92 @@
+round,series,group,first,second,place,answer,circle_arcsec,planted_east,planted_north,said_east,said_north
+1,01,joined by the Center,2003 QP91,2013 RW155,empty,nothing,,,,,
+1,02,joined by the Center,2004 DG64,2016 GJ367,empty,nothing,,,,,
+1,03,counted,2011 HL103,2025 NS548,foretold,nothing,,,,,
+1,04,counted,2016 FY59,2026 EK124,empty,nothing,,,,,
+1,05,counted,2015 FF490,2026 DX90,empty,nothing,,,,,
+1,06,counted,2016 FR203,2026 GY131,foretold,light,,,,,
+1,07,joined by the Center,2015 PY330,2025 NT191,empty,unclear,,,,,
+1,08,counted,2016 FY59,2026 EK124,foretold,unclear,,,,,
+1,09,joined by the Center,2004 DG64,2016 GJ367,foretold,light,,,,,
+1,10,counted,2015 KY178,2025 MZ391,empty,nothing,,,,,
+1,11,counted,2003 GM53,2026 GT27,empty,nothing,,,,,
+1,12,counted,2011 HL103,2025 NS548,empty,nothing,,,,,
+1,13,joined by the Center,2003 QP91,2013 RW155,empty,nothing,,,,,
+1,14,joined by the Center,2003 FJ127,2023 FM57,empty,nothing,,,,,
+1,15,counted,2003 GM53,2026 GT27,empty,nothing,,,,,
+1,16,joined by the Center,2014 DM206,2026 EW122,empty,nothing,,,,,
+1,17,joined by the Center,2004 DG64,2016 GJ367,empty,nothing,,,,,
+1,18,counted,2015 FF490,2026 DX90,empty,nothing,,,,,
+1,19,joined by the Center,2003 QP91,2013 RW155,foretold,light,,,,,
+1,20,weaker,2019 GR140,2026 EV125,empty,nothing,,,,,
+1,21,joined by the Center,2015 PY330,2025 NT191,foretold,light,,,,,
+1,22,counted,2015 FF490,2026 DX90,foretold,light,,,,,
+1,23,counted,2003 GM53,2026 GT27,foretold,light,,,,,
+1,24,counted,2016 FR203,2026 GY131,empty,nothing,,,,,
+1,25,joined by the Center,2001 QS297,2025 ND194,empty,nothing,,,,,
+1,26,joined by the Center,2015 PY330,2025 NT191,empty,unclear,,,,,
+1,27,joined by the Center,2001 QS297,2025 ND194,empty,nothing,,,,,
+1,28,joined by the Center,2001 QS297,2025 ND194,foretold,unclear,,,,,
+1,29,counted,2016 FR203,2026 GY131,empty,nothing,,,,,
+1,30,joined by the Center,2003 FJ127,2023 FM57,foretold,light,,,,,
+1,31,counted,2015 KY178,2025 MZ391,foretold,nothing,,,,,
+1,32,counted,2011 HL103,2025 NS548,empty,nothing,,,,,
+1,33,weaker,2019 GR140,2026 EV125,empty,nothing,,,,,
+1,34,counted,2015 KY178,2025 MZ391,empty,nothing,,,,,
+1,35,counted,2016 FY59,2026 EK124,empty,nothing,,,,,
+1,36,joined by the Center,2003 FJ127,2023 FM57,empty,nothing,,,,,
+1,37,weaker,2019 GR140,2026 EV125,foretold,light,,,,,
+1,38,joined by the Center,2014 DM206,2026 EW122,empty,nothing,,,,,
+1,39,joined by the Center,2014 DM206,2026 EW122,foretold,light,,,,,
+2,01,counted,2016 FR203,2026 GY131,empty,nothing,1.5,,,,
+2,02,joined by the Center,2003 QP91,2013 RW155,empty,nothing,1.5,,,,
+2,03,counted,2016 FY59,2026 EK124,planted,light,4.28,2.45,-0.32,2.4,-0.3
+2,04,counted,2011 KW48,2025 NR547,planted,light,4.28,-0.19,0.37,-0.2,0.2
+2,05,joined by the Center,2001 QS297,2025 ND194,foretold,light,6.42,,,1.5,0.6
+2,06,counted,2015 KY178,2025 MZ391,foretold,nothing,1.5,,,,
+2,07,counted,2003 GM53,2026 GT27,empty,nothing,7.0,,,,
+2,08,counted,2011 KW48,2025 NR547,foretold,light,4.28,,,1.2,-0.1
+2,09,weaker,2019 GR140,2026 EV125,foretold,light,7.28,,,0.8,-0.4
+2,10,joined by the Center,2004 DG64,2016 GJ367,empty,unclear,4.5,,,2.8,-0.3
+2,11,counted,2003 GM53,2026 GT27,planted,light,7.0,-0.88,-1.8,-0.7,-1.9
+2,12,counted,2016 FY59,2026 EK124,empty,unclear,4.28,,,,
+2,13,joined by the Center,2004 DG64,2016 GJ367,empty,unclear,4.5,,,-0.5,-0.3
+2,14,counted,2016 FR203,2026 GY131,foretold,light,1.5,,,0.3,-0.3
+2,15,weaker,2019 GR140,2026 EV125,empty,nothing,7.28,,,,
+2,16,joined by the Center,2001 QS297,2025 ND194,empty,nothing,6.42,,,,
+2,17,joined by the Center,2014 DM206,2026 EW122,foretold,light,1.5,,,-0.6,0.2
+2,18,counted,2015 FF490,2026 DX90,empty,nothing,1.5,,,,
+2,19,joined by the Center,2004 DG64,2016 GJ367,planted,light,4.5,-0.65,0.35,-0.5,0.3
+2,20,joined by the Center,2003 FJ127,2023 FM57,empty,nothing,2.23,,,,
+2,21,counted,2016 FR203,2026 GY131,empty,nothing,1.5,,,,
+2,22,counted,2011 KW48,2025 NR547,empty,nothing,4.28,,,,
+2,23,counted,2011 KW48,2025 NR547,empty,nothing,4.28,,,,
+2,24,weaker,2019 GR140,2026 EV125,empty,nothing,7.28,,,,
+2,25,joined by the Center,2001 QS297,2025 ND194,empty,nothing,6.42,,,,
+2,26,counted,2015 KY178,2025 MZ391,empty,nothing,1.5,,,,
+2,27,joined by the Center,2003 FJ127,2023 FM57,planted,light,2.23,0.67,-0.88,0.7,-1.0
+2,28,counted,2016 FY59,2026 EK124,foretold,light,4.28,,,1.1,-0.2
+2,29,joined by the Center,2014 DM206,2026 EW122,empty,nothing,1.5,,,,
+2,30,joined by the Center,2001 QS297,2025 ND194,planted,light,6.42,2.07,-0.09,2.0,0.1
+2,31,joined by the Center,2014 DM206,2026 EW122,planted,light,1.5,-0.05,0.06,-0.1,0.1
+2,32,weaker,2019 GR140,2026 EV125,planted,light,7.28,0.18,0.41,0.3,0.4
+2,33,counted,2003 GM53,2026 GT27,empty,nothing,7.0,,,,
+2,34,counted,2011 HL103,2025 NS548,planted,light,3.0,0.12,-0.44,0.1,-0.4
+2,35,counted,2015 FF490,2026 DX90,planted,light,1.5,-0.11,0.04,-0.1,0.2
+2,36,counted,2016 FY59,2026 EK124,empty,nothing,4.28,,,,
+2,37,counted,2015 KY178,2025 MZ391,planted,light,1.5,0.04,-0.75,0.1,-0.5
+2,38,joined by the Center,2003 FJ127,2023 FM57,empty,nothing,2.23,,,,
+2,39,joined by the Center,2003 FJ127,2023 FM57,foretold,light,2.23,,,0.8,0.1
+2,40,joined by the Center,2014 DM206,2026 EW122,empty,nothing,1.5,,,,
+2,41,counted,2015 FF490,2026 DX90,foretold,light,1.5,,,0.3,-0.1
+2,42,counted,2015 KY178,2025 MZ391,empty,nothing,1.5,,,,
+2,43,counted,2015 FF490,2026 DX90,empty,nothing,1.5,,,,
+2,44,joined by the Center,2003 QP91,2013 RW155,planted,light,1.5,0.01,-0.22,0.0,0.0
+2,45,counted,2011 HL103,2025 NS548,empty,nothing,3.0,,,,
+2,46,counted,2003 GM53,2026 GT27,foretold,light,7.0,,,-3.4,1.3
+2,47,counted,2016 FR203,2026 GY131,planted,light,1.5,0.09,0.14,0.4,0.1
+2,48,counted,2011 HL103,2025 NS548,foretold,light,3.0,,,-1.9,0.2
+2,49,joined by the Center,2003 QP91,2013 RW155,empty,nothing,1.5,,,,
+2,50,joined by the Center,2004 DG64,2016 GJ367,foretold,light,4.5,,,0.6,-0.3
+2,51,counted,2011 HL103,2025 NS548,empty,nothing,3.0,,,,
+2,52,joined by the Center,2003 QP91,2013 RW155,foretold,unclear,1.5,,,0.8,0.5

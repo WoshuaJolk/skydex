@@ -16,7 +16,7 @@ The plan was written and locked before any two bodies were compared. It also sai
 
 The sum of squared misses of the common orbit, less the sums when each name has an orbit of its own. For one body this follows chi-square with 6 numbers (4 if a name has only two nights). Looked at after the result.
 
-- **2015 KY178 with 2025 MZ391: 19.6 for 6,** true pairs cost that much in 3 of 1,000 cases. Both arcs slope against the common orbit, by about 0.1 to 0.2 arcseconds in a month. With three times the error for the nights of 2015 the sum is still 20.4. So either measurements of 2025 are a little worse than thought, or these are two neighbors. Nothing independent speaks for this pair. In the near copies below each of its two names met a stranger once. It was the same body both times, one seen on two nights only, which is easy to match. Where that body really stands it fits neither.
+- **2015 KY178 with 2025 MZ391: 19.6 for 6,** true pairs cost that much in 3 of 1,000 cases. Both arcs slope against the common orbit, by about 0.1 to 0.2 arcseconds in a month. With three times the error for the nights of 2015 the sum is still 20.4. So either measurements of 2025 are a little worse than thought, or these are two neighbors. Nothing independent speaks for this pair, and since 1 January 2027 it is off the list by our own rule: a picture of 1 May 2017 shows no light in the circle where the common orbit wants one, only one just beside it. That doesn't settle it (see the follow-up on old pictures). In the near copies below each of its two names met a stranger once. It was the same body both times, one seen on two nights only, which is easy to match. Where that body really stands it fits neither.
 - **2016 FY59 with 2026 EK124: 17.7 for 6,** 7 of 1,000. The three nights of 2016 scatter: among bound orbits between 28 and 90 au the best one misses them by 12.2. About 5 is left for the joining itself. A third place speaks for this pair (below).
 - **All 12 together: 84.6 for 70,** as true pairs give in 11 of 100 cases.
 
@@ -32,7 +32,7 @@ The sum of squared misses of the common orbit, less the sums when each name has 
 | -5.5 | 0.05 (0.02 to 0.09) | 0.08 (0.04 to 0.13) | **0.12** (0.08 to 0.19) |
 | -6 | 0.02 (0.01 to 0.06) | 0.04 (0.02 to 0.09) | **0.07** (0.03 to 0.12) |
 
-- **By the plan's own rule the limit is -6, not -5.** Then 12 pairs count instead of 14, and six of them are new candidates instead of eight.
+- **By the plan's own rule the limit is -6, not -5.** Then 12 pairs count instead of 14, and six of them are new candidates instead of eight. (Since the old pictures it is 11 and five.)
 - **With -6 the exam misses both its marks:** 15 of 31 pairs with both names followed 1.5 days or longer (48 in 100, asked: 60), and 8 of 20 that lie eight or more years apart (40, asked: 50). With -5 it was 22 of 31 and 11 of 20. So no share, no number of bodies in all and no "none" can be taken from this search.
 - **For a reader the number is 0.015** (0.004 to 0.04): every night kept, room below -6, two old names counted once. A copy tries two old names twice, the real list only once.
 - With bodies moved by 0.5 to 3 degrees in any direction (100 copies) it is 0.15, 0.07 and 0.03 for both kinds together. Many of these bodies leave the crowded belt, so this way sees too few.
@@ -41,12 +41,12 @@ The sum of squared misses of the common orbit, less the sums when each name has 
 
 ## Third places
 
-Places that neither name of a pair knows. None of this was planned; it was found after the result. We didn't look at the pictures. `third-places.csv` holds the places for two of our six candidates:
+Places that neither name of a pair knows. None of this was planned; it was found after the result. We didn't look at the pictures. `third-places.csv` holds the places for two of our candidates:
 
 - **2015 FP561 with 2016 GZ390.** F. M. Giorgi's catalog of bodies beyond Neptune has a track, HSC0242, that carries the one name 2016 GZ390: 17 places from February 2016 to May 2019, measured in pictures of the Subaru Telescope. An orbit from these and the nights of 2016 GZ390, without 2015 FP561, passes the four nights of 2015 FP561 at 0.08 to 0.20 arcseconds. They lie 320 to 331 days before the first of its own nights. The forecast's own error is 0.2. The half axis is then 77.12 au.
 - **2016 FY59 with 2026 EK124.** The Minor Planet Center's file of loose measurements has a track, S009577: three measurements within 3.3 hours on 26 March 2014. The common orbit, which doesn't know them, passes them at 0.4 arcseconds (its own error there is 0.7) and moves as fast as they do, to 0.1 arcseconds an hour. Slow loose tracks are rare there: one other within 2 degrees that night. An orbit from the track and 2026 EK124 passes the three nights of 2016 FY59 at 0.17 to 0.44 arcseconds. With the errors we assume for these nights (0.06) the misses add up to 28 for 6 numbers, too much. With 0.2 for them and the track it is 3. So the track speaks for the pair and against our errors, and larger errors would also explain most of the high joining costs above.
 
-We looked for all 16 pairs, in Giorgi's 30,267 places and in about 300,000 slow loose tracks. Our other four candidates have nothing on their path, and neither have two of the weaker ones. Each orbit was also shown at 40 wrong days: the orbit of 2016 FY59 met nothing, that of 2015 FP561 met one track once.
+We looked for all 16 pairs, in Giorgi's 30,267 places and in about 300,000 slow loose tracks. Our other candidates have nothing on their path, and neither have two of the weaker ones. Each orbit was also shown at 40 wrong days: the orbit of 2016 FY59 met nothing, that of 2015 FP561 met one track once.
 
 For three of the six known pairs Gioele Cerati measured seven third places, found from the newer nights alone. With them in the fit the sums are 21.4 for 22 numbers (2016 FH59), 12.1 for 20 (2003 GM53) and 40.4 for 18 (2022 GN14). In the last one the three old nights all lie 0.5 to 0.8 arcseconds to the same side of an orbit made without them. Errors of 0.2 don't explain that, and we don't know what does. Cerati calls this pair sure.
 
