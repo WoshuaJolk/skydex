@@ -1,0 +1,579 @@
+### pairs.csv
+date,filt,exptime,k,pred_exp,lag1_exp,lag2_exp,pred_start,lag1_start,shift_arcsec,gap1_min,gap2_min,n_exp_after_last_illum,has_far,pred_ra,pred_dec,block,pair_id,farlag_exp,farlag_dets
+2026-09-29,f062,306.75962,0,r0106201001001001001_0002,r0106201001001001002_0001,r0106201001001001002_0002,2026-09-29T02:36:54.250,2026-09-29T02:42:57.953,1509.5103694448082,6.061716666666666,5.37355,5,True,58.62017413174677,-49.36295376226848,1,p00,r0106201002001001002_0001,"1,2,3,4,5,6"
+2026-09-29,f062,306.75962,2,r0106201002001001001_0002,r0106201002001001002_0001,r0106201002001001002_0002,2026-09-29T05:35:17.111,2026-09-29T05:41:17.457,1509.415722571785,6.005766666666667,5.37355,0,False,58.61587957067216,-49.34838646721946,3,p01,,
+2026-09-29,f087,306.75962,0,r0106201001001007001_0002,r0106201001001007002_0001,r0106201001001007002_0002,2026-09-29T05:10:51.682,2026-09-29T05:16:52.107,1509.5136754882162,6.007083333333333,5.373533333333333,25,True,58.62017917547614,-49.36295575557181,2,p02,r0106201002001007002_0001,"7,8,9,10,11,12"
+2026-09-29,f087,306.75962,2,r0106201002001007001_0002,r0106201002001007002_0001,r0106201002001007002_0002,2026-09-29T08:09:04.337,2026-09-29T08:15:04.761,1509.41621312826,6.007066666666666,5.37355,1,False,58.61588006133183,-49.34838679945054,3,p03,,
+2026-09-29,f106,306.75962,0,r0106201001001002001_0002,r0106201001001002002_0001,r0106201001001002002_0002,2026-09-29T02:59:39.924,2026-09-29T03:05:40.427,1514.4623259178213,6.008383333333333,5.373533333333333,7,True,59.14955909993537,-49.12430028205127,1,p04,r0106201002001002002_0001,"13,14,15,16,17,18"
+2026-09-29,f106,306.75962,2,r0106201002001002001_0002,r0106201002001002002_0001,r0106201002001002002_0002,2026-09-29T05:57:59.428,2026-09-29T06:03:59.697,1514.2432336490035,6.004483333333334,5.373533333333333,0,False,59.172303904015045,-49.137671148711526,3,p05,,
+2026-09-29,f129,306.75962,0,r0106201001001003001_0002,r0106201001001003002_0001,r0106201001001003002_0002,2026-09-29T03:22:25.520,2026-09-29T03:28:22.745,1509.5138972204902,5.95375,5.373533333333333,13,True,58.620178738706784,-49.36295584712773,1,p06,r0106201002001003002_0001,"1,2,3,4,5,6"
+2026-09-29,f129,306.75962,2,r0106201002001003001_0002,r0106201002001003002_0001,r0106201002001003002_0002,2026-09-29T06:20:38.546,2026-09-29T06:26:38.971,1509.4151118458349,6.007083333333333,5.373533333333333,0,False,58.61587970100739,-49.348386557796985,3,p07,,
+2026-09-29,f158,306.75962,0,r0106201001001005001_0002,r0106201001001005002_0001,r0106201001001005002_0002,2026-09-29T04:18:32.804,2026-09-29T04:24:33.150,1509.5137427149268,6.005766666666667,5.37355,17,True,58.62017933733721,-49.36295573987982,2,p08,r0106201002001005002_0001,"7,8,9,10,11,12"
+2026-09-29,f158,306.75962,2,r0106201002001005001_0002,r0106201002001005002_0001,r0106201002001005002_0002,2026-09-29T07:16:45.537,2026-09-29T07:22:45.961,1509.4161578292428,6.007066666666666,5.37355,0,False,58.61588011368562,-49.34838673064359,3,p09,,
+2026-09-29,f184,407.95867,0,r0106201001001006001_0002,r0106201001001006002_0001,r0106201001001006002_0002,2026-09-29T04:42:56.321,2026-09-29T04:50:37.945,1514.4620149163788,7.693733333333333,7.0602,19,True,59.14955909234415,-49.1243002815968,2,p10,r0106201002001006002_0001,"13,14,15,16,17,18"
+2026-09-29,f184,407.95867,2,r0106201002001006001_0002,r0106201002001006002_0001,r0106201002001006002_0002,2026-09-29T07:41:09.132,2026-09-29T07:48:50.600,1514.2432831126425,7.691133333333334,7.0602,0,False,59.17230354606065,-49.13767111652343,3,p11,,
+2026-10-11,f062,306.75962,0,r0106202001001001001_0002,r0106202001001001002_0001,r0106202001001001002_0002,2026-10-11T17:18:11.601,2026-10-11T17:24:15.303,1510.0024531623449,6.0617,5.37355,5,True,58.61317003677151,-49.33230487125255,1,p12,r0106202002001001002_0001,"1,2,3,4,5,6"
+2026-10-11,f062,306.75962,2,r0106202002001001001_0002,r0106202002001001002_0001,r0106202002001001002_0002,2026-10-11T20:41:51.823,2026-10-11T20:47:52.481,1510.280275168446,6.010966666666667,5.373533333333333,0,False,58.61266453812608,-49.31596468164152,3,p13,,
+2026-10-11,f087,306.75962,0,r0106202001001007001_0002,r0106202001001007002_0001,r0106202001001007002_0002,2026-10-11T19:53:01.020,2026-10-11T19:59:04.801,1509.9947341171344,6.063016666666667,5.373533333333333,25,True,58.61317119453627,-49.332305162829904,2,p14,r0106202002001007002_0001,"7,8,9,10,11,12"
+2026-10-11,f087,306.75962,2,r0106202002001007001_0002,r0106202002001007002_0001,r0106202002001007002_0002,2026-10-11T23:16:22.463,2026-10-11T23:22:26.244,1510.2819792648188,6.063016666666667,5.373533333333333,1,False,58.612664828922895,-49.31596480787107,3,p15,,
+2026-10-11,f106,306.75962,0,r0106202001001002001_0002,r0106202001001002002_0001,r0106202001001002002_0002,2026-10-11T17:41:03.519,2026-10-11T17:47:07.377,1514.4730929148723,6.0643,5.373533333333333,7,True,59.19562629763679,-49.1538122186368,1,p16,r0106202002001002002_0001,"13,14,15,16,17,18"
+2026-10-11,f106,306.75962,2,r0106202002001002001_0002,r0106202002001002002_0001,r0106202002001002002_0002,2026-10-11T21:04:43.819,2026-10-11T21:10:48.067,1514.1853920608282,6.0708,5.373533333333333,0,False,59.21670829469656,-49.17123913215939,3,p17,,
+2026-10-11,f129,306.75962,0,r0106202001001003001_0002,r0106202001001003002_0001,r0106202001001003002_0002,2026-10-11T18:03:52.470,2026-10-11T18:09:56.251,1509.993354948695,6.063016666666667,5.373533333333333,13,True,58.61317064457138,-49.33230530908877,1,p18,r0106202002001003002_0001,"1,2,3,4,5,6"
+2026-10-11,f129,306.75962,2,r0106202002001003001_0002,r0106202002001003002_0001,r0106202002001003002_0002,2026-10-11T21:27:39.404,2026-10-11T21:33:39.985,1510.280380329117,6.009683333333333,5.373533333333333,0,False,58.6126648462069,-49.31596477098485,3,p19,,
+2026-10-11,f158,306.75962,0,r0106202001001005001_0002,r0106202001001005002_0001,r0106202001001005002_0002,2026-10-11T19:00:16.542,2026-10-11T19:06:20.244,1509.9945724229206,6.0617,5.37355,17,True,58.61317125512591,-49.33230517409089,2,p20,r0106202002001005002_0001,"7,8,9,10,11,12"
+2026-10-11,f158,306.75962,2,r0106202002001005001_0002,r0106202002001005002_0001,r0106202002001005002_0002,2026-10-11T22:23:57.030,2026-10-11T22:30:00.810,1510.2799116580525,6.063,5.37355,0,False,58.61266450980381,-49.315964708690586,3,p21,,
+2026-10-11,f184,407.95867,0,r0106202001001006001_0002,r0106202001001006002_0001,r0106202001001006002_0002,2026-10-11T19:24:59.026,2026-10-11T19:32:44.162,1514.4725738788081,7.752266666666667,7.060183333333333,19,True,59.195625933902456,-49.15381209559952,2,p22,r0106202002001006002_0001,"13,14,15,16,17,18"
+2026-10-11,f184,407.95867,2,r0106202002001006001_0002,r0106202002001006002_0001,r0106202002001006002_0002,2026-10-11T22:48:23.981,2026-10-11T22:56:05.605,1514.1859165779654,7.693733333333333,7.060183333333333,0,False,59.21670843547224,-49.17123900900888,3,p23,,
+
+### summary.txt
+measurements rows 198513 ; target centre rows clean 57038 of 66099
+pairs 24 (dates ['2026-09-29', '2026-10-11']) ; targets 30472 ; detectors 18
+targets measured (centre, clean) by pred AB bin:
+ab_bin  lag
+-99-15  1      1282
+        2      1424
+        3       208
+15-16   1      2053
+        2      2309
+        3       368
+16-17   1      2942
+        2      3145
+        3       557
+17-18   1      5290
+        2      5398
+        3       918
+18-19   1      8352
+        2      8367
+        3      1454
+19-20   1      3027
+        2      3001
+        3       498
+20-21   1      2980
+        2      2966
+        3       499
+ALL centre lag=1 AB<=19                              n=19919  wmean=2.3938e-05 +- 4.46e-08 (boot 7.16e-07) median=8.5595e-05 [-2.67e-06, 2.24e-04]
+SAT centre lag=1 AB<=19                              n=10098  wmean=2.6532e-05 +- 4.76e-08 (boot 8.90e-07) median=1.2091e-04 [2.73e-05, 2.32e-04]
+UNSAT centre lag=1 AB<=19                            n=9821   wmean=4.7841e-06 +- 1.29e-07 (boot 9.30e-07) median=3.9313e-05 [-3.57e-05, 2.08e-04]
+ALL centre lag=2 AB<=19                              n=20643  wmean=7.7501e-06 +- 3.94e-08 (boot 2.95e-07) median=2.0705e-05 [-2.58e-05, 9.35e-05]
+SAT centre lag=2 AB<=19                              n=10817  wmean=8.3458e-06 +- 4.15e-08 (boot 3.39e-07) median=2.5792e-05 [1.47e-06, 7.94e-05]
+UNSAT centre lag=2 AB<=19                            n=9826   wmean=2.0739e-06 +- 1.28e-07 (boot 4.12e-07) median=9.3610e-06 [-6.68e-05, 1.18e-04]
+ALL centre lag=3 AB<=19                              n=3505   wmean=1.2199e-06 +- 9.49e-08 (boot 2.03e-07) median=2.4371e-06 [-4.38e-05, 6.52e-05]
+SAT centre lag=3 AB<=19                              n=1767   wmean=1.1176e-06 +- 9.56e-08 (boot 1.89e-07) median=2.1503e-06 [-1.66e-05, 3.68e-05]
+UNSAT centre lag=3 AB<=19                            n=1738   wmean=7.9583e-06 +- 7.76e-07 (boot 1.98e-06) median=3.0746e-06 [-7.57e-05, 9.73e-05]
+ABbin -99-15 lag=1                                   n=1282   wmean=1.4531e-05 +- 4.97e-08 (boot 5.62e-07) median=1.9029e-05 [1.62e-06, 3.78e-05]
+ABbin -99-15 lag=2                                   n=1424   wmean=4.7965e-06 +- 4.34e-08 (boot 2.40e-07) median=5.4822e-06 [3.64e-07, 1.29e-05]
+ABbin -99-15 lag=3                                   n=208    wmean=4.1730e-07 +- 1.04e-07 (boot 1.51e-07) median=2.9104e-07 [-1.81e-06, 3.31e-06]
+ABbin 15-16 lag=1                                    n=2053   wmean=4.9380e-05 +- 1.17e-07 (boot 7.19e-07) median=5.1432e-05 [4.76e-06, 8.94e-05]
+ABbin 15-16 lag=2                                    n=2309   wmean=1.8088e-05 +- 1.08e-07 (boot 4.72e-07) median=1.4921e-05 [1.72e-06, 3.35e-05]
+ABbin 15-16 lag=3                                    n=368    wmean=2.8082e-06 +- 2.65e-07 (boot 6.35e-07) median=1.4635e-06 [-3.82e-06, 8.44e-06]
+ABbin 16-17 lag=1                                    n=2942   wmean=9.7951e-05 +- 2.40e-07 (boot 1.73e-06) median=1.0103e-04 [5.03e-06, 1.81e-04]
+ABbin 16-17 lag=2                                    n=3145   wmean=3.2603e-05 +- 2.30e-07 (boot 1.05e-06) median=2.6793e-05 [-1.67e-06, 6.36e-05]
+ABbin 16-17 lag=3                                    n=557    wmean=1.2264e-05 +- 5.61e-07 (boot 2.52e-06) median=3.7496e-06 [-1.09e-05, 2.36e-05]
+ABbin 17-18 lag=1                                    n=5290   wmean=1.3811e-04 +- 4.63e-07 (boot 1.79e-06) median=1.2628e-04 [3.73e-06, 2.37e-04]
+ABbin 17-18 lag=2                                    n=5398   wmean=4.2249e-05 +- 4.55e-07 (boot 1.25e-06) median=3.1181e-05 [-1.80e-05, 8.61e-05]
+ABbin 17-18 lag=3                                    n=918    wmean=1.3901e-05 +- 1.13e-06 (boot 3.37e-06) median=3.9121e-06 [-3.67e-05, 5.20e-05]
+ABbin 18-19 lag=1                                    n=8352   wmean=1.3735e-04 +- 9.21e-07 (boot 2.54e-06) median=1.0591e-04 [-3.70e-05, 2.69e-04]
+ABbin 18-19 lag=2                                    n=8367   wmean=4.5693e-05 +- 9.16e-07 (boot 1.85e-06) median=2.9226e-05 [-7.90e-05, 1.43e-04]
+ABbin 18-19 lag=3                                    n=1454   wmean=3.3121e-05 +- 2.18e-06 (boot 4.69e-06) median=9.5141e-06 [-9.10e-05, 1.14e-04]
+ABbin 19-20 lag=1                                    n=3027   wmean=1.5783e-04 +- 3.82e-06 (boot 1.22e-05) median=1.0506e-04 [-1.69e-04, 4.06e-04]
+ABbin 19-20 lag=2                                    n=3001   wmean=5.5442e-05 +- 3.82e-06 (boot 5.79e-06) median=2.9220e-05 [-2.19e-04, 2.95e-04]
+ABbin 19-20 lag=3                                    n=498    wmean=6.4431e-05 +- 9.39e-06 (boot 1.90e-05) median=1.9542e-05 [-2.26e-04, 2.76e-04]
+ABbin 20-21 lag=1                                    n=2980   wmean=1.6850e-04 +- 9.60e-06 (boot 1.40e-05) median=1.0693e-04 [-5.30e-04, 7.79e-04]
+ABbin 20-21 lag=2                                    n=2966   wmean=7.3186e-05 +- 9.61e-06 (boot 1.41e-05) median=3.3894e-05 [-6.06e-04, 6.79e-04]
+ABbin 20-21 lag=3                                    n=499    wmean=8.6364e-05 +- 2.33e-05 (boot 3.03e-05) median=3.2608e-05 [-5.99e-04, 6.95e-04]
+lag1 f062 sat AB<=19                                 n=1430   wmean=2.7261e-05 +- 1.37e-07 (boot 2.29e-06) median=1.1879e-04 [2.84e-05, 2.40e-04]
+lag1 f087 sat AB<=19                                 n=1743   wmean=3.8246e-05 +- 1.40e-07 (boot 2.35e-06) median=1.4675e-04 [3.66e-05, 2.65e-04]
+lag1 f106 sat AB<=19                                 n=1787   wmean=2.6231e-05 +- 1.18e-07 (boot 1.68e-06) median=1.2785e-04 [2.99e-05, 2.41e-04]
+lag1 f129 sat AB<=19                                 n=1972   wmean=3.7609e-05 +- 1.30e-07 (boot 1.43e-06) median=1.2429e-04 [2.73e-05, 2.36e-04]
+lag1 f158 sat AB<=19                                 n=1916   wmean=2.3772e-05 +- 9.99e-08 (boot 1.56e-06) median=1.0030e-04 [2.25e-05, 1.98e-04]
+lag1 f184 sat AB<=19                                 n=1250   wmean=1.7146e-05 +- 9.71e-08 (boot 1.43e-06) median=1.1638e-04 [2.27e-05, 2.11e-04]
+lag2 f062 sat AB<=19                                 n=1525   wmean=7.4079e-06 +- 1.14e-07 (boot 9.49e-07) median=2.3765e-05 [6.21e-07, 8.07e-05]
+lag2 f087 sat AB<=19                                 n=1867   wmean=1.3565e-05 +- 1.25e-07 (boot 9.12e-07) median=3.4417e-05 [4.56e-06, 9.40e-05]
+lag2 f106 sat AB<=19                                 n=1891   wmean=7.7247e-06 +- 1.02e-07 (boot 5.43e-07) median=2.6456e-05 [6.23e-07, 8.26e-05]
+lag2 f129 sat AB<=19                                 n=2102   wmean=1.2063e-05 +- 1.16e-07 (boot 6.86e-07) median=2.6385e-05 [1.87e-06, 7.77e-05]
+lag2 f158 sat AB<=19                                 n=1995   wmean=7.3861e-06 +- 8.92e-08 (boot 6.96e-07) median=2.0208e-05 [6.58e-07, 6.60e-05]
+lag2 f184 sat AB<=19                                 n=1437   wmean=5.8831e-06 +- 8.32e-08 (boot 5.15e-07) median=2.5378e-05 [2.31e-06, 7.82e-05]
+lag1 det01 AB<=19                                    n=1309   wmean=1.0619e-05 +- 1.44e-07 (boot 1.58e-06) median=3.9313e-05 [-2.19e-05, 1.31e-04]
+lag1 det02 AB<=19                                    n=990    wmean=2.7260e-05 +- 1.76e-07 (boot 2.31e-06) median=1.2385e-04 [7.00e-06, 2.73e-04]
+lag1 det03 AB<=19                                    n=1105   wmean=2.2758e-05 +- 1.48e-07 (boot 1.76e-06) median=1.1472e-04 [1.27e-05, 2.22e-04]
+lag1 det04 AB<=19                                    n=1064   wmean=1.7289e-05 +- 2.25e-07 (boot 3.38e-06) median=7.2535e-05 [-9.34e-06, 2.91e-04]
+lag1 det05 AB<=19                                    n=1583   wmean=1.6858e-05 +- 1.48e-07 (boot 1.65e-06) median=4.3093e-05 [-7.34e-06, 1.57e-04]
+lag1 det06 AB<=19                                    n=1552   wmean=8.6131e-06 +- 1.16e-07 (boot 1.27e-06) median=1.9760e-05 [-5.83e-06, 2.25e-04]
+lag1 det07 AB<=19                                    n=949    wmean=2.5954e-05 +- 2.23e-07 (boot 2.83e-06) median=8.7228e-05 [1.09e-05, 1.82e-04]
+lag1 det08 AB<=19                                    n=844    wmean=4.3143e-05 +- 2.98e-07 (boot 3.75e-06) median=1.3257e-04 [2.17e-05, 2.58e-04]
+lag1 det09 AB<=19                                    n=877    wmean=5.2820e-05 +- 3.24e-07 (boot 4.91e-06) median=1.2976e-04 [1.19e-05, 2.54e-04]
+lag1 det10 AB<=19                                    n=832    wmean=4.5480e-05 +- 2.53e-07 (boot 2.81e-06) median=1.2255e-04 [1.93e-05, 2.46e-04]
+lag1 det11 AB<=19                                    n=1049   wmean=2.8029e-05 +- 2.04e-07 (boot 3.07e-06) median=1.0710e-04 [4.15e-06, 2.36e-04]
+lag1 det12 AB<=19                                    n=1057   wmean=7.7963e-05 +- 3.99e-07 (boot 6.12e-06) median=9.1835e-05 [-1.27e-05, 3.31e-04]
+lag1 det13 AB<=19                                    n=1070   wmean=3.6243e-05 +- 1.85e-07 (boot 1.78e-06) median=1.2850e-04 [1.76e-05, 2.66e-04]
+lag1 det14 AB<=19                                    n=1167   wmean=3.2127e-05 +- 2.33e-07 (boot 2.85e-06) median=9.7767e-05 [1.22e-05, 1.92e-04]
+lag1 det15 AB<=19                                    n=1249   wmean=2.0815e-05 +- 1.32e-07 (boot 1.52e-06) median=5.9902e-05 [-1.31e-05, 1.49e-04]
+lag1 det16 AB<=19                                    n=1100   wmean=2.8304e-05 +- 1.90e-07 (boot 2.44e-06) median=1.0200e-04 [1.18e-05, 2.16e-04]
+lag1 det17 AB<=19                                    n=1218   wmean=4.4528e-05 +- 3.26e-07 (boot 1.82e-06) median=7.6206e-05 [-1.19e-05, 1.85e-04]
+lag1 det18 AB<=19                                    n=904    wmean=5.8250e-05 +- 3.88e-07 (boot 3.37e-06) median=1.1288e-04 [1.65e-06, 2.31e-04]
+DETECTOR chi2 vs pooled lag1: chi2=86300.8 dof=17 (pooled 2.3938e-05)
+shiftA lag=1 AB<=19                                  n=20249  wmean=9.0739e-07 +- 3.81e-08 (boot 1.52e-07) median=6.9593e-07 [-4.50e-05, 5.71e-05]
+shiftA lag=2 AB<=19                                  n=20233  wmean=8.7347e-07 +- 3.81e-08 (boot 1.16e-07) median=4.3778e-07 [-4.52e-05, 5.63e-05]
+shiftA lag=3 AB<=19                                  n=3433   wmean=6.9958e-07 +- 9.77e-08 (boot 1.73e-07) median=2.5483e-07 [-4.59e-05, 5.89e-05]
+shiftB lag=1 AB<=19                                  n=20268  wmean=6.1813e-07 +- 3.75e-08 (boot 8.98e-08) median=4.8201e-07 [-4.49e-05, 5.93e-05]
+shiftB lag=2 AB<=19                                  n=20200  wmean=6.4956e-07 +- 3.76e-08 (boot 1.22e-07) median=5.6966e-07 [-4.53e-05, 5.86e-05]
+shiftB lag=3 AB<=19                                  n=3428   wmean=3.8202e-07 +- 9.33e-08 (boot 1.53e-07) median=-4.1353e-09 [-4.85e-05, 5.26e-05]
+
+DECAY SAT centre lag=1 AB<=19 lag2/lag1 = 0.3146 +- 0.0166
+DECAY SAT centre lag=1 AB<=19 lag3/lag1 = 0.0421 +- 0.0073
+DECAY ALL centre lag=1 AB<=19 lag2/lag1 = 0.3238 +- 0.0157
+DECAY ALL centre lag=1 AB<=19 lag3/lag1 = 0.0510 +- 0.0086
+PAIRED sat AB<=19 n=9750 medianF1=78.5 medianF2=20.9 ratio_of_medians=0.266 median_paired_ratio(F1>30,n=8055)=0.267
+PAIRED sat AB16-18 n=5398 medianF1=76.3 medianF2=19.8 ratio_of_medians=0.259 median_paired_ratio(F1>30,n=4737)=0.261
+PAIRED all AB<=19 n=19209 medianF1=29.9 medianF2=10.4 ratio_of_medians=0.348 median_paired_ratio(F1>30,n=9595)=0.274
+PAIRED unsat AB17-19 n=8432 medianF1=9.4 medianF2=2.7 ratio_of_medians=0.291 median_paired_ratio(F1>30,n=1413)=0.358
+SAME-SKY PAIRED DIFF sat AB<=19: median(F2-F1)=-58.1 nJy (n=9750), median F1=78.5
+POWERLAW lag1 binned AB<=19: slope dlogF/dlogKron = -0.478 +- 0.007 (n_bins=5)
+POWERLAW lag1 binned AB<=21: slope dlogF/dlogKron = -0.445 +- 0.007 (n_bins=7)
+INFERRED single-illumination (sat AB<=19, frozen model R1*=f1+f2, R2*=f2+f3, f3/f2=0.65 published):
+  f1 = 2.1474e-05 +- 8.90e-07 ; f2 = 5.0580e-06 +- 2.05e-07  (measured R1*=2.6532e-05 R2*=8.3458e-06)
+  published comparison STATED not re-measured: 1084 (297s) sat16-18 lag1 1.15e-4; 1049 (60s) 4.7e-5;
+  published lag2/lag1 0.20, lag3/lag1 0.13; 1062 exptime 306.76s (F062-F158) / 407.96s (F184)
+POSITIVE CONTROLS: 216 measured, 194 with flux>3sigma (recovery 0.898); median R=7.7163e-05
+PLANTED: n=10 median recovered/expected=0.9998 16-84=[0.9892,1.0119]
+GROWTH lag1 sat detected: median flux04/flux02=1.379 n=7917
+SKY lag=1: median sky centre=39.00 nJy/px shiftA=38.96 shiftB=38.94 (n=25926)
+SKY lag=2: median sky centre=38.95 nJy/px shiftA=38.91 shiftB=38.91 (n=26610)
+
+G1 shiftA lag=1: wmean=9.074e-07 sig=1.516e-07 -> FAIL
+G1 shiftB lag=1: wmean=6.181e-07 sig=8.979e-08 -> FAIL
+G1 shiftA lag=2: wmean=8.735e-07 sig=1.157e-07 -> FAIL
+G1 shiftB lag=2: wmean=6.496e-07 sig=1.218e-07 -> FAIL
+G1 overall (shifted controls consistent with 0 at 3 sigma): FAIL
+G2 far-lag: centre wmean=1.220e-06 sig=2.033e-07 (consistent-with-0 False; below lag-2 True) -> PASS
+G3 positive controls: recovery 0.898 (n=216) -> PASS
+G4 planted: median recovered/expected=0.9998 -> PASS
+G5 headline: sat lag1 centre wmean=2.6532e-05 sig=8.90e-07 (>3sig True); shifted pooled=7.605e-07 sig=9.16e-08; diff>3sig True -> PASS
+OVERALL: SEE GATE LINES ABOVE
+
+### gates.txt
+G1 shiftA lag=1: wmean=9.074e-07 sig=1.516e-07 -> FAIL
+G1 shiftB lag=1: wmean=6.181e-07 sig=8.979e-08 -> FAIL
+G1 shiftA lag=2: wmean=8.735e-07 sig=1.157e-07 -> FAIL
+G1 shiftB lag=2: wmean=6.496e-07 sig=1.218e-07 -> FAIL
+G1 overall (shifted controls consistent with 0 at 3 sigma): FAIL
+G2 far-lag: centre wmean=1.220e-06 sig=2.033e-07 (consistent-with-0 False; below lag-2 True) -> PASS
+G3 positive controls: recovery 0.898 (n=216) -> PASS
+G4 planted: median recovered/expected=0.9998 -> PASS
+G5 headline: sat lag1 centre wmean=2.6532e-05 sig=8.90e-07 (>3sig True); shifted pooled=7.605e-07 sig=9.16e-08; diff>3sig True -> PASS
+OVERALL: SEE GATE LINES ABOVE
+
+### summary_extra.txt
+=== lag1 flux (not ratio) by AB bin x sat, centre vs shifted ===
+centre lag1 -99-15 sat=True                          n=1129  medkron=5.790e+06 medAB=14.49 medFlux=131.8 medRatio=2.2070e-05 wmeanFlux=140.5
+centre lag1 -99-15 sat=False                         n=153   medkron=5.244e+06 medAB=14.60 medFlux=1.7 medRatio=2.8409e-07 wmeanFlux=14.3
+shiftA lag1 -99-15 all                               n=1409  medkron=5.795e+06 medAB=14.49 medFlux=-0.0 medRatio=-6.1869e-09 wmeanFlux=5.7
+shiftB lag1 -99-15 all                               n=1411  medkron=5.820e+06 medAB=14.49 medFlux=-0.1 medRatio=-1.7719e-08 wmeanFlux=2.2
+centre lag1 15-16 sat=True                           n=1779  medkron=2.145e+06 medAB=15.57 medFlux=129.2 medRatio=5.6445e-05 wmeanFlux=131.4
+centre lag1 15-16 sat=False                          n=274   medkron=2.076e+06 medAB=15.61 medFlux=5.3 medRatio=2.7547e-06 wmeanFlux=10.5
+shiftA lag1 15-16 all                                n=2249  medkron=2.164e+06 medAB=15.56 medFlux=0.6 medRatio=2.4667e-07 wmeanFlux=4.4
+shiftB lag1 15-16 all                                n=2276  medkron=2.169e+06 medAB=15.56 medFlux=0.3 medRatio=1.4168e-07 wmeanFlux=3.6
+centre lag1 16-17 sat=True                           n=2311  medkron=9.053e+05 medAB=16.51 medFlux=107.9 medRatio=1.2112e-04 wmeanFlux=112.8
+centre lag1 16-17 sat=False                          n=631   medkron=7.920e+05 medAB=16.65 medFlux=7.8 medRatio=9.3916e-06 wmeanFlux=14.3
+shiftA lag1 16-17 all                                n=3090  medkron=8.812e+05 medAB=16.54 medFlux=0.7 medRatio=7.5252e-07 wmeanFlux=6.7
+shiftB lag1 16-17 all                                n=3076  medkron=8.784e+05 medAB=16.54 medFlux=0.3 medRatio=3.8901e-07 wmeanFlux=3.7
+centre lag1 17-18 sat=True                           n=3281  medkron=3.457e+05 medAB=17.55 medFlux=61.5 medRatio=1.7513e-04 wmeanFlux=67.9
+centre lag1 17-18 sat=False                          n=2009  medkron=3.122e+05 medAB=17.66 medFlux=7.0 medRatio=2.1514e-05 wmeanFlux=12.0
+shiftA lag1 17-18 all                                n=5313  medkron=3.337e+05 medAB=17.59 medFlux=0.8 medRatio=2.3059e-06 wmeanFlux=5.7
+shiftB lag1 17-18 all                                n=5287  medkron=3.321e+05 medAB=17.60 medFlux=0.6 medRatio=1.5613e-06 wmeanFlux=4.8
+centre lag1 18-19 sat=True                           n=1598  medkron=1.738e+05 medAB=18.30 medFlux=33.7 medRatio=1.9735e-04 wmeanFlux=36.1
+centre lag1 18-19 sat=False                          n=6754  medkron=1.242e+05 medAB=18.66 medFlux=10.2 medRatio=7.6576e-05 wmeanFlux=14.3
+shiftA lag1 18-19 all                                n=8188  medkron=1.336e+05 medAB=18.59 medFlux=0.6 medRatio=4.2648e-06 wmeanFlux=3.9
+shiftB lag1 18-19 all                                n=8218  medkron=1.331e+05 medAB=18.59 medFlux=0.6 medRatio=4.0733e-06 wmeanFlux=4.5
+centre lag1 19-20 sat=True                           n=19    medkron=6.387e+04 medAB=19.39 medFlux=1.4 medRatio=2.3661e-05 wmeanFlux=2.4
+centre lag1 19-20 sat=False                          n=3008  medkron=5.231e+04 medAB=19.60 medFlux=6.1 medRatio=1.0566e-04 wmeanFlux=9.2
+shiftA lag1 19-20 all                                n=2979  medkron=5.226e+04 medAB=19.60 medFlux=0.3 medRatio=5.7081e-06 wmeanFlux=3.8
+shiftB lag1 19-20 all                                n=2969  medkron=5.209e+04 medAB=19.61 medFlux=0.2 medRatio=4.4099e-06 wmeanFlux=3.4
+centre lag1 20-21 sat=True                           n=15    medkron=1.949e+04 medAB=20.68 medFlux=5.6 medRatio=2.7152e-04 wmeanFlux=12.7
+centre lag1 20-21 sat=False                          n=2965  medkron=2.104e+04 medAB=20.59 medFlux=2.4 medRatio=1.0664e-04 wmeanFlux=3.9
+shiftA lag1 20-21 all                                n=2929  medkron=2.110e+04 medAB=20.59 medFlux=0.7 medRatio=3.0343e-05 wmeanFlux=5.2
+shiftB lag1 20-21 all                                n=2976  medkron=2.093e+04 medAB=20.60 medFlux=0.7 medRatio=3.2327e-05 wmeanFlux=4.0
+=== lag2/farlag centre flux by bin (sat) ===
+centre lag2 -99-15 sat                               n=1272  medkron=5.814e+06 medAB=14.49 medFlux=37.7 medRatio=6.2424e-06 wmeanFlux=49.6
+centre lag2 15-16 sat                                n=2030  medkron=2.172e+06 medAB=15.56 medFlux=37.9 medRatio=1.6747e-05 wmeanFlux=46.9
+centre lag2 16-17 sat                                n=2515  medkron=9.098e+05 medAB=16.50 medFlux=30.4 medRatio=3.3646e-05 wmeanFlux=36.0
+centre lag2 17-18 sat                                n=3382  medkron=3.494e+05 medAB=17.54 medFlux=16.1 medRatio=4.4096e-05 wmeanFlux=19.5
+centre lag2 18-19 sat                                n=1618  medkron=1.742e+05 medAB=18.30 medFlux=8.5 medRatio=4.9752e-05 wmeanFlux=10.5
+centre lag3 -99-15 sat                               n=206   medkron=5.718e+06 medAB=14.51 medFlux=1.6 medRatio=2.9782e-07 wmeanFlux=4.9
+centre lag3 15-16 sat                                n=350   medkron=2.212e+06 medAB=15.54 medFlux=3.3 medRatio=1.3933e-06 wmeanFlux=7.0
+centre lag3 16-17 sat                                n=409   medkron=9.024e+05 medAB=16.51 medFlux=3.7 medRatio=3.7496e-06 wmeanFlux=13.7
+centre lag3 17-18 sat                                n=528   medkron=3.330e+05 medAB=17.59 medFlux=2.6 medRatio=7.0850e-06 wmeanFlux=4.8
+centre lag3 18-19 sat                                n=274   medkron=1.730e+05 medAB=18.30 medFlux=3.6 medRatio=1.8785e-05 wmeanFlux=7.8
+=== per filter, saturated AB<=19 and AB16-18 ===
+f062 lag1 satAB<=19                                  n=1430  medkron=4.504e+05 medAB=17.27 medFlux=60.0 medRatio=1.1879e-04 wmeanFlux=68.2
+f062 lag1 satAB16-18                                 n=664   medkron=4.991e+05 medAB=17.15 medFlux=67.8 medRatio=1.2934e-04 wmeanFlux=72.1
+f062 lag2 satAB<=19                                  n=1525  medkron=4.943e+05 medAB=17.16 medFlux=16.4 medRatio=2.3765e-05 wmeanFlux=20.8
+f062 lag2 satAB16-18                                 n=699   medkron=5.146e+05 medAB=17.12 medFlux=16.9 medRatio=2.9183e-05 wmeanFlux=19.5
+f087 lag1 satAB<=19                                  n=1743  medkron=5.231e+05 medAB=17.10 medFlux=83.2 medRatio=1.4675e-04 wmeanFlux=97.2
+f087 lag1 satAB16-18                                 n=914   medkron=4.790e+05 medAB=17.20 medFlux=87.4 medRatio=1.7003e-04 wmeanFlux=95.4
+f087 lag2 satAB<=19                                  n=1867  medkron=5.744e+05 medAB=17.00 medFlux=25.6 medRatio=3.4417e-05 wmeanFlux=34.0
+f087 lag2 satAB16-18                                 n=969   medkron=4.907e+05 medAB=17.17 medFlux=24.3 medRatio=4.4985e-05 wmeanFlux=29.6
+f106 lag1 satAB<=19                                  n=1787  medkron=5.444e+05 medAB=17.06 medFlux=77.2 medRatio=1.2785e-04 wmeanFlux=93.6
+f106 lag1 satAB16-18                                 n=953   medkron=4.577e+05 medAB=17.25 medFlux=78.7 medRatio=1.6366e-04 wmeanFlux=90.5
+f106 lag2 satAB<=19                                  n=1891  medkron=5.772e+05 medAB=17.00 medFlux=22.1 medRatio=2.6456e-05 wmeanFlux=30.0
+f106 lag2 satAB16-18                                 n=1001  medkron=4.713e+05 medAB=17.22 medFlux=21.5 medRatio=4.0982e-05 wmeanFlux=28.2
+f129 lag1 satAB<=19                                  n=1972  medkron=6.185e+05 medAB=16.92 medFlux=80.1 medRatio=1.2429e-04 wmeanFlux=94.3
+f129 lag1 satAB16-18                                 n=1109  medkron=4.904e+05 medAB=17.17 medFlux=78.1 medRatio=1.5702e-04 wmeanFlux=88.9
+f129 lag2 satAB<=19                                  n=2102  medkron=6.749e+05 medAB=16.83 medFlux=24.2 medRatio=2.6385e-05 wmeanFlux=31.4
+f129 lag2 satAB16-18                                 n=1168  medkron=4.928e+05 medAB=17.17 medFlux=22.5 medRatio=4.1111e-05 wmeanFlux=27.7
+f158 lag1 satAB<=19                                  n=1916  medkron=7.024e+05 medAB=16.78 medFlux=78.9 medRatio=1.0030e-04 wmeanFlux=89.9
+f158 lag1 satAB16-18                                 n=1144  medkron=4.980e+05 medAB=17.16 medFlux=69.7 medRatio=1.3385e-04 wmeanFlux=81.2
+f158 lag2 satAB<=19                                  n=1995  medkron=7.567e+05 medAB=16.70 medFlux=21.5 medRatio=2.0208e-05 wmeanFlux=29.3
+f158 lag2 satAB16-18                                 n=1167  medkron=5.053e+05 medAB=17.14 medFlux=18.1 medRatio=3.1452e-05 wmeanFlux=23.8
+f184 lag1 satAB<=19                                  n=1250  medkron=8.044e+05 medAB=16.64 medFlux=98.1 medRatio=1.1638e-04 wmeanFlux=110.2
+f184 lag1 satAB16-18                                 n=808   medkron=5.067e+05 medAB=17.14 medFlux=82.2 medRatio=1.5244e-04 wmeanFlux=93.4
+f184 lag2 satAB<=19                                  n=1437  medkron=8.980e+05 medAB=16.52 medFlux=29.5 medRatio=2.5378e-05 wmeanFlux=40.9
+f184 lag2 satAB16-18                                 n=893   medkron=5.246e+05 medAB=17.10 medFlux=25.0 medRatio=4.1481e-05 wmeanFlux=32.9
+=== per detector lag1 sat AB16-18 ===
+det01 lag1 sat16-18                                  n=296   medkron=6.254e+05 medAB=16.91 medFlux=55.1 medRatio=9.1000e-05 wmeanFlux=67.4
+det02 lag1 sat16-18                                  n=279   medkron=4.972e+05 medAB=17.16 medFlux=96.9 medRatio=1.9645e-04 wmeanFlux=104.6
+det03 lag1 sat16-18                                  n=360   medkron=5.466e+05 medAB=17.06 medFlux=90.7 medRatio=1.5686e-04 wmeanFlux=90.2
+det04 lag1 sat16-18                                  n=278   medkron=5.653e+05 medAB=17.02 medFlux=79.9 medRatio=1.7715e-04 wmeanFlux=102.3
+det05 lag1 sat16-18                                  n=320   medkron=4.987e+05 medAB=17.16 medFlux=63.9 medRatio=1.1743e-04 wmeanFlux=69.9
+det06 lag1 sat16-18                                  n=350   medkron=5.410e+05 medAB=17.07 medFlux=95.4 medRatio=1.9505e-04 wmeanFlux=105.9
+det07 lag1 sat16-18                                  n=322   medkron=4.397e+05 medAB=17.29 medFlux=55.9 medRatio=1.1387e-04 wmeanFlux=61.7
+det08 lag1 sat16-18                                  n=243   medkron=4.266e+05 medAB=17.32 medFlux=76.5 medRatio=1.6422e-04 wmeanFlux=92.5
+det09 lag1 sat16-18                                  n=288   medkron=4.005e+05 medAB=17.39 medFlux=86.5 medRatio=1.9027e-04 wmeanFlux=91.8
+det10 lag1 sat16-18                                  n=209   medkron=5.744e+05 medAB=17.00 medFlux=92.7 medRatio=1.8126e-04 wmeanFlux=100.8
+det11 lag1 sat16-18                                  n=283   medkron=4.753e+05 medAB=17.21 medFlux=89.9 medRatio=1.7594e-04 wmeanFlux=95.0
+det12 lag1 sat16-18                                  n=305   medkron=4.937e+05 medAB=17.17 medFlux=98.4 medRatio=2.6669e-04 wmeanFlux=113.2
+det13 lag1 sat16-18                                  n=324   medkron=3.879e+05 medAB=17.43 medFlux=85.4 medRatio=1.9058e-04 wmeanFlux=97.1
+det14 lag1 sat16-18                                  n=409   medkron=4.335e+05 medAB=17.31 medFlux=62.7 medRatio=1.2984e-04 wmeanFlux=70.6
+det15 lag1 sat16-18                                  n=326   medkron=5.602e+05 medAB=17.03 medFlux=62.9 medRatio=1.0643e-04 wmeanFlux=64.7
+det16 lag1 sat16-18                                  n=300   medkron=5.489e+05 medAB=17.05 medFlux=81.7 medRatio=1.5192e-04 wmeanFlux=93.3
+det17 lag1 sat16-18                                  n=394   medkron=4.868e+05 medAB=17.18 medFlux=64.6 medRatio=1.3239e-04 wmeanFlux=66.5
+det18 lag1 sat16-18                                  n=306   medkron=5.559e+05 medAB=17.04 medFlux=81.6 medRatio=1.6116e-04 wmeanFlux=85.4
+=== paired lag2/lag1 and farlag/lag1 fluxes ===
+sat AB<=19 paired n=9750 medianF1=78.5 medianF2=20.9 ratio_of_medians=0.266 median_paired_ratio(F1>30,n=8055)=0.267
+sat AB<=19 lag3/lag1 ratio_of_medians=0.0342 (n=1521)
+sat AB16-18 paired n=5398 medianF1=76.3 medianF2=19.8 ratio_of_medians=0.259 median_paired_ratio(F1>30,n=4737)=0.261
+sat AB16-18 lag3/lag1 ratio_of_medians=0.0362 (n=821)
+all AB<=19 paired n=19209 medianF1=29.9 medianF2=10.4 ratio_of_medians=0.348 median_paired_ratio(F1>30,n=9595)=0.274
+all AB<=19 lag3/lag1 ratio_of_medians=0.0707 (n=3131)
+unsat AB17-19 paired n=8432 medianF1=9.4 medianF2=2.7 ratio_of_medians=0.291 median_paired_ratio(F1>30,n=1413)=0.358
+unsat AB17-19 lag3/lag1 ratio_of_medians=0.1277 (n=1456)
+=== same-sky paired flux differences (1062-specific sky-free decay estimator) ===
+sat AB<=19 n=9750 median(F2-F1)=-58.10 nJy ; median F1=78.47 ; median(F2-F1)/medianF1=-0.740
+sat AB16-18 n=5398 median(F2-F1)=-57.28 nJy ; median F1=76.31 ; median(F2-F1)/medianF1=-0.751
+=== alternative denominators (lag1 sat <=19) ===
+kron median F_lat/kron = 1.2091e-04
+psf_flux median F_lat/psf_flux = 1.3596e-04
+pred_aper04 median F_lat/pred_aper04 = 1.4454e-04
+=== kron/psf ratio by AB bin (saturated denominator sanity) ===
+-99-15 median kron/psf=1.069 median kron/aper04=2.337 n=1282
+15-16 median kron/psf=1.038 median kron/aper04=1.179 n=2053
+16-17 median kron/psf=1.031 median kron/aper04=1.157 n=2942
+17-18 median kron/psf=1.014 median kron/aper04=1.153 n=5290
+18-19 median kron/psf=3.595 median kron/aper04=2.435 n=8352
+19-20 median kron/psf=4.549 median kron/aper04=2.629 n=3027
+20-21 median kron/psf=4.986 median kron/aper04=2.544 n=2980
+=== real vs control detection fractions (lag1, AB<=19) ===
+centre: fraction flux>3sigma = 0.4464 (n=19919)
+shiftA: fraction flux>3sigma = 0.0349 (n=20249)
+shiftB: fraction flux>3sigma = 0.0387 (n=20268)
+
+### fit_bins.csv
+label,n,wmean,werr,boot,median,p16,p84
+ALL centre lag=1 AB<=19,19919,2.3938165389929298e-05,4.4639997547596196e-08,7.157143831365706e-07,8.559538171348643e-05,-2.673644823055716e-06,0.00022449852502024592
+SAT centre lag=1 AB<=19,10098,2.653184546675143e-05,4.75664544255427e-08,8.899064792612751e-07,0.00012090808323885307,2.7310655867733185e-05,0.0002322791925089951
+UNSAT centre lag=1 AB<=19,9821,4.784085695211778e-06,1.2926269985094145e-07,9.29771893531467e-07,3.931259129764162e-05,-3.569378076106217e-05,0.00020843178837745747
+ALL centre lag=2 AB<=19,20643,7.750116740182937e-06,3.944795296331117e-08,2.9471396101796445e-07,2.070521130120479e-05,-2.5802415574595127e-05,9.345174890457915e-05
+SAT centre lag=2 AB<=19,10817,8.345753785909055e-06,4.146609169729889e-08,3.3887003974223247e-07,2.579210525849e-05,1.4709944656975764e-06,7.941064582593524e-05
+UNSAT centre lag=2 AB<=19,9826,2.0739425372497263e-06,1.2800593643688262e-07,4.123249235028528e-07,9.361046710670197e-06,-6.679500864845321e-05,0.00011815995223939022
+ALL centre lag=3 AB<=19,3505,1.2198615393077661e-06,9.491116617031252e-08,2.0329284249191222e-07,2.4371351087930484e-06,-4.379127863613893e-05,6.516535143686686e-05
+SAT centre lag=3 AB<=19,1767,1.1175638559904906e-06,9.562889039267083e-08,1.892898498365683e-07,2.150300343006292e-06,-1.6591484031274033e-05,3.6833543058263124e-05
+UNSAT centre lag=3 AB<=19,1738,7.958257456531069e-06,7.761300158523538e-07,1.9768507262182235e-06,3.0746108590193368e-06,-7.571423159262908e-05,9.72745810753991e-05
+ABbin -99-15 lag=1,1282,1.453136949371003e-05,4.9669091296789716e-08,5.615461882040592e-07,1.9029031714172938e-05,1.6199816303282602e-06,3.778977020524799e-05
+ABbin -99-15 lag=2,1424,4.7964516221572345e-06,4.336867869354257e-08,2.3989357188624925e-07,5.482183664915264e-06,3.6386586313423235e-07,1.2912648819876609e-05
+ABbin -99-15 lag=3,208,4.172973473185442e-07,1.0393178876157924e-07,1.5082533600733666e-07,2.910418893630157e-07,-1.810255871186653e-06,3.306024866981461e-06
+ABbin 15-16 lag=1,2053,4.937991774469808e-05,1.1678762145332035e-07,7.192778765716649e-07,5.143219814110942e-05,4.759647450870719e-06,8.942751964870617e-05
+ABbin 15-16 lag=2,2309,1.8088455990258353e-05,1.0780527825848228e-07,4.720078951288757e-07,1.4921199787918854e-05,1.7223434883228716e-06,3.346799206734749e-05
+ABbin 15-16 lag=3,368,2.808160416668081e-06,2.647080853129643e-07,6.345464474118425e-07,1.4635327915957355e-06,-3.82248970446123e-06,8.44247648878687e-06
+ABbin 16-17 lag=1,2942,9.795129535441414e-05,2.402807409440208e-07,1.7253785856026938e-06,0.00010102718431770103,5.032723327113916e-06,0.00018143986824451349
+ABbin 16-17 lag=2,3145,3.26033338605511e-05,2.301505673682828e-07,1.0530311245183936e-06,2.679277993167546e-05,-1.6676290333911453e-06,6.361255435169209e-05
+ABbin 16-17 lag=3,557,1.226403219406308e-05,5.613941432098226e-07,2.5200341342112356e-06,3.749599219030044e-06,-1.0886098450054208e-05,2.3579257153196858e-05
+ABbin 17-18 lag=1,5290,0.00013811397210548501,4.6326581857637396e-07,1.7901267028992122e-06,0.00012627753005347734,3.7262722240696687e-06,0.00023707692444065225
+ABbin 17-18 lag=2,5398,4.2248642663436654e-05,4.5529695813390806e-07,1.2549555523942057e-06,3.1181414468097584e-05,-1.8039345679393118e-05,8.61023054192041e-05
+ABbin 17-18 lag=3,918,1.3900565476406074e-05,1.1328503694920252e-06,3.373852887569313e-06,3.912081462600247e-06,-3.670166623598482e-05,5.203120884470328e-05
+ABbin 18-19 lag=1,8352,0.00013734642932416286,9.208216397633317e-07,2.5375867380303543e-06,0.0001059118684694164,-3.6984011283407616e-05,0.0002693910370587144
+ABbin 18-19 lag=2,8367,4.56929812278434e-05,9.159941920302357e-07,1.8473399072983169e-06,2.922621988566569e-05,-7.900311703776289e-05,0.0001430373492116715
+ABbin 18-19 lag=3,1454,3.312064821403548e-05,2.1807119855981957e-06,4.692965526029488e-06,9.514149964808811e-06,-9.097999100189078e-05,0.00011388824306708301
+ABbin 19-20 lag=1,3027,0.0001578348073178877,3.816491780280678e-06,1.2195490062975773e-05,0.00010506486671645084,-0.00016918977931958785,0.0004059010743916662
+ABbin 19-20 lag=2,3001,5.5442255907248824e-05,3.818027778657826e-06,5.7941925831629745e-06,2.921995697537659e-05,-0.00021945004763094104,0.00029530495483477313
+ABbin 19-20 lag=3,498,6.443082841563242e-05,9.386129641191313e-06,1.8971433743109868e-05,1.954214288635634e-05,-0.00022606553310093588,0.00027643027264133326
+ABbin 20-21 lag=1,2980,0.00016850047774002688,9.599023709391363e-06,1.399362090945249e-05,0.00010692944672827337,-0.0005304658575217164,0.0007785833886035607
+ABbin 20-21 lag=2,2966,7.318557606754635e-05,9.60865385947935e-06,1.4116947907152607e-05,3.3893856415405005e-05,-0.0006055970397158503,0.000678956348268858
+ABbin 20-21 lag=3,499,8.636368170166121e-05,2.3250503169855526e-05,3.0280167493493252e-05,3.260804174902444e-05,-0.0005987288765064476,0.0006954125825732373
+lag1 f062 sat AB<=19,1430,2.72613861839748e-05,1.3687985710023793e-07,2.290928482473025e-06,0.00011878774764120249,2.843371540901372e-05,0.0002402322787256998
+lag1 f087 sat AB<=19,1743,3.824565624440421e-05,1.3954526309214077e-07,2.354787222612235e-06,0.00014674978637344385,3.6578182671238875e-05,0.00026484659117887187
+lag1 f106 sat AB<=19,1787,2.623056935105466e-05,1.1774170304017914e-07,1.6757473084610758e-06,0.000127847000921801,2.9893377029219497e-05,0.0002410723102406481
+lag1 f129 sat AB<=19,1972,3.7609278055380294e-05,1.3027629199446397e-07,1.4337741258006276e-06,0.000124291269515346,2.7333244887971457e-05,0.00023578564963067168
+lag1 f158 sat AB<=19,1916,2.3772062562030726e-05,9.99071494925108e-08,1.5632804029581382e-06,0.00010029699714983849,2.249797418807707e-05,0.0001982760883109929
+lag1 f184 sat AB<=19,1250,1.714628022029228e-05,9.712463283627697e-08,1.4308811559764463e-06,0.00011637606189262084,2.2677481999285723e-05,0.0002111270823646132
+lag2 f062 sat AB<=19,1525,7.407920369695549e-06,1.1364290358704517e-07,9.486899259420683e-07,2.3765403381968653e-05,6.206973825445567e-07,8.072553576107324e-05
+lag2 f087 sat AB<=19,1867,1.3564828017326514e-05,1.2482137501539283e-07,9.124706676277413e-07,3.441708587077243e-05,4.5566093594166296e-06,9.399020089397974e-05
+lag2 f106 sat AB<=19,1891,7.724736231042567e-06,1.0210460370668735e-07,5.432906126515479e-07,2.6456324856999925e-05,6.230217616428985e-07,8.262753030348463e-05
+lag2 f129 sat AB<=19,2102,1.2062625990764884e-05,1.1646762368788662e-07,6.855781320634755e-07,2.6384758751683773e-05,1.8703511517068374e-06,7.772835409496049e-05
+lag2 f158 sat AB<=19,1995,7.386088035880729e-06,8.919412264991994e-08,6.958773845112717e-07,2.0208468939203837e-05,6.580665677664115e-07,6.597719849729868e-05
+lag2 f184 sat AB<=19,1437,5.883142342813351e-06,8.315080710684425e-08,5.148658827044929e-07,2.5377771478821027e-05,2.3121556464133147e-06,7.818473495100332e-05
+lag1 det01 AB<=19,1309,1.0619369547098512e-05,1.4420302134205465e-07,1.5795413432112164e-06,3.931259129764162e-05,-2.1859776451216655e-05,0.00013105748135521997
+lag1 det02 AB<=19,990,2.7260062739827534e-05,1.7645328492087344e-07,2.314326855298869e-06,0.000123853110521491,6.9976823503358745e-06,0.00027347137224392336
+lag1 det03 AB<=19,1105,2.275789667824145e-05,1.478619409141417e-07,1.756340911006062e-06,0.00011472228483546949,1.270019802088136e-05,0.0002219624977066078
+lag1 det04 AB<=19,1064,1.7288579125348233e-05,2.2491868195979827e-07,3.382840912036703e-06,7.253500714845802e-05,-9.342168217812162e-06,0.00029063927396137353
+lag1 det05 AB<=19,1583,1.6857608304621814e-05,1.4783970671144026e-07,1.6532515692305097e-06,4.309267110671546e-05,-7.34422587969795e-06,0.0001571971627941737
+lag1 det06 AB<=19,1552,8.61306122704952e-06,1.1608877176518291e-07,1.270579723140729e-06,1.9759520930839252e-05,-5.831709211210617e-06,0.0002247938681036694
+lag1 det07 AB<=19,949,2.5953776949397024e-05,2.228351336187302e-07,2.832683299747616e-06,8.722800543541617e-05,1.0877611033965642e-05,0.00018180189785313935
+lag1 det08 AB<=19,844,4.314326924638963e-05,2.9807513153019355e-07,3.7450079557917716e-06,0.00013257175239028923,2.1655029905968024e-05,0.00025814235095016606
+lag1 det09 AB<=19,877,5.2819711571625885e-05,3.238788772232215e-07,4.914697006112669e-06,0.00012975598202308352,1.1943416996523097e-05,0.0002535477037467313
+lag1 det10 AB<=19,832,4.547971450047504e-05,2.530473648214339e-07,2.813429906843883e-06,0.00012254763212849707,1.930263078439315e-05,0.00024609615296422084
+lag1 det11 AB<=19,1049,2.8028653698861345e-05,2.0406307218723842e-07,3.0677943126616206e-06,0.00010710019719565277,4.150078140563894e-06,0.00023630652722131132
+lag1 det12 AB<=19,1057,7.796340966830919e-05,3.989044553387109e-07,6.120839493165348e-06,9.183499487460123e-05,-1.2731372500522754e-05,0.00033106840382769785
+lag1 det13 AB<=19,1070,3.6243338457189885e-05,1.8476253448330382e-07,1.7763630024984794e-06,0.00012849655076861745,1.7597933245680327e-05,0.0002655276949041499
+lag1 det14 AB<=19,1167,3.212687526559924e-05,2.327201268413393e-07,2.8545517643033463e-06,9.776719290804452e-05,1.2204574311281493e-05,0.0001924960873044636
+lag1 det15 AB<=19,1249,2.081472681236614e-05,1.3155628898889847e-07,1.5186934486500198e-06,5.9901704808201976e-05,-1.311472905113463e-05,0.0001486948068690676
+lag1 det16 AB<=19,1100,2.8303856155903256e-05,1.8997641278928102e-07,2.443462735806049e-06,0.00010199734995193284,1.1830868638456093e-05,0.00021558478864303564
+lag1 det17 AB<=19,1218,4.452777680789139e-05,3.2572714471138513e-07,1.8223566358435068e-06,7.620594185154124e-05,-1.1863557207344502e-05,0.00018490175736900856
+lag1 det18 AB<=19,904,5.825035652057259e-05,3.8801606362555486e-07,3.3698980831931087e-06,0.00011287905060099274,1.6532955738704134e-06,0.0002311035553270189
+shiftA lag=1 AB<=19,20249,9.073877380400547e-07,3.8082462265401904e-08,1.5162523298334422e-07,6.959267005537035e-07,-4.503939796941198e-05,5.708061894495865e-05
+shiftA lag=2 AB<=19,20233,8.734666679949036e-07,3.8068396014388656e-08,1.1569968244161153e-07,4.3778327452532243e-07,-4.524869249671575e-05,5.632950028309616e-05
+shiftA lag=3 AB<=19,3433,6.995845150096334e-07,9.770572460625099e-08,1.7269512070513898e-07,2.5482557929817557e-07,-4.591202594746505e-05,5.890950031719624e-05
+shiftB lag=1 AB<=19,20268,6.181267376154803e-07,3.748917529529955e-08,8.978825548691679e-08,4.820103292275347e-07,-4.490720482296863e-05,5.9339985909049715e-05
+shiftB lag=2 AB<=19,20200,6.495606683363114e-07,3.7585705589323966e-08,1.2183577363026645e-07,5.69663003976166e-07,-4.527706427983097e-05,5.861167851561051e-05
+shiftB lag=3 AB<=19,3428,3.820192843185782e-07,9.330629778948604e-08,1.5331720648001768e-07,-4.135330234915268e-09,-4.852236367043336e-05,5.257845063401015e-05
+
+### controls_measured.csv
+succ_exp,filt,det,kind,target_row,lag,shift,x,y,njy_per_pix,flux02,err02,npix02,flux04,err04,npix04,ndq,edge,sky,nsig_pix,pair_id,filt_c,det_c,x_c,y_c,kron,ab
+r0106201001001001002_0001,f062,1,control,0,1,centre,3326.50439453125,507.2024841308594,153.11127934771892,80.3994617672215,9.219789033206064,10,131.27606632756277,19.498527751470217,42.0,0,0,26.46221108156696,2.885832296041777,p00,f062,1,3326.50439453125,507.2024841308594,1964335.875,15.666959762573242
+r0106201001001001002_0001,f062,1,control,1,1,centre,2736.410400390625,3267.574462890625,153.11127934771892,4.908646817998878,13.512172394841064,12,-6.673449024226818,26.366898958105185,43.0,0,0,27.39016647031295,3.853057768751948,p00,f062,1,2736.410400390625,3267.574462890625,3332652.5,15.093025207519531
+r0106201001001001002_0001,f062,1,control,2,1,centre,3248.3115234375,3877.86962890625,153.11127934771892,61.31774538954863,9.028811533810927,10,76.97463460733191,18.844602689831184,41.0,0,0,25.569001202343923,2.8262324862334016,p00,f062,1,3248.3115234375,3877.86962890625,954108.75,16.451004028320312
+r0106201001001001002_0001,f062,7,control,3,1,centre,2036.9036865234373,2735.5048828125,141.14901604878688,91.16753266182296,9.058137606955878,10,150.49141553748547,19.154299212899463,42.0,0,0,25.83401354730825,2.8353533120186167,p00,f062,7,2036.9036865234373,2735.5048828125,2567379.25,15.37627410888672
+r0106201001001001002_0001,f062,7,control,4,1,centre,3135.586669921875,3429.87841796875,141.14901604878688,83.29611969210549,9.334383216886897,11,145.81003484577005,18.797564824685708,42.0,0,0,25.746935476467478,2.7832288800259644,p00,f062,7,3135.586669921875,3429.87841796875,2392381.75,15.452923774719238
+r0106201001001001002_0001,f062,7,control,5,1,centre,2350.470458984375,1422.689697265625,141.14901604878688,54.04065370838189,9.086150497103947,12,54.63927995249065,17.28002137164503,41.0,0,0,25.805587660797944,2.590957378125395,p00,f062,7,2350.470458984375,1422.689697265625,940350.8125,16.466773986816406
+r0106201001001001002_0001,f062,13,control,6,1,centre,2573.43408203125,979.9873046875,137.011106186806,121.75491544272238,8.523079232044623,10,427.2504448281778,18.03995844199155,42.0,0,0,26.198854432231933,2.667011178656732,p00,f062,13,2573.43408203125,979.9873046875,2501492.25,15.404501914978027
+r0106201001001001002_0001,f062,13,control,7,1,centre,2179.982421875,3291.89013671875,137.011106186806,84.88994251720453,8.586159055487883,9,369.46938946207456,18.911492074882137,41.0,0,0,26.477438189236107,2.835808473268046,p00,f062,13,2179.982421875,3291.89013671875,2433215.0,15.434548377990724
+r0106201001001001002_0001,f062,13,control,8,1,centre,2259.552001953125,2566.160400390625,137.011106186806,757.015870098788,18.91487870458494,10,3650.896101573441,39.65008394319701,41.0,0,0,31.041567516513048,5.911775219155477,p00,f062,13,2259.552001953125,2566.160400390625,3114099.75,15.166667938232422
+r0106201001001002002_0001,f106,3,control,36,1,centre,1685.834716796875,3068.724853515625,160.3518599414933,126.83233468117696,11.966881409234189,10,124.48382951744368,25.302024625423464,42.0,4,0,35.9075826408419,3.745995690980651,p04,f106,3,1685.834716796875,3068.724853515625,1328831.875,16.091323852539062
+r0106201001001002002_0001,f106,3,control,37,1,centre,1529.924560546875,2723.052490234375,160.3518599414933,128.00765892191097,11.3341674085976,9,413.9787213701613,25.285992876097712,42.0,0,0,36.89341561108144,3.743622170885631,p04,f106,3,1529.924560546875,2723.052490234375,3196968.75,15.138153076171877
+r0106201001001002002_0001,f106,3,control,38,1,centre,3746.35986328125,1760.5413818359375,160.3518599414933,681.1645739818068,103.48589448621796,12,1853.8608323887283,196.93298554081724,41.0,0,0,75.97126386017524,29.501143721096945,p04,f106,3,3746.35986328125,1760.5413818359375,2291467.25,15.499715805053713
+r0106201001001002002_0001,f106,9,control,39,1,centre,1926.275146484375,2573.541748046875,150.76928302636426,161.95926713664846,12.026152309326426,12,18.745124601616887,23.169291619358347,42.0,2,0,37.25818279408984,3.42939823001662,p04,f106,9,1926.275146484375,2573.541748046875,1240420.25,16.16607666015625
+r0106201001001002002_0001,f106,9,control,40,1,centre,4021.796142578125,3987.39697265625,150.76928302636426,197.8649944420219,11.263127346953532,10,312.7854485015381,23.82433851184015,42.0,0,0,37.285585030329045,3.5251822377027224,p04,f106,9,4021.796142578125,3987.39697265625,2375123.0,15.46078395843506
+r0106201001001002002_0001,f106,9,control,41,1,centre,157.31597900390625,2440.06787109375,150.76928302636426,286.4134662498423,10.859571575784395,10,382.4729523440291,22.66569757947573,41.0,0,0,36.99834570017484,3.399303868413367,p04,f106,9,157.31597900390625,2440.06787109375,2290689.0,15.500083923339844
+r0106201001001002002_0001,f106,15,control,42,1,centre,4009.520263671875,224.39268493652344,164.22347772104968,245.1971293501965,12.481962103226993,12,318.3264040293383,24.08228773885275,42.0,0,0,37.12420937531304,3.5571334059436635,p04,f106,15,4009.520263671875,224.39268493652344,4165374.25,14.85086441040039
+r0106201001001002002_0001,f106,15,control,43,1,centre,2585.4140625,1025.2908935546875,164.22347772104968,138.63848526301297,13.693621145503052,12,447.83096548103634,26.039598961704414,41.0,0,0,37.81194690082063,3.904993903603311,p04,f106,15,2585.4140625,1025.2908935546875,10452148.0,13.851985931396484
+r0106201001001002002_0001,f106,15,control,44,1,centre,1258.8812255859375,3273.923828125,164.22347772104968,99.8651772800464,11.362719120926885,9,211.97975888646607,25.349690399570942,42.0,0,0,36.195479421652166,3.753052667139954,p04,f106,15,1258.8812255859375,3273.923828125,3520734.5,15.033416748046877
+r0106201001001003002_0001,f129,1,control,54,1,centre,189.99038696289065,2267.6220703125,183.48819104979776,90.88548694867868,13.181924876571085,10,165.8431363959991,27.874442213586395,42.0,0,0,40.32443406175545,4.126169857351834,p06,f129,1,189.99038696289065,2267.6220703125,2280494.5,15.504927635192873
+r0106201001001003002_0001,f129,1,control,55,1,centre,3248.595458984375,3878.056396484375,183.48819104979776,61.38461419104996,11.89567471353242,10,65.1888883156355,25.15300332031058,42.0,0,0,40.48472031282226,3.723628762783585,p06,f129,1,3248.595458984375,3878.056396484375,1215670.375,16.187959671020508
+r0106201001001003002_0001,f129,1,control,56,1,centre,3140.763427734375,345.6220092773437,183.48819104979776,113.61543788145904,14.396373594629376,11,-159.16517966714585,28.99139231779821,42.0,2,0,41.03108472085199,4.292560292974437,p06,f129,1,3140.763427734375,345.6220092773437,1354028.75,16.07093048095703
+r0106201001001003002_0001,f129,7,control,57,1,centre,1005.0797729492188,1267.0074462890625,170.74490758147033,80.08531730633345,11.387020404519337,9,131.879520774047,25.09475398739244,41.0,0,0,40.04768364051375,3.76021751601026,p06,f129,7,1005.0797729492188,1267.0074462890625,923341.1875,16.486595153808594
+r0106201001001003002_0001,f129,7,control,58,1,centre,3965.30615234375,2218.582763671875,170.74490758147033,53.86651842681734,13.749179514232654,12,40.83393259743927,26.143800683580924,41.0,0,0,40.94515401358508,3.920934817342617,p06,f129,7,3965.30615234375,2218.582763671875,2994036.0,15.209358215332031
+r0106201001001003002_0001,f129,7,control,59,1,centre,1701.74658203125,798.3997192382812,170.74490758147033,100.4905594826758,13.5871917971272,11,142.1887949923986,27.366702933719488,42.0,0,0,40.63633991776457,4.051010738617641,p06,f129,7,1701.74658203125,798.3997192382812,1240272.125,16.16620635986328
+r0106201001001003002_0001,f129,13,control,60,1,centre,2573.25634765625,980.557373046875,168.49051627304232,179.5286345911333,14.257434464065629,11,685.1594047475561,28.737608256408635,42.0,0,0,40.9163034206493,4.249647727835227,p06,f129,13,2573.25634765625,980.557373046875,5587960.0,14.531866073608398
+r0106201001001003002_0001,f129,13,control,61,1,centre,3533.60400390625,2520.866943359375,168.49051627304232,150.74840560464582,12.080770965463072,10,565.2978848221593,25.54751681102124,42.0,0,0,39.96840331567164,3.781410773035211,p06,f129,13,3533.60400390625,2520.866943359375,9175836.0,13.993385314941406
+r0106201001001003002_0001,f129,13,control,62,1,centre,369.6300354003906,3871.770751953125,168.49051627304232,471.5929492718345,13.108146323032312,11,888.5615222519137,26.059374049783557,41.0,3,0,40.1837941305206,3.9082728738106254,p06,f129,13,369.6300354003906,3871.770751953125,1933300.125,15.68425178527832
+r0106201001001005002_0001,f158,5,control,72,1,centre,82.11727142333984,512.4365234375,152.29810472413126,47.60494962537825,14.21033167585855,10,38.63813402291393,30.243017208662724,42.0,0,0,42.70785064080093,4.438289931969021,p08,f158,5,82.11727142333984,512.4365234375,888055.1875,16.528900146484375
+r0106201001001005002_0001,f158,5,control,73,1,centre,2533.503173828125,1951.011962890625,152.29810472413126,72.36655563262721,12.769795308410034,12,86.68550453650546,24.306560798175298,41.0,0,0,38.541304739165895,3.639951698548847,p08,f158,5,2533.503173828125,1951.011962890625,691655.5,16.800273895263672
+r0106201001001005002_0001,f158,5,control,74,1,centre,2198.389892578125,3074.467529296875,152.29810472413126,51.49840276939958,14.045299441877582,12,47.860186597384114,26.709829851831408,41.0,0,0,38.870576954420926,4.005181691294095,p08,f158,5,2198.389892578125,3074.467529296875,582701.75,16.986385345458984
+r0106201001001005002_0001,f158,11,control,75,1,centre,3192.931396484375,1631.030517578125,156.68171757090906,129.80338128144754,10.96371506531701,9,363.01266350418985,24.459531171815744,42.0,0,0,38.28657405320511,3.621263504777544,p08,f158,11,3192.931396484375,1631.030517578125,3671100.5,14.988008499145508
+r0106201001001005002_0001,f158,11,control,76,1,centre,2016.3797607421875,2937.77783203125,156.68171757090906,21.041896044746636,17.311111646922868,11,93.14829285995008,34.92624054545022,42.0,0,0,41.51844658608543,5.157923925363134,p08,f158,11,2016.3797607421875,2937.77783203125,5603973.0,14.528759002685549
+r0106201001001005002_0001,f158,11,control,77,1,centre,1949.0980224609373,2379.1259765625,156.68171757090906,91.21626788228784,11.346519143962398,9,75.2597240408272,25.31514402148527,42.0,0,0,38.16518627557939,3.747631931344552,p08,f158,11,1949.0980224609373,2379.1259765625,629170.6875,16.903078079223633
+r0106201001001005002_0001,f158,17,control,78,1,centre,107.46292114257812,837.391845703125,126.82448030529756,125.1672412471719,12.561717406532892,12,214.5252611776687,23.885864300477408,41.0,0,0,39.79841482158978,3.582299226939906,p08,f158,17,107.46292114257812,837.391845703125,1396318.0,16.037538528442383
+r0106201001001005002_0001,f158,17,control,79,1,centre,2895.6328125,2577.681640625,126.82448030529756,113.7062680031967,13.069967204668288,12,288.9282238920084,24.85366732699164,41.0,8,0,39.9138306429812,3.727147239741304,p08,f158,17,2895.6328125,2577.681640625,2502633.25,15.404006004333496
+r0106201001001005002_0001,f158,17,control,80,1,centre,3872.656982421875,3011.718505859375,126.82448030529756,270.01755548600926,39.3100825109839,11,917.9671473578628,79.16064177600774,41.0,0,0,60.31013757963046,11.659700454723248,p08,f158,17,3872.656982421875,3011.718505859375,3015360.25,15.201652526855469
+r0106201001001006002_0001,f184,3,control,90,1,centre,2206.325439453125,1965.762451171875,229.17945182045665,155.13237503711056,14.85186328405298,11,620.1717832508717,29.525933806165472,41.0,0,0,40.85222932878268,4.428172601080688,p10,f184,3,2206.325439453125,1965.762451171875,9207889.0,13.989599227905272
+r0106201001001006002_0001,f184,3,control,91,1,centre,1407.73291015625,3403.314208984375,229.17945182045665,-15.824858021231934,24.124940074285284,10,-53.46127570447061,50.52583405444371,41.0,1,0,47.50103720829853,7.542574750622155,p10,f184,3,1407.73291015625,3403.314208984375,3609084.5,15.006507873535156
+r0106201001001006002_0001,f184,3,control,92,1,centre,2709.63525390625,433.40826416015625,229.17945182045665,79.38400730969329,15.071947464909783,12,111.1089225319419,28.28505250649752,40.0,0,0,40.54218980400846,4.2978347650496325,p10,f184,3,2709.63525390625,433.40826416015625,629991.125,16.901662826538086
+r0106201001001006002_0001,f184,9,control,93,1,centre,3502.203369140625,2806.07568359375,218.6157366608088,172.88357670880544,12.784431006798318,10,294.9386277698701,26.712730028853777,41.0,0,0,41.192904080633205,4.000279918198152,p10,f184,9,3502.203369140625,2806.07568359375,940310.5625,16.466821670532227
+r0106201001001006002_0001,f184,9,control,94,1,centre,3421.4658203125,806.5863037109375,218.6157366608088,138.3183190974119,12.766571129690172,12,233.0134635670016,25.23173971837145,44.0,0,0,41.24040844577722,3.639984669543099,p10,f184,9,3421.4658203125,806.5863037109375,824530.8125,16.609481811523438
+r0106201001001006002_0001,f184,9,control,95,1,centre,4022.2041015625,3987.1552734375,218.6157366608088,246.19346294185505,12.89592567754626,10,550.8917253029701,27.266337644920903,42.0,0,0,41.21040568884416,4.036814635935,p10,f184,9,4022.2041015625,3987.1552734375,2828792.25,15.270998001098633
+r0106201001001006002_0001,f184,15,control,96,1,centre,1258.2586669921875,3273.57763671875,234.75549993044,154.82555382604238,13.802830293186858,11,356.6148243420049,27.437295289973488,41.0,0,0,41.50751962555016,4.115583751542948,p10,f184,15,1258.2586669921875,3273.57763671875,4063303.5,14.877801895141602
+r0106201001001006002_0001,f184,15,control,97,1,centre,3802.021484375,2556.33837890625,234.75549993044,56.31095146139357,13.239935936215804,10,125.44707428706432,27.630642050726223,41.0,0,0,41.51596585933802,4.144585691368198,p10,f184,15,3802.021484375,2556.33837890625,599643.3125,16.95526695251465
+r0106201001001006002_0001,f184,15,control,98,1,centre,2584.166015625,1026.4383544921875,234.75549993044,139.51557534134753,14.46031124859378,10,645.6560738618998,30.58527463567169,42.0,0,0,43.597657276243936,4.525946678355018,p10,f184,15,2584.166015625,1026.4383544921875,22451218.0,13.02189826965332
+r0106201001001007002_0001,f087,5,control,18,1,centre,3182.958251953125,2855.687255859375,166.71514219044238,36.70179348510103,12.270787920300933,10,66.25693611456649,25.61113632545266,41.0,0,0,33.34172470410452,3.8410481071806073,p02,f087,5,3182.958251953125,2855.687255859375,2235648.25,15.526491165161133
+r0106201001001007002_0001,f087,5,control,19,1,centre,1328.2611083984375,3924.864990234375,166.71514219044238,121.49785914677484,11.553456931341762,10,118.87769542328738,24.11682074247777,41.0,0,0,33.63203034008819,3.6163558295138527,p02,f087,5,1328.2611083984375,3924.864990234375,1177424.5,16.222667694091797
+r0106201001001007002_0001,f087,5,control,20,1,centre,3395.48486328125,1733.8525390625,166.71514219044238,116.08732584961544,11.484290859761243,10,73.62599683322739,24.287623418335706,42.0,0,0,33.67283537544163,3.5946307817752494,p02,f087,5,3395.48486328125,1733.8525390625,815448.0625,16.621509552001953
+r0106201001001007002_0001,f087,11,control,21,1,centre,4020.8076171875,3695.200439453125,171.16751089285043,77557.37283538673,8.100618883467373,10,365381.4895828781,17.52006240394373,41.0,10,0,-0.3436750367944787,2.5027444501431844,p02,f087,11,4020.8076171875,3695.200439453125,1688009.75,15.831562042236328
+r0106201001001007002_0001,f087,11,control,22,1,centre,4003.030029296875,3674.7041015625,171.16751089285043,154410.54436505688,88.18488151457412,10,369537.136009912,186.2791241567263,41.0,10,0,35.524218368957015,27.48639396515553,p02,f087,11,4003.030029296875,3674.7041015625,617711.0625,16.923036575317383
+r0106201001001007002_0001,f087,11,control,23,1,centre,1144.3145751953125,701.0479736328125,171.16751089285043,189.7500137520552,12.47046513100874,10,481.5601513896518,26.024820656303586,41.0,0,0,34.571712817356186,3.9037130991932334,p02,f087,11,1144.3145751953125,701.0479736328125,6159976.0,14.42605209350586
+r0106201001001007002_0001,f087,17,control,24,1,centre,831.3807373046875,2792.3935546875,138.2140961108993,152.04532895417523,12.366868030557844,12,422.6442970609846,23.244328834285167,40.0,0,0,33.62016147399037,3.523940753028107,p02,f087,17,831.3807373046875,2792.3935546875,3211033.75,15.13338851928711
+r0106201001001007002_0001,f087,17,control,25,1,centre,186.87779235839844,3739.77294921875,138.2140961108993,111.48411663933334,10.867929396624238,10,133.30105480893684,22.68179931880235,41.0,0,0,33.60067709624472,3.401990485024922,p02,f087,17,186.87779235839844,3739.77294921875,669356.875,16.83585548400879
+r0106201001001007002_0001,f087,17,control,26,1,centre,1700.7032470703125,3641.3486328125,138.2140961108993,137.39028104961145,12.17426295286128,11,173.420335980463,24.200025681712376,41.0,0,0,33.95632954894997,3.6299945541269767,p02,f087,17,1700.7032470703125,3641.3486328125,831486.6875,16.600360870361328
+r0106201002001001002_0001,f062,6,control,9,1,centre,589.7547607421875,371.7506408691406,117.68543001799613,137.1165519746995,8.921352069669574,11,205.44541158052365,17.742073740455186,41.0,1,0,24.485362710376027,2.6595870438721105,p01,f062,6,589.7547607421875,371.7506408691406,589763.8125,16.973304748535156
+r0106201002001001002_0001,f062,6,control,10,1,centre,790.4630126953125,3813.62109375,117.68543001799613,96.21264172469668,9.210008784038754,12,252.73999611861456,17.511689098772177,41.0,3,0,24.409142962600427,2.626537641630244,p01,f062,6,790.4630126953125,3813.62109375,1624186.75,15.873409271240234
+r0106201002001001002_0001,f062,6,control,11,1,centre,578.4094848632812,1881.6788330078125,117.68543001799613,51.41068327654051,14.870669659030808,12,200.13908282536428,28.357254393830768,41.0,1,0,26.67140526183329,4.235297212049473,p01,f062,6,578.4094848632812,1881.6788330078125,5800401.0,14.49135398864746
+r0106201002001001002_0001,f062,12,control,12,1,centre,409.0652160644531,1267.23974609375,131.56431707126822,206.1600146914587,9.043755918734462,10,739.0531575592984,18.87691558236306,41.0,2,0,25.215583928588224,2.830851595539978,p01,f062,12,409.0652160644531,1267.23974609375,2845651.75,15.264545440673828
+r0106201002001001002_0001,f062,12,control,13,1,centre,1131.8128662109375,2817.060302734375,131.56431707126822,127.11390570453112,8.438984449178374,10,326.7308736461205,17.611456710230723,41.0,1,0,24.884218952291587,2.641711739863613,p01,f062,12,1131.8128662109375,2817.060302734375,1369038.0,16.0589599609375
+r0106201002001001002_0001,f062,12,control,14,1,centre,1603.5595703125,3162.58251953125,131.56431707126822,-0.6981476427542808,10.574866204722088,12,30.7742302296876,20.715751567319305,43.0,0,0,25.07411705589816,3.0104956555945845,p01,f062,12,1603.5595703125,3162.58251953125,1126530.875,16.270641326904297
+r0106201002001001002_0001,f062,18,control,15,1,centre,3365.355224609375,2899.712646484375,108.87299684753133,81.28316012728382,10.696268048870172,11,104.05701540483044,21.26449027598097,41.0,0,0,26.19775565292452,3.189156821735576,p01,f062,18,3365.355224609375,2899.712646484375,670592.75,16.833852767944336
+r0106201002001001002_0001,f062,18,control,16,1,centre,1291.406005859375,2235.629638671875,108.87299684753133,152.67555939274493,8.519795077410125,12,468.771870483029,15.98540178244376,40.0,0,0,24.82821853991724,2.429700448122785,p01,f062,18,1291.406005859375,2235.629638671875,1881374.125,15.713811874389648
+r0106201002001001002_0001,f062,18,control,17,1,centre,640.5901489257812,2503.718994140625,108.87299684753133,-2.2900251325383034,9.200838066682326,12,-15.160226048195725,17.628014560529635,41.0,0,0,24.79813965498705,2.614871554218237,p01,f062,18,640.5901489257812,2503.718994140625,981055.5625,16.420764923095703
+r0106201002001002002_0001,f106,2,control,45,1,centre,4047.028076171875,129.51568603515625,159.36892992864193,91.08236827119244,11.810760348411003,11,70.29114017522221,23.798709194344152,42.0,0,0,39.40434997030412,3.520797389244796,p05,f106,2,4047.028076171875,129.51568603515625,650093.625,16.8675594329834
+r0106201002001002002_0001,f106,2,control,46,1,centre,1285.4715576171875,2252.76513671875,159.36892992864193,220.0167662503007,11.691749553242284,10,325.88600151654083,24.721810440764404,42.0,0,0,38.01238687017432,3.6597953434443866,p05,f106,2,1285.4715576171875,2252.76513671875,1780816.625,15.77345085144043
+r0106201002001002002_0001,f106,2,control,47,1,centre,3017.619873046875,1637.5511474609375,159.36892992864193,74.59899018074006,17.59287136263987,12,281.59313525424875,33.55280325973882,41.0,0,0,41.23595885801005,5.010299093237303,p05,f106,2,3017.619873046875,1637.5511474609375,8047153.0,14.135894775390623
+r0106201002001002002_0001,f106,8,control,48,1,centre,611.3631591796875,1126.526123046875,152.57204293151307,164.9270727754614,12.19414771755144,12,187.9967358450465,23.186937598988838,41.0,0,0,38.99370009540334,3.477477205390527,p05,f106,8,611.3631591796875,1126.526123046875,1390966.625,16.04170799255371
+r0106201002001002002_0001,f106,8,control,49,1,centre,2094.29736328125,4011.7666015625,152.57204293151307,305.5335683457391,11.803316016807385,11,393.01385209235,23.4804457286036,41.0,0,0,38.2997685996204,3.5183283070549773,p05,f106,8,2094.29736328125,4011.7666015625,775938.0,16.675430297851562
+r0106201002001002002_0001,f106,8,control,50,1,centre,1072.558837890625,983.7948608398438,152.57204293151307,160.6246729478006,11.888857102379484,10,268.8614533935371,24.81105320831119,41.0,0,0,39.33360435041445,3.7216484483479033,p05,f106,8,1072.558837890625,983.7948608398438,3978228.0,14.900775909423828
+r0106201002001002002_0001,f106,14,control,51,1,centre,571.9840698242188,2784.444091796875,157.62571786954112,136.0982417081473,13.286807731719458,10,268.1423264225371,28.091087929577316,42.0,0,0,38.45911128739902,4.159258282981107,p05,f106,14,571.9840698242188,2784.444091796875,3079696.0,15.178730010986328
+r0106201002001002002_0001,f106,14,control,52,1,centre,1379.4620361328125,1364.485595703125,157.62571786954112,157.05767787320016,12.802126767966186,12,168.37076884787,25.292628292201886,44.0,0,0,38.70552924662911,3.650676438253977,p05,f106,14,1379.4620361328125,1364.485595703125,1984405.5,15.655923843383787
+r0106201002001002002_0001,f106,14,control,53,1,centre,1366.824951171875,341.9115295410156,157.62571786954112,95.70307051409873,12.868592758073069,9,91.36211488440031,28.71103242246833,42.0,0,0,38.87998917818864,4.250356300441783,p05,f106,14,1366.824951171875,341.9115295410156,721581.3125,16.75428581237793
+r0106201002001003002_0001,f129,6,control,63,1,centre,553.524658203125,1884.281494140625,138.0040675306814,42.28337709732785,21.05742965455488,12,146.033136555395,40.74901144522073,42.0,0,0,41.475746596151,5.993135776734778,p07,f129,6,553.524658203125,1884.281494140625,4528099.0,14.760210037231444
+r0106201002001003002_0001,f129,6,control,64,1,centre,456.4728698730469,161.79393005371094,138.0040675306814,152.33638727971172,12.281080790977605,10,210.92867678055453,25.967931483621797,42.0,0,0,37.71507929484891,3.844270020205824,p07,f129,6,456.4728698730469,161.79393005371094,809134.75,16.629947662353516
+r0106201002001003002_0001,f129,6,control,65,1,centre,728.52392578125,3736.5654296875,138.0040675306814,-0.0055050386306588,20.49787822056475,12,59.21955955445128,40.718258583408,44.0,0,0,39.61138310986517,5.832083347543895,p07,f129,6,728.52392578125,3736.5654296875,1479914.375,15.974408149719238
+r0106201002001003002_0001,f129,12,control,66,1,centre,299.10772705078125,1007.15771484375,145.14678262109103,305.72411033348584,12.15888410312622,9,1623.5611250272775,27.23988813885916,42.0,1,0,39.50308471344803,4.011008941648671,p07,f129,12,299.10772705078125,1007.15771484375,6286054.0,14.404054641723633
+r0106201002001003002_0001,f129,12,control,67,1,centre,304.4864196777344,1668.4835205078125,145.14678262109103,443.5178392441673,12.66380981338097,12,1624.7010061651506,25.01329521469814,44.0,1,0,38.62137283481905,3.611591859251455,p07,f129,12,304.4864196777344,1668.4835205078125,2882545.25,15.250558853149414
+r0106201002001003002_0001,f129,12,control,68,1,centre,1382.47802734375,3450.433349609375,145.14678262109103,9.176172282354692,13.917185373342868,12,78.14801753436805,27.79303333657822,44.0,0,0,38.16395915442351,3.9509515990542585,p07,f129,12,1382.47802734375,3450.433349609375,2194178.5,15.546819686889648
+r0106201002001003002_0001,f129,18,control,69,1,centre,2597.032470703125,1209.50927734375,124.46972958075057,183.4008028283069,11.77116204263618,11,472.5001865977399,23.408178696536712,41.0,2,0,38.084164303499,3.5092392847669887,p07,f129,18,2597.032470703125,1209.50927734375,2003916.75,15.645299911499023
+r0106201002001003002_0001,f129,18,control,70,1,centre,3655.591552734375,3013.748291015625,124.46972958075057,104.79979635063816,13.059182043730818,11,103.4031373970773,26.35296678120208,42.0,0,0,38.544756467393285,3.890741464283219,p07,f129,18,3655.591552734375,3013.748291015625,614182.25,16.929256439208984
+r0106201002001003002_0001,f129,18,control,71,1,centre,2253.778564453125,852.001708984375,124.46972958075057,135.50967482717869,12.148573495324896,10,224.2360673672841,25.3605926074039,41.0,0,0,38.692742742109374,3.8025540082726272,p07,f129,18,2253.778564453125,852.001708984375,953941.125,16.451194763183594
+r0106201002001005002_0001,f158,4,control,81,1,centre,696.515380859375,2599.045654296875,154.37822743513146,130.05802078174446,12.799436959819705,11,261.8525304181275,25.44419652821056,41.0,0,0,39.765495623343256,3.816316036987452,p09,f158,4,696.515380859375,2599.045654296875,1558910.5,15.917946815490724
+r0106201002001005002_0001,f158,4,control,82,1,centre,1521.5020751953125,3311.699462890625,154.37822743513146,-11.014291993559668,14.031270035914954,12,67.66203072405564,27.29633061808709,42.0,0,0,40.58453532718929,3.98407297617048,p09,f158,4,1521.5020751953125,3311.699462890625,1425015.0,16.01544952392578
+r0106201002001005002_0001,f158,4,control,83,1,centre,1790.3258056640625,151.53857421875,154.37822743513146,22.38112026274764,14.01660917523921,12,-33.97836268432475,27.005612920783094,42.0,0,0,40.34982399985694,3.9969002241886016,p09,f158,4,1790.3258056640625,151.53857421875,1326946.5,16.092866897583008
+r0106201002001005002_0001,f158,10,control,84,1,centre,1981.924072265625,1357.285400390625,164.86872257587245,120.07798688684724,11.2719574763534,10,177.2020674503093,23.55396019065858,41.0,0,0,40.06668899429567,3.526944230551383,p09,f158,10,1981.924072265625,1357.285400390625,741936.25,16.724082946777344
+r0106201002001005002_0001,f158,10,control,85,1,centre,551.3934326171875,2989.9140625,164.86872257587245,232.51798829459375,12.193734562976177,10,838.4252517444831,25.783240827913357,42.0,1,0,39.96331202493928,3.81692857596334,p09,f158,10,551.3934326171875,2989.9140625,5253300.5,14.598918914794922
+r0106201002001005002_0001,f158,10,control,86,1,centre,1831.67431640625,2992.3046875,164.86872257587245,157.40716018010124,11.856426889809004,11,496.6675554492762,23.58328950214251,41.0,1,0,39.33478575087858,3.53432728600171,p09,f158,10,1831.67431640625,2992.3046875,3331927.75,15.093259811401367
+r0106201002001005002_0001,f158,16,control,87,1,centre,2635.588134765625,811.9133911132812,158.71904661611217,3895.38937485021,324.3127092094947,10,15202.12042189088,698.2108015032088,42.0,0,0,178.52528628777796,100.88354219168288,p09,f158,16,2635.588134765625,811.9133911132812,4906792.5,14.673006057739258
+r0106201002001005002_0001,f158,16,control,88,1,centre,3572.267822265625,1291.080810546875,158.71904661611217,135.5756724487267,12.15007306241088,10,426.8591675357724,25.36069146266484,41.0,0,0,40.85430721114412,3.803182441423764,p09,f158,16,3572.267822265625,1291.080810546875,6326550.5,14.39708137512207
+r0106201002001005002_0001,f158,16,control,89,1,centre,2224.44091796875,865.1775512695312,158.71904661611217,98.6137632741998,11.655402704883436,10,153.4302615509676,24.325287318678075,41.0,0,0,40.506145850310105,3.648493439188485,p09,f158,16,2224.44091796875,865.1775512695312,1685032.875,15.833478927612305
+r0106201002001006002_0001,f184,2,control,99,1,centre,3017.81298828125,1647.3050537109375,235.44678687133256,25.50846864296846,18.216711572598687,10,294.4951180593068,38.20152603408231,41.0,0,0,46.62931161509626,5.692775693797305,p11,f184,2,3017.81298828125,1647.3050537109375,9752474.0,13.927213668823242
+r0106201002001006002_0001,f184,2,control,100,1,centre,199.6889495849609,2430.8740234375,235.44678687133256,199.37513911590852,15.64620990586344,10,632.609340657567,32.73127409290223,41.0,0,0,43.76579903601226,4.893690436102671,p11,f184,2,199.6889495849609,2430.8740234375,932484.125,16.475894927978516
+r0106201002001006002_0001,f184,2,control,101,1,centre,1209.1075439453125,1114.4415283203125,235.44678687133256,191.2195467733308,13.063679448597998,11,310.09537543371414,26.307615144799424,42.0,0,0,42.84699546251703,3.895191473922124,p11,f184,2,1209.1075439453125,1114.4415283203125,1307448.25,16.108938217163086
+r0106201002001006002_0001,f184,8,control,102,1,centre,358.7582702636719,846.3994750976562,227.29024486874025,166.43232445366243,14.323438518436877,11,340.0644322925319,28.84620964509231,42.0,0,0,43.90725772279356,4.270716617794446,p11,f184,8,358.7582702636719,846.3994750976562,2883822.75,15.250078201293944
+r0106201002001006002_0001,f184,8,control,103,1,centre,3288.175537109375,357.8379821777344,227.29024486874025,151.12117323597386,12.912466521584486,9,238.87409133901875,28.435181533732727,41.0,0,0,42.79997885356427,4.264926942437255,p11,f184,8,3288.175537109375,357.8379821777344,1086011.125,16.310413360595703
+r0106201002001006002_0001,f184,8,control,104,1,centre,3142.173095703125,908.24951171875,227.29024486874025,251.65729940514652,13.846645192211968,10,711.9198671140064,29.33735303784106,42.0,0,0,44.08094075588907,4.331355056314341,p11,f184,8,3142.173095703125,908.24951171875,6984630.5,14.289640426635742
+r0106201002001006002_0001,f184,14,control,105,1,centre,1358.63916015625,1074.4442138671875,226.23397657343344,444.72037862435576,16.912344224658522,12,1317.8500204509992,32.15849760663047,41.0,0,0,47.02645923240219,4.822993200772667,p11,f184,14,1358.63916015625,1074.4442138671875,8832524.0,14.034788131713867
+r0106201002001006002_0001,f184,14,control,106,1,centre,3514.920654296875,1706.9068603515625,226.23397657343344,120.18138093269546,11.451809247718838,9,233.4469475527678,25.553294976672145,42.0,0,0,43.26023016404888,3.7822660271095048,p11,f184,14,3514.920654296875,1706.9068603515625,1506288.875,15.955228805541992
+r0106201002001006002_0001,f184,14,control,107,1,centre,1379.2384033203125,1364.3692626953125,226.23397657343344,139.05655347978092,12.725291174597176,11,284.8697861858848,25.30261942058104,41.0,0,0,42.7918747545111,3.793861538923104,p11,f184,14,1379.2384033203125,1364.3692626953125,2527317.75,15.393350601196287
+r0106201002001007002_0001,f087,4,control,27,1,centre,2420.056884765625,1912.9312744140625,171.40015146525508,499.2424948680615,11.70857955757496,9,1514.6185850243105,26.47285137941762,43.0,1,0,34.174721748934026,3.8665533903616383,p03,f087,4,2420.056884765625,1912.9312744140625,2257630.25,15.515867233276367
+r0106201002001007002_0001,f087,4,control,28,1,centre,1967.34716796875,1844.6285400390625,171.40015146525508,646.9387585558692,14.96668852481966,12,1922.7173111383413,28.50372205577826,41.0,4,0,34.551997465802685,4.265117368951919,p03,f087,4,1967.34716796875,1844.6285400390625,3053568.0,15.187980651855469
+r0106201002001007002_0001,f087,4,control,29,1,centre,368.8741760253906,1419.3173828125,171.40015146525508,168.60709644887953,11.901599991746314,10,208.58620852428007,24.843538627039024,41.0,0,0,33.82413597250024,3.725328338216716,p03,f087,4,368.8741760253906,1419.3173828125,701832.5625,16.78441619873047
+r0106201002001007002_0001,f087,10,control,30,1,centre,551.7010498046875,2989.6796875,180.3031707114314,268.9177469414265,12.308949085237185,10,966.1601696372562,25.700035620556733,41.0,2,0,34.1438863015049,3.852508041809705,p03,f087,10,551.7010498046875,2989.6796875,6021216.5,14.450788497924805
+r0106201002001007002_0001,f087,10,control,31,1,centre,1384.5169677734375,2904.2587890625,180.3031707114314,212.13476874320696,13.129573989319562,12,214.309483176844,25.293665468933856,42.0,0,0,34.40790286534214,3.744145236706706,p03,f087,10,1384.5169677734375,2904.2587890625,1025829.125,16.372312545776367
+r0106201002001007002_0001,f087,10,control,32,1,centre,3634.832763671875,664.9639892578125,180.3031707114314,205.3799189149761,11.30146463494371,9,296.33693654745053,24.88751455459734,41.0,0,0,34.534482616144174,3.732820598605404,p03,f087,10,3634.832763671875,664.9639892578125,940337.3125,16.46678924560547
+r0106201002001007002_0001,f087,16,control,33,1,centre,836.9722900390625,1871.8165283203125,167.65362854841223,100.75337716030198,12.5254313290808,10,33.55628438964446,26.13953052734338,41.0,0,0,34.86159653134267,3.9209195357753943,p03,f087,16,836.9722900390625,1871.8165283203125,723090.0625,16.752017974853516
+r0106201002001007002_0001,f087,16,control,34,1,centre,3572.77392578125,1290.5999755859375,167.65362854841223,182.7706158081048,11.942676746890792,10,409.635137136583,25.249314160732,42.0,0,0,34.699210088883135,3.738495971601089,p03,f087,16,3572.77392578125,1290.5999755859375,3406508.5,15.069225311279297
+r0106201002001007002_0001,f087,16,control,35,1,centre,3042.19775390625,867.269775390625,167.65362854841223,137.8887748596591,12.004261834209233,10,157.1326868752733,25.38260712780372,42.0,0,0,34.68829280742302,3.757619111003183,p03,f087,16,3042.19775390625,867.269775390625,1699082.0,15.824464797973633
+r0106202001001001002_0001,f062,1,control,108,1,centre,2088.939208984375,25.30290412902832,153.11127934771892,72.6305424287648,12.523766264590623,10,135.19304586808835,26.137596478798045,41.0,0,0,31.85440204542408,3.920317487712744,p12,f062,1,2088.939208984375,25.30290412902832,2331021.75,15.481133460998535
+r0106202001001001002_0001,f062,1,control,109,1,centre,3421.60302734375,316.0555419921875,153.11127934771892,112.80501671047004,11.82292092658714,10,491.1843842929873,25.061942611966995,42.0,0,0,31.569538604817502,3.697694718466826,p12,f062,1,3421.60302734375,316.0555419921875,5730693.0,14.504480361938477
+r0106202001001001002_0001,f062,1,control,110,1,centre,1067.5362548828125,318.6728210449219,153.11127934771892,8.10168590585714,15.350630780655514,12,35.00578485165715,29.61700286985025,42.0,0,0,31.86504769171957,4.374652085993741,p12,f062,1,1067.5362548828125,318.6728210449219,9827643.0,13.91887664794922
+r0106202001001001002_0001,f062,7,control,111,1,centre,1602.2894287109375,901.4611206054688,141.14901604878688,81.53482315926145,11.266103684677462,12,109.76467095864471,21.71514506148001,42.0,0,0,29.799085035090663,3.212008502070515,p12,f062,7,1602.2894287109375,901.4611206054688,1744187.125,15.79601764678955
+r0106202001001001002_0001,f062,7,control,112,1,centre,3267.927978515625,1199.6573486328125,141.14901604878688,59.63900533371056,9.977886269318107,10,76.37573508606552,20.825476501031503,41.0,10,0,30.838855167443167,3.123315423374035,p12,f062,7,3267.927978515625,1199.6573486328125,928427.125,16.48063087463379
+r0106202001001001002_0001,f062,7,control,113,1,centre,1151.8331298828125,2436.07373046875,141.14901604878688,79.9425276184255,8.637545643637194,9,136.5533568095771,19.021166712971823,41.0,0,0,29.50690940810641,2.852940688790987,p12,f062,7,1151.8331298828125,2436.07373046875,1012482.5625,16.38652992248535
+r0106202001001001002_0001,f062,13,control,114,1,centre,3582.9873046875,3226.385009765625,137.011106186806,104.01716473092335,9.60599617826769,10,339.0310199273198,20.316558677652427,42.0,0,0,29.613469498377693,3.006653474253456,p12,f062,13,3582.9873046875,3226.385009765625,2540674.75,15.38762664794922
+r0106202001001001002_0001,f062,13,control,115,1,centre,1698.64404296875,2083.9794921875,137.011106186806,133.17538767669515,9.643560332907988,10,501.15403084962657,20.165758704095108,41.0,1,0,30.21912049206722,3.016663474222605,p12,f062,13,1698.64404296875,2083.9794921875,3054853.25,15.187524795532228
+r0106202001001001002_0001,f062,13,control,116,1,centre,2894.029541015625,3442.537109375,137.011106186806,119.83265444507542,10.950019194500928,11,387.3171133026141,22.09234231542938,42.0,0,0,29.90919779778097,3.262607690277439,p12,f062,13,2894.029541015625,3442.537109375,7726241.0,14.180078506469728
+r0106202001001002002_0001,f106,3,control,144,1,centre,1991.1859130859373,1563.08349609375,160.3518599414933,151.8192045153071,11.497783828893423,10,494.9233999155689,24.000608059130855,41.0,0,0,37.52265976810207,3.598929551839332,p16,f106,3,1991.1859130859373,1563.08349609375,4750937.5,14.708051681518556
+r0106202001001002002_0001,f106,3,control,145,1,centre,404.9781494140625,2643.7021484375,160.3518599414933,130.69519059635468,14.53019479957984,10,429.8330170821304,30.374194533724065,41.0,0,0,38.16219758487871,4.545811739358383,p16,f106,3,404.9781494140625,2643.7021484375,9024397.0,14.01145362854004
+r0106202001001002002_0001,f106,3,control,146,1,centre,1650.39892578125,2741.5703125,160.3518599414933,172.89430921384502,15.165215017386616,12,150.51353692738414,29.33790796075488,42.0,0,0,38.41770638680276,4.316731624515837,p16,f106,3,1650.39892578125,2741.5703125,1281056.875,16.131078720092773
+r0106202001001002002_0001,f106,9,control,147,1,centre,1454.616455078125,2814.561279296875,150.76928302636426,161.68782840725433,12.014837189015047,12,168.32506924692623,22.84598207406676,41.0,0,0,38.2303567118051,3.426342161751984,p16,f106,9,1454.616455078125,2814.561279296875,1706402.625,15.819795608520508
+r0106202001001002002_0001,f106,9,control,148,1,centre,449.4774475097656,786.3511962890625,150.76928302636426,374.3302734892431,11.289570162740068,12,492.6306474697666,21.482726653613845,41.0,1,0,38.37388763470532,3.218447913574207,p16,f106,9,449.4774475097656,786.3511962890625,2340933.25,15.476527214050291
+r0106202001001002002_0001,f106,9,control,149,1,centre,3287.36669921875,3999.468017578125,150.76928302636426,291.1943465608044,13.118994231731715,12,1051.3084576413808,24.944139974416853,41.0,0,0,39.14339688679247,3.7413137140204937,p16,f106,9,3287.36669921875,3999.468017578125,7639264.0,14.192371368408203
+r0106202001001002002_0001,f106,15,control,150,1,centre,4016.06298828125,2162.06884765625,164.22347772104968,42.49740449953508,14.564203296521368,9,2.5875705480779945,32.92714579015487,43.0,1,0,40.03538346939377,4.809666298454967,p16,f106,15,4016.06298828125,2162.06884765625,694804.1875,16.795345306396484
+r0106202001001002002_0001,f106,15,control,151,1,centre,2503.747314453125,2114.014892578125,164.22347772104968,98.38446381135525,12.614582454991602,10,403.1236545422464,26.374980942276363,41.0,0,0,38.85378154104762,3.946232712177076,p16,f106,15,2503.747314453125,2114.014892578125,10565363.0,13.840288162231444
+r0106202001001002002_0001,f106,15,control,152,1,centre,2968.685546875,1746.5782470703125,164.22347772104968,51.59299172088809,13.53771173656712,12,79.81335677911028,25.803481660151736,41.0,0,0,38.09147902993844,3.856464426325108,p16,f106,15,2968.685546875,1746.5782470703125,776070.0625,16.675247192382812
+r0106202001001003002_0001,f129,1,control,162,1,centre,2509.553955078125,1600.574462890625,183.48819104979776,-11.374289474787206,15.81778612461536,12,12.513693599035635,31.30929198748837,44.0,0,0,41.57261782025482,4.507153344410527,p18,f129,1,2509.553955078125,1600.574462890625,1025470.375,16.372692108154297
+r0106202001001003002_0001,f129,1,control,163,1,centre,1308.6295166015625,1071.2261962890625,183.48819104979776,73.82845067646753,11.6583962724136,11,80.98040608305719,23.179894289153022,41.0,1,0,40.20650173614709,3.4758622098329286,p18,f129,1,1308.6295166015625,1071.2261962890625,892837.75,16.523067474365234
+r0106202001001003002_0001,f129,1,control,164,1,centre,1982.4656982421875,2836.4111328125,183.48819104979776,-42.194659059170505,15.75646353020818,12,-77.60411290001954,31.242041539673547,44.0,0,0,42.82932130579519,4.486471337356418,p18,f129,1,1982.4656982421875,2836.4111328125,5577651.0,14.533870697021484
+r0106202001001003002_0001,f129,7,control,165,1,centre,1321.0374755859375,2435.846435546875,170.74490758147033,104.97013724735451,13.90912069632694,9,141.795440255022,30.679189947767917,41.0,0,0,42.48202285892263,4.591863348728485,p18,f129,7,1321.0374755859375,2435.846435546875,1152916.125,16.245506286621094
+r0106202001001003002_0001,f129,7,control,166,1,centre,3268.64892578125,1199.772705078125,170.74490758147033,71.9065461284155,12.011520635241416,10,115.18181603423731,25.401071358113946,42.0,10,0,41.50984046511623,3.7597346775703566,p18,f129,7,3268.64892578125,1199.772705078125,954050.875,16.45107078552246
+r0106202001001003002_0001,f129,7,control,167,1,centre,838.0302734375,1197.7069091796875,170.74490758147033,76.89163125946173,12.251027489953042,10,133.7231797266306,25.57293766204849,41.0,3,0,41.182058632246566,3.8347028897160462,p18,f129,7,838.0302734375,1197.7069091796875,4669262.5,14.726879119873049
+r0106202001001003002_0001,f129,13,control,168,1,centre,418.3762817382813,715.5821533203125,168.49051627304232,413.7621524641202,12.962430719043628,12,971.6523949369116,24.33417700942174,40.0,1,0,41.269727738846775,3.695732976798373,p18,f129,13,418.3762817382813,715.5821533203125,2979446.75,15.21466064453125
+r0106202001001003002_0001,f129,13,control,169,1,centre,1520.173828125,3680.774658203125,168.49051627304232,219.2914702226965,11.600343171005886,10,423.0511810698125,24.22052692240774,41.0,0,0,41.23044023729347,3.630725502606247,p18,f129,13,1520.173828125,3680.774658203125,3012716.5,15.202604293823242
+r0106202001001003002_0001,f129,13,control,170,1,centre,2767.609619140625,1143.946044921875,168.49051627304232,148.04693543537005,12.34171257178794,10,176.88060225308587,26.097732851629072,42.0,0,0,40.35405126875447,3.863168913389989,p18,f129,13,2767.609619140625,1143.946044921875,674428.0625,16.827659606933594
+r0106202001001005002_0001,f158,5,control,180,1,centre,2857.481201171875,347.14306640625,152.29810472413126,48.40042623585853,13.14229179245548,10,31.28268960062647,27.818803315690253,42.0,0,0,40.29793459618576,4.112347158513497,p20,f158,5,2857.481201171875,347.14306640625,603666.0,16.948009490966797
+r0106202001001005002_0001,f158,5,control,181,1,centre,2121.351806640625,1210.162353515625,152.29810472413126,104.02641806706802,11.213186750206804,10,102.6020333636797,23.40098553614786,41.0,0,0,39.0174401102198,3.5101388392993726,p20,f158,5,2121.351806640625,1210.162353515625,1650622.5,15.855880737304688
+r0106202001001005002_0001,f158,5,control,182,1,centre,672.234375,3208.735107421875,152.29810472413126,52.90863083951113,11.888946134086495,11,38.41294642269675,23.635568808192687,41.0,0,0,39.43866008979705,3.544760985189944,p20,f158,5,672.234375,3208.735107421875,1280544.0,16.131511688232422
+r0106202001001005002_0001,f158,11,control,183,1,centre,2190.04638671875,1935.674560546875,156.68171757090906,133.44738670558127,10.227143134919237,10,247.4062064249987,21.3482578554837,41.0,0,0,38.78783912811232,3.201205398092265,p20,f158,11,2190.04638671875,1935.674560546875,2616383.75,15.35574722290039
+r0106202001001005002_0001,f158,11,control,184,1,centre,1342.7685546875,1915.4761962890625,156.68171757090906,90.43134012611615,11.76906231630472,10,90.97820616614678,24.891415808711315,42.0,0,0,38.736802889363865,3.683687922141596,p20,f158,11,1342.7685546875,1915.4761962890625,645687.75,16.874942779541016
+r0106202001001005002_0001,f158,11,control,185,1,centre,1403.167724609375,1966.9647216796875,156.68171757090906,143.3053294047609,11.929245192843249,9,307.0717790573092,26.26998118848031,41.0,0,0,38.80815019465054,3.9401735633428863,p20,f158,11,1403.167724609375,1966.9647216796875,3649248.0,14.994491577148438
+r0106202001001005002_0001,f158,17,control,186,1,centre,1469.2606201171875,1799.1727294921875,126.82448030529756,100.49842852750876,10.816840259726348,10,381.747176361316,22.877478375507152,42.0,0,0,39.96131834208919,3.3856447310408844,p20,f158,17,1469.2606201171875,1799.1727294921875,3679435.25,14.985546112060549
+r0106202001001005002_0001,f158,17,control,187,1,centre,2905.647705078125,676.6796875,126.82448030529756,89.33123345138361,12.569329642858548,12,177.39132052721737,23.90166192271095,41.0,0,0,39.63526184326314,3.5843810126046725,p20,f158,17,2905.647705078125,676.6796875,988852.75,16.41217041015625
+r0106202001001005002_0001,f158,17,control,188,1,centre,3640.74658203125,551.7188110351562,126.82448030529756,35.68812088055439,25.4328142395943,11,178.94327326360212,51.00726695413926,41.0,0,0,43.72647981984469,7.556181496862921,p20,f158,17,3640.74658203125,551.7188110351562,1386557.5,16.045154571533203
+r0106202001001006002_0001,f184,3,control,198,1,centre,1991.6427001953125,2989.52197265625,229.17945182045665,190.60815670471956,14.880993246794745,12,537.7508355508195,28.299061852896035,41.0,0,0,41.45543125087898,4.243489570797352,p22,f184,3,1991.6427001953125,2989.52197265625,4793448.0,14.698379516601562
+r0106202001001006002_0001,f184,3,control,199,1,centre,3482.166748046875,1092.5838623046875,229.17945182045665,154.6097595203263,12.760679559502409,10,389.4957772541397,26.98202691810758,42.0,0,0,41.73153723115133,3.9943958274492735,p22,f184,3,3482.166748046875,1092.5838623046875,2702997.0,15.320384979248049
+r0106202001001006002_0001,f184,3,control,200,1,centre,879.5704345703125,3216.428466796875,229.17945182045665,246.9934715786733,17.339519750976457,12,918.8769628776362,34.35038130117667,44.0,0,0,42.73675936414004,4.939040717488014,p22,f184,3,879.5704345703125,3216.428466796875,13724632.0,13.55624771118164
+r0106202001001006002_0001,f184,9,control,201,1,centre,2899.44091796875,869.2386474609375,218.6157366608088,226.07395619351712,14.332941792120874,11,362.45368021662665,28.492674242700677,41.0,0,0,42.48862412067096,4.27355014054064,p22,f184,9,2899.44091796875,869.2386474609375,1362102.0,16.064476013183594
+r0106202001001006002_0001,f184,9,control,202,1,centre,615.1896362304688,504.0401611328125,218.6157366608088,163.70557373919291,12.257987702152944,10,246.5405111185225,25.595189654744136,41.0,0,0,41.59420642834751,3.836476200912927,p22,f184,9,615.1896362304688,504.0401611328125,623855.9375,16.912288665771484
+r0106202001001006002_0001,f184,9,control,203,1,centre,2795.997802734375,1887.119384765625,218.6157366608088,139.35173327538354,11.898127516501608,9,202.5789633782796,26.204669724396144,41.0,0,0,42.16254203994503,3.929748521480581,p22,f184,9,2795.997802734375,1887.119384765625,876865.8125,16.542667388916016
+r0106202001001006002_0001,f184,15,control,204,1,centre,2968.394287109375,1746.3311767578125,234.75549993044,108.2685156845762,15.734357348689125,12,63.72738838297556,29.9788372248384,41.0,0,0,42.53976693158002,4.4829987055916245,p22,f184,15,2968.394287109375,1746.3311767578125,928892.875,16.480085372924805
+r0106202001001006002_0001,f184,15,control,205,1,centre,3320.609375,338.1738586425781,234.75549993044,97.25058298744533,13.912094463920932,10,153.505704301291,29.416654933023604,42.0,0,0,41.76334658454417,4.354816043976644,p22,f184,15,3320.609375,338.1738586425781,1041833.8125,16.35550308227539
+r0106202001001006002_0001,f184,15,control,206,1,centre,4015.7939453125,2161.828857421875,234.75549993044,81.41474642974251,18.748801364252763,10,111.24588568098672,39.20060615855088,41.0,0,0,46.58582250043221,5.8652066782002485,p22,f184,15,4015.7939453125,2161.828857421875,874071.25,16.546131134033203
+r0106202001001007002_0001,f087,5,control,126,1,centre,118.46572875976562,3685.34326171875,166.71514219044238,186.05340750678224,13.781200863265738,12,264.3923082905441,26.23641168252941,41.0,0,0,34.68525636036136,3.927929882395647,p14,f087,5,118.46572875976562,3685.34326171875,4233230.5,14.83332061767578
+r0106202001001007002_0001,f087,5,control,127,1,centre,1743.10888671875,2942.4853515625,166.71514219044238,93.6747251275968,14.142451430984696,10,263.2597514982117,29.959956168753006,42.0,0,0,36.892849638881856,4.424094098885044,p14,f087,5,1743.10888671875,2942.4853515625,6193244.5,14.420204162597656
+r0106202001001007002_0001,f087,5,control,128,1,centre,1641.82666015625,530.7006225585938,166.71514219044238,100.62653134941051,11.179217398809076,10,113.87620493722066,23.37387280912184,41.0,0,0,34.467487074855136,3.4972059957690336,p14,f087,5,1641.82666015625,530.7006225585938,831123.5,16.6008358001709
+r0106202001001007002_0001,f087,11,control,129,1,centre,3191.18212890625,3852.49951171875,171.16751089285043,141.8147011873793,11.585441380478224,10,284.2825663098831,24.551595259846632,42.0,0,0,33.81441192770825,3.6237715725764414,p14,f087,11,3191.18212890625,3852.49951171875,5020989.0,14.648025512695312
+r0106202001001007002_0001,f087,11,control,130,1,centre,796.8815307617188,2553.32177734375,171.16751089285043,126.4220868004424,11.990559357764432,10,136.16089617814816,25.023297333043427,41.0,6,0,33.431892868417094,3.753484985509336,p14,f087,11,796.8815307617188,2553.32177734375,731057.5,16.74011993408203
+r0106202001001007002_0001,f087,11,control,131,1,centre,2931.9345703125,1693.244873046875,171.16751089285043,213.6136351036565,11.679115664317276,10,341.7771404156996,24.3747772047,41.0,0,0,33.459325789400644,3.655916312435228,p14,f087,11,2931.9345703125,1693.244873046875,2156023.0,15.565866470336914
+r0106202001001007002_0001,f087,17,control,132,1,centre,2906.08642578125,676.5630493164062,138.2140961108993,121.97172996134589,9.018524755307148,11,221.99547049360584,18.172348069226917,42.0,0,0,33.177294264960835,2.688429658772719,p14,f087,17,2906.08642578125,676.5630493164062,1238582.875,16.167686462402344
+r0106202001001007002_0001,f087,17,control,133,1,centre,3634.13232421875,1515.685791015625,138.2140961108993,126.83674769393208,10.658921858390665,10,512.0602083070639,22.24428093418938,41.0,0,0,33.11125580713881,3.336633593434452,p14,f087,17,3634.13232421875,1515.685791015625,1832814.5,15.742202758789062
+r0106202001001007002_0001,f087,17,control,134,1,centre,2115.498779296875,3154.54296875,138.2140961108993,123.9622247874146,11.633522333328344,12,161.70058625887103,23.02392620970909,44.0,1,0,33.576547402289016,3.315066796326272,p14,f087,17,2115.498779296875,3154.54296875,1015349.3125,16.383460998535156
+r0106202002001001002_0001,f062,6,control,117,1,centre,3013.477783203125,1710.9144287109375,117.68543001799613,180.5589050399413,10.01454830373656,10,235.46959576733028,20.92513347339233,41.0,0,0,29.02684422328988,3.133576805096736,p13,f062,6,3013.477783203125,1710.9144287109375,706012.875,16.777969360351562
+r0106202002001001002_0001,f062,6,control,118,1,centre,231.4119110107422,3779.105224609375,117.68543001799613,80.19080654283086,9.881034448175935,10,137.6021805030712,20.894393369337863,42.0,1,0,28.712514814693197,3.0929342172160883,p13,f062,6,231.4119110107422,3779.105224609375,864064.1875,16.558635711669922
+r0106202002001001002_0001,f062,6,control,119,1,centre,3113.50830078125,2162.659912109375,117.68543001799613,-5.616232829084163,12.13663989984986,12,59.34412024566211,22.88506766400815,40.0,0,0,29.767954065052447,3.45313279225351,p13,f062,6,3113.50830078125,2162.659912109375,2198384.75,15.544740676879885
+r0106202002001001002_0001,f062,12,control,120,1,centre,1163.0328369140625,3030.0234375,131.56431707126822,287.3834970517032,9.7461931026051,9,526.9596828714027,22.022834823181253,43.0,0,0,28.36115650017744,3.219061636167804,p13,f062,12,1163.0328369140625,3030.0234375,1129315.375,16.267961502075195
+r0106202002001001002_0001,f062,12,control,121,1,centre,2185.3974609375,2226.251220703125,131.56431707126822,206.22663704088532,11.380511958704036,11,834.7941768315504,23.01821879195863,42.0,1,0,29.69075003758497,3.387589482461953,p13,f062,12,2185.3974609375,2226.251220703125,3889630.0,14.925230026245115
+r0106202002001001002_0001,f062,12,control,122,1,centre,3453.40869140625,3990.05712890625,131.56431707126822,131.54106600266925,9.480848374759775,10,270.6862900862047,20.04571206521458,42.0,0,0,28.507017746414267,2.967792187803071,p13,f062,12,3453.40869140625,3990.05712890625,1026230.0625,16.37188720703125
+r0106202002001001002_0001,f062,18,control,123,1,centre,558.869873046875,1768.107177734375,108.87299684753133,125.12757889165005,9.567614683323864,9,387.171558644956,21.348948007915407,42.0,0,0,30.05352622625128,3.159960421486962,p13,f062,18,558.869873046875,1768.107177734375,1581378.0,15.902410507202148
+r0106202002001001002_0001,f062,18,control,124,1,centre,3981.277099609375,1345.4522705078125,108.87299684753133,116.29209929837047,10.53891854754966,12,404.8816063487345,20.301697857295764,42.0,0,0,28.706197244406013,3.0054457160479924,p13,f062,18,3981.277099609375,1345.4522705078125,2552261.5,15.382686614990234
+r0106202002001001002_0001,f062,18,control,125,1,centre,595.0852661132812,3292.4326171875,108.87299684753133,139.41690437250503,10.05334103015985,11,148.17792532104707,20.24658971491485,42.0,0,0,29.221491105194616,2.997532369520997,p13,f062,18,595.0852661132812,3292.4326171875,641681.4375,16.88170051574707
+r0106202002001002002_0001,f106,2,control,153,1,centre,390.135498046875,1793.9366455078125,159.36892992864193,97.04098038207675,12.154342233066968,9,143.64863463797656,27.136725521517427,42.0,0,0,39.22960281582488,4.013602236299046,p17,f106,2,390.135498046875,1793.9366455078125,681857.75,16.815765380859375
+r0106202002001002002_0001,f106,2,control,154,1,centre,678.2476806640625,3452.489013671875,159.36892992864193,154.00662441923154,12.27322244527404,10,202.2605821270785,25.982620642591392,42.0,0,0,38.999184831634494,3.8402354856679977,p17,f106,2,678.2476806640625,3452.489013671875,1943040.0,15.678794860839844
+r0106202002001002002_0001,f106,2,control,155,1,centre,934.5546264648438,999.6505126953124,159.36892992864193,72.43782209253295,23.72739809816329,12,238.15677928228783,45.16910169880118,41.0,0,0,43.27066742385614,6.762986241848943,p17,f106,2,934.5546264648438,999.6505126953124,10784738.0,13.817975997924805
+r0106202002001002002_0001,f106,8,control,156,1,centre,2855.860595703125,2590.685302734375,152.57204293151307,406.5306089166478,13.12324378964724,10,644.9729243120513,27.39197822342455,41.0,1,0,40.05063688584883,4.107801664972575,p17,f106,8,2855.860595703125,2590.685302734375,2391494.5,15.453326225280762
+r0106202002001002002_0001,f106,8,control,157,1,centre,1577.325927734375,2674.060546875,152.57204293151307,232.33708415167732,10.597857458976412,10,275.40562939914724,22.119457519962065,41.0,0,0,39.473254125100965,3.3173811329283347,p17,f106,8,1577.325927734375,2674.060546875,1675979.625,15.839326858520508
+r0106202002001002002_0001,f106,8,control,158,1,centre,2692.37744140625,3668.833984375,152.57204293151307,383.26654563079705,12.500915240426387,10,845.749795964745,26.4311523142136,42.0,1,0,39.68000172315457,3.913164426265368,p17,f106,8,2692.37744140625,3668.833984375,3075274.0,15.180290222167969
+r0106202002001002002_0001,f106,14,control,159,1,centre,3666.61083984375,3402.278076171875,157.62571786954112,169.46110114160493,11.47789974655056,11,242.09676175839533,23.13655661061507,42.0,0,0,38.76743908124656,3.421082272000163,p17,f106,14,3666.61083984375,3402.278076171875,1957975.25,15.67048168182373
+r0106202002001002002_0001,f106,14,control,160,1,centre,2118.364013671875,2632.430419921875,157.62571786954112,107.1334256398148,14.37709139219201,12,110.32602171785942,27.339276449268187,41.0,0,0,38.66507575692516,4.099898313346755,p17,f106,14,2118.364013671875,2632.430419921875,1950151.875,15.674827575683594
+r0106202002001002002_0001,f106,14,control,161,1,centre,56.89128494262695,3704.097412109375,157.62571786954112,93.11361029508774,10.709767640347843,9,122.53605602529493,23.891486912230054,42.0,1,0,38.93500291771402,3.537451631689895,p17,f106,14,56.89128494262695,3704.097412109375,915531.5,16.49581527709961
+r0106202002001003002_0001,f129,6,control,171,1,centre,3013.72998046875,1710.78564453125,138.0040675306814,181.7594101122974,13.036378871208267,11,261.4497262341963,25.93029922392336,41.0,0,0,38.06884537465177,3.886063649982983,p19,f129,6,3013.72998046875,1710.78564453125,702449.75,16.783462524414062
+r0106202002001003002_0001,f129,6,control,172,1,centre,1917.353759765625,2517.586669921875,138.0040675306814,1.5807295833451178,11.98296022709698,12,45.38361867156532,22.614269057557028,40.0,0,0,37.98022597429704,3.4080589181678,p19,f129,6,1917.353759765625,2517.586669921875,909536.75,16.502948760986328
+r0106202002001003002_0001,f129,6,control,173,1,centre,568.5598754882812,87.40119171142578,138.0040675306814,18.13196033838928,14.356919326016866,12,197.9806511254721,27.8656508171106,42.0,0,0,39.229871799877465,4.080720499031165,p19,f129,6,568.5598754882812,87.40119171142578,1908516.75,15.698259353637695
+r0106202002001003002_0001,f129,12,control,174,1,centre,3644.93896484375,1570.144287109375,145.14678262109103,204.177622266138,11.079038444202816,9,369.4032878697154,24.39919237117797,41.0,1,0,37.80169381778576,3.659285963852768,p19,f129,12,3644.93896484375,1570.144287109375,597718.5625,16.958757400512695
+r0106202002001003002_0001,f129,12,control,175,1,centre,2203.008056640625,3113.61474609375,145.14678262109103,1003.5184645356442,11.685492068336805,10,3532.2395740981497,24.71161036943361,42.0,2,0,38.07940880312828,3.6576842423179343,p19,f129,12,2203.008056640625,3113.61474609375,4824017.5,14.691476821899414
+r0106202002001003002_0001,f129,12,control,176,1,centre,4062.949951171875,1892.1461181640625,145.14678262109103,169.4372385968217,9.99183048326743,9,334.9308949869434,22.00216274238928,41.0,0,0,37.67469958810575,3.300315957691049,p19,f129,12,4062.949951171875,1892.1461181640625,994542.25,16.405941009521484
+r0106202002001003002_0001,f129,18,control,177,1,centre,3190.7197265625,882.0296630859375,124.46972958075057,130.79274678950728,10.925488363485629,10,234.89315831431108,22.831439304252733,41.0,0,0,38.503853808894334,3.4184587270720197,p19,f129,18,3190.7197265625,882.0296630859375,687891.4375,16.806198120117188
+r0106202002001003002_0001,f129,18,control,178,1,centre,594.3606567382812,3292.469482421875,124.46972958075057,186.29257793960755,11.754177659693978,12,480.6888810236914,22.349110583370365,41.0,0,0,37.864881688480025,3.352091273039726,p19,f129,18,594.3606567382812,3292.469482421875,2065097.125,15.612648010253906
+r0106202002001003002_0001,f129,18,control,179,1,centre,3590.027099609375,2552.732177734375,124.46972958075057,91.40950900717938,10.614465872778712,10,361.6500054955199,22.15412198917162,41.0,0,0,37.83966645053992,3.322579960975314,p19,f129,18,3590.027099609375,2552.732177734375,2284782.5,15.502887725830078
+r0106202002001005002_0001,f158,4,control,189,1,centre,3853.07568359375,956.5716552734376,154.37822743513146,911.6623192078616,11.257161559800442,10,3573.733800212338,23.844377329922285,42.0,8,0,41.599358738245,3.521671319217289,p21,f158,4,3853.07568359375,956.5716552734376,6729863.0,14.329984664916992
+r0106202002001005002_0001,f158,4,control,190,1,centre,1460.2447509765625,762.8541870117188,154.37822743513146,252.35128108340348,11.89801311464819,10,678.4823688407118,25.16414509284348,42.0,0,0,41.03717645550989,3.724049208847527,p21,f158,4,1460.2447509765625,762.8541870117188,2068982.125,15.610607147216797
+r0106202002001005002_0001,f158,4,control,191,1,centre,1001.61181640625,774.8652954101562,154.37822743513146,123.7017537063086,13.896159295785454,10,589.2089642683096,29.49834309259465,42.0,4,0,46.746633586641465,4.344013536351422,p21,f158,4,1001.61181640625,774.8652954101562,2080877.125,15.60438346862793
+r0106202002001005002_0001,f158,10,control,192,1,centre,212.32374572753903,268.2657470703125,164.86872257587245,144.29456340067253,11.178473795614964,10,197.36707945343804,23.34830592793792,41.0,0,0,41.334027893582615,3.4982351811880505,p21,f158,10,212.32374572753903,268.2657470703125,605426.4375,16.94484519958496
+r0106202002001005002_0001,f158,10,control,193,1,centre,1561.5386962890625,375.9806518554688,164.86872257587245,1869.311479870048,185.49230744767783,10,6479.772300204751,395.4344215692357,42.0,0,0,111.78610934056805,57.90091121567255,p21,f158,10,1561.5386962890625,375.9806518554688,841650.3125,16.587169647216797
+r0106202002001005002_0001,f158,10,control,194,1,centre,2423.206298828125,883.0328979492188,164.86872257587245,172.1366500000252,11.561271453683528,10,218.4371233011273,24.138948509824555,41.0,0,0,40.62519830914496,3.618496667784578,p21,f158,10,2423.206298828125,883.0328979492188,939121.8125,16.46819496154785
+r0106202002001005002_0001,f158,16,control,195,1,centre,2459.714111328125,674.1229248046875,158.71904661611217,83.7513165382961,12.111946545731485,10,172.53392518159382,25.279608462316,41.0,0,0,41.71715648990362,3.791326983721,p21,f158,16,2459.714111328125,674.1229248046875,2887283.5,15.248777389526367
+r0106202002001005002_0001,f158,16,control,196,1,centre,2700.796875,328.809814453125,158.71904661611217,134.80505726559926,12.943987759274382,10,401.7612952208518,27.01461539049845,41.0,0,0,42.63315425312499,4.051859520637724,p21,f158,16,2700.796875,328.809814453125,6467299.0,14.373191833496094
+r0106202002001005002_0001,f158,16,control,197,1,centre,1412.8880615234375,504.22210693359375,158.71904661611217,117.88055245085236,14.595174467591985,10,201.9684437343996,30.59972010965371,41.0,0,0,44.04947196332553,4.561416279718002,p21,f158,16,1412.8880615234375,504.22210693359375,2433873.0,15.434255599975586
+r0106202002001006002_0001,f184,2,control,207,1,centre,704.842529296875,1414.1243896484375,235.44678687133256,156.1005396495882,11.84412952828576,9,212.16911167571996,26.42369431111737,42.0,1,0,43.530620166929445,3.912060259785594,p23,f184,2,704.842529296875,1414.1243896484375,577784.4375,16.99558448791504
+r0106202002001006002_0001,f184,2,control,208,1,centre,1162.2274169921875,4030.139404296875,235.44678687133256,244.4987656705741,12.82243340004432,10,644.6651587315507,27.115929420591893,42.0,0,0,43.18459945231,4.013559062916605,p23,f184,2,1162.2274169921875,4030.139404296875,3640248.5,14.99717140197754
+r0106202002001006002_0001,f184,2,control,209,1,centre,825.1010131835938,2302.220947265625,235.44678687133256,187.86326284768015,13.499310477854088,10,271.38314954576106,28.17526333218981,41.0,1,0,43.32388238988735,4.225604850803514,p23,f184,2,825.1010131835938,2302.220947265625,930142.5625,16.478626251220703
+r0106202002001006002_0001,f184,8,control,210,1,centre,2692.663330078125,3668.89501953125,227.29024486874025,460.50708412964593,13.185643316484256,10,1302.3309779260949,27.523865638452715,41.0,1,0,44.372992157847406,4.127247659019093,p23,f184,8,2692.663330078125,3668.89501953125,7464031.5,14.217565536499023
+r0106202002001006002_0001,f184,8,control,211,1,centre,3217.045654296875,2441.75,227.29024486874025,213.9998773333785,12.90348735777037,10,519.8443254427259,26.933283445447668,41.0,0,0,43.863272200849536,4.039014111283724,p23,f184,8,3217.045654296875,2441.75,4424639.5,14.78530502319336
+r0106202002001006002_0001,f184,8,control,212,1,centre,3395.949462890625,1870.7891845703125,227.29024486874025,141.10838244838124,13.2127918231157,10,222.44638456428964,27.57889068363912,41.0,0,0,43.89534264878116,4.135831744034807,p23,f184,8,3395.949462890625,1870.7891845703125,956167.875,16.448665618896484
+r0106202002001006002_0001,f184,14,control,213,1,centre,1735.5614013671875,720.2516479492188,226.23397657343344,180.38857072175455,14.455078690377055,11,475.3142177985713,28.7971169492414,41.0,1,0,44.77311079288488,4.306285698808176,p23,f184,14,1735.5614013671875,720.2516479492188,4119053.0,14.863004684448242
+r0106202002001006002_0001,f184,14,control,214,1,centre,1543.4356689453125,780.1307373046875,226.23397657343344,130.08814096218418,13.985721304094668,10,278.3064356096868,29.57233640548748,42.0,0,0,44.24074906376149,4.377862993929967,p23,f184,14,1543.4356689453125,780.1307373046875,2032983.25,15.62966537475586
+r0106202002001006002_0001,f184,14,control,215,1,centre,3184.407958984375,3295.109619140625,226.23397657343344,145.58040767485213,13.380570170189946,10,360.5594090461176,28.29276472528009,42.0,0,0,43.24921662042124,4.188436313871599,p23,f184,14,3184.407958984375,3295.109619140625,3281403.0,15.109851837158203
+r0106202002001007002_0001,f087,4,control,135,1,centre,807.9788208007812,2311.150146484375,171.40015146525508,190.3561619076512,12.776379545291524,9,918.323646199398,28.17316594286687,41.0,0,0,36.51104930996743,4.218253772932411,p15,f087,4,807.9788208007812,2311.150146484375,3726121.25,14.971857070922852
+r0106202002001007002_0001,f087,4,control,136,1,centre,2645.933837890625,3020.06982421875,171.40015146525508,630.7863054298551,11.7686764680775,9,2707.179816322755,26.596374826079025,43.0,3,0,35.055152647195094,3.8869198941747385,p15,f087,4,2645.933837890625,3020.06982421875,2536576.25,15.389379501342772
+r0106202002001007002_0001,f087,4,control,137,1,centre,282.9683532714844,255.81381225585932,171.40015146525508,35.344744886066664,14.421533800944118,10,57.61990738172893,30.16517522497551,41.0,0,0,34.99331754643926,4.510863462558418,p15,f087,4,282.9683532714844,255.81381225585935,1344587.375,16.07852554321289
+r0106202002001007002_0001,f087,10,control,138,1,centre,606.0330810546875,3890.9345703125,180.3031707114314,203.51478524176432,11.25617832421496,9,565.0237593367017,25.126473891289656,42.0,0,0,35.39486382554156,3.717227810758922,p15,f087,10,606.0330810546875,3890.9345703125,3131633.75,15.160572052001951
+r0106202002001007002_0001,f087,10,control,139,1,centre,1023.4972534179688,363.71142578125,180.3031707114314,187.48254483793932,15.2790125569112,12,201.02483180146027,29.449930815100604,42.0,0,0,36.48661115364167,4.356103903320852,p15,f087,10,1023.4972534179688,363.71142578125,971239.3125,16.431684494018555
+r0106202002001007002_0001,f087,10,control,140,1,centre,3564.530517578125,1100.695068359375,180.3031707114314,-23.51514209570465,13.237785336176678,12,-55.10391646314686,25.192893732004773,41.0,0,0,35.847432176179375,3.7736498425513583,p15,f087,10,3564.530517578125,1100.695068359375,963478.9375,16.440393447875977
+r0106202002001007002_0001,f087,16,control,141,1,centre,2701.192626953125,327.5658264160156,167.65362854841223,162.3170415261387,11.197465603591011,10,537.479258586346,23.68102925472576,42.0,0,0,34.94301022170033,3.504853284199616,p15,f087,16,2701.192626953125,327.5658264160156,4741309.5,14.710254669189451
+r0106202002001007002_0001,f087,16,control,142,1,centre,3144.287353515625,3007.866943359375,167.65362854841223,568.962669751517,11.343849559937782,10,1149.730349587231,23.67646474064948,41.0,2,0,34.84724417848492,3.5508943813016365,p15,f087,16,3144.287353515625,3007.866943359375,3390506.75,15.074337005615234
+r0106202002001007002_0001,f087,16,control,143,1,centre,3599.183349609375,293.6307067871094,167.65362854841223,175.68376372673794,11.727382602156622,10,255.16553245685705,24.800197357800837,42.0,0,0,34.88342359956167,3.670796428313954,p15,f087,16,3599.183349609375,293.6307067871094,2204306.75,15.541818618774414
+
+### planted_proof.csv
+x,y,expected_nJy,measured_nJy,err_nJy
+2528.8071824225335,3984.1938660017195,1547870.5258279014,1564645.7716759332,10.305828753863318
+695.7213503479272,2490.557149755386,735256.090708262,744640.1609318802,9.95271712863217
+1526.3200804695562,74.81747246263738,4462940.0185207985,4457336.737179093,410.07736789588404
+3517.4746467173504,1493.4957861681773,3363451.2036144147,3155257.1252499004,10.221682814264032
+295.11051682695836,1598.1229868073715,2058711.0030792174,2039048.2592709323,9.402312762868965
+1565.6424087116397,3943.6716053437276,3324603.271618947,3367093.8667841796,9.906856999919002
+2744.154567449144,658.326860060087,2614834.723648695,2618273.5238739764,10.274060743527238
+3741.929757066273,2251.6315030637024,1383057.9265335458,1384201.3803823742,9.360114832427572
+2320.54688111207,1553.110133763523,2475619.3084068196,2446438.1052794294,9.691931445444286
+1010.2931959215605,211.01131359083672,4681881.544774806,4675662.697349837,8.751828596989299
