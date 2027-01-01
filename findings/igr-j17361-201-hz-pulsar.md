@@ -2,7 +2,7 @@
 id: igr-j17361-201-hz-pulsar
 name: "IGR J17361-4441 is a pulsar: 201 turns a second, 46-minute orbit"
 short_description: "The 'white dwarf that shredded a planet' is a neutron star: 201 turns a second, in a 46-minute orbit"
-claim: "The X-ray transient IGR J17361-4441 in the globular cluster NGC 6388, explained in 2014 as a white dwarf tearing a planet apart, shows pulsations at 200.843962 +- 0.000001 Hz in a circular orbit of 2753 +- 2 s (45.9 min) with a projected orbital radius of 4.92 +- 0.09 light-ms, in XMM-Newton data from 23 September 2011. One phase solution fits all 41,238 s (Z2 = 205; the same search at 30 other frequencies reaches 44 at most), and the orbit found in the first half of the data predicts the pulse in the second (Z2 = 72, noise gives 2). A white dwarf would break apart at this rate, so the source is a neutron star. We found no earlier report of a pulsation or an orbit. It has not been confirmed in a second observation."
+claim: "The X-ray transient IGR J17361-4441 in the globular cluster NGC 6388, explained in 2014 as a white dwarf tearing a planet apart, shows pulsations at 200.843964 +- 0.000001 Hz in a circular orbit of 2753 +- 2 s (45.9 min) with a projected orbital radius of 4.92 +- 0.09 light-ms, in XMM-Newton data from 23 September 2011. One phase solution fits all 41,238 s (Z2 = 206; the same search at 30 other frequencies reaches 37 at most), and the orbit found in the first half of the data predicts the pulse in the second (Z2 = 73, noise gives 2). A white dwarf would break apart at this rate, so the source is a neutron star. We found no earlier report of a pulsation or an orbit. It has not been confirmed in a second observation."
 claim_type: new discovery
 status: candidate
 kind: other-candidate
@@ -29,7 +29,7 @@ summary_rows:
     value: "17 36 17.42 -44 44 06.0"
     dim: "Chandra (Pooley et al. 2011, ATel 3627)"
   - label: "Rotation"
-    value: "200.843962 Hz"
+    value: "200.843964 Hz"
     dim: "one turn in 4.979 ms; statistical error 1e-6 Hz, MJD 55827.6393 TDB"
   - label: "Orbital period"
     value: "2753 +- 2 s"
@@ -61,7 +61,7 @@ reproduce:
     - path: findings/code/igr-j17361-201-hz-pulsar/igr_j17361_result.json
       label: "Orbit, amplitudes by energy and detector column, noise level, pulse profile"
     - path: findings/code/igr-j17361-201-hz-pulsar/xmm_position.csv
-      label: "Place of the telescope against the solar-system barycentre (JPL Horizons)"
+      label: "Place of the telescope against the solar-system barycentre (its own orbit file, Earth from JPL Horizons)"
   repo: null
   data_inputs: "XMM-Newton observation 0679380301 (EPIC-pn Timing mode, MOS source list), from the public HEASARC copy on AWS"
 credit:
@@ -88,18 +88,18 @@ viewer_data:
       - label: "XMM-Newton, 2011"
         style: points
         points:
-          [[0.0312, 0.62, 0.29], [0.0938, 2.41, 0.43], [0.1562, 4.21, 0.26], [0.2188, 4.49, 0.38], [0.2812, 4.56, 0.23], [0.3438, 4.32, 0.17], [0.4062, 2.82, 0.18], [0.4688, 0.78, 0.22],
-           [0.5312, -0.59, 0.2], [0.5938, -2.67, 0.2], [0.6562, -4.17, 0.36], [0.7188, -5.16, 0.32], [0.7812, -4.91, 0.18], [0.8438, -4.26, 0.4], [0.9062, -2.76, 0.51], [0.9688, -0.71, 0.21]]
+          [[0.0312, 0.62, 0.28], [0.0938, 2.42, 0.41], [0.1562, 4.23, 0.26], [0.2188, 4.49, 0.37], [0.2812, 4.56, 0.23], [0.3438, 4.32, 0.17], [0.4062, 2.81, 0.18], [0.4688, 0.77, 0.22],
+           [0.5312, -0.59, 0.2], [0.5938, -2.66, 0.2], [0.6562, -4.15, 0.35], [0.7188, -5.17, 0.32], [0.7812, -4.92, 0.18], [0.8438, -4.25, 0.39], [0.9062, -2.76, 0.49], [0.9688, -0.71, 0.21]]
       - label: "Circular orbit"
         style: line
         points:
-          [[0, 0], [0.0333, 1.023], [0.05, 1.52], [0.0667, 2], [0.0833, 2.459], [0.1, 2.891], [0.1167, 3.291], [0.1333, 3.655],
-           [0.15, 3.979], [0.1667, 4.259], [0.1833, 4.493], [0.2, 4.677], [0.2167, 4.811], [0.2333, 4.891], [0.25, 4.918], [0.2667, 4.891],
-           [0.2833, 4.811], [0.3, 4.677], [0.3167, 4.493], [0.3333, 4.259], [0.35, 3.979], [0.3667, 3.655], [0.3833, 3.291], [0.4, 2.891],
-           [0.4167, 2.459], [0.4333, 2], [0.45, 1.52], [0.4667, 1.023], [0.5333, -1.023], [0.55, -1.52], [0.5667, -2], [0.5833, -2.459],
-           [0.6, -2.891], [0.6167, -3.291], [0.6333, -3.655], [0.65, -3.979], [0.6667, -4.259], [0.6833, -4.493], [0.7, -4.677], [0.7167, -4.811],
-           [0.7333, -4.891], [0.75, -4.918], [0.7667, -4.891], [0.7833, -4.811], [0.8, -4.677], [0.8167, -4.493], [0.8333, -4.259], [0.85, -3.979],
-           [0.8667, -3.655], [0.8833, -3.291], [0.9, -2.891], [0.9167, -2.459], [0.9333, -2], [0.95, -1.52], [0.9667, -1.023], [1, 0]]
+          [[0, 0], [0.0333, 1.023], [0.05, 1.521], [0.0667, 2.002], [0.0833, 2.461], [0.1, 2.893], [0.1167, 3.293], [0.1333, 3.657],
+           [0.15, 3.981], [0.1667, 4.262], [0.1833, 4.496], [0.2, 4.68], [0.2167, 4.814], [0.2333, 4.894], [0.25, 4.921], [0.2667, 4.894],
+           [0.2833, 4.814], [0.3, 4.68], [0.3167, 4.496], [0.3333, 4.262], [0.35, 3.981], [0.3667, 3.657], [0.3833, 3.293], [0.4, 2.893],
+           [0.4167, 2.461], [0.4333, 2.002], [0.45, 1.521], [0.4667, 1.023], [0.5333, -1.023], [0.55, -1.521], [0.5667, -2.002], [0.5833, -2.461],
+           [0.6, -2.893], [0.6167, -3.293], [0.6333, -3.657], [0.65, -3.981], [0.6667, -4.262], [0.6833, -4.496], [0.7, -4.68], [0.7167, -4.814],
+           [0.7333, -4.894], [0.75, -4.921], [0.7667, -4.894], [0.7833, -4.814], [0.8, -4.68], [0.8167, -4.496], [0.8333, -4.262], [0.85, -3.981],
+           [0.8667, -3.657], [0.8833, -3.293], [0.9, -2.893], [0.9167, -2.461], [0.9333, -2.002], [0.95, -1.521], [0.9667, -1.023], [1, 0]]
 ---
 
 ## Plain-language summary
@@ -120,15 +120,15 @@ Z2 is the power of the fundamental; noise gives 2.
 
 | Test | Pulsar | Noise |
 |---|---|---|
-| Power of 512 s segments, no orbit (standard deviations) | 7.7 | next best window 5.4 |
+| Power of 512 s segments, no orbit (standard deviations) | 7.7 | next best window 5.9 |
 | The same along the best orbit | 11.0 | highest of 100 other frequencies 6.4 |
-| One phase for the whole observation (Z2) | 205 | highest of 30 other frequencies 44 |
-| Orbit from the first half, Z2 in the second with nothing refitted | 72 | 2 |
-| No orbit removed: 17 sidebands one orbital frequency apart, added | 231 | highest of 116 other places 59 |
+| One phase for the whole observation (Z2) | 206 | highest of 30 other frequencies 37 |
+| Orbit from the first half, Z2 in the second with nothing refitted | 73 | 2 |
+| No orbit removed: 17 sidebands one orbital frequency apart, added | 232 | highest of 116 other places 59 |
 | Detector columns away from the star (Z2) | 2.2 | 2 |
-| Earth and spacecraft motion left in (Z2) | 24 at best | about 20 for so many trials |
+| Earth and spacecraft motion left in (Z2) | 25 at best | about 20 for so many trials |
 
-The semi-amplitude is 5.3 +- 0.4 % of the star's light at 0.5-2.5 keV and 0.0 +- 0.5 % at 2.5-10 keV. It falls from 5.9 to 4.6 % in the second half, where our own blind search lands on the wrong orbit; the more direct search by Avi Agola finds the right one there. The phase is steady over 16 time segments (chi2 = 15.1, 11 degrees of freedom). No other point source in the MOS images has more than 2 % of the star's light.
+The semi-amplitude is 5.3 +- 0.4 % of the star's light at 0.5-2.5 keV and 0.0 +- 0.5 % at 2.5-10 keV. It falls from 5.9 to 4.6 % in the second half, where our own blind search lands on the wrong orbit; the more direct search by Avi Agola finds the right one there. The phase is steady over 16 time segments (chi2 = 14.1, 11 degrees of freedom). No other point source in the MOS images has more than 2 % of the star's light.
 
 ## Discussion
 
@@ -138,3 +138,5 @@ All of this rests on one observation. In 2011 Chandra read out its camera every 
 
 ## Corrections
 2027-01-01: the independent analysis by Avi Agola is now named in the discussion, with the RXTE observation that he pointed out. His search also finds the orbit from the second half of the data alone, where ours had landed on the wrong one; the results now say so. No number has changed.
+
+2027-01-01, second correction: we had taken the place of XMM-Newton from JPL Horizons, and its orbit for this satellite is wrong, by about 250 km on this day and by up to 130,000 km in 2015. With the orbit file that comes with the observation, the frequency moves from 200.8439621 to 200.8439642 Hz, two standard errors. The orbit and the strength of the pulse stay within their errors. The script, its output and the chart are replaced.

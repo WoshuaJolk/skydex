@@ -141,3 +141,5 @@ All of this rests on one observation. The long burst of 2017 in INTEGRAL data sh
 
 ## Corrections
 2027-01-01: the independent analysis by Avi Agola is now named in the discussion. No number has changed.
+
+2027-01-01, second note: the orbit of XMM-Newton in JPL Horizons, which we used, is wrong, by up to 130,000 km in 2015. On this day the error is below 60 km. With the orbit file that comes with the observation we get 176.8702262 Hz, 2147.53 s and 3.918 light-ms, all within the errors given here, so the numbers stay.
