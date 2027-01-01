@@ -1,0 +1,24 @@
+number,camera,start_utc,minutes,middle_ra,middle_dec,limit_near_place,word,strength_fixed_program,offset_arcsec,brightness,second_measurement,note
+dsb00878,blue,1982-04-26T14:01,30,255.35,-45.39,14.6,dark,,,,,
+dsb00895,blue,1982-06-14T10:02,30,239.92,-30.79,14.9,dark,,,,,
+dsb00910,blue,1982-06-19T12:41,30,254.94,-45.55,14.8,dark,,,,,
+dsb00933,blue,1982-07-23T09:31,30,254.98,-44.91,15.3,dark,,,,,
+dsb01049,blue,1983-06-04T09:23,30,239.7,-30.37,14.9,dark,,,,,
+dsb01060,blue,1983-06-12T12:05,30,255.21,-45.02,14.8,not fit to say,,,,,its own stars don't pass our rule
+dsb01074,blue,1983-07-05T09:47,30,240.0,-30.11,14.9,dark,-0.7,,,,
+dsr00617,yellow,1983-07-05T10:16,40,240.3,-29.7,,not looked at,,,,,"used for practice, 25 arcmin beside the place"
+dsr00620,yellow,1983-07-05T12:22,40,269.9,-29.95,,not looked at,,,,,"used for practice, 25 arcmin beside the place"
+dsb01084,blue,1983-08-04T09:00,30,255.28,-45.42,14.9,light,18.6,1,12.2,12.4 to 12.5,
+dsr00625,yellow,1983-08-04T09:05,40,255.42,-45.1,,light,18.2,7,,,"doesn't count: lies crooked in the archive, 58 arcsec in one direction on the worse of two pictures, 45 allowed"
+dsr00626,yellow,1983-08-04T09:47,40,258.98,-45.21,,light,21.3,5,10.1,10.0 to 10.5,
+dsb01253,blue,1984-04-03T15:09,30,239.36,-29.86,,not looked at,,,,,
+dsb01255,blue,1984-04-03T16:13,30,269.21,-29.83,,not looked at,,,,,
+dsb01269,blue,1984-04-10T14:44,30,255.04,-45.02,,not looked at,,,,,
+dsb01290,blue,1984-04-29T12:52,30,240.22,-30.08,,not looked at,,,,,the list gives no limit for it
+dsb01293,blue,1984-04-29T13:55,30,269.77,-30.2,,not looked at,,,,,
+dsb01303,blue,1984-05-03T15:15,30,255.04,-45.45,,not looked at,,,,,
+dsb01329,blue,1984-05-27T11:56,30,239.37,-30.29,,not looked at,,,,,
+dsb01331,blue,1984-05-27T13:00,30,270.06,-29.83,,not looked at,,,,,
+dsb01345,blue,1984-06-06T14:09,30,254.92,-45.37,14.7,dark,,,,,
+dsb01381,blue,1984-07-04T10:46,30,237.86,-45.18,14.5,dark,,,,,
+dsb01391,blue,1984-07-18T10:49,30,246.71,-30.09,14.7,dark,,,,,
