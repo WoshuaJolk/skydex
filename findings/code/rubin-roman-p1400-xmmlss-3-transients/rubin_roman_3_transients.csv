@@ -1,0 +1,4 @@
+tns_name,rubin_id,tns_type,ra_deg,dec_deg,first_utc,rubin_disc_mag,roman_f087_ab,roman_f087_snr,roman_f146_ab,roman_f146_snr,notes
+AT 2026atye,LSST-AP-DO-171281944073994330,Other,34.002116,-5.479012,2026-12-01 02:39:25,23.375,23.36,129.4,23.83,117.5,Rising across 3 Rubin nights (23.38->22.85); blank template & DR10; blazing Roman point source
+AT 2026atyf,LSST-AP-DO-171308320282378251,PSN,34.96923,-5.04979,2026-12-15 03:27:48,23.553,24.02,54.5,24.33,70.7,2 Rubin nights; co-detected 17h prior in Roman at SE tip of inclined disk galaxy
+AT 2026atyg,LSST-AP-DO-171273141552152595,PSN,34.72196,-4.929134,2026-11-29 02:22:30,23.811,,,,,4 Rubin nights (23.81->23.48->23.56); Roman F087/F146 resolves compact host ~0.3 arcsec E
