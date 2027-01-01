@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode X05
+! name Vera C. Rubin Observatory
+# submitter
+! name Samir Mohammad
+! institution University of Illinois Urbana-Champaign
+# observers
+! name Vera C. Rubin Observatory
+# measurers
+! name Samir Mohammad
+# telescope
+! design Modified Paul-Baker
+! aperture 8.4
+! detector CCD
+! name Simonyi Survey Telescope - LSSTCam
+# software
+! astrometry LSST Science Pipelines
+! photometry LSST Science Pipelines
+! objectDetection Multi-epoch astrometric orbit association
+# fundingSource National Science Foundation; Department of Energy
+# comment
+! line Rubin DP2 DiaSources (LSST-DP2-DS) and Rubin Alert Production DiaSources (LSST-AP-DS)
+trkSub |mode|stn|obsTime                 |ra          |dec         |rmsRA |rmsDec|rmsCorr|astCat|mag   |rmsMag|band|photCat |obsSubID
+T270990| CCD|X05|2025-06-21T05:38:07.915Z|298.44099913|-10.80241308|0.1396|0.1494| 0.3130| Gaia3|23.752|0.2065|  Li|LSST2502|LSST-DP2-DS-745420560469066406
+T270990| CCD|X05|2025-06-21T06:12:12.724Z|298.44056975|-10.80240417|0.1596|0.1548|-0.1405| Gaia3|23.395|0.1603|  Lr|LSST2502|LSST-DP2-DS-745420566911517051
+T270990| CCD|X05|2025-07-02T05:56:28.107Z|298.21603531|-10.83464801|0.2845|0.2947|-0.0524| Gaia3|23.628|0.1947|  Lr|LSST2502|LSST-DP2-DS-745468960576634911
+T270990| CCD|X05|2025-07-23T01:22:06.655Z|297.75498549|-10.92857498|0.1210|0.1199| 0.2987| Gaia3|23.619|0.1499|  Lr|LSST2502|LSST-DP2-DS-745561253635162968
+T270990| CCD|X05|2025-07-23T01:59:46.388Z|297.75441851|-10.92867015|0.0856|0.0854| 0.0517| Gaia3|23.564|0.1669|  Li|LSST2502|LSST-DP2-DS-745561260086002594
+T270990| CCD|X05|2026-06-27T07:35:40.227Z|300.36576761|-10.76980401|0.0884|0.0785| 0.1676| Gaia3|23.568|0.1653|  Li|LSST2502|LSST-AP-DS-170591519905416759
+T270990| CCD|X05|2026-07-09T06:25:15.817Z|300.11416823|-10.81441914|0.1004|0.0726|-0.2306| Gaia3|23.481|0.1399|  Li|LSST2502|LSST-AP-DS-170644236887131137
+T270990| CCD|X05|2026-07-14T06:12:11.607Z|300.00405094|-10.83721920|0.0789|0.0787|-0.0064| Gaia3|22.957|0.1086|  Li|LSST2502|LSST-AP-DS-170666264731582500
