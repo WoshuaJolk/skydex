@@ -1,0 +1,9 @@
+burst,cell,table_value,circular_value,circular,kind_of_source,wrong_value_from,wrong_value_circular,heasarc_swiftgrbba_value,note
+GRB 130606B,time,00:48:11.32,11:55:33.63,14801,Fermi GBM trigger,GRB 130604B,14765,00:48:11.32,"The row cites GCN 14765, which is about GRB 130604B."
+GRB 130606B,position,292.18 -24.86,218.574 -22.131,14795,Fermi LAT,GRB 130604B,14765,292.18 -24.86,"The row cites GCN 14765, which is about GRB 130604B."
+GRB 250317B,position,201.272 -5.293,211.665 40.056,39752,SVOM ECLAIRs,GRB 250314A,39719,201.272 -5.293,46.35 deg from the ECLAIRs position and 46.37 deg from the XRT position in the same row (GCN 39763).
+GRB 241229B,time,04:13:05,01:36:15,38699,Swift BAT trigger,GRB 241228B,38682,04:13:05,
+GRB 190531B,time,07:29:11,20:10:12.14,24705,Fermi GBM trigger,GRB 190531A,24691,07:29:11,The circular cited in the row (GCN 24701) gives the right time. GRB 190531A has no row in the table.
+GRB 220511A,time,13:47:57,13:41:56.87,32030,Fermi GBM trigger,same burst (misprint),32023,13:47:57,The table repeats GCN 32023 faithfully. GCN 32018 with the right time was issued earlier the same day.
+GRB 081203B,time,13:57:11,13:52:02,8600,start of the Swift slew,GRB 081203A,8595,13:57:11,Found by Swift while turning. Start definitions run from 13:51:10.295 (start of T100 in the Swift BAT GRB Catalog) to 13:52:02 (start of the turn). The table gives the start of the turn for five other such bursts (081025 081211B 090118 090306B 090418B).
+GRB 100316D,redshift,0.014,0.059,10512,VLT X-shooter emission lines,same burst (lower limit),10517,0.014,GCN 10517 gives 0.014 to 0.28 from X-rays (best value 0.1). Starling et al. (arXiv:1004.2919) give 0.0591 +/- 0.0001. GCN 10512 was issued before GCN 10517.

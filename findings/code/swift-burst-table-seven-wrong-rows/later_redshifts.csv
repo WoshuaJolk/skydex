@@ -1,0 +1,3 @@
+burst,table_value,table_circular,later_value,later_circular,note
+GRB 150101B,0.093,17278,0.134,17281,"GTC emission line; the later VLT spectrum shows absorption lines and says 0.093 does not fit them. The Swift BAT GRB Catalog has 0.1343."
+GRB 200522A,0.4,27779,0.554,28038,"SDSS photometric value, 0.4 +/- 0.1; the table row cites GCN 2779, a misprint for 27779; the later value is from Gemini emission lines."

@@ -1,0 +1,17 @@
+burst,cell,value,source,what
+GRB 130606B,time,11:55:33,GCN 14795,Fermi LAT team
+GRB 130606B,position,218.52931 -22.10231,Swift table XRT columns,XRT afterglow
+GRB 250317B,position,211.6427 40.0796,GCN 39763,XRT afterglow
+GRB 241229B,time,01:36:16.06,GCN 38712,Fermi GBM trigger
+GRB 190531B,time,20:10:12,GCN 24695,Fermi GBM trigger
+GRB 190531B,time,20:10:12.14,GCN 24701,Fermi LAT team (the circular that the table row cites)
+GRB 220511A,time,13:41:56,GCN 32018,Fermi GBM trigger
+GRB 220511A,time,13:41:57,GCN 32021,AGILE
+GRB 081203B,time,13:51:27.695,UKSSDC light curve of target 20091,zero time of the XRT light curve
+GRB 081203B,time,13:51:30.368,GCN 8610,Konus-Wind trigger
+GRB 081203B,time,13:51:31.947,GCN 8638,Suzaku WAM trigger
+GRB 100316D,redshift,0.059,GCN 10513,VLT X-shooter
+GRB 100316D,redshift,0.059,GCN 10541,Magellan
+GRB 100316D,redshift,0.0591,arXiv:1004.2919,Starling et al.
+GRB 081203B,time,13:51:10.295,Swift BAT GRB Catalog,start of T100 from ground analysis
+GRB 100316D,redshift,0.0591,Swift BAT GRB Catalog redshift list,cites Starling et al. 2011
