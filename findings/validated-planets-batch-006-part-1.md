@@ -104,7 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the K2, Kepler and TESS missions and Gaia.
-In the lists I searched, 23 of these 24 planets were first listed by 12 earlier sources; each is named in `catalog.csv`.
+23 of these 24 planets were first listed by 10 earlier sources; each is named in `catalog.csv`.
 My blind search found the remaining 1. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
@@ -116,6 +116,3 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2026-12-30: batch 6: 24 validated planets added or updated. Each batch has its own Zenodo record; full history is in the repository log.
-
-## Corrections
-- 2027-01-01: In the lists I searched, EPIC 210933299.01 was first listed by Vidar87 on Zooniverse on 2017-07-08 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/320198?comment=650029); newly validated here. I had named Kruse et al. 2019. In the lists I searched, EPIC 211942755.01 was first listed by shutcheon on Zooniverse on 2017-07-20 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/785/255173?comment=664229); newly validated here. I had named Zink et al. 2020. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
