@@ -8,14 +8,14 @@ the source list of its MOS images from the HEASARC copy on AWS. No SAS or HEASof
     python igr_j17361_pulsar.py quick      without the control frequencies and the bootstrap
 
 Needs numpy, scipy, numba and requests. xmm_position.csv holds the place of the telescope against
-the solar-system barycentre (JPL Horizons, target -125989, centre 500@0); it is fetched again if
-the file is missing. Times are barycentric dynamical time (TDB).
+the solar-system barycentre (the satellite's own orbit file plus the Earth from JPL Horizons); it is
+made again if the file is missing. Times are barycentric dynamical time (TDB).
 Orbit: delay(t) = A sin(2 pi (t - Tasc) / P).
 """
-import gzip, json, os, sys, time
+import gzip, json, os, re, sys, time
 import numpy as np, requests
 from numba import njit, prange
-from scipy.interpolate import CubicSpline
+from scipy.interpolate import CubicHermiteSpline, CubicSpline
 from scipy.optimize import minimize, brentq
 from scipy.special import jv
 from scipy.stats import chi2 as chi2_law
@@ -23,6 +23,8 @@ from scipy.stats import chi2 as chi2_law
 DATA = "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0679380301/PPS/P0679380301"
 URL = DATA + "PNS003TIEVLI0000.FTZ"
 SOURCES = DATA + "EPX000OBSMLI0000.FTZ"       # sources in the images of the MOS cameras, same observation
+ORBIT = "https://nasa-heasarc.s3.amazonaws.com/xmm/data/rev0/0679380301/ODF/2159_0679380301_SCX00000ROS.ASC.gz"
+TT_UTC = 66.184                        # s, in 2011
 HEAD = {"User-Agent": "python-requests (citizen astronomy research)"}
 RA, DEC = 264.072575, -44.734994       # Chandra (Pooley et al. 2011, ATel 3627)
 C = 299792.458                         # km/s
@@ -65,10 +67,21 @@ def tables(raw):
 
 
 def telescope():
-    """seconds since mission time zero (TDB) and position in km against the solar-system barycentre"""
+    """seconds since mission time zero (TDB) and position in km against the solar-system barycentre:
+    the Earth from JPL Horizons plus the orbit of the satellite from its own orbit file.
+    Horizons also has XMM-Newton itself (-125989), but that orbit is wrong: by 250 km here and by
+    130,000 km in 2015 (see the corrections in the record)."""
     f = os.path.join(HERE, "xmm_position.csv")
     if not os.path.exists(f):
-        q = dict(format="text", COMMAND="'-125989'", CENTER="'500@0'", MAKE_EPHEM="YES", EPHEM_TYPE="VECTORS",
+        mjd, state = [], []
+        for x in gzip.decompress(requests.get(ORBIT, headers=HEAD, timeout=120).content).decode("latin1").splitlines():
+            if x[:3] == "260":                                   # epoch, days from MJD 51544.0 (UTC)
+                mjd.append(float(x.split()[3]) + 51544.0 + TT_UTC / 86400)
+            elif x[:3] == "300":                                 # X Y Z (km) and velocity (km/s), J2000
+                state.append([float(v) for v in re.findall(r"-?\d+\.\d+", x)[:6]])
+        mjd, state = np.array(mjd), np.array(state)
+        orbit = CubicHermiteSpline(mjd, state[:, :3], state[:, 3:] * 86400)
+        q = dict(format="text", COMMAND="'399'", CENTER="'500@0'", MAKE_EPHEM="YES", EPHEM_TYPE="VECTORS",
                  START_TIME="'2011-09-23 08:30'", STOP_TIME="'2011-09-23 22:30'", STEP_SIZE="'2 m'",
                  REF_PLANE="FRAME", OUT_UNITS="KM-S", CSV_FORMAT="YES", VEC_TABLE="1")
         r = requests.get("https://ssd.jpl.nasa.gov/api/horizons.api", params=q, headers=HEAD, timeout=120).text
@@ -76,7 +89,8 @@ def telescope():
         with open(f, "w") as o:
             o.write("mjd_tdb,x_km,y_km,z_km\n")
             for x in rows:
-                o.write("%.9f,%.3f,%.3f,%.3f\n" % (float(x[0]) - 2400000.5, *[float(v) for v in x[2:5]]))
+                day = float(x[0]) - 2400000.5
+                o.write("%.9f,%.3f,%.3f,%.3f\n" % (day, *(np.array([float(v) for v in x[2:5]]) + orbit(day))))
     a = np.genfromtxt(f, delimiter=",", skip_header=1)
     return (a[:, 0] - REF) * 86400, a[:, 1:4]
 
