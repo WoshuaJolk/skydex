@@ -1,0 +1,3 @@
+231 new stars                                204   within 10 degrees of the plane 73.5%   middle height  128 parsecs
+ten most similar ordinary stars for each    2040   within 10 degrees of the plane 55.1%   middle height  166 parsecs
+all 3,000 ordinary stars                    3000   within 10 degrees of the plane 43.7%   middle height  204 parsecs
