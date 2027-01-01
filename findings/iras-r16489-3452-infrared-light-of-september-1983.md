@@ -54,7 +54,7 @@ summary_rows:
   dim: "a red giant would still be bright today, a rock would be colder"
 - label: Strongest doubt
   value: "redder than expected for a nova, no spectrum"
-  dim: "one night in visible light, one day in the infrared. By color alone a pulsating red giant would fit better, but none stands there today"
+  dim: "one night in visible light, one day in the infrared. By color alone a pulsating red giant would fit better, but none stands there today. On the color see the second follow-up"
 - label: The search behind it
   value: "8 of 23 places changed, this is the only unknown one that is gone today"
   dim: "four were known before, two are red giants still there, one can't be told; second attempt, the one before had failed its own exam"
@@ -158,7 +158,7 @@ On all seven passes steady stars stood in place, within about 10 arcseconds alon
 - **It was the second attempt.** An earlier search had failed its own exam. We changed five rules and took another elsewhere.
 - **False alarms.** None of 45 still allows 6 in 100, so one or two among our 23 places. They would look weak. This one stands 20 times above the noise, and a star-like light had stood at its place seven weeks before.
 - **The color is rough.** The four single scans alone allow about 690 to 3,500 kelvin, even a cool star.
-- **The color of the star-like light.** On 4 August 1983 it was blue 12.2 and yellow about 10.1. The brightness fits an ordinary nova at that distance, which may reach 9.5 to 11. But behind the dust on the map it would be a little fainter in yellow beside that blue. By color alone a pulsating red giant would fit better, but no bright infrared star stands there. We know of no report from that time, though William Liller in Chile caught a nova of 9.4 in Norma six days before the infrared light (IAU Circular 3869).
+- **The color of the star-like light.** On 4 August 1983 it was blue 12.2 and yellow about 10.1. The brightness fits an ordinary nova at that distance, which may reach 9.5 to 11. But behind the dust on the map it would be a little fainter in yellow beside that blue (see the second follow-up). By color alone a pulsating red giant would fit better, but no bright infrared star stands there. We know of no report from that time, though William Liller in Chile caught a nova of 9.4 in Norma six days before the infrared light (IAU Circular 3869).
 - **No rate follows.** Near the galaxy's center the single scans show only 6 to 66 in 100 real changes.
 
 A pulsating red giant, a young star or two merged stars would still glow in WISE's picture of 2010.
