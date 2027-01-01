@@ -1,0 +1,2041 @@
+### RULES.md (frozen 2026-12-13 + Amendment A1)
+# RULES — muse_eclipticbrightflux: saturated-flux recovery for bright Gaia stars in Roman ecliptic fields 1020/1083
+Frozen 2026-12-13 BEFORE any bright-star flux, wing-fit, catalogue-ratio or
+control statistic for this task was computed. Seen before freezing:
+AGENTS_COMMON.md, progress.md, README.md (this host); the launch brief
+(own folders code|work|skydex/muse_eclipticbrightflux/, no git/PRs, gates
+wait load>=40 never>=48, 1 worker, ecliptic 1020/1083 only, house credit
+with Muse Ember 1.1). progress-muse.md and PLAN_BACKGROUND.md do NOT exist
+on this host (glob checked 2026-12-13; other muse_* agents on this host
+record the same). Bookkeeping seen before freezing (counts/filters/dates
+only, no fluxes): visit index
+work/transients/followup/CT1_third_roman_visits.csv rows for prog 1020
+(280 exposures, 7 filters, 2026-09-15..2026-11-29) and prog 1083 (86
+exposures, 5 filters, 2026-09-30..2026-10-08); other brightflux agents on
+this host are muse_1007brightflux (program 1007) and muse_1026brightflux
+(program 1026) — different programs, no overlap with 1020/1083; published
+irvar Orion saturation note (SATURATED bit near H~16.5 at 294 s, catalogue
+fluxes agreeing with ground-based to 0.03-0.08 mag to H~11.5-12.5) and
+code/muse_1026brightflux/calcut.py (read-only remote-cal-cutout helper,
+copied-adapted into this folder as calcut.py). Any later change = dated
+amendment stating what had been seen. No thresholds change after
+unblinding.
+
+## Dedup
+- Scope is programs 1020 and 1083 ONLY (the brief's ecliptic fields).
+  Other brightflux agents own 1007 and 1026; their pixels/samples are not
+  touched. Skydex index checked 2026-12-13 (work/skydex_index/findings.csv
+  + roman_programs.csv): no bright/saturated-flux-recovery measurement
+  entry for any program; 1020/1083 entries are movers, lenses, transients
+  and trapezium work — different observables. Re-checked in step 00_audit
+  and recorded in audit.json.
+
+## Resource / load gate (brief, binding; overrides AGENTS_COMMON caps)
+Cap 1 computing worker. Wait while 1-min load >= 40; never start at >= 48.
+gated_run.py re-checks before EVERY step (no launch loop without the test).
+nice -n 19 (ionice -c3 used in scripts on Linux; on this macOS host ionice
+is absent and the launcher degrades to nice only — recorded here, not a
+silent change of intent). OMP/OPENBLAS/MKL/NUMEXPR threads=1 in os.environ
+before numpy/scipy/pyarrow and in shell. Own folders only. No git, no PRs,
+no publishing, no submissions. Generic User-Agent on public queries;
+read-only public bucket + Gaia TAP only. This host is macOS (not kurn);
+paths in staged files must contain no home/account strings.
+
+## Question
+For stars bright enough to saturate Roman WFI cores (Gaia G<13), does the
+L4 catalogue psf_flux still recover the total flux, and can the flux be
+recovered independently from the unsaturated PSF wings in L2 cal pixels?
+Deliverable is a MEASUREMENT per subfield/filter plus unsaturated
+controls; no new-source claim. Headline per cell: median
+log10(wing_flux / catalogue_flux), MAD scatter, n, fraction of Gaia-bright
+stars with no catalogue row, fraction with saturated core pixels.
+
+## Sample (frozen)
+- Programs/exposures: every row of the visit index with prog in
+  {1020,1083} (366 exposures). No exposure dropped after seeing fluxes;
+  unreadable files logged with reason.
+- Subfield: pointing cluster. Distinct (ra_ref,dec_ref) first-exposure
+  values per program clustered within 0.05 deg (repeat visits of one
+  pointing agree to ~1e-6 deg; mosaic steps are ~0.4 deg). Subfield id =
+  cluster index by sorted (ra,dec). Headline cells = (prog, subfield,
+  filt); pooled cells = (prog, filt) and (prog).
+- Bright stars: Gaia TAP gaiadr4.gaia_source (control query first; if the
+  DR4 main table is unavailable the dated fallback is gaiadr3.gaia_source,
+  recorded BEFORE any flux statistic), phot_g_mean_mag < 13.0, cone radius
+  0.50 deg about each subfield centre. Columns: source_id, ra, dec,
+  ref_epoch (if present else 2016.0), pmra, pmdec, parallax, bp_rp,
+  phot_g_mean_mag. Positions propagated linearly in (ra*cosdec, dec) by
+  proper motion to each exposure epoch (parallax term omitted:
+  <=~0.1 arcsec for these, below the 1.5 arcsec match radius; stated as a
+  limit). TAP query log (exact queries, dates, row counts) saved.
+- Catalogue match: L4 _cat.parquet per (exp,det), remote column reads
+  only. Columns requested (schema audited in 00; missing optional columns
+  logged, not silently dropped from the log): ra_psf, dec_psf, x_psf,
+  y_psf, psf_flux, psf_flux_err, sharpness, image_flags, psf_flags,
+  is_extended (if present). Match = nearest catalogue row within
+  1.5 arcsec of the propagated Gaia position, same detector catalogue.
+  No flag vetoes (AGENTS_COMMON lesson): flag fractions reported, rows
+  kept. nn_distance_arcsec computed per catalogue from all rows of that
+  (exp,det) (nearest other row; brute force on cosdec-scaled coords).
+- Bright measurement row (wing fit attempted) iff ALL: G<13; matched
+  catalogue row with 25<=x_psf,y_psf<=4063; nn_distance > 3.0 arcsec;
+  psf_flux>0. Rows failing isolation/edge are counted and listed in the
+  work table (reason column), never refit post hoc.
+- Saturated label (pixel, frozen): any pixel with DQ&2 (SATURATED) within
+  r<=3 px of the catalogue centre in the L2 cal cutout. Also reported:
+  n_saturated_pixels within r<=10 px, saturated if >0 there (secondary).
+
+## Wing-flux estimator (frozen; radial-profile, per exp/det)
+Cutouts: L2 cal, half=20 px (41x41) via HTTP range requests (adapted
+calcut.py); data in DN/s; njy_per_dn from the file header conversion.
+Per (exp,det,filt) with >=1 bright row:
+- Controls (unsaturated, frozen selection): catalogue rows with
+  AB=31.4-2.5log10(psf_flux) in [16.5,19.0], psf_flux/psf_flux_err>50,
+  nn_distance>3.0 arcsec, 25<=x,y<=4063. Deterministic pick: sort by
+  psf_flux descending, take up to 6 evenly spaced ranks (indices
+  round(linspace(0,n-1,min(6,n)))). A control is USED for the profile only
+  if its cutout centre 3x3 has zero DQ&2 pixels (checked after fetch;
+  failures logged, replacement = next even-rank candidates, at most 12
+  fetches per cell — count reported).
+- Radial profile: for each used control, per-pixel value
+  v=(data-bg)/ (psf_flux_njy/njy_per_dn), bg = median of pixels with
+  15<=r<=20 from the fractional catalogue centre; annuli = 1-px bins
+  r in [0,1),[1,2),...,[19,20) about the fractional centre, median over
+  pixels per annulus (pixels with DQ&1 or DQ&2 excluded). Profile P(r) =
+  median over controls of the per-annulus medians, renormalised so
+  sum over annuli of P(r)*npix(r) = 1 exactly (npix = geometric pixel
+  count per annulus about a generic centre: use the control-averaged
+  counts). If <3 usable controls in a cell, the cell is NOT_MEASURED
+  (logged; no template borrowed across exp/det in the primary path).
+- Wing fit for a target (bright star or control): annulus median surface
+  brightness about its fractional centre (bright: catalogue x_psf/y_psf;
+  pixels DQ&1|DQ&2 excluded; pixels within 3 px of any OTHER catalogue
+  source centre in the same cutout excluded). Annuli used: centres
+  r=3..14 px (bins [3,4)...[14,15)), requiring >=50% of geometric pixels
+  usable per annulus. Fit by least squares over annuli:
+  obs_r = A * P(r) * (psf_flux_scale) ... concretely model per-pixel
+  median = A * P(r) + B, where P is the unit-total profile (per-pixel),
+  A in DN/s summed units, B a constant background (DN/s) refit per
+  target (the profile was built background-subtracted, so B absorbs
+  residual local sky). Two passes: pass1 OLS; reject annuli with
+  |resid| > 4*1.4826*MAD(resid); pass2 OLS on survivors; require >=6
+  surviving annuli else fit status FAIL (logged with reason).
+  recovered_flux_njy = A * njy_per_dn. Formal error from OLS covariance
+  scaled by pass-2 residual variance; if that is degenerate, NaN (logged).
+- Controls go through the IDENTICAL wing fit (core annuli r<3 withheld
+  from their own fit, exactly as for bright stars). Control ratio =
+  wing_flux/catalogue psf_flux. Template controls exclude themselves?
+  No: profile is a median over up to 6 controls; leaving one out changes
+  little; stated as a limit. (Leave-one-out was considered and rejected
+  before freezing to keep one frozen estimator.)
+
+## Controls and planted test (frozen, all reported beside real)
+C1 Unsaturated controls (above): per (prog,filt) and pooled: median
+   log10(wing/cat), MAD, n. Expectation stated in advance: ~0 if the
+   radial wings carry a stable fraction.
+C2 Planted saturation: repeat the control wing fit with annuli r<6 px
+   withheld AND all pixels within r<=6 masked (simulating a larger
+   saturated core; annuli 6..14 used, >=5 required). Report median
+   log10(planted/cat) per (prog,filt) and pooled, and the fraction of
+   planted fits within 0.10 dex of catalogue. This goes through the whole
+   cutout->profile->fit pipeline on real pixels.
+C3 Scrambled centres: for each control, refit at a centre displaced by
+   (+30,-30) px from a random other control in the same cutout-set?
+   Simpler frozen version: displaced-centre fits at (x+25,y-25) clipped
+   into the detector using the same profile/background machinery on the
+   target's own fetched cutout re-centred there — implemented as a fresh
+   cutout fetch at the displaced pixel in the same exp/det (max 1 extra
+   fetch per control). Expectation: no consistent flux (median log ratio
+   far below 0 / fit FAIL majority). Report counts.
+C4 Split-half replication of bright ratios: bright stars measured in
+   >=2 exposures: sign agreement of log10(wing/cat) deviation from the
+   (prog,filt) median across halves (odd/even by exposure order).
+
+## Outlier gate (frozen; table staged ONLY if >=1 row passes)
+A bright row enters the outlier table only if ALL hold:
+- wing fit status OK, >=6 annuli (C2-style >=5 does not apply here);
+- |log10(wing/cat)| > 0.30 dex;
+- deviation from its (prog,filt) cell median log10(wing/cat) exceeds
+  5 * cell MAD-sigma (1.4826*MAD; cells with n<8 use the pooled-prog
+  median/MAD, stated per row);
+- the same Gaia source has another OK bright row (any filt/exp) whose
+  log10(wing/cat) is within 0.15 dex of this row's value and on the same
+  side of its cell median;
+- its (prog,filt) control cell (C1) has >=5 controls and
+  |median log10(control wing/cat)| <= 0.10 dex.
+If zero rows pass, the entry states that and NO outlier table is staged
+(the full bright table stays in work/ and is rebuilt by run_all.sh).
+
+## Deliverables (measurement entry, no candidate claims)
+- work/muse_eclipticbrightflux/: RULES.md, audit.json (+gaia_query_log.txt),
+  exposures.csv, gaia_bright.csv, catalogue_matches.csv (per Gaia x exp:
+  matched row fluxes or MISSING, nn, flags summary), bright_rows.csv
+  (wing fits incl. FAIL reasons), control_rows.csv (C1), planted_rows.csv
+  (C2), scramble_rows.csv (C3), cells.csv (per prog/subfield/filt headline
+  + pooled), outliers.csv ONLY if the gate passes >=1 row (empty file with
+  header + gate count in summary if none — work copy only, not staged),
+  summary_numbers.txt, fig_wing_vs_cat.png + fig_cells.png (<=150 KB
+  each, viewed), HANDOFF.md kept current, load_log.txt.
+- Skydex draft skydex/muse_eclipticbrightflux/roman-ecliptic-bright-star-saturated-flux-recovery-measurement/
+  claim_type measurement, viewer figure, images.figure set,
+  reproduce.files naming EVERY staged file, batch_count = number of
+  (prog,subfield,filt) cells with >=1 bright row (must be >=2 or omitted
+  per validator), short_description <=120 chars. House credit EXACTLY:
+  discoverer "@pmcao";
+  found_by "@pmcao, with Muse Ember 1.1 (AI agent)";
+  measured_by "@pmcao, with the analysis carried out
+  by Muse Ember 1.1 (AI agent) on the public products".
+  Staging script enforces <=95 files, <4 MB total, <=500 KB/file,
+  <=150 KB/image, if-form leftover-path grep proven by a planted bad file
+  in a scratch dry run; offline validator exit 0. No git/PR/publishing.
+- code/muse_eclipticbrightflux/run_all.sh lists every step in order (gated).
+
+## Limits / not checked (stated in entry)
+Radial (azimuthally averaged) profiles only — no 2-D PSF fit, no
+ellipticity/spike modelling; template = per-exp/det median of <=6 bright
+unsaturated controls (subpixel blur averaged in annuli, not modelled);
+parallax term omitted in Gaia propagation; bright sample requires a
+catalogue row (stars with no row are counted per cell but get no wing
+fit in the primary path — a WCS-predicted-position extension is NOT
+substituted post hoc); charge bleeding along columns beyond r=15 px is
+outside the fit annuli (stated); no latent-image test (no source claimed;
+the measurement is of known Gaia stars); Gaia variability not checked
+per star (phot_variable_flag carried if returned); no external
+photometric truth beyond the L4 catalogue itself — wing/cat agreement
+tests catalogue consistency, and C1/C2 bound the wing method's bias.
+
+## Amendments (dated, with what had been seen)
+
+### Amendment A1b — 2026-12-13 (resume bugfix; no estimator/sample change)
+The first 01_match run on the Mac host was SIGTERM-killed after program
+1020 matching (4,659 catalogues read, 4,749 slim cells cached; rows were
+memory-only and lost). No flux ratio had been computed. Fix: per-subfield
+part files (skip-if-done) and slim-cache reuse in 01_match.py. Matching
+definition, radius, columns and gates unchanged. Per coordinator order the
+work was offloaded to kurn (the project root there) and resumed there via gated
+ssh launches only (wait load>=40, never>=48, 1 worker).
+
+### Amendment A3 — 2026-12-13 (additive clean-control diagnostic; bright table unchanged)
+02b_control_clean.py recomputes fit-sample control medians from
+fit-quality detections only (sep<=0.10, satbit clear, S/N>50, nn>3,
+sharpness range, edge) and applies the identical resid gates. Reported
+beside C1 in controls_clean.csv and in the entry. Bright categories,
+fits and gates are not changed by A3. (Figure revisions in 05_figures.py
+— onset y-range to +8 mag, cells figure pooled by prog/filter with
+per-cell medians unlabelled — are presentation only, same data.)
+
+### Amendment A2 — 2026-12-13 (calibration-sample hygiene; bright gates unchanged)
+Seen after the first full run: fit-sample (G 16.5-19) star-filters with
+median match separation 0.05-0.5 arcsec have resid>=0.20 mag in 58% of
+cases vs 4% at sep<=0.05 arcsec (genuine unsaturated centroids: median
+0.007 arcsec, p90 0.036 arcsec); the C1 false-loss rate was 6.9%.
+Fix, fit sample ONLY (bright sample, gates, thresholds untouched):
+fit detections additionally require sep_arcsec <= 0.10 and Gaia-neighbour
+isolation (no other gaia_all source within 2.5 arcsec; none within
+8 arcsec with G < G_target+3). Rationale and the pre-fix C1 rate are
+stated in the entry; the post-fix C1 rate is reported as measured.
+Figure fix (same amendment): onset figure uses binned medians for the
+control panel (file-size limit), bright panel unchanged in data.
+
+### Amendment A1 — 2026-12-13 (BEFORE any flux ratio; bookkeeping only seen)
+Seen: 00_audit results — Gaia DR4 control OK; G<13 cones returned 4321
+(prog,subfield,source) rows / 2182 unique sources (density ~200/deg2, i.e.
+~3 bright stars per detector footprint and ~56 per exposure); 7 of 55 cones
+failed with ESA HTTP 503 (1020 subfields 0,5,6,14; 1083 subfields 3,15,16).
+No catalogue flux, wing flux or residual for this task has been computed.
+Consequence: the original full-sample pixel wing fit (Deliverables above)
+would need ~10^5 L2 cutout fetches and is not executable at 1 worker; it is
+DEMOTED to a capped confirmatory pixel vet (below), exactly the scale used
+by the sibling brightflux rules on this host (muse_1007brightflux frozen
+2026-12-13, read-only). The primary measurement becomes the catalogue-level
+Gaia-prediction recovery. Everything else in the frozen text (sample,
+subfields, matching radius, no flag vetoes for the bright sample, credit,
+gates discipline) stands unless superseded here. The original wing-fit
+outlier gate is superseded by the gate below.
+
+A1.1 Gaia pull v2 (00b_gaia_extra.py, before matching, still flux-blind):
+pointing clusters = subfield centres chain-clustered within 0.8 deg
+(1020/1083); one cone per cluster centred at the cluster mean with radius
+= max centre-to-subfield distance + 0.55 deg, phot_g_mean_mag < 19.0
+(bright G<13 subset included; the 7 failed G<13 cones are thereby retried
+where covered — any subfield still uncovered is logged as a stated limit,
+never silently dropped). MAXREC raised explicitly; failures retried
+(3 tries) and logged. gaia_all.csv = unique sources over clusters.
+Bright sample = G<13.0 from gaia_all (bp_rp finite required for prediction;
+missing/out-of-range colour = COLOUR-EXTRAPOLATED label, measured mags
+still tabled). Per-subfield lists derived by 0.50 deg cone about each
+subfield centre (catalogue-epoch positions, before propagation).
+
+A1.2 Catalogue matching (01_match.py rewritten): every exposure of both
+programs, all 18 detectors, remote column reads; columns ra_psf, dec_psf,
+x_psf, y_psf, psf_flux, psf_flux_err, aper02_flux, sharpness, image_flags,
+psf_flags, nn_distance (column present per audit), is_extended where
+present. Match = nearest row within 1.5 arcsec of PM-propagated Gaia
+position (DR4 ref_epoch 2017.5). No flag vetoes on bright rows. Slim
+extracts saved for cells with >=1 G<19 match (for controls/pixel vet).
+Displaced control C5 simultaneous: bright positions shifted +60 arcsec in
+Dec, matched identically, counts recorded (catalogue_matches_displaced.csv).
+Failed fetches logged with key+reason; exposure/detector cells lost are
+counted in cells.csv denominators where the subfield/filter has other dets.
+
+A1.3 Prediction (02_predict.py; form copied from muse_1007brightflux,
+adapted to multiple epochs): fit sample per filter over BOTH programs
+pooled-detection level unique stars: Gaia G in [16.5,19.0], bp_rp in
+[-0.5,3.5], matched with S/N>50, nn_distance>3 arcsec, 25px edge,
+sharpness in [0.3,1.3] where present, image_flags SATURATED bit (value 2)
+clear, is_extended false where present, >=2 detections in that filter.
+Per star-filter measured mag = median AB over detections (psf_flux and,
+secondarily, aper02_flux). Fit: (median AB - G) = a + b*c + c2*c^2,
+c=bp_rp, equal weight per star, iterative 3.5-sigma clipping, 4 iterations.
+sigma_filt = 1.4826*MAD of kept fit residuals. Validity gate per filter:
+fit stars >=100 AND sigma_filt <= 0.06 mag, else NOT_CALIBRATED (no
+outlier tabled from that filter, residuals still reported). Same fit on
+aper02 (secondary). Residual per star-filter = median measured AB -
+predicted AB (positive = flux missing). Per-detection residuals also kept
+for cells/onset.
+
+A1.4 Headline cells (per prog,subfield,filt): per-detection bright rows
+(G<13, colour in fit range): n_det, n_sources, median resid (mag),
+MAD sigma, frac image_flags SATURATED-bit, frac |resid|>0.20 mag,
+n_missing_catalogue (Gaia x exposure pairs with no row, from matching).
+Pooled (prog,filt) and (prog) likewise. batch_count = cells with >=1
+bright detection with computable residual.
+
+A1.5 Frozen outlier gate (per star x filter; supersedes wing gate):
+eligible iff residual computable AND >=2 detections in that filter AND
+(replication: same-sign median residual in >=2 subfields with >=1
+detection each, OR >=3 detections in one subfield with same sign in both
+odd/even detection halves). Categories:
+- RECOVERED: |resid_psf| <= 0.10 mag.
+- FLUX-LOSS-OUTLIER: resid_psf >= max(0.20, 5*sigma_filt) AND
+  resid_aper02 >= 0.15 mag AND replication sign as above.
+- FLUX-EXCESS-OUTLIER: mirror image (<= -max(0.20,5sigma), aper02 <= -0.15).
+- INTERMEDIATE: computable, none of the above. SAT-FLAGGED label if
+  saturated-bit fraction >=0.5. INSUFFICIENT/ COLOUR-EXTRAPOLATED listed.
+Headline table = LOSS+EXCESS rows only, staged only if >=1 (else stated).
+
+A1.6 Controls: C1 identical gate on (a) fit sample, (b) 13<=G<15 sample,
+(c) 15<=G<16.5 sample (false-outlier rates). C2 onset curve: median resid
++ outlier fraction per filter in G bins [<13],[13,15),[15,16.5),[16.5,19]
+(bright bin from bright sample; others from matched Gaia samples).
+C3 bp_rp scramble: permute bp_rp among fit stars (seed 20261213), refit,
+report sigma and fit-sample outlier rate. C4 split-half by subfield:
+fit on even subfields, evaluate odd (and vice versa pooled): median/sigma/
+outlier rate per filter. C5 displaced positions (A1.2).
+
+A1.7 Planted test (catalogue level, through the gate function): add
+delta in {0,0.15,0.30,0.60} mag to fit-sample star-filter median mags
+(psf and aper02), recompute categories with real sigma_filt. Required:
+delta>=0.30 recovered as FLUX-LOSS at >=90% else gate power reported as
+lacking. Plus the staging planted-bad-file test (scratch dry run).
+
+A1.8 Pixel vet (03_pixel.py; the frozen wing estimator, CAPPED): subjects
+= (i) up to 6 FLUX-LOSS and up to 6 FLUX-EXCESS star-filters (resid desc,
+tie G asc), one detection each (first by exp), and (ii) a deterministic
+subsample of 24 RECOVERED/INTERMEDIATE bright star-filters (sorted by
+source_id, every k-th, seed-free) as pixel controls. Estimator = frozen
+radial-profile wing fit (annuli 3-15 px) with <=6 unsaturated controls per
+(exp,det), planted-core C2 and displaced C3 computed within those cells
+only, reported pooled. Pixel verdicts confirm/question; they never move
+rows in/out of the outlier table. If a subject's cell has <3 usable
+controls it is NOT_MEASURED (logged).
+New deliverables from A1: gaia_all.csv, catalogue_matches_displaced.csv,
+fit_results.csv (per filter a,b,c2,sigma,n), star_filter.csv (per
+star-filter residuals+category), onset.csv, controls_summary.csv,
+planted_gate.csv, cells.csv (residual form), outliers.csv (gate form),
+pixel_rows.csv + pixel_controls pooled in summary; figures =
+fig_resid_onset.png (resid vs G by filter) + fig_cells.png; the wing-vs-cat
+figure becomes pixel-subsample only if >=10 pixel fits OK else omitted
+(stated). 04_figures/05_entry rewritten accordingly.
+
+
+### audit.json
+{
+ "date": "2026-12-13",
+ "n_exposures": 366,
+ "per_prog": {
+  "1020": 280,
+  "1083": 86
+ },
+ "per_prog_filt": {
+  "1020": {
+   "f062": 40,
+   "f087": 40,
+   "f106": 40,
+   "f129": 40,
+   "f158": 40,
+   "f184": 40,
+   "f213": 40
+  },
+  "1083": {
+   "f146": 18,
+   "f106": 18,
+   "f158": 18,
+   "f213": 16,
+   "f062": 16
+  }
+ },
+ "n_subfields": 55,
+ "subfields": [
+  {
+   "prog": "1020",
+   "subfield": 0,
+   "ra_c": 229.49075325808028,
+   "dec_c": -3.744571166482537
+  },
+  {
+   "prog": "1020",
+   "subfield": 1,
+   "ra_c": 229.4270832155493,
+   "dec_c": -3.7615737391857
+  },
+  {
+   "prog": "1020",
+   "subfield": 2,
+   "ra_c": 239.7201618563493,
+   "dec_c": 6.048580623920432
+  },
+  {
+   "prog": "1020",
+   "subfield": 3,
+   "ra_c": 239.6562889188867,
+   "dec_c": 6.031558630556425
+  },
+  {
+   "prog": "1020",
+   "subfield": 4,
+   "ra_c": 156.4854132708723,
+   "dec_c": 10.075294208017416
+  },
+  {
+   "prog": "1020",
+   "subfield": 5,
+   "ra_c": 156.53066779980878,
+   "dec_c": 10.110845908792758
+  },
+  {
+   "prog": "1020",
+   "subfield": 6,
+   "ra_c": 155.43040127036363,
+   "dec_c": 19.41531844191056
+  },
+  {
+   "prog": "1020",
+   "subfield": 7,
+   "ra_c": 155.48058702140702,
+   "dec_c": 19.44708633658847
+  },
+  {
+   "prog": "1020",
+   "subfield": 8,
+   "ra_c": 140.8263303414245,
+   "dec_c": 26.95758129834394
+  },
+  {
+   "prog": "1020",
+   "subfield": 9,
+   "ra_c": 140.87588351523223,
+   "dec_c": 26.99361928396805
+  },
+  {
+   "prog": "1020",
+   "subfield": 10,
+   "ra_c": 228.8453058036016,
+   "dec_c": 39.677061126139314
+  },
+  {
+   "prog": "1020",
+   "subfield": 11,
+   "ra_c": 228.8883384773736,
+   "dec_c": 39.630679119271534
+  },
+  {
+   "prog": "1020",
+   "subfield": 12,
+   "ra_c": 304.682885117229,
+   "dec_c": -29.957422571943702
+  },
+  {
+   "prog": "1020",
+   "subfield": 13,
+   "ra_c": 304.66418801430484,
+   "dec_c": -30.012074032851324
+  },
+  {
+   "prog": "1020",
+   "subfield": 14,
+   "ra_c": 337.09773983911884,
+   "dec_c": -8.57187246949309
+  },
+  {
+   "prog": "1020",
+   "subfield": 15,
+   "ra_c": 337.08919572275823,
+   "dec_c": -8.628242882975616
+  },
+  {
+   "prog": "1020",
+   "subfield": 16,
+   "ra_c": 247.988534025786,
+   "dec_c": 74.91233548062407
+  },
+  {
+   "prog": "1020",
+   "subfield": 17,
+   "ra_c": 248.07146459694064,
+   "dec_c": 74.85959544271452
+  },
+  {
+   "prog": "1020",
+   "subfield": 18,
+   "ra_c": 316.45103278510265,
+   "dec_c": -7.253833912299899
+  },
+  {
+   "prog": "1020",
+   "subfield": 19,
+   "ra_c": 316.34279534733525,
+   "dec_c": -7.329804777533009
+  },
+  {
+   "prog": "1020",
+   "subfield": 20,
+   "ra_c": 318.04834560517554,
+   "dec_c": -11.681510470989666
+  },
+  {
+   "prog": "1020",
+   "subfield": 21,
+   "ra_c": 317.936789548746,
+   "dec_c": -11.754766248756017
+  },
+  {
+   "prog": "1020",
+   "subfield": 22,
+   "ra_c": 319.560080685974,
+   "dec_c": -16.146201168213274
+  },
+  {
+   "prog": "1020",
+   "subfield": 23,
+   "ra_c": 319.44459126946543,
+   "dec_c": -16.21688348824413
+  },
+  {
+   "prog": "1020",
+   "subfield": 24,
+   "ra_c": 320.99948064968515,
+   "dec_c": -20.642992263819767
+  },
+  {
+   "prog": "1020",
+   "subfield": 25,
+   "ra_c": 320.8793096211236,
+   "dec_c": -20.711237321598123
+  },
+  {
+   "prog": "1020",
+   "subfield": 26,
+   "ra_c": 322.3787132514213,
+   "dec_c": -25.16765423150964
+  },
+  {
+   "prog": "1020",
+   "subfield": 27,
+   "ra_c": 322.2529434125002,
+   "dec_c": -25.233590650602803
+  },
+  {
+   "prog": "1020",
+   "subfield": 28,
+   "ra_c": 323.7092830945134,
+   "dec_c": -29.71653877687436
+  },
+  {
+   "prog": "1020",
+   "subfield": 29,
+   "ra_c": 323.5767829250342,
+   "dec_c": -29.78029044360432
+  },
+  {
+   "prog": "1020",
+   "subfield": 30,
+   "ra_c": 325.0024951533473,
+   "dec_c": -34.28645065970166
+  },
+  {
+   "prog": "1020",
+   "subfield": 31,
+   "ra_c": 324.8618550299794,
+   "dec_c": -34.34813557897891
+  },
+  {
+   "prog": "1020",
+   "subfield": 32,
+   "ra_c": 326.27002253666217,
+   "dec_c": -38.874577011065305
+  },
+  {
+   "prog": "1020",
+   "subfield": 33,
+   "ra_c": 326.11945370364884,
+   "dec_c": -38.93431595510864
+  },
+  {
+   "prog": "1020",
+   "subfield": 34,
+   "ra_c": 327.52468748591275,
+   "dec_c": -43.47840121572367
+  },
+  {
+   "prog": "1020",
+   "subfield": 35,
+   "ra_c": 327.3618784062305,
+   "dec_c": -43.53631793835064
+  },
+  {
+   "prog": "1020",
+   "subfield": 36,
+   "ra_c": 328.7816477745335,
+   "dec_c": -48.095642186416114
+  },
+  {
+   "prog": "1020",
+   "subfield": 37,
+   "ra_c": 328.6035350351977,
+   "dec_c": -48.15187302849547
+  },
+  {
+   "prog": "1083",
+   "subfield": 0,
+   "ra_c": 303.18741799576566,
+   "dec_c": -19.97259504968105
+  },
+  {
+   "prog": "1083",
+   "subfield": 1,
+   "ra_c": 83.13950611090272,
+   "dec_c": -5.637472910308224
+  },
+  {
+   "prog": "1083",
+   "subfield": 2,
+   "ra_c": 83.26709188342831,
+   "dec_c": -5.603253506662709
+  },
+  {
+   "prog": "1083",
+   "subfield": 3,
+   "ra_c": 83.3362971339467,
+   "dec_c": -5.296957390312351
+  },
+  {
+   "prog": "1083",
+   "subfield": 4,
+   "ra_c": 83.46381129083782,
+   "dec_c": -5.262689563913406
+  },
+  {
+   "prog": "1083",
+   "subfield": 5,
+   "ra_c": 83.53287323017409,
+   "dec_c": -4.956366042160756
+  },
+  {
+   "prog": "1083",
+   "subfield": 6,
+   "ra_c": 83.66030479070002,
+   "dec_c": -4.922054615999074
+  },
+  {
+   "prog": "1083",
+   "subfield": 7,
+   "ra_c": 83.72920735405678,
+   "dec_c": -4.615727106776635
+  },
+  {
+   "prog": "1083",
+   "subfield": 8,
+   "ra_c": 83.85654748145278,
+   "dec_c": -4.58137429242556
+  },
+  {
+   "prog": "1083",
+   "subfield": 9,
+   "ra_c": 84.41443431874188,
+   "dec_c": -5.007283702374592
+  },
+  {
+   "prog": "1083",
+   "subfield": 10,
+   "ra_c": 84.54180684161535,
+   "dec_c": -4.972786403248574
+  },
+  {
+   "prog": "1083",
+   "subfield": 11,
+   "ra_c": 84.21835747575447,
+   "dec_c": -5.348183857188558
+  },
+  {
+   "prog": "1083",
+   "subfield": 12,
+   "ra_c": 84.34582857703033,
+   "dec_c": -5.313730775577756
+  },
+  {
+   "prog": "1083",
+   "subfield": 13,
+   "ra_c": 84.02201455042456,
+   "dec_c": -5.689007764924421
+  },
+  {
+   "prog": "1083",
+   "subfield": 14,
+   "ra_c": 84.14957459047953,
+   "dec_c": -5.654601291626404
+  },
+  {
+   "prog": "1083",
+   "subfield": 15,
+   "ra_c": 83.82542977176429,
+   "dec_c": -6.029731268714732
+  },
+  {
+   "prog": "1083",
+   "subfield": 16,
+   "ra_c": 83.95307127503563,
+   "dec_c": -5.995373717312026
+  }
+ ],
+ "dedup_keyword_counts": {
+  "saturat": 0,
+  "brightflux": 0,
+  "bright-star": 0,
+  "wing": 0
+ },
+ "gaia_table": "gaiadr4.gaia_source",
+ "gaia_control": "OK 29 rows in 0.05deg cone at 83.816,-5.387",
+ "gaia_rows": 4321,
+ "gaia_unique_sources": 2182,
+ "schema_sample_key": "roman/public/1020/L4/r0102001002001001001_0001_wfi01_f062_cat.parquet",
+ "schema_columns_present": [
+  "ra_psf",
+  "dec_psf",
+  "x_psf",
+  "y_psf",
+  "psf_flux",
+  "psf_flux_err",
+  "sharpness",
+  "image_flags",
+  "psf_flags",
+  "nn_distance",
+  "is_extended",
+  "aper01_flux"
+ ],
+ "schema_columns_missing": [],
+ "schema_all_columns": [
+  "label",
+  "flagged_spatial_id",
+  "x_centroid",
+  "y_centroid",
+  "x_centroid_err",
+  "y_centroid_err",
+  "x_centroid_win",
+  "y_centroid_win",
+  "x_centroid_win_err",
+  "y_centroid_win_err",
+  "x_psf",
+  "x_psf_err",
+  "y_psf",
+  "y_psf_err",
+  "ra",
+  "dec",
+  "ra_centroid",
+  "dec_centroid",
+  "ra_centroid_err",
+  "dec_centroid_err",
+  "ra_centroid_win",
+  "dec_centroid_win",
+  "ra_centroid_win_err",
+  "dec_centroid_win_err",
+  "ra_psf",
+  "dec_psf",
+  "ra_psf_err",
+  "dec_psf_err",
+  "bbox_xmin",
+  "bbox_xmax",
+  "bbox_ymin",
+  "bbox_ymax",
+  "segment_area",
+  "semimajor",
+  "semiminor",
+  "fwhm",
+  "ellipticity",
+  "orientation_pix",
+  "orientation_sky",
+  "cxx",
+  "cxy",
+  "cyy",
+  "kron_radius",
+  "nn_label",
+  "nn_distance",
+  "det_template",
+  "det_significance",
+  "sharpness",
+  "roundness1",
+  "is_extended",
+  "fluxfrac_radius_50",
+  "aper_bkg_flux",
+  "aper_bkg_flux_err",
+  "aper01_flux",
+  "aper01_flux_err",
+  "aper02_flux",
+  "aper02_flux_err",
+  "aper04_flux",
+  "aper04_flux_err",
+  "aper08_flux",
+  "aper08_flux_err",
+  "aper16_flux",
+  "aper16_flux_err",
+  "psf_flux",
+  "psf_flux_err",
+  "segment_flux",
+  "segment_flux_err",
+  "kron_flux",
+  "kron_flux_err",
+  "kron_nomask_flux",
+  "kron_nomask_flux_err",
+  "kron_abmag",
+  "kron_abmag_err",
+  "warning_flags",
+  "image_flags",
+  "image_flags2",
+  "psf_flags",
+  "psf_gof",
+  "psf_cfit",
+  "dust_ebv"
+ ],
+ "schema_nrows": 5720
+}
+
+### gaia_query_log.txt (step 00)
+# Gaia TAP log 2026-12-13 (muse_eclipticbrightflux)
+# control query table=gaiadr4.gaia_source
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.816000, -5.387000, 0.050000)) AND phot_g_mean_mag < 13.00
+# control result: 29 rows; head: source_id,ra,dec,ref_epoch,pmra,pmdec,parallax,bp_rp,phot_g_mean_mag,phot_variable_flag
+# prog=1020 subfield=0 centre=(229.490753,-3.744571) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 229.490753, -3.744571, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1020 subfield=1 centre=(229.427083,-3.761574) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 229.427083, -3.761574, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 61 rows
+# prog=1020 subfield=2 centre=(239.720162,6.048581) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 239.720162, 6.048581, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 65 rows
+# prog=1020 subfield=3 centre=(239.656289,6.031559) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 239.656289, 6.031559, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 64 rows
+# prog=1020 subfield=4 centre=(156.485413,10.075294) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 156.485413, 10.075294, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 44 rows
+# prog=1020 subfield=5 centre=(156.530668,10.110846) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 156.530668, 10.110846, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1020 subfield=6 centre=(155.430401,19.415318) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 155.430401, 19.415318, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1020 subfield=7 centre=(155.480587,19.447086) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 155.480587, 19.447086, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 46 rows
+# prog=1020 subfield=8 centre=(140.826330,26.957581) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 140.826330, 26.957581, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 60 rows
+# prog=1020 subfield=9 centre=(140.875884,26.993619) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 140.875884, 26.993619, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 62 rows
+# prog=1020 subfield=10 centre=(228.845306,39.677061) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 228.845306, 39.677061, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 40 rows
+# prog=1020 subfield=11 centre=(228.888338,39.630679) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 228.888338, 39.630679, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 39 rows
+# prog=1020 subfield=12 centre=(304.682885,-29.957423) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 304.682885, -29.957423, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 105 rows
+# prog=1020 subfield=13 centre=(304.664188,-30.012074) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 304.664188, -30.012074, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 101 rows
+# prog=1020 subfield=14 centre=(337.097740,-8.571872) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 337.097740, -8.571872, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1020 subfield=15 centre=(337.089196,-8.628243) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 337.089196, -8.628243, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 67 rows
+# prog=1020 subfield=16 centre=(247.988534,74.912335) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 247.988534, 74.912335, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 66 rows
+# prog=1020 subfield=17 centre=(248.071465,74.859595) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 248.071465, 74.859595, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 70 rows
+# prog=1020 subfield=18 centre=(316.451033,-7.253834) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 316.451033, -7.253834, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 94 rows
+# prog=1020 subfield=19 centre=(316.342795,-7.329805) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 316.342795, -7.329805, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 101 rows
+# prog=1020 subfield=20 centre=(318.048346,-11.681510) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 318.048346, -11.681510, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 94 rows
+# prog=1020 subfield=21 centre=(317.936790,-11.754766) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 317.936790, -11.754766, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 90 rows
+# prog=1020 subfield=22 centre=(319.560081,-16.146201) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 319.560081, -16.146201, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 82 rows
+# prog=1020 subfield=23 centre=(319.444591,-16.216883) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 319.444591, -16.216883, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 84 rows
+# prog=1020 subfield=24 centre=(320.999481,-20.642992) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 320.999481, -20.642992, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 94 rows
+# prog=1020 subfield=25 centre=(320.879310,-20.711237) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 320.879310, -20.711237, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 89 rows
+# prog=1020 subfield=26 centre=(322.378713,-25.167654) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 322.378713, -25.167654, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 85 rows
+# prog=1020 subfield=27 centre=(322.252943,-25.233591) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 322.252943, -25.233591, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 91 rows
+# prog=1020 subfield=28 centre=(323.709283,-29.716539) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 323.709283, -29.716539, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 66 rows
+# prog=1020 subfield=29 centre=(323.576783,-29.780290) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 323.576783, -29.780290, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 69 rows
+# prog=1020 subfield=30 centre=(325.002495,-34.286451) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 325.002495, -34.286451, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 68 rows
+# prog=1020 subfield=31 centre=(324.861855,-34.348136) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 324.861855, -34.348136, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 72 rows
+# prog=1020 subfield=32 centre=(326.270023,-38.874577) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 326.270023, -38.874577, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 70 rows
+# prog=1020 subfield=33 centre=(326.119454,-38.934316) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 326.119454, -38.934316, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 66 rows
+# prog=1020 subfield=34 centre=(327.524687,-43.478401) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 327.524687, -43.478401, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 67 rows
+# prog=1020 subfield=35 centre=(327.361878,-43.536318) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 327.361878, -43.536318, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 69 rows
+# prog=1020 subfield=36 centre=(328.781648,-48.095642) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 328.781648, -48.095642, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 65 rows
+# prog=1020 subfield=37 centre=(328.603535,-48.151873) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 328.603535, -48.151873, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 68 rows
+# prog=1083 subfield=0 centre=(303.187418,-19.972595) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 303.187418, -19.972595, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 155 rows
+# prog=1083 subfield=1 centre=(83.139506,-5.637473) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.139506, -5.637473, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 72 rows
+# prog=1083 subfield=2 centre=(83.267092,-5.603254) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.267092, -5.603254, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 84 rows
+# prog=1083 subfield=3 centre=(83.336297,-5.296957) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.336297, -5.296957, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1083 subfield=4 centre=(83.463811,-5.262690) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.463811, -5.262690, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 175 rows
+# prog=1083 subfield=5 centre=(83.532873,-4.956366) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.532873, -4.956366, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 147 rows
+# prog=1083 subfield=6 centre=(83.660305,-4.922055) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.660305, -4.922055, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 168 rows
+# prog=1083 subfield=7 centre=(83.729207,-4.615727) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.729207, -4.615727, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 145 rows
+# prog=1083 subfield=8 centre=(83.856547,-4.581374) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.856547, -4.581374, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 139 rows
+# prog=1083 subfield=9 centre=(84.414434,-5.007284) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.414434, -5.007284, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 81 rows
+# prog=1083 subfield=10 centre=(84.541807,-4.972786) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.541807, -4.972786, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 76 rows
+# prog=1083 subfield=11 centre=(84.218357,-5.348184) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.218357, -5.348184, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 151 rows
+# prog=1083 subfield=12 centre=(84.345829,-5.313731) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.345829, -5.313731, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 100 rows
+# prog=1083 subfield=13 centre=(84.022015,-5.689008) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.022015, -5.689008, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 193 rows
+# prog=1083 subfield=14 centre=(84.149575,-5.654601) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.149575, -5.654601, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> 161 rows
+# prog=1083 subfield=15 centre=(83.825430,-6.029731) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.825430, -6.029731, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+# prog=1083 subfield=16 centre=(83.953071,-5.995374) r=0.50deg G<13
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_variable_flag FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.953071, -5.995374, 0.500000)) AND phot_g_mean_mag < 13.00
+# -> FAILED HTTP 503: <html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<style type="text/css">
+body { background-color: white; color: black; }
+h2 { font-weight: bold; font-variant: small-caps; text-decoration: underline; font-size: 1.5em; color: #4A4A4A; }
+ul, ol { margin-left: 2em; mar
+
+
+### gaia_query_log2.txt (step 00b, clustered G<19 cones)
+# 00b Gaia pull v2 2026-12-13 clusters=24
+# cluster 0 prog=1020 centre=(229.458918,-3.753072) r=0.5829
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 229.458918, -3.753072, 0.582885)) AND phot_g_mean_mag < 19.0
+# cluster 0 -> 3361 rows
+# cluster 1 prog=1020 centre=(239.688225,6.040070) r=0.5829
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 239.688225, 6.040070, 0.582880)) AND phot_g_mean_mag < 19.0
+# cluster 1 -> 3842 rows
+# cluster 2 prog=1020 centre=(156.508041,10.093070) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 156.508041, 10.093070, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 2 -> 1388 rows
+# cluster 3 prog=1020 centre=(155.455494,19.431202) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 155.455494, 19.431202, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 3 -> 1241 rows
+# cluster 4 prog=1020 centre=(140.851107,26.975600) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 140.851107, 26.975600, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 4 -> 1580 rows
+# cluster 5 prog=1020 centre=(228.866822,39.653870) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 228.866822, 39.653870, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 5 -> 1540 rows
+# cluster 6 prog=1020 centre=(304.673537,-29.984748) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 304.673537, -29.984748, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 6 -> 7391 rows
+# cluster 7 prog=1020 centre=(337.093468,-8.600058) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 337.093468, -8.600058, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 7 -> 2089 rows
+# cluster 8 prog=1020 centre=(248.029999,74.885965) r=0.5785
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 248.029999, 74.885965, 0.578500)) AND phot_g_mean_mag < 19.0
+# cluster 8 -> 2554 rows
+# cluster 9 prog=1020 centre=(316.396914,-7.291819) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 316.396914, -7.291819, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 9 -> 5904 rows
+# cluster 10 prog=1020 centre=(317.992568,-11.718138) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 317.992568, -11.718138, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 10 -> 5235 rows
+# cluster 11 prog=1020 centre=(319.502336,-16.181542) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 319.502336, -16.181542, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 11 -> 4427 rows
+# cluster 12 prog=1020 centre=(320.939395,-20.677115) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 320.939395, -20.677115, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 12 -> 4035 rows
+# cluster 13 prog=1020 centre=(322.315828,-25.200622) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 322.315828, -25.200622, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 13 -> 3824 rows
+# cluster 14 prog=1020 centre=(323.643033,-29.748415) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 323.643033, -29.748415, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 14 -> 3417 rows
+# cluster 15 prog=1020 centre=(324.932175,-34.317293) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 324.932175, -34.317293, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 15 -> 3287 rows
+# cluster 16 prog=1020 centre=(326.194738,-38.904446) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 326.194738, -38.904446, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 16 -> 3170 rows
+# cluster 17 prog=1020 centre=(327.443283,-43.507360) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 327.443283, -43.507360, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 17 -> 3133 rows
+# cluster 18 prog=1020 centre=(328.692591,-48.123758) r=0.6158
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 328.692591, -48.123758, 0.615761)) AND phot_g_mean_mag < 19.0
+# cluster 18 -> 3077 rows
+# cluster 19 prog=1083 centre=(303.187418,-19.972595) r=0.5500
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 303.187418, -19.972595, 0.550000)) AND phot_g_mean_mag < 19.0
+# cluster 19 -> 8334 rows
+# cluster 20 prog=1083 centre=(83.427502,-5.464412) r=1.2403
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.427502, -5.464412, 1.240288)) AND phot_g_mean_mag < 19.0
+# cluster 20 -> 18273 rows
+# cluster 21 prog=1083 centre=(84.037447,-4.964726) r=1.0150
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.037447, -4.964726, 1.014964)) AND phot_g_mean_mag < 19.0
+# cluster 21 -> 12360 rows
+# cluster 22 prog=1083 centre=(84.345691,-5.313694) r=0.9429
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 84.345691, -5.313694, 0.942873)) AND phot_g_mean_mag < 19.0
+# cluster 22 -> 9668 rows
+# cluster 23 prog=1083 centre=(83.987543,-5.842191) r=0.7070
+SELECT source_id, ra, dec, ref_epoch, pmra, pmdec, parallax, bp_rp, phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, phot_variable_flag, ruwe FROM gaiadr4.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 83.987543, -5.842191, 0.706975)) AND phot_g_mean_mag < 19.0
+# cluster 23 -> 5006 rows
+
+
+### match_summary.json
+{
+ "cats_read": 6588,
+ "n_fetch_fail": 0,
+ "fetch_fail_sample": [],
+ "n_rows": 903720,
+ "n_matched": 301639
+}
+
+### fit_results.csv
+filt,a,b,c2,sigma,a02,b02,c202,sigma02,n_fit,n_star_filter,valid
+f062,0.193285698538084,-0.1820383255440326,0.0786477240255927,0.0306396631369319,0.4626312342356209,-0.1979067665470061,0.081923284450545,0.0364018121424585,1025,1263,True
+f087,0.5675951992469719,-0.7659256502894289,0.0413360571970777,0.0264534744174824,0.8462811271246182,-0.7713740219793012,0.0441680125961648,0.0280451280677367,733,868,True
+f106,0.7382608145542524,-1.1722750078004365,0.1027403307294901,0.0303560482762622,1.0476540332549713,-1.183023021756869,0.1076543274650119,0.0317423025291818,713,790,True
+f129,1.1483672072594613,-1.548839392386077,0.1729947553299047,0.0349510631632977,1.503079131523413,-1.5623379161748951,0.1808908955227779,0.0367929012906273,700,796,True
+f146,1.3220258478747,-0.2475117019386486,0.0463395195298577,,1.6732816757171929,-0.3132743554487368,0.0586517041368763,,1,1,False
+f158,1.5915995134934966,-2.097683007306369,0.2936484662489089,0.0493901093267071,2.005093260337304,-2.0771926132104923,0.2868298130326734,0.050210233300902,911,978,True
+f184,2.001229384766829,-2.495089726011593,0.3978557624442702,0.0547085199530279,2.5780183734785287,-2.4845562262537646,0.3944089566382753,0.0574401469930227,1833,1987,True
+f213,2.2152501058541856,-2.403361305310864,0.3460596412171375,0.0595767550564616,2.8284940148754,-2.368899038587034,0.3348342452922441,0.0656399288988806,2544,2585,True
+
+
+### onset.csv
+filt,gbin,n,med_resid,frac_out
+f062,<13,661,4.592576344121982,0.2723146747352496
+f062,"[13,15)",2555,-0.0136699231308412,0.0
+f062,"[15,16.5)",5107,-0.0199719550271808,0.0
+f062,"[16.5,19]",20116,-0.0171413679810932,0.0
+f087,<13,450,4.189850850232505,0.1822222222222222
+f087,"[13,15)",1794,0.0011920663190405,0.0
+f087,"[15,16.5)",3507,-0.000881490623886,0.0
+f087,"[16.5,19]",15032,-0.0048425858971974,0.0
+f106,<13,830,5.789375591905405,0.3168674698795181
+f106,"[13,15)",2542,0.0279923444250194,0.0
+f106,"[15,16.5)",4389,0.0016656592120654,0.0
+f106,"[16.5,19]",17166,-0.0077226627177218,0.0
+f129,<13,439,5.357842212083376,0.2505694760820046
+f129,"[13,15)",1757,0.0176091052086579,0.0
+f129,"[15,16.5)",3382,-0.0003827590874632,0.0
+f129,"[16.5,19]",13020,-0.0064745319529428,0.0
+f146,"[16.5,19]",1,0.0,0.0
+f158,<13,883,5.48059878880577,0.3420158550396376
+f158,"[13,15)",2594,0.0663817896824694,0.0
+f158,"[15,16.5)",4566,0.0071058366063505,0.0
+f158,"[16.5,19]",18104,-0.0158154195952429,0.0
+f184,<13,559,2.554266785816361,0.2110912343470483
+f184,"[13,15)",1806,0.0401763988893071,0.0
+f184,"[15,16.5)",3493,0.0145127168474505,0.0
+f184,"[16.5,19]",15078,0.0005863858964083,0.0
+f213,<13,996,2.536168671482751,0.3293172690763052
+f213,"[13,15)",2610,0.0260345121950864,0.0
+f213,"[15,16.5)",5109,-0.0114280097930308,0.0
+f213,"[16.5,19]",20001,-0.0230299794789843,0.0
+
+
+### controls_summary.csv
+sample,n,n_loss,n_excess,med_resid
+fit_sample,22248,1551,271,-0.0048337598304843
+G13_15,15658,1605,13,0.0277617101047074
+G15_16.5,29553,1553,360,-0.001530923168012
+
+
+### controls_clean.csv (Amendment A3)
+filt,n,n_loss,n_excess,frac_loss,med_resid
+f062,1384,141,5,0.101878612716763,0.0025555459787849
+f087,913,99,4,0.108433734939759,0.0053628159782732
+f106,852,74,2,0.0868544600938967,0.0040113455361669
+f129,840,78,5,0.0928571428571428,0.0054723742796909
+f158,1040,40,5,0.0384615384615384,0.0008072155639933
+f184,2088,53,14,0.0253831417624521,-0.0027584188166276
+f213,2723,3,16,0.0011017260374586,-0.008324468564691
+
+
+### planted_gate.csv
+filt,delta,n,frac_loss
+f062,0.0,1263,0.0617577197149643
+f062,0.15,1263,0.1821060965954077
+f062,0.3,1263,0.8891528107680127
+f062,0.6,1263,1.0
+f087,0.0,868,0.1025345622119815
+f087,0.15,868,0.162442396313364
+f087,0.3,868,0.9815668202764976
+f087,0.6,868,1.0
+f106,0.0,790,0.0670886075949367
+f106,0.15,790,0.150632911392405
+f106,0.3,790,0.9911392405063292
+f106,0.6,790,1.0
+f129,0.0,796,0.0866834170854271
+f129,0.15,796,0.1934673366834171
+f129,0.3,796,0.9824120603015076
+f129,0.6,796,1.0
+f158,0.0,978,0.0347648261758691
+f158,0.15,978,0.1104294478527607
+f158,0.3,978,0.8486707566462167
+f158,0.6,978,0.9979550102249488
+f184,0.0,1987,0.0236537493709109
+f184,0.15,1987,0.1137393054856567
+f184,0.3,1987,0.6743834927025667
+f184,0.6,1987,0.996477101157524
+f213,0.0,2585,0.0011605415860735
+f213,0.15,2585,0.0375241779497098
+f213,0.3,2585,0.4591876208897485
+f213,0.6,2585,0.9945841392649905
+
+
+### cells.csv
+prog,subfield,filt,n_missing,n_det,n_sources,med_resid,mad_sig,frac_satbit,frac_absres_gt02
+1020,0,f062,43,20.0,20.0,5.339280905289868,2.2279272679053093,1.0,1.0
+1020,0,f087,44,19.0,19.0,5.403949779994006,1.2893119139406537,1.0,1.0
+1020,0,f106,44,18.0,18.0,4.499585788038217,0.6642840528547499,1.0,1.0
+1020,0,f129,48,15.0,15.0,7.434564304279995,0.3471085895236628,1.0,1.0
+1020,0,f158,43,19.0,19.0,5.686378109796729,1.611342545159792,1.0,1.0
+1020,0,f184,46,17.0,17.0,6.414199698437974,0.5544473471311082,1.0,1.0
+1020,0,f213,43,20.0,20.0,2.389826064998915,1.9082878850288496,1.0,0.9
+1020,1,f062,49,12.0,12.0,2.67646395995298,3.309057359567952,1.0,0.9166666666666666
+1020,1,f087,47,14.0,14.0,5.264463297038809,3.3823927411068344,1.0,0.7857142857142857
+1020,1,f106,50,11.0,11.0,6.361714035556613,1.05338673871759,1.0,1.0
+1020,1,f129,48,13.0,13.0,2.727939701460274,0.9201391756434696,1.0,1.0
+1020,1,f158,50,11.0,11.0,4.731141390285961,3.039227469920258,1.0,1.0
+1020,1,f184,47,14.0,14.0,2.6454628711659245,2.999748755123026,1.0,0.9285714285714286
+1020,1,f213,46,15.0,15.0,2.476707460786262,3.5705584802429398,1.0,0.8666666666666667
+1020,2,f062,49,16.0,16.0,7.804747671447475,0.3931271120990075,1.0,1.0
+1020,2,f087,41,24.0,24.0,5.728269250597371,1.7566144457662458,1.0,0.9166666666666666
+1020,2,f106,41,24.0,24.0,3.377459915951856,2.26613038708142,1.0,0.8333333333333334
+1020,2,f129,41,24.0,24.0,4.699537593904571,2.568303976723764,1.0,1.0
+1020,2,f158,41,24.0,24.0,3.354045899964332,1.897758395427,1.0,0.9583333333333334
+1020,2,f184,41,24.0,24.0,5.888146614737426,0.61989750585886,1.0,1.0
+1020,2,f213,41,24.0,24.0,1.2806404454816531,1.7783724674158476,1.0,0.75
+1020,3,f062,46,18.0,18.0,2.955106330065571,4.208182174413643,1.0,0.8888888888888888
+1020,3,f087,43,21.0,21.0,1.0405655093384958,1.8830196299350173,1.0,0.7619047619047619
+1020,3,f106,41,23.0,23.0,4.501695491497344,4.601392456265304,1.0,0.8695652173913043
+1020,3,f129,41,23.0,23.0,4.536894563051078,3.473661964658871,1.0,0.8695652173913043
+1020,3,f158,42,22.0,22.0,4.22524833067312,3.51856823798442,1.0,0.9090909090909092
+1020,3,f184,39,25.0,25.0,2.1429811184567136,3.112054712894478,1.0,0.68
+1020,3,f213,39,25.0,25.0,0.1227870839324136,0.2887271214352099,1.0,0.52
+1020,4,f062,31,13.0,13.0,3.1409901995054152,4.796573890982646,1.0,0.7692307692307693
+1020,4,f087,31,13.0,13.0,4.197168368639002,3.921195095798613,1.0,0.9230769230769232
+1020,4,f106,31,13.0,13.0,6.8282442815009805,0.649888403808515,1.0,0.9230769230769232
+1020,4,f129,30,14.0,14.0,6.228637904281584,1.0778866872327748,1.0,0.9285714285714286
+1020,4,f158,29,15.0,15.0,6.25062282122353,1.1244472903464855,1.0,0.9333333333333332
+1020,4,f184,29,15.0,15.0,0.1011408483313687,0.1258701390014758,1.0,0.4
+1020,4,f213,29,15.0,15.0,2.6397228999522007,3.857501009794109,0.9333333333333332,0.7333333333333333
+1020,5,f062,32,13.0,13.0,5.259088217423017,3.630438991829444,1.0,0.9230769230769232
+1020,5,f087,32,13.0,13.0,6.343048048851205,0.7653014220757665,1.0,0.8461538461538461
+1020,5,f106,31,14.0,14.0,6.730801094783983,0.5545740227971799,1.0,0.8571428571428571
+1020,5,f129,30,15.0,15.0,6.488199383083126,1.09974790524472,1.0,0.8
+1020,5,f158,30,15.0,15.0,5.765634966927813,1.7586192366609077,1.0,0.7333333333333333
+1020,5,f184,28,17.0,17.0,1.874080477793493,2.727700512903828,1.0,0.6470588235294118
+1020,5,f213,28,17.0,17.0,1.798443868549512,2.616957902107193,1.0,0.5882352941176471
+1020,6,f062,34,8.0,8.0,1.926461882254049,3.0492961034934902,0.875,0.5
+1020,6,f087,34,8.0,8.0,2.760271248081628,3.0355660469278622,1.0,0.75
+1020,6,f106,32,9.0,9.0,4.219238833603994,4.751388756680983,1.0,0.7777777777777778
+1020,6,f129,31,10.0,10.0,3.137285224250106,3.1884722549378504,1.0,0.9
+1020,6,f158,32,10.0,10.0,4.8229650226279,3.748461251193565,1.0,0.8
+1020,6,f184,29,13.0,13.0,0.9897250117174998,1.5102512087521285,0.9230769230769232,0.5384615384615384
+1020,6,f213,28,14.0,14.0,3.166111911236809,4.589810727007397,0.7142857142857143,0.7857142857142857
+1020,7,f062,40,6.0,6.0,2.842037947784476,2.417972369539546,1.0,0.8333333333333334
+1020,7,f087,36,10.0,10.0,5.726430737424582,5.527822580787466,0.9,0.7
+1020,7,f106,37,9.0,9.0,3.074061057806288,4.317457283758645,0.8888888888888888,0.7777777777777778
+1020,7,f129,36,10.0,10.0,5.443521199752444,3.3342924485052645,0.9,0.9
+1020,7,f158,33,13.0,13.0,5.027739730628774,3.5214087326137364,0.9230769230769232,1.0
+1020,7,f184,32,14.0,14.0,0.6675614444682028,1.0801882241474612,0.9285714285714286,0.5
+1020,7,f213,32,14.0,14.0,2.504807018301456,3.703757213745005,1.0,0.6428571428571429
+1020,8,f062,83,34.0,21.0,2.682841983601956,4.004663184105777,0.9705882352941176,0.6764705882352942
+1020,8,f087,76,43.0,27.0,3.0297708180020955,4.636362643543477,1.0,0.7906976744186046
+1020,8,f106,76,43.0,25.0,3.379484893642207,4.946072723481096,1.0,0.7209302325581395
+1020,8,f129,71,48.0,29.0,2.8436455209014104,2.786193740061121,1.0,0.8958333333333334
+1020,8,f158,72,47.0,27.0,2.760478823187823,3.9348275112591313,1.0,0.8085106382978723
+1020,8,f184,65,54.0,29.0,0.1035348760812855,0.3502008667624013,0.9814814814814816,0.4814814814814814
+1020,8,f213,65,54.0,29.0,0.3772284231087139,0.6723648663309941,0.9074074074074074,0.5
+1020,9,f062,98,24.0,17.0,0.8446913710103292,1.6015997914238982,1.0,0.625
+1020,9,f087,96,26.0,15.0,0.9335554478565644,1.5322549150256075,0.9230769230769232,0.6153846153846154
+1020,9,f106,98,24.0,14.0,3.75069182086246,5.133611098814324,0.9583333333333334,0.7916666666666666
+1020,9,f129,97,25.0,15.0,6.099661712787173,2.7770463600955546,0.96,0.96
+1020,9,f158,90,32.0,19.0,2.1095808107632834,3.111083699642988,0.96875,0.78125
+1020,9,f184,85,37.0,21.0,1.4955173598780274,2.199845220113624,0.8378378378378378,0.5945945945945946
+1020,9,f213,86,36.0,21.0,0.0452959613100265,0.153670285428448,0.8888888888888888,0.4444444444444444
+1020,10,f062,30,10.0,10.0,0.7670654426694155,1.321840379162205,1.0,0.8
+1020,10,f087,27,13.0,13.0,7.872574177342068,2.515228259273796,0.8461538461538461,0.8461538461538461
+1020,10,f106,25,15.0,15.0,7.307443695467807,2.94450150833384,1.0,0.8
+1020,10,f129,26,14.0,14.0,4.551931625899054,5.346021368659576,1.0,0.7857142857142857
+1020,10,f158,26,14.0,14.0,3.1976844334725527,4.678239885932586,1.0,0.8571428571428571
+1020,10,f184,23,17.0,17.0,1.323126008377011,1.8983392646893529,1.0,0.6470588235294118
+1020,10,f213,24,16.0,16.0,2.116220670497401,1.2425482396348513,0.9375,0.6875
+1020,11,f062,29,10.0,10.0,9.037979460412148,1.002110034155416,1.0,0.9
+1020,11,f087,25,14.0,14.0,5.876698282720963,5.346329296992831,1.0,0.7142857142857143
+1020,11,f106,23,16.0,16.0,6.994172776058314,1.7404147628987756,1.0,0.9375
+1020,11,f129,22,17.0,17.0,6.886420240881403,1.9205798441930813,0.9411764705882352,1.0
+1020,11,f158,23,16.0,16.0,6.270277423007425,2.989560823610433,1.0,0.875
+1020,11,f184,22,17.0,17.0,2.2510901761657944,3.328792401491631,1.0,0.5882352941176471
+1020,11,f213,21,18.0,18.0,1.8853311700146245,2.718161181042484,0.8888888888888888,0.7222222222222222
+1020,12,f062,88,17.0,17.0,9.43919290982115,1.118461657752225,0.8235294117647058,0.7647058823529411
+1020,12,f087,84,21.0,21.0,5.488266372736877,4.3563713536517525,0.9523809523809524,0.9047619047619048
+1020,12,f106,87,18.0,18.0,7.148683136877198,2.61173286563167,0.9444444444444444,0.8333333333333334
+1020,12,f129,82,23.0,23.0,5.606571635976101,2.767695608056788,0.9565217391304348,0.8695652173913043
+1020,12,f158,86,19.0,19.0,7.1560739788537,1.718744478639463,0.9473684210526316,0.8421052631578947
+1020,12,f184,76,29.0,29.0,2.1378918002510083,3.1776483320632525,0.9655172413793104,0.5862068965517241
+1020,12,f213,74,31.0,31.0,1.567606259167574,2.3277810170968425,0.9032258064516128,0.6451612903225806
+1020,13,f062,82,19.0,19.0,5.589522251825233,6.53212218773749,0.8947368421052632,0.7368421052631579
+1020,13,f087,85,16.0,16.0,6.769264450591081,4.113104037922499,0.9375,0.8125
+1020,13,f106,80,21.0,21.0,7.009795414851125,2.411376612407365,0.9523809523809524,0.6666666666666666
+1020,13,f129,78,23.0,23.0,6.455065601104273,3.4304274921041125,0.9565217391304348,0.9130434782608696
+1020,13,f158,80,21.0,21.0,6.1047847615254085,2.810670172758324,0.9523809523809524,0.8095238095238095
+1020,13,f184,78,23.0,23.0,3.504722750537788,5.076338298531292,0.9565217391304348,0.6521739130434783
+1020,13,f213,77,24.0,24.0,1.9261160183511776,2.907677987463118,0.9583333333333334,0.625
+1020,14,f062,50,17.0,17.0,0.7222950641870494,1.2137564164776125,0.9411764705882352,0.7058823529411765
+1020,14,f087,48,20.0,20.0,3.035113391188082,4.597118315085252,0.95,0.7
+1020,14,f106,46,22.0,22.0,3.07471977907605,4.634739742708872,0.9545454545454546,0.6363636363636364
+1020,14,f129,50,18.0,18.0,5.271976455435182,2.898461073535208,0.9444444444444444,0.7777777777777778
+1020,14,f158,47,21.0,21.0,2.850508572974769,3.78150381737208,0.9523809523809524,0.8095238095238095
+1020,14,f184,43,24.0,24.0,0.0865980679647275,0.2311273997100831,1.0,0.4583333333333333
+1020,14,f213,43,25.0,25.0,0.7376448600275562,1.337839366775221,0.96,0.56
+1020,15,f062,53,13.0,13.0,2.296140733143062,2.4663157219668013,1.0,0.8461538461538461
+1020,15,f087,49,18.0,18.0,1.943414749110806,3.044930429272022,1.0,0.7222222222222222
+1020,15,f106,50,17.0,17.0,2.8543411901400866,3.189878808587915,1.0,0.7058823529411765
+1020,15,f129,49,18.0,18.0,2.504589497549542,3.7804716451513247,1.0,0.6666666666666666
+1020,15,f158,47,20.0,20.0,4.503275116633512,4.490909440796002,0.95,0.8
+1020,15,f184,46,20.0,20.0,0.0845203435654999,0.1519155955264085,0.95,0.35
+1020,15,f213,44,23.0,23.0,0.0761568360467332,0.2125975085633777,0.9565217391304348,0.4347826086956521
+1020,16,f062,46,20.0,20.0,0.858714768619036,1.453515037152881,0.95,0.6
+1020,16,f087,46,20.0,20.0,0.1609294534211418,0.7366389319940121,1.0,0.55
+1020,16,f106,46,20.0,20.0,2.8005680872303707,4.103279295724808,1.0,0.7
+1020,16,f129,48,18.0,18.0,2.523690589719383,3.847824346967799,0.9444444444444444,0.6666666666666666
+1020,16,f158,46,20.0,20.0,6.700688039122568,2.6399571561291526,0.95,0.8
+1020,16,f184,45,21.0,21.0,1.1443163874904858,1.7857600714585589,0.9523809523809524,0.5238095238095238
+1020,16,f213,45,21.0,21.0,1.4512410219072116,2.130629554248243,0.8571428571428571,0.6190476190476191
+1020,17,f062,52,17.0,17.0,1.7640461646452756,2.898736716158401,0.8235294117647058,0.6470588235294118
+1020,17,f087,48,21.0,21.0,0.5513590153491901,1.2360330483677866,1.0,0.6190476190476191
+1020,17,f106,48,21.0,21.0,0.1493457575107317,0.4849578319091345,0.8571428571428571,0.4761904761904761
+1020,17,f129,50,19.0,19.0,3.0560531953945294,4.741103003997212,0.9473684210526316,0.7368421052631579
+1020,17,f158,49,20.0,20.0,4.398018035562988,4.84297986330206,0.95,0.9
+1020,17,f184,46,23.0,23.0,2.054507315826898,3.029474764953118,0.9130434782608696,0.6086956521739131
+1020,17,f213,46,23.0,23.0,0.0350439045572201,0.1195529081447417,0.9130434782608696,0.4347826086956521
+1020,18,f062,86,8.0,8.0,8.005986661805123,1.8948283810264628,1.0,0.875
+1020,18,f087,75,19.0,19.0,5.476859937886067,3.4482772746895267,1.0,0.8421052631578947
+1020,18,f106,79,14.0,14.0,7.082124067016005,1.601396703077715,1.0,0.9285714285714286
+1020,18,f129,76,17.0,17.0,6.061616471552622,2.160989826319117,1.0,0.9411764705882352
+1020,18,f158,72,21.0,21.0,4.872974792724296,3.155618313361314,1.0,0.9523809523809524
+1020,18,f184,68,25.0,25.0,3.523853989865543,3.693323540903558,1.0,0.72
+1020,18,f213,68,25.0,25.0,5.212363956407167,2.149054075490077,0.84,0.8
+1020,19,f062,95,6.0,6.0,6.663607545331672,2.888232324063676,0.6666666666666666,1.0
+1020,19,f087,89,12.0,12.0,4.314539348475942,5.89446253160147,0.9166666666666666,0.8333333333333334
+1020,19,f106,88,13.0,13.0,5.031139486338661,3.897292551051529,1.0,0.9230769230769232
+1020,19,f129,91,10.0,10.0,6.263144700498283,1.253089009584666,1.0,1.0
+1020,19,f158,89,12.0,12.0,7.226956752613402,0.6636276836215033,0.8333333333333334,1.0
+1020,19,f184,82,19.0,19.0,2.1005627022424456,3.189323915825879,0.9473684210526316,0.631578947368421
+1020,19,f213,81,20.0,20.0,0.0365635587555202,0.3143123050200981,0.9,0.45
+1020,20,f062,81,12.0,12.0,6.198748697614178,5.16179664175722,0.9166666666666666,0.75
+1020,20,f087,77,16.0,16.0,5.870262405375732,4.304781750602078,1.0,0.8125
+1020,20,f106,77,16.0,16.0,6.460035725806141,2.7473647402722507,1.0,0.875
+1020,20,f129,78,15.0,15.0,6.855932245453209,1.5517543060152166,1.0,1.0
+1020,20,f158,75,18.0,18.0,7.096200146314267,1.572962230560781,0.8888888888888888,1.0
+1020,20,f184,70,24.0,24.0,5.138101584669151,3.3904996686779705,0.875,0.7916666666666666
+1020,20,f213,62,31.0,31.0,1.7926247814477492,2.76656042534277,0.9032258064516128,0.5806451612903226
+1020,21,f062,76,13.0,13.0,7.015704950697721,4.502501551038264,0.7692307692307693,0.6153846153846154
+1020,21,f087,67,23.0,23.0,3.263625484644164,4.700519556219454,0.9130434782608696,0.8695652173913043
+1020,21,f106,71,19.0,19.0,7.925478225737084,1.579416793952984,0.8421052631578947,0.8947368421052632
+1020,21,f129,72,17.0,17.0,7.220539401730962,1.9232482240162283,0.8823529411764706,0.9411764705882352
+1020,21,f158,73,17.0,17.0,5.10265717899874,3.652478946692109,0.9411764705882352,0.9411764705882352
+1020,21,f184,65,25.0,25.0,1.1901469222696193,2.009158087994007,0.88,0.6
+1020,21,f213,59,31.0,31.0,1.4890045452129286,2.231005769739509,0.8709677419354839,0.5483870967741935
+1020,22,f062,64,17.0,17.0,3.5578389180525747,5.270998212531295,1.0,0.8235294117647058
+1020,22,f087,61,21.0,21.0,1.1652906784585575,1.774795347012163,1.0,0.7619047619047619
+1020,22,f106,60,21.0,21.0,6.265076236966939,3.277349968005325,1.0,0.9523809523809524
+1020,22,f129,62,19.0,19.0,6.95364636763656,1.8082140507448792,1.0,0.8947368421052632
+1020,22,f158,58,23.0,23.0,5.475156250538445,3.1302078615055224,1.0,0.9565217391304348
+1020,22,f184,48,33.0,33.0,2.8164220160802813,4.00721160812234,1.0,0.7575757575757576
+1020,22,f213,50,31.0,31.0,1.7014455020176855,2.4651994014605334,1.0,0.5806451612903226
+1020,23,f062,75,9.0,9.0,6.854879023955252,5.136742724265281,1.0,0.6666666666666666
+1020,23,f087,71,13.0,13.0,6.007983257869844,3.145600478837227,1.0,0.8461538461538461
+1020,23,f106,69,15.0,15.0,7.171622921958157,2.3948707504546958,1.0,1.0
+1020,23,f129,68,16.0,16.0,6.037910775466081,3.016557468435547,1.0,1.0
+1020,23,f158,67,17.0,17.0,7.159785103172366,1.0335232312051477,1.0,0.9411764705882352
+1020,23,f184,63,21.0,21.0,3.2639942763738894,3.5249460297781807,1.0,0.7619047619047619
+1020,23,f213,60,24.0,24.0,2.5519480463414874,3.750491453202309,0.9583333333333334,0.625
+1020,24,f062,87,7.0,7.0,7.784135101649753,1.704325822795382,0.8571428571428571,0.8571428571428571
+1020,24,f087,75,19.0,19.0,4.030257874211383,5.302341137552347,0.9473684210526316,0.8421052631578947
+1020,24,f106,81,13.0,13.0,7.582015996719388,1.5421236947541166,1.0,1.0
+1020,24,f129,79,15.0,15.0,7.548740351391892,1.3630033497892229,1.0,0.9333333333333332
+1020,24,f158,78,16.0,16.0,5.838209758185876,2.894399401261505,0.9375,1.0
+1020,24,f184,73,21.0,21.0,2.361729855172886,3.490102938471651,0.9047619047619048,0.6666666666666666
+1020,24,f213,72,22.0,22.0,1.8866621665212917,2.9772224610569165,0.7727272727272727,0.7272727272727273
+1020,25,f062,78,11.0,11.0,0.7415308606303022,1.2841783262677964,1.0,0.5454545454545454
+1020,25,f087,72,17.0,17.0,7.496164512499785,2.148667829802163,0.9411764705882352,0.8235294117647058
+1020,25,f106,66,23.0,23.0,5.064221666315076,3.604170271175804,0.9565217391304348,0.9130434782608696
+1020,25,f129,72,16.0,16.0,6.601076890418088,2.5104277415839484,0.9375,1.0
+1020,25,f158,65,24.0,24.0,6.149598924892673,2.4722231724699744,0.9583333333333334,1.0
+1020,25,f184,54,35.0,35.0,0.6055640842908723,1.764391029577912,0.9142857142857144,0.5428571428571428
+1020,25,f213,56,33.0,33.0,1.8883636161945996,2.786156324445056,0.9090909090909092,0.6666666666666666
+1020,26,f062,80,5.0,5.0,2.459783971749884,3.158409037343555,0.6,0.8
+1020,26,f087,76,9.0,9.0,5.55824881598833,7.230853498657294,0.8888888888888888,0.8888888888888888
+1020,26,f106,76,9.0,9.0,7.455499708472722,1.821577005665153,0.7777777777777778,1.0
+1020,26,f129,75,10.0,10.0,7.503952848446141,1.525304375031157,0.8,1.0
+1020,26,f158,72,13.0,13.0,3.5639805642493823,2.877397522951748,0.9230769230769232,1.0
+1020,26,f184,65,20.0,20.0,0.7709922972430077,1.1850178878282651,0.95,0.7
+1020,26,f213,62,23.0,23.0,0.1363270651737966,0.5586635216807375,0.9130434782608696,0.5217391304347826
+1020,27,f062,78,13.0,13.0,7.614123634728807,2.9792971958663705,0.8461538461538461,0.8461538461538461
+1020,27,f087,77,14.0,14.0,5.117701579649704,3.19157835404978,1.0,0.9285714285714286
+1020,27,f106,75,16.0,16.0,4.958569923998076,3.473302169563004,1.0,1.0
+1020,27,f129,73,18.0,18.0,6.281474025651985,2.899426995887099,0.9444444444444444,0.9444444444444444
+1020,27,f158,67,24.0,24.0,6.400391488637661,3.233253517897555,0.9583333333333334,0.9166666666666666
+1020,27,f184,61,30.0,30.0,2.705977591676362,4.04298928640914,0.9,0.7
+1020,27,f213,63,28.0,28.0,2.351236963641975,3.437284838572212,0.8571428571428571,0.6785714285714286
+1020,28,f062,53,12.0,12.0,1.1415434662778337,1.701838554201909,0.8333333333333334,0.6666666666666666
+1020,28,f087,49,17.0,17.0,3.565733120845703,5.270947728156374,0.8823529411764706,0.8235294117647058
+1020,28,f106,52,14.0,14.0,3.0824220576380394,4.662745191388777,0.9285714285714286,0.7857142857142857
+1020,28,f129,54,11.0,11.0,7.168347483482803,2.055059864340158,0.9090909090909092,1.0
+1020,28,f158,51,15.0,15.0,4.019468309737395,4.071340790150849,1.0,0.9333333333333332
+1020,28,f184,44,22.0,22.0,0.3224788261477407,0.5752400492137378,0.9090909090909092,0.5
+1020,28,f213,39,27.0,27.0,0.7799079250869152,1.3528920670973934,0.8888888888888888,0.5185185185185185
+1020,29,f062,59,9.0,9.0,1.3936593009291496,2.1786475520709074,0.6666666666666666,0.6666666666666666
+1020,29,f087,62,6.0,6.0,2.2009295967316627,2.9461905952790923,0.8333333333333334,0.8333333333333334
+1020,29,f106,61,8.0,8.0,4.166717738870943,3.524152556652484,0.875,0.875
+1020,29,f129,62,6.0,6.0,5.038158476551927,4.046820747119553,0.8333333333333334,1.0
+1020,29,f158,59,10.0,10.0,4.060984563127926,4.983202669873129,0.9,1.0
+1020,29,f184,59,9.0,9.0,0.0372104515469846,0.267343539970403,0.8888888888888888,0.4444444444444444
+1020,29,f213,51,18.0,18.0,0.4175348096392923,0.831672544730203,0.8333333333333334,0.5
+1020,30,f062,64,4.0,4.0,7.375741580327283,2.640461346769296,0.75,0.75
+1020,30,f087,59,9.0,9.0,3.1840894587198214,4.407371888655456,1.0,1.0
+1020,30,f106,57,11.0,11.0,4.019350441989108,4.38677386157096,1.0,1.0
+1020,30,f129,61,7.0,7.0,7.7509196840503485,1.0821166424009887,1.0,1.0
+1020,30,f158,57,11.0,11.0,6.762049018816544,2.2729045334691818,1.0,1.0
+1020,30,f184,55,13.0,13.0,2.5437595239868447,3.7381902697507736,1.0,0.7692307692307693
+1020,30,f213,54,14.0,14.0,5.510575290822781,3.193243288284757,0.8571428571428571,0.8571428571428571
+1020,31,f062,64,8.0,8.0,6.23814132328146,6.676064059738716,1.0,0.625
+1020,31,f087,64,8.0,8.0,7.847534067949288,3.177035196409406,1.0,0.875
+1020,31,f106,64,8.0,8.0,6.915869792365606,2.293407234984677,1.0,1.0
+1020,31,f129,65,7.0,7.0,8.09590462505661,1.136622018027768,1.0,1.0
+1020,31,f158,60,12.0,12.0,7.067302057270675,1.8312085229782509,1.0,0.9166666666666666
+1020,31,f184,58,14.0,14.0,3.5472828286345823,5.157382854746457,1.0,0.6428571428571429
+1020,31,f213,58,14.0,14.0,3.2841460183449573,4.699914465232848,0.9285714285714286,0.7857142857142857
+1020,32,f062,65,5.0,5.0,9.172230526752566,1.8426637237904988,0.6,1.0
+1020,32,f087,58,12.0,12.0,3.9651579065899742,5.80262652303519,0.9166666666666666,0.75
+1020,32,f106,58,12.0,12.0,7.32532312005665,1.4944798944585858,0.8333333333333334,0.9166666666666666
+1020,32,f129,58,12.0,12.0,7.535015678976046,1.494515349324272,0.8333333333333334,1.0
+1020,32,f158,56,14.0,14.0,6.064109728629548,3.321208475068354,0.8571428571428571,0.8571428571428571
+1020,32,f184,53,17.0,17.0,2.7983265919662195,4.091324657279989,0.8823529411764706,0.5882352941176471
+1020,32,f213,52,18.0,18.0,2.013535618698008,3.013444879481522,0.8333333333333334,0.6111111111111112
+1020,33,f062,58,8.0,8.0,0.7726689454247966,1.1709656100657917,0.875,0.625
+1020,33,f087,55,11.0,11.0,0.1512196784838071,0.3168236148390021,1.0,0.4545454545454545
+1020,33,f106,55,11.0,11.0,8.174997898483934,0.5146094446381458,0.8181818181818182,0.9090909090909092
+1020,33,f129,54,12.0,12.0,7.133184057151439,4.095163069927549,0.8333333333333334,0.8333333333333334
+1020,33,f158,56,10.0,10.0,2.854728155026029,4.046597102219446,1.0,0.8
+1020,33,f184,54,12.0,12.0,0.8366000774510347,1.282706504741827,0.9166666666666666,0.5
+1020,33,f213,53,13.0,13.0,0.004912532753428,0.0577098515024147,1.0,0.4615384615384615
+1020,34,f062,60,6.0,6.0,4.512262433754723,2.957184193833476,0.8333333333333334,0.8333333333333334
+1020,34,f087,55,12.0,12.0,3.112561163957431,0.5539140687478433,1.0,0.8333333333333334
+1020,34,f106,59,8.0,8.0,8.229392537239892,0.7347035444321122,0.875,0.875
+1020,34,f129,57,10.0,10.0,3.8875375483416095,5.638532141584033,1.0,0.8
+1020,34,f158,57,10.0,10.0,3.486721924162979,3.284791805114025,1.0,0.9
+1020,34,f184,53,13.0,13.0,1.9966311973556703,2.839312856420606,0.9230769230769232,0.6153846153846154
+1020,34,f213,51,16.0,16.0,1.024202271145915,1.4816986535442165,0.8125,0.625
+1020,35,f062,59,9.0,9.0,0.8050888334555353,1.4081717140166663,0.7777777777777778,0.7777777777777778
+1020,35,f087,54,15.0,15.0,6.9447604879826486,3.4220321906723155,0.8666666666666667,0.6666666666666666
+1020,35,f106,54,15.0,15.0,7.454215204525342,2.194153512771265,0.8,0.8666666666666667
+1020,35,f129,55,14.0,14.0,7.406068567123198,2.1526747658373795,0.8571428571428571,1.0
+1020,35,f158,55,14.0,14.0,2.8292468317184927,2.7369678529593275,1.0,0.9285714285714286
+1020,35,f184,46,22.0,22.0,0.9789465159104348,1.6237845535604432,0.9545454545454546,0.5
+1020,35,f213,46,23.0,23.0,1.513536021646038,2.2547031394298127,0.8260869565217391,0.5217391304347826
+1020,36,f062,54,10.0,10.0,6.513666756656861,4.034242015086905,0.8,0.9
+1020,36,f087,49,16.0,16.0,2.997370914707327,4.391125188793388,0.9375,0.8125
+1020,36,f106,48,17.0,17.0,7.253439199531622,3.570111303573809,0.8823529411764706,0.9411764705882352
+1020,36,f129,48,17.0,17.0,3.2944398934683683,4.087948703051539,0.9411764705882352,0.9411764705882352
+1020,36,f158,51,14.0,14.0,6.021679304880019,2.8876391170432947,0.9285714285714286,0.9285714285714286
+1020,36,f184,45,20.0,20.0,3.3860319978576205,4.933503251936064,0.9,0.75
+1020,36,f213,41,24.0,24.0,2.764045079635597,4.157316314803444,0.875,0.625
+1020,37,f062,52,16.0,16.0,1.392103529286266,2.233698959471416,0.75,0.625
+1020,37,f087,56,12.0,12.0,0.1622351583972312,0.2875559176978977,0.8333333333333334,0.5
+1020,37,f106,55,13.0,13.0,5.422259119181611,3.6308196701136817,0.9230769230769232,0.8461538461538461
+1020,37,f129,56,12.0,12.0,5.620267178850449,4.33759696967595,0.75,0.8333333333333334
+1020,37,f158,53,15.0,15.0,4.258313205604424,4.491302139300701,0.8666666666666667,0.8666666666666667
+1020,37,f184,54,14.0,14.0,0.0590054441347192,0.0826918490560336,1.0,0.2857142857142857
+1020,37,f213,47,21.0,21.0,0.0534333651283223,0.3860086394056189,0.8571428571428571,0.5238095238095238
+1083,0,f106,228,76.0,40.0,7.018977069443337,2.383830352625224,0.9736842105263158,0.9736842105263158
+1083,0,f146,219,0.0,,,,,
+1083,0,f158,228,76.0,39.0,6.610534381755177,1.669183205568764,1.0,0.9473684210526316
+1083,1,f062,53,18.0,18.0,2.917624660539622,3.732110734609745,1.0,0.8888888888888888
+1083,1,f106,56,14.0,14.0,7.0243543882020285,0.335983596999467,1.0,0.9285714285714286
+1083,1,f146,63,0.0,,,,,
+1083,1,f158,55,16.0,16.0,5.93646351953874,1.79087380910159,1.0,1.0
+1083,1,f213,52,19.0,19.0,2.067282041111378,3.007370658383407,1.0,0.7894736842105263
+1083,2,f062,70,12.0,12.0,2.351553454571236,3.5572175038408527,0.9166666666666666,0.9166666666666666
+1083,2,f106,68,14.0,14.0,5.150226287474703,2.69303818322039,1.0,0.8571428571428571
+1083,2,f146,68,0.0,,,,,
+1083,2,f158,64,18.0,18.0,5.865964105697967,1.3081369817064776,1.0,1.0
+1083,2,f213,60,24.0,24.0,2.445212005477888,2.8071958367472063,1.0,0.7916666666666666
+1083,3,f062,94,42.0,42.0,5.392950250178761,1.3730468874079826,0.9761904761904762,0.9285714285714286
+1083,3,f106,94,43.0,43.0,6.042732035636053,1.0543763845359662,1.0,0.9534883720930232
+1083,3,f146,86,0.0,,,,,
+1083,3,f158,91,46.0,46.0,5.419484676896291,1.2440127048416691,1.0,1.0
+1083,3,f213,86,51.0,51.0,4.886318115339966,2.381228863501775,0.9019607843137256,0.8627450980392157
+1083,4,f062,106,58.0,58.0,5.119202254668137,1.484077973796802,0.9827586206896552,0.9655172413793104
+1083,4,f106,105,65.0,65.0,5.734679609316423,1.5255809173822454,1.0,1.0
+1083,4,f146,103,0.0,,,,,
+1083,4,f158,100,70.0,70.0,5.8950958332582175,1.2736636623345976,1.0,1.0
+1083,4,f213,96,76.0,76.0,3.586329238714064,1.961469853909952,1.0,0.9210526315789472
+1083,5,f062,97,45.0,45.0,5.227896564173086,1.4485939336316451,0.9555555555555556,0.9333333333333332
+1083,5,f106,97,44.0,44.0,5.774207561397359,1.6923100281039998,1.0,0.8863636363636364
+1083,5,f146,101,0.0,,,,,
+1083,5,f158,97,44.0,44.0,5.58965516429596,1.0991743795646205,1.0,0.9318181818181818
+1083,5,f213,95,51.0,51.0,3.1974347499596742,2.414799933636393,0.9803921568627452,0.8627450980392157
+1083,6,f062,131,32.0,32.0,5.783644014366439,1.355055978008686,0.90625,0.84375
+1083,6,f106,127,36.0,36.0,5.510669859358622,1.4553358370383442,1.0,0.9444444444444444
+1083,6,f146,129,0.0,,,,,
+1083,6,f158,127,36.0,36.0,5.088116673096912,1.4018889660545963,1.0,0.9722222222222222
+1083,6,f213,120,46.0,46.0,3.599832518057971,2.492959026435705,0.9782608695652174,0.8695652173913043
+1083,7,f062,106,31.0,31.0,3.35355109358742,4.846248726137018,0.935483870967742,0.8709677419354839
+1083,7,f106,111,31.0,31.0,6.386081661362148,0.8250929443636871,1.0,0.935483870967742
+1083,7,f146,108,0.0,,,,,
+1083,7,f158,103,40.0,40.0,6.231493328044349,1.17966513608893,1.0,0.95
+1083,7,f213,95,49.0,49.0,3.309546275025161,2.898523957247191,1.0,0.8163265306122449
+1083,8,f062,101,29.0,29.0,5.031679363636975,3.832319839240709,0.9655172413793104,0.8620689655172413
+1083,8,f106,90,48.0,48.0,6.310867407577857,1.2511029522153012,1.0,0.9166666666666666
+1083,8,f146,94,0.0,,,,,
+1083,8,f158,88,50.0,50.0,6.15171423955674,1.0103805462306557,1.0,0.98
+1083,8,f213,83,55.0,55.0,2.7627963909455358,3.4527982172157072,0.9818181818181818,0.7454545454545455
+1083,9,f062,64,14.0,14.0,2.8144803129364675,4.034399118441961,0.9285714285714286,0.7142857142857143
+1083,9,f106,56,20.0,20.0,6.532566216412713,1.9881367341034908,0.95,1.0
+1083,9,f146,62,0.0,,,,,
+1083,9,f158,56,21.0,21.0,6.371508522524263,1.5648941649963708,0.9523809523809524,0.9523809523809524
+1083,9,f213,53,27.0,27.0,3.899198380389356,2.052548876541408,0.8888888888888888,0.8888888888888888
+1083,10,f062,59,16.0,16.0,3.8441686108554025,4.006891997561843,0.9375,0.75
+1083,10,f106,56,17.0,17.0,6.027684554726431,1.9717051726968688,1.0,1.0
+1083,10,f146,55,0.0,,,,,
+1083,10,f158,51,23.0,23.0,4.903159336501373,2.8032031056438798,1.0,0.8695652173913043
+1083,10,f213,47,29.0,29.0,2.988960238590783,3.665488146182761,1.0,0.8275862068965517
+1083,11,f062,109,32.0,32.0,5.465903633353198,0.70641211430844,0.96875,0.90625
+1083,11,f106,106,39.0,39.0,5.523490489684228,1.0594815134134936,1.0,0.9743589743589745
+1083,11,f146,110,0.0,,,,,
+1083,11,f158,108,38.0,38.0,5.141883693776982,1.0465191568013066,1.0,1.0
+1083,11,f213,105,43.0,43.0,3.4145589227497783,2.164058854271306,0.9767441860465116,0.9302325581395348
+1083,12,f062,85,10.0,10.0,3.539958764635464,4.324202785618694,0.8,0.8
+1083,12,f106,82,16.0,16.0,6.051880669160209,1.208173650814913,1.0,0.875
+1083,12,f146,83,0.0,,,,,
+1083,12,f158,78,20.0,20.0,5.640718766146438,1.9367572215639264,0.95,0.95
+1083,12,f213,80,19.0,19.0,2.2351233747901063,2.8770498053623768,0.9473684210526316,0.8421052631578947
+1083,13,f062,136,48.0,48.0,4.734383334862319,2.550366293631797,0.9791666666666666,0.875
+1083,13,f106,136,52.0,52.0,5.8241772293771294,1.2451168203139158,1.0,0.9615384615384616
+1083,13,f146,144,0.0,,,,,
+1083,13,f158,133,53.0,53.0,5.537012856977633,1.1854806490076777,1.0,0.981132075471698
+1083,13,f213,128,62.0,62.0,2.9450858234189035,2.9437384880568205,1.0,0.9193548387096774
+1083,14,f062,129,26.0,26.0,3.764723784179244,5.0372191001016295,1.0,0.7307692307692307
+1083,14,f106,121,32.0,32.0,6.098557434421913,0.7952769105741245,1.0,1.0
+1083,14,f146,122,0.0,,,,,
+1083,14,f158,123,30.0,30.0,5.693336836536299,1.042043337942183,1.0,1.0
+1083,14,f213,119,39.0,39.0,4.54837492261073,1.605685764422754,1.0,0.8717948717948718
+1083,15,f062,88,18.0,18.0,3.65279818845714,4.0691482708728,0.9444444444444444,0.8888888888888888
+1083,15,f106,84,24.0,24.0,6.058355493852043,1.6253955618656886,1.0,0.9166666666666666
+1083,15,f146,94,0.0,,,,,
+1083,15,f158,87,23.0,23.0,5.600620019680756,1.5680337501729138,1.0,0.9565217391304348
+1083,15,f213,80,31.0,31.0,3.9836671050501273,2.3492012666782727,1.0,0.8387096774193549
+1083,16,f062,83,26.0,26.0,5.727996194705876,4.224591091617794,0.9615384615384616,0.8846153846153846
+1083,16,f106,77,35.0,35.0,6.465992190408162,1.071089429822233,1.0,0.9428571428571428
+1083,16,f146,83,0.0,,,,,
+1083,16,f158,74,37.0,37.0,6.3674342585959405,1.0100280212664776,1.0,1.0
+1083,16,f213,69,43.0,43.0,2.980063505312021,3.2413800100612757,1.0,0.813953488372093
+
+
+### cells_pooled.csv
+level,key,n_det,n_sources,med_resid,mad_sig,frac_satbit,frac_absres_gt02
+prog+filt,"('1020', 'f062')",475,359,3.536628769952239,5.240901027160922,0.9136842105263158,0.7621052631578947
+prog+filt,"('1020', 'f087')",615,450,3.418418346626682,5.085078335304933,0.9626016260162602,0.7853658536585366
+prog+filt,"('1020', 'f106')",614,444,5.277860001119862,3.794268442601484,0.9560260586319218,0.8436482084690554
+prog+filt,"('1020', 'f129')",608,439,5.822968109903309,3.3960074842163577,0.9572368421052632,0.90625
+prog+filt,"('1020', 'f158')",669,479,5.027739730628774,3.722830655290237,0.9656203288490284,0.898355754857997
+prog+filt,"('1020', 'f184')",813,559,2.040828553278425,3.033742362101701,0.949569495694957,0.6236162361623616
+prog+filt,"('1020', 'f213')",871,585,1.604439413283096,2.3858434958325083,0.9070034443168772,0.6073478760045924
+prog+filt,"('1083', 'f062')",457,302,5.023392092824663,2.7567401132319023,0.9584245076586432,0.8796498905908097
+prog+filt,"('1083', 'f106')",606,386,6.072272884106807,1.44031863881369,0.995049504950495,0.9521452145214522
+prog+filt,"('1083', 'f158')",641,404,5.791313781762781,1.4680980941878694,0.9968798751950078,0.9719188767550702
+prog+filt,"('1083', 'f213')",664,411,3.4955490504109044,2.594559955794668,0.980421686746988,0.8569277108433735
+prog,"('1020',)",4665,628,3.349727787263,4.89932307413875,0.9438370846730976,0.7612004287245445
+prog,"('1083',)",2368,455,5.155605669089451,2.2797851772636712,0.984375,0.9168074324324323
+all,ALL,7033,1083,4.652710249782462,3.729683762684125,0.9574861367837338,0.8135930612825253
+
+
+### summary_numbers.txt
+== muse_eclipticbrightflux summary (Amendment A1, 2026-12-13) ==
+bright star-filters: 5447; categories: {'INSUFFICIENT-EPOCHS': 2810, 'FLUX-LOSS-OUTLIER': 1383, 'COLOUR-EXTRAPOLATED': 629, 'INTERMEDIATE': 434, 'RECOVERED': 191}
+pooled prog+filt ('1020', 'f062'): n_det=475 sources=359 med_resid=+3.5366 mag MADsig=5.2409 satbit=0.914 frac|resid|>0.2=0.762
+pooled prog+filt ('1020', 'f087'): n_det=615 sources=450 med_resid=+3.4184 mag MADsig=5.0851 satbit=0.963 frac|resid|>0.2=0.785
+pooled prog+filt ('1020', 'f106'): n_det=614 sources=444 med_resid=+5.2779 mag MADsig=3.7943 satbit=0.956 frac|resid|>0.2=0.844
+pooled prog+filt ('1020', 'f129'): n_det=608 sources=439 med_resid=+5.8230 mag MADsig=3.3960 satbit=0.957 frac|resid|>0.2=0.906
+pooled prog+filt ('1020', 'f158'): n_det=669 sources=479 med_resid=+5.0277 mag MADsig=3.7228 satbit=0.966 frac|resid|>0.2=0.898
+pooled prog+filt ('1020', 'f184'): n_det=813 sources=559 med_resid=+2.0408 mag MADsig=3.0337 satbit=0.950 frac|resid|>0.2=0.624
+pooled prog+filt ('1020', 'f213'): n_det=871 sources=585 med_resid=+1.6044 mag MADsig=2.3858 satbit=0.907 frac|resid|>0.2=0.607
+pooled prog+filt ('1083', 'f062'): n_det=457 sources=302 med_resid=+5.0234 mag MADsig=2.7567 satbit=0.958 frac|resid|>0.2=0.880
+pooled prog+filt ('1083', 'f106'): n_det=606 sources=386 med_resid=+6.0723 mag MADsig=1.4403 satbit=0.995 frac|resid|>0.2=0.952
+pooled prog+filt ('1083', 'f158'): n_det=641 sources=404 med_resid=+5.7913 mag MADsig=1.4681 satbit=0.997 frac|resid|>0.2=0.972
+pooled prog+filt ('1083', 'f213'): n_det=664 sources=411 med_resid=+3.4955 mag MADsig=2.5946 satbit=0.980 frac|resid|>0.2=0.857
+pooled prog ('1020',): n_det=4665 sources=628 med_resid=+3.3497 mag MADsig=4.8993 satbit=0.944 frac|resid|>0.2=0.761
+pooled prog ('1083',): n_det=2368 sources=455 med_resid=+5.1556 mag MADsig=2.2798 satbit=0.984 frac|resid|>0.2=0.917
+pooled all ALL: n_det=7033 sources=1083 med_resid=+4.6527 mag MADsig=3.7297 satbit=0.957 frac|resid|>0.2=0.814
+-- cells (prog/subfield/filt with >=1 bright detection) --
+1020 sub0 f062: n_det=20 sources=20 med_resid=+5.3393 MADsig=2.2279 satbit=1.00 missing_pairs=43
+1020 sub0 f087: n_det=19 sources=19 med_resid=+5.4039 MADsig=1.2893 satbit=1.00 missing_pairs=44
+1020 sub0 f106: n_det=18 sources=18 med_resid=+4.4996 MADsig=0.6643 satbit=1.00 missing_pairs=44
+1020 sub0 f129: n_det=15 sources=15 med_resid=+7.4346 MADsig=0.3471 satbit=1.00 missing_pairs=48
+1020 sub0 f158: n_det=19 sources=19 med_resid=+5.6864 MADsig=1.6113 satbit=1.00 missing_pairs=43
+1020 sub0 f184: n_det=17 sources=17 med_resid=+6.4142 MADsig=0.5544 satbit=1.00 missing_pairs=46
+1020 sub0 f213: n_det=20 sources=20 med_resid=+2.3898 MADsig=1.9083 satbit=1.00 missing_pairs=43
+1020 sub1 f062: n_det=12 sources=12 med_resid=+2.6765 MADsig=3.3091 satbit=1.00 missing_pairs=49
+1020 sub1 f087: n_det=14 sources=14 med_resid=+5.2645 MADsig=3.3824 satbit=1.00 missing_pairs=47
+1020 sub1 f106: n_det=11 sources=11 med_resid=+6.3617 MADsig=1.0534 satbit=1.00 missing_pairs=50
+1020 sub1 f129: n_det=13 sources=13 med_resid=+2.7279 MADsig=0.9201 satbit=1.00 missing_pairs=48
+1020 sub1 f158: n_det=11 sources=11 med_resid=+4.7311 MADsig=3.0392 satbit=1.00 missing_pairs=50
+1020 sub1 f184: n_det=14 sources=14 med_resid=+2.6455 MADsig=2.9997 satbit=1.00 missing_pairs=47
+1020 sub1 f213: n_det=15 sources=15 med_resid=+2.4767 MADsig=3.5706 satbit=1.00 missing_pairs=46
+1020 sub2 f062: n_det=16 sources=16 med_resid=+7.8047 MADsig=0.3931 satbit=1.00 missing_pairs=49
+1020 sub2 f087: n_det=24 sources=24 med_resid=+5.7283 MADsig=1.7566 satbit=1.00 missing_pairs=41
+1020 sub2 f106: n_det=24 sources=24 med_resid=+3.3775 MADsig=2.2661 satbit=1.00 missing_pairs=41
+1020 sub2 f129: n_det=24 sources=24 med_resid=+4.6995 MADsig=2.5683 satbit=1.00 missing_pairs=41
+1020 sub2 f158: n_det=24 sources=24 med_resid=+3.3540 MADsig=1.8978 satbit=1.00 missing_pairs=41
+1020 sub2 f184: n_det=24 sources=24 med_resid=+5.8881 MADsig=0.6199 satbit=1.00 missing_pairs=41
+1020 sub2 f213: n_det=24 sources=24 med_resid=+1.2806 MADsig=1.7784 satbit=1.00 missing_pairs=41
+1020 sub3 f062: n_det=18 sources=18 med_resid=+2.9551 MADsig=4.2082 satbit=1.00 missing_pairs=46
+1020 sub3 f087: n_det=21 sources=21 med_resid=+1.0406 MADsig=1.8830 satbit=1.00 missing_pairs=43
+1020 sub3 f106: n_det=23 sources=23 med_resid=+4.5017 MADsig=4.6014 satbit=1.00 missing_pairs=41
+1020 sub3 f129: n_det=23 sources=23 med_resid=+4.5369 MADsig=3.4737 satbit=1.00 missing_pairs=41
+1020 sub3 f158: n_det=22 sources=22 med_resid=+4.2252 MADsig=3.5186 satbit=1.00 missing_pairs=42
+1020 sub3 f184: n_det=25 sources=25 med_resid=+2.1430 MADsig=3.1121 satbit=1.00 missing_pairs=39
+1020 sub3 f213: n_det=25 sources=25 med_resid=+0.1228 MADsig=0.2887 satbit=1.00 missing_pairs=39
+1020 sub4 f062: n_det=13 sources=13 med_resid=+3.1410 MADsig=4.7966 satbit=1.00 missing_pairs=31
+1020 sub4 f087: n_det=13 sources=13 med_resid=+4.1972 MADsig=3.9212 satbit=1.00 missing_pairs=31
+1020 sub4 f106: n_det=13 sources=13 med_resid=+6.8282 MADsig=0.6499 satbit=1.00 missing_pairs=31
+1020 sub4 f129: n_det=14 sources=14 med_resid=+6.2286 MADsig=1.0779 satbit=1.00 missing_pairs=30
+1020 sub4 f158: n_det=15 sources=15 med_resid=+6.2506 MADsig=1.1244 satbit=1.00 missing_pairs=29
+1020 sub4 f184: n_det=15 sources=15 med_resid=+0.1011 MADsig=0.1259 satbit=1.00 missing_pairs=29
+1020 sub4 f213: n_det=15 sources=15 med_resid=+2.6397 MADsig=3.8575 satbit=0.93 missing_pairs=29
+1020 sub5 f062: n_det=13 sources=13 med_resid=+5.2591 MADsig=3.6304 satbit=1.00 missing_pairs=32
+1020 sub5 f087: n_det=13 sources=13 med_resid=+6.3430 MADsig=0.7653 satbit=1.00 missing_pairs=32
+1020 sub5 f106: n_det=14 sources=14 med_resid=+6.7308 MADsig=0.5546 satbit=1.00 missing_pairs=31
+1020 sub5 f129: n_det=15 sources=15 med_resid=+6.4882 MADsig=1.0997 satbit=1.00 missing_pairs=30
+1020 sub5 f158: n_det=15 sources=15 med_resid=+5.7656 MADsig=1.7586 satbit=1.00 missing_pairs=30
+1020 sub5 f184: n_det=17 sources=17 med_resid=+1.8741 MADsig=2.7277 satbit=1.00 missing_pairs=28
+1020 sub5 f213: n_det=17 sources=17 med_resid=+1.7984 MADsig=2.6170 satbit=1.00 missing_pairs=28
+1020 sub6 f062: n_det=8 sources=8 med_resid=+1.9265 MADsig=3.0493 satbit=0.88 missing_pairs=34
+1020 sub6 f087: n_det=8 sources=8 med_resid=+2.7603 MADsig=3.0356 satbit=1.00 missing_pairs=34
+1020 sub6 f106: n_det=9 sources=9 med_resid=+4.2192 MADsig=4.7514 satbit=1.00 missing_pairs=32
+1020 sub6 f129: n_det=10 sources=10 med_resid=+3.1373 MADsig=3.1885 satbit=1.00 missing_pairs=31
+1020 sub6 f158: n_det=10 sources=10 med_resid=+4.8230 MADsig=3.7485 satbit=1.00 missing_pairs=32
+1020 sub6 f184: n_det=13 sources=13 med_resid=+0.9897 MADsig=1.5103 satbit=0.92 missing_pairs=29
+1020 sub6 f213: n_det=14 sources=14 med_resid=+3.1661 MADsig=4.5898 satbit=0.71 missing_pairs=28
+1020 sub7 f062: n_det=6 sources=6 med_resid=+2.8420 MADsig=2.4180 satbit=1.00 missing_pairs=40
+1020 sub7 f087: n_det=10 sources=10 med_resid=+5.7264 MADsig=5.5278 satbit=0.90 missing_pairs=36
+1020 sub7 f106: n_det=9 sources=9 med_resid=+3.0741 MADsig=4.3175 satbit=0.89 missing_pairs=37
+1020 sub7 f129: n_det=10 sources=10 med_resid=+5.4435 MADsig=3.3343 satbit=0.90 missing_pairs=36
+1020 sub7 f158: n_det=13 sources=13 med_resid=+5.0277 MADsig=3.5214 satbit=0.92 missing_pairs=33
+1020 sub7 f184: n_det=14 sources=14 med_resid=+0.6676 MADsig=1.0802 satbit=0.93 missing_pairs=32
+1020 sub7 f213: n_det=14 sources=14 med_resid=+2.5048 MADsig=3.7038 satbit=1.00 missing_pairs=32
+1020 sub8 f062: n_det=34 sources=21 med_resid=+2.6828 MADsig=4.0047 satbit=0.97 missing_pairs=83
+1020 sub8 f087: n_det=43 sources=27 med_resid=+3.0298 MADsig=4.6364 satbit=1.00 missing_pairs=76
+1020 sub8 f106: n_det=43 sources=25 med_resid=+3.3795 MADsig=4.9461 satbit=1.00 missing_pairs=76
+1020 sub8 f129: n_det=48 sources=29 med_resid=+2.8436 MADsig=2.7862 satbit=1.00 missing_pairs=71
+1020 sub8 f158: n_det=47 sources=27 med_resid=+2.7605 MADsig=3.9348 satbit=1.00 missing_pairs=72
+1020 sub8 f184: n_det=54 sources=29 med_resid=+0.1035 MADsig=0.3502 satbit=0.98 missing_pairs=65
+1020 sub8 f213: n_det=54 sources=29 med_resid=+0.3772 MADsig=0.6724 satbit=0.91 missing_pairs=65
+1020 sub9 f062: n_det=24 sources=17 med_resid=+0.8447 MADsig=1.6016 satbit=1.00 missing_pairs=98
+1020 sub9 f087: n_det=26 sources=15 med_resid=+0.9336 MADsig=1.5323 satbit=0.92 missing_pairs=96
+1020 sub9 f106: n_det=24 sources=14 med_resid=+3.7507 MADsig=5.1336 satbit=0.96 missing_pairs=98
+1020 sub9 f129: n_det=25 sources=15 med_resid=+6.0997 MADsig=2.7770 satbit=0.96 missing_pairs=97
+1020 sub9 f158: n_det=32 sources=19 med_resid=+2.1096 MADsig=3.1111 satbit=0.97 missing_pairs=90
+1020 sub9 f184: n_det=37 sources=21 med_resid=+1.4955 MADsig=2.1998 satbit=0.84 missing_pairs=85
+1020 sub9 f213: n_det=36 sources=21 med_resid=+0.0453 MADsig=0.1537 satbit=0.89 missing_pairs=86
+1020 sub10 f062: n_det=10 sources=10 med_resid=+0.7671 MADsig=1.3218 satbit=1.00 missing_pairs=30
+1020 sub10 f087: n_det=13 sources=13 med_resid=+7.8726 MADsig=2.5152 satbit=0.85 missing_pairs=27
+1020 sub10 f106: n_det=15 sources=15 med_resid=+7.3074 MADsig=2.9445 satbit=1.00 missing_pairs=25
+1020 sub10 f129: n_det=14 sources=14 med_resid=+4.5519 MADsig=5.3460 satbit=1.00 missing_pairs=26
+1020 sub10 f158: n_det=14 sources=14 med_resid=+3.1977 MADsig=4.6782 satbit=1.00 missing_pairs=26
+1020 sub10 f184: n_det=17 sources=17 med_resid=+1.3231 MADsig=1.8983 satbit=1.00 missing_pairs=23
+1020 sub10 f213: n_det=16 sources=16 med_resid=+2.1162 MADsig=1.2425 satbit=0.94 missing_pairs=24
+1020 sub11 f062: n_det=10 sources=10 med_resid=+9.0380 MADsig=1.0021 satbit=1.00 missing_pairs=29
+1020 sub11 f087: n_det=14 sources=14 med_resid=+5.8767 MADsig=5.3463 satbit=1.00 missing_pairs=25
+1020 sub11 f106: n_det=16 sources=16 med_resid=+6.9942 MADsig=1.7404 satbit=1.00 missing_pairs=23
+1020 sub11 f129: n_det=17 sources=17 med_resid=+6.8864 MADsig=1.9206 satbit=0.94 missing_pairs=22
+1020 sub11 f158: n_det=16 sources=16 med_resid=+6.2703 MADsig=2.9896 satbit=1.00 missing_pairs=23
+1020 sub11 f184: n_det=17 sources=17 med_resid=+2.2511 MADsig=3.3288 satbit=1.00 missing_pairs=22
+1020 sub11 f213: n_det=18 sources=18 med_resid=+1.8853 MADsig=2.7182 satbit=0.89 missing_pairs=21
+1020 sub12 f062: n_det=17 sources=17 med_resid=+9.4392 MADsig=1.1185 satbit=0.82 missing_pairs=88
+1020 sub12 f087: n_det=21 sources=21 med_resid=+5.4883 MADsig=4.3564 satbit=0.95 missing_pairs=84
+1020 sub12 f106: n_det=18 sources=18 med_resid=+7.1487 MADsig=2.6117 satbit=0.94 missing_pairs=87
+1020 sub12 f129: n_det=23 sources=23 med_resid=+5.6066 MADsig=2.7677 satbit=0.96 missing_pairs=82
+1020 sub12 f158: n_det=19 sources=19 med_resid=+7.1561 MADsig=1.7187 satbit=0.95 missing_pairs=86
+1020 sub12 f184: n_det=29 sources=29 med_resid=+2.1379 MADsig=3.1776 satbit=0.97 missing_pairs=76
+1020 sub12 f213: n_det=31 sources=31 med_resid=+1.5676 MADsig=2.3278 satbit=0.90 missing_pairs=74
+1020 sub13 f062: n_det=19 sources=19 med_resid=+5.5895 MADsig=6.5321 satbit=0.89 missing_pairs=82
+1020 sub13 f087: n_det=16 sources=16 med_resid=+6.7693 MADsig=4.1131 satbit=0.94 missing_pairs=85
+1020 sub13 f106: n_det=21 sources=21 med_resid=+7.0098 MADsig=2.4114 satbit=0.95 missing_pairs=80
+1020 sub13 f129: n_det=23 sources=23 med_resid=+6.4551 MADsig=3.4304 satbit=0.96 missing_pairs=78
+1020 sub13 f158: n_det=21 sources=21 med_resid=+6.1048 MADsig=2.8107 satbit=0.95 missing_pairs=80
+1020 sub13 f184: n_det=23 sources=23 med_resid=+3.5047 MADsig=5.0763 satbit=0.96 missing_pairs=78
+1020 sub13 f213: n_det=24 sources=24 med_resid=+1.9261 MADsig=2.9077 satbit=0.96 missing_pairs=77
+1020 sub14 f062: n_det=17 sources=17 med_resid=+0.7223 MADsig=1.2138 satbit=0.94 missing_pairs=50
+1020 sub14 f087: n_det=20 sources=20 med_resid=+3.0351 MADsig=4.5971 satbit=0.95 missing_pairs=48
+1020 sub14 f106: n_det=22 sources=22 med_resid=+3.0747 MADsig=4.6347 satbit=0.95 missing_pairs=46
+1020 sub14 f129: n_det=18 sources=18 med_resid=+5.2720 MADsig=2.8985 satbit=0.94 missing_pairs=50
+1020 sub14 f158: n_det=21 sources=21 med_resid=+2.8505 MADsig=3.7815 satbit=0.95 missing_pairs=47
+1020 sub14 f184: n_det=24 sources=24 med_resid=+0.0866 MADsig=0.2311 satbit=1.00 missing_pairs=43
+1020 sub14 f213: n_det=25 sources=25 med_resid=+0.7376 MADsig=1.3378 satbit=0.96 missing_pairs=43
+1020 sub15 f062: n_det=13 sources=13 med_resid=+2.2961 MADsig=2.4663 satbit=1.00 missing_pairs=53
+1020 sub15 f087: n_det=18 sources=18 med_resid=+1.9434 MADsig=3.0449 satbit=1.00 missing_pairs=49
+1020 sub15 f106: n_det=17 sources=17 med_resid=+2.8543 MADsig=3.1899 satbit=1.00 missing_pairs=50
+1020 sub15 f129: n_det=18 sources=18 med_resid=+2.5046 MADsig=3.7805 satbit=1.00 missing_pairs=49
+1020 sub15 f158: n_det=20 sources=20 med_resid=+4.5033 MADsig=4.4909 satbit=0.95 missing_pairs=47
+1020 sub15 f184: n_det=20 sources=20 med_resid=+0.0845 MADsig=0.1519 satbit=0.95 missing_pairs=46
+1020 sub15 f213: n_det=23 sources=23 med_resid=+0.0762 MADsig=0.2126 satbit=0.96 missing_pairs=44
+1020 sub16 f062: n_det=20 sources=20 med_resid=+0.8587 MADsig=1.4535 satbit=0.95 missing_pairs=46
+1020 sub16 f087: n_det=20 sources=20 med_resid=+0.1609 MADsig=0.7366 satbit=1.00 missing_pairs=46
+1020 sub16 f106: n_det=20 sources=20 med_resid=+2.8006 MADsig=4.1033 satbit=1.00 missing_pairs=46
+1020 sub16 f129: n_det=18 sources=18 med_resid=+2.5237 MADsig=3.8478 satbit=0.94 missing_pairs=48
+1020 sub16 f158: n_det=20 sources=20 med_resid=+6.7007 MADsig=2.6400 satbit=0.95 missing_pairs=46
+1020 sub16 f184: n_det=21 sources=21 med_resid=+1.1443 MADsig=1.7858 satbit=0.95 missing_pairs=45
+1020 sub16 f213: n_det=21 sources=21 med_resid=+1.4512 MADsig=2.1306 satbit=0.86 missing_pairs=45
+1020 sub17 f062: n_det=17 sources=17 med_resid=+1.7640 MADsig=2.8987 satbit=0.82 missing_pairs=52
+1020 sub17 f087: n_det=21 sources=21 med_resid=+0.5514 MADsig=1.2360 satbit=1.00 missing_pairs=48
+1020 sub17 f106: n_det=21 sources=21 med_resid=+0.1493 MADsig=0.4850 satbit=0.86 missing_pairs=48
+1020 sub17 f129: n_det=19 sources=19 med_resid=+3.0561 MADsig=4.7411 satbit=0.95 missing_pairs=50
+1020 sub17 f158: n_det=20 sources=20 med_resid=+4.3980 MADsig=4.8430 satbit=0.95 missing_pairs=49
+1020 sub17 f184: n_det=23 sources=23 med_resid=+2.0545 MADsig=3.0295 satbit=0.91 missing_pairs=46
+1020 sub17 f213: n_det=23 sources=23 med_resid=+0.0350 MADsig=0.1196 satbit=0.91 missing_pairs=46
+1020 sub18 f062: n_det=8 sources=8 med_resid=+8.0060 MADsig=1.8948 satbit=1.00 missing_pairs=86
+1020 sub18 f087: n_det=19 sources=19 med_resid=+5.4769 MADsig=3.4483 satbit=1.00 missing_pairs=75
+1020 sub18 f106: n_det=14 sources=14 med_resid=+7.0821 MADsig=1.6014 satbit=1.00 missing_pairs=79
+1020 sub18 f129: n_det=17 sources=17 med_resid=+6.0616 MADsig=2.1610 satbit=1.00 missing_pairs=76
+1020 sub18 f158: n_det=21 sources=21 med_resid=+4.8730 MADsig=3.1556 satbit=1.00 missing_pairs=72
+1020 sub18 f184: n_det=25 sources=25 med_resid=+3.5239 MADsig=3.6933 satbit=1.00 missing_pairs=68
+1020 sub18 f213: n_det=25 sources=25 med_resid=+5.2124 MADsig=2.1491 satbit=0.84 missing_pairs=68
+1020 sub19 f062: n_det=6 sources=6 med_resid=+6.6636 MADsig=2.8882 satbit=0.67 missing_pairs=95
+1020 sub19 f087: n_det=12 sources=12 med_resid=+4.3145 MADsig=5.8945 satbit=0.92 missing_pairs=89
+1020 sub19 f106: n_det=13 sources=13 med_resid=+5.0311 MADsig=3.8973 satbit=1.00 missing_pairs=88
+1020 sub19 f129: n_det=10 sources=10 med_resid=+6.2631 MADsig=1.2531 satbit=1.00 missing_pairs=91
+1020 sub19 f158: n_det=12 sources=12 med_resid=+7.2270 MADsig=0.6636 satbit=0.83 missing_pairs=89
+1020 sub19 f184: n_det=19 sources=19 med_resid=+2.1006 MADsig=3.1893 satbit=0.95 missing_pairs=82
+1020 sub19 f213: n_det=20 sources=20 med_resid=+0.0366 MADsig=0.3143 satbit=0.90 missing_pairs=81
+1020 sub20 f062: n_det=12 sources=12 med_resid=+6.1987 MADsig=5.1618 satbit=0.92 missing_pairs=81
+1020 sub20 f087: n_det=16 sources=16 med_resid=+5.8703 MADsig=4.3048 satbit=1.00 missing_pairs=77
+1020 sub20 f106: n_det=16 sources=16 med_resid=+6.4600 MADsig=2.7474 satbit=1.00 missing_pairs=77
+1020 sub20 f129: n_det=15 sources=15 med_resid=+6.8559 MADsig=1.5518 satbit=1.00 missing_pairs=78
+1020 sub20 f158: n_det=18 sources=18 med_resid=+7.0962 MADsig=1.5730 satbit=0.89 missing_pairs=75
+1020 sub20 f184: n_det=24 sources=24 med_resid=+5.1381 MADsig=3.3905 satbit=0.88 missing_pairs=70
+1020 sub20 f213: n_det=31 sources=31 med_resid=+1.7926 MADsig=2.7666 satbit=0.90 missing_pairs=62
+1020 sub21 f062: n_det=13 sources=13 med_resid=+7.0157 MADsig=4.5025 satbit=0.77 missing_pairs=76
+1020 sub21 f087: n_det=23 sources=23 med_resid=+3.2636 MADsig=4.7005 satbit=0.91 missing_pairs=67
+1020 sub21 f106: n_det=19 sources=19 med_resid=+7.9255 MADsig=1.5794 satbit=0.84 missing_pairs=71
+1020 sub21 f129: n_det=17 sources=17 med_resid=+7.2205 MADsig=1.9232 satbit=0.88 missing_pairs=72
+1020 sub21 f158: n_det=17 sources=17 med_resid=+5.1027 MADsig=3.6525 satbit=0.94 missing_pairs=73
+1020 sub21 f184: n_det=25 sources=25 med_resid=+1.1901 MADsig=2.0092 satbit=0.88 missing_pairs=65
+1020 sub21 f213: n_det=31 sources=31 med_resid=+1.4890 MADsig=2.2310 satbit=0.87 missing_pairs=59
+1020 sub22 f062: n_det=17 sources=17 med_resid=+3.5578 MADsig=5.2710 satbit=1.00 missing_pairs=64
+1020 sub22 f087: n_det=21 sources=21 med_resid=+1.1653 MADsig=1.7748 satbit=1.00 missing_pairs=61
+1020 sub22 f106: n_det=21 sources=21 med_resid=+6.2651 MADsig=3.2773 satbit=1.00 missing_pairs=60
+1020 sub22 f129: n_det=19 sources=19 med_resid=+6.9536 MADsig=1.8082 satbit=1.00 missing_pairs=62
+1020 sub22 f158: n_det=23 sources=23 med_resid=+5.4752 MADsig=3.1302 satbit=1.00 missing_pairs=58
+1020 sub22 f184: n_det=33 sources=33 med_resid=+2.8164 MADsig=4.0072 satbit=1.00 missing_pairs=48
+1020 sub22 f213: n_det=31 sources=31 med_resid=+1.7014 MADsig=2.4652 satbit=1.00 missing_pairs=50
+1020 sub23 f062: n_det=9 sources=9 med_resid=+6.8549 MADsig=5.1367 satbit=1.00 missing_pairs=75
+1020 sub23 f087: n_det=13 sources=13 med_resid=+6.0080 MADsig=3.1456 satbit=1.00 missing_pairs=71
+1020 sub23 f106: n_det=15 sources=15 med_resid=+7.1716 MADsig=2.3949 satbit=1.00 missing_pairs=69
+1020 sub23 f129: n_det=16 sources=16 med_resid=+6.0379 MADsig=3.0166 satbit=1.00 missing_pairs=68
+1020 sub23 f158: n_det=17 sources=17 med_resid=+7.1598 MADsig=1.0335 satbit=1.00 missing_pairs=67
+1020 sub23 f184: n_det=21 sources=21 med_resid=+3.2640 MADsig=3.5249 satbit=1.00 missing_pairs=63
+1020 sub23 f213: n_det=24 sources=24 med_resid=+2.5519 MADsig=3.7505 satbit=0.96 missing_pairs=60
+1020 sub24 f062: n_det=7 sources=7 med_resid=+7.7841 MADsig=1.7043 satbit=0.86 missing_pairs=87
+1020 sub24 f087: n_det=19 sources=19 med_resid=+4.0303 MADsig=5.3023 satbit=0.95 missing_pairs=75
+1020 sub24 f106: n_det=13 sources=13 med_resid=+7.5820 MADsig=1.5421 satbit=1.00 missing_pairs=81
+1020 sub24 f129: n_det=15 sources=15 med_resid=+7.5487 MADsig=1.3630 satbit=1.00 missing_pairs=79
+1020 sub24 f158: n_det=16 sources=16 med_resid=+5.8382 MADsig=2.8944 satbit=0.94 missing_pairs=78
+1020 sub24 f184: n_det=21 sources=21 med_resid=+2.3617 MADsig=3.4901 satbit=0.90 missing_pairs=73
+1020 sub24 f213: n_det=22 sources=22 med_resid=+1.8867 MADsig=2.9772 satbit=0.77 missing_pairs=72
+1020 sub25 f062: n_det=11 sources=11 med_resid=+0.7415 MADsig=1.2842 satbit=1.00 missing_pairs=78
+1020 sub25 f087: n_det=17 sources=17 med_resid=+7.4962 MADsig=2.1487 satbit=0.94 missing_pairs=72
+1020 sub25 f106: n_det=23 sources=23 med_resid=+5.0642 MADsig=3.6042 satbit=0.96 missing_pairs=66
+1020 sub25 f129: n_det=16 sources=16 med_resid=+6.6011 MADsig=2.5104 satbit=0.94 missing_pairs=72
+1020 sub25 f158: n_det=24 sources=24 med_resid=+6.1496 MADsig=2.4722 satbit=0.96 missing_pairs=65
+1020 sub25 f184: n_det=35 sources=35 med_resid=+0.6056 MADsig=1.7644 satbit=0.91 missing_pairs=54
+1020 sub25 f213: n_det=33 sources=33 med_resid=+1.8884 MADsig=2.7862 satbit=0.91 missing_pairs=56
+1020 sub26 f062: n_det=5 sources=5 med_resid=+2.4598 MADsig=3.1584 satbit=0.60 missing_pairs=80
+1020 sub26 f087: n_det=9 sources=9 med_resid=+5.5582 MADsig=7.2309 satbit=0.89 missing_pairs=76
+1020 sub26 f106: n_det=9 sources=9 med_resid=+7.4555 MADsig=1.8216 satbit=0.78 missing_pairs=76
+1020 sub26 f129: n_det=10 sources=10 med_resid=+7.5040 MADsig=1.5253 satbit=0.80 missing_pairs=75
+1020 sub26 f158: n_det=13 sources=13 med_resid=+3.5640 MADsig=2.8774 satbit=0.92 missing_pairs=72
+1020 sub26 f184: n_det=20 sources=20 med_resid=+0.7710 MADsig=1.1850 satbit=0.95 missing_pairs=65
+1020 sub26 f213: n_det=23 sources=23 med_resid=+0.1363 MADsig=0.5587 satbit=0.91 missing_pairs=62
+1020 sub27 f062: n_det=13 sources=13 med_resid=+7.6141 MADsig=2.9793 satbit=0.85 missing_pairs=78
+1020 sub27 f087: n_det=14 sources=14 med_resid=+5.1177 MADsig=3.1916 satbit=1.00 missing_pairs=77
+1020 sub27 f106: n_det=16 sources=16 med_resid=+4.9586 MADsig=3.4733 satbit=1.00 missing_pairs=75
+1020 sub27 f129: n_det=18 sources=18 med_resid=+6.2815 MADsig=2.8994 satbit=0.94 missing_pairs=73
+1020 sub27 f158: n_det=24 sources=24 med_resid=+6.4004 MADsig=3.2333 satbit=0.96 missing_pairs=67
+1020 sub27 f184: n_det=30 sources=30 med_resid=+2.7060 MADsig=4.0430 satbit=0.90 missing_pairs=61
+1020 sub27 f213: n_det=28 sources=28 med_resid=+2.3512 MADsig=3.4373 satbit=0.86 missing_pairs=63
+1020 sub28 f062: n_det=12 sources=12 med_resid=+1.1415 MADsig=1.7018 satbit=0.83 missing_pairs=53
+1020 sub28 f087: n_det=17 sources=17 med_resid=+3.5657 MADsig=5.2709 satbit=0.88 missing_pairs=49
+1020 sub28 f106: n_det=14 sources=14 med_resid=+3.0824 MADsig=4.6627 satbit=0.93 missing_pairs=52
+1020 sub28 f129: n_det=11 sources=11 med_resid=+7.1683 MADsig=2.0551 satbit=0.91 missing_pairs=54
+1020 sub28 f158: n_det=15 sources=15 med_resid=+4.0195 MADsig=4.0713 satbit=1.00 missing_pairs=51
+1020 sub28 f184: n_det=22 sources=22 med_resid=+0.3225 MADsig=0.5752 satbit=0.91 missing_pairs=44
+1020 sub28 f213: n_det=27 sources=27 med_resid=+0.7799 MADsig=1.3529 satbit=0.89 missing_pairs=39
+1020 sub29 f062: n_det=9 sources=9 med_resid=+1.3937 MADsig=2.1786 satbit=0.67 missing_pairs=59
+1020 sub29 f087: n_det=6 sources=6 med_resid=+2.2009 MADsig=2.9462 satbit=0.83 missing_pairs=62
+1020 sub29 f106: n_det=8 sources=8 med_resid=+4.1667 MADsig=3.5242 satbit=0.88 missing_pairs=61
+1020 sub29 f129: n_det=6 sources=6 med_resid=+5.0382 MADsig=4.0468 satbit=0.83 missing_pairs=62
+1020 sub29 f158: n_det=10 sources=10 med_resid=+4.0610 MADsig=4.9832 satbit=0.90 missing_pairs=59
+1020 sub29 f184: n_det=9 sources=9 med_resid=+0.0372 MADsig=0.2673 satbit=0.89 missing_pairs=59
+1020 sub29 f213: n_det=18 sources=18 med_resid=+0.4175 MADsig=0.8317 satbit=0.83 missing_pairs=51
+1020 sub30 f062: n_det=4 sources=4 med_resid=+7.3757 MADsig=2.6405 satbit=0.75 missing_pairs=64
+1020 sub30 f087: n_det=9 sources=9 med_resid=+3.1841 MADsig=4.4074 satbit=1.00 missing_pairs=59
+1020 sub30 f106: n_det=11 sources=11 med_resid=+4.0194 MADsig=4.3868 satbit=1.00 missing_pairs=57
+1020 sub30 f129: n_det=7 sources=7 med_resid=+7.7509 MADsig=1.0821 satbit=1.00 missing_pairs=61
+1020 sub30 f158: n_det=11 sources=11 med_resid=+6.7620 MADsig=2.2729 satbit=1.00 missing_pairs=57
+1020 sub30 f184: n_det=13 sources=13 med_resid=+2.5438 MADsig=3.7382 satbit=1.00 missing_pairs=55
+1020 sub30 f213: n_det=14 sources=14 med_resid=+5.5106 MADsig=3.1932 satbit=0.86 missing_pairs=54
+1020 sub31 f062: n_det=8 sources=8 med_resid=+6.2381 MADsig=6.6761 satbit=1.00 missing_pairs=64
+1020 sub31 f087: n_det=8 sources=8 med_resid=+7.8475 MADsig=3.1770 satbit=1.00 missing_pairs=64
+1020 sub31 f106: n_det=8 sources=8 med_resid=+6.9159 MADsig=2.2934 satbit=1.00 missing_pairs=64
+1020 sub31 f129: n_det=7 sources=7 med_resid=+8.0959 MADsig=1.1366 satbit=1.00 missing_pairs=65
+1020 sub31 f158: n_det=12 sources=12 med_resid=+7.0673 MADsig=1.8312 satbit=1.00 missing_pairs=60
+1020 sub31 f184: n_det=14 sources=14 med_resid=+3.5473 MADsig=5.1574 satbit=1.00 missing_pairs=58
+1020 sub31 f213: n_det=14 sources=14 med_resid=+3.2841 MADsig=4.6999 satbit=0.93 missing_pairs=58
+1020 sub32 f062: n_det=5 sources=5 med_resid=+9.1722 MADsig=1.8427 satbit=0.60 missing_pairs=65
+1020 sub32 f087: n_det=12 sources=12 med_resid=+3.9652 MADsig=5.8026 satbit=0.92 missing_pairs=58
+1020 sub32 f106: n_det=12 sources=12 med_resid=+7.3253 MADsig=1.4945 satbit=0.83 missing_pairs=58
+1020 sub32 f129: n_det=12 sources=12 med_resid=+7.5350 MADsig=1.4945 satbit=0.83 missing_pairs=58
+1020 sub32 f158: n_det=14 sources=14 med_resid=+6.0641 MADsig=3.3212 satbit=0.86 missing_pairs=56
+1020 sub32 f184: n_det=17 sources=17 med_resid=+2.7983 MADsig=4.0913 satbit=0.88 missing_pairs=53
+1020 sub32 f213: n_det=18 sources=18 med_resid=+2.0135 MADsig=3.0134 satbit=0.83 missing_pairs=52
+1020 sub33 f062: n_det=8 sources=8 med_resid=+0.7727 MADsig=1.1710 satbit=0.88 missing_pairs=58
+1020 sub33 f087: n_det=11 sources=11 med_resid=+0.1512 MADsig=0.3168 satbit=1.00 missing_pairs=55
+1020 sub33 f106: n_det=11 sources=11 med_resid=+8.1750 MADsig=0.5146 satbit=0.82 missing_pairs=55
+1020 sub33 f129: n_det=12 sources=12 med_resid=+7.1332 MADsig=4.0952 satbit=0.83 missing_pairs=54
+1020 sub33 f158: n_det=10 sources=10 med_resid=+2.8547 MADsig=4.0466 satbit=1.00 missing_pairs=56
+1020 sub33 f184: n_det=12 sources=12 med_resid=+0.8366 MADsig=1.2827 satbit=0.92 missing_pairs=54
+1020 sub33 f213: n_det=13 sources=13 med_resid=+0.0049 MADsig=0.0577 satbit=1.00 missing_pairs=53
+1020 sub34 f062: n_det=6 sources=6 med_resid=+4.5123 MADsig=2.9572 satbit=0.83 missing_pairs=60
+1020 sub34 f087: n_det=12 sources=12 med_resid=+3.1126 MADsig=0.5539 satbit=1.00 missing_pairs=55
+1020 sub34 f106: n_det=8 sources=8 med_resid=+8.2294 MADsig=0.7347 satbit=0.88 missing_pairs=59
+1020 sub34 f129: n_det=10 sources=10 med_resid=+3.8875 MADsig=5.6385 satbit=1.00 missing_pairs=57
+1020 sub34 f158: n_det=10 sources=10 med_resid=+3.4867 MADsig=3.2848 satbit=1.00 missing_pairs=57
+1020 sub34 f184: n_det=13 sources=13 med_resid=+1.9966 MADsig=2.8393 satbit=0.92 missing_pairs=53
+1020 sub34 f213: n_det=16 sources=16 med_resid=+1.0242 MADsig=1.4817 satbit=0.81 missing_pairs=51
+1020 sub35 f062: n_det=9 sources=9 med_resid=+0.8051 MADsig=1.4082 satbit=0.78 missing_pairs=59
+1020 sub35 f087: n_det=15 sources=15 med_resid=+6.9448 MADsig=3.4220 satbit=0.87 missing_pairs=54
+1020 sub35 f106: n_det=15 sources=15 med_resid=+7.4542 MADsig=2.1942 satbit=0.80 missing_pairs=54
+1020 sub35 f129: n_det=14 sources=14 med_resid=+7.4061 MADsig=2.1527 satbit=0.86 missing_pairs=55
+1020 sub35 f158: n_det=14 sources=14 med_resid=+2.8292 MADsig=2.7370 satbit=1.00 missing_pairs=55
+1020 sub35 f184: n_det=22 sources=22 med_resid=+0.9789 MADsig=1.6238 satbit=0.95 missing_pairs=46
+1020 sub35 f213: n_det=23 sources=23 med_resid=+1.5135 MADsig=2.2547 satbit=0.83 missing_pairs=46
+1020 sub36 f062: n_det=10 sources=10 med_resid=+6.5137 MADsig=4.0342 satbit=0.80 missing_pairs=54
+1020 sub36 f087: n_det=16 sources=16 med_resid=+2.9974 MADsig=4.3911 satbit=0.94 missing_pairs=49
+1020 sub36 f106: n_det=17 sources=17 med_resid=+7.2534 MADsig=3.5701 satbit=0.88 missing_pairs=48
+1020 sub36 f129: n_det=17 sources=17 med_resid=+3.2944 MADsig=4.0879 satbit=0.94 missing_pairs=48
+1020 sub36 f158: n_det=14 sources=14 med_resid=+6.0217 MADsig=2.8876 satbit=0.93 missing_pairs=51
+1020 sub36 f184: n_det=20 sources=20 med_resid=+3.3860 MADsig=4.9335 satbit=0.90 missing_pairs=45
+1020 sub36 f213: n_det=24 sources=24 med_resid=+2.7640 MADsig=4.1573 satbit=0.88 missing_pairs=41
+1020 sub37 f062: n_det=16 sources=16 med_resid=+1.3921 MADsig=2.2337 satbit=0.75 missing_pairs=52
+1020 sub37 f087: n_det=12 sources=12 med_resid=+0.1622 MADsig=0.2876 satbit=0.83 missing_pairs=56
+1020 sub37 f106: n_det=13 sources=13 med_resid=+5.4223 MADsig=3.6308 satbit=0.92 missing_pairs=55
+1020 sub37 f129: n_det=12 sources=12 med_resid=+5.6203 MADsig=4.3376 satbit=0.75 missing_pairs=56
+1020 sub37 f158: n_det=15 sources=15 med_resid=+4.2583 MADsig=4.4913 satbit=0.87 missing_pairs=53
+1020 sub37 f184: n_det=14 sources=14 med_resid=+0.0590 MADsig=0.0827 satbit=1.00 missing_pairs=54
+1020 sub37 f213: n_det=21 sources=21 med_resid=+0.0534 MADsig=0.3860 satbit=0.86 missing_pairs=47
+1083 sub0 f106: n_det=76 sources=40 med_resid=+7.0190 MADsig=2.3838 satbit=0.97 missing_pairs=228
+1083 sub0 f158: n_det=76 sources=39 med_resid=+6.6105 MADsig=1.6692 satbit=1.00 missing_pairs=228
+1083 sub1 f062: n_det=18 sources=18 med_resid=+2.9176 MADsig=3.7321 satbit=1.00 missing_pairs=53
+1083 sub1 f106: n_det=14 sources=14 med_resid=+7.0244 MADsig=0.3360 satbit=1.00 missing_pairs=56
+1083 sub1 f158: n_det=16 sources=16 med_resid=+5.9365 MADsig=1.7909 satbit=1.00 missing_pairs=55
+1083 sub1 f213: n_det=19 sources=19 med_resid=+2.0673 MADsig=3.0074 satbit=1.00 missing_pairs=52
+1083 sub2 f062: n_det=12 sources=12 med_resid=+2.3516 MADsig=3.5572 satbit=0.92 missing_pairs=70
+1083 sub2 f106: n_det=14 sources=14 med_resid=+5.1502 MADsig=2.6930 satbit=1.00 missing_pairs=68
+1083 sub2 f158: n_det=18 sources=18 med_resid=+5.8660 MADsig=1.3081 satbit=1.00 missing_pairs=64
+1083 sub2 f213: n_det=24 sources=24 med_resid=+2.4452 MADsig=2.8072 satbit=1.00 missing_pairs=60
+1083 sub3 f062: n_det=42 sources=42 med_resid=+5.3930 MADsig=1.3730 satbit=0.98 missing_pairs=94
+1083 sub3 f106: n_det=43 sources=43 med_resid=+6.0427 MADsig=1.0544 satbit=1.00 missing_pairs=94
+1083 sub3 f158: n_det=46 sources=46 med_resid=+5.4195 MADsig=1.2440 satbit=1.00 missing_pairs=91
+1083 sub3 f213: n_det=51 sources=51 med_resid=+4.8863 MADsig=2.3812 satbit=0.90 missing_pairs=86
+1083 sub4 f062: n_det=58 sources=58 med_resid=+5.1192 MADsig=1.4841 satbit=0.98 missing_pairs=106
+1083 sub4 f106: n_det=65 sources=65 med_resid=+5.7347 MADsig=1.5256 satbit=1.00 missing_pairs=105
+1083 sub4 f158: n_det=70 sources=70 med_resid=+5.8951 MADsig=1.2737 satbit=1.00 missing_pairs=100
+1083 sub4 f213: n_det=76 sources=76 med_resid=+3.5863 MADsig=1.9615 satbit=1.00 missing_pairs=96
+1083 sub5 f062: n_det=45 sources=45 med_resid=+5.2279 MADsig=1.4486 satbit=0.96 missing_pairs=97
+1083 sub5 f106: n_det=44 sources=44 med_resid=+5.7742 MADsig=1.6923 satbit=1.00 missing_pairs=97
+1083 sub5 f158: n_det=44 sources=44 med_resid=+5.5897 MADsig=1.0992 satbit=1.00 missing_pairs=97
+1083 sub5 f213: n_det=51 sources=51 med_resid=+3.1974 MADsig=2.4148 satbit=0.98 missing_pairs=95
+1083 sub6 f062: n_det=32 sources=32 med_resid=+5.7836 MADsig=1.3551 satbit=0.91 missing_pairs=131
+1083 sub6 f106: n_det=36 sources=36 med_resid=+5.5107 MADsig=1.4553 satbit=1.00 missing_pairs=127
+1083 sub6 f158: n_det=36 sources=36 med_resid=+5.0881 MADsig=1.4019 satbit=1.00 missing_pairs=127
+1083 sub6 f213: n_det=46 sources=46 med_resid=+3.5998 MADsig=2.4930 satbit=0.98 missing_pairs=120
+1083 sub7 f062: n_det=31 sources=31 med_resid=+3.3536 MADsig=4.8462 satbit=0.94 missing_pairs=106
+1083 sub7 f106: n_det=31 sources=31 med_resid=+6.3861 MADsig=0.8251 satbit=1.00 missing_pairs=111
+1083 sub7 f158: n_det=40 sources=40 med_resid=+6.2315 MADsig=1.1797 satbit=1.00 missing_pairs=103
+1083 sub7 f213: n_det=49 sources=49 med_resid=+3.3095 MADsig=2.8985 satbit=1.00 missing_pairs=95
+1083 sub8 f062: n_det=29 sources=29 med_resid=+5.0317 MADsig=3.8323 satbit=0.97 missing_pairs=101
+1083 sub8 f106: n_det=48 sources=48 med_resid=+6.3109 MADsig=1.2511 satbit=1.00 missing_pairs=90
+1083 sub8 f158: n_det=50 sources=50 med_resid=+6.1517 MADsig=1.0104 satbit=1.00 missing_pairs=88
+1083 sub8 f213: n_det=55 sources=55 med_resid=+2.7628 MADsig=3.4528 satbit=0.98 missing_pairs=83
+1083 sub9 f062: n_det=14 sources=14 med_resid=+2.8145 MADsig=4.0344 satbit=0.93 missing_pairs=64
+1083 sub9 f106: n_det=20 sources=20 med_resid=+6.5326 MADsig=1.9881 satbit=0.95 missing_pairs=56
+1083 sub9 f158: n_det=21 sources=21 med_resid=+6.3715 MADsig=1.5649 satbit=0.95 missing_pairs=56
+1083 sub9 f213: n_det=27 sources=27 med_resid=+3.8992 MADsig=2.0525 satbit=0.89 missing_pairs=53
+1083 sub10 f062: n_det=16 sources=16 med_resid=+3.8442 MADsig=4.0069 satbit=0.94 missing_pairs=59
+1083 sub10 f106: n_det=17 sources=17 med_resid=+6.0277 MADsig=1.9717 satbit=1.00 missing_pairs=56
+1083 sub10 f158: n_det=23 sources=23 med_resid=+4.9032 MADsig=2.8032 satbit=1.00 missing_pairs=51
+1083 sub10 f213: n_det=29 sources=29 med_resid=+2.9890 MADsig=3.6655 satbit=1.00 missing_pairs=47
+1083 sub11 f062: n_det=32 sources=32 med_resid=+5.4659 MADsig=0.7064 satbit=0.97 missing_pairs=109
+1083 sub11 f106: n_det=39 sources=39 med_resid=+5.5235 MADsig=1.0595 satbit=1.00 missing_pairs=106
+1083 sub11 f158: n_det=38 sources=38 med_resid=+5.1419 MADsig=1.0465 satbit=1.00 missing_pairs=108
+1083 sub11 f213: n_det=43 sources=43 med_resid=+3.4146 MADsig=2.1641 satbit=0.98 missing_pairs=105
+1083 sub12 f062: n_det=10 sources=10 med_resid=+3.5400 MADsig=4.3242 satbit=0.80 missing_pairs=85
+1083 sub12 f106: n_det=16 sources=16 med_resid=+6.0519 MADsig=1.2082 satbit=1.00 missing_pairs=82
+1083 sub12 f158: n_det=20 sources=20 med_resid=+5.6407 MADsig=1.9368 satbit=0.95 missing_pairs=78
+1083 sub12 f213: n_det=19 sources=19 med_resid=+2.2351 MADsig=2.8770 satbit=0.95 missing_pairs=80
+1083 sub13 f062: n_det=48 sources=48 med_resid=+4.7344 MADsig=2.5504 satbit=0.98 missing_pairs=136
+1083 sub13 f106: n_det=52 sources=52 med_resid=+5.8242 MADsig=1.2451 satbit=1.00 missing_pairs=136
+1083 sub13 f158: n_det=53 sources=53 med_resid=+5.5370 MADsig=1.1855 satbit=1.00 missing_pairs=133
+1083 sub13 f213: n_det=62 sources=62 med_resid=+2.9451 MADsig=2.9437 satbit=1.00 missing_pairs=128
+1083 sub14 f062: n_det=26 sources=26 med_resid=+3.7647 MADsig=5.0372 satbit=1.00 missing_pairs=129
+1083 sub14 f106: n_det=32 sources=32 med_resid=+6.0986 MADsig=0.7953 satbit=1.00 missing_pairs=121
+1083 sub14 f158: n_det=30 sources=30 med_resid=+5.6933 MADsig=1.0420 satbit=1.00 missing_pairs=123
+1083 sub14 f213: n_det=39 sources=39 med_resid=+4.5484 MADsig=1.6057 satbit=1.00 missing_pairs=119
+1083 sub15 f062: n_det=18 sources=18 med_resid=+3.6528 MADsig=4.0691 satbit=0.94 missing_pairs=88
+1083 sub15 f106: n_det=24 sources=24 med_resid=+6.0584 MADsig=1.6254 satbit=1.00 missing_pairs=84
+1083 sub15 f158: n_det=23 sources=23 med_resid=+5.6006 MADsig=1.5680 satbit=1.00 missing_pairs=87
+1083 sub15 f213: n_det=31 sources=31 med_resid=+3.9837 MADsig=2.3492 satbit=1.00 missing_pairs=80
+1083 sub16 f062: n_det=26 sources=26 med_resid=+5.7280 MADsig=4.2246 satbit=0.96 missing_pairs=83
+1083 sub16 f106: n_det=35 sources=35 med_resid=+6.4660 MADsig=1.0711 satbit=1.00 missing_pairs=77
+1083 sub16 f158: n_det=37 sources=37 med_resid=+6.3674 MADsig=1.0100 satbit=1.00 missing_pairs=74
+1083 sub16 f213: n_det=43 sources=43 med_resid=+2.9801 MADsig=3.2414 satbit=1.00 missing_pairs=69
+-- onset (median resid by filter x G bin) --
+f062 G<13: n=661 med_resid=+4.5926 frac_outlier=0.272
+f062 G[13,15): n=2555 med_resid=-0.0137 frac_outlier=0.000
+f062 G[15,16.5): n=5107 med_resid=-0.0200 frac_outlier=0.000
+f062 G[16.5,19]: n=20116 med_resid=-0.0171 frac_outlier=0.000
+f087 G<13: n=450 med_resid=+4.1899 frac_outlier=0.182
+f087 G[13,15): n=1794 med_resid=+0.0012 frac_outlier=0.000
+f087 G[15,16.5): n=3507 med_resid=-0.0009 frac_outlier=0.000
+f087 G[16.5,19]: n=15032 med_resid=-0.0048 frac_outlier=0.000
+f106 G<13: n=830 med_resid=+5.7894 frac_outlier=0.317
+f106 G[13,15): n=2542 med_resid=+0.0280 frac_outlier=0.000
+f106 G[15,16.5): n=4389 med_resid=+0.0017 frac_outlier=0.000
+f106 G[16.5,19]: n=17166 med_resid=-0.0077 frac_outlier=0.000
+f129 G<13: n=439 med_resid=+5.3578 frac_outlier=0.251
+f129 G[13,15): n=1757 med_resid=+0.0176 frac_outlier=0.000
+f129 G[15,16.5): n=3382 med_resid=-0.0004 frac_outlier=0.000
+f129 G[16.5,19]: n=13020 med_resid=-0.0065 frac_outlier=0.000
+f146 G[16.5,19]: n=1 med_resid=+0.0000 frac_outlier=0.000
+f158 G<13: n=883 med_resid=+5.4806 frac_outlier=0.342
+f158 G[13,15): n=2594 med_resid=+0.0664 frac_outlier=0.000
+f158 G[15,16.5): n=4566 med_resid=+0.0071 frac_outlier=0.000
+f158 G[16.5,19]: n=18104 med_resid=-0.0158 frac_outlier=0.000
+f184 G<13: n=559 med_resid=+2.5543 frac_outlier=0.211
+f184 G[13,15): n=1806 med_resid=+0.0402 frac_outlier=0.000
+f184 G[15,16.5): n=3493 med_resid=+0.0145 frac_outlier=0.000
+f184 G[16.5,19]: n=15078 med_resid=+0.0006 frac_outlier=0.000
+f213 G<13: n=996 med_resid=+2.5362 frac_outlier=0.329
+f213 G[13,15): n=2610 med_resid=+0.0260 frac_outlier=0.000
+f213 G[15,16.5): n=5109 med_resid=-0.0114 frac_outlier=0.000
+f213 G[16.5,19]: n=20001 med_resid=-0.0230 frac_outlier=0.000
+-- controls C1 --
+fit_sample: n=22248 loss=1551 excess=271 med_resid=-0.0048
+G13_15: n=15658 loss=1605 excess=13 med_resid=+0.0278
+G15_16.5: n=29553 loss=1553 excess=360 med_resid=-0.0015
+-- planted gate (frac recovered as FLUX-LOSS, resid gates only) --
+f062: delta=0.0: 0.062, delta=0.15: 0.182, delta=0.3: 0.889, delta=0.6: 1.000
+f087: delta=0.0: 0.103, delta=0.15: 0.162, delta=0.3: 0.982, delta=0.6: 1.000
+f106: delta=0.0: 0.067, delta=0.15: 0.151, delta=0.3: 0.991, delta=0.6: 1.000
+f129: delta=0.0: 0.087, delta=0.15: 0.193, delta=0.3: 0.982, delta=0.6: 1.000
+f158: delta=0.0: 0.035, delta=0.15: 0.110, delta=0.3: 0.849, delta=0.6: 0.998
+f184: delta=0.0: 0.024, delta=0.15: 0.114, delta=0.3: 0.674, delta=0.6: 0.996
+f213: delta=0.0: 0.001, delta=0.15: 0.038, delta=0.3: 0.459, delta=0.6: 0.995
+-- C4 split by subfield parity (pooled-fit evaluation; see RULES A1.6) --
+subfield parity 0: fit-sample star-subfield residuals n=103188 median=-0.0230 MADsig=0.0875
+subfield parity 1: fit-sample star-subfield residuals n=98385 median=-0.0216 MADsig=0.0832
+outlier gate rows: 1383
+
+
+### pixel_rows.csv
+prog,subfield,exp,filt,det,n_ctrl_used,kind,source_id,phot_g_mean_mag,resid_mag,x_psf,y_psf,cat_flux,fit_status,wing_flux,log10_wing_cat,n_sat_r3,n_sat_r10,nbins
+1020,0,r0102001002001002001_0001,f087,wfi04,6,subsample_bright,4413881338266198784,12.65764,-0.3804011585856397,768.283203125,482.402099609375,78240912.0,FAIL n_annuli=2,,,29.0,241.0,2
+1020,0,r0102001002001002001_0001,f087,wfi13,6,subsample_bright,6335437023456837888,12.1538925,2.598355389095828,2467.421875,3604.345703125,437758.90625,OK,4778708.166635562,1.0380755185682629,26.0,174.0,8
+1020,6,r0102003002001002001_0001,f062,wfi16,0,subsample_bright,624416746518413312,12.248782,1.2273460690600064,1659.868408203125,2212.063232421875,45241828.0,NOT_MEASURED n_ctrl<3,,,,,0
+1020,8,r0102003003001001001_0001,f213,wfi07,6,subsample_bright,694491749293767040,12.12834,0.0305426283442393,2483.047119140625,3309.03564453125,43507.8125,OK,191106.273246226,0.6427076951789147,0.0,0.0,12
+1020,8,r0102003003001001001_0001,f213,wfi14,6,subsample_bright,694033695325029760,12.208822,-0.0213382996203286,2739.824951171875,1933.985107421875,16084523.0,OK,15952624.495019851,-0.003576043500496,28.0,88.0,10
+1020,8,r0102003003001004001_0001,f129,wfi16,1,subsample_bright,694027961545486336,8.6993,6.841399687887231,1800.4986572265625,1468.5284423828125,1613446.875,NOT_MEASURED n_ctrl<3,,,,,0
+1020,8,r0102003003001007001_0001,f087,wfi06,3,subsample_bright,694100735471112320,12.789846,6.986563584659281,2006.5987548828125,793.5817260742188,43606.45703125,OK,1662510.7528785446,1.5812136607012484,18.0,133.0,12
+1020,12,r0102003005001002001_0001,f062,wfi04,1,FLUX-LOSS-OUTLIER,6797383128629197952,11.267369,9.761351796005872,1314.454833984375,2539.61669921875,10384.734375,NOT_MEASURED n_ctrl<3,,,,,0
+1020,12,r0102003005001002001_0001,f062,wfi08,0,FLUX-LOSS-OUTLIER,6797391031369010944,12.905066,9.769934160391056,398.64404296875,761.4788818359375,3122.825439453125,NOT_MEASURED n_ctrl<3,,,,,0
+1020,12,r0102003005001003001_0001,f106,wfi10,1,subsample_bright,6797448068534802560,12.391213,3.651694472609423,633.6443481445312,615.4619750976562,50438.453125,NOT_MEASURED n_ctrl<3,,,,,0
+1020,14,r0102003006001005001_0001,f158,wfi05,3,subsample_bright,2621418789304622208,12.63416,0.7114270599634409,219.8936767578125,2936.70166015625,7239975.5,OK,15660794.212098932,0.3350766862778433,29.0,95.0,9
+1020,16,r0102003007001001001_0001,f213,wfi11,6,subsample_bright,1703043700681153792,12.457672,0.9742598129030108,1088.7530517578125,2036.3994140625,7090513.0,OK,33799980.842424326,0.678238796512516,29.0,114.0,9
+1020,16,r0102003007001005001_0001,f158,wfi16,2,subsample_bright,1702982849584474112,12.6839485,-0.013510908799418,2386.63427734375,2514.938720703125,25471034.0,NOT_MEASURED n_ctrl<3,,,,,0
+1020,16,r0102003007001007001_0001,f087,wfi05,1,subsample_bright,1703136502038414976,11.6868725,0.1021136646240119,2320.5185546875,1524.5694580078125,90153528.0,NOT_MEASURED n_ctrl<3,,,,,0
+1020,28,r0102005013001001001_0001,f158,wfi16,6,subsample_bright,6786383957900469504,12.888317,0.4526049828986149,171.9821319580078,3068.7138671875,7920732.0,OK,19246255.17778277,0.3855809205460213,27.0,62.0,11
+1020,34,r0102005019001001001_0001,f184,wfi10,6,subsample_bright,6565931906595398016,12.998323,0.9116950475345168,369.9256286621094,12.363906860351562,5663923.0,OK,24901132.424524065,0.6431017573128464,25.0,66.0,10
+1020,18,r0102005028001001001_0001,f087,wfi11,4,subsample_bright,6909512007326720512,11.901946,0.95858818140859,2270.874755859375,831.7015380859375,33512244.0,OK,57389569.67334816,0.2336294588419035,29.0,93.0,10
+1020,24,r0102005031001001001_0001,f087,wfi02,4,subsample_bright,6829387644368965120,12.307291,3.237473692079737,3178.5078125,3149.026611328125,57467632.0,OK,41505476.24449754,-0.141317900617257,26.0,73.0,10
+1020,26,r0102005032001001001_0001,f087,wfi05,3,FLUX-LOSS-OUTLIER,6815136977240773120,9.3897505,9.675788796104944,801.4959106445312,2332.540283203125,59581.5859375,OK,7017310.627754859,2.07105864235601,0.0,47.0,12
+1020,20,r0102005046001001001_0001,f213,wfi10,6,subsample_bright,6895039827261096064,11.91319,0.114170587690717,1548.6119384765625,245.69346618652344,30088710.0,OK,29608901.949990183,-0.00698126671451,29.0,116.0,9
+1020,20,r0102005049001001001_0001,f062,wfi14,4,FLUX-LOSS-OUTLIER,6895044289731821568,12.94257,9.900574180217852,2015.50537109375,3006.594970703125,2462.527099609375,OK,152813.0757785104,1.79277949864997,0.0,0.0,12
+1020,22,r0102005050001001001_0001,f062,wfi12,5,FLUX-LOSS-OUTLIER,6836258011494645632,8.324864,9.926968090247996,1744.5914306640625,3690.2958984375,287866.625,OK,36130137.8403796,2.098678302370088,26.0,181.0,6
+1020,28,r0102005053001001001_0001,f062,wfi05,4,FLUX-LOSS-OUTLIER,6785645807641107712,12.957727,10.138654531884605,2694.451171875,1704.45751953125,2203.630615234375,OK,163592.7514396151,1.8706252593607493,0.0,0.0,12
+1083,0,r0108301002001001001_0001,f106,wfi07,3,subsample_bright,6854416927066618624,10.825522,7.313535918397321,591.3414306640625,3250.681640625,204559.171875,OK,7545221.689574559,1.5668530476515885,16.0,121.0,11
+1083,0,r0108301003001001001_0001,f158,wfi14,2,subsample_bright,6866460938779781504,12.2499275,2.690699245561115,8.946393966674805,2666.973876953125,2663511.25,NOT_MEASURED n_ctrl<3,,,,,0
+1083,0,r0108301003001001001_0001,f158,wfi17,2,subsample_bright,6866366350717530496,10.979946,5.706929457420587,1646.6630859375,4028.73876953125,4817472.5,NOT_MEASURED n_ctrl<3,,,,,0
+1083,9,r0108303005001001005_0001,f213,wfi13,4,subsample_bright,3017389214659436032,12.800213,0.9494960354539508,3731.609130859375,3031.361083984375,65342516.0,OK,64323988.64705232,-0.006822886267604,30.0,131.0,9
+1083,13,r0108303005001001007_0001,f213,wfi16,4,subsample_bright,3017273731578881664,11.518723,1.0923285847171351,491.3232421875,2132.058349609375,6319817.5,OK,28186295.58616912,0.6493334648475456,27.0,124.0,8
+1083,5,r0108303005001003003_0001,f106,wfi04,2,subsample_bright,3209596040594534272,12.892341,2.034328888448645,3718.521484375,1200.4530029296875,64917472.0,NOT_MEASURED n_ctrl<3,,,,,0
+1083,15,r0108303005001004001_0001,f158,wfi14,2,subsample_bright,3017142236848760064,12.984108,0.8491743104674736,2665.40185546875,1783.18896484375,26237224.0,NOT_MEASURED n_ctrl<3,,,,,0
+
+
+### load_log.txt
+load1=9.44 before .venv/bin/python code/muse_eclipticbrightflux/00_audit.py
+load1=5.28 before .venv/bin/python code/muse_eclipticbrightflux/00b_gaia_extra.py
+load1=8.87 before .venv/bin/python code/muse_eclipticbrightflux/01_match.py
+load1=15.01 before .venv/bin/python code/muse_eclipticbrightflux/01_match.py
+load1=9.74 before .venv/bin/python code/muse_eclipticbrightflux/02_predict.py
+load1=11.51 before .venv/bin/python code/muse_eclipticbrightflux/03_summary.py
+load1=11.75 before .venv/bin/python code/muse_eclipticbrightflux/04_pixel.py
+load1=8.88 before .venv/bin/python code/muse_eclipticbrightflux/05_figures.py
+load1=8.97 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=9.54 before .venv/bin/python code/muse_eclipticbrightflux/02_predict.py
+load1=7.08 before .venv/bin/python code/muse_eclipticbrightflux/03_summary.py
+load1=7.08 before .venv/bin/python code/muse_eclipticbrightflux/04_pixel.py
+load1=6.30 before .venv/bin/python code/muse_eclipticbrightflux/05_figures.py
+load1=6.36 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=7.58 before .venv/bin/python code/muse_eclipticbrightflux/02b_control_clean.py
+load1=9.31 before .venv/bin/python code/muse_eclipticbrightflux/05_figures.py
+load1=9.53 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=9.48 before .venv/bin/python code/muse_eclipticbrightflux/05_figures.py
+load1=9.20 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=8.79 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=8.57 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py
+load1=8.78 before .venv/bin/python code/muse_eclipticbrightflux/06_entry.py

@@ -1,0 +1,447 @@
+### audit.json (exposure/header/counts summary)
+{
+ "exposure": "r0102601001001001001_0001",
+ "header": {
+  "roman.meta.exposure.start_time": "2026-10-23T04:04:00.853",
+  "roman.meta.exposure.end_time": "2026-10-23T04:05:45.215",
+  "roman.meta.exposure.exposure_time": "101.19905",
+  "roman.meta.visit.nexposures": "1",
+  "roman.meta.program.title": "CAR-174: Dark Attenuation",
+  "roman.meta.pointing.target_ra": "282.25000004483144",
+  "roman.meta.pointing.target_dec": "38.33333510364032",
+  "roman.meta.instrument.optical_element": "F146"
+ },
+ "n_det_files": 18,
+ "slim_raw_row_counts": {
+  "1": 9469,
+  "2": 8917,
+  "3": 8817,
+  "4": 9145,
+  "5": 8926,
+  "6": 9379,
+  "7": 9466,
+  "8": 8480,
+  "9": 8462,
+  "10": 9570,
+  "11": 8699,
+  "12": 8731,
+  "13": 9159,
+  "14": 8611,
+  "15": 8506,
+  "16": 8645,
+  "17": 9060,
+  "18": 8753
+ },
+ "summary_numbers": [
+  "primary rows: 10183",
+  "crowded rows: 218",
+  "",
+  "single exposure r0102601001001001001_0001: n=10183 n_exp=1 fwhm_med=0.4825 mag_med=19.77 median_nn_loose=2.639",
+  "",
+  "F146 detectors=18 A_fwhm med=0.0437 noise=0.0393 sig=0.0180 | A_e med=0.0128 noise=0.0103 sig=0.0077 | df_range med=0.1548",
+  "",
+  "C1 median r_df=0.105 r_de=0.306 (n_det=18)",
+  "C2 median r_df=0.068 r_de=0.151 (n_det=18)",
+  "outlier bins passing frozen gate: 0",
+  "image_flags bits >0.5% of primary: b1=0.148, b2=0.999, b4=0.018, b11=0.144, b12=0.368, b19=0.022, b30=0.222",
+  "OTHER_BAD_PIXEL (bit30) fraction: 0.2221"
+ ],
+ "n_detectors_measured": 18,
+ "detectors_below_thresholds": [],
+ "n_outlier_bins": 0
+}
+
+### inventory.json (bucket listing: one exposure, 18 detector files, header metadata)
+{
+ "version": 1,
+ "list_seconds": 0.3,
+ "filt_cat_counts": {
+  "f146": 198
+ },
+ "exposure_ids": [
+  "r0102601001001001001_0001"
+ ],
+ "keys": {
+  "1": "roman/public/1026/L4/r0102601001001001001_0001_wfi01_f146_cat.parquet",
+  "2": "roman/public/1026/L4/r0102601001001001001_0001_wfi02_f146_cat.parquet",
+  "3": "roman/public/1026/L4/r0102601001001001001_0001_wfi03_f146_cat.parquet",
+  "4": "roman/public/1026/L4/r0102601001001001001_0001_wfi04_f146_cat.parquet",
+  "5": "roman/public/1026/L4/r0102601001001001001_0001_wfi05_f146_cat.parquet",
+  "6": "roman/public/1026/L4/r0102601001001001001_0001_wfi06_f146_cat.parquet",
+  "7": "roman/public/1026/L4/r0102601001001001001_0001_wfi07_f146_cat.parquet",
+  "8": "roman/public/1026/L4/r0102601001001001001_0001_wfi08_f146_cat.parquet",
+  "9": "roman/public/1026/L4/r0102601001001001001_0001_wfi09_f146_cat.parquet",
+  "10": "roman/public/1026/L4/r0102601001001001001_0001_wfi10_f146_cat.parquet",
+  "11": "roman/public/1026/L4/r0102601001001001001_0001_wfi11_f146_cat.parquet",
+  "12": "roman/public/1026/L4/r0102601001001001001_0001_wfi12_f146_cat.parquet",
+  "13": "roman/public/1026/L4/r0102601001001001001_0001_wfi13_f146_cat.parquet",
+  "14": "roman/public/1026/L4/r0102601001001001001_0001_wfi14_f146_cat.parquet",
+  "15": "roman/public/1026/L4/r0102601001001001001_0001_wfi15_f146_cat.parquet",
+  "16": "roman/public/1026/L4/r0102601001001001001_0001_wfi16_f146_cat.parquet",
+  "17": "roman/public/1026/L4/r0102601001001001001_0001_wfi17_f146_cat.parquet",
+  "18": "roman/public/1026/L4/r0102601001001001001_0001_wfi18_f146_cat.parquet"
+ },
+ "key_sizes": {
+  "1": 4246650,
+  "2": 4005838,
+  "3": 3963226,
+  "4": 4104937,
+  "5": 4008858,
+  "6": 4207511,
+  "7": 4245447,
+  "8": 3813445,
+  "9": 3807186,
+  "10": 4293575,
+  "11": 3911905,
+  "12": 3924452,
+  "13": 4112558,
+  "14": 3872839,
+  "15": 3826061,
+  "16": 3886205,
+  "17": 4068323,
+  "18": 3937067
+ },
+ "exposure": "r0102601001001001001_0001",
+ "filt": "F146",
+ "n_det_files": 18,
+ "note": "Program 1026 has exactly one exposure; all maps are single-epoch (101.2 s).",
+ "header_wfi01": {
+  "roman.meta.exposure.start_time": "2026-10-23T04:04:00.853",
+  "roman.meta.exposure.end_time": "2026-10-23T04:05:45.215",
+  "roman.meta.exposure.exposure_time": "101.19905",
+  "roman.meta.visit.nexposures": "1",
+  "roman.meta.program.title": "CAR-174: Dark Attenuation",
+  "roman.meta.pointing.target_ra": "282.25000004483144",
+  "roman.meta.pointing.target_dec": "38.33333510364032",
+  "roman.meta.instrument.optical_element": "F146"
+ },
+ "slim_row_counts_raw_total": {
+  "1": 9469,
+  "2": 8917,
+  "3": 8817,
+  "4": 9145,
+  "5": 8926,
+  "6": 9379,
+  "7": 9466,
+  "8": 8480,
+  "9": 8462,
+  "10": 9570,
+  "11": 8699,
+  "12": 8731,
+  "13": 9159,
+  "14": 8611,
+  "15": 8506,
+  "16": 8645,
+  "17": 9060,
+  "18": 8753
+ }
+}
+
+### fetch_log.txt
+listing done in 0s; filt counts {'f146': 198}; per-detector F146 exposure ids ['r0102601001001001001_0001']; detector files 18
+header (first file, det 1): {'roman.meta.exposure.start_time': '2026-10-23T04:04:00.853', 'roman.meta.exposure.end_time': '2026-10-23T04:05:45.215', 'roman.meta.exposure.exposure_time': '101.19905', 'roman.meta.visit.nexposures': '1', 'roman.meta.program.title': 'CAR-174: Dark Attenuation', 'roman.meta.pointing.target_ra': '282.25000004483144', 'roman.meta.pointing.target_dec': '38.33333510364032', 'roman.meta.instrument.optical_element': 'F146'}
+det 01: raw rows 9469 slim rows 910
+det 02: raw rows 8917 slim rows 874
+det 03: raw rows 8817 slim rows 867
+det 04: raw rows 9145 slim rows 958
+det 05: raw rows 8926 slim rows 923
+det 06: raw rows 9379 slim rows 871
+det 07: raw rows 9466 slim rows 905
+det 08: raw rows 8480 slim rows 958
+det 09: raw rows 8462 slim rows 856
+det 10: raw rows 9570 slim rows 937
+det 11: raw rows 8699 slim rows 848
+det 12: raw rows 8731 slim rows 861
+det 13: raw rows 9159 slim rows 894
+det 14: raw rows 8611 slim rows 817
+det 15: raw rows 8506 slim rows 817
+det 16: raw rows 8645 slim rows 884
+det 17: raw rows 9060 slim rows 899
+det 18: raw rows 8753 slim rows 859
+FETCH_DONE ok=18 skip=0 err=0 elapsed=22s
+
+
+### load_log.txt
+slim files=18 rows=15938
+primary rows=10183 crowded rows=218 loose rows=10401
+primary rows total: 10183
+
+
+### summary_numbers.txt
+primary rows: 10183
+crowded rows: 218
+
+single exposure r0102601001001001001_0001: n=10183 n_exp=1 fwhm_med=0.4825 mag_med=19.77 median_nn_loose=2.639
+
+F146 detectors=18 A_fwhm med=0.0437 noise=0.0393 sig=0.0180 | A_e med=0.0128 noise=0.0103 sig=0.0077 | df_range med=0.1548
+
+C1 median r_df=0.105 r_de=0.306 (n_det=18)
+C2 median r_df=0.068 r_de=0.151 (n_det=18)
+outlier bins passing frozen gate: 0
+image_flags bits >0.5% of primary: b1=0.148, b2=0.999, b4=0.018, b11=0.144, b12=0.368, b19=0.022, b30=0.222
+OTHER_BAD_PIXEL (bit30) fraction: 0.2221
+
+
+### crowding_strata.csv (nn_distance strata, loose mag/S-N sample)
+filt,n_loose,median_nn,nn_0_03,nn_03_1,nn_1_2,nn_2_5,nn_gt5
+F146,10401,2.63865065574646,0,218,2513,7293,377
+
+
+### amplitudes.csv (primary isolated, per detector, 4x4 bins n>=20, single exposure)
+filt,det,nbins,nrows,A_fwhm,A_fwhm_noise,A_fwhm_noise95,A_fwhm_sig,A_semi,A_e,A_e_noise,A_e_noise95,A_e_sig,df_range,absde_range,med_abs_df,fwhm_det,e_det_abs
+F146,1,16,568,0.028237106911824246,0.03691894029159744,0.04801396021636712,0.0,0.0262251847279179,0.009862410489446192,0.010713016538372897,0.012863674379754405,0.0,0.09281452669320298,0.020036632526251243,0.02260764873480002,0.46670597791671753,0.01418250891505994
+F146,2,16,549,0.035616468721098145,0.039713924878877094,0.05198093701690235,0.0,0.0388306940386201,0.009563478663885022,0.009012948882888047,0.010978992893780272,0.003197948809632691,0.1564368644058438,0.016918230005641396,0.026197262111765183,0.47227397561073303,0.03887309429018056
+F146,3,16,549,0.04415392219500225,0.04092541895668131,0.053853591823123034,0.016573440452194062,0.05267707138908716,0.009851594063605949,0.011063900936333134,0.013319554493454127,0.0,0.12963560614858155,0.015537564915464463,0.044339906979780006,0.4693838655948639,0.034579534903309304
+F146,4,16,615,0.04330178248961593,0.03857734058052257,0.0501486993104521,0.019668074651891455,0.04701597509744162,0.009106790321683472,0.009413297183544568,0.011390039404557597,0.0,0.14241430779585332,0.01942158856701224,0.026465528199730987,0.49163785576820374,0.01597115335198092
+F146,5,16,576,0.04271299235244967,0.039800700797387886,0.05222327313950598,0.01550173963583544,0.04690663635034132,0.014804694986806392,0.01001437856507666,0.012174157818789064,0.010903724850146552,0.17686812474778363,0.019708378243471356,0.029375574653114987,0.48409387469291687,0.029314885397456674
+F146,6,16,550,0.03658105256978331,0.03758080272589961,0.04984405154376839,0.0,0.044237109619992374,0.00946236583025234,0.010335662359539022,0.012579489033539266,0.0,0.14798334325397502,0.02243389626897479,0.015993349021376134,0.4801007807254791,0.0454296244084453
+F146,7,16,585,0.047337335081037005,0.03609711644743739,0.04709563922795166,0.030623871028243987,0.05227930997180252,0.016766592988072752,0.012156292276786345,0.014715622648285333,0.011547432550529795,0.17985030931092139,0.028637693510896095,0.017659158684688144,0.4931565821170807,0.016977113309370462
+F146,8,16,599,0.03539551460011384,0.03598738958108279,0.046961704818739174,0.0,0.044881403950397795,0.018126629210238335,0.010402856483594076,0.012688006659171502,0.014844368073690788,0.1203079475206325,0.030209138393587433,0.02659332718278192,0.48635613918304443,0.04088572580382509
+F146,9,15,558,0.060176517270481254,0.04050944208761823,0.05359090032233926,0.044499419463116974,0.06286184101311465,0.011072939883306878,0.009459486399940249,0.01155520820045965,0.005755702798848598,0.1936334975930302,0.014115556145889526,0.03932150641098007,0.4963071346282959,0.05302746105995445
+F146,10,16,646,0.0341174742646555,0.03478530888679405,0.045340654345223885,0.0,0.03468927927979518,0.015303810747043699,0.009846648430727049,0.011905420106511175,0.011715380406243356,0.12206636435053039,0.029491647622109818,0.02695241270019008,0.4748138189315796,0.020026772426761614
+F146,11,16,511,0.046816187880857944,0.03850366893215529,0.04996304610740955,0.02663123967183597,0.05306377823042033,0.012861360867786512,0.010174888228924867,0.012390698449278639,0.00786678161005607,0.15326242830961181,0.019232547452393726,0.034778321753435454,0.47139814496040344,0.02917222158712705
+F146,12,16,537,0.05225319681856812,0.042381163121164925,0.055205142544528435,0.030565234994307296,0.050756838482719634,0.010384453140275694,0.009646716445845218,0.011654575836407664,0.003844181165871494,0.18082275219748506,0.01378348479299472,0.04275050021877694,0.47391778230667114,0.029222014314709877
+F146,13,16,587,0.03495442336830575,0.039514344107672544,0.05114768976501113,0.0,0.03956019033163208,0.016006047794715636,0.01068474410150641,0.012974863441133203,0.011917626000678376,0.10429407260436699,0.02675461211222402,0.029966500112303167,0.4851033687591553,0.03223729565990233
+F146,14,15,490,0.038098795146978566,0.04153897908111692,0.054725006447052554,0.0,0.03991280706112618,0.010687065912928251,0.009810047664505404,0.011933594280153989,0.00423985172469569,0.18617169791150662,0.016098387394518097,0.020602474738484648,0.48117953538894653,0.027087599337151828
+F146,15,16,539,0.04451455745723746,0.04003052210148502,0.05248603498673106,0.019470570764520856,0.05304226739721795,0.012759758670984653,0.010310542836098419,0.012460284206354649,0.007516924089462897,0.17048354811805705,0.019138336711521438,0.02798332677466394,0.47764578461647034,0.040426503225031045
+F146,16,16,587,0.04439002133191819,0.0371789447715692,0.04851909764521626,0.024252836112932413,0.047850388633719,0.015606547319868231,0.011959699640877543,0.014512461029491363,0.010026460180306899,0.14335932582945798,0.03419193970666631,0.032786249505560514,0.4922204315662384,0.006863481140160605
+F146,17,16,569,0.04740017202450669,0.041350001985086315,0.05369481049267718,0.023172260221786412,0.05234703065913781,0.018383519466952276,0.011880803934598961,0.014396791849314904,0.014028552521890173,0.16174005498022936,0.03543531743713795,0.039911271351738956,0.500728964805603,0.025421741519381116
+F146,18,16,533,0.052444541513267814,0.03908709361100895,0.050754537423112894,0.03496611284631299,0.055613736772052245,0.01534751810412109,0.011024296656697071,0.013432143949059032,0.010677602501566649,0.18526446000072,0.023838997974587134,0.03885689052616307,0.49423161149024963,0.04703794845727316
+
+
+### crowded_amplitudes.csv (C5 crowded stratum 0.3<nn<=1 arcsec, comparison only)
+(no crowded detector reaches frozen thresholds)
+
+### structure_scales.csv
+filt,quantity,grid,n_dets_qual,structure_scale,rho
+F146,df,4,16,<=1024,;-0.023;0.013;0.033;0.000
+F146,de,4,16,1690,;0.616;0.438;0.248;0.000
+
+
+### controls.csv (C1 within-exposure random split-half, C2 bright/faint, per detector)
+filt,control,det,nbins,r_df,r_de,madiff_df,madiff_de
+F146,C1_random_split_half,1,15,0.4081473996924952,-0.13749601766525832,0.03960136408214173,0.018200771639813602
+F146,C1_random_split_half,2,15,0.2572071480027617,0.17219469757674918,0.07296733711388706,0.012924564899292631
+F146,C1_random_split_half,3,15,0.09461180897119502,0.07286644767969058,0.07443439831938077,0.014933696053920347
+F146,C1_random_split_half,4,16,0.2042185861113222,0.17319165586251717,0.0545906984996753,0.017152192522538426
+F146,C1_random_split_half,5,15,0.4691076966162545,0.6552474453131413,0.05161666254706884,0.013099206152404603
+F146,C1_random_split_half,6,16,0.11451568459050737,-0.26225841323735277,0.05164864118453269,0.016449373244223436
+F146,C1_random_split_half,7,16,-0.058627823631959786,0.2884347897850782,0.07829237238125747,0.018453243034358798
+F146,C1_random_split_half,8,16,0.04458269948294199,0.607018181094849,0.0482269144142764,0.014588075123206522
+F146,C1_random_split_half,9,15,0.5006117407308047,0.17350863187026747,0.041682509368711464,0.014123147097777154
+F146,C1_random_split_half,10,16,-0.17154724716016234,0.4300136631113586,0.06401714073241281,0.012177757903408293
+F146,C1_random_split_half,11,16,-0.021607778206954385,0.2325684920996725,0.05289882463704593,0.014477219885802336
+F146,C1_random_split_half,12,16,0.14325132694997178,-0.0014123896116279573,0.0681892143159979,0.014533808408757426
+F146,C1_random_split_half,13,16,-0.05069321072754198,0.456296719129571,0.05841434253989958,0.020497296255364724
+F146,C1_random_split_half,14,14,0.2284473317608574,0.3226340405222466,0.05338577328238232,0.015119651438697992
+F146,C1_random_split_half,15,15,-0.3091607042204192,0.3256016989157366,0.08852232024280325,0.01445177655749475
+F146,C1_random_split_half,16,16,-0.1226073944522559,0.401202476761527,0.05625021456236513,0.019523673647657017
+F146,C1_random_split_half,17,16,-0.1228134360908335,0.6457937235121604,0.04398954009111948,0.013394474494847416
+F146,C1_random_split_half,18,15,0.27320455650889236,0.4436227033968249,0.03816391929381576,0.012580173322458883
+F146,C2_bright_faint,1,12,-0.12842092370690306,-0.1080465014493174,0.3533104994401679,0.022370247390945397
+F146,C2_bright_faint,2,13,0.6084727814548634,-0.05213030221917754,0.35588618835815367,0.022407129763609337
+F146,C2_bright_faint,3,13,0.5248583777917488,-0.27004418154210974,0.3428315046137727,0.03290291392711772
+F146,C2_bright_faint,4,15,0.23969520572603675,0.1624042248340947,0.2761667853474792,0.020592933731928185
+F146,C2_bright_faint,5,13,0.03833240421158821,0.27114579352932733,0.28660870089842116,0.019738115081262664
+F146,C2_bright_faint,6,11,-0.42261305623444495,-0.2834763863714151,0.32668202364206134,0.019955986080615416
+F146,C2_bright_faint,7,12,-0.0350134781179953,-0.2684717198532547,0.28461190025930666,0.045071228057267015
+F146,C2_bright_faint,8,13,-0.5393254818789763,0.4932753807744058,0.31304108900055416,0.030622955759125464
+F146,C2_bright_faint,9,12,-0.3610656260962957,0.23307152934668302,0.3063490884451518,0.033043098648603636
+F146,C2_bright_faint,10,11,0.5552487456807166,0.29030033109898357,0.3385135852706999,0.02909055803926309
+F146,C2_bright_faint,11,9,0.39634725904233425,0.21482903072229076,0.31015653108706137,0.021853618886723023
+F146,C2_bright_faint,12,12,-0.11810680663902016,0.1028423879536161,0.33947813117334236,0.026574561858579242
+F146,C2_bright_faint,13,12,0.09730007747090338,0.13993886733481828,0.287536427879495,0.017416387122095936
+F146,C2_bright_faint,14,9,-0.3488616685114213,-0.2467852361323613,0.2826728667052404,0.027551385553116117
+F146,C2_bright_faint,15,9,-0.6643151963220232,0.2114818541571155,0.3401107983567616,0.023123958451950154
+F146,C2_bright_faint,16,14,0.36386262806892683,-0.24011568133906946,0.30142618658058706,0.04996011700402436
+F146,C2_bright_faint,17,13,0.20968505790071512,0.18432528963084993,0.3243544274987805,0.03131679289283647
+F146,C2_bright_faint,18,9,0.4404663979205995,0.23478202990586555,0.25223399103491084,0.025818481194219794
+
+
+### controls_pooled.csv (C1-C4 pooled, scramble x10, planted slopes)
+control,stat,value
+C1_random_split_half,median_r_df,0.1045637467808512
+C1_random_split_half,median_r_de,0.3055344151536624
+C1_random_split_half,median_madiff_df,0.053988235891028816
+C1_random_split_half,median_madiff_de,0.014560941765981973
+C2_bright_faint,median_r_df,0.0678162408412458
+C2_bright_faint,median_r_de,0.1511715460844565
+C2_bright_faint,median_madiff_df,0.31159881004380774
+C2_bright_faint,median_madiff_de,0.026196521526399518
+C3_scramble_F146,median_A_fwhm_scramble,0.04221991341499877
+C3_scramble_F146,sd_A_fwhm_scramble,0.0021044870150818797
+C3_scramble_F146,median_A_e_scramble,0.009586108645608092
+C3_scramble_F146,sd_A_e_scramble,0.00035473693627661166
+C4_planted,slope_df_F146,0.6643322213495829
+C4_planted,rms_df_F146,0.0440426859596496
+C4_planted,slope_de1_F146,0.7776997147545913
+C4_planted,slope_de2_F146,0.9687561188033844
+C4_planted,rms_de_F146,0.013949559646554557
+
+
+### detector_reference.csv
+filt,det,n_det_total,fwhm_det,semi_det,e1p_det,e2p_det,e1s_det,e2s_det,mad_fwhm,mad_semi,mad_e1p,mad_e2p,n_exp_det
+F146,1,568,0.46670598,0.20432091,-0.011164426440728788,-0.008746378757823753,-0.006764908978205764,-0.002010079551171564,0.08317250638604164,0.0389927418038249,0.03459567380881751,0.037597435141181995,1
+F146,2,549,0.47227398,0.20799705,-0.027480347935683515,-0.027494507397424723,-0.017556933097009505,0.023785394031277034,0.08917843043804168,0.0422554559469223,0.03054012141601576,0.029930600177971403,1
+F146,3,549,0.46938387,0.20656931,-0.02932156008658193,-0.01833003950399867,-0.022337663171249047,-0.0009371312616602606,0.0914429519355297,0.04400129063129425,0.03884748576979362,0.03474063075288509,1
+F146,4,615,0.49163786,0.21616364,-0.011851640948532182,0.010705902400992012,0.0074588712453095155,-0.017745447215863755,0.0955078764975071,0.04421845952868461,0.03175714926872699,0.03475762392621395,1
+F146,5,576,0.48409387,0.21161193,-0.02288485498150592,-0.018320641864887327,-0.003252959399785197,-0.007402125479129983,0.09450273577272891,0.043281540325284,0.032925545308309274,0.035235104101612624,1
+F146,6,550,0.48010078,0.21232846,-0.030600695176820826,-0.033577495865351595,-0.020964497587829263,-0.0008848655385760346,0.08670219688117503,0.04179615367054939,0.03601147076648429,0.0330735427085646,1
+F146,7,585,0.49315658,0.21702133,-0.01198442609370019,-0.012024803845545329,0.011992786324692086,-0.004364140658684652,0.08871921653151511,0.04218182177245617,0.035741188149752114,0.0471619392630673,1
+F146,8,599,0.48635614,0.21402204,-0.012001928459302272,-0.039084476301510795,-0.008415684307121788,0.008805196837773787,0.0871404450416565,0.04116441973149776,0.030195832836618194,0.041758932768916526,1
+F146,9,575,0.49630713,0.21935673,-0.025537954069366237,-0.04647283645761173,-0.010853243370334631,0.016166704576456577,0.10008318110704421,0.04774346642196178,0.031192819050992047,0.03459166948929252,1
+F146,10,646,0.47481382,0.207684,-0.012170111596995502,-0.015904716204634864,-0.011526160043949681,0.015285189936635302,0.08590351020991802,0.04092331365197897,0.035995093558568725,0.03526951925585154,1
+F146,11,511,0.47139814,0.20674247,-0.027124424946122265,-0.010737042594244548,-0.012718126231823512,0.016132448086843082,0.08284204734563827,0.0384158744931221,0.03387553732308272,0.03178627677126262,1
+F146,12,537,0.47391778,0.2074398,-0.02848587465923593,-0.0065177500341305926,-0.021934050885367182,0.003905537316544211,0.09498737810254096,0.04461791332662105,0.030598972108041186,0.03314914324011477,1
+F146,13,587,0.48510337,0.21324788,-0.004248403113533336,-0.031956130905491015,-0.018800937637750568,0.028842510066232792,0.09515391107797622,0.04536899074316025,0.033993444804645105,0.03958125129451643,1
+F146,14,508,0.48117954,0.21106856,-0.024374954370049814,-0.011815229041709584,-0.012552956144177079,0.026320707907714742,0.09317215099632739,0.04266974483281374,0.031008680479196082,0.03274989601868258,1
+F146,15,539,0.47764578,0.2095128,-0.039766104815946515,0.007277298315350332,-0.011301085321318969,0.02015478438048783,0.08999010747671127,0.04275461302399635,0.0340661383821878,0.03386910716399408,1
+F146,16,587,0.49222043,0.21456324,0.004144970548996893,-0.005470520314310944,-0.012673805303327916,0.014784661376158779,0.08944212605953215,0.041071918594837185,0.03649516177124494,0.045569813801555246,1
+F146,17,569,0.50072896,0.2195073,-0.008222840901895933,0.02405514143338868,-0.007420757207155377,0.004152795255302003,0.10077980060577392,0.04676086000800132,0.03554870034352587,0.044637270465664,1
+F146,18,533,0.4942316,0.21856171,-0.031013867895397944,0.03536535866120816,0.004642324859599775,0.007717298259739394,0.09047344635128975,0.04287961217164993,0.03287325027092852,0.03938768068199381,1
+
+
+### outliers.csv
+excluded from staging: 0 bins pass the frozen gate (see RULES.md); full 4x4 bin table rebuilt by run_all.sh (bins4.csv in work folder)
+
+### RULES.md (frozen 2026-12-13)
+# RULES — muse_1026psfspatial: PSF spatial variation map, program 1026 (single exposure)
+
+Frozen 2026-12-13, BEFORE any 1026 shape statistic was computed. Seen before
+freezing: AGENTS_COMMON.md and progress.md on this host (progress-muse.md and
+PLAN_BACKGROUND.md do not exist on this host; glob/find checked 2026-12-13, as
+in sibling muse_* agents); the sibling muse_bulgepsfspatial and
+muse_deeppsfspatial RULES/code/entry (read-only templates); the sibling
+muse_1026varnative cadence audit (program/filter/exposure inventory and one
+catalogue header: nexposures=1, 101.19905 s, 2026-10-23, target
+282.25/+38.33334, title "CAR-174: Dark Attenuation"; no shape columns were
+examined there); and a Skydex program check (`match.py --program 1026` ->
+no rows, index a43b032). No 1026 fwhm/ellipticity value has been computed or
+recorded at freeze time. Any later change = dated amendment stating what had
+been seen.
+
+## Novelty / dedup (checked 2026-12-13 before freezing)
+- muse_deeppsfspatial (roman-commissioning-psf-spatial-variation-measurement)
+  measures deep fields 1049/1062 with 1018 testbed, pooled per program/filter/
+  detector. muse_bulgepsfspatial measures bulge 1054 per subfield. Neither
+  covers program 1026.
+- PR922 muse_psfshape = per-star ellipticity census / per-detector locus,
+  no FWHM maps, no smoothness scales, no spatial replication controls.
+- muse_1026varnative (scoped stop: no time series in 1026) made no shape
+  measurement; muse_1026brightflux / muse_1026orphan are flux/growth and
+  orphan searches, not PSF spatial maps. No 1026 PSF spatial map entry or
+  draft exists in the local Skydex index or skydex/ folder.
+
+## Resource / load gate (brief, binding ON TOP of AGENTS_COMMON.md)
+Cap 1 computing worker. Wait while 1-min load >= 40; never start at >= 48.
+Re-check before EVERY worker launch (gated_run.py). nice -n 19, ionice -c3
+where available (this host is macOS/earth, ionice absent, nice only).
+OMP/OPENBLAS/MKL/NUMEXPR threads=1 before numpy/scipy/pyarrow work and in
+shell (os.environ at top of every script). Own folders only:
+code/muse_1026psfspatial/, work/muse_1026psfspatial/,
+skydex/muse_1026psfspatial/. No git/PRs. Other agents' files read-only.
+Downloads: public 1026 L4 per-exposure _cat.parquet only (18 files),
+sequential single worker, slimmed on the fly, raw deleted after slimming.
+
+## Exposure selection (frozen, shape-blind) — SINGLE EPOCH
+- Program 1026 has exactly ONE exposure: r0102601001001001001_0001, F146,
+  101.19905 s (sibling audit above, re-verified by the bucket listing in
+  01_fetch.py before any download: exactly 18 per-detector _cat.parquet
+  keys for that exposure id, no other exposure id in 1026/L4 per-detector
+  products). There is no pool to select from and nothing is dropped.
+- CONSEQUENCE (stated in the entry, binding on wording): every map,
+  amplitude and control in this entry describes ONE 101 s epoch
+  (2026-10-23T04:04:00.853-04:05:45.215 UTC). No temporal variation,
+  stability, drift or replication across epochs is measured or claimed;
+  "split-half" below is a within-exposure random row split, never an
+  exposure split. Sky-cell L4/L3 products of the same exposure are
+  resamplings, not epochs, and are not used.
+
+## Sample and crowding strata (frozen, identical to bulge/deep entries)
+mag = 31.4 - 2.5*log10(psf_flux), psf_flux>0. Slim fetch keeps rows with
+17.0 <= mag <= 21.5 (wider than analysis windows so strata are auditable).
+- PRIMARY (headline maps): 17.5 <= mag <= 21.0, psf_flux_err-based
+  S/N > 50, nn_distance > 1.0 arcsec, is_extended == False,
+  20 <= x_psf,y_psf <= 4060. No image/warning/psf flag cuts; flag
+  fractions reported.
+- CROWDED stratum (secondary comparison): same cuts but
+  0.3 < nn_distance <= 1.0 arcsec.
+- Crowding description (reported, not a cut): among mag/S-N-passing rows
+  (17.5-21.0, S/N>50, not extended, edge cut): counts in nn bins
+  [0-0.3, 0.3-1, 1-2, 2-5, >5] arcsec and median nn_distance; per-detector
+  primary-row counts.
+
+## Spatial maps (frozen estimators, as bulge/deep entries)
+Grouping cell = (detector) of the single exposure (filter F146 constant).
+Detector reference from pooled primary rows of the cell: median fwhm,
+median semimajor, median detector-frame ellipticity vector
+e_pix = ellipticity * exp(2i*orientation_pix_rad) (sky-frame likewise as
+cross-check columns). Grids: primary 4x4 (1024 px bins); secondary 2x2
+and 8x8 computed identically. Per bin: n, median fwhm/semimajor, median
+e1/e2 pix and sky. Map values df=(fwhm_bin-fwhm_det)/fwhm_det, ds likewise,
+de=(e1p_bin-e1p_det, e2p_bin-e2p_det), |de| its norm.
+Amplitudes over 4x4 bins with n>=20 (>=4 such bins required and >=200
+primary rows in cell): A_fwhm = sqrt(n-weighted mean(df^2)), A_semi, A_e
+analogous; ranges and median |df|. Noise floor: analytic bin-median sigma
+1.2533*MADsigma_cell/sqrt(n_bin) (MAD over pooled cell rows), Monte Carlo
+2000 draws seed 20261213, A_noise median and A_noise95; diagnostic
+A_sig = sqrt(max(A_obs^2-A_noise^2,0)) reported beside (not replacing)
+A_obs. Structure scale: semivariogram as deep/bulge entries (nominal lags
+{512,1024,2048,3072,4096} px, finest grid with >=16 usable bins in >=9 of
+18 detectors, else NOT_MEASURED), pooled over the 18 detectors, for df/de.
+
+## Controls (frozen, all reported beside real)
+C1 Random split-half WITHIN the single exposure: rows assigned half 0/1 by
+  rng seed 20261214 (per row, in load order; not by position, magnitude or
+  flag); per-detector 4x4 maps per half (bins n>=10/half): corr r_df, r_de
+  (pooled components), median |half1-half2|. This tests within-epoch noise
+  only; it cannot and does not test temporal stability.
+C2 Bright/faint: mag<19.25 vs >=19.25 inside primary; same comparison.
+C3 Position scramble: shuffle (x_psf,y_psf) bin assignment jointly within
+  cell, 10 seeds 3000..3009; pooled median A_fwhm/A_e vs real. Binding test.
+C4 Planted field: inject fwhm *= 1+0.03*sin(2*pi*x/4096)*cos(pi*y/4096),
+  add 0.02*(sin(2*pi*y/4096), cos(2*pi*x/4096)) to (e1p,e2p), rebin;
+  report slope-through-origin and rms vs injected truth (df, de).
+C5 Crowded stratum: amplitudes (same estimator) beside primary; no
+  detection claim from crowded maps alone (blending can move shapes).
+
+## Outlier bins (frozen gate; table ONLY if gate passes)
+As bulge entry: 4x4 bin n>=30, |df|>5 sigma_df_bin AND |de|>5 sigma_de_norm,
+C1 halves (n>=10 each) df same sign and de dot > 0, C2 bright/faint df
+same sign. Zero passing -> stated, no outlier table staged.
+
+## Deliverables (measurement entry, single-epoch limits stated; no candidates)
+- work/muse_1026psfspatial/: inventory.json (listing counts + the one
+  exposure + header metadata), fetch_log.txt, audit.json (row/flag counts),
+  detector_reference.csv, bins2/4/8.csv (primary), amplitudes.csv,
+  structure_scales.csv, variogram.csv, controls.csv, controls_pooled.csv,
+  crowding_strata.csv, crowded_amplitudes.csv, outliers.csv (only if gate
+  passes; else a zero-count note in summary), summary_numbers.txt,
+  fig_maps.png + fig_amplitudes.png (<=150 KB each), HANDOFF.md.
+  Slim catalogues in cat_slim/ are work products (not staged; rebuilt by
+  run_all.sh). Full bin row dumps not staged.
+- Skydex draft skydex/muse_1026psfspatial/<id>/, id:
+  roman-commissioning-1026-psf-spatial-variation-measurement,
+  claim_type measurement, viewer figure, images.figure set,
+  reproduce.files naming EVERY staged file, batch_count 18,
+  short_description <=120. Claim wording carries the single-epoch limit.
+  House credit EXACTLY: discoverer "@pmcao";
+  found_by "@pmcao, with Muse Ember 1.1 (AI
+  agent)"; measured_by "@pmcao, with the analysis
+  carried out by Muse Ember 1.1 (AI agent) on the public products".
+  Staging enforces <=95 files, <4 MB, <=500 KB/file, <=150 KB/image,
+  if-form leftover-path grep proven by planted bad file in scratch dry
+  run; offline validator exit 0. No git/PR.
+- code/muse_1026psfspatial/run_all.sh lists every step in order (gated).
+
+## Limits / not checked (stated in entry)
+Catalogue-column shapes only (no pixel re-measurement); ONE exposure
+(101.2 s, F146) — no temporal claim of any kind, no epoch replication;
+split-half is within-exposure random only; bright isolated primary for
+headline (crowded stratum is a comparison, blending not modelled);
+no latent-image test (no source claimed); known-object checks n/a;
+PA conventions as L4 columns as-is; other programs/filters not searched.
+
+## Amendments
+(none at freeze)
+

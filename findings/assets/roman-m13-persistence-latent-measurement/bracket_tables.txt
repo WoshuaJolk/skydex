@@ -1,0 +1,140 @@
+# Bracket tables (frozen rules): diff-of-medians and paired-diff median with bootstrap SE
+
+### lag1_bracket_pooled_blocks_SampleA_clean
+A sat=True <15 n=318 centre=0.6 shift=3.5 DOM=-3.0+/-4.2 paired_med=-1.7 symDOM=-4.1(n=270) DETECTION=False
+A sat=True 15-16 n=456 centre=68.6 shift=2.6 DOM=66.0+/-3.6 paired_med=62.0 symDOM=61.4(n=371) DETECTION=True
+A sat=True 16-17 n=513 centre=53.8 shift=0.9 DOM=52.9+/-3.4 paired_med=49.8 symDOM=48.8(n=441) DETECTION=True
+A sat=True 17-18 n=294 centre=24.4 shift=1.1 DOM=23.2+/-2.3 paired_med=21.7 symDOM=24.3(n=264) DETECTION=True
+A sat=True 18-19 n=10 centre=5.7 shift=7.7 DOM=-2.0+/-15.5 paired_med=4.3 symDOM=-9.1(n=9) DETECTION=False
+A sat=True 19-20 n=1 centre=53.3 shift=-3.2 DOM=56.5+/-nan paired_med=56.5 symDOM=56.5(n=1) DETECTION=False
+A sat=True 20-21 n=0 centre=nan shift=nan DOM=nan+/-nan paired_med=nan symDOM=nan(n=0) DETECTION=False
+A sat=False <15 n=48 centre=-0.3 shift=-1.4 DOM=1.1+/-7.9 paired_med=-0.5 symDOM=4.0(n=46) DETECTION=False
+A sat=False 15-16 n=99 centre=17.9 shift=-3.2 DOM=21.1+/-5.2 paired_med=13.2 symDOM=17.6(n=87) DETECTION=True
+A sat=False 16-17 n=128 centre=3.3 shift=-0.9 DOM=4.1+/-5.1 paired_med=6.3 symDOM=4.0(n=117) DETECTION=False
+A sat=False 17-18 n=371 centre=4.1 shift=3.1 DOM=1.0+/-2.6 paired_med=2.1 symDOM=2.0(n=345) DETECTION=False
+A sat=False 18-19 n=616 centre=4.9 shift=1.4 DOM=3.5+/-2.1 paired_med=-1.0 symDOM=4.8(n=580) DETECTION=False
+A sat=False 19-20 n=640 centre=3.0 shift=2.7 DOM=0.2+/-1.8 paired_med=-1.3 symDOM=2.0(n=602) DETECTION=False
+A sat=False 20-21 n=636 centre=0.1 shift=1.1 DOM=-1.0+/-2.2 paired_med=-1.3 symDOM=-0.5(n=599) DETECTION=False
+
+### lag1_bracket_by_block_SampleA_clean
+oct sat=True <15 n=166 DOM=-7.5+/-5.3 paired=1.6 symDOM=-9.9(n=142) DETECTION=False
+oct sat=True 15-16 n=188 DOM=72.1+/-5.1 paired=60.8 symDOM=60.8(n=137) DETECTION=True
+oct sat=True 16-17 n=255 DOM=72.0+/-4.2 paired=63.4 symDOM=65.5(n=207) DETECTION=True
+oct sat=True 17-18 n=191 DOM=22.9+/-3.3 paired=22.0 symDOM=24.5(n=172) DETECTION=True
+oct sat=True 18-19 n=9 DOM=-1.8+/-nan paired=5.6 symDOM=-14.1(n=8) DETECTION=False
+oct sat=False <15 n=31 DOM=0.1+/-14.1 paired=0.3 symDOM=13.9(n=29) DETECTION=False
+oct sat=False 15-16 n=78 DOM=25.7+/-5.2 paired=18.3 symDOM=22.0(n=68) DETECTION=True
+oct sat=False 16-17 n=75 DOM=9.4+/-6.3 paired=9.7 symDOM=10.8(n=68) DETECTION=False
+oct sat=False 17-18 n=147 DOM=4.7+/-4.0 paired=5.1 symDOM=4.1(n=136) DETECTION=False
+oct sat=False 18-19 n=310 DOM=7.0+/-2.2 paired=4.1 symDOM=8.6(n=291) DETECTION=True
+oct sat=False 19-20 n=324 DOM=-1.9+/-2.2 paired=-3.7 symDOM=-0.2(n=302) DETECTION=False
+oct sat=False 20-21 n=314 DOM=0.6+/-2.6 paired=-1.2 symDOM=1.5(n=295) DETECTION=False
+nov sat=True <15 n=152 DOM=2.0+/-8.1 paired=-4.2 symDOM=1.9(n=128) DETECTION=False
+nov sat=True 15-16 n=268 DOM=62.7+/-4.1 paired=62.2 symDOM=61.4(n=234) DETECTION=True
+nov sat=True 16-17 n=258 DOM=38.9+/-4.2 paired=30.9 symDOM=35.6(n=234) DETECTION=True
+nov sat=True 17-18 n=103 DOM=23.6+/-4.8 paired=21.4 symDOM=23.5(n=92) DETECTION=True
+nov sat=True 18-19 n=1 DOM=3.1+/-nan paired=3.1 symDOM=3.1(n=1) DETECTION=False
+nov sat=True 19-20 n=1 DOM=56.5+/-nan paired=56.5 symDOM=56.5(n=1) DETECTION=False
+nov sat=False <15 n=17 DOM=1.3+/-10.6 paired=-1.4 symDOM=1.3(n=17) DETECTION=False
+nov sat=False 15-16 n=21 DOM=4.4+/-6.6 paired=4.0 symDOM=4.6(n=19) DETECTION=False
+nov sat=False 16-17 n=53 DOM=-5.0+/-7.6 paired=-3.7 symDOM=-5.1(n=49) DETECTION=False
+nov sat=False 17-18 n=224 DOM=-1.2+/-3.6 paired=-2.4 symDOM=0.1(n=209) DETECTION=False
+nov sat=False 18-19 n=306 DOM=-2.0+/-2.8 paired=-6.1 symDOM=-1.3(n=289) DETECTION=False
+nov sat=False 19-20 n=316 DOM=3.4+/-3.1 paired=1.5 symDOM=3.9(n=300) DETECTION=False
+nov sat=False 20-21 n=322 DOM=-3.7+/-3.4 paired=-1.3 symDOM=-3.3(n=304) DETECTION=False
+
+### per_detector_lag1_DOM
+wfi01 sat19 n=74 DOM=42.7+/-6.0 paired=39.1 | all17 n=90 DOM=33.6+/-6.5 paired=30.3
+wfi02 sat19 n=86 DOM=36.3+/-10.2 paired=27.5 | all17 n=86 DOM=42.9+/-15.1 paired=31.8
+wfi03 sat19 n=98 DOM=41.6+/-5.9 paired=36.7 | all17 n=81 DOM=51.2+/-6.7 paired=43.3
+wfi04 sat19 n=94 DOM=73.4+/-12.7 paired=80.4 | all17 n=101 DOM=76.6+/-15.4 paired=81.1
+wfi05 sat19 n=85 DOM=27.3+/-9.9 paired=20.9 | all17 n=73 DOM=24.3+/-11.6 paired=17.6
+wfi06 sat19 n=101 DOM=38.7+/-6.8 paired=38.0 | all17 n=90 DOM=26.9+/-7.6 paired=24.0
+wfi07 sat19 n=79 DOM=36.4+/-5.1 paired=41.2 | all17 n=66 DOM=39.1+/-6.4 paired=45.8
+wfi08 sat19 n=75 DOM=53.9+/-7.0 paired=58.6 | all17 n=59 DOM=64.3+/-6.5 paired=65.9
+wfi09 sat19 n=68 DOM=47.6+/-8.2 paired=48.1 | all17 n=111 DOM=35.0+/-8.5 paired=40.0
+wfi10 sat19 n=77 DOM=26.7+/-12.2 paired=23.1 | all17 n=95 DOM=24.8+/-9.1 paired=17.1
+wfi11 sat19 n=115 DOM=37.8+/-8.8 paired=21.6 | all17 n=95 DOM=42.9+/-12.0 paired=34.4
+wfi12 sat19 n=79 DOM=105.2+/-10.5 paired=89.5 | all17 n=71 DOM=106.9+/-12.1 paired=95.4
+wfi13 sat19 n=97 DOM=44.7+/-10.5 paired=35.9 | all17 n=80 DOM=49.4+/-14.9 paired=34.2
+wfi14 sat19 n=97 DOM=43.8+/-15.2 paired=21.5 | all17 n=85 DOM=35.3+/-18.1 paired=33.6
+wfi15 sat19 n=90 DOM=34.2+/-7.7 paired=34.9 | all17 n=78 DOM=44.9+/-7.0 paired=38.2
+wfi16 sat19 n=98 DOM=39.1+/-6.5 paired=30.5 | all17 n=85 DOM=39.0+/-7.1 paired=29.2
+wfi17 sat19 n=98 DOM=19.3+/-4.2 paired=12.2 | all17 n=104 DOM=14.2+/-4.6 paired=10.6
+wfi18 sat19 n=80 DOM=36.1+/-12.3 paired=23.9 | all17 n=112 DOM=23.2+/-8.1 paired=21.4
+
+### decay_DOM_by_lag
+satAB16-19 lag1 n=817 centre=40.8 shift=1.0 DOM=39.8+/-2.1 paired=38.0
+satAB16-19 lag2 n=812 centre=17.5 shift=1.8 DOM=15.7+/-1.9 paired=11.2
+satAB16-19 lag3 n=810 centre=7.4 shift=2.7 DOM=4.8+/-1.8 paired=4.2
+satAB16-19 DOM2/DOM1=0.395 DOM3/DOM1=0.119
+satAB<17 lag1 n=1287 centre=52.1 shift=2.1 DOM=50.0+/-2.6 paired=43.5
+satAB<17 lag2 n=1274 centre=19.4 shift=2.0 DOM=17.4+/-1.6 paired=16.0
+satAB<17 lag3 n=1274 centre=9.4 shift=2.5 DOM=6.9+/-1.5 paired=5.8
+satAB<17 DOM2/DOM1=0.348 DOM3/DOM1=0.138
+allAB<17 lag1 n=1562 centre=43.1 shift=1.0 DOM=42.1+/-2.2 paired=34.4
+allAB<17 lag2 n=1524 centre=16.9 shift=1.8 DOM=15.1+/-1.6 paired=13.7
+allAB<17 lag3 n=1523 centre=6.9 shift=2.4 DOM=4.5+/-1.3 paired=3.5
+allAB<17 DOM2/DOM1=0.359 DOM3/DOM1=0.108
+
+detected lag1 groups: ['A|True|15-16', 'A|True|16-17', 'A|True|17-18', 'A|False|15-16']
+detected A|True|15-16 lag1 n=456 centre=68.6 shift=2.6 DOM=66.0+/-4.0 paired=62.0
+detected A|True|15-16 lag2 n=453 centre=30.0 shift=1.3 DOM=28.7+/-3.0 paired=25.4
+detected A|True|15-16 lag3 n=453 centre=14.7 shift=2.9 DOM=11.8+/-2.3 paired=10.1
+detected A|True|15-16 DOM2/DOM1=0.434 DOM3/DOM1=0.179
+detected A|True|16-17 lag1 n=513 centre=53.8 shift=0.9 DOM=52.9+/-3.4 paired=49.8
+detected A|True|16-17 lag2 n=514 centre=22.3 shift=2.9 DOM=19.3+/-2.3 paired=16.3
+detected A|True|16-17 lag3 n=514 centre=9.7 shift=2.5 DOM=7.2+/-2.2 paired=7.2
+detected A|True|16-17 DOM2/DOM1=0.366 DOM3/DOM1=0.136
+detected A|True|17-18 lag1 n=294 centre=24.4 shift=1.1 DOM=23.2+/-2.7 paired=21.7
+detected A|True|17-18 lag2 n=288 centre=9.5 shift=-0.6 DOM=10.0+/-2.9 paired=4.5
+detected A|True|17-18 lag3 n=286 centre=2.2 shift=2.6 DOM=-0.4+/-2.8 paired=-0.7
+detected A|True|17-18 DOM2/DOM1=0.432 DOM3/DOM1=-0.018
+detected A|False|15-16 lag1 n=99 centre=17.9 shift=-3.2 DOM=21.1+/-5.3 paired=13.2
+detected A|False|15-16 lag2 n=86 centre=8.5 shift=4.2 DOM=4.4+/-5.3 paired=10.5
+detected A|False|15-16 lag3 n=85 centre=-4.4 shift=-2.9 DOM=-1.5+/-5.1 paired=-1.3
+detected A|False|15-16 DOM2/DOM1=0.208 DOM3/DOM1=-0.072
+
+### supplementary_psfAB_lag1_bracket (diagnostic only)
+psfAB sat=True <15 n=210 DOM=81.1+/-3.5 paired=77.8 centre_med=83.2 symDOM=75.5(n=159)
+psfAB sat=True 15-16 n=249 DOM=88.8+/-4.2 paired=80.3 centre_med=89.3 symDOM=77.8(n=193)
+psfAB sat=True 16-17 n=411 DOM=45.0+/-3.7 paired=41.5 centre_med=46.7 symDOM=44.0(n=362)
+psfAB sat=True 17-18 n=381 DOM=23.0+/-2.9 paired=18.2 centre_med=25.2 symDOM=24.7(n=336)
+psfAB sat=True 18-19 n=141 DOM=4.5+/-5.6 paired=4.0 centre_med=4.4 symDOM=3.9(n=119)
+psfAB sat=True 19-20 n=132 DOM=-12.4+/-3.3 paired=-6.7 centre_med=-8.3 symDOM=-13.3(n=126)
+psfAB sat=True 20-21 n=60 DOM=-21.2+/-6.9 paired=-19.7 centre_med=-21.3 symDOM=-21.0(n=56)
+psfAB sat=False <15 n=0 DOM=nan+/-nan paired=nan centre_med=nan symDOM=nan(n=0)
+psfAB sat=False 15-16 n=0 DOM=nan+/-nan paired=nan centre_med=nan symDOM=nan(n=0)
+psfAB sat=False 16-17 n=0 DOM=nan+/-nan paired=nan centre_med=nan symDOM=nan(n=0)
+psfAB sat=False 17-18 n=151 DOM=5.5+/-4.6 paired=0.7 centre_med=8.9 symDOM=6.1(n=135)
+psfAB sat=False 18-19 n=427 DOM=6.8+/-2.1 paired=6.4 centre_med=8.4 symDOM=8.1(n=391)
+psfAB sat=False 19-20 n=490 DOM=-1.0+/-2.0 paired=0.5 centre_med=2.9 symDOM=0.2(n=455)
+psfAB sat=False 20-21 n=550 DOM=1.1+/-2.0 paired=-1.4 centre_med=2.6 symDOM=1.3(n=517)
+
+### supplementary_kronABlt15_diagnostic
+kronAB<15 sat clean n=318 median psfAB=18.67 median aper02/kron=0.014 centre p50=0.6 p84=151.9
+kronAB<15 & psf<16 n=23 DOM=111.7 paired=76.8
+kronAB<15 & psf17-18 n=51 DOM=6.2 paired=-4.9
+kronAB<15 & psf18-19 n=118 DOM=0.9 paired=2.1
+kronAB<15 & psf>=19 n=121 DOM=-14.8 paired=-11.8
+
+### supplementary_per_detector_sat1517_DOM
+wfi01 sat1517 n=51 DOM=58.7+/-8.2 paired=49.5 median_psf_flux=1.737e+06
+wfi02 sat1517 n=52 DOM=51.8+/-12.5 paired=42.4 median_psf_flux=1.480e+06
+wfi03 sat1517 n=64 DOM=55.3+/-7.4 paired=46.2 median_psf_flux=1.456e+06
+wfi04 sat1517 n=62 DOM=106.1+/-19.7 paired=112.7 median_psf_flux=1.431e+06
+wfi05 sat1517 n=54 DOM=38.6+/-10.4 paired=26.2 median_psf_flux=1.422e+06
+wfi06 sat1517 n=52 DOM=50.6+/-11.9 paired=54.1 median_psf_flux=1.155e+06
+wfi07 sat1517 n=52 DOM=42.2+/-7.9 paired=46.7 median_psf_flux=1.097e+06
+wfi08 sat1517 n=52 DOM=69.3+/-6.1 paired=69.0 median_psf_flux=1.431e+06
+wfi09 sat1517 n=43 DOM=55.4+/-10.9 paired=54.4 median_psf_flux=1.402e+06
+wfi10 sat1517 n=45 DOM=70.2+/-15.6 paired=73.3 median_psf_flux=1.455e+06
+wfi11 sat1517 n=68 DOM=54.1+/-9.7 paired=48.6 median_psf_flux=1.142e+06
+wfi12 sat1517 n=57 DOM=113.5+/-14.4 paired=129.1 median_psf_flux=1.282e+06
+wfi13 sat1517 n=63 DOM=57.3+/-10.0 paired=40.3 median_psf_flux=9.609e+05
+wfi14 sat1517 n=50 DOM=62.9+/-17.7 paired=56.6 median_psf_flux=1.451e+06
+wfi15 sat1517 n=56 DOM=47.4+/-8.0 paired=47.2 median_psf_flux=1.440e+06
+wfi16 sat1517 n=60 DOM=51.8+/-6.4 paired=40.0 median_psf_flux=1.247e+06
+wfi17 sat1517 n=49 DOM=37.6+/-11.5 paired=38.3 median_psf_flux=8.915e+05
+wfi18 sat1517 n=39 DOM=62.2+/-14.6 paired=54.1 median_psf_flux=1.118e+06
+outliers part1 191; amended (+symmetric-clean) 147

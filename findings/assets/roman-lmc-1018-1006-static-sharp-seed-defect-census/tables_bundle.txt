@@ -1,0 +1,693 @@
+### RULES.md (frozen)
+# RULES — muse_lmchotpixels: static-defect (empirical-static sharp-seed) census, LMC programs 1018/1006
+
+Frozen 2026-12-13 BEFORE any program-1018/1006 L2 pixel was counted for
+this task. Seen before freezing: AGENTS_COMMON.md; progress.md; the
+PR923 deep-fields sharp-pixel census definition and its mirrored
+detector (`code/muse_kepcosmic/detect_fast.py`, `code/muse_m13cosmic/`
+RULES/detect_fast, PR923 programs 1049/1084 F158); the
+muse_lmcpersistence handover/RULES (inventory-level facts about programs
+1018/1006 pointings, filters, exposure times only — no pixel value from
+that work is used here); and this task's own key-level inventory
+(`code/muse_lmchotpixels/01_inventory.py`: L2 key counts and
+segment-representative _wcs pointing/time/filter headers only, no pixel
+values). Amendments after this file must be dated with reason; pilot
+data are excluded from all counts.
+
+## Topic and dedup
+Static-defect census of the LMC fields: count detector pixels that are
+empirical-static sharp seeds — the same seed-repeat statistic the
+hot-pixel cosmic-ray censuses use as an *exclusion* (PR923 deep fields,
+and its companions), here measured as the *object* of the census —
+per detector, against DQ-flag recovery, with epoch stability for
+program 1018. Scope is LMC programs 1018 and 1006 ONLY, as briefed:
+(a) vs the hotpix deep-fields census (PR1055/PR923 family, programs
+1049/1084 and companions): no deep-field detector-exposure is counted
+here and no rate is pooled with them; this entry measures the static
+population those censuses exclude, on disjoint LMC data.
+(b) vs muse_lmcpersistence (1018/1006 latent/persistence measurement):
+that work measures successor-exposure latent flux of catalogue stars;
+this work measures detector-coordinate seed-repeat pixels and their DQ
+flags. Different statistic, different exposures (mid-series blocks
+below, not predecessor/successor pairs), no shared target list.
+
+## Frozen empirical-static sharp-seed definition (mirroring PR923)
+Arrays per detector-exposure: L2 roman/data (SCI), roman/err, roman/dq
+(4088x4088), fetched by range reads (calio.py, copied from
+muse_lmcpersistence), parsed, never retained.
+Seed pixel (PR923 definition): valid pixel (finite SCI/ERR, ERR>0,
+2 px border excluded), local maximum in 3x3, excN/ERR >= 10, where
+neigh_med = median of the 8 neighbours and excN = SCI - neigh_med
+(detect_fast.detect_both seed arm, mirrored verbatim).
+Empirical-static sharp seed: a pixel that is a seed pixel in at least
+3 of the 4 frozen exposures of its (group, detector), in detector
+coordinates. Subsets reported: seed in 4/4, seed in exactly 3/4.
+No DQ bit plays any part in forming seeds or the static set; DQ is
+read afterwards (below). Valid-count denominator per detector-exposure
+is recorded.
+Control: inverted static seeds — local minima with excN/ERR <= -10
+(same maps, sign-flipped, mirrored cuts) seeding in >=3 of 4 — through
+the identical repeat logic.
+Secondary (context, PR923 verbatim): kept sharp clusters (sig>=12 cuts:
+excN/ERR>=12, excB/ERR>=12 vs 128-px block median, neighbour-max ratio
+<=0.35, sum3<=1.90, sum5<=2.40, 8-connected clusters size 1-6) per
+detector-exposure, and the fraction of their pixels falling on the
+group's static set. No cosmic-ray rate headline is claimed.
+
+## Frozen groups / exposure selection (procedural, from key inventory)
+Three groups, each 4 consecutive same-filter exposures x all 18
+detectors = 72 detector-exposures; 216 total. Every detector is
+measured exactly 4 times per group, which the >=3-of-4 rule requires.
+- G1018A: program 1018 F146 segment r010180100300 (216 exposures,
+  2026-11-17, 66.41188 s), sorted exposure ids indices 106-109:
+  r0101801003001001107_0001, _1108, _1109, _1110.
+- G1018B: program 1018 F146 segment r010180200100 (648 exposures,
+  2026-11-29/30, second epoch 12 days later), sorted indices 106-109:
+  r0101802001001001107_0001, _1108, _1109, _1110 (parallel counters to
+  epoch A, first 216-exposure block).
+- G1006: program 1006 F146 block of visit 1 (segment r010060100100,
+  49 F146 exposures, 60.08694 s, 2026-11-09), sorted F146 ids indices
+  22-25: r0100601001001007023_0001, _7024, _7025, _7026.
+  This is a SINGLE pointing block/visit for program 1006: no second
+  epoch is searched for 1006 and no epoch-stability number for 1006 is
+  claimed (stated in the entry). Consecutive 1006 scan exposures are
+  shifted pointings (muse_lmcpersistence inventory: >60 arcsec steps;
+  verified here from the selected exposures' _wcs headers, recorded
+  in the tables), so a detector-coordinate repeat in G1006 cannot be
+  the same sky source — the discriminant the stare groups lack.
+Inventory facts (headers only): 1018 epoch-A wcsinfo ref
+(80.49950,-69.50004), epoch-B ref (80.49915,-69.49988) — within ~2
+arcsec — so sky sources also land at near-identical detector pixels
+in both 1018 epochs (pointing drift within a 4-exposure block is
+small); 1018 epoch overlap therefore does NOT by itself separate
+detector defects from star cores, and the entry says so. The DQ
+overlap and the G1006 shifted-pointing group are the discriminants.
+Pilot (excluded from all counts): G1018A index-0 exposure
+r0101801003001001001_0001 wfi01, used only for fetch/detect timing
+and as the planted-test frame.
+
+## Per-detector counts and DQ recovery (frozen)
+Per (group, detector) — the primary table (54 cells):
+- n_static_pix (>=3/4), n_static4 (4/4), n_exact3; static clusters
+  (8-connected static pixels): count, size median/max.
+- DQ on static pixels (pixel-level, across the group's 4 exposures):
+  fraction with HOT(2048)|WARM(4096) in >=1 of 4 and in >=3 of 4;
+  fraction with DO_NOT_USE(1) in >=3 of 4 and >=1 of 4;
+  fraction with JUMP_DET(4) in >=1 of 4. Headline "DQ recovery" =
+  HOT/WARM in >=1 of 4 (any-exposure flag), with the >=3-of-4
+  (static-flag) fraction beside it.
+- Converse: n_HOTWARM_union_pix (HOT/WARM in >=1 of 4) and fraction of
+  those that are static seeds; n_DNUSTATIC_pix (DO_NOT_USE in >=3 of
+  4) and fraction static. JUMP is not a static flag and gets no
+  converse.
+- Inverted static count (control), same cell.
+- Secondary: kept sharp clusters per detector-exposure (real and
+  inverted), fraction of kept-cluster pixels on the static set,
+  JUMP_DET (any-pixel and peak) fractions on kept real clusters
+  (PR923 definitions) — context only.
+
+## Epoch stability, program 1018 (frozen)
+Per detector and pooled over 18 detectors: |A|, |B|, |A∩B|,
+Jaccard |A∩B|/|A∪B|, overlap coefficient |A∩B|/min(|A|,|B|), for the
+full static sets and separately for the DQ-flagged (HOT/WARM >=1/4)
+and unflagged subsets. No pooled cross-program dominance claim;
+per-detector scatter is reported. Program 1006: not measured (single
+group, stated above).
+
+## Planted validation (frozen, on the excluded pilot frame)
+Frame: pilot detector-exposure above (1018A index 0, wfi01), fetched
+once. 40 quiet positions per cell (seed 20261213; PR923 placement:
+finite, below median+4*ERR, not HOT/WARM in frame DQ, 7x7 finite,
+>14 px Manhattan apart). Amplitudes in units of pixel ERR at the
+planted pixel. Cells:
+- static single pixel: planted at the same pixel in all 4 copies of
+  the frame, sig 12 / 20 / 40 -> expected static (>=3/4 by construction
+  if detected as seed each time);
+- transient single: sig 20 in copy 1 only -> expected NOT static;
+- two-of-four single: sig 20 in copies 1-2 -> expected NOT static;
+- static Moffat PSF (FWHM 1.7 px) sig 40 in all 4 copies ->
+  source-rejection/contamination arm: report seed and static outcome
+  (a PSF core seeding repeatedly IS a static seed under the frozen
+  definition; this quantifies the star-core contamination channel).
+Recovery = planted pixel (single/transient arms) is a seed in the
+planted copy/copies and, for static cells, is in the >=3-of-4 set
+built from the 4 planted copies. Reported per cell; not folded into
+any count.
+
+## Machine / gates (brief, binding)
+1 computing worker. Wait while 1-min load >= 40 before starting any
+compute step; never start at >= 48 (gated launcher waits until <40,
+re-checked per launch; census re-checks before each (group,detector)
+unit). nice -n 19 (ionice -c3 where available; absent on macOS,
+noted); OMP/OPENBLAS/MKL/NUMEXPR threads=1 in os.environ before
+numpy/scipy import and in the shell. Own folders only:
+code/muse_lmchotpixels/, work/muse_lmchotpixels/,
+skydex/muse_lmchotpixels/. No git/PRs. Other agents' files read-only.
+No calibrated file retained; per-(group,detector) static/DQ tables
+only.
+
+## Deliverables
+Entry draft in skydex/muse_lmchotpixels/<id>/, claim_type measurement,
+viewer figure, images.figure set, reproduce.files naming EVERY staged
+file, short_description <=120 chars. House credit EXACTLY:
+discoverer "@pmcao";
+found_by "@pmcao, with Muse Ember 1.1 (AI agent)";
+measured_by "@pmcao, with the analysis carried out
+by Muse Ember 1.1 (AI agent) on the public products".
+Staging enforces <=95 files, <4 MB total, <=500 KB/file, <=150 KB/image,
+if-form leftover-path grep proven by a planted bad file in a scratch
+dry run; offline validator exit 0. Figures viewed. HANDOFF.md.
+
+## Limitations pre-stated
+- Static seeds are an empirical repeat statistic, not a physical
+  defect catalogue: star cores (1018 stare; G1006 shifted scan
+  mitigates), telegraph/hot pixels below seed sig, and any genuinely
+  static sky-aligned signal enter/miss by the frozen cuts.
+- 1018 epochs share near-identical WCS reference (headers above), so
+  epoch overlap mixes detector-static and sky-static pixels; the
+  DQ-flagged/unflagged split and G1006 are the stated discriminants,
+  and neither is claimed as proof per pixel.
+- Only 4 exposures per group (12 of 1609 exposures in the two
+  programs); no full-release census.
+- F146 only (1006 F146 60.09 s vs 1018 F146 66.41 s — exposure-time
+  difference stated wherever the two programs are compared; static
+  counts are per-4-exposure repeats, not rates per second).
+- Latent-image test n/a (no sky source claimed; detector census).
+  Known-object/Skydex position checks n/a (no sky coordinates);
+  dedup is by program scope above.
+- Seed sig>=10 threshold is PR923's; pixels seeding at sig 8-10 are
+  not counted (stated sensitivity limit, not measured here).
+
+## Amendments
+- 2026-12-14 (wording/lookup fix, after the first 07_make_entry.py run;
+  no sample, cut, seed, static set, or count changed): the first entry
+  build printed planted recoveries as "n/a" (the copies column
+  0123/01/0 was read by pandas as integers 123/1/0, so the string
+  lookup missed — root cause on re-check: DataFrame.shape attribute
+  shadowing in the planted lookup, fixed to bracket access) and
+  carried pre-results prose stating the wrong
+  direction for two measured quantities: HOT/WARM >=1/4 actually
+  covers 84-89% of static pixels pooled per group (not a minority),
+  and the inverted-static control counts (200,591 / 205,659 / 202,505)
+  exceed the real static counts (49,349 / 52,583 / 53,657), not near
+  zero. The entry text (claim, caption, Measured, Inferred,
+  Limitations) was corrected to the measured values above and the
+  planted lookup fixed (dtype=str for copies); 07_make_entry.py was
+  rerun on kurn. All tables/summary numbers are unchanged.
+
+### selected_exposures.txt
+G1018A 1018 r0101801003001001107_0001
+G1018A 1018 r0101801003001001108_0001
+G1018A 1018 r0101801003001001109_0001
+G1018A 1018 r0101801003001001110_0001
+G1018B 1018 r0101802001001001107_0001
+G1018B 1018 r0101802001001001108_0001
+G1018B 1018 r0101802001001001109_0001
+G1018B 1018 r0101802001001001110_0001
+G1006 1006 r0100601001001007023_0001
+G1006 1006 r0100601001001007024_0001
+G1006 1006 r0100601001001007025_0001
+G1006 1006 r0100601001001007026_0001
+
+### wcs_meta.csv
+group,exp,target_ra,target_dec,ra_ref,dec_ref,start,exptime
+G1018A,r0101801003001001107_0001,80.38633602741422,-69.56587600865427,80.49955836967429,-69.50024907148318,2026-11-17T19:36:41.848,66.41188
+G1018A,r0101801003001001108_0001,80.38649107194178,-69.56580326892093,80.49971596506396,-69.50017695071803,2026-11-17T19:38:35.524,66.41188
+G1018A,r0101801003001001109_0001,80.38666510138306,-69.56574879450683,80.49989266578747,-69.50012310029638,2026-11-17T19:40:29.199,66.41188
+G1018A,r0101801003001001110_0001,80.38661516057108,-69.56585425268214,80.49984686171403,-69.50022931294413,2026-11-17T19:42:22.874,66.41188
+G1018B,r0101802001001001107_0001,80.34697630953822,-69.55526832604232,80.49874157933135,-69.49998080026076,2026-11-30T02:50:53.500,66.41188
+G1018B,r0101802001001001108_0001,80.3471783409314,-69.55520962279677,80.49894262857666,-69.49992190727387,2026-11-30T02:52:50.454,66.41188
+G1018B,r0101802001001001109_0001,80.34737961284458,-69.55516944534939,80.49914307632307,-69.49988154898793,2026-11-30T02:54:58.099,66.41188
+G1018B,r0101802001001001110_0001,80.3472653380445,-69.55526915712451,80.49902979976858,-69.49998135829713,2026-11-30T02:56:54.897,66.41188
+G1006,r0100601001001007023_0001,80.60578446448632,-69.49793584961243,80.67788563988606,-69.42558662566724,2026-11-09T22:09:48.844,60.08694
+G1006,r0100601001001007024_0001,80.5528925890712,-69.49897656286834,80.62517554132316,-69.42664923410945,2026-11-09T22:11:42.439,60.08694
+G1006,r0100601001001007025_0001,80.50000113659699,-69.50000230116548,80.57246580438525,-69.4276969247619,2026-11-09T22:13:29.790,60.08694
+G1006,r0100601001001007026_0001,80.4471017082734,-69.50100972861479,80.51974797503493,-69.42872635637508,2026-11-09T22:15:20.262,60.08694
+
+### pilot.txt (excluded, timing only)
+pilot 1018 r0101801003001001001_0001 wfi01 fetch=6.4s detect_both=5.4s shape=(4088, 4088) exptime_meta=66.41188 njy_per_pix=60.307246577586056 valid=16702469 real_clusters=15586 inv_clusters=1236 seeds=363790 (calibration only, excluded from all counts)
+### summary.json
+{
+ "G1018A": {
+  "n_static": 49349,
+  "n_static4": 38573,
+  "n_exact3": 10776,
+  "n_clusters": 49349,
+  "frac_hw_any": 0.8862388295608827,
+  "n_static_hwany": 43735,
+  "n_static_nohw": 5614,
+  "frac_hw3_weighted": 0.8862388295608827,
+  "frac_dnu3_weighted": 0.8690348335325944,
+  "frac_jump_any_weighted": 0.6405803562382216,
+  "n_hw_union": 1493997,
+  "frac_hw_union_static": 0.029273820496292832,
+  "n_dnustatic": 2292706,
+  "frac_dnustatic_static": 0.018705407496643706,
+  "n_inv_static": 200591,
+  "det_min": 12,
+  "det_min_n": 810,
+  "det_max": 4,
+  "det_max_n": 7726,
+  "det_median_n": 2113.0
+ },
+ "G1018B": {
+  "n_static": 52583,
+  "n_static4": 41002,
+  "n_exact3": 11581,
+  "n_clusters": 52583,
+  "frac_hw_any": 0.8930642983473747,
+  "n_static_hwany": 46960,
+  "n_static_nohw": 5623,
+  "frac_hw3_weighted": 0.8930642983473747,
+  "frac_dnu3_weighted": 0.8173173839453816,
+  "frac_jump_any_weighted": 0.5982732061692942,
+  "n_hw_union": 1493997,
+  "frac_hw_union_static": 0.03143245936906165,
+  "n_dnustatic": 2289715,
+  "frac_dnustatic_static": 0.018769584860997984,
+  "n_inv_static": 205659,
+  "det_min": 12,
+  "det_min_n": 842,
+  "det_max": 4,
+  "det_max_n": 7783,
+  "det_median_n": 2289.0
+ },
+ "G1006": {
+  "n_static": 53657,
+  "n_static4": 37192,
+  "n_exact3": 16465,
+  "n_clusters": 53657,
+  "frac_hw_any": 0.8432077827683248,
+  "n_static_hwany": 45244,
+  "n_static_nohw": 8413,
+  "frac_hw3_weighted": 0.8432077827683248,
+  "frac_dnu3_weighted": 0.8270495927837933,
+  "frac_jump_any_weighted": 0.6079542277801592,
+  "n_hw_union": 1493997,
+  "frac_hw_union_static": 0.030283862685132567,
+  "n_dnustatic": 2256171,
+  "frac_dnustatic_static": 0.0196691651474999,
+  "n_inv_static": 202505,
+  "det_min": 12,
+  "det_min_n": 934,
+  "det_max": 4,
+  "det_max_n": 7880,
+  "det_median_n": 2318.5
+ },
+ "epoch1018_pooled": {
+  "full": {
+   "nA": 49349,
+   "nB": 52583,
+   "ninter": 35009,
+   "jaccard": 0.5231235897972296,
+   "overlap_coef": 0.7094166041865083
+  },
+  "hw_any": {
+   "nA": 43735,
+   "nB": 46960,
+   "ninter": 34488,
+   "jaccard": 0.613589054744071,
+   "overlap_coef": 0.7885675088601807
+  },
+  "no_hw": {
+   "nA": 5614,
+   "nB": 5623,
+   "ninter": 521,
+   "jaccard": 0.048618887644643526,
+   "overlap_coef": 0.0928037050231564
+  }
+ },
+ "sharp_context": {
+  "G1018A": {
+   "n_real": 705186,
+   "n_inv": 303054,
+   "pix_on_static": 118398,
+   "pix_tot": 705186,
+   "frac_pix_on_static": 0.1678961295317831,
+   "jump_any_frac": 0.12914039700164212
+  },
+  "G1018B": {
+   "n_real": 699078,
+   "n_inv": 319260,
+   "pix_on_static": 125586,
+   "pix_tot": 699078,
+   "frac_pix_on_static": 0.17964518980714597,
+   "jump_any_frac": 0.13018575895679738
+  },
+  "G1006": {
+   "n_real": 646573,
+   "n_inv": 308802,
+   "pix_on_static": 122238,
+   "pix_tot": 646573,
+   "frac_pix_on_static": 0.1890552188229326,
+   "jump_any_frac": 0.143674418820458
+  }
+ }
+}
+### per_detector.csv
+ group  det   valid_avg  n_static  n_static4  n_exact3  n_clusters  size_median  size_max  frac_hw_any  frac_hw3  frac_dnu3  frac_dnu_any  frac_jump_any  n_static_hwany  n_static_nohw  n_hw_union  frac_hw_union_static  n_hw_static  n_dnustatic  frac_dnustatic_static  n_inv_static
+G1018A    1 16702519.00      5845       4271      1574        5845          1.0         1     0.895295  0.895295   0.829598      0.829769       0.433191            5233            612      210810              0.024823         5233       137616               0.035236          8073
+G1018A    2 16702478.00      1902       1250       652        1902          1.0         1     0.776025  0.776025   0.772871      0.772871       0.601998            1476            426       42192              0.034983         1476       100931               0.014564          9968
+G1018A    3 16694130.00      2186       1638       548        2186          1.0         1     0.853156  0.853156   0.847667      0.847667       0.704026            1865            321       57091              0.032667         1865       119241               0.015540          8508
+G1018A    4 16692560.00      7726       6848       878        7726          1.0         1     0.951592  0.951592   0.960652      0.960911       0.788765            7352            374      126899              0.057936         7352        87994               0.084347          1275
+G1018A    5 16699640.50      3005       2399       606        3005          1.0         1     0.884859  0.884859   0.885524      0.885524       0.741431            2659            346      108834              0.024432         2659        96077               0.027697          3408
+G1018A    6 16694499.25      2036       1484       552        2036          1.0         1     0.849705  0.849705   0.828585      0.829077       0.612475            1730            306      122027              0.014177         1730        99858               0.016894          7914
+G1018A    7 16704752.00      5916       5100       816        5916          1.0         1     0.955544  0.955544   0.938810      0.938810       0.696924            5653            263      148314              0.038115         5653       433555               0.012810         63707
+G1018A    8 16704058.00      2040       1673       367        2040          1.0         1     0.891667  0.891667   0.897059      0.897059       0.702941            1819            221       45676              0.039824         1819        80061               0.022858          1323
+G1018A    9 16705634.50      1414       1057       357        1414          1.0         1     0.833098  0.833098   0.819661      0.819661       0.560820            1178            236       25640              0.045944         1178       129715               0.008935         14823
+G1018A   10 16700229.00      3863       2817      1046        3863          1.0         1     0.886358  0.886358   0.843127      0.843127       0.472948            3424            439      166784              0.020530         3424       116876               0.027867          1574
+G1018A   11 16698184.50      2255       1715       540        2255          1.0         1     0.858980  0.858980   0.823947      0.823947       0.708204            1937            318       80497              0.024063         1937        96235               0.019307          6801
+G1018A   12 16699702.75       810        468       342         810          1.0         1     0.570370  0.570370   0.572840      0.572840       0.530864             462            348       34988              0.013205          462        45818               0.010127          2211
+G1018A   13 16701620.00      2649       2041       608        2649          1.0         1     0.880710  0.880710   0.845980      0.845980       0.583616            2333            316       95386              0.024459         2333       129420               0.017316         14238
+G1018A   14 16703951.75      2259       1777       482        2259          1.0         1     0.878265  0.878265   0.879593      0.879593       0.702523            1984            275       47327              0.041921         1984       165248               0.012024         19416
+G1018A   15 16703975.50      1484       1102       382        1484          1.0         1     0.842318  0.842318   0.837601      0.837601       0.608491            1250            234       35543              0.035169         1250        72198               0.017217          4139
+G1018A   16 16703960.75      1665       1287       378        1665          1.0         1     0.864264  0.864264   0.848649      0.848649       0.615015            1439            226       42720              0.033684         1439        65953               0.021424          1263
+G1018A   17 16699561.25       850        581       269         850          1.0         1     0.801176  0.801176   0.789412      0.791765       0.658824             681            169       36455              0.018681          681        95051               0.007059          4775
+G1018A   18 16702406.75      1444       1065       379        1444          1.0         1     0.872576  0.872576   0.877424      0.878116       0.694598            1260            184       66814              0.018858         1260       220859               0.005737         27175
+G1018B    1 16702504.75      6855       5094      1761        6855          1.0         1     0.905470  0.905470   0.687090      0.687236       0.374617            6207            648      210810              0.029444         6207       137873               0.034162          9842
+G1018B    2 16702744.75      1961       1339       622        1961          1.0         1     0.804182  0.804182   0.761856      0.762366       0.577766            1577            384       42192              0.037377         1577       100866               0.014812         10046
+G1018B    3 16692834.00      2353       1689       664        2353          1.0         1     0.832129  0.832129   0.804505      0.804930       0.662133            1958            395       57091              0.034296         1958       119468               0.015845          8580
+G1018B    4 16693315.50      7783       6929       854        7783          1.0         1     0.955159  0.955159   0.951818      0.951947       0.782089            7434            349      126899              0.058582         7434        87743               0.084428          1494
+G1018B    5 16700215.75      3007       2449       558        3007          1.0         1     0.904556  0.904556   0.892251      0.892251       0.738942            2720            287      108834              0.024992         2720        96242               0.027878          3439
+G1018B    6 16695594.75      2231       1712       519        2231          1.0         1     0.900493  0.900493   0.790677      0.790677       0.567907            2009            222      122027              0.016464         2009        99373               0.017751          8121
+G1018B    7 16704645.75      6138       5328       810        6138          1.0         1     0.967905  0.967905   0.905833      0.905995       0.665689            5941            197      148314              0.040057         5941       433740               0.012819         64078
+G1018B    8 16704577.50      2085       1769       316        2085          1.0         1     0.914149  0.914149   0.895923      0.895923       0.692086            1906            179       45676              0.041729         1906        79889               0.023382          1425
+G1018B    9 16706561.75      1372       1055       317        1372          1.0         1     0.884111  0.884111   0.818513      0.818513       0.564869            1213            159       25640              0.047309         1213       129799               0.008652         14854
+G1018B   10 16700060.00      4486       3258      1228        4486          1.0         1     0.889211  0.889211   0.736068      0.736068       0.402140            3989            497      166784              0.023917         3989       116888               0.028249          2646
+G1018B   11 16698274.50      2415       1788       627        2415          1.0         1     0.835197  0.835197   0.771843      0.772671       0.653416            2017            398       80497              0.025057         2017        96165               0.019383          6874
+G1018B   12 16699909.50       842        476       366         842          1.0         1     0.614014  0.614014   0.576010      0.578385       0.503563             517            325       34988              0.014776          517        45276               0.010712          2272
+G1018B   13 16702252.00      2902       2160       742        2902          1.0         1     0.886285  0.886285   0.764645      0.764645       0.519986            2572            330       95386              0.026964         2572       128605               0.017254         14652
+G1018B   14 16703447.50      2347       1761       586        2347          1.0         1     0.864934  0.864934   0.841926      0.842778       0.671496            2030            317       47327              0.042893         2030       165368               0.011949         19549
+G1018B   15 16703286.50      1621       1143       478        1621          1.0         1     0.814312  0.814312   0.772980      0.773597       0.552128            1320            301       35543              0.037138         1320        72276               0.017336          4297
+G1018B   16 16704725.75      1805       1366       439        1805          1.0         1     0.877008  0.877008   0.813296      0.813296       0.561219            1583            222       42720              0.037055         1583        65494               0.022414          1413
+G1018B   17 16700220.50       920        618       302         920          1.0         1     0.784783  0.784783   0.751087      0.753261       0.615217             722            198       36455              0.019805          722        94277               0.007329          4819
+G1018B   18 16702713.00      1460       1068       392        1460          1.0         1     0.852740  0.852740   0.832877      0.834932       0.654110            1245            215       66814              0.018634         1245       220373               0.005518         27258
+ G1006    1 16703585.00      6237       4179      2058        6237          1.0         1     0.883277  0.883277   0.821709      0.821709       0.421036            5509            728      210810              0.026133         5509       135765               0.037749          8544
+ G1006    2 16703053.25      2155       1182       973        2155          1.0         1     0.720186  0.720186   0.713225      0.713225       0.561949            1552            603       42192              0.036784         1552        99012               0.015523         10067
+ G1006    3 16693953.50      2482       1631       851        2482          1.0         1     0.802981  0.802981   0.800564      0.800564       0.663981            1993            489       57091              0.034909         1993       117263               0.016945          8577
+ G1006    4 16693942.25      7880       6729      1151        7880          1.0         1     0.954949  0.954949   0.964594      0.964594       0.779061            7525            355      126899              0.059299         7525        84739               0.089699          1233
+ G1006    5 16699916.75      3182       2371       811        3182          1.0         1     0.870836  0.870836   0.870836      0.870836       0.728473            2771            411      108834              0.025461         2771        94736               0.029250          3433
+ G1006    6 16694976.50      2135       1443       692        2135          1.0         1     0.838876  0.838876   0.820609      0.820609       0.611710            1791            344      122027              0.014677         1791        96847               0.018090          7881
+ G1006    7 16705548.50      5963       4956      1007        5963          1.0         1     0.958578  0.958578   0.941472      0.941472       0.687909            5716            247      148314              0.038540         5716       432838               0.012970         64402
+ G1006    8 16704603.75      2138       1649       489        2138          1.0         1     0.872311  0.872311   0.880730      0.880730       0.680075            1865            273       45676              0.040831         1865        79012               0.023832          1319
+ G1006    9 16706154.75      1431       1004       427        1431          1.0         1     0.834382  0.834382   0.814116      0.814116       0.566038            1194            237       25640              0.046568         1194       128742               0.009049         15003
+ G1006   10 16699965.75      4360       2684      1676        4360          1.0         1     0.817431  0.817431   0.775229      0.776376       0.460092            3564            796      166784              0.021369         3564       114439               0.029535          1540
+ G1006   11 16697965.50      2606       1658       948        2606          1.0         1     0.778204  0.778204   0.742517      0.742517       0.649655            2028            578       80497              0.025193         2028        94019               0.020581          6781
+ G1006   12 16699244.75       934        382       552         934          1.0         1     0.526767  0.526767   0.523555      0.524625       0.452891             492            442       34988              0.014062          492        42158               0.011599          2210
+ G1006   13 16701163.75      3091       1860      1231        3091          1.0         1     0.802329  0.802329   0.771918      0.772242       0.519573            2480            611       95386              0.026000         2480       126759               0.018823         14495
+ G1006   14 16703345.50      2635       1677       958        2635          1.0         1     0.783302  0.783302   0.786338      0.786338       0.634156            2064            571       47327              0.043611         2064       163981               0.012636         19504
+ G1006   15 16703471.25      1715       1018       697        1715          1.0         1     0.728863  0.728863   0.727697      0.727697       0.545190            1250            465       35543              0.035169         1250        72247               0.017274          4155
+ G1006   16 16701875.00      1996       1162       834        1996          1.0         1     0.722445  0.722445   0.709920      0.710421       0.527054            1442            554       42720              0.033755         1442        64405               0.022001          1260
+ G1006   17 16698770.00      1080        558       522        1080          1.0         1     0.654630  0.654630   0.651852      0.651852       0.555556             707            373       36455              0.019394          707        91429               0.007700          4748
+ G1006   18 16701698.25      1637       1049       588        1637          1.0         1     0.794746  0.794746   0.800855      0.800855       0.623702            1301            336       66814              0.019472         1301       217780               0.006020         27353
+### epoch_stability.csv (1018 only)
+ det subset   nA   nB  ninter  jaccard  overlap_coef
+   1   full 5845 6855    3256 0.344769      0.557057
+   2   full 1902 1961    1226 0.464922      0.644585
+   3   full 2186 2353    1657 0.574948      0.758005
+   4   full 7726 7783    6545 0.730143      0.847140
+   5   full 3005 3007    2448 0.686869      0.814642
+   6   full 2036 2231    1256 0.417137      0.616896
+   7   full 5916 6138    4561 0.608701      0.770960
+   8   full 2040 2085    1607 0.638205      0.787745
+   9   full 1414 1372     983 0.545202      0.716472
+  10   full 3863 4486    2189 0.355357      0.566658
+  11   full 2255 2415    1725 0.585739      0.764967
+  12   full  810  842     373 0.291634      0.460494
+  13   full 2649 2902    1717 0.447835      0.648169
+  14   full 2259 2347    1690 0.579561      0.748119
+  15   full 1484 1621    1008 0.480687      0.679245
+  16   full 1665 1805    1218 0.540853      0.731532
+  17   full  850  920     547 0.447261      0.643529
+  18   full 1444 1460    1003 0.527617      0.694598
+   1 hw_any 5233 6207    3171 0.383480      0.605962
+   2 hw_any 1476 1577    1205 0.652056      0.816396
+   3 hw_any 1865 1958    1630 0.743274      0.873995
+   4 hw_any 7352 7434    6423 0.768026      0.873640
+   5 hw_any 2659 2720    2416 0.815390      0.908612
+   6 hw_any 1730 2009    1243 0.497997      0.718497
+   7 hw_any 5653 5941    4537 0.642908      0.802583
+   8 hw_any 1819 1906    1581 0.737407      0.869159
+   9 hw_any 1178 1213     969 0.681435      0.822581
+  10 hw_any 3424 3989    2175 0.415235      0.635222
+  11 hw_any 1937 2017    1687 0.744155      0.870934
+  12 hw_any  462  517     369 0.604918      0.798701
+  13 hw_any 2333 2572    1699 0.529944      0.728247
+  14 hw_any 1984 2030    1668 0.710997      0.840726
+  15 hw_any 1250 1320     995 0.631746      0.796000
+  16 hw_any 1439 1583    1202 0.660440      0.835302
+  17 hw_any  681  722     538 0.621965      0.790015
+  18 hw_any 1260 1245     980 0.642623      0.787149
+   1  no_hw  612  648      85 0.072340      0.138889
+   2  no_hw  426  384      21 0.026616      0.054688
+   3  no_hw  321  395      27 0.039187      0.084112
+   4  no_hw  374  349     122 0.202995      0.349570
+   5  no_hw  346  287      32 0.053245      0.111498
+   6  no_hw  306  222      13 0.025243      0.058559
+   7  no_hw  263  197      24 0.055046      0.121827
+   8  no_hw  221  179      26 0.069519      0.145251
+   9  no_hw  236  159      14 0.036745      0.088050
+  10  no_hw  439  497      14 0.015184      0.031891
+  11  no_hw  318  398      38 0.056047      0.119497
+  12  no_hw  348  325       4 0.005979      0.012308
+  13  no_hw  316  330      18 0.028662      0.056962
+  14  no_hw  275  317      22 0.038596      0.080000
+  15  no_hw  234  301      13 0.024904      0.055556
+  16  no_hw  226  222      16 0.037037      0.072072
+  17  no_hw  169  198       9 0.025140      0.053254
+  18  no_hw  184  215      23 0.061170      0.125000
+### planted.csv
+              cell  shape  sig copies  rec_static  seeded_all_planted  n
+     static_single single   12   0123          29                  29 40
+     static_single single   20   0123          36                  36 40
+     static_single single   40   0123          40                  40 40
+  transient_single single   20      0           0                  36 40
+two_of_four_single single   20     01           0                  36 40
+     static_moffat moffat   40   0123          39                  39 40
+### per_detexp.csv
+ group  prog                       exp  det  exptime    valid  seeds_n  n_real  n_inv  jump_any  jump_peak  dnu_peak  outl_peak  pers_peak      real_sig_bins        inv_sig_bins  real_pix_on_static  real_pix_tot
+G1018A  1018 r0101801003001001107_0001    1 66.41188 16702564   366809   15859   2768      1863       1863      3257          0          0  9344;5672;725;118     628;1363;697;80                3240         15859
+G1018A  1018 r0101801003001001108_0001    1 66.41188 16702549   368436   16502   2879      1852       1852      3249          0          0  9543;6111;735;113     648;1473;681;77                3287         16502
+G1018A  1018 r0101801003001001109_0001    1 66.41188 16702471   367347   16212   2779      1841       1841      3242          0          0  9518;5815;760;119     621;1349;731;78                3251         16212
+G1018A  1018 r0101801003001001110_0001    1 66.41188 16702492   367515   16261   2812      1865       1865      3238          0          0  9453;5941;749;118     617;1380;735;80                3270         16261
+G1018A  1018 r0101801003001001107_0001    2 66.41188 16702468   357976   11118   3223       754        754       966          0          0   7563;3377;161;17    165;1901;1098;59                 918         11118
+G1018A  1018 r0101801003001001108_0001    2 66.41188 16702452   360012   11727   3251       790        790      1027          0          0   7916;3617;176;18    140;2046;1013;52                 958         11727
+G1018A  1018 r0101801003001001109_0001    2 66.41188 16702457   358563   11409   3180       800        800      1020          0          0   7706;3513;174;16    148;1865;1117;50                 947         11409
+G1018A  1018 r0101801003001001110_0001    2 66.41188 16702535   358783   11563   3163       785        785      1016          0          0   7816;3555;175;17    174;1789;1145;55                 948         11563
+G1018A  1018 r0101801003001001107_0001    3 66.41188 16694065   333250    9816   3045      1135       1135      1325          0          0     7107;2627;76;6     220;1915;871;39                1247          9816
+G1018A  1018 r0101801003001001108_0001    3 66.41188 16694153   334975   10313   2928      1150       1150      1364          0          0     7449;2766;91;7     224;1926;733;45                1287         10313
+G1018A  1018 r0101801003001001109_0001    3 66.41188 16694109   334236   10067   3009      1136       1136      1331          0          0    7341;2639;76;11     211;1891;860;47                1260         10067
+G1018A  1018 r0101801003001001110_0001    3 66.41188 16694193   333619    9978   2993      1138       1138      1310          0          0     7200;2682;89;7     245;1794;920;34                1253          9978
+G1018A  1018 r0101801003001001107_0001    4 66.41188 16692624   301108   11353    552      4461       4461      5375          0          0   6964;3744;573;72       85;225;210;32                5354         11353
+G1018A  1018 r0101801003001001108_0001    4 66.41188 16692502   302437   11784    560      4498       4498      5408          0          0   7280;3876;565;63       77;221;225;37                5404         11784
+G1018A  1018 r0101801003001001109_0001    4 66.41188 16692533   301320   11517    553      4492       4492      5397          0          0   7054;3833;559;71       74;218;226;35                5360         11517
+G1018A  1018 r0101801003001001110_0001    4 66.41188 16692581   301604   11471    571      4498       4498      5403          0          0   6952;3885;569;65       77;235;223;36                5395         11471
+G1018A  1018 r0101801003001001107_0001    5 66.41188 16699545   329205   11438   1061      1579       1579      1854          0          0    7822;3510;86;20      103;670;272;16                1800         11438
+G1018A  1018 r0101801003001001108_0001    5 66.41188 16699668   330794   12019   1064      1603       1603      1888          0          0    8166;3747;85;21       99;706;245;14                1853         12019
+G1018A  1018 r0101801003001001109_0001    5 66.41188 16699635   330017   11937   1056      1630       1630      1918          0          0    8144;3690;82;21       89;665;285;17                1876         11937
+G1018A  1018 r0101801003001001110_0001    5 66.41188 16699714   330055   11766   1103      1586       1586      1862          0          0    8036;3621;91;18       95;701;292;15                1828         11766
+G1018A  1018 r0101801003001001107_0001    6 66.41188 16694473   311526    7269   3182       690        690       944          0          0   5554;1450;220;45     78;831;2053;220                 926          7269
+G1018A  1018 r0101801003001001108_0001    6 66.41188 16694521   312696    7674   3135       691        691       958          0          0   5783;1618;230;43     75;828;2043;189                 930          7674
+G1018A  1018 r0101801003001001109_0001    6 66.41188 16694501   311770    7407   3116       685        685       955          0          0   5650;1485;228;44     71;780;2069;196                 922          7407
+G1018A  1018 r0101801003001001110_0001    6 66.41188 16694502   312073    7598   3117       709        709       966          0          0   5752;1571;228;47     73;839;2032;173                 941          7598
+G1018A  1018 r0101801003001001107_0001    7 66.41188 16704784   269392    9717  24343      3141       3141      4347          0          0  5980;2722;877;138 5942;15717;2538;146                4113          9717
+G1018A  1018 r0101801003001001108_0001    7 66.41188 16704714   271045   10105  24644      3093       3093      4315          0          0  6354;2714;908;129 5712;16790;2020;122                4089         10105
+G1018A  1018 r0101801003001001109_0001    7 66.41188 16704766   270056    9722  24408      3129       3129      4287          0          0  6053;2665;871;133 5872;16021;2412;103                4099          9722
+G1018A  1018 r0101801003001001110_0001    7 66.41188 16704744   269699    9964  24318      3113       3113      4359          0          0  6209;2737;882;136 5746;15877;2574;121                4118          9964
+G1018A  1018 r0101801003001001107_0001    8 66.41188 16704018   271162    5827    509       996        996      1253          0          0    4541;1188;87;11         96;309;96;8                1240          5827
+G1018A  1018 r0101801003001001108_0001    8 66.41188 16704100   272874    6082    482      1028       1028      1291          0          0    4726;1257;88;11        107;287;79;9                1279          6082
+G1018A  1018 r0101801003001001109_0001    8 66.41188 16704100   271929    5934    482      1030       1030      1297          0          0    4632;1193;100;9         94;282;97;9                1283          5934
+G1018A  1018 r0101801003001001110_0001    8 66.41188 16704014   272086    6067    485      1021       1021      1300          0          0    4757;1214;85;11        95;277;107;6                1269          6067
+G1018A  1018 r0101801003001001107_0001    9 66.41188 16705681   276746    6157   5392       594        594       861          0          0     4966;1102;80;9     632;3838;901;21                 800          6157
+G1018A  1018 r0101801003001001108_0001    9 66.41188 16705591   278407    6410   5286       603        603       847          0          0    5157;1157;86;10     638;3854;756;38                 792          6410
+G1018A  1018 r0101801003001001109_0001    9 66.41188 16705652   277438    6098   5273       575        575       814          0          0     4910;1104;75;9     675;3689;887;22                 775          6098
+G1018A  1018 r0101801003001001110_0001    9 66.41188 16705614   277527    6284   5322       592        592       852          0          0    5023;1163;87;11     573;3794;930;25                 792          6284
+G1018A  1018 r0101801003001001107_0001   10 66.41188 16700357   367854   14666    900      1259       1259      2167          0          0   8818;5188;561;99      287;389;191;33                2134         14666
+G1018A  1018 r0101801003001001108_0001   10 66.41188 16700109   370220   15468    895      1230       1230      2147          0          0   9268;5553;552;95      280;396;188;31                2122         15468
+G1018A  1018 r0101801003001001109_0001   10 66.41188 16700071   368861   15133    871      1234       1234      2169          0          0   9145;5354;538;96      284;368;185;34                2117         15133
+G1018A  1018 r0101801003001001110_0001   10 66.41188 16700379   368697   14906    852      1245       1245      2145          0          0  9000;5245;560;101      268;361;191;32                2128         14906
+G1018A  1018 r0101801003001001107_0001   11 66.41188 16698093   351185   11365   2335      1132       1132      1342          0          0   7777;3458;117;13     171;1438;677;49                1296         11365
+G1018A  1018 r0101801003001001108_0001   11 66.41188 16698270   353623   11773   2350      1138       1138      1334          0          0   7916;3725;121;11     172;1451;695;32                1292         11773
+G1018A  1018 r0101801003001001109_0001   11 66.41188 16698198   352417   11541   2405      1140       1140      1335          0          0   7798;3602;128;13     222;1424;726;33                1287         11541
+G1018A  1018 r0101801003001001110_0001   11 66.41188 16698177   352144   11486   2348      1135       1135      1346          0          0   7794;3564;117;11     145;1448;701;54                1296         11486
+G1018A  1018 r0101801003001001107_0001   12 66.41188 16699708   305443    6254    936       264        264       319          0          0     5016;1160;70;8      30;128;545;233                 326          6254
+G1018A  1018 r0101801003001001108_0001   12 66.41188 16699750   307091    6668    863       261        261       321          0          0     5323;1267;71;7      25;124;509;205                 321          6668
+G1018A  1018 r0101801003001001109_0001   12 66.41188 16699670   305975    6424    940       274        274       330          0          0     5141;1205;70;8      27;139;531;243                 332          6424
+G1018A  1018 r0101801003001001110_0001   12 66.41188 16699683   306046    6443    917       265        265       325          0          0     5152;1211;74;6      36;125;542;214                 329          6443
+G1018A  1018 r0101801003001001107_0001   13 66.41188 16701631   346510   12541   5296      1091       1091      1573          0          0   8341;3903;262;35    470;3557;1201;68                1510         12541
+G1018A  1018 r0101801003001001108_0001   13 66.41188 16701571   348767   13155   5298      1117       1117      1638          0          0   8637;4179;303;36     466;3791;997;44                1564         13155
+G1018A  1018 r0101801003001001109_0001   13 66.41188 16701584   347658   12891   5452      1127       1127      1614          0          0   8512;4076;266;37    491;3708;1216;37                1542         12891
+G1018A  1018 r0101801003001001110_0001   13 66.41188 16701694   347331   12673   5356      1132       1132      1623          0          0   8373;3982;283;35    460;3652;1199;45                1555         12673
+G1018A  1018 r0101801003001001107_0001   14 66.41188 16703891   337674   11372   7166      1170       1170      1534          0          0   7984;3210;145;33   302;4147;2604;113                1396         11372
+G1018A  1018 r0101801003001001108_0001   14 66.41188 16703988   339683   11931   7379      1177       1177      1569          0          0   8291;3447;160;33   290;4398;2588;103                1401         11931
+G1018A  1018 r0101801003001001109_0001   14 66.41188 16703939   338592   11737   7324      1174       1174      1532          0          0   8164;3401;138;34   302;4292;2626;104                1397         11737
+G1018A  1018 r0101801003001001110_0001   14 66.41188 16703989   338252   11620   7301      1186       1186      1540          0          0   8165;3277;145;33   266;4270;2653;112                1408         11620
+G1018A  1018 r0101801003001001107_0001   15 66.41188 16704032   317042    9156   1673       666        666       919          0          0   6922;2109;107;18     136;1038;472;27                 884          9156
+G1018A  1018 r0101801003001001108_0001   15 66.41188 16703943   319149    9583   1664       684        684       940          0          0   7144;2304;113;22     110;1115;414;25                 906          9583
+G1018A  1018 r0101801003001001109_0001   15 66.41188 16704003   318208    9190   1625       688        688       936          0          0   6829;2221;118;22     109;1057;435;24                 897          9190
+G1018A  1018 r0101801003001001110_0001   15 66.41188 16703924   318181    9213   1580       672        672       916          0          0   6940;2140;113;20      114;998;442;26                 884          9213
+G1018A  1018 r0101801003001001107_0001   16 66.41188 16703950   311138    8330    498       788        788      1049          0          0   6418;1787;111;14        72;290;127;9                1038          8330
+G1018A  1018 r0101801003001001108_0001   16 66.41188 16703999   312934    8605    465       794        794      1049          0          0   6552;1920;117;16         56;302;99;8                1032          8605
+G1018A  1018 r0101801003001001109_0001   16 66.41188 16703969   311725    8506    479       766        766      1040          0          0   6545;1834;111;16        61;286;127;5                1019          8506
+G1018A  1018 r0101801003001001110_0001   16 66.41188 16703925   311887    8449    502       770        770      1020          0          0   6495;1828;110;16       74;296;121;11                1012          8449
+G1018A  1018 r0101801003001001107_0001   17 66.41188 16699806   297062    5925   1883       407        407       487          0          0     4734;1104;78;9     31;310;1283;259                 456          5925
+G1018A  1018 r0101801003001001108_0001   17 66.41188 16699497   299075    6352   1905       401        401       484          0          0     5062;1203;80;7     28;344;1266;267                 455          6352
+G1018A  1018 r0101801003001001109_0001   17 66.41188 16699433   297764    6233   1913       390        390       477          0          0     5060;1092;73;8     37;338;1278;260                 448          6233
+G1018A  1018 r0101801003001001110_0001   17 66.41188 16699509   297706    6126   1869       395        395       485          0          0     4920;1122;76;8     30;361;1226;252                 447          6126
+G1018A  1018 r0101801003001001107_0001   18 66.41188 16702540   271566    4302  10738       696        696       857          0          0      3545;667;82;8   174;3486;6641;437                 768          4302
+G1018A  1018 r0101801003001001108_0001   18 66.41188 16702420   272873    4367  11017       688        688       862          0          0      3593;683;82;9   216;2997;7345;459                 761          4367
+G1018A  1018 r0101801003001001109_0001   18 66.41188 16702334   272017    4246  11091       682        682       845          0          0      3504;661;72;9   209;3101;7283;498                 763          4246
+G1018A  1018 r0101801003001001110_0001   18 66.41188 16702333   272057    4131  10924       684        684       862          0          0      3372;670;80;9   176;3315;6960;473                 771          4131
+G1018B  1018 r0101802001001001107_0001    1 66.41188 16702363   365448   16779   3972      1886       1886      3324          0          0 9688;5927;1017;147   966;1782;1036;188                3803         16779
+G1018B  1018 r0101802001001001108_0001    1 66.41188 16702528   366342   17165   3985      1881       1881      3292          0          0 9826;6176;1017;146    968;1827;994;196                3874         17165
+G1018B  1018 r0101802001001001109_0001    1 66.41188 16702579   365697   16661   3862      1909       1909      3298          0          0 9514;5992;1007;148   903;1718;1035;206                3815         16661
+G1018B  1018 r0101802001001001110_0001    1 66.41188 16702549   365747   16809   3953      1904       1904      3344          0          0 9626;6022;1017;144   942;1762;1045;204                3881         16809
+G1018B  1018 r0101802001001001107_0001    2 66.41188 16702693   353084   11264   3227       785        785      1007          0          0   7744;3297;204;19     219;2077;895;36                 969         11264
+G1018B  1018 r0101802001001001108_0001    2 66.41188 16702803   354579   11336   3179       797        797      1041          0          0   7702;3395;216;23     198;2081;860;40                1008         11336
+G1018B  1018 r0101802001001001109_0001    2 66.41188 16702778   353596   11075   3228       795        795      1031          0          0   7549;3303;205;18     194;2014;984;36                 996         11075
+G1018B  1018 r0101802001001001110_0001    2 66.41188 16702705   353551   11274   3186       797        797      1048          0          0   7791;3240;221;22     189;2054;898;45                1010         11274
+G1018B  1018 r0101802001001001107_0001    3 66.41188 16692815   341335   10660   2969      1135       1135      1346          0          0   7422;3043;176;19     226;1883;811;49                1294         10660
+G1018B  1018 r0101802001001001108_0001    3 66.41188 16692900   342483   10758   2955      1097       1097      1290          0          0   7444;3111;179;24     220;1908;788;39                1256         10758
+G1018B  1018 r0101802001001001109_0001    3 66.41188 16692831   341937   10623   2934      1133       1133      1324          0          0   7356;3068;178;21     241;1804;856;33                1281         10623
+G1018B  1018 r0101802001001001110_0001    3 66.41188 16692790   342158   10632   3024      1108       1108      1335          0          0   7350;3087;177;18     218;1942;820;44                1284         10632
+G1018B  1018 r0101802001001001107_0001    4 66.41188 16693291   300534   11595    728      4511       4511      5437          0          0   7013;3852;659;71      136;300;243;49                5445         11595
+G1018B  1018 r0101802001001001108_0001    4 66.41188 16693335   301116   11671    737      4480       4480      5389          0          0   7190;3765;643;73      124;308;266;39                5435         11671
+G1018B  1018 r0101802001001001109_0001    4 66.41188 16693374   300337   11557    716      4511       4511      5408          0          0   7086;3761;643;67      118;283;272;43                5434         11557
+G1018B  1018 r0101802001001001110_0001    4 66.41188 16693262   300953   11782    711      4500       4500      5422          0          0   7217;3848;648;69      119;268;281;43                5454         11782
+G1018B  1018 r0101802001001001107_0001    5 66.41188 16700256   316511   10830   1158      1630       1630      1923          0          0   7620;3080;105;25      135;775;238;10                1907         10830
+G1018B  1018 r0101802001001001108_0001    5 66.41188 16700207   317194   10995   1185      1643       1643      1945          0          0   7631;3231;109;24      123;813;239;10                1920         10995
+G1018B  1018 r0101802001001001109_0001    5 66.41188 16700215   316560   10786   1150      1642       1642      1941          0          0   7526;3128;107;25      131;760;248;11                1916         10786
+G1018B  1018 r0101802001001001110_0001    5 66.41188 16700185   316964   10771   1189      1604       1604      1891          0          0   7580;3058;107;26      133;820;226;10                1887         10771
+G1018B  1018 r0101802001001001107_0001    6 66.41188 16695663   289720    6198   3311       744        744      1054          0          0   4806;1078;259;55   118;1344;1736;113                1100          6198
+G1018B  1018 r0101802001001001108_0001    6 66.41188 16695569   291069    6490   3265       726        726      1031          0          0   5033;1144;257;56   113;1297;1720;135                1116          6490
+G1018B  1018 r0101802001001001109_0001    6 66.41188 16695524   290313    6278   3322       712        712      1011          0          0   4918;1048;257;55   122;1382;1702;116                1080          6278
+G1018B  1018 r0101802001001001110_0001    6 66.41188 16695623   290432    6306   3313       710        710      1032          0          0   4908;1093;247;58   112;1288;1801;112                1105          6306
+G1018B  1018 r0101802001001001107_0001    7 66.41188 16704644   264054    9829  25357      3093       3093      4334          0          0  5926;2765;996;142  6900;16498;1880;79                4264          9829
+G1018B  1018 r0101802001001001108_0001    7 66.41188 16704660   264080    9879  25533      3096       3096      4316          0          0  5935;2815;985;144  6742;16785;1909;97                4257          9879
+G1018B  1018 r0101802001001001109_0001    7 66.41188 16704665   263618    9797  25722      3096       3096      4359          0          0 5872;2778;1007;140 6004;17009;2608;101                4282          9797
+G1018B  1018 r0101802001001001110_0001    7 66.41188 16704614   264250    9923  25060      3072       3072      4342          0          0 6017;2760;1000;146 6821;16257;1879;103                4253          9923
+G1018B  1018 r0101802001001001107_0001    8 66.41188 16704455   262061    5374    573      1008       1008      1304          0          0    4180;1071;114;9       115;351;96;11                1306          5374
+G1018B  1018 r0101802001001001108_0001    8 66.41188 16704603   262990    5604    591      1037       1037      1335          0          0    4345;1131;119;9      108;367;105;11                1343          5604
+G1018B  1018 r0101802001001001109_0001    8 66.41188 16704700   262224    5397    594      1020       1020      1287          0          0   4193;1084;110;10      127;345;107;15                1287          5397
+G1018B  1018 r0101802001001001110_0001    8 66.41188 16704552   262748    5387    588      1035       1035      1321          0          0   4201;1064;112;10       122;361;92;13                1329          5387
+G1018B  1018 r0101802001001001107_0001    9 66.41188 16706587   265840    5286   5288       599        599       856          0          0     4286;902;85;13    1090;3739;449;10                 809          5286
+G1018B  1018 r0101802001001001108_0001    9 66.41188 16706536   266229    5386   5547       596        596       851          0          0     4390;892;92;12    1137;3897;497;16                 835          5386
+G1018B  1018 r0101802001001001109_0001    9 66.41188 16706542   266054    5320   5389       597        597       844          0          0     4347;877;83;13     1034;3740;606;9                 823          5320
+G1018B  1018 r0101802001001001110_0001    9 66.41188 16706582   266041    5182   5426       583        583       817          0          0     4205;883;83;11      976;3889;552;9                 811          5182
+G1018B  1018 r0101802001001001107_0001   10 66.41188 16700133   370705   15689   1574      1267       1267      2290          0          0  9197;5650;720;122      457;590;446;81                2446         15689
+G1018B  1018 r0101802001001001108_0001   10 66.41188 16699997   371639   15980   1580      1251       1251      2278          0          0  9438;5724;694;124      457;608;436;79                2440         15980
+G1018B  1018 r0101802001001001109_0001   10 66.41188 16700031   371342   15737   1582      1276       1276      2265          0          0  9259;5700;657;121      457;623;420;82                2427         15737
+G1018B  1018 r0101802001001001110_0001   10 66.41188 16700079   371169   15818   1532      1254       1254      2287          0          0  9234;5774;689;121      394;622;437;79                2470         15818
+G1018B  1018 r0101802001001001107_0001   11 66.41188 16698114   350756   11747   2394      1103       1103      1302          0          0   7981;3603;151;12     186;1374;799;35                1276         11747
+G1018B  1018 r0101802001001001108_0001   11 66.41188 16698281   351700   11932   2331      1111       1111      1332          0          0   7953;3826;138;15     181;1425;688;37                1305         11932
+G1018B  1018 r0101802001001001109_0001   11 66.41188 16698357   350736   11789   2359      1122       1122      1334          0          0   7927;3731;118;13     209;1398;712;40                1313         11789
+G1018B  1018 r0101802001001001110_0001   11 66.41188 16698346   350915   11708   2348      1101       1101      1314          0          0   7867;3687;140;14     171;1436;712;29                1289         11708
+G1018B  1018 r0101802001001001107_0001   12 66.41188 16699717   316390    6733    866       273        273       345          0          0     5331;1311;82;9      28;184;490;164                 352          6733
+G1018B  1018 r0101802001001001108_0001   12 66.41188 16699996   317173    6957    881       268        268       340          0          0    5526;1336;85;10      38;166;501;176                 336          6957
+G1018B  1018 r0101802001001001109_0001   12 66.41188 16699981   316596    6944    934       274        274       341          0          0     5581;1271;84;8      35;177;519;203                 341          6944
+G1018B  1018 r0101802001001001110_0001   12 66.41188 16699944   316732    6925    893       282        282       354          0          0     5517;1310;92;6      45;144;495;209                 346          6925
+G1018B  1018 r0101802001001001107_0001   13 66.41188 16702350   348187   12980   5272      1095       1095      1619          0          0   8586;3971;374;49    539;3539;1119;75                1643         12980
+G1018B  1018 r0101802001001001108_0001   13 66.41188 16702284   348914   13160   5190      1082       1082      1628          0          0   8715;4036;364;45    559;3490;1068;73                1665         13160
+G1018B  1018 r0101802001001001109_0001   13 66.41188 16702248   348031   12804   5239      1106       1106      1632          0          0   8415;3957;387;45    564;3351;1251;73                1649         12804
+G1018B  1018 r0101802001001001110_0001   13 66.41188 16702126   348271   12954   5159      1113       1113      1632          0          0   8516;4016;372;50    536;3485;1079;59                1676         12954
+G1018B  1018 r0101802001001001107_0001   14 66.41188 16703484   333856   11641   7501      1151       1151      1507          0          0   8091;3309;206;35    256;4398;2777;70                1402         11641
+G1018B  1018 r0101802001001001108_0001   14 66.41188 16703484   335067   11735   7574      1159       1159      1543          0          0   8070;3427;200;38    279;4559;2661;75                1421         11735
+G1018B  1018 r0101802001001001109_0001   14 66.41188 16703446   333828   11677   7677      1181       1181      1553          0          0   8028;3420;193;36    351;4516;2727;83                1435         11677
+G1018B  1018 r0101802001001001110_0001   14 66.41188 16703376   334004   11594   7630      1170       1170      1556          0          0   7862;3504;193;35    298;4390;2865;77                1447         11594
+G1018B  1018 r0101802001001001107_0001   15 66.41188 16703291   315823    9438   1882       670        670       928          0          0   6899;2360;156;23     116;1177;558;31                 922          9438
+G1018B  1018 r0101802001001001108_0001   15 66.41188 16703259   316145    9525   1872       654        654       918          0          0   6861;2474;168;22     107;1131;594;40                 921          9525
+G1018B  1018 r0101802001001001109_0001   15 66.41188 16703327   315733    9484   1837       658        658       906          0          0   6902;2408;152;22     121;1031;658;27                 898          9484
+G1018B  1018 r0101802001001001110_0001   15 66.41188 16703269   315895    9588   1818       646        646       893          0          0   6938;2460;168;22     117;1050;622;29                 899          9588
+G1018B  1018 r0101802001001001107_0001   16 66.41188 16704716   300350    7664    631       761        761      1087          0          0   5846;1661;144;13       98;389;126;18                1106          7664
+G1018B  1018 r0101802001001001108_0001   16 66.41188 16704701   300895    7793    596       756        756      1066          0          0   5968;1661;151;13       91;379;112;14                1100          7793
+G1018B  1018 r0101802001001001109_0001   16 66.41188 16704730   300108    7646    610       737        737      1031          0          0    5876;1616;145;9      104;360;130;16                1070          7646
+G1018B  1018 r0101802001001001110_0001   16 66.41188 16704756   300685    7710    633       755        755      1065          0          0   5895;1651;152;12      103;378;136;16                1096          7710
+G1018B  1018 r0101802001001001107_0001   17 66.41188 16700208   290328    5988   1916       400        400       495          0          0      4956;966;59;7     36;463;1180;237                 468          5988
+G1018B  1018 r0101802001001001108_0001   17 66.41188 16700169   291318    6027   1925       396        396       493          0          0      5034;924;61;8     44;448;1216;217                 471          6027
+G1018B  1018 r0101802001001001109_0001   17 66.41188 16700227   290949    5842   1945       394        394       492          0          0      4862;914;57;9     46;430;1234;235                 467          5842
+G1018B  1018 r0101802001001001110_0001   17 66.41188 16700278   290542    5960   1861       401        401       491          0          0      4911;980;62;7     40;433;1155;233                 473          5960
+G1018B  1018 r0101802001001001107_0001   18 66.41188 16702646   268949    4271  11071       672        672       862          0          0      3467;719;76;9   216;3321;7130;404                 786          4271
+G1018B  1018 r0101802001001001108_0001   18 66.41188 16702684   269562    4377  10939       670        670       862          0          0      3545;739;84;9   214;3485;6850;390                 799          4377
+G1018B  1018 r0101802001001001109_0001   18 66.41188 16702738   268753    4354  11228       661        661       852          0          0      3546;720;79;9   215;3226;7341;446                 768          4354
+G1018B  1018 r0101802001001001110_0001   18 66.41188 16702784   269211    4248  11053       668        668       865          0          0     3426;726;86;10   215;3319;7111;408                 794          4248
+ G1006  1006 r0100601001001007023_0001    1 60.08694 16703422   319507   13081   2970      1927       1927      3448          0          0  8420;3847;699;115     807;1607;527;29                3465         13081
+ G1006  1006 r0100601001001007024_0001    1 60.08694 16703633   321797   13041   2921      1891       1891      3455          0          0  8414;3825;682;120     777;1612;499;33                3481         13041
+ G1006  1006 r0100601001001007025_0001    1 60.08694 16703589   327012   13351   2877      1920       1920      3410          0          0  8522;4016;694;119     666;1651;531;29                3424         13351
+ G1006  1006 r0100601001001007026_0001    1 60.08694 16703696   330737   13797   2838      1909       1909      3495          0          0  8900;4082;699;116     707;1601;496;34                3465         13797
+ G1006  1006 r0100601001001007023_0001    2 60.08694 16702988   334344    9897   3203       781        781      1054          0          0   7210;2532;140;15     178;2142;841;42                 980          9897
+ G1006  1006 r0100601001001007024_0001    2 60.08694 16703246   334689    9647   3188       813        813      1068          0          0   7089;2411;129;18     149;2126;894;19                 998          9647
+ G1006  1006 r0100601001001007025_0001    2 60.08694 16703088   338186   10053   3139       821        821      1056          0          0   7251;2649;139;14     167;2137;814;21                 997         10053
+ G1006  1006 r0100601001001007026_0001    2 60.08694 16702891   337863    9930   3217       790        790      1051          0          0   7161;2611;143;15     160;2079;951;27                 983          9930
+ G1006  1006 r0100601001001007023_0001    3 60.08694 16694157   321655    9523   2890      1210       1210      1455          0          0     7096;2342;79;6     222;1762;887;19                1391          9523
+ G1006  1006 r0100601001001007024_0001    3 60.08694 16693771   319499    9141   3040      1212       1212      1459          0          0     6787;2256;89;9     219;2005;797;19                1391          9141
+ G1006  1006 r0100601001001007025_0001    3 60.08694 16693903   323327    9488   3016      1164       1164      1391          0          0    6969;2408;106;5     232;1909;847;28                1341          9488
+ G1006  1006 r0100601001001007026_0001    3 60.08694 16693983   323961    9552   2987      1191       1191      1411          0          0    7030;2412;104;6     232;1837;893;25                1360          9552
+ G1006  1006 r0100601001001007023_0001    4 60.08694 16694244   267114    9653    559      4594       4594      5668          0          0   5672;3356;553;72       76;316;134;33                5640          9653
+ G1006  1006 r0100601001001007024_0001    4 60.08694 16693634   267714    9672    558      4600       4600      5669          0          0   5735;3327;544;66       92;283;158;25                5633          9672
+ G1006  1006 r0100601001001007025_0001    4 60.08694 16693961   270770   10072    589      4628       4628      5664          0          0   6066;3381;556;69       90;303;164;32                5636         10072
+ G1006  1006 r0100601001001007026_0001    4 60.08694 16693930   272397    9933    562      4593       4593      5616          0          0   5959;3348;554;72       84;293;154;31                5585          9933
+ G1006  1006 r0100601001001007023_0001    5 60.08694 16700138   294551    9412   1106      1686       1686      1985          0          0    6801;2496;93;22       126;778;196;6                1950          9412
+ G1006  1006 r0100601001001007024_0001    5 60.08694 16700058   297260    9273   1092      1686       1686      1971          0          0    6806;2359;85;23       103;769;211;9                1945          9273
+ G1006  1006 r0100601001001007025_0001    5 60.08694 16699832   301819    9924   1123      1679       1679      1968          0          0    7240;2578;87;19       111;805;203;4                1940          9924
+ G1006  1006 r0100601001001007026_0001    5 60.08694 16699639   304306   10112   1093      1666       1666      1984          0          0    7279;2741;72;20       105;780;202;6                1957         10112
+ G1006  1006 r0100601001001007023_0001    6 60.08694 16694794   287006    5991   3016       706        706      1002          0          0   4759;1009;181;42     85;1505;1331;95                 967          5991
+ G1006  1006 r0100601001001007024_0001    6 60.08694 16695178   285934    5826   3134       720        720      1003          0          0    4676;933;177;40     77;1442;1516;99                 972          5826
+ G1006  1006 r0100601001001007025_0001    6 60.08694 16694935   288669    6007   3127       704        704       958          0          0    4804;982;176;45    77;1276;1630;144                 939          6007
+ G1006  1006 r0100601001001007026_0001    6 60.08694 16694999   289830    6136   3130       720        720      1006          0          0   4827;1081;184;44    75;1223;1713;119                 975          6136
+ G1006  1006 r0100601001001007023_0001    7 60.08694 16705831   226882    7572  26340      3134       3134      4357          0          0  4351;2226;867;128  6873;18307;1110;50                4207          7572
+ G1006  1006 r0100601001001007024_0001    7 60.08694 16705706   229429    7561  25405      3145       3145      4384          0          0  4347;2206;869;139  7369;16945;1052;39                4228          7561
+ G1006  1006 r0100601001001007025_0001    7 60.08694 16705513   235656    8023  25194      3136       3136      4360          0          0  4753;2270;869;131  7133;16979;1041;41                4170          8023
+ G1006  1006 r0100601001001007026_0001    7 60.08694 16705144   240002    8266  24643      3086       3086      4356          0          0  4997;2284;851;134  6932;16556;1118;37                4151          8266
+ G1006  1006 r0100601001001007023_0001    8 60.08694 16704782   243454    4551    506      1030       1030      1321          0          0     3547;908;83;13        83;362;49;12                1296          4551
+ G1006  1006 r0100601001001007024_0001    8 60.08694 16704707   245595    4429    491      1011       1011      1307          0          0     3444;888;85;12         91;348;46;6                1284          4429
+ G1006  1006 r0100601001001007025_0001    8 60.08694 16704497   250144    4835    509      1041       1041      1320          0          0     3792;945;88;10         87;347;69;6                1304          4835
+ G1006  1006 r0100601001001007026_0001    8 60.08694 16704429   254259    5021    499      1030       1030      1318          0          0     3982;941;86;12         76;338;80;5                1297          5021
+ G1006  1006 r0100601001001007023_0001    9 60.08694 16706030   256913    4968   5779       620        620       832          0          0     4085;798;73;12     538;4528;698;15                 792          4968
+ G1006  1006 r0100601001001007024_0001    9 60.08694 16706262   251908    4629   5841       628        628       855          0          0      3790;754;76;9      494;4594;746;7                 806          4629
+ G1006  1006 r0100601001001007025_0001    9 60.08694 16706349   250467    4787   6043       623        623       859          0          0     3886;815;76;10     432;4784;816;11                 801          4787
+ G1006  1006 r0100601001001007026_0001    9 60.08694 16705978   250697    4975   6346       622        622       865          0          0      4037;856;73;9      390;4988;964;4                 813          4975
+ G1006  1006 r0100601001001007023_0001   10 60.08694 16700412   351175   13883    915      1308       1308      2202          0          0   9031;4261;505;86      301;382;207;25                2162         13883
+ G1006  1006 r0100601001001007024_0001   10 60.08694 16699899   352023   13757    857      1301       1301      2246          0          0   8905;4241;516;95      281;357;195;24                2228         13757
+ G1006  1006 r0100601001001007025_0001   10 60.08694 16699871   357555   14327    852      1303       1303      2217          0          0   9058;4677;504;88      288;354;190;20                2177         14327
+ G1006  1006 r0100601001001007026_0001   10 60.08694 16699681   360115   14693    845      1230       1230      2172          0          0   9400;4744;454;95      281;343;196;25                2103         14693
+ G1006  1006 r0100601001001007023_0001   11 60.08694 16698227   345731   11267   2252      1158       1158      1381          0          0   8017;3130;110;10     169;1335;729;19                1325         11267
+ G1006  1006 r0100601001001007024_0001   11 60.08694 16697954   344164   10923   2276      1178       1178      1390          0          0    7813;2966;135;9     172;1385;692;27                1352         10923
+ G1006  1006 r0100601001001007025_0001   11 60.08694 16697781   344366   11336   2282      1176       1176      1412          0          0   7924;3260;142;10     166;1311;780;25                1351         11336
+ G1006  1006 r0100601001001007026_0001   11 60.08694 16697900   343729   11224   2306      1171       1171      1377          0          0   7957;3128;129;10     152;1422;709;23                1341         11224
+ G1006  1006 r0100601001001007023_0001   12 60.08694 16698865   313181    6833    831       276        276       326          0          0     5457;1308;62;6      28;182;439;182                 310          6833
+ G1006  1006 r0100601001001007024_0001   12 60.08694 16698997   307021    6370    866       276        276       333          0          0     5127;1172;65;6      34;172;491;169                 325          6370
+ G1006  1006 r0100601001001007025_0001   12 60.08694 16699268   306166    6512    882       266        266       342          0          0     5246;1193;67;6      28;151;525;178                 318          6512
+ G1006  1006 r0100601001001007026_0001   12 60.08694 16699849   303471    6184    884       266        266       327          0          0     5043;1078;58;5      30;135;539;180                 311          6184
+ G1006  1006 r0100601001001007023_0001   13 60.08694 16701278   343186   12557   4945      1081       1081      1619          0          0   8564;3712;252;29    334;3268;1314;29                1527         12557
+ G1006  1006 r0100601001001007024_0001   13 60.08694 16700881   342954   12461   4921      1125       1125      1652          0          0   8511;3670;245;35    332;3305;1266;18                1581         12461
+ G1006  1006 r0100601001001007025_0001   13 60.08694 16701292   345680   12757   4968      1116       1116      1629          0          0   8594;3887;243;33    363;3203;1379;23                1563         12757
+ G1006  1006 r0100601001001007026_0001   13 60.08694 16701204   343982   12367   5002      1122       1122      1632          0          0   8466;3625;242;34    339;3268;1364;31                1557         12367
+ G1006  1006 r0100601001001007023_0001   14 60.08694 16703547   329511   11192   7840      1171       1171      1576          0          0   7832;3158;171;31    152;3828;3798;62                1433         11192
+ G1006  1006 r0100601001001007024_0001   14 60.08694 16703129   328973   10954   7597      1177       1177      1546          0          0   7686;3073;167;28    164;4039;3338;56                1423         10954
+ G1006  1006 r0100601001001007025_0001   14 60.08694 16703515   333248   11458   7417      1149       1149      1557          0          0   7995;3253;180;30    151;3980;3229;57                1415         11458
+ G1006  1006 r0100601001001007026_0001   14 60.08694 16703191   334240   11385   7156      1145       1145      1558          0          0   8005;3189;162;29    162;3974;2963;57                1390         11385
+ G1006  1006 r0100601001001007023_0001   15 60.08694 16703446   321424    9708   1596       687        687       929          0          0   7421;2167;102;18      69;1023;493;11                 888          9708
+ G1006  1006 r0100601001001007024_0001   15 60.08694 16703165   314800    9055   1650       681        681       920          0          0   6952;1975;107;21      90;1047;501;12                 889          9055
+ G1006  1006 r0100601001001007025_0001   15 60.08694 16703492   314470    9197   1681       703        703       947          0          0    7032;2049;97;19      69;1043;550;19                 892          9197
+ G1006  1006 r0100601001001007026_0001   15 60.08694 16703782   313134    9155   1663       671        671       910          0          0   7010;2013;114;18      69;1042;541;11                 869          9155
+ G1006  1006 r0100601001001007023_0001   16 60.08694 16701672   338048   10716    441       751        751       991          0          0    7790;2819;94;13        36;244;155;6                 973         10716
+ G1006  1006 r0100601001001007024_0001   16 60.08694 16701766   335702   10284    435       739        739      1003          0          0   7639;2534;100;11        40;242;145;8                 982         10284
+ G1006  1006 r0100601001001007025_0001   16 60.08694 16701867   335423   10264    394       742        742      1007          0          0    7607;2544;99;14        39;219;130;6                 981         10264
+ G1006  1006 r0100601001001007026_0001   16 60.08694 16702195   333452    9940    434       751        751      1008          0          0    7457;2369;96;18        41;251;134;8                 992          9940
+ G1006  1006 r0100601001001007023_0001   17 60.08694 16698153   302720    6522   1871       415        415       494          0          0    5229;1232;50;11     24;235;1342;270                 468          6522
+ G1006  1006 r0100601001001007024_0001   17 60.08694 16698717   296333    6240   1913       413        413       507          0          0    5160;1020;50;10     30;224;1405;254                 469          6240
+ G1006  1006 r0100601001001007025_0001   17 60.08694 16698946   294799    6225   2008       407        407       507          0          0    5121;1050;44;10     24;306;1433;245                 453          6225
+ G1006  1006 r0100601001001007026_0001   17 60.08694 16699264   294128    5979   1953       404        404       493          0          0     5040;883;45;11     27;247;1449;230                 461          5979
+ G1006  1006 r0100601001001007023_0001   18 60.08694 16701612   279614    4714  10949       729        729       903          0          0      3887;741;81;5   208;2683;7676;382                 827          4714
+ G1006  1006 r0100601001001007024_0001   18 60.08694 16701548   277957    4593  11001       686        686       856          0          0      3713;785;89;6   217;2849;7566;369                 787          4593
+ G1006  1006 r0100601001001007025_0001   18 60.08694 16701652   278423    4798  10923       712        712       913          0          0      3939;768;84;7   212;3152;7101;458                 790          4798
+ G1006  1006 r0100601001001007026_0001   18 60.08694 16701981   276698    4614  11025       693        693       854          0          0      3783;748;78;5   223;2866;7114;822                 761          4614
+### inventory.txt
+1018 r0101801003001001001_0001 filt=f146 seg=r010180100300 nseg=216 last=r0101801003001001216_0001 meta={"/roman/meta/exposure/effective_exposure_time": "66.41188", "/roman/meta/exposure/end_time": "2026-11-17T16:14:34.851", "/roman/meta/exposure/exposure_time": "66.41188", "/roman/meta/exposure/start_time": "2026-11-17T16:13:25.276", "/roman/meta/instrument/optical_element": "F146", "/roman/meta/pointing/target_dec": "-69.56574919789175", "/roman/meta/pointing/target_ra": "80.38666698053642", "/roman/meta/visit/start_time": "2026-11-17T16:04:05.315", "/roman/meta/wcsinfo/dec_ref": "-69.5000407062421", "/roman/meta/wcsinfo/ra_ref": "80.49950090867722", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.313482471 -69.558691405 80.664458040 -69.566238521 80.686299505 -69.440995636 80.337503337 -69.434165957"}
+1018 r0101801004001001001_0001 filt=f146 seg=r010180100400 nseg=1 last=r0101801004001001001_0001 meta={"/roman/meta/exposure/effective_exposure_time": "18.97482", "/roman/meta/exposure/end_time": "2026-11-17T23:17:58.239", "/roman/meta/exposure/exposure_time": "25.29976", "/roman/meta/exposure/start_time": "2026-11-17T23:17:29.776", "/roman/meta/instrument/optical_element": "F146", "/roman/meta/pointing/target_dec": "-69.71720210852516", "/roman/meta/pointing/target_ra": "138.29990088696724", "/roman/meta/visit/start_time": "2026-11-17T23:07:42.606", "/roman/meta/wcsinfo/dec_ref": "-69.64127658248093", "/roman/meta/wcsinfo/ra_ref": "138.26972384936795", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  138.229700110 -69.727762089 138.518243567 -69.656708066 138.310425214 -69.554238427 138.023899060 -69.625445142"}
+1018 r0101802001001001001_0001 filt=f146 seg=r010180200100 nseg=648 last=r0101802001001003216_0001 meta={"/roman/meta/exposure/effective_exposure_time": "66.41188", "/roman/meta/exposure/end_time": "2026-11-29T23:23:54.334", "/roman/meta/exposure/exposure_time": "66.41188", "/roman/meta/exposure/start_time": "2026-11-29T23:22:44.759", "/roman/meta/instrument/optical_element": "F146", "/roman/meta/pointing/target_dec": "-69.5551688894994", "/roman/meta/pointing/target_ra": "80.3473835714929", "/roman/meta/visit/start_time": "2026-11-29T23:03:55.508", "/roman/meta/wcsinfo/dec_ref": "-69.49988098399622", "/roman/meta/wcsinfo/ra_ref": "80.49914700081476", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.280567940 -69.542591220 80.617867418 -69.577245188 80.718704816 -69.456833513 80.382846019 -69.423041435"}
+1006 r0100601001001001001_0001 filt=f213 seg=r010060100100 nseg=392 last=r0100601001001008049_0001 meta={"/roman/meta/exposure/effective_exposure_time": "66.41188", "/roman/meta/exposure/end_time": "2026-11-09T11:59:10.091", "/roman/meta/exposure/exposure_time": "66.41188", "/roman/meta/exposure/start_time": "2026-11-09T11:58:00.517", "/roman/meta/instrument/optical_element": "F213", "/roman/meta/pointing/target_dec": "-69.4499448165414", "/roman/meta/pointing/target_ra": "80.30641737997631", "/roman/meta/visit/start_time": "2026-11-09T11:02:45.183", "/roman/meta/wcsinfo/dec_ref": "-69.37772015887145", "/roman/meta/wcsinfo/ra_ref": "80.37936325323666", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.231085950 -69.448096760 80.577363293 -69.431175820 80.528321367 -69.306901192 80.184511058 -69.324375211"}
+1006 r0100601001001007001_0001 filt=f146 seg=r010060100100 nseg=392 last=r0100601001001008049_0001 meta={"/roman/meta/exposure/effective_exposure_time": "60.08694", "/roman/meta/exposure/end_time": "2026-11-09T21:30:27.940", "/roman/meta/exposure/exposure_time": "60.08694", "/roman/meta/exposure/start_time": "2026-11-09T21:29:24.690", "/roman/meta/instrument/optical_element": "F146", "/roman/meta/pointing/target_dec": "-69.44994823395893", "/roman/meta/pointing/target_ra": "80.30643354259114", "/roman/meta/visit/start_time": "2026-11-09T21:28:34.638", "/roman/meta/wcsinfo/dec_ref": "-69.37772359800351", "/roman/meta/wcsinfo/ra_ref": "80.37937960068717", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.231096145 -69.448095910 80.577388730 -69.431173604 80.528343691 -69.306893796 80.184518331 -69.324369197"}
+1006 r0100601002001001001_0001 filt=f213 seg=r010060100200 nseg=352 last=r0100601002001008044_0001 meta={"/roman/meta/exposure/effective_exposure_time": "66.41188", "/roman/meta/exposure/end_time": "2026-11-10T00:36:35.954", "/roman/meta/exposure/exposure_time": "66.41188", "/roman/meta/exposure/start_time": "2026-11-10T00:35:26.380", "/roman/meta/instrument/optical_element": "F213", "/roman/meta/pointing/target_dec": "-69.18579769959707", "/roman/meta/pointing/target_ra": "80.07723710383469", "/roman/meta/visit/start_time": "2026-11-10T00:34:17.689", "/roman/meta/wcsinfo/dec_ref": "-69.11366943815162", "/roman/meta/wcsinfo/ra_ref": "80.15005761134688", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.002833120 -69.183849200 80.345088838 -69.167385882 80.297955598 -69.043046825 79.958107701 -69.060067745"}
+1006 r0100601002001007001_0001 filt=f146 seg=r010060100200 nseg=352 last=r0100601002001008044_0001 meta={"/roman/meta/exposure/effective_exposure_time": "60.08694", "/roman/meta/exposure/end_time": "2026-11-10T09:25:38.286", "/roman/meta/exposure/exposure_time": "60.08694", "/roman/meta/exposure/start_time": "2026-11-10T09:24:35.037", "/roman/meta/instrument/optical_element": "F146", "/roman/meta/pointing/target_dec": "-69.18579824612658", "/roman/meta/pointing/target_ra": "80.07723488997418", "/roman/meta/visit/start_time": "2026-11-10T09:23:28.969", "/roman/meta/wcsinfo/dec_ref": "-69.11366998018937", "/roman/meta/wcsinfo/ra_ref": "80.15005536200866", "/roman/meta/wcsinfo/s_region": "POLYGON ICRS  80.002833461 -69.183847275 80.345103407 -69.167382380 80.297967019 -69.043038121 79.958105076 -69.060060634"}
+

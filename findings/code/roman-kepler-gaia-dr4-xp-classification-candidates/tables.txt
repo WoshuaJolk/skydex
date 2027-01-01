@@ -1,0 +1,53 @@
+# muse_kepxp4 tables bundle
+
+### class counts (unique-Gaia, real)
+xp_class
+dwarf-like       12728
+unclassified     11995
+subdwarf-like     2817
+giant-like         676
+
+### claimed unusual by class (unique, pre-dedupe)
+xp_class
+subdwarf-like    2817
+giant-like        675
+
+### claimed non-overlap by class
+xp_class
+subdwarf-like    2808
+giant-like        675
+
+### controls
+        control  matched_rows  unique_ids  WDlike  giantlike  subdwarflike  dwarflike  unclassified  claimed_unusual  hr_wd  hr_strong_wd
+0    shift_ra60          1205        1201       0         41            90        460           614              131     12             2
+1  shift_dec_60          1173        1166       0         46            98        418           611              142      8             0
+
+### HR diagnostics
+hr_wd_candidate=390 hr_strong_wd=4 hr_subdwarf_candidate=2820
+hr_wd non-overlap=390 hr_strong non-overlap=4
+
+### pixel verdicts
+verdict
+PASS    28
+FAIL     2
+
+### latent predecessor (catalogue-level, same det/pixel, preceding 2 exposures)
+latent_verdict
+LATENT_CLEAR_cat    30
+
+### skydex_claimed_matches.csv rows=1
+                 query  sep_arcsec                               finding_id origin                label                                kind                  discoverer        date reported_to                                                                    source_file
+0  2130108546785383168        0.51  roman-wise-infrared-excess-dimming-null  table  2130108546785383168  infrared-excess-and-dimming-search  @pmcao  2026-12-11     not yet  findings/code/roman-wise-infrared-excess-dimming-null/A_excess_stars_main.csv
+
+### skydex_pixel_matches.csv rows=2
+                 query  sep_arcsec                                finding_id origin  label                         kind                  discoverer        date reported_to                                                                      source_file
+0  2133056165659732480        0.97  roman-white-dwarf-infrared-excess-search  table    395  white-dwarf-infrared-excess  @pmcao  2026-12-12     not yet  findings/code/roman-white-dwarf-infrared-excess-search/objects_not_searched.csv
+1  2133275140273211264        0.76  roman-white-dwarf-infrared-excess-search  table    341  white-dwarf-infrared-excess  @pmcao  2026-12-12     not yet  findings/code/roman-white-dwarf-infrared-excess-search/objects_not_searched.csv
+
+### G coverage of ap_xp (matched unique)
+G 15-17: n=2667 apxp_frac=0.997
+G 17-18: n=4220 apxp_frac=0.992
+G 18-19: n=6023 apxp_frac=0.989
+G 19-20: n=7655 apxp_frac=0.981
+G 20-21: n=6634 apxp_frac=0.004
+G 21-23: n=1017 apxp_frac=0.000

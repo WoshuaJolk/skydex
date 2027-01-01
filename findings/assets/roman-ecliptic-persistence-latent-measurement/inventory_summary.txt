@@ -1,0 +1,102 @@
+# Ecliptic persistence audit, programs 1020/1083 (on-disk L4 exposures, 660 total)
+1020: 420 exposures, exposures times [np.float64(120.17387), np.float64(306.75962)]
+1083: 240 exposures, exposures times [np.float64(294.10974)]
+
+### segment patterns (suffix set x exptime, count of segments)
+1020 exptime=120.17387 n_exp/segment=2 suffixes=0001,0002 segments=70
+   example segment r0102005008001001001 filt=f158 steps(gap_min,shift_arcsec)=[(2.85, 473.5)]
+1020 exptime=306.75962 n_exp/segment=4 suffixes=0001,0002,0003,0004 segments=70
+   example segment r0102001002001001001 filt=f062 steps(gap_min,shift_arcsec)=[(5.37, 0.1), (5.48, 236.7), (5.37, 0.0)]
+1083 exptime=294.10974 n_exp/segment=3 suffixes=0001,0002,0003 segments=40
+   example segment r0108303005001001001 filt=f213 steps(gap_min,shift_arcsec)=[(5.53, 236.7), (5.53, 236.7)]
+1083 exptime=294.10974 n_exp/segment=24 suffixes=0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024 segments=1
+   example segment r0108301001001001001 filt=f146 steps(gap_min,shift_arcsec)=[(5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0)]
+1083 exptime=294.10974 n_exp/segment=48 suffixes=0001,0002,0003,0004,0005,0006,0007,0008,0009,0010,0011,0012,0013,0014,0015,0016,0017,0018,0019,0020,0021,0022,0023,0024,0025,0026,0027,0028,0029,0030,0031,0032,0033,0034,0035,0036,0037,0038,0039,0040,0041,0042,0043,0044,0045,0046,0047,0048 segments=2
+   example segment r0108301002001001001 filt=f106 steps(gap_min,shift_arcsec)=[(5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0), (5.16, 0.0)]
+
+### pointing clusters: consecutive repeats on disk (next same-program exposure, gap<30 min)
+1020 pointing 0 (229.4908,-3.7446) n_exp=14 consec_steps=14 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 1 (229.4271,-3.7616) n_exp=14 consec_steps=14 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 2 (239.7202,6.0486) n_exp=14 consec_steps=14 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 3 (239.6563,6.0316) n_exp=14 consec_steps=13 separated=6 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 4 (156.4854,10.0753) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 5 (156.5215,10.0307) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 6 (156.5668,10.0663) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 7 (156.5307,10.1108) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 8 (155.4304,19.4153) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 9 (155.4641,19.3680) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 10 (155.5143,19.3998) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 11 (155.4806,19.4471) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 12 (140.8263,26.9576) n_exp=14 consec_steps=14 separated=14 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 13 (140.8668,26.9134) n_exp=14 consec_steps=14 separated=14 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 14 (140.9163,26.9494) n_exp=14 consec_steps=14 separated=14 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 15 (140.8759,26.9936) n_exp=14 consec_steps=12 separated=12 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 16 (228.8453,39.6771) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 17 (228.7851,39.6439) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 18 (228.8281,39.5975) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 19 (228.8883,39.6307) n_exp=7 consec_steps=6 separated=6 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 20 (304.6829,-29.9574) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 21 (304.6198,-29.9412) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 22 (304.6011,-29.9959) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 23 (304.6642,-30.0121) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 24 (337.0977,-8.5719) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 25 (337.0407,-8.5634) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 26 (337.0322,-8.6198) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 27 (337.0892,-8.6282) n_exp=7 consec_steps=6 separated=6 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 28 (247.9885,74.9123) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 29 (247.7863,74.8906) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 30 (247.8698,74.8379) n_exp=7 consec_steps=7 separated=7 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 31 (248.0715,74.8596) n_exp=7 consec_steps=6 separated=6 exptimes=306.75962 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 32 (316.4510,-7.2538) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 33 (316.3428,-7.3298) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 34 (318.0483,-11.6815) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 35 (317.9368,-11.7548) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 36 (319.5601,-16.1462) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 37 (319.4446,-16.2169) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 38 (320.9995,-20.6430) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 39 (320.8793,-20.7112) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 40 (322.3787,-25.1677) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 41 (322.2529,-25.2336) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 42 (323.7093,-29.7165) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 43 (323.5768,-29.7803) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 44 (325.0025,-34.2865) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 45 (324.8619,-34.3481) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 46 (326.2700,-38.8746) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 47 (326.1195,-38.9343) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 48 (327.5247,-43.4784) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 49 (327.3619,-43.5363) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 50 (328.7816,-48.0956) n_exp=7 consec_steps=7 separated=7 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1020 pointing 51 (328.6035,-48.1519) n_exp=7 consec_steps=6 separated=6 exptimes=120.17387 filts=f062,f087,f106,f129,f158,f184,f213 -> HAS separated consecutive repeats
+1083 pointing 0 (303.1874,-19.9726) n_exp=120 consec_steps=117 separated=0 exptimes=294.10974 filts=f106,f146,f158 -> SCOPED STOP (no separated consecutive successor)
+1083 pointing 1 (83.1395,-5.6375) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 2 (83.2033,-5.6204) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 3 (83.2671,-5.6033) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 4 (83.3363,-5.2970) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 5 (83.4001,-5.2798) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 6 (83.4638,-5.2627) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 7 (83.5329,-4.9564) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 8 (83.5966,-4.9392) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 9 (83.6603,-4.9221) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 10 (83.7292,-4.6157) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 11 (83.7929,-4.5986) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 12 (83.8565,-4.5814) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 13 (84.4144,-5.0073) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 14 (84.4781,-4.9900) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 15 (84.5418,-4.9728) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 16 (84.2184,-5.3482) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 17 (84.2821,-5.3310) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 18 (84.3458,-5.3137) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 19 (84.0220,-5.6890) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 20 (84.0858,-5.6718) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 21 (84.1496,-5.6546) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 22 (83.8254,-6.0297) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 23 (83.8893,-6.0126) n_exp=5 consec_steps=5 separated=5 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+1083 pointing 24 (83.9531,-5.9954) n_exp=5 consec_steps=4 separated=4 exptimes=294.10974 filts=f062,f106,f146,f158,f213 -> HAS separated consecutive repeats
+
+### consecutive-step summaries per (prog, exptime_pred, same_filter)
+1020 exptime=120.17387 same_filter=False steps=6 gap_med=2.89min shift_med=473arcsec separated=6
+1020 exptime=120.17387 same_filter=True steps=133 gap_med=3.16min shift_med=473arcsec separated=133
+1020 exptime=306.75962 same_filter=False steps=64 gap_med=6.26min shift_med=205arcsec separated=64
+1020 exptime=306.75962 same_filter=True steps=210 gap_med=5.95min shift_med=205arcsec separated=182
+1083 exptime=294.10974 same_filter=False steps=4 gap_med=5.74min shift_med=473arcsec separated=4
+1083 exptime=294.10974 same_filter=True steps=232 gap_med=5.16min shift_med=0arcsec separated=115

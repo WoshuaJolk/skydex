@@ -1,0 +1,920 @@
+{
+  "schema_note": "Four-night DECam results (v2.1). For the two-opposition reference orbit use results_7yr_recovery.json.",
+  "environment": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "astropy": "8.0.3",
+    "ephemeris": "builtin"
+  },
+  "astrometry_summary": {
+    "n_obs": 21,
+    "n_nights": 4,
+    "dates_utc": [
+      "2013-02-10",
+      "2013-02-11",
+      "2013-02-12",
+      "2013-02-13"
+    ],
+    "astrometry_filters": [
+      "i",
+      "r",
+      "z"
+    ],
+    "first_obs_utc": "2013-02-10T05:10:01.668Z",
+    "last_obs_utc": "2013-02-13T08:21:48.979Z",
+    "span_hr": 75.1965,
+    "span_days": 3.13319,
+    "ra_start_deg": 150.0434814,
+    "dec_start_deg": 2.0253403,
+    "ra_end_deg": 149.9751209,
+    "dec_end_deg": 2.0569637,
+    "total_angular_displacement_arcsec": 271.01,
+    "rate_dra_cosdec_arcsec_hr": -3.27,
+    "rate_ddec_arcsec_hr": 1.507,
+    "speed_arcsec_hr": 3.601,
+    "obs_jd_utc": [
+      2456333.715297,
+      2456333.732446,
+      2456334.590989,
+      2456334.598259,
+      2456334.615497,
+      2456334.856553,
+      2456335.619875,
+      2456335.627149,
+      2456335.634427,
+      2456335.641722,
+      2456335.648994,
+      2456335.656271,
+      2456335.832437,
+      2456335.83971,
+      2456335.846986,
+      2456335.854274,
+      2456335.861556,
+      2456336.582829,
+      2456336.597373,
+      2456336.841219,
+      2456336.848484
+    ]
+  },
+  "photometry_from_ades": {
+    "r": {
+      "n": 11,
+      "mean": 24.537,
+      "std_pop": 0.163,
+      "std_sample": 0.171
+    },
+    "i": {
+      "n": 8,
+      "mean": 24.137,
+      "std_pop": 0.37,
+      "std_sample": 0.396
+    },
+    "z": {
+      "n": 2,
+      "mean": 23.98,
+      "std_pop": 0.27
+    },
+    "r_minus_i_non_simultaneous": 0.4,
+    "r_minus_z_non_simultaneous": 0.557,
+    "g_corroborating_note": "Single 600s archival nsc_dr2 cutout (2013-02-12 07:37 UTC, 3.5 sigma, g ~ 25.73 +/- 0.30); excluded from 21-obs astrometry.",
+    "conditional_size_at_illustrative_35p5_au": {
+      "H_r": 8.98,
+      "H_V_assumed_vr_0p25": 9.23,
+      "diameter_km_pV_0p15": 49.0,
+      "diameter_km_pV_0p05": 84.9
+    }
+  },
+  "illustrative_orbit_6body_dop853": {
+    "note": "Non-unique illustrative fit at fixed Delta=35.5 AU, vr=0 (alternative-integrator cross-check in TDB).",
+    "delta_au": 35.5,
+    "epoch_jd_tdb": 2456335.44474,
+    "elements": {
+      "r_hel": 36.4648,
+      "a": 36.70077,
+      "e": 0.00656,
+      "q": 36.45992,
+      "i": 34.19183,
+      "node": 165.09389,
+      "peri": 331.65846,
+      "M0": 11.47585,
+      "n": 0.00443294,
+      "v_over_vesc": 0.70938,
+      "bound": true
+    },
+    "residuals_6body": {
+      "n_obs": 21,
+      "dof": 38,
+      "chi2": 48.5832,
+      "reduced_chi2": 1.2785,
+      "rms_ra_arcsec": 0.1419,
+      "rms_dec_arcsec": 0.2562,
+      "rms_1d_per_coord_arcsec": 0.2071,
+      "rms_2d_radial_arcsec": 0.2929,
+      "weighted_rms_1d_arcsec": 0.1668
+    },
+    "residuals_2body_crosscheck": {
+      "n_obs": 21,
+      "dof": 38,
+      "chi2": 48.5857,
+      "reduced_chi2": 1.2786,
+      "rms_ra_arcsec": 0.1419,
+      "rms_dec_arcsec": 0.2562,
+      "rms_1d_per_coord_arcsec": 0.2071,
+      "rms_2d_radial_arcsec": 0.2929,
+      "weighted_rms_1d_arcsec": 0.1668
+    }
+  },
+  "unconstrained_6d_diagnostic": {
+    "converged": true,
+    "chi2": 46.666,
+    "dof": 36,
+    "reduced_chi2": 1.296,
+    "delta_hat_au": 37.159,
+    "vr_hat_au_day": 0.019998,
+    "jacobian_condition_number": 575100.0
+  },
+  "admissible_region_2d": {
+    "n_grid_points": 273,
+    "n_bound_points": 64,
+    "min_chi2_overall": 47.577,
+    "min_chi2_bound": 47.629,
+    "best_bound_grid_point": {
+      "delta_au": 40.0,
+      "vr_frac_vesc": 0.8333,
+      "vr_au_day": 0.0031668625642872848,
+      "r_hel_au": 40.96473390274724,
+      "a_au": 234.7428657114024,
+      "e": 0.9614992783531014,
+      "q_au": 9.03776973134999,
+      "i_deg": 72.923067099412,
+      "v_over_vesc": 0.9553771605233924,
+      "bound": true,
+      "chi2": 47.62896830854775,
+      "reduced_chi2": 1.2533939028565197,
+      "rms_1d_arcsec": 0.2018804983442964,
+      "rms_2d_arcsec": 0.28550213873714303
+    },
+    "bound_delta_range_dchi2_lt_4_au": [
+      32.0,
+      47.5
+    ],
+    "bound_delta_range_dchi2_lt_9_au": [
+      32.0,
+      47.5
+    ],
+    "bound_r_hel_range_dchi2_lt_9_au": [
+      32.96,
+      48.46
+    ],
+    "min_bound_delta_any_vr_au": 32.0,
+    "max_bound_delta_any_vr_au": 47.5,
+    "vr0_distance_table": [
+      {
+        "delta_au": 1.5,
+        "r_hel_au": 2.47,
+        "chi2": 15305.17,
+        "rms_1d_arcsec": 3.6583,
+        "rms_2d_arcsec": 5.1736,
+        "v_over_vesc": 1.074,
+        "bound": false
+      },
+      {
+        "delta_au": 2.0,
+        "r_hel_au": 2.97,
+        "chi2": 8669.27,
+        "rms_1d_arcsec": 2.77,
+        "rms_2d_arcsec": 3.9174,
+        "v_over_vesc": 1.162,
+        "bound": false
+      },
+      {
+        "delta_au": 3.0,
+        "r_hel_au": 3.97,
+        "chi2": 3776.77,
+        "rms_1d_arcsec": 1.8431,
+        "rms_2d_arcsec": 2.6065,
+        "v_over_vesc": 1.309,
+        "bound": false
+      },
+      {
+        "delta_au": 5.2,
+        "r_hel_au": 6.17,
+        "chi2": 1166.72,
+        "rms_1d_arcsec": 1.038,
+        "rms_2d_arcsec": 1.468,
+        "v_over_vesc": 1.538,
+        "bound": false
+      },
+      {
+        "delta_au": 10.0,
+        "r_hel_au": 10.97,
+        "chi2": 277.26,
+        "rms_1d_arcsec": 0.518,
+        "rms_2d_arcsec": 0.7325,
+        "v_over_vesc": 1.78,
+        "bound": false
+      },
+      {
+        "delta_au": 15.0,
+        "r_hel_au": 15.97,
+        "chi2": 120.35,
+        "rms_1d_arcsec": 0.3454,
+        "rms_2d_arcsec": 0.4885,
+        "v_over_vesc": 1.807,
+        "bound": false
+      },
+      {
+        "delta_au": 20.0,
+        "r_hel_au": 20.97,
+        "chi2": 74.86,
+        "rms_1d_arcsec": 0.2713,
+        "rms_2d_arcsec": 0.3837,
+        "v_over_vesc": 1.682,
+        "bound": false
+      },
+      {
+        "delta_au": 25.0,
+        "r_hel_au": 25.97,
+        "chi2": 58.13,
+        "rms_1d_arcsec": 0.2355,
+        "rms_2d_arcsec": 0.333,
+        "v_over_vesc": 1.444,
+        "bound": false
+      },
+      {
+        "delta_au": 28.0,
+        "r_hel_au": 28.96,
+        "chi2": 53.39,
+        "rms_1d_arcsec": 0.2231,
+        "rms_2d_arcsec": 0.3155,
+        "v_over_vesc": 1.258,
+        "bound": false
+      },
+      {
+        "delta_au": 30.0,
+        "r_hel_au": 30.96,
+        "chi2": 51.39,
+        "rms_1d_arcsec": 0.2172,
+        "rms_2d_arcsec": 0.3072,
+        "v_over_vesc": 1.119,
+        "bound": false
+      },
+      {
+        "delta_au": 32.0,
+        "r_hel_au": 32.96,
+        "chi2": 50.0,
+        "rms_1d_arcsec": 0.2127,
+        "rms_2d_arcsec": 0.3007,
+        "v_over_vesc": 0.973,
+        "bound": true
+      },
+      {
+        "delta_au": 34.0,
+        "r_hel_au": 34.96,
+        "chi2": 49.07,
+        "rms_1d_arcsec": 0.2092,
+        "rms_2d_arcsec": 0.2958,
+        "v_over_vesc": 0.821,
+        "bound": true
+      },
+      {
+        "delta_au": 35.5,
+        "r_hel_au": 36.46,
+        "chi2": 48.59,
+        "rms_1d_arcsec": 0.2071,
+        "rms_2d_arcsec": 0.2929,
+        "v_over_vesc": 0.709,
+        "bound": true
+      },
+      {
+        "delta_au": 37.0,
+        "r_hel_au": 37.96,
+        "chi2": 48.25,
+        "rms_1d_arcsec": 0.2054,
+        "rms_2d_arcsec": 0.2905,
+        "v_over_vesc": 0.605,
+        "bound": true
+      },
+      {
+        "delta_au": 40.0,
+        "r_hel_au": 40.96,
+        "chi2": 47.91,
+        "rms_1d_arcsec": 0.2029,
+        "rms_2d_arcsec": 0.287,
+        "v_over_vesc": 0.467,
+        "bound": true
+      },
+      {
+        "delta_au": 42.5,
+        "r_hel_au": 43.46,
+        "chi2": 47.87,
+        "rms_1d_arcsec": 0.2015,
+        "rms_2d_arcsec": 0.285,
+        "v_over_vesc": 0.503,
+        "bound": true
+      },
+      {
+        "delta_au": 45.0,
+        "r_hel_au": 45.96,
+        "chi2": 47.98,
+        "rms_1d_arcsec": 0.2006,
+        "rms_2d_arcsec": 0.2837,
+        "v_over_vesc": 0.679,
+        "bound": true
+      },
+      {
+        "delta_au": 47.5,
+        "r_hel_au": 48.46,
+        "chi2": 48.19,
+        "rms_1d_arcsec": 0.2,
+        "rms_2d_arcsec": 0.2829,
+        "v_over_vesc": 0.932,
+        "bound": true
+      },
+      {
+        "delta_au": 50.0,
+        "r_hel_au": 50.96,
+        "chi2": 48.47,
+        "rms_1d_arcsec": 0.1997,
+        "rms_2d_arcsec": 0.2824,
+        "v_over_vesc": 1.227,
+        "bound": false
+      },
+      {
+        "delta_au": 55.0,
+        "r_hel_au": 55.96,
+        "chi2": 49.17,
+        "rms_1d_arcsec": 0.1996,
+        "rms_2d_arcsec": 0.2823,
+        "v_over_vesc": 1.891,
+        "bound": false
+      },
+      {
+        "delta_au": 60.0,
+        "r_hel_au": 60.96,
+        "chi2": 49.95,
+        "rms_1d_arcsec": 0.2,
+        "rms_2d_arcsec": 0.2828,
+        "v_over_vesc": 2.626,
+        "bound": false
+      }
+    ]
+  },
+  "leave_one_night_out": [
+    {
+      "held_out_night_utc": "2013-02-10",
+      "mode": "extrapolation",
+      "n_train": 19,
+      "n_test": 2,
+      "train_1d_rms_arcsec": 0.1858,
+      "test_mean_omc_ra_arcsec": 0.171,
+      "test_mean_omc_dec_arcsec": -0.401,
+      "test_radial_mean_offset_arcsec": 0.436,
+      "test_1d_rms_arcsec": 0.392,
+      "test_2d_rms_arcsec": 0.555,
+      "test_chi2": 8.49
+    },
+    {
+      "held_out_night_utc": "2013-02-11",
+      "mode": "interpolation",
+      "n_train": 17,
+      "n_test": 4,
+      "train_1d_rms_arcsec": 0.1572,
+      "test_mean_omc_ra_arcsec": -0.037,
+      "test_mean_omc_dec_arcsec": 0.21,
+      "test_radial_mean_offset_arcsec": 0.214,
+      "test_1d_rms_arcsec": 0.347,
+      "test_2d_rms_arcsec": 0.491,
+      "test_chi2": 18.84
+    },
+    {
+      "held_out_night_utc": "2013-02-12",
+      "mode": "interpolation",
+      "n_train": 10,
+      "n_test": 11,
+      "train_1d_rms_arcsec": 0.2635,
+      "test_mean_omc_ra_arcsec": -0.047,
+      "test_mean_omc_dec_arcsec": 0.022,
+      "test_radial_mean_offset_arcsec": 0.052,
+      "test_1d_rms_arcsec": 0.139,
+      "test_2d_rms_arcsec": 0.196,
+      "test_chi2": 24.65
+    },
+    {
+      "held_out_night_utc": "2013-02-13",
+      "mode": "extrapolation",
+      "n_train": 17,
+      "n_test": 4,
+      "train_1d_rms_arcsec": 0.2205,
+      "test_mean_omc_ra_arcsec": 0.126,
+      "test_mean_omc_dec_arcsec": -0.101,
+      "test_radial_mean_offset_arcsec": 0.161,
+      "test_1d_rms_arcsec": 0.147,
+      "test_2d_rms_arcsec": 0.208,
+      "test_chi2": 4.12
+    }
+  ],
+  "clone_ensembles": {
+    "seed": 20261211,
+    "bound_without_kbo_priors": {
+      "n_trials": 300,
+      "n_accepted": 115,
+      "priors": "Bound solar orbit only (e < 1, Delta in [28, 60] AU, |vr| <= 0.9*v_esc, delta_chi2 < 12)",
+      "r_hel_au": {
+        "p16": 36.445,
+        "p50": 40.621,
+        "p84": 46.665,
+        "plus": 6.044,
+        "minus": 4.176
+      },
+      "a_au": {
+        "p16": 31.858,
+        "p50": 67.286,
+        "p84": 159.024,
+        "plus": 91.738,
+        "minus": 35.427
+      },
+      "e": {
+        "p16": 0.456,
+        "p50": 0.695,
+        "p84": 0.893,
+        "plus": 0.198,
+        "minus": 0.239
+      },
+      "q_au": {
+        "p16": 10.719,
+        "p50": 17.526,
+        "p84": 34.707,
+        "plus": 17.181,
+        "minus": 6.807
+      },
+      "i_deg": {
+        "p16": 34.147,
+        "p50": 68.961,
+        "p84": 133.945,
+        "plus": 64.985,
+        "minus": 34.813
+      },
+      "ephem_20140301": {
+        "ra_p50_deg": 150.28,
+        "dec_p50_deg": 2.932,
+        "ra_halfwidth_68_deg": 1.078,
+        "dec_halfwidth_68_deg": 0.383
+      },
+      "ephem_20261215": {
+        "ra_p50_deg": 158.054,
+        "dec_p50_deg": 10.684,
+        "ra_halfwidth_68_deg": 14.68,
+        "dec_halfwidth_68_deg": 5.58
+      },
+      "accepted_delta_min_max_au": [
+        31.8075,
+        47.5885
+      ]
+    },
+    "kbo_prior_conditioned": {
+      "n_trials": 500,
+      "n_accepted": 127,
+      "priors": "KBO population prior (18 < a < 150 AU, e < 0.65, i < 55 deg, Delta in [29, 50] AU, |vr| <= 0.35*v_circ, delta_chi2 < 12)",
+      "r_hel_au": {
+        "p16": 35.367,
+        "p50": 36.701,
+        "p84": 38.489,
+        "plus": 1.788,
+        "minus": 1.333
+      },
+      "a_au": {
+        "p16": 29.409,
+        "p50": 36.045,
+        "p84": 50.364,
+        "plus": 14.319,
+        "minus": 6.636
+      },
+      "e": {
+        "p16": 0.166,
+        "p50": 0.316,
+        "p84": 0.436,
+        "plus": 0.12,
+        "minus": 0.15
+      },
+      "q_au": {
+        "p16": 18.482,
+        "p50": 29.442,
+        "p84": 33.962,
+        "plus": 4.52,
+        "minus": 10.96
+      },
+      "i_deg": {
+        "p16": 29.501,
+        "p50": 35.374,
+        "p84": 46.916,
+        "plus": 11.543,
+        "minus": 5.873
+      },
+      "ephem_20140301": {
+        "ra_p50_deg": 151.219,
+        "dec_p50_deg": 2.615,
+        "ra_halfwidth_68_deg": 0.416,
+        "dec_halfwidth_68_deg": 0.141
+      },
+      "ephem_20261215": {
+        "ra_p50_deg": 171.962,
+        "dec_p50_deg": 6.723,
+        "ra_halfwidth_68_deg": 5.94,
+        "dec_halfwidth_68_deg": 2.09
+      }
+    }
+  },
+  "extraction_and_controls": {
+    "candidate": "CKB1301",
+    "name": "DECam COSMOS KBO1",
+    "smooth_sigma_px": 1.5,
+    "k_cent_used": 1.431,
+    "n_astrometry_obs": 21,
+    "n_nights": 4,
+    "astrometry_filters": [
+      "i",
+      "r",
+      "z"
+    ],
+    "span_hr": 75.1965,
+    "span_days": 3.13319,
+    "total_angular_displacement_arcsec": 271.01,
+    "per_night_astrometry_spans": {
+      "Night -2": {
+        "n_astrometry": 2,
+        "span_hr": 0.4116,
+        "span_min": 24.69,
+        "first_utc": "2013-02-10T05:10:01.668Z",
+        "last_utc": "2013-02-10T05:34:43.306Z",
+        "ccds": [
+          "N10"
+        ]
+      },
+      "Night -1": {
+        "n_astrometry": 4,
+        "span_hr": 6.3735,
+        "span_min": 382.41,
+        "first_utc": "2013-02-11T02:11:01.456Z",
+        "last_utc": "2013-02-11T08:33:26.209Z",
+        "ccds": [
+          "N4"
+        ]
+      },
+      "Night 0": {
+        "n_astrometry": 11,
+        "span_hr": 5.8004,
+        "span_min": 348.02,
+        "first_utc": "2013-02-12T02:52:37.176Z",
+        "last_utc": "2013-02-12T08:40:38.452Z",
+        "ccds": [
+          "N10",
+          "N3",
+          "N4"
+        ]
+      },
+      "Night +1": {
+        "n_astrometry": 4,
+        "span_hr": 6.3757,
+        "span_min": 382.54,
+        "first_utc": "2013-02-13T01:59:16.392Z",
+        "last_utc": "2013-02-13T08:21:48.979Z",
+        "ccds": [
+          "N10",
+          "N4"
+        ]
+      }
+    },
+    "night_coadd_stats": {
+      "Night -2": {
+        "retained_astrometry_frames": {
+          "n_frames": 2,
+          "span_hr": 0.4116,
+          "full_snr": 4.35,
+          "drop1_snr": 4.35,
+          "h1_snr": 2.91,
+          "h2_snr": 3.33
+        },
+        "all_uncontaminated_frames": {
+          "n_frames": 3,
+          "span_hr": 2.3203,
+          "full_snr": 4.44,
+          "drop1_snr": 4.09,
+          "h1_snr": 2.91,
+          "h2_snr": 3.64
+        }
+      },
+      "Night -1": {
+        "retained_astrometry_frames": {
+          "n_frames": 4,
+          "span_hr": 6.3735,
+          "full_snr": 9.04,
+          "drop1_snr": 8.49,
+          "h1_snr": 7.39,
+          "h2_snr": 5.34
+        },
+        "all_uncontaminated_frames": {
+          "n_frames": 4,
+          "span_hr": 6.3735,
+          "full_snr": 9.04,
+          "drop1_snr": 8.49,
+          "h1_snr": 7.39,
+          "h2_snr": 5.34
+        }
+      },
+      "Night 0": {
+        "retained_astrometry_frames": {
+          "n_frames": 11,
+          "span_hr": 5.8004,
+          "full_snr": 17.06,
+          "drop1_snr": 17.23,
+          "h1_snr": 13.19,
+          "h2_snr": 12.49
+        },
+        "all_uncontaminated_frames": {
+          "n_frames": 11,
+          "span_hr": 5.8004,
+          "full_snr": 17.06,
+          "drop1_snr": 17.23,
+          "h1_snr": 13.19,
+          "h2_snr": 12.49
+        }
+      },
+      "Night +1": {
+        "retained_astrometry_frames": {
+          "n_frames": 4,
+          "span_hr": 6.3757,
+          "full_snr": 8.53,
+          "drop1_snr": 8.58,
+          "h1_snr": 6.22,
+          "h2_snr": 4.84
+        },
+        "all_uncontaminated_frames": {
+          "n_frames": 4,
+          "span_hr": 6.3757,
+          "full_snr": 8.53,
+          "drop1_snr": 8.58,
+          "h1_snr": 6.22,
+          "h2_snr": 4.84
+        }
+      }
+    },
+    "photometry": {
+      "r": {
+        "n_obs": 11,
+        "mean": 24.537,
+        "std_pop": 0.161,
+        "std_sample": 0.169,
+        "weighted_mean": 24.474,
+        "weighted_err": 0.064,
+        "median": 24.547,
+        "mean_ap_corr_mag": 0.157,
+        "mean_fixed018": 24.514
+      },
+      "i": {
+        "n_obs": 8,
+        "mean": 24.137,
+        "std_pop": 0.37,
+        "std_sample": 0.395,
+        "weighted_mean": 23.97,
+        "weighted_err": 0.09,
+        "median": 24.058,
+        "mean_ap_corr_mag": 0.237,
+        "mean_fixed018": 24.194
+      },
+      "z": {
+        "n_obs": 2,
+        "mean": 23.976,
+        "std_pop": 0.269,
+        "std_sample": 0.38,
+        "weighted_mean": 23.935,
+        "weighted_err": 0.28,
+        "median": 23.976,
+        "mean_ap_corr_mag": 0.194,
+        "mean_fixed018": 23.99
+      }
+    },
+    "uncertainty_summary": {
+      "rms_ra_min": 0.111,
+      "rms_ra_median": 0.149,
+      "rms_ra_max": 0.27,
+      "rms_dec_min": 0.111,
+      "rms_dec_median": 0.149,
+      "rms_dec_max": 0.27,
+      "rms_mag_min": 0.15,
+      "rms_mag_median": 0.24,
+      "rms_mag_max": 0.5,
+      "gaia_n_stars_min": 64,
+      "gaia_n_stars_max": 122
+    },
+    "cutouts": {
+      "epoch1": {
+        "file": "epoch1_20130210_z.webp",
+        "size_kb": 13.6,
+        "peak_snr": 4.53,
+        "center_snr": 4.53,
+        "n_frames": 3,
+        "span_hr": 2.32,
+        "mode": "mean"
+      },
+      "epoch2": {
+        "file": "epoch2_20130211_i.webp",
+        "size_kb": 11.1,
+        "peak_snr": 7.96,
+        "center_snr": 7.96,
+        "n_frames": 4,
+        "span_hr": 6.37,
+        "mode": "drop1"
+      },
+      "epoch3": {
+        "file": "epoch3_20130212_r.webp",
+        "size_kb": 8.4,
+        "peak_snr": 16.14,
+        "center_snr": 16.14,
+        "n_frames": 11,
+        "span_hr": 5.8,
+        "mode": "drop1"
+      },
+      "epoch4": {
+        "file": "epoch4_20130213_i.webp",
+        "size_kb": 11.3,
+        "peak_snr": 8.67,
+        "center_snr": 8.67,
+        "n_frames": 4,
+        "span_hr": 6.38,
+        "mode": "drop1"
+      },
+      "epoch5": {
+        "file": "epoch5_null_blank.webp",
+        "size_kb": 11.2,
+        "peak_snr": 1.17,
+        "center_snr": -1.64,
+        "n_frames": 14,
+        "mode": "median_null"
+      }
+    },
+    "controls": {
+      "seed": 20261211,
+      "smooth_sigma_px": 1.5,
+      "decoupled_templates": {
+        "night_minus1_nominal_cross_i": {
+          "n_frames": 4,
+          "full_snr": 9.04,
+          "drop1_snr": 8.49,
+          "h1_snr": 7.39,
+          "h2_snr": 5.34,
+          "offset_ra_arcsec": -0.26,
+          "offset_dec_arcsec": 0.0
+        },
+        "night_minus1_intranight_self_gt4h": {
+          "n_frames": 4,
+          "full_snr": 6.93,
+          "drop1_snr": 6.47,
+          "h1_snr": 5.46,
+          "h2_snr": 5.41,
+          "offset_ra_arcsec": 0.0,
+          "offset_dec_arcsec": 0.0
+        },
+        "night_minus1_crossband_night0_r": {
+          "n_frames": 4,
+          "full_snr": 9.63,
+          "drop1_snr": 9.28,
+          "h1_snr": 7.24,
+          "h2_snr": 7.42,
+          "offset_ra_arcsec": 0.0,
+          "offset_dec_arcsec": 0.0
+        },
+        "night_plus1_nominal_cross_i": {
+          "n_frames": 4,
+          "full_snr": 8.53,
+          "drop1_snr": 8.58,
+          "h1_snr": 6.22,
+          "h2_snr": 4.84,
+          "offset_ra_arcsec": 0.0,
+          "offset_dec_arcsec": 0.0
+        },
+        "night_plus1_intranight_self_gt4h": {
+          "n_frames": 4,
+          "full_snr": 8.96,
+          "drop1_snr": 8.79,
+          "h1_snr": 6.02,
+          "h2_snr": 5.43,
+          "offset_ra_arcsec": 0.0,
+          "offset_dec_arcsec": 0.0
+        },
+        "night_plus1_crossband_night0_r": {
+          "n_frames": 4,
+          "full_snr": 7.36,
+          "drop1_snr": 7.6,
+          "h1_snr": 4.84,
+          "h2_snr": 5.29,
+          "offset_ra_arcsec": 0.0,
+          "offset_dec_arcsec": 0.0
+        }
+      },
+      "true_velocity_night0": {
+        "vx_arcsec_hr": -3.271,
+        "vy_arcsec_hr": 1.505,
+        "full_snr": 15.89,
+        "drop1_snr": 16.12,
+        "h1_snr": 10.58,
+        "h2_snr": 12.94,
+        "passed": true,
+        "peak_xy": [
+          200,
+          200
+        ],
+        "candidate_center_xy": [
+          200,
+          200
+        ],
+        "offset_from_candidate_arcsec": [
+          0.0,
+          0.0
+        ]
+      },
+      "null_velocities": {
+        "cardinal_4": {
+          "reversed_180": {
+            "vx": 3.271,
+            "vy": -1.505,
+            "max_drop1": 5.0,
+            "passed": false
+          },
+          "orthogonal_plus90": {
+            "vx": -1.505,
+            "vy": -3.271,
+            "max_drop1": 5.36,
+            "passed": false
+          },
+          "orthogonal_minus90": {
+            "vx": 1.505,
+            "vy": 3.271,
+            "max_drop1": 4.45,
+            "passed": false
+          },
+          "double_retrograde": {
+            "vx": -6.542,
+            "vy": 3.01,
+            "max_drop1": 5.92,
+            "passed": false
+          }
+        },
+        "random_60_count": 60,
+        "random_60_passed": 5,
+        "random_60_max_drop1_median": 5.9,
+        "random_60_max_drop1_95pct": 7.42,
+        "random_60_max_drop1_overall": 10.65,
+        "total_null_velocities": 64,
+        "total_passed": 5
+      },
+      "scrambled_timestamps": {
+        "n_permutations": 25,
+        "n_passed": 2,
+        "max_drop1_median": 5.18,
+        "max_drop1_overall": 8.94
+      },
+      "blank_sky_patches": {
+        "n_patches": 25,
+        "n_passed": 0,
+        "max_drop1_median": 2.55,
+        "max_drop1_overall": 4.07
+      },
+      "synthetic_injections": {
+        "n_injected": 50,
+        "injected_r_mag": 24.59,
+        "injected_fwhm_arcsec": 1.24,
+        "n_recovered": 50,
+        "recovery_completeness_pct": 100.0,
+        "recovered_drop1_median": 16.17,
+        "recovered_drop1_p16": 14.28,
+        "recovered_drop1_p84": 17.35,
+        "n_single_frame_centroids": 493,
+        "empirical_1d_centroid_rms_arcsec": 0.154,
+        "empirical_k_cent_scale": 1.431,
+        "empirical_mag_bias": -0.01,
+        "empirical_mag_scatter": 0.386
+      },
+      "off_epoch_blank_sky": {
+        "feb12_early_pos_snr": -1.64,
+        "feb12_early_n_frames": 14,
+        "feb12_late_pos_snr": 0.02,
+        "feb12_late_n_frames": 14
+      },
+      "blind_search_trials": {
+        "ccds_scanned": [
+          "N4",
+          "S4",
+          "N5"
+        ],
+        "n_tiles": 45,
+        "tile_size_px": 913,
+        "searched_pixels_per_tile": 804609,
+        "velocity_vectors_per_tile": 2739,
+        "total_pixel_velocity_trials": 99172082295,
+        "approx_independent_psf_beam_velocity_trials": 5596446179
+      }
+    }
+  }
+}

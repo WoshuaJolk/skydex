@@ -1,0 +1,44 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo Inter-American Observatory - DECam
+# submitter
+! name A. Menjon
+# measurers
+! name A. Menjon
+# telescope
+! design Prime Focus
+! aperture 4.0
+! detector CCD
+! pixelScale 0.263
+# software
+! astrometry extract_candidate.py (DECam InstCal WCS re-anchored per-CCD to ESA Gaia DR3)
+! photometry extract_candidate.py (4.5-px ap + per-CCD Gaia ap-corr; FITS PHOTREF=PS1)
+# comment
+! line Archival CTIO 4-m DECam COSMOS images (NOIRLab PROPID 2013A-0351, PI A. Dey).
+! line FITS OBSERVER headers: Dey, Atlee, Smith (Feb 10-11) and Dey, Atlee (Feb 12-13).
+! line Observer block omitted pending MPC SARC (W84) confirmation of initials and program code.
+! line photCat=UNK used as FITS PHOTREF=PS1 lacks DR1/DR2 suffix (CP V3.3-V3.5).
+! line Single unstacked exposures; per-frame uncertainties from synthetic PSF injections.
+trkSub |mode|stn|obsTime                 |ra          |dec         |rmsRA|rmsDec|astCat|mag  |rmsMag|band|photCat|logSNR|seeing|exp   |nStars|notes
+CKB1301|CCD |W84|2013-02-10T05:10:01.668Z| 150.0434814|  +2.0253403|0.270| 0.270|Gaia3 |24.25|  0.43|Sz  |UNK    | 0.465|  1.28|1000.0|    64|
+CKB1301|CCD |W84|2013-02-10T05:34:43.306Z| 150.0430333|  +2.0256871|0.227| 0.227|Gaia3 |23.71|  0.37|Sz  |UNK    | 0.522|  1.22| 500.0|    98|
+CKB1301|CCD |W84|2013-02-11T02:11:01.456Z| 150.0244292|  +2.0342383|0.163| 0.163|Gaia3 |23.82|  0.18|Si  |UNK    | 0.695|  1.29| 600.0|   108|E
+CKB1301|CCD |W84|2013-02-11T02:21:29.549Z| 150.0241633|  +2.0342507|0.183| 0.183|Gaia3 |24.31|  0.24|Si  |UNK    | 0.635|  1.26| 600.0|   103|
+CKB1301|CCD |W84|2013-02-11T02:46:18.962Z| 150.0239306|  +2.0343594|0.193| 0.193|Gaia3 |24.14|  0.31|Si  |UNK    | 0.659|  1.41| 600.0|   107|
+CKB1301|CCD |W84|2013-02-11T08:33:26.209Z| 150.0184898|  +2.0370600|0.252| 0.252|Gaia3 |23.58|  0.21|Si  |UNK    | 0.596|  1.61| 600.0|   122|
+CKB1301|CCD |W84|2013-02-12T02:52:37.176Z| 150.0019433|  +2.0444839|0.124| 0.124|Gaia3 |24.20|  0.15|Sr  |UNK    | 0.817|  1.26| 600.0|   112|
+CKB1301|CCD |W84|2013-02-12T03:03:05.648Z| 150.0017945|  +2.0446609|0.140| 0.140|Gaia3 |24.76|  0.24|Sr  |UNK    | 0.745|  1.22| 600.0|    86|
+CKB1301|CCD |W84|2013-02-12T03:13:34.502Z| 150.0016211|  +2.0446867|0.122| 0.122|Gaia3 |24.39|  0.19|Sr  |UNK    | 0.815|  1.23| 600.0|    86|
+CKB1301|CCD |W84|2013-02-12T03:24:04.750Z| 150.0015160|  +2.0446779|0.144| 0.144|Gaia3 |24.55|  0.27|Sr  |UNK    | 0.748|  1.27| 600.0|   115|
+CKB1301|CCD |W84|2013-02-12T03:34:33.042Z| 150.0013886|  +2.0447492|0.123| 0.123|Gaia3 |24.68|  0.22|Sr  |UNK    | 0.813|  1.24| 600.0|    94|
+CKB1301|CCD |W84|2013-02-12T03:45:01.840Z| 150.0011521|  +2.0448762|0.142| 0.142|Gaia3 |24.69|  0.27|Sr  |UNK    | 0.746|  1.24| 600.0|    85|
+CKB1301|CCD |W84|2013-02-12T07:58:42.537Z| 149.9972015|  +2.0466708|0.119| 0.119|Gaia3 |24.43|  0.19|Sr  |UNK    | 0.827|  1.23| 600.0|    92|
+CKB1301|CCD |W84|2013-02-12T08:09:10.910Z| 149.9970988|  +2.0466758|0.111| 0.111|Gaia3 |24.48|  0.19|Sr  |UNK    | 0.878|  1.27| 600.0|   105|
+CKB1301|CCD |W84|2013-02-12T08:19:39.614Z| 149.9969164|  +2.0468513|0.149| 0.149|Gaia3 |24.56|  0.22|Sr  |UNK    | 0.728|  1.25| 600.0|   109|
+CKB1301|CCD |W84|2013-02-12T08:30:09.261Z| 149.9967644|  +2.0468431|0.132| 0.132|Gaia3 |24.44|  0.21|Sr  |UNK    | 0.777|  1.23| 600.0|    88|
+CKB1301|CCD |W84|2013-02-12T08:40:38.452Z| 149.9966125|  +2.0469098|0.198| 0.198|Gaia3 |24.73|  0.42|Sr  |UNK    | 0.592|  1.24| 600.0|   102|
+CKB1301|CCD |W84|2013-02-13T01:59:16.392Z| 149.9809472|  +2.0542298|0.263| 0.263|Gaia3 |24.82|  0.50|Si  |UNK    | 0.521|  1.42| 600.0|    95|
+CKB1301|CCD |W84|2013-02-13T02:20:13.005Z| 149.9806200|  +2.0543725|0.149| 0.149|Gaia3 |23.97|  0.22|Si  |UNK    | 0.743|  1.30| 600.0|    95|
+CKB1301|CCD |W84|2013-02-13T08:11:21.335Z| 149.9752272|  +2.0568325|0.228| 0.228|Gaia3 |24.50|  0.44|Si  |UNK    | 0.515|  1.20| 600.0|    98|
+CKB1301|CCD |W84|2013-02-13T08:21:48.979Z| 149.9751209|  +2.0569637|0.203| 0.203|Gaia3 |23.96|  0.29|Si  |UNK    | 0.601|  1.30| 600.0|   120|

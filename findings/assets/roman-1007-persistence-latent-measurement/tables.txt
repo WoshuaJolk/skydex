@@ -1,0 +1,156 @@
+# Program 1007 persistence tables (frozen RULES 2026-12-13; bracket estimators)
+targets 5419 by sample {'A': 3968, 'C': 1451}; measurements 36097
+
+### bracket_lag1_by_sat_ABbin_clean (Sample A; C separate)
+A sat=True <15 n=425 centre=191.3 shift=-0.3 DOM=191.6+/-10.7 paired=169.0 symDOM=145.5(n=340) DET=True
+A sat=True 15-16 n=459 centre=149.1 shift=1.4 DOM=147.8+/-6.8 paired=140.8 symDOM=126.9(n=381) DET=True
+A sat=True 16-17 n=328 centre=72.0 shift=0.2 DOM=71.8+/-5.5 paired=68.8 symDOM=66.7(n=310) DET=True
+A sat=True 17-18 n=78 centre=27.2 shift=-0.4 DOM=27.6+/-6.0 paired=25.8 symDOM=27.2(n=74) DET=True
+A sat=True 18-19 n=2 centre=22.8 shift=10.3 DOM=12.4+/-nan paired=12.4 symDOM=12.4(n=2) DET=False
+A sat=True 19-20 n=0
+A sat=True 20-21 n=0
+A sat=False <15 n=54 centre=8.4 shift=5.8 DOM=2.6+/-13.4 paired=-2.9 symDOM=2.6(n=54) DET=False
+A sat=False 15-16 n=77 centre=-0.0 shift=1.8 DOM=-1.8+/-13.8 paired=-3.6 symDOM=-9.0(n=72) DET=False
+A sat=False 16-17 n=205 centre=34.1 shift=-0.7 DOM=34.8+/-7.0 paired=35.9 symDOM=35.3(n=198) DET=True
+A sat=False 17-18 n=438 centre=23.1 shift=4.8 DOM=18.3+/-4.1 paired=17.4 symDOM=19.1(n=425) DET=True
+A sat=False 18-19 n=516 centre=11.4 shift=5.3 DOM=6.1+/-3.2 paired=4.2 symDOM=7.1(n=495) DET=False
+A sat=False 19-20 n=521 centre=7.3 shift=0.8 DOM=6.5+/-3.9 paired=0.1 symDOM=6.6(n=502) DET=False
+A sat=False 20-21 n=520 centre=3.3 shift=-1.4 DOM=4.7+/-3.2 paired=-0.5 symDOM=5.2(n=511) DET=False
+C sat=True <15 n=166 centre=88.8 shift=-6.5 DOM=95.3+/-17.8 paired=91.7 symDOM=67.5(n=132) DET=True
+C sat=True 15-16 n=157 centre=120.0 shift=5.1 DOM=114.9+/-9.6 paired=106.8 symDOM=109.5(n=143) DET=True
+C sat=True 16-17 n=112 centre=87.1 shift=-2.7 DOM=89.8+/-10.4 paired=89.5 symDOM=88.1(n=106) DET=True
+C sat=True 17-18 n=32 centre=66.4 shift=5.8 DOM=60.6+/-15.4 paired=50.8 symDOM=54.2(n=29) DET=True
+C sat=True 18-19 n=0
+C sat=True 19-20 n=0
+C sat=True 20-21 n=0
+C sat=False <15 n=9 centre=-8.8 shift=-3.5 DOM=-5.2+/-nan paired=-5.8 symDOM=1.0(n=8) DET=False
+C sat=False 15-16 n=26 centre=7.5 shift=2.0 DOM=5.4+/-13.1 paired=7.0 symDOM=5.4(n=26) DET=False
+C sat=False 16-17 n=76 centre=19.4 shift=-3.3 DOM=22.6+/-9.9 paired=23.4 symDOM=23.4(n=74) DET=True
+C sat=False 17-18 n=164 centre=11.5 shift=-1.5 DOM=13.0+/-6.0 paired=10.3 symDOM=13.1(n=159) DET=True
+C sat=False 18-19 n=192 centre=13.6 shift=1.3 DOM=12.3+/-5.5 paired=10.4 symDOM=12.2(n=187) DET=True
+C sat=False 19-20 n=191 centre=1.0 shift=-2.6 DOM=3.6+/-5.8 paired=0.6 symDOM=3.9(n=189) DET=False
+C sat=False 20-21 n=191 centre=0.6 shift=0.8 DOM=-0.3+/-4.6 paired=1.2 symDOM=0.4(n=184) DET=False
+
+### pooled_groups_lag1 (Sample A clean)
+satABlt15 n=425 DOM=191.6+/-10.1 paired=169.0 centre=191.3 shift=-0.3 symDOM=145.5(n=340) DET=True
+satAB16_19 n=408 DOM=60.6+/-4.0 paired=57.8 centre=60.8 shift=0.2 symDOM=57.1(n=386) DET=True
+satABlt19 n=1292 DOM=116.1+/-5.5 paired=109.7 centre=116.4 shift=0.3 symDOM=95.2(n=1107) DET=True
+unsatAB19_21 n=1041 DOM=5.2+/-2.3 paired=-0.2 centre=5.1 shift=-0.1 symDOM=5.5(n=1013) DET=False
+
+### crowding_splits_lag1 (Sample A clean, saturated AB<19 pooled)
+symclean n=1107 DOM=95.2+/-3.2 paired=89.3 centre=94.9 shift=-0.3 DET=True
+not_symclean n=185 DOM=314.3+/-17.3 paired=306.7 centre=323.2 shift=8.9 DET=False
+succ_n16<=0 n=748 DOM=96.7+/-4.2 paired=91.4 centre=97.3 shift=0.6 DET=True
+succ_n16>0 n=544 DOM=155.0+/-13.1 paired=152.0 centre=154.9 shift=-0.1 DET=True
+pred_nneigh12==0 n=1292 DOM=116.1+/-5.7 paired=109.7 centre=116.4 shift=0.3 DET=True
+pred_nneigh12>=1 n=0 DOM=nan+/-nan paired=nan centre=nan shift=nan DET=False
+dc>5 n=1095 DOM=94.6+/-3.4 paired=87.4 centre=94.6 shift=0.0 DET=True
+dc 3-5 n=28 DOM=176.1+/-25.7 paired=165.5 centre=171.9 shift=-4.2 DET=True
+dc<=3 n=169 DOM=330.7+/-15.7 paired=321.5 centre=336.0 shift=5.3 DET=False
+
+### per_detector_lag1_saturated_ABlt19_A_clean
+wfi01 n=80 DOM=109.9+/-17.3 paired=83.0
+wfi02 n=70 DOM=121.7+/-24.3 paired=121.1
+wfi03 n=86 DOM=91.5+/-14.9 paired=71.6
+wfi04 n=84 DOM=168.5+/-30.7 paired=175.3
+wfi05 n=94 DOM=92.3+/-11.0 paired=74.1
+wfi06 n=85 DOM=145.5+/-19.6 paired=116.8
+wfi07 n=58 DOM=65.3+/-20.3 paired=69.4
+wfi08 n=72 DOM=185.4+/-37.3 paired=137.0
+wfi09 n=73 DOM=105.3+/-21.2 paired=108.5
+wfi10 n=64 DOM=143.0+/-29.5 paired=135.3
+wfi11 n=72 DOM=117.3+/-22.7 paired=120.9
+wfi12 n=31 DOM=116.3+/-37.5 paired=96.3
+wfi13 n=66 DOM=209.2+/-28.3 paired=192.3
+wfi14 n=67 DOM=86.3+/-14.8 paired=91.5
+wfi15 n=71 DOM=100.0+/-15.6 paired=91.4
+wfi16 n=74 DOM=140.6+/-22.9 paired=133.3
+wfi17 n=82 DOM=105.1+/-11.8 paired=103.2
+wfi18 n=63 DOM=120.4+/-24.5 paired=119.1
+
+### per_pointing_lag1_saturated_ABlt19_A_clean (pred_pointing = mosaic tile id)
+pointing0 n=633 DOM=102.2+/-6.8 paired=99.6
+pointing4 n=659 DOM=128.4+/-6.5 paired=122.3
+pointing16 n=0 DOM=nan+/-nan paired=nan
+
+### per_filter_lag1_saturated_ABlt19_A_clean
+f062 n=181 DOM=95.4+/-7.4 paired=94.0 centre=94.8
+f087 n=178 DOM=128.3+/-15.1 paired=118.6 centre=131.9
+f106 n=181 DOM=141.0+/-12.2 paired=139.8 centre=135.9
+f129 n=165 DOM=126.3+/-17.3 paired=133.6 centre=133.4
+f146 n=218 DOM=50.4+/-4.8 paired=40.7 centre=50.1
+f158 n=152 DOM=154.0+/-11.0 paired=143.2 centre=150.2
+f184 n=116 DOM=189.8+/-14.8 paired=182.6 centre=190.5
+f213 n=101 DOM=232.8+/-23.9 paired=225.4 centre=239.3
+
+### decay_centre_medians_by_lag_minus_lag1shiftmedian
+seq dt medians (min, start-to-start cumulative): dt1=1.95 dt2=3.31 dt3=4.68 dt4=6.05 (Sample A seqs)
+satABlt15 lag1 n=425 centre_med=191.3 minus_lag1shiftmed(-0.3)=191.6
+satABlt15 lag2 n=421 centre_med=73.8 minus_lag1shiftmed(-0.3)=74.1
+satABlt15 lag3 n=422 centre_med=37.7 minus_lag1shiftmed(-0.3)=38.0
+satABlt15 lag4 n=424 centre_med=26.9 minus_lag1shiftmed(-0.3)=27.2
+satAB16_19 lag1 n=408 centre_med=60.8 minus_lag1shiftmed(0.2)=60.6
+satAB16_19 lag2 n=405 centre_med=22.6 minus_lag1shiftmed(0.2)=22.5
+satAB16_19 lag3 n=406 centre_med=13.7 minus_lag1shiftmed(0.2)=13.5
+satAB16_19 lag4 n=407 centre_med=8.2 minus_lag1shiftmed(0.2)=8.0
+satABlt19 lag1 n=1292 centre_med=116.4 minus_lag1shiftmed(0.3)=116.1
+satABlt19 lag2 n=1281 centre_med=48.9 minus_lag1shiftmed(0.3)=48.6
+satABlt19 lag3 n=1282 centre_med=26.0 minus_lag1shiftmed(0.3)=25.7
+satABlt19 lag4 n=1286 centre_med=17.6 minus_lag1shiftmed(0.3)=17.3
+unsatAB19_21 lag1 n=1041 centre_med=5.1 minus_lag1shiftmed(-0.1)=5.2
+unsatAB19_21 lag2 n=1035 centre_med=-1.1 minus_lag1shiftmed(-0.1)=-1.0
+unsatAB19_21 lag3 n=1033 centre_med=0.8 minus_lag1shiftmed(-0.1)=0.8
+unsatAB19_21 lag4 n=1027 centre_med=-0.0 minus_lag1shiftmed(-0.1)=0.1
+
+### positive_control_catalogue_detected_lag1
+A catalogue candidates n=95 recovered>3sigma 88 frac=0.926 median diff/succ_aper02=0.929
+C catalogue candidates n=29 recovered>3sigma 26 frac=0.897 median diff/succ_aper02=0.961
+
+### shifted_controls_raw_medians
+lag1 shiftA n=3631 median_raw=-0.3
+lag1 shiftB n=3607 median_raw=1.6
+lag2 shiftA n=3630 median_raw=-2.3
+lag2 shiftB n=3607 median_raw=-0.9
+
+### planted_proof
+planted n=12 median=1.037 p16=0.997 p84=1.054
+
+### outliers_prelim_lag1_frozen_gates_plus_symclean
+outliers passing frozen gates + symclean: 67
+ target_row quad_id filt  det           x           y         kron        ab   sat      flux02      err02        R  group_median_R  ratio_to_median  succ1_ra  succ1_dec  succ1_dist  succ1_aper04        dc  succ_n16  pred_pointing
+        431      S1 f213   11  627.563293  822.456787 2.012049e+06 15.640904 False 1415.135559 180.266889 0.000703   -1.775781e-06      -396.068300       NaN        NaN         NaN           NaN 43.851724       0.0              4
+        472      S1 f213   12 1464.223511  140.750641 3.056926e+06 15.186788 False  904.105941 148.495293 0.000296   -1.775781e-06      -166.550173       NaN        NaN         NaN           NaN  5.275363       1.0              4
+        473      S1 f213   12 1169.210815  138.796265 1.879692e+06 15.714783 False 1226.158638 154.872706 0.000652   -1.775781e-06      -367.342052       NaN        NaN         NaN           NaN  5.044559       2.0              4
+       3856     S15 f087    4 3942.459717 3355.507812 1.748211e+06 15.793515 False 3984.270367 124.267971 0.002279   -1.775781e-06     -1283.410549       NaN        NaN         NaN           NaN  5.701389       2.0              4
+         59      S0 f213    2 3260.716309 3489.237305 7.859320e+05 16.661538 False 1775.372003 126.921770 0.002259    4.607613e-05        49.026214       NaN        NaN         NaN           NaN  3.309585       1.0              0
+        143      S0 f213    4 3135.585693  758.438477 6.605257e+05 16.850276 False 2038.890758 271.316507 0.003087    4.607613e-05        66.992812       NaN        NaN         NaN           NaN 13.688261       1.0              0
+        477      S1 f213   12 3803.203125  552.970215 9.440812e+05 16.462477 False  798.485361 151.872154 0.000846    4.607613e-05        18.356149       NaN        NaN         NaN           NaN 17.189864       0.0              4
+       1361      S5 f106   16  758.465210 1502.649536 6.630359e+05 16.846157 False  524.347809  72.317950 0.000791    4.607613e-05        17.163520       NaN        NaN         NaN           NaN 13.146984       1.0              4
+       2115      S8 f158   16 1259.369751 3485.166992 7.041822e+05 16.780787 False  931.276474  55.074572 0.001322    4.607613e-05        28.702354       NaN        NaN         NaN           NaN  4.190595       1.0              0
+       2157      S8 f158   17 3631.249512  878.065552 9.580731e+05 16.446503 False 8445.020331 680.591052 0.008815    4.607613e-05       191.304860       NaN        NaN         NaN           NaN 10.738746       1.0              0
+       2322      S9 f158    3 1109.708008 1295.299683 6.584401e+05 16.853709 False 7207.442299  74.511532 0.010946    4.607613e-05       237.568518       NaN        NaN         NaN           NaN  5.958450       1.0              4
+       2366      S9 f158    4 3134.616211  201.251953 6.433870e+05 16.878819 False  681.856590  82.232709 0.001060    4.607613e-05        23.000894       NaN        NaN         NaN           NaN  5.859586       2.0              4
+       2495     S10 f184    7 2270.408936 2687.232422 1.097726e+06 16.298765 False 1362.624901 132.958190 0.001241    4.607613e-05        26.940533       NaN        NaN         NaN           NaN 11.585466       1.0              0
+       2620     S10 f184   10 2587.097900 2708.205322 1.093901e+06 16.302555 False  717.775454  85.537820 0.000656    4.607613e-05        14.240808       NaN        NaN         NaN           NaN  4.658200       1.0              0
+       2661     S10 f184   11 3654.981201  492.479156 6.208346e+05 16.917560 False 1671.504823 206.464425 0.002692    4.607613e-05        58.432667       NaN        NaN         NaN           NaN 11.423544       1.0              0
+       3692     S14 f087   18 3457.537598 1827.544434 1.209301e+06 16.193664 False  604.272983  54.764637 0.000500    4.607613e-05        10.844833       NaN        NaN         NaN           NaN  3.515626       1.0              0
+       3860     S15 f087    4 3908.326416 3399.498779 1.369989e+06 16.058207 False 1095.166421  75.411523 0.000799    4.607613e-05        17.349500       NaN        NaN         NaN           NaN  4.678599       1.0              4
+        669      S2 f062   17 3621.524414  938.522156 3.097003e+05 17.672646 False 2870.425187  89.351762 0.009268    5.174437e-05       179.118925       NaN        NaN         NaN           NaN 10.354364       1.0              0
+        788      S3 f062    2 3412.436768 3073.944092 3.760380e+05 17.461921 False  707.916918  41.516942 0.001883    5.174437e-05        36.382080       NaN        NaN         NaN           NaN 27.270345       0.0              4
+       1074      S4 f106    9 2578.432617 1241.773193 2.783471e+05 17.788533 False  913.982677 110.780454 0.003284    5.174437e-05        63.458259       NaN        NaN         NaN           NaN 17.642230       0.0              0
+       1282      S5 f106   14 2494.969971 3451.991211 2.967557e+05 17.719002 False  509.638891  87.483290 0.001717    5.174437e-05        33.189476       NaN        NaN         NaN           NaN 14.512656       1.0              4
+       1615      S6 f129    4 2099.427979 2043.567749 3.436058e+05 17.559849 False  932.935979  84.536113 0.002715    5.174437e-05        52.472084       NaN        NaN         NaN           NaN 27.533229       0.0              0
+       1787      S7 f129    8 1356.861938 3622.486572 2.443638e+05 17.929908 False  935.216736  72.017266 0.003827    5.174437e-05        73.962638       NaN        NaN         NaN           NaN 10.083008       2.0              4
+       2079      S8 f158   15 2257.620850 3450.377930 5.014549e+05 17.149420 False 1178.902071  85.806099 0.002351    5.174437e-05        45.434186       NaN        NaN         NaN           NaN  8.413233       1.0              0
+       2291      S9 f158    2 3435.308105 2934.058350 2.705087e+05 17.819547 False 5920.066204 245.197206 0.021885    5.174437e-05       422.943375       NaN        NaN         NaN           NaN 26.373973       0.0              4
+       2497     S10 f184    7 1393.788818 2076.425781 4.407383e+05 17.289548 False 1131.241481 109.745473 0.002567    5.174437e-05        49.603397       NaN        NaN         NaN           NaN  8.586274       2.0              0
+       3125     S12 f146    4 1550.338257 2253.424561 3.241255e+05 17.623217 False 1524.068456  37.807337 0.004702    5.174437e-05        90.871598       NaN        NaN         NaN           NaN 16.696753       0.0              0
+       1036      S4 f106    8  234.889664 3859.866699 1.082569e+05 18.813861 False 2392.098011  76.993471 0.022096    2.608789e-05       847.001682       NaN        NaN         NaN           NaN  4.262338       1.0              0
+       1416      S5 f106   17  741.584534 1473.234009 1.417605e+05 18.521112 False 1492.263438  83.034643 0.010527    2.608789e-05       403.507050       NaN        NaN         NaN           NaN  6.957011       1.0              4
+       2003      S8 f158   13 1237.302002 3450.605469 9.751220e+04 18.927353 False 5853.796257 158.328077 0.060031    2.608789e-05      2301.121988       NaN        NaN         NaN           NaN  6.116222       1.0              0
+       2755     S11 f184   13  873.877747 2752.284668 2.231567e+05 18.028475 False  513.168017  83.528455 0.002300    2.608789e-05        88.147633       NaN        NaN         NaN           NaN 29.681638       0.0              4
+       3086     S12 f146    3  598.756653 1431.527100 1.378734e+05 18.551298 False  474.961098  50.000402 0.003445    2.608789e-05       132.050012       NaN        NaN         NaN           NaN 20.032499       0.0              0
+       3210     S12 f146    6 2573.787109 3881.177002 1.647538e+05 18.357912 False  180.880055  24.883122 0.001098    2.608789e-05        42.083931       NaN        NaN         NaN           NaN  6.749690       1.0              0
+       3376     S13 f146   10 3347.390137 1532.013306 9.794401e+04 18.922555 False  623.795133  47.813175 0.006369    2.608789e-05       244.132231       NaN        NaN         NaN
+
+counts {'n_targets': 5419, 'n_A': 3968, 'n_C': 1451, 'n_measurements': 36097, 'n_seqs': 23}

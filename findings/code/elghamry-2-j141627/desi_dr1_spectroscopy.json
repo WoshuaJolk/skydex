@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "targetid": 39633001025375132,
+    "desiname": "DESI J214.1133+35.9196",
+    "survey": "main",
+    "program": "bright",
+    "healpix": 10522,
+    "spectype": "GALAXY",
+    "subtype": NaN,
+    "z": 0.06699681012388206,
+    "zerr": 1.320690639489937e-05,
+    "zwarn": 0,
+    "sep_arcsec": 0.061281064157938256,
+    "coadd_exptime": 2113.7285
+  },
+  "lines": {
+    "OII_3727": {
+      "ew_A": -1.476,
+      "err_A": 0.971,
+      "snr": -1.52
+    },
+    "H_delta_4102": {
+      "ew_A": -1.046,
+      "err_A": 0.719,
+      "snr": -1.45
+    },
+    "H_beta_4861": {
+      "ew_A": -1.725,
+      "err_A": 0.215,
+      "snr": -8.03
+    },
+    "OIII_5007": {
+      "ew_A": -0.9,
+      "err_A": 0.223,
+      "snr": -4.03
+    },
+    "H_alpha_6563": {
+      "ew_A": -1.172,
+      "err_A": 0.122,
+      "snr": -9.6
+    },
+    "NII_6584": {
+      "ew_A": -0.119,
+      "err_A": 0.126,
+      "snr": -0.94
+    },
+    "SII_6716": {
+      "ew_A": -0.375,
+      "err_A": 0.124,
+      "snr": -3.02
+    }
+  },
+  "sdss_galSpec": {
+    "specObjID": "1849881912097662976",
+    "designation": "J141627.18+355511.0",
+    "ra": 214.11333,
+    "dec": 35.91965,
+    "z": 0.06701,
+    "r_mag": 17.17,
+    "R50": 1.45,
+    "fracDeV": 0.966,
+    "C": 2.79,
+    "logM": 10.36,
+    "sSFR": -12.04,
+    "D4000": 1.8,
+    "Ha_ew": -0.23,
+    "w1_w2": 0.266,
+    "w2_w3": 2.85,
+    "w3_w4": 2.241,
+    "gamma_k3": 0.457,
+    "w3snr_cat": 11.8,
+    "w4snr_cat": 4.0,
+    "w3_img_snr": 17.33,
+    "w4_img_snr": 4.98,
+    "nvss_snr": -0.53,
+    "galex_nuv_snr": 2.73,
+    "ls_n_comp": 1,
+    "ls_closest_arcsec": 6.87,
+    "clean_survivor": false
+  },
+  "phase4_mpa_jhu": {
+    "name": "DeadEllip_1_z0.0670",
+    "ra": 214.1133,
+    "dec": 35.9196,
+    "z": 0.067,
+    "W2_W3": 2.85,
+    "W3_img_snr": 15.6,
+    "W4_img_snr": 6.2,
+    "GALEX_FUV": 922754.2,
+    "GALEX_NUV": 2.8,
+    "NED": "NONE"
+  }
+}

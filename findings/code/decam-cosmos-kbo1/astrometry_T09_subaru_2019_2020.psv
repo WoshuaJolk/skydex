@@ -1,0 +1,32 @@
+# version=2022
+# observatory
+! mpcCode T09
+! name Subaru Telescope - Hyper Suprime-Cam
+# submitter
+! name A. Menjon
+# measurers
+! name A. Menjon
+# telescope
+! design Prime Focus
+! aperture 8.2
+! detector CCD
+! pixelScale 0.168
+# software
+! astrometry HSC-SSP PDR3 SRC centroids re-anchored per-CCD to ESA Gaia DR3
+! photometry HSC-SSP PDR3 uses PS1 DR2. Native HSC photometry is tabulated separately.
+# comment
+! line Archival Subaru 8.2-m HSC-SSP PDR3 single-visit exposures (PROP-ID o19426).
+! line FITS OBSERVER: Suzuki [Mitaka] (Dec 04), [Mitaka] Yasuda (Jan 01/26), Takagi (Jan 02/03),
+! line [Mitaka] Kokubo (Jan 20), [Mitaka] Morokuma (Jan 22), Terai (Jan 30).
+! line Observer block omitted pending MPC SARC confirmation of observer credits and prg code.
+! line Single unstacked exposures in HSC-g, HSC-r2, HSC-i2 and HSC-z.
+! line Check deblending on Jan 02, 20, 26 and 30. Eight positions in the reference fit.
+trkSub |mode|stn|obsTime                 |ra          |dec         |rmsRA|rmsDec|astCat|seeing|exp  |nStars|notes
+CKB1301|CCD |T09|2019-12-04T13:04:13.776Z| 164.3557452|  +3.4281991|0.064| 0.067|Gaia3 |  0.65|200.0|    13|
+CKB1301|CCD |T09|2020-01-01T12:10:59.362Z| 164.3343614|  +3.4721755|0.044| 0.041|Gaia3 |  0.62|200.0|    25|
+CKB1301|CCD |T09|2020-01-02T13:40:27.903Z| 164.3267447|  +3.4768088|0.035| 0.035|Gaia3 |  0.54|150.0|    26|
+CKB1301|CCD |T09|2020-01-03T12:03:20.802Z| 164.3196942|  +3.4810429|0.042| 0.045|Gaia3 |  0.58|150.0|    14|
+CKB1301|CCD |T09|2020-01-20T10:50:32.771Z| 164.1322536|  +3.5850722|0.121| 0.144|Gaia3 |  0.87|150.0|    44|
+CKB1301|CCD |T09|2020-01-22T11:02:38.359Z| 164.1031953|  +3.6005879|0.037| 0.038|Gaia3 |  0.56|200.0|    44|
+CKB1301|CCD |T09|2020-01-26T09:25:13.759Z| 164.0426386|  +3.6327729|0.070| 0.074|Gaia3 |  0.77|200.0|    30|
+CKB1301|CCD |T09|2020-01-30T12:19:23.948Z| 163.9742404|  +3.6688883|0.037| 0.035|Gaia3 |  0.45|200.0|    20|

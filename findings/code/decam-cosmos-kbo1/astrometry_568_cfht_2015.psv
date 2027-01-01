@@ -1,0 +1,23 @@
+# version=2022
+# observatory
+! mpcCode 568
+! name Maunakea - CFHT MegaPrime
+# submitter
+! name A. Menjon
+# measurers
+! name A. Menjon
+# telescope
+! design Prime Focus
+! aperture 3.6
+! detector CCD
+! pixelScale 0.185
+# software
+! astrometry Gaia DR3 quadratic plate, 26 stars, LOO RMS 0.018 x 0.009 arcsec. Trailed PSF centroid.
+! photometry PS1 DR2 proxy g = 24.94 from 17 stars. ADES mag omitted pending band calibration.
+# comment
+! line Archival CFHT MegaPrime 1786706p, ccd27, g.MP9401. RUNID 15AP08, PI Pierre-Alain Duc.
+! line FITS OBSERVER is QSO Team. Observer credits and program code await SARC confirmation.
+! line Open-shutter midpoint from MJDATE=57076.3558052 plus half of EXPTIME=345.033 s.
+! line Single unstacked exposure; conservative 0.10 arcsec per-axis uncertainty adopted in the orbit fit.
+trkSub |mode|stn|obsTime                 |ra          |dec         |rmsRA|rmsDec|astCat|seeing|exp  |nStars|notes
+CKB1301|CCD |568|2015-02-23T08:35:14.086Z| 153.6820868|  +2.6783205|0.100| 0.100|Gaia3 |  0.83|345.0|    26|

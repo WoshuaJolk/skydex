@@ -1,0 +1,335 @@
+### RULES.md
+# RULES - muse_1026cosmic: cosmic-ray sharp-pixel rate census, program 1026 (single exposure)
+
+Frozen 2026-12-14T09:20Z BEFORE any program-1026 L2 pixel was counted for
+this task. Seen before freezing: AGENTS_COMMON.md; progress.md tail;
+PLAN_BACKGROUND.md; published PR923 entry
+roman-commissioning-cosmic-ray-sharp-pixel-rate (programs 1049/1084 F158
+only) and its frozen detector in code/muse_cosmicrate/detect_fast.py;
+sibling companion censuses muse_kepcosmic (1087 F146), muse_1007cosmic
+(1007), muse_m13cosmic (1055/M13), muse_1043cosmic (1043 F062/F158) and
+local-limit censuses muse_1061cosmic/muse_lmccosmic, read read-only for
+method only. Exposure-count audit before freezing (keys.tsv + release
+visit index only, no pixel content): program 1026 has exactly ONE unique
+exposure stem r0102601001001001001_0001 (F146, start 2026-10-23T04:04:00.853,
+visit-centre RA 282.325 Dec +38.284, effective exposure time 101.19905 s in
+the visit index, to be verified from L2 meta per detector-exposure in the
+census), with 18 detector exposures wfi01..wfi18, and 18 per-detector L4
+catalogues. No 1026 sharp-pixel count, rate, or seed statistic had been
+computed by this task when these rules froze. Amendments after this file
+must be dated with reason and what had already been seen; pilot/planted
+use is excluded from census counts as stated below.
+
+## Novelty / dedup (checked 2026-12-14 before freezing)
+- PR923 covers programs 1049 (F158, 60 s) and 1084 (F158, 294 s) ONLY.
+  Program 1026 does not occur there (grep over skydex_repo/findings:
+  the only sharp-pixel-rate entry is PR923).
+- Sibling censuses cover 1087 F146 (kepcosmic), 1007 (1007cosmic),
+  1055/M13 (m13cosmic), 1043 main pointing (1043cosmic), and locally
+  1061/LMC (limits). None is program 1026.
+- This task mirrors PR923's frozen detector-pixel definition verbatim
+  on program 1026 ONLY: per-detector rates for the single F146 exposure
+  searched here, with static exclusion reduced to DQ-only because the
+  program has one exposure (below). No pooled headline with PR923
+  programs; a comparison sentence quoting PR923 published numbers,
+  labelled measured elsewhere, is allowed.
+
+## Resource / load gate (brief, binding; overrides AGENTS_COMMON gates)
+1 computing worker, kurn only (no Mac compute; Mac used only to view
+figures). Wait while 1-min load >=40 before every compute step/fetch;
+never start at >=48 (waiting until <40 meets that by construction).
+nice -n 19 ionice -c3. Thread vars OMP/OPENBLAS/MKL/NUMEXPR=1 in
+os.environ before numpy import and in shell. Own folders only:
+code/muse_1026cosmic/, work/muse_1026cosmic/,
+skydex/muse_1026cosmic/. No git/PRs. Other agents' files read-only.
+L2 fetched by ASDF reads (remote range read, full-file fallback parsed
+then deleted); no cal file retained. Retained per detector-exposure:
+cluster/HOT-WARM/DNU tables only (npz), not staged, rebuilt by run_all.sh.
+
+## Frozen detector-pixel definition (PR923 verbatim)
+Arrays: roman/data (SCI), roman/err, roman/dq. Valid: finite SCI and ERR,
+ERR>0, 2px border excluded. No DQ exclusion at candidate stage.
+neigh_med = median of 8 neighbours; bg128 = median of 128x128 block;
+excN = SCI - neigh_med; excB = SCI - bg128.
+Peak must have ALL: local max 3x3; excN/ERR>=12; excB/ERR>=12;
+neigh_max_ratio <=0.35; sum3_ratio <=1.90; sum5_ratio <=2.40.
+Clusters 8-connected kept pixels size 1-6; peak = max excB.
+Inverted control: identical mirrored cuts, sign=-1 (detect_fast.py
+detect_both, copied verbatim from PR923 mirror).
+Seed pixels (valid local maxima excN/ERR>=10) are recorded per
+detector-exposure for the record only: with a single exposure no
+seed-repeat statistic exists, and no seed-based exclusion is applied.
+
+## Static exclusion (frozen; DQ-only, single exposure)
+Program 1026 has one exposure, so repeats allow no empirical-static
+(persistent-seed) or >=3-of-4 static-DNU exclusion of the PR923/sibling
+type. The spatial-repeat part of the PR923 searched-area exclusion is
+therefore replaced, before counting, by a DQ-only exclusion read from
+the same single exposure, in two pre-registered tiers reported together:
+- Tier A (PRIMARY): per detector, a cluster (real or inverted) is
+  excluded if ANY of its pixels carries DQ HOT(2048)|WARM(4096)|
+  DO_NOT_USE(1) in this exposure. Searched area per detector-exposure =
+  valid_count - |DQ-union| (union counted on finite SCI/ERR pixels;
+  overlap with invalid/border pixels neglected, stated). Rationale
+  frozen now from PR923 amendment A1 pilot evidence (not from 1026
+  counts): DO_NOT_USE in the PR923 pilots was dominated by static bad
+  pixels (LOW_QE) whose sharp dips otherwise swamp the inverted
+  control (1299 vs 248 inverted not-HOT/WARM clusters in pilot P2,
+  reduced to 18 inverted vs 215 real after static-DNU exclusion).
+  Known cost, stated as the Tier-A limit: per-exposure DO_NOT_USE
+  acquired by genuine jump/cosmic-ray pixels is also excluded, biasing
+  Tier-A rates low, and peak-DNU fractions in Tier A are 0 by
+  construction (reported as such, not as a recovery measurement).
+- Tier B (SENSITIVITY, PR923 (a) only): exclude only DQ
+  HOT|WARM pixels, area = valid_count - |HOT/WARM|. Tier-B net rates
+  are labelled upper bounds wherever shown, because Tier B is known
+  from PR923 A1 to leave static-bad-pixel dips in the inverted control.
+No other exclusion tier, cut, or post-hoc rescue is applied. If Tier-A
+net <= 0 for the pooled searched sample or for any detector, that
+number is reported plainly as an upper bound, not a cosmic-ray rate
+(frozen contamination rule, as in sibling censuses).
+
+## Exposure selection (frozen; the whole program)
+- The single program-1026 exposure r0102601001001001001_0001, F146,
+  ALL 18 detectors wfi01..wfi18: 18 detector-exposures, 18
+  (detector) cells (batch_count 18). There is no subsample to choose
+  and no second filter; "per filter" reporting is the single F146 rate.
+- Inventory (01_inventory.py, keys.tsv + visit index only, no L2 pixel
+  content) verifies exactly 18 _cal keys for the stem, one per detector
+  wfi01..wfi18 f146, and 18 per-detector _cat keys, before counting.
+  If the audit disagrees, counting stops for a dated amendment.
+- Pilot frame (planted substrate, in-memory only; unplanted census
+  count enters census once, planted counts enter no rate): wfi01 of
+  the single exposure.
+
+## Rates (frozen)
+Primary: Tier-A clean clusters per detector-exposure and per 10^6
+pixel-seconds (area = searched pixels x effective_exposure_time from
+L2 meta of that detector-exposure). Net = real - inverted (same
+area/exposure), Poisson error sqrt(N_real+N_inv). Groups all reported:
+per detector (18, the headline grouping), pooled over the 18 searched
+detectors (labelled reference average over searched cells only),
+per filter (F146 only, identical to pooled). Tier B reported alongside
+per detector and pooled, labelled upper bound. Raw rates, significance
+bins [12,20),[20,40),[40,100),>=100, and cluster-size distribution 1-6,
+real and inverted, Tier A (Tier B counts per detector tabled).
+Exposure-time constancy tests are impossible (one exposure) and are
+not claimed; per-detector heterogeneity is reported, not smoothed,
+with a chi2 of per-detector Tier-A net rates vs the pooled rate
+(Poisson errors) reported as a heterogeneity diagnostic only.
+
+## DQ recovery (frozen, PR923 definitions)
+On kept real clusters: any-pixel JUMP_DET (DQ&4) fraction (headline for
+Tier B; for Tier A it is the jump fraction conditional on non-DNU
+pixels and is labelled as such), peak-pixel JUMP, peak-pixel
+DO_NOT_USE (1; 0 by construction in Tier A), OUTLIER (128) and
+PERSISTENCE (32) fractions. Same for inverted clusters (control).
+
+## Planted recovery (frozen, PR923 cells + PSF arm)
+Pilot frame (wfi01): 40 random quiet positions (seed 20261213; finite,
+below median+4*ERR, not HOT/WARM, 7x7 finite, >14px Manhattan apart);
+shapes single / horizontal pair (0.8x) / L triple (0.7x,0.6x); sig
+12/20/40 x ERR. Plus PSF arm: Moffat FWHM 1.7px, sig 20/40, expected
+NOT recovered as sharp. Recovery = a cluster clean under PR923
+HOT/WARM-only cleaning (sibling verbatim) within 1px of the planted
+peak. Reported per cell; NOT folded into the headline rate (rate is
+explicitly above the sig>=12 sharp-event threshold, Tier-A area).
+
+## Catalogue-row test (frozen subsample: the whole single exposure)
+L4 catalogues of r0102601001001001001_0001 for all 18 detectors
+(HTTP-range reads of x_psf/y_psf only): fraction of rows with a Tier-A
+kept clean cluster within 2px and within 5px of (x_psf, y_psf);
+shifted (+50,+50 px) control at the same radii (PR923 definitions).
+
+## Deliverables (measurement entry; contamination caveats plain)
+work/muse_1026cosmic/: RULES.md, inventory.txt, selected_exposures.txt,
+load_log.txt, pilot_timing.txt, planted.csv, per_detexp.csv, rates.csv,
+summary_numbers.txt, catrows.csv, fig_perdetector.png,
+fig_sigbins.png, fig_counts.png (<=150KB each, VIEWED), HANDOFF.md.
+Skydex draft skydex/muse_1026cosmic/roman-1026-cosmic-ray-sharp-pixel-rate/,
+claim_type measurement, viewer figure, images.figure set,
+reproduce.files naming EVERY staged file, batch_count 18,
+short_description <=120 chars. House credit EXACTLY:
+discoverer "@pmcao";
+found_by "@pmcao, with Muse Ember 1.1 (AI agent)";
+measured_by "@pmcao, with the analysis carried out by Muse Ember 1.1 (AI agent) on the public products".
+Staging enforces <=95 files, <4MB, <=500KB/file, <=150KB/image, if-form
+leftover-path grep proven by planted bad file in scratch dry run;
+offline validator exit 0. No git/PR.
+
+## Limits / not checked (stated in entry)
+Not the incident cosmic-ray flux (pipeline jump step removes most hit
+charge before L2; counts sig>=12 sharp residuals in the searched
+configuration only). Single exposure: no repeat-based empirical-static
+exclusion exists; Tier-A DQ-only exclusion (HOT/WARM/DO_NOT_USE in the
+one exposure) substitutes for PR923 static-DNU and biases rates low by
+also removing DO_NOT_USE-accompanied genuine jump pixels (Tier B shows
+the opposite, contamination-dominated, bound). Sky-fixed faint star
+cores cannot be removed by detector-coordinate repetition here; the
+inverted control does not bound real-only star-core contamination, so
+rates are read with the catalogue-row test beside them. Equal-brightness
+multi-pixel tracks and PSF-like sources recover ~0 by construction
+(planted test quantifies). Only F146, one date (2026-10-23), one
+101.2 s exposure: no exposure-time or cross-filter extrapolation, no
+full-release rate. Latent-image test n/a (no sky source claimed).
+Known-object/Skydex position checks n/a (no sky coordinates).
+
+## Amendments
+- (none yet)
+
+### inventory.txt
+program 1026 exposure audit (keys.tsv + visit index only; no pixel read)
+unique L2 exposure stems: ['r0102601001001001001_0001'] (exactly 1)
+r0102601001001001001_0001 f146 detectors wfi01..wfi18: cal keys 18/18, per-detector cat keys 18/18
+visit index row: 1026,r0102601001001001001,r0102601001001001001_0001,f146,1.0,61336.17005826389,2026-10-23T04:04:00.853,101.19905,WFI_IMAGE,282.3249090716477,38.28415438611714,252.53779207705816,282.25000004483144,38.33333510364032,61336.16944444445,119.878,119.892,0.0341,149.97127792408227,2.7607950839621314,119.8897,119.8905,0.0035,149.97341477405755,2.7609193401703975,119.878
+frozen selection (RULES.md): the single exposure, all 18 detectors, 18 detector-exposures, batch_count 18
+pilot wfi01 f146 r0102601001001001001_0001
+
+### selected_exposures.txt
+0 2026-10-23 f146 r0102601001001001001_0001
+pilot r0102601001001001001_0001
+
+### pilot_timing.txt
+pilot r0102601001001001001_0001 wfi01 f146 mode=remote exptime=101.19905 fetch=8.6s detect=15.0s shape=(4088, 4088) real_raw=4237 inv_raw=2855 (counts calibration-only here; the unplanted census count enters rates once via census)
+
+### planted.csv
+shape,sig,rec,n,clean_clusters_total
+single,12,13,40,167
+single,20,36,40,190
+single,40,39,40,193
+pair_h,12,0,40,154
+pair_h,20,0,40,154
+pair_h,40,0,40,154
+triple_L,12,0,40,154
+triple_L,20,0,40,154
+triple_L,40,0,40,154
+psf_moffat_FWHM1.7,20,0,40,154
+psf_moffat_FWHM1.7,40,0,40,154
+
+### static_unions.csv
+det,exp,filt,exptime,valid_count,n_hotwarm,n_dnu,n_overlap,unionA,areaA,areaB,n_seed
+1,r0102601001001001001_0001,f146,101.19905,16709820,210513,135139,51789,293863,16415957,16499307,8606
+2,r0102601001001001001_0001,f146,101.19905,16709348,41630,98061,15556,124135,16585213,16667718,4337
+3,r0102601001001001001_0001,f146,101.19905,16701442,54609,108187,15903,146893,16554549,16646833,3855
+4,r0102601001001001001_0001,f146,101.19905,16700817,124070,74795,56224,142641,16558176,16576747,6546
+5,r0102601001001001001_0001,f146,101.19905,16705646,107020,89912,38015,158917,16546729,16598626,4311
+6,r0102601001001001001_0001,f146,101.19905,16702382,116267,88764,19757,185274,16517108,16586115,4466
+7,r0102601001001001001_0001,f146,101.19905,16708575,147456,430534,58318,519672,16188903,16561119,6948
+8,r0102601001001001001_0001,f146,101.19905,16708032,44557,76758,15875,105440,16602592,16663475,4137
+9,r0102601001001001001_0001,f146,101.19905,16710204,25525,128417,9577,144365,16565839,16684679,3691
+10,r0102601001001001001_0001,f146,101.19905,16708268,165460,112084,36203,241341,16466927,16542808,7049
+11,r0102601001001001001_0001,f146,101.19905,16705664,79101,89100,14943,153258,16552406,16626563,4041
+12,r0102601001001001001_0001,f146,101.19905,16708600,34586,40370,8151,66805,16641795,16674014,3673
+13,r0102601001001001001_0001,f146,101.19905,16708864,94779,125198,34681,185296,16523568,16614085,4916
+14,r0102601001001001001_0001,f146,101.19905,16709907,46968,163214,16951,193231,16516676,16662939,4015
+15,r0102601001001001001_0001,f146,101.19905,16709694,35093,69494,9215,95372,16614322,16674601,3640
+16,r0102601001001001001_0001,f146,101.19905,16709806,42199,63266,12066,93399,16616407,16667607,3763
+17,r0102601001001001001_0001,f146,101.19905,16707487,35345,88828,11044,113129,16594358,16672142,3643
+18,r0102601001001001001_0001,f146,101.19905,16709100,66224,216492,22714,260002,16449098,16642876,3706
+
+### summary_numbers.txt
+Tier A (PRIMARY, DQ HOT|WARM|DO_NOT_USE single-exposure union): pooled detexp=18 N=1110 I=397 net=713 net_rate=0.0237 +- 0.0013 raw=0.0369 per 1e6 pix-s; jump_any=883/1110 jump_peak=883 dnu_peak=0 (0 by construction) outlier=0 persistence=0 inv_jump_any=321
+Tier B (SENSITIVITY, HOT|WARM only, upper bound): pooled N=1597 I=132327 net=-130730 net_rate=-4.3167 +- 0.0121 raw=0.0527 per 1e6 pix-s; jump_any=1253 jump_peak=1253 dnu_peak=487 outlier=0 persistence=0 inv_jump_any=1454
+pooled Tier-A net > 0; no detector has Tier-A net<=0
+heterogeneity diagnostic: chi2(pooled Tier-A rate vs per-detector, 17 dof) = 104.5 p=1.31e-14 (descriptive only; no constancy claim possible with one exposure)
+detector wfi01 TierA: N=132 I=21 net=111 net_rate=0.0668 +- 0.0074 raw=0.0795 jump_any=81/132 sig_real=[126;5;1;0] sig_inv=[18;2;1;0] exptime=101.19905
+detector wfi02 TierA: N=49 I=14 net=35 net_rate=0.0209 +- 0.0047 raw=0.0292 jump_any=48/49 sig_real=[47;1;1;0] sig_inv=[9;5;0;0] exptime=101.19905
+detector wfi03 TierA: N=56 I=33 net=23 net_rate=0.0137 +- 0.0056 raw=0.0334 jump_any=48/56 sig_real=[51;5;0;0] sig_inv=[24;9;0;0] exptime=101.19905
+detector wfi04 TierA: N=68 I=31 net=37 net_rate=0.0221 +- 0.0059 raw=0.0406 jump_any=64/68 sig_real=[64;4;0;0] sig_inv=[21;8;2;0] exptime=101.19905
+detector wfi05 TierA: N=39 I=16 net=23 net_rate=0.0137 +- 0.0044 raw=0.0233 jump_any=36/39 sig_real=[39;0;0;0] sig_inv=[12;2;2;0] exptime=101.19905
+detector wfi06 TierA: N=53 I=24 net=29 net_rate=0.0173 +- 0.0052 raw=0.0317 jump_any=40/53 sig_real=[46;7;0;0] sig_inv=[14;9;1;0] exptime=101.19905
+detector wfi07 TierA: N=44 I=12 net=32 net_rate=0.0195 +- 0.0046 raw=0.0269 jump_any=38/44 sig_real=[41;3;0;0] sig_inv=[8;4;0;0] exptime=101.19905
+detector wfi08 TierA: N=34 I=13 net=21 net_rate=0.0125 +- 0.0041 raw=0.0202 jump_any=31/34 sig_real=[32;0;1;1] sig_inv=[9;4;0;0] exptime=101.19905
+detector wfi09 TierA: N=38 I=12 net=26 net_rate=0.0155 +- 0.0042 raw=0.0227 jump_any=34/38 sig_real=[37;1;0;0] sig_inv=[9;2;1;0] exptime=101.19905
+detector wfi10 TierA: N=116 I=76 net=40 net_rate=0.0240 +- 0.0083 raw=0.0696 jump_any=72/116 sig_real=[103;11;1;1] sig_inv=[53;21;2;0] exptime=101.19905
+detector wfi11 TierA: N=51 I=16 net=35 net_rate=0.0209 +- 0.0049 raw=0.0304 jump_any=47/51 sig_real=[48;1;2;0] sig_inv=[14;2;0;0] exptime=101.19905
+detector wfi12 TierA: N=83 I=11 net=72 net_rate=0.0428 +- 0.0058 raw=0.0493 jump_any=69/83 sig_real=[77;3;2;1] sig_inv=[9;2;0;0] exptime=101.19905
+detector wfi13 TierA: N=73 I=27 net=46 net_rate=0.0275 +- 0.0060 raw=0.0437 jump_any=55/73 sig_real=[68;5;0;0] sig_inv=[20;7;0;0] exptime=101.19905
+detector wfi14 TierA: N=29 I=21 net=8 net_rate=0.0048 +- 0.0042 raw=0.0173 jump_any=28/29 sig_real=[27;1;0;1] sig_inv=[15;5;1;0] exptime=101.19905
+detector wfi15 TierA: N=43 I=18 net=25 net_rate=0.0149 +- 0.0046 raw=0.0256 jump_any=40/43 sig_real=[41;1;1;0] sig_inv=[10;7;1;0] exptime=101.19905
+detector wfi16 TierA: N=50 I=15 net=35 net_rate=0.0208 +- 0.0048 raw=0.0297 jump_any=43/50 sig_real=[47;3;0;0] sig_inv=[12;2;1;0] exptime=101.19905
+detector wfi17 TierA: N=56 I=19 net=37 net_rate=0.0220 +- 0.0052 raw=0.0333 jump_any=47/56 sig_real=[54;2;0;0] sig_inv=[15;4;0;0] exptime=101.19905
+detector wfi18 TierA: N=96 I=18 net=78 net_rate=0.0469 +- 0.0064 raw=0.0577 jump_any=62/96 sig_real=[95;1;0;0] sig_inv=[11;5;2;0] exptime=101.19905
+
+### per_detexp.csv
+file,det,exp,filt,exptime,valid_count,n_hw,n_dnu,n_real_raw,n_inv_raw,fetch_mode,area_A,n_real_A,n_inv_A,jump_any_A,jump_peak_A,dnu_peak_A,outlier_peak_A,persistence_peak_A,inv_jump_any_A,sig_bins_A,inv_sig_bins_A,npix_dist_A,area_pix,n_real_clean,n_inv_clean,area_B,n_real_B,n_inv_B,jump_any_B,jump_peak_B,dnu_peak_B,outlier_peak_B,persistence_peak_B,inv_jump_any_B,sig_bins_B,inv_sig_bins_B,npix_dist_B
+r0102601001001001001_0001_wfi01.npz,1,r0102601001001001001_0001,f146,101.19905,16709820,210513,135139,4237,2855,remote,16415957,132,21,81,81,0,0,0,18,126;5;1;0,18;2;1;0,132;0;0;0;0;0,16415957,132,21,16499307,154,275,92,92,22,0,0,31,131;13;8;2,153;86;36;0,154;0;0;0;0;0
+r0102601001001001001_0001_wfi02.npz,2,r0102601001001001001_0001,f146,101.19905,16709348,41630,98061,622,7364,remote,16585213,49,14,48,48,0,0,0,12,47;1;1;0,9;5;0;0,49;0;0;0;0;0,16585213,49,14,16667718,72,7199,68,68,23,0,0,51,49;9;11;3,4464;2638;94;3,72;0;0;0;0;0
+r0102601001001001001_0001_wfi03.npz,3,r0102601001001001001_0001,f146,101.19905,16701442,54609,108187,580,5253,remote,16554549,56,33,48,48,0,0,0,24,51;5;0;0,24;9;0;0,56;0;0;0;0;0,16554549,56,33,16646833,66,5176,56,56,10,0,0,242,55;8;2;1,3579;1548;49;0,66;0;0;0;0;0
+r0102601001001001001_0001_wfi04.npz,4,r0102601001001001001_0001,f146,101.19905,16700817,124070,74795,2459,1082,remote,16558176,68,31,64,64,0,0,0,23,64;4;0;0,21;8;2;0,68;0;0;0;0;0,16558176,68,31,16576747,203,652,174,174,135,0,0,35,76;46;53;28,92;533;27;0,203;0;0;0;0;0
+r0102601001001001001_0001_wfi05.npz,5,r0102601001001001001_0001,f146,101.19905,16705646,107020,89912,756,2445,remote,16546729,39,16,36,36,0,0,0,12,39;0;0;0,12;2;2;0,39;0;0;0;0;0,16546729,39,16,16598626,64,2338,61,61,25,0,0,72,39;3;12;10,1207;1110;21;0,64;0;0;0;0;0
+r0102601001001001001_0001_wfi06.npz,6,r0102601001001001001_0001,f146,101.19905,16702382,116267,88764,923,6656,remote,16517108,53,24,40,40,0,0,0,17,46;7;0;0,14;9;1;0,53;0;0;0;0;0,16517108,53,24,16586115,66,6247,45,45,13,0,0,38,48;12;4;2,405;5575;231;36,66;0;0;0;0;0
+r0102601001001001001_0001_wfi07.npz,7,r0102601001001001001_0001,f146,101.19905,16708575,147456,430534,2854,43275,remote,16188903,44,12,38,38,0,0,0,10,41;3;0;0,8;4;0;0,44;0;0;0;0;0,16188903,44,12,16561119,79,42652,51,51,35,0,0,114,59;15;3;2,30537;11909;204;2,79;0;0;0;0;0
+r0102601001001001001_0001_wfi08.npz,8,r0102601001001001001_0001,f146,101.19905,16708032,44557,76758,654,946,remote,16602592,34,13,31,31,0,0,0,10,32;0;1;1,9;4;0;0,34;0;0;0;0;0,16602592,34,13,16663475,60,807,48,48,26,0,0,25,34;7;12;7,426;368;13;0,60;0;0;0;0;0
+r0102601001001001001_0001_wfi09.npz,9,r0102601001001001001_0001,f146,101.19905,16710204,25525,128417,494,11026,remote,16565839,38,12,34,34,0,0,0,10,37;1;0;0,9;2;1;0,38;0;0;0;0;0,16565839,38,12,16684679,50,10922,44,44,12,0,0,28,41;4;1;4,7471;3335;116;0,50;0;0;0;0;0
+r0102601001001001001_0001_wfi10.npz,10,r0102601001001001001_0001,f146,101.19905,16708268,165460,112084,2920,1914,remote,16466927,116,76,72,72,0,0,0,71,103;11;1;1,53;21;2;0,116;0;0;0;0;0,16466927,116,76,16542808,154,375,98,98,38,0,0,211,127;18;5;4,266;98;9;2,154;0;0;0;0;0
+r0102601001001001001_0001_wfi11.npz,11,r0102601001001001001_0001,f146,101.19905,16705664,79101,89100,641,4778,remote,16552406,51,16,47,47,0,0,0,12,48;1;2;0,14;2;0;0,51;0;0;0;0;0,16552406,51,16,16626563,85,4661,81,81,34,0,0,121,51;10;18;6,3013;1573;75;0,85;0;0;0;0;0
+r0102601001001001001_0001_wfi12.npz,12,r0102601001001001001_0001,f146,101.19905,16708600,34586,40370,294,1493,remote,16641795,83,11,69,69,0,0,0,10,77;3;2;1,9;2;0;0,83;0;0;0;0;0,16641795,83,11,16674014,86,1408,70,70,3,0,0,42,79;3;3;1,132;833;426;17,86;0;0;0;0;0
+r0102601001001001001_0001_wfi13.npz,13,r0102601001001001001_0001,f146,101.19905,16708864,94779,125198,1484,6791,remote,16523568,73,27,55,55,0,0,0,20,68;5;0;0,20;7;0;0,73;0;0;0;0;0,16523568,73,27,16614085,98,6254,74,74,25,0,0,59,76;10;8;4,4649;1502;103;0,98;0;0;0;0;0
+r0102601001001001001_0001_wfi14.npz,14,r0102601001001001001_0001,f146,101.19905,16709907,46968,163214,774,14492,remote,16516676,29,21,28,28,0,0,0,17,27;1;0;1,15;5;1;0,29;0;0;0;0;0,16516676,29,21,16662939,55,14319,50,50,26,0,0,89,32;3;12;8,6628;7468;222;1,55;0;0;0;0;0
+r0102601001001001001_0001_wfi15.npz,15,r0102601001001001001_0001,f146,101.19905,16709694,35093,69494,627,3360,remote,16614322,43,18,40,40,0,0,0,14,41;1;1;0,10;7;1;0,43;0;0;0;0;0,16614322,43,18,16674601,54,3138,48,48,11,0,0,28,43;3;5;3,1895;1204;39;0,54;0;0;0;0;0
+r0102601001001001001_0001_wfi16.npz,16,r0102601001001001001_0001,f146,101.19905,16709806,42199,63266,757,942,remote,16616407,50,15,43,43,0,0,0,12,47;3;0;0,12;2;1;0,50;0;0;0;0;0,16616407,50,15,16667607,62,769,52,52,12,0,0,19,49;6;5;2,459;290;20;0,62;0;0;0;0;0
+r0102601001001001001_0001_wfi17.npz,17,r0102601001001001001_0001,f146,101.19905,16707487,35345,88828,280,3879,remote,16594358,56,19,47,47,0,0,0,16,54;2;0;0,15;4;0;0,56;0;0;0;0;0,16594358,56,19,16672142,66,3811,56,56,10,0,0,41,56;5;3;2,105;3141;532;33,66;0;0;0;0;0
+r0102601001001001001_0001_wfi18.npz,18,r0102601001001001001_0001,f146,101.19905,16709100,66224,216492,463,21451,remote,16449098,96,18,62,62,0,0,0,13,95;1;0;0,11;5;2;0,96;0;0;0;0;0,16449098,96,18,16642876,123,21324,85,85,27,0,0,208,98;9;8;8,661;19651;970;42,123;0;0;0;0;0
+
+### rates.csv (detector_A, detector_B, pooled_A, pooled_B)
+N,I,net,net_rate,err_rate,raw_rate,A_pixs,group,det
+132,21,111,0.06681597918198245,0.007445657828280659,0.07945684010830346,1661279253.24085,detector_A,1.0
+49,14,35,0.020853096611769553,0.0047290378028867885,0.029194335256477372,1678407799.64765,detector_A,2.0
+56,33,23,0.013728846420509304,0.005631203395477722,0.03342675650210961,1675304631.97845,detector_A,3.0
+68,31,37,0.022080697800778686,0.0059378424092763685,0.0405807419041338,1675671680.9328,detector_A,4.0
+39,16,23,0.013735334686498816,0.00442886818790283,0.023290350120584953,1674513255.40745,detector_A,5.0
+53,24,29,0.017349523590860224,0.005249705229241999,0.031707750010882475,1671515638.3474,detector_A,6.0
+44,12,32,0.0195324230404791,0.004567727184437635,0.026857081680658763,1638301604.14215,detector_A,7.0
+34,13,21,0.012498761001262081,0.004080342302743597,0.020236089240138606,1680166537.9376,detector_A,8.0
+38,12,26,0.015508988578259815,0.004217888843473934,0.02266698330668742,1676447169.25295,detector_A,9.0
+116,76,40,0.02400330234333349,0.008314987841618137,0.06960957679566712,1666437368.81935,detector_A,10.0
+51,16,35,0.020894427614678877,0.004886521742642858,0.03044616595281779,1675087762.4143,detector_A,11.0
+83,11,72,0.04275194649398594,0.005756881941228786,0.04928349387501157,1684133844.29475,detector_A,12.0
+73,27,46,0.027509174868502476,0.005980255406196191,0.04365586446523219,1672169384.2104,detector_A,13.0
+29,21,8,0.004786200654981687,0.004230443674071308,0.017349977374308614,1671471920.3578,detector_A,14.0
+43,18,25,0.01486897221289716,0.004645215416273803,0.025574632206183112,1681353602.7941,detector_A,15.0
+50,15,35,0.020813949069481526,0.0047944977759462526,0.029734212956402183,1681564602.81335,detector_A,16.0
+56,19,37,0.022032553497285428,0.005156959740240232,0.033346567455350924,1679333264.9599,detector_A,17.0
+96,18,78,0.04685717256477365,0.006414073053115678,0.05767036623356757,1664633090.9569,detector_A,18.0
+1110,397,713,0.02368157685662092,0.0012893704512003908,0.036867531992775905,30107792412.508152,pooled_A,
+154,275,-121,-0.07246749199987428,0.012404706895894164,0.09223135345438543,1669714194.05835,detector_B,1.0
+72,7199,-7127,-4.225267207862422,0.05055271590267219,0.042685455165721115,1686757227.2679,detector_B,2.0
+66,5176,-5110,-3.0332823760713734,0.04297743082384945,0.03917742403536412,1684643685.10865,detector_B,3.0
+203,652,-449,-0.2676520636460279,0.01743039835404156,0.12100973033439569,1677551048.49035,detector_B,4.0
+64,2338,-2274,-1.3537606468354246,0.029176818003975234,0.03810056349932593,1679765182.5053,detector_B,5.0
+66,6247,-6181,-3.6824565883081184,0.04733657010735986,0.0393208436868364,1678499081.19075,detector_B,6.0
+79,42652,-42573,-25.402013433216933,0.12334041767757836,0.04713689571381246,1675969509.73695,detector_B,7.0
+60,807,-747,-0.4429743626443634,0.017460936738096563,0.035580270091916735,1686327839.69875,detector_B,8.0
+50,10922,-10872,-6.4389514799767085,0.06203668864530662,0.029612543598126876,1688473664.35495,detector_B,9.0
+154,375,-221,-0.13200993245176232,0.013738590255160785,0.09198882170846787,1674116453.9324,detector_B,10.0
+85,4661,-4576,-2.7196129338271064,0.04094349849822143,0.05051728570264511,1682592380.36515,detector_B,11.0
+86,1408,-1322,-0.7834564452872703,0.022906498159993145,0.050966153021713506,1687394376.4867,detector_B,12.0
+98,6254,-6156,-3.6613879466748833,0.04740262379136357,0.05828720252991204,1681329618.61925,detector_B,13.0
+55,14319,-14264,-8.45888829980462,0.07109855597261204,0.0326162967252702,1686273597.00795,detector_B,14.0
+54,3138,-3084,-1.8276056126400253,0.03348108743830909,0.03200087648591484,1687453780.32905,detector_B,15.0
+62,769,-707,-0.41915024695018793,0.01709034478835498,0.036757164513312096,1686745994.17335,detector_B,16.0
+66,3811,-3745,-2.2196473761252795,0.03690456276428833,0.03911795108792215,1687204931.8651,detector_B,17.0
+123,21324,-21201,-12.587849243266907,0.08695177718441137,0.07302983146652657,1684243240.4678,detector_B,18.0
+1597,132327,-130730,-4.316650457536003,0.012083724853944528,0.05273227859469897,30285055805.6587,pooled_B,
+
+### catrows.csv
+exp,filt,det,n_rows,n_events,within2,within5,shift2,shift5
+r0102601001001001001_0001,f146,1,9462,132,101,108,1,5
+r0102601001001001001_0001,f146,2,8913,49,39,43,0,2
+r0102601001001001001_0001,f146,3,8809,56,40,44,0,2
+r0102601001001001001_0001,f146,4,9141,68,57,59,0,3
+r0102601001001001001_0001,f146,5,8917,39,32,33,1,1
+r0102601001001001001_0001,f146,6,9374,53,36,37,0,1
+r0102601001001001001_0001,f146,7,9445,44,34,35,0,1
+r0102601001001001001_0001,f146,8,8471,34,29,30,0,2
+r0102601001001001001_0001,f146,9,8459,38,24,27,0,1
+r0102601001001001001_0001,f146,10,9567,116,81,94,1,9
+r0102601001001001001_0001,f146,11,8696,51,41,46,0,1
+r0102601001001001001_0001,f146,12,8725,83,67,74,0,1
+r0102601001001001001_0001,f146,13,9153,73,54,58,0,1
+r0102601001001001001_0001,f146,14,8608,29,19,23,0,2
+r0102601001001001001_0001,f146,15,8501,43,28,29,0,1
+r0102601001001001001_0001,f146,16,8643,50,38,40,0,3
+r0102601001001001001_0001,f146,17,9057,56,39,43,1,4
+r0102601001001001001_0001,f146,18,8747,96,71,74,0,3
