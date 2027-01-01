@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name D. Woodworth
+! name M. Laychak
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+! line CFHT programme 09BD91, PI Glenn Morrison.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S04010A|CCD|T14|2009-11-11T11:11:10.904Z|40.392497|-1.542954|0.06|0.07|0.5|1.09|Gaia3|23.725|0.095|Pr|Gaia3|0.02|44|1.3|700|K|5 exposures shifted along the motion and stacked
+||S04010A|CCD|T14|2009-11-11T11:26:02.901Z|40.392286|-1.543013|0.06|0.08|0.5|1.08|Gaia3|23.795|0.097|Pr|Gaia3|0.02|45|1.3|700|K|5 exposures shifted along the motion and stacked
+||S04010A|CCD|T14|2009-11-15T10:20:32.865Z|40.315238|-1.560535|0.06|0.06|0.5|1.18|Gaia3|23.594|0.077|Pr|Gaia3|0.02|47|1.2|560|K|4 exposures shifted along the motion and stacked
+||S04010A|CCD|T14|2009-11-15T10:37:47.909Z|40.315032|-1.560569|0.05|0.05|0.5|1.28|Gaia3|23.535|0.063|Pr|Gaia3|0.01|46|1.1|700|K|5 exposures shifted along the motion and stacked
+||S04010A|CCD|T14|2009-11-20T10:00:54.199Z|40.219865|-1.579246|0.10|0.09|0.5|1.02|Gaia3|23.76|0.11|Pr|Gaia3|0.03|49|1.7|420|K|3 exposures shifted along the motion and stacked
+||S04010A|CCD|T14|2009-11-20T10:09:30.664Z|40.219799|-1.579315|0.09|0.09|0.5|1.02|Gaia3|23.68|0.11|Pr|Gaia3|0.02|52|1.5|280|K|2 exposures shifted along the motion and stacked
