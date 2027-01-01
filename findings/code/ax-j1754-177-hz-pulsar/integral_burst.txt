@@ -1,0 +1,4 @@
+counts per second in 20 s bins from 40 s before the plateau: 115 144 356 372 337 324 327 317 313 309 288 265 244 221 210 199 181 176 177 169 156 156 151 150
+55501 photons in 168 s, 35975 of them from the burst
+highest power between 176.80 and 176.94 Hz: 7.7 at 176.821 Hz (noise: 2 on average, about 9 for the highest of this range)
+no oscillation; 99 % limit on its semi-amplitude: 4.7 % of the burst
