@@ -2,8 +2,8 @@
 id: gct-one-season-objects
 name: "GCS objects"
 batch_count: 164
-short_description: "164 distant Solar System objects listed from one season; 9 now have more seasons"
-claim: "164 candidate distant objects found in public archival images (79 in Subaru HSC, 35 in CFHT MegaCam, 50 in DECam), each seen on 4 to 11 nights of a single season. Distance and tilt are estimated from that season. Nine have since been found in other seasons and are now in the main survey; the full orbits of the other 155 are not known. 15 were first published by Huang et al. and are marked; I could not identify the other 149 with any object I could check."
+short_description: "164 distant Solar System objects listed from one season; 12 now have more seasons"
+claim: "164 candidate distant objects found in public archival images (79 in Subaru HSC, 35 in CFHT MegaCam, 50 in DECam), each seen on 4 to 11 nights of a single season. Distance and tilt are estimated from that season. Twelve have since been found in other seasons and are now in the main survey; the full orbits of the other 152 are not known. 15 were first published by Huang et al. and are marked; I could not identify the other 149 with any object I could check."
 claim_type: candidate-detection
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -27,7 +27,7 @@ summary_rows:
     value: "4 to 11 each, in one season"
     dim: "arcs of 3 to 158 days"
   - label: now with more seasons
-    value: "9, now in the main survey"
+    value: "12, now in the main survey"
     dim: "column now_with_more_seasons_as in catalog.csv"
   - label: distance
     value: "12 to 56 au from the Sun"
@@ -61,10 +61,10 @@ reported_to: "MPC: not submitted yet."
 ---
 
 ## Plain-language summary
-These are 164 small icy worlds, almost all beyond Neptune. I listed each of them from 4 to 11 nights within a few months. Nine have since been found in other seasons, and their orbits are now known. For most of the others a few months are enough to tell how far away they are and how tilted their orbits are. It is not enough to know the whole orbit, or to find them again years later without searching for them.
+These are 164 small icy worlds, almost all beyond Neptune. I listed each of them from 4 to 11 nights within a few months. Twelve have since been found in other seasons, and their orbits are now known. For most of the others a few months are enough to tell how far away they are and how tilted their orbits are. It is not enough to know the whole orbit, or to find them again years later without searching for them.
 
 ## Introduction
-My [main survey](https://skydex.org/gct-archive-407-tnos) lists objects followed over at least two seasons, with precise orbits. The objects here had not reached that point when I listed them. I list them so that there is a dated record, and I add them to the survey if I find them in other years. Nine are there now. They stay in this table, with their new number in the column now_with_more_seasons_as; their orbits and credits are on the survey page.
+My [main survey](https://skydex.org/gct-archive-407-tnos) lists objects followed over at least two seasons, with precise orbits. The objects here had not reached that point when I listed them. I list them so that there is a dated record, and I add them to the survey if I find them in other years. Twelve are there now. They stay in this table, with their new number in the column now_with_more_seasons_as; their orbits and credits are on the survey page.
 
 ## Methods
 I linked sources in catalogues made from public images, night by night, keeping those that move like a distant object. Then I looked at the images: each source is there on the nights of the link. The ranges of distance and tilt hold 90 percent of the bound orbits that fit the positions, and my best fit where it falls outside them.
@@ -98,6 +98,7 @@ Based in part on data collected at Subaru Telescope and obtained from the SMOKA,
 - 2026-12-31: GCS0238 removed. It is SLLTNP9 in the [survey of Simonluca Landi](https://skydex.org/decam-archive-32-tnos-landi), where it has positions in 2014, 2015 and 2016, and it was first published by Huang et al. as C001. The first version of this page listed it as not identified.
 
 ## Updates
+- 2027-01-01: GCS0049 = GCT0768, GCS0050 = GCT0767 and GCS0052 = GCT0769 also have more seasons now. GCS0050 was first published by Huang et al. as C681, and the credit for finding it stays theirs. GCS0049 was first published by Huang et al. as C675, and the credit for finding it stays theirs.
 - 2027-01-01: nine objects now have more seasons and are in the [main survey](https://skydex.org/gct-archive-407-tnos): GCS0091 = GCT0766, GCS0203 = GCT0760, GCS0218 = GCT0758, GCS0241 = GCT0761, GCS0242 = GCT0765, GCS0247 = GCT0759, GCS0249 = GCT0763, GCS0250 = GCT0762, GCS0252 = GCT0757. Their rows stay here, unchanged, with the new number in an added column.
 - 2027-01-01: 84 objects added, found earlier in the survey, most of them in DECam images. I compared 148 such objects with Skydex, Giorgi and Huang et al. and left out those already published on Skydex or by Giorgi.
 - 2027-01-01: GCS0467, GCS0468, GCS0469 and GCS0470 added, all from Subaru images of 2019-2020. The comparisons with Skydex, Giorgi and Huang et al. are finished for the whole list. The only match was GCS0238, already removed.

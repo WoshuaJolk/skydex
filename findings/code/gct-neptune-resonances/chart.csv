@@ -72,9 +72,10 @@ GCT0535,locked for 10 million years,39.403,0.2306
 GCT0603,locked for 10 million years,39.404,0.2170
 GCT0691,locked for 10 million years,39.406,0.1632
 GCT0731,locked for 10 million years,39.404,0.1561
+GCT0754,locked for 10 million years,39.402,0.2323
 GCT0041,locked for 10 million years,36.427,0.1318
 GCT0168,locked for 10 million years,36.428,0.1198
-GCT0466,locked for 10 million years,36.434,0.1171
+GCT0466,locked for 10 million years,36.434,0.1183
 GCT0724,locked for 10 million years,36.429,0.0991
 GCT0189,locked for 10 million years,62.545,0.3594
 GCT0032,locked for 10 million years,42.271,0.1449
@@ -112,6 +113,7 @@ GCT0594,locked for 10 million years,43.669,0.1290
 GCT0620,locked for 10 million years,43.665,0.0936
 GCT0677,locked for 10 million years,43.669,0.1948
 GCT0723,locked for 10 million years,43.666,0.1595
+GCT0767,locked for 10 million years,43.668,0.0353
 GCT0618,locked for 10 million years,52.898,0.4016
 GCT0049,locked for 10 million years,44.496,0.1575
 GCT0329,locked for 10 million years,45.045,0.2064
@@ -527,4 +529,15 @@ GCT0689,other survey objects,43.177,0.0348
 GCT0692,other survey objects,44.301,0.0827
 GCT0693,other survey objects,46.359,0.1747
 GCT0715,other survey objects,55.512,0.3145
-GCS0204,other survey objects,53.987,0.2757
+GCT0757,other survey objects,43.794,0.1548
+GCT0758,other survey objects,44.309,0.0657
+GCT0759,other survey objects,46.579,0.0932
+GCT0760,other survey objects,41.402,0.0973
+GCT0761,other survey objects,45.675,0.0724
+GCT0762,other survey objects,44.001,0.0398
+GCT0763,other survey objects,46.518,0.0853
+GCT0764,other survey objects,53.752,0.2754
+GCT0765,other survey objects,39.007,0.0358
+GCT0766,other survey objects,41.376,0.1010
+GCT0768,other survey objects,43.762,0.0491
+GCT0769,other survey objects,43.845,0.0681
