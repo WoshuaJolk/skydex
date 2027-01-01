@@ -9,7 +9,6 @@ kind: brown-dwarf
 uat:
   - T dwarfs
   - Brown dwarfs
-  - Solar neighborhood
 moving: false
 discoverer: "Nathan Miller (@studio-n8), with an AI agent (Claude)"
 discovered_date: "2027-01-01"
