@@ -1,0 +1,8 @@
+table,rows_in_20_random_references,pattern,rows_following
+mesFe_h,8710,log g and Fe/H swapped,0
+mesFe_h,8710,Fe/H times 1000,0
+mesFe_h,8710,Fe/H on the log epsilon scale,0
+mesFe_h,8710,negative log g,0
+mesPM,31311,ten thousand times too large,0
+mesPM,31311,one thousand times too small,0
+mesRot,16922,value equal to its error,135
