@@ -1,0 +1,7 @@
+- `figure_points.csv`: points read from the vector files of Figure 1 in the source of arXiv:1712.06389, six stars. Phase is that of the listed period. `normal_weight` 0 marks the one point drawn with a cross. Reading the points back against the paper's own orbits gives its number of points and its rms to within 0.2 km/s.
+- `orbits_2018.csv`: orbits from Table 3 of that paper. `controls_dr4.csv`: DR4 orbits of the four control stars.
+- `transits.csv`, `velocities_dr4.csv`: Gaia DR4 epoch positions (one per transit) and velocities.
+- `harps_lines.csv`: velocity of each of 21 lines in the HARPS spectrum ADP.2015-11-21T02:00:23.267 (programme 096.D-0402), from a parabola at the line bottom.
+- `curve.csv`: data of the chart, written by `python3 model.py`. Older velocities are moved by 0.86 km/s to the Gaia zero point.
+- `check.py`: recomputes the numbers.
+- `scan.py`, `scan.csv`: free period scan of the DR4 positions alone, 2.5 to 1500 days, about 6,000 trial periods for each of four stars (one minute). The csv keeps the best value in each of 400 bins.
