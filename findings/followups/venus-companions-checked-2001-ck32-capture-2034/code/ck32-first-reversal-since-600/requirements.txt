@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+rebound==4.6.0
+reboundx==4.6.2
+skyfield-data==7.0.0
+jplephem==2.24
