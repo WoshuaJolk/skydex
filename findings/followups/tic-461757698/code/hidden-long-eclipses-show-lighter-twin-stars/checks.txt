@@ -1,0 +1,45 @@
+1. Odd and even cycles (cycle 0 = short eclipse at BTJD 3080.879)
+  ASAS-SN A within 2 h, even cycles: 4 nights in 4 cycles, mean flux 0.811, model 0.710, mean difference +0.102 +- 0.071
+  ASAS-SN A within 2 h, odd cycles: 5 nights in 5 cycles, mean flux 0.776, model 0.645, mean difference +0.131 +- 0.076
+  ASAS-SN B within 6 h, even cycles: 12 nights in 12 cycles, mean flux 0.728, model 0.688, mean difference +0.040 +- 0.006
+  ASAS-SN B within 6 h, odd cycles: 8 nights in 8 cycles, mean flux 0.717, model 0.685, mean difference +0.032 +- 0.006
+2. Gaia G points inside eclipses, predicted by the TESS fit alone
+  outside eclipses: 69 visits, scatter 0.0013, lowest 0.9959
+  cycle -63 (long eclipse), -2.71 h: Gaia loss 0.322, TESS model 0.327
+  cycle -63 (long eclipse), -0.93 h: Gaia loss 0.377, TESS model 0.385
+  ASAS-SN nights with predicted loss over 5%: 51, mean difference +0.0442, scatter 0.0778
+3. TESS barycentre correction: file value (camera chip) against the star itself
+  sector 12: star minus file -27.5 to -13.2 s
+  sector 38: star minus file -21.9 to -12.9 s
+  sector 65: star minus file -10.1 to -0.6 s
+  sector 102: star minus file 12.6 to 17.2 s
+  sector 103: star minus file -25.1 to -12.4 s
+4. Strength of every TESS eclipse against one common model (1 = as predicted, 0 = no eclipse)
+  sector 12 B cycle -44 (even): 1.000 +- 0.004, eclipse covered -8.7 to 11.3 h
+  sector 38 B cycle -23 (odd): 1.000 +- 0.002, eclipse covered -11.5 to 11.5 h
+  sector 38 A cycle -22 (even): 1.000 +- 0.002, eclipse covered -3.3 to 3.3 h
+  sector 65 A cycle +0 (even): 1.000 +- 0.003, eclipse covered -3.4 to 3.4 h
+  sector 65 B cycle +0 (even): 0.999 +- 0.006, eclipse covered -11.5 to 5.5 h
+  sector 102 A cycle +32 (even): 1.000 +- 0.003, eclipse covered -3.4 to 3.4 h
+  sector 103 B cycle +32 (even): 1.009 +- 0.011, eclipse covered 4.4 to 11.6 h
+  sector 103 A cycle +33 (odd): 0.958 +- 0.028, eclipse covered -3.3 to -1.4 h
+5. Where the light vanishes: 3x3 centroid from the star, and control positions 4 to 7 pixels away
+  sector 38: long and short eclipse centroids 3.1 arcsec apart; 86 control positions, scatter 1.5% of the eclipse, largest 9.7%
+  sector 65: long and short eclipse centroids 0.5 arcsec apart; 86 control positions, scatter 1.2% of the eclipse, largest 4.7%
+6. The entry's own trapezoid, applied to the first complete long eclipse (sector 38)
+  20.6 hours (entry: 20.8 from half of sector 12, 20.2 from ASAS-SN)
+7. Separate clocks for the two eclipses
+  A: period 33.05279 +- 0.00001 d from 4 eclipses, chi2 2.9
+  B: period 33.05276 +- 0.00004 d from 4 eclipses, chi2 8.1
+  long minus short drift -0.041 +- 0.057 min per cycle: the ellipse turns 0.0014 +- 0.0019 deg per year (relativity alone: 0.0017)
+8. Next eclipses (barycentric dynamical time) and the best dates for spectra
+  short 2026-12-28 11:45 +- 0.4 min
+  long 2027-01-11 08:31 +- 0.8 min
+  short 2027-01-30 13:01 +- 0.4 min
+  long 2027-02-13 09:47 +- 0.8 min
+  short 2027-03-04 14:17 +- 0.4 min
+  long 2027-03-18 11:03 +- 0.8 min
+  short 2027-04-06 15:33 +- 0.4 min
+  long 2027-04-20 12:19 +- 0.8 min
+  largest line separation: 1.11 x (K1+K2) = 125 km/s, 2.4 days after a short eclipse
+  other side line separation: 0.89 x (K1+K2) = 101 km/s, 29.9 days after a short eclipse

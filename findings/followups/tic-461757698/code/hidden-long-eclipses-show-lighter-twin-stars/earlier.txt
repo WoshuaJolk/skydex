@@ -1,0 +1,33 @@
+== their orbit fit, unchanged
+1748.1 e 0.5629 w 100.8 r1+r2 0.05265 r2/r1 0.969 incl 89.42 light2/light1 T 1.123 G 1.297 V 1.043 | tA=3080.88 P=33.0528 r1=0.0267404 r2=0.025905 cosi=0.0101304 ecosw=-0.105585 esinw=0.552911 F0=867.014 JT=1.19659 JG=1.38171 JV=1.11176 f12=1.05094 f38=1.01239 f65=1.02609 f102=0.950059 f103=0.912187
+e 0.56351 95% 0.55873 to 0.56925
+r1+r2 0.05278 95% 0.05238 to 0.05385
+incl 89.40331 95% 89.29666 to 89.44490
+surface T 1.20969 95% 1.17516 to 1.25551
+surface G 1.40202 95% 1.29895 to 1.56887
+surface V 1.13107 95% 1.05005 to 1.18443
+== their masses, published parallax, 0.678 mas
+total mass 3.677 95% 3.149 to 4.267
+T1 6294.791 95% 5770.000 to 7020.101
+normal dwarfs: total 3.32 T1 7124 AV 1.14 misfit 6.1
+   M1 1.556 95% 1.459 to 1.750
+   M2 1.758 95% 1.551 to 1.810
+   T1 7120.997 95% 6814.805 to 7400.398
+   T2 7426.566 95% 7113.602 to 7748.987
+   R1 1.728 95% 1.669 to 1.813
+   R2 1.681 95% 1.614 to 1.739
+   K1+K2 119.663 95% 115.866 to 122.299
+== their masses, bias-corrected parallax, 0.7398 mas, nothing else changed
+total mass 2.828 95% 2.427 to 3.294
+T1 6294.107 95% 5770.000 to 7083.427
+normal dwarfs: total 2.77 T1 6515 AV 0.72 misfit 4.6
+   M1 1.314 95% 1.180 to 1.473
+   M2 1.453 95% 1.295 to 1.582
+   T1 6510.036 95% 6179.693 to 6884.032
+   T2 6794.234 95% 6461.457 to 7169.504
+   R1 1.629 95% 1.564 to 1.712
+   R2 1.584 95% 1.512 to 1.647
+   K1+K2 112.739 95% 108.676 to 116.466
+== star light their fit needs / star light in the images, sectors 12 38 65 102 103: [1.11 1.11 1.1  1.14 1.14]
+== same data and code, star light held near the measured value: misfit 1769, surface brightness ratio in TESS 1.06 e 0.5612 w 100.9 r1+r2 0.05259 r2/r1 0.958 incl 89.48 light2/light1 T 0.975 G 1.124 V 0.940
+
