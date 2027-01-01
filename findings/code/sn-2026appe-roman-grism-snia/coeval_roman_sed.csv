@@ -1,0 +1,4 @@
+wavelength_um,ab_mag,err_mag,band,mjd,notes
+0.62,19.4,0.05,F062,61396.5,Host-subtracted coeval Roman WFI imaging (M_F062 ~ -19.3)
+0.87,20.38,0.05,F087,61396.5,Host-subtracted coeval Roman WFI imaging
+1.58,21.34,0.05,F158,61396.5,Host-subtracted coeval Roman WFI imaging (near max ph ~ +3-4 d)
