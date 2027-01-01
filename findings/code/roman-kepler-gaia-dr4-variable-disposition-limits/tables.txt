@@ -1,0 +1,158 @@
+
+### counts.csv (final disposition counts)
+
+                                                      item       n
+                DR4 vari_summary unique (cone-union tiles) 2794094
+                                           tier primary_pm  748618
+                                   tier secondary_nopm_cat   30902
+                                           tier near_0p3_2   54093
+                                            tier unmatched 1960481
+                          in rrlyrae table (fetched scope)    1187
+                          in cepheid table (fetched scope)      57
+                        in eclipsing table (fetched scope)   29939
+                      in long_period table (fetched scope)   18341
+                  in short_timescale table (fetched scope)   54978
+                         in rotation table (fetched scope)  224556
+                          in flaring table (fetched scope)    1488
+                              in yso table (fetched scope)    1961
+                              in agn table (fetched scope)   14675
+                   in pms_oscillator table (fetched scope)       1
+                                              period known  147429
+                                        classifier present   64941
+unexplained (primary, specific/class, no skydex, prob<0.9)  119619
+                                            roman_tier nan 2014574
+                                 roman_tier V0_UNCONFIRMED  587092
+                                    roman_tier V0_NOPOINTS  145743
+                                  roman_tier V1_SUGGESTIVE   45738
+                                    roman_tier V2_VERIFIED     947
+                                    verdict NO_COUNTERPART 1960481
+                                  verdict COUNTERPART_ONLY  618133
+                      verdict UNEXPLAINED_COUNTERPART_ONLY  114702
+                                    verdict NEAR_MISS_ONLY   54093
+                                        verdict SUGGESTIVE   39213
+                            verdict UNEXPLAINED_SUGGESTIVE    4807
+                                       verdict UNCONFIRMED    1743
+                                      verdict VERIFIED_VAR     812
+                          verdict UNEXPLAINED_VERIFIED_VAR     110
+
+### match_controls.csv
+
+   control  n_pm03  n_nopm03cat
+      real  748618        30902
+ shiftRA10    1830           80
+shiftDec10    1800           74
+ shiftRA60    1770           84
+shiftRAm60    1762           91
+shiftDec60    1843           97
+
+### flag_counts.csv (vari_summary flags: all cone-union / primary)
+
+                          flag   n_all  n_primary
+                   in_vari_agn   14675       5893
+               in_vari_cepheid      57          7
+    in_vari_classifier_feature 1901865     496186
+     in_vari_classifier_result 1901865     496186
+     in_vari_compact_companion      23          6
+      in_vari_eclipsing_binary   29939       8258
+          in_vari_flaring_star    1488        422
+in_vari_gvd_classifier_feature 2794094     748618
+  in_vari_long_period_variable   18341        378
+          in_vari_microlensing       4          2
+     in_vari_planetary_transit      36         11
+        in_vari_pms_oscillator       1          0
+   in_vari_rotation_modulation  224556     119369
+               in_vari_rrlyrae    1187        471
+       in_vari_short_timescale   54978      14134
+          in_vari_unsupervised 1107347     326531
+                   in_vari_yso    1961        607
+
+### by-id fetch totals (02b logs; every table total equals its flag count, fails=0 after one rerun)
+
+classifier (matched-scope) 541994; rrlyrae 1187; cepheid 57; eclipsing 29939; long_period 18341; short_timescale 54978; rotation 224556; flaring 1488; yso 1961; agn 14675; pms_oscillator 1
+
+### V1 tier counts: uncorrected / per-ie corrected (0.02 floor) / headline corrected (0.10 empirical floor)
+
+uncorrected: V2_VERIFIED 9711, V1_SUGGESTIVE 94070, V0_UNCONFIRMED 529996, V0_NOPOINTS 145743
+corrected 0.02 floor: V2 7679, V1 87119
+headline corrected 0.10 floor: V2 947, V1 45738, V0_UNCONFIRMED 587092, V0_NOPOINTS 145743; shifted-position headline-V2 passes: 1 (of 1648 targets with a shifted neighbour within 0.3 arcsec)
+ensemble Oct->Nov block median: uncorrected -0.229 mag (n=35333 both-block), per-ie corrected -0.011, headline -0.0098; corrected diff MAD-std 0.146 mag at snr>100
+per-exposure offsets: 269 exposures estimable (of 988), std 0.416 mag, range -0.657..1.669
+
+### Skydex match.py (radius 5 arcsec, index 2026-12-13T13:57Z commit 718a119b)
+
+queried 779,520 primary+secondary propagated positions; hit rows=1267, unique query source_ids with a hit=1,122
+hits by finding:
+finding_id
+roman-wise-infrared-excess-dimming-null                  610
+roman-white-dwarf-infrared-excess-search                 383
+kbonus-hz-earth-like                                     144
+gaia-dr4-2080412755816404224-accelerating-white-dwarf     70
+roman-ucd-candidate-variability-search-limits             17
+roman-eight-distant-mover-candidates                      14
+clarke-exobelt-opacity-limits-kepler-tess                  8
+roman-gaia-dr4-dormant-bh-remnant-candidates               7
+tess-exomoon-trojan-limits                                 2
+kic-5808229                                                2
+gaia-dr4-astrometric-eclipses                              2
+roman-wfi-transients-hendrik                               2
+kepler-603-hidden-giant                                    1
+roman-kepler-wd-candidate-forced-photometry-follow-up      1
+roman-kepler-transit-recovery-exomoon-limits               1
+
+### Top unexplained-verified objects (formal headline V2 passers adjudicated as artefacts; see entry)
+
+          source_id  ra_prop  dec_prop  phot_g_mean_mag  roman_mag classifier_best_class_name  period_d      period_src  v1_n_good  v1_blockdiff_mag  v1_blockdiff_sig
+2133091732286778752  289.329    50.325           15.538     15.305                        NaN       NaN         missing        4.0             3.559            35.471
+2136132191175046272  291.753    50.796           15.960     15.822                        NaN       NaN         missing        4.0             3.159            31.276
+2077801484418490752  292.886    42.636           16.272     16.003                        NaN    46.834        rotation        4.0             2.914            28.993
+2133212094451465344  290.125    51.152           15.729     16.335                        NaN    46.749        rotation        4.0             1.985            17.181
+2133100283562329600  289.374    50.503           17.332     15.871                  SOLARLIKE       NaN         missing        4.0             1.693            16.875
+2125726889867761536  292.211    42.326           15.805     15.706                        NaN       NaN         missing        4.0             1.610            16.090
+2101706791348845056  291.502    41.620           17.328     18.179                        NaN     0.019 short_timescale        4.0             1.501            14.996
+2101695452636859136  292.135    41.928           16.146     16.802                        NaN       NaN         missing        5.0             1.610            14.399
+2053512649783857152  292.811    40.634           18.515     18.424                        NaN     0.019 short_timescale        4.0             1.118            11.177
+2077678648354475264  293.016    42.078           17.117     16.308                  SOLARLIKE       NaN         missing        4.0             1.207            10.449
+2125712875395966080  292.456    42.199           15.990     15.770                        NaN       NaN         missing        4.0             1.201            10.402
+2077797945365538176  293.156    42.571           18.201     19.245                        NaN     0.035 short_timescale        4.0             1.032            10.303
+2125713871829595520  292.409    42.228           15.489     15.752                        NaN       NaN         missing        4.0             1.006            10.057
+2133097573442802560  289.410    50.404           15.808     15.829                        NaN       NaN         missing        4.0             1.059             9.167
+2077521658711153280  294.057    41.935           16.671     16.845                        NaN     0.410        rotation        5.0             0.828             9.067
+2101699747605075200  292.000    42.014           18.744     18.722                        NaN     0.026 short_timescale        5.0             0.728             7.964
+2133030984269059968  289.891    50.055           16.386     15.903                  SOLARLIKE     0.015 short_timescale        5.0             0.723             7.923
+2132732226345128704  288.793    50.283           15.299     15.533                        NaN    32.054        rotation        4.0             0.786             7.858
+2077531859252854784  294.601    41.884           15.858     16.076                        NaN       NaN         missing        4.0             0.760             7.601
+2133040398837248768  289.484    50.106           15.723     15.827                        NaN       NaN         missing        4.0             0.735             7.349
+2077663392630425088  292.581    41.974           16.007     15.948                        NaN     0.320        rotation        4.0             0.720             7.203
+2125713871828366592  292.404    42.231           15.289     15.375                        NaN       NaN         missing        4.0             0.704             7.040
+2132728962169983616  288.846    50.238           15.428     15.590                        NaN       NaN         missing        4.0             0.691             6.911
+2133343383009863168  288.950    51.122           15.752     15.664                        NaN       NaN         missing        4.0             0.691             6.907
+2132732054546419840  288.767    50.255           15.660     15.594                        NaN       NaN         missing        4.0             0.657             6.569
+
+### V0b L4 check: top-20 brightest unmatched specific-table DR4 variables (nearest Roman L4 detection in any of 988 exposures)
+
+          source_id    ra_prop  dec_prop  phot_g_mean_mag  l4_best_sep_arcsec                           l4_best_file  l4_ndet_le0p6  l4_mag_median
+2106630885454013184 283.833970 43.946696         2.428619          661.554272 r0108701001001001007_0001_f146.parquet              0            NaN
+2093931938472201600 283.626117 36.898633         2.977804         4734.146405 r0108702024001001013_0002_f146.parquet              0            NaN
+2098074279806975488 279.527040 39.668388         4.292828         8469.683688 r0108701002001001022_0002_f146.parquet              0            NaN
+2072979060791869568 297.641759 38.723203         4.335406         2506.424917 r0108702035001001012_0002_f146.parquet              0            NaN
+2129061678575412480 293.423386 49.262231         4.810022            5.651299 r0108701017001001007_0002_f146.parquet              0            NaN
+2072156454306478336 297.695341 37.826358         4.905921         4259.160375 r0108702034001001001_0001_f146.parquet              0            NaN
+2104353693791933824 283.326883 40.995330         5.111650            4.543259 r0108701002001001017_0002_f146.parquet              0            NaN
+2128253262651259904 292.554042 46.147762         5.133051            6.002296 r0108701016001001022_0001_f146.parquet              0            NaN
+2089390440050972416 299.974139 52.149889         5.226576         6546.269704 r0108702040001001005_0001_f146.parquet              0            NaN
+2103815448491466496 285.079443 40.683886         5.325540            6.096203 r0108701002001001004_0002_f146.parquet              0            NaN
+2076422009650303232 296.203652 40.716622         5.373328            4.284686 r0108702035001001024_0002_f146.parquet              0            NaN
+2145298574801618176 278.628093 51.782057         5.571569        11851.817377 r0108702029001001020_0001_f146.parquet              0            NaN
+2100382189073830528 287.054952 39.154904         5.586651            4.780574 r0108702024001001008_0002_f146.parquet              0            NaN
+2119559183688863488 282.282602 47.515634         5.673544            7.165776 r0108702029001001016_0001_f146.parquet              0            NaN
+2130088038314195200 291.137708 50.241313         5.812674            5.544117 r0108701018001001004_0001_f146.parquet              0            NaN
+2145692272979458304 278.486210 52.353501         5.950814        13700.205771 r0108702029001001020_0001_f146.parquet              0            NaN
+2096185937305282048 278.083602 36.998754         6.002175        17979.564641 r0108701002001001015_0002_f146.parquet              0            NaN
+2102155082856009216 288.072517 41.237594         6.043489            5.834895 r0108702026001001021_0001_f146.parquet              0            NaN
+2050159246700999040 291.493111 36.186524         6.106857         1408.913392 r0108702025001001012_0002_f146.parquet              0            NaN
+2117048856905564288 279.190014 43.221738         6.181360         1174.206889 r0108701001001001022_0002_f146.parquet              0            NaN
+
+### V2 adjudication summary (11_v2points.py)
+
+110 unexplained-verified: all obj ext=True; roman_mag median 15.86 (min 15.25); brightest-point exposure ie351 for 19/110, faintest-point ie225 for 18/110; top objects driven by single outlier points (mag 21.7 vs 15.6; 22.7 vs 15.8; 22.0 at x=3.4 edge px) incl. correction-injected outliers (ie351 raw 15.60 -> corrected 14.37)
+922 primary headline-V2: all ext=True (baseline primary ext fraction 0.941), 718/922 with exactly 4 good points, Dec quartiles 41.9/42.6/~50.3 clustered
