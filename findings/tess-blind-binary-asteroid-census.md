@@ -15,22 +15,22 @@ images:
   cutouts:
     - src: findings/assets/tess-blind-binary-asteroid-census/hakkaisan_1.webp
       label: "Hakkaisan, TESS 2025-09-01 16:46 UTC, star field removed"
-      crosshair: { ra_deg: 341.73374, dec_deg: -22.68878 }
+      crosshair: [0.2913, 0.4707]
     - src: findings/assets/tess-blind-binary-asteroid-census/hakkaisan_2.webp
       label: "Hakkaisan, TESS 2025-09-02 04:56 UTC, star field removed"
-      crosshair: { ra_deg: 341.62608, dec_deg: -22.70373 }
+      crosshair: [0.5573, 0.5107]
     - src: findings/assets/tess-blind-binary-asteroid-census/hakkaisan_3.webp
       label: "Hakkaisan, TESS 2025-09-02 09:30 UTC, star field removed"
-      crosshair: { ra_deg: 341.58801, dec_deg: -22.70662 }
+      crosshair: [0.6514, 0.5185]
     - src: findings/assets/tess-blind-binary-asteroid-census/ops_1.webp
       label: "Ops, TESS 2023-02-25 19:12 UTC, star field removed"
-      crosshair: { ra_deg: 157.66805, dec_deg: -3.89997 }
+      crosshair: [0.1892, 0.6502]
     - src: findings/assets/tess-blind-binary-asteroid-census/ops_2.webp
       label: "Ops, TESS 2023-02-26 07:12 UTC, star field removed"
-      crosshair: { ra_deg: 157.54896, dec_deg: -3.84305 }
+      crosshair: [0.5074, 0.4977]
     - src: findings/assets/tess-blind-binary-asteroid-census/ops_3.webp
       label: "Ops, TESS 2023-02-26 19:12 UTC, star field removed"
-      crosshair: { ra_deg: 157.43817, dec_deg: -3.78869 }
+      crosshair: [0.8035, 0.3521]
   fov_arcsec: 1344
   scale_label: "TESS full-frame images, 21 arcsec pixels; each frame is a 40 min average"
 coords:
