@@ -1,0 +1,102 @@
+{
+ "S71": {
+  "3.3 h": {
+   "at_the_middle": {
+    "sigma": 1.4,
+    "depth_ppm": [
+     530,
+     378
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 2.8,
+    "depth_ppm": [
+     1043,
+     378
+    ]
+   }
+  },
+  "4.7 h": {
+   "at_the_middle": {
+    "sigma": 2.9,
+    "depth_ppm": [
+     1101,
+     385
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 4.3,
+    "depth_ppm": [
+     1673,
+     385
+    ]
+   }
+  },
+  "6.2 h": {
+   "at_the_middle": {
+    "sigma": 3.5,
+    "depth_ppm": [
+     1342,
+     384
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 4.5,
+    "depth_ppm": [
+     1711,
+     384
+    ]
+   }
+  }
+ },
+ "S87": {
+  "3.3 h": {
+   "at_the_middle": {
+    "sigma": 3.9,
+    "depth_ppm": [
+     1067,
+     277
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 4.7,
+    "depth_ppm": [
+     1319,
+     279
+    ]
+   }
+  },
+  "4.7 h": {
+   "at_the_middle": {
+    "sigma": 5.9,
+    "depth_ppm": [
+     1672,
+     285
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 6.3,
+    "depth_ppm": [
+     1783,
+     282
+    ]
+   }
+  },
+  "6.2 h": {
+   "at_the_middle": {
+    "sigma": 5.8,
+    "depth_ppm": [
+     1734,
+     297
+    ]
+   },
+   "best_within_1_4_h": {
+    "sigma": 6.2,
+    "depth_ppm": [
+     1853,
+     297
+    ]
+   }
+  }
+ }
+}

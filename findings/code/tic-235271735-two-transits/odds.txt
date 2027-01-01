@@ -1,0 +1,7 @@
+6 runs of 200000 for each orbit; depth in the folded light 2489 ppm
+  42.785 d: not a planet of this star 0.0136, all runs together; single runs 0.0000 to 0.0202 | cases above 0.002: TP 0.5651, DTP 0.2911, PTP 0.1302, STP 0.0128
+  85.570 d: not a planet of this star 0.0272, all runs together; single runs 0.0029 to 0.1010 | cases above 0.002: TP 0.6980, DTP 0.1923, PTP 0.0824, SEB 0.0181, STP 0.0092
+ 106.963 d: not a planet of this star 0.0346, all runs together; single runs 0.0036 to 0.1045 | cases above 0.002: TP 0.7238, DTP 0.1683, PTP 0.0732, STP 0.0230, SEB 0.0116
+ 142.617 d: not a planet of this star 0.0476, all runs together; single runs 0.0078 to 0.1264 | cases above 0.002: TP 0.6441, DTP 0.1625, PTP 0.1459, STP 0.0248, SEB 0.0228
+ 213.926 d: not a planet of this star 0.0262, all runs together; single runs 0.0000 to 0.1411 | cases above 0.002: TP 0.5851, DTP 0.2850, PTP 0.1037, STP 0.0223, SEB 0.0039
+ 427.852 d: not a planet of this star 0.0001, all runs together; single runs 0.0000 to 0.0004 | cases above 0.002: DTP 0.7802, PTP 0.1121, TP 0.1076

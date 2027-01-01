@@ -1,0 +1,296 @@
+{
+ "dips": 2,
+ "left_out": [],
+ "depth_on_the_star_ppm": [
+  2553,
+  272
+ ],
+ "on_the_star_sigma": 9.4,
+ "missing_light_east_north_arcsec": [
+  1.3,
+  0.7
+ ],
+ "errors_arcsec": [
+  1.9,
+  2.1
+ ],
+ "chi2_on_the_star": [
+  1.4,
+  5
+ ],
+ "neighbours": [
+  {
+   "name": "neighbour 1",
+   "distance_arcsec": 11.7,
+   "G": 19.95,
+   "delta_chi2_against_star": 14.1,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 2",
+   "distance_arcsec": 14.8,
+   "G": 16.56,
+   "delta_chi2_against_star": 19.2,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 3",
+   "distance_arcsec": 17.3,
+   "G": 18.77,
+   "delta_chi2_against_star": 56.7,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 4",
+   "distance_arcsec": 17.4,
+   "G": 20.29,
+   "delta_chi2_against_star": 24.7,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 5",
+   "distance_arcsec": 22.0,
+   "G": 17.44,
+   "delta_chi2_against_star": 43.8,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 6",
+   "distance_arcsec": 22.8,
+   "G": 17.8,
+   "delta_chi2_against_star": 67.9,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 7",
+   "distance_arcsec": 25.3,
+   "G": 18.39,
+   "delta_chi2_against_star": 68.5,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 8",
+   "distance_arcsec": 28.5,
+   "G": 18.16,
+   "delta_chi2_against_star": 53.4,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 9",
+   "distance_arcsec": 29.9,
+   "G": 20.01,
+   "delta_chi2_against_star": 50.0,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 10",
+   "distance_arcsec": 30.4,
+   "G": 19.71,
+   "delta_chi2_against_star": 61.9,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 11",
+   "distance_arcsec": 31.5,
+   "G": 19.47,
+   "delta_chi2_against_star": 79.0,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 12",
+   "distance_arcsec": 34.7,
+   "G": 19.75,
+   "delta_chi2_against_star": 68.1,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 13",
+   "distance_arcsec": 35.8,
+   "G": 15.55,
+   "delta_chi2_against_star": 78.9,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 14",
+   "distance_arcsec": 36.2,
+   "G": 16.48,
+   "delta_chi2_against_star": 83.2,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 15",
+   "distance_arcsec": 37.8,
+   "G": 18.74,
+   "delta_chi2_against_star": 76.6,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 16",
+   "distance_arcsec": 40.6,
+   "G": 19.85,
+   "delta_chi2_against_star": 63.6,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 17",
+   "distance_arcsec": 40.7,
+   "G": 20.03,
+   "delta_chi2_against_star": 83.7,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 18",
+   "distance_arcsec": 42.5,
+   "G": 17.85,
+   "delta_chi2_against_star": 86.8,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 19",
+   "distance_arcsec": 42.8,
+   "G": 18.81,
+   "delta_chi2_against_star": 87.7,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 20",
+   "distance_arcsec": 44.8,
+   "G": 18.62,
+   "delta_chi2_against_star": 76.3,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 21",
+   "distance_arcsec": 44.8,
+   "G": 20.35,
+   "delta_chi2_against_star": 88.2,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 22",
+   "distance_arcsec": 45.5,
+   "G": 18.23,
+   "delta_chi2_against_star": 74.3,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 23",
+   "distance_arcsec": 45.6,
+   "G": 18.28,
+   "delta_chi2_against_star": 84.2,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 24",
+   "distance_arcsec": 45.8,
+   "G": 20.27,
+   "delta_chi2_against_star": 74.8,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 25",
+   "distance_arcsec": 47.2,
+   "G": 19.26,
+   "delta_chi2_against_star": 86.9,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 26",
+   "distance_arcsec": 48.4,
+   "G": 16.89,
+   "delta_chi2_against_star": 84.2,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 27",
+   "distance_arcsec": 49.4,
+   "G": 16.5,
+   "delta_chi2_against_star": 85.0,
+   "brighter_during_the_dips": false
+  },
+  {
+   "name": "neighbour 28",
+   "distance_arcsec": 49.8,
+   "G": 16.54,
+   "delta_chi2_against_star": 65.8,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 29",
+   "distance_arcsec": 52.7,
+   "G": 18.66,
+   "delta_chi2_against_star": 83.9,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 30",
+   "distance_arcsec": 55.8,
+   "G": 16.9,
+   "delta_chi2_against_star": 23.6,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 31",
+   "distance_arcsec": 55.9,
+   "G": 16.9,
+   "delta_chi2_against_star": 84.1,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 32",
+   "distance_arcsec": 56.1,
+   "G": 19.47,
+   "delta_chi2_against_star": 43.2,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 33",
+   "distance_arcsec": 56.7,
+   "G": 20.43,
+   "delta_chi2_against_star": 83.2,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 34",
+   "distance_arcsec": 57.3,
+   "G": 18.05,
+   "delta_chi2_against_star": 81.7,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 35",
+   "distance_arcsec": 58.3,
+   "G": 16.65,
+   "delta_chi2_against_star": 78.1,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 36",
+   "distance_arcsec": 59.6,
+   "G": 19.7,
+   "delta_chi2_against_star": 74.9,
+   "brighter_during_the_dips": true
+  },
+  {
+   "name": "neighbour 37",
+   "distance_arcsec": 59.9,
+   "G": 20.09,
+   "delta_chi2_against_star": 56.6,
+   "brighter_during_the_dips": true
+  }
+ ],
+ "single_dips": [
+  {
+   "sector": 71,
+   "mid_btjd": 3257.751,
+   "depth_ppm": 2682,
+   "error_ppm": 460
+  },
+  {
+   "sector": 87,
+   "mid_btjd": 3685.603,
+   "depth_ppm": 2326,
+   "error_ppm": 377
+  }
+ ]
+}
