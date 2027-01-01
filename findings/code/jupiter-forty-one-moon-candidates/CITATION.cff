@@ -1,0 +1,27 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0.
+cff-version: 1.2.0
+message: "If you use these positions or orbits, please cite them as below. Text, tables, positions and pictures are under CC BY 4.0, the programs under the MIT License."
+type: dataset
+title: "41 candidate moons of Jupiter: positions from 2001 to 2022 and orbits"
+authors:
+  - family-names: Magvas
+    given-names: "Eric"
+version: "2027-01-01"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+url: "https://skydex.org/jupiter-forty-one-moon-candidates"
+repository-code: "https://github.com/dexes-org/skydex/tree/main/findings/code/jupiter-forty-one-moon-candidates"
+abstract: "476 positions of 41 candidate satellites of Jupiter (r = 23.5 to 24.7), measured in public images from the Dark Energy Camera, the Canada-France-Hawaii Telescope and the Subaru Telescope, one orbit for each object over 2 to 21 years, the names of the 470 exposures, and a comparison with 58 tracklets of other observers."
+keywords:
+  - "Jovian satellites"
+  - "Irregular satellites"
+  - "Orbit determination"
+  - "Astrometry"
+references:
+  - type: software
+    title: "Programs for the orbits of the 41 candidate moons of Jupiter"
+    authors:
+      - family-names: Magvas
+        given-names: "Eric"
+    license: MIT
+    url: "https://github.com/dexes-org/skydex/tree/main/findings/code/jupiter-forty-one-moon-candidates"
