@@ -1,0 +1,52 @@
+# version=2022
+# observatory
+! mpcCode W84
+# submitter
+! name J. Cody
+# observers
+! name W. Kang
+! name H. Yang
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! fRatio 2.7
+! pixelScale 0.263
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3.
+! line Archival DECam images (NOIRLab Astro Data Archive).
+! line DECam programme 2018A-0371, PI Malhotra.
+! line The orbit was also checked against DECam images of programme 2018A-0393 (PI Sheppard),
+! line (continued) 12-13 Apr 2018; no positions from those images are in this file.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S18126M|CCD|W84|2018-03-10T02:38:42.667Z|180.389801|0.168970|0.11|0.10|0.5|0.95|Gaia3|||||0.02|77|1.2|1500|K|5 exposures shifted along the motion and stacked
+||S18126M|CCD|W84|2018-03-10T04:09:48.107Z|180.388727|0.169389|0.11|0.10|0.5|0.96|Gaia3|||||0.02|80|1.2|1800|K|6 exposures shifted along the motion and stacked
+||S18126M|CCD|W84|2018-03-11T02:48:35.225Z|180.373053|0.176476|0.09|0.09|0.5|1.01|Gaia3|||||0.02|79|1.2|1800|K|6 exposures shifted along the motion and stacked
+||S18126M|CCD|W84|2018-03-11T04:15:22.640Z|180.372036|0.176928|0.12|0.12|0.5|0.89|Gaia3|||||0.02|74|1.2|1200|K|4 exposures shifted along the motion and stacked
+# observatory
+! mpcCode T09
+# submitter
+! name J. Cody
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+! fRatio 2.2
+! pixelScale 0.168
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival Subaru HSC images (HSC Legacy Archive).
+! line Subaru HSC programme o18307; observer as in the image headers (one name only, no initials): Heinze.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S18126M|CCD|T09|2018-03-22T11:09:35.858Z|180.181361|0.262632|0.05|0.05|0.5|1.32|Gaia3|23.926|0.056|Pr|Gaia3|0.02|42|1.0|480|K|8 exposures shifted along the motion and stacked
+||S18126M|CCD|T09|2018-03-22T14:19:40.679Z|180.179078|0.263637|0.05|0.05|0.5|1.31|Gaia3|24.012|0.057|Pr|Gaia3|0.02|45|1.1|480|K|8 exposures shifted along the motion and stacked
