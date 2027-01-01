@@ -1,0 +1,147 @@
+nova,plate,date,days,g,error,how,limit,state
+Circinus 1940,am20271,1939-11-19,-90.87,,,,11.3,not seen before
+Circinus 1940,am20312,1939-12-16,-63.9,,,,12.5,not seen before
+Circinus 1940,am20318,1939-12-21,-57.95,,,,12.1,not seen before
+Circinus 1940,am20319,1939-12-22,-57.9,,,,12.1,not seen before
+Circinus 1940,ax03924,1940-01-09,-39.94,,,,13.3,not seen before
+Circinus 1940,am20342,1940-01-09,-38.96,,,,12.5,not seen before
+Circinus 1940,am20343,1940-01-10,-38.9,,,,10.7,not seen before
+Circinus 1940,am20359,1940-01-21,-27.01,,,,11.4,not seen before
+Circinus 1940,rb09359,1940-01-23,-25.87,,,,14.7,not seen before
+Circinus 1940,am20376,1940-02-07,-10.85,,,,12.5,not seen before
+Circinus 1940,am20385,1940-02-12,-4.97,,,,14.3,not seen before
+Circinus 1940,am20386,1940-02-13,-4.9,,,,14.4,not seen before
+Circinus 1940,am20387,1940-02-13,-4.85,,,,12.4,not seen before
+Circinus 1940,am20391,1940-02-17,0.0,7.09,0.5,scan,12.1,seen
+Circinus 1940,am20411,1940-03-08,19.14,8.57,0.5,scan,12.8,seen
+Circinus 1940,b65136,1940-03-08,20.0,8.5,0.5,archive,17.3,seen
+Circinus 1940,am20416,1940-03-09,20.12,8.4,0.5,scan,12.7,seen
+Circinus 1940,am20419,1940-03-10,21.09,9.17,0.5,archive,13.0,seen
+Circinus 1940,am20426,1940-03-15,26.11,9.66,0.5,archive,13.8,seen
+Circinus 1940,am20427,1940-03-15,26.17,9.5,0.5,archive,12.1,seen
+Circinus 1940,am20441,1940-03-27,39.01,,,,12.2,no entry in DASCH list
+Circinus 1940,rb09428,1940-03-28,39.08,10.48,0.11,neighbours,14.1,seen
+Circinus 1940,am20453,1940-03-29,40.14,10.0,0.5,archive,13.4,seen
+Circinus 1940,am20462,1940-04-03,46.05,10.22,0.5,archive,12.2,seen
+Circinus 1940,b65182,1940-04-04,46.12,9.54,0.5,archive,13.8,seen
+Circinus 1940,ax03939,1940-04-07,49.89,9.67,0.5,archive,12.9,seen
+Circinus 1940,am20472,1940-04-07,50.05,10.6,0.48,neighbours,12.7,seen
+Circinus 1940,am20479,1940-04-09,51.07,10.18,0.5,archive,12.7,seen
+Circinus 1940,am20486,1940-04-09,52.05,10.29,0.35,neighbours,14.7,seen
+Circinus 1940,am20487,1940-04-10,52.11,10.24,0.26,neighbours,13.1,seen
+Circinus 1940,b65221,1940-04-10,52.12,9.37,0.5,archive,17.3,seen
+Circinus 1940,am20493,1940-04-11,53.11,10.41,0.5,archive,13.3,seen
+Circinus 1940,am20497,1940-04-11,53.92,10.23,0.5,archive,12.9,seen
+Circinus 1940,am20502,1940-04-13,56.05,10.12,0.45,neighbours,12.8,seen
+Circinus 1940,rb09512,1940-04-20,62.07,10.4,0.1,neighbours,12.2,seen
+Circinus 1940,am20531,1940-04-26,68.12,10.41,0.22,neighbours,12.2,seen
+Circinus 1940,am20538,1940-04-26,69.0,10.8,0.44,neighbours,12.2,seen
+Circinus 1940,am20545,1940-04-29,72.03,10.78,0.46,neighbours,12.8,seen
+Circinus 1940,am20551,1940-05-01,73.79,10.68,0.39,neighbours,12.2,seen
+Circinus 1940,am20554,1940-05-01,73.99,10.69,0.24,neighbours,14.3,seen
+Circinus 1940,am20558,1940-05-02,74.98,10.72,0.16,neighbours,12.6,seen
+Circinus 1940,am20567,1940-05-06,79.05,10.64,0.5,archive,12.0,seen
+Circinus 1940,am20568,1940-05-07,79.11,10.93,0.47,neighbours,12.9,seen
+Circinus 1940,b65307,1940-05-07,79.83,9.28,0.5,archive,16.6,seen
+Circinus 1940,am20575,1940-05-09,82.01,10.89,0.32,neighbours,13.0,seen
+Circinus 1940,am20576,1940-05-10,82.07,10.04,0.5,archive,12.4,seen
+Circinus 1940,am20582,1940-05-10,82.97,10.89,0.22,neighbours,12.8,seen
+Circinus 1940,am20583,1940-05-10,83.03,11.01,0.27,neighbours,13.0,seen
+Circinus 1940,am20589,1940-05-12,84.96,10.77,0.5,archive,12.0,seen
+Circinus 1940,am20596,1940-05-13,85.97,10.82,0.34,neighbours,14.1,seen
+Circinus 1940,am20597,1940-05-13,86.03,10.46,0.5,archive,12.4,seen
+Circinus 1940,am20609,1940-05-18,90.12,11.05,0.34,neighbours,12.4,seen
+Circinus 1940,am20624,1940-05-27,99.9,10.86,0.5,archive,12.5,seen
+Circinus 1940,rb09631,1940-05-27,100.01,11.22,0.4,neighbours,14.9,seen
+Circinus 1940,am20628,1940-05-28,100.1,11.31,0.38,neighbours,12.6,seen
+Circinus 1940,am20635,1940-05-28,101.03,11.28,0.19,neighbours,13.7,seen
+Circinus 1940,rb09645,1940-05-29,101.89,11.3,0.16,neighbours,14.9,seen
+Circinus 1940,am20640,1940-05-29,101.96,11.2,0.5,archive,12.5,seen
+Circinus 1940,am20641,1940-05-29,102.02,11.25,0.5,archive,12.9,seen
+Circinus 1940,am20645,1940-05-30,102.9,11.32,0.12,neighbours,14.1,seen
+Circinus 1940,rb09651,1940-05-30,102.93,11.29,0.23,neighbours,14.7,seen
+Circinus 1940,am20652,1940-06-02,105.83,,,,12.3,no entry in DASCH list
+Circinus 1940,am20653,1940-06-02,105.9,11.28,0.1,neighbours,12.5,seen
+Circinus 1940,am20657,1940-06-03,106.9,11.48,0.37,neighbours,14.3,seen
+Circinus 1940,am20658,1940-06-03,106.96,11.12,0.12,neighbours,13.0,seen
+Circinus 1940,am20665,1940-06-04,107.9,11.15,0.5,archive,13.1,seen
+Circinus 1940,b65428,1940-06-04,107.95,10.29,0.43,neighbours,17.5,seen
+Circinus 1940,am20669,1940-06-05,108.9,,,,13.2,no entry in DASCH list
+Circinus 1940,rb09672,1940-06-06,109.95,11.36,0.27,neighbours,15.5,seen
+Circinus 1940,am20699,1940-06-13,116.99,11.54,0.24,neighbours,12.7,seen
+Circinus 1940,am20720,1940-06-25,128.91,11.23,0.1,neighbours,14.2,seen
+Circinus 1940,am20721,1940-06-25,128.96,11.69,0.56,neighbours,12.8,seen
+Circinus 1940,am20728,1940-06-26,129.84,11.66,0.49,neighbours,12.8,seen
+Circinus 1940,b65509,1940-06-26,129.9,,,,14.1,no entry in DASCH list
+Circinus 1940,b65530,1940-06-28,131.9,11.54,0.46,neighbours,15.8,seen
+Circinus 1940,am20747,1940-06-28,131.97,11.65,0.27,neighbours,12.8,seen
+Circinus 1940,am20748,1940-06-28,132.03,11.36,0.22,neighbours,13.1,seen
+Circinus 1940,am20750,1940-06-30,133.77,11.56,0.41,neighbours,13.2,seen
+Circinus 1940,rb09748,1940-06-30,133.81,11.46,0.23,neighbours,15.8,seen
+Circinus 1940,am20751,1940-06-30,133.84,11.74,0.49,neighbours,12.5,seen
+Circinus 1940,rb09749,1940-06-30,133.87,10.86,0.56,neighbours,15.2,seen
+Circinus 1940,am20759,1940-07-01,134.84,11.46,0.14,neighbours,14.1,seen
+Circinus 1940,am20767,1940-07-02,135.84,11.82,0.33,neighbours,12.9,seen
+Circinus 1940,am20768,1940-07-02,135.91,11.86,0.37,neighbours,14.4,seen
+Circinus 1940,am20775,1940-07-04,137.83,,,,12.5,no entry in DASCH list
+Circinus 1940,am20778,1940-07-05,138.91,11.84,0.33,neighbours,13.1,seen
+Circinus 1940,am20780,1940-07-07,140.84,11.55,0.27,neighbours,13.9,seen
+Circinus 1940,am20781,1940-07-07,140.91,11.61,0.5,archive,12.6,seen
+Circinus 1940,am20788,1940-07-08,141.84,11.72,0.29,neighbours,13.2,seen
+Circinus 1940,am20789,1940-07-08,141.91,12.06,0.2,neighbours,14.4,seen
+Circinus 1940,am20795,1940-07-09,142.78,11.79,0.5,archive,12.5,seen
+Circinus 1940,am20797,1940-07-09,142.9,11.79,0.37,neighbours,13.1,seen
+Circinus 1940,am20804,1940-07-10,143.84,11.92,0.38,neighbours,13.7,seen
+Circinus 1940,am20813,1940-07-11,144.9,12.18,0.28,neighbours,13.2,seen
+Circinus 1940,am20842,1940-07-15,148.87,11.55,0.1,neighbours,12.5,seen
+Circinus 1940,am20864,1940-07-28,161.84,11.98,0.32,neighbours,13.8,seen
+Circinus 1940,am20872,1940-07-29,162.84,12.35,0.57,neighbours,13.8,seen
+Circinus 1940,b65702,1940-08-01,165.79,,,,13.9,no entry in DASCH list
+Circinus 1940,am20883,1940-08-01,165.85,11.78,0.5,archive,13.3,seen
+Circinus 1940,am20890,1940-08-02,166.84,12.2,0.24,neighbours,14.3,seen
+Circinus 1940,b65730,1940-08-05,169.79,11.21,0.51,neighbours,17.3,seen
+Circinus 1940,rb09885,1940-08-07,171.79,12.26,0.1,neighbours,13.6,seen
+Circinus 1940,rb09891,1940-08-08,172.79,12.18,0.12,neighbours,13.4,seen
+Circinus 1940,rb09914,1940-08-13,177.8,,,,13.5,no entry in DASCH list
+Circinus 1940,am20956,1940-08-21,185.85,12.3,0.56,neighbours,13.6,seen
+Circinus 1940,am20988,1940-08-26,190.84,12.43,0.37,neighbours,13.7,seen
+Circinus 1940,am21263,1941-01-10,327.4,,,,13.2,no entry in DASCH list
+Circinus 1940,am21280,1941-01-23,340.1,,,,12.4,no entry in DASCH list
+Circinus 1940,am21285,1941-01-24,341.08,,,,12.6,no entry in DASCH list
+Circinus 1940,am21313,1941-02-19,367.06,,,,13.7,no entry in DASCH list
+Circinus 1940,am21319,1941-02-20,368.11,,,,13.0,no entry in DASCH list
+Circinus 1940,ax04009,1941-02-25,373.1,,,,12.8,no entry in DASCH list
+Circinus 1940,rb10281,1941-02-25,373.12,,,,12.5,no entry in DASCH list
+Circinus 1940,am21366,1941-03-07,383.99,,,,13.7,no entry in DASCH list
+Circinus 1940,rb10334,1941-03-09,386.01,,,,14.0,no entry in DASCH list
+Circinus 1940,rb10359,1941-03-16,392.98,,,,13.1,no entry in DASCH list
+Circinus 1940,rb10375,1941-03-22,398.07,,,,13.0,no entry in DASCH list
+Circinus 1940,am21407,1941-03-22,398.07,,,,13.3,no entry in DASCH list
+Circinus 1940,ax04021,1941-03-26,402.11,,,,13.5,no entry in DASCH list
+Circinus 1940,b66298,1941-03-26,402.16,16.06,0.1,neighbours,17.5,seen
+Circinus 1940,rb10393,1941-03-26,402.98,,,,15.2,no entry in DASCH list
+Circinus 1940,am21426,1941-03-27,403.12,,,,14.0,no entry in DASCH list
+Circinus 1940,am21428,1941-03-28,404.12,,,,14.4,no entry in DASCH list
+Circinus 1940,rb10401,1941-03-28,405.05,,,,13.7,no entry in DASCH list
+Circinus 1940,b66322,1941-03-29,405.15,,,,14.1,no entry in DASCH list
+Circinus 1940,rb10411,1941-03-31,408.01,,,,13.2,no entry in DASCH list
+Circinus 1940,rb10412,1941-03-31,408.05,,,,15.0,no entry in DASCH list
+Circinus 1940,b66338,1941-04-01,408.14,16.02,0.12,neighbours,17.3,seen
+Circinus 1940,rb10435,1941-04-08,416.03,,,,14.4,no entry in DASCH list
+Circinus 1940,am21506,1941-04-17,425.01,,,,14.3,no entry in DASCH list
+Circinus 1940,am21518,1941-04-20,427.17,,,,13.8,no entry in DASCH list
+Circinus 1940,rb10510,1941-04-21,428.99,,,,15.6,no entry in DASCH list
+Circinus 1940,rb10511,1941-04-21,429.03,,,,15.2,no entry in DASCH list
+Circinus 1940,b66414,1941-04-22,429.07,,,,14.0,no entry in DASCH list
+Circinus 1940,am21542,1941-04-24,432.04,,,,14.6,no entry in DASCH list
+Circinus 1940,b66437,1941-04-25,432.09,16.01,0.15,neighbours,17.3,seen
+Circinus 1940,rb10554,1941-04-27,434.94,,,,14.9,no entry in DASCH list
+Circinus 1940,am21562,1941-04-28,435.1,,,,14.0,no entry in DASCH list
+Circinus 1940,am21571,1941-05-01,439.03,,,,14.5,no entry in DASCH list
+Circinus 1940,am21577,1941-05-02,439.97,,,,14.5,no entry in DASCH list
+Circinus 1940,rb10635,1941-05-15,453.03,,,,14.6,no entry in DASCH list
+Circinus 1940,am21655,1941-05-21,458.96,,,,14.5,no entry in DASCH list
+Circinus 1940,b66591,1941-05-25,462.99,16.23,0.33,neighbours,17.6,seen
+Circinus 1940,b66699,1941-06-16,484.93,16.25,0.17,neighbours,17.4,seen
+Circinus 1940,b66835,1941-07-14,512.86,16.38,0.1,neighbours,17.5,seen
+Circinus 1940,b66904,1941-07-22,520.83,16.35,0.15,neighbours,17.4,seen
