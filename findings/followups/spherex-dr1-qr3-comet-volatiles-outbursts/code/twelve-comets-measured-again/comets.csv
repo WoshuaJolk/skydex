@@ -1,0 +1,15 @@
+comet,group,kind_in_the_atlas,sun_au,ratio,error,atlas_ratio,atlas_limit_below,second_count,nearest_days_between_water_and_carbon_dioxide
+220P,"Jupiter family, our ratio",JFC,1.60,0.0070,0.0005,,0.0185,0.0074,3.0
+499P,"Jupiter family, our ratio",JFC,1.33,0.032,0.007,,0.0394,0.033,6.4
+P/2018 VN2,"Jupiter family, our ratio",JFC,2.15,0.042,0.005,0.0313,,0.046,3.6
+486P,"Jupiter family, our ratio",JFC,2.39,0.238,0.040,0.2185,,0.25,4.4
+C/2025 R1,"Long period or new, our ratio",LPC,2.20,0.058,0.015,0.0337,,0.061,2.1
+C/2026 A2,"Long period or new, our ratio",LPC,1.99,0.062,0.02,,,0.063,1.1
+C/2025 R2,"Long period or new, our ratio",LPC,2.26,0.464,0.064,0.6584,,0.50,4.0
+C/2024 J3,"Long period or new, our ratio",DNC/HYP,3.91,0.610,0.183,0.477,,0.68,15.1
+C/2025 N1 (3I/ATLAS),"Interstellar, our ratio",ISO,1.98,0.259,0.007,0.2235,,0.27,6.2
+240P-B,"Atlas ratio, not measured by us",JFC,2.16,0.1147,0.0104,0.1147,,,
+C/2023 R1-B,"Atlas ratio, not measured by us",DNC/HYP,3.57,0.226,0.0365,0.226,,,
+C/2025 A6,"Atlas ratio, not measured by us",LPC,2.12,0.8473,0.0424,0.8473,,,
+235P,"Atlas ratio, from the edge of the band",JFC,2.06,0.007,0.0005,0.007,,,
+C/2026 A1,"Atlas ratio, from the edge of the band",DNC/HYP,1.67,0.0035,0.0007,0.0035,,,
