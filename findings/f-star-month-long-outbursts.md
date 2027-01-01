@@ -2,8 +2,8 @@
 id: f-star-month-long-outbursts
 name: "529 month-long outbursts of F-type stars"
 batch_count: 529
-short_description: "Ordinary stars that brighten once for months and then fall silent; three are in outburst right now"
-claim: "Single outbursts of 3-70% lasting one to seven months in Gaia DR4 and ZTF concentrate at the cool edge of the gamma Doradus strip (7000-7350 K, M_G 2.5-2.9), and afterwards the pulsations fall in 41 of 44 stars, to about a third in the median; a candidate new class that includes ASASSN-20da and ASASSN-21gk. ZTF26acirskp, ZTF26ackrfqb and ZTF21aagihgy (G = 15.1-15.4) are in outburst in December 2026, each with one gravity mode grown 5 to 25 times."
+short_description: "Ordinary stars burst once in 10,000 years: they heat up, seem to spin faster, stop pulsating. Three are bursting now"
+claim: "Single outbursts of 3-70% lasting one to seven months in Gaia DR4 and ZTF concentrate at the cool edge of the gamma Doradus strip (7000-7350 K, M_G 2.5-2.9). During the outburst the surface is hotter by 159 +- 24 K and its spectral lines are broader, as if it turned 42 +- 4 % faster; afterwards the pulsations fall in 41 of 44 stars, to about a third in the median. A candidate new class that includes ASASSN-20da and ASASSN-21gk. ZTF26acirskp, ZTF26ackrfqb and ZTF21aagihgy (G = 15.1-15.4) are in outburst in December 2026, each with one gravity mode grown 5 to 25 times."
 claim_type: new discovery
 status: candidate
 kind: variable-star
@@ -40,6 +40,9 @@ summary_rows:
   - label: "Blind ZTF test"
     value: "61 outbursts, 7 time-reversed"
     dim: "rule fixed beforehand"
+  - label: "Surface during the outburst"
+    value: "159 +- 24 K hotter, turns 42 +- 4 % faster"
+    dim: "Gaia DR4 spectra; the rotation from broader lines in the first ten days"
   - label: "Pulsations after"
     value: "0.31 of the earlier value"
     dim: "median; lower in 41 of 44 stars"
@@ -123,7 +126,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-Some ordinary stars, a little heavier and hotter than the Sun, pulsate gently. About once in ten thousand years such a star brightens for a few months and then almost stops pulsating: we found 529 of these outbursts, and three are going on right now.
+Some ordinary stars, a little heavier and hotter than the Sun, pulsate gently. About once in ten thousand years such a star brightens for a few months. Its surface heats up and seems to turn faster, and then the star almost stops pulsating: we found 529 of these outbursts, and three are going on right now.
 
 ## Introduction
 Stars like these are among the steadiest known. Pulsating white dwarfs are known to burst, and ASASSN-20da and ASASSN-21gk hinted that ordinary F stars can do it too. One day before this entry Haden Wasserbaech posted [nine such stars](https://skydex.org/nine-stars-months-of-flicker), found in Gaia and ZTF data; two of them are in our list.
@@ -149,3 +152,4 @@ The decisive test can be done now: a spectrum of ZTF26acirskp, ZTF26ackrfqb or Z
 
 ## Corrections
 2026-12-31: credit added. The first version of this entry missed the record [nine-stars-months-of-flicker](https://skydex.org/nine-stars-months-of-flicker), posted one day earlier. Two of its stars, Gaia DR4 2030119577834775168 and 1887459528970229504, are in our list too.
+2027-01-01: the short description, the claim and the summary now name the heating and the faster rotation, which stood only in the results before. No number has changed.
