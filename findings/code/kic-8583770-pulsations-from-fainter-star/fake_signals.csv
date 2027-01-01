@@ -1,0 +1,198 @@
+quarter,placed_on,frequency_per_day,offset_pixel
+1,bright star,15.1419,0.0524
+1,bright star,20.4056,0.0372
+1,bright star,10.7299,-0.0510
+1,bright star,20.3838,0.0533
+1,bright star,12.7420,0.0260
+1,bright star,14.0799,0.0593
+1,companion,18.4611,-0.2091
+1,companion,12.6383,-0.3696
+1,companion,14.4420,-0.3196
+1,companion,10.6085,-0.3392
+1,companion,13.8374,-0.3743
+2,bright star,20.7688,0.0088
+2,bright star,20.5399,0.2265
+2,bright star,17.6975,-0.4554
+2,bright star,15.4947,-0.0104
+2,bright star,12.3227,0.1976
+2,bright star,10.9278,0.2832
+2,companion,20.0076,-0.2323
+2,companion,9.4751,0.0715
+2,companion,15.3431,-0.0661
+2,companion,14.5120,-0.0569
+2,companion,9.7482,-0.5290
+3,bright star,15.1307,0.0537
+3,bright star,18.0364,0.0109
+3,bright star,10.7751,0.0257
+3,bright star,18.8355,0.0020
+3,bright star,17.1994,0.0114
+3,bright star,18.4452,0.0198
+3,companion,19.5184,-0.2818
+3,companion,14.6629,-0.2533
+3,companion,12.2886,-0.2770
+3,companion,9.0851,-0.2482
+3,companion,16.7487,-0.2904
+3,companion,17.6389,-0.3123
+4,bright star,10.8063,0.0335
+4,bright star,14.7865,0.0207
+4,bright star,19.7366,0.0318
+4,bright star,14.0726,0.0395
+4,bright star,16.0740,-0.0205
+4,bright star,9.2939,0.0426
+4,companion,18.2222,-0.2717
+4,companion,11.5401,-0.2706
+4,companion,18.9753,-0.2641
+4,companion,9.7526,-0.2774
+4,companion,18.9059,-0.3008
+4,companion,10.9741,-0.2661
+5,bright star,12.1499,-0.0090
+5,bright star,14.0543,0.0360
+5,bright star,10.2711,0.0103
+5,bright star,13.5651,0.0241
+5,bright star,17.7035,0.0451
+5,companion,13.1015,-0.3127
+5,companion,15.5240,-0.2998
+5,companion,11.3556,-0.2888
+5,companion,20.9537,-0.2927
+5,companion,11.9186,-0.3005
+5,companion,12.0824,-0.2486
+6,bright star,14.0511,0.0155
+6,bright star,16.9798,0.0250
+6,bright star,14.4711,0.0033
+6,bright star,16.0382,0.0088
+6,bright star,19.0762,0.0296
+6,bright star,17.7177,0.0104
+6,companion,12.7696,-0.2575
+6,companion,12.7566,-0.2554
+6,companion,15.9204,-0.2639
+6,companion,20.6603,-0.2709
+6,companion,18.2960,-0.2546
+6,companion,18.4936,-0.2578
+7,bright star,14.8614,0.0353
+7,bright star,11.5540,0.0222
+7,bright star,10.5924,0.0297
+7,bright star,15.0728,0.0059
+7,bright star,18.4210,0.0613
+7,bright star,12.5401,0.0189
+7,companion,19.1640,-0.2773
+7,companion,10.4935,-0.2544
+7,companion,17.8031,-0.2263
+7,companion,11.2539,-0.2659
+7,companion,13.7099,-0.2980
+8,bright star,15.2583,0.0355
+8,bright star,12.7076,0.0271
+8,bright star,13.7467,0.0701
+8,bright star,20.2912,0.0350
+8,bright star,11.4144,-0.0038
+8,bright star,20.8586,0.0321
+8,companion,9.2007,-0.2767
+8,companion,14.9229,-0.2889
+8,companion,20.6592,-0.2807
+8,companion,12.4256,-0.2616
+8,companion,17.9786,-0.2722
+8,companion,14.3135,-0.2548
+9,bright star,19.1885,0.0438
+9,bright star,16.2682,0.0165
+9,bright star,18.6724,-0.0071
+9,bright star,13.3524,0.0172
+9,bright star,18.1295,0.0185
+9,companion,11.6701,-0.2654
+9,companion,15.7446,-0.2483
+9,companion,13.6532,-0.2696
+9,companion,18.4999,-0.3231
+9,companion,16.2616,-0.2786
+9,companion,19.3352,-0.3261
+10,bright star,20.5544,0.0613
+10,bright star,15.4801,0.0013
+10,bright star,18.2867,0.0487
+10,bright star,15.3507,0.0425
+10,bright star,16.3390,0.0058
+10,bright star,9.4067,0.0665
+10,companion,15.1236,-0.2790
+10,companion,10.7280,-0.2595
+10,companion,17.6085,-0.2742
+10,companion,12.3158,-0.2722
+10,companion,10.6096,-0.2735
+10,companion,9.5518,-0.2447
+11,bright star,18.5586,-0.0081
+11,bright star,17.0591,-0.0008
+11,bright star,19.1403,0.0628
+11,bright star,20.2650,0.0367
+11,bright star,9.2714,-0.0018
+11,bright star,10.4173,0.0528
+11,companion,10.1726,-0.2625
+11,companion,17.8913,-0.2381
+11,companion,16.8081,-0.2564
+11,companion,16.2781,-0.2959
+11,companion,9.4085,-0.2820
+11,companion,14.1536,-0.2772
+12,bright star,13.9758,0.0336
+12,bright star,14.5589,0.0158
+12,bright star,19.6143,0.0571
+12,bright star,12.7999,0.0644
+12,bright star,9.2576,0.0534
+12,bright star,18.9147,0.0492
+12,companion,13.6408,-0.2526
+12,companion,13.0703,-0.2363
+12,companion,19.4933,-0.2506
+12,companion,14.0250,-0.2971
+12,companion,9.9845,-0.3168
+12,companion,20.1217,-0.2604
+13,bright star,16.3966,0.0256
+13,bright star,9.3850,0.0054
+13,bright star,18.6891,-0.0062
+13,bright star,18.4415,0.0367
+13,bright star,19.9837,0.0535
+13,bright star,17.0437,0.0187
+13,companion,20.3629,-0.2518
+13,companion,13.1926,-0.2585
+13,companion,18.0627,-0.3104
+13,companion,9.7848,-0.2849
+13,companion,10.9945,-0.2683
+13,companion,12.3256,-0.2670
+14,bright star,14.4970,0.0513
+14,bright star,19.0497,0.0164
+14,bright star,9.6705,0.0347
+14,bright star,13.6270,0.0255
+14,bright star,15.7260,0.0046
+14,bright star,16.4438,0.0484
+14,companion,9.6261,-0.2336
+14,companion,11.5368,-0.2398
+14,companion,10.6539,-0.2422
+14,companion,20.8050,-0.2809
+14,companion,9.0330,-0.2917
+14,companion,13.3901,-0.2479
+15,bright star,15.9163,0.0376
+15,bright star,18.6654,0.0581
+15,bright star,12.2063,0.0394
+15,bright star,12.3981,0.0316
+15,bright star,18.8938,0.0619
+15,bright star,17.9514,0.0173
+15,companion,11.9219,-0.2469
+15,companion,14.9281,-0.2373
+15,companion,15.2666,-0.2701
+15,companion,14.7484,-0.2648
+15,companion,15.4937,-0.2851
+15,companion,11.5580,-0.2664
+16,bright star,14.8224,0.0225
+16,bright star,13.5156,-0.0016
+16,bright star,16.4771,0.0113
+16,bright star,14.9815,0.0229
+16,bright star,9.4435,0.0106
+16,bright star,18.9971,0.0164
+16,companion,14.3032,-0.2690
+16,companion,14.2732,-0.2967
+16,companion,13.5737,-0.2636
+16,companion,17.1081,-0.2874
+16,companion,11.4469,-0.2733
+17,bright star,17.2955,0.0058
+17,bright star,18.9964,0.0203
+17,bright star,13.2895,0.0057
+17,bright star,20.3388,0.0511
+17,bright star,18.7494,-0.0059
+17,bright star,20.7541,0.0077
+17,companion,14.7194,-0.2504
+17,companion,13.6082,-0.3375
+17,companion,20.8493,-0.2190
+17,companion,13.8719,-0.2105
+17,companion,12.5978,-0.3099
