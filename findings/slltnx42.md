@@ -1,7 +1,7 @@
 ---
 id: slltnx42
 name: SLLTNX42
-short_description: "A faint icy world near its closest point to the Sun, on a long, tilted orbit reaching 189 times Earth's distance"
+short_description: "SLLTNX42: a faint world beyond Neptune, near the Sun end of an orbit reaching 189 times Earth's distance"
 claim: "SLLTNX42 is a trans-Neptunian object candidate on a very elongated orbit, measured at 9 positions on 5 nights in public DECam images of June 2021, August 2021 and August 2022. One orbit fits them all: barycentric a = 110.2 ± 0.3 au, e = 0.712, i = 21.9°, perihelion 31.7 au. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -125,3 +125,12 @@ One pair of sources fits. To test it, I fitted an orbit to those four nights and
 - **Next test:** an image from a third year. For July 2023 the position is predicted to about 10 by 4 arcsec (1 sigma, with the errors doubled).
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.
+
+## Names and citation
+Names: SLLTNX42.
+
+To cite this entry: Landi, S. (2026), "SLLTNX42: a faint world beyond Neptune, near the Sun end of an orbit reaching 189 times Earth's distance", Skydex, https://skydex.org/slltnx42
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

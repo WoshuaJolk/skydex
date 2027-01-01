@@ -1,13 +1,13 @@
 ---
 id: "tic-154424475-eclipses"
-name: "TIC 154424475: deep eclipses in a known Gaia binary"
-short_description: "A star loses a quarter of its light for four hours every 45 days, just when Gaia's orbit says it should"
+name: "TIC 154424475 (Gaia DR4 1984069870493477120): deep eclipses in a known Gaia binary"
+short_description: "TIC 154424475: a star loses a quarter of its light for four hours every 45 days, just when Gaia's orbit says so"
 claim: "TIC 154424475 (G = 12.28), a Gaia single-lined spectroscopic binary, shows five eclipses about 26% deep in TESS with a period of 45.0943 days. The period and timing match the Gaia DR4 orbit (45.090 +/- 0.008 d, e = 0.66). We found no earlier report of the eclipses."
 claim_type: "measurement: eclipses in a known Gaia binary (no earlier report of the eclipses found)"
 kind: "eclipsing binary, eccentric"
 uat: ["Eclipsing binary stars", "Spectroscopic binary stars"]
 coords: {"ra_deg": 342.980006, "dec_deg": 46.546649, "epoch_mjd": null}
-identifiers: ["TIC 154424475", "Gaia DR3 1984069870493477120", "2MASS J22515520+4632478"]
+identifiers: ["TIC 154424475", "Gaia DR4 1984069870493477120", "Gaia DR3 1984069870493477120", "2MASS J22515520+4632478", "UCAC4 683-130031", "AllWISE J225155.20+463247.9"]
 summary_rows: [{"label": "period", "value": "45.0943 d", "dim": "Gaia DR4 orbit: 45.090 +/- 0.008 d"}, {"label": "eclipse", "value": "26% deep, 4.1 h", "dim": "September and October 2022; March, April and October 2024"}, {"label": "orbit (Gaia DR4)", "value": "e = 0.66, K1 = 38.5 km/s"}, {"label": "companion", "value": "at least 0.7 to 0.8 solar masses", "dim": "if the main star has 1.0 to 1.4"}, {"label": "next good eclipse", "value": "3 October 2027, 21:30 UTC", "dim": "high in the sky from Europe"}]
 credit: {"observed_by": "NASA TESS; ESA Gaia (DPAC)", "measured_by": "Simonluca Landi, working with Claude AI agents; reviewed by a second AI model (Codex), not by a professional astronomer", "found_by": "Orbit: Gaia DR3 and DR4. Eclipses: Simonluca Landi, working with Claude AI agents; the two of March and April 2024: Avi Agola, with Claude"}
 moving: false
@@ -43,3 +43,10 @@ This looks like an ordinary eccentric pair; only the eclipses are new to us. Her
 **The next eclipse well placed for Europe is on 3 October 2027 at 21:30 UTC.** The star fades by about 0.3 magnitudes, so a small telescope with a camera can check it.
 
 **Thanks.** We thank Avi Agola for the follow-up, which found the two eclipses we had missed and measured the companion.
+
+## Names and citation
+This star is also listed as: TIC 154424475, Gaia DR4 1984069870493477120 (the same number in Gaia DR2 and DR3), 2MASS J22515520+4632478, UCAC4 683-130031, AllWISE J225155.20+463247.9.
+
+To cite this entry: Landi, S. (2026), "TIC 154424475 (Gaia DR4 1984069870493477120): deep eclipses in a known Gaia binary", Skydex, https://skydex.org/tic-154424475-eclipses
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

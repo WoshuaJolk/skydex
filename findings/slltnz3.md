@@ -1,7 +1,7 @@
 ---
 id: slltnz3
 name: SLLTNZ3
-short_description: "A faint icy world, now 48 times farther from the Sun than Earth, on an orbit that goes out to about 380 times"
+short_description: "SLLTNZ3: a faint world beyond Neptune, now 48 times farther than Earth, on an orbit reaching about 380 times"
 claim: "SLLTNZ3 is an extreme trans-Neptunian object candidate in public DECam images, measured at 7 positions on 6 nights in June 2018, July 2019 and August 2021. One orbit fits them all: barycentric a = 212 ± 15 au, e = 0.80, i = 13.5°, perihelion 41.7 au. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -131,6 +131,15 @@ Two seasons are not enough to trust such a pair. In the whole comparison, about 
 - **Neptune still acts, slowly:** in the simulation Neptune changes the orbit a little at a time. It does not explain how the object got there. I left out the pull of the Galaxy, passing stars and any unknown planet.
 - **Possible earlier reports:** the images were taken by teams that were looking for distant objects, so they may have seen it without publishing it. Some published lists do not give positions.
 - **Next test:** a new deep image. If 2005 is right, the area of sky to search becomes much smaller.
+
+## Names and citation
+Names: SLLTNZ3.
+
+To cite this entry: Landi, S. (2026), "SLLTNZ3: a faint world beyond Neptune, now 48 times farther than Earth, on an orbit reaching about 380 times", Skydex, https://skydex.org/slltnz3
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
 
 ## Corrections
 

@@ -1,7 +1,7 @@
 ---
 id: gct0065-two-candidate-periods
 name: GCT0065 (RL00jqx)
-short_description: "A Kuiper belt object that brightens and fades every few hours, with two likely periods"
+short_description: "GCT0065 (RL00jqx): a Kuiper belt object that brightens and fades every few hours, with two likely periods"
 claim: "The trans-Neptunian candidate GCT0065 varies by about 0.45 mag peak to peak. In a sinusoidal search from 2.5 to 48 hours, two periods lead: 4.841 and 6.097 hours. The data do not decide between them."
 claim_type: characterization
 status: candidate
@@ -112,6 +112,13 @@ Two tests used artificial data with the same dates:
 The first 2021 image also shows two small dots to the right of GCT0065. They are cosmic-ray hits on the detector: in the raw image they cover one to three pixels, while stars and GCT0065 are spread over about three pixels in width. They look round only because the published image is smoothed. They are more than 50 pixels away and do not affect the brightness of GCT0065.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Names and citation
+Names: GCT0065, NSC0521, RL00jqx.
+
+To cite this entry: Landi, S. (2026), "GCT0065 (RL00jqx): a Kuiper belt object that brightens and fades every few hours, with two likely periods", Skydex, https://skydex.org/gct0065-two-candidate-periods
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
 
 ## Corrections
 

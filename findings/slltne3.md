@@ -1,7 +1,7 @@
 ---
 id: slltne3
 name: SLLTNE3
-short_description: "A faint icy world in the Kuiper belt, found in old images and followed from 2015 to 2018"
+short_description: "SLLTNE3: a faint icy world in the Kuiper belt, found in old images and followed from 2015 to 2018"
 claim: "SLLTNE3 is a trans-Neptunian object candidate in public DECam images, measured at 17 positions on 9 nights in 2015, 2016 and 2018. One orbit fits them all: barycentric a = 45.95 au, e = 0.081, i = 11.66°. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -134,6 +134,15 @@ This search tries many combinations, so a chance link is possible. I made three 
 - **My own test was narrowly missed.** I had asked for a Bayes factor above 200 on nights never used before. The 2018 night gave 198. A second random draw of the comparison positions gave about 1,070, so the number itself is uncertain. I count the test as not passed, and SLLTNE3 stays a candidate.
 - **What could be wrong:** the object is probably real, but one or more of the faint 2015 positions could belong to something else. The test with one night left out makes this unlikely.
 - **Next test:** images from another year, with at least three exposures in one night.
+
+## Names and citation
+Names: SLLTNE3 (MPC trkSub).
+
+To cite this entry: Landi, S. (2026), "SLLTNE3: a faint icy world in the Kuiper belt, found in old images and followed from 2015 to 2018", Skydex, https://skydex.org/slltne3
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
 
 ## Corrections
 

@@ -1,13 +1,13 @@
 ---
 id: "tic-232615051-eclipses"
-name: "TIC 232615051: a red dwarf that eclipses every 243 days"
-short_description: "Every 243 days a small red star crosses its Sun-like partner, then slips behind it"
+name: "TIC 232615051 (Gaia DR4 1437442888737399808): a red dwarf that eclipses every 243 days"
+short_description: "TIC 232615051: every 243 days a small red star crosses its Sun-like partner, then slips behind it"
 claim: "TIC 232615051 (G = 12.19), already a spectroscopic binary in Gaia, shows both eclipses in TESS: 13% deep and 1% deep, with a period of 243.3231 days. The companion is a likely red dwarf of about 0.31 solar masses and radii, using stellar models for the main star."
 claim_type: "measurement: eclipses in a known Gaia binary (no earlier report of the eclipses found)"
 kind: "eclipsing binary, long period, low-mass companion"
 uat: ["Eclipsing binary stars", "M dwarf stars"]
 coords: {"ra_deg": 259.265497, "dec_deg": 60.440639, "epoch_mjd": null}
-identifiers: ["TIC 232615051", "Gaia DR3 1437442888737399808", "2MASS J17170373+6026264"]
+identifiers: ["TIC 232615051", "Gaia DR4 1437442888737399808", "Gaia DR3 1437442888737399808", "2MASS J17170373+6026264", "UCAC4 753-053156", "AllWISE J171703.72+602626.5"]
 summary_rows: [{"label": "period", "value": "243.3231 d", "dim": "Gaia velocities alone give 242.6 +/- 1.4 d"}, {"label": "main eclipse", "value": "13% deep, 8.8 h", "dim": "January and September 2022, January and September 2024"}, {"label": "second eclipse", "value": "1.0% deep, 10.8 h", "dim": "September 2019 and January 2023"}, {"label": "eccentricity", "value": "0.17 +/- 0.03"}, {"label": "companion", "value": "0.31 +/- 0.03 solar masses, 0.306 +/- 0.011 solar radii", "dim": "assumes 0.95 +/- 0.06 solar masses for the main star"}]
 credit: {"observed_by": "NASA TESS; ESA Gaia (DPAC)", "measured_by": "Simonluca Landi, working with Claude AI agents; reviewed by a second AI model (Codex), not by a professional astronomer", "found_by": "Orbit: Gaia DR3 and DR4. Eclipses: Simonluca Landi, working with Claude AI agents; the main eclipse of January 2024: Avi Agola, with Claude"}
 moving: false
@@ -43,3 +43,10 @@ The companion's size and mass depend on stellar models for the main star, and th
 **Next main eclipse: 21 May 2027, centred at 04:52 UTC.** From Milan only the beginning is visible, before dawn. Finding the red dwarf's own lines in near-infrared spectra would give both masses directly.
 
 **Thanks.** We thank Avi Agola for the follow-up, which found the eclipse we had missed and weighed the red dwarf in an independent way.
+
+## Names and citation
+This star is also listed as: TIC 232615051, Gaia DR4 1437442888737399808 (the same number in Gaia DR2 and DR3), 2MASS J17170373+6026264, UCAC4 753-053156, AllWISE J171703.72+602626.5.
+
+To cite this entry: Landi, S. (2026), "TIC 232615051 (Gaia DR4 1437442888737399808): a red dwarf that eclipses every 243 days", Skydex, https://skydex.org/tic-232615051-eclipses
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

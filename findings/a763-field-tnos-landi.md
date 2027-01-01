@@ -1,8 +1,8 @@
 ---
 id: a763-field-tnos-landi
-name: SLLTNW0
+name: "SLLTNW0 to SLLTNW7"
 batch_count: 8
-short_description: "Eight faint worlds beyond Neptune in one patch of sky, photographed by chance in 2022"
+short_description: "SLLTNW0 to SLLTNW7: eight faint worlds beyond Neptune in one patch of sky, photographed by chance in 2022"
 claim: "Eight trans-Neptunian object candidates found in one DECam field, each measured on 5 or 6 nights between 30 January and 8 March 2022 (UTC), at 38 to 48 au from the Sun. Their orbits are not determined. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -136,6 +136,15 @@ One of the nine groups is not listed, because its positions do not fit one orbit
 - **What could be wrong:** the objects are faint, and a few nightly measurements have a signal-to-noise of only 3 to 4. The signal-to-noise values are scores, not exact probabilities. SLLTNW3 and SLLTNW7 are the least secure. On the first night SLLTNW0 passed in front of a very faint galaxy, whose light I subtracted.
 - **Not done yet:** a stricter statistical test that I had planned for confirming each object. Until then they remain candidates.
 - **Next step:** find them in images from other years. I also searched images of this field from May 2022, but they are too shallow to show objects this faint, so they say nothing either way.
+
+## Names and citation
+Names: SLLTNW0, SLLTNW1, SLLTNW2, SLLTNW3, SLLTNW4, SLLTNW5, SLLTNW6, SLLTNW7.
+
+To cite this entry: Landi, S. (2026), "SLLTNW0 to SLLTNW7: eight faint worlds beyond Neptune in one patch of sky, photographed by chance in 2022", Skydex, https://skydex.org/a763-field-tnos-landi
+
+The objects are part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
 
 ## Corrections
 

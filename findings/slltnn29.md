@@ -1,7 +1,7 @@
 ---
 id: slltnn29
-name: SLLTNN29
-short_description: "An icy body that keeps step with Neptune as Pluto does, two turns for every three"
+name: "SLLTNN29 (2014 HX208)"
+short_description: "SLLTNN29 = 2014 HX208: a Kuiper belt object that keeps step with Neptune as Pluto does, two turns for every three"
 claim: "SLLTNN29 is a trans-Neptunian object candidate first published by Huang et al. as C002 (ZHTNO02), with a barycentric semi-major axis of 39.41 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 3:2 resonance with Neptune for 10 million years."
 claim_type: independent detection and resonance test
 status: candidate
@@ -46,7 +46,7 @@ summary_rows:
     value: "19 positions on 8 nights, 2014 to 2021"
     dim: "5 oppositions · median mag 23.9"
   - label: MPC
-    value: "submitted, no designation yet"
+    value: "2014 HX208"
     dim: "25 to 27 December 2026"
 viewer_data:
   export_pill: "SLLTNN29 · 3:2 resonance · archival DECam"
@@ -106,7 +106,7 @@ known_check:
     - "Published lists of Cerati and Giorgi"
     - "Huang et al., https://huggingface.co/datasets/huangzs/decam-tno-candidates"
   result: "Same object as C002 (ZHTNO02) of Huang et al., who say they reported it to the MPC on 19 November 2026 and published it before this page."
-reported_to: "MPC, 25 to 27 December 2026. Receipts only, no designation yet."
+reported_to: "MPC, 25 to 27 December 2026. MPC designation: 2014 HX208."
 ---
 
 ## Plain-language summary
@@ -133,12 +133,22 @@ Objects in this resonance are called plutinos.
 
 ## Discussion
 
-- **Still a candidate:** the Minor Planet Center has the positions but has not given a designation.
+- **Designation:** the Minor Planet Center lists this object as 2014 HX208.
 - **Limits of the test:** 10 orbits sample the uncertainty of the fit but not possible systematic errors in the positions. Ten million years is short compared with the age of the Solar System, so this does not show that the resonance is ancient.
 - **Next test:** new positions in 2027 would extend the 7.1-year record.
 
+## Names and citation
+Names: SLLTNN29 (MPC trkSub), C002 / ZHTNO02 (Huang et al.), 2014 HX208 (MPC designation).
+
+To cite this entry: Landi, S. (2026), "SLLTNN29 = 2014 HX208: a Kuiper belt object that keeps step with Neptune as Pluto does, two turns for every three", Skydex, https://skydex.org/slltnn29
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
+
 ## Corrections
 
+- **2027-01-01:** MPC designation 2014 HX208 added; this page said that there was none. Measurements unchanged.
 - **2026-12-27:** this page first said that no match had been found. The catalogue of Huang et al., released earlier, contains the same object. Credit and claim corrected; measurements unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.

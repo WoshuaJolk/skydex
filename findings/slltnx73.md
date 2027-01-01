@@ -1,7 +1,7 @@
 ---
 id: slltnx73
 name: SLLTNX73
-short_description: "A faint icy world seen near its closest point to the Sun, on a long orbit reaching about 146 times Earth's distance"
+short_description: "SLLTNX73: a faint world beyond Neptune, near the Sun end of an orbit reaching about 146 times Earth's distance"
 claim: "SLLTNX73 is a trans-Neptunian object candidate on an elongated orbit, measured at 8 positions on 4 nights in public DECam images of August 2022, June 2023 and August 2023. One provisional orbit fits them all: barycentric a = 89.0 ± 1.5 au, e = 0.64, i = 13.1°, perihelion 31.7 au. We found no counterpart in the catalogues and published lists we searched."
 claim_type: new discovery
 status: candidate
@@ -126,3 +126,12 @@ I then used the three nights of 2023 to say where the object could be on 26 Augu
 - **Next test:** an image from a third year.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the analysis.
+
+## Names and citation
+Names: SLLTNX73.
+
+To cite this entry: Landi, S. (2026), "SLLTNX73: a faint world beyond Neptune, near the Sun end of an orbit reaching about 146 times Earth's distance", Skydex, https://skydex.org/slltnx73
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

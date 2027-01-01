@@ -1,7 +1,7 @@
 ---
 id: slltnr16
 name: SLLTNR16
-short_description: "An icy body that goes around the Sun four times while Neptune goes around five times"
+short_description: "SLLTNR16: a Kuiper belt object that goes around the Sun four times while Neptune goes around five times"
 claim: "SLLTNR16 is a trans-Neptunian object candidate with a barycentric semi-major axis of 34.87 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 5:4 resonance with Neptune for 10 million years."
 claim_type: new discovery
 status: candidate
@@ -139,3 +139,12 @@ The 5:4 is a narrow resonance close to Neptune.
 - **Next test:** new positions in 2027 would extend the 2.0-year record.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Names and citation
+Names: SLLTNR16 (MPC trkSub).
+
+To cite this entry: Landi, S. (2026), "SLLTNR16: a Kuiper belt object that goes around the Sun four times while Neptune goes around five times", Skydex, https://skydex.org/slltnr16
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

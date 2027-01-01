@@ -1,7 +1,7 @@
 ---
 id: slltnn5
-name: SLLTNN5
-short_description: "An icy body on a very flat orbit that goes around once for every two turns of Neptune"
+name: "SLLTNN5 (2014 HN209)"
+short_description: "SLLTNN5 = 2014 HN209: a Kuiper belt object on a very flat orbit, one turn for every two of Neptune"
 claim: "SLLTNN5 (2014 HN209), a rediscovered trans-Neptunian object, has an orbit measured from 2014 to 2021, with a barycentric semi-major axis of 47.66 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 2:1 resonance with Neptune for 10 million years."
 claim_type: recovery
 status: candidate
@@ -139,3 +139,12 @@ An object is in a 2:1 resonance if the angle 2λ − λ(Neptune) − ϖ swings a
 **Update, 30 December 2026:** MPC designation added. The first version presented the object as a new candidate. The orbit and the resonance are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Names and citation
+Names: SLLTNN5 (MPC trkSub), 2014 HN209 (MPC designation).
+
+To cite this entry: Landi, S. (2026), "SLLTNN5 = 2014 HN209: a Kuiper belt object on a very flat orbit, one turn for every two of Neptune", Skydex, https://skydex.org/slltnn5
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

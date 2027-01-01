@@ -1,7 +1,7 @@
 ---
 id: slltnn27
-name: SLLTNN27
-short_description: "An icy body that goes around the Sun once for every two turns of Neptune, followed over eight years"
+name: "SLLTNN27 (2014 HJ209)"
+short_description: "SLLTNN27 = 2014 HJ209: a Kuiper belt object that goes around the Sun once for every two turns of Neptune"
 claim: "SLLTNN27 (2014 HJ209 = 2014 HZ210), a rediscovered trans-Neptunian object, has an orbit measured from 2014 to 2022, with a barycentric semi-major axis of 47.73 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 2:1 resonance with Neptune for 10 million years."
 claim_type: recovery
 status: candidate
@@ -147,3 +147,12 @@ It was seen in six oppositions, more than any other object in my list.
 **Update, 30 December 2026:** MPC designations added. The first version presented the object as a new candidate. The orbit and the resonance are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Names and citation
+Names: SLLTNN27 (MPC trkSub), 2014 HJ209 (MPC designation), 2014 HZ210 (MPC designation).
+
+To cite this entry: Landi, S. (2026), "SLLTNN27 = 2014 HJ209: a Kuiper belt object that goes around the Sun once for every two turns of Neptune", Skydex, https://skydex.org/slltnn27
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

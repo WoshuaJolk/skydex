@@ -1,7 +1,7 @@
 ---
 id: slltnn2
-name: SLLTNN2
-short_description: "An icy body on a tilted, elongated orbit that goes around twice while Neptune goes around five times"
+name: "SLLTNN2 (2014 HF209)"
+short_description: "SLLTNN2 = 2014 HF209: a tilted Kuiper belt object that goes around twice while Neptune goes around five times"
 claim: "SLLTNN2 (2014 HF209), a rediscovered trans-Neptunian object, has an orbit measured from 2014 to 2022, with a barycentric semi-major axis of 55.34 au. Its best-fit orbit and 10 orbits drawn from the fit uncertainty all librate in the 5:2 resonance with Neptune for 10 million years."
 claim_type: recovery
 status: candidate
@@ -140,3 +140,12 @@ The orbit is tilted by 26.9° and takes the object from 34.7 au out to about 76 
 **Update, 30 December 2026:** MPC designation added. The first version presented the object as a new candidate. The orbit and the resonance are unchanged.
 
 Measurements and text by Simonluca Landi, with AI assistance from Claude Code (Anthropic). A second AI system, Codex (OpenAI), reviewed the draft.
+
+## Names and citation
+Names: SLLTNN2 (MPC trkSub), 2014 HF209 (MPC designation).
+
+To cite this entry: Landi, S. (2026), "SLLTNN2 = 2014 HF209: a tilted Kuiper belt object that goes around twice while Neptune goes around five times", Skydex, https://skydex.org/slltnn2
+
+The object is part of the [Landi survey](https://skydex.org/decam-archive-32-tnos-landi), whose data set is at [doi:10.5281/zenodo.25679172](https://doi.org/10.5281/zenodo.25679172).
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

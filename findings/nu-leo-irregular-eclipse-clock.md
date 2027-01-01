@@ -1,7 +1,7 @@
 ---
 id: nu-leo-irregular-eclipse-clock
-name: NU Leo
-short_description: "A known eclipsing star whose eclipse clock has drifted irregularly since 1897, and runs slower since 2023"
+name: "NU Leo (TIC 363476182, Gaia DR4 3810711661816989568)"
+short_description: "NU Leo: an eclipsing star whose clock has drifted irregularly since 1897, and runs slower since 2023"
 claim: "The primary eclipses of the known eclipsing binary NU Leo (1.297914 d) do not keep a constant period: on a fixed ephemeris they moved from 108 minutes early around 1944 to 13 minutes late around 1988, back to 27 minutes early by 2020, and since 2023 they arrive about 7.8 minutes later every year. One period change, a steady change or a third star alone do not describe the 61 timings. Whether a third star contributes is not settled."
 claim_type: new measurement
 kind: eclipsing-binary-variable-star
@@ -20,11 +20,7 @@ images:
 coords:
   ra_deg: 169.78888
   dec_deg: 1.957546
-identifiers:
-  - "NU Leo"
-  - "Gaia DR4 3810711661816989568"
-  - "CRTS J111909.3+015727"
-  - "GSC 00263-00585"
+identifiers: ["NU Leo", "TIC 363476182", "Gaia DR4 3810711661816989568", "Gaia DR3 3810711661816989568", "CRTS J111909.3+015727", "GSC 00263-00585", "2MASS J11190936+0157272", "UCAC4 460-048807", "AllWISE J111909.34+015727.1"]
 summary_rows:
   - label: Reference ephemeris
     value: "HJD 2452706.698 + 1.297914 d x E"
@@ -98,3 +94,10 @@ In 42 simulated histories with our real dates and errors, a third star alone was
 *AI note: the measurements, the statistics and this text were made with AI agents (Claude) and have not been checked by an independent person.*
 
 **Data credits.** DASCH project at Harvard (DR7); APPLAUSE DR4 (doi:10.17876/plate/dr.4); ASAS (Pojmanski); CRTS (Drake et al. 2009); ASAS-SN (Shappee et al. 2014; Kochanek et al. 2017); TESS mission, with TESS-SPOC and QLP light curves from MAST; ESA Gaia, processed by DPAC; R. Diethelm, IBVS 5894, 5945, 5992, 6029, 6063.
+
+## Names and citation
+This star is also listed as: NU Leo, TIC 363476182, Gaia DR4 3810711661816989568 (the same number in Gaia DR2 and DR3), CRTS J111909.3+015727, GSC 00263-00585, 2MASS J11190936+0157272, UCAC4 460-048807, AllWISE J111909.34+015727.1.
+
+To cite this entry: Landi, S. (2026), "NU Leo (TIC 363476182, Gaia DR4 3810711661816989568)", Skydex, https://skydex.org/nu-leo-irregular-eclipse-clock
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.

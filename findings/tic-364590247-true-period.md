@@ -1,13 +1,13 @@
 ---
 id: "tic-364590247-true-period"
-name: "TIC 364590247: two Sun-like stars, and a period four times longer"
-short_description: "Two near-twins of the Sun swing past each other every 140 days, not every 35 as first listed"
+name: "TIC 364590247 (Gaia DR4 4648510797446325888): two Sun-like stars, and a period four times longer"
+short_description: "TIC 364590247: two near-twins of the Sun swing past each other every 140 days, not every 35 as first listed"
 claim: "TIC 364590247 (G = 10.47) is a double-lined eclipsing binary with a period of 139.9372 days, four times the 34.99 days listed by Tey et al. (2023), who flagged that value as doubtful. Public Gaia spectra and TESS eclipses give an eccentricity of 0.79 and masses near 1.07 and 1.02 Suns, conditional on the star's brightness."
 claim_type: "follow-up: corrected period and first orbit we could find for a known eclipse signal"
 kind: "eclipsing binary, eccentric, double-lined"
 uat: ["Eclipsing binary stars", "Spectroscopic binary stars"]
 coords: {"ra_deg": 86.084751, "dec_deg": -75.268621, "epoch_mjd": null}
-identifiers: ["TIC 364590247", "Gaia DR3 4648510797446325888", "TYC 9378-867-1", "2MASS J05442041-7516073"]
+identifiers: ["TIC 364590247", "Gaia DR4 4648510797446325888", "Gaia DR3 4648510797446325888", "TYC 9378-867-1", "2MASS J05442041-7516073", "UCAC4 074-004918", "AllWISE J054420.35-751607.1"]
 summary_rows: [{"label": "period", "value": "139.93723 d", "dim": "11 eclipses, August 2018 to November 2025"}, {"label": "eclipse", "value": "24% deep, 6.8 h", "dim": "one per orbit; no second eclipse seen"}, {"label": "eccentricity", "value": "0.79 (+0.02, -0.01)", "dim": "the stars are 0.14 to 1.2 au apart"}, {"label": "masses", "value": "1.07 (+0.09, -0.06) and 1.02 (+0.11, -0.04) Suns", "dim": "68% ranges, conditional on the brightness of the star"}, {"label": "radii", "value": "about 1.31 and 1.24 Suns", "dim": "about 5% each, an estimate; the sum is 2.56 (+0.14, -0.08)"}]
 credit: {"observed_by": "NASA TESS; ESA Gaia (DPAC)", "measured_by": "Simonluca Landi, working with Claude AI agents; reviewed by a second AI model (Codex), not by a professional astronomer", "found_by": "Eclipse signal: Tey et al. 2023; candidate in Kostov et al. 2025. Period, orbit and masses: Simonluca Landi, working with Claude AI agents"}
 moving: false
@@ -45,3 +45,10 @@ The masses are the weak point of our own fit. They rest mostly on four spectra f
 **A different analysis supports our masses.** In a [follow-up](https://skydex.org/tic-364590247-true-period#followup-masses-confirmed-heavy-solution-excluded), Avi Agola fitted all 32 public Gaia spectra together, using the TESS period and eclipse time and assuming that both stars have the same spectral shape. The result is 1.03 +/- 0.04 and 0.99 +/- 0.04 Suns, in agreement with ours. Under those assumptions the spectra alone strongly disfavour masses twice as large. We checked the published files but did not repeat the fit. New spectra could test the assumptions and improve the masses.
 
 **Thanks.** We thank Avi Agola for the follow-up, which tested the weakest point of this entry.
+
+## Names and citation
+This star is also listed as: TIC 364590247, Gaia DR4 4648510797446325888 (the same number in Gaia DR2 and DR3), TYC 9378-867-1, 2MASS J05442041-7516073, UCAC4 074-004918, AllWISE J054420.35-751607.1.
+
+To cite this entry: Landi, S. (2026), "TIC 364590247 (Gaia DR4 4648510797446325888): two Sun-like stars, and a period four times longer", Skydex, https://skydex.org/tic-364590247-true-period
+
+New observations are welcome as a follow-up to this entry; the most useful ones are described in the Discussion.
