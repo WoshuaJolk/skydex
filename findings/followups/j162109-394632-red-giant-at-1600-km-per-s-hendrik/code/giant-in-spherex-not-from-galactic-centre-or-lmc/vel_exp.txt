@@ -1,0 +1,16 @@
+B2-00268105                n=1075 best +1540 [1540,1580] K5III (120933) chi2 1151 (red 1.07) | next +1860 dchi2 27 | rest dchi2 56 | 1245: 49
+B2-00268106                n=1075 best +1580 [1560,1600] M3III (44478) chi2 1039 (red 0.97) | next +1260 dchi2 63 | rest dchi2 97 | 1245: 66
+B2-00268107                n=1076 best +1600 [1580,1600] M3III (44478) chi2 1057 (red 0.98) | next +700 dchi2 75 | rest dchi2 85 | 1245: 86
+B2-00268108                n=1075 best +1580 [1580,1600] M3III (44478) chi2 1102 (red 1.03) | next +1260 dchi2 49 | rest dchi2 86 | 1245: 51
+R2-00268105                n=1372 best +1580 [1580,1580] M3III (44478) chi2 1469 (red 1.07) | next +240 dchi2 144 | rest dchi2 166 | 1245: 184
+R2-00268105 CaT            n=399 best +1660 [1660,1660] K5Ve (118100) chi2 400 (red 1.00) | next +680 dchi2 28 | rest dchi2 37 | 1245: 51
+R2-00268105 TiO            n=1000 best +1580 [1560,1580] M3III (44478) chi2 1076 (red 1.08) | next +1900 dchi2 75 | rest dchi2 112 | 1245: 94
+R2-00268106                n=1364 best +1600 [1600,1600] M3III (44478) chi2 1341 (red 0.98) | next +1980 dchi2 266 | rest dchi2 321 | 1245: 315
+R2-00268106 CaT            n=396 best +1600 [1600,1620] K5 (110281) chi2 409 (red 1.03) | next -2600 dchi2 69 | rest dchi2 81 | 1245: 106
+R2-00268106 TiO            n=995 best +1600 [1600,1600] M3III (44478) chi2 963 (red 0.97) | next +1920 dchi2 101 | rest dchi2 182 | 1245: 143
+R2-00268107                n=1368 best +1600 [1600,1600] M3III (44478) chi2 1369 (red 1.00) | next +60 dchi2 315 | rest dchi2 315 | 1245: 373
+R2-00268107 CaT            n=400 best +1580 [1580,1600] M3III (44478) chi2 467 (red 1.17) | next -40 dchi2 64 | rest dchi2 64 | 1245: 113
+R2-00268107 TiO            n=995 best +1620 [1620,1640] M3III (44478) chi2 953 (red 0.96) | next +1940 dchi2 150 | rest dchi2 209 | 1245: 185
+R2-00268108                n=1362 best +1600 [1600,1600] M3III (44478) chi2 1428 (red 1.05) | next +1280 dchi2 203 | rest dchi2 246 | 1245: 217
+R2-00268108 CaT            n=399 best +1600 [1600,1600] K5III (120933) chi2 430 (red 1.08) | next -2620 dchi2 62 | rest dchi2 69 | 1245: 82
+R2-00268108 TiO            n=989 best +1600 [1600,1620] M3III (44478) chi2 1028 (red 1.04) | next +1280 dchi2 65 | rest dchi2 122 | 1245: 81

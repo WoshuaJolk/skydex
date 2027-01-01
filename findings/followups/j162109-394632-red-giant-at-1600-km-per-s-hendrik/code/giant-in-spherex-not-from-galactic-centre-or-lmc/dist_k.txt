@@ -1,0 +1,11 @@
+J 17.13+-0.04 (20)  K 16.04+-0.03 (21)
+529 LMC variables; amplitude column [0.066, 0.109, 0.204]
+P 180-206 d, same colour                                   n= 243 K_LMC 11.43  distance from K: 421 kpc, 68% 361-618, 95% 259-913 | from RP 387, 68% 330-463 | share beyond 565 kpc 0.18
+P 180-206 d, same colour, smallest quarter of swings       n=  26 K_LMC 11.09  distance from K: 493 kpc, 68% 269-731, 95% 261-1248 | from RP 368, 68% 308-594 | share beyond 565 kpc 0.35
+P 180-206 d, BP-RP 2.3-2.8                                 n= 194 K_LMC 11.40  distance from K: 426 kpc, 68% 376-633, 95% 310-857 | from RP 390, 68% 344-473 | share beyond 565 kpc 0.19
+P 33-40 d, same colour                                     n= 286 K_LMC 11.39  distance from K: 429 kpc, 68% 293-610, 95% 211-1438 | from RP 400, 68% 311-457 | share beyond 565 kpc 0.29
+any period, J-K within 0.1                                 n= 236 K_LMC 11.67  distance from K: 376 kpc, 68% 272-433, 95% 211-1492 | from RP 377, 68% 302-426 | share beyond 565 kpc 0.06
+any period, same colour                                    n= 529 K_LMC 11.42  distance from K: 423 kpc, 68% 327-611, 95% 228-1374 | from RP 393, 68% 319-461 | share beyond 565 kpc 0.24
+tip of the red giant branch at M_K -6.2: 280 kpc
+tip of the red giant branch at M_K -6.6: 336 kpc
+tip of the red giant branch at M_K -7.0: 404 kpc

@@ -1,0 +1,11 @@
+catalogue Centre 100 kpc 38.6 (p=4e-09) | Centre 200 kpc 33.1 (p=7e-08) | Centre 300 kpc 35.6 (p=2e-08) | Centre 400 kpc 37.7 (p=7e-09) | LMC 410 kpc 32.7 (p=8e-08)
+catalogue x1.04 (quasars) Centre 100 kpc 35.7 (p=2e-08) | Centre 200 kpc 30.6 (p=2e-07) | Centre 300 kpc 32.9 (p=7e-08) | Centre 400 kpc 34.8 (p=3e-08) | LMC 410 kpc 30.2 (p=3e-07)
+bootstrap x1.04 Centre 100 kpc 26.9 (p=1e-06) | Centre 200 kpc 17.2 (p=2e-04) | Centre 300 kpc 18.5 (p=1e-04) | Centre 400 kpc 19.7 (p=5e-05) | LMC 410 kpc 17.3 (p=2e-04)
+catalogue x1.3 (crowded M31/M33 stars) Centre 100 kpc 22.8 (p=1e-05) | Centre 200 kpc 19.6 (p=6e-05) | Centre 300 kpc 21.1 (p=3e-05) | Centre 400 kpc 22.3 (p=1e-05) | LMC 410 kpc 19.3 (p=6e-05)
+200 kpc: M_RP -2.79  M_i -2.29
+350 kpc: M_RP -4.01  M_i -3.50
+400 kpc: M_RP -4.30  M_i -3.79
+475 kpc: M_RP -4.67  M_i -4.16
+565 kpc: M_RP -5.05  M_i -4.54
+660 kpc: M_RP -5.38  M_i -4.88
+730 kpc: M_RP -5.60  M_i -5.10

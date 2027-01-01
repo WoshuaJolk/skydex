@@ -1,0 +1,62 @@
+{'C-N5C26-_HD48664': (np.float64(0.8), np.float64(5.05)), 'K5III_HD181596': (np.float64(0.8), np.float64(5.0)), 'M2.5V_Gl381': (np.float64(0.81), np.float64(4.95)), 'M2III_HD120052': (np.float64(0.81), np.float64(4.95)), 'M2V_Gl806': (np.float64(0.81), np.float64(2.42)), 'M3III_HD39045': (np.float64(0.81), np.float64(4.91)), 'M3V_Gl388': (np.float64(0.81), np.float64(5.4)), 'M4V_Gl213': (np.float64(0.81), np.float64(5.08)), 'M4V_Gl299': (np.float64(0.81), np.float64(5.19)), 'M5III_HD175865': (np.float64(0.81), np.float64(2.42))}
+star   0 tilt 0 n=161 S/N 6.8  giant M3III_HD39045 204  dwarf M3V_Gl388 364  dwarf-giant +160  | M3III_HD39045 204 M2III_HD120052 207 M5III_HD175865 210 K5III_HD181596 222 M3V_Gl388 364 M2.5V_Gl381 368 M2V_Gl806 427 M4V_Gl213 431 M4V_Gl299 492 C-N5C26-_HD48664 1187
+star   0 tilt 1 n=161 S/N 6.8  giant M3III_HD39045 197  dwarf M2V_Gl806 247  dwarf-giant +49  | M3III_HD39045 197 M2III_HD120052 202 K5III_HD181596 203 M5III_HD175865 208 M2V_Gl806 247 M2.5V_Gl381 253 M3V_Gl388 256 M4V_Gl213 303 M4V_Gl299 340 C-N5C26-_HD48664 507
+star   8 tilt 0 n=157 S/N 16.1  giant M5III_HD175865 909  dwarf M3V_Gl388 302  dwarf-giant -608 
+star   8 tilt 1 n=158 S/N 16.1  giant M3III_HD39045 599  dwarf M4V_Gl213 247  dwarf-giant -352 
+star  12 tilt 0 n=160 S/N 14.1  giant M5III_HD175865 2096  dwarf M2V_Gl806 496  dwarf-giant -1600 
+star  12 tilt 1 n=160 S/N 14.1  giant M2III_HD120052 372  dwarf M2V_Gl806 240  dwarf-giant -132 
+star  13 tilt 0 n=159 S/N 31.5  giant M2III_HD120052 4101  dwarf M2V_Gl806 333  dwarf-giant -3768 
+star  13 tilt 1 n=163 S/N 31.5  giant M2III_HD120052 585  dwarf M2V_Gl806 239  dwarf-giant -346 
+star  24 tilt 0 n=104 S/N 26.1  giant M5III_HD175865 2402  dwarf M4V_Gl299 374  dwarf-giant -2028 
+star  24 tilt 1 n=162 S/N 26.1  giant M2III_HD120052 1315  dwarf M2V_Gl806 404  dwarf-giant -911 
+star  26 tilt 0 n=153 S/N 7.5  giant M3III_HD39045 305  dwarf M3V_Gl388 207  dwarf-giant -98 
+star  26 tilt 1 n=153 S/N 7.5  giant M3III_HD39045 265  dwarf M4V_Gl213 161  dwarf-giant -104 
+star  43 tilt 0 n=77 S/N 32.7  giant M5III_HD175865 2060  dwarf M4V_Gl299 263  dwarf-giant -1797 
+star  43 tilt 1 n=113 S/N 32.7  giant M2III_HD120052 753  dwarf M2V_Gl806 259  dwarf-giant -494 
+bootstrap dwarf-giant, tilt 0 [ 87. 124. 152. 197. 229.] fraction favouring a dwarf 0.000
+bootstrap dwarf-giant, tilt 1 [13. 35. 47. 61. 85.] fraction favouring a dwarf 0.000
+      um     uJy    err   n
+0   0.78   89.48  14.87   8
+1   0.83  110.71   9.71   9
+2   0.88  118.27  15.06   7
+3   0.93  153.07  14.25   6
+4   0.98  155.00  11.92   9
+5   1.02  175.48  10.71   7
+6   1.07  187.66  18.46   6
+7   1.13  177.63  11.20  12
+8   1.20  218.39  17.67   8
+9   1.27  231.44  11.30   8
+10  1.35  227.85  11.68   7
+11  1.42  234.15  11.02   8
+12  1.48  254.88   8.63  12
+13  1.55  283.06   8.75  12
+14  1.63  295.97  11.96  13
+15  1.69  331.18  13.49   5
+16  1.77  306.28  18.39   6
+17  1.84  296.47  14.31   5
+18  1.91  263.67  13.99   4
+19  1.98  282.00  26.82   4
+20  2.05  289.06  14.78   4
+21  2.12  262.65  13.25   4
+22  2.18  272.09  11.41   6
+23  2.25  223.95  16.07   6
+24  2.33  185.54  13.89   3
+25  2.38  162.72  15.15   3
+26  2.47  149.52  15.89   3
+27  2.58  147.85  10.03   6
+28  2.81  135.46   7.62   9
+29  3.01  155.98   9.77   6
+30  3.20  128.69   7.82   8
+31  3.39  124.05  11.21   9
+32  3.60  126.98  12.02   7
+CO ratio star 0.693 +- 0.045
+    C-N5C26-_HD48664 0.846
+    K5III_HD181596 0.771
+    M2.5V_Gl381 0.910
+    M2III_HD120052 0.762
+    M2V_Gl806 0.898
+    M3III_HD39045 0.757
+    M3V_Gl388 0.914
+    M4V_Gl213 0.948
+    M4V_Gl299 0.961
+    M5III_HD175865 0.715

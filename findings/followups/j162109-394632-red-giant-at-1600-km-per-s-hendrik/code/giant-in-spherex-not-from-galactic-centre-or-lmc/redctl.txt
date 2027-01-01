@@ -1,0 +1,17 @@
+star chi 6.67
+m33 disc N 968 -> 501 med G 19.82 bprp 2.25 centre 0.057 0.033 err 0.17 MADscale 1.31 chi<4: 444  4-5.5: 13  chi>=6.8 & pm 0.6-1.5: 1  pm>1.5: 40
+    bprp 2.0-2.4 n=306 mean pm offset -0.001 -0.004 +- 0.009
+    bprp 2.4-2.8 n=96 mean pm offset -0.015 0.025 +- 0.018
+    bprp 2.8-3.3 n=42 mean pm offset 0.027 -0.025 +- 0.031
+m33 outside N 968 -> 27 med G 19.92 bprp 2.38 centre nan nan err 0.18 MADscale nan chi<4: 0  4-5.5: 0  chi>=6.8 & pm 0.6-1.5: 0  pm>1.5: 0
+    bprp 2.0-2.4 n=0 mean pm offset nan nan +- nan
+    bprp 2.4-2.8 n=0 mean pm offset nan nan +- nan
+    bprp 2.8-3.3 n=0 mean pm offset nan nan +- nan
+m31 disc N 6477 -> 1239 med G 19.87 bprp 2.33 centre 0.032 -0.039 err 0.16 MADscale 1.36 chi<4: 840  4-5.5: 55  chi>=6.8 & pm 0.6-1.5: 9  pm>1.5: 322
+    bprp 2.0-2.4 n=465 mean pm offset 0.011 0.032 +- 0.007
+    bprp 2.4-2.8 n=242 mean pm offset 0.001 -0.031 +- 0.010
+    bprp 2.8-3.3 n=133 mean pm offset -0.021 0.006 +- 0.013
+m31 outside N 6477 -> 1161 med G 19.94 bprp 2.29 centre 0.170 -0.085 err 0.16 MADscale 1.49 chi<4: 13  4-5.5: 6  chi>=6.8 & pm 0.6-1.5: 14  pm>1.5: 1115
+    bprp 2.0-2.4 n=5 mean pm offset -0.114 -0.068 +- 0.068
+    bprp 2.4-2.8 n=7 mean pm offset 0.136 0.075 +- 0.080
+    bprp 2.8-3.3 n=1 mean pm offset 0.222 0.077 +- 1.280

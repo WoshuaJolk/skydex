@@ -1,0 +1,19 @@
+Local Group, full gravity
+NGC 205               chi2+distance    2.1 | star at  600 kpc, left   290 Myr ago at  3021 km/s (motion chi2 1.3) | chance within 50 kpc 1.8e-02 | random directions: mean 1.2e-04, as good in 0%
+M33                   chi2+distance    1.8 | star at  550 kpc, left   420 Myr ago at  2780 km/s (motion chi2 1.4) | chance within 50 kpc 1.7e-02 | random directions: mean 2.8e-04, as good in 0%
+M31                   chi2+distance    2.1 | star at  660 kpc, left   312 Myr ago at  3211 km/s (motion chi2 0.8) | chance within 50 kpc 1.6e-02 | random directions: mean 1.1e-04, as good in 0%
+IC 10                 chi2+distance    2.6 | star at  730 kpc, left   264 Myr ago at  3293 km/s (motion chi2 0.6) | chance within 50 kpc 1.5e-02 | random directions: mean 2.3e-05, as good in 0%
+M32                   chi2+distance    2.2 | star at  660 kpc, left   314 Myr ago at  3267 km/s (motion chi2 0.8) | chance within 50 kpc 1.5e-02 | random directions: mean 1.1e-04, as good in 0%
+Sgr dwarf             chi2+distance   15.3 | star at  350 kpc, left   200 Myr ago at  2122 km/s (motion chi2 14.5) | chance within 50 kpc 3.3e-04 | random directions: mean 3.0e-06, as good in 0%
+Fornax dwarf          chi2+distance   13.6 | star at  350 kpc, left   258 Myr ago at  2220 km/s (motion chi2 12.8) | chance within 50 kpc 2.8e-04 | random directions: mean 4.6e-05, as good in 6%
+IC 1613               chi2+distance   11.5 | star at  550 kpc, left   570 Myr ago at  2720 km/s (motion chi2 11.0) | chance within 50 kpc 9.3e-05 | random directions: mean 2.4e-03, as good in 15%
+LMC                   chi2+distance   16.3 | star at  400 kpc, left   230 Myr ago at  2341 km/s (motion chi2 16.2) | chance within 50 kpc 8.8e-05 | random directions: mean 1.0e-05, as good in 3%
+SMC                   chi2+distance   16.2 | star at  400 kpc, left   234 Myr ago at  2343 km/s (motion chi2 16.1) | chance within 50 kpc 8.0e-05 | random directions: mean 1.4e-05, as good in 3%
+Milky Way             chi2+distance   18.8 | star at  400 kpc, left   214 Myr ago at  2358 km/s (motion chi2 18.8) | chance within 50 kpc 5.1e-05 | random directions: mean 5.7e-06, as good in 6%
+NGC 6822              chi2+distance   28.3 | star at  900 kpc, left   426 Myr ago at  4071 km/s (motion chi2 24.5) | chance within 50 kpc 9.5e-09 | random directions: mean 4.6e-03, as good in 48%
+measured motion, D=200: Milky Way misses by 79 kpc 94 Myr ago; M31 misses by 699 kpc 174 Myr ago; M33 misses by 656 kpc 348 Myr ago
+measured motion, D=300: Milky Way misses by 167 kpc 114 Myr ago; M31 misses by 567 kpc 264 Myr ago; M33 misses by 456 kpc 412 Myr ago
+measured motion, D=400: Milky Way misses by 270 kpc 120 Myr ago; M31 misses by 405 kpc 304 Myr ago; M33 misses by 256 kpc 420 Myr ago
+measured motion, D=500: Milky Way misses by 379 kpc 118 Myr ago; M31 misses by 240 kpc 314 Myr ago; M33 misses by 118 kpc 398 Myr ago
+measured motion, D=600: Milky Way misses by 489 kpc 110 Myr ago; M31 misses by 101 kpc 304 Myr ago; M33 misses by 191 kpc 368 Myr ago
+measured motion, D=660: Milky Way misses by 555 kpc 106 Myr ago; M31 misses by 91 kpc 296 Myr ago; M33 misses by 279 kpc 350 Myr ago

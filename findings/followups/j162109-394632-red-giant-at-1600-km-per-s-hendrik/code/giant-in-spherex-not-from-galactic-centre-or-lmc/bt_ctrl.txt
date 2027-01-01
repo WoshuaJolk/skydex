@@ -1,0 +1,14 @@
+M31                                real chi2 2.1; random directions this good or better: 2.8%; passage chance real 0.016, random mean 0.0010
+M33                                real chi2 1.9; random directions this good or better: 4.2%; passage chance real 0.017, random mean 0.0016
+M31 or M33                         real chi2 1.9; random directions this good or better: 4.2%; passage chance real 0.033, random mean 0.0026
+M31, M33, M32, NGC 205 or IC 10    real chi2 1.9; random directions this good or better: 4.2%; passage chance real 0.081, random mean 0.0054
+M31 hit at D=565: motion -0.740 -0.917 (chi2 3.8), closest 2.7 kpc, 262 Myr ago; speed 50 kpc out 3432 km/s, now 3417 km/s from M31
+M31 hit at D=600: motion -0.656 -0.811 (chi2 1.8), closest 2.5 kpc, 282 Myr ago; speed 50 kpc out 3275 km/s, now 3260 km/s from M31
+M31 hit at D=660: motion -0.543 -0.668 (chi2 0.8), closest 3.0 kpc, 312 Myr ago; speed 50 kpc out 3057 km/s, now 3039 km/s from M31
+M31 hit at D=730: motion -0.446 -0.546 (chi2 1.6), closest 0.1 kpc, 350 Myr ago; speed 50 kpc out 2858 km/s, now 2841 km/s from M31
+M31 hit at D=830: motion -0.348 -0.424 (chi2 3.9), closest 2.3 kpc, 402 Myr ago; speed 50 kpc out 2651 km/s, now 2632 km/s from M31
+NGC1068 [[1191.0, 15.85, 1.58, 11.39]]
+NGC1052 [[1469.0, 19.23, 2.5, 10.88]]
+NGC1055 [[1191.0, 19.41, 2.72, 10.96]]
+NGC1153 [[3115.0, 42.77, 4.05, 10.93]]
+NGC1032 [[2698.0, 37.22, 4.05, 11.08]]

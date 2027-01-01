@@ -1,0 +1,47 @@
+Giant today: D, luminosity, size
+  200 kpc     883 Lsun    69 Rsun
+  420 kpc    3895 Lsun   145 Rsun
+  565 kpc    7049 Lsun   196 Rsun
+  660 kpc    9618 Lsun   228 Rsun
+  830 kpc   15211 Lsun   287 Rsun
+Largest speed from splitting a pair, if it was ejected as the giant it is now:
+  Milky Way (black hole 4.3e+06): 610 km/s, needed 1950
+  M31 (black hole 1.4e+08): 585 km/s, needed 3140
+  NGC 1068 (black hole 1.5e+07): 488 km/s, needed 3650
+Milky Way                          D 190, 100 Myr, needs 1899 km/s | masses that are such giants 0.85-3.0, alive then 0.85-3.0 | size then 2.4-12 (median 10.3) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 5.2, 8.2, 10.8 Rsun | pair works for masses 1.48-3.00 (sizes then 2.4-7.1)
+Milky Way                          D 420, 214 Myr, needs 2500 km/s | masses that are such giants 0.85-7.4, alive then 0.85-3.8 | size then 1.7-21 (median 5.2) Rsun, already >20 Rsun 1%
+      size limit for a pair of 1, 2, 3 Msun stars: 3.0, 4.7, 6.2 Rsun | pair works for masses 1.66-3.80 (sizes then 1.7-5.2)
+LMC                                D 410, 250 Myr, needs 2024 km/s | masses that are such giants 0.85-7.2, alive then 0.85-3.6 | size then 1.6-27 (median 2.8) Rsun, already >20 Rsun 1%
+      size limit for a pair of 1, 2, 3 Msun stars: 2.4, 3.8, 4.9 Rsun | pair works for masses 1.58-3.60 (sizes then 1.6-4.0)
+M31                                D 565, 262 Myr, needs 3502 km/s | masses that are such giants 0.94-8.0, alive then 0.94-3.6 | size then 1.5-9 (median 1.9) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 4.9, 7.7, 10.1 Rsun | pair works for masses 1.10-3.60 (sizes then 1.5-4.9)
+M31                                D 600, 282 Myr, needs 3348 km/s | masses that are such giants 1.2-8.0, alive then 1.2-3.2 | size then 1.5-4 (median 1.7) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 5.3, 8.4, 11.1 Rsun | pair works for masses 1.20-3.20 (sizes then 1.5-4.2)
+M31                                D 660, 312 Myr, needs 3136 km/s | masses that are such giants 1.44-8.0, alive then 1.44-3.0 | size then 1.5-3 (median 1.5) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 6.1, 9.6, 12.6 Rsun | pair works for masses 1.44-3.00 (sizes then 1.5-2.5)
+M31                                D 730, 350 Myr, needs 2942 km/s | masses that are such giants 2.0-8.0, alive then 2.0-2.8 | size then 1.4-2 (median 1.4) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 6.9, 10.9, 14.3 Rsun | pair works for masses 2.00-2.80 (sizes then 1.4-1.8)
+M31                                D 830, 402 Myr, needs 2741 km/s | masses that are such giants 2.22-8.0, alive then 2.22-2.66 | size then 1.3-1 (median 1.4) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 7.9, 12.6, 16.5 Rsun | pair works for masses 2.22-2.66 (sizes then 1.3-1.5)
+M32                                D 640, 300 Myr, needs 3226 km/s | masses that are such giants 1.34-8.0, alive then 1.34-3.0 | size then 1.5-4 (median 1.6) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 1.5, 2.4, 3.1 Rsun | pair works for masses 1.56-3.00 (sizes then 1.5-2.2)
+M33                                D 550, 420 Myr, needs 2866 km/s | masses that are such giants 0.94-8.0, alive then 0.94-2.78 | size then 1.3-3 (median 1.6) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 0.2, 0.3, 0.3 Rsun | pair works for masses NONE
+NGC 205                            D 640, 300 Myr, needs 3129 km/s | masses that are such giants 1.34-8.0, alive then 1.34-3.0 | size then 1.5-4 (median 1.6) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 0.5, 0.8, 1.0 Rsun | pair works for masses NONE
+NGC 1068                           D 450, 4300 Myr, needs 3657 km/s | masses that are such giants 0.85-8.0, alive then 0.85-1.12 | size then 1.0-1 (median 1.0) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 2.1, 3.4, 4.4 Rsun | pair works for masses 0.85-1.12 (sizes then 1.0-1.0)
+NGC 1052                           D 450, 5300 Myr, needs 3815 km/s | masses that are such giants 0.85-8.0, alive then 0.85-1.04 | size then 0.9-1 (median 0.9) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 4.2, 6.7, 8.7 Rsun | pair works for masses 0.85-1.04 (sizes then 0.9-0.9)
+NGC 1153 (black hole 1e8 assumed)  D 500, 7700 Myr, needs 5383 km/s | masses that are such giants 0.9-8.0, alive then 0.9-0.94 | size then 0.8-1 (median 0.8) Rsun, already >20 Rsun 0%
+      size limit for a pair of 1, 2, 3 Msun stars: 1.8, 2.9, 3.8 Rsun | pair works for masses 0.90-0.94 (sizes then 0.8-0.8)
+Single star thrown out as the giant it is now by a pair of black holes (M31, 660 kpc): smaller black hole at least 3e+05 Msun
+Supernova of a close companion: orbital speed of a 2.5 Msun star of 1.8 Rsun in the tightest equal pair 224 km/s; of a 1.2 Msun star of 145 Rsun 17 km/s
+Long flights: farthest distance at which a star that lived longer than the flight is bright enough, by metal content (temperature 3450-4050 K; in brackets 3300-4200 K)
+  flight 1000 Myr:  [Fe/H] +0.00: 360 kpc (440)  [Fe/H] -0.50: 516 kpc (594)  [Fe/H] -1.00: 647 kpc (672)
+  flight 2000 Myr:  [Fe/H] +0.00: 286 kpc (351)  [Fe/H] -0.50: 414 kpc (551)  [Fe/H] -1.00: 591 kpc (668)
+  flight 3000 Myr:  [Fe/H] +0.00: 263 kpc (322)  [Fe/H] -0.50: 381 kpc (551)  [Fe/H] -1.00: 544 kpc (644)
+  flight 4300 Myr:  [Fe/H] +0.00: 243 kpc (297)  [Fe/H] -0.50: 349 kpc (551)  [Fe/H] -1.00: 507 kpc (603)
+  flight 6000 Myr:  [Fe/H] +0.00: 227 kpc (280)  [Fe/H] -0.50: 330 kpc (551)  [Fe/H] -1.00: 507 kpc (575)
+  flight 7700 Myr:  [Fe/H] +0.00: 216 kpc (263)  [Fe/H] -0.50: 319 kpc (551)  [Fe/H] -1.00: 507 kpc (540)

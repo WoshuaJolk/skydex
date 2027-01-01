@@ -1,0 +1,27 @@
+best over 20-1000 kpc | best within 235-730 kpc (95% range of the page)
+Galactic Centre    chi2    17.4 D  190 t   104 Myr pm -0.20 -0.03 speed  1766 | chi2    17.7 D  235 t   129 pm -0.16 -0.04 speed  1765
+LMC                chi2    17.1 D  410 t   252 Myr pm -0.23 -0.03 speed  1760 | chi2    17.1 D  410 t   252 pm -0.23 -0.03 speed  1760
+SMC                chi2    17.7 D  445 t   273 Myr pm -0.21 -0.02 speed  1765 | chi2    17.7 D  445 t   273 pm -0.21 -0.02 speed  1765
+Sgr dwarf          chi2    12.0 D  240 t   147 Myr pm -0.30 -0.15 speed  1567 | chi2    12.0 D  240 t   147 pm -0.30 -0.15 speed  1567
+Fornax dwarf       chi2    13.2 D  295 t   239 Myr pm -0.35 -0.14 speed  1785 | chi2    13.2 D  295 t   239 pm -0.35 -0.14 speed  1785
+M31                chi2     0.8 D  660 t   313 Myr pm -0.54 -0.67 speed  3038 | chi2     0.8 D  660 t   313 pm -0.54 -0.67 speed  3038
+      D range with chi2<4: 565-830 kpc, speeds 2631-3415 km/s
+M33                chi2     1.4 D  540 t   419 Myr pm -0.55 -0.64 speed  2536 | chi2     1.4 D  540 t   419 pm -0.55 -0.64 speed  2536
+      D range with chi2<4: 455-685 kpc, speeds 2277-2760 km/s
+M32                chi2     0.9 D  645 t   309 Myr pm -0.54 -0.66 speed  3058 | chi2     0.9 D  645 t   309 pm -0.54 -0.66 speed  3058
+NGC 205            chi2     0.8 D  670 t   312 Myr pm -0.54 -0.67 speed  3125 | chi2     0.8 D  670 t   312 pm -0.54 -0.67 speed  3125
+IC 1613            chi2    10.9 D  585 t   597 Myr pm -0.43 -0.22 speed  1892 | chi2    10.9 D  585 t   597 pm -0.43 -0.22 speed  1892
+NGC 6822           chi2    23.4 D 1000 t   501 Myr pm -0.19 +0.09 speed  1898 | chi2    33.7 D  730 t   341 pm -0.36 +0.20 speed  2145
+IC 10              chi2     0.4 D  735 t   245 Myr pm -0.46 -0.81 speed  3461 | chi2     0.4 D  730 t   242 pm -0.47 -0.82 speed  3489
+NGC 55             chi2    21.5 D 1000 t  1243 Myr pm -0.24 +0.05 speed  2137 | chi2    26.0 D  730 t  1099 pm -0.36 +0.09 speed  2215
+NGC 300            chi2    19.9 D 1000 t  1349 Myr pm -0.21 +0.02 speed  2060 | chi2    21.7 D  730 t  1205 pm -0.32 +0.04 speed  2112
+NGC 253            chi2    17.8 D 1000 t  1724 Myr pm -0.30 -0.03 speed  2410 | chi2    21.0 D  730 t  1587 pm -0.45 -0.04 speed  2487
+IC 342             no path: 1,600 km/s away from us cannot be reached, highest possible -109 km/s
+M81                no path: 1,600 km/s away from us cannot be reached, highest possible -199 km/s
+Cen A              chi2   119.3 D 1000 t   617 Myr pm +0.57 +1.01 speed  6278 | chi2   257.2 D  730 t   468 pm +1.06 +1.85 speed  8129
+M74                chi2     2.5 D  930 t  2229 Myr pm -0.54 -0.56 speed  4470 | chi2     5.0 D  730 t  2134 pm -0.73 -0.75 speed  4628
+M77                chi2     0.5 D  435 t  2858 Myr pm -0.54 -0.70 speed  3561 | chi2     0.5 D  435 t  2858 pm -0.54 -0.70 speed  3561
+NGC 1399 Fornax    chi2    11.0 D  210 t  6382 Myr pm -0.42 -0.22 speed  3081 | chi2    11.1 D  235 t  6390 pm -0.38 -0.19 speed  3081
+NGC 1275 Perseus   chi2   119.0 D 1000 t  4134 Myr pm -0.52 -2.41 speed 17064 | chi2   277.0 D  730 t  4027 pm -0.74 -3.43 speed 17508
+M87 Virgo          no path: 1,600 km/s away from us cannot be reached, highest possible -96 km/s
+chance for a random direction of the same motion, chi2 as good as 1.8: M31 0.045, M31 or M33 0.046, any of 11 Local Group galaxies or the centre 0.213

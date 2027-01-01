@@ -1,0 +1,8 @@
+a at 1,5,10 Gyr [0.926, 0.651, 0.31] growth [0.959, 0.757, 0.38]
+14657 galaxies 3202 above 1e10 Lsun; 89 heavy groups
+barycentre velocity [ 14. -75.  15.]
+median |radial peculiar velocity| 28 km/s
+forward again from 313 Myr: miss 0.0000 kpc, 0.0000 km/s
+forward again from 313 Myr: miss 0.0000 kpc, 0.0000 km/s
+M31 distance to Milky Way at 0, 1, 3, 6 Gyr [780, 882, 1003, 1139]
+deflection of the star by gravity: straight line vs full at 300 Myr, D=420: 1.8 kpc

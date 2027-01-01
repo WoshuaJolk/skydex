@@ -1,0 +1,26 @@
+near 711 galaxies, log L > 0.0
+And XXIV             logL 5.8 chi2+distance    0.7 | star at  550 kpc, left   260 Myr ago at  2909 km/s (motion chi2 0.2) | chance within 50 kpc 5.7e-03 | random directions: mean 1.2e-05, as good in 0%
+And X                logL 6.1 chi2+distance    0.7 | star at  550 kpc, left   280 Myr ago at  2887 km/s (motion chi2 0.2) | chance within 50 kpc 4.8e-03 | random directions: mean 1.1e-05, as good in 0%
+NGC0185              logL 8.3 chi2+distance    0.8 | star at  550 kpc, left   240 Myr ago at  2863 km/s (motion chi2 0.4) | chance within 50 kpc 4.4e-03 | random directions: mean 1.5e-05, as good in 0%
+And XXX              logL nan chi2+distance    1.0 | star at  600 kpc, left   260 Myr ago at  3081 km/s (motion chi2 0.2) | chance within 50 kpc 3.7e-03 | random directions: mean 8.8e-06, as good in 0%
+And XXIII            logL 6.8 chi2+distance    0.6 | star at  550 kpc, left   320 Myr ago at  2817 km/s (motion chi2 0.1) | chance within 50 kpc 3.5e-03 | random directions: mean 7.2e-06, as good in 0%
+And II               logL 6.7 chi2+distance    1.1 | star at  500 kpc, left   300 Myr ago at  2685 km/s (motion chi2 0.9) | chance within 50 kpc 3.3e-03 | random directions: mean 3.9e-05, as good in 0%
+And XVI              logL 6.2 chi2+distance    1.7 | star at  500 kpc, left   300 Myr ago at  2548 km/s (motion chi2 1.5) | chance within 50 kpc 2.7e-03 | random directions: mean 9.8e-05, as good in 3%
+And XV               logL 6.4 chi2+distance    1.1 | star at  600 kpc, left   340 Myr ago at  2932 km/s (motion chi2 0.3) | chance within 50 kpc 2.5e-03 | random directions: mean 1.1e-05, as good in 0%
+NGC0147              logL 8.2 chi2+distance    1.6 | star at  660 kpc, left   280 Myr ago at  3268 km/s (motion chi2 0.2) | chance within 50 kpc 2.4e-03 | random directions: mean 7.2e-06, as good in 0%
+And XXII             logL 5.4 chi2+distance    1.3 | star at  500 kpc, left   360 Myr ago at  2725 km/s (motion chi2 1.1) | chance within 50 kpc 2.3e-03 | random directions: mean 3.6e-05, as good in 0%
+And IX               logL 6.2 chi2+distance    1.5 | star at  600 kpc, left   300 Myr ago at  3032 km/s (motion chi2 0.7) | chance within 50 kpc 2.2e-03 | random directions: mean 9.4e-06, as good in 0%
+And XVII             logL 5.7 chi2+distance    1.7 | star at  600 kpc, left   280 Myr ago at  3010 km/s (motion chi2 0.9) | chance within 50 kpc 2.0e-03 | random directions: mean 1.6e-05, as good in 0%
+And V                logL 6.6 chi2+distance    1.4 | star at  660 kpc, left   300 Myr ago at  3106 km/s (motion chi2 0.1) | chance within 50 kpc 1.9e-03 | random directions: mean 2.1e-06, as good in 0%
+And XXV              logL 6.6 chi2+distance    1.8 | star at  660 kpc, left   280 Myr ago at  3329 km/s (motion chi2 0.4) | chance within 50 kpc 1.9e-03 | random directions: mean 1.0e-05, as good in 0%
+And XXVI             logL 5.5 chi2+distance    1.8 | star at  660 kpc, left   280 Myr ago at  3223 km/s (motion chi2 0.5) | chance within 50 kpc 1.9e-03 | random directions: mean 1.0e-05, as good in 0%
+Bol520               logL 5.6 chi2+distance    2.3 | star at  550 kpc, left   320 Myr ago at  2773 km/s (motion chi2 1.8) | chance within 50 kpc 1.6e-03 | random directions: mean 8.3e-05, as good in 3%
+And I                logL 7.2 chi2+distance    2.2 | star at  600 kpc, left   320 Myr ago at  2910 km/s (motion chi2 1.3) | chance within 50 kpc 1.4e-03 | random directions: mean 3.1e-05, as good in 0%
+And XXVII            logL 5.9 chi2+distance    2.4 | star at  730 kpc, left   320 Myr ago at  3270 km/s (motion chi2 0.4) | chance within 50 kpc 1.1e-03 | random directions: mean 5.3e-06, as good in 0%
+And XIII             logL 5.7 chi2+distance    2.8 | star at  600 kpc, left   340 Myr ago at  3036 km/s (motion chi2 2.0) | chance within 50 kpc 9.4e-04 | random directions: mean 4.5e-05, as good in 3%
+And XI               logL 5.4 chi2+distance    2.8 | star at  600 kpc, left   340 Myr ago at  2865 km/s (motion chi2 2.0) | chance within 50 kpc 9.3e-04 | random directions: mean 5.1e-05, as good in 3%
+And III              logL 6.7 chi2+distance    3.1 | star at  600 kpc, left   320 Myr ago at  2935 km/s (motion chi2 2.2) | chance within 50 kpc 8.8e-04 | random directions: mean 4.8e-05, as good in 3%
+LGS 3                logL 6.0 chi2+distance    3.6 | star at  500 kpc, left   360 Myr ago at  2592 km/s (motion chi2 3.4) | chance within 50 kpc 7.9e-04 | random directions: mean 1.5e-04, as good in 6%
+chi2+distance<6 : real direction 49 galaxies; random directions median 23.0 range 5 37
+chi2+distance<2.5 : real direction 18 galaxies; random directions median 8.0 range 1 26
+expected passages within 50 kpc of any: real 0.058; random median 0.009 range 0.002-0.036; random directions with more: 0%
