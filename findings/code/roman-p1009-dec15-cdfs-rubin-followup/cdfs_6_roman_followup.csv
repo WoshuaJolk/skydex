@@ -1,0 +1,7 @@
+tns_name,tns_type,ra_deg,dec_deg,l2_f062_snr,l2_f106_snr,l2_f158_snr,l2_f213_snr,stack6_f158_snr,offset_arcsec,morphology_verdict
+AT 2026apnm,PSN,53.16204,-27.95004,10.9,14.3,30.2,23.9,,0.78,Off-nuclear (~0.78 arcsec from compact host nucleus across all 4 filters)
+AT 2026apbp,Other,53.07593,-27.51303,9.7,21.3,47.2,34.6,,0.05,Dead-nuclear (0.02-0.07 arcsec) on compact host core
+AT 2026apcr,Other,52.61573,-27.93981,6.5,20.4,47.2,29.4,,0.06,Dead-nuclear (0.04-0.09 arcsec) on compact red host; resolves neighbor ~2 arcsec N
+AT 2026apmq,Other,52.6495,-28.3973,3.0,7.3,17.8,13.0,,0.06,Dead-nuclear (0.05-0.07 arcsec) on compact faint DR10 host
+AT 2026aouq,PSN,53.28301,-28.07024,1.6,4.7,6.4,5.3,17.11,0.4,6-dither stack resolves blue compact knot at Rubin position (F062/F106) vs red host ~0.4 arcsec SW
+AT 2026apco,PSN,52.61984,-28.1311,-2.0,2.8,6.2,1.5,25.63,0.04,"DR10-blank; 6-dither stack boosts to 25.63 sigma F158 (13.4 sigma F106, 8.0 sigma F213) across WFI14+WFI16"
