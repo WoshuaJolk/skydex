@@ -267,7 +267,7 @@ These thirteen orbits rest on public images taken by others, whom I thank for th
 - GCT0766: DECam images, and Subaru HSC images taken for the MUSSES supernova survey by J. Jiang and colleagues.
 - GCT0767: DECam images of the DEEP survey (2021 and 2022) and CFHT images of a programme of B. Gladman (2016).
 - GCT0768: DECam images of the DEEP survey (2021 and 2022).
-- GCT0769: DECam images; those of 2021 are of the DEEP survey.
+- GCT0769: DECam images; those of 2020 and 2021 are of the DEEP survey.
 
 The identification check is a judgment based on counted orbit fits against the MPC catalogs. Some objects may have been designated by others after my check.
 
