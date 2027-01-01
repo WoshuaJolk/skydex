@@ -1,0 +1,315 @@
+{
+  "target": {
+    "code": "ELG-5",
+    "slug": "elghamry-5-j120432",
+    "dir": "ELG-5_GaiaDR4_1692783985883621376",
+    "type": "star",
+    "sid": "1692783985883621376",
+    "desig": "WISEA J120432.28+763304.8",
+    "ra": 181.1341,
+    "dec": 76.5513,
+    "Tstar": 3233.0,
+    "dist_pc": 133.61,
+    "z": 0.0,
+    "name": "ELG-5"
+  },
+  "gaia_dr4": {
+    "source_id": "1692783985883621376",
+    "ra": 181.13411532774748,
+    "dec": 76.55130855022992,
+    "l": 126.48239302347325,
+    "b": 40.25190499435772,
+    "parallax": 7.484573937735147,
+    "parallax_error": 0.013181022,
+    "pmra": -39.17613195628742,
+    "pmdec": -20.31234147696169,
+    "pm": 44.128906,
+    "phot_g_mean_mag": 14.754345,
+    "bp_rp": 2.3976898,
+    "ruwe": 1.0663875,
+    "teff": 3633.3223,
+    "logg": 4.6819,
+    "radial_velocity": -27.911625,
+    "phot_variable_flag": "VARIABLE",
+    "phot_variable_best_class": "SOLARLIKE"
+  },
+  "allwise": {
+    "designation": "J120432.28+763304.8",
+    "ra": 181.134508,
+    "dec": 76.5513443,
+    "w1mpro": 11.086,
+    "w1sigmpro": 0.022,
+    "w2mpro": 10.99,
+    "w2sigmpro": 0.021,
+    "w3mpro": 10.099,
+    "w3sigmpro": 0.045,
+    "w3snr": 24.3,
+    "w4mpro": 8.118,
+    "w4sigmpro": 0.153,
+    "w4snr": 7.1,
+    "cc_flags": 0,
+    "ext_flg": 0,
+    "nb": 1,
+    "j_m_2mass": 12.079,
+    "j_msig_2mass": 0.021,
+    "h_m_2mass": 11.431,
+    "h_msig_2mass": 0.03,
+    "k_m_2mass": 11.213,
+    "k_msig_2mass": 0.025
+  },
+  "catwise2020": {
+    "source_name": "J120432.24+763304.7",
+    "ra": 181.1343407,
+    "dec": 76.5513255,
+    "pmra": -0.05612,
+    "sigpmra": 0.0033,
+    "pmdec": -0.0234,
+    "sigpmdec": 0.0037,
+    "w1mpro": 11.103,
+    "w1sigmpro": 0.011,
+    "w2mpro": 10.999,
+    "w2sigmpro": 0.008,
+    "ab_flags": 0,
+    "cc_flags": 0
+  },
+  "p_chance": {
+    "n_in_1deg": 77,
+    "P_chance_0p5arcsec": 1.4853395061728396e-06,
+    "one_in_M_0p5": 0.67,
+    "P_chance_1p0arcsec": 5.941358024691358e-06
+  },
+  "skydex_external": [
+    {
+      "check": "SIMBAD (host / object class)",
+      "status": "CLEAR",
+      "detail": "0 SIMBAD objects within 30\""
+    },
+    {
+      "check": "Gaia DR3 (all-sky star / blend)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR3 timeout/error: HTTP Error 503: 503"
+    },
+    {
+      "check": "Gaia DR4 BH candidates (126)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR4 BH TAP error: HTTP Error 503: 503"
+    },
+    {
+      "check": "Gaia DR3 & DR4 NSS orbits",
+      "status": "UNAVAILABLE",
+      "detail": "DR3: The read operation timed out; DR4: HTTP Error 503: 503"
+    },
+    {
+      "check": "Gaia DR4 exoplanets (9,595)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR4 exoplanets TAP error: The read operation timed out"
+    },
+    {
+      "check": "NASA Exoplanet Archive",
+      "status": "CLEAR",
+      "detail": "0 confirmed exoplanets within 30\""
+    },
+    {
+      "check": "AAVSO VSX (variable stars)",
+      "status": "CLEAR",
+      "detail": "0 AAVSO VSX variables within 20\""
+    },
+    {
+      "check": "ALeRCE / ZTF (transients/alerts)",
+      "status": "CLEAR",
+      "detail": "0 ZTF/ALeRCE alert objects within 15\""
+    },
+    {
+      "check": "NED (extragalactic / lenses / AGN)",
+      "status": "MATCH_FOUND",
+      "detail": "WISEA J120432.28+763304.8 (Extragalactic) @ 0.4\""
+    },
+    {
+      "check": "Literature (OpenAlex / arXiv)",
+      "status": "CLEAR",
+      "detail": "0 indexed works in OpenAlex/arXiv for exact phrase `Gaia DR4 1692783985883621376`, `Gaia DR3 1692783985883621376`"
+    },
+    {
+      "check": "IMCCE SkyBoT (Solar System at epoch)",
+      "status": "SKIPPED",
+      "detail": "stationary entry (`moving: false`)"
+    }
+  ],
+  "vizier_lit": {
+    "CottenSong2016": "ERR:HTTPSConnectionPool(host='tapv",
+    "Suazo2024_Hephaistos": "ERR:HTTPSConnectionPool(host='tapv",
+    "Melis2021": "ERR:HTTPSConnectionPool(host='tapv"
+  },
+  "openalex_lit": {
+    "WISEA J120432.28+763304.8": "CLEAR (0 works)",
+    "Gaia DR3 1692783985883621376": "CLEAR (0 works)"
+  },
+  "spherex": {
+    "n_pts": 111,
+    "mjd_min": 60952.57,
+    "mjd_max": 61341.65,
+    "year_med": 2026.27,
+    "spx_w1_mJy": 12.6465,
+    "spx_w2_mJy": 7.7236,
+    "spx_w1_mag": 10.972,
+    "spx_w2_mag": 10.868,
+    "spx_w2_over_w1": 0.6107,
+    "pah_obs_um": 3.29,
+    "pah_sigma": -8.23,
+    "pah_flux_mJy": 12.5273,
+    "pah_cont_mJy": 13.124,
+    "pah_n_in": 4
+  },
+  "neowise": {
+    "n_epochs": 514,
+    "n_visits": 20,
+    "span_yr": 9.42,
+    "w1_ptp": 0.014,
+    "w2_ptp": 0.041,
+    "w1_std": 0.0048,
+    "w2_std": 0.0111,
+    "pmra_neowise_masyr": -35.99,
+    "pmdec_neowise_masyr": -17.66,
+    "comotion_kappa": 0.908
+  },
+  "ztf": {
+    "n_total": 23,
+    "zr": {
+      "n": 23,
+      "med": 15.0167,
+      "mad": 0.0145
+    }
+  },
+  "sed_fit_2bb": {
+    "T_star_K": 3233.0,
+    "T_dust_K": 179.8,
+    "f_IR_bol": 0.01178,
+    "f_IR_pct": 1.178,
+    "chi2": 191.55,
+    "n_bands": 7,
+    "a_star": 1334.9005453866848,
+    "a_dust": 1643169.886127462
+  },
+  "cutout_bytes": {
+    "optical_webp": 20332,
+    "w3_webp": 3960,
+    "optical_ps1_webp": 33640
+  },
+  "literature_shield_2026_12_10": {
+    "1692783985883621376": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    },
+    "J120432.28+763304.8": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    },
+    "120432.28+763304": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    }
+  },
+  "ancillary_verified": {
+    "dist_pc": 133.61
+  },
+  "zero_error_catalog_audit": {
+    "vizier": {
+      "CottenSong2016": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "Patel2014_WISE_Debris": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "McDonald2012_IRexcess": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "Suazo2024_Hephaistos": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "B_vsx_Variables": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      }
+    },
+    "gaia_dr4": {
+      "gaiadr4.bh_two_body_orbit": {
+        "status": "CLEAR",
+        "detail": 0
+      },
+      "gaiadr4.nss_two_body_orbit": {
+        "status": "CLEAR",
+        "detail": 0
+      },
+      "gaiadr3.nss_two_body_orbit": {
+        "status": "CLEAR",
+        "detail": 0
+      },
+      "gaiadr4.gaia_exoplanet_candidates": {
+        "status": "CLEAR",
+        "detail": 0
+      }
+    }
+  },
+  "phase2_verified": {
+    "rank": 5,
+    "sid": "1692783985883621376",
+    "ra": 181.134115,
+    "dec": 76.551309,
+    "b_deg": 40.25,
+    "dist_pc": 133.61,
+    "G_mag": 14.75,
+    "bp_rp": 2.4,
+    "ruwe": 1.066,
+    "rv_kms": -27.91,
+    "v_tan_kms": 27.9,
+    "UVW_kms": [
+      -6.6,
+      -36.7,
+      -13.0
+    ],
+    "gaia_var_class": "SOLARLIKE",
+    "T_star_K": 3233.0,
+    "T_dust_K": 181.4,
+    "gamma_bol": 0.01202,
+    "L_star_Lsun": 0.0363,
+    "R_eq_AU": 0.449,
+    "w1": 11.086,
+    "w2": 10.99,
+    "w3": 10.099,
+    "w4": 8.118,
+    "w3snr": 24.3,
+    "w4snr": 7.1,
+    "nw_visits": 20,
+    "nw_w1_rms": 0.0048,
+    "nw_w2_rms": 0.0111,
+    "nw_w1_range": 0.014,
+    "nw_w2_range": 0.041,
+    "nw_w1w2_min": 0.067,
+    "nw_w1w2_max": 0.1,
+    "n_ztf_pts": 23,
+    "ztf_rms": 0.019,
+    "ztf_range_98_2": 0.0763,
+    "ztf_dg_dr_slope": null,
+    "ztf_n_deep_dips": 0,
+    "r_ztf_neowise_mag": null,
+    "simbad_15arcsec": "NONE_WITHIN_15ARCSEC"
+  }
+}
