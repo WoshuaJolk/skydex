@@ -1,9 +1,9 @@
 ---
 id: lost-icy-28
-name: "28 faint icy worlds, picked up again in Rubin's alerts"
-batch_count: 28
-short_description: "28 faint icy worlds had poorly known paths. Unnamed Rubin alerts from 2026 pin them down."
-claim: "Unnamed public Rubin alerts from 2026 likely belong to 28 distant icy bodies that Rubin found in 2025, on three or four nights each, and tighten their orbits (candidate joins). DECam images from August 2024 show 2025 NQ190 where its new orbit puts it."
+name: "28 faint icy worlds, picked up again in Rubin's alerts, plus ten more"
+batch_count: 38
+short_description: "28 faint icy worlds, picked up again in Rubin's alerts. Ten more rest on fewer alerts and older pictures."
+claim: "Unnamed public Rubin alerts from 2026 likely belong to 28 distant icy bodies that Rubin found in 2025, on three or four nights each, and tighten their orbits (candidate joins). DECam images from 2021 to 2025 show ten of the 28 where the new orbits put them. Ten more bodies likely match alerts on two nights each, and two separate analyses see them in older DECam images at the places foretold."
 claim_type: recovery
 kind: trans-Neptunian object recoveries
 uat:
@@ -27,12 +27,12 @@ images:
   crosshair: false
   fov_arcsec: 24.5
   figure: "findings/assets/lost-icy-28/figure.webp"
-  figure_caption: "Grey: orbits allowed by the 2025 positions. Blue: with the 2026 alerts. Right: 2025 NQ190 in August 2024."
+  figure_caption: "Grey: orbits allowed by the 2025 positions. Blue: with the 2026 alerts. Right: ten more bodies, and all 20 in older pictures."
 coords:
   ra_deg: 326.971507
   dec_deg: -20.426595
   epoch_mjd: 60535.067156
-identifiers: ["2025 NQ190", "2025 OF343", "2025 NP191", "2025 OU342", "2025 NB551", "2025 OV343", "2025 ON697", "2025 NZ561", "2025 ML399", "2025 OS737", "2025 OL343", "2025 OJ737", "2025 NB552", "2025 OC737", "2025 MA402", "2025 OA737", "2025 OC345", "2025 NE561", "2025 OR737", "2025 MH397", "2025 NG551", "2025 OE344", "2025 NH549", "2025 NN497", "2025 OE736", "2025 NY546", "2025 NU547", "2025 NT546"]
+identifiers: ["2025 NQ190", "2025 OF343", "2025 NP191", "2025 OU342", "2025 NB551", "2025 OV343", "2025 ON697", "2025 NZ561", "2025 ML399", "2025 OS737", "2025 OL343", "2025 OJ737", "2025 NB552", "2025 OC737", "2025 MA402", "2025 OA737", "2025 OC345", "2025 NE561", "2025 OR737", "2025 MH397", "2025 NG551", "2025 OE344", "2025 NH549", "2025 NN497", "2025 OE736", "2025 NY546", "2025 NU547", "2025 NT546", "2025 OQ697", "2025 NF190", "2025 NH559", "2025 OB742", "2025 NN189", "2025 OF344", "2025 NL551", "2025 NE191", "2025 OS736", "2025 NS558"]
 summary_rows:
   - label: Bodies
     value: "28 of 225 tried"
@@ -40,12 +40,15 @@ summary_rows:
   - label: Expected false joins
     value: "under 0.05"
     dim: "Among the 28 together, from alerts placed at random spots"
-  - label: 2025 NQ190
-    value: "47.8 au on average"
-    dim: "Closest 41.8 au. Seen on three nights in 2024 (27 sigma together)."
+  - label: Seen in older pictures
+    value: "10 of 28"
+    dim: "DECam, 2021 to 2025. Six gave no verdict and twelve were not tried."
+  - label: Ten more bodies
+    value: "two alert nights each"
+    dim: "All ten seen in older pictures by two separate analyses. Listed apart."
   - label: Most distant
     value: "2025 OF343, 115 au"
-    dim: "113.9 to 116.3 au. Rests on Rubin's alerts alone."
+    dim: "113.9 to 116.3 au. Its picture test gave no verdict."
 viewer_data:
   orbits_file: "findings/code/lost-icy-28/catalog.csv"
   obs_jd: 2460535.567
@@ -62,84 +65,93 @@ reproduce:
   command: "python3 findings/code/lost-icy-28/refit.py"
   files:
     - path: findings/code/lost-icy-28/refit.py
-      label: "Refits all 28 orbits offline and prints the table"
+      label: "Refits the 28 and the ten offline, then 19 with their picture positions, and prints the tables"
+    - path: findings/code/lost-icy-28/table.md
+      label: "The full tables of the 28 and the ten, easy to read"
     - path: findings/code/lost-icy-28/catalog.csv
       label: "Orbits before and after, with every test result"
     - path: findings/code/lost-icy-28/positions.csv
-      label: "Rubin's 2025 positions and the 90 alerts used, with the errors used in the fit"
+      label: "Rubin's 2025 positions and the 110 alerts used, with the errors used in the fit"
+    - path: findings/code/lost-icy-28/pictures.csv
+      label: "The 78 positions measured in older DECam pictures"
   data_inputs: "Positions from the Minor Planet Center (station X05). Alerts from the public ALeRCE copy, to 26 December 2026."
 credit:
-  observed_by: "NSF-DOE Vera C. Rubin Observatory discovered all 28 bodies and made every detection used in the orbits. The 2024 images are from DECam on the Blanco telescope at Cerro Tololo, program 2024A-755342 (PI Shen)."
-  measured_by: "Rubin Observatory (alert and 2025 positions). Joins, orbits and the 2024 image test: Harvey Yorke, with AI agents."
+  observed_by: "NSF-DOE Vera C. Rubin Observatory discovered all 38 bodies and made every detection used in the orbits. The older images are from DECam on the Blanco telescope at Cerro Tololo, programs 2024B-893855 (Brout), 2023A-237157 (Clocchiatti, Luhman, Shen), 2019A-0308 (DellAntonio), 2019A-0305 (Drlica-Wagner), 2023B-809270, 2025A-587063 (Kleyna), 2024B-763968 (Narayan, Rest, Nugent, Brout), 2014B-0404 (Schlegel), 2024A-755342 (Shen), 2021B-0332 (Sheppard), 2019A-0337 (Trilling). Leaders as named in the image headers."
+  measured_by: "Rubin Observatory (alert and 2025 positions). Joins, orbits and the positions in older images: Harvey Yorke, with AI agents."
   found_by: "The bodies: Rubin Observatory. The joins: Harvey Yorke. The approach follows G. Cerati, E. Alfaro, A. Sibilev, A. Le Calloch, D. Jimenez Alba and nnnvs, who traced many other Rubin bodies first."
 data:
   survey: "Rubin public alerts through the ALeRCE broker, Minor Planet Center, DECam through the NOIRLab Astro Data Archive"
   release: "Alerts of 24 October 2025 to 26 December 2026"
   usage_rules: "Public data only. The alerts are Rubin's to report."
 known_check:
-  date: "2026-12-28"
+  date: "2027-01-01"
   sources: ["Minor Planet Center", "Skydex pull requests since 1 December 2026", "GitHub", "Cerati (arXiv:2611.38833)", "Lists by Alfaro and Sibilev (rubin.community 13100)", "Jimenez Alba (rubin-fink-146-tno-recoveries)"]
-  result: "None of the 28 joins was on these lists. A. Le Calloch's list from a search of the whole sky is private and may hold some or many of them. We do not claim to be first."
+  result: "None of the 28 joins was on these lists on 28 December, and none of the ten on 29 December. On 1 January 2027 the Minor Planet Center still held only Rubin's 2025 positions for all 38. A. Le Calloch's list from a search of the whole sky is private and may hold some or many of them. We do not claim to be first."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
 
-In 2025 the Rubin Observatory in Chile found many small icy worlds in the far Solar System, most of them beyond Neptune. It watched some for two months or less, too short to know their paths. Rubin seems to have caught 28 of them again in 2026 without putting a name to them. Joining those sightings shows where they are going.
+In 2025 the Rubin Observatory found many small icy worlds in the far Solar System, but watched some too briefly to know their paths. Rubin seems to have caught 28 of them again in 2026 without naming them, and ten also turn up in older pictures from another telescope. Ten more were caught on only two nights, but older pictures show them too.
 
 ## Introduction
 
-Rubin publishes an alert whenever something on the sky changes. An alert stays unnamed when no known orbit points to it. Others have already traced many Rubin bodies this way, so we set out to look at bodies missing from their public lists.
+Rubin sends an alert whenever something on the sky changes. An alert stays unnamed when no known orbit points to it. Others have traced many Rubin bodies this way, so we looked for ones missing from their public lists.
 
 ## Methods
 
-For 225 bodies we worked out every place the 2025 positions allow, then looked there for unnamed alerts of the right brightness that fit one orbit. The list and rules were fixed first. Where we could, we kept one night back and predicted it. The same search found 20 of 20 bodies already traced by Cerati. On 54,000 shifted patches of sky it found nothing.
+For 225 bodies we searched every place the 2025 positions allow for unnamed alerts that fit one orbit. The same search found 20 of 20 bodies already traced by Cerati, and nothing on 54,000 shifted patches of sky. We then predicted where the 28 should be in older DECam pictures. Our first picture test failed its own checks for seven of eight bodies. We built a second and fixed its rules before looking.
 
 ## Results
 
-The 90 alerts fit 28 bodies, on three or four nights each. For 12 of them the 2025 positions set no upper limit on the average distance. The kept night showed the body for 21 of the 28. We then checked every orbit with separate code, dropping each night in turn, and all 28 held. Eight other matches turned out to be known already and are left out.
+The 90 alerts fit 28 bodies ([full tables](https://github.com/macrogrants/skydex/blob/main/findings/code/lost-icy-28/table.md)). Nine bodies passed the second test's checks, and all nine were seen. With 2025 NQ190 from the first test, that makes ten.
 
-**2025 NQ190** had an outside test. DECam images from August 2024 show it on three nights, about 0.1″ from the prediction. The 2025 positions alone left an error of about 90″.
+Average distance in au, 95% ranges:
 
-| Body | Average distance before, au | Average distance now, au | Closest, au | Nights | Night kept back | Chance of a false match |
-|---|---|---|---|---:|---|---|
-| 2025 NQ190 | 47.3 to 65.3 | **47.8** (47.8 to 47.9) | 41.8 | 3 | no alert | under 1 in a million |
-| 2025 OF343 | 76.7 to no limit | **115.1** (113.9 to 116.3) | 39.7 | 3 | no alert | under 1 in a million |
-| 2025 NP191 | 75.2 to 112.7 | **95.6** (95.1 to 96.0) | 35.1 | 4 | seen, 0.1″ off | under 1 in a million |
-| 2025 OU342 | 75.8 to 146.0 | **94.4** (94.3 to 94.6) | 24.7 | 3 | seen, under 0.1″ off | 1 in 70,000 |
-| 2025 NB551 | 55.8 to no limit | **64.4** (64.1 to 64.7) | 35.3 | 3 | seen, 1.9″ off | 1 in 60,000 |
-| 2025 OV343 | 54.9 to 71.9 | **59.1** (59.0 to 59.2) | 36.5 | 3 | seen, 3.5″ off | under 1 in a million |
-| 2025 ON697 | 45.8 to 137.8 | **55.4** (55.2 to 55.5) | 31.2 | 3 | seen, 1.9″ off | 1 in 200,000 |
-| 2025 NZ561 | 48.1 to 61.6 | **48.3** (48.2 to 48.4) | 38.1 | 3 | seen, 0.2″ off | 1 in 500,000 |
-| 2025 ML399 | 46.3 to 56.1 | **47.2** (47.0 to 47.3) | 36.8 | 3 | no alert | under 1 in a million |
-| 2025 OS737 | 47.1 to no limit | **46.3** (46.3 to 46.3) | 41.0 | 4 | seen, 0.1″ off | under 1 in a million |
-| 2025 OL343 | 45.1 to no limit | **46.0** (46.0 to 46.0) | 41.5 | 4 | seen, 0.2″ off | under 1 in a million |
-| 2025 OJ737 | 42.5 to 98.8 | **45.6** (45.6 to 45.6) | 42.2 | 4 | seen, 0.6″ off | under 1 in a million |
-| 2025 NB552 | 43.6 to no limit | **44.2** (44.2 to 44.3) | 37.9 | 4 | seen, 0.1″ off | under 1 in a million |
-| 2025 OC737 | 42.6 to 66.3 | **43.9** (43.9 to 43.9) | 41.0 | 3 | seen, 3.8″ off | 1 in 400,000 |
-| 2025 MA402 | 43.6 to 51.5 | **43.8** (43.8 to 43.9) | 42.0 | 3 | no alert | under 1 in a million |
-| 2025 OA737 | 43.6 to no limit | **43.8** (43.8 to 43.8) | 40.9 | 3 | seen, 0.1″ off | 1 in 30,000 |
-| 2025 OC345 | 43.6 to no limit | **43.7** (43.7 to 43.8) | 39.7 | 3 | no alert | under 1 in a million |
-| 2025 NE561 | 42.6 to 51.4 | **43.7** (43.6 to 43.7) | 38.5 | 3 | seen, 0.3″ off | 1 in 600,000 |
-| 2025 OR737 | 44.6 to no limit | **43.5** (43.5 to 43.6) | 37.0 | 4 | seen, 0.9″ off | under 1 in a million |
-| 2025 MH397 | 44.5 to no limit | **43.3** (43.3 to 43.4) | 42.7 | 3 | no alert | under 1 in a million |
-| 2025 NG551 | 42.7 to no limit | **43.1** (43.1 to 43.1) | 42.1 | 3 | seen, 1.1″ off | 1 in 10,000 |
-| 2025 OE344 | 40.9 to no limit | **41.3** (41.2 to 41.3) | 36.0 | 3 | seen, 0.3″ off | 1 in 40,000 |
-| 2025 NH549 | 38.8 to no limit | **39.5** (39.4 to 39.5) | 37.0 | 3 | seen, 0.2″ off | 1 in 9,000 |
-| 2025 NN497 | 32.3 to 57.0 | **39.3** (39.1 to 39.5) | 29.6 | 3 | seen, 0.1″ off | 1 in 4,000 |
-| 2025 OE736 | 36.9 to 47.3 | **37.9** (37.9 to 37.9) | 37.4 | 3 | seen, 8.9″ off | 1 in 30,000 |
-| 2025 NY546 | 35.6 to 47.5 | **36.5** (36.5 to 36.5) | 31.1 | 3 | no alert | under 1 in a million |
-| 2025 NU547 | 36.0 to 40.6 | **36.4** (36.3 to 36.5) | 30.5 | 3 | seen, 0.1″ off | 1 in 400,000 |
-| 2025 NT546 | 29.8 to 99.1 | **30.1** (30.1 to 30.2) | 28.9 | 3 | seen, 0.1″ off | 1 in 100,000 |
+| 2025 | With alerts | Plus pictures | Years | Signal |
+|---|---|---|---|---:|
+| NQ190 | 47.84 to 47.86 | not refitted | 2024 | 27σ |
+| NP191 | 95.11 to 96.01 | 95.85 to 95.92 | 2021-2024 | 18σ |
+| OU342 | 94.25 to 94.55 | 94.33 to 94.39 | 2024 | 18σ |
+| OS737 | 46.26 to 46.33 | 46.31 to 46.32 | 2021-2024 | 9σ |
+| OL343 | 45.96 to 46.01 | 45.96 to 45.99 | 2024-2025 | 7σ |
+| OJ737 | 45.55 to 45.58 | 45.56 to 45.58 | 2021-2024 | 9σ |
+| OC737 | 43.91 to 43.94 | 43.91 to 43.91 | 2021-2024 | 15σ |
+| OC345 | 43.72 to 43.77 | 43.74 to 43.75 | 2021-2025 | 12σ |
+| OR737 | 43.48 to 43.62 | 43.53 to 43.55 | 2023-2024 | 9σ |
+| MH397 | 43.26 to 43.38 | 43.27 to 43.30 | 2024 | 20σ |
 
-*Ranges are 95%. "No limit" means the 2025 positions allowed any size. "Chance" is for one body and the alerts found in the search. It is worked out from how crowded the alerts are and is on the hopeful side. Our separate check gives a looser figure, under 0.05 false joins among all 28. "No alert" does not count against a body. Where the kept night missed by more than 1″, the prediction itself was uncertain by 3 to 7″.*
+![Orbits and older pictures](findings/assets/lost-icy-28/figure.webp)
 
-![Orbit ranges before and after, and 2025 NQ190 in August 2024](findings/assets/lost-icy-28/figure.webp)
+A second AI agent measured the nine again, blind and with its own code. It picked all nine real tracks, passed none of 36 decoys, and found no fixed source or known asteroid under a frame that counted. 2025 NQ190 rests on the first test alone, so it has no new orbit.
+
+### Ten more bodies
+
+The search also matched 37 bodies to alerts on only two nights. That alone is thin, so we looked for them in older DECam pictures, with the same rules. Twelve passed the checks, and all were seen. A second AI agent tested the twelve blind and agrees on ten. These ten are seen in older pictures at the places foretold, by two separate analyses. Both analyses expect about 0.05 false among twelve.
+
+| 2025 | With alerts | Plus pictures | Years | Signal |
+|---|---|---|---|---:|
+| OQ697 | 59.61 to 65.36 | 61.94 to 62.22 | 2023-2024 | 12σ |
+| NF190 | 53.36 to 54.10 | 53.69 to 53.72 | 2023 | 8σ |
+| NH559 | 46.68 to 47.30 | 47.28 to 47.36 | 2024 | 10σ |
+| OB742 | 45.30 to 46.51 | 45.73 to 45.75 | 2024 | 14σ |
+| NN189 | 45.08 to 45.52 | 45.22 to 45.24 | 2024 | 20σ |
+| OF344 | 44.66 to 45.34 | 44.71 to 44.73 | 2024 | 10σ |
+| NL551 | 43.25 to 43.86 | 43.40 to 43.45 | 2024 | 16σ |
+| NE191 | 42.93 to 43.03 | 42.96 to 42.97 | 2023 | 10σ |
+| OS736 | 41.06 to 41.41 | 41.07 to 41.08 | 2024 | 17σ |
+| NS558 | 36.28 to 36.30 | 36.29 to 36.30 | 2023-2025 | 13σ |
+
+NF190 is seen in two frames only, and NE191 clearly on two nights. The first analysis scored OB742 twice, the repeat ordered after the first score was known. The second passed it first time. The positions are the first analysis's, and the second agrees within 0.42″.
+
+2025 OG345 and 2025 OU736 were seen by one analysis. A second found the same dots, but its own safety test did not allow a verdict, so they are not counted. Of the other 25, 13 had pictures too shallow and 12 could not be tried. None was looked for and missed.
 
 ## Discussion
 
-These are likely joins, not confirmed orbits, and the Minor Planet Center has not accepted them. Rubin made every detection behind the orbits, and the alerts are Rubin's to report. We planned the outside image test for eight bodies. Seven failed our checks with artificial objects or empty sky, so only 2025 NQ190 was tested.
+These are likely joins, not confirmed orbits. The Minor Planet Center has not accepted them, and the alerts are Rubin's to report. Among the 28, two need care. OS737 has one strong night, with weaker support on two. MH397 is on one track over three nights, but 1.7 to 1.9 times brighter than predicted.
 
-Another 37 bodies match alerts on just two nights. We expect 0.1 to 0.3 false matches among them, so we do not list them. The same kind of search also supports orbits for 2025 NH561 and 2025 NX560, which we are handling separately.
+For six more the picture test gave no verdict, and twelve were not tried. 2025 NH561 and NX560 are handled separately.
 
-New Rubin observations in 2027 will settle most of these joins.
+## Corrections
+
+1 January 2027. Nine more of the 28 are seen in older pictures. The page had tested only 2025 NQ190. Added ten bodies with two nights of alerts. The orbits of the 28 from alerts are unchanged. The full table is now attached.

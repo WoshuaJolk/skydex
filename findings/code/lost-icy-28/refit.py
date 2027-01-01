@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Refit the 28 orbits from the two attached CSV files. Needs numpy only. Works offline.
+"""Refit the 28 orbits, and the ten that joined on two nights only, from the attached CSV files. Needs numpy only. Works offline.
 
 positions.csv holds Rubin's 2025 positions (from the Minor Planet Center) and Rubin's
 public alerts, with the place of the telescope at each moment (barycentric, ICRS, au).
 Each body moves on a Kepler orbit about the Solar System's centre of mass. Over this
 short time the pull of single planets shifts it by far less than the measuring errors.
-Prints the main table and the difference from catalog.csv."""
+pictures.csv holds the places measured in older DECam pictures for nine of the 28 and for
+the ten.
+Prints both tables, the 19 orbits again with the pictures, and the differences
+from catalog.csv."""
 import csv, os
 import numpy as np
 
@@ -59,7 +62,7 @@ def fit(rows, start):
         else:
             lam *= 10
             if lam > 1e10: break
-    return p, r @ r
+    return p, r @ r, np.linalg.inv(N / np.outer(np.sqrt(np.diag(N)), np.sqrt(np.diag(N)))) / np.outer(np.sqrt(np.diag(N)), np.sqrt(np.diag(N))) * np.outer(h, h)
 
 
 def shape(p):
@@ -84,8 +87,21 @@ if __name__ == '__main__':
     print('Average distance and closest approach in au, about the centre of mass.')
     print('%-12s %-17s %-23s %-7s %-6s %-6s %-14s %-8s %s' % ('body', 'average before', 'average now', 'closest', 'alerts', 'nights', 'held night', 'chance', 'refit here'))
     worst = 0
-    for c in cat:
+    for n, c in enumerate(cat):
+        if n and c['group'] != cat[n - 1]['group']: print('Ten more, joined to alerts on two nights only:')
         rows = [r for r in pos if r['body'] == c['body']]; best = min((fit(rows, rough(c, o)) for o in (-.03, .03)), key=lambda z: z[1]); a, q = shape(best[0]); d = abs(a - float(c['a_au'])); worst = max(worst, d / a)
         assert sum(r['source'] == 'Rubin alert' for r in rows) == int(c['n_alerts'])
         print('%-12s %-17s %-23s %-7.1f %-6s %-6s %-14s %-8s %.1f, %.1f' % (c['body'], c['a_before_low_au'] + ' to ' + c['a_before_high_au'], '%.1f (%.1f to %.1f)' % tuple(float(c[k]) for k in ('a_au', 'a_low_au', 'a_high_au')), float(c['q_au']), c['n_alerts'], c['n_alert_nights'], ('met, %.2f"' % float(c['held_miss_arcsec'])) if c['held_night'] == 'met' else c['held_night'], c['chance'], a, q))
-    print('%d bodies, %d alerts. Largest difference between this refit and the catalogue: %.2f percent of the average distance.' % (len(cat), sum(int(c['n_alerts']) for c in cat), 100 * worst))
+    print('%d and %d bodies, %d alerts. Largest difference between this refit and the catalogue: %.2f percent of the average distance.' % (sum(c['group'] == 'main 28' for c in cat), sum(c['group'] != 'main 28' for c in cat), sum(int(c['n_alerts']) for c in cat), 100 * worst))
+
+    pic = list(csv.DictReader(open(os.path.join(HERE, 'pictures.csv')))); rng = np.random.default_rng(1); worst = 0
+    print('\nWith the places from older pictures (95 percent ranges worked out here):')
+    print('%-12s %-7s %-24s %-24s %s' % ('body', 'places', 'average distance', 'closest approach', 'chi square, alerts only and with pictures'))
+    for c in cat:
+        new = [r for r in pic if r['body'] == c['body']]
+        if not new: continue
+        old = [r for r in pos if r['body'] == c['body']]; f0 = min((fit(old, rough(c, o)) for o in (-.03, .03)), key=lambda z: z[1]); f1 = fit(old + new, dict(x=f0[0][:3], v=f0[0][3:], epoch=float(c['epoch_jd_tdb'])))
+        E = np.array([shape(p) for p in rng.multivariate_normal(f1[0], f1[2], 2000)]); lo, mid, hi = np.percentile(E, [2.5, 50, 97.5], axis=0); d = abs(mid[0] - float(c['a_pictures_au'])) / mid[0]; worst = max(worst, d)
+        print('%-12s %-7d %-24s %-24s %.1f for %d, %.1f for %d' % (c['body'], len(new), '%.2f (%.2f to %.2f)' % (mid[0], lo[0], hi[0]), '%.2f (%.2f to %.2f)' % (mid[1], lo[1], hi[1]), f0[1], 2 * len(old) - 6, f1[1], 2 * (len(old) + len(new)) - 6))
+    print('Largest difference from the catalogue, with pictures: %.3f percent.' % (100 * worst))
+
