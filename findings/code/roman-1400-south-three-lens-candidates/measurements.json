@@ -1,0 +1,866 @@
+{
+ "description": "Three strong-lens candidates in Roman program 1400 images. Pairs are [value, 1-sigma error]. xy are arcsec from the galaxy along detector pixel columns and rows, not east and north.",
+ "model": "singular isothermal ellipsoid with external shear and one elliptical Sersic source; circularized Einstein radius",
+ "bic_note": "difference of BIC: alternative minus lens; positive favors the lens",
+ "cosmology": {
+  "type": "flat LambdaCDM",
+  "H0_km_s_Mpc": 70.0,
+  "omega_m": 0.3
+ },
+ "search": {
+  "coadds_processed": 85,
+  "area_deg2": 0.4888,
+  "galaxies_screened": 6841,
+  "galaxies_scored": 6516,
+  "flagged": 64,
+  "kept_after_visual_review": 7,
+  "modeled": 4,
+  "injection_recovery": {
+   "22.0": {
+    "recovered": 351,
+    "injected": 504
+   },
+   "23.0": {
+    "recovered": 220,
+    "injected": 504
+   }
+  },
+  "control_false_positives": {
+   "k": 1,
+   "n": 267
+  },
+  "exposures_required_by_preset_rule": 4
+ },
+ "modeled_but_rejected": {
+  "des_coadd_object_id": "1241411128",
+  "delta_bic_best_unlensed_minus_lens": -69.91073,
+  "shear_at_limit": 0.2500252
+ },
+ "lens_catalogue_rows_searched": 74397,
+ "candidates_csv_sha256": "ea516bdcb33dbfaae2e150d727d0209fcf11f24979d65ac4b75bb150ab8287b0",
+ "candidates": [
+  {
+   "name": "J020307.6-224359",
+   "des_coadd_object_id": "1230039965",
+   "ra_deg": 30.78167,
+   "dec_deg": -22.73295,
+   "band": "F158",
+   "level3_image": "r01400_p_v01142047001016_031m24x55y70_f158",
+   "n_exposures": 2,
+   "des_mag_auto": {
+    "g": 20.97746,
+    "r": 19.60128,
+    "i": 18.98115,
+    "z": 18.64131,
+    "y": 18.50298
+   },
+   "arc": {
+    "radius_arcsec": 1.2016,
+    "span_deg": 149.758,
+    "mag_ab": 21.68679
+   },
+   "counter_feature_from_search": {
+    "radius_arcsec": 1.595564,
+    "snr": 17.6271
+   },
+   "counter_feature_from_model": {
+    "radius_arcsec": 1.581754
+   },
+   "lens_model": {
+    "theta_e_arcsec": [
+     1.314703,
+     0.01006612
+    ],
+    "axis_ratio": [
+     0.7759521,
+     0.0655585
+    ],
+    "shear": [
+     0.04703599,
+     0.01944438
+    ],
+    "magnification": [
+     15.41485,
+     1.535082
+    ],
+    "mass_light_offset_arcsec": 0.009433041,
+    "mass_light_angle_deg": 4.929185,
+    "light_axis_ratio": 0.7279655,
+    "chi2_red": 0.6874343,
+    "reading": "lens preferred"
+   },
+   "bic": {
+    "lens_with_shear": 655.4041,
+    "lens_without_shear": 645.8654,
+    "smooth_galaxy": 1389.735,
+    "galaxy_plus_arc": 935.9425,
+    "galaxy_plus_arc_plus_companion": 755.1856,
+    "galaxy_plus_two_arcs": 756.2404
+   },
+   "joint_fit": {
+    "note": "the counter-image was part of this fit, so agreement is not a prediction",
+    "counter_offset_arcsec": 0.00556182,
+    "counter_offset_err_arcsec": 0.02982507,
+    "counter_scale": [
+     0.9772512,
+     0.06298833
+    ]
+   },
+   "blind_arc_only": {
+    "n_pixels": 3040,
+    "predicted_xy_arcsec": [
+     -1.518464,
+     -0.1195851
+    ],
+    "observed_xy_arcsec": [
+     -1.582727,
+     0.03874082
+    ],
+    "matched_shift_arcsec": 0.1116851,
+    "scatter_68_arcsec": 0.1705322,
+    "p_position": 0.3986711,
+    "flux_ratio_predicted": 0.3918189,
+    "flux_ratio_68": [
+     0.3473853,
+     0.429941
+    ],
+    "flux_ratio_95": [
+     0.3005158,
+     0.4709413
+    ],
+    "flux_ratio_observed": [
+     0.3195039,
+     0.0231201
+    ],
+    "p_flux": 0.1788079,
+    "outcome": "consistent at 95 percent, not at 68"
+   },
+   "separate_detectors": {
+    "half_a": {
+     "detectors": [
+      "WFI01"
+     ],
+     "exposures": [
+      "r0140001142047001016_0001_wfi01_f158"
+     ],
+     "whole": [
+      1.062537,
+      0.03502851
+     ],
+     "arc": [
+      1.079937,
+      0.04004694
+     ],
+     "counter": [
+      1.001637,
+      0.07381058
+     ]
+    },
+    "half_b": {
+     "detectors": [
+      "WFI06"
+     ],
+     "exposures": [
+      "r0140001142047001016_0003_wfi06_f158"
+     ],
+     "whole": [
+      1.022346,
+      0.03420891
+     ],
+     "arc": [
+      1.037027,
+      0.03618836
+     ],
+     "counter": [
+      0.9723511,
+      0.07307615
+     ]
+    }
+   },
+   "decam_arc_bluer_sigma": {
+    "nominal": 4.387486,
+    "all_checks": {
+     "both_+x": 4.4476,
+     "lens_+x": 5.605224,
+     "arc_+x": 3.634308,
+     "both_-x": 4.417486,
+     "lens_-x": 4.068614,
+     "arc_-x": 5.089825,
+     "both_+y": 4.325772,
+     "lens_+y": 4.538762,
+     "arc_+y": 4.158599,
+     "both_-y": 4.496699,
+     "lens_-y": 4.552238,
+     "arc_-y": 4.644856,
+     "background_arc_radius": 8.544059,
+     "background_sky_annulus": 4.387138
+    },
+    "failed_checks": {
+     "both_+x": [
+      "arc not detected"
+     ]
+    },
+    "robust": false
+   },
+   "illustrative_masses": [
+    {
+     "z_l": 0.15,
+     "z_s": 1.2,
+     "mass_msun": 137032800000.0,
+     "sigma_km_s": 233.6239
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 1.8,
+     "mass_msun": 131125200000.0,
+     "sigma_km_s": 228.5326
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 2.5,
+     "mass_msun": 128082300000.0,
+     "sigma_km_s": 225.8653
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.2,
+     "mass_msun": 285656700000.0,
+     "sigma_km_s": 258.4187
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.8,
+     "mass_msun": 258239900000.0,
+     "sigma_km_s": 245.7047
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 2.5,
+     "mass_msun": 245267400000.0,
+     "sigma_km_s": 239.4538
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.2,
+     "mass_msun": 400205600000.0,
+     "sigma_km_s": 278.5016
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.8,
+     "mass_msun": 344950300000.0,
+     "sigma_km_s": 258.5618
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 2.5,
+     "mass_msun": 320560400000.0,
+     "sigma_km_s": 249.2534
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.2,
+     "mass_msun": 536422900000.0,
+     "sigma_km_s": 302.5038
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.8,
+     "mass_msun": 436101800000.0,
+     "sigma_km_s": 272.754
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 2.5,
+     "mass_msun": 395356000000.0,
+     "sigma_km_s": 259.6996
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.2,
+     "mass_msun": 707395000000.0,
+     "sigma_km_s": 331.9374
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.8,
+     "mass_msun": 534453900000.0,
+     "sigma_km_s": 288.5229
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 2.5,
+     "mass_msun": 470998900000.0,
+     "sigma_km_s": 270.8539
+    }
+   ],
+   "prior_art": {
+    "nearest_published_lens_candidate_arcsec": 189.5389,
+    "gonzalez2026_table5_nearest_arcsec": 0.0503228,
+    "gonzalez2026_table5_entry": {
+     "name": "DESJ020307-224358",
+     "vit_score": 0.956202,
+     "space_warps_score": 1.64813e-07,
+     "ensemble_score": 0.0,
+     "in_expert_table4": false
+    },
+    "ned_within_15_arcsec": [
+     "WISEA J020307.61-224358.2 (G)"
+    ],
+    "simbad_within_15_arcsec": 0
+   }
+  },
+  {
+   "name": "J020310.0-224608",
+   "des_coadd_object_id": "1230043382",
+   "ra_deg": 30.79187,
+   "dec_deg": -22.76887,
+   "band": "F158",
+   "level3_image": "r01400_p_v01142047001016_031m24x55y70_f158",
+   "n_exposures": 3,
+   "des_mag_auto": {
+    "g": 20.00334,
+    "r": 18.61707,
+    "i": 18.12838,
+    "z": 17.80718,
+    "y": 17.67091
+   },
+   "arc": {
+    "radius_arcsec": 1.352182,
+    "span_deg": 74.61711,
+    "mag_ab": 21.11999
+   },
+   "counter_feature_from_search": null,
+   "counter_feature_from_model": {
+    "radius_arcsec": 0.4786572
+   },
+   "lens_model": {
+    "theta_e_arcsec": [
+     1.007418,
+     0.03166648
+    ],
+    "axis_ratio": [
+     0.6031081,
+     0.1090136
+    ],
+    "shear": [
+     0.0452181,
+     0.03821271
+    ],
+    "magnification": [
+     4.975745,
+     0.9613
+    ],
+    "mass_light_offset_arcsec": 0.03293909,
+    "mass_light_angle_deg": 5.638962,
+    "light_axis_ratio": 0.5517201,
+    "chi2_red": 0.5690227,
+    "reading": "lens allowed, not required"
+   },
+   "bic": {
+    "lens_with_shear": 465.3802,
+    "lens_without_shear": 451.9164,
+    "smooth_galaxy": 1425.199,
+    "galaxy_plus_arc": 452.5665,
+    "galaxy_plus_arc_plus_companion": 493.61,
+    "galaxy_plus_two_arcs": 482.0412
+   },
+   "joint_fit": {
+    "note": "the counter-image was part of this fit, so agreement is not a prediction",
+    "counter_offset_arcsec": 0.009818034,
+    "counter_offset_err_arcsec": 0.04688999,
+    "counter_scale": [
+     1.03107,
+     0.1962149
+    ]
+   },
+   "blind_arc_only": {
+    "n_pixels": 3481,
+    "predicted_xy_arcsec": [
+     0.0120658,
+     -0.4198805
+    ],
+    "observed_xy_arcsec": [
+     -0.09436239,
+     -0.4927152
+    ],
+    "matched_shift_arcsec": 0.1017178,
+    "scatter_68_arcsec": 0.1296536,
+    "p_position": 0.6445183,
+    "flux_ratio_predicted": 0.1162048,
+    "flux_ratio_68": [
+     0.07491819,
+     0.1468542
+    ],
+    "flux_ratio_95": [
+     0.05609402,
+     0.2048981
+    ],
+    "flux_ratio_observed": [
+     0.1528647,
+     0.02943676
+    ],
+    "p_flux": 0.3708609,
+    "outcome": "no secure counter-image to test"
+   },
+   "separate_detectors": {
+    "half_a": {
+     "detectors": [
+      "WFI01"
+     ],
+     "exposures": [
+      "r0140001142047001016_0002_wfi01_f158"
+     ],
+     "whole": [
+      1.100421,
+      0.0335538
+     ],
+     "arc": [
+      1.102091,
+      0.03381073
+     ],
+     "counter": [
+      1.517481,
+      0.1880149
+     ]
+    },
+    "half_b": {
+     "detectors": [
+      "WFI06",
+      "WFI03"
+     ],
+     "exposures": [
+      "r0140001142047001016_0003_wfi06_f158",
+      "r0140001142047001017_0001_wfi03_f158"
+     ],
+     "whole": [
+      1.094032,
+      0.0283948
+     ],
+     "arc": [
+      1.091057,
+      0.02803655
+     ],
+     "counter": [
+      0.3627734,
+      0.1338703
+     ]
+    },
+    "separate_visit": {
+     "detectors": [
+      "WFI03"
+     ],
+     "exposures": [
+      "r0140001142047001017_0001_wfi03_f158"
+     ],
+     "whole": [
+      1.128256,
+      0.03427836
+     ],
+     "arc": [
+      1.123391,
+      0.03456096
+     ],
+     "counter": [
+      -0.03853287,
+      0.1898649
+     ]
+    }
+   },
+   "decam_arc_bluer_sigma": {
+    "nominal": 7.532304,
+    "all_checks": {
+     "both_+x": 7.443782,
+     "lens_+x": 7.534223,
+     "arc_+x": 7.479724,
+     "both_-x": 7.629107,
+     "lens_-x": 7.340688,
+     "arc_-x": 7.709958,
+     "both_+y": 7.377472,
+     "lens_+y": 7.591993,
+     "arc_+y": 7.50654,
+     "both_-y": 8.02517,
+     "lens_-y": 7.882863,
+     "arc_-y": 7.707764,
+     "background_arc_radius": 8.271923,
+     "background_sky_annulus": 7.568341
+    },
+    "failed_checks": {},
+    "robust": true
+   },
+   "illustrative_masses": [
+    {
+     "z_l": 0.15,
+     "z_s": 1.2,
+     "mass_msun": 80461650000.0,
+     "sigma_km_s": 204.5071
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 1.8,
+     "mass_msun": 76992860000.0,
+     "sigma_km_s": 200.0503
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 2.5,
+     "mass_msun": 75206150000.0,
+     "sigma_km_s": 197.7154
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.2,
+     "mass_msun": 167729200000.0,
+     "sigma_km_s": 226.2117
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.8,
+     "mass_msun": 151630900000.0,
+     "sigma_km_s": 215.0822
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 2.5,
+     "mass_msun": 144013800000.0,
+     "sigma_km_s": 209.6104
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.2,
+     "mass_msun": 234989000000.0,
+     "sigma_km_s": 243.7916
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.8,
+     "mass_msun": 202544700000.0,
+     "sigma_km_s": 226.3369
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 2.5,
+     "mass_msun": 188223600000.0,
+     "sigma_km_s": 218.1886
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.2,
+     "mass_msun": 314971700000.0,
+     "sigma_km_s": 264.8024
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.8,
+     "mass_msun": 256066100000.0,
+     "sigma_km_s": 238.7603
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 2.5,
+     "mass_msun": 232141400000.0,
+     "sigma_km_s": 227.3329
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.2,
+     "mass_msun": 415361500000.0,
+     "sigma_km_s": 290.5676
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.8,
+     "mass_msun": 313815600000.0,
+     "sigma_km_s": 252.564
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 2.5,
+     "mass_msun": 276556700000.0,
+     "sigma_km_s": 237.0971
+    }
+   ],
+   "prior_art": {
+    "nearest_published_lens_candidate_arcsec": 70.81623,
+    "gonzalez2026_table5_nearest_arcsec": 70.81623,
+    "gonzalez2026_table5_entry": null,
+    "ned_within_15_arcsec": [
+     "WISEA J020310.04-224607.9 (G)",
+     "WISEA J020310.52-224619.7 (IrS)",
+     "WISEA J020310.09-224553.4 (IrS)"
+    ],
+    "simbad_within_15_arcsec": 0
+   }
+  },
+  {
+   "name": "J011424.6-335839",
+   "des_coadd_object_id": "1150565927",
+   "ra_deg": 18.60264,
+   "dec_deg": -33.97749,
+   "band": "F129",
+   "level3_image": "r01400_p_v01140093001003_017m34x35y55_f129",
+   "n_exposures": 2,
+   "des_mag_auto": {
+    "g": 21.8898,
+    "r": 21.0562,
+    "i": 20.54212,
+    "z": 20.25964,
+    "y": 20.11278
+   },
+   "arc": {
+    "radius_arcsec": 0.9855885,
+    "span_deg": 104.4373,
+    "mag_ab": 21.63045
+   },
+   "counter_feature_from_search": {
+    "radius_arcsec": 0.5375534,
+    "snr": 23.39392
+   },
+   "counter_feature_from_model": {
+    "radius_arcsec": 0.4968992
+   },
+   "lens_model": {
+    "theta_e_arcsec": [
+     0.7732949,
+     0.009866817
+    ],
+    "axis_ratio": [
+     0.7034198,
+     0.03565388
+    ],
+    "shear": [
+     0.09963412,
+     0.0141566
+    ],
+    "magnification": [
+     6.512338,
+     0.4886818
+    ],
+    "mass_light_offset_arcsec": 0.03101572,
+    "mass_light_angle_deg": 24.09666,
+    "light_axis_ratio": 0.9182348,
+    "chi2_red": 0.8453616,
+    "reading": "lens preferred"
+   },
+   "bic": {
+    "lens_with_shear": 594.4466,
+    "lens_without_shear": 637.8928,
+    "smooth_galaxy": 3527.779,
+    "galaxy_plus_arc": 892.1283,
+    "galaxy_plus_arc_plus_companion": 769.8061,
+    "galaxy_plus_two_arcs": 725.2929
+   },
+   "joint_fit": {
+    "note": "the counter-image was part of this fit, so agreement is not a prediction",
+    "counter_offset_arcsec": 0.0004749448,
+    "counter_offset_err_arcsec": 0.01049912,
+    "counter_scale": [
+     0.9986322,
+     0.03680024
+    ]
+   },
+   "blind_arc_only": {
+    "n_pixels": 2463,
+    "predicted_xy_arcsec": [
+     0.3891348,
+     0.1361202
+    ],
+    "observed_xy_arcsec": [
+     0.5038985,
+     0.1899334
+    ],
+    "matched_shift_arcsec": 0.1372471,
+    "scatter_68_arcsec": 0.08073472,
+    "p_position": 0.1196013,
+    "flux_ratio_predicted": 0.1649982,
+    "flux_ratio_68": [
+     0.1394972,
+     0.1948815
+    ],
+    "flux_ratio_95": [
+     0.1167764,
+     0.23134
+    ],
+    "flux_ratio_observed": [
+     0.3729562,
+     0.01512679
+    ],
+    "p_flux": 0.006622517,
+    "outcome": "inconsistent"
+   },
+   "separate_detectors": {
+    "half_a": {
+     "detectors": [
+      "WFI13"
+     ],
+     "exposures": [
+      "r0140001140093001003_0001_wfi13_f129"
+     ],
+     "whole": [
+      1.080901,
+      0.02835483
+     ],
+     "arc": [
+      1.091463,
+      0.03170975
+     ],
+     "counter": [
+      1.033519,
+      0.05827095
+     ]
+    },
+    "half_b": {
+     "detectors": [
+      "WFI12"
+     ],
+     "exposures": [
+      "r0140001140093001003_0003_wfi12_f129"
+     ],
+     "whole": [
+      1.04294,
+      0.02225784
+     ],
+     "arc": [
+      1.042229,
+      0.02403694
+     ],
+     "counter": [
+      1.046938,
+      0.04963629
+     ]
+    }
+   },
+   "decam_arc_bluer_sigma": {
+    "nominal": 6.436322,
+    "all_checks": {
+     "both_+x": 6.449132,
+     "lens_+x": 6.346586,
+     "arc_+x": 6.384489,
+     "both_-x": 6.393336,
+     "lens_-x": 6.49877,
+     "arc_-x": 6.33534,
+     "both_+y": 6.23842,
+     "lens_+y": 6.272005,
+     "arc_+y": 6.351353,
+     "both_-y": 6.644818,
+     "lens_-y": 6.521244,
+     "arc_-y": 6.451716,
+     "background_arc_radius": 7.961496,
+     "background_sky_annulus": 6.499237
+    },
+    "failed_checks": {
+     "arc_+x": [
+      "not resolved"
+     ],
+     "lens_-x": [
+      "not resolved"
+     ]
+    },
+    "robust": false
+   },
+   "illustrative_masses": [
+    {
+     "z_l": 0.15,
+     "z_s": 1.2,
+     "mass_msun": 47408910000.0,
+     "sigma_km_s": 179.1745
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 1.8,
+     "mass_msun": 45365060000.0,
+     "sigma_km_s": 175.2697
+    },
+    {
+     "z_l": 0.15,
+     "z_s": 2.5,
+     "mass_msun": 44312310000.0,
+     "sigma_km_s": 173.2241
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.2,
+     "mass_msun": 98827940000.0,
+     "sigma_km_s": 198.1905
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 1.8,
+     "mass_msun": 89342610000.0,
+     "sigma_km_s": 188.4396
+    },
+    {
+     "z_l": 0.3,
+     "z_s": 2.5,
+     "mass_msun": 84854560000.0,
+     "sigma_km_s": 183.6456
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.2,
+     "mass_msun": 138458100000.0,
+     "sigma_km_s": 213.5927
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 1.8,
+     "mass_msun": 119341600000.0,
+     "sigma_km_s": 198.3002
+    },
+    {
+     "z_l": 0.4,
+     "z_s": 2.5,
+     "mass_msun": 110903500000.0,
+     "sigma_km_s": 191.1612
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.2,
+     "mass_msun": 185584900000.0,
+     "sigma_km_s": 232.0009
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 1.8,
+     "mass_msun": 150877000000.0,
+     "sigma_km_s": 209.1847
+    },
+    {
+     "z_l": 0.5,
+     "z_s": 2.5,
+     "mass_msun": 136780300000.0,
+     "sigma_km_s": 199.1728
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.2,
+     "mass_msun": 244735700000.0,
+     "sigma_km_s": 254.5746
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 1.8,
+     "mass_msun": 184903700000.0,
+     "sigma_km_s": 221.2785
+    },
+    {
+     "z_l": 0.6,
+     "z_s": 2.5,
+     "mass_msun": 162950300000.0,
+     "sigma_km_s": 207.7275
+    }
+   ],
+   "prior_art": {
+    "nearest_published_lens_candidate_arcsec": 1175.194,
+    "gonzalez2026_table5_nearest_arcsec": 872.0987,
+    "gonzalez2026_table5_entry": null,
+    "ned_within_15_arcsec": [
+     "WISEA J011424.62-335838.6 (IrS)",
+     "WISEA J011424.45-335845.2 (IrS)",
+     "WISEA J011423.82-335835.9 (IrS)"
+    ],
+    "simbad_within_15_arcsec": 0
+   }
+  }
+ ]
+}
