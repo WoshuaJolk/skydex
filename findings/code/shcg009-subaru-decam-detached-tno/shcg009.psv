@@ -1,0 +1,52 @@
+# version=2022
+# observatory
+! mpcCode T09
+! name Subaru Telescope, Maunakea
+# submitter
+! name B. C. Vu
+! institution Independent researcher
+# observers
+! name HSC-SSP
+# measurers
+! name B. C. Vu
+# telescope
+! design Reflector
+! aperture 8.2
+! detector CCD
+! name Subaru Telescope + Hyper Suprime-Cam
+# comment
+! line HSC-SSP public images. UTC mid-exposure. Positions tied to Gaia DR3.
+! line Archival follow-up of unlinked COIAS tracklets H263040 and H482707.
+! line COIAS volunteers reported them. dkbk linked them publicly on 2026-06-30.
+ trkSub|mode|stn|                 obsTime|        ra|      dec|rmsRA|rmsDec|astCat|notes|                  remarks
+SHCG009| CCD|T09|2019-01-04T10:30:38.049Z|145.461669|+3.352542| 0.09|  0.09| Gaia3|     | HSC visit 160622 S/N 6.1
+SHCG009| CCD|T09|2019-01-04T13:06:21.953Z|145.460882|+3.352684| 0.06|  0.06| Gaia3|     | HSC visit 160702 S/N 8.1
+SHCG009| CCD|T09|2019-01-08T11:36:13.728Z|145.429579|+3.357724| 0.05|  0.05| Gaia3|     | HSC visit 161842 S/N 9.0
+SHCG009| CCD|T09|2019-01-08T11:40:05.293Z|145.429570|+3.357689| 0.05|  0.05| Gaia3|     | HSC visit 161844 S/N 9.4
+SHCG009| CCD|T09|2019-01-08T12:15:11.409Z|145.429367|+3.357728| 0.05|  0.05| Gaia3|     |HSC visit 161862 S/N 10.3
+SHCG009| CCD|T09|2020-01-01T11:01:42.309Z|145.799087|+3.194644| 0.07|  0.07| Gaia3|     | HSC visit 201012 S/N 6.1
+SHCG009| CCD|T09|2020-02-25T06:49:26.709Z|145.282598|+3.333290| 0.10|  0.10| Gaia3|     | HSC visit 209670 S/N 5.3
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name B. C. Vu
+! institution Independent researcher
+# observers
+! name E. Kado-Fong
+! name S. Huang
+# measurers
+! name B. C. Vu
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! name Blanco 4.0-m + DECam
+# comment
+! line NOIRLab Astro Data Archive, programme 2020B-0288. UTC mid-exposure. Positions tied to Gaia DR3.
+! line One position, from two exposures added along the motion.
+! line Archival follow-up of unlinked COIAS tracklets H263040 and H482707.
+! line COIAS volunteers reported them. dkbk linked them publicly on 2026-06-30.
+ trkSub|mode|stn|                 obsTime|        ra|      dec|rmsRA|rmsDec|astCat|notes|                                                  remarks
+SHCG009| CCD|W84|2022-03-10T04:56:39.542Z|145.780782|+3.075502| 0.13|  0.13| Gaia3|    K|Stack c4d_220310_044621 N28 c4d_220310_045650 N27 S/N 5.0
