@@ -1,8 +1,8 @@
 ---
 id: toi-2357-puffy-planet-mass
 name: "TOI-2357.01"
-short_description: "A planet candidate as wide as Jupiter but with less than a fifth of its mass"
-claim: "Public HARPS spectra give the transiting candidate TOI-2357.01 a mass of 58 (52 to 64) Earth masses (K = 16.4 ± 1.5 m/s). With a radius of 11.95 ± 0.59 Earth radii, its density is only 0.19 g/cm³. The velocities also settle a doubt about its period: 7.0925 d is right and 14.18 d is not. We found no earlier mass."
+short_description: "A planet candidate a little wider than Jupiter but with less than a fifth of its mass"
+claim: "Public HARPS spectra give the transiting candidate TOI-2357.01 a mass of 58 (52 to 64) Earth masses (K = 16.4 ± 1.5 m/s). With a radius of 12.9 ± 0.5 Earth radii, its density is only 0.15 g/cm³. The velocities also settle a doubt about its period: 7.0925 d is right and 14.18 d is not. We found no earlier mass."
 claim_type: characterization
 kind: exoplanet
 uat:
@@ -30,11 +30,11 @@ summary_rows:
     value: "58 M⊕"
     dim: "52 to 64"
   - label: planet radius
-    value: "11.95 R⊕"
-    dim: "±0.59"
+    value: "12.9 R⊕"
+    dim: "±0.5"
   - label: density
-    value: "0.19 g/cm³"
-    dim: "0.16 to 0.22"
+    value: "0.15 g/cm³"
+    dim: "0.13 to 0.18"
   - label: period
     value: "7.092488 d"
   - label: velocity swing (K)
@@ -47,7 +47,7 @@ reproduce:
       label: The numbers in the chart
     - path: findings/code/toi-2357-puffy-planet-mass/spectra.csv
       label: Velocity, line shape and line width from each of the 30 HARPS spectra
-  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/9ec66dc0d236a08198bac8c1613586a162d06978"
+  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/874c29b8fc1d1b94d8fd840f069c93586fb22700"
   data_inputs: "HARPS Phase 3 spectra (ESO Science Archive); TESS period, dip time and size (TOI list); star from TIC and Gaia"
 credit:
   observed_by: "ESO La Silla (HARPS) programmes 110.2460.001 and 112.25YE.001 (Psaridi, Bouchy, Lendl); NASA TESS"
@@ -91,7 +91,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-This planet candidate is about as wide as Jupiter but weighs only 58 Earths, less than a fifth of Jupiter's mass. On average it is five times lighter than water, so its atmosphere should be easy to study.
+This planet candidate is a little wider than Jupiter but weighs only 58 Earths, less than a fifth of Jupiter's mass. On average it is almost seven times lighter than water, so its atmosphere should be easy to study.
 
 ## Introduction
 Very puffy planets are useful because starlight passes through a thick layer of their air. TOI-2357.01 had no published mass that we could find, and a public note warned that its true period could be twice as long.
@@ -112,4 +112,7 @@ The star swings by 16.4 ± 1.5 m/s in step with the dips, and none of 10,000 wro
 | Second AI model, blind, no period given | 7.0945 days, 18.4 ± 1.6 m/s |
 
 ## Discussion
-The radius is the public TESS value, rescaled to a star of 1.54 ± 0.06 Suns, and the density depends on it strongly. The star's mass (1.29 ± 0.08 Suns) is a catalogue value. When TESS is ignored, one-day aliases at 0.876 and 1.161 days fit nearly as well, but the dips rule them out. Our own fit of the TESS dips was not done and is the obvious next step. After that, the low density makes this a candidate for atmosphere studies. No astronomer has reviewed this yet.
+The radius comes from fits of the TESS dips with a star of 1.54 ± 0.06 Suns, and the density depends on it strongly. It also uses the star's density: without that, the dips alone give 12.3 to 12.6 Earths, with errors of about 0.6. The star's mass (1.29 ± 0.08 Suns) is a catalogue value. When TESS is ignored, one-day aliases at 0.876 and 1.161 days fit nearly as well, but the dips rule them out. The low density makes this a candidate for atmosphere studies. No astronomer has reviewed this yet.
+
+## Corrections
+- 2027-01-01: The radius is now 12.9 Earths instead of 11.95, and the density 0.15 instead of 0.19 g/cm³. The mass is unchanged. Avi Agola (@Phytonking) found this in a follow-up: the planet crosses the star off-centre, so it must be wider to hide the same light. Our own fit of five TESS sectors gives the same value. This correction is less certain than it looks, because it relies on the star's density. The fits are in `size-check/` in our repository.

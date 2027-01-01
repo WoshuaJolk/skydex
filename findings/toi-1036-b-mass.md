@@ -1,8 +1,8 @@
 ---
 id: toi-1036-b-mass
 name: "TOI-1036 b"
-short_description: "A known planet gets a mass: 29 Earths, which makes it about as dense as Saturn"
-claim: "The validated transiting planet TOI-1036 b (P = 3.7795 d) has a mass of 28.6 ± 2.7 Earth masses, from 23 public HARPS velocities (K = 11.3 ± 1.0 m/s). With a radius of 6.0 ± 0.3 Earth radii, its density is 0.72 g/cm³ (0.60 to 0.86). We found no earlier measured mass."
+short_description: "A known planet gets a mass: 29 Earths, which makes it a little less dense than Saturn"
+claim: "The validated transiting planet TOI-1036 b (P = 3.7795 d) has a mass of 28.6 ± 2.7 Earth masses, from 23 public HARPS velocities (K = 11.3 ± 1.0 m/s). With a radius of 6.3 ± 0.3 Earth radii, its density is 0.62 g/cm³ (0.52 to 0.75). We found no earlier measured mass."
 claim_type: characterization
 kind: exoplanet
 uat:
@@ -29,11 +29,11 @@ summary_rows:
     value: "28.6 M⊕"
     dim: "±2.7"
   - label: planet radius
-    value: "6.0 R⊕"
+    value: "6.3 R⊕"
     dim: "±0.3"
   - label: density
-    value: "0.72 g/cm³"
-    dim: "0.60 to 0.86"
+    value: "0.62 g/cm³"
+    dim: "0.52 to 0.75"
   - label: period
     value: "3.779521 d"
   - label: eccentricity
@@ -49,7 +49,7 @@ reproduce:
       label: The numbers in the chart
     - path: findings/code/toi-1036-b-mass/harps_velocities.csv
       label: The 23 public HARPS velocities used (HARPS RVBank)
-  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/9ec66dc0d236a08198bac8c1613586a162d06978"
+  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/874c29b8fc1d1b94d8fd840f069c93586fb22700"
   data_inputs: "HARPS RVBank velocities; period and transit time from Lafarga et al. 2026; star from PASTA III (Sun et al. 2026)"
 credit:
   observed_by: "ESO La Silla (HARPS) programmes 106.216H and 108.21YY; NASA TESS"
@@ -120,4 +120,7 @@ The star swings by 11.3 ± 1.0 m/s in step with the transits.
 Line shape, line width and activity do not follow the velocity (all p > 0.1).
 
 ## Discussion
-The star's radius is the weak point: published values run from 1.08 to 1.18 Suns, which moves the density from about 0.8 to 0.6 g/cm³. What is left after removing the orbit shows a weak link with the colour of the signal (p = 0.01, one of 10 such tests), so star spots may add a little noise. An unrelated star 2.1 magnitudes fainter lies 5.6″ away. It is outside the HARPS fibre, but TESS blends the two, and we did not check how the published radius corrects for that. The 23 nights cannot rule out more planets. ExoFOP lists PFS velocities from 2025, and those would be the best independent test. No astronomer has reviewed this yet.
+The star's radius is the weak point: published values run from 1.08 to 1.18 Suns. The length of the dips favours the larger one, so we use 1.176 ± 0.059. With 1.08 the density would be about 0.8 g/cm³. What is left after removing the orbit shows a weak link with the colour of the signal (p = 0.01, one of 10 such tests), so star spots may add a little noise. An unrelated star 2.1 magnitudes fainter lies 5.6″ away. It is outside the HARPS fibre, but TESS blends the two. The ratio of planet to star width used here (0.0494) is corrected for that light. The 23 nights cannot rule out more planets. ExoFOP lists PFS velocities from 2025, and those would be the best independent test. No astronomer has reviewed this yet.
+
+## Corrections
+- 2027-01-01: The radius is now 6.3 Earths instead of 6.0, and the density 0.62 instead of 0.72 g/cm³. The mass is unchanged. Avi Agola (@Phytonking) found this in a follow-up (6.35 ± 0.34 Earths). Our own fit of five TESS sectors agrees (6.3 ± 0.3). The cause was the star: we had used a width of 1.13 Suns, between two published values, and the dips last too long for a star that small. The fits are in `size-check/` in our repository.

@@ -37,8 +37,8 @@ summary_rows:
     value: "300 M⊕"
     dim: "279 to 321"
   - label: TOI-3185.01 radius
-    value: "15.4 R⊕"
-    dim: "±1.5"
+    value: "17.6 R⊕"
+    dim: "±0.6"
   - label: TOI-3185.01 swing (K)
     value: "95.4 m/s"
     dim: "±4.3"
@@ -58,7 +58,7 @@ reproduce:
       label: The numbers in the chart
     - path: findings/code/toi-3185-toi-2526-two-giants-weighed/spectra.csv
       label: Velocity, line shape and line width from each of the 41 HARPS spectra
-  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/9ec66dc0d236a08198bac8c1613586a162d06978"
+  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/874c29b8fc1d1b94d8fd840f069c93586fb22700"
   data_inputs: "HARPS Phase 3 spectra (ESO Science Archive); TESS period, dip time and size (TOI list); star from TIC and Gaia"
 credit:
   observed_by: "ESO La Silla (HARPS) programmes 094.C-0428(A) (Brahm, HATSouth), 108.22LR.001 and 112.25YE.001 (Psaridi), 105.20GX.001 and 108.22A8.001 (Brahm, WINE); NASA TESS"
@@ -130,10 +130,13 @@ None of 10,000 wrong periods fits as well as the TESS period for either star, an
 | | TOI-3185.01 | TOI-2526.01 |
 |---|---|---|
 | HARPS spectra | 24 | 17 |
-| Density (g/cm³) | 0.45 (0.34 to 0.62) | 0.28 (0.24 to 0.34) |
+| Density (g/cm³) | 0.30 (0.27 to 0.35) | 0.28 (0.24 to 0.34) |
 | K from a second method (m/s) | 96.7 ± 7.3 | 26.2 ± 3.4 |
 | Best period when TESS is ignored (days) | 3.56, as in TESS | 0.888, an alias of 8.01 |
 | Second AI model, blind (m/s) | 93.7 ± 4.9 | 25.5 ± 2.3, at the alias |
 
 ## Discussion
-TOI-2526.01 is the weaker case. Its 17 spectra were taken at nearly the same hour of the night, so on their own they cannot tell 8.01 days from 0.888 days. The TESS dips can. A few more spectra at other hours would remove the doubt. For TOI-3185, catalogues disagree about the star's size (1.9 to 2.3 Suns), which makes the planet's size and density uncertain. A 2026 study (arXiv:2609.37517) gives it a radius of 12.4 Earths, which would raise the density to about 0.9 g/cm³. Both radii used here are public TESS values, not our own fits, and no astronomer has reviewed this yet.
+TOI-2526.01 is the weaker case. Its 17 spectra were taken at nearly the same hour of the night, so on their own they cannot tell 8.01 days from 0.888 days. The TESS dips can. A few more spectra at other hours would remove the doubt. For TOI-3185, catalogues disagree about the star's size (1.9 to 2.3 Suns). We now use 2.20 ± 0.06, from the Gaia DR4 distance of 641 parsecs. A 2026 study (arXiv:2609.37517) gives the planet a radius of 12.4 Earths, but that would need a star only about 1.55 Suns wide, which does not fit this distance. The radius of TOI-2526.01 is the public TESS value, and Avi Agola's follow-up confirms it. No astronomer has reviewed this yet.
+
+## Corrections
+- 2027-01-01: The radius of TOI-3185.01 is now 17.6 Earths instead of 15.4, and its density 0.30 instead of 0.45 g/cm³. The masses are unchanged. Avi Agola (@Phytonking) found this in a follow-up: Gaia DR4 puts the star at 641 parsecs instead of 555, so the star and its planet are bigger. Our own fit of six TESS sectors agrees (17.9, from 17.3 to 18.6). The fits are in `size-check/` in our repository.
