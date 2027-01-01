@@ -1,0 +1,7 @@
+grade,percent,err,group,agree,total
+1,47.4,11.5,graded,9,19
+2,71.4,7.0,graded,30,42
+3,95.5,2.3,graded,85,89
+4,96.5,1.6,graded,139,144
+5,98.6,0.7,graded,287,291
+6,94.9,0.9,no grade,632,666

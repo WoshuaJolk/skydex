@@ -1,0 +1,10 @@
+item,value,source
+SB8 number,685,VizieR V/64 (Batten et al. 1989)
+SB8 name,V346 Cen,VizieR V/64
+SB8 HD,101897,VizieR V/64
+SB8 period_d,6.32210,VizieR V/64
+SB9 685 aliases,BD -14 3388; HD 101897; HIP 57173; GCVS V346 Cen,VizieR B/sb9/alias
+SB9 685 position,11 43 30.68 -15 02 34.2,VizieR B/sb9/main
+V346 Cen,HD 101837; 175.70698 -62.43483,SIMBAD
+HD 101897,VZ Crt; 175.87784 -15.04283,SIMBAD
+V346 Cen period_d,6.321843,VSX
