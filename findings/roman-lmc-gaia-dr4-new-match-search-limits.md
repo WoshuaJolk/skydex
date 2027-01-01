@@ -1,0 +1,122 @@
+---
+superseded_by: roman-wfi-commissioning-archival-null-and-crossmatch-limits
+id: roman-lmc-gaia-dr4-new-match-search-limits
+name: 'Roman LMC Gaia DR4-new match search: limits'
+batch_count: 337
+short_description: '151653 Roman LMC sources newly matched in Gaia DR4; no foreground candidate survives frozen gates'
+claim: 'Of 684,535 Roman LMC parentS sources (programs 1018/1006 matched catalogue), 151,653 gain a Gaia DR4 counterpart within 1 arcsec at its 2026.91-propagated position with no Gaia DR3 counterpart within the same radius (tight <=0.3 arcsec subset: 87,578; +-60 arcsec shifted controls give 114092, 115823, 114498, 116197 new per shift at 1.0 arcsec and 11377, 11704, 11341, 11514 tight, measuring the dense-field chance floor). The tight-subset parallax gate (S/N>=3, parallax>0.10 mas) passes 1193 objects vs 119 expected from Gaussian parallax noise on the stated formal errors, and with PM S/N>=5 gives 337 C1-C3 objects; of these 209 are already gaiadr4lmcpm foreground-supported finalists, 29 carry the amendment-A2 astrometry-implausible flag, and Skydex cones remove 36 more. The frozen pixel check (top 20 by parallax S/N among the remainder) passes 7 objects as Roman point sources, but a pixel PASS verifies the Roman star, not the crowded-field Gaia parallax, so no foreground candidate is claimed; the C1-C3 subset is listed per object with every gate verdict. No new foreground object is claimed.'
+claim_type: null-result
+status: candidate
+kind: gaia-dr4-new-match-search
+moving: false
+discoverer: "@pmcao"
+credit:
+  found_by: "@pmcao, with Muse Ember 1.1 (AI agent)"
+  measured_by: "@pmcao, with the analysis carried out by Muse Ember 1.1 (AI agent) on the public products"
+  observed_by: 'Nancy Grace Roman Space Telescope Wide Field Instrument commissioning programs 1018 and 1006 (LMC), public products via STScI; Gaia DR4 and DR3 gaiadr4.gaia_source/gaiadr3.gaia_source (ESA TAP, cached cones); bulk-model and dedupe lists from gaiadr4lmcpm and gaiadr4varlmc'
+reproduce:
+  command: "sh findings/code/roman-lmc-gaia-dr4-new-match-search-limits/run_all.sh"
+  files:
+    - path: findings/code/roman-lmc-gaia-dr4-new-match-search-limits/run_all.sh
+      label: "Gated pipeline: step-zero/coverage/canary (00), west-gap tiles (00b), propagation and bulk model (01), DR4/DR3 matching with shifted controls (02), candidate dedupe/Skydex cones (03), pixel check (04), summary/figures (05), draft builder (06)"
+    - path: findings/code/roman-lmc-gaia-dr4-new-match-search-limits/RULES.md
+      label: "Frozen rules (2026-12-13T15:54Z) with dated amendment A1 (west-gap tile queries after cache-coverage failure)"
+    - path: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/tables.txt
+      label: "Match statistics real vs shifted per tier/stratum, bulk model, per-object C1-C3 table (sep, PM residual vs bulk, mags), dedupe/Skydex/pixel verdicts, query-log key lines"
+  data_inputs: "Roman matched_all catalogue (muse_lmcrgb, read-only: 1018 F146 + 1006 colours); Gaia DR4/DR3 cached LMC cones (muse_romanredorphan, read-only) plus amendment-A1 west-gap tiles (ESA TAP sync, generic client name, sequential, canary-checked). Novelty: muse_gaia4new PR1210 covers deep fields only; gaiadr4varlmc (variables) and gaiadr4lmcpm (PM outliers) are distinct LMC scopes, deduped by source_id."
+discovered_date: '2026-12-13'
+viewer: figure
+images:
+  cutouts:
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/footprint_fg.png
+      caption: 'LMC footprint: DR4-new Roman matches (subsample) with the C1-C3 foreground subset circled.'
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/real_vs_shifted.png
+      caption: 'DR4-new counts real vs +-60 arcsec shifted controls (ALL tiers).'
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/pmoffset_sep.png
+      caption: 'DR4-new population: PM offset from the recomputed LMC bulk vs DR4 separation; C1-C3 subset circled.'
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/pixel-sid27829.png
+      caption: 'Program-1006 L2 cal cutouts (F062/F158/F184/F213) for Roman sid 27829; cross = catalogue position. Pixel PASS requires per-filter peak S/N>=5 within central 7x7 px, peak <=3 px, catalogue match <1 arcsec.'
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/pixel-sid11669.png
+      caption: 'Program-1006 L2 cal cutouts (F062/F158/F184/F213) for Roman sid 11669; cross = catalogue position. Pixel PASS requires per-filter peak S/N>=5 within central 7x7 px, peak <=3 px, catalogue match <1 arcsec.'
+    - src: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/pixel-sid17887.png
+      caption: 'Program-1006 L2 cal cutouts (F062/F158/F184/F213) for Roman sid 17887; cross = catalogue position. Pixel PASS requires per-filter peak S/N>=5 within central 7x7 px, peak <=3 px, catalogue match <1 arcsec.'
+  figure: findings/assets/roman-lmc-gaia-dr4-new-match-search-limits/footprint_fg.png
+  figure_caption: '## Evidence'
+coords:
+  ra_deg: null
+  dec_deg: null
+  epoch_mjd: null
+identifiers:
+- Roman programs 1018/1006 (LMC)
+- Gaia DR4 gaiadr4.gaia_source and Gaia DR3 gaiadr3.gaia_source (ESA TAP)
+- Skydex PR1210 (deep-field DR4-new remainder); gaiadr4varlmc, gaiadr4lmcpm (dedupe lists)
+summary_rows:
+- label: headline result
+  value: '151653 DR4-new Roman matches (tight 87578); 0 foreground candidates pass all frozen gates'
+  dim: 'Shifted +-60 arcsec controls in tables.txt set the dense-field chance floor; C1-C3 objects listed per object with failing gate where applicable.'
+- label: samples
+  value: 'parentS 684,535 (TierP 639,434, TierS 45,101); DR4 matched 405,542, DR3 matched 255,650 at 1.0 arcsec'
+  dim: 'LMC bulk (recomputed, no ruwe in cache) (1.886,0.317) mas/yr, S_int (0.395,0.396); gaiadr4lmcpm (1.887,0.316)/(0.375,0.373).'
+- label: controls
+  value: 'DR4-new shifted counts per shift: 114092, 115823, 114498, 116197 vs 151653 real'
+  dim: '60 arcsec shifts stay inside the LMC, so controls measure chance alignment at field density.'
+---
+# Roman LMC Gaia DR4-new match search: limits
+
+## Evidence
+
+Frozen rules were written 2026-12-13T15:54Z before any DR3/DR4-to-Roman
+matching (work RULES.md, staged in code). The Roman denominator is the
+program 1018/1006 matched catalogue (muse_lmcrgb product, read-only):
+common-valid rows (n1>=150, n2>=450) with F106/F129/F158 S/N>=10 and
+sharpness 0.35-1.10 (parentS, 684,535 sources; TierP unsaturated
+639,434 and TierS 45,101), inside the
+common-valid convex-hull footprint (RA 79.519-80.986, Dec -69.970..-69.157;
+hull includes detector gaps approximately). Gaia DR3 and DR4
+`gaia_source` cones over the footprint are the cached ESA TAP tiles of
+muse_romanredorphan (r=0.15 deg CIRCLE tiles, canaries PASS: Sirius-field
+0.1-deg cone 5 rows on each table), reused read-only, plus west-edge gap
+tiles queried here under dated amendment A1 after the cache coverage
+check found the west strip (RA<79.573, 7,167 parentS rows) missing;
+fresh Sirius canaries passed on both tables before those tiles.
+Both releases were propagated per source from ref_epoch to 2026.91 and
+matched to Roman at identical radii (primary <=1.0 arcsec, tight
+<=0.3 arcsec; catalogue positions for no-PM sources), the muse_gaia4new
+(PR1210, deep fields) recipe adapted to this dense field. The LMC bulk
+proper motion was recomputed from the same DR4 cache with the
+gaiadr4lmcpm estimator (ruwe cut dropped: the cache has no ruwe column):
+bulk (1.886, 0.317) mas/yr, intrinsic scatter
+(0.395, 0.396) mas/yr, vs gaiadr4lmcpm
+(1.887, 0.316) and (0.375, 0.373) with its ruwe-filtered sample.
+
+## Measured
+
+Of 684,535 Roman LMC parentS sources (programs 1018/1006 matched catalogue), 151,653 gain a Gaia DR4 counterpart within 1 arcsec at its 2026.91-propagated position with no Gaia DR3 counterpart within the same radius (tight <=0.3 arcsec subset: 87,578; +-60 arcsec shifted controls give 114092, 115823, 114498, 116197 new per shift at 1.0 arcsec and 11377, 11704, 11341, 11514 tight, measuring the dense-field chance floor). The tight-subset parallax gate (S/N>=3, parallax>0.10 mas) passes 1193 objects vs 119 expected from Gaussian parallax noise on the stated formal errors, and with PM S/N>=5 gives 337 C1-C3 objects; of these 209 are already gaiadr4lmcpm foreground-supported finalists, 29 carry the amendment-A2 astrometry-implausible flag, and Skydex cones remove 36 more. The frozen pixel check (top 20 by parallax S/N among the remainder) passes 7 objects as Roman point sources, but a pixel PASS verifies the Roman star, not the crowded-field Gaia parallax, so no foreground candidate is claimed; the C1-C3 subset is listed per object with every gate verdict. No new foreground object is claimed.
+
+Shifted controls (+-60 arcsec, identical matching) give DR4-new counts
+114092, 115823, 114498, 116197 per shift vs 151653 real
+(ALL tiers; per-tier/stratum table in tables.txt) — in this crowded field
+the 1.0-arcsec chance floor is large, which is why claimed candidates
+require the 0.3-arcsec tight tier plus a significant parallax. The DR4-new
+population is dominated by faint LMC members newly measured in DR4
+(median PM offset from bulk and parallax S/N in tables.txt); per-object
+separations, PM residuals vs the bulk model, Roman and Gaia magnitudes
+are tabulated for every C1-C3 foreground-subset object, and script 02
+rebuilds the full population table. Dedupe: source_ids were checked
+against gaiadr4lmcpm finalists (PM outliers vs the same bulk) and
+gaiadr4varlmc ranked unknowns (DR4 variables); Skydex cones (match.py,
+10 arcsec) were run per C1-C3 object. Latent/persistence: parentS rests
+on multi-epoch medians (n1>=150, n2>=450) plus Gaia astrometry, so the
+predecessor-exposure latent test is inapplicable to the population
+(gaiadr4varlmc/gaiadr4lmcpm precedent); pixel-checked candidates also
+carry the romanredorphan adapted earliest-exposure record. The full
+predecessor-pixel test was NOT run.
+
+## Not checked
+
+Fresh SIMBAD/NED/VizieR cones (not checked, stated); Gaia epoch
+astrometry; DR4 vari/NSS/XP membership beyond the gaiadr4varlmc on-disk
+dedupe; Roman proper motions; radial velocities; parallax zero-point;
+completeness corrections; L2 pixels beyond the claimed-subset pixel
+check (top-20 truncation by parallax S/N if triggered, stated in
+tables.txt); DR4 sources outside the cached footprint box.

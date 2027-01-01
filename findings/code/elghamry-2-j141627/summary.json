@@ -1,0 +1,220 @@
+{
+  "target": {
+    "code": "ELG-2",
+    "slug": "elghamry-2-j141627",
+    "dir": "ELG-2_SDSS_J141627+355511",
+    "type": "galaxy",
+    "sid": "1849881912097662976",
+    "desig": "SDSS J141627.18+355511.0",
+    "ra": 214.11333,
+    "dec": 35.91965,
+    "Tstar": 4300.0,
+    "dist_pc": null,
+    "z": 0.06701,
+    "name": "ELG-2"
+  },
+  "gaia_dr4": {},
+  "allwise": {
+    "designation": "J141627.18+355511.0",
+    "ra": 214.1132738,
+    "dec": 35.9197497,
+    "w1mpro": 14.052,
+    "w1sigmpro": 0.026,
+    "w2mpro": 13.786,
+    "w2sigmpro": 0.032,
+    "w3mpro": 10.936,
+    "w3sigmpro": 0.092,
+    "w3snr": 11.8,
+    "w4mpro": 8.695,
+    "w4sigmpro": 0.274,
+    "w4snr": 4.0,
+    "cc_flags": 0,
+    "ext_flg": 0,
+    "nb": 1,
+    "j_m_2mass": 15.655,
+    "j_msig_2mass": 0.07,
+    "h_m_2mass": 14.859,
+    "h_msig_2mass": 0.075,
+    "k_m_2mass": 14.588,
+    "k_msig_2mass": 0.093
+  },
+  "catwise2020": {
+    "source_name": "J141627.18+355511.1",
+    "ra": 214.1132772,
+    "dec": 35.9197774,
+    "pmra": -0.00768,
+    "sigpmra": 0.0065,
+    "pmdec": -0.00908,
+    "sigpmdec": 0.0073,
+    "w1mpro": 14.032,
+    "w1sigmpro": 0.013,
+    "w2mpro": 13.77,
+    "w2sigmpro": 0.013,
+    "ab_flags": 0,
+    "cc_flags": 0
+  },
+  "p_chance": null,
+  "skydex_external": [
+    {
+      "check": "SIMBAD (host / object class)",
+      "status": "MATCH_FOUND",
+      "detail": "SDSS J141627.19+355510.7 (G) @ 0.0\""
+    },
+    {
+      "check": "Gaia DR3 (all-sky star / blend)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR3 timeout/error: The read operation timed out"
+    },
+    {
+      "check": "Gaia DR4 BH candidates (126)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR4 BH TAP error: The read operation timed out"
+    },
+    {
+      "check": "Gaia DR3 & DR4 NSS orbits",
+      "status": "CLEAR",
+      "detail": "0 Gaia DR3 NSS two-body orbits within 15\" (DR4: The read operation timed out)"
+    },
+    {
+      "check": "Gaia DR4 exoplanets (9,595)",
+      "status": "UNAVAILABLE",
+      "detail": "Gaia DR4 exoplanets TAP error: The read operation timed out"
+    },
+    {
+      "check": "NASA Exoplanet Archive",
+      "status": "CLEAR",
+      "detail": "0 confirmed exoplanets within 30\""
+    },
+    {
+      "check": "AAVSO VSX (variable stars)",
+      "status": "CLEAR",
+      "detail": "0 AAVSO VSX variables within 20\""
+    },
+    {
+      "check": "ALeRCE / ZTF (transients/alerts)",
+      "status": "CLEAR",
+      "detail": "0 ZTF/ALeRCE alert objects within 15\""
+    },
+    {
+      "check": "NED (extragalactic / lenses / AGN)",
+      "status": "MATCH_FOUND",
+      "detail": "WISEA J141627.18+355511.0 (G, z=0.067) @ 0.4\"; SDSS J141626.67+355521.1 (G) @ 12.2\""
+    },
+    {
+      "check": "Literature (OpenAlex / arXiv)",
+      "status": "SKIPPED",
+      "detail": "no standard catalog designation in `identifiers` to search"
+    },
+    {
+      "check": "IMCCE SkyBoT (Solar System at epoch)",
+      "status": "SKIPPED",
+      "detail": "stationary entry (`moving: false`)"
+    }
+  ],
+  "vizier_lit": {
+    "CottenSong2016": "ERR:HTTPSConnectionPool(host='tapv",
+    "Suazo2024_Hephaistos": "ERR:HTTPSConnectionPool(host='tapv",
+    "Melis2021": "ERR:HTTPSConnectionPool(host='tapv"
+  },
+  "openalex_lit": {
+    "SDSS J141627.18+355511.0": "CLEAR (0 works)"
+  },
+  "spherex": {
+    "n_pts": 110,
+    "mjd_min": 60825.69,
+    "mjd_max": 61229.94,
+    "year_med": 2026.0,
+    "spx_w1_mJy": 0.9398,
+    "spx_w2_mJy": 0.7778,
+    "spx_w1_mag": 13.794,
+    "spx_w2_mag": 13.36,
+    "spx_w2_over_w1": 0.8276,
+    "pah_obs_um": 3.51,
+    "pah_sigma": 0.5,
+    "pah_flux_mJy": 0.9398,
+    "pah_cont_mJy": 0.9124,
+    "pah_n_in": 1
+  },
+  "neowise": {
+    "n_epochs": 376,
+    "n_visits": 22,
+    "span_yr": 10.43,
+    "w1_ptp": 0.072,
+    "w2_ptp": 0.214,
+    "w1_std": 0.0194,
+    "w2_std": 0.0513,
+    "pmra_neowise_masyr": 3.68,
+    "pmdec_neowise_masyr": -11.6
+  },
+  "ztf": {
+    "n_total": 52,
+    "zg": {
+      "n": 20,
+      "med": 18.5977,
+      "mad": 0.111
+    },
+    "zr": {
+      "n": 32,
+      "med": 17.6423,
+      "mad": 0.0605
+    }
+  },
+  "sed_fit_2bb": null,
+  "cutout_bytes": {
+    "optical_webp": 11526,
+    "w3_webp": 4754
+  },
+  "literature_shield_2026_12_10": {
+    "J141627.18+355511.0": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    },
+    "J141627.19+355510.7": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    },
+    "141627.18+355511": {
+      "zenodo": 0,
+      "zenodo_titles": [],
+      "arxiv": 0,
+      "openalex": 0,
+      "openalex_titles": []
+    }
+  },
+  "zero_error_catalog_audit": {
+    "vizier": {
+      "CottenSong2016": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "Patel2014_WISE_Debris": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "McDonald2012_IRexcess": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "Suazo2024_Hephaistos": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      },
+      "B_vsx_Variables": {
+        "status": "CLEAR",
+        "count": 0,
+        "sample": ""
+      }
+    },
+    "gaia_dr4": {}
+  }
+}
