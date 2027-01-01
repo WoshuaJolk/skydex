@@ -54,13 +54,14 @@ The last column counts every call that strong, also those that weren't gas. It h
 - **Motion.** The body moved about 0.3 arcseconds during a picture, a twentieth of a pixel.
 - **Weights.** The two pictures of June give 2.9 and 1.9 millijansky. Their plain mean is 2.4. The first measurement and the recount weight them a little differently.
 - **September 2026, how sure?** Of about 100 other places in each picture none is as bright as the glow on 9 and 11 September, 8 are on 14 September (badly subtracted stars). Outside the gas color, eight pictures of 6 and 10 September have a star of 5 to 7.6 millijansky in the circle. In the four of 10 September 0.5 to 0.9 millijansky of it are left, in one pixel that stays at the same place in the sky.
-- **Temperature of the gas.** The first measurement took 50 kelvin. Then the two pictures give amounts that differ by a factor of two. At 95 kelvin, as the three colors want it, they differ by a third. A second line model, by the author of the search, gives 80 to 140 kelvin.
+- **Temperature of the gas.** The first measurement took 50 kelvin. Then the two pictures give amounts that differ by half. At 90 kelvin, as the colors want it (70 to 110), they agree within a tenth. A second line model, by the author of the search, gives 90 to 125 kelvin from the three colors with much light.
+- **Lines, corrected on 1 January 2027.** Sunlight lifts a molecule to another level, and how strongly a line then glows depends on that upper level. Until that day `check.py` took the lower one, as in light that gas swallows. Then the two pictures of June differed by a factor of two at 50 kelvin and by a third at 95, the colors wanted 95 kelvin (80 to 115), carbon monoxide was -2 ± 7% and April 2026 gave 13 kilograms. The measured light, its errors and the rule are the same. The search itself ran with the old lines.
 
 ## How the numbers hang together
 
-- **Gas.** Even outflow at 0.8 km/s divided by the root of the distance from the Sun in au, life of a molecule 5.0 × 10^5 seconds times the square of the distance, 2.6 × 10^-3 photons a second for each molecule at 1 au, less with the square of the distance (as in Mommert and others 2014). Kilograms: 5 in June 2025, about 13 in April and in September 2026. So the leak seems stronger farther out. We can't explain that and build nothing on it.
+- **Gas.** Even outflow at 0.8 km/s divided by the root of the distance from the Sun in au, life of a molecule 5.0 × 10^5 seconds times the square of the distance, 2.6 × 10^-3 photons a second for each molecule at 1 au, less with the square of the distance (as in Mommert and others 2014). Kilograms: 5 in June 2025, about 11 in April and 13 in September 2026 (gas of 50 kelvin; for 60 to 150 kelvin April gives 12 to 14). So the leak seems stronger farther out. We can't explain that and build nothing on it.
 - **Patch of ice.** Bare carbon dioxide ice in full sunlight at 3.06 au loses 2 × 10^-4 kilograms a second for each square meter.
-- **Carbon monoxide.** -2 ± 7% of the light of carbon dioxide, from four pictures of 8 June 2025. One molecule shines about ten times more weakly.
+- **Carbon monoxide.** -3 ± 7% of the light of carbon dioxide, from four pictures of 8 June 2025. One molecule shines about ten times more weakly.
 - **Water.** At 2.72 and 2.79 micrometers a bright star stood about 14 arcseconds away. So: can't tell.
 
 ## What check.py does not count again

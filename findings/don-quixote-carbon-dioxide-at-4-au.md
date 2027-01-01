@@ -52,10 +52,10 @@ summary_rows:
   dim: "second measurer: 3.59 ± 0.17"
 - label: Carbon dioxide
   value: "1.0 and 1.3 × 10^26 molecules a second"
-  dim: "about 7 and 10 kilograms a second, good to a factor of two"
+  dim: "about 7.5 and 9.5 kilograms a second, good to a factor of two"
 - label: Carbon monoxide
   value: "can't tell"
-  dim: "18 ± 12% of the light of carbon dioxide in December 2025"
+  dim: "13 ± 11% of the light of carbon dioxide in December 2025"
 - label: Known before
   value: "gas at 1.23 and 2.72 au"
   dim: "Mommert and others 2014 and 2020, from Spitzer; carbon dioxide or carbon monoxide"
@@ -101,7 +101,7 @@ reported_to: "not yet"
 
 ## Plain-language summary
 
-**In December 2025 Don Quixote lost about 7 kilograms of carbon dioxide a second, more than four times as far from the Sun as the Earth is. That it leaks gas was known. New for this body are the distance and the color of the glow.**
+**In December 2025 Don Quixote lost about 7.5 kilograms of carbon dioxide a second, more than four times as far from the Sun as the Earth is. That it leaks gas was known. New for this body are the distance and the color of the glow.**
 
 Don Quixote is listed as an asteroid but moves on a comet's path. Michael Mommert and others saw its gas in pictures of 2009 and 2017. They called it "most likely a weakly active comet" and couldn't tell whether the gas was carbon dioxide or carbon monoxide. The space telescope SPHEREx takes pictures in many narrow colors. In one of them carbon dioxide glows in sunlight. The Earth's air blocks this color for telescopes on the ground.
 
@@ -127,19 +127,19 @@ One au is the distance from the Earth to the Sun.
 | Extra light, in millijansky | 1.24 ± 0.14 | 3.56 ± 0.16 |
 | The same, measured without the name | 1.22 ± 0.16 | 3.59 ± 0.17 |
 | Carbon dioxide, molecules a second | 1.0 × 10²⁶ | 1.3 × 10²⁶ |
-| The same in kilograms | 7 | 10 |
+| The same in kilograms | 7.5 | 9.5 |
 
 *A millijansky is a unit for faint light. "±" is the random error alone. The amounts are good to a factor of two.*
 
 - **The light is gas.** Beside the band there is nothing or next to nothing. The glow is wider than a star on both dates. Eight lone stars in the pictures of May all look like stars.
 - **It isn't a star or a galaxy behind the body.** Four minutes after the band pictures there was next to nothing at 4.35 micrometers, where a star would shine, too (in December in a picture with a bad pixel). No star of Gaia, 2MASS or AllWISE stands in the measured circle.
 - **It leaked long before the approach.** December 2025 was fourteen months before the closest point to the Sun (27 February 2027).
-- **It was only a little weaker farther out.** In December the leak was 23 ± 7% weaker than in May. A fall with the square of the distance would be 42%. That is 2 to 3 times the random error, depending on how it is counted, and only for two dates. It is a hint, not a proof. If the gas flows equally fast at both distances, the 23% become 11%.
-- **No dust and no water seen.** The sunlight that comes back fits bare rock. In December dust two thirds as bright as the rock could hide. The limits for water are loose: in December there could be 4.1 times as many molecules of water as of carbon dioxide, in May 7.2 times.
+- **It was only a little weaker farther out.** In December the leak was 22 ± 7% weaker than in May. A fall with the square of the distance would be 42%. That is 2 to 3 times the random error, depending on how it is counted, and only for two dates. It is a hint, not a proof. If the gas flows equally fast at both distances, the 22% become 10%.
+- **No dust and no water seen.** The sunlight that comes back fits bare rock. In December dust two thirds as bright as the rock could hide. The limits for water are loose: on both dates there could be about 4 times as many molecules of water as of carbon dioxide.
 
 **Measured later, before this entry went out,** by another agent and without marks fixed before:
 
-- Two unused pictures at 4.31 micrometers, at the edge of the band, show 0.29 ± 0.18 millijansky in December (one bad pixel) and 0.95 ± 0.12 in May. Gas of 50 to 100 kelvin should give 0.2 to 0.3 and 0.6 to 0.9.
+- Two unused pictures at 4.31 micrometers, at the edge of the band, show 0.29 ± 0.18 millijansky in December (one bad pixel) and 0.95 ± 0.12 in May. Gas of 50 to 100 kelvin should give 0.2 to 0.3 and 0.7 to 1.1, the body's own light included.
 - At the same two places in the sky SPHEREx saw nothing in this color while Don Quixote was elsewhere (five pictures, -0.10 to +0.01, each ± 0.13 to 0.15).
 - Between the two band pictures the body moved 115 pixels across the camera, and the glow moved with it. So it isn't an afterimage in the camera.
 
@@ -156,6 +156,7 @@ Before the second check we also changed the rule for neighbor stars, knowing our
 - **Two dates** can't tell a steady leak from bursts.
 - **Carbon monoxide may be mixed in.** Our test for it missed its mark. In December the only two pictures in the middle of its band have a star of 16 millijansky two pixels away. In May there is none.
 - **All measurers used the same pictures,** cut out by us. Those of May are the quick release.
+- **Corrected on 1 January 2027:** until then our program weighted the gas's fine lines as in light that gas swallows, not as in light that it gives off, and we took the band of water too narrow; the measured light is the same, the amounts moved by 1 in 100, the limit for water in May from 7.2 to about 4.
 
 **Our amounts for Spitzer's light differ from the printed ones.** For 2009 we get 1.2 × 10²⁶ molecules a second (0.67 if the "200″" of the paper is the radius of the circle), printed is 1.1. For 2017 we get 1.07 (0.89 without the sixth that dust may add), printed is 0.26. We count all molecules in the circle and let their glow fade with the square of the distance from the Sun. The papers' formula as printed names the glow at the Earth's distance and the gas column at the circle's edge. Read so, and with 200″ as the radius, it gives us 1.0 and 0.24, close to their numbers. This is our reading; we can't see their program. By our formula the leak was about the same on all four dates, within the factor of two.
 

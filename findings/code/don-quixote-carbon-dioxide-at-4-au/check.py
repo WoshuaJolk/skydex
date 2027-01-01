@@ -40,11 +40,14 @@ _seen = {}
 def shown(color, T=50.0, width=0.0387):
     "millijansky in a picture of this color, for a band light of 1 erg/s/cm2 of carbon dioxide at T kelvin"
     if (color, T) in _seen: return _seen[color, T]
-    up, low, B = 0.0, 0.0, []
-    for J in range(0, 80, 2):
-        w = (2 * J + 1) * math.exp(-1.4388 * 0.39022 * J * (J + 1) / T)
-        B.append((2349.143 + 0.38714 * (J + 1) * (J + 2) - 0.39022 * J * (J + 1), w * (J + 1) / (2 * J + 1)))
-        if J: B.append((2349.143 + 0.38714 * (J - 1) * J - 0.39022 * J * (J + 1), w * J / (2 * J + 1)))
+    up, low, B, lifted = 0.0, 0.0, [], {}
+    for J in range(0, 80, 2):                                                  # sunlight lifts a molecule from level J to J + 1 or J - 1 ...
+        w = math.exp(-1.4388 * 0.39022 * J * (J + 1) / T)
+        lifted[J + 1] = lifted.get(J + 1, 0.0) + w * (J + 1)
+        if J: lifted[J - 1] = lifted.get(J - 1, 0.0) + w * J
+    for u, w in lifted.items():                                                # ... and from there, level u, it glows, falling to u + 1 or u - 1 (corrected on 1 January 2027)
+        B.append((2349.143 + 0.38714 * u * (u + 1) - 0.39022 * (u + 1) * (u + 2), w * (u + 1) / (2 * u + 1)))
+        if u: B.append((2349.143 + 0.38714 * u * (u + 1) - 0.39022 * (u - 1) * u, w * u / (2 * u + 1)))
     s = width / 2.3548
     total = sum(w for _, w in B)
     up = sum(w / total * 1e4 / n * math.exp(-0.5 * ((1e4 / n - color) / s) ** 2) for n, w in B)
@@ -175,7 +178,7 @@ def main():
     a, b = "December 2025", "May 2026"
     page += [("extra light, December", extra[a][0], 1.24, 0.02), ("its error", extra[a][1], 0.14, 0.02), ("extra light, May", extra[b][0], 3.56, 0.02), ("its error", extra[b][1], 0.16, 0.02),
              ("gas, December (1e26 a second)", amount[a] / 1e26, 1.0, 0.05), ("gas, May", amount[b] / 1e26, 1.3, 0.05),
-             ("kilograms a second, December", amount[a] * 44.01 * 1.66054e-27, 7, 0.5), ("kilograms a second, May", amount[b] * 44.01 * 1.66054e-27, 10, 0.5)]
+             ("kilograms a second, December", amount[a] * 44.01 * 1.66054e-27, 7.5, 0.5), ("kilograms a second, May", amount[b] * 44.01 * 1.66054e-27, 9.5, 0.5)]
 
     print("\nWeaker farther out?")
     q = amount[a] / amount[b]; square = (VISITS[b][0] / VISITS[a][0]) ** 2; err = q * math.hypot(relative[a], relative[b])
@@ -183,7 +186,7 @@ def main():
     print("  December is weaker than May by %.0f +- %.0f in 100 (with the errors of the pictures beside the band +- %.0f)" % (100 - 100 * q, 100 * err, 100 * wide))
     print("  a fall with the square of the distance would be %.0f in 100: %.1f errors away (%.1f with the wider error)" % (100 - 100 * square, (q - square) / err, (q - square) / wide))
     print("  with the same gas speed at both distances the difference is %.0f in 100" % (100 - 100 * same))
-    page += [("weaker by (in 100)", 100 - 100 * q, 23, 1.5), ("its error", 100 * err, 7, 1), ("square law (in 100)", 100 - 100 * square, 42, 0.6), ("errors away, smallest", (q - square) / wide, 2, 0.5), ("errors away, largest", (q - square) / err, 3, 0.5), ("with one gas speed (in 100)", 100 - 100 * same, 11, 2)]
+    page += [("weaker by (in 100)", 100 - 100 * q, 22, 1.5), ("its error", 100 * err, 7, 1), ("square law (in 100)", 100 - 100 * square, 42, 0.6), ("errors away, smallest", (q - square) / wide, 2, 0.5), ("errors away, largest", (q - square) / err, 3.5, 0.5), ("with one gas speed (in 100)", 100 - 100 * same, 10, 2)]
 
     print("\nMeasured later: the body at 4.31 micrometers")
     for p in L[:2]:
@@ -191,7 +194,7 @@ def main():
         for T in (50, 100):
             on = [(k.light(), k.error(), shown(k.color, T)) for k in P if k.p["visit"] == v and k.p["usable"] and 4.23 < k.color < 4.29]
             F = sum((s - y) * m / e_ ** 2 for s, e_, m in on) / sum((m / e_) ** 2 for _, e_, m in on); line += " | expected from gas of %d kelvin %.2f" % (T, F * shown(p.color, T) + y)
-            page.append(("expected at 4.31, %s, %d kelvin" % (v, T), F * shown(p.color, T) + y, {("December 2025", 50): 0.2, ("December 2025", 100): 0.3, ("May 2026", 50): 0.6, ("May 2026", 100): 0.9}[v, T], 0.05))
+            page.append(("expected at 4.31, %s, %d kelvin" % (v, T), F * shown(p.color, T) + y, {("December 2025", 50): 0.2, ("December 2025", 100): 0.3, ("May 2026", 50): 0.7, ("May 2026", 100): 1.1}[v, T], 0.05))
         print(line); page.append(("light at 4.31, " + v, x, {"December 2025": 0.29, "May 2026": 0.95}[v], 0.01))
     print("Measured later: the same places in the sky while the body was elsewhere")
     for p in L[2:]:

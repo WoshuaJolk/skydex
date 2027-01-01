@@ -119,7 +119,7 @@ SPHEREx shows a body in one narrow color at a time. We measured the light within
 
 *A millijansky is a unit for faint light. "±" is the random error alone.*
 
-- **The color fits the gas.** Of 28 pictures from 4.0 to 4.94 micrometers, 25 fit warm rock of the published size. Those at 4.22, 4.25 and 4.29 stand out, as carbon dioxide at roughly 100 kelvin (80 to 140) would.
+- **The color fits the gas.** Of 28 pictures from 4.0 to 4.94 micrometers, 25 fit warm rock of the published size. Those at 4.22, 4.25 and 4.29 stand out, as carbon dioxide at roughly 100 kelvin (70 to 125) would.
 - **It is a cloud, not a point.** We see it to 28 arcseconds, 50,000 kilometers from the body.
 - **It isn't a star.** At other times the place is empty (0.00 ± 0.05).
 - **Amount.** About 7 × 10²⁵ molecules a second, good to a factor of two. A patch of bare ice would have to be at least 150 meters wide.
@@ -133,6 +133,8 @@ SPHEREx shows a body in one narrow color at a time. We measured the light within
 ## Discussion
 
 **What speaks against it:** one telescope, one band, two pictures that count, no tail and no dust. The search alone could hold up to five false finds. The strength, color and width of the glow carry this case.
+
+**Corrected on 1 January 2027:** until then our program weighted the gas's fine lines as in light that gas swallows, not as in light that it gives off; the measured light and the 5 kilograms are the same, and the two pictures of June now agree on the amount.
 
 **What would settle it:** a Webb spectrum from 4.2 to 4.3 micrometers.
 
