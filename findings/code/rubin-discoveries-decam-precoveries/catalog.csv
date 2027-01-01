@@ -175,6 +175,7 @@ designation,discovery,our_id,source,our_first,our_last,n_rows_paper,n_rows_sent,
 2025 OL345,X05 2025-07-19,,arXiv:2611.38833 secure,2021-08-16,2022-09-05,2,0,0,41,1474,0.071,39.9342,strong,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 OM344,X05 2025-07-19,,arXiv:2611.38833 secure,2018-09-07,2023-08-25,3,0,0,57,2564,0.115,43.4479,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 ON345,X05 2025-07-18,GCP0015 (ex GCT0194),arXiv:2611.38833 secure; registry,2016-08-12,2023-08-13,3,6,5,58,3320,0.115,57.4278,clean,,36/36,11/11,0.112,57.513,2018-07-25 2025-09-14,0000COyR 2026-12-13 (6 rows),,psv/2025_ON345.psv
+2025 OP345,X05 2025-07-18,GCP0071 (ex GCT0749),registry,2021-08-16,2026-04-05,0,0,24,5,1693,,,,,38/38,24/24,0.081,42.295,2021-08-16 2026-04-05,not sent,,psv/2025_OP345.psv
 2025 OP737,X05 2025-07-18,GCP0066 (ex GCT0710),registry,2021-07-19,2024-10-03,0,0,11,47,1507,,,,,23/23,11/11,0.099,43.886,2021-07-19 2025-09-03,not sent,,psv/2025_OP737.psv
 2025 OQ343,X05 2025-07-18,,arXiv:2611.38833 secure,2018-09-12,2025-09-10,3,0,0,133,2623,0.130,58.1633,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
 2025 OR344,X05 2025-07-19,,arXiv:2611.38833 secure,2017-07-25,2022-08-25,3,0,0,72,2973,0.106,48.4094,clean,,,,,,,not sent,,psv/archival_positions_ades.psv
