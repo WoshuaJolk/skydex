@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-nineteen-star-groups
-name: "Nineteen candidate star clusters in Gaia DR4"
+name: "19 candidate star clusters in Gaia DR4"
 batch_count: 19
-short_description: "Nineteen small knots of faint stars, each drifting as one, that none of the cluster lists we checked contains"
+short_description: "19 candidate star clusters, 9,000 to over 35,000 light-years away, in no cluster list I checked"
 claim: "Nineteen compact groups in Gaia DR4 hold 17 to 68 stars of one motion within 0.7 to 1.5 arcmin, where 0.9 to 22 are expected, and none of them is in CCATS (Hunt et al. 2026) or the other cluster lists checked. They are candidates: too few line-of-sight speeds exist to claim that any group is bound."
 claim_type: candidate
 kind: star-cluster-candidate
@@ -82,7 +82,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission; Pan-STARRS1 Surveys; ESO surveys VPHAS+, VHS and VVV"
   measured_by: "Gaia DPAC; the Pan-STARRS1, VPHAS+, VHS and VVV photometry teams; tables from VizieR"
-  found_by: "Eric Magvas. Nine already stood, unreported, on the lists of two earlier searches: seven on that of 16 December, six on that of 27 December, four of them on both"
+  found_by: "Eric Magvas. Nine already stood, unreported, on the lists of two earlier searches: seven on that of December 16, six on that of December 27, four of them on both"
 data:
   survey: "ESA Gaia, with faint stars from Pan-STARRS1, VPHAS+, VHS and VVV"
   release: "Gaia DR4; Pan-STARRS1 DR1; VPHAS+ DR3; VHS DR5; VVV DR4.2"
@@ -90,24 +90,24 @@ data:
 known_check:
   date: "2026-12-28"
   sources:
-    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, 23 December 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
+    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, December 23, 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
     - "Unified Cluster Catalogue, June 2026 (https://doi.org/10.5281/zenodo.20705026) and its working copy of October 2026, with about 90,000 entries of older lists, among them Hunt and Reffert 2023 and 2024, He et al. 2022, 2023 and 2026, Dias et al. 2021 and 2026, Cantat-Gaudin et al. 2020, Bica et al. 2019"
     - "AstroLink star catalogue, 42,274,805 stars, https://doi.org/10.5281/zenodo.24746797, and its new clusters, https://doi.org/10.5281/zenodo.24863117"
-    - "Sharma and Shreya, version 1.2 of 28 December 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, version 0.2 of 28 December 2026, https://doi.org/10.5281/zenodo.25713032; Withers, https://doi.org/10.5281/zenodo.25291091"
+    - "Sharma and Shreya, version 1.2 of December 28, 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, version 0.2 of December 28, 2026, https://doi.org/10.5281/zenodo.25713032; Withers, https://doi.org/10.5281/zenodo.25291091"
     - "VizieR (Harvard mirror): 28 older optical and infrared cluster lists and 25 Gaia-era lists asked within 4 arcmin of every place"
-    - "arXiv since 2 December, new Zenodo records since 14 December and the Skydex index of 28 December 2026"
-  result: "No entry with these places and motions, and none of the member stars is a CCATS member. The rows that VizieR's lists hold within 2 arcmin are stars of other clusters and groups, and the center of Theia 4936 near Magvas 15. AstroLink puts 65 of the member stars into structures of 10,000 stars and more, but names no group at these places. SIMBAD and NED did not answer on 28 December, so those checks are missing; SIMBAD was read on 16 December for Magvas 7 and Magvas 20 only and shows no cluster within 19 arcmin of them. Not found means not found in these places."
+    - "arXiv since December 2, new Zenodo records since December 14 and the Skydex index of December 28, 2026"
+  result: "No entry with these places and motions, and none of the member stars is a CCATS member. The rows that VizieR's lists hold within 2 arcmin are stars of other clusters and groups, and the center of Theia 4936 near Magvas 15. AstroLink puts 65 of the member stars into structures of 10,000 stars and more, but names no group at these places. SIMBAD and NED did not answer on December 28, so those checks are missing; SIMBAD was read on December 16 for Magvas 7 and Magvas 20 only and shows no cluster within 19 arcmin of them. Not found means not found in these places."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Stars born together can drift across the sky side by side for billions of years. We found nineteen small, faint knots of such stars, some 9,000 to more than 35,000 light-years away, that no cluster list we checked contains; few of their stars have a measured speed toward or away from us yet.
+Stars born together can drift across the sky side by side for billions of years. I found nineteen small, faint knots of such stars, some 9,000 to more than 35,000 light-years away, that no cluster list I checked contains; few of their stars have a measured speed toward or away from us yet.
 
 ## Introduction
-Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalogue of 12,495 entries, on 23 December 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Compact, faint groups in crowded or dusty fields are the hardest to find. These nineteen are of that kind, like [five we posted before](https://skydex.org/gaia-dr4-five-star-groups).
+Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalog of 12,495 entries, on December 23, 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Compact, faint groups in crowded or dusty fields are the hardest to find. These nineteen are of that kind, like [five I posted before](https://skydex.org/gaia-dr4-five-star-groups).
 
 ## Methods
-A program looked for small crowds of one motion, without using color, in the third of the band within 15 degrees of the Milky Way's plane that our Gaia files cover. Of its twenty strongest crowds that no list held we dropped one, a clump beside NGC 7380. Separate programs then judged all twenty blind, mixed with five listed clusters and five chance crowds, and got all ten controls right. They fit place, size, motion and parallax together and count the stars against 3,000 other places of the same field. In 152 shuffled skies (312 square degrees in all), searched in a window around each group's motion and parallax, no chance crowd scored above 86; the nineteen score 134 to 237.
+A program looked for small crowds of one motion, without using color, in the third of the band within 15 degrees of the Milky Way's plane that my Gaia files cover. Of its twenty strongest crowds that no list held I dropped one, a clump beside NGC 7380. Separate programs then judged all twenty blind, mixed with five listed clusters and five chance crowds, and got all ten controls right. They fit place, size, motion and parallax together and count the stars against 3,000 other places of the same field. In 152 shuffled skies (312 square degrees in all), searched in a window around each group's motion and parallax, no chance crowd scored above 86; the nineteen score 134 to 237.
 
 ## Results
 No other place is as full as the group of its field. The finder, Eric Magvas, proposes the names. They are labels, not official; the files keep the S4 labels listed under identifiers.
@@ -139,7 +139,8 @@ Distances are 1-sigma ranges with 0.02 mas allowed for systematic error, or 2-si
 Pictures: [1](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-nineteen-star-groups/picture_1.webp), [2](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-nineteen-star-groups/picture_2.webp), [3](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-nineteen-star-groups/picture_3.webp), [4](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-nineteen-star-groups/picture_4.webp).
 
 ## Discussion
-None of this proves a cluster. Gaia's motions and parallaxes picked the members; only colors, faint stars and a few speeds test them from outside, and Magvas 5, 13 and 21 have no such support. Magvas 12 is the weakest: stars of every motion are 1.5 times denser there than around it, its isolated stars scatter in motion by twice their errors, and its three speeds disagree. Magvas 11, 16, 19 and Eric Michael Magvas 1 also stand in richer spots (1.3 to 1.4 times), but their own excess is 5 to 22 times, too much for a gap in the dust. Known neighbors move differently: HSC 406, 5.5 arcmin from Magvas 9, by 0.75 mas/yr; Theia 4936, 1 arcmin from Magvas 15 but less than half as far from us, by 1.1; CCATS_2691, 15 arcmin from Magvas 13, by 0.23. In our judgment, not a calculation, one or two may turn out not to be clusters. Speeds of five or more stars per group would decide; the giants of Magvas 6, 13 and Eric Michael Magvas 1 are the easiest.
+None of this proves a cluster. Gaia's motions and parallaxes picked the members; only colors, faint stars and a few speeds test them from outside, and Magvas 5, 13 and 21 have no such support. Magvas 12 is the weakest: stars of every motion are 1.5 times denser there than around it, its isolated stars scatter in motion by twice their errors, and its three speeds disagree. Magvas 11, 16, 19 and Eric Michael Magvas 1 also stand in richer spots (1.3 to 1.4 times), but their own excess is 5 to 22 times, too much for a gap in the dust. Known neighbors move differently: HSC 406, 5.5 arcmin from Magvas 9, by 0.75 mas/yr; Theia 4936, 1 arcmin from Magvas 15 but less than half as far from us, by 1.1; CCATS_2691, 15 arcmin from Magvas 13, by 0.23. In my judgment, not a calculation, one or two may turn out not to be clusters. Speeds of five or more stars per group would decide; the giants of Magvas 6, 13 and Eric Michael Magvas 1 are the easiest.
 
 ## Corrections
 - 2027-01-01: my name now stands without the middle name.
+- 2027-01-01: a clearer headline and title, "I" instead of "we", and dates and spelling in the American form. No number changes.

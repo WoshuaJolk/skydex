@@ -31,7 +31,7 @@ def check_inputs():
         if not row or row.startswith('#'):
             continue
         h, name = row.split('  ', 1)
-        if hashlib.sha256(Path(name).read_bytes()).hexdigest() != h:
+        if hashlib.sha256(Path(name).read_bytes().replace(b'\r\n', b'\n')).hexdigest() != h:
             raise SystemExit(f'Input changed: {name}')
         n += 1
     print('Input hashes match for', n, 'files.')

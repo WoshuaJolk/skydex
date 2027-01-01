@@ -1,8 +1,8 @@
 ---
 id: gaia-dr4-five-star-groups
-name: "Five candidate star clusters in Gaia DR4"
+name: "5 candidate star clusters in Gaia DR4"
 batch_count: 5
-short_description: "Five tight knots of faint stars, each drifting as one, that none of the cluster lists we checked contains"
+short_description: "Five candidate star clusters in no list I checked, two of them perhaps 50,000 light-years away"
 claim: "Five compact groups in Gaia DR4 hold 22 to 52 stars of one motion within 1 to 1.5 arcmin, where 4 to 14 are expected, and none of them is in CCATS (Hunt et al. 2026) or the other cluster lists checked. They are candidates: no line-of-sight speeds exist, so no binding is claimed."
 claim_type: candidate
 kind: star-cluster-candidate
@@ -76,24 +76,24 @@ data:
 known_check:
   date: "2026-12-28"
   sources:
-    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, 23 December 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
+    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, December 23, 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
     - "Unified Cluster Catalogue, June 2026 (https://doi.org/10.5281/zenodo.20705026) and its working copy of October 2026, with about 90,000 entries of older lists, among them Hunt and Reffert 2023 and 2024, He et al. 2022, 2023 and 2026, Dias et al. 2021 and 2026, Cantat-Gaudin et al. 2020, Bica et al. 2019"
     - "AstroLink star catalogue, 42,274,805 stars, https://doi.org/10.5281/zenodo.24746797, and its new clusters, https://doi.org/10.5281/zenodo.24863117"
-    - "Sharma and Shreya, version 1.2 of 28 December 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, 27 December 2026, https://doi.org/10.5281/zenodo.25674882; Withers, https://doi.org/10.5281/zenodo.25291091"
+    - "Sharma and Shreya, version 1.2 of December 28, 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, December 27, 2026, https://doi.org/10.5281/zenodo.25674882; Withers, https://doi.org/10.5281/zenodo.25291091"
     - "VizieR (Harvard mirror): 23 older optical and infrared cluster lists within 10 arcmin (Bica, Dias, MWSC, FSR, DBSB, Kronberger, VVV and others) and 25 Gaia-era lists within 6 arcmin"
-    - "NED within 2 arcmin of D0748 and Y1 (no galaxy or cluster); arXiv, Zenodo and the Skydex index of 28 December 2026"
-  result: "No entry with these places and motions, and none of the member stars is a CCATS member. AstroLink puts 12 stars of O and one of X2 into structures of 190,000 stars and more, but names no group at either place. SIMBAD did not answer on 28 December, so that check is missing. Not found means not found in these places."
+    - "NED within 2 arcmin of D0748 and Y1 (no galaxy or cluster); arXiv, Zenodo and the Skydex index of December 28, 2026"
+  result: "No entry with these places and motions, and none of the member stars is a CCATS member. AstroLink puts 12 stars of O and one of X2 into structures of 190,000 stars and more, but names no group at either place. SIMBAD did not answer on December 28, so that check is missing. Not found means not found in these places."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Stars that were born together can drift across the sky side by side for a very long time. We found five small, faint knots of such stars that none of the cluster lists we checked contains, two of them perhaps 50,000 light-years away, but nobody has yet measured whether the stars of a knot also share one speed toward or away from us.
+Stars that were born together can drift across the sky side by side for a very long time. I found five small, faint knots of such stars that none of the cluster lists I checked contains, two of them perhaps 50,000 light-years away, but nobody has yet measured whether the stars of a knot also share one speed toward or away from us.
 
 ## Introduction
-Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalogue of 12,495 entries, on 23 December 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Compact, faint groups in crowded or dusty fields are the hardest for any such search, and these five are of that kind.
+Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalog of 12,495 entries, on December 23, 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Compact, faint groups in crowded or dusty fields are the hardest for any such search, and these five are of that kind.
 
 ## Methods
-D0748 and D1000 came from an automatic search that fixed 1,730 places with part of the stars and counted the rest there; O and X2 came from an earlier search of the northern Milky Way (15 December), and Y1 turned up during the checks. For each group we fitted place, size, motion and parallax together, compared the count with 3,000 other places in the same field, and looked at colors only afterwards. A blind scan of four one-degree fields, which was given only the parallax to look for, not the places or motions, found all five with fit scores of 119 to 229. In twelve shuffled skies the best crowd tight in motion scored 53; crowds broad in motion, as gaps in the dust make them, reached 195.
+D0748 and D1000 came from an automatic search that fixed 1,730 places with part of the stars and counted the rest there; O and X2 came from an earlier search of the northern Milky Way (December 15), and Y1 turned up during the checks. For each group I fitted place, size, motion and parallax together, compared the count with 3,000 other places in the same field, and looked at colors only afterwards. A blind scan of four one-degree fields, which was given only the parallax to look for, not the places or motions, found all five with fit scores of 119 to 229. In twelve shuffled skies the best crowd tight in motion scored 53; crowds broad in motion, as gaps in the dust make them, reached 195.
 
 ## Results
 The finder, Eric Magvas, proposes the names Magvas 1, Magvas 2, Magvas 3, Gribble 1 and Zawodny 1. They are labels, not official names; the working labels in brackets are those of the files.
@@ -111,7 +111,8 @@ Stars of other motions are no more common inside the circles than around them (0
 One picture per group: [D0748](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-five-star-groups/picture_D0748.webp), [Y1](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-five-star-groups/picture_Y1.webp), [O](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-five-star-groups/picture_O.webp), [X2](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-five-star-groups/picture_X2.webp), [D1000](https://raw.githubusercontent.com/dexes-org/skydex/main/findings/assets/gaia-dr4-five-star-groups/picture_D1000.webp).
 
 ## Discussion
-None of this proves a cluster. The ordinary colors of Y1, X2 and D1000 follow no convincing single track, and the crowded stars of Y1 disagree in motion by twice their stated errors, although its ten isolated ones agree. The faint-star test that supports X2 shows no excess at O. In our judgment, which is not a calculation, one of the five may still turn out to be something other than a cluster. We left out a looser moving group, because it is another kind of find. Line-of-sight speeds of five or more stars per group would decide; three stars of O near G 16 and five of D0748 near G 17 are the easiest.
+None of this proves a cluster. The ordinary colors of Y1, X2 and D1000 follow no convincing single track, and the crowded stars of Y1 disagree in motion by twice their stated errors, although its ten isolated ones agree. The faint-star test that supports X2 shows no excess at O. In my judgment, which is not a calculation, one of the five may still turn out to be something other than a cluster. I left out a looser moving group, because it is another kind of find. Line-of-sight speeds of five or more stars per group would decide; three stars of O near G 16 and five of D0748 near G 17 are the easiest.
 
 ## Corrections
 - 2027-01-01: my name now stands without the middle name.
+- 2027-01-01: a clearer headline and title, "I" instead of "we", and dates and spelling in the American form. No number changes.

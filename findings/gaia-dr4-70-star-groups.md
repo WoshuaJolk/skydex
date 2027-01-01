@@ -1,9 +1,9 @@
 ---
 id: gaia-dr4-70-star-groups
-name: "70 candidate star clusters in Gaia DR4, with a measured error rate"
+name: "70 candidate star clusters in Gaia DR4"
 batch_count: 70
-short_description: "70 small knots of faint stars, each drifting as one, in no cluster list we checked; about two are probably wrong"
-claim: "70 compact groups in Gaia DR4 hold 10 to 70 stars of one motion where 0.4 to 38 are expected, were found by two different programs, passed a set of tests, a count by a third program and a blind check by another AI, and are in none of the cluster lists checked, CCATS (Hunt et al. 2026) among them. They are candidates: too few line-of-sight speeds exist to claim that any is bound."
+short_description: "70 candidate star clusters, 69 of them in no list I checked; about two are probably wrong"
+claim: "70 compact groups in Gaia DR4 hold 10 to 70 stars of one motion where 0.4 to 38 are expected, were found by two different programs, and passed a set of tests, a count by a third program and a blind check by an AI. One, Magvas 78, was known before; the other 69 are in none of the cluster lists checked, CCATS (Hunt et al. 2026) among them. They are candidates: too few line-of-sight speeds exist to claim that any is bound."
 claim_type: candidate
 kind: star-cluster-candidate
 uat: ["Open star clusters", "Star clusters", "Proper motions"]
@@ -105,7 +105,7 @@ summary_rows:
   - label: "Distance by parallax"
     value: "2.2 to over 9 kpc"
     dim: "7,000 to over 29,000 light-years"
-  - label: "Judged real, blind, by another AI"
+  - label: "Judged real, blind, by an AI"
     value: "70 of 72, the other two are out"
     dim: "also 12 of 12 known clusters, 1 of 12 chance crowds"
 reproduce:
@@ -133,7 +133,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission"
   measured_by: "Gaia DPAC"
-  found_by: "Eric Magvas. 47 already stood, unreported, on the lists of two earlier searches: 41 on that of 16 December, 20 on that of 27 December, 14 of them on both"
+  found_by: "Eric Magvas. 47 already stood, unreported, on the lists of two earlier searches: 41 on the list of December 16 and 20 on the list of December 27, 14 of them on both"
 data:
   survey: "ESA Gaia"
   release: "Gaia DR4"
@@ -141,24 +141,24 @@ data:
 known_check:
   date: "2026-12-28"
   sources:
-    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, 23 December 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
+    - "CCATS 26.1.0, Hunt et al. 2026 (arXiv:2612.39517, December 23, 2026): all 12,495 entries and 1,548,239 member rows, https://doi.org/10.5281/zenodo.25562149"
     - "Unified Cluster Catalogue, June 2026 (https://doi.org/10.5281/zenodo.20705026) and its working copy of October 2026, with about 90,000 entries of older lists, among them Hunt and Reffert 2023 and 2024, He et al. 2022, 2023 and 2026, Dias et al. 2021 and 2026, Cantat-Gaudin et al. 2020, Bica et al. 2019"
     - "AstroLink star catalogue, 42,274,805 stars, https://doi.org/10.5281/zenodo.24746797, and its new clusters, https://doi.org/10.5281/zenodo.24863117"
-    - "Sharma and Shreya, version 1.2 of 28 December 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, version 0.2 of 28 December 2026, https://doi.org/10.5281/zenodo.25713032; Withers, https://doi.org/10.5281/zenodo.25291091"
+    - "Sharma and Shreya, version 1.2 of December 28, 2026, https://doi.org/10.5281/zenodo.25706242; Ramakrishnan, version 0.2 of December 28, 2026, https://doi.org/10.5281/zenodo.25713032; Withers, https://doi.org/10.5281/zenodo.25291091"
     - "VizieR (Harvard mirror): 15 cluster tables within 6 arcmin of each of the 70"
-    - "New Zenodo records of 26 to 28 December 2026 and the Skydex index of 28 December 2026"
-  result: "No entry of like place and motion, and none of the 1,516 likely member stars is a CCATS member. AstroLink puts 179 of them into its structures, all but two into ones of more than 8,000 stars, and has no group of its own at these places. SIMBAD did not answer on 28 December and NED was not asked, so those checks are missing. Three of the eleven new clusters of the Gaia team (GaiaDR4_OC_8 to 10, arXiv:2612.03738) could not be compared: their places are only on the Strasbourg server, which is down. The other eight are not among the 70. Not found means not found in these places."
+    - "New Zenodo records of December 26 to 28, 2026 and the Skydex index of December 28, 2026"
+  result: "No entry of like place and motion, except for Magvas 78 (see Corrections), and none of the 1,516 likely member stars is a CCATS member. AstroLink puts 179 of them into its structures, all but two into ones of more than 8,000 stars, and has no group of its own at these places. SIMBAD did not answer on December 28 and NED was not asked, so those checks are missing. Three of the eleven new clusters of the Gaia team (GaiaDR4_OC_8 to 10, arXiv:2612.03738) could not be compared: their places are only on the Strasbourg server, which is down. The other eight are not among the 70. Not found means not found in these places."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-Stars born together can drift across the sky side by side for billions of years. We found 70 small, faint knots of such stars, some 7,000 to more than 29,000 light-years away, that no cluster list we checked contains, and we measured how many of them are probably wrong: about two.
+Stars born together can drift across the sky side by side for billions of years. I found 70 small, faint knots of such stars, some 7,000 to more than 29,000 light-years away, 69 of them in no cluster list I checked, and measured how many of them are probably wrong: about two.
 
 ## Introduction
-Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalogue of 12,495 entries, on 23 December 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Here are 70, after [five](https://skydex.org/gaia-dr4-five-star-groups) and [nineteen](https://skydex.org/gaia-dr4-nineteen-star-groups) posted before; none is in two entries.
+Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalog of 12,495 entries, on December 23, 2026 ([arXiv:2612.39517](https://arxiv.org/abs/2612.39517)). Here are 70, after [five](https://skydex.org/gaia-dr4-five-star-groups) and [nineteen](https://skydex.org/gaia-dr4-nineteen-star-groups) posted before; none is in two entries.
 
 ## Methods
-A first program looked for crowds of one motion, without color, in the third of the band within 15 degrees of the Milky Way's plane that our Gaia files cover. It gave 581 that no list held. Nineteen of the 20 strongest are in our last entry. A second program of another kind, which links stars that agree in place, motion and parallax, then searched the same fields blind. It sees 529 of the other 561 again (one would be luck), and 220 at a strict limit that shuffled skies pass about once. Its tests were fixed before we saw a result. Each group here passed all of them:
+A first program looked for crowds of one motion, without color, in the third of the band within 15 degrees of the Milky Way's plane that my Gaia files cover. It gave 581 that no list held. Nineteen of the 20 strongest are in my last entry. A second program of another kind, which links stars that agree in place, motion and parallax, then searched the same fields blind. It sees 529 of the other 561 again (one would be luck), and 220 at a strict limit that shuffled skies pass about once. Its tests were fixed before I saw a result. Each group here passed all of them:
 
 - the second program finds it at the strict limit, and no other place in its field scores as high;
 - the brighter half of its stars predicts the fainter half, and the reverse;
@@ -168,7 +168,7 @@ A first program looked for crowds of one motion, without color, in the third of 
 
 A third program counted the 75 groups left against 3,000 other places each. Two did not pass, and one shares stars with a listed cluster; these three are out.
 
-Last, an AI of another maker (Gemini) judged 96 places blind, with its own programs: the 72 groups left, 12 listed clusters that look alike, and 12 chance crowds, each the strongest of 50,000 tries in a field without a listed cluster. It called 70 of the 72 real and was unsure of two, which are out as well. It also called real all 12 listed clusters and one of the 12 chance crowds, which Ramakrishnan (2026) had found, tested and dropped.
+Last, an AI (Gemini) judged 96 places blind, with its own programs: the 72 groups left, 12 listed clusters that look alike, and 12 chance crowds, each the strongest of 50,000 tries in a field without a listed cluster. It called 70 of the 72 real and was unsure of two, which are out as well. It also called real all 12 listed clusters and one of the 12 chance crowds, which Ramakrishnan (2026) had found, tested and dropped.
 
 ## Results
 **How many are wrong?** The colors of all 140 crowds that passed the other tests are a mixture of real clusters (84%, 78 to 88%) and empty places, if real clusters look like well-known ones thinned to the same richness. After the color test 3% (2 to 4%) are wrong. Measured against older listed clusters of like strength, none is. Chance adds almost nothing: four shuffled skies sent through both search programs and all tests except the witness left one group. The tests are strict: known clusters of this richness pass them one time in three.
@@ -191,7 +191,7 @@ The finder, Eric Magvas, proposes the names. They are labels, not official; the 
 Distances are 1-sigma ranges. All 70 are in `catalog.csv`.
 
 ## Discussion
-None of this proves a cluster. Gaia's motions picked every member, and all programs read the same files; only colors and a few speeds test the groups from outside. Six of the 70 have two or more stars with a speed: two agree well, two weakly, and two (Magvas 35 and Magvas 52) not at all. A group may still be part of a larger young complex that our test missed. Speeds of five or more stars per group would decide.
+None of this proves a cluster. Gaia's motions picked every member, and all programs read the same files; only colors and a few speeds test the groups from outside. Six of the 70 have two or more stars with a speed: two agree well, two weakly, and two (Magvas 35 and Magvas 52) not at all. A group may still be part of a larger young complex that my test missed. Speeds of five or more stars per group would decide.
 
 
 ## Corrections
@@ -199,3 +199,4 @@ None of this proves a cluster. Gaia's motions picked every member, and all progr
 - 2026-12-29: SIMBAD, which did not answer on 28 December, was asked through its South African copy (data to April 2026). It has no cluster within 3 arcmin of any of the 70; the nearest is King 20, 3.9 arcmin from Magvas 58, with a different motion.
 - 2027-01-01: An even earlier list has a cluster candidate at the place of Magvas 78: number 205 of 331 in a web list by P. W. Lucas (2009), from the UKIDSS infrared survey. Details: [follow-up](https://skydex.org/gaia-dr4-70-star-groups#followup-magvas-78-known-since-2019).
 - 2027-01-01: my name now stands without the middle name.
+- 2027-01-01: the headline, the claim, the summary and the title of the picture said that none of the 70 is in a list I checked. That is wrong for Magvas 78, as the first correction above says. They now say 69 of the 70. No number of any group changes. Also a shorter title, "I" instead of "we", and dates and spelling in the American form.
