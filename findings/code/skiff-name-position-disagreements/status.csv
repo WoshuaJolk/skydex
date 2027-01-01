@@ -1,0 +1,127 @@
+recno,name,other_star,status,supports,sep_named_arcmin
+68780,HD 11143,,agrees_on_recheck,,0.00
+143483,HD 20525,HD 20535,counted,number+magnitude,1357.75
+148975,HD 21619,HD 21629,open,number,359.88
+160490,HD 24212,HD 24213,counted,number+magnitude+type,6284.89
+215424,HD 290233,HD 290231,agrees_on_recheck,,0.00
+215425,HD 290233,HD 290231,agrees_on_recheck,,0.00
+222826,HD 271253,,no_one_slip_star,,59.61
+234551,HD 244782,,no_one_slip_star,,11.38
+244851,HD 245266,HD 245261,counted,number+magnitude+other_row,439.19
+256346,HD 246886,,no_one_slip_star,,10.39
+256457,HD 38292,HD 38392,counted,number+magnitude+other_row,1063.56
+257668,HD 247103,HD 247102,open,number,30.70
+259794,HD 247864,,no_one_slip_star,,46.29
+267966,HD 249663,,no_one_slip_star,,58.49
+273973,HD 251150,,no_one_slip_star,,37.62
+274751,HD 251269,,no_one_slip_star,,17.71
+276975,HD 42502,,agrees_on_recheck,,0.00
+280509,HD 235638,HD 253638,open,number,6371.63
+284262,HD 44432,HD 44342,counted,number+magnitude+type+other_row,5459.65
+285279,HD 44415,HD 44414,open,number+other_row,11.27
+290198,HD 258853,,no_one_slip_star,,33.67
+322929,HD 52597,HD 51597,counted,number+magnitude,1403.95
+323270,HD 51756 B,,no_one_slip_star,,60.00
+362022,HD 66748,,agrees_on_recheck,,0.00
+370722,HD 60981,HD 69081,counted,number+magnitude+type+other_row,1899.27
+412692,HD 80012,HD 80112,counted,number+magnitude,3554.69
+414546,HD 80031,,agrees_on_recheck,,0.00
+415470,HD 80673,HD 80693,counted,number+magnitude+type,7651.36
+425229,HD 89239 B,HD 82939,no_one_slip_star,,804.78
+425230,HD 89239 B,HD 82939,no_one_slip_star,,804.78
+425231,HD 89239 B,HD 82939,no_one_slip_star,,804.78
+430610,HD 12070,HD 21070,counted,number+type,8426.32
+434497,HD 85364,HD 85634,counted,number+magnitude,527.43
+435483,HD 86338 B,HD 86388,counted,number+other_row,5923.65
+435492,HD 86338 A,HD 86388,counted,number+magnitude+type+other_row,5923.52
+439713,HD 308840,HD 304840,counted,number+magnitude+other_row,721.69
+439714,HD 308840,HD 304840,counted,number+magnitude+other_row,721.69
+444013,HD 89075,HD 88075,open,number,929.35
+446010,HD 89538,HD 88538,counted,number+magnitude+type+other_row,1695.10
+454893,HD 90699,HD 90599,no_one_slip_star,,4307.83
+504379,HD 101404,HD 101414,open,number,2524.82
+504381,HD 101404,HD 101414,open,number,2524.82
+512905,HD 102381,HD 103381,counted,number+magnitude+type+other_row,102.61
+517780,HD 194449,HD 104449,counted,number+magnitude+type,4324.26
+525547,HD 106144,HD 106114,counted,number+magnitude+other_row,5186.02
+563635,HD 113810,HD 113180,counted,number+magnitude+type+other_row,6951.32
+601658,HD 142203,HD 124203,counted,number+magnitude,1668.92
+607501,HD 125826,,agrees_on_recheck,,0.00
+619827,HD 129881,HD 129981,counted,number+magnitude+other_row,1775.96
+619828,HD 129881,HD 129981,counted,number+magnitude+other_row,1775.96
+619830,HD 129881,HD 129981,counted,number+magnitude+type+other_row,1775.96
+624494,HD 131594,HD 131954,counted,number+magnitude+type,2819.41
+632612,HD 135263,HD 135264,counted,number+magnitude+type,512.11
+636391,HD 141846,,no_one_slip_star,,1829.59
+658571,HD 114110,HD 144110,counted,number+magnitude,3565.35
+667422,HD 146090,,no_one_slip_star,,11.04
+674438,HD 149296,HD 148296,counted,number+magnitude+type,3538.07
+675254,HD 147553 A,HD 148553,counted,number+magnitude+type,3584.82
+675255,HD 147553 B,HD 148553,open,number,3584.80
+682101,HD 150051,HD 150041,counted,number+magnitude+type+other_row,2801.95
+684174,HD 150472 B,HD 150742,counted,number+other_row,513.13
+691017,HD 329211,HD 329271,open,number,69.03
+691018,HD 329211,HD 329271,open,number,69.03
+692517,HD 329211,HD 329311,counted,number+magnitude,38.09
+704844,HD 157361,,no_one_slip_star,,1836.73
+706011,HD 159228,HD 158228,counted,number+magnitude+type,1172.32
+731721,HD 313848,HD 313846,open,number+magnitude+type+other_row,11.37
+733756,HD 167705,HD 165705,counted,number+other_row,424.46
+733758,HD 167705,HD 165705,counted,number+other_row,424.46
+767397,HD 173369 B,HD 173360,open,number,3456.88
+863753,HD 184691,HD 184961,counted,number+magnitude+type+other_row,4826.36
+882623,HD 225525,HD 225575,counted,number+other_row,334.95
+931379,HD 191894 B,HD 191984,counted,number+other_row,2780.54
+933975,HD 351652,,no_one_slip_star,,79.53
+934114,HD 228194,,no_one_slip_star,,493.57
+939521,HD 229113,HD 229119,agrees_on_recheck,,0.00
+942271,HD 197118,HD 191718,counted,number+magnitude,7835.43
+951447,HD 197049,HD 197409,counted,number+type,3027.42
+958891,HD 199402,HD 199403,open,number,456.96
+959319,HD 200007 B,,no_one_slip_star,,4079.95
+968808,HD 202945,HD 202495,counted,number+type,1539.33
+981747,HD 206935,HD 205935,counted,number+magnitude+type+other_row,1236.72
+1032344,HD 219157,,agrees_on_recheck,,0.00
+1032361,HD 219158,,agrees_on_recheck,,0.00
+1034593,HD 219739,HD 219738,counted,number+type,1048.55
+1040274,HD 228876,HD 220876,counted,number+magnitude+type,4031.48
+1044813,HD 221866,HD 221886,counted,number+magnitude+other_row,2660.22
+1054886,HD 222839,HD 223839,counted,number+magnitude+other_row,3998.43
+5687,BD+57 2864,BD+57 2862,no_one_slip_star,,20.43
+106608,BD+58 38,BD+58 385,counted,number+magnitude+type+other_row,814.03
+152413,BD+57 735,BD+57 734,agrees_on_recheck,,0.00
+152414,BD+57 735,BD+57 734,agrees_on_recheck,,0.00
+184872,BD+36 993,BD+36 933,counted,number+type,218.78
+185385,BD+27 697,,agrees_on_recheck,,0.00
+290506,BD-09 1499,,no_one_slip_star,,27.64
+432418,CD-49 5033,CD-48 5033,counted,number+magnitude,220.28
+536350,BD+23 2459,BD+24 2459,open,number+other_row,90.32
+586572,CD-34 9027,CD-34 9097,counted,number+other_row,62.79
+679407,BD-03 3968 B,,no_one_slip_star,,19.61
+724158,BD-21 6505,,no_one_slip_star,,4991.27
+740895,BD-19 4981,BD-12 4981,counted,number+magnitude+type,457.24
+764873,BD-09 4921,BD-09 4821,counted,number+magnitude,184.20
+838002,BD+41 3345,BD+42 3345,open,number,80.53
+878343,BD+40 3852,BD+40 3850,agrees_on_recheck,,0.00
+897827,BD+38 3874,BD+38 3784,counted,number+magnitude,131.40
+898197,BD+39 3952,BD+39 3932,counted,number+type,45.23
+913014,BD+38 3842,BD+38 3849,counted,number+type,22.36
+920336,BD+38 3844,BD+36 3844,counted,number+type+other_row,156.55
+921784,BD+38 3983,BD+38 3893,counted,number+magnitude+type+other_row,147.31
+939339,BD+33 3873,BD+33 3877,no_one_slip_star,,19.12
+942228,BD+39 4145,BD+39 4195,open,number,79.48
+942230,BD+39 4145,BD+39 4195,open,number,79.48
+954579,BD+45 3293,BD+45 3291,agrees_on_recheck,,0.00
+955049,BD+30 3197,BD+30 4197,counted,number+type,1864.55
+956612,BD+28 3915,BD+28 3916,open,number,11.32
+992534,BD+65 711,BD+65 1711,open,number+other_row,2916.70
+1003015,BD+56 2754,,no_one_slip_star,,37.69
+1012551,BD+36 4868,,agrees_on_recheck,,0.00
+1012552,BD+36 4868,,agrees_on_recheck,,0.00
+1018383,BD+50 2798,BD+50 3798,counted,number+type,1824.57
+1029805,BD+73 1012,BD+73 1013,counted,number+magnitude,19.74
+1041425,BD+48 4065,BD+48 4067,open,number+magnitude,12.47
+1041426,BD+48 4065,BD+48 4067,open,number+magnitude,12.47
+1041427,BD+48 4065,BD+48 4067,open,number+magnitude,12.47
+1041769,BD+48 4067,BD+48 4065,open,number+magnitude,12.47
+1055114,BD+76 934,BD+76 936,open,number,44.63
