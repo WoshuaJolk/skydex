@@ -1,0 +1,23 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name Samir Mohammad
+! institution University of Illinois Urbana-Champaign
+# observers
+! name Cerro Tololo Inter-American Observatory
+# measurers
+! name Samir Mohammad
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! name Blanco 4.0-m + DECam
+# software
+! objectDetection Multi-epoch astrometric orbit association
+# comment
+! line Public archival DECam positions from the NOIRLab Astro Data Archive
+trkSub|mode|stn|obsTime                 |ra          |dec         |rmsRA |rmsDec|astCat|mag   |rmsMag|band|remarks
+T24108| CCD|W84|2024-08-10T02:02:42.720Z|324.08809304|-17.55404902|0.1215|0.1215|Gaia3|23.676|0.1720|   r|NOIRLab DECam exposure 1317779, raw S/N 5.63, centroid offset 0.15 arcsec
+T24108| CCD|W84|2024-08-11T04:13:57.550Z|324.06433702|-17.56188500|0.1317|0.1317|Gaia3|23.630|0.1920|   r|NOIRLab DECam exposure 1318285, raw S/N 4.35, centroid offset 0.11 arcsec

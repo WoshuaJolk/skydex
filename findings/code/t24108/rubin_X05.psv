@@ -1,0 +1,29 @@
+# version=2022
+# observatory
+! mpcCode X05
+! name Vera C. Rubin Observatory
+# submitter
+! name Samir Mohammad
+! institution University of Illinois Urbana-Champaign
+# observers
+! name Vera C. Rubin Observatory
+# measurers
+! name Samir Mohammad
+# telescope
+! design Modified Paul-Baker
+! aperture 8.4
+! detector CCD
+! name Simonyi Survey Telescope - LSSTCam
+# software
+! astrometry LSST Science Pipelines
+! photometry LSST Science Pipelines
+! objectDetection Multi-epoch astrometric orbit association
+# fundingSource National Science Foundation; Department of Energy
+trkSub |mode|stn|obsTime                 |ra          |dec         |rmsRA |rmsDec|rmsCorr|astCat|mag   |rmsMag|band|photCat |obsSubID
+T24108|CCD|X05|2025-07-18T05:09:15.471Z|326.14124562|-16.88189879|0.2706|0.2588|-0.0092|Gaia3|23.711|0.1789|Lr|LSST2502|LSST-DP2-DS-745539304806678549
+T24108|CCD|X05|2025-07-19T08:55:27.902Z|326.11969910|-16.88991152|0.1547|0.1218|-0.1188|Gaia3|23.834|0.1955|Lr|LSST2502|LSST-DP2-DS-745543715597582420
+T24108|CCD|X05|2025-07-20T09:24:34.990Z|326.10056084|-16.89697675|0.0791|0.0894|-0.0049|Gaia3|23.497|0.1339|Lr|LSST2502|LSST-DP2-DS-745548143683698776
+T24108|CCD|X05|2025-07-29T08:23:21.105Z|325.92404602|-16.96116372|0.1416|0.1184|0.4027|Gaia3|23.911|0.2083|Li|LSST2502|LSST-DP2-DS-745587688003338272
+T24108|CCD|X05|2025-08-14T08:14:20.496Z|325.58511832|-17.07819830|0.1109|0.1127|-0.0201|Gaia3|23.166|0.1607|Lr|LSST2502|LSST-DP2-DS-745658048288653333
+T24108|CCD|X05|2025-08-14T08:48:02.650Z|325.58463341|-17.07833626|0.1207|0.1331|-0.1149|Gaia3|23.010|0.2017|Li|LSST2502|LSST-DP2-DS-745658054731104281
+T24108|CCD|X05|2025-08-15T02:54:40.732Z|325.56834534|-17.08380170|0.1646|0.2219|-0.0184|Gaia3|23.175|0.1860|Lr|LSST2502|LSST-DP2-DS-745662429027368984
