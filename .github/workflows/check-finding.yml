@@ -34,13 +34,8 @@ jobs:
         if: github.event_name == 'pull_request'
         run: |
           mkdir -p /tmp/trusted_scripts
-          git show "origin/${GITHUB_BASE_REF}:scripts/check_finding.py" > /tmp/trusted_scripts/check_finding.py
-          git show "origin/${GITHUB_BASE_REF}:scripts/check_pr_policy.py" > /tmp/trusted_scripts/check_pr_policy.py
-          git show "origin/${GITHUB_BASE_REF}:scripts/verify_ades_sig.py" > /tmp/trusted_scripts/verify_ades_sig.py 2>/dev/null || true
-          git show "origin/${GITHUB_BASE_REF}:scripts/chart.py" > /tmp/trusted_scripts/chart.py 2>/dev/null || rm -f /tmp/trusted_scripts/chart.py
-          git show "origin/${GITHUB_BASE_REF}:scripts/uat.py" > /tmp/trusted_scripts/uat.py 2>/dev/null || true
-          git show "origin/${GITHUB_BASE_REF}:scripts/uat_vocab.json" > /tmp/trusted_scripts/uat_vocab.json 2>/dev/null || true
-          git show "origin/${GITHUB_BASE_REF}:scripts/rubin_keys.json" > /tmp/trusted_scripts/rubin_keys.json 2>/dev/null || true
+          # Everything in scripts/, so a new file can never be forgotten here.
+          git archive "origin/${GITHUB_BASE_REF}" scripts | tar -x -C /tmp/trusted_scripts --strip-components=1
           if git diff --name-only --diff-filter=ACMR "origin/${GITHUB_BASE_REF}...HEAD" -- 'findings/**/*.psv' | grep -q .; then
             echo "needs_crypto=true" >> "$GITHUB_OUTPUT"
           else

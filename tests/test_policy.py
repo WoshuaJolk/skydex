@@ -7,7 +7,7 @@ from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-from scripts import check_pr_policy as policy
+from scripts.check_pr_policy import policy
 
 
 class PolicyTests(unittest.TestCase):

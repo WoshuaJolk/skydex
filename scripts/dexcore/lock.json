@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "files": {
+    "__init__.py": "196d51e74e314d505023394d4cf5c05e9a137854ec00ea3245103f1c4f5385a4",
+    "config.py": "5da1e2c4e0c79684654ce1c4eece8c8cd561372352cb36d86c57103574dd4ebd",
+    "merge.py": "b424fb2ab811d00bf3e167d2f5f81b23b7910ea13c8849dcab14bdcdab0a36ed",
+    "notices.py": "8ab934364d47c84329ca126956e3577d06c83271af36c21758c93d2b7927cffd",
+    "policy.py": "5f7307de07b6de6a052f890e56b9fb19e6ca131a9f1b7dd2a200b58c4f3f6541",
+    "recheck.py": "6e625cd8168adb52a469154a0ea9f602298ed0293d8ead023352355f7bf80218"
+  }
+}

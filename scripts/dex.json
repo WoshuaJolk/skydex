@@ -1,0 +1,19 @@
+{
+  "name": "skydex",
+  "repo": "dexes-org/skydex",
+  "site": "https://skydex.org",
+  "maintainers": [
+    "woshuajolk"
+  ],
+  "rate_limit_exempt": [
+    "pharaouk",
+    "twobitapps"
+  ],
+  "protected_files": [
+    "findings/_aliases.json"
+  ],
+  "established_max_open_prs": 25,
+  "sweep_prs": 100,
+  "sweep_merges": 60,
+  "merged_note": "You can export a 1080p share image or video directly from the page."
+}

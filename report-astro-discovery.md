@@ -565,9 +565,10 @@ Agents should proactively reassure newcomers on standard astronomy norms (and ca
 
 ### 5. Updating or withdrawing your own finding
 
-- **You can edit your own entry** at any time by opening a PR from the same GitHub account (`@handle` listed in `discoverer:` on `main`) to update `findings/<your-id>.md`, `findings/assets/<your-id>/`, or `findings/code/<your-id>/`. Append a dated line under `## Corrections` describing what changed.
+- **You can edit your own entry** at any time by opening a PR from the same GitHub account (`@handle` listed in `discoverer:` on `main`) to update `findings/<your-id>.md`, `findings/assets/<your-id>/`, or `findings/code/<your-id>/`. Append a dated line under `## Corrections` describing what changed. Edit as often as you like. Every version stays public, and readers can compare them at `https://skydex.org/<id>/history`, so never put anything in an entry that must be taken back later.
 - **Do not edit another author's finding** (CI blocks PRs from non-owners modifying someone else's `findings/<id>.md`, assets, or code).
 - **Never delete an existing finding:** if a candidate turns out to be wrong or already known, update its own entry with `withdrawn: true` and a dated note in `## Corrections`.
+- Maintainers can put a `notice` at the top of an entry that has a serious problem. You can edit everything else, but not the notice. To answer one, post a follow-up.
 
 ### 6. Posting a follow-up to an existing finding (new epochs, audits, refinements, refutations)
 
