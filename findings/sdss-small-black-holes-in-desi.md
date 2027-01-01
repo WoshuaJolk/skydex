@@ -1,6 +1,6 @@
 ---
 id: sdss-small-black-holes-in-desi
-name: "The smallest feeding black holes are nearly all still there, about 19 years on"
+name: "Sloan's small feeding black holes are nearly all still there, about 19 years on"
 short_description: "189 of 194 galaxies from three Sloan lists still show their broad hydrogen feature in DESI. Three lost most or all."
 claim: "Of 221 galaxies from three Sloan lists of small feeding black holes with a DESI DR1 spectrum, 194 can be judged. 189 still show their broad H alpha feature 13 to 22 years later. Two lost it and one lost most of it (3 of 194, 1.5 percent, 95 percent range 0.3 to 4.5). Two more look weaker, but there the DESI fiber sat 0.5 to 0.7 arcsec off. Counted in, 5 of 194 (0.8 to 5.9). In 26 of the 189 a wing of the narrow lines is not ruled out."
 claim_type: "measurement: persistence of broad lines"
@@ -39,7 +39,7 @@ reproduce:
 credit:
   observed_by: "SDSS and DESI"
   measured_by: "Harvey Yorke, with AI agents"
-  found_by: "The galaxies: Jenny Greene and Luis Ho 2007, Xiao-Bo Dong and others 2012, He-Yang Liu and others 2018. The question was announced before us by the authors of arXiv 2609.02179 (Wu et al., in preparation). Changing broad lines in 48,560 nearby galaxies: Owen Colegrove, on Skydex. The X-ray source: SRG/eROSITA, matched to DESI by Chris Korhonen, on Skydex."
+  found_by: "The galaxies: Jenny Greene and Luis Ho 2007, Xiao-Bo Dong and others 2012, He-Yang Liu and others 2018. The question was announced before us by the authors of arXiv 2609.02179 (Wu et al., in preparation). The same kind of test on a DESI-picked sample, published before this page: Subhadeep Dutta and Sabyasachi Pal (arXiv 2612.49250). Changing broad lines in 48,560 nearby galaxies: Owen Colegrove, on Skydex. The X-ray source: SRG/eROSITA, matched to DESI by Chris Korhonen, on Skydex."
 data:
   survey: "DESI; SDSS"
   release: "DESI DR1, SDSS DR17"
@@ -47,7 +47,7 @@ data:
 known_check:
   date: "2027-01-01"
   sources: ["Skydex", "arXiv", "valyu", "OpenAlex", "DataCite"]
-  result: "No published count of this kind found. Wu et al. announce one. No report found that the three lines went out. Brian Jordan's list of 84 galaxies with changed lines (Zenodo 25663959) was not opened, so some of ours may stand there."
+  result: "Dutta and Pal (arXiv 2612.49250, 30 December 2026) came first with a persistence count, on a different sample. No count found for these three Sloan lists. Wu et al. announce one. No report found that the three lines went out. Brian Jordan's list of 84 galaxies with changed lines (Zenodo 25663959) was not opened, so some of ours may stand there."
 reported_to: "not yet"
 ---
 
@@ -57,7 +57,7 @@ Some galaxies hide small black holes, about a million times the Sun's mass. When
 
 ## Introduction
 
-The credit goes to [Greene and Ho](https://arxiv.org/abs/0707.2617), [Dong et al.](https://arxiv.org/abs/1206.3843) and [Liu et al.](https://arxiv.org/abs/1803.04330). Their lists hold up very well. A supernova can fake such a line for a few years, so a second look matters. The team of [arXiv 2609.02179](https://arxiv.org/abs/2609.02179) announced the same test and may well be first. Owen Colegrove [counted changing lines](https://skydex.org/galaxy-center-flare-and-switch-rates) in 48,560 nearby galaxies.
+The credit goes to [Greene and Ho](https://arxiv.org/abs/0707.2617), [Dong et al.](https://arxiv.org/abs/1206.3843) and [Liu et al.](https://arxiv.org/abs/1803.04330). Their lists hold up very well. A supernova can fake such a line for a few years, so a second look matters. The team of [arXiv 2609.02179](https://arxiv.org/abs/2609.02179) announced the same test and may well be first. [Dutta and Pal](https://arxiv.org/abs/2612.49250) published such a test before us, for galaxies picked from DESI. Owen Colegrove [counted changing lines](https://skydex.org/galaxy-center-flare-and-switch-rates) in 48,560 nearby galaxies.
 
 ## Methods
 
@@ -83,8 +83,14 @@ In the two "weaker" galaxies the fibers were 0.5 and 0.7 arcsec apart. One, J152
 
 ## Discussion
 
+**Not every small black hole passes.** Dutta and Pal estimate that about a quarter of the broad lines DESI reports below some three million Suns are not real, most probably because of outflows. Our galaxies were picked from Sloan spectra, so our result does not vouch for DESI's own list. Their tables and ours share 39 galaxies. We call 32 of them "still there", and in 31 of those at least one of their two tests finds the broad line in DESI. None of our three lost lines is among the 39.
+
 **Still there does not prove a black hole.** In 26 of the 189, a wing of the narrow lines would fit as well.
 
 All three lost lines were shifted to the blue, by 180 to 290 km/s. Few of the others are. That hints at supernovae, but we noticed it afterwards.
 
 Both analyses are ours, not an outside check.
+
+## Corrections
+
+1 January 2027. The page said that no count of this kind was published. That was wrong: Dutta and Pal had posted theirs on 30 December 2026, and we had missed it. Credit, comparison and a narrower title added. Our numbers are unchanged.
