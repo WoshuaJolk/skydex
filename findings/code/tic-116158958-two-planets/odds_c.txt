@@ -1,0 +1,5 @@
+6 runs of 200000
+light and sky only: planet of this star 0.9831, planet of an unseen star 0.0139, no planet 0.0030 | not a planet of this star: single runs 0.0111 to 0.0219
+   cases above 0.0005: TP 0.8338, PTP 0.1493, STP 0.0139, BEBx2P 0.0013, SEBx2P 0.0010
+with Gaia speeds: planet of this star 0.9831, planet of an unseen star 0.0139, no planet 0.0030 | not a planet of this star: single runs 0.0111 to 0.0219
+   cases above 0.0005: TP 0.8338, PTP 0.1493, STP 0.0139, BEBx2P 0.0013, SEBx2P 0.0010

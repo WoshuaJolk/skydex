@@ -1,0 +1,59 @@
+{
+ "b": {
+  "speeds": 39,
+  "first_and_last_year": [
+   2014.9,
+   2020.0
+  ],
+  "typical_error_km_s": 1.29,
+  "scatter_km_s": 1.74,
+  "chi2_constant": [
+   61.8,
+   38
+  ],
+  "swing_km_s": [
+   -0.22,
+   0.4
+  ],
+  "swing_of_one_jupiter_mass_km_s": 0.136,
+  "mass_limit_3_sigma_jupiter": 8.8
+ },
+ "c": {
+  "speeds": 39,
+  "first_and_last_year": [
+   2014.9,
+   2020.0
+  ],
+  "typical_error_km_s": 1.29,
+  "scatter_km_s": 1.74,
+  "chi2_constant": [
+   61.8,
+   38
+  ],
+  "swing_km_s": [
+   -0.4,
+   0.33
+  ],
+  "swing_of_one_jupiter_mass_km_s": 0.108,
+  "mass_limit_3_sigma_jupiter": 9.2
+ },
+ "d": {
+  "speeds": 39,
+  "first_and_last_year": [
+   2014.9,
+   2020.0
+  ],
+  "typical_error_km_s": 1.29,
+  "scatter_km_s": 1.74,
+  "chi2_constant": [
+   61.8,
+   38
+  ],
+  "swing_km_s": [
+   -0.26,
+   0.33
+  ],
+  "swing_of_one_jupiter_mass_km_s": 0.094,
+  "mass_limit_3_sigma_jupiter": 10.6
+ }
+}

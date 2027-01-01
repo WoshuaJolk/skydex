@@ -1,0 +1,38 @@
+[
+ {
+  "strength": 13.93,
+  "range_days": [
+   3.0,
+   8.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 1.62e-11,
+  "draws": 180,
+  "expected_chance_signals_per_star": 1.62e-11,
+  "upper_95": 1.97e-11,
+  "expected_in_61798_stars": 1e-06,
+  "upper_95_in_61798_stars": 1.22e-06,
+  "share_of_strongest_period": 0.058,
+  "seconds": 188,
+  "note": "counted in the official light, averaged in slightly shifted 10-minute steps"
+ },
+ {
+  "strength": 13.93,
+  "range_days": [
+   3.0,
+   8.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.0,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.0,
+  "upper_95": 0.0,
+  "expected_in_61798_stars": 0.0,
+  "upper_95_in_61798_stars": 0.0,
+  "share_of_strongest_period": 0,
+  "seconds": 146,
+  "note": "counted in the official light, averaged in slightly shifted 10-minute steps"
+ }
+]
