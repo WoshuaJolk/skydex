@@ -23,13 +23,30 @@ WFC3/UVIS, all public. Each visit has 8 or 12 exposures of 70 s in F350LP. Visit
 - For the prograde fit we compute unweighted RMS offsets separately in east and north. For each visit we divide the residual along each error axis by its uncertainty and take the length of that two-dimensional vector. The maximum is 1.69 on 24 July 2019.
 - Markers sit 0.14 to either side of each visit number for readability. Both bars show the same measurement error because both residuals use the same position. These bars give the root mean square of the two coordinate errors for each visit. They exclude uncertainty in the predicted orbit. The chart compares the fixed 2019 prograde orbit with a fit to all nine visits (11 degrees of freedom).
 
+## Picture with both orbits
+
+Twelve F350LP exposures of 12 August 2019, combined by median and smoothed by 20 mas. Gonggong is removed as for the measurement. A grey disc of 150 mas covers what is
+left at its place, marked by the white cross. Both orbits are prograde and are drawn as seen on that date. Each circle is the place at the time of the exposures and not an error.
+We chose this night because the two orbits differ most there (66 mas). Our fit includes its position, so the match with our orbit is not an independent test.
+
 ## Limits
 
 - The adopted systematic allowance of 0.10 × 10²¹ kg is a judgment. Dividing the mass difference by the quadrature sum of the quoted errors gives 4.1, or 2.7 with that allowance. Both calculations ignore covariance. The studies share the 2009 and 2010 positions and use overlapping 2017 imaging, so neither ratio establishes a statistical significance.
 - Both filter fits retain the two published positions. The filter selection applies only to 2017 and 2019.
 - **Filters:** F350LP 2.15 ± 0.06 against F606W with F814W 1.92 ± 0.09. In three of the seven visits they disagree by 1.6 to 2.6σ on the distance from Gonggong.
-- **Brightness:** Xiangliu is fainter than in the paper by 0.25 (3 October 2017), 0.41 (18 October), 0.43 (5 December) and 0.74 mag (11 October, F814W).
-  Artificial companions come back with 78 to 105% of their light*, a loss of at most 0.25 mag.
+- **Brightness:** Xiangliu is fainter than in the paper by 0.25 (3 October 2017), 0.41 (18 October), 0.42 (5 December) and 0.75 mag (11 October, F814W).
+  The same exposures gave both values, so Xiangliu itself cannot have changed. Twelve artificial companions per visit, with 0.85% of Gonggong's light, show that our
+  fit loses up to 0.33 mag*. (An earlier version said 0.25 mag, from brighter companions.) Magnitudes fainter than Gonggong:
+
+  | Visit, filter | Kiss et al. (2019) | Our fit* | Corrected for the loss* | Aperture of 2 pixels* |
+  |---|---:|---:|---:|---:|
+  | 3 October 2017, F606W | 4.93 ± 0.30 | 5.18 | 5.15 ± 0.33 | 4.79 ± 0.26 |
+  | 18 October 2017, F606W | 4.65 ± 0.15 | 5.06 | 4.84 ± 0.14 | 5.15 ± 0.24 |
+  | 5 December 2017, F606W | 4.64 ± 0.17 | 5.06 | 5.01 ± 0.17 | 4.93 ± 0.13 |
+  | 11 October 2017, F814W | 5.01 ± 0.15 | 5.76 | 5.43 ± 0.30 | 5.32 ± 0.16 |
+
+  Gonggong's own halo may explain part of the rest. Left in, it would bring the apertures of the last three rows to 4.90, 4.74 and 5.13*. We have not repeated the
+  subtraction of Kiss et al., so this is a possibility and not a finding.
 - **Detector:** WFC3 loses and smears some light of faint sources as it is read out. The files are corrected for it, and nothing beyond that was tested.
 - **Shape of Gonggong:** the fit is a plain ellipse. Proudfoot et al. (2024, arXiv:2403.12783) needed a strongly flattened Gonggong to fit the six older
   positions, and suspected that this was not real. The nine positions need no such term.

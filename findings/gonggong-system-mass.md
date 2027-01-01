@@ -17,10 +17,18 @@ affiliation: "Independent researcher"
 discovered_date: "2027-01-01"
 viewer: data-plot
 images:
-  cutout: findings/assets/gonggong-system-mass/2019-07-30.webp
-  cutout_label: "Gonggong, with faint Xiangliu 0.5 arcsec below it · Hubble F350LP · 2019-07-30, north up, east left"
+  cutout: findings/assets/gonggong-system-mass/2019-08-12-orbits.webp
+  cutout_label: "Xiangliu on 2019-08-12, Gonggong's light removed. Blue: our orbit. Orange: 2019 orbit. Circles: predicted places"
+  cutouts:
+    - src: findings/assets/gonggong-system-mass/2019-08-12-orbits.webp
+      label: "Xiangliu on 2019-08-12, Gonggong's light removed. Blue: our orbit. Orange: 2019 orbit. Circles: predicted places"
+      crosshair: false
+    - src: findings/assets/gonggong-system-mass/2019-07-30-close.webp
+      label: "Gonggong, with faint Xiangliu 0.5 arcsec below it, on 2019-07-30"
+      crosshair: false
   crosshair: false
-  fov_arcsec: 2.4
+  fov_arcsec: 1.2
+  scale_label: "Hubble F350LP, 1.2 arcsec field, north up, east left"
 coords:
   ra_deg: 336.54915
   dec_deg: -11.85307
@@ -129,8 +137,12 @@ The root mean square residuals are 2.9 mas east and 4.2 mas north. The largest n
 Our retrograde fit gives the same mass (χ² = 9.1). Omitting each of our seven visits in turn gives masses from 2.08 to 2.14 × 10²¹ kg.
 
 ## Discussion
-The largest concern is the difference between filters. Keeping the two earliest positions in both fits, we obtain (2.15 ± 0.06) × 10²¹ kg with F350LP and (1.92 ± 0.09) × 10²¹ kg with F606W and F814W. We also measure Xiangliu to be 0.25–0.74 magnitudes fainter than reported in the same filters in 2017.
+The largest concern is the difference between filters. Keeping the two earliest positions in both fits, we obtain (2.15 ± 0.06) × 10²¹ kg with F350LP and (1.92 ± 0.09) × 10²¹ kg with F606W and F814W. We also measure Xiangliu to be 0.25–0.75 magnitudes fainter than reported in the same filters in 2017. Tests with artificial moons of similar brightness show that our fit misses up to 0.33 magnitudes of light. Correcting for that loss leaves differences of 0.19–0.42 magnitudes, each at most about 1.5 times the combined errors.
 
 The formal errors omit possible systematic shifts. We allow an additional 0.10 × 10²¹ kg by judgment. The two studies share observations, so we cannot treat the two estimates as independent when assessing the significance of the difference. The proposed revision awaits independent confirmation.
 
 We invite an independent audit of the Hubble astrometry, particularly the difference between the filter-specific mass estimates.
+
+## Corrections
+- 2027-01-01: Added the light lost in our fit to the brightness comparison. The notes had put this loss at 0.25 magnitudes at most, from artificial moons brighter than Xiangliu. At its real brightness the loss reaches 0.33 magnitudes. The largest difference is now rounded to 0.75, not 0.74. Positions, orbit and mass are unchanged.
+- 2027-01-01: Added a picture with both orbits and brought the earlier one to the same scale.
