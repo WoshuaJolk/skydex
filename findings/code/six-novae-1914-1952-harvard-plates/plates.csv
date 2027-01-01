@@ -1,0 +1,261 @@
+nova,plate,date,days,g,error,how,limit,state
+Carina 1933,rb01727,1931-05-18,-672.1,,,,14.7,not seen before
+Carina 1933,rb01734,1931-05-19,-671.1,,,,15.1,not seen before
+Carina 1933,rb02290,1931-11-18,-488.7,,,,12.7,not seen before
+Carina 1933,rb02355,1931-12-15,-461.8,,,,13.5,not seen before
+Carina 1933,rb02389,1932-01-06,-438.9,,,,13.2,not seen before
+Carina 1933,rb02419,1932-01-15,-429.9,,,,13.6,not seen before
+Carina 1933,rb02429,1932-01-17,-427.9,,,,12.4,not seen before
+Carina 1933,rb02505,1932-03-03,-381.9,,,,13.6,not seen before
+Carina 1933,rb02569,1932-04-06,-348.0,,,,13.3,not seen before
+Carina 1933,rb02750,1932-05-15,-309.1,,,,13.2,not seen before
+Carina 1933,rb03710,1932-11-29,-111.7,,,,14.0,not seen before
+Carina 1933,rb03879,1933-01-19,-60.8,,,,12.2,not seen before
+Carina 1933,rb03894,1933-01-23,-55.9,,,,11.5,not seen before
+Carina 1933,ax03033,1933-03-20,0.0,8.6,0.5,scan,,seen
+Carina 1933,ax03037,1933-03-26,6.0,8.92,0.5,archive,13.0,seen
+Carina 1933,ax03038,1933-03-27,6.9,8.78,0.5,archive,11.9,seen
+Carina 1933,rb03979,1933-03-27,7.0,7.84,0.5,archive,13.7,seen
+Carina 1933,ax03041,1933-03-28,8.0,8.57,0.5,archive,13.0,seen
+Carina 1933,ax03044,1933-03-30,10.0,9.41,0.5,archive,13.0,seen
+Carina 1933,rb04172,1933-05-21,61.9,11.09,0.2,neighbours,12.7,seen
+Carina 1933,rb04181,1933-05-22,62.9,11.24,0.2,neighbours,12.1,seen
+Carina 1933,b57774,1933-09-24,187.2,,,,13.3,no entry in DASCH list
+Carina 1933,ax03138,1933-10-18,211.3,,,,11.8,no entry in DASCH list
+Carina 1933,ax03141,1933-10-19,212.2,,,,12.4,no entry in DASCH list
+Carina 1933,mf18850,1933-10-30,223.3,14.97,0.1,neighbours,16.1,seen
+Carina 1933,ax03158,1933-12-21,275.2,,,,11.5,no entry in DASCH list
+Carina 1933,rb04927,1934-03-21,366.0,,,,14.4,no entry in DASCH list
+Carina 1933,b58191,1934-04-18,394.0,,,,14.0,no entry in DASCH list
+Carina 1933,b58193,1934-04-18,394.0,,,,15.9,no entry in DASCH list
+Carina 1933,rb05023,1934-04-19,395.0,,,,13.1,no entry in DASCH list
+Centaurus 1947,am25749,1946-08-02,-194.5,,,,11.8,not seen before
+Centaurus 1947,am25778,1946-08-07,-189.5,,,,12.5,not seen before
+Centaurus 1947,bi03354,1947-02-13,0.0,7.7,0.5,scan,,seen
+Centaurus 1947,rb14935,1947-03-19,34.7,9.06,0.5,archive,13.0,seen
+Centaurus 1947,am26095,1947-04-14,60.7,8.49,0.5,archive,13.1,seen
+Centaurus 1947,rb15016,1947-04-17,63.6,8.1,0.5,scan,,seen
+Centaurus 1947,rb15014,1947-04-17,63.6,8.3,0.5,scan,,seen
+Centaurus 1947,b72568,1947-04-23,68.8,8.71,0.5,archive,14.4,seen
+Centaurus 1947,rb15040,1947-04-24,70.6,9.2,0.5,archive,15.7,seen
+Centaurus 1947,rb15049,1947-05-09,85.5,8.7,0.5,scan,,seen
+Centaurus 1947,ax04508,1947-05-13,89.6,,,,13.4,no entry in DASCH list
+Centaurus 1947,am26151,1947-05-13,89.6,8.78,0.5,archive,14.3,seen
+Centaurus 1947,ax04509,1947-05-14,90.6,,,,14.0,no entry in DASCH list
+Centaurus 1947,ax04510,1947-05-18,94.6,8.75,0.5,archive,13.1,seen
+Centaurus 1947,am26180,1947-05-19,95.7,,,,12.9,no entry in DASCH list
+Centaurus 1947,am26185,1947-05-20,96.6,9.61,0.5,archive,13.5,seen
+Centaurus 1947,rb15102,1947-05-22,98.7,9.42,0.5,archive,14.0,seen
+Centaurus 1947,am26212,1947-05-25,101.6,,,,15.3,no entry in DASCH list
+Centaurus 1947,am26219,1947-05-26,102.6,9.96,0.5,archive,13.1,seen
+Centaurus 1947,rb15127,1947-06-06,113.5,10.2,0.5,archive,13.5,seen
+Centaurus 1947,rb15138,1947-06-11,118.6,10.1,0.5,archive,16.5,seen
+Centaurus 1947,am26267,1947-06-15,122.6,10.11,0.5,archive,14.9,seen
+Centaurus 1947,am26317,1947-07-08,145.6,10.49,0.5,archive,14.2,seen
+Centaurus 1947,am26345,1947-07-16,153.5,10.29,0.5,archive,12.7,seen
+Centaurus 1947,am26359,1947-07-18,155.5,10.23,0.5,archive,14.8,seen
+Centaurus 1947,am26381,1947-07-23,160.5,10.52,0.5,archive,13.4,seen
+Centaurus 1947,rb15527,1948-02-12,363.8,12.23,0.54,neighbours,16.7,seen
+Centaurus 1947,b73346,1948-02-19,371.7,11.36,0.38,neighbours,14.6,seen
+Centaurus 1947,am26703,1948-03-15,395.9,12.32,0.31,neighbours,13.5,seen
+Centaurus 1947,am26713,1948-03-30,411.7,12.19,0.29,neighbours,12.6,seen
+Centaurus 1947,rb15584,1948-04-02,414.6,12.1,0.23,neighbours,15.3,seen
+Centaurus 1947,am26727,1948-04-03,414.8,12.33,0.21,neighbours,15.0,seen
+Centaurus 1947,mf37063,1948-04-04,416.6,11.47,0.41,neighbours,16.8,seen
+Centaurus 1947,rb15596,1948-04-06,418.7,12.09,0.19,neighbours,15.5,seen
+Centaurus 1947,rb15602,1948-04-08,419.8,12.19,0.34,neighbours,16.3,seen
+Centaurus 1947,am26770,1948-04-26,438.6,12.59,0.24,neighbours,14.1,seen
+Centaurus 1947,rb15654,1948-05-10,451.8,12.24,0.23,neighbours,14.1,seen
+Centaurus 1947,b73575,1948-05-10,452.7,12.18,0.25,neighbours,13.0,seen
+Centaurus 1947,am26827,1948-05-18,459.8,,,,13.2,no entry in DASCH list
+Centaurus 1947,rb15701,1948-06-04,477.6,12.74,0.27,neighbours,16.3,seen
+Centaurus 1947,rb15717,1948-06-10,483.6,12.39,0.33,neighbours,15.3,seen
+Centaurus 1947,rb15729,1948-06-13,486.6,12.95,0.21,neighbours,15.4,seen
+Centaurus 1947,am26926,1948-06-25,498.6,12.69,0.16,neighbours,14.1,seen
+Centaurus 1947,am26953,1948-07-02,505.5,12.8,0.18,neighbours,14.3,seen
+Centaurus 1947,am26960,1948-07-05,508.5,12.55,0.22,neighbours,11.6,seen
+Centaurus 1947,am26983,1948-07-23,526.5,,,,12.4,no entry in DASCH list
+Centaurus 1947,rb15795,1948-07-25,528.5,13.78,0.11,neighbours,12.6,seen
+Centaurus 1947,am27020,1948-08-08,542.5,12.84,0.35,neighbours,12.5,seen
+Centaurus 1947,rb16100,1948-12-30,685.9,13.19,0.33,neighbours,15.3,seen
+Centaurus 1947,rb16121,1949-02-08,725.8,,,,16.6,no entry in DASCH list
+Centaurus 1947,mf38069,1949-02-20,738.7,13.3,0.1,neighbours,16.9,seen
+Centaurus 1947,am27314,1949-02-21,738.8,,,,13.7,no entry in DASCH list
+Centaurus 1947,am27330,1949-03-01,747.7,13.76,0.1,neighbours,12.5,seen
+Centaurus 1947,am27331,1949-03-02,747.8,,,,14.5,no entry in DASCH list
+Centaurus 1947,am27361,1949-03-26,771.8,14.09,0.22,neighbours,12.7,seen
+Centaurus 1947,am27366,1949-03-28,773.8,,,,13.7,no entry in DASCH list
+Centaurus 1947,am27385,1949-04-05,781.8,,,,12.9,no entry in DASCH list
+Centaurus 1947,rb16221,1949-04-18,795.6,14.04,0.21,neighbours,16.4,seen
+Centaurus 1947,rb16241,1949-04-26,803.7,13.84,0.13,neighbours,15.1,seen
+Centaurus 1947,b74691,1949-05-02,809.5,13.64,0.48,neighbours,14.4,seen
+Centaurus 1947,am27447,1949-05-04,810.8,13.79,0.19,neighbours,12.8,seen
+Centaurus 1947,rb16284,1949-05-17,824.6,14.15,0.31,neighbours,14.2,seen
+Centaurus 1947,mf38303,1949-05-18,825.5,13.8,0.14,neighbours,17.0,seen
+Centaurus 1947,am27471,1949-05-18,825.6,,,,13.1,no entry in DASCH list
+Cygnus 1952,rh15836,1952-07-14,-11.1,,,,14.7,not seen before
+Cygnus 1952,rh15856,1952-07-25,0.0,6.83,0.5,archive,15.4,seen
+Cygnus 1952,ac42309,1952-07-26,1.0,8.5,0.5,scan,,seen
+Cygnus 1952,ac42313,1952-07-27,2.0,8.52,0.5,archive,13.1,seen
+Cygnus 1952,rh15864,1952-07-28,3.0,8.33,0.5,archive,14.1,seen
+Cygnus 1952,ac42321,1952-08-14,19.8,10.37,0.5,archive,12.7,seen
+Cygnus 1952,ac42322,1952-08-14,19.9,10.32,0.5,archive,13.4,seen
+Cygnus 1952,ac42323,1952-08-14,19.9,10.45,0.5,archive,13.6,seen
+Cygnus 1952,ac42324,1952-08-14,20.0,10.25,0.5,archive,13.1,seen
+Cygnus 1952,ac42325,1952-08-15,20.8,10.39,0.5,archive,13.1,seen
+Cygnus 1952,ac42326,1952-08-15,20.8,10.28,0.5,archive,13.3,seen
+Cygnus 1952,ac42327,1952-08-15,20.9,10.32,0.5,archive,13.1,seen
+Cygnus 1952,ac42328,1952-08-15,21.0,10.27,0.5,archive,13.8,seen
+Cygnus 1952,ac42372,1952-08-31,36.9,12.13,0.5,archive,13.2,seen
+Cygnus 1952,ac42377,1952-09-09,45.8,,,,14.0,no entry in DASCH list
+Cygnus 1952,ac42378,1952-09-09,45.9,13.23,0.42,neighbours,13.4,seen
+Cygnus 1952,ac42379,1952-09-10,46.8,12.37,0.29,neighbours,14.6,seen
+Cygnus 1952,ac42381,1952-09-10,46.9,12.37,0.23,neighbours,13.4,seen
+Cygnus 1952,ac42383,1952-09-11,47.8,,,,13.8,no entry in DASCH list
+Cygnus 1952,ac42384,1952-09-11,47.8,12.79,0.15,neighbours,13.9,seen
+Cygnus 1952,rh15886,1952-09-12,48.9,13.18,0.21,neighbours,15.2,seen
+Cygnus 1952,rh15887,1952-09-17,53.8,13.86,0.2,neighbours,15.2,seen
+Cygnus 1952,rh15888,1952-09-17,53.9,,,,13.6,no entry in DASCH list
+Cygnus 1952,ac42386,1952-09-18,54.8,13.15,0.25,neighbours,14.3,seen
+Cygnus 1952,ac42387,1952-09-18,54.8,,,,13.8,no entry in DASCH list
+Cygnus 1952,ac42388,1952-09-18,54.9,,,,14.2,no entry in DASCH list
+Cygnus 1952,ac42389,1952-09-18,54.9,13.34,0.29,neighbours,14.1,seen
+Cygnus 1952,ac42392,1952-09-21,57.7,,,,14.1,no entry in DASCH list
+Cygnus 1952,rh15903,1952-10-09,75.7,,,,15.7,no entry in DASCH list
+Norma 1932,rb01583,1931-04-10,-426.9,,,,15.3,not seen before
+Norma 1932,rb01608,1931-04-22,-414.0,,,,15.9,not seen before
+Norma 1932,rb01838,1931-06-10,-365.0,,,,14.3,not seen before
+Norma 1932,rb01962,1931-08-01,-313.1,,,,15.4,not seen before
+Norma 1932,rb01993,1931-08-09,-305.2,,,,14.8,not seen before
+Norma 1932,rb02035,1931-08-16,-298.2,,,,13.9,not seen before
+Norma 1932,rb02064,1931-08-20,-294.2,,,,13.7,not seen before
+Norma 1932,rb02596,1932-04-09,-61.9,,,,15.2,not seen before
+Norma 1932,rb02600,1932-04-10,-60.9,,,,15.1,not seen before
+Norma 1932,rb02622,1932-04-15,-55.9,,,,14.0,not seen before
+Norma 1932,rb02632,1932-04-16,-54.9,,,,15.4,not seen before
+Norma 1932,rb02673,1932-04-27,-43.9,,,,13.2,not seen before
+Norma 1932,rb02759,1932-05-15,-25.0,,,,13.4,not seen before
+Norma 1932,rb02829,1932-06-09,0.0,6.8,0.5,scan,,seen
+Norma 1932,rb02848,1932-06-12,2.9,7.9,0.5,archive,14.1,seen
+Norma 1932,rb03231,1932-07-25,45.8,7.04,0.5,archive,15.2,seen
+Norma 1932,rb03282,1932-08-04,56.0,8.4,0.5,scan,,seen
+Norma 1932,rb03294,1932-08-07,58.8,7.49,0.5,archive,12.8,seen
+Norma 1932,rb03357,1932-08-23,74.8,8.86,0.5,archive,13.8,seen
+Norma 1932,ax03043,1933-03-29,292.2,,,,12.3,no entry in DASCH list
+Norma 1932,ax03051,1933-04-20,314.1,,,,14.3,no entry in DASCH list
+Norma 1932,rb04072,1933-04-25,320.0,12.73,0.1,neighbours,15.1,seen
+Norma 1932,ax03063,1933-04-29,323.1,,,,11.7,no entry in DASCH list
+Norma 1932,ax03068,1933-05-02,326.1,,,,12.7,no entry in DASCH list
+Norma 1932,ax03078,1933-05-21,345.9,12.52,0.28,neighbours,12.1,seen
+Norma 1932,ax03082,1933-05-30,354.1,,,,12.6,no entry in DASCH list
+Norma 1932,rb04244,1933-06-18,373.9,,,,13.9,no entry in DASCH list
+Norma 1932,ax03093,1933-06-27,382.9,,,,13.6,no entry in DASCH list
+Norma 1932,ax03100,1933-07-12,397.9,,,,13.1,no entry in DASCH list
+Norma 1932,ax03103,1933-07-16,401.9,,,,12.7,no entry in DASCH list
+Norma 1932,ax03110,1933-08-10,426.9,,,,11.6,no entry in DASCH list
+Norma 1932,rb04552,1933-08-20,436.9,,,,13.1,no entry in DASCH list
+Norma 1932,ax03184,1934-03-23,651.1,,,,11.8,no entry in DASCH list
+Sagittarius 1914,am08883,1913-05-08,-380.9,,,,13.2,not seen before
+Sagittarius 1914,am08903,1913-05-11,-377.9,,,,12.7,not seen before
+Sagittarius 1914,b43694,1913-05-16,-373.0,,,,13.9,not seen before
+Sagittarius 1914,am08937,1913-05-24,-364.9,,,,12.7,not seen before
+Sagittarius 1914,am08944,1913-05-25,-364.0,,,,12.5,not seen before
+Sagittarius 1914,b43714,1913-05-25,-364.0,,,,13.8,not seen before
+Sagittarius 1914,am08999,1913-06-04,-354.0,,,,12.9,not seen before
+Sagittarius 1914,am09068,1913-06-13,-345.1,,,,13.3,not seen before
+Sagittarius 1914,ac14093,1913-06-15,-343.0,,,,12.6,not seen before
+Sagittarius 1914,am09090,1913-06-24,-334.0,,,,13.0,not seen before
+Sagittarius 1914,am09131,1913-06-29,-329.1,,,,13.2,not seen before
+Sagittarius 1914,am09141,1913-07-01,-327.1,,,,11.8,not seen before
+Sagittarius 1914,am09146,1913-07-02,-326.1,,,,13.2,not seen before
+Sagittarius 1914,am09153,1913-07-03,-325.1,,,,12.1,not seen before
+Sagittarius 1914,am09197,1913-07-11,-317.2,,,,13.8,not seen before
+Sagittarius 1914,b43931,1913-07-13,-315.2,,,,14.4,not seen before
+Sagittarius 1914,am09203,1913-07-13,-315.2,,,,13.3,not seen before
+Sagittarius 1914,am09237,1913-07-25,-303.3,,,,12.8,not seen before
+Sagittarius 1914,am09239,1913-07-25,-303.2,,,,12.3,not seen before
+Sagittarius 1914,am09267,1913-07-29,-299.1,,,,12.3,not seen before
+Sagittarius 1914,am09304,1913-08-06,-291.3,,,,13.1,not seen before
+Sagittarius 1914,am09336,1913-08-10,-287.3,,,,13.5,not seen before
+Sagittarius 1914,am09386,1913-09-02,-264.2,,,,12.3,not seen before
+Sagittarius 1914,am09392,1913-09-03,-263.2,,,,12.0,not seen before
+Sagittarius 1914,am09406,1913-09-05,-261.2,,,,12.0,not seen before
+Sagittarius 1914,am09455,1913-09-17,-249.2,,,,12.9,not seen before
+Sagittarius 1914,am09541,1913-10-04,-232.2,,,,12.4,not seen before
+Sagittarius 1914,ac15199,1914-05-24,0.0,8.6,0.5,scan,,seen
+Sagittarius 1914,ac15206,1914-05-28,4.0,8.7,0.5,scan,,seen
+Sagittarius 1914,am09802,1914-05-30,6.0,8.9,0.5,scan,,seen
+Sagittarius 1914,am09818,1914-06-03,10.0,8.8,0.5,scan,,seen
+Sagittarius 1914,b44537,1914-06-05,12.0,8.86,0.5,archive,15.0,seen
+Sagittarius 1914,am09889,1914-06-23,30.0,10.98,0.29,neighbours,13.0,seen
+Sagittarius 1914,am09891,1914-06-24,30.8,11.21,0.32,neighbours,12.6,seen
+Sagittarius 1914,b44678,1914-06-30,36.9,10.47,0.16,neighbours,15.1,seen
+Sagittarius 1914,am09937,1914-07-15,51.8,10.85,0.1,neighbours,13.3,seen
+Sagittarius 1914,am09938,1914-07-15,51.9,11.06,0.22,neighbours,11.9,seen
+Sagittarius 1914,am09947,1914-07-17,53.9,10.96,0.16,neighbours,13.1,seen
+Sagittarius 1914,am09963,1914-07-22,58.8,,,,12.3,no entry in DASCH list
+Sagittarius 1914,am09977,1914-07-24,60.9,,,,12.4,no entry in DASCH list
+Sagittarius 1914,am09983,1914-07-25,61.9,11.47,0.26,neighbours,13.1,seen
+Sagittarius 1914,b44889,1914-07-28,64.9,11.47,0.1,neighbours,14.9,seen
+Sagittarius 1914,am09996,1914-07-28,64.9,,,,12.3,no entry in DASCH list
+Sagittarius 1914,am10032,1914-08-08,75.9,,,,12.4,no entry in DASCH list
+Sagittarius 1914,am10038,1914-08-10,77.8,,,,12.7,no entry in DASCH list
+Sagittarius 1914,am10048,1914-08-13,80.8,,,,12.4,no entry in DASCH list
+Sagittarius 1914,am10067,1914-08-17,84.8,,,,12.3,no entry in DASCH list
+Sagittarius 1914,am10072,1914-08-19,86.7,,,,14.0,no entry in DASCH list
+Sagittarius 1914,am10085,1914-08-22,89.8,,,,12.9,no entry in DASCH list
+Sagittarius 1914,am10093,1914-08-28,95.8,,,,13.4,no entry in DASCH list
+Sagittarius 1914,am10098,1914-09-09,107.7,,,,13.1,no entry in DASCH list
+Sagittarius 1914,b45036,1914-09-09,107.8,12.47,0.5,archive,15.9,seen
+Sagittarius 1914,am10127,1914-09-16,114.8,,,,13.4,no entry in DASCH list
+Sagittarius 1914,am10146,1914-09-19,117.8,12.27,0.36,neighbours,13.5,seen
+Sagittarius 1914,am10180,1914-10-09,137.7,,,,13.3,no entry in DASCH list
+Sagittarius 1914,am10604,1915-06-03,375.0,,,,12.0,no entry in DASCH list
+Sagittarius 1914,am10606,1915-06-03,375.1,,,,12.7,no entry in DASCH list
+Sagittarius 1914,am10614,1915-06-04,376.0,,,,12.7,no entry in DASCH list
+Sagittarius 1914,am10623,1915-06-05,377.0,,,,13.3,no entry in DASCH list
+Sagittarius 1914,am10632,1915-06-06,378.0,,,,13.0,no entry in DASCH list
+Sagittarius 1914,am10641,1915-06-07,379.0,,,,12.6,no entry in DASCH list
+Sagittarius 1914,am10662,1915-06-12,383.9,,,,12.8,no entry in DASCH list
+Sagittarius 1914,am10702,1915-06-19,391.0,,,,11.3,no entry in DASCH list
+Sagittarius 1923,am16058,1922-09-08,-230.2,,,,13.2,not seen before
+Sagittarius 1923,am16059,1922-09-09,-229.3,,,,13.2,not seen before
+Sagittarius 1923,am16074,1922-09-17,-221.2,,,,12.4,not seen before
+Sagittarius 1923,am16104,1922-10-11,-197.2,,,,13.8,not seen before
+Sagittarius 1923,am16231,1923-04-26,0.0,9.1,0.5,scan,,seen
+Sagittarius 1923,am16232,1923-04-26,0.1,8.82,0.5,archive,14.0,seen
+Sagittarius 1923,ac25245,1923-05-08,12.0,8.7,0.5,scan,,seen
+Sagittarius 1923,ac25258,1923-05-19,23.0,9.03,0.5,archive,11.6,seen
+Sagittarius 1923,am16296,1923-06-06,41.0,8.8,0.5,archive,13.9,seen
+Sagittarius 1923,ac25302,1923-07-09,73.9,9.91,0.47,neighbours,12.0,seen
+Sagittarius 1923,am16336,1923-07-18,82.9,10.14,0.24,neighbours,14.4,seen
+Sagittarius 1923,am16351,1923-08-08,103.8,11.78,0.27,neighbours,14.7,seen
+Sagittarius 1923,am16359,1923-08-10,105.9,,,,14.4,no entry in DASCH list
+Sagittarius 1923,am16394,1923-09-04,130.8,,,,14.2,no entry in DASCH list
+Sagittarius 1923,am16423,1923-09-29,155.7,,,,13.3,no entry in DASCH list
+Sagittarius 1923,am16437,1923-10-10,166.7,,,,12.0,no entry in DASCH list
+Sagittarius 1923,ax00492,1924-05-01,371.0,,,,12.1,no entry in DASCH list
+Sagittarius 1923,mf08519,1924-05-03,373.1,15.01,0.36,neighbours,16.4,seen
+Sagittarius 1923,ax00509,1924-05-06,376.1,,,,12.3,no entry in DASCH list
+Sagittarius 1923,ax00520,1924-05-09,379.1,,,,12.9,no entry in DASCH list
+Sagittarius 1923,ax00535,1924-05-14,384.0,,,,12.7,no entry in DASCH list
+Sagittarius 1923,ax00571,1924-05-30,399.9,,,,12.3,no entry in DASCH list
+Sagittarius 1923,ax00572,1924-05-30,400.0,,,,12.7,no entry in DASCH list
+Sagittarius 1923,ax00577,1924-06-03,404.0,,,,12.1,no entry in DASCH list
+Sagittarius 1923,ax00597,1924-06-10,410.9,,,,12.5,no entry in DASCH list
+Sagittarius 1923,mf08638,1924-06-13,414.0,,,,16.1,no entry in DASCH list
+Sagittarius 1923,ax00613,1924-06-24,424.9,,,,13.0,no entry in DASCH list
+Sagittarius 1923,ax00633,1924-06-27,427.9,,,,12.2,no entry in DASCH list
+Sagittarius 1923,ax00645,1924-06-29,429.9,,,,13.2,no entry in DASCH list
+Sagittarius 1923,ax00657,1924-07-02,432.9,,,,12.6,no entry in DASCH list
+Sagittarius 1923,ax00664,1924-07-03,433.9,,,,13.5,no entry in DASCH list
+Sagittarius 1923,ax00696,1924-07-10,440.8,,,,13.1,no entry in DASCH list
+Sagittarius 1923,ax00725,1924-07-27,457.8,,,,13.2,no entry in DASCH list
+Sagittarius 1923,ax00757,1924-08-20,481.7,,,,13.0,no entry in DASCH list
+Sagittarius 1923,ax00760,1924-08-21,482.8,,,,12.1,no entry in DASCH list
+Sagittarius 1923,mf08759,1924-08-22,483.8,16.45,0.5,archive,16.5,seen
+Sagittarius 1923,mf08766,1924-08-24,485.8,15.46,0.54,neighbours,17.0,seen
+Sagittarius 1923,ax00770,1924-08-26,487.8,,,,12.9,no entry in DASCH list
+Sagittarius 1923,mf08770,1924-08-26,487.8,,,,16.2,no entry in DASCH list
+Sagittarius 1923,ax00787,1924-08-29,490.8,,,,12.8,no entry in DASCH list
+Sagittarius 1923,ax00793,1924-09-05,497.8,,,,12.5,no entry in DASCH list
