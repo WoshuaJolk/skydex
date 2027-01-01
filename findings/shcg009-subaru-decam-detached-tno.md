@@ -11,7 +11,7 @@ uat:
   - "Detached objects"
   - "Orbit determination"
 moving: true
-discoverer: "COIAS volunteers (first measurements), dkbk (@dkbk) (link of the two tracklets), Ba Cong Vu (@souhhcong) (detections of 2020 and 2022, orbit)"
+discoverer: "Ba Cong Vu (@souhhcong) (detections of 2020 and 2022, orbit), COIAS volunteers (first measurements), dkbk (@dkbk) (link of the two tracklets)"
 discovered_date: "2027-01-01"
 viewer: solar-orbit
 coords:
