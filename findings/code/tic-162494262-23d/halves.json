@@ -1,0 +1,203 @@
+{
+ "first_half_predicts": {
+  "searched_sectors": [
+   16,
+   23,
+   24,
+   25
+  ],
+  "periods": 22412,
+  "strongest_sigma": 7.78,
+  "period_d": 22.9196,
+  "dips": 4,
+  "clock_period_d": [
+   22.91841,
+   0.00063
+  ],
+  "asked_sectors": [
+   50,
+   51,
+   52,
+   77
+  ],
+  "errors_of_the_prediction_minutes": [
+   29,
+   31,
+   32,
+   58
+  ],
+  "sigma_exactly_at_the_prediction": 5.94,
+  "sigma_at_the_prediction": 8.58,
+  "off_by_errors": -0.8,
+  "radius_ratio_squared_ppm": 887,
+  "error_ppm": 103,
+  "predicted_dips": 4,
+  "sigma_of_each": [
+   4.8,
+   4.3,
+   4.5,
+   3.5
+  ],
+  "other_phases": 236,
+  "other_phases_highest": 3.3,
+  "other_phases_as_strong": 0
+ },
+ "second_half_predicts": {
+  "searched_sectors": [
+   50,
+   51,
+   52,
+   77
+  ],
+  "periods": 62458,
+  "strongest_sigma": 8.09,
+  "period_d": 22.9182,
+  "dips": 4,
+  "clock_period_d": [
+   22.91826,
+   0.00021
+  ],
+  "asked_sectors": [
+   16,
+   23,
+   24,
+   25
+  ],
+  "errors_of_the_prediction_minutes": [
+   15,
+   12,
+   12,
+   11
+  ],
+  "sigma_exactly_at_the_prediction": 5.48,
+  "sigma_at_the_prediction": 8.24,
+  "off_by_errors": 1.6,
+  "radius_ratio_squared_ppm": 1007,
+  "error_ppm": 122,
+  "predicted_dips": 4,
+  "sigma_of_each": [
+   4.2,
+   4.8,
+   4.7,
+   2.6
+  ],
+  "other_phases": 236,
+  "other_phases_highest": 3.0,
+  "other_phases_as_strong": 0
+ },
+ "hours_from_the_middle_ppm": {
+  "-10": -59,
+  "-9": -135,
+  "-8": 25,
+  "-7": 98,
+  "-6": 202,
+  "-5": 233,
+  "-4": 202,
+  "-3": 183,
+  "-2": -682,
+  "-1": -825,
+  "+0": -846,
+  "+1": -973,
+  "+2": -699,
+  "+3": -82,
+  "+4": 1,
+  "+5": -72,
+  "+6": -66,
+  "+7": -39,
+  "+8": 46,
+  "+9": -55,
+  "+10": -2
+ },
+ "against_the_waves": {
+  "depth_ppm": 817,
+  "error_ppm": 156,
+  "sigma": 5.2,
+  "chi2": 4.6,
+  "degrees_of_freedom": 6,
+  "dips": [
+   {
+    "sector": 16,
+    "mid_btjd": 1754.417,
+    "turning_d": 2.29,
+    "measured": true,
+    "depth_ppm": 999,
+    "error_ppm": 356,
+    "other_moments": 172,
+    "wave_height_ppm": 7170,
+    "place_on_the_wave": 0.1
+   },
+   {
+    "sector": 23,
+    "mid_btjd": 1937.763,
+    "turning_d": 2.29,
+    "measured": true,
+    "depth_ppm": 1201,
+    "error_ppm": 432,
+    "other_moments": 182,
+    "wave_height_ppm": 5250,
+    "place_on_the_wave": 0.62
+   },
+   {
+    "sector": 24,
+    "mid_btjd": 1960.681,
+    "turning_d": 2.24,
+    "measured": true,
+    "depth_ppm": 1137,
+    "error_ppm": 343,
+    "other_moments": 229,
+    "wave_height_ppm": 2879,
+    "place_on_the_wave": 0.51
+   },
+   {
+    "sector": 25,
+    "mid_btjd": 2006.518,
+    "turning_d": 2.28,
+    "measured": true,
+    "depth_ppm": 615,
+    "error_ppm": 436,
+    "other_moments": 205,
+    "wave_height_ppm": 6930,
+    "place_on_the_wave": 0.78
+   },
+   {
+    "sector": 50,
+    "mid_btjd": 2671.146,
+    "turning_d": 2.41,
+    "measured": true,
+    "depth_ppm": 630,
+    "error_ppm": 572,
+    "other_moments": 126,
+    "wave_height_ppm": 2832,
+    "place_on_the_wave": 0.02
+   },
+   {
+    "sector": 51,
+    "mid_btjd": 2716.982,
+    "turning_d": 2.25,
+    "measured": false
+   },
+   {
+    "sector": 52,
+    "mid_btjd": 2739.901,
+    "turning_d": 2.24,
+    "measured": true,
+    "depth_ppm": 300,
+    "error_ppm": 335,
+    "other_moments": 196,
+    "wave_height_ppm": 3015,
+    "place_on_the_wave": 0.55
+   },
+   {
+    "sector": 77,
+    "mid_btjd": 3404.529,
+    "turning_d": 2.26,
+    "measured": true,
+    "depth_ppm": 833,
+    "error_ppm": 705,
+    "other_moments": 95,
+    "wave_height_ppm": 4440,
+    "place_on_the_wave": 0.38
+   }
+  ]
+ }
+}

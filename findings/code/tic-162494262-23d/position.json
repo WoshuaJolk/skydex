@@ -1,0 +1,86 @@
+{
+ "dips": 9,
+ "left_out": [],
+ "depth_on_the_star_ppm": [
+  578,
+  83
+ ],
+ "on_the_star_sigma": 7.0,
+ "missing_light_east_north_arcsec": [
+  -1.5,
+  -4.3
+ ],
+ "errors_arcsec": [
+  2.6,
+  2.6
+ ],
+ "chi2_on_the_star": [
+  22.9,
+  26
+ ],
+ "neighbours": [
+  {
+   "name": "Gaia DR3 1427981281942683392",
+   "distance_arcsec": 35.7,
+   "G": 16.59,
+   "delta_chi2_against_star": 25.2,
+   "brighter_during_the_dips": false
+  }
+ ],
+ "single_dips": [
+  {
+   "sector": 16,
+   "mid_btjd": 1754.417,
+   "depth_ppm": 670,
+   "error_ppm": 218
+  },
+  {
+   "sector": 23,
+   "mid_btjd": 1937.763,
+   "depth_ppm": 1012,
+   "error_ppm": 301
+  },
+  {
+   "sector": 24,
+   "mid_btjd": 1960.681,
+   "depth_ppm": 858,
+   "error_ppm": 336
+  },
+  {
+   "sector": 25,
+   "mid_btjd": 2006.518,
+   "depth_ppm": 256,
+   "error_ppm": 281
+  },
+  {
+   "sector": 50,
+   "mid_btjd": 2671.146,
+   "depth_ppm": 359,
+   "error_ppm": 211
+  },
+  {
+   "sector": 51,
+   "mid_btjd": 2694.064,
+   "depth_ppm": 504,
+   "error_ppm": 247
+  },
+  {
+   "sector": 51,
+   "mid_btjd": 2716.982,
+   "depth_ppm": 705,
+   "error_ppm": 247
+  },
+  {
+   "sector": 52,
+   "mid_btjd": 2739.901,
+   "depth_ppm": 587,
+   "error_ppm": 225
+  },
+  {
+   "sector": 77,
+   "mid_btjd": 3404.529,
+   "depth_ppm": 514,
+   "error_ppm": 261
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "copies_of_each_kind": 280,
+ "median_with_the_dips": 6.62,
+ "highest_with_the_dips": 7.46,
+ "median_without_the_dips": 6.1,
+ "highest_without_the_dips": 6.84,
+ "random_seeds": 3,
+ "predicted_above_7.0": 25.3,
+ "seen_above_7.0": 19,
+ "details": {
+  "with the dips, above 7.0": {
+   "copies": 280,
+   "seen": 19,
+   "predicted": 24.9,
+   "error": 4.8,
+   "agrees": true
+  },
+  "with the dips, above 7.5": {
+   "copies": 280,
+   "seen": 0,
+   "predicted": 1.9,
+   "error": 1.4,
+   "agrees": true
+  },
+  "without the dips, above 7.0": {
+   "copies": 280,
+   "seen": 0,
+   "predicted": 0.4,
+   "error": 0.6,
+   "agrees": true
+  },
+  "without the dips, above 7.5": {
+   "copies": 280,
+   "seen": 0,
+   "predicted": 0.0,
+   "error": 0.1,
+   "agrees": true
+  }
+ },
+ "valid": true
+}
