@@ -1,7 +1,7 @@
 ---
 id: ingolstadt-1620-eclipse-timing
 name: The 45-minute estimate for Ingolstadt’s 1620 lunar eclipse
-short_description: "The Latin account of the 9 December 1620 eclipse suggests the Moon was invisible for just over 15 minutes."
+short_description: "Ingolstadt’s account of the 9 December 1620 lunar eclipse suggests the Moon was invisible for just over 15 minutes."
 claim: "Candidate correction to the 45-minute gloss in atlas cell I100. If the local times are comparable, a glow recorded about 27 minutes into totality challenges a 45-minute disappearance for everyone from the start."
 claim_type: correction
 status: candidate
@@ -82,3 +82,4 @@ If the times are comparable, at least one Ingolstadt observer could see lunar li
 ## Corrections
 
 - 2027-01-01 — Specified the date and what the Latin account says about lunar visibility in the short description. The analysis and conclusions are unchanged.
+- 2027-01-01 — Included the observing site in the standalone page heading. The analysis and conclusions are unchanged.

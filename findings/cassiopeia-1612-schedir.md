@@ -1,7 +1,7 @@
 ---
 id: cassiopeia-1612-schedir
 name: "One reversed direction in Grienberger’s 1612 Cassiopeia table"
-short_description: "Moving Schedir to the engraved side improves all 25 angular comparisons."
+short_description: "Reversing Schedir’s direction in Grienberger’s 1612 Cassiopeia table improves all 25 angular comparisons."
 claim: "For Cassiopeia 2 (Schedir), reading D instead of the printed E at offset 28 agrees with the engraving and brings all 25 projected separations closer to those from the equatorial table."
 claim_type: "catalogue audit"
 kind: historical astronomy
@@ -67,3 +67,7 @@ The graph shows both absolute differences for each other entry, including the no
 ## Discussion
 
 All pairs share Schedir. They test the internal consistency of one book and cannot identify who introduced the discrepancy. The [original note and diagram](https://joshuawicoff.com/cassiopeia-1612/) also discuss a separate numbering question.
+
+## Corrections
+
+- 2027-01-01 — Named the table and the change to Schedir’s direction in the short description. The analysis and conclusions are unchanged.

@@ -1,7 +1,7 @@
 ---
 id: hebrew-star-list-1392
 name: "A double substitution fits 17 of 24 declinations in the Hebrew star list for 1392"
-short_description: "At the same tilt, the standard calculation matches just 3 of 24 within two arcminutes."
+short_description: "A double substitution fits 17 of 24 declinations in the 1392 Hebrew star list within two arcminutes."
 claim: "At a fixed tilt of 23°33′, a double substitution fits 17 of Goldstein’s 24 edited declinations within 2′ versus three for ordinary conversion. Ordinary conversion reaches at most four at any single tilt from 0° to 90°."
 claim_type: "numerical reconstruction"
 kind: historical astronomy
@@ -76,3 +76,7 @@ At the fixed tilt, 21 rows improve and the median absolute error falls from 20.2
 ## Discussion
 
 The method and tilt emerged during exploration, and Goldstein used recalculation to choose some readings. Ordinary conversion using the right ascension of the corresponding ecliptic point as longitude gives identical predictions to the substitution, leaving the procedure and authorship unresolved. A fresh transcription of a single manuscript, made without seeing the predictions, could test how much the fit depends on editorial choices.
+
+## Corrections
+
+- 2027-01-01 — Named the 1392 list and gave the fit and tolerance in the short description. The analysis and conclusions are unchanged.
