@@ -1,0 +1,65 @@
+{
+ "published": {
+  "mean_depth_ppm": 1039,
+  "error_ppm": 117,
+  "sigma": 8.9,
+  "strongest_of_300_other_phases_ppm": 330,
+  "error_of_one_dip_ppm": 284,
+  "chi2_equal_depth": 3.9,
+  "dips": 7,
+  "odd_ppm": 1029,
+  "even_ppm": 1078,
+  "error_odd_even_ppm": 152,
+  "half_an_orbit_later_ppm": -73
+ },
+ "own_A": {
+  "mean_depth_ppm": 1126,
+  "error_ppm": 191,
+  "sigma": 5.9,
+  "strongest_of_300_other_phases_ppm": 461,
+  "error_of_one_dip_ppm": 387,
+  "chi2_equal_depth": 1.9,
+  "dips": 8,
+  "odd_ppm": 1146,
+  "even_ppm": 1096,
+  "error_odd_even_ppm": 193,
+  "half_an_orbit_later_ppm": 21
+ },
+ "own_B": {
+  "mean_depth_ppm": 1087,
+  "error_ppm": 142,
+  "sigma": 7.7,
+  "strongest_of_300_other_phases_ppm": 487,
+  "error_of_one_dip_ppm": 337,
+  "chi2_equal_depth": 5.9,
+  "dips": 8,
+  "odd_ppm": 1148,
+  "even_ppm": 1014,
+  "error_odd_even_ppm": 168,
+  "half_an_orbit_later_ppm": 57
+ },
+ "blind_search": {
+  "periods_days": [
+   1,
+   18
+  ],
+  "strength": 8.9,
+  "period_d": 7.437,
+  "upside_down_strength": 5.6,
+  "scrambled": 100,
+  "scrambled_strongest": 7.3,
+  "scrambled_median": 5.9
+ },
+ "second_half_alone": {
+  "strength": 5.2,
+  "period_d": 7.43,
+  "other_half_at_the_predicted_times": 6.4,
+  "strongest_of_400_other_phases": 3.3
+ },
+ "first_half_alone": {
+  "strength": 7.6,
+  "period_d": 7.438,
+  "other_half_at_the_predicted_times": 4.6,
+  "strongest_of_400_other_phases": 2.7
+ }
+}

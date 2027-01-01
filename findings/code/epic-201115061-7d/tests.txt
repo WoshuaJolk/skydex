@@ -1,0 +1,11 @@
+Tests made with other programs of ours, on the average of K2SFF and EVEREST 2 and on NASA's pixels (1 January 2027)
+1 CHANCE   strength of the signal 9.2; 8.9 after an allowance for the noise of this star; limit for this number of dips 8.6, set before any real signal was looked at.
+           Expected from noise in the whole search of 36,100 light curves, from 40 searches of scrambled light: 0.0022 signals as strong as this one (95% upper end 0.0041); 0.054 (0.099) above the limits.
+2 POSITION real dips: the lost light lies 0.4 arcsec from the star. 60 artificial dips put on the star itself scatter by 3.0 and 2.4 arcsec; 95% of them land as far off as the real ones.
+3 THRUSTER K2 fired its thrusters about every 5.9 hours. Share of the dips that the firings can explain: 0 +- 2%. Light at the same roll phase beside the dips: -61 +- 21, -8 +- 20, 9 +- 21 ppm.
+4 CLOCK    no known planet, candidate or eclipsing pair with this period within 2 degrees.
+5 PUBLISHED LIGHT CURVES, each alone, errors from 300 other phases:
+           EVEREST 2  1138 +- 86 ppm; dips 1480 1218 1476 1007 926 951 950
+           K2SFF       598 +- 155 ppm; dips -874 277 1295 1561 830 1051 533. The first dip comes 4 hours after the 15-day gap, where this light curve rises; the other six give 925 ppm. At one of the 300 other phases it reaches 833 ppm.
+6 OUR OWN LIGHT, rule written before its dips were looked at: at least 4 sigma and deeper than all 300 other phases in both versions. A first version missed it (3.4 and 3.2 sigma): it took the background away a second time, which doubled the noise.
+           Settings then chosen by noise and by artificial dips at other phases only. Result: results.json (own_A, own_B).
