@@ -1,6 +1,6 @@
 # Files for the twelve candidate moons of Jupiter that others have published too
 
-Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Michael Magvas. Programs: MIT License.
+Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Magvas. Programs: MIT License.
 
 | File | What it is |
 |---|---|

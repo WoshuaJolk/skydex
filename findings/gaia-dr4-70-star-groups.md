@@ -133,7 +133,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission"
   measured_by: "Gaia DPAC"
-  found_by: "Eric Michael Magvas. 47 already stood, unreported, on the lists of two earlier searches: 41 on that of 16 December, 20 on that of 27 December, 14 of them on both"
+  found_by: "Eric Magvas. 47 already stood, unreported, on the lists of two earlier searches: 41 on that of 16 December, 20 on that of 27 December, 14 of them on both"
 data:
   survey: "ESA Gaia"
   release: "Gaia DR4"
@@ -173,7 +173,7 @@ Last, an AI of another maker (Gemini) judged 96 places blind, with its own progr
 ## Results
 **How many are wrong?** The colors of all 140 crowds that passed the other tests are a mixture of real clusters (84%, 78 to 88%) and empty places, if real clusters look like well-known ones thinned to the same richness. After the color test 3% (2 to 4%) are wrong. Measured against older listed clusters of like strength, none is. Chance adds almost nothing: four shuffled skies sent through both search programs and all tests except the witness left one group. The tests are strict: known clusters of this richness pass them one time in three.
 
-The finder, Eric Michael Magvas, proposes the names. They are labels, not official; the files keep the S6 labels listed under identifiers. The ten strongest:
+The finder, Eric Magvas, proposes the names. They are labels, not official; the files keep the S6 labels listed under identifiers. The ten strongest:
 
 |Group|l, b (deg)|Motion RA, Dec (mas/yr)|Distance (kpc)|Stars / expected|
 |---|---|---|---|---|
@@ -198,3 +198,4 @@ None of this proves a cluster. Gaia's motions picked every member, and all progr
 - 2026-12-29: Magvas 78 was already known. Winston et al. (2019) list it as sub-cluster 9 of the young cluster G104.64+0.32. It is part of a larger group of young stars, so the statement above that no larger moving group lies around any of the 70 is wrong for it. Details: [follow-up](https://skydex.org/gaia-dr4-70-star-groups#followup-magvas-78-known-since-2019).
 - 2026-12-29: SIMBAD, which did not answer on 28 December, was asked through its South African copy (data to April 2026). It has no cluster within 3 arcmin of any of the 70; the nearest is King 20, 3.9 arcmin from Magvas 58, with a different motion.
 - 2027-01-01: An even earlier list has a cluster candidate at the place of Magvas 78: number 205 of 331 in a web list by P. W. Lucas (2009), from the UKIDSS infrared survey. Details: [follow-up](https://skydex.org/gaia-dr4-70-star-groups#followup-magvas-78-known-since-2019).
+- 2027-01-01: my name now stands without the middle name.

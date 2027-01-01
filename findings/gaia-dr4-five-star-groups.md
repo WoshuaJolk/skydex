@@ -68,7 +68,7 @@ reproduce:
 credit:
   observed_by: "ESA Gaia mission; DECaPS2 (DECam, Blanco 4 m telescope); Pan-STARRS1 Surveys"
   measured_by: "Gaia DPAC; the DECaPS2 and Pan-STARRS1 photometry teams"
-  found_by: "Eric Michael Magvas"
+  found_by: "Eric Magvas"
 data:
   survey: "ESA Gaia, with DECaPS2 and Pan-STARRS1 colors"
   release: "Gaia DR4, DECaPS2, Pan-STARRS1 DR1"
@@ -96,7 +96,7 @@ Hunt et al. searched Gaia DR4 for clusters and published CCATS, a catalogue of 1
 D0748 and D1000 came from an automatic search that fixed 1,730 places with part of the stars and counted the rest there; O and X2 came from an earlier search of the northern Milky Way (15 December), and Y1 turned up during the checks. For each group we fitted place, size, motion and parallax together, compared the count with 3,000 other places in the same field, and looked at colors only afterwards. A blind scan of four one-degree fields, which was given only the parallax to look for, not the places or motions, found all five with fit scores of 119 to 229. In twelve shuffled skies the best crowd tight in motion scored 53; crowds broad in motion, as gaps in the dust make them, reached 195.
 
 ## Results
-The finder, Eric Michael Magvas, proposes the names Magvas 1, Magvas 2, Magvas 3, Gribble 1 and Zawodny 1. They are labels, not official names; the working labels in brackets are those of the files.
+The finder, Eric Magvas, proposes the names Magvas 1, Magvas 2, Magvas 3, Gribble 1 and Zawodny 1. They are labels, not official names; the working labels in brackets are those of the files.
 
 | Group | l, b (deg) | Motion RA, Dec (mas/yr) | Distance by parallax | Stars of this motion / expected | Fullest of 3,000 places | Separate check |
 |---|---|---|---|---|---|---|
@@ -112,3 +112,6 @@ One picture per group: [D0748](https://raw.githubusercontent.com/dexes-org/skyde
 
 ## Discussion
 None of this proves a cluster. The ordinary colors of Y1, X2 and D1000 follow no convincing single track, and the crowded stars of Y1 disagree in motion by twice their stated errors, although its ten isolated ones agree. The faint-star test that supports X2 shows no excess at O. In our judgment, which is not a calculation, one of the five may still turn out to be something other than a cluster. We left out a looser moving group, because it is another kind of find. Line-of-sight speeds of five or more stars per group would decide; three stars of O near G 16 and five of D0748 near G 17 are the easiest.
+
+## Corrections
+- 2027-01-01: my name now stands without the middle name.

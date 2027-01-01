@@ -8,7 +8,7 @@ claim_type: candidate
 kind: trans-neptunian-satellite
 uat: ["Trans-Neptunian objects", "Natural satellites (Solar system)"]
 moving: true
-discoverer: "Eric Michael Magvas (@ericmagvas)"
+discoverer: "Eric Magvas (@ericmagvas)"
 discovered_date: "2026-12-16"
 viewer: data-plot
 images:
@@ -70,8 +70,8 @@ reproduce:
   data_inputs: "Public files from MAST: Webb program 2418, observation 25 (NIRSpec IFU, prism); Hubble program 11113, U9YZ3001M to U9YZ3004M (WFPC2); Hubble program 11644, IB2K23QTQ, IB2K23QUQ, IB2K23QVQ, IB2K23QWQ (WFC3/UVIS)"
 credit:
   observed_by: "NASA/ESA/CSA James Webb Space Telescope, program 2418, \"DiSCo-TNOs: Discovering the composition of the trans-Neptunian objects, icy embryos for planet formation\" (principal investigator Noemí Pinilla-Alonso). NASA/ESA Hubble Space Telescope, program 11113, \"Binaries in the Kuiper Belt: Probes of Solar System Formation and Evolution\" (Keith S. Noll), and program 11644, \"A dynamical-compositional survey of the Kuiper belt: a new window into the formation of the outer solar system\" (Michael E. Brown). Comparison worlds and stars: Webb programs 1231 (Guilbert-Lepoutre), 1364 (Bentz), 1538 (Gordon), 2550 (Markwardt), 3991 (Grundy), 4665 (Holler), 5940 (Wong) and 8976 (Belyakov); Hubble program 10800 (Noll)"
-  measured_by: "Eric Michael Magvas"
-  found_by: "Eric Michael Magvas. The idea came from Krishiv Thakuria's candidate moon of 2004 NT33; Thakuria's public programs had listed this world as one to look at again on 15 December 2026"
+  measured_by: "Eric Magvas"
+  found_by: "Eric Magvas. The idea came from Krishiv Thakuria's candidate moon of 2004 NT33; Thakuria's public programs had listed this world as one to look at again on 15 December 2026"
 data:
   survey: "JWST NIRSpec IFU, HST WFPC2 and HST WFC3/UVIS"
   release: "Public MAST data: Webb jw02418-o025; Hubble U9YZ30 and IB2K23"
@@ -158,3 +158,6 @@ What speaks against it:
 - No astronomer has checked the result yet.
 
 What would settle it: two new looks 7 to 10 days apart. About four pictures within a month would weigh this world.
+
+## Corrections
+- 1 January 2027: my name now stands without the middle name.

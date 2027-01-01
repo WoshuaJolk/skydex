@@ -1,5 +1,5 @@
 ---
-# Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Michael Magvas. Code: MIT.
+# Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Magvas. Code: MIT.
 id: jupiter-twelve-moons-longer-paths
 name: "12 candidate moons of Jupiter"
 batch_count: 12
@@ -9,7 +9,7 @@ claim_type: confirmation
 kind: Irregular satellite of Jupiter
 uat: ["Jovian satellites", "Irregular satellites", "Orbit determination", "Astrometry"]
 moving: true
-discoverer: "Eric Michael Magvas (@ericmagvas)"
+discoverer: "Eric Magvas (@ericmagvas)"
 discovered_date: "2026-12-31"
 viewer: data-plot
 images:
@@ -103,8 +103,8 @@ reproduce:
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
   observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03BC10, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94, 11AD91 and 11BD92 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
-  measured_by: "Eric Michael Magvas"
-  found_by: "EMv47 and EMv60 were published first in 2020, by Edward Ashton, Matthew Beaudoin and Brett Gladman. All twelve were published in December 2026 by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Michael Magvas. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
+  measured_by: "Eric Magvas"
+  found_by: "EMv47 and EMv60 were published first in 2020, by Edward Ashton, Matthew Beaudoin and Brett Gladman. All twelve were published in December 2026 by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first seen by observers at Cerro Tololo in 2018). Found independently by Eric Magvas. For five of the twelve, his first orbit over several years also needed isolated observations by others from the Minor Planet Center's public file"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -214,3 +214,4 @@ In January 2027 the orbits give each place to 1 arcsec or better, so a large tel
 - December 31, 2026: both positions of EMv60 on September 1, 2019 are less certain than first stated, because stars are close. No other number and no conclusion changes.
 - January 1, 2027: `acknowledgments.txt` left out the camera CFH12K, which took the images of December 2001, and now names it. In each of the three position files, two comment lines were longer than the 100 characters that the ADES format allows. They now break at another place. No position, no number and no conclusion changes.
 - January 1, 2027: Ashton, Beaudoin and Gladman (2020) had already published EMv47 and EMv60, as j20r112a25 and j35r115a26, from images of September 8, 2010. The page now says so. The [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt) had already matched both. The page also names the leaders of the programs at the Canada-France-Hawaii Telescope. No position and no orbit changes.
+- January 1, 2027: my name now stands without the middle name.

@@ -1,5 +1,5 @@
 ---
-# Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Michael Magvas. Code: MIT.
+# Copyright (c) 2026 Mars Projects LLC. Text, tables, positions and pictures: CC BY 4.0, please credit Eric Magvas. Code: MIT.
 id: jupiter-forty-one-moon-candidates
 name: "41 candidate moons of Jupiter"
 batch_count: 41
@@ -9,7 +9,7 @@ claim_type: candidate
 kind: Irregular satellite of Jupiter
 uat: ["Jovian satellites", "Irregular satellites", "Orbit determination", "Astrometry"]
 moving: true
-discoverer: "Eric Michael Magvas (@ericmagvas)"
+discoverer: "Eric Magvas (@ericmagvas)"
 discovered_date: "2026-12-30"
 viewer: data-plot
 images:
@@ -161,8 +161,8 @@ reproduce:
   data_inputs: "JPL's planet file de440s.bsp (https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
   observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94 and 11AD91 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
-  measured_by: "Eric Michael Magvas"
-  found_by: "Eric Michael Magvas. EMv10, EMv30, EMv49, EMv55 and EMv57 were published first by Edward Ashton, Matthew Beaudoin and Brett Gladman, in 2020. Anton Sibilev found EMv21, EMv25, EMv26, EMv36 and EMv46 independently. For 18 of the 41, Eric Michael Magvas's first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 58 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By their labels, JMRDS07 (EMv53) and JMRDS27 (EMv45) are sightings by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates, and S339822 (EMv49) and S119926 (EMv55) are sightings by Ashton, Beaudoin and Gladman. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
+  measured_by: "Eric Magvas"
+  found_by: "Eric Magvas. EMv10, EMv30, EMv49, EMv55 and EMv57 were published first by Edward Ashton, Matthew Beaudoin and Brett Gladman, in 2020. Anton Sibilev found EMv21, EMv25, EMv26, EMv36 and EMv46 independently. For 18 of the 41, Eric Magvas's first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 58 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14). By their labels, JMRDS07 (EMv53) and JMRDS27 (EMv45) are sightings by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates, and S339822 (EMv49) and S119926 (EMv55) are sightings by Ashton, Beaudoin and Gladman. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
   release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
@@ -342,3 +342,4 @@ In January 2027 the orbits give 34 places to about 1 arcsec and the others to 16
 - January 1, 2027: the tracklet JMRDS27 on the path of EMv45 was missing; the Jovian Moon Hunt had listed it on December 31. With it, there are 58 tracklets with 223 positions, not 57 with 218.
 - January 1, 2027: the page now also names Anton Sibilev, who found five others of the 41 independently, and the leaders of the programs at the Canada-France-Hawaii Telescope. New, too: most of the sightings by others seem to come from Scott Sheppard's surveys, and jcc8sep of September 3, 2021 fits JMRD241, as Anton Sibilev had found. No position and no orbit changes.
 - January 1, 2027: added a weak point that was missing, for EMv55 (see the Discussion). I had told the Minor Planet Center, but this page did not say so. No position and no orbit changes.
+- January 1, 2027: my name now stands without the middle name.
