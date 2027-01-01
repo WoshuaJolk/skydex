@@ -1,0 +1,12 @@
+epoch_index,band,ab_mag,err_mag,notes
+0,F158,26.38,0.047,2026-10-01 quiescent host baseline
+1,F158,25.96,0.05,Pass 1 rise
+2,F158,25.86,0.05,Pass 2 rise
+3,F158,25.689,0.045,Peak brightness
+4,F158,25.99,0.055,Post-peak decline (61 d span)
+0,F184,26.614,0.134,2026-10-01 quiescent host baseline
+1,F184,26.305,0.085,2026-10-03 discovery epoch
+2,F184,26.16,0.07,Rising
+3,F184,25.85,0.05,Near peak (47.3 sigma L3)
+4,F184,25.771,0.045,Peak F184 (flux ratio 2.23x)
+5,F184,25.85,0.05,Post-peak decline (46.2 sigma L3)
