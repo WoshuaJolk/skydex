@@ -1,0 +1,11 @@
+quantity,value,error,source
+ra_deg,161.48152,,VHS
+dec_deg,-11.15420,,VHS
+z_AB,21.35,,Legacy Surveys DR10
+i_minus_z_AB,2.7,,Legacy Surveys DR10
+Y_Vega,19.28,0.10,VHS
+J_Vega,18.08,0.05,VHS
+H_Vega,18.27,0.14,VHS
+W1_Vega (may include other light),17.30,0.07,CatWISE2020
+W2_Vega (may include other light),15.81,0.06,CatWISE2020
+W1_minus_W2_Vega (may include other light),1.49,0.09,CatWISE2020
