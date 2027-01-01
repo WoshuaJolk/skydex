@@ -1,8 +1,8 @@
 ---
 id: lynx-nova-1984
-name: "A nova in Lynx in November 1984 that went unnoticed"
+name: "A nova in Lynx in November 1984 that went unrecognised"
 short_description: "A star in Lynx flared to magnitude 8.6 in November 1984 and faded for months: a missed nova (candidate)"
-claim: "Harvard plates show that the known cataclysmic variable SDSS J074716.81+424849.0 in Lynx had what appears to be a nova eruption in November 1984 (candidate, no spectrum from that time known). It is absent on two plates of 20 November 1984 (limits B 15.3 and 15.5), at B 8.6 on two plates of 25 November and at B 9.0 on 27 November. It fell to B 11.0 by 18 December, 12.6 in February 1985 and 13.4 in April 1985, on 19 plates in all. We found no earlier report."
+claim: "Harvard plates show that the known cataclysmic variable SDSS J074716.81+424849.0 in Lynx had what appears to be a nova eruption in November 1984 (candidate, no spectrum from that time known). It is absent on two plates of 20 November 1984 (limits B 15.3 and 15.5), at B 8.6 on two plates of 25 November and at B 9.0 on 27 November. It fell to B 11.0 by 18 December, 12.6 in February 1985 and 13.4 in April 1985, on 19 plates in all. The AAVSO index already lists a maximum of 10.8 on 18 December 1984, under a dwarf nova type; we found no report of the brighter weeks before that, or of a nova."
 claim_type: new candidate
 kind: nova
 uat:
@@ -81,6 +81,7 @@ data:
 known_check:
   date: "2026-12-30"
   sources:
+    - "AAVSO index (VSX), entry 132307 (added 2027-01-01)"
     - "SIMBAD (identifiers, and list of 10 papers)"
     - "Bill Gray's list of galactic novae (four novae of 1984, none in Lynx)"
     - "Szkody et al. 2002 (arXiv:astro-ph/0110291), table and section on this group of stars"
@@ -89,7 +90,7 @@ known_check:
     - "S. Premkrishna's list of eruptions on Harvard plates (GitHub)"
     - "IAU Circulars 4017 to 4028 and 4033 (10 December 1984 to 7 February 1985)"
     - "web search"
-  result: "No report of a nova in Lynx in 1984 found. The 2025 study lists the star as a novalike variable and gives it no nova year, though it does so for other stars. Not readable: NASA ADS. Not checked: the other IAU Circulars of 1984 and 1985, AAVSO records, eight of the ten papers in SIMBAD."
+  result: "The AAVSO index lists the outburst, with a maximum of 10.8 (photographic) at JD 2446052.81, 18 December 1984, and type UG/IBWD. We missed this at first. No report of a nova in Lynx in 1984 found. The 2025 study lists the star as a novalike variable and gives it no nova year, though it does so for other stars. Not readable: NASA ADS. Not checked: the other IAU Circulars of 1984 and 1985, AAVSO observations, eight of the ten papers in SIMBAD."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -108,7 +109,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-In late November 1984 a star in the constellation Lynx became about 2,500 times brighter than usual within five days. It was in easy reach of binoculars, and it seems that nobody noticed. It then faded slowly, as novae do. A nova is a blast on a white dwarf, the small core of a dead star, that has gathered gas from a companion. An automatic sky patrol at Harvard photographed it 19 times.
+In late November 1984 a star in the constellation Lynx became about 2,500 times brighter than usual within five days. It was in easy reach of binoculars, and it seems that nobody recognised it as a nova. It then faded slowly, as novae do. A nova is a blast on a white dwarf, the small core of a dead star, that has gathered gas from a companion. An automatic sky patrol at Harvard photographed it 19 times.
 
 ## Introduction
 SDSS J0747+4248 has been known since 2002 as a novalike variable: a white dwarf that takes gas from a companion at a high, steady rate. Astronomers have long suspected that many such stars are old novae. Few have an eruption on record.
@@ -138,6 +139,11 @@ The light falls on the blue SDSS star and not on the red star 12 arcseconds away
 ## Discussion
 The star rose by more than 6.8 magnitudes in at most five days, then faded smoothly for five months. At more than 8.8 kpc it reached an absolute magnitude brighter than about -6. Dwarf nova outbursts peak near +4 and last days to weeks. Only a nova eruption fits all of this.
 
+The AAVSO index (VSX) has the same outburst with a maximum of 10.8 on 18 December 1984, and classes the star as a dwarf nova of a kind made of two white dwarfs (UG/IBWD). On that date we measure B 11.0, when the star had already faded by more than 2 magnitudes from its level of 25 November. The index does not show the brighter plates of November.
+
 The star would then lie more than 4 kpc above the plane of the Milky Way, which is rare for a nova. As a novalike variable with a nova eruption only 42 years ago, it can show how such a system behaves in the decades after the blast. A search for a faint shell of gas around it would be a good test.
 
 Limits: we know of no spectrum from 1984. The star was already fading when first seen, so the true peak was at least as bright as B 8.6. All plates come from one set of small patrol cameras. The distance rests on a parallax too small to measure, so only a lower limit is given. Reports from 1984 may exist in records we could not read.
+
+## Corrections
+- 2027-01-01: This entry said that no earlier report was found. That was wrong: the AAVSO index (VSX, entry 132307) already listed this outburst, with a maximum of 10.8 on 18 December 1984 and type UG/IBWD. Owen Colegrove (@emrgnt-cmplxty) pointed this out in the follow-up "vsx-later-plate". Title, claim, summary, discussion and the list of checks are changed to match. The measurements are unchanged. The follow-up also reports hydrogen lines in Sloan spectra, which would not fit the UG/IBWD type; we have not checked those spectra ourselves.
