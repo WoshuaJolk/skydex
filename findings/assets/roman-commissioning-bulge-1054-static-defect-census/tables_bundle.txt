@@ -1,0 +1,725 @@
+### RULES.md (frozen 2026-12-13 before any pixel statistic)
+# RULES — muse_bulgehotpixels: static-defect census, bulge program 1054
+Frozen 2026-12-13, BEFORE any 1054 L2 pixel statistic was computed for this
+entry. Seen before freezing: AGENTS_COMMON.md, progress.md; sibling rules/
+code read-only (muse_kepcosmic PR923-mirror sharp-seed + >=3-of-4 static
+logic, muse_bulgepersistence calio range reader, muse_bulgepsfspatial
+bulge subfield centres/gates); program-1054 exposure positions/times/
+filters only (work/muse_bulgepersistence/exposures_1054_full.csv, built by
+that sibling from wfi01 *_wcs.asdf headers: 942 exposures, quality OK).
+No pixel values, catalogue shapes, or DQ values for the primary sample were
+examined before freezing.
+progress-muse.md and PLAN_BACKGROUND.md do not exist on this host
+(checked 2026-12-13 by glob/find, as in sibling muse_* agents); dedup is by
+program/observable plus the Skydex program check, stated in the entry.
+
+## Topic and dedup
+Static-defect census in Galactic bulge program 1054 ONLY: per-detector and
+per-subfield counts of pixels that are empirically static in detector
+coordinates under a frozen sharp-seed + repeat-static definition mirroring
+the hotpix census (PR1055 in the task brief; the sibling sharp-pixel
+wording mirrors PR923 roman-commissioning-cosmic-ray-sharp-pixel-rate as
+implemented by muse_kepcosmic), compared against pipeline DQ flags (DQ
+recovery), with planted validation. Measurement entry; no source claimed.
+Dedup: hotpix/PR1055 covers its own program(s)/sample; this entry measures
+bulge 1054 only and pools no number with it. muse_kepcosmic (1087),
+PR923 (1049/1084), PR920 persistence (1084/1049), muse_bulgepersistence
+(1054 latents) and muse_bulgepsfspatial (1054 catalogue PSF shapes) measure
+different observables; none is re-measured here.
+
+## Crowding (mandatory, stated in entry)
+Bulge 1054 F146 exposures are same-pointing staring repeats within a
+subfield (five _0001.._0005 per block, positions within ~0.1 arcsec), so a
+star falls on the same detector pixel in every same-subfield exposure.
+Within-subfield detector-pixel repetition therefore CANNOT separate a
+defect from a star. Two frozen criteria are mandatory for the headline
+empirical-static definition: (1) SHARP-SEED: the pixel must pass the sharp
+single-pixel morphology cuts in each counted exposure (below), which a
+PSF-like star peak normally fails (sum3 ratio); (2) REPEAT-STATIC ACROSS
+POINTINGS: repetition is counted across the six DIFFERENT subfield
+pointings (separations ~0.8-1.0 deg), never within a subfield. Stellar
+crowding is additionally quantified by seeds/sharp clusters per
+detector-exposure, inverted controls, a detector-shifted coincidence
+control, and a Level-4 catalogue-star control (below); the headline is an
+empirical detector-coordinate measurement, not a claim that every counted
+pixel is a physical hot pixel.
+
+## Primary sample (frozen, exact)
+Filter F146, exposure time 66.41188 s, sequence _0002 (the _0001 first
+exposures are excluded blind: first exposures of some 1054 visits are
+trailed, AGENTS_COMMON.md; dates 2026-09-15/16 are excluded for the same
+reason). One exposure per bulge subfield (subfield = nearest of the six
+bulge/common.py field centres to the wfi01 reference position), the
+earliest qualifying _0002 of visit block 2002 on 2026-09-29:
+ sf5 r0105402002001002001_0002 (2026-09-29T19:59:55)
+ sf4 r0105402002001002002_0002 (2026-09-29T20:07:40)
+ sf3 r0105402002001002003_0002 (2026-09-29T20:15:21)
+ sf2 r0105402002001002004_0002 (2026-09-29T20:23:03)
+ sf1 r0105402002001002005_0002 (2026-09-29T20:30:44)
+ sf0 r0105402002001002006_0002 (2026-09-29T20:38:47)
+(step order in files is by subfield 0..5). All 18 detectors x 6 exposures =
+108 detector-exposures; every detector exactly 6 times, once per
+subfield pointing. 00_inventory.py verifies each ID from bucket listing +
+wfi01 wcs headers (filter, exposure time, start, nearest-centre subfield,
+fdist < 0.35 deg) before any *_cal.asdf pixel read; a verification failure
+drops that exposure from the affected counts and is logged (no substitute
+is chosen after seeing pixels).
+
+## Frozen pixel definitions (mirror hotpix/PR923 wording)
+Arrays per detector-exposure: SCI=data, ERR=err, DQ=dq (4088x4088), read by
+HTTP range requests (calio.py, own copy); no image retained on disk.
+Valid pixel: finite SCI and ERR, ERR>0, interior (2 px border excluded).
+No DQ-bit exclusion at candidate stage (DQ read afterwards).
+Maps: neigh_med = median of 8 neighbours; bg128 = median of 128x128 block;
+excN = SCI - neigh_med; excB = SCI - bg128.
+SHARP CLUSTER (per exposure, as PR923/kepcosmic): peak pixel is a 3x3 local
+maximum with excN/ERR >= 12, excB/ERR >= 12, neigh_max_ratio =
+(max neighbour - neigh_med)/excN <= 0.35, sum3_ratio = (3x3 sum of excB)/
+excB_peak <= 1.90, sum5_ratio <= 2.40; 8-connected candidate clusters of
+1-6 px kept, peak = max excB.
+SHARP-SEED pixel (per exposure): local maximum with excN/ERR >= 10,
+excB/ERR >= 10, neigh_max_ratio <= 0.35, sum3_ratio <= 1.90,
+sum5_ratio <= 2.40 (same morphology cuts at the seed significance, so a
+fluctuating static pixel can seed in an exposure without passing >=12).
+CLASSIC SEED pixel (comparison only): local maximum with excN/ERR >= 10
+(no morphology cuts), as in PR923's stack-persistent seed.
+EMPIRICAL STATIC pixel (headline, per detector): a pixel that is a
+sharp-seed in >= 3 of the 6 primary exposures of that detector (detector
+coordinates, across the six subfield pointings). Sensitivity counts at
+>=2, >=4 and 6 of 6 are reported beside the headline.
+Excluded/clean area per detector: valid pixels minus the per-detector
+union of (a) empirical-static pixels, (b) DQ HOT(2048) or WARM(4096) in ANY
+of the 6 exposures, (c) static DO_NOT_USE (DQ&1 in >=3 of 6). Overlap with
+invalid pixels neglected (<0.1 percent as in the sibling).
+
+## DQ recovery (frozen)
+For empirical-static pixels per detector and pooled: fraction with
+HOT/WARM in any of 6, in >=3 of 6; DO_NOT_USE any / >=3; JUMP_DET(4) in any
+of 6. Reverse: fraction of the HOT/WARM-any union, and of static
+DO_NOT_USE, that are empirical static. For sharp clusters (real, per
+exposure): peak-pixel empirical-static fraction; any-pixel JUMP(4)
+fraction; peak HOT/WARM(any-of-6 union) fraction. Per detector and pooled.
+
+## Counts/rates (frozen)
+Per detector (18): empirical-static N (headline >=3/6) and per 10^6 pixels;
+sensitivity >=2/>=4/6 counts; classic-seed static >=3/6; DQ unions;
+overlaps above; sharp clusters raw, at empirical-static peaks, and clean
+(after static+DQ-union exclusion, any-pixel rule) with inverted counts;
+clean net rate per 10^6 pixel-seconds (exposure time 66.41188 s).
+Per subfield (6): for that subfield's single primary exposure pooled over
+18 detectors: sharp clusters, clusters whose peak is empirical static,
+clusters whose peak is in the HOT/WARM-any union, jump-any clusters, clean
+clusters, inverted clean clusters, sharp-seed and classic-seed counts
+(crowding stated per subfield). No pooling with any other program/filter.
+
+## Controls (frozen, reported beside real)
+C1 Inverted: same sharp cuts on the sign-flipped maps (detect_both
+inverted arm, including inverted sharp-seeds and inverted empirical
+static >=3/6).
+C2 Shifted coincidence: sharp-seed count maps per detector rolled by
+(+137,-89) px (circular, stated), then >=3/6 counted; estimates chance
+cross-pointing coincidence at bulge seed densities.
+C3 Catalogue-star: L4 catalogues of the 6 primary exposures (all 18 dets):
+rows with psf_flux>0, S/N=psf_flux/psf_flux_err>50, AB 17.5-21.0,
+20<=x_psf,y_psf<=4060; fraction with a sharp-seed pixel within 1 px of
+(round(x_psf),round(y_psf)) (i.e. catalogue star centre at a sharp-seed),
+and fraction at an empirical-static pixel; per subfield and pooled. A
+missing/unreadable catalogue file drops that detector-exposure from C3
+only and is logged.
+C4 Classic-seed static (no morphology cuts) >=3/6 beside headline:
+the crowding difference the sharp cuts remove.
+
+## Planted validation (frozen; substrate wfi01, 20 positions per cell)
+Quiet positions (finite, SCI < median+4*ERR, no HOT/WARM, separation
+>14 px), rng seed 20261214. Planted into copies of the 6 primary wfi01
+images: A) single-pixel static in all 6 at sig 12/20/40 (three disjoint
+position sets, amplitude = sig*ERR at that pixel in each exposure);
+B) single-pixel in exposure 0 only at sig 20 (expected NOT empirical
+static); C) Moffat PSF (FWHM 1.7 px) sig 20 in all 6 at the same detector
+pixel (expected NOT sharp-static); D) horizontal pair (1.0, 0.8) sig 20 in
+all 6. Recovery: sharp-seed at the planted pixel (exact for A/B/D peak
+pixel, within 1 px for C) per exposure, and empirical-static (>=3/6)
+fraction per cell. Planted recovery is reported separately and is NOT
+folded into any headline count.
+
+## Machine / deliverables / credit
+1 computing worker. Load gates: wait while 1-min load >= 40 before starting
+a compute step; never start a detector-exposure at >= 48 (in-step chunks
+exit resumably at >=48, and gated_run.py refuses launch at >=48); nice -n
+19 (ionice -c3 where available; this host is macOS, ionice absent);
+OMP/OPENBLAS/MKL/NUMEXPR threads=1 set before numpy import in every script
+and in the launcher env. Own folders only: code/muse_bulgehotpixels/,
+work/muse_bulgehotpixels/, skydex/muse_bulgehotpixels/. No git, no PR, no
+publication by this agent. Public bucket reads only, generic client.
+Draft entry id: roman-commissioning-bulge-1054-static-defect-census.
+House credit EXACTLY: discoverer "@pmcao"; found_by
+"@pmcao, with Muse Ember 1.1 (AI agent)";
+measured_by "@pmcao, with the analysis carried out
+by Muse Ember 1.1 (AI agent) on the public products".
+Staging limits: <=95 files, <4 MB total, <=500 KB/file, <=150 KB/image;
+if-form leftover-path grep proven by a planted bad file in a scratch dry
+run; offline validator exit 0. Figures viewed by the agent.
+Amendments, if any, will be dated below with what had been measured.
+
+## Limits / not checked (stated in entry)
+F146 only, 66.41 s, 6 exposures (one per subfield, _0002); empirical
+static is a detector-coordinate repeat measurement, not a physical
+classification of every pixel (chance coincidences estimated by C2,
+stellar contamination bounded by C3/C4); no within-subfield repeat claim
+(same-pointing stars repeat by design); seed positions are exact detector
+pixels (no subpixel matching); DQ bit meanings as in the release data
+model (HOT 2048, WARM 4096, DO_NOT_USE 1, JUMP_DET 4, PERSISTENCE 32,
+OUTLIER 128 read at peaks for context); latent-image test n/a (no sky
+source claimed); no external catalogue query (no sky position claimed);
+other filters/exposure times not measured.
+
+## Amendments (dated, with what had been measured)
+- A1 — 2026-12-13 (kurn, after first full chain: census 108/108 chunks,
+  planted, analyze, catalogue, figures, entry all exit 0; detected
+  before staging, no headline used the flawed control): the shifted
+  coincidence control in 03_analyze.py rolled EVERY exposure's sharp-seed
+  map by the same (+137,-89) px, which merely translates the static set
+  (shifted counts came out identical to headline counts per detector).
+  Corrected to roll exposure k by (k+1)*(+137,-89) px, a different roll
+  per exposure, matching the frozen intent (chance coincidence). No
+  definition, headline count, or threshold changed; analyze/figures/
+  entry rerun on kurn.
+- A2 — 2026-12-13 (kurn, same first chain): planted positions in v1 were
+  quiet only on the sf2 (substrate-selection) exposure; recovery was
+  ~0/20 in every cell including sig40 static. A one-image diagnostic
+  (the sf2 substrate) showed neighbour-max ratios >0.35 at most sig40
+  plant positions because neighbouring star pixels in bulge images are
+  brighter than ERR-scaled spikes. Positions are now required quiet in
+  ALL 6 substrate exposures including 5x5 neighbourhoods (centre below
+  median+4*ERR and 5x5 max at most centre+5*ERR in each exposure). The
+  v1 result is kept as planted_v1.csv in the bundle; planted cells,
+  significances and recovery definitions are otherwise unchanged.
+- A3 — 2026-12-13 (entry text only, no rules change): the first entry
+  draft's interpretation sentences were written before the measured DQ
+  fractions/inverted counts were seen and misstated them (measured:
+  HOT/WARM-any given empirical static 0.974; empirical static given
+  HOT/WARM-any union 0.0086; inverted empirical static 64657 > real
+  13071 before the A1 control fix). Entry Measured/Inferred/Confidence
+  rewritten from the measured tables on the kurn rerun.
+- A4 — 2026-12-13 (kurn, planted v3 positions; supersedes the A2
+  position criteria): the A2 all-6-exposure quiet criteria (centre below
+  median+4*ERR and every 5x5 neighbour at most centre+5*ERR in all 6
+  substrates) found 0 positions in 4,000,000 random tries and the run
+  stopped at the assertion. V3 selects positions vectorized from the 6
+  substrate images: no 3x3 neighbour brighter than centre+3*ERR in any
+  exposure (score = max over exposures of (neighbour-max minus centre)/
+  ERR at that pixel), centre below median+20*ERR in every exposure, no
+  HOT/WARM at the centre in any exposure, 7x7 finite; seeded shuffle,
+  greedy >14 px separation, 80 positions. Cells, amplitudes (sig in ERR
+  units), and recovery definitions unchanged. The failed A2 search and
+  the superseded v1 position run (planted_v1.csv) are both recorded
+  here and in the bundle.
+- A5 — 2026-12-13 (kurn, planted v4 positions; supersedes A4 selection
+  details): the A4 v3 search (centre below median+20*ERR in all 6,
+  score<=3, separation >14 px) found only 127 candidate pixels in the
+  whole wfi01 detector and 29 separated positions, so 80 positions were
+  unreachable. V4 drops the centre-brightness cut (the neighbour-excess
+  score already controls the 3x3 neighbourhood in every exposure),
+  reduces separation to >6 px (the PSF stamp is 7x7, so stamps still do
+  not overlap), and adaptively uses the smallest neighbour-excess
+  threshold in [3,5,8] * ERR that yields 80 separated positions; the
+  chosen threshold and maximum score are logged. Cells, amplitudes and
+  recovery definitions unchanged.
+- A6 — 2026-12-13 (kurn, added planted cells E/F): with A5 positions
+  (neighbour-excess score <=2.48), sig12 static plants still recovered
+  only 1/20 in >=3 of 6 exposures and sig20 a few per exposure. Root
+  cause (one-image diagnostic on the sf2 substrate): ERR is ~0.3-0.5
+  counts in these images, so sig12/20/40 plants are ~4/8/16 counts,
+  while the 128x128 block-median background in crowded bulge blocks
+  exceeds the local pixel by tens of counts; the excB/ERR >= 10
+  sharp-seed cut therefore fails for ERR-scaled plants regardless of
+  neighbours. Added cells E (static sig100) and F (static sig300) on
+  existing position sets to test the same detector logic at
+  headline-like absolute excesses. Original A/B/C/D cells are retained
+  and reported unchanged; no headline definition changed.
+
+### inventory.txt
+L2 1054 listing: _cal=16956 _wcs=16956
+primary sample verified=True (6 exp x 18 det = 108 det-exp if all verified)
+{'exp': 'r0105402002001002006_0002', 'sf': 0, 'sf_wcs': 0, 'fdist_deg': 0.002169222528652924, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T20:38:47.694', 'end': '2026-09-29T20:39:57.268', 'ra_ref': 266.6075880272663, 'dec_ref': -29.200538405005865, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+{'exp': 'r0105402002001002005_0002', 'sf': 1, 'sf_wcs': 1, 'fdist_deg': 0.005173856544344741, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T20:30:44.864', 'end': '2026-09-29T20:31:54.438', 'ra_ref': 267.5537126397941, 'dec_ref': -30.12596183439317, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+{'exp': 'r0105402002001002004_0002', 'sf': 2, 'sf_wcs': 2, 'fdist_deg': 0.005548721321126521, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T20:23:03.733', 'end': '2026-09-29T20:24:13.307', 'ra_ref': 267.79362465226075, 'dec_ref': -29.774562489444268, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+{'exp': 'r0105402002001002003_0002', 'sf': 3, 'sf_wcs': 3, 'fdist_deg': 0.003205400487043366, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T20:15:21.901', 'end': '2026-09-29T20:16:31.475', 'ra_ref': 268.03193781253316, 'dec_ref': -29.422724776587835, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+{'exp': 'r0105402002001002002_0002', 'sf': 4, 'sf_wcs': 4, 'fdist_deg': 0.0012813456020846663, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T20:07:40.069', 'end': '2026-09-29T20:08:49.643', 'ra_ref': 268.2686354807219, 'dec_ref': -29.070478152221078, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+{'exp': 'r0105402002001002001_0002', 'sf': 5, 'sf_wcs': 5, 'fdist_deg': 0.0038699201516337184, 'filt': 'f146', 'exptime': 66.41188, 'start': '2026-09-29T19:59:55.192', 'end': '2026-09-29T20:01:04.767', 'ra_ref': 268.5036984185355, 'dec_ref': -28.71785657568037, 'quality': 'OK', 'n_missing_det': 0, 'missing': '[]', 'verified': True}
+separations between subfield pointings (arcsec):
+ sf0-sf1: 4461
+ sf0-sf2: 4255
+ sf0-sf3: 4538
+ sf0-sf4: 5231
+ sf0-sf5: 6196
+ sf1-sf2: 1472
+ sf1-sf3: 2943
+ sf1-sf4: 4412
+ sf1-sf5: 5880
+ sf2-sf3: 1471
+ sf2-sf4: 2940
+ sf2-sf5: 4408
+ sf3-sf4: 1469
+ sf3-sf5: 2937
+ sf4-sf5: 1468
+
+### summary_numbers.txt
+POOLED (bulge 1054 only)
+static_ge2=27496
+static_ge3=13071
+static_ge4=6173
+static_6=602
+classic_ge3=282178
+invstatic_ge3=64657
+shifted_static_ge3=6
+hw_any=1472700
+hw_ge3=1471888
+dn_ge3=2266860
+static_and_hwany=12737
+static_and_hwge3=12737
+static_and_dnstat=12862
+excl_union=3285898
+frac_hwany_given_static=0.9744472496366001
+frac_static_given_hwany=0.008648740408773002
+frac_hwge3_given_static=0.9744472496366001
+frac_dnstat_given_static=0.9840104047127228
+frac_static_given_dnstat=0.005673927812039561
+n_detexp=108
+area_pix=1773570684.0
+pixsec=117786163437.32591
+n_real_clean=1857054
+n_inv_clean=6238
+net_clean=1850816
+clean_rate_per_1e6pixs=15.713356696474966
+clean_rate_err=0.011589005890579396
+n_real_raw=1949288
+n_inv_raw=402594
+n_real_at_static=46039
+n_real_jumpany=63680
+n_sharpseed_total=2058766
+n_seed_total=63513557
+PER DETECTOR (det static_ge3 per1e6 classic_ge3 shifted_ge3 hw_any overlap frac_hw_given_static frac_static_given_hw)
+det01 static=1478 per1e6=88.44 ge2=2841 ge4=763 all6=79 classic=21074 invstatic=2223 shifted=0 hw_any=210554 dn_ge3=140980 ov_hw=1437 f_hw|st=0.972 f_st|hw=0.007 f_dnstat|st=0.976
+det02 static=380 per1e6=22.74 ge2=965 ge4=163 all6=15 classic=14424 invstatic=2625 shifted=0 hw_any=41677 dn_ge3=100563 ov_hw=371 f_hw|st=0.976 f_st|hw=0.009 f_dnstat|st=0.995
+det03 static=527 per1e6=31.53 ge2=1081 ge4=263 all6=21 classic=13627 invstatic=2359 shifted=1 hw_any=54718 dn_ge3=112549 ov_hw=521 f_hw|st=0.989 f_st|hw=0.010 f_dnstat|st=0.998
+det04 static=2590 per1e6=154.98 ge2=4681 ge4=1148 all6=79 classic=20585 invstatic=508 shifted=0 hw_any=124326 dn_ge3=77300 ov_hw=2502 f_hw|st=0.966 f_st|hw=0.020 f_dnstat|st=0.980
+det05 static=713 per1e6=42.66 ge2=1563 ge4=299 all6=21 classic=14923 invstatic=875 shifted=1 hw_any=107148 dn_ge3=93175 ov_hw=693 f_hw|st=0.972 f_st|hw=0.006 f_dnstat|st=0.997
+det06 static=546 per1e6=32.67 ge2=1267 ge4=265 all6=50 classic=13604 invstatic=2767 shifted=0 hw_any=116315 dn_ge3=91526 ov_hw=521 f_hw|st=0.954 f_st|hw=0.004 f_dnstat|st=0.918
+det07 static=1793 per1e6=107.29 ge2=3391 ge4=872 all6=97 classic=19981 invstatic=18772 shifted=0 hw_any=147342 dn_ge3=434889 ov_hw=1777 f_hw|st=0.991 f_st|hw=0.012 f_dnstat|st=0.993
+det08 static=502 per1e6=30.04 ge2=1091 ge4=249 all6=53 classic=14111 invstatic=333 shifted=0 hw_any=44771 dn_ge3=82409 ov_hw=486 f_hw|st=0.968 f_st|hw=0.011 f_dnstat|st=0.996
+det09 static=386 per1e6=23.10 ge2=847 ge4=178 all6=21 classic=13101 invstatic=3562 shifted=0 hw_any=25574 dn_ge3=132186 ov_hw=378 f_hw|st=0.979 f_st|hw=0.015 f_dnstat|st=0.987
+det10 static=875 per1e6=52.36 ge2=1851 ge4=424 all6=39 classic=17503 invstatic=269 shifted=2 hw_any=165575 dn_ge3=114975 ov_hw=870 f_hw|st=0.994 f_st|hw=0.005 f_dnstat|st=0.995
+det11 static=481 per1e6=28.78 ge2=1107 ge4=233 all6=19 classic=14844 invstatic=2007 shifted=0 hw_any=79302 dn_ge3=93216 ov_hw=462 f_hw|st=0.960 f_st|hw=0.006 f_dnstat|st=0.996
+det12 static=118 per1e6=7.06 ge2=460 ge4=49 all6=4 classic=13126 invstatic=846 shifted=0 hw_any=34631 dn_ge3=41492 ov_hw=114 f_hw|st=0.966 f_st|hw=0.003 f_dnstat|st=0.975
+det13 static=656 per1e6=39.25 ge2=1520 ge4=310 all6=24 classic=18441 invstatic=4431 shifted=0 hw_any=94817 dn_ge3=128450 ov_hw=643 f_hw|st=0.980 f_st|hw=0.007 f_dnstat|st=0.992
+det14 static=566 per1e6=33.87 ge2=1325 ge4=248 all6=15 classic=16738 invstatic=6700 shifted=1 hw_any=46986 dn_ge3=167177 ov_hw=547 f_hw|st=0.966 f_st|hw=0.012 f_dnstat|st=0.991
+det15 static=378 per1e6=22.62 ge2=897 ge4=182 all6=16 classic=14668 invstatic=1443 shifted=1 hw_any=35070 dn_ge3=74392 ov_hw=370 f_hw|st=0.979 f_st|hw=0.011 f_dnstat|st=0.992
+det16 static=460 per1e6=27.53 ge2=1084 ge4=223 all6=20 classic=16317 invstatic=399 shifted=0 hw_any=42236 dn_ge3=67635 ov_hw=452 f_hw|st=0.983 f_st|hw=0.011 f_dnstat|st=0.991
+det17 static=195 per1e6=11.67 ge2=679 ge4=98 all6=6 classic=12900 invstatic=2164 shifted=0 hw_any=35347 dn_ge3=91539 ov_hw=182 f_hw|st=0.933 f_st|hw=0.005 f_dnstat|st=0.897
+det18 static=427 per1e6=25.55 ge2=846 ge4=206 all6=23 classic=12211 invstatic=12374 shifted=0 hw_any=66311 dn_ge3=222407 ov_hw=411 f_hw|st=0.963 f_st|hw=0.006 f_dnstat|st=0.986
+PER SUBFIELD (sf exp n_real_raw n_at_static n_at_hwany n_jumpany n_clean n_inv_clean sharpseed seed)
+sf0 r0105402002001002006_0002 raw=150042 at_static=10527 at_hw=21026 jumpany=16276 clean=127531 invclean=160 sharpseed=178109 seed=6993575 invsharpseed=102148
+sf1 r0105402002001002005_0002 raw=347973 at_static=7612 at_hw=12230 jumpany=9632 clean=333173 invclean=964 sharpseed=365265 seed=11191873 invsharpseed=64007
+sf2 r0105402002001002004_0002 raw=368424 at_static=7028 at_hw=11137 jumpany=10046 clean=354532 invclean=1335 sharpseed=384527 seed=11481601 invsharpseed=62186
+sf3 r0105402002001002003_0002 raw=359308 at_static=7120 at_hw=11243 jumpany=9667 clean=345327 invclean=1232 sharpseed=375580 seed=11312016 invsharpseed=62189
+sf4 r0105402002001002002_0002 raw=368844 at_static=6766 at_hw=10634 jumpany=8583 clean=355527 invclean=1434 sharpseed=384436 seed=11400202 invsharpseed=60639
+sf5 r0105402002001002001_0002 raw=354697 at_static=6986 at_hw=11106 jumpany=9476 clean=340964 invclean=1113 sharpseed=370849 seed=11134290 invsharpseed=59896
+
+### per_detector.csv
+det,n_exp,static_ge2,static_ge3,static_ge4,static_6,classic_ge3,invstatic_ge3,hw_any,hw_ge3,dn_any,dn_ge3,static_and_hwany,static_and_hwge3,static_and_dnany,static_and_dnstat,static_and_jumpany,excl_union,frac_hwany_given_static,frac_static_given_hwany,frac_dnstat_given_static,frac_static_given_dnstat,shifted_static_ge3
+1,6,2841,1478,763,79,21074,2223,210554,210549,142623,140980,1437,1437,1443,1443,1186,298434,0.9722598105548038,0.006824852531892,0.976319350473613,0.0102354943963682,0
+2,6,965,380,163,15,14424,2625,41677,41644,102226,100563,371,371,378,378,357,126450,0.9763157894736842,0.0089017923554958,0.9947368421052633,0.003758837743504,0
+3,6,1081,527,263,21,13627,2359,54718,54665,114249,112549,521,521,526,526,493,151038,0.9886148007590132,0.0095215468401622,0.9981024667931688,0.0046735199779651,1
+4,6,4681,2590,1148,79,20585,508,124326,124152,79089,77300,2502,2502,2538,2538,2271,144106,0.966023166023166,0.0201245113652815,0.97992277992278,0.0328331177231565,0
+5,6,1563,713,299,21,14923,875,107148,106976,94983,93175,693,693,711,711,689,161922,0.9719495091164096,0.0064676895509015,0.9971949509116408,0.0076308022538234,1
+6,6,1267,546,265,50,13604,2767,116315,116227,93238,91526,521,521,501,501,445,187866,0.9542124542124544,0.00447921592228,0.9175824175824177,0.0054738544238795,0
+7,6,3391,1793,872,97,19981,18772,147342,147270,436608,434889,1777,1777,1780,1780,1633,522805,0.9910764082543224,0.0120603765389366,0.992749581706637,0.0040929984432809,0
+8,6,1091,502,249,53,14111,333,44771,44745,84094,82409,486,486,500,500,453,110715,0.9681274900398408,0.0108552411159009,0.99601593625498,0.0060672984746811,0
+9,6,847,386,178,21,13101,3562,25574,25560,133844,132186,378,378,381,381,357,147937,0.9792746113989638,0.0147806365840306,0.9870466321243524,0.0028823022105215,0
+10,6,1851,875,424,39,17503,269,165575,165552,116630,114975,870,870,871,871,750,245935,0.9942857142857144,0.0052544164276007,0.9954285714285714,0.007575559904327,2
+11,6,1107,481,233,19,14844,2007,79302,79262,94943,93216,462,462,479,479,444,157145,0.9604989604989606,0.005825830369978,0.9958419958419958,0.0051386028149673,0
+12,6,460,118,49,4,13126,846,34631,34582,43160,41492,114,114,115,115,109,68022,0.9661016949152542,0.0032918483439692,0.9745762711864406,0.0027716186252771,0
+13,6,1520,656,310,24,18441,4431,94817,94811,130099,128450,643,643,651,651,588,188104,0.9801829268292684,0.0067814843329782,0.992378048780488,0.0050681198910081,0
+14,6,1325,566,248,15,16738,6700,46986,46983,168815,167177,547,547,561,561,524,196795,0.9664310954063604,0.011641765632316,0.991166077738516,0.0033557247707519,1
+15,6,897,378,182,16,14668,1443,35070,35061,76034,74392,370,370,375,375,335,100018,0.9788359788359788,0.0105503279155973,0.992063492063492,0.0050408646090977,1
+16,6,1084,460,223,20,16317,399,42236,42231,69275,67635,452,452,456,456,414,97443,0.982608695652174,0.0107017710010417,0.991304347826087,0.00674207141273,0
+17,6,679,195,98,6,12900,2164,35347,35316,93202,91539,182,182,175,175,185,116074,0.9333333333333332,0.0051489518205222,0.8974358974358975,0.0019117534602737,0
+18,6,846,427,206,23,12211,12374,66311,66302,224073,222407,411,411,421,421,409,265089,0.9625292740046838,0.0061980666857685,0.9859484777517564,0.0018929260320043,0
+
+### per_subfield.csv
+sf,exps,n_real_raw,n_inv_raw,n_sharpseed,n_seed,n_invsharpseed,n_real_at_static,n_real_at_hwany,n_real_clean,n_inv_clean,n_real_jumpany
+0,r0105402002001002006_0002,150042,101650,178109,6993575,102148,10527,21026,127531,160,16276
+1,r0105402002001002005_0002,347973,62511,365265,11191873,64007,7612,12230,333173,964,9632
+2,r0105402002001002004_0002,368424,60471,384527,11481601,62186,7028,11137,354532,1335,10046
+3,r0105402002001002003_0002,359308,60646,375580,11312016,62189,7120,11243,345327,1232,9667
+4,r0105402002001002002_0002,368844,58970,384436,11400202,60639,6766,10634,355527,1434,8583
+5,r0105402002001002001_0002,354697,58346,370849,11134290,59896,6986,11106,340964,1113,9476
+
+### per_detexp.csv (108 rows)
+exp,sf,det,n_real_raw,n_inv_raw,n_sharpseed,n_seed,n_invsharpseed,hw_thisexp,dn_thisexp,n_real_at_static,n_real_at_hwany,n_real_clean,n_inv_clean,n_real_jumpany,valid_count,excl_union,exptime
+r0105402002001002001_0002,5,1,24776,1925,25738,657274,2011,209021,140393,812,1347,23314,62,850,16583443,298434,66.41188
+r0105402002001002002_0002,4,1,25491,1880,26419,671919,1985,209064,140229,840,1411,23969,71,810,16585855,298434,66.41188
+r0105402002001002003_0002,3,1,25108,1984,26095,666078,2063,209171,140453,819,1391,23612,58,905,16596001,298434,66.41188
+r0105402002001002004_0002,2,1,25189,2045,26179,664817,2129,209223,140399,816,1405,23661,52,940,16602440,298434,66.41188
+r0105402002001002005_0002,1,1,24063,2053,25086,654080,2142,209281,140489,901,1517,22436,37,864,16608392,298434,66.41188
+r0105402002001002006_0002,0,1,13009,2855,14965,448639,2913,210079,140907,1208,2563,10376,6,1426,16674411,298434,66.41188
+r0105402002001002001_0002,5,2,18579,2623,19361,613822,2711,41369,100217,176,304,18170,74,265,16601511,126450,66.41188
+r0105402002001002002_0002,4,2,19070,2669,19828,627358,2768,41350,100151,208,325,18631,94,311,16602253,126450,66.41188
+r0105402002001002003_0002,3,2,18700,2783,19502,624317,2882,41417,100272,202,328,18243,73,318,16611718,126450,66.41188
+r0105402002001002004_0002,2,2,19838,2723,20583,639939,2846,41289,100095,187,302,19409,113,309,16599085,126450,66.41188
+r0105402002001002005_0002,1,2,18490,2758,19375,621401,2854,41352,100228,227,349,18039,76,305,16612951,126450,66.41188
+r0105402002001002006_0002,0,2,8247,4786,10017,411064,4802,41548,100579,303,654,7519,4,554,16676346,126450,66.41188
+r0105402002001002001_0002,5,3,16367,2421,17205,588053,2521,54293,112192,325,493,15760,79,431,16606929,151038,66.41188
+r0105402002001002002_0002,4,3,17863,2258,18648,611556,2405,54197,111963,283,398,17349,136,363,16580283,151038,66.41188
+r0105402002001002003_0002,3,3,17793,2326,18566,613547,2455,54231,112007,260,378,17285,141,361,16587525,151038,66.41188
+r0105402002001002004_0002,2,3,18204,2415,18970,619126,2537,54268,111956,272,405,17682,121,409,16589436,151038,66.41188
+r0105402002001002005_0002,1,3,17125,2394,17995,610472,2524,54253,112160,291,417,16587,109,361,16603767,151038,66.41188
+r0105402002001002006_0002,0,3,6588,4125,8192,354603,4141,54517,112444,431,924,5609,2,810,16675817,151038,66.41188
+r0105402002001002001_0002,5,4,21368,442,22398,634354,512,122460,76473,1316,1904,19397,48,1683,16526289,144106,66.41188
+r0105402002001002002_0002,4,4,22026,506,22984,647920,577,122424,76276,1224,1730,20217,65,1485,16519970,144106,66.41188
+r0105402002001002003_0002,3,4,21742,437,22722,635702,517,122863,76670,1383,1988,19670,39,1736,16536581,144106,66.41188
+r0105402002001002004_0002,2,4,21243,457,22275,641415,522,122811,76657,1359,1936,19222,34,1777,16540035,144106,66.41188
+r0105402002001002005_0002,1,4,21442,424,22442,630076,491,122583,76479,1478,2221,19134,31,1888,16535602,144106,66.41188
+r0105402002001002006_0002,0,4,10572,724,12420,356854,741,123925,77400,2156,4210,6248,2,3440,16663670,144106,66.41188
+r0105402002001002001_0002,5,5,20100,947,20959,617368,1043,106176,92817,335,571,19459,108,516,16591355,161922,66.41188
+r0105402002001002002_0002,4,5,21469,956,22265,636581,1061,106238,92857,345,537,20849,141,486,16581843,161922,66.41188
+r0105402002001002003_0002,3,5,21085,960,21934,629391,1077,106177,92736,377,613,20395,119,580,16592976,161922,66.41188
+r0105402002001002004_0002,2,5,20651,920,21480,634384,1053,106270,92877,348,567,20018,104,551,16596466,161922,66.41188
+r0105402002001002005_0002,1,5,20485,990,21318,625308,1073,106162,92763,393,651,19752,99,552,16596989,161922,66.41188
+r0105402002001002006_0002,0,5,8211,1710,9788,356208,1714,106933,93263,608,1402,6760,4,1248,16679306,161922,66.41188
+r0105402002001002001_0002,5,6,14844,2521,15716,566600,2596,115307,90985,277,500,14272,50,357,16574210,187866,66.41188
+r0105402002001002002_0002,4,6,16627,2479,17393,595327,2572,114917,90566,286,520,16020,118,365,16534104,187866,66.41188
+r0105402002001002003_0002,3,6,16667,2462,17448,597488,2568,114890,90714,286,531,16041,81,413,16537530,187866,66.41188
+r0105402002001002004_0002,2,6,16599,2627,17386,601311,2729,114930,90802,316,594,15919,97,500,16531930,187866,66.41188
+r0105402002001002005_0002,1,6,16691,2555,17485,591381,2661,115169,90818,333,630,15969,64,473,16549606,187866,66.41188
+r0105402002001002006_0002,0,6,5789,4030,7067,304415,4047,115992,91563,436,875,4856,3,538,16666786,187866,66.41188
+r0105402002001002001_0002,5,7,24652,17525,25666,643837,17629,146261,432498,977,1457,22482,53,1243,16608381,522805,66.41188
+r0105402002001002002_0002,4,7,25235,17554,26179,655736,17666,146336,432577,951,1390,23101,66,1126,16606708,522805,66.41188
+r0105402002001002003_0002,3,7,24965,17807,25892,656154,17892,146339,432482,964,1452,22751,55,1282,16605547,522805,66.41188
+r0105402002001002004_0002,2,7,24431,18244,25441,644706,18365,146349,432877,1044,1537,22198,37,1380,16614065,522805,66.41188
+r0105402002001002005_0002,1,7,23558,19048,24643,636506,19146,146310,432710,986,1498,21451,25,1160,16618533,522805,66.41188
+r0105402002001002006_0002,0,7,14136,34779,16170,467300,34867,147085,434547,1474,2768,10999,2,2224,16680232,522805,66.41188
+r0105402002001002001_0002,5,8,17410,371,18281,595141,455,44338,82004,278,420,16903,52,360,16604746,110715,66.41188
+r0105402002001002002_0002,4,8,18997,445,19804,617263,509,44292,82043,261,371,18543,101,307,16585267,110715,66.41188
+r0105402002001002003_0002,3,8,18371,402,19184,610931,489,44379,82049,281,398,17888,74,363,16594990,110715,66.41188
+r0105402002001002004_0002,2,8,18260,407,19092,611809,498,44433,82112,288,401,17767,59,381,16599511,110715,66.41188
+r0105402002001002005_0002,1,8,17848,430,18654,607941,502,44469,82213,288,399,17362,71,339,16603314,110715,66.41188
+r0105402002001002006_0002,0,8,9187,606,10903,421570,612,44638,82493,400,816,8314,4,698,16677241,110715,66.41188
+r0105402002001002001_0002,5,9,16309,4003,17192,571035,4099,25355,131703,234,331,15831,57,291,16620586,147937,66.41188
+r0105402002001002002_0002,4,9,17650,3690,18419,594331,3776,25408,131576,184,256,17226,83,226,16603027,147937,66.41188
+r0105402002001002003_0002,3,9,17459,3815,18238,593213,3905,25341,131617,212,293,17021,80,288,16607603,147937,66.41188
+r0105402002001002004_0002,2,9,17672,3807,18490,598051,3910,25413,131683,208,283,17206,83,274,16608938,147937,66.41188
+r0105402002001002005_0002,1,9,16954,4038,17786,591592,4125,25416,131765,222,308,16502,82,277,16617661,147937,66.41188
+r0105402002001002006_0002,0,9,9746,6757,11504,449646,6765,25520,132064,302,550,9071,1,451,16679120,147937,66.41188
+r0105402002001002001_0002,5,10,24301,311,25247,654944,408,164389,114413,489,886,23279,68,590,16574981,245935,66.41188
+r0105402002001002002_0002,4,10,24726,306,25691,671085,393,164248,114252,459,814,23806,70,499,16575188,245935,66.41188
+r0105402002001002003_0002,3,10,24189,318,25125,666579,403,164277,114371,455,819,23251,70,592,16583267,245935,66.41188
+r0105402002001002004_0002,2,10,25381,317,26292,680082,399,164256,114311,449,843,24417,80,628,16578368,245935,66.41188
+r0105402002001002005_0002,1,10,22376,306,23540,640341,380,164675,114665,546,953,21317,25,599,16613980,245935,66.41188
+r0105402002001002006_0002,0,10,8188,544,9847,372095,594,165175,114939,707,1509,6638,14,924,16672662,245935,66.41188
+r0105402002001002001_0002,5,11,19659,1927,20507,622989,2039,78384,92511,244,379,19169,93,340,16596700,157145,66.41188
+r0105402002001002002_0002,4,11,19932,1946,20783,630590,2053,78765,92861,259,456,19362,89,371,16599562,157145,66.41188
+r0105402002001002003_0002,3,11,19929,2003,20788,634909,2095,78637,92774,269,443,19386,81,420,16598612,157145,66.41188
+r0105402002001002004_0002,2,11,20816,2023,21612,648139,2147,78279,92449,260,431,20241,120,409,16599480,157145,66.41188
+r0105402002001002005_0002,1,11,19400,2045,20327,628610,2140,78727,92904,273,449,18838,78,370,16617671,157145,66.41188
+r0105402002001002006_0002,0,11,6948,3252,8412,381897,3275,79110,93112,375,800,6091,6,721,16675501,157145,66.41188
+r0105402002001002001_0002,5,12,15030,731,15870,587589,824,34212,41384,56,132,14864,57,222,16556504,68022,66.41188
+r0105402002001002002_0002,4,12,16057,769,16788,606008,867,34201,41300,67,165,15865,82,234,16545146,68022,66.41188
+r0105402002001002003_0002,3,12,15989,846,16710,611781,930,34194,41355,49,112,15854,87,172,16557771,68022,66.41188
+r0105402002001002004_0002,2,12,15299,850,16106,606682,938,34263,41471,65,169,15086,60,235,16578307,68022,66.41188
+r0105402002001002005_0002,1,12,15605,835,16364,609742,929,34249,41391,65,142,15440,61,165,16563871,68022,66.41188
+r0105402002001002006_0002,0,12,5277,1095,6743,365902,1099,34538,41684,92,217,5048,1,195,16669583,68022,66.41188
+r0105402002001002001_0002,5,13,24248,4202,25186,654770,4288,93940,127666,365,647,23468,55,492,16586014,188104,66.41188
+r0105402002001002002_0002,4,13,25502,4135,26463,675137,4242,94129,127782,340,585,24778,73,418,16577299,188104,66.41188
+r0105402002001002003_0002,3,13,24117,4365,25163,668135,4438,94196,127761,388,639,23319,53,537,16599777,188104,66.41188
+r0105402002001002004_0002,2,13,25839,4196,26753,685612,4296,94042,127720,347,604,25087,93,578,16579362,188104,66.41188
+r0105402002001002005_0002,1,13,21904,4723,23069,640445,4789,94285,128120,395,720,21051,19,516,16629484,188104,66.41188
+r0105402002001002006_0002,0,13,10663,6548,12181,484379,6601,94395,128201,483,844,9734,20,665,16659541,188104,66.41188
+r0105402002001002001_0002,5,14,21806,5715,22694,645241,5821,46617,166254,294,443,21092,66,440,16601907,196795,66.41188
+r0105402002001002002_0002,4,14,22717,5955,23596,655425,6053,46656,166324,292,462,22001,79,430,16600310,196795,66.41188
+r0105402002001002003_0002,3,14,21369,6433,22346,643530,6530,46647,166483,336,539,20566,57,495,16623592,196795,66.41188
+r0105402002001002004_0002,2,14,23115,6095,23990,668334,6208,46648,166279,287,446,22397,97,480,16598141,196795,66.41188
+r0105402002001002005_0002,1,14,21257,6302,22275,646311,6404,46753,166615,345,546,20452,60,483,16624328,196795,66.41188
+r0105402002001002006_0002,0,14,7701,9307,8957,432578,9366,46822,166968,420,759,6823,57,663,16668286,196795,66.41188
+r0105402002001002001_0002,5,15,18797,1353,19665,613919,1442,34857,74262,213,332,18383,80,287,16613250,100018,66.41188
+r0105402002001002002_0002,4,15,19198,1354,20131,621691,1449,34810,74196,200,309,18814,62,271,16610994,100018,66.41188
+r0105402002001002003_0002,3,15,19145,1410,20052,631662,1505,34858,74210,214,325,18737,81,288,16624266,100018,66.41188
+r0105402002001002004_0002,2,15,19801,1369,20742,636775,1479,34897,74288,203,302,19412,83,298,16621562,100018,66.41188
+r0105402002001002005_0002,1,15,18909,1442,19828,634136,1546,34892,74313,208,299,18512,78,240,16626489,100018,66.41188
+r0105402002001002006_0002,0,15,7339,1987,8751,417494,2009,34974,74491,295,531,6771,12,422,16674676,100018,66.41188
+r0105402002001002001_0002,5,16,21537,373,22565,632665,431,42024,67604,270,396,21070,27,345,16626638,97443,66.41188
+r0105402002001002002_0002,4,16,21629,410,22657,644331,494,41990,67575,241,359,21206,41,313,16631658,97443,66.41188
+r0105402002001002003_0002,3,16,20926,433,22050,635523,487,41967,67550,245,371,20479,41,328,16632471,97443,66.41188
+r0105402002001002004_0002,2,16,22067,441,23212,653314,501,42035,67636,250,363,21631,49,335,16631365,97443,66.41188
+r0105402002001002005_0002,1,16,18866,438,20137,605867,473,42104,67704,305,473,18327,17,388,16652218,97443,66.41188
+r0105402002001002006_0002,0,16,12033,485,13755,509263,523,42118,67729,327,520,11471,16,428,16669118,97443,66.41188
+r0105402002001002001_0002,5,17,18838,1682,19657,630550,1739,34930,90790,97,200,18545,47,386,16525257,116074,66.41188
+r0105402002001002002_0002,4,17,18676,1733,19579,635655,1792,34752,90774,96,162,18420,33,215,16545847,116074,66.41188
+r0105402002001002003_0002,3,17,16975,1718,18013,610836,1762,34887,90994,119,207,16694,26,220,16587008,116074,66.41188
+r0105402002001002004_0002,2,17,18081,1775,19102,631786,1823,34982,91031,103,188,17806,31,228,16572043,116074,66.41188
+r0105402002001002005_0002,1,17,17664,1760,18673,615944,1807,34914,91100,111,244,17340,19,279,16581565,116074,66.41188
+r0105402002001002006_0002,0,17,3516,2653,4539,228384,2665,35272,91652,159,443,3036,5,310,16680292,116074,66.41188
+r0105402002001002001_0002,5,18,16076,9274,16942,604139,9327,65602,220501,228,364,15506,37,378,16554037,265089,66.41188
+r0105402002001002002_0002,4,18,15979,9925,16809,602289,9977,65695,220509,230,384,15370,30,353,16573647,265089,66.41188
+r0105402002001002003_0002,3,18,14779,10144,15752,582240,10191,65687,220742,261,416,14135,16,369,16594136,265089,66.41188
+r0105402002001002004_0002,2,18,15938,9760,16822,615319,9806,65792,220976,226,361,15373,22,334,16580779,265089,66.41188
+r0105402002001002005_0002,1,18,15336,9970,16268,601720,10021,65765,221062,245,414,14664,13,373,16592935,265089,66.41188
+r0105402002001002006_0002,0,18,2892,15407,3898,231284,15414,66213,222274,351,641,2167,1,559,16689745,265089,66.41188
+
+### planted.csv
+cell,kind,sig,n,hits_per_exp,n_ge3of6,n_6of6
+A_static_sig12,static,12,20,1;1;0;1;0;0,1,0
+A_static_sig20,static,20,20,3;1;4;3;1;3,3,0
+A_static_sig40,static,40,20,7;3;5;2;5;2,3,0
+B_single_sig20,single,20,20,3;0;4;1;1;3,2,0
+C_psf_static_sig20,psf,20,20,8;1;1;5;4;2,3,0
+E_static_sig100,static,100,20,15;5;11;8;3;7,8,2
+F_static_sig300,static,300,20,18;14;17;14;13;13,19,6
+D_pair_h_static_sig20,pair,20,20,1;1;4;3;1;3,3,0
+
+### planted_v1.csv (superseded position selection, Amendment A2)
+cell,kind,sig,n,hits_per_exp,n_ge3of6,n_6of6
+A_static_sig12,static,12,20,0;0;0;0;0;0,0,0
+A_static_sig20,static,20,20,4;0;0;0;0;1,0,0
+A_static_sig40,static,40,20,9;3;3;1;1;1,0,0
+B_single_sig20,single,20,20,4;0;0;0;0;1,0,0
+C_psf_static_sig20,psf,20,20,1;0;2;0;1;0,0,0
+D_pair_h_static_sig20,pair,20,20,1;0;1;1;0;1,0,0
+
+### catalogue_control.csv
+exp,sf,det,n_rows_total,n_cat,n_near_sharpseed_1px,n_near_static_1px
+r0105402002001002006_0002,0,1,69027,52718,3,8
+r0105402002001002006_0002,0,2,70844,55978,4,3
+r0105402002001002006_0002,0,3,68903,50290,0,4
+r0105402002001002006_0002,0,4,71116,45440,17,15
+r0105402002001002006_0002,0,5,62076,42406,2,3
+r0105402002001002006_0002,0,6,62195,37206,9,4
+r0105402002001002006_0002,0,7,52146,40769,0,1
+r0105402002001002006_0002,0,8,57166,41835,2,2
+r0105402002001002006_0002,0,9,51121,40030,0,3
+r0105402002001002006_0002,0,10,88541,66084,10,4
+r0105402002001002006_0002,0,11,83534,67532,3,1
+r0105402002001002006_0002,0,12,79754,66660,4,2
+r0105402002001002006_0002,0,13,88436,74380,0,4
+r0105402002001002006_0002,0,14,90385,70907,2,4
+r0105402002001002006_0002,0,15,82925,68014,2,1
+r0105402002001002006_0002,0,16,70500,57114,0,3
+r0105402002001002006_0002,0,17,72800,40034,4,2
+r0105402002001002006_0002,0,18,74817,44125,0,3
+r0105402002001002005_0002,1,1,40592,28275,1,0
+r0105402002001002005_0002,1,2,38683,26525,0,0
+r0105402002001002005_0002,1,3,37207,26208,0,0
+r0105402002001002005_0002,1,4,41251,30554,1,1
+r0105402002001002005_0002,1,5,38256,26966,0,0
+r0105402002001002005_0002,1,6,36025,26876,1,0
+r0105402002001002005_0002,1,7,41401,29214,0,0
+r0105402002001002005_0002,1,8,39357,28501,0,1
+r0105402002001002005_0002,1,9,40430,29062,0,0
+r0105402002001002005_0002,1,10,43690,31498,0,1
+r0105402002001002005_0002,1,11,39290,26537,0,0
+r0105402002001002005_0002,1,12,37574,27392,0,0
+r0105402002001002005_0002,1,13,46162,32842,0,2
+r0105402002001002005_0002,1,14,39934,26478,0,0
+r0105402002001002005_0002,1,15,40191,26241,0,0
+r0105402002001002005_0002,1,16,47231,33203,0,1
+r0105402002001002005_0002,1,17,39759,28610,4,0
+r0105402002001002005_0002,1,18,39086,27530,0,1
+r0105402002001002004_0002,2,1,31052,18955,0,0
+r0105402002001002004_0002,2,2,27530,15978,0,0
+r0105402002001002004_0002,2,3,27140,16212,0,1
+r0105402002001002004_0002,2,4,32191,21998,0,2
+r0105402002001002004_0002,2,5,28430,17524,0,1
+r0105402002001002004_0002,2,6,25961,17106,1,0
+r0105402002001002004_0002,2,7,30071,18327,0,0
+r0105402002001002004_0002,2,8,29138,18285,0,0
+r0105402002001002004_0002,2,9,28923,17738,0,0
+r0105402002001002004_0002,2,10,29203,18046,1,0
+r0105402002001002004_0002,2,11,28318,16226,0,0
+r0105402002001002004_0002,2,12,31628,21530,1,0
+r0105402002001002004_0002,2,13,29021,17016,0,0
+r0105402002001002004_0002,2,14,28166,15423,0,0
+r0105402002001002004_0002,2,15,31149,17870,0,0
+r0105402002001002004_0002,2,16,35020,19592,0,0
+r0105402002001002004_0002,2,17,31837,20871,0,0
+r0105402002001002004_0002,2,18,31297,19717,0,0
+r0105402002001002003_0002,3,1,34155,22482,0,0
+r0105402002001002003_0002,3,2,33740,22089,0,0
+r0105402002001002003_0002,3,3,31523,20568,0,0
+r0105402002001002003_0002,3,4,36549,26104,0,1
+r0105402002001002003_0002,3,5,33107,22248,0,0
+r0105402002001002003_0002,3,6,31066,22339,0,0
+r0105402002001002003_0002,3,7,32932,21477,0,0
+r0105402002001002003_0002,3,8,33922,23269,0,0
+r0105402002001002003_0002,3,9,34506,23393,0,1
+r0105402002001002003_0002,3,10,33018,21984,0,0
+r0105402002001002003_0002,3,11,32343,20247,0,0
+r0105402002001002003_0002,3,12,32726,22911,0,0
+r0105402002001002003_0002,3,13,34718,22464,0,0
+r0105402002001002003_0002,3,14,35371,22034,0,0
+r0105402002001002003_0002,3,15,34741,21679,0,0
+r0105402002001002003_0002,3,16,38631,23912,0,0
+r0105402002001002003_0002,3,17,35836,25201,0,0
+r0105402002001002003_0002,3,18,34224,23331,0,0
+r0105402002001002002_0002,4,1,30582,19130,0,0
+r0105402002001002002_0002,4,2,31262,19628,0,0
+r0105402002001002002_0002,4,3,28941,18200,0,0
+r0105402002001002002_0002,4,4,32970,22251,0,1
+r0105402002001002002_0002,4,5,27968,17019,0,0
+r0105402002001002002_0002,4,6,29580,20677,0,0
+r0105402002001002002_0002,4,7,30427,18831,0,0
+r0105402002001002002_0002,4,8,29008,18436,0,0
+r0105402002001002002_0002,4,9,30623,19700,0,0
+r0105402002001002002_0002,4,10,30749,20374,0,0
+r0105402002001002002_0002,4,11,31617,19636,0,0
+r0105402002001002002_0002,4,12,31615,21937,0,0
+r0105402002001002002_0002,4,13,30437,18863,0,0
+r0105402002001002002_0002,4,14,29734,17620,0,0
+r0105402002001002002_0002,4,15,33443,20827,1,1
+r0105402002001002002_0002,4,16,37879,23012,0,0
+r0105402002001002002_0002,4,17,31893,21902,0,0
+r0105402002001002002_0002,4,18,33301,22819,0,0
+r0105402002001002001_0002,5,1,35339,23756,0,0
+r0105402002001002001_0002,5,2,34939,23404,0,0
+r0105402002001002001_0002,5,3,38513,27773,0,0
+r0105402002001002001_0002,5,4,38870,28183,0,1
+r0105402002001002001_0002,5,5,35256,24495,0,0
+r0105402002001002001_0002,5,6,38365,30201,0,0
+r0105402002001002001_0002,5,7,35434,23876,0,0
+r0105402002001002001_0002,5,8,38212,27527,0,0
+r0105402002001002001_0002,5,9,41297,29957,0,0
+r0105402002001002001_0002,5,10,34091,23611,0,0
+r0105402002001002001_0002,5,11,34562,22873,0,0
+r0105402002001002001_0002,5,12,36272,26730,0,0
+r0105402002001002001_0002,5,13,35178,23815,0,0
+r0105402002001002001_0002,5,14,33515,21660,0,0
+r0105402002001002001_0002,5,15,36500,24368,0,0
+r0105402002001002001_0002,5,16,38498,24135,0,0
+r0105402002001002001_0002,5,17,31783,22289,3,0
+r0105402002001002001_0002,5,18,31357,21299,0,0
+
+### catalogue_summary.txt
+CATALOGUE CONTROL pooled: rows_cat=3020994 near_sharpseed=76 (0.0000) near_static=83 (0.00003)
+sf0 cat=961522 nearss=62 frac=0.0001 nearstatic=67 frac=0.00007
+sf1 cat=512512 nearss=7 frac=0.0000 nearstatic=7 frac=0.00001
+sf2 cat=328414 nearss=3 frac=0.0000 nearstatic=4 frac=0.00001
+sf3 cat=407732 nearss=0 frac=0.0000 nearstatic=2 frac=0.00000
+sf4 cat=360862 nearss=1 frac=0.0000 nearstatic=2 frac=0.00001
+sf5 cat=449952 nearss=3 frac=0.0000 nearstatic=1 frac=0.00000
+### catalogue_log.txt
+ok r0105402002001002006_0002 wfi01 rows=69027 cat=52718 nearss=3 nearstatic=8
+ok r0105402002001002006_0002 wfi02 rows=70844 cat=55978 nearss=4 nearstatic=3
+ok r0105402002001002006_0002 wfi03 rows=68903 cat=50290 nearss=0 nearstatic=4
+ok r0105402002001002006_0002 wfi04 rows=71116 cat=45440 nearss=17 nearstatic=15
+ok r0105402002001002006_0002 wfi05 rows=62076 cat=42406 nearss=2 nearstatic=3
+ok r0105402002001002006_0002 wfi06 rows=62195 cat=37206 nearss=9 nearstatic=4
+ok r0105402002001002006_0002 wfi07 rows=52146 cat=40769 nearss=0 nearstatic=1
+ok r0105402002001002006_0002 wfi08 rows=57166 cat=41835 nearss=2 nearstatic=2
+ok r0105402002001002006_0002 wfi09 rows=51121 cat=40030 nearss=0 nearstatic=3
+ok r0105402002001002006_0002 wfi10 rows=88541 cat=66084 nearss=10 nearstatic=4
+ok r0105402002001002006_0002 wfi11 rows=83534 cat=67532 nearss=3 nearstatic=1
+ok r0105402002001002006_0002 wfi12 rows=79754 cat=66660 nearss=4 nearstatic=2
+ok r0105402002001002006_0002 wfi13 rows=88436 cat=74380 nearss=0 nearstatic=4
+ok r0105402002001002006_0002 wfi14 rows=90385 cat=70907 nearss=2 nearstatic=4
+ok r0105402002001002006_0002 wfi15 rows=82925 cat=68014 nearss=2 nearstatic=1
+ok r0105402002001002006_0002 wfi16 rows=70500 cat=57114 nearss=0 nearstatic=3
+ok r0105402002001002006_0002 wfi17 rows=72800 cat=40034 nearss=4 nearstatic=2
+ok r0105402002001002006_0002 wfi18 rows=74817 cat=44125 nearss=0 nearstatic=3
+ok r0105402002001002005_0002 wfi01 rows=40592 cat=28275 nearss=1 nearstatic=0
+ok r0105402002001002005_0002 wfi02 rows=38683 cat=26525 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi03 rows=37207 cat=26208 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi04 rows=41251 cat=30554 nearss=1 nearstatic=1
+ok r0105402002001002005_0002 wfi05 rows=38256 cat=26966 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi06 rows=36025 cat=26876 nearss=1 nearstatic=0
+ok r0105402002001002005_0002 wfi07 rows=41401 cat=29214 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi08 rows=39357 cat=28501 nearss=0 nearstatic=1
+ok r0105402002001002005_0002 wfi09 rows=40430 cat=29062 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi10 rows=43690 cat=31498 nearss=0 nearstatic=1
+ok r0105402002001002005_0002 wfi11 rows=39290 cat=26537 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi12 rows=37574 cat=27392 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi13 rows=46162 cat=32842 nearss=0 nearstatic=2
+ok r0105402002001002005_0002 wfi14 rows=39934 cat=26478 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi15 rows=40191 cat=26241 nearss=0 nearstatic=0
+ok r0105402002001002005_0002 wfi16 rows=47231 cat=33203 nearss=0 nearstatic=1
+ok r0105402002001002005_0002 wfi17 rows=39759 cat=28610 nearss=4 nearstatic=0
+ok r0105402002001002005_0002 wfi18 rows=39086 cat=27530 nearss=0 nearstatic=1
+ok r0105402002001002004_0002 wfi01 rows=31052 cat=18955 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi02 rows=27530 cat=15978 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi03 rows=27140 cat=16212 nearss=0 nearstatic=1
+ok r0105402002001002004_0002 wfi04 rows=32191 cat=21998 nearss=0 nearstatic=2
+ok r0105402002001002004_0002 wfi05 rows=28430 cat=17524 nearss=0 nearstatic=1
+ok r0105402002001002004_0002 wfi06 rows=25961 cat=17106 nearss=1 nearstatic=0
+ok r0105402002001002004_0002 wfi07 rows=30071 cat=18327 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi08 rows=29138 cat=18285 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi09 rows=28923 cat=17738 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi10 rows=29203 cat=18046 nearss=1 nearstatic=0
+ok r0105402002001002004_0002 wfi11 rows=28318 cat=16226 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi12 rows=31628 cat=21530 nearss=1 nearstatic=0
+ok r0105402002001002004_0002 wfi13 rows=29021 cat=17016 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi14 rows=28166 cat=15423 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi15 rows=31149 cat=17870 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi16 rows=35020 cat=19592 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi17 rows=31837 cat=20871 nearss=0 nearstatic=0
+ok r0105402002001002004_0002 wfi18 rows=31297 cat=19717 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi01 rows=34155 cat=22482 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi02 rows=33740 cat=22089 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi03 rows=31523 cat=20568 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi04 rows=36549 cat=26104 nearss=0 nearstatic=1
+ok r0105402002001002003_0002 wfi05 rows=33107 cat=22248 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi06 rows=31066 cat=22339 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi07 rows=32932 cat=21477 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi08 rows=33922 cat=23269 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi09 rows=34506 cat=23393 nearss=0 nearstatic=1
+ok r0105402002001002003_0002 wfi10 rows=33018 cat=21984 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi11 rows=32343 cat=20247 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi12 rows=32726 cat=22911 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi13 rows=34718 cat=22464 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi14 rows=35371 cat=22034 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi15 rows=34741 cat=21679 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi16 rows=38631 cat=23912 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi17 rows=35836 cat=25201 nearss=0 nearstatic=0
+ok r0105402002001002003_0002 wfi18 rows=34224 cat=23331 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi01 rows=30582 cat=19130 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi02 rows=31262 cat=19628 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi03 rows=28941 cat=18200 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi04 rows=32970 cat=22251 nearss=0 nearstatic=1
+ok r0105402002001002002_0002 wfi05 rows=27968 cat=17019 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi06 rows=29580 cat=20677 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi07 rows=30427 cat=18831 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi08 rows=29008 cat=18436 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi09 rows=30623 cat=19700 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi10 rows=30749 cat=20374 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi11 rows=31617 cat=19636 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi12 rows=31615 cat=21937 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi13 rows=30437 cat=18863 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi14 rows=29734 cat=17620 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi15 rows=33443 cat=20827 nearss=1 nearstatic=1
+ok r0105402002001002002_0002 wfi16 rows=37879 cat=23012 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi17 rows=31893 cat=21902 nearss=0 nearstatic=0
+ok r0105402002001002002_0002 wfi18 rows=33301 cat=22819 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi01 rows=35339 cat=23756 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi02 rows=34939 cat=23404 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi03 rows=38513 cat=27773 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi04 rows=38870 cat=28183 nearss=0 nearstatic=1
+ok r0105402002001002001_0002 wfi05 rows=35256 cat=24495 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi06 rows=38365 cat=30201 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi07 rows=35434 cat=23876 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi08 rows=38212 cat=27527 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi09 rows=41297 cat=29957 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi10 rows=34091 cat=23611 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi11 rows=34562 cat=22873 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi12 rows=36272 cat=26730 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi13 rows=35178 cat=23815 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi14 rows=33515 cat=21660 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi15 rows=36500 cat=24368 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi16 rows=38498 cat=24135 nearss=0 nearstatic=0
+ok r0105402002001002001_0002 wfi17 rows=31783 cat=22289 nearss=3 nearstatic=0
+ok r0105402002001002001_0002 wfi18 rows=31357 cat=21299 nearss=0 nearstatic=0
+
+### census.log tail
+[gate] load1=5.94
+launching: nice -n 19 .venv/bin/python code/muse_bulgehotpixels/01_census.py
+done 1/1 r0105402002001002006_0002 wfi01 sf0 real=13009 inv=2855 sharpseed=14965 fetch=6s detect=6s load=6.5
+done 2/2 r0105402002001002005_0002 wfi01 sf1 real=24063 inv=2053 sharpseed=25086 fetch=5s detect=6s load=8.3
+done 3/3 r0105402002001002004_0002 wfi01 sf2 real=25189 inv=2045 sharpseed=26179 fetch=7s detect=4s load=7.9
+done 4/4 r0105402002001002003_0002 wfi01 sf3 real=25108 inv=1984 sharpseed=26095 fetch=7s detect=7s load=9.1
