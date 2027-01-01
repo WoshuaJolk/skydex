@@ -454,7 +454,7 @@ Two more tracks are kept aside, because I could measure their positions on two n
 | SLLTNG60 | 24.6 | 43 to 64 | 6 / 12 / 12 |
 | SLLTNG61 | 24.6 | 32 to 50 | 8 / 18 / 11 |
 | SLLTNG62 | 25.0 | 40 to 60 | 7 / 8 / 8 |
-| SLLTNG63 | 24.7 | 37 to 53 | 6 / 8 / 10 |
+| SLLTNG63 (orbit added later, see below) | 24.7 | 37 to 53 | 6 / 8 / 10 |
 | SLLTNG64 | 24.6 | 47 to 69 | 5 / 16 / 9 |
 | SLLTNG65 | 25.1 | 39 to 59 | 6 / 12 / 8 |
 | SLLTNG66 | 24.8 | 40 to 59 | 8 / 9 / 7 |
@@ -486,6 +486,25 @@ The distances are the limits of the orbits that I tried, if the object is bound 
 - On 4 July the images of the field of SLLTNG67 to SLLTNG70 are less sharp. The result there depends on how the stars are removed: 7 to 10 times the noise with one method, 0 to 3 with the other, where the noise is two to eight times larger. With the first method the positions are off by up to 0.3 arcseconds. That night is therefore not counted and not listed. The position of SLLTNG71 on 6 July, close to a star, is also left out because it is off by about 0.4 arcseconds. I made these choices after seeing the differences.
 - Each position is the mean of two measurements with different star masks, which differ by 0.02 to 0.16 arcseconds; the listed errors are at least 0.10 arcseconds and at least that difference. The positions agree with a straight line within 0.12 arcseconds in each coordinate. Measured in the same way, SLLTNX20 agrees with its published positions within 0.1 arcseconds.
 
-**Comparison with known objects.** There is no match in the MPC orbit catalogue, the isolated tracklets, the MPC service for near duplicates, the lists of Cerati, Giorgi and Huang et al. or the tables on Skydex. This does not prove that they are new. Many Rubin orbits of Huang et al. rest on a few weeks, and their places in 2019 are uncertain by degrees: R-m7_79.rel0-13 passes about 1 degree from SLLTNG67 and SLLTNG68 and could be one of them, and others of that list cannot be excluded for SLLTNG69, SLLTNG70 and SLLTNG72. The GCT catalogue of Cerati gives no position along the orbit for its objects, so that it could be compared only in part. The positions have not been sent to the MPC yet.
+**Comparison with known objects.** There is no match in the MPC orbit catalogue, the isolated tracklets, the MPC service for near duplicates, the lists of Cerati, Giorgi and Huang et al. or the tables on Skydex. This does not prove that they are new. Many Rubin orbits of Huang et al. rest on a few weeks, and their places in 2019 are uncertain by degrees: R-m7_79.rel0-13 passes about 1 degree from SLLTNG67 and SLLTNG68 and could be one of them, and others of that list cannot be excluded for SLLTNG69, SLLTNG70 and SLLTNG72. The GCT catalogue of Cerati gives no position along the orbit for its objects, so that it could be compared only in part. The positions were sent to the MPC on 1 January 2027 and received.
 
 **SLLTNX27 is also [DSO0252](https://skydex.org/dso0252-tno-milky-way-field-2018)**, found independently by Frank Liao in images of June 2018 and published on Skydex on 30 December 2026. The two sets of positions agree within about 0.3 arcseconds. It supports the object, which was among the least certain here.
+
+## Added on 1 January 2027, twenty-first update
+
+**SLLTNG63 has an orbit.** The object was seen on three nights of March 2014. I looked for it in public DECam images of February and March 2015, where it is too faint to show on a single night. I added the images of many nights along the paths allowed by the 2014 positions.
+
+- **February 2015.** About 40 million paths were tried. The best one reaches a signal to noise of 7.5 (7.2 when the position is refined). The same search on six copies of the sky with shifted nights gives at most 6.5. Six copies are too few to say how rare the signal is.
+- **March 2015.** The orbit from 2014 and February predicts a place on the nights of 21 and 22 March, inside an area of 17 by 2 arcseconds. There is a signal of 5.3 in that area, at the same point on both nights (3.1 and 4.3). Fifty other areas of the same size reach at most 3.8. These images had already been searched once in another way, without finding the object, so this test is only partly independent.
+- **Test of the method.** Four known objects in the same images were all found again. They are brighter than SLLTNG63. SLLTNG65, searched in the same way, was not found.
+
+The orbit is fitted to 10 positions with the planets included: chi-square 9.1 for 14 degrees of freedom. The position of 3 March 2014 and the four of 2015 each come from the sum of several images. The signals of 21 and 22 February and of the last days of February were too weak for a position and are not used.
+
+| Fit | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) |
+|---|---|---|---|---|
+| All 10 positions | 44.90 ± 0.23 | 0.181 ± 0.015 | 10.92 | 36.8 ± 0.5 |
+| Without 3 March 2014 | 44.69 ± 0.46 | 0.166 ± 0.033 | 10.92 | 37.3 ± 1.1 |
+
+The errors assume that the 2015 signal is this object and not another faint one. A third year is needed to confirm it. I found no match in the MPC orbit catalogue, in the isolated tracklets from 2009 to 2020, in the MPC service for near duplicates, in the lists of Giorgi, Cerati and Huang et al. or in the tables on Skydex as they were on 1 January 2027. An independent review by a second AI model (Codex) accepted the orbit as a candidate, with these cautions, and found an error in the times of the 2015 positions that I corrected before publishing. The 2015 positions and the one of 3 March 2014 have not been sent to the MPC yet.
+
+**SLLTNG67 to SLLTNG72.** Their positions were sent to the MPC on 1 January 2027 and received.

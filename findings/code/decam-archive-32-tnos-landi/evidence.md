@@ -4,7 +4,7 @@ One card for each of the 241 candidates listed on https://skydex.org/decam-archi
 
 | Campaign | Objects | With an orbit |
 |---|---|---|
-| [Sextans, March 2014](evidence/2014-march.md) | 13 | 0 |
+| [Sextans, March 2014](evidence/2014-march.md) | 13 | 1 |
 | [Virgo and Libra, spring 2014](evidence/2014-spring.md) | 15 | 9 |
 | [Virgo and Libra, spring 2015](evidence/2015-spring.md) | 3 | 2 |
 | [Taurus, autumn 2014 and 2015](evidence/2015-autumn.md) | 31 | 2 |

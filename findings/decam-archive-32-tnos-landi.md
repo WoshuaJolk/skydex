@@ -3,7 +3,7 @@ id: decam-archive-32-tnos-landi
 name: "Landi survey (lead: SLLTNN26)"
 batch_count: 241
 short_description: "Landi survey: candidate Kuiper belt objects found in archival telescope images"
-claim: "Two hundred and forty-one trans-Neptunian object candidates measured in public archival images (2043 positions: 1187 from DECam, 568 from CFHT MegaCam and 288 from Subaru HSC). Orbits are fitted for 62 of them, seen in 2 to 4 oppositions between 2011 and 2024. The other 173 have no determined orbit: they were seen in one season only, over 2 to 62 days. The same search also found, without prior knowledge of them, 22 objects already reported by others: 17 with an MPC designation, listed separately with longer arcs, and five published by Huang et al. They are not counted."
+claim: "Two hundred and forty-one trans-Neptunian object candidates measured in public archival images (2048 positions: 1192 from DECam, 568 from CFHT MegaCam and 288 from Subaru HSC). Orbits are fitted for 63 of them, seen in 2 to 4 oppositions between 2011 and 2024. The other 178 have no determined orbit: they were seen in one season only, over 2 to 62 days. The same search also found, without prior knowledge of them, 22 objects already reported by others: 17 with an MPC designation, listed separately with longer arcs, and five published by Huang et al. They are not counted."
 claim_type: new discovery
 status: candidate
 kind: trans-neptunian-object-candidates
@@ -51,19 +51,19 @@ images:
     crosshair: [0.578, 0.477]
 summary_rows:
   - label: objects
-    value: "241: 62 with orbits, 179 without"
-    dim: "2025 positions · 4 to 25 nights for each object with an orbit"
+    value: "241: 63 with orbits, 178 without"
+    dim: "2048 positions · 4 to 25 nights for each object with an orbit"
   - label: arcs
     value: "0.8 to 8.1 years, median 1.2"
-    dim: "for the 62 objects with orbits"
+    dim: "for the 63 objects with orbits"
   - label: lead object
     value: "SLLTNN26: a 45.08 au, e 0.118, i 7.16°"
     dim: "42 positions on 25 nights, 2013 to 2016 · mag 24.0"
   - label: MPC
-    value: "235 of 241 submitted, 25 December 2026 to 1 January 2027"
-    dim: "receipts only, no designation yet · not sent yet: the six newest, SLLTNG67 to SLLTNG72, and two positions of SLLTNZ2"
+    value: "241 of 241 submitted, 25 December 2026 to 1 January 2027"
+    dim: "receipts only, no designation yet · not sent yet: two positions of SLLTNZ2 and five new ones of SLLTNG63"
 viewer_data:
-  export_pill: "241 TNO candidates · archival images · 62 with orbits"
+  export_pill: "241 TNO candidates · archival images · 63 with orbits"
   orbits_file: findings/code/decam-archive-32-tnos-landi/orbits.json
   el:
     a: 45.15243
@@ -169,6 +169,7 @@ viewer_data:
   - {x: 39.7082, y: -21.3278, z: -1.3038}
   - {x: 43.7878, y: -23.2646, z: -1.3135}
   - {x: 15.5079, y: -27.222, z: -5.2622}
+  - {x: -35.7755, y: 15.1848, z: -7.4099}
   obs_jd:
   - 2456359.041567
   - 2456359.098628
@@ -216,7 +217,7 @@ reproduce:
   command: null
   files:
     - path: findings/code/decam-archive-32-tnos-landi/catalog.csv
-      label: "74 objects with orbits: barycentric elements, uncertainties and state vectors. The column earlier_report marks the 18 already reported by others: 13 with an MPC designation and five published by Huang et al. (one of these also has a designation)"
+      label: "75 objects with orbits: barycentric elements, uncertainties and state vectors. The column earlier_report marks the 18 already reported by others: 13 with an MPC designation and five published by Huang et al. (one of these also has a designation)"
     - path: findings/code/decam-archive-32-tnos-landi/objects_group_B.csv
       label: "183 objects without a determined orbit. The column earlier_report marks the four with an MPC designation"
     - path: findings/code/decam-archive-32-tnos-landi/positions.csv
@@ -256,7 +257,7 @@ reported_to: "Minor Planet Center, 25 December 2026 to 1 January 2027 (submissio
 
 **[See the image evidence for all 241 candidates](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md)**
 
-Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 241 candidates with no earlier report that I could find. For 62 of them, images from different years are linked by a single orbit. The same search also found 17 objects that already had an official designation, without knowing about them. For 13 of these, my positions extend the published observations to other years.
+Public telescope archives hold thousands of images taken for other purposes. I search them for faint points that move slowly from night to night: icy bodies beyond Neptune. So far I have 241 candidates with no earlier report that I could find. For 63 of them, images from different years are linked by a single orbit. The same search also found 17 objects that already had an official designation, without knowing about them. For 13 of these, my positions extend the published observations to other years.
 
 ## Introduction
 
@@ -305,12 +306,12 @@ The search improved with time, so the fields were not all treated in the same wa
 
 | Group | Objects | What is known |
 |---|---|---|
-| Semi-major axis between 42 and 48 au | 45 | The main Kuiper belt. For 42 of them the eccentricity is below 0.15 |
+| Semi-major axis between 42 and 48 au | 46 | The main Kuiper belt. For 42 of them the eccentricity is below 0.15 |
 | Semi-major axis near 39.4 au | 8 | The distance of the 3:2 resonance with Neptune, like Pluto. I have not tested whether they are really in it |
 | Other orbits | 9 | See the table below |
-| One season only | 179 | Seen over 2 to 62 days: an approximate distance at best, no orbit |
+| One season only | 178 | Seen over 2 to 62 days: an approximate distance at best, no orbit |
 
-The orbits rest on 824 positions. Seventeen objects were seen in three or four oppositions, the other 45 in two. The magnitudes of all the candidates run from 22.2 to 26.3, in different filters.
+The orbits rest on 834 positions. Seventeen objects were seen in three or four oppositions, the other 46 in two. The magnitudes of all the candidates run from 22.2 to 26.3, in different filters.
 
 ### Objects that stand out
 
@@ -364,7 +365,7 @@ Five other objects were published first by [Huang et al.](https://huggingface.co
 
 Every candidate has its own card with small images, up to three nights each, in the [evidence gallery](https://github.com/dexes-org/skydex/blob/main/findings/code/decam-archive-32-tnos-landi/evidence.md). SLLTNG40, SLLTNG46 and SLLTNZ5 are weak: only one night is clear in those images. SLLTNG40 and SLLTNZ5 need a new measurement.
 
-**The 62 with an orbit.** The closest distance is the perihelion of the orbit. Elements are barycentric. The errors come from the fit alone: for SLLTNU14, for example, the semi-major axis could be anywhere from 43 to 53 au.
+**The 63 with an orbit.** The closest distance is the perihelion of the orbit. Elements are barycentric. The errors come from the fit alone: for SLLTNU14, for example, the semi-major axis could be anywhere from 43 to 53 au.
 
 | Object | Magnitude | Semi-major axis (au) | Eccentricity | Tilt (°) | Closest distance (au) | Nights | Seen |
 |---|---|---|---|---|---|---|---|
@@ -372,6 +373,7 @@ Every candidate has its own card with small images, up to three nights each, in 
 | SLLTNG7 | 25.9 | 45.30 ± 0.12 | 0.103 | 2.2 | 40.6 | 6 | 2022 to 2024 |
 | SLLTNG8 | 25.8 | 51.4 ± 0.4 | 0.275 | 5.1 | 37.3 | 6 | 2022 to 2024 |
 | SLLTNG37 | 24.1 | 46.8 ± 1.5 | 0.180 | 6.9 | 38.4 | 7 | 2018 to 2019 |
+| SLLTNG63 | 24.7 | 44.90 ± 0.23 | 0.181 | 10.9 | 36.8 | 10 | 2014 to 2015 |
 | SLLTNN13 | 23.8 | 44.73 ± 0.08 | 0.085 | 0.8 | 40.9 | 6 | 2014 to 2015 |
 | SLLTNN16 | 23.7 | 44.740 ± 0.008 | 0.060 | 1.4 | 42.1 | 9 | 2014 to 2022 |
 | SLLTNN26 | 24.0 | 45.081 ± 0.002 | 0.118 | 7.2 | 39.8 | 25 | 2013 to 2016 |
@@ -431,7 +433,7 @@ Every candidate has its own card with small images, up to three nights each, in 
 | [SLLTNZ3](https://skydex.org/slltnz3) | 24.9 | 213 ± 16 | 0.804 | 13.5 | 41.7 | 6 | 2018 to 2021 |
 | SLLTNZ9 | 24.6 | 42.96 ± 0.03 | 0.049 | 2.7 | 40.9 | 8 | 2019 to 2021 |
 
-**The 179 seen in one season only.** They have no orbit yet.
+**The 178 seen in one season only.** They have no orbit yet.
 
 | Object | Magnitude | Nights | First seen | Days followed |
 |---|---|---|---|---|
@@ -495,7 +497,6 @@ Every candidate has its own card with small images, up to three nights each, in 
 | SLLTNG60 | 24.6 | 3 | 2014-03-08 | 2 |
 | SLLTNG61 | 24.6 | 3 | 2014-03-08 | 2 |
 | SLLTNG62 | 25.0 | 3 | 2014-03-08 | 2 |
-| SLLTNG63 | 24.7 | 3 | 2014-03-08 | 2 |
 | SLLTNG64 | 24.6 | 3 | 2014-03-08 | 2 |
 | SLLTNG65 | 25.1 | 3 | 2014-03-08 | 2 |
 | SLLTNG66 | 24.8 | 3 | 2014-03-08 | 2 |
@@ -620,7 +621,7 @@ Magnitudes are medians in different filters. All positions, with their errors, a
 ## Discussion
 
 - **These are candidates.** The MPC has not accepted or designated any of the 241. I have not measured how many of them could be false, nor how many real objects the search misses.
-- **The least certain** are the 179 seen in one season only. Among those with an orbit, the least certain are SLLTNX6, SLLTNX19, SLLTNX27, SLLTNX28, SLLTNX30, SLLTNX37, SLLTNX43, SLLTNX83, SLLTNX84, SLLTNG7, SLLTNG37 and SLLTNZ9. Any orbit based on two years needs a third one to confirm it.
+- **The least certain** are the 178 seen in one season only. Among those with an orbit, the least certain are SLLTNX6, SLLTNX19, SLLTNX27, SLLTNX28, SLLTNX30, SLLTNX37, SLLTNX43, SLLTNX83, SLLTNX84, SLLTNG7, SLLTNG37, SLLTNG63 and SLLTNZ9. Any orbit based on two years needs a third one to confirm it.
 - **Others may have seen some of them.** Several fields were photographed by teams looking for the same kind of object. The Aquarius and Taurus fields of CFHT, for example, belong to the CLASSY survey. If a team reported an object before me, the credit is theirs, and I will say so here.
 - **What I cannot check:** observations sent to the MPC but not yet published, and about 110 objects of Cerati without public positions.
 - **What would help most:** new images at the predicted places. The orbits needed to compute them are in catalog.csv. Covariances, for all the orbits except the fourteen newest and the three updated on 31 December, are on [Zenodo](https://doi.org/10.5281/zenodo.25679172).
@@ -640,6 +641,7 @@ New observations are welcome as a follow-up to this entry, above all images at t
 
 ## Corrections
 
+- **2027-01-01, twenty-first update:** SLLTNG63 has an orbit. I found it again in images of February and March 2015 by adding several nights together: it is too faint to see on one. The orbit rests on two years only and needs a third. The positions of SLLTNG67 to SLLTNG72 were sent to the MPC and received.
 - **2027-01-01, twentieth update:** six new candidates, SLLTNG67 to SLLTNG72, in the DECam images of July 2019, missed or held back by my first search because the nights are short. Each is measured on three nights and none has an orbit. SLLTNG72 is the least certain, and some of them could match very uncertain orbits of Huang et al. The positions of SLLTNG53 to SLLTNG66 were sent to the MPC on 31 December and 1 January and received. SLLTNX27 was found independently by Frank Liao (DSO0252).
 - **2027-01-01, nineteenth update:** after an independent review, SLLTNG58 and SLLTNG59 are marked as weak in the notes. SLLTNG59 could be a Centaur instead of a TNO. The notes on the checks, positions and distances of SLLTNG54 to SLLTNG66 are more cautious. No position has changed.
 - **2027-01-01, eighteenth update:** 13 new candidates, SLLTNG54 to SLLTNG66, in two DECam fields of March 2014, each measured on three nights. None has an orbit yet. The same search found 11 objects already known or reported by others, seven of them by Cerati: they are listed in the notes and not counted.
