@@ -21,6 +21,7 @@ identifiers:
 - Gaia DR4 4306843262838331008
 - doi:10.5281/zenodo.25695650
 - doi:10.5281/zenodo.25727091
+- doi:10.5281/zenodo.25853966
 images:
   fov_arcsec: 60
   survey: auto
@@ -55,11 +56,11 @@ known_check:
   - Gaia DR4 non-single-star orbit tables (no orbit) and Gaia DR4 black-hole candidates (not listed)
   - OpenOrbit (arXiv:2612.30798; orbit below all 371 orbits its black-hole search selected, in signal-to-noise) and El-Badry et al. (arXiv:2612.41239; not listed)
   result: 'No published work identifies this star as a black-hole host; the literature log is in the paper.'
-reported_to: Zenodo preprint doi:10.5281/zenodo.25695650 (2026-12-27); version 2 doi:10.5281/zenodo.25727091 (2026-12-28).
+reported_to: Zenodo preprint doi:10.5281/zenodo.25695650 (2026-12-27); version 2 doi:10.5281/zenodo.25727091 (2026-12-28); version 3 doi:10.5281/zenodo.25853966 (2026-12-31).
 ---
 
 ## Summary
-Paper (version 2): https://doi.org/10.5281/zenodo.25727091 · Overview: https://astrophysics.hyper.space/likely-six-solar-mass-black-hole/
+Paper (version 3): https://doi.org/10.5281/zenodo.25853966 · Overview: https://astrophysics.hyper.space/likely-six-solar-mass-black-hole/
 
 ## Caveats
 Still a candidate: the host mass is unmeasured and the limit weakens without two visits. Five mid-2027 spectra would test it.
