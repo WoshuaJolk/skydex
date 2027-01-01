@@ -8,6 +8,9 @@ Reads public data only, from the HEASARC copy on AWS (bucket nasa-heasarc). No H
     python j1922_pulsar.py all
 
 Needs numpy, scipy, astropy, jplephem, numba, requests and skyfield-data (for the DE421 file).
+Changed on 2027-01-01: particle flares of NICER are cut out (12-15 keV count rate above 2 per second), after the follow-up
+"photon-audit" by Tharindu Jayasinghe, who found that the bright event of 7 April 2024 is a flare of electrons and not an X-ray burst.
+
 Times are barycentric dynamical time (TDB). Orbit: delay(t) = A sin(2 pi (t - Tasc) / P).
 """
 import gzip, io, json, os, sys, time, re
@@ -87,6 +90,25 @@ def bary(t, t_orb, xyz_km, mjdref):
     return sat(t) + rest(t)
 
 
+def without_flares(gti, t, pi, step=16.0, limit=2.0):
+    """Good time without particle flares: 16 s bins with more than 2 counts per second at 12-15 keV, and their neighbours, are left out."""
+    hard = t[(pi >= 1200) & (pi < 1500)]
+    out, cut = [], 0.0
+    for a, b in gti:
+        n = max(1, int(np.ceil((b - a) / step)))
+        e = np.minimum(a + step * np.arange(n + 1), b)
+        c = np.diff(np.searchsorted(hard, e)) / np.maximum(np.diff(e), 1.0)
+        bad = c > limit
+        bad = bad | np.r_[bad[1:], False] | np.r_[False, bad[:-1]]
+        cut += np.diff(e)[bad].sum()
+        for i in np.flatnonzero(~bad):
+            if out and abs(out[-1][1] - e[i]) < 1e-6:
+                out[-1][1] = e[i + 1]
+            else:
+                out.append([e[i], e[i + 1]])
+    return np.array(out).reshape(-1, 2), cut
+
+
 def one_nicer(path):
     """All 0.2-12 keV events of one observation: time (TT s), correction, energy channel, detector."""
     obs = path.rstrip("/").split("/")[-1]
@@ -108,7 +130,9 @@ def one_nicer(path):
     grid = np.arange(max(np.floor(t.min()) - 1, o["TIME"].min()), min(t.max() + 2, o["TIME"].max()), 1.0)
     corr = np.interp(t[k], grid, bary(grid, o["TIME"].astype(float), xyz, NICER_REF))
     g = np.stack([gti["START"], gti["STOP"]], 1).astype(float) + zero
-    return obs, dict(t=t[k], c=corr, pi=ev["PI"][k].astype(int), det=ev["DET_ID"][k].astype(int), gti=g), "ok"
+    pi = ev["PI"][k].astype(int)
+    g, cut = without_flares(g, t[k], pi)
+    return obs, dict(t=t[k], c=corr, pi=pi, det=ev["DET_ID"][k].astype(int), gti=g, cut=cut), "ok"
 
 
 def pieces(E, lo, hi, tref, longest=600.0, shortest=60.0, nmin=100):
@@ -361,6 +385,7 @@ def nicer():
         R = list(ex.map(one_nicer, paths))
     E = sorted([(o, e) for o, e, s in R if e], key=lambda z: z[1]["t"][0])
     print("NICER:", len(paths), "observations,", len(E), "with events; not used:", [(o, s) for o, e, s in R if not e])
+    print("cut out as particle flares, s:", {o: round(e["cut"]) for o, e in E if e["cut"] > 0})
     TREF = float(np.floor(np.median(np.concatenate([e["t"] for _, e in E]))))
     PP = pieces(E, 50, 1000, TREF)
     D = Data(PP)
@@ -424,8 +449,10 @@ def nicer():
     L = np.array([p["L"] for p in PP])
     c = (coh(D) * np.exp(-1j * a0)).real
     res["flux"] = []
-    for lo, hi in ((0, 5), (5, 30), (30, 45), (45, 62), (62, 72), (72, 80), (80, 95)):
+    for lo, hi in ((0, 5), (5, 30), (30, 45), (45, 62), (62, 72), (72, 80), (80, 95), (95, 400)):
         g = (rate >= lo) & (rate < hi)
+        if not g.any():
+            continue
         res["flux"].append((D.n[g].sum() / L[g].sum(), 2 * c[g].sum() / L[g].sum(), np.sqrt(2 * D.n[g].sum()) / L[g].sum()))
         print("rate %5.1f /s: pulsed rate %.2f +- %.2f /s" % res["flux"][-1])
     res["units"] = []
@@ -452,7 +479,7 @@ def nicer():
     json.dump(res, open(OUT, "w"), default=float)
 
 
-def tone(xs, f, width=0.025, step=1e-4):
+def tone(xs, f, width=0.016, step=1e-4):
     """Strongest common frequency of several pieces within +- width of f, no orbit removed: offset, 1-sigma error (mHz), power."""
     d = np.arange(-width, width + step / 2, step)
     S = np.zeros(len(d))
