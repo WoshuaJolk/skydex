@@ -1,0 +1,5 @@
+model,params,modality,synth_class8_tnr_pct,synth_ia_cc_auc,synth_sigma_dz_1pz,blend_1p5x_flux_rmse,roman_artifact_rej,roman_blind_rej,roman_snia_ret
+raw_optimal_1d,0,1D_PSF_extraction,,,,1.35,,,
+v1_nano_1d,128755,1D_spectrum_only,74.8,0.961,0.036,0.99,2/7 (28.6%),1/4,4/5 (80.0%)
+v1_nano_2d,128755,2D_pooled_multimodal,98.2,0.973,0.0334,0.726,4/7 (57.1%),2/4,5/5 (100.0%)
+SupernovaFMv1,500940,2D_ConvTransformer_multimodal,100.0,0.956,0.0386,0.609,7/7 (100.0%),4/4 (100.0%),4/5 (80.0%)
