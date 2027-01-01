@@ -1,0 +1,11 @@
+E21 Ntier=13977 pairs<40=68180 comps_ge4=462 Nge10=66 Dmax>40=129 Dmin<1.5=0 mag>3=109 sigma<20=407 colour>0.5=361 primary=10 iso=1
+E21 C1r_randomised_colour_x200 mean=5.29 sd=2.32 max=12 excess=4.71 sigma=2.03 iso_mean=0.46 approx95ULexcess=11.16
+E21 C2_displaced300as_x20 mean=0.00 max=0 values=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+E21 C3_colour_scatter0.10 mean=8.63 sd=2.09
+E22 Ntier=27429 pairs<40=229100 comps_ge4=1397 Nge10=247 Dmax>40=480 Dmin<1.5=0 mag>3=478 sigma<20=1366 colour>0.5=1113 primary=5 iso=1
+E22 C1r_randomised_colour_x200 mean=2.23 sd=1.50 max=7 excess=2.77 sigma=1.85 iso_mean=0.32 approx95ULexcess=7.20
+E22 C2_displaced300as_x20 mean=0.00 max=0 values=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+E22 C3_colour_scatter0.10 mean=3.58 sd=1.42
+DIAG_angular_E21 primary=35 iso=25 magshuffle_mean=33.30 sd=2.05 max=38
+Frozen excess test: significant only if real > C1r_mean+3*C1r_sd AND real > max(C2). E21 threshold=12.24 -> FAIL
+Interpretation: C1r permutes C1 (colour) among fixed positions (positions/clustering/mags/geometry preserved); destroys only position-colour correlation. NO redshift exists for COSMOS in this release subset (only F062+F158), so this is randomised-colour, NOT randomised-z. C2 also destroys clustering.
