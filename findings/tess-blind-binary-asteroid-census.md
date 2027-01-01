@@ -154,7 +154,7 @@ reproduce:
     - path: findings/code/tess-blind-binary-asteroid-census/hak_windows.py
       label: "Writes the Hakkaisan windows, fitting the dip phase separately for each period"
     - path: findings/code/tess-blind-binary-asteroid-census/provenance/git_log.txt
-      label: "Commit history with times; full diffs of every rule and result commit in provenance/"
+      label: "Commit history with times; diffs of every rule and result commit in provenance/ (bulk survey data left out of one)"
     - path: findings/code/tess-blind-binary-asteroid-census/joint_T0.json
       label: "Ops period and epoch used for the 2027 table"
     - path: findings/code/tess-blind-binary-asteroid-census/ops2027.csv
