@@ -1,0 +1,71 @@
+XMM-Newton 0679380301, 2011-09-23T09:36:27, FastTiming mode, IGR J17361-4441; 709367 good events
+star: 155145 photons of 0.5-2.5 keV in columns 35-41, 41238 s, from MJD 55827.400668 TDB
+
+1. Power of 512 s pieces added, no orbit, 60-1200 Hz (z = excess in standard deviations)
+     200.8418-200.8457 Hz  z =  7.74  
+     480.2793-480.2812 Hz  z =  5.39  
+     125.9492-125.9492 Hz  z =  5.21  
+     737.2188-737.2188 Hz  z =  5.19  
+     362.1973-362.2012 Hz  z =  5.18  
+     692.1602-692.1621 Hz  z =  5.18  
+     804.1562-804.1602 Hz  z =  5.01  
+    1142.7734-1142.7734 Hz  z =  4.93  instrument
+   one Fourier transform of the whole observation, no orbit, 47278080 frequencies; highest peaks:
+      74.065996 Hz  power 35.6
+     913.443986 Hz  power 34.4
+    1186.458647 Hz  power 34.3
+     368.227792 Hz  power 33.5
+     204.742670 Hz  power 33.4
+     200.845775 Hz  power 32.8
+
+2. Circular orbits of 15 minutes to 25 hours around that frequency
+   984368 trial orbits; power along the best one: z = 11.04 (no orbit: 7.74)
+   phases connected over the whole observation: Z2 = 204.6 (noise: 2)
+
+3. Pulsar
+   frequency      200.8439621 +- 0.0000011 Hz at MJD 55827.63931 TDB
+   orbital period 2752.95 +- 1.96 s = 45.88 min
+   A              4.918 +- 0.091 light-ms
+   Tasc           MJD 55827.41688 +- 0.00014 TDB
+   eccentric orbit: Z2 = 205.7 for 2 more parameters, e = 0.034
+   mass function  1.26e-07 solar masses; companion at least 0.0063 (1.4) or 0.0080 (2.0), 0.0073 at 60 deg, 0.0145 at 26 deg
+   distance between the two stars 329174 km
+
+4. Tests
+   0.5 x the frequency: Z2 = 4.6 at the best of 13 frequencies within 1.5 / span
+   1.5 x the frequency: Z2 = 6.2 at the best of 13 frequencies within 1.5 / span
+   2.0 x the frequency: Z2 = 6.6 at the best of 13 frequencies within 1.5 / span
+   3.0 x the frequency: Z2 = 4.0 at the best of 13 frequencies within 1.5 / span
+   2.0 x the frequency exactly: Z2 = 2.5
+   no orbit removed: power at the frequency and at 8 orbital side lines on each side, added: 231 (noise 34, highest of 116 other places 59), lg p = -30.4
+      measured 2 6 13 20 23 2 5 6 23 13 13 2 27 36 27 10 2; a circular orbit gives 3 7 17 30 24 3 18 13 10 13 18 3 24 30 17 7 3
+   clock of the spacecraft, motion of the Earth and the telescope not removed: Z2 = 24 at the best of 8260 frequencies within 0.035 Hz
+   single-pixel events: 137077 photons, Z2 = 169.3, amplitude 4.9 %
+   double-pixel events:  18068 photons, Z2 =  42.3, amplitude 6.7 %
+   phase in 16 pieces of time: chi2 = 15.1, largest offset 0.084 turns
+   quarter 1 of the observation:  38808 photons, Z2 =  59.4, amplitude 5.4 %
+   quarter 2 of the observation:  39083 photons, Z2 =  68.3, amplitude 5.8 %
+   quarter 3 of the observation:  38876 photons, Z2 =  38.3, amplitude 4.3 %
+   quarter 4 of the observation:  38377 photons, Z2 =  43.4, amplitude 4.6 %
+   orbit and frequency from the first half alone: P = 2754.8 s, Z2 = 129.9; the other half with nothing fitted: Z2 = 71.5
+   orbit and frequency from the second half alone: P = 957.5 s, Z2 = 33.7; the other half with nothing fitted: Z2 = 4.2
+   by detector column (the star falls on column 38):
+     14-16: 4  17-19: 6  20-22: 1  23-25: 2  26-28: 0  29-31: 3  32-34: 10  35-37: 78  38-40: 116  41-43: 20  44-46: 5  47-49: 0  50-52: 0  53-55: 0  56-58: 2  59-61: 1
+     all columns more than 12 away together: 19573 photons, Z2 = 2.2
+   semi-amplitude 5.1 % of all photons, 5.3 % of the star's own (background 4893 of 155145)
+   strongest other point source in the images of the two MOS cameras: 1.6 % and 1.9 % of the star's light
+   0.3-0.6 keV:  13445 photons, Z2 =   5.2, star 2.6 +- 1.5 %
+   0.6-1.0 keV:  33025 photons, Z2 =  60.4, star 6.3 +- 0.8 %
+   1.0-1.5 keV:  49359 photons, Z2 = 117.6, star 7.0 +- 0.7 %
+   1.5-2.0 keV:  41665 photons, Z2 =  23.8, star 3.3 +- 0.7 %
+   2.0-2.5 keV:  25168 photons, Z2 =  27.3, star 4.6 +- 0.9 %
+   2.5-3.0 keV:  15744 photons, Z2 =   3.6, star 1.5 +- 1.2 %
+   3.0-5.0 keV:  37335 photons, Z2 =   0.4, star 0.0 +- 0.7 %
+   5.0-10.0 keV:  25251 photons, Z2 =   1.0, star 0.0 +- 0.9 %
+
+5. The same search at 100 other frequencies (noise)
+   power along the best orbit: median z = 4.94, highest 6.44; pulsar 11.04
+   phases connected (30 of them): median Z2 = 24, highest 44; pulsar 205
+
+6. Delay of the pulse around the orbit written to delay.csv (chi2 = 13.5 for 16 points, 5 fitted parameters)
+done in 1536 s
