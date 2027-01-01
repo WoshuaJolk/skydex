@@ -1,0 +1,21 @@
+group,pictures_in_color,errors_from,errors_to,planted,found
+hildas,two or more,5,6,10,3
+hildas,two or more,6,7,6,4
+hildas,two or more,7,8,10,10
+hildas,two or more,8,10,17,17
+hildas,two or more,10,15,62,61
+hildas,one,5,6,10,2
+hildas,one,6,7,6,4
+hildas,one,7,8,13,11
+hildas,one,8,10,19,18
+hildas,one,10,15,47,47
+trojans,two or more,5,6,8,3
+trojans,two or more,6,7,13,6
+trojans,two or more,7,8,9,9
+trojans,two or more,8,10,20,18
+trojans,two or more,10,15,50,50
+trojans,one,5,6,9,1
+trojans,one,6,7,11,8
+trojans,one,7,8,6,5
+trojans,one,8,10,24,22
+trojans,one,10,15,50,48
