@@ -1,0 +1,27 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name Samir Mohammad
+! institution University of Illinois Urbana-Champaign
+# observers
+! name Cerro Tololo Inter-American Observatory
+# measurers
+! name Samir Mohammad
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+! name Blanco 4.0-m + DECam
+# software
+! objectDetection Multi-epoch astrometric orbit association
+# comment
+! line Public archival DECam positions from the NOIRLab Astro Data Archive
+trkSub|mode|stn|obsTime                 |ra          |dec         |rmsRA |rmsDec|astCat|mag   |rmsMag|band|remarks
+T24116| CCD|W84|2023-06-06T09:00:16.024Z|349.64838803|-18.51302099|0.1761|0.1761|Gaia3|22.534|0.2640|   z|NOIRLab DECam exposure 1211146, raw S/N 4.82, passed raw and calibrated pixel check
+T24116| CCD|W84|2023-07-17T09:57:58.813Z|349.54886794|-18.78624797|0.1501|0.1501|Gaia3|      |      |    |NOIRLab DECam exposures 1222557-1222558 average; weaker/elongated pixel morphology, caveat in text
+T24116| CCD|W84|2023-07-31T05:40:33.214Z|349.37726402|-18.91576004|0.1686|0.1686|Gaia3|22.593|0.2400|   z|NOIRLab DECam exposure 1226986, narrow pixel profile, caveat in text
+T24116| CCD|W84|2023-08-26T04:41:04.124Z|348.92250204|-19.16713595|0.1381|0.1381|Gaia3|22.812|0.1840|   z|NOIRLab DECam exposure 1234915, raw S/N 4.73, passed raw and calibrated pixel check
+T24116| CCD|W84|2024-06-03T09:42:42.002Z|351.09636998|-17.91553295|0.1484|0.1484|Gaia3|23.353|0.2000|   r|NOIRLab DECam exposure 1302529, raw S/N 3.63, below 4-sigma pixel cut, caveat in text
+T24116| CCD|W84|2025-11-14T01:10:29.904Z|350.55651295|-18.31503499|0.1824|0.1824|Gaia3|22.781|0.2520|   i|NOIRLab DECam exposure 1434866, raw S/N 4.82, passed raw and calibrated pixel check
