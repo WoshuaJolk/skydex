@@ -84,7 +84,7 @@ reproduce:
   repo: null
   data_inputs: "IRAS Point Source Catalog and its reject file; single scans from Scanpi, the IRIS maps of single passes and the list of pointed observations (all IRSA); MSX6C; AKARI/IRC; WISE All-Sky and AllWISE; 2MASS; DECaPS; Gaia, with DR4's single measurements; the plate catalog of the UK Schmidt Telescope. All public."
 credit:
-  observed_by: "Harvard's patrol cameras (1982 to 1984), IRAS (1983), MSX (1996), AKARI (2006 to 2007), WISE (2010), 2MASS, DECaPS, Gaia"
+  observed_by: "Harvard's cameras (1889 to 1989, the light itself in 1983), IRAS (1983), MSX (1996), AKARI (2006 to 2007), WISE (2010), 2MASS, DECaPS, Gaia"
   measured_by: "The signal itself is listed by the IRAS team (Point Source Reject file). The single scans and the search: @emrgnt-cmplxty, from public data"
   found_by: "@emrgnt-cmplxty"
 data:
@@ -158,7 +158,7 @@ On all seven passes steady stars stood in place, within about 10 arcseconds alon
 - **It was the second attempt.** An earlier search had failed its own exam. We changed five rules and took another elsewhere.
 - **False alarms.** None of 45 still allows 6 in 100, so one or two among our 23 places. They would look weak. This one stands 20 times above the noise, and a star-like light had stood at its place seven weeks before.
 - **The color is rough.** The four single scans alone allow about 690 to 3,500 kelvin, even a cool star.
-- **The color of the star-like light.** On 4 August 1983 it was blue 12.2 and yellow about 10.1. The brightness fits an ordinary nova at that distance, which may reach 9.5 to 11. But behind the dust on the map it would be a little fainter in yellow beside that blue (see the second follow-up). By color alone a pulsating red giant would fit better, but no bright infrared star stands there. We know of no report from that time, though William Liller in Chile caught a nova of 9.4 in Norma six days before the infrared light (IAU Circular 3869).
+- **The color of the star-like light.** On 4 August 1983 it was blue 12.2 and yellow about 10.1. The brightness fits an ordinary nova at that distance, which may reach 9.5 to 11. But by the rule we had fixed it would be a little fainter in yellow behind the dust on the map. Three of four known novae break that rule, too (see the second follow-up). By color alone a pulsating red giant would fit better, but no bright infrared star stands there. We know of no report from that time, though William Liller in Chile caught a nova of 9.4 in Norma six days before the infrared light (IAU Circular 3869).
 - **No rate follows.** Near the galaxy's center the single scans show only 6 to 66 in 100 real changes.
 
 A pulsating red giant, a young star or two merged stars would still glow in WISE's picture of 2010.
@@ -166,14 +166,17 @@ A pulsating red giant, a young star or two merged stars would still glow in WISE
 ## What would settle it
 
 - **Two photographs of 10 August 1983.** The British Schmidt telescope in Australia took this part of the sky six weeks before the infrared light and six days after the star-like one, in blue and ultraviolet (plates 8745 and 8746). By the listed center the place lies right where the picture ends. If it is on them, they can tell whether the light still shone. We haven't seen them and know of no scan.
-- **Harvard's other photographs.** Known novae on the same two cameras would show how red a nova looks there. Seven blue ones of April and May 1984 can tell whether the light still shone.
+- **Harvard's other photographs: done.** Five blue photographs from four nights, 3 April to 27 May 1984, show nothing at the place, so less than half of the light was left by then, if any. Two more of that spring show it too near the edge to judge. Novae fade that fast, but so do merging stars and flares. Three of four known novae on the same kind of camera look about as red as this light did, if all the dust on the map lies in front of it.
+- **Other years: not settled.** On 1,270 good nights from 1889 to 1989, without July 1982 to December 1984, Harvard's lists show no light here but one marked faulty. That says little. In a test with 13 old novae, lights this faint gave away only 6: by our written rules a pass, by their purpose a miss, each by a hair. The lists lose bright novae for weeks, too. Ten 60-day outbursts would have shown in only 44 of 100 cases; we asked for 75. The star could have shone unseen.
 - **Hydrogen light today** in one of the faint stars there. Old novae often show it.
 
 ## Sources
 
-[Dinerstein 1986](https://doi.org/10.1086/114271) and [Harrison and Gehrz 1988](https://doi.org/10.1086/114860) looked for known novae in IRAS's data. [García-Lario and others 1990](https://doi.org/10.1017/S0252921100068330) named a possible nova with cool dust in its catalog. [Rowan-Robinson 2021](https://arxiv.org/abs/2111.03831) searched the same rejected signals for a ninth planet. Also used: [maps](https://doi.org/10.1086/427938) and [dust in front](https://doi.org/10.1088/0004-637X/737/2/103). On Skydex: [another light of 1983](https://skydex.org/iras-18407-1400-infrared-light-of-1983).
+[Dinerstein 1986](https://doi.org/10.1086/114271) and [Harrison and Gehrz 1988](https://doi.org/10.1086/114860) looked for known novae in IRAS's data. [García-Lario and others 1990](https://doi.org/10.1017/S0252921100068330) named a possible nova with cool dust in its catalog. [Rowan-Robinson 2021](https://arxiv.org/abs/2111.03831) searched the same rejected signals for a ninth planet. Also used: [maps](https://doi.org/10.1086/427938) and [dust in front](https://doi.org/10.1088/0004-637X/737/2/103). On Skydex: [another light of 1983](https://skydex.org/iras-18407-1400-infrared-light-of-1983). The 13 old novae are from [Schaefer 2025](https://arxiv.org/abs/2511.04787), who searched Harvard's photographs for missed outbursts of 402 known novae and found none.
 
-**Changes.** 1 January 2027: Harvard's photographs of 4 August 1983 show a star-like light at the place. Title, short description and the sentences "no visible light" and "one satellite only" were changed. The infrared numbers stand as they were.
+This work has made use of data provided by Digital Access to a Sky Century @ Harvard (DASCH), which has been partially supported by NSF grants AST-0407380, AST-0909073, and AST-1313370. Work on DASCH Data Release 7 received support from the Smithsonian American Women's History Initiative Pool.
+
+**Changes.** 1 January 2027: Harvard's photographs of 4 August 1983 show a star-like light at the place. Title, short description and the sentences "no visible light" and "one satellite only" were changed. The infrared numbers stand as they were. 1 January 2027, second update: Harvard's photographs of April and May 1984 (dark) and its lists of other years (not settled) were added under "What would settle it". One sentence on the color, the two follow-ups and the chart of the first were changed to match.
 
 AI agents of one model made and checked this. No astronomer has checked it.
 

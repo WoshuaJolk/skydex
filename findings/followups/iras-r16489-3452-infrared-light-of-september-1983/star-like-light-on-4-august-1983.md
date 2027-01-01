@@ -55,6 +55,7 @@ Harvard's patrol cameras in New Zealand, two on one mount, photographed this sky
 | **4 August 1983, 09:00 UT** | blue | **a light of magnitude 12.2** |
 | **4 August 1983, 09:05** | yellow | **a light**, but the picture lies crooked in the archive and doesn't count |
 | **4 August 1983, 09:47** | yellow | **a light of about 10.1** |
+| 3 April (two), 10 April, 3 May, 27 May 1984 | blue | dark |
 | 6 June, 4 and 18 July 1984 | blue | dark |
 
 *Larger magnitudes are fainter. "Dark" means no light brighter than 13.4. A blue photograph of 12 June 1983 isn't fit to say. Harvard files the second camera as "red"; its stars fitted yellow light best.*
@@ -81,7 +82,7 @@ We know of no report. Asked on 1 January 2027: 476 circulars of the astronomers'
 
 ## What would settle it
 
-Seven blue photographs of April and May 1984, not looked at yet; known novae on the same two cameras; the two British photographs named in the entry.
+The two British photographs named in the entry. Five of Harvard's blue photographs of April and May 1984 have been looked at since: dark on all four nights, so less than half of the light was left, if any.
 
 ## Sources
 

@@ -30,6 +30,7 @@ say('judge, the place: ' + ', '.join(r['photograph'] + ' ' + r['answer'] for r i
 blue, yellow, dust = 12.2, 10.1, .763; print('     blue minus yellow: %.1f (second measurement %.1f to %.1f); without the dust of the map %.1f, a nova at its best has 0 to 0.3' % (blue - yellow, 12.4 - 10.5, 12.5 - 10.0, blue - yellow - dust))
 say('yellow 10.1 is brighter than the 10.5 to 11.9 that our rule allowed for a nova behind this dust', yellow < 10.5)
 # 7. the order in time
-w = lambda k: [r['number'] + ' ' + r['start_utc'][:10] for r in P.values() if r['word'] == k]; print('     dark: ' + ', '.join(w('dark'))); print('     not looked at: ' + ', '.join(w('not looked at'))); say('nine dark photographs, three with the light', len(w('dark')) == 9 and len(w('light')) == 3)
+w = lambda k: [r['number'] + ' ' + r['start_utc'][:10] for r in P.values() if r['word'] == k]; print('     dark: ' + ', '.join(w('dark'))); print('     not looked at: ' + ', '.join(w('not looked at'))); say('fourteen dark photographs, three with the light', len(w('dark')) == 14 and len(w('light')) == 3)
+q = [r['start_utc'][:10] for r in P.values() if r['word'] == 'dark' and '1984-04' <= r['start_utc'][:7] <= '1984-05']; say('April and May 1984: %d dark photographs of %d nights; 13.4 is %.2f of the light of 12.2, %.2f of that of 12.5' % (len(q), len(set(q)), 10 ** (.4 * (12.2 - 13.4)), 10 ** (.4 * (12.5 - 13.4))), len(q) == 5 and len(set(q)) == 4)
 d = (D(1983, 9, 25) - D(1983, 8, 4)).days; say('from the photographs to the infrared light: %d days; from the last dark night to the photographs: %d' % (d, (D(1983, 8, 4) - D(1983, 7, 5)).days), d == 52)
 print('everything as on the page' if not bad else 'differs: ' + '; '.join(bad))

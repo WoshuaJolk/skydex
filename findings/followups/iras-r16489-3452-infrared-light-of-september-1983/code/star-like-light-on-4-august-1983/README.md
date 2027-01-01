@@ -28,7 +28,7 @@
 - The grain of the three photographs doesn't agree (at most 0.03 on a scale where a copy gives about 1). So they aren't scans of one plate.
 - **How rare is an unrelated star?** Within 1.5 degrees VSX lists 161 pulsating red stars that get brighter than 13. By that, 5 in 1,000 circles of 30 arcseconds hold one.
 - **The 2MASS star of 11.6** (its K band) is the brightest within 30 arcseconds. WISE and the satellite's nine scans of March 1983 show no bright star either. A variable red giant 94 arcseconds away is too far: the place is good to about 10.
-- Harvard's list names eight blue photographs from 3 April to 27 May 1984. Seven have a listed limit, 13.7 to 14.6. Two yellow ones of 5 July 1983 were used for practice, 25 arcminutes beside the place.
+- Harvard's list names eight blue photographs from 3 April to 27 May 1984. Seven have a listed limit, 13.7 to 14.6. Two of them show the place too near the edge. The other five were read later with the blue camera's rule, after a test on the same five: ordinary stars found in 13 of 15 looks, none wrongly called dark, no light in 150 looks at empty places. The nearest listed star, 2.7 arcminutes away, was measured at 13.2 to 13.5 on all five. Two yellow ones of 5 July 1983 were used for practice, 25 arcminutes beside the place.
 
 Not counted again here: the exam of the blue camera and the fixed program's numbers, which are told as its printouts give them.
 

@@ -21,7 +21,7 @@ evidence:
 - label: Our own measure of the dust
   value: "missed its test: scatter 0.142 at 15 places, 0.12 allowed"
 - label: Did the star shine in other years?
-  value: "not known: that test was missed, too, and we didn't look at the place"
+  value: "not known: that test was missed, too, and we didn't look at the place then. We did later, see the entry"
 reproduce:
   command: python3 findings/followups/iras-r16489-3452-infrared-light-of-september-1983/code/three-of-four-known-novae-look-as-red/check.py
   files:
@@ -59,7 +59,7 @@ The camera is the "yellow" one of the last follow-up; Harvard files it as "red".
 ## Two tests we missed
 
 - **Dust.** We wanted to measure it ourselves, from the colors of the stars around. At 15 test places our values scattered by 0.142, and 0.12 was allowed. So we took the map's value, and by our rules the color decides nothing.
-- **Other years.** Did the star shine at another time? Our test should have recognized two known red giants in Harvard's lists and found one. So we didn't look at our place.
+- **Other years.** Did the star shine at another time? Our test should have recognized two known red giants in Harvard's lists and found one. So we didn't look at our place. Later we did, after another test: see the entry.
 
 ## What speaks against reading more into it
 
