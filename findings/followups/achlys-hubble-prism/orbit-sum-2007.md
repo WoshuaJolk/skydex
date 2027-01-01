@@ -32,7 +32,7 @@ reproduce:
       label: "Full result of the search"
     - path: findings/followups/achlys-hubble-prism/code/orbit-sum-2007/files.tsv
       label: "Hubble files used, with their MAST addresses"
-  data_inputs: "Hubble programmes 10545 (ACS/HRC, 2005) and 11169 (WFPC2, 2007) from MAST. Put the files in a folder named dati next to the programs. Image centres and the Quaoar cutouts come from the data of the parent finding."
+  data_inputs: "Hubble programmes 10545 (ACS/HRC, 2005) and 11169 (WFPC2, 2007) from MAST. Put the files in a folder named dati next to the programs. Image centres and the Quaoar cutouts come from the data of the parent finding; bench_quaoar.py makes ghost.npz from those cutouts."
 evidence:
   - label: 2007 images
     value: "20 WFPC2 exposures in five visits, 21 October to 10 November"
