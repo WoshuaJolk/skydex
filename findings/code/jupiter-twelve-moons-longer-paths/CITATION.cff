@@ -1,0 +1,27 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0.
+cff-version: 1.2.0
+message: "If you use these positions or orbits, please cite them as below. Text, tables, positions and pictures are under CC BY 4.0, the programs under the MIT License."
+type: dataset
+title: "12 candidate moons of Jupiter: longer paths for published candidates"
+authors:
+  - family-names: Magvas
+    given-names: "Eric"
+version: "2027-01-01"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+url: "https://skydex.org/jupiter-twelve-moons-longer-paths"
+repository-code: "https://github.com/dexes-org/skydex/tree/main/findings/code/jupiter-twelve-moons-longer-paths"
+abstract: "166 positions of 12 published candidate satellites of Jupiter (r = 23.6 to 24.5), measured in public images from the Dark Energy Camera, the Canada-France-Hawaii Telescope and the Subaru Telescope, one orbit for each object over 16 to 21 years, the names of the 302 exposures, and a comparison with 96 published positions."
+keywords:
+  - "Jovian satellites"
+  - "Irregular satellites"
+  - "Orbit determination"
+  - "Astrometry"
+references:
+  - type: software
+    title: "Programs for the orbits of the 12 candidate moons of Jupiter"
+    authors:
+      - family-names: Magvas
+        given-names: "Eric"
+    license: MIT
+    url: "https://github.com/dexes-org/skydex/tree/main/findings/code/jupiter-twelve-moons-longer-paths"

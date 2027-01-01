@@ -1,0 +1,121 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Made by mean_orbits.py: means over 1950 to 2090, relative to the center of mass of the Jupiter system; i to the ecliptic J2000.
+kind,name,mean_a_million_km,mean_e,mean_i_deg,group
+Known moons (JPL),Himalia,11.44,0.159,29.0,Himalia
+Known moons (JPL),Elara,11.71,0.210,28.9,Himalia
+Known moons (JPL),Pasiphae,23.46,0.402,147.8,Pasiphae
+Known moons (JPL),Sinope,23.68,0.262,157.3,Pasiphae
+Known moons (JPL),Lysithea,11.70,0.118,27.2,Himalia
+Known moons (JPL),Carme,23.14,0.259,164.5,Carme
+Known moons (JPL),Ananke,21.03,0.244,147.5,Ananke
+Known moons (JPL),Leda,11.14,0.163,28.0,Himalia
+Known moons (JPL),Callirrhoe,23.79,0.309,145.5,Pasiphae
+Known moons (JPL),Themisto,7.40,0.262,44.4,none
+Known moons (JPL),Megaclite,23.64,0.423,150.1,Pasiphae
+Known moons (JPL),Taygete,23.10,0.256,164.7,Carme
+Known moons (JPL),Chaldene,22.93,0.264,164.8,Carme
+Known moons (JPL),Harpalyke,20.89,0.244,147.7,Ananke
+Known moons (JPL),Kalyke,23.30,0.262,164.4,Carme
+Known moons (JPL),Iocaste,21.06,0.223,148.8,Ananke
+Known moons (JPL),Erinome,23.03,0.270,164.2,Carme
+Known moons (JPL),Isonoe,22.98,0.248,165.0,Carme
+Known moons (JPL),Praxidike,20.93,0.238,148.1,Ananke
+Known moons (JPL),Autonoe,23.79,0.325,150.8,Pasiphae
+Known moons (JPL),Thyone,20.97,0.242,147.9,Ananke
+Known moons (JPL),Hermippe,21.10,0.219,150.0,Ananke
+Known moons (JPL),Aitne,23.06,0.276,164.4,Carme
+Known moons (JPL),Eurydome,22.89,0.296,149.1,Pasiphae
+Known moons (JPL),Euanthe,20.82,0.245,148.2,Ananke
+Known moons (JPL),Euporie,19.26,0.134,145.3,Pasiphae
+Known moons (JPL),Orthosie,20.90,0.289,144.4,Pasiphae
+Known moons (JPL),Sponde,23.54,0.321,149.3,Pasiphae
+Known moons (JPL),Kale,23.05,0.259,164.3,Carme
+Known moons (JPL),Pasithee,22.84,0.274,164.5,Carme
+Known moons (JPL),Hegemone,23.34,0.351,152.1,Pasiphae
+Known moons (JPL),Mneme,20.82,0.234,147.4,Ananke
+Known moons (JPL),Aoede,23.77,0.437,155.9,Pasiphae
+Known moons (JPL),Thelxinoe,20.97,0.224,150.8,Ananke
+Known moons (JPL),Arche,23.09,0.262,164.3,Carme
+Known moons (JPL),Kallichore,23.02,0.249,164.4,Carme
+Known moons (JPL),Helike,20.91,0.150,154.3,Pasiphae
+Known moons (JPL),Carpo,17.04,0.434,53.0,none
+Known moons (JPL),Eukelade,23.06,0.276,165.0,Carme
+Known moons (JPL),Cyllene,23.65,0.411,146.4,Pasiphae
+Known moons (JPL),Kore,24.20,0.325,141.3,Pasiphae
+Known moons (JPL),Herse,23.15,0.257,164.4,Carme
+Known moons (JPL),S/2010 J1,23.18,0.253,164.5,Carme
+Known moons (JPL),S/2010 J2,20.79,0.237,147.5,Ananke
+Known moons (JPL),Dia,12.26,0.235,28.1,Himalia
+Known moons (JPL),S/2016 J1,20.80,0.261,145.4,Pasiphae
+Known moons (JPL),S/2003 J18,20.33,0.090,145.5,Ananke
+Known moons (JPL),S/2011 J2,22.90,0.365,151.7,Pasiphae
+Known moons (JPL),Eirene,23.05,0.263,165.0,Carme
+Known moons (JPL),Philophrosyne,22.60,0.215,146.2,Pasiphae
+Known moons (JPL),S/2017 J1,23.74,0.332,146.1,Pasiphae
+Known moons (JPL),Eupheme,20.76,0.231,148.0,Ananke
+Known moons (JPL),S/2003 J19,23.15,0.264,164.3,Carme
+Known moons (JPL),Valetudo,18.69,0.218,34.6,none
+Known moons (JPL),S/2017 J2,22.95,0.272,164.2,Carme
+Known moons (JPL),S/2017 J3,20.94,0.241,147.8,Ananke
+Known moons (JPL),Pandia,11.48,0.178,28.1,Himalia
+Known moons (JPL),S/2017 J5,23.20,0.262,164.5,Carme
+Known moons (JPL),S/2017 J6,23.25,0.337,149.7,Pasiphae
+Known moons (JPL),S/2017 J7,20.96,0.243,147.7,Ananke
+Known moons (JPL),S/2017 J8,22.82,0.258,164.6,Carme
+Known moons (JPL),S/2017 J9,21.76,0.197,155.6,Pasiphae
+Known moons (JPL),Ersa,11.40,0.118,30.1,Himalia
+Known moons (JPL),S/2011 J1,23.12,0.270,164.8,Carme
+Known moons (JPL),S/2003 J2,20.99,0.223,149.8,Ananke
+Known moons (JPL),S/2003 J4,22.92,0.333,148.7,Pasiphae
+Known moons (JPL),S/2003 J9,23.20,0.268,164.4,Carme
+Known moons (JPL),S/2003 J10,23.38,0.255,164.6,Carme
+Known moons (JPL),S/2003 J12,20.96,0.239,149.9,Ananke
+Known moons (JPL),S/2003 J16,20.88,0.236,147.5,Ananke
+Known moons (JPL),S/2003 J23,23.82,0.302,144.0,Pasiphae
+Known moons (JPL),S/2003 J24,22.88,0.264,165.0,Carme
+Known moons (JPL),S/2011 J3,11.72,0.191,28.7,Himalia
+Known moons (JPL),S/2018 J2,11.42,0.153,29.3,Himalia
+Known moons (JPL),S/2018 J3,23.40,0.267,164.8,Carme
+Known moons (JPL),S/2021 J1,20.95,0.231,150.8,Ananke
+Known moons (JPL),S/2021 J2,20.93,0.235,148.0,Ananke
+Known moons (JPL),S/2021 J3,20.78,0.234,147.9,Ananke
+Known moons (JPL),S/2021 J4,23.02,0.264,164.7,Carme
+Known moons (JPL),S/2021 J5,23.42,0.275,165.1,Carme
+Known moons (JPL),S/2021 J6,22.87,0.271,164.6,Carme
+Known moons (JPL),S/2016 J3,22.72,0.254,164.4,Carme
+Known moons (JPL),S/2016 J4,23.11,0.301,147.6,Pasiphae
+Known moons (JPL),S/2018 J4,16.33,0.173,50.4,none
+Known moons (JPL),S/2022 J1,22.74,0.257,164.5,Carme
+Known moons (JPL),S/2022 J2,23.07,0.260,164.4,Carme
+Known moons (JPL),S/2022 J3,21.02,0.243,148.2,Ananke
+Known moons (JPL),S/2017 J10,21.08,0.222,145.1,Pasiphae
+Known moons (JPL),S/2017 J11,22.99,0.267,164.9,Carme
+Known moons (JPL),S/2011 J4,11.10,0.127,27.8,Himalia
+Known moons (JPL),S/2018 J5,23.27,0.265,165.1,Carme
+Known moons (JPL),S/2024 J1,23.46,0.274,164.9,Carme
+Known moons (JPL),S/2011 J5,23.53,0.255,164.4,Carme
+Known moons (JPL),S/2010 J3,23.87,0.319,148.3,Pasiphae
+Known moons (JPL),S/2010 J4,22.79,0.276,164.7,Carme
+Known moons (JPL),S/2010 J5,23.58,0.256,164.6,Carme
+Known moons (JPL),S/2010 J6,21.49,0.304,150.2,Ananke
+Known moons (JPL),S/2011 J6,23.24,0.259,164.8,Carme
+Known moons (JPL),S/2017 J12,23.27,0.259,165.0,Carme
+Known moons (JPL),S/2017 J13,22.84,0.276,164.5,Carme
+Known moons (JPL),S/2017 J14,23.41,0.434,142.5,Pasiphae
+Known moons (JPL),S/2017 J15,23.17,0.229,149.1,Pasiphae
+Known moons (JPL),S/2017 J16,23.01,0.268,164.3,Carme
+Known moons (JPL),S/2017 J17,11.78,0.163,28.1,Himalia
+Known moons (JPL),S/2017 J18,22.92,0.254,164.6,Carme
+Known moons (JPL),S/2021 J7,23.31,0.263,149.7,Pasiphae
+Known moons (JPL),S/2021 J8,20.98,0.240,147.2,Ananke
+Candidates (this entry),EMv11,22.87,0.270,164.5,Carme
+Candidates (this entry),EMv15,22.87,0.269,164.8,Carme
+Candidates (this entry),EMv37,23.44,0.422,143.9,Pasiphae
+Candidates (this entry),EMv38,22.95,0.261,164.7,Carme
+Candidates (this entry),EMv39,20.96,0.240,148.9,Ananke
+Candidates (this entry),EMv40,23.01,0.259,164.7,Carme
+Candidates (this entry),EMv41,23.15,0.271,164.5,Carme
+Candidates (this entry),EMv47,23.27,0.254,164.5,Carme
+Candidates (this entry),EMv60,23.38,0.257,164.4,Carme
+Candidates (this entry),EMv61,23.18,0.337,149.4,Pasiphae
+Candidates (this entry),EMv64,22.97,0.273,164.6,Carme
+Candidates (this entry),EMv67,23.28,0.304,150.8,Pasiphae

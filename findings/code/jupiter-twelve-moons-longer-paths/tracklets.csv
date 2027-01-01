@@ -1,0 +1,19 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Tracklets of other observers in the Minor Planet Center's isolated tracklet file of December 30, 2026 that lie on the paths of this entry. None of them is in an orbit. Some are the same sightings as the candidates in published.csv (jw8120c, j4c103b, JMRD201, S85180, S85279b).
+object,tracklet,positions,station,dates,median_distance_arcsec,largest_distance_arcsec,year_not_in_this_entry,positions_from_exposures_in_this_entry,program_code,used_for
+EMv11,jw8120c,4,807,2018-04-12 2018-04-13,0.32,0.48,no,4,.,my first orbit over several years came with it; soon afterwards my own nights alone gave the same orbit
+EMv15,J4c8,6,304,2010-09-11 2010-09-12,0.63,1.11,no,0,,not used
+EMv15,j4c103b,2,T09,2024-12-02,0.29,0.35,yes,0,5,found from my own nights alone; then used to look for further nights
+EMv37,K705508,4,807,2022-08-30 2022-09-02,0.35,0.66,no,2,.,found from my own nights alone; then used to look for further nights
+EMv38,j1c010a,4,T09,2024-12-02 2024-12-03,0.11,0.13,yes,0,5,found from my own nights alone; then used to look for further nights
+EMv39,S85180,4,568,2003-02-05 2003-02-06,0.29,0.42,no,2,,my first orbit over several years came with it and the other two tracklets of EMv39
+EMv39,as09c6c,3,304,2011-09-27,0.63,0.63,yes,0,,my first orbit over several years came with it and the other two tracklets of EMv39
+EMv39,j3c130a,4,T09,2024-12-02 2024-12-03,0.16,0.25,yes,0,5,my first orbit over several years came with it and the other two tracklets of EMv39
+EMv40,j1c040a,4,T09,2024-12-02 2024-12-03,0.32,0.52,yes,0,5,found from my own nights alone; then used to look for further nights
+EMv41,JMRD201,6,T15,2005-04-14,0.80,0.93,no,0,2,found from my own nights alone; then used to look for further nights
+EMv47,j4c1101,3,568,2021-09-05 2021-09-06,0.11,0.23,yes,0,5,my first orbit over several years came with it
+EMv60,j1133c8,4,269,2026-01-19 2026-01-20,0.27,0.39,yes,0,7,"found without it by one of my two searches, with it by the other"
+EMv61,JMRDS10,5,T14,2010-10-02,0.48,0.61,no,5,5,not used
+EMv61,j1c137c,2,T09,2024-12-02,0.08,0.09,yes,0,5,not used
+EMv64,j4c016a,4,T09,2024-12-02 2024-12-03,0.17,0.21,yes,0,5,my first orbit over several years came with it; a second search joined my own nights alone to the same orbit
+EMv67,S85279b,4,568,2003-02-05 2003-02-06,0.60,1.35,no,3,,not needed for my first orbit (that came with j4c114a)
+EMv67,j4c114a,4,T09,2024-12-02 2024-12-03,0.53,0.60,yes,0,5,my first orbit over several years came with it; a second search joined my own nights alone to the same orbit

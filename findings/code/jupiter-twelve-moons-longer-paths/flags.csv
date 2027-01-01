@@ -1,0 +1,5 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Positions that are less certain than their rows in the .psv files say. notes: codes of the Minor Planet Center (I involved with star, N near edge of plate, P position uncertain).
+label,time_utc,station,error_in_file_arcsec,better_error_arcsec,notes,reason
+EMv60g,2019-09-01T00:16:32.537Z,W84,0.111,0.3,I,stars are close to the path
+EMv60g,2019-09-01T00:33:56.268Z,W84,0.071,0.2,I,stars are close to the path
+EMv61b,2003-02-05T09:51:04.520Z,T09,0.051,0.11,I,"a faint stationary source 0.8 arcsec away gives about 30 percent of the light; S/N 5, not 12"

@@ -1,0 +1,97 @@
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Nights on which I measured an object and did not use it, each with its main reason. signal_1, signal_2: light divided by noise of the two positions; signal_at_place: the same for the whole night exactly at the place that the orbit gives; signal_expected: from the brightness. Blank: not measured. A night that runs over midnight UT has the date on which it ends.
+object,night_utc,signal_1,signal_2,signal_at_place,signal_expected,reason
+EMv11,2001-12-10,2.0,1.6,2.5,5.1,S/N below 3 in both positions
+EMv11,2003-02-28,3.7,4.2,5.6,6.5,one of the two is weaker than every position that I sent
+EMv11,2007-07-30,1.8,3.1,3.2,2.8,S/N below 3 in one of the two positions
+EMv11,2009-08-22,9.7,9.4,,,a stationary source at the position; the two positions disagree by 0.29 arcsec
+EMv11,2017-03-23,3.2,2.4,3.9,9.9,S/N below 3 in one of the two positions
+EMv11,2017-03-25,5.1,6.8,,,a stationary source at the position
+EMv11,2018-05-11,2.6,4.5,5.2,10.8,S/N below 3 in one of the two positions
+EMv11,2019-07-06,1.3,2.4,2.3,6.0,S/N below 3 in both positions
+EMv11,2022-09-02,,,8.1,11.2,only one usable exposure
+EMv15,2003-02-25,2.2,3.9,3.3,4.9,S/N below 3 in one of the two positions
+EMv15,2003-03-12,2.4,1.7,0.6,3.3,S/N below 3 in both positions
+EMv15,2017-03-25,2.7,1.9,2.2,3.9,S/N below 3 in both positions
+EMv15,2018-04-12,3.1,2.3,2.4,3.5,S/N below 3 in one of the two positions
+EMv15,2018-04-13,5.4,3.5,4.7,5.0,the two positions disagree by 1.41 arcsec
+EMv15,2019-07-05,3.3,2.2,,,a stationary source of magnitude 21.5 within 1.2 arcsec
+EMv15,2022-09-02,2.9,2.1,3.4,5.6,S/N below 3 in both positions
+EMv37,2003-02-27,1.2,4.1,3.3,5.9,S/N below 3 in one of the two positions
+EMv37,2005-03-11,4.8,3.3,6.2,8.3,one of the two is weaker than every position of this object that I sent
+EMv37,2011-08-04,3.2,5.3,5.8,7.0,one of the two is weaker than every position of this object that I sent
+EMv37,2011-09-01,2.9,2.2,1.6,3.5,S/N below 3 in both positions
+EMv37,2011-09-03,4.4,4.2,4.6,5.8,the two positions disagree by 1.36 arcsec
+EMv37,2017-03-23,2.7,11.5,2.3,4.3,the two positions disagree by 0.94 arcsec
+EMv37,2017-03-24,3.1,4.9,5.3,5.4,one of the two is weaker than every position of this object that I sent
+EMv37,2022-09-02,7.4,6.4,10.2,11.6,the two positions disagree by 0.52 arcsec
+EMv38,2003-02-24,2.9,2.4,,,the two positions disagree by 1.50 arcsec
+EMv38,2003-02-25,2.5,5.9,,,S/N below 3 in one of the two positions
+EMv38,2003-02-27,3.1,2.1,,,a star of magnitude 16.0 is 1.8 arcsec from the second position
+EMv38,2007-07-30,0.7,1.7,0.7,2.0,S/N below 3 in both positions
+EMv38,2010-11-01,2.9,3.8,3.2,6.4,S/N below 3 in one of the two positions
+EMv38,2017-03-24,3.8,2.6,4.6,6.0,S/N below 3 in one of the two positions
+EMv38,2019-09-01,2.5,0.4,2.4,2.2,S/N below 3 in both positions
+EMv39,2001-12-10,3.9,3.0,3.9,3.4,"on the bleeding streak of an overexposed star (second position), in the halo of a star of magnitude 18.4 (first position)"
+EMv39,2003-02-27,1.9,2.7,2.8,4.7,S/N below 3 in both positions
+EMv39,2003-03-12,3.1,0.9,1.8,2.1,S/N below 3 in one of the two positions
+EMv39,2003-04-30,1.8,1.5,1.2,2.1,S/N below 3 in both positions
+EMv39,2009-06-21,4.9,2.5,,,a stationary source at the position; the two positions disagree by 1.08 arcsec
+EMv39,2017-03-23,4.9,3.4,5.9,9.3,one of the two is weaker than every position of this object that I sent
+EMv39,2018-04-12,1.8,2.9,3.2,3.7,S/N below 3 in both positions
+EMv39,2018-04-13,3.4,5.9,6.4,6.5,one of the two is weaker than every position of this object that I sent
+EMv39,2018-05-11,3.2,2.2,2.4,3.5,S/N below 3 in one of the two positions
+EMv39,2019-09-01,3.1,2.8,4.0,3.2,S/N below 3 in one of the two positions
+EMv39,2019-09-02,2.9,1.2,-0.3,2.1,S/N below 3 in both positions
+EMv40,2001-12-11,1.2,3.9,2.2,4.1,S/N below 3 in one of the two positions
+EMv40,2017-03-23,2.2,5.0,5.1,5.9,S/N below 3 in one of the two positions
+EMv40,2017-03-24,2.8,3.5,3.7,3.2,stars beside the object in three of the five exposures
+EMv40,2018-04-12,2.7,3.3,3.7,4.2,S/N below 3 in one of the two positions
+EMv40,2018-04-13,2.9,5.0,,,a stationary source at the position
+EMv40,2019-09-01,2.1,2.0,3.3,2.3,S/N below 3 in both positions
+EMv40,2022-08-30,4.1,9.9,5.2,7.3,the two positions disagree by 0.56 arcsec
+EMv41,2003-02-25,1.5,0.8,,,S/N below 3 in both positions
+EMv41,2010-07-08,2.6,3.4,4.7,4.2,S/N below 3 in one of the two positions
+EMv41,2017-03-23,3.3,1.6,3.2,4.7,S/N below 3 in one of the two positions
+EMv41,2017-03-24,4.9,3.8,4.3,5.2,the two positions disagree by 0.95 arcsec
+EMv41,2017-03-25,3.8,2.0,3.3,3.4,S/N below 3 in one of the two positions
+EMv41,2018-05-12,4.9,3.4,,,a stationary source at the position
+EMv41,2022-08-30,2.6,3.4,4.3,5.9,S/N below 3 in one of the two positions
+EMv47,2002-01-11,3.0,2.8,3.2,3.3,S/N below 3 in one of the two positions
+EMv47,2003-02-27,2.5,3.1,3.4,5.6,S/N below 3 in one of the two positions
+EMv47,2003-03-06,,,,,the gap of a subtracted star at the position
+EMv47,2010-11-01,2.0,3.2,3.0,4.8,S/N below 3 in one of the two positions
+EMv47,2018-04-12,0.9,2.4,0.9,2.6,S/N below 3 in both positions
+EMv47,2018-04-13,3.7,2.5,4.8,4.2,S/N below 3 in one of the two positions
+EMv47,2019-07-05,3.4,0.8,,,a stationary source at the position
+EMv47,2019-09-01,4.6,3.9,5.0,5.4,a line of bad pixels at the position
+EMv47,2019-09-02,2.3,1.7,2.9,4.8,S/N below 3 in both positions
+EMv47,2022-08-30,2.4,2.8,2.5,4.8,S/N below 3 in both positions
+EMv47,2022-09-02,3.9,2.7,3.9,4.3,the two positions disagree by 1.25 arcsec
+EMv60,2003-03-06,,,,,a star or bad pixels at the position
+EMv60,2003-03-07,4.6,7.7,,,"good, but I sent only eight nights"
+EMv60,2003-04-25,6.3,3.2,6.8,7.0,the two positions disagree by 1.15 arcsec
+EMv60,2003-04-27,1.1,3.7,2.6,4.3,S/N below 3 in one of the two positions
+EMv60,2003-12-24,5.6,2.5,6.0,7.3,S/N below 3 in one of the two positions
+EMv60,2007-07-29,3.2,2.0,1.7,2.8,S/N below 3 in one of the two positions
+EMv60,2018-04-12,6.4,6.2,7.9,7.9,"good, but I sent only eight nights"
+EMv60,2019-07-05,,,,,a star or bad pixels at the position
+EMv61,2003-02-24,2.7,2.3,3.2,4.3,S/N below 3 in both positions
+EMv61,2017-03-23,9.3,2.6,2.6,3.2,the two positions disagree by 0.79 arcsec
+EMv61,2017-03-24,3.6,3.1,4.4,4.1,one of the two is weaker than every position of this object that I sent
+EMv61,2018-04-12,2.9,2.6,2.9,4.2,the two positions disagree by 1.66 arcsec
+EMv61,2018-04-13,3.9,2.5,3.2,4.6,the two positions disagree by 1.31 arcsec
+EMv61,2018-05-12,3.6,2.2,4.1,4.1,S/N below 3 in one of the two positions
+EMv61,2019-07-06,2.0,6.1,2.3,3.0,S/N below 3 in one of the two positions
+EMv61,2022-08-30,,,,,a star or bad pixels at the position
+EMv64,2003-02-27,3.0,2.4,3.2,4.4,S/N below 3 in one of the two positions
+EMv64,2010-07-10,5.5,2.6,4.9,5.0,S/N below 3 in one of the two positions
+EMv64,2018-05-11,3.8,4.1,,,a stationary source close to the path
+EMv67,2001-12-11,2.4,2.6,2.1,3.6,S/N below 3 in both positions
+EMv67,2003-02-24,2.6,3.2,3.8,5.3,S/N below 3 in one of the two positions
+EMv67,2003-02-27,2.9,4.0,5.0,3.9,S/N below 3 in one of the two positions
+EMv67,2017-03-23,2.8,1.8,3.1,5.0,S/N below 3 in both positions
+EMv67,2017-03-25,4.1,4.1,4.3,4.2,the two positions disagree by 1.03 arcsec
+EMv67,2017-03-26,1.7,3.8,3.9,5.2,S/N below 3 in one of the two positions
+EMv67,2018-04-12,,,,,a star or bad pixels at the position
+EMv67,2018-04-13,2.4,2.0,2.7,5.6,S/N below 3 in both positions
+EMv67,2019-09-02,2.2,3.2,3.6,3.0,S/N below 3 in one of the two positions

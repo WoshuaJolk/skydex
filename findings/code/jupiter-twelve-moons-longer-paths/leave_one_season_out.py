@@ -6,7 +6,7 @@ season lie from it.
 
 A season is a set of nights without a gap of more than 120 days. Prints one line per season and writes chart.csv
 to the current folder: for every position the distance to expect from the errors and the distance found.
-Takes less than a minute.
+Takes 1 to 4 minutes.
 """
 import csv
 import sys

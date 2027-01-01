@@ -1,0 +1,348 @@
+Copyright (c) 2026 Mars Projects LLC. CC BY 4.0, please credit Eric Magvas.
+
+What every column means: 12 candidate moons of Jupiter
+Files of https://skydex.org/jupiter-twelve-moons-longer-paths, state of January 1, 2027.
+
+General
+  Lines that begin with # or ! are remarks; the first line after them holds the column names.
+  A blank cell means: not given. The reason is in the notes.
+  Units are written as in the machine-readable tables of the AAS journals: 10+6km is a million kilometers, au/d is
+  astronomical units per day, --- is a word or a pure number, [-] is a logarithm to base 10.
+  Formats: A word, I whole number, F number with that many digits after the point.
+  All errors are 1 sigma. Places on the sky: ICRF (J2000), in the system of Gaia DR3.
+
+================================================================================================================
+orbits.csv: one orbit for each object, 12 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                  Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                 Name of the object: EMv and a number
+    2  F2      d       epoch_jd_tdb           Moment of the orbit, Julian date, TDB: March 26, 2017, 6 h, the same for all
+    3  F       10+6km  a_million_km           Semi-major axis, half the long axis of the orbit (1)
+    4  F       10+6km  a_error                Error of a_million_km
+    5  F       ---     e                      Eccentricity (1)
+    6  F       ---     e_error                Error of e
+    7  F       deg     i_deg                  Inclination to the ecliptic J2000; above 90 the object moves backward (1)
+    8  F       deg     i_error                Error of i_deg
+    9  F       deg     node_deg               Longitude of the ascending node (1)
+   10  F       deg     peri_deg               Argument of the point nearest to Jupiter (1)
+   11  F       deg     mean_anomaly_deg       Mean anomaly (1)
+   12  F       d       period_days            Time for one turn (1)
+13-15  F       au      x, y, z                Place at the epoch, ICRF axes, from the center of mass of the Jupiter system
+16-18  F       au/d    vx, vy, vz             Speed at the epoch, same axes; errors of these six numbers in covariances.csv
+   19  I       ---     positions              Number of positions in the fit
+   20  I       ---     nights                 Number of nights
+21-22  I4      yr      first_year, last_year  Year of the first and of the last position
+   23  F3      arcsec  rms_arcsec             Distance of the positions from the orbit, root mean square in each coordinate
+   24  F1      ---     misfit                 Chi-square: sum of (distance / error)^2 over both coordinates of all positions
+   25  I       ---     free                   Degrees of freedom; misfit should be about this large
+   26  F2      mag     mag_r                  Mean brightness in Sloan r, as measured
+   27  F2      mag     h_r                    The same at 1 au from the Sun and the Earth and full light (phase 0),
+                               calculated with Jupiter's distances, good to 0.1 (2)
+   28  F1      km      width_km               Width if the surface reflects 4% of the light, V - r = 0.25
+----------------------------------------------------------------------------------------------------------------
+Note (1): Osculating: the ellipse that the object would follow from this moment on if only the Jupiter system pulled on it. The Sun
+    changes it within months. For comparisons use mean_orbits.csv, for calculations x to vz.
+Note (2): With 0.044 magnitudes per degree of phase, measured from the 476 positions of my entry on 41 candidates (+- 0.003). The brightness comes from the nights
+    on which the object showed well; on the other nights it is about 0.3 magnitudes fainter (see unused_nights.csv).
+================================================================================================================
+positions_blanco.psv, positions_cfht.psv, positions_subaru.psv: the positions                  92, 40 and 34 rows
+Format: ADES, version 2022 (https://www.minorplanetcenter.net/iau/info/ADES.html)
+----------------------------------------------------------------------------------------------------------------
+Col  Format  Units   Label     Explanation
+----------------------------------------------------------------------------------------------------------------
+  1  A       ---     permID    Permanent number; blank, the objects have none
+  2  A6      ---     trkSub    Name of the object and a letter for the night (EMv11a, EMv11b ...). In EMv11 the letters
+                               do not follow the order of time
+  3  A32     ---     obsSubID  Exposure in the archive to which time and position belong; +5: five more exposures were
+                               added up with it. All of them are in images.csv
+  4  A3      ---     mode      CCD: camera with CCD detectors
+  5  A3      ---     stn       Observatory code: W84 Cerro Tololo (DECam), T14 CFHT, T09 Subaru
+  6  A24     ---     obsTime   Middle of the exposure named in obsSubID, UTC
+  7  F7      deg     ra        Right ascension, ICRF (J2000)
+  8  F7      deg     dec       Declination, ICRF (J2000)
+  9  F3      arcsec  rmsRA     Error of ra, times cos(dec); the same as rmsDec in all rows
+ 10  F3      arcsec  rmsDec    Error of dec (1)
+ 11  A5      ---     astCat    Star catalog for the positions: Gaia3 is Gaia DR3
+ 12  F2      mag     mag       Brightness
+ 13  F2      mag     rmsMag    Error of mag
+ 14  A2      ---     band      System of mag: Sr is Sloan r, whatever the filter was
+ 15  A2      ---     fltr      Filter of the exposures; blank in 7 rows (2)
+ 16  A5      ---     photCat   Star catalog for the brightness
+ 17  F2      [-]     logSNR    Logarithm of the signal-to-noise ratio (0.54 means 3.5)
+ 18  F2      arcsec  seeing    Width of the star images, full width at half maximum
+ 19  I4      s       exp       Exposure time of all exposures together
+ 20  F3      arcsec  rmsFit    Scatter of the comparison stars, root mean square
+ 21  I4      ---     nStars    Number of comparison stars
+ 22  A1      ---     disc      * marks the position reported as the discovery; the Subaru file has no such column
+ 23  A1      ---     notes     K: several exposures added up along the motion of the object; blank: one exposure.
+                               Column 22 in the Subaru file
+----------------------------------------------------------------------------------------------------------------
+Note (1): Three positions are less certain than their rows say. flags.csv gives the better errors and the reasons.
+Note (2): In five rows exposures through more than one filter were added up (see images.csv); in the two rows of EMv60e the
+    filter was the wide gri of the Canada-France-Hawaii Telescope.
+================================================================================================================
+tracklets.csv: sightings by others in the Minor Planet Center's public file, 17 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                                   Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                                  Name of the object
+    2  A7      ---     tracklet                                Label (trkSub) in the isolated tracklet file of December 30, 2026
+    3  I       ---     positions                               Number of positions
+    4  A3      ---     station                                 Observatory code
+    5  A       ---     dates                                   Nights (UTC), separated by blanks
+    6  F2      arcsec  median_distance_arcsec                  Median distance from the orbit
+    7  F2      arcsec  largest_distance_arcsec                 Largest distance
+    8  A3      ---     year_not_in_this_entry                  yes: this entry has no position of its own from that year
+    9  I       ---     positions_from_exposures_in_this_entry  How many of the positions come from exposures behind my own positions of the same object
+   10  A1      ---     program_code                            Program code of the observers in that file (1)
+   11  A       ---     used_for                                What the tracklet was used for. None is in an orbit
+----------------------------------------------------------------------------------------------------------------
+Note (1): Blank: none. The list of the Minor Planet Center (https://minorplanetcenter.net/iau/lists/ProgramCodes.txt, read on January 1,
+    2027) names Scott Sheppard for 5 at T09, 7 at 269 and . at 807. It has no entry for 568.
+================================================================================================================
+images.csv: the exposures behind the positions                                               559 rows, 16 columns
+----------------------------------------------------------------------------------------------------------------
+Col  Format  Units   Label                     Explanation
+----------------------------------------------------------------------------------------------------------------
+  1  A6      ---     label                     Name of the object and letter of the night, as trkSub
+  2  I1      ---     position_of_the_night     1 or 2: which of the two positions of that night
+  3  A3      ---     station                   Observatory code
+  4  A       ---     telescope                 Telescope and camera
+  5  A       ---     image_in_the_archive      File name: NOIRLab Astro Data Archive (c4d_...) or Canadian Astronomy Data
+                                               Centre (...p, SUPA...p)
+  6  I2      ---     extension                 Extension of the FITS file; the main header is 0
+  7  A       ---     ccd_name                  Name of the detector in the file; blank if the file has none
+  8  A24     ---     mid_exposure_utc          Middle of the exposure, UTC
+  9  F3      s       exposure_s                Exposure time; zeros at the end are left out
+ 10  A       ---     filter                    Filter
+ 11  A       ---     program                   Number of the observing program
+ 12  F1      pix     x_pixel                   Place of the object on the detector, first axis of the file (1)
+ 13  F1      pix     y_pixel                   The same, second axis (1)
+ 14  F6      deg     ra_deg_j2000              Right ascension of the object in this exposure, ICRF (J2000) (2)
+ 15  F6      deg     dec_deg_j2000             Declination of the object in this exposure (2)
+ 16  A3      ---     position_is_given_for_this_exposure   yes: the position file gives time and place for this exposure
+----------------------------------------------------------------------------------------------------------------
+Note (1): The center of the first pixel is 1.0.
+Note (2): In rows with yes the measured position; in the others the same position moved along the path of the object to
+    the time of that exposure, not a measurement of its own.
+================================================================================================================
+chart.csv: the test with one season left out                                                 166 rows, 6 columns
+----------------------------------------------------------------------------------------------------------------
+Col  Format  Units   Label              Explanation
+----------------------------------------------------------------------------------------------------------------
+  1  A6      ---     position           Name of the object and letter of the night, as trkSub
+  2  A16     ---     time_utc           Time of the position, UTC, cut to the minute
+  3  F3      arcsec  expected_arcsec    Distance to expect from the errors: root of the sum of four variances, those of the
+                                        place calculated from the other seasons and of the measured position, each in
+                                        both coordinates
+  4  F3      arcsec  distance_arcsec    Distance found: the position against the orbit from the other seasons
+  5  F3      arcsec  as_expected        The same as expected_arcsec (a line in the chart)
+  6  F3      arcsec  twice_as_far       Twice expected_arcsec (a line in the chart)
+----------------------------------------------------------------------------------------------------------------
+Note: A season is a set of nights without a gap of more than 120 days.
+================================================================================================================
+published.csv: the candidates that others published, compared with the orbits, 17 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                    Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                   Name of the object
+    2  A       ---     public_name              Name that the others gave
+    3  I       ---     positions                Number of their positions
+    4  A       ---     years                    Years of their positions
+    5  F2      arcsec  median_distance_arcsec   Median distance from my orbit
+    6  F2      arcsec  largest_distance_arcsec  Largest distance
+    7  I       ---     more_than_3_arcsec_off   How many are more than 3 arcsec away (all from February 12, 2003)
+    8  A       ---     stations                 Observatory codes
+    9  A       ---     years_in_this_entry      Years of my positions
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+covariances.csv: covariances of x to vz in orbits.csv, 12 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                  Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                 Name of the object
+    2  F2      d       epoch_jd_tdb           Same moment as in orbits.csv
+ 3-23  E9      au, au/d cov_x_x ... cov_vz_vz  One triangle of the 6 x 6 matrix, row by row; products of the units of the two numbers
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+mean_orbits.csv: averages over 1950 to 2090, 119 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label              Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A       ---     kind               Known moon (JPL) or candidate of this entry
+    2  A       ---     name               Name
+    3  F2      10+6km  mean_a_million_km  Average semi-major axis (half the long axis)
+    4  F3      ---     mean_e             Average eccentricity
+    5  F1      deg     mean_i_deg         Average inclination to the ecliptic J2000
+    6  A       ---     group              Group by the rule at the top of mean_orbits.py; none: outside all groups
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+groups_chart.csv: the chart of the page: the 104 backward (retrograde) moons of mean_orbits.csv
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label              Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A       ---     kind               As in mean_orbits.csv
+    2  A       ---     name               Name
+    3  F2      10+6km  mean_a_million_km  Average semi-major axis
+    4  F1      deg     mean_i_deg         Average inclination to the ecliptic J2000
+    5  A       ---     group              Group
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+ephemeris_2027.csv: where to look, every five days from January 5 to May 30, 2027, 360 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                                  Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                                 Name of the object
+    2  A10     ---     date_utc                               Date, 0 h UTC
+  3-4  F5      deg     ra_deg, dec_deg                        Right ascension and declination, J2000, from the center of the Earth
+  5-6  F2      arcsec  error_long_arcsec, error_short_arcsec  Long and short half axis of the error ellipse, 1 sigma
+    7  I       deg     error_angle_deg                        Direction of the long axis, from north through east
+  8-9  F3      "/min   motion_east, motion_north              Motion on the sky, east (times cos dec) and north
+   10  F1      mag     mag_r                                  Brightness in r to expect, good to a few tenths
+   11  I       arcmin  from_jupiter_arcmin                    Distance from Jupiter on the sky
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+horizons.csv: the orbits in the form that JPL Horizons takes, 12 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label           Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object          Name of the object
+    2  F2      d       EPOCH           Moment of the orbit, TDB, as in orbits.csv
+    3  F       ---     EC              Eccentricity of the orbit around the Sun
+    4  F       au      QR              Its nearest distance from the Sun
+    5  F       d       TP              Day of the nearest distance, TDB
+  6-8  F       deg     OM, W, IN       Node, argument of the nearest point, inclination; ecliptic J2000
+    9  A       ---     ephemeris_2027  Address that opens Horizons with the positions of 2027
+----------------------------------------------------------------------------------------------------------------
+Note: An object near Jupiter has an orbit around the Sun at any one moment, too. Horizons takes it from there with the pull of all
+    planets, so the path bends around Jupiter.
+================================================================================================================
+horizons_distances.csv: my 166 positions against the paths that Horizons calculated from horizons.csv
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                      Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A6      ---     label                      Name of the object and letter of the night, as trkSub
+    2  A3      ---     station                    Observatory code
+    3  A24     ---     time_utc                   Time of the position, UTC
+  4-5  F2      arcsec  east_arcsec, north_arcsec  Position minus path, east and north
+----------------------------------------------------------------------------------------------------------------
+Note: Horizons takes Jupiter as a point, without its flattening and its moons. That costs up to 0.5 arcsec at the times of my positions; the rest of
+    a distance is my measuring error.
+================================================================================================================
+left_out_seasons.csv: one season left out and searched for, 60 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                            Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                           Name of the object
+  2-3  A10     ---     first_night_utc, last_night_utc  First and last night of the season, UTC
+    4  I       ---     nights                           Number of nights with positions
+    5  A10     ---     night_not_searched_utc           Night among them that the search left out (a stationary source covers the place, or only two images)
+    6  F2      arcsec  place_known_to_arcsec            Error of the place that the other seasons give, 1 sigma, long axis; blank: over 99
+    7  F2      arcsec  farthest_path_arcsec             How far the farthest path searched lies from my positions; under 1: the test could not fail
+    8  F3      ---     random_path_passes               Share of the searched paths within 1 arcsec of my positions: the chance that a random one passes
+    9  F2      arcsec  path_distance_arcsec             How far the strongest path lies from my positions, on its worst night
+   10  I       ---     as_strong_of_20000               How many of 20,000 overlapping searches at displaced places find something as strong
+   11  A       ---     result                           found: within 1 arcsec; not found; not tested, with the reason
+   12  A       ---     remark                           Remark
+----------------------------------------------------------------------------------------------------------------
+Note: The rule of the search was written down before the first run; the limit of 1 arcsec and the split into tests that could and
+    could not fail came on January 1, 2027, when the results were known. season_paths.py calculates columns 6 to 8 again.
+    A season is a set of nights without a gap of more than 120 days. The search covers every path within twice the error that the other
+    seasons give, all nights of the season moving together; stationary sources are masked.
+    Where another orbit would also fit (EMv40, EMv41, EMv64), the search follows the orbit in orbits.csv.
+================================================================================================================
+tracklet_positions.csv: the 67 single positions behind tracklets.csv
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                      Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                     Name of the object in this entry
+    2  A7      ---     tracklet                   Label in the Minor Planet Center's file
+    3  A3      ---     station                    Observatory code
+    4  A24     ---     time_utc                   Time, UTC
+  5-6  F7      deg     ra_deg, dec_deg            Right ascension and declination, J2000, as in that file
+  7-8  F1      mag     mag, band                  Brightness and its band, as in that file; blank: not given
+ 9-10  F3      arcsec  east_arcsec, north_arcsec  Distance from my orbit, position minus orbit, east and north
+   11  F2      yr      years_after                Time after my last position of the same object
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+unused_nights.csv: light at the calculated place, 151 cases of an object on a night that is not in its orbit
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                  Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                 Name of the object
+    2  A10     ---     night_utc              Night, UTC
+    3  I       ---     images                 Images added up
+    4  I       s       exposure_s             Exposure of all together
+    5  F2      ---     signal_found           Light found there, divided by its noise
+    6  F2      ---     signal_expected        The same as expected from mag_r
+    7  F2      arcsec  place_known_to_arcsec  Error of the calculated place
+    8  I       d       days_to_orbit_night    Days to the nearest night that the orbit of this object uses; over 120: another season
+    9  A3      ---     helped_to_find         yes: I had first seen the object in images of this night, so its light here proves nothing
+----------------------------------------------------------------------------------------------------------------
+Note: Here the place comes from my positions and the sightings in tracklets.csv together. To add up the
+    nights of an object: sum of found x expected, divided by the root of the sum of expected x expected.
+================================================================================================================
+nights_left_out.csv: nights on which I measured an object and did not use it, 95 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                             Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object                            Name of the object
+    2  A10     ---     night_utc                         Night, UTC; if it runs over midnight, the date on which it ends
+  3-4  F1      ---     signal_1, signal_2                Light divided by noise of the two positions; blank: not measured
+  5-6  F1      ---     signal_at_place, signal_expected  The same for the whole night, exactly at the calculated place, and as expected from the brightness
+    7  A       ---     reason                            Main reason
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+flags.csv: three positions that are less certain than their rows say
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                 Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A6      ---     label                 Name of the object and letter of the night
+    2  A24     ---     time_utc              Time, UTC
+    3  A3      ---     station               Observatory code
+    4  F3      arcsec  error_in_file_arcsec  Error in the position file
+    5  F2      arcsec  better_error_arcsec   Better error; blank: not known
+    6  A       ---     notes                 Code of the Minor Planet Center: I involved with star, N near edge, P uncertain
+    7  A       ---     reason                Reason
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+known_objects.csv: 15 known asteroids measured the same way, 30 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label                      Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A       ---     asteroid                   Number of the asteroid
+    2  A3      ---     station                    Observatory code
+    3  A24     ---     time_utc                   Middle of the exposure, UTC
+    4  A       ---     image                      Image in the archive
+    5  A       ---     band                       Filter
+    6  I       s       exposure_s                 Exposure time
+    7  F1      mag     mag_r                      Brightness in r
+    8  I       ---     snr                        Signal divided by noise
+    9  F3      arcsec  error_arcsec               Error of the position
+10-11  F3      arcsec  east_arcsec, north_arcsec  Measured minus JPL's position, east and north
+   12  F3      arcsec  distance_arcsec            Distance between the two
+   13  A3      ---     used                       yes or no
+   14  A       ---     reason_if_not              Reason, if not used
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+known_moons.csv: the 107 known outer moons of Jupiter, from JPL Horizons, 107 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label         Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A       ---     name          Name
+    2  F2      d       epoch_jd_tdb  Moment, Julian date, TDB
+  3-5  F       au      x, y, z       Place at that moment, ICRF axes, from the center of mass of the Jupiter system
+  6-8  F       au/d    vx, vy, vz    Speed, same axes
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
+start.csv: rough starting points for the fits, 12 rows
+----------------------------------------------------------------------------------------------------------------
+ Col   Format  Units   Label         Explanation
+----------------------------------------------------------------------------------------------------------------
+    1  A5      ---     object        Name of the object
+    2  F2      d       epoch_jd_tdb  Moment, Julian date, TDB
+  3-5  F       au      x, y, z       Place, as in known_moons.csv
+  6-8  F       au/d    vx, vy, vz    Speed, same axes
+----------------------------------------------------------------------------------------------------------------
+================================================================================================================
