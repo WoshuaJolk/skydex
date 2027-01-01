@@ -1,0 +1,426 @@
+### summary_numbers.txt
+primary rows: 10804 secondary rows: 13384
+files=18 rows=15938
+
+pooled primary slopes (b_lnfwhm per mag):
+ 1026 F146: n=10804 b_lnfwhm=-0.18025 +- 0.00081 | b_lnsemi=-0.18056 b_sharp=-0.00035 b_ell=-0.00057 b_lnaper01ratio=+0.00108 detmed_b_lnfwhm=-0.18054 detnegfrac=1.00
+
+amplitudes A (mag17-18 minus mag20-21 median rel ln):
+ 1026 F146: A_lnfwhm=+0.5338 A_lnsemi=+0.5456 n_bright=1365 n_faint=4224
+
+detection (frozen rule):
+ 1026 F146: BF_SIGNAL=True b=-0.18025 sd=0.00177 p99=0.00471 b_spatial=-0.18023 halves=-0.18054/-0.17996
+BF_SIGNAL groups: 1 of 1
+primary rows per detector: 1:611, 2:578, 3:583, 4:659, 5:619, 6:586, 7:620, 8:632, 9:604, 10:687, 11:547, 12:574, 13:616, 14:539, 15:576, 16:615, 17:600, 18:558
+image_flags bits >0.5% of primary: b1=0.197, b2=0.999, b4=0.018, b11=0.163, b12=0.391, b19=0.025, b30=0.238
+OTHER_BAD_PIXEL (bit30) fraction: 0.2382
+
+### slopes_pooled.csv
+sample,prog,filt,n,b_lnfwhm,se_lnfwhm,b_lnsemi,se_lnsemi,b_lnseminor,se_lnseminor,b_sharpness,se_sharpness,b_ellipticity,se_ellipticity,b_lnaper01ratio,se_lnaper01ratio,b_e1p,se_e1p,b_e2p,se_e2p,detmed_b_lnfwhm,detq25_b_lnfwhm,detq75_b_lnfwhm,detnegfrac_b_lnfwhm,detmed_b_lnsemi,detq25_b_lnsemi,detq75_b_lnsemi,detnegfrac_b_lnsemi,detmed_b_lnseminor,detq25_b_lnseminor,detq75_b_lnseminor,detnegfrac_b_lnseminor,detmed_b_sharpness,detq25_b_sharpness,detq75_b_sharpness,detnegfrac_b_sharpness,detmed_b_ellipticity,detq25_b_ellipticity,detq75_b_ellipticity,detnegfrac_b_ellipticity,detmed_b_lnaper01ratio,detq25_b_lnaper01ratio,detq75_b_lnaper01ratio,detnegfrac_b_lnaper01ratio,detmed_b_e1p,detq25_b_e1p,detq75_b_e1p,detnegfrac_b_e1p,detmed_b_e2p,detq25_b_e2p,detq75_b_e2p,detnegfrac_b_e2p
+primary_Sn50_mag21,1026,F146,10804,-0.1802499283063271,0.0008134403085213859,-0.18056181969068294,0.0010501874793473656,-0.18040921975655302,0.00056347517063385,-0.0003488742564147169,0.0010620329210069297,-0.0005715545722785456,0.0006295436203531931,0.001083379829202161,0.0006787406930284332,0.005403032273164569,0.0005831039809311153,-0.0005575584032948168,0.000625466224306531,-0.1805443291719791,-0.18568803720437782,-0.175598682465543,1.0,-0.18044489308146527,-0.18602847853823654,-0.17584856676821498,1.0,-0.18232173958720327,-0.1836803313368606,-0.17580043815790974,1.0,-0.0016594136634132902,-0.003787672686592529,0.003009092210254088,0.6111111111111112,-5.472105778810989e-05,-0.0033867775989894367,0.0019524752995756555,0.5,0.0017596305110521516,-0.0004078195856352596,0.002959391364126828,0.3333333333333333,0.004743407667707297,0.002977385031771697,0.007553638926157413,0.05555555555555555,-0.0013227085218573075,-0.003544933366044073,0.00328173841584644,0.6111111111111112
+secondary_Sn20_mag21.5,1026,F146,13384,-0.170636506586755,0.0006657297284027711,-0.17105303978119915,0.0008617417738082731,-0.17059161284859412,0.0004576562237386854,0.0009357218080186523,0.0008596923661455105,-0.0007895133611462042,0.0005156284442813471,0.0022365457842120537,0.0006703135126830084,0.005190810729232066,0.0004745579459096716,-0.00044769370417893227,0.000510499723087533,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+
+### slopes_per_detector.csv
+prog,filt,det,n,b_lnfwhm,se_lnfwhm,b_lnsemi,se_lnsemi,b_lnseminor,se_lnseminor,b_sharpness,se_sharpness,b_ellipticity,se_ellipticity,b_lnaper01ratio,se_lnaper01ratio,b_e1p,se_e1p,b_e2p,se_e2p
+1026,F146,1,611,-0.180287671144394,0.0032832625245910467,-0.17944334296026185,0.00438881035417035,-0.18226518936610744,0.00216034737798779,0.0028805779155274595,0.004839342285874279,0.001830310906486877,0.0028244571537853432,-0.0019221607072268073,0.002188191118066142,0.0024258493655764713,0.0025832260568737658,-0.0013742388917172014,0.002660278707800798
+1026,F146,2,578,-0.18284338562457314,0.0029839713536433483,-0.18247420063097883,0.003811102058780948,-0.18347715667551573,0.0021997668197169047,0.003653110303432866,0.003832674836534587,0.0007514509066769554,0.002288975485875046,0.002014783178917514,0.0017917727945733662,0.0037330617846440127,0.002104979011380524,-0.0029742734397498714,0.0023568933905187984
+1026,F146,3,583,-0.1846728406835626,0.003439079384659862,-0.1859347532876034,0.004541563816414549,-0.18374805622397555,0.0021876071227821766,0.012006620902799183,0.004540959067544015,-0.002479682958670608,0.0027949818251138147,0.003672988318999441,0.0018574732237830514,0.013013401820406853,0.0028082837675580713,-0.0013504521752193792,0.0024802002204899363
+1026,F146,4,659,-0.1758069461146704,0.0028816208026415453,-0.17492087230099432,0.0037166517296950002,-0.1779504702028688,0.0021176416746664165,-0.00770537456061481,0.004139982184028294,0.001914486916137007,0.002269819887630041,0.0018824635946136693,0.0035987093120414533,0.0032398141435069144,0.002217969875561528,0.010452997357239275,0.0021849116769493077
+1026,F146,5,619,-0.18232446336583943,0.0033823717977651325,-0.18144644320266867,0.004448302153188076,-0.1847560056756323,0.0020854453127142386,-0.0059260752411335145,0.004822448542361394,0.001962940561697053,0.00273880506112454,-0.00046647404676701504,0.0021675605539961795,0.006658847230708809,0.0022057073632685063,0.0011651641838117772,0.0027682211136227024
+1026,F146,6,586,-0.17827141909333483,0.0032367525885301377,-0.17581041698291094,0.004167685998482413,-0.18276931009691041,0.0024009199223415027,-0.003743035890635856,0.004695493896730028,0.005153651478330001,0.002571171906427359,-0.001265183015850364,0.002352242085598012,0.004616874871321386,0.002604289835327339,0.0039872631598579945,0.002540739362215242
+1026,F146,7,620,-0.17267722183781256,0.003770300268942535,-0.17455072752986758,0.004708252069055591,-0.1719022801724699,0.002884791172470439,-0.003974980546163963,0.004593661694121412,-0.003582782582327446,0.0027196653348537216,-0.007097415152553267,0.0034798607806479525,-0.0011585349297757992,0.002718486299694845,0.01615702597512474,0.0026287499509319782
+1026,F146,8,632,-0.1733614891554045,0.0035632322300233224,-0.17626635073356234,0.004542059212992214,-0.17029116979648223,0.0025160375402678847,0.004169441460330473,0.003682180055130625,-0.005806968327984444,0.002605305387058363,0.002866224866921373,0.0019717015494697255,0.004084387528369618,0.0025410517836172487,0.011384973660268074,0.0025873373915634226
+1026,F146,9,604,-0.17058538170433854,0.0032985320198990276,-0.1719793277014117,0.004297756031564164,-0.16912113223727757,0.002149962117748807,-0.0035467217017655104,0.0048107725618762006,-0.0027987626489754083,0.0025806912385770765,0.0011954017131264576,0.0021565718760184,0.006356771707534258,0.002565206859459073,0.00928553528586494,0.0024621389088437654
+1026,F146,10,687,-0.1870201939470318,0.003107512346173576,-0.18605972028844758,0.004081300773911801,-0.18827299816356988,0.0020188039198654403,-0.00043970566444466084,0.004505763858613149,0.001921079513211463,0.002468590524610741,-0.0024964623813539593,0.002410130755034486,0.008475249824380084,0.0022891362370983767,-0.0011451947249692834,0.0023942664324605426
+1026,F146,11,547,-0.1862372869883497,0.0040006683149883876,-0.18843517644125468,0.005032963543858675,-0.1816739322106993,0.0027758702210352914,-0.0038025516185780867,0.005251062435529176,-0.0047304530340843065,0.0028424133904638845,0.002026229687405241,0.002588928109784758,0.007812217672353591,0.0024577777971716047,-0.0012949648684952356,0.002733125829847707
+1026,F146,12,574,-0.19184579968520288,0.0037598644718090683,-0.19322708284141898,0.0049176480257332785,-0.19059561283351106,0.0023700048218660906,-0.004126590889083854,0.0035240397518558034,-0.0027525773365357077,0.002893829472839122,0.004599038989253871,0.004326946231731086,0.008169377980383766,0.002483641995844527,-0.0035990078016182913,0.002778805156094668
+1026,F146,13,616,-0.18038765575164886,0.003600682376959288,-0.1787267953262415,0.004765333521269466,-0.1827136131318853,0.0022461181949575333,0.0016310174845205767,0.004981612357976935,0.003388334969361056,0.002959654204347647,0.0010161237186407835,0.003108853869407822,0.002075039362809043,0.002606909364179699,-0.014257524126715456,0.0029991552317281465
+1026,F146,14,539,-0.18817514852298872,0.003525000596734067,-0.18673637382140362,0.0045916463964825165,-0.19112938016668482,0.002404178933143978,-0.0023122429846874236,0.005136807679548275,0.003064353154304889,0.002751943828127921,0.001636797427490634,0.0035719743863865372,0.002889908661193291,0.002566895972891065,-0.004936898317098837,0.0026730940611211173
+1026,F146,15,576,-0.18602643604464958,0.003405463817893638,-0.18861578631097992,0.004341379355502389,-0.18237828980829907,0.0026304424546118874,0.005675423058020318,0.0040822083836542815,-0.005314288167397638,0.0027007821157877935,-0.0002318562022399932,0.0031938264499496685,0.01096799369978839,0.0023046978245751817,9.760229616636668e-05,0.0028354096276457497
+1026,F146,16,615,-0.1755292612491672,0.0033002362055072785,-0.17596301612412701,0.004231422339929768,-0.1752605848870917,0.0024569355109427863,0.0030519303084962975,0.004716933905122447,-0.0008608930222531752,0.002557613669229468,0.002990446863195313,0.0032611375574975454,0.006777902687568876,0.002309685166207249,-0.018484951603186958,0.002646692290088046
+1026,F146,17,600,-0.1807010025923093,0.0035999603198475466,-0.18349427839290933,0.004685213151151532,-0.17741999797036384,0.002332618276618995,-0.001749137794628676,0.004822064716471738,-0.005643417276848136,0.002794105378420879,0.006281348363983216,0.002311145320444161,0.004869940464093208,0.002620078609897408,-0.01193223325864896,0.0027524068435194685
+1026,F146,18,558,-0.16587997598742119,0.003969724684461907,-0.16436240328298923,0.004945932627027894,-0.16939150454218485,0.002938391319986942,-0.0015696895321979044,0.0035450059921524387,0.003272366151821809,0.002677793793787331,0.0035270743040220006,0.004041401993387397,0.001215514893042197,0.002427912259734854,-0.003382710059321419,0.0029512532438184798
+
+### amplitudes.csv
+prog,filt,A_lnfwhm,A_lnsemi,n_bright,n_faint
+1026,F146,0.5338401681738855,0.5455793192353269,1365,4224
+
+### detection.csv
+prog,filt,b_lnfwhm,scramble_sd,scramble_p99,b_spatial,b_half0,b_half1,pass_scramble,pass_spatial,pass_halves,BF_SIGNAL
+1026,F146,-0.1802499283063271,0.0017675473038246475,0.0047124920079355745,-0.18023006660513208,-0.18053626107903006,-0.17996385343300764,True,True,True,True
+
+### controls.csv
+control,prog,filt,stat,value
+C1_scramble,1026,F146,scramble_sd_b_lnfwhm,0.0017675473038246475
+C1_scramble,1026,F146,scramble_absb_p99,0.0047124920079355745
+C1_scramble,1026,F146,scramble_absb_p999,0.00562846651982416
+C1_real,1026,F146,pooled_b_lnfwhm,-0.1802499283063271
+C1_real,1026,F146,ratio_absb_over_sd,101.9774282228823
+C2_half0,1026,F146,b_lnfwhm,-0.18053626107903006
+C2_half0,1026,F146,se_lnfwhm,0.0011212936378956636
+C2_half0,1026,F146,n,5358.0
+C2_half1,1026,F146,b_lnfwhm,-0.17996385343300764
+C2_half1,1026,F146,se_lnfwhm,0.0011784569604820535
+C2_half1,1026,F146,n,5446.0
+C3_spatial_demean,1026,F146,b_lnfwhm,-0.18023006660513208
+C3_spatial_demean,1026,F146,se_lnfwhm,0.0008112981919059914
+C4_mag17_19,1026,F146,b_lnfwhm,-0.18866560687343154
+C4_mag17_19,1026,F146,se_lnfwhm,0.0010627997175910763
+C4_mag17_19,1026,F146,n,3430.0
+C4_mag19_21,1026,F146,b_lnfwhm,-0.16850710088756662
+C4_mag19_21,1026,F146,se_lnfwhm,0.001247961235543556
+C4_mag19_21,1026,F146,n,7374.0
+C5_planted,1026,F146,recovery_b_lnfwhm_minus_real,-0.019999999999999962
+C5_planted,1026,F146,recovery_b_ellipticity_minus_real,0.01
+C6_seeing,1026,F146,pearson_r_b_vs_faintfwhm,
+C6_seeing,1026,F146,n_exp,1.0
+
+### slopes_subrange.csv
+control,prog,filt,stat,value
+C4_mag17_19,1026,F146,b_lnfwhm,-0.18866560687343154
+C4_mag17_19,1026,F146,se_lnfwhm,0.0010627997175910763
+C4_mag17_19,1026,F146,n,3430.0
+C4_mag19_21,1026,F146,b_lnfwhm,-0.16850710088756662
+C4_mag19_21,1026,F146,se_lnfwhm,0.001247961235543556
+C4_mag19_21,1026,F146,n,7374.0
+
+### pixel_summary.csv
+prog,exp,filt,n_stars,slope_lnR_per_mag,spearman_lnR_lnfwhm,spearman_p,med_R,med_peak
+1026,r0102601001001001001_0001,F146,0,,,,,
+
+### pixel_counts.csv
+prog,exp,filt,det,n_catalogue,n_finite_stamp,n_dq_excluded,n_kept
+1026,r0102601001001001001_0001,F146,1,298,298,298,0
+1026,r0102601001001001001_0001,F146,9,310,310,310,0
+1026,r0102601001001001001_0001,F146,18,281,281,281,0
+
+### audit.json
+{
+ "bucket_1026_L4": {
+  "n_cat_keys": 396,
+  "filt_cat_counts": {
+   "f146": 198
+  },
+  "exposure_ids_by_filt": {
+   "f146": [
+    "r0102601001001001001_0001"
+   ]
+  },
+  "f146_detectors_by_exp": {
+   "r0102601001001001001_0001": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  "f146_keys": {
+   "r0102601001001001001_0001": {
+    "1": "roman/public/1026/L4/r0102601001001001001_0001_wfi01_f146_cat.parquet",
+    "2": "roman/public/1026/L4/r0102601001001001001_0001_wfi02_f146_cat.parquet",
+    "3": "roman/public/1026/L4/r0102601001001001001_0001_wfi03_f146_cat.parquet",
+    "4": "roman/public/1026/L4/r0102601001001001001_0001_wfi04_f146_cat.parquet",
+    "5": "roman/public/1026/L4/r0102601001001001001_0001_wfi05_f146_cat.parquet",
+    "6": "roman/public/1026/L4/r0102601001001001001_0001_wfi06_f146_cat.parquet",
+    "7": "roman/public/1026/L4/r0102601001001001001_0001_wfi07_f146_cat.parquet",
+    "8": "roman/public/1026/L4/r0102601001001001001_0001_wfi08_f146_cat.parquet",
+    "9": "roman/public/1026/L4/r0102601001001001001_0001_wfi09_f146_cat.parquet",
+    "10": "roman/public/1026/L4/r0102601001001001001_0001_wfi10_f146_cat.parquet",
+    "11": "roman/public/1026/L4/r0102601001001001001_0001_wfi11_f146_cat.parquet",
+    "12": "roman/public/1026/L4/r0102601001001001001_0001_wfi12_f146_cat.parquet",
+    "13": "roman/public/1026/L4/r0102601001001001001_0001_wfi13_f146_cat.parquet",
+    "14": "roman/public/1026/L4/r0102601001001001001_0001_wfi14_f146_cat.parquet",
+    "15": "roman/public/1026/L4/r0102601001001001001_0001_wfi15_f146_cat.parquet",
+    "16": "roman/public/1026/L4/r0102601001001001001_0001_wfi16_f146_cat.parquet",
+    "17": "roman/public/1026/L4/r0102601001001001001_0001_wfi17_f146_cat.parquet",
+    "18": "roman/public/1026/L4/r0102601001001001001_0001_wfi18_f146_cat.parquet"
+   }
+  }
+ },
+ "exposures_1026_csv": {
+  "n": 1,
+  "by_filt": {
+   "F146": 1
+  },
+  "columns": [
+   "exp",
+   "filt",
+   "mjd_mid",
+   "start",
+   "exptime",
+   "ma",
+   "ra_ref",
+   "dec_ref",
+   "roll_ref",
+   "target_ra",
+   "target_dec",
+   "dither",
+   "quality"
+  ]
+ }
+}
+### inventory.json
+{
+ "exposure": "r0102601001001001001_0001",
+ "filt": "F146",
+ "detectors": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "header_first_file": {
+  "roman.meta.exposure.start_time": "2026-10-23T04:04:00.853",
+  "roman.meta.exposure.end_time": "2026-10-23T04:05:45.215",
+  "roman.meta.exposure.exposure_time": "101.19905",
+  "roman.meta.visit.nexposures": "1",
+  "roman.meta.program.title": "CAR-174: Dark Attenuation",
+  "roman.meta.pointing.target_ra": "282.25000004483144",
+  "roman.meta.pointing.target_dec": "38.33333510364032",
+  "roman.meta.instrument.optical_element": "F146"
+ },
+ "slim_row_counts_raw_total": {
+  "1": 9469,
+  "2": 8917,
+  "3": 8817,
+  "4": 9145,
+  "5": 8926,
+  "6": 9379,
+  "7": 9466,
+  "8": 8480,
+  "9": 8462,
+  "10": 9570,
+  "11": 8699,
+  "12": 8731,
+  "13": 9159,
+  "14": 8611,
+  "15": 8506,
+  "16": 8645,
+  "17": 9060,
+  "18": 8753
+ },
+ "audit_file": "audit.json"
+}
+### RULES.md
+# RULES — muse_1026bf: brighter-fatter (flux-dependent PSF) catalogue measurement, program 1026 single exposure
+Frozen 2026-12-14 (kurn clock), BEFORE any 1026 shape-vs-flux statistic for
+this task was computed. Seen before freezing: AGENTS_COMMON.md and
+PLAN_BACKGROUND.md (kurn copies, 2026-12-14), progress-muse.md tail (kurn,
+wave-33 launch line for 1026bf), the muse_bfdeepfields RULES/code/entry/
+HANDOFF (the frozen method mirrored here: deep fields 1049/1062/1084,
+wave-31), the sibling muse_1026psfspatial RULES/HANDOFF and
+muse_1026skyflat scoped-stop audit (single-exposure 1026 structure), and
+01_audit.py counts only (bucket listing counts, exposure-id and detector
+inventories, exposures_1026.csv row count; no shape-vs-magnitude statistic
+of any kind). Any later change = dated amendment stating what had been
+seen. No thresholds change after unblinding.
+
+## Novelty / dedup (checked 2026-12-14 before freezing; stop-and-report if wrong)
+- Own folders code/muse_1026bf/, work/muse_1026bf/, skydex/muse_1026bf/ were
+  absent before this task (verified on kurn and in the synced tree).
+  Skydex folder listing shows brighter-fatter entries only for other
+  programs (muse_bfdeepfields 1049/1062/1084; per-program muse_kepbf,
+  muse_bulgebf, muse_m13bf, muse_lmcbf, muse_eclipticbf, muse_1061bf,
+  muse_1043bf). No 1026 brighter-fatter product exists on disk. Dedup scope
+  of this task is 1026 only. Proceeding; STOP-and-report was NOT triggered.
+- muse_1026psfspatial measures SPATIAL variation of PSF size/shape across
+  the 18 detectors of the single 1026 exposure at fixed star sample. This
+  task measures the FLUX-dependent observable: how catalogue PSF size/shape
+  change with star magnitude within the same detector of that exposure.
+  Distinct observable; the known spatial variation is a confounder here and
+  is controlled explicitly (C3 spatial demeaning).
+- The sibling muse_1026skyflat scoped stop and muse_1026varnative audit
+  establish the single-exposure structure used below; neither measured a
+  flux slope.
+
+## Audit verdict on the design (from 01_audit.py, counts only)
+- Bucket listing for 1026/L4: exactly one per-detector F146 exposure id,
+  r0102601001001001001_0001, with detector files for detectors 1..18
+  (198 F146 cat keys in total including sky-cell resamplings of the same
+  exposure, which are not independent epochs and are not used).
+  exposures_1026.csv: 1 row, F146. Sibling audits agree: one 101.19905 s
+  F146 exposure, 2026-10-23, target (282.25, +38.33334).
+- DEFENSIBLE as cross-sectional: per-detector catalogue slopes of size vs
+  magnitude across stars of different brightness within the one exposure
+  are measurable exactly as in the deep-field method, with detector as the
+  demeaning cell. Scramble, spatial-demeaning, subrange, planted and
+  within-exposure split-half controls are all feasible within the epoch.
+- NOT FEASIBLE and therefore not attempted or claimed: epoch replication,
+  exposure split halves, and any seeing-interaction control (C6). With
+  n_exp=1 these are undefined, not null results. The split-half control
+  below is a random row split within the exposure and is labelled as such
+  everywhere; it is weaker than the deep-field exposure split. If the
+  frozen gate had failed on these controls the entry would have been a
+  scoped-stop limits draft with the audit evidence; no such failure is
+  anticipated by construction, and no gate is fabricated either way —
+  the measured values decide.
+
+## Resource / load gate (brief, binding)
+kurn only, NO Mac compute (scripts authored in the synced tree, copied to
+kurn, every execution on kurn; only reading/viewing of copied figures and
+text outputs on the Mac). 1 computing worker. Gates: wait while 1-min
+load >= 40; never start >= 48 (gated_run.py re-checks before every step).
+nice -n 19 ionice -c3; OMP/OPENBLAS/MKL/NUMEXPR threads=1 in os.environ
+before numpy import and in the shell. Own folders only (above). No
+git/PRs/publishing. Other agents' files are read-only inputs, never
+edited. L4 downloads only for the 18 catalogues of the single exposure
+(slimmed, raw deleted); L2 downloads only for the frozen pixel subset P1
+(deleted after use).
+
+## Inputs (frozen)
+- The 18 per-detector F146 L4 catalogues of r0102601001001001001_0001 from
+  the public bucket (keys recorded in audit.json), fetched and slimmed by
+  02_fetch.py into work/muse_1026bf/cat_slim/. Slim keeps psf_flux>0 rows
+  with AB mag 17.0-21.5 and columns: x_psf, y_psf, ra_psf, dec_psf,
+  psf_flux, psf_flux_err, ellipticity, orientation_sky, orientation_pix,
+  semimajor, semiminor, fwhm, sharpness, nn_distance, is_extended,
+  aper01_flux, image_flags, warning_flags, psf_flags, plus mag/prog/exp/
+  filt/det.
+- Slim window truncates at mag 17.0: the bright end where brighter-fatter
+  is strongest (and saturation begins) is NOT in the slim. All results are
+  stated for mag 17-21 only; no extrapolation to brighter stars.
+
+## Sample (frozen; identical to bfdeepfields)
+mag = 31.4 - 2.5*log10(psf_flux), psf_flux>0. Primary iff ALL:
+- 17.0 <= mag <= 21.0 and psf_flux/psf_flux_err > 50 (S/N>50)
+- nn_distance > 1.0 arcsec; is_extended == False
+- 20 <= x_psf <= 4060 and 20 <= y_psf <= 4060
+- fwhm, semimajor, semiminor finite and > 0
+No image/warning/psf flag cuts; flag-bit fractions for primary rows are
+reported. Secondary sensitivity sample (pooled slope only, reported beside
+primary, never substituted): S/N>20, 17.0<=mag<=21.5, same other cuts.
+
+## Estimators (frozen; single-exposure adaptation)
+Cell = detector (prog/filt/exp constant). Per row observables: ln fwhm
+(primary), ln semimajor, ln semiminor, sharpness (raw), ellipticity (raw),
+ln(aper01_flux/psf_flux) (aper01_flux>0, psf_flux>0 rows), e1p/e2p
+(detector-frame ellipticity components from ellipticity/orientation_pix).
+Slope: demean mag and observable by detector mean, then
+b = sum(mag_dm*y_dm)/sum(mag_dm^2), analytic SE from OLS residuals on the
+demeaned rows. Units: per magnitude. Brighter-fatter predicts
+b(ln fwhm) < 0, b(ln semi) < 0, b(sharpness) > 0, b(ln aper01ratio) < 0;
+ellipticity/e1p/e2p slopes ~ 0 for an isotropic effect (shape controls).
+- Per detector: b and SE for every observable (primary table, 18 cells).
+- Pooled (1026,F146): demeaned-rows slope over all detectors (headline),
+  plus median/IQR/negative-fraction of the 18 per-detector slopes.
+- Amplitude: r = ln fwhm minus detector median ln fwhm; median r in mag
+  bins [17,18),[18,19),[19,20),[20,21]; A = median r[17,18) - median
+  r[20,21] (A>0 = brighter broader). Same for ln semimajor.
+
+## Detection rule (frozen; single group (1026,F146), primary ln fwhm)
+BF-signal iff ALL hold:
+- pooled b < 0, |b| > 3 * (C1 scramble SD), and |b| exceeds the 99th
+  percentile of |scramble b| (200 permutations within detector);
+- C3 spatial-demeaned pooled b has the same sign and lies within a factor
+  0.5-2.0 of the primary b;
+- both C2 random-half pooled slopes < 0 (within-exposure halves, weaker
+  than an exposure split — stated in the entry).
+Per-detector results are descriptive only; no individual-detector BF claim
+from the catalogue alone. If the gate fails, the entry reports the pooled
+slope/amplitude as a limits measurement with scramble sensitivities.
+
+## Controls (frozen, all reported beside real)
+- C1 Mag scramble: permute mag within detector, 200 realisations seeds
+  4000..4199, pooled b(ln fwhm). Binding null.
+- C2 Random split-half: rows assigned half 0/1 by rng seed 20261214 (in
+  load order; not by position/magnitude/flag/exposure — there is one
+  exposure); pooled b per half on detector-demeaned arrays. Tests
+  within-epoch noise only.
+- C3 Spatial demeaning: recompute pooled b(ln fwhm) after demeaning mag
+  and ln fwhm by (det,bx,by), bx=clip(x_psf//1024,0,3), same for by.
+- C4 Subrange slopes: pooled b(ln fwhm) in mag [17,19) and [19,21].
+- C5 Planted: multiply fwhm by exp(-0.020*(mag-19)) for every primary row,
+  rerun pooled estimator; recovery = b_planted - b_real; frozen pass band
+  -0.020 +- 0.004. Also planted ellipticity +0.010*(mag-19); band
+  0.010 +- 0.004. (Linear estimator: recovery is exact by construction;
+  stated as a mechanics check, as in bfdeepfields.)
+- C6 Seeing interaction: NOT_MEASURED. n_exp=1 by audit; no per-exposure
+  slopes exist. Reported as NOT_MEASURED (n_exp=1), never as a null.
+- C7 Aperture peakiness: pooled b of ln(aper01_flux/psf_flux) (observable
+  table above) — independent catalogue column, same stars.
+
+## Pixel verification subset P1 (frozen rule; catalogue-vs-pixel second way)
+- Exposure: the single F146 exposure r0102601001001001001_0001.
+- Detectors 1, 9, 18 (3 L2 files from the public bucket, deleted after
+  extraction).
+- Stars: primary-sample rows in those detectors with 17<=mag<=20, S/N>50,
+  nn_distance>2 arcsec, not extended, 30<=x_psf,y_psf<=4066.
+- Measurement per star: 11x11 stamp from L2 cal data centred on rounded
+  (x_psf,y_psf); exclude star if any DQ!=0 pixel in the central 5x5, or
+  non-finite data in stamp. Background = median of stamp border; weights
+  w = clip(data-bkg,0,None), zeroed below 2% of stamp peak; moment size
+  R = sqrt(Mxx+Myy) about the rounded centre. Per-detector attempted /
+  finite-stamp / DQ-excluded / kept counts recorded regardless of outcome.
+- Frozen comparison: pooled (detector-demeaned) slope of ln R vs mag over
+  P1 stars (requires n>=10 kept; below that P1 is NOT MEASURED, stated as
+  such) and Spearman correlation between ln R and catalogue ln fwhm.
+  Pixel PASS iff the ln R slope has the same sign as the catalogue pooled
+  b(ln fwhm) AND Spearman(ln R, ln fwhm) > 0.3. Numbers reported
+  regardless of pass/fail. Honest scope: P1 samples 3 detectors of the
+  same single epoch; agreement strengthens the catalogue trend to an
+  in-image trend on that subset, disagreement leaves it a catalogue-column
+  trend only. Either outcome is reported as measured.
+
+## Deliverables (measurement entry, no candidate claims)
+- work/muse_1026bf/: audit.json, inventory.json, fetch_log.txt,
+  slopes_per_detector.csv (all observables), slopes_pooled.csv (both
+  samples), amplitudes.csv + amplitudes_bins.csv, slopes_subrange.csv,
+  controls.csv, detection.csv, per_exposure_slopes.csv (single-row
+  NOT_MEASURED record), pixel_subset.csv + pixel_summary.csv +
+  pixel_counts.csv, summary_numbers.txt, figures (<=150 KB each),
+  cat_slim/ (rebuildable, not staged), HANDOFF.md kept current.
+- Skydex draft in skydex/muse_1026bf/<id>/, id:
+  roman-commissioning-1026-brighter-fatter-measurement, claim_type
+  measurement, viewer figure, images.figure set, reproduce.files naming
+  EVERY staged file, batch_count = 18 (per-detector cells), short
+  description <=120 chars. House credit EXACTLY:
+  discoverer "@pmcao";
+  found_by "@pmcao, with Muse Ember 1.1 (AI agent)";
+  measured_by "@pmcao, with the analysis carried out
+  by Muse Ember 1.1 (AI agent) on the public products".
+  Staging script enforces <=95 files, <4 MB total, <=500 KB/file, <=150 KB/
+  image, with the if-form leftover-path grep proven by a planted bad file
+  in a scratch dry run; offline validator exit 0. No git/PR.
+  Entry wording carries the single-epoch limit in claim, summary rows and
+  limits: epoch replication and seeing control NOT_MEASURED (n_exp=1).
+- code/muse_1026bf/run_all.sh lists every step in order (gated).
+
+## Limits / not checked (stated in entry)
+Catalogue shapes primary (pixels only for the P1 subset, same epoch);
+ONE exposure — no temporal claim, no epoch replication, no seeing
+interaction; slim window 17.0-21.5 truncates the bright/saturated regime
+(no bright-end claim); fwhm/semimajor are L4 fit outputs, not raw moments
+(P1 checks the catalogue level on a subset); per-detector claims
+descriptive only; no latent-image test (no source claimed); no external
+queries made.
+
+## Amendments
+(none at freeze)

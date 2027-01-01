@@ -1,0 +1,30 @@
+{
+  "sdss_galSpec": {
+    "specObjID": "555177813435508736",
+    "designation": "J115942.61+674249.7",
+    "ra": 179.92737,
+    "dec": 67.71381,
+    "z": 0.11456,
+    "r_mag": 16.85,
+    "R50": 1.74,
+    "fracDeV": 1.0,
+    "C": 3.02,
+    "logM": 11.05,
+    "sSFR": -12.37,
+    "D4000": 1.98,
+    "Ha_ew": -0.81,
+    "w1_w2": 0.188,
+    "w2_w3": 2.393,
+    "w3_w4": 2.724,
+    "gamma_k3": 0.3,
+    "w3snr_cat": 15.2,
+    "w4snr_cat": 6.6,
+    "w3_img_snr": null,
+    "w4_img_snr": 8.7,
+    "nvss_snr": 1.08,
+    "galex_nuv_snr": 10.69,
+    "ls_n_comp": 0,
+    "ls_closest_arcsec": null,
+    "clean_survivor": true
+  }
+}

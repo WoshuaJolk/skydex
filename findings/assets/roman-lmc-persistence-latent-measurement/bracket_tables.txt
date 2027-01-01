@@ -1,0 +1,86 @@
+# Bracket tables (Amendment A2): diff-of-medians and paired-diff median with bootstrap SE
+
+### bracket_A_clean_contam1excl (A) / allclean (B)
+A sat=True <15 n=466 centre=312.9 shift=325.1 DOM=-12.2+/-51.2 paired_med=57.6 symDOM=105.6(n=291) DETECTION=False
+A sat=True 15-16 n=565 centre=230.7 shift=318.2 DOM=-87.5+/-44.3 paired_med=-109.3 symDOM=-12.6(n=323) DETECTION=False
+A sat=True 16-17 n=380 centre=150.7 shift=327.1 DOM=-176.4+/-53.8 paired_med=-188.4 symDOM=-54.4(n=218) DETECTION=False
+A sat=True 17-18 n=82 centre=159.6 shift=272.1 DOM=-112.5+/-113.1 paired_med=-180.5 symDOM=-25.0(n=50) DETECTION=False
+A sat=True 18-19 n=0
+A sat=True 19-20 n=0
+A sat=True 20-21 n=0
+A sat=False <15 n=15 centre=672.1 shift=267.4 DOM=404.7+/-417.5 paired_med=-116.1 symDOM=-117.8(n=7) DETECTION=False
+A sat=False 15-16 n=51 centre=31.6 shift=119.5 DOM=-87.8+/-141.4 paired_med=-174.3 symDOM=-17.2(n=30) DETECTION=False
+A sat=False 16-17 n=199 centre=61.3 shift=223.9 DOM=-162.5+/-52.6 paired_med=-183.7 symDOM=-82.0(n=139) DETECTION=False
+A sat=False 17-18 n=459 centre=71.2 shift=334.1 DOM=-262.9+/-39.0 paired_med=-233.4 symDOM=-85.0(n=302) DETECTION=False
+A sat=False 18-19 n=577 centre=98.7 shift=321.4 DOM=-222.7+/-47.0 paired_med=-219.2 symDOM=-23.0(n=335) DETECTION=False
+A sat=False 19-20 n=537 centre=53.7 shift=295.5 DOM=-241.9+/-36.7 paired_med=-203.4 symDOM=-64.7(n=349) DETECTION=False
+A sat=False 20-21 n=551 centre=89.3 shift=320.4 DOM=-231.1+/-40.3 paired_med=-226.8 symDOM=-116.9(n=358) DETECTION=False
+
+### bracket_B1_clean_contam1excl (A) / allclean (B)
+B1 sat=True <15 n=44 centre=-3.4 shift=15.3 DOM=-18.8+/-15.8 paired_med=-12.7 symDOM=-18.0(n=43) DETECTION=False
+B1 sat=True 15-16 n=82 centre=6.5 shift=-4.3 DOM=10.8+/-9.4 paired_med=2.4 symDOM=11.2(n=81) DETECTION=False
+B1 sat=True 16-17 n=80 centre=6.4 shift=8.1 DOM=-1.7+/-9.9 paired_med=-0.0 symDOM=0.1(n=78) DETECTION=False
+B1 sat=True 17-18 n=69 centre=-11.5 shift=3.9 DOM=-15.4+/-10.4 paired_med=-14.9 symDOM=-13.7(n=67) DETECTION=False
+B1 sat=True 18-19 n=2 centre=-15.9 shift=-1.1 DOM=-14.8+/-nan paired_med=-14.8 symDOM=-14.8(n=2) DETECTION=False
+B1 sat=True 19-20 n=0
+B1 sat=True 20-21 n=0
+B1 sat=False <15 n=0
+B1 sat=False 15-16 n=1 centre=84.7 shift=47.4 DOM=37.3+/-nan paired_med=37.3 symDOM=37.3(n=1) DETECTION=False
+B1 sat=False 16-17 n=0
+B1 sat=False 17-18 n=9 centre=7.1 shift=13.0 DOM=-5.9+/-nan paired_med=40.7 symDOM=-5.9(n=9) DETECTION=False
+B1 sat=False 18-19 n=77 centre=-8.3 shift=2.7 DOM=-11.0+/-13.0 paired_med=5.1 symDOM=-8.5(n=74) DETECTION=False
+B1 sat=False 19-20 n=81 centre=11.1 shift=-0.0 DOM=11.1+/-9.5 paired_med=6.9 symDOM=11.8(n=80) DETECTION=False
+B1 sat=False 20-21 n=78 centre=-2.5 shift=-5.1 DOM=2.7+/-13.9 paired_med=-1.0 symDOM=5.3(n=77) DETECTION=False
+
+### bracket_B2_clean_contam1excl (A) / allclean (B)
+B2 sat=True <15 n=31 centre=73.2 shift=699.1 DOM=-625.9+/-272.5 paired_med=-585.5 symDOM=-131.6(n=21) DETECTION=False
+B2 sat=True 15-16 n=52 centre=134.6 shift=368.2 DOM=-233.6+/-144.9 paired_med=-270.1 symDOM=-220.3(n=30) DETECTION=False
+B2 sat=True 16-17 n=39 centre=44.3 shift=319.0 DOM=-274.7+/-235.5 paired_med=-256.6 symDOM=-67.0(n=19) DETECTION=False
+B2 sat=True 17-18 n=0
+B2 sat=True 18-19 n=0
+B2 sat=True 19-20 n=0
+B2 sat=True 20-21 n=0
+B2 sat=False <15 n=9 centre=177.5 shift=441.1 DOM=-263.6+/-nan paired_med=-396.5 symDOM=-231.4(n=6) DETECTION=False
+B2 sat=False 15-16 n=20 centre=57.2 shift=185.1 DOM=-127.9+/-150.8 paired_med=-84.5 symDOM=-105.4(n=15) DETECTION=False
+B2 sat=False 16-17 n=39 centre=139.4 shift=597.2 DOM=-457.8+/-285.4 paired_med=-221.3 symDOM=-277.2(n=23) DETECTION=False
+B2 sat=False 17-18 n=76 centre=134.3 shift=361.3 DOM=-227.0+/-149.8 paired_med=-348.4 symDOM=-214.0(n=36) DETECTION=False
+B2 sat=False 18-19 n=78 centre=185.6 shift=225.8 DOM=-40.2+/-106.1 paired_med=-36.3 symDOM=25.4(n=53) DETECTION=False
+B2 sat=False 19-20 n=76 centre=261.0 shift=591.9 DOM=-330.9+/-116.2 paired_med=-337.1 symDOM=-69.4(n=45) DETECTION=False
+B2 sat=False 20-21 n=82 centre=253.7 shift=501.5 DOM=-247.8+/-116.2 paired_med=-189.4 symDOM=-83.7(n=44) DETECTION=False
+
+detected A groups: []
+
+### per_detector_DOM_saturated_ABlt15_A
+wfi01 n=25 DOM=-425.4+/-465.8 paired=-366.1 centre=183.0
+wfi02 n=29 DOM=-73.2+/-168.7 paired=42.6 centre=292.8
+wfi03 n=26 DOM=175.3+/-413.0 paired=331.6 centre=462.1
+wfi04 n=28 DOM=480.8+/-141.1 paired=451.1 centre=686.4
+wfi05 n=27 DOM=-274.9+/-187.3 paired=-169.4 centre=140.9
+wfi06 n=22 DOM=90.2+/-188.1 paired=55.7 centre=304.4
+wfi07 n=27 DOM=107.5+/-240.8 paired=-25.4 centre=168.9
+wfi08 n=24 DOM=365.9+/-194.7 paired=157.4 centre=385.3
+wfi09 n=29 DOM=-22.9+/-185.1 paired=77.9 centre=180.7
+wfi10 n=32 DOM=-47.8+/-240.0 paired=43.7 centre=274.3
+wfi11 n=36 DOM=-64.0+/-253.5 paired=29.3 centre=273.2
+wfi12 n=37 DOM=113.2+/-269.1 paired=75.9 centre=371.5
+wfi13 n=18 DOM=-1055.7+/-607.8 paired=-1669.9 centre=148.4
+wfi14 n=24 DOM=-116.0+/-208.3 paired=-47.6 centre=329.8
+wfi15 n=26 DOM=-222.0+/-245.3 paired=-177.5 centre=275.2
+wfi16 n=23 DOM=-438.6+/-455.1 paired=-547.6 centre=336.7
+wfi17 n=19 DOM=-315.4+/-256.9 paired=-66.8 centre=108.0
+wfi18 n=14 DOM=462.2+/-618.5 paired=250.2 centre=611.0
+
+### per_filter_DOM_saturated_ABlt15_A
+f213 n=111 DOM=201.2+/-58.4 paired=184.4 centre=305.6
+f062 n=4 DOM=-25.0+/-nan paired=-65.2 centre=329.8
+f106 n=97 DOM=-105.7+/-144.4 paired=-18.6 centre=402.9
+f129 n=103 DOM=-53.7+/-120.0 paired=66.5 centre=312.2
+f158 n=51 DOM=-213.3+/-185.3 paired=-318.7 centre=272.2
+f184 n=51 DOM=34.9+/-100.5 paired=-17.8 centre=320.3
+f146 n=24 DOM=-219.2+/-252.7 paired=-68.0 centre=151.0
+f087 n=25 DOM=-905.3+/-784.7 paired=-652.0 centre=279.7
+
+### B_pooled_saturated_ABlt19
+B1 {'n': 277, 'centre_med': 3.605045413906237, 'shift_med': 3.902883461063645, 'diff_of_medians': -0.29783804715740825, 'se_dom': 5.049655563342587, 'paired_diff_med': -2.402672725646126}
+B2 {'n': 117, 'centre_med': 70.86871150298484, 'shift_med': 365.63245991655987, 'diff_of_medians': -294.76374841357506, 'se_dom': 132.98202331664046, 'paired_diff_med': -321.1037758813342}
+outliers A1 gates 572; amended (+symmetric-clean) 338
