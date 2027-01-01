@@ -1,7 +1,7 @@
 ---
 id: perpignan-eclipse-forecasts
 name: "A Hebrew parallel to three Catalan eclipse forecasts from Perpignan"
-short_description: "Only a shift of 28 days back fits all three Perpignan dates in 731 trials if the lunar night is dated by its evening."
+short_description: "Three Perpignan eclipse forecasts closely match entries in Paris, BnF Hébreu 1082, folio 32v."
 claim: "Three consecutive entries in Paris, BnF Hébreu 1082 closely parallel the sequence and numerical details of Vidal’s Catalan forecasts. Subtracting 28 days fits all three printed dates under evening dating. Dating the lunar eclipse by its UT maximum instead selects a different trio 149 days later."
 claim_type: historical comparison
 kind: historical astronomy
@@ -73,3 +73,4 @@ Both texts point to Wednesday night, which fits the February eclipse. The August
 ## Corrections
 
 - 2026-12-27 — Clarified the distinction between the earlier Hebrew source hypothesis and the specific Paris parallel credited by Sciència.cat. The readings and calculations are unchanged.
+- 2027-01-01 — Identified the Paris manuscript and folio in the short description. The date-shift test remains in the text. The analysis and conclusions are unchanged.

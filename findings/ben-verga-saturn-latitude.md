@@ -1,7 +1,7 @@
 ---
 id: ben-verga-saturn-latitude
 name: "How a Hebrew Saturn table turns a 2°48′ limit into 49′ south"
-short_description: "A worked example explains a row left unidentified in Goldstein’s 2001 edition."
+short_description: "A worked example explains the “minutes of latitude” in a Saturn table attributed to Judah ben Verga."
 claim: "The example in St Petersburg C 76 treats the minutes of latitude as a multiplier. A second example favors the Oxford reading of 13;30 over Paris’s 56;50 at a mean centre of 30°."
 claim_type: numerical reconstruction
 kind: historical astronomy
@@ -73,3 +73,4 @@ The first example establishes how to apply the multiplier. How the calculator ob
 ## Corrections
 
 - 2026-12-27 — Revised the short description to highlight what the worked example explains. The readings, calculations and conclusions are unchanged.
+- 2027-01-01 — Named the latitude row and its attribution in the short description. The analysis and conclusions are unchanged.

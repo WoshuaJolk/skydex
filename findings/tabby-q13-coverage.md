@@ -1,7 +1,7 @@
 ---
 id: tabby-q13-coverage
 name: "Testing a 1,355-day cycle for Tabby’s Star with Kepler"
-short_description: "Kepler recorded the star at the predicted time and saw no comparable dip"
+short_description: "Kepler saw no comparable dip in KIC 8462852 two proposed cycles before the 2019 dip."
 claim: "Kepler Q13 retains 39 of 42 measurements at 1,355 days under a restricted quality cut. Their brightness strongly disfavors an unchanged, on-time repeat of the September 2019 TESS dip."
 claim_type: null-result
 kind: "Transit recurrence test"
@@ -77,3 +77,7 @@ Requiring zero flags removes all 42 measurements in the adopted 20.69 hours, whi
 These measurements strongly disfavor an equally deep, on-time repeat of the same shape in Kepler’s band. The two selected controls match only some observing conditions, and the measured spans give no statistical depth limit. A different color response, timing shift or compensating brightening could hide an event, leaving the companion question open. Independent pixel analysis could test whether instrumental effects can mask a roughly 1% dip.
 
 The [light curves and six-file reproduction package](https://joshuawicoff.com/tabbys-star/) accompany the [technical note and data](https://doi.org/10.5281/zenodo.25438184).
+
+## Corrections
+
+- 2027-01-01 — Added the star’s Kepler identifier and the timing of the comparison to the short description. The analysis and conclusions are unchanged.

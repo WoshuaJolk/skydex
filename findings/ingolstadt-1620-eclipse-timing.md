@@ -1,7 +1,7 @@
 ---
 id: ingolstadt-1620-eclipse-timing
 name: The 45-minute estimate for Ingolstadt’s 1620 lunar eclipse
-short_description: The Latin suggests a little over a quarter of an hour
+short_description: "The Latin account of the 9 December 1620 eclipse suggests the Moon was invisible for just over 15 minutes."
 claim: "Candidate correction to the 45-minute gloss in atlas cell I100. If the local times are comparable, a glow recorded about 27 minutes into totality challenges a 45-minute disappearance for everyone from the start."
 claim_type: correction
 status: candidate
@@ -78,3 +78,7 @@ The account uses the altitude of a star in Aries to estimate the start of totali
 If the times are comparable, at least one Ingolstadt observer could see lunar light before those 45 minutes would have elapsed. I100 says “Thereafter” without specifying an exact start or saying this applied to everyone, and the print distinguishes a glow from the whole disk. [Cysat’s letter to Kepler](https://publikationen.badw.de/de/002334752/002334752.pdf#page=64) gives nearly half an hour without light, but its matching entry time and 92-minute totality suggest a shared group or record.
 
 [Joshua Wicoff](https://orcid.org/0009-0004-8884-2305) wrote CC1 and directed the research. OpenAI ChatGPT assisted with source comparison, calculations, code, the figure and this Skydex text.
+
+## Corrections
+
+- 2027-01-01 — Specified the date and what the Latin account says about lunar visibility in the short description. The analysis and conclusions are unchanged.

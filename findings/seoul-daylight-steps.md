@@ -1,7 +1,7 @@
 ---
 id: seoul-daylight-steps
 name: "One correction reproduces all 91 whole steps in Seoul’s daylight table"
-short_description: "Changing one number in a modern reconstruction raises exact matches from 8 to 91."
+short_description: "One change to Li Liang’s Seoul daylight formula raises exact matches from 8 to 91."
 claim: "In Li Liang’s 2021 reconstruction, replacing 541.5 with 543.50 gives 91/91 exact whole-step matches instead of 8/91 under identical rounding. The fractional step still misses by 0.01 fen."
 claim_type: correction
 kind: historical astronomy
@@ -63,3 +63,7 @@ At angular position 50 du, the Beijing change of 8.26 fen (image 1094) gives 8.2
 ## Discussion
 
 The two-fen correction applies to the numerator alone. The books may share a source, and even 0.918 reproduces every whole step, so agreement leaves the historical procedure open. An independent witness with unrounded intermediate products could distinguish these scales.
+
+## Corrections
+
+- 2027-01-01 — Named Li Liang’s reconstruction in the short description. The analysis and conclusions are unchanged.
