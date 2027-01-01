@@ -1,0 +1,3 @@
+name,ra_deg,dec_deg,gal_lat_deg,w2_mag,w1_w2_mag,pm_e_arcsec_yr,pm_n_arcsec_yr,pm_sigma,shift_2010_2024_e_arcsec,err_e,shift_2010_2024_n_arcsec,err_n,f33_over_f41,err_ratio,type_by_eye,dist_pc
+J1351-5503,207.827,-55.051,6.8,14.295,1.170,0.146,-0.136,6.9,2.88,0.36,-1.73,0.33,0.20,0.03,T2-T3,22
+J2320+6557,350.052,65.963,4.7,15.194,1.457,0.180,0.028,6.2,2.57,1.07,0.07,0.55,0.17,0.06,T2-T3,33
