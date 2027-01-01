@@ -103,7 +103,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-21 of these 23 planets were first listed by 5 earlier sources; each is named in `catalog.csv`.
+In the lists I searched, 21 of these 23 planets were first listed by 5 earlier sources; each is named in `catalog.csv`.
 My blind search found TIC 231909373.93, TIC 234442708.91, and I know of no earlier listing. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it

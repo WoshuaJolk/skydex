@@ -104,7 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-All 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+In the lists I searched, all 24 planets were first listed by 8 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are archived at https://doi.org/10.5281/zenodo.25791362. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -118,3 +118,4 @@ Version 1.0.0, updated 2026-12-30: batch 9: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-31: I had presented 6 planets as found only by my search, but others had listed the signals earlier: TIC 86267265.91, TIC 86267265.92, TIC 9159124.91, TIC 92350382.91, TIC 92350382.92, TIC 99900468.91. That was my mistake. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2027-01-01: In the lists I searched, TIC 92350382.92 was first listed by RaymondSmith on Zooniverse on 2026-10-21 (UTC, https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2110/4160105?comment=6791411); newly validated here. I had named Benoit in Zenodo record 23585504. In the lists I searched, TOI-458.01 was first listed by Dolorous_Edd on Zooniverse on 2019-02-07 (UTC, https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2110/812135?comment=1453445); newly validated here. The TESS mission's own signal search detected the signal too. I had named TESS project. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

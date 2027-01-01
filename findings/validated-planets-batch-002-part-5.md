@@ -91,7 +91,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the K2 and TESS missions and Gaia.
-All 11 planets were first listed by earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+In the lists I searched, all 11 planets were first listed by earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are in the linked repository. The linked GitHub commit holds the code, star folders, and `catalog.csv`.

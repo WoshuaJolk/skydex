@@ -91,7 +91,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the Kepler and TESS missions and Gaia.
-10 of these 11 planets were first listed by 4 earlier sources; each is named in `catalog.csv`.
+In the lists I searched, 10 of these 11 planets were first listed by 4 earlier sources; each is named in `catalog.csv`.
 My blind search found the remaining 1. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it

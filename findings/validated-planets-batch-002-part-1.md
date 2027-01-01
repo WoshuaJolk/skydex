@@ -104,7 +104,7 @@ I did not measure planet masses. Statistical validation is not dynamical confirm
 
 ## Credit
 Public data come from the TESS mission and Gaia.
-All 24 planets were first listed by 7 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
+In the lists I searched, all 24 planets were first listed by 8 earlier sources; each is named in `catalog.csv`. Gaia data: European Space Agency Gaia Data Processing and Analysis Consortium. Licence: CC BY 4.0 (results); MIT (code).
 
 ## Reproducing it
 All code, star folders, and input tables are in the linked repository. The linked GitHub commit holds the code, star folders, and `catalog.csv`.
@@ -118,3 +118,4 @@ Version 2.0.0, updated 2026-12-29: batch 2: 24 validated planets added or update
 
 ## Corrections
 - 2026-12-31: The first source I named for TIC 131330900.01, TIC 15853568.01 and TIC 171398153.01 was wrong; Martinho and Valizadegan had listed them earlier, on 2025-12-10 in Zenodo record 17707413. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
+- 2027-01-01: In the lists I searched, TIC 18942729.02 was first listed by Lafarga and co-authors in arXiv:2603.22597 on 2026-03-23 (UTC); newly validated here. I had named ExoFOP user lafargamagro. `catalog.csv` now names who came first. The planets and all numbers are unchanged.

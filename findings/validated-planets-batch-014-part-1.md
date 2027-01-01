@@ -141,3 +141,6 @@ Claude (Anthropic) and Gemini (Google) worked on the derivations, wrote and test
 Written in the format that Askully suggests (askully.org).
 
 Version 1.0.0, updated 2027-01-01: batch 14: 24 validated planets added or updated.
+
+## Corrections
+- 2027-01-01: In the lists I searched, EPIC 248527709.02 was first listed by ProtoJeb21 on Zooniverse on 2018-01-04 (UTC, https://www.zooniverse.org/projects/ianc2/exoplanet-explorers/talk/821/487915?comment=853361); newly validated here. eumemic/exoplanets on GitHub (2026) detected the signal too. I had named Zink et al. 2021. `catalog.csv` now names who came first. The planets and all numbers are unchanged.
