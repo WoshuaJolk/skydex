@@ -1,0 +1,19 @@
+case,type,z,age_days,margin_redshift,margin_type,reduced_chi2,best_type_Ia_z
+anne without 0,IIP,0.49,53.0,9.0,6.2,2.59,0.49
+anne without 1,IIb,0.975,23.0,0.2,0.2,1.73,0.49
+anne without 2,Ia,0.49,2.0,26.4,26.4,1.48,0.49
+anne without 3,Ia,0.49,2.0,20.9,18.6,1.68,0.49
+anne without 4,Ia,0.49,2.0,1.2,1.2,3.3,0.49
+anne without 5,Ia,0.49,2.0,5.4,5.4,2.52,0.49
+anne blue half,Ic,0.595,59.0,17.7,17.7,1.69,1.485
+anne red half,Ia,0.48,5.0,3.6,0.9,0.68,0.48
+anne without 0.84 to 0.90,Ia,0.49,5.0,16.6,16.6,1.38,0.49
+anng without 0,Ia,0.565,8.0,30.7,28.5,0.8,0.565
+anng without 1,Ia,0.565,8.0,27.2,20.3,0.81,0.565
+anng without 2,Ia,0.56,8.0,15.6,19.2,0.77,0.56
+anng without 3,Ia,0.565,8.0,33.7,18.3,0.82,0.565
+anng without 4,Ia,0.565,8.0,22.0,21.4,0.93,0.565
+anng without 5,Ia,0.56,8.0,25.9,25.5,0.8,0.56
+anng blue half,IIb,0.49,2.0,0.2,0.2,1.04,0.57
+anng red half,Ia,0.56,8.0,3.2,1.9,0.73,0.56
+anng without 0.84 to 0.90,Ia,0.565,8.0,25.8,24.5,0.9,0.565
