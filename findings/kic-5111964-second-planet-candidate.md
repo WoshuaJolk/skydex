@@ -2,7 +2,7 @@
 id: kic-5111964-second-planet-candidate
 name: "KIC 5111964, second planet candidate"
 short_description: "A second transit signal (10.10 d, about 2.5 Earth radii) of a faint star in front of the cluster NGC 6819."
-claim: "Kepler light curves show a second transit signal of KIC 5111964 (TIC 138970204), every 10.1036 days, which makes it a planet candidate of 2.5 ± 0.2 Earth radii. The star's signal at 4.89 days was already listed by the Kepler Bonus Survey."
+claim: "Kepler light curves show a second transit signal of KIC 5111964 (TIC 138970204), every 10.1036 days, which makes it a planet candidate of 2.5 ± 0.2 Earth radii. The star's signal at 4.89 days was already listed by the Kepler Bonus Survey. The calculated chance that the new signal is something else than a planet of this star is about 10.5%, so it stays a candidate."
 claim_type: candidate detection
 kind: exoplanet
 uat:
@@ -43,8 +43,8 @@ summary_rows:
   value: "about 12 sigma"
   dim: "blind search; 5.1 in the upside-down light curve"
 - label: false-positive odds
-  value: "4.9%"
-  dim: "TRICERATOPS, without correction for the second signal"
+  value: "about 10.5%"
+  dim: "TRICERATOPS, corrected on 1 January 2027 (4.9% before); the second signal is not counted in favour"
 - label: star
   value: "G = 16.41, about 5,200 K, 0.88 ± 0.05 solar radii, 1,520 pc"
   dim: "TESS Input Catalog, Gaia DR3; RUWE 1.05"
@@ -207,7 +207,7 @@ After a first look we repaired two tests in the search, which had counted the di
 - **Steadiness.** Odd and even transits are equally deep (695 ± 74 and 739 ± 75 ppm), and so are the first and second half of the mission (667 ± 77 and 760 ± 72 ppm). Without the five strongest transits 654 ppm is left. Half an orbit later nothing is seen (12 ± 51 ppm brighter).
 - **Place.** The missing light lies at this star, at 14 sigma. Every other Gaia star within 30 arcsec fits far worse, including the brighter KIC 5111979 at 22 arcsec.
 - **No known culprit.** No Kepler candidate or eclipsing binary shares both the period and the time of the dips.
-- **False-positive odds.** TRICERATOPS gives 4.9% that this is not a planet around this star, and 1.7% that it is not a planet at all. That does not count in favour that the star has two signals.
+- **False-positive odds.** TRICERATOPS gives about 10.5% that this is not a planet around this star, and about 6% that it is not a planet at all. That does not count in favour that the star has two signals. Until 1 January 2027 this page said 4.9% and 1.7%. The background stars are counted over the full circle around the star (factor pi), and the case "planet of this star with an unrelated faint star nearby" (DTP) is not added as an extra one.
 
 ## Discussion
 This is a candidate, not a confirmed or validated planet.
