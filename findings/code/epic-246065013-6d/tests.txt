@@ -1,0 +1,13 @@
+Tests made with other programs of ours, on the average of K2SFF and EVEREST 2 and on NASA's pixels (1 January 2027)
+1 CHANCE    strength of the signal 10.6; limit for this number of dips 8.0, set before any real signal was looked at.
+            Expected from noise in the whole search of 36,100 light curves, from 40 searches of scrambled light: less than 0.0001 signals as strong as this one; 0.054 (95% upper end 0.099) above the limits.
+2 POSITION  centre of light of the star, freed from the motion of the telescope with 26 bright stars nearby: it does not move during the dips. 47% of artificial dips put on the star land as far off; the lost light comes from within 2.0 arcsec of the star (95%).
+3 THRUSTER  K2 fired its thrusters about every 5.9 hours. Share of the dips that the firings can explain: 0 +- 1%. Light at the same roll phase beside the dips: -30 +- 17, 41 +- 17, -33 +- 17 ppm.
+4 CLOCK     no known planet, candidate or eclipsing pair with this period within 2 degrees.
+5 PUBLISHED LIGHT CURVES, each alone, errors from 300 other phases: EVEREST 2 1061 +- 111 ppm (strongest other phase 215), K2SFF 1113 +- 150 ppm (274).
+6 OUR OWN LIGHT, rule written before its dips were looked at: at least 4 sigma and deeper than all 300 other phases in both versions.
+            First version, FAILED: first way 898 +- 329 ppm, 2.7 sigma (strongest other phase 914); second way 1426 +- 259 ppm, 5.5 sigma (1013), with one reading of 5574 ppm that no planet makes.
+            Cause: the program joined its windows of ten days with steps in level of up to 1.6%. We repaired it, left out the moments when many stars of this campaign jump at once (a list made from thousands of other stars), and wrote a new rule before we looked at its result.
+            Second version, passed: results.json (own_A, own_B). Settings chosen by noise and by artificial dips at other phases only.
+7 LATER DIPS after the middle of the campaign minus the earlier ones: public light 474 +- 196 ppm with plain means, 695 +- 238 ppm (2.9 sigma) with a weighted fit; our own light 72 +- 277 and 229 +- 225 ppm.
+8 ZTF       104 good images since 2018 show a steady star (scatter 1 to 2%, the measuring error).
