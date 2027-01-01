@@ -1,0 +1,104 @@
+[
+ {
+  "strength": 10.89,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.0,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.0,
+  "upper_95": 0.0,
+  "expected_in_24467_stars": 0.0,
+  "upper_95_in_24467_stars": 0.0,
+  "share_of_strongest_period": 0,
+  "seconds": 420
+ },
+ {
+  "strength": 10.89,
+  "range_days": [
+   8.0,
+   30.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 3.86e-09,
+  "draws": 180,
+  "expected_chance_signals_per_star": 3.87e-09,
+  "upper_95": 5.72e-09,
+  "expected_in_24467_stars": 9.47e-05,
+  "upper_95_in_24467_stars": 0.00014,
+  "share_of_strongest_period": 0.127,
+  "seconds": 243
+ },
+ {
+  "strength": 10.89,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 2.72e-09,
+  "draws": 180,
+  "expected_chance_signals_per_star": 2.74e-09,
+  "upper_95": 6.29e-09,
+  "expected_in_24467_stars": 6.7e-05,
+  "upper_95_in_24467_stars": 0.000154,
+  "share_of_strongest_period": 0.654,
+  "seconds": 500
+ },
+ {
+  "strength": 7.6,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "with the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.0109,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.192,
+  "upper_95": 0.216,
+  "expected_in_24467_stars": 4700.0,
+  "upper_95_in_24467_stars": 5270.0,
+  "share_of_strongest_period": 0.023,
+  "seconds": 884
+ },
+ {
+  "strength": 6.7,
+  "range_days": [
+   5.0,
+   100.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.00145,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.106,
+  "upper_95": 0.115,
+  "expected_in_24467_stars": 2590.0,
+  "upper_95_in_24467_stars": 2820.0,
+  "share_of_strongest_period": 0.028,
+  "seconds": 918
+ },
+ {
+  "strength": 10.89,
+  "range_days": [
+   8.0,
+   30.0
+  ],
+  "light": "without the dips",
+  "periods_sampled": 450,
+  "near_multiples_of_the_real_period": 0.0,
+  "draws": 180,
+  "expected_chance_signals_per_star": 0.0,
+  "upper_95": 0.0,
+  "expected_in_24467_stars": 0.0,
+  "upper_95_in_24467_stars": 0.0,
+  "share_of_strongest_period": 0,
+  "seconds": 154
+ }
+]

@@ -1,0 +1,195 @@
+{
+ "one_clock": {
+  "chi2": 36.5,
+  "degrees_of_freedom": 6,
+  "chance_of_a_worse_fit": 0.05
+ },
+ "two_clocks_instead_of_one": {
+  "chi2_gain": 17.3,
+  "chance_of_a_larger_gain": 0.0452
+ },
+ "older_dips_predict_the_newer": [
+  {
+   "sector": 68,
+   "cycle": 47,
+   "predicted_minus_best_clock_minutes": -7,
+   "error_minutes": 14
+  },
+  {
+   "sector": 68,
+   "cycle": 48,
+   "predicted_minus_best_clock_minutes": -7,
+   "error_minutes": 14
+  },
+  {
+   "sector": 105,
+   "cycle": 111,
+   "predicted_minus_best_clock_minutes": -13,
+   "error_minutes": 24
+  },
+  {
+   "sector": 106,
+   "cycle": 113,
+   "predicted_minus_best_clock_minutes": -13,
+   "error_minutes": 25
+  }
+ ],
+ "newer_dips_predict_the_older": [
+  {
+   "sector": 2,
+   "cycle": -62,
+   "predicted_minus_best_clock_minutes": -70,
+   "error_minutes": 23
+  },
+  {
+   "sector": 2,
+   "cycle": -61,
+   "predicted_minus_best_clock_minutes": -70,
+   "error_minutes": 23
+  },
+  {
+   "sector": 28,
+   "cycle": -19,
+   "predicted_minus_best_clock_minutes": -46,
+   "error_minutes": 15
+  },
+  {
+   "sector": 29,
+   "cycle": -17,
+   "predicted_minus_best_clock_minutes": -45,
+   "error_minutes": 15
+  }
+ ],
+ "dips": [
+  {
+   "sector": 2,
+   "cycle": -62,
+   "mid_btjd": 1360.664,
+   "minutes_late": 1.1,
+   "error_minutes_from_trials": 5.9,
+   "error_minutes_of_the_fit": 8.3,
+   "minutes_from_the_best_clock": 3.0,
+   "share_of_trials_further_off": 0.617
+  },
+  {
+   "sector": 2,
+   "cycle": -61,
+   "mid_btjd": 1377.182,
+   "minutes_late": 3.9,
+   "error_minutes_from_trials": 5.9,
+   "error_minutes_of_the_fit": 6.3,
+   "minutes_from_the_best_clock": 5.9,
+   "share_of_trials_further_off": 0.346
+  },
+  {
+   "sector": 28,
+   "cycle": -19,
+   "mid_btjd": 2070.827,
+   "minutes_late": -17.4,
+   "error_minutes_from_trials": 5.9,
+   "error_minutes_of_the_fit": 3.5,
+   "minutes_from_the_best_clock": -12.9,
+   "share_of_trials_further_off": 0.132
+  },
+  {
+   "sector": 29,
+   "cycle": -17,
+   "mid_btjd": 2103.874,
+   "minutes_late": 5.7,
+   "error_minutes_from_trials": 5.5,
+   "error_minutes_of_the_fit": 15.6,
+   "minutes_from_the_best_clock": 10.3,
+   "share_of_trials_further_off": 0.085
+  },
+  {
+   "sector": 68,
+   "cycle": 47,
+   "mid_btjd": 3160.871,
+   "minutes_late": -5.9,
+   "error_minutes_from_trials": 5.3,
+   "error_minutes_of_the_fit": 6.9,
+   "minutes_from_the_best_clock": 2.5,
+   "share_of_trials_further_off": 0.677
+  },
+  {
+   "sector": 68,
+   "cycle": 48,
+   "mid_btjd": 3177.371,
+   "minutes_late": -28.6,
+   "error_minutes_from_trials": 5.3,
+   "error_minutes_of_the_fit": 29.1,
+   "minutes_from_the_best_clock": -20.2,
+   "share_of_trials_further_off": 0.032
+  },
+  {
+   "sector": 105,
+   "cycle": 111,
+   "mid_btjd": 4217.884,
+   "minutes_late": 6.7,
+   "error_minutes_from_trials": 11.5,
+   "error_minutes_of_the_fit": 28.3,
+   "minutes_from_the_best_clock": 18.9,
+   "share_of_trials_further_off": 0.181
+  },
+  {
+   "sector": 106,
+   "cycle": 113,
+   "mid_btjd": 4250.929,
+   "minutes_late": 25.3,
+   "error_minutes_from_trials": 12.1,
+   "error_minutes_of_the_fit": 95.7,
+   "minutes_from_the_best_clock": 37.6,
+   "share_of_trials_further_off": 0.117
+  }
+ ],
+ "trials": {
+  "2": {
+   "planted": 81,
+   "middle_minutes": -0.9,
+   "error_minutes": 5.9,
+   "error_minutes_of_the_fit": 10.0
+  },
+  "28": {
+   "planted": 68,
+   "middle_minutes": 0.5,
+   "error_minutes": 5.9,
+   "error_minutes_of_the_fit": 9.1
+  },
+  "29": {
+   "planted": 71,
+   "middle_minutes": -1.1,
+   "error_minutes": 5.5,
+   "error_minutes_of_the_fit": 17.2
+  },
+  "68": {
+   "planted": 62,
+   "middle_minutes": 0.0,
+   "error_minutes": 5.3,
+   "error_minutes_of_the_fit": 9.0
+  },
+  "69": {
+   "planted": 80,
+   "middle_minutes": -0.3,
+   "error_minutes": 6.8,
+   "error_minutes_of_the_fit": 16.7
+  },
+  "96": {
+   "planted": 79,
+   "middle_minutes": 1.6,
+   "error_minutes": 9.1,
+   "error_minutes_of_the_fit": 17.2
+  },
+  "105": {
+   "planted": 72,
+   "middle_minutes": -0.6,
+   "error_minutes": 11.5,
+   "error_minutes_of_the_fit": 19.9
+  },
+  "106": {
+   "planted": 60,
+   "middle_minutes": -3.0,
+   "error_minutes": 12.1,
+   "error_minutes_of_the_fit": 68.0
+  }
+ }
+}
