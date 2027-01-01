@@ -1,0 +1,33 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name P. Forshay
+! name D. Woodworth
+! name L. Wells
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+! line CFHT programme 15BH07 (queue run 15BQ17), PI Richard Wainscoat.
+! line Rows with remarks 'single exposure': one exposure each; obsTime its mid-exposure time.
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S13837D|CCD|T14|2016-01-01T11:36:42.664Z|137.527622|36.556838|0.05|0.05|0.5|1.17|Gaia3|22.397|0.077|Pr|Gaia3|0.02|51|0.8|60||single exposure
+||S13837D|CCD|T14|2016-01-01T11:38:32.341Z|137.527578|36.556865|0.05|0.05|0.5|1.21|Gaia3|22.534|0.072|Pr|Gaia3|0.02|53|0.8|60||single exposure
+||S13837D|CCD|T14|2016-01-01T11:40:22.343Z|137.527570|36.556887|0.05|0.05|0.5|1.17|Gaia3|22.520|0.078|Pr|Gaia3|0.02|53|0.8|60||single exposure
+||S13837D|CCD|T14|2016-01-06T12:54:21.358Z|137.417503|36.609925|0.05|0.05|0.5|1.85|Gaia3|||||0.02|39|0.9|360|K|2 exposures shifted along the motion and stacked
+||S13837D|CCD|T14|2016-01-06T13:05:23.187Z|137.417332|36.610009|0.05|0.05|0.5|1.96|Gaia3|||||0.02|40|1.0|540|K|3 exposures shifted along the motion and stacked
+||S13837D|CCD|T14|2016-01-08T12:30:43.242Z|137.372184|36.630239|0.05|0.05|0.5|1.94|Gaia3|||||0.02|46|1.2|901|K|5 exposures shifted along the motion and stacked
+||S13837D|CCD|T14|2016-01-08T13:10:32.645Z|137.371531|36.630518|0.05|0.05|0.5|1.94|Gaia3|||||0.02|42|1.1|540|K|3 exposures shifted along the motion and stacked
