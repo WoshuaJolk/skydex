@@ -1,0 +1,5 @@
+sample,bin,stars,not_above_20,not_above_20_with_dropped_transit,three_part_rule,three_part_rule_and_above_20,recomputed_above_4
+three surveys,bright,39859,39579,139,2378,247,2440
+three surveys,faint,5140,4682,486,429,135,366
+APOGEE,bright,5598,5581,19,134,13,138
+APOGEE,faint,3296,3103,126,132,43,118

@@ -1,0 +1,13 @@
+sample,group,bin,stars,above_4,above_20
+three surveys,all,bright,39886,2486,281
+three surveys,all,faint,5140,814,458
+three surveys,GALAH,bright,2178,53,7
+three surveys,GALAH,faint,2557,344,196
+three surveys,RAVE,bright,10602,765,111
+three surveys,RAVE,faint,667,102,59
+three surveys,LAMOST,bright,27106,1668,163
+three surveys,LAMOST,faint,1916,368,203
+three surveys,tight,bright,3862,152,12
+three surveys,tight,faint,2622,358,203
+APOGEE,all,bright,5602,143,17
+APOGEE,all,faint,3298,297,193
