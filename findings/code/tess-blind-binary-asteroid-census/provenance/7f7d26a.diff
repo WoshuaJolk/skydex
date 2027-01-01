@@ -1,0 +1,444 @@
+commit 7f7d26a05bac73bb111c45dff7de60fa8c2379f0
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 20:52:51 2026 +0000
+
+    Kimi round 2: prediction generator, 30 min sigma, ground alias scores, v1 held-out results restored
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019eqVn5SPQu2fmnorgrdKqi
+
+diff --git a/ephem/ops_2027_eclipse_predictions.csv b/ephem/ops_2027_eclipse_predictions.csv
+index 4fad558..cdad186 100644
+--- a/ephem/ops_2027_eclipse_predictions.csv
++++ b/ephem/ops_2027_eclipse_predictions.csv
+@@ -1,157 +1,157 @@
+ mid_time_UTC,dip,one_sigma_min
+-2027-04-16 04:33,deeper,16
+-2027-04-16 13:58,shallower,16
+-2027-04-16 23:20,deeper,16
+-2027-04-17 08:45,shallower,16
+-2027-04-17 18:07,deeper,16
+-2027-04-18 03:32,shallower,16
+-2027-04-18 12:54,deeper,16
+-2027-04-18 22:19,shallower,16
+-2027-04-19 07:41,deeper,16
+-2027-04-19 17:06,shallower,16
+-2027-04-20 02:29,deeper,16
+-2027-04-20 11:53,shallower,16
+-2027-04-20 21:16,deeper,16
+-2027-04-21 06:41,shallower,16
+-2027-04-21 16:03,deeper,16
+-2027-04-22 01:28,shallower,16
+-2027-04-22 10:50,deeper,16
+-2027-04-22 20:15,shallower,16
+-2027-04-23 05:37,deeper,16
+-2027-04-23 15:02,shallower,16
+-2027-04-24 00:24,deeper,16
+-2027-04-24 09:49,shallower,16
+-2027-04-24 19:11,deeper,16
+-2027-04-25 04:36,shallower,16
+-2027-04-25 13:58,deeper,16
+-2027-04-25 23:23,shallower,16
+-2027-04-26 08:45,deeper,16
+-2027-04-26 18:10,shallower,16
+-2027-04-27 03:32,deeper,16
+-2027-04-27 12:57,shallower,16
+-2027-04-27 22:19,deeper,16
+-2027-04-28 07:44,shallower,16
+-2027-04-28 17:06,deeper,16
+-2027-04-29 02:31,shallower,16
+-2027-04-29 11:53,deeper,16
+-2027-04-29 21:18,shallower,16
+-2027-04-30 06:40,deeper,16
+-2027-04-30 16:05,shallower,16
+-2027-05-01 01:27,deeper,16
+-2027-05-01 10:52,shallower,16
+-2027-05-01 20:14,deeper,16
+-2027-05-02 05:39,shallower,16
+-2027-05-02 15:01,deeper,16
+-2027-05-03 00:26,shallower,16
+-2027-05-03 09:48,deeper,16
+-2027-05-03 19:13,shallower,16
+-2027-05-04 04:36,deeper,16
+-2027-05-04 14:01,shallower,16
+-2027-05-04 23:23,deeper,16
+-2027-05-05 08:48,shallower,16
+-2027-05-05 18:10,deeper,16
+-2027-05-06 03:35,shallower,16
+-2027-05-06 12:57,deeper,16
+-2027-05-06 22:22,shallower,16
+-2027-05-07 07:44,deeper,16
+-2027-05-07 17:09,shallower,16
+-2027-05-08 02:31,deeper,16
+-2027-05-08 11:56,shallower,16
+-2027-05-08 21:18,deeper,16
+-2027-05-09 06:43,shallower,16
+-2027-05-09 16:05,deeper,16
+-2027-05-10 01:30,shallower,16
+-2027-05-10 10:52,deeper,16
+-2027-05-10 20:17,shallower,16
+-2027-05-11 05:39,deeper,16
+-2027-05-11 15:04,shallower,16
+-2027-05-12 00:26,deeper,16
+-2027-05-12 09:51,shallower,16
+-2027-05-12 19:13,deeper,16
+-2027-05-13 04:38,shallower,16
+-2027-05-13 14:00,deeper,16
+-2027-05-13 23:25,shallower,16
+-2027-05-14 08:48,deeper,16
+-2027-05-14 18:13,shallower,16
+-2027-05-15 03:35,deeper,16
+-2027-05-15 13:00,shallower,16
+-2027-05-15 22:22,deeper,16
+-2027-05-16 07:47,shallower,16
+-2027-05-16 17:09,deeper,16
+-2027-05-17 02:34,shallower,16
+-2027-05-17 11:56,deeper,16
+-2027-05-17 21:21,shallower,16
+-2027-05-18 06:43,deeper,16
+-2027-05-18 16:08,shallower,16
+-2027-05-19 01:30,deeper,16
+-2027-05-19 10:55,shallower,16
+-2027-05-19 20:17,deeper,16
+-2027-05-20 05:42,shallower,16
+-2027-05-20 15:04,deeper,16
+-2027-05-21 00:29,shallower,16
+-2027-05-21 09:51,deeper,16
+-2027-05-21 19:16,shallower,16
+-2027-05-22 04:39,deeper,16
+-2027-05-22 14:03,shallower,16
+-2027-05-22 23:26,deeper,16
+-2027-05-23 08:51,shallower,16
+-2027-05-23 18:13,deeper,16
+-2027-05-24 03:38,shallower,16
+-2027-05-24 13:00,deeper,16
+-2027-05-24 22:25,shallower,16
+-2027-05-25 07:47,deeper,16
+-2027-05-25 17:12,shallower,16
+-2027-05-26 02:34,deeper,16
+-2027-05-26 11:59,shallower,16
+-2027-05-26 21:21,deeper,16
+-2027-05-27 06:46,shallower,16
+-2027-05-27 16:08,deeper,16
+-2027-05-28 01:33,shallower,16
+-2027-05-28 10:55,deeper,16
+-2027-05-28 20:20,shallower,16
+-2027-05-29 05:42,deeper,16
+-2027-05-29 15:07,shallower,16
+-2027-05-30 00:30,deeper,16
+-2027-05-30 09:55,shallower,16
+-2027-05-30 19:17,deeper,16
+-2027-05-31 04:42,shallower,16
+-2027-05-31 14:04,deeper,16
+-2027-05-31 23:29,shallower,16
+-2027-06-01 08:51,deeper,16
+-2027-06-01 18:16,shallower,16
+-2027-06-02 03:38,deeper,16
+-2027-06-02 13:03,shallower,16
+-2027-06-02 22:25,deeper,16
+-2027-06-03 07:50,shallower,16
+-2027-06-03 17:12,deeper,16
+-2027-06-04 02:37,shallower,16
+-2027-06-04 11:59,deeper,16
+-2027-06-04 21:24,shallower,16
+-2027-06-05 06:46,deeper,16
+-2027-06-05 16:11,shallower,16
+-2027-06-06 01:34,deeper,16
+-2027-06-06 10:59,shallower,16
+-2027-06-06 20:21,deeper,16
+-2027-06-07 05:46,shallower,16
+-2027-06-07 15:08,deeper,16
+-2027-06-08 00:33,shallower,16
+-2027-06-08 09:55,deeper,16
+-2027-06-08 19:20,shallower,16
+-2027-06-09 04:42,deeper,16
+-2027-06-09 14:07,shallower,16
+-2027-06-09 23:29,deeper,16
+-2027-06-10 08:54,shallower,16
+-2027-06-10 18:16,deeper,16
+-2027-06-11 03:41,shallower,16
+-2027-06-11 13:03,deeper,16
+-2027-06-11 22:28,shallower,16
+-2027-06-12 07:51,deeper,16
+-2027-06-12 17:16,shallower,16
+-2027-06-13 02:38,deeper,16
+-2027-06-13 12:03,shallower,16
+-2027-06-13 21:25,deeper,17
+-2027-06-14 06:50,shallower,17
+-2027-06-14 16:12,deeper,17
+-2027-06-15 01:37,shallower,17
+-2027-06-15 10:59,deeper,17
+-2027-06-15 20:24,shallower,17
++2027-04-16 04:33,deeper,30
++2027-04-16 13:58,shallower,30
++2027-04-16 23:20,deeper,30
++2027-04-17 08:45,shallower,30
++2027-04-17 18:07,deeper,30
++2027-04-18 03:32,shallower,30
++2027-04-18 12:54,deeper,30
++2027-04-18 22:19,shallower,30
++2027-04-19 07:41,deeper,30
++2027-04-19 17:06,shallower,30
++2027-04-20 02:29,deeper,30
++2027-04-20 11:53,shallower,30
++2027-04-20 21:16,deeper,30
++2027-04-21 06:41,shallower,30
++2027-04-21 16:03,deeper,30
++2027-04-22 01:28,shallower,30
++2027-04-22 10:50,deeper,30
++2027-04-22 20:15,shallower,30
++2027-04-23 05:37,deeper,30
++2027-04-23 15:02,shallower,30
++2027-04-24 00:24,deeper,30
++2027-04-24 09:49,shallower,30
++2027-04-24 19:11,deeper,30
++2027-04-25 04:36,shallower,30
++2027-04-25 13:58,deeper,30
++2027-04-25 23:23,shallower,30
++2027-04-26 08:45,deeper,30
++2027-04-26 18:10,shallower,30
++2027-04-27 03:32,deeper,30
++2027-04-27 12:57,shallower,30
++2027-04-27 22:19,deeper,30
++2027-04-28 07:44,shallower,30
++2027-04-28 17:06,deeper,30
++2027-04-29 02:31,shallower,30
++2027-04-29 11:53,deeper,30
++2027-04-29 21:18,shallower,30
++2027-04-30 06:40,deeper,30
++2027-04-30 16:05,shallower,30
++2027-05-01 01:27,deeper,30
++2027-05-01 10:52,shallower,30
++2027-05-01 20:14,deeper,30
++2027-05-02 05:39,shallower,30
++2027-05-02 15:01,deeper,30
++2027-05-03 00:26,shallower,30
++2027-05-03 09:48,deeper,30
++2027-05-03 19:13,shallower,30
++2027-05-04 04:36,deeper,30
++2027-05-04 14:01,shallower,30
++2027-05-04 23:23,deeper,30
++2027-05-05 08:48,shallower,30
++2027-05-05 18:10,deeper,30
++2027-05-06 03:35,shallower,30
++2027-05-06 12:57,deeper,30
++2027-05-06 22:22,shallower,30
++2027-05-07 07:44,deeper,30
++2027-05-07 17:09,shallower,30
++2027-05-08 02:31,deeper,30
++2027-05-08 11:56,shallower,30
++2027-05-08 21:18,deeper,30
++2027-05-09 06:43,shallower,30
++2027-05-09 16:05,deeper,30
++2027-05-10 01:30,shallower,30
++2027-05-10 10:52,deeper,30
++2027-05-10 20:17,shallower,30
++2027-05-11 05:39,deeper,30
++2027-05-11 15:04,shallower,30
++2027-05-12 00:26,deeper,30
++2027-05-12 09:51,shallower,30
++2027-05-12 19:13,deeper,30
++2027-05-13 04:38,shallower,30
++2027-05-13 14:00,deeper,30
++2027-05-13 23:25,shallower,30
++2027-05-14 08:48,deeper,30
++2027-05-14 18:13,shallower,30
++2027-05-15 03:35,deeper,30
++2027-05-15 13:00,shallower,30
++2027-05-15 22:22,deeper,30
++2027-05-16 07:47,shallower,30
++2027-05-16 17:09,deeper,30
++2027-05-17 02:34,shallower,30
++2027-05-17 11:56,deeper,30
++2027-05-17 21:21,shallower,30
++2027-05-18 06:43,deeper,30
++2027-05-18 16:08,shallower,30
++2027-05-19 01:30,deeper,30
++2027-05-19 10:55,shallower,30
++2027-05-19 20:17,deeper,30
++2027-05-20 05:42,shallower,30
++2027-05-20 15:04,deeper,30
++2027-05-21 00:29,shallower,30
++2027-05-21 09:51,deeper,30
++2027-05-21 19:16,shallower,30
++2027-05-22 04:39,deeper,30
++2027-05-22 14:03,shallower,30
++2027-05-22 23:26,deeper,30
++2027-05-23 08:51,shallower,30
++2027-05-23 18:13,deeper,30
++2027-05-24 03:38,shallower,30
++2027-05-24 13:00,deeper,30
++2027-05-24 22:25,shallower,30
++2027-05-25 07:47,deeper,30
++2027-05-25 17:12,shallower,30
++2027-05-26 02:34,deeper,30
++2027-05-26 11:59,shallower,30
++2027-05-26 21:21,deeper,30
++2027-05-27 06:46,shallower,30
++2027-05-27 16:08,deeper,30
++2027-05-28 01:33,shallower,30
++2027-05-28 10:55,deeper,30
++2027-05-28 20:20,shallower,30
++2027-05-29 05:42,deeper,30
++2027-05-29 15:07,shallower,30
++2027-05-30 00:30,deeper,30
++2027-05-30 09:55,shallower,30
++2027-05-30 19:17,deeper,30
++2027-05-31 04:42,shallower,30
++2027-05-31 14:04,deeper,30
++2027-05-31 23:29,shallower,30
++2027-06-01 08:51,deeper,30
++2027-06-01 18:16,shallower,30
++2027-06-02 03:38,deeper,30
++2027-06-02 13:03,shallower,30
++2027-06-02 22:25,deeper,30
++2027-06-03 07:50,shallower,30
++2027-06-03 17:12,deeper,30
++2027-06-04 02:37,shallower,30
++2027-06-04 11:59,deeper,30
++2027-06-04 21:24,shallower,30
++2027-06-05 06:46,deeper,30
++2027-06-05 16:11,shallower,30
++2027-06-06 01:34,deeper,30
++2027-06-06 10:59,shallower,30
++2027-06-06 20:21,deeper,30
++2027-06-07 05:46,shallower,30
++2027-06-07 15:08,deeper,30
++2027-06-08 00:33,shallower,30
++2027-06-08 09:55,deeper,30
++2027-06-08 19:20,shallower,30
++2027-06-09 04:42,deeper,30
++2027-06-09 14:07,shallower,30
++2027-06-09 23:29,deeper,30
++2027-06-10 08:54,shallower,30
++2027-06-10 18:16,deeper,30
++2027-06-11 03:41,shallower,30
++2027-06-11 13:03,deeper,30
++2027-06-11 22:28,shallower,30
++2027-06-12 07:51,deeper,30
++2027-06-12 17:16,shallower,30
++2027-06-13 02:38,deeper,30
++2027-06-13 12:03,shallower,30
++2027-06-13 21:25,deeper,30
++2027-06-14 06:50,shallower,30
++2027-06-14 16:12,deeper,30
++2027-06-15 01:37,shallower,30
++2027-06-15 10:59,deeper,30
++2027-06-15 20:24,shallower,30
+diff --git a/ephem/ops_predict.py b/ephem/ops_predict.py
+new file mode 100644
+index 0000000..6fb801f
+--- /dev/null
++++ b/ephem/ops_predict.py
+@@ -0,0 +1,29 @@
++"""Regenerate ops_2027_eclipse_predictions.csv (geocentric UTC mid-eclipse times, 15 Apr-15 Jun 2027).
++Inputs: joint_T0.json (P, emission-time epoch T0e_jd in TDB) and ops2027.csv (JPL Horizons geocentric
++daily positions; column 8 = geocentric distance delta in AU).  Chain:
++  t_emit = T0e + (n + k*off2) * P          (k=0 deeper dip, k=1 shallower dip)
++  t_obs  = t_emit + delta_geo(t_obs)/c     (iterated)
++  UTC    = TDB - 69.184 s                  (TT-UTC = 69.184 s; TDB-TT < 2 ms ignored)
++one_sigma_min is passed on the command line (see draft for how it is set)."""
++import json, sys, csv, numpy as np
++from datetime import datetime, timedelta
++SIG = sys.argv[1] if len(sys.argv) > 1 else '30'
++J = json.load(open('joint_T0.json')); P = J['P']/24; T0e = J['T0e_jd']; OFF2 = 0.50125
++C_AU_D = 173.1446327                        # AU per day
++rows = [l.split(',') for l in open('ops2027.csv') if l.strip()]
++def jd(s): d = datetime.strptime(s.strip(), '%Y-%b-%d %H:%M'); return 2440587.5 + (d - datetime(1970,1,1)).total_seconds()/86400
++tj = np.array([jd(r[0]) for r in rows]); dl = np.array([float(r[7]) for r in rows])
++lo, hi = jd('2027-Apr-16 00:00'), jd('2027-Jun-15 23:59')
++out = []
++for n in range(int((lo - T0e)/P) - 2, int((hi - T0e)/P) + 2):
++    for k, name in ((0, 'deeper'), (1, 'shallower')):
++        te = T0e + (n + k*OFF2)*P; to = te
++        for _ in range(4): to = te + np.interp(to, tj, dl)/C_AU_D
++        utc = to - 69.184/86400
++        if lo <= utc <= hi:
++            out.append((datetime(1970,1,1) + timedelta(days=utc - 2440587.5), name))
++out.sort()
++w = csv.writer(open('ops_2027_eclipse_predictions.csv', 'w', newline=''))
++w.writerow(['mid_time_UTC', 'dip', 'one_sigma_min'])
++for d, name in out: w.writerow([d.strftime('%Y-%m-%d %H:%M'), name, SIG])
++print(len(out), 'events written')
+diff --git a/ground/alias_ground.py b/ground/alias_ground.py
+new file mode 100644
+index 0000000..98373b8
+--- /dev/null
++++ b/ground/alias_ground.py
+@@ -0,0 +1,14 @@
++import numpy as np
++def power(t,r,P,nh=2):
++    w=2*np.pi*t/(P/24); X=[np.ones_like(t)]
++    for k in range(1,nh+1): X+= [np.cos(k*w),np.sin(k*w)]
++    X=np.array(X).T; b,*_=np.linalg.lstsq(X,r,rcond=None)
++    return 1-np.sum((r-X@b)**2)/np.sum((r-r.mean())**2)
++for f,Ps in (('obs_2736_fold.npz',[18.77086,18.7848,18.785195,18.7859,18.799322]),('obs_10400_fold.npz',[29.5997,29.6177,29.6364,29.6536,29.6729,29.68])):
++  d=np.load(f); t=d['te']; r=d['res']
++  print(f,'N',len(t),'span yr %.1f'%((t.max()-t.min())/365.25))
++  for p in Ps: print('  P %.6f  var explained %.5f'%(p,power(t,r,p)))
++  g=np.arange(min(Ps)-0.02,max(Ps)+0.02,0.00002); pg=np.array([power(t,r,p) for p in g])
++  i=[k for k in range(1,len(g)-1) if pg[k]>pg[k-1] and pg[k]>=pg[k+1]]
++  i=sorted(i,key=lambda k:-pg[k])[:6]
++  print('  top local maxima',[(round(g[k],5),round(pg[k],5)) for k in i])
+diff --git a/held/results_v1.json b/held/results_v1.json
+new file mode 100644
+index 0000000..f63c1b2
+--- /dev/null
++++ b/held/results_v1.json
+@@ -0,0 +1,55 @@
++{
++ "2736_s42": {
++  "status": "PASS",
++  "days": 23.321461014727902,
++  "sd": 0.07938752746159249,
++  "spin_fit_h": 21.100399999999997,
++  "P": 18.79078316071112,
++  "S": 11.314776843796604,
++  "Sjk": 4.364362702001297,
++  "deeper_dip_offset_h": 0.09393500000000007,
++  "depth1": 0.11285324674787058,
++  "depth2": 0.06243640310589965,
++  "other_dip_offset_from_half_h": -0.6575449999999995
++ },
++ "2736_s62": {
++  "status": "PASS",
++  "days": 23.389173998341903,
++  "sd": 0.051611668674723304,
++  "spin_fit_h": 10.550199999999998,
++  "P": 18.789944205786384,
++  "S": 17.33199140113457,
++  "Sjk": 8.715904591405547
++ },
++ "10400_s22": {
++  "status": "PASS",
++  "days": 19.24993896484375,
++  "sd": 0.05373742309617755,
++  "spin_fit_h": 3.130749034529606,
++  "P": 29.713017601966698,
++  "S": 8.084873376493277,
++  "Sjk": 4.13854822284841
++ },
++ "10400_s92": {
++  "status": "UNTESTABLE",
++  "why": "noisy"
++ },
++ "2419_s70": {
++  "status": "PASS",
++  "days": 23.11270375577078,
++  "sd": 0.04858486291816563,
++  "spin_fit_h": 2.4118,
++  "P": 20.551503632947636,
++  "S": 13.021776498511063,
++  "Sjk": 4.577935038693728
++ },
++ "2419_s91": {
++  "status": "FAIL",
++  "days": 13.332941107006263,
++  "sd": 0.10979238241720601,
++  "spin_fit_h": 2.4118,
++  "P": 20.69637497400381,
++  "S": 4.726809092537357,
++  "Sjk": 0.8796453673265735
++ }
++}
+\ No newline at end of file

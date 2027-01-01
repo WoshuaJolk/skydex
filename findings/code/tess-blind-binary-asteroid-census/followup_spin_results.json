@@ -1,0 +1,445 @@
+{
+ "2131": {
+  "name": "Mayall (1975 RA)",
+  "grp": "known",
+  "sectors": [
+   [
+    "100",
+    5.1341
+   ],
+   [
+    "15",
+    2.5713
+   ],
+   [
+    "36",
+    3.8497
+   ],
+   [
+    "60",
+    2.565
+   ]
+  ],
+  "FAST": true
+ },
+ "5536": {
+  "name": "Honeycutt (1955 QN)",
+  "grp": "known",
+  "sectors": [
+   [
+    "34",
+    3.5845
+   ],
+   [
+    "71",
+    1.7908
+   ],
+   [
+    "91",
+    5.3667
+   ]
+  ],
+  "FAST": false
+ },
+ "6086": {
+  "name": "Vrchlicky (1987 VU)",
+  "grp": "known",
+  "sectors": [
+   [
+    "2",
+    2.7683
+   ],
+   [
+    "70",
+    2.7683
+   ],
+   [
+    "71",
+    2.7683
+   ]
+  ],
+  "FAST": true
+ },
+ "2736": {
+  "name": "Ops (1979 OC)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "42",
+    2.7615
+   ],
+   [
+    "43",
+    2.7615
+   ],
+   [
+    "62",
+    8.1745
+   ],
+   [
+    "81",
+    2.7615
+   ]
+  ],
+  "FAST": true
+ },
+ "10400": {
+  "name": "Hakkaisan (1997 VX)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "22",
+    2.7683
+   ],
+   [
+    "39",
+    2.7615
+   ],
+   [
+    "59",
+    2.7683
+   ],
+   [
+    "92",
+    2.7683
+   ],
+   [
+    "96",
+    2.7683
+   ]
+  ],
+  "FAST": true
+ },
+ "9297": {
+  "name": "Marchuk (1984 MP)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "63",
+    14.6472
+   ],
+   [
+    "82",
+    14.6472
+   ]
+  ],
+  "FAST": false
+ },
+ "4541": {
+  "name": "Mizuno (1989 AF)",
+  "grp": "known",
+  "sectors": [
+   [
+    "28",
+    2.8303
+   ],
+   [
+    "46",
+    39.4878
+   ]
+  ],
+  "FAST": false
+ },
+ "3036": {
+  "name": "Krat (1937 TO)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "69",
+    8.5447
+   ],
+   [
+    "86",
+    8.5447
+   ]
+  ],
+  "FAST": false
+ },
+ "3310": {
+  "name": "Patsy (1931 TS2)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "31",
+    23.6681
+   ],
+   [
+    "97",
+    23.6681
+   ]
+  ],
+  "FAST": false
+ },
+ "2019": {
+  "name": "van Albada (1935 SX1)",
+  "grp": "known",
+  "sectors": [
+   [
+    "55",
+    5.4599
+   ],
+   [
+    "72",
+    1.7645
+   ],
+   [
+    "91",
+    5.4599
+   ]
+  ],
+  "FAST": false
+ },
+ "2196": {
+  "name": "Ellicott (1965 BC)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "45",
+    16.1227
+   ],
+   [
+    "62",
+    16.1227
+   ]
+  ],
+  "FAST": false
+ },
+ "818": {
+  "name": "Kapteynia (A916 DF)",
+  "grp": "impostor",
+  "sectors": [
+   [
+    "106",
+    17.4866
+   ],
+   [
+    "60",
+    17.4437
+   ]
+  ],
+  "FAST": false
+ },
+ "2692": {
+  "name": "Chkalov (1976 YT3)",
+  "grp": "impostor",
+  "sectors": [
+   [
+    "62",
+    6.5828
+   ],
+   [
+    "81",
+    3.2968
+   ],
+   [
+    "9",
+    6.5828
+   ]
+  ],
+  "FAST": false
+ },
+ "1255": {
+  "name": "Schilowa (1932 NC)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "56",
+    38.4332
+   ],
+   [
+    "72",
+    38.2445
+   ]
+  ],
+  "FAST": false
+ },
+ "3378": {
+  "name": "Susanvictoria (A922 WB)",
+  "grp": "known",
+  "sectors": [
+   [
+    "47",
+    2.5586
+   ],
+   [
+    "84",
+    5.1215
+   ]
+  ],
+  "FAST": false
+ },
+ "3749": {
+  "name": "Balam (1982 BG1)",
+  "grp": "known",
+  "sectors": [
+   [
+    "46",
+    2.8026
+   ],
+   [
+    "85",
+    5.6097
+   ],
+   [
+    "9",
+    35.0021
+   ]
+  ],
+  "FAST": false
+ },
+ "4215": {
+  "name": "Kamo (1987 VE1)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "44",
+    10.0516
+   ],
+   [
+    "63",
+    10.0269
+   ],
+   [
+    "8",
+    10.0269
+   ],
+   [
+    "82",
+    10.0269
+   ]
+  ],
+  "FAST": false
+ },
+ "2865": {
+  "name": "Laurel (1935 OK)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "59",
+    34.1513
+   ],
+   [
+    "92",
+    18.8729
+   ]
+  ],
+  "FAST": false
+ },
+ "1940": {
+  "name": "Whipple (1975 CA)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "11",
+    3.2968
+   ],
+   [
+    "43",
+    6.599
+   ]
+  ],
+  "FAST": false
+ },
+ "2687": {
+  "name": "Tortali (1982 HG)",
+  "grp": "impostor",
+  "sectors": [
+   [
+    "50",
+    19.6308
+   ],
+   [
+    "70",
+    19.6308
+   ]
+  ],
+  "FAST": false
+ },
+ "2140": {
+  "name": "Kemerovo (1970 PE)",
+  "grp": "impostor",
+  "sectors": [
+   [
+    "56",
+    8.6719
+   ],
+   [
+    "90",
+    8.6719
+   ]
+  ],
+  "FAST": false
+ },
+ "7225": {
+  "name": "Huntress (1983 BH)",
+  "grp": "known",
+  "sectors": [
+   [
+    "43",
+    2.4418
+   ],
+   [
+    "9",
+    3.3873
+   ]
+  ],
+  "FAST": false
+ },
+ "1471": {
+  "name": "Tornio (1938 SL1)",
+  "grp": "impostor",
+  "sectors": [
+   [
+    "102",
+    5.8064
+   ],
+   [
+    "36",
+    2.8937
+   ]
+  ],
+  "FAST": false
+ },
+ "1830": {
+  "name": "Pogson (1968 HA)",
+  "grp": "known",
+  "sectors": [
+   [
+    "4",
+    5.1341
+   ],
+   [
+    "42",
+    2.5713
+   ],
+   [
+    "43",
+    2.5713
+   ]
+  ],
+  "FAST": true
+ },
+ "2419": {
+  "name": "Moldavia (1974 SJ)",
+  "grp": "unexplained",
+  "sectors": [
+   [
+    "34",
+    2.4119
+   ],
+   [
+    "70",
+    2.4119
+   ],
+   [
+    "71",
+    2.4119
+   ],
+   [
+    "91",
+    2.4178
+   ]
+  ],
+  "FAST": true
+ }
+}

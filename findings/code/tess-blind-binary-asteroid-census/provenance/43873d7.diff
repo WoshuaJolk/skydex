@@ -1,0 +1,249 @@
+commit 43873d754a96755689a4daeeb91acd46a5b2aa5d
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 09:18:08 2026 +0000
+
+    Freeze blind census rule before scoring census light curves
+
+diff --git a/FROZEN_BLIND.md b/FROZEN_BLIND.md
+new file mode 100644
+index 0000000..d968e55
+--- /dev/null
++++ b/FROZEN_BLIND.md
+@@ -0,0 +1,8 @@
++# Blind TESS moon census rule (frozen 2026-12-31 before scoring any census light curve)
++- Light curves: s3phot.py (unchanged), cleaning as test_lc.py (unchanged).
++- Per sector: blind.py scans 6 h .. min(150 h, baseline/4), skipping 0.25..4 x spin harmonics (+/-3%); keeps top 5 peaks with jackknife Sjk.
++- Replication (rep.py): for sector A peaks with Sjk>=4.0, targeted search in a sector B of the same asteroid from a different season (sector numbers differ by >=10) within +/-1.5% of P_A. Score = min(Sjk_A, Sjk_B).
++- DETECTION: score >= 5.0. CANDIDATE (needs more data): 4.0 <= score < 5.0.
++- Calibration (cal_rep.py, b_cal.jsonl): control season-pairs 0/304 at >=5 (max 4.83: 4673 at 21.4 h; 805 at 47 h 4.31);
++  mismatched control pairs 0/1498 at >=5; known binaries 5/46 pairs (5319, 3669, 1803, 2037) at >=5 at their orbit; 5549 scores 4.5 (candidate tier).
++- Every detection is then vetted by hand (pixels, apertures, timing) before any claim.
+diff --git a/blind.py b/blind.py
+new file mode 100644
+index 0000000..2709efb
+--- /dev/null
++++ b/blind.py
+@@ -0,0 +1,47 @@
++"""Blind mutual-event scan of one TESS asteroid light curve (period unknown).
++Same cleaning as the frozen Gaia test (test_lc.py); then scan 6 h .. min(150 h, baseline/4), skipping
++spin harmonics, and keep the top peaks with their jackknife score."""
++import numpy as np, sys, json
++sys.path.insert(0,'/root/work/scripts'); import esearch as E
++HARM=sorted({n/k for n in range(1,5) for k in range(1,5)})
++def prep(fn,spin_h):
++    L=E.load(fn)
++    if L is None: return None,'no data'
++    t,m,c=L; z=np.load(fn); _,cf=E.clean_flux(z)
++    if len(t)<200 or cf<0.4: return None,'thin'
++    k=E.trim_edges(t,m)&E.calm(t,m); t,m=t[k],m[k]
++    if len(t)<200: return None,'thin'
++    m=E.detrend(t,m)
++    P,r=E.spin_fit(t,m,spin_h if spin_h else None)
++    sd=E.robust_sd(r)
++    k=(r>-5*sd)&(r<max(5*sd,0.6)); t,r=t[k],r[k]; r=np.clip(r,-4*sd,4*sd)
++    if sd>0.12: return None,'noisy'
++    return (t,r,P,sd),'ok'
++def peaks(t,r,P,lo=6.,hi=150.,skip_extra=(),top=5,fixed=None):
++    T=t.max()-t.min(); hi=min(hi,T*24/4)
++    H=np.array(HARM)*P if P else np.array([])
++    def skip(x): return (len(H) and (np.abs(x/H-1)<0.03).any()) or any(abs(x/e-1)<0.01 for e in skip_extra)
++    sd=E.robust_sd(r); rf=E.red_factor(r)
++    if fixed: lo,hi=fixed
++    grid=[]; x=lo/24
++    while x<=hi/24: grid.append(x); x*=1+0.02*x/T
++    res=[]
++    for p in grid:
++        if skip(p*24): continue
++        s,a=E.pair_stat(t,r,p,sd,rf)
++        if np.isfinite(s): res.append((s,p*24,a))
++    if not res: return []
++    res.sort(key=lambda z:-z[0]); out=[]
++    for s,p,a in res:
++        if any(abs(p/q-1)<0.02 for _,q,_,_ in out): continue
++        out.append((s,p,a,E.jackknife(t,r,p,a,sd,rf)))
++        if len(out)>=top: break
++    return [dict(S=float(s),P=float(p),phase=a,Sjk=float(j)) for s,p,a,j in out]
++def run(fn,spin_h):
++    d,why=prep(fn,spin_h)
++    if d is None: return {'testable':False,'why':why}
++    t,r,P,sd=d
++    if (t.max()-t.min())*24/4<6: return {'testable':False,'why':'short'}
++    return {'testable':True,'sd':float(sd),'spin_fit_h':float(P),'days':float(t.max()-t.min()),'peaks':peaks(t,r,P)}
++if __name__=='__main__':
++    print(json.dumps(run(sys.argv[1],float(sys.argv[2]) if len(sys.argv)>2 else None)))
+diff --git a/blind_all.py b/blind_all.py
+new file mode 100644
+index 0000000..4199dd3
+--- /dev/null
++++ b/blind_all.py
+@@ -0,0 +1,15 @@
++import sys,os,json,glob,concurrent.futures as cf
++sys.path.insert(0,'/root/work/census'); import blind
++sp=json.load(open('/root/work/census/spin.json'))
++dirs=sys.argv[2:]; out=sys.argv[1]
++done=set()
++if os.path.exists(out):
++    for l in open(out): done.add(json.loads(l)['file'])
++fs=[f for d in dirs for f in sorted(glob.glob(f'/root/work/{d}/*.npz')) if f not in done]
++def one(f):
++    num=os.path.basename(f).split('_')[0]
++    try: r=blind.run(f,sp.get(num))
++    except Exception as e: r={'testable':False,'why':'ERR '+str(e)[:100]}
++    r['file']=f; r['num']=num; r['sector']=int(os.path.basename(f).split('_s')[1][:-4]); return r
++with cf.ProcessPoolExecutor(2) as ex, open(out,'a') as fo:
++    for r in ex.map(one,fs,chunksize=4): fo.write(json.dumps(r)+'\n'); fo.flush()
+diff --git a/cal_rep.py b/cal_rep.py
+new file mode 100644
+index 0000000..252e384
+--- /dev/null
++++ b/cal_rep.py
+@@ -0,0 +1,34 @@
++import json,sys,numpy as np,collections,random
++sys.path.insert(0,'/root/work/census'); import rep
++R=[json.loads(l) for l in open('census/b_cal.jsonl')]
++R=[r for r in R if r['testable'] and r['peaks']]
++def season_pairs(rs):
++    by=collections.defaultdict(list)
++    for r in rs: by[r['num']].append(r)
++    out=[]
++    for n,v in by.items():
++        for a in v:
++            for b in v:
++                if abs(a['sector']-b['sector'])>=10: out.append((a,b))
++    return out
++res={}
++for grp in ('s3d','s3s','s3k','s3g'):
++    rs=[r for r in R if f'/{grp}/' in r['file']]
++    pr=season_pairs(rs); sc=[]
++    for a,b in pr:
++        s=rep.pair_score(a['file'],b['file'],a['num'],b['num'],a['peaks'])
++        sc.append((a['num'],a['sector'],b['sector'],s))
++    res[grp]=sc
++    v=np.array([x[3]['score'] if x[3] else 0 for x in sc])
++    print(grp,'pairs',len(sc),'score>=3',(v>=3).sum(),'>=4',(v>=4).sum(),'>=5',(v>=5).sum(),flush=True)
++    for x in sorted(sc,key=lambda x:-(x[3]['score'] if x[3] else 0))[:6]: print('  ',x)
++# mismatched null from controls: A from one control asteroid, B from another
++ctl=[r for r in R if '/s3d/' in r['file'] or '/s3s/' in r['file']]
++random.seed(1); mm=[]
++for _ in range(1500):
++    a,b=random.sample(ctl,2)
++    if a['num']==b['num']: continue
++    s=rep.pair_score(a['file'],b['file'],a['num'],b['num'],a['peaks'])
++    mm.append(s['score'] if s else 0)
++mm=np.array(mm); print('mismatched',len(mm),'>=3',(mm>=3).sum(),'>=4',(mm>=4).sum(),'>=5',(mm>=5).sum())
++json.dump({k:[[a,b,c,d] for a,b,c,d in v] for k,v in res.items()},open('census/cal_rep.json','w'))
+diff --git a/cover_all.py b/cover_all.py
+new file mode 100644
+index 0000000..f24c8e6
+--- /dev/null
++++ b/cover_all.py
+@@ -0,0 +1,55 @@
++import pickle,numpy as np,json,tess_stars2px as t
++rows=[r for r in pickle.load(open('mpcorb.pkl','rb')) if r[1]<=14.0]
++num=np.array([r[0] for r in rows]);H=np.array([r[1] for r in rows]);G=np.array([r[2] for r in rows])
++M0,w,O,inc,e,n,a=[np.radians(np.array([r[k] for r in rows])) if k<8 else np.array([r[k] for r in rows]) for k in (4,5,6,7,8,9,10)]
++n=np.degrees(n) if False else np.array([r[9] for r in rows]) # deg/day
++JD0=2461200.5  # 2026-06-09.0 TT (K2669)
++eps=np.radians(23.43928)
++def kep(M,e):
++    E=M.copy()
++    for _ in range(30): E=E-(E-e*np.sin(E)-M)/(1-e*np.cos(E))
++    return E
++def helio(JD,M0,w,O,inc,e,n,a):
++    M=M0+np.radians(n*(JD-JD0)); E=kep(np.mod(M,2*np.pi),e)
++    x=a*(np.cos(E)-e); y=a*np.sqrt(1-e*e)*np.sin(E)
++    cw,sw,cO,sO,ci,si=np.cos(w),np.sin(w),np.cos(O),np.sin(O),np.cos(inc),np.sin(inc)
++    X=(cw*cO-sw*sO*ci)*x+(-sw*cO-cw*sO*ci)*y
++    Y=(cw*sO+sw*cO*ci)*x+(-sw*sO+cw*cO*ci)*y
++    Z=(sw*si)*x+(cw*si)*y
++    return X,Y,Z
++# Earth (J2000 ecliptic) mean elements
++def earth(JD):
++    d=JD-2451545.0
++    L=np.radians(100.46457+0.98560911*d); wp=np.radians(102.93768); e=0.0167086
++    M=L-wp; E=kep(np.array([np.mod(M,2*np.pi)]),np.array([e]))[0]
++    x=np.cos(E)-e; y=np.sqrt(1-e*e)*np.sin(E)
++    return x*np.cos(wp)-y*np.sin(wp), x*np.sin(wp)+y*np.cos(wp), 0.0
++sp=t.TESS_Spacecraft_Pointing_Data()
++out={}
++for j,(s,mid) in enumerate(zip(sp.sectors,sp.midtimes)):
++    s=int(s)
++    if s>107: break
++    cr=np.radians(sp.camRa[:,j]);cd=np.radians(sp.camDec[:,j])
++    hits={}
++    for dd in np.arange(-12,12.01,1.0):
++        JD=mid+dd
++        X,Y,Z=helio(JD,M0,w,O,inc,e,n,a); ex,ey,ez=earth(JD)
++        gx,gy,gz=X-ex,Y-ey,Z-ez
++        # ecliptic->equatorial
++        qy=gy*np.cos(eps)-gz*np.sin(eps); qz=gy*np.sin(eps)+gz*np.cos(eps)
++        D=np.sqrt(gx*gx+qy*qy+qz*qz); r=np.sqrt(X*X+Y*Y+Z*Z)
++        ra=np.arctan2(qy,gx)%(2*np.pi); de=np.arcsin(qz/D)
++        cosph=(r*r+D*D-1.0)/(2*r*D); ph=np.arccos(np.clip(cosph,-1,1))
++        t2=np.tan(ph/2); P=(1-G)*np.exp(-3.33*t2**0.63)+G*np.exp(-1.87*t2**1.22)
++        V=H+5*np.log10(r*D)-2.5*np.log10(P)
++        c=np.sin(de)[:,None]*np.sin(cd)+np.cos(de)[:,None]*np.cos(cd)*np.cos(ra[:,None]-cr)
++        k=np.where((c>np.cos(np.radians(17))).any(1)&(V<16.5))[0]
++        if len(k)==0: continue
++        res=t.tess_stars2px_function_entry(k,np.degrees(ra[k]),np.degrees(de[k]),trySector=s)
++        oid,cam,col,row=res[0],res[4],res[6],res[7]
++        ok=(col>60)&(col<2080)&(row>15)&(row<2035)
++        for o in np.unique(oid[ok]):
++            hits.setdefault(int(num[o]),[]).append(round(float(V[o]),2))
++    out[s]={k:[len(v),round(min(v),2),round(float(np.median(v)),2)] for k,v in hits.items()}
++    print(s,len(out[s]),sum(v[0]>=5 for v in out[s].values()),flush=True)
++json.dump(out,open('cover_all.json','w'))
+diff --git a/parse.py b/parse.py
+new file mode 100644
+index 0000000..48e2357
+--- /dev/null
++++ b/parse.py
+@@ -0,0 +1,18 @@
++import gzip,re,numpy as np
++rows=[]
++started=False
++for L in gzip.open('dl/MPCORB.DAT.gz','rt',errors='ignore'):
++    if L.startswith('-----'): started=True; continue
++    if not started or len(L)<160: continue
++    try:
++        H=float(L[8:13]); G=float(L[14:19]) if L[14:19].strip() else 0.15
++    except: continue
++    m=re.search(r'\((\d+)\)',L[166:194])
++    if not m: continue
++    num=int(m.group(1))
++    ep=L[20:25]
++    rows.append((num,H,G,ep,float(L[26:35]),float(L[37:46]),float(L[48:57]),float(L[59:68]),float(L[70:79]),float(L[80:91]),float(L[92:103])))
++import pickle; pickle.dump(rows,open('mpcorb.pkl','wb'))
++H=np.array([r[1] for r in rows]); print(len(rows)); 
++for h in (11,12,12.5,13,13.5,14): print(h,(H<=h).sum())
++print(set(r[3] for r in rows[:2000]))
+diff --git a/rep.py b/rep.py
+new file mode 100644
+index 0000000..1000e72
+--- /dev/null
++++ b/rep.py
+@@ -0,0 +1,24 @@
++"""Replication score: a period found in one season must reappear in another season of the same asteroid."""
++import json,sys,numpy as np,itertools,os
++sys.path.insert(0,'/root/work/census'); import blind
++sp=json.load(open('/root/work/census/spin.json'))
++_c={}
++def prep(f,num):
++    if f not in _c: _c[f]=blind.prep(f,sp.get(num))[0]
++    return _c[f]
++def targeted(f,num,P,tol=0.015):
++    d=prep(f,num)
++    if d is None: return None
++    t,r,Ps,sd=d
++    if (t.max()-t.min())*24/4 < P*(1-tol)*0.999: return None   # need >=4 orbits
++    pk=blind.peaks(t,r,Ps,fixed=(P*(1-tol),P*(1+tol)),top=1)
++    return pk[0] if pk else None
++def pair_score(fa,fb,num_a,num_b,peaks_a,X=4.0,ntop=5):
++    best=None
++    for p in peaks_a[:ntop]:
++        if p['Sjk']<X: continue
++        q=targeted(fb,num_b,p['P'])
++        if q is None: continue
++        sc=min(p['Sjk'],q['Sjk'])
++        if best is None or sc>best['score']: best=dict(score=sc,P=p['P'],SjkA=p['Sjk'],SjkB=q['Sjk'],PB=q['P'])
++    return best

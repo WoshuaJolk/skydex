@@ -1,0 +1,84 @@
+commit cf5a49b28704e069bb44345157b891f3e6dd7044
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 14:37:32 2026 +0000
+
+    Held-out predictions before download
+
+diff --git a/held/PREDICTIONS.md b/held/PREDICTIONS.md
+new file mode 100644
+index 0000000..55d0c63
+--- /dev/null
++++ b/held/PREDICTIONS.md
+@@ -0,0 +1,29 @@
++# Held-out test, written before any of these sectors was downloaded (31 Dec 2026)
++
++None of the sectors below has been photometered. `ls ../lc` before this commit holds only
++10400 s39/s59/s96, 2736 s43/s81, 2419 s34/s71. These sectors were found by re-running the coverage
++step with V<18 instead of V<16.5, so they are fainter than anything the census used.
++
++Pipeline: unchanged census code (s3phot.py -> blind.prep -> rep.targeted, frozen commit 43873d7).
++Score: targeted jackknife score Sjk in a +/-1.5% window around the stated period.
++Pass bar for each sector: Sjk >= 4 (the census's replication threshold). Its false-alarm rate on
++other asteroids' light curves at the same periods is measured in fa.json (run in parallel, on
++data already in hand, not on these sectors).
++A sector the cleaning step calls noisy/thin, or shorter than 4 orbits, counts as UNTESTABLE, not a fail.
++
++## A. (2736) Ops, sector 42 (2021, V~16.9): timing test
++Ephemeris from sector 43 alone: deeper dip T0 = BTJD 2493.0877 +/- 0.11 h, P = 18.787 +/- 0.005 h.
++Predicted deeper-dip times in s42 (BTJD), 1-sigma 0.23-0.32 h:
++2445.337 2446.120 2446.903 2447.686 2448.469 2449.251 2450.034 2450.817 2451.600 2452.383 2453.165
++2453.948 2454.731 2455.514 2456.296 2457.079 2457.862 2458.645 2459.428 2460.210 2460.993 2461.776
++2462.559 2463.342 2464.124 2464.907 2465.690 2466.473 2467.256 2468.038 2468.821 2469.604 2470.387
++2471.170 2471.952 2472.735  (secondary dips half a period later)
++PASS = Sjk >= 4 AND, folded at 18.787 h, the deeper dip falls within 1.0 h of the predicted phase
++(either dip within 1.0 h if the two depths differ by less than their errors).
++
++## B. (2736) Ops, sector 62 (2023, V~16.6): period test. PASS = Sjk >= 4 at 18.787 h +/- 1.5%.
++## C. (10400) Hakkaisan, sector 22 (2020, V~17.0): period test. PASS = Sjk >= 4 at 29.67 h +/- 1.5%.
++## D. (10400) Hakkaisan, sector 92 (2025, V~17.6): period test, expected UNTESTABLE (too faint).
++## E. (2419) Moldavia (candidate tier), sectors 70 and 91: period test at 20.56 h +/- 1.5%.
++
++All results get reported, pass or fail. No re-tuning of the pipeline after seeing them.
+diff --git a/held/fa.py b/held/fa.py
+new file mode 100644
+index 0000000..dd8cbdb
+--- /dev/null
++++ b/held/fa.py
+@@ -0,0 +1,17 @@
++"""Empirical false-alarm rate of a targeted +/-1.5% search (other asteroids' light curves, same periods)."""
++import sys,json,glob,random,numpy as np
++sys.path.insert(0,'/root/work/census'); import rep
++fs=sorted(glob.glob('/root/work/census/lc/*.npz')); random.seed(7); random.shuffle(fs)
++out={}
++for P in (18.787,29.67,20.56):
++    v=[]
++    for f in fs:
++        num=f.split('/')[-1].split('_')[0]
++        if num in ('10400','2736','2419'): continue
++        try: q=rep.targeted(f,num,P)
++        except Exception: q=None
++        if q: v.append(q['Sjk'])
++        if len(v)>=300: break
++    v=np.array(v); out[P]=dict(n=len(v),ge3=float((v>=3).mean()),ge4=float((v>=4).mean()),ge5=float((v>=5).mean()))
++    print(P,out[P],flush=True)
++json.dump(out,open('fa.json','w'),indent=1)
+diff --git a/held/t0.py b/held/t0.py
+new file mode 100644
+index 0000000..82ad3ab
+--- /dev/null
++++ b/held/t0.py
+@@ -0,0 +1,14 @@
++"""Time of the deeper dip in a sector, at a fixed period (bootstrap error)."""
++import sys,json,numpy as np
++sys.path.insert(0,'/root/work/census'); import rep
++fn,num,P=sys.argv[1],sys.argv[2],float(sys.argv[3])/24
++t,r,Ps,sd=rep.prep(fn,num)
++def deep(t,r):
++    ph=(t/P)%1; g=np.linspace(0,1,400,endpoint=False); w=0.06
++    s=[r[np.abs(((ph-f+.5)%1)-.5)<w/2].mean() for f in g]; return g[int(np.argmax(s))],max(s)
++f,d=deep(t,r); rng=np.random.default_rng(1); bs=[]
++for _ in range(200):
++    i=rng.integers(0,len(t),len(t)); bs.append(deep(t[i],r[i])[0])
++bs=np.array(bs); e=np.std(((bs-f+.5)%1)-.5)
++n0=np.round((t.mean()/P)-f); T0=(n0+f)*P   # epoch near the middle of the sector
++print(json.dumps({'T0_btjd':T0,'T0_err_h':e*P*24,'depth':d,'t_range':[float(t.min()),float(t.max())]}))

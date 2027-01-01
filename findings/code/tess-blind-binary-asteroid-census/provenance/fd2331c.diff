@@ -1,0 +1,19 @@
+commit fd2331c37a6a9f6ef7e008623edb7b41a3a7f0ac
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 19:21:44 2026 +0000
+
+    v2 amendment: max-R shape vet, harmonic check (before v2 scoring)
+
+diff --git a/FROZEN_BLIND.md b/FROZEN_BLIND.md
+index 7ee7998..5701f6e 100644
+--- a/FROZEN_BLIND.md
++++ b/FROZEN_BLIND.md
+@@ -25,3 +25,8 @@ the right boxes, the v1 thresholds no longer carry their calibration, so v2 re-d
+    any known binary that passes v2 at T (computed from known binaries only, before looking at unknown passes).
+ 5. Only then score the census with T and report everything, including objects that drop out.
+ Held-out sectors (held/) are re-scored with v2 too and reported next to the v1 numbers.
++Amendment, 31 Dec ~19:25 UTC, still before any v2 census pair score or control threshold was computed
++(prompted by the outside review's second pass):
++6. Shape vet uses the MAX of R over both sectors of the pair (v1 used the min), threshold as in step 4.
++7. Harmonic check: if a passing pair's period is within 2% of 2x or 3x another passing period of the same
++   asteroid, the shorter period is reported (pair_stat only requires dips half a period apart, so 2P can pass).

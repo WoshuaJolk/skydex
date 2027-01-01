@@ -1,0 +1,518 @@
+commit 02749613aa8ec60336bcc084f98aa2492b834853
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 21:12:54 2026 +0000
+
+    Second test result: fast spin selects Hakkaisan, Ops, Moldavia; 0 of 5 impostors
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019eqVn5SPQu2fmnorgrdKqi
+
+diff --git a/ground16/RULE.md b/ground16/RULE.md
+index f8b1a96..d5e16c9 100644
+--- a/ground16/RULE.md
++++ b/ground16/RULE.md
+@@ -29,3 +29,9 @@ load, clean, trim and detrend as blind.prep (no spin removal); find the deeper/o
+ mask +/-0.08 in phase around both dips; run esearch.spin_fit free over 1.5-60 h on the rest.
+ FAST if at least two sectors give spins in 2.0-4.5 h that agree within 1% (or one is within 1% of twice/half the other).
+ Expected: known binaries FAST, impostors not.
++
++## Result of the second test (31 Dec ~21:30 UTC), spin_results.json
++FAST: Hakkaisan, Ops, Moldavia (unexplained); Mayall, Vrchlicky, Pogson (known); no impostor (0 of 5).
++Sensitivity is low as written (3 of 9 known binaries): spin_fit often returns twice the spin (5.1-5.6 h, outside 2.0-4.5 h).
++Not changed after the fact. Survey pass + FAST selects exactly 3 of 16 unexplained passes: Hakkaisan, Ops, and Moldavia (a prior suspected binary).
++Caveat: this test was written after the spins of Hakkaisan and Ops were known, so it is uniform but not blind to them.
+diff --git a/ground16/results.txt b/ground16/results.txt
+new file mode 100644
+index 0000000..3f28817
+--- /dev/null
++++ b/ground16/results.txt
+@@ -0,0 +1,37 @@
++unexplained Ops (1979 OC)              P_T  18.77 N  2179 E 0.0935 null_max 0.0514 p 0.0033 P_ground 18.7848 off +0.08% PASS
++unexplained Hakkaisan (1997 VX)        P_T  29.69 N  1950 E 0.0400 null_max 0.0247 p 0.0033 P_ground 29.6531 off -0.12% PASS
++unexplained Marchuk (1984 MP)          P_T  14.67 N  2544 E 0.1672 null_max 0.0780 p 0.0033 P_ground 14.6457 off -0.17% PASS
++unexplained Krat (1937 TO)             P_T   8.54 N  2552 E 0.4323 null_max 0.2515 p 0.0033 P_ground 8.5398 off -0.00% PASS
++unexplained Patsy (1931 TS2)           P_T  11.83 N  2587 E 0.3119 null_max 0.0931 p 0.0033 P_ground 11.8379 off +0.07% PASS
++unexplained Ellicott (1965 BC)         P_T   8.07 N  2662 E 0.1423 null_max 0.0543 p 0.0033 P_ground 8.0698 off -0.00% PASS
++unexplained Schilowa (1932 NC)         P_T  76.98 N  2860 E 0.3987 null_max 0.1151 p 0.0033 P_ground 76.6017 off -0.49% PASS
++unexplained Kamo (1987 VE1)            P_T  20.05 N  2438 E 0.0520 null_max 0.0304 p 0.0033 P_ground 20.0526 off +0.01% PASS
++unexplained Laurel (1935 OK)           P_T  37.80 N  2992 E 0.0706 null_max 0.0643 p 0.0033 P_ground 37.7270 off -0.19% PASS
++unexplained Whipple (1975 CA)          P_T   6.60 N  2634 E 0.3335 null_max 0.1930 p 0.0033 P_ground 6.5964 off -0.06% PASS
++unexplained Moldavia (1974 SJ)         P_T  20.56 N  2295 E 0.0160 null_max 0.0127 p 0.0033 P_ground 20.5435 off -0.08% PASS
++unexplained Prieska (1935 OC)          P_T  56.85 N  2566 E 0.1087 null_max 0.1190 p 0.0233 P_ground 56.7724 off -0.14% -
++unexplained Tauntonia (A905 YC)        P_T   9.99 N  2902 E 0.0216 null_max 0.0578 p 0.1827 P_ground 9.9121 off -0.78% -
++unexplained Hedda (A879 UA)            P_T  12.05 N  2917 E 0.0275 null_max 0.1079 p 0.3090 P_ground 11.9073 off -1.18% -
++unexplained Archenhold (1984 EO1)      P_T  15.96 N  2214 E 0.0111 null_max 0.0163 p 0.5681 P_ground 15.8559 off -0.65% -
++unexplained Brenda (1951 NL)           P_T   7.91 N  3446 E 0.0168 null_max 0.0864 p 0.6910 P_ground 7.9986 off +1.12% -
++known       Mayall (1975 RA)           P_T  23.45 N  1926 E 0.0790 null_max 0.0348 p 0.0033 P_ground 23.4607 off +0.05% PASS
++known       Honeycutt (1955 QN)        P_T  16.32 N  2512 E 0.1226 null_max 0.0627 p 0.0033 P_ground 16.3166 off -0.02% PASS
++known       Vrchlicky (1987 VU)        P_T  22.60 N  2679 E 0.0171 null_max 0.0156 p 0.0033 P_ground 22.5990 off -0.00% PASS
++known       Mizuno (1989 AF)           P_T  29.71 N  2265 E 0.0466 null_max 0.0337 p 0.0033 P_ground 29.6989 off -0.04% PASS
++known       van Albada (1935 SX1)      P_T  17.98 N  2759 E 0.0391 null_max 0.0221 p 0.0033 P_ground 17.9944 off +0.08% PASS
++known       Susanvictoria (A922 WB)    P_T  17.14 N  2221 E 0.0229 null_max 0.0168 p 0.0033 P_ground 17.1244 off -0.09% PASS
++known       Balam (1982 BG1)           P_T  33.37 N  2594 E 0.1120 null_max 0.0814 p 0.0033 P_ground 33.3547 off -0.05% PASS
++known       Huntress (1983 BH)         P_T  14.66 N  2196 E 0.0214 null_max 0.0129 p 0.0033 P_ground 14.6671 off +0.05% PASS
++known       Pogson (1968 HA)           P_T  24.24 N  2371 E 0.0636 null_max 0.0470 p 0.0033 P_ground 24.2247 off -0.06% PASS
++impostor    Kapteynia (A916 DF)        P_T  34.93 N  3102 E 0.1111 null_max 0.0786 p 0.0033 P_ground 34.9107 off -0.06% PASS
++impostor    Chkalov (1976 YT3)         P_T  13.18 N  2590 E 0.0405 null_max 0.0324 p 0.0033 P_ground 13.1755 off -0.03% PASS
++impostor    Tortali (1982 HG)          P_T  19.57 N  2666 E 0.2203 null_max 0.0803 p 0.0033 P_ground 19.6275 off +0.29% PASS
++impostor    Kemerovo (1970 PE)         P_T   8.67 N  2767 E 0.1313 null_max 0.0877 p 0.0033 P_ground 8.6789 off +0.10% PASS
++impostor    Tornio (1938 SL1)          P_T  11.61 N  2871 E 0.0583 null_max 0.0349 p 0.0033 P_ground 11.6071 off -0.03% PASS
++impostor    Belgrano (1976 HS)         P_T  10.35 N  2375 E 0.0313 null_max 0.0935 p 0.1628 P_ground 10.3195 off -0.29% -
++impostor    Hancock (1984 DH1)         P_T  33.32 N  2958 E 0.0213 null_max 0.0529 p 0.2292 P_ground 33.3854 off +0.20% -
++impostor    Bunke (1974 SV4)           P_T   7.83 N  2541 E 0.0199 null_max 0.0986 p 0.3322 P_ground 7.8102 off -0.25% -
++impostor    Lina (A901 BC)             P_T   6.60 N  2951 E 0.0232 null_max 0.0780 p 0.4120 P_ground 6.5488 off -0.78% -
++impostor    Mally (1931 FD)            P_T  18.86 N  2451 E 0.0155 null_max 0.0461 p 0.4684 P_ground 19.1429 off +1.50% -
++impostor    Pia (A906 TE)              P_T  22.80 N  2476 E 0.0163 null_max 0.0288 p 0.5282 P_ground 22.7423 off -0.25% -
++impostor    Megumi (1987 YC)           P_T  14.29 N  2738 E 0.0083 null_max 0.0267 p 0.8638 P_ground 14.4965 off +1.45% -
+diff --git a/ground16/spin_results.json b/ground16/spin_results.json
+new file mode 100644
+index 0000000..7f82d1c
+--- /dev/null
++++ b/ground16/spin_results.json
+@@ -0,0 +1,445 @@
++{
++ "2131": {
++  "name": "Mayall (1975 RA)",
++  "grp": "known",
++  "sectors": [
++   [
++    "100",
++    5.1341
++   ],
++   [
++    "15",
++    2.5713
++   ],
++   [
++    "36",
++    3.8497
++   ],
++   [
++    "60",
++    2.565
++   ]
++  ],
++  "FAST": true
++ },
++ "5536": {
++  "name": "Honeycutt (1955 QN)",
++  "grp": "known",
++  "sectors": [
++   [
++    "34",
++    3.5845
++   ],
++   [
++    "71",
++    1.7908
++   ],
++   [
++    "91",
++    5.3667
++   ]
++  ],
++  "FAST": false
++ },
++ "6086": {
++  "name": "Vrchlicky (1987 VU)",
++  "grp": "known",
++  "sectors": [
++   [
++    "2",
++    2.7683
++   ],
++   [
++    "70",
++    2.7683
++   ],
++   [
++    "71",
++    2.7683
++   ]
++  ],
++  "FAST": true
++ },
++ "2736": {
++  "name": "Ops (1979 OC)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "42",
++    2.7615
++   ],
++   [
++    "43",
++    2.7615
++   ],
++   [
++    "62",
++    8.1745
++   ],
++   [
++    "81",
++    2.7615
++   ]
++  ],
++  "FAST": true
++ },
++ "10400": {
++  "name": "Hakkaisan (1997 VX)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "22",
++    2.7683
++   ],
++   [
++    "39",
++    2.7615
++   ],
++   [
++    "59",
++    2.7683
++   ],
++   [
++    "92",
++    2.7683
++   ],
++   [
++    "96",
++    2.7683
++   ]
++  ],
++  "FAST": true
++ },
++ "9297": {
++  "name": "Marchuk (1984 MP)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "63",
++    14.6472
++   ],
++   [
++    "82",
++    14.6472
++   ]
++  ],
++  "FAST": false
++ },
++ "4541": {
++  "name": "Mizuno (1989 AF)",
++  "grp": "known",
++  "sectors": [
++   [
++    "28",
++    2.8303
++   ],
++   [
++    "46",
++    39.4878
++   ]
++  ],
++  "FAST": false
++ },
++ "3036": {
++  "name": "Krat (1937 TO)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "69",
++    8.5447
++   ],
++   [
++    "86",
++    8.5447
++   ]
++  ],
++  "FAST": false
++ },
++ "3310": {
++  "name": "Patsy (1931 TS2)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "31",
++    23.6681
++   ],
++   [
++    "97",
++    23.6681
++   ]
++  ],
++  "FAST": false
++ },
++ "2019": {
++  "name": "van Albada (1935 SX1)",
++  "grp": "known",
++  "sectors": [
++   [
++    "55",
++    5.4599
++   ],
++   [
++    "72",
++    1.7645
++   ],
++   [
++    "91",
++    5.4599
++   ]
++  ],
++  "FAST": false
++ },
++ "2196": {
++  "name": "Ellicott (1965 BC)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "45",
++    16.1227
++   ],
++   [
++    "62",
++    16.1227
++   ]
++  ],
++  "FAST": false
++ },
++ "818": {
++  "name": "Kapteynia (A916 DF)",
++  "grp": "impostor",
++  "sectors": [
++   [
++    "106",
++    17.4866
++   ],
++   [
++    "60",
++    17.4437
++   ]
++  ],
++  "FAST": false
++ },
++ "2692": {
++  "name": "Chkalov (1976 YT3)",
++  "grp": "impostor",
++  "sectors": [
++   [
++    "62",
++    6.5828
++   ],
++   [
++    "81",
++    3.2968
++   ],
++   [
++    "9",
++    6.5828
++   ]
++  ],
++  "FAST": false
++ },
++ "1255": {
++  "name": "Schilowa (1932 NC)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "56",
++    38.4332
++   ],
++   [
++    "72",
++    38.2445
++   ]
++  ],
++  "FAST": false
++ },
++ "3378": {
++  "name": "Susanvictoria (A922 WB)",
++  "grp": "known",
++  "sectors": [
++   [
++    "47",
++    2.5586
++   ],
++   [
++    "84",
++    5.1215
++   ]
++  ],
++  "FAST": false
++ },
++ "3749": {
++  "name": "Balam (1982 BG1)",
++  "grp": "known",
++  "sectors": [
++   [
++    "46",
++    2.8026
++   ],
++   [
++    "85",
++    5.6097
++   ],
++   [
++    "9",
++    35.0021
++   ]
++  ],
++  "FAST": false
++ },
++ "4215": {
++  "name": "Kamo (1987 VE1)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "44",
++    10.0516
++   ],
++   [
++    "63",
++    10.0269
++   ],
++   [
++    "8",
++    10.0269
++   ],
++   [
++    "82",
++    10.0269
++   ]
++  ],
++  "FAST": false
++ },
++ "2865": {
++  "name": "Laurel (1935 OK)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "59",
++    34.1513
++   ],
++   [
++    "92",
++    18.8729
++   ]
++  ],
++  "FAST": false
++ },
++ "1940": {
++  "name": "Whipple (1975 CA)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "11",
++    3.2968
++   ],
++   [
++    "43",
++    6.599
++   ]
++  ],
++  "FAST": false
++ },
++ "2687": {
++  "name": "Tortali (1982 HG)",
++  "grp": "impostor",
++  "sectors": [
++   [
++    "50",
++    19.6308
++   ],
++   [
++    "70",
++    19.6308
++   ]
++  ],
++  "FAST": false
++ },
++ "2140": {
++  "name": "Kemerovo (1970 PE)",
++  "grp": "impostor",
++  "sectors": [
++   [
++    "56",
++    8.6719
++   ],
++   [
++    "90",
++    8.6719
++   ]
++  ],
++  "FAST": false
++ },
++ "7225": {
++  "name": "Huntress (1983 BH)",
++  "grp": "known",
++  "sectors": [
++   [
++    "43",
++    2.4418
++   ],
++   [
++    "9",
++    3.3873
++   ]
++  ],
++  "FAST": false
++ },
++ "1471": {
++  "name": "Tornio (1938 SL1)",
++  "grp": "impostor",
++  "sectors": [
++   [
++    "102",
++    5.8064
++   ],
++   [
++    "36",
++    2.8937
++   ]
++  ],
++  "FAST": false
++ },
++ "1830": {
++  "name": "Pogson (1968 HA)",
++  "grp": "known",
++  "sectors": [
++   [
++    "4",
++    5.1341
++   ],
++   [
++    "42",
++    2.5713
++   ],
++   [
++    "43",
++    2.5713
++   ]
++  ],
++  "FAST": true
++ },
++ "2419": {
++  "name": "Moldavia (1974 SJ)",
++  "grp": "unexplained",
++  "sectors": [
++   [
++    "34",
++    2.4119
++   ],
++   [
++    "70",
++    2.4119
++   ],
++   [
++    "71",
++    2.4119
++   ],
++   [
++    "91",
++    2.4178
++   ]
++  ],
++  "FAST": true
++ }
++}
+\ No newline at end of file

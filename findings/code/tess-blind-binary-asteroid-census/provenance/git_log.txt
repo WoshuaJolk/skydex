@@ -1,0 +1,16 @@
+504831e 2026-12-31 22:11:40 +0000 RULE.md: correct inline times; second test descriptive only (review round 3)
+0274961 2026-12-31 21:12:54 +0000 Second test result: fast spin selects Hakkaisan, Ops, Moldavia; 0 of 5 impostors
+c0494ca 2026-12-31 21:11:46 +0000 Survey check scored (all 37); frozen second test: fast spin under the slow period
+8bd95a1 2026-12-31 20:54:28 +0000 Frozen rule: uniform ATLAS/ZTF check of all census passes
+7f7d26a 2026-12-31 20:52:51 +0000 Kimi round 2: prediction generator, 30 min sigma, ground alias scores, v1 held-out results restored
+7bb4e9d 2026-12-31 19:43:56 +0000 Ground survey (ATLAS/ZTF via MPC) confirmation and joint Ops period
+9178671 2026-12-31 19:30:49 +0000 v2 census scoring, held-out v2, Ops ephemeris and 2027 predictions
+af8c185 2026-12-31 19:24:01 +0000 v2 calibration: T=8.0 from controls
+fd2331c 2026-12-31 19:21:44 +0000 v2 amendment: max-R shape vet, harmonic check (before v2 scoring)
+4e67894 2026-12-31 19:12:18 +0000 v2: window-centre fix, re-calibration procedure fixed before scoring
+7cdc80b 2026-12-31 14:47:01 +0000 Held-out results: Ops s42 timing PASS, s62 PASS; Hakkaisan s22 PASS, s92 untestable; Moldavia s70 PASS s91 FAIL
+3aad970 2026-12-31 14:42:43 +0000 False-alarm rates for targeted search
+cf5a49b 2026-12-31 14:37:32 +0000 Held-out predictions before download
+38bfe98 2026-12-31 13:56:34 +0000 Census first pass scored
+0101679 2026-12-31 11:09:41 +0000 Add shape vet after rotation impostor
+43873d7 2026-12-31 09:18:08 +0000 Freeze blind census rule before scoring census light curves

@@ -1,0 +1,727 @@
+{
+ "2131": {
+  "name": "Mayall (1975 RA)",
+  "grp": "known",
+  "P_T": 23.45,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "100",
+    0.0875
+   ],
+   [
+    "15",
+    0.0625
+   ],
+   [
+    "36",
+    0.0875
+   ],
+   [
+    "60",
+    0.075
+   ]
+  ],
+  "median_width": 0.08124999999999999,
+  "NARROW": true
+ },
+ "5536": {
+  "name": "Honeycutt (1955 QN)",
+  "grp": "known",
+  "P_T": 16.32,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "34",
+    0.0875
+   ],
+   [
+    "71",
+    0.0875
+   ],
+   [
+    "91",
+    0.075
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "6086": {
+  "name": "Vrchlicky (1987 VU)",
+  "grp": "known",
+  "P_T": 22.6,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "2",
+    0.0625
+   ],
+   [
+    "70",
+    0.0875
+   ],
+   [
+    "71",
+    0.0625
+   ]
+  ],
+  "median_width": 0.0625,
+  "NARROW": true
+ },
+ "2736": {
+  "name": "Ops (1979 OC)",
+  "grp": "unexplained",
+  "P_T": 18.77,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "42",
+    0.1
+   ],
+   [
+    "43",
+    0.0875
+   ],
+   [
+    "62",
+    0.0875
+   ],
+   [
+    "81",
+    0.0875
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "10400": {
+  "name": "Hakkaisan (1997 VX)",
+  "grp": "unexplained",
+  "P_T": 29.69,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "22",
+    0.075
+   ],
+   [
+    "59",
+    0.0625
+   ],
+   [
+    "96",
+    0.0625
+   ]
+  ],
+  "median_width": 0.0625,
+  "NARROW": true
+ },
+ "9297": {
+  "name": "Marchuk (1984 MP)",
+  "grp": "unexplained",
+  "P_T": 14.67,
+  "survey_pass": true,
+  "sectors": [],
+  "median_width": null,
+  "NARROW": false
+ },
+ "4541": {
+  "name": "Mizuno (1989 AF)",
+  "grp": "known",
+  "P_T": 29.71,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "28",
+    0.0625
+   ],
+   [
+    "46",
+    0.0625
+   ]
+  ],
+  "median_width": 0.0625,
+  "NARROW": true
+ },
+ "3036": {
+  "name": "Krat (1937 TO)",
+  "grp": "unexplained",
+  "P_T": 8.54,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "69",
+    0.1125
+   ],
+   [
+    "86",
+    0.125
+   ]
+  ],
+  "median_width": 0.11875,
+  "NARROW": true
+ },
+ "3310": {
+  "name": "Patsy (1931 TS2)",
+  "grp": "unexplained",
+  "P_T": 11.83,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "31",
+    0.1625
+   ],
+   [
+    "97",
+    0.15
+   ]
+  ],
+  "median_width": 0.15625,
+  "NARROW": false
+ },
+ "2019": {
+  "name": "van Albada (1935 SX1)",
+  "grp": "known",
+  "P_T": 17.98,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "55",
+    0.075
+   ],
+   [
+    "72",
+    0.05
+   ],
+   [
+    "91",
+    0.0625
+   ]
+  ],
+  "median_width": 0.0625,
+  "NARROW": true
+ },
+ "2196": {
+  "name": "Ellicott (1965 BC)",
+  "grp": "unexplained",
+  "P_T": 8.07,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "45",
+    0.1625
+   ],
+   [
+    "62",
+    0.1625
+   ]
+  ],
+  "median_width": 0.1625,
+  "NARROW": false
+ },
+ "818": {
+  "name": "Kapteynia (A916 DF)",
+  "grp": "impostor",
+  "P_T": 34.93,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "106",
+    0.1125
+   ],
+   [
+    "60",
+    0.075
+   ]
+  ],
+  "median_width": 0.09375,
+  "NARROW": true
+ },
+ "2692": {
+  "name": "Chkalov (1976 YT3)",
+  "grp": "impostor",
+  "P_T": 13.18,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "62",
+    0.1125
+   ],
+   [
+    "81",
+    0.0625
+   ],
+   [
+    "9",
+    0.0875
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "581": {
+  "name": "Tauntonia (A905 YC)",
+  "grp": "unexplained",
+  "P_T": 9.99,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "32",
+    0.125
+   ],
+   [
+    "48",
+    0.1375
+   ]
+  ],
+  "median_width": 0.13125,
+  "NARROW": true
+ },
+ "1255": {
+  "name": "Schilowa (1932 NC)",
+  "grp": "unexplained",
+  "P_T": 76.98,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "56",
+    0.1375
+   ],
+   [
+    "72",
+    0.1375
+   ]
+  ],
+  "median_width": 0.1375,
+  "NARROW": true
+ },
+ "207": {
+  "name": "Hedda (A879 UA)",
+  "grp": "unexplained",
+  "P_T": 12.05,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "28",
+    0.175
+   ],
+   [
+    "45",
+    0.15
+   ]
+  ],
+  "median_width": 0.16249999999999998,
+  "NARROW": false
+ },
+ "614": {
+  "name": "Pia (A906 TE)",
+  "grp": "impostor",
+  "P_T": 22.8,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "43",
+    0.0375
+   ],
+   [
+    "62",
+    0.0375
+   ]
+  ],
+  "median_width": 0.0375,
+  "NARROW": true
+ },
+ "3378": {
+  "name": "Susanvictoria (A922 WB)",
+  "grp": "known",
+  "P_T": 17.14,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "47",
+    0.1125
+   ],
+   [
+    "84",
+    0.075
+   ]
+  ],
+  "median_width": 0.09375,
+  "NARROW": true
+ },
+ "3749": {
+  "name": "Balam (1982 BG1)",
+  "grp": "known",
+  "P_T": 33.37,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "46",
+    0.1
+   ],
+   [
+    "85",
+    0.0625
+   ],
+   [
+    "9",
+    0.0625
+   ]
+  ],
+  "median_width": 0.0625,
+  "NARROW": true
+ },
+ "1609": {
+  "name": "Brenda (1951 NL)",
+  "grp": "unexplained",
+  "P_T": 7.91,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "107",
+    0.15
+   ],
+   [
+    "5",
+    0.1125
+   ]
+  ],
+  "median_width": 0.13125,
+  "NARROW": true
+ },
+ "4215": {
+  "name": "Kamo (1987 VE1)",
+  "grp": "unexplained",
+  "P_T": 20.05,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "44",
+    0.075
+   ],
+   [
+    "63",
+    0.1
+   ],
+   [
+    "8",
+    0.1125
+   ],
+   [
+    "82",
+    0.0375
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "3731": {
+  "name": "Hancock (1984 DH1)",
+  "grp": "impostor",
+  "P_T": 33.32,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "103",
+    0.075
+   ],
+   [
+    "56",
+    0.125
+   ]
+  ],
+  "median_width": 0.1,
+  "NARROW": true
+ },
+ "1359": {
+  "name": "Prieska (1935 OC)",
+  "grp": "unexplained",
+  "P_T": 56.85,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "2",
+    0.15
+   ],
+   [
+    "67",
+    0.125
+   ]
+  ],
+  "median_width": 0.1375,
+  "NARROW": true
+ },
+ "2808": {
+  "name": "Belgrano (1976 HS)",
+  "grp": "impostor",
+  "P_T": 10.35,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "46",
+    0.075
+   ],
+   [
+    "64",
+    0.0625
+   ]
+  ],
+  "median_width": 0.06875,
+  "NARROW": true
+ },
+ "4030": {
+  "name": "Archenhold (1984 EO1)",
+  "grp": "unexplained",
+  "P_T": 15.96,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "10",
+    0.05
+   ],
+   [
+    "64",
+    0.0625
+   ]
+  ],
+  "median_width": 0.05625,
+  "NARROW": true
+ },
+ "2865": {
+  "name": "Laurel (1935 OK)",
+  "grp": "unexplained",
+  "P_T": 37.8,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "59",
+    0.0625
+   ],
+   [
+    "92",
+    0.1
+   ]
+  ],
+  "median_width": 0.08125,
+  "NARROW": true
+ },
+ "468": {
+  "name": "Lina (A901 BC)",
+  "grp": "impostor",
+  "P_T": 6.6,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "42",
+    0.0375
+   ],
+   [
+    "91",
+    0.075
+   ]
+  ],
+  "median_width": 0.056249999999999994,
+  "NARROW": true
+ },
+ "1940": {
+  "name": "Whipple (1975 CA)",
+  "grp": "unexplained",
+  "P_T": 6.6,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "11",
+    0.125
+   ],
+   [
+    "43",
+    0.175
+   ]
+  ],
+  "median_width": 0.15,
+  "NARROW": true
+ },
+ "2687": {
+  "name": "Tortali (1982 HG)",
+  "grp": "impostor",
+  "P_T": 19.57,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "50",
+    0.175
+   ],
+   [
+    "70",
+    0.15
+   ]
+  ],
+  "median_width": 0.16249999999999998,
+  "NARROW": false
+ },
+ "1179": {
+  "name": "Mally (1931 FD)",
+  "grp": "impostor",
+  "P_T": 18.86,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "42",
+    0.1
+   ],
+   [
+    "95",
+    0.075
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "3774": {
+  "name": "Megumi (1987 YC)",
+  "grp": "impostor",
+  "P_T": 14.29,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "56",
+    0.1
+   ],
+   [
+    "89",
+    0.075
+   ]
+  ],
+  "median_width": 0.0875,
+  "NARROW": true
+ },
+ "2283": {
+  "name": "Bunke (1974 SV4)",
+  "grp": "impostor",
+  "P_T": 7.83,
+  "survey_pass": false,
+  "sectors": [
+   [
+    "42",
+    0.075
+   ],
+   [
+    "43",
+    0.1
+   ],
+   [
+    "62",
+    0.0625
+   ],
+   [
+    "82",
+    0.0875
+   ]
+  ],
+  "median_width": 0.08124999999999999,
+  "NARROW": true
+ },
+ "2140": {
+  "name": "Kemerovo (1970 PE)",
+  "grp": "impostor",
+  "P_T": 8.67,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "56",
+    0.175
+   ],
+   [
+    "90",
+    0.1125
+   ]
+  ],
+  "median_width": 0.14375,
+  "NARROW": true
+ },
+ "7225": {
+  "name": "Huntress (1983 BH)",
+  "grp": "known",
+  "P_T": 14.66,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "43",
+    0.0875
+   ],
+   [
+    "9",
+    0.075
+   ]
+  ],
+  "median_width": 0.08124999999999999,
+  "NARROW": true
+ },
+ "1471": {
+  "name": "Tornio (1938 SL1)",
+  "grp": "impostor",
+  "P_T": 11.61,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "102",
+    0.1
+   ],
+   [
+    "36",
+    0.1
+   ]
+  ],
+  "median_width": 0.1,
+  "NARROW": true
+ },
+ "1830": {
+  "name": "Pogson (1968 HA)",
+  "grp": "known",
+  "P_T": 24.24,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "4",
+    0.075
+   ],
+   [
+    "42",
+    0.0875
+   ],
+   [
+    "43",
+    0.075
+   ]
+  ],
+  "median_width": 0.075,
+  "NARROW": true
+ },
+ "2419": {
+  "name": "Moldavia (1974 SJ)",
+  "grp": "unexplained",
+  "P_T": 20.56,
+  "survey_pass": true,
+  "sectors": [
+   [
+    "34",
+    0.0875
+   ],
+   [
+    "70",
+    0.0875
+   ],
+   [
+    "71",
+    0.075
+   ],
+   [
+    "91",
+    0.0375
+   ]
+  ],
+  "median_width": 0.08124999999999999,
+  "NARROW": true
+ }
+}

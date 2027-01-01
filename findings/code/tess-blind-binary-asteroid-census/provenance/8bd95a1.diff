@@ -1,0 +1,34 @@
+commit 8bd95a175d094fc6c7aaba23c49b28e761e32e0b
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 20:54:28 2026 +0000
+
+    Frozen rule: uniform ATLAS/ZTF check of all census passes
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019eqVn5SPQu2fmnorgrdKqi
+
+diff --git a/ground16/RULE.md b/ground16/RULE.md
+new file mode 100644
+index 0000000..75f6283
+--- /dev/null
++++ b/ground16/RULE.md
+@@ -0,0 +1,19 @@
++# Uniform ATLAS/ZTF check of every census pass (written 31 Dec 2026 ~21:00 UTC, before any of these asteroids is fetched or scored)
++
++Why: outside review (Kimi round 2) noted that only Hakkaisan and Ops got the object-specific follow-up. This applies one fixed
++survey-photometry test to every DET (score >= 8) asteroid in score_v2.txt: 16 with no catalogued moon (R < 1.4, incl. Hakkaisan, Ops, Moldavia),
++9 known binaries (sensitivity), and 12 shape-vet impostors (R >= 1.4). The test is fixed below; nothing in it changes after results are seen.
++
++Data: MPC observations (OBS80) from ATLAS (T05, T08, W68, M22, R17) and ZTF (I41), bands o,c,r,g, 2014 onward (same as ground/prep_obs.py).
++Geometry: JPL Horizons daily r, delta, phase angle (geocentric), linearly interpolated. Time: UTC->TDB, minus light time.
++Residuals: reduced mag m - 5 log10(r delta), linear phase-angle fit per station/band/apparition (>= 8 points), 3 passes of 3.5-sigma clipping
++(same as ground/fold_obs.py).
++
++Statistic E(P): fraction of residual variance explained by a fit with terms at P and P/2 (cos, sin each) plus a constant.
++Observed: Emax = max E(P) over P in P_T*(1 +/- 0.015), P_T = the census pair period; frequency step 0.2 / baseline.
++Null: 300 windows of the same relative width, centres log-uniform in [0.5, 2] P_T (fixed seed 0), rejecting centres within 4.5% of
++P_T*{1/2, 1, 2} or of catalogue spin*{1/2, 1, 2}. p = (1 + #null >= Emax) / 301.
++PASS: p <= 0.01. Reported also: best ground P and its offset from P_T; flag SPIN-NEAR if catalogue spin*{1/2,1,2} lies within 3% of P_T
++(a pass there could be rotation, not a moon).
++Expected false passes among the 28 non-known asteroids if none has a signal: about 0.3.
++A pass means the survey photometry repeats at the TESS period. It does not by itself prove a moon.

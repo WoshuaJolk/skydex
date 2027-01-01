@@ -1,0 +1,118 @@
+commit 010167969c1674c725ed0c798cba11f988876b13
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 11:09:41 2026 +0000
+
+    Add shape vet after rotation impostor
+
+diff --git a/FROZEN_BLIND.md b/FROZEN_BLIND.md
+index d968e55..f4f36a4 100644
+--- a/FROZEN_BLIND.md
++++ b/FROZEN_BLIND.md
+@@ -6,3 +6,8 @@
+ - Calibration (cal_rep.py, b_cal.jsonl): control season-pairs 0/304 at >=5 (max 4.83: 4673 at 21.4 h; 805 at 47 h 4.31);
+   mismatched control pairs 0/1498 at >=5; known binaries 5/46 pairs (5319, 3669, 1803, 2037) at >=5 at their orbit; 5549 scores 4.5 (candidate tier).
+ - Every detection is then vetted by hand (pixels, apertures, timing) before any claim.
++
++## Vet step added 31 Dec after the first rotation impostor (post hoc, stated as such)
++- (9297) Marchuk passed at 14.67 h, but its fold is a smooth rotation light curve: the catalogue spin (18.09 h) is wrong.
++- Shape test vet/shape.py: R = spread of the fold outside the dips / dip depth. Known binaries recovered so far: min R over sectors 0.43-0.87.
++  Marchuk 2.8/3.0, Petropolitana 1.4/3.7. A pass with min R >= 1.3 is called a rotation impostor.
+diff --git a/vet/events.py b/vet/events.py
+new file mode 100644
+index 0000000..4600a85
+--- /dev/null
++++ b/vet/events.py
+@@ -0,0 +1,22 @@
++import sys,json,numpy as np
++sys.path.insert(0,'/root/work/census'); sys.path.insert(0,'/root/work/scripts'); import blind, esearch as E
++import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
++num=sys.argv[1]; P=float(sys.argv[2]); secs=[int(x) for x in sys.argv[3].split(',')]
++sp=json.load(open('/root/work/census/spin.json')).get(num)
++fig,ax=plt.subplots(1,len(secs),figsize=(6*len(secs),4))
++for i,s in enumerate(secs):
++    fn=f'/root/work/census/lc/{num}_s{s}.npz'
++    t,r,Ps,sd=blind.prep(fn,sp)[0]
++    pk=blind.peaks(t,r,Ps,fixed=(P*0.985,P*1.015),top=1)[0]; Pb=pk['P']/24; f,wd=pk['phase']
++    ph=(t/Pb)%1; orb=np.floor(t/Pb).astype(int)
++    print(f'S{s} spin {Ps:.4f} sd {sd:.3f} P {pk["P"]:.3f} Sjk {pk["Sjk"]:.2f} dipwidth {wd*pk["P"]:.2f} h')
++    for lab,g in (('A',f),('B',(f+0.5)%1)):
++        d=np.abs(((ph-g+0.5)%1)-0.5)<wd/2; dep=[]
++        for o in np.unique(orb[d]):
++            k=d&(orb==o)
++            if k.sum()>=2: dep.append(r[k].mean())
++        dep=np.array(dep); print(f'  dip {lab}: mean {dep.mean():.3f} mag, events {len(dep)}, positive {np.sum(dep>0)}/{len(dep)}, per-event {np.round(dep,2).tolist()}')
++    x=((ph-f+0.25)%1); b=np.linspace(0,1,81); mb=[np.median(r[(x>=b[j])&(x<b[j+1])]) if ((x>=b[j])&(x<b[j+1])).sum() else np.nan for j in range(80)]
++    ax[i].plot(x,r,'.',ms=1,alpha=.3,color='0.5'); ax[i].plot((b[:-1]+b[1:])/2,mb,'-',color='C3')
++    ax[i].invert_yaxis(); ax[i].set_ylim(0.5,-0.3); ax[i].set_title(f'({num}) sector {s}, folded at {pk["P"]:.2f} h, spin removed'); ax[i].set_xlabel('orbital phase'); ax[i].set_ylabel('residual mag (down = fainter)')
++plt.tight_layout(); plt.savefig(f'/root/work/census/vet/{num}_fold.png',dpi=110)
+diff --git a/vet/rotcheck.py b/vet/rotcheck.py
+new file mode 100644
+index 0000000..9b28252
+--- /dev/null
++++ b/vet/rotcheck.py
+@@ -0,0 +1,14 @@
++"""Vet step (not part of the frozen rule): is the flagged period the rotation itself?
++Free spin fit (1.5-60 h, no catalogue) on each sector; flag if it lands within 3% of P, P/2 or 2P."""
++import sys,json
++sys.path.insert(0,'/root/work/census'); import blind
++def check(num,P,secs):
++    out=[]
++    for s in secs:
++        d,_=blind.prep(f'/root/work/census/lc/{num}_s{s}.npz',None)
++        if d is None: out.append((s,None)); continue
++        Pf=d[2]; out.append((s,round(Pf,3),any(abs(Pf/(P*k)-1)<0.03 for k in (0.5,1,2))))
++    return out
++if __name__=='__main__':
++    for a in sys.argv[1:]:
++        n,P,ss=a.split(':'); print(n,P,check(n,float(P),[int(x) for x in ss.split(',')]))
+diff --git a/vet/shape.py b/vet/shape.py
+new file mode 100644
+index 0000000..8dab6e4
+--- /dev/null
++++ b/vet/shape.py
+@@ -0,0 +1,19 @@
++"""Vet step: eclipse shape. Fold at P (spin removed as in the rule); R = spread (p90-p10) of the binned fold
++outside both dip windows divided by the mean dip depth. Eclipses: flat outside, R small. Rotation-like: R ~ 1."""
++import sys,json,numpy as np
++sys.path.insert(0,'/root/work/census'); import blind
++sp=json.load(open('/root/work/census/spin.json'))
++def shape(num,P,s):
++    d,_=blind.prep(f'/root/work/census/lc/{num}_s{s}.npz',sp.get(num))
++    if d is None: return None
++    t,r,Ps,sd=d; pk=blind.peaks(t,r,Ps,fixed=(P*0.985,P*1.015),top=1)[0]; f,wd=pk['phase']; Pd=pk['P']/24
++    ph=(t/Pd)%1; b=np.floor(ph*50).astype(int); fb=np.array([np.median(r[b==k]) if (b==k).sum()>3 else np.nan for k in range(50)])
++    c=(np.arange(50)+0.5)/50
++    ind=lambda g,w: np.abs(((c-g+0.5)%1)-0.5)<w
++    dip=ind(f,wd/2)|ind((f+0.5)%1,wd/2); far=~(ind(f,wd)|ind((f+0.5)%1,wd))
++    depth=np.nanmean(r[(np.abs(((ph-f+0.5)%1)-0.5)<wd/2)|(np.abs(((ph-(f+0.5)%1+0.5)%1)-0.5)<wd/2)])
++    spread=np.nanpercentile(fb[far],90)-np.nanpercentile(fb[far],10)
++    return round(spread/depth,2) if depth>0 else 9.9
++if __name__=='__main__':
++    for a in sys.argv[1:]:
++        n,P,ss=a.split(':'); print(n,P,[(int(s),shape(n,float(P),int(s))) for s in ss.split(',')])
+diff --git a/vet/sys.py b/vet/sys.py
+new file mode 100644
+index 0000000..9f21bc5
+--- /dev/null
++++ b/vet/sys.py
+@@ -0,0 +1,20 @@
++import sys,json,numpy as np
++sys.path.insert(0,'/root/work/census'); import blind
++num=sys.argv[1]; P=float(sys.argv[2]); s=int(sys.argv[3])
++fn=f'/root/work/census/lc/{num}_s{s}.npz'; z=np.load(fn)
++sp=json.load(open('/root/work/census/spin.json')).get(num)
++t,r,Ps,sd=blind.prep(fn,sp)[0]
++pk=blind.peaks(t,r,Ps,fixed=(P*0.985,P*1.015),top=1)[0]; Pb=pk['P']/24; f,wd=pk['phase']
++T=z['t']; g=np.isfinite(T)&np.isfinite(z['flux_all'])
++ph=(T/Pb)%1
++ind=np.zeros(len(T),bool)
++for c in (f,(f+0.5)%1): ind|=np.abs(((ph-c+0.5)%1)-0.5)<wd/2
++med=np.nanmedian(z['flux_all'][g])
++for k in ('tmpl','bg','tmad'):
++    a=z[k][g&ind]; b=z[k][g&~ind]
++    print(f'{k:5s} in-dip median {np.nanmedian(a)/med:+.4f}  out {np.nanmedian(b)/med:+.4f} (fraction of asteroid flux)')
++print('flux_all in/out',np.nanmedian(z['flux_all'][g&ind])/np.nanmedian(z['flux_all'][g&~ind]))
++# do dips happen at different sky pixels? list col/row per event
++orb=np.floor(T/Pb).astype(int)
++pos=[(int(np.nanmedian(z['ax'][g&ind&(orb==o)])),int(np.nanmedian(z['ay'][g&ind&(orb==o)]))) for o in np.unique(orb[g&ind])]
++print('event pixel positions',pos[:12],'...')

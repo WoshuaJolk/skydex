@@ -1,0 +1,561 @@
+commit c0494ca738fd8ab0ca3b3d5dc9d0e8414b82569c
+Author: Claude <noreply@anthropic.com>
+Date:   Thu Dec 31 21:11:46 2026 +0000
+
+    Survey check scored (all 37); frozen second test: fast spin under the slow period
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_019eqVn5SPQu2fmnorgrdKqi
+
+diff --git a/ground16/RULE.md b/ground16/RULE.md
+index 75f6283..f8b1a96 100644
+--- a/ground16/RULE.md
++++ b/ground16/RULE.md
+@@ -17,3 +17,15 @@ PASS: p <= 0.01. Reported also: best ground P and its offset from P_T; flag SPIN
+ (a pass there could be rotation, not a moon).
+ Expected false passes among the 28 non-known asteroids if none has a signal: about 0.3.
+ A pass means the survey photometry repeats at the TESS period. It does not by itself prove a moon.
++
++## Result of the survey check (scored 31 Dec ~21:10 UTC)
++Passes: 11 of 16 unexplained, 9 of 9 known binaries, 5 of 12 shape-vet impostors. So the survey check confirms that a TESS period is a real,
++long-lived signal, but it does NOT separate moons from rotation-type signals. Table: results.txt.
++
++## Second uniform test, written before running (31 Dec ~21:20 UTC): fast spin under the slow period
++A small binary shows a fast primary spin (typically 2-4.5 h) as well as the slow orbital period; a slowly rotating single body does not.
++For every asteroid that passed the survey check (25), in every census sector light curve on disk (lc/<num>_s*.npz):
++load, clean, trim and detrend as blind.prep (no spin removal); find the deeper/other dip phases at P_T with esearch.pair_stat;
++mask +/-0.08 in phase around both dips; run esearch.spin_fit free over 1.5-60 h on the rest.
++FAST if at least two sectors give spins in 2.0-4.5 h that agree within 1% (or one is within 1% of twice/half the other).
++Expected: known binaries FAST, impostors not.
+diff --git a/ground16/fetch.py b/ground16/fetch.py
+new file mode 100644
+index 0000000..1f77c7b
+--- /dev/null
++++ b/ground16/fetch.py
+@@ -0,0 +1,14 @@
++import json,sys,urllib.request,urllib.parse,time
++num=sys.argv[1]
++for t in range(5):
++    try:
++        req=urllib.request.Request('https://data.minorplanetcenter.net/api/get-obs',data=json.dumps({"desigs":[num],"output_format":["OBS80"]}).encode(),headers={'Content-Type':'application/json'},method='GET')
++        d=json.loads(urllib.request.urlopen(req,timeout=300).read()); break
++    except Exception as e: print('mpc retry',e); time.sleep(10)
++json.dump(d,open(f'raw_{num}.json','w'))
++q=urllib.parse.urlencode({'format':'json','COMMAND':f"'{num};'",'EPHEM_TYPE':'OBSERVER','CENTER':"'500@399'",'START_TIME':"'2014-01-01'",'STOP_TIME':"'2027-01-01'",'STEP_SIZE':"'1 d'",'QUANTITIES':"'19,20,24'",'CSV_FORMAT':'YES'})
++for t in range(5):
++    try: r=json.loads(urllib.request.urlopen('https://ssd.jpl.nasa.gov/api/horizons.api?'+q,timeout=300).read())['result']; break
++    except Exception as e: print('hz retry',e); time.sleep(10)
++open(f'eph_{num}.txt','w').write(r)
++print(num,'ok',len(d[0]['OBS80'].splitlines()))
+diff --git a/ground16/log_10400.txt b/ground16/log_10400.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1179.txt b/ground16/log_1179.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1255.txt b/ground16/log_1255.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1359.txt b/ground16/log_1359.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1471.txt b/ground16/log_1471.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1609.txt b/ground16/log_1609.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1830.txt b/ground16/log_1830.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_1940.txt b/ground16/log_1940.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2019.txt b/ground16/log_2019.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_207.txt b/ground16/log_207.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2131.txt b/ground16/log_2131.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2140.txt b/ground16/log_2140.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2196.txt b/ground16/log_2196.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2283.txt b/ground16/log_2283.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2419.txt b/ground16/log_2419.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2687.txt b/ground16/log_2687.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2692.txt b/ground16/log_2692.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2808.txt b/ground16/log_2808.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_2865.txt b/ground16/log_2865.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3036.txt b/ground16/log_3036.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3310.txt b/ground16/log_3310.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3378.txt b/ground16/log_3378.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3731.txt b/ground16/log_3731.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3749.txt b/ground16/log_3749.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_3774.txt b/ground16/log_3774.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_4030.txt b/ground16/log_4030.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_4215.txt b/ground16/log_4215.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_4541.txt b/ground16/log_4541.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_468.txt b/ground16/log_468.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_5536.txt b/ground16/log_5536.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_581.txt b/ground16/log_581.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_6086.txt b/ground16/log_6086.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_614.txt b/ground16/log_614.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_7225.txt b/ground16/log_7225.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_818.txt b/ground16/log_818.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/log_9297.txt b/ground16/log_9297.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/ground16/res_10400.json b/ground16/res_10400.json
+new file mode 100644
+index 0000000..36ced67
+--- /dev/null
++++ b/ground16/res_10400.json
+@@ -0,0 +1 @@
++{"num": "10400", "name": "Hakkaisan (1997 VX)", "grp": "unexplained", "score": 13.43, "P_T": 29.69, "spin": null, "N": 1950, "years": 9.5, "Emax": 0.04002, "null_max": 0.02471, "null_med": 0.01218, "p": 0.0033, "P_ground": 29.65308, "offset_pct": -0.124, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1179.json b/ground16/res_1179.json
+new file mode 100644
+index 0000000..13de991
+--- /dev/null
++++ b/ground16/res_1179.json
+@@ -0,0 +1 @@
++{"num": "1179", "name": "Mally (1931 FD)", "grp": "impostor", "score": 9.1, "P_T": 18.86, "spin": 46.692, "N": 2451, "years": 9.5, "Emax": 0.01554, "null_max": 0.04614, "null_med": 0.01524, "p": 0.4684, "P_ground": 19.1429, "offset_pct": 1.5, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1255.json b/ground16/res_1255.json
+new file mode 100644
+index 0000000..10846b0
+--- /dev/null
++++ b/ground16/res_1255.json
+@@ -0,0 +1 @@
++{"num": "1255", "name": "Schilowa (1932 NC)", "grp": "unexplained", "score": 8.87, "P_T": 76.98, "spin": 29.536, "N": 2860, "years": 9.0, "Emax": 0.39872, "null_max": 0.11513, "null_med": 0.0125, "p": 0.0033, "P_ground": 76.60173, "offset_pct": -0.491, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1359.json b/ground16/res_1359.json
+new file mode 100644
+index 0000000..7b59320
+--- /dev/null
++++ b/ground16/res_1359.json
+@@ -0,0 +1 @@
++{"num": "1359", "name": "Prieska (1935 OC)", "grp": "unexplained", "score": 8.09, "P_T": 56.85, "spin": 60.24, "N": 2566, "years": 8.9, "Emax": 0.10872, "null_max": 0.11904, "null_med": 0.01778, "p": 0.0233, "P_ground": 56.77235, "offset_pct": -0.137, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1471.json b/ground16/res_1471.json
+new file mode 100644
+index 0000000..8480def
+--- /dev/null
++++ b/ground16/res_1471.json
+@@ -0,0 +1 @@
++{"num": "1471", "name": "Tornio (1938 SL1)", "grp": "impostor", "score": 8.7, "P_T": 11.61, "spin": 6.6, "N": 2871, "years": 9.3, "Emax": 0.0583, "null_max": 0.03487, "null_med": 0.01693, "p": 0.0033, "P_ground": 11.60707, "offset_pct": -0.025, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1609.json b/ground16/res_1609.json
+new file mode 100644
+index 0000000..d9bd3de
+--- /dev/null
++++ b/ground16/res_1609.json
+@@ -0,0 +1 @@
++{"num": "1609", "name": "Brenda (1951 NL)", "grp": "unexplained", "score": 9.64, "P_T": 7.91, "spin": 19.776, "N": 3446, "years": 9.5, "Emax": 0.01679, "null_max": 0.08637, "null_med": 0.02011, "p": 0.691, "P_ground": 7.99856, "offset_pct": 1.12, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1830.json b/ground16/res_1830.json
+new file mode 100644
+index 0000000..f000f2e
+--- /dev/null
++++ b/ground16/res_1830.json
+@@ -0,0 +1 @@
++{"num": "1830", "name": "Pogson (1968 HA)", "grp": "known", "score": 15.57, "P_T": 24.24, "spin": 2.56999, "N": 2371, "years": 9.1, "Emax": 0.06364, "null_max": 0.04704, "null_med": 0.01171, "p": 0.0033, "P_ground": 24.22467, "offset_pct": -0.063, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_1940.json b/ground16/res_1940.json
+new file mode 100644
+index 0000000..8bace25
+--- /dev/null
++++ b/ground16/res_1940.json
+@@ -0,0 +1 @@
++{"num": "1940", "name": "Whipple (1975 CA)", "grp": "unexplained", "score": 8.91, "P_T": 6.6, "spin": 6.953, "N": 2634, "years": 9.1, "Emax": 0.33346, "null_max": 0.19296, "null_med": 0.02069, "p": 0.0033, "P_ground": 6.59635, "offset_pct": -0.055, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2019.json b/ground16/res_2019.json
+new file mode 100644
+index 0000000..cee18a5
+--- /dev/null
++++ b/ground16/res_2019.json
+@@ -0,0 +1 @@
++{"num": "2019", "name": "van Albada (1935 SX1)", "grp": "known", "score": 17.53, "P_T": 17.98, "spin": 2.7294, "N": 2759, "years": 9.2, "Emax": 0.03911, "null_max": 0.02212, "null_med": 0.01019, "p": 0.0033, "P_ground": 17.9944, "offset_pct": 0.08, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_207.json b/ground16/res_207.json
+new file mode 100644
+index 0000000..9d46498
+--- /dev/null
++++ b/ground16/res_207.json
+@@ -0,0 +1 @@
++{"num": "207", "name": "Hedda (A879 UA)", "grp": "unexplained", "score": 9.26, "P_T": 12.05, "spin": 30.098, "N": 2917, "years": 9.0, "Emax": 0.02752, "null_max": 0.10792, "null_med": 0.02327, "p": 0.309, "P_ground": 11.90728, "offset_pct": -1.184, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2131.json b/ground16/res_2131.json
+new file mode 100644
+index 0000000..44fcc70
+--- /dev/null
++++ b/ground16/res_2131.json
+@@ -0,0 +1 @@
++{"num": "2131", "name": "Mayall (1975 RA)", "grp": "known", "score": 10.94, "P_T": 23.45, "spin": 2.5678, "N": 1926, "years": 8.8, "Emax": 0.07903, "null_max": 0.03479, "null_med": 0.019, "p": 0.0033, "P_ground": 23.46068, "offset_pct": 0.046, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2140.json b/ground16/res_2140.json
+new file mode 100644
+index 0000000..cd2f300
+--- /dev/null
++++ b/ground16/res_2140.json
+@@ -0,0 +1 @@
++{"num": "2140", "name": "Kemerovo (1970 PE)", "grp": "impostor", "score": 12.99, "P_T": 8.67, "spin": 9.2, "N": 2767, "years": 9.2, "Emax": 0.13135, "null_max": 0.08767, "null_med": 0.01643, "p": 0.0033, "P_ground": 8.67894, "offset_pct": 0.103, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2196.json b/ground16/res_2196.json
+new file mode 100644
+index 0000000..50baea0
+--- /dev/null
++++ b/ground16/res_2196.json
+@@ -0,0 +1 @@
++{"num": "2196", "name": "Ellicott (1965 BC)", "grp": "unexplained", "score": 8.86, "P_T": 8.07, "spin": 9.0706, "N": 2662, "years": 9.5, "Emax": 0.14229, "null_max": 0.05434, "null_med": 0.0141, "p": 0.0033, "P_ground": 8.06984, "offset_pct": -0.002, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2283.json b/ground16/res_2283.json
+new file mode 100644
+index 0000000..106af7a
+--- /dev/null
++++ b/ground16/res_2283.json
+@@ -0,0 +1 @@
++{"num": "2283", "name": "Bunke (1974 SV4)", "grp": "impostor", "score": 10.28, "P_T": 7.83, "spin": 46.77, "N": 2541, "years": 8.9, "Emax": 0.0199, "null_max": 0.09864, "null_med": 0.01671, "p": 0.3322, "P_ground": 7.81024, "offset_pct": -0.252, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2419.json b/ground16/res_2419.json
+new file mode 100644
+index 0000000..35f8b08
+--- /dev/null
++++ b/ground16/res_2419.json
+@@ -0,0 +1 @@
++{"num": "2419", "name": "Moldavia (1974 SJ)", "grp": "unexplained", "score": 10.65, "P_T": 20.56, "spin": 2.4118, "N": 2295, "years": 9.0, "Emax": 0.01605, "null_max": 0.01275, "null_med": 0.00854, "p": 0.0033, "P_ground": 20.54354, "offset_pct": -0.08, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2687.json b/ground16/res_2687.json
+new file mode 100644
+index 0000000..9e47033
+--- /dev/null
++++ b/ground16/res_2687.json
+@@ -0,0 +1 @@
++{"num": "2687", "name": "Tortali (1982 HG)", "grp": "impostor", "score": 8.38, "P_T": 19.57, "spin": 21.75, "N": 2666, "years": 12.5, "Emax": 0.22031, "null_max": 0.08026, "null_med": 0.01595, "p": 0.0033, "P_ground": 19.62752, "offset_pct": 0.294, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2692.json b/ground16/res_2692.json
+new file mode 100644
+index 0000000..719da3c
+--- /dev/null
++++ b/ground16/res_2692.json
+@@ -0,0 +1 @@
++{"num": "2692", "name": "Chkalov (1976 YT3)", "grp": "impostor", "score": 17.29, "P_T": 13.18, "spin": 6.11, "N": 2590, "years": 9.3, "Emax": 0.0405, "null_max": 0.0324, "null_med": 0.01324, "p": 0.0033, "P_ground": 13.17547, "offset_pct": -0.034, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2736.json b/ground16/res_2736.json
+new file mode 100644
+index 0000000..1117509
+--- /dev/null
++++ b/ground16/res_2736.json
+@@ -0,0 +1 @@
++{"num": "2736", "name": "Ops (1979 OC)", "grp": "unexplained", "score": 10.11, "P_T": 18.77, "spin": 10.7, "N": 2179, "years": 8.9, "Emax": 0.09346, "null_max": 0.05136, "null_med": 0.0127, "p": 0.0033, "P_ground": 18.78484, "offset_pct": 0.079, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2808.json b/ground16/res_2808.json
+new file mode 100644
+index 0000000..696c851
+--- /dev/null
++++ b/ground16/res_2808.json
+@@ -0,0 +1 @@
++{"num": "2808", "name": "Belgrano (1976 HS)", "grp": "impostor", "score": 10.74, "P_T": 10.35, "spin": 195.83, "N": 2375, "years": 9.0, "Emax": 0.03129, "null_max": 0.0935, "null_med": 0.01699, "p": 0.1628, "P_ground": 10.31952, "offset_pct": -0.294, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_2865.json b/ground16/res_2865.json
+new file mode 100644
+index 0000000..02bca8e
+--- /dev/null
++++ b/ground16/res_2865.json
+@@ -0,0 +1 @@
++{"num": "2865", "name": "Laurel (1935 OK)", "grp": "unexplained", "score": 8.72, "P_T": 37.8, "spin": 21.5, "N": 2992, "years": 9.5, "Emax": 0.07064, "null_max": 0.06428, "null_med": 0.01925, "p": 0.0033, "P_ground": 37.72698, "offset_pct": -0.193, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3036.json b/ground16/res_3036.json
+new file mode 100644
+index 0000000..432832b
+--- /dev/null
++++ b/ground16/res_3036.json
+@@ -0,0 +1 @@
++{"num": "3036", "name": "Krat (1937 TO)", "grp": "unexplained", "score": 10.58, "P_T": 8.54, "spin": 9.61, "N": 2552, "years": 8.8, "Emax": 0.43231, "null_max": 0.25155, "null_med": 0.03028, "p": 0.0033, "P_ground": 8.5398, "offset_pct": -0.002, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3310.json b/ground16/res_3310.json
+new file mode 100644
+index 0000000..17aab6d
+--- /dev/null
++++ b/ground16/res_3310.json
+@@ -0,0 +1 @@
++{"num": "3310", "name": "Patsy (1931 TS2)", "grp": "unexplained", "score": 8.28, "P_T": 11.83, "spin": 9.36, "N": 2587, "years": 9.0, "Emax": 0.31189, "null_max": 0.09313, "null_med": 0.0194, "p": 0.0033, "P_ground": 11.83787, "offset_pct": 0.066, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3378.json b/ground16/res_3378.json
+new file mode 100644
+index 0000000..e4a4174
+--- /dev/null
++++ b/ground16/res_3378.json
+@@ -0,0 +1 @@
++{"num": "3378", "name": "Susanvictoria (A922 WB)", "grp": "known", "score": 10.77, "P_T": 17.14, "spin": 2.5621, "N": 2221, "years": 11.5, "Emax": 0.02287, "null_max": 0.01684, "null_med": 0.01018, "p": 0.0033, "P_ground": 17.12438, "offset_pct": -0.091, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3731.json b/ground16/res_3731.json
+new file mode 100644
+index 0000000..d816836
+--- /dev/null
++++ b/ground16/res_3731.json
+@@ -0,0 +1 @@
++{"num": "3731", "name": "Hancock (1984 DH1)", "grp": "impostor", "score": 9.42, "P_T": 33.32, "spin": 6.712, "N": 2958, "years": 9.1, "Emax": 0.02126, "null_max": 0.05286, "null_med": 0.01215, "p": 0.2292, "P_ground": 33.38543, "offset_pct": 0.196, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3749.json b/ground16/res_3749.json
+new file mode 100644
+index 0000000..e5e54bd
+--- /dev/null
++++ b/ground16/res_3749.json
+@@ -0,0 +1 @@
++{"num": "3749", "name": "Balam (1982 BG1)", "grp": "known", "score": 18.32, "P_T": 33.37, "spin": 2.80483, "N": 2594, "years": 9.2, "Emax": 0.11199, "null_max": 0.08142, "null_med": 0.01337, "p": 0.0033, "P_ground": 33.35468, "offset_pct": -0.046, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_3774.json b/ground16/res_3774.json
+new file mode 100644
+index 0000000..57de7dd
+--- /dev/null
++++ b/ground16/res_3774.json
+@@ -0,0 +1 @@
++{"num": "3774", "name": "Megumi (1987 YC)", "grp": "impostor", "score": 9.52, "P_T": 14.29, "spin": null, "N": 2738, "years": 9.2, "Emax": 0.00829, "null_max": 0.02675, "null_med": 0.01015, "p": 0.8638, "P_ground": 14.49655, "offset_pct": 1.445, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_4030.json b/ground16/res_4030.json
+new file mode 100644
+index 0000000..6912ced
+--- /dev/null
++++ b/ground16/res_4030.json
+@@ -0,0 +1 @@
++{"num": "4030", "name": "Archenhold (1984 EO1)", "grp": "unexplained", "score": 8.29, "P_T": 15.96, "spin": 3.27292, "N": 2214, "years": 8.6, "Emax": 0.0111, "null_max": 0.01631, "null_med": 0.0114, "p": 0.5681, "P_ground": 15.85591, "offset_pct": -0.652, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_4215.json b/ground16/res_4215.json
+new file mode 100644
+index 0000000..958019c
+--- /dev/null
++++ b/ground16/res_4215.json
+@@ -0,0 +1 @@
++{"num": "4215", "name": "Kamo (1987 VE1)", "grp": "unexplained", "score": 10.97, "P_T": 20.05, "spin": 12.6, "N": 2438, "years": 8.8, "Emax": 0.05201, "null_max": 0.03042, "null_med": 0.01258, "p": 0.0033, "P_ground": 20.05256, "offset_pct": 0.013, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_4541.json b/ground16/res_4541.json
+new file mode 100644
+index 0000000..547496d
+--- /dev/null
++++ b/ground16/res_4541.json
+@@ -0,0 +1 @@
++{"num": "4541", "name": "Mizuno (1989 AF)", "grp": "known", "score": 10.52, "P_T": 29.71, "spin": 2.82784, "N": 2265, "years": 8.9, "Emax": 0.04665, "null_max": 0.03373, "null_med": 0.01146, "p": 0.0033, "P_ground": 29.69888, "offset_pct": -0.037, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_468.json b/ground16/res_468.json
+new file mode 100644
+index 0000000..30f4282
+--- /dev/null
++++ b/ground16/res_468.json
+@@ -0,0 +1 @@
++{"num": "468", "name": "Lina (A901 BC)", "grp": "impostor", "score": 8.33, "P_T": 6.6, "spin": 16.33, "N": 2951, "years": 9.1, "Emax": 0.02322, "null_max": 0.07798, "null_med": 0.02077, "p": 0.412, "P_ground": 6.54879, "offset_pct": -0.776, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_5536.json b/ground16/res_5536.json
+new file mode 100644
+index 0000000..7df5967
+--- /dev/null
++++ b/ground16/res_5536.json
+@@ -0,0 +1 @@
++{"num": "5536", "name": "Honeycutt (1955 QN)", "grp": "known", "score": 13.06, "P_T": 16.32, "spin": 3.583, "N": 2512, "years": 9.2, "Emax": 0.12256, "null_max": 0.06274, "null_med": 0.01518, "p": 0.0033, "P_ground": 16.31665, "offset_pct": -0.021, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_581.json b/ground16/res_581.json
+new file mode 100644
+index 0000000..603d190
+--- /dev/null
++++ b/ground16/res_581.json
+@@ -0,0 +1 @@
++{"num": "581", "name": "Tauntonia (A905 YC)", "grp": "unexplained", "score": 10.25, "P_T": 9.99, "spin": 24.994, "N": 2902, "years": 9.5, "Emax": 0.02159, "null_max": 0.05777, "null_med": 0.01744, "p": 0.1827, "P_ground": 9.91212, "offset_pct": -0.78, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_6086.json b/ground16/res_6086.json
+new file mode 100644
+index 0000000..03114bf
+--- /dev/null
++++ b/ground16/res_6086.json
+@@ -0,0 +1 @@
++{"num": "6086", "name": "Vrchlicky (1987 VU)", "grp": "known", "score": 10.89, "P_T": 22.6, "spin": 2.76772, "N": 2679, "years": 9.3, "Emax": 0.01706, "null_max": 0.01561, "null_med": 0.00819, "p": 0.0033, "P_ground": 22.599, "offset_pct": -0.004, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_614.json b/ground16/res_614.json
+new file mode 100644
+index 0000000..9107c1a
+--- /dev/null
++++ b/ground16/res_614.json
+@@ -0,0 +1 @@
++{"num": "614", "name": "Pia (A906 TE)", "grp": "impostor", "score": 8.38, "P_T": 22.8, "spin": 4.572, "N": 2476, "years": 9.2, "Emax": 0.01627, "null_max": 0.02876, "null_med": 0.01637, "p": 0.5282, "P_ground": 22.7423, "offset_pct": -0.253, "PASS": false, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_7225.json b/ground16/res_7225.json
+new file mode 100644
+index 0000000..5f3406c
+--- /dev/null
++++ b/ground16/res_7225.json
+@@ -0,0 +1 @@
++{"num": "7225", "name": "Huntress (1983 BH)", "grp": "known", "score": 9.51, "P_T": 14.66, "spin": 2.43995, "N": 2196, "years": 11.5, "Emax": 0.02141, "null_max": 0.01291, "null_med": 0.00858, "p": 0.0033, "P_ground": 14.66706, "offset_pct": 0.048, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_818.json b/ground16/res_818.json
+new file mode 100644
+index 0000000..49085a2
+--- /dev/null
++++ b/ground16/res_818.json
+@@ -0,0 +1 @@
++{"num": "818", "name": "Kapteynia (A916 DF)", "grp": "impostor", "score": 8.09, "P_T": 34.93, "spin": 16.35, "N": 3102, "years": 9.0, "Emax": 0.11113, "null_max": 0.07861, "null_med": 0.01493, "p": 0.0033, "P_ground": 34.9107, "offset_pct": -0.055, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/res_9297.json b/ground16/res_9297.json
+new file mode 100644
+index 0000000..a0a23ac
+--- /dev/null
++++ b/ground16/res_9297.json
+@@ -0,0 +1 @@
++{"num": "9297", "name": "Marchuk (1984 MP)", "grp": "unexplained", "score": 8.48, "P_T": 14.67, "spin": 18.09, "N": 2544, "years": 9.1, "Emax": 0.16724, "null_max": 0.07802, "null_med": 0.01916, "p": 0.0033, "P_ground": 14.64566, "offset_pct": -0.166, "PASS": true, "SPIN_NEAR": false}
+\ No newline at end of file
+diff --git a/ground16/score.py b/ground16/score.py
+new file mode 100644
+index 0000000..4d664f4
+--- /dev/null
++++ b/ground16/score.py
+@@ -0,0 +1,68 @@
++import json,re,sys,numpy as np
++from datetime import datetime
++ST={'T05','T08','W68','M22','R17','I41'}
++best={}
++for l in open('../score_v2.txt').read().splitlines()[1:]:
++    m=re.match(r'\s*([\d.]+)\s+DET\s+(\d+)\s+(.+?)\s+P=\s*([\d.]+).*spin=(\S+)\s+R=(\S+)\s+(\S+)\s+known=(\w+)',l)
++    if m and m.group(2) not in best:
++        sc,num,name,P,spin,R,vet,known=m.groups()
++        best[num]=dict(score=float(sc),name=name.strip(),P=float(P),spin=None if spin=='None' else float(spin),
++                       grp='known' if known=='YES' else ('impostor' if vet=='impostor' else 'unexplained'))
++def load(num):
++    o=json.load(open(f'raw_{num}.json'))[0]['OBS80'].splitlines(); rows=[]
++    for l in o:
++        if len(l)<80: continue
++        st=l[77:80]; m=l[65:70].strip(); b=l[70]
++        if st not in ST or not m or b not in 'ocrg' or l[14] in 'sSvVrR': continue
++        try: y=int(l[15:19]); mo=int(l[20:22]); day=float(l[23:32]); mag=float(m)
++        except ValueError: continue
++        if y<2014: continue
++        jd=(datetime(y,mo,1)-datetime(2000,1,1,12)).total_seconds()/86400+2451545.0+day-1
++        rows.append((jd,mag,b,st))
++    e=open(f'eph_{num}.txt').read().split('$$SOE')[1].split('$$EOE')[0].strip().splitlines()
++    E=[]
++    for ln in e:
++        p=[x.strip() for x in ln.split(',')]
++        d=datetime.strptime(p[0],'%Y-%b-%d %H:%M'); jd=(d-datetime(2000,1,1,12)).total_seconds()/86400+2451545.0
++        E.append((jd,float(p[3]),float(p[5]),float(p[7])))
++    E=np.array(E); jd=np.array([r[0] for r in rows])
++    return jd,np.array([r[1] for r in rows]),np.array([r[2] for r in rows]),np.array([r[3] for r in rows]),\
++        np.interp(jd,E[:,0],E[:,1]),np.interp(jd,E[:,0],E[:,2]),np.interp(jd,E[:,0],E[:,3])
++def residuals(num):
++    jd,m,band,st,rr,dl,al=load(num)
++    red=m-5*np.log10(rr*dl); te=jd+69.18/86400-dl*499.00478/86400
++    o=np.argsort(jd); app=np.zeros(len(jd),int); a=0
++    for i in range(1,len(o)):
++        if jd[o[i]]-jd[o[i-1]]>60: a+=1
++        app[o[i]]=a
++    res=np.full(len(jd),np.nan)
++    for key in set(zip(st,band,app)):
++        k=(st==key[0])&(band==key[1])&(app==key[2])
++        if k.sum()<8: continue
++        A=np.vstack([np.ones(k.sum()),al[k]]).T; w=np.ones(k.sum(),bool)
++        for _ in range(3):
++            c,*_=np.linalg.lstsq(A[w],red[k][w],rcond=None); r=red[k]-A@c; s=1.4826*np.median(np.abs(r[w])); w=np.abs(r)<3.5*s
++        res[k]=np.where(w,r,np.nan)
++    ok=np.isfinite(res); return te[ok],res[ok]
++def Escan(t,r,fs):
++    r=r-r.mean(); tot=np.sum(r**2); out=np.empty(len(fs))
++    for i,f in enumerate(fs):
++        w=2*np.pi*f*t; X=np.column_stack([np.ones_like(t),np.cos(w),np.sin(w),np.cos(2*w),np.sin(2*w)])
++        b,*_=np.linalg.lstsq(X,r,rcond=None); out[i]=1-np.sum((r-X@b)**2)/tot
++    return out
++def window(t,r,Pc,base):
++    f0,f1=24/(Pc*1.015),24/(Pc*0.985); fs=np.arange(f0,f1,0.2/base); e=Escan(t,r,fs); i=int(np.argmax(e)); return e[i],24/fs[i]
++num=sys.argv[1]; B=best[num]; PT=B['P']; t,r=residuals(num); base=t.max()-t.min()
++Eobs,Pbest=window(t,r,PT,base)
++bad=[PT*k for k in (0.5,1,2)]+([B['spin']*k for k in (0.5,1,2)] if B['spin'] else [])
++rng=np.random.default_rng(0); null=[]
++while len(null)<300:
++    c=PT*np.exp(rng.uniform(np.log(0.5),np.log(2)))
++    if any(abs(c/x-1)<0.045 for x in bad): continue
++    null.append(window(t,r,c,base)[0])
++null=np.array(null); p=(1+np.sum(null>=Eobs))/301
++spinnear=bool(B['spin']) and any(abs(B['spin']*k/PT-1)<0.03 for k in (0.5,1,2))
++out=dict(num=num,name=B['name'],grp=B['grp'],score=B['score'],P_T=PT,spin=B['spin'],N=len(t),years=round(base/365.25,1),
++         Emax=round(float(Eobs),5),null_max=round(float(null.max()),5),null_med=round(float(np.median(null)),5),p=round(float(p),4),
++         P_ground=round(float(Pbest),5),offset_pct=round(100*(Pbest/PT-1),3),PASS=bool(p<=0.01),SPIN_NEAR=spinnear)
++print(json.dumps(out)); open(f'res_{num}.json','w').write(json.dumps(out))
+diff --git a/ground16/spin.py b/ground16/spin.py
+new file mode 100644
+index 0000000..d6d18ca
+--- /dev/null
++++ b/ground16/spin.py
+@@ -0,0 +1,28 @@
++import sys,glob,json,numpy as np
++sys.path.insert(0,'/root/work/scripts'); sys.path.insert(0,'..')
++import esearch as E
++res={json.load(open(f))['num']:json.load(open(f)) for f in glob.glob('res_*.json')}
++out={}
++for num,R in res.items():
++    if not R['PASS']: continue
++    sp=[]
++    for fn in sorted(glob.glob(f'../lc/{num}_s*.npz')):
++        L=E.load(fn)
++        if L is None: continue
++        t,m,c=L; k=E.trim_edges(t,m)&E.calm(t,m); t,m=t[k],m[k]
++        if len(t)<200: continue
++        m=E.detrend(t,m); P=R['P_T']/24
++        if (t.max()-t.min())<2*P: continue
++        s,(f,wd)=E.pair_stat(t,m-np.median(m),P,E.robust_sd(m),1.0,widths=(0.05,0.08))
++        ph=(t/P)%1; keep=(np.abs(((ph-f+.5)%1)-.5)>0.08)&(np.abs(((ph-f-.5+.5)%1)-.5)>0.08)
++        Ps,_=E.spin_fit(t[keep],m[keep])
++        sp.append((fn.split('_s')[-1][:-4],round(float(Ps),4)))
++    fast=[x for x in sp if 2.0<=x[1]<=4.5]
++    ok=False
++    for i in range(len(fast)):
++        for j in range(i+1,len(fast)):
++            a,b=fast[i][1],fast[j][1]
++            if any(abs(a/(b*k)-1)<0.01 for k in (0.5,1,2)): ok=True
++    out[num]=dict(name=R['name'],grp=R['grp'],sectors=sp,FAST=ok)
++    print(R['grp'][:5],R['name'][:24],sp,'FAST' if ok else '-',flush=True)
++json.dump(out,open('spin_results.json','w'),indent=1)

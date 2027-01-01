@@ -1,0 +1,50 @@
+testable sectors 3135 asteroids 1705 season pairs 2918 T 8.0 known-binary max R 0.7 R cut 1.4
+18.32 DET  3749 Balam (1982 BG1)            P=  33.37 S85/S46 D=4.663 spin=2.80483 R=0.25 ok known=YES
+17.53 DET  2019 van Albada (1935 SX1)       P=  17.98 S55/S91 D=7.865 spin=2.7294 R=0.3 ok known=YES
+17.29 DET  2692 Chkalov (1976 YT3)          P=  13.18 S62/S9 D=15.993 spin=6.11 R=1.56 impostor known=no
+15.57 DET  1830 Pogson (1968 HA)            P=  24.24 S43/S4 D=7.710 spin=2.56999 R=0.25 ok known=YES
+13.43 DET  10400 Hakkaisan (1997 VX)        P=  29.69 S59/S96 D=6.083 spin=None R=0.36 ok known=no
+13.06 DET  5536 Honeycutt (1955 QN)         P=  16.32 S71/S34 D=None spin=3.583 R=0.2 ok known=YES
+12.99 DET  2140 Kemerovo (1970 PE)          P=   8.67 S90/S56 D=34.539 spin=9.2 R=3.25 impostor known=no
+10.97 DET  4215 Kamo (1987 VE1)             P=  20.05 S63/S44 D=6.551 spin=12.6 R=1.2 ok known=no
+10.94 DET  2131 Mayall (1975 RA)            P=  23.45 S60/S15 D=8.252 spin=2.5678 R=0.5 ok known=YES
+10.89 DET  6086 Vrchlicky (1987 VU)         P=  22.60 S71/S2 D=7.618 spin=2.76772 R=0.32 ok known=YES
+10.77 DET  3378 Susanvictoria (A922 WB)     P=  17.14 S84/S47 D=6.637 spin=2.5621 R=0.44 ok known=YES
+10.74 DET  2808 Belgrano (1976 HS)          P=  10.35 S64/S46 D=14.954 spin=195.83 R=2.48 impostor known=no
+10.65 DET  2419 Moldavia (1974 SJ)          P=  20.56 S71/S34 D=6.068 spin=2.4118 R=0.41 ok known=no
+10.58 DET  3036 Krat (1937 TO)              P=   8.54 S69/S86 D=43.101 spin=9.61 R=0.53 ok known=no
+10.52 DET  4541 Mizuno (1989 AF)            P=  29.71 S28/S46 D=6.294 spin=2.82784 R=0.7 ok known=YES
+10.28 DET  2283 Bunke (1974 SV4)            P=   7.83 S82/S62 D=6.033 spin=46.77 R=1.81 impostor known=no
+10.25 DET  581 Tauntonia (A905 YC)          P=   9.99 S32/S48 D=61.481 spin=24.994 R=0.79 ok known=no
+10.11 DET  2736 Ops (1979 OC)               P=  18.77 S43/S81 D=3.976 spin=10.7 R=0.37 ok known=no
+ 9.64 DET  1609 Brenda (1951 NL)            P=   7.91 S107/S5 D=29.64 spin=19.776 R=0.83 ok known=no
+ 9.52 DET  3774 Megumi (1987 YC)            P=  14.29 S56/S89 D=18.251 spin=None R=2.37 impostor known=no
+ 9.51 DET  7225 Huntress (1983 BH)          P=  14.66 S43/S9 D=6.680 spin=2.43995 R=0.53 ok known=YES
+ 9.42 DET  3731 Hancock (1984 DH1)          P=  33.32 S103/S56 D=53.112 spin=6.712 R=1.9 impostor known=no
+ 9.26 DET  207 Hedda (A879 UA)              P=  12.05 S45/S28 D=57.880 spin=30.098 R=0.89 ok known=no
+ 9.10 DET  1179 Mally (1931 FD)             P=  18.86 S95/S42 D=13.159 spin=46.692 R=1.86 impostor known=no
+ 8.91 DET  1940 Whipple (1975 CA)           P=   6.60 S43/S11 D=37.481 spin=6.953 R=1.21 ok known=no
+ 8.87 DET  1255 Schilowa (1932 NC)          P=  76.98 S56/S72 D=33.669 spin=29.536 R=0.9 ok known=no
+ 8.86 DET  2196 Ellicott (1965 BC)          P=   8.07 S45/S62 D=57.384 spin=9.0706 R=1.07 ok known=no
+ 8.72 DET  2865 Laurel (1935 OK)            P=  37.80 S59/S92 D=24.991 spin=21.5 R=0.82 ok known=no
+ 8.70 DET  1471 Tornio (1938 SL1)           P=  11.61 S102/S36 D=28.719 spin=6.6 R=1.78 impostor known=no
+ 8.48 DET  9297 Marchuk (1984 MP)           P=  14.67 S82/S63 D=9.393 spin=18.09 R=1.36 ok known=no
+ 8.38 DET  614 Pia (A906 TE)                P=  22.80 S62/S43 D=29.191 spin=4.572 R=3.3 impostor known=no
+ 8.38 DET  2687 Tortali (1982 HG)           P=  19.57 S70/S50 D=14.150 spin=21.75 R=2.02 impostor known=no
+ 8.33 DET  468 Lina (A901 BC)               P=   6.60 S91/S42 D=60.238 spin=16.33 R=1.84 impostor known=no
+ 8.29 DET  4030 Archenhold (1984 EO1)       P=  15.96 S10/S64 D=6.973 spin=3.27292 R=0.98 ok known=no
+ 8.28 DET  3310 Patsy (1931 TS2)            P=  11.83 S97/S31 D=24.032 spin=9.36 R=1.04 ok known=no
+ 8.09 DET  1359 Prieska (1935 OC)           P=  56.85 S67/S2 D=46.096 spin=60.24 R=0.88 ok known=no
+ 8.09 DET  818 Kapteynia (A916 DF)          P=  34.93 S106/S60 D=64.255 spin=16.35 R=1.7 impostor known=no
+ 7.99 cand 1793 Zoya (1968 DW)              P=  28.65 S92/S72 D=8.348 spin=5.75 R=1.76 impostor known=no
+ 7.84 cand 6307 Maiztegui (1989 WL7)        P=   9.54 S107/S22 D=9.544 spin=5.29 R=1.24 ok known=no
+ 7.50 cand 1910 Mikhailov (1972 TZ1)        P=  20.42 S31/S81 D=37.201 spin=8.88 R=3.12 impostor known=no
+ 7.44 cand 4329 Miro (1982 SX2)             P=  49.71 S91/S70 D=None spin=None R=1.27 ok known=no
+ 7.43 cand 1717 Arlon (1954 AC)             P=  18.22 S44/S65 D=8.484 spin=5.1484 R=2.04 impostor known=YES
+ 7.37 cand 9711 Zeletava (1972 PA)          P=  30.23 S18/S85 D=11.910 spin=None R=0.62 ok known=no
+ 7.20 cand 1235 Schorria (1931 UJ)          P= 105.99 S67/S91 D=None spin=1265 R=0.9 ok known=no
+ 7.15 cand 830 Petropolitana (A917 YD)      P=  86.25 S46/S92 D=41.328 spin=39 R=1.11 ok known=no
+ 7.12 cand 912 Maritima (A919 HC)           P=  28.08 S12/S59 D=82.675 spin=1332 R=2.24 impostor known=no
+ 7.06 cand 4169 Celsius (1980 FO3)          P=  56.07 S44/S28 D=37.303 spin=10.887 R=0.96 ok known=no
+ 7.04 cand 288 Glauke (A890 DA)             P= 118.34 S97/S44 D=28.981 spin=1170 R=1.05 ok known=no
+ 7.01 cand 9262 Bordovitsyna (1973 RF)      P=  31.16 S18/S70 D=8.143 spin=9 R=2.17 impostor known=no
