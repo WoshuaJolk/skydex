@@ -722,3 +722,14 @@ An independent review by a second AI model repeated the fits from different star
 - **Limits.** The MPC does not document this use of the identifiers. A file that was sent again, or processed again, could have a later number than its first version. Old observations, of 2014 and 2015, follow a different numbering and cannot be compared. An independent review by a second AI model (Codex) found the order consistent, but not proof of priority. The MPC assigns the discovery credit.
 
 In the tables, the column earlier_report gives the MPC designation also for these 42 objects. It does not mean that the other report came first.
+
+## Added on 2 January 2027, thirty-second update
+
+**Official submission times.** The MPC service "Where are my observations" (WAMO) gives the submission time of each published tracklet. These times replace the estimate above, and agree with it.
+
+| Objects | Other submission (UT) | My first submission (UT) |
+|---|---|---|
+| 16 in Taurus | 2026-12-31 22:56:45 | 2026-12-30 14:38:31 (SLLTNX), 20:11:12 (SLLTNG) |
+| 26 in Aquarius | 2026-12-29 01:39:52 | 2026-12-30 00:01:36 (SLLTNX90: 18:00:26) |
+
+On 2 January 2027 none of my observations had been published by the MPC. Most were in the processing queue that the MPC calls "whatcode". Some were marked as near-duplicates or as needing manual attention.

@@ -347,9 +347,9 @@ The uncertainties come from the fit alone. They assume that all the positions be
 
 ### Independent discoveries and rediscovered objects
 
-**Independent discoveries that now have an MPC designation.** I found these 42 objects in the public CFHT images of 2022 and sent them to the MPC on 30 December 2026. At that time I knew of no public list that contained them. The MPC has since given them designations based on observations reported by others, apparently the team that took the images. Two teams found them independently.
+**Independent discoveries that now have an MPC designation.** I found these 42 objects in the public CFHT images of 2022 and sent them to the MPC on 30 December 2026. At that time I knew of no public list that contained them. The MPC has since given them designations based on observations reported under the MPC program code of W. Fraser. The archive lists the same person as principal investigator of the CFHT programmes that took the images, including the CLASSY survey. Two teams found them independently.
 
-The last two columns compare the dates of the two submissions. Those of the other team are my estimate, from the sequence numbers inside the MPC observation identifiers. They suggest that my positions arrived first for 16 objects in Taurus, and about a day after theirs for 26 in Aquarius. This is not proof of priority: a file sent again or processed again could change the order. The MPC assigns the discovery credit, normally when an object is numbered.
+The last two columns give the dates of the two submissions, from the MPC service that reports the status of submitted observations. MPC submission records show that my first submissions preceded theirs by approximately 27 to 32 hours for the 16 objects in Taurus, and followed theirs by approximately 22 to 40 hours for the 26 objects in Aquarius. My observations are still awaiting processing at the MPC and have not yet been published. The MPC determines discovery credit.
 
 | My label | MPC designation | Published observations | My positions | a (au) | Sent by me | Sent by others |
 |---|---|---|---|---|---|---|
@@ -378,23 +378,23 @@ The last two columns compare the dates of the two submissions. Those of the othe
 | SLLTNX69 | 2022 PH46 | 5 nights, 2022-08-05 to 2022-09-20 | 7 nights, 2022 to 2023 | 39.30 | 30 Dec | 29 Dec |
 | SLLTNX70 | 2022 PU45 | 6 nights, 2022-08-05 to 2022-09-20 | 7 nights, 2022 to 2023 | 43.84 | 30 Dec | 29 Dec |
 | SLLTNX72 | 2022 PT45 | 6 nights, 2022-08-05 to 2022-09-20 | 8 nights, 2022 to 2023 | 45.04 | 30 Dec | 29 Dec |
-| SLLTNX75 | 2022 QF305 | 13 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 43.81 | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX77 | 2022 QK305 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX79 | 2022 QM304 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX81 | 2022 QO303 | 8 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX83 | 2022 QE305 | 9 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 44.09 | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX84 | 2022 QY304 | 11 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 47.15 | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX85 | 2022 QP304 | 11 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX86 | 2022 QD303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX87 | 2022 QJ303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNX88 | 2022 QT304 | 12 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
+| SLLTNX75 | 2022 QF305 | 13 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 43.81 | 30 Dec | 31 Dec |
+| SLLTNX77 | 2022 QK305 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX79 | 2022 QM304 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX81 | 2022 QO303 | 8 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX83 | 2022 QE305 | 9 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 44.09 | 30 Dec | 31 Dec |
+| SLLTNX84 | 2022 QY304 | 11 nights, 2022-08-28 to 2022-11-26 | 6 nights, 2022 to 2024 | 47.15 | 30 Dec | 31 Dec |
+| SLLTNX85 | 2022 QP304 | 11 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX86 | 2022 QD303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX87 | 2022 QJ303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNX88 | 2022 QT304 | 12 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
 | SLLTNX90 | 2022 PM47 | 5 nights, 2022-08-05 to 2022-09-20 | 6 nights, 2022 to 2023 | 44.20 | 30 Dec | 29 Dec |
-| SLLTNG9 | 2022 TK59 | 8 nights, 2022-10-05 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNG11 | 2022 QW303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNG12 | 2022 QR305 | 12 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNG13 | 2022 QF303 | 10 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNG16 | 2022 QJ304 | 11 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
-| SLLTNG17 | 2022 QZ303 | 9 nights, 2022-08-29 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec to 1 Jan |
+| SLLTNG9 | 2022 TK59 | 8 nights, 2022-10-05 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNG11 | 2022 QW303 | 13 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNG12 | 2022 QR305 | 12 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNG13 | 2022 QF303 | 10 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNG16 | 2022 QJ304 | 11 nights, 2022-08-28 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
+| SLLTNG17 | 2022 QZ303 | 9 nights, 2022-08-29 to 2022-11-26 | 4 nights, 25 days in 2022 | not determined | 30 Dec | 31 Dec |
 
 **Rediscovered objects.** Twelve more objects found by this search have an MPC designation from other observations. The search did not use that information, so they are a blind check: the method finds real objects, at the right place. My positions typically agree with the published ones within 0.2 arcsec (0.6 in the worst case).
 
@@ -666,7 +666,8 @@ New observations are welcome as a follow-up to this entry, above all images at t
 
 ## Corrections
 
-- **2027-01-02, thirty-first update:** the 42 objects from CFHT images that now have an MPC designation are presented as independent discoveries, in their own table, with the apparent dates of the two submissions. The twenty-ninth update said that they had been reported by others before me. The MPC identifiers suggest this for 26 of them, and the opposite for 16. No count of candidates has changed.
+- **2027-01-02, thirty-second update:** the dates of the other submissions now come from MPC records. They were an estimate in the previous update, and the order is unchanged.
+- **2027-01-02, thirty-first update:** the 42 objects from CFHT images that now have an MPC designation are presented as independent discoveries, in their own table, with the dates of the two submissions. The twenty-ninth update said that they had been reported by others before me. The MPC identifiers suggest this for 26 of them, and the opposite for 16. No count of candidates has changed.
 - **2027-01-02, thirtieth update:** four candidates have an orbit. SLLTNG6, SLLTNX78 and SLLTNX82 were followed back to August 2022 and found again in November and December 2024; SLLTNX64 was found again in September 2023. SLLTNG6 is probably in the 3:2 resonance with Neptune. The new positions have not been sent to the MPC yet. SLLTNG12 is no longer counted as new: it is 2022 QR305, a designation that became visible at the MPC on 2 January.
 - **2027-01-02, twenty-ninth update:** an important correction. Thirty-five objects that I had listed as new already have an MPC designation, from CFHT observations of 2022 reported by others, and SLLTNX89 is in the same set of observations. They are no longer counted: the candidates go from 245 to 209, and those with an orbit from 67 to 52. Most CFHT objects of 2022 are affected. I found this by repeating the comparison with the MPC observations for every object on the page.
 - **2027-01-02, twenty-eighth update:** SLLTNZ4 and SLLTNG50 are the same object, now listed as SLLTNZ4 with an orbit from 2018, 2019 and 2021, so the candidates go from 246 to 245. Its first orbit was published by Frank Liao on 30 December. New positions of SLLTNG76 and SLLTNG77 were sent to the MPC and received.
