@@ -158,10 +158,12 @@ reproduce:
   files:
     - path: findings/code/roman-j052048-692819-flare-candidate/lw-f2-brightness.csv
       label: The numbers in the chart
+    - path: findings/code/roman-j052048-692819-flare-candidate/details.md
+      label: "Details: how it was measured, the type of star, and every limit"
   repo: "https://github.com/spulet/roman-flares-2026"
   data_inputs: "Public Roman images, program 1018, field 3, detector WFI02, F146, 2026-11-29 23:24 to 2026-11-30 20:34 UTC. Colors: Roman programs 1006 and 1041 (eight filters) and the Hubble Source Catalog v3 (2003-08-23). Every image is named in the Zenodo package, https://doi.org/10.5281/zenodo.25886363"
 credit:
-  observed_by: "NASA Nancy Grace Roman Space Telescope, programs 1018, 1006 and 1041; Hubble Space Telescope (2003)"
+  observed_by: "NASA Nancy Grace Roman Space Telescope, commissioning programs 1018 'CAR 166: Crowded Field Time Series' (PI Thomas Barclay), 1006 'CAR-138: WFI photometric and astrometric performance' (PI Andrea Bellini) and 1041 'CAR-195: Enable DFT WIM Guiding' (PI Begona Vila), served by STScI; Hubble Space Telescope (2003)"
   measured_by: "planetsearch, checked with photutils (code on GitHub and Zenodo)"
   found_by: "a search directed by Daniel Murphy"
 data:
@@ -169,9 +171,9 @@ data:
   release: "public archive (stpubdata), as of 2026-12-31"
   usage_rules: "public"
 known_check:
-  date: "2026-12-31"
-  sources: ["Gaia DR3", "NASA Exoplanet Archive", "NED", "SIMBAD", "Skydex", "AAVSO VSX"]
-  result: "No variable star, flare or other known object matched in any of them. The nearest Gaia DR3 star is 1.91 arcsec away and the nearest position in Skydex is 3.2 arcsec away, both different stars."
+  date: "2027-01-01"
+  sources: ["Gaia DR3", "NASA Exoplanet Archive", "NED", "SIMBAD", "Skydex", "AAVSO VSX", "arXiv", "OpenAlex", "Zenodo", "Transient Name Server", "ExoFOP"]
+  result: "No variable star, flare, transient or other known object matched at this position, and no paper or data set found in arXiv, OpenAlex or Zenodo reports this star (apart from this analysis's own Zenodo package). The first six were checked on 2026-12-31 and the rest on 2027-01-01; SIMBAD and VSX were asked again on 2027-01-01. The nearest Gaia DR3 star is 1.91 arcsec away and the nearest position in Skydex is 3.2 arcsec away, both different stars."
 reported_to: "not yet"
 ---
 
@@ -179,24 +181,20 @@ reported_to: "not yet"
 A faint star toward the Large Magellanic Cloud brightened by about 3% and then slowly faded, the way stars do when they flare. The Roman Space Telescope happened to be taking a picture of it every 2 minutes.
 
 ## Introduction
-The 21-hour watch of November 29-30, 2026 is one of the first long, fast sets of public Roman images, and it can show small flares on stars too faint for most flare surveys. An earlier search of the same images, by @pmcao, Anna Cao and Alex Cao (`roman-commissioning-stellar-flare-candidates`), lists seven events from this watch. This star is not among them.
+The 21-hour watch of November 29-30, 2026 can show small flares on stars too faint for most flare surveys. An earlier search of it by @pmcao, Anna Cao and Alex Cao (`roman-commissioning-stellar-flare-candidates`) lists seven events, and this star is not among them.
 
 ## Methods
-Light in two circle sizes was measured in 648 public F146 images, camera patterns shared by steady stars were removed, and each star was searched for a rise followed by a slow fade. The same search run backward in time gave 1 long find against 7 forward, and that one was a camera fault. The images were checked for faulty pixels and for light from a neighbor. For the type of star, its brightness was read from the Roman project's own star lists in eight filters and from the Hubble Source Catalog, and its position in 2003 was compared with 2026. Analysis and writing were done with Super Intelligence (SI) assistance.
+Each star was measured in 648 public F146 images, patterns shared by steady stars were removed, and about 1.79 million star records were searched for a rise followed by a slow fade. The same search run backward in time gave 1 long find against 7 forward, and that one was a camera fault. Analysis and writing were done with Super Intelligence (SI) assistance.
 
 ## Results
-The star rose 3.2% in 44 minutes and took about 151 minutes to fall to half that height. The light fitted by the Roman project's own program, from the same images and compared with steady neighbors, shows the same change over the event (2.08 +- 0.08%, against 2.07 +- 0.05% here). A separate measurement with photutils, from the untouched archive images and with its own alignment and comparison stars, gives 2.15 +- 0.09% in a 2-pixel circle and 2.06 +- 0.10% in a 3-pixel circle. All three use the same images, so they check the measuring, not the camera. In the first two, a flare shape fits much better than a wave of any period from 1 to 83 hours. The extra light sits 11 +- 7 thousandths of an arcsecond from the star. One single image, 1.4 hours in, reads 13.6% bright and is not part of the event. The Roman processing flagged a sudden jump in two pixels on the star in that image, the usual sign of a cosmic ray, and the light fitted by the Roman project changed by only about 1%.
-
-In the Hubble images of 2003 the star has V 20.59 and V-I 0.93 (Vega). Giants of the Large Magellanic Cloud at the same brightness have V-I 0.95, with a spread of 0.04. Against its neighbors it moved 0.44 thousandths of an arcsecond a year over 23 years, where single stars scatter by about 0.18 in each direction. Most nearer stars would have moved further. If it is in that galaxy, it is about 5,000 to 5,300 K, 5 to 6 times as wide as the Sun and 20 times as bright. These are rough values that assume a typical amount of dust.
+The star rose 3.2% in 44 minutes and took about 151 minutes to fall to half that height. Three ways of measuring the same images agree on the average change over the event: 2.07 +- 0.05% here, 2.08 +- 0.08% from the Roman project's own star lists, and 2.15 +- 0.09% with photutils. Its color, brightness and small movement since Hubble imaged it in 2003 fit a yellow giant in the Large Magellanic Cloud, at about 5,000 to 5,300 K. One image, 1.4 hours in, reads 13.6% bright because of a likely cosmic ray and is not part of the event.
 
 ## Discussion
-The watch ended before the star was back to normal, so the full fade was not seen, and a slow or irregular variable star is not fully ruled out. Roman also watched this star for 6.9 hours on November 17, 2026 (216 images), and it was steady: the middle values of each 8 images scatter by 0.29%, against 0.39% for similar neighbors, and the highest was 0.41% up. So no second flare was seen, and a variable star that repeats within a few hours is less likely. One that repeats every few days could still have been missed. At the distance of the Large Magellanic Cloud, the extra light up to the last image is about 6 x 10^36 erg in this filter alone, thousands of times the largest flares recorded on the Sun. That would be a very powerful flare, and giants rarely flare: one study confirmed flares on only about 0.3% of the giants observed by the Kepler space telescope (doi.org/10.1051/0004-6361/202039674). So another kind of brightening, or a flare on an unseen star in the same spot, should be kept in mind. The distance rests on color, brightness and small movement. No distance or speed has been measured, and what the star is made of is unknown.
-
-Two more limits apply. The watch used one filter, so there is no second color to show whether the extra light was bluer than the star, as flares usually are. And the star was picked from about 1.79 million star records, so some chance finds are expected; the backward search is reassuring, but its numbers are small.
-
-Six other events from this search were posted earlier by others and are credited in the Zenodo package (doi.org/10.5281/zenodo.25886363). A spectrum or a second event would help most.
+The event was seen once, in one filter, and the images ended before the star was back to normal, so a slow or irregular variable star is not ruled out. The star was steady for 6.9 hours on November 17, 2026. If it is in the Large Magellanic Cloud, the extra light is about 6 x 10^36 erg in this filter, thousands of times the largest flares recorded on the Sun, and giants rarely flare. Another kind of brightening, or a flare on an unseen star in the same spot, is therefore possible. A spectrum or a second event would help most. The attached `details.md` has the full checks and limits, and doi.org/10.5281/zenodo.25886363 has the data and credits for six other events.
 
 ## Corrections
 - 2027-01-01: The F146 magnitude was corrected from 20.13 to 19.75. The first value counted only the light inside a small circle. The percent change, times and position are unchanged. The likely type of star and distance were added, and the discussion now covers how much energy the event would need.
 - 2027-01-01: Added the watch of November 17, 2026, in which the star was steady. Nothing else was changed.
 - 2027-01-01: Added more limits to the discussion: how rarely giants flare, the single filter, the unmeasured distance, the short check for repeats, and the number of stars searched. No measurement was changed.
+- 2027-01-01: The Zenodo links were changed to version 2 of the package, which has the corrected magnitudes.
+- 2027-01-01: The text was shortened, with the full version moved to `details.md`. Five more places were searched for earlier reports, and the lead scientists of the Roman programs were credited. No measurement was changed. Two small edits from December 31 (New York time) had no note here: an explanation of the one stray point, and the wording of the assistance note.
