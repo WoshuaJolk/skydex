@@ -38,7 +38,7 @@ SLLTNV1 to SLLTNV3 are too faint for single exposures. I subtracted the stars fr
 | One season, 3 nights in a row, unusual motion (SLLTNU30) | 1 | 9 | Distance about 26 to 38 au, orbit not determined |
 | One season, 4 nights over 51 days (SLLTNU31) | 1 | 13 | First orbit estimate: a 35 to 47 au, e 0.21 to 0.42, i 3.3° |
 | One season, 3 nights over 3 days, DECam 2019 (SLLTNZ7 to SLLTNZ10) | 4 | 20 | Distance not determined, orbit not determined |
-| One season, 3 nights in a row, DECam 2018 (SLLTNZ1, SLLTNZ4 to SLLTNZ6) | 4 | 22 | Distance about 40 to 47 au if the orbit is nearly circular, orbit not determined |
+| One season, 3 nights in a row, DECam 2018 (SLLTNZ1, SLLTNZ5 and SLLTNZ6; SLLTNZ4 now has an orbit, see the twenty-eighth update) | 3 | 16 | Distance about 40 to 47 au if the orbit is nearly circular, orbit not determined |
 | One season, 3 nights over 58 days (SLLTNV1 to SLLTNV3) | 3 | 18 | Distance about 40 to 43 au, orbit not determined |
 | One season, 3 nights over 58 days, second look (SLLTNV7; SLLTNV6 now has an orbit, see the twenty-fourth update) | 1 | 5 | Distance about 30 to 34 au if the object is bound to the Sun, orbit not determined |
 | One season, 4 nights over 62 days (SLLTNX1 to SLLTNX5, SLLTNX7 to SLLTNX13) | 12 | 86 | Distance about 29 to 49 au, orbit only sketched |
@@ -652,3 +652,21 @@ The distances assume that the object is bound to the Sun and that its orbit is n
 **Already known?** I compared the four with the MPC orbit catalogue, using the uncertainty of each orbit, with the observations published by the MPC for the same hours, with the isolated tracklets, with the lists of Huang et al., Cerati and Giorgi, and with the tables on Skydex of 2 January 2027. I found no match. As a control, the known object 2015 DP249, in the same images, is found by the MPC comparison. The teams that took these images have reported other objects from them, so they may already have seen these four without publishing them.
 
 An independent review by a second AI model (Codex) repeated several measurements and accepted the four as candidates. It advised against sending the positions to the MPC until they are measured again more carefully, and I follow that advice.
+
+## Added on 2 January 2027, twenty-eighth update
+
+**SLLTNZ4 has an orbit from three years, and SLLTNG50 is the same object.** The first orbit of SLLTNZ4 is not mine: Frank Liao found it in CFHT images of June and July 2019 and [published it here on 30 December 2026](../../followups/decam-archive-32-tnos-landi/sllt-z1-z4-orbits-2019.md). What I add is one more night in 2019, from a different telescope, and the link with SLLTNG50, which I had listed separately from August 2021.
+
+- **How I found the link.** I compared my one-season objects of different years in pairs, thousands of them, and this was one of the few that one orbit could fit. That alone was weak evidence: 11 of 60 random shifts of the 2021 positions fitted as well.
+- **The night of 4 July 2019.** The joint orbit of 2018 and 2021 predicts a place for that night. In 70 public DECam images the object is there at 20 times the noise, 1.4 arcseconds away (expected error about 5), in both the r and the i filter and moving at the predicted speed. Earlier attempts of mine on the nights around it had given no valid result, because of a saturated star and of a fault in my test with artificial objects, now corrected.
+- **Chance.** With the 2019 positions included, I replaced the 2021 positions with 3000 tracks placed at random nearby. Only one fitted. From the density of objects in that field I expect fewer than 0.01 false links among all my objects of 2018.
+- **The orbit.** a = 43.90 ± 0.09 au, e = 0.0785 ± 0.0012, i = 0.997° and closest distance 40.46 ± 0.04 au (barycentric), with chi-square 22.0 for 22 degrees of freedom. This uses a minimum error of 0.15 arcseconds for each position, larger than the errors in positions.csv. With a minimum of 0.10 the chi-square would be 44.8. Almost all the excess comes from the positions of 2021.
+- **Comparison.** Liao gives a = 43.95 ± 0.03 au, e = 0.071 and i = 1.00°. The semi-major axis and the inclination agree. The eccentricity differs by 0.008, and its error is not given. My positions of 2018 and 2019 alone accept both values, so the difference depends on the 2021 link. I do not have the individual CFHT positions and have not combined them with mine.
+
+Images of June 2015 could not test the orbit: on the best night the object falls in the gap between two detectors. The two positions of 2019 were sent to the MPC on 2 January 2027 and received. The positions of 2021 were sent earlier under the name SLLTNG50.
+
+**SLLTNG76 and SLLTNG77.** I measured their positions again, two per night where the signal allows it, and sent 8 and 6 of them to the MPC, which received them. They replace the ones listed here before; the differences are below 0.1 arcseconds. SLLTNG78 and SLLTNG79 have not been sent, because their signal is weaker and they need more nights.
+
+**2026 EH136**, found by others in 2026, is also in the DECam images of February 2015. I sent five positions to the MPC, which received them. It is not one of my candidates and is not in the tables.
+
+An independent review by a second AI model (Codex) repeated the measurement of 2019 and the orbit, agreed with the link, and pointed out the earlier work of Frank Liao, which I had overlooked.

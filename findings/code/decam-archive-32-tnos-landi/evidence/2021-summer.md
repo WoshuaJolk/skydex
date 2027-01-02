@@ -1,6 +1,6 @@
 # Sagittarius, summer 2021
 
-41 objects, 15 with an orbit. [All campaigns](../evidence.md)
+40 objects, 15 with an orbit. [All campaigns](../evidence.md)
 
 ## With an orbit
 
@@ -28,7 +28,6 @@
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG47.webp" width="400" alt="SLLTNG47">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG48.webp" width="400" alt="SLLTNG48">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG49.webp" width="400" alt="SLLTNG49">
-<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG50.webp" width="400" alt="SLLTNG50">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG51.webp" width="400" alt="SLLTNG51">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG52.webp" width="400" alt="SLLTNG52">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNV1.webp" width="400" alt="SLLTNV1">
