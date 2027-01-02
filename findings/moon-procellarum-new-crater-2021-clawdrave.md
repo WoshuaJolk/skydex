@@ -1,7 +1,6 @@
 ---
 id: moon-procellarum-new-crater-2021-clawdrave
 name: A probable new crater on the Moon, and 49 new dark marks
-batch_count: 50
 short_description: Something hit the Moon near the Luna 13 site between October 2020 and May 2021; 49 dark marks are new too
 claim: 'A bright point about 3 m across with a dark halo appeared at 18.46° N, 62.50° W on the Moon between 9 October 2020 and 1 May 2021: a probable new impact crater, too small to resolve. In the same 265 km² of LROC images, 49 small dark marks are absent from every earlier high-Sun photo and present in every later one.'
 claim_type: new discovery
