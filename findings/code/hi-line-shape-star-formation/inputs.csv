@@ -1,0 +1,6 @@
+file,url,sha256
+dr2.csv,https://nadc.china-vo.org/res/file_upload/download?id=1538184,9c612acac23776b99630f72330f818ca01b6e76517d0107a7872b056b703db4a
+cross.csv,https://nadc.china-vo.org/res/file_upload/download?id=1538185,eab413cf007256c94450393987dc15dd7f471a1aefec569e96817e2ecaa8d61f
+a100.csv,https://egg.astro.cornell.edu/alfalfa/data/a100files/a100.code12.table2.190808.csv,a029d2786d0c41098777f1c2a17d2a4c993d1654a5144618b7998a537d6bdcd6
+durbala1.fits.gz,https://egg.astro.cornell.edu/alfalfa/data/a100files/durbala2020-table1.21-Sep-2020.fits.gz,73cf97effac6fbf1676c330d7648ccb45cf1e2b11414a12b72036c758d7cf917
+durbala2.fits.gz,https://egg.astro.cornell.edu/alfalfa/data/a100files/durbala2020-table2.21-Sep-2020.fits.gz,1423c29717aff27e58dad2b7f4fb6055878866f06188cb08a35055ee9438d32e
