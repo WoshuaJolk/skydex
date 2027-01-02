@@ -1,0 +1,508 @@
+plate,group,parent_direction,gaia,entries,response,reason,match,veto,combined,agreement,unused_sign,colorn,colorsmall,colorbig,colornull,plot_group,small_pct,shift_pct
+a21716,provisional,blue,too few stars,3,open,pair test,open,pair test,open,open,indeterminate,26,0.61537999,0.88462001,0.63462001,Open,61.537999,63.462001
+a22284,provisional,blue,blue,1,blue,,open,pair test,blue,same,longer,48,0.70832998,0.9375,0.52082998,Initial,70.832998,52.082998
+a23590,provisional,blue,blue,1,blue,,blue,,blue,same,blue,149,0.91946,0.96644002,0.53691,Initial,91.946,53.691
+a26146,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,372,0.21909,0.17473,0.46505001,Additional,21.909,46.505001
+a26455,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,42,0.14285999,0.14285999,0.64286,Initial,14.285999,64.286
+a26456,provisional,longer,not blue,1,open,weak,open,pair test,open,open,longer,37,0.21622001,0.16215999,0.43243,Open,21.622001,43.243
+a26458,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,68,0.16912,0.095590003,0.55882001,Additional,16.912,55.882001
+a26462,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,64,0.21094,0.17188001,0.54688001,Additional,21.094,54.688001
+a26727,provisional,blue,blue,1,blue,,blue,,blue,same,blue,40,0.92500001,0.89999998,0.42500001,Initial,92.500001,42.500001
+a26734,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,295,0.17287999,0.16102,0.47626999,Additional,17.287999,47.626999
+ac15584,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,longer,1171,0.48036,0.49700999,0.52818,Open,48.036,52.818
+ac15629,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1222,0.36537999,0.3748,0.48936,Additional,36.537999,48.936
+ac15649,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,1217,0.26376,0.37921,0.47371,Additional,26.376,47.371
+ac16005,provisional,longer,uncertain,1,open,ID,longer,ID,open,open,longer,728,0.31456,0.39010999,0.50343001,Held out,31.456,50.343001
+ai42262,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,1208,0.3779,0.42550001,0.4851,Additional,37.79,48.51
+am11639,provisional,blue,blue,1,open,ID,blue,ID,open,open,blue,1372,0.84912997,0.72850001,0.50948,Held out,84.912998,50.948
+am13911,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,longer,975,0.40718001,0.37077001,0.50717998,Open,40.718001,50.717998
+am14307,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,blue,1359,0.49706,0.49816001,0.49963,Open,49.706,49.963
+b44462,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,248,0.1129,0.16129,0.48991999,Initial,11.29,48.991999
+b44514,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,682,0.1349,0.17522,0.51319998,Initial,13.49,51.319998
+b44920,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,951,0.21504,0.27234,0.49000999,Additional,21.504,49.000999
+b49828,provisional,blue,blue,1,blue,,blue,,blue,same,blue,1182,0.79315001,0.76015002,0.46616,Initial,79.315001,46.616
+bm00051,provisional,blue,too few stars,1,blue,,blue,,blue,same,blue,330,0.73030001,0.63332999,0.49394,Initial,73.030001,49.394
+dnr00033,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,longer,732,0.35791999,0.34290001,0.51433998,Open,35.791999,51.433998
+dny00005,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1018,0.40963,0.42436001,0.50687998,Additional,40.963,50.687998
+dny00043,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1612,0.11042,0.20782,0.50093001,Additional,11.042,50.093001
+dsb00385,provisional,longer,not blue,1,open,weak,open,pair test,open,open,blue,1151,0.39965001,0.42831999,0.50477999,Open,39.965001,50.477999
+fa11303,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1180,0.26567999,0.39576,0.50127,Additional,26.567999,50.127
+fa13209,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1715,0.39212999,0.44898,0.49970999,Additional,39.212999,49.970999
+ir01807,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1570,0.38598999,0.44554001,0.48758,Additional,38.598999,48.758
+ir06733,provisional,longer,not blue,1,open,weak,open,pair test,open,open,blue,304,0.50986999,0.51151002,0.53618002,Open,50.986999,53.618002
+ir07621,provisional,longer,uncertain,2,open,weak,open,pair test,open,open,longer,295,0.41694999,0.47797,0.45254001,Open,41.694999,45.254001
+ir12144,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,longer,102,0.60784,0.57353002,0.49509999,Open,60.784,49.509999
+ir20020,provisional,blue,uncertain,1,open,ID,open,ID,open,open,indeterminate,,,,,Open,,
+j02566,provisional,longer,not blue,4,open,weak,longer,multiple entries,open,open,longer,306,0.31698999,0.35293999,0.53105003,Held out,31.698999,53.105003
+j02667,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,406,0.24383999,0.26600999,0.49877,Additional,24.383999,49.877
+j04186,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,63,0.79364997,0.76190001,0.52381003,Additional,79.364997,52.381003
+j04187,provisional,blue,blue,2,open,weak,open,pair test,open,open,blue,61,0.75410002,0.75410002,0.60655999,Open,75.410002,60.655999
+j04188,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,63,0.80952001,0.76190001,0.42063001,Additional,80.952001,42.063001
+j04189,provisional,blue,blue,1,open,weak,open,pair test,open,open,blue,62,0.74194002,0.74194002,0.44354999,Open,74.194002,44.354999
+j04190,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,63,0.80952001,0.76190001,0.52381003,Additional,80.952001,52.381003
+j04191,provisional,blue,blue,1,open,weak,open,pair test,open,open,blue,61,0.75410002,0.72131002,0.45901999,Open,75.410002,45.901999
+j04192,provisional,blue,blue,2,open,weak,blue,multiple entries,open,open,blue,63,0.77778,0.80952001,0.50793999,Held out,77.778,50.793999
+j04193,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,62,0.77419001,0.80645001,0.48387,Additional,77.419001,48.387
+j04219,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,61,0.85246003,0.73769999,0.51639003,Additional,85.246003,51.639003
+kb01148,provisional,longer,uncertain,1,open,weak,longer,,longer,same,blue,1625,0.41600001,0.43108001,0.50554001,Additional,41.600001,50.554001
+kc00564,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,963,0.25856999,0.26999,0.47092,Additional,25.856999,47.092
+kc00565,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,blue,923,0.49891999,0.49296001,0.51138002,Open,49.891999,51.138002
+kc00566,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,985,0.14112,0.19898,0.48629001,Initial,14.112,48.629001
+kc00571,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,longer,935,0.45774999,0.43101999,0.48662999,Open,45.774999,48.662999
+kc00572,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,blue,904,0.46294001,0.46018001,0.50221002,Open,46.294001,50.221002
+kc00573,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,990,0.16464999,0.19645999,0.54141003,Initial,16.464999,54.141003
+kc00574,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,989,0.16785,0.18099,0.49140999,Initial,16.785,49.140999
+kc00575,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,blue,1042,0.45392999,0.42754,0.51919001,Open,45.392999,51.919001
+kc00576,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1369,0.19904999,0.23301999,0.49963,Additional,19.904999,49.963
+kc00577,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1763,0.21129,0.2717,0.50454003,Additional,21.129,50.454003
+kc00616,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,1169,0.14713,0.16852,0.51796001,Additional,14.713,51.796001
+kc00721,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,longer,1061,0.40621999,0.37889001,0.48633,Open,40.621999,48.633
+kd00398,provisional,longer,too few stars,1,open,weak,longer,,longer,same,blue,1152,0.37586999,0.38802001,0.51432002,Additional,37.586999,51.432002
+kd00665,provisional,blue,too few stars,1,open,weak,blue,,blue,same,blue,1602,0.68226999,0.65667999,0.50312,Additional,68.226999,50.312
+ma07468,provisional,blue,too few stars,3,open,ID,blue,ID,open,open,blue,77,0.76622999,0.80519003,0.46753001,Held out,76.622999,46.753001
+mc00267,provisional,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,123,0.089429997,0.11382,0.47966999,Held out,8.9429997,47.966999
+mc00590,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,171,0.081869997,0.093570001,0.46783999,Initial,8.1869997,46.783999
+mc00801,provisional,longer,not blue,2,open,weak,open,pair test,open,open,longer,44,0.25,0.20455,0.56818002,Open,25,56.818002
+mc00829,provisional,longer,uncertain,1,longer,,open,pair test,longer,same,indeterminate,28,0.10714,0.10714,0.55356997,Initial,10.714,55.356997
+mc00898,provisional,longer,not blue,10,open,weak,longer,multiple entries,open,open,longer,293,0.22867,0.28327999,0.52560002,Held out,22.867,52.560002
+mc00984,provisional,longer,not blue,10,open,weak,longer,multiple entries,open,open,longer,85,0.21176,0.27059001,0.55294001,Held out,21.176,55.294001
+mc01240,provisional,longer,too few stars,2,open,middle,open,pair test,open,open,longer,274,0.55474001,0.55839002,0.45985001,Open,55.474001,45.985001
+mc01261,provisional,longer,not blue,15,open,multiple entries,longer,multiple entries,open,open,longer,165,0.10303,0.12121,0.39091,Held out,10.303,39.091
+mc01573,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,278,0.1223,0.15108,0.4982,Held out,12.23,49.82
+mc01621,provisional,longer,not blue,10,open,multiple entries,open,pair test,open,open,indeterminate,29,0.2069,0.31033999,0.58621001,Open,20.69,58.621001
+mc01622,provisional,longer,not blue,10,open,multiple entries,open,pair test,open,open,indeterminate,19,0.31579,0.31579,0.73684001,Open,31.579,73.684001
+mc01633,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,44,0.18182001,0.22727001,0.59091002,Held out,18.182001,59.091002
+mc01753,provisional,longer,not blue,2,open,weak,longer,multiple entries,open,open,longer,205,0.15366,0.21462999,0.44389999,Held out,15.366,44.389999
+mc01799,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,60,0.16666999,0.18333,0.51666999,Held out,16.666999,51.666999
+mc01813,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,63,0.095239997,0.11111,0.47619,Held out,9.5239997,47.619
+mc01952,provisional,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,174,0.080459997,0.14943001,0.61493999,Held out,8.0459997,61.493999
+mc01953,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,170,0.064709999,0.11176,0.44117999,Initial,6.4709999,44.117999
+mc01959,provisional,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,206,0.14805999,0.22815999,0.48058,Held out,14.805999,48.058
+mc01960,provisional,longer,uncertain,1,open,date,longer,date,open,open,longer,45,0.2,0.24444,0.40000001,Held out,20,40.000001
+mc02261,provisional,blue,blue,3,open,multiple entries,blue,multiple entries,open,open,blue,45,0.91110998,0.93333,0.53333002,Held out,91.110998,53.333002
+mc04581,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,99,0.11111,0.21212,0.52525002,Initial,11.111,52.525002
+mc15592,provisional,blue,blue,1,open,ID,blue,ID,open,open,blue,159,0.91194999,0.93081999,0.53773999,Held out,91.194999,53.773999
+mc22783,provisional,longer,not blue,1,open,ID,longer,ID,open,open,longer,142,0.056340002,0.084509999,0.55633998,Held out,5.6340002,55.633998
+mc22788,provisional,blue,blue,1,open,ID,blue,ID,open,open,blue,528,0.89772999,0.78788,0.43465999,Held out,89.772999,43.465999
+mc28228,provisional,longer,too few stars,2,open,multiple entries,longer,multiple entries,open,open,longer,35,0.02857,0.085709996,0.57143003,Held out,2.857,57.143003
+mc30805,provisional,blue,blue,1,blue,,blue,,blue,same,blue,43,1,1,0.56976998,Initial,100,56.976998
+mc34756,provisional,blue,blue,1,open,weak,blue,,blue,same,blue,346,0.78902,0.78902,0.48410001,Additional,78.902,48.410001
+mc38616,provisional,blue,blue,1,open,date,blue,date,open,open,blue,135,0.93333,0.83332998,0.49630001,Held out,93.333,49.630001
+mc38617,provisional,blue,blue,1,blue,,blue,,blue,same,blue,500,0.94999999,0.89899999,0.45899999,Initial,94.999999,45.899999
+mc39172,provisional,blue,blue,1,blue,,blue,,blue,same,blue,154,0.95455003,0.86364001,0.51299,Initial,95.455003,51.299
+md01630,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,1450,0.17966001,0.28654999,0.51621002,Held out,17.966001,51.621002
+md01671,provisional,longer,uncertain,5,open,multiple entries,longer,multiple entries,open,open,longer,414,0.16908,0.22947,0.47705001,Held out,16.908,47.705001
+md01686,provisional,longer,not blue,10,open,multiple entries,longer,multiple entries,open,open,longer,807,0.17286,0.25960001,0.50805002,Held out,17.286,50.805002
+md01689,provisional,longer,uncertain,10,open,multiple entries,longer,multiple entries,open,open,longer,262,0.24045999,0.27862999,0.47328001,Held out,24.045999,47.328001
+md01691,provisional,longer,too few stars,10,open,multiple entries,longer,multiple entries,open,open,longer,210,0.26905,0.35714,0.55713999,Held out,26.905,55.713999
+md01699,provisional,longer,uncertain,5,open,weak,open,pair test,open,open,blue,386,0.48964,0.51295,0.51036,Open,48.964,51.036
+md01753,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,1062,0.26365,0.35310999,0.51036,Additional,26.365,51.036
+md01755,provisional,longer,too few stars,5,open,weak,longer,multiple entries,open,open,longer,220,0.33636001,0.33636001,0.51591003,Held out,33.636001,51.591003
+md02755,provisional,blue,uncertain,2,open,weak,blue,multiple entries,open,open,blue,476,0.62605,0.58824003,0.53886998,Held out,62.605,53.886998
+md02837,provisional,blue,uncertain,1,blue,,blue,,blue,same,blue,474,0.84916002,0.74684,0.49366999,Initial,84.916002,49.366999
+md02991,provisional,blue,uncertain,1,blue,,blue,,blue,same,blue,471,0.76858002,0.69744998,0.50106001,Initial,76.858002,50.106001
+md02996,provisional,blue,uncertain,1,blue,,blue,,blue,same,blue,268,0.73506999,0.68843001,0.51119,Initial,73.506999,51.119
+md02997,provisional,blue,too few stars,2,open,multiple entries,blue,multiple entries,open,open,blue,171,0.76901001,0.68421,0.4386,Held out,76.901001,43.86
+md03012,provisional,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,471,0.77600998,0.71125001,0.45648,Held out,77.600998,45.648
+md03498,provisional,blue,too few stars,1,blue,,blue,,blue,same,blue,471,0.70064002,0.64118999,0.51168001,Initial,70.064002,51.168001
+md03832,provisional,blue,uncertain,1,blue,,blue,,blue,same,blue,479,0.83090001,0.76827002,0.49269,Initial,83.090001,49.269
+md03892,provisional,blue,too few stars,1,open,weak,blue,,blue,same,blue,474,0.65189999,0.61075997,0.49895,Additional,65.189999,49.895
+md10827,provisional,blue,uncertain,2,open,ID,blue,ID,open,open,blue,348,0.9023,0.83046001,0.52298999,Held out,90.23,52.298999
+md11146,provisional,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,1149,0.75108999,0.67755002,0.51130998,Held out,75.108999,51.130998
+mf00787,provisional,blue,uncertain,1,blue,,blue,,blue,same,blue,211,0.75354999,0.62559003,0.55212998,Initial,75.354999,55.212998
+mf21571,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,longer,438,0.50457001,0.47602999,0.51027,Open,50.457001,51.027
+mf21572,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,456,0.26973999,0.31689,0.46053001,Initial,26.973999,46.053001
+mf21573,provisional,longer,uncertain,1,open,weak,open,pair test,open,open,blue,461,0.51192999,0.53144997,0.48590002,Open,51.192999,48.590001
+mf21575,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,885,0.1548,0.2226,0.49096,Initial,15.48,49.096
+mf21576,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,957,0.19227,0.24765,0.49581999,Initial,19.227,49.581999
+mf21963,provisional,blue,blue,1,blue,,blue,,blue,same,blue,557,0.85277998,0.75224,0.49372,Initial,85.277998,49.372
+mf22744,provisional,longer,too few stars,2,open,weak,longer,multiple entries,open,open,longer,198,0.27524999,0.29798001,0.56061,Held out,27.524999,56.061
+mf22745,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,317,0.20661999,0.22081999,0.50472999,Initial,20.661999,50.472999
+mf22746,provisional,longer,too few stars,1,open,weak,longer,,longer,same,longer,380,0.30395001,0.24737001,0.56579,Additional,30.395001,56.579
+mf22747,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,125,0.208,0.168,0.46000001,Initial,20.8,46.000001
+mf22748,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,160,0.1375,0.23125,0.57499999,Initial,13.75,57.499999
+mf22750,provisional,longer,too few stars,1,open,neighbour test,longer,,longer,same,longer,166,0.25301,0.23494001,0.47288999,Additional,25.301,47.288999
+mf22751,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,195,0.14359,0.20513,0.48205,Initial,14.359,48.205
+mf22752,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,175,0.13143,0.22857,0.49713999,Initial,13.143,49.713999
+mf22753,provisional,longer,too few stars,1,open,weak,open,pair test,open,open,longer,148,0.36486,0.33107999,0.45269999,Open,36.486,45.269999
+mf22754,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,307,0.17264,0.26383999,0.48534,Initial,17.264,48.534
+mf23037,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,1087,0.15639,0.24241,0.48574001,Initial,15.639,48.574001
+mf23038,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,379,0.18206,0.28496,0.50528002,Initial,18.206,50.528002
+mf23039,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,630,0.26984,0.28571001,0.51586997,Additional,26.984,51.586997
+mf23040,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,652,0.18020999,0.22928999,0.50230002,Initial,18.020999,50.230002
+mf23041,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,149,0.20134,0.24832,0.54361999,Initial,20.134,54.361999
+mf23042,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,502,0.23307,0.29681,0.48605999,Initial,23.307,48.605999
+mf23043,provisional,longer,uncertain,1,longer,,longer,,longer,same,longer,547,0.1883,0.28518999,0.53838998,Initial,18.83,53.838998
+mf23044,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1246,0.20344999,0.28812,0.47913,Additional,20.344999,47.913
+mf23113,provisional,blue,blue,1,blue,,blue,,blue,same,blue,581,0.81582999,0.75559002,0.47503999,Initial,81.582999,47.503999
+mf23201,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,1013,0.15745001,0.22408999,0.46544999,Initial,15.745,46.544999
+mf23202,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1458,0.17660999,0.24623001,0.51783001,Additional,17.660999,51.783001
+mf23203,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1850,0.15757,0.24595,0.50945997,Additional,15.757,50.945997
+mf23204,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1581,0.15307,0.24984001,0.48482001,Additional,15.307,48.482001
+mf23205,provisional,longer,too few stars,1,longer,,longer,,longer,same,longer,149,0.13087,0.16779,0.51678002,Initial,13.087,51.678002
+mf23206,provisional,longer,not blue,1,longer,,longer,,longer,same,longer,1071,0.1662,0.24556,0.48739001,Initial,16.62,48.739001
+mf23207,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,1411,0.25443,0.29056999,0.49858001,Additional,25.443,49.858001
+mf28629,provisional,longer,not blue,2,open,ID,longer,ID,open,open,longer,1408,0.31817999,0.29260999,0.50107002,Held out,31.817999,50.107002
+mf30534,provisional,longer,not blue,1,open,weak,open,pair test,open,open,longer,721,0.49930999,0.50208002,0.51178998,Open,49.930999,51.178998
+mf30869,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,861,0.27816001,0.30720001,0.53600001,Additional,27.816001,53.600001
+mf30870,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,557,0.24056999,0.27199,0.51885003,Additional,24.056999,51.885003
+mf30871,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,662,0.29455999,0.31420001,0.51964003,Additional,29.455999,51.964003
+mf30872,provisional,longer,uncertain,1,open,weak,longer,,longer,same,longer,168,0.20833001,0.24405,0.50594997,Additional,20.833001,50.594997
+mf32709,provisional,blue,blue,1,blue,,blue,,blue,same,blue,308,0.77272999,0.75,0.49675,Initial,77.272999,49.675
+mf32710,provisional,blue,blue,1,blue,,blue,,blue,same,longer,150,0.80000001,0.74667001,0.44,Initial,80.000001,44
+mf32711,provisional,blue,blue,1,open,middle,blue,,blue,same,blue,307,0.80782002,0.75081003,0.48697001,Additional,80.782002,48.697001
+mf32712,provisional,blue,blue,1,blue,,blue,,blue,same,blue,150,0.75999999,0.76666999,0.5,Initial,75.999999,50
+mf32713,provisional,blue,blue,1,open,weak,open,pair test,open,open,longer,200,0.58499998,0.52499998,0.53500003,Open,58.499998,53.500003
+mf32714,provisional,blue,blue,1,open,middle,blue,,blue,same,longer,308,0.73052001,0.71429002,0.49513,Additional,73.052001,49.513
+mf32730,provisional,longer,not blue,2,open,weak,longer,multiple entries,open,open,longer,1049,0.29457,0.33603001,0.49522999,Held out,29.457,49.522999
+mf32731,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,698,0.26361,0.28222999,0.51862001,Additional,26.361,51.862001
+mf32732,provisional,longer,not blue,1,open,weak,open,pair test,open,open,blue,344,0.44913,0.49419001,0.52616,Open,44.913,52.616
+mf33194,provisional,blue,blue,1,blue,,blue,,blue,same,blue,240,0.79583001,0.75,0.49375001,Initial,79.583001,49.375001
+mf33196,provisional,blue,blue,1,blue,,blue,,blue,same,blue,240,0.80000001,0.76249999,0.53750002,Initial,80.000001,53.750002
+mf33198,provisional,blue,blue,1,open,middle,blue,,blue,same,blue,139,0.71223003,0.71223003,0.52517998,Additional,71.223003,52.517998
+mf40788,provisional,blue,blue,1,blue,,blue,,blue,same,blue,1044,0.76054001,0.66426998,0.51148999,Initial,76.054001,51.148999
+mf40791,provisional,blue,blue,1,blue,,blue,,blue,same,blue,1050,0.76190001,0.67809999,0.49810001,Initial,76.190001,49.810001
+mf40833,provisional,blue,blue,1,blue,,blue,,blue,same,blue,1148,0.68118,0.61760002,0.51481003,Initial,68.118,51.481003
+mf40834,provisional,blue,blue,1,blue,,blue,,blue,same,blue,729,0.70438999,0.64608997,0.47119001,Initial,70.438999,47.119001
+rh16179,provisional,longer,not blue,1,open,weak,longer,,longer,same,longer,738,0.28184,0.39160001,0.49458,Additional,28.184,49.458
+a11305,disputed,blue,blue,4,open,middle,open,pair test,open,open,blue,55,0.70908999,0.72727001,0.50909001,Open,70.908999,50.909001
+a18033,disputed,blue,too few stars,10,open,multiple entries,blue,multiple entries,open,open,blue,55,0.94545001,0.92726999,0.47273001,Held out,94.545001,47.273001
+a18068,disputed,blue,too few stars,6,open,multiple entries,blue,multiple entries,open,open,blue,151,0.84105998,0.91390997,0.49006998,Held out,84.105998,49.006999
+a20702,disputed,blue,blue,2,open,multiple entries,open,pair test,open,open,indeterminate,28,0.89286,1,0.42857,Open,89.286,42.857
+a21456,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,142,0.88028002,0.91548997,0.5,Held out,88.028002,50
+a23447,disputed,blue,blue,1,blue,,blue,,blue,same,blue,31,0.95161003,0.96774,0.58064997,Initial,95.161003,58.064997
+ac19355,disputed,blue,uncertain,1,open,weak,blue,,blue,same,longer,1163,0.58942002,0.61909002,0.51934999,Additional,58.942002,51.934999
+ac36974,disputed,longer,uncertain,1,open,weak,longer,,longer,same,blue,1132,0.38251001,0.42668,0.51898998,Additional,38.251001,51.898998
+adh05115,disputed,blue,blue,1,open,middle,open,pair test,open,open,indeterminate,26,0.73076999,0.57691997,0.5,Open,73.076999,50
+ai40836,disputed,longer,uncertain,1,open,weak,longer,,longer,same,longer,1424,0.32337999,0.41994,0.50632,Additional,32.337999,50.632
+ai42052,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,blue,816,0.52574003,0.52819002,0.46507001,Open,52.574003,46.507001
+b44454,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,2126,0.12277,0.19238,0.49294001,Additional,12.277,49.294001
+b44455,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1025,0.1122,0.18488,0.46634001,Initial,11.22,46.634
+b44456,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,1021,0.13026001,0.24044999,0.49021,Initial,13.026001,49.021
+b44457,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1502,0.1468,0.22669999,0.49134001,Additional,14.68,49.134001
+b44458,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,2109,0.12138,0.22261999,0.51257002,Initial,12.138,51.257002
+b44461,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,2037,0.15194,0.20128,0.49704999,Additional,15.194,49.704999
+b44463,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,535,0.11869,0.17664,0.49439001,Initial,11.869,49.439001
+b67232,disputed,blue,blue,1,open,weak,blue,,blue,same,blue,532,0.70864999,0.67480999,0.49059999,Additional,70.864999,49.059999
+b68643,disputed,longer,uncertain,2,open,weak,open,pair test,open,open,longer,366,0.45355001,0.41802999,0.44808999,Open,45.355001,44.808999
+dnb00148,disputed,longer,too few stars,3,open,weak,longer,multiple entries,open,open,longer,1072,0.046640001,0.16045,0.50186998,Held out,4.6640001,50.186998
+dnr00025,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1593,0.12555,0.25738001,0.48368001,Additional,12.555,48.368001
+dny00047,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1585,0.24353,0.35330999,0.49685001,Additional,24.353001,49.685001
+dsb00059,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,longer,977,0.35210001,0.31116,0.49794999,Open,35.210001,49.794999
+fa11247,disputed,longer,uncertain,1,open,weak,longer,,longer,same,longer,1012,0.32657999,0.39822,0.50493997,Additional,32.657999,50.493997
+h01253,disputed,longer,blue,4,open,few stars,open,pair test,open,open,indeterminate,,,,,Open,,
+h03971,disputed,blue,uncertain,1,open,few stars,open,pair test,open,open,indeterminate,4,,,,Open,,
+i49186,disputed,longer,too few stars,12,open,weak,longer,multiple entries,open,open,longer,990,0.22879,0.29596001,0.49847999,Held out,22.879,49.847999
+i49187,disputed,longer,too few stars,8,open,weak,longer,multiple entries,open,open,longer,978,0.24438,0.32618001,0.52197999,Held out,24.438,52.197999
+ir00389,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,529,0.15312,0.23818999,0.49527001,Initial,15.312,49.527001
+ir00394,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,757,0.89036,0.8362,0.48745,Held out,89.036,48.745
+ir00518,disputed,blue,blue,1,blue,,blue,,blue,same,blue,155,0.87742001,0.88387001,0.45484,Initial,87.742001,45.484
+ir03553,disputed,longer,not blue,1,open,weak,open,pair test,open,open,blue,299,0.47826001,0.43144,0.48328,Open,47.826001,48.328
+ir05273,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,325,0.27230999,0.30614999,0.52153999,Additional,27.230999,52.153999
+ir05497,disputed,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,251,0.13147,0.1753,0.52590001,Held out,13.146999,52.590001
+ir07075,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,277,0.27616999,0.28881001,0.47652999,Additional,27.616999,47.652999
+ir07182,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1103,0.28376999,0.36717999,0.51677001,Additional,28.377,51.677001
+ir07251,disputed,blue,uncertain,1,open,middle,longer,,longer,opposite,longer,989,0.16077,0.21335,0.48938,Additional,16.077,48.938
+ir07252,disputed,blue,blue,1,open,middle,longer,Gaia disagreement,open,open,longer,902,0.1796,0.22672001,0.51441002,Held out,17.96,51.441002
+ir07578,disputed,blue,uncertain,2,open,weak,open,pair test,open,open,blue,357,0.51820999,0.50419998,0.45938,Open,51.820999,45.938
+ir07579,disputed,blue,uncertain,4,open,multiple entries,blue,multiple entries,open,open,blue,292,0.78425002,0.69691998,0.46233001,Held out,78.425002,46.233001
+ir07596,disputed,longer,uncertain,2,open,weak,longer,multiple entries,open,open,longer,310,0.35806,0.38065001,0.50967997,Held out,35.806,50.967997
+ir07605,disputed,longer,too few stars,4,open,weak,longer,multiple entries,open,open,longer,288,0.24305999,0.32292,0.52082998,Held out,24.305999,52.082998
+ir07619,disputed,longer,uncertain,2,open,weak,open,pair test,open,open,longer,216,0.5,0.51389003,0.5,Open,50,50
+ir07622,disputed,longer,too few stars,4,open,weak,longer,multiple entries,open,open,longer,290,0.29137999,0.43448001,0.53793001,Held out,29.137999,53.793001
+ir08012,disputed,longer,not blue,4,open,weak,longer,multiple entries,open,open,longer,1113,0.22866,0.25562,0.50225002,Held out,22.866,50.225002
+ir09621,disputed,longer,not blue,1,open,weak,open,pair test,open,open,longer,349,0.4384,0.39542002,0.46132001,Open,43.84,46.132001
+ir09909,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,351,0.25641,0.29914999,0.45157,Additional,25.641,45.157
+ir11042,disputed,longer,uncertain,1,longer,,longer,,longer,same,longer,898,0.17705999,0.30289999,0.52339,Initial,17.705999,52.339
+ir11945,disputed,blue,blue,1,blue,,blue,,blue,same,blue,758,0.77639002,0.68602002,0.48153001,Initial,77.639002,48.153001
+ir12286,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,140,0.82143003,0.74286002,0.47143,Initial,82.143003,47.143
+ir12330,disputed,longer,not blue,1,open,middle,longer,,longer,same,longer,862,0.22390001,0.30162001,0.48898,Additional,22.390001,48.897999
+j01109,disputed,longer,too few stars,2,open,weak,longer,multiple entries,open,open,longer,99,0.28283,0.30303001,0.55555999,Held out,28.283,55.555999
+j01110,disputed,longer,not blue,2,open,weak,longer,multiple entries,open,open,longer,96,0.26042,0.19791999,0.5,Held out,26.042,50
+j01117,disputed,longer,not blue,1,open,weak,open,pair test,open,open,longer,92,0.31522,0.28804001,0.54347998,Open,31.522,54.347998
+j01456,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,86,0.29069999,0.33721,0.56976998,Additional,29.069999,56.976998
+j01529,disputed,longer,not blue,2,open,weak,open,pair test,open,open,indeterminate,29,0.17241,0.2069,0.51723999,Open,17.241,51.723999
+j01614,disputed,longer,not blue,1,open,weak,open,pair test,open,open,blue,62,0.58064997,0.61290002,0.48387,Open,58.064997,48.387
+j02396,disputed,longer,not blue,3,open,weak,longer,multiple entries,open,open,longer,460,0.27173999,0.32282999,0.49783,Held out,27.173999,49.783
+j02882,disputed,longer,not blue,2,open,weak,longer,multiple entries,open,open,longer,68,0.16176,0.17647,0.54412001,Held out,16.176,54.412001
+j02975,disputed,blue,blue,1,open,weak,open,pair test,open,open,blue,95,0.66316003,0.57894999,0.57894999,Open,66.316003,57.894999
+j04128,disputed,longer,blue,1,open,weak,open,pair test,open,open,longer,97,0.31959,0.36082,0.52577001,Open,31.959,52.577001
+kc00609,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1225,0.08653,0.093879998,0.51102,Initial,8.653,51.102001
+kc00614,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1031,0.096989997,0.094080001,0.48885,Initial,9.6989997,48.885
+kc00615,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1033,0.087119997,0.094870001,0.4971,Initial,8.7119997,49.71
+kc00617,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1102,0.098909996,0.10436,0.46098,Initial,9.8909996,46.098
+kc00618,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1003,0.1007,0.10269,0.50847,Initial,10.07,50.847
+kc00619,disputed,longer,too few stars,1,open,weak,longer,,longer,same,longer,1104,0.10236,0.11685,0.50996,Additional,10.236,50.996
+kc00620,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,longer,1071,0.35901001,0.33893999,0.48925999,Open,35.901001,48.925999
+kc00622,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,1104,0.1096,0.086960003,0.49048999,Initial,10.96,49.048999
+kc00624,disputed,longer,too few stars,1,open,weak,longer,,longer,same,longer,1268,0.10568,0.13169999,0.49685001,Additional,10.568,49.685001
+kc00625,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,longer,1675,0.32537001,0.31761,0.49612001,Open,32.537001,49.612001
+kc00626,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,longer,1673,0.33443001,0.32218,0.49103001,Open,33.443001,49.103001
+kc00627,disputed,longer,too few stars,1,open,weak,longer,,longer,same,longer,1790,0.23296,0.29385001,0.50111997,Additional,23.296,50.111997
+kc00726,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,blue,1142,0.46059999,0.46891001,0.47679999,Open,46.059999,47.68
+kc00727,disputed,longer,too few stars,1,open,weak,longer,,longer,same,longer,1708,0.12881,0.18091001,0.51521999,Additional,12.881,51.521999
+kc00731,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,blue,939,0.48030001,0.46432,0.51225001,Open,48.030001,51.225001
+kc00732,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,blue,955,0.43560001,0.42199001,0.50366002,Open,43.560001,50.366002
+kc00735,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,longer,950,0.39789,0.38474,0.49684,Open,39.789,49.684
+kc00736,disputed,longer,uncertain,1,open,weak,longer,,longer,same,longer,973,0.30061999,0.28365999,0.50874001,Additional,30.061999,50.874001
+kc00737,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,blue,1264,0.42484,0.40981001,0.50435001,Open,42.484,50.435001
+kc00739,disputed,longer,uncertain,1,open,weak,longer,,longer,same,longer,1778,0.13048001,0.16929001,0.50506002,Additional,13.048001,50.506002
+kc00740,disputed,longer,not blue,1,open,weak,open,pair test,open,open,longer,1759,0.40079999,0.3917,0.51222002,Open,40.079999,51.222002
+kc00741,disputed,longer,uncertain,1,open,weak,longer,,longer,same,longer,1602,0.11174,0.14482001,0.50405997,Additional,11.174,50.405997
+kc00742,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,longer,1568,0.41709,0.41167,0.48087001,Open,41.709,48.087001
+kc00743,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,longer,1006,0.46520999,0.44732001,0.52136999,Open,46.520999,52.136999
+kc00744,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,longer,992,0.47782001,0.44960001,0.51411003,Open,47.782001,51.411003
+kc00746,disputed,longer,too few stars,1,longer,,longer,,longer,same,longer,820,0.069509998,0.080490001,0.52499998,Initial,6.9509998,52.499998
+ma04431,disputed,blue,blue,4,open,multiple entries,blue,multiple entries,open,open,blue,338,0.68343002,0.77515,0.49555999,Held out,68.343002,49.555999
+ma05066,disputed,blue,blue,1,blue,,blue,,blue,same,blue,279,0.78135997,0.73118001,0.56630999,Initial,78.135997,56.630999
+ma05173,disputed,blue,too few stars,3,open,multiple entries,open,pair test,open,open,blue,43,0.74418998,0.75581002,0.48837,Open,74.418998,48.837
+ma09927,disputed,blue,blue,1,blue,,blue,,blue,same,blue,142,0.85211003,0.79576999,0.44365999,Initial,85.211003,44.365999
+mc07103,disputed,blue,blue,1,open,middle,open,pair test,open,open,blue,77,0.41558,0.46753001,0.57143003,Open,41.558,57.143003
+mc07105,disputed,blue,uncertain,1,open,middle,open,pair test,open,open,blue,45,0.35556001,0.46667001,0.40000001,Open,35.556001,40.000001
+mc07106,disputed,blue,blue,1,open,middle,open,pair test,open,open,blue,309,0.52750999,0.58576,0.49676001,Open,52.750999,49.676001
+mc07107,disputed,blue,blue,1,open,middle,open,pair test,open,open,blue,44,0.45455,0.61364001,0.61364001,Open,45.455,61.364001
+mc07108,disputed,blue,blue,1,open,middle,open,pair test,open,open,blue,78,0.32051,0.44872001,0.52564001,Open,32.051,52.564001
+mc09204,disputed,blue,blue,1,blue,,blue,,blue,same,blue,93,0.89247,0.84946001,0.43011001,Initial,89.247,43.011001
+mc11037,disputed,blue,blue,1,blue,,blue,,blue,same,blue,84,0.89286,0.96429002,0.48809999,Initial,89.286,48.809999
+mc15955,disputed,longer,not blue,1,longer,,open,pair test,longer,same,indeterminate,27,0,0,0.53703999,Initial,0,53.704
+mc17251,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,49,0.040819999,0.081629999,0.57143003,Initial,4.0819999,57.143003
+mc24476,disputed,blue,blue,1,blue,,blue,,blue,same,blue,111,0.91891998,0.87387002,0.47747999,Initial,91.891998,47.747999
+mc24482,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,193,0.03627,0.1399,0.46114001,Initial,3.627,46.114001
+mc24647,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,431,0.04408,0.076569997,0.47332001,Initial,4.408,47.332001
+mc24656,disputed,blue,blue,1,blue,,blue,,blue,same,blue,419,0.89736998,0.82577997,0.44152999,Initial,89.736998,44.152999
+mc32209,disputed,blue,blue,1,blue,,blue,,blue,same,blue,37,0.97297001,0.97297001,0.48649001,Initial,97.297001,48.649001
+mc33553,disputed,blue,too few stars,6,open,multiple entries,open,pair test,open,open,blue,124,0.56452,0.78226,0.50805998,Open,56.452,50.805998
+mc35135,disputed,blue,blue,1,blue,,blue,,blue,same,blue,356,0.92978001,0.91292,0.53933001,Initial,92.978001,53.933001
+mc35553,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,354,0.11582,0.22175001,0.48023,Initial,11.582,48.023
+mc36530,disputed,longer,not blue,1,longer,,longer,,longer,same,longer,128,0.05469,0.11719,0.47656,Initial,5.469,47.656
+mc36695,disputed,longer,not blue,1,open,weak,open,pair test,open,open,longer,90,0.29444,0.30000001,0.58332998,Open,29.444,58.332998
+mc36766,disputed,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,337,0.08309,0.1543,0.53709,Held out,8.309,53.709
+mc38808,disputed,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,34,0.029410001,0,0.5,Held out,2.9410001,50
+mc39036,disputed,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,91,0.01099,0.054949999,0.49450999,Held out,1.099,49.450999
+mc39371,disputed,longer,not blue,2,open,multiple entries,longer,multiple entries,open,open,longer,327,0.076449998,0.097860001,0.46788999,Held out,7.6449998,46.788999
+md02485,disputed,blue,blue,1,blue,,blue,,blue,same,blue,1064,0.86466003,0.75516999,0.47696999,Initial,86.466003,47.696999
+md02486,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,267,0.86141998,0.78276998,0.50748998,Initial,86.141998,50.748998
+md02487,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,632,0.84334999,0.77056998,0.50079,Initial,84.334999,50.079
+md02488,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,472,0.78495997,0.73092997,0.52648002,Initial,78.495997,52.648002
+md02489,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,690,0.83696002,0.74203003,0.50580001,Initial,83.696002,50.580001
+md02490,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,576,0.75867999,0.70398998,0.52257001,Initial,75.867999,52.257001
+md02491,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,421,0.73633999,0.66033,0.50119001,Initial,73.633999,50.119001
+md02705,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,482,0.76555997,0.70643002,0.45228001,Initial,76.555997,45.228001
+md02706,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,1441,0.80465001,0.71894997,0.48091999,Held out,80.465001,48.091999
+md02707,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,410,0.78293002,0.69389999,0.44999999,Held out,78.293002,44.999999
+md02709,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,708,0.76695001,0.65960002,0.45339,Held out,76.695001,45.339
+md02711,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,462,0.76840001,0.68831003,0.50432998,Held out,76.840001,50.432998
+md02712,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,430,0.70929998,0.64651,0.45348999,Held out,70.929998,45.348999
+md02714,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,213,0.82160002,0.7277,0.50234997,Held out,82.160002,50.234997
+md02716,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,463,0.77862,0.66091001,0.51403999,Initial,77.862,51.403999
+md02756,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,697,0.72596997,0.65566999,0.5165,Held out,72.596997,51.65
+md02757,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,412,0.82402998,0.70630997,0.52670002,Held out,82.402998,52.670002
+md02758,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,329,0.70669001,0.71732998,0.49544001,Held out,70.669001,49.544001
+md02759,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,209,0.74641001,0.68900001,0.48085999,Held out,74.641001,48.085999
+md02760,disputed,blue,uncertain,2,open,WCS,open,pair test,open,open,indeterminate,,,,,Open,,
+md02762,disputed,blue,too few stars,2,open,multiple entries,blue,multiple entries,open,open,blue,209,0.7823,0.66986,0.51674998,Held out,78.23,51.674998
+md02763,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,346,0.71675998,0.67774999,0.52168,Held out,71.675998,52.168
+md02764,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,358,0.75,0.67039001,0.48464,Held out,75,48.464
+md02765,disputed,blue,too few stars,2,open,weak,open,pair test,open,open,longer,151,0.44371,0.47681999,0.50331002,Open,44.371,50.331002
+md02766,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,465,0.69032001,0.65161002,0.49032,Initial,69.032001,49.032
+md02809,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,722,0.83172,0.77561998,0.50277001,Held out,83.171999,50.277001
+md03618,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,464,0.72197998,0.64655,0.48168001,Initial,72.197998,48.168001
+md03619,disputed,blue,uncertain,2,open,multiple entries,blue,multiple entries,open,open,blue,926,0.79806,0.71976,0.51349997,Held out,79.806,51.349998
+md03659,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,1315,0.82129002,0.73118001,0.50797999,Held out,82.129002,50.797999
+md05530,disputed,blue,blue,4,open,multiple entries,blue,multiple entries,open,open,blue,591,0.88325,0.81049001,0.50677001,Held out,88.325,50.677001
+md10719,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,217,0.93548,0.89862001,0.57372999,Held out,93.548,57.372999
+md11154,disputed,blue,too few stars,2,open,multiple entries,blue,multiple entries,open,open,blue,380,0.74342001,0.71315998,0.48026001,Held out,74.342001,48.026001
+md11170,disputed,blue,blue,2,open,multiple entries,blue,multiple entries,open,open,blue,1032,0.71366,0.66181999,0.51308,Held out,71.366,51.308
+md17696,disputed,blue,uncertain,4,open,multiple entries,blue,multiple entries,open,open,blue,480,0.70416999,0.66874999,0.50832999,Held out,70.416999,50.832999
+md18384,disputed,blue,blue,4,open,multiple entries,blue,multiple entries,open,open,blue,457,0.90153003,0.86324,0.44966999,Held out,90.153003,44.966999
+md27339,disputed,blue,uncertain,1,open,weak,open,pair test,open,open,blue,458,0.47817001,0.51528001,0.49891001,Open,47.817001,49.891001
+md27340,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,465,0.73763001,0.67527002,0.47742,Initial,73.763001,47.742
+md27341,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,462,0.86364001,0.79869998,0.52381003,Initial,86.364001,52.381003
+md27342,disputed,blue,uncertain,1,blue,,blue,,blue,same,blue,523,0.66347998,0.60899001,0.50955999,Initial,66.347998,50.955999
+mf02974,disputed,longer,uncertain,1,open,weak,open,pair test,open,open,longer,350,0.51428997,0.50857001,0.51286,Open,51.428997,51.286
+mf02975,disputed,longer,too few stars,1,open,weak,open,pair test,open,open,longer,429,0.51282001,0.47086,0.48717999,Open,51.282001,48.717999
+mf23726,disputed,blue,blue,1,open,middle,blue,,blue,same,blue,270,0.69259,0.72592998,0.47036999,Additional,69.259,47.037
+mf31361,disputed,blue,too few stars,1,blue,,blue,,blue,same,blue,602,0.79733998,0.74418998,0.47841001,Initial,79.733998,47.841001
+mf31375,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1171,0.27327001,0.30529001,0.52007002,Additional,27.327001,52.007002
+rh06919,disputed,longer,not blue,1,open,weak,longer,,longer,same,longer,1189,0.29688999,0.40454,0.47645,Additional,29.688999,47.645
+rh15998,disputed,blue,too few stars,2,open,multiple entries,blue,multiple entries,open,open,blue,553,0.75406998,0.66727,0.47378001,Held out,75.406998,47.378001
+rl02753,disputed,longer,not blue,2,open,weak,longer,multiple entries,open,open,longer,334,0.31437001,0.21257,0.49101999,Held out,31.437001,49.101999
+rl04618,disputed,longer,uncertain,4,open,weak,open,pair test,open,open,longer,309,0.48866999,0.47573,0.4822,Open,48.866999,48.22
+a11897,comparison,longer,,2,open,weak,longer,multiple entries,open,open,longer,92,0.18478,0.21739,0.40217,Controls,18.478,40.217
+a11898,comparison,longer,,2,open,multiple entries,open,pair test,open,open,longer,30,0.16666999,0.30000001,0.43333,Open,16.666999,43.333
+ac15091,comparison,blue,,1,open,weak,blue,,blue,same,blue,1256,0.77666998,0.71099001,0.47731,Controls,77.666998,47.731
+ac20155,comparison,blue,,1,open,weak,blue,,blue,same,blue,1105,0.68733001,0.63801003,0.48234999,Controls,68.733001,48.234999
+ac16044,comparison,blue,,1,open,weak,blue,,blue,same,blue,1182,0.69796997,0.62690002,0.51354003,Controls,69.796997,51.354003
+ac15611,comparison,blue,,1,blue,,blue,,blue,same,blue,865,0.80925,0.70520002,0.49421999,Controls,80.925,49.421999
+ac15614,comparison,blue,,1,open,weak,blue,,blue,same,blue,1382,0.79702997,0.69572997,0.50615001,Controls,79.702997,50.615001
+ac16510,comparison,blue,,1,open,weak,blue,,blue,same,blue,785,0.80572999,0.70700997,0.51656002,Controls,80.572998,51.656002
+ac21518,comparison,blue,,1,open,weak,blue,,blue,same,blue,1224,0.69239998,0.66381002,0.51062,Controls,69.239998,51.062
+ac17014,comparison,blue,,2,open,weak,blue,multiple entries,open,open,blue,1282,0.75585002,0.66887999,0.50740999,Controls,75.585002,50.740999
+adh05114,comparison,longer,,1,longer,,open,pair test,longer,same,indeterminate,26,0.15385,0.11538,0.38462001,Initial,15.385,38.462001
+adh05062,comparison,longer,,1,open,weak,open,pair test,open,open,indeterminate,3,,,,Open,,
+am14350,comparison,blue,,1,open,weak,open,pair test,open,open,blue,1410,0.57056999,0.58156002,0.50389999,Open,57.056999,50.389999
+am14167,comparison,blue,,1,open,weak,blue,,blue,same,blue,1116,0.88620001,0.78180999,0.53495002,Controls,88.620001,53.495002
+am14288,comparison,blue,,1,open,weak,blue,,blue,same,blue,1318,0.88125998,0.76327997,0.50948,Controls,88.125998,50.948
+am14229,comparison,blue,,1,blue,,blue,,blue,same,blue,927,0.91207999,0.82793999,0.51133001,Controls,91.207999,51.133001
+am14556,comparison,blue,,2,open,weak,open,pair test,open,open,blue,1017,0.54866999,0.57718998,0.50344002,Open,54.866999,50.344002
+am14289,comparison,blue,,1,open,weak,open,pair test,open,open,longer,1220,0.54549003,0.57376999,0.51310998,Open,54.549003,51.310998
+am13863,comparison,blue,,2,open,weak,blue,multiple entries,open,open,blue,1363,0.80116999,0.69993001,0.49303001,Controls,80.116999,49.303001
+am14351,comparison,blue,,1,open,weak,blue,,blue,same,blue,1444,0.82859999,0.70602,0.52007997,Controls,82.859999,52.007997
+am11185,comparison,longer,,1,open,weak,open,pair test,open,open,longer,1244,0.49719,0.49678001,0.48271999,Open,49.719,48.271999
+ax04692,comparison,blue,,2,open,weak,blue,multiple entries,open,open,longer,1383,0.63701999,0.60123003,0.45770001,Controls,63.701999,45.770001
+ax04704,comparison,blue,,1,open,weak,blue,,blue,same,longer,1396,0.60457998,0.55659002,0.48853999,Controls,60.457999,48.853999
+ax04690,comparison,blue,,1,open,weak,blue,,blue,same,longer,1417,0.63231999,0.57304001,0.51164001,Controls,63.231999,51.164001
+ax04702,comparison,blue,,1,open,weak,blue,,blue,same,longer,1418,0.63893002,0.60437,0.47391,Controls,63.893002,47.391
+ax04830,comparison,blue,,1,open,weak,blue,,blue,same,blue,1462,0.72229999,0.66279,0.48085001,Controls,72.229999,48.085001
+ax04827,comparison,blue,,1,open,weak,open,pair test,open,open,longer,1088,0.49265,0.48620999,0.49449,Open,49.265,49.449
+ax04705,comparison,blue,,1,open,weak,blue,,blue,same,blue,1602,0.66667002,0.61984998,0.48221001,Controls,66.667002,48.221001
+ax04829,comparison,blue,,1,open,weak,blue,,blue,same,blue,1540,0.64772999,0.64740002,0.48278999,Controls,64.772999,48.278999
+b44450,comparison,blue,,1,blue,,blue,,blue,same,blue,991,0.81230998,0.75177002,0.50656003,Controls,81.230998,50.656003
+b44496,comparison,blue,,1,open,weak,blue,,blue,same,blue,1529,0.78548002,0.69783997,0.52354002,Controls,78.548002,52.354002
+b44501,comparison,blue,,2,open,weak,blue,multiple entries,open,open,blue,501,0.77644998,0.73053998,0.51198,Controls,77.644998,51.198
+b68644,comparison,blue,,1,open,weak,blue,,blue,same,blue,219,0.80822003,0.78539002,0.49772,Controls,80.822003,49.772
+b65253,comparison,blue,,1,open,weak,blue,,blue,same,blue,1044,0.77059001,0.70210999,0.49952,Controls,77.059001,49.952
+b74466,comparison,longer,,3,open,weak,open,pair test,open,open,longer,1690,0.45769,0.46331,0.51243001,Open,45.769,51.243001
+b52498,comparison,longer,,1,open,weak,longer,,longer,same,longer,1449,0.31746,0.39164999,0.47619,Controls,31.746,47.619
+b52500,comparison,longer,,1,open,weak,longer,,longer,same,longer,1155,0.33809999,0.36883,0.51602,Controls,33.809999,51.602
+b47359,comparison,longer,,1,open,weak,longer,,longer,same,longer,514,0.18482,0.22374,0.44455001,Controls,18.482,44.455001
+b60334,comparison,longer,,1,open,weak,longer,,longer,same,longer,338,0.27811,0.30177998,0.52367002,Controls,27.811,52.367002
+b60214,comparison,longer,,1,open,weak,longer,,longer,same,longer,229,0.24017,0.26201001,0.51310003,Controls,24.017,51.310003
+b67231,comparison,longer,,3,open,weak,open,pair test,open,open,longer,201,0.37810999,0.40299001,0.52736002,Open,37.810999,52.736002
+b60213,comparison,longer,,1,open,weak,longer,,longer,same,longer,332,0.25602001,0.28916001,0.51054001,Controls,25.602001,51.054001
+dnb01080,comparison,blue,,1,open,weak,blue,,blue,same,blue,1106,0.59447998,0.55425,0.50542003,Controls,59.447998,50.542003
+dny00339,comparison,blue,,1,open,weak,blue,,blue,same,blue,1009,0.79979998,0.71407002,0.50694001,Controls,79.979998,50.694001
+dny00337,comparison,blue,,1,open,weak,blue,,blue,same,blue,1370,0.95327997,0.84818,0.51605999,Controls,95.327997,51.605999
+h01043,comparison,longer,,4,open,weak,open,pair test,open,open,indeterminate,12,0.41667,0.41667,0.33333,Open,41.667,33.333
+i49182,comparison,blue,,4,open,multiple entries,blue,multiple entries,open,open,blue,147,0.84354001,0.78912002,0.50340003,Controls,84.354001,50.340003
+i57717,comparison,blue,,1,blue,,blue,,blue,same,blue,497,0.63480997,0.64788997,0.45875001,Controls,63.480997,45.875001
+i52813,comparison,blue,,1,blue,,blue,,blue,same,blue,391,0.88362998,0.80817998,0.48337999,Controls,88.362998,48.337999
+i49196,comparison,blue,,4,open,multiple entries,blue,multiple entries,open,open,blue,125,0.88,0.824,0.456,Controls,88,45.6
+i49180,comparison,blue,,4,open,multiple entries,blue,multiple entries,open,open,blue,145,0.82068998,0.75862002,0.47586,Controls,82.068998,47.586
+i51961,comparison,longer,,1,open,weak,longer,,longer,same,longer,891,0.21886,0.27217001,0.49776,Controls,21.886,49.776
+i51963,comparison,longer,,1,open,weak,longer,,longer,same,longer,893,0.20941,0.26091999,0.52464002,Controls,20.941,52.464002
+i51084,comparison,longer,,1,open,weak,open,pair test,open,open,longer,302,0.44701999,0.50661999,0.50497001,Open,44.701999,50.497001
+i51965,comparison,longer,,1,open,weak,longer,,longer,same,longer,299,0.20067,0.24079999,0.50334001,Controls,20.067,50.334001
+i51960,comparison,longer,,1,open,weak,longer,,longer,same,blue,934,0.23447999,0.24946,0.51284999,Controls,23.447999,51.284999
+i51959,comparison,longer,,1,open,weak,open,pair test,open,open,longer,302,0.38411,0.25828001,0.50827998,Open,38.411,50.827998
+ir07817,comparison,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,671,0.75559002,0.66766,0.52757001,Controls,75.559002,52.757001
+ir07971,comparison,blue,,1,blue,,blue,,blue,same,blue,992,0.93952,0.88305998,0.52419001,Controls,93.952,52.419001
+ir06514,comparison,blue,,1,blue,,blue,,blue,same,blue,836,0.77750999,0.70156002,0.50120002,Controls,77.750999,50.120002
+ir09790,comparison,blue,,4,open,WCS,open,pair test,open,open,indeterminate,,,,,Open,,
+ir08017,comparison,blue,,4,open,multiple entries,blue,multiple entries,open,open,blue,553,0.86799002,0.78299999,0.51356,Controls,86.799002,51.356
+ir06473,comparison,blue,,1,blue,,blue,,blue,same,blue,339,0.97934997,0.94099999,0.51179999,Controls,97.934997,51.179999
+ir07982,comparison,blue,,1,blue,,blue,,blue,same,blue,496,0.94354999,0.88507998,0.51814997,Controls,94.354999,51.814997
+ir07594,comparison,blue,,1,blue,,blue,,blue,same,blue,176,0.96591002,0.96022999,0.47159001,Controls,96.591002,47.159001
+ir07021,comparison,longer,,1,open,weak,open,pair test,open,open,longer,152,0.5,0.51315999,0.48684001,Open,50,48.684001
+ir07186,comparison,longer,,1,open,weak,longer,,longer,same,longer,1579,0.22039001,0.31538999,0.51077002,Controls,22.039001,51.077002
+ir08188,comparison,longer,,1,open,weak,longer,,longer,same,longer,384,0.20833001,0.25521001,0.48047,Controls,20.833001,48.047
+ir08839,comparison,longer,,4,open,weak,longer,multiple entries,open,open,longer,321,0.36759999,0.40966001,0.46573001,Controls,36.759999,46.573001
+ir07201,comparison,longer,,1,open,weak,longer,,longer,same,longer,1145,0.27336001,0.37380001,0.48034999,Controls,27.336001,48.034999
+ir07022,comparison,longer,,1,open,weak,open,pair test,open,open,longer,230,0.53043002,0.50870001,0.48260999,Open,53.043002,48.260999
+ir09919,comparison,longer,,1,open,weak,longer,,longer,same,longer,183,0.18579,0.24590001,0.46448001,Controls,18.579,46.448001
+j01234,comparison,blue,,1,open,weak,blue,,blue,same,blue,253,0.71937001,0.71542001,0.49011999,Controls,71.937001,49.011999
+j01269,comparison,blue,,4,open,weak,blue,multiple entries,open,open,longer,98,0.78570998,0.74489999,0.44898,Controls,78.570998,44.898
+j01233,comparison,blue,,1,open,weak,blue,,blue,same,blue,349,0.71060002,0.67908001,0.50716001,Controls,71.060002,50.716001
+j01252,comparison,blue,,4,open,weak,blue,multiple entries,open,open,longer,89,0.82021999,0.76403999,0.57302999,Controls,82.021999,57.302999
+j02397,comparison,blue,,4,open,weak,blue,multiple entries,open,open,blue,466,0.67275,0.63305002,0.49785,Controls,67.275,49.785
+j03322,comparison,blue,,1,open,weak,blue,,blue,same,blue,298,0.69463003,0.64429998,0.52012998,Controls,69.463003,52.012998
+j02913,comparison,blue,,1,open,weak,open,pair test,open,open,indeterminate,10,0.60000002,0.80000001,0.40000001,Open,60.000002,40.000001
+j02835,comparison,blue,,1,open,weak,blue,,blue,same,blue,285,0.69999999,0.66316003,0.4386,Controls,69.999999,43.86
+ma08928,comparison,blue,,1,blue,,blue,,blue,same,blue,105,0.79048002,0.81905001,0.53333002,Controls,79.048002,53.333002
+ma05154,comparison,blue,,1,blue,,blue,,blue,same,blue,57,0.84210998,0.84210998,0.49123001,Controls,84.210998,49.123001
+ma07524,comparison,blue,,1,open,range,open,pair test,open,open,indeterminate,29,0.68966001,0.7931,0.48276001,Open,68.966001,48.276001
+ma05714,comparison,longer,,1,open,weak,longer,,longer,same,longer,226,0.13274001,0.18142,0.45133001,Controls,13.274001,45.133001
+ma06081,comparison,longer,,1,open,weak,open,pair test,open,open,indeterminate,17,0.29412001,0.23529001,0.47058999,Open,29.412001,47.058999
+ma05465,comparison,longer,,1,open,weak,longer,,longer,same,blue,349,0.22063,0.29225999,0.51576,Controls,22.063,51.576
+ma06079,comparison,longer,,1,open,weak,open,pair test,open,open,blue,91,0.50549,0.40659002,0.48352,Open,50.549,48.352
+ma06074,comparison,longer,,1,open,weak,open,pair test,open,open,longer,112,0.44643,0.40178999,0.49107,Open,44.643,49.107
+ma06082,comparison,longer,,1,open,weak,open,pair test,open,open,indeterminate,22,0.36364001,0.29545,0.40909001,Open,36.364001,40.909001
+ma06073,comparison,longer,,1,open,weak,open,pair test,open,open,longer,181,0.39779001,0.41435999,0.53315002,Open,39.779001,53.315002
+ma06091,comparison,longer,,1,open,weak,open,pair test,open,open,longer,55,0.54544997,0.41817999,0.50909001,Open,54.544997,50.909001
+mc06613,comparison,blue,,1,blue,,blue,,blue,same,blue,70,0.88571,0.77143002,0.55713999,Controls,88.571,55.713999
+mc31998,comparison,blue,,1,blue,,open,pair test,blue,same,indeterminate,21,1,1,0.38095,Initial,100,38.095
+mc04778,comparison,blue,,1,blue,,blue,,blue,same,blue,69,0.89854997,0.88406003,0.50725001,Controls,89.854997,50.725001
+mc04505,comparison,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,39,0.97435999,0.97435999,0.53846002,Controls,97.435999,53.846002
+mc38769,comparison,blue,,1,blue,,open,pair test,blue,same,indeterminate,27,0.92593002,0.92593002,0.44444001,Initial,92.593002,44.444001
+mc32908,comparison,blue,,1,blue,,open,pair test,blue,same,indeterminate,26,1,1,0.46154001,Initial,100,46.154001
+mc28645,comparison,blue,,1,blue,,blue,,blue,same,blue,45,0.95556003,0.95556003,0.40000001,Controls,95.556003,40.000001
+mc04552,comparison,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,46,0.95652002,0.97825998,0.45651999,Controls,95.652002,45.651999
+mc24484,comparison,longer,,1,longer,,longer,,longer,same,longer,151,0.01987,0.079470001,0.51324999,Controls,1.987,51.324999
+mc39133,comparison,longer,,1,longer,,open,pair test,longer,same,indeterminate,26,0.038460001,0.038460001,0.61537999,Initial,3.8460001,61.537999
+mc07059,comparison,longer,,2,open,multiple entries,longer,multiple entries,open,open,longer,64,0.01562,0.046879999,0.5625,Controls,1.562,56.25
+mc16026,comparison,longer,,1,open,weak,open,pair test,open,open,longer,229,0.49781999,0.51964998,0.49563,Open,49.781999,49.563
+mc24657,comparison,longer,,1,longer,,longer,,longer,same,longer,133,0.037590001,0.090230003,0.54887003,Controls,3.7590001,54.887003
+mc07006,comparison,longer,,1,longer,,longer,,longer,same,longer,68,0.029410001,0.044119999,0.44852999,Controls,2.9410001,44.852999
+mc07062,comparison,longer,,2,open,multiple entries,longer,multiple entries,open,open,longer,335,0.0059699998,0.023879999,0.48209,Controls,0.59699998,48.209
+mc07061,comparison,longer,,2,open,multiple entries,longer,multiple entries,open,open,longer,47,0.085110001,0.12766001,0.48936,Controls,8.5110001,48.936
+mf23036,comparison,blue,,1,blue,,blue,,blue,same,blue,297,0.77441001,0.70706999,0.5,Controls,77.441001,50
+mf22742,comparison,blue,,1,blue,,blue,,blue,same,blue,309,0.81553,0.74756998,0.5,Controls,81.553,50
+mf24606,comparison,blue,,1,blue,,blue,,blue,same,longer,178,0.78652,0.7191,0.47191,Controls,78.652,47.191
+mf21526,comparison,blue,,1,blue,,blue,,blue,same,blue,467,0.85224998,0.79014999,0.47966,Controls,85.224998,47.966
+mf21536,comparison,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,834,0.78657001,0.69783997,0.50898999,Controls,78.657001,50.898999
+mf23035,comparison,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,312,0.78526002,0.73717999,0.52403998,Controls,78.526002,52.403998
+mf05405,comparison,longer,,2,open,weak,longer,multiple entries,open,open,longer,2168,0.26291999,0.33601999,0.50322998,Controls,26.291999,50.322998
+mf28607,comparison,longer,,1,longer,,longer,,longer,same,longer,134,0.12687001,0.17163999,0.49254,Controls,12.687001,49.254
+mf28610,comparison,longer,,1,longer,,longer,,longer,same,longer,1082,0.10628,0.17745,0.48567,Controls,10.628,48.567
+mf28606,comparison,longer,,1,longer,,longer,,longer,same,longer,194,0.10309,0.21649,0.42267999,Controls,10.309,42.267999
+mf21066,comparison,longer,,1,longer,,longer,,longer,same,longer,247,0.18219,0.25101,0.48785001,Controls,18.219,48.785001
+mf21585,comparison,longer,,1,open,weak,open,pair test,open,open,longer,144,0.46528,0.47222,0.5,Open,46.528,50
+mf31195,comparison,longer,,3,open,weak,open,pair test,open,open,longer,1416,0.42761001,0.35099,0.52366,Open,42.761001,52.366
+mf21582,comparison,longer,,1,longer,,longer,,longer,same,longer,274,0.14234,0.19708,0.50365001,Controls,14.234,50.365001
+mf21065,comparison,longer,,1,longer,,longer,,longer,same,longer,194,0.1366,0.22423001,0.50515002,Controls,13.66,50.515002
+a11681,corrected,blue,,1,open,weak,open,pair test,open,open,indeterminate,7,0.57143003,0.71429002,0.57143003,Open,57.143003,57.143003
+a21226,corrected,blue,,1,open,pair test,open,pair test,open,open,indeterminate,5,1,1,0.60000002,Open,100,60.000002
+a23448,corrected,longer,,1,longer,,longer,,longer,same,longer,31,0.032260001,0.032260001,0.5,Controls,3.2260001,50
+a22033,corrected,longer,,1,longer,,longer,,longer,same,longer,43,0.023259999,0.023259999,0.58139998,Controls,2.3259999,58.139998
+a20144,corrected,longer,,1,longer,,longer,,longer,same,longer,91,0.082419999,0.10989,0.51648003,Controls,8.2419999,51.648003
+b76755,corrected,blue,,4,open,weak,blue,multiple entries,open,open,blue,514,0.61284,0.57782,0.48833001,Controls,61.284,48.833001
+b51464,corrected,blue,,1,blue,,blue,,blue,same,blue,284,0.79576999,0.74295998,0.49647999,Controls,79.576999,49.647999
+b51492,corrected,blue,,1,open,weak,blue,,blue,same,blue,600,0.75582999,0.70166999,0.49000001,Controls,75.582999,49.000001
+b44515,corrected,longer,,1,longer,,longer,,longer,same,longer,1353,0.11086,0.16999,0.51515001,Controls,11.086,51.515001
+b44504,corrected,longer,,1,longer,,longer,,longer,same,longer,1227,0.14262,0.17848,0.52403998,Controls,14.262,52.403998
+b44513,corrected,longer,,1,longer,,longer,,longer,same,longer,871,0.12055,0.16590001,0.52813,Controls,12.055,52.813
+ir03633,corrected,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,148,0.97973001,0.97973001,0.54729998,Controls,97.973001,54.729998
+ir10772,corrected,blue,,1,blue,,blue,,blue,same,blue,131,0.96183002,0.91602999,0.54961997,Controls,96.183002,54.961997
+ir09014,corrected,blue,,1,blue,,blue,,blue,same,blue,1052,0.90875,0.83649999,0.4962,Controls,90.875,49.619999
+ir07240,corrected,longer,,1,open,weak,longer,,longer,same,longer,974,0.28593001,0.28696001,0.52258998,Controls,28.593001,52.258998
+ir06486,corrected,longer,,1,open,weak,longer,,longer,same,longer,384,0.21094,0.25,0.50781,Controls,21.094,50.781
+ir08289,corrected,longer,,3,open,weak,longer,multiple entries,open,open,longer,1135,0.24978,0.30131999,0.51012999,Controls,24.978,51.012999
+ir09140,corrected,longer,,1,open,weak,longer,,longer,same,longer,399,0.21554001,0.32580999,0.48622,Controls,21.554001,48.622
+ir09547,corrected,longer,,1,open,weak,open,pair test,open,open,longer,246,0.52033001,0.4878,0.49592999,Open,52.033001,49.592999
+ir07288,corrected,longer,,1,open,weak,longer,,longer,same,longer,1116,0.30465999,0.40053999,0.49283001,Controls,30.465999,49.283001
+j04501,corrected,blue,,1,open,weak,blue,,blue,same,blue,427,0.74589998,0.71897,0.48361,Controls,74.589998,48.361
+j03560,corrected,blue,,1,open,weak,open,pair test,open,open,longer,53,0.75471997,0.77358001,0.45282999,Open,75.471997,45.282999
+j00767,corrected,blue,,1,open,weak,blue,,blue,same,blue,93,0.76881999,0.73118001,0.52688003,Controls,76.881999,52.688003
+j01224,corrected,longer,,1,open,weak,open,pair test,open,open,blue,56,0.25,0.26786,0.44643,Open,25,44.643
+j01229,corrected,longer,,1,open,weak,open,pair test,open,open,longer,42,0.35714,0.33333,0.5,Open,35.714,50
+j01024,corrected,longer,,1,open,weak,longer,,longer,same,longer,85,0.24706,0.22352999,0.43529001,Controls,24.706,43.529001
+j01299,corrected,longer,,1,open,weak,longer,,longer,same,longer,84,0.17857,0.23810001,0.58929002,Controls,17.857,58.929002
+j01261,corrected,longer,,1,open,weak,open,pair test,open,open,longer,80,0.30000001,0.35624999,0.49375001,Open,30.000001,49.375001
+j01300,corrected,longer,,1,open,weak,longer,,longer,same,longer,111,0.25676,0.29730001,0.46395999,Controls,25.676,46.395999
+kc00543,corrected,longer,,1,open,weak,longer,,longer,same,longer,1656,0.19716001,0.25422999,0.50784999,Controls,19.716001,50.784999
+kc00536,corrected,longer,,1,open,weak,longer,,longer,same,longer,985,0.25786999,0.26192999,0.50660002,Controls,25.786999,50.660002
+kc00534,corrected,longer,,1,longer,,longer,,longer,same,blue,971,0.20185,0.2173,0.50721002,Controls,20.185,50.721002
+mc26625,corrected,blue,,1,blue,,blue,,blue,same,blue,196,0.86224002,0.79847002,0.57652998,Controls,86.224002,57.652998
+mc16722,corrected,blue,,1,blue,,open,pair test,blue,same,indeterminate,27,1,0.96296001,0.55555999,Initial,100,55.555999
+mc25247,corrected,blue,,1,blue,,blue,,blue,same,blue,32,0.84375,0.84375,0.5,Controls,84.375,50
+mc36841,corrected,longer,,1,longer,,longer,,longer,same,longer,286,0.073430002,0.18182001,0.50699002,Controls,7.3430002,50.699002
+mc18384,corrected,longer,,2,open,multiple entries,longer,multiple entries,open,open,longer,74,0,0.01351,0.46621999,Controls,0,46.621999
+mc37891,corrected,longer,,1,longer,,longer,,longer,same,longer,308,0.08766,0.12662,0.51947999,Controls,8.766,51.947999
+mc01836,corrected,longer,,4,open,multiple entries,longer,multiple entries,open,open,longer,195,0.092309997,0.10769,0.47949001,Controls,9.2309997,47.949001
+mc01090,corrected,longer,,15,open,multiple entries,longer,multiple entries,open,open,longer,177,0.15819,0.18644001,0.48587999,Controls,15.819,48.587999
+mc04938,corrected,longer,,2,open,multiple entries,longer,multiple entries,open,open,longer,56,0.035709999,0.10714,0.55356997,Controls,3.571,55.356997
+md03193,corrected,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,218,0.85780001,0.76147002,0.55045998,Controls,85.780001,55.045998
+md07481,corrected,blue,,1,blue,,blue,,blue,same,blue,455,0.95604002,0.89231002,0.48352,Controls,95.604002,48.352
+md03818,corrected,blue,,2,open,multiple entries,blue,multiple entries,open,open,blue,894,0.84786999,0.76956999,0.51174003,Controls,84.786999,51.174003
+md02060,corrected,longer,,10,open,multiple entries,longer,multiple entries,open,open,longer,405,0.20494001,0.30123001,0.52099001,Controls,20.494001,52.099001
+md01688,corrected,longer,,10,open,multiple entries,longer,multiple entries,open,open,longer,345,0.19419999,0.25797001,0.51159,Controls,19.419999,51.159
+md02052,corrected,longer,,20,open,weak,open,pair test,open,open,blue,409,0.53301001,0.49267,0.48289001,Open,53.301001,48.289001
+mf30586,corrected,blue,,1,open,neighbour test,blue,,blue,same,blue,361,0.78393,0.71468002,0.48475999,Controls,78.393,48.475999
+mf21653,corrected,blue,,1,blue,,blue,,blue,same,blue,284,0.76407999,0.74295998,0.50880003,Controls,76.407999,50.880003
+mf18686,corrected,blue,,1,blue,,blue,,blue,same,blue,736,0.74728,0.67527002,0.5,Controls,74.728,50
+mf38978,corrected,longer,,1,longer,,longer,,longer,same,longer,1936,0.089359999,0.15651,0.50103003,Controls,8.9359999,50.103003
+mf28401,corrected,longer,,1,open,weak,longer,,longer,same,longer,508,0.26969001,0.32480001,0.48227999,Controls,26.969001,48.227999
+mf18783,corrected,longer,,1,longer,,longer,,longer,same,longer,1349,0.061530002,0.093769997,0.50037003,Controls,6.1530002,50.037003
+mf21520,corrected,longer,,1,longer,,longer,,longer,same,longer,290,0.15862,0.23447999,0.49138001,Controls,15.862,49.138001
+mf21530,corrected,longer,,1,longer,,longer,,longer,same,longer,524,0.1374,0.20896999,0.48664001,Controls,13.74,48.664001
+mf21534,corrected,longer,,1,longer,,longer,,longer,same,longer,647,0.17310999,0.24266,0.48841,Controls,17.310999,48.841
