@@ -150,7 +150,7 @@ Brown, de Geus and de Zeeuw (1994) list 814 stars in four subgroups. A star is a
 
 Each star was found in DR4 through its catalogue number, or by position where SIMBAD gives no Gaia star. Two rows were left out as repeats or wrong matches, so 812 remain. A star was tested only if three times its parallax error is under 0.4 mas, judged before any parallax was opened. Errors were multiplied by RUWE where that is above 1, with a floor of 0.02 mas (0.1 mas for stars brighter than G = 6).
 
-The rule was then written down. The window is 300 to 500 pc, wider than the groups of Orion at about 350 to 450 pc. A star is nearer or farther if its parallax is outside the window by more than three errors. A star inside the window matches Orion if its speed across the sky differs by less than 10 km/s, with an allowance for errors, from the common motion of Orion's young stars. It is off in motion beyond 15 km/s, and unclear between the two.
+The rule was then written down. The window is 300 to 500 pc. The centres of Orion's groups lie at about 345 to 420 pc, but young groups extend in front of 300 pc, so the near edge cuts off part of the association's foreground, while the far edge does not cut off its far side. A star is nearer or farther if its parallax is outside the window by more than three errors. A star inside the window matches Orion if its speed across the sky differs by less than 10 km/s, with an allowance for errors, from the common motion of Orion's young stars. It is off in motion beyond 15 km/s, and unclear between the two.
 
 The motion was fitted to half of a sample of faint young stars with lithium in their spectra (Briceno et al. 2019; Hsu et al. 2012). The other half was the first control: 1,034 of 1,133 match, and 53 lie outside the window. That is 4.7 per cent, just under the limit of 5 set beforehand, and the same rate among the 496 would be about 23 stars. We think the error of the test is smaller than that: 46 of the 53 are outside by more than ten errors, and the 45 near ones, at 95 to 289 pc, move differently from Orion's stars, so most are probably foreground stars. The second control was made of field stars like the listed ones in brightness and colour, from a field at the same distance from the Galactic plane on its north side and from another 40 degrees along the plane: 13.8 and 8.0 per cent match by chance.
 
@@ -188,3 +188,7 @@ Counts after the doubtful rows were set aside:
 - The list of 1994 was built on an earlier one (Warren and Hesser 1978), whose member table we could not open.
 
 *AI assistance: archive queries, coding, checks and drafting were done with substantial help from large language models (Claude, Anthropic) under the author's direction; the author takes responsibility for all claims.*
+
+## Corrections
+
+- 2 January 2027: Reworded the description of the distance window in Methods, to say that its near edge cuts off part of the association's foreground. No count or result changed.
