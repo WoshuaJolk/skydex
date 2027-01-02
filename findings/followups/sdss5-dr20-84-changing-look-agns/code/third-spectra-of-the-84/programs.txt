@@ -1,0 +1,348 @@
+The programs behind this follow-up, one after another, as run. Save each under the name in its heading, next to fcol.py, meas.py,
+cand.py, joint.py and free.py from findings/code/desi-repeats-51-fast-changing-black-holes/. data/parent/ is the parent's code folder.
+Order: dl.py, desi_find.py, mjd.py, others.py, ctl.py, dl3.py, run.py (list, then control), third.py, seq.py, tables.py, figure.py.
+
+# ===== run.py =====
+"""Measure every pair: python3 run.py catalog.csv out.pkl . Same functions and cuts as the 51-galaxy list; only the reader is new."""
+import csv,sys,os,types,pickle,numpy as np,multiprocessing as mp
+np.load_=np.load;np.load=lambda *a,**k:None if 'flux.npy' in str(a[0]) or 'ivar.npy' in str(a[0]) else np.load_(*a,**k)
+import meas;from meas import *;from astropy.io import fits;np.load=np.load_
+src=open('cand.py').read().split("if __name__")[0];cand=types.ModuleType('cand')
+exec('\n'.join(l for l in src.split('\n') if 'np.load' not in l),cand.__dict__);sys.modules['cand']=cand
+import joint
+D=os.path.expanduser('data/spec/');SP={}
+meas.spec=joint.spec=lambda i:SP[i if isinstance(i,str) else int(i)]
+def rd(fn):
+    d=fits.open(D+fn)[1].data;n={x.lower():x for x in d.names};lam=10**d[n['loglam']].astype(float);f=d[n['flux']].astype(float);v=d[n['ivar']].astype(float)
+    v[~np.isfinite(f)|~np.isfinite(v)|(v<0)]=0;f[v==0]=0
+    a=np.interp(W,lam,f*v,left=0,right=0);b=np.interp(W,lam,v,left=0,right=0);b[(W<lam[0])|(W>lam[-1])]=0
+    return np.divide(a,b,out=np.zeros(W.size),where=b>0),b*.55
+WIN={'Hb':((4790,4935),((4740,4785),(5060,5130))),'Ha':((6470,6660),((6400,6450),(6760,6800)))}
+def free(f,v,L,z):
+    (a,b),sd=WIN[L];w=W/(1+z);c=np.zeros(W.size,bool)
+    for p,q in sd:c|=(w>p)&(w<q)
+    c&=v>0;m=(w>a)&(w<b);g=m&(v>0);l0=LINES[L][0]
+    for x,h in LINES[L][2]:g&=abs(w-x)*C/x>h
+    if c.sum()<40 or g.sum()<.5*m.sum():return np.nan,np.nan
+    A=np.c_[np.ones(c.sum()),w[c]-l0];r=lsq(A,f[c],v[c]);B=np.c_[np.ones(g.sum()),w[g]-l0];dw=.8/(1+z);G=B.sum(0)*dw
+    return (f[g]-B@r[0]).sum()*dw,np.sqrt((1/v[g]).sum()*dw**2+G@r[1]@G*max(1,r[2]/c.sum()))
+def measure(a,b,z):
+    SP[0]=a;SP[1]=b;q=meas.pair(0,1,z);R=np.rec.fromrecords([(0,1,7000.,z,0,*q)],names=['i','j','dt','z','lab']+COL);t=R[0];o=dict(k=float(t['k']),ke=float(t['ke']));k=t['k'] if np.isfinite(t['k']) else 1.
+    for L in LINES:
+        if not np.isfinite(t[L+'_d']):continue
+        r=dict(d=float(t[L+'_d']),de=float(t[L+'_de']),fw=float(t[L+'_dfw']));r['rob']=bool(cand.robust(R,L)[0][0]);r['cut']=bool(cut(R,L)[0][0])
+        u=joint.jfit(t,L);n=joint.jfit(t,L,1.);r['j']=u;r['rs'],r['ls']=joint.ratio(*u[:4]);r['rn'],r['ln']=joint.ratio(*n[:4]);r['same']=(u[2]>u[0])==(n[2]>n[0])==(r['d']>0)
+        r['full']=r['rob'] and r['same'] and min(r['ls'],r['ln'])>1.5;r['scaled']=r['cut'] and np.isfinite(t['k']) and (u[2]>u[0])==(r['d']>0) and r['ls']>1.5
+        x=free(*a,L,z);y=free(b[0]*k,b[1]/k/k,L,z);r['f']=(x[0],y[0]);r['fs']=(y[0]-x[0])/np.hypot(np.hypot(x[1],y[1]),.05*max(abs(x[0]),abs(y[0])));o[L]=r
+    return o
+def sdssfn(c): return f"spec-{int(c['dr17_plate']):04d}-{c['dr17_mjd']}-{int(c['dr17_fiber']):04d}.fits"
+def job(c):
+    try:
+        if c.get('dr17_plate'):a=rd(sdssfn(c))
+        else:
+            X=[r for r in pickle.load(open('data/desi.pkl','rb')) if r['id']==c['certified_id'] and str(r['tid'])==c['desi_targetid']];a=(X[0]['f'],X[0]['v'])
+        return c['certified_id'],measure(a,rd(c['s5_spec_file']),float(c['z']))
+    except FileNotFoundError as e:return c['certified_id'],None
+if __name__=='__main__':
+    K=list(csv.DictReader(open(sys.argv[1])))
+    with mp.Pool(3) as p:R=dict(p.imap_unordered(job,K))
+    pickle.dump(R,open(sys.argv[2],'wb'));M={i:r for i,r in R.items() if r};print('measured',len(M),'missing',len(R)-len(M))
+    for c in K:
+        r=M.get(c['certified_id'])
+        if r is None:continue
+        s=c.get('direction','?');sg=1 if s=='turn-on' else -1
+        print(c['certified_id'][-3:],s,c.get('trig_line',''),'k%.2f'%r['k'],c.get('oiii_scale',''),*[f"{L}: dir{'=' if r[L]['d']*sg>0 else 'X'} {abs(r[L]['d']/r[L]['de']):.0f}s x{r[L]['rs']:.1f}(>{r[L]['ls']:.1f}) noscale x{r[L]['rn']:.1f} free{r[L]['fs']*sg:.1f} {'FULL' if r[L]['full'] else 'scaled' if r[L]['scaled'] else 'no'}" for L in LINES if L in r])
+
+# ===== third.py =====
+"""Spectra the author did not use: joint fit, same broad profile, all scaled to the same [O III]. g=0 early state, g=1 late state."""
+import csv,sys,os,pickle,numpy as np
+from run import *
+def nfit(S,L,z):
+    l0,(a,b),mk=LINES[L];w=W/(1+z);M=[(w>a)&(w<b)&(v>0) for f,v in S];best=None
+    if min(m.sum() for m in M)<.85*(b-a)*(1+z)/.8:return None
+    ss=[oiii(f,v,z)[2] for f,v in S]
+    for fw in FW[1:]:
+        for s in SH[1:4]:
+            R=[];
+            for (f,v),m,q in zip(S,M,ss):
+                x=w[m];t=(x-l0)/100;A=np.c_[gau(x,l0*(1+s/C),l0*fw/2.3548/C),np.ones(len(x)),t,t*t,np.array([gau(x,c,c*q/C) for c,_ in mk]).T];R.append((*lsq(A,f[m],v[m]),len(x)))
+            c=sum(r[2] for r in R[:2])
+            if best is None or c<best[0]:best=(c,fw,[(r[0][0],np.sqrt(r[1][0,0]*max(1,r[2]/r[3]))) for r in R])
+    return best[1:]
+if __name__=='__main__':
+    K={c['certified_id']:c for c in csv.DictReader(open('data/parent/catalog.csv'))};DE=pickle.load(open('data/desi.pkl','rb'));M=pickle.load(open('data/m84.pkl','rb'));T=[]
+    for r in DE:
+        c=K[r['id']]
+        if str(r['tid'])==c['desi_targetid'] or r['sep']>.5 or not r['mjds']:continue
+        T.append((r['id'],'DESI '+r['survey']+' '+r['prog'],np.mean(r['mjds']),(r['f'],r['v'])))
+    if os.path.exists('data/q/extra.csv'):
+        for e in csv.DictReader(open('data/q/extra.csv')):T.append((e['id'],e['src'],float(e['mjd']),rd(e['file'])))
+    out=[]
+    for i,src,mjd,sp in sorted(T,key=lambda t:(t[0],t[2])):
+        c=K[i];z=float(c['z']);m=M.get(i)
+        if m is None:continue
+        if c['dr17_plate']:a=rd(sdssfn(c))
+        else:
+            x=next(r for r in DE if r['id']==i and str(r['tid'])==c['desi_targetid']);a=(x['f'],x['v'])
+        b=rd(c['s5_spec_file']);S=[a,b,sp];o=[oiii(f,v,z) for f,v in S];ok=all(q[0]>10*q[1]>0 for q in o)
+        L=max((l for l in LINES if l in m),key=lambda l:abs(m[l]['d']/m[l]['de']));
+        row=dict(id=i,name=c['j_name'],src=src,mjd=round(mjd,1),mjd1=int(c['mjd1']),mjd2=int(c['mjd2']),direction=c['direction'],line=L,scaled=ok)
+        ks=[o[0][0]/q[0] if ok else 1. for q in o];n=nfit([(f*k,v/k/k) for (f,v),k in zip(S,ks)],L,z)
+        if n is None:continue
+        fw,A=n;e,l,x=A;d=l[0]-e[0];g=(x[0]-e[0])/d;ge=np.hypot(x[1],.1*x[0])/abs(d);row.update(early=e[0],late=l[0],other=x[0],other_err=x[1],g=g,g_err=ge);out.append(row)
+        print(i[-3:],c['direction'],src,L,'dt_from_early %.1f to_late %.1f yr'%((mjd-int(c['mjd1']))/365.25,(int(c['mjd2'])-mjd)/365.25),'%.0f > %.0f ; other %.0f+-%.0f  g %.2f+-%.2f'%(e[0],l[0],x[0],x[1],g,ge),'' if ok else 'NOSCALE')
+    pickle.dump(out,open('data/third.pkl','wb'));q=[r for r in out if r['src'][:4]=='DESI' and r['scaled']];print('DESI',len(q),'objects',len({r['id'] for r in q}),'late side',sum(r['g']>.5 for r in q))
+
+# ===== seq.py =====
+"""Every consecutive pair of states (all public spectra of an object in time order, one per 60 days) under 3 years apart, full cuts."""
+import csv,pickle;from run import *
+K={c['certified_id']:c for c in csv.DictReader(open('data/parent/catalog.csv'))};DE=pickle.load(open('data/desi.pkl','rb'));E=list(csv.DictReader(open('data/q/extra.csv')));out=[]
+for i,c in K.items():
+    z=float(c['z']);S=[(int(c['mjd2']),'SDSS-V*',rd(c['s5_spec_file']))]
+    if c['dr17_plate']:S.append((int(c['mjd1']),'SDSS*',rd(sdssfn(c))))
+    S+=[(float(np.mean(r['mjds'])),'DESI'+('*' if str(r['tid'])==c['desi_targetid'] else ''),(r['f'],r['v'])) for r in DE if r['id']==i and r['mjds'] and r['sep']<.5]
+    S+=[(float(e['mjd']),e['src'],rd(e['file'])) for e in E if e['id']==i];S.sort(key=lambda s:s[0])
+    for a in range(len(S)):
+        for b in range(a+1,len(S)):
+            g=S[b][0]-S[a][0]
+            if not 60<=g<=1100 or (S[a][1][-1]=='*' and S[b][1][-1]=='*'):continue
+            q=measure(S[a][2],S[b][2],z);L=[l for l in LINES if l in q]
+            if any(q[l]['full'] for l in L):
+                out.append((i,S[a][:2],S[b][:2],q));print(i[-3:],c['j_name'],c['direction'],S[a][1],'%.0f'%S[a][0],'->',S[b][1],'%.0f'%S[b][0],'%.0fd'%g,'k%.2f'%q['k'],*[f"{l}:{'UP' if q[l]['d']>0 else 'DOWN'} {abs(q[l]['d']/q[l]['de']):.0f}s x{q[l]['rs']:.1f}(>{min(q[l]['ls'],99):.1f}) n{q[l]['rn']:.1f} free{q[l]['fs']:.1f}{' FULL' if q[l]['full'] else ''}" for l in L])
+pickle.dump(out,open('data/seq.pkl','wb'))
+
+# ===== dl.py =====
+import csv,os,sys,time,requests
+U='https://data.sdss.org/sas/';O=os.path.expanduser('data/spec/');s=requests.Session()
+def grab(url,fn):
+    if os.path.exists(O+fn): return 'have'
+    for k in range(7):
+        try:
+            r=s.get(url,timeout=(8,20))
+            if r.status_code==200: open(O+fn,'wb').write(r.content);return 'ok'
+            if r.status_code==404: return '404'
+            time.sleep(60 if r.status_code in(429,503) else 2)
+        except requests.RequestException: time.sleep(1.5)
+    return 'fail'
+def s5(field,mjd,fn): return f'{U}dr20/spectro/boss/redux/v6_2_1/spectra/daily/lite/{int(field)//1000:03d}XXX/{int(field):06d}/{mjd}/{fn}'
+def dr17(p,m,f):
+    fn=f'spec-{int(p):04d}-{m}-{int(f):04d}.fits'
+    return [(f'{U}dr17/{a}/spectro/redux/{b}/spectra/lite/{int(p):04d}/{fn}',fn) for a,b in((('sdss','26'),('sdss','103'),('sdss','104')) if int(p)<3500 else (('eboss','v5_13_2'),))]
+if __name__=='__main__':
+    for c in csv.DictReader(open(sys.argv[1])):
+        a=grab(s5(c['s5_field'],c['s5_mjd'],c['s5_spec_file']),c['s5_spec_file']);time.sleep(1);b='-'
+        if c['dr17_plate']:
+            for u,f in dr17(c['dr17_plate'],c['dr17_mjd'],c['dr17_fiber']):
+                b=grab(u,f);time.sleep(1)
+                if b in('ok','have'): break
+        print(c['certified_id'],a,b,flush=True)
+
+# ===== dl3.py =====
+"""Extra Sloan epochs of the 84: every unused DR17 spectrum, and the best SDSS-V visit of each half-year more than 100 days from both used dates."""
+import csv,time;from dl import *
+A='data/parent/catalog.csv';C={c['certified_id']:c for c in csv.DictReader(open(A))};out=[]
+for o in csv.DictReader(open('data/q/others17.csv')):
+    if o['used']=='False':
+        for u,f in dr17(o['plate'],o['mjd'],o['fiberid']):
+            r=grab(u,f);time.sleep(1)
+            if r in('ok','have'): out.append((o['id'],'DR17',o['mjd'],o['snmedian'],f));break
+        print(o['id'],o['mjd'],r,flush=True)
+B={}
+for s in csv.DictReader(open('data/q/s5all.csv')):
+    c=C[s['id']];m=int(s['mjd'])
+    if s['used']=='True' or float(s['sn_median_all'])<5 or min(abs(m-int(c['mjd1'])),abs(m-int(c['mjd2'])))<100:continue
+    k=(s['id'],m//180)
+    if k not in B or float(s['sn_median_all'])>float(B[k]['sn_median_all']):B[k]=s
+for (i,_),s in sorted(B.items()):
+    f=s['spec_file'].strip();r=grab(s5(s['field'],s['mjd'],f),f);time.sleep(1);print(i,s['mjd'],r,flush=True)
+    if r in('ok','have'):out.append((i,'SDSS-V',s['mjd'],s['sn_median_all'],f))
+csv.writer(open('data/q/extra.csv','w')).writerows([('id','src','mjd','sn','file')]+out);print('total',len(out))
+
+# ===== desi_find.py =====
+"""Find DESI DR1 healpix coadds holding the 84 (by position) and read their spectra from S3."""
+import csv,sys,re,numpy as np,concurrent.futures as cf,pickle
+import fcol;from astropy_healpix import HEALPix;import astropy.units as u
+C=list(csv.DictReader(open(sys.argv[1])));H=HEALPix(64,'nested');iR=2700;iZ=4900
+def keys(p):
+    r=fcol.ses.get(fcol.S3,params={'list-type':2,'prefix':p,'max-keys':200},timeout=30);r.raise_for_status();return re.findall('<Key>([^<]+)</Key>',r.text)
+def one(c):
+    ra,de=float(c['ra_deg']),float(c['dec_deg']);h=int(H.lonlat_to_healpix(ra*u.deg,de*u.deg));out=[]
+    for sv in('sv1','sv2','sv3','main','special'):
+        for pr in('bright','dark','other','backup'):
+            ks=[k for k in keys(f'dr1/spectro/redux/iron/healpix/{sv}/{pr}/{h//100}/{h}/coadd-')]
+            for k in ks:
+                T={n:(hd,o) for n,hd,o in fcol.hdus(k,fcol.size(k),'Z_IVAR')};hd,o=T['FIBERMAP'];n,w=hd['NAXIS2'],hd['NAXIS1']
+                from astropy.io import fits
+                F=fits.BinTableHDU.from_columns([fits.Column(name=hd[f'TTYPE{i+1}'],format=hd[f'TFORM{i+1}']) for i in range(hd['TFIELDS'])]).columns.dtype.newbyteorder('>')
+                t=np.frombuffer(fcol.rng(k,o,o+n*w),F);d=np.hypot((t['TARGET_RA']-ra)*np.cos(np.radians(de)),t['TARGET_DEC']-de)*3600
+                for i in np.where(d<1.5)[0]:
+                    f=np.zeros(7781);v=np.zeros(7781)
+                    for b,off in(('B',0),('R',iR),('Z',iZ)):
+                        m=T[b+'_FLUX'][0]['NAXIS1'];a,q=[np.frombuffer(fcol.rng(k,T[f'{b}_{x}'][1]+i*m*4,T[f'{b}_{x}'][1]+(i+1)*m*4),'>f4').astype(float) for x in('FLUX','IVAR')];f[off:off+m]+=a*q;v[off:off+m]+=q
+                    nm=t.dtype.names;out.append(dict(id=c['certified_id'],survey=sv,prog=pr,tid=int(t['TARGETID'][i]),sep=float(d[i]),mjd=float(t['MEAN_MJD'][i]) if 'MEAN_MJD' in nm else None,status=int(t['COADD_FIBERSTATUS'][i]),f=np.divide(f,v,out=np.zeros(7781),where=v>0),v=v))
+    return out
+def safe(c):
+    try: return one(c)
+    except Exception as e: return [dict(id=c['certified_id'],err=repr(e)[:200])]
+if __name__=='__main__':
+    with cf.ThreadPoolExecutor(16) as ex: R=sum(ex.map(safe,C),[])
+    pickle.dump(R,open('data/desi.pkl','wb'))
+    for r in R: print({k:x for k,x in r.items() if k not in 'fv'},float(np.median(r['f'])) if 'f' in r else '')
+
+# ===== mjd.py =====
+import pickle,re,numpy as np,fcol,concurrent.futures as cf
+from astropy.io import fits;from astropy_healpix import HEALPix
+import csv,sys,astropy.units as u
+R=pickle.load(open('data/desi.pkl','rb'));C={c['certified_id']:c for c in csv.DictReader(open(sys.argv[1]))};H=HEALPix(64,'nested')
+def one(r):
+    c=C[r['id']];h=int(H.lonlat_to_healpix(float(c['ra_deg'])*u.deg,float(c['dec_deg'])*u.deg));k=f"dr1/spectro/redux/iron/healpix/{r['survey']}/{r['prog']}/{h//100}/{h}/coadd-{r['survey']}-{r['prog']}-{h}.fits"
+    hd,o=[(a,b) for n,a,b in fcol.hdus(k,fcol.size(k),'EXP_FIBERMAP')][-1];n,w=hd['NAXIS2'],hd['NAXIS1']
+    F=fits.BinTableHDU.from_columns([fits.Column(name=hd[f'TTYPE{i+1}'],format=hd[f'TFORM{i+1}']) for i in range(hd['TFIELDS'])]).columns.dtype.newbyteorder('>');t=np.frombuffer(fcol.rng(k,o,o+n*w),F);m=(t['TARGETID']==r['tid'])&(t['FIBERSTATUS']&~8==0) if 'FIBERSTATUS' in F.names else t['TARGETID']==r['tid'];r['mjds']=sorted(set(t['MJD'][m].astype(float).round(1)));return r
+with cf.ThreadPoolExecutor(16) as ex:R=list(ex.map(one,R))
+pickle.dump(R,open('data/desi.pkl','wb'))
+for r in R:print(r['id'][-3:],r['survey'],r['prog'],round(r['sep'],2),r['status'],r['mjds'],C[r['id']]['mjd1'],C[r['id']]['mjd2'],C[r['id']]['pool'][5:])
+
+# ===== others.py =====
+import csv,time,io
+from sky import q
+C=list(csv.DictReader(open('data/parent/catalog.csv')));out=[]
+import math
+for i in range(0,84,12):
+    w=' or '.join('(ra between %.5f and %.5f and dec between %.5f and %.5f)'%(float(c['ra_deg'])-.0006/math.cos(math.radians(float(c['dec_deg']))),float(c['ra_deg'])+.0006/math.cos(math.radians(float(c['dec_deg']))),float(c['dec_deg'])-.0006,float(c['dec_deg'])+.0006) for c in C[i:i+12])
+    r=q(f"select plate,mjd,fiberid,run2d,ra,dec,z,class,subclass,snmedian from specobjall where {w}",'dr17');ls=r.splitlines()
+    if len(ls)<2 or 'plate' not in r: print(i,r[:300]);continue
+    for d in csv.DictReader(ls[1:] if ls[0][0]=='#' else ls):
+        c=min(C,key=lambda c:abs(float(c['ra_deg'])-float(d['ra']))+abs(float(c['dec_deg'])-float(d['dec'])));used=d['plate']==c['dr17_plate'] and d['mjd']==c['dr17_mjd']
+        out.append(dict(id=c['certified_id'],used=used,**d))
+    time.sleep(1)
+w=csv.DictWriter(open('data/q/others17.csv','w'),out[0].keys());w.writeheader();w.writerows(out)
+print(len(out),'unused',sum(not o['used'] for o in out));[print(o['id'][-3:],o['plate'],o['mjd'],o['fiberid'],o['run2d'],o['subclass'],o['snmedian']) for o in out if not o['used']]
+
+# ===== ctl.py =====
+import csv,math,time,random
+from sky import q
+A='data/parent/catalog.csv'
+C=list(csv.DictReader(open(A)))
+def rows(r):
+    ls=r.splitlines()
+    if len(ls)<2 or ls[0][0]!='#': print(r[:300]);return []
+    return list(csv.DictReader(ls[1:]))
+def boxes(P,ra,de): return ' or '.join('(%s between %.5f and %.5f and %s between %.5f and %.5f)'%(ra,a-.0004/math.cos(math.radians(d)),a+.0004/math.cos(math.radians(d)),de,d-.0004,d+.0004) for a,d in P)
+# other SDSS-V epochs of the 84
+S=[]
+for i in range(0,84,21):
+    S+=rows(q('select field,mjd,spec_file,racat,deccat,z,class,subclass,sn_median_all from spAll where '+boxes([(float(c['ra_deg']),float(c['dec_deg'])) for c in C[i:i+21]],'racat','deccat'),'dr20'));time.sleep(1)
+for s in S:
+    c=min(C,key=lambda c:abs(float(c['ra_deg'])-float(s['racat']))+abs(float(c['dec_deg'])-float(s['deccat'])));s['id']=c['certified_id'];s['used']=s['spec_file'].strip()==c['s5_spec_file']
+w=csv.DictWriter(open('data/q/s5all.csv','w'),S[0].keys());w.writeheader();w.writerows(S);print('SDSS-V rows',len(S),'used',sum(s['used'] for s in S),'unused',[(s['id'][-3:],s['mjd'],s['sn_median_all']) for s in S if not s['used']])
+# control: broad-line AGN observed by SDSS-V, drawn by lot, then needing an older SDSS spectrum with a broad line in either
+R=rows(q("select field,mjd,spec_file,racat,deccat,z,class,subclass,sn_median_all,sdss_id from spAll where subclass like '%BROADLINE%' and z between 0.02 and 0.72 and zwarning=0 and sn_median_all>3 and deccat>-12 and sdss_id % 23 = 7",'dr20'));print('draw',len(R))
+random.seed(84);random.shuffle(R);ids={c['sdss_id'] for c in C};seen=set();P=[]
+for r in R:
+    if r['sdss_id'] in ids or r['sdss_id'] in seen: continue
+    seen.add(r['sdss_id']);P.append(r)
+out=[]
+for i in range(0,len(P),40):
+    if len(out)>=70 or i>=600: break
+    B=P[i:i+40];M=rows(q('select plate,mjd,fiberid,ra,dec,z,snmedian,class,subclass,sciencePrimary from specobjall where sciencePrimary=1 and ('+boxes([(float(b['racat']),float(b['deccat'])) for b in B],'ra','dec')+')','dr17'));time.sleep(1)
+    for b in B:
+        m=[x for x in M if abs(float(x['ra'])-float(b['racat']))<.0006 and abs(float(x['dec'])-float(b['deccat']))<.0005 and abs(float(x['z'])-float(b['z']))<.005 and int(b['mjd'])-int(x['mjd'])>548]
+        if m: x=m[0];out.append(dict(certified_id='CTL-%03d'%(len(out)+1),ra_deg=b['racat'],dec_deg=b['deccat'],z=x['z'],sdss_id=b['sdss_id'],s5_field=b['field'],s5_mjd=b['mjd'],s5_spec_file=b['spec_file'].strip(),dr17_plate=x['plate'],dr17_mjd=x['mjd'],dr17_fiber=x['fiberid'],mjd1=x['mjd'],mjd2=b['mjd'],sn1=x['snmedian'],sn2=b['sn_median_all']))
+out=out[:60];w=csv.DictWriter(open('data/q/control.csv','w'),out[0].keys());w.writeheader();w.writerows(out);print('control',len(out),'tried',i)
+
+# ===== tables.py =====
+import pickle,csv,sys;from run import LINES
+O=sys.argv[1]+'/';K={c['certified_id']:c for c in csv.DictReader(open('data/parent/catalog.csv'))}
+def tab(M,K,fn,d=True):
+    R=[]
+    for i,c in K.items():
+        m=M.get(i)
+        if not m:continue
+        Q=[l for l in LINES if l in m];r=dict(id=i,name=c.get('j_name',''),ra=c['ra_deg'],dec=c['dec_deg'],z=c['z'],mjd1=c['mjd1'],mjd2=c['mjd2'],published=c.get('direction',''),oiii_scale='' if m['k']!=m['k'] else round(m['k'],3))
+        b=max(Q,key=lambda l:abs(m[l]['d']/m[l]['de'])) if Q else None
+        r['strongest_line']=b or '';r['measured']='' if not b else 'turn-on' if m[b]['d']>0 else 'turn-off'
+        for l in LINES:
+            q=m.get(l);n=l.lower()+'_'
+            r[n+'sigma']=round(q['d']/q['de'],1) if q else '';r[n+'factor']=round(q['rs'],2) if q and min(q['j'][0],q['j'][2])>0 else '';r[n+'line_free_sigma']=round(q['fs'],1) if q and q['fs']==q['fs'] else ''
+        r['passes_all_cuts']=int(any(m[l]['full'] for l in Q));r['passes_scaled_only_cuts']=int(any(m[l]['full'] or m[l]['scaled'] for l in Q));R.append(r)
+    w=csv.DictWriter(open(O+fn,'w'),R[0].keys(),lineterminator='\n');w.writeheader();w.writerows(R);return R
+M=pickle.load(open('data/m84.pkl','rb'));tab(M,K,'remeasured_84.csv')
+T=pickle.load(open('data/third.pkl','rb'));w=csv.writer(open(O+'extra_spectra.csv','w'),lineterminator='\n');w.writerow('id name source mjd mjd_earlier mjd_later published line oiii_scaled flux_earlier flux_later flux_this err fraction fraction_err'.split())
+for t in T:w.writerow([t['id'],t['name'],t['src'],t['mjd'],t['mjd1'],t['mjd2'],t['direction'],t['line'],int(t['scaled']),*[round(float(t[x]),1) for x in('early','late','other','other_err')],round(float(t['g']),3),round(float(t['g_err']),3)])
+P=pickle.load(open('data/seq.pkl','rb'));w=csv.writer(open(O+'quick_changes.csv','w'),lineterminator='\n');w.writerow('id name mjd_a source_a mjd_b source_b days line direction sigma factor factor_2sigma_low'.split())
+for i,a,b,q in P:
+    for l in LINES:
+        if l in q and q[l]['full']:r=q[l];w.writerow([i,K[i]['j_name'],round(a[0],1),a[1].strip('*'),round(b[0],1),b[1].strip('*'),round(b[0]-a[0]),l,'up' if r['d']>0 else 'down',round(r['d']/r['de'],1),round(r['rs'],2),round(min(r['ls'],r['ln']),2)])
+C={c['certified_id']:c for c in csv.DictReader(open('data/q/control.csv'))};X=pickle.load(open('data/ctl.pkl','rb'));R=tab(X,C,'control.csv')
+n=[r for r in R if r['strongest_line']];print('control measured',len(R),'with a usable line',len(n),'pass',sum(r['passes_all_cuts'] for r in n),'lenient',sum(r['passes_scaled_only_cuts'] for r in n),'with OIII',sum(r['oiii_scale']!='' for r in n),[(r['id'],r['mjd1'],r['hb_factor'],r['ha_factor']) for r in n if r['passes_all_cuts']])
+
+# ===== figure.py =====
+import sys,csv,numpy as np;from after import *
+P=[('029','Ha',None,'Brightened within a year, then partly faded'),('056','Ha',None,'Brightened, then faded within 11 months'),('008','Ha',[59617,60237,60663],'Brightened, then faded within 14 months'),('019','Hb',None,'Alike in 2008 and 2022, then faded within 10 months')]
+COL=['#257de0','#f47230','#00b894','#191919'];fig,ax=plt.subplots(2,2,figsize=(10,7));rows=[]
+plt.rcParams['font.family']='DejaVu Sans'
+for a,(i,L,keep,t) in zip(ax.flat,P):
+    c,S=sp(i);z=float(c['z']);lo,hi=(4640,5040) if L=='Hb' else (6300,6760);_,_,mk=LINES[L];w=W/(1+z)
+    if keep:S=[s for s in S if any(abs(s[0]-k)<2 for k in keep)]
+    ref=oiii(*S[0][2],z)[0];top=0;last=max(S,key=lambda s:s[0])[0]
+    for n,(m,nm,(f,v)) in enumerate(S):
+        k=ref/oiii(f,v,z)[0];q=(w>lo)&(w<hi)&(v>0);N=q.sum()//5*5;x=w[q][:N].reshape(-1,5).mean(1);y=k*f[q][:N].reshape(-1,5).mean(1);e=(x<lo+(25 if L=='Hb' else 120))|(x>hi-(15 if L=='Hb' else 20));y=y-np.median(y[e])
+        inst='DESI' if nm=='DESI' or (nm=='early' and not c['dr17_plate']) else 'SDSS-V' if m>59000 else 'SDSS';lab=f'{2000+(m-51544)/365.25:.1f} {inst}'+('' if nm in('early','late') else ' (added here)')
+        a.plot(x,y,lw=1.3,color={'early':'#257de0','late':'#f47230'}.get(nm,'#00b894' if nm=='DESI' or len(S)==3 else '#191919'),label=lab);rows+=[(c['j_name'],lab,L,round(u,2),round(g,3)) for u,g in zip(x,y)]
+        g=np.ones(len(x),bool)
+        for cc,h in mk:g&=abs(x-cc)*C/cc>h*1.5
+        top=max(top,np.percentile(y[g],99.5))
+    a.axhline(0,color='#cccccc',lw=.6,zorder=0);a.set_ylim(-.12*top,1.9*top);a.set_xlim(lo,hi);a.set_title(f"{c['j_name']}\n{t}",fontsize=10,loc='left',color='#191919');a.legend(fontsize=8,frameon=False,loc='upper left');a.tick_params(labelsize=8,colors='#666666')
+    for s in('top','right'):a.spines[s].set_visible(False)
+    a.set_xlabel(f"Rest wavelength (Å), {'Hα' if L=='Ha' else 'Hβ'} region",fontsize=8,color='#666666');a.set_ylabel('Flux on the first spectrum\'s [O III] scale',fontsize=8,color='#666666')
+plt.tight_layout();plt.savefig('data/fig.png',dpi=130)
+csv.writer(open(sys.argv[1]+'/figure_spectra.csv','w'),lineterminator='\n').writerows([('name','spectrum','line','rest_wavelength_A','flux')]+rows)
+
+# ===== after.py =====
+import sys,numpy as np;from plot import *
+E=list(csv.DictReader(open('data/q/extra.csv')))
+def sp(i):
+    c=K[i];I=c['certified_id'];m2=int(c['mjd2']);S=[]
+    S.append((int(c['mjd1']),'early',rd(sdssfn(c)) if c['dr17_plate'] else next((r['f'],r['v']) for r in DE if r['id']==I and str(r['tid'])==c['desi_targetid'])));S.append((m2,'late',rd(c['s5_spec_file'])))
+    S+=[(float(np.mean(r['mjds'])),'DESI',(r['f'],r['v'])) for r in DE if r['id']==I and r['mjds'] and r['sep']<.5 and str(r['tid'])!=c['desi_targetid']]+[(float(e['mjd']),e['src'],rd(e['file'])) for e in E if e['id']==I];return c,sorted(S,key=lambda s:s[0])
+def draw(ax,i,L,keep=None):
+    c,S=sp(i);z=float(c['z']);l0,(a,b),mk=LINES[L];w=W/(1+z);o0=None;top=0;S=[s for s in S if keep is None or any(abs(s[0]-k)<2 for k in keep)]
+    ref=next(oiii(*s[2],z)[0] for s in S)
+    for n,(m,nm,(f,v)) in enumerate(S):
+        k=ref/oiii(f,v,z)[0];q=(w>a)&(w<b)&(v>0);N=q.sum()//5*5;x=w[q][:N].reshape(-1,5).mean(1);y=k*f[q][:N].reshape(-1,5).mean(1);y=y-np.median(y[(x<a+40)|(x>b-40)]);ax.plot(x,y,lw=.8,color=['#2a6fbb','#d9822b','#2a9d6f','#b03a8c','#777','#222'][n%6],label=f'{nm} {2000+(m-51544)/365.25:.1f}')
+        g=np.ones(len(x),bool)
+        for cc,h in mk:g&=abs(x-cc)*C/cc>h*1.5
+        top=max(top,np.percentile(y[g],99.5))
+    ax.set_ylim(-.3*top,1.7*top);ax.set_title(f"{i} {c['j_name'][:11]} {L} {c['direction']}",fontsize=8);ax.legend(fontsize=6,loc=2);ax.tick_params(labelsize=6)
+if __name__=='__main__':
+    P=[x.split(':') for x in sys.argv[2].split(',')];r=-(-len(P)//3);fig,ax=plt.subplots(r,3,figsize=(15,3.4*r),squeeze=False)
+    for (i,L,*k),a in zip(P,ax.flat):draw(a,i,L,[float(x) for x in k] or None)
+    plt.tight_layout();plt.savefig(sys.argv[1],dpi=85)
+
+# ===== plot.py =====
+import csv,sys,pickle;from run import *;import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
+K={c['certified_id'][-3:]:c for c in csv.DictReader(open('data/parent/catalog.csv'))};DE=pickle.load(open('data/desi.pkl','rb'));M=pickle.load(open('data/m84.pkl','rb'))
+def panel(ax,c,L,desi=True):
+    z=float(c['z']);X=[('early',rd(sdssfn(c)),'C0')] if c['dr17_plate'] else [('early',next((r['f'],r['v']) for r in DE if r['id']==c['certified_id'] and str(r['tid'])==c['desi_targetid']),'C0')]
+    X.append(('late',rd(c['s5_spec_file']),'C1'))
+    if desi:
+        X+=[('DESI %d'%np.mean(r['mjds']),(r['f'],r['v']),'C2') for r in DE if r['id']==c['certified_id'] and r['mjds'] and r['sep']<.5 and str(r['tid'])!=c['desi_targetid']][:1]
+    l0,(a,b),mk=LINES[L];w=W/(1+z);o=[oiii(f,v,z) for _,(f,v),_ in X];top=0
+    for (n,(f,v),col),q in zip(X,o):
+        k=o[0][0]/q[0] if q[0]>10*q[1] and o[0][0]>10*o[0][1] else 1;m=(w>a)&(w<b)&(v>0);x=w[m][:m.sum()//5*5].reshape(-1,5).mean(1);y=k*f[m][:m.sum()//5*5].reshape(-1,5).mean(1)
+        cont=np.median(y[(x<a+40)|(x>b-40)]);y=y-cont;ax.plot(x,y,col,lw=.8,label=n);g=np.ones(len(x),bool)
+        for cc,h in mk:g&=abs(x-cc)*C/cc>h*1.5
+        top=max(top,np.percentile(y[g],99.5))
+    ax.axhline(0,color='.7',lw=.5);ax.set_ylim(-.3*top,1.8*top);ax.set_title(f"{c['certified_id'][-3:]} {c['j_name'][:11]} {L} {c['direction'][5:]} {c['mjd1']}>{c['mjd2']}",fontsize=7);ax.tick_params(labelsize=5);ax.legend(fontsize=5,loc=2)
+if __name__=='__main__':
+    ids=sys.argv[2].split(',');n=len(ids);r=-(-n//3);fig,ax=plt.subplots(r,3,figsize=(15,3.1*r),squeeze=False)
+    for i,a in zip(ids,ax.flat):
+        i,_,L=i.partition(':');panel(a,K[i],L or ('Ha' if 'Ha' in M[K[i]['certified_id']] else 'Hb'))
+    plt.tight_layout();plt.savefig(sys.argv[1],dpi=90)
+
+# ===== sky.py =====
+import requests,sys
+def q(sql,dr): 
+    r=requests.get(f'https://skyserver.sdss.org/{dr}/SkyServerWS/SearchTools/SqlSearch',params={'cmd':sql,'format':'csv'},timeout=50);return r.text
+if __name__=='__main__': print(q(sys.argv[2],sys.argv[1])[:6000])
+
