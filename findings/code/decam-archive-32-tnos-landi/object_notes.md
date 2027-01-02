@@ -681,3 +681,33 @@ An independent review by a second AI model (Codex) repeated the measurement of 2
 - **Limits of the check.** It sees only observations already published, and only on the nights it compares. Of the 23 objects already known, it found 18: four of the others are in the lists of Huang et al. and not at the MPC, and one was observed by others only in 2025.
 
 SLLTNX42 had one point 2.1 arcseconds from a single observation of a numbered asteroid. This is a chance passage and not an identification.
+
+## Added on 2 January 2027, thirtieth update
+
+**Four orbits from CFHT images of two years.** All the images are public. Elements are barycentric, and the errors come from the fit alone, with a minimum error of 0.10 arcseconds for each position.
+
+- **SLLTNG6:** a = 39.54 ± 0.06 au, e = 0.216 ± 0.003, i = 17.86°, closest distance 31.0 ± 0.1 au (26 positions on 13 nights, chi-square 10.7 for 46 degrees of freedom).
+- **SLLTNX78:** a = 45.64 ± 0.14 au, e = 0.040 ± 0.013, i = 1.58°, closest distance 43.8 ± 0.5 au (19 positions on 10 nights, chi-square 10.3 for 32 degrees of freedom).
+- **SLLTNX82:** a = 45.55 ± 0.22 au, e = 0.080 ± 0.019, i = 2.73°, closest distance 41.9 ± 0.7 au (18 positions on 10 nights, chi-square 14.3 for 30 degrees of freedom).
+- **SLLTNX64:** a = 43.35 ± 0.04 au, e = 0.048 ± 0.007, i = 2.13°, closest distance 41.3 ± 0.3 au (15 positions on 8 nights, chi-square 8.0 for 24 degrees of freedom).
+
+**How the three objects in Taurus were followed.** I knew them from 25 days, 31 October to 25 November 2022. I first found them on 5 and 6 October 2022, inside a zone about 11 arcseconds wide, then searched the larger zone allowed in November and December 2024.
+
+- **Signal in 2024.** SLLTNG6 reached 30 times the noise on 29 November and 1 December, against 6 for the highest control. SLLTNX78 reached 16 on 27 November, against 5.5, and SLLTNX82 28 on 3 December, against 14. For these two the second year rests on one night only.
+- **Tests on nights not used before.** SLLTNG6 is at the predicted place, within 0.1 arcseconds, on 30 November and 3 December 2024, nights set aside before looking. All three are at the predicted place on 29 August, 4 and 5 September 2022, within 0.2 arcseconds and at 6 to 19 times the noise; the highest of 48 controls is 5.3.
+- **Does 2022 predict 2024?** With all the nights of 2022, the predicted place in 2024 is 2.0, 1.4 and 0.4 arcseconds from the source found, with expected errors of 6, 4 and 3. The August and September positions were measured where the two-year orbit puts them, so this is not a fully independent test.
+- **Departures from my own rules.** One night, 28 November 2024, was excluded after I had seen it, because the star positions could not be calibrated. On the night set aside for SLLTNX78, 3 December 2024, the object falls on a badly subtracted star, and that night says nothing. In October 2022 and August to September 2022 the objects measure 0.6 to 1.5 magnitudes fainter than in the discovery images, more than my limit of 0.6. Different filters and the subtraction of slow objects from themselves may explain it. I give no magnitudes for the new positions.
+
+**SLLTNX64.** In September 2023 the zone allowed was several arcminutes long. My first search failed: a test with artificial objects showed a fault in how the sky background was treated. After the correction, and after I also allowed detections from a single night, a source appeared on 18 September 2023, at 15 times the noise against 10 for the highest control of that night. So it came out of the fourth version of the search, not the first. In the run that also included 11 September, leftovers of a bright star gave controls up to 35. The evidence that counts is the next test. Adding it to the orbit predicts the place on 9 and 10 September within 0.4 arcseconds. In 76 images of those nights, not used before, the object is there within 0.1 arcseconds, at 8 and 6 times the noise. Five of 48 controls are higher, all on one bright star 20 arcseconds away.
+
+In the table, the 2022 positions of SLLTNX64 carry station code 568 and the new ones T14, because the first were sent to the MPC with the general code for Maunakea. The telescope is the same.
+
+**SLLTNG6 and Neptune.** I followed 48 orbits allowed by the errors for 400,000 years with the four giant planets. All stay in the 3:2 resonance, with a typical swing of 75 degrees around 180. An independent run over 10 million years keeps the best orbit in resonance, but one at two standard deviations leaves it from time to time. So it is a probable member of the group of Pluto, and a third year is needed to be sure.
+
+**SLLTNX82 may change in brightness.** On 3 December 2024 it brightens steadily by about 0.9 magnitudes in 3.3 hours, from 5 to 23 times the noise. Eight artificial objects of constant brightness, measured in the same way, change by 0.2 to 0.4 magnitudes, without the same steady rise. A very elongated body, or two bodies in contact, could do this. It is one night only, and needs to be checked.
+
+**Comparison with known objects.** There is no match in the MPC orbit catalogue, in the MPC service for near duplicates on the nights used, or in the tables on Skydex as they were on 2 January 2027. The team that took these images has reported most of the other objects in the same fields, so it may know these too.
+
+**SLLTNG12 is 2022 QR305.** I repeated the comparison for every object before this update. Between two checks about an hour and a half apart, SLLTNG12 began to match a designated object, within 0.2 arcseconds on four nights. Its published observations come from the same CFHT images, from 28 August to 26 November 2022. The first report belongs to others, and the candidates go from 209 to 208. New designations are still appearing, so more objects of these fields may turn out to be known.
+
+An independent review by a second AI model repeated the fits from different starting orbits, estimated the chance of a wrong link at about 1 in 1,000 or less for each object, and asked for several of the cautions above.

@@ -1,6 +1,6 @@
 # Landi survey: image evidence for each candidate
 
-One card for each of the 209 candidates listed on https://skydex.org/decam-archive-32-tnos-landi, grouped by the observing campaign of its earliest images.
+One card for each of the 208 candidates listed on https://skydex.org/decam-archive-32-tnos-landi, grouped by the observing campaign of its earliest images.
 
 | Campaign | Objects | With an orbit |
 |---|---|---|
@@ -13,8 +13,8 @@ One card for each of the 209 candidates listed on https://skydex.org/decam-archi
 | [Sagittarius, July 2019](evidence/2019-july.md) | 21 | 2 |
 | [Sagittarius, summer 2021](evidence/2021-summer.md) | 40 | 15 |
 | [Cancer, January 2022](evidence/2022-january.md) | 11 | 0 |
-| [Aquarius, August 2022](evidence/2022-august.md) | 4 | 2 |
-| [Taurus, October 2022](evidence/2022-october.md) | 11 | 3 |
+| [Aquarius, August 2022](evidence/2022-august.md) | 4 | 3 |
+| [Taurus, October 2022](evidence/2022-october.md) | 10 | 6 |
 | [Libra, February to April 2023](evidence/2023-spring.md) | 2 | 1 |
 | [Other fields, August 2022 and June 2023](evidence/2023-june.md) | 2 | 1 |
 | [Pisces, November 2025](evidence/2025-november.md) | 25 | 0 |
