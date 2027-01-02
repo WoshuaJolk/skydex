@@ -1,8 +1,8 @@
 ---
 id: ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik
-name: 'OGLE-LMC-ECL-06385: three stars in the Large Magellanic Cloud that eclipse one another, outer orbit 143.3 days'
+name: 'OGLE-LMC-ECL-06385: three stars in the Large Magellanic Cloud that eclipse one another, outer orbit 143.2 days'
 short_description: 'A third star joins the eclipses every 143 days, the first such triple we could find outside the Milky Way'
-claim: 'OGLE-LMC-ECL-06385 is very likely a compact triple star in which the third star eclipses the inner pair and is eclipsed by it. Six long or irregular dips between December 2022 and April 2024 do not follow the known 6.4702-day period of the inner pair, whose own eclipses have been missing since about 2016. They repeat with an outer period of 143.3 days at two points of the orbit. A single value 0.48 mag deep from April 2016 falls on the same point 17 orbits earlier. No earlier triply eclipsing triple outside the Milky Way was found in the literature searched.'
+claim: 'OGLE-LMC-ECL-06385 is very likely a compact triple star in which the third star eclipses the inner pair and is eclipsed by it. Six long or irregular dips between December 2022 and April 2024 do not follow the known 6.4702-day period of the inner pair, whose own eclipses have been missing since about 2016. They repeat at two points of an outer orbit of about 143.2 days. A single value 0.48 mag deep from April 2016 falls on one of these points 17 orbits earlier. MACHO (1992 to 2000) and TESS (2018 to 2025) show the same rhythm. The second point has moved by about 25 days in 30 years, as expected if the outer orbit is stretched and slowly turns. No earlier triply eclipsing triple outside the Milky Way was found in the literature searched.'
 claim_type: discovery
 status: candidate
 kind: 'triply eclipsing triple star'
@@ -29,8 +29,11 @@ identifiers:
 - 'Gaia DR3 4661257710687207296'
 summary_rows:
 - label: 'outer period'
-  value: '143.3 days, about +- 0.3'
-  dim: 'from six events and the value of April 2016'
+  value: '143.17 days'
+  dim: 'follow-up by Avi Agola, 32 crossings from 1992 to 2025; first version: 143.3 +- 0.3 from OGLE alone'
+- label: 'shape and turn of the outer orbit'
+  value: 'eccentricity about 0.37, turning by about 2 degrees per year'
+  dim: 'same follow-up; our own fit to the same crossings gives 0.39 and 1.9'
 - label: 'events'
   value: '11 Dec 2022, 23 Feb, 23 Sep and 6 Dec 2023, 14 Feb and 27 Apr 2024'
   dim: 'OGLE-IV, I band'
@@ -49,9 +52,9 @@ summary_rows:
 - label: 'low nights in two 6-day windows of the outer orbit'
   value: '86 percent, best of 300 random draws 64 percent'
   dim: ''
-- label: 'next crossing'
-  value: 'about 25 Jan 2027, uncertain by 1 to 2 days'
-  dim: 'extrapolated'
+- label: 'next crossings'
+  value: 'about 22 to 24 Jan and 5 to 6 Apr 2027'
+  dim: 'corrected on 2 Jan 2027, uncertain by 1 to 1.5 days; the first version gave 25 Jan from a fixed rhythm'
 reproduce:
   command: uv run --with numpy python findings/code/ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik/reproduce.py
   files:
@@ -89,13 +92,19 @@ Two stars circle each other every six and a half days. A third star circles both
 
 - **Not the inner pair.** The early eclipses sit at two sharp phases of 6.47 days. The new dips fall at many different phases, last longer and are up to three times deeper.
 - **A steady outer rhythm.** All six events lie at two points of a 143.3-day orbit, about half an orbit apart. The low value of April 2016 fits as well.
+- **Seen in two more surveys.** The follow-up by Avi Agola finds the crossings in TESS from 2018 to 2025 and in MACHO from 1992 to 2000. Our own search of MACHO, made separately, gives the same: all 12 nights with a dip in both colors fit one outer period between 143.0 and 143.2 days, while random nights reach at most 8.
+- **The outer orbit turns.** The first crossing has kept its place to within about 3 days since 1992. The second came about 100 days after it in the 1990s, 80 days around 2020 and 74 days in 2024.
 - **Not a camera effect.** Seventeen other eclipsing stars on the same detector stayed steady on those nights.
 
 ## Discussion
 
-- **Dips that do not fit.** Gaia saw a dip of 0.13 mag on 11 May 2015 and MACHO one of 0.43 mag in December 1994, both away from the 143.3-day rhythm and from the inner eclipses. A Gaia dip of January 2015 falls on an eclipse of the inner pair. Two single OGLE values in December 2023 and January 2024 are also low.
+- **Dips that do not fit.** Gaia saw a dip of 0.13 mag on 11 May 2015, away from the expected crossings and from the inner eclipses. The MACHO dip of December 1994, listed here as unexplained in the first version, does fit, because the second crossing came later in the orbit at that time. A Gaia dip of January 2015 falls on an eclipse of the inner pair. Two single OGLE values in December 2023 and January 2024 are also low.
 - **Two pairs instead of three stars.** Mutual eclipses in a system of four stars are not excluded. A full model of the light curve is needed.
 - **Membership.** Motion and brightness fit the Large Magellanic Cloud. There is no spectrum.
 - **Why the inner eclipses stopped.** The third star probably tilts the orbit of the pair, as suggested for this class in 2011.
 
-Dense brightness measurements around 25 January 2027 would test the prediction.
+## Correction of 2 January 2027
+
+The first version predicted the next crossing for 25 January 2027, uncertain by 1 to 2 days. It assumed that both crossings keep a fixed rhythm. The second one comes a little earlier on each orbit, so the better date is 22 to 24 January. The follow-up by Avi Agola found this first. Our own fit to its 32 crossings gives 22 January (95 percent: 21 to 24 January) and 6 April (5 to 7 April).
+
+Dense brightness measurements from 21 to 26 January 2027 would test the prediction. The crossing around 5 to 6 April is the safer target, because the first crossing has been more regular.
