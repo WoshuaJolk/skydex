@@ -4,7 +4,7 @@ name: "15 close star pairs from Gaia speeds"
 batch_count: 15
 short_description: "Each star swings to and fro in 0.64 to 9.2 days, pulled by a partner we do not see; TESS sees the star stretched"
 subtitle: "lead star: Gaia DR3 5824946904442769664, G = 12.36"
-claim: "15 stars are very likely close pairs. Gaia's own dated speeds show each star swinging to and fro with one period between 0.64 and 9.2 days, and TESS brightness, measured separately, has the same period and is darkest when the two stars line up. Two of them also show eclipses. The partner is not seen; it may be a faint ordinary star. For 13 of them we found no earlier report as a close pair in the lists read; nos. 4 and 7 had been named before as candidates, without a period (Jack 2019; Bashi and Tokovinin 2024)."
+claim: "15 stars are very likely close pairs. Gaia's own dated speeds show each star swinging to and fro with one period between 0.64 and 9.2 days, and TESS brightness, measured separately, has the same period and is darkest when the two stars line up. Two of them also show eclipses. The partner is not seen; it may be a faint ordinary star. For 12 of them we found no earlier report as a close pair in the lists read; nos. 4 and 7 had been named before as candidates, without a period (Jack 2019; Bashi and Tokovinin 2024); no. 6 had already been published as an eclipsing pair (Montes, EMONT catalogue, December 2026)."
 claim_type: new candidate
 kind: binary-star
 uat:
@@ -40,8 +40,8 @@ summary_rows:
     value: "15"
     dim: "from a search of Gaia DR4 speeds; each checked by itself"
   - label: named before as a close pair
-    value: "2 of 15"
-    dim: "nos. 4 and 7, as candidates without a period (Jack 2019; Bashi and Tokovinin 2024); for 13 we found no earlier report in the lists read"
+    value: "3 of 15"
+    dim: "no. 6 already published as an eclipsing pair (Montes 2026); nos. 4 and 7 named as candidates without a period (Jack 2019; Bashi and Tokovinin 2024); for 12 we found no earlier report in the lists read"
   - label: periods
     value: "0.64 to 9.2 days"
     dim: "speeds and light fitted together"
@@ -53,7 +53,7 @@ summary_rows:
     dim: "2018 to 2026, our own measurement"
   - label: eclipses
     value: "2 of 15"
-    dim: "no. 1 (0.54 percent, once a cycle) and no. 6 (1.3 and 1.6 percent)"
+    dim: "no. 1 (0.54 percent, once a cycle) and no. 6 (2 to 3 and 6 to 7 percent)"
 viewer_data:
   plot:
     made_from: {"file": "findings/code/close-star-pairs-gaia-dr4-speeds-tess/chart_no1.csv", "x": "orbit_phase", "y": ["brightness_change_percent"]}
@@ -115,11 +115,12 @@ known_check:
     - "ATLAS catalog of candidate variable stars (Heinze et al. 2018, table 4), all 15 stars by place, looked up again on 2027-01-02"
     - "RAVE DR6 classes and GALAH DR4 flags for double stars, 2027-01-02"
     - "Gaia DR4 orbit, multiple-star and variability tables, read for all 15 on 2027-01-02"
-  result: "For 13 of the 15 we found no earlier report as a close pair in the lists read. Two had been named before as candidates, without a period: no. 4 as a double star (Jack 2019) and no. 7 as a triple with a close inner pair (Bashi and Tokovinin 2024). We found none of the 15 periods published as the orbit of a pair. Light periods of some of them had been published before, among them those of nos. 2 and 4 in the ATLAS catalog (Heinze et al. 2018); these and other earlier hints are named below. Not checked: SIMBAD by position in the repeat of 2 January 2027, because it did not answer (last done on 31 December 2026). Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files."
+    - "Whole tables kept on our side, all 15 stars by number and place, 2027-01-02: EMONT (Montes 2026), TARS (Boyle et al. 2026), TESS eclipsing binaries (Villanova), SIMBAD variable and double stars, PLATO field star classes, VSX, ATLAS, ZTF, ASAS-SN, OGLE, IJspeert et al. 2024, Kostov et al. 2025, LAMOST and APOGEE double-star lists"
+  result: "For 12 of the 15 we found no earlier report as a close pair in the lists read. No. 6 had already been published as an eclipsing pair with a period of 3.2329 days (Montes 2026, EMONT catalogue, https://doi.org/10.5281/zenodo.24886983). Two had been named before as candidates, without a period: no. 4 as a double star (Jack 2019) and no. 7 as a triple with a close inner pair (Bashi and Tokovinin 2024). For the other 14 we found no period published as the orbit of a pair. Light periods of some of them had been published before, among them those of nos. 2 and 4 in the ATLAS catalog (Heinze et al. 2018) and those of nos. 4, 9, 10 and 11 in TARS (Boyle et al. 2026); these and other earlier hints are named below. Not checked: SIMBAD by position in the repeat of 2 January 2027, because it did not answer (last done on 31 December 2026). Not read: NASA ADS full texts, single papers that have no table at VizieR, and some Zenodo files, among them records 25467586 and 25305275, the SCoPe classes and the single months of TARS (its table 4); also arXiv 2612.47172, some LAMOST lists, and two tables that give no positions (Birko et al. 2019, table 7; Kounkel et al. 2021, table 3)."
 ---
 
 ## Plain-language summary
-Gaia measured the speed of each of these stars again and again for years. Each star comes towards us and goes away from us in a steady rhythm, as a star does when a close partner pulls it around. The partner is not seen. NASA's TESS shows the brightness changing in step: the pull stretches the star, so it looks a little fainter twice per orbit, when the two stars line up. In two of the pairs one star also passes in front of the other.
+Gaia measured the speed of each of these stars again and again for years. Each star comes towards us and goes away from us in a steady rhythm, as a star does when a close partner pulls it around. The partner is not seen. NASA's TESS shows the brightness changing in step: the pull stretches the star, so it looks a little fainter twice per orbit, when the two stars line up. In two of the pairs one star also passes in front of the other. In no. 6 the deeper eclipse comes when the partner is behind, so there the partner gives some light of its own.
 
 ## The pairs
 | No. | Gaia DR3 | G | Period, days | Speed swing K, km/s | Light wave, half size, percent | TESS months with the wave | Named before as a close pair |
@@ -129,7 +130,7 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 | 3 | 5714104793610052992 | 11.28 | 3.16585 | 68.2 ± 5.8 | 0.14 | 6 of 6 | not found in the lists read |
 | 4 | 3478609874069522176 | 11.81 | 0.64269 | 55.1 ± 8.7 | 1.14 | 5 of 5 | candidate, no period: Jack 2019 |
 | 5 | 5597895584301822592 | 12.08 | 6.97602 | 62.3 ± 8.6 | 0.16 | 6 of 7 | not found in the lists read |
-| 6 | 1865081134457291520 | 11.91 | 3.23519 | 49.8 ± 7.0 | 0.77 | 3 of 3 | not found in the lists read |
+| 6 | 1865081134457291520 | 11.91 | 3.23519 | 49.8 ± 7.0 | 0.77 | 3 of 3 | already published: eclipsing pair, 3.2329 days, Montes, December 2026 |
 | 7 | 3177320018494843136 | 11.61 | 5.58888 | 57.6 ± 4.9 | 0.07 | 5 of 6 | candidate, no period: Bashi and Tokovinin 2024 |
 | 8 | 5600910655656483200 | 13.23 | 3.99555 | 67.4 ± 11.0 | 0.64 | 8 of 8 | not found in the lists read |
 | 9 | 5847441159984444672 | 11.19 | 1.54238 | 43.8 ± 3.3 | 0.10 | 9 of 9 | not found in the lists read |
@@ -147,10 +148,12 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 - **How sure.** We tested 30 pairs this way. Left out here: five that failed a test, three that others had already reported, one star that others see as pulsating, and six whose search for earlier reports is not finished. One or two of the 15 could still have another cause.
 
 ## What is not ours, and what others saw before
-- Of the 15, 13 have no earlier report as a close pair in the lists we read, and two (nos. 4 and 7) were named before as candidates, without a period. Not checked: the full texts in NASA ADS, and SIMBAD by position on 2 January 2027, when it did not answer (last done on 31 December 2026).
+- Of the 15, 12 have no earlier report as a close pair in the lists we read, two (nos. 4 and 7) were named before as candidates, without a period, and one (no. 6) was already published. Not checked: the full texts in NASA ADS, SIMBAD by position on 2 January 2027, when it did not answer (last done on 31 December 2026), and the lists named as not read at the end of this section.
+- No. 6 was listed as an eclipsing pair before our page: Montes, EMONT catalogue, December 2026 (https://doi.org/10.5281/zenodo.24886983), entry EMONT V97794, with a period of 3.232933 days. Ours is 3.23519 days. The two periods come from different measurements: that one from eclipses in TESS light, ours from Gaia's speeds. The credit for the pair and its eclipses belongs to Montes. The eclipse depths there are 0.086 and 0.02 magnitudes; ours, measured again, are close to them (see Corrections).
 - The speeds were measured by Gaia and the images by NASA TESS. We add the orbits from the speeds, the match of speeds and light, and the checks. Light periods of some of these stars had been published before, as named below.
 - No. 2: ATLAS (Heinze et al. 2018) published a light period of 9.1996 days for it before us, within 0.13 percent of our orbit. It puts the star in its catch-all class of irregular variables and does not call it a pair. The NGTS survey (Briegal et al. 2022) lists a light rhythm of 4.588 days, half of our orbit, as the turning of a star.
 - No. 4: ATLAS published a light period of 1.2854 days for it before us, twice our orbit; the strongest wave in its fit repeats every 0.6427 days, the same as our orbit, and a weaker one comes twice per orbit, as in the TESS light. It puts the star in the same catch-all class and does not call it a pair. Jack (2019) named it as a candidate double star before us, one of about 35,000, because its speeds from the RAVE survey differ from Gaia's; no period was given. The automatic class of both RAVE spectra (data release 6) is also "binary", and Maan et al. (2025) list it as an active single star or an interacting pair. It is also a known X-ray source (Chandra and eROSITA), as many fast close pairs are, and Gaia DR4 lists it as a flaring star.
+- Nos. 4, 9, 10 and 11: TARS, a catalog of turning stars from TESS (Boyle, Bouma and Mann 2026, https://arxiv.org/abs/2603.05586), published light periods for them before us: 0.6443, 1.562, 0.7312 and 1.0009 days, within 1.3 percent of our orbits. It lists them as turning stars and does not mark them as possible pairs. It gives nearly the same period to a neighbor 5.2 arcseconds from no. 4, and marks that star as a possible pair.
 - X-ray sources have been matched by others with nos. 9, 13 and 14 (eROSITA) and no. 6 (Swift).
 - Nos. 5 and 6: listed by ATLAS as candidate variables of class "dubious", with trial periods that do not fit our orbits. The other 11 stars have no entry in this ATLAS table (all 15 looked up on 2 January 2027).
 - Green et al. 2023 searched nos. 4, 6, 8, 9, 10, 11, 13 and 14 for the same kind of light wave and their best period agrees with ours within 1 percent, but they did not choose them as candidates.
@@ -161,6 +164,7 @@ Gaia measured the speed of each of these stars again and again for years. Each s
 - Kostov et al. 2025 list nos. 1 and 6 among their targets not yet examined.
 - No. 12: the automatic classes of Gaia DR3 (2022) call it a pulsating star, without a period. Its light is darkest at both line-ups of the orbit, which a pulsation would not follow.
 - For nos. 5, 7 and 15 the best light period of Green et al. 2023 is about half of ours; they did not choose them as candidates either.
+- Not read: Zenodo records 25467586 and 25305275, arXiv 2612.47172, the single months of TARS (its table 4), the SCoPe classes, some LAMOST lists, and two tables that give no positions (Birko et al. 2019, table 7; Kounkel et al. 2021, table 3).
 
 ## Limitations
 - We give no masses and no sizes. The unseen partner may be a faint ordinary star in every pair.
@@ -173,3 +177,4 @@ Depth of checking 6 of 10. Strength of evidence 9 of 10 for nos. 1, 2, 3, 4, 5, 
 ## Corrections
 - 2027-01-02: The page said that ATLAS lists nos. 2 and 4 as irregular variables, but not that its catalog of 2018 already gives light periods for them that fit our orbits. These periods are now named and credited to Heinze et al. 2018. The line on what we add no longer claims the periods as such. Under Limitations we now say that some of these stars also show a changing wave once per orbit. Our measurements and scores have not changed.
 - 2027-01-02, second correction: We read every credit again. Added: no. 4 had been named as a candidate double star by Jack (2019), and no. 7 as a candidate triple with a close inner pair by Bashi and Tokovinin (2024), both without a period. Both entries were already in the answers we had saved before publishing, and we missed them. Also added: Gaia DR4 lists wider orbits for nos. 11 and 14; no. 6 has an X-ray source matched by others; and Gaia DR4's automatic classes. Removed: the page said that nos. 5 and 13 are in the list of Mowlavi et al. 2021. That was our mistake: the two entries in that list are other, fainter stars about 2 arcseconds away, not our stars. Our measurements and scores have not changed.
+- 2027-01-02, third correction: No. 6 is not ours to report. Montes had already listed it as an eclipsing pair in the EMONT catalogue (December 2026). We had held that table since at least 30 December 2026, before this page went out, and had not read it for these stars. The page wrongly said that we found no earlier report for no. 6. It stays on the page, marked as already published, and the count is now 12 with no earlier report in the lists read, 2 named before as candidates and 1 already published. We then read every whole table we keep that gives star numbers or positions, for all 15 stars. That added one more credit, the light periods of nos. 4, 9, 10 and 11 in TARS, and no other published pair. What we did not read is now listed by name. Also corrected: the eclipses of no. 6. We had given them as 1.3 and 1.6 percent deep. They are 2 to 3 percent when the visible star is farthest and 6 to 7 percent when it is nearest, in all three TESS months. Our program had thrown out the deepest points as if they were errors; the EMONT depths showed us the mistake. We measured the other 14 stars again without that step: no other eclipse had been missed, and the depth for no. 1 stays. The periods, speeds and scores have not changed.
