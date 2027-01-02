@@ -1,0 +1,15 @@
+temperature_k,offset_kms,error_kms,velocity,active_stars
+3802,-1.323,0.341,As Gaia published,150
+4167,-0.773,0.216,As Gaia published,124
+4443,-1.555,0.254,As Gaia published,136
+4697,-1.170,0.218,As Gaia published,141
+4890,-0.745,0.192,As Gaia published,124
+5098,-0.793,0.360,As Gaia published,92
+5318,-0.569,0.459,As Gaia published,72
+3802,0.005,0.236,Calcium lines left out,150
+4167,0.242,0.182,Calcium lines left out,124
+4443,0.049,0.222,Calcium lines left out,136
+4697,0.001,0.179,Calcium lines left out,141
+4890,0.174,0.166,Calcium lines left out,124
+5098,-0.480,0.301,Calcium lines left out,92
+5318,-0.462,0.595,Calcium lines left out,72
