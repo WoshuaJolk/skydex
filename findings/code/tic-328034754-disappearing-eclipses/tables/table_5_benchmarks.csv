@@ -1,0 +1,7 @@
+Component / Benchmark,m_3 (M_☉),a_out (AU),ρ_out (mas),K_12/sin i_out (km s^-1),A_dyn (min),A_LTTE (min),P_nod (yr),ℓ_3(R) (%),a_phot (dark/MS) (mas),Plausible Nature
+Low-mass dwarf,0.25,0.708,0.342,4.05,8.5,0.31,25.6,0.04,0.018 / 0.018,M dwarf (tight P_out needed)
+K dwarf / low WD,0.50,0.720,0.347,7.83,16.2,0.60,20.3,0.12,0.035 / 0.034,K dwarf (WD age-disfavored)
+Early-K / late-G,0.80,0.734,0.354,12.05,24.5,0.92,16.5,0.60,0.053 / 0.052,G/K dwarf or CO WD
+Solar-type / WD,1.00,0.743,0.359,14.69,29.5,1.12,14.9,1.40,0.065 / 0.061,G dwarf or CO/ONe WD
+F dwarf / heavy WD,1.20,0.752,0.363,17.22,34.1,1.31,13.6,3.40,0.076 / 0.067,F dwarf or massive WD (matches DR4 hint)
+Mid-F / NS limit,1.50,0.765,0.369,20.80,40.5,1.58,12.2,8.60,0.092 / 0.067,Mid-F dwarf (ℓ_3 near cap) or NS

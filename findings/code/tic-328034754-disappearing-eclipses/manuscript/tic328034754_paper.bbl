@@ -1,0 +1,247 @@
+\begin{thebibliography}{}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\href{#1}{#1}}
+\providecommand{\dodoi}[1]{doi:~\href{http://doi.org/#1}{\nolinkurl{#1}}}
+\providecommand{\doeprint}[1]{\href{http://ascl.net/#1}{\nolinkurl{http://ascl.net/#1}}}
+\providecommand{\doarXiv}[1]{\href{https://arxiv.org/abs/#1}{\nolinkurl{https://arxiv.org/abs/#1}}}
+
+% type= article
+\bibitem[{{}{Astropy Collaboration} {et~al.}(2022){Astropy Collaboration},
+  {Price-Whelan}, {Lim}, {Earl}, {et~al.}}]{2022ApJ...935..167A}
+{Astropy Collaboration}, {Price-Whelan}, A.~M., {Lim}, P.~L., {Earl}, N.,
+  {et~al.} 2022, \bibinfo{title}{{The Astropy Project: Sustaining and Growing a
+  Community-oriented Open-source Project and the Latest Major Release (v5.0) of
+  the Core Package},} \apj, 935, 167, \dodoi{10.3847/1538-4357/ac7c74}
+
+% type= article
+\bibitem[{T. {Borkovits} {et~al.}(2016){Borkovits}, {Hajdu}, {Sztakovics},
+  {et~al.}}]{2016MNRAS.455.4136B}
+{Borkovits}, T., {Hajdu}, T., {Sztakovics}, J., {et~al.} 2016,
+  \bibinfo{title}{{A comprehensive study of the Kepler triples via eclipse
+  timing},} \mnras, 455, 4136, \dodoi{10.1093/mnras/stv2530}
+
+% type= article
+\bibitem[{T. {Borkovits} {et~al.}(2015){Borkovits}, {Rappaport}, {Hajdu}, \&
+  {Sztakovics}}]{2015MNRAS.448..946B}
+{Borkovits}, T., {Rappaport}, S., {Hajdu}, T., \& {Sztakovics}, J. 2015,
+  \bibinfo{title}{{Eclipse timing variation analyses of eccentric binaries with
+  close tertiaries in the Kepler field},} \mnras, 448, 946,
+  \dodoi{10.1093/mnras/stv015}
+
+% type= misc
+\bibitem[{C.~E. {Brasseur} {et~al.}(2019){Brasseur}, {Phillip}, {Fleming},
+  {Mullally}, \& {White}}]{2019ascl.soft05007B}
+{Brasseur}, C.~E., {Phillip}, C., {Fleming}, S.~W., {Mullally}, S.~E., \&
+  {White}, R.~L. 2019, {Astrocut: Tools for creating cutouts of TESS images},,
+  Astrophysics Source Code Library, record ascl:1905.007
+
+% type= article
+\bibitem[{J. {Choi} {et~al.}(2016){Choi}, {Dotter}, {Conroy}, {Cantiello},
+  {Paxton}, \& {Johnson}}]{2016ApJ...823..102C}
+{Choi}, J., {Dotter}, A., {Conroy}, C., {et~al.} 2016, \bibinfo{title}{{Mesa
+  Isochrones and Stellar Tracks (MIST). I. Solar-scaled Models},} \apj, 823,
+  102, \dodoi{10.3847/0004-637X/823/2/102}
+
+% type= article
+\bibitem[{P.~P. {Eggleton}(1983){Eggleton}}]{1983ApJ...268..368E}
+{Eggleton}, P.~P. 1983, \bibinfo{title}{{Approximations to the radii of Roche
+  lobes},} \apj, 268, 368, \dodoi{10.1086/160960}
+
+% type= article
+\bibitem[{Z. {Eker} {et~al.}(2018{\natexlab{a}}){Eker}, {Bak{\i}{\c{s}}},
+  {Bilir}, {et~al.}}]{2018MNRAS.479.5491E}
+{Eker}, Z., {Bak{\i}{\c{s}}}, V., {Bilir}, S., {et~al.} 2018{\natexlab{a}},
+  \bibinfo{title}{{Interrelated main-sequence mass-luminosity, mass-radius, and
+  mass-effective temperature relations},} \mnras, 479, 5491,
+  \dodoi{10.1093/mnras/sty1834}
+
+% type= misc
+\bibitem[{{}{Gaia Collaboration}(2026){Gaia Collaboration}}]{GaiaDR4_2026}
+{Gaia Collaboration}. 2026, {Gaia Data Release 4 (Gaia DR4)},, European Space
+  Agency, Gaia Archive, \url{https://gea.esac.esa.int/archive/}
+
+% type= article
+\bibitem[{{}{Gaia Collaboration} {et~al.}(2023){Gaia Collaboration},
+  {Vallenari}, {Brown}, {Prusti}, {et~al.}}]{2023A&A...674A...1G}
+{Gaia Collaboration}, {Vallenari}, A., {Brown}, A.~G.~A., {Prusti}, T.,
+  {et~al.} 2023, \bibinfo{title}{{Gaia Data Release 3. Summary of the content
+  and survey properties},} \aap, 674, A1, \dodoi{10.1051/0004-6361/202243940}
+
+% type= article
+\bibitem[{J. {Grindlay} {et~al.}(2012){Grindlay}, {Tang}, {Los}, \&
+  {Servillat}}]{2012IAUS..285...29G}
+{Grindlay}, J., {Tang}, S., {Los}, E., \& {Servillat}, M. 2012,
+  \bibinfo{title}{{Opening the 100-Year Window for Time-Domain Astronomy},} IAU
+  Symposium, 285, 29, \dodoi{10.1017/S1743921312000166}
+
+% type= article
+\bibitem[{C.~S. {Kochanek} {et~al.}(2017){Kochanek}, {Shappee}, {Stanek},
+  {Holoien}, {Thompson}, {Prieto}, {et~al.}}]{2017PASP..129j4502K}
+{Kochanek}, C.~S., {Shappee}, B.~J., {Stanek}, K.~Z., {et~al.} 2017,
+  \bibinfo{title}{{The All-Sky Automated Survey for Supernovae (ASAS-SN) Light
+  Curve Server v1.0},} \pasp, 129, 104502, \dodoi{10.1088/1538-3873/aa80d9}
+
+% type= article
+\bibitem[{G. {Kov{\'a}cs} {et~al.}(2002){Kov{\'a}cs}, {Zucker}, \&
+  {Mazeh}}]{2002A&A...391..369K}
+{Kov{\'a}cs}, G., {Zucker}, S., \& {Mazeh}, T. 2002, \bibinfo{title}{{A
+  box-fitting algorithm in the search for periodic transits},} \aap, 391, 369,
+  \dodoi{10.1051/0004-6361:20020802}
+
+% type= article
+\bibitem[{M. {Lacy} {et~al.}(2020){Lacy}, {Baum}, {Chandler}, {Chatterjee},
+  {Clarke}, {Deustua}, {English}, {Farnes}, {Gaensler}, {Gugliucci},
+  {Hallinan}, {Kent}, {Kimball}, {Law}, {Lazio}, {Marvil}, {Mao}, {Medlin},
+  {Mooley}, {Murphy}, {Myers}, {Osten}, {Richards}, {Rosolowsky}, {Rudnick},
+  {Schinzel}, {Sivakoff}, {Sjouwerman}, {Taylor}, {White}, {Wrobel},
+  {et~al.}}]{2020PASP..132c5001L}
+{Lacy}, M., {Baum}, S.~A., {Chandler}, C.~J., {et~al.} 2020,
+  \bibinfo{title}{{The Karl G. Jansky Very Large Array Sky Survey (VLASS).
+  Science Case and Survey Design},} \pasp, 132, 035001,
+  \dodoi{10.1088/1538-3873/ab63eb}
+
+% type= article
+\bibitem[{L. {Lindegren} {et~al.}(2021){Lindegren}, {Bastian}, {Biermann},
+  {et~al.}}]{2021A&A...649A...4L}
+{Lindegren}, L., {Bastian}, U., {Biermann}, M., {et~al.} 2021,
+  \bibinfo{title}{{Gaia Early Data Release 3. Parallax bias versus magnitude,
+  colour, and position},} \aap, 649, A4, \dodoi{10.1051/0004-6361/202039653}
+
+% type= article
+\bibitem[{A. {Mainzer} {et~al.}(2014){Mainzer}, {Bauer}, {Cutri},
+  {et~al.}}]{2014ApJ...792...30M}
+{Mainzer}, A., {Bauer}, J., {Cutri}, R.~M., {et~al.} 2014,
+  \bibinfo{title}{{Initial Performance of the NEOWISE Reactivation Mission},}
+  \apj, 792, 30, \dodoi{10.1088/0004-637X/792/1/30}
+
+% type= article
+\bibitem[{R.~A. {Mardling} {\&} S.~J. {Aarseth}(2001){Mardling} \&
+  {Aarseth}}]{2001MNRAS.321..398M}
+{Mardling}, R.~A., \& {Aarseth}, S.~J. 2001, \bibinfo{title}{{Tidal
+  interactions in star cluster simulations},} \mnras, 321, 398,
+  \dodoi{10.1046/j.1365-8711.2001.03974.x}
+
+% type= article
+\bibitem[{F.~J. {Masci} {et~al.}(2019){Masci}, {Laher}, {Rusholme},
+  {et~al.}}]{2019PASP..131a8003M}
+{Masci}, F.~J., {Laher}, R.~R., {Rusholme}, B., {et~al.} 2019,
+  \bibinfo{title}{{The Zwicky Transient Facility: Data Processing, Products,
+  and Archive},} \pasp, 131, 018003, \dodoi{10.1088/1538-3873/aae8ac}
+
+% type= article
+\bibitem[{D.~M. {Palmer}(2009){Palmer}}]{2009ApJ...695..496P}
+{Palmer}, D.~M. 2009, \bibinfo{title}{{A Fast Chi-Squared Technique for Period
+  Search of Irregularly Sampled Data},} \apj, 695, 496,
+  \dodoi{10.1088/0004-637X/695/1/496}
+
+% type= article
+\bibitem[{H. {Rein} {\&} S.-F. {Liu}(2012){Rein} \&
+  {Liu}}]{2012A&A...537A.128R}
+{Rein}, H., \& {Liu}, S.-F. 2012, \bibinfo{title}{{REBOUND: an open-source
+  multi-purpose N-body code for collisional dynamics},} \aap, 537, A128,
+  \dodoi{10.1051/0004-6361/201118085}
+
+% type= article
+\bibitem[{H. {Rein} {\&} D.~S. {Spiegel}(2015){Rein} \&
+  {Spiegel}}]{2015MNRAS.446.1424R}
+{Rein}, H., \& {Spiegel}, D.~S. 2015, \bibinfo{title}{{IAS15: a fast, adaptive,
+  high-order integrator for gravitational dynamics, accurate to machine
+  precision over a billion orbits},} \mnras, 446, 1424,
+  \dodoi{10.1093/mnras/stu2164}
+
+% type= article
+\bibitem[{G.~R. {Ricker} {et~al.}(2015){Ricker}, {Winn}, {Vanderspek},
+  {et~al.}}]{2015JATIS...1a4003R}
+{Ricker}, G.~R., {Winn}, J.~N., {Vanderspek}, R., {et~al.} 2015,
+  \bibinfo{title}{{Transiting Exoplanet Survey Satellite (TESS)},} Journal of
+  Astronomical Telescopes, Instruments, and Systems, 1, 014003,
+  \dodoi{10.1117/1.JATIS.1.1.014003}
+
+% type= misc
+\bibitem[{K. {Rutkowski} {\&} R. {Poleski}(2026){Rutkowski} \&
+  {Poleski}}]{2026arXiv261120300R}
+{Rutkowski}, K., \& {Poleski}, R. 2026, {Faster $\chi^2$ periodogram:
+  Accelerating linear algebra with fast Toeplitz solvers},, arXiv:2611.20300
+  \dodoi{10.48550/arXiv.2611.20300}
+
+% type= article
+\bibitem[{A.
+  {Schwarzenberg-Czerny}(1996){Schwarzenberg-Czerny}}]{1996ApJ...460L.107S}
+{Schwarzenberg-Czerny}, A. 1996, \bibinfo{title}{{Fast and Statistically
+  Optimal Period Search in Uneven Sampled Observations},} \apjl, 460, L107,
+  \dodoi{10.1086/309985}
+
+% type= unpublished
+\bibitem[{B.~J. {Shappee} {et~al.}(2026){Shappee}, {Kochanek}, {Stanek},
+  {et~al.}}]{Shappee2026SkyPatrolV3}
+{Shappee}, B.~J., {Kochanek}, C.~S., {Stanek}, K.~Z., {et~al.} 2026,
+  \bibinfo{title}{{ASAS-SN Sky Patrol V1.5 and V3: Recalibrated On-Demand
+  Photometry and 100+ Million Static Light-Curves for Stars and Solar System
+  Objects},}
+
+% type= article
+\bibitem[{B.~J. {Shappee} {et~al.}(2014){Shappee}, {Prieto}, {Grupe},
+  {Kochanek}, {Stanek}, {et~al.}}]{2014ApJ...788...48S}
+{Shappee}, B.~J., {Prieto}, J.~L., {Grupe}, D., {et~al.} 2014,
+  \bibinfo{title}{{The Man behind the Curtain: X-Rays Drive the UV through NIR
+  Variability in the 2013 Active Galactic Nucleus Outburst in NGC 2617},} \apj,
+  788, 48, \dodoi{10.1088/0004-637X/788/1/48}
+
+% type= article
+\bibitem[{L. {Shingles} {et~al.}(2021){Shingles}, {Smith}, {Young}, {Smartt},
+  {Tonry}, {Denneau}, {Heinze}, {Weiland}, {Flewelling}, {Stalder},
+  {Clocchiatti}, {F\"orster}, {Pignata}, {Rest}, {Anderson}, {Stubbs}, \&
+  {Erasmus}}]{2021TNSAN...7....1S}
+{Shingles}, L., {Smith}, K.~W., {Young}, D.~R., {et~al.} 2021,
+  \bibinfo{title}{{Release of the ATLAS Forced Photometry server for public
+  use},} Transient Name Server AstroNote, 7, 1
+
+% type= article
+\bibitem[{M.~F. {Skrutskie} {et~al.}(2006){Skrutskie}, {Cutri}, {Stiening},
+  {et~al.}}]{2006AJ....131.1163S}
+{Skrutskie}, M.~F., {Cutri}, R.~M., {Stiening}, R., {et~al.} 2006,
+  \bibinfo{title}{{The Two Micron All Sky Survey (2MASS)},} \aj, 131, 1163,
+  \dodoi{10.1086/498708}
+
+% type= article
+\bibitem[{K.~W. {Smith} {et~al.}(2020){Smith}, {Smartt}, {Young}, {Tonry},
+  {Denneau}, {Flewelling}, {Heinze}, {Weiland}, {Stalder}, {Rest}, {Stubbs},
+  {Anderson}, {Chen}, {Clark}, {Do}, {F\"orster}, {Fulton}, {Gillanders},
+  {McBrien}, {O'Neill}, {Srivastav}, \& {Wright}}]{2020PASP..132h5002S}
+{Smith}, K.~W., {Smartt}, S.~J., {Young}, D.~R., {et~al.} 2020,
+  \bibinfo{title}{{Design and Operation of the ATLAS Transient Science
+  Server},} \pasp, 132, 085002, \dodoi{10.1088/1538-3873/ab936e}
+
+% type= article
+\bibitem[{S. {S{\"o}derhjelm}(1975){S{\"o}derhjelm}}]{1975A&A....42..229S}
+{S{\"o}derhjelm}, S. 1975, \bibinfo{title}{{The three-body problem and
+  eclipsing binaries. Application to Algol and lambda Tauri},} \aap, 42, 229
+
+% type= article
+\bibitem[{T.~E. {Sterne}(1939){Sterne}}]{1939MNRAS..99..451S}
+{Sterne}, T.~E. 1939, \bibinfo{title}{{Apsidal motion in binary stars},}
+  \mnras, 99, 451, \dodoi{10.1093/mnras/99.5.451}
+
+% type= article
+\bibitem[{S. {Tang} {et~al.}(2013){Tang}, {Grindlay}, {Los}, \&
+  {Servillat}}]{2013PASP..125..857T}
+{Tang}, S., {Grindlay}, J., {Los}, E., \& {Servillat}, M. 2013,
+  \bibinfo{title}{{Improved Photometry for the DASCH Pipeline},} \pasp, 125,
+  857, \dodoi{10.1086/671760}
+
+% type= article
+\bibitem[{J.~L. {Tonry} {et~al.}(2018){Tonry}, {Denneau}, {Heinze}, {Stalder},
+  {Smith}, {Smartt}, {Stubbs}, {Weiland}, \& {Rest}}]{2018PASP..130f4505T}
+{Tonry}, J.~L., {Denneau}, L., {Heinze}, A.~N., {et~al.} 2018,
+  \bibinfo{title}{{ATLAS: A High-cadence All-sky Survey System},} \pasp, 130,
+  064505, \dodoi{10.1088/1538-3873/aabadf}
+
+% type= article
+\bibitem[{E.~L. {Wright} {et~al.}(2010){Wright}, {Eisenhardt}, {Mainzer},
+  {et~al.}}]{2010AJ....140.1868W}
+{Wright}, E.~L., {Eisenhardt}, P. R.~M., {Mainzer}, A.~K., {et~al.} 2010,
+  \bibinfo{title}{{The Wide-field Infrared Survey Explorer (WISE): Mission
+  Description and Initial On-orbit Performance},} \aj, 140, 1868,
+  \dodoi{10.1088/0004-6256/140/6/1868}
+
+\end{thebibliography}
