@@ -2,7 +2,7 @@
 id: at-2010mg-outbursts-harvard
 name: "AT 2010mg, a faint white dwarf with an outburst in December 1936 on Harvard plates, and four less certain ones from 1899 to 1980"
 short_description: "A star 700 light years away flared to 800 times its usual light in 1936, and perhaps in four other years"
-claim: "Harvard plates show the known variable AT 2010mg, normally about magnitude 18.2, in outburst on 8-19 December 1936, reaching 10.9, on 15 plates from five cameras. Outbursts on 14-15 August 1907 (11.5) and 10 January 1980 (12.6) are likely, on two plates each. Outbursts on 30 March 1899 (11.2) and 5 March 1945 (12.2) are possible, on one plate each. We found no earlier report of any of them in the sources listed."
+claim: "Harvard plates show the known variable AT 2010mg, normally about magnitude 18.2, in outburst on 8-19 December 1936, reaching 10.9, on 16 plates from six cameras. Outbursts on 14-15 August 1907 (11.5) and 10 January 1980 (12.6) are likely, on two plates each. Outbursts on 30 March 1899 (11.2) and 5 March 1945 (12.2) are possible, on one plate each. We found no earlier report of any of them in the sources listed."
 claim_type: precovery
 kind: variable-star
 uat:
@@ -48,7 +48,7 @@ summary_rows:
     dim: "two plates; not seen on 27 September (limit 12.5)"
   - label: "1936"
     value: "10.9 on 8 December, fading to 13.2 on 19 December"
-    dim: "15 plates, five cameras; not seen on 6 December (limit 13.3) or 5 January 1937 (limit 15.7)"
+    dim: "16 plates, six cameras; not seen on 6 December (limit 13.3) or 5 January 1937 (limit 15.7)"
   - label: "1945 (possible)"
     value: "12.2 on 5 March"
     dim: "one plate; not seen on 17 February (limit 14.4)"
@@ -62,7 +62,7 @@ reproduce:
   command: "python3 findings/code/at-2010mg-outbursts-harvard/measure.py"
   files:
     - path: findings/code/at-2010mg-outbursts-harvard/plates.csv
-      label: "36 plates: 16 with a magnitude, 5 judged by eye, 14 that do not show the star, and 1 unclear"
+      label: "37 plates: 16 with a magnitude, 6 judged by eye, 14 that do not show the star, and 1 unclear"
     - path: findings/code/at-2010mg-outbursts-harvard/measure.py
       label: "Checks every magnitude in the table against the public DASCH service"
     - path: findings/code/at-2010mg-outbursts-harvard/gaia_line.py
@@ -120,11 +120,11 @@ We searched DASCH DR7 light curves of 1,141 catalogued dwarf novae and looked at
 |---|---|---|
 | 30 March 1899 (possible) | 1 | 11.2 |
 | 14-15 August 1907 (likely) | 2 | 11.5, then 11.9 |
-| 8-19 December 1936 | 15, from five cameras | 10.9, fading to 13.2 |
+| 8-19 December 1936 | 16, from six cameras | 10.9, fading to 13.2 |
 | 5 March 1945 (possible) | 1 | 12.2 |
 | 10 January 1980 (likely) | 2 | 12.6 and 12.7 |
 
-Five of the 15 plates from 1936 have no automatic measurement, and we judged them by eye. We do not count an automatic reading of 13.2 on 23 December 1936, because the image shows nothing clear. ZTF shows no outburst between June 2018 and October 2025, with gaps of up to about five months.
+We judged six of the 16 plates from 1936 by eye. Four of them have no automatic reading near the star. The other two have one (12.2 and 12.3), but placed 31 and 22 arcseconds away. We do not count an automatic reading of 13.2 on 23 December 1936, because the image shows nothing clear. ZTF shows no outburst between June 2018 and October 2025, with gaps of up to about five months.
 
 Gaia DR4's low-resolution spectra show an emission line at about 656 nm, as in six hydrogen-rich cataclysmic variables we compared. They show no clear sign of helium's lines at 668 and 706 nm, which the helium binary GP Com shows. Ionised helium also has a line at 656 nm, but its stronger line at 469 nm is not seen.
 
@@ -132,3 +132,6 @@ Gaia DR4's low-resolution spectra show an emission line at about 656 nm, as in s
 The line is most likely hydrogen, which would suggest an ordinary dwarf nova rather than a rare helium pair (AM CVn star), though these spectra are too coarse to be sure. A period of 26 minutes is too short for the orbit of an ordinary hydrogen-rich pair. It might be the spin of the white dwarf, but we did not recover it in the public ZTF data. A proper spectrum would settle the question.
 
 The magnitudes and limits come from an automatic pipeline, and several carry its quality warnings. An earlier report on the VSNET mailing list, which could not be opened, cannot be ruled out.
+
+## Corrections
+- 2027-01-01: a sixteenth plate of December 1936 shows the star (mc28665, from a camera not counted before). Two of the plates we said had no automatic measurement do have one, placed some way from the star.

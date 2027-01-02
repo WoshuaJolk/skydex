@@ -2,7 +2,7 @@
 id: v493-gem-outbursts-harvard
 name: "V493 Gem, a helium binary (AM CVn star), in outburst on Harvard plates in 1948, 1979 and 1987, with less certain outbursts back to 1886"
 short_description: "A rare pair of stars trading helium flared in 1948, 1979 and 1987, and probably at other times since 1927"
-claim: "Harvard plates show the known helium binary V493 Gem (ASASSN-14mv), normally about magnitude 18, in outburst on 13 February 1948, 1 March 1979 and 19-20 February 1987, on two plates each time, at blue magnitudes of about 11.9 to 13.4. Outbursts on 19 December 1927, 16 January 1931, 21 November and 14 December 1947, 30 November 1948, 29 December 1978 and 12 April 1983 are likely, on one plate each, as is a fainter one on 5 March 1942, on two plates. One on 9 February 1886 is possible. We found no earlier report of any of them in the sources listed."
+claim: "Harvard plates show the known helium binary V493 Gem (ASASSN-14mv), normally about magnitude 18, in outburst on 13 February 1948, 1 March 1979 and 19-20 February 1987, on two plates each time, at blue magnitudes of about 11.9 to 13.4. Outbursts on 19 December 1927, 16 January 1931, 21 November and 14 December 1947, 30 November 1948, 29 December 1978 and 12 April 1983 are likely, on one plate each, as is a fainter one on 5 March 1942, on two plates. Outbursts on 9 February 1886 and 19 March 1920 are possible, on one plate each. We found no earlier report of any of them in the sources listed."
 claim_type: precovery
 kind: variable-star
 uat:
@@ -59,8 +59,8 @@ summary_rows:
     value: "1942 (14.2 and 13.6 on 5 March)"
     dim: "two plates, one just inside our brightness cut"
   - label: "possible"
-    value: "1886 (DASCH gives 11.3 on 9 February)"
-    dim: "one plate, judged by eye"
+    value: "1886 (DASCH gives 11.3 on 9 February), 1920 (DASCH gives 11.6 on 19 March)"
+    dim: "one plate each, judged by eye"
   - label: "distance"
     value: "about 250 pc"
     dim: "Gaia DR3 parallax 4.06 +/- 0.10 mas, no zero-point correction"
@@ -68,7 +68,7 @@ reproduce:
   command: "python3 findings/code/v493-gem-outbursts-harvard/measure.py"
   files:
     - path: findings/code/v493-gem-outbursts-harvard/plates.csv
-      label: "45 plates: 19 with the star bright, 5 with it faint, and 21 that do not show it"
+      label: "46 plates: 20 with the star bright, 5 with it faint, and 21 that do not show it"
     - path: findings/code/v493-gem-outbursts-harvard/measure.py
       label: "Fetches each of those plate images from the public DASCH service and measures the star again"
     - path: findings/code/v493-gem-outbursts-harvard/stars.csv
@@ -96,7 +96,7 @@ known_check:
     - "Skydex, by name and position"
     - "four public GitHub lists of finds on Harvard plates"
     - "web search"
-  result: "A known AM CVn star (type UG/IBWD, maximum 11.7). Outbursts found in these sources: March 1938, March 1991, January 2011, December 2014 and August 2020. None mentions 1886, 1927, 1931, 1942, 1947-48, 1978-79, 1983 or 1987. The VSNET mailing list and AAVSO's observations were not searched, and papers behind logins were not read."
+  result: "A known AM CVn star (type UG/IBWD, maximum 11.7). Outbursts found in these sources: March 1938, March 1991, January 2011, December 2014 and August 2020. None mentions 1886, 1920, 1927, 1931, 1942, 1947-48, 1978-79, 1983 or 1987. The VSNET mailing list and AAVSO's observations were not searched, and papers behind logins were not read."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -121,7 +121,7 @@ viewer_data:
 ---
 
 ## Plain-language summary
-V493 Gem is a rare pair of stars, about 800 light years away, in which helium flows onto a white dwarf from a small companion. Every so often the gas flares up. Flares were known from 1938, 1991, 2011, 2014 and 2020. Old photographs taken at Harvard show three more, in 1948, 1979 and 1987, when the star became, at its brightest, roughly a hundred times brighter than usual or more. They probably show others, the earliest in 1927, and perhaps one in 1886.
+V493 Gem is a rare pair of stars, about 800 light years away, in which helium flows onto a white dwarf from a small companion. Every so often the gas flares up. Flares were known from 1938, 1991, 2011, 2014 and 2020. Old photographs taken at Harvard show three more, in 1948, 1979 and 1987, when the star became, at its brightest, roughly a hundred times brighter than usual or more. They probably show others, the earliest in 1927, and perhaps one each in 1886 and 1920.
 
 ## Introduction
 ASAS-SN discovered V493 Gem (ASASSN-14mv) in outburst in December 2014. It is an AM CVn star: a white dwarf taking helium from a small companion, with a superhump period of about 41 minutes (Green et al. 2020). Denisenko et al. (2014) found earlier outbursts in 1938, 1991 and 2011, and called 1938 "probably the oldest". We looked for others on a century of Harvard plates.
@@ -131,12 +131,13 @@ DASCH's automatic readings miss this star on several of the sharpest plates, so 
 
 One rule applied to every plate. The star counts as bright if it stands five times above the noise, its darkest point lies within about 6 arcseconds of its place, and it is of magnitude 14.3 or brighter and not at the faint end of that plate's scale. Eighteen plates pass.
 
-We put 58 test places through the same rule on the same plates. Forty were empty sky and gave 5 false readings in all. Eighteen lay 47 arcseconds from a star of about magnitude 13, as V493 Gem does, and gave 3. So about 0.14 false readings are expected at one place in the whole search, and no place had two within two years. We call an outburst clear when two plates on the same or the next date pass the rule, and likely when one does. We call 5 March 1942 only likely, because one of its two readings is just inside our brightness cut. We call 1886 possible, because that plate could not be measured with our rule.
+We put 58 test places through the same rule on the same plates. Forty were empty sky and gave 5 false readings in all. Eighteen lay 47 arcseconds from a star of about magnitude 13, as V493 Gem does, and gave 3. So about 0.14 false readings are expected at one place in the whole search, and no place had two within two years. We call an outburst clear when two plates on the same or the next date pass the rule, and likely when one does. We call 5 March 1942 only likely, because one of its two readings is just inside our brightness cut. We call 1886 and 1920 possible, because those plates could not be measured with our rule.
 
 ## Results
 | Outburst | Bright plates | Blue magnitude (approximate) |
 |---|---|---|
 | 9 February 1886 (possible) | 1 | 11.3 (DASCH) |
+| 19 March 1920 (possible) | 1 | 11.6 (DASCH) |
 | 19 December 1927 (likely) | 1 | 13.2 |
 | 16 January 1931 (likely) | 1 | 12.7 |
 | 20-23 March 1938 (known) | 3 | 12.5, 12.6, then about 11.6, the bright end of our scale |
@@ -155,8 +156,11 @@ In the winter of 1947-48, five deep plates show a faint star at the right place:
 ## Discussion
 After the 2014 outburst, ten rebrightenings followed (Green et al. 2020). The repeated bright readings of 1947-48, with a fainter glow between them, recall that behaviour. The plates are too few to prove it.
 
-The image on the 1886 plate looks like those of nearby stars of magnitude 11.5, with the same smeared shape.
+The image on the 1886 plate looks like those of nearby stars of magnitude 11.5, with the same smeared shape. The image on the 1920 plate is stretched the same way as that of a neighbouring star of magnitude 11.5.
 
 Stars of magnitude 13.4 and 16.2 stand 47 and 14 arcseconds away, and fainter ones are closer. The second may add light to the faint readings. Plate depths are approximate: about four in five comparison stars are still seen at the depth given. The usual magnitude of 18 is in visual light, so the rise in brightness is approximate too.
 
-The star lies near the path most asteroids follow. We checked every new date. SkyBoT lists no known asteroid brighter than magnitude 18 within 12 arcminutes from 1927 on. It does not reach 1886, so we took asteroids with absolute magnitude below 12.5, picked out 18 candidates, and placed them with JPL Horizons. The nearest was 4.9 degrees away.
+The star lies near the path most asteroids follow. We checked every new date. SkyBoT lists no known asteroid brighter than magnitude 18 within 12 arcminutes from 1920 on. It does not reach 1886, so we used JPL Horizons to place 346 asteroids that could have been bright enough. The nearest, 317 Roxane, was about 1 degree away, but at about magnitude 13.4 it was much fainter than the image. The nearest one as bright as the image was 6.6 degrees away.
+
+## Corrections
+- 2027-01-01: the asteroid check for 1886 missed 317 Roxane, which was nearer than we said but too faint to matter. Added a possible outburst on 19 March 1920.

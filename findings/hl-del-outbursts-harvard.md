@@ -1,8 +1,8 @@
 ---
 id: hl-del-outbursts-harvard
 name: "HL Delphini, an eclipsing star in the catalogues, with outbursts in 1926, 1951, 1952 and 1977-78"
-short_description: "A star listed as merely dimming flared at least four times on old photographs, reaching about 100 times its usual light"
-claim: "Harvard plates show HL Del, catalogued as an eclipsing star of magnitude 16 to fainter than 17, several magnitudes brighter in 1926, 1951, 1952 and 1977-78, and probably in 1913. It reached about blue magnitude 10.5 in July 1951, and Palomar plates of 7 July 1951 show that outburst independently. We found no earlier report of any of them; one key 1973 reference was not read. This supports Gaia DR4's automatic classification of the star as a cataclysmic variable, here a candidate with rare, long outbursts."
+short_description: "A star listed as merely dimming flared at least four times on old photographs, to more than 100 times its usual light"
+claim: "Harvard plates show HL Del, catalogued as an eclipsing star of magnitude 16 to fainter than 17, several magnitudes brighter in 1926, 1951, 1952 and 1977-78, and probably in 1913. It reached about blue magnitude 10.5 in July 1951, and Palomar plates of 7 July 1951 show that outburst independently. We found no earlier report of any of them; one key 1973 reference was not read. Gaia has automatically classified the star as a cataclysmic variable since 2022 (DR3). These outbursts support that, and make it a candidate with rare, long outbursts."
 claim_type: new candidate
 kind: variable-star
 uat:
@@ -68,7 +68,7 @@ reproduce:
 credit:
   observed_by: "Harvard College Observatory (plates), digitised by DASCH; Palomar Observatory Sky Survey"
   measured_by: "DASCH pipeline; readings collected and plate images inspected by an AI agent (Claude)"
-  found_by: "Nathan Miller, with an AI agent (Claude). The star was discovered as a variable by C. Hoffmeister (1967). Classification as cataclysmic: Gaia DR4 (ESA, DPAC)"
+  found_by: "Nathan Miller, with an AI agent (Claude). The star was discovered as a variable by C. Hoffmeister (1967). Classification as cataclysmic: Gaia DR3 (2022) and DR4 (ESA, DPAC)"
 data:
   survey: DASCH
   release: "DASCH DR7; Gaia DR4; ZTF; POSS-I"
@@ -82,7 +82,7 @@ known_check:
     - "Hoffmeister 1967, AN 290, 43 (read)"
     - "Skydex, by name and position"
     - "web search"
-  result: "Listed only as an eclipsing star, 16.0 to fainter than 17, with no outburst noted. Not read: Gessner & Meinunger 1973 (Veroeffentlichungen der Sternwarte in Sonneberg 7, no. 6), the catalogue's main source for this star. The list of papers citing it could not be opened."
+  result: "Listed in the variable star catalogues only as an eclipsing star, 16.0 to fainter than 17, with no outburst noted. Gaia DR3 (2022) had already classified it automatically as a cataclysmic variable. Not read: Gessner & Meinunger 1973 (Veroeffentlichungen der Sternwarte in Sonneberg 7, no. 6), the catalogue's main source for this star. The list of papers citing it could not be opened."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -109,7 +109,7 @@ viewer_data:
 HL Delphini is listed as a star that sometimes dims, but photographs taken at Harvard over the past century show it flaring in at least four separate years, from about 15 times to more than 100 times its usual brightness. It is probably a pair of stars in which gas falling from one onto the other flares up from time to time.
 
 ## Introduction
-Hoffmeister (1967) found HL Del on plates as a variable of magnitude 16 to 17 and called it an Algol star, from two minima. Gaia DR4 automatically classifies it as a cataclysmic variable, so we looked for outbursts on a century of photographs.
+Hoffmeister (1967) found HL Del on plates as a variable of magnitude 16 to 17 and called it an Algol star, from two minima. Gaia has automatically classified it as a cataclysmic variable since DR3 (2022), so we looked for outbursts on a century of photographs.
 
 ## Methods
 We searched DASCH DR7 light curves of stars that Gaia DR4 classifies as cataclysmic. Many readings of HL Del are filed under neighbouring catalogue stars, so we gathered every reading near its position and looked at the plate image for each one quoted, lining the images up on a brighter star 105 arcseconds away. As a control, 58 of the 60 stars of our comparison sample within 10 arcminutes showed no repeated brightening in summer 1951; the other two are HL Del's nearest neighbours, and their bright readings are HL Del's own light.
@@ -129,3 +129,6 @@ Both Palomar plates of 7 July 1951 show the star bright, and Palomar plates of 1
 Outbursts of weeks to months, years apart, resemble those of V630 Cas (orbit 2.56 days) and the smaller outbursts of V1017 Sgr, but this is a comparison, not a classification. The magnitudes come from an automatic pipeline, several carry its quality warnings, and the 1926 and 1977-78 outbursts each rest on one telescope series.
 
 The 1973 paper that the General Catalogue relies on for this star was not read, so an earlier report there cannot be ruled out. The catalogue entry based on it mentions no outburst, although the same paper is its source for HO Del, which it lists as an outbursting star. A spectrum, and an orbital period, would show what kind of star this is.
+
+## Corrections
+- 2027-01-01: Gaia had already classified the star as a cataclysmic variable in DR3 (2022), which this page did not say.
