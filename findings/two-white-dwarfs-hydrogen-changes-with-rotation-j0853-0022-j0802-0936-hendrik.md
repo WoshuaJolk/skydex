@@ -135,3 +135,7 @@ J0802: 5 spectra, correlation of hydrogen and helium -0.96
 ## What would help
 
 Spectra over one full turn with a large telescope, about six hours for J0853-0022 and ten for J0802+0936, and a measurement of the magnetic field.
+
+## Corrections
+
+- **2026-12-30:** J0853-0022: an independent check confirms the opposite change of helium at 12 sigma with a joint model of several lines, in He I 4026, 4472 and 4922 and in all three observing periods. Hydrogen is strongest 0.12 turns before the star is brightest. The lines show no magnetic splitting, which excludes a field above about 1 million gauss in a simple model.

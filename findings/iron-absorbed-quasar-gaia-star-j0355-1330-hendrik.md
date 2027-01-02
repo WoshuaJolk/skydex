@@ -79,7 +79,7 @@ known_check:
   - Milliquas (VII/290 and VII/294) and Gaia DR3 quasar candidates in VizieR
   - AllBRICQS paper text (arXiv:2508.06028)
   - web search
-  result: No earlier redshift or identification was found. NED has only the WISE source name. Gaia DR4 itself includes the source in its quasar candidate table and its celestial reference frame, so it had presumably been flagged as a possible active galaxy, but the candidate table calls it a star with quasar probability 0 and an automatic redshift of 2.79. TNS, ZTF, NEOWISE, NOIRLab and eROSITA could not be reached.
+  result: No earlier redshift or identification was found. NED has only the WISE source name. Gaia DR4 itself includes the source in its quasar candidate table and its celestial reference frame, so it had presumably been flagged as a possible active galaxy, but the candidate table calls it a star with quasar probability 0 and an automatic redshift of 2.79. TNS, ZTF, NEOWISE, NOIRLab and eROSITA could not be reached. Two published lists name it as a quasar candidate (Guo et al. 2018, J/A+A/618/A144, without a redshift, and Yang and Shen 2023, J/ApJS/264/9, with a color redshift of 1.10).
 reported_to: not yet
 viewer_data:
   plot:
@@ -193,3 +193,7 @@ Reasons for caution:
 - **Known class.** Such quasars have been known for more than two decades. Others may be as luminous or more so: SDSS J1352+4239 is estimated at log L = 48.0 after dust correction ([arXiv:2001.07347](https://arxiv.org/abs/2001.07347)), and the brightest one reported in 2025, J1356+3840, at 47.18 ([arXiv:2508.06028](https://arxiv.org/html/2508.06028)). No record is claimed.
 
 An optical and near-infrared spectrum at a resolution of about 1,000 would settle the absorption and the redshift. A sharp image (adaptive optics or space-based) would show whether a foreground galaxy is present.
+
+## Corrections
+
+- **2026-12-30:** Added two earlier lists that already name this object as a quasar candidate. Guo et al. 2018 (J/A+A/618/A144) give no redshift, Yang and Shen 2023 (J/ApJS/264/9) estimate 1.10 from colors. New are the redshift of 1.80 from H-alpha and the iron absorption, not the suspicion that it is a quasar.

@@ -36,13 +36,13 @@ identifiers:
 summary_rows:
 - label: Spin frequency
   value: 431.70097 Hz
-  dim: barycentric, orbit removed, statistical error 0.00007
+  dim: barycentric, orbit removed; realistic error 0.0002, see Corrections
 - label: Orbital period
   value: 5655.35 s
   dim: statistical error 0.09
 - label: a sin i
   value: 0.0741 light seconds
-  dim: circular orbit
+  dim: circular orbit; realistic error 0.0005
 - label: Ascending node
   value: MJD 55278.91254 TDB
   dim: 23 March 2010
@@ -271,7 +271,7 @@ known_check:
   - OpenAlex full text, by names and frequency
   - arXiv
   - Web search
-  result: SAX J1753.5-2349 is a known X-ray burster, discovered in 1996. Papers from 2010 (arXiv 1001.5410) and 2017 (arXiv 1707.02349) describe it without pulsations or a measured orbital period. No report of a 431.7 Hz signal found. SIMBAD and Astronomer's Telegram could not be checked.
+  result: SAX J1753.5-2349 is a known X-ray burster, discovered in 1996. Papers from 2010 (arXiv 1001.5410) and 2017 (arXiv 1707.02349) describe it without pulsations or a measured orbital period. No report of a 431.7 Hz signal found. Astronomer's Telegram 1799 (RXTE, 2008) saw no obvious evidence of pulsations, and 2540 (Chandra, April 2010) detected none. SIMBAD could not be checked.
 reported_to: not yet
 ---
 
@@ -312,3 +312,9 @@ The RXTE orbit takes 5642 s, only 0.2 percent less than the pulsar's orbit. This
 
 ## What would help now
 An observation with NICER or another fast X-ray telescope during the next outburst could confirm the source and cover the missing part of the orbit.
+
+## Corrections
+
+- **2026-12-30:** Ricardo Pinho published an independent recalculation of four pulsars from the same public raw data (Zenodo, doi 10.5281/zenodo.25773559). Its report confirms this pulse at 431.70077 Hz. Significance there: 21.55 sigma; it calls the source "probable pending imaging confirmation". It uses the same data, so it is not a detection with another telescope.
+- **2026-12-30:** We measured the signal again with separate code. It holds, with 431.7008 Hz and an orbit size of 0.0738 light seconds. Phase noise makes the first errors too small; 0.0002 Hz and 0.0005 light seconds are realistic.
+- **2026-12-30:** Two earlier searches added. RXTE in October 2008 showed no "obvious evidence of pulsations" (Astronomer's Telegram 1799), and Chandra detected none in April 2010 (Astronomer's Telegram 2540). Neither gives a limit. With artificial pulses we estimate that the Chandra observation (ObsID 11076, 562 photons) only excludes amplitudes above about 20 percent, so it does not contradict the RXTE signal. In favor of the identification, INTEGRAL saw a burst from SAX J1753.5-2349 on 24 March 2010 (Astronomer's Telegram 2505).

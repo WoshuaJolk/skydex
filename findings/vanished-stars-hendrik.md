@@ -3,7 +3,7 @@ id: vanished-stars-hendrik
 name: 'Seven stars that vanished or faded by 3 mag or more (lead: a yellow supergiant in NGC 1637)'
 batch_count: 7
 short_description: A giant star in NGC 1637 that disappeared, plus six Milky Way stars that faded away, one of which came back
-claim: 'Candidates from comparisons of archival images. Lead: a yellow supergiant candidate in NGC 1637 (RA 70.37316, Dec -2.86060), seen in 1994 and from February 2001 to September 2002 at V about 23 AB, was gone by February 2010 and in 2024 only a faint source with about 10% of the earlier luminosity is left (at most about 25% if cool dust is included). Five Milky Way stars faded by about 3 to 5.6 mag in Ks between 1999/2010 and 2015-2022, and a sixth, near the cloud G0.253+0.016, stayed at least 3 mag fainter from 2010 to 2016 and was back to Ks 12.1 in 2022. No supernova was seen at any of them. A failed supernova is possible for the lead but not shown; dust is the likelier cause for the Milky Way stars. TNS was not checked.'
+claim: 'Candidates from comparisons of archival images. Lead: a yellow supergiant candidate in NGC 1637 (RA 70.37316, Dec -2.86060), seen in 1994 and from February 2001 to September 2002 at V about 23 AB, was gone by February 2010 and in 2024 only a faint source with about 10% of the earlier luminosity is left (at most about 40% if dust of 100 to 400 K is included). Five Milky Way stars faded by about 3 to 5.6 mag in Ks between 1999/2010 and 2015-2022, and a sixth, near the cloud G0.253+0.016, stayed at least 3 mag fainter from 2010 to 2016 and was back to Ks 12.1 in 2022. No supernova was seen at any of them. A failed supernova is possible for the lead but not shown; dust is the likelier cause for the Milky Way stars.'
 claim_type: new discovery
 status: candidate
 kind: vanished-or-obscured-stars
@@ -43,7 +43,7 @@ summary_rows:
   dim: last seen V 23.5 (13 Sep 2002) and J 22.2 (19 Dec 2004); absent 10 Feb 2010 (V > 24.25)
 - label: 'lead: luminosity'
   value: about 1.0-1.3e5 Lsun before, 1.0-1.3e4 now
-  dim: at 11.7 Mpc; up to ~25% of the old value if cool dust below the F2100W limit is allowed
+  dim: at 11.7 Mpc; up to about 40% of the old value if dust of 100 to 400 K below the F2100W limit is allowed; dust below 80 K is not limited
 - label: 263.65298 -32.73967
   value: Ks 14.03 (2010) to > 17.7 (2018, 2022)
   dim: steady fade 2010-2014; also gone in J and H
@@ -63,7 +63,7 @@ summary_rows:
   value: K 12.2 (2000), ~16.5-17 (2010-2016), 12.09 (2022)
   dim: returned; beside the cloud G0.253+0.016 ("Brick")
 - label: not done
-  value: TNS not checked; no spectra
+  value: no spectra
   dim: ''
 viewer_data:
   export_pill: '7 vanished or faded stars · lead: NGC 1637 supergiant'
@@ -380,7 +380,7 @@ known_check:
   - NED (all seven)
   - VSX, VIVACE, SPICY, OGLE and Gaia alerts (Milky Way stars)
   - Lucas et al. 2024, Guo et al. 2024 and Contreras Pena et al. 2017/2024 lists
-  result: None of the seven events was found. For the NGC 1637 star the nearest NED source is the X-ray source 2CXO J044129.3-025139 at 2.5 arcsec. SIMBAD lists [FPF2021] 78 8 1 about 3 arcsec from the star at 266.55500 -28.71385, without a report of the dimming. In NGC 1637, SN 1999em (37 arcsec) and SN 2025pht (about 19 arcsec) are different objects. Similar but separate dimming stars near the Galactic Centre are on Skydex (two-galactic-centre-stars-dimmed-and-returning). TNS refused access (403) and was not checked.
+  result: None of the seven events was found. For the NGC 1637 star the nearest NED source is the X-ray source 2CXO J044129.3-025139 at 2.5 arcsec. SIMBAD lists [FPF2021] 78 8 1 about 3 arcsec from the star at 266.55500 -28.71385, without a report of the dimming. In NGC 1637, SN 1999em (37 arcsec) and SN 2025pht (about 19 arcsec) are different objects. Similar but separate dimming stars near the Galactic Centre are on Skydex (two-galactic-centre-stars-dimmed-and-returning). TNS was checked on 2026-12-30 through its public daily copy; only SN 2025pht is listed nearby, 20 arcsec away. For the star in NGC 253, a detailed study by Varun Mathur (Zenodo 25774646, December 2026) confirms that it vanished and notes earlier catalog entries of the star.
 reported_to: not yet
 ---
 
@@ -403,19 +403,19 @@ reported_to: not yet
 | VIRAC2 13509592007932 | 266.55500 -28.71385 | K 12.2 (2000), 12.93 (2006), Ks 12.09 (2022.4) | Ks 17.10 ± 0.17 (2015.6) |
 
 - NGC 1637 magnitudes are AB, all others Vega.
-- **NGC 1637, late infrared (JWST 2024):** F444W 23.51, F770W 22.7 ± 0.3, F2100W > 22.0 AB. Fluxes are good to about 30%.
+- **NGC 1637, late infrared (JWST 2024):** F444W 23.51, F770W 22.7 ± 0.3, F2100W > 21.1 AB. Fluxes are good to about 30%.
 - **Vela star:** NEOWISE W1 went from 12.3 (2010) to 15.1 (early 2016) and 11.1 (2022). It is recovering in the mid-infrared.
 - **Star at 266.555:** H-Ks fell from 4.05 (2018) to about 3.4 (H from 2021, Ks from 2022), so it became bluer as it returned. JWST/NIRCam detects it in August and September 2022 in six filters.
 
 ## Inferred
-- **NGC 1637 star.** For A_V 0.1-0.5 and 11.7 Mpc, the 2001 colours give 5000-5500 K and 1.0-1.3e5 Lsun. The remaining source emits 1.0-1.3e4 Lsun between 0.55 and 7.7 µm, which is 8-13% of that. Cool dust allowed by the F2100W limit raises this to at most about 25%; still colder dust is not limited. Published ratios for the failed-supernova candidates N6946-BH1 and M31-2014-DS1 are similar (about 7-25%).
+- **NGC 1637 star.** For A_V 0.1-0.5 and 11.7 Mpc, the 2001 colours give 5000-5500 K and 1.0-1.3e5 Lsun. The remaining source emits 1.0-1.3e4 Lsun between 0.55 and 7.7 µm, which is 8-13% of that. Cool dust allowed by the F2100W limit raises this to at most about 40%; still colder dust is not limited. Published ratios for the failed-supernova candidates N6946-BH1 and M31-2014-DS1 are similar (about 7-25%).
 - **What it could be.** A collapse without a supernova, a merger hidden by dust, or a surviving star behind dust all fit. None is proven.
 - **Milky Way stars.** The fades resemble the "dipping giants" of Lucas et al. (2024). VIRAC2 13890488010919 has the colours of a reddened red giant, but would be 4-6 mag less luminous than those giants. Obscuration by dust is the simplest reading for all six and is not proven.
 
 ## Confidence
 Judgment calls, not computed probabilities.
 - **The brightness changes are real:** high for all seven.
-- **Not reported before:** medium, because TNS was not checked.
+- **Not reported before:** medium to high.
 - **A failed supernova in NGC 1637:** open.
 
 ## Left out
@@ -426,11 +426,16 @@ Judgment calls, not computed probabilities.
 - **NGC 1637:** no usable image from 2005 to 2009 was found, so an outburst then would have been missed. Longer-wavelength JWST imaging would test for cold dust.
 - **Milky Way stars:** sharp 3-5 µm images would show whether the stars still shine behind dust. The star at 205.319 has no measurement before 2010, so the tail of a missed nova is possible.
 - **Star at 266.555:** nothing covers 2007-2009, so the start of the dimming is only known to lie between 2006 and 2010. Whether the dust belongs to the star or to the cloud is open.
-- Spectra are missing for all seven, and TNS still has to be checked.
+- Spectra are missing for all seven.
 
 ## Reproduce
 - `python3 findings/code/vanished-stars-hendrik/analyze.py` prints the brightest and faintest value and the deepest limit per star and band from `photometry.csv`.
 - `pipeline/` holds the measurement scripts as provenance.
 
 ## Corrections
-- None yet.
+
+- **2026-12-30:** An independent check of 36 single Hubble images of 2001 confirms the star in NGC 1637 and its loss: in 2024, 5% (V) and 7% (I) of the light remain, while 22 comparison stars are still at 91 to 121%.
+- **2026-12-30:** The limit on hidden dust was too strict. It is now about 40% of the old luminosity for dust of 100 to 400 K instead of 25%, and the F2100W limit is 21.1 instead of 22.0 AB. Dust below 80 K is not limited.
+- **2026-12-30:** JWST shows a red source 0.015 arcsec from the old place (chance about 0.04%). It is very likely what remains of the star or a direct neighbor, so a living star behind cold dust stays possible.
+- **2026-12-30:** TNS checked; no transient at this place.
+- **2026-12-30:** Added for the star in NGC 253 (HSC 73317313): Varun Mathur (Zenodo 25774646, 30 December 2026) confirms that it vanished and notes that the star is listed in earlier catalogs (Williams and Bonanos 2016; Maravelias et al. 2026). That study measures 2.6 +- 0.7 times more light in 2003 than in 2006 and gives an earlier, missed outburst more weight than a collapse to a black hole.

@@ -88,6 +88,7 @@ The search looked at individual SDSS-V exposures for stars that change between v
 ## Discussion
 
 - **One line only.** Lithium rests on a single line. Another absorber at the same place can't be excluded.
+- **Not split hydrogen.** A field of about 7 million gauss moves one part of H alpha to 6710 Angstrom, but also an equal part to about 6415. On the two strong nights that place shows -0.8 +- 0.8 Angstrom, where about 11 would be expected.
 - **Uneven surface.** Spots of other metals held by magnetic fields are known on a few white dwarfs. We found no case with lithium. A magnetic field is not shown here.
 - **No period yet.** Ten nights are too few to find the rotation, and ZTF and Gaia show no clear rhythm.
 - **One survey.** All spectra come from SDSS-V. A series over one or two nights with a large telescope would settle it.

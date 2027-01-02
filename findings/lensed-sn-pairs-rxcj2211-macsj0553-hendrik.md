@@ -1,9 +1,9 @@
 ---
 id: lensed-sn-pairs-rxcj2211-macsj0553-hendrik
-name: Two probable lensed supernova pairs (RXC J2211, MACS J0553)
+name: One probable and one possible lensed supernova pair (RXC J2211, MACS J0553)
 batch_count: 2
 short_description: Two distant galaxies, each doubled by a galaxy cluster, each with a fading red point in both images
-claim: 'Candidates: two pairs of faded red point sources in public JWST NIRCam images of galaxy clusters, each probably one supernova seen twice through gravitational lensing. In RXC J2211.7-0350 the two points are already reported to TNS as AT 2024aihk and AT 2024aihj; only the proposed link between them is new. In MACS J0553.4-3342 we found no earlier report of the two points. No spectra; types and redshifts are not confirmed.'
+claim: 'Candidates: two pairs of faded red point sources in public JWST NIRCam images of galaxy clusters, probably (RXC J2211) and possibly (MACS J0553) one supernova seen twice through gravitational lensing. In RXC J2211.7-0350 the two points are already reported to TNS as AT 2024aihk and AT 2024aihj; only the proposed link between them is new. In MACS J0553.4-3342 we found no earlier report of the two points. No spectra; types and redshifts are not confirmed.'
 claim_type: new discovery
 status: candidate
 kind: lensed-supernova-candidates
@@ -140,7 +140,7 @@ reported_to: not yet
 - Two red point sources lie 1.9 arcsec apart in one lensed arc (system 14 in the SLICE table, arXiv:2503.17498). Both were bright on 2024-10-31 and gone on 2025-12-29.
 - They are the only point sources in the difference image of the surrounding 8 x 8 arcsec (71 and 22 sigma in F322W2).
 - Their colours are similar: F150W2/F322W2 = 0.22 (A) and 0.29 (B).
-- The two end knots of the arc have equal brightness in three Hubble filters (103/166/161 and 110/175/174 nJy in F435W/F606W/F814W, errors 8-17 nJy). The arc is therefore very probably a mirrored pair of images of one galaxy.
+- The two end knots of the arc have equal brightness in three Hubble filters (103/166/161 and 110/175/174 nJy in F435W/F606W/F814W, errors 8-17 nJy). The end knots match in color, but the southern half of the arc has two to six times the surface brightness of the northern half, so the arc is not a simple mirrored pair.
 - The glafic v2 lens model puts both points at nearly the same place in the source galaxy (0.23 arcsec apart for z = 2, 0.11 for z = 3).
 
 **RXC J2211.7-0350 (points known, link proposed here)**
@@ -172,7 +172,7 @@ Fluxes in nJy. MACS J0553 values are difference fluxes (2024 minus 2025). RXC J2
 Judgment calls, not computed probabilities.
 - All four points are real and faded: high.
 - RXC J2211 is one supernova seen twice: probable.
-- MACS J0553 is one supernova seen twice: plausible to probable, **not settled**.
+- MACS J0553 is one supernova seen twice: possible, **not settled**.
 
 ## Arguments against
 **MACS J0553**
@@ -206,4 +206,5 @@ Judgment calls, not computed probabilities.
 `measure.py` needs numpy and astropy, reads small pieces of the public mosaics and takes about a minute. It uses a 0.10 arcsec aperture with a local ring. On the arcs the ring contains galaxy light, so its values differ from the PSF fits (for example AT 2024aihj F322W2: 111.5 against 135.0 nJy).
 
 ## Corrections
-- None yet.
+- **2026-12-30:** MACS J0553 is downgraded from probable to possible. An independent check finds that the southern half of the arc has two to six times the surface brightness of the northern half, and that nothing stands at the mirror position of image B (at most 6 nJy where 69 nJy are expected). The follow-up of Owen Colegrove found the missing image first. One supernova seen twice still works if the red galaxy between A and B acts as a lens itself. That has not been modeled. Both points remain real.
+- **2026-12-30:** RXC J2211 is strengthened. Both arcs have the same surface brightness, and both points sit at the same end in mirror image, as expected for two images of one galaxy. The only lens model places the points 0.75 to 0.93 arcsec apart in the source, which speaks against it. A spectrum is still missing.

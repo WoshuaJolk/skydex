@@ -50,8 +50,8 @@ summary_rows:
   value: about 1.2e-12 erg/cm2/s
   dim: 0.2 to 12 keV, from 4XMM
 - label: Period derivative
-  value: not known
-  dim: needs a second observation
+  value: 1.39e-13
+  dim: from -2.84e-11 Hz/s between November 2007 (RXTE) and October 2025 (NuSTAR)
 viewer_data:
   export_pill: NuSTAR
   plot:
@@ -201,10 +201,10 @@ Output of the script:
 - Pulse profile in 20 bins: 26 37 45 76 67 60 46 50 24 34 18 25 13 19 16 9 20 17 21 21
 
 ## Limits
-- There is only one observation with good enough time resolution. The slowdown, the age and the energy output are therefore not known.
+- NuSTAR has only one observation with good enough time resolution. The slowdown rests on RXTE data from 2007, see Corrections.
 - The source lies far from the center of the image. NuSTAR measures its position only to about 20 arcsec there. 4XMM J181333.3-175855 is the only 4XMM source within 60 arcsec.
 - The distance is unknown. A link to the gamma-ray source HESS J1813-178 or to the star cluster in this region is possible but not shown.
-- A slowly accreting neutron star with this period is less likely but not excluded.
+- A slowly accreting neutron star with this period is unlikely, because the slowdown is large and Chandra saw the same brightness in 2006 and 2016.
 
 ## Confidence
 - **The pulsation is real:** very high.
@@ -213,4 +213,10 @@ Output of the script:
 - **Not known before:** likely, with the gaps named above.
 
 ## What would help now
-A second X-ray observation with millisecond timing would give the slowdown and with it the age and power of the pulsar. A radio search at this period and a gamma-ray search in the Fermi data could follow.
+A new observation with NICER or XMM-Newton in fast mode, pointed at the source, would confirm the slowdown. A radio search at this period and a gamma-ray search in the Fermi data could follow.
+
+## Corrections
+
+- **2026-12-30:** The pulse is also in RXTE data of 16 to 20 November 2007 (proposal 93022, 134,000 s, field center 0.36 degrees away). A search from 14.3 to 14.8 Hz finds 14.329824 Hz, power 63.9, chance about 4e-8. My own separate code finds the same frequency as the strongest signal of that range, power 49.
+- **2026-12-30:** The frequency fell by 2.84e-11 Hz per second between 2007 and 2025. The four days of 2007 alone give (2.9 +- 0.4)e-11, independently. With the usual assumptions this means a characteristic age of about 8000 years, a spin-down power of 1.6e37 erg/s and a magnetic field of 3e12 gauss: a young, energetic pulsar.
+- **2026-12-30:** Against it: in 23 RXTE epochs of 2009 to 2011 the pulse is weaker than expected (75.5 where 46 is noise and about 145 was expected). The reason is unknown. RXTE cannot locate the pulse, so the link between both observations rests on frequency and slowdown.

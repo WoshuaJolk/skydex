@@ -2,7 +2,7 @@
 id: hydrogen-poor-gas-disk-cs30311-0012-hendrik
 name: 'BPS CS 30311-0012: a known star with a disk of metal gas that shows almost no hydrogen'
 short_description: 'Double-peaked calcium emission, iron and magnesium lines, strong infrared excess and a 39.4-day cycle'
-claim: 'The known star BPS CS 30311-0012 (Gaia DR4 3718095055765579136) is probably surrounded by a rotating gas disk in which calcium, iron and magnesium shine but hydrogen is almost absent. The calcium triplet has two peaks in the Gaia RVS mean spectrum and, independently, in a LAMOST spectrum of 2018. H-alpha emission is only about 1 angstrom, against about 15 angstroms in each calcium line. The star also has a strong infrared excess and a brightness cycle of about 39.4 days. No earlier description of this disk was found. The nature and age of the star are open.'
+claim: 'The known star BPS CS 30311-0012 (Gaia DR4 3718095055765579136) is probably surrounded by a rotating gas disk in which calcium, iron and magnesium shine but hydrogen is almost absent. The calcium triplet has two peaks in the Gaia RVS mean spectrum and, independently, in a LAMOST spectrum of 2018. H-alpha emission is only about 1 angstrom, against about 15 angstroms in each calcium line. The star also has a strong infrared excess and a brightness cycle of about 39.4 days. No earlier description of this disk was found. A lithium line in the LAMOST spectrum suggests that the star is young.'
 claim_type: discovery
 status: candidate
 kind: 'star with hydrogen-poor circumstellar gas disk'
@@ -112,8 +112,12 @@ The closest known relative is HD 152384, an A-type star about 5 million years ol
 Reasons for caution:
 
 - **Hydrogen.** The visible-light measurement comes from one spectrum with a signal-to-noise ratio of about 20. H-alpha may vary, and weak emission can be hidden by absorption in the star.
-- **Age.** It is not measured. A young star that was thrown out of its birthplace is not excluded, and the literature lists it as a young object.
-- **Type of star.** LAMOST gives F3, which does not match the color without dust. Dust seen edge-on could explain both the color and the low brightness.
+- **Age.** The LAMOST spectrum shows a line at 6708 angstroms with 0.6 +- 0.1 angstroms, which fits lithium. Cool stars keep lithium this strong only for about 20 million years, so a young star is now the likeliest reading, and the literature lists it as a young object. It would be unusual: far from any star-forming region and fast. The line rests on one spectrum.
+- **Type of star.** LAMOST gives F3, which is probably wrong. Lines of calcium, iron and potassium in the same spectrum fit a cooler star, roughly type K. That also explains the color without much dust.
 - **Gaia velocity scale.** The absolute wavelength scale of the Gaia spectrum was not usable, only distances between peaks.
 
 A high-resolution spectrum covering H-alpha and lithium would test the lack of hydrogen and the age.
+
+## Corrections
+
+- **2026-12-30:** Lithium line added, "age not measured" removed, and the catalog type F3 marked as unreliable. An independent check gives 0.71 +- 0.09 angstroms for the lithium line, my own code 0.6 +- 0.1. The gas disk itself holds.

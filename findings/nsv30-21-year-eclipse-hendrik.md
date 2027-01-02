@@ -1,8 +1,8 @@
 ---
 id: nsv30-21-year-eclipse-hendrik
 name: 'NSV 30: bright star eclipsed for two and a half years about every 21 years, traced back on Harvard plates to the 1930s'
-short_description: Eclipses in 2018-2021, 1976-1978 and 1933-1935, with hints in 1999, 1912 and 1893
-claim: 'NSV 30, listed as a Mira star with a period of 528.5 days, is a binary in which a luminous warm star is eclipsed for about two and a half years. ZTF and Gaia cover the eclipse of 2018 to 2021 completely: it is 3.7 mag deep in g and leaves only a pulsating red giant. Harvard plates show the same eclipse in 1933 to 1935 and in 1976 to 1978. Single plates of 1893 and 1912 and the large amplitude in the NSVS survey of 1999/2000 point to a period of about 21.25 years. Without these hints 42.5 years would also fit.'
+short_description: Eclipses in 2018-2021, 1976-1978 and 1933-1935, with hints in 1999 and 1912-1914
+claim: 'NSV 30, listed as a Mira star with a period of 528.5 days, is a binary in which a luminous warm star is eclipsed for about two and a half years. ZTF and Gaia cover the eclipse of 2018 to 2021 completely: it is 3.7 mag deep in g and leaves only a pulsating red giant. Harvard plates show the same eclipse in 1933 to 1935 and in 1976 to 1978. Plates of 1912 to 1914 and the NSVS survey of 1999/2000, where the star is 0.53 mag too faint, point to a period of about 21.2 years. Without these hints 42.5 years would also fit.'
 claim_type: new discovery
 status: candidate
 kind: long-period-eclipsing-binary
@@ -37,7 +37,7 @@ identifiers:
 summary_rows:
 - label: Period
   value: about 21.25 years
-  dim: 42.5 years if the hints of 1893, 1912 and 1999 are chance
+  dim: 42.5 years if the hints of 1912 and 1999 are chance
 - label: Length
   value: about 2.5 years
   dim: early 2018 to early 2021
@@ -2485,7 +2485,7 @@ Two stars circle each other here: a cool red giant and a hotter, bright star. Ab
 ## Evidence
 - **Complete recent eclipse.** ZTF follows the fall and the recovery. Gaia sees the color jump at the same time.
 - **Two older eclipses.** On plates from 1933 to 1935 and from 1976 to 1978 the star is missing or much fainter. Outside the eclipses it is there on almost every plate of the same depth.
-- **Why 21.25 and not 42.5 years.** The plate series has gaps around 1956 and few deep plates around 1912. The one deep plate of 1912 (ac13526) does not show the star. NSVS lists an amplitude of 2.17 mag for 1999/2000. Gaia, which has a similar wide band, sees only about 0.4 mag outside the eclipse and about 2.2 mag during it.
+- **Why 21.25 and not 42.5 years.** The plate series has gaps around 1956 and few deep plates around 1912. The one deep plate of 1912 (ac13526) does not show the star. NSVS measured the star 0.53 mag too faint in 1999/2000, more than all 300 neighbors of similar color (scatter 0.05), and lists an amplitude of 2.17 mag. Gaia, which has a similar wide band, sees only about 0.4 mag outside the eclipse and about 2.2 mag during it.
 - **Pulsating giant.** During the eclipse the remaining star varies strongly, as a Mira star does. That explains the catalog entry.
 
 Output of the script:
@@ -2503,7 +2503,7 @@ Output of the script:
 - NSVS catalog of red variables, April 1999 to March 2000: amplitude 2.17 mag
 
 ## Limits
-- The eclipses of 1893, 1912 and 1999 rest on one plate each and on one catalog amplitude. The NSVS light curve itself could not be reached.
+- Nobody followed the eclipses around 1913, 1956 and 1998 from start to finish. The single NSVS measurements could not be reached.
 - No radial velocities and no proper spectrum.
 - A few deep plates outside the eclipses also miss the star, because the plate limit is only approximate.
 - The length of the eclipse seems too large for a giant alone. An extended dusty envelope or disk is likely but not proven.
@@ -2515,3 +2515,9 @@ Output of the script:
 
 ## What would help
 The NSVS light curve of 1999, plates from Sonneberg or other archives around 1956, and radial velocities over the coming years.
+
+## Corrections
+
+- **2026-12-30:** An independent check of 794 Harvard plates that show equally bright neighbors finds the star missing on 49, and 44 of those lie in two gaps centered on 1934.85 and 1977.40. With the eclipse of 2019.8 the intervals are 42.55 and 42.4 years. The middle gap falls that close to the center by chance in 0.4 to 0.8 percent of cases.
+- **2026-12-30:** Plate i07776 of 1892/93 is withdrawn as evidence, because it has no usable image at the place of the star. The output above still lists it. From 1912 to 1914 the star shows on none of five usable plates (chance 2.6 percent).
+- **2026-12-30:** The main evidence for 21 instead of 42 years is now the NSVS brightness of 1999/2000. The middle of the next eclipse is expected around early 2041.

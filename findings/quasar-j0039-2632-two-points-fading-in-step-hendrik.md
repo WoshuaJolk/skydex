@@ -75,7 +75,7 @@ known_check:
   - 'Skydex main branch'
   - 'SIMBAD through a mirror (no entry) and NED (WISE entry only)'
   - 'OpenAlex and Zenodo by name'
-  result: 'Quasar candidate known, second point not described as far as we found.'
+  result: 'Quasar candidate known, second point not described as far as we found. Gaia DR3 (2.588) and Gaia DR4 (2.572) already give the right redshift.'
 reported_to: not yet
 ---
 
@@ -102,3 +102,7 @@ An extended patch of light fits worse than two points, according to the search.
 - **Shared errors.** Both points are measured in the same scans, so a calibration error moves both. From the scatter of the ordinary quasars that is about 2.5 percent, far below the changes seen here.
 
 There is no spectrum of each point, no sharp image and no sign yet of a galaxy in front. One Hubble image and separate spectra would settle it.
+
+## Corrections
+
+- **2026-12-30:** The redshift of about 2.57 is not new. Gaia DR3 gives 2.588, Gaia DR4 2.572 and Yang and Shen 2023 (J/ApJS/264/9) 2.60. New is only the second point.

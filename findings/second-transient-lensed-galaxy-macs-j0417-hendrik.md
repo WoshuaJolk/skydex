@@ -2,7 +2,7 @@
 id: second-transient-lensed-galaxy-macs-j0417-hendrik
 name: A second transient in the lensed galaxy of SN Athena behind MACS J0417.5-1154
 short_description: Hubble point source from August to October 2026, probably a supernova, that should appear again in 2027 or early 2028
-claim: Public Hubble images show a transient at 64.39628 -11.90730 in the multiply imaged galaxy at z=0.872 behind the cluster MACS J0417.5-1154, 0.95 arcsec from SN Athena. It is present in four F105W visits from 11 August to 7 October 2026 (about 15 sigma combined), peaks near 25.8 mag and is gone by 28 October. It is absent in October 2025, when SN Athena was bright. It is probably a second supernova in this galaxy. Lens models predict that its light arrives again near 64.3945 -11.9077 between about April 2027 and January 2028. We found no public report, but the team that monitors SN Athena may already know it.
+claim: Public Hubble images show a transient at 64.39628 -11.90730 in the multiply imaged galaxy at z=0.872 behind the cluster MACS J0417.5-1154, 0.95 arcsec from SN Athena. It is present in four F105W visits from 11 August to 7 October 2026 (about 8 sigma combined with strict errors), peaks near 25.8 mag and has faded strongly by 28 October. It is absent in October 2025, when SN Athena was bright. It is probably a second supernova in this galaxy. Lens models predict that its light arrives again near 64.3945 -11.9077 between about March 2027 and January 2028. We found no public report, but the team that monitors SN Athena may already know it.
 claim_type: archival candidate
 status: candidate
 kind: transient-candidate
@@ -35,7 +35,7 @@ identifiers:
 summary_rows:
 - label: Seen
   value: 11 August to 7 October 2026
-  dim: four visits in F105W, 30 August also in F814W at 7 sigma
+  dim: four visits in F105W, 30 August also in F814W at about 5 sigma
 - label: Peak
   value: about 25.8 mag
   dim: F105W, 30 August 2026
@@ -44,7 +44,7 @@ summary_rows:
   dim: the galaxy of SN Athena, imaged several times by the cluster
 - label: Next image
   value: near 64.3945 -11.9077
-  dim: between about April 2027 and January 2028, about 26 to 27 mag
+  dim: between about March 2027 and January 2028, about 26 to 27 mag
 viewer_data:
   export_pill: Hubble
   plot:
@@ -107,11 +107,11 @@ reported_to: not yet
 ---
 
 ## Plain-language summary
-The gravity of a galaxy cluster bends the light of a galaxy far behind it, so that galaxy appears several times. The light needs a different time on each path. In 2025 the supernova Athena was found there, and Hubble has been watching for its next appearance ever since. In the same images a second point of light lit up in August 2026, almost one arcsecond away, and was gone by the end of October. It is probably another supernova. Its light should reach us once more, about six arcseconds away. Measuring such a delay helps to work out how fast the universe expands.
+The gravity of a galaxy cluster bends the light of a galaxy far behind it, so that galaxy appears several times. The light needs a different time on each path. In 2025 the supernova Athena was found there, and Hubble has been watching for its next appearance ever since. In the same images a second point of light lit up in August 2026, almost one arcsecond away, and had faded strongly by the end of October. It is probably another supernova. Its light should reach us once more, about six arcseconds away. Measuring such a delay helps to work out how fast the universe expands.
 
 ## Evidence
 - **Four visits, one place.** The point sits at the same position to within a tenth of an arcsecond each time.
-- **Second camera.** The F814W image of 30 August shows it at the same position with 7 sigma.
+- **Second camera.** The F814W image of 30 August shows it at the same position with about 5 sigma.
 - **Independent of the comparison images.** Three different sets of reference visits give the same result.
 - **Not SN Athena.** In October 2025 Hubble and Webb show SN Athena next to it and nothing here.
 
@@ -131,9 +131,9 @@ Output of measure.py, aperture radius 0.26 arcsec, no aperture correction (about
 
 ## Limits
 - Four visits between 20 October and 19 November 2025 could not be matched cleanly to the others and are left out. They fall into the time of SN Athena, nine months before this transient.
-- There is no spectrum. The type of explosion is unknown.
+- There is no spectrum. The type of explosion is unknown, and a faint explosion in the cluster itself is not strictly ruled out.
 - For a supernova it is faint, about -15 mag after correcting for the lens, and it faded quickly.
-- Three published lens models give a return between late September 2027 and mid January 2028. They overestimate the delay for SN Athena. Corrected for that, it could be as early as April 2027.
+- Three published lens models give a return between late September 2027 and mid January 2028. They overestimate the delay for SN Athena. Corrected for that, it could be as early as March 2027.
 
 ## Confidence
 - **Something lit up there:** very high.
@@ -142,4 +142,9 @@ Output of measure.py, aperture radius 0.26 arcsec, no aperture correction (about
 - **Date of the next image:** rough estimate.
 
 ## What would help now
-Hubble or Webb images from April 2027 on that include 64.3945 -11.9077, deep enough for 27 mag.
+Hubble or Webb images from March 2027 on that include 64.3945 -11.9077, deep enough for 27 mag.
+
+## Corrections
+
+- **2026-12-30:** An independent measurement confirms the transient: 168 +- 21 nJy in the four visits combined, and none of 150 empty spots in similar surroundings is as bright. With errors from such empty spots the significance is 8 sigma, not 15, and 5 instead of 7 in F814W. From 28 October on 49 +- 17 nJy remain, so "gone" was too strong.
+- **2026-12-30:** A fourth lens model (CANUCS, 100 variants) puts the next image at 64.39447 -11.90754, 419 days later (401 to 435). Calibrated on SN Athena that means about March to August 2027.

@@ -414,3 +414,8 @@ Output of summary.py:
 
 ## What would help now
 A deep search with the same fixed orbit during the next outburst, for example with NICER.
+
+## Corrections
+
+- **2026-12-30:** Ricardo Pinho published an independent recalculation of four pulsars from the same public raw data (Zenodo, doi 10.5281/zenodo.25773559). Its report confirms this pulse at 567.93340 Hz. Significance there: 9.34 sigma, absent during the eclipse. It uses the same data, so it is not a detection with another telescope.
+- **2026-12-30:** An independent blind search from 20 to 2048 Hz finds 567.934 Hz as the highest peak on 10 August 2001 (75, next 43). The other five observations are not significant in a blind search on their own, only at the known frequency. The orbit radius comes out as 0.727 instead of 0.729 light seconds, so its uncertainty is about 0.002.

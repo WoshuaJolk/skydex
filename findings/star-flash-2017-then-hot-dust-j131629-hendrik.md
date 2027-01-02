@@ -171,7 +171,7 @@ known_check:
   - VSX
   - OpenAlex and Zenodo, by name
   - arXiv
-  result: No report of this star found, also none in the Gaia alerts. SIMBAD and TNS could not be checked.
+  result: No report of this star found, also none in the Gaia alerts. SIMBAD and TNS could not be checked. An automatic list on Zenodo (Fabian Juenemann, 10.5281/zenodo.25637048) flags the brightening without examining it.
 reported_to: not yet
 ---
 
@@ -219,3 +219,7 @@ Output of analyze.py:
 
 ## What would help now
 A spectrum to confirm an ordinary old dwarf star and to look for gas or a background galaxy.
+
+## Corrections
+
+- **2026-12-30:** The automatic Gaia DR4 dip catalog of Fabian Juenemann (10.5281/zenodo.25637048, 25 December 2026) flags this star as "brightening" and not examined, without a date or infrared data. Gaia DR4 classifies it as an ordinary active star. No mention of the hot dust was found.

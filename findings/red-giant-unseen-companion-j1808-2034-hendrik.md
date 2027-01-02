@@ -75,7 +75,7 @@ known_check:
   - 'VSX, ASAS-SN and ZTF variable catalogs (not listed there); ATLAS lists only the 26-day variation'
   - 'OpenAlex and Zenodo by names and Gaia number, including recent papers on dormant black holes in Gaia DR4'
   - 'Gaia DR4 catalog of double stars'
-  result: 'The star is cataloged. No orbit and no description of the companion was found.'
+  result: 'The star is cataloged. No orbit and no description of the companion was found. The ATLAS catalog of 2018 lists the brightness rhythm of 26.07 and 51.97 days.'
 reported_to: not yet
 ---
 
@@ -100,3 +100,7 @@ Reasons for caution:
 - **Mass of the giant.** It follows from its size and the orbit, not from a direct measurement.
 
 An ultraviolet image or a sharp spectrum in blue light could decide between the two explanations.
+
+## Corrections
+
+- **2026-12-30:** The brightness rhythm was already cataloged. Heinze et al. 2018 (J/AJ/156/241) list ATO J272.0762-20.5801 with periods of 26.073 and 51.973 days in the class NSINE. Orbit and companion are not mentioned there.

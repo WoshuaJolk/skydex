@@ -86,7 +86,7 @@ known_check:
   - 'NED (WISE entries only, no redshift)'
   - 'Milliquas, Quaia, CatNorth, CatGlobe (estimates for J0100-4206 and J1420+6810 only)'
   - 'OpenAlex'
-  result: 'Sources known, two of them as quasar candidates. No measured redshift found.'
+  result: 'Sources known, two of them as quasar candidates. No measured redshift found. Gaia DR4 gives an automatic redshift of 3.244 for J1420+6810, close to the 3.20 found here.'
 reported_to: not yet
 ---
 
@@ -115,3 +115,8 @@ Reasons for caution:
 - **Lensing.** A galaxy in front could magnify some of them. The search found faint objects 0.2 to 0.4 arcseconds from J0047+2719 and J1824+3102. No available image settles this.
 - **Dust.** J0432+2302 is seen through the Taurus cloud. Its true luminosity is higher than given.
 - **Resolution.** SPHEREx has a low spectral resolution. That adds an uncertainty of about 0.02 to the redshifts.
+
+## Corrections
+
+- **2026-12-30:** The redshift of J1420+6810 is not entirely new. The table qso_candidates of Gaia DR4 gives 3.244 (3.240 to 3.247) with high confidence, close to the 3.20 found here. For the other five no matching redshift was found.
+- **2026-12-30:** J0432+2302, J0100-4206, J0047+2719 and J1333+1816 were already in the infrared color list of candidates for active galaxies by Secrest et al. 2015 (J/ApJS/221/12), without redshifts.

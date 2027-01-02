@@ -1,8 +1,8 @@
 ---
 id: star-vanishing-every-six-months-since-2020-hendrik
 name: 'ZTF20aawxqzw: a star that has vanished every six months since 2020'
-short_description: Constant until the end of 2019, since then nearly all of its light disappears every 182 days
-claim: The star ZTF20aawxqzw (Gaia DR3 1871011105599577216, G 19.8) at 312.1615 +37.1671 was constant to about 4 percent in Gaia and ZTF from 2014 to the end of 2019. Since spring 2020 it fades to less than about 10 percent of its light for several weeks every 182.3 days. ZTF recorded eleven such dimmings up to 2025. In 2018 and 2019 it was at normal brightness at the same phase. The pattern resembles KH 15D, a binary star behind a tilted disk of dust. We found no earlier report.
+short_description: Constant until the end of 2019, since then nearly all of its light disappears about twice a year
+claim: The star ZTF20aawxqzw (Gaia DR3 1871011105599577216, G 19.8) at 312.1615 +37.1671 was constant to about 4 percent in Gaia and ZTF from 2014 to the end of 2019. Since spring 2020 it fades to less than about 10 percent of its light for several weeks about every half year, with 163 to 199 days between the dimmings. ZTF recorded twelve of them up to autumn 2025, the last one shallower. In 2018 and 2019 it was at normal brightness at the same phase. The pattern resembles KH 15D, a binary star behind a tilted disk of dust, but the gaps seem to shrink, so clumps or a warped disk around a single star are possible too. We found no earlier report.
 claim_type: new discovery
 status: candidate
 kind: eclipsing-binary-candidate
@@ -36,14 +36,14 @@ summary_rows:
   value: constant to about 4 percent
   dim: Gaia since October 2014, ZTF since April 2018
 - label: Period
-  value: 182.3 +- 1.4 days
-  dim: or 364 days with two dimmings per orbit
+  value: 163 to 199 days between dimmings
+  dim: probably shrinking; a fixed period of 180.9 days leaves 10 days of scatter
 - label: Light left in the dimmings
   value: 8.7 +- 1.7 percent
   dim: 30 ZTF images; ZTF alert photometry alone gives about 5 percent
 - label: Next dimming
-  value: around 8 May 2027
-  dim: extrapolated, uncertain by about two weeks
+  value: middle between late February and early May 2027
+  dim: 1 March if the gaps keep shrinking, 28 April if the period is fixed, each uncertain by about two weeks
 viewer_data:
   export_pill: ZTF and Gaia
   plot:
@@ -1478,7 +1478,7 @@ Until the end of 2019 this star was as steady as millions of others. In spring 2
 
 ## Evidence
 - **Quiet before.** Gaia followed the star from October 2014 to January 2020 without any dimming.
-- **Eleven dimmings.** Every cycle from spring 2020 to spring 2025 contains measurements close to zero.
+- **Twelve dimmings.** Every one from spring 2020 to spring 2025 contains measurements close to zero. The twelfth, in autumn 2025, was shallower.
 - **It began in 2020.** ZTF also observed the star at the matching phase in 2018 and 2019 and saw it at normal brightness.
 - **The star is missing in the images.** Our own photometry on 30 ZTF images taken during dimmings finds 8.7 +- 1.7 percent of the normal light, relative to 14 to 16 neighboring stars. Those stay constant.
 
@@ -1502,14 +1502,18 @@ The ZTF catalog only lists nights on which the star was detected. The deepest po
 
 ## Limits
 - The period is close to half a year. A seasonal error is unlikely because the star was normal at the same time of year in 2018 and 2019 and its neighbors are not affected, but the match is worth keeping in mind.
-- An orbit of about 364 days with two dimmings fits equally well.
 - There is no spectrum, and the distance is unknown.
-- The date of the next dimming assumes a constant period.
+- The next date separates a fixed period from a shrinking one.
 
 ## Confidence
 - **The star disappears repeatedly since 2020:** very high.
-- **Regular period near 182 days:** high.
-- **Binary behind a tilted disk of dust:** likely, not shown directly.
+- **Fixed period:** doubtful, see Corrections.
+- **Binary behind a tilted disk of dust:** one of several readings.
 
 ## What would help now
-A spectrum at normal brightness, and nightly images in two filters around April to June 2027 to follow the next dimming.
+A spectrum at normal brightness, and images in two filters every other night from late January to June 2027 to follow the next dimming.
+
+## Corrections
+
+- **2026-12-30:** An independent check with new code on 2,275 ZTF cutouts confirms the dimmings. Of 1,018 good red measurements 179 lie below half of the normal light, against 1 in about 14,000 for 14 equally bright neighbors.
+- **2026-12-30:** The first version gave a fixed period of 182.3 days, eleven dimmings and the next one around 8 May 2027. There are twelve. Their middles are 194, 199, 181, 185, 175, 173, 188, 181, 174, 176 and 163 days apart. A shrinking gap fits better than a fixed one (chance about 1 in 20,000, but only 2 percent without the four poorly covered dimmings). There is no sign of a 364 day orbit with two different dimmings.
